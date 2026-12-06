@@ -81,3 +81,5 @@ On the regular closed metric the Kazdan–Warner identity and integration by par
 ## The actual two-label shooting interval
 
 At the same R516 physical root, $|c_*|<8.959390\cdot10^{-11}$, $|\nu_*|<7.860204\cdot10^{-10}$ and $|\kappa_*|<5.019300\cdot10^{-14}$. In the frozen-profile equation of this result the two actual full radial inverse bounds become $4690.576$ and $3091.614$; after eliminating the $m=7$ border, the weak source at physical material $j\ge1120$ is $<2.018\cdot10^{-10}$. [Complete interval calculation, other high tails and source bounds](../notes/2026-12-07-e68bc6c3-R487-analytic-label-locked-border.md)
+
+The [actual invariant rotation covector](../notes/2026-12-07-e68bc6c3-R487-true-physical-rotation-weak-covector.md) extends to the full material $H^1$ space with norm $<150.926687$ on scalar fields and $<581.828$ on the R517 normalized head. At the R516 phase root the physical constant derivative has absolute value in $(.56413927,1.47423009)$ radians. The same calculation bounds the change in the genuine phase row under exact full-radial head elimination on the physical shells starting at $1120,1575,2049,4097$.

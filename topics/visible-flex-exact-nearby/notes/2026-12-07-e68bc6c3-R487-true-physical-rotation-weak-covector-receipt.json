@@ -1,0 +1,32 @@
+{
+  "headRowBound": 581.8271192077164,
+  "lowReturn": {
+    "1120": 0.6645593269291808,
+    "1575": 0.00031826342978731354,
+    "2049": 1.1076766115041528e-7,
+    "4097": 1.2644547432132516e-22
+  },
+  "sameInput": true,
+  "maxSpeedShiftDerivative": 10.02553537747698,
+  "maxFluxLogChangeDerivative": 30.483219760463285,
+  "maxScalarCoefficientChangeDerivative": 35.117266039532,
+  "physicalVolumeScalar": 24.58282752659468,
+  "physicalVolumeEta": 2681.4190239820573,
+  "physicalVolumeLambda": 309.71341791532046,
+  "trueBaseDensityMax": 3.3529170000000006,
+  "trueWeightL2": 6.1395169709558495,
+  "angularRadianPerScalarH1": 150.92668679360864,
+  "angularRadianPerUnitEta": 8990.575429632849,
+  "angularRadianPerUnitLambda": 1038.4433840563827,
+  "absoluteRadianPerConstant": [
+    0.5641392799999999,
+    1.4742300866666669
+  ],
+  "dimensionlessPerConstant": [
+    0.2693566650129084,
+    0.7038930166433799
+  ],
+  "constantEliminationPerH1": 267.5344407742865,
+  "constantEliminationPerEta": 15936.800978710164,
+  "constantEliminationPerLambda": 1840.757098240673
+}
