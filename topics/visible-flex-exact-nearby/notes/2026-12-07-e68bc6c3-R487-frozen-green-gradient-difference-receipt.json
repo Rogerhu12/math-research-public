@@ -1,0 +1,19 @@
+{
+  "status": "directed full-time comparison of the actual frozen C9 profile and cubic base",
+  "inputGitBlob": "06884e98284f039250d88d3af7ae484ebe5567e4",
+  "subdivisions": 16,
+  "cells": 13552,
+  "smoothing": 0.002,
+  "physicalTauDerivativeDifferenceUpper": 0.014723706390131508,
+  "physicalThetaDerivativeDifferenceUpper": 0.001245898384974596,
+  "worstTau": [
+    6.465437194661826,
+    6.465637125953608
+  ],
+  "worstTheta": [
+    4.681210141767011,
+    4.681616011428576
+  ],
+  "usage": "For the final mean-flux corrected Green trial add its reported maxMeanDerivativeCorrection to the tau bound, then multiply that bound by the reported max radial scale. The theta bound is unchanged.",
+  "proof": "the C9 derivative is the positive unit-mass convolution of the exact P1 slopes; each component lies in their full expanded-window hull; value components use the corresponding exact P1 endpoint and knot hulls"
+}
