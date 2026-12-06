@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [正出口双盘与可动平赤道](results/R940-the-true-positive-exit-disk-and-its-horizontal-reflection-retain-a-working-radius-and-eight-marked-displacements-on-a-fixed-nonradial-collar.md)。镜面高度 −.8214752 时，两盘及非旋转共度量小环的所有 .410 法球过，所需初内球凸包径 <4.08736，八真标位移 >1.33313。待接径带弧长须 >2.644。
+
 - [同一非旋转度量承载整个正出口相位族](results/R940-a-single-nonrotational-metric-continues-every-positive-rim-phase-and-its-curvature-trace-detects-unmarked-motion-in-any-closed-completion.md)。内在曲率的单侧导数逐标固定整圆。任闭补件只有有限种硬盘登记，任一严格标幅时间窗都含真正去标形变。
 
 - [正曲率真出口接整圈可展环带](results/R940-the-new-positive-curvature-outlet-has-an-exact-registered-developable-extension-of-unit-width-and-a-short-completely-thick-exit.md)。给出同一精确度量的一单位材料径宽、全角无折的真实登记、整尾曲率 <2.22。首 .001 径宽与硬盘、静盖保全部单位法球和 9.986 直径预算。
