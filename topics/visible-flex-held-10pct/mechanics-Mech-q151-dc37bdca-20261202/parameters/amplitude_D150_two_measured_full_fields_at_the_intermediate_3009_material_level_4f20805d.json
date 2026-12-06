@@ -1,0 +1,58 @@
+{
+  "controls": [
+    30,
+    60
+  ],
+  "producer_request": [
+    "parameters/D150_selected_full_amplitude_material_fields_from_own_measured_border_4f20805d.json",
+    "f5b4fe1457b19b886027d2a62b172ce41e9c22f18f781acda66c3755f67ca998"
+  ],
+  "producer_job": [
+    "parameters/D150_selected_full_amplitude_material_fields_from_own_measured_border_4f20805d_job.json",
+    "7e8032a7ea3bc5ffd94cf35ebdff870840d77662787e0ac5777fb9552311fc3d"
+  ],
+  "archive": {
+    "run_id": 47624028778,
+    "job_id": 146001967749,
+    "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+    "archive_id": 15984677759,
+    "archive_name": "q151-extension-47624028778-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients",
+    "archive_bytes": 219185001,
+    "archive_sha256": "2b48a2b54725fa9ef4f19cee7872f0f498900f4993c917d4b788c95c6273e47b"
+  },
+  "physical_identity": [
+    "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/curve_identity.json",
+    "02105055b1dffcd2f5dcf65adc26b07e60f5cea1f86e84981759f2a4d078a696"
+  ],
+  "full_results": [
+    "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/measured_selected_fixed_control_peaks.json",
+    "882c31ee8f068c174750af6694573ba615a50cbf6fcfccfc7101910d6361bed6"
+  ],
+  "fine_responses": {
+    "30": [
+      "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a30_i00/material_midpoint_responses.json",
+      "5fc5e61f745ecb9eed3498969aa4f87316657d13ff252f01ec51da02f15e6a05"
+    ],
+    "60": [
+      "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/fields/a60_i00/material_midpoint_responses.json",
+      "8e3981d7edee5df1b5f02fc9e9cb1e1020c2582800c4321192a67cfe0c282587"
+    ]
+  },
+  "source_owners": {
+    "G3": [
+      "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/curve_sources/G3_complete.json",
+      "ad2ee8d3113aa652c053b40a3bdfa76ed2ef7cbdb363e20433be899bc6670c2d"
+    ],
+    "G5": [
+      "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/output/curve_sources/G5_complete.json",
+      "cadc1b3a92878e866539796214d73fadeea338aec7e89a2b4352937a2bed4a77"
+    ]
+  },
+  "operators": {
+    "scripts/amplitude_D150_four_original_full_amplitude_fields_in_own_material_space_4f20805d.py": "4928f5db53f73808f188dc79a2ef331ff3004b29af455801b5be1c6fa0354f14",
+    "scripts/amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py": "5ebfa0539f586e26e304d596d4bda09506ec393bbcadda1705a66554293c2dc9",
+    "scripts/read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py": "0b1d8fc14e794f436eb3fbc438b4df62397ce77225ed82a322b149d472ce4437",
+    "scripts/amplitude_selected_positive_peak_fields_from_verified_source_shards_4f20805d.py": "05d4b42b8c26a577f76806568767bba408181d22197154df6acdf4c7dc093d6e",
+    "scripts/amplitude_D150_two_measured_full_fields_at_the_intermediate_3009_material_level_4f20805d.py": "67ea25f1708ac0f269ff18fb6c0750c48f1020dc96de2568de2b3ee557492566"
+  }
+}
