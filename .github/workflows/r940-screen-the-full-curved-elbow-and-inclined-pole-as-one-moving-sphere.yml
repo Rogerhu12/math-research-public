@@ -1,0 +1,45 @@
+name: Screen real inclined closed handles before solving a new pole field
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-screen-the-full-curved-elbow-and-inclined-pole-as-one-moving-sphere.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  hardware:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: inward-critical-collar-closed-elbow-mode-equations
+          path: previous
+          run-id: 47600748594
+          github-token: ${{ github.token }}
+      - name: Restore the true initial and terminal geometry definitions
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ea7f808d6d117df6cac70e1ea7c794b946fdafd7/topics/visible-flex-new-mechanism/scripts/r940_match_the_inward_critical_slope_collar_across_a_real_nonaxisymmetric_elbow_to_the_regular_modes_of_a_complete_curved_nose.py" -o closed.py
+          test "$(git hash-object closed.py)" = "0088903a68cda17e313c760048a7acd26468bf70"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a0488c5a3c86ffac5bce8230785924a73183bad9/topics/visible-flex-new-mechanism/scripts/r940_select_a_physically_inclined_end_of_a_closed_eccentric_elbow_against_registered_paths_and_the_joint_whole_tube_moment.py" -o inclined.py
+          test "$(git hash-object inclined.py)" = "c59095b7914081b277f834d88670938f6fa7dcf9"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f5d9ec93264c17a54c66992452ed5add93a189a0/topics/visible-flex-new-mechanism/computations/curved-eccentric-inward-collar-with-an-inclined-pole-and-a-tracked-upper-pose-20261206.json" -o inputs.json
+          test "$(git hash-object inputs.json)" = "e7465ba2bced1f0e71c6c6d91fd27d8ec1435f48"
+          python -m py_compile closed.py inclined.py
+          python -m pip install --disable-pip-version-check numpy scipy
+      - name: Read the saved horizontal exclusions and screen the four new inclinations
+        run: python -u inclined.py inputs.json results previous
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inclined-eccentric-handles-and-actual-marked-correspondences
+          path: results
+          if-no-files-found: warn
+          retention-days: 45
