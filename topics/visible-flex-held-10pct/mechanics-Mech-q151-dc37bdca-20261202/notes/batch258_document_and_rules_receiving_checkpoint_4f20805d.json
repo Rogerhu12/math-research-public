@@ -1,0 +1,167 @@
+{
+  "utc": "2026-12-06 08:59:44 UTC",
+  "root257": {
+    "head": "750e74b4e5dbf36703d163022539a9afca8475a7",
+    "root": "b2d9c25b86d041a1f01f01236ae7f82154c58e70",
+    "B": "1d4392bebabfda3f140700c8b80ffee8ef4802c9",
+    "bytes": 199903984
+  },
+  "capacity1": {
+    "commit": "4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476",
+    "parent": "f306c8404584b681e342dd1601f6a9f2e246da30",
+    "root": "d934f21e4c88b96a13ef6750fd2503fcce944529",
+    "B": "e0b2db40d6e0b3f659fbddc2eefbb416d8f670b9",
+    "priorB": "789806c9dd37ad666956a2a43375bef451827c2c",
+    "before": 199918533,
+    "bytes": 198665864,
+    "net": 1252669,
+    "files": 71
+  },
+  "capacity2": {
+    "commit": "8badac552b354a130e50625e863fe29e4eead467",
+    "parent": "c21fbee6ea1552ccf6c967f18bd3bb1a271c7d8d",
+    "root": "07a961fc4d16def7bdc5740bb41f90984e345afb",
+    "B": "f3268f93cb244b12f742d9c5bfb041ec5f4c19d7",
+    "priorB": "86a00d914fbdc6315c83b64aba73e82789219851",
+    "before": 199381708,
+    "bytes": 198584753,
+    "net": 796955,
+    "files": 64
+  },
+  "r61": {
+    "cp": {
+      "c": "d168636b5d3f640a4f14b7156b5643121ff9c7d6",
+      "tree": "e967e7d40923502dbe2541bad32f4c4e6626400e",
+      "inputs": [
+        [
+          "results/source_receipts/rules_refresh_round61_original_4f20805d.json",
+          1548,
+          "0ba4a9e7600f0cc3dc8ca51276da9e96b534201521f722a0621f18a453dca013"
+        ],
+        [
+          "results/source_receipts/rules_refresh_round61_artifact_4f20805d.json",
+          2299,
+          "dc2e4e5ed925d0178988bdda7c8e05f5071dac8d2eb7933e387218775302d375"
+        ]
+      ]
+    },
+    "info": {
+      "round": 61,
+      "run_id": 47601112973,
+      "run_number": 239,
+      "workflow_attempt": 10,
+      "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+      "case": "rules-refresh",
+      "previous_round": {
+        "source_commit": "003a2e5a1dddcbbb346d77bb081fccba2e0a9138",
+        "artifact_path": "results/source_receipts/rules_refresh_round60_artifact_4f20805d.json",
+        "artifact_sha256": "38079b2ba12efc7dd4c58539a4a7e817d9796276705eb1bd50b8bad92a05d2a9",
+        "original_result_path": "results/source_receipts/rules_refresh_round60_original_4f20805d.json",
+        "original_result_sha256": "2cd7c5fc8f2117e00f49434a79be3324e171e202011049ee9b95a8adc045b6d6"
+      },
+      "completed_job_id": 146015537913,
+      "job": {
+        "name": "rules-refresh",
+        "started_utc": "2026-12-06T08:38:44Z",
+        "completed_utc": "2026-12-06T08:42:41Z",
+        "conclusion": "success"
+      },
+      "all_pulls_completed": true,
+      "completed_utc": {
+        "Rogerhu12/math-research-public": "2026-12-06T08:42:26.302844+00:00",
+        "Rogerhu12/math-research": "2026-12-06T08:42:29.041498+00:00"
+      },
+      "interval_since_previous_actual_pull_seconds": {
+        "Rogerhu12/math-research-public": 1832.925715,
+        "Rogerhu12/math-research": 1832.197468
+      },
+      "root_readmes_match_previous": true,
+      "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+      "request": {
+        "mode": "single_job_rerun_on_independent_rules_anchor",
+        "requested_utc": "2026-12-06 08:34:00 UTC",
+        "previous_job_id": 146007310651
+      },
+      "artifact": {
+        "id": 15978831873,
+        "name": "q151-extension-47601112973-10-rules-refresh",
+        "bytes": 3119,
+        "sha256": "e2d81d9c9290a6b82b85f367ba92e330a67ce56e03969982e19ccaece7726127",
+        "member": "rules.json"
+      },
+      "verbatim_result": {
+        "path": "results/source_receipts/rules_refresh_round61_original_4f20805d.json",
+        "bytes": 1548,
+        "sha256": "0ba4a9e7600f0cc3dc8ca51276da9e96b534201521f722a0621f18a453dca013",
+        "git_blob": "d40085411238b07bf553e7506b8e8510fa8fa730"
+      },
+      "mirrored_manifest": {
+        "path": "results/runs/47601112973/extension-10-rules-refresh/run.json",
+        "bytes": 1562,
+        "sha256": "5a5d2e0b425b4e0642b240146ca99f06f66a14715595f460ed4270078370e29f",
+        "blob": "9b18962e3594af29d3ffbd80875a641a040dacc8",
+        "source_commit": "a270486a5dc36231334fe34a1a662fcb83ffe9fb"
+      }
+    },
+    "target": "results/source_receipts/rules_refresh_round61_artifact_4f20805d.json"
+  },
+  "q258_30_K81": {
+    "c": "934be78f734535434535247484f7f8757e9f6ccf",
+    "tree": "9edafcc04262a3d52118e3a0235b71afaec89217",
+    "inputs": [
+      [
+        "scripts/receive_a30_K81_measured_thin_upper_flank_and_both_neighbor_walls_4f20805d.mjs",
+        5521,
+        "e524f5253eda016aec863c26720eba86140f7309422bc2edca2cfc837ea30fe3"
+      ],
+      [
+        "parameters/a30_K81_measured_thin_upper_flank_and_both_neighbor_walls_4f20805d.json",
+        1536,
+        "9dfb95890fccd72c2075d0459606cbb9f1f6226e6cbe5bc832d22a6e8f75e3e8"
+      ],
+      [
+        "results/source_receipts/a30_K81_measured_thin_upper_flank_and_both_neighbor_walls_4f20805d.json",
+        24394,
+        "6de97c25629d0a9ecefb5a28e88adbbaf33f2db7b3c62ca8c8d1798ebf40287a"
+      ]
+    ]
+  },
+  "q258_docs": {
+    "c": "8fb7d6f674cfb8d473e330c817a7b0028bea4154",
+    "tree": "4d08c102b235f7593035649922ee8ae25b62109c",
+    "inputs": [
+      [
+        "REPORT.md",
+        97770,
+        "3efe40080dd3fd082d5a89287ee449393e8bb7b731c6f403cfb1b0bf838a5eaa"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        66117,
+        "e00caec52698babcde6a1afb7a00ae13e8e26bef1f7039d123cfd8f5040b600b"
+      ],
+      [
+        "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+        26056,
+        "f240cb6e258c96bb7503398f9139d7768430c48eecf4adfe41c6a99f4c27eaa7"
+      ]
+    ]
+  },
+  "q256_final_lead": "**怎样握持。** H150、0.6 mm样件在模型中可以靠腰指支撑并扭转极片。下极自由、从自然形去60°，固定指距时每指开口力7.365 N、上极矩+.21096 N·m；改用每指1 N/mm软指，各为4.576 N和+.15049 N·m，下极驱动矩均为零。下极同步时，两手分别承担矩：软指去75°每指5.585 N，上／下矩+.07242／+.07527 N·m。极片转角与瓣的实际转角有差别，固定指距去45°的实形最接近规定族的−14.29°。松手后是否回到自然形取决于释放哪一端及从哪个场释放；.2 mm四握法两圈返零的形状差只有3.04×10⁻⁶至1.01×10⁻⁵ mm，软指／自由的两圈在中途同角仍可相差1.67 mm。这些力和矩是已测路径点的读数。[握持与回程](notes/held_and_free_shell_measurement_tables_4f20805d.md)\n\n**只推方位会不会保瓣。** 对0.6 mm的自由H150壳，只约束瓣方位时，瓣会缩小。细步返程135°至45°连续37点的幅值近零，42.5°回升到.75678 mm，返0°恢复到自然瓣幅的.9999999963。近满瓣井消失的临界厚度在45°、90°分别约.0030920、.0022800 mm，两级位移空间的厚度差1.4403%、.7183%；30°与60°目前的中心约.0040538、.0025376 mm，较细空间待比。0.6 mm远在这些已追踪近满瓣支的厚侧，规定等距族在该厚度的角向弯能垒为.168745 J。实际逃逸垒取已松弛井与同支鞍的能差：例如90°、.00218 mm，M13实值为5.876×10⁻¹¹ J，相比M11仍差7.60%。[完整方位回线](notes/actual_phase_history_figures_4f20805d.md#完整往返曲线) · [折点与井鞍逐角读数](notes/held_and_free_shell_measurement_tables_4f20805d.md)",
+  "rule_anchor": {
+    "workflow_run": 47601112973,
+    "previous_job": 146015537913,
+    "next_request_utc": "2026-12-06T09:04:00Z",
+    "owner": "pair_finish"
+  },
+  "awaiting": [
+    "253 original 256-row load plot: root informs after completion; import exact PNG and CSV.",
+    "258 compact H8/H6 history: contact emits actual two paths then union with 256."
+  ],
+  "preservation": {
+    "report_before_section11_bytes": 60820,
+    "full_11_7_bytes": 4754,
+    "existing_image_links": 20,
+    "oldest_permitted_scratch_recovery": "see signed Git source refs in preceding checkpoint"
+  }
+}
