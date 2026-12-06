@@ -11,9 +11,9 @@ export function uniformPolarGreenPrice(){
  const support=sqrt(sub(sq(r),sq(I('.059'))));
  const mu=sq(div(I('.059'),add(r,I('2.069'))));
  const bound=I('.000204'),singleSq=div(sq(bound),mul(c,sub(U,sq(bound))));
- const joint=sqrt(scale(singleSq,2)),wcNorth=mul(I('.0097333034'),exp(I('.00001')));
- const meanMin=sqrt(div(scale(sub(I('2.211876217925568'),I('.00001')),2),I('1.001604')));
- const meanMax=sqrt(scale(add(I('2.211876217925588'),I('.00001')),2));
+ const joint=sqrt(scale(singleSq,2)),wcNorth=mul(I('.0097333034'),exp(I('.00002')));
+ const meanMin=sqrt(div(scale(sub(I('2.211876217925568'),I('.00002')),2),I('1.001604')));
+ const meanMax=sqrt(scale(add(I('2.211876217925588'),I('.00002')),2));
  for(const [x,y] of [[wcNorth,wc],[rMax,rTop],[r,rMin],[tangent,I('.059')],[I('2.069'),support],[mu,bound],[joint,I('.000289')],[I('2.09'),meanMin],[meanMax,I('2.12')]])if(x[1]>=y[0])throw Error('uniform polar Green bound failed');
  return Object.fromEntries(Object.entries({wcNorth,meanMin,meanMax,ell,rMin,rMax,tangent,support,mu,singleSq,joint}).map(([k,v])=>[k,toFloat(v)]));
 }

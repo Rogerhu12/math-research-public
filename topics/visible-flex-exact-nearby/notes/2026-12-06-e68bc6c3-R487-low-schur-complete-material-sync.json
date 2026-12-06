@@ -1,0 +1,32 @@
+{
+  "workflowRun": 47676467939,
+  "job": 146167333795,
+  "sourceSha": "4308ea9b2ad60c64582140a4381691330176c8ef",
+  "nativeCommand": "git pull --ff-only --no-stat",
+  "compared": [
+    "README.md",
+    "topics/visible-flex-exact-nearby/README.md"
+  ],
+  "pulls": [
+    {
+      "time": "2026-12-06T17:00:47.0891778Z",
+      "sha": "a4e335923b59d4d759d5bab7e113eaa572603de5",
+      "bothReadmesChecked": true
+    },
+    {
+      "time": "2026-12-06T17:40:48.7175494Z",
+      "sha": "453f3f06510da9ea8a259adeff8ded310a72ce93",
+      "bothReadmesChecked": true
+    },
+    {
+      "time": "2026-12-06T18:20:50.0352900Z",
+      "sha": "e27e78122e673f5108a2e2c38622c53af081839f",
+      "bothReadmesChecked": true
+    },
+    {
+      "time": "2026-12-06T18:30:41.6445927Z",
+      "sha": "c56f5fbf7d7df0f985d2273718c5ee987579eac3",
+      "bothReadmesChecked": true
+    }
+  ]
+}
