@@ -4,26 +4,82 @@
   "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
   "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
   "sourceArtifactId": "16005690625",
-  "seconds": 7526.658,
+  "seconds": 7595.018,
   "arithmeticTest": {
     "productError": 0.004844177801014337,
     "derivativeError": 0.0053549280221516365,
     "retainedWidth": 4,
     "originalWidth": 30
   },
-  "status": "incomplete new real physical one-foot certificate",
-  "complete": false,
-  "progress": {
-    "stage": "real inward transport",
-    "parents": 3650,
-    "total": 3673,
-    "seconds": 7526.627,
-    "coverage": 0.9349043188626323,
-    "sum": 1.724438552251955e-8,
-    "peak": 1.0308179429332897e-7,
-    "above": 13064,
-    "cells": 14266,
-    "splits": 10616,
-    "deepest": 3
-  }
+  "status": "complete directed comparison; real phase bracket still open",
+  "result": {
+    "complete": true,
+    "parents": 3673,
+    "balancedCells": 8025,
+    "K": 128,
+    "rootModes": 96,
+    "degree": 5,
+    "coverage": "exact unit s interval including directed cut gaps",
+    "realCharacteristicError": 1.7262331607775133e-8,
+    "initialTail": 1.0000293873587705e-34,
+    "gaps": 3.787230827116781e-27,
+    "floatingProposalTranslation": 5.034491259210544e-12,
+    "integratedResidual": 1.7262331607775133e-8,
+    "largestIntegrand": 1.0308179429332897e-7,
+    "realTerminalDefect": {
+      "angles": 8192,
+      "cutoff": 1536,
+      "averagingOrder": 6144,
+      "strip": "0",
+      "outer": ".04",
+      "compositionAbsoluteBound": 4.7095147443015275,
+      "omittedFourierTail": 4.788266953039729e-25,
+      "sampledBoundaryL1Upper": 1.6291261501527832e-11,
+      "sampledBoundaryInfinityLower": 1.6291261501527832e-11,
+      "samplePeak": 4069,
+      "fullEvenDefect": 2.7152102502547668e-11
+    },
+    "lowerLabelDerivative": 0.8629044656861331,
+    "uniformTrueEvenDefect": 1.9656072285548595e-8,
+    "physicalConstantHalfWidth": 3.420299712865952e-8,
+    "peakCells": [
+      {
+        "lo": 0.7087361430829795,
+        "hi": 0.7090775562959132,
+        "squareError": 1.2356135703839446e-11,
+        "value": 1.0308179429332897e-7
+      },
+      {
+        "lo": 0.7101017959347142,
+        "hi": 0.710444163551664,
+        "squareError": 1.2374814968189686e-11,
+        "value": 1.0307606301987422e-7
+      },
+      {
+        "lo": 0.7073742515908884,
+        "hi": 0.7077147244639113,
+        "squareError": 1.2337287708452186e-11,
+        "value": 1.029883404287325e-7
+      },
+      {
+        "lo": 0.7114712664025132,
+        "hi": 0.7118146027726007,
+        "squareError": 1.2392921107740226e-11,
+        "value": 1.0297073393809219e-7
+      },
+      {
+        "lo": 0.7060160663091302,
+        "hi": 0.7063556126295697,
+        "squareError": 1.2318001139642521e-11,
+        "value": 1.0279652494639097e-7
+      }
+    ],
+    "physicalAlpha1693Bracket": false,
+    "cells": 14359,
+    "splits": 10686,
+    "maxDepth": 6,
+    "above": 13105,
+    "seconds": 7594.987
+  },
+  "complete": true
 }
