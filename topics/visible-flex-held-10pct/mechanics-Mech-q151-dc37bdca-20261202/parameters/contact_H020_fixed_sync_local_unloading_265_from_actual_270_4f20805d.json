@@ -1,0 +1,29 @@
+{
+  "producer": [
+    "scripts/contact_H020_fixed_270_H040_soft_115_same_fine_penalty_4f20805d.py",
+    "d020b2ac4791a861b3d2d7a1062df9f7459c3ff76cd61dc93dfe48dfc2451b52"
+  ],
+  "original_plan": [
+    "parameters/contact_H020_fixed_sync_270_actual632_measured_penalty256_4f20805d.json",
+    "880b7cd5da6b6da98116e1bb80d400d330a4714bf3cc3f34574290e4430e7bfa"
+  ],
+  "fine_270": [
+    "results/contact_H020_fixed_sync_out270_actual632_penalty256_received_4f20805d.json",
+    "04efc5e27961688643f935baa0989604ff22419c6482126f80518e6e4257d00d"
+  ],
+  "coarse_cycle_sha256": "6fb194289e0cf861b71882aa1d7751cec4190d413b470e8500f22a27d0ce464e",
+  "weight_source": [
+    "parameters/contact_H020_soft_sync65_actual_38_quadrature_weights_4f20805d.json",
+    "b8fbba6b72717219a13316a697a147dad7e2dd1b6540aa133085919251dcc7ea"
+  ],
+  "archive": {
+    "run_id": 47494052375,
+    "source_commit": "742f67f0c388e9f28975c021c4f5cfa6ee6efbfe",
+    "archive_id": 15924878281,
+    "archive_bytes": 5314124,
+    "archive_sha256": "68f7e86a51b57e564614d79dc57feaadd52353ece2d57bd60d971b9c7e48765b",
+    "archive_name": "q151-extension-47494052375-1-contact-H020-fixed-sync-out270-632-penalty256-registered-38-weights"
+  },
+  "solver_sha256": "5835d72eb68a49a6ab0fa5067a0e43bd1b1efc11f07729a998ea988210a63b78",
+  "target_degree": 265
+}
