@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "268: accept the actual affine 60-degree M11 critical thickness; check two real H060 held half steps and complete the original a30 saddle section from its last four source blocks.",
+  "purpose": "269: accept 525 actual hand controls, the H010 zero endpoint and saved-force diagnosis; continue actual H040 and five H010 peak states, and read the completed original hand and fold archives.",
   "jobs": [
     {
-      "name": "contact-H060-soft-sync-85-to-90-two-real-half-steps",
-      "script": "contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.py",
+      "name": "contact-H040-fixed-free-from-actual-95-and-unfinished-100",
+      "script": "contact_H040_fixed_free_unfinished_actual_100_from_measured_95_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
+        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,18 +25,42 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H060_soft_sync_244_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_free_unfinished_actual_100_from_measured_95_4f20805d.json",
         "--resume-sha256",
-        "e8d8b13b2465b896679b30e7c33fac868831a474c5968d46bb8335c1315f5d27",
-        "--segment",
-        "{task}/parameters/contact_H060_soft_sync_actual85_to90_two_half_steps_4f20805d.json",
-        "--segment-sha256",
-        "d290eeef6ae1dcfbccf1a124096eae4cf22c5ecd292115649d45a036e8c4d603"
+        "f226df9f134329bd921d2e753f7cb83fb4b9f92bb09f1fe8a606ee3efba11fdc"
       ]
     },
     {
-      "name": "a30-K81-M11-saddle-after-552-G5-blocks-at-original-third-field",
-      "script": "fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.py",
+      "name": "read-H020-two-free-yaw-248-actual-paths-and-numerical-stops",
+      "script": "read_H020_fixed_and_soft_free_actual_248_held_fields_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_fixed_and_soft_free_actual_248_held_fields_4f20805d.json",
+        "--plan-sha256",
+        "dfc7f625954e51bfa91d8f41200d4036aced91308aded10fc99b11e5a5b15709",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives",
+      "script": "read_a30_K81_M11_fold_and_a90_M13_second_positive_wall_from_own_sources_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--registration",
+        "parameters/read_a30_K81_M11_fold_and_a90_M13_second_positive_wall_from_own_sources_4f20805d.json",
+        "--sha256",
+        "57d7df3b0997fafc8e8efbd7b83959e6c4676ca0635507f558fb222c7443fe93"
+      ]
+    },
+    {
+      "name": "H010-45-degree-actual-peak-and-full-controls-with-longer-source-CG",
+      "script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -44,12 +68,34 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a30_K81_M11_saddle_from_actual_stationary_G3_and_552_G5_blocks_4f20805d.json",
-        "--request-sha",
-        "4febc91fe1d99c3da6ff1b63a21e644d86c36e1b20f2ebef72d53ba5986e7198",
+        "--plan",
+        "parameters/H010_fixed45_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+        "--plan-sha",
+        "21dda01e655b6e54e4a81e05b0e87c96a30419f6780a0d0e3910ce645f287542",
+        "--max-steps",
+        "80",
         "--minutes",
-        "265"
+        "268"
+      ]
+    },
+    {
+      "name": "H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG",
+      "script": "amplitude_H010_fixed_peak_fields_from_measured_gradients_with_longer_krylov_search_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed60_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+        "--plan-sha",
+        "94af4bb2ede1ec04860ceee830ce6f8eb255eb9b85e0cdee9acfe4df27bcac40",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "268"
       ]
     }
   ]

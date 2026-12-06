@@ -1,0 +1,50 @@
+{
+  "a30": {
+    "run_id": 47619107750,
+    "job_id": 145987106789,
+    "source_commit": "e6c5022cff4f51d9b2103a9f0f436c67f5d9fb71",
+    "case": "a30-M11-coupled-fold-from-its-two-measured-M9-fields",
+    "archive_name": "q151-extension-47619107750-1-a30-M11-coupled-fold-from-its-two-measured-M9-fields",
+    "producer_entry": [
+      "scripts/fold_K81_and_affine60_coupled_M11_centers_from_actual_M9_fields_4f20805d.py",
+      "f7cbd15d5851be5496084e2a80e15c6378b273f46a3407bc523fb869d26c0c29"
+    ],
+    "producer_request": [
+      "parameters/fold_a30_M11_local_coupled_fold_from_its_two_measured_M9_centers_4f20805d.json",
+      "1f4bb0e712fe7a94286cf9d6ca7d7b908af7b9542be18c0da707183071731d07"
+    ],
+    "producer_job": [
+      "parameters/fold_a30_M11_local_coupled_fold_from_its_two_measured_M9_centers_4f20805d_job.json",
+      "594d9f5162aaec671c4aca6b543da86b13df75200c4aa243ba7e32e342b89943"
+    ],
+    "archive_id": 15984256536,
+    "archive_bytes": 2712499924,
+    "archive_sha256": "f43b61e2e39583bf7eb9b1fa4e506a433ce1206d5c60de0ffe7c67fee8ab5b5d"
+  },
+  "a90": {
+    "run_id": 47617995786,
+    "job_id": 145982466304,
+    "source_commit": "cc72dee2057b2845df6b0698b5e47f563696c5a2",
+    "case": "a90-M13-second-positive-wall-from-actual-minimum-and-saddle",
+    "archive_name": "q151-extension-47617995786-1-a90-M13-second-positive-wall-from-actual-minimum-and-saddle",
+    "producer_entry": [
+      "scripts/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.py",
+      "413fdbf234ce422db562e63327d009f0b4d886ddb0e07e31bb84c85c0b758305"
+    ],
+    "producer_request": [
+      "parameters/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d.json",
+      "6df52ade0d78d1f7c4d2b932e4769fc1600077afa11301832385dad0d213d45d"
+    ],
+    "producer_job": [
+      "parameters/fold_a90_M13_second_thickness_from_two_measured_roots_4f20805d_job.json",
+      "fd3214db7a4ef9dea5f2d32dec2bcb12d851ebc2ecc8faa1bda5533bcc45877d"
+    ],
+    "archive_id": 15983239117,
+    "archive_bytes": 3951810609,
+    "archive_sha256": "b4c5bc7aeb1178b281180d4e2a4813488c5c0cda8afdc4c0c6ae76d14fbe43d6"
+  },
+  "readers": {
+    "a30": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a",
+    "a90": "11860f4d4d27b6ff6faebf0d0b3c336e89e44f3b13f3b44be9a8168843a603b4"
+  }
+}

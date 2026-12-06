@@ -1,0 +1,81 @@
+{
+  "source_commit": "cc72dee2057b2845df6b0698b5e47f563696c5a2",
+  "published_loads": [
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_385_controls_4f20805d.json",
+    "4683981e3c0e65f9072ce313008d2b4af172940ddde62c403bb489710864f5eb"
+  ],
+  "operators": {
+    "scripts/read_compact_H080_and_H060_completed_path_receipts_from_256_4f20805d.py": "c090418b785dfe9e538a229ff9e56c7f9e39d5c2fc6410c3026cb0aa3b60d1e1",
+    "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+    "scripts/read_H080_soft_sync_actual_246_outgoing_and_returning_held_states_4f20805d.py": "45461606c0dfa513cb0382113f353f5239daf6f2fe760997557d1ca8109f926b",
+    "scripts/read_ten_actual_grip_prefixes_from_registered_fields_4f20805d.py": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+    "scripts/read_H020_H060_H080_registered_grip_paths_from_244_actual_archives_4f20805d.py": "f7403a92089da6b4aa22d68763dbb8368ba086f5acffbe76171c48e8324071de",
+    "scripts/contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py": "9d17b7a4f91e60976af4fad44c01ddf5c67c9bdbfa42051f92650b23f733332e"
+  },
+  "cases": [
+    {
+      "key": "H020_fixed_free",
+      "job": "contact-H020-fixed-free-from-signed-233-controls-to-first-return",
+      "producer": [
+        "scripts/contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
+        "9d17b7a4f91e60976af4fad44c01ddf5c67c9bdbfa42051f92650b23f733332e"
+      ],
+      "producer_request": [
+        "parameters/contact_H020_fixed_free_233_actual_first_return_4f20805d.json",
+        "561a5abd0c5161cdb34080be8eb9c8a85fd2fa4db5503d0cd8d8a9a955d5e6fb"
+      ],
+      "registration": [
+        "parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395"
+      ],
+      "producer_job": [
+        "parameters/contact_H020_fixed_free_233_actual_first_return_4f20805d_job.json",
+        "bb6e921ab42ae1a3c5a7a0ae8cdd8771ecd3dd287d4e6a5ab05203275121a9dc"
+      ],
+      "archive": {
+        "run_id": 47617995786,
+        "job_id": 145982466277,
+        "source_commit": "cc72dee2057b2845df6b0698b5e47f563696c5a2",
+        "archive_id": 15984450831,
+        "archive_name": "q151-extension-47617995786-1-contact-H020-fixed-free-from-signed-233-controls-to-first-return",
+        "archive_bytes": 3683150,
+        "archive_sha256": "facee5c951a4c40cc2fc22c664c5f973cde4d6091d70313ebe77d0467e051dab"
+      }
+    },
+    {
+      "key": "H020_soft_free",
+      "job": "contact-H020-soft-free-from-signed-233-controls-to-first-return",
+      "producer": [
+        "scripts/contact_H020_free_H080_fixed_sync_from_signed_sequential_material_fields_4f20805d.py",
+        "9d17b7a4f91e60976af4fad44c01ddf5c67c9bdbfa42051f92650b23f733332e"
+      ],
+      "producer_request": [
+        "parameters/contact_H020_soft_free_233_signed_actual_first_return_4f20805d.json",
+        "a7f5322618fc4cf53bde98072c841c03d806e66f0221b91d0a622e427fc6b065"
+      ],
+      "registration": [
+        "parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51"
+      ],
+      "producer_job": [
+        "parameters/contact_H020_soft_free_233_signed_actual_first_return_4f20805d_job.json",
+        "097e79cb29b6b592817efc4f725124edbee975e4ac9a5c53ee3442b5a980a79e"
+      ],
+      "archive": {
+        "run_id": 47617995786,
+        "job_id": 145982466299,
+        "source_commit": "cc72dee2057b2845df6b0698b5e47f563696c5a2",
+        "archive_id": 15983864401,
+        "archive_name": "q151-extension-47617995786-1-contact-H020-soft-free-from-signed-233-controls-to-first-return",
+        "archive_bytes": 3769497,
+        "archive_sha256": "9f14bd3c6910adfe95bf7d4c49400fcec71d3ec3622441ed8c31552f0f624646"
+      }
+    }
+  ],
+  "original_batch_job_list": {
+    "publication": "cc72dee2057b2845df6b0698b5e47f563696c5a2",
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 3303,
+    "sha256": "bc2f98b589e7f7619ec1843d1b26737ea0d2f028b7945e22516d2ad385511cb0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "archive": {
+    "run_id": 47639919658,
+    "job_id": 146052648328,
+    "source_commit": "16509b364ca97ad3262cab9875e2bd76852d5133",
+    "archive_id": 15983663469,
+    "archive_name": "q151-extension-47639919658-1-read-H040-fixed-free-246-actual-held-path-and-stop",
+    "archive_sha256": "740424fe29cfbc94a61b55cfb06a3c9d1b2d2515e5ac1c38e632a73d82cd7907",
+    "archive_bytes": 7811
+  },
+  "case": "read-H040-fixed-free-246-actual-held-path-and-stop",
+  "reader_source": "16509b364ca97ad3262cab9875e2bd76852d5133",
+  "inputs": {
+    "manifest": {
+      "publication": "28fbf1dfcf2d194aa84acc140a7687ec8f8d1467",
+      "path": "results/runs/47639919658/extension-1-read-H040-fixed-free-246-actual-held-path-and-stop/run.json",
+      "bytes": 2305,
+      "sha256": "93dbd45a54abc5749e9a3c840e1020d2542ea9ed87626c7a4f1928f5664fbea1"
+    },
+    "counts": {
+      "publication": "28fbf1dfcf2d194aa84acc140a7687ec8f8d1467",
+      "path": "results/runs/47639919658/extension-1-read-H040-fixed-free-246-actual-held-path-and-stop/output/measured_grip_counts_and_stops.json",
+      "bytes": 899,
+      "sha256": "d16b9613e4d033beeb2ff7bf9e06476f19d91ed9b119248d5ca5fe3885dbd6d2"
+    },
+    "prior": {
+      "publication": "16509b364ca97ad3262cab9875e2bd76852d5133",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_522_controls_4f20805d.json",
+      "bytes": 37662,
+      "sha256": "1462f5013970165b619425989d4b080ccde74a6777f03c5f94c9901df4401e1c"
+    },
+    "registration": {
+      "publication": "16509b364ca97ad3262cab9875e2bd76852d5133",
+      "path": "parameters/read_H040_fixed_free_actual_246_grip_fields_and_current_candidate_4f20805d.json",
+      "bytes": 2824,
+      "sha256": "03241961132db2d6b124374e5c19ad70d25cd08415bd36a3291f02ce748ed992"
+    },
+    "H040_fixed_free": {
+      "publication": "28fbf1dfcf2d194aa84acc140a7687ec8f8d1467",
+      "path": "results/runs/47639919658/extension-1-read-H040-fixed-free-246-actual-held-path-and-stop/output/H040_fixed_free_signed_path.json",
+      "bytes": 11639,
+      "sha256": "ea60c1e5b69f22deccff3a0547ae6b2b61ee38178e225e1a0f59ae2dae294620"
+    }
+  }
+}
