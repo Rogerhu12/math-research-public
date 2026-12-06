@@ -45,7 +45,7 @@ function cliGate(z,l,r,rev,need2){const w=sub(r,l);if(z[1]<=l[0])return rev?[one
  if(need2){const y=sub(one,x),h=add(div(one,sq(x)),div(one,sq(y))),hp=mul(two,sub(div(one,mul(y,sq(y))),div(one,mul(x,sq(x)))));dd=add(div(mul(mul(d,sub(one,mul(two,v))),h),w),div(mul(mul(v,sub(one,v)),hp),sq(w)));}
  return rev?[sub(one,v),neg(d),neg(dd)]:[v,d,dd];}
 
-export function measureSlopeDerivative(data,depthLimit=12){
+export function measureSlopeDerivative(data,depthLimit=5){
  if(!Number.isInteger(depthLimit)||depthLimit<0||depthLimit>24)throw Error("invalid curvature refinement depth");
  const L=chartJets(data.amplitude.minus),H=chartJets(data.amplitude.plus),starts=[I('.015625'),I('.0625'),I(2),I('2.125')],m=I(16384),nodes=[...starts.map(x=>x[0])];
  for(const a of [L,H])for(const p of a.pieces)for(const x of [p.l,p.h])for(const e of x)if(e>starts[0][0]&&e<starts[3][0])nodes.push(e);
