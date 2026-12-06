@@ -80,6 +80,38 @@ def iteration_alias_records(task, registry):
         raise ValueError("Incomplete archived iteration groups")
     return records
 
+def check_k17_manifest_outputs(task, root, relative, records, manifests):
+    """Check every restored K17 result against its immutable producer manifest."""
+    indexed = {info["path"]: info for info in manifests}
+    original_hashes = {item["git_blob"]: item["sha256"] for _, item, member in records if member == "run.json"}
+    outputs = {}
+    for _, item, member in records:
+        if member != "completed_k17_free_export":
+            continue
+        name = item["manifest_path"]
+        if name not in outputs:
+            info = indexed[name]
+            local = task / name
+            raw = local.read_bytes() if local.is_file() and not local.is_symlink() else b""
+            def matches_manifest(data):
+                oid = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+                return len(data) == info["bytes"] and oid == info["git_blob"]
+            if not matches_manifest(raw):
+                donor = info["publication"]
+                if subprocess.run(["git", "cat-file", "-e", donor + "^{commit}"], cwd=root,
+                                  stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode:
+                    git_transfer(root, "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", donor)
+                raw = git(root, "show", donor + ":" + relative + "/" + name)
+            manifest_sha = original_hashes.get(info["git_blob"])
+            if not matches_manifest(raw) or (manifest_sha and hashlib.sha256(raw).hexdigest() != manifest_sha):
+                raise ValueError("Changed K17 producer manifest: " + name)
+            outputs[name] = json.loads(raw)["outputs"]
+        entry = outputs[name][item["original_member"]]
+        if (entry["bytes"] != item["bytes"] or len(entry["sha256"]) != 64 or
+                hashlib.sha256((task / item["path"]).read_bytes()).hexdigest() != entry["sha256"]):
+            raise ValueError("Restored K17 result differs from its original manifest: " + item["path"])
+
+
 def main():
     task = Path(__file__).resolve().parents[1]
     receipts = task / "results" / "source_receipts"
@@ -109,6 +141,9 @@ def main():
                   "q151-exact-git-finished-source-timing-and-cache-reports-v1", "closed_source_statistics"),)
     catalogs += (("archived_coarse_free_and_held_readbacks_4f20805d.json",
                   "q151-original-git-coarse-readbacks-v1", "coarse_compressed_readback"),)
+    catalogs += (("archived_original_K17_fixed_amplitude_and_angle_paths_4f20805d.json",
+                  "q151-registered-early-K17-free-path-exports-v1", "completed_k17_free_export"),)
+    k17_manifests = []
     search_names = ("corrector_resume_cache_use.json", "material_increment_predictor.json",
                     "material_increment_preserved_source.json")
     records = []
@@ -122,6 +157,10 @@ def main():
         data = json.loads(body)
         if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
             raise ValueError("Different recovery schema or owner")
+        if member == "completed_k17_free_export":
+            if hashlib.sha256(body).hexdigest() != "97572ef537a657328c31e883d8622b9019b4f7ebd334b19dd8897e329de2c82e":
+                raise ValueError("Changed registered K17 path exports")
+            k17_manifests = data["original_manifests"]
         for item in data["files"]:
             if member in ("run.json", "path_summary.json"):
                 source = item["source_commit"]
@@ -169,6 +208,13 @@ def main():
                              ("47601112973", "extension-2-rules-refresh"),
                              ("47604181157", "extension-1-read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks")))
             matches = ((measured_case and (cache or timing or material_calls)) or transport) and item.get("git_mode") == "100644"
+        if member == "completed_k17_free_export":
+            parts = name.parts
+            matches = (len(parts) == 6 and parts[:3] == ("results", "runs", "46931697963")
+                       and parts[3].startswith("extension-1-free-all-") and parts[3].endswith("-K17")
+                       and parts[4] == "output" and item.get("git_mode") == "100644"
+                       and name.name == item["original_member"]
+                       and item["manifest_path"] == "/".join(parts[:4]) + "/run.json")
         if member == "coarse_compressed_readback":
             from archive_retired_coarse_readbacks_4f20805d import permitted
             parts = name.parts
@@ -385,6 +431,16 @@ def main():
                 raise ValueError("Changed original regular file mode: " + item["path"])
             raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+        if member == "completed_k17_free_export":
+            pointer = item["pointer"]
+            if len(raw) == pointer["bytes"] and blob == pointer["git_blob"] and hashlib.sha256(raw).hexdigest() == pointer["sha256"]:
+                return False
+            if len(raw) != item["bytes"] or blob != item["git_blob"]:
+                raise ValueError("Changed original K17 payload or location record: " + item["path"])
+            if "sha256" in item and hashlib.sha256(raw).hexdigest() != item["sha256"]:
+                raise ValueError("Changed original K17 cycle SHA-256: " + item["path"])
+            # The producer member SHA is checked for every existing or restored result before sealing.
+            return True
         if len(raw) != item["bytes"] or hashlib.sha256(raw).hexdigest() != item["sha256"] or blob != item["git_blob"]:
             raise ValueError("Existing local body differs from the archived original: " + item["path"])
         return True
@@ -450,7 +506,8 @@ def main():
         restored_held_spectra += sum(member in ("retired_held_spectrum", "earlier_positive_spectrum") for _, member in items)
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
         restored_readbacks += sum(member == "coarse_compressed_readback" for _, member in items)
-        restored_old_output_records += sum(member == "completed_output_record" for _, member in items)
+        restored_old_output_records += sum(member in ("completed_output_record", "completed_k17_free_export") for _, member in items)
+    check_k17_manifest_outputs(task, root, relative, records, k17_manifests)
     record_prefetch_complete(blob_prefetch, len(records), len(sources), len(missing))
     print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_readbacks - restored_progress - restored_links - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra - restored_old_output_records,
                           restored_old_output_records=restored_old_output_records,
