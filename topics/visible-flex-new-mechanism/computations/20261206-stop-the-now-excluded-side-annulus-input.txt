@@ -1,0 +1,4 @@
+2026-12-06 14:07 UTC / Astra-new-mechanism-4fe8b2c7-20261202
+Stop only run47657984304, head41832b5ad08de574efdf7415f2329f2eaf0d707b.
+The actual inner parallel surface and its filled disk force D0>10.99 for both literal separating circles, even though their open-piece tests passed.
+Keep returned job logs and any completed intermediate fields; continue with different inputs under the new gate.
