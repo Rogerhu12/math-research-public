@@ -1,0 +1,26 @@
+{
+  "cases": {
+    "cylinder": "hard-cap-pair-6.npz",
+    "plane": "hard-cap-pair-7.npz"
+  },
+  "artifact": [
+    15964050367,
+    "81621bb778e886b5b98c5ba3d31a10800b7f4426f9273707f08b63365ae4449d"
+  ],
+  "lengths": [
+    5.7,
+    7.1,
+    8.4
+  ],
+  "number_seeds": 64,
+  "modes": 3,
+  "interior": 7,
+  "iterations": 11,
+  "trust": 0.75,
+  "terminal_width": 10.3,
+  "sources": {
+    "scripts/r940_screen_true_long_axisymmetric_polar_handles_inside_fixed_rounded_shells_for_both_thickness_and_large_rigid_invariant_marked_motion.py": "bc3601d2d6b97b136008a97bd981e01119b66f2a",
+    "scripts/r940_join_the_two_complete_tilted_handle_caps_to_the_fixed_lower_shell_by_actual_cartesian_annuli_in_their_corotating_coordinates.py": "ed1ec909f580eba0f28d62aa10a03559920f7d5d",
+    "scripts/r940_co_design_three_actual_handle_bridges_and_read_their_shared_induced_metric_the_complete_tilted_collars_and_a_broad_terminal_silhouette.py": "b25c1336a192140e65b6555ea1513e5367a71c2a"
+  }
+}
