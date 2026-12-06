@@ -336,8 +336,12 @@
 
 - [R505. 整邻域真实一脚 twist 与物理相位射击](results/R505-a-uniform-one-foot-twist-and-robust-physical-phase-shooting.md)：真实c列每脚 .2219977<|∂c f|<11.224，完整circle-return在irrational目标处严格单调；真实odd-label全实缺陷<5.64e−9足以用c±1e−8锁相位。实际全脚门和完整求解仍待。
 
-- [R506. 最终连续场的完整 Green、有符号源与复系数证书](results/R506-the-completed-continuous-green-signed-source-and-complex-coefficient-certificate.md)：11906闭径片、全角尾及两真帽；µ<.296645195，整个规定邻域Green能量<.230704292，正确signed KW配对>1.018574805；j0..7全径/两帽弱源<6.661697566e−11；整物理复.017的ReD>.1005324265，全环|K|<2.476491223。无点态Green梯度正下界、无闭零。
+- [R506. 最终连续场的完整 Green、有符号源与复系数证书](results/R506-the-completed-continuous-green-signed-source-and-complex-coefficient-certificate.md)：11906闭径片、全角尾及两真帽；µ<.296645195，整个规定邻域Green能量<.230704292，正确signed KW配对>1.018574805；j0..7全径/两帽弱源<6.661697566e−11，完整j>7体源<8.558237e−13；整物理复.017的ReD>.1005324265，全环|K|<2.476491223。无点态Green梯度正下界、无闭零。
 
 - [R507. 在精确 Gauss 均值水平集上的真实相位列](results/R507-a-signed-phase-column-on-the-exact-annular-gauss-mean-level.md)：近北turn窄列沿mean=0保持逐脚∂νf>.0001700305，实缺陷门8.6028e−9；另有严格南正域列对所有c±1e−8精确消mean，整个负带/两turn/两脚逐点不变，实际metric三费<6.286e−8/2.227e−7/2.102e−6。c=0新mean零近解完整残差<4.113e−9；全Gauss、phase和两帽匹配仍待。
 
 - [R508. 真两根间临界迹 Cauchy 图与全双端散射](results/R508-the-full-middle-scattering-on-critical-traces-and-both-polar-reflection-errors.md)：真中央H^{1/3}⊕H^{-1/3} Cauchy同构及同阻抗完整双端幺正；全角两帽反射联合误<.000893。明确保留非交换角算子、critical Galerkin极限和全角谱；同一归一化下的闭回返gap及o(1/j)高频价尚待。
+
+- [R509. 真实锁定回返上的有效解析奇标签](results/R509-effective-analytic-odd-labels-on-the-physically-locked-threefold-return.md)：同一真实rotation、真complex input clock及full complex defect为前提，r=.0006的完整sup门≤1.549e−9；目标α1693全部小分母以四步定向有限头加真无限尾和后续全j Rüssmann估计处理，输出真odd labels于r/9。实际物理脚的三项前提仍在验证。
+
+- [R510. 自伴 Newton 方向的真实环域弱余项](results/R510-a-material-weak-remainder-for-the-annular-self-adjoint-newton-step.md)：同一material H¹dual、weighted C²方向ε，fixed/joint radial二次费43.743/777.747，旧F费91.273/248.956，δκ费556.546，真实新权重重置明确；弱积分只移一次角导，不出现Fθ或h三阶。两帽DN、phase与映到该jet范数的全逆仍另付。
