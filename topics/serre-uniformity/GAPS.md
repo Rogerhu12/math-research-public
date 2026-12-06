@@ -39,6 +39,8 @@ R1946/R1949 的辅助非 CM 三次商水平随原 $j$ 变化；R1953/R1955/R1956
 
 ## 4. 低权严格槽与原浅三次析取：不同角色之间仍缺桥
 
+- **R2015：两真伴随的精确二下降及同时有限Sha**：[R2015](results/R2015-exact-two-descent-for-the-five-and-seven-companions-and-simultaneous-finite-sha.md)：原两低曲线的二Selmer维数分别为 $1+\eta_{5,p},1+\eta_{14,p}$，两符号来自固定正单位 $1-4\sqrt[3]5+2\sqrt[3]{25}$、$1+2\sqrt[3]{14}-\sqrt[3]{196}$。各自负号给实际解析秩零及全Sha有限。在每个11/23模24进程内，旧 $\epsilon_p=+$ 且两新号都负的相对密度准确1/8；若原负高中央零，两条不同曲线的有限Sha分别含 $(\mathbf Z/5)^2,(\mathbf Z/7)^2$。精确二处Kummer和三个S4域的交已付；没有声称两个Sha独立或必有一者消失。
+
 - **R2014：原负权四的精确七进伴随与十二次普通类群**：[R2014](results/R2014-exact-ell-seven-companion-and-degree-twelve-ordinary-class-group.md)：全 $p>37,p11\bmod12$ 的原高模七有限Selmer恰为 $B_p:y^2=x^3+4\cdot7^5p^3$ 的七Selmer。六次互反的符号是 $-7$；真普通形式盘深5选出 $\omega^2$ 有限线，区别于E49的另一线。原负零迫低维至少二与49整除。令 $J_p=\mathbf Q(s,Z,Y)$，$s^2=-3,Z^3=7(1+3s),Y^2=-p(3+2s)$；其普通类上 $\gamma:(Z,Y)\mapsto(\omega^2Z,-Y)$、$\gamma=3$ 字符维数 $b$ 精确给低维 $2\lceil b/2\rceil$，$b=0$ 等价低七单位并排负零。固定底域次数六；实际指定块仍未全族消去。
 
 - **R2013：原负权四的精确五进椭圆伴随与普通类块**：[R2013](results/R2013-exact-ell-five-companion-and-the-original-ordinary-class-group-block.md)：对每个 $p>37,p11\bmod12$，原高格的约化有限Selmer恰为 $E_{625}^{(-p)}$ 的完整五Selmer；五处深9的真有限线区别于另一同余实现 $E_{20}$ 的深21线。原负零迫低Selmer维至少二及实周期低中央数被25整除。真实点域 $D_p/\mathbf Q$ 次数24，在固定 $U=\mathbf Q(\sqrt[3]2,\sqrt5)$ 上循环四次；普通类群上指定 $a=2,H=1$ 块的维数 $b_p$ 精确给低Selmer维 $2\lceil b_p/2\rceil$，$b_p=0$ 等价低中央五单位并排原负零。坏素理想在真惯性块自动杀掉；尚未证明全族此块为零。
