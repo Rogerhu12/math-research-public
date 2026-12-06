@@ -145,10 +145,10 @@ def run(j,cfg,src,out,M,cloud,emit):
         for a in (len(D)-2,len(D)-1):
             current=fit.wavelengths(v[a]['W'],D[a]['reference_G'])
             ids=fit.choose(current,160,80)
-            e,grad=covectors.metric_control_rows(d0[a][:,ids],v[a]['W'][:,ids],D[a]['reference_G'][ids],stages,outer,full.height,coords)
+            e,grad,rays=covectors.metric_control_rows(d0[a][:,ids],v[a]['W'][:,ids],D[a]['reference_G'][ids],stages,outer,full.height,coords)
             b=float(abs(e).max())+.000025
             arr=grad.reshape(-1,L.count);limits.extend((arr,-arr));rhs.extend((b-e.ravel(),b+e.ravel()))
-            metric_tests.append((a,ids,grad))
+            metric_tests.append((a,ids,grad,rays))
         if step==0:
             # Test one genuine full coefficient direction, holding the actual
             # initial reference and both independently assembled area rules fixed.
@@ -161,15 +161,20 @@ def run(j,cfg,src,out,M,cloud,emit):
                 test=[[(f,c+alpha*change[(k,i)] if (k,i) in change else c,b) for i,(f,c,b) in enumerate(st)]
                       for k,st in enumerate(stages)]
                 area_here=area_read(mapping(U[:,area_ids],test))
-                metrics=[fit.wavelengths(mapping(d0[a][:,ids],test),D[a]['reference_G'][ids]) for a,ids,_ in metric_tests]
+                metrics=[]
+                for a,ids,grad,rays in metric_tests:
+                    V=mapping(d0[a][:,ids],test)[1:3].transpose(1,0,2)
+                    ref=np.linalg.cholesky(D[a]['reference_G'][ids]);Uproj=np.linalg.solve(ref,V)
+                    fixed=rays.transpose(0,2,1)@Uproj
+                    metrics.append(np.sum(fixed*fixed,axis=2)-1.)
                 num.append((np.array(area_here),metrics))
             predicted=A@direction;actual=(num[1][0]-num[0][0])/(2*mu)
             err=float(np.max(abs(predicted-actual)/(1+abs(predicted))))
             merr=[]
-            for a,(_,_,grad) in enumerate(metric_tests):
+            for a,(_,_,grad,_) in enumerate(metric_tests):
                 predicted_m=grad@direction;actual_m=(num[1][1][a]-num[0][1][a])/(2*mu)
                 merr.append(float(np.max(abs(actual_m-predicted_m)/(1+abs(predicted_m)))))
-            emit('physical_cotangent_check',index=j,area_error=err,metric_errors=merr,material_points=[len(ids) for _,ids,_ in metric_tests],
+            emit('physical_cotangent_check',index=j,area_error=err,metric_errors=merr,material_points=[len(ids) for _,ids,_,_ in metric_tests],
                  actual_quadrature_nodes=len(area_ids),area_covectors=A.tolist())
             if max(err,*merr)>4e-5:raise ArithmeticError(('The measured area or metric covector missed a true graph directional derivative',err,merr))
         proposal=L.proposal(cfg['radius'],trust=.24,extra_constraints=(np.vstack(limits),np.concatenate(rhs)))
