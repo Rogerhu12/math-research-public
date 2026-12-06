@@ -1,0 +1,35 @@
+{
+  "reference": "retained/d180-phase0-whole-upper.npz",
+  "cases": [
+    {
+      "tag": "zero64",
+      "folder": "saved/zero64",
+      "artifact": 16005973160,
+      "sha256": "871082a9a2c44e5e802c0255988b4de22140365014db2ab4b83f2a3a3719739a"
+    },
+    {
+      "tag": "phase025-64",
+      "folder": "saved/phase025-64",
+      "artifact": 16006780524,
+      "sha256": "bc39ec60771a8008f06ea18e9b88f3d701c81a5a118390024172cd1e6ef4d6a5"
+    },
+    {
+      "tag": "phase025-128",
+      "folder": "saved/phase025-128",
+      "artifact": 16005964785,
+      "sha256": "423c097be4501bada92038fb422979078683522726ef9c225e53b87a05145108"
+    },
+    {
+      "tag": "phase10-64",
+      "folder": "saved/phase10-64",
+      "artifact": 16006123906,
+      "sha256": "44ec0c5b87f759ec5c472f17ac910beda45fdd7fe6a1d6a81f65d8822a8e1385"
+    },
+    {
+      "tag": "phase10-128",
+      "folder": "saved/phase10-128",
+      "artifact": 16006830550,
+      "sha256": "9266d66fa7b9f98760159aa89f8ae7b9c39ec28b21713d533acd0c20f5b41abe"
+    }
+  ]
+}
