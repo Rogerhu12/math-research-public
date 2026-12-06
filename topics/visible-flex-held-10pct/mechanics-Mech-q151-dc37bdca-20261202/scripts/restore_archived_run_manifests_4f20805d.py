@@ -186,6 +186,8 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_identical_registered_source_copies_287_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_five_completed_registered_reference_copies_290_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_transport_and_publication_reports_288_02_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_transport_and_publication_reports_288_01_4f20805d.json",
@@ -246,6 +248,7 @@ def main():
                 "archived_identical_registered_source_copies_270_03_4f20805d.json": "56c9db9886767d2125938e34f40b40ff461f26b377fac3db4dad643d237fdd59",
                 "archived_identical_registered_source_copies_284_01_4f20805d.json": "c0e074268536daf89c985dbdbadb1cd74bf17018ede1590aa7a14f5b615f6ffa",
                 "archived_identical_registered_source_copies_284_02_4f20805d.json": "fb21021375a14dbfef2a01a3b61fdbd861659797216f57aa48618a17dedb3c39",
+                "archived_five_completed_registered_reference_copies_290_4f20805d.json": "9c2ec10cd3317eabfcb85d86a56091ad584f13b46ef77212aaa687e410e8c7c5",
                 "archived_identical_registered_source_copies_287_4f20805d.json": "a393dddcbff1425e502c7e1ca23f561d13052bae9471eb7a38cf76f607a7c616",
                 "archived_completed_transport_and_publication_reports_288_02_4f20805d.json": "5d19f2b062ae7135b00ba09a3438aa1f670b49c8e576bc275ce66c9c4c5d3763",
                 "archived_completed_transport_and_publication_reports_288_01_4f20805d.json": "56796d20c835e14a4ba15853ab6d8c299651cab595f8b104429943255a59a593",
