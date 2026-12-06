@@ -1,0 +1,14 @@
+{
+  "source_git_blob": "3478f2628eab4f3ae94934dfd6cc24d00ae78dfb",
+  "core_parent_git_blob": "ae0da66be45ad95c9b4bed389268fc8812b9b258",
+  "new_fan_radii": [
+    0.51,
+    0.52,
+    0.53
+  ],
+  "first_radial": 25,
+  "first_angles": 113,
+  "held_radial": 57,
+  "held_angles": 251,
+  "scope": "Actual changed free surface; do not transfer the earlier complete R-parallel-solid proof across the hard-disk focal value."
+}
