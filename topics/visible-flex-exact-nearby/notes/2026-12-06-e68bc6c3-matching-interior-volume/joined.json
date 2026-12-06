@@ -1,0 +1,55 @@
+{
+  "source": "e7706461af58af7a9c4e8e61cbb22f0f9718cb26",
+  "run": 47619617723,
+  "job": 145987501555,
+  "priorJob": 145973995876,
+  "rootSHA256": "97a91c28a30cb4074b43f9a9d8536b5803954a4129b6578f28e53d32ce1606de",
+  "innerBeforeRepairSHA256": "2488e4edb53d2642aac26bda37b48bd5561bce07a6bf418b33c2c20f1e7c7cc4",
+  "tableSHA256": "604208f699d1c2fafb88d5407e9d374674c9621849fa2c2a04200928910f111c",
+  "correctedWeight": {
+    "through": 190,
+    "cutoff": 0.040056874163552976,
+    "extraSlope": -0.00002
+  },
+  "unchangedGeneratingIntervals": 3350,
+  "new": [
+    {
+      "residue": 0,
+      "generators": 48,
+      "leaves": 109,
+      "splits": 61,
+      "minLower": 3.495745622176797e-8
+    },
+    {
+      "residue": 1,
+      "generators": 48,
+      "leaves": 107,
+      "splits": 59,
+      "minLower": 1.547380288813495e-8
+    },
+    {
+      "residue": 2,
+      "generators": 47,
+      "leaves": 106,
+      "splits": 59,
+      "minLower": 1.421213188072905e-8
+    },
+    {
+      "residue": 3,
+      "generators": 47,
+      "leaves": 107,
+      "splits": 60,
+      "minLower": 2.1107705086772442e-8
+    }
+  ],
+  "join": {
+    "first": 0.040007868085506125,
+    "last": 0.08006625576153599,
+    "knots": 941,
+    "net": [
+      0.00000208876031969267,
+      0.000002087491700216184
+    ]
+  },
+  "actualInputOscillation": ".00000010920409"
+}
