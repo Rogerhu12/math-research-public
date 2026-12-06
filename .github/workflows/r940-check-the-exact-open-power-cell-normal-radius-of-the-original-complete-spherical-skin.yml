@@ -1,0 +1,34 @@
+name: Prove the focal radius on an actual open mixed cell of the complete hemisphere
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-check-the-exact-open-power-cell-normal-radius-of-the-original-complete-spherical-skin.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  focal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-actual-hemisphere-skin-0
+          run-id: 47668665925
+          github-token: ${{ github.token }}
+          path: seed
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ebdfc27942998419b12d136ccfcc06fe74e5fefd/topics/visible-flex-new-mechanism/scripts/r940_prove_a_true_focal_value_of_a_complete_hemisphere_skin_in_an_actual_open_power_diagram_cell_using_exact_rational_and_quadratic_arithmetic.py" -o check.py
+          test "$(git hash-object check.py)" = "ced0bf2fc9d9eb59dc6f32c5f4a64dbb8e068d02"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u check.py seed/actual-lower-skin-and-its-material-contacts.npz output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exact-power-cell-certificate-on-the-original-shifted-sphere-skin
+          path: output
+          retention-days: 45
