@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1990：准确环面扭商的一阶矩及原有理点零坏高度格**：[R1990](results/R1990-exact-toric-twist-first-moment-and-rational-qc-kernel.md)：对p1mod4的真实J₀(p)^(χp)，精确E₁导数式和Petersson给2log p主项及O(p^−1/2)误差；Lam大筛去谐权后秩一商维数a_tor≫εp^(1−ε)，秩等于维数。在同一因子中施加迹零和全部s_p=h(−4p)/2个真实可达标号的相等条件，给秩≥a_tor−s_p的原QC整数格。R59扭同源及R55模型本身不重计；未排共同根，不能把该因子搬到2处sign型的Y⁻节点门。
+
 - **R1989：原三分歧旗的真实两属周期、盲域与固定域指数**：[R1989](results/R1989-original-three-flag-genus-periods-blind-fields-and-fixed-field-index.md)：M=−3R的真二定向/27旗给两个实际有理等源扭点，三处两个投影非零；ST半导数与自扭将两读数写成同一Fp数的固定倍数。p47,R5的非挠同伴使两读数同零；每固定p有无穷平方自由盲域，另有FH给的无穷非挠输入。固定R且同伴中央值非零时，完整类质量、p环面积分及3/8扭界给全局指数O_R(p^(15/16+ε))<p，指定读数零恰低权d>0。未证局部非零，也未将不同原Robert槽改成d。
 
 - **R1988：五个原负类数一积域的绝对素数有限性**：[R1988](results/R1988-five-original-negative-class-number-one-fields-finite-primes.md)：D11/19/43/67/163的真实f2三次轨由X₀(2)显式构造，R1986全p六次及真实f6/水平总重数给degree16/70整式。固定1009下五个gcd均1，故各原异常p除固定非零resultant；无p枚举、无高度/分母限制、全部p余类，充分大p只留j̄1728。BigInt直接还原β并核3×3乘法矩阵。固定五域有限界，不称C37或任意变化域完成。
