@@ -1,0 +1,70 @@
+name: Enforce the exact local-convexity branch of the actual entire cap
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261206-actual-cap-convex-branch-newton.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: .025, hard: 16009271909, sum: 'e570c15667845c039a670a7f5dfc395cc3001436568c8f3d17cda91a006c0c7c', file: '3-combined-low-eps0p02-complete-real-negative-belt.npz'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CONFIG_PATH: 'topics/visible-flex-new-mechanism/computations/20261206-actual-cap-convex-branch-newton.json'
+    steps:
+      - name: Recover the unchanged actual whole-cap field and the new discrete radial adjoint
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/dfa4405b97782476fce340cc33dfc51b200d7281" -o squared.py
+          test "$(git hash-object squared.py)" = 'dfa4405b97782476fce340cc33dfc51b200d7281'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16006328926/zip" > cap.zip
+          echo 'f4121dfde193d07f8b7a8968ea63a148ec8083c1cf410d085402f28c5a37b5a7  cap.zip' | sha256sum -c -
+          unzip -oq cap.zip 'cut-cap-0-*.npz' -d cap
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.hard }}/zip" > belt.zip
+          echo '${{ matrix.sum }}  belt.zip' | sha256sum -c -
+          unzip -p belt.zip '${{ matrix.file }}' > actual-hard.npz
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/6a76b5f4cb92e476e34a61dd226cdbf99791d5c3" -o harmonic.py
+          test "$(git hash-object harmonic.py)" = '6a76b5f4cb92e476e34a61dd226cdbf99791d5c3'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16010672907/zip" > retained.zip
+          echo '56e1bd8f09a8f8f7b99cc6f1f1a3592d19e38bab17d084cb4fed112d9973bca6  retained.zip' | sha256sum -c -
+          unzip -oq retained.zip 'full-developed-sphere-*.npz' -d stored
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16012331518/zip" > previous-actual.zip
+          echo '14a6f0e1e72f5d597fdb029673cc663568bb349fbf740b934b593177cfb4509f  previous-actual.zip' | sha256sum -c -
+          unzip -oq previous-actual.zip 'actual-global-radial-adjoint-final.npz' -d previous
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/ad4462e49d4c99439ef54f29bb4e64c9bb53a957" -o old_adjoint.py
+          test "$(git hash-object old_adjoint.py)" = 'ad4462e49d4c99439ef54f29bb4e64c9bb53a957'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/462b783903571599891ef0397c00717434417248" -o focal.py
+          test "$(git hash-object focal.py)" = '462b783903571599891ef0397c00717434417248'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16014046690/zip" > focal-previous.zip
+          echo '720a2865a4fbf77ee87034fbf53723183c50e9faa8efeffa1f39581cbe651620  focal-previous.zip' | sha256sum -c -
+          unzip -oq focal-previous.zip 'actual-focal-cap-current.npz' -d focal_previous
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cf0650b91c5915d3b656e6309aedc98aaf615b8f" -o convex_newton.py
+          test "$(git hash-object convex_newton.py)" = 'cf0650b91c5915d3b656e6309aedc98aaf615b8f'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${CONFIG_PATH}?ref=${GITHUB_SHA}" -o params.json
+          git hash-object params.json
+          python -m pip -q install numpy==2.5.5 scipy==1.18.1
+      - name: Continue the retained whole cap through its exact full physical Jacobian
+        run: |
+          python -m py_compile convex_newton.py focal.py old_adjoint.py harmonic.py squared.py
+          python convex_newton.py --config params.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-entire-cap-convex-branch-newton-${{ matrix.phase }}
+          path: out/
+          if-no-files-found: warn
+          retention-days: 45
