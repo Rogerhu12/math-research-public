@@ -22,8 +22,6 @@ def run(cfg,out):
         base=[arb(0),arb(0),arb(0),arb(16)/3,-arb(16),arb(16),-arb(16)/3]
         c=[arb(0)]*8
         for k,v in enumerate(base):c[k]+=v*(1-skew);c[k+1]+=v*(2*skew)
-        C=[c]
-        for i in (1,2):C.append([j*z for j,z in enumerate(C[-1]) if j])
         waistK=max(tau.upper(),(1/tau).upper())
         K=waistK
         maxnorm=((tau*old.base)**2+old.z**2).sqrt().upper()
@@ -41,7 +39,6 @@ def run(cfg,out):
             minrho=min(minrho,R.lower());maxnorm=max(maxnorm,(hi**2+R.upper()**2).sqrt().upper())
         visit(old.c[:3],old.z,old.v,cfg['core_depth'])
         startK=K;startD=2*maxnorm
-        B=[arb(0)]*3;D=[arb(0)]*3
         # Evaluate the bulge and both derivatives in a centered Taylor form on each
         # individual interval to avoid dependency blow-up from the endpoint zeros.
         derivs=[c]
