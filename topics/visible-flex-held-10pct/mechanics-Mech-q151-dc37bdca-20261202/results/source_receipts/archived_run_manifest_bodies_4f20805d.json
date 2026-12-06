@@ -7797,6 +7797,14 @@
       "producer_script": "fold_a90_M15_added_work_on_measured_M13_endpoints_4f20805d.py"
     },
     {
+      "path": "results/runs/47619922309/extension-1-contact-H040-soft-free270-twelve-local-displacements-at-three-strain-peaks/run.json",
+      "bytes": 6232,
+      "sha256": "f50603da0f1940b435f180253e0edb02ad20ce1a3abbc453c41c737c145059de",
+      "git_blob": "02d9f2a395b42bf3e226e53af2a0dcee8613b655",
+      "source_commit": "2c2f750ef4a13ee8eda3b82239339ae978412d6f",
+      "producer_script": "contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py"
+    },
+    {
       "path": "results/runs/47619922309/extension-1-plot-actual-fold-centers-and-measured-grip-prefix-loads/run.json",
       "bytes": 2099,
       "sha256": "c51f65007e4638eb81d4be350778e44f0cb3317d209207cd50209f9769f820e5",
