@@ -1,0 +1,104 @@
+{
+  "scope": "Pending readbacks owned by the project reporting task. Source calculations run separately on the specified Actions jobs.",
+  "base": "6d0d5978a2b2de7048ef3fd8671951e38754f388",
+  "core_helpers": {
+    "commit": "7f37f74b8a5a4d70f79ca32bdd1c7f9177ce3335",
+    "path": "notes/pair_source_and_rules_runtime_checkpoint_4f20805d.json"
+  },
+  "report_draft": {
+    "c": "b287e3aac5d475d04aff845d2f8d3405f2933d1c",
+    "tree": "ef2b76198e6b55b05d19bacbf00f325d3139040c",
+    "inputs": [
+      [
+        "REPORT.md",
+        99630,
+        "b6ad4346219871e77a4230e8c8d526ed2f39b4d6ea1f3136535cf2dbe59a5c20"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        51021,
+        "ee9bbd1546ed95b9b50c2fd5ea53fbea11e39617879b72c86a0343111a0e2b39"
+      ],
+      [
+        "notes/held_release_stability_and_material_space_checks_4f20805d.md",
+        12536,
+        "11d6a0aa6c83c9fda8848578828cda14ac4f15f268e58ddc2a7aa7d5d8aa008b"
+      ]
+    ]
+  },
+  "signed_sources": [
+    {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_159_controls_4f20805d.json",
+      "source_commit": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 36190,
+      "sha256": "ed37c8b1bec6d0e3af1632b1b4330698f873eea19446de736609644e5bd21434",
+      "git_blob": "fb325ce5c460b8ec2b3fcc3e3ef2c58222804e66"
+    },
+    {
+      "path": "results/source_receipts/contact_220_two_measured_compliant_load_extensions_4f20805d.json",
+      "source_commit": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 23233,
+      "sha256": "8dc54d366821d5707ba2adda36b48b8ef6ace7cb2939b46e5f00f8bc99ff8faf",
+      "git_blob": "5bd9f5b82511e3b55c79ec958a6ff24fe6e38ac4"
+    },
+    {
+      "path": "results/source_receipts/contact_H040_fixed_free_221_original_measured_load_extension_4f20805d.json",
+      "source_commit": "304bab439e0e2997b9c1622cb20421cef28f4635",
+      "bytes": 7437,
+      "sha256": "f29f52eaa86871319800ca6fe39f0cc7d6e1f400d4e7b1bd2a19e85b1f3cf4a7",
+      "git_blob": "518248ba695f2369507b5c31729b8ad642c4ad0c"
+    },
+    {
+      "path": "results/source_receipts/five_fixed_amplitude_curves_per_body_actual_preserved_coefficients_and_source_gradients_4f20805d.json",
+      "source_commit": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 13058,
+      "sha256": "1fb6f09569930e31a0dcb38bd74fdea2e2b39a4e497e87449c4ced3bd33f9e66",
+      "git_blob": "dcfbe4dde45444f890449e3363d6d7b65f7aa413"
+    },
+    {
+      "path": "parameters/read_H080_D060_ten_existing_terminal_source_gradients_4f20805d.json",
+      "source_commit": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 12842,
+      "sha256": "f20f43b8ebf57bce6cde7da6b90ecb7f668d0f277580aaad108c58f1b0e46471",
+      "git_blob": "f1182e028b96362a3186b41ed5a7a4fd56faf5a6"
+    },
+    {
+      "path": "results/contact_H080_fixed_free_out50_true_K36_fine_kp256_4f20805d.json",
+      "source_commit": "6e2cc91e1a4598246861c7e61093274354167093",
+      "bytes": 23957,
+      "sha256": "a8b21e26078111d1ffc4cbb6df5edf74cdd9a16d2c8f4e5d780b1bc362996e1d",
+      "git_blob": "222255721358f7e001a91586134baf88a71fafdc"
+    },
+    {
+      "path": "results/source_receipts/a30_K81_first_measured_fold_and_a45_M11_positive_neighbor_wall_4f20805d.json",
+      "source_commit": "49b2f7f5e282083e54608f508c91fc6e691bf2fe",
+      "bytes": 11707,
+      "sha256": "a15fe310a12090f5b58f1597862e4786f636a12e22ed64e7a26145fac7858669",
+      "git_blob": "effb86ba54b15dcaebc3cafc243a7f04c4b1a77c"
+    }
+  ],
+  "templates": {
+    "grip_219": "import { createHash } from 'node:crypto';\nimport { readFileSync, writeFileSync } from 'node:fs';\nimport { resolve } from 'node:path';\n\nconst channels = ['plus_open_N','minus_open_N','upper_torque_Nm','lower_torque_Nm','total_torque_Nm'];\nconst keyOf = item => [item.thickness_mm, item.waist, item.lower_pole].join('/');\n\nfunction extend(entry, record, previous, expectedTerminal) {\n  const n = entry.accepted_controls;\n  const same = Object.values(entry.absolute_load_bounds).filter(v => v.first_index === n - 1);\n  if ((!expectedTerminal && !same.length) || (expectedTerminal && previous !== expectedTerminal) ||\n      same.some(v => v.first_endpoint !== previous) || !record.length) throw Error('Different start at ' + keyOf(entry));\n  let parent = previous;\n  for (const [j, row] of record.entries()) {\n    const m = row.observed;\n    const values = [...m.finger_N,m.upper_drive_torque_Nm,m.lower_drive_torque_Nm,m.drive_torque_Nm];\n    if (row.index !== n + j || Math.abs(row.theta_deg - 5*row.index) > 1e-8 || !Number.isFinite(row.theta_deg) ||\n        row.source_predecessor !== parent || !/^path_objects\\/[a-f0-9]{64}\\.npz$/.test(row.endpoint) ||\n        ![row.x,row.d,row.operator,row.material_gradient,row.source_step_sha256].every(v => /^[a-f0-9]{64}$/.test(v)) ||\n        values.length !== 5 || !values.every(Number.isFinite)) throw Error('Different measured row at ' + keyOf(entry) + ':' + row.index);\n    parent = row.endpoint;\n    for (const [k, name] of channels.entries()) {\n      const bound = entry.absolute_load_bounds[name], magnitude = Math.abs(values[k]);\n      if (magnitude > bound.absolute_load) {\n        entry.absolute_load_bounds[name] = {absolute_load:magnitude,signed_first_value:values[k],first_index:row.index,\n          first_angle_deg:row.theta_deg,first_endpoint:row.endpoint,sampled_ties:1};\n      } else if (magnitude === bound.absolute_load) bound.sampled_ties += 1;\n    }\n  }\n  entry.accepted_controls += record.length;\n  entry.through_outgoing_deg = record.at(-1).theta_deg;\n  return {case:keyOf(entry),previous_controls:n,additional_controls:record.length,current_controls:entry.accepted_controls,\n    previous_terminal:previous,current_terminal:parent};\n}\n\nfunction build(plan, documents) {\n  const prior = documents[plan.previous_receipt], replay = documents[plan.ten_archive_readback], later = documents[plan.later_extensions];\n  const cases = JSON.parse(JSON.stringify(prior.cases)), lookup = new Map(cases.map(row => [keyOf(row),row]));\n  const count = () => cases.reduce((s,row) => s+row.accepted_controls,0);\n  if (count() !== 159 || prior.accepted_case_control_pairs !== 159 || lookup.size !== 16 || cases.length !== 16 ||\n      replay.previous_accepted_case_controls !== 151 || replay.additional_accepted_case_controls !== 49 || replay.accepted_case_controls !== 200 ||\n      replay.case_receipts.length !== 10 || replay.new_equilibria !== 0 || replay.new_source_integrations !== 0 ||\n      later.cases.length !== 2 || later.additional_measured_case_controls !== 8 || later.new_source_integrations !== 0 || later.new_equilibria !== 0) {\n    throw Error('Different input rows and controls');\n  }\n  const terminal = new Map(), extensions = [];\n  for (const link of replay.case_receipts) {\n    const path = plan.members[link.member], rec = documents[path], key = keyOf(rec), entry = lookup.get(key);\n    if (!entry || terminal.has(key) || rec.accepted.length !== link.additional_controls ||\n        rec.previous_controls !== link.previous_controls || rec.previous_controls !== entry.accepted_controls ||\n        rec.accepted_count !== link.accepted_count || rec.accepted_count !== entry.accepted_controls + rec.accepted.length ||\n        rec.current_endpoint !== link.terminal || rec.accepted.at(-1).endpoint !== link.terminal ||\n        plan.inputs[path].sha256 !== link.sha256) throw Error('Different original archive result at ' + path);\n    const item = extend(entry,rec.accepted,rec.previous_endpoint);\n    terminal.set(key,item.current_terminal);\n    extensions.push({...item,source:path,run_id:rec.run_id,archive_id:rec.archive_id,archive_sha256:rec.archive_sha256,\n      physical_owner:rec.physical_owner,pointer_sha256:rec.pointer_sha256});\n  }\n  if (count() !== 208) throw Error('Different ten-archive total');\n  function appendSigned(path, expectedRows, expectedControls) {\n    const source = documents[path];\n    const expected = new Map(expectedRows);\n    if (source.additional_measured_case_controls !== expectedControls || source.new_source_integrations !== 0 ||\n        source.new_equilibria !== 0 || source.cases.length !== expected.size) throw Error('Different signed source ' + path);\n    for (const rec of source.cases) {\n      const key = keyOf(rec), entry = lookup.get(key), target = expected.get(key);\n      if (!target || rec.previous_count !== target[0] || rec.accepted_count !== target[1] ||\n          entry.accepted_controls !== rec.previous_count || rec.accepted.length !== rec.accepted_count - rec.previous_count) {\n        throw Error('Different signed extension at ' + key);\n      }\n      expected.delete(key);\n      const item = extend(entry,rec.accepted,rec.previous_endpoint,terminal.get(key));\n      terminal.set(key,item.current_terminal);\n      extensions.push({...item,source:path,archive_id:rec.archive_id,archive_sha256:rec.archive_sha256});\n    }\n    if (expected.size) throw Error('Missing registered source rows in ' + path);\n  }\n  appendSigned(plan.later_extensions,[['0.2/compliant/synchronous',[9,12]],['0.8/compliant/free_yaw',[16,21]]],8);\n  if (count() !== 216) throw Error('Different total after the compliant branches');\n  appendSigned(plan.later_fixed_free,[['0.4/fixed/free_yaw',[12,15]]],3);\n  if (count() !== 219) throw Error('Different total after the fixed-free branch');\n  const largest = Object.fromEntries(channels.map(name => {\n    const value = Math.max(...cases.map(c => c.absolute_load_bounds[name].absolute_load));\n    return [name,{absolute_load:value,attained_on:cases.filter(c => c.absolute_load_bounds[name].absolute_load === value)\n      .map(c => ({case:keyOf(c),...c.absolute_load_bounds[name]}))}];\n  }));\n  return {schema:plan.schema,source_commit:plan.source_commit,scope:plan.scope,units:prior.units,previous_receipt:plan.previous_receipt,\n    previous_accepted_case_control_pairs:159,ten_archive_base:151,from_ten_original_archives:49,accepted_before_two_compliant_extensions:208,\n    additional_compliant_original_controls:8,additional_fixed_free_original_controls:3,accepted_case_control_pairs:count(),complete_first_return_paths:cases.filter(c => c.accepted_controls===145).length,extensions,observed_maxima_across_cases:largest,cases};\n}\n\nconst [root, parameters, output] = process.argv.slice(2);\nconst plan=JSON.parse(readFileSync(parameters,'utf8')), documents={};\nfor (const [path, expected] of Object.entries(plan.inputs)) {\n  const raw=readFileSync(resolve(root,path));\n  if (raw.length !== expected.bytes || createHash('sha256').update(raw).digest('hex') !== expected.sha256) throw Error('Different source ' + path);\n  documents[path]=JSON.parse(raw.toString('utf8'));\n}\nwriteFileSync(output,JSON.stringify(build(plan,documents),null,2)+'\\n');\n",
+    "terminal_G5": "import { createHash } from 'node:crypto';\nimport { readFileSync, writeFileSync } from 'node:fs';\nimport { resolve } from 'node:path';\n\nfunction build(plan, docs) {\n  const before=docs[plan.prior], read=docs[plan.readback], request=docs[plan.registration], manifest=docs[plan.manifest];\n  const old=before.numerical_arrays, sourceArchive=before.stored_numerical_archive;\n  for (const binding of [request.prior_numerical_archive,read.original_numerical_archive]) {\n    if (binding.id!==sourceArchive.artifact_id || binding.bytes!==sourceArchive.bytes || binding.sha256!==sourceArchive.sha256) {\n      throw Error('Different archive containing the original retained fields');\n    }\n  }\n  if (old.coefficients!==625 || old.original_ZIP_fields!==620 || old.analytic_natural_A!==5 || old.same_x_G5!==610 || old.same_x_G3!==25 ||\n      before.original_archives_read!==23 || before.original_G5_not_located_at_this_read.length!==10 ||\n      read.original_G5_before!==610 || read.additional_same_x_G5!==10 || read.original_G5_total!==620 || read.original_G3_total!==25 ||\n      read.original_coefficient_controls!==625 || read.analytic_natural_A!==5 || read.fields.length!==10 ||\n      read.new_source_integrations!==0 || read.new_equilibria!==0 || read.numerical_member!=='ten_original_terminal_G5_gradients.npz' ||\n      manifest.solver_step!=='success' || Number(manifest.run_id)!==plan.terminal_archive.run_id || manifest.case!==plan.terminal_archive.case) {\n    throw Error('Different terminal preservation run or inventory');\n  }\n  const saved=manifest.outputs[read.numerical_member];\n  if (saved.bytes!==read.numerical_bytes || saved.sha256!==read.numerical_sha256) throw Error('Different registered supplemental member');\n  const shards=new Map(before.original_source_shards.map(v=>[v.source_archive_id,v]));\n  const expected=new Map(request.archives.flatMap(archive=>archive.fields.map(field=>[archive.body+'/'+field.degree,{archive,field}])));\n  const counts=JSON.parse(JSON.stringify(before.by_body_and_degree)), finishes=[];\n  if (expected.size!==10) throw Error('Different number of requested terminal points');\n  for (const [row,v] of read.fields.entries()) {\n    const key=v.body+'/'+v.degree, target=expected.get(key);\n    if (!target) throw Error('Unexpected recovered field '+key);\n    expected.delete(key);\n    const {archive,field}=target, shard=shards.get(archive.archive_id);\n    if (v.control_index!==24 || v.original_archive_id!==archive.archive_id || v.source_identity!==archive.source_identity ||\n        v.x_sha256!==field.x_sha256 || v.connection_sha256!==field.connection_sha256 || v.source.member!==field.block_member ||\n        v.source.member_sha256!==field.block_sha256 || v.source.gradient_sha256!==field.gradient_sha256 ||\n        v.retained_shard!==shard.member || v.retained_shard_sha256!==shard.sha256 || !Number.isInteger(v.retained_shard_row) ||\n        v.retained_shard_row<0 || v.retained_shard_row>=shard.numerical_fields ||\n        ![v.measured_i23_parent_sha256,v.common_zero_x_sha256].every(s=>/^[0-9a-f]{64}$/.test(s)) ||\n        ![v.projected_inf,v.membrane_J,v.bending_J].every(Number.isFinite)) throw Error('Different original source at '+key);\n    counts[v.body][v.degree].same_x_G5++;\n    finishes.push({body:v.body,degree:v.degree,i:24,supplemental_row:row,original_archive_id:archive.archive_id,\n      x_sha256:v.x_sha256,i23_parent_sha256:v.measured_i23_parent_sha256,retained_shard:shard.member,retained_shard_row:v.retained_shard_row,\n      G5_source_member:v.source.member,G5_vector_sha256:v.source.gradient_sha256,projected_inf:v.projected_inf,membrane_J:v.membrane_J,bending_J:v.bending_J});\n  }\n  if (expected.size || !Object.values(counts).every(body=>Object.values(body).every(c=>c.same_x_G5===c.original_ZIP_fields&&c.same_x_G3===1))) {\n    throw Error('Unclosed original source field');\n  }\n  return {schema:plan.schema,source_commit:plan.source_commit,prior:plan.prior,original_terminal_readback:plan.readback,original_terminal_registration:plan.registration,\n    original_coefficient_and_gradient_archive:before.stored_numerical_archive,supplemental_terminal_archive:plan.terminal_archive,\n    supplemental_member:{name:read.numerical_member,bytes:saved.bytes,sha256:saved.sha256},original_archives_read:23,controls_per_curve:25,\n    original_source_gradient_dimension:2985,numerical_arrays:{coefficients:625,analytic_natural_A:5,original_ZIP_fields:620,same_x_G3:25,same_x_G5:620},\n    by_body_and_degree:counts,terminal_fields:finishes,additional_equilibria:0,additional_source_integrations:0,scope:plan.scope};\n}\n\nconst [root,parameters,output]=process.argv.slice(2), plan=JSON.parse(readFileSync(parameters,'utf8')), docs={};\nfor (const [path,want] of Object.entries(plan.inputs)) {\n  const raw=readFileSync(resolve(root,path));\n  if (raw.length!==want.bytes || createHash('sha256').update(raw).digest('hex')!==want.sha256) throw Error('Different source '+path);\n  docs[path]=JSON.parse(raw.toString('utf8'));\n}\nwriteFileSync(output,JSON.stringify(build(plan,docs),null,2)+'\\n');\n"
+  },
+  "pending_grip": {
+    "run": 47588027423,
+    "job": 145887628771,
+    "old_archive_base": 151,
+    "already_formal": 159,
+    "expected_ten": 49,
+    "separate_two_branches": 8,
+    "separate_H040_fixed_free": 3
+  },
+  "pending_terminal": {
+    "run": 47584571911,
+    "job": 145876525780,
+    "case": "H080-D060-read-ten-original-zero-endpoint-G5-vectors-at-their-own-field-hashes"
+  },
+  "rules": {
+    "run": 47435091859,
+    "previous": "202c99ff5f19ff0ed6a68b3ba628197f3c431551",
+    "attempt": 46,
+    "job": 145886149312
+  }
+}
