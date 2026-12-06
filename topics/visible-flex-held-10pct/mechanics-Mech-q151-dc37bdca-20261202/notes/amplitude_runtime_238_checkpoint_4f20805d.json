@@ -52,7 +52,7 @@
     "G5_dR_dlnh": -0.22832397508844662
   },
   "scope": "Recover helper functions and last confirmed job IDs after a transient runtime restart. No workflow request or new integration. Check current observed run outcomes before continuing any branch.",
-  "updated_utc": "2026-12-06T02:54:00Z",
+  "updated_utc": "2026-12-06T02:55:00Z",
   "pending_batch_232": {
     "two_actual_formal": [
       "49b2f7f5e282083e54608f508c91fc6e691bf2fe",
@@ -488,13 +488,13 @@
       ]
     ],
     "H060_zero_resume": [
-      "b006f23aef833fc69790b7142a1718918ae91a6f",
-      "checkpoint/mech-q151-4f20805d-238-H060-zero-reuse-physical-samples",
+      "d5f97eac4145e0ba0b7d6c3d79198d29a34d3160",
+      "checkpoint/mech-q151-4f20805d-238-H060-zero-mapped-file-identities",
       [
         [
           "scripts/amplitude_H060_zero_from_its_saved_joint_iterate_with_mapped_samples_4f20805d.py",
-          2863,
-          "5e69d08865fb57a0ca244b740165a32c727a500d45a3e30c0c669585005956f7"
+          2875,
+          "e489d277d04433b5c840fa5d86b52a87e5faf05768159a11da53eeba15d68e4c"
         ],
         [
           "parameters/H060_common_zero_joined_field_mapped_from_actual_iteration_two_4f20805d_job.json",
@@ -533,6 +533,7 @@
     "peer_reviewed": [
       "44dcc7b676e665a656246689073a4e8f48efc903",
       "9585ef820b23f76fd2166ab64f0698bd32246e93"
-    ]
+    ],
+    "H060_zero_resume_job_source": "b006f23aef833fc69790b7142a1718918ae91a6f"
   }
 }
