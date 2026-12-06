@@ -1,0 +1,57 @@
+{
+  "site": "H040 soft/free outgoing 270 degrees, independent field",
+  "run": "47585025169",
+  "job_id": 145877968984,
+  "case": "contact-H040-soft-free270-2435-continue-measured-8192-source-tiles",
+  "source_commit": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+  "archive": {
+    "name": "q151-extension-47585025169-1-contact-H040-soft-free270-2435-continue-measured-8192-source-tiles",
+    "id": 15971165173,
+    "bytes": 171733,
+    "sha256": "73360c44db0a523b1d53d26fdc257ece869ed305926a19cec1c07602425d7037"
+  },
+  "inputs": {
+    "registration": {
+      "path": "parameters/contact_H040_soft_free_measured_8192_partial_from_219_4f20805d.json",
+      "publication": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 2653,
+      "sha256": "62d1291dfa5fc4457faf92a75ffb28872b88b37e34994fd3562557c838487871"
+    },
+    "job": {
+      "path": "parameters/contact_H040_soft_free_measured_8192_partial_from_219_4f20805d_job.json",
+      "publication": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 753,
+      "sha256": "d126555b40d88321b083af81ed3bc7681df4d61fd306874509d779a735ee4f65"
+    },
+    "manifest": {
+      "path": "results/runs/47585025169/extension-1-contact-H040-soft-free270-2435-continue-measured-8192-source-tiles/run.json",
+      "publication": "57c18cf1c21e1eb3350099334229d75accaef845",
+      "bytes": 5762,
+      "sha256": "190f232e7fa446bba81b94f16ceeff36b21056da356acca909124f0bd1347bed"
+    },
+    "terminal": {
+      "path": "results/runs/47585025169/extension-1-contact-H040-soft-free270-2435-continue-measured-8192-source-tiles/output/field/terminal.json",
+      "publication": "57c18cf1c21e1eb3350099334229d75accaef845",
+      "bytes": 37120,
+      "sha256": "66cf58d600cfed60b3f0e95e3f8c35780b154a8424cffd936893194fbeb47128"
+    },
+    "failure": {
+      "path": "results/runs/47585025169/extension-1-contact-H040-soft-free270-2435-continue-measured-8192-source-tiles/output/failure_small.json",
+      "publication": "57c18cf1c21e1eb3350099334229d75accaef845",
+      "bytes": 4395,
+      "sha256": "b8fd35bb7e1477256b1d97690740860ac06c4b920d28b3663e06d3ece548f712"
+    },
+    "angle": {
+      "path": "results/runs/47585025169/extension-1-contact-H040-soft-free270-2435-continue-measured-8192-source-tiles/output/angular_summary.json",
+      "publication": "57c18cf1c21e1eb3350099334229d75accaef845",
+      "bytes": 3915,
+      "sha256": "b9e65791e4c995fd595e3ecfe3acbb3677d1b1afc051c8783955b4fbefd51bfb"
+    },
+    "progress": {
+      "path": "results/runs/47585025169/extension-1-contact-H040-soft-free270-2435-continue-measured-8192-source-tiles/output/field/progress.json",
+      "publication": "57c18cf1c21e1eb3350099334229d75accaef845",
+      "bytes": 6928,
+      "sha256": "40759d27b593869a1b97260954c5ca6a7709e5938d4c86ca9063f077cf9c1686"
+    }
+  }
+}

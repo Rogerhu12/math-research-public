@@ -45,6 +45,22 @@ def mirror_in_git(path, size, archive_id):
         return size < 5_000_000
     if size >= 1_000_000 or not (path.suffix in ('.json', '.csv') or path.name.endswith('.json.gz')):
         return False
+    if (path.name == 'registered_blob_prefetch.json' and size < 100000
+            and archive_id.isdigit() and int(archive_id) > 0):
+        try:
+            from prefetch_registered_short_git_blobs_4f20805d import SUMMARY_FILENAME, transport_summary
+        except ImportError:
+            return True
+        summary_path = path.with_name(SUMMARY_FILENAME)
+        if summary_path.is_file() and not summary_path.is_symlink():
+            try:
+                raw = path.read_bytes()
+                original = json.loads(raw)
+                expected = transport_summary(original, raw) if isinstance(original, dict) else None
+                if expected is not None and read_object(summary_path) == expected:
+                    return False
+            except (OSError, ValueError, TypeError):
+                pass
     return not (archive_id.isdigit() and int(archive_id) > 0 and accepted_point_duplicate(path))
 
 

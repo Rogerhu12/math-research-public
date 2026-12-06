@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives",
+  "script": "read_actual_halfturn_and_a60_fold_and_a30_material_pair_archives_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_actual_halfturn_and_a60_fold_and_a30_material_pair_archives_4f20805d.json",
+    "--sha256",
+    "5fd5ab420997702a8dd6764856b5f711af5e9c5db3f0a335e94ad5562086dcf4",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

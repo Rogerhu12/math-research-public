@@ -52,6 +52,28 @@ def _present(root, objects, timeout=20.):
     return found,status
 
 
+SUMMARY_FILENAME = 'registered_blob_prefetch_summary.json'
+
+
+def transport_summary(record, original):
+    if (record.get('schema') != 'q151-optional-exact-registered-blob-prefetch-v1'
+            or record.get('all_original_receipt_checks_completed') is not True
+            or record.get('changes_original_verification') is not False
+            or record.get('changes_worktree') is not False
+            or record.get('original_fallback_retained') is not True
+            or record.get('numerical_recomputations') != 0):
+        return None
+    keys = ('status', 'seconds', 'registered_bodies', 'eligible_entries', 'eligible_distinct_blobs',
+            'initially_present_blobs', 'initially_missing_blobs', 'newly_available_blobs',
+            'selected_blobs', 'selected_bytes', 'selected_registration_sha256',
+            'immutable_donors_needed', 'immutable_donors_fetched', 'all_original_receipt_checks_completed')
+    result = {key: record[key] for key in keys if key in record}
+    result.update(schema='q151-sealed-blob-transport-summary-v1', original_member='registered_blob_prefetch.json',
+                  original_bytes=len(original), original_sha256=hashlib.sha256(original).hexdigest(),
+                  batch_count=len(record.get('batches', [])))
+    return result
+
+
 def save(record):
     # The existing workflow includes small q151-output JSON in its signed artifact.
     # Failure to save optional transport timing cannot change the original restoration.
@@ -63,8 +85,15 @@ def save(record):
         folder.mkdir(parents=True,exist_ok=True)
         path = folder/'registered_blob_prefetch.json'
         pending = path.with_suffix('.tmp')
-        pending.write_text(json.dumps(record,sort_keys=True,indent=2,allow_nan=False)+'\n',encoding='utf8')
+        original = (json.dumps(record,sort_keys=True,indent=2,allow_nan=False)+'\n').encode('utf8')
+        pending.write_bytes(original)
         os.replace(pending,path)
+        summary = transport_summary(record, original)
+        if summary is not None:
+            summary_path = folder / SUMMARY_FILENAME
+            summary_tmp = summary_path.with_suffix('.tmp')
+            summary_tmp.write_text(json.dumps(summary, sort_keys=True, indent=2, allow_nan=False)+'\n', encoding='utf8')
+            os.replace(summary_tmp, summary_path)
     except (OSError,ValueError,TypeError):
         return
 

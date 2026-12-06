@@ -1,0 +1,163 @@
+{
+  "body": "H080",
+  "size": "H150",
+  "h_mm": 0.8,
+  "scale": 1,
+  "C0_mm": 8.977422205948898,
+  "controls": [
+    {
+      "degree": 30,
+      "i": 0,
+      "x": "f5c84ed3d5cc45bca187fecdfbd89658404717c79fe7f1ac7b8a351c9de3e6f2",
+      "doc": {
+        "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h080-a30-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "4630375ebee044d7fc86fd82268c88e07395aede50ce68855ab140c4b0333481",
+        "bytes": 10527
+      },
+      "index": {
+        "body": "H080",
+        "degree": 30,
+        "fields": 1,
+        "path": "numerical/original_15747388747_H080_a30.json",
+        "bytes": 1355,
+        "sha256": "2eaf909f7539d2a59f78b97647489c92a58e3b979bdbc6c5cfe6bffc9d15fe73"
+      },
+      "run": 47136847566,
+      "case": "H150-L2-actual-fixed-full-a30-45-60-90",
+      "archive": 15747388747,
+      "ancestor": null
+    },
+    {
+      "degree": 45,
+      "i": 0,
+      "x": "b31b61dab711b8992b3ab652f7a04e436287fadaf88483cdbb78381f114e5b69",
+      "doc": {
+        "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h080-a45-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "f68e41edd2ecb7c7629b81c61d43cb628e05767984748437b4786ca175b7a081",
+        "bytes": 10549
+      },
+      "index": {
+        "body": "H080",
+        "degree": 45,
+        "fields": 1,
+        "path": "numerical/original_15747388747_H080_a45.json",
+        "bytes": 1355,
+        "sha256": "587aa61e18c9fdab995df2633cc5a63d4f1f9fdc09f59f3b57563e229470f520"
+      },
+      "run": 47136847566,
+      "case": "H150-L2-actual-fixed-full-a30-45-60-90",
+      "archive": 15747388747,
+      "ancestor": null
+    },
+    {
+      "degree": 60,
+      "i": 0,
+      "x": "6210c9eb5890146fe9b5e6e590ec7e169d3e5b774bd9b67b413ddf809267606d",
+      "doc": {
+        "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h080-a60-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "bde7598c89eaf72313c2a79ad57c4e434ca01354b363b3ced9dd27a2d2877867",
+        "bytes": 10553
+      },
+      "index": {
+        "body": "H080",
+        "degree": 60,
+        "fields": 1,
+        "path": "numerical/original_15747388747_H080_a60.json",
+        "bytes": 1354,
+        "sha256": "4f1205f8bfa870d7b5715eb028990e6991d30df54ad0a03f659c636d8b276886"
+      },
+      "run": 47136847566,
+      "case": "H150-L2-actual-fixed-full-a30-45-60-90",
+      "archive": 15747388747,
+      "ancestor": null
+    },
+    {
+      "degree": 90,
+      "i": 0,
+      "x": "db43c9ccc6e7fa4471ff1fa689c688cb57b8292eed599b7fbf31c961fc0debdf",
+      "doc": {
+        "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h080-a90-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "fb7e377e7ff3d43927e985fc58cd7711bac908cf42babe61e78451cd92d909e7",
+        "bytes": 10568
+      },
+      "index": {
+        "body": "H080",
+        "degree": 90,
+        "fields": 1,
+        "path": "numerical/original_15747388747_H080_a90.json",
+        "bytes": 1355,
+        "sha256": "7db6628bc5dec38698d30db8bca6f7c4b550ee0f7791c0f7e9d7226d7c931027"
+      },
+      "run": 47136847566,
+      "case": "H150-L2-actual-fixed-full-a30-45-60-90",
+      "archive": 15747388747,
+      "ancestor": null
+    }
+  ],
+  "physical": {
+    "path": "parameters/H080_remaining_fixed_half_fields_shared_midpoint_sources_4f20805d.json",
+    "ref": "e6f52f97893d07fe4aebe1b16edda18532cdedea",
+    "bytes": 7053,
+    "sha256": "8f47b1f2ea93c9fc19bdd1fd64d47802fac63e236839b29a4846076028d62940"
+  },
+  "preservation_summary": {
+    "path": "results/runs/47577725236/extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients/output/preservation_summary.json",
+    "ref": "fa9e31ec7f4c7fad50831b67059586370ef7b664",
+    "bytes": 54429,
+    "sha256": "58fe6fd94af355a519f8da16d02329c4c13bd15cc52c856406fe67af698a92aa"
+  },
+  "preserved_archive": {
+    "run_id": 47577725236,
+    "source_commit": "8b59e5ab6b625f4a11c24f0ffa8aa427e4202ca8",
+    "archive_id": 15957288169,
+    "archive_name": "q151-extension-47577725236-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients",
+    "archive_bytes": 29019861,
+    "archive_sha256": "5fb601366b978bf7f53482aa72b2058924594223c5f7718f16cdfd4c93a85c56"
+  },
+  "joint_matrix": "4455dc171194e018df8e678e835bbf210acc3a67d07c7a4c028c3700b4d3ff5e",
+  "natural_source": {
+    "manifest": {
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/run.json",
+      "ref": "1f2db2eaf241c4d52942da7ed860666f75689fb1",
+      "bytes": 11120,
+      "sha256": "9a86bf4fd24e8368311d2f6440a07cd9a2712fd790196f4ea683b306c3cacb3f"
+    },
+    "identity": {
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/identity.json",
+      "ref": "1f2db2eaf241c4d52942da7ed860666f75689fb1",
+      "bytes": 6015,
+      "sha256": "08a46a7c748a97c05eba1ffb6e6fd865d852aff7f7a4b7216bfd3815bf98b753"
+    },
+    "certificate": {
+      "path": "results/source_receipts/D150_five_half_fields_H080_midpoint_fields_and_a45_thin_M9_wall_4f20805d.json",
+      "ref": "1ca31705f3e2c7e68b193dcf40070c00d2dce3c2",
+      "bytes": 60919,
+      "sha256": "68ffece836f72140a5457d0ab9a3e799c25bb9b0229549c962fa898644dd1be3"
+    },
+    "transform": "e8334e2d251ff6fde08fa919641a799883db139454abb410b63d7123dbdfda9a",
+    "archive": {
+      "run_id": 47553641714,
+      "source_commit": "e6f52f97893d07fe4aebe1b16edda18532cdedea",
+      "archive_id": 15955083839,
+      "archive_name": "q151-extension-47553641714-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints",
+      "archive_bytes": 216727065,
+      "archive_sha256": "42e89a5ab90fc742454f3afc504c60c0fdd4756bf26242b9cd80926ce18ded97"
+    },
+    "member": "shared_sources/G3.npz",
+    "member_sha256": "b5058b505e8d99f8e8c49fc801996aa6e1d755223ac61baea9ca153d2d69d81f"
+  },
+  "operators": {
+    "scripts/amplitude_saved_positive_peak_fields_and_same_source_work_4f20805d.py": "14e938bd04daf38c356dfbc120a320550f27a742eaae77a754ca8a35e4b628ae",
+    "scripts/amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py": "c7586417f53ba34d7acd5a9f853c16db610b9686f12bb44a00f7ae7c72a1a2fd",
+    "scripts/amplitude_H010_H020_registered_wall_shared_material_sources_4f20805d.py": "96860b700812c99a40cd2c0199cb0025667cc30e34d322fa2a59a2e6cfc22f72",
+    "scripts/amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py": "440c423fbd25ab60012630f81cf94c58613cd58285f1e036fe96ac6b0bf91938",
+    "scripts/amplitude_H020_fixed30_preserved_curve_fields_4f20805d.py": "c4f2982416efd0cad046e56505cd448a53a7f375c59c5e4155f052efdf70759f",
+    "scripts/amplitude_half_fields_shared_material_midpoint_sources_4f20805d.py": "7d104adca6617f23bc204f9b18d272bfc4a2ca439d48f3b5ce1c7ac0c3afd483",
+    "scripts/amplitude_H040_fixed_half0_two_surface_peaks_and_full_midpoint_border_4f20805d.py": "2f9a016895b88eda27c82ca5c851cb7d6bff5694d7b580b6b1d9b9e6c80a5c50"
+  },
+  "scope": "At each selected original C and phase, compare the actual 2985-coordinate equilibrium with the own 3045-coordinate material field. The original six poses and two harmonic rows remain. Other amplitudes and continua are not reclassified."
+}

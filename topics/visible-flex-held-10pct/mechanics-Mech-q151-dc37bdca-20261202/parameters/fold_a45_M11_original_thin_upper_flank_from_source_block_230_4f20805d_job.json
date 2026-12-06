@@ -1,0 +1,18 @@
+{
+  "name": "a45-M11-thin-upper-flank-from-actual-G3-block-230",
+  "script": "fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d.json",
+    "--request-sha",
+    "1348e12324b3ab0ada1a86844ff5619745853822e1a633e683eedbd5bbce00a7",
+    "--minutes",
+    "265"
+  ]
+}
