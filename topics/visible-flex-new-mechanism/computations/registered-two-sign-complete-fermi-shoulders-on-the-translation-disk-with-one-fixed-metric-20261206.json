@@ -1,0 +1,17 @@
+{
+  "source_script": "scripts/r940_turn_the_entire_oblique_side_of_the_translation_disk_in_fermi_coordinates_and_check_its_true_metric_and_curvatures.py",
+  "source_git_blob": "555f449a5f67011062a3e47d3432466a02406ab2",
+  "dependency_blobs": {
+    "scripts/r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py": "c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e"
+  },
+  "restore": [],
+  "phases": [
+    1,
+    0.55,
+    0.2,
+    0.08,
+    0.02
+  ],
+  "reference": "lambda=1 in each signed turning family",
+  "length": 1.12
+}
