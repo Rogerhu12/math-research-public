@@ -1,0 +1,14 @@
+{
+  "name": "a90-read-actual-M13-continued-minimum-and-saddle-at-h00218",
+  "script": "read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.json",
+    "--sha256",
+    "62e56f7d1137f1866c89c4b05df26d7c443da3a3d1f5b457450a79278009286c",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors",
+  "script": "amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d.json",
+    "--plan-sha",
+    "ed931c2fac8f2feb1037231764dd700bd42ba898f549c8a1ec639548d374d49b",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80",
+    "--resume",
+    "47588027423/1/H020-30-fixed-curve-actual-fields-own-3045-material-space/15971198104/bd10c744d433ad35da2ebb4a955159e6ab0739d0b130c1bdd2d02b56a2cc48af"
+  ]
+}

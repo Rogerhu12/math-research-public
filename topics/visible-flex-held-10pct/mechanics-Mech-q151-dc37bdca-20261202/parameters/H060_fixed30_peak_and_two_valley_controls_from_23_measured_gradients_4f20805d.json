@@ -1,0 +1,36 @@
+{
+  "archive": {
+    "run_id": 47584571911,
+    "job_id": 145876525968,
+    "source_commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+    "archive_id": 15970833746,
+    "archive_name": "q151-extension-47584571911-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction",
+    "archive_bytes": 632760413,
+    "archive_sha256": "649c257471cc8ac28400db7517feef4f4589eb5efa6203e2b9d2dd17888295f9"
+  },
+  "manifest": {
+    "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+    "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/run.json",
+    "bytes": 28294,
+    "sha256": "944888778ac6ccdcfea546890d261df6b99b14a84054ad6199a1ad121f0c5ac2"
+  },
+  "measured": {
+    "ref": "54971b7aa12cca301be7deb2ecd57569617e7e22",
+    "path": "results/source_receipts/H060_fixed30_twenty_three_actual_embedded_sources_and_two_valley_iterates_4f20805d.json",
+    "bytes": 18599,
+    "sha256": "335aad75c5a8d27e77fac80de7dbfe29e257418564b5807574101be3758bb4e2"
+  },
+  "previous_entry": [
+    "scripts/amplitude_H060_fixed30_from_original_K17_to_K57_transfer_and_measured_reference_4f20805d.py",
+    "8ddf1c4ecd44c174a8313b6db7ae1663a29dce943df083af9dd1e53914c21c11"
+  ],
+  "previous_plan": [
+    "parameters/H060_fixed30_from_original_K17_to_K57_transfer_and_measured_reference_4f20805d.json",
+    "78b10104a22fa5b817a898c77db7b02a3be35734e2434db18113f6c95cd58eac"
+  ],
+  "selected_controls": [
+    11,
+    13,
+    0
+  ]
+}

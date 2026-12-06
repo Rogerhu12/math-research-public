@@ -1,0 +1,103 @@
+{
+  "archive": {
+    "run_id": 47584571911,
+    "job_id": 145876525968,
+    "source_commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+    "archive_id": 15970833746,
+    "archive_name": "q151-extension-47584571911-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction",
+    "archive_bytes": 632760413,
+    "archive_sha256": "649c257471cc8ac28400db7517feef4f4589eb5efa6203e2b9d2dd17888295f9"
+  },
+  "sources": {
+    "manifest": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/run.json",
+      "bytes": 28294,
+      "sha256": "944888778ac6ccdcfea546890d261df6b99b14a84054ad6199a1ad121f0c5ac2"
+    },
+    "summary": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/H060_30_full_fixed_curve_adjacent_material.json",
+      "bytes": 7253,
+      "sha256": "acd5696ce704163f1c959f3bb0dba896260634a4903bc675e3df8cf3cc035862"
+    },
+    "identity": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/curve_identity.json",
+      "bytes": 8403,
+      "sha256": "db92bbd7b322f0b155ff581d43462778427e60ba2a714a0f36f0a63471723ea2"
+    },
+    "G3": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/embedded_sources/G3_received.json",
+      "bytes": 26348,
+      "sha256": "1ddccb08e4d2c0c86ce3d34471b9c10d4110fbd5b64f15853cf9448282475267"
+    },
+    "G5": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/embedded_sources/G5_received.json",
+      "bytes": 42579,
+      "sha256": "9e23d6306e36f0869bb6325c441a27911dc07f72f237620d4d0b1b1b30512969"
+    },
+    "i0": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/embedded_sources/i00.json",
+      "bytes": 7345,
+      "sha256": "ba1da7d7c874b760d143f8a7f7b7d4232cb540802b773dbf4041ea315c980af4"
+    },
+    "i11": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/embedded_sources/i11.json",
+      "bytes": 7702,
+      "sha256": "740d4b6d24ac0bbde03aa5ff360b62256561d2e51b73db4e08c8b7dcf7d0b3b4"
+    },
+    "i13": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/embedded_sources/i13.json",
+      "bytes": 7683,
+      "sha256": "e7029f916e995055339a632f1f71d8ed6c207d007836009eaadaa0c60f9393d9"
+    },
+    "progress11": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/fields/i11/progress.json",
+      "bytes": 25000,
+      "sha256": "68aafccb2611313701f5bf8761d41f7265a6c6f7a6ae93d5062d3217505eee52"
+    },
+    "progress13": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/fields/i13/progress.json",
+      "bytes": 25043,
+      "sha256": "8bdbd5a0c9b6ee002b5750a627f1b98b7f07a8c7c0a8716391cd3f1afa1bf8c1"
+    },
+    "cache11": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/fields/i11/corrector_resume_cache.json",
+      "bytes": 3778,
+      "sha256": "d5ee5d60133bf791a3b126164fb1714156aa855c44315636fb06fba50b4bf69c"
+    },
+    "cache13": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/fields/i13/corrector_resume_cache.json",
+      "bytes": 3778,
+      "sha256": "2cc0e0737729c1837fad2e09fa2f978a8ea040d882fd62f8f4f693dfe6347511"
+    },
+    "stop": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/incomplete.json",
+      "bytes": 197,
+      "sha256": "78c99a2265c23fb19d08f4f153252d2dd56400aee8b07974c499644bf3ab1a18"
+    },
+    "krylov": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/source_short_krylov.json",
+      "bytes": 227,
+      "sha256": "d2c5978aa48e34590a5835eb1e08e6c3b6b9a5b9ad275c2043a986fbe84416d9"
+    },
+    "trials": {
+      "ref": "a30afe1cd613e96fbbc481344e0fee2dd1de3a27",
+      "path": "results/runs/47584571911/extension-1-H060-30-fixed-amplitudes-actual-K57-plus-local-correction/output/source_trial_energy_read.json",
+      "bytes": 1339,
+      "sha256": "4c05cbd5053c767f85f71d9b6d00022f4b274f555f21f4b9885c5d18b09e8ec8"
+    }
+  }
+}

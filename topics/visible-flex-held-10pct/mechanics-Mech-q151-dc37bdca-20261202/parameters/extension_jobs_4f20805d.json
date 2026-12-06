@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "244: resume four actual hand-held first-return histories, complete the existing 45-degree upper-wing source, compare twelve selected amplitude controls in their own material spaces, and read three completed original archives. Preserve accepted fields and the original per-quantity 2% criterion.",
+  "purpose": "245: continue H150/.6 mm 30-degree peak and two valley flanks from their measured states and numerical sources; resume H150/.2 mm 30-degree curve at the same original G5 cursor after preserving both accepted neighbors; read the two completed 90-degree M13 original archives without resolving them again.",
   "jobs": [
     {
-      "name": "read-H080-half-turn-a60-fold-and-a30-K81-M11-original-archives",
-      "script": "read_actual_halfturn_and_a60_fold_and_a30_material_pair_archives_4f20805d.py",
+      "name": "a90-read-actual-M13-continued-minimum-and-saddle-at-h00218",
+      "script": "read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.py",
       "args": [
         "--registration",
-        "parameters/read_actual_halfturn_and_a60_fold_and_a30_material_pair_archives_4f20805d.json",
+        "parameters/read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.json",
         "--sha256",
-        "5fd5ab420997702a8dd6764856b5f711af5e9c5db3f0a335e94ad5562086dcf4",
+        "62e56f7d1137f1866c89c4b05df26d7c443da3a3d1f5b457450a79278009286c",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,138 +17,8 @@
       ]
     },
     {
-      "name": "contact-H060-soft-sync-from-signed-229-field-to-first-return",
-      "script": "contact_H060_soft_sync_H080_fixed_free_from_signed_229_fields_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H060_soft_sync_natural_A_first_return_4f20805d.json",
-        "--registration-sha256",
-        "5eb1d735eba0c7154b101fe17baa2d07f65046a0bdb992870668bf48f869eebd",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_soft_sync_229_signed_first_return_4f20805d.json",
-        "--resume-sha256",
-        "3a7321c1c1ef71bb3429f058f11f11f3da62b9b47f2dcb43065ab80083367d9b"
-      ]
-    },
-    {
-      "name": "contact-H080-fixed-free-from-signed-229-field-to-first-return",
-      "script": "contact_H060_soft_sync_H080_fixed_free_from_signed_229_fields_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
-        "--registration-sha256",
-        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_fixed_free_229_signed_first_return_4f20805d.json",
-        "--resume-sha256",
-        "66fdfafa76be309fb7517bb1f1207d934dc08f0aa63cb140ec3f93cd6c27113d"
-      ]
-    },
-    {
-      "name": "contact-H020-soft-sync-from-13-measured-states-to-first-return",
-      "script": "contact_H020_soft_sync_resume_actual_native65_with_fixed_shell_finger_search_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_soft_sync_first_cycle_from_natural_A_4f20805d.json",
-        "--registration-sha256",
-        "c7e8754ab5107fe49f55c0be754f4530bf2ea198facaaa6337017b80c379cbdc",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H020_soft_sync_230_actual_first_return_4f20805d.json",
-        "--resume-sha256",
-        "93f7b33eb37197a0cace4c930dd583608fd21dd4f0d1491352f1eef17a9dc2dd"
-      ]
-    },
-    {
-      "name": "contact-H080-soft-free-from-signed-230-field-to-first-return",
-      "script": "contact_H020_soft_sync_H080_soft_free_from_signed_230_fields_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_compliant_free_first_return_phase_4f20805d.json",
-        "--registration-sha256",
-        "8251e6f4918b9396ff64dcd36eb159d5ec02aa811af873627b4d980f21fd3fe8",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_soft_free_230_signed_first_return_4f20805d.json",
-        "--resume-sha256",
-        "ae69cb3f6f91551bedcc17e38225d4d1af58ab0483dde7f6afaee756e5c905d1"
-      ]
-    },
-    {
-      "name": "a45-M11-thin-upper-flank-from-actual-G3-block-230",
-      "script": "fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a45_M11_original_thin_upper_flank_from_source_block_230_4f20805d.json",
-        "--request-sha",
-        "1348e12324b3ab0ada1a86844ff5619745853822e1a633e683eedbd5bbce00a7",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "H040-actual-full-amplitude-and-selected-strain-peak-material-comparisons",
-      "script": "amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py",
+      "name": "H060-30-full-amplitude-and-two-energy-valley-flanks-from-real-sources",
+      "script": "amplitude_H060_fixed30_peak_and_two_valley_controls_from_23_measured_gradients_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -157,18 +27,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H040_selected_full_amplitude_and_component_peak_material_fields_4f20805d.json",
+        "parameters/H060_fixed30_peak_and_two_valley_controls_from_23_measured_gradients_4f20805d.json",
         "--plan-sha",
-        "58c2290e311f16f37722bf11bb5f4975e61f3590bcb6fdcbda3b7829dca0bca9",
-        "--max-steps",
-        "80",
+        "42fc076f106d76066f4d441f616f61a0f5f79de8b6e35b782dafd34680aef152",
         "--minutes",
-        "265"
+        "268",
+        "--max-steps",
+        "160"
       ]
     },
     {
-      "name": "H080-actual-full-amplitude-and-selected-strain-peak-material-comparisons",
-      "script": "amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py",
+      "name": "H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors",
+      "script": "amplitude_H020_fixed30_from_preserved_fields_in_own_material_space_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -177,33 +47,15 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/H080_selected_full_amplitude_and_component_peak_material_fields_4f20805d.json",
+        "parameters/H020_fixed30_preserved_fields_own_material_space_4f20805d.json",
         "--plan-sha",
-        "03929c499685326c71e1e3c3236fa97da436e87cd90138cb0ceff9e3902c7eb6",
+        "ed931c2fac8f2feb1037231764dd700bd42ba898f549c8a1ec639548d374d49b",
+        "--minutes",
+        "268",
         "--max-steps",
         "80",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "H060-three-remaining-full-amplitude-peaks-own-material-space",
-      "script": "amplitude_H060_three_measured_full_amplitude_fields_on_own_material_space_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H060_three_full_amplitude_endpoints_recovered_material_4f20805d.json",
-        "--plan-sha",
-        "276aab87c502dbc5f386db9b403c81a83b7bb07b27d264174e15bb9f15c5bc7d",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "265"
+        "--resume",
+        "47588027423/1/H020-30-fixed-curve-actual-fields-own-3045-material-space/15971198104/bd10c744d433ad35da2ebb4a955159e6ab0739d0b130c1bdd2d02b56a2cc48af"
       ]
     }
   ]
