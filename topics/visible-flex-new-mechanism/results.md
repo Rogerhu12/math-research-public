@@ -173,3 +173,5 @@
 - [Directed spatial witness coordinates through the nineteenth stage](results/R940-directed-implicit-midpoint-roots-enclose-the-moving-material-witnesses-at-the-nineteenth-physical-stage.md)
 - [Forty original middle controls with six actual material layouts](results/R940-forty-original-middle-spindle-controls-improve-the-opposed-ball-pair-and-the-latest-material-metric-on-the-same-six-layout-geometry.md)
 - [Changing the true initial and terminal images and measuring the two controlling positive-time tensors](results/R940-changing-the-actual-initial-and-terminal-spindle-improves-their-registered-metrics-and-reveals-an-independent-positive-time-pair-discrepancy.md)
+
+- [Actual long side-annulus fields and their independent physical failures](notes/2026-12-06-the-real-two-piece-side-annuli-fail-their-physical-geometry-and-are-stopped-after-the-closed-core-diameter-exclusion.md). Four full candidate fields were preserved before the two literal circles were excluded by the inward-parallel diameter theorem. Run47657984304 was then canceled; artifact15990519821 retains both grids and the real boundary jets. A different connection is required.
