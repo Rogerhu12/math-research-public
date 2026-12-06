@@ -121,3 +121,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R121导子一母项消灭](results/R121-vanishing-of-the-conductor-one-class-in-the-original-residual-quotients.md)对所有充分大split研究p，若usual Sel_p(E137/Q)维数D≥3，则R118两个真实残余商中的原η母项皆零。split辅助s的两horizontal、2A/2B finite–sing符号、p处flat与unramified下降和同一Frob四坐标Cheb均保；仍未给R112有效Q的mixed中心响应。
 
 - [R122真四维群环trace](results/R122-a-four-dimensional-group-ring-trace-with-the-exact-original-central-response.md)用固定quartic的Kummer覆盖，构造自由秩4的Z_p[μ_(p^a)]表示；原cofactor=[κ_C]+Tr V0−Tr V_(p^a) mod I²，保完整p^a。其残余relative homology含指定P±2T的真Kummer列，沿R112中心响应4z。原142态角Fourier与该trace的比较仍未证，普通GL2或全split残余升阶不能替代。
+
+- [R116有限反圆分height](results/R116-supplement-the-finite-anticyclotomic-height-of-the-marked-miller-value.md)逐处付原Γ的113/16433相交修正和2、137处，按固定Artin/J取向给〈c₀NP,2T〉=Z_Q^(2c₀)；−I族上jZ=4h_Q(P,iP′)。原角比较精确为带ξ的CM Pfaffian有限互反；已核文献的解析leading式仍不替代它，未知p-divisible系数不可当unit。
