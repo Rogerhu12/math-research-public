@@ -12,6 +12,7 @@ high = here.parent / "2026-12-06-e68bc6c3-matching-high-strip"
 face, case = map(int, sys.argv[1:3])
 fourth = 100 <= case < 132
 segment = case - 100 if fourth else case
+medium = not fourth and segment in (2,13)
 width = 1/16 if fourth else 1/8
 left = -1 + segment * width
 side = (2*face - 1) if fourth else (-1 if segment < 8 else 1)
@@ -24,7 +25,7 @@ if face not in (0, 1) or not 0 <= segment < (32 if fourth else 16) or not halves
 work = pathlib.Path(os.environ["RUNNER_TEMP"]) / f"horizontal-{face}-{case}"
 rows = work / "rows"
 rows.mkdir(parents=True, exist_ok=True)
-env = dict(os.environ, R422_FREQUENCY=str(face), R422_MOMENT="2" if fourth else "1")
+env = dict(os.environ, R422_FREQUENCY=str(face), R422_MOMENT="2" if fourth else "1", R422_MEDIUM="1" if medium else "0")
 tags = ("m", "zero", "p")
 knots = [left + i * width/2 for i in range(3)]
 
@@ -73,6 +74,10 @@ for material, tag in zip(knots, tags):
     selection.append([material, inner, root])
 print("SELECTED", json.dumps(selection), flush=True)
 rim = last_obj(node(here / "prices.mjs", work, side))
+rim_file = work / "rim-budget.json"
+dump(rim_file,rim)
+sigmas = [".0000746",".00070"] if fourth else [".00045",".0014"] if medium else [".000575",".00165"]
+joined_rows = last_obj(node(full/"joined-moments.mjs",work,sigmas[0],rim_file))
 for tag in ("zero", "m", "p"):
     node(high / "side-root-resample.mjs", work, rows, tag)
 trial = work / "trial.gz"
@@ -103,7 +108,7 @@ def one_half(half):
     tmp.mkdir(exist_ok=True)
     result = {"face": face, "moment": 2 if fourth else 1, "senseSide": side, "segment": segment, "half": half, "geometryKnots": endpoints,
               "trialKnots": knots, "selection": selection, "trial": trial_sha, "rim": rim,
-              "baseline": baseline, "sigma": [".0000746", ".00070"] if fourth else [".000575", ".00165"]}
+              "baseline": baseline, "sigma": sigmas}
     try:
         rg, ag = tmp / "root-geo.json", tmp / "ann-geo.json"
         node(here / "geometry.mjs", center, str(radius), rg, extra={"R422_GEOMETRY": "root"})
@@ -137,6 +142,7 @@ def one_half(half):
             radii=Y, weights=W, requested_end=end, root_script=here / "root-check.mjs",
             scalar_script=here / "scalar.mjs", overlap_script=here / "overlap.mjs",
             annular_script=here / "ann-check.mjs")
+        result["trueMomentIntervals"] = [[row["frequency"],*row["conditional"]] for row in joined_rows["rows"]]
         if fourth:
             result["trueSignedFourthLower"] = result.pop("trueSignedFirstLower")
     except Exception as exc:

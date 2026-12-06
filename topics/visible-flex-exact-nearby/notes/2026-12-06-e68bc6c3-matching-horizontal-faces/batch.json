@@ -1,47 +1,22 @@
 [
  {
   "face": 0,
-  "segment": 14,
+  "segment": 2,
   "halves": "0,1"
  },
  {
   "face": 0,
-  "segment": 114,
-  "halves": "0,1"
- },
- {
-  "face": 0,
-  "segment": 115,
-  "halves": "0,1"
- },
- {
-  "face": 0,
-  "segment": 117,
-  "halves": "0,1"
- },
- {
-  "face": 0,
-  "segment": 118,
+  "segment": 13,
   "halves": "0,1"
  },
  {
   "face": 1,
-  "segment": 113,
+  "segment": 2,
   "halves": "0,1"
  },
  {
   "face": 1,
-  "segment": 114,
-  "halves": "0,1"
- },
- {
-  "face": 1,
-  "segment": 116,
-  "halves": "0,1"
- },
- {
-  "face": 1,
-  "segment": 117,
+  "segment": 13,
   "halves": "0,1"
  }
 ]
