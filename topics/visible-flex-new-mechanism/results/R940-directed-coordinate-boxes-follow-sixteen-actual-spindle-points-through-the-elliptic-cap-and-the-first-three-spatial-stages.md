@@ -1,0 +1,18 @@
+# Directed coordinates through the positive-time spindle cap and three subsequent physical maps
+
+The five terminal surface points and eleven middle-frame points from the [static source enclosure](R940-sixteen-unmarked-spindle-source-points-have-directed-physical-coordinates-before-the-positive-time-polar-motion.md) have been propagated to depth 28 of their measured physical ancestry. The comparison norm is Euclidean distance from each actual point to its previously stored numerical position at that particular depth. The quantities in the table bound the maximum over all the indicated points.
+
+| Physical stage | Final time, five points | Time 0.4297180823948236, eleven points |
+|---|---:|---:|
+| Elliptic polar replacement, yaw and height | 5.306546e-9 | 2.786955e-7 |
+| Depth 30, horizontal section matrix | 5.320439e-9 | 2.787972e-7 |
+| Depth 29, calibrated cap height | 5.320439e-9 | 2.787972e-7 |
+| Depth 28, two horizontal shears and the positive height primitive | 5.370067e-9 | 2.790919e-7 |
+
+The exact input to each calculation is the same geometric point used by the static support enclosure. A positive material diffeomorphism preserves the set of possible geometric points, which suffices for an unmarked reach test. The changing hard shape is evaluated with the stored endpoint parameter 0.86, lift 0.14685992698940398, yaw zero and the original smooth time law. The physical yaw in the chart of the original cap and the separate yaw of the polar motion both enter the evaluation.
+
+For the elliptic coordinate let (q=1-h^2sin^2 v). Throughout this calculation (|h|<.949), (q>.099), and the absolute derivatives of (q) of orders one through four are bounded by (1,2,4,8). Four differentiations of (sqrt q) thus give an absolute bound of 7000. Composite Simpson quadrature with 512 equal panels encloses the signed elliptic integral, including the remainder (7000|v|^5/(180\,512^4)). A floating inverse supplies only a trial argument. The interval integral residual divided by (sqrt{1-h_0^2}) bounds its argument error by monotonicity. The vertical cutoff acts on the original height, and the second horizontal cutoff acts on the updated height. Both saturations include their analytic transition thresholds and the values in the restored class.
+
+The first horizontal matrix and the time-dependent heights use directed de Boor evaluation on every compatible span. For the two shears, the second horizontal coordinate uses the already sheared first coordinate. For the vertical primitive the degree-five coefficient increments are multiplied by their actual six-knot spans divided by six to form degree-six antiderivative coefficients. The program propagates coordinate enclosures at 160-bit Arb precision, rounds their endpoints outward, and compares rational squared distances to the retained numerical locations. No station inverse, surface fit or PDE from the previous point calculation was repeated.
+
+Run 47649381087, job 146081688007, completed in 15.252936679 seconds including import. The reproducible source is `scripts/r940_propagate_sixteen_directed_spindle_points_through_the_true_elliptic_cap_motion_and_the_first_three_physical_spatial_stages.py`, blob bf0eae4ed58aea8bb823efb1e4787b4f730fa7df. Configuration a1574a70c1dc0ade846b9ebe6360377eb38c58f3 pins the original physical definitions and the archived source boxes. Artifact 15987995952 has 6,605 bytes and SHA-256 558cd8b8aa8722158c1808bfe174f935de466fc2a5b22593419b44398d2effbf. It contains all sixty-four coordinate boxes and their exact squared-error bounds. A position-only exclusion for the complete moving surface still requires propagation through the later physical maps.
