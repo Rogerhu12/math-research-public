@@ -1,0 +1,35 @@
+{
+  "a60": {
+    "archive_id": 15982503476,
+    "success": true,
+    "status": "two_source_local_fold_candidates",
+    "files": [
+      "actual_M11_fold_and_retained_material_sections.json",
+      "initial_sections/G3.json",
+      "initial_sections/G5.json",
+      "measured_centers/G3.json",
+      "measured_centers/G5.json",
+      "source_cursors/points_center-G3-01_G3.json",
+      "source_cursors/points_center-G3-02_G3.json",
+      "source_cursors/points_center-G5-01_G5.json",
+      "source_cursors/points_embedded_M9_fold_in_M11_G3.json",
+      "source_cursors/points_embedded_M9_fold_in_M11_G5.json",
+      "source_cursors/points_original_interior_G5.json",
+      "trials/01.json",
+      "trials/02.json",
+      "trials/03.json"
+    ]
+  },
+  "a30": {
+    "archive_id": 15982452829,
+    "success": true,
+    "status": null,
+    "files": [
+      "M11_original_sections/saddle-M11-01.json",
+      "M11_original_sections/saddle-M11-02.json",
+      "M11_original_sections/saddle-M11-03.json",
+      "M11_original_sections/same_middle_M11.json",
+      "actual_a30_K81_M11_pair_and_source_cursors.json"
+    ]
+  }
+}

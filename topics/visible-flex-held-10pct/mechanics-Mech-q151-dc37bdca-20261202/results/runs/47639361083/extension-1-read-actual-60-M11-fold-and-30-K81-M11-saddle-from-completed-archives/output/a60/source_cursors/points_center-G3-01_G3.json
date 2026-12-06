@@ -1,0 +1,49 @@
+{
+  "state": {
+    "member": "points/center-G3-01/G3/states/7d9552e13424b8ab18e28f9af4e2a96dd8fc7c87cca7becfa7ac6a9c5c9e8489.npz",
+    "progress_sha256": "759e0a7c217206faad451bf6eb419669cc4c15c97935ce50fb5b38b0d8ae464f",
+    "checkpoint_sha256": "7d9552e13424b8ab18e28f9af4e2a96dd8fc7c87cca7becfa7ac6a9c5c9e8489",
+    "x_sha256": "ea3ae2c2f04719f9ed771471b7cd2502863a12725b8c206507ffce8db7b2c896",
+    "parent": {
+      "C_mm": 7.496610359322628,
+      "incoming_h_mm": 0.002537558809979872,
+      "predicted_C_mm": 7.340081946802099,
+      "state": "points/embedded_M9_fold_in_M11/G5/states/f6962a978b615b4fc2dca7fda235600f56b6d6fa380b4975ed22ae8e934a22dc.npz",
+      "state_sha256": "f6962a978b615b4fc2dca7fda235600f56b6d6fa380b4975ed22ae8e934a22dc",
+      "x_sha256": "e066e3883c1b4cf5166d39796c1e1ffc2e838735bbb55156b98fe695285def4d"
+    },
+    "h_mm": 0.0025722144609405364,
+    "C_mm": 7.340081946802099,
+    "status": "solved",
+    "fixed_section_D_sha256": "348efdb66b8e5a695cefc5c4eace17f7076a01277e02f32dc03476fbf03eba66",
+    "one_mm_radial_lift_sha256": "b97be52054a189df4bdb080a3ab4ec2e1cfcd1f112443f264da1219e79d92a00",
+    "source_block_coverage": {
+      "full_section": {
+        "completed_blocks": 328,
+        "contract_sha256": "bf0601d9b0be35df165501c8d2cbf1b0c75055953e1a3a2288c30bec853fd827",
+        "index_sha256": "d91a610527f03dbec5189a2e9986d043ae00dcabb1244522ecb2128697104daf",
+        "resumed_blocks": 0
+      },
+      "line": {
+        "completed_blocks": 328,
+        "contract_sha256": "68627fd80186b05dd04c22d4ff447c5f855c17822b32f5aaffe20472d7728998",
+        "index_sha256": "565a984fca1a1a1ea34d6070f6f45e82bd0bcaa0945da1b78c9aa61cb2a6e447",
+        "resumed_blocks": 0
+      }
+    }
+  },
+  "directional_derivatives": {
+    "member": "points/center-G3-01/G3/states/blocks/directional_derivatives/index.json",
+    "sha256": "fc03a1d614f9ee699aab9500844d7271c48c4cc23cff350060b8439be3f0b4c3",
+    "completed": 328,
+    "total": 328,
+    "contract_sha256": "e9f328739e66aebd98c7fedb59b50344436b61b99d6fed44d7c82627d3712c85"
+  },
+  "full_section": {
+    "member": "points/center-G3-01/G3/states/blocks/full_section/index.json",
+    "sha256": "d91a610527f03dbec5189a2e9986d043ae00dcabb1244522ecb2128697104daf",
+    "completed": 328,
+    "total": 328,
+    "contract_sha256": "bf0601d9b0be35df165501c8d2cbf1b0c75055953e1a3a2288c30bec853fd827"
+  }
+}

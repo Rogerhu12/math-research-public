@@ -1,0 +1,68 @@
+{
+  "state": "points/center-G5-01/G5/states/b5a0777272b9d316123f8d575df6786266f0836a05e2fff5d45421fcfafccd5d.npz",
+  "npz_sha256": "b5a0777272b9d316123f8d575df6786266f0836a05e2fff5d45421fcfafccd5d",
+  "x_sha256": "3d14c3b4296e6356ebf710158fe902136e125c5dd1f9c936a23356d55e574620",
+  "source_parent": "dffa98cf66217e9b2e5dc5eb9c82979ec43160aaf806c6a7b8c0aa2a03cc1007",
+  "order": 5,
+  "h_mm": 0.0025628953481476808,
+  "C_mm": 7.334679427766478,
+  "r_N": 5.365056819908054e-11,
+  "relaxed_r_N": 5.3587452317137475e-11,
+  "k_N_per_mm": 2.2620974381085832e-11,
+  "physical_rank": {
+    "analytic_dr_dh": 0.0007926749890920625,
+    "dr_dh_secants": [
+      0.0007926752233618905,
+      0.0007926767862113233
+    ],
+    "dr_dh_observed_error": 1.7971192608047873e-09,
+    "transverse_dr_dh": true,
+    "transverse_dk_dC": true,
+    "scaled_J_N": [
+      [
+        2.0315430421370605e-06,
+        2.0307803772896107e-10
+      ],
+      [
+        2.1302568073321117e-06,
+        4.635434872502094e-05
+      ]
+    ],
+    "scaled_singular_values_N": [
+      4.640336617525215e-05,
+      2.0293877315081915e-06
+    ],
+    "scaled_condition": 22.865697596765454,
+    "scaled_observed_derivative_error_bound_N": 6.558625627800867e-12,
+    "fold_rank_resolved": true
+  },
+  "full_tangent": {
+    "replay": {
+      "k_N_per_mm": 2.2620927820969217e-11,
+      "force_N": 5.365056819908054e-11,
+      "relaxed_radial_force_N": 5.3587452315787135e-11,
+      "dr_dh_N_per_mm": 0.000792674989092034,
+      "projected_inf": 1.5821792452147008e-11,
+      "energy_J": 9.805627059086299e-09
+    },
+    "H_sha256": "c47cee9fb12b3150cd050640a9c6abd971e92d2be0ef9fd0cb46a70254cc59eb",
+    "radial_tangent_sha256": "180c4c97abd51c8d5382024d4fd8028343bf5e7a78e64df4b50f4fd36a02a9eb",
+    "wall_tangent_sha256": "bdc08997172ead4eb65f2a4c55e126310746680b9ef2f2c2b006dd5efd0a19d9",
+    "original_full_tangent_reassembled": false
+  },
+  "physical_observables": {
+    "energy_J": 9.805627059086299e-09,
+    "membrane_J": 1.2479975396036815e-09,
+    "bending_J": 8.557629519482619e-09,
+    "mid_abs": 1.3536665482752787e-05,
+    "exterior_abs": 3.751842416740569e-05,
+    "interior_abs": 4.1318437572120756e-05,
+    "actual_C_S_mm": [
+      7.334679427766478,
+      0.0
+    ],
+    "min_area_ratio": 0.9999846850971841,
+    "gauge_inf": 2.314647209896713e-14,
+    "registration_min_eigen_mm2": 1869.2953751727898
+  }
+}
