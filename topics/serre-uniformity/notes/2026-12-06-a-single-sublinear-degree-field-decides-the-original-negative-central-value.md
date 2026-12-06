@@ -37,7 +37,7 @@ $$
  R\Gamma(G_{K,S},\,U\otimes\Lambda^\#)\longrightarrow
  R\Gamma(K_v,\,U\otimes\Lambda^\#)\right)[-1].
 $$
-$\Lambda^\#$ 是反向正则作用；$S$ 外的未歧条件已包括在 $G_{K,S}$ 内，其余 $S$ 中离七位不产生修正。此复形完美且派生基变换相容，见 [Nekovář《Selmer complexes》§§8.4–8.10，特别 Proposition 8.10.1](https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=198)；此处仅用了全局、当地常见复形的基变换及其锥。亦可直接核对 Castella 同文 Proposition 5.4.1，其假设回指 Theorem 4.3.5，(5.11)、(5.15)–(5.18) 列出基变换中的当地核与 Tamagawa 因子；在这里所有相关零阶群都因上述非平凡角分量而消失。有限层 Poitou–Tate 使它的二阶群为互补离散 Selmer 的 Pontryagin 对偶。用完整局部复形作零/全条件时可能出现的零阶局部项为零（严格一端的余惯性非平凡）。取逆极限或用 Iwasawa 对偶即得 $H^2(\mathcal C)=X_v(\Phi)$，至多取群环反演惯例，它固定增广。在增广特化同理有 $H^2(\mathcal C\otimes_\Lambda^{\mathbf L}\mathbf Z_7)=H^\vee$；这里亦用了上面的整有限条件和 Shapiro。
+$\Lambda^\#$ 是反向正则作用；$S$ 外的未歧条件已包括在 $G_{K,S}$ 内，其余 $S$ 中离七位不产生修正。此复形完美且派生基变换相容，见 [Nekovář《Selmer complexes》§§8.4–8.10，特别 Proposition 8.10.1](https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=198)；此处仅用了全局、当地常见复形的基变换及其锥。亦可直接核对 Castella [作者网页本 Proposition 5.4.1、Theorem 5.4.2](https://web.math.ucsb.edu/~castella/Katz.pdf#page=28)，即 [arXiv v3 的 Proposition 5.2.1、Theorem 5.2.2](https://arxiv.org/pdf/2407.11891v3#page=26)。两版的假设都回指 Theorem 4.3.5；作者网页本 (5.11)、(5.15)–(5.18) 列出基变换中的当地核与 Tamagawa 因子；在这里所有相关零阶群都因上述非平凡角分量而消失。有限层 Poitou–Tate 使它的二阶群为互补离散 Selmer 的 Pontryagin 对偶。用完整局部复形作零/全条件时可能出现的零阶局部项为零（严格一端的余惯性非平凡）。取逆极限或用 Iwasawa 对偶即得 $H^2(\mathcal C)=X_v(\Phi)$，至多取群环反演惯例，它固定增广。在增广特化同理有 $H^2(\mathcal C\otimes_\Lambda^{\mathbf L}\mathbf Z_7)=H^\vee$；这里亦用了上面的整有限条件和 Shapiro。
 
 在闭点 $(7,\gamma-1)$ 上，全局 $H^0$ 及严格七位 $H^2$ 均为零，故锥的上同调仅在次数 $1,2$。其 Euler 特征为零，因为虚二次域的全局秩一剩余模取 $-1$，$K_v=\mathbf Q_7$ 的当地项也取 $-1$。完美性与极小自由模型于是给出一个真正的等阶方阵 $M$，使 $\mathcal C$ 由 $\Lambda^a\xrightarrow{M}\Lambda^a$ 表示。由 (3)，余核挠；在高度一离散估值环上取 Smith 标准形得 $(\det M)=\operatorname{char} X_v(\Phi)$。因此当 $H$ 有限时有无误差的等式
 $$
@@ -55,7 +55,7 @@ $$
         {\Gamma(2)\over\Omega^3}{2\pi\over\sqrt3}
         (1-\Phi(v)^{-1}/7)(1-\Phi(\bar v))L(g,2)\right). \tag{5}
 $$
-两个周期始终取同一个固定普通 CM 椭圆曲线及其微分。括号中为插值定理的代数量。模的完整素因子都是 $\Phi$ 本身的分歧素，所删 Euler 本来为一。在 $v$ 的嵌入下 $v_7(\Phi(v))=-2,\ v_7(\Phi(\bar v))=1$：在 $\psi^\tau$ 上分别是 $0,3$（七处分裂并以共轭 CM 素元的立方计），$\mathrm N^{-2}$ 各减二，有限扭为单位。故两个括号因子都是七单位。特别是插值中的 $7$ 不产生随 $p$ 的修正。
+两个周期始终取同一个固定普通 CM 椭圆曲线及其微分。原定理的 L 因子写作 $L_{\mathfrak c}(\xi,0)$，第一 Euler 因子才取 $\xi(v)^{-1}$。这里 $\xi=\Phi=\psi^\tau\delta\,\mathrm N^{-2}$，故 $L(\Phi,0)=L(\psi^\tau\delta,2)=L(\psi\delta,2)=L(g,2)$；中间等式逐个交换共轭素理想，利用 $\delta^\tau=\delta$。原文 Proposition 2.3.1 的 (2.1) 也采用同一规范。括号中为插值定理的代数量。模的完整素因子都是 $\Phi$ 本身的分歧素，所删 Euler 本来为一。在 $v$ 的嵌入下 $v_7(\Phi(v))=-2,\ v_7(\Phi(\bar v))=1$：在 $\psi^\tau$ 上分别是 $0,3$（七处分裂并以共轭 CM 素元的立方计），$\mathrm N^{-2}$ 各减二，有限扭为单位。故两个括号因子都是七单位。特别是插值中的 $7$ 不产生随 $p$ 的修正。
 
 选择任何一个已知中央非零的同进程素数 $p_0$（R1992 的半密度已保证存在）。将 (5) 与 $p_0$ 的同式相除后，全部复与七进周期抵消。由 R1916 (1916.16) 的固定 Manin 整周期及其整对称平方多项式，
 $$
