@@ -24,7 +24,9 @@ API按根规8发表小文本。16:11–18再次403，16:22恢复；完整R1991�
 - R1992：正文bd8486c760c54561174df8855a8abac671de21e6，全登记c37b955f6958298fdb333b86093ec96639ffc1e6。
 - R1993：正文0fc1fe34bd18d066cb4d4aaa6b19479078ad583f，全登记3855209189a519b68348c98486674375cc895fcd；同一原节点的独立Hecke读数、逐层重数、每个指定η的不同系统及准确根号。
 
-- R1994：正文b596535e1dc81ef45273076a5af7bc5c4cb1153d，本轮登记，原零节点与k≍√p全短同源。
+- R1994：正文b596535e1dc81ef45273076a5af7bc5c4cb1153d，全登记a6bbd119b12005587448593e333697e908613130，原零节点与k≍√p全短同源。
+
+- R1995：正文e3aed04abbc1d37dea0e1778931d835575bab1aa，本轮登记，原1728三标记及真Q-WC。
 
 R1981–1988正文、脚本、全登记、独立核验哈希及旧失败输入全部在档案。R1980负k−11候选撤号未发；不可重计旧R1277等已空原k支。
 
@@ -33,17 +35,17 @@ R1981–1988正文、脚本、全登记、独立核验哈希及旧失败输入�
 1. **原浅析取。** R1912只在同一活跃非CM一次块、真实非极大浅三次格及先行条件下迫Robert端点v*(J_{p,1})≥2或L(f_-χ−p,2)=0；J_{p,1}不是j(E)。R1963低d读e_{α⁻¹}Sha(E₀)，R1967正Robert读e_{χ^(−a−1)}Sha(E₄)，另有e_α而非e_{α⁻¹}。未证明正槽⇒d>0，也未证明所有原点必进此浅支。R1992真高Sel₂维1+ε_p，ε_p=((r_p−1)/p)、r_p³=2；ε负在两模24进程各半并迫负中央非零。中央零进一步迫高有理维2及原低生成元在Q₂八可除。辅2深度不能代原p严格d，不能与旧密度相加。
 2. **原低严格槽。** R1965原E₄^(−p)秩一及相应Sha输入已付；R1973/75只余d，R1977 d有限，R1981 iδ−i₁=1、λ₁=0、λδ=2d+1，零性恰原未重新本原化Pic(O_p²)δ一次矩非零。R1989真3分歧两属迹自扭只含一个Fp数；有真实盲域，也有FH非挠输入。固定R且同伴L非零时指数<p，读数零恰d>0，尚未证单位。
 3. **全原非堆栈节点。** R1991直接用原方类χd*=χKχk，任意二进型、符号、分母和高度。完整p-line闭点域的Norm/Frob与整RR移动给整个A(Q)恒等节点e_S^24=1，非仅CM子群。原WC单p，真有限Selmer定位余核、原H=cut12λ的所有高ℓ层及2/3损失已付。R1993把同一字符放大到k≫√p/log²p，真rank≫√p/loglog p；每个指定高ℓ本原η至少k个不同新系统中央零。准确根号由二进数据决定，p1mod4实际全负，不能把自动零充矛盾。仍缺同域反向秩或同角色非零/节点全像输入。
-4. **固定域与新覆盖。** R1979/83/86/87/88已排准确正负固定积域支或给绝对有限界，1728门各自未付，范围见档案，不能推广任意变化域。R1994已付特殊j0的真实MW/WC/Hecke全扩围，j1728另稿root正核；它们仍只给原异常必要条件。
+4. **固定域与新覆盖。** R1979/83/86/87/88已排准确正负固定积域支或给绝对有限界，1728门各自未付，范围见档案，不能推广任意变化域。R1994已付j0；R1995真三标记、Q扭WC及原H增秩已付j1728。三种约化都有真实必要条件，尚无反向输入，不是排空。
 5. **全部原匹配图与准确toric商。** R1944–45对任意原E、无高度/D界给≥logp/(60·30¹⁵)−3真Kani CM匹配边。全p惰垂直轨P1拉回恒盲；真实ordinary接触深度可保，SS Hecke主化仅首层。错接触总质量尚无统一界。R1990只在p1mod4准确J₀(p)^(χp)给近线性秩一商和a_tor−s_p真QC方向，未排共同根，不能搬入2处sign型Y⁻。
 6. **变化导子。** R1946/49辅助非CM水平随J；R1950–52仅准确三挠窗，R1953/55/56原九层一致Selmer上界未付。旧O0–O6没有全体覆盖证明。当前两种异常素数投影都未证有限，秩下界、密度、固定域有限性均不完成主量词。
 
 ## 已成独稿、当前核验与分工
 
 - height 的 j0 完整扩围：notes/2026-12-06-zero-supersingular-node-and-the-full-short-isogeny-family.md，b43b2e7b99be79131be1fb1b32658c3c5ee4a79f。原p惯性index≤3，厚3原始圈；范数1三阶自同构使全n≤c√p的短端落同一虚域，真Hecke新列全被3除，统一只损一次。已正式为R1994，root完整独核。
-- height 的1728三标记：notes/2026-12-06-cubic-marking-at-1728-and-the-original-one-place-Weil-Chatelet-class.md，cdc6616c07dc2af5b7e30bf75b9f867a3042bfa9。X:j=Jy³，F=Kζ₃、δ=χKχ−3、r=(y−ζ)/(y−ζ²)，扭后Cor降Q、Mackey在原H分裂；p满初部、3处真四阶型与真挠界、k≫√p。global已交核，root正核完整，拟R1995，不先当排空。
+- height 的1728三标记：notes/2026-12-06-cubic-marking-at-1728-and-the-original-one-place-Weil-Chatelet-class.md，cdc6616c07dc2af5b7e30bf75b9f867a3042bfa9。X:j=Jy³，F=Kζ₃、δ=χKχ−3、r=(y−ζ)/(y−ζ²)，扭后Cor降Q、Mackey在原H分裂；p满初部、3处真四阶型与真挠界、k≫√p。global和root已完整交核，亲读MiedaTh5.3及(2,3)特例；正式R1995，不称排空。
 - global 的固定Hecke消tors：notes/2026-12-06-fixed-hecke-annihilator-of-cyclic-torsion-cohomology.md，7a53707cfbfc11601291ce163d971a11c0ec1bdb。B=6，U=P_B(T_r)−1−r^B在循环tors H¹上零；验证Uv_i即可给v_i自由格同阶。真好约化/diamond不可漏；变化坏扭不能照搬固定r。
-- global 全E满二统一Jac稿：notes/2026-12-06-all-original-primes-full-two-marking-and-uniform-cyclic-rank-growth.md，15cddbfbd31712d51918e794bc3d32dc7860e64e。F=KQ(E[2])、同一J₂(p)、原H及Hecke消tors，待root独核；global继续寻找反向全局输入。
-- kummer 辅3真负权四稿：notes/2026-12-06-actual-negative-weight-four-ternary-selmer-plane-and-quadratic-ray-class-groups.md，2fb7d76748291d1d99df0571d7837dfb025232f3。真实π² Bockstein、未扭BT标定3处平面、Q上互对偶一维模与准确ray类群；height已独核，root待审登记，不先计联合密度。后续尝试真3-local低点消费者。
+- global 全E满二统一Jac稿：notes/2026-12-06-all-original-primes-full-two-marking-and-uniform-cyclic-rank-growth.md，15cddbfbd31712d51918e794bc3d32dc7860e64e。F=KQ(E[2])、同一J₂(p)、原H及Hecke消tors，root已核主体和固定r^6整消子，ES原文已亲读；拟R1996。global继续原Std正号的反向全局输入。
+- kummer 辅3真负权四稿：notes/2026-12-06-actual-negative-weight-four-ternary-selmer-plane-and-quadratic-ray-class-groups.md，2fb7d76748291d1d99df0571d7837dfb025232f3。真实π² Bockstein、未扭BT标定3处平面、Q上互对偶一维模与准确ray类群；height和root已核母稿；后续真3-local低点/三挠交补稿a3da403f7113903c8f8bcc5013d3e39209fdcba8已成，root核原文后合R1997，不先计联合密度或全族单位。
 
 ## 保留的规矩与未付原门
 
