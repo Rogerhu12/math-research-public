@@ -21,7 +21,8 @@ export function prepareDirectedMetricClock(metric,times,{tolerance='1e-18',maxLe
   if(!q||width>allowed){const c=(a+b)/2;if(c===a||c===b)throw Error('unresolved exact metric seam '+a+' '+b);rejected++;append(a,c,depth+1);append(c,b,depth+1);return;}
   const centerLog=add(LW,q.half),L=J.c(centerLog),R=J.c(add(LW,mul(sub(fromFloat(b),fromFloat(a)),hull(Z,add(m.range.u[0],sym(m.flatUError))))));
   for(let j=1;j<=N;j++){L[j]=div(mul(m.h,m.u[j-1]),I(j));R[j]=div(mul(m.h,m.range.u[j-1]),I(j));}
-  const inv=J.exp(J.scale(L,I(-2))),ran=J.exp(J.scale(R,I(-2))),flatLog=mul(m.h,m.flatUError),
+  const flatLog=mul(m.h,m.flatUError);R[0]=add(R[0],sym(flatLog));
+  const inv=J.exp(J.scale(L,I(-2))),ran=J.exp(J.scale(R,I(-2))),
    flatFee=mul(scale(flatLog,2),exp(add(neg(scale(R[0],2)),scale(flatLog,2)))),
    reciprocalRemainder=add(norm(ran[N]),flatFee);
   pieces.push({a,b,model:m,reciprocal:inv.slice(0,N),reciprocalRemainder,logLeft:LW,logCenter:centerLog});
