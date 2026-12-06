@@ -1,0 +1,13 @@
+{
+  "source": "ba3e319b49cd41f00c02fa71ab8ac82ef5a33d22",
+  "route_artifact": 16015319535,
+  "graph_artifact": 16015972572,
+  "reference": 16005963481,
+  "true_cap": 16006328926,
+  "precision_bits": 144,
+  "tested_fields": 5,
+  "tested_graphs": 2,
+  "endpoint_radius_allowance": 0.00001,
+  "return_method": "Fermi-frame derivative support, true clock, source spatial envelope",
+  "positive_cap_method": "monotone analytic convex scaling and signed outward normals"
+}
