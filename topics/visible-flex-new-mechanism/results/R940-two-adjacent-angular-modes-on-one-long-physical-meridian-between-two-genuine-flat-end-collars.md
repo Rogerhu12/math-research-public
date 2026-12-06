@@ -1,0 +1,43 @@
+# Two adjacent angular modes on one long physical meridian between two genuine flat end collars
+
+The two finite angular matching conditions on the earlier short annulus leave an independent geometric requirement. A meridian between the tilted inner opening and the outer horizontal circle must have length at least the vertical distance between its endpoints. The old high-mode core has radial endpoints near 2.19 and 2.32. We retain the natural lines already computed at its two accumulating flat tails and insert a long unscaled meridian between the core and the outer tail. This changes the physical transfer equation for every angular mode.
+
+## Geometry of the new outer meridian
+
+In physical radius \(r\), let \(w=h'(r)>0\), \(P=w/\sqrt{1+w^2}\) and \(Z=1-P^2\). The donor is the surface of revolution \((r\cos u,r\sin u,h(r))\). Its true meridian element is \(dr/\sqrt Z\). Its signed principal curvatures, up to simultaneous reversal, are \(P_r,P/r\), and \(K=P P_r/r=-dZ/d(r^2)\). The static template sought in the research problem would be a different embedding of a radial metric with prescribed noncoaxial hard openings.
+
+Use \(R=2.32\), successive physical widths \(1.09,.055,.161,.012\), and endpoints \(a,b,c,e_0\) at their successive partial sums from \(R\). Thus \(a=3.410,\ b=3.465,\ c=3.626,\ e_0=3.638\). Put \(P_m=\sqrt{1-.01^2}\), \(P_f=.004\), \(e=.03\). Let \(S\) grow from zero to one with derivative bounded by \(1/(1-e)\). On \(0\le t\le e\) take \(S=e(t/e)^3[1-t/(2e)]/(1-e)\), on the middle interval \(S=(t-e/2)/(1-e)\), and on the last interval use \(S(t)=1-S(1-t)\). Both joins are \(C^2\).
+
+* The rise has \(P=P_m S((r-R)/1.09)\). The two true principal curvatures on this whole rising part have absolute values bounded by \(1/[1.09(1-e)]<.947\) and \(1/R<.432\). Removing a small part at the virtual foot below does not increase these bounds.
+* The plateau has \(P=P_m\). Its intrinsic length equals \(5.5\). Its contribution to the actual axial displacement of this rotational donor is \(.055\sqrt{9999}>5.4997\).
+* The return uses \(t=(r^2-b^2)/(c^2-b^2)\), \(Z=(1-S(t)).0001+S(t)(1-P_f^2)\). Thus \(|K|\le1/[(1-e)(c^2-b^2)]<.904\) on the complete return. The decrease of \(P\) from \(P_m\) to \(P_f\) forces a true principal curvature of magnitude at least \((P_m-P_f)/.161>6.18\) somewhere on this donor.
+* The last .012 interpolates \(\log w\) from \(\log(P_f/\sqrt{1-P_f^2})\) to \(-320\log 2\) by the quintic \(10t^3-15t^4+6t^5\). The signed Gauss curvature there satisfies \(|K|=|(\log w)_r|P^2 Z/r<.154\). The logarithmic derivative vanishes at both ends.
+
+Continue into the genuine accumulating outer flat tail with the original mass and resistance widths in \(\log r\). They are \(.02\,2^{-k}\) each, and its two smooth log joins have width \(.02\,2^{-12k}\) each, \(k\ge5\). Its total log span is \(4(.02)2^{-5}+2(.02)2^{-60}/(1-2^{-12})\). The outer flat starts below \(3.648\), leaving a positive open collar before the hard radius \(3.65\).
+
+There is enough curvature room in the actual deep tails themselves. Normalize the first slope to \(2^{-320}\). On layer \(k\), the derivative of the switch between log slopes is at most eight times the log contrast divided by the join width. For the switch \(\operatorname{logistic}(1/(1-t)-1/t)\), this follows on \([1/4,3/4]\) using the logistic derivative bound and on each endpoint quarter using the exponential. The log contrast is at most \(8k\log 2\) and the largest slope is at most \(2^{-320+5^{3/2}-k^{3/2}}\). Since \(12k-k^{3/2}\le256\), the bound on \(|dw/d\log r|\) is already below \(2^{-30}\) for \(5\le k\le1024\). For \(k>1024\) the exponent is at most \(-20k\) before the fixed prefactor. Both true principal curvatures are small on these accumulating ends. The marked limitation of the radial donor is its compact falling region.
+
+## Attaching this fixed mountain to the spectral core
+
+Use the previous rank-four Gel'fand–Levitan core with dispersion \(53\), end parameter \(.003\), initial derivative gap coefficient \(.07\), and two variable inserted energies near \(36,49\). Its scalar fields \(u_0,u_1\) give \(W=u_0'u_1-u_0u_1'\), physical radius \(r=R u_1/u_0\), and slope \(w_c=M R W\). The outer core radius is \(R\) for every choice of these energies. A common multiplicative \(M>0\) has no effect on the central scalar matching equation. The preceding formal high-mode core and the four natural tail lines are recorded in [the two-mode construction](R940-two-prescribed-angular-Dirichlet-modes-fit-on-a-short-physical-annulus-with-a-uniform-gap-to-every-other-mode.md).
+
+Write \(x=M^{1/5}\), \(d=500\sqrt M\) and \(\delta=2^{-160}\). The actual mountain begins at \(R+x\). From the core up to \(R+x-d\) continue its boundary logarithmic slope linearly in \(\log r\). Over the final width \(d\) interpolate the two linear log-slope germs with the quintic \(S_5\), matching both value and derivative with the cubic-foot rise. On the inner side the boundary log width is \(-\log(1+\delta/r_i)\), where \(r_i\) is the inner core radius. Join the linear log germ of the core to the constant first slope \(2^{-320}\) of the inward-oriented original tail in this width. Multiplying the tail and dilating its \(r\) coordinate preserve its actual natural projective line. The adjacent data agree as \(C^1\) slopes, so the physical donor and its two open flat collars are \(C^2\). The original flat parts and the joins remain positive-width regions in the mathematical definition even when two neighboring radii round to the same binary floating value.
+
+The meridian length between the hard rims exceeds \(5.5\) for either core, regardless of the shooting result. Its radial metric can therefore pass the specific \(5.135\) test from the hard-opening placement. This does not check every marked path. The positive slope makes the axial height of the donor exceed \(5.4997\) too. In particular, placing its two openings at their actual coaxial centers is incompatible with simply reusing the previous height \(3.04\) and the previous complete initial diameter. More generally any rotational donor with both radius and height monotone satisfies \(L\le\Delta r+|\Delta h|\), by integration of \(\sqrt{1+w^2}\le1+|w|\). Its curved normal tube also has radius at most \(1/6.18\) by the return estimate. Obtaining a thick static nonaxisymmetric template with the required tilted collars and proving its full diameter are independent requirements.
+
+## Physical angular transfer on the entire new segment
+
+For \(j=6,7\), \(D=h_{\log r}-j^2h\). Its ODE is
+\[
+ h_{\log r}=j^2 h+D,\qquad
+ D_{\log r}=-j^2(j^2-1)h+[1-j^2-(\log w)_{\log r}]D .
+\]
+Start at the physical outer tail entrance with its saved natural line and integrate inward through the fade, fall, plateau and rise. On the cubic foot set \(v=\log(r-R)\), \(q=(r-R)/r\), \(V=qD\). The exact well-scaled system there is
+\[
+ h_v=q j^2 h+V,\qquad V_v=-q^2j^2(j^2-1)h+[1-q j^2-(\log w)_v]V .
+\]
+The coordinates distinguish \(r-R>0\) throughout a region many orders of magnitude smaller than one machine unit at \(R\). At each smooth join use the flux \(wD/\sqrt{w_l w_r}\) and the same two physical endpoint log derivatives.
+
+There is a structural reason these two true boundary rows can approximate Dirichlet data at the core. At the virtual rising foot \(w\sim C(r-R)^3\), factor \(h=r^{j^2}v\) to obtain \((w r^{2j^2-1}v_r)'+j^2(j^2-1)w r^{2j^2-3}v=0\). Its regular solution has \(D/h=-j^2(j^2-1)(r-R)/(4R)+o(r-R)\). This follows by integrating the flux once from \(R\) and using the positive cubic leading term; the corresponding Volterra equation gives the local regular solution with \(v(R)=1\). An independent solution obtained by reduction of order has leading \(h\asymp(r-R)^{-2}\) and \(D/h\sim-2R/(r-R)\). For either solution and any fixed linear combination, the size of its physical flux relative to \(M|h|\) at \(R+x\) therefore tends to infinity as \(M\downarrow0\). The outer join in the \((h,wD/M)\) state differs from identity by \(O(d[1+\max w/M])=O(M^{1/10})\) up to fixed factors. The rest of the pad has length \(O(x)\) and \(w\asymp M\). On the inner side the two specified finite \(M\)'s use the restored actual line and the stated width and amplitude; an asymptotic \(M\to0\) assertion at that end requires varying its width and amplitude too.
+
+This transfer changes the physical heights and integrates a new long variable-curvature interval. It supplies no nonlinear correction to the full angularly independent metric. The nonaxisymmetric realization, strict principal-curvature and global normal-ball tests for that realization, the actual endframe poses, full initial diameter and finite material amplitude remain open.
