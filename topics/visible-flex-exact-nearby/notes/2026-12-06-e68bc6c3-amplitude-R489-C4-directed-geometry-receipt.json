@@ -1,0 +1,73 @@
+{
+  "status": "128-bit outward enclosure on complete annulus and all angular modes; R489 cap and exact global solution hypotheses remain separate",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "times": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "run": "47659093298",
+  "nodeVersion": "v24.22.3",
+  "arithmeticSeconds": 143.277,
+  "polarTraces": {
+    "degree": 96,
+    "eta": 0.000004061398403453756,
+    "lambdaMetric": 6.581255954053919e-7,
+    "ends": [
+      {
+        "degree": 96,
+        "physicalMeanEnclosure": [
+          2.2118762179255693,
+          2.211876217925587
+        ],
+        "weightedUpper": 8.316947703700631e-7,
+        "rawCos3": 1.3722270060962585e-7,
+        "weightedTail": 8.459813095641494e-60,
+        "commonFixedPointError": 1e-110
+      },
+      {
+        "degree": 96,
+        "physicalMeanEnclosure": [
+          2.211876217925569,
+          2.2118762179255866
+        ],
+        "weightedUpper": 1.763766764812326e-8,
+        "rawCos3": 2.910069697835544e-9,
+        "weightedTail": 7.363668174650188e-61,
+        "commonFixedPointError": 1e-110
+      }
+    ]
+  },
+  "meshIntervals": 7289,
+  "originalIntervals": 847,
+  "newIntervals": 7231,
+  "modes": 448,
+  "bounds": {
+    "deltaV": 0.00001425330117822597,
+    "deltaPOverW": 0.00009676141041913255,
+    "deltaVaOverW": 0.000013189414450759822,
+    "deltaR": 0.000007622454969284964,
+    "deltaRtOverW": 0.000049345001170442516,
+    "deltaRaOverW": 0.000011651264227110085,
+    "hessian": 0.014747679267668429
+  },
+  "where": {
+    "deltaV": 4473,
+    "deltaPOverW": 5326,
+    "deltaVaOverW": 1107,
+    "deltaR": 4388,
+    "deltaRtOverW": 5321,
+    "deltaRaOverW": 1108,
+    "hessian": 7288
+  },
+  "amplitudeLogBound": 0.00000566989122526735,
+  "amplitudeSlopeBound": 0.00006175571137306521,
+  "basisTail": [
+    5.546771703660876e-18,
+    2.501594038351055e-15,
+    1.1282521919265478e-12
+  ],
+  "absoluteCorrectionAccelerationYMoments": [
+    2.0204837645907327e-13,
+    3.24012295203984e-12,
+    2.1789070998130675e-10
+  ],
+  "eta": 0.000004061398403453756,
+  "lambdaMetric": 6.581255954053919e-7
+}
