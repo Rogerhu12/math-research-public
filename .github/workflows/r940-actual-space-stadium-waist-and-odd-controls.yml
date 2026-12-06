@@ -1,0 +1,53 @@
+name: Nonplanar central stadium waist and complete physical belt response
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-nonplanar-stadium-waist-torsion-and-outer-response-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual-nonplanar-stadium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      SOURCE_DIR: topics/visible-flex-new-mechanism/scripts
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_develop_a_centrally_antisymmetric_space_waist_and_its_torsion_response_on_the_complete_negative_stadium_belt.py
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_a_centrally_antisymmetric_space_waist_and_its_torsion_response_on_the_complete_negative_stadium_belt.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py
+      - name: Verify literal three scientific sources and both rules
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object "$SCRIPT")" = 000ec96954ebd4b58cbaf95a7648051bd96549bd
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_asymmetric_plane_cut_stadium_caps_with_physical_six_jets_and_two_regular_material_charts.py)" = eafd4eef1029cd01235aff2aa935f889293dd991
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py)" = bd8c05633dfba6d46899bd656c6bb3448e8f753a
+      - name: Prepare numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/actual-space-waist"
+          "$RUNNER_TEMP/actual-space-waist/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+      - name: Develop four actually different space waists on each phase, in two resolutions
+        run: |
+          "$RUNNER_TEMP/actual-space-waist/bin/python" "$SCRIPT" --root "$SOURCE_DIR" --out complete-odd-stadium-controls
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-nonplanar-stadium-cap-controls
+          path: complete-odd-stadium-controls/
+          if-no-files-found: warn
+          retention-days: 45
