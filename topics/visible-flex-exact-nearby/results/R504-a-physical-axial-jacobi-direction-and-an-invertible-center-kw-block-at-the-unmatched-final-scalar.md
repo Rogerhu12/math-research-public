@@ -128,3 +128,7 @@ For the same tested row, the [full adjoint and physical metric variation](../not
 ## Signed nonlinear forcing on this direction
 
 With the actual nonlinear polar raw fluxes and zero auxiliary parameter, the full source on this axial test is below $2.105886\,10^{-16}$ including every angular mode. Relative to the unscaled R504 KW column the direct forcing is below $1.851537\,10^{-16}$. The exact cut-spin derivative and the quadratic northern holonomy error give this sharper source price. [Complete signed identity and polar convention](../notes/2026-12-06-e68bc6c3-R487-low-schur-signed-axial-compatibility.md)
+
+## Physical return response of the axial center direction
+
+On the actual measured material section the full raw return derivative of a unit center increment in this direction is below $1.775215\,10^{-6}$ in normalized angular $L^2$ and below $1.502118\,10^{-5}$ in supremum norm. The two-leg transport includes the conjugacy endpoint traces explicitly. [Physical variation, signed itinerary and directed prices](../notes/2026-12-06-e68bc6c3-R487-low-schur-axial-return-response.md)
