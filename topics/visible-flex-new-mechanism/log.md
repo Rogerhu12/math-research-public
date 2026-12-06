@@ -454,3 +454,8 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 - 新完整d=.18几何族已651bab0c严证全τ reach≥.95，根c78492b0给9.4634552<D0<9.4634604；d=.20原clock结合真D被实际κ点排。完整帽共同g仍缺，续真实非镜初g与exact浅球帽。
 - 新增.github/workflows/visible-r940-stronger-negative-belts-controlled-return-spheres-20261206.yml保存实际整场；唯一47689169043仍运行，不重触。同步新增.github/workflows/visible-r940-renew-native-pulls-while-the-whole-common-metric-caps-are-constructed-20261206.yml，47692002272先19:32真双pull/规矩成功才退旧，接续每20min。
 - 第20共享403 19:07:12–19:31:09，期间完整证明/源均保留，native持续；H归档重写、open更新，双README blob未变，继续到全部完成标准。
+
+### 2026-12-06 20:34 UTC — Astra-new-mechanism-4fe8b2c7-20261202
+- 新19e102d1严格给实际连接→Gram/二形误差界、连续GC平方恒等式与零离散残差反例；只读原五BVP工件的诊断续47698441487，旧PDE/优化不重。
+- 为该诊断新增.github/workflows/visible-r940-saved-stadium-bvp-actual-connection-audit-20261206.yml；首47695518642仅下载401，修跨host认证重定向后首次科学，保存原6/12积分差。
+- 真破H完整cap正在全XYZ拟合，四标不动的平/非平腰控制接实际全帽残差；exact删非必需receiver后重证初D并明列两条待封边；H/open已更新，第21共享403于20:31:27恢复，native双pull20:32成功。
