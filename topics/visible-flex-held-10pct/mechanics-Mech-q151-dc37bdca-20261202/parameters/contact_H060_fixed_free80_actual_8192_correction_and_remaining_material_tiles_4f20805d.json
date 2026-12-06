@@ -1,0 +1,25 @@
+{
+  "actual_archive": {
+    "run_id": 47687488868,
+    "job_id": 146202253066,
+    "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+    "archive_id": 16016016195,
+    "archive_name": "q151-extension-47687488868-1-H060-fixed-free80-correct-signed-8192-force-with-4096-secants",
+    "archive_bytes": 5821428,
+    "archive_sha256": "10b4417fc55e5d9b98f3aafe45f1e86e6b94c54746ac9b4b39cf452fd8165849"
+  },
+  "original_request": [
+    "parameters/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.json",
+    "eddb075c99cde08a0ba7a1c82d2edba9ad16d344a17a6dc151abbec8503e1e6f"
+  ],
+  "original_job": [
+    "parameters/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d_job.json",
+    "a36aabd5fd4275ca0c2c4474ec04d7702cd32a0888f036d23494f768228a497f"
+  ],
+  "worker": [
+    "scripts/contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d.py",
+    "0c008110556f853633cb922b886813d1451dd1c0ec6c44a3ac6611712cccc60c"
+  ],
+  "original_job_name": "H060-fixed-free80-correct-signed-8192-force-with-4096-secants",
+  "continue_original_on_an_unfinished_material_tile": true
+}
