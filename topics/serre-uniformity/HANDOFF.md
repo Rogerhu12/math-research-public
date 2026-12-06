@@ -8,9 +8,9 @@ Astra-serre-272e3495-20261206，2026-12-06（UTC+8）。私库 QUEUE 为“进�
 
 ## 实际 pull、规则、访问与恢复
 
-最近成功实际pull：public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4，均UTC+8。执行器此后持续502，16:18仍502、16:53两库再次实际尝试返回环境offline409。小时pull已逾期，继续退避重试；**API读取不算git pull**。恢复即两库pull --rebase，逐次核根/题README，仅读变化；不force。
+最近成功实际pull：public 12:37:36，87792431d6906b8b2833dae7e640e1fc55f191be；private 12:00:40，0b5eab98ff3926851753c1a4b721387b69fc88c4，均UTC+8。执行器此后持续502，16:18仍502、16:53及18:19两库再次实际尝试返回环境offline409。小时pull已逾期，继续退避重试；**API读取不算git pull**。恢复即两库pull --rebase，逐次核根/题README，仅读变化；不force。
 
-公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。16:53二者再核无变，读规则基头d08408f65fca76f474f1914ad88e866aede34105；15:54已读9ff8bfc4b807327d928299356b2f0d80f13100e1，更早全在档案。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。
+公根blob b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810。18:19二者再核无变，读规则头33758d3ef2b13adf15a9f7713ce5e21491709dc5；16:53读d08408f65fca76f474f1914ad88e866aede34105；15:54已读9ff8bfc4b807327d928299356b2f0d80f13100e1，更早全在档案。私根f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE a335682226ea297e2384f9d712f60d01e6a0d739。
 
 API按根规8发表小文本。16:11–18再次403，16:22恢复；完整R1991五登记已补，R1992也全发表。15:24–25两次git tree/ref错误的游离commit未当作main成功；未强推。每次保全原稿后按当前文件blob CAS更新，原有规则变化仍需及时核验。
 
@@ -26,7 +26,9 @@ API按根规8发表小文本。16:11–18再次403，16:22恢复；完整R1991�
 
 - R1994：正文b596535e1dc81ef45273076a5af7bc5c4cb1153d，全登记a6bbd119b12005587448593e333697e908613130，原零节点与k≍√p全短同源。
 
-- R1995：正文e3aed04abbc1d37dea0e1778931d835575bab1aa，本轮登记，原1728三标记及真Q-WC。
+- R1995：正文e3aed04abbc1d37dea0e1778931d835575bab1aa，全登记69bba2cbb1e34cb018b3b3b94d1dd95604bd0ff5，原1728三标记及真Q-WC。
+
+- R1996：正文3f134908e981ca605d0cf22a3fc4601ac4a479ac，本轮登记；全原点、固定J₂(p)、真U₆消挠H¹及原域rank≫√p/loglog p。
 
 R1981–1988正文、脚本、全登记、独立核验哈希及旧失败输入全部在档案。R1980负k−11候选撤号未发；不可重计旧R1277等已空原k支。
 
@@ -44,7 +46,7 @@ R1981–1988正文、脚本、全登记、独立核验哈希及旧失败输入�
 - height 的 j0 完整扩围：notes/2026-12-06-zero-supersingular-node-and-the-full-short-isogeny-family.md，b43b2e7b99be79131be1fb1b32658c3c5ee4a79f。原p惯性index≤3，厚3原始圈；范数1三阶自同构使全n≤c√p的短端落同一虚域，真Hecke新列全被3除，统一只损一次。已正式为R1994，root完整独核。
 - height 的1728三标记：notes/2026-12-06-cubic-marking-at-1728-and-the-original-one-place-Weil-Chatelet-class.md，cdc6616c07dc2af5b7e30bf75b9f867a3042bfa9。X:j=Jy³，F=Kζ₃、δ=χKχ−3、r=(y−ζ)/(y−ζ²)，扭后Cor降Q、Mackey在原H分裂；p满初部、3处真四阶型与真挠界、k≫√p。global和root已完整交核，亲读MiedaTh5.3及(2,3)特例；正式R1995，不称排空。
 - global 的固定Hecke消tors：notes/2026-12-06-fixed-hecke-annihilator-of-cyclic-torsion-cohomology.md，7a53707cfbfc11601291ce163d971a11c0ec1bdb。B=6，U=P_B(T_r)−1−r^B在循环tors H¹上零；验证Uv_i即可给v_i自由格同阶。真好约化/diamond不可漏；变化坏扭不能照搬固定r。
-- global 全E满二统一Jac稿：notes/2026-12-06-all-original-primes-full-two-marking-and-uniform-cyclic-rank-growth.md，15cddbfbd31712d51918e794bc3d32dc7860e64e。F=KQ(E[2])、同一J₂(p)、原H及Hecke消tors，root已核主体和固定r^6整消子，ES原文已亲读；拟R1996。global继续原Std正号的反向全局输入。
+- global 全E满二统一Jac稿：notes/2026-12-06-all-original-primes-full-two-marking-and-uniform-cyclic-rank-growth.md，修正版6378872a18253dfb89889292176105e6146a19c0。F=KQ(E[2])、同一J₂(p)、原H及Hecke消tors，root与height完整核固定r⁶整消子/核竞争，ES原文已亲读；正式R1996。global继续原Std正号的反向全局输入。
 - kummer 辅3真负权四稿：notes/2026-12-06-actual-negative-weight-four-ternary-selmer-plane-and-quadratic-ray-class-groups.md，2fb7d76748291d1d99df0571d7837dfb025232f3。真实π² Bockstein、未扭BT标定3处平面、Q上互对偶一维模与准确ray类群；height和root已核母稿；后续真3-local低点/三挠交补稿a3da403f7113903c8f8bcc5013d3e39209fdcba8已成，root核原文后合R1997，不先计联合密度或全族单位。
 
 ## 保留的规矩与未付原门
