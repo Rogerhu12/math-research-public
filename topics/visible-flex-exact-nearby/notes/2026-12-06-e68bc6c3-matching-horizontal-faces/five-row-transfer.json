@@ -1,0 +1,10 @@
+{
+  "midpointCells": 32768,
+  "meanAbsSecondUpper": 1086405371473109,
+  "meanAbsSecondLipschitz": "103664",
+  "trueInputGainUpper": 851592509229894,
+  "frozenSignedMagnitudeLower": 3904195061,
+  "fullSupremumLower": 1910496966,
+  "primitiveChangeLower": 4582388,
+  "scale": 1000000000000
+}
