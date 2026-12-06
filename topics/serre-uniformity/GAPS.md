@@ -79,6 +79,8 @@ $
 
 ## 5. 原节点的整群与有限 Selmer 非零门
 
+- **R2011：完整旋转阶的真迹矩及逐环类约束**：[R2011](results/R2011-original-integral-theta-moments-and-full-cartan-order-divisibility.md)：原好超奇异二扭、$H_2=S_3,k\ne K$ 的真二邻差上，全部原 $N\mid p+1,(N,6)=1$ 角色一起给首矩与平方矩被完整 $\ell^{v_\ell(N)}$ 整除。实际系数域交的共同子群模 $\ell$ 有 $h$ 个元素时，前 $h$ 次矩同样满幂整除；$N=\ell$ 且交域全为 $\mathbf Q$ 时逐类 $T_cw=0\bmod\ell$，在有原点的每个 $g$ 上更有 $T_c(g)=0$。Emerton、共同低迹特征零消失、Katz全部分量与有理点格搬运均付；要求真迹已整，尚未找到普遍违反整除的原系数。
+
 - **R2010：原完整非零中央谱的精确有限层检验**：[R2010](results/R2010-finite-level-exact-tests-for-the-entire-original-nonvanishing-Hecke-packet.md)：在原两条奇权一 spin 与真实 $p$ 型 $(0,1,2)$ 上，给至多 $2^{|D|}$ 项的共同测试表。每个坏处只用两个明确平移，$p$ 处保 $h_2(p^2z)$，完整迹到层 $p$ 的 Hecke 张成恰为全部 $L(g\otimes V,1)\ne0$ 谱。最终素水平整饱和由 Emerton 得整个 $I_{\ne0}$，含辅助层有 $\ell$ 因子的情形；不得只从坏层单尖推整性。层数仍依真实导子，尚未证明此理想在每个原节点有单位。
 
 R1974 对每个固定的实际 $p,d,M,S$，把全允许导子的共同根化为同一个整 Brandt/Hecke 模的有限判据，并保留二、三部和真 CM 轨。有限逐例判定尚不证明所有节点都被检出。
