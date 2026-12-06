@@ -83,7 +83,7 @@ class ReceivingBands:
             .5*np.pi*t*(j+1)/c["count"])
         return shape,x,yn,ex,ey,ez,alpha,bay
 
-    def field(self,t,sigma,u):
+    def field(self,t,sigma,u,include_material_frame=False):
         c=self.c
         shape,x,y,ex,ey,ez,alpha,bay=self.profile(t,sigma,u)
         l=c["root"]-x[0]
@@ -135,8 +135,11 @@ class ReceivingBands:
         K=ds*qpp/A
         material=np.stack((A[None,:]*x[1:3],y[1:3]),axis=1)
         g=np.einsum("ian,jan->nij",material,material)
-        return (j.reshape(shape+(6,3)),N.reshape(shape+(3,)),g.reshape(shape+(2,2)),
+        result=(j.reshape(shape+(6,3)),N.reshape(shape+(3,)),g.reshape(shape+(2,2)),
                 k.reshape(shape+(2,)),K.reshape(shape))
+        if include_material_frame:
+            return result+(np.moveaxis(material,2,0).reshape(shape+(2,2)),)
+        return result
 
 
 def directed(c):
@@ -209,17 +212,17 @@ def main():
     sig=fractions[:,None]*(c["aperture"]-rho)
     rows=[]
     for ii,t in enumerate(np.linspace(0.,1.,9)):
-        j,N,g,k,K=obj.field(t,sig,u[None,:])
-        P=j[:,:,1:3,:]
-        G=P@np.swapaxes(P,-1,-2)
-        L=np.linalg.cholesky(g)
-        E=np.linalg.solve(L,np.swapaxes(np.linalg.solve(L,G),-1,-2))
-        error=float(np.max(np.abs(np.linalg.eigvalsh(E)-1.)))
-        if error>1e-9 or not np.all(np.isfinite(j)):
-            raise AssertionError(("Gram and finite field coverage",error))
+        j,N,g,k,K,M=obj.field(t,sig,u[None,:],include_material_frame=True)
         f=p.out/f"eight-signed-curvature-free-edges-and-interiors-{ii:02d}.npz"
         np.savez_compressed(f,u=u,sigma=sig,jets=j,normals=N,common_metric=g,
-                            curvatures=k,Gauss=K,time=t)
+                            material_coframe=M,curvatures=k,Gauss=K,time=t)
+        # Native labels at a thin bay can have a large shear. Undo the true
+        # material coframe before squaring the singular values.
+        tangent=np.linalg.solve(M,j[:,:,1:3,:])
+        E=tangent@np.swapaxes(tangent,-1,-2)
+        error=float(np.max(np.abs(np.linalg.eigvalsh(E)-1.)))
+        if error>3e-10 or not np.all(np.isfinite(j)):
+            raise AssertionError(("Gram and finite field coverage",error))
         row=dict(t=t,points=int(K.size),gram=error,Kmin=float(K.min()),
                  Kmax=float(K.max()),kmax=float(np.max(np.abs(k))),
                  sha256=hashlib.sha256(f.read_bytes()).hexdigest(),field=f.name)
