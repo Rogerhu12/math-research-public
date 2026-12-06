@@ -55,3 +55,33 @@ $$
  L_{17}=[4,76,97,7,64,45,77,28,36,37,89].
 $$
 欧氏逐余次数和首系数依次 $(5,46),(4,62),(3,42),(2,57),(1,40),(0,26)$。由 $[v^j]P_k$ 的 $u$ 次数 $\le\lfloor(k-1-3j)/2\rfloor$ 及 $\deg A=2$，$\deg L_{11}\le6,\deg L_{17}\le10$，上述首项确保特征零的普通 resultant 非零，也排充分大特征。因此共同零只可能 $g=0$；$P_5(0,X,Y)$ 为 $X^2$ 的非零常数倍（模 $101$ 为 $77$），只余 $j=0$。该盘上 $F_5(\zeta z)=\zeta F_5(z)$ 给整 $F_5=zG(z^3)$；$g=c\bar z$。而 $P_5(g,0,Y)=g(Cg^3+C'Y)$，$C'\bmod101=84$ 且 $Y\ne0$。故整商 $F_5/z$ 在 $\bar z=0$ 为单位，$z\ne0$ 不可能。原 $J=0$ 为 CM，排除。三者任一正号都已消费，得主结论。
+
+把以下代码原样接至上引可运行 JavaScript（使用同一字节的基本运算，无外部依赖），得到本节专用证书。
+
+```js
+const [oddA, oddB] = polynomialInV(5);
+function oddEliminate(k) {
+  const coefficients = polynomialInV(k);
+  let result = [];
+  for (let j = 0; j < coefficients.length; j++) {
+    const multiplier = multiply(power(oddA, j), power(oddB, coefficients.length - j - 1));
+    result = add(result, multiply(coefficients[j], multiplier), j % 2 ? -1 : 1);
+  }
+  return result;
+}
+const L11 = oddEliminate(11), L17 = oddEliminate(17), oddEuclid = [];
+let previousOdd = L17, currentOdd = L11;
+while (currentOdd.length) {
+  const next = remainder(previousOdd, currentOdd);
+  if (next.length) oddEuclid.push([next.length - 1, next.at(-1)]);
+  previousOdd = currentOdd;
+  currentOdd = next;
+}
+console.log(JSON.stringify({oddA, oddB, L11, L17, oddEuclid, gZeroX: moment(5, 0, 1, 1)}));
+```
+
+实际附加输出：
+
+```json
+{"oddA":[1,50,77],"oddB":[84],"L11":[55,7,20,80,65,2,35],"L17":[4,76,97,7,64,45,77,28,36,37,89],"oddEuclid":[[5,46],[4,62],[3,42],[2,57],[1,40],[0,26]],"gZeroX":77}
+```
