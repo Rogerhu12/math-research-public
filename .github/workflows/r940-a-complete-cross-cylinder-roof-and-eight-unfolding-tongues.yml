@@ -1,0 +1,35 @@
+name: Read the complete transverse roof and the eight common-metric patches on the original cylinder
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-a-complete-cross-cylinder-roof-and-eight-unfolding-tongues.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover the true angular clock, both complete roofs, every rounded edge and the actual mixed-curvature motion
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/185ffc2f1bcd922f93a9568e0170eae667ac910f" -o cycle.py
+          test "$(git hash-object cycle.py)" = '185ffc2f1bcd922f93a9568e0170eae667ac910f'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9cf2a88ed53c08c623054569683fac40e90f3a5c" -o roof.py
+          test "$(git hash-object roof.py)" = '9cf2a88ed53c08c623054569683fac40e90f3a5c'
+          python -m pip install --quiet numpy scipy
+          python -u roof.py output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-cross-cylinder-roof-and-all-eight-material-tongues
+          path: output
+          retention-days: 45
