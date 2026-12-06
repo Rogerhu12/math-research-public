@@ -1,0 +1,20 @@
+{
+  "name": "H080-actual-full-amplitude-and-selected-strain-peak-material-comparisons",
+  "script": "amplitude_H040_H080_selected_fixed_curve_peak_controls_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H080_selected_full_amplitude_and_component_peak_material_fields_4f20805d.json",
+    "--plan-sha",
+    "03929c499685326c71e1e3c3236fa97da436e87cd90138cb0ceff9e3902c7eb6",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "265"
+  ]
+}
