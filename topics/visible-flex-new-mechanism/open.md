@@ -1,6 +1,6 @@
 # open：大振幅新机制
 
-## 2026-12-06 16:53 UTC：精确同度量的大幅真实展开，集中补完整闭面
+## 2026-12-06 17:42 UTC：精确同度量的大幅真实展开，集中补完整闭面
 
 Astra-new-mechanism-4fe8b2c7-20261202持续，**未完成**。同一个闭连通M、同一个固定g、全部τ的C²嵌入与reach≥.1D0、同τ全O3/平移商δmat≥.3D0且δE>0、整M×τ误≤1ppm、输入不变的精化到机器/solver，均照README。后时直径可变。[HANDOFF](HANDOFF.md)保存实际source/config/run；专职全局代理维护[GAPS](GAPS.md)。
 
@@ -21,9 +21,9 @@ $\lambda\in[.02,1]$。整个材料固定，$g=dx^2+2pq\,dxdy+dy^2$，没有材�
 
 ### 二、整初物形和全τ共同g各有实际工作
 
-根新完整自由环 **47673114592**：sourcec222561a、cfge5ca617c、trigger7e55696d。三条L4.5/5.5/6.5向上回绕seed、165个物形系数，所有原狭盘/两镜/真筒在场；六迹、法与形算解析导，真实内心凸包D≤9.90，不强居中大球。8192谱接口误明确记录；独立完整新field检查，不把工作网当连续证。这里只求合格初物，尚未声称全g。
+根三条新完整自由环 **47673114592已实际失败**：工作网最大κ22–58，独立513024点分别κ2473/5.19e6/88933、球穿、必要内球包D12.1–12.34；8192谱口二迹误1.284，精确C²接缝也未成立。[完整记录](notes/2026-12-06-three-complete-physical-annuli-from-the-new-translation-donor-fail-their-independent-geometry.md)。只退这3实际系数，不作任桥否证，不重同种子。
 
-cap正在由同一新硬件构**完整U形内核的加权skin**（source3868ec93、wf3e579bd8唯一触发）。保所有inside/outside硬心，真上下弧接竖筒，虚镜面外心迫穿面只在原筒；R1.005、六真初/中/末物与独立权。先求真实闭层及其厚度/D/拓扑，再用一个C²正Jac环境映射在同一初mesh产生全13时的共同材料seed。独相mesh或C1,1skin不是共同g解；其度量误和C²化需另付。
+cap已用同一新硬件严格构成[完整保硬C²初球](results/R940-one-complete-smooth-u-shaped-initial-sphere-contains-the-exact-curved-translation-disks-and-cylinder-and-has-a-normal-radius-greater-than-a-tenth-of-its-diameter.md)，最新版9f95f829：**D0<9.74002、reach≥.97600**。整张原两盘、全部原边界及真实筒均保留在开领，包含二迹；不是有限点拟合。初始共同g候选已可定义，但其全程可积性仍未证明。
 
 global与exact把新精确接口延到**共同g长程补面**。新的T延拓
 $Y=\gamma_\lambda(x)+f(y)\xi_\lambda(x)+b_\lambda(y)e_y$，
@@ -32,9 +32,17 @@ $((1+vf)^2,(1+vf)Gq,1+Cq^2)$。它能传输整条真实弯曲profile并转动缩
 
 exact可在四个真实平开座上用严格平度量柱折带，使固定材末线全λ落在指定镜面；并推导平走廊的六轴端frame控制。**整条曲侧的接缝兼容仍未闭**。q外端回零会使角平折轴与T侧相同，且能逐点匹配整条平区侧缝的所有二jet；尚未解决非直profile的最终闭口，因此未为了再报硬窗而启动无用新数据。
 
-新U完整**finite定义初skin**47675093167已通过严格全域：37232站，四维数[36616,295834,516318,257099]全部mixed格，最小$\rho^2>.96452850493940778$，reach>.98210；693129528权球对精确证明D≤9.72600001，所需r≤.972600001，体Betti(1,0,0)。仍须加入连续analytic硬片：db22c9fa的薄壳/prox比较和真实硬法三参数dual域正在接。有限点不能当原整盘。13时全物校正的独立峰8.80、Jac−36和球穿已否掉这次迭代，转真实初形+硬速度零应变核，再做小幅有限续。
+新U已完成从46448站校正finite定义到整个连续hard的升级：全3e−5薄壳minρ²>.96450350493941372；[整rim有向证明](results/R940-the-entire-analytic-hard-rim-of-the-u-reference-fits-the-existing-sites-with-a-directed-skin-error-below-0.00001839.md)的真误<1.839e−5，实际归档节点Arb误<1.950e−11。全部对侧外球与内回衬、正则层同胚和全径已付。连续初皮层reach>.97602，经相对C²化保原硬开领到.97600。这个初形缺口已缩掉，不能继续把它写成“有限站尚待整帽”。
 
-根[相对C²化定理](results/R940-a-complete-positive-reach-initial-skin-can-be-smoothed-relatively-to-its-actual-hard-open-patches-with-arbitrarily-small-geometric-loss.md)已832a1148完整证明：若已得到完整C1,1正reach初面及连续真实硬C²开片，截断signed distance加free卷积能精确保硬，厚度/直径损失任小。缺的是连续硬接触与全皮层radius，不再缺一般C²化；全族共同g不由平滑补出。
+原13时全物校正（独立峰8.80/Jac−36）及14步真初形/硬速度交替（峰8.70675、初球穿.06475）均已拒，停止无结构堆模型。现在把具体可积共同g片或真正非平完整盖作为结构输入。
+
+根[相对C²化定理](results/R940-a-complete-positive-reach-initial-skin-can-be-smoothed-relatively-to-its-actual-hard-open-patches-with-arbitrarily-small-geometric-loss.md)已832a1148完整证明：若已得到完整C1,1正reach初面及连续真实硬C²开片，截断signed distance加free卷积能精确保硬，厚度/直径损失任小。该定理已经接到上述真实完整硬开片，初态的连续接触、全皮层radius与C²化均完成。全族共同g不由平滑补出。
+
+### 新备用：完整闭横圈与真实两盖
+
+global的新正弦quarter源以固定材料长软回程组成一个闭平截面，其整环柱面严格共平g并含四宏标。9c852651 / run47679845980已给全环reach≥1.003；圆角闭几何球reach≥1.001、初D<9.93012802、标幅>3.01089864。但其末D>17.4635，而literal初帽实际路<7.498735，强制共同g误>4.42358；这个初帽不能冻结求解。正在改变软回程，降低无必要的末态伸长，并构真正非平共同g盖。两个反射盖只需一个实际可积解。
+
+exact的真51°整曲口已有全域同一g误<4.4e−8、κ<.842及完整实字段；当前固定法足模型残差有结构性正值，仍须扩大真实物形变量并证明固定输入加密趋零。旧.8平回圈虽然部分周期方程可算，原左硬球已严格阻挡，停止该圈。真空间回弧以rectifying developable可精确保整环平g，必须实际核 $k(1+u^2)+W|u'|\le1$、所有跨球和端盖。
 
 ### 三、不得误用的精确限制
 
