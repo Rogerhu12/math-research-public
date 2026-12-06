@@ -1,0 +1,8 @@
+{
+  "source_commit": "4569fe0c597c1885accf885e9a4e06055d669e14",
+  "retained_current_manifest": "results/runs/47615756103/extension-1-D150-true-fine-history-free-amplitude-torque-peak-own-next-material-space/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2069,
+  "tracked_directory_before_bytes": 199051940,
+  "registry_sha256": "4ab9620679f665d9ecfeb3af8cd6727ec8f6cb48822d4f7b42a08c9989a11f3d"
+}
