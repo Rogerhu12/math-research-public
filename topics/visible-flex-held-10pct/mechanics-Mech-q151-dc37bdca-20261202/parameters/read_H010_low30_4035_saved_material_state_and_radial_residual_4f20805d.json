@@ -1,0 +1,40 @@
+{
+  "run_id": 47630955029,
+  "job_id": 146023172616,
+  "source_commit": "d935c370b850c47eda7994f116cd0b26075f3b56",
+  "case": "H010-low30-4035-actual-source-with-signed-physical-midpoint-border",
+  "archive_id": 15987241398,
+  "archive_bytes": 219950491,
+  "archive_sha256": "5e25bf143207effe592013935b01123360aa3309dcaae99380da69fec92a63ff",
+  "archive_name": "q151-extension-47630955029-1-H010-low30-4035-actual-source-with-signed-physical-midpoint-border",
+  "producer_entry": [
+    "scripts/amplitude_H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.py",
+    "d9a93a8668b60b649ae59137f2df9fbb6bed72ab91100b9824c2ae5734e7ec8d"
+  ],
+  "producer_request": [
+    "parameters/H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d.json",
+    "75b5946daf89fd2c1adc55057ae5353131e3223405a4ba4b26f5d1aca4cb7256"
+  ],
+  "producer_job": [
+    "parameters/H010_low30_nested_field_with_saved_physical_midpoint_border_4f20805d_job.json",
+    "d5b87ed45900b1a0c148dde6d1ab639f21d96fdddc7fd9fe7e1d674be5b19593"
+  ],
+  "publication": "8a47a6f5305af1abd3bc901d37dc6a6dba25f9b4",
+  "members": {
+    "H010_low30_combined_shoulder_and_material_response.json": [
+      41751,
+      "0158e91ae7f37317c0547d78fda7dc98b8ed1b826444d2240e9d7934d7d3a1e3"
+    ],
+    "combined_identity.json": [
+      1306,
+      "04107cf69f2457c0e41a2f19960f922b2ede9834a52d254ff744359bc5b172fc"
+    ],
+    "boundary_budget.json": [
+      239,
+      "6f65df86dd39375d43ca72a70cc3cd65c7b5d06f7488418824a719897faf1cc6"
+    ]
+  },
+  "progress_size": 422477,
+  "progress_git_sha1": "9d0494913d95bf3a069ccef1ecd42bb4b4181848",
+  "scope": "One free-C point at h=.1 and 30 degrees in the 4035-coordinate space; its actual G3 corrector and measured extra radial and material work."
+}

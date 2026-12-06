@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-low30-original-4035-well-iterate-and-measured-radial-work",
+  "script": "read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.py",
+  "args": [
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/read_H010_low30_4035_saved_material_state_and_radial_residual_4f20805d.json",
+    "--request-sha",
+    "84789902d812891812938c95a9d1c7fca9cc5508f92987fcfc49c2984a5ff31e"
+  ]
+}
