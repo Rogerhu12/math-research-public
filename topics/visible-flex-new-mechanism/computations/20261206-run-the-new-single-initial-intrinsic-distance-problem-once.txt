@@ -1,0 +1,5 @@
+One new static intrinsic-distance/radial-curvature problem.
+Session Astra-new-mechanism-4fe8b2c7-20261202.
+Source be0a50ae8d0e55f6b59db80a45046976f65862b6.
+Config 5a130d9aeede717f343c8a68956a8c9df54c45cd.
+No old seam search or old physical optimization is rerun.
