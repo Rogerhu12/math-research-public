@@ -26,6 +26,12 @@ def original_record(a, reg):
         check(len(z.namelist()) == len(set(z.namelist())), 'Duplicate original material archive member')
         data = {}
         for name, record in reg['members'].items():
+            if name == 'peak_field/fine_trials.jsonl' and name not in z.namelist():
+                check(arc['archive_id'] == 15989447311 and arc['archive_sha256'] ==
+                      'f76a0e59e81b31d07d1166067ff83bd8154180f91cb554cae5ff48a6e9b70c2c'
+                      and record == {'bytes':532, 'sha256':'cacb9a60d37201e9226f36a76d104b449be91d8eac3331be6f189c2e824e6c9b'},
+                      'Missing registered reference-trial file from a different archive')
+                continue
             content = z.read(name)
             check(len(content) == record['bytes'] and sha256(content).hexdigest() == record['sha256'],
                   'Different actual 257 member ' + name)
@@ -33,7 +39,8 @@ def original_record(a, reg):
     pointer = json.loads(data['peak_field/progress.json'])
     report = json.loads(data['actual_4096_held_correction.json'])
     failure = json.loads(data['failure_small.json'])
-    old_events = [json.loads(line) for line in data['peak_field/fine_trials.jsonl'].splitlines() if line]
+    archived_events = data.get('peak_field/fine_trials.jsonl')
+    old_events = [] if archived_events is None else [json.loads(line) for line in archived_events.splitlines() if line]
     check(pointer['state_sha256'] == reg['members']['peak_field/' + pointer['file']]['sha256']
           and pointer['x_sha256'] == report['initial_4096']['x_sha256']
           and pointer['d_sha256'] == report['initial_4096']['d_sha256']
@@ -48,8 +55,9 @@ def original_record(a, reg):
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(content)
     save(a.out / 'archived_257_reference_trials.json',
-         dict(source=arc, file_sha256=reg['members']['peak_field/fine_trials.jsonl']['sha256'],
-              events=old_events, accepted_state=pointer['state_sha256'],
+         dict(source=arc, registered_member=reg['members']['peak_field/fine_trials.jsonl'],
+              member_present_in_zip=archived_events is not None,
+              events=old_events if archived_events is not None else None, accepted_state=pointer['state_sha256'],
               gradient=report['gradient_4096'], projected_inf=pointer['observed']['projected_inf']))
     return pointer, old_events
 

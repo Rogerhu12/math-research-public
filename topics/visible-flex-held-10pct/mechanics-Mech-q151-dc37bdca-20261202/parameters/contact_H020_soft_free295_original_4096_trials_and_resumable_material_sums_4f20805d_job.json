@@ -19,8 +19,8 @@
     "--trial-registration",
     "{task}/parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
     "--trial-registration-sha256",
-    "866759d8a45de411348fa6aad2551576a1aad5f7e38a4c5b089b25eb33c45cfd"
+    "e2beef4dc8a6142802fcb207fc0445297d867f71629705d4375f986047247f1c"
   ],
-  "name": "contact-H020-soft-free295-actual-4096-trials-with-saved-material-sums",
+  "name": "contact-H020-soft-free295-resume-signed-4096-trials-and-small-material-sums",
   "script": "contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py"
 }
