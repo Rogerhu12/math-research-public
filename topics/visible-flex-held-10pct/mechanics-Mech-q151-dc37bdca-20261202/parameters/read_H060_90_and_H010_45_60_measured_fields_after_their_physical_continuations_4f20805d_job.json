@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-full90-and-four-H010-intermediate-fields-after-their-saved-sources",
+  "script": "read_H060_90_and_H010_45_60_measured_fields_after_their_physical_continuations_4f20805d.py",
+  "args": [
+    "--request",
+    "parameters/read_H060_90_and_H010_45_60_measured_fields_after_their_physical_continuations_4f20805d.json",
+    "--request-sha",
+    "d07dbb060923acc60664b3d9e10c682e2d5982135638f98b91b8f6e260bec796",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
