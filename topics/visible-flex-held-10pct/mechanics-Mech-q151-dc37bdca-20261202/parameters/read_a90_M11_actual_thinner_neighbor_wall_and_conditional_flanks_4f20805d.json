@@ -1,0 +1,39 @@
+{
+  "case": "a90-M11-actual-neighbor-099-of-two-source-center",
+  "run_id": 47561527976,
+  "job_id": 145803710108,
+  "archive_id": 15960872269,
+  "archive_name": "q151-extension-47561527976-1-a90-M11-actual-neighbor-099-of-two-source-center",
+  "archive_bytes": 2729190533,
+  "archive_sha256": "c86304e982e04e9a1ff623abc29e7ae1f4200cb502286fc8a3304ee5a6a73de5",
+  "source_commit": "c1e39808146627679d68f20a4a15adc9e8266f6a",
+  "producer_script": "fold_a90_M11_neighbor_walls_from_measured_center_4f20805d.py",
+  "producer_request": [
+    "parameters/fold_a90_M11_actual_neighbor_099_4f20805d.json",
+    "8d6b292618f438f939a809fbdc3340278c92109862d4e673b9f9d8c79ce39f68"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_M11_actual_neighbor_099_4f20805d_job.json",
+    "dde5f807eedc706e3fa366317b63b9389c87022d12e27bb1c9b967729033a452"
+  ],
+  "classification_source": [
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
+    "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae"
+  ],
+  "comparison_source": [
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
+    "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca"
+  ],
+  "operators": {
+    "scripts/fold_a90_M11_follow_original_measured_branch_4f20805d.py": "b7c94a96bf6a3a98a1d24caf764fe4c93a142c41ed02f25537ebb46736452eea",
+    "scripts/receive_a90_M11_original_material_work_and_connected_sections_4f20805d.py": "702caeb8f7fe0bfaeb1acef81fded1c921553f70df2d77128fa91aac4e69ec00",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/fold_a90_M11_actual_shared_section_coupled_fold_4f20805d.py": "7ae81d7cf3912b8d0b6c616a164078e1c1dbd980e8466ae5f151e5491215dfc9",
+    "scripts/fold_a90_measured_neighbor_wall_sides_4f20805d.py": "c7d3eec8b3b8f4fcff7ee67793afe24a5ada39df48acac294e4d1b35e99c82a8",
+    "scripts/fold_a90_M11_neighbor_walls_from_measured_center_4f20805d.py": "50b0083f08d968c95105b42cb553ad857301b7d557e3387c6115ed04a9fedff0",
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca",
+    "scripts/receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py": "a80394c1b2f99f77209658ec4c717991c34ccf1b68aa09a3455468bb3cce0fd9",
+    "scripts/read_a90_M11_actual_thinner_neighbor_wall_and_conditional_flanks_4f20805d.py": "27f8ab2c9d7c081e4caae14c3575c630172dc5feab16a360e7dd1788514986d8"
+  }
+}
