@@ -1,0 +1,142 @@
+{
+  "owner": "pair_finish",
+  "updated_utc": "2026-12-06 13:09:28 UTC",
+  "previous_operational_checkpoint": "bc2173f752ebc1656eda9e04075ef602ff8b7cc4/notes/batch276_pair_actual_publication_45_degree_endpoint_and_rule69_4f20805d.json",
+  "helpers_checkpoint": "b9693257b4564ab30e11271a4dc18ecb0d94bed9/notes/batch266_pair_grip_sources_and_current_restore_4f20805d.json",
+  "base": {
+    "commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+    "B_bytes": 198788806
+  },
+  "publications": {
+    "actual_source_extensions": "5a013b898c29b767714d6e4b1f9477616b03674d",
+    "load568": {
+      "c": "b8109e83d365b647a6d0de7aa1d399302a3ea8b0",
+      "tree": "b615322260a7d338ba5f11f32cfc4f356e233e6c",
+      "inputs": [
+        [
+          "scripts/receive_sixteen_grip_load_bounds_with_actual_568_controls_4f20805d.mjs",
+          6305,
+          "9e90cba02f77b7cdd87958260d17ef8888e03163cf6e0d9cdfdeb83941bb70b0"
+        ],
+        [
+          "parameters/sixteen_grip_load_bounds_with_actual_568_controls_4f20805d.json",
+          2494,
+          "57c924bbf035024744a8b3e604f69c288b0f7fd7a0f3c32cb2c80bcdc33aec98"
+        ],
+        [
+          "results/source_receipts/sixteen_grip_load_bounds_with_actual_568_controls_4f20805d.json",
+          38442,
+          "b4f71d128f58f1621d687af0d3115455524a061b5479b4177dfef4c8e6763bc2"
+        ]
+      ]
+    },
+    "report568": {
+      "c": "9b83737f466d50a65f471750b7a85908582deece",
+      "tree": "14de3dc0daea6d7024f091283c7db6be6d6eaf6c",
+      "inputs": [
+        [
+          "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+          58564,
+          "dba4e0db75aaefbff93b83476c2782e90efc3fb5da5573db5b3ca0616beee8ef"
+        ],
+        [
+          "REPORT.md",
+          97386,
+          "08a04f9fa9150b6b9bbfc04147fbb28c87349f78d36ed5aa60ff09fbe5ab78c9"
+        ],
+        [
+          "notes/global_4f20805d/GAPS.md",
+          75593,
+          "24c1b0ccbcd93b74b0a4f51b4519327c18db6b28cc9e5fb059072bf40ad5790e"
+        ]
+      ]
+    },
+    "h020_45_resume": {
+      "c": "ab628dbbee6481c68ab1192d5d3892e2bb432e72",
+      "tree": "64496e218953e4c0b415c9280efe516e05cba563",
+      "inputs": [
+        [
+          "scripts/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.py",
+          2071,
+          "87e568956906e378bcfc81da2dbbc29b128f5d616327b91c5784478bc888ec4a"
+        ],
+        [
+          "parameters/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d.json",
+          4216,
+          "d1f9579d412b7f1c0fcf3da10a62b9d10208a783f10461de555b0676f5fd3c96"
+        ],
+        [
+          "parameters/amplitude_H020_fixed45_full_endpoint_from_its_measured_80th_field_4f20805d_job.json",
+          542,
+          "f31e3273d56bce7caa4bddd02ffee5180522efefc6f65b8ccd5b9c5de57e2a32"
+        ]
+      ]
+    },
+    "capacity_staged": {
+      "c": "1269ed409ef24ae8fc3160358d215fa13ed41849",
+      "tree": "7c248f85d081c53b19b8d69b2c1f164be791156f",
+      "inputs": [
+        [
+          "results/source_receipts/archived_completed_numerical_block_member_indexes_279_4f20805d.json",
+          48181,
+          "bff8068574e33cac321ee8b6ee4e2c27e03e38d2290d3243dbedc3805a73ba54"
+        ],
+        [
+          "scripts/restore_archived_run_manifests_4f20805d.py",
+          69848,
+          "72a8598fdb42009a332f3ac9ec389730e809f25a9661ed6852c454a66e3f54dc"
+        ]
+      ]
+    }
+  },
+  "capacity_details": {
+    "source_commit": "603c9f3ff4bf1eac5f236bd6e88425f391f771ba",
+    "records": 52,
+    "source_bytes": 1140372,
+    "net_saved_if_published": 1064753,
+    "original_restore_git": "6c02f5d3fb5f5314cd75bd4f4930bfcabaf523d9",
+    "source_publications": "Five complete source archives recorded in the new catalog. Two incomplete rows and one absent archive were excluded. For each row regenerate the pointer as the compact JSON object with schema q151-immutable-document-location-v1, original_url https://github.com/Rogerhu12/math-research-public/blob/<source_commit>/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/<path>, bytes, sha256, newline. Match stored pointer Git OID and SHA before optional CAS. Publish from current main only if requested or capacity becomes necessary."
+  },
+  "rules": {
+    "R69": {
+      "c": "3f110e8729336b2ce19f77c997ce4b09aaf264dc",
+      "tree": "664354b567c2c966da113c14912aef8226fcb0f0",
+      "inputs": [
+        [
+          "results/source_receipts/rules_refresh_round69_original_4f20805d.json",
+          1548,
+          "6364501d56ee227e23a7888b70c644ddc01888e1c62470c88dfdb7f86c28188e"
+        ],
+        [
+          "results/source_receipts/rules_refresh_round69_artifact_4f20805d.json",
+          2299,
+          "6952ddc82045061f2611735c56be37dbe297cf0b422c5da59b44090b6d4bc050"
+        ]
+      ]
+    },
+    "request70": {
+      "mode": "single_job_rerun_on_independent_rules_anchor",
+      "requested_utc": "2026-12-06 13:04:00 UTC",
+      "previous_job_id": 146083611602,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "success": true
+        },
+        "isError": false
+      },
+      "ok": true
+    },
+    "anchor": 47601112973,
+    "attempt": 19,
+    "job70": 146092370732,
+    "completed": false,
+    "next_nominal_utc": "13:34:00",
+    "owner": "pair_finish"
+  }
+}
