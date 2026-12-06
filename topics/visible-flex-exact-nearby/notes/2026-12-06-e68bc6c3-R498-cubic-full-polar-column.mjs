@@ -27,6 +27,43 @@ function element(left,right,h,first,d){
    const [A,Ax,V,Vx]=weight[u][z];M[(u*d+m)*side+z*d+k]=(a*A+da*Ax)/h+h*(v*V+dv*Vx);
   }
  }
+ return condenseCubicMatrix(M,d);
+}
+
+// The columns at four actual radial faces determine an interpolating cubic.
+// Six Gauss points integrate the resulting local weak form exactly when
+// its face data are considered exact. A trial can then be tested on the
+// original coefficients in the independent material residual evaluation.
+function cubicFaceMatrix(faces, symbols, left, stop, first, dimension){
+ const length=faces[stop]-faces[left], block=4*dimension;
+ const start=Math.min(Math.max(left-1,0),faces.length-4);
+ const nodes=faces.slice(start,start+4).map(t=>(t-faces[left])/length);
+ const weights=gx.map(t=>nodes.map((x,i)=>nodes.reduce((a,y,j)=>i===j?a:a*(t-y)/(x-y),1)));
+ const moment=shape.map((p,i)=>shape.map((q,j)=>{
+  const dp=p.slice(1).map((x,k)=>x*(k+1)),dq=q.slice(1).map((x,k)=>x*(k+1));
+  return nodes.map((_,a)=>{
+   let da=0,dq0=0;
+   for(let k=0;k<gx.length;k++){
+    da+=gw[k]*evaluate(dp,gx[k])*evaluate(dq,gx[k])*weights[k][a];
+    dq0+=gw[k]*evaluate(p,gx[k])*evaluate(q,gx[k])*weights[k][a];
+   }
+   return [da/length,dq0*length];
+  });
+ }));
+ const M=new Float64Array(block*block);
+ for(let row=0;row<dimension;row++)for(let col=0;col<dimension;col++){
+  const kin=nodes.map((_,i)=>grad(symbols[start+i],first+row,first+col));
+  const pot=nodes.map((_,i)=>mass(symbols[start+i],first+row,first+col));
+  for(let a=0;a<4;a++)for(let b=0;b<4;b++){
+   let s=0;
+   for(let i=0;i<4;i++)s+=moment[a][b][i][0]*kin[i]+moment[a][b][i][1]*pot[i];
+   M[(a*dimension+row)*block+b*dimension+col]=s;
+  }
+ }
+ return condenseCubicMatrix(M,dimension);
+}
+function condenseCubicMatrix(M,d){
+ const side=4*d;
  const e=2*d,BB=getBlock(M,side,e,e,e),BE=getBlock(M,side,e,0,e),EB=getBlock(M,side,0,e,e),C=getBlock(M,side,0,0,e),
   H=solveMatrix(BB,BE,e);
  multiplyAdd(EB,H,C,e,e,e,-1);
@@ -44,7 +81,7 @@ export function cubicPolarPort(collar,j,width,options={}){
  if(!source)throw Error('transported face symbols are required');
  let D=null;
  for(let stop=collar.cells.length;stop>0;){
-  const left=Math.max(0,stop-stride),h=collar.faces[stop]-collar.faces[left],k=element(source[left],source[stop],h,first,d);
+  const left=Math.max(0,stop-stride),h=collar.faces[stop]-collar.faces[left],k=options.cubicFaces?cubicFaceMatrix(collar.faces,source,left,stop,first,d):element(source[left],source[stop],h,first,d);
   const next=D?solveMatrix(k.RR.map((v,i)=>v+D[i]),k.RL.map(v=>-v),d):new Float64Array(d*d);
   D=k.LL;multiplyAdd(k.LR,next,D,d,d,d);el.push({left,stop,h,next,H:k.H});stop=left;
  }
@@ -57,8 +94,7 @@ export function cubicPolarPort(collar,j,width,options={}){
    const bubble=rowProduct(it.H,end,2*d,2*d),b=[l,r,bubble.slice(0,d).map(v=>-v),bubble.slice(d).map(v=>-v)];
    it.pol=Array.from({length:4},(_,k)=>Float64Array.from(l,(_,m)=>shape.reduce((s,row,q)=>s+row[k]*b[q][m],0)));l=r;
   }
-  options.onColumn?.({incident:first+offset,first,count:d,elements:el.map(it=>({l:collar.faces[it.left],r:collar.faces[it.stop],pol:it.pol}))});
-  const suffix=new Float64Array(all);let price=0,outside=0,lastEight=0,tail=0,minA=Infinity,maxA=0;
+  options.onColumn?.({incident:first+offset,first,count:d,elements:el.map(it=>({l:collar.faces[it.left],r:collar.faces[it.stop],pol:it.pol}))});if(options.trialOnly)continue;const suffix=new Float64Array(all);let price=0,outside=0,lastEight=0,tail=0,minA=Infinity,maxA=0;
   for(let t=el.length-1;t>=0;t--){
    const it=el[t],L=source[it.left],R=source[it.stop],p=it.pol,aFloor=Math.min(...collar.radialCoefficientRanges.slice(it.left,it.stop).map(q=>q[0]));
    minA=Math.min(minA,aFloor);maxA=Math.max(maxA,...collar.radialCoefficientRanges.slice(it.left,it.stop).map(q=>q[1]));
