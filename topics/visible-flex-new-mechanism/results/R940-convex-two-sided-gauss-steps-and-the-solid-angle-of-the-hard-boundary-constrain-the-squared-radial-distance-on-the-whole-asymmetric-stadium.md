@@ -89,3 +89,35 @@ At $.10$ the prescribed solid angle is $5.49227795$. For the input field the cor
 The actual four upper receiving marks on the $.10$ two-jet field have opposite distances $3.00573$ and $8.35053$. Their vertical width is $.05284$. The tube and isometry thresholds fail for both reconstructed fields. A repaired area target and accurate virtual curvature still require an independent physical metric and thickness check.
 
 The tenth-phase fields and histories are in artifact 16013200765, 93857468 bytes, SHA-256 `4c2d19b1fd8cc0abc77b477889d1143ce4e2fd41af08637d039621703ce7e54c`. The terminal trial and its area measurements are in artifact 16012567422, 6441461 bytes, SHA-256 `1074f7238bc153569c05c63fd8db1233d6722efdbb7745e0ad3f5cc262ef3051`.
+
+## Smooth distance envelopes of the true hard boundary
+
+At the same 512 uniformly spaced material labels take original spatial points $q_i=X_0(s_i,.30)$ and the true perturbed values $c_i=\psi_H(s_i)$. For rounding length $h>0$, put $d_i(x)=\sqrt{|X_0(x)-q_i|^2+h^2}-h$. The triangle inequality gives $0\le d_i(x)\le|X_0(x)-q_i|$. Its intrinsic gradient on the original first fundamental form has length at most one, since its ambient gradient has length $|X_0-q_i|/\sqrt{|X_0-q_i|^2+h^2}$. No inverse angle map is required at the pole.
+
+For $0<L\le1$, $\beta>0$ and $m=.085$, define
+
+$$
+u=-\beta\log\sum_i\exp[-(c_i+L d_i)/\beta]-m,\qquad
+l=\beta\log\sum_i\exp[(c_i-Ld_i)/\beta]+m .
+$$
+
+Both fields have intrinsic gradient of length at most $L$: their derivatives are convex combinations of signed $L\nabla d_i$. At each hard material point the nearest station in boundary arclength is at distance at most $d=\cosh(.18\cdot.30)\operatorname{Perimeter}/1024<.01959$. The boundary value $\psi_H$ is one-Lipschitz in the true material metric when its support exceeds $.955$. It follows that $u\le\psi_H-(m-2d)$ and $l\ge\psi_H+(m-2d)$ on the entire hard circle. The strict gap exceeds $.0458$.
+
+Join a positive initial $\psi$ upward to $u$ by $\psi+P(u-\psi)$, or downward to $l$ by $\psi-P(\psi-l)$. The compact smoothing $P$ is zero below $-.028$, equals its argument above $.028$, and has derivative between zero and one. Its first two derivatives agree at both ends. A positive floor of $.60$ for the downward envelope is made with the same smooth maximum. Thus the new fields agree with $\psi$ on a hard open collar if $\psi$ has the exact boundary trace. Their gradients are convex combinations of the joined fields' gradients. Convex interpolation with the incoming $\psi$ preserves its strict sampled gradient bound where that bound and the envelope bound are strict. The weights and all true first and second spatial derivatives are evaluated from the same smooth scalar. The code searches its interpolation parameter for the prescribed spherical area, then evaluates both physical sphere maps on all material pieces.
+
+Run 47710776468 evaluated twelve upward, downward and centered interpolations per phase and solved for the actual parameter when an area bracket changed sign. At $.95$ three curves crossed the prescribed value. The selected upward field used $L=.995$, $\beta=h=.035$ and interpolation parameter $.5476812256858448$. Its corrected area quadrature is $5.431096166398241$, versus $5.431096166398239$ from the true hard boundary trace. It has maximum sampled gradient $.99994726$ and minimum sampled support square $.91247300$. Its maximum virtual curvature increased to $19.89441$. These last digits check the one-dimensional root using the same finite quadrature, and carry no interval guarantee for the corresponding continuous integral.
+
+At $.10$, eight of the twelve curves crossed. The centered field with the lowest maximum virtual curvature used the same $L,\beta,h$ and parameter $.0194570422295938$. Its corrected area is $5.492277954971781$, matching the hard solid-angle quadrature. Its maximum sampled gradient is $.96135982$ and its maximum virtual curvature is $4.25253$.
+
+| Phase | Boundary lift | Relative Gram | Maximum absolute curvature | Actual minimum support | Opposite ball gap |
+| --- | --- | ---: | ---: | ---: | ---: |
+| .10 | Position | .365949 | 3.059381 | 1.396780 | −.054135 |
+| .10 | Two-jet | .408104 | 8.576128 | 1.387117 | −.178743 |
+| .95 | Position | 2.100655 | 12.122758 | .769837 | −.452418 |
+| .95 | Two-jet | 2.113813 | 146.536675 | .032135 | −1.128661 |
+
+The macro two-jet field gives material-opposite receiver distances $8.068499$ and $4.164499$. Its four axial receiver points span $.605481$ in the vertical direction. The necessity of the area constraint and the absence of sufficient metric and focal control are visible on the same realized fields.
+
+The full macro field and original material jets are in artifact 16013855143, 100429681 bytes, SHA-256 `da662aa09fbbf057f9d5e87b65e61bd242ad7d195fa30e4d936eede41ae8eb14`. The corresponding near-phase data are in artifact 16012214736, 100228242 bytes, SHA-256 `a24abb3beb9ca074b25fdb6ef94da6de301d114813944599af6efac0e22dcaab`.
+
+[Smooth hard-rim cone fields and spherical aperture root](../scripts/r940_transfer_the_actual_hard_rim_scalar_by_smooth_unit_lipschitz_physical_distance_envelopes_and_match_the_full_prescribed_solid_angle.py)
