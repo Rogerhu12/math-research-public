@@ -1,0 +1,8 @@
+{
+  "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+  "retained_current_manifest": "results/runs/47624028778/extension-1-D150-actual-selected-positive-amplitudes-with-matching-source-gradients/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 67078,
+  "tracked_directory_before_bytes": 199944900,
+  "registry_sha256": "9ca3f447fa381b3d3cf80585f22842543c76d311315aa8f92c179542176a277d"
+}

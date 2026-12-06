@@ -7901,6 +7901,14 @@
       "producer_script": "read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py"
     },
     {
+      "path": "results/runs/47634156030/extension-1-H010-fixed-zero-ten-actual-intermediate-material-responses/run.json",
+      "bytes": 67078,
+      "sha256": "427e14458aa58f044a6e198251748946af5cb814f0615f6d3908530cfa4b344f",
+      "git_blob": "2dcbf4ad4b8ad32431234eb9123bff9ca0d3cd59",
+      "source_commit": "446141b7d4e48e8c0490759f169bfd91c89cc766",
+      "producer_script": "amplitude_H010_zero_ten_measured_material_fields_at_the_intermediate_level_4f20805d.py"
+    },
+    {
       "path": "results/runs/47634156030/extension-1-H060-fixed-free80-4197-face-and-signed-8192-source-tiles/run.json",
       "bytes": 11449,
       "sha256": "6f7db7fcc23e3345cdb30975d2d4163d6424ecfbf7fe6b809cc706970de2ef64",
