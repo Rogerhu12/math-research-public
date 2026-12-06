@@ -24,7 +24,9 @@ R1981–R1988各正文、脚本、全登记及独立核验记录均在上述交�
 - R1989原三分歧旗CM两属周期、真实盲域及固定域指数：正文0832a839b017cdf36c54e60abb8f544a7090db04，全登记bd20e165dd937b6570900e9c32913a90363f98da。
 - R1990准确toric扭第一矩和原可达点QC格：正文be77d1376ac58a41e201f7fd9d95aec5e661fdd0，全登记5e9de4b3401a5f13121c6a879d0ee9e223fd8620。原笔记f03a8c8b90ff4f6857aabfabbea5efc22163dcc0。
 
-- R1991全原非堆栈MW/有限Selmer节点及原二面体秩：正文0907c99eab49a6349ca4288d9df7497130e07aa3，本轮登记。任意原d_*二进型均包括，不局限R1970的CM轨入口。
+- R1991全原非堆栈MW/有限Selmer节点及原二面体秩：正文0907c99eab49a6349ca4288d9df7497130e07aa3，全登记ff70d56fae0a01d00d83515371d33fd8988038a7。任意原d_*二进型均包括，不局限R1970的CM轨入口。
+
+- R1992原负权四精确二Selmer及二处八可除：正文bd8486c760c54561174df8855a8abac671de21e6，本轮登记。
 
 ## 当前数学位置
 
@@ -41,7 +43,8 @@ R1981–R1988各正文、脚本、全登记及独立核验记录均在上述交�
 - 固定108差分恒盲：notes/2026-12-06-ordinary-cm-half-derivatives-and-the-blind-holomorphic-difference.md，3a9ee025c43c74088309bcb1bb7cf1e4d6a2c0c4。54两包W27相反及自扭消对角，CM包被Tp杀；不把未差分迹也称零，撤回的任意J_r全GL₂平均不恢复。
 - 跨CM模8失败：notes/2026-12-06-cross-cm-parity-and-the-lost-supersingular-branch.md，af4a3cb7ba4ef111fe2d984260c5cd929fb5c335。边界模4恰丢原SS标记，有限Frobenius-filter亦不能救。
 - height全MW/真WC/Selmer及原H=cut(12λ)秩：notes/2026-12-06-original-rational-mordell-weil-group-at-the-supersingular-node.md，最新07a7e577cd186e3a909244605544b441f729cd4c；root/global已核完整并正式发表R1991。单主元12λ给p定位24ι(eS)、阶≥(p+1)/24；真H上A⁻挠在ℓ≥5零、3被3杀、2被16杀，圆分整格迫所有高ℓ层及2/3固定损失后的真rank。已为R1991，不称排E。
-- kummer原负权4两BK线/明确半密度稿：notes/2026-12-06-original-negative-weight-four-twist-two-local-lines-and-explicit-half-density.md，bd18fabadf2ff53668885c3e66b65473c82d53e7；模8及原低点2位八可除稿e58529930c0979be02fb878309aacde321ffd851。R1992完整合稿已成，root已亲核BT、Poonen–Rains及Morgan–Smith假设；待API恢复立即发表，不称原析取全排。
+- kummer两稿已合成R1992：真高Sel₂维1+ε_p，ε_p=−1在两进程各半且迫负中央非零；真实交替有限配对和mod8整比较给中央零⇒高有理维2及原低生成元Q₂八可除。root已亲核三篇原文与整格。辅助二处不替原p严格d或正Robert槽。辅3新稿仍审，不提前登记。
+
 - height/global Hecke节点稿已推a36f31ca4d04e66229799b995474579dd28f0f0f：保显式n≤(p/4)^(1/4)版，最短端场与外场格点计数进一步给k≫√p/log²p，拟R1993；root须读最终稿。原Hecke同Jac、同H，保源±符号及全部素初损失。global根号/Nekovář消费者已推9a872cd2736457105ee656e1539c96ed7bfbbbe6，root已开一手A/A′，待逐节核；p1mod4实际全负号，不当新消失，p3mod4某二进型可正号。
 
 ## 必须保留
