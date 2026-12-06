@@ -4,8 +4,8 @@
 
 ## 同步与规矩
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-06 20:52:40 UTC / d752da61b41969b4f357d84068172e23ccc9bc3e**。
-私库最近实际终端 pull 为 **2026-12-06 20:52:39 UTC / cb7f51fd2287efe5e52f536444cd4cab85ad598d**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-06 21:12:36 UTC / 03f8cb4d2fb730d0b767e1deea3898809aa30acb**。
+私库最近实际终端 pull 为 **2026-12-06 21:12:36 UTC / 156d55110431f9683cb2fed99b0f9255ad68ed1b**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每真实pull/NFF查两README，变只读diff即遵守/记SHA；无force。
 native **47692002272/J146216380956** 每20min真实双partial clone/pull、QUEUE检查与NFF重基。新双pull成功才退旧47663347681；wf16cb8a66/90fe010b：
 .github/workflows/visible-r940-renew-native-pulls-while-the-whole-common-metric-caps-are-constructed-20261206.yml
