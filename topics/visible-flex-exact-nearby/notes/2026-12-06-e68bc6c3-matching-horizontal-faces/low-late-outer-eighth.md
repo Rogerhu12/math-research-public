@@ -1,0 +1,5 @@
+# Exclusion of first-moment zeros on a whole horizontal material edge piece
+
+On the genuine $t=0$ frequency face of R422, with fixed $Q_*,C_*$,
+$$d_1(0,s)<-0.0000533077108582,\qquad 7/8\le s\le1.$$
+Use the [fixed-frequency shooting tube and physical material derivative bounds](method.md). The two halves are $[7/8,15/16]$ and $[15/16,1]$. Each uses 908 closed, all-angle annular leaves. Their physical overlap additions are below $2.720970\,10^{-6}$ and $2.694266\,10^{-6}$. The smaller of the true signed root surpluses on the two halves exceeds $1.56075\,10^{-5}$. The signed sphere, double root and double annular comparisons thus reach the actual rim and the regular pole. The first cosine of the pressure polynomial is upper-bounded in Bernstein form on the full material segment. Its sign budget includes $2(.000575)/(\pi a_*)$, R427's true-input fee $.00001004677628$ and the lower frozen donor endpoint. [Short exact receipt](low-late-15-receipt.json) · [verification](https://github.com/Rogerhu12/math-research-public/actions/runs/47597954450/job/145919314273).
