@@ -1,0 +1,14 @@
+{
+  "name": "read-two-grips-at-45-and-90-and-two-original-thin-grip-stops",
+  "script": "read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync_two_hand_releases_and_H020_free_actual_stops_4f20805d.json",
+    "--plan-sha256",
+    "664e3218b1468be9e108e8794f1669b11f61420d7cda26a70fb7136988f135ae",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
