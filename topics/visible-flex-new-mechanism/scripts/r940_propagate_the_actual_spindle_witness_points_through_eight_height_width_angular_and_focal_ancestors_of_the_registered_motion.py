@@ -11,7 +11,10 @@ import r940_evaluate_each_actual_polar_sample_in_the_guarded_spindle_product_and
 old,ex=caps.old,caps.ex
 pre=old.pre
 hull=pre.hull
-vec,dot,add,sub,scale=old.flow.vec,old.flow.dot,old.flow.add,old.flow.sub,old.flow.scale
+dot,add,sub,scale=old.flow.dot,old.flow.add,old.flow.sub,old.flow.scale
+
+
+def vec(v):return [ex(a.item() if isinstance(a,np.generic) else a) for a in v]
 
 
 def endpoints(x):
@@ -89,7 +92,6 @@ def angular_group(X,stage,j,minz):
         rr=(X[0]**2+X[1]**2).sqrt()
         if rr<=ex(U.radius[0]):continue
         if rr.contains(0):raise ArithmeticError('Unresolved angular axis')
-        chi=gate_between(rr,U.radius[0],float(U.radius[1]-U.radius[0]))
         # The reference radius thresholds are exact stored reals. Enclose the exact difference as well.
         chi=caps.step((rr-ex(U.radius[0]))/hull(ex(U.radius[1])-ex(U.radius[0]),ex(float(U.radius[1]-U.radius[0]))))
         B,C=[ex(1)],[ex(0)];cos,sin=X[0]/rr,X[1]/rr
@@ -165,6 +167,7 @@ def main(cfg,src,out):
         row=dict(index=j,levels=list(range(17,9,-1)),points_by_original_material_seed=points,max_errors=stages,
                  entire_cap_lower_height=str(endpoints(minz)[0]),sample_cap_minimum_upper=str(endpoints(minz)[1]))
         results.append(row)
+        (out/'directed-original-spindle-positions-after-eight-height-angular-and-focal-ancestors.json').write_text(json.dumps(results))
         print('REGISTERED_NEXT_EIGHT_SPINDLE_POSITIONS',json.dumps({k:v for k,v in row.items() if k!='points_by_original_material_seed'}),flush=True)
     (out/'directed-original-spindle-positions-after-eight-height-angular-and-focal-ancestors.json').write_text(json.dumps(results))
     (out/'summary.json').write_text(json.dumps(dict(seconds=time.perf_counter()-tic,rows=[{k:v for k,v in r.items() if k!='points_by_original_material_seed'} for r in results])))
