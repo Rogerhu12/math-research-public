@@ -1,9 +1,0 @@
-{
-  "schema": "q151-immutable-document-location-v1",
-  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47609378700/extension-1-a60-read-signed-high-precision-material-and-polar-probes/output/registered_blob_prefetch.json",
-  "source_commit": "4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476",
-  "original_path": "results/runs/47609378700/extension-1-a60-read-signed-high-precision-material-and-polar-probes/output/registered_blob_prefetch.json",
-  "bytes": 13644,
-  "git_blob": "df0bebd1a5daa117ddc4d05fb53299b02d6a527d",
-  "sha256": "279709a55f461843ccfcf4a54a56115bf6e2cdf1a1d76110922586fb6da4e518"
-}

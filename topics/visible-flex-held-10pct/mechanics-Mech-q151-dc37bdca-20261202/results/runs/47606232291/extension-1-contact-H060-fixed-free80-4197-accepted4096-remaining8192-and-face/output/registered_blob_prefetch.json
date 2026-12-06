@@ -1,9 +1,0 @@
-{
-  "schema": "q151-immutable-document-location-v1",
-  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/c19402d15808d61214b04e4561312ed516f8e82a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47606232291/extension-1-contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face/output/registered_blob_prefetch.json",
-  "source_commit": "c19402d15808d61214b04e4561312ed516f8e82a",
-  "original_path": "results/runs/47606232291/extension-1-contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face/output/registered_blob_prefetch.json",
-  "bytes": 13639,
-  "git_blob": "cab4d1cd363de103b23ea995f5673a468d1d9e8e",
-  "sha256": "b8578ed178265cfcf22c2df6bcab8942799b365e7ddb1a13c721c95795a5d8db"
-}

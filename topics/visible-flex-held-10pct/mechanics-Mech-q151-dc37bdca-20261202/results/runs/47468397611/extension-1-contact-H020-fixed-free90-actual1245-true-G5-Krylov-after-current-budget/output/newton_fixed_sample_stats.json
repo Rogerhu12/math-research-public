@@ -1,9 +1,0 @@
-{
-  "schema": "q151-immutable-document-location-v1",
-  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47468397611/extension-1-contact-H020-fixed-free90-actual1245-true-G5-Krylov-after-current-budget/output/newton_fixed_sample_stats.json",
-  "source_commit": "4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476",
-  "original_path": "results/runs/47468397611/extension-1-contact-H020-fixed-free90-actual1245-true-G5-Krylov-after-current-budget/output/newton_fixed_sample_stats.json",
-  "bytes": 11720,
-  "git_blob": "38dfd88122e5784fc307f8d971dd5e5c94035651",
-  "sha256": "5064d5d60b895c6174360b996e9b6648bda2ea99b072d58cd7bdcd23ef9df51d"
-}

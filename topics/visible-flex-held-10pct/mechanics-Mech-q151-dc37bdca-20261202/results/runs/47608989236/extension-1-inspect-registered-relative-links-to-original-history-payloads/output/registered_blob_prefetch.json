@@ -1,9 +1,0 @@
-{
-  "schema": "q151-immutable-document-location-v1",
-  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47608989236/extension-1-inspect-registered-relative-links-to-original-history-payloads/output/registered_blob_prefetch.json",
-  "source_commit": "4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476",
-  "original_path": "results/runs/47608989236/extension-1-inspect-registered-relative-links-to-original-history-payloads/output/registered_blob_prefetch.json",
-  "bytes": 13639,
-  "git_blob": "27fa99ad13e53d3018b3c8b401392e02feb49043",
-  "sha256": "b2459270c1af0d3dac058955e634678a69775edd3de72bfa7853fdfaac6bac23"
-}

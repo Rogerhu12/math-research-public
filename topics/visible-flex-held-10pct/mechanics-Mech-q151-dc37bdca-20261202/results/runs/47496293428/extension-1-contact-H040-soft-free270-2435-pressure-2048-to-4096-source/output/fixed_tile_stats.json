@@ -1,9 +1,0 @@
-{
-  "schema": "q151-immutable-document-location-v1",
-  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47496293428/extension-1-contact-H040-soft-free270-2435-pressure-2048-to-4096-source/output/fixed_tile_stats.json",
-  "source_commit": "4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476",
-  "original_path": "results/runs/47496293428/extension-1-contact-H040-soft-free270-2435-pressure-2048-to-4096-source/output/fixed_tile_stats.json",
-  "bytes": 3230,
-  "git_blob": "d3194e8425fd867b5ff9ac1e6dfed3a88f5d650c",
-  "sha256": "ac8f29f2c0b26de1283cadd8540a16b4d18fc524476d918e79534ac771d465c4"
-}

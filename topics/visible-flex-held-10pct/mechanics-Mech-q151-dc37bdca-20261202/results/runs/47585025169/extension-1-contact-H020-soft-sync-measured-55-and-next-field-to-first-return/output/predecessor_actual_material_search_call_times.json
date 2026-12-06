@@ -1,9 +1,0 @@
-{
-  "schema": "q151-immutable-document-location-v1",
-  "original_url": "https://github.com/Rogerhu12/math-research-public/blob/4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/output/predecessor_actual_material_search_call_times.json",
-  "source_commit": "4f6bfcbad303b1c635d33ea5a33eed0bf5fb6476",
-  "original_path": "results/runs/47585025169/extension-1-contact-H020-soft-sync-measured-55-and-next-field-to-first-return/output/predecessor_actual_material_search_call_times.json",
-  "bytes": 13875,
-  "git_blob": "089acb98e8b5efac3fdcc30c7a395a37bc2bbc33",
-  "sha256": "27601da9b2ecc3a9f804b2c4897f7a7ad4c76bb9b7d32019bacb912a753057d4"
-}
