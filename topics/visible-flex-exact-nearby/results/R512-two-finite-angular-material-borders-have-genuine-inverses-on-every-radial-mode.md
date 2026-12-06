@@ -82,3 +82,5 @@ The three actual metric jets of the $m=3,7$ particular corrections now have maxi
 ## Nonlinear polar fillings along the actual direction
 
 Both complete R484 fillings exist on the physical projected Newton paths up to step $.45$ for $m=3$ and $.069$ for $m=7$. The $m=3$ southern filling persists up to step one. [Full Dirichlet-chart continuation and actual endpoint prices](../notes/2026-12-07-e68bc6c3-R487-actual-two-cap-step-allowances.md)
+
+The subsequent weighted polar Hamilton estimates prove that all four genuine caps persist throughout the full step $0\le s\le1$. For $m=7$ the actual south and north full R484 traces stay below $.001365$ and $.000239$, respectively. [Both complete caps on the unit steps and the true polar Green bounds](../notes/2026-12-07-e68bc6c3-R487-complete-polar-collars-on-the-two-full-projected-steps.md)
