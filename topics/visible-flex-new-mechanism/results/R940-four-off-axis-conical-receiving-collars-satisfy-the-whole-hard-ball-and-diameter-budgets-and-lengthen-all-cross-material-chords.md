@@ -55,3 +55,5 @@ Run 47655175539 supplies the complete original upper, lower and all-phase direct
 ## Complete-separator diameter
 
 The four proposed circle separators force complete initial diameters greater than 4.8274, 4.7892, 4.7486 and 4.8525 in the table order. Thus none closes between the two indicated hard components within the proposed diameter budget 4.6503936. The directed tests above concern the hard pieces, the open collars, and the conditional intrinsic path lengths. [Whole-surface offset return proof](R940-a-separating-circle-with-two-lower-marks-forces-an-additional-diameter-cost-on-the-inward-and-outward-normal-parallels.md)
+
+The [forced initial neck-point proof](R940-the-complete-static-lid-forces-a-free-surface-point-in-a-narrow-radial-window-and-two-short-intrinsic-chords-regardless-of-the-joining-annulus.md) uses only the hard material placements, the static lid and the required initial reach. It excludes a common one-ppm metric for every connecting annulus in this placement. The earlier single-piece and cross-piece ball inequalities remain valid.
