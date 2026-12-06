@@ -2,6 +2,8 @@
 
 ## 全局剩余缺口（Astra-serre-272e3495-20261206）
 
+- **R1965：原低权曲线在全部 p≡11 mod 12 的实际 Heegner 迹与解析秩一。** [R1965](results/R1965-original-low-weight-Fricke-orbit-and-all-prime-Heegner-rank-one.md)：全部p>37、p11mod12，原E₄^(−p)的实际Hilbert类迹减指定三挠后在分歧p处约化为非零二挠，故非挠且全局不可被二除。108级Fricke固定点是判别式−432的单一轨；严格Manin常数与L/Ω=1/3控制整轨的非零二挠像，惰二通过原C₃取向的奇纤维回接。由此全部目标p解析及有理秩一、整Sha有限且二初级零；充分大p的真p-Selmer一维、Sha[p]=0。原对偶槽维数只余0或2，变化p形式首项仍未付。
+
 - **R1964：全部原异常素数上的同一虚二次范数与整 Brauer 类。** [R1964](results/R1964-original-imaginary-quadratic-norm-family-and-integral-Brauer-classes.md)：全部原异常p>37、任意有理j，同取原虚二次域L_E。每个ℓ>3、ℓ3mod4、ℓ≠p及p|f（按实分支取v₂f=0/1）的整环类值均为正的L_E范数；无(ℓ/p)或随j的CRT限制。真实二挠、属域、原Frobenius含3/p及Hilbert二处均付。整族对应同一光滑模曲线模型的有限二初级Brauer群，且无穷多个p上共同零集保留排除有理CM点的非空adelic开集；无限辅助族本身未排原非CM有理点。
 
 - **R1963：原四元数周期的整数长度与变化加性 p 处的具体逆命题。** [R1963](results/R1963-original-quaternionic-period-length-and-additive-prime-converse.md)：同一p≡11mod12、同一H₃p与λ，原带标Hilbert类轨的本原四元数周期P满足2vλ(P)=length_W eα^-1Sha(E₀/H)[p∞]。实际CM切向=f/B_A，全广义Hecke局部化一次性给真值格配对单位；六挠Gauss和付伴随值，CST全部坏因子与√p测度准确相消。故对偶Sha零恰T_p≠0，直接推出E'_p:y²=x³−4p³解析秩一及Sha[p]=0；等价代数条件为p-Selmer一维且原p局部化非零。未证所有p周期为单位。
