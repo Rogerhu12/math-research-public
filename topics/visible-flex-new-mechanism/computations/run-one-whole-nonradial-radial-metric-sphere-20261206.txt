@@ -1,0 +1,1 @@
+2026-12-06 18:27 UTC: solve the entire nonradial sphere with both true periodic-belt two-jets, two complete flat end disks, and one rotational target metric. Two actual physical cap seeds; all geometry and all Gram components retained. This is not a successful common-metric or continuum-reach claim.
