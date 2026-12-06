@@ -43,3 +43,6 @@ R126 双惯星非零、R128 统一交替母映射非零和 R130 实际 CM 点的
 ## 同一原迹的Cartier坐标
 
 R135补篇已把两真实迹放入固定RR空间并给全部角的共同高度界。高坐标的Gaussian dilation权会变化；尚无保持原Π有限type和usual局部条件的对应把它们变成额外独立Selmer行。因此此高度界还没有可用于跨p乘积矛盾的共同整除量。
+
+
+[Q929精确反例](notes/cartier-higher-coordinate-does-not-vanish-with-the-original-angle.md)已证明：同一原H=0而第一高Cartier坐标142≠0。因此不能把所有高坐标直接计作原H的比例行；未排除另有保持原type的积分对应。

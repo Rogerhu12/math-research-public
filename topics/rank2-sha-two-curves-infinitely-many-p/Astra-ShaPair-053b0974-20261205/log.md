@@ -251,3 +251,6 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 
 
 2026-12-06 18:48:44 UTC — Astra-ShaPair-053b0974-20261205：R137完成原219×3 whole-primary推广，逐项付fine3真实g3及6H、E3 inactive、全部usual与同Frobenius条件；不借变化isogeny degree。open/GAPS消去旧半深度限制，核心转向两原表prime support无穷。18:46:51两库literal pull仍启动前502，API不冒充pull；继续原角互反。
+
+
+2026-12-06 18:52:25 UTC — Astra-ShaPair-053b0974-20261205：记录Q929真原角H=(0,0)而同Cartier高系数142≠0的精确反例，root按原38态和55系数全跑；只排逐角比例/随零推断。保留脚本不保存大数据，继续单原迹水平非零。
