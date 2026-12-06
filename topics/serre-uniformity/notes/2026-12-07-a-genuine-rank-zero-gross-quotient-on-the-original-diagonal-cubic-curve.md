@@ -19,7 +19,7 @@ $$
    =2\sum_{\mathfrak a\ {\rm principal}}
        \frac{\psi(\mathfrak a)}{N\mathfrak a}e^{-N\mathfrak a/C_0}.
 $$
-正整数生成的主理想给 $L(1,\chi_{-D})+O_\epsilon(p^{-1/16+\epsilon})$。确切地，$\chi_{-D}(n)=(n/3)(n/p)$，按模 $3$ 分行用 [Burgess 的 $r=2$ 短和界](https://doi.org/10.1112/plms/s3-13.1.524)，对 $(1-e^{-t^2/C_0})/t$ 分部。其导数在 $t\le\sqrt p$ 为 $O(1/p)$，以后为 $O(1/t^2)$。其余主理想生成元为 $(u+v\sqrt{-D})/2$，$u\equiv v\bmod2$、$v\ne0$。合共轭取实部，按模 $6$ 固定 $u$ 的进程，有限角为固定单位或零乘 $(u/p)$。行权为常数乘 $u\exp(-c(u^2+Dv^2)/p)/(u^2+Dv^2)$。同一 Burgess 在 $u=\sqrt p\,t$ 尺度给行和 $\ll p^{-1/16+\epsilon}e^{-c'v^2}$；常数对全部 $v\ge1$ 统一，见[相同两段分部的明细](2026-12-07-the-gaussian-cm-anchor-and-a-true-rank-one-gross-quotient-at-original-rational-points.md)。Siegel 下界胜过误差，故一份值非零。上述复合判别式的全共轭轨与 Shimura 权二临界值等变性给每份 $L(1,g_\nu)\ne0$。此证明的充分大阈值未有效化。
+正整数生成的主理想对完整平均给 $2L(1,\chi_{-D})+O_\epsilon(p^{-1/16+\epsilon})$。确切地，$\chi_{-D}(n)=(n/3)(n/p)$，按模 $3$ 分行用 [Burgess 的 $r=2$ 短和界](https://doi.org/10.1112/plms/s3-13.1.524)，对 $(1-e^{-t^2/C_0})/t$ 分部。其导数在 $t\le\sqrt p$ 为 $O(1/p)$，以后为 $O(1/t^2)$。其余主理想生成元为 $(u+v\sqrt{-D})/2$，$u\equiv v\bmod2$、$v\ne0$。合共轭取实部，按模 $6$ 固定 $u$ 的进程，有限角为固定单位或零乘 $(u/p)$。行权为常数乘 $u\exp(-c(u^2+Dv^2)/p)/(u^2+Dv^2)$。同一 Burgess 在 $u=\sqrt p\,t$ 尺度给行和 $\ll p^{-1/16+\epsilon}e^{-c'v^2}$；常数对全部 $v\ge1$ 统一，见[相同两段分部的明细](2026-12-07-the-gaussian-cm-anchor-and-a-true-rank-one-gross-quotient-at-original-rational-points.md)。Siegel 下界胜过误差，故一份值非零。上述复合判别式的全共轭轨与 Shimura 权二临界值等变性给每份 $L(1,g_\nu)\ne0$。这一备用证明的充分大阈值未有效化。上述已发表的非零定理及 Miller–Yang 推论 6.3(a) 对本篇每个 $p>37$ 给出秩零。
 
 ## 在同一原图上的实际重数
 
