@@ -1,6 +1,6 @@
-# Elliptical static apertures can force a short material path at either endpoint
+# All 256 frozen elliptical apertures force a short material path at one endpoint
 
-In 252 of 256 initial designs, a stationary elliptical opening and a genuine moving positive-exit disk cannot belong to closed surfaces whose metrics lie within one part per million of any common metric. Both axial elevations of the upper disk are retained here. Each aperture has a larger semiaxis along the direction of the initial weak marks, independently of the transverse semiaxis that controls much of the initial diameter. Reversing time gives 120 of the 252 certificates.
+In all 256 initial designs, a stationary elliptical opening and a genuine moving positive-exit disk cannot belong to closed surfaces whose metrics lie within one part per million of any common metric. Both axial elevations of the upper disk are retained here. Each aperture has a larger semiaxis along the direction of the initial weak marks, independently of the transverse semiaxis that controls much of the initial diameter. The first calculation closed 252 inputs. The second covers every possible inner-ball center on the last four inputs.
 
 ## A free point at each of several physical heights
 
@@ -43,3 +43,22 @@ In the forward test the initial weak mark is on the \(y\)-axis. In the reverse t
 Run 47662046789 tested both disk cuts with \(A=2.006,2.055,2.11,2.18\), \(B=2.56,2.70,2.82,2.96,3.12,3.30,3.52,3.72\), and two eccentricities. For each footprint the geometry search retained a leading physical scale/height and a second high-weak-point placement when the finite hard checks permitted it. Each cut supplied 128 actual candidates. Run 47662612283 certified 126 exclusions for each cut. The smallest certified lower bounds on relative common-metric error are .1014163 and .1020358 respectively. Of these certificates, 56 in the short cut and 64 in the full cut used the terminal surface for (1). Every accepted case and its twelve specific radius/mark intervals are retained in artifacts 15993666416 and 15993740125.
 
 The four inputs left open by this calculation all have \(A=2.18,\ B=3.72,\ c_L=.16\). Their scales and pole heights are respectively \((2.4661209680031497,4.4399999999999995)\), \((2.457927016403307,4.47)\) for the shorter cut, and \((2.4505818225864915,4.4399999999999995)\), \((2.430646469540546,4.484999999999999)\) for the longer cut. They are finite hard-geometry candidates. The current proof only compares selected time endpoints, upper marks and ray directions; it gives no existence result for these four inputs. [True ellipse and disk search](../scripts/r940_open_the_stationary_lid_primarily_along_the_true_weak_axis_and_compare_all_hard_motion_chords_through_compulsory_free_points_at_multiple_heights.py) · [Directed endpoint verifier](../scripts/r940_certify_both_endpoint_orders_through_an_unknown_material_point_above_the_actual_elliptical_opening_by_sharpening_its_eroded_support.py)
+
+## The last four complete center domains
+
+Rather than minimizing the available radial coordinate along a prescribed ray from the axis, retain the horizontal location \(c\) of the mandatory interior-ball center. Fix any genuine material hole mark \(Q=(q,0)\), and write \(u=(q-c)/|q-c|\), \(s=\sqrt{d^2-(z-d)^2}\). In the plane of the crossing, the segment
+\[
+    c+du \ \longrightarrow\ q-su
+\]
+contains some true surface point. Its endpoints lie on the inside and outside balls respectively; open subsegments toward their corresponding centers are in the opposite complementary regions. Also \(|q-c|\ge\sqrt{4d^2-(z-d)^2}\ge d+s\). The hole mark \(q\) may be chosen after the possible cell for \(c\) has been specified.
+
+Use the two true endpoint axial marks and the symmetric elliptical hole. All four signs of the rectangular enclosure \([-(A-R),A-R]\times[-y_R,y_R]\) supply the same corresponding comparisons, because both the needed upper pairs and the chosen elliptical rim marks have both reflections at these two times. The eccentric portion of the lower exterior does not supply any of these reflected marks. The program covers a quadrant by rational dyadic subdivisions of the actual enclosed widths. A support line can remove a cell lying outside \(E\ominus B_R\). For a surviving cell of circumradius \(\delta\), the two segment endpoint maps have differential operators \(I-d(I-uu^T)/|q-c|\) and \(s(I-uu^T)/|q-c|\). Their norms are at most one on the certified cell neighborhood. Each true segment endpoint is therefore within \(\delta\) of its computed cell-center counterpart. Convexity of distance bounds the chord from every point of the segment to the chosen upper mark by the greater of the two endpoint distances. The chord to \(Q\) has squared upper bound \(\max\{s,|q-c_{\rm mid}|-d+\delta\}^2+z^2\). Both are strictly below \((2d)^2\) on every accepting cell. A chord of the same two labels at the other endpoint then exceeds the two resulting arc bounds.
+
+| Cut and scale | Height used on terminal surface | Final complete leaves | Certified error lower bound |
+|---|---:|---:|---:|
+| Short, 2.4661209680031497 | \(.85d\) | 10 | .0379560 |
+| Short, 2.457927016403307 | \(d\) | 4 | .0639521 |
+| Full, 2.4505818225864915 | \(.85d\) | 7 | .0485490 |
+| Full, 2.430646469540546 | \(d\) | 4 | .0669790 |
+
+Run 47663251306 stores all original material angles and arc comparisons in artifacts 15993558175 and 15993237664. Every final domain has normalized area one and zero open cells. The two earlier \(.85d\) attempts on the higher-height inputs each left one open cell and remain in the receipt. Together with the 252 earlier inputs this closes all 256 actual elliptical-lid designs against any one-ppm common metric. The prior finite tilted-lid search uses different physical placements. [Adaptive center-to-rim source](../scripts/r940_cover_the_eroded_aperture_center_itself_and_force_a_material_shortcut_along_its_actual_segment_to_an_adaptive_true_lid_mark.py)
