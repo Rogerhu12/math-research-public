@@ -1,0 +1,8 @@
+{
+  "source_commit": "0a24bf80694e8318135451f94ee160ef659e92d6",
+  "retained_current_manifest": "results/runs/47698475120/extension-1-read-H060-fixed-sync-actual-125-and-prior-torque-window/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199592539,
+  "registry_sha256": "2c4db2c0d6ba46f48a77096b6d27281ddd9fef7f06e934b88e08e818587b0a08"
+}
