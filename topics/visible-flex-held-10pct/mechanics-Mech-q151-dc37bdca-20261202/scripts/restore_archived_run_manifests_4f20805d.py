@@ -224,6 +224,8 @@ def main():
                   "q151-completed-fold-block-member-locations-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_numerical_block_member_indexes_281_4f20805d.json",
                   "q151-completed-fold-block-member-locations-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_rules_workflow_publication_receipts_308_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -233,6 +235,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_rules_workflow_publication_receipts_308_4f20805d.json": "fee67327eb49a6397f4879b78b7a9dca57d696b755ca5f6af6b1423c9d210b60",
                 "archived_completed_numerical_block_member_indexes_286_4f20805d.json": "bcb7a3344f73245e7fb56371c56c271df6881b2c9d294f7dc0e6a20009c797c0",
                 "archived_completed_numerical_block_member_indexes_281_4f20805d.json": "6e1d0fda3787229a33107223c4e80fbe7f8ca89d72b07bc3035f16c1dfbdd4e0",
                 "archived_completed_numerical_block_member_indexes_279_4f20805d.json": "954ecaedb3bcb23ce0d4a0bad3b05315cd6b3865ab45c0897bb3a6862b16751f",
