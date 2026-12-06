@@ -1,0 +1,247 @@
+{
+  "run": 47663658416,
+  "job": 146126650132,
+  "head": "85941133f6fea2018d17b02486f885f65c3cdc8b",
+  "actualResults": [
+    {
+      "identity": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "timeIdentity": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+      "run": "47663658416",
+      "commit": "85941133f6fea2018d17b02486f885f65c3cdc8b",
+      "interval": [
+        4.65,
+        6.6
+      ],
+      "sourceProof": "0df927dba3c86ab64b522f1ef18ebaf7bce6dc3a",
+      "radius": {
+        "eta": 0.000004061398403453756,
+        "lambdaMetric": 6.581255954053919e-7,
+        "leaves": 4401,
+        "depth": 14,
+        "requestedAverageLogWidth": ".000003",
+        "northLogQ128": [
+          "124121207676191685627191281327867724821",
+          "124122228731494936069839269886789397783"
+        ],
+        "amplitudeLogDerivativeQ128": [
+          "-419104952333928404175803720928279043109",
+          "-390510829426102157362779882488958789351"
+        ],
+        "amplitudeLogWidth": 0.08403057486217012,
+        "northLogWidth": 0.0000030006118521200944,
+        "northScaleWidth": 0.000004321390238651493
+      },
+      "angularModes": 3,
+      "maximumPhysicalFrequency": 9,
+      "angularMouths": "Dirichlet on both material latitudes",
+      "elements": 5071,
+      "subpanels": 10754,
+      "nodalScalarDimension": 20280,
+      "minElement": 0.0003844597329010213,
+      "maxElement": 0.0003846153846156497,
+      "maxima": {
+        "d": 0.009929859701464308,
+        "st": 0.0017857707604320664,
+        "tt": 1.6005065213532412,
+        "V": 8.462281657049097,
+        "bd": 0.027239034212246573,
+        "bt": 0.003156954102240141,
+        "bv": 0.000510647129051071
+      },
+      "integrated": {
+        "d": 0.004181706309355809,
+        "st": 0.0006440011039062891,
+        "tt": 0.018159453281402005,
+        "V": 0.054522584306808675
+      },
+      "gap": [
+        {
+          "a": 0.003,
+          "negativeLowerEnvelope": 3,
+          "negativeUpperEnvelope": 3,
+          "roundLower": 3.076937330317818e-10,
+          "roundUpper": 2.4141695548972924e-10,
+          "lumpedMassLower": 0.00006407662215016957,
+          "pivots": [
+            120.90483786932157,
+            84.44253579570258
+          ],
+          "inertiaRoundPaid": true,
+          "gapCertified": true
+        }
+      ]
+    },
+    {
+      "identity": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "timeIdentity": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+      "run": "47663658416",
+      "commit": "85941133f6fea2018d17b02486f885f65c3cdc8b",
+      "interval": [
+        4.65,
+        6.6
+      ],
+      "sourceProof": "0df927dba3c86ab64b522f1ef18ebaf7bce6dc3a",
+      "radius": {
+        "eta": 0.000004061398403453756,
+        "lambdaMetric": 6.581255954053919e-7,
+        "leaves": 4401,
+        "depth": 14,
+        "requestedAverageLogWidth": ".000003",
+        "northLogQ128": [
+          "124121207676191685627191281327867724821",
+          "124122228731494936069839269886789397783"
+        ],
+        "amplitudeLogDerivativeQ128": [
+          "-419104952333928404175803720928279043109",
+          "-390510829426102157362779882488958789351"
+        ],
+        "amplitudeLogWidth": 0.08403057486217012,
+        "northLogWidth": 0.0000030006118521200944,
+        "northScaleWidth": 0.000004321390238651493
+      },
+      "angularModes": 7,
+      "maximumPhysicalFrequency": 21,
+      "angularMouths": "Dirichlet on both material latitudes",
+      "elements": 5071,
+      "subpanels": 10754,
+      "nodalScalarDimension": 40560,
+      "minElement": 0.0003844597329010213,
+      "maxElement": 0.0003846153846156497,
+      "maxima": {
+        "d": 0.009929859702873385,
+        "st": 0.001785770760713871,
+        "tt": 1.6005065213645995,
+        "V": 8.462281657218597,
+        "bd": 0.03519669199413238,
+        "bt": 0.016715825756575726,
+        "bv": 0.0005106471290657387
+      },
+      "integrated": {
+        "d": 0.004181706312102657,
+        "st": 0.000644001104455648,
+        "tt": 0.018159453303375928,
+        "V": 0.05452258463640528
+      },
+      "gap": [
+        {
+          "a": 0.003,
+          "negativeLowerEnvelope": 21,
+          "negativeUpperEnvelope": 20,
+          "roundLower": 6.264335996888439e-9,
+          "roundUpper": 1.1530239181577812e-8,
+          "lumpedMassLower": 0.00006407662215016957,
+          "pivots": [
+            4.207910749071966,
+            10.676726611560298
+          ],
+          "inertiaRoundPaid": true,
+          "gapCertified": false
+        },
+        {
+          "a": 0.001,
+          "negativeLowerEnvelope": 21,
+          "negativeUpperEnvelope": 20,
+          "roundLower": 7.462832451640394e-9,
+          "roundUpper": 2.4889780036779947e-8,
+          "lumpedMassLower": 0.00006407662215016957,
+          "pivots": [
+            8.004364264996752,
+            1.8328115784709098
+          ],
+          "inertiaRoundPaid": true,
+          "gapCertified": false
+        },
+        {
+          "a": 0.0003,
+          "negativeLowerEnvelope": 20,
+          "negativeUpperEnvelope": 20,
+          "roundLower": 2.156695936148194e-8,
+          "roundUpper": 9.671724717882227e-10,
+          "lumpedMassLower": 0.00006407662215016957,
+          "pivots": [
+            19.407789468554824,
+            40.844757494117545
+          ],
+          "inertiaRoundPaid": false,
+          "gapCertified": false
+        },
+        {
+          "a": 0.0001,
+          "negativeLowerEnvelope": 20,
+          "negativeUpperEnvelope": 20,
+          "roundLower": 3.0333413478011286e-7,
+          "roundUpper": 6.396484610086614e-8,
+          "lumpedMassLower": 0.00006407662215016957,
+          "pivots": [
+            0.48969404103212355,
+            12.502294553820416
+          ],
+          "inertiaRoundPaid": false,
+          "gapCertified": false
+        },
+        {
+          "a": 0.00003,
+          "negativeLowerEnvelope": 20,
+          "negativeUpperEnvelope": 20,
+          "roundLower": 1.917577579624785e-9,
+          "roundUpper": 1.0197896253933049e-8,
+          "lumpedMassLower": 0.00006407662215016957,
+          "pivots": [
+            21.976445361003414,
+            2.0106708536967517
+          ],
+          "inertiaRoundPaid": false,
+          "gapCertified": false
+        },
+        {
+          "a": 0.00001,
+          "negativeLowerEnvelope": 20,
+          "negativeUpperEnvelope": 20,
+          "roundLower": 2.3075205271602774e-9,
+          "roundUpper": 8.604100523610654e-9,
+          "lumpedMassLower": 0.00006407662215016957,
+          "pivots": [
+            12.583862002900531,
+            24.82987206015386
+          ],
+          "inertiaRoundPaid": false,
+          "gapCertified": false
+        },
+        {
+          "a": 0,
+          "negativeLowerEnvelope": 20,
+          "negativeUpperEnvelope": 20,
+          "roundLower": 2.5257540340625604e-8,
+          "roundUpper": 1.7095949264845818e-8,
+          "lumpedMassLower": 0.00006407662215016957,
+          "pivots": [
+            8.966056307819695,
+            1.5025771751742099
+          ],
+          "inertiaRoundPaid": false,
+          "gapCertified": false
+        }
+      ]
+    }
+  ],
+  "posterior": [
+    {
+      "m": 3,
+      "negative": 3,
+      "shift": 0.003,
+      "posteriorNodalH1GapLower": 0.005995198034435709,
+      "homogeneousExtensionNormSquaredUpper": 3.0240031933819336,
+      "radialInverseInH1Upper": 74.18407624610576,
+      "wholeMeridionalDirichletInverseH1Upper": 578.5882970929139
+    },
+    {
+      "m": 7,
+      "negative": 20,
+      "shift": 0.0003,
+      "posteriorNodalH1GapLower": 0.0002634192215853031,
+      "homogeneousExtensionNormSquaredUpper": 3.6197602213302473,
+      "radialInverseInH1Upper": 74.18451520454518,
+      "wholeMeridionalDirichletInverseH1Upper": 13815.627525872073
+    }
+  ]
+}
