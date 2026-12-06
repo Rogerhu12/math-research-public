@@ -138,3 +138,37 @@ $
 View the given metric as the graph $r=r(x)$ inside the cone $dr^2+r^2\bar g$. The ambient Hessian of $r^2/2$ equals the cone metric. Thus $B=\mathrm{II}\,\nu(v)$ and $\nu(v)^2=W$. The ambient Hessian of $rh$ has zero radial slots and horizontal restriction $r(\nabla_{\bar g}^2h+h\bar g)$. Also $\nu(v)\nu(rh)=rh-\langle\nabla_gv,\nabla_g(rh)\rangle_g$. Contracting the tangential Hessian with the material cofactor uses $\operatorname{cof}B:B=2(KW+F)$, and the linearized zeroth-order term supplies the remaining $-F$. The Gauss equation in the cone gives $K_{\bar g}=1-(2v/W)^2F$. At an exact solution, the three spherical linear functions on the developed unit sphere yield the translation Jacobi fields. These identities do not require the radial estimate above.
 
 This result supplies positive cap comparisons for the specified linearization. The infinite angular interaction with the negative band, the full mixed-type inverse, its nonlinear correction and the completed surface continue to require proof.
+
+## Equilibrating an arbitrary trial in the original material angle
+
+The full-cap conormal test can be implemented without computing the transported angular coordinate or its derivatives. Let $t$ increase from the genuine turning circle into its positive collar of length $L$. In $(t,\theta)$ write the material principal form as
+$$
+ a|z_t+d z_\theta|^2+k e|z_\theta|^2,\qquad
+ A=\begin{pmatrix}a&ad\\ad&ad^2+ke\end{pmatrix}.
+$$
+Here $a,e>0$ and $k$ has a simple zero at $0$. The sign of $d$ is taken in the indicated inward clock. Keep the positive complete polar supersolution $f(t)$, normalized by $f(0)=1$, and the original potential density $q$. For a smooth material trial $z(0,\theta)=h(\theta)$, $z(L,\theta)=0$, define its two material fluxes $s=(A\nabla z)_t$, $b=(A\nabla z)_\theta$ and
+$$
+ G(t)=s(t)+\int_t^L[qz-\partial_\theta b](r)\,dr,\qquad
+ B(t)=f(t)G(t)+\int_t^L f'(r)G(r)\,dr .
+$$
+Fix $0<\ell\le L$. Put $\chi(t)=(1-t/\ell)(1-3t/\ell)$ on $[0,\ell]$ and zero thereafter, so $\Psi(t)=\int_t^L\chi(r)\,dr=-t(1-t/\ell)^2$ there and vanishes thereafter. With $d_0=d(0,\theta)$, set
+$$
+ P(t)=B(t)+\Psi(t)\partial_\theta(d_0B(0)),\qquad
+ E_\perp(t)=\chi(t)d_0B(0)-d(t)P(t).
+$$
+Then the complete-cap energy and conormal estimates above hold with the **material** quantities
+$$
+ \delta^2=\int_0^L\!\int\left[\frac{|P|^2}{f^2a}
+                  +\frac{|E_\perp|^2}{f^2ke}\right]d\theta\,dt,
+ \qquad \widehat\lambda(h)=-s(0)+B(0). \tag{4}
+$$
+The angular measure is the one used for the original form. At $t=0$ the identity $E_\perp(0)=0$ holds for the whole angular function. With bounded first $t$ derivatives there, the second integrand is $O(t)$. At interior radial trial seams the formula requires the continuity needed for the integrated balance or the corresponding piecewise flux jumps. A smooth trial at the turning circle suffices for the stated integrability. No specification of the minimizer's far angular spectrum occurs in (4).
+
+To prove this, use $y=z/f$, true transformed flux $\sigma=f^2A\nabla y$, and nonnegative transformed potential $d_f=f[-\operatorname{div}(A\nabla f)+qf]$. Its angular dual flux first equals $\sigma_\theta$. Set $p_0(t)=\int_t^L(\partial_\theta\sigma_\theta-d_fy)\,dr$. Substitution gives $\sigma_t-p_0=B$: the derivative $\partial_\theta(adf')$ cancels algebraically, and integration by parts in $(af')_t z$ uses $z(L)=0$. Define the final pair
+$$
+ p=p_0-\Psi\partial_\theta(d_0B(0)),\qquad
+ b_*=\sigma_\theta-\chi d_0B(0).
+$$
+It satisfies $p(L)=0$, $\partial_t p+\partial_\theta b_*=d_fy$, and $p(0)=p_0(0)$. Completing the dual square gives exactly (4), since $\sigma_t-p=P$ and $\sigma_\theta-b_*-d(\sigma_t-p)=E_\perp$. The boundary multiplier $-af'h$ at the turn cancels in $-p(0)-af'h=-s(0)+B(0)$. Pairing against the true extension of an arbitrary trace now proves (2) and the unitary output estimate (3) in the original material measure. The integral of $\chi$ being zero is what permits matching the transverse error at the turning circle without disturbing either endpoint radial dual flux.
+
+A material carrier $z=e^{in\Phi_0(\theta)}b_0(t,\theta)$ can be treated by using $\partial_\theta+in\Phi'_0$ on its amplitudes. Both radial integrals in (4) keep the same carrier. Thus interval calculations need resolve the actual complex amplitudes, all radial primitives, and their angular derivatives; they need not tile the physical circle on the carrier wavelength solely to bound its modulus. This estimate supplies the full outgoing error for such a trial once those quantities have been bounded on the chosen scalar.
