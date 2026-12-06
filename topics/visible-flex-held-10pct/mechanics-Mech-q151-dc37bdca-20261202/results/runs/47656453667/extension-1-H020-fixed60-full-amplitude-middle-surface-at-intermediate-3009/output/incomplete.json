@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "4285bc6a566b33c64e9bd3643ef09182e8d14576f227c34e7448d354dcb377fe",
+  "kind": "UnboundLocalError",
+  "reason": "cannot access local variable 'owner' where it is not associated with a value"
+}
