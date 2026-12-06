@@ -56,4 +56,4 @@ $A$ 的好约化 $p$ 形式群在所用原域无 $p$ 挠。确切地，首稿已
 
 ## 版本与引用
 
-源稿：[第一超奇邻层](../notes/2026-12-07-the-first-supersingular-neighbor-layer-and-primitive-level-81-central-zeros.md)，提交9ee3c0beb14b5587586f01cc141337c5cb5e4a13。N. Katz–B. Mazur, *Arithmetic Moduli of Elliptic Curves* (1985), Theorems 6.6.1、13.4.6–13.4.7：前者给正规模型正则性，后者给特殊纤维的完整局部环。式(2)的混合特征单位由这些条文及文中完备平坦论证推出，不把它误作未经证明的坐标公式。F. Bertolini–M. Seveso–R. Venerucci 的三积定理采用R2018已逐条支付的Assumption 1.3及Theorem B，结论是严格局部Selmer消失；返回实际点时必须同时保留固定g的两个嵌入，不能只从单一p进系数分量的局部零推有理点零。原三邻不全同是R1999的旧判据，本稿没有重跑或扩充任何原p探针。
+源稿：[第一超奇邻层](../notes/2026-12-07-the-first-supersingular-neighbor-layer-and-primitive-level-81-central-zeros.md)，提交9ee3c0beb14b5587586f01cc141337c5cb5e4a13。N. Katz–B. Mazur, *Arithmetic Moduli of Elliptic Curves* (1985), Theorems 6.6.1、13.4.6–13.4.7：前者给正规模型正则性，后者给特殊纤维的完整局部环。式(2)的混合特征单位由这些条文及文中完备平坦论证推出，不把它误作未经证明的坐标公式。M. Bertolini–M. Seveso–R. Venerucci 的三积定理采用R2018已逐条支付的Assumption 1.3及Theorem B，结论是严格局部Selmer消失；返回实际点时必须同时保留固定g的两个嵌入，不能只从单一p进系数分量的局部零推有理点零。原三邻不全同是R1999的旧判据，本稿没有重跑或扩充任何原p探针。
