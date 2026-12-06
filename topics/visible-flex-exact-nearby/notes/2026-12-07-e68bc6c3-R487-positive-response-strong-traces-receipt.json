@@ -1,0 +1,50 @@
+[
+  {
+    "m": 3,
+    "unitPositiveResponse": 6.629864814419746,
+    "newtonH1": 6.828529257815391e-8,
+    "etaComponent": 4.207948057063404e-9,
+    "distanceFromBaseAndSelected": 4.743278062620135e-9,
+    "wholeValue": 1.0050258456015583e-7,
+    "negativeValue": 7.109521648353403e-8,
+    "negativeSlopeOverW": 2.8642927218076875e-7,
+    "negativeThetaThetaOverW2": 0.0000021151581720928335,
+    "nonbase": 2.5419790000000007e-13,
+    "differenceFromBaseCorrectionAndThreeDirections": 1.356359184777761e-9,
+    "basePlusDefect": 6.276405918477777e-8,
+    "whole": [
+      1.4771988894105883,
+      5.951364053594265,
+      43.8911558100758
+    ],
+    "negative": [
+      1.0445802493553684,
+      4.208249879606472,
+      31.035733907420063
+    ]
+  },
+  {
+    "m": 7,
+    "unitPositiveResponse": 5.02288854343316,
+    "newtonH1": 5.7187388107522586e-8,
+    "etaComponent": 3.515388553808346e-9,
+    "distanceFromBaseAndSelected": 3.1098882879825693e-9,
+    "wholeValue": 9.332885378020343e-8,
+    "negativeValue": 6.602190546663632e-8,
+    "negativeSlopeOverW": 5.206716525858168e-7,
+    "negativeThetaThetaOverW2": 0.000008288600291209714,
+    "nonbase": 2.5419790000000007e-13,
+    "differenceFromBaseCorrectionAndThreeDirections": 8.77520845457832e-10,
+    "basePlusDefect": 5.292927084545784e-8,
+    "whole": [
+      1.6393034733406893,
+      12.929285422319774,
+      205.55442763679585
+    ],
+    "negative": [
+      1.1592012580905913,
+      9.142385398018737,
+      145.34892968489785
+    ]
+  }
+]
