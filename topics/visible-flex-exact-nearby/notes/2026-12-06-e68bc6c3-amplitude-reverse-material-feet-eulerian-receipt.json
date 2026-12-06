@@ -1,0 +1,172 @@
+{
+  "status": "floating backward characteristic construction and full finite Fourier polynomial checks at interior radial samples",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "times": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "run": "47661996990",
+  "node": "v24.22.3",
+  "seconds": 73.695,
+  "label": {
+    "target": -0.654934345881449,
+    "beta": 7.635998938138989e-15,
+    "degree": 96,
+    "sha256": "40ad80b6d1f23b772aa57db0069883835de86c2bc529285447dd2a722de2f81c"
+  },
+  "materialCoefficientSha256": "84a9d998bee71ae3274320d8a379ee43ae97a218b1dfee32d3ef9ebfce4666df",
+  "returnFirstCoefficients": [
+    -2.0452137583514793,
+    0,
+    0.04518870326967721,
+    0.1085328340607361,
+    -0.0007104257116191674,
+    -0.05815860371997651,
+    0.0021727890439541798,
+    0.004620795715495055,
+    0.0001400151185454936,
+    -0.004733282934356223,
+    0.0001684945993337936,
+    0.00037115641316580244,
+    0.000048547899390931374,
+    -0.000566031352442751
+  ],
+  "labelCheck": [
+    {
+      "stripY": 0,
+      "materialSamples": 2048,
+      "maxEvenDefect": 2.2669421895216146e-11,
+      "where": 3.118199446574537,
+      "mean": -1.552971965433636e-11
+    },
+    {
+      "stripY": 0.0005,
+      "materialSamples": 2048,
+      "maxEvenDefect": 2.2668089627605356e-11,
+      "where": 3.118199446574537,
+      "mean": -1.5529685176707275e-11
+    },
+    {
+      "stripY": 0.002,
+      "materialSamples": 2048,
+      "maxEvenDefect": 2.2668533717179828e-11,
+      "where": 3.118199446574537,
+      "mean": -1.552969558504813e-11
+    },
+    {
+      "stripY": 0.012,
+      "materialSamples": 2048,
+      "maxEvenDefect": 2.2679197138968564e-11,
+      "where": 3.108995561847223,
+      "mean": -1.5529699705016387e-11
+    }
+  ],
+  "nodes": 7232,
+  "degree": 96,
+  "eta": 0.000004061398403453756,
+  "physicalLambda": 6.581255954053919e-7,
+  "roots": [
+    4.671418214845623,
+    6.230920331077979
+  ],
+  "particles": 1536,
+  "modes": 160,
+  "radialOrder": 8,
+  "stride": 6,
+  "substeps": 6,
+  "angularGrid": 1024,
+  "checkpoints": [
+    0.19,
+    0.46,
+    0.73
+  ],
+  "widths": [
+    0,
+    0.004,
+    0.012
+  ],
+  "sqrtModes": 112,
+  "radialCells": 724,
+  "totalBackwardRK4Steps": 22923,
+  "minD": 0.6540395699616643,
+  "minMinusC": 0.5668800913687437,
+  "minLabelDerivative": 0.39860190888949165,
+  "maxSampledTransportDefect": 6.181673964378298e-9,
+  "integratedSampledTransportDefect": 1.355393908149529e-9,
+  "fullPolynomialResidualAtCheckpoints": [
+    1.0500934087883804e-8,
+    1.05107394280258e-8,
+    1.0531117733433077e-8
+  ],
+  "integratedPolynomialNormsAtCheckpoints": [
+    2.3799052520861404e-9,
+    2.422243901319852e-9,
+    2.6037035440583645e-9
+  ],
+  "squareRootSurrogateFullResidual": [
+    6.415101846552246e-14,
+    9.711492685046737e-14,
+    2.9501250204307866e-13
+  ],
+  "maxParityMomentDifference": 2.745083206358624e-11,
+  "maxLastEightVelocityModes": 1.2489127577559752e-11,
+  "maxIntegratedVsDirectReturnCoefficients": 3.511207064614066e-11,
+  "peakRow": {
+    "cell": 8,
+    "s": 2.9451200053473716,
+    "tau": 6.21591890001715,
+    "real": 6.181673964378298e-9,
+    "poly": [
+      1.0500934087883804e-8,
+      1.05107394280258e-8,
+      1.0531117733433077e-8
+    ]
+  },
+  "worst": [
+    {
+      "cell": 8,
+      "tau": 6.220540211101205,
+      "ds": 0.14400821040810552,
+      "real": 6.181673964378298e-9
+    },
+    {
+      "cell": 9,
+      "tau": 6.203291963835521,
+      "ds": 0.06328302748821901,
+      "real": 3.089812683487736e-9
+    },
+    {
+      "cell": 30,
+      "tau": 6.18176597033191,
+      "ds": 0.10206489451199952,
+      "real": 2.363773288216464e-9
+    },
+    {
+      "cell": 720,
+      "tau": 4.691069569124307,
+      "ds": 0.035398413595550904,
+      "real": 7.11677244913389e-11
+    },
+    {
+      "cell": 251,
+      "tau": 5.7754352006804535,
+      "ds": 0.0006936810865934007,
+      "real": 6.259126550389738e-11
+    },
+    {
+      "cell": 66,
+      "tau": 6.11139263862663,
+      "ds": 0.047905602523408586,
+      "real": 6.200209790030442e-11
+    },
+    {
+      "cell": 410,
+      "tau": 5.496333315641708,
+      "ds": 0.007299824092999341,
+      "real": 5.143641068627858e-11
+    },
+    {
+      "cell": 308,
+      "tau": 5.677747441602105,
+      "ds": 0.007597790472472221,
+      "real": 5.0715653898691926e-11
+    }
+  ]
+}
