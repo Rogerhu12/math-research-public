@@ -1,0 +1,19 @@
+{
+  "phase": 0.025,
+  "rho": 0.955,
+  "focal_weight": 0.25,
+  "support_weight": 1,
+  "belt_steps": 360,
+  "diagnostic_epsilons": [
+    0.00003,
+    0.00001,
+    0.000003,
+    0.000001,
+    3e-7
+  ],
+  "previous_partial_artifact": 16015066953,
+  "previous_partial_sha256": "3515663b7a5dfbe6405c1a984a477000b5e9a4489dbc68dc7b8efb6474bf8637",
+  "prior_positive_amplitude_fields_repeated": 0,
+  "old_optimizations_repeated": 0,
+  "source_blob": "a84148d29e8e42ba9f73cd977157f058ccb5755c"
+}
