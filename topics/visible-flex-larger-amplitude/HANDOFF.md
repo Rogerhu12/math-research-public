@@ -75,6 +75,8 @@
 - 5ba778e93c0e65cb4b3f0de1af472cef13625faf
 - 069f1e8d125de5d31b75d965f330c3e1c4955ee8
 - c064f135b22c976ff20a77b311c2962faa792772
+- af580caa45fad8f83069fd86585157cf83fd3963
+- 09ab50dae8fc16da2ecda6349b8e8c1d1e55dca6
 
 继续每次pull只读规则差异并记号，至少每小时一次；API不算pull。隔离public-publish实际pull --rebase、普通push，NFF立即循环。代理mother-publish另真pull读0e613927b7020b37caca317d80e6a1bd34203e98且双README无变；旧3处交接冲突双方记录全保。
 
@@ -86,7 +88,7 @@
 
 R1330同8bb/3675/da28完整闭族已付2.56921<D<2.56925、reach≥.256926、δmat>.51840466>.20177D、δE>0；极领Gram≤8.633e−7，主肩约.0038。其几何界不转借新物面。
 
-新R1346同冻结61e新g：实际闭镜纬圈把宽带误差.0027降至约54–71ppm；另一实物从原中心继承全场/六jet，向左延到[.169,.440]，三完整网Gram≤.882528ppm，κ≤3.779426、ρ≤1.286358。实际两边位置差仍.008405/.006039，未接整面；R1348已对原435b的712物理片、749目标交片及全128频付整带连续Gram<1ppm；R1351已付整712片双侧±.2581法向映射嵌入、κ<3.85、|X|<1.29；不称有边片reach或闭体reach。R1339/41同255精确非圆宽环及逐频收敛仍保双自由边范围；R1342原两边圈必须移动。R1336/40镜距与单绕均保原范围。R1343平帽缘必有两处m=n=0；R1344/45真平角模型及C²Cartesian局部延拓未付整肩。未标负帽恒柱新入口继续。
+新R1346同冻结61e新g：实际闭镜纬圈把宽带误差.0027降至约54–71ppm；另一实物从原中心继承全场/六jet，向左延到[.169,.440]，三完整网Gram≤.882528ppm，κ≤3.779426、ρ≤1.286358。实际两边位置差仍.008405/.006039，未接整面；R1348已对原435b的712物理片、749目标交片及全128频付整带连续Gram<1ppm；R1351已付整712片双侧±.2581法向映射嵌入、κ<3.85、|X|<1.29；不称有边片reach或闭体reach。R1339/41同255精确非圆宽环及逐频收敛仍保双自由边范围；R1342原两边圈必须移动。R1336/40镜距与单绕均保原范围。R1343平帽缘必有两处m=n=0；R1344/45平角延拓未付整肩。R1349已付整个未标柱盘及S=.00006的全角真肩领，连续Gram<2.3e−7且嵌入；四固定输入实网加密，外圈仍自由。
 
 R1332/33分别排0280/da28纯重参数到1ppm。R1337两真空间步把面积超87.24→23.72ppm；035a上材料半步ff55两网.003672912/.003674939，物像不变，[完整命令/状态](notes/2026-12-06-199e704e-material-on-moved-body.md)。后空间22f2仅.01过墙。连续全图/新管未付。新48d g真实材料四分步在1576×503网峰.003655126638；状态4a1f57b0aa6da5f513342d4db991ff739e70b6eeec6b35d2733a45e5e3ea5f17。固定新g空间步继续，换g不冒8bb求精。
 
@@ -96,10 +98,10 @@ R1338母体肩/帽未闭。完整727帽源已推98065352762fe1ff346a3a085df065f4
 
 ## 发布与恢复
 
-题<200000000B，H<10KB，open<30KB，MD<100KB；派生数值只Actions artifacts。根15此前八份单件恢复说明在固定H；新增notes/2026-12-06-199e704e-full-tangent-prepare.md保37748B已完source-only输出的精确源参与两次逐字重生。全部源参、独立输入、赢家/末态/summary/未知活父保留。源码/唯一小状态/原ZIP保workspace；/tmp可失。满盘时仅清已逐Git blob核对的旧签出缓存，索引v4，不删数学历史。offline/137/满盘只算中断，恢复补真pull。
+题<200000000B，H<10KB，open<30KB，MD<100KB；派生数值只Actions artifacts。[旧完整恢复记录](https://github.com/Rogerhu12/math-research-public/blob/7928f622c42bca7a6320d5075a9d2a4e2b051188/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部先前命令、身份、失败和活父责任；未注销任何事项。满盘只清逐Git blob核对的旧签出缓存，保源、唯一小状态与输入；/tmp可失。offline/137/满盘只算中断，恢复补真pull。
 
-原manual dispatch实403且runs=[]，不重复无变请求；普通CLI和授权push工作流继续。API快照不算pull。逐结论推，NFF/ref竞争立即pull --rebase重推；每次真pull读根/题差异并在上列记完整号，至少每小时一次。
+原manual dispatch实403且runs=[]，不重复无变请求；CLI或授权push工作流继续。API快照不算pull。逐结论推，NFF/ref竞争立即pull --rebase重推；每次真pull读根/题差异并在上列记完整号，至少每小时一次。恢复后已真pull读af580caa45fad8f83069fd86585157cf83fd3963，双README无变；离线时保存的小文本均已并回。
 
-终端再次offline时，小文本已保存R1347 a483ff6e8fcd38744332434c2199b937058438b4，R1348源码a13beb3d5fac944a5682e1823dec1eae2392fd6d/证d2efb5c8b1843437d01c49d96b71303dfca3b4b2。真pull读号074415f55fff5f164f9a72b90a6847f77930a226双README无变；其后API快照7b42347d18d0b7d8590668316122b0c83912cb7b规则亦无变，不计pull。
+R1350已付两完整C²极盘连续Gram≤3.16e−9、水平DP−I<.091。源码/证明及push workflow已公开，run47583648821成功、artifact15959756718；两帽各自的外锥与肩仍须实际接合。原5a0b/da28父状态按原命令从公开输入逐字重生，run47584997377/job145877841075、artifact15959977673；永久入口visible-larger-199e704e-r1330-parent-regeneration.yml。
 
-R1350证明已公开：两完整C²极盘连续Gram≤3.16e−9、水平DP−I<.091给整盘嵌入。三份源码及push工作流已公开；实际run47583648821全成功，工件15959756718的ZIP为cbad00d0630f8fdaed6f979192ff4a5e10a26eee0ffa72e756198075076e2105；只付完整嵌入帽，整闭接缝仍欠。两份已完source-only输出分别由run47582917578、47583871778逐字重生后退役；完整源、输入、命令、原字节与压缩字节身份在notes/2026-12-06-q122-missing-two-preparation-recovery.md及notes/2026-12-06-frontload-source-preparation-recovery.md。均非数值独立输入或活父。
+根15三份新退役均是已完source-only输出，原源参/独立输入/赢家/末态/summary/未知活父全留。逐字重生及永久恢复分别见notes/2026-12-06-q122-missing-two-preparation-recovery.md、notes/2026-12-06-frontload-source-preparation-recovery.md、notes/2026-12-06-nine-geometry-preparation-recovery.md。最后一件21源/18检查全过，新旧资源观测分开；不声称新运行有相同时间或RSS。
