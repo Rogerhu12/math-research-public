@@ -50,6 +50,8 @@
 
 ## 历史索引
 
+- [The negative-waist reference has a complete initial tube](results/R940-the-new-negative-waist-spindle-with-the-same-elliptic-cap-aspect-has-a-complete-initial-normal-tube-and-an-exact-shared-transition.md) Proved D0<5.069438956778 and reach>.538558118182 for the new μ=−.08 complete initial sphere.
+
 - [Complete marked and unmarked displacement bounds for six finite spindle surfaces](results/R940-six-entire-finite-spindle-surfaces-have-certified-global-material-displacement-intervals-and-positive-unmarked-diameter-gaps.md) Proved for all six stored surfaces; the last has a genuine unmarked gap >.123366 and a complete marked distance <.899204 against a required >1.530.
 
 - [Three fixed orthogonal mirrors give an exact global material-displacement formula](results/R939-three-fixed-orthogonal-material-reflections-make-the-supremum-spatial-displacement-the-exact-rigid-invariant-material-distance.md) Proved for continuous equivariant embedding families. An eight-point signed orbit gives a lower bound for any two equivariant maps, including unverified numerical candidates.
