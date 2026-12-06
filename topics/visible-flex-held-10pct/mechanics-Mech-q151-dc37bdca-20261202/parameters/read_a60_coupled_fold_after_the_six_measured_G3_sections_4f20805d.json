@@ -1,0 +1,28 @@
+{
+  "run_id": 47571135896,
+  "job_id": 145834018409,
+  "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+  "archive_id": 15966524030,
+  "archive_name": "q151-extension-47571135896-1-a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192",
+  "archive_bytes": 2529091108,
+  "archive_sha256": "930da522ee57c0239f63edd71580bdc9d746372a145e8028c68080cc3c9be051",
+  "case": "a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192",
+  "continuation_request": [
+    "parameters/fold_a60_actual_six_G3_centers_and_seventh_192_source_continuation_4f20805d.json",
+    "c1d7c9648d3a66fab2a72213e6cd27608077aeadd230f1eef575eb0ddeca3ebb"
+  ],
+  "continuation_entry": [
+    "scripts/fold_a60_actual_six_G3_centers_and_seventh_192_source_continuation_4f20805d.py",
+    "293c4fed4980f2effbd71354033f7f61321c1f0d883bdbb3d06f6d099f613d21"
+  ],
+  "job": [
+    "parameters/fold_a60_actual_six_G3_centers_and_seventh_192_source_continuation_4f20805d_job.json",
+    "f913b64c713ee16a12e85a2bff2a1f84696d0c66f14874333f82e68f4e91b4f6"
+  ],
+  "operators": {
+    "scripts/receive_a60_actual_affine_coupled_fold_trials_and_source_cursors_4f20805d.py": "2b29d3d3dd00ed184d2f29e55d42cccec7f890f0a83680775b3eb96fd7ac151c",
+    "scripts/fold_a60_actual_controlled_branch_coupled_center_4f20805d.py": "ce6eaeb79926e63beeaf1dc120a75e1d926ca86c844243ee5de898ec54a6e1e7",
+    "scripts/receive_a90_measured_coupled_fold_source_4f20805d.py": "0fbaaad06dd1e4d26e135a98a2dea1626e003fb78a43d3ed9d49580d6d3eab3d",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491"
+  }
+}
