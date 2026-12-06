@@ -79,3 +79,8 @@ For the already audited Lean commit f4299ce9096c29d65393aec86c31cfbd94ba0ac7, ro
 ## 2026-12-06 18:33 UTC：irregular elliptic Stark 与 Asai
 
 [新增原文范围核查](literature-increment-irregular-stark-and-asai-20261206.md)：Lauder–Rotger 的 irregular CM period 比较仍在 Conjecture 2.1；Darmon–Lauder–Rotger 的 Asai 定理有运行素数 p∥N 的 conductor 前件，不能套本两曲线的 good varying p；Kumar 2026 Duke thesis 尚未取得全文，未从摘要推断非零比例常数。主问题未由这些输入解决。
+
+
+## 2026-12-06 19:24 UTC：全角阶分布、真旧迹与解析平均
+
+[最新归先及原文范围](literature-increment-actual-order-and-old-traces-20261206.md)：root全文接读8f27 R1、私957 R343/R344/R350及到R354的research HANDOFF；actual-order无限尾、双central supply、指定MW norm线均归先，未提供原c_p的跨p非零。Constantinescu–Nordentoft Th1.2/1.6原文平均对象和Ônishi2010的quartic、rank0、BSD前件均明确，未移用为原完整角乘积非零。
