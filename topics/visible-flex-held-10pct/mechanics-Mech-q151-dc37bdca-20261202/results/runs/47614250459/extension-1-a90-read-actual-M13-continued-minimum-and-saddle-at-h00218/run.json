@@ -1,0 +1,47 @@
+{
+  "attempt": "1",
+  "case": "a90-read-actual-M13-continued-minimum-and-saddle-at-h00218",
+  "job": {
+    "args": [
+      "--registration",
+      "parameters/read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.json",
+      "--sha256",
+      "62e56f7d1137f1866c89c4b05df26d7c443da3a3d1f5b457450a79278009286c",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "a90-read-actual-M13-continued-minimum-and-saddle-at-h00218",
+    "script": "read_a90_M13_two_actual_role_archives_and_same_middle_barrier_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1801, "sha256": "d7c3120657df292d9bfb5592d0eaef61fd296dd15fddaa0fdc3b8d8776751dbe"},
+    "a90_M13_actual_role_sources_and_paired_energies.json": {"bytes": 15233, "sha256": "425ca91441c847ce2c32da9e1e7a12015272d22cec1c7648e9d267a0c0afd16f"},
+    "minimum/minimum-M13-01.json": {"bytes": 2781, "sha256": "98fdde47ef0d81d9f387131f1e3c9651ee2c23cbb65a4958e22dd7b7a8faf0c3"},
+    "minimum/minimum-M13-02.json": {"bytes": 2780, "sha256": "eb4ba1e3387afa8888f95c1e20bf6f43bea3bd953f204f70b90c15fc08744610"},
+    "minimum/minimum-M13-03.json": {"bytes": 2780, "sha256": "af3ff3a28515fae2b85ca47870af3e67e4bc8db8812fd580258918bdc55ddda3"},
+    "minimum/role_source.json": {"bytes": 10959, "sha256": "d7337f27346f2428028d48596914389781ab8960830432bbe7fb681e025c56a5"},
+    "minimum/same_middle_M13.json": {"bytes": 2899, "sha256": "d706b56c261f8631b62523bf6dc6a8093ed159b0c3f7186ebd114957bf10d845"},
+    "registered_blob_prefetch.json": {"bytes": 13656, "sha256": "1d6b9cbb39b809bee101b1f8b083ae7addb6b3c777c7e54d17fe429ff985eda1"},
+    "registered_blob_prefetch_summary.json": {"bytes": 800, "sha256": "128b1b65f6c27a6353d3a4ad609403687ba3e207f71577a2da49aec20f1b4658"},
+    "saddle/role_source.json": {"bytes": 10959, "sha256": "213c1f4e64f532f250c8df0785a75381f27a813f74a43c4e891e31bcc7097220"},
+    "saddle/saddle-M13-01.json": {"bytes": 2772, "sha256": "b55f61395f202e3dd1dcb6e7d4828223071ddae4b596d5a5a64170031c25cdf9"},
+    "saddle/saddle-M13-02.json": {"bytes": 2770, "sha256": "ade0a516b23da9f9c2eb4d9b167d6813431cfd5b019f2c63058f4e086396b286"},
+    "saddle/saddle-M13-03.json": {"bytes": 2770, "sha256": "8535f3f34d308b2df4cde02078383137a0388b7300c589d86e59fdf1093c9ba2"},
+    "saddle/same_middle_M13.json": {"bytes": 2899, "sha256": "d706b56c261f8631b62523bf6dc6a8093ed159b0c3f7186ebd114957bf10d845"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "8dc1ea771f5494e04e7e79a7031a245503d5516669d1e9f285685518a66deb7e",
+  "run_id": "47614250459",
+  "script_sha256": "5446b15503608d93a9e73df9877dd75b5c8f94904040db72e8e1754cb65aefd0",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "460ebe63966488ed027fbacdf6db767be6af47b7"
+}

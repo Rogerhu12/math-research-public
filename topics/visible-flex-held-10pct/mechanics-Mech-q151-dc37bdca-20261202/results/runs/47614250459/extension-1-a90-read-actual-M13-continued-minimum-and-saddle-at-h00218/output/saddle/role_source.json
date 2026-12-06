@@ -1,0 +1,261 @@
+{
+  "run_id": 47594197931,
+  "job_id": 145907312884,
+  "archive_id": 15971805248,
+  "archive_sha256": "1d781347d7441ead10df2ac4ac43af3b13fb593b09dd94b23d0e87db743f79df",
+  "archive_bytes": 3499962374,
+  "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+  "contract": "6eaa9ef22315c98149d643aec0428e661f2060b0ef36fc17138f3f1a82cc4e79",
+  "report_sha256": "569bcadb2d911b61d57be04913bfd1331d7dbd99a8d09efc1579bebc63e9be94",
+  "report_bytes": 60716,
+  "h_mm": 0.00218,
+  "physical": 5304,
+  "fixed_C_S": 5296,
+  "natural_reference": {
+    "reference_h_mm": 0.024,
+    "retained": 4524,
+    "added": 780,
+    "old_sha256": "a88c3619a6593d2220865f27ee083303022327d756be3eee79b4777fae6f9b37",
+    "new_sha256": "94f70a7d4d42eec9e8304c8524446b314929388b8edc6623c045c33fbb68c491",
+    "maximum_three_action_relative": 2.6828547874768557e-15,
+    "relative_rectangular_skew": 7.18354638678493e-17
+  },
+  "original_M11_middle": "3d4115ad8b4f3840ad7a0f8242d85bb418457c1d248c515d8a086e86f48f2e1e",
+  "status": "measured_connected_root",
+  "interior": [
+    {
+      "parent": "3d4115ad8b4f3840ad7a0f8242d85bb418457c1d248c515d8a086e86f48f2e1e",
+      "C_mm": 7.571154714225928,
+      "G5_state": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+      "by_rule": {
+        "G3": {
+          "state": "points/same_middle_M13/G3/states/6801c157f7504a28316a1e973b7c7f0bde4109fc1c887674bc6d8b1c79c86177.npz",
+          "state_sha256": "6801c157f7504a28316a1e973b7c7f0bde4109fc1c887674bc6d8b1c79c86177",
+          "x_sha256": "f6a65e6612e80b8f88734d2d7aac3b1bea4147e33d117e08dfa57fa6ef881109",
+          "index": "e3f3b61777a7a2a421a1d1f3bfab08eb970a7abc4c0c0e6fa3ccc6b0d963cf08",
+          "C_mm": 7.571154714225928,
+          "force_N": -6.972008512543106e-08,
+          "relaxed_force_N": -6.972035404505913e-08,
+          "k_N_per_mm": 1.0867057289855291e-07,
+          "fixed_section_positive": true,
+          "section_g_inf": 9.215316061567446e-14,
+          "fixed_lambda_min": 3.578090182326948e-05,
+          "source_observables": {
+            "energy_J": 7.724137148432633e-09,
+            "membrane_J": 8.466898870881042e-10,
+            "bending_J": 6.877447261344529e-09,
+            "mid_abs": 1.2365299393435832e-05,
+            "exterior_abs": 3.520628350216484e-05,
+            "interior_abs": 4.306472148796739e-05
+          }
+        },
+        "G5": {
+          "state": "points/same_middle_M13/G5/states/61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6.npz",
+          "state_sha256": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+          "x_sha256": "f6a65e6612e80b8f88734d2d7aac3b1bea4147e33d117e08dfa57fa6ef881109",
+          "index": "410c97dee9902996daa226bfab176d4c80349b924b0c1a387568a4bf32243b86",
+          "C_mm": 7.571154714225928,
+          "force_N": -6.972030002642947e-08,
+          "relaxed_force_N": -6.972035306026814e-08,
+          "k_N_per_mm": 1.0867055817566032e-07,
+          "fixed_section_positive": true,
+          "section_g_inf": 2.114468815412547e-11,
+          "fixed_lambda_min": 3.5780902663561735e-05,
+          "source_observables": {
+            "energy_J": 7.72413710853274e-09,
+            "membrane_J": 8.466898443618761e-10,
+            "bending_J": 6.877447264170863e-09,
+            "mid_abs": 1.2369487875976715e-05,
+            "exterior_abs": 3.5208109413876883e-05,
+            "interior_abs": 4.306472148796739e-05
+          }
+        }
+      },
+      "force_interval_N": [
+        -7.022710421140344e-08,
+        -6.921354887529418e-08
+      ],
+      "slope_interval_N_per_mm": [
+        1.0867053752551962e-07,
+        1.0867059354869361e-07
+      ],
+      "force_sign": -1
+    }
+  ],
+  "branches": {
+    "saddle": {
+      "common_middle": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+      "status": "measured_connected_root",
+      "steps": [
+        {
+          "parent": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+          "state": "51c4bf76539c55857ee633ef4299819720a729a1a439a69cc57b6540bb01cfac",
+          "C_mm": 6.818098355875297,
+          "accepted": true,
+          "force_interval_N": [
+            -7.387317128980219e-09,
+            -6.4129048089726576e-09
+          ],
+          "slope_interval_N_per_mm": [
+            -2.4229937414576823e-07,
+            -2.422992657986378e-07
+          ]
+        },
+        {
+          "parent": "51c4bf76539c55857ee633ef4299819720a729a1a439a69cc57b6540bb01cfac",
+          "state": "e55c6c2f052acb2bf0fbc27065cdcff933dc4b3844879de0227a6f5b755f3384",
+          "C_mm": 6.593662722247933,
+          "accepted": true,
+          "force_interval_N": [
+            5.4956436755923125e-08,
+            5.595004966004068e-08
+          ],
+          "slope_interval_N_per_mm": [
+            -3.107497945993682e-07,
+            -3.1074974302046704e-07
+          ]
+        },
+        {
+          "parent": "51c4bf76539c55857ee633ef4299819720a729a1a439a69cc57b6540bb01cfac",
+          "state": "11196f1d3d1920c19161a682102aab0e72e6269a6790c76e535997afdd4a7b81",
+          "C_mm": 6.789621076298568,
+          "accepted": true,
+          "force_interval_N": [
+            -7.626459627224967e-10,
+            1.197282530414846e-09
+          ],
+          "slope_interval_N_per_mm": [
+            -2.5181817597489504e-07,
+            -2.5181807655241297e-07
+          ]
+        }
+      ],
+      "root": {
+        "parent": "51c4bf76539c55857ee633ef4299819720a729a1a439a69cc57b6540bb01cfac",
+        "C_mm": 6.789621076298568,
+        "G5_state": "11196f1d3d1920c19161a682102aab0e72e6269a6790c76e535997afdd4a7b81",
+        "by_rule": {
+          "G3": {
+            "state": "points/saddle-M13-03/G3/states/4c560c2a391df5b751e2387570c196e5eed8b76447c64c6fa2f804713284a228.npz",
+            "state_sha256": "4c560c2a391df5b751e2387570c196e5eed8b76447c64c6fa2f804713284a228",
+            "x_sha256": "db2a0a372e4c09c23eeaa83511ffbe5c266e6a1ba351a3026a872b61809db3a8",
+            "index": "ffb6efa4857d3499e6b1e529ae5dbd9e14fefd930b6a0aa761bc2f5faa0e849e",
+            "C_mm": 6.789621076298568,
+            "force_N": 2.9856076010965967e-10,
+            "relaxed_force_N": 1.3632564950033363e-10,
+            "k_N_per_mm": -2.5181812276804406e-07,
+            "fixed_section_positive": true,
+            "section_g_inf": 5.356785022476305e-11,
+            "fixed_lambda_min": 2.8903434959257513e-05,
+            "source_observables": {
+              "energy_J": 7.769628202992419e-09,
+              "membrane_J": 1.505704509089849e-09,
+              "bending_J": 6.26392369390257e-09,
+              "mid_abs": 1.585426945137782e-05,
+              "exterior_abs": 3.489632773613172e-05,
+              "interior_abs": 4.505409659953512e-05
+            }
+          },
+          "G5": {
+            "state": "points/saddle-M13-03/G5/states/11196f1d3d1920c19161a682102aab0e72e6269a6790c76e535997afdd4a7b81.npz",
+            "state_sha256": "11196f1d3d1920c19161a682102aab0e72e6269a6790c76e535997afdd4a7b81",
+            "x_sha256": "db2a0a372e4c09c23eeaa83511ffbe5c266e6a1ba351a3026a872b61809db3a8",
+            "index": "296449b0a447b2ecb8d93dab40e506f30e05b7aa69031ccf710dc4bd30b5554b",
+            "C_mm": 6.789621076298568,
+            "force_N": 2.983000452655873e-10,
+            "relaxed_force_N": 1.3633652242676203e-10,
+            "k_N_per_mm": -2.5181812975926395e-07,
+            "fixed_section_positive": true,
+            "section_g_inf": 5.0355360806864376e-11,
+            "fixed_lambda_min": 2.890343496299992e-05,
+            "source_observables": {
+              "energy_J": 7.76962815814703e-09,
+              "membrane_J": 1.5057044616140514e-09,
+              "bending_J": 6.2639236965329795e-09,
+              "mid_abs": 1.585426945137782e-05,
+              "exterior_abs": 3.489632773613172e-05,
+              "interior_abs": 4.506327269209655e-05
+            }
+          }
+        },
+        "force_interval_N": [
+          -7.626459627224967e-10,
+          1.197282530414846e-09
+        ],
+        "slope_interval_N_per_mm": [
+          -2.5181817597489504e-07,
+          -2.5181807655241297e-07
+        ],
+        "force_sign": 0,
+        "accuracy": {
+          "maximum_linearized_force_N": 1.197282530414846e-09,
+          "minimum_measured_abs_k_N_per_mm": 2.5181807655241297e-07,
+          "linearized_distance_mm": 0.004754553552336604,
+          "local_energy_correction_scales": {
+            "G3": {
+              "fixed_face_residual_J": 2.2084880343937694e-19,
+              "radial_residual_J": 2.8462719540672328e-15
+            },
+            "G5": {
+              "fixed_face_residual_J": 2.7142145332714364e-19,
+              "radial_residual_J": 2.8462719540672328e-15
+            }
+          },
+          "scale_scope": "Local linear/quadratic estimates at this solved field, not a bound on the continuum."
+        },
+        "sign_bracket_mm": [
+          6.593662722247933,
+          6.818098355875297
+        ]
+      }
+    }
+  },
+  "accepted_pair": null,
+  "critical_h_mm": null,
+  "role": "saddle",
+  "archive": {
+    "run_id": 47594197931,
+    "job_id": 145907312884,
+    "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+    "case": "a90-M13-saddle-from-actual-negative-interior-and-saved-source",
+    "archive_id": 15971805248,
+    "archive_name": "q151-extension-47594197931-1-a90-M13-saddle-from-actual-negative-interior-and-saved-source",
+    "archive_bytes": 3499962374,
+    "archive_sha256": "1d781347d7441ead10df2ac4ac43af3b13fb593b09dd94b23d0e87db743f79df"
+  },
+  "execution": {
+    "request_sha256": "c41c45d4ea3f98c731a0a6e759a3769db91aa428ca8b203e883966ba478b4a6b",
+    "physical_contract": "6eaa9ef22315c98149d643aec0428e661f2060b0ef36fc17138f3f1a82cc4e79",
+    "original_request": [
+      "parameters/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.json",
+      "c8e4c2e7463445e2a4319a25e085a8d2e724d015db7b7594c513d87ba770e695"
+    ],
+    "role": "saddle",
+    "original_readback": [
+      "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/actual_M13_connected_pair_and_source_cursors.json",
+      "f64fd856a621a3793491d58ddb4defcd1efac2a7c3a8209381d7b56c03a2e1e3"
+    ]
+  },
+  "node_sources": {
+    "saddle-M13-01": {
+      "member": "saddle/saddle-M13-01.json",
+      "bytes": 2772,
+      "sha256": "b55f61395f202e3dd1dcb6e7d4828223071ddae4b596d5a5a64170031c25cdf9"
+    },
+    "saddle-M13-02": {
+      "member": "saddle/saddle-M13-02.json",
+      "bytes": 2770,
+      "sha256": "ade0a516b23da9f9c2eb4d9b167d6813431cfd5b019f2c63058f4e086396b286"
+    },
+    "saddle-M13-03": {
+      "member": "saddle/saddle-M13-03.json",
+      "bytes": 2770,
+      "sha256": "8535f3f34d308b2df4cde02078383137a0388b7300c589d86e59fdf1093c9ba2"
+    },
+    "same_middle_M13": {
+      "member": "saddle/same_middle_M13.json",
+      "bytes": 2899,
+      "sha256": "d706b56c261f8631b62523bf6dc6a8093ed159b0c3f7186ebd114957bf10d845"
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "run_id": 47594197931,
+  "job_id": 145907312817,
+  "archive_id": 15965854993,
+  "archive_sha256": "2c8863f1fefa26a1169db5175a43343ce2a369c57d170cc125b1abeefa106dd9",
+  "archive_bytes": 2611548419,
+  "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+  "contract": "6eaa9ef22315c98149d643aec0428e661f2060b0ef36fc17138f3f1a82cc4e79",
+  "report_sha256": "b5f56fa25fd52905e7a17e00331f44bd19e0a33fadd0a7e071170dcaeb3cb99a",
+  "report_bytes": 60902,
+  "h_mm": 0.00218,
+  "physical": 5304,
+  "fixed_C_S": 5296,
+  "natural_reference": {
+    "reference_h_mm": 0.024,
+    "retained": 4524,
+    "added": 780,
+    "old_sha256": "a88c3619a6593d2220865f27ee083303022327d756be3eee79b4777fae6f9b37",
+    "new_sha256": "94f70a7d4d42eec9e8304c8524446b314929388b8edc6623c045c33fbb68c491",
+    "maximum_three_action_relative": 2.6828547874768557e-15,
+    "relative_rectangular_skew": 7.18354638678493e-17
+  },
+  "original_M11_middle": "3d4115ad8b4f3840ad7a0f8242d85bb418457c1d248c515d8a086e86f48f2e1e",
+  "status": "measured_connected_root",
+  "interior": [
+    {
+      "parent": "3d4115ad8b4f3840ad7a0f8242d85bb418457c1d248c515d8a086e86f48f2e1e",
+      "C_mm": 7.571154714225928,
+      "G5_state": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+      "by_rule": {
+        "G3": {
+          "state": "points/same_middle_M13/G3/states/6801c157f7504a28316a1e973b7c7f0bde4109fc1c887674bc6d8b1c79c86177.npz",
+          "state_sha256": "6801c157f7504a28316a1e973b7c7f0bde4109fc1c887674bc6d8b1c79c86177",
+          "x_sha256": "f6a65e6612e80b8f88734d2d7aac3b1bea4147e33d117e08dfa57fa6ef881109",
+          "index": "e3f3b61777a7a2a421a1d1f3bfab08eb970a7abc4c0c0e6fa3ccc6b0d963cf08",
+          "C_mm": 7.571154714225928,
+          "force_N": -6.972008512543106e-08,
+          "relaxed_force_N": -6.972035404505913e-08,
+          "k_N_per_mm": 1.0867057289855291e-07,
+          "fixed_section_positive": true,
+          "section_g_inf": 9.215316061567446e-14,
+          "fixed_lambda_min": 3.578090182326948e-05,
+          "source_observables": {
+            "energy_J": 7.724137148432633e-09,
+            "membrane_J": 8.466898870881042e-10,
+            "bending_J": 6.877447261344529e-09,
+            "mid_abs": 1.2365299393435832e-05,
+            "exterior_abs": 3.520628350216484e-05,
+            "interior_abs": 4.306472148796739e-05
+          }
+        },
+        "G5": {
+          "state": "points/same_middle_M13/G5/states/61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6.npz",
+          "state_sha256": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+          "x_sha256": "f6a65e6612e80b8f88734d2d7aac3b1bea4147e33d117e08dfa57fa6ef881109",
+          "index": "410c97dee9902996daa226bfab176d4c80349b924b0c1a387568a4bf32243b86",
+          "C_mm": 7.571154714225928,
+          "force_N": -6.972030002642947e-08,
+          "relaxed_force_N": -6.972035306026814e-08,
+          "k_N_per_mm": 1.0867055817566032e-07,
+          "fixed_section_positive": true,
+          "section_g_inf": 2.114468815412547e-11,
+          "fixed_lambda_min": 3.5780902663561735e-05,
+          "source_observables": {
+            "energy_J": 7.72413710853274e-09,
+            "membrane_J": 8.466898443618761e-10,
+            "bending_J": 6.877447264170863e-09,
+            "mid_abs": 1.2369487875976715e-05,
+            "exterior_abs": 3.5208109413876883e-05,
+            "interior_abs": 4.306472148796739e-05
+          }
+        }
+      },
+      "force_interval_N": [
+        -7.022710421140344e-08,
+        -6.921354887529418e-08
+      ],
+      "slope_interval_N_per_mm": [
+        1.0867053752551962e-07,
+        1.0867059354869361e-07
+      ],
+      "force_sign": -1
+    }
+  ],
+  "branches": {
+    "minimum": {
+      "common_middle": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+      "status": "measured_connected_root",
+      "steps": [
+        {
+          "parent": "61e6eee1e5400f6d01f096f96e935ab7fdff07cebe1fdd7530535618a0733ee6",
+          "state": "cf4a6764c3c2c916e1f233a3a9a0df8b0ec9f8fa92623755421c4888d7145a5f",
+          "C_mm": 7.908485454025115,
+          "accepted": true,
+          "force_interval_N": [
+            3.550889479846105e-09,
+            4.5846906426580996e-09
+          ],
+          "slope_interval_N_per_mm": [
+            3.372603040148793e-07,
+            3.3726037055200127e-07
+          ]
+        },
+        {
+          "parent": "cf4a6764c3c2c916e1f233a3a9a0df8b0ec9f8fa92623755421c4888d7145a5f",
+          "state": "d77d9d80f6b92f2439a321c6f10787f7a06c567643a33cbec0edf7541b204013",
+          "C_mm": 7.739820084125522,
+          "accepted": true,
+          "force_interval_N": [
+            -4.296916871366617e-08,
+            -4.194325833394198e-08
+          ],
+          "slope_interval_N_per_mm": [
+            2.1663159015538772e-07,
+            2.1663165149515117e-07
+          ]
+        },
+        {
+          "parent": "cf4a6764c3c2c916e1f233a3a9a0df8b0ec9f8fa92623755421c4888d7145a5f",
+          "state": "ed2e71c698bbdddc68ce3ecab4f2ab26697f33f67ddb483b4b4037e9a3a2feb6",
+          "C_mm": 7.896424299459699,
+          "accepted": true,
+          "force_interval_N": [
+            -4.5943711423401223e-10,
+            5.752133428968654e-10
+          ],
+          "slope_interval_N_per_mm": [
+            3.2818707687144296e-07,
+            3.2818711045613574e-07
+          ]
+        }
+      ],
+      "root": {
+        "parent": "cf4a6764c3c2c916e1f233a3a9a0df8b0ec9f8fa92623755421c4888d7145a5f",
+        "C_mm": 7.896424299459699,
+        "G5_state": "ed2e71c698bbdddc68ce3ecab4f2ab26697f33f67ddb483b4b4037e9a3a2feb6",
+        "by_rule": {
+          "G3": {
+            "state": "points/minimum-M13-03/G3/states/4d6d9d4d70e681289bd440131365eb96b220c8e053ca6fafe0dce278a88540e0.npz",
+            "state_sha256": "4d6d9d4d70e681289bd440131365eb96b220c8e053ca6fafe0dce278a88540e0",
+            "x_sha256": "69766a8c5e777509f8a5a96ff138a4d6d48b9f31f96bfedd7bedcb600edf151e",
+            "index": "d19adf03a67f15b885a3c0ba5bb9240849aed2965bb1eced6cc0dedff323c577",
+            "C_mm": 7.896424299459699,
+            "force_N": 6.117817754186904e-11,
+            "relaxed_force_N": 5.479695868922773e-11,
+            "k_N_per_mm": 3.28187097981886e-07,
+            "fixed_section_positive": true,
+            "section_g_inf": 1.6473143203843694e-12,
+            "fixed_lambda_min": 3.438999261055927e-05,
+            "source_observables": {
+              "energy_J": 7.710872953856482e-09,
+              "membrane_J": 5.656840700841972e-10,
+              "bending_J": 7.145188883772284e-09,
+              "mid_abs": 1.0663506612557236e-05,
+              "exterior_abs": 3.500791808113875e-05,
+              "interior_abs": 4.15825335747848e-05
+            }
+          },
+          "G5": {
+            "state": "points/minimum-M13-03/G5/states/ed2e71c698bbdddc68ce3ecab4f2ab26697f33f67ddb483b4b4037e9a3a2feb6.npz",
+            "state_sha256": "ed2e71c698bbdddc68ce3ecab4f2ab26697f33f67ddb483b4b4037e9a3a2feb6",
+            "x_sha256": "69766a8c5e777509f8a5a96ff138a4d6d48b9f31f96bfedd7bedcb600edf151e",
+            "index": "dd3e4b65cb2c8efa4beb2e790d60211489d82f955bbcf9380c7f1a1c73d4cd4a",
+            "C_mm": 7.896424299459699,
+            "force_N": 6.098387512544905e-11,
+            "relaxed_force_N": 5.479235353740414e-11,
+            "k_N_per_mm": 3.281870893456927e-07,
+            "fixed_section_positive": true,
+            "section_g_inf": 2.0719490494463496e-11,
+            "fixed_lambda_min": 3.438999341032249e-05,
+            "source_observables": {
+              "energy_J": 7.710872913392618e-09,
+              "membrane_J": 5.65684026684239e-10,
+              "bending_J": 7.145188886708379e-09,
+              "mid_abs": 1.0667117454673228e-05,
+              "exterior_abs": 3.500855502860512e-05,
+              "interior_abs": 4.1589251467025776e-05
+            }
+          }
+        },
+        "force_interval_N": [
+          -4.5943711423401223e-10,
+          5.752133428968654e-10
+        ],
+        "slope_interval_N_per_mm": [
+          3.2818707687144296e-07,
+          3.2818711045613574e-07
+        ],
+        "force_sign": 0,
+        "accuracy": {
+          "maximum_linearized_force_N": 5.752133428968654e-10,
+          "minimum_measured_abs_k_N_per_mm": 3.2818707687144296e-07,
+          "linearized_distance_mm": 0.0017526995528900342,
+          "local_energy_correction_scales": {
+            "G3": {
+              "fixed_face_residual_J": 2.3282866639160774e-22,
+              "radial_residual_J": 5.04088084455859e-16
+            },
+            "G5": {
+              "fixed_face_residual_J": 6.335365887779582e-20,
+              "radial_residual_J": 5.04088084455859e-16
+            }
+          },
+          "scale_scope": "Local linear/quadratic estimates at this solved field, not a bound on the continuum."
+        },
+        "sign_bracket_mm": [
+          7.739820084125522,
+          7.908485454025115
+        ]
+      }
+    }
+  },
+  "accepted_pair": null,
+  "critical_h_mm": null,
+  "role": "minimum",
+  "archive": {
+    "run_id": 47594197931,
+    "job_id": 145907312817,
+    "source_commit": "f92aa5cd85ea4058dee74a857f81dab0d9406493",
+    "case": "a90-M13-minimum-from-actual-negative-interior-and-saved-source",
+    "archive_id": 15965854993,
+    "archive_name": "q151-extension-47594197931-1-a90-M13-minimum-from-actual-negative-interior-and-saved-source",
+    "archive_bytes": 2611548419,
+    "archive_sha256": "2c8863f1fefa26a1169db5175a43343ce2a369c57d170cc125b1abeefa106dd9"
+  },
+  "execution": {
+    "request_sha256": "96b2e4226334e4d1cd479e5076b80bd92526e5a8ec60ad101295eff881278f37",
+    "physical_contract": "6eaa9ef22315c98149d643aec0428e661f2060b0ef36fc17138f3f1a82cc4e79",
+    "original_request": [
+      "parameters/fold_a90_M13_connected_pair_from_measured_added_work_4f20805d.json",
+      "c8e4c2e7463445e2a4319a25e085a8d2e724d015db7b7594c513d87ba770e695"
+    ],
+    "role": "minimum",
+    "original_readback": [
+      "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/actual_M13_connected_pair_and_source_cursors.json",
+      "f64fd856a621a3793491d58ddb4defcd1efac2a7c3a8209381d7b56c03a2e1e3"
+    ]
+  },
+  "node_sources": {
+    "minimum-M13-01": {
+      "member": "minimum/minimum-M13-01.json",
+      "bytes": 2781,
+      "sha256": "98fdde47ef0d81d9f387131f1e3c9651ee2c23cbb65a4958e22dd7b7a8faf0c3"
+    },
+    "minimum-M13-02": {
+      "member": "minimum/minimum-M13-02.json",
+      "bytes": 2780,
+      "sha256": "eb4ba1e3387afa8888f95c1e20bf6f43bea3bd953f204f70b90c15fc08744610"
+    },
+    "minimum-M13-03": {
+      "member": "minimum/minimum-M13-03.json",
+      "bytes": 2780,
+      "sha256": "af3ff3a28515fae2b85ca47870af3e67e4bc8db8812fd580258918bdc55ddda3"
+    },
+    "same_middle_M13": {
+      "member": "minimum/same_middle_M13.json",
+      "bytes": 2899,
+      "sha256": "d706b56c261f8631b62523bf6dc6a8093ed159b0c3f7186ebd114957bf10d845"
+    }
+  }
+}
