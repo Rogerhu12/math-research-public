@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-68e7525a-20261206）
 
+- **R1206（已证明）**　[原Gaussian范五CM值严格非零及其完整高阶旧谱](results/R1206-the-nonzero-original-gaussian-cm-value-at-five-and-its-exact-old-spectrum.md)。从原P137与真U(βz)逐式重建完整Weyl数组，C₅W=0；公共区间证实指定V₅实部在(−9.378,−9.376)。完整逆Wigner/Mellin给34个可存活旧标签，其中原有理quartic的1/χ两项均零，非零全在其余32个17/34阶标签。
+
 - **R1205（已证明）**　[全原Mellin导数在固定E289权二线上的精确收敛](results/R1205-the-full-original-mellin-derivative-on-the-fixed-e289-line.md)。对所有(n,Mp)=1及t≥0，原log theta组合Q的a_(np^t)等于12α^(t+3)a_n(E289)G_H(0)G′_S(0)模p^(t+2)；归一U迭代在全部系数sup范数按p^(−j−2)收敛到该原标量乘固定E289普通线。
 
 - **R1204（已证明）**　[完整Y的同一乘法类在密度一第二导子有大量非零赋值](results/R1204-many-nonzero-valuations-in-the-full-original-y-class.md)。先代入第一真实对数而保留整个原Y，得dY=−3ℓ₂(U)/4；对固定大p与任一合格q₁，密度一q₂的同一U有≫Q/log²Q不同分裂素支撑及非零模p赋值，并兼容R1200四类邻选择。

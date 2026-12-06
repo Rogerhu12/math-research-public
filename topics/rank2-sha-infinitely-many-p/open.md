@@ -212,3 +212,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1205 后的原门
 
 [全原Mellin导数在固定E289权二线上的精确收敛](results/R1205-the-full-original-mellin-derivative-on-the-fixed-e289-line.md) 已登记。原whole坏等价删固定坏位后Q的零常数形式原函数系数有界，且此时全在p²Z_p。新定理精确识别同一个原导数，未证明其无限p非零；仍须同原CM角色的算术非消失，不能拿固定形式非零代标量。
+
+
+## R1206 后的原门
+
+[原Gaussian范五CM值严格非零及其完整高阶旧谱](results/R1206-the-nonzero-original-gaussian-cm-value-at-five-and-its-exact-old-spectrum.md) 已登记。固定经典指定CM值已非零，但其非零全来自旧137的高阶角色。保持同一split torus的重标、正规化子或Galois共轭均不能返回原有理quartic部分；继续真正非交换标记或其它有原usually局部条件比较的源。

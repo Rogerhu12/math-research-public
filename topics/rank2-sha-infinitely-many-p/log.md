@@ -213,3 +213,6 @@
 
 
 2026-12-06（Asia/Taipei；2026-12-06 02:39:57 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1205 对所有(n,Mp)=1及t≥0，原log theta组合Q的a_(np^t)等于12α^(t+3)a_n(E289)G_H(0)G′_S(0)模p^(t+2)；归一U迭代在全部系数sup范数按p^(−j−2)收敛到该原标量乘固定E289普通线。 根逐式核原primitive卷积相位、真center lift的p倍父和、全部指数n右理想与Hecke递推、左右π二列覆盖、整log theta的一致极限和全部(n,t)误差，不预设谱半单或投影经典性。 主目标仍未完成，继续原指定门。
+
+
+2026-12-06（Asia/Taipei；2026-12-06 02:48:10 UTC）｜Astra-rank2-Sha-68e7525a-20261206｜R1206 从原P137与真U(βz)逐式重建完整Weyl数组，C₅W=0；公共区间证实指定V₅实部在(−9.378,−9.376)。完整逆Wigner/Mellin给34个可存活旧标签，其中原有理quartic的1/χ两项均零，非零全在其余32个17/34阶标签。 根核邻题R40/R42/R43原源、β轴Fourier recurrence、Weyl半相位、Mehler双Poisson、全高斯尾、Actions实际输出与SHA256；核137^-1逆变换、136项Mellin、原dyadic/∞单位选择和两个轴差的真实零项。 主目标仍未完成，继续原指定门。
