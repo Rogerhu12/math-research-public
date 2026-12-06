@@ -1,0 +1,22 @@
+name: Entire four edge domains on the smaller raised saddle
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-smaller-raised-saddle-four-complete-edge-domains-20261206.json'
+jobs:
+  edge-pairs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install directed interval arithmetic
+        run: |
+          python -m pip install --only-binary=:all: python-flint numpy
+      - name: Retain all certified and unresolved edge addresses
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_check_all_four_edge_pairs_for_the_smaller_raised_saddle_with_the_actual_width_and_reflected_neck.py' 'topics/visible-flex-new-mechanism/computations/r940-smaller-raised-saddle-four-complete-edge-domains-20261206.json' smaller-saddle-four-edges
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smaller-saddle-four-edges
+          path: smaller-saddle-four-edges
