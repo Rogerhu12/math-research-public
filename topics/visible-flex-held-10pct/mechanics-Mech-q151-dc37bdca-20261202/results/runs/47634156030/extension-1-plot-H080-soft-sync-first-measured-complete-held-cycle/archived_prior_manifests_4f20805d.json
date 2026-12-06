@@ -1,0 +1,8 @@
+{
+  "source_commit": "f1838fb6995874fa89054f50c20299b76937b159",
+  "retained_current_manifest": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199232381,
+  "registry_sha256": "e0592605343bb1428aee2d244da8820a1568887a872c4126ff1f4d8c30003fe6"
+}
