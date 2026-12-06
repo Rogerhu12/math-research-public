@@ -17,9 +17,14 @@ export function makeScalarBVP(K,cfg,mode=3,degree=12,angles=4*degree+17,options=
   CT.push(Float64Array.from({length:e},(_,j)=>-j*Math.sin(j*y)*J));
   CTT.push(Float64Array.from({length:e},(_,j)=>-j*j*Math.cos(j*y)*J*J-j*Math.sin(j*y)*JT));
  }
+ const JC=Array.from({length:angles},(_,l)=>Float64Array.from({length:2*degree+1},(_,j)=>Math.cos(j*(l+.5)*Math.PI/angles)));
+ const JS=Array.from({length:angles},(_,l)=>Float64Array.from({length:2*degree+1},(_,j)=>Math.sin(j*(l+.5)*Math.PI/angles)));
+ const DY=Float64Array.from({length:angles},(_,l)=>mode*(AA+BB*Math.cos((l+.5)*Math.PI/angles)));
+ const DDY=Float64Array.from({length:angles},(_,l)=>-mode*BB*Math.sin((l+.5)*Math.PI/angles)*DY[l]);
  function force(row){return row.k<0?row.w**2*row.u*Math.exp(-.03/(row.k*row.k)):0;}
  function fields(row,Y,jac=false,lambda=0){
-  const {u,w,k}=row,w2=w*w,out=vec(d),J=jac?mat(d,d):null;
+  const {u,w,k}=row,w2=w*w,out=vec(d),J=jac?mat(d,d):null,
+   coeff=jac?Array.from({length:5},()=>vec(2*degree+1)):null;
   for(let j=0;j<e;j++){out[j]=Y[e+j];if(jac)J[j][e+j]=1;}
   let minW=Infinity,maxD=-Infinity;
   for(let l=0;l<angles;l++){
@@ -28,15 +33,23 @@ export function makeScalarBVP(K,cfg,mode=3,degree=12,angles=4*degree+17,options=
    const D=vaa+u*p-w2,A=pa-u*va,T=2*w2*v-p*p-va*va,eta=options.kwWeight?options.kwWeight(row,theta[l]):0,R=A*A+k*T-lambda*eta*T*T/(4*v*v);
    minW=Math.min(minW,T/w2);maxD=Math.max(maxD,D/w2);
    if(!(D<0&&T>0))throw Error('scalar type/center left admissible component');
-   const q=u*p+w2+R/D,der=jac?vec(d):null;
-   if(jac)for(let j=0;j<e;j++){const co=C[l][j],ct=CT[l][j],ctt=CTT[l][j],Tv=2*w2*co-2*va*ct,Tp=-2*p*co;
-    const Rv=-2*A*u*ct+k*Tv-lambda*eta*(T*Tv/(2*v*v)-T*T*co/(2*v*v*v));
-    const Rp=2*A*ct+k*Tp-lambda*eta*T*Tp/(2*v*v);
-    der[j]=Rv/D-R*ctt/(D*D);der[e+j]=u*co+Rp/D-R*u*co/(D*D);
+   const q=u*p+w2+R/D;
+   for(let j=0;j<e;j++)out[e+j]+=C[l][j]*(j?2:1)/angles*q;
+   if(jac){
+    const av=(2*k*w2-lambda*eta*(T*w2/(v*v)-T*T/(2*v*v*v)))/D,
+     avx=(-2*A*u-2*k*va+lambda*eta*T*va/(v*v))/D,
+     avxx=-R/(D*D),bp=u+(-2*k*p+lambda*eta*T*p/(v*v))/D-R*u/(D*D),
+     bpx=2*A/D,f=[av,avx*DY[l]+avxx*DDY[l],avxx*DY[l]*DY[l],bp,bpx*DY[l]];
+    for(let j=0;j<=2*degree;j++)for(let r=0;r<5;r++)coeff[r][j]+=f[r]*(r===1||r===4?JS[l][j]:JC[l][j])*(j?2:1)/angles;
    }
-   for(let j=0;j<e;j++){const weight=C[l][j]*(j?2:1)/angles;out[e+j]+=weight*q;if(jac)for(let h=0;h<d;h++)J[e+j][h]+=weight*der[h];}
   }
-  if(!options.kwWeight)out[e]+=lambda*force(row);return {out,J,minW,maxD};
+  if(jac){
+   function even(f,i,j){if(!j)return f[i];if(!i)return f[j]/2;return f[i+j]/2+(i===j?f[0]:f[Math.abs(i-j)]/2);}
+   function oddDerivative(f,i,j){if(!j)return 0;if(!i)return -j*f[j]/2;return -j*(f[i+j]+(j>i?f[j-i]:i>j?-f[i-j]:0))/2;}
+   for(let i=0;i<e;i++)for(let j=0;j<e;j++){J[e+i][j]=even(coeff[0],i,j)+oddDerivative(coeff[1],i,j)-j*j*even(coeff[2],i,j);J[e+i][e+j]=even(coeff[3],i,j)+oddDerivative(coeff[4],i,j);}
+  }
+  if(!options.kwWeight)out[e]+=lambda*force(row);
+  return {out,J,minW,maxD};
  }
  function elim(B,Y){const n=B.length,m=Y[0].length;let pivot=Infinity;
   for(let i=0;i<n;i++){let p=i;for(let k=i+1;k<n;k++)if(Math.abs(B[k][i])>Math.abs(B[p][i]))p=k;
