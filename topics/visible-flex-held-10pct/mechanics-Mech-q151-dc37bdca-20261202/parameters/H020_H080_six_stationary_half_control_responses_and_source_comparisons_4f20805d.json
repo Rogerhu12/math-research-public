@@ -1,0 +1,90 @@
+{
+  "grouped_body": "H080",
+  "projected_body": "H020",
+  "projections": {
+    "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+    "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/all_actual_unchanged_field_projections.json",
+    "git_blob": "2326287923558081e97ade313a644e57fb6f92fa",
+    "bytes": 24911,
+    "sha256": "2efbd998637843a8592ec0d6e14c81fef2c998496aafe757b27bf6a5566d6e1e"
+  },
+  "completion_tables": [
+    {
+      "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+      "path": "results/source_receipts/H020_four_fixed_half_fields_actual_36_material_midpoint_directions_4f20805d.json",
+      "git_blob": "1a8c2da2560706d176a3ab27e482a73bfd30419b",
+      "bytes": 27478,
+      "sha256": "62d01e312d54efd3703efa69150f3022e057daaf39231404ee2b3e21873520fe"
+    },
+    {
+      "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/all_actual_unchanged_field_projections.json",
+      "git_blob": "bd8c5901d9a34b180a973224a396ac55b9e16662",
+      "bytes": 14275,
+      "sha256": "3400243bb8a9a0518bee859a580132351c9bae83a0169b700a0be5ef230a2353"
+    }
+  ],
+  "responses": [
+    {
+      "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/30/material_midpoint_responses.json",
+      "git_blob": "51fb9e2c952d8554d50498d7da9477b764fa7e44",
+      "bytes": 21829,
+      "sha256": "f06b823e86bb704cb5d8e1444beab2c2d2d72971dc803c54a6d02d6bef6d985b",
+      "degree": 30,
+      "body": "H020"
+    },
+    {
+      "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/45/material_midpoint_responses.json",
+      "git_blob": "ba08cd24a2e92dd1942ab68d917b8bf736e7e40c",
+      "bytes": 21809,
+      "sha256": "de8e324140bdbe277beb707741e184c6ecc5a16749bce99e8aae8d4eb1bdfa62",
+      "degree": 45,
+      "body": "H020"
+    },
+    {
+      "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/60/material_midpoint_responses.json",
+      "git_blob": "75a33e70219f4af712f6b8f45b294227fd2228c2",
+      "bytes": 21781,
+      "sha256": "676ce123375d5a49f47d1f37f431965244b4ff0cc884b68a9bd5f9259a867e59",
+      "degree": 60,
+      "body": "H020"
+    },
+    {
+      "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+      "path": "results/runs/47553641714/extension-1-H020-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/90/material_midpoint_responses.json",
+      "git_blob": "f7e252116364a446ad4e29017f2c3d3243bc46b5",
+      "bytes": 21881,
+      "sha256": "e8fd9e54d8bfaf84c475b7e9f69171a31f3450dd70afea81bdd7cf5e32446d08",
+      "degree": 90,
+      "body": "H020"
+    },
+    {
+      "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/0/material_midpoint_responses.json",
+      "git_blob": "9a1f1ba62bdc91e531e82f83f9b9078803677e78",
+      "bytes": 21596,
+      "sha256": "8a6c7aaa229ab8806027425662ef592af8f9fffb092810b83c7b6644129056aa",
+      "degree": 0,
+      "body": "H080"
+    },
+    {
+      "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+      "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/angles/90/material_midpoint_responses.json",
+      "git_blob": "1e37c476806a567eb26da768553fa70629461e8e",
+      "bytes": 21605,
+      "sha256": "0556138fba8a4f240f9d32ef565356acbef53460c640a355168da14921b1d3a4",
+      "degree": 90,
+      "body": "H080"
+    }
+  ],
+  "grouped_responses": {
+    "ref": "3b7015c76b1fa12c9da8be469730715cce72cde4",
+    "path": "results/runs/47553641714/extension-1-H080-remaining-half-fields-own-material-rules-and-shared-natural-midpoints/output/selected_half_material_responses.json",
+    "git_blob": "86b1f5db95c504a048582138edadf6b5cdbdb170",
+    "bytes": 54874,
+    "sha256": "e4335d5f06b201e46257468cb639d71bf79a7d50d93de626be5d17db37ed4e95"
+  }
+}
