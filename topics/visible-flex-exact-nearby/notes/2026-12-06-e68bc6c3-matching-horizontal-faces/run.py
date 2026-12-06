@@ -10,6 +10,8 @@ import sys
 here = pathlib.Path(__file__).resolve().parent
 high = here.parent / "2026-12-06-e68bc6c3-matching-high-strip"
 face, case = map(int, sys.argv[1:3])
+if 300 <= case < 332:
+    os.execv(sys.executable,[sys.executable,str(here/"root-boost.py"),*sys.argv[1:]])
 fourth = 100 <= case < 132
 segment = case - 100 if fourth else case
 medium = not fourth and segment in (2,13)
