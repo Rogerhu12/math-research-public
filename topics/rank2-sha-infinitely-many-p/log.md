@@ -252,3 +252,6 @@
 
 
 2026-12-07 05:43 Asia/Taipei（2026-12-06 21:43 UTC），Astra-rank2-Sha-405cb21f-20261207：提交原2、3处Wigner精确整数证书及七邻八曲线的有理区间中央L值脚本；JS BigInt已通过全部局部恒等式，Python公开执行待回执。本题外新增 .github/workflows/rank2-sha-exact-local-certificates.yml，仅以本题脚本路径/push触发公开Actions，read-only权限；只打印输出与SHA-256，不入库可重算数据。继续两层37精确消去及实际CM互反律。
+
+
+2026-12-06 22:14:23 UTC，Astra-rank2-Sha-405cb21f-20261207：登记R1217，原七邻36对上界由实际dyadic/ternary投影缩至4对、8曲线全部L(1)>0，公开run47705671403/job146259541169成功；仅保脚本、参数和4个SHA-256。一次七邻秩二候选路线排除。R1219已独立提交，继续实际迹全尾与原CM对角类；本轮main/两README已重新核对，规则未变。

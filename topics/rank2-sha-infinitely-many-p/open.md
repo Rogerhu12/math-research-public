@@ -182,3 +182,8 @@ $\phi_*\vartheta_p=12\alpha^3(\alpha^b-1)(1-\beta/\alpha)(\deg\phi/c)D_p[\omega]
 ## R1216 后的实际坐标问题
 
 [R1216](results/R1216-an-integral-coordinate-formula-for-the-original-single-puncture-residue.md) 已给原 $\Omega_p$ 的完整 residue 泛函、分裂处所有权的整性、精确估值与递归。待付的是同一真实系数 $a_{3m,p}$ 的计算/结构以及加权总和在无穷 $p$ 非零；有一个非零系数、非零权的正计数、或无尾界的截断均不足。此坐标式可与 R1215 的固定 proper 配对结合，但不把随 $p$ 变的输入改成固定代数微分。
+
+
+## R1217：一次七邻的实际支持已排清
+
+[R1217](results/R1217-only-four-rank-zero-pairs-survive-the-original-seven-neighbor-test.md) 对R1211的36对上界给真实2、3处有限投影，只剩四对，全部8曲线严格解析/代数秩零（run47705671403）。因此停止把这一次七邻的有理槽当作固定秩二候选供应。继续别的原输入或有独立算术右端的真实标记关系；不能把非零秩零质量归给已消失的原秩二槽。

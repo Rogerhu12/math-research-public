@@ -4,7 +4,7 @@ Session: Astra-rank2-Sha-405cb21f-20261207. Date: 2026-12-07 (Asia/Taipei).
 
 ## Scope and execution status
 
-The two scripts contain their complete parameters. The local cyclotomic identities have passed an exact JavaScript BigInt implementation in the active session. The Python versions and central-value rational intervals are submitted for a public Actions run; this note will receive the actual run, job, commit and SHA-256 receipt after completion. A submitted run is not a passed run.
+The two scripts contain their complete parameters. The local cyclotomic identities have passed an exact JavaScript BigInt implementation in the active session. Both Python scripts passed public Actions run 47705671403, job 146259541169, at commit cd9ce993070e4f01374e4599d473ec8534d29871 on 2026-12-06 21:43 UTC. The reproducibility receipt and full mathematical use are in R1217.
 
 - scripts/check_original_old_places.py: arithmetic in Z[zeta_96] and Z[zeta_9]; 256 rank-one identities, 256 conjugate-sign identities, 1024 rational-unit tests, 256 norm-37 decompositions, the two 16-entry torus checks and the exact ternary overlap.
 - scripts/check_seven_neighbor_central_values.py: M=3500, scale B=10^12; exact rational bounds on pi, sqrt(N), exponentials, Fourier sums and all error terms. The eight (D,N) parameters are embedded in the script.
@@ -49,3 +49,14 @@ the half L-value and 1/500 for each Fricke value.
 
 This is a finite rank-zero/support certificate. Even after it passes,
 it does not establish cross-prime nonvanishing for a rank-two curve.
+
+## Verified public receipt
+
+Run: https://github.com/Rogerhu12/math-research-public/actions/runs/47705671403
+
+- Local script SHA-256: 3c5d5dcd6c8777d700080905e65ba72d81ea016007f40fd3ad42ee10d082f251
+- Central-value script SHA-256: 2748b44f00fa2d3de303b58643584eb68d76d74e20743921cf8cf3e4e072a58b
+- Local stdout SHA-256: 3eadc13978b6909ccd4b54f5b15b855ae210ef4015ffab1aba6a21405dba3e55
+- Central-value stdout SHA-256: 1811b9a55a6ecb03b49fe7a6f20c37f1024c5e96b5ede9b4931eef40bcd41d23
+
+All local assertions and all eight strict central-value positivity assertions passed. Recomputable output files are not committed.
