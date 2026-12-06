@@ -99,6 +99,20 @@ def run(cfg,src,out,M,emit):
     sk,sn=fit.shells.curvature(uS[:,ids],S['N'][ids])
     xx=float(np.max(abs(uS[0,ids]-oldhist)));kk=float(np.max(abs(sk-oldK)))
     if xx>3e-10 or kk>2e-7:raise ArithmeticError(('The inverted historical source missed same-material earlier jets',xx,kk))
+    trail={};cur=uS[:,ids];hint=S['N'][ids];signed=[];largest=0.
+    for k,stage in enumerate(stages):
+        for i,(field,c,b) in enumerate(stage):
+            if np.any(c):
+                cur,n,val,pieces,err=recovery.curvature_components(cur,field,c,hint,hint)
+                trail[f'pieces_{k}_{i}']=pieces;trail[f'signed_{k}_{i}']=val;trail[f'cartesian_{k}_{i}']=cur[0].copy()
+                largest=max(largest,err)
+                row=np.unravel_index(int(np.argmax(abs(val))),val.shape)
+                signed.append(dict(stage=k,group=i,witness=int(row[0]),ray=int(row[1]),curvature=float(val[row]),
+                                   seven_contributions=pieces[row].tolist()))
+            cur=full.height(cur,b)
+    np.savez_compressed(out/'exact-seven-term-curvatures-on-the-fourteen-traced-material-rays.npz',UV=uv,**trail)
+    emit('directional_hessian_sources',terms=['preexisting','first_first','first_second','second_second','first_depth','second_depth','depth_depth'],
+         closing_error=largest,field_peaks=signed)
     np.savez_compressed(out/'true-upstream-horizontal-graph-spindle-source-3.npz',coordinate=S['coordinate'],W=uS,
                         N=fit.shells.curvature(uS,S['N'])[1],upstream_stages=len(stages))
     d0=bare[1:1+len(D)];m0=bare[1+len(D):]
