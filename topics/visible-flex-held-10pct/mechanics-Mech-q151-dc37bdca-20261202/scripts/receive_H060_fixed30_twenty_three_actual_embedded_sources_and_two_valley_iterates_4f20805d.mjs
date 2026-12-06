@@ -38,6 +38,22 @@ export function receive(p,docs){
         sources[tag]={completed_blocks:blocks,original_native_gradient_reused_at_same_x:Object.values(s.field_records).filter(x=>x.original_bank!==null).length,
             source_contract:s.contract,accumulator_npz:member.sha256,complete_joined_gradient_sha256:fields}
     }
+    const sameFieldQuadrature={}
+    const keys=['total_J','membrane_J','bending_J','quadrature_mid_abs','quadrature_exterior_abs','quadrature_interior_abs']
+    for(const key of keys){
+        let passing=0,worst=null
+        for(const i of indices){
+            const g3=get('G3').field_records[i].constraint_and_strain_observables[key]
+            const g5=get('G5').field_records[i].constraint_and_strain_observables[key]
+            check(Number.isFinite(g3)&&Number.isFinite(g5)&&g5>0,'Invalid original energy or absolute strain '+key)
+            const absolute=Math.abs(g3-g5),relative=absolute/Math.abs(g5)
+            if(relative<=.02)passing++
+            if(worst===null||relative>worst.relative_to_G5){
+                worst={i,field_sha256:state.original_fields[i][0],G3:g3,G5:g5,absolute,relative_to_G5:relative}
+            }
+        }
+        sameFieldQuadrature[key]={compared:indices.length,passing_2pct:passing,worst}
+    }
     const controls={}
     for(const i of [0,11,13]){
         const e=get('i'+i),parent=state.original_fields[i]
@@ -68,7 +84,7 @@ export function receive(p,docs){
     }
     return {archive:p.archive,h_mm:.6,angle_deg:30,source_contract:identity.contract,
         material_spaces:[2985,3009],fixed_C_and_S_directions:3001,actual_embedded_controls:indices,
-        completed_sources:sources,embedded_three_projection_passes:0,corrected_double_source_controls:[],
+        completed_sources:sources,quadrature_at_the_original_coefficient_fields:sameFieldQuadrature,embedded_three_projection_passes:0,corrected_double_source_controls:[],
         targeted_peak_and_valley_controls:controls,corrector_stop:sum.stopped,
         old_declared_half:sum.existing_joint_midpoint,old_declared_zero:sum.original_zero,
         measured_search_cost:{HVP_calls:get('krylov').physical_HVPs,HVP_seconds:get('krylov').physical_HVP_seconds,

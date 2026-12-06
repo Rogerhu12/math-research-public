@@ -105,6 +105,80 @@
       }
     }
   },
+  "quadrature_at_the_original_coefficient_fields": {
+    "total_J": {
+      "compared": 23,
+      "passing_2pct": 23,
+      "worst": {
+        "i": 20,
+        "field_sha256": "9820119f3bbd8794ed0c66f5d2fecc80c0802190a84f098155f78962f993ed12",
+        "G3": 0.0384005135702928,
+        "G5": 0.03840051359815054,
+        "absolute": 2.785773695057614e-11,
+        "relative_to_G5": 7.254521968663938e-10
+      }
+    },
+    "membrane_J": {
+      "compared": 23,
+      "passing_2pct": 23,
+      "worst": {
+        "i": 20,
+        "field_sha256": "9820119f3bbd8794ed0c66f5d2fecc80c0802190a84f098155f78962f993ed12",
+        "G3": 0.0012801869281918034,
+        "G5": 0.0012801869289538665,
+        "absolute": 7.620631556348734e-13,
+        "relative_to_G5": 5.952749074368463e-10
+      }
+    },
+    "bending_J": {
+      "compared": 23,
+      "passing_2pct": 23,
+      "worst": {
+        "i": 20,
+        "field_sha256": "9820119f3bbd8794ed0c66f5d2fecc80c0802190a84f098155f78962f993ed12",
+        "G3": 0.037120326642101,
+        "G5": 0.03712032666919667,
+        "absolute": 2.7095672927579528e-11,
+        "relative_to_G5": 7.299416615873739e-10
+      }
+    },
+    "quadrature_mid_abs": {
+      "compared": 23,
+      "passing_2pct": 23,
+      "worst": {
+        "i": 9,
+        "field_sha256": "5f342763f4c351f03e62b67e4c4fb6703f006302e7a52acff48bab58ed88942c",
+        "G3": 0.0008333526406323156,
+        "G5": 0.0008334017030784369,
+        "absolute": 4.906244612131166e-8,
+        "relative_to_G5": 0.00005887010542465146
+      }
+    },
+    "quadrature_exterior_abs": {
+      "compared": 23,
+      "passing_2pct": 23,
+      "worst": {
+        "i": 23,
+        "field_sha256": "86226d0c09955ee75a6b792869d51bc1587641f0dd4a2a80f0429d0822cce613",
+        "G3": 0.005157826081556766,
+        "G5": 0.005157864462673722,
+        "absolute": 3.8381116956517913e-8,
+        "relative_to_G5": 0.000007441280637417525
+      }
+    },
+    "quadrature_interior_abs": {
+      "compared": 23,
+      "passing_2pct": 23,
+      "worst": {
+        "i": 23,
+        "field_sha256": "86226d0c09955ee75a6b792869d51bc1587641f0dd4a2a80f0429d0822cce613",
+        "G3": 0.004489036915738102,
+        "G5": 0.004491368222036465,
+        "absolute": 0.000002331306298362923,
+        "relative_to_G5": 0.0005190637202544635
+      }
+    }
+  },
   "embedded_three_projection_passes": 0,
   "corrected_double_source_controls": [],
   "targeted_peak_and_valley_controls": {
