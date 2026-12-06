@@ -141,5 +141,5 @@ function repairFirst(z){
  return neg(mul(I('.00000022'),mul(s,mul(sq(y),ex(sub(one,y))))));
 }
 function valid(z){if(!((z[0]>=I('-.023')[0]&&z[1]<=I('.040')[1])||(z[0]>=I('1.5990')[0]&&z[1]<=I('1.662')[1])))throw Error('outside the two R487 positive radial reference collars');}
-return {u(z){valid(z);return add(add(base.jet(z)[0],repairFirst(z)),mul(etaValueAs,column(z,0)));},k(z){valid(z);return neg(add(add(base.jet(z)[1],repairBox(z)),mul(etaValueAs,column(z,1)))); },rootSlope(z){valid(z);if(z[0]<=I('.02832')[1]&&z[1]>=I('.02632')[0])throw Error('repair slope is outside the two turn brackets');return neg(add(base.jet(z,true)[2],mul(etaValueAs,column(z,2))));}};
+return {centralBaseSlope(){return base.jet(I('.8'))[0];},u(z){valid(z);return add(add(base.jet(z)[0],repairFirst(z)),mul(etaValueAs,column(z,0)));},k(z){valid(z);return neg(add(add(base.jet(z)[1],repairBox(z)),mul(etaValueAs,column(z,1)))); },rootSlope(z){valid(z);if(z[0]<=I('.02832')[1]&&z[1]>=I('.02632')[0])throw Error('repair slope is outside the two turn brackets');return neg(add(base.jet(z,true)[2],mul(etaValueAs,column(z,2))));}};
 }
