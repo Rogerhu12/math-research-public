@@ -16,7 +16,8 @@ struct Metric {
     std::vector<std::array<double,2>> sigma;
     Metric(double q0,double w0,double a):q(q0),w(w0),amp(a),h(w/4096.) {
         sigma.push_back({std::log1p(q*q),2*q/(1+q*q)});
-        for (int i=0;i<24576;++i) {
+        // The coarsest signed axis includes its full rectangle, halo and RK stages.
+        for (int i=0;i<65536;++i) {
             double r=q+i*h;
             auto v=sigma.back();
             auto step=[&](double d,double p,double z) {
@@ -44,7 +45,7 @@ struct Metric {
         if(r<=q)return {std::log1p(r*r),2*r/(1+r*r)};
         double t=(r-q)/h;
         int k=int(t);
-        if(k+1>=int(sigma.size()))throw std::runtime_error("radial metric table extent");
+        if(k+1>=int(sigma.size()))throw std::runtime_error("radial metric table extent at r="+std::to_string(r)+", maximum="+std::to_string(q+h*(sigma.size()-1)));
         return {(1-t+k)*sigma[k][0]+(t-k)*sigma[k+1][0],
                 (1-t+k)*sigma[k][1]+(t-k)*sigma[k+1][1]};
     }
