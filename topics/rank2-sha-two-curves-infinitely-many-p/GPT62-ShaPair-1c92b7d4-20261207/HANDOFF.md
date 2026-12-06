@@ -1,0 +1,9 @@
+# HANDOFF — GPT62-ShaPair-1c92b7d4-20261207
+
+Original E137/E219 usual Sha infinite-prime and whole-Sha objectives both OPEN. No changed local conditions. R1 (results/R1-old-norm-scalar-valuation.md) proves the exact two 137-adic valuations of R142 actual c_* and uses the registered independent scalar Kummer line to show lambda_Q itself cannot be recovered by bounded angular powers on positive density. The calibrated C_Q=lambda_Q^137 c_* remains eligible; no success p added.
+
+Read public/private roots and topic README, private QUEUE, original 93e06dda HANDOFF/open/GAPS, mother HANDOFF, #84/#85/#86 recent comments, R142 and private R356, previous 32850ab7. #85 latest also records private R359 E137 whole 29-primary zero, an existing finite-prime result, not ours. Full history, other session handoffs, and private route audit not all re-read. Prior sources were not modified.
+
+Literature increment: targeted arXiv/published/Hexagon/Zenodo/public GitHub search surfaced Chang–Xiao arXiv:2611.38422 (abstract, finite bound on different curve), Banwait 2609.08431 v1 (index, conditional formalized inputs), openai/math October 7 2-converse (abstract, corank 0/1). No new applicable infinite-prime result found in returned records; this is not an exhaustive original-text survey. None used in R1. Earlier source check inherited from 93e06dda only within its documented scope.
+
+Rules blobs via API: public b9484a599d60e395cafa7258690df32bca330fc2, private f91824ac60d4bc6180e9920d249caacfde83f714, topic 4efd0d91f756df1546b584bfcb5a0b57dd2a821b. No actual pull: both ls-remote and partial clone failed DNS; use small text API per roots 8/17, never force. No subagent interface available; no claim of independent global reviewer. QUEUE and topic unchanged. Continue calibrated comparison retaining fixed c_*; do not use lambda_Q's nonzero support as original angular evidence.
