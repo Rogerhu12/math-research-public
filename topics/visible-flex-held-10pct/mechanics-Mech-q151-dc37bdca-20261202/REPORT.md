@@ -601,7 +601,7 @@ M9的45°、90°均已验本支折点两侧。M11的45°厚侧为正，薄侧为
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-**H150其余四种厚度。** 五角各25点均接至各自双源零端。.2 mm、30°的半幅谷两侧在3045坐标下已驻定。第11控制的中面峰空间差5.596%，第13控制的非零工程量均过2%（最大1.226%）。
+**H150其余四种厚度。** 五角各25点均接至各自双源零端。.2 mm、0°的最后两控制在3045坐标下双源驻定，16个非零工程量的积分与位移空间比较均过2%；零端总能.00170298542 J。[两控制及分项](results/source_receipts/H020_fixed0_two_actual_terminal_material_comparisons_4f20805d.json) .2 mm、30°的半幅谷两侧在3045坐标下已驻定。第11控制的中面峰空间差5.596%，第13控制的非零工程量均过2%（最大1.226%）。
 
 ![H150、0.1 mm五个方位从满幅至零幅的总能、膜能和弯能](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d.png)
 
@@ -619,7 +619,7 @@ H150/.6五个F15半幅场从L2到L3，三项能量、幅反力、中面及内面
 
 H150五厚共25个半幅场均已两源驻定。.1 mm由2985增到3009坐标仅37/60项过2%，再增36方向五角60项全过。新增方向后，.2 mm五角、.4和.6 mm零角、.8 mm零角与90°的三面峰均通过相邻比较，近零约束量另列绝对差。[逐厚度、角度和位移空间的实值](notes/held_and_free_shell_measurement_tables_4f20805d.md#定幅端点及半幅窗)
 
-**D150、.6 mm。** 每条路径25点，原 $C_0=7.422534$ mm，五支接至.04330798 J的零端。0°减幅升能，30°半幅谷.03368850 J，45°、60°、90°减幅降能。五角半幅在同场两源60项全过，材料加密49/60项过，0°、90°应变峰差2.145%、2.438%。内部鞍垒尚待核。
+**D150、.6 mm。** 每条路径25点，原 $C_0=7.422534$ mm，五支接至.04330798 J的零端。0°减幅升能，30°半幅谷.03368850 J，45°、60°、90°减幅降能。五角半幅在同场两源60项全过，2985→3009坐标的材料加密49/60项过，0°、90°应变峰差2.145%、2.438%。在这两个半幅场各再加入36个材料方向后，同场两源与相邻位移空间分别24/24项通过。[两角逐量对照](results/source_receipts/D150_zero_and_ninety_half_fields_in_the_measured_3045_material_space_4f20805d.json) 内部鞍垒尚待核。
 
 ![D150、厚0.6毫米，五个方位从满幅至各自实测零幅的总能、膜能与弯能](results/runs/47325759696/extension-1-D150-draw-five-measured-125-amplitude-control-energies/output/D150_h060_L2_125_own_zero_endpoints_4f20805d.png)
 
