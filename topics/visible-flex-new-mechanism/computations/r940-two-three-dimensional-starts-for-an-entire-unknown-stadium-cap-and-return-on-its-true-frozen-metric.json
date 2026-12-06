@@ -1,0 +1,15 @@
+{
+  "phase": 0.95,
+  "frozen_reference": "strong stadium negative belt .18 with the asymmetric plane-cut upper cap",
+  "source": "29eac761ce9d3ad3de669d8eb60b34ebede053f2",
+  "graph": 16015972572,
+  "hard_phase_artifact": 16010181373,
+  "comparison": 16011977451,
+  "true_initial_charts": [
+    16005963481,
+    16006328926
+  ],
+  "outer_hard_vertices": 128,
+  "edge_bounds": "clipped sine of the initial direct chord for the lower bound and genuine connected upper routes",
+  "independent_check": "all sampled source material labels, true frozen initial metric from stereographic radial normal, actual Cartesian boundary/positivity and all signed sphere pairs"
+}
