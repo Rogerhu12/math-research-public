@@ -87,6 +87,8 @@
 
 ## 历史索引
 
+- [A compact slope exchange moves the bending operator while retaining the proven geometry](results/R940-a-compact-exchange-of-two-slope-masses-changes-the-boundary-operator-without-moving-an-opening-or-changing-the-proved-diameter-and-tube-budgets.md) The two supports have exactly cancelling weighted height and keep both open rims, all-time unit normal tube and the original directed diameter and displacement witnesses.
+
 - [A moving circular pipe with fixed length has an exact two-collar area registration](results/R940-a-complete-moving-circular-pipe-can-be-registered-at-exactly-common-area-in-its-original-two-true-collar-frames.md) The closed nine-time field preserves its entire area form. The tested hard positions and full directional spectra still fail.
 
 - [Twelve coupled boundary components through a free flare and curved pipe](results/R940-the-averaged-meridian-tangent-and-both-first-harmonics-obey-a-coupled-rolling-curvature-budget-through-a-nonaxisymmetric-pipe.md) The signed shape inequalities control averaged tangent, both angular axes and section center by one curvature budget, including freely bending nonround sections and closing caps.
