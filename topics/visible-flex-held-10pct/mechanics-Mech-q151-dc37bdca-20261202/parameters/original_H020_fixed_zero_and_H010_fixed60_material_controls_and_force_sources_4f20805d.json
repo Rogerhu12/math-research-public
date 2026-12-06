@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "ref": "ab2d860fdf169c52c7276533cd526723a4a216bd",
+      "path": "results/runs/47606232291/extension-1-H020-a0-original-peak-and-endpoint-material-comparisons/output/original_fixed_curve_fields.json",
+      "git_blob": "d96712082d5fded8756966a8dcd5b29fcb44fe73",
+      "bytes": 56546,
+      "sha256": "3701639d39cfa857044bee0e72307514897f82a47df117c7f4bec83c78a9a169",
+      "body": "H020",
+      "degree": 0
+    },
+    {
+      "ref": "ab2d860fdf169c52c7276533cd526723a4a216bd",
+      "path": "results/runs/47642926247/extension-1-H010-60-degree-actual-peak-and-full-controls-with-longer-source-CG/output/original_fixed_curve_fields.json",
+      "git_blob": "33eec81af6c7e4c27d9eb50898ab9f980a277c38",
+      "bytes": 57701,
+      "sha256": "7fb5d5fb0b0d4614a4a7807ddb80d538af538a943822fd1d760c6e23fed630d1",
+      "body": "H010",
+      "degree": 60
+    }
+  ]
+}
