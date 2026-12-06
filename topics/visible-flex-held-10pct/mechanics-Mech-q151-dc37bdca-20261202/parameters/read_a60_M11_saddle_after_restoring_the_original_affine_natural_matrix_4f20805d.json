@@ -1,0 +1,22 @@
+{
+  "run_id": 47632287468,
+  "job_id": 146027390557,
+  "source_commit": "c19402d15808d61214b04e4561312ed516f8e82a",
+  "case": "a60-M11-measured-saddle-source-108-with-original-full-natural-reference",
+  "archive_id": 15984163754,
+  "archive_name": "q151-extension-47632287468-1-a60-M11-measured-saddle-source-108-with-original-full-natural-reference",
+  "archive_bytes": 2034294762,
+  "archive_sha256": "596836045994d3441e36c7c2ea663f0f8d6141a09d322069a890035c97951505",
+  "producer_entry": [
+    "scripts/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.py",
+    "e141da2f064be7197e2082aad820d028ef6fb5ee2eb0888940b5f30560ace966"
+  ],
+  "producer_request": [
+    "parameters/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.json",
+    "a26ff6991996fecc3d5d29c732e7caa8d94e5c469451b00c006929cf67b2657d"
+  ],
+  "producer_job": [
+    "parameters/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d_job.json",
+    "79b806a109fcc1980a4756e3b104330b9c7f6e5c615360b36ce65fbefe55d641"
+  ]
+}
