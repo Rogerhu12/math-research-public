@@ -132,3 +132,7 @@ With the actual nonlinear polar raw fluxes and zero auxiliary parameter, the ful
 ## Physical return response of the axial center direction
 
 On the actual measured material section the full raw return derivative of a unit center increment in this direction is below $1.775215\,10^{-6}$ in normalized angular $L^2$ and below $1.502118\,10^{-5}$ in supremum norm. The two-leg transport includes the conjugacy endpoint traces explicitly. [Physical variation, signed itinerary and directed prices](../notes/2026-12-06-e68bc6c3-R487-low-schur-axial-return-response.md)
+
+## Center, KW and measured physical phase in one block
+
+Including the scalar constant as a third physical column gives an actual three-by-three restricted block with absolute determinant above $.04194594$ and inverse below $27.14828$ in its three scalar coordinates. The phase row here is the frozen functional $\langle\delta R/R'\rangle$ evaluated on the complete material return. [Inputs, physical norms and inverse](../notes/2026-12-06-e68bc6c3-R487-low-schur-center-kw-phase-block.md)
