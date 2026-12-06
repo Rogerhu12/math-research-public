@@ -1,0 +1,20 @@
+{
+  "name": "H080-fixed-free50-positive-shoulder-sources-at-measured-1869-field",
+  "script": "contact_H080_fixed_free50_positive_shoulder_sources_at_its_measured_1024_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_positive_shoulder_sources_at_its_measured_1024_field_4f20805d.json",
+    "--plan-sha256",
+    "58f90b6953273d74da50f29a519c49d09ade0a5659dfbc81036ae287850d0851",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "268",
+    "--tile-rings",
+    "4"
+  ]
+}
