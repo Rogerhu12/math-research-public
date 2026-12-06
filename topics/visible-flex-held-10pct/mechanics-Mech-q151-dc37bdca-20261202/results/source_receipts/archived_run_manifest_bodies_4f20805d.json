@@ -8949,6 +8949,14 @@
       "producer_script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py"
     },
     {
+      "path": "results/runs/47712100813/extension-1-H020-fixed-sync-outgoing-275-from-measured-270/run.json",
+      "bytes": 20707,
+      "sha256": "3c5b52556b61e1b6d349c6df730e303635d9b105e4569a31b07896422144f67b",
+      "git_blob": "0dc253f9be7077bd69245091009b0d00f34557be",
+      "source_commit": "a25b8f0fae754cbda4f9fa1669110ee4925a8ffc",
+      "producer_script": "contact_H020_fixed_sync_neighbour_from_the_measured_270_degree_field_4f20805d.py"
+    },
+    {
       "path": "results/runs/47712100813/extension-1-publish-H010-fixed60-actual-projected-third-3009-field-and-response/run.json",
       "bytes": 2240,
       "sha256": "f7de4a6a0f61c044b008081d979ca4e5a5314343978aa7bb34fc09b3fede1baa",

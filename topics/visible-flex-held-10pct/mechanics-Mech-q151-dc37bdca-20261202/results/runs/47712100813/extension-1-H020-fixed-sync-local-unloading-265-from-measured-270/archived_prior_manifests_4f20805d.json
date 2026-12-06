@@ -1,0 +1,8 @@
+{
+  "source_commit": "a25b8f0fae754cbda4f9fa1669110ee4925a8ffc",
+  "retained_current_manifest": "results/runs/47712100813/extension-1-H020-fixed-sync-local-unloading-265-from-measured-270/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 20707,
+  "tracked_directory_before_bytes": 199909681,
+  "registry_sha256": "80eb213df465c00dccb402cd05f673b27106116deb107b1d5167d43a49555d42"
+}
