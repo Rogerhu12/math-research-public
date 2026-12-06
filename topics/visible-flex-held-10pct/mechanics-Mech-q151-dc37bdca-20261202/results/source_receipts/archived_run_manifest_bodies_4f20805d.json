@@ -7963,6 +7963,14 @@
       "git_blob": "c71e8c8dd3692d59ba18bf91fac221ae09f7848c",
       "source_commit": "a505e4bac085d00b8f415805fe666eb1509c4d57",
       "producer_script": "amplitude_H060_fixed30_actual_i11_remaining_G5_source_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47639361083/extension-1-plot-H080-both-measured-soft-finger-cycles/run.json",
+      "bytes": 2263,
+      "sha256": "865af29d27b66ea9b102c5d83610259b7c4b27e619fb2e05ecc4429cc4e9d805",
+      "git_blob": "dae75a37fc699d84c0d134b756e0b65d95867adf",
+      "source_commit": "79c91194e06e676e379e8f15932d135b54e1a73c",
+      "producer_script": "plot_H080_both_measured_soft_finger_first_cycles_4f20805d.py"
     }
   ]
 }

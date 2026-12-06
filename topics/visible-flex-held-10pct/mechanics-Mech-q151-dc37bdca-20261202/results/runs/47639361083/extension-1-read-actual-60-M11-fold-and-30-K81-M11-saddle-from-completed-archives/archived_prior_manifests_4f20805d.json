@@ -1,0 +1,8 @@
+{
+  "source_commit": "79c91194e06e676e379e8f15932d135b54e1a73c",
+  "retained_current_manifest": "results/runs/47639361083/extension-1-read-actual-60-M11-fold-and-30-K81-M11-saddle-from-completed-archives/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2263,
+  "tracked_directory_before_bytes": 199515438,
+  "registry_sha256": "d5b6c466d11175fae3741f0ec8a9cf683081bc4535fa3714548de09c49d3700e"
+}
