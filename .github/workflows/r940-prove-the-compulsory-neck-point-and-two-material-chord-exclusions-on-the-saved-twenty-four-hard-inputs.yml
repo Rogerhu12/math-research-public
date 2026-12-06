@@ -1,0 +1,47 @@
+name: Bound the two real intrinsic chords through the compulsory neck point
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-prove-the-compulsory-neck-point-and-two-material-chord-exclusions-on-the-saved-twenty-four-hard-inputs.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  material:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: two-positive-ring-all-rigid-motion-and-diameter
+          run-id: 47656599635
+          github-token: ${{ github.token }}
+          path: original
+      - uses: actions/download-artifact@v4
+        with:
+          name: frozen-actual-positive-exit-normal-data-0
+          run-id: 47657411198
+          github-token: ${{ github.token }}
+          path: axis
+      - uses: actions/download-artifact@v4
+        with:
+          name: positive-disk-new-apertures-fields
+          run-id: 47660569460
+          github-token: ${{ github.token }}
+          path: new
+      - name: Use the original directed axis fields and the actual changed scales and heights
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/a4f8ea12c06bc5669dc948f9ffdf3d475e963228/topics/visible-flex-new-mechanism/scripts/r940_certify_a_forced_initial_surface_point_between_the_interior_throat_ball_and_every_exterior_true_lid_rim_ball_then_bound_both_intrinsic_chords.py" -o verify.py
+          test "$(git hash-object verify.py)" = "5532fc1be5ee093b04d06cfe474374e3970624c0"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy python-flint
+          python -u verify.py original axis new output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: forced-neck-and-two-arc-certificates-on-the-twenty-four-hard-inputs
+          path: output
+          retention-days: 45
