@@ -1,9 +1,9 @@
 # A diameter witness on the corrected initial spindle
 
 The diameter of the actual initial surface with the common Hermite interfaces, radial compression and four local correction groups satisfies
-$
+$$
 3.55801837<D_0\le 3.56055.
-$
+$$
 The upper bound is the previously proved radius bound for this same closed surface. The lower bound comes from an enclosed chord between two of its points. Consequently the requested rolling radius must exceed 0.355801837. The previously used radius 0.356055 suffices for the diameter ratio. A rigorously enclosed principal curvature exceeding 2.810554 in absolute value would already exclude this initial diameter for that moving frame.
 
 ## Two physical points
