@@ -1,0 +1,38 @@
+name: Exact nearby paired balanced scalar fields on the complete clock
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68bc6c3-balanced-paired-transfer.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-paired-ci.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  balanced:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-sixth*.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-harmonic-coordinate-checkpoint.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-46-scalar-one-odd-label.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - name: Verify input generator and compare repository rules
+        run: |
+          set -eu
+          base=5e6b4c20d83244faaccf49f94badca56aed9ed9b
+          git fetch --filter=blob:none --depth=1 --no-tags origin "$base"
+          git diff --no-ext-diff "$base" HEAD -- README.md topics/visible-flex-exact-nearby/README.md
+          git rev-parse HEAD
+      - name: Enclose two actual field differences over the entire material clock
+        run: node --expose-gc --max-old-space-size=12500 topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-paired-ci.mjs "$RUNNER_TEMP/balanced-scalar"
