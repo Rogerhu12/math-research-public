@@ -7803,6 +7803,14 @@
       "git_blob": "3da5d00c4bc1a93bcbe9d60aff3c1c2d20b6aa26",
       "source_commit": "4569fe0c597c1885accf885e9a4e06055d669e14",
       "producer_script": "read_a30_K81_upper_flank_from_the_completed_thin_wall_continuation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/run.json",
+      "bytes": 6474,
+      "sha256": "a29aefb5e5020b01d0d1e2eedbf046f8b69cc0ce4b440d0f1d1455d368f6c6d5",
+      "git_blob": "b9aad6e73e7662ae390b20d52cb1b792702b4c27",
+      "source_commit": "3a6518bacd639abdd479f42b777ea19fb066ee99",
+      "producer_script": "read_H010_material_windows_and_a60_affine_saddle_archive_stop_4f20805d.py"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "source_commit": "3a6518bacd639abdd479f42b777ea19fb066ee99",
+  "retained_current_manifest": "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 6474,
+  "tracked_directory_before_bytes": 198913697,
+  "registry_sha256": "35834d80737f18f92e3a4dd057360fd657203a10ae222451027f58c5b4b6f95e"
+}
