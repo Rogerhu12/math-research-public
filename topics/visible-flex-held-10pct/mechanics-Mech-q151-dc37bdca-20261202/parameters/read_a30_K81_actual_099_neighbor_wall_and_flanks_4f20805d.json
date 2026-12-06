@@ -1,0 +1,37 @@
+{
+  "case": "a30-K81-first-local-fold-099-neighbor-wall",
+  "run_id": 47589855947,
+  "job_id": 145894590015,
+  "source_commit": "c9370b385086e7d737774efbeed88ab73cb0da73",
+  "archive_id": 15971844877,
+  "archive_name": "q151-extension-47589855947-1-a30-K81-first-local-fold-099-neighbor-wall",
+  "archive_bytes": 2946725002,
+  "archive_sha256": "b27ca905bc03cf813d765ac9caf19bf4fd3ebb8911d3a2d784641e9fbd6a04b3",
+  "producer_script": "fold_a30_K81_actual_neighbor_walls_from_first_local_center_4f20805d.py",
+  "producer_request": [
+    "parameters/fold_a30_K81_actual_099_neighbor_wall_4f20805d.json",
+    "7cbc42b53fecec60253c964adb22ba7d62bfee3f75c772ef3e860219fc11d1f8"
+  ],
+  "producer_job": [
+    "parameters/fold_a30_K81_actual_099_neighbor_wall_4f20805d_job.json",
+    "b45c822755c23bca35cfd693db24c0588d48f9a0021ed5f427966298e5115213"
+  ],
+  "classification_source": [
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py",
+    "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae"
+  ],
+  "comparison_source": [
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py",
+    "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca"
+  ],
+  "operators": {
+    "scripts/read_a30_K81_two_measured_neighbor_walls_and_conditional_flanks_4f20805d.py": "4e06e19fcd734d19948455c0034e515dc972356db8133c56007bfabae48e9d35",
+    "scripts/fold_a30_K81_actual_neighbor_walls_from_first_local_center_4f20805d.py": "77d6f34e549498277b869a8182c4c44bc580c6d7da88c6bf78df3be90ccf51cc",
+    "scripts/fold_a30_joint_h00365_adaptive_sections_4f20805d.py": "1c2de3a38b4dc6d97a18ed21f0aab0ad665e0a3a4120f59aad8a204d44d2239c",
+    "scripts/read_a90_M11_actual_thinner_neighbor_wall_and_conditional_flanks_4f20805d.py": "27f8ab2c9d7c081e4caae14c3575c630172dc5feab16a360e7dd1788514986d8",
+    "scripts/receive_a45_h00285_connected_saddle_archive_and_pair_4f20805d.py": "593e9ea1b2ff8c34362da277bddc71b0ee4568c3bea64606b1f2553171000491",
+    "scripts/receive_a90_actual_positive_neighbor_wall_archive_4f20805d.py": "a80394c1b2f99f77209658ec4c717991c34ccf1b68aa09a3455468bb3cce0fd9",
+    "scripts/fold_a45_fixed_wall_reaction_minimum_and_flanks_4f20805d.py": "18d95841a07b7152a84a2a8ff6fa89825eb368697812699ce60c78d733b085ae",
+    "scripts/fold_a90_joint_h00218_adaptive_sections_4f20805d.py": "181eccce3a99d36a514d70cb03c75d366a936e80ec9fe777dd8c73b3ed88adca"
+  }
+}
