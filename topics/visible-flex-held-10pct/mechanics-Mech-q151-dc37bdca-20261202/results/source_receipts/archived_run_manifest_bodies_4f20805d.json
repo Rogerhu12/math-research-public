@@ -7445,6 +7445,14 @@
       "producer_script": "read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.py"
     },
     {
+      "path": "results/runs/47599189664/extension-1-contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint/run.json",
+      "bytes": 8753,
+      "sha256": "e15ef667ebd4a43066dba7cea4ed0206cb5e1f0e06124968353ed8d0ddea9777",
+      "git_blob": "fa6b3f707a18a1b578d2a05e311d6eab36181509",
+      "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d",
+      "producer_script": "contact_H080_soft_free_3011_actual_4096_upper_source_cursor_4f20805d.py"
+    },
+    {
       "path": "results/runs/47600992866/extension-1-read-five-complete-fine-phase-original-plot-members/run.json",
       "bytes": 3813,
       "sha256": "8840b97e77d848de4713d98a024f9a7ff250f2d5fafa5062b3e7754323810ac0",
