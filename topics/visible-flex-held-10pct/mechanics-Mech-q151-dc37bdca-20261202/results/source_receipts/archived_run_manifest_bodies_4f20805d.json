@@ -8869,6 +8869,14 @@
       "producer_script": "contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py"
     },
     {
+      "path": "results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/run.json",
+      "bytes": 2187,
+      "sha256": "1358a0b3fab75c2f791911096e15c2d453a7469f311798874776a995fc41c9f2",
+      "git_blob": "acdcc386b9e45b1643d8897b58b332b2f96dd654",
+      "source_commit": "4e2ee5d0f8a2e1d1280aeb49e62e0816ed8a14f8",
+      "producer_script": "plot_measured_local_fold_thickness_at_four_nonzero_angles_after_K81_M13_4f20805d.py"
+    },
+    {
       "path": "results/runs/47704104686/extension-1-publish-measured-H060-full90-material-response-and-source-comparison/run.json",
       "bytes": 2087,
       "sha256": "be7c26318fd0e842e7ff11d9e292b819c420b58cd05aa1011989d0ab67603dd1",
