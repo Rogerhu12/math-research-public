@@ -81,3 +81,17 @@ The original archive and both selected NPZ members are SHA256-checked before use
 If the measured maximum is in the intended neck neighborhood, the new grid includes every previously bad radial location, four Gauss points in each actual collar segment, and the exact segment boundaries. The outer starting field for \(p-p_0\ge .05\), including the outer canal, is unchanged because the removed cutoff was identically one there. The original 42 coefficients are continued against the full core, canal, all signed lower and upper balls, axis balls, self-balls, height inequalities and initial diameter. Every true accepted coefficient vector is saved, followed by a separate 145-by-257/97-by-257 physical layout.
 
 At publication this run is queued. Its numerical outcome is not presumed. The graph topology proof, the exact neck two-jet proof above, the actual offset curvature condition and the still-open full common metric have separate logical roles.
+
+
+## Actual returned retained-field diagnosis, 08:33 UTC
+
+Run **47628352213**, job **146014885235**, completed its audit in **1.132546592 s** and correctly did not enter the proposed new fit. Among the **14,089** original saved core points, **1,591** violate the positive-curvature threshold. Only **71** are in the old height cutoff and **1,520** are outside it. The actual maximum is
+\[
+ p=.8061765640980622,\quad u=4.140163342331345,\quad
+ \kappa_C^+=13.189966860485294.
+\]
+The large defect is in the outer graph, far outside the proposed .07 neck diagnosis radius. The removed-cutoff neck-jet theorem above remains valid, but it does not address the dominant defect of this actual field. No fitting budget was spent on that incorrect explanation.
+
+At the old neck-cutoff sample \(p=.055349671733646064\), the actual maximum is only \(1.0079763807434805\). In contrast, the positive peak grows through \(2.02163\) at \(p=.48439\), \(6.40561\) at \(p=.66316\), and \(13.18997\) at \(p=.80618\), along a narrow angular direction missed by the original 48-angle layout. The saved outer edge itself reaches \(2.05305025363\) at this independent angular phase. Any continuation must include the real bad angular locations and full outer radial layer; increasing only neck sampling would be irrelevant.
+
+Artifact **15978178677**, **35,781 bytes**, SHA256 **761b2c1fd703a6d6b0b1fe3d20ca73e9f898c8ef2be682041181676e17760f85**, preserves the exact audit, all original bad indices and the complete radial summary. The original complete geometry and accepted coefficients remain in artifact 15978130152. The next physical input is the wider-core thin eccentric lower body, together with a height construction constrained on the actual bad outer directions.
