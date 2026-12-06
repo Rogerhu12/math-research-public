@@ -1,0 +1,41 @@
+{
+  "status": "whole-cylinder energy price transferred to the actual joint neighborhood",
+  "totalRadius": [
+    0.000010009999999999999,
+    0.000010010000000000002
+  ],
+  "conductivityIncrement": [
+    0.0008708699999999999,
+    0.0008708700000000002
+  ],
+  "neighborhoodConductivityUpper": [
+    1.248421858563482,
+    1.2484218585634825
+  ],
+  "annularVolumeFactor": [
+    3.901542576918299,
+    3.9015425769183
+  ],
+  "trueGreenToTrialEnergyUpper": [
+    0.14106974530764388,
+    0.14106974530764393
+  ],
+  "trialToFrozenC9EnergyUpper": [
+    0.08963454643724462,
+    0.08963454643724465
+  ],
+  "wholeGreenToFrozenC9EnergyUpper": [
+    0.23070429174488852,
+    0.23070429174488857
+  ],
+  "scope": "energy-transfer inputs are certified on the final reference and all indicated R501/R484 candidates; signed KW positivity is concluded only at genuine complete augmented roots, where R502 applies",
+  "run": "47682212711",
+  "sourceHead": "df49ad11acba5306219588a70360e986f249ecb4",
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "R502CorrectedBulkLower": 0.7289953,
+  "normalizedSignedKWPairingLower": [
+    1.0185748050526133,
+    1.0185748050526138
+  ]
+}
