@@ -1,0 +1,12 @@
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+import {current,currentTimes,metricData,harmonic,makeCurrentRuntime} from './2026-12-06-e68bc6c3-R487-scalar-adaptive-refinement-and-step.mjs';
+import {observeCurrentBalancedChart} from './2026-12-06-e68bc6c3-R487-low-schur-balanced-c4-observer.mjs';
+import {observeBalancedFiniteHead} from './2026-12-06-e68bc6c3-R487-low-schur-balanced-finite-head.mjs';
+const expected='2da6e6e1f5c0fffd5bea07a13ac1ede9d738eed407da6aae7dd6b19bf3cdff2f';
+const h=createHash('sha256');for(const row of current.Z){const bytes=Buffer.alloc(8*row.length);for(let j=0;j<row.length;j++)bytes.writeDoubleLE(row[j],8*j);h.update(bytes);}const identity=h.digest('hex');
+if(identity!==expected||current.degree!==64||currentTimes.length!==2244)throw Error('fixed scalar identity '+identity);
+const runtime=makeCurrentRuntime(),trial=runtime.makeTrial(),run=process.env.GITHUB_RUN_ID,commit=process.env.GITHUB_SHA;
+const type=observeCurrentBalancedChart(runtime,metricData,trial,'.045');console.log('BALANCED_TYPE_RECEIPT '+JSON.stringify({identity,run,commit,type}));
+const phases=JSON.parse(readFileSync(new URL('./2026-12-06-e68bc6c3-R487-46-scalar-one-odd-label.json',import.meta.url))).base.phase.coefficients;
+const head=observeBalancedFiniteHead(runtime,trial,harmonic.time,phases,{physicalModes:24,headModes:[3,6,7]});console.log('BALANCED_HEAD_RECEIPT '+JSON.stringify({identity,run,commit,head}));
