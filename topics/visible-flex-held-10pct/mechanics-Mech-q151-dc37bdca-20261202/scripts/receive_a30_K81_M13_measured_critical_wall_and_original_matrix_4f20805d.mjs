@@ -32,5 +32,5 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
     if(raw.length!==s.bytes||createHash('sha256').update(raw).digest('hex')!==s.sha256)throw Error('Changed original source '+s.path);
     return s.path.endsWith('.csv')?raw.toString('utf8'):JSON.parse(raw);
   };
-  process.stdout.write(JSON.stringify(receive(plan,read),null,2)+'\n');
+  process.stdout.write(JSON.stringify(receive(plan,read))+'\n');
 }
