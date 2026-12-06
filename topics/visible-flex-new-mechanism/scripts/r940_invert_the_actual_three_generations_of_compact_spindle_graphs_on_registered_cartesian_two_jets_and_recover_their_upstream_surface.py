@@ -124,3 +124,40 @@ def angular_smoothing(field,co,axis):
     return (.25*np.take(endpoints,np.arange(coeff.shape[axis]),axis=axis)
             +.50*coeff
             +.25*np.take(endpoints,np.arange(2,coeff.shape[axis]+2),axis=axis)).ravel()
+
+
+def curvature_components(W,field,co,N,hint):
+    """Resolve finite output principal curvatures into old curvature and six ordered Hessian terms."""
+    new=graph(W,field,co,False)
+    def geometric(W,orient):
+        T=W[1:3].transpose(1,0,2)
+        n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
+        n*=np.where(np.sum(n*orient,axis=1)<0,-1.,1.)[:,None]
+        B=-np.einsum('ani,ni->na',W[3:],n)
+        B=np.stack((B[:,0],B[:,1],B[:,1],B[:,2]),axis=1).reshape(-1,2,2)
+        return T,n,B
+    T,N,II=geometric(W,N)
+    nt,nn,newII=geometric(new,hint);metric=nt@nt.transpose(0,2,1)
+    L=np.linalg.cholesky(metric)
+    H=np.linalg.solve(L,newII);H=np.linalg.solve(L,H.transpose(0,2,1))
+    k,U=np.linalg.eigh(H)
+    v=np.linalg.solve(L.transpose(0,2,1),U)
+    u=np.einsum('nia,nik->nka',T,v)
+    B,z,y,s,axes=frame(field,W[0])
+    g=plane_values(B,z,y,co,2);q,d,h=depth_values(s,field.depth,bool(getattr(field,'odd',False)))
+    e=axes[2]
+    coef=np.stack([g[1,0]*q,g[0,1]*q,g[0,0]*d],axis=1)@axes
+    rate=1+coef@e;nu=N@e
+    m=N-(nu/rate)[:,None]*coef
+    scale=np.linalg.norm(m,axis=1)
+    orientation=np.sign(np.sum(m*nn,axis=1))
+    raw=u@axes.T
+    factors=np.stack([g[2,0]*q,2*g[1,1]*q,g[0,2]*q,2*g[1,0]*d,2*g[0,1]*d,g[0,0]*h],axis=1)
+    pairs=[(0,0),(0,1),(1,1),(0,2),(1,2),(2,2)]
+    val=np.stack([raw[:,:,i]*raw[:,:,j] for i,j in pairs],axis=2)*factors[:,None,:]
+    val*=(-nu/(rate*scale)*orientation)[:,None,None]
+    oldpart=np.einsum('nik,nij,njk->nk',v,II,v)*(orientation/scale)[:,None]
+    pieces=np.concatenate((oldpart[:,:,None],val),axis=2)
+    err=np.max(abs(pieces.sum(axis=2)-k))
+    if err>3e-8:raise ArithmeticError(('Finite shape decomposition does not reproduce the direct curvatures',err))
+    return new,nn,k,pieces,float(err)
