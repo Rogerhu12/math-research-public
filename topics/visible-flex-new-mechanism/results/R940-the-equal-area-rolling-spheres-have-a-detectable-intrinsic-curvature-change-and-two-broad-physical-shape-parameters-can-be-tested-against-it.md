@@ -9,7 +9,7 @@ For every continuous real function \(f\) on the curvature range, the same geomet
 \]
 Indeed Gaussian curvature scales inversely with the squared scale, and the rigid pieces retain both curvature and area. In particular, for \(C_0=\int_{Z_0}K_0^2dA_0>0\),
 \[
- \max K_t=\lambda(t)^{-2}\max K_0,qquad
+ \max K_t=\lambda(t)^{-2}\max K_0,\qquad
  \int_{F_t}K_t^2dA_t
   =\lambda(t)^{-2}C_0=\left(1-\frac{D_t}{A_0}\right)C_0.
 \]
