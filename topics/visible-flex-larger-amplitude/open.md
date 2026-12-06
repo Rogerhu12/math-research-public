@@ -4,6 +4,8 @@
 
 ## 当前实际接续
 
+**本会话最新：** [R1365](results/R1365-a-larger-material-phase-on-a-certified-closed-resonant-sphere.md) 给新完整厚闭球 `.13209929<δmat/D<.155239`、整域1ppm，仍同像且不达20%；[R1366](results/R1366-an-exact-thick-image-changing-annulus-with-macroscopic-material-displacement.md) 在同一开放环带同时付精确g、全时间强C²、reach、>20%材料商及正像差。现在主攻该真实带两侧共用固定g的有限肩帽延拓，或能增幅的新非线性闭球设计；不得把不同对象的证书相加。具体定量条件及未付责任见本会话 GAPS。
+
 [R1336](results/R1336-antipodal-distance-aperture-and-cap-filling-winding.md)把1ppm和同一候选自身reach转成实际半转纬的全角口径必要条件；同一纬若在嵌入球上，轴绕数必须±1。新GC搜寻须保口径、真单绕与曲率，闭SE(3)周期本身不足。高K的Gauss控制盘依赖精确等距方程，不能借有限Gram误差直接作为K误差界。
 
 [R1335](results/R1335-a-two-boundary-gauss-codazzi-solve-with-certified-physical-annulus.md)已给真正双边61列GC场、一个全SE(3)闭合标量及重建物面267e1fae…：全139片连续Gram≤5.298473e−7，完整单绕/嵌入和曲率核通过。它仍只有v约.240–.274；两个物理边圈与R1330的真位置/六jet差明确保留。全正K带不只要周期，还要本体厚度与一次绕数，再做两侧接合。
@@ -20,7 +22,7 @@ Fermi真实run47554027824已完成9射线两档，s=.25时j的半宽相对约1.4
 
 ## 规则与完整历史
 
-根README与本题README均已完整读；根第18条专职全局审视已执行，当前缺口见[GAPS](GAPS-Astra-larger-199e704e-20261206.md)。最新根真实partial clone/pull、立即双README检查及读过提交见[HANDOFF](HANDOFF.md)，至少每小时一次；API快照不是pull。每完整结论独立普通CLI commit/push，NFF立即真实pull --rebase后循环重推。私库QUEUE的当前会话登记提交见HANDOFF。
+根README与本题README均已完整读；根第18条专职全局审视已执行，当前缺口见[GAPS](GAPS-Astra-larger-6b811939-20261207.md)。最新根真实partial clone/pull、立即双README检查及读过提交见[HANDOFF](HANDOFF.md)，至少每小时一次；API快照不是pull。每完整结论独立普通CLI commit/push，NFF立即真实pull --rebase后循环重推。私库QUEUE的当前会话登记提交见HANDOFF。
 
 [本次更新前完整open/HANDOFF/log](https://github.com/Rogerhu12/math-research-public/tree/09be3eb50c9a589b36673568a6346871fab2e3cc/topics/visible-flex-larger-amplitude)：open 17864B/Git901b5d0d4d1584a3c97f2c531c6ecf40ca7958bb，H 9710B/Git9e58e3267b628447b4dd4de79160ea9f7318e398，log 15999B/Git4586e56d10f586c1f4272e5048b86222d4d259d4。[更早完整历史](https://github.com/Rogerhu12/math-research-public/tree/a2b58d9726170876460b8897db9b00e5a1f5490e/topics/visible-flex-larger-amplitude)逐字保原始问题、限定、父件和未决责任。**这里只更新过时进度、合并重复导航；所有旧未完成问题仍有效，未撤回或取消任何科学任务。** 原证明/源参/独立输入/失败原位，[完整逐条索引](results/INDEX-after-R874.md)。
 

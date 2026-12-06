@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1366](results/R1366-an-exact-thick-image-changing-annulus-with-macroscopic-material-displacement.md): **已证明**：同一开放环带的精确共同平坦度量、全时间强C²嵌入、δmat/D₀>.20112、正像差与实际 reach≥.21 同时成立，包含边界最近点；完整有向源与小于5MB材料网格生成源公开。两边圈仍未封闭。
+
 - [R1365](results/R1365-a-larger-material-phase-on-a-certified-closed-resonant-sphere.md): **已证明**：新完整闭球在其自身 SHA 上通过整面 1 ppm 和 reach≥.2735，材料幅度 .13209929D<δmat<.155239D；严格超过 R1361 的全相位上界，仍未达 .2D，纯相移同像。附冷重生源与完整范围核回执。
 
 - [R1364](results/R1364-exact-six-mark-displacement-of-a-mixed-spatial-waist.md): **已证明**：四个交替高度的腰标记和两个固定极点给出包含反射的全部欧氏群下精确六标记材料商；显式给出轴差与高度的联合幅度条件，未把条件腰线称作完整闭体。

@@ -1,0 +1,54 @@
+name: Certify the exact thick macro annulus R1366
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/visible-larger-6b811939-mixed-belt.yml
+      - topics/visible-flex-larger-amplitude/computations/certify_mixed_belt.cpp
+      - topics/visible-flex-larger-amplitude/computations/mixed_belt_mesh.py
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      TOPIC: topics/visible-flex-larger-amplitude/computations
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Check every parameter and angular box
+        run: |
+          set -euo pipefail
+          mkdir -p results
+          test "$(sha256sum "$TOPIC/certify_mixed_belt.cpp" | cut -d' ' -f1)" = ddf2af911f4b0cb4a45a3449b6568b32dd403cf01639e13d9b5faef87499ef1c
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math "$TOPIC/certify_mixed_belt.cpp" -o "$RUNNER_TEMP/cert"
+          "$RUNNER_TEMP/cert" 1024 2048 > results/belt.json 2> results/belt.log
+          cat results/belt.json
+          cat results/belt.log
+      - name: Generate the same material meshes
+        run: |
+          set -euo pipefail
+          python "$TOPIC/mixed_belt_mesh.py" results/meshes --phases 0 .5 1
+          python - <<'PY'
+          from pathlib import Path
+          files=list(Path('results/meshes').glob('*.obj'))
+          assert len(files)==3 and all(f.stat().st_size<5_000_000 for f in files)
+          PY
+          sha256sum results/belt.json results/belt.log results/meshes/*.obj > results/output.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Exact-mixed-belt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: results/
+          retention-days: 30
