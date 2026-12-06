@@ -387,3 +387,8 @@ R1354实际run47588663927/job145889612632从公开源和固定93个半径系数�
 R1355实际run47588569638/job145889313677，artifact15960579724，ZIP SHAe0851e46bc48024212df7b1da13e355ba9a87010ebf99ccab3b5cfd0cb981f70；switch/words/cone三回执与本地完全相同。二阶曲率后继另在R1356落证。
 
 ramp源准备34680B已实际run47589857533/job145893429880逐字重生（31原源），没有物理求解。只退休该派生报告；原源、数组、response、资源和历史引用全保。永久说明[descending-ramp recovery](notes/2026-12-06-descending-ramp-source-preparation-recovery.md)。
+
+
+## 2026-12-06 · One actual macro waist and its nonflat shoulder
+
+公开44a35df5的完整自零生成源及整域有向核，实际物面从自己的.52轴差真凸腰走到中央径向站；独立整段数值Gram约2.07e−7、κ约3.703705。端口和首片有向核已真过，全部897片继续，结果预留R1358，尚不声称已完成全域证或接上旧中央/极帽。输入仅用已公开0280/3675恢复与61e半径源，不依赖旧435b/5dc3/45e7。push workflow在同一实际44a SHA上跑全部片和两端；新派生数据只留artifact。

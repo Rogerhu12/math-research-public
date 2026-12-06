@@ -116,3 +116,5 @@ R1352独立非平面腰宽.28、精确平g、整带嵌入、κ<3.215125。若同
 00:46UTC后重连/502中失败pull不记成功，恢复后已真pull570e3293。ramp34680B源准备报告已由run47589857533/job145893429880逐字重生，artifact15962292087；永久恢复说明0709fea99065cf9296387e28ad5c5acb67b375af、仅该报告退役b2e477bed47b45f1ab2aec2bd7d98734611277e2。新pulse8154B/M4012304B两件仍待本次公开CI及完整引用核后退役，workflow只复生已完源报告，不启动物理solver。
 
 真实pull/rebase读号：a4747fb585d14ad9c18563e6f2534198cd7f49c7；根与本题README无差异。
+
+真实pull/rebase读号：9b8e537159c307b3f4e2b80970d7cf317e42bb14；根与本题README无差异。
