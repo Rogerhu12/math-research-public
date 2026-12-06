@@ -1,0 +1,81 @@
+{
+  "prior": {
+    "ref": "93830896f5453e723d012112641ceb537ce2b132",
+    "path": "notes/amplitude_runtime_259_checkpoint_4f20805d.json",
+    "sha256": "388346ffd2297e20a565c0a5389a860f9a72533c7db2f0624d087009718188f1"
+  },
+  "utc": "2026-12-06 09:24:14 UTC",
+  "main_259": "c19402d15808d61214b04e4561312ed516f8e82a",
+  "actual_60_early_stop": {
+    "ref": "a82bdb5d3e749baf5fd6b9d25a4080ce0be06ca4",
+    "path": "results/runs/47630955029/extension-1-read-H010-fixed-zero-45-material-controls-and-60-degree-affine-saddle-stop/output/saddle60/original_affine_saddle_stop.json",
+    "sha256": "39e2a63f5b71013f9b6bce23a0c4106d1d56f004901928f591a241f6984d8920",
+    "reason": "Different M11 coordinates in the restored reference. Same preceding negative section, M11 minimum and 108/328 second saddle source."
+  },
+  "published_saddle_recovery": [
+    "db0aa1292b0142f5a648017eff4dcaf6b65db57c",
+    "checkpoint/mech-q151-4f20805d-a60-m11-saddle-original-028-native-108-a82bdb",
+    [
+      [
+        "scripts/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.py",
+        7709,
+        "e141da2f064be7197e2082aad820d028ef6fb5ee2eb0888940b5f30560ace966"
+      ],
+      [
+        "parameters/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.json",
+        1189,
+        "a26ff6991996fecc3d5d29c732e7caa8d94e5c469451b00c006929cf67b2657d"
+      ],
+      [
+        "parameters/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d_job.json",
+        543,
+        "79b806a109fcc1980a4756e3b104330b9c7f6e5c615360b36ce65fbefe55d641"
+      ]
+    ]
+  ],
+  "staged": [
+    [
+      "6d8b1944d9e66433fa48251142cccfd4d11bfa6d",
+      "checkpoint/mech-q151-4f20805d-h1-fixed45-four-real-iteration80-residuals",
+      [
+        [
+          "scripts/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.py",
+          9440,
+          "473329c49d42a4da58d403fc99aea659f1fa0e19a2dd83c89c247c8e31efb4e0"
+        ],
+        [
+          "parameters/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d.json",
+          1098,
+          "9eaaf51ed757fe482b15793fcf7ee38ba1598e7777b833f2671f93974387e51e"
+        ],
+        [
+          "parameters/read_H010_fixed45_four_actual_iteration80_residuals_4f20805d_job.json",
+          522,
+          "c0ada08e5a708400132a4f9f0b50bd41756b3b4fed4cc5b69688cced35ec096c"
+        ]
+      ]
+    ],
+    [
+      "1f44aae369b4c824a5d925cb90377fb8431be0e5",
+      "checkpoint/mech-q151-4f20805d-h1-zero-ten-actual-intermediate-material-fields",
+      [
+        [
+          "scripts/amplitude_H010_zero_ten_measured_material_fields_at_the_intermediate_level_4f20805d.py",
+          8719,
+          "9c62bfba9a2e2967249db83ed92724219becf859af089a7fefc41fb3758ea136"
+        ],
+        [
+          "parameters/H010_fixed0_ten_actual_intermediate_material_comparisons_4f20805d.json",
+          2374,
+          "72faea3c564e65a07f869fb7cd7f1dd789701b8c15f93d886f558584e223d634"
+        ],
+        [
+          "parameters/H010_fixed0_ten_actual_intermediate_material_comparisons_4f20805d_job.json",
+          531,
+          "48c0a523c38cee07827e0c75746e61194c58346bbe9d60a2f42e3126b03bf05d"
+        ]
+      ]
+    ]
+  ],
+  "assignment": "Root polls runs 238..259 centrally. I own further 30/60 and radial results relayed by root. Root has received H1/0 and45 12+1 original stationary 3045 fields and handles the corresponding formal; I have produced the 45-degree four-state actual residual readback and the 0-degree ten controls for 3009 material comparison. H1/30 i0 publication is now on 259. Do not duplicate work on 90hc; finite-resolution net barriers and second wall controlled by actual reported pairs. The 246 thick M9 60 side formal belongs to root."
+}
