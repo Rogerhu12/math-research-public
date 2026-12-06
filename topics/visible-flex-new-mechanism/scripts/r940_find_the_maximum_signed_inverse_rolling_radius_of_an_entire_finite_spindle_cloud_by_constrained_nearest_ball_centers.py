@@ -75,13 +75,13 @@ class Cloud:
                                gap_witness=details(gap_witness),ratio_witness=details(ratio_witness)))
         return result
 
-    def maximum(self,radius,steps=9,roundoff_allowance=2.e-13):
+    def maximum(self,radius,steps=9,roundoff_allowance=2.e-13,initial_trial=None):
         # In exact arithmetic delta² (k/K - 1) <= max_gap whenever k>=K.
         # The numerical allowance is explicit. No directed enclosure of the
         # spatial samples, arithmetic or tree comparisons is asserted here.
         K=1./float(radius);lower=-np.inf;upper=np.inf;records=[];witness=None
-        for _ in range(steps):
-            current=self.trial(1/K)
+        for step in range(steps):
+            current=initial_trial if step==0 and initial_trial is not None else self.trial(1/K)
             best=max(current,key=lambda d:d['nearest_ratio'])
             if best['nearest_ratio']>lower:
                 lower=best['nearest_ratio'];witness=best['ratio_witness']
