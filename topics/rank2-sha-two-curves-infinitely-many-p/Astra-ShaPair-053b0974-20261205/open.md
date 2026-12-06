@@ -267,3 +267,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R129整p^a真商与原角的whole-primary消失](results/R129-the-entire-split-primary-part-of-the-original-angular-product.md)将R118的原period/Frob规范整升为Z/p^a单份商；矩阵代数证明、有限flat延拓、两place同Frob与任意Q的实际norm cocycle均逐层给出。对大split p，若通常Sha含阶p^a元，则所有good Q≡1 mod8且p^a|Q−1的两个原137×1角乘积皆为p^a次幂；若whole主部无限，则所有Q的原角p-primary皆平凡。反向一次mod p^a原角非零即界定whole Sha指数≤p^(a−1)，有限例外独立a。尚未证明无穷研究p有这样的非零角。
+
+
+[R129相容Z_p原角系数](results/R129-supplement-a-compatible-p-adic-scalar-for-the-original-values.md)对每个大split p构造唯一c_p∈Z_p；所有层a和原plus Q≡1 mod p^a且p∤N_Q均有j_(Q,a)(B_im)=c_p η(v_Q)j_(Q,a)(Z_Q)。无限Sha分支由R129置零；有限Sha分支选同曲线更高a+e商，先消有限Sha误差，再用原marked Kummer/PT。同一深度−I几何Q的unit Miller值校准不同division素数与层。若c_p≠0，则whole Sha指数≤p^v_p(c_p)；不再需要c_p是unit。无穷p非零仍未证明。
