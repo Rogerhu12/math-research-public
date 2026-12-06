@@ -1,0 +1,20 @@
+{
+  "source": "6898a03622d3b2db99d0258478ec0b8bea5bd14f",
+  "graphs": 16015972572,
+  "angles": [
+    "original",
+    "narrow",
+    "wide",
+    "nested",
+    "pathfit"
+  ],
+  "scope": "Only endpoints used for radial increments and angular upper bounds. No chart-derivative path quadrature.",
+  "psd": {
+    "sites": 14,
+    "hard": 192,
+    "normal_radius": 0.94634,
+    "source_paths": "whole initial sphere reach bound and two explicit polar chains",
+    "star_only_separate": 0.955
+  },
+  "upper_only_rigorous_domains": false
+}
