@@ -80,7 +80,9 @@ def run(belt_dir,closed_dir,n,out):
         plus=belt.solve(e,256,192,None)[0];minus=belt.solve(-e,256,192,None)[0]
         fd=float(np.max(abs((plus[:,2:5]-minus[:,2:5])/(2*e)-V[192][0][::8])))
     model=mesh(data,hard,n,level);check=mesh(data,hard,n+9,level,True)
-    f,rr,area,work,rig=fit(model,V,n);ids,c,v,cond,test,hrig=recovered(model,f,check)
+    f,rr,area,work,rig=fit(model,V,n)
+    np.savez_compressed(out/'native-solve-checkpoint.npz',V=f,strain=rr,tri=model['tri'],P=model['P'],N=model['N'],area=area)
+    ids,c,v,cond,test,hrig=recovered(model,f,check)
     report=dict(azimuths=n,vertices=len(f),faces=len(rr),analytic_dir_fd=fd,working=work,independent=test,
            facet_rigid_velocity_residual=rig,held_rigid_velocity_residual=hrig,min_area=float(min(area)),max_area=float(max(area)),
            worst_speed=float(np.linalg.norm(f,axis=1).max()),rms=float(np.sqrt(np.sum(area*np.sum(rr**2,axis=1))/sum(area))))
