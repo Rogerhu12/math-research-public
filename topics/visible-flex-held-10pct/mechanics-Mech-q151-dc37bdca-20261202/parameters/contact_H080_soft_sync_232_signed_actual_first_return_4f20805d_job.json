@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-soft-sync-from-232-measured-fields-to-first-return",
+  "script": "contact_H040_fixed_free_H080_soft_sync_from_both_actual_232_sources_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+    "--registration-sha256",
+    "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_sync_232_signed_actual_first_return_4f20805d.json",
+    "--resume-sha256",
+    "865f613e4d9d2ed380b7280ea49f516c108292e96c5a4036206ec2d4273cc691"
+  ]
+}
