@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "0771b673d4d82871a5b752da52efc5a13fd0074619dd6f20d1467226711c2a1b",
+  "kind": "TimeoutError",
+  "reason": "Saved the accepted iterate before an unfinished source energy trial"
+}

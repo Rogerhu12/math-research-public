@@ -1,0 +1,39 @@
+{
+  "contract": "18ca53fbf281163e8219190b5b726fde6db0f657d5c8d047ed38c77778d81268",
+  "source_npz_sha256": "a84b947824055fa9de9c2f0500e4fbbc57649738f9ce796ba4dc0b518da1d8b7",
+  "field_records": {
+    "24": {
+      "source_contract": "18ca53fbf281163e8219190b5b726fde6db0f657d5c8d047ed38c77778d81268",
+      "field_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+      "old_gradient_sha256": "211d946ce439ba71869a4c5ab1035c892eefa1dcee1cea6c4873a8f056a6297c",
+      "original_bank": {
+        "member": "states/fine_read.npz",
+        "sha256": "e2c651c22bc990a4f8b8a382b48bcb17b94e0c0561a7ebcc4348d2aa6903b59a",
+        "archive": "47084885064/1/source-H060-three-real-L1-parents-to-local-meridian-L2/15707879642/d5254ec1c1426c648c4f78e1a227c6543ca9f40b51b403006972cae8679aba62",
+        "x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+        "gradient_sha256": "211d946ce439ba71869a4c5ab1035c892eefa1dcee1cea6c4873a8f056a6297c",
+        "energies_J": [
+          0.001432242999000542,
+          0.04245068751774759
+        ]
+      },
+      "canonical_gradient_at_original_field_sha256": "a2c3f6ec5ca22597e53c19190d3c99275342ba69004ffb234a74804f93a34cfe",
+      "joined_gradient_sha256": "356b9b31d2a5c123d7f1575d719d7775c686dc527ecf503b450826b3e4885421",
+      "actual_full_cartesian_new_directions": 24,
+      "canonical_dictionary_work_witnesses": 15,
+      "same_x_work": 2.083581865703323,
+      "constraint_and_strain_observables": {
+        "total_J": 0.043882930516748124,
+        "membrane_J": 0.0014322429990005492,
+        "bending_J": 0.042450687517747575,
+        "quadrature_mid_abs": 0.0009857700411460312,
+        "quadrature_exterior_abs": 0.005223376322138523,
+        "quadrature_interior_abs": 0.0045351697537666874,
+        "maximum_surface_abs": 0.005223376322138523,
+        "min_area_ratio": 0.9993168946302048
+      }
+    }
+  },
+  "completed_blocks": 556,
+  "max_six_jet_reconstruction_relative": 2.512302779006381e-10
+}
