@@ -1,0 +1,8 @@
+{
+  "source_commit": "15cddbfbd31712d51918e794bc3d32dc7860e64e",
+  "retained_current_manifest": "results/runs/47626063811/extension-1-H010-low30-nested-4035-radial-and-material-free-amplitude-response/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 14572,
+  "tracked_directory_before_bytes": 199087438,
+  "registry_sha256": "cfc120a3754413d0d5ad3e388a5f5d4f4c08804eb957b91ca1d0bf530b645972"
+}
