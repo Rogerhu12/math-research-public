@@ -1,0 +1,41 @@
+name: Enclose the strongest tangent loss in every spatial direction of each true material pair
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-bound-the-full-sphere-of-tangent-tests-on-the-two-new-material-grids.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  support:
+    strategy:
+      fail-fast: false
+      matrix:
+        layout: [original-labels-middle,new-material-middle]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: stronger-radius-held-changed-saddle-prices
+          run-id: 47652042171
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Check all spherical directions against real fixed endpoint data
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/c6a0ced741726ef4576a52a8a13ba8bb664a2c09/topics/visible-flex-new-mechanism/scripts/r940_bound_every_spatial_tangent_projection_between_two_oriented_material_points_by_one_strongly_concave_spherical_cap.py" -o certify.py
+          test "$(git hash-object certify.py)" = "ae45cabc363d097f68509b770caf883a93095cee"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy python-flint
+          python -u certify.py saved/${{ matrix.layout }}.npz output ${{ matrix.layout }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-spherical-tangent-loss-${{ matrix.layout }}
+          path: output
+          retention-days: 45
