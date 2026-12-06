@@ -4,8 +4,8 @@
 
 ## 同步与规则
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-06 00:58:32 UTC / 7cf5490f14c9aebd523f457d45b63b3df547a5b6**。
-私库最近实际终端 pull 为 **2026-12-06 00:58:32 UTC / 47a11b578429267a3bfcf84c420e252ec334bf1a**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-06 01:18:25 UTC / 768481fb72fd691eddb7d938f35803d20551e5c4**。
+私库最近实际终端 pull 为 **2026-12-06 01:18:25 UTC / 413283b81b8837604f83e02a50ff978e575ac94f**；QUEUE本会话/2026-12-02进行中。
 00:58实际pull的持久SHA于01:03逐项重核：根b9484a599d60e395cafa7258690df32bca330fc2／题54ea7190110fd3437ef032ea4d51363d401ac264／私f91824ac60d4bc6180e9920d249caacfde83f714未变。QUEUE **970c247b7df2390021eadec7bc5a9917145982a6**相对d4e仅BSD他题日期5→6；diff已读，本题仍本会话/2026-12-02进行中。QUEUE描述旧.03不覆盖本题.1。每pull含NFF比README，变更只读diff；禁force。
 native47566553512/J145819509814（47b0f87b/8ae463c0/2470ecfe）20:38起每20min有限320min，真实partial clone/pull、NFF即rebase推、两同步句记FETCH_HEAD；**01:58前接替**。无电脑/attach；根§8小UTF8 API＋授权Actions，数组仅工件，PAT未使用/存档。H<10KB/open<30KB/MD<100KB，ownlog≤5行。第七shared403于00:30:36恢复；若再发由root集中退避，原科学/native不停不重。
 [本次归档](notes/2026-12-06-handoff-before-the-complete-fourth-material-stage-and-the-first-whole-motion-tube.md)保原全量，前c771e2ab/a78ae97f及results/archive-20261205-2005/INDEX.md保更早态。三agent exact_jet_extension/cap_metric_completion/constructive_global_route持续；global维护GAPS。
