@@ -17,7 +17,7 @@ image=importlib.util.module_from_spec(spec);spec.loader.exec_module(image)
 pole=image.pole
 
 class DirectionBand(pole.PoleBand):
-    def configure(self,kl):
+    def configure(self,kl,orthogonal=False,angle_shift=0.):
         self.kl=kl;n=self.n
         phi=(np.arange(4*n)+.5)*np.pi/(4*n)
         qc=(np.arange(n)+.5)*np.pi/n
@@ -26,7 +26,10 @@ class DirectionBand(pole.PoleBand):
         self.Eq=(2/n)*(cos@np.cos(np.outer(j,qc)))-1/n
         self.Ep=(2/n)*(sin@np.sin(np.outer(j[1:],pp)))
         self.H=(2/len(phi))*np.cos(np.outer(np.arange(2,n+1),phi))
-        self.cos,self.sin=np.cos(phi),np.sin(phi)
+        self.material_cos=np.cos(phi)
+        orientation=phi+2*angle_shift*np.sin(phi)
+        sign=-1 if orthogonal else 1
+        self.cos,self.sin=sign*np.cos(orientation),sign*np.sin(orientation)
         self.mu=(1-self.cos)/2
         self.qtrue=pole.mid.periodic(self.lower["q"],phi)
         self.ptrue=pole.mid.periodic(self.lower["p"],phi)
@@ -77,7 +80,7 @@ def run(args):
     pars=np.array(json.loads(args.controls)) if args.controls else image.BASE
     obj,dat=image.field(lower,pars,args.n,args.nc,args.tail)
     obj.__class__=DirectionBand
-    obj.configure(.025)
+    obj.configure(.025,args.orthogonal,args.angle_shift)
     info=obj.solve();n=obj.n;e=obj.width;x=obj.x
     q=obj.Eq@x[:n];p=obj.Ep@x[n:e]
     d,b,s=obj.shapes(q,p);delta=d-obj.Dtrue;db=b-obj.Btrue
@@ -99,6 +102,8 @@ if __name__=="__main__":
     ap.add_argument("lower");ap.add_argument("output")
     ap.add_argument("--n",type=int,default=26);ap.add_argument("--nc",type=int,default=32)
     ap.add_argument("--tail",type=float,default=2.75);ap.add_argument("--controls")
+    ap.add_argument("--orthogonal",action="store_true")
+    ap.add_argument("--angle-shift",type=float,default=0.)
     ap.add_argument("--south",type=float,default=-.61647427)
     ap.add_argument("--witness",nargs=3,type=float,default=[2.0316201,.0000448,1.2651676])
     a=ap.parse_args();out=run(a)
