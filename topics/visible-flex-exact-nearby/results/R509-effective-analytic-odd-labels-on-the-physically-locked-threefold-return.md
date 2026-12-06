@@ -123,3 +123,27 @@ $$
 and the same bounds hold for $B$ with $p_i$. These are derivatives in the normalized angular coordinate. For an existing true label $H$ the final label is $A\circ H$. If $M_k$ bound $|H^{(k)}|$ on the real circle, its second and third derivatives cost $|A''|M_1^2+e^{p_o}M_2$ and $|A'''|M_1^3+3|A''|M_1M_2+e^{p_o}M_3$, respectively. The input formula uses the genuine initial clock and $B$.
 
 As a check of the calculation, using $r=.0006$ and all three error inputs $1.549\cdot10^{-9}$ gives $l>.00012017$ and both real lower multipliers $>.68485$. The [arithmetic receipt](../notes/2026-12-06-e68bc6c3-amplitude-locked-label-actual-strip-prices-receipt.json) records the two higher derivative bounds for these specified inputs. Evaluating the same inequalities at a measured material radius and residual still requires a fully covered physical transport.
+
+## Keeping the real mean and analytic nonconstant errors separate
+
+There is a stronger estimate on the same full rotated return. Use the true real zero-constant comparison at every Newton step instead of charging twice the strip error. Suppose $d-a$ has complex and real norms bounded by $C,C_R$, and the full defect has complex and real norms bounded by $E,E_R$. Initially one may take $E_R=\min(E,2C_R)$. Let $R$ denote the currently available strip width.
+
+For $i=0,1$ the value or derivative of the cohomological correction on width $R-\sigma$ costs at most
+$$
+ \tfrac12 C[A_i(\sigma)+A_i(2R-\sigma)].
+$$
+Indeed $\max(|\sin(nz)|,|\cos(nz)|)\le\cosh(n|\Im z|)$; in the paired Parseval proof this replaces $2e^{-n\sigma}$ by $e^{-n\sigma}+e^{-n(2R-\sigma)}$. The triangle inequality in the squared-sum space gives the stated cost. At an actual real argument the derivative fee is $b_R=A_1(R)C$. Denote the complex derivative fee by $b$. In the one-step proof the error before inverting the input shift is $a_*+R_*(u)$ with
+$$
+ \|R_*\|_{\rm strip}\le bE,\qquad \|R_*\|_{\mathbb R}\le b_RE_R .
+$$
+The genuine return has the target rotation, so $|a_*|\le b_R E_R$. Precomposing with the true real-preserving inverse thus gives the next *full* fees $bE+b_RE_R$ and $2b_RE_R$, but its next complex *nonconstant* fee is just $bE$ after subtracting $a_*$. The algorithm needs no numerical value for that constant. In particular it never charges the complex supremum twice when the actual real contribution is smaller.
+
+To price real higher derivatives directly, bound $|\zeta'|$ on the middle half-strip by $b_{1/2}$. Cauchy's inequalities at real arguments give $|\zeta''|\le 2b_{1/2}/R$ and $|\zeta'''|\le 8b_{1/2}/R^2$. Also $|d^{(j)}|\le j!\,C/R^j$ there for $1\le j\le3$, since $a$ is constant. Write $f=1+C/R$, $c_j=j! C/R^j$, and let $b_2,b_3$ be those two bounds for $\zeta$. Differentiating the two terms of $K$ on the real axis gives
+$$
+ |K'|\le b_R f,\quad
+ |K''|\le b_2f^2+b_Rc_2,\quad
+ |K'''|\le b_3f^3+3b_2fc_2+b_Rc_3 .
+$$
+Apply the real three-derivative chain rule at each finite step to both complete accumulated coordinate changes. Once the double-exponential remainder has started, its signed derivative products give a small complex derivative difference from one on its own surviving strip. One Cauchy estimate then charges its entire remaining second and third derivatives. Real derivative lower bounds use the real derivative losses, while the analytic launch radius always uses the larger complex losses.
+
+The four extra squared-sum estimates at $\sigma=1/2500,1/1250,1/625,1/312$ follow from the same finite-term and integral-tail method with $M=20/\sigma$; their [source](../notes/2026-12-06-e68bc6c3-amplitude-A1693-wide-cohomology-prices.mjs) and [short receipt](../notes/2026-12-06-e68bc6c3-amplitude-A1693-wide-cohomology-prices-receipt.json) price these larger losses. The [real/complex calculator](../notes/2026-12-06-e68bc6c3-amplitude-locked-label-real-complex-prices.mjs) also uses the four previously proved fine-loss prices. If $r=.0006$ and all three initial error bounds are $6\cdot10^{-9}$, it gives a surviving width $>.00006436$ and both real correction derivatives $>.89159$. At $r=.0012$ and error $2.5\cdot10^{-8}$ the corresponding values exceed $.00011682$ and $.91589$. At $r=.0006$ and $1.549\cdot10^{-9}$ they exceed $.00027769$ and $.98520$; the complete real correction second and third derivatives are then below $151.401$ and $1.102\cdot10^6$. These are sufficient input budgets. The [receipt](../notes/2026-12-06-e68bc6c3-amplitude-locked-label-real-complex-prices-receipt.json) distinguishes them from measured material-flow errors.

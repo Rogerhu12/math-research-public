@@ -1,0 +1,29 @@
+{
+  "target": "(-1114+3sqrt(3))/1693",
+  "head": [
+    {
+      "denominator": 2500,
+      "finiteTerms": 50000,
+      "normalizedValue": 1.6645574566990113,
+      "normalizedDerivative": 3.180349870510515
+    },
+    {
+      "denominator": 1250,
+      "finiteTerms": 25000,
+      "normalizedValue": 1.5417097530726134,
+      "normalizedDerivative": 1.7385777771216795
+    },
+    {
+      "denominator": 625,
+      "finiteTerms": 12500,
+      "normalizedValue": 1.6068121664636155,
+      "normalizedDerivative": 1.935079023852311
+    },
+    {
+      "denominator": 312,
+      "finiteTerms": 6240,
+      "normalizedValue": 2.1100002774201294,
+      "normalizedDerivative": 1.4135321721713847
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "localTime": [
+    -2.5,
+    -0.05
+  ],
+  "maxAbsSecondSignedMeanDerivative": 127.4834109076215,
+  "minAbsFirstSignedMeanDerivative": 0.19881816612400077,
+  "fullMetricWindow": 9.000000000000001e-7,
+  "meanCompensatedRadius": 4.473286237790017e-8,
+  "smallMetricWindowCompensatedRadius": 1.7401499674999998e-8,
+  "usePhysicalRadius": 4.4650000000000006e-8,
+  "positiveCurvatureLower": 0.9959940347836752,
+  "maxAbsCompensatingMetricParameter": 8.983329012732469e-7,
+  "initialScalarAndThreeMetricPrices": [
+    4.4650000000000006e-8,
+    2.8071375998856803e-7,
+    9.944545217094844e-7,
+    0.000009387578818305431
+  ],
+  "remainingFrozenReferenceEpsilon": 6.124211816945709e-7,
+  "normalizedEvenGateAtOutputSlope0848": 2.5216637516559996e-8,
+  "solePhysicalPhaseGateAtOutputSlope0848": 0.000005647623183999999
+}
