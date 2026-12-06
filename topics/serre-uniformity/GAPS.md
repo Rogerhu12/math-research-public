@@ -27,6 +27,8 @@ R1990 现已在原 $p\equiv1\pmod4$ 的准确环面扭商 $J_0(p)^{\chi_p}$ 内�
 
 ## 3. 非整点、变化导子与首层异常
 
+- **R2009：全部原曲线的无分母支撑判别式幂界**：[R2009](results/R2009-effective-discriminant-power-bound-for-all-original-curves-with-nontrivial-cartan-class-group.md)：任意原 $p>37,E/\mathbf Q$，只须原 Cartan 商域 $h_K>1$，即有绝对有效 $p\ll|\operatorname{disc}K|^{(1393/2)\varphi(\gcd(12,p+1))}\le C|\operatorname{disc}K|^{2786}$。取一个小非主 split 素，在五序同纤另取不同素，两个同类素只用指数一主关系；潜乘在 $q<p/4$ 自动排除，真两个虚 Frobenius 域都不同于 $K$，合成仍不含 $K$。根单位提升后取非零实迹范数降幂。覆盖任意原分子、分母和类数大小；类数一未付，变化判别式仍无上界。
+
 - **R2008：全部原曲线的二十七级迹与支撑幂界**：[R2008](results/R2008-original-level-twenty-seven-traces-and-support-discriminant-power-bound.md)：任意原 $p>37,J$，令 $U$ 为正 $j$ 赋值不被三除的素数积，$V$ 为负赋值不被二十七除的素数积，则 $p^2\le C(6D_2UV)^A$；$p\equiv1\bmod4$ 可改用原 $d$。真实三像为 $S_4/D_8$，异商用四循环，同商用迹正交补；未给真非零迹的固定 $X_{\rm ns}^+(27)$ 余支由 Faltings 支付，采用作者八个全 CM 点的完整计算则余支全空且常数有效。$p\equiv1\bmod3$ 时 $U=1$，二十七幂分母给变化 $d$ 幂下界。全部支撑仍属原曲线且可变化，不当绝对界。
 
 R1923 已排其准确共同正根号及真实导子窗内的非整点，并对二挠号为 $1$ 或 $\chi_{-4}$ 的全部原异常迫充分大 $p$ 时 $j$ 整。R1950–R1952 在准确三挠导子和局部型条件下进一步给完整高度界与首层排除。相关导子来自原曲线；没有独立的全曲线统一上界。
