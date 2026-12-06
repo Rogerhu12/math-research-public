@@ -1,0 +1,158 @@
+{
+  "cases": [
+    {
+      "h_mm": 0.1,
+      "degrees": [
+        0,
+        30,
+        45,
+        60,
+        90
+      ],
+      "run_id": 47565662588,
+      "job_id": 145816782352,
+      "source_commit": "df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed",
+      "archive_name": "q151-extension-47565662588-1-H010-five-measured-half-fields-original-source-and-material-midpoints",
+      "archive_id": 15961589755,
+      "archive_bytes": 216901225,
+      "archive_sha256": "498478e389e2bab9388ae868bbb5129838b590bb818f42df14b9a607e445a8c2",
+      "sources": {
+        "0": {
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/0/material_midpoint_responses.json",
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "bytes": 22065,
+          "sha256": "43d2be775c9e96f75b21ab41b3e97499f2b1532afbacb2dccc446fcc20107705"
+        },
+        "30": {
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/30/material_midpoint_responses.json",
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "bytes": 22001,
+          "sha256": "50facd7ad936447bf84b2ae000d56e5476d9fa81ca4f11942c190d95a278955a"
+        },
+        "45": {
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/45/material_midpoint_responses.json",
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "bytes": 21965,
+          "sha256": "b1034a8051ff278a4e1d2e05592e446b92dd324465b505f91e13d2d55dc919ba"
+        },
+        "60": {
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/60/material_midpoint_responses.json",
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "bytes": 21985,
+          "sha256": "e78cec029fe917d97c71d61e5c4f68eede90f63ebb7c3fb6a1b5f280ebd54a9d"
+        },
+        "90": {
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/90/material_midpoint_responses.json",
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "bytes": 22108,
+          "sha256": "d7e2cb58e8a34d5263350ad47fd966159882f9a9c9b6609d31d0cad0dcdedb88"
+        },
+        "identity": {
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/identity.json",
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "bytes": 7711,
+          "sha256": "a128e1615fd9835bb6eaf93a44054aa186d8a5665f0455bd85bc50e245c6e06f"
+        },
+        "projection": {
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/all_actual_unchanged_field_projections.json",
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "bytes": 30344,
+          "sha256": "38e6718318eb979242543cebb95d44790a70b9d6aa290f89ad234b0d739d742a"
+        },
+        "equator": {
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/midpoint_joint_equator.json",
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "bytes": 1401,
+          "sha256": "17e15fb65a07f20a6ecad3e4556278bc989f92b9e4fd1afa61aaa13dc3809df7"
+        },
+        "correction_0": {
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/0/correction/progress.json",
+          "bytes": 504,
+          "sha256": "429714d83cb01cc88f1f3d988f0deeefe6332664349f94763b2d4b9153885610"
+        },
+        "correction_30": {
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/30/correction/progress.json",
+          "bytes": 504,
+          "sha256": "d7affe2f24bd504fa5bc5ceab8861510940a2ee3e586650d408232cb53463236"
+        },
+        "correction_45": {
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/45/correction/progress.json",
+          "bytes": 504,
+          "sha256": "d04858160874dba63cb2158b8ecb9aa13dc942c16ca6d314416a79c9892f93a6"
+        },
+        "correction_60": {
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/60/correction/progress.json",
+          "bytes": 504,
+          "sha256": "896d845ac8224e01a28c36ad92c3e42caba776dbd1247f38d67a6091edda7588"
+        },
+        "correction_90": {
+          "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+          "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/90/correction/progress.json",
+          "bytes": 504,
+          "sha256": "982bfb36635cbb60e4fdf90829413e8bfb19d906a08954a6fd4cc82d664505ae"
+        }
+      }
+    },
+    {
+      "h_mm": 0.6,
+      "degrees": [
+        0
+      ],
+      "run_id": 47584571911,
+      "job_id": 145876525844,
+      "source_commit": "ac3e4b463056e566170bf967a5deaec2b17ed9b3",
+      "archive_name": "q151-extension-47584571911-1-H060-half0-saved-884-source-blocks-and-current-natural-border",
+      "archive_id": 15962137474,
+      "archive_bytes": 215820711,
+      "archive_sha256": "8095a7be412f88eceb5c38f91cc1beb33e2516150bffbfa80e7fd348c1591369",
+      "sources": {
+        "0": {
+          "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/output/H060_half0_material_midpoint_responses.json",
+          "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+          "bytes": 17844,
+          "sha256": "180f2fe19ad7e0dc47d36604694ee663202e00254cbbdd386e05c93b6ef02ad0"
+        },
+        "identity": {
+          "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/output/identity.json",
+          "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+          "bytes": 3419,
+          "sha256": "deb2213bf2cb49c505ecacb40903582e5db28c07cdfbd5ff635c1709939ff51e"
+        },
+        "projection": {
+          "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/output/starting_midpoint_source_projection.json",
+          "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+          "bytes": 11887,
+          "sha256": "e71b0eba31f58bb6e1f7fec237f9b8c66de09caaf323513c2f2b1c3204bf3d52"
+        },
+        "equator": {
+          "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/output/physical_equator_rows_at_material_midpoints.json",
+          "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+          "bytes": 1467,
+          "sha256": "07a16e7115011df4c750b7cee5fa07c10c7d6cae9aa6414f52d586efe132a65c"
+        },
+        "border": {
+          "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/output/natural_border/groups.json",
+          "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+          "bytes": 6479,
+          "sha256": "ec538c1fc039c8f8bf378a26bb25cd0356a4d7fe80c476b230c1c1fdae9c3ac2"
+        },
+        "two_h": {
+          "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/output/natural_border/two_thicknesses.json",
+          "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+          "bytes": 6840,
+          "sha256": "18a119b64de380f42d6dc520ed2784c6aa6c3af057f9055c46c0b2d200119028"
+        },
+        "correction_0": {
+          "ref": "cea1fb8c82d8a35aff9302d24620c7348f74b3bb",
+          "path": "results/runs/47584571911/extension-1-H060-half0-saved-884-source-blocks-and-current-natural-border/output/correction/progress.json",
+          "bytes": 504,
+          "sha256": "f431685da1d880965cc95d771e55fe0c64af518fc92bfaf7fe409afb1b78943c"
+        }
+      }
+    }
+  ]
+}

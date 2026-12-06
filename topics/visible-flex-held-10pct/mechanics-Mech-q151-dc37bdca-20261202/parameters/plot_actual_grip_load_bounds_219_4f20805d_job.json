@@ -1,0 +1,12 @@
+{
+  "name": "plot-actual-219-grip-load-bounds-and-outgoing-coverage",
+  "script": "plot_actual_grip_load_bounds_219_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--registration",
+    "parameters/plot_actual_grip_load_bounds_219_4f20805d.json",
+    "--sha256",
+    "67de3bc099dfd29866d9031e576d799da7ba8febded19a68c5e4bc9d6725cee5"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/Rogerhu12/math-research-public.git",
+  "maximum_objects": 8,
+  "transfer_timeout_seconds": 180,
+  "registry": {
+    "path": "results/source_receipts/archived_run_manifest_bodies_4f20805d.json",
+    "source_commit": "c9370b385086e7d737774efbeed88ab73cb0da73",
+    "bytes": 396295,
+    "git_blob": "98b756ad8dcf83bcfbc82c1e01bd96a769a3a25f"
+  },
+  "scope": "Read the existing catalog inside the runner; probe only already registered public ordinary text blobs in an isolated empty object store. Preserve all existing restoration behavior. No numerical integration or equilibrium."
+}

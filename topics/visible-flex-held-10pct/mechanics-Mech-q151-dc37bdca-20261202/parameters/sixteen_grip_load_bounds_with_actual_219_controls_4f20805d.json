@@ -1,0 +1,35 @@
+{
+  "schema": "q151-sixteen-measured-grip-prefixes-through-219-controls-v1",
+  "source_commit": "570e32930b9530a2a0a4ea8c3df0344b1326380f",
+  "previous_receipt": "results/source_receipts/sixteen_grip_load_bounds_with_actual_159_controls_4f20805d.json",
+  "ten_archive_readback": "results/source_receipts/ten_original_grip_prefixes_add_49_measured_load_controls_4f20805d.json",
+  "later_extensions": "results/source_receipts/contact_220_two_measured_compliant_load_extensions_4f20805d.json",
+  "later_fixed_free": "results/source_receipts/contact_H040_fixed_free_221_original_measured_load_extension_4f20805d.json",
+  "scope": "Maximum absolute signed opening load or drive moment recorded along each own natural-A trajectory, with the first measured maximizing node. A sampled magnitude bounds the entire-cycle maximum from below. Published independent held points and release branches do not enter this chronological load table.",
+  "inputs": {
+    "results/source_receipts/sixteen_grip_load_bounds_with_actual_159_controls_4f20805d.json": {
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 36190,
+      "sha256": "ed37c8b1bec6d0e3af1632b1b4330698f873eea19446de736609644e5bd21434",
+      "git_blob": "fb325ce5c460b8ec2b3fcc3e3ef2c58222804e66"
+    },
+    "results/source_receipts/ten_original_grip_prefixes_add_49_measured_load_controls_4f20805d.json": {
+      "ref": "9e2ad025a7e99bd1f685967bfb7e676922bbc622",
+      "bytes": 63235,
+      "sha256": "30d06dde3028abb864d50db42032e21809231c2a7b415c479e578351708124a1",
+      "git_blob": "c8f216a8c9de20c6092a5d69514f200d62ee2b94"
+    },
+    "results/source_receipts/contact_220_two_measured_compliant_load_extensions_4f20805d.json": {
+      "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+      "bytes": 23233,
+      "sha256": "8dc54d366821d5707ba2adda36b48b8ef6ace7cb2939b46e5f00f8bc99ff8faf",
+      "git_blob": "5bd9f5b82511e3b55c79ec958a6ff24fe6e38ac4"
+    },
+    "results/source_receipts/contact_H040_fixed_free_221_original_measured_load_extension_4f20805d.json": {
+      "ref": "304bab439e0e2997b9c1622cb20421cef28f4635",
+      "bytes": 7437,
+      "sha256": "f29f52eaa86871319800ca6fe39f0cc7d6e1f400d4e7b1bd2a19e85b1f3cf4a7",
+      "git_blob": "518248ba695f2369507b5c31729b8ad642c4ad0c"
+    }
+  }
+}

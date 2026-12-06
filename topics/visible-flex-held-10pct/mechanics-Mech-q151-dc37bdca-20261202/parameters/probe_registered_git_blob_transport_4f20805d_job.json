@@ -1,0 +1,14 @@
+{
+  "name": "probe-exact-registered-public-Git-blobs-without-donor-trees",
+  "script": "probe_registered_git_blob_transport_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/probe_registered_git_blob_transport_4f20805d.json",
+    "--sha256",
+    "a47b8f8d193ec08a2756f71595ecb023cac838bea598ef02ebea0e7ffde0da94",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

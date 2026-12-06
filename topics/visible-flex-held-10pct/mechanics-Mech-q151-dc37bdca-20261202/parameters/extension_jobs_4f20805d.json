@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "232: continue the two actual grip histories from their original #221 fields; read the completed unpublished M13 pair and M11 thinner-wall archives without recomputation; test the two neighboring thicknesses of the measured K81 30-degree local fold.",
+  "purpose": "233: continue the actual H020 fixed/free and compliant/free histories from their original #222 fields; publish 219 measured grip controls and six material-space half-amplitude checks; render actual coverage and probe registered public Git blob transport.",
   "jobs": [
     {
-      "name": "contact-H040-fixed-free-from-70-to-first-return",
-      "script": "contact_H040_fixed_free_H080_soft_sync_selected_material_from_221_4f20805d.py",
+      "name": "contact-H020-fixed-free-from-65-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_saved_material_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H040_fixed_free_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "2f2e39e52e968c85ba9a0b894c9959c499f57bbf50ebabdfa41022c9c35be2c0",
+        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,19 +25,19 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H040_fixed_free_221_actual_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_free_222_actual_first_return_4f20805d.json",
         "--resume-sha256",
-        "6db2c5ff6f04ea2feab7626835bc89d2302f7c857156cdd68d23419834668433"
+        "f2976e9b1c3273b724eabb577c90d2c3b50046c1c02892213d58d3a275e2a202"
       ]
     },
     {
-      "name": "contact-H080-soft-sync-from-signed-221-archive-to-first-return",
-      "script": "contact_H080_soft_sync_221_signed_archive_to_first_return_4f20805d.py",
+      "name": "contact-H020-soft-free-from-signed-222-archive-to-first-return",
+      "script": "contact_H020_free_H080_fixed_sync_signed_222_archive_to_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -53,59 +53,35 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H080_soft_sync_221_signed_archive_to_first_return_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free_222_signed_archive_to_first_return_4f20805d.json",
         "--resume-sha256",
-        "bc8b8f6fddef4ae841760f16767661da2bb3d09ca5c5e784ce82db0c0f5910ca"
+        "899b2fde44bf2cf4c68c88ea57aa930e2fe85757f61aa08f6d019ca71943675b"
       ]
     },
     {
-      "name": "a90-original-M13-pair-and-M11-thinner-wall-readback",
-      "script": "read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.py",
+      "name": "plot-actual-219-grip-load-bounds-and-outgoing-coverage",
+      "script": "plot_actual_grip_load_bounds_219_4f20805d.py",
       "args": [
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
         "--registration",
-        "parameters/read_a90_original_M13_pair_and_M11_thinner_wall_4f20805d.json",
+        "parameters/plot_actual_grip_load_bounds_219_4f20805d.json",
         "--sha256",
-        "bd521843989496f55a286fa75f46920935dee96630eef37f786f1043fc98b0c4"
+        "67de3bc099dfd29866d9031e576d799da7ba8febded19a68c5e4bc9d6725cee5"
       ]
     },
     {
-      "name": "a30-K81-first-local-fold-099-neighbor-wall",
-      "script": "fold_a30_K81_actual_neighbor_walls_from_first_local_center_4f20805d.py",
+      "name": "probe-exact-registered-public-Git-blobs-without-donor-trees",
+      "script": "probe_registered_git_blob_transport_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
+        "--registration",
+        "{task}/parameters/probe_registered_git_blob_transport_4f20805d.json",
+        "--sha256",
+        "a47b8f8d193ec08a2756f71595ecb023cac838bea598ef02ebea0e7ffde0da94",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a30_K81_actual_099_neighbor_wall_4f20805d.json",
-        "--request-sha",
-        "7cbc42b53fecec60253c964adb22ba7d62bfee3f75c772ef3e860219fc11d1f8",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "a30-K81-first-local-fold-101-neighbor-wall",
-      "script": "fold_a30_K81_actual_neighbor_walls_from_first_local_center_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a30_K81_actual_101_neighbor_wall_4f20805d.json",
-        "--request-sha",
-        "9053e198f4ccd5a21c2d47ab2e18a269f386293aef7aedec663edf2accf4e200",
-        "--minutes",
-        "265"
+        "{out}"
       ]
     }
   ]

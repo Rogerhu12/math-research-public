@@ -539,7 +539,7 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 前五场用标准几何复核FFT，十个RMS之差均≤6.10×10⁻¹⁴ mm，最优角差≤1.42×10⁻¹⁰°。[逐场位置与角度](notes/section11_measured_comparisons_4f20805d.md#受持位置与反力)
 
-**首圈载荷。** 16种工况的159个已核节点中，.8 mm固定指距、下极自由去55°给出最大每指开口力18.49338 N、最大上极矩与合矩.496371 N·m。最大下极矩.211425 N·m见于同厚固定指距、两极同步去50°。这些已测最大值是各自整圈峰值的下界。[159点数表](results/source_receipts/sixteen_grip_load_bounds_with_actual_159_controls_4f20805d.json) · [此前151点的截止角与载荷图](results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/grip_first_return_measured_151_load_bounds_and_coverage.png)
+**首圈载荷。** 16种工况共219个已核去程节点。最大每指开口力21.39242 N，见.8 mm固定指距、两极同步去75°；同支去60°给出最大下极矩.244302 N·m及最大合矩.518134 N·m。最大上极矩.496371 N·m在同厚固定指距、下极自由去55°。各值均为整圈相应峰值的下界。[219点数表](results/source_receipts/sixteen_grip_load_bounds_with_actual_219_controls_4f20805d.json) · [此前151点的截止角与载荷图](results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/grip_first_return_measured_151_load_bounds_and_coverage.png)
 
 **首圈返零。** .2 mm四种握法的i0与i144在手框架内材料RMS差1.641–1.696 mm，刚体配准后1.639–1.692 mm；下极片中心偏移.1213–.1668 mm，每指多11个活动节点。.4、.6、.8 mm共十二圈，手框架RMS最大1.327×10⁻⁶ mm，下极片中心位移最大7.93×10⁻⁷ mm，活动集相同。
 
@@ -677,7 +677,7 @@ K65/M9增广空间内，90°、.005 mm的局部幅反力极小仍为+7.53033 µN
 
 H150/.6五个F15半幅场从L2到L3，三项能量、幅反力、中面及内面峰的相邻差均<2%；60°、90°的外面及跨面峰仍差5.83%、6.55%。
 
-H150五个厚度的五方位半幅场均在两源驻定。材料空间加密后，.1 mm仅37/60项过2%，五角膜能差2.98%–11.64%、中面峰差9.30%–32.15%。.2 mm五角中面峰及.4 mm零度两面峰的原差超门；各加36个材料方向后，.2 mm全部五角及.4 mm零度的分面峰均过；.2 mm四个非零角的48项相邻响应全过。.6 mm的0°外面峰仍超门。.8 mm在原一级的0°外面、90°中面超门；同场再增36方向后这两角可分辨物量的相邻差均在2%内，近零约束量另列。[.8 mm新增36方向](notes/held_release_stability_and_material_space_checks_4f20805d.md#固定半幅增加材料方向) · [逐角两级数值、近零量与原件](notes/section11_sources_4f20805d.md#五个半幅截面的材料加密)
+H150五厚的25个半幅场均已在同场两源驻定。.1 mm由2985增至3009坐标时仅37/60项过2%，五角膜能差2.98%–11.64%、中面峰差9.30%–32.15%；再增36方向，五角的相邻60项全过。.2 mm五个角及.4、.6 mm的0°在这一级的分面峰均过；.2 mm四个非零角的48项、.6 mm零角的12项相邻响应全过。.8 mm原一级超门的0°外面、90°中面在新增36方向后均过，近零约束量按绝对差另列。[新增36方向的逐厚实测](notes/held_release_stability_and_material_space_checks_4f20805d.md#固定半幅增加材料方向) · [逐角两级数值、近零量与原件](notes/section11_sources_4f20805d.md#五个半幅截面的材料加密)
 
 **D150、0.6 mm。** 原L2/M5/F15的五支各25点，$C_0=7.422534$ mm。末态均接至独立零端.04330798 J，RMS<2.08×10⁻⁸ mm。0°升能；30°从满幅.04712176 J降至半幅.03368850 J，邻段幅反力+.20935→−.28803 N，自由低井至零端升能.00963299 J。45°、60°、90°随减幅降能；五个半幅场的两源60项均过，旧到联合材料空间仅49/60项过，0°和90°仍有应变峰差2.145%、2.438%。内部鞍垒待核。[五个半幅与相邻误差](notes/held_release_stability_and_material_space_checks_4f20805d.md#固定半幅增加材料方向) · [定幅能量](notes/section11_sources_4f20805d.md#定幅能量)
 
