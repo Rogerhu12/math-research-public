@@ -21,6 +21,8 @@ $$
 
 按 R2020，每个由 (2) 给出的复角色 $\chi$ 均有同一 $L(A/K,\chi,1)=0$，$K$ 是原 $p$ 次 Cartan 商域。证明也直接适用于任何已经有 $\mathrm h(J)\ge c p^2$ 的原族。单个孤立异常素数仅知高度线性下界时，(1) 仍容许第一层。
 
+这里 (2) 新给出的精确阶范围是 $2\le h\le p^\delta$。$h=1$ 时 [R2030](2026-12-07-the-true-half-order-neighbors-and-the-ordinary-logarithm.md) §3 的 (4)–(5) 已给 $\bar F_1=\bar w_0\ne0$，其 §2 已把参数标定到全球旋转群。因此阶 $N$ 在所有原 $J,K$ 上均出现。
+
 ## 一、真实整数关系和坐标
 
 [原六层 Tate 与无挠比较，§§1–5](2026-12-06-the-rational-level-six-cm-neighbors-and-an-all-curves-height-alternative.md) 给以下输入。解扭到 $A_0:s^2=t^3-1728$ 后，所有线的邻点在 $p$ 同约化，形式核无挠。故每个缺失的非平凡圆分分量所给的零次整数关系在实际点上等于零。令 $\sigma$ 是 $C$ 的生成元。取整权
