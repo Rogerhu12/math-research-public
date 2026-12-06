@@ -1,0 +1,36 @@
+name: Certify the continuous one-sided annulus and its true hard-component and material chord bounds
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-certify-actual-open-one-sided-conical-throat-with-all-phase-saddle-chords.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounds:
+    strategy:
+      fail-fast: false
+      matrix:
+        patch: [lower,upper,phase]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate one-sided true cone against the entire hard components
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ad69d9e8ae1bfbdd43b4e6684157b637d21a6443/topics/visible-flex-new-mechanism/scripts/r940_enclose_every_actual_hard_label_the_unraised_nonaxial_material_prices_and_the_endpoint_tangent_losses_for_integer_pose_certification.py" -o directed.py
+          test "$(git hash-object directed.py)" = "c16c14140f60ff2c62cb7477da47fb92f60a674c"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/3771508011b077037fd6f2dd4165239b5322ac3f/topics/visible-flex-new-mechanism/scripts/r940_certify_a_true_open_conical_side_collar_against_the_whole_initial_saddle_the_whole_static_lid_and_all_continuous_phase_chords.py" -o certify.py
+          test "$(git hash-object certify.py)" = "f9026e400136429c69a515600fe74a35f5174f55"
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint numpy
+          python -u certify.py ${{ matrix.patch }} output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: open-one-sided-true-cone-${{ matrix.patch }}
+          path: output
+          retention-days: 45
