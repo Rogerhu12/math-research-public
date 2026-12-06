@@ -1,0 +1,20 @@
+{
+  "name": "H010-a30-preserved-25-controls-in-own-complete-material-space",
+  "script": "amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_fixed30_preserved_fields_own_material_space_4f20805d.json",
+    "--plan-sha",
+    "a185687a32157d7428c8b967e811807c1f4ba72158d171c91944300c295c9386",
+    "--max-steps",
+    "80",
+    "--minutes",
+    "268"
+  ]
+}

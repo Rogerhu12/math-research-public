@@ -1,0 +1,197 @@
+{
+  "schema": "q151-original-pngs-preserved-in-five-actual-free-phase-histories-v1",
+  "run_id": 47600992866,
+  "job_id": 145931187404,
+  "publisher_commit": "f59266210e3bb2520874b718e7baa3539d743761",
+  "reader_commit": "dbd298dc41d2d578792275c73f1f95ddd4fd1dca",
+  "reader": "scripts/read_five_complete_fine_phase_original_plot_members_4f20805d.py",
+  "original_source_index": {
+    "path": "results/runs/47600992866/extension-1-read-five-complete-fine-phase-original-plot-members/output/original_five_fine_phase_plot_sources.json",
+    "bytes": 12077,
+    "sha256": "349034798fab7bb6b87bd309eeacee54b03b0358f838a51fac6181fdac20fbdf"
+  },
+  "run_manifest": {
+    "path": "results/runs/47600992866/extension-1-read-five-complete-fine-phase-original-plot-members/run.json",
+    "bytes": 3813,
+    "sha256": "8840b97e77d848de4713d98a024f9a7ff250f2d5fafa5062b3e7754323810ac0"
+  },
+  "actions_artifact": {
+    "id": 15968131369,
+    "bytes": 1777803,
+    "hash": "sha256:35e83d199cb5e67b8b25bed1cb6382ec0703be8787878f86226032f917d1cb2a",
+    "name": "q151-extension-47600992866-1-read-five-complete-fine-phase-original-plot-members"
+  },
+  "numpy_arrays": {
+    "file": "original_five_fine_phase_plot_members.npz",
+    "bytes": 1771542,
+    "sha256": "3fc9318a40e0b6fea94d8fadce4d202c079b7d7a20ddb8263491121e1d3207b5",
+    "dtype": "uint8",
+    "ndim": 1
+  },
+  "member_columns": [
+    "original_png",
+    "numpy_key",
+    "bytes",
+    "original_png_and_numpy_payload_sha256"
+  ],
+  "cases": [
+    {
+      "key": "H010",
+      "body": "H150",
+      "h_mm": 0.1,
+      "increment_degree": 2.5,
+      "actual_controls": 145,
+      "accepted_csv": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H010/original_phase_history.csv",
+      "accepted_csv_sha256": "c0e2ac3aa35e0b23d218e3f3def5a0ec314ac8e7d008291ae192469176a1d5f4",
+      "original_producer_artifact_id": 15950838890,
+      "plot_index_sha256": "40f6032b2e3e3ff9e11f9db9a9b0798b2493298c04bc89a622659e710915e699",
+      "members": [
+        [
+          "phase_history_figures/amplitude_vs_orientation.png",
+          "H010__amplitude_vs_orientation",
+          94285,
+          "a40bbab6d418dc665f1ab432a6c6a4de1b11904de99dcce10606c2300ae6d21d"
+        ],
+        [
+          "phase_history_figures/energies_vs_orientation.png",
+          "H010__energies_vs_orientation",
+          109957,
+          "754795bdce22088e0cd2aeb8cd68af100e51cd4b4524bb189e222b70b988b6e1"
+        ],
+        [
+          "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "H010__torque_and_strains_vs_orientation",
+          184567,
+          "e952d50af4477e8fc8863d472d119ee98089eb08b441ff421e876c60677b0895"
+        ]
+      ]
+    },
+    {
+      "key": "H020",
+      "body": "H150",
+      "h_mm": 0.2,
+      "increment_degree": 2.5,
+      "actual_controls": 145,
+      "accepted_csv": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/original_phase_history.csv",
+      "accepted_csv_sha256": "c4da974b91f4cf31f58232997485202623674514f4d18484076642129c1d2847",
+      "original_producer_artifact_id": 15963540848,
+      "plot_index_sha256": "277377ed7d79da13fc4bf5e46c8b8ab1abd664e9ffe5b2cb1186b6fc417c5e43",
+      "members": [
+        [
+          "phase_history_figures/amplitude_vs_orientation.png",
+          "H020__amplitude_vs_orientation",
+          94303,
+          "dbc59b30f9ffc9c87e74ca69d7cd0e63cd87da37dd0494f0a549ef6af055a972"
+        ],
+        [
+          "phase_history_figures/energies_vs_orientation.png",
+          "H020__energies_vs_orientation",
+          117362,
+          "4debe756c7d90322f98214c58ffa638b8f4266796204bdaf53159c3349a3bb86"
+        ],
+        [
+          "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "H020__torque_and_strains_vs_orientation",
+          186997,
+          "6d83f492b07a63efd393d127f9eaabe817823700b156a8e3264cfc0e21ba40d5"
+        ]
+      ]
+    },
+    {
+      "key": "H040",
+      "body": "H150",
+      "h_mm": 0.4,
+      "increment_degree": 2.5,
+      "actual_controls": 145,
+      "accepted_csv": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H040/original_phase_history.csv",
+      "accepted_csv_sha256": "f0480ac76756ea5bcf6f9ce1ebab2a4d1ba4c7f4ce4d90cb710eb22e88f5af87",
+      "original_producer_artifact_id": 15960373966,
+      "plot_index_sha256": "9b63a4bed4326e8072fcfaf3e94616cde517273bc1e039dfc6caf5a4a3e14b2c",
+      "members": [
+        [
+          "phase_history_figures/amplitude_vs_orientation.png",
+          "H040__amplitude_vs_orientation",
+          94203,
+          "0f97d0f283bd0a73964e72a3e60f7ab208cece46bd98037efdfca9f05938b857"
+        ],
+        [
+          "phase_history_figures/energies_vs_orientation.png",
+          "H040__energies_vs_orientation",
+          122897,
+          "e39f12e5fe69ec2d56b3c02c3f714d65d2a8190f4d8e40d1431a4a73a5d97226"
+        ],
+        [
+          "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "H040__torque_and_strains_vs_orientation",
+          186028,
+          "4f7becd31793938f7153671fe6aac067d4a3b29eac66211beadfe8344c380989"
+        ]
+      ]
+    },
+    {
+      "key": "H080",
+      "body": "H150",
+      "h_mm": 0.8,
+      "increment_degree": 2.5,
+      "actual_controls": 145,
+      "accepted_csv": "results/runs/47594197931/extension-1-H010-H080-actual-fine-history-tables-from-completed-short-read/output/H080/original_phase_history.csv",
+      "accepted_csv_sha256": "92cc100a572f8ffa4b4d2f69f676ccef7a9fcf1da6150dd5d089b3216739ae4b",
+      "original_producer_artifact_id": 15951937194,
+      "plot_index_sha256": "c8c46a73f42c6b3445bcaf262057d823bba3dae715c3076c2166a173fda50397",
+      "members": [
+        [
+          "phase_history_figures/amplitude_vs_orientation.png",
+          "H080__amplitude_vs_orientation",
+          94740,
+          "282236a857a8d6fa27b01966a604ab870c3e2c362add58c481616aad99250766"
+        ],
+        [
+          "phase_history_figures/energies_vs_orientation.png",
+          "H080__energies_vs_orientation",
+          122507,
+          "c03110172070b4aefe4b31b5141941a05084c2d83f4321768469a4ceeb516d34"
+        ],
+        [
+          "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "H080__torque_and_strains_vs_orientation",
+          180768,
+          "0a1207e0277df554cb314af806c4ff4efa1850578f493e00be04cf22e5895bf4"
+        ]
+      ]
+    },
+    {
+      "key": "D150",
+      "body": "D150",
+      "h_mm": 0.6,
+      "increment_degree": 2.5,
+      "actual_controls": 145,
+      "accepted_csv": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/D150/original_phase_history.csv",
+      "accepted_csv_sha256": "6e2b43e7915818d3321a6caa23b91d1a2ebc28c4d592efed937a472cf4f51005",
+      "original_producer_artifact_id": 15963621804,
+      "plot_index_sha256": "8eecb452aef6fe419988b80c34d3d3043ccb3a2a00b19c049d7cf959ba068b3f",
+      "members": [
+        [
+          "phase_history_figures/amplitude_vs_orientation.png",
+          "D150__amplitude_vs_orientation",
+          96144,
+          "fc1763d5ff9531b5504bbd155fe1218149ec3d63b8c5c33dfdfd0dc384b29469"
+        ],
+        [
+          "phase_history_figures/energies_vs_orientation.png",
+          "D150__energies_vs_orientation",
+          120478,
+          "669f882a6a62d554af6be93e16be155a747b053ab24d92c6ac3a82f68140e902"
+        ],
+        [
+          "phase_history_figures/torque_and_strains_vs_orientation.png",
+          "D150__torque_and_strains_vs_orientation",
+          187521,
+          "96233404e484937205b03e4757ffef9417deaaa0cc2fe83e13e3ced13627bda0"
+        ]
+      ]
+    }
+  ],
+  "original_png_count": 15,
+  "physics_recomputed": 0,
+  "figures_redrawn": 0
+}

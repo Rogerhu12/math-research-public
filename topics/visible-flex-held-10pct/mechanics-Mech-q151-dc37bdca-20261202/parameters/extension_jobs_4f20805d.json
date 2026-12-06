@@ -1,15 +1,59 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "239: refresh both repository rules in an independent workflow run whose completed rules job can be re-run on its own.",
+  "purpose": "240: recover the actual a45 M11 thinner-wall branch without recomputation; complete H010 fixed-zero and fixed-30 preserved curves in their own material space, reusing the exact natural origin and accepted half fields. Original 2 percent gates remain unchanged.",
   "jobs": [
     {
-      "name": "rules-refresh",
-      "script": "rules_pull_private_sparse_index_4f20805d.py",
+      "name": "read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks",
+      "script": "read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.py",
       "args": [
-        "--work",
-        "{grid}/rules-checkout",
+        "--registration",
+        "parameters/read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.json",
+        "--sha256",
+        "526ea2e1a57db836aea83c8f437555830600f25fb2b7b04e89d2fce528527628",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}/rules.json"
+        "{out}"
+      ]
+    },
+    {
+      "name": "H010-zero-angle-23-preserved-controls-with-original-natural-A-and-half",
+      "script": "amplitude_H010_H020_zero_angle_curves_from_own_saved_fields_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed0_preserved_fields_and_natural_A_own_material_space_4f20805d.json",
+        "--plan-sha",
+        "c7a577b8f77ec53325eafbc314d9589e8df6044715749c2a1fb6ade40931f468",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "80"
+      ]
+    },
+    {
+      "name": "H010-a30-preserved-25-controls-in-own-complete-material-space",
+      "script": "amplitude_H010_H020_registered_nonzero_curves_from_preserved_fields_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed30_preserved_fields_own_material_space_4f20805d.json",
+        "--plan-sha",
+        "a185687a32157d7428c8b967e811807c1f4ba72158d171c91944300c295c9386",
+        "--max-steps",
+        "80",
+        "--minutes",
+        "268"
       ]
     }
   ]

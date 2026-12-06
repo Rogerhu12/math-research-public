@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-zero-angle-23-preserved-controls-with-original-natural-A-and-half",
+      "script": "amplitude_H010_H020_zero_angle_curves_from_own_saved_fields_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/H010_fixed0_preserved_fields_and_natural_A_own_material_space_4f20805d.json",
+        "--plan-sha",
+        "c7a577b8f77ec53325eafbc314d9589e8df6044715749c2a1fb6ade40931f468",
+        "--minutes",
+        "268",
+        "--max-steps",
+        "80"
+      ]
+    }
+  ]
+}

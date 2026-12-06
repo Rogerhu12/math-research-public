@@ -1,0 +1,14 @@
+{
+  "name": "read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks",
+  "script": "read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.py",
+  "args": [
+    "--registration",
+    "parameters/read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d.json",
+    "--sha256",
+    "526ea2e1a57db836aea83c8f437555830600f25fb2b7b04e89d2fce528527628",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
