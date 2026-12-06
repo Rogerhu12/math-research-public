@@ -100,7 +100,7 @@ f(y)=\tfrac12(y^TQy)(1-|y|^2/r^2)_+^5,\qquad Q=THT^T,
 \[
 |\nabla f|
 \le r\|Q\|\sqrt u(1-u)^4\max(1-u,|1-6u|)
-<\frac{3r}{16}\|H\|.                                    \tag{6}
+\le\frac{3r}{16}\|H\|.                                    \tag{6}
 \]
 
 这里3/16无需采样：
