@@ -1,0 +1,27 @@
+{
+  "cases": {
+    "10": {
+      "phase": 0.1,
+      "hard": "retained/d180-phase6-negative-belt.npz",
+      "loads": "loads10",
+      "artifact": 16008471553,
+      "sha256": "c4751e0153876ffb482f524f9857150caa86c0eec4803456845e040c46b042e2"
+    },
+    "025": {
+      "phase": 0.025,
+      "hard": "retained/d180-phase5-negative-belt.npz",
+      "loads": "loads025",
+      "artifact": 16007893919,
+      "sha256": "59cfbb953e1c0165c86489d8a1cde1655be7294150d0702735d8425382f871b4"
+    }
+  },
+  "new_control_amplitudes": [
+    0.004,
+    0.02
+  ],
+  "source_roles": {
+    "hard_mother": "Same 2048 x 360 trajectory, replayed only to retain RK4 stages and checked against saved final state.",
+    "objective": "Saved full-cap condensed three-trace first variation, with and without focal penalties; not a continuous equilibrium stress.",
+    "controls": "New planar-even and transverse-odd waist fields with four fixed material marks, using a six-variable chord correction."
+  }
+}
