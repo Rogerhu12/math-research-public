@@ -1,0 +1,31 @@
+{
+  "source_git_blob": "893cb5142ea26cb5f2d60ce9dbb93d0aac23ee04",
+  "scope": "New actual core input, with height yaw before R-parallel offset and reconstructed circular fans; no reuse of physical-twist candidate fields.",
+  "height": 1.2,
+  "radius": 0.4651,
+  "parent": {
+    "id": 15986006914,
+    "sha256": "76ac376f85e0c2caeeb10b2e3f3571d725c2eaafa53c0e73fcab4a0f2b94ee96",
+    "members": [
+      "smaller-geometry.json",
+      "smaller-clock-5-0-work.npz"
+    ]
+  },
+  "parent_source_git_blob": "1e3245b73bbf2b97dcc372c063e1a87967913c8e",
+  "interpretation": "Only the unchanged actual quarter image is restored. The new original inward third jets are computed once at new work labels, and each actual new core is offset using its own normal jets.",
+  "yaw_amplitudes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.2,
+    1.6,
+    2.4
+  ],
+  "radial": 33,
+  "angles": 149,
+  "fan": 25,
+  "held_radial": 67,
+  "held_angles": 313,
+  "held_fan": 49
+}
