@@ -105,3 +105,28 @@ Partial artifact **16015066953**, **101854836 bytes**, SHA-256
 It includes the complete initial-state and boundary cotangents, passed lift/boundary checks and both completed full cap/belt fields. The source run has conclusion **failure**, as required by the unpassed binormal derivative gate; successful earlier scientific outputs survive in that artifact.
 
 The complete parsed partial transcript is in [the machine record](../computations/20261206-complete-physical-cap-to-nonplanar-waist-partial.json). This is an exact algebraic boundary derivative with numerical validations and a specifically recorded failed later gate. It does not supply a complete closed isometric family, an all-phase tube certificate for a new completed surface, or the missing caps of the separate annulus construction.
+
+
+## Follow-up: the concrete nonplanar difference failure is resolved without changing its threshold
+
+Unique follow-up run **47716456095**, job **146293754395**, succeeds in **73.491066 seconds**. It uses the retained complete boundary and initial-state cotangents; it repeats zero old adjoint computations, zero baseline belt replays and zero previously completed positive-amplitude fields. The original run 47714702695 retains its failure status.
+
+Two independently implemented maps now agree before any finite objective difference: the general nonplanar Frenet/chord-correction forward tangent paired with the retained initial-state load, and the earlier reverse raw-tangent gradient. Their relative discrepancies are **\(4.45\,10^{-12}\)** for the binormal control and **\(2.92\,10^{-13}\)** for the combined control. Thus the nonplanar curvature, torsion, normalization and six-chord derivative are checked at the actual nonplanar initial state.
+
+The actual whole-cap difference, with its actual waist, full belt and both harmonic fields recomputed on either side, gives:
+
+| Central-difference amplitude | Binormal relative error | Combined relative error |
+|---:|---:|---:|
+| \(3\,10^{-5}\) | .013966727 | .013921582 |
+| \(10^{-5}\) | .003167032 | .003169628 |
+| \(3\,10^{-6}\) | .000003071 | .000013941 |
+| \(10^{-6}\) | .000030205 | .000003797 |
+| \(3\,10^{-7}\) | .000250792 | .000141397 |
+
+Both directions pass the unchanged original **.0008** relative gate at \(3\,10^{-6}\) and \(10^{-6}\); they also remain below it at the smallest tested amplitude, where cancellation has begun to increase error. The independently checked curve and actual terminal-belt pairings locate the coarse-step discrepancy in the complete objective difference. This establishes a usable scale window. It does not by itself identify a unique analytic cause, such as a specific spectral active-set crossing.
+
+The binormal predicted derivative is **−.0003539318681174894** and the combined predicted derivative is **−.0003538307980833974**. At \(3\,10^{-6}\), the directly recomputed actual derivatives are respectively **−.0003539307810633277** and **−.0003538357308206944**. The four-chord roots remain at at most \(3.56\,10^{-15}\) residual.
+
+Source commit **abee5686d63a14b23e2825a0bca62cd3223f8e63**, blob **a84148d29e8e42ba9f73cd977157f058ccb5755c**: [the scale-separated actual diagnosis](../scripts/r940_locate_the_actual_nonplanar_waist_derivative_error_between_curve_belt_and_entire_cap.py). Workflow commit **613b4e455bef6f4ddbe65a3d115a2ae9d9e796b0**, unique input **8516761d125165258d60caa7c0e439e8936055e2**. Artifact **16015820867**, **5320653 bytes**, SHA-256 **a5dc0ad55f14b547ab5e737efbaf2c6be3670f15db0ca00f1c90ecd011d6a796**. Source SHA-256 **2f2847014152d7a21be523fd3fe6f80eecb157b58018cd8023a370fa6372e4e6**.
+
+The full five-scale curve/belt/cap transcript is in [the follow-up machine record](../computations/20261206-nonplanar-entire-cap-adjoint-scale-diagnostic-summary.json). The former failed gate is no longer an unresolved implementation issue. The two previously tested finite normal moves still worsen the actual cap; passing this infinitesimal derivative check does not retroactively accept those moves. The next scientific question is the joint finite correction of the moving hard data and the whole cap.
