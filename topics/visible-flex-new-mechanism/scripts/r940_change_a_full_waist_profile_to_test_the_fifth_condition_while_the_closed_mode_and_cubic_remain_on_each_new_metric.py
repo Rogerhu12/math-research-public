@@ -34,7 +34,8 @@ def make(tau,aspect,mu,eps):
 
 def fifth(o,cells,rule,out,number):
     fixed=high.FixedFields(o)
-    cuts,borders=high.material_partition(o,cells)
+    cuts,borders=(o.material_partition(cells) if hasattr(o,'material_partition')
+                  else high.material_partition(o,cells))
     B=base.Basis(cuts,borders,5)
     q,w=base.samples(cuts,6);geom=base.grid(o,q)
     az=2*np.pi*np.arange(48)/48
