@@ -12,6 +12,8 @@ $$
  V_g(x)=\frac{a_*}2\langle C_g(x-Q)_+^2\rangle+
  \frac{b(0)}6\langle(x-Q)_+^3\rangle .                       \tag{1}
 $$
+The integrals already end at the earlier circle $a_y=.403$, at distance $<.238035$ from the seam. A supremum error $\epsilon_+$ in the collar primitive, clamped below by $m$, costs $<.220644\epsilon_+$ in the entire threshold curve. The frozen negative body supplies its target as two positive volume terms and a subtracted $b^2$ term in (5), with corresponding cost $<.669\epsilon_-$.
+
 Replacing $C_g$ on the right by $C_*$ defines one fixed scalar target $V_*$. Then $V_g=V_*$ on $[m,M]$ if and only if $C_g=C_*$ on the whole material circle. The same genuine positive disks have strictly increasing $q(y,\cdot)$ between the two reflection axes at every strict interior radius. Thus the angular sublevel in either integral is a single initial interval on the symmetry quadrant, and its endpoint decreases weakly toward the pole.
 
 On the fixed genuine metric, increasing a comparison primitive at every point decreases its volume expression at every threshold. If a trial obeys $q_{\rm tr}\ge m$ and $|q_{\rm tr}-q|\le\epsilon$ on $[0,l]$, its volume expression differs from $V_g$ in supremum norm on all of $[m,M]$ by at most $2.183\epsilon$. Replacing a trial by its pointwise maximum with $m$ preserves that error bound. The assertion concerns the entire threshold curve with one trial.
@@ -26,7 +28,7 @@ R407 gives $\|(Q-Q_{384})''\|_\infty<.020582$ for weak derivatives. By reflectio
 $$
  Q'(\theta)\ge .168047047860\sin(2\theta),\qquad 0\le\theta\le\pi/2.      \tag{2}
 $$
-In particular $Q$ is one-to-one on the closed quadrant. Its inverse obeys
+The exact odd-index endpoint sum $-a_*^2\sum_{j\ {\rm odd}} b_j/j$ for $Q_{384}$, the root-radius bracket of R422, and the full R407 oscillation error $.00000001823609$ give $.215333425580<M-m<.215333462055$. In particular $Q$ is one-to-one on the closed quadrant. Its inverse obeys
 $|\theta_2-\theta_1|\le\pi\sqrt{|Q(\theta_2)-Q(\theta_1)|}/(2\sqrt{.168})$, by integrating (2) and using $\int_\theta^{\theta+d}\sin(2r)\,dr\ge\sin^2d$ for $0\le\theta\le\theta+d\le\pi/2$.
 
 For fixed $0<h<\pi/2$ compare $q(y,\theta+h)$ and $q(y,\theta-h)$ on $0\le\theta\le\pi/2$. Both are genuine rotated solutions of the same radial metric. Their difference vanishes on the two sides by material reflection and half-periodicity and has common pole limit zero. Its rim difference is strictly positive in the open quadrant because $\cos(2(\theta-h))-\cos(2(\theta+h))=2\sin(2\theta)\sin(2h)>0$ and (2) orders the folded angles. As in the genuine sector comparison of [R410](R410-actual-nonumbilic-pole-and-fixed-complete-mixed-curvature-controls.md), the difference solves a homogeneous locally strictly elliptic equation without a zeroth-order term in the strict interior. A negative minimum would be attained inside, contradicting the minimum principle. The strict boundary difference and the strong principle now give positivity throughout the open quadrant. Any two distinct quadrant angles are the pair $\theta-h,\theta+h$ for admissible midpoint and half-distance. This proves strict angular increase at each strict radius, including comparisons with an endpoint. Interior $q_y=aA>0$ gives the asserted nesting in $y$.
@@ -74,3 +76,61 @@ $$
  \int_0^l(K+b^2)\,dy=b(0)-b(l)<5.5 .
 $$
 The common scalar error gain is bounded above by $1.31(1.568)+5.5(.216149)^2/2<2.182561073053$. Positivity of both weights proves the stated pointwise ordering for lower and upper trial primitives after clipping to $m$. Changing the metric also changes these weights. Establishing $V_g=V_*$ for an actual permitted metric remains necessary for the complete seam.
+
+## Localization to the expanding-radius collar
+
+On the **same** selected R422 metric, the rotational disk has circular curvature $\sqrt{1-v^2}/a$ and radial curvature $aK/\sqrt{1-v^2}$. Normalize its true primitive to $m$ at the rim. Since $Q\ge m$, the R399 primitive comparison gives, simultaneously at every material angle,
+$$
+ q(y,\theta)\ge m+\int_{v(y)}^{v(0)}\frac{a(v)\,dv}{\sqrt{1-v^2}}.
+$$
+This comparison uses the regular pole and the constant-input disk of the identical metric. While $v>0$, $a(v)\ge a_*>1.1498$. R422 gives $v(0)>.56709$. At the unique $y_c$ where $v=.403$, the integral exceeds $.21634805$ by integrating the first six positive binomial terms of $(1-v^2)^{-1/2}$ on $[.403,.56709]$. As $M-m<.216149$, no integrand in (1) or (4) is supported beyond $y_c$. R427 gives $K>2.494$ on $[.18,.43]$. If $y_c>.18$, then $a\ge1.14$ until that crossing, so $y_c<.18+(.568-.403)/(2.494\cdot1.14)<.239$. The same bound trivially holds if the crossing is earlier.
+
+On this shorter interval, $\int a^2K\,dy<1.31(.568-.403)$ and $\int(K+b^2)\,dy=b(0)-.403/a(y_c)<.5-.403/1.31$. Thus if a trial is clamped below by $m$ its uniform error $\epsilon$ on the true collar $0\le y\le y_c$ costs at most
+$$
+ \left[1.31(.568-.403)+\tfrac12(.216149)^2(.5-.403/1.31)\right]\epsilon
+ <.220644\epsilon
+$$
+in the entire curve (1) evaluated only through $y_c$. The [rational arithmetic](../notes/2026-12-06-e68bc6c3-matching-threshold/collar.mjs) and its [receipt](../notes/2026-12-06-e68bc6c3-matching-threshold/collar.json) check the strict numbers. The restricted field in this formula is the interior of the genuine full-cap solution; its values can depend on the rest of the metric.
+
+## A common radial coordinate for the positive volume weights
+
+Set $\sigma=-b$, $\sigma_0=-b(0)$, $r=a^2$ and $\mu=rK/(K+\sigma^2)$. Then $\sigma_y=K+\sigma^2>0$ throughout the open disk, with common range $[\sigma_0,\infty)$, and
+$$
+ \mu=r+\frac{\sigma}2r_\sigma,\qquad
+ \sigma^2r(\sigma)=\int_0^\sigma 2z\mu(z)\,dz .
+$$
+In particular $\int_{\sigma_0}^0(-2z)\mu(z)\,dz=v(0)^2$ and $\int_0^\infty2z\mu(z)\,dz=1$, since $\sigma^2r=v^2$. Away from zero, $0<\mu<r$. The second positive volume measure in (1) is exactly $d\sigma$, while the first is $\mu\,d\sigma$. The cutoff $\sigma=-.307$ is common to all R422 metrics: there $v=.307a<.403$, so the previous localization applies. Thus the entire response can be measured using
+$$
+ V_g(x)=\int_{\sigma_0}^{-.307}
+ \left[\mu(\sigma)\langle(x-q)_+\rangle+\tfrac16\langle(x-q)_+^3\rangle\right]\,d\sigma .
+$$
+In particular, in these variables all direct weight dependence occurs in one positive scalar density on a common interval strictly before the maximum of $a$. Modifying a later density can still change the true potential on this interval.
+
+
+On the actual active interval $v\ge .403$, let $\rho=dy/(a^2d\sigma)=(r-\mu)/(\sigma^2r^2)$. The complete interior Codazzi flow in this common coordinate reads
+$
+ r_\sigma=2(\mu-r)/\sigma,\qquad
+ q_\sigma=(\mu+\rho q_\theta^2)/P,\qquad
+ P_\sigma=\rho q_{\theta\theta}-\sigma q_\sigma .
+$
+At fixed $(r,q,P)$ each right side is affine in the scalar control $\mu$. The coefficient of $\mu$ in $q_\sigma$ is $(1-q_\theta^2/(\sigma^2r^2))/P$. The angular-translate comparison in the [R471 supplement](../notes/2026-12-06-e68bc6c3-matching-full-sides/interior-latitude-prices.md) gives $|q_\theta|\le.237$. Here $|\sigma|r=va>.403(1.14)$ at strict earlier radii, and $P<1.31(7.27)$. Thus that coefficient exceeds $.0769$ throughout the true active collar. This is an instantaneous coefficient of the full system; the state and $r$ also evolve when its control is changed.
+
+## The very same target from the actual negative body
+
+Use arclength $s$ from the frozen negative waist to its true root, continuing in the inward direction of the positive cap. Orient the negative tensor by $C_->0$ and normalize its Codazzi primitive $q_-$ at the root to $Q_*$. The inward mixed entry supplies $\partial_\theta q_-=a^2B$ in this orientation, since R407 prescribes the opposite, outward entry on the positive disk. Formula (3) uses only Gauss and Codazzi and holds along the same smooth strict negative band even though $K<0$. R392/R395 give $a(0)=1$, $v(0)=0$ at the waist, $a\le a_*<1.15$, and the actual negative shape bound $H_-=6.866$. The waist mixed row vanishes identically, so $q_-$ has one value $q_w$ there. Reflection makes its mixed row zero on the whole axis $\theta=\pi/2$. Thus along that meridian $A=K/C_-<0$ and
+$$
+ q_w-M\ \ge\ H_-^{-1}\int_{\rm neg}a|K|\,ds
+   =v_*/H_->.0825,\qquad v_*=a_s\big|_{\rm root}>.567 .
+$$
+By $|\partial_sq_-|\le1.15 H_-$ all thresholds already vanish on $0\le s\le .01$. Throughout the band $q_-\ge m$. Indeed the angular minimum is Lipschitz in $s$. Its derivative almost everywhere is $\partial_s q_-$ at an angular minimizer (use compactness of the minimizing circle and the two one-sided difference quotients). At each minimizer $q_\theta=0$, hence $\partial_s q_-=aK/C_-<0$ on every strict negative radius. The minimum therefore decreases to $m$ at the root.
+
+With $u_\pm=(x-q_\pm)_+$, the comprehensive target equality is the following **positive volume comparison** for every $m\le x\le M$:
+$$
+ \int_{\rm neg}a^2|K|\langle u_-\rangle\,ds+
+ \frac16\int_{\rm neg}|K|\langle u_-^3\rangle\,ds
+ =
+ V_g(x)+\frac16\int_{\rm neg}b^2\langle u_-^3\rangle\,ds .        \tag{5}
+$$
+Specifically $V_*$ always equals the left side minus the last term. To see this, use $H(u)=(x-u)_+^2/2$, $J(u)=-(x-u)_+^3/6$ in (3) and integrate from the waist toward the root. The initial term vanishes by the axial estimate. The final term is exactly $V_*$ by the common radius, slope, primitive and positive-orientation donor row at the seam. Strict bands exhaust the endpoints, where all fields used in the boundary expression have their established continuous traces. Identity (1) and injectivity of the threshold transform prove the assertion for an actual positive cap.
+
+A trial for the negative primitive, clamped below by $m$ and within $\epsilon_-$ in supremum norm, prices its whole contribution by less than $.669\epsilon_-$. In fact $\int a^2|K|\le a_*v_*<1.15(.568)$ and $\int|K|\le v_*<.568$ since $a\ge1$. Also $b'=|K|-b^2$ and $b(0)=0$ on the negative side, whence $\int(|K|+b^2)<2(.568)-.567/1.15$. Both positive parts are bounded by $M-m<.216149$, giving a gain below $1.15(.568)+(.216149)^2[2(.568)-.567/1.15]/2<.669$. Combined with the positive collar price this controls the entire defect in (5) by $.669\epsilon_-+.220644\epsilon_+$ when comparing trial fields on the true two intrinsic metrics. All terms of (5) use only the genuine primitives and intrinsic scalar weights; searching for a positive metric attaining every equality remains open.

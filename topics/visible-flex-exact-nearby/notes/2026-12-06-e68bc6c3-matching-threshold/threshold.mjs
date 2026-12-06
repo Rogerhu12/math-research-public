@@ -7,6 +7,17 @@ function certify(input) {
   assert.equal(d,2n**52n);
   assert.equal(input.mixedNumerators.length,384);
   assert(input.mixedNumerators.every(Number.isSafeInteger));
+  function gcd(x,y){while(y){[x,y]=[y,x%y];}return x;}
+  let common=1n;
+  for(let j=1n;j<=383n;j+=2n)common=common/gcd(common,j)*j;
+  let angular=0n;
+  for(let j=1;j<=383;j+=2)angular-=BigInt(input.mixedNumerators[j-1])*(common/BigInt(j));
+  const radiusUnit=10n**14n, lowerRadius=114981193481480n, upperRadius=114981193481483n;
+  const widthDen=common*d*radiusUnit**2n;
+  const widthScale=10n**14n, oscPaid=1823609n;
+  const widthLow=angular*lowerRadius**2n*widthScale/widthDen-oscPaid;
+  const widthHigh=(angular*upperRadius**2n*widthScale+widthDen-1n)/widthDen+oscPaid;
+  assert(widthLow>21533342558000n&&widthHigh<21533346205500n);
   const coeffs=Array(384).fill(0n);
   for(let j=1;j<=384;j++) {
     const b=BigInt(input.mixedNumerators[j-1]);
@@ -54,7 +65,7 @@ function certify(input) {
   const volumePrice=131n*1568n*2n*10n**12n+216149n**2n*55n*10000n;
   const volumeDenominator=2n*10n**17n;
   assert(volumePrice*1000n<2183n*volumeDenominator);
-  return {nodes:n+1,minimumNode:at,mixedRatioLower:String(lowerNumerator*scale/denominator),
+  return {primitiveWidthScaled14:[String(widthLow),String(widthHigh)],nodes:n+1,minimumNode:at,mixedRatioLower:String(lowerNumerator*scale/denominator),
     truePrimitiveSlopeRatioLower:String(trueLower*scale/trueDenominator),
     volumeErrorGainUpper:String((volumePrice*scale+volumeDenominator-1n)/volumeDenominator),scale:String(scale)};
 }

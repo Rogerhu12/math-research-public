@@ -1,0 +1,11 @@
+{
+  "rotationGainLower": "216348050409",
+  "thresholdClearanceLower": "199050409",
+  "collarLengthUpper": "238034018487",
+  "volumeGainUpper": "220643716921",
+  "negativeVolumeGainUpper": "668219589789",
+  "instantaneousControlLower": "77058325914",
+  "waistClearanceLower": "82580833090",
+  "waistDriftUpper": "78959000000",
+  "scale": "1000000000000"
+}
