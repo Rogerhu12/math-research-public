@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "9eaaf51ed757fe482b15793fcf7ee38ba1598e7777b833f2671f93974387e51e",
+  "kind": "ValueError",
+  "reason": "Different original H010 natural matrix, physical chart or source rules"
+}
