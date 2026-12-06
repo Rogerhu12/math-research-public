@@ -260,7 +260,7 @@ def read(A,budget,t,cfg,dense):
     L=np.linalg.inv(np.linalg.cholesky(G0));rel=L@G@L.swapaxes(1,2);e=np.linalg.eigvalsh(rel)
     det=np.linalg.det(rel);inv_err=np.max(abs(chk-mapped))
     mark=sites(A,marked,t)[0];marker_err=np.max(abs(mapped[-len(mark):]-mark))
-    j=int(np.unravel_index(np.argmax(abs(e-1)),e.shape)[0])
+    peak_index=int(np.unravel_index(np.argmax(abs(e-1)),e.shape)[0])
     ids=np.unique(np.r_[np.linspace(0,len(s)-6,18,dtype=int),np.arange(len(s)-5,len(s))])
     def replay(s1,u1):
         y,_=A.to(s1,u1,0.)
@@ -275,8 +275,8 @@ def read(A,budget,t,cfg,dense):
         errors.append(float(np.max(np.linalg.norm(fd-Tt[ids,:,j],axis=1)/(1+np.linalg.norm(Tt[ids,:,j],axis=1)))))
     result=dict(t=t,points=len(s),true_tangent_fd=errors,density_det_relative=float(np.max(abs(det-1))),peak=float(np.max(abs(e-1))),
                 full_spectrum=[float(e.min()),float(e.max())],inverse_error=float(inv_err),marker_error=float(marker_err),
-                variational_area_error=float(np.max(abs(np.linalg.det(dK)-1))),sector=int(np.searchsorted(A.edge,s[j])-1),
-                peak_material=[s[j],uu[j]],cutoff_room=A.vmin,curve_mass=A.M,
+                variational_area_error=float(np.max(abs(np.linalg.det(dK)-1))),sector=int(np.searchsorted(A.edge,s[peak_index])-1),
+                peak_material=[s[peak_index],uu[peak_index]],cutoff_room=A.vmin,curve_mass=A.M,
                 phase_C=A.c,geometry_at_original_witnesses=float(np.max(abs(X[-5:]-A.position(*marked,t)[0]))))
     return result,dict(source_s=s,source_u=uu,registered_s=z,registered_u=phi,flow_jac=dK,
                        material_jac=Jreg,reference=P0,world=X,reference_tangent=T0,world_tangent=Tt,relative_eigen=e)
