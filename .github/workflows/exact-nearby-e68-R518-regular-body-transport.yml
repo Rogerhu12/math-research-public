@@ -28,6 +28,7 @@ jobs:
             topics/visible-flex-exact-nearby/README.md
             /topics/visible-flex-exact-nearby/notes/*e68bc6c3-*.mjs
             /topics/visible-flex-exact-nearby/notes/*e68bc6c3-*.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-amplitude-locked-midpoint-phase.py
             /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
       - name: Verify current rules and physical inputs
         shell: bash
