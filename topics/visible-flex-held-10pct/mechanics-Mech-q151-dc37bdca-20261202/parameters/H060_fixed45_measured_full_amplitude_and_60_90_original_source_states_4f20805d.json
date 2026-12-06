@@ -1,0 +1,87 @@
+{
+  "sources": {
+    "manifest": {
+      "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+      "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/run.json",
+      "bytes": 2684,
+      "sha256": "cf46c4382fd00ae7c632686896a1de316b86db4be2e7fd954d3708f3b4c96c6c"
+    },
+    "overview": {
+      "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+      "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/actual_H060_three_full_amplitude_inventory.json",
+      "bytes": 764,
+      "sha256": "536b051c3d0efdd7cf9a982263771d4bdad90ff8b51c996c43340fc00e3f0fd1"
+    },
+    "index": {
+      "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+      "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/actual_full_amplitude_sources_and_saved_fields.json",
+      "bytes": 38961,
+      "sha256": "344bd012a8dd26b471d16b1b1f0e5678915d264f50c093cc25d7d3187c5a8d80"
+    },
+    "summary": {
+      "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+      "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/measured_selected_fixed_control_peaks.json",
+      "bytes": 4896,
+      "sha256": "66ba4f2b104bc0e9e599885ce1bdec2d4e6c58f7f48472aa87eb0e6036f6f83d"
+    },
+    "members": {
+      "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+      "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/original_signed_archive_members.json",
+      "bytes": 38162,
+      "sha256": "f85a3ab59b478e587cb732605ec820c4c370f3ea1c07607ef229045190bc5bce"
+    },
+    "fine": {
+      "ref": "18b01f17fa448aa4d69bd0d1a4b12290fbd85627",
+      "path": "results/runs/47664098992/extension-1-read-H060-three-full-amplitude-material-fields-and-source-cursors/output/H060/a45_i00_material_midpoint_responses.json",
+      "bytes": 20530,
+      "sha256": "0197dc115cbfccd1c1df958bc781d43b29270d671fa275648c60cd89ce155c42"
+    },
+    "physical": {
+      "bytes": 7417,
+      "path": "parameters/H060_three_full_amplitude_endpoints_recovered_material_4f20805d.json",
+      "ref": "271b0d7956b6907a0337daeff3a8bef8b59ea63f",
+      "sha256": "276aab87c502dbc5f386db9b403c81a83b7bb07b27d264174e15bb9f15c5bc7d"
+    },
+    "inventory": {
+      "bytes": 3460,
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_four_curve_inventory.json",
+      "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+      "sha256": "566260636306b1ac1cc83cb50282dfd1da407dcc8c0c68403f97b76f9ca17f28"
+    },
+    "curve45": {
+      "path": "results/runs/47584571911/extension-1-H060-read-four-remaining-fixed-curves-100-original-fields-and-source-banks/output/original_curve_45.json",
+      "ref": "1e5bffb77a99a8f595845d96c3392d04070cb076",
+      "bytes": 76221,
+      "sha256": "e2deabe8f5e188353bf25000c5a5201676467dff1a952fcd414b784a7e3f0318"
+    },
+    "coarse45": {
+      "path": "results/runs/47106720222/extension-1-H060-L2-high-amplitude-source-bank-restored/output/points/fixed_a45_down_i0/source_result.json",
+      "ref": "21262687d05e237d2e5dd9c4168bc4b9cd239289",
+      "bytes": 6883,
+      "sha256": "c28eca9ed1db2a1aa6f7ddafa85bcf73d1d87676d697806d5e6f3658222c0b54"
+    }
+  },
+  "physical_archive": {
+    "archive_bytes": 218507511,
+    "archive_id": 15993451559,
+    "archive_name": "q151-extension-47613133039-1-H060-three-remaining-full-amplitude-peaks-own-material-space",
+    "archive_sha256": "70af2c453050061c811bcc195d4908e679303d96beafbb3f94efde34adf97925",
+    "run_id": 47613133039,
+    "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f"
+  },
+  "short_archive": {
+    "run_id": 47664098992,
+    "archive_id": 15994545569,
+    "bytes": 33800,
+    "sha256": "4a50195816ce87c36b173253e7f22df35dea4f85f0d681566aac50d14e160240",
+    "source_commit": "3cdea549dddc8c406576bbc490f79d13f5bcf98c"
+  },
+  "main": [
+    "total_J",
+    "membrane_J",
+    "bending_J",
+    "quadrature_mid_abs",
+    "quadrature_exterior_abs",
+    "quadrature_interior_abs"
+  ]
+}
