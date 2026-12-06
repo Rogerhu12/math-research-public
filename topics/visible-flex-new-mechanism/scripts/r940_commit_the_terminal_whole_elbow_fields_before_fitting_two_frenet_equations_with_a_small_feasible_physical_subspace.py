@@ -1,4 +1,5 @@
 """Save the new whole terminal geometry before fitting its two Frenet boundary equations."""
+import faulthandler
 import json
 import sys
 import time
@@ -69,11 +70,28 @@ def one_direction(W,H,c,E,r,cfg,baseline):
 
 def main(cfg,old,prior,out):
     out.mkdir(parents=True,exist_ok=True)
+    faulthandler.dump_traceback_later(180,repeat=True)
+    log("READING_ORIGINAL_DONORS",t=1.)
     o=entire.Body(old['joint']['old']);base=old['joint']
     opt=entire.Body(dict(base['old'],modes=base['modes'],radial_knots=base['radial_knots']))
     r=o.cfg['ball_radius'];t=1.
     f=np.load(next(prior.rglob('rectified-original-bend-sleeves-1.00000000.npz')))
-    q=solve.Shape(o,opt,f,cfg)
+    try:
+        q=solve.Shape(o,opt,f,cfg)
+    except ValueError as exc:
+        if 'extended true strip coordinate' not in str(exc):raise
+        # Use the same actual central curve and its published finite tube. Only shorten
+        # the extrapolation widths that the extended coordinate guard has rejected.
+        n=cfg['quadrature'];u=2*np.pi*np.arange(n)/n;cc=f['b']
+        stripe=solve.rect.Strip(solve.rect.trig(cc,u),o.a,n,len(cc)-1)
+        pmax=max(float(stripe.Qp.max()),1.e-14);pmin=max(float(-stripe.Qp.min()),1.e-14)
+        lo=min(cfg['lower_fraction'],.74/(pmax*o.edges[4]))
+        hi=min(cfg['nose_fraction'],(.74/pmin-o.lengths[4])/o.lengths[5])
+        if min(lo,hi)<=0:raise ValueError(('no regular positive collar extensions',lo,hi))
+        cfg=dict(cfg,lower_fraction=lo,nose_fraction=hi);q=solve.Shape(o,opt,f,cfg)
+        log('ADJUSTED_ONLY_THE_EXTRAPOLATION_WIDTHS',left=lo,right=hi)
+    (out/'actual-terminal-spatial-basis.json').write_text(json.dumps(cfg))
+    log('CENTRAL_REAL_SLEEVE_READY',guard=q.guard,left=q.l,right=q.r)
     models=[];metrics=[];c=None
     hard=o.hard();E=sparse.vstack([q.basis(h.x,h.u)[0] for h in hard],format='csr')
     for key,angle,degree,offset in [('work',17,1,.219),('held',25,2,.617)]:
