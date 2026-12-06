@@ -1,0 +1,1 @@
+Compute the planar-auxiliary cap and cone-cap alternatives, reusing the archived unmodified-metric solver.
