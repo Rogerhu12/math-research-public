@@ -1,0 +1,24 @@
+# An improper endpoint isometry cannot be continued across the tilted planar opening of the long solid handle
+
+Let a material annulus have lower boundary in a plane $P$. Assume its entire open lower collar is the exterior side of a planar circle, so adding its planar disk makes a regular $C^2$ disk. Suppose that another closed material circle farther along the annulus lies in a plane $Q$, and that some point of the planar filling lies outside $Q$. In particular this holds when $P$ and $Q$ have different directions. The intervening annulus contains a point of strictly positive Gaussian curvature.
+
+To see this, translate $Q$ through the origin and choose its unit normal $n$ so that the filled disk has a point of positive height $h=n\cdot X$. For sufficiently large $T>0$, the maximum of $|X+Tn|^2/2$ on this compact disk is greater than all its boundary values. At a maximizing interior point $X+Tn=\nu N$. With $II=N\cdot D^2X$, the covariant Hessian there is $g+\nu II\preceq0$. Thus $\nu\ne0$ and $II$ is definite. The planar filling has $II=0$, so this point lies on the actual annulus. This argument allows arbitrary nonplanar parts, self-overlap of the immersion, and a noncircular outer planar boundary.
+
+Consider any path of $C^2$ immersions continuous in the $C^2$ topology with one exactly fixed material metric. At a fixed material point with $K>0$ the signed mean curvature cannot change sign. Indeed a normal continuously chosen from the material orientation makes $S=g^{-1}II$ continuous in time, and $\det S=K>0$ throughout by Gauss. If on a material neighborhood an endpoint equals an improper ambient rigid motion of the initial immersion, its induced oriented normal transforms by $\det(A) A$ and hence $II$ changes sign. Such an endpoint cannot be reached at the positive-curvature point just obtained.
+
+## Application to two flat hard mouths
+
+In the frame corotating with the long handle, the angular variable is $v=u+t$, with $u$ the original material angle. Let $X(x,v)$ be an initial annulus, and try the half-turn endpoint $Y(x,v)=2c(x)-X(x,v-\pi)$. In the inner portion set $c=d=(.32,0,3.04)$, in the outer portion set $c=0$, and in the intervening strip take $c$ along the line joining them and $X=c+\Gamma_x$ with $\Gamma_x(v)\in d^\perp$. The resulting endpoint fulfills $I_Y(x,v)=I_X(x,v-\pi)$, since $c'\cdot X_v=0$ and $c'\cdot (X_x-c')=0$. In original material labels the endpoint metric therefore agrees exactly. On the two flat circular open collars the point reflection and the prescribed axial half-turn agree on the whole collar. This identity applies to the actual flat mouth in hard pair 7.
+
+The inner mouth plane is perpendicular to the horizontal axis of the handle. The first boundary of the intervening strip lies in a translate of $d^\perp$, whose direction differs from that plane. The preceding disk argument puts a positive-curvature point in the constant-$d$ inner portion. At that point, after undoing the material shift and the proper world corotation, the endpoint is an improper rigid motion. Hence this endpoint construction fails exact continuous fixed-metric continuation. The argument gives no numerical lower bound on the metric error of a finite-tolerance motion.
+
+## Computed annuli on the two hard bodies
+
+Run 47594302684, job 145907588810, evaluated two other whole-annulus families. Their two actual cellular collar maps, all six Cartesian derivatives and every accepted field are in artifact 15963754135, 356067 bytes, SHA256 `2546a16722d3587f8a3c02b161f9f75c928b2c7286d64319c3e53ba6064d161c`. The source blobs are `ed1ec909f580eba0f28d62aa10a03559920f7d5d` and `b25c1336a192140e65b6555ea1513e5367a71c2a`. The two bases fit the cylinder mouth and the plane mouth separately. All three position components, the initial surface inducing the candidate common metric, and the mid- and end-frame fields changed. The same exact corotating angular convention was used at every time. Each selected length was 8.4, with eleven accepted steps per family. The actual principal-curvature directional derivative checks had absolute errors $4.04\,10^{-10}$ and $9.85\,10^{-12}$.
+
+| Original hard opening | Spectrum over nine times, second independent layout | Largest sampled absolute principal curvature | Initial observed point-pair distance |
+|---|---:|---:|---:|
+| Cylinder | 0.00048092 to 16.49201 | 4861.04 | 10.26521 |
+| Plane | 0.00045283 to 2284.42026 | 1629.80 | 10.46616 |
+
+Both sequences contain penetrations of both ordered unit normal balls. The initial observed distances already exceed the design allowance 10. These failures apply to those Cartesian annuli. The separate rolling-ball and marked-motion estimates on the hard components continue to describe those components. The signs argument above applies to the specific endpoint inversion on the planar-annulus model, independently of the numerical failures.
