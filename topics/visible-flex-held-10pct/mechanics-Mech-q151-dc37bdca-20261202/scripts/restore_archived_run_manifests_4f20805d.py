@@ -180,6 +180,10 @@ def main():
                   "q151-completed-native-capture-runtime-receipts-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_native_capture_environments_04_4f20805d.json",
                   "q151-completed-native-capture-runtime-receipts-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_265_reference_copies_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_265_transactions_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -189,6 +193,8 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_265_reference_copies_4f20805d.json": "09db3cca3647a969ed7769559cb4787dbcf892e07c076b80570315d14fcbe9c2",
+                "archived_completed_265_transactions_4f20805d.json": "9ddec72fb25f24b60b0e8ecf57d09f7e3c61a3efbed6fd6db78624b2d34906c2",
                 "archived_completed_native_capture_environments_01_4f20805d.json": "b3bd64039a1def5f54edb6b248c256bf1c4125bd4f67f9e0881549c641fd629a",
                 "archived_completed_native_capture_environments_02_4f20805d.json": "bee8b87513cb1aa271b2b687bb0ae871e97e1db82b65574e040b2ca2ec84b9bc",
                 "archived_completed_native_capture_environments_03_4f20805d.json": "ca12779c92bb4b397eb15c9044ffb260fc29140237f395843efc252ca1abced7",
@@ -316,7 +322,7 @@ def main():
                                          and name.parent == Path("parameters")
                                          and re.fullmatch(r"exact_[A-Za-z0-9_]+_4f20805d\.json", name.name) is not None)
             if item.get("record_type") == "completed_publication_source":
-                original_sources = (isinstance(batch, str) and batch.isdecimal() and 246 <= int(batch) <= 254
+                original_sources = (isinstance(batch, str) and batch.isdecimal() and 246 <= int(batch) <= 264
                                     and name.name == "public_batch_" + batch + "_sources_4f20805d.json")
             workflow_census = (item.get("record_type") == "workflow_census" and name.parent == Path("results")
                                and name.name in ("extension_workflow_census_0133_4f20805d.json",
@@ -370,6 +376,35 @@ def main():
                 output_document = (len(parts) >= 6 and parts[4] == "output"
                                    and item["record_type"] != "publication_merge_receipt")
                 source_statistics = in_case and name.name in allowed_names and (case_document or output_document)
+            if item.get("record_type") == "completed_identical_reference_copy":
+                parts = name.parts
+                retained = Path(item["retained_regular_path"])
+                approved_members = {
+                    "D150_homothety.json",
+                    "archived_frame_replay.json",
+                    "archived_harmonic_control_replay.json",
+                    "explicit_native_coordinate_frame.json",
+                    "initial/point_result.json",
+                    "material_registration.json",
+                    "natural_references.json",
+                    "reference/frame.json",
+                    "reference_cache/full_F5/reference.json",
+                    "reference_cache/retained_canonical_F15/reference.json",
+                    "reference_matrices/206fd9390ae2538cc2a6ab0ba57428dd5da8051cd087943f0271b02b15f29caf/index.json",
+                    "reference_replay.json",
+                    "source_geometry_and_contact.json",
+                    "thickness_reference_cache/full_F5/reference.json",
+                    "thickness_reference_cache/full_F5_D150/reference.json",
+                    "thickness_reference_cache/retained_canonical_F15/reference.json",
+                    "thickness_reference_cache/retained_canonical_F15_D150/reference.json",
+                    "verified_source_weights_48.json",
+                    "verified_source_weights_96.json",
+                }
+                source_statistics = (len(parts) >= 6 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                                     and re.fullmatch(r"extension-1-[A-Za-z0-9._-]+", parts[3]) is not None
+                                     and parts[4] == "output" and "/".join(parts[5:]) in approved_members
+                                     and retained.parts[:2] == ("results", "runs") and ".." not in retained.parts
+                                     and retained != name and item["git_blob"] == item["retained_regular_git_blob"])
             current_receipt = name.parent == Path("results/source_receipts") and (original_sources or prior_inputs)
             matches = ((current_receipt or old_progress or applied_copy_registration or workflow_census or source_statistics)
                        and item.get("git_mode") == "100644")
