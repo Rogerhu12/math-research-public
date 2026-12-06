@@ -1,5 +1,5 @@
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
-const {ONE,I,as,zero,one,two,add,sub,mul,div,sq,neg,max,absTop,upper}=pairedFieldPrimitives();
+const {ONE,I,as,fd,cd,zero,one,two,add,sub,mul,div,sq,neg,max,absTop,upper}=pairedFieldPrimitives();
 const pt=n=>[n,n],sym=n=>[-n,n],sum=a=>a.reduce(add,zero),iNum=(x)=>typeof x==='bigint'?pt(x):as(x);
 function bound(x){if(Array.isArray(x))return[iNum(x[0])[0],iNum(x[1])[1]];return iNum(x);}
 function sqrtInteger(n){if(!n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){const y=(x+n/x)>>1n;if(y>=x)return x;x=y;}}
@@ -7,15 +7,18 @@ const normUpper=x=>upper(sqrtInteger(max(0n,x[1])*ONE)+1n),report=x=>({loQ128:St
 /* A normalized moment is <f cos(3j theta)>, including the factor 1/2
  * for a nonconstant material cosine coefficient. l[k][j], h[k][j]
  * enclose symmetric-cell power coefficients, error[j] is a value error. */
-export function makeSignedForcingObserver(endTime,maximumMode=7){
+export function makeSignedForcingObserver(endTime,maximumMode=7,options={}){
  if(!Number.isFinite(endTime)||endTime<=0||!Number.isInteger(maximumMode)||maximumMode<0)throw Error('invalid signed forcing range');
- const left=new Map(),right=new Map(),T=as(endTime),m=maximumMode+1;let leaves=0;
+ const left=new Map(),right=new Map(),T=as(endTime),m=maximumMode+1,bits=options.fractionBits??128;let leaves=0;
+ if(!Number.isInteger(bits)||bits<0||bits>4096)throw Error('invalid fixed polynomial input scale');
+ function input(x){if(typeof x!=='bigint')return as(x);if(bits<=128)return pt(x<<BigInt(128-bits));const den=1n<<BigInt(bits-128);return [fd(x,den),cd(x,den)];}
+ function errorBox(x){return Array.isArray(x)?[input(x[0])[0],input(x[1])[1]]:input(x);}
  function summarize(l,r,polys){
   if(!Number.isFinite(l)||!Number.isFinite(r)||l<0||r>endTime||!(r>l)||!polys.l.length||polys.l.length!==polys.h.length)throw Error('invalid time leaf');
   const h=sub(as(r),as(l)),H=div(h,two),mid=div(add(as(l),as(r)),two),degree=polys.l.length-1,
    avg=Array.from({length:2*degree+3},(_,j)=>j%2?zero:div(one,I(j+1))),
    vals=Array.from({length:m},(_,j)=>{
-    const c=polys.l.map((row,k)=>[iNum(row[j])[0],iNum(polys.h[k][j])[1]]),e=pt(absTop(bound(polys.error[j])));
+    const c=polys.l.map((row,k)=>[input(row[j])[0],input(polys.h[k][j])[1]]),e=pt(absTop(errorBox(polys.error[j])));
     if(c.some(z=>z[0]>z[1]))throw Error('invalid signed forcing coefficient');
     const P=[zero];for(let k=0;k<c.length;k++){const p=div(mul(H,c[k]),I(k+1));P.push(p);P[0]=k%2?sub(P[0],p):add(P[0],p);}
     const integral=add(mul(h,sum(c.map((v,k)=>mul(v,avg[k])))),sym(mul(h,e)[1])),
