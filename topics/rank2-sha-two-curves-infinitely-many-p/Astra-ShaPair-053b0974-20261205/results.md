@@ -171,3 +171,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R137 原219×3角的整个通常主部](results/R137-the-entire-usual-primary-part-of-the-original-219-angular-product.md)：保fine g3与原Φ，12旧sheet、trace6H；usual阶p^a元迫两原角modp^a零，全大split/inert p且例外独立Q/a/ℓ。解除旧平方半深度损失；水平非零仍未证。
 
 - [R136补篇：原迹的固定old Legendre投影](results/R136-supplement-the-original-trace-on-fixed-old-legendre-orbits.md)：P137/Uδ=κΘχ(C/B)、κ²=−1/δ，真分离Q-kernel与全CRT函数回读原H；规范norm∞端1，oldη投影仍rank1，未提供水平非零。
+
+
+- [R138 原角与同一Fr−1除法函数](results/R138-the-original-angular-trace-and-the-frobenius-minus-one-division-function.md)：真U_ar特征零有理插值及全部study位原迹；共终ray上的α核=E(F_Q)、同Wα的原mixed trace与原marked导数比。保偶核、相位及p|N的限制；水平非零仍未证明。

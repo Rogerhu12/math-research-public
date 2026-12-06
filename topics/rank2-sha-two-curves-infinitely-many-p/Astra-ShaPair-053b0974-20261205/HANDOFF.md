@@ -24,29 +24,21 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 完整旧接口、同步史和全部 R1–R130 细节见[已纠正归档](notes/handoff-interfaces-through-R130-corrected-20261206.md)。72d3定性density、6f31/ea01c4b6全深独立性、私95751727/daa9e1e的R337（E137坏137整个主部有限）均全文归先；2-primary归Evink–Top–Top。有限例外尚未全部处理。
 
-R107–130完整接口、全位前件与未决项已归档至[本轮R133交接](notes/handoff-interfaces-through-R133-20261206.md)，不重做。R112为每个大研究p供正密plus Q，Frob E[p]=−I且固定J_T真Z_Q非p次幂；固定P、P′、Γ的完整B_im⁴=Z_Q^ξ仍仅286例校准。R113–123付quartic、实际Hecke、marked height及整模型；R125/127付usual首Bockstein，R126双惯星保原母非零前件，R128跨q交替母映射仍可为零，R130实际CM点的λ-primitivity未供水平非零。
+截至R137及R136旧Legendre补篇的完整接口见[上一交接归档](notes/handoff-interfaces-through-R137b-20261206.md)。R112对每个大研究p供正密度plus Q使真marked Miller Z_Q非p次幂；R128–131给原角同层唯一c_p∈Z_p，c_p≠0即可界whole指数，split情形亦有反向。c_p的跨p非零未证。方向已纠正，usual局部条件保持。
 
-R129对**所有充分大split/inert p及全深度a**：通常Sha含阶p^a元⇒所有相应good Q原137×1两角均p^a次幂；whole无限⇒原角的整个p-primary为零。一次真实modp^a角非零界whole指数≤p^(a−1)。唯一相容c_p∈Z_p由原plus Q的j(B_im)=c_pη(v_Q)j(Z_Q)定，c_p≠0给whole指数≤p^v_p(c_p)，无需unit。actual quotient、usual局部、A/kerq norm cocycle、inert J=cσ与同Frob两place全部保留，见已归档完整证明。
+R129和R137现均覆盖两原曲、全大split/inert p及所有深度a：通常Sha含阶p^a元⇒每个相应Q的两个原角modp^a零；whole无限⇒其整个p-primary角消失。R137真实fine3保g3、b∈9Z3、12旧sheet及fine trace6H，解除了旧ceil(a/2)损失；例外独立Q/a/ℓ。
 
-[R131](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对充分大split p证明c_p≠0 iff通常Sha[p∞]有限；真实study-p regularization、Gauss p^j、通常finite-flat与primitive dual均保，详[至R137归档](notes/handoff-interfaces-through-R137-20261206.md)。惯性反向未声称；没有跨p非零。
+R132–135逐角识别原137×1、219×3真实theta相关，完整旧type和绝对常数分别−2、−1；有限域Taylor与字母gcd精确恢复B⁴。R135固定Cartier RR维界34/54及共同高度不自动增加usual行；Q929原H=0、高坐标142≠0的反例已存notes。R136 plus B_im⁴=G_+(0)^(8s)，固定137同源pencil、shifted旧Legendre period非挠；规范marked transport均Z_Q^137。原P137/Uδ=κΘχ(C/B)、κ²=−1/δ，真正全旧轨Traceπ保原H，但规范norm∞端1；oldη投影仍rank1。
 
-[R132](results/R132-the-original-hamilton-table-as-a-signed-unary-theta-correlation.md)和[R133](results/R133-a-finite-field-resultant-and-the-absolute-original-hamilton-normalization.md)保原137×1逐角、opposite torsion、全旧type，严格定A137=−2；原H的有限域T_Q(x⁴)及字母gcd常数项精确恢复B⁴。[R134](results/R134-the-original-219-by-3-table-as-a-signed-jacobi-correlation.md)、[完整3旧因子](results/R134-supplement-the-degree-three-reference-and-the-complete-old-factors.md)和[R135](results/R135-the-absolute-219-by-3-comparison-and-its-finite-field-resultant.md)保219×3原八值与四邻，实际P3=U³t，严格定A219=−1。两个固定常数均由全有限位/arch高度界与有限精确同余证明，非以有限数证代水平非零；完整校准、scope和归先见[至R135归档](notes/handoff-interfaces-through-R135-20261206.md)。
+[R138原迹与同一Fr−1除法函数](results/R138-the-original-angular-trace-and-the-frobenius-minus-one-division-function.md)用Qu+Ev=1、α=barπ−1、E=N−(a_Q−1)²，在真奇核以Bπ及Bk/Bα插值U_ar，得到原H的特征零mixed trace，保任意good study p读数。共终π≡5 mod8、2 mod137上，真实α-trace及其Wα=Σα/Σ^N给全部F_Q点核；Wα modbarπ=yL_N(x²)，固定Z_Q取其两个原marked导数比。偶α核留在E1，不经[2]冒充双射；研究p|N时不逐项断言1/α整。两种读取已放到同一函数，但原角乘积到Miller或AP非identity尚未证明。
 
-[R136原虚角正纤维与固定isogeny pencil](results/R136-the-original-imaginary-angular-factor-and-the-fixed-isogeny-pencil.md)把plus原B_im⁴精确化为G_+(0)^(8s)，其中J_Q(Y)∈{0,±1}、J(Y⁻¹)=−J(Y)，G_+=gcd(Y^n−1,J−1)。固定137同源B,C的结果式给旧Legendre两17轨period V∈Q(i,√(11−4i))×非挠；尚未与J_Q比较。两δ方向的完整marked Miller transport包括Hδ(D)⁻¹，校正后各为Z_Q^137，无新增独立高度。仍须证G_+(0)^8=Z_Q或直接原角水平非零。root/global全Gaussian证书重算一致。
-
-[R135 Cartier补篇](results/R135-supplement-fixed-cartier-space-and-common-coefficient-height.md)以真norm-Q两参数把两原迹放入次数34/54固定RR空间；全部Q≤H角的共同denominator 2^O(H)、house exp(O(H))。原值为其O处坐标，其余坐标尚非same usual局部条件。
-
-[R137原219整个主部](results/R137-the-entire-usual-primary-part-of-the-original-219-angular-product.md)现已补全：fixed fine3保真实g3，torus stabilizer b∈9Z3，old sheets12，fine原迹精确6H（非再用Φ*）。η后barρτ3/ρτ219，参考E3；R129全深single quotient、usual finite-flat、负χ73和inert同Frob论证逐项保持。通常Sha含阶p^a元⇒原两角modp^a全零；whole无限⇒全部p-primary角消失。所有例外固定，消去R107原ceil(a/2)损失。
-
-[R136旧Legendre补篇](results/R136-supplement-the-original-trace-on-fixed-old-legendre-orbits.md)精确P137/Uδ=κΘχ(C/B)，κ²=−1/δ、κΘχ(R²)(0)=4。经真实separable E[π]及whole-function δ-invariant CRT lift，把原逐角写成固定两17轨上的Traceπ；对应范数族h=0导数保原H，但规范∞端恰1。旧η投影把每个非零Weyl translate压回−P/136，未生新独立usual行。全Gaussian断言root/global重算；该∞端不能改作R136 shifted V。
-
-当前继续R132–137单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129/R137及两原表的even系数使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上两曲全部原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
+当前继续R132–138单一原theta trace及结果式到固定marked Miller值的实际互反，以及跨p原角阶供给。若仅有限成功p为S，R129/R137及两原表的even系数使Q≡9 mod16、Q≠1 mod每个S中odd素数的合适AP上两曲全部原B恒identity；必须在每个此类AP证明一次原B非identity。这里只是准确待证接口。只有完整证明列results，有限数证列notes。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28、16:59、17:19、18:10:28、18:46:51、19:21:50两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；17:10再403，17:18 probe仍拒，17:26:22恢复后先原子续交方向修订。18:11:31再遇403；18:26:02单probe恢复；19:08:38再403，完整待交稿保留，global唯一probe于19:23:48恢复。18:27 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 211ffff91edb877a53849e86a5becb3feb6898e1
+- public_read_commit: 4195f7d9eab46068a6acf888c286b4b71f1e1b99
 - private_read_commit: 22b7d72cb3836e61a50850a41983f1c2762853d9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
