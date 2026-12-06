@@ -13,6 +13,7 @@ def num(x):
 def shape(t):
     if t<=0:return arb(0)
     if t>=1:return arb(1)
+    t=num(t)
     return 1/(1+(1/t-1/(1-t)).exp())
 
 def outer(z):
@@ -27,7 +28,8 @@ def main(controls,n,prefix,count,scale):
     acc=[arb(0) for j in range(4)]
     allrows=[[] for j in range(4)]
     sub=12
-    table=[[shape((arb(k)/(n*sub)-a)/w) for k in range(count*sub+1)] for a,w,*v in pars]
+    shape_args=[(Fraction(row[0]),Fraction(row[1])) for row in rows]
+    table=[[shape((Fraction(k,n*sub)-a)/w) for k in range(count*sub+1)] for a,w in shape_args]
     for i in range(count):
         ar=[arb(0) for j in range(4)];sleft=list(acc)
         for m,row in enumerate(pars):
