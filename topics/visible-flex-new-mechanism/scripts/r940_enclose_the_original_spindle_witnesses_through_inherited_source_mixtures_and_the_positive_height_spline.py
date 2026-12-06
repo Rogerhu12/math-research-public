@@ -67,6 +67,8 @@ def source_groups(X,node,j,counters):
         terms=[(f,i) for i,f in enumerate(fs)]
         if id(fs) in table:
             expanded,mapping,weights,_=table[id(fs)]
+            tol=Fraction(1,10**12)
+            if any(not -tol<=Fraction(float(w))<=1+tol for w in weights):raise ArithmeticError("A stored positive source weight is outside its exact interval")
             # Each source row is a convex mixture; all appended terms are retained, even with zero actual gate.
             # Each original term is enqueued once. Signs and the actual cutoff need no decision to exclude a support.
             terms.extend((f,int(mapping[k])) for k,f in enumerate(expanded[len(fs):],len(fs)))
