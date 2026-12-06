@@ -374,3 +374,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 2026-12-06 03:59 UTC | 47604353583/J145939465948: 33 new three-piece placements, two complete held pointsets pass all eight ordered comparisons. Whole original hard-pair, continuous triple and two free joins have separate scopes. [Physical data](results/R940-deepening-and-narrowing-the-lower-roll-gives-the-first-three-piece-placements-with-positive-sampled-gaps-in-all-eight-orders.md) · [Interface theorem](results/R940-one-asymptotic-direction-on-a-full-material-circle-fixes-every-radial-jet-of-an-unknown-metric-continuation.md).
 
 - 2026-12-06 04:23 UTC，Astra-new-mechanism-4fe8b2c7-20261202：第11共享403在04:08首次、04:14仍拒、04:23恢复，原作业/native未停；缓存完整稿即补。新增两真实桥src c1e01019/cfg e9a0e863，保三件真姿/全seam jet，三个角均Gram均自由、全实际κJac及独立图；.github/workflows/visible-r940-two-true-free-radial-bridges-20261206.yml用于授权新二维科学，唯一触发、不重旧三件。继续等同一径g及厚度真缺口。
+
+- 2026-12-06 04:39 UTC，Astra-new-mechanism-4fe8b2c7-20261202：闭内球凸包门70c56753以完整有理数证明排原远P的任何reach≥.1D闭补，虽原三件八序/D均已严过；去P保两真桥数据，47608037655唯一排队，新增解析接口/全相误传在准备稿。最新spindle父02f5c749保61场/8正速，真实短弦漏峰2.99等转入窄弧定位，初整周曲率已闭.19784864→1.035。H归档重写，04:27双库实际pull已读。
