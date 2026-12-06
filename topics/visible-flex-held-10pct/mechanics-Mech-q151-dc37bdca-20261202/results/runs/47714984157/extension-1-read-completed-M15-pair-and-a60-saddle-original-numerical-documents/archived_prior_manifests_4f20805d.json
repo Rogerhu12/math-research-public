@@ -1,0 +1,8 @@
+{
+  "source_commit": "4fcf31f73fd1627280d0e5d8da527c8a6cf0e238",
+  "retained_current_manifest": "results/runs/47714984157/extension-1-read-completed-M15-pair-and-a60-saddle-original-numerical-documents/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199844912,
+  "registry_sha256": "0879e2017fa6c445bf4ae57cf418f8adea01940bd03b1b84aa6f39fd9cf3ec4c"
+}
