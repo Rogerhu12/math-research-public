@@ -1,0 +1,14 @@
+{
+  "jobs": [
+    {
+      "name": "inspect-registered-relative-links-to-original-history-payloads",
+      "script": "inspect_existing_path_object_aliases_4f20805d.py",
+      "args": [
+        "--base",
+        "{task}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
