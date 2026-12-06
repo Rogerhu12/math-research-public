@@ -202,7 +202,7 @@ def sample(f,idx,a,b,l,r,row,d,weights,Nr,Nphi,norm):
     v=linrows(values(row,y,5),weights);dv=linrows(values(d,y,4),weights)
     g=[ref_single(f,idx,t) for t in rho]
     p=h.from_arb([q[1] for q in g]);s=h.from_arb([q[0] for q in g])
-    w=h.from_arb([f.top*abs(1-t*t).sqrt() for t in rho])
+    w=h.arb_interval(f.top)*(1-h.from_arb(rho).sq()).sqrt()
     # The intervals for t=1 have a tiny exterior past one. Intersect the
     # known real t range before evaluating nonnegative square roots.
     return tangent_residual(v,dv,y,h.from_arb(rho),(p,s,w),norm,angles(Nphi))
@@ -223,7 +223,12 @@ def main(cfg,out):
     weights,_=timeweights(a0,a1,nodes,Nt)
     ft=normfactor(12,arb.pi()/(2*Nt));fa=normfactor(24,arb.pi()/Nphi)
     pieces=[arb(0),f.left/f.top,f.rim/f.top,f.right/f.top,arb(1)]
-    bound=0.;records=[];new_sites=0
+    paid=cfg.get('paid',{})
+    if paid:
+        old=Path('previous-job.log').read_text()
+        expected='NEW_UNIFORM_METRIC_NORMING_PATCHES '+str(paid['patches'])+' '+str(paid['upper'])
+        if expected not in old or paid['original_trigger'] not in old:raise ValueError('missing original completed patch checkpoint')
+    bound=paid.get('upper',0.);records=[];new_sites=0;old_sites=0
     for j in range(5,len(K)-6):
         l,r=K[j:j+2]
         if l==r:continue
@@ -252,14 +257,19 @@ def main(cfg,out):
                 Nr=cfg['radial_oversampling']*degree
                 fr=normfactor(degree,arb.pi()/(2*Nr))
                 normal=tuple(h.arb_interval(x) for x in (1/d1,1/d2,1/(d1*d2).sqrt()))
+                if len(records)<paid.get('patches',0):
+                    records.append([j,idx,level,h.cert.lo(a),h.cert.hi(b),Nr,'original checkpoint'])
+                    old_sites+=(Nr+1)*(Nt+1)*(Nphi//4+1)
+                    continue
                 obs=sample(f,idx,a,b,l,r,row,ds,weights,Nr,Nphi,normal)
+                if not np.isfinite(obs):raise ArithmeticError(('nonfinite true node',j,idx,str(a),str(b),d1,d2))
                 eta=cauchy/(3*4**degree)
                 total=h.cert.hi(fr*(ft*fa*A(Q(obs))+eta)+eta)
                 if not np.isfinite(total):raise ValueError(('nonfinite residual',j,idx,level,obs))
                 bound=max(bound,total);new_sites+=(Nr+1)*(Nt+1)*(Nphi//4+1)
                 records.append([j,idx,level,h.cert.lo(a),h.cert.hi(b),Nr,obs,total,h.cert.hi(eta)])
         if len(records)%8==0:print('NEW_UNIFORM_METRIC_NORMING_PATCHES',len(records),bound,flush=True)
-    data=dict(time=cfg['time'],certified_relative_spectrum_error=bound,sites=new_sites,patches=records)
+    data=dict(time=cfg['time'],certified_relative_spectrum_error=bound,new_sites=new_sites,carried_sites=old_sites,patch_count=len(records),patches=records)
     (out/'continuous-fixed-metric-bound.json').write_text(json.dumps(data)+'\n')
     print('SINGLE_REAL_INTERVAL_FIXED_METRIC',json.dumps({k:v for k,v in data.items() if k!='patches'}),flush=True)
 
