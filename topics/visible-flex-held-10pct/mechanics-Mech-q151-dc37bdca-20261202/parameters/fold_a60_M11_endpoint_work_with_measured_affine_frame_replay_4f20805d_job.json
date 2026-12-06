@@ -1,0 +1,18 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.json",
+    "--request-sha",
+    "b8644bd78fa8024e1bda3da2423382e1a954d3e6cf54e2d55977ad9b996a8232",
+    "--minutes",
+    "265"
+  ],
+  "name": "a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay",
+  "script": "fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.py"
+}
