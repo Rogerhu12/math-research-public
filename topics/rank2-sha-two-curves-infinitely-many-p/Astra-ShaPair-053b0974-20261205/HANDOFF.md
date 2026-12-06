@@ -40,13 +40,15 @@ R129将原商整升至Z/p^a，有限例外独立a。若通常Sha含阶p^a元，�
 
 [R130实际第一division cover上的饱和CM点](results/R130-a-saturated-cm-point-on-the-first-division-cover.md)取原D_(2,q)的真C_p étale cover、完整old/Hecke/deck分量，在全Tate格中饱和相交并以Weil对偶取真实整商，不除未知congruence degree或different。Cartan–Leray去Eisenstein误项和原graph唯一性识别两残余sign；inactive Gross–Zagier投影真实为零，active点的λ-primitivity等价原z_q非零，亦等价R126某c_(q,s)非零。实际MW坐标由整Hom和残余H⁰=0保证。单次复导数非零只给非挠，未自动给λ-unit，跨pprimitive供给仍缺。
 
-只有完整证明列results，有限数证列notes。当前继续inert研究p的整层推广、真实CM donor的整primitivity和原角阶的跨p供给；主目标未成。
+[R129惯性研究p的整层推广](results/R129-supplement-whole-primary-and-compatible-scalar-at-inert-study-primes.md)将whole-primary消失、精确指数界与唯一Z_p标量覆盖到全部充分大研究p。真实O=Z_(p²)两idempotents保J=cσ，三条rational primitive方向的strict核提供dual；同Frob的两place项是AZ Y^p+B(Z′)^pY，不能冒充四个独立坐标，固定Y=1用非零次数≤p多项式实现矛盾。研究p处ray完全分裂，仍用usual supersingular Kummer。深度−I真Z的unit值把O/p^a标量强制降回Z/p^a。现在原137×1角在Q变化时若出现无穷个大素数的非平凡主部，即完成原题；这样的原角阶供给仍未证明。
+
+只有完整证明列results，有限数证列notes。当前继续真实CM donor的整primitivity和原角阶的跨p供给；主目标未成。
 
 ## 实际同步与规则
 
 最后确认的actual pull：public 2026-12-06 14:12:06 UTC至10a87a3aa841e09b1c8021a57e1ff2644a519b80；private 14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。14:03恢复时已重建两库partial/sparse克隆；R113 native commit/pull/rebase/push完成。14:15再离线，15:08:31、16:03:28两库实际pull重试均启动前502，未计actual pull。继续每小时重试并按根8/17用API小文本续交；API读取不算pull。15:06主配额403，15:23恢复；16:07再403、16:22唯一probe未恢复，16:37:05恢复；已审稿续交。16:03:58 API重读私根同blob，private_read_commit为只读更新，非actual pull。
 
-- public_read_commit: 92200d6f8fbc5932c069ef7f4dfa67f096cfc5b7
+- public_read_commit: 1511d9d429a0c18ebfbb4acb4def27095a2cf4e8
 - private_read_commit: 52cc90ca2cc8a96305ba54f2ca41bcd28294d625
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -273,3 +273,6 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 
 
 [R130实际第一division cover上的饱和CM点](results/R130-a-saturated-cm-point-on-the-first-division-cover.md)取原D_(2,q)的真C_p étale cover、完整old/Hecke/deck分量，在全Tate格中饱和相交并以Weil对偶取真实整商，不除未知congruence degree或different。Cartan–Leray去Eisenstein误项和原graph唯一性识别两残余sign；inactive Gross–Zagier投影真实为零，active点的λ-primitivity等价原z_q非零，亦等价R126某c_(q,s)非零。实际MW坐标由整Hom和残余H⁰=0保证。单次复导数非零只给非挠，未自动给λ-unit，跨pprimitive供给仍缺。
+
+
+[R129惯性研究p的整层推广](results/R129-supplement-whole-primary-and-compatible-scalar-at-inert-study-primes.md)将whole-primary消失、精确指数界与唯一Z_p标量覆盖到全部充分大研究p。真实O=Z_(p²)两idempotents保J=cσ，三条rational primitive方向的strict核提供dual；同Frob的两place项是AZ Y^p+B(Z′)^pY，不能冒充四个独立坐标，固定Y=1用非零次数≤p多项式实现矛盾。研究p处ray完全分裂，仍用usual supersingular Kummer。深度−I真Z的unit值把O/p^a标量强制降回Z/p^a。现在原137×1角在Q变化时若出现无穷个大素数的非平凡主部，即完成原题；这样的原角阶供给仍未证明。
