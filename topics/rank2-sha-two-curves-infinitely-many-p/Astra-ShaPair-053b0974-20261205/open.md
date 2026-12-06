@@ -522,3 +522,8 @@ R100完整B× extension和原环类period**和**已付。现在精确good-split�
 ### 完整cyclic原函数后的非零任务
 
 全U_J的64-integrality和√|U_J| house已付，原有理斜率的实际site也保留。尚须使原非零global scalar的所有有限位、house、depth和同一个方向选择同时产生严格矛盾；不能把随机方向的小house与另一repeated方向的quadratic窗混用，也不能用fixed finite Brandt取值推全log-rotation有限维。
+
+
+### 单genus已经选定
+
+R100 signed完整和现确为λ₀=τ_D⁻¹χ₁₃₇N的fixed F₀周期，适用于所有even angular角色及inflated cofinal层；无需再从有限old genus任选一个当作原对象。剩余是原principal第一导数的跨p非消失，而不是自动模糊old角色；负311的非零未传入此周期。

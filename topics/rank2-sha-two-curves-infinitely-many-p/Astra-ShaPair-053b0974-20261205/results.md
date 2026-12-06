@@ -417,3 +417,8 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 ### R99 补充：完整sifted cyclic塔上的整原函数
 
 完整证明：[full sifted cyclic tower](results/R99-supplement-integral-primitives-on-the-full-sifted-cyclic-tower.md)。对cofinite双bad前件的同一Fuchs辅助q族，完整U_J=(Z/q^J)×上的actual W_J满足64W_J∈I⁴，所有J同时成立；2-primary只用12nI⊂I⁴，未先平均丢去2或tame。三个任意compatible full-generator差分的唯一zero-augmentation原函数乘64全整并保Hecke树。一套Haar方向在全塔给house≪B√|U_J|log^h(2|U_J|)Jlog²(J+2)，单位频率的Euler-product相消使常数无q−1损失。固定rational-slope零现在保为原表site；repeated方向上得Gaussian integer-valued quadratic窗，但随机小house并非该repeated方向。任fixed nontorsion rational rotation的full translate span随J至少φ(q^(J−1−a))，来自原principal product高primitive角色全非零；与fixed Brandt值域有限不冲突。上述没有独立原低阶非零供给。
+
+
+### R100 补充：原signed周期的唯一完整Gaussian genus
+
+完整证明：[single original Gaussian genus](results/R100-supplement-selecting-the-single-original-full-gaussian-genus.md)。fixed central-trivial lift逐isotypic quadratic untwist得同一F₀∈JL(AI_Kψ₁τ_D)，在G及所有cofinal原W上完全一致。对任何even moving χ及j≥conductor、J|j，完整signed和精确为b_pφ(p^j)乘λ₀χ-period，λ₀=τ_D⁻¹χ₁₃₇N；含odd-primary tame，inflated角色保parent。证明先用R87整个非零section标定remote一元step，后在真正q图插入计算derived E_q；其linear项χ_n(q)逐good split q分离完整old genus，仅n=137留存。q处χ_D=−1也保非零α−barα，不丢半族。此为signed线性式，先于absolute square；two CM factors恰原137/219，原quadratic principal coefficient仍是−M′₁₃₇M′₂₁₉，尚无跨p非零供给。

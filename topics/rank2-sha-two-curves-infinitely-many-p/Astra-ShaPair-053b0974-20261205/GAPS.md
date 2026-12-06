@@ -395,3 +395,8 @@ R100 B× construction使用K_B∩G在Cf上的真实type，非假定它逐点固�
 ### R99全cyclic塔：预算和方向仍同对象
 
 原系数无p−1扩大，64为全塔统一清分母常数；仍保√|U_J|增长。有限alphabet与所有fixed rational iterates的有限维性不同，后者已被真实高primitive Fourier下界排除。原principal目标继续未解。
+
+
+### R100 单genus后的准确欠项
+
+原正137/219周期已在absolute square之前精确识别，旧genus求和不再是欠项。原trivial单位质量为零；所需是其低阶principal系数及至少一原M′的跨p非零，常规nontrivial-character非零不替代。

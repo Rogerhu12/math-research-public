@@ -23,20 +23,16 @@
 
 完整证明、归先和适用范围见[结果目录](results.md)及[前段目录](notes/results-through-r70-20261205.md)；旧结论不重做。以下保留当前计算所用接口。
 
-- R32和旧4ec5 R9保完整 usual Selmer 的 anti-Katz/Jordan 比较。已知 MW 反对称高度非退化；只有在通常 primary 已有限时，完整块才恰为 MW，因而 order=2。不能删去未知 Sha 余商。
-- R43原 signed 截面精确平方、全整measure/annuli、toric θ=(e/2)MM♯已付；233原M′赋值1。R64全部pⁿ原首/双类任一非零即原usual有限，cofinite双bad给共同AP上的1244U_q全张量皆零；其非零供给仍缺。
-- R57共同负311点/有限Sha证书与同q donor供给、R59实际CM rank1整桥已付。R63/83全深整双向量、R86 fixed-p反向及精确 v_pΓ=k_t−s_t、R89有限前提下2v_pΓ=len usual Sha已付；无限primary时Γ=0。非零仍需跨p证明。
-- R65–84：真两原Mellin/负母与固定KS/ST、old BP/全GH、Artin/genus及pⁿ完整jets已付。cofinite双bad给兼容raw解析解；原physical解非代数且非D-finite。R81真quadratic非主分量与支持下界，R70/82实际惯½HlogH费用均保留。共同622 old域、有效minor窗、全部factorials及R84半类差均已核，未知仍为原principal和。
-- R85每个原signed cell在反轴除点域全整、全复嵌入一致有界；R87同一原截面的signed两轴互反含全部Gauss相位。R88唯一trace-zero X在反轴完全整，bad恰全局整，非零时π分母精确j−1−v_pM′。其house/能量界、Gaussian常数校准及固定circle分布仍与bad兼容；不能换任意整原像或取振荡radial值作普通点值。
-- R90–94：同一完整负母Mellin与实际loc z同T阶；原usual有限恰M′非零，现对全部大Gaussian split p成立。R94整首项校准v([T^r]M)=v([T^r]B)只断首项。实际Qp connected线、旧Frob相位和全部annuli已付；原individual CM children非挠，裸Euler半径止于首壳。moving-p主分量非零仍缺。
+- R32/旧4ec5 R9保完整usual Selmer的anti-Katz/Jordan接口，不删未知Sha余商。R43原signed平方和完整measure/annuli已付；R86–94对全部大split p有usual primary有限 iff 原M′非零，并保精确Γ/Sha长度、old相位与首项整性。p233仅首模p零而v_pM′=1，成功标准不能缩成modp。
+- R57–84的负311 donor、rank1整桥、all-pⁿ class/jets、fixed old BP/KS/ST/GH和CL/Artin比较都已登记；共同AP的1244U_q角张量与负母principal尚缺独立非零。原physical解析解非代数且非D-finite，全位预算保inert、wild、nongenerator及marker-split费用。
+- R85–98原signed cells全嵌入house、反轴整性和两轴互反全部已付；真实trace-zero原函数的Gaussian分母/house仍与bad相容。全χ μ=0、principal λ∈[4,48]和八fixed markers不等于principal非消失。其完整式、证明和审查在结果目录，旧结论不重做。
 
-- R91–98：完整负母/八方向物理像格、兼容global tuple、全部ordinary/inert annuli、四阶首壳及原leading squares已付。固定一线商、PF和真实Hankel仍保惯、nongenerator、wild及marker-split费用；方向credit不能替代同一目标列的全部分母。全χ μ=0、principal λ∈[4,48]及八fixed markers均不提供原principal非零。精确结论及范围在结果目录，不重做。
 
 - R99：两原principal商卷积的完整trace W_j无条件取固定有限Gaussian alphabet；保D_d、Gauss相位、LT trace及Hecke树。真实ρ=−219/137反射给product阶≥r恰全部tame和w_j∈I^r Z[i][C_(p^(j−1))]，双bad给Gaussian整third primitive。每固定有理斜率有统一深度周期零；实际residue/log标签的states均无界，不当finite-state。每p一次选三个全塔compatible方向，原h≤3原函数house≪B(p−1)√N log^h(2N) j log²(j+2)。两轴relative tensor成本：反轴恒j+O_p(1)，正轴r>h为0、r≤h为j+O_p(1)；同三global右Galois差分实现原mixed方向。centered第三原函数的一个identity z∈Q(i)在无界层分母有界恰r≥4；r≤3保j−O_p(1)下界。有限study坐标和逐p不抵消且degree≤2，但全部bad时无独立过小高度。新跨study norm保真实完整tame角色：l^a|q−1时doublebad给(ww♯)²∈I^16，二/三阶矩分别整除l^⌈a/6⌉、l^⌈a/12⌉；第一矩原已无条件，不能作成功供给。对任有限S，有无穷q=1+8(x²+y²)使M=(q−1)_odd平方自由且全部因子为S外大split；cofinite双bad迫这一整个原C_M行在I⁴ Z[i][C_M]。原二/三Kummer张量已有固定Q(i) determinant精确同q位还原，仍缺其本位无限非零。
 
 - R99全塔补充：同一Fuchs族在整个U_J（含2与完整tame）有64W_J∈I⁴；任三个compatible full generators的h≤3唯一zero-augmentation primitive乘64全整。一次Haar选方向后全塔house≪B√|U_J| log^h(2|U_J|)Jlog²(J+2)，消去旧(p−1)损失。原有理斜率零保留为真实site，repeated方向给quadratic windows；fixed rational rotation的真cyclic span维数≥φ(q^(J−1−a))，不能借固定有限linear representation反演全部log标签。
 
-- R100：同一signed W在fixed cofinal J|j成为disc3定四元数SU有限集函数；完整phases、tame和、global Gaussian归一及cofinal阶等价已付。精确distance-two谱为q−1+χ_D(q)(α²+barα²)，无J次根歧义。actual old period torus character为quartic τ_D的norm-one限制，每个local中心−1均+1；fixed central-trivial B×延拓的全部成分是AI_K(ψ₁τ_D)的有理quadratic twists，来自quartic曲线y²=x³−30003x的类（非E₃₀₀₀₃）。完整环类period保φ(p^j)、b_p及有限old genus；因子为E_mn和E_Dmn。尚未据此取得原principal跨p非消失。
+- R100：同一signed W在fixed cofinal J|j成为disc3有限Brandt函数，保Gauss phases、全部tame与b_p；actual good谱为q−1+χ_D(q)(α²+barα²)。old period character=τ_D|K¹，每local中心−1均+1，fixed central-trivial lift的谱为AI_K(ψ₁τ_D)的rational quadratic twists。新remote unary传输与derived E_q逐term分离old genus，完整signed平均只留λ₀=τ_D⁻¹χ₁₃₇N，精确等b_pφ(p^j)乘单一fixed F₀环类period。含所有even tame与inflated character，parent不丢。两个Hecke因子恰原137/219；−311 donor未混入，原principal跨p非消失仍缺。
 
 ## 当前路线与未付处
 
@@ -48,9 +44,9 @@ R64原single/double支持及R86–94给固定p的usual有限双向判据；需�
 
 ## 实际同步与规则
 
-23:55:34 UTC公库新depth1/tree0/cone-sparse-index副本实际pull读13d4f896；23:50:46私库root-only sparse实际pull读12512531，两库根和题面规则均未变。00:07终端再次offline；新native pull/rebase未返回完成，API确认本项尚未发布，现按main重新核规则保存。最近已完成actual pulls仍为前述两次。23:55评论仍secondary content403，保留全文退避补交。
+00:11:41 UTC新public cone-sparse副本actual pull读f48b7188，根/题面未变；23:50:46 private实际pull读12512531、私根未变。00:07原生中断后恢复，00:10 API primary限流；本项恢复原生逐结论pull/rebase/push。23:55评论secondary403全文仍待补交。
 
-- public_read_commit: 9202f875f9ff6401a9aa23c3f40cb18ec2d0e437
+- public_read_commit: af580caa45fad8f83069fd86585157cf83fd3963
 - private_read_commit: 12512531c6040565f695220f9e4e03eb29c032b5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

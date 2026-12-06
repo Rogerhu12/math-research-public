@@ -591,3 +591,10 @@ root全文读0ed56676、782d与加强版f4439732，original/global交叉独审�
 ### 2026-12-06 00:09 UTC — 全tame cyclic塔的统一64整化
 
 root全文核6558b5d5，original独审83e0核心通过，root另核补充fixed-rotation Vandermonde维数和实际原P_{d,q−1}非零来源。逐Sylow保真实unstabilized parent recurrence、12n恒等与h≤3整逆；Haar单位频率Euler-product取消full-generator density，证明最后ζ界不另假定Mertens。斜率零窗口与随机方向house严格分开。前置exact CM两篇已推e45522c5d3e51d651b7453d38ded73e22dc40423；终端offline继续API保存，最近actual pull记录不更改。
+
+
+### 2026-12-06 00:10 UTC — 原带符号period的唯一old genus
+
+root全文核8ce9cc9b与全even定本2e41d56e，original独立全文通过。逐项核remote rational unary rotation从整非零section标定（不用centre=0）、E_q indicator、actual p slope和ideal/unit两个CM方向；Chebotarev在固定multiquadratic群分离，保χ_D(q)=−1 linear项。global单位ratio仅±1所以evenness足够；j>h精确保持inflated父层，不能冒称primitive interpolation。前置谱提交e45522c5、全塔64提交49267810c3545b38305df6b6d05554a41e4f1f74。HANDOFF压缩旧接口为出处索引，完整证明和log未丢。
+
+00:10:50 API primary read403，genus尚未提交；00:11:41.840 UTC新原生depth1/tree0/cone-sparse实际pull成功f48b718811d2a55342835da4779989ac6354870f，根/题面原blob不变。现在在该clean副本写入同一已审genus结果并实际pull --rebase后推。
