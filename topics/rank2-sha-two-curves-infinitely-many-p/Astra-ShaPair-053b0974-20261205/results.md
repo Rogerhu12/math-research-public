@@ -167,3 +167,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R136 原虚角正纤维与固定 Gaussian 同源 pencil](results/R136-the-original-imaginary-angular-factor-and-the-fixed-isogeny-pencil.md)：plus原B_im⁴=G_+(0)^(8s)；固定旧Legendre两轨period非挠；完整marked transport两方向均Z_Q^137，原角到Z比较仍未证明。
 
 - [R135补篇：原两行的固定Cartier空间和共同系数高度](results/R135-supplement-fixed-cartier-space-and-common-coefficient-height.md)：真实norm-Q表示产生同源原迹，Cartier坐标界34/54，共同denominator 2^O(H)和house exp(O(H))；高坐标未识别为same usual约束。
+
+- [R137 原219×3角的整个通常主部](results/R137-the-entire-usual-primary-part-of-the-original-219-angular-product.md)：保fine g3与原Φ，12旧sheet、trace6H；usual阶p^a元迫两原角modp^a零，全大split/inert p且例外独立Q/a/ℓ。解除旧平方半深度损失；水平非零仍未证。
