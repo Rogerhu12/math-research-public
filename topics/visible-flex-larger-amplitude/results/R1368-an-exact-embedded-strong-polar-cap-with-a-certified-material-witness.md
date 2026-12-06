@@ -213,6 +213,6 @@ $$
 \texttt{node computations/larger\_strong\_cap\_enclosure.js embedded}
 $$
 
-The accompanying public workflow repeats both commands and retains their logs and SHA-256 values as runtime artifacts. Its completed run identity will be appended after that execution returns. Only the complete executable definition and proof are committed; the generated numerical outputs remain reproducible runtime data.
+The complete [public run 47717286273](https://github.com/Rogerhu12/math-research-public/actions/runs/47717286273), job 146296430580, succeeded at commit `0d4eb464dcf94bcb22d7db5e90d44c9a9f452e20` with Node 22.23.5. Its entire job log was retrieved and read. Both commands reproduce every displayed 30-place bound. The exact published source is Git blob `ccae86e32c613bd9756dfd4245ab214d646df758`. Artifact 16015327635 has 1388 bytes and ZIP SHA-256 `62891cbd1a2128118d288c43de41cdd8891c597ecc7721832f4b5abfa21cefcb`. Only the complete executable definition and proof are committed; the generated numerical outputs remain reproducible runtime data.
 
 The exact metric and embedded disk are now available as a strong actual donor. The ongoing problem is to construct a single same-metric closed thick extension, not to combine this cap's bounds with an unrelated closed body's reach or diameter.
