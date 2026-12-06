@@ -1,0 +1,203 @@
+{
+  "schema": "q151-measured-original-readback-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "original_ref": "4470bf148d4586c3c9fa57c9d9d79f77ecc4c66b",
+  "original_sources": [
+    {
+      "path": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/output/H010_free30_3999/actual_H010_free30_intermediate_3999_and_fine_4035.json",
+      "bytes": 25432,
+      "sha256": "9ac405c8847e5965be41bb08a9f7ae8178e4d86cdae934e08763a27dc59745e4",
+      "git_blob": "41e865c227dba3153b4087b33db321ed18d6d51a"
+    },
+    {
+      "path": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/output/H010_free30_3999/combined_identity.json",
+      "bytes": 4947,
+      "sha256": "e4bac2b44a5546c1e247f9d8d0cf87625eac772b3c86a60eeb9b66658298095c",
+      "git_blob": "92c301d7ad17307d7c4e9de187e16a45f933f945"
+    },
+    {
+      "path": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/output/H080_fixed_free50/actual_H080_fixed_free50_1869_source_and_faces.json",
+      "bytes": 27268,
+      "sha256": "c8d8fac86e29f5efe30e6a913776f54eb82cd2e8723ec175be1a0d0406663c96",
+      "git_blob": "5dc71e4560275cec3543dad59cd065cee943b8b8"
+    },
+    {
+      "path": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/output/H080_fixed_free50/peak_field/terminal.json",
+      "bytes": 15061,
+      "sha256": "d689a7f9a1a34c953a7a2fd09f40d5c65382fc10bcb801d4c3a5a3b74599bd9f",
+      "git_blob": "7704b369a1134658bd804e372cb37931e81fc17d"
+    }
+  ],
+  "ordinary_source_index": {
+    "path": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/output/completed_3999_and_out50_original_numerical_document_sources.json",
+    "bytes": 2537,
+    "sha256": "333c0b05aca770d883bdd4e537fa3703ad985acaf84068f4c29389a8f0a3f844"
+  },
+  "original_run_3999": 47698475120,
+  "original_run_out50": 47692785762,
+  "transfer_run": 47717105722,
+  "free30_3999": {
+    "accepted": true,
+    "physical": 3999,
+    "allowed": 3992,
+    "actual_x": "d2cfc62077e175b6b53fb37a8d64926400592b77ab27ef8f3061b3873d999961",
+    "fine_x": "1b62e78d54c1543be7482810c8cdc044aa1458c4182d7e63a21939c957965a57",
+    "stationarity": {
+      "G3": 0.000012577517125900566,
+      "G5_even": 0.000012577606584749311,
+      "G5_odd": 0.000012577606583950232,
+      "G5_256": 0.000012577606584372109
+    },
+    "independent_source_comparisons": {
+      "G3_to_G5_even": {
+        "total_J": {
+          "first": 0.00016758134567443616,
+          "second": 0.0001675813458159375,
+          "absolute_difference": 1.4150133972531953e-13,
+          "relative_to_second": 8.443740503238178e-10,
+          "passes_2pct": true
+        },
+        "membrane_J": {
+          "first": 0.0000014863477637846532,
+          "second": 0.000001486347790287396,
+          "absolute_difference": 2.6502742735872234e-14,
+          "relative_to_second": 1.7830781536498763e-8,
+          "passes_2pct": true
+        },
+        "bending_J": {
+          "first": 0.0001660949979106515,
+          "second": 0.0001660949980256501,
+          "absolute_difference": 1.1499858682505193e-13,
+          "relative_to_second": 6.923663457179648e-10,
+          "passes_2pct": true
+        },
+        "quadrature_mid_abs": {
+          "first": 0.00013905528778162464,
+          "second": 0.00013908364969497249,
+          "absolute_difference": 2.8361913347849143e-8,
+          "relative_to_second": 0.0002039198238617573,
+          "passes_2pct": true
+        },
+        "quadrature_exterior_abs": {
+          "first": 0.000774376426944818,
+          "second": 0.0007743983192127258,
+          "absolute_difference": 2.1892267907893705e-8,
+          "relative_to_second": 0.0000282700354129771,
+          "passes_2pct": true
+        },
+        "quadrature_interior_abs": {
+          "first": 0.0007670941145346934,
+          "second": 0.0007686968949327621,
+          "absolute_difference": 0.0000016027803980687202,
+          "relative_to_second": 0.0020850616265451617,
+          "passes_2pct": true
+        }
+      },
+      "G5_even_to_G5_256": {
+        "total_J": {
+          "first": 0.0001675813458159375,
+          "second": 0.0001675813458158599,
+          "absolute_difference": 7.760177049564998e-17,
+          "relative_to_second": 4.630692641704859e-13,
+          "passes_2pct": true
+        },
+        "membrane_J": {
+          "first": 0.000001486347790287396,
+          "second": 0.0000014863477902867958,
+          "absolute_difference": 6.001228431296718e-19,
+          "relative_to_second": 4.0375667596200756e-13,
+          "passes_2pct": true
+        },
+        "bending_J": {
+          "first": 0.0001660949980256501,
+          "second": 0.00016609499802557309,
+          "absolute_difference": 7.700545930078295e-17,
+          "relative_to_second": 4.63622988146378e-13,
+          "passes_2pct": true
+        },
+        "quadrature_mid_abs": {
+          "first": 0.00013908364969497249,
+          "second": 0.0001393337534607917,
+          "absolute_difference": 2.501037658192125e-7,
+          "relative_to_second": 0.0017949976915650329,
+          "passes_2pct": true
+        },
+        "quadrature_exterior_abs": {
+          "first": 0.0007743983192127258,
+          "second": 0.0007809796783194101,
+          "absolute_difference": 0.000006581359106684246,
+          "relative_to_second": 0.008427055516792282,
+          "passes_2pct": true
+        },
+        "quadrature_interior_abs": {
+          "first": 0.0007686968949327621,
+          "second": 0.0007686968949327621,
+          "absolute_difference": 0,
+          "relative_to_second": 0,
+          "passes_2pct": true
+        }
+      }
+    },
+    "adjacent_actual_3999_4035": {
+      "total_J": {
+        "first": 0.0001675813458158599,
+        "second": 0.00016758134825158773,
+        "absolute_difference": 2.435727834704249e-12,
+        "relative_to_second": 1.4534599823409475e-8,
+        "passes_2pct": true
+      },
+      "membrane_J": {
+        "first": 0.0000014863477902867958,
+        "second": 0.0000014867092728241307,
+        "absolute_difference": 3.6148253733489853e-10,
+        "relative_to_second": 0.00024314272059945634,
+        "passes_2pct": true
+      },
+      "bending_J": {
+        "first": 0.00016609499802557309,
+        "second": 0.0001660946389787636,
+        "absolute_difference": 3.5904680948219483e-10,
+        "relative_to_second": 0.000002161700170997702,
+        "passes_2pct": true
+      },
+      "quadrature_mid_abs": {
+        "first": 0.00013933970029871365,
+        "second": 0.0001393248814989212,
+        "absolute_difference": 1.4818799792457298e-8,
+        "relative_to_second": 0.00010636147422506181,
+        "passes_2pct": true
+      },
+      "quadrature_exterior_abs": {
+        "first": 0.0007809844056570101,
+        "second": 0.000780989213225784,
+        "absolute_difference": 4.807568773851703e-9,
+        "relative_to_second": 0.0000061557428610244265,
+        "passes_2pct": true
+      },
+      "quadrature_interior_abs": {
+        "first": 0.0007686968949327621,
+        "second": 0.0007686716748093841,
+        "absolute_difference": 2.5220123378035496e-8,
+        "relative_to_second": 0.0000328100074512172,
+        "passes_2pct": true
+      }
+    },
+    "scope": "Closes this existing free-amplitude spatial comparison only; reuses the actual fine field."
+  },
+  "held_out50": {
+    "entire_field_accepted": false,
+    "reason": "The original 512 and corrected 1024 material fields are not stationary in the other independent rule; the membrane-strain peak still changes.",
+    "fixed_physical": 1875,
+    "fixed_allowed": 1869,
+    "actual_x": "9cc0bb3e6d5fccc0bfbe19ae2b86cb4e0da9685c21c442d9282c15ea6e38f7bf",
+    "corrected_1024_projected_inf": 1.916830813388788e-7,
+    "same_current_field_512_projected_inf": 0.028911253376658674,
+    "old_field_1024_projected_inf": 0.028181908677826138
+  },
+  "unchanged_fixed_control_count": 21,
+  "unchanged_fixed_primary_quantity_count": 126,
+  "held_path_controls": 595,
+  "stationarity_gate": 0.00002,
+  "adjacent_relative_gate": 0.02,
+  "new_equilibria_by_this_readback": 0
+}
