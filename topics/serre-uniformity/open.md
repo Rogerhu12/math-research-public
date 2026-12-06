@@ -2,6 +2,8 @@
 
 ## 当前全局门与最新结论
 
+- **R1997：原负权四的真三 Selmer、射线类群及低点交线**：[R1997](results/R1997-original-negative-weight-four-ternary-Selmer-ray-classes-and-low-local-points.md)：同一f₋χ−p的实际π有限群维数准确2k_p+2·1_{p23mod24}，k_p来自指定导子二/最大阶类群商。p11mod24且k_p=0迫负中央非零；中央零必有判别式−p或−4p且3全裂的三次域。高低模π³保留真三挠Bockstein交线，中央零进一步迫低曲线Sha[3]非零或生成元三处自由坐标三可除；p23的指定类群条件已支付前项。83精确例在ε=+仍非零，不推联合密度或全族单位。
+
 - **R1996：全原点的固定满二 Jacobian 与原循环秩增长**：[R1996](results/R1996-all-original-points-fixed-full-two-Jacobian-and-cyclic-rank-growth.md)：在F=KQ(E[2])上用同一J₂(p)及原λ，三种超奇标记皆有两个不同锚。真好素Hecke消子U=P₆(Tᵣ)−1−r⁶消去循环挠H¹，直接检验UTₙγ给自由格独立；固定r⁶的短核/域外格点计数给k≫√p/log²p。高ℓ全层、二三固定惯性损后，同一原总域上rank增量≫√p/loglog p。不声称非p定位为零或Q单处WC，亦未获反向秩界。
 
 - **R1995：原1728节点的三标记、有理单处WC及同域真秩**：[R1995](results/R1995-original-1728-cubic-marking-rational-WC-and-dihedral-ranks.md)：j=Jy³的真三标记在原1728处仍有两不同锚；先按δ=χKχ−3扭再Cor降Q，Mackey使类在原H=cut12λ本身分裂，非p地方全零。三次反部真3-local四阶型及形式群给高ℓ无挠、2挠≤2、3挠≤27；源i给k≍√p独立Hecke列，高ℓ满Selmer余核/每层重数及二三固定损后rank≫√p log²p/loglog p。三种原约化的必要条件已覆盖，仍无绝对排除。
