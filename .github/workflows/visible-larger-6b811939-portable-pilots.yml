@@ -1,0 +1,38 @@
+name: Larger portable boundary pilots
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-portable-pilots.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_block_lobatto*.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_outward_resonance.js'
+permissions:
+  contents: read
+jobs:
+  pilots:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Validate the bordered solver and replay actual design probes
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p results
+          node --version | tee results/node-version.log
+          topic=topics/visible-flex-larger-amplitude/computations
+          node "$topic/larger_block_lobatto_check.js" | tee results/boundary-check.log
+          node "$topic/larger_outward_resonance.js" branch original .37563 3 22 | tee results/original.log
+          node "$topic/larger_outward_resonance.js" branch compact .394348416 3 24 | tee results/compact.log
+          sha256sum results/*.log > results/logs.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-portable-boundary-pilots
+          path: results/
+          retention-days: 30
+          if-no-files-found: error
