@@ -14,8 +14,8 @@ jobs:
     steps:
       - name: Recover the two true components and the directed spatial and radial enclosures
         run: |
-          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/b91d24705965cc9a7c7243f0fa63ff34c32960e4/topics/visible-flex-new-mechanism/scripts/r940_run_the_complete_positive_exit_to_a_flat_cone_and_develop_its_entire_ruled_annulus_in_the_original_material_labels.py' -o whole.py
-          test "$(git hash-object whole.py)" = ee88eaff27c864d78f6e990cce9493f48cfb89a8
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/58f69f752dade7bb7090cb5645f38ea845262427/topics/visible-flex-new-mechanism/scripts/r940_run_the_complete_positive_exit_to_a_flat_cone_and_develop_its_entire_ruled_annulus_in_the_original_material_labels.py' -o whole.py
+          test "$(git hash-object whole.py)" = dfbab28f8c1dee939a29213f8d57fa3a9b3fdc0a
           curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/0a8eb85a2efbb4db0deb180768525f824479c7fe/topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_two_physical_positive_rim_disks_against_their_static_lids_from_an_enclosed_radial_rotation_transport.py' -o cap.py
           test "$(git hash-object cap.py)" = ac52db7fb5c285524107e919a120bff14a48ddc7
           curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/3bd5c4a12091b83892ea017dc84a0cf98e3d4e30/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_first_positive_curvature_exit_and_both_actual_principal_meridians_of_the_seven_variable_mean_disks.py' -o radial.py
