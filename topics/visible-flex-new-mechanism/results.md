@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [A smaller tilted one-wave minimal annulus has a complete radius-1.1 normal strip](results/R940-near-pair-normal-ball-certificates-on-one-sided-radial-minimal-annuli-only-use-curvature-up-to-the-actual-outer-cut.md). The actual m2/k1, R0=2, q=.01..20 piece has full near/far normal-ball bounds and substantial curvature room; closed placement and bridges remain to be paid.
+
 - [The centered shell excludes a whole neighborhood of the former minimal pose](results/R940-removing-the-remote-support-still-leaves-a-whole-neighborhood-of-the-original-five-wave-placement-incompatible-with-a-closed-unit-scale-tube.md). Both possible global normal orientations conflict with true opposite-side balls. Forty changed-hardware tests and 26 further held placements document which actual designs still fail.
 
 - [Interior rolling balls exclude the old distant lower support point from every thick closed completion](results/R940-interior-rolling-balls-exclude-the-distant-lower-support-point-from-every-thick-closed-completion.md). Exact rational bounds rule out the former P-extension even though all three-piece surface tests pass; the next body removes that extension.
