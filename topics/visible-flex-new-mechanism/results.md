@@ -50,6 +50,8 @@
 
 ## 历史索引
 
+- [Three fixed orthogonal mirrors give an exact global material-displacement formula](results/R939-three-fixed-orthogonal-material-reflections-make-the-supremum-spatial-displacement-the-exact-rigid-invariant-material-distance.md) Proved for continuous equivariant embedding families. An eight-point signed orbit gives a lower bound for any two equivariant maps, including unverified numerical candidates.
+
 - [The actual parallel waist limits two marked diameters at one ppm](results/R939-the-length-of-the-inward-parallel-waist-limits-the-two-marked-diameters-of-a-thick-reflection-symmetric-spindle-at-finite-metric-tolerance.md) Proved finite-tolerance bound <1.064 for the difference test and <1.354 for either individual chord on the frozen short cap sphere; the full material displacement may be larger.
 
 - [Six finite corrections on the frozen thick ellipsoid-capped sphere](notes/2026-12-06-47585420016-six-finite-corrections-of-the-frozen-ellipsoid-capped-sphere-reach-one-ppm-at-two-amplitudes-and-lose-the-outer-ball-at-both.md) Measured endpoint Gram errors at amplitudes .05 and .10 fall below one ppm; both exterior ball tests and intermediate metric tests fail.
