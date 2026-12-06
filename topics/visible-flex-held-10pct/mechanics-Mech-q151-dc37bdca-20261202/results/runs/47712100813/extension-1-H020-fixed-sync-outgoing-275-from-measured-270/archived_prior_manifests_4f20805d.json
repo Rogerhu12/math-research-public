@@ -1,0 +1,8 @@
+{
+  "source_commit": "3b99c8e3071a7900ecda8b0bef2f67180427ddb5",
+  "retained_current_manifest": "results/runs/47712100813/extension-1-H020-fixed-sync-outgoing-275-from-measured-270/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2237,
+  "tracked_directory_before_bytes": 199831683,
+  "registry_sha256": "18b0e9eab40527034ce7bd166dbc8b7b99dcd3fcb9ffda3e25e6c795d1959b00"
+}

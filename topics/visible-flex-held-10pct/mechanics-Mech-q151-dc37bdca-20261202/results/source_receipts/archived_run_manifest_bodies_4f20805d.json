@@ -8957,6 +8957,14 @@
       "producer_script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py"
     },
     {
+      "path": "results/runs/47712100813/extension-1-publish-H080-fixed90-actual-projected-full-3009-field-and-response/run.json",
+      "bytes": 2237,
+      "sha256": "3811dd8d9a8c4d257ef5485ad3cb39eb2f46cdaa870ce564ae3bf600b1580c72",
+      "git_blob": "16a589c98ac28e5e521eb172f5f0f61df07a6059",
+      "source_commit": "3b99c8e3071a7900ecda8b0bef2f67180427ddb5",
+      "producer_script": "publish_measured_projected_material_field_and_response_from_its_original_archive_4f20805d.py"
+    },
+    {
       "path": "results/runs/47712100813/extension-1-read-H080-soft-sync-90-measured-springs-peaks-and-source-rules/run.json",
       "bytes": 2144,
       "sha256": "12ef8c1c6e8fe62a574d5eb93b45ae63dd25cf605506b9b005b8ffc29f5f8e41",
