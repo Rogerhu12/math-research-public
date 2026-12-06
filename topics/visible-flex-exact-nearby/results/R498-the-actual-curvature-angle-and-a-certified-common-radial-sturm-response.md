@@ -194,3 +194,30 @@ For inward distance $t$ from the turning circle into the positive cap set $\kapp
 Indeed $q_0=\langle-wB_{\theta\theta}/\sqrt W\rangle>.1465$ from $w>.9987$, $-B_{\theta\theta}>.3882$ and $W<7.001$ at the true root. The first bound is in the [full metric bridge estimate](../notes/2026-12-06-e68bc6c3-R487-low-schur-root-bridge-strip.md) and the other two in R496. For an interval $[a,b]$, every integer $j$ with $(a+12.42)q_0/3\le j\le(b-12.42)q_0/3$ gives an eigenfrequency in that interval by the preceding angular variational bound. The two integer ranges have lengths greater than 10 and 13. On the southern side the complete envelope at $\nu=3360$ is within factors $1.00079$ to $1.00397$ of $A$; at $\nu=8192$ the factors are $.99999$ to $1.00265$.
 
 The actual radial variation can be located independently: at $t=.002$, the ratios $k(\tau_0\pm t)/(\kappa t)$ are in $(1.01125,1.01126)$ in the south and $(3.55487,3.55488)$ in the north. These endpoint prices use the certified Q160 root brackets and signed-curvature jets of the actual continuous metric. For the Airy constant use $-\operatorname{Ai}'(0)/\operatorname{Ai}(0)=3^{1/3}\Gamma(2/3)/\Gamma(1/3)$. The checker integrates $y^{p-1}e^{-y^3}$ on $[0,3]$ between the exact alternating Taylor polynomials of degrees 127 and 128 in $y^3$, for $p=1,2$. The omitted integral is bounded by $e^{-27}/3^{4-p}$, and the positive exponential series proves $e^{-27}<10^{-11}$. Integer cube-root brackets finish the comparison. These form bounds concern the positive cap. The complete central return and its spectral gap remain separate. [Directed checker](../notes/2026-12-06-e68bc6c3-R498-finite-frequency-polar-Airy-comparison.mjs) · [Output receipt](../notes/2026-12-06-e68bc6c3-R498-finite-frequency-polar-Airy-comparison-receipt.json)
+
+## The actual mean curvature labels and four ordered angular eigenmodes
+
+On the same two true turning circles the [complete angular average](../notes/2026-12-06-e68bc6c3-R487-low-schur-optical-row-prices-receipt.json) gives $1.00700399846468<q_S<1.00700448657088$ and $.91952407671725<q_N<.91953089146987$. The following intervals apply to the ordered even threefold eigenmodes of the actual $L_0$. For an eigenfunction of norm one we bound its full cap Dirichlet-to-Neumann form. A common lower or upper spectral multiplier also bounds sums by the Loewner inequality above. Incident modes in a different optical coordinate require conjugation to that coordinate.
+
+| $j$ | South $\sqrt{\ell_j}/q_S$ | South whole form | North $\sqrt{\ell_j}/q_N$ | North whole form |
+|---:|---:|---:|---:|---:|
+| 978 | $[2911,2917]$ | $[407.3992,409.3176]$ | $[3188,3193]$ | $[273.9321,282.4527]$ |
+| 1120 | $[3334,3339]$ | $[445.9054,447.7655]$ | $[3652,3656]$ | $[297.5214,306.0311]$ |
+| 1575 | $[4690,4694]$ | $[559.6332,561.5588]$ | $[5137,5140]$ | $[362.7493,371.3176]$ |
+| 1717 | $[5113,5117]$ | $[592.7493,594.7290]$ | $[5600,5603]$ | $[380.6493,389.2405]$ |
+
+To tighten the underlying spectral offset, set $p=(\log a_0)'/2$ in the curvature angle $\phi$ and $M=\|p\|_\infty$. On the symmetry interval $[0,L]$, $L=\pi/3$, parity gives $p(0)=p(L)=0$. For an eigenfunction set $\psi=\sqrt{a_0}h$, $\lambda_j=\sqrt{\ell_j}>0$, and $Z=(\psi'-p\psi)/\lambda_j$. The factorization gives $\psi'=p\psi+\lambda_jZ$, $Z'=-pZ-\lambda_j\psi$. Writing $(\psi,Z)=r(\cos Y,-\sin Y)$ with the Neumann initial condition gives $Y'=\lambda_j-p\sin 2Y$. Here $\lambda_j>M$ at the displayed orders, and the Sturm nodal count yields $Y(L)-Y(0)=j\pi$. Integration by parts using $(\cos 2Y)'=-2(\lambda_j-p\sin2Y)\sin2Y$ yields
+$$
+ |\lambda_j-3j|\le\frac{\operatorname{Var}(p)/(2L)+M^2}{\lambda_j}.
+$$
+
+A finite variation bound is available from the actual 96-mode field even without further derivative samples. At each true root write $x=\cos y$ for the Möbius material angle. The scalar and its conformal-time derivative are polynomials of degree at most 96 in $x$. The angular Jacobian $d y/d\theta=3J(x)$ has linear $J$. Thus $W(x)$ is a polynomial of degree at most 194 and $B_{22}(x)$ one of degree at most 98. Since $a_0=q_0/(w_0W)$ and $d\phi/d\theta=Q/q_0$, the function $p$ as a function of $x$ is a constant times
+$$
+ \sqrt{1-x^2}\,\frac{R(x)}{B_{22}(x)\sqrt{W(x)}},\qquad R=J W',\quad\deg R\le194 .
+$$
+The real denominator has no zero. Inside $(-1,1)$ the numerator of its derivative after removing nonvanishing factors is
+$$
+ -2x R B_{22}W+2(1-x^2)R'B_{22}W
+ -2(1-x^2)R B_{22}'W-(1-x^2)R B_{22}W',
+$$
+of degree at most 487. If identically zero the variation vanishes. Otherwise there are at most 488 monotonic intervals. Both changes of angle are monotone, hence $\operatorname{Var}(p)\le976M$ on the symmetry interval. Using $\lambda_j\ge3j-M$ and the earlier $M/q_0$ bounds, the normalized offset at $j=1120$ is below $2.191807$ in the south and $1.770806$ in the north. Monotonicity of $D_\pm$ then gives the table by evaluating the same actual curvature model at the two integer frequency endpoints. These prices cover the genuine caps and the final shell. A coupled cap-to-cap spectral gap still needs the intervening propagation. [Directed calculation](../notes/2026-12-06-e68bc6c3-R498-actual-angular-orders.mjs) · [Exact receipt](../notes/2026-12-06-e68bc6c3-R498-actual-angular-orders-receipt.json)
