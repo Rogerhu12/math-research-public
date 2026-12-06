@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-06 06:38:10 UTC / e796fb3badb80d6782ff10d7acc8624608a143f5**。
 私库最近实际终端 pull 为 **2026-12-06 06:38:09 UTC / 18e18164c599dd8d24dd552098f42a2c5fcd0437**；QUEUE本会话/2026-12-02进行中。
 
-已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。私QUEUE05:58实读 blob **a335682226ea297e2384f9d712f60d01e6a0d739**，本会话/2026-12-02进行中，每次native还核本行。每pull/NFF查两README，变只读diff即遵守/记SHA；不force，QUEUE旧比例不覆盖题.1。
+已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。私QUEUE06:54实读 blob **a335682226ea297e2384f9d712f60d01e6a0d739**，本会话/2026-12-02进行中，每次native还核本行。每pull/NFF查两README，变只读diff即遵守/记SHA；不force，QUEUE旧比例不覆盖题.1。
 
 **当前native47613691552/J145968896822** 成功真实双pull bootstrap后才退旧47593144738；每20min实际双partial clone/pull/NFF重基推。trigger **c909ad362db5bfc815e91c8a97c8f36a95c1eaea**、wf **d90f5670**，源 **8ae463c0/2470ecfe**；320min，**10:45 UTC前接替**。无电脑/attach，根§8小UTF8 API＋授权Actions，PAT未用/存。第13共享403 **06:12:28–06:27:29**已恢复，集中5/10min探针，原科学与native未重触。12次及更早见前态。
 
@@ -65,7 +65,8 @@ rectifying **五条** 中央闭非平带真g≈2.1e−15，κ.962–.990，现�
 
 **新硬片严扩域 cf0d7afe/4e7fd9f6**：
 results/R940-the-entire-Enneper-disk-keeps-the-sharp-focal-normal-strip-through-the-optimal-parameter-radius-square-root-two.md。
-完整 **rho≤sqrt(2)** 有 d²≥C|N·d|，普通法条|s|<C/2单射正规，参数域锐；原rho≤1证明fd082ec7保留。675个BigInt Bernstein系数全非负已实际核，源 **d0df9382**；唯一独立重放trigger **461600fe**，未返不冒报。边界法锥/跨片仍付。
+完整 **rho≤sqrt(2)** 有 d²≥C|N·d|，普通法条|s|<C/2单射正规，参数域锐；原rho≤1证明fd082ec7保留。675个BigInt Bernstein系数全非负，源 **d0df9382**；独立 **47618074835/J145982690233** 也实返全过，art **15974353193/5946B/7101a824**。边界法锥/跨片仍付。
 
 新静体改为真水平特征圆口、双圆凸域的完整圆滚＋竖圆柱片。**e9f93ca9/69432f3d** Jordan/core门迫 **a≥2r**，更给每个z0∈(−r,3r)的负core窗ρ≤a−sqrt(4r²−(z0−r)²)；原a≈r硬窗全部排。新的同轴δmat=2q²硬标充分证/真实半转倾盘门正在接入；可释放Q∈SO3及真实水平偏心T，桥公式仍Rz(−τ)X(x,u+τ)。
-global唯一新trigger **8cb5a065**，先核完整球/必内球D/真实核心窗口；root正改真实平口六jet母源，得到正硬窗再拟合，不续旧球腰。
+**47618080538** 新静下体已得两真正硬窗，c=.11主选：q=.865766/H2.119942/r.4997/a1.0114/ell1.0184/rs.5022/ramp.0035/side.028；硬D<4.993516104、6球余>.0020876387、δmat≥1.49910153351，整轴内球通道也严过，**610a1a60/fb37271e**。未知完整桥仍未成。
+**root唯一47620013102**，trigger772f4cad，src **2ff5e94b**/cfg **52694685**/wf e7ceeeb9。真水平口＋反向真实圆滚领，18上下/自球＋轴通道＋inside-center初D＋L≥4.59从首轮同解；真必要L>4.581262。完整定义/六jet/每接受全参数历史见[新桥记录](notes/2026-12-06-the-new-horizontal-lid-enters-one-complete-spatial-bridge-with-all-ordered-balls-and-the-true-inner-hull-diameter.md)。M9只作粗初值，不冒精确有限带。global新unknown-g角解析锁定a457fe6b正在原盘外释放真非解析四月牙，唯一985242d2；径/角/PDE精化与同一g仍须闭。
