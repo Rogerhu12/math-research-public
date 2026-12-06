@@ -117,7 +117,7 @@ def main():
         if not registry.exists():
             continue
         body = registry.read_bytes()
-        if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "d1771ab1e3cfa9eace78ea690b303f80865b75905ba882d3cacc13bbb974b03d":
+        if member == "closed_source_statistics" and hashlib.sha256(body).hexdigest() != "c8eb84efa6446b452f2822990bde211387a7deafea2f66a382b106d7fb81b144":
             raise ValueError("Different registered source timing and cache reports")
         data = json.loads(body)
         if data["schema"] != schema or data["owner_session"] != "Mech-q151-4f20805d-20261202":
@@ -163,7 +163,12 @@ def main():
             cache = len(parts) == 6 and name.name in ("fixed_geometry_cache.json", "independent_geometry_cache.json",
                                                      "phase_sample_cache_stats.json")
             timing = name.name == "source_phase_times.json" and name.parent.name in ("G3", "G5", "G5_even")
-            matches = measured_case and (cache or timing) and item.get("git_mode") == "100644"
+            material_calls = len(parts) == 6 and name.name == "actual_material_search_call_times.json"
+            transport = (len(parts) == 6 and parts[:2] == ("results", "runs") and parts[4] == "output"
+                         and name.name == "registered_blob_prefetch.json" and (parts[2], parts[3]) in (
+                             ("47601112973", "extension-2-rules-refresh"),
+                             ("47604181157", "extension-1-read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks")))
+            matches = ((measured_case and (cache or timing or material_calls)) or transport) and item.get("git_mode") == "100644"
         if member == "coarse_compressed_readback":
             from archive_retired_coarse_readbacks_4f20805d import permitted
             parts = name.parts
