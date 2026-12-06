@@ -93,7 +93,7 @@ def read(z,field,hvalue=None,save=False):
         own=[float(tree.query(X+sg*r*N)[0].min()-r) for sg in (-1,1)]
         opp=float(cKDTree(X-r*N).query(X+r*N)[0].min()-2*r)
         rec.update(upper_ordinary_gaps=own,upper_opposite_gap=opp,
-            passed_finite=score>0 and min(own+[opp])>-2e-8)
+            passed_finite=bool(score>0 and min(own+[opp])>-2e-8))
         return rec,dict(position=P,normal=Q,marked_initial=M0,marked_terminal=M1,
                         plane_normal=e,plane_height=h,radius=r,parameters=np.array(z))
     return rec
@@ -101,8 +101,24 @@ def main(config,out):
     start=time.perf_counter();cfg=json.loads(config.read_text());out.mkdir(parents=True,exist_ok=True)
     write(out/"restore-receipt.json",restore(cfg["parent"],out/"retained"))
     with np.load(out/"retained"/"d025-c040-disk-and-jets.npz") as f:data=dict(f)
+    resume=out/"resumed-first-cut"
+    write(out/"resume-receipt.json",restore(cfg["completed_first_cut"],resume))
     rows=[]
     for ci in (2,3):
+        if ci==2:
+            with np.load(resume/"actual-tilted-double-cut2.npz") as old:saved=dict(old)
+            # The actual optimized mirror and both whole hard fields survived the
+            # JSON scalar failure. Restore them; do not repeat that optimization.
+            full=fields(data,ci,True)
+            rec,_=read(saved["parameters"],full,hvalue=float(saved["plane_height"]),save=True)
+            hist=json.loads((resume/"new-plane-history-cut2.json").read_text())
+            rec.update(cut_index=ci,working=hist[-1],physical_evaluations=0,
+                       restored_completed_geometry=True,recomputed_lost_scalar_aggregates=True)
+            np.savez_compressed(out/"actual-tilted-double-cut2.npz",**saved)
+            write(out/"new-plane-history-cut2.json",hist)
+            rows.append(rec);write(out/"summary-so-far.json",rows)
+            print("RESTORED_TILTED_DOUBLE",json.dumps(rec,allow_nan=False),flush=True)
+            continue
         field=fields(data,ci,False);B=field[3];hist=[]
         # A positive minimum tilt keeps this run separate from the horizontal
         # plane search already owned by the global construction. Both sides of
