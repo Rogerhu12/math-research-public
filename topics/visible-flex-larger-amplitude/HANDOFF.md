@@ -87,6 +87,8 @@
 
 - 570e32930b9530a2a0a4ea8c3df0344b1326380f
 
+- 89a3fccd05a98a102a45e26fcdd46c243e209a74
+
 继续每次真pull读根/题规则差异并记全号，至少每小时一次；API不算。隔离public-publish普通push，NFF立即pull --rebase循环。mother-publish真pull0e613927b7020b37caca317d80e6a1bd34203e98双README无变；3处旧交接冲突双方全保。
 
 [接手前完整交接](https://github.com/Rogerhu12/math-research-public/blob/44b2a225208b2d83076ce381a53a1e31195c3ff4/topics/visible-flex-larger-amplitude/HANDOFF.md)、[本页压缩前完整记录](https://github.com/Rogerhu12/math-research-public/blob/2efe295663526b0a37fb7ff8b6cebe7cab6c281b/topics/visible-flex-larger-amplitude/HANDOFF.md)、[open](open.md)保留全部旧任务、失败、未知、活父责任；没有注销。专职[全局GAPS](GAPS-Astra-larger-199e704e-20261206.md)仍在维护。
@@ -95,15 +97,15 @@
 
 [完整旧H](https://github.com/Rogerhu12/math-research-public/blob/0fba54fc0db0ad42d8a41906f409a75a580d981a/topics/visible-flex-larger-amplitude/HANDOFF.md)、open与GAPS保留全部源参、身份、失败、未知和活父责任；没有注销。
 
-R1330同8bb/3675/da28的完整闭族已付2.56921<D<2.56925、reach≥.256926、δmat>.51840466>.20177D、δE>0；极领Gram≤8.633e−7，主肩约.0038。其几何界不转借新物面。原5a0b/da28按原命令从公开输入逐字重生：run47584997377/job145877841075、artifact15959977673，永久workflow visible-larger-199e704e-r1330-parent-regeneration.yml。
+R1330旧完整闭族8bb/3675/da28已付D<2.56925、reach≥.256926、δmat>.51840466及δE>0，但主肩Gram约.0038；几何不借新体。原5a0b/da28公开逐字恢复run47584997377。
 
-R1348/51同61e/435b肩连续1ppm、±.2581法映射嵌入、κ<3.85，两桥仍欠。R1353 c31/dc64本地左延证已成，但435b/5dc3/45e7缺实际公开父恢复，不冒用新7e。R1354独立7e从公开源真实自零再生，656片/693箱全1ppm和同法管成功，详其证明/run47588663927。新R1358候选44a为同一.52宏腰接非平肩，数值Gram2.07e−7、κ3.703705；897片全角有向核继续。两源与公开自零workflow已7d2adb63fc3605f1689a780390d9a2e750d2754f，未冒称整域证或闭合。
+R1348/51同61e/435b肩全1ppm及±.2581法管，双桥仍欠；R1353 c31/dc64本地左延已成，435b/5dc3/45e7仍缺公有父恢复入口。R1354独立7e公有重生和全证run47588663927成功。新R1358同一44a宏腰+双真内肩已public run47592711458/job145902532589实际通过937 Gram交片与897几何片，|X|<1.27、κ<3.84、法管±.255、材料距>.5199；纯相移同像。证明89a3fccd已公开，外帽/像差/原tol精化还欠。继续单场跨原接缝的完整GC BVP及同44a加密。
 
 旧R1332/33/36/40/41/42/43及035a/ff55/48d/4a1f全部失败、父输入和继续责任保留于8677207完整H、open与GAPS。R1349全柱盘/负肩领连续Gram<2.3e−7、四档固定输入真加密；外圈自由。
 
-R1350 public a3fb完整极盘Gram≤3.16e−9，run47583648821/artifact15959756718。R1355将同盘、同边圈和可展锥真正C²拼成完整[0,R+1]嵌入盘：Gram≤5.71925449688e−7，R+1/8192后精确，向外J>.476059、纯锥κ<.366573。实际run47588569638/job145889313677/artifact15960579724成功，三回执同本地。新R1356完整证/源已就绪：帽κ<.691632、修正锥领κ≤.913011299；全盘±.8法映射嵌入由凸材料域的弦—法线估计证明，不称有边集reach。完整闭肩仍欠。32帽响应+17经线+10腰r''控件继续真实回代，换设计不叫固定输入精化。
+R1350/55 public a3fb正则极盘和同边圈完整锥已真正C²拼成[0,R+1]嵌入盘，Gram≤5.72e−7。R1356补全部二阶，帽κ<.691632、修正锥领κ<.913012、全盘±.8法映射嵌入（非有边集reach）。实际public run47593009310/job145903481189/artifact15963965918成功，两stdout SHA同本机；证源328a0d5f，回执8942029f。真实闭肩继续。
 
-R1352独立非平面腰宽.28、精确平g、整带嵌入、κ<3.215125。若同一闭延拓在比较两相位有固定极差2aez，则含反射材料商≥2Ha/√(H²+a²)，H=.34。该设计两个肩、两极、全部相位reach/δE和直径尚欠，不能混入61e环。
+R1352非平面真平带宽.28、κ<3.215125；新R1357 Frenet带κ<2.899413、条件材料证>.68660664，源证已读待容量发布。新.54肩R1359四档真加密到网Gram3.24e−8、κ3.252、2R<2.786，开放8点宏证已算；连续核和帽匹配欠，不借旧曲率/全管。
 
 仍须在同一闭实体/同一g兑现整域1ppm、全时强C²族与reach、固定输入真正精化及多个完整共同材料mesh。旧bare-.004及全部未决见open固定历史链。继续真实端接、全局闭合、宏幅。
 
@@ -111,9 +113,9 @@ R1352独立非平面腰宽.28、精确平g、整带嵌入、κ<3.215125。若同
 
 题<200000000B，H<10000B，open<30000B，MD<100000B；新派生数值仅Actions artifacts。源参、独立输入、唯一/活父/未知/末态保留。/tmp可失；offline/137/满盘恢复后补真pull。manual dispatch实403、runs=[]，无变不重试；CLI/push继续。
 
-根15已完输出恢复说明均在notes/2026-12-06-*-recovery.md：q122-missing-two、frontload、nine-geometry、three-source-preparations；相应真实CI与所有保留来源详该文和完整H。源参、四adapter、独立输入、赢家、末态、summary、未知活父、历史观察全保；退役不是数学进展。
+所有source-only退休均有notes/2026-12-06-*-recovery.md永久命令与身份；原源、独立输入、adapter、赢家/末态/未知活父和历史失败全保。退役不算数学。
 
-00:46及01:10UTC重连/502中失败pull不记成功；恢复已真pull，完整读号在上列。01:12后API限流，退避同时继续数学和CLI。ramp34680B源准备报告已由run47589857533/job145893429880逐字重生，artifact15962292087；永久恢复说明0709fea99065cf9296387e28ad5c5acb67b375af、仅该报告退役b2e477bed47b45f1ab2aec2bd7d98734611277e2。pulse8154B/M4012304B两件已本机原命令逐字重生，17741对象消费者全核后退休；永久说明2026-12-06-pulse-m40-source-preparations-recovery.md。公开run尚未取，不称CI成功。
+多次offline/502后均补真实pull；01:12 API限流退避后恢复。ramp已成功公开重生退休；pulse/M40也已真实run47591731085、jobs145899441042/145899440724逐字重生；退役0fba54fc及永久恢复稿保所有消费者。
 
 真实pull/rebase读号：a4747fb585d14ad9c18563e6f2534198cd7f49c7；根与本题README无差异。
 
@@ -124,3 +126,9 @@ R1352独立非平面腰宽.28、精确平g、整带嵌入、κ<3.215125。若同
 真实pull/rebase读号：aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根与本题README无差异。
 
 真实pull/rebase读号：34b44978695119035bffad353bcde3c72d746073；根与本题README无差异。
+
+原完成⑤要求同g/参数/时间范围的全体Gram真加密下降；固定cutoff或小泡固有底噪再小仍仅中间。沿bf5e的原Gram容差为1e−11（母R9036），不能拿BVP/Newton残差代替。
+
+真实pull/rebase读号：cb92409b595b4700e48ee2e289e72d3835fe2c75；根与本题README无差异。
+
+真实pull/rebase读号：a32753f8f21ceff67738dedd62b0c75d66269f67；根与本题README无差异。

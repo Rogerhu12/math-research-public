@@ -15,3 +15,5 @@ Pulse 的 `2026-11-12-strong-initial-speed-pulse-provider-stable-files.json` 和
 
 完整消费者核以a4747fb585d14ad9c18563e6f2534198cd7f49c7的17741个真实文字Git对象执行，零缺失。Pulse仅上述两库存、原resource和新回放workflow命中；M40仅失败manifest、原resource和同workflow命中。新workflow读取固定60321451/86772071历史正文，不消费退休之后HEAD的输出。其发布提交a235d4af7c3d9be5713e6224c1d1f62baf9ea13b；公开run尚未取到，未冒称CI成功。本机实际逐字重生已足证可复算，不增设独立CI冻结门。
 退休前追加检查上述census到7d2adb63fc3605f1689a780390d9a2e750d2754f的5个变动路径，无新增消费者。只删除这两份已完成源码准备回执，共20458B；所有科学输入、源码、真实预检失败和后继状态保留。
+
+补记实际公开执行：[run47591731085](https://github.com/Rogerhu12/math-research-public/actions/runs/47591731085)两job145899441042/145899440724均成功，真实输出逐字重生原/现报告、全部源hash及消费者清单。Pulse artifact15963081586（6229B），ZIP SHA15a10db8c85b4016e637e08aa3971edbf56426885ccd58d16c0d3b0a021a8000；M40 artifact15963046902（7981B），ZIP SHA4dcf4291ba479e9dddf67201348c1b4335abd835fa830272abf78465907b636a。

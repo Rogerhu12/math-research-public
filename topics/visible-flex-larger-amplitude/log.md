@@ -402,3 +402,10 @@ Pulse8154B/M4012304B均在原绝对路径按原resource argv实际rc0，原报�
 ## 2026-12-06 · R1356: the full cap and cone have one thick normal collar
 
 [R1356](results/R1356-a-thick-normal-collar-for-the-entire-polar-disk-and-cone.md)在R1355同一真实物盘上补齐全部二阶几何。727格有理Bernstein与Cartan角缺陷一阶输运付整帽κ≤.691631303803762478；240-bit完整四阶moving-frame Taylor包付真实锥口修正带κ≤.913011298487849588。Cartesian中心、实际C²缝、两图切换均计入。由全盘投影双Lipschitz下界>.902、速度平方<1.006和κ<1，法线弦估计给整个[0,R+1]盘±.8法映射嵌入。局部有边盘不称闭体reach，真实肩部闭合继续。两个新源、完整证明和仅依赖两个已成功public artifacts的push工作流同时公开；派生回执只artifact。
+
+
+## 2026-12-06 · R1358 whole macro waist and true inner shoulders
+
+R1358证明89a3fccd05a98a102a45e26fcdd46c243e209a74：同44a物面公有run47592711458/job145902532589实际全937 Gram交片、897几何片和两端通过；正负完整肩同真腰C²相接，|X|<1.27、κ<3.84、±.255法管及δmat>.5199。纯相移同像，双外帽、真正δE、整闭reach和到原tol的固定输入精化仍欠。工件15963757168，SHAf29ef65316295d4e0f83afd45396e1076d6faaaab7b5cb9c101dc9fe629005b8。
+
+R1356实际run47593009310/job145903481189成功，两个完整二阶回执与本机相同；artifact15963965918，ZIP SHA05883284194d7a84faf034a0284e4c576b77c860ab414324619233804fdaf647。证明已补实际公有执行；有边盘法管不冒闭体reach。
