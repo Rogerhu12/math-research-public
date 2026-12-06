@@ -2,7 +2,8 @@
 
 - [Four static outer points and the unchanged long-cap pole force a strictly positive unmarked endpoint distance for any compatible smooth bridge.](results/R940-a-long-axisymmetric-insert-can-be-certified-on-its-whole-meridian-before-filling-the-remaining-rotational-metric-annulus.md)
 
-- **R940：两张有限四次图的全相位有向核已经实际通过**：[完整公式、实现与唯一原返](results/R940-two-finite-quartic-charts-certify-every-phase-of-the-tilted-inner-cap-ball-pairs.md)。47594547272：510直接有理旋转等式、跨轴区间、切触零、五粗相漏检的精确负见证、四源号全过；仅.035666266s、0新物形/PDE/优化。\n
+- **R940：两张有限四次图的全相位有向核已经实际通过**：[完整公式、实现与唯一原返](results/R940-two-finite-quartic-charts-certify-every-phase-of-the-tilted-inner-cap-ball-pairs.md)。47594547272：510直接有理旋转等式、跨轴区间、切触零、五粗相漏检的精确负见证、四源号全过；仅.035666266s、0新物形/PDE/优化。
+
 - [Two exactly prescribed central angular modes fit the true flat-sleeve radii; four actual profiles expose the remaining length and boundary-trace costs.](results/R940-two-prescribed-angular-Dirichlet-modes-fit-on-a-short-physical-annulus-with-a-uniform-gap-to-every-other-mode.md)
 
 - [两长柄硬件全时有向球、真径与宏标](results/R940-a-long-axisymmetric-insert-can-be-certified-on-its-whole-meridian-before-filling-the-remaining-rotational-metric-annulus.md)。半径1；初硬径<9.788、指定弦幅>3.124。配套[二、三角阶共核且有Diophantine行程的正径中央模型](results/R940-a-positive-radial-profile-has-exact-second-and-third-angular-central-kernels-a-diophantine-travel-angle-and-a-gap-at-every-other-frequency.md)，其两无穷端及一般非线性桥尚欠。
