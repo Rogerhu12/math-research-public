@@ -8419,6 +8419,14 @@
       "git_blob": "ba42b63d49370af35c540c66c99ca352d9d467f5",
       "source_commit": "112d31ea9673021e286bb4364c4bbd96f08f0b3a",
       "producer_script": "read_H060_fixed_free_4131_measured_259_archive_after_80_degrees_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47660587248/extension-1-read-H020-90-actual-full-and-zero-fields-and-original-source-banks/run.json",
+      "bytes": 2399,
+      "sha256": "282f4e28aaed8b80302d339a771d888449435ff1d64b1876d099d71410a5b3f3",
+      "git_blob": "bfec6c0ca742810b94bcb2db066887bf5142b5a4",
+      "source_commit": "452d6b5d755c8c75b767c5aa356086ee909bc51f",
+      "producer_script": "read_H010_45_selected_fixed_amplitude_material_sources_and_responses_4f20805d.py"
     }
   ]
 }
