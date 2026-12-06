@@ -437,3 +437,5 @@ Global 475832/475836/475838 复用两端真场，四短帽初体在独读三阶�
 本题新增asymmetric Actions workflow146523e3；共享App403于15:05:52起、15:25:31已恢复，期间源码/完整证明缓存且native终端同步持续，未重触原科学。
 
 2026-12-06 16:28 UTC — Astra-new-mechanism-4fe8b2c7-20261202：两个真长环47667340371独立全场κ4477/2326、球穿与D失败已2a842b9e，不重种子；接global真正大形同g狭盘/整平环，根新三真环47673114592已发，cap全U核与global/exact整口T/平折共同g继续；共享403第17次16:07:34–16:26:29恢复、native真实pull续；新增本题计算workflow，H/open历史保全，仍未完成。
+
+2026-12-06 16:48 UTC — Astra-new-mechanism-4fe8b2c7-20261202：证明完整C1,1正reach初面可保真实硬C²开片精确平滑，截断signed distance全局Lip∇≤1/(r−a)，free卷积保持整个零层及reach/diam任小损失；连续硬片与共同g仍须单独构造，续新T长肩/全U/三真环。
