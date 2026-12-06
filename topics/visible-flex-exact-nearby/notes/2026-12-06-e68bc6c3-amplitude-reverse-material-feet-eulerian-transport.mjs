@@ -101,3 +101,30 @@ export function reverseTransportDesign(state,times,runtime,{particles=1024,modes
   integratedPolynomialNormsAtCheckpoints:integral,squareRootSurrogateFullResidual:root,maxParityMomentDifference:parity,maxLastEightVelocityModes:tail,
   maxIntegratedVsDirectReturnCoefficients:maxMapDrift,peakRow,worst,materialReturnCoefficients:Array.from(U)};
 }
+
+// The normalized odd label is x + 3 sum h_j sin(j*x), x = 3 theta.
+// The input of the material map is the odd Mobius angle y, for which -y is the reflected input.
+export function testFrozenLabel(coeff,label,{angles=2048,strips=[0,.0005,.002,.012]}={}){
+ function material(y,imag){
+  let re=y+coeff[0],im=imag;
+  const c=Math.cos(y),sn=Math.sin(y);let C=c,S=sn;
+  for(let j=1;j<coeff.length/2;j++){
+   const a=coeff[2*j],b=coeff[2*j+1];
+   re+=2*Math.cosh(j*imag)*(a*C-b*S);im-=2*Math.sinh(j*imag)*(a*S+b*C);
+   const next=C*c-S*sn;S=C*sn+S*c;C=next;
+  }
+  return [re+3*label.beta,im];
+ }
+ function odd(y,imag){
+  const [x,d]=material(y,imag),c=Math.cos(x),sn=Math.sin(x);let C=c,S=sn,re=x,im=d;
+  for(let i=0;i<label.coefficients.length;i++){
+   const j=i+1,a=3*label.coefficients[i];
+   re+=a*S*Math.cosh(j*d);im+=a*C*Math.sinh(j*d);const next=C*c-S*sn;S=C*sn+S*c;C=next;
+  }return [re,im];
+ }
+ return strips.map(strip=>{let worst=0,where=0,mean=0;for(let i=0;i<angles;i++){
+  const y=TAU*(i+.375)/angles,[p,q]=odd(y,strip),[r,s]=odd(-y,-strip);
+  const real=(p+r)/2-PI*label.target,imag=(q+s)/2,err=Math.hypot(real,imag);
+  mean+=real/angles;if(err>worst){worst=err;where=y;}}
+  return {stripY:strip,materialSamples:angles,maxEvenDefect:worst,where,mean};});
+}
