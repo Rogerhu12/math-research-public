@@ -4,8 +4,8 @@
 
 ## 同步、授权与运行
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-06 21:52:38 UTC / 7b446db6db59e733de5824eb1d180a141b76e916**。
-私库最近实际终端 pull 为 **2026-12-06 21:52:38 UTC / 8db75108eb7f145ab9962cefb13c2fe28d2b004a**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-06 22:12:36 UTC / 892489a86db5adb31361a00335edea0abd7a7b14**。
+私库最近实际终端 pull 为 **2026-12-06 22:12:35 UTC / 1aea45093c640b7ab1f0d7f1e7b288fdec8e50e0**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查两README，变只读diff立刻执行/记SHA；无force。
 native **47692002272/J146216380956** 每20min真实双partial clone/pull、QUEUE/README检查与NFF重基。wf16cb8a66/90fe010b，源8ae463c0/2470ecfe；预计12-07 00:52 UTC止，**00:35前接替，新双pull成功才退旧**。无电脑/attach，根§8小UTF8 GitHub＋授权Actions；PAT未用/存。403第21轮20:10→20:31、第22轮21:14:37/50→21:29:43恢复；native持续，当前无新实403。H<10KB/open<30KB/MD<100KB，ownlog≤5行。global始终全局/GAPS，cap/exact各构造。
 前史：[20:34](notes/2026-12-06-handoff-before-the-actual-complete-waist-adjoint-and-wide-common-metric-strips.md)，[21:05](notes/2026-12-06-handoff-before-the-free-radius-return-and-entire-width-strip-pair-certificates.md)，[21:33](notes/2026-12-06-handoff-before-the-global-sphere-chart-and-the-retirement-of-the-original-double-helix.md)。
