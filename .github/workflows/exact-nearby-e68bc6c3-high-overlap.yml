@@ -2,6 +2,11 @@ name: Exact nearby high material root overlap
 
 on:
   workflow_dispatch:
+    inputs:
+      include_scalar:
+        description: "Include both signed scalar observation jobs"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -19,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        sign: [-1, 0, 1]
+        sign: ${{ fromJSON(github.event_name == 'workflow_dispatch' && inputs.include_scalar && '[-1,0,1]' || '[0]') }}
     steps:
       - uses: actions/checkout@v4
         with:
