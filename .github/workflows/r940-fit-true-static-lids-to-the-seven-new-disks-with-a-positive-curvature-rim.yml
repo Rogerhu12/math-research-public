@@ -1,0 +1,45 @@
+name: Fit stationary rounded lids and marked endpoints to seven genuine positive-rim radial disks
+on:
+  push:
+    paths:
+      - '.github/workflows/r940-fit-true-static-lids-to-the-seven-new-disks-with-a-positive-curvature-rim.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lids:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: seven-real-positive-exit-radial-disks-and-four-circle-jets
+          run-id: 47655265447
+          github-token: ${{ github.token }}
+          path: saved
+      - name: Evaluate complete received disk fields with the real lower body and a free pole height
+        run: |
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/f97f576012da514dbdc28b938c711f910ff2f9c1/topics/visible-flex-new-mechanism/scripts/r940_fit_a_true_static_rounded_lid_and_the_full_rotation_quotient_to_seven_new_radial_metric_disks_past_their_first_zero_of_gaussian_curvature.py" -o evaluate.py
+          test "$(git hash-object evaluate.py)" = "a33c85efd2271803aae28ee0e28ce30e46986e44"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
+          python -u - <<'PY'
+          from pathlib import Path
+          import evaluate
+          paths=sorted(Path('saved').rglob('*-disk-and-jets.npz'))
+          assert len(paths)==7
+          for src in paths:
+              code=src.name.removesuffix('-disk-and-jets.npz')
+              evaluate.work(src,code,Path('output')/code)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-static-lid-and-positive-rim-disk-windows
+          path: output
+          retention-days: 45
