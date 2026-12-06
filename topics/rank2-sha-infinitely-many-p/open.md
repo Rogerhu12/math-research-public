@@ -162,3 +162,8 @@ R1147–R1148 已给旧两块的完整高度及真实分离整数清分母主项
 ## R1195 后的原门
 
 [原两源中心有理迹及其固定全分母](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md) 已登记。非p费用现为同一明确固定常数，第一wild真实中心整数在whole坏时被p整除。仍需证明其精确反对称谱非零并有某个非零中心迹绝对值<p/C；改生成元的检测不是这两个命题的证明。进一步核真实U(2)有限状态及其Fermat-quotient带权和，保持同一trace。
+
+
+## R1196 后的原门
+
+[固定有限CM检测与原四源的一次Hecke边界](results/R1196-finite-marked-cm-detection-and-the-actual-one-hecke-boundary.md) 已登记。有限标记的非零尚不是固定秩二Q曲线的usual判据。当前校准原old ξ的norm-one线、共同Dirichlet扭与真toric Ψ，以及conductor14纯三次组；不得以满层标记或非平凡角色平均自动保留经典Hecke右端。任何新族都须原相位、所有old包、局部标记和独立非零同时支付。

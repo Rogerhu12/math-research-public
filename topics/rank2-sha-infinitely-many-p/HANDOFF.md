@@ -40,15 +40,16 @@ R1186–R1190 的原筛primitive、固定E44217秩下界、Eisenstein双log、�
 
 - [R1195](results/R1195-the-original-centered-rational-trace-and-its-fixed-denominator.md)：原S/H3中心有理trace有固定C=2⁴3⁴717清分母，whole坏迫p|CZ；p19mod24的真实generator检测精确反对称谱，非零与小绝对值仍缺。
 
+- [R1196](results/R1196-finite-marked-cm-detection-and-the-actual-one-hecke-boundary.md)：固定有限CM标记检测每个储备p，给一标记正上密度；一次Hecke原恒等已付，q7/19原四源完整物理空间不闭合。转回Q曲线及保独立非零仍缺。
+
 ## 当前接续
 
-global正校准纯三次toric投影的全部old ξ与真实CM标记，固定24曲线公开作业已成功，新增三条秩二曲线证书待登记；arithmetic给两真rank1 Kummer探针与旧二维空间满张，仍缺右17线转回原Mf；projective同一两源trace已付全分母，U(2)有限状态与Satake E289识别待根核，不预作主门非零。native恢复克隆又遇ENOSPC，最新成功actual pull仍为下列读点，继续清理自己的失败副本后重试；API小文本提交保留所有稿。
+原usual主门仍缺。global原old ξ已缩为固定三次包的共同Dirichlet扭，正在用Yang实际Wigner及matched similitude校准toric标记，并核f14纯三次组是否有独立非零；arithmetic增强原S3二阶为分项X/Y必须同时零的门，完整稿待核；projective原U(2)有限态与反对称斜率待核，不能把逐斜率非零作tame中心非零。24固定曲线公共rank/点证书已完成，下一条登记。执行端继续ENOSPC/重连，未补出的actual pull保持下列真实读点。
 
 ## 公共计算回执
 
 固定f=14公开 run47593771929/head c663fca2 已全四job成功（145905933085/249/254/282）；24条严格ellrank区间均闭合，5对秩二点的独立有限域证书通过。原始输出SHA256依母17/4913/153/44217：b55c253ff40497026d6d9c2d11ee0aaec6812eaa7d93bf1e87e8268537238893 / 300a89d95d7c7a338fdc30f6ab643dc7054184f3afc01fe6701909b0201556ab / 61809711ab67ab46be725f56c439a6d9fd969429997baadfda4fc723407b6989 / 9d9cece9259865a6d21a0cd57e798d82bcb18b38168dc9812b896a790211768a。
 
-固定f=14候选24曲线公开验证已配置：D取{17,4913,153,44217}×{1,784,9604}×{1,−343}并去六次幂。四个Actions作业只用PARI严格ellrank区间与实际有理点；每对点附ℓ=11/13的两个良好约化独立行及排有理ℓ扭的第三处，独立Python重算全部有限域证书。运行待本次推送触发，尚无结果；脚本check-f14-ring-class-ranks.gp / verify-f14-ring-class-ranks.py，workflow rank2sha-f14-ring-class-ranks.yml。
 
 固定E153中心公开 run47580206482/job145862678016 成功，N280908/sign+1/B2048，严格有理区间 (5.4567202649,5.4567202842)；完整stdout SHA256 abdf8d7988704090eab457635aaf9e08df476631c63275d9e4a4299552993f53。几何扭点非零证明与此独立；完整端点、尾界和数学输入见R1182。
 
@@ -70,4 +71,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 01:25 UTC前回收成功回执，读到 aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根/题README与上一读点内容相同，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。R1192推送非快进后已立即重试pull/rebase，01:26执行端再断连，未取得最终成功回执，须先核main。
 - 私库最后确证实际pull：2026-12-06 01:22:02 UTC回收成功回执，f1a0bc79bef19c8c2b682a3dda59a9dac943a46d；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 01:49:14 UTC，读到b8343ff5f82030293b9ea27611d2f7d89b962686，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 01:52:48 UTC，读到09d1da9c755dcd43b228846c28c4bf48671286aa，hash仍同上。
