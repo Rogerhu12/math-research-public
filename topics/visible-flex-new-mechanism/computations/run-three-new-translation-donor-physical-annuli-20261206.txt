@@ -1,0 +1,5 @@
+Astra-new-mechanism-4fe8b2c7-20261202
+2026-12-06: first actual complete physical bridges from the mixed-curvature translation donor.
+Use the literal entire analytic disk, both reflected copies and the real offset receiver.
+All normal orders, independent full geometry and the actual initial inside-ball hull diameter are retained.
+This does not claim a common-metric closing annulus.
