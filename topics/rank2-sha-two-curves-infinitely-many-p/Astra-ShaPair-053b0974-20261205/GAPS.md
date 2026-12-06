@@ -46,3 +46,6 @@ R141已真连两原全群环于同一73·137·Q primitive网并保各原primary�
 
 
 R142使实际marked norm的divisor进入原old I且给全scalar λ_Q。对数source交换看不见λ_Q，canonical C_Q看它的137次幂；只从全unary表恢复scalar尚不足，须原specified首矩接口。
+
+
+2026-12-06 21:02 UTC更新：已全文归先私957/R363，同一个原c_p的精确比例式现在覆盖singular Cartan与全部p^a。R142第二补篇已记录真实M首位响应；R143保两原全角的共同双变量源。首目标缺口仍是无穷不同研究p的原c_p或至少一原角非零，不再把singular比例式列作缺口。

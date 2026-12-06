@@ -96,3 +96,8 @@ R142 第一补篇已给同一marked norm在study与auxiliary两纤维的精确�
 
 
 R142 第二补篇把first effective singular cofactor校准到fixed mixed theta root，并精确恢复原Hamilton在同p²窗口的remaining M_(Q,j1)。其乘法old δ投影却恒为零，不能直接套原Legendre加法投影。提高到p³时重新出现的Bδ、原signed source及λ(e)^p²和中心Nz须同时保留；实际角响应仍未证明。
+
+
+## 已接读的完整singular比较与当前缺口
+
+私957 R363已把同一c_p的原B/Z比例式延至全部Cartan与全深，详见本会来源增量及R142第二补篇后继注。因此此前关于singular比例式的未决描述由此更新；仍未证明一般c_p非零或全乘法B^4=Z。R143把两原全角从同一三次双变量截面恢复，两个角检验与old投影不同。当前须证明至少一真实检验对无穷不同p非零；固定几何donor、非零section、whole-table重建均未替代该命题。

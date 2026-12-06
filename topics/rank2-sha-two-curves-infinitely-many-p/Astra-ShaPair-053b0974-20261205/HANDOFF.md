@@ -22,36 +22,30 @@ Pollack–Rubin/通常 control、CLS、Stein–Wuthrich、Banwait、Chang–Xiao
 
 ## 已登记接口、归先与当前问题
 
-完整旧接口、同步史和全部 R1–R130 细节见[已纠正归档](notes/handoff-interfaces-through-R130-corrected-20261206.md)。72d3定性density、6f31/ea01c4b6全深独立性、私95751727/daa9e1e的R337（E137坏137整个主部有限）均全文归先；2-primary归Evink–Top–Top。有限例外尚未全部处理。
+截至 R142 两补篇的全部接口见[交接归档](notes/handoff-through-the-two-R142-supplements-20261206.md)，更早证明沿其链接保存。完整结果和精确来源仍以 results、open、GAPS 为准，归档不表示未闭缺口已解决。
 
-截至 R142 的完整接口及旧同步记录见[交接归档](notes/handoff-interfaces-through-R142-20261206.md)，更早结论沿其链接保存；以下仅保当前实际入口。
+**通常 whole-primary：** R129/R137 对两原曲、所有充分大 split/inert p 及每层 a 保通常 Kummer：Sha 含阶 p^a 元迫每个相应 Q 的两个原角 mod p^a 为零，whole 无限迫全部 p-primary 消失。137 有相容 c_p∈Z_p；非零而不必unit已足给 whole 指数界，split 反向 R131 也证。例外固定、与Q/a/ℓ无关；219 fine3 的 g3、12旧sheet及6H已付。坏137 whole已归私957 R337，2-primary归Evink–Top–Top，其他有限例外尚未全部完成。
 
-**whole-primary入口：** R129与R137对两原曲、所有充分大split/inert p及每层a保通常Kummer：通常Sha含阶p^a元⇒每个相应Q两个原角modp^a零；whole无限⇒原角整个p-primary消失。137有唯一相容c_p∈Z_p，同层原角=c_p·η(v_Q)·固定Miller角，c_p≠0即给whole指数界；split反向R131亦证。R137真实fine3保g3、b∈9Z3、12旧sheet及trace6H，已解除旧half-depth。例外固定，与Q/a/ℓ无关。
+**最新完整比较：** 私957/R363（73d911ee，c6213d7e）已经把同一个 c_p 的真等式 j(B_Q)=c_p s_Q j(Z_Q) 延伸至全部 singular Cartan 和每层 a。root/global全文核实际Shapiro点原像钉住的local primitive、两Q alternation及未除N的cofactor。此处不再缺一般Cartan的比例式；主缺口是对无穷多个p证明原 c_p≠0，或两曲原角至少一者非零。固定29已归私R359/R361/R363，c29=1/4 mod29，尚未给无穷不同p。
 
-R112对每个大研究p已供正密plus Q使真Z_Q非p次幂，但原c_p非零未供。若仅有限成功素集S，Q≡9 mod16且Q≠1 modS中各奇素数的合适AP上两曲四个原角都identity；对每个S证明一次原角非identity即够。仅孤立角阶无界不够。
+R132–135 已付原137×1、219×3全角的真实unary相关、A137=−2/A219=−1与有限域结果式；R136/R139为原old Legendre投影及确切residue。R138两补篇把原U_ar分母、真实Z_Q及私R355的未开根C_Q放到同一Fr−1多项式/二同源coset。R140的dual-number速度保真reference、全部Euler分子与study整性；不把modQ加法当mod(Q−1)乘法。
 
-**原 source 的已证比较：** R132–135 保两完整旧 type、真实137×1/219×3 unary 相关及绝对常数−2/−1；R136/R139 给两旧 Legendre 投影及真实 residue；R138 两补篇把原 U_ar 分母、Z_Q 与私 R355 canonical C_Q 放到同一 Fr−1 除法多项式和二同源 coset；R140 保原 reference 为速度的相对 Weil 读数及全部 Euler 分子。这些完整式子和验证见[截至 R142 归档](notes/handoff-interfaces-through-R142-20261206.md)。原角全积与 fixed marked 全积的族比较仍缺，mod Q 加法不替代 mod(Q−1) 乘法。
+R141将两完整原群环保权搬到同一exact ann(73·137·barπ)网，四cross常数及可逆补旧算子均付。两补篇分别给entrywise products确切rank2/4，以及两γ=9±i的S73∨(P137·Uγ)=2barδ73 C0。额外reference锁同输入，原137 quotient首矩并不直接控制它；有限反例已存，未排充分大p新关系。
 
-**最新归先：** 私957/R355（c5ea8e32，48e4b35a）原v的真half与canonical C_Q⁸=Z_Q；R356（b49bb4fe，f27a0b70）将同C_Q写成fixed h∘[2]的C2³全split纤维乘积，c与branch修正完整。公6da0/R1（32850ab7，687339c3）固定旧非挠V的独立Kummer证明它不能成为原B的固定非挠乘法修正于正密度；不排moving C_Q或a=0比较。这些根/global均全文核，不重做。
+R142原ray使P,T投到fixed old p*,9p*，真Nmτ h=λ_Qg_*、C_Q=λ_Q^137c_*；α杀I，未套R138另一ray α|I=1。第一补篇以study p的marked Frob同步Q，保固定P†/T†、degree≤4 correction及global L(τ)的study主单位。第二补篇在near-I的p²窗口严格消λ(e)^p²但保c_*，给mixed theta的显式p根E_(A,B)及其反Cartan Kummer线。old乘法投影为零。接R363后，真实单矩 M_(Q,j1)=32 i_p c_p u^−1 j1(E_(A,B))；该输入的几何非零没有证明c_p非零。
 
-[R141 共同 primitive 网](results/R141-both-original-angular-rows-on-one-primitive-division-group.md)将两原全群环保权搬到 exact ann(73·137·barπ) 点网，四 reference 旧常数及全primary可逆补旧算子均 exact 付清。第一补篇给相关 b,cb 的 entrywise products 秩恰2/4；第二补篇给两 γ=9±i 的 S73∨(P137·Uγ)=2barδ73 C0，恢复原219全群环。额外reference锁同输入，不能从原137两独立ray首矩随零；两有限反例已存，未排充分大p新关系。
+[R143 共用三次双变量截面](results/R143-a-common-degree-three-bivariate-theta-section.md)已线性重建两原完整双变量源及全部原角：137经非平凡old Gauss重建与73横截群，219经even-even与原73符号投影；绝对常数C_(9±i)=∓73。root/global整数区间独跑通过，原两独立标号、137/73 reference及μ4因子全保；共同真空仅用rational ratio，不给mixed旧轴强造相位。两原角仍是两个不同的检验。
 
-[R142 原 marked 旧核](results/R142-the-original-old-kernel-in-a-marked-frobenius-norm.md)在可避有限S的真ray取τ=(Fr−1)/(2δ)，原P,T推到fixed p*,9p*，Nmτ h=λ_Qg_*、C_Q=λ_Q^137c_*。全原P_ar表可插值λ_Q，单first moment尚未。本ray α杀I，未套 R138 后半 α|I=1 的另一ray。
+**其他归先：** 私R355/R356真实canonical C_Q与fixed八fold cover；公6da0固定非挠period独立Kummer；公1c92实际c_*两137赋值9179/136、137/2及未校准λ_Q的独立scalar线，均全文接读。详见[来源增量](notes/source-increment-fixed-29-and-marked-scalars-20261206.md)。
 
-[R142 第一补篇](results/R142-supplement-simultaneous-study-and-auxiliary-specialization.md)以 study p 自身的 marked Frob 同步辅助Q，真实 Nmτ h 在两纤维有同四标，原单矩 modulo p 可用该norm。全部p^a有固定 P†/T†及degree≤4 correction G_p，global leading L(τ) 的 study 主单位亦稳定；保 Néron sigma 全阶估计及未删标量。其 auxiliary power-residue symbol 尚未与原矩比较。
-
-[R142 第二补篇](results/R142-second-supplement-a-single-mixed-division-theta-unit.md)在near-I的p²窗口，以真norm tower除去λ(e)^p²，calibrated C_Q等于fixed D_(A,B)。其唯一剩mixed B_(δp)有显式p-root，忠实生成det=1的p² Cartan步；原角Euler恰p，系数与opposite π方向已付。B_(δp)(Z+s)=B_p(δZ)Bδ(Z+s)^p²，故此最低Kummer类在old平移下相同，非平凡乘法old投影为0；仍缺原加法首矩。全finite-flat norm不除p。
-
-[最新归先及原文范围](notes/source-increment-fixed-29-and-marked-scalars-20261206.md)：私957 R359/R361 给原通常 Sha[29∞]=0、c29=1/4 mod29、每29^r实际原角阶与canonical-root/relative-symbol标定；公1c92 R1 算实际c_*两137赋值并证明未校准λ_Q的独立scalar线。这些不替代 calibrated C_Q 或无穷不同p。root/global均全文核，直接使用、不重做。
-
-当前继续两个真实原约束的共同primitive73·137·Q网及原Bα到fixed marked范数的完整互反；主目标和后续整体目标均未完成。
+当前继续原p³ signed-old项及其实际加法角响应，和R143两个原检验的共同约束。只有无穷不同study p的通常Sha结论才算首目标；全目标尚未完成。
 
 ## 实际同步与规则
 
-20:19:14 UTC native 恢复，但旧临时检出已清空；已重建本会 partial/sparse clones。public 20:29 actual pull 恢复，Fay 连续 pull/rebase 后已推 adda0487；20:44 再 pull/rebase 至daf4a64a后推 degree82 cdfa037f。每次公根/题面 blob 均未变，最新所读 head 记下。private 首 pull 的 merge 被 signal9 中止，已改 cone sparse-index；随后 fetch-pack 多次失败，诊断时磁盘仅余80MiB。20:45 后仅清本会失败 fetch 的临时pack，已回收空间并切 tree:0 更窄过滤重试；尚未计成功；最后先前成功为14:09:50 UTC至6338b25805ef59625f384caeb42757d6953c1f03。旧 literal pull 502 与 API 退避历史均见归档；20:08:37 API403、20:23:42 唯一 probe 恢复。API读取不计 actual pull。
+20:19 native恢复后重建两库partial/sparse检出；public各次push拒绝均立即pull/rebase，root/topic blob每次未变。Fay adda0487、degree82 cdfa037f、R142补篇6aad2294/bd0aa87f均已native推成功。private曾signal9及invalid-index-pack；只清本会失败临时pack，换cone sparse-index及tree:0后，于2026-12-06 20:58:55 UTC确认actual pull成功至75f63119424515210c9ed24bf65d396d11d8d063，私根blob未变。更早离线/API退避史见交接归档；API读取不计pull。
 
-- public_read_commit: 1019b970601b6c29634330c4e679d4aa8aa374e5
-- private_read_commit: e09585c244d9bddb2a2ffe569155323d176bc19d
+- public_read_commit: a2ce94b502be37d1deaf555bfc8f79ae6e516bc5
+- private_read_commit: 75f63119424515210c9ed24bf65d396d11d8d063
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

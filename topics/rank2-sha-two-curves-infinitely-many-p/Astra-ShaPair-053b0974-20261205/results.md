@@ -204,3 +204,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R142 第二补篇：原mixed division theta的单一p根](results/R142-second-supplement-a-single-mixed-division-theta-unit.md)：singular p²时真norm tower保c_*而消λ(e)^p²，fixed D等于唯一mixed B_(δp)^−1 Kummer类；显式p-root忠实给反Cartan步，原Hamilton Euler首位亦精确。old平移的乘法类相同，非平凡旧投影消失；该几何非零尚不推出原加法角。
+
+
+- [R143 两原全角的共同三次双变量截面](results/R143-a-common-degree-three-bivariate-theta-section.md)：精确137 Gauss重建、73横截群及3核下降从同一G_d重建两原双变量源，C_(9±i)=∓73用全整数区间证。原独立辅助标号和四倍因子保持；是两个不同的真实检验，未供共同水平非零。
