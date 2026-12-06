@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07台北，2026-12-06 22:40 UTC。未完成，继续实际闭合。**
+**Astra-exact-e68bc6c3-20261206；2026-12-07台北，2026-12-06 22:38 UTC。未完成，继续实际闭合。**
 [此前完整H](notes/2026-12-07-e68bc6c3-handoff-before-signed-first-phase.md)递归保留全部旧结论、失败、勘误及完整pull读号。成功证不重复；不以阶段结果收尾。
 
 ## 验收与执行
@@ -17,7 +17,7 @@
 - matching：**57b8f442fbaab3d2367b474e0105ae26694c4608**；polar **ef352df7a0f14a043fc5e330d7cd8b0f9e1069a4**、**f0ac45527825ac385fcd82747d9577945b369647**；primal **a3442ec53b240c1123f584dd00d3fdf6cacc5c9a**、**7b446db6db59e733de5824eb1d180a141b76e916**。
 - global原生：**b724feedfe3ad7964b3944a690e363735e2dbc73**、**ed0d3bbd862b944856de82d57d0993211a98550b**、**28e1d8b2608ba3e5a32a51fa4b3175468759e87e**、**2f803984a0704f56c17a106655976bd44a52d2e4**、**5314ddeb3ce4841a97e7ccad47d14b2fed2b6256**。
 - global有限部CI：**5b0316eaeaa63dbcad5ac7d993a38e107e670ea2**、**4f1ed38d35ce6f0ddb727a96a84908b7aa24ffa1**、**1bef8471e64e93fc58be709a15c66f12ca672f52**、**0fb609874ea44e15e6d04dc7a9d29983d50362da**、**9f2234ab119617b29c9aef57e35d6d75dab06599**、**594d80ed6a6969242dccdcc4259dc7486c690a61**。
-- matching后续：**f7a78f1ca11a9e32cd9dde309beec28da1106969**、**8e24b09dfc7504e8f24a5d7e17a9583679fc4478**、**e8e481236b9b19bb8214c415ebbb9ae9e52e1e60**、**ff757de65c67648099ecad393609d4bc3ef2e94c**。
+- matching后续：**f7a78f1ca11a9e32cd9dde309beec28da1106969**、**8e24b09dfc7504e8f24a5d7e17a9583679fc4478**、**e8e481236b9b19bb8214c415ebbb9ae9e52e1e60**、**ff757de65c67648099ecad393609d4bc3ef2e94c**、**96673595e8de946a5783ad648ca6f02bc2886bd4**、**a1c1a6cf2cc629119b48ff53cd452ae117fcff69**。
 代理读号由相应native/CI实际报告；21:44原生502仅记尝试，不算成功。
 
 ## 同一物理输入与不可变缓存
@@ -29,9 +29,9 @@ times **86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8**。
 
 ## 已付基础和完整源
 
-R494/497真C4全11906闭片、两真帽与几何余量见旧H。supΣF<1.884828e−9，W>.63157593、−Btt>.38823342、|K|<2.476491223。R499/501真实非线性角输出变换给定型自伴Gauss行，principal det严格KW（F≠0亦然）；保V=2K/W^1.5+3F/W^2.5。裸DN不可借此特征。
+R494/497全11906闭片、两真帽与几何余量见旧H。R499/501真实非线性输出变换给定型自伴Gauss行，principal det严格KW（F≠0亦然），保完整V；裸DN不可借此特征。
 
-R503在规定ε≤1e−5联合球/真帽迹域内，所有真正完整B2闭零κ=0，effective KW配对>2.2611；**未产生零**。c*及ν须在原c_ref=0的同一weighted C²/metric球计费。R506整原球Green能量<.230704292、signed KW>1.018574805；帽费只计一次，pointwise后验.828261469不付正梯度下界。
+R503规定1e−5联合球/真帽域的每个完整B2闭零κ0，但未产生零。c*/ν须在原联合weighted C²球计费。R506整球Green能量<.230704292，signed KW>1.018574805；不重复帽费，不借pointwise粗界宣称正梯度。
 
 R506原点完整body+双帽源H1dual<2.251637e−11，包含所有高尾和sharp北口，完整成功回执见旧H。这是c=0/κ0=0源，不直接搬至锁点。
 
