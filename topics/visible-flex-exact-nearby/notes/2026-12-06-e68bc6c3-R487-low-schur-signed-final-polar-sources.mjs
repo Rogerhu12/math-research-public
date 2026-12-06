@@ -10,8 +10,9 @@ const center=[
 ],scale=[['76774846907073585498361917599129016759','76774847759775616911212082618497873046'],['48806604073403521409501682153139327706','48806750528839973724367776554965123055']];
 /* Source convention +w^2 W^-3/2 F in the annulus. The two boundary
  * sources use signed trial conormal D_b<0 in each cap's outward clock. */
-export function signedFinalPolarSources(state,metric,side,maximumMode=7){
+export function signedFinalPolarSources(state,metric,side,maximumMode=7,tailStarts=[]){
  if(![0,1].includes(side)||state.degree!==96||state.warp!==.43||!Number.isInteger(maximumMode)||maximumMode<0||maximumMode>N)throw Error('unrecognized final polar input');
+ if(!Array.isArray(tailStarts)||tailStarts.some(j=>!Number.isInteger(j)||j<0||j>N))throw Error('unpaid physical polar tail index');
  const north=side===1,e=state.degree+1,row=north?state.Z.at(-1):state.Z[0],V=trace(row.slice(0,e)),P=trace(row.slice(e,2*e)),sg=north?-1n:1n,
   vi=V.v.map(x=>[sc(x-V.round)[0],sc(x+V.round)[1]]),pi=P.v.map(x=>[sc(sg*x-P.round)[0],sc(sg*x+P.round)[1]]),
   w=metric.w,u=north?neg(metric.u):metric.u,rho=rt(sub(one,sq(u))),d0=center[side].map(BigInt),aStar=scale[side].map(BigInt),rel=mul(w,mul(rho,d0)),h00=div(sub(rho,div(w,d0)),u),
@@ -36,14 +37,18 @@ export function signedFinalPolarSources(state,metric,side,maximumMode=7){
  }
  const errE=add(bb,add(mul(amax,D),add(dErr,mul(an,D)))),meanAD=div(mul(x,D),two),pc0=div(mul(w,sub(w,mul(mul(d0,rho),add(one,add(mean,sym(meanAD)))))),u),
   pMean=sub(pi[0],pc0),delta=[pMean],correction=div(mul(rel,errE),add(I(3),u));
- let full=add(mag(pMean),add(tail(P,0),add(tail(V,1),tail(V,0))));
+ const traceTail=add(tail(P,0),add(tail(V,1),tail(V,0))),tailSums=tailStarts.map(()=>traceTail);
+ let full=add(mag(pMean),traceTail);
  for(let j=1;j<=N;j++){
   const n=I(3*j),k=sub(n,div(add(mul(mul(rho,h00),sub(n,u)),sq(rho)),add(n,u))),z=sub(pi[j],mul(k,vi[j]));
-  full=add(full,mul(weight[j],mag(z)));
+  const absWeighted=mul(weight[j],mag(z));full=add(full,absWeighted);
+  for(let h=0;h<tailStarts.length;h++)if(j>tailStarts[h])tailSums[h]=add(tailSums[h],absWeighted);
   if(j<=maximumMode)delta.push(add(z,sym(div(mul(rel,errE),mul(weight[j],add(n,u))))));
  }
  full=add(full,correction);
  const dvar=add(density,sub(div(add(one,rad),sq(sub(one,D))),one)),derr=mul(aStar,add(dvar,mul(mr,add(one,dvar)))),dFlux=mul(derr,full),
   moments=delta.map((p,j)=>div(add(neg(mul(aStar,p)),sym(div(dFlux,weight[j]))),I(j?2:1)));
- return {side:north?'north':'south',moments,receipt:{a1:report(a1),curvatureInputUpper:hi(x),tailAfterFirstDirichlet:hi(Arest),AminusT:hi(errA),BminusA:hi(bb),a0:report(mean),normalCutDeviation:hi(D),normalBeyondLinear:hi(dErr),EafterLinear:hi(errE),rawTraceNorm:hi(full),trialSignedConormalDeviance:hi(derr),trueWeakForceWiener:hi(mul(add(aStar,derr),full)),moments:moments.map(report)}};
+ const highTails=tailStarts.map((j,i)=>{const freq=I(3*(j+1)),rad=div(mul(rel,errE),add(freq,u)),raw=add(tailSums[i],rad),flux=add(mul(aStar,raw),dFlux),w= j<N?weight[j+1]:mul(weight[N],I('1.01')),
+  hdual=div(flux,mul(w,rt(mul(two,rt(add(one,sq(freq)))))));return {through:j,rawWeightedRemainder:hi(raw),conormalProductAllowance:hi(dFlux),weightedFlux:hi(flux),fullEndHMinusHalfUpper:hi(hdual)};});
+ return {side:north?'north':'south',moments,receipt:{a1:report(a1),curvatureInputUpper:hi(x),tailAfterFirstDirichlet:hi(Arest),AminusT:hi(errA),BminusA:hi(bb),a0:report(mean),normalCutDeviation:hi(D),normalBeyondLinear:hi(dErr),EafterLinear:hi(errE),rawTraceNorm:hi(full),trialSignedConormalDeviance:hi(derr),trueWeakForceWiener:hi(mul(add(aStar,derr),full)),...(tailStarts.length?{highTails}:{}),moments:moments.map(report)}};
 }
