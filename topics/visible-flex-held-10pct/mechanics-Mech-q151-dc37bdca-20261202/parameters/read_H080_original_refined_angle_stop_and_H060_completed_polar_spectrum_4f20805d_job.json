@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fine-angle-stop-and-H060-actual-polar-spectrum",
+  "script": "read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.json",
+    "--plan-sha256",
+    "09ff83b817bbe057a566a70522a722aa43f91c0b86cd4be63e011f765e744367",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

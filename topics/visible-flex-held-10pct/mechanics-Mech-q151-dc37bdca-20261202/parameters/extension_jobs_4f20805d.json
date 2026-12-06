@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "234: continue the actual H080 fixed/synchronous grip archive, continue the M13 minimum and saddle from their measured common negative interior and stored source cursor, and recover the two completed fine-phase tables from their signed short readback. Publish224 measured grip controls and the actual M11 thinner-side sections.",
+  "purpose": "235: continue four actual signed #223 grip histories from their own archived terminal fields. Publish the completed H060 out45 polar-release classification and ten original matching G5 vectors. Accepted equilibria and physical/source gates remain unchanged.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-sync-from-signed-222-archive-to-first-return",
-      "script": "contact_H020_free_H080_fixed_sync_signed_222_archive_to_first_return_4f20805d.py",
+      "name": "contact-H040-soft-free-from-actual-223-archive-to-first-return",
+      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
         "--registration-sha256",
-        "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
+        "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -25,59 +25,87 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H080_fixed_sync_222_signed_archive_to_first_return_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_free_223_signed_actual_archive_to_first_return_4f20805d.json",
         "--resume-sha256",
-        "0f1087ac19a93733ff17e9cc24f9671ccf771dbca51c2d3999977eb136c2eab5"
+        "7c85c1c28dd3723f734b6c0ad7adc0c0ea3c42f557f78666dc2a88a4449751e5"
       ]
     },
     {
-      "name": "a90-M13-minimum-from-actual-negative-interior-and-saved-source",
-      "script": "fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d.json",
-        "--request-sha",
-        "96b2e4226334e4d1cd479e5076b80bd92526e5a8ec60ad101295eff881278f37",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "a90-M13-saddle-from-actual-negative-interior-and-saved-source",
-      "script": "fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d.json",
-        "--request-sha",
-        "c41c45d4ea3f98c731a0a6e759a3769db91aa428ca8b203e883966ba478b4a6b",
-        "--minutes",
-        "265"
-      ]
-    },
-    {
-      "name": "H010-H080-actual-fine-history-tables-from-completed-short-read",
-      "script": "read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.py",
+      "name": "contact-H020-fixed-sync-from-actual-223-archive-to-first-return",
+      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.json",
-        "--sha256",
-        "a12da58986265c21c4ab70981e303ef37838e7dbd7d14df9af795b7b511fdeb7",
+        "{task}/parameters/contact_H020_fixed_sync_own_budget_frame_natural_A_cycle_4f20805d.json",
+        "--registration-sha256",
+        "aaee482ef195f088456030b246ff502fb77de4164729d3bbb916ed9d8569d69e",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H020_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "--resume-sha256",
+        "c0bad382dffeffa9afd592ec079ef304719966bba336071e446634d08284da7d"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-sync-from-actual-223-archive-to-first-return",
+      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
+      "args": [
+        "--registration",
+        "{task}/parameters/contact_H040_fixed_sync_first_cycle_from_natural_A_4f20805d.json",
+        "--registration-sha256",
+        "4568b1b5e70fedf39c7a9480ec95dc98a4a5c176f4bfe7808188cec95dbf6692",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H040_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "--resume-sha256",
+        "52a0593772814bd8810477b2f13c509dea534d6667e133f8206d201b1d8700ea"
+      ]
+    },
+    {
+      "name": "contact-H060-fixed-sync-from-actual-223-archive-to-first-return",
+      "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+        "--plan-sha256",
+        "cdfbc095aa843489bd0f8f156ca3d25a75fd02f16443042e8d8ce38c5cde8c24",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "-1",
+        "--minutes",
+        "270"
       ]
     }
   ]

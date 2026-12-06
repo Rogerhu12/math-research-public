@@ -1,0 +1,65 @@
+{
+  "actual_run": 47591750880,
+  "actual_job": 145899548433,
+  "actual_source": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff",
+  "manifest": {
+    "path": "results/runs/47591750880/extension-1-probe-exact-registered-public-Git-blobs-without-donor-trees/run.json",
+    "bytes": 1582,
+    "sha256": "dddb27703c037669a7a8e405840bce1734217f9d88c4e92a51f4ae808b984401"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {
+      "bytes": 1765,
+      "sha256": "75665b8bb17a399795746f73986ab2d60bbd2ff928716cb44ac492534168f4b0"
+    }
+  },
+  "solver_step": "failure",
+  "registered_catalog": {
+    "ref": "c9370b385086e7d737774efbeed88ab73cb0da73",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/archived_run_manifest_bodies_4f20805d.json",
+    "metadata": {
+      "path": "archived_run_manifest_bodies_4f20805d.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98b756ad8dcf83bcfbc82c1e01bd96a769a3a25f",
+      "size": 396295,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/98b756ad8dcf83bcfbc82c1e01bd96a769a3a25f"
+    }
+  },
+  "actual_catalog": {
+    "ref": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/source_receipts/archived_run_manifest_bodies_4f20805d.json",
+    "metadata": {
+      "path": "archived_run_manifest_bodies_4f20805d.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a664beb2d813e40c4f2f336df77be5731e401f91",
+      "size": 398564,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/a664beb2d813e40c4f2f336df77be5731e401f91"
+    }
+  },
+  "large_catalog_body_read_through_tools": false,
+  "diagnosis": "The exact bound original script requires the current catalog to have396295bytes and Git98b756ad8dcf83bcfbc82c1e01bd96a769a3a25f. The actual job source carries398564bytes/Gita664beb2d813e40c4f2f336df77be5731e401f91, so that preflight rejects the changed current file. No probe result was emitted; no claim about Git blob transport support follows.",
+  "diagnosis_basis": "Original bound source text, actual immutable Git tree metadata and original run manifest; no whole job log was read.",
+  "fix": "Use the existing registered source_commit and git_blob to obtain the exact original catalog. Keep the current checkout catalog and all ordinary source restoration unchanged; publish a small failure receipt for a later exception.",
+  "new_files": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/probe_registered_git_blob_transport_4f20805d.py",
+      "bytes": 9444,
+      "sha256": "17021b0e3280732867739283c0bed3fe779b09cba2bd65a34c2f948ecf9f4b3b",
+      "git_blob": "c178612204eb53d762de3fe5b0b1b916625626ec"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/probe_registered_git_blob_transport_4f20805d.json",
+      "bytes": 812,
+      "sha256": "b3715efcbea94b79c3da28069df6898c8cd37f351b592708a045f0de42f5886d",
+      "git_blob": "a7e45d3a86f1a823a0a6509974e9205d95e65662"
+    },
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/probe_registered_git_blob_transport_4f20805d_job.json",
+      "bytes": 398,
+      "sha256": "a28ecbb525c24dd1af606e53a27abe0cb438d560c312b183a14c75ed0cd17e2a",
+      "git_blob": "8c7500c0ad28f25930adde77b5ef04d160a76201"
+    }
+  ]
+}

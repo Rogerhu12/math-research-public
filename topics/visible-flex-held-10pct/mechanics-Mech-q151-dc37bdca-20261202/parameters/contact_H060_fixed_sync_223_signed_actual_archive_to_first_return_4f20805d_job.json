@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-sync-from-actual-223-archive-to-first-return",
+  "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_sync_223_signed_actual_archive_to_first_return_4f20805d.json",
+    "--plan-sha256",
+    "cdfbc095aa843489bd0f8f156ca3d25a75fd02f16443042e8d8ce38c5cde8c24",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "-1",
+    "--minutes",
+    "270"
+  ]
+}

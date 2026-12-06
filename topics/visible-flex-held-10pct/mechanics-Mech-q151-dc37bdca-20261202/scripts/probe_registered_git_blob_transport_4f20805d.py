@@ -40,6 +40,37 @@ def command(root, args, data=None, seconds=180):
                         stderr_bytes=len(err),stderr_sha256=sha(err))
 
 
+
+def registered_catalog(spec):
+    expected=spec['git_blob']
+    reference=spec['source_commit']
+    require(re.fullmatch(r'[a-f0-9]{40}',expected) is not None and
+            re.fullmatch(r'[a-f0-9]{40}',reference) is not None,
+            'Different immutable registry identity')
+    local=BASE/spec['path']
+    current=local.read_bytes() if local.is_file() else None
+    audit=dict(expected_commit=reference,expected_git_blob=expected,
+               current_bytes=None if current is None else len(current),
+               current_git_blob=None if current is None else git_blob(current))
+    if current is not None and len(current)==spec['bytes'] and git_blob(current)==expected:
+        audit['selected']='matching_current_file'
+        return current,audit
+    raw,probe=command(BASE,['--no-lazy-fetch','cat-file','blob',expected])
+    audit['local_immutable_object_probe']=probe
+    if probe['returncode'] != 0:
+        _,fetched=command(BASE,['fetch','--quiet','--no-tags','--no-write-fetch-head',
+                               '--filter=blob:none','--depth=1','origin',reference])
+        audit['immutable_registry_commit_fetch']=fetched
+        require(fetched['returncode']==0,'Cannot obtain the original registered catalog commit')
+        raw,loaded=command(BASE,['show',reference+':./'+spec['path']])
+        audit['original_catalog_read']=loaded
+        require(loaded['returncode']==0,'Cannot read the original registered catalog')
+    require(len(raw)==spec['bytes'] and git_blob(raw)==expected,
+            'Original registered catalog bytes differ')
+    audit['selected']='exact_original_git_blob'
+    return raw,audit
+
+
 def inspect_objects(root, objects):
     query=('\n'.join(item['git_blob'] for item in objects)+'\n').encode()
     raw, status = command(root,['--no-lazy-fetch','cat-file',
@@ -66,7 +97,7 @@ def run(a,p):
     require(not name.is_absolute() and '..' not in name.parts and
             str(name)=='results/source_receipts/archived_run_manifest_bodies_4f20805d.json',
             'Different registered source catalog')
-    raw=(BASE/name).read_bytes()
+    raw,catalog_recovery=registered_catalog(rec)
     require(len(raw)==rec['bytes'] and git_blob(raw)==rec['git_blob'],'Different original source registry')
     catalog=json.loads(raw)
     require(catalog['schema']=='q151-exact-git-manifest-recovery-v1' and
@@ -119,7 +150,7 @@ def run(a,p):
                 registry=dict(rec,sha256=sha(raw)),selected=len(chosen),parent_objects=parent,parent_probe=status,
                 initial_isolated_probe=initial,transport=transfer,post_transport_probe=probe,objects=checked,
                 all_selected_originals_verified=success)
-    result.update(new_equilibria=0,new_integrations=0,existing_recovery_behavior_changed=False,
+    result.update(catalog_recovery=catalog_recovery,new_equilibria=0,new_integrations=0,existing_recovery_behavior_changed=False,
                   scope='This small isolated transport test does not establish throughput for the complete archive.')
     a.out.mkdir(parents=True,exist_ok=True)
     (a.out/'registered_git_blob_transport_probe.json').write_text(
@@ -134,5 +165,15 @@ if __name__=='__main__':
     parser.add_argument('--out',type=Path,required=True)
     a=parser.parse_args()
     raw=Path(a.registration).read_bytes()
-    require(sha(raw)==a.sha256,'Different transport probe parameters')
-    run(a,json.loads(raw))
+    try:
+        require(sha(raw)==a.sha256,'Different transport probe parameters')
+        run(a,json.loads(raw))
+    except Exception as exc:
+        a.out.mkdir(parents=True,exist_ok=True)
+        failure=dict(status='probe_did_not_complete',error_type=type(exc).__name__,
+                     reason=str(exc) if isinstance(exc,ValueError) else 'Original probe command failed',
+                     registration_sha256=sha(raw),existing_recovery_behavior_changed=False,
+                     new_equilibria=0,new_integrations=0)
+        (a.out/'registered_git_blob_transport_probe_failure.json').write_text(
+            json.dumps(failure,indent=2,allow_nan=False)+'\n',encoding='utf8')
+        raise

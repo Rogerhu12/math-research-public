@@ -1,0 +1,28 @@
+{
+  "name": "contact-H040-soft-free-from-actual-223-archive-to-first-return",
+  "script": "contact_four_actual_223_archives_to_first_return_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H040_soft_free_A_original_penalty_repr_4f20805d.json",
+    "--registration-sha256",
+    "9225340cc2504990c825b47c2039ea78238e9cd7686edff73f079abb8851a19b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_free_223_signed_actual_archive_to_first_return_4f20805d.json",
+    "--resume-sha256",
+    "7c85c1c28dd3723f734b6c0ad7adc0c0ea3c42f557f78666dc2a88a4449751e5"
+  ]
+}
