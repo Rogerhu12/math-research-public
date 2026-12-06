@@ -1,0 +1,8 @@
+{
+  "source_commit": "34c9f720f383b12ac374639d1612737db0934900",
+  "retained_current_manifest": "results/runs/47626063811/extension-1-read-a60-M11-measured-affine-well-saddle-and-original-source-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1561,
+  "tracked_directory_before_bytes": 199745556,
+  "registry_sha256": "c543afc76efa2ae27a1f9c29c62d1ec574a64152e3692765f9f957b0affc1239"
+}

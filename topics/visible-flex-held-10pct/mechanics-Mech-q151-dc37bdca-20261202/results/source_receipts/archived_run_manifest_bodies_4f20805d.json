@@ -7541,6 +7541,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47601112973/extension-9-rules-refresh/run.json",
+      "bytes": 1561,
+      "sha256": "3db36b58863745059131ce962c55ee435d9f7d10ccd2f31813a87c7eb5e6d588",
+      "git_blob": "f12ab52f6da9b229bf5c6a824c835b2b3797eb2f",
+      "source_commit": "34c9f720f383b12ac374639d1612737db0934900",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47604181157/extension-1-read-a45-M11-actual-thinner-wall-minimum-and-connected-flanks/run.json",
       "bytes": 1926,
       "sha256": "d8accf30747fcf27784f17387cacc3ac28c135b28305e18ab869aed7ba8b5515",
