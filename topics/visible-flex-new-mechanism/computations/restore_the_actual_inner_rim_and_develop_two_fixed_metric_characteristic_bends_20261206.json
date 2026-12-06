@@ -1,0 +1,16 @@
+{
+  "source_git_blob": "f62b14b65d90cedde2a7745ed21a88250ba0bec2",
+  "proof_git_blob": "621df43eb48dba58b4bc91e63c1006591b7e7f1d",
+  "levels": [
+    24,
+    48,
+    96
+  ],
+  "amplitudes": [
+    0.004,
+    -0.004
+  ],
+  "y_spacing_at_48": 0.00018,
+  "rim_angles": 8192,
+  "reference": "R0=3.34, m=6, q=.01, k=2.5, w=exp(-i*pi/4) z^k, fixed natural radial increment .0008"
+}
