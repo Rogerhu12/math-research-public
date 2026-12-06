@@ -113,3 +113,7 @@ K36的1857个允许方向最低曲率+.00680645，开口13.06713 N，上矩+.403
 在原9个节点后，从40°连续走出45°、50°、55°、60°、65°。每指开口力依次为.354264、.376736、.401077、.414557、.412045 N；上极矩为+.006592、+.006909、+.007241、+.007315、+.006864 N·m，下极驱动矩为零。此支已测最大开口及合矩均在60°，65°的二维幅比为1.15003。60°独立面读中，最佳材料方位−39.262°，面积加权RMS .72680 mm，规定−60°的RMS为2.88143 mm；中／外／内绝峰为.05378%／.24756%／.26977%。五个点均为普通驻点，尚无此五点的完整谱。[五场的前驱与独立读数](../results/source_receipts/contact_H020_fixed_free_222_original_measured_load_extension_4f20805d.json) · [最新224点下界](../results/source_receipts/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json)
 
 [先前219点的截止角与开口、合矩图](../results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png) · [该图的绘图输入和原图登记](../results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/measured_grip_figure_source.json) · [此前151点快照](../results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/grip_first_return_measured_151_load_bounds_and_coverage.png)
+
+## 五种壳的625个原定幅控制
+
+H150的.1、.2、.4、.8 mm和D150的.6 mm，每种壳各有五个方位，每一方位从满幅至零幅保存25个控制。620个数值场已有同一位移系数下的2985分量G5余力向量，另外5个自然A由解析式给出。25个数值场同时保存了同场G3。最近补齐的10处均为H150/.8和D150/.6各自的第24步零幅端，两个壳各有五组原系数、前一步实际场及完整556块G5来源可追。后续材料空间比较可复用这些原向量，各控制仍需核对增广空间的能量、反力与面峰。[十个原零端与620个同场G5](../results/source_receipts/five_shells_625_fields_and_620_matching_original_G5_vectors_4f20805d.json)
