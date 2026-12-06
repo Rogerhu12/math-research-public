@@ -142,3 +142,34 @@ The actual BigInt calculation was executed in this session. The entire coefficie
 The first degree-eight coefficient attempt on the smaller simplex \(X+Y+Z\le3/4\) had one negative coefficient. Degree nine and ten each still had one; degree eleven had none. The degree-eleven certificate was then evaluated on the larger exact simplex \(751/1000\), where all 364 coefficients again passed. A negative Bernstein coefficient in an earlier sufficient certificate was not a geometric counterexample. No curvature fit, original physical field or completed interval cover was rerun.
 
 All image phases obtained by the prescribed ambient rotation and material shift inherit the same all-pair conclusion. A genuinely changed Face or changed free bridge needs its own transferred or direct proof. This result closes the upper hard core's self-surface exterior balls; it does not assert the remaining fan, cross-piece, solid-core, \(C^2\), or common-metric conclusions.
+
+## Every original top-face exterior core ball clears both actual solid core pieces
+
+Fix the initial raised core with scale-one hard disk \(q=.865766,\ H=2.15,\ R=.4999,\ r=.4997,\ S=R+r=.9996\) and the actual thin lower lid \(a=1.04,\ r_s=.5002,\ \tau=.0005\). The horizontal projection of \(C_R=F-RN\) is a compact Jordan disk \(D\) on which the top is a single-valued graph of height \(h\). Every outward planar radius-\(S\) disk of \(\partial D\) misses all of \(D\), as shown by the previous divided-secant proof. [Definition of both solids and the completely directed planar bound](R940-the-entire-raised-core-is-vertically-ordered-and-its-floor-and-curtain-have-global-exterior-ball-certificates.md)
+
+For each planar center \(c\), the intersection \(D\cap B_S(c)\) of \(D\) with the **open** disk is either empty or connected. Indeed this set is relatively open and locally path connected. Each component is relatively open in \(D\) and closed in that intersection. A minimizer of distance to \(c\) over its compact closure has distance \(d<S\), so it belongs to the component and is a local minimizer on \(D\). An interior minimizer must be \(c\). At a boundary minimizer \(x\ne c\), first variation along the boundary and into \(D\) gives \(c=x+d\,n_{\rm out}\). The full outward disk at \(x\) gives, for all \(y\in D\),
+\[
+ |y-c|^2-d^2
+ \ge (1-d/S)|y-x|^2 .
+\]
+In particular every such local minimizer is the unique global minimizer. Different components would produce different ones, which proves the assertion. This argument also covers a boundary minimizer with \(x=c\). It places no star-shapedness requirement on \(D\).
+
+At any original hard point \(x_0\) write the exterior sphere center as \(B=C_R(x_0)+SN(x_0)=F(x_0)+rN(x_0)\), and let \(c=B_h\). Its contact projection belongs to \(D\cap B_S(c)\), because \(N_z=(1-p^2)/(1+p^2)>0\) on \(p\le q<1\). For every \(x\) in this connected intersection, the strict-open-ball conclusion (2) gives
+\[
+ |h(x)-B_z|\ \ge\ \sqrt{S^2-|x-c|^2}\ >0 .
+\]
+At the contact projection \(h-B_z=-SN_z<0\). The sign is consequently negative throughout the intersection, and the graph lies at or below the lower hemisphere. All points of the actual upper solid are at or below \(h\) above \(D\), including its floor, curtain and edges. The open ball misses the *whole solid*.
+
+For the lower core, let \(g\) be the original quarter's terminal height, \(g\le r_s+2\tau=.5012\); this is the highest point of the lower core. Its original innermost meridian has radius \(p_0=a-g-R>0\). The radius-\(S\) ball centered at radial coordinate \(p_0+S\), height \(g\), is inside the complementary meridian corridor; the cited floor proof establishes emptiness against the entire three-dimensional lower core after any outward and upward translation. If \(B_z\ge g+S\), height alone proves the claim. Otherwise, writing \(v=\cos(2u)\), the actual hard formula gives
+\[
+ B_z=H+p^2v+r\frac{1-p^2}{1+p^2},\qquad
+ -p^2v>2.15-1.5008+r\frac{1-q^2}{1+q^2}>.720.
+\]
+Thus \(p>.848,\ -v>.96\), and \(j=2rp/(1+p^2)>.492,\ x=p-p^3/3>.643\). The horizontal center has
+\[
+ B_\rho^2=(-j+xv)^2+(p+p^3/3)^2(1-v^2)
+            \ge(j+.96x)^2>a^2 .
+\]
+Also \(B_z\ge H-q^2>1.40>g\). Since \(a>p_0+S\) by \(g\ge r_s>r\), the outward and upward translate of the known ball clears the whole lower core in this case too.
+
+This proves all exterior radius-\(S\) balls with source on the original Enneper top-face normal against the two entire solid core pieces. The conditions for normals strictly between the adjoining face normals and for the other source pieces remain distinct. An altered nonanalytic disk requires its own estimate for (2) and its corresponding projected domain.
