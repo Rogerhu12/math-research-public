@@ -1,0 +1,12 @@
+{
+  "physical_phase": 0.95,
+  "source": "c7328864091590d428a3613e749d09814390c36f",
+  "registered_upper_artifact": 16011901221,
+  "actual_convex_mesh_and_material_overlay": 16011631217,
+  "stored_initial_metric": 16005963481,
+  "stored_terminal_hard_field": 16010181373,
+  "working_support": 0.955,
+  "complete_convex_caps": 3,
+  "material_support_constraints": "All upper subface supporting planes, directions of the true initial material foot lengths, and all paired true hard radii.",
+  "positive_cap_first": "Use the three-dimensional support halfspaces and ray endpoint distances first. Develop the best admissible true cap radial function on the regular initial material, with original hard two-jet."
+}
