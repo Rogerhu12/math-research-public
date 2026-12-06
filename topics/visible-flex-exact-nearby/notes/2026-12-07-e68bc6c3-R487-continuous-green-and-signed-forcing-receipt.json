@@ -133,7 +133,7 @@
       ]
     }
   },
-  "seconds": 2706.924,
+  "seconds": 3016.097,
   "identity": {
     "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
     "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
@@ -151,9 +151,9 @@
     "physicalAnalyticWeight": 0.001
   },
   "progress": {
-    "cells": 2500,
+    "cells": 6200,
     "total": 11906,
-    "maxK": 0.9960040000255268,
-    "last": 6.733787373458873
+    "maxK": 2.476491222720456,
+    "last": 6.400716824475648
   }
 }
