@@ -1,0 +1,8 @@
+{
+  "source_commit": "e3aed04abbc1d37dea0e1778931d835575bab1aa",
+  "retained_current_manifest": "results/runs/47630955029/extension-1-H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 11466,
+  "tracked_directory_before_bytes": 199556211,
+  "registry_sha256": "af5126765ce89e784e231ebb5b80fcf550f3ebd1cf89543cb5d81d83bd218d80"
+}

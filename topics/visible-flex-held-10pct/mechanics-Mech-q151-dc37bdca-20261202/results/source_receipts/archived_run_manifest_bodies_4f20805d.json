@@ -7589,6 +7589,14 @@
       "producer_script": "amplitude_H010_H020_selected_original_controls_in_own_material_space_4f20805d.py"
     },
     {
+      "path": "results/runs/47606232291/extension-1-contact-H060-fixed-free80-4197-accepted4096-remaining8192-and-face/run.json",
+      "bytes": 11466,
+      "sha256": "b78fd4fad1279384d9bb552560ca28926def33fba6cd0fb2fabfff8ecac10926",
+      "git_blob": "dc98d5c1a8f8726ae3901f548166cb1b48a0c2df",
+      "source_commit": "e3aed04abbc1d37dea0e1778931d835575bab1aa",
+      "producer_script": "contact_H060_fixed_free_out80_4197_final_4096_field_remaining_8192_source_4f20805d.py"
+    },
+    {
       "path": "results/runs/47608989236/extension-1-inspect-registered-relative-links-to-original-history-payloads/run.json",
       "bytes": 1676,
       "sha256": "1a25742a7948d1c3c5e4313d3db7fb7e61ba4f3102aec320ce5e5ff84c536ccb",
