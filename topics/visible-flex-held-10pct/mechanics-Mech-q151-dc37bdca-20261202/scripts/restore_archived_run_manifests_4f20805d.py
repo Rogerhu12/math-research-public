@@ -388,6 +388,8 @@ def main():
     sources = sorted(pending)
     if any(len(s) != 40 or any(c not in "0123456789abcdef" for c in s) for s in sources):
         raise ValueError("Invalid immutable source commit")
+    from prefetch_registered_short_git_blobs_4f20805d import prefetch, complete as record_prefetch_complete
+    blob_prefetch = prefetch(root, pending)
     missing = list(sources)
     if sources:
         # An ordinary cat-file probe may fetch a missing commit in a partial clone.
@@ -431,6 +433,7 @@ def main():
         restored_contact_details += sum(member == "completed_contact_detail" for _, member in items)
         restored_readbacks += sum(member == "coarse_compressed_readback" for _, member in items)
         restored_old_output_records += sum(member == "completed_output_record" for _, member in items)
+    record_prefetch_complete(blob_prefetch, len(records), len(sources), len(missing))
     print(json.dumps(dict(restored_original_manifest_bodies=restored - restored_readbacks - restored_progress - restored_links - restored_indexes - restored_summaries - restored_history_records - restored_prior_diagnostics - restored_phase_summaries - restored_contact_details - restored_held_spectra - restored_old_output_records,
                           restored_old_output_records=restored_old_output_records,
                           restored_retired_held_point_spectra=restored_held_spectra,
