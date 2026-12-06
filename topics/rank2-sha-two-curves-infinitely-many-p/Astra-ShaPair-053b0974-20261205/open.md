@@ -33,3 +33,8 @@ R112 对每个大研究 $p$ 已供正密度 plus 辅助 $Q$，真实固定 marke
 R126 双惯星非零、R128 统一交替母映射非零和 R130 实际 CM 点的 $\lambda$-primitivity 是已证明的相关入口；原母项非零的跨研究 $p$ 供给仍缺。复导数非零不能代替整 primitivity。
 
 达到首目标后，抽屉原理固定同一曲线；还须其几乎所有 $\Sha[p]=0$，并逐个处理有限例外 primary 的有限性，才得到整个通常 $\Sha$ 有限。已归先的固定坏位结果和2-primary结果见 HANDOFF，不能由有限例外个数直接跳过。
+
+
+## R136 对原比较的进一步精确化
+
+在plus子列，令G_+=monic gcd(Y^n−1,J_Q(Y)−1)，原B_im⁴=G_+(0)^(8s)。因此原完整Miller比较等价于G_+(0)^8=Z_Q；这是待证恒等式。固定旧Legendre period V∈Q(i,√(11−4i))非挠已证，但V的Kummer非零尚未识别为此G_+。规范transport下δ与barδ两marked值同为Z_Q^137，不可用遗漏torus修正的裸比制造第二非零源。

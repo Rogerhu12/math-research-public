@@ -163,3 +163,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R134原219×3全表的线性theta比较](results/R134-the-original-219-by-3-table-as-a-signed-jacobi-correlation.md)及[完整2、3旧因子](results/R134-supplement-the-degree-three-reference-and-the-complete-old-factors.md)用实际P3=σ(2z)/(2σ(z))=U³t、P3(0)=1，恢复R18原八值及全部四邻。3处odd⊗odd选St的唯一C4二次线，2处h+、j−选原toric线；全split two-step只先定projective packet，逐finite norm twist后仅在B¹上合并，再保73两线用remote det-one E_l定Φ*。真c219/c3在cofinal→depth1下降中相消；首角前因子(ε3 barπ−1)/(2A e s_Q barπ)。A219∈Qi×固定非零、尚未绝对校准；本式未提供两行中任一的水平非零。
 
 - [R135原219×3的绝对校准及有限域结果式](results/R135-the-absolute-219-by-3-comparison-and-its-finite-field-resultant.md)严格确定A219=−1。Q881、929两个真实H=−4节点给2^112 A∈Z[i]，实际288项源和881一层迹给|A|<256；25个prime ideals、7554个真八值全格同余的norm积256bits超过2^242，root/global不同生成法逐项复算。原T_Q的系数为2e s_Q，并由各字母gcd常数项恢复B_L⁴；未宣称角阶的水平非零。
+
+- [R136 原虚角正纤维与固定 Gaussian 同源 pencil](results/R136-the-original-imaginary-angular-factor-and-the-fixed-isogeny-pencil.md)：plus原B_im⁴=G_+(0)^(8s)；固定旧Legendre两轨period非挠；完整marked transport两方向均Z_Q^137，原角到Z比较仍未证明。
