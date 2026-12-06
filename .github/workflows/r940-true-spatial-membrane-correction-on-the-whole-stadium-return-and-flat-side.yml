@@ -1,0 +1,59 @@
+name: True spatial correction on the complete stadium return and variable-width side
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-true-spatial-membrane-correction-on-the-whole-stadium-return-and-flat-side.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spatial:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {i: 5, phase: .025, n: 128, m: 32, art: 16005964785, sha: '423c097be4501bada92038fb422979078683522726ef9c225e53b87a05145108'}
+          - {i: 6, phase: .10, n: 128, m: 32, art: 16006830550, sha: '9266d66fa7b9f98760159aa89f8ae7b9c39ec28b21713d533acd0c20f5b41abe'}
+          - {i: 5, phase: .025, n: 256, m: 48, art: 16005964785, sha: '423c097be4501bada92038fb422979078683522726ef9c225e53b87a05145108'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore saved physical fields and verified evaluators
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/514bd40bdb6d3cd941ee34f10bf7f36706aecc0d" -o curved.py
+          test "$(git hash-object curved.py)" = '514bd40bdb6d3cd941ee34f10bf7f36706aecc0d'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cfcf63fb955efc4833826eb13ec51af52ff3a30" -o rounding.py
+          test "$(git hash-object rounding.py)" = '5cfcf63fb955efc4833826eb13ec51af52ff3a30'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5" -o side.py
+          test "$(git hash-object side.py)" = 'e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cb3397492dab18697360fc1ac014908c0939933" -o signed.py
+          test "$(git hash-object signed.py)" = '5cb3397492dab18697360fc1ac014908c0939933'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eeba8cd9bf124bf3d5a227da24ee626f0733c5be" -o tilted.py
+          test "$(git hash-object tilted.py)" = 'eeba8cd9bf124bf3d5a227da24ee626f0733c5be'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/1a2c7c58d5d097ebfb4d3aca234649c3556b6437" -o spatial.py
+          test "$(git hash-object spatial.py)" = '1a2c7c58d5d097ebfb4d3aca234649c3556b6437'
+          python -m pip -q install numpy scipy
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > reference.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  reference.zip' | sha256sum -c -
+          unzip -oq reference.zip 'd180-phase0-whole-upper.npz' 'd180-phase0-negative-belt.npz' -d retained
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005642940/zip" > near.zip
+          echo '8ff5b3fec466785c7281bb0862b3f514fb3e52407877a54fd86c7698875e21f2  near.zip' | sha256sum -c -
+          unzip -oq near.zip 'd180-phase${{ matrix.i }}-negative-belt.npz' -d retained
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.art }}/zip" > accepted.zip
+          echo '${{ matrix.sha }}  accepted.zip' | sha256sum -c -
+          unzip -oq accepted.zip 'independent-twelve-substep-physical-shape.npz' -d warm
+      - name: Correct all three physical Gram entries and both true principal curvatures
+        run: python spatial.py ${{ matrix.i }} ${{ matrix.phase }} ${{ matrix.n }} ${{ matrix.m }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: entire-spatial-return-side-${{ matrix.i }}-${{ matrix.n }}-${{ matrix.m }}
+          path: out/
+          if-no-files-found: warn
