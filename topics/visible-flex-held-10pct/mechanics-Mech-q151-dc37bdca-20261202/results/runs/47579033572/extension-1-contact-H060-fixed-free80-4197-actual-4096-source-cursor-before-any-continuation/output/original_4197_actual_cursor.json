@@ -1,0 +1,178 @@
+{
+  "archive": {
+    "run_id": 47550075227,
+    "source_commit": "f7927a16266e27a72a383c3d15c2a167c4c09de7",
+    "job_id": 145767533820,
+    "archive_name": "q151-extension-47550075227-1-contact-H060-fixed80-4197-actual-second-trial-group-from-accepted-7a7edd",
+    "archive_id": 15956827046,
+    "archive_bytes": 5508754,
+    "archive_sha256": "871fc3218793a3b5d5aeb27fdd58bf5a4cada8866d070f97c17d5e13da91c5f1"
+  },
+  "parent_x": "7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18",
+  "parent_state": "cc37c54a6dc7aa978756c6e1150684f0cf96b5a6f9ad3ae15d0f6b9a89810fd2",
+  "new_source_integrals_in_readback": 0,
+  "continued": true,
+  "original_failure": {
+    "error": "TimeoutError",
+    "message": "The most recent source tiles and actual accepted field are retained",
+    "trace": "ct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_4197_true_trials_on_shared_material_tiles_4f20805d.py\", line 111, in stationary_field\n    try:return solve(folder,ctrl,high,start,seed,origin,contract,guard,build,old_face,source_axes,read_seed_axis)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_pressure_phase_stationary_4f20805d.py\", line 72, in stationary_field\n    x,d,v=correct(ctrl,high,x,d,v,keep,event,guard)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_4197_true_trials_on_shared_material_tiles_4f20805d.py\", line 89, in search\n    valid,info=shells(high,[a for a,b in points],key,group/'actual_tiles.npz',limit)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py\", line 53, in shells\n    try:_,g,ob=StreamedShell.evaluate(one,x)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_parent_stream_rule_4f20805d.py\", line 114, in evaluate\n    self.guard()\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H060_fixed80_4197_shared_trials_4f20805d.py\", line 94, in guard\n    if time.monotonic()>=deadline:raise TimeoutError('The most recent source tiles and actual accepted field are retained')\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The most recent source tiles and actual accepted field are retained\n"
+  },
+  "actual_terminal_stage": null,
+  "original_trial_groups": [
+    {
+      "parent": "7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18",
+      "candidate_member_sha256": "98e82d8d0cb10ab6cde2a53f19c87dbba610e32df4eb3732c03cd4aebf77f4a7",
+      "candidate_count": 5,
+      "parents": [
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+      "parent_projected_gradient": "7f600d1d7a6772aa149a7c99ccaefd8ed29831fd467141de10e7d6fd7a1fc468",
+      "archive_member": "field/joint_trials_7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18/actual_tiles.npz",
+      "archive_member_sha256": "3a743ceb90719b59d665827b107432fff911d29647aea3888eeeb9539b49ce03",
+      "done": 4436,
+      "total": 4436,
+      "candidate_fields": [
+        "cb34ce6ac25cba7fb471233d8b94423fa25cb029085f506b7cdc1456369aa7d3",
+        "cc57d43036cbc3b98e46b5d9b9aae9176dd164375a2624bb80cb0b30888459c4",
+        "65a9b74ee8e9b815e6c50b7679f91ddd26ae36ff4982cc486fa040b2773f192b",
+        "31f3cf4bd58dd54bd938935fe0280a155079d15c3fd54a112fb52e9f1acb787b",
+        "c51e1530a61a2889c3642a296d7abc9103d3c4253c62bc6827736ef601806ac5"
+      ],
+      "payload_sha256": {
+        "G": "e14d17f41e1187e6ee7fe6b593717a390950e6cf0a03e1a7ea59d340c10b984e",
+        "U": "edc467bb4a8db21000f34e234801a280c80b06646ef5c955c19fcf985aa8befc",
+        "area": "2a6d68a3e5760de29ce27748a941f68cbdebde09d7f19ec9e0c0dce89a1e30ac",
+        "hi": "516e8bb79e41ab345eb9e9b94154ad06891aadac6d7c449f97b0aacb32aa84ae",
+        "lo": "4091381a5ee602a37ae046c7aeff0e74404d01b31dace87cb1964407d53fcc37",
+        "valid": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"
+      }
+    },
+    {
+      "parent": "bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e",
+      "candidate_member_sha256": "759c4e3ff5ddb139e677ffad4e2064c6f50a8c718c4fa95c55fc8fea3507137b",
+      "candidate_count": 5,
+      "parents": [
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+      "parent_projected_gradient": "e834e04b03b47f9f5f0316a3c274e8e6e5233385ceefc7e8a5e1534ce822b41d",
+      "archive_member": "field/joint_trials_bb966d2b3b70bb51aaa993ead2a30fdcd48925d0d60ce448490bc1c9efd5e48e/actual_tiles.npz",
+      "archive_member_sha256": "2dd56ef37246cd3166a86d29844ee2fb97fa8c3c1f82ea37b70f2897ae33b9de",
+      "done": 4436,
+      "total": 4436,
+      "candidate_fields": [
+        "c24974498b537023b8e9f2f8952ab3d03a36d8c6c78087116a1407da58273027",
+        "3b8badef6f7489fa5da7690600f40da102b62acf8422c17ea13bc6ff8bdba054",
+        "d7acfd9e90a25ba8ce48699c4c56fd67b2f4bece6ae05403289af19b339e4124",
+        "7a7edd6d75f81edbaab79208a6dc3be188b6c47db89e3ec6af028841c8fc5f18",
+        "7af9aec95e9b1b5d4983a7b38adf0cf9a103052d2496f05bc11484b12ff2f7b7"
+      ],
+      "payload_sha256": {
+        "G": "c9e317acdd53b70a397bbae5bb92a68426526996869edef13747f92b0864145d",
+        "U": "71a9a1b728a815216e1e7f133b63e821ad94ec8494dd3fb01c851a872c12103b",
+        "area": "5f3a35d14a6fbf1b748ec6c3761d824f3b7d1e5a45722dc7e9bbf76c719645b9",
+        "hi": "80d44ddef0e46618b6f8f3881209499c7457e8724693033df4684e7a97102bfd",
+        "lo": "975ea41e59669dfdc921a723b37a59109d8d0b4027f9eebe74514e7f0d909cb8",
+        "valid": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"
+      }
+    },
+    {
+      "parent": "cb34ce6ac25cba7fb471233d8b94423fa25cb029085f506b7cdc1456369aa7d3",
+      "candidate_member_sha256": "4d204acc0396207143be86f7e384f4467c9dc957f3d17eae3d91180b8f9398e9",
+      "candidate_count": 5,
+      "parents": [
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+      "parent_projected_gradient": "6ac813bd855ddb202e61f49c552523dd82174d74af9ba2766b9ebc96cafc6f06",
+      "archive_member": "field/joint_trials_cb34ce6ac25cba7fb471233d8b94423fa25cb029085f506b7cdc1456369aa7d3/actual_tiles.npz",
+      "archive_member_sha256": "12777ceab8eefd547bab0ab187c649e0ce592c97aacac8c95798ab698d1ffd04",
+      "done": 2912,
+      "total": 4436,
+      "candidate_fields": [
+        "430aab47690209a3962868719d75f93bd8eba1f50299933e3d3e71d03a5066f8",
+        "9db188b786bca773651fd06861c22853f35755da82c6172bf9eb34feac4ce910",
+        "5f0f177f6b1477e7910d04df5178f8f09f92eefe0797ec369f95e32c1bbe535d",
+        "b49dce780443fb6f1f9eb127f229ed205ab33e7ae18715fbbcb77f5bfa963f78",
+        "4a1ffeeeaf6c5b4ff5e53fc48c1f189c601a5537b7c98d52e34734ecb9674ec6"
+      ],
+      "payload_sha256": {
+        "G": "1d2b360218c8b3d40ddd211fc7c0a9c411f2f5c99b1db34a0827a3b1656ad727",
+        "U": "058ae500595ae584c458bfa33dc15ae3dcfbf6f7da31b0ddc1c6ce172eb966cf",
+        "area": "c632cd78965c95bf3c4b595162335ffe86ce7b5ea8b6ab280dc449693c1dc5db",
+        "hi": "c9fbe5245301ea7c59c6a3ace599a9418ed8032e75d98dc164bae99cfb7a6a7a",
+        "lo": "f3b12b619552b0902e1850b81745b650a6908c3825e0315f5c4fa5c5806d3f07",
+        "valid": "377a23f52c6b357696238c3318f677a082dd3430bb6691042bd550a5cda28ebb"
+      }
+    }
+  ],
+  "shell_gradient": {
+    "member": "field/saved_g5_cb34ce6ac25cba7fb471233d8b94423fa25cb029085f506b7cdc1456369aa7d3.npz",
+    "sha256": "22f6e6b72f1b8177659e9c057e970ba25fdccb780eeea3e2b2ef372939aee622",
+    "raw_sha256": "cfb3d6a733c0ae32253d0f963378b8d3ed08fcef7874b2b9e3cb2684e5d4f575"
+  },
+  "endpoint": "aaa0df568b27b0cfbaba964a0397af62f06cad944d8ac33fc79caa97ca2e6287",
+  "x": "cb34ce6ac25cba7fb471233d8b94423fa25cb029085f506b7cdc1456369aa7d3",
+  "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "progress_sha256": "3236351f8541a20283b8fccb02e37f277b599399f829046086774362ea99b1e4",
+  "actual": {
+    "membrane_J": 0.005989796294067159,
+    "bending_J": 0.1394842438569164,
+    "shell_J": 0.14547404015098356,
+    "min_area_ratio": 0.9984309421266757,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.0014591861675461496,
+      "middle_max": 0.0031887965319904797,
+      "exterior_min": -0.018339776783938302,
+      "exterior_max": 0.008925378939007463,
+      "interior_min": -0.00827564049666309,
+      "interior_max": 0.02129777466531314
+    },
+    "source_rule": "g5t4096",
+    "x_sha256": "cb34ce6ac25cba7fb471233d8b94423fa25cb029085f506b7cdc1456369aa7d3",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "total_potential_J": 0.1456044427289245,
+    "contact_J": 0.00013040257794092857,
+    "finger_J": 0.0,
+    "drive_torque_Nm": 0.12900327905746678,
+    "upper_drive_torque_Nm": 0.12900327905746678,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      8.333782536517727,
+      8.333782536516836
+    ],
+    "finger_travel_mm": [
+      0.0,
+      0.0
+    ],
+    "finger_area_mm2": [
+      2.808868094095873,
+      2.808868094095873
+    ],
+    "C_over_C0": -0.594919694131953,
+    "projected_C_mm": -5.340761284224991,
+    "projected_S_mm": -8.193386764673003,
+    "amplitude_ratio": 1.0894561093371569,
+    "projected_inf": 0.0001655605449124968,
+    "projected_l2": 0.0003162355021077714,
+    "constraint_residual": 6.730727086790012e-16,
+    "operator_identity": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0",
+    "upper_pose_min_correlation": 0.9997457307537118,
+    "lower_yaw_correlation": 1.0000566004217064,
+    "proper_pose": true
+  },
+  "status": "Continue from the original accepted 4096-angle field and material trial arrays"
+}
