@@ -1,0 +1,51 @@
+{
+  "run_id": 47589855947,
+  "job_id": 145894590031,
+  "archive_id": 15962849059,
+  "archive_bytes": 13379,
+  "archive_sha256": "8f8e5daaa9ce41dac43daf9dc402ab0a1647ac33f2c99a1ff5afda7cd8a077cb",
+  "sources": {
+    "pair": {
+      "ref": "2e7390ef0d10c888409b38351c2f51bc3e8344dd",
+      "path": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/actual_M13_connected_pair_and_source_cursors.json",
+      "bytes": 5784,
+      "sha256": "f64fd856a621a3793491d58ddb4defcd1efac2a7c3a8209381d7b56c03a2e1e3"
+    },
+    "side": {
+      "ref": "2e7390ef0d10c888409b38351c2f51bc3e8344dd",
+      "path": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/actual_90_degree_M11_thinner_wall_and_conditional_flanks.json",
+      "bytes": 28658,
+      "sha256": "3549799bc51417a76ece715eccb330852b107664dbb12bac33a3e771a6163fc4"
+    },
+    "read": {
+      "ref": "2e7390ef0d10c888409b38351c2f51bc3e8344dd",
+      "path": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/two_readbacks.json",
+      "bytes": 380,
+      "sha256": "0da3384996525caf5139f0007f07a9fd8dd165779486f74cfce03dea8ff7a0f0"
+    },
+    "minimum-M13-01": {
+      "ref": "2e7390ef0d10c888409b38351c2f51bc3e8344dd",
+      "path": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/M13_original_sections/minimum-M13-01.json",
+      "bytes": 2781,
+      "sha256": "98fdde47ef0d81d9f387131f1e3c9651ee2c23cbb65a4958e22dd7b7a8faf0c3"
+    },
+    "minimum-M13-02": {
+      "ref": "2e7390ef0d10c888409b38351c2f51bc3e8344dd",
+      "path": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/M13_original_sections/minimum-M13-02.json",
+      "bytes": 2780,
+      "sha256": "eb4ba1e3387afa8888f95c1e20bf6f43bea3bd953f204f70b90c15fc08744610"
+    },
+    "minimum-M13-03": {
+      "ref": "2e7390ef0d10c888409b38351c2f51bc3e8344dd",
+      "path": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/M13_original_sections/minimum-M13-03.json",
+      "bytes": 1436,
+      "sha256": "dbcdcc21447b1e82e40fc670aa38c32c0997a724f393fdac0dc37be9df310824"
+    },
+    "same_middle_M13": {
+      "ref": "2e7390ef0d10c888409b38351c2f51bc3e8344dd",
+      "path": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/output/M13_original_sections/same_middle_M13.json",
+      "bytes": 2899,
+      "sha256": "d706b56c261f8631b62523bf6dc6a8093ed159b0c3f7186ebd114957bf10d845"
+    }
+  }
+}

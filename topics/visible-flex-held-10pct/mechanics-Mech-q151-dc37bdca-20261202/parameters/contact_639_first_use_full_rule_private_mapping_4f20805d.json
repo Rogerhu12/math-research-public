@@ -1,0 +1,83 @@
+{
+  "entry": [
+    "scripts/contact_639_first_use_full_rule_private_mapping_4f20805d.py",
+    "d07de60cc431ade21cbbfa788cee87a268d125554197ba2896985d14e5411f34"
+  ],
+  "dependencies": {
+    "scripts/contact_held_private_tile_descriptor_quota_4f20805d.py": "b7bea5e647c0dbbf5bf6788aa72c6da99447afaf0e2eb2c8dfde122e3ccb43e3",
+    "scripts/contact_held_rule_priority_disk_budget_4f20805d.py": "8e540f1821d9eb7249c547b070430aef8582a29ff2546fdca9e92d5ce6d7c5c1",
+    "scripts/contact_639_independent_source_geometry_4f20805d.py": "a51353b6981f6cf8057e80c1fd93bc6e5787a977f2c7c0f1c22146af43cacd31"
+  },
+  "activation": "Install only in a necessary future chronological calculation after source freeze and before construction of the primary and independent disk allocators. The originally supplied descriptor transport, explicit 639 source rule and full rule disk and descriptor allowances must all match. The first consumer receives its original freshly computed arrays. Disk or descriptor shortage retains the existing compressed fallback.",
+  "measured_net_saving_seconds": null,
+  "original_producer": {
+    "case": "contact-H020-fixed-free-from-9-archived-actual-states-to-first-return",
+    "run_id": 47565662588,
+    "job_id": 145816782386,
+    "manifest_publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534"
+  },
+  "original_source_statistics": {
+    "fixed_geometry_cache.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/fixed_geometry_cache.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 23589,
+      "sha256": "fcbfb1e39480343e92f6db8060f38834ccbd75d8e1e5d72ba322a9fbdeaf7614"
+    },
+    "independent_geometry_cache.json": {
+      "path": "results/runs/47565662588/extension-1-contact-H020-fixed-free-from-9-archived-actual-states-to-first-return/output/independent_geometry_cache.json",
+      "publication": "da6b7c9f1d295cb4c49fbffe107ac292d9e71534",
+      "bytes": 23255,
+      "sha256": "9930451076ef4b10fb965b2e7ec08758dd7dfb903983c88e57842c0fba232d86"
+    }
+  },
+  "rule_cache_work": {
+    "g5t512": {
+      "original_tiles": 2218,
+      "mapped_tiles": 2218,
+      "compressed_tiles": 0,
+      "budget_bytes": 18826955668,
+      "compressed_write_s": 212.18414749100225,
+      "compressed_read_s": 66.1794744049862,
+      "mapped_write_verify_s": 22.707341890994485,
+      "build_s": 865.533006912992,
+      "mapped_hits": 522052,
+      "logical_mapped_bytes_returned": 4429169063232
+    },
+    "g3t256": {
+      "original_tiles": 1308,
+      "mapped_tiles": 1308,
+      "compressed_tiles": 0,
+      "budget_bytes": 5561088076,
+      "compressed_write_s": 63.81496896199633,
+      "compressed_read_s": 27.51061727402248,
+      "mapped_write_verify_s": 9.0501133450025,
+      "build_s": 266.7671056019981,
+      "mapped_hits": 6540,
+      "logical_mapped_bytes_returned": 27782199360
+    },
+    "g3t512": {
+      "original_tiles": 1308,
+      "mapped_tiles": 0,
+      "compressed_tiles": 1308,
+      "budget_bytes": 11096174668,
+      "compressed_write_s": 125.64566938201278,
+      "compressed_read_s": 0,
+      "mapped_write_verify_s": 0,
+      "build_s": 513.8267355539829,
+      "mapped_hits": 0,
+      "logical_mapped_bytes_returned": 0
+    },
+    "g5t256": {
+      "original_tiles": 2218,
+      "mapped_tiles": 0,
+      "compressed_tiles": 2218,
+      "budget_bytes": 9435513748,
+      "compressed_write_s": 107.5373628829966,
+      "compressed_read_s": 0,
+      "mapped_write_verify_s": 0,
+      "build_s": 446.56133121998937,
+      "mapped_hits": 0,
+      "logical_mapped_bytes_returned": 0
+    }
+  }
+}

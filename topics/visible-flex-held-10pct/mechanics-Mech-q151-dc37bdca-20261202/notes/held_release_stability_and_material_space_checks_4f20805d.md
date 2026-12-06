@@ -35,6 +35,8 @@ H150、K65/M9原中心厚.003047489723 mm、幅7.36955115 mm。减薄至.99倍�
 
 ## 有限空间折点与同厚能垒
 
+90°的M11折点减薄1%至.002257190541 mm。沿同支从低幅7.036586 mm、反力局部最低处7.389384 mm至高幅7.658707 mm，实反力区间依次为[+.01169,+.01271]、[−.01866,−.01734]、[+.001857,+.002911] µN。三场的总能、膜能、弯能与三面绝对应变峰共18项，两源比较均过2%。M11厚侧仍待读回。在另一个定厚.00218 mm的M13空间，同支已有负反力中场，以及井侧幅7.90849和7.73982 mm两个实截面。第三截面7.89642 mm的G3矩阵已组装226/328块；同厚井根、鞍根及其能差尚未受理。[M11薄侧与M13原截面](../results/source_receipts/a90_M11_thinner_wall_signed_flanks_and_M13_connected_sections_4f20805d.json)
+
 **90°近满瓣折点。** H150增广M9→M11，折点厚度.00226361→.00227999 mm，相差.7183%；幅值7.55584→7.38644 mm，相差2.2935%。.1–.8 mm为该M11厚度的43.9–350.9倍；同比缩放到D150为.00188510 mm。M9在.99倍厚度的幅反力为正／负／正，1.01倍厚度的局部最小值为正。M11两源给出同一局部中心，厚度线性分辨.00227934–.00228064 mm，本级两侧待验。[数值与验证范围](../results/source_receipts/a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.json) · [45°、90°折点图](../results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/measured_fold_centers_M9_M11_and_adjacent_responses.png)
 
 45°的K65/M9折点为 $h=.00304749$ mm、$C=7.36955$ mm，厚度线性分辨区间.00304536–.00304962 mm。M9增厚1%的局部最小反力为+.02349至+.02486 µN；减薄1%后中心极小为负，两侧实测为正。M11实测 $h=.00309202$ mm、$C=7.22034$ mm。以M11为分母，两级厚度相差1.4403%，幅值相差2.0665%；能量和三面应变峰的空间差也超过2%。M11两侧尚待实测。[M9薄侧三个截面](../results/source_receipts/D150_five_half_fields_H080_midpoint_fields_and_a45_thin_M9_wall_4f20805d.json) · [原截面和厚侧](section11_sources_4f20805d.md#同厚近满瓣折点的局部厚侧)
@@ -105,3 +107,9 @@ K36的1857个允许方向最低曲率+.00680645，开口13.06713 N，上矩+.403
 | 0.8 | 固定／同步 | 16 | 75° | 21.39242 @ 75° | 0.273831 @ 60° | 0.244302 @ 60° | 0.518134 @ 60° |
 | 0.8 | 软指／自由 | 21 | 100° | 9.98628 @ 90° | 0.282207 @ 70° | 0 | 0.282207 @ 70° |
 | 0.8 | 软指／同步 | 19 | 90° | 9.98628 @ 90° | 0.140682 @ 70° | 0.141497 @ 70° | 0.282178 @ 70° |
+
+## 固定指距、下极自由的0.2 mm去程至65°
+
+在原9个节点后，从40°连续走出45°、50°、55°、60°、65°。每指开口力依次为.354264、.376736、.401077、.414557、.412045 N；上极矩为+.006592、+.006909、+.007241、+.007315、+.006864 N·m，下极驱动矩为零。此支已测最大开口及合矩均在60°，65°的二维幅比为1.15003。60°独立面读中，最佳材料方位−39.262°，面积加权RMS .72680 mm，规定−60°的RMS为2.88143 mm；中／外／内绝峰为.05378%／.24756%／.26977%。五个点均为普通驻点，尚无此五点的完整谱。[五场的前驱与独立读数](../results/source_receipts/contact_H020_fixed_free_222_original_measured_load_extension_4f20805d.json) · [最新224点下界](../results/source_receipts/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json)
+
+[先前219点的截止角与开口、合矩图](../results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png) · [该图的绘图输入和原图登记](../results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/measured_grip_figure_source.json) · [此前151点快照](../results/runs/47579033572/extension-1-plot-measured-45-and-90-degree-fold-spaces-and-151-accepted-grip-load-bounds/output/grip_first_return_measured_151_load_bounds_and_coverage.png)

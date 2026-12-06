@@ -1,43 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "233: continue the actual H020 fixed/free and compliant/free histories from their original #222 fields; publish 219 measured grip controls and six material-space half-amplitude checks; render actual coverage and probe registered public Git blob transport.",
+  "purpose": "234: continue the actual H080 fixed/synchronous grip archive, continue the M13 minimum and saddle from their measured common negative interior and stored source cursor, and recover the two completed fine-phase tables from their signed short readback. Publish224 measured grip controls and the actual M11 thinner-side sections.",
   "jobs": [
     {
-      "name": "contact-H020-fixed-free-from-65-to-first-return",
-      "script": "contact_H020_free_H080_fixed_sync_saved_material_first_return_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
-        "--registration-sha256",
-        "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H020_fixed_free_222_actual_first_return_4f20805d.json",
-        "--resume-sha256",
-        "f2976e9b1c3273b724eabb577c90d2c3b50046c1c02892213d58d3a275e2a202"
-      ]
-    },
-    {
-      "name": "contact-H020-soft-free-from-signed-222-archive-to-first-return",
+      "name": "contact-H080-fixed-sync-from-signed-222-archive-to-first-return",
       "script": "contact_H020_free_H080_fixed_sync_signed_222_archive_to_first_return_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/contact_H020_compliant_free_27phase_own_first_return_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_sync_27phase_own_first_return_4f20805d.json",
         "--registration-sha256",
-        "b94aa9dbfc41fe23748b7e8a32bfa814f627a81dbb6d101bff2e04d9cc648d51",
+        "667f3182d7040f37fd9d30531ec90f7f6ea4687f4d143278c320c1382c2e8f23",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -53,31 +25,55 @@
         "--minutes",
         "270",
         "--resume",
-        "{task}/parameters/contact_H020_soft_free_222_signed_archive_to_first_return_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_sync_222_signed_archive_to_first_return_4f20805d.json",
         "--resume-sha256",
-        "899b2fde44bf2cf4c68c88ea57aa930e2fe85757f61aa08f6d019ca71943675b"
+        "0f1087ac19a93733ff17e9cc24f9671ccf771dbca51c2d3999977eb136c2eab5"
       ]
     },
     {
-      "name": "plot-actual-219-grip-load-bounds-and-outgoing-coverage",
-      "script": "plot_actual_grip_load_bounds_219_4f20805d.py",
+      "name": "a90-M13-minimum-from-actual-negative-interior-and-saved-source",
+      "script": "fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
-        "--registration",
-        "parameters/plot_actual_grip_load_bounds_219_4f20805d.json",
-        "--sha256",
-        "67de3bc099dfd29866d9031e576d799da7ba8febded19a68c5e4bc9d6725cee5"
+        "--request",
+        "parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d.json",
+        "--request-sha",
+        "96b2e4226334e4d1cd479e5076b80bd92526e5a8ec60ad101295eff881278f37",
+        "--minutes",
+        "265"
       ]
     },
     {
-      "name": "probe-exact-registered-public-Git-blobs-without-donor-trees",
-      "script": "probe_registered_git_blob_transport_4f20805d.py",
+      "name": "a90-M13-saddle-from-actual-negative-interior-and-saved-source",
+      "script": "fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d.json",
+        "--request-sha",
+        "c41c45d4ea3f98c731a0a6e759a3769db91aa428ca8b203e883966ba478b4a6b",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "H010-H080-actual-fine-history-tables-from-completed-short-read",
+      "script": "read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.py",
       "args": [
         "--registration",
-        "{task}/parameters/probe_registered_git_blob_transport_4f20805d.json",
+        "{task}/parameters/read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d.json",
         "--sha256",
-        "a47b8f8d193ec08a2756f71595ecb023cac838bea598ef02ebea0e7ffde0da94",
+        "a12da58986265c21c4ab70981e303ef37838e7dbd7d14df9af795b7b511fdeb7",
         "--grid-dir",
         "{grid}",
         "--out",

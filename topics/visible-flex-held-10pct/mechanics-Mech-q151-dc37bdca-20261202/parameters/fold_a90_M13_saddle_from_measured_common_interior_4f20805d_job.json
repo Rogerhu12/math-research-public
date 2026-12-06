@@ -1,0 +1,18 @@
+{
+  "name": "a90-M13-saddle-from-actual-negative-interior-and-saved-source",
+  "script": "fold_a90_M13_measured_interior_and_connected_root_continuation_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d.json",
+    "--request-sha",
+    "c41c45d4ea3f98c731a0a6e759a3769db91aa428ca8b203e883966ba478b4a6b",
+    "--minutes",
+    "265"
+  ]
+}

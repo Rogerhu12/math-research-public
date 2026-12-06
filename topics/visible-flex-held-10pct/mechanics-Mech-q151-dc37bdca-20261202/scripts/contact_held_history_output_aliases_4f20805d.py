@@ -5,6 +5,7 @@ import json
 import os
 import re
 import stat
+import subprocess
 from pathlib import Path
 
 
@@ -17,6 +18,14 @@ MEASURED_CONTINUATIONS = (
     "contact_H060_first_return_after_30_current_products_4f20805d.py",
     "contact_H060_first_return_current_products_disk_4f20805d.py",
 )
+REGISTERED_639 = {
+    "contact_H020_free_H080_fixed_sync_639_archive_search_4f20805d.py":
+        "38a42d9b402e99c1066993c24edcc26912195630302bf2549d993dce0e2c705d",
+    "contact_H020_free_H080_fixed_sync_saved_material_first_return_4f20805d.py":
+        "eccccc3b9bf08cddf8c328f3b68ea98a4de5fad5c36d1b808a126fdb3cb4b20e",
+    "contact_H020_free_H080_fixed_sync_signed_222_archive_to_first_return_4f20805d.py":
+        "a8a043bcabe7beb20ba5a2f53119769e9086cbbe35b9ff12efd5af83822ffce9",
+}
 REGISTERED_SUCCESSORS = (SUCCESSOR, *MEASURED_CONTINUATIONS)
 POINTER = "source_path_progress.json"
 HASH = re.compile(r"[0-9a-f]{64}")
@@ -121,12 +130,60 @@ def prior_manifest(task, dest, job, args, current):
     return old_out, old["outputs"], previous
 
 
+def dictionary_history_replays(task, output, dest, args):
+    """Match the 639 driver's signed node roles to regular JSON already tracked in this checkout."""
+    _, registration_hash = parameter(task, args, "--registration")
+    current = json.loads((output / POINTER).read_bytes())
+    if (current["schema"] != "q151-held-source-path-progress-v1"
+            or not isinstance(current["physical_model"], dict)
+            or current["request_sha256"] != registration_hash):
+        return {}
+    members = set(pointer_objects(current).values())
+    if not members:
+        return {}
+
+    # Git's stage-zero entry identifies a permanent regular object even in a checkout
+    # containing restored, untracked files and older symbolic-link mirrors.
+    tracked = subprocess.run(
+        ["git", "-C", str(task), "ls-files", "--stage", "-z", "--",
+         ":(glob)results/runs/*/extension-*-contact-*/output/path_objects/*.json"],
+        stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, check=False,
+    )
+    if tracked.returncode != 0:
+        return {}
+    originals = {}
+    for record in tracked.stdout.split(b"\0"):
+        header, sep, name = record.partition(b"\t")
+        fields = header.split()
+        if not sep or len(fields) != 3 or fields[0] != b"100644" or fields[2] != b"0":
+            continue
+        path = Path(os.fsdecode(name))
+        if path.name not in members or path.name in originals or path.parts[:2] != ("results", "runs"):
+            continue
+        oid = fields[1].decode("ascii")
+        if re.fullmatch("[0-9a-f]{40}", oid):
+            originals[path.name] = (task / path, path.stem, None, oid)
+
+    candidates = {"path_objects/" + name: entry for name, entry in originals.items()}
+    for index, node in current["nodes"].items():
+        name = node["summary"]
+        own = (dest / "output" / "path_objects" / name, name[:-5], None)
+        candidates["source_step_%03d.json" % int(index)] = originals.get(name, own)
+    return candidates
+
+
 def held_replay_candidates(task, output, dest, job, archive_id):
     """Map eligible future mirror paths to an existing copy in the same signed history."""
     try:
         script, args = job["script"], job["args"]
-        if (script not in (START, HANDOFF, PHASE, *REGISTERED_SUCCESSORS) or not archive_id.isdigit()
-                or int(archive_id) <= 0 or not (output / POINTER).is_file()):
+        if not archive_id.isdigit() or int(archive_id) <= 0 or not (output / POINTER).is_file():
+            return {}
+        if script in REGISTERED_639:
+            driver = task / "scripts" / script
+            if hashlib.sha256(driver.read_bytes()).hexdigest() != REGISTERED_639[script]:
+                return {}
+            return dictionary_history_replays(task, output, dest, args)
+        if script not in (START, HANDOFF, PHASE, *REGISTERED_SUCCESSORS):
             return {}
         current = json.loads((output / POINTER).read_bytes())
         flag = "--path-plan" if script in (START, HANDOFF) else "--plan"
@@ -170,8 +227,11 @@ def link_held_replay(source, target, identity, candidate, runs):
     if candidate is None:
         return False
     try:
-        original, digest, size = candidate
+        original, digest, size = candidate[:3]
+        git_oid = candidate[3] if len(candidate) == 4 else None
         regular = original.resolve(strict=True)
+        if git_oid and regular != runs.resolve(strict=True) / original.relative_to(runs):
+            return False
         parts = regular.relative_to(runs.resolve(strict=True)).parts
         if (len(parts) != 5 or not parts[0].isdigit() or not CASE.fullmatch(parts[1])
                 or parts[2:4] != ("output", "path_objects") or parts[4] != digest + ".json"
@@ -180,6 +240,10 @@ def link_held_replay(source, target, identity, candidate, runs):
                 or (size is not None and size != identity["bytes"])):
             return False
         data = regular.read_bytes()
+        if git_oid:
+            header = b"blob " + str(len(data)).encode("ascii") + b"\0"
+            if hashlib.sha1(header + data).hexdigest() != git_oid:
+                return False
         if hashlib.sha256(data).hexdigest() != digest or source.read_bytes() != data:
             return False
         target.symlink_to(os.path.relpath(regular, target.parent))
