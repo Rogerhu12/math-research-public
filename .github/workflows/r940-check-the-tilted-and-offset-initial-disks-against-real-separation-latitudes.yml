@@ -31,8 +31,8 @@ jobs:
         run: |
           curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/1e17cebf0bf844538c5c96e0b4d08c45be1cc394/topics/visible-flex-new-mechanism/scripts/r940_place_a_separating_material_circle_outside_the_true_upper_to_lid_path_ellipsoids_within_the_hard_diameter_budget.py" -o search.py
           test "$(git hash-object search.py)" = "0f33e0861fea155b4af4980c536b09e235592ea3"
-          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/c0a24ff27524bbad8dc669f26234d4fb75cd83a6/topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_saddle_pose_and_the_normal_of_an_outer_separating_latitude_under_all_six_rolling_distance_tests.py" -o poses.py
-          test "$(git hash-object poses.py)" = "086d0f3ad03d7969d5dc69065278fc33b0ad2ad3"
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/10d79b326181f86c02a976d9c31bd07fef91ad70/topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_saddle_pose_and_the_normal_of_an_outer_separating_latitude_under_all_six_rolling_distance_tests.py" -o poses.py
+          test "$(git hash-object poses.py)" = "8b59f2af8c5afa61f214d34f72fb1f68e58df02f"
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy scipy
           python -u poses.py inputs/certified-input.npz output ${{ matrix.group }}
       - uses: actions/upload-artifact@v4
