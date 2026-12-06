@@ -1,67 +1,79 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "264: accept the second measured complete H080 soft-finger cycle and two H060 fixed-30 controls; preserve the registered equator and complete only the unresolved source and material directions.",
+  "purpose": "265: accept H020 full-amplitude primary comparisons and actual H010 saved states; continue the same signed H060 source, diagnose eight existing H010 fields, recover the original M11 fold and saddle archives, and plot both measured soft-grip cycles.",
   "jobs": [
     {
-      "name": "contact-H080-fixed-free50-two-windows-with-registered-K36-equator",
-      "script": "contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.json",
+        "{task}/parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
         "--plan-sha256",
-        "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07",
+        "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37",
         "--cache",
         "{cache}",
-        "--out",
-        "{out}",
         "--grid-dir",
         "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_fixed_free80_signed_4197_source_after_model_freeze_4f20805d.json",
+        "--resume-sha256",
+        "5ede6e88db74c80cf365f2518d435dbb1122c1f4b62a0c7867c58a75c28149ee"
+      ],
+      "name": "H060-fixed-free80-4197-face-and-8192-after-signed-model-freeze",
+      "script": "contact_H060_fixed_free80_signed_4197_source_after_model_freeze_4f20805d.py"
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/read_H010_fixed45_and_60_saved_physical_forces_in_one_material_frame_4f20805d.json",
+        "--plan-sha",
+        "f358e8a4eb9a3a0a1a717e235841da80a3728c63b4acd799f44b92d0bc7f10d0",
         "--minutes",
         "268",
-        "--equator",
-        "{task}/parameters/contact_H080_fixed_free50_six_windows_with_original_K36_equator_rows_4f20805d.json",
-        "--equator-sha256",
-        "41294253cd0b02e7f0cdf82618f309e9cfa69f652af0326ffcebc816aa005dd2"
+        "--max-steps",
+        "80"
+      ],
+      "name": "H010-45-and-60-eight-original-accepted-search-histories-and-current-forces",
+      "script": "read_H010_fixed45_and_60_saved_physical_forces_in_one_material_frame_4f20805d.py"
+    },
+    {
+      "name": "read-actual-60-M11-fold-and-30-K81-M11-saddle-from-completed-archives",
+      "script": "read_measured_a60_M11_fold_and_a30_K81_M11_saddle_with_its_well_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--registration",
+        "parameters/read_measured_a60_M11_fold_and_a30_K81_M11_saddle_with_its_well_4f20805d.json",
+        "--sha256",
+        "382a2740079ade2dffd4343d183944354f85fa8eba4f4e9603ccc91a0013b2f0"
       ]
     },
     {
+      "name": "plot-H080-both-measured-soft-finger-cycles",
+      "script": "plot_H080_both_measured_soft_finger_first_cycles_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "--plan",
+        "{task}/parameters/plot_H080_both_measured_soft_finger_first_cycles_4f20805d.json",
+        "--plan-sha256",
+        "3005b4646b1b98a334ed77acc903626a4d386f0c8d2872c6a680ab6644e06fd7",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/H060_fixed30_actual_i11_remaining_G5_source_4f20805d.json",
-        "--plan-sha",
-        "7fde1da872d27cf0955fbecb093198f4347014f2ef9ae4ff6b16e83bada0f6db",
-        "--minutes",
-        "268",
-        "--max-steps",
-        "160"
-      ],
-      "name": "H060-30-upper-valley-i11-last-20-G5-blocks-at-original-G3-stationary-field",
-      "script": "amplitude_H060_fixed30_actual_i11_remaining_G5_source_4f20805d.py"
-    },
-    {
-      "name": "H060-full30-actual-3009-field-middle-surface-peak-with-36-material-directions",
-      "script": "amplitude_H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
         "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/H060_fixed30_full_amplitude_36_material_directions_at_measured_field_4f20805d.json",
-        "--plan-sha",
-        "1aa00cc76257fb05fdb630a62af735e597bb97907edd684797da4e2d762966cd",
-        "--minutes",
-        "265",
-        "--max-steps",
-        "80"
+        "{grid}"
       ]
     }
   ]

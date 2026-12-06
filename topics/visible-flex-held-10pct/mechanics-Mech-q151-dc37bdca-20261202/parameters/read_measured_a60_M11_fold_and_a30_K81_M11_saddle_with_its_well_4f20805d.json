@@ -1,0 +1,54 @@
+{
+  "a60": {
+    "run_id": 47619107750,
+    "job_id": 145987106794,
+    "source_commit": "e6c5022cff4f51d9b2103a9f0f436c67f5d9fb71",
+    "case": "a60-M11-coupled-fold-from-its-two-measured-M9-fields",
+    "archive_id": 15982503476,
+    "archive_bytes": 1762318219,
+    "archive_sha256": "40df88eaec280239b5958f1eed8496c67c1236b1e317f50c9834a20bcb3c9939",
+    "archive_name": "q151-extension-47619107750-1-a60-M11-coupled-fold-from-its-two-measured-M9-fields",
+    "producer_entry": [
+      "scripts/fold_K81_and_affine60_coupled_M11_centers_from_actual_M9_fields_4f20805d.py",
+      "f7cbd15d5851be5496084e2a80e15c6378b273f46a3407bc523fb869d26c0c29"
+    ],
+    "producer_request": [
+      "parameters/fold_a60_M11_local_coupled_fold_from_its_two_measured_M9_centers_4f20805d.json",
+      "d2e081b8654bf25d2f7289b1e01120ccb9ef3c4e4874a6871b299155691d1128"
+    ],
+    "producer_job": [
+      "parameters/fold_a60_M11_local_coupled_fold_from_its_two_measured_M9_centers_4f20805d_job.json",
+      "c76ab6f1ffac60dec6f037434380f63417f4c82ca88444f7827848169406905f"
+    ]
+  },
+  "a30": {
+    "run_id": 47615121425,
+    "job_id": 145973411056,
+    "source_commit": "36f9c3625126a901552da587bc98bfba64c6f2a0",
+    "case": "a30-K81-M11-saddle-from-actual-negative-middle-and-saved-source",
+    "archive_id": 15982452829,
+    "archive_bytes": 3645725583,
+    "archive_sha256": "b595e6a63585d19aeaad425f8edf06e121be9a86009dee4451a327eda5e233e1",
+    "archive_name": "q151-extension-47615121425-1-a30-K81-M11-saddle-from-actual-negative-middle-and-saved-source",
+    "producer_entry": [
+      "scripts/fold_a30_K81_M11_from_measured_common_section_and_G5_partial_4f20805d.py",
+      "b2edef6907a27678eaf23a73ed06118d324df6d6e952cbacbf0e208eed33f8c3"
+    ],
+    "producer_request": [
+      "parameters/fold_a30_K81_M11_saddle_from_measured_negative_middle_4f20805d.json",
+      "86b9f8a0f1d78d6456c735750caf07055c4dd12d66376bfeea478e58a6ba539a"
+    ],
+    "producer_job": [
+      "parameters/fold_a30_K81_M11_saddle_from_measured_negative_middle_4f20805d_job.json",
+      "e19441c77925e7d4f5a2943cab61f059b8dc7ee1e07c2bc264311c3d1200b926"
+    ],
+    "registered_minimum": [
+      "results/runs/47615121425/extension-1-a30-K81-M11-minimum-from-actual-negative-middle-and-saved-source/output/a30_K81_connected_M11_pair.json",
+      "c5e40a68a0402747b6eb0949339523f1cb8e550b12840926ff7ceb8556e23666"
+    ]
+  },
+  "readers": {
+    "a60": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a",
+    "a30": "b51834a1af055bfc5bc09d6db17a0b6e174f18bdfa3e4aaf584fd95cee0c05cf"
+  }
+}
