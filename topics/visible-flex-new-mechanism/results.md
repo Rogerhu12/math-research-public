@@ -1,3 +1,5 @@
+- [Entire fixed-metric asymmetric cap with marked displacement $>2.89960$](results/R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md) · [macroscopic initial reference](results/R940-a-one-sided-cut-breaks-the-intrinsic-stadium-cap-half-turn-without-sacrificing-the-whole-normal-tube.md) · [full nonplanar isometric belt and true three-phase fields](results/R940-a-nonplanar-stadium-waist-supplies-a-strictly-negative-whole-belt-bending-direction-and-still-requires-only-one-closing-disk.md) · [first- and second-order complete-cap compatibility](results/R940-exact-waist-controls-and-membrane-compatibility-through-second-order-on-the-complete-asymmetric-stadium-cap.md).
+
 
 ## R940：真实旋转连接控制整段回程的实际度量误差
 
