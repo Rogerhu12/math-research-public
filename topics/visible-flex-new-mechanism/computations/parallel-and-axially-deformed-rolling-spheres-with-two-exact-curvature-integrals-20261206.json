@@ -80,9 +80,9 @@
     ]
   },
   "case": 24,
-  "order": 5,
-  "angles": 28,
-  "held_order": 9,
+  "order": 10,
+  "angles": 32,
+  "held_order": 15,
   "held_angles": 48,
   "mu_grid": [
     0.77,
