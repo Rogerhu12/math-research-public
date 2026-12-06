@@ -116,7 +116,7 @@ int main(int argc,char**argv){
                 ++inside;
                 I k0=pt(2)/sq(pt(1)+r2);
                 I mean=k0*(z[1]+z[4])/dom;
-                double upperK=up(peak(mean)+up(std::sqrt(up(peak(mean)*peak(mean))+up(peak(k0)*peak(k0)))));
+                double upperK=up(peak(mean)+up(std::sqrt(up(up(peak(mean)*peak(mean))+up(peak(k0)*peak(k0))))));
                 kmax=std::max(kmax,upperK);
             }
             if(j==ny-1||j>=ny_next){
