@@ -33,7 +33,7 @@
 
 五个实际受持场已在同材料、同自然面积权重下直接比较规定相位 −θ 与最接近的等距相位。用解析位置代替原256角插值，原RMS变化至多2.23×10⁻¹⁵ mm。捏端旋转量与最接近的瓣相位可分别查表。[实际位置与相位](../../results/contact_five_actual_material_positions_direct_isometry_4f20805d.json)
 
-H150/.6 mm软指、下极自由去270°，从独立635维受持场分别松腰和松极。松腰的633维终态与近零最佳方位参考族位置RMS相差7.80×10⁻⁷ mm。松极后受压驻点含两个负方向；沿最低曲率的正负扰动均脱离双指，开口与压力积分归零，幅比恢复至1附近。受持峰的完整顺序履历仍按上表记录。[两个真实释放分支](../../results/H060_soft_free_270_actual635_waist_and_polar_releases_4f20805d.json) 固定指距、下极自由的真实去45°场已分别释放：松腰维持上极45°，4125维正谱、天然幅比1.000000104；松极留腰的驻点幅比1.00001843，4131维半步切线480列，分类待核。[两次独立释放](../../results/contact_H060_actual_out45_released_waist_and_polar_candidate_4f20805d.json) 同厚软指／同步返90°单独松腰也回到自然幅比.999999973，632维本点谱正；同一同步受持点松极后，实测受压负方向的正负两支均脱指，幅比回到1附近。[同步松极三态](../../results/contact_H060_soft_sync_return90_mapped_polar_641_release_4f20805d.json)[同步松腰](../../results/H060_soft_sync_return90_actual634_waist_release_4f20805d.json)
+H150/.6 mm软指、下极自由去270°，从独立635维受持场分别松腰和松极。松腰的633维终态与近零最佳方位参考族位置RMS相差7.80×10⁻⁷ mm。松极后受压驻点含两个负方向；沿最低曲率的正负扰动均脱离双指，开口与压力积分归零，幅比恢复至1附近。受持峰的完整顺序履历仍按上表记录。[两个真实释放分支](../../results/H060_soft_free_270_actual635_waist_and_polar_releases_4f20805d.json) 固定指距、下极自由的真实去45°场已分别释放：松腰维持上极45°，4125维正谱、天然幅比1.000000104；松极留腰的驻点幅比1.00001843，径、角两源通过，4131维谱判为中性或未分辨。[松极终态和谱分类](../../results/source_receipts/contact_H060_fixed_free_out45_completed_polar_release_4f20805d.json) [两次独立释放](../../results/contact_H060_actual_out45_released_waist_and_polar_candidate_4f20805d.json) 同厚软指／同步返90°单独松腰也回到自然幅比.999999973，632维本点谱正；同一同步受持点松极后，实测受压负方向的正负两支均脱指，幅比回到1附近。[同步松极三态](../../results/contact_H060_soft_sync_return90_mapped_polar_641_release_4f20805d.json)[同步松腰](../../results/H060_soft_sync_return90_actual634_waist_release_4f20805d.json)
 
 ## 1 自然A的固定方位缩瓣
 
