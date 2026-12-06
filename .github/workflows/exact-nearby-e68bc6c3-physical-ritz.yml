@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - '.github/workflows/exact-nearby-e68bc6c3-physical-ritz.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-residuals.py'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-coefficients.mjs'
   workflow_dispatch:
 permissions:
   contents: read

@@ -111,8 +111,8 @@ def material_verify(target,m,sig,model_data,clock,head):
     running=running[:,:4];runerr=runerr[:,:4];offset=offset[:,:4]
     brS=.225620999*(3*j*nu)[:,None]*field[0];brN=.143429934*(3*j*nu)[:,None]*field[-1]
     brS[0,2:]+=border[0,2:];brN[0,2:]-=border[0,2:]
-    bd=np.sqrt(np.sum((np.abs(brS-offset)+FEE*(np.abs(brS)+abs(offset)+1))**2/(nu*np.sqrt(omega2))[:,None],axis=0)
-    be=np.sqrt(np.sum((np.abs(brN+running+offset)+runerr+FEE*(np.abs(brN)+abs(running)+abs(offset)+1))**2/(nu*np.sqrt(omega2))[:,None],axis=0)
+    bd=np.sqrt(np.sum((np.abs(brS-offset)+FEE*(np.abs(brS)+abs(offset)+1))**2/(nu*np.sqrt(omega2))[:,None],axis=0))
+    be=np.sqrt(np.sum((np.abs(brN+running+offset)+runerr+FEE*(np.abs(brN)+abs(running)+abs(offset)+1))**2/(nu*np.sqrt(omega2))[:,None],axis=0))
     edge=np.hypot(bd,be)*1.000008+1e-15
     cap=np.asarray([caps.one_pair(xs[key],grid,m,key)["individual"] for key in ("right","left")],dtype=object).ravel()
     actual_boundary=np.array([v["trueRawActionMinusPrincipalUpper"] for v in cap])
