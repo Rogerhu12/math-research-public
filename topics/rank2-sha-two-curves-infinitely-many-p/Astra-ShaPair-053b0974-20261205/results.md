@@ -137,3 +137,5 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 - [R126双惯辅助素数的原混合角](results/R126-the-original-mixed-angular-coefficient-at-two-inert-primes.md)保原两Robert源、全部old标与usual Fitting，证明对大split/inert研究p，c_{q,s}≠0⇒Sel_p(E137/Q)维2⇒whole Sha[p∞]=0。[真实finite row](results/R126-supplement-the-actual-finite-frobenius-row-and-inert-descent.md)在同一D_(2,q)商读−8νc（h=4全old trace），惯s descent保ordinary局部并独证母项零时finite坐标零。13/103/311两独立枚举仅作有限校准；无穷研究p非零仍缺。
 
 - [R128同一研究p的统一原角系数](results/R128-one-scalar-for-the-original-first-angular-coefficient-at-a-fixed-study-prime.md)对每个充分大split p证明所有good plus Q≡1 modp的真实关系 j_Q(B_im)=c_p·η(v_Q)·j_Q(Z_Q)，其中c_p∈F_p可为零。选一真实division商，原母项的strict局部核和usual交替Bockstein给Q-independent系数；原J_T的完整Kummer提升逐处消去unram误项，±2、±4i与N真实抵消。Cartan=I由原split descent使两边皆零，不除非unit N。该式不依赖额外radical splitting。尚未证明c_p对无穷p非零，亦未校准原全乘法恒等式B_im⁴=Z^ξ。
+
+- [R127惯性研究素数附录](results/R127-supplement-the-usual-first-bockstein-at-inert-study-primes.md)把同一usual首Bockstein无核与原Z非幂同时选择推广至大inert p。系数k=F_(p²)，两translation系统是p-Frobenius graph，未冒充独立四轴；δ(Eij−Eji)真实commutator及度≤3多项式给同Q。研究处反圆分ray实际完全分裂，故使用通常supersingular Kummer局部条件，未改用signed条件。指定CM divided类非零仍缺。

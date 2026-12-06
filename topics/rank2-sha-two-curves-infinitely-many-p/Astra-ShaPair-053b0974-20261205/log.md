@@ -205,3 +205,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 16:45:08 UTC — 登记R126正源与实际有限Frobenius行、完整old h=4及惯s下降；root/global/original交叉审核，root重跑两独立全枚举。数证单列notes，未从p13局部校准宣称全局Sha13结论。H归档至R127，继续统一标量与整p-primary，主目标未成。
 
 2026-12-06 16:46:28 UTC — 登记R128全good plus Q的统一首角比较，root/global/original逐cochain、原积分lift与old factor独审；不再把额外局部split当成比较前件。准确缺口变为c_p对无穷p非零；整乘法数证仍未升为定理。顺修R126显示公式分隔符。继续整p^a商及实际CM primitive供给，主目标未成。
+
+2026-12-06 16:48:59 UTC — R127 inert附录root/global/original全文审核后登记；区分Frobenius graph与独立translation，保研究处真实usual条件及同Q的Z非幂。主目标未成，继续整p^a母项与原系数非消失。
