@@ -138,3 +138,7 @@
 ### R105：真正增长的原第二层矩阵之后
 
 [完整证明](results/R105-the-original-gaussian-group-matrix-at-the-second-division-level.md)给同一原E[p²]表上的非零Gaussian group matrix，D≥4迫实际modp corank≥4p−4（D2基线2p−1）。以当前(9logp+O)p²的log house，增长的局部核仍不形成净预算。要在同一正定/非零对象上保整性地降维、降高度或增加原坏整除；不得把单矩阵复制或添角度数计为新条件。
+
+### R105：真实O(p)维正定Gram之后
+
+[中间次数Gram](results/R105-a-positive-middle-gram-matrix-for-both-original-curves.md)已把实际非零对象降到p−2维，坏条件给p^{p−2}整除。同一组代表和列适用于两曲线；正定和用于两者同时坏。当前高度系数13仍高于坏整除系数1。须在此真实整格或另一个完整原对象中弥合常数差；单个二次项的3坐标不能按每条线或每个det重复计数。

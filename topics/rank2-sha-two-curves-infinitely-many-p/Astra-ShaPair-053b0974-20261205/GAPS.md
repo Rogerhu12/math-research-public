@@ -87,3 +87,7 @@ The [complete Fay relation](results/R104-exact-fay-relations-for-the-complete-or
 ### R105: an actual growing corank is now paid
 
 The [second-layer Gaussian matrix](results/R105-the-original-gaussian-group-matrix-at-the-second-division-level.md) is globally nonzero and has genuine displayed-coordinate corank at least 4p−4 under original badness, against 2p−1 unconditionally. Thus the earlier missing whole-matrix corank is now supplied for this object. Its log house is still at most (9log p+O)p², whereas the extra local divisor has only linear size. The remaining obligation is a strict global budget on this same or another faithfully linked nonzero object.
+
+### R105: genuine linear dimension, remaining constant budget
+
+The [positive middle Gram](results/R105-a-positive-middle-gram-matrix-for-both-original-curves.md) gives one positive integer determinant of dimension p−2, with p^{p−2} as a divisor under simultaneous original badness. Its current logarithmic upper bound is (13+o(1))(p−2)log p. Thus the quadratic-versus-linear size mismatch is removed for this faithfully linked object, but the leading constants still leave a gap. Nonvanishing of the actual degree-two source term is not supplied, and no equivalence with finite usual Sha is claimed.
