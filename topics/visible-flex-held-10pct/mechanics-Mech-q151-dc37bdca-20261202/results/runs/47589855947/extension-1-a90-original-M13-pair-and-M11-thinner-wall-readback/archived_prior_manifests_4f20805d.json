@@ -1,0 +1,8 @@
+{
+  "source_commit": "92e6a5a6dbdebaf05e113211e99bacd4cbbcf8ff",
+  "retained_current_manifest": "results/runs/47589855947/extension-1-a90-original-M13-pair-and-M11-thinner-wall-readback/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 27289,
+  "tracked_directory_before_bytes": 199720023,
+  "registry_sha256": "5417c0188b36ef3e7899ca9f0c9c3e7d626fb9878b4548032f1698e9edac4a7f"
+}
