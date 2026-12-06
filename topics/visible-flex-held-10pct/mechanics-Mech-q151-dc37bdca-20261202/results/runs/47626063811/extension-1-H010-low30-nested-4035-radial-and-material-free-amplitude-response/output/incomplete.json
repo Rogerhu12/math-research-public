@@ -1,0 +1,5 @@
+{
+  "exception": "ValueError",
+  "parameter_sha256": "8197ccb89a1ee16acc0bee96faf76b6f587a11be3216f4e50b34eada0fc7746b",
+  "reason": "Different original H010 natural matrix, physical chart or source rules"
+}
