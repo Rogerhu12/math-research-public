@@ -17,7 +17,7 @@ jobs:
     env:
       SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_certify_a_thinner_eccentric_lid_with_a_wider_actual_core_and_keep_the_original_motion_witnesses.py
       CONFIG: topics/visible-flex-new-mechanism/computations/20261206-a-thin-eccentric-lid-with-a-wider-real-core-and-the-original-two-motion-witnesses.json
-      EXPECTED_CONFIG: 9287975d7f86aefd9b557ab8dd21d47129dfcd1b
+      EXPECTED_CONFIG: 0c2eea408d8525e0b86c9649573e880591ef6610
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
