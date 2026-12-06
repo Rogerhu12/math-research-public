@@ -233,3 +233,5 @@ Root checked the actual convolution norms, the elementary exponential-moment pro
 2026-12-06 17:44:03 UTC — 原half-theta几何调查中，精确分解R43的B137于11、13并以Frobenius多项式证书证明degree31剩余cofactor在Q上不可约，记notes和自足脚本。仅固定divisor计算，未作水平非零或fixed-Miller识别。继续原142表的直接theta comparison。
 
 2026-12-06 17:49:10 UTC — R132完整23KB真源比较经root/global/literature全文审：root独核opposite质量、双frame、η第二diag、sub/super cofinal下降、exact cP相消及第一log乘子的正号2/4；global另逐R100原式核全部dyadic相位、T3 odd-vertex平均和E_l去barΦ。给原全H的线性而非平方比较，仍缺single原theta trace水平非零；继续主目标。
+
+2026-12-06 18:05 UTC — R133固定绝对常数与原全表结果式经root/global全文交叉审查。独立V8重跑18组norm-Q quaternion与Taylor同余均PASS，正文乘积抄写尾数已按真实53位、175bits修正；同时核R85全位交数、R99 chirp等距与submean、R100共终单位state覆盖及每个有限Q的R43/45/87全部前件。严格A=−2并恢复原B⁴的gcd常数项；Miller比较和无穷p非零仍未证明，继续研究。

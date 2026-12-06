@@ -284,3 +284,9 @@ R108的[实际Brandt证书](results/R108-supplement-the-primitive-gaussian-brand
 [R131研究p的实际theta导数](results/R131-the-study-prime-theta-derivative-and-the-original-compatible-scalar.md)对每个充分大split p证明c_p≠0⇔通常Sha[p∞]有限。原Φ/barΦ的两unit-root级数与原Katz乘积精确比较，finiteSha给实际首导非零；若c_p0，R129高精度母项零，经研究p处真实finite-flat/ordinary局部与q奇异行PT迫所有mod p^N首导零。全程使用方向修订后实际商，非零C_p比较常数不作unit。该等价没有证明无穷p中任一个前件；主目标仍未成。
 
 [R132原Hamilton全表的线性theta比较](results/R132-the-original-hamilton-table-as-a-signed-unary-theta-correlation.md)把原137×1 H_Q逐角精确写成同一P137和未标degree-one U的真实opposite torsion相关。完整dyadic环面、137的signed Iwahori、T3两norm成分、det-one E_l区分Φ/barΦ均实付；cofinal深层在特征零下降后移动c_P严格相消。对全部log j，原首角=(barπ−1)/(2A e s_Q barπ)·Σ_a j(a)P137^op(aS)，A∈Qi×固定非零；参考mass=barπ−1，原P mass0，2/4及shift均保。对useful plus Q的研究p该前因子为unit。该单一原theta trace的水平非零仍未证明，完整Miller恒等仍仅数证。
+
+
+### R133：原有限域结果式之后
+
+[R133原角的有限域结果式与绝对校准](results/R133-a-finite-field-resultant-and-the-absolute-original-hamilton-normalization.md)在实际 opposite formal disk用逐权Teich参数证明除barπ的真torsion trace等于第Q−1 Taylor系数；Wilson给原H逐角的显式T_Q(x⁴)。以gcd(C^n−1,T_Q−g)的常数项精确恢复两角B⁴，不取log也不丢符号。固定A的全有限位界2^69 A∈Z[i]和arch |A|<2^11，结合18个明确Q的精确同余（norm积175bits>2^162）严格证明A=−2。root/global各自全跑证书；这不是Miller恒等或水平非零的数证替代。
+仍须证明这个原结果式与R113固定quartic的乘法第一矩一致，或直接在每个有限S所需AP上证明它非identity；固定标量A=−2本身不提供后一个无限量词。
