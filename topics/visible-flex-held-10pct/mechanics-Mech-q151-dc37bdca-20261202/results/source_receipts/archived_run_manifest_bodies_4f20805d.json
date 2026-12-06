@@ -8805,6 +8805,14 @@
       "producer_script": "read_amplitude_critical_fields_and_source_comparisons_from_three_completed_296_archives_4f20805d.py"
     },
     {
+      "path": "results/runs/47695599067/extension-1-contact-H040-fixed-free75-three-directions-at-real-inner-tensile-peak/run.json",
+      "bytes": 7209,
+      "sha256": "5817f4f2eebfc731a01f54bd48117b5d56c88486b497cff11b297bbe9dc9bbde",
+      "git_blob": "ec9bbb8a9f1916a278331f9b1eae08d0f9a87ee2",
+      "source_commit": "364b8974ab015db5083f743cb5570364b38a7fa7",
+      "producer_script": "contact_H040_fixed_free75_curvature_at_measured_inner_tensile_maximum_4f20805d.py"
+    },
+    {
       "path": "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/run.json",
       "bytes": 4054,
       "sha256": "65803a890fda161b8935e68bb4c1c10267741f60c42ecd8dbb09a11ceca9cf49",

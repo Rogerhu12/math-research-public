@@ -1,0 +1,8 @@
+{
+  "source_commit": "364b8974ab015db5083f743cb5570364b38a7fa7",
+  "retained_current_manifest": "results/runs/47698475120/extension-1-H010-fixed60-i03-from-its-measured-3045-field-to-the-3009-section/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7209,
+  "tracked_directory_before_bytes": 199889060,
+  "registry_sha256": "ee81c8f1a711382b77229c4990a5ffc4c16fc51e12a58b4f60c3226f7dfe112f"
+}
