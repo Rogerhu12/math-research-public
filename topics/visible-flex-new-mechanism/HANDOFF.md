@@ -8,7 +8,7 @@
 私库最近实际终端 pull 为 **2026-12-06 04:07:46 UTC / 765d2d7231c40d0bd37914c15e092932429c02f0**；QUEUE本会话/2026-12-02进行中。
 
 03:58核根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私 **f91824ac60d4bc6180e9920d249caacfde83f714** 未变，QUEUE **d9b186a51c250300f6eb4ed840813cc817864eda** 本会话/2026-12-02进行中。每pull/NFF查两README，变读diff即遵守/记SHA；不force；QUEUE旧比例不覆盖本题.1。
-**native47593144738/J145904009663**，trigger924424251e5e7780f9721d902035dc637f5575f9，wf638bde16、源8ae463c0/2470ecfe，每20min实际双库partial clone/pull/NFF重基推，**06:40 UTC前接替**。第十403 03:07–03:22已恢复/全文补交，原作业未停。无电脑/attach；根§8小UTF8 API＋授权Actions，PAT未用/存。
+**native47593144738/J145904009663**，trigger924424251e5e7780f9721d902035dc637f5575f9，wf638bde16、源8ae463c0/2470ecfe，每20min实际双库partial clone/pull/NFF重基推，**06:40 UTC前接替**。第十一403 04:08–04:23已恢复/缓存全文补交，原作业未停。无电脑/attach；根§8小UTF8 API＋授权Actions，PAT未用/存。
 H<10KB/open<30KB/MD<100KB，ownlog≤5行，数组工件。[前态全文](notes/2026-12-06-handoff-before-the-complete-61-field-parent-and-the-first-positive-three-piece-geometries.md)含53母、完整历史链及既证结论地址。三agent持续，global管GAPS。
 
 ## 真正完成标准
@@ -55,6 +55,7 @@ computations/registered-complete-spindle-with-all-eight-physical-terminal-curvat
 静壳改为**两同roll凸核**，下核半径b−d、降L，支持smoothmax，再加P=(3.6,0,−2.6)支持点。总Q≥1.01I、保上半领、真实C²按支撑分片；公式631caabe/e8e10a70。正式 **98377f49/b19a3393**特定b3.78,d.37,L.30,δ.065/.005的两硬件全相球、D<9.918、δmat>3.12405、末D>10.36；桥仍欠。
 
 **47604353583/J145939465948**33个新三件真姿，首次b3.90、L=.30/.45、R0=3.34、q=.01..16的八序有限球全过；L.45最小余.0078832，原硬对≥.17418，采D估9.984849仅数值。art **15968569237/41023872B/8f60d16c**。global以a=(hK−P·n)/δ直接参数严罩窄支持窗，重新证真D/全跨件，不拿257方位漏窗当证。
+**root两真实桥新源c1e01019/cfg e9a0e863、wf8c684354已唯一触发**：保全真seam jet，C∞flat基；三个角均E/F/G自由，实际相对谱/曲率Jac、45全谐及独立73角。仅此静桥角误即可沿既证phase组装传全τ；成功前不称同g加密。完整准备978af905。
 root接两自由桥：源18569691 points_and_normals、硬fc73536e curves，实际姿在deep-three-3.9-0.3-3.34-0.16.npz。内硬圈X=.32,Y=r sin u,Z=3.04−r cos u；外z0圈b3.9；中为真实五波minimal两rim，姿和全二jet须保持。phase全族要同一径metric，允许重新设计g/非解析C²桥；先求这同一实物，不把分离三片当闭族。
 
 ## E. 已登记工具不重复
