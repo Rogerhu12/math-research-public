@@ -32,3 +32,25 @@ Every factor used for the high-block row and trace changes is invertible on each
 The [rational calculator](2026-12-07-e68bc6c3-amplitude-locked-halfweight-cayley.py) uses the [middle comparison polynomial](2026-12-07-e68bc6c3-amplitude-locked-midpoint-phase.md) and the actual R515 interval for $b$. It prices $q_3$ with rational Taylor bounds at $j\pi\alpha$ and the real $g_3$ already fixed. The supplied budgets $\|q-q_3\|_\infty\le.2$, $\|a-a_3\|_\infty\le.1$ are inputs. They require the true middle density. The independent wave, polar and Schur estimates also remain necessary.
 
 At $J=200$ the [executed short price](2026-12-07-e68bc6c3-amplitude-locked-halfweight-cayley-receipt.json) gives the chosen slow fluctuation $<.7458509386$, $s<.3152836462$, and the known additive gauge cost $<.0193994634$. The original raw two-halfweight error is multiplied by $<1.0036891804$. Thus the two stated supremum budgets leave the strict allowance $|E|_X<.4911824759$ against R515's $.6123940$ high signed gap. This is a condition on the complete raw error at this particular cutoff.
+
+## Cutoffs beginning immediately after the seventh harmonic
+
+Keep the true diagonal Cayley factor $C$ as the signed model. For $8\le j\le199$ the [finite arithmetic check](2026-12-07-e68bc6c3-amplitude-locked-cayley-low-cutoffs.py) uses the exact expression
+$$j|1+C_j e^{2\pi ij\alpha}|=2j\,|\cos(\pi j\alpha)-(B/j)\sin(\pi j\alpha)|/(1+(B/j)^2)^{1/2}.$$
+Its minimum lower bound is $1.2108526319$ on this whole range, attained in the list of bounds at $j=10$. For $j\ge200$ the already-proved R515 exponential gap and $2|B|^3/(3\cdot200^2)$ give $>.6122148095$. This last bound therefore holds simultaneously on all $j\ge8$.
+
+The Duhamel cost from $C-I$ can now be lowered without changing norms. Let $G_3=iS_{g_3}$, $G_R=RG_3R^{-1}$, $g_1=\sum |k\widehat g_{3,k}|$ and $\Delta=G_R-G_3=-iS_{d_3}$. The diagonal entries have $|C_m-C_n|\le 2|B||m-n|/J^2$. Young's inequality on the truncated positive Fourier indices gives $|[C,G_3]|_X\le 2|B|g_1/J^2$. Write
+$$e^{-G_3} C e^{G_R}-C-\Delta=[e^{-G_3},C]e^{G_R}+C(e^{-G_3}e^{G_R}-I-\Delta)+(C-I)\Delta.$$
+The three terms cost at most $2V|B|g_1/J^2$, $(V-1)\|d_3\|_\infty$ and $2|B|\|d_3\|_\infty/J$. For the first term differentiate the commutator of the exponential using the very same operator ideal. For the second use $|C|=1$ on each Fourier index. Together with the conjugated nonconstant phase this gives the known gauge cost
+$$V(e_0+2|B|g_1/J^2)+(2|B|/J)\|d_3\|_\infty+(V-1)(\|d_3\|_\infty+\|a-2B\|_\infty).$$
+The actual unresolved $\|a-a_3\|_\infty$ and the input raw error $V|E|_X/(1-s/J)$ keep their original multipliers. With $\|q-q_3\|_\infty\le.2$ and $\|a-a_3\|_\infty\le.1$, the [new exact-rational receipt](2026-12-07-e68bc6c3-amplitude-locked-cayley-low-cutoffs-receipt.json) gives sufficient thresholds for the original full raw error:
+
+| $J$ | Sufficient $|E|_X$ upper threshold |
+|---:|---:|
+| 8 | .1370817132 |
+| 16 | .3327612712 |
+| 32 | .4245868957 |
+| 64 | .4689343918 |
+| 200 | .4984822494 |
+
+The first cutoff leaves precisely modes zero through seven for the complementary block. At each listed cutoff the price of the raw finite-frequency and opposite-wave couplings has to be appropriate to that same cutoff.
