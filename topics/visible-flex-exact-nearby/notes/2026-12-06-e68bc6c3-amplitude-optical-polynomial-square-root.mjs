@@ -39,3 +39,9 @@ export function opticalReciprocalSeed(T,C,{modes=112,grid=1024,timeDegree=7}={})
  const positive=T.subtract(T.constant(0),C),[raw]=seedPair(T,positive,grid,modes,timeDegree,true),
  refined=T.multiply(raw,T.subtract(T.constant(2),T.multiply(C,raw)));return select(T,refined,modes,timeDegree);
 }
+
+/** A selected approximation to 1/sqrt(W) for the physical scalar-constant column. */
+export function opticalInverseSquareRootSeed(T,W,S,{modes=96,grid=1024,timeDegree=5}={}){
+ const two=T.constant(2),half=seedPair(T,W,grid,modes,timeDegree)[1],v=T.multiply(two,half),
+  candidate=T.multiply(v,T.subtract(two,T.multiply(S,v)));return select(T,candidate,modes,timeDegree);
+}

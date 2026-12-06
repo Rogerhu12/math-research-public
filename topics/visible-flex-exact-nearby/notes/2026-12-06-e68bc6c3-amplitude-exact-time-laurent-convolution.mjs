@@ -15,7 +15,7 @@ function unpack(z,n,h){
  descend(z,0,n);return a;
 }
 function magnitude(a){let m=0n;for(const row of a)for(const x of row){const y=x<0n?-x:x;if(y>m)m=y;}return m;}
-export function signedTimeLaurentConvolution(A,B){
+function rawTimeLaurentConvolution(A,B){
  if(!A.length||!B.length||!A[0].length||!B[0].length)throw Error('empty polynomial');
  const na=A[0].length,nb=B[0].length,p=A.length,q=B.length,n=na+nb-1,degree=p+q-1;
  if(A.some(r=>r.length!==na)||B.some(r=>r.length!==nb))throw Error('nonrectangular input');
@@ -23,6 +23,19 @@ export function signedTimeLaurentConvolution(A,B){
  const h=16*Math.ceil((bits(aa)+bits(bb)+bits(BigInt(Math.min(p,q)*Math.min(na,nb)))+3)/16);
  function encode(P,d){const z=Array((P.length-1)*n+d).fill(0n);for(let i=0;i<P.length;i++)for(let j=0;j<d;j++)z[i*n+j]=P[i][j];return pack(z,h);}
  const product=unpack(encode(A,na)*encode(B,nb),degree*n,h);return Array.from({length:degree},(_,i)=>product.slice(i*n,(i+1)*n));
+}
+function occupied(A){let l=A[0].length,r=-1,lo=A.length,hi=-1;for(let i=0;i<A.length;i++)for(let j=0;j<A[i].length;j++)if(A[i][j]){
+ if(j<l)l=j;if(j>r)r=j;if(i<lo)lo=i;if(i>hi)hi=i;}return {l,r,lo,hi};}
+export function signedTimeLaurentConvolution(A,B){
+ if(!A.length||!B.length||!A[0].length||!B[0].length)throw Error('empty polynomial');
+ if(A.some(row=>row.length!==A[0].length)||B.some(row=>row.length!==B[0].length))throw Error('nonrectangular input');
+ const a=occupied(A),b=occupied(B),size=A[0].length+B[0].length-1,deg=A.length+B.length-1;
+ if(a.r<0||b.r<0)return Array.from({length:deg},()=>Array(size).fill(0n));
+ if((a.r-a.l+b.r-b.l+1)*(a.hi-a.lo+b.hi-b.lo+1)>.80*size*deg)return rawTimeLaurentConvolution(A,B);
+ const inner=(P,s)=>P.slice(s.lo,s.hi+1).map(row=>row.slice(s.l,s.r+1)),v=rawTimeLaurentConvolution(inner(A,a),inner(B,b)),
+  result=Array.from({length:deg},()=>Array(size).fill(0n));
+ for(let i=0;i<v.length;i++)for(let j=0;j<v[i].length;j++)result[i+a.lo+b.lo][j+a.l+b.l]=v[i][j];
+ return result;
 }
 export function complexTimeLaurentConvolution(Ar,Ai,Br,Bi){
  const plus=(a,b)=>a.map((r,j)=>r.map((v,k)=>v+b[j][k])),z=a=>a.every(row=>row.every(x=>x===0n)),

@@ -76,6 +76,14 @@ export function contourPrimitives(){return {pi,trig,harmonics,hyperbolic};}
 
 /** Correct the supplied label against this finite endpoint, using one small physical translation.
  * The input metric and the transported polynomial are fixed. The directed contour test is separate. */
+function leastSquaresEndpointColumns(cols,rhs,n,total){
+ const diag=[],v=new Float64Array(total);for(let j=0;j<=n;j++){const a=cols[j];let m=0;
+   for(let i=j;i<total;i++)m=Math.hypot(m,a[i]);const sig=a[j]<0?m:-m;if(Math.abs(sig)<1e-12)throw Error('ill-conditioned endpoint label columns');
+   diag[j]=sig;let sum=0;for(let i=j;i<total;i++){v[i]=a[i]-(i===j?sig:0);sum+=v[i]*v[i];}
+   for(let k=j+1;k<=n+1;k++){const col=k>n?rhs:cols[k];let dot=0;for(let i=j;i<total;i++)dot+=v[i]*col[i];dot*=2/sum;for(let i=j;i<total;i++)col[i]-=dot*v[i];}}
+  const x=new Float64Array(n+1);for(let j=n;j>=0;j--){let z=rhs[j];for(let k=j+1;k<=n;k++)z-=cols[k][j]*x[k];x[j]=z/diag[j];}
+ return x;
+}
 export function correctFiniteOddLabel(U,label,{angles=1024,iterations=2}={}){
  const n=label.coefficients.length,center=x=>Array.isArray(x)?Number((x[0]+x[1])>>1n)/2**128:x,
  c=U.map(center),gamma=label.coefficients.map(x=>3*x),target=Math.PI*label.target,total=angles/2+1,
@@ -87,11 +95,23 @@ export function correctFiniteOddLabel(U,label,{angles=1024,iterations=2}={}){
   for(let i=0;i<total;i++){const [e,o]=nodes[i],z=e+b,w=i===0||i===total-1?Math.SQRT1_2:1;let f=z-target,d=1;
    for(let j=1;j<=n;j++){const C=Math.cos(j*o),a=Math.sin(j*z)*C;f+=gamma[j-1]*a;d+=gamma[j-1]*j*Math.cos(j*z)*C;cols[j-1][i]=w*a;}
    cols[n][i]=w*d;rhs[i]=-w*f;largest=Math.max(largest,Math.abs(f));}
-  const diag=[],v=new Float64Array(total);for(let j=0;j<=n;j++){const a=cols[j];let m=0;
-   for(let i=j;i<total;i++)m=Math.hypot(m,a[i]);const sig=a[j]<0?m:-m;if(Math.abs(sig)<1e-12)throw Error('ill-conditioned endpoint label columns');
-   diag[j]=sig;let sum=0;for(let i=j;i<total;i++){v[i]=a[i]-(i===j?sig:0);sum+=v[i]*v[i];}
-   for(let k=j+1;k<=n+1;k++){const col=k>n?rhs:cols[k];let dot=0;for(let i=j;i<total;i++)dot+=v[i]*col[i];dot*=2/sum;for(let i=j;i<total;i++)col[i]-=dot*v[i];}}
-  const x=new Float64Array(n+1);for(let j=n;j>=0;j--){let z=rhs[j];for(let k=j+1;k<=n;k++)z-=cols[k][j]*x[k];x[j]=z/diag[j];}
+  const x=leastSquaresEndpointColumns(cols,rhs,n,total);
   for(let k=0;k<n;k++)gamma[k]+=x[k];b+=x[n];history.push({beforeSampled:largest,translationStep:x[n]/3,maxHarmonicStep:Math.max(...x.slice(0,n).map(Math.abs))/3});
  }return {coefficients:gamma.map(x=>x/3),beta:b/3,target:label.target,history};
+}
+
+/** Pure design of the genuine physical additive scalar constant (no terminal angular translation). */
+export function correctPhysicalScalarConstant(U,Z,label,{angles=1024,iterations=3,initial=0}={}){
+ const n=label.coefficients.length,center=x=>Array.isArray(x)?Number((x[0]+x[1])>>1n)/2**128:x,c=U.map(center),d=Z.map(center),
+  gamma=label.coefficients.map(x=>3*x),target=Math.PI*label.target,total=angles/2+1,history=[];let scalarConstant=initial;
+ const nodes=Array.from({length:total},(_,i)=>{const y=2*Math.PI*i/angles;let e=c[0],o=y,pe=d[0],po=0;
+  for(let j=1;j<c.length/2;j++){const co=2*Math.cos(j*y),si=2*Math.sin(j*y);e+=c[2*j]*co;o-=c[2*j+1]*si;if(2*j<d.length){pe+=d[2*j]*co;po-=d[2*j+1]*si;}}return[e,o,pe,po];});
+ for(let it=0;it<iterations;it++){const cols=Array.from({length:n+1},()=>new Float64Array(total)),rhs=new Float64Array(total);let peak=0;
+  for(let i=0;i<total;i++){const[e,o,pe,po]=nodes[i],z=e+scalarConstant*pe,t=o+scalarConstant*po,w=i===0||i+1===total?Math.SQRT1_2:1;let f=z-target,g=pe;
+   for(let j=1;j<=n;j++){const sc=Math.sin(j*z),co=Math.cos(j*t),b=sc*co;f+=gamma[j-1]*b;
+    g+=gamma[j-1]*j*(Math.cos(j*z)*co*pe-sc*Math.sin(j*t)*po);cols[j-1][i]=w*b;}
+   cols[n][i]=w*g;rhs[i]=-w*f;peak=Math.max(peak,Math.abs(f));}
+  const corr=leastSquaresEndpointColumns(cols,rhs,n,total);for(let j=0;j<n;j++)gamma[j]+=corr[j];scalarConstant+=corr[n];
+  history.push({sampledBefore:peak,scalarStep:corr[n],labelStep:Math.max(...corr.slice(0,n).map(Math.abs))/3});}
+ return {scalarConstant,coefficients:gamma.map(z=>z/3),target:label.target,history};
 }

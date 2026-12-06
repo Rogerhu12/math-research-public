@@ -1,0 +1,44 @@
+{
+  "status": "manufactured checks of the new physical material clock; these are independent of the R487 field",
+  "allTime": {
+    "cert": 1.837082118563349e-14,
+    "endpoint": [
+      -2.8651876945579766,
+      -2.8651876945579766
+    ],
+    "target": -2.8651876945579766,
+    "N": 117,
+    "clock": true
+  },
+  "firstPhysicalColumn": {
+    "tangent": [
+      -2.865187694584653,
+      -2.865187694584653
+    ],
+    "prices": {
+      "allowed": "0.00000001",
+      "integralConstant": 1.5756686597403531e-12,
+      "integralLinear": 1.5293419219744773e-8,
+      "integralQuadratic": 3.534010335843031,
+      "value": 2.86527419347386,
+      "angularDerivative": 1.035382379959751e-34
+    },
+    "cert": 1.5756686597403531e-12,
+    "endpoint": [
+      -2.8651876945579784,
+      -2.8651876945579784
+    ],
+    "target": -2.8651876945579766,
+    "N": 58,
+    "clock": true
+  },
+  "physicalScalarShooting": {
+    "c": 2.0000001654807404e-11,
+    "half": 2.7810839914417458e-15,
+    "opposite": true,
+    "bootstrap": true,
+    "k": true,
+    "e": 4.341660224112521e-15,
+    "tangent": 0.9999999999999964
+  }
+}

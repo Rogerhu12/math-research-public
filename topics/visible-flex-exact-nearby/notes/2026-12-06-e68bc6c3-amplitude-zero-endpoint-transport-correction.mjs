@@ -9,13 +9,13 @@ export function momentCorrection(T,{inverse,width,iterations=2,modes=144,degree=
  const factor=qr(width,2n*ONE),w=weights(degree);
  return (_,{E,C,B,Dy})=>{let orientationChange=0n;
  for(let it=0;it<iterations;it++){const pred=T.multiply(E,inverse),d=Math.min(pred.re.length-1,degree),K=Math.min(pred.K,modes);
-  function series(rows){const vel=Array.from({length:d+1},()=>Array(2*K+1).fill(zero)),
+  function series(rows,imag){const vel=Array.from({length:d+1},()=>Array(2*K+1).fill(zero)),
       pos=Array.from({length:d+2},()=>Array(2*K+1).fill(zero));
-   for(let j=-K;j<=K;j++){const c=j+K,idx=pred.K+j;
-    for(let i=1;i<=d;i++){const z=rows[i][idx],q=[z,z];vel[i][c]=neg(q);if(i%2===0)vel[0][c]=add(vel[0][c],mul(w[i-1],q));}
+   for(let j=-K;j<=K;j++){const c=j+K,idx=pred.K+Math.abs(j),sign=imag?(j<0?-1n:j===0?0n:1n):1n;
+    for(let i=1;i<=d;i++){const z=sign*rows[i][idx],q=[z,z];vel[i][c]=neg(q);if(i%2===0)vel[0][c]=add(vel[0][c],mul(w[i-1],q));}
     for(let i=0;i<=d;i++){const v=mul(factor,div(vel[i][c],I(i+1)));pos[i+1][c]=v;pos[0][c]=i%2===0?add(pos[0][c],v):sub(pos[0][c],v);}}
    return [vel,pos];}
-  const [vr,hr]=series(pred.re),[vi,hi]=series(pred.im),dUs=T.fromIntervals(vr,vi),dUy=T.derivative(T.fromIntervals(hr,hi));
+  const [vr,hr]=series(pred.re,false),[vi,hi]=series(pred.im,true),dUs=T.fromIntervals(vr,vi),dUy=T.derivative(T.fromIntervals(hr,hi));
   E=T.add(E,T.add(T.multiply(C,dUs),T.multiply(B,dUy)));Dy=T.add(Dy,dUy);orientationChange+=dUy.total;}
  return{E,Dy,orientationChange};};
 }

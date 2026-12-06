@@ -15,9 +15,10 @@ export function priceTransportResidualCell(T,data){
  if(seed<=S.error||SQ.total>=I('.01')[0])throw Error('positive square-root branch was not certified on this cell');
  const B=A(G,sub(A(rootCurvatureOverW,S),M));let Dy=add(one,D(U)),E=add(A(C,Us),A(B,Dy)),orientationChange=0n;
  if(data.correction){const fix=data.correction(T,{E,C,B,Dy});E=fix.E;Dy=fix.Dy;orientationChange=fix.orientationChange;}
- const
- reciprocal=cd(ONE*ONE,I('.14232')[0]),invBoth=cd(ONE*ONE,I('1.49')[0]);
+ let reciprocal=cd(ONE*ONE,I('.24325')[0]);const invBoth=cd(ONE*ONE,I('1.49')[0]);
+ if(data.inverseC){const e=sub(A(C,data.inverseC),one).total;
+  if(e<ONE){const local=cd(ONE*data.inverseC.total,ONE-e);if(local<reciprocal)reciprocal=local;}}
  const basic=p(E.total,reciprocal),sqrtCost=p(p(p(p(p(G.total,rootCurvatureOverW.total),Dy.total),SQ.total),invBoth),reciprocal);
- return {orientationChange,strictNumerator:E.total,squareRootResidual:SQ.total,integrandBound:basic+sqrtCost,integralUpper:p(timeWidth,basic+sqrtCost),
+ return {orientationChange,reciprocalPrice:reciprocal,strictNumerator:E.total,squareRootResidual:SQ.total,integrandBound:basic+sqrtCost,integralUpper:p(timeWidth,basic+sqrtCost),
   print:{strictNumerator:upper(E.total),squareRootResidual:upper(SQ.total),integrandBound:upper(basic+sqrtCost),integralUpper:upper(p(timeWidth,basic+sqrtCost))}};
 }
