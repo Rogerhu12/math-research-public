@@ -1,0 +1,67 @@
+{
+  "reader": {
+    "run_id": 47668491374,
+    "job_id": 146141890603,
+    "source_commit": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+    "archive_id": 15996450021,
+    "archive_name": "q151-extension-47668491374-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources",
+    "archive_bytes": 39027,
+    "archive_sha256": "b134a456beb795aff2522b72e0fe6a7213bb76d474005bb79742b7cef5d5f62e"
+  },
+  "sources": {
+    "manifest": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/run.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 3765,
+      "sha256": "547077550db2c218b270910be76016743cd0c8efc2d4002f86c9cd22b26a4392"
+    },
+    "index": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/H010_fixed90_resumed_controls_and_source_cursors.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 6122,
+      "sha256": "35d66d8b1bfc8c61551294595f0a15133aca11534dfec5339bbbd4d64fe3d2a0",
+      "member": "H010_fixed90_resumed_controls_and_source_cursors.json"
+    },
+    "baseline": {
+      "path": "results/source_receipts/H010_fixed90_actual_zero_endpoint_and_five_saved_material_fields_4f20805d.json",
+      "ref": "e68016be9e85b4a5dc1b5ba328561fa61bad9e7b",
+      "bytes": 27114,
+      "sha256": "f8366eb7580c1be660d4303510c25dd284ddaf8db431dd525cdc73994eaa18a0"
+    },
+    "state0": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i00_measured_material_state.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 11540,
+      "sha256": "f65d88df0e1b55b2e10844c22855292242a12532eb9e9899bd71f92decf86e6d",
+      "member": "i00_measured_material_state.json"
+    },
+    "fine0": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i00_material_midpoint_responses.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 21535,
+      "sha256": "4e1c591ae7cb2b42e66e2dd2ca9dcee8230a825c69c9450051475cc5c7c485ca",
+      "member": "i00_material_midpoint_responses.json"
+    },
+    "state3": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i03_measured_material_state.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 6725,
+      "sha256": "4ae3d262a21d9fd5fa262c5f70b8cb1f46fff4035439bf184c8bb3cdb157cf7c",
+      "member": "i03_measured_material_state.json"
+    },
+    "state4": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i04_measured_material_state.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 11623,
+      "sha256": "285b49bc44cfcfea057d173d3b7f7df7ce8b3789cb2f8532e4ac7b43569900e3",
+      "member": "i04_measured_material_state.json"
+    },
+    "fine4": {
+      "path": "results/runs/47668491374/extension-1-read-H010-90-three-resumed-actual-fields-and-their-material-sources/output/i04_material_midpoint_responses.json",
+      "ref": "f62f45dc958520f0ed2a847c09365d73a0c9e37c",
+      "bytes": 21595,
+      "sha256": "278d86316de5e1ff60879a4d979621112ebe52d7d1769fe598768dfdb9393cca",
+      "member": "i04_material_midpoint_responses.json"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "round": 77,
+  "run_id": 47601112973,
+  "run_number": 239,
+  "workflow_attempt": 26,
+  "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+  "case": "rules-refresh",
+  "previous_round": {
+    "source_commit": "4370c9de9c56a9090569ffd095c6f23036dd2480",
+    "artifact_path": "results/source_receipts/rules_refresh_round76_artifact_4f20805d.json",
+    "artifact_sha256": "6a54ae9c0ca31e7388b11da3c93fa85d3913cce353739058e14343e06daca548",
+    "original_result_path": "results/source_receipts/rules_refresh_round76_original_4f20805d.json",
+    "original_result_sha256": "02c108559e1178b8bacfc43d61744aec9667a2b814be16c385a9c29fd211ca0f"
+  },
+  "completed_job_id": 146175500639,
+  "job": {
+    "name": "rules-refresh",
+    "started_utc": "2026-12-06T17:25:35Z",
+    "completed_utc": "2026-12-06T17:34:07Z",
+    "conclusion": "success"
+  },
+  "all_pulls_completed": true,
+  "completed_utc": {
+    "Rogerhu12/math-research-public": "2026-12-06T17:31:24.194360+00:00",
+    "Rogerhu12/math-research": "2026-12-06T17:32:46.382388+00:00"
+  },
+  "interval_since_previous_actual_pull_seconds": {
+    "Rogerhu12/math-research-public": 2914.770436,
+    "Rogerhu12/math-research": 2916.714143
+  },
+  "root_readmes_match_previous": true,
+  "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+  "request": {
+    "mode": "single_job_rerun_on_independent_rules_anchor",
+    "requested_utc": "2026-12-06 17:25:26 UTC",
+    "previous_job_id": 146159994870,
+    "previous_unaccepted_request_utc": "2026-12-06 17:10:01 UTC",
+    "previous_unaccepted_status": 403
+  },
+  "artifact": {
+    "id": 16000621023,
+    "name": "q151-extension-47601112973-26-rules-refresh",
+    "bytes": 3202,
+    "sha256": "a86d8b191accd2a214b239f900b22927a0e8666fb9f992203fa0f8bfa61ce556",
+    "member": "rules.json"
+  },
+  "verbatim_result": {
+    "path": "results/source_receipts/rules_refresh_round77_original_4f20805d.json",
+    "bytes": 1548,
+    "sha256": "1a390b66c55e978e465d77480329354a5dcd1d059419630d6f42f73c49c7c906",
+    "git_blob": "5af7e1b9c4c0e310e6a176ef850575d9d5bb4357"
+  },
+  "mirrored_manifest": {
+    "path": "results/runs/47601112973/extension-26-rules-refresh/run.json",
+    "bytes": 1562,
+    "sha256": "155605e15514457a308458316f271b97d313623a573c566f405842a1d4068157",
+    "blob": "67351d440f904c548e05b5637691a098814c5e08",
+    "source_commit": "4dfc6342d36f67928e03f1359c10aff96611009c"
+  }
+}

@@ -1,111 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "291: receive three completed small archives, read original held and amplitude fields, and continue only the identified local two-surface and material-space gaps. Original 2 percent adjacent gate and physical controls are unchanged.",
+  "purpose": "292: publish measured fields and the original failed convergence comparisons; continue H040 return105 angular source, a30 same-thickness M13 roots, and the identified intermediate material fields; receive original small scientific JSON without binary transport. Physical model and original 2 percent gate are unchanged.",
   "jobs": [
     {
-      "name": "read-completed-small-K81_M13-archive-with-its-official-byte-hash",
-      "script": "read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--registration",
-        "parameters/read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.json",
-        "--sha256",
-        "dc0a1c433a01aee55aa7d0071ad32c2b6f5b3f4f810e202da5f831567bdcc685",
-        "--label",
-        "K81_M13"
-      ]
-    },
-    {
-      "name": "read-completed-small-M15-archive-with-its-official-byte-hash",
-      "script": "read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--registration",
-        "parameters/read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.json",
-        "--sha256",
-        "dc0a1c433a01aee55aa7d0071ad32c2b6f5b3f4f810e202da5f831567bdcc685",
-        "--label",
-        "M15"
-      ]
-    },
-    {
-      "name": "read-completed-small-contact-archive-with-its-official-byte-hash",
-      "script": "read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--registration",
-        "parameters/read_archived_fold_and_contact_results_after_completed_short_readers_4f20805d.json",
-        "--sha256",
-        "dc0a1c433a01aee55aa7d0071ad32c2b6f5b3f4f810e202da5f831567bdcc685",
-        "--label",
-        "contact"
-      ]
-    },
-    {
+      "name": "publish-original-contact-and-fold-numerical-json-members",
+      "script": "read_ordinary_contact_and_fold_results_from_three_completed_archives_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.json",
+        "{task}/parameters/read_ordinary_contact_and_fold_results_from_three_completed_archives_4f20805d.json",
         "--plan-sha256",
-        "9913ee9648560d7f6d0c61ad764cd5219cae8e24de03433aba053630f93fb3f4",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000"
-      ],
-      "name": "H080-soft-free270-six-actual-surface-curvature-directions",
-      "script": "contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py"
-    },
-    {
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.json",
-        "--plan-sha256",
-        "155753be1085f0772cb763a78116acb871442129940d3474481b88c2b8eab128",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "12000",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_free270_from_actual_2447_second_field_and_checkpoints_4f20805d.json",
-        "--resume-sha256",
-        "01dbe1393b96eab48d90f0d9731fde62011a2472600f633a62052cb93d7ab75d"
-      ],
-      "name": "H040-soft-free270-from-second-2447-field-with-4096-tile-cursor",
-      "script": "contact_H040_soft_free270_from_actual_2447_second_field_and_checkpoints_4f20805d.py"
-    },
-    {
-      "name": "read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls",
-      "script": "read_H040_fixed_free_269_and_soft_sync_274_actual_control_windows_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_fixed_free_269_and_soft_sync_274_actual_control_windows_4f20805d.json",
-        "--plan-sha256",
-        "7b97c127afd98bdf697b93473a39ae603a811cd92380ac5cbab07e3aae018370",
+        "0fe283386dc16696c5ff2e6103c208b7b2023973505f087cc0660643dd734020",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -113,50 +17,46 @@
       ]
     },
     {
-      "name": "read-H020-two-free-yaw-271-actual-grip-paths-and-stops",
-      "script": "read_H020_two_free_yaw_271_actual_held_fields_after_the_saved_90_degree_candidates_4f20805d.py",
+      "name": "contact-H040-fixed-sync-return105-650-measured-field-on-1024",
+      "script": "contact_H040_fixed_sync_return105_650_from_measured_512_source_to_1024_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_two_free_yaw_271_actual_held_fields_after_the_saved_90_degree_candidates_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_return105_650_from_measured_512_source_to_1024_4f20805d.json",
         "--plan-sha256",
-        "c51fa0b7e84e4eb52aedfd7bcbca0ffd2b62400c5a4ad39e185d7b4fffe6e519",
+        "ff589a41abe1e256b623a807f9b5aaa4231727373ded364ef27bf31a13bea5fa",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H010-free-30-well-and-H080-resumed-60-and-90-degree-positive-fields",
-      "script": "read_H010_4035_well_and_H080_resumed_positive_fields_from_their_archives_4f20805d.py",
-      "args": [
         "--out",
         "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--request",
-        "parameters/read_H010_4035_well_and_H080_resumed_positive_fields_from_their_archives_4f20805d.json",
-        "--request-sha",
-        "fe59e6a56454c8dff33ea3ff74dd5929701682007f531dcf74e576edd4d4ca1c"
+        "--kernel-cache-mib",
+        "6500",
+        "--minutes",
+        "268"
       ]
     },
     {
-      "name": "read-H010-fixed60-full-and-fourth-actual-intermediate-material-controls",
-      "script": "read_H010_fixed60_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py",
+      "name": "a30-K81-M13-connected-minimum-and-saddle-on-the-measured-natural-frame",
+      "script": "fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
         "--request",
-        "parameters/read_H010_fixed60_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.json",
+        "parameters/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.json",
         "--request-sha",
-        "8952c4e410b9f0674cf87635456d67fdbe7b2e0c0c66e41b788775dfaf0acfff"
+        "6947fae82cf01771cc08bc0ec10a24ea46096527fbc29ba9551bbc7f78ad4593",
+        "--minutes",
+        "265"
       ]
     },
     {
-      "name": "H060-45-full-endpoint-middle-surface-between-the-2985-and-3045-fields",
-      "script": "amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.py",
+      "name": "H020-45-full-intermediate-field-from-its-measured-80th-source-with-24-HVPs",
+      "script": "amplitude_H020_fixed45_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -165,9 +65,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_fixed45_full_amplitude_between_the_measured_2985_and_3045_fields_4f20805d.json",
+        "parameters/amplitude_H020_fixed45_full_intermediate_field_after_its_eightieth_measured_iterate_4f20805d.json",
         "--plan-sha",
-        "916f84dd16cc26b2aa0aa983afe0b6cc209a21e6cd426aa71538138d5177d5fa",
+        "a7573671ea00b723d2793c8aefdba67ef29ee9b40c6efb992bf9275861a91c8c",
         "--max-steps",
         "80",
         "--minutes",
@@ -175,28 +75,50 @@
       ]
     },
     {
-      "name": "H010-90-third-fixed-control-last-111-G5-blocks-at-the-measured-82nd-field",
-      "script": "amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d.py",
+      "name": "read-H010-60-third-and-H020-90-full-resumed-material-fields",
+      "script": "read_H010_fixed60_third_and_H020_fixed90_full_actual_resumed_fields_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H010_fixed90_third_control_from_its_445_measured_G5_source_blocks_4f20805d.json",
-        "--plan-sha",
-        "5b7459e0d60222a79f14ecd4250d22cfcb90c219fb662a7fe710ce3a2e9c0a4f",
-        "--max-steps",
-        "80",
-        "--minutes",
-        "268"
+        "--grid-dir",
+        "{grid}",
+        "--request",
+        "parameters/read_H010_fixed60_third_and_H020_fixed90_full_actual_resumed_fields_4f20805d.json",
+        "--request-sha",
+        "e35be9977ba9f92021b63e17ac27a38603135246b8eec1f3dced337a1390c42c"
       ]
     },
     {
-      "name": "H010-fixed90-full-and-fourth-controls-between-the-actual-2985-and-3045-fields",
-      "script": "amplitude_H010_fixed90_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.py",
+      "name": "read-H010-fixed30-fourth-and-fifth-actual-intermediate-material-controls",
+      "script": "read_H010_fixed30_fourth_and_fifth_fields_in_the_measured_intermediate_material_space_4f20805d.py",
+      "args": [
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/read_H010_fixed30_fourth_and_fifth_fields_in_the_measured_intermediate_material_space_4f20805d.json",
+        "--request-sha",
+        "548aa1030ff8802e3e33b91a6d47bd8ae9fdaa9df6d93ca6da9abd62e5190c22"
+      ]
+    },
+    {
+      "name": "read-H040-resumed-positive-fields-and-H020-60-intermediate-after-step-80",
+      "script": "read_H040_resumed_positive_controls_and_H020_resumed_60_intermediate_field_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}",
+        "--request",
+        "parameters/read_H040_resumed_positive_controls_and_H020_resumed_60_intermediate_field_4f20805d.json",
+        "--request-sha",
+        "148d8fe4a95b6496a91a6e1b45eb438ce1b2f0ef940700f5f38ba97ad07e234a"
+      ]
+    },
+    {
+      "name": "H010-fixed45-two-intermediate-fields-after-their-actual-80th-iterates",
+      "script": "amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -205,9 +127,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_fixed90_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d.json",
+        "parameters/amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json",
         "--plan-sha",
-        "a7ffbfbc61096ca14bd817cd588260afcd591759f94dd5d2cf467428026a58ee",
+        "4b1281dcff7b5806b05a315591cb255afba2abc52991fe0111edbf0463e53573",
         "--max-steps",
         "80",
         "--minutes",

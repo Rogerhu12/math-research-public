@@ -1,0 +1,31 @@
+{
+  "schema": "sixteen_grip_load_bounds_with_actual_572_controls_4f20805d",
+  "previous_total": 570,
+  "measured_total": 572,
+  "histories": [
+    {
+      "key": "H060_soft_free",
+      "case": "0.6/compliant/free_yaw"
+    }
+  ],
+  "sources": {
+    "prior": {
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_570_controls_4f20805d.json",
+      "ref": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+      "bytes": 36471,
+      "sha256": "f75bdb61ef50d10d29ec508791cd7b8c6c7865919acb9d0584ab0d74792b679f"
+    },
+    "formal": {
+      "path": "results/source_receipts/contact_H060_soft_free_actual_115_and_120_and_competing_negative_torque_4f20805d.json",
+      "ref": "129ba363e9fa2a70aa8e19b890d574fada085210",
+      "bytes": 18324,
+      "sha256": "564afb7f2ebd05d1359b52d2464f27df47baf78a8c0d928dd26abf754464c610"
+    },
+    "H060_soft_free": {
+      "path": "results/runs/47668491374/extension-1-read-H060-soft-free-actual-115-and-120-degree-responses/output/H060_soft_free_signed_path.json",
+      "ref": "ca4fc880b213b52d54ab651ba950d6b6132f5f95",
+      "bytes": 9965,
+      "sha256": "6c26ac28ead3063d0c1cb32715e1b79141bdb1b1da0212a7b2a6c869a9cc0263"
+    }
+  }
+}

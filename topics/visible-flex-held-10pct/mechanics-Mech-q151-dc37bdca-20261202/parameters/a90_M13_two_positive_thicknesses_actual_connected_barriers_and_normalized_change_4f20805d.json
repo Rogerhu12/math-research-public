@@ -1,0 +1,80 @@
+{
+  "reader_archive": {
+    "run_id": 47668491374,
+    "job_id": 146141890628,
+    "source_commit": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+    "archive_id": 15996390022,
+    "archive_name": "q151-extension-47668491374-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well",
+    "archive_bytes": 14376,
+    "archive_sha256": "9a3770d0b1d3ba2887b25e767dbf26ddae2c8c47ea989aaff8a8af08ac7239fa"
+  },
+  "sources": {
+    "run": {
+      "path": "results/runs/47668491374/extension-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well/run.json",
+      "ref": "a5d6d982aa2e27dc20d22a04d6f29231dc85ba97",
+      "bytes": 2673,
+      "sha256": "5ed3fb5279782fbc8017a8fd50e215e59a892f6b92f1c1ac8d6da60abed5aa56"
+    },
+    "measurement": {
+      "path": "results/runs/47668491374/extension-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well/output/actual_M13_two_thicknesses_after_the_measured_saddle_source.json",
+      "ref": "a5d6d982aa2e27dc20d22a04d6f29231dc85ba97",
+      "bytes": 24116,
+      "sha256": "780e42c20122e9dbb5041a219eaa5b515a91ae1769e912336b5cc7aa249466b0",
+      "member": "actual_M13_two_thicknesses_after_the_measured_saddle_source.json"
+    },
+    "earlier": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/actual_M13_second_positive_wall_and_connected_sources.json",
+      "ref": "d76580d9c719c27ae6d832158957d07e9a739268",
+      "bytes": 15401,
+      "sha256": "d5d1680ddf75af020f58f32c24fbb43dcc16519d2d670027f59c8302eb5ae0d7"
+    },
+    "baseline": {
+      "path": "results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json",
+      "ref": "c9d75165fe969bb751b8cad0d659ad7f5b84319d",
+      "bytes": 28577,
+      "sha256": "580658d467b9989a9206cb806af21994335c0f80bb89585abcd72e760b9a95ac"
+    },
+    "minimum-M13-thinner-01": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/source_records/minimum-M13-thinner-01.json",
+      "ref": "d76580d9c719c27ae6d832158957d07e9a739268",
+      "bytes": 2869,
+      "sha256": "a98a5a0270725d1103313e3a9a7b08a598ba7f9dec96b129e1cddb25c1d6deb0",
+      "member": "source_records/minimum-M13-thinner-01.json"
+    },
+    "minimum-M13-thinner-02": {
+      "path": "results/runs/47642926247/extension-1-read-30-K81-M11-local-fold-and-90-M13-second-positive-wall-original-archives/output/a90/source_records/minimum-M13-thinner-02.json",
+      "ref": "d76580d9c719c27ae6d832158957d07e9a739268",
+      "bytes": 2868,
+      "sha256": "8d1256a01c10baa0485b1feeb140ce26edbc816a1e51231a8baf0fa3a69d9f99",
+      "member": "source_records/minimum-M13-thinner-02.json"
+    },
+    "saddle-M13-thinner-01": {
+      "path": "results/runs/47668491374/extension-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well/output/source_records/saddle-M13-thinner-01.json",
+      "ref": "a5d6d982aa2e27dc20d22a04d6f29231dc85ba97",
+      "bytes": 2860,
+      "sha256": "e1e130272b8cec866b82463de0071fd6477e53e41e48d22a52bae8fe3027dca6",
+      "member": "source_records/saddle-M13-thinner-01.json"
+    },
+    "saddle-M13-thinner-02": {
+      "path": "results/runs/47668491374/extension-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well/output/source_records/saddle-M13-thinner-02.json",
+      "ref": "a5d6d982aa2e27dc20d22a04d6f29231dc85ba97",
+      "bytes": 2858,
+      "sha256": "4527a440f25d8d9206b1ad2fbef24cbef5c27337c31569183f92fe60df948d75",
+      "member": "source_records/saddle-M13-thinner-02.json"
+    },
+    "saddle-M13-thinner-03": {
+      "path": "results/runs/47668491374/extension-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well/output/source_records/saddle-M13-thinner-03.json",
+      "ref": "a5d6d982aa2e27dc20d22a04d6f29231dc85ba97",
+      "bytes": 2853,
+      "sha256": "d611e39766d41193d797824f988a4baf7aff02228e310895c21e17f54ad21a6f",
+      "member": "source_records/saddle-M13-thinner-03.json"
+    },
+    "same_middle_M13_thinner": {
+      "path": "results/runs/47668491374/extension-1-read-a90-M13-actual-second-thickness-saddle-and-earlier-measured-well/output/source_records/same_middle_M13_thinner.json",
+      "ref": "a5d6d982aa2e27dc20d22a04d6f29231dc85ba97",
+      "bytes": 2972,
+      "sha256": "15f5232284a4a9dd398fc543996bf70c5e7d81f20664b996b60ab495efcb78bb",
+      "member": "source_records/same_middle_M13_thinner.json"
+    }
+  }
+}

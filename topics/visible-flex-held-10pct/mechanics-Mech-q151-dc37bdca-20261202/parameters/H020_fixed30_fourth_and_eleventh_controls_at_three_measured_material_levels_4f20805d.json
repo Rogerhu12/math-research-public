@@ -1,0 +1,45 @@
+{
+  "reader": {
+    "run_id": 47668491374,
+    "job_id": 146141890606,
+    "source_commit": "2231ea80276f7bcf062dcde976c67eaa75fbe0c1",
+    "archive_id": 15995687217,
+    "archive_name": "q151-extension-47668491374-1-read-H020-30-fourth-and-eleventh-intermediate-fields-from-actual-archives",
+    "archive_bytes": 17896,
+    "archive_sha256": "f5ad4e9eaf9ba3933d497ef8d4f7809e10766966cc276524410a68c26cc3a5c1"
+  },
+  "sources": {
+    "run": {
+      "path": "results/runs/47668491374/extension-1-read-H020-30-fourth-and-eleventh-intermediate-fields-from-actual-archives/run.json",
+      "ref": "e18f0be3e1ab2df1b73ba3174afacbdd5686deb0",
+      "bytes": 2252,
+      "sha256": "4b009b3439cd8248ea2433f4853e444672dbcffd1d23aa5e5cc866e0a76736d1"
+    },
+    "i4": {
+      "path": "results/runs/47668491374/extension-1-read-H020-30-fourth-and-eleventh-intermediate-fields-from-actual-archives/output/H020_fixed30_i04_actual_3009_and_3045.json",
+      "ref": "e18f0be3e1ab2df1b73ba3174afacbdd5686deb0",
+      "bytes": 42870,
+      "sha256": "960385f2a44f43b3dae2a393ee12b176c64fc0e41913a39e9a043bdc74f9b957",
+      "member": "H020_fixed30_i04_actual_3009_and_3045.json"
+    },
+    "fine4": {
+      "path": "results/runs/47647018622/extension-1-H020-30-fixed-control-4-midplane-peak-from-original-curve-sources/output/fields/i04/material_midpoint_responses.json",
+      "ref": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "bytes": 21345,
+      "sha256": "c99c1ae35630f0ee2595d3652fce3a5d24177f036b71b434f6dfff266ddfe005"
+    },
+    "i11": {
+      "path": "results/runs/47668491374/extension-1-read-H020-30-fourth-and-eleventh-intermediate-fields-from-actual-archives/output/H020_fixed30_i11_actual_3009_and_3045.json",
+      "ref": "e18f0be3e1ab2df1b73ba3174afacbdd5686deb0",
+      "bytes": 43228,
+      "sha256": "ceffec6135c057f5fcec4e114ffe1c7c8da8c93072405f686ed370464b710088",
+      "member": "H020_fixed30_i11_actual_3009_and_3045.json"
+    },
+    "fine11": {
+      "path": "results/runs/47614250459/extension-1-H020-30-same-source-fixed-curve-after-two-accepted-valley-neighbors/output/fields/i11/material_midpoint_responses.json",
+      "ref": "a30c8719a65dfa5ef0b194258480911f4054a77b",
+      "bytes": 21626,
+      "sha256": "a2118fdc9d44078fef4fdc754b2de7a278b1132156f188b6c8a85a1ffc392cf5"
+    }
+  }
+}
