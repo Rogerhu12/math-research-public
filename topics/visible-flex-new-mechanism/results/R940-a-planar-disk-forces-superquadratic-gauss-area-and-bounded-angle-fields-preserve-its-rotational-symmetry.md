@@ -56,3 +56,14 @@ k_s=m_u/R+\alpha(n-k).
 Both \(m,k\) have uniformly finite degree because \(N=\pm(X_s\times X_u)/R\) and \(\mathrm{II}_{ij}=N\cdot X_{ij}\). Project the right sides into a common finite Fourier space on a collar where \(k\) stays away from zero. This gives a locally Lipschitz finite ODE in the coefficients, continuous in \(s\). The exact solution satisfies it. At \(C^2\) regularity moving-frame compatibility gives distributional Codazzi; the continuous projected right sides make the coefficients \(C^1\). Radial circle data give a radial ODE solution with \(m=0\). Uniqueness, then the Gauss–Weingarten equations with the initial frame, propagate the same spatial rotation.
 
 Continuity and these two local alternatives allow continuation even at \(R'=0\) or a zero of \(K\). The height-only argument was local where \(RR'\ne0\). A complete noncircular stadium cannot continue from the plane in the finite-angular class. Increasing only the radial degree preserves the obstruction. A sequence with increasing angular dimension requires separate limiting and regularity analysis. A reach bound alone allows \(C^{1,1}\) limits without continuity of \(dN\) at the seam. None of these tests proves a universal positive lower bound on finite metric error, or rules out all higher-order one-sign exits in the unrestricted nonradial \(C^2\) problem.
+
+## The two stored stadium targets
+
+The earlier fit archived the two frozen polynomials in run [47685210186](https://github.com/Rogerhu12/math-research-public/actions/runs/47685210186), artifact 16002253181, SHA-256 `db51c21ee96fda0d1ffb047aa52875f17b98bd75dce39d0ed3e0925fc46d7b9f`. A [separate scalar reader](../scripts/r940_read_the_one_sided_gauss_derivative_of_the_two_saved_radial_cap_targets.py) restored the seven coefficients of each polynomial and its complete-circle endpoint data. Its directed interval includes an additional independent uncertainty of \(10^{-12}\) in each hard radial datum. With original normalized coordinate \(t=1-s/L\), the tested quantity is \(K_s(0+)=R_{ttt}(1)/(L^3 R(0))\). The six Hermite third derivatives at \(t=1\) are \((-60,-24,-3,60,-36,9)\); every one of the seven correction basis functions has third derivative \(-384\).
+
+| Stored target | Length | One-sided \(K_s(0+)\) |
+| --- | ---: | ---: |
+| 0 | 5.4 | \(-0.408706845837\pm9.94\,10^{-13}\) |
+| 1 | 6.4 | \(+0.051711574978\pm7.86\,10^{-13}\) |
+
+The [scalar replay](https://github.com/Rogerhu12/math-research-public/actions/runs/47686474800) completed in job 146199012914. Both targets have a simple zero. The area test excludes an exact \(C^2\) solution for either frozen metric regardless of angular resolution. No new fit or surface evaluation was involved.
