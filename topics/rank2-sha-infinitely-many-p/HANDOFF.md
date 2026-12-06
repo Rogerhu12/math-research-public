@@ -35,16 +35,18 @@ $$
 
 [标准等权CM三元组笔记](notes/2026-12-07-a-standard-equal-weight-cm-triple-and-the-remaining-rank-two-class.md)付清特定17处局部整数积分，并定位V12、四个CM因子及adjoint (0,2)分支。原两个独立点的(log P)Q-(log Q)P非零；与实际广义Kato类作非零比例比较仍属Darmon–Rotger猜想3.12所需的新算术输入，不能挪用(2,0)定理或先假设Selmer维数二。标准对照与整个原选择器的精确比较和相应augmentation局部控制也须保持明确。
 
+[六sigma原积分](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)把原S分成两个度17截面，保留互补坐标的度34加法公式与真p-core付清全部六个近相消锥。在固定正密度分裂射线上，(1−1/barπ)G'_S(0)≡I_gen modp；mixed项在p²，完整锥修正收敛并在p。仍须对整个指定generic double-unit积分证明无穷p非零。p=13873、π=1+68sqrt(−3)的双递推校准给h_(p−1)≡12667p modp²、G'_S≡603、I_gen≡7238；这仅是单素证书，公开Actions已配置，待回执。
+
 其他原始路线全部保留在[open](open.md)、[GAPS](GAPS.md)及其旧档链；此次没有证明主量词，也没有把“局部实现疑问减少”写成主目标已近完成。
 
 ## 公开计算与提交
 
 纯整数局部脚本及八曲线纯有理中央L值脚本已在[run 47705671403](https://github.com/Rogerhu12/math-research-public/actions/runs/47705671403) / job146259541169、提交cd9ce993070e4f01374e4599d473ec8534d29871成功。参数、4个SHA-256见R1217及[回执](notes/2026-12-07-original-local-certificate-run.md)；只留脚本和哈希，不提交重算输出。
 
-已推关键提交：箭头更正c03bb08b4955720f6ffd274bb5e3f1460e1ca2e6；R1215 d6d95f993edb35bd06a6a6ab4fd29141fb84dc5d；R1216 3b5c1aa69f62155ce8425140046963fde34e5b16；R1217 b418d2ca6c715d56de605b24b767d41ce1287bc8；R1219 ba24414769791a068e5421605605af753aec3135；R1220 4c4e8102f6b5e4bb6757eb6d149dfbbcae74b2fe；R1221 96075469de867d17c800a481c71e01755ba1f389；三元组笔记586ad31252b36ac481fbd91f845647bc07dfa249。R1218与本状态同次提交。
+已推关键提交：箭头更正c03bb08b4955720f6ffd274bb5e3f1460e1ca2e6；R1215 d6d95f993edb35bd06a6a6ab4fd29141fb84dc5d；R1216 3b5c1aa69f62155ce8425140046963fde34e5b16；R1217 b418d2ca6c715d56de605b24b767d41ce1287bc8；R1219 ba24414769791a068e5421605605af753aec3135；R1220 4c4e8102f6b5e4bb6757eb6d149dfbbcae74b2fe；R1221 96075469de867d17c800a481c71e01755ba1f389；三元组笔记586ad31252b36ac481fbd91f845647bc07dfa249。R1218及R1219–21索引同步提交655b7204518ea0e2054cf4a7e8fa9ed7c4a9ffe9；六因子笔记c6d296a688fb1eb019829e43197ac55471b4de3f，双递推脚本及归一化51bbaecc3fee187b27bc62b5aa6985939c4a7714。
 
 ## 同步与执行环境
 
-公开读取点 fef67484deafbb05e21101e2b450b4a90e9f05be；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。本轮多次核对均未新增规则；题README只由本会话更新过状态，完成标准不变。私根blob f91824ac60d4bc6180e9920d249caacfde83f714也未变；QUEUE当前仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
+公开读取点 3be860449ee9edfcd3f52d9cffb72f1ad3b55012；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。本轮多次核对均未新增规则；题README只由本会话更新过状态，完成标准不变。私根blob f91824ac60d4bc6180e9920d249caacfde83f714也未变；QUEUE当前仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
 
-**本轮未成功执行部分克隆或实际git pull。** 所选终端环境持续unavailable，最近重试为2026-12-06 22:17 UTC；一直使用根规则8/17允许的小文本API及可用的JS/公开Actions继续。API于21:14–21:30、22:15–22:30 UTC两度限流，已退避并补交。每次提交使用最新main tree及expected-sha非强推；竞态失败后重读、合并、重建直到成功。恢复终端后仍应部分克隆/pull，再只读根与题README差异。前会话历史实际pull回执仅见旧交接，不冒充本次git操作。
+**本轮未成功执行部分克隆或实际git pull。** 所选终端环境持续unavailable，最近重试为2026-12-06 22:55 UTC；一直使用根规则8/17允许的小文本API及可用的JS/公开Actions继续。API于21:14–21:30、22:15–22:30 UTC两度限流，已退避并补交。每次提交使用最新main tree及expected-sha非强推；竞态失败后重读、合并、重建直到成功。恢复终端后仍应部分克隆/pull，再只读根与题README差异。前会话历史实际pull回执仅见旧交接，不冒充本次git操作。

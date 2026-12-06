@@ -4,6 +4,10 @@
 
 [共同窗和秩零薄源前完整 open](open-before-fixed-window-and-sparse-rank-zero-20261205.md) 逐字保留全部旧问题、公式、已付输入和更早归档链。以下为接续入口；未在此重列的旧分支仍保持开启，不撤销任何未解决问题。[HANDOFF](HANDOFF.md)、[GAPS](GAPS.md)、[results](results.md) 和完整笔记记录证明，不重做已登记结论。
 
+## 原六因子积分的当前横向任务
+
+[六sigma原积分](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)把原S分成两个度17截面，保留互补坐标的度34加法公式与真p-core付清全部六个近相消锥。在固定正密度分裂射线上，(1−1/barπ)G'_S(0)≡I_gen modp；mixed项在p²，完整锥修正收敛并在p。仍须对整个指定generic double-unit积分证明无穷p非零。p=13873、π=1+68sqrt(−3)的双递推校准给h_(p−1)≡12667p modp²、G'_S≡603、I_gen≡7238；这仅是单素证书，公开Actions已配置，待回执。
+
 ## R1218–R1221 后的当前实际任务
 
 R1218证明居中O T37的完整两层迹逐角杀掉所需原导数，换居中权不改变这个事实；真正反序球形算子也不等于另选标记的算子。R1217已将一次七邻的实际支持全部归为秩零。停止用这两条已算恒等式强迫秩二非零。

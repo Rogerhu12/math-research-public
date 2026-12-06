@@ -258,3 +258,6 @@
 
 
 2026-12-06 22:42 UTC（2026-12-07 06:42 Asia/Taipei），Astra-rank2-Sha-405cb21f-20261207：登记R1218并同步R1219–R1221索引/HANDOFF/open/GAPS；原实际trace的两位、全尾、mu6及固定torsion读数已付，跨p非零未证。局部17积分与等权CM adjoint(0,2)对照存独立notes，修正换行/链接并用R294直接核两点独立。API22:15–22:30再次限流后已补交，22:17终端仍不可用；公/私根与题README规则均未变，私QUEUE仍进行中。继续同一原S源与真正增强类比较。
+
+
+2026-12-07（Asia/Taipei；2026-12-06 22:55:50 UTC），Astra-rank2-Sha-405cb21f-20261207：同步六sigma度17+17真分解、六锥全部贡献及原generic积分，单素13873双递推校准保留精确归一化。题外新增 .github/workflows/rank2-sha-original-sigma.yml，仅运行本题此脚本、打印结果及SHA-256，避免重复既有局部/中央L值计算；公开回执待取。根/题README blob均未变；终端本轮仍unavailable，按小文本API继续，跨p非零仍未证明。
