@@ -32,7 +32,7 @@ def main():
     d0=[Ball.endpoints(*r["d0"]) for r in R];d1=[Ball.endpoints(*r["d1"]) for r in R]
     lcut=np.nextafter(root[0].c+1.99999e-5,-np.inf);rcut=np.nextafter(root[1].c-1.99999e-5,np.inf)
     pivot=5.45;last=None;previous=-1
-    value=[Ball(0.),Ball(0.)];accepted=[0,0];maxdepth=0
+    value=[Ball(0.),Ball(0.)];accepted=[0,0];maxdepth=0;bad=[]
     loSeen=None;hiSeen=None
     def walk(i,row,l,r,side,regime,depth):
         nonlocal dim,cnt,maxdepth
@@ -43,8 +43,11 @@ def main():
             except ArithmeticError as e:
                 fault=str(e)
                 if depth>=35:raise
-        if p is not None and (p.r<=(.009+.000015*tm**(-1.5))*len0 or len0<=5e-13):
-            value[side]=value[side]+p;accepted[side]+=1;maxdepth=max(maxdepth,depth);return
+        if p is not None and (p.r<=(.009+.000015*tm**(-1.5))*len0 or depth>=6 or len0<=3e-9):
+            value[side]=value[side]+p;accepted[side]+=1;maxdepth=max(maxdepth,depth)
+            if p.r>1e-5:
+                bad.append((float(p.r),float(l),float(r),i));bad.sort(reverse=True);del bad[8:]
+            return
         if depth>=35 or np.nextafter(l,np.inf)>=r:
             raise ArithmeticError(f"unresolved cell side={side}, i={i}, tau={l},{r}, radius={None if p is None else p.r}, last={fault}")
         mid=(l+r)*.5;walk(i,row,l,mid,side,regime,depth+1);walk(i,row,mid,r,side,regime,depth+1)
@@ -69,7 +72,7 @@ def main():
                 if opts.test_cells and cnt>=opts.test_cells:
                     print("TEST",[(float(v.c),float(v.r)) for v in value],flush=True);return
     if loSeen!=lcut or hiSeen!=rcut:raise ArithmeticError("incomplete exterior interval")
-    out={"side_integrals":[[float(np.nextafter(v.c-v.r,-np.inf)),float(np.nextafter(v.c+v.r,np.inf))] for v in value],"cells":cnt,"accepted":accepted,"maxdepth":maxdepth,"shard":opts.shard,"shards":opts.shards,"range":[lcut,pivot,rcut]}
+    out={"side_integrals":[[float(np.nextafter(v.c-v.r,-np.inf)),float(np.nextafter(v.c+v.r,np.inf))] for v in value],"cells":cnt,"accepted":accepted,"maxdepth":maxdepth,"shard":opts.shard,"shards":opts.shards,"range":[lcut,pivot,rcut],"largestIndividualWidths":bad}
     print("EXTERIOR",json.dumps(out),flush=True)
     (d/f"exterior-{opts.shard}.json").write_text(json.dumps(out))
 if __name__=="__main__":main()
