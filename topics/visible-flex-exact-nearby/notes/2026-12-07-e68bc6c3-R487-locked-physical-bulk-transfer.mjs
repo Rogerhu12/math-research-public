@@ -10,7 +10,7 @@ function smoothWeight(X){
 function negpos(n){return[-n,n];}
 export function lockedBulkTransfer(){
  const cm=I('.00000002394898673'),s=I('.0000002040833'),kap=I('.00000000002722'),length=I('11.970'),W0=I('.63157593'),M=I('1.141'),C=I('7.525'),X=I('8.152'),ST=I('15.677'),P=I('1.511'),A=I('.512'),R=I('4.425'),G2=add(sq(P),sq(A)),F=I('.000000001885'),wmax=I('2.966'),Kall=I('2.477'),len=I('2.45'),K=sq(I('.998')),us=sqrt(sub(U,K)),h=add(U,us);
- let sup=Z,kwsq=Z,supP=Z,supV=Z;
+ let sup=Z,kwsq=Z,supP=Z,supV=Z,deltaLoad=Z;
  function leaf(g,e,dd,w2,k,clo,dt){
   const E=exp(scale(g,2)),de=sub(E,U),dw=add(scale(cm,2),mul(de,G2)),wl=sub(W0,dw),J=div(U,mul(wl,sqrt(wl))),j5=div(J,wl),
    jd=scale(mul(dw,j5),3,2),j5d=scale(div(mul(dw,j5),wl),5,2),
@@ -23,6 +23,8 @@ export function lockedBulkTransfer(){
    pv=pr(w2,sum(pr(I(2),k,jd),pr(I(2),dd,J),pr(I(3),F,j5d),pr(I(3),dNoK,j5),pr(I(3),dd,J))),
    lrel=sum(scale(g,2),scale(div(dw,wl),1,2),scale(div(cm,sub(scale(W0,1,2),cm)),2),div(dc,cc)),
    kb=pr(I(2),w2,J,sub(exp(lrel),U));supP=mx(supP,prin);supV=mx(supV,pv);sup=mx(sup,mx(prin,pv));kwsq=add(kwsq,mul(dt,sq(kb)));
+  const density=mul(w2,sum(mul(J,dNoK),div(dd,sqrt(wl)),mul(F,jd)));
+  deltaLoad=add(deltaLoad,mul(dt,sq(density)));
  }
  leaf(Z,Z,Z,wmax,Kall,I('.05'),sub(length,len));
  for(let i=0;i<1024;i++){
@@ -39,5 +41,5 @@ export function lockedBulkTransfer(){
   H0=pr(wmax,sum(mul(A0,deltaJ),pr(I(4),J,g,Kall,cm),pr(F,deltaJ,L),pr(I(2),Kall,cm,J,L),pr(J,F,deltaL))),
   etaBase=scale(mul(sqrt(length),H0),1,16),deriv=scale(pr(sqrt(I('2.11')),I('2499.092'),deltaInv),1,16),
   eta=add(etaBase,deriv),Zkw=sqrt(kwsq),upper=x=>toFloat(x)[1];
- return {principal:upper(supP),potential:upper(supV),fieldBlock:upper(sup),multiplierColumn:upper(Zkw),amplitudeColumn:upper(eta),amplitudeRegular:upper(etaBase),amplitudeCurvature:upper(deriv),oneWayUpper:upper(sqrt(add(sq(eta),sq(Zkw)))),parameterBox:[upper(cm),upper(s)],retainedAuxiliary:upper(kap)};
+ return {deltaBodyL2:upper(sqrt(deltaLoad)),principal:upper(supP),potential:upper(supV),fieldBlock:upper(sup),multiplierColumn:upper(Zkw),amplitudeColumn:upper(eta),amplitudeRegular:upper(etaBase),amplitudeCurvature:upper(deriv),oneWayUpper:upper(sqrt(add(sq(eta),sq(Zkw)))),parameterBox:[upper(cm),upper(s)],retainedAuxiliary:upper(kap)};
 }
