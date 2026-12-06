@@ -1,0 +1,20 @@
+{
+  "degree": 90,
+  "original_request": [
+    "parameters/H010_fixed90_i03_from_its_measured_fine_field_in_the_3009_material_space_4f20805d.json",
+    "208d1c82e2703db1dd63b1a770564f7cb3c09ad3dd0e68b59816e2d1f37231a4"
+  ],
+  "projected_reader_sha256": "f1beef14d1415891c797a50fcd5b297dac55cfa0f72d6f0c5d8d535f898859df",
+  "physical_border_reader_sha256": "53781acd6a0d3aadd9209cbd0de624e1e422584449ff72c3055c73eb480c55c0",
+  "row_replay": {
+    "path": "parameters/read_H010_fixed45_iteration80_with_original_natural_blocks_and_physical_rows_4f20805d.json",
+    "ref": "57cd53918315d82b79f53687597f9f5443a942a6",
+    "bytes": 1097,
+    "sha256": "84ec41be327195e0b34ab567837f0d6c3de31e2c08a150021d32fb5cdd781a26"
+  },
+  "observed_stop": {
+    "path": "results/runs/47698475120/extension-1-H010-fixed60-i03-from-its-measured-3045-field-to-the-3009-section/output/incomplete.json",
+    "sha256": "20de77b3f8cec737f579c270f6156c08d39c6fc8937679b58318de258d9d4624",
+    "field": "H010_60_i03"
+  }
+}
