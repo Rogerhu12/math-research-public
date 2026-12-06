@@ -1,0 +1,29 @@
+name: R940 test complete material distance against symmetric receivers
+on:
+  push:
+    paths: ['.github/workflows/r940-certify-two-hard-material-labels-exclude-all-the-symmetric-plane-receivers.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Restore the pinned single directed radial slab and price its physical points
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/Rogerhu12/math-research-public/58bacb3970c8b3780a31541d713395bcc99c4b0d/topics/visible-flex-new-mechanism/scripts/r940_use_two_true_axes_at_one_material_radius_to_exclude_symmetric_reflection_receivers_without_a_fermi_assumption.py' -o compare.py
+          test "$(git hash-object compare.py)" = c6554e061193dc4b77f2d3e100115d9f51eb0f5d
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15991400047/zip > part.zip
+          echo 'c903ae38efea1059b11e3daa8c12e77c36474a77e9da41711264140e4dc011e8  part.zip' | sha256sum -c -
+          unzip -j part.zip '*source.npz'
+          python -m pip install --only-binary=:all: numpy python-flint
+          python compare.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-distance-exclusion-of-every-symmetric-plane-receiver
+          path: result/
+          retention-days: 28
