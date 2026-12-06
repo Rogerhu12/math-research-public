@@ -57,6 +57,8 @@
 
 ## 历史索引
 
+- [Full angular principal-bend and material-speed budgets on seventeen directions](results/R940-the-full-angular-principal-bending-budget-selects-one-extended-positive-cap-reference-from-seventeen-closed-spindle-directions.md) The best first-order budget reaches .16764845 at the waist of the extended positive cap, about 11.6% of the target. Nonlinear realizations remain a separate question.
+
 - [Six curvature-constrained deformations of the negative-waist sphere](notes/2026-12-06-47588199987-six-finite-deformations-of-the-negative-waist-sphere-meet-two-endpoint-metric-and-bending-tests-but-the-first-time-interval-still-exceeds-one-ppm.md) Measured three-component metric, principal curvature and signed balls; at A=.009 the first interpolating interval exceeds one ppm.
 
 - [The negative-waist reference has a complete initial tube](results/R940-the-new-negative-waist-spindle-with-the-same-elliptic-cap-aspect-has-a-complete-initial-normal-tube-and-an-exact-shared-transition.md) Proved D0<5.069438956778 and reach>.538558118182 for the new μ=−.08 complete initial sphere.
