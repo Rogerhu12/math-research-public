@@ -1,0 +1,29 @@
+{
+  "role": "fold",
+  "archive": {
+    "run_id": 47619107750,
+    "job_id": 145987106794,
+    "source_commit": "e6c5022cff4f51d9b2103a9f0f436c67f5d9fb71",
+    "archive_id": 15982503476,
+    "archive_name": "q151-extension-47619107750-1-a60-M11-coupled-fold-from-its-two-measured-M9-fields",
+    "archive_bytes": 1762318219,
+    "archive_sha256": "40df88eaec280239b5958f1eed8496c67c1236b1e317f50c9834a20bcb3c9939"
+  },
+  "measured": [
+    "results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json",
+    "b94f2dfd4c7c7d0f6fee10c4111856e9b7e93bd146271f14ee40f7b6f03fc9c5"
+  ],
+  "frame_registration": [
+    "parameters/fold_a60_M11_actual_connected_pair_at_the_measured_wall_4f20805d.json",
+    "65722e5572e8d71f98213e4c2d9bf10a35bc4bdf1fc148157a963ab7f4147d33"
+  ],
+  "original_coefficient": 0.16821778205495375,
+  "operators": {
+    "scripts/fold_a60_one_chord_at_measured_minimum_4f20805d.py": "08957c61113338651aa5d884a64eb2e852097d7774d00d834ef4c672d19fd343",
+    "scripts/fold_a60_material_chord_physical_rank_4f20805d.py": "56fd4e6cd5cb940713c6e5a3ef8fff5923c8f3f29a426c66c13b3a98ffa825fa",
+    "scripts/fold_a60_M11_saddle_with_original_natural_matrix_and_saved_108_source_blocks_4f20805d.py": "e141da2f064be7197e2082aad820d028ef6fb5ee2eb0888940b5f30560ace966",
+    "scripts/fold_a60_M11_actual_connected_pair_source_archives_4f20805d.py": "bf3411f0d166b1e21c11791c3bb6ff960db51187e3262d0ab292abd523bbb9e0",
+    "scripts/fold_a60_M11_connected_affine_material_section_4f20805d.py": "00ac3114ee4cef00ff878addc1645e2130baf9115261c882314ffea7eece55d5",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267"
+  }
+}
