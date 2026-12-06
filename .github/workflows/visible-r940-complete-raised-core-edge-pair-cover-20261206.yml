@@ -1,0 +1,38 @@
+name: Cover the entire two true core edges and every outward fan direction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-whole-two-rim-edge-pair-cover-of-the-raised-core-20261206.json'
+permissions:
+  contents: read
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-new-mechanism/scripts/r940_enclose_all_four_ordered_pairs_of_raised_core_rim_curves_and_their_entire_outward_normal_cones.py
+            topics/visible-flex-new-mechanism/scripts/r940_enclose_every_angle_and_both_complete_normal_fans_of_the_actual_raised_radial_core.py
+            topics/visible-flex-new-mechanism/computations/r940-whole-two-rim-edge-pair-cover-of-the-raised-core-20261206.json
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install exact arithmetic dependencies
+        run: |
+          python -m pip install --only-binary=:all: python-flint==0.8.0 numpy==2.3.5
+      - name: Cover all four ordered edge pairs with a nonsingular diagonal
+        run: |
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_enclose_all_four_ordered_pairs_of_raised_core_rim_curves_and_their_entire_outward_normal_cones.py
+          python topics/visible-flex-new-mechanism/scripts/r940_enclose_all_four_ordered_pairs_of_raised_core_rim_curves_and_their_entire_outward_normal_cones.py topics/visible-flex-new-mechanism/computations/r940-whole-two-rim-edge-pair-cover-of-the-raised-core-20261206.json edge-cover
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-raised-core-edge-pair-cover
+          path: edge-cover
+          retention-days: 30
