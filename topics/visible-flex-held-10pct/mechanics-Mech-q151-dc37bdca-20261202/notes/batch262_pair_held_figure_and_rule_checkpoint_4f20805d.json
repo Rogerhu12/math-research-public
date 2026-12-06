@@ -1,0 +1,148 @@
+{
+  "previous_pair_checkpoint": "e1084a1f40c8563d18aa2db9c9022fd75960311b",
+  "main261": {
+    "commit": "4b58f87bf22f9ea5f3430961c851a5a9ab99a277",
+    "B": "84763268384a9f088379808047ed6a394c8298d6",
+    "bytes": 198919073
+  },
+  "rules63": {
+    "checkpoint": {
+      "c": "9eb13b2897bbcdde6a7011f8c17488fd9a5a3bf4",
+      "tree": "91764b16b8921257f786b11fb1d8d9f159de57b2",
+      "inputs": [
+        [
+          "results/source_receipts/rules_refresh_round63_original_4f20805d.json",
+          1548,
+          "1184297dc6aede8d1753199d4cac56d9a445c3aa81bbaf7eb293510c788d491b"
+        ],
+        [
+          "results/source_receipts/rules_refresh_round63_artifact_4f20805d.json",
+          2299,
+          "9dad05ac3d7907798c9283b7f76e4e763abafe70e2180996b298d09bf3ae1843"
+        ]
+      ]
+    },
+    "artifact_path": "results/source_receipts/rules_refresh_round63_artifact_4f20805d.json",
+    "completed_job_id": 146032169943,
+    "completed_utc": {
+      "Rogerhu12/math-research-public": "2026-12-06T09:46:27.258871+00:00",
+      "Rogerhu12/math-research": "2026-12-06T09:46:30.196855+00:00"
+    }
+  },
+  "R64": {
+    "scheduled_utc": "10:04:00 UTC",
+    "prior_job_id": 146032169943,
+    "workflow_id": 47601112973,
+    "expected_attempt": 13,
+    "scheduled_cell": "g15:527"
+  },
+  "new_figure": {
+    "ref": "a45c31024485ae32d2aaeb3e3b8ecbf7f2fe4989",
+    "run": 47634156030,
+    "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/",
+    "record": {
+      "archive": {
+        "run_id": 47628505251,
+        "source_commit": "619a39a7a85f8d5353211b3bf17d5f34f06b9ed8",
+        "archive_id": 15978663391,
+        "archive_name": "q151-extension-47628505251-1-read-H080-measured-short-history-and-H060-actual-4131-source-archive",
+        "archive_bytes": 116600,
+        "archive_sha256": "2becb70946479718e446c9968e13974b89033d7a024567ded0d33ad60006794e"
+      },
+      "measured_record": [
+        "results/runs/47630955029/extension-1-publish-two-signed-grip-path-counts-loads-and-returns-from-256/output/H080_soft_sync_signed_path.json",
+        "ad13f625b7c40acbedaa08047d59a33425cfcb87b20e90022b841586f8249280"
+      ],
+      "rows": 145,
+      "control_step_deg": 5,
+      "first_index": 0,
+      "turn_index": 72,
+      "terminal_index": 144,
+      "case": "0.8 mm, compliant fingers, synchronous poles",
+      "shell_elastic_J": "membrane_J + bending_J",
+      "total_potential_J": "held-system total potential, including the finger springs",
+      "strains": "source quadrature absolute extrema in the middle, outer and inner layers",
+      "amplitude": "second-harmonic magnitude divided by its natural A magnitude",
+      "png_dpi": 120,
+      "new_equilibria": 0,
+      "new_source_integrations": 0,
+      "outputs": {
+        "H080_soft_sync_145_actual_held_controls.csv": {
+          "bytes": 46100,
+          "sha256": "0e2a21c19aa5a153b5c4ebac30f7b1ffbc6d5c4c219aa8f4f142a6464a8b432e"
+        },
+        "H080_soft_sync_145_actual_held_cycle.png": {
+          "bytes": 260120,
+          "sha256": "456e12e2487cbf67bf84f3d8efb0f55e189520a4d9824277bdd39f323f0221c4"
+        }
+      }
+    },
+    "metadata": {
+      "actual_held_cycle_figure.json": {
+        "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/actual_held_cycle_figure.json",
+        "bytes": 1512,
+        "sha256": "be7c0f22a10ec835c9af74e4e40e904c98a680318c472317d551f6f7865bdc42",
+        "git": "0bf99b51191477889cf5bdd418bdf03bdfae0b33"
+      },
+      "H080_soft_sync_145_actual_held_controls.csv": {
+        "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv",
+        "bytes": 46100,
+        "sha256": "0e2a21c19aa5a153b5c4ebac30f7b1ffbc6d5c4c219aa8f4f142a6464a8b432e",
+        "git": "21d79c1315c7b0cc0410b7c7dc1052f23b1f7198"
+      },
+      "H080_soft_sync_145_actual_held_cycle.png": {
+        "path": "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png",
+        "bytes": 260120,
+        "sha256": "456e12e2487cbf67bf84f3d8efb0f55e189520a4d9824277bdd39f323f0221c4",
+        "git": "0be5add1da42a2b0858cdfbb29f7e2f59dcc1b43"
+      }
+    },
+    "manifest": [
+      "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/run.json",
+      2299,
+      "019f3dbb9e91e0cfd2cb6cd5c8523e14d66da0699a5d5e800715a83c4e4ec70e",
+      "fc257a8ead12844448f470de4a27456891232880"
+    ],
+    "inputs": 145,
+    "exact_suffix": 126,
+    "source_hash": "93cee470165dd408ed1e3d94961c6d42ff3d612c358f0176b79a3e1ff24f971c"
+  },
+  "confirmed_full_table": "The 145-control CSV is validated against both the first 19 historical controls and the last 126 full-field compact rows. The PNG was validated by original receipt and Git metadata.",
+  "docs261": {
+    "c": "94961a2e7ff1516c5d10fd012f9c3853961f5c0e",
+    "tree": "d69d186e84bdcd0fa6d1e7449551411b4f2edf58",
+    "inputs": [
+      [
+        "REPORT.md",
+        98409,
+        "12c2b8f93d06d9e008927e027b4871bf84037f57db79f04e47ce9aeda77f8d16"
+      ],
+      [
+        "notes/global_4f20805d/GAPS.md",
+        67563,
+        "9a0e6851256649dee9a3f7f3a4579eafe3506621effb6a1ffafcce2be3b38597"
+      ],
+      [
+        "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+        30730,
+        "f04d29993dc18fc30efb1be28616cc7ee30ab9d323d86eb89fe371585c2aaaf7"
+      ]
+    ]
+  },
+  "docs262": {
+    "c": "71fa7d85c0449c935fb3109d0832a1dee21ba292",
+    "tree": "418c78117703b8c9038663106a27acdeccdc5919",
+    "inputs": [
+      [
+        "REPORT.md",
+        99153,
+        "7520252ccf00ecb5a61db1f227acb5ddae622bd6b825395cafa70fe90e00bbbd"
+      ],
+      [
+        "notes/held_and_free_shell_measurement_tables_4f20805d.md",
+        31422,
+        "df2cb68e6af5cd08b282ef73bceac23d41bf761bc7f555d9ec9053de1fc21bb5"
+      ]
+    ]
+  }
+}
