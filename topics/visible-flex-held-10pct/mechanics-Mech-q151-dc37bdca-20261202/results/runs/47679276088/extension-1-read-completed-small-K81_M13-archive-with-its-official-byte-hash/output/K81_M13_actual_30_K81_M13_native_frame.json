@@ -1,0 +1,15 @@
+{
+  "matrix": {
+    "member": "reference_matrices/9b1c61a31929abdbbff37a9726275e574ea2423140b1da00e2c0d8a8d4836732/index.json",
+    "sha256": "8e51c92173b69b79722b59db033d6df19db379690849ee98d2dddb9452230b9d",
+    "dimension": 6600,
+    "matrix_sha256": "2c2b764ce8e68eb148cb9771c4a36e34025143549a53b74a1387a291c749e596"
+  },
+  "coordinates": "reference_matrices/acf496f0067b5e4750d658becabed53d7973173c5019d39d6e0e7a57b49365ec/K81_M13_physical_coordinates.json",
+  "complete": true,
+  "D_sha256": "9903e623be83325ae6f8c5dd36a34f43b41837153477580215882c88f7fe01e3",
+  "L_sha256": "c1423e4f5931ece5fafd6da2923122d61e5add8b39710fe0b0594c2357d9976e",
+  "one_mm_radial_lift_sha256": "3cf74e5d203ab058ec71bc35bc2f5262c123e43ad17ade75c177bb470d2e2b92",
+  "coordinate_index_sha256": "4765777fcc38a34967326bb415f854aeb7700da4463bee214365a6a42c89af31",
+  "coordinate_npz_sha256": "873bda5bcd1e1ff094076a3ca644c437b8c2e280e24e1d6a59391e248a2788aa"
+}

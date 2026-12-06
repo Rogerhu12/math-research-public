@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "run_id": 47674805680,
+    "job_id": 146162049343,
+    "source_commit": "5d5187bbee108e53d94ad1af11b1c2f73f5e0ced",
+    "archive_id": 15998707636,
+    "archive_name": "q151-extension-47674805680-1-read-30-degree-K81-M13-actual-fold-and-original-natural-frame",
+    "archive_bytes": 16670,
+    "archive_sha256": "d590cc3a54a33c8e0b826fc6dfd3b98f4add719b8fbdd5934566fd047c57c466"
+  },
+  "members": {
+    "W1_native_material_capture/capture.json": [
+      1767,
+      "91c327aa6bab965fb73d6a4ce3e94b8e406290337b4ed7632e8784c9d45a4770"
+    ],
+    "actual_30_K81_M13_fold_and_measured_source_progress.json": [
+      2993,
+      "87bca2e613cee3e443878f6cb0adb74164f6cd8858d255f2b53296d0473184d6"
+    ],
+    "actual_30_K81_M13_native_frame.json": [
+      6480,
+      "25ab1ee6a4f9779a1cfb92c787d139639ce23a1fcf90e6f47ed4cbae4f32ec01"
+    ],
+    "initial_sections/G3.json": [
+      1516,
+      "9e310e1768a96ec3a3f09026dd36a4bc8e917b55411b472868cca4a17fd41498"
+    ],
+    "initial_sections/G5.json": [
+      1514,
+      "4b8526e95098caf23de51231c66c479b8465de3b1e85e8535f065c478279abf0"
+    ],
+    "measured_centers/G3.json": [
+      3736,
+      "0878a732616c18b95a76aefd9d61b1284e1f982e88e182b6904dc77253e9917f"
+    ],
+    "registered_blob_prefetch.json": [
+      20306,
+      "c38a96461e2d62d600358122b28dc0bbfc508b0f92b3533ca8ec2c9b3dc58b41"
+    ],
+    "registered_blob_prefetch_summary.json": [
+      801,
+      "f14d31a420ffd8ef08733ed1fbc74baa543c38a09febee0067a2769f1e6d003a"
+    ],
+    "source_cursors/points_center-G3-01_G3.json": [
+      2383,
+      "82a5d4cd7c519fd15ce585e334f9c4257c5347352451799e402554498d602cb1"
+    ],
+    "source_cursors/points_center-G5-01_G5.json": [
+      1495,
+      "bbf061cba8763dcca4a3821e4603f4aff556238e080ebd75da00514672c38ce5"
+    ],
+    "source_cursors/points_embedded_M11_fold_in_M13_G3.json": [
+      2152,
+      "842b422a3ec6780599618652e0b5c806952ed286ced34f7abe82a018cdf5a24f"
+    ],
+    "source_cursors/points_embedded_M11_fold_in_M13_G5.json": [
+      2070,
+      "950e33952116b228cc002cce1430a2163de30e967adacea68ed6aef42bdadc35"
+    ],
+    "source_cursors/points_original_interior_G5.json": [
+      345,
+      "114fb6c2fe565e5dd8b15de2fe4f68aad4a30779519c17e40b6ccfad9ea9dd0b"
+    ],
+    "trials/01.json": [
+      2392,
+      "bd566b95fdd4b1ebeff6c58fc0ed8ae6d2c33e16ccc1351a9245cde03ce777e3"
+    ]
+  },
+  "original_bytes": 16670,
+  "sha256": "d590cc3a54a33c8e0b826fc6dfd3b98f4add719b8fbdd5934566fd047c57c466"
+}
