@@ -15,11 +15,13 @@ def intervals(lo,hi,low,high):
     if not np.any(use):
         return [[lo,hi]] if lo<=hi else []
     # Floating-point necessary screen. Leave a small margin around a putative gap.
-    starts=np.maximum(lo,low[use]+1e-9);ends=np.minimum(hi,high[use]-1e-9)
-    ids=np.argsort(starts);starts=starts[ids];ends=ends[ids]
+    starts=low[use]+1e-9;ends=high[use]-1e-9
+    use=starts<ends
+    ids=np.argsort(starts[use]);starts=starts[use][ids];ends=ends[use][ids]
     envelopes=np.maximum.accumulate(ends)
-    left=np.r_[lo,envelopes];right=np.r_[starts,hi]
-    return np.column_stack((left[left+1e-10<right],right[left+1e-10<right])).tolist()
+    left=np.maximum(lo,np.r_[lo,envelopes]);right=np.minimum(hi,np.r_[starts,hi])
+    keep=left<=right
+    return np.column_stack((left[keep],right[keep])).tolist()
 
 class Slab:
     def __init__(self,data,t,rotation,step):
@@ -55,6 +57,7 @@ class Slab:
         lo=max(-2.33,self.dzlo-1e-8,float(np.max(-self.xyz[:,2]-q)))
         hi=min(2.33,self.dzhi+1e-8,float(np.min(-self.xyz[:,2]+q)))
         if lo>hi+1e-8:return []
+        hi=max(hi,lo)
         # A smaller forbidden projection excludes only heights invalid throughout the whole horizontal box.
         f=self.forbid
         xs=np.abs(f[:,0]+h[0])+ex
