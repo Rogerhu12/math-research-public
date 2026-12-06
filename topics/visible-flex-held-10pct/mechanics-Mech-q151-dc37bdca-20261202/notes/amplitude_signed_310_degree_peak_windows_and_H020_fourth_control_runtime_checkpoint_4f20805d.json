@@ -1,0 +1,118 @@
+{
+  "previous": {
+    "ref": "9cf2f19d2c9b13a0fd9987a3bb4f30a6acaf0554",
+    "path": "notes/amplitude_H010_eighth_and_45th_degree_adjacent_fields_runtime_checkpoint_4f20805d.json",
+    "sha256": "c0a742a8255f9333461f5dc45790593ae287fedcc84a9cd72698fa873458fb36"
+  },
+  "batch282": {
+    "source": "54eb91b43150048909e56580cd024906ce1f4a91",
+    "run": 47658027162,
+    "selected_amplitude_jobs": {
+      "H020_90_archive": 146108934827,
+      "H020_60_middle": 146108934844,
+      "H010_45_middle": 146108934883
+    }
+  },
+  "next_job_sources": {
+    "H080_return310_original_four_windows": {
+      "ref": "1f31a0ef1391cca12f8c01e23baacdc1dd56d86f",
+      "files": [
+        [
+          "scripts/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.py",
+          6392,
+          "88a7a548bff2ef153940d1ec65086e211cb5380d78d7873e48cb992861be0f71"
+        ],
+        [
+          "parameters/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d.json",
+          6528,
+          "47dfa46ea4aefb6d6fc0a4894b7b5e452afe8675cd120b5b8d733ce41ff5ca37"
+        ],
+        [
+          "parameters/contact_H080_fixed_sync_return310_half_radius_from_signed_four_peak_windows_4f20805d_job.json",
+          619,
+          "1dd0c5e00e2ec5ddb1036593a37141d350da4472488d7c01f07b22f2cd0b5d3e"
+        ]
+      ],
+      "original_3596_run": 47624028778,
+      "original_archive_id": 15987570927,
+      "verified_work_identity": "cb710538876cc1074cff69bae30a74f9180aaf73fcc831dc17828d1d9afb88ff",
+      "verified_natural_identity": "94b2d9c86fae6bcdd88b5e5d7f3c70e4061e8d4ce0c5cd9b65078d90e4896b97",
+      "physical_scope": "Same .8 mm, fixed synchronized return 310 degree field. Reuse four registered material windows and add three displacements at the measured narrower peak."
+    },
+    "H020_30_i4_middle": {
+      "ref": "5e7aa40483283fa36958fda49ae1cecd1c672326",
+      "files": [
+        [
+          "scripts/amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d.py",
+          5198,
+          "9d60bebeb2339c37f2425158457ea3edd50b949c0562ee9d95f99ad8fa366fd1"
+        ],
+        [
+          "parameters/amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d.json",
+          2981,
+          "f2b1f2bd3e03e17d40d44e87e70aa5bf1a6def95d0861d594e5816b579f69c54"
+        ],
+        [
+          "parameters/amplitude_H020_fixed30_fourth_control_in_its_original_intermediate_material_space_4f20805d_job.json",
+          575,
+          "f7294df5c3acd3f5e57bb2064ca1f96a224b21bd793599f506a17ff39a34ca2f"
+        ]
+      ],
+      "original_full_source_run": 47614250459,
+      "original_full_source_archive": 15982293890,
+      "fine_run": 47647018622,
+      "fine_archive": 15991458331,
+      "fine_publication": "cf160c30e353d98b733bd0b7f43ab1e6aafabf58",
+      "target_C_mm": 7.481185171624082,
+      "degree": 30,
+      "thickness_mm": 0.2,
+      "steps_3045": 22,
+      "unresolved_2985_to_3045": [
+        "membrane_J",
+        "quadrature_mid_abs"
+      ],
+      "intermediate_integration_steps_pending": true
+    }
+  },
+  "folds": {
+    "a30": {
+      "case": "a30-K81-M13-local-fold-from-both-actual-M11-critical-fields",
+      "producer_entry": [
+        "scripts/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.py",
+        "b26eaafe1c5064e18d0dbe2cbde523d414665a1581d588ff27f4f1b0201153cc"
+      ],
+      "producer_request": [
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d.json",
+        "2135da29e5aaf5592df7668d78ebd1bdf85c566fa1c54cb7cd0aaa51af3f24bc"
+      ],
+      "producer_job": [
+        "parameters/fold_a30_K81_M13_local_fold_from_its_two_measured_M11_source_fields_4f20805d_job.json",
+        "7958607234d8636f5c1a8791f10f0aafb09fe255f073327d17876709f8552585"
+      ],
+      "run_id": 47645286909,
+      "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0",
+      "retained_fold_reader": "cc3ceb284869c64cc079851b51e67639f2abee54f4d200a3668514f5655d551a"
+    },
+    "a90": {
+      "case": "a90-M13-second-wall-saddle-from-537-original-G5-blocks-and-measured-well",
+      "producer_entry": [
+        "scripts/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.py",
+        "7e57e344444c87c7c0229aaab632842c7f9f4c8a5535fcd6211d360a2d67e93d"
+      ],
+      "producer_request": [
+        "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d.json",
+        "3e1309c9d3469e3debfdd28738167f2039ec355767587471ea61bb6c448583ce"
+      ],
+      "producer_job": [
+        "parameters/fold_a90_M13_second_wall_saddle_from_its_measured_537_G5_source_blocks_4f20805d_job.json",
+        "6cb66d1f247e1f31c0e2de7e356b9bd6d5e1eb575777f48ea359ad1f59c40983"
+      ],
+      "run_id": 47645286909,
+      "source_commit": "95e346191c18c78c14e63389117584c3a8040fa0"
+    },
+    "readers": {
+      "a30": "98253e8bd8aa8f78d8e43604098c73f4fe8826311090e9edfa9501942942a559",
+      "a90": "678aab2492ccee30038171f2ca38fea65b2c9ae02dff3b1b93ac50dc434e812a"
+    }
+  }
+}
