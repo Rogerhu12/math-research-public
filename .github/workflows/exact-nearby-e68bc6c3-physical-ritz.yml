@@ -1,0 +1,80 @@
+name: True residuals of the selected physical material directions
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68bc6c3-physical-ritz.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  directions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 280
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      CACHE_RUN: '47685692130'
+      CACHE_FILE_SHA: '089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-*.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: r487-final-27cddce-86e3bde-47685692130
+          run-id: 47685692130
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-cache
+      - name: Select only the unresolved material directions
+        shell: bash
+        run: |
+          set -euo pipefail
+          check="$RUNNER_TEMP/directional-rule-check"
+          git clone --filter=blob:none --depth=1 --branch main --no-checkout "$(git remote get-url origin)" "$check"
+          git -C "$check" sparse-checkout init --no-cone
+          printf '%s\n' '/README.md' '/topics/visible-flex-exact-nearby/README.md' | git -C "$check" sparse-checkout set --no-cone --stdin
+          git -C "$check" checkout main
+          pull_rules() {
+            local old now
+            old=$(git -C "$check" rev-parse HEAD)
+            git -C "$check" pull --ff-only --no-stat || return 1
+            now=$(git -C "$check" rev-parse HEAD)
+            git -C "$check" diff --exit-code "$old" "$now" -- README.md topics/visible-flex-exact-nearby/README.md || return 1
+            cmp README.md "$check/README.md" && cmp topics/visible-flex-exact-nearby/README.md "$check/topics/visible-flex-exact-nearby/README.md" || return 1
+            echo "native main pull $now; both README files checked"
+          }
+          pull_rules
+          python -m pip install --disable-pip-version-check --quiet numpy scipy
+          taskout="$RUNNER_TEMP/physical-directions"
+          mkdir -p "$taskout"
+          notes=topics/visible-flex-exact-nearby/notes
+          calc_directions() {
+            python "$notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-manufactured.py" || return 1
+            node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R487-low-schur-select-directions.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" "$CACHE_FILE_SHA" "$taskout" || return 1
+            python "$notes/2026-12-06-e68bc6c3-R487-low-schur-select-directions.py" "$taskout" || return 1
+            python "$notes/2026-12-06-e68bc6c3-R487-low-schur-selected-cap-prices.py" "$taskout" || return 1
+            node --max-old-space-size=5600 "$notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-coefficients.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" "$CACHE_FILE_SHA" "$taskout" || return 1
+            python "$notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-residuals.py" "$taskout"
+          }
+          calc_directions &
+          calc=$!
+          (while sleep 2400; do if ! pull_rules; then kill "$calc" 2>/dev/null || true; exit 1; fi; done) &
+          watcher=$!
+          status=0
+          wait "$calc" || status=$?
+          kill "$watcher" 2>/dev/null || true
+          pull_rules
+          exit "$status"
