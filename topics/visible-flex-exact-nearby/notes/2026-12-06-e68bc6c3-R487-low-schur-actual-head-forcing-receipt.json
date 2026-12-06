@@ -1,0 +1,30 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "actualCurrentGridRun": 47676467939,
+  "prices": [
+    {
+      "m": 3,
+      "fullAngleFineMeshesAllowed": true,
+      "certifiedCommonLowMeshDensity": 1449,
+      "lowPanelStrongNorm": 254.56370073852278,
+      "radialCoercivity": 0.020595089897997083,
+      "mixedNorm": 0.05592387547524741,
+      "fullGaussRadialNorm": 8.11500055310411e-11,
+      "signedGaussFeedback": 4.5382228041335625e-12,
+      "extraFrozenKWIncludingBare": 6.383118722565642e-12,
+      "additionToSignedGaussAndPolarBound": 1.0921341526699204e-11
+    },
+    {
+      "m": 7,
+      "fullAngleFineMeshesAllowed": true,
+      "certifiedCommonLowMeshDensity": 1449,
+      "lowPanelStrongNorm": 443.02822452815195,
+      "radialCoercivity": 0.019734172574204036,
+      "mixedNorm": 0.09732492526684237,
+      "fullGaussRadialNorm": 8.469023227857132e-11,
+      "signedGaussFeedback": 8.242470527343442e-12,
+      "extraFrozenKWIncludingBare": 6.386224736920251e-12,
+      "additionToSignedGaussAndPolarBound": 1.4628695264263693e-11
+    }
+  ]
+}
