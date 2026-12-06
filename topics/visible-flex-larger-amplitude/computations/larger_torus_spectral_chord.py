@@ -21,7 +21,7 @@ def turn(a):
     return np.stack([-a[1],a[0],np.zeros_like(a[0])])
 
 class SpectralChord:
-    Cbound=3.6
+    Cbound=3.625
     ball=1.375
     offset=.275
     geometry_weight=30.
