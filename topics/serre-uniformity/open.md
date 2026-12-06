@@ -2,6 +2,8 @@
 
 ## 当前全局门与最新结论
 
+- **R2008：全部原曲线的二十七级迹与支撑幂界**：[R2008](results/R2008-original-level-twenty-seven-traces-and-support-discriminant-power-bound.md)：任意原 $p>37,J$，令 $U$ 为正 $j$ 赋值不被三除的素数积，$V$ 为负赋值不被二十七除的素数积，则 $p^2\le C(6D_2UV)^A$；$p\equiv1\bmod4$ 可改用原 $d$。真实三像为 $S_4/D_8$，异商用四循环，同商用迹正交补；未给真非零迹的固定 $X_{\rm ns}^+(27)$ 余支由 Faltings 支付，采用作者八个全 CM 点的完整计算则余支全空且常数有效。$p\equiv1\bmod3$ 时 $U=1$，二十七幂分母给变化 $d$ 幂下界。全部支撑仍属原曲线且可变化，不当绝对界。
+
 - **R2007：原负权四的二十七次层及六次普通类数排除**：[R2007](results/R2007-original-negative-weight-four-twenty-seven-layer-and-sextic-class-number-exclusion.md)：$p\equiv11\bmod24$、$3\nmid h(D)$ 时原中央零迫第二真圆分层有指定 $t=-2$ 的满二十七商；$e_3\ne0$ 时两层完整普通 $S$-三群恰为 $(C_9,-2),(C_{27},-2)$，并进一步迫 $\mathrm{Cl}(\mathbf Q(\sqrt[3]2,\sqrt{-p}))_3=C_3$。故在这些前提下，六次普通类数被九整除即原负中央非零。$p\equiv23\bmod24,e_2=0$ 给另一实际分量的二十七商。保留原整三处零、二处五位消失、普通类与倒置类的差别；没有把自动镜像三类当最高位条件，原正 Robert 项仍待。
 
 - **R2006：原模九迹、明确属二扭与九次幂类幂界**：[R2006](results/R2006-original-level-nine-traces-genus-two-twists-and-discriminant-power-bounds.md)：p1mod4的原同商支若不进Nns9，真实外矩阵的det₃正、trace₉非零给依原9分母缺口的有效小素界。进Nns9时固定K落明确d w²=7y⁶+12y⁵−36y⁴−10y³+84y²−72y+19的属二扭；固定t立方类另落属七曲线，故给变化d正幂下界。任意分母只要求新素指数被9整除的固定K族亦有限。原一般分母缺口仍在；精确两多项式恒等式源码已实跑。
