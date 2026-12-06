@@ -251,3 +251,14 @@ R1990全登记5e9de4b3401a5f13121c6a879d0ee9e223fd8620。继续原负权4模8与
 原二邻完整p线给素水平Jacobian的纯S₃标准类；两不同特化源经真实度四同源归同一短端格，独占Hecke读数保每个指定原χ。根号逐处全正，虚k的CM四次域由Nekovář同角色消群；另一支真两Spin中仅第二在p未歧，BSV只给严格核，Ribet平方自由端环及p进AST支付任意系数次数真Kummer定位。Mazur非Eisenstein整J[m]与行列式圆分矛盾付原H的ℓ挠为零，Pχ(1)=n/(1−χ)直接给真节点整Hecke理想，不丢同余分母。
 
 正文f66ccbdb95c090d5328022c5c2c367e392b48669。root亲读Mazur II9.7/14.2、BSV Ass1.3/ThB、Ribet6.2原扫描、Fuchs–Pham2.2及Tate7.2.2；height完整交核主稿。终端恢复后实际commit/pull --rebase/push，首次非快进即再次pull --rebase后推成，期间根/题README每次hash均未变；公开新头f66ccbdb95c090d5328022c5c2c367e392b48669。R1998全登记823ae3e1bd184112559ea44d38b9a08b7bec44f9，恢复记录1b427b3a774b209a245748bb5f1bfc9435dc005d。私库首次pull网络停滞已中断并退避重试，QUEUE不变。
+## 2026-12-06 — R2000：七 CM 域与 1728 原素数的次幂计数
+
+七个有理立方 CM 锚及全部真实二邻给两枚完整 p 线零圈，精确三标记 Φ(X,Y)=X³+Y³−X²Y²+495XY−54000。48 次根消元在固定 Q(ζ₄₈) 给 D₀，证明素数 2013265921 对七行各 46 个因子验证非零，整数证书已 exit0。对每个 q≡7mod12，极大 CM 序的规范三标记多项式 G_q 在 q 的两个非实 1728 标记恰一端碰撞：Deuring提升给存在，纯不可分度 q 及真全二挠排 ±iπ 给唯一侧。故 A_q=|N(G_q(12ζ)^48−G_q(12ζ²)^48)| 非零且 log(2A_q)≪q^(3/2)。扣尽这些整数的大素因子后，平方自由 k 重乘积的 Heath-Brown 二次大筛给原素数 O_ε(X^ε)，不限制原 J 的高度。
+
+root 逐字核两源稿 d2941c76e850a59713eb888e8bc0752055f0c639、962e00b9e18a65aa841d961381cc594f01af87a0 与证书4983c230d2eee7fea16d014020d2d3a159caeaa8；直接读 Deuring §9.2 Hilfssatz 原印259页及HB Th1 两平方自由变量条件。本条正文01fcaf23e884be72cabe9603416312496a3a36c5。本地已提交eb47896f，但实际pull因磁盘耗尽失败，随后执行器再次离线；由根规8允许的API续存正文和五项登记，不冒称本地已推成功。R1999全登记5fe513a8521a6c65d2c898300bb6cc77b564e143；其推送首次非快进即rebase重推成功，实际读规则头112d31ea9673021e286bb4364c4bbd96f08f0b3a、f12b02214b643b58b255bc77a189c54228ffb246，README无变。一般非零余类密度稿另核；次幂计数仍容许无限稀疏集合，主任务未完。
+
+22:16（UTC+8）API读头1acddea59150e61e5cde6c2de61b3c77f38dc586，根/题README仍原blob，私库QUEUE仍a335682226ea297e2384f9d712f60d01e6a0d739。公/私实际pull最后分别报No space left和tmp_pack写满；清理仅失败临时pack的指令尚未启动即transport disconnected。恢复后先清理本会话失败fetch临时文件，再实际两库pull；未推本地eb47896f须先与已保存API正文/登记核合，不能覆盖远端新稿。
+
+R2000登记途中main CAS409；立即实际pull --rebase重试仍502，API核d51beb1d7241491f9bf6b56887e2d9797bce53a8根/题规则无变后继续CAS，未强推。
+
+第二次main CAS409同样立即实际rebase仍502；f3adc7cef8b1fd16aa1f08eac024a4cf4f1f82d7根/题规则hash无变，续存余下日志与交接。
