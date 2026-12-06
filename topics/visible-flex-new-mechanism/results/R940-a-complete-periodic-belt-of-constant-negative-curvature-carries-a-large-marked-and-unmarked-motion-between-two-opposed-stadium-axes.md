@@ -53,7 +53,7 @@ The Gauss equation and the two Codazzi equations are precisely flatness of the f
 
 ## The normal radius, including the two edges
 
-For two material labels write \(\Delta s\) for their shorter arclength difference on the reference circle. If \(\Delta s\ge\pi\), the unit-reach short-chord comparison on the plane curve yields \(|\Delta\Gamma|\ge2\). This is also the contrapositive of the [reach chord-arc inequality of Boissonnat, Lieutier and Wintraecken](https://doi.org/10.1007/s00454-018-0045-y). The true chord on the developed belt thus exceeds \(2-2\eta>1.96\).
+For two material labels write \(\Delta s\) for their shorter arclength difference on the reference circle. If \(\Delta s\ge\pi\), the unit-reach short-chord comparison on the plane curve yields \(|\Delta\Gamma|\ge2\). This is also the contrapositive of the [reach chord-arc inequality of Boissonnat, Lieutier and Wintraecken](https://doi.org/10.1007/s41468-019-00029-8). The true chord on the developed belt thus exceeds \(2-2\eta>1.96\).
 
 For \(\Delta s\le\pi\), work first in the complete abstract metric \(dv^2+\cosh^2(dv)ds^2\) on the full cylinder. An intrinsic minimizing geodesic stays within \(-W\le v\le W\): an internal positive maximum or negative minimum beyond the endpoints is incompatible with \(v''=PP'(s')^2\). The radial exceptional case has affine \(v\). The straight path in the coordinate cover bounds the intrinsic distance by
 \[
