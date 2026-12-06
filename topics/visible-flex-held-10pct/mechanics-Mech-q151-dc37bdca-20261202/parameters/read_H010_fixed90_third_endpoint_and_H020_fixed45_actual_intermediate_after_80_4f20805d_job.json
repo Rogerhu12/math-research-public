@@ -1,0 +1,14 @@
+{
+  "name": "read-H010-90-control3-and-H020-45-full-intermediate-actual-material-responses",
+  "script": "read_H010_fixed90_third_endpoint_and_H020_fixed45_actual_intermediate_after_80_4f20805d.py",
+  "args": [
+    "--request",
+    "parameters/read_H010_fixed90_third_endpoint_and_H020_fixed45_actual_intermediate_after_80_4f20805d.json",
+    "--request-sha",
+    "b1fd9eb282a5b302039b2d9012b5148e9d6de240f357c84c2c1a9075286f6a0a",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

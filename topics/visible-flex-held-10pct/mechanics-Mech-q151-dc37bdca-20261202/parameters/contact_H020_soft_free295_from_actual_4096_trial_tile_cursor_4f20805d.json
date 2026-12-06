@@ -1,0 +1,30 @@
+{
+  "archive": {
+    "archive_id": 16002903015,
+    "archive_name": "q151-extension-47658027162-1-contact-H020-soft-free295-resume-signed-4096-trials-and-small-material-sums",
+    "archive_bytes": 146063,
+    "archive_sha256": "16934799de6aed080fca77fc90e32d3681078318f884952d9b787875364f319a",
+    "run_id": 47658027162,
+    "job_id": 146108934859,
+    "source_commit": "54eb91b43150048909e56580cd024906ce1f4a91"
+  },
+  "producer_job": [
+    "parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d_job.json",
+    "8095c10b056d5038c57afb7d00067bce89a2d346d311c57bdbf2c9e3ed23a053"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.py",
+    "2cf49d23e24fe5c0d64658bc743b2829e68998618f9d503880ae840d96c9fae3"
+  ],
+  "trial_registration": [
+    "parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
+    "e2beef4dc8a6142802fcb207fc0445297d867f71629705d4375f986047247f1c"
+  ],
+  "initial_projected_inf": 0.000020588997147388704,
+  "original_endpoint": "b9ae2507cf9e6aa3e2ba524f0e7dc238425d2294735f41eff312c3c7f333318d",
+  "initial_x_sha256": "e84b51e5f30e354681d183f62115d6cbf201ca6930e8d147659192644b6234cf",
+  "initial_d_sha256": "a52417ad20e8020d24a586845f3017ae21208a054f05c773686f5dcb3be4f25e",
+  "initial_material_gradient": "2d76b011f43a1eed64ed14ac9d887d472029c007e35434bdbb4bdaf142cecca2",
+  "operator": "fcd87cf300440cfc0a42c91b2ba347aa9cd1e704a96b1886c6cd6bca3423a08a",
+  "physical_worker_sha256": "2cf49d23e24fe5c0d64658bc743b2829e68998618f9d503880ae840d96c9fae3"
+}

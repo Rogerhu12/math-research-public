@@ -1,0 +1,28 @@
+{
+  "name": "contact-H080-fixed-free-real-75-candidate-and-80-degree-window",
+  "script": "contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py",
+  "args": [
+    "--registration",
+    "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
+    "--registration-sha256",
+    "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--through-index",
+    "144",
+    "--kernel-cache-mib",
+    "-1",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.json",
+    "--resume-sha256",
+    "c51e065d6850da2620b1fe25a37b0eb759d3f831aa8389b3ec8b1313d71b2906"
+  ]
+}
