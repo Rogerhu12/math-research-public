@@ -27,3 +27,43 @@ $$
 Subtracting $A_{NZ}A_{ZZ}^{-1}f_Z$ gives the stated reduced answer. The test norm on the nodal space here is its ordinary material $H^1$ norm, independent of basis and of the number of meridional and angular modes. The realized frozen KW multiplier has absolute value below $4.362\,10^{-14}$ and the frozen density is bounded by $42.218$. Substituting their product times $\sqrt{12}$ as a bound on both its $L^2$ and bare dual norms gives an additional reduced cost below $6.771\,10^{-12}$. No estimate of an unknown Green derivative enters this last fixed-source statement.
 
 [Real and complex annular coefficients](2026-12-06-e68bc6c3-R487-low-schur-bidirectional-operator-receipt.json) · [Continuous residual receipt](2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json) · [Full density in physical coordinates](2026-12-06-e68bc6c3-R497-complete-physical-forcing-norms.md) · [Physical norms receipt](2026-12-06-e68bc6c3-R497-complete-physical-forcing-receipt.json) · [Complete radial Schur](../results/R496-an-invertible-infinite-dimensional-radial-part-of-the-full-mixed-jacobi-operator.md) · [Directed scalar audit](2026-12-06-e68bc6c3-R487-low-schur-actual-reduced-forcing.mjs) · [Receipt](2026-12-06-e68bc6c3-R487-low-schur-actual-reduced-forcing-receipt.json)
+
+## Distant physical modes of the actual reduced sources
+
+Take the complete annular meridional elimination and the actual raw polar interfaces. The two separated tails of the **resulting** linearized rows have the following directed prices. Each one-loss norm adds one physical angular derivative to the high-frequency projection.
+
+| Source on the surviving nodal space | $j>2048$ in the energy dual | With one derivative | $j>4096$ in the energy dual | With one derivative |
+| --- | ---: | ---: | ---: | ---: |
+| Actual scalar residual, frozen KW and both polar forces | $<3.234\,10^{-15}$ | $<1.989\,10^{-11}$ | $<7.272\,10^{-21}$ | $<8.939\,10^{-17}$ |
+| Physical amplitude column, including the northern cap port | $<.000986764$ | $<6.067$ | $<2.225\,10^{-9}$ | $<.00002734$ |
+| Actual compact phase metric column | $<.000190762$ | $<1.173$ | $<4.300\,10^{-10}$ | $<.000005286$ |
+
+The table uses the full material annulus, physical modes $3j$, and the fine R496 radial grids. The large one-loss costs of the parametric columns at 2048 remain part of any cutoff decision.
+
+For a complex angular translate at width $s=.0062,.0064$ use R496's bounds on the coercivity of the full radial block and on the two mixed blocks. Write $a_z=cD_*$ and $M_B=(C_t^2+C_a^2+C_v^2)/c$ in that proof's notation. Then for any translated source $g_Z$,
+$$
+ \|A_{NZ} A_{ZZ}^{-1}g_Z\|_{(H^1)^*}
+ \le\sqrt{M_B/a_z}\,\|g_Z\|_{(\|\partial_\tau\cdot\|)^*}.
+$$
+Indeed the mixed block costs at most $(C_t^2+C_a^2+C_v^2)^{1/2}$ against the weighted radial derivative norm, the inverse in that norm costs $1/c$, and the conversion from the unweighted source norm costs $1/\sqrt{D_*}$. The two factors $\sqrt{M_B/a_z}$ are below $315.609,527.768$.
+
+For the actual scalar source improve the complex radial $L^2$ budget by the signed angular three-lines estimate on the *true residual*. Set $F_0(t)=\sup_\theta|F(t,\theta)|$ and $\delta=s/.017\le.4$. On either translate, $|F_s|\le F_0(t)^{1-\delta}F_*^\delta$ with $F_*=2.7927\,10^{-8}$. Thus
+$$
+ \|F_s\|_{L^2_{\tau,\theta}}\le
+   (F_*/F_{0,\max})^\delta
+   \sqrt{F_{0,\max}\int F_0},\qquad F_{0,\max}=1.885\,10^{-9}.
+$$
+Here $2(1-\delta)\ge1$ and the ratio raised to $\delta$ is below three. Using $w^2<2.966$ and $\Re W>.56890833$, the total volume force with its actual frozen KW component has translated $L^2$ norm below $2.854\,10^{-8}$. Its zero-nodal derivative-dual norm is at most $1/12000$ times this price.
+
+For each true physical parameter the earlier weak formula has coefficients $g=CW^{-1/2}$ against a radial derivative and $f_0$ against the value. A zero-nodal test has vanishing cut traces, so its derivative term can be integrated once more by parts. In the complex strip use
+$$
+ \|\partial_\tau g\|_2\le{\|C'\|_2\over\sqrt{W_l}}+
+ { \|C\|_\infty\sqrt{T_C}\over 2W_l^{3/2}}\,
+ \sup|W_\tau|,\qquad
+ |W_\tau|\le 2w(|P B_{ss}|+|A B_{s\theta}|),\quad W_l=.56890833 .
+$$
+The amplitude $C=c_1$ has support length below $2.126$. The true directed curvature-column receipt gives $\sup|c'_1|<7260$ and $\int|c'_1|<607$, so $\|c'_1\|_2<\sqrt{7260\cdot607}$. For the physical compact bump $C=h'$ both $C$ and $f_0$ are supported within length $1.435$, and $|h''|<203$. For the last bound put $y=(1-x^2)^{-1}$ in the prescribed support and use $e^{1-y}y^2|4y^2-12y+6|/.7173^2$ and $\sup_{y\ge1} y^k e^{1-y}=k^k e^{1-k}$. The earlier uniformly paid $|f_0|$ bounds $1427.391,880.740$ apply in this strip. Combining the derivative and value terms gives translated $Z$ derivative-dual norms below $.727344,.140611$ per unit input.
+
+For each scalar input the two opposite translates bound the projected correction by $\sqrt2 e^{-s(n+1)}$ times its translated norm. Add the bare row at the wider width $.017$. In the zeroth-order part its dual norm saves the high-frequency Poincaré factor $1/[3(n+1)]$. The genuine polar contributions are unchanged by radial elimination. Their complete material Wiener bounds from the two actual raw ports cost the additional factor $1.01^{-(n+1)}$. At both cuts the weighted functions $(1+3j)e^{-s j}$ decrease over the stated tails. These steps give the one-loss bounds in the table.
+
+[Directed calculation](2026-12-06-e68bc6c3-R487-low-schur-reduced-forcing-tail.mjs) · [Short receipt](2026-12-06-e68bc6c3-R487-low-schur-reduced-forcing-tail-receipt.json) · [Weak metric columns](2026-12-06-e68bc6c3-R487-low-schur-weak-material-borders.md) · [Genuine raw polar ports](2026-12-06-e68bc6c3-R487-low-schur-complete-raw-polar-ports.md) · [Complex radial and mixed blocks](2026-12-06-e68bc6c3-R487-low-schur-complete-eliminated-angular-decay-receipt.json) · [Physical curvature derivative](2026-12-06-e68bc6c3-R487-low-schur-physical-curvature-column-receipt.json)

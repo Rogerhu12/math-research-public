@@ -1,0 +1,76 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "physicalPolarRun": 47668527864,
+  "physicalPolarReceipt": "bba98503516c2fab8e8337e71c45f4a1df6d7378",
+  "actualForcingCommit": "9d0f00bf35859cd8843ff575f71bc7e3229a5881",
+  "prices": [
+    {
+      "n": 2048,
+      "strip": ".0062",
+      "source": {
+        "translatedL2": 2.853757986432449e-8,
+        "translatedRadialDual": 2.3781316553603746e-12,
+        "inverseCross": 315.6086305110007,
+        "bare": 1.14630148675621e-25,
+        "truePolar": 7.302041037726355e-18,
+        "fromMeridionalElimination": 3.2263354735514852e-15,
+        "total": 3.2336375147038414e-15,
+        "oneLoss": 1.988040344039922e-11
+      },
+      "physicalColumns": [
+        {
+          "name": "physicalAmplitude",
+          "radialTranslatedDual": 0.7273431140692529,
+          "bare": 2.7861399836401555e-14,
+          "truePolar": 1.560761713079027e-14,
+          "fromMeridionalElimination": 0.0009867632370460292,
+          "total": 0.000986763237089498,
+          "oneLoss": 6.066620381626235
+        },
+        {
+          "name": "physicalPhase",
+          "radialTranslatedDual": 0.14061004014363895,
+          "bare": 8.549884874719145e-15,
+          "truePolar": 1e-34,
+          "fromMeridionalElimination": 0.00019076116304594384,
+          "total": 0.00019076116305449372,
+          "oneLoss": 1.1727996304590274
+        }
+      ]
+    },
+    {
+      "n": 4096,
+      "strip": ".0064",
+      "source": {
+        "translatedL2": 2.853757986432449e-8,
+        "translatedRadialDual": 2.3781316553603746e-12,
+        "inverseCross": 527.7674310493144,
+        "bare": 1.0000293873587705e-34,
+        "truePolar": 1.0310287288160888e-26,
+        "fromMeridionalElimination": 7.271846898105857e-21,
+        "total": 7.271857208393045e-21,
+        "oneLoss": 8.938566880556609e-17
+      },
+      "physicalColumns": [
+        {
+          "name": "physicalAmplitude",
+          "radialTranslatedDual": 0.7273431140692529,
+          "bare": 2.0794713226738496e-29,
+          "truePolar": 2.2037539108669306e-23,
+          "fromMeridionalElimination": 2.2240685270646135e-9,
+          "total": 2.2240685270646355e-9,
+          "oneLoss": 0.000027338250334678498
+        },
+        {
+          "name": "physicalPhase",
+          "radialTranslatedDual": 0.14061004014363895,
+          "bare": 6.411410288396156e-30,
+          "truePolar": 1e-34,
+          "fromMeridionalElimination": 4.299571396547015e-10,
+          "total": 4.299571396547015e-10,
+          "oneLoss": 0.000005285033160635591
+        }
+      ]
+    }
+  ]
+}
