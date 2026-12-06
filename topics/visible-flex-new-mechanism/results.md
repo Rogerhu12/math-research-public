@@ -165,3 +165,7 @@
 - [A separating side collar cannot close under the required reach](results/R940-a-shortening-separating-collar-cannot-be-closed-between-two-distant-hard-pieces-under-the-required-normal-radius.md). The first actual radius .4721/tilt .8 fails a general Jacobi and injectivity-radius argument, without assuming an S1-invariant metric. The four larger certified collars are different inputs and remain open.
 
 - [The actual changed lower roll repairs the tilted core gap but fails its new circular fan](notes/2026-12-06-a-new-physical-lower-roll-opens-the-two-tilted-core-height-gaps-but-the-new-lower-normal-fans-still-exceed-the-radius-budget.md). Run47653987656: both new complete free-piece fields have height gap >.0122; the true lower fans have positive curvature 2.34417/2.35960, exceeding 1/.4651. No old quarter, full-ball pass or common metric is substituted.
+
+- [Directed spatial witness coordinates through the nineteenth stage](results/R940-directed-implicit-midpoint-roots-enclose-the-moving-material-witnesses-at-the-nineteenth-physical-stage.md)
+- [Forty original middle controls with six actual material layouts](results/R940-forty-original-middle-spindle-controls-improve-the-opposed-ball-pair-and-the-latest-material-metric-on-the-same-six-layout-geometry.md)
+- [Changing the true initial and terminal images and measuring the two controlling positive-time tensors](results/R940-changing-the-actual-initial-and-terminal-spindle-improves-their-registered-metrics-and-reveals-an-independent-positive-time-pair-discrepancy.md)
