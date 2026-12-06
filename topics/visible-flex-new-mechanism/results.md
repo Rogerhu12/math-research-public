@@ -1,5 +1,7 @@
 # results：最近结论与完整历史索引
 
+- [下法扇所有方向对整个下实心核的有理证明](results/R940-all-exterior-normal-directions-of-the-raised-lower-fan-clear-the-entire-lower-core.md)：27 个二分格、14 叶、0 余。另[上 Enneper 硬面对上下两个实心核全部外球](results/R940-all-opposite-half-radius-balls-on-the-complete-Enneper-hard-disk-are-separated-by-399-exact-simplex-coefficients.md)由 399 个整数系数和有界平面域的开球截集连通性得证。其余未付的边法扇、闭合与共度量另计。
+
 - [整raised core的内部高度次序与floor/curtain对全core的外球](results/R940-the-entire-raised-core-is-vertically-ordered-and-its-floor-and-curtain-have-global-exterior-ball-certificates.md)：628/1504个严叶分别全过，内部高差>.05016009；原凸corridor与径向外移把下体跨球也解析闭。剩余法向/共同g另付。
 - [整个Enneper硬盘的异足反号半径1/2球，399个精确整数系数全证](results/R940-all-opposite-half-radius-balls-on-the-complete-Enneper-hard-disk-are-separated-by-399-exact-simplex-coefficients.md)：域|z|²≤.751含现qcover，35+364个simplex系数全非负。缩球给真实R/r上core的全自身面外球，不由普通法条直接偷推。
 
