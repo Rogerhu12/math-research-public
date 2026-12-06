@@ -357,7 +357,43 @@
         "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
         "speedCalls": 48300032
       }
+    },
+    {
+      "stage": "full angular polynomial observation on final physical refit",
+      "degree": 96,
+      "nodes": 7232,
+      "eta": 0.000004061398403453756,
+      "lambdaMetric": 6.581255954053919e-7,
+      "lambdaKW": -4.361545677185582e-14,
+      "full": {
+        "status": "floating complete angular-polynomial formula at sampled radial positions",
+        "count": 36467,
+        "angles": 401,
+        "radial": 4,
+        "maxF": 1.5628118611329842e-9,
+        "minW": 0.6514646183598798,
+        "maxBtt": -0.4636165097523517,
+        "maxShape": 4.910918597601975,
+        "integral": 3.5309391229442796e-10,
+        "peak": {
+          "i": 3923,
+          "t": 0.5,
+          "w": 1.6035610694183224,
+          "k": 0.03264963498242802,
+          "sampledF": 1.5627815222463148e-9,
+          "angularInterpolationFee": 3.0338886669462767e-14
+        }
+      },
+      "balance": {
+        "interval": [
+          5.05,
+          6
+        ],
+        "accelerationCosineNormBound": 2.0193150856058615e-13,
+        "endpointValueError": 2.5849394142282115e-26,
+        "endpointDerivativeError": 6.776263578034403e-21
+      }
     }
   ],
-  "seconds": 2054.693
+  "seconds": 2204.027
 }
