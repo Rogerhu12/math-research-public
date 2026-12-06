@@ -22,8 +22,11 @@ def run(a):
     # The measured K32/K36 producer checks loaded_sources before invoking this material callback.
     # Its physics modules and both source operators are now bound to the signed original checkout.
     frozen_replay=replay+'\n'+'\n'.join('    '+line for line in (import_windows,import_recovery,restore))
+    from types import FunctionType
+    step=original.next_space
+    rebound=FunctionType(step.__code__,dict(step.__globals__,HERE=HERE),step.__name__,step.__defaults__,step.__closure__)
     execute=original.translated(original.run,'quarter_radius_after_geometry_freeze',[
-        (import_windows+'\n',''),(import_recovery+'\n',''),(restore+'\n',''),(replay,frozen_replay)],HERE=HERE)
+        (import_windows+'\n',''),(import_recovery+'\n',''),(restore+'\n',''),(replay,frozen_replay)],HERE=HERE,next_space=rebound)
     return execute(a)
 
 

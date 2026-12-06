@@ -1,5 +1,5 @@
 {
-  "name": "contact-H080-fixed-free50-quarter-radius-and-independent-sources-after-physical-freeze",
+  "name": "contact-H080-fixed-free50-quarter-radius-after-source-freeze",
   "script": "contact_H080_fixed_free50_quarter_radius_sources_after_freezing_the_actual_shell_4f20805d.py",
   "args": [
     "--plan",
