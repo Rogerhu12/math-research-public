@@ -1,0 +1,128 @@
+{
+  "schema": "q151-three-complete-145-point-loading-step-and-return-comparisons-v1",
+  "numerical_readback": {
+    "run_id": 47595795869,
+    "job_id": 145912396725,
+    "source_commit": "21ad5683033cfd43cb4c96b04638e0ec59269276",
+    "publication": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+    "archive_id": 15965685189,
+    "archive_bytes": 228026,
+    "archive_sha256": "00c69472a8cfe8a2df4912112fe2138fd5869dc98eed1d40ad6d530da0956878"
+  },
+  "sources": {
+    "H020_status": {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/actual_fine_history.json",
+      "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+      "bytes": 9573,
+      "sha256": "ce896cd2606a06db1b4d3d54127cc43a4bfff26102afc645c97096f9bf982685"
+    },
+    "H020_fine": {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H020/original_phase_history.csv",
+      "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+      "bytes": 48430,
+      "sha256": "c4da974b91f4cf31f58232997485202623674514f4d18484076642129c1d2847",
+      "format": "csv"
+    },
+    "H020_coarse": {
+      "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H020/originals/phase_history.csv",
+      "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+      "bytes": 24248,
+      "sha256": "467547ca42d2a4a5bd7a0c16cf08148fcbe7b9eba4c81116a523ad6618fdf1e6",
+      "format": "csv"
+    },
+    "H040_status": {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H040/actual_fine_history.json",
+      "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+      "bytes": 9569,
+      "sha256": "5493894bdf89543bcb5490b17f5fbab9f8f8cd0482cf90eaf01eed124ef1e6e4"
+    },
+    "H040_fine": {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/H040/original_phase_history.csv",
+      "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+      "bytes": 48248,
+      "sha256": "f0480ac76756ea5bcf6f9ce1ebab2a4d1ba4c7f4ce4d90cb710eb22e88f5af87",
+      "format": "csv"
+    },
+    "H040_coarse": {
+      "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H040/originals/phase_history.csv",
+      "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+      "bytes": 24176,
+      "sha256": "581f34f133c6d5a6777aad6be948643a630f00cc309bf27c53f185ae6db9fcb0",
+      "format": "csv"
+    },
+    "D150_status": {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/D150/actual_fine_history.json",
+      "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+      "bytes": 12291,
+      "sha256": "c6b62d1a3f5d1518c927ef5e6129a2db198f42e03150477202e01b2c1b643e3b"
+    },
+    "D150_fine": {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/D150/original_phase_history.csv",
+      "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+      "bytes": 47692,
+      "sha256": "6e2b43e7915818d3321a6caa23b91d1a2ebc28c4d592efed937a472cf4f51005",
+      "format": "csv"
+    },
+    "D150_coarse": {
+      "path": "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/D060/originals/phase_history.csv",
+      "ref": "3ce7416fa131facf6d77cd252d140296d3283c45",
+      "bytes": 23939,
+      "sha256": "3b401b384825f3fbce1e706fc9df041762974bdb02ca6948c8804362ce20eb0b",
+      "format": "csv"
+    },
+    "manifest": {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/run.json",
+      "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+      "bytes": 4002,
+      "sha256": "f06a4a88df8829f505e0b63a44def3cda0594b750037eeb5ce8e11b4ac239aad"
+    },
+    "combined": {
+      "path": "results/runs/47595795869/extension-1-H020-H040-D150-actual-fine-history-tables-from-own-material-fields/output/actual_three_fine_histories.json",
+      "ref": "64b03542ac9baa674d6dff4a6c4adb30e81ecd6d",
+      "bytes": 2493,
+      "sha256": "0ee401dd2d57247ff19c308f5f881a6ab95dc9482ce19b79ffad890ae74ced9a"
+    },
+    "request": {
+      "path": "parameters/read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.json",
+      "ref": "cfa67c3c44b1ce18d9b6d8854ee1b225e6e7fffd",
+      "bytes": 4890,
+      "sha256": "225a9ee5f1d8d4a431d5a2b58482c7b0d5ee98cb3f3a55ae943ac20f0909bfa6"
+    },
+    "H020_coarse_inventory": {
+      "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H020/coarse_history_inventory.json",
+      "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+      "bytes": 3449,
+      "sha256": "b6d5061b8cf8317c3f3c90f33d6c48bca1ac69eb6f1fc8db9b4ae88f01741da0"
+    },
+    "H020_references": {
+      "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H020/own_natural_reference_inventory.json",
+      "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+      "bytes": 8060,
+      "sha256": "bde9cd41f5058ca311a90dd4637eac4d02d6a9b27f841a8fa39ae1ede7e8eb6e"
+    },
+    "H040_coarse_inventory": {
+      "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H040/coarse_history_inventory.json",
+      "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+      "bytes": 3466,
+      "sha256": "a9dc70bc8421501c359c17b0518992820cd3b9dbead762c5a417f20e9bd05139"
+    },
+    "H040_references": {
+      "path": "results/runs/47561527976/extension-1-read-H020-H040-D150-own-73-point-originals-for-fine-controls/output/H040/own_natural_reference_inventory.json",
+      "ref": "10a275a1acb2f4e23d5bb6179789baebc9bc2c4a",
+      "bytes": 8060,
+      "sha256": "631274aad6dfbefc58243b6470ea79718a353b72ba280d45338dae67fc8fa3d7"
+    },
+    "D150_coarse_inventory": {
+      "path": "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/D060/coarse_history_inventory.json",
+      "ref": "3ce7416fa131facf6d77cd252d140296d3283c45",
+      "bytes": 3447,
+      "sha256": "65a79f7b2416c872bcde54d3bd563997ddee230466b8bd0cba0827f49f4469a5"
+    },
+    "D150_references": {
+      "path": "results/runs/47565662588/extension-1-read-D150-own-73-point-archive-with-recorded-diameter-reference-labels/output/D060/own_natural_reference_inventory.json",
+      "ref": "3ce7416fa131facf6d77cd252d140296d3283c45",
+      "bytes": 8059,
+      "sha256": "3eb5c0faf7800b0039434001abe8c467fa2435896668aadc82dbd7353f891b3b"
+    }
+  }
+}

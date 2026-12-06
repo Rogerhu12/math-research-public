@@ -1,66 +1,64 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "236: replay the original affine 60-degree endpoint frame, read the original H080 refined-angle stop and H060 released spectrum, read the three completed own-material fine phase archives, and probe immutable original public Git blobs. Run independently of batch235's four real grip continuations.",
+  "purpose": "237: continue two original Q0 controls: the measured H080 soft synchronous 70-to-90-degree branch at 2.5 degrees, and the original H080 free-end 270-degree 8192-source cursor. Preserve all accepted original fields and source identities. Publish six completed free-phase histories, measured neighboring walls and release resolution separately.",
   "jobs": [
     {
+      "name": "contact-H080-soft-sync-from-true70-to90-eight-fine-controls",
+      "script": "contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d.py",
       "args": [
+        "--registration",
+        "{task}/parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "--registration-sha256",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.json",
-        "--request-sha",
-        "b8644bd78fa8024e1bda3da2423382e1a954d3e6cf54e2d55977ad9b996a8232",
+        "--through-index",
+        "144",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "265"
-      ],
-      "name": "a60-M11-endpoint-work-with-original-affine-rows-and-true-source-replay",
-      "script": "fold_a60_M11_endpoint_work_with_measured_affine_frame_replay_4f20805d.py"
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_sync_206_actual_first_return_4f20805d.json",
+        "--resume-sha256",
+        "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+        "--segment",
+        "{task}/parameters/contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d.json",
+        "--segment-sha256",
+        "8f93d1f7f5b75bf5787d11cc01a6595e3062ba8f3a0aa10a8eeb3ea8c667e452"
+      ]
     },
     {
-      "name": "read-H080-fine-angle-stop-and-H060-actual-polar-spectrum",
-      "script": "read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_original_refined_angle_stop_and_H060_completed_polar_spectrum_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_270_pressure36_and_twelve_phase_4f20805d.json",
         "--plan-sha256",
-        "09ff83b817bbe057a566a70522a722aa43f91c0b86cd4be63e011f765e744367",
+        "b65dd125fb7627e75aa0b9133e0341da746dc86ccf82894df4ee4c9e48c81ecb",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H020-H040-D150-actual-fine-history-tables-from-own-material-fields",
-      "script": "read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H020_H040_D150_actual_fine_histories_from_their_own_fields_4f20805d.json",
-        "--plan-sha",
-        "225a9ee5f1d8d4a431d5a2b58482c7b0d5ee98cb3f3a55ae943ac20f0909bfa6",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "probe-exact-registered-public-Git-blobs-without-donor-trees",
-      "script": "probe_registered_git_blob_transport_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/probe_registered_git_blob_transport_4f20805d.json",
-        "--sha256",
-        "b3715efcbea94b79c3da28069df6898c8cd37f351b592708a045f0de42f5886d",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
+        "{out}",
+        "--kernel-cache-mib",
+        "14000",
+        "--tile-rings",
+        "2",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_free_3011_8192_from_actual_first_scalar_checkpoint_4f20805d.json",
+        "--resume-sha256",
+        "ce1d13e53f2355f48fea5256a37b3a9ff6791aac74504c95ec680f552b0a5637"
+      ],
+      "name": "contact-H080-soft-free270-from-actual-8192-source-tile-checkpoint",
+      "script": "contact_H080_soft_free_3011_actual_4096_upper_source_cursor_4f20805d.py"
     }
   ]
 }

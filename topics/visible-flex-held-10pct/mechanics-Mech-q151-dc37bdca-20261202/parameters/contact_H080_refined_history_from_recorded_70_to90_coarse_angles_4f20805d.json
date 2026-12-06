@@ -1,0 +1,79 @@
+{
+  "schema": "q151-H080-ordered-local-held-angle-refinement-v1",
+  "original_request": "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+  "original_206_resume": "bfb4f36bce0676c6945c9fb1c3f99634f0d7fbe98868b08a7f4e1ff6983b099a",
+  "coarse_formal": [
+    "results/contact_H080_soft_sync_206_accepted_first_return_prefix_4f20805d.json",
+    "6b0c6cb70b13bea6e10c240ae41d0bdc03ef67a2241c62eba9b9d43b730bb0f3"
+  ],
+  "root70": {
+    "x": "3d499a73a6e0fdcb65a1794607453d67696f859f53c4d90d0fda6ca147b1f899",
+    "d": "c398cefaac807e74da680289f1796817f9d310d38b59ae553b3f8791371775df",
+    "endpoint": "path_objects/ca730aaf4509723d6f727d0f9495103fd2acf49a71f058beeb2f292907b68727.npz"
+  },
+  "degrees": [
+    72.5,
+    75,
+    77.5,
+    80,
+    82.5,
+    85,
+    87.5,
+    90
+  ],
+  "operators": {
+    "contact_H080_soft_sync_actual70_to90_step2p5_4f20805d.py": "71c0a6b83f1aa9e4fa6f96206d8fa5fb0d33cddf6955982c673d883825d658fc",
+    "contact_H040_fixed_free_H080_soft_sync_639_measured_search_first_return_4f20805d.py": "18a484e73b41ff00d60da960733e010dce0394c464f250d43b832000fc127c9e",
+    "contact_H080_actual_path_resume_original_band_values_4f20805d.py": "9391d90e08a044cd91524e0f0de7f40996cce987303284e17b8059e08bbc0dc1",
+    "contact_H080_compliant_natural_A_first_return_4f20805d.py": "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058",
+    "contact_639_chronological_chord_and_halfturn_4f20805d.py": "0103ea71ddfa5fe64203ed480f4fa98e0b86305c3b91620d1f9e5749bbad4ada",
+    "contact_held_source_event_continuation_4f20805d.py": "f27992ce87a62ccca5d6ce10d877414f0ec427cd8ce5279f183954881a0a3b2a",
+    "contact_source_predict_correct_4f20805d.py": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+    "contact_previous_G5_early_trial_and_independent_material_4f20805d.py": "62e68d096df8c4e59c98158d45c852d9b0a5baddf5869cacd78fcdb45ff2f8ab",
+    "contact_639_same_control_measured_material_secant_4f20805d.py": "45c3621fd2bc61aca650193c3fc1ddf60fbea254b0ce4baf4fb0ee6f990ee8ed",
+    "contact_H080_refined_history_from_recorded_70_to90_coarse_angles_4f20805d.py": "2af3bab9b8e28ccaad8458e05481b4f85b690fe455404e32fbf8fc8412f329a2",
+    "contact_639_original_gap_armijo_contact_energy_bound_4f20805d.py": "b9e65f32668fc230c28feee075b7b281feddc33a57c9e72e91829b4e9e2f8e5d",
+    "contact_639_current_contact_on_chronological_chord_4f20805d.py": "487550966bb4545acab75bf66a6283978c48946ed78a4150eff86ac8509c4317",
+    "contact_H080_compliant_current_path_Newton_4f20805d.py": "b140545f5f08e107d1dc86d33141934d4b41bbf98649c0c2b89f1a18ba55445e"
+  },
+  "comparison": {
+    "common_angles_deg": [
+      75,
+      80,
+      85,
+      90
+    ],
+    "fine_primary": "Begin each genuine refined equilibrium at the previous actual refined field, with zero traversal replay of the original 70-degree root.",
+    "peak": "actual per-finger force, upper/lower and total moments, six signed strain extrema and amplitude; independent rule and faces at the shared angles",
+    "spectrum": "only observed open/closed finger changes during the path, then one full deformed spectrum at the sampled end of its largest measured amplitude drop",
+    "coarse_fallback": "same physical angle plus a true negative directional derivative and actual descent from the individually accepted refined predecessor; any selected alternate is exposed as a restart and stops the connected comparison"
+  },
+  "previous_segment": "e876fc0f3e0b2f92b66602dbe8807b142e4d804898a33ec2b7c67c5424552642",
+  "original_stop": {
+    "publication": "2bf28010e8c3592945735784252bd48d301e41d8",
+    "path": "results/runs/47595795869/extension-1-read-H080-fine-angle-stop-and-H060-actual-polar-spectrum/output/H8_fine.json",
+    "bytes": 5953,
+    "sha256": "b911caeee7d90c32cfb8c36a14569f5aa6b40c14c6252dbc4b4013c00ade8805"
+  },
+  "coarse_source_degrees": [
+    0,
+    5,
+    10,
+    14.999999999999998,
+    20,
+    25,
+    29.999999999999996,
+    35,
+    40,
+    45,
+    50,
+    55,
+    59.99999999999999,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90
+  ]
+}

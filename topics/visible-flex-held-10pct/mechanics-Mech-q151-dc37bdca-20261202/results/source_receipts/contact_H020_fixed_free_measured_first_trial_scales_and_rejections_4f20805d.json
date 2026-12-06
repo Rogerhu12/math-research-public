@@ -1,0 +1,399 @@
+{
+  "schema": "q151-measured-ordinary-contact-search-v1",
+  "run_id": 47565662588,
+  "case": "contact-H020-fixed-free-from-9-archived-actual-states-to-first-return",
+  "controls": [
+    {
+      "index": 10,
+      "angle_deg": 50,
+      "operator": "e7ff1dc1563adf808fa2c58d67296df3708abead572adbf6ffe3022ba89765cb",
+      "predecessor": "path_objects/3a85b7abac7d90214a7af78694f59e8b980ca681f50236165c839905d4335ddf.npz",
+      "endpoint": "path_objects/c757a3b12738b741b5aa7aa126953699971bb19786d6802e2eaac2bc2ebb95d1.npz",
+      "parent_seed": {
+        "x": "ba3efd0ae9a80b83141077ddf1a83a63306aa6d79c6506d90818a2a20726d614",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "G3_total_J": 3.8318377697104897,
+        "G3_shell_J": 0.0018752752734990537,
+        "contact_J": 3.8299624944369905,
+        "finger_N": [
+          6221.689488011735,
+          6221.689488011816
+        ],
+        "G5_total_J": 3.8318377697113086
+      },
+      "chord": {
+        "proposal": "measured secant at the next hand angle",
+        "older_directional_components_Nmm": [
+          -52773.08821838542,
+          0
+        ],
+        "current_directional_components_Nmm": [
+          -13210.59173244744,
+          0
+        ],
+        "actual_G5_trials": [
+          {
+            "accepted": true,
+            "potential_J": 0.877155241598553,
+            "projected_inf": 18041.016064758038,
+            "scale": 0.333917040274316
+          }
+        ]
+      },
+      "original_gradient_first": {
+        "trial_evaluations": 8,
+        "accepted_steps": 4,
+        "final_J": 0.03406736715546955,
+        "final_gradient_inf": 434.6588702899886
+      },
+      "first_material_direction": {
+        "source": "current_low_rule_material_search",
+        "linearization_x": "19ce1c7f9f5a6c138575f3ebc453c1f54eb45efc23aa9f6a7a90b897c7980837",
+        "slope_Nmm": -60.33744426138551,
+        "trials": [
+          {
+            "alpha": 1,
+            "accepted": false,
+            "total_J": 0.2585862202972123,
+            "projected_inf": 7980.201905767257,
+            "Armijo_limit_J": 0.03406133341104341,
+            "contact_and_spring_J": null
+          },
+          {
+            "alpha": 0.5,
+            "accepted": true,
+            "total_J": 0.02665670738896769,
+            "projected_inf": 1005.0648672813384,
+            "Armijo_limit_J": 0.03406435028325648,
+            "contact_and_spring_J": null
+          }
+        ]
+      },
+      "final": {
+        "G5_total_J": 0.002469771368769448,
+        "G5_shell_J": 0.0024680014912609872,
+        "contact_J": 0.0000017698775084609394,
+        "projected_inf": 6.788031167454322e-7
+      },
+      "G5_wall_time": {
+        "gradient": {
+          "completed_calls": 48,
+          "completed_seconds": 1876.729740080999,
+          "interrupted_calls": 0,
+          "interrupted_seconds": 0,
+          "source_traversals_started": 48,
+          "cache_hits": 0
+        },
+        "tangent": {
+          "completed_calls": 6,
+          "completed_seconds": 1019.4663650910006,
+          "interrupted_calls": 0,
+          "interrupted_seconds": 0,
+          "source_traversals_started": 0,
+          "cache_hits": 0
+        }
+      }
+    },
+    {
+      "index": 11,
+      "angle_deg": 55,
+      "operator": "c11fb18db8f1aa43687b7891ab061213a25470efd72d629f2218903f64b83d12",
+      "predecessor": "path_objects/c757a3b12738b741b5aa7aa126953699971bb19786d6802e2eaac2bc2ebb95d1.npz",
+      "endpoint": "path_objects/db775341b2bd4f3223cc91c7ca0ae4628de9cb199997d88e578b0ebe3a64e674.npz",
+      "parent_seed": {
+        "x": "5795386f62f17eddb42dbd08419d04c63bedb2dd725c1934653bc8842f2febbb",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "G3_total_J": 3.695554325763035,
+        "G3_shell_J": 0.002468001490204372,
+        "contact_J": 3.693086324272831,
+        "finger_N": [
+          6077.585864577442,
+          6077.585864577495
+        ],
+        "G5_total_J": 3.695554325764092
+      },
+      "chord": {
+        "proposal": "measured secant at the next hand angle",
+        "older_directional_components_Nmm": [
+          -56478.79981764548,
+          0
+        ],
+        "current_directional_components_Nmm": [
+          -13529.314450905047,
+          0
+        ],
+        "actual_G5_trials": [
+          {
+            "accepted": true,
+            "potential_J": 0.8421913475602533,
+            "projected_inf": 18271.437953866127,
+            "scale": 0.3150052750429924
+          }
+        ]
+      },
+      "original_gradient_first": {
+        "trial_evaluations": 8,
+        "accepted_steps": 4,
+        "final_J": 0.04022748693486642,
+        "final_gradient_inf": 515.2701016318342
+      },
+      "first_material_direction": {
+        "source": "previous_measured_G5_material_search",
+        "linearization_x": "6a537e72b500a58a55434a855e5fc1368e76702bc39c96049a1e71b5d50fbd11",
+        "slope_Nmm": -92.41570390383347,
+        "trials": [
+          {
+            "alpha": 1,
+            "accepted": false,
+            "total_J": 2.9332304254236305,
+            "projected_inf": 41778.44642047006,
+            "Armijo_limit_J": 0.04021824536447604,
+            "contact_and_spring_J": null
+          },
+          {
+            "alpha": 0.5,
+            "accepted": false,
+            "total_J": 0.2926014884347803,
+            "projected_inf": 8741.490850693506,
+            "Armijo_limit_J": 0.04022286614967123,
+            "contact_and_spring_J": null
+          },
+          {
+            "alpha": 0.25,
+            "accepted": true,
+            "total_J": 0.040067521014046856,
+            "projected_inf": 1130.0290264350522,
+            "Armijo_limit_J": 0.04022517654226882,
+            "contact_and_spring_J": null
+          }
+        ]
+      },
+      "final": {
+        "G5_total_J": 0.0030973723380575873,
+        "G5_shell_J": 0.0030954369550403905,
+        "contact_J": 0.00000193538301719683,
+        "projected_inf": 0.0000025815957160211298
+      },
+      "G5_wall_time": {
+        "gradient": {
+          "completed_calls": 49,
+          "completed_seconds": 1916.2853251299985,
+          "interrupted_calls": 0,
+          "interrupted_seconds": 0,
+          "source_traversals_started": 49,
+          "cache_hits": 0
+        },
+        "tangent": {
+          "completed_calls": 6,
+          "completed_seconds": 1056.7036337920035,
+          "interrupted_calls": 0,
+          "interrupted_seconds": 0,
+          "source_traversals_started": 0,
+          "cache_hits": 0
+        }
+      }
+    },
+    {
+      "index": 12,
+      "angle_deg": 59.99999999999999,
+      "operator": "ec6df5d12950dc0ec157eaea8590ed845f239f2fbf624056b0a5c3d58662f70a",
+      "predecessor": "path_objects/db775341b2bd4f3223cc91c7ca0ae4628de9cb199997d88e578b0ebe3a64e674.npz",
+      "endpoint": "path_objects/975b1e80c9f1db294ce56e5a3db611a3ee24536dd68778e584318439ca46593c.npz",
+      "parent_seed": {
+        "x": "264f4baeecbc506b56ba7d48a0364b9bcc4bd20f4f792662fdb0f986aeeb47b0",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "G3_total_J": 3.562858434997191,
+        "G3_shell_J": 0.0030954369537190157,
+        "contact_J": 3.559762998043472,
+        "finger_N": [
+          5935.191436359473,
+          5935.191436359536
+        ],
+        "G5_total_J": 3.5628584349985126
+      },
+      "chord": {
+        "proposal": "measured secant at the next hand angle",
+        "older_directional_components_Nmm": [
+          -54766.34474998199,
+          0
+        ],
+        "current_directional_components_Nmm": [
+          -13070.424066608433,
+          0
+        ],
+        "actual_G5_trials": [
+          {
+            "accepted": true,
+            "potential_J": 0.8168802122662698,
+            "projected_inf": 18156.695304968576,
+            "scale": 0.3134700913756373
+          }
+        ]
+      },
+      "original_gradient_first": {
+        "trial_evaluations": 8,
+        "accepted_steps": 4,
+        "final_J": 0.044328081329609886,
+        "final_gradient_inf": 568.3662020988231
+      },
+      "first_material_direction": {
+        "source": "previous_measured_G5_material_search",
+        "linearization_x": "e6efff94e67d2a8eda69a6e6baaefe1f753b54890d75a6dc36c1761d742f02e3",
+        "slope_Nmm": -97.3733400053224,
+        "trials": [
+          {
+            "alpha": 1,
+            "accepted": false,
+            "total_J": 2.5065288204450162,
+            "projected_inf": 38231.31910559053,
+            "Armijo_limit_J": 0.044318343995609355,
+            "contact_and_spring_J": null
+          },
+          {
+            "alpha": 0.5,
+            "accepted": false,
+            "total_J": 0.2674168183711302,
+            "projected_inf": 8257.085399617281,
+            "Armijo_limit_J": 0.04432321266260962,
+            "contact_and_spring_J": null
+          },
+          {
+            "alpha": 0.25,
+            "accepted": true,
+            "total_J": 0.04401856177171015,
+            "projected_inf": 1163.7768367578026,
+            "Armijo_limit_J": 0.044325646996109754,
+            "contact_and_spring_J": null
+          }
+        ]
+      },
+      "final": {
+        "G5_total_J": 0.0037268822311072886,
+        "G5_shell_J": 0.00372485281291243,
+        "contact_J": 0.0000020294181948583795,
+        "projected_inf": 0.0000011392499412514754
+      },
+      "G5_wall_time": {
+        "gradient": {
+          "completed_calls": 42,
+          "completed_seconds": 1639.201924932997,
+          "interrupted_calls": 0,
+          "interrupted_seconds": 0,
+          "source_traversals_started": 42,
+          "cache_hits": 0
+        },
+        "tangent": {
+          "completed_calls": 6,
+          "completed_seconds": 1041.7390039509974,
+          "interrupted_calls": 0,
+          "interrupted_seconds": 0,
+          "source_traversals_started": 0,
+          "cache_hits": 0
+        }
+      }
+    },
+    {
+      "index": 13,
+      "angle_deg": 65,
+      "operator": "19215de2ac79d0a9d4e9c805ef64b0cc089252a09dcb22106f1b82888b61be4c",
+      "predecessor": "path_objects/975b1e80c9f1db294ce56e5a3db611a3ee24536dd68778e584318439ca46593c.npz",
+      "endpoint": "path_objects/e4087912790702f7a16464edbd48c64eb95c6f1097f373e98bef7979297b08e7.npz",
+      "parent_seed": {
+        "x": "e93f89c6b581d864c4e52579c1ed7d09232e198a4705776b942712c9e55572a7",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "G3_total_J": 3.3553781897454997,
+        "G3_shell_J": 0.0037248528113123327,
+        "contact_J": 3.3516533369341874,
+        "finger_N": [
+          5709.492048142463,
+          5709.492048142305
+        ],
+        "G5_total_J": 3.3553781897471
+      },
+      "chord": {
+        "proposal": "measured secant at the next hand angle",
+        "older_directional_components_Nmm": [
+          -53340.58422736558,
+          0
+        ],
+        "current_directional_components_Nmm": [
+          -12527.995490379257,
+          0
+        ],
+        "actual_G5_trials": [
+          {
+            "accepted": true,
+            "potential_J": 0.7746908735948809,
+            "projected_inf": 17252.01581233397,
+            "scale": 0.30696400003231816
+          }
+        ]
+      },
+      "original_gradient_first": {
+        "trial_evaluations": 8,
+        "accepted_steps": 5,
+        "final_J": 0.05868950973793774,
+        "final_gradient_inf": 677.4056359311214
+      },
+      "first_material_direction": {
+        "source": "previous_measured_G5_material_search",
+        "linearization_x": "e0ccaab3ae882a8600e777fa8acaccf4934fcd858636ae24660e0f32aae7807b",
+        "slope_Nmm": -127.36543965527059,
+        "trials": [
+          {
+            "alpha": 1,
+            "accepted": false,
+            "total_J": 2.0946095001874823,
+            "projected_inf": 33463.23144607882,
+            "Armijo_limit_J": 0.058676773193972215,
+            "contact_and_spring_J": null
+          },
+          {
+            "alpha": 0.5,
+            "accepted": false,
+            "total_J": 0.18590834718583882,
+            "projected_inf": 6118.00436256048,
+            "Armijo_limit_J": 0.05868314146595498,
+            "contact_and_spring_J": null
+          },
+          {
+            "alpha": 0.25,
+            "accepted": true,
+            "total_J": 0.03890038810623686,
+            "projected_inf": 296.11177729380034,
+            "Armijo_limit_J": 0.05868632560194636,
+            "contact_and_spring_J": null
+          }
+        ]
+      },
+      "final": {
+        "G5_total_J": 0.004340578655678369,
+        "G5_shell_J": 0.004338559309188272,
+        "contact_J": 0.0000020193464900968986,
+        "projected_inf": 3.839151551782317e-7
+      },
+      "G5_wall_time": {
+        "gradient": {
+          "completed_calls": 49,
+          "completed_seconds": 1916.3486872130052,
+          "interrupted_calls": 0,
+          "interrupted_seconds": 0,
+          "source_traversals_started": 49,
+          "cache_hits": 0
+        },
+        "tangent": {
+          "completed_calls": 7,
+          "completed_seconds": 1191.8662009100008,
+          "interrupted_calls": 0,
+          "interrupted_seconds": 0,
+          "source_traversals_started": 0,
+          "cache_hits": 0
+        }
+      }
+    }
+  ],
+  "recorded_rejections_on_first_material_direction": 7,
+  "original_rejected_contact_components_available": false,
+  "measured_speedup": null,
+  "new_material_traversals": 0
+}
