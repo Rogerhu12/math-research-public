@@ -1,0 +1,39 @@
+{
+  "attempt": "1",
+  "case": "plot-H080-both-measured-soft-finger-cycles",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/plot_H080_both_measured_soft_finger_first_cycles_4f20805d.json",
+      "--plan-sha256",
+      "3005b4646b1b98a334ed77acc903626a4d386f0c8d2872c6a680ab6644e06fd7",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ],
+    "name": "plot-H080-both-measured-soft-finger-cycles",
+    "script": "plot_H080_both_measured_soft_finger_first_cycles_4f20805d.py"
+  },
+  "outputs": {
+    "H080_soft_free_145_actual_held_controls.csv": {"bytes": 43658, "sha256": "3d46da13e28e035eeb81e390440216b46d48236f4349c43b419f5482c4ee92b4"},
+    "H080_two_soft_finger_cycles.png": {"bytes": 261051, "sha256": "34e9d1503eb7855f1a46c4c629c4bdf4fb19b8707b4bb7bb3c63f4f01ee77927"},
+    "W1_native_material_capture/capture.json": {"bytes": 1421, "sha256": "93a69a9ec80ebdc9394984d773a70389c973da808f61ad8970dbecf185ac8890"},
+    "actual_two_held_cycles_figure.json": {"bytes": 2155, "sha256": "fb4de609017b023a6043487fabe47e6f3b9ee80035577ee568e1e33925a478e3"},
+    "registered_blob_prefetch.json": {"bytes": 18094, "sha256": "80ad78a924842227668ff4a61e86ddae34c6e09b2207d8b442ad22890287db64"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "67ce2b9cfb149befa7d7d262434aaecca6776eedbc96e02084b62ab9fdbb2346"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "4546a049db633e0b52d077404263514067be4b48f5a8af7d2c5cdc335d43ad31",
+  "run_id": "47639361083",
+  "script_sha256": "a4b96e8b0cb561a0b1534b8c4fa6ba0104d086e2ad7b122789469fd34d77ab19",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "5fcdab47ba1ad5f4f531f59317a45a0123989978"
+}

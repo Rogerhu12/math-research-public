@@ -1,0 +1,53 @@
+{
+  "source_records": {
+    "synchronous_csv": [
+      "results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv",
+      "0e2a21c19aa5a153b5c4ebac30f7b1ffbc6d5c4c219aa8f4f142a6464a8b432e"
+    ],
+    "free_measurements": [
+      "results/runs/47634156030/extension-1-read-H080-soft-free-actual-244-first-return-and-hand-loads/output/H080_soft_free_signed_path.json",
+      "ec207aee6dc0d7bb719e58c12fc795a06e298d81055fb2ce2a42dd055f30ca2d"
+    ],
+    "free_reader": [
+      "scripts/read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.py",
+      "36bc236ee4ab714eb5959702cf17f0ae086ba7e949b75a820ae02b4edeb1aade"
+    ],
+    "free_plan": [
+      "parameters/read_H080_soft_free_measured_244_full_chronological_grip_path_4f20805d.json",
+      "ed4a9dd171fec14ea2c11469803f3801178156980a58bb06783ee3ae44690403"
+    ]
+  },
+  "free_pole_physical_archive": {
+    "archive_id": 15980361006,
+    "archive_name": "q151-extension-47613133039-1-contact-H080-soft-free-from-signed-230-field-to-first-return",
+    "archive_bytes": 6139913,
+    "archive_sha256": "3efc47cd310d7463623a1ae77b04ffe66cb60207a7cb75ecb5b027769c7ad811",
+    "run_id": 47613133039,
+    "job_id": 145967160583,
+    "source_commit": "271b0d7956b6907a0337daeff3a8bef8b59ea63f"
+  },
+  "control_count_per_fixture": 145,
+  "case_order": [
+    "synchronous",
+    "free lower pole"
+  ],
+  "free_pole_terminal_endpoint": "506ca4da7ff6cc5e18c633236bb648d92e5b8b98e967c77291381721da3bbf29",
+  "angle_step_deg": 5,
+  "turn_index": 72,
+  "terminal_index": 144,
+  "png_dpi": 110,
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "energy_units": "J, except the membrane panel in mJ",
+  "peak_readout": "actual absolute source quadrature extrema, by layer",
+  "outputs": {
+    "H080_soft_free_145_actual_held_controls.csv": {
+      "bytes": 43658,
+      "sha256": "3d46da13e28e035eeb81e390440216b46d48236f4349c43b419f5482c4ee92b4"
+    },
+    "H080_two_soft_finger_cycles.png": {
+      "bytes": 261051,
+      "sha256": "34e9d1503eb7855f1a46c4c629c4bdf4fb19b8707b4bb7bb3c63f4f01ee77927"
+    }
+  }
+}
