@@ -1,0 +1,29 @@
+{
+  "run": "47694706878",
+  "seconds": 0,
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+  "sourceArtifactId": "16005690625",
+  "options": {
+    "strip": ".004",
+    "angularModes": 128,
+    "timeDegree": 6,
+    "rootModes": 104,
+    "tangentModes": 36,
+    "tangentDegree": 4,
+    "goal": "0.00000000045",
+    "iterations": 1,
+    "refine": 1,
+    "nominalCFL": 1.45,
+    "primitiveTolerance": "1e-14"
+  },
+  "weightedArithmeticTest": {
+    "productError": 0.005445693790757324,
+    "derivativeError": 0.0067297660530804704,
+    "retainedWidth": 4,
+    "originalWidth": 30
+  },
+  "status": "verified final cache; starting new weighted physical comparison",
+  "complete": false
+}
