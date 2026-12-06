@@ -1,0 +1,19 @@
+{
+  "source_git_blob": "9345b0555c08f95516c4e5f4e266d1a9b6acfe4b",
+  "parent": {
+    "id": 15986006914,
+    "sha256": "76ac376f85e0c2caeeb10b2e3f3571d725c2eaafa53c0e73fcab4a0f2b94ee96",
+    "members": [
+      "smaller-geometry.json"
+    ]
+  },
+  "roll": 0.4652,
+  "offset_radius": 0.4655,
+  "target_reach": 0.4651,
+  "diameter_limit": 4.6503936,
+  "angles": [
+    -0.08,
+    0.08
+  ],
+  "scope": "Actual lower roll changed from .47005 to .4652 and core offset from .47 to .4655, while target reach .4651 remains sufficient for the specified diameter. New physical quarter and all free faces are computed; original twelve tilted cores not repeated."
+}
