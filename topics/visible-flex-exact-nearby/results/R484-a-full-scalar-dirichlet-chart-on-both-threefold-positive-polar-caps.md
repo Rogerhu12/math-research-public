@@ -1,0 +1,71 @@
+# A full scalar Dirichlet chart on both threefold positive polar caps
+
+Both caps of R478 admit a quantitative boundary operator for the single-valued potential $v=|X-O|^2/2$. The input is one complete even threefold function, with the angular mean removed. The output includes the complete derivative in outward conformal time and both scalar means. It also fixes the axial position of the center through the real parameter $d_0=\langle(X-O)\cdot N\rangle$. This is a local chart for the exact nonlinear caps. The middle annulus, agreement of the center and both means across the two cuts, and absorption of a grip perturbation still require a global matching argument. [Curvature-coordinate caps](R478-two-genuine-threefold-polar-caps-with-full-quantitative-boundary-graphs.md)
+
+## The input norm and the size of the chart
+
+Use the outward polar clock of R478 at either cut. Set $\rho=\sqrt{1-u^2}$, with $u=w_\tau/w$. On these two cuts $u>.9997$ and $\rho<.02$. The southern identity is $\rho=.998e^{-4}$. At the northern cut the explicit $x^{-2}(5.2)$ from R478 gives $\rho<.007$. Fix $d_0\ne0$ with $w/|d_0|\le .02$.
+
+Use the sum of the absolute cosine or sine coefficients with weights $e^{\mu j}$ for harmonics $3j$, for any fixed $\mu>0$. The constant coefficient has weight one. Write $f^\circ=f-\langle f\rangle$, $I=\partial_\theta^{-1}$ on mean-free functions with zero-mean primitive, and $|D|\cos(n\theta)=n\cos(n\theta)$ for $n=3,6,\dots$. Given the desired $v^\circ$, put
+$$
+ \phi=\frac{v^\circ}{w\rho d_0},\qquad
+ T=(1+u|D|^{-1})^{-1}(\partial_\theta^2+u^2)\phi .
+$$
+**Every $\|T\|\le .00296745$ has a unique curvature datum $\|A\|\le .003$ in the R478 chart.** The resulting genuine embedded $C^2$ cap realizes precisely the prescribed $v^\circ$. Its differential $A\mapsto T$ differs from the identity by less than $.010847$ in operator norm. The inverse Lipschitz constant is at most $1/(1-.010847)$. The physically reversed northern conformal clock changes the sign of the derivative output.
+
+## A scalar reconstruction with one small contraction
+
+For prescribed $A$ let $Q=\rho(1+a_0+A)$ and $P=\rho B$ be the exact curvature graph of R478. Here $A,B$ have identical coefficient coordinates in the cosine and sine bases respectively when compared by the identity operator. Write $a=a_0+A$. The R478 ball of radius $.007$ gives
+$$
+ \|D_A B-\mathrm{Id}\|<.0315,\qquad \|D_Aa_0\|<.013 .
+$$
+Indeed its nonlinear Lipschitz bound $L_G$ gives $2L_G/(1-6.42L_G)$ for the mixed correction and $.401$ times this for the mean. Both maps have zero value at $A=0$. Thus $\|B\|\le .003(1+.0315)$ and $\|a\|\le .003(1+.013)$.
+
+For a mean-free even function $D$ define successively
+$$
+ \begin{aligned}
+ L&=A+D+(aD)^\circ-u I[B(1+D)],\\
+ \phi&=(\partial_\theta^2+u^2)^{-1}L,\\
+ h&=\frac{w/d_0+\rho(1+a_0+\langle AD\rangle)}u
+        +u\rho\phi+\rho I[B(1+D)],\\
+ \mathcal T(D)&=-I[\rho B h+\rho^2(1+a)\phi'] .
+ \end{aligned}
+$$
+Both operands of $I$ are odd and have zero mean. All displayed operators preserve the weighted spaces. Since the first frequency is $3$, $\|I\|\le1/3$, $\|\phi\|\le \|L\|/8$ and $\|\phi'\|\le3\|L\|/8$.
+
+On $\|D\|\le1.2\,10^{-6}$ the displayed formulas give
+$$
+ \|L\|<.004033,\quad \|h\|<.040044,\quad
+ \|\mathcal T(D)\|<1.029\,10^{-6},\quad
+ \|D_D\mathcal T\|<.000050410 .
+$$
+Consequently there is a unique fixed point there. Its derivative obeys $\|D_AD\|<.000343201$. With the usual identification of the positive sine and cosine coefficients, $-I B=|D|^{-1}B$. Subtract $(1+u|D|^{-1})A$ from $L$. The derivative of the remainder has norm bounded by
+$$
+ (1+\|a\|)\|D_A D\| + \|D\|(1+.013)
+       +[.0315+(1+.0315)\|D\|+\|B\|\|D_A D\|]/3 < .010847.
+$$
+The inverse of $1+u|D|^{-1}$ has norm at most one. The curvature-to-scalar chart is therefore $A\mapsto A+E(A)$ with $E(0)=0$ and $\|DE\|<.010847$. For each input in the stated ball, $A\mapsto T-E(A)$ preserves the closed $.003$ ball and is a contraction. This proves the quantitative inverse.
+
+The bounds above may be checked directly by product inequalities. In particular, set $x=.003$, $s=.02$, $d=.0000012$, $\beta=x(1+.0315)$, $\alpha=x(1+.013)$. For variations of $D$ alone the bounds for the variations of $L,h$ are $L_d=1+\alpha+\beta/3$, $h_d=sx/.9997+sL_d/8+s\beta/3$. Thus the contraction factor is at most $s\beta h_d/3+s^2(1+\alpha)L_d/8$. For variations of $A$ with $D$ held fixed, take $L_A=1+d(1+.013)+(1+.0315)(1+d)/3$ and $h_A=s(.013+d)/.9997+sL_A/8+s(1+.0315)(1+d)/3$. The forcing for the fixed-point derivative is bounded by $s[(1+.0315)\|h\|+\beta h_A]/3+s^2[(1+.013)\|L\|+(1+\alpha)L_A]/8$. Division by one minus the contraction factor gives the stated derivative. [Exact rational budget](../notes/2026-12-06-e68bc6c3-amplitude-threefold-scalar-port-budget.mjs)
+
+## The true position, center and scalar derivative
+
+Let $U,V,N$ be the R478 meridional unit tangent, circular unit tangent and normal at the cut in outward orientation. Put
+$$
+ Y=d_0\{hU+\rho\phi' V+(1+D)N\}.
+$$
+From the four defining equations we have
+$$
+ h'=u\rho\phi'+P(1+D),\qquad
+ \rho\phi''=w/d_0-uh+Q(1+D),\qquad
+ D'=-Ph-Q\rho\phi'.
+$$
+Using $U_\theta=uV+PN$, $V_\theta=-uU+QN$, $N_\theta=-PU-QV$ gives $Y_\theta=wV=X_\theta$. Hence $O=X-Y$ is a single constant along the full true circle. It lies on the symmetry axis because the reconstruction has the same threefold symmetries as $X$. It satisfies the chosen mean-normal gauge exactly. Also $(|Y|^2/2)'=w\rho d_0\phi'$. The constructed cap has the required scalar datum and the full outputs
+$$
+ \begin{aligned}
+ v_\tau&=w d_0 h,\\
+ \langle v\rangle&=\tfrac12 d_0^2\big\langle h^2+\rho^2(\phi')^2+(1+D)^2\big\rangle,\\
+ v^\circ&=w\rho d_0\phi .
+ \end{aligned}
+$$
+These means must enter an application to a closed sphere with one ambient center. The coefficient contraction proves uniqueness within the indicated curvature chart and center gauge.
