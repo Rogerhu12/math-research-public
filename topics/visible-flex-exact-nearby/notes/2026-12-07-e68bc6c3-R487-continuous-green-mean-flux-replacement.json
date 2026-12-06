@@ -1,0 +1,14 @@
+{
+  "status": "cancelled unfinished trial definition and superseded before any final certificate",
+  "previousRun": "47680244956",
+  "previousTrigger": "089940352ca6f9f6fb4b131a20a8668c324e490d",
+  "previousJob": "146179370414",
+  "observedJobConclusion": "cancelled",
+  "replacementRun": "47682212711",
+  "replacementTrigger": "9f6e6a497d762c72b96d8bbbda305e5a01a6b841",
+  "replacementSourceHead": "df49ad11acba5306219588a70360e986f249ecb4",
+  "change": "add the exact primitive of frozen cellwise mean-flux correction polynomials to the continuous trial H; keep all nonmean values and all actual scalar coefficients unchanged",
+  "replacementStartedUTC": "2026-12-06T17:57:00Z",
+  "successfulCertificatesRepeated": false,
+  "scope": "the prior run was cancelled during unfinished scalar regeneration; the replacement still must finish its actual continuous observations"
+}
