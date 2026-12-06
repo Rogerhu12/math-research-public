@@ -25,11 +25,11 @@ jobs:
         run: |
           python3 - <<'PY'
           import json,os,urllib.request
-          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47565412272'
+          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47566553512'
           headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
           with urllib.request.urlopen(urllib.request.Request(base,headers=headers),timeout=60) as response:
               old=json.load(response)
-          if old['head_sha']!='946a0128350f6789cab74a08d9ba16ff96b47f4c':
+          if old['head_sha']!='47b0f87bb50ebef0872df2e0b86160c9a42f3d76':
               raise ValueError('The superseded run identity does not match this session')
           if old['path']!='.github/workflows/visible-r939-session-native-pulls-during-connector-outages-20261205.yml':
               raise ValueError('The superseded run is not the native synchronization workflow')
@@ -77,3 +77,5 @@ jobs:
           path: native-session-pull-receipts/
           if-no-files-found: warn
           retention-days: 30
+
+# Renewed finite native-pull window for the still active session, 2026-12-06.
