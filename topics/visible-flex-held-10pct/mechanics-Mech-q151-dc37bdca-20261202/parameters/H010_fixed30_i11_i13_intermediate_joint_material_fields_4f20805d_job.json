@@ -1,0 +1,20 @@
+{
+  "name": "H010-30-fixed-controls-11-and-13-between-their-2985-and-3045-fields",
+  "script": "amplitude_H010_fixed30_two_actual_intermediate_material_fields_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/H010_fixed30_i11_i13_intermediate_joint_material_fields_4f20805d.json",
+    "--plan-sha",
+    "8973f1e96dfe698d42db5e6749a26643e9fa455a79083343ff9a250c5be56a6b",
+    "--minutes",
+    "268",
+    "--max-steps",
+    "80"
+  ]
+}
