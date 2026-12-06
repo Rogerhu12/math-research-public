@@ -1,0 +1,54 @@
+name: Exact nearby positive baseline weights on the high strip
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/exact-nearby-e68bc6c3-baseline-weight.yml"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/baseline-weight.mjs"
+      - "topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/annulus-geometry.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  annulus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/results/R395-positive-cap-budget.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-root-moment/
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-positive-cap/validate.cjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-exact-384-mixed-cap-input.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-parametric/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-inner/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Select the bound R447 anchor
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-pulse-center
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-ann"
+          node select.mjs inner "$work/surface-p" 1 0
+          test "$(gzip -cd "$work/surface-p/inner.json.gz" | sha256sum | cut -d' ' -f1)" = 27fab478d5ee661355e130e734e53f1699439604d0897e6026a2c68ce89410c2
+      - name: Construct the translated high material comparison
+        working-directory: topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-matching-high-strip
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/e68-ann"
+          select=../2026-12-06-e68bc6c3-matching-pulse-center/select.mjs
+          node "$select" inner "$work/surface-m" 1 -.0625
+          node "$select" inner "$work/surface-zero" 1 -.03125
+          node annulus-trial.mjs "$work" "$work/ann-t.json.gz"
+          node baseline-weight.mjs "$work/ann-t.json.gz" 423175883ba0b608921047f4f66b84a1a6423b182073dfb7e76db791f239414e
