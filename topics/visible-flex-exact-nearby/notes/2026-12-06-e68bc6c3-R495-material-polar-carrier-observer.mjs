@@ -14,8 +14,9 @@ export function observeMaterialPolarTrial(runtime,emit=()=>{},designs=null){
   fit=translatedOddLabel(r,target,{harmonics:96}),H=x=>fit.coefficients.reduce((s,v,j)=>s+v*Math.sin(3*(j+1)*x),x),angle=Array.from({length:512},(_,j)=>j*L/512),
   ha=angle.map((_,j)=>{const i=2*j;return(H(r.footRadians[i])-H(i?r.footRadians[1024-i]-L:r.footRadians[0]))/2;}),labels=[truePortAngle(ha,angle,120),fit.coefficients],
   rec={status:'Numerical observation of an explicit complete material trial with a factored carrier; its continuous strong residual remains to be enclosed.',state:'27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203',harmonic:1120,rows:[]};
- for(const [width,cells] of designs??[[12,192],[18,384]])for(const side of [0,1]){
-   rec.rows.push(materialPolarStrongTrial(runtime,T.base,r.roots[side],side,labels[side],{harmonic:1120,width,cells,length:.04,mapModes:70,angles:512,sampleAngles:128}));
+ for(const [width,cells,cubicFaces=false] of designs??[[12,192],[18,384]])for(const side of [0,1]){
+   rec.rows.push(materialPolarStrongTrial(runtime,T.base,r.roots[side],side,labels[side],{harmonic:1120,width,cells,cubicFaces,physicalPrices:true,length:.04,mapModes:70,angles:512,sampleAngles:128}));
+   rec.rows.at(-1).radialCoefficientDegree=cubicFaces?3:1;
    emit(rec);
  }
  return rec;
