@@ -74,3 +74,8 @@ R138二同源补篇已把原U_ar插值的同一Bα分母与Z_Q写成固定二字
 
 
 R138第二补篇直接把私R355的canonical C_Q也放到原插值分母Bα的同一coset上。私R356 fixed C2³ cover的常数/branch已归先；公6da0/R1已排除固定旧非挠period乘法修正的正密度比较。后者不排moving C_Q或a=0的原Miller比较，不以差的非零当原角非零。
+
+
+## 两原约束已经在同一真正primitive网
+
+R141现已证明两完整原群环可以保权搬到exact annihilator (barπδ137δ73)的同一扭点网。补旧fiber给真实可逆primary Euler算子，四cross reference常数已exact付清；不是将两张独立表拼在ambient集合。两原式仍分别是χ137加权的一次σ比与χ73加权的两步σ比，其共同非零尚须证明。原varying Euler分子未反演。

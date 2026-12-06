@@ -186,3 +186,6 @@ R1–R70完整目录见[前段](notes/results-through-r70-20261205.md)；R71至R
 
 
 - [R138第二补篇：同原Bα上的canonical C_Q](results/R138-second-supplement-the-canonical-root-on-the-shared-unary-polynomial.md)：直接使用私R355实际half和u，在真二字符coset上以fixed degree2/1函数恢复未开根的C_Q；保T0坐标与四deck相位。私R356另一fixed cover归先，原正纤维全族比较仍未证。
+
+
+- [R141 两原角的同一primitive division网](results/R141-both-original-angular-rows-on-one-primitive-division-group.md)：实际补旧trace和四个精确常数把两个完整原群环搬到73·137·Q同一exact torsion网，所有primary商算子在固定排2/5/29后是unit。单一σ_ar gauge读一次/两次λ，真实原Euler分子仍保；root/global全文与两套exact trace核过，水平非零未证。
