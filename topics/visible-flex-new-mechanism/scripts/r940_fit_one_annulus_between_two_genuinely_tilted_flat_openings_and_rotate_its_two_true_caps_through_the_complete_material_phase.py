@@ -156,7 +156,6 @@ def system(layout,coef,cfg,rows=True):
     ids=np.argwhere(N[:,:,2]<.08)
     if len(ids):
         i,j=ids.T
-        ez=np.broadcast_to(np.array([0.,0,1.]),N[i,j].shape)
         tang=np.linalg.solve(I[i,j],np.stack((P[i,j,2],Q[i,j,2]),axis=1)[:,:,None])[:,:,0]
         part=N[i,j][:,ax]*(tang[:,0,None]*Dq[i,j]+tang[:,1,None]*Du[i,j])
         mats.append(2*part);loads.append(2*(.08-N[i,j,2]))
