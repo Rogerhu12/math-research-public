@@ -237,12 +237,42 @@ def run(cfg,src,out,j,M,emit):
             if did or newrows==0:break
 
 
+def check_differentials():
+    C=np.array([.27,.41,.38]);axis=motion.unit([.63,-.27,.72]);rot=motion.frame(axis)
+    dims=np.array([.11,.083,.083]);N=np.tile(motion.unit([.42,.14,.91]),(4,1))
+    p=C+np.array([[.11,.12,.04],[.24,.61,.11],[-.41,.23,-.53],[.67,-.13,.19]])@(dims[:,None]*rot)
+    R=motion.frame(N[0]);W=np.zeros((6,len(p),3));W[0]=p;W[1]=R[1];W[2]=R[2]
+    W[3]=-1.2*N+.17*R[1];W[4]=.09*N;W[5]=-.35*N+.1*R[2]
+    sg=int(np.sign(np.cross(W[1,0],W[2,0])@N[0]))
+    base=(W[1:3].transpose(1,0,2)@W[1:3].transpose(1,2,0))
+    ref=base.copy();ref[:,0,0]=.8;ref[:,1,1]=1.3
+    k,v=old.rays(W,N);m,w=old.rays(W,N,ref)
+    mask=np.array([[1.,1.,-1.],[1.,1.,-1.]])
+    edges=[(1,'far',p[:2],N[:2],mask,0,0),(-1,'far',p[2:],N[2:],mask[::-1],0,0)]
+    errors=[]
+    for kind in ('rotation','translation','scale'):
+        F=motion.Plateau(C,kind,axis,rot,dims,.42)
+        uk=np.column_stack([motion.pencil(F,p,N,v[:,j],k[:,j]) for j in range(2)])
+        um=np.column_stack([motion.pencil(F,p,N,w[:,j],m[:,j],True) for j in range(2)])
+        uc=motion.contact_rows(F,edges,.35)
+        rows=[]
+        for sign in (-1.,1.):
+            co=sign*2.e-7;y=F.apply(W,co)
+            n=np.cross(y[1],y[2]);n*=sg/np.linalg.norm(n,axis=1)[:,None]
+            kk,_=old.rays(y,n);mm,_=old.rays(y,n,ref)
+            f,_=motion.signed_after(edges,[F],[co],.35);rows.append((kk,mm,f*(.70-f)))
+        errors.append(max(float(np.max(abs((b-a)/4e-7-refv)/(1+abs(refv)))) for a,b,refv in zip(rows[0],rows[1],(uk,um,uc))))
+    if max(errors)>1.e-6:raise ArithmeticError(('The actual curvature, metric or two-end contact derivative failed',errors))
+    return errors
+
+
 def main(cfg,src,out):
     pc=json.loads((Path(__file__).resolve().parents[1]/cfg['physical_config']).read_text())
     M=movie.Movie(pc,src);rows=[];tic=time.perf_counter()
     def emit(event,**kw):
         d=dict(event=event,seconds=time.perf_counter()-tic,**kw);rows.append(d)
         (out/'summary.json').write_text(json.dumps(rows,allow_nan=False));print('REGISTERED_TWO_END_PLATEAUS',json.dumps(d),flush=True)
+    emit('two_jet_and_signed_endpoint_differential_check',relative=check_differentials())
     for j in (3,8):run(cfg,src,out,j,M,emit)
 
 if __name__=='__main__':main(json.loads(Path(sys.argv[1]).read_text()),Path(sys.argv[2]),Path(sys.argv[3]))
