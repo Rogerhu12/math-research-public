@@ -1,0 +1,77 @@
+name: R518 north rootward body refinement
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-R518-north-rootward-body-interval.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+env:
+  TOPIC: topics/visible-flex-exact-nearby
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: 1
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      max-parallel: 4
+      fail-fast: false
+      matrix:
+        side: [1]
+        block: [0]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/*e68bc6c3-*.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Read checked state and time polynomials
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          mkdir -p "$RUNNER_TEMP/physical" "$RUNNER_TEMP/proof"
+          git rev-parse HEAD > "$RUNNER_TEMP/proof/read-${{matrix.side}}-${{matrix.block}}.txt"
+          for id in 16005690625 16009714893 16015817559; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$id.zip"
+          done
+          test "$(sha256sum "$RUNNER_TEMP/16015817559.zip" | cut -d' ' -f1)" = 6acc7bc91fea3b49ddcf7a64f30c8463b311e6e5440dfcee6efcf757e09f8136
+          unzip -qj "$RUNNER_TEMP/16005690625.zip" 'physical-input.v8' -d "$RUNNER_TEMP/physical"
+          unzip -qj "$RUNNER_TEMP/16009714893.zip" '*roots.json' '*metric.ndjson' -d "$RUNNER_TEMP/physical"
+          unzip -qj "$RUNNER_TEMP/16015817559.zip" 'body-trial-*.npz' -d "$RUNNER_TEMP/physical"
+          node "$TOPIC/notes/r508_physical_material_integral/physical-time-input.mjs" "$RUNNER_TEMP/physical/physical-input.v8" "$RUNNER_TEMP/physical" --jets-only
+      - name: Directed continuous body residual
+        shell: bash
+        run: |
+          python -m pip install numpy
+          python "$TOPIC/notes/r508_physical_material_integral/r518_continuous_body_defect.py" "$RUNNER_TEMP/physical" --side ${{matrix.side}} --count 4 --index ${{matrix.block}} --nodes 8192 --depth 13 > "$RUNNER_TEMP/proof/price-${{matrix.side}}-${{matrix.block}}.json" &
+          observer=$!
+          last=$(date +%s)
+          while kill -0 "$observer" 2>/dev/null; do
+            sleep 45
+            if [ "$(($(date +%s)-last))" -gt 3000 ]; then
+              git pull --rebase origin main
+              test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+              test "$(git rev-parse HEAD:$TOPIC/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+              git rev-parse HEAD >> "$RUNNER_TEMP/proof/read-${{matrix.side}}-${{matrix.block}}.txt"
+              last=$(date +%s)
+            fi
+          done
+          wait "$observer"
+          cat "$RUNNER_TEMP/proof/price-${{matrix.side}}-${{matrix.block}}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: R518-continuous-body-${{matrix.side}}-${{matrix.block}}-${{github.run_id}}
+          path: ${{runner.temp}}/proof
+          retention-days: 2
