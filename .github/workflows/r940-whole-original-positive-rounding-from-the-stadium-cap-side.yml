@@ -1,0 +1,43 @@
+name: Develop the actual positive stadium rounding from the nonplanar edge
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-full-positive-stadium-rounding-from-the-moving-geodesic-input-20261206.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  develop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { phase: 0, n: 192, modes: 12, rows: 320 }
+          - { phase: 0.25, n: 192, modes: 12, rows: 320 }
+          - { phase: 0.75, n: 192, modes: 12, rows: 320 }
+          - { phase: 0.95, n: 192, modes: 12, rows: 320 }
+          - { phase: 0.25, n: 384, modes: 24, rows: 640 }
+          - { phase: 0.75, n: 384, modes: 24, rows: 640 }
+          - { phase: 0.95, n: 384, modes: 24, rows: 640 }
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q scipy numpy
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5" -o side.py
+          test "$(git hash-object side.py)" = 'e5b353c5ba379e33a8f23ccdfe0d58d4b00902c5'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5cfcf63fb955efc4833826eb13ec51af52ff3a30" -o rounding.py
+          test "$(git hash-object rounding.py)" = '5cfcf63fb955efc4833826eb13ec51af52ff3a30'
+      - run: OPENBLAS_NUM_THREADS=1 python rounding.py ${{ matrix.phase }} ${{ matrix.n }} ${{ matrix.modes }} ${{ matrix.rows }} fields
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-positive-stadium-rounding-${{ matrix.phase }}-${{ matrix.n }}
+          path: fields/
