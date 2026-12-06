@@ -1,12 +1,7 @@
 [
   {
-    "side": -1,
-    "segment": 0,
-    "halves": "0,1"
-  },
-  {
-    "side": -1,
-    "segment": 13,
+    "side": 1,
+    "segment": 31,
     "halves": "0,1"
   }
 ]
