@@ -44,3 +44,8 @@
 ### R102 补充：原 minus 首位的双数字核之后
 
 原 minus 读数已由 exact parent-zero 先消除除 p 障碍，变为相同旧形式上的真 uv 双数字核；两符号实际值的水平非零仍缺。 完整结果见[R102 补充：原 minus 首位的双数字核](results/R102-supplement-the-second-signed-digit-and-the-mixed-two-layer-kernel.md)。
+
+
+### R102 补充：同一高度二配对上的两张真实带符号系数行之后
+
+两个原 signed 检验已在同一配对与坐标中精确写出，完整 C² 和一阶矩下仍有形式单位 minor；固定两旧输入上的实际值仍待非消失。 完整结果见[R102 补充：同一高度二配对上的两张真实带符号系数行](results/R102-supplement-the-common-pairing-and-two-independent-signed-coordinate-rows.md)。

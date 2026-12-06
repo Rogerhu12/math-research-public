@@ -744,3 +744,8 @@ root全文读be7ff33c，global最后全文独审通过。逐查YV余模support�
 ### 2026-12-06 03:29:22 UTC — R102 补充：原 minus 首位的双数字核
 
 原先 2p a^- 同余须在 modp²，而 actual parent trace 先在特征零消 Σu²，故转为 uv 后可以严格使用单 digit PW。核 p⁴ 的两个 trace/CRT 正号与旧核/derivative 两负号、全部 p³ 标签、Lucas 首项及原 tame invariance。形式多行的信息量与两条实际 old rows 取值分开。 终端当前失联，依根README第17条仅用小文本API补交，未把API读当作actual pull。此前已发布：524bb242156f2dbe44c88b6954e955a25cc7295f。主目标仍未证明，接续实际原非消失。
+
+
+### 2026-12-06 03:39 UTC — R102 补充：同一高度二配对上的两张真实带符号系数行
+
+核 q₃→q₂ 的截断余项、九位置与 Cartier 轨道碰撞，实际两个第一矩、AH 系数、共同 B,D 规约和反向旧微分无 holomorphic 项。原 p+2 与 2p²+p+1 两列独立仅指形式空间，不在真实旧输入上作非零推断。 终端03:34恢复，旧临时目录已丢失；重新部分克隆后public已在03:38:44 UTC实际pull至9766794b7fc0，root/topic规则未变，后续用终端git提交。此前已发布：2ef2bcfdd404797b3917910dc0911336cd04e1a4。主目标仍未证明，接续实际原非消失。

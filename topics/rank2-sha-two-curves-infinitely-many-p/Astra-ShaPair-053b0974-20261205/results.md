@@ -559,3 +559,10 @@ $(ww^\sharp)^2=C_0^4k_{137}k_{219}(16q^2)^{-1}A_{137}A_{137}^\sharp A_{219}A_{21
 已证明的中间结果；完整证明：[R102-supplement-the-second-signed-digit-and-the-mixed-two-layer-kernel.md](results/R102-supplement-the-second-signed-digit-and-the-mixed-two-layer-kernel.md)。
 
 n=2 的真父层 Θ₀=0 使 Σu²Θ₂ 在 char0 精确零，先整除 p 后得 a_d^-≡Σuv·s_d(a/p³) modp；因此原 PW 仅模 p 的输入已足够，无须假定额外比较精度。相同 highweight form 与 tame denominator 给 C_{p⁴}/p⁴ 的第五位，原 [p⁴] dualizing trace 再降到 [t^{p⁶−1}]S_-(q₃^(p)−1)Ξ_d/dt。两行共用 B′=−(2a)⁻¹，完整 Lucas 求和给首项−½ W^{(p−1)(p²−2)}，tame 后只需 j≤3p²+1。这个第二真实检验保同一两原旧形式，不提供实际取值非零。
+
+
+### R102 补充：同一高度二配对上的两张真实带符号系数行
+
+已证明的中间结果；完整证明：[R102-supplement-the-common-pairing-and-two-independent-signed-coordinate-rows.md](results/R102-supplement-the-common-pairing-and-two-independent-signed-coordinate-rows.md)。
+
+真 q₃ 与 q₂ 的 Frobenius 兼容在所需有限窗口内给完整 minus 的九个旧位置；C²、原两层一阶矩与共同 Artin–Hasse 坐标全部计入后，两个真实检验仍保形式单位 minor。共同严格坐标可同时消 B,D，明确不与 Honda 坐标混同；原两行化为精确的五项/五项表达。反向旧三微分的 Cartier 公式由 T₀ 平移和两端零值消除 holomorphic ambiguity。结论是原检验的精确公式及形式输入空间上的独立性，不是固定两原输入上的非零。
