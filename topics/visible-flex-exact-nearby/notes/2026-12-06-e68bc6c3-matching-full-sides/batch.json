@@ -1,7 +1,22 @@
 [
- {
-  "side": -1,
-  "segment": 0,
-  "halves": "0,1"
- }
+  {
+    "side": -1,
+    "segment": 7,
+    "halves": "0,1"
+  },
+  {
+    "side": 1,
+    "segment": 7,
+    "halves": "0,1"
+  },
+  {
+    "side": -1,
+    "segment": 22,
+    "halves": "0,1"
+  },
+  {
+    "side": 1,
+    "segment": 22,
+    "halves": "0,1"
+  }
 ]
