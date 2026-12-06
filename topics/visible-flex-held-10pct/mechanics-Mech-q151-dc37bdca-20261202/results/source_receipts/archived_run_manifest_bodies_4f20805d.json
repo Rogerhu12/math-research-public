@@ -7741,6 +7741,14 @@
       "producer_script": "amplitude_H010_actual_low30_combined_shoulder_and_phase_response_4f20805d.py"
     },
     {
+      "path": "results/runs/47626063811/extension-1-contact-H020-soft-free295-from-actual-4096-gradient-and-two-springs/run.json",
+      "bytes": 2194,
+      "sha256": "946076fdf2f52ce1828c33dccf68ea37cca9186f09cc18f1e688631da449497e",
+      "git_blob": "885af0d595517c41ced7573a411b12f525c4d46a",
+      "source_commit": "ae9cec681e553101d90e596f5ec89bab3a28523d",
+      "producer_script": "contact_H020_soft_free295_actual_4096_gradient_and_stationary_field_4f20805d.py"
+    },
+    {
       "path": "results/runs/47626063811/extension-1-read-a60-M11-measured-affine-well-saddle-and-original-source-cursors/run.json",
       "bytes": 2790,
       "sha256": "354e06842f7d3ce09549d14fe33b4ca31b1ed6a15a1c525c28719c6e64b01888",

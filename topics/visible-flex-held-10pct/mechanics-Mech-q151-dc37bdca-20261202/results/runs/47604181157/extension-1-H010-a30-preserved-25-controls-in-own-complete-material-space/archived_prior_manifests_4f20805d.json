@@ -1,0 +1,8 @@
+{
+  "source_commit": "ae9cec681e553101d90e596f5ec89bab3a28523d",
+  "retained_current_manifest": "results/runs/47604181157/extension-1-H010-a30-preserved-25-controls-in-own-complete-material-space/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2194,
+  "tracked_directory_before_bytes": 199878106,
+  "registry_sha256": "14e8742d6a3d261f79a92211232f684695210910a3f3c52ca8d4d1a4a86779d0"
+}
