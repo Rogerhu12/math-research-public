@@ -50,6 +50,8 @@ global继续整体完成门、邻题与文献，并准备固定24曲线的公开
 
 ## 公共计算回执
 
+固定f=14候选24曲线公开验证已配置：D取{17,4913,153,44217}×{1,784,9604}×{1,−343}并去六次幂。四个Actions作业只用PARI严格ellrank区间与实际有理点；每对点附ℓ=11/13的两个良好约化独立行及排有理ℓ扭的第三处，独立Python重算全部有限域证书。运行待本次推送触发，尚无结果；脚本check-f14-ring-class-ranks.gp / verify-f14-ring-class-ranks.py，workflow rank2sha-f14-ring-class-ranks.yml。
+
 固定E153中心公开 run47580206482/job145862678016 成功，N280908/sign+1/B2048，严格有理区间 (5.4567202649,5.4567202842)；完整stdout SHA256 abdf8d7988704090eab457635aaf9e08df476631c63275d9e4a4299552993f53。几何扭点非零证明与此独立；完整端点、尾界和数学输入见R1182。
 
 私库API于22:59:55 UTC读到965045fcb34e52e0525adbdd1303625423d72146，根README blob同旧且QUEUE仍本会话进行中；这不冒充实际pull。
@@ -70,4 +72,4 @@ R1162 run47567378144 三job成功，脚本check-charge-prime-toda.py，参数 --
 
 - 公开最后成功实际 pull：2026-12-06 01:25 UTC前回收成功回执，读到 aabe128976d2a2fc03463cb725f6b3ed6e953e8c；根/题README与上一读点内容相同，blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / 691972482aa3e25e46aff7c75bbc25287f86739d。R1192推送非快进后已立即重试pull/rebase，01:26执行端再断连，未取得最终成功回执，须先核main。
 - 私库最后确证实际pull：2026-12-06 01:22:02 UTC回收成功回执，f1a0bc79bef19c8c2b682a3dda59a9dac943a46d；根README blob仍 f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE仍进行中（Astra-rank2-Sha-68e7525a-20261206 / 2026-12-06）。
-- 本次API根/题规则核验：2026-12-06 01:31:42 UTC，读到ca0fd29ee5474c6c272ea3a0ad0a34721b8e097f，hash仍同上。
+- 本次API根/题规则核验：2026-12-06 01:34:22 UTC，读到0ff57417718cba626f8447a8ba72db5431825bc4，hash仍同上。

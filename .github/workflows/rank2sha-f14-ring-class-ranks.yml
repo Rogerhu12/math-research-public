@@ -1,0 +1,49 @@
+name: Rank-two Sha conductor-14 twist ranks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check-f14-ring-class-ranks.gp'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/verify-f14-ring-class-ranks.py'
+      - '.github/workflows/rank2sha-f14-ring-class-ranks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-ranks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        base: [17, 4913, 153, 44217]
+    env:
+      F14_BASE: ${{ matrix.base }}
+      F14_SCRIPTS: topics/rank2-sha-infinitely-many-p/scripts
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/rank2-sha-infinitely-many-p
+          fetch-depth: 1
+      - name: Install PARI/GP
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends pari-gp pari-galdata pari-seadata
+          gp --version
+      - name: Descend on six models and find independent reductions
+        shell: bash
+        run: |
+          set -euo pipefail
+          gp -q -f -s 256M "$F14_SCRIPTS/check-f14-ring-class-ranks.gp" 2>&1 | tee "f14-$F14_BASE.txt"
+      - name: Verify finite-field certificates independently
+        run: |
+          python3 "$F14_SCRIPTS/verify-f14-ring-class-ranks.py" "f14-$F14_BASE.txt" "$F14_BASE"
+          sha256sum "f14-$F14_BASE.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: f14-rank-receipt-${{ matrix.base }}
+          path: f14-*.txt
