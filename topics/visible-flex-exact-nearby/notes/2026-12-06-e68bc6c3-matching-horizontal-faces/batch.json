@@ -1,12 +1,12 @@
 [
   {
-    "face": 0,
-    "segment": 801,
-    "halves": "0,1,2,3,4,5"
+    "side": 1,
+    "segment": 714,
+    "halves": "0,1"
   },
   {
-    "face": 1,
-    "segment": 800,
-    "halves": "0,1,2,3,4,5"
+    "side": 1,
+    "segment": 716,
+    "halves": "0,1"
   }
 ]
