@@ -1,0 +1,100 @@
+{
+  "bytes": 7743,
+  "completed": 556,
+  "contract": "cdb8bc1fb358a831be374716ca2291e02bd2a8fc63aefc519f3e8e19c53f1961",
+  "fields": {
+    "0": {
+      "full_g": "b5d6990157b425c21119d62af504d035ec60c6350cb2850820368df682ad6d37",
+      "measured_same_field_energy_J": [
+        5.2677016787875246e-06,
+        0.0007658542248759762
+      ],
+      "old_g": "793db23f9e8b028729117ee00f1450dee6c149b6b1d9eccc7f2b119b40637cce",
+      "original_source_document": {
+        "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90/output/points/H150_h010-a90-i00/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "c0815784ff496bb0fae33c13f34d32ef8a4516b3337a52e30d404cf84f472621"
+      },
+      "original_x": "8cf3d90f460d4f6ab30ec45ce54ea87abfef9ed4d6d416bb60846d489833d3b8",
+      "retained_complete_original": true
+    },
+    "2": {
+      "full_g": "95d0a0c33cc553716cf91da2cadc12c09d588b53f1f13a4a9c860efaba6466cc",
+      "measured_same_field_energy_J": [
+        5.764077185313569e-06,
+        0.0007030971515645245
+      ],
+      "old_g": "de79c2d01084411668dc31c45004e8f1c02bebefc07ab393b280a97cea669db2",
+      "original_source_document": {
+        "path": "results/runs/47191054342/extension-1-H150-four-L2-actual-i1-budget-fields-to-i2/output/points/H150_h010-a90-i02/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "041ef5c2fd0fc2accddb34d3d498fdb48f1c807cd623f50242d4395893bfae1e"
+      },
+      "original_x": "c82d8e645d8cf677570ac2b8d9df6773f2d5f9ca8b5c160f9b89e1291ee670ab",
+      "retained_complete_original": true
+    },
+    "24": {
+      "full_g": "8cb156674722665fd3bf9669dc90684624788876f797e71824869ad8743ac408",
+      "measured_same_field_energy_J": [
+        1.4566906702730601e-06,
+        0.00021419165346830223
+      ],
+      "old_g": "c3c503e79e9016240870ce4a1af6494be58dd5e08bc278c031230070aadbd288",
+      "original_source_document": {
+        "path": "results/runs/47294168700/extension-1-H150-h010-five-terminal-connections-from-actual-a60-step8/output/points/a90/connection.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "34d291b26df2ce3c34946dcc9aa7d990f715cdb0b87ee6af5ba364fb08d249f4"
+      },
+      "original_x": "33d09f4724735a19e571c0ffb076739c4c27b927215f8a736ae7b449d1e8ba4c",
+      "retained_complete_original": true
+    },
+    "3": {
+      "full_g": "6ee355df8af6f8c4aa85e7ace9d0d6b02f6dc65c65d2b8eb1b124eaf5afa80e6",
+      "measured_same_field_energy_J": [
+        6.065636625933979e-06,
+        0.0006732565398295
+      ],
+      "old_g": "b8ff928a95161b35879d5de7164723b28cf41e881c446396c86a4c5796d9deda",
+      "original_source_document": {
+        "path": "results/runs/47213375578/extension-1-H150-h010-actual-restored-angles-i3-to12/output/points/H150_h010-a90-i03/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "374362522186bede96d8704e97045fc869accd80143f19d266f4622cd048c864"
+      },
+      "original_x": "9b40b005f1fbbd74a9935bafce3cfe45bde5bcdc27f16742f0f4b2afade7cb4e",
+      "retained_complete_original": true
+    },
+    "4": {
+      "full_g": "fe624413921069c18fdd1b3fe07ffb47cb94ef36403de12191611e0709ac0960",
+      "measured_same_field_energy_J": [
+        6.1435100769138844e-06,
+        0.000644372098280951
+      ],
+      "old_g": "87aff06430ea832c0d38d90b63ee8f6b21720946e2c3cfc014962b55bd8f62b1",
+      "original_source_document": {
+        "path": "results/runs/47213375578/extension-1-H150-h010-actual-restored-angles-i3-to12/output/points/H150_h010-a90-i04/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "b30dbf55bcd527c44e4994f997a792d8ca96edee4d1429dfd62b27dbb19d37ef"
+      },
+      "original_x": "c3458937e88799edcecc8edc98dde4efa0df234466ca28d4cbde92d188d74440",
+      "retained_complete_original": true
+    },
+    "5": {
+      "full_g": "5ddd8843bb4bc3274a8b082535792e6049f2d1af235a06b02b2f2f1bc8cd0108",
+      "measured_same_field_energy_J": [
+        5.996752681806925e-06,
+        0.0006163927711998079
+      ],
+      "old_g": "2b06356d9c147f3d267dd5cd87ff45bad383540bf0ff408e7e5f3c7dcc03082f",
+      "original_source_document": {
+        "path": "results/runs/47213375578/extension-1-H150-h010-actual-restored-angles-i3-to12/output/points/H150_h010-a90-i05/point_result.json",
+        "ref": "f3f13a141a5ef6e964c795845823e866e05bbe86",
+        "sha256": "03a075d35041d2b9c0164b52ae075af104cf8a838f5a1768f3ce6e3242712379"
+      },
+      "original_x": "57c33a333a8afc60a235d54986c58ea42d5e7d1cca3402d87e3eccd9a3a9d99d",
+      "retained_complete_original": true
+    }
+  },
+  "member": "curve_sources/G5.npz",
+  "sha256": "6f167f0500384264eac5d6fa80a6265a9fb3fb5058f48a02d8ca41574b9c077c",
+  "total": 556
+}

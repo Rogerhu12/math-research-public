@@ -1,0 +1,165 @@
+{
+  "contract": "b79f2a02be1ff6993dc9daab0fa31a099c2d24ab5832b8c4c82de432942bd527",
+  "controls": {
+    "0": {
+      "current": {
+        "energy_J": 0.0007711039160717516,
+        "g": "c8d2da995112d1072bba7a4759987bad05e573eeb2ee35a69bc66e1de3382e1c",
+        "iteration": 87,
+        "member": {
+          "bytes": 48364,
+          "member": "fields/i00/correction/ffe34eae49f02fe3f51f787e8b4d24ea125cba2678b28493505e73bb80cb828d.npz",
+          "sha256": "5bf4ba50f8da47a8059f1d2686a6757731513b53950442df4b72d541530be6ac"
+        },
+        "progress": {
+          "bytes": 151392,
+          "member": "fields/i00/correction/progress.json",
+          "sha256": "8949223d4ac4cc9766b7f6868cef9f862751bcb686247068be6134ee323f0924"
+        },
+        "source": "G3",
+        "stop": null,
+        "x": "ffe34eae49f02fe3f51f787e8b4d24ea125cba2678b28493505e73bb80cb828d"
+      },
+      "document": "i00_measured_material_state.json",
+      "qualified": true,
+      "sha256": "f65d88df0e1b55b2e10844c22855292242a12532eb9e9899bd71f92decf86e6d"
+    },
+    "3": {
+      "current": {
+        "energy_J": 0.0006785447468027303,
+        "g": "172f3976c339733467ddb6e6f1a209731043240050c71d4c2be1adc8077b852e",
+        "iteration": 82,
+        "member": {
+          "bytes": 48314,
+          "member": "fields/i03/correction/4e4c58ea65bf6fc172bdc1ffe50f4b0631634939b2bd91fec231c6384afd2784.npz",
+          "sha256": "6b5d18df2103e67087b588d83ad758fc667d8ac7fa842899aba96a6430edf528"
+        },
+        "progress": {
+          "bytes": 106148,
+          "member": "fields/i03/correction/progress.json",
+          "sha256": "4c5350fc12255ece36511635865c0d0beb24f2dc6172cb7ecacbff9c58a91ed3"
+        },
+        "source": "G3",
+        "stop": null,
+        "x": "4e4c58ea65bf6fc172bdc1ffe50f4b0631634939b2bd91fec231c6384afd2784"
+      },
+      "document": "i03_measured_material_state.json",
+      "qualified": false,
+      "sha256": "4ae3d262a21d9fd5fa262c5f70b8cb1f46fff4035439bf184c8bb3cdb157cf7c"
+    },
+    "4": {
+      "current": {
+        "energy_J": 0.0006496469796794268,
+        "g": "5781fce6133b2419987569077cf674255fea790838597c626c44848c63fb7f22",
+        "iteration": 82,
+        "member": {
+          "bytes": 48241,
+          "member": "fields/i04/correction/b0e5a7af064c75de80fc80f57af787f6a6b7a9a8857d5a4a4ad61b629781a7e4.npz",
+          "sha256": "03995ab89a77c8fe8bf6b1b76f3b3a32f234e231c47de40088e16177493d1c83"
+        },
+        "progress": {
+          "bytes": 106437,
+          "member": "fields/i04/correction/progress.json",
+          "sha256": "e80a3e26c8f52ccdb6e5bb32afe408057206d8fea5f42a65ea44ed05d9c11ca8"
+        },
+        "source": "G3",
+        "stop": null,
+        "x": "b0e5a7af064c75de80fc80f57af787f6a6b7a9a8857d5a4a4ad61b629781a7e4"
+      },
+      "document": "i04_measured_material_state.json",
+      "qualified": true,
+      "sha256": "285b49bc44cfcfea057d173d3b7f7df7ce8b3789cb2f8532e4ac7b43569900e3"
+    }
+  },
+  "new_equilibria": 0,
+  "new_source_integrations": 0,
+  "original_bank": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    24
+  ],
+  "original_control_index": {
+    "bytes": 6540,
+    "path": "results/runs/47639919658/extension-1-read-H010-fixed90-six-selected-material-fields-and-source-progress/output/original_material_control_index.json",
+    "ref": "7536ea1550de69a01ba41911d04004a0323db783",
+    "sha256": "8e04f997d44b5f8a75a0b76ea30bd878d844425eea4f525e55d560dea35b3338"
+  },
+  "original_identity": {
+    "bytes": 15999,
+    "member": "curve_identity.json",
+    "sha256": "888e10b142c74e54e0ddd0563294ff82d74192bab59f6ca1ea38761a11927879"
+  },
+  "per_control_stops": {
+    "3": "Reached physical read budget at G5-128-4e4c58ea65bf6fc172bdc1ffe50f4b0631634939b2bd91fec231c6384afd2784.npz"
+  },
+  "physical_archive": {
+    "archive_bytes": 215714619,
+    "archive_id": 15992984543,
+    "archive_name": "q151-extension-47644373007-1-H010-90-degree-actual-peak-and-full-controls-with-longer-source-CG",
+    "archive_sha256": "1eebf7ac40efc8314f254ce171ca2dae3ab52df5fc78b4bfb84e026949087ad7",
+    "job_id": 146065861882,
+    "run_id": 47644373007,
+    "source_commit": "de93b23f7f6e682a9d90e107b46b5ca49d917120"
+  },
+  "previously_accepted_controls": [
+    12,
+    24
+  ],
+  "resumed_plan": {
+    "bytes": 2019,
+    "path": "parameters/H010_fixed90_peak_controls_from_measured_forces_with_more_krylov_actions_4f20805d.json",
+    "ref": "de93b23f7f6e682a9d90e107b46b5ca49d917120",
+    "sha256": "610c40ba12369aede95de8f0628106e12e000f3b07b30999f632cc3ac701d9fd"
+  },
+  "reused_half": {
+    "bytes": 22108,
+    "path": "results/runs/47565662588/extension-1-H010-five-measured-half-fields-original-source-and-material-midpoints/output/angles/90/material_midpoint_responses.json",
+    "ref": "3955f26c8ee88e543f70eac9738db1ffdb1f33ed",
+    "sha256": "d7e2cb58e8a34d5263350ad47fd966159882f9a9c9b6609d31d0cad0dcdedb88"
+  },
+  "selected_priority": [
+    3,
+    4,
+    0
+  ],
+  "source_banks": {
+    "G3": {
+      "bytes": 122009,
+      "completed": 328,
+      "contract": "d54373c0cb38578210ec73ed8b8f44819f6d3a7cf3e62ff5f97374b0f2eafa66",
+      "member": "curve_sources/G3.npz",
+      "sha256": "71ba828731fc94b2f5da4f080a39fbe50a716fcb380bfce794bc35ed69276952",
+      "total": 328
+    },
+    "G5": {
+      "bytes": 7743,
+      "completed": 556,
+      "contract": "cdb8bc1fb358a831be374716ca2291e02bd2a8fc63aefc519f3e8e19c53f1961",
+      "member": "curve_sources/G5.npz",
+      "sha256": "6f167f0500384264eac5d6fa80a6265a9fb3fb5058f48a02d8ca41574b9c077c",
+      "total": 556
+    }
+  },
+  "starting_fields": {
+    "bytes": 27114,
+    "path": "results/source_receipts/H010_fixed90_actual_zero_endpoint_and_five_saved_material_fields_4f20805d.json",
+    "ref": "e68016be9e85b4a5dc1b5ba328561fa61bad9e7b",
+    "sha256": "f8366eb7580c1be660d4303510c25dd284ddaf8db431dd525cdc73994eaa18a0"
+  },
+  "stationary_controls": [
+    4,
+    0
+  ],
+  "stops": {},
+  "summary": {
+    "bytes": 8593,
+    "member": "H010_90_actual_fixed_curve_material_comparison.json",
+    "sha256": "e8e0ae3c99139b8b78505c520adbfe746c6826a6c4f06d27853eed8ec15baaf4"
+  },
+  "unresolved_requested_controls": [
+    3
+  ]
+}
