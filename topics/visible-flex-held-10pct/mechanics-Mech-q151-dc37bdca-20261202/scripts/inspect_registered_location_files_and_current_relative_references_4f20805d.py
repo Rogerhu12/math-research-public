@@ -27,7 +27,7 @@ def keyed_digest(values):
     return sha(("\n".join(sorted(values)) + "\n").encode())
 
 
-def check(out):
+def check(out, stem=STEM, parameter_sha=PARAMETER_SHA):
     task = Path(__file__).resolve().parent.parent
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
     prefix = task.relative_to(root).as_posix() + "/"
@@ -58,9 +58,9 @@ def check(out):
                 raise ValueError("Incomplete Git object: " + name)
             return raw
 
-        registered = prefix + "parameters/" + STEM + ".json"
+        registered = prefix + "parameters/" + stem + ".json"
         settings = read(registered, "100644")
-        if sha(settings) != PARAMETER_SHA:
+        if sha(settings) != parameter_sha:
             raise ValueError("Different pointer audit registration")
         plan = json.loads(settings)
         approved = set(plan["pointer_oid_prefixes"])
@@ -97,7 +97,7 @@ def check(out):
             if sha(read(path, "100644")) != ptr["sha256"]:
                 bad[rel] = "Different pointer digest"
                 continue
-            if item["record_type"] == "completed_identical_reference_copy":
+            if item.get("record_type") == "completed_identical_reference_copy":
                 keep = item["retained_regular_path"]
                 if keep not in retained or files.get(prefix + keep) != ("100644", item["git_blob"], item["bytes"]):
                     bad[rel] = "Different retained ordinary body"
@@ -137,10 +137,15 @@ def check(out):
                     return path
             return None
 
+        stats_enabled = plan.get("summarize_project_metadata") is True
+        images = {name for name, (mode, _, _) in files.items()
+                  if stats_enabled and name.startswith(prefix) and mode in ("100644", "100755") and name.lower().endswith(".png")}
+        seen_images = set()
         hits = {}
         for name in links:
             target = resolve(name)
             if target:
+                seen_images.update(p for p in images if p == target or p.startswith(target.rstrip("/") + "/"))
                 for candidate in candidates:
                     if candidate == target or candidate.startswith(target.rstrip("/") + "/"):
                         hits.setdefault(candidate, name)
@@ -164,6 +169,9 @@ def check(out):
             for candidate in candidates.keys() - hits.keys():
                 if posixpath.relpath(candidate, folder or ".") in normalized or candidate in normalized or candidate[len(prefix):] in normalized:
                     hits[candidate] = name
+            for png in images - seen_images:
+                if png[len(prefix):] in normalized or posixpath.relpath(png, folder or ".") in normalized:
+                    seen_images.add(png)
             for match in LINK.finditer(normalized):
                 value = next(s for s in match.groups() if s is not None)
                 try:
@@ -175,16 +183,42 @@ def check(out):
                     continue
                 path = posixpath.normpath(u.path.lstrip("/") if u.path.startswith("/") else posixpath.join(folder, u.path))
                 final = resolve(path)
+                if final in images:
+                    seen_images.add(final)
                 if final in candidates:
                     hits.setdefault(final, name)
         passed = {oid for p, oid in candidates.items() if p not in hits}
-        report = dict(git_head=head, project_tree=tree_hash, parameter_sha256=PARAMETER_SHA,
+        report = dict(git_head=head, project_tree=tree_hash, parameter_sha256=parameter_sha,
                       checked_scope=[prefix, "README.md", topic], inspected_markdown=documents,
                       inspected_relative_git_links=len(links), registered=len(records), valid_location_files=len(candidates),
                       changed_or_unverified=bad, reference_hits={k[len(prefix):]:v for k,v in hits.items()},
                       unread_paths=sorted(set(unread)), unchanged_unlinked_count=len(passed),
                       unchanged_unlinked_pointer_oids_sha256=keyed_digest(passed),
                       complete=not unread, new_equilibria=0, new_integrations=0)
+        if stats_enabled:
+            directories, large_text, png_files = {}, {}, {}
+            def tally(table, key, size):
+                counts = table.setdefault(key, {"files": 0, "bytes": 0})
+                counts["files"] += 1
+                counts["bytes"] += size
+            for path, (mode, _, size) in files.items():
+                if not path.startswith(prefix):
+                    continue
+                rel = path[len(prefix):]
+                top = rel.split("/", 1)[0] if "/" in rel else "."
+                tally(directories, top, size)
+                suffix = posixpath.splitext(rel)[1].lower()
+                if mode in ("100644", "100755") and size >= LIMIT and suffix in (".json", ".jsonl", ".csv", ".txt", ".md", ".py", ".mjs", ".yaml", ".yml"):
+                    key = ("run manifests" if posixpath.basename(rel) == "run.json" else
+                           "full_section indexes" if rel.endswith("/states/blocks/full_section/index.json") else
+                           top + "/" + suffix)
+                    tally(large_text, key, size)
+                if path in images:
+                    group = "results/runs" if rel.startswith("results/runs/") else top
+                    state = "referenced" if path in seen_images else "without a reference in the inspected scope"
+                    tally(png_files, group + "/" + state, size)
+            report["project_tree_metadata"] = {"top_level": directories, "text_at_least_100000_bytes": large_text,
+                                               "png_by_reference": png_files, "reference_scan_complete": not unread}
         payload = (json.dumps(report, separators=(",",":"), allow_nan=False) + "\n").encode()
         if len(payload) >= LIMIT:
             raise ValueError("Reference-check output exceeds the small document limit")
@@ -197,9 +231,9 @@ def check(out):
         proc.wait()
 
 
-def audit(out):
+def audit(out, stem=STEM, parameter_sha=PARAMETER_SHA):
     try:
-        check(out)
+        check(out, stem, parameter_sha)
     except Exception as exc:
         root = Path(out)
         root.mkdir(exist_ok=True, parents=True)
@@ -213,4 +247,7 @@ if __name__ == "__main__":
     import argparse
     cli = argparse.ArgumentParser()
     cli.add_argument("--out", required=True, type=Path)
-    audit(cli.parse_args().out)
+    cli.add_argument("--registration", choices=(STEM, "inspect_completed_publication_and_transport_location_files_4f20805d"), default=STEM)
+    cli.add_argument("--registration-sha", default=PARAMETER_SHA)
+    a = cli.parse_args()
+    audit(a.out, a.registration, a.registration_sha)

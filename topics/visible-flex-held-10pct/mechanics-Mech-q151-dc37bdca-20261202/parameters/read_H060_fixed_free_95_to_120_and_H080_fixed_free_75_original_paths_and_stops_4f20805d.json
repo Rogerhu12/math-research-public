@@ -1,0 +1,55 @@
+{
+  "reader": "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65",
+  "held_reader": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+  "high_source_reader": "f0f967a3db418324ac89872cc7213355817376e24c70f340008c66ad679985ee",
+  "physical": {
+    "archive": {
+      "run_id": 47660587248,
+      "job_id": 146117128584,
+      "source_commit": "bf894037cf58adbc23fd1bc63273035df4fd2505",
+      "archive_id": 16004097183,
+      "archive_bytes": 136158056,
+      "archive_sha256": "857b220c23cd77eb3d1bd04fc356d29878176d0e93384ef63895000ddcc7e1c1",
+      "archive_name": "q151-extension-47660587248-1-contact-H060-fixed-free-from-measured-95-candidate-through-120"
+    },
+    "worker": [
+      "scripts/contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d.py",
+      "bbd7e2d3dcdfc14216b21540b9522c7779db0b7922b7803b3cb07eb15b44dbee"
+    ],
+    "registration": [
+      "parameters/contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d.json",
+      "f127752299365bda517204795c10bcdb5c86b4888f4e75adc26a5fc9e0720937"
+    ],
+    "job": [
+      "parameters/contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d_job.json",
+      "96e8cf8225a40bd40f4abab859de087a37860ab1378f15e9bba71a016a36c22d"
+    ],
+    "accepted14": [
+      "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+      "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+    ]
+  },
+  "fixed_free_75": {
+    "archive": {
+      "run_id": 47687488868,
+      "job_id": 146202253095,
+      "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+      "archive_id": 16003572793,
+      "archive_bytes": 8687,
+      "archive_sha256": "2f1da351d83311b62061d75d30881266269b7617d6d86f0257fd0e5bee55bea4",
+      "archive_name": "q151-extension-47687488868-1-contact-H080-fixed-free-real-75-candidate-and-80-degree-window"
+    },
+    "worker": [
+      "scripts/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py",
+      "ec27c50273265770356c411787554024088f570874449e78d3d877af1e3724d2"
+    ],
+    "registration": [
+      "parameters/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.json",
+      "c51e065d6850da2620b1fe25a37b0eb759d3f831aa8389b3ec8b1313d71b2906"
+    ],
+    "job": [
+      "parameters/contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d_job.json",
+      "152dcca1ae9e790262941cd4a16e82dc7dffa21f6739b325cb307257fba0927e"
+    ]
+  }
+}

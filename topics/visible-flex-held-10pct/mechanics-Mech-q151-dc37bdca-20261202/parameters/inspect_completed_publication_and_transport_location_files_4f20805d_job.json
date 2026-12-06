@@ -1,0 +1,12 @@
+{
+  "name": "inspect-completed-publication-and-transport-registered-location-files",
+  "script": "inspect_registered_location_files_and_current_relative_references_4f20805d.py",
+  "args": [
+    "--registration",
+    "inspect_completed_publication_and_transport_location_files_4f20805d",
+    "--registration-sha",
+    "9505597c25bbcb14a6d7055bcdd6c864930a45a8c923a52542969ba5a2f7f68b",
+    "--out",
+    "{out}"
+  ]
+}

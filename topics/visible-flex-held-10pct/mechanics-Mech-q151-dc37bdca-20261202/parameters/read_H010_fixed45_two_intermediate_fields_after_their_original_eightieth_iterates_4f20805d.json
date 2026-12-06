@@ -1,0 +1,32 @@
+{
+  "degree": 45,
+  "archive": {
+    "run_id": 47681907783,
+    "job_id": 146184716734,
+    "source_commit": "267dd9e86c1f8aaecd935b2d51797acc22fd5b1c",
+    "archive_id": 16003726790,
+    "archive_name": "q151-extension-47681907783-1-H010-fixed45-two-intermediate-fields-after-their-actual-80th-iterates",
+    "archive_bytes": 219051320,
+    "archive_sha256": "823e63ea7043dc0112b035fc28c455662f604f6a32f7522f6467ff9b0855a561"
+  },
+  "resumed_worker": [
+    "scripts/amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.py",
+    "3083bb5976686050eb350c077482f259020d892bae0bae3e2e5fd1c2355ef5f8"
+  ],
+  "resumed_job": [
+    "parameters/amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d_job.json",
+    "b7ccbaa9c197c7e8fa3fb7327c01f21298df5136ed1c9368e93ff36197ebdcf2"
+  ],
+  "resumed_plan": [
+    "parameters/amplitude_H010_fixed45_two_intermediate_fields_from_their_own_eightieth_iterates_4f20805d.json",
+    "4b1281dcff7b5806b05a315591cb255afba2abc52991fe0111edbf0463e53573"
+  ],
+  "original_job": [
+    "parameters/amplitude_H010_fixed45_full_and_fourth_controls_at_the_intermediate_material_level_4f20805d_job.json",
+    "17760cd5008287f514328e246624cd32c904a13ec4c518d30a382ffa4d42a466"
+  ],
+  "reader": [
+    "scripts/read_H010_fixed45_full_and_fourth_controls_in_the_measured_intermediate_material_space_4f20805d.py",
+    "41a02266199e51084c5ccc8787208a1d9a57135f228ac1ab1ba9b6dd5f9fd8f2"
+  ]
+}

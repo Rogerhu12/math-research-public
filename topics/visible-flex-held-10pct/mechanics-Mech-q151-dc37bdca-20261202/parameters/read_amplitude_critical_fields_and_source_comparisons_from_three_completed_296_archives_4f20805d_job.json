@@ -1,0 +1,14 @@
+{
+  "name": "receive-measured-source-and-space-comparisons-for-sixteen-material-fields",
+  "script": "read_amplitude_critical_fields_and_source_comparisons_from_three_completed_296_archives_4f20805d.py",
+  "args": [
+    "--request",
+    "parameters/read_amplitude_critical_fields_and_source_comparisons_from_three_completed_296_archives_4f20805d.json",
+    "--request-sha",
+    "ece0a9dbc399c2e803ea6555888ee10a82fc24f5ac26f7d396131d2365f97ad2",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "cases": {
+    "five_completed": {
+      "archive": {
+        "run_id": 47687488868,
+        "job_id": 146202253120,
+        "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+        "archive_id": 16004285905,
+        "archive_name": "q151-extension-47687488868-1-read-five-completed-amplitude-archives-and-original-field-comparisons",
+        "archive_bytes": 50331,
+        "archive_sha256": "eaf3e76d081d763c9fe81462352ebcb4b7c65ca8750f34779750cd5c3f74b3a5"
+      },
+      "fields": {
+        "H010_60_i03": {
+          "kind": "prepared",
+          "document": "H010_60_i03.json",
+          "control": {
+            "body": "H010",
+            "degree": 60,
+            "control_index": 3,
+            "displacement_coordinates": 3045
+          }
+        },
+        "H020_90_i00": {
+          "kind": "prepared",
+          "document": "H020_90_i00.json",
+          "control": {
+            "body": "H020",
+            "degree": 90,
+            "control_index": 0,
+            "displacement_coordinates": 3045
+          }
+        },
+        "H010_30_i04_middle": {
+          "kind": "prepared",
+          "document": "H010_30_i04_middle.json",
+          "control": {
+            "body": "H010",
+            "degree": 30,
+            "control_index": 4,
+            "displacement_coordinates": 3009
+          }
+        },
+        "H010_30_i05_middle": {
+          "kind": "prepared",
+          "document": "H010_30_i05_middle.json",
+          "control": {
+            "body": "H010",
+            "degree": 30,
+            "control_index": 5,
+            "displacement_coordinates": 3009
+          }
+        },
+        "H020_60_i00_middle": {
+          "kind": "prepared",
+          "document": "H020_60_i00_middle.json",
+          "control": {
+            "body": "H020",
+            "degree": 60,
+            "control_index": 0,
+            "displacement_coordinates": 3009
+          }
+        },
+        "H040_4500": {
+          "kind": "prepared",
+          "document": "H040_4500.json",
+          "control": {
+            "body": "H040",
+            "degree": 45,
+            "control_index": 0,
+            "displacement_coordinates": 3045
+          }
+        },
+        "H040_6000": {
+          "kind": "prepared",
+          "document": "H040_6000.json",
+          "control": {
+            "body": "H040",
+            "degree": 60,
+            "control_index": 0,
+            "displacement_coordinates": 3045
+          }
+        },
+        "H040_9000": {
+          "kind": "prepared",
+          "document": "H040_9000.json",
+          "control": {
+            "body": "H040",
+            "degree": 90,
+            "control_index": 0,
+            "displacement_coordinates": 3045
+          }
+        },
+        "H010_free30_low": {
+          "kind": "prepared",
+          "document": "H010_free30_low.json",
+          "control": {
+            "body": "H010",
+            "degree": 30,
+            "condition": "free amplitude at fixed phase",
+            "displacement_coordinates": 4035
+          }
+        },
+        "H080_6000": {
+          "kind": "prepared",
+          "document": "H080_6000.json",
+          "control": {
+            "body": "H080",
+            "degree": 60,
+            "control_index": 0,
+            "displacement_coordinates": 3045
+          }
+        },
+        "H080_9000": {
+          "kind": "prepared",
+          "document": "H080_9000.json",
+          "control": {
+            "body": "H080",
+            "degree": 90,
+            "control_index": 0,
+            "displacement_coordinates": 3045
+          }
+        },
+        "H060_60_i00": {
+          "kind": "prepared",
+          "document": "H060_60_i00.json",
+          "control": {
+            "body": "H060",
+            "degree": 60,
+            "control_index": 0,
+            "displacement_coordinates": 3045
+          }
+        }
+      }
+    },
+    "third_and_middle": {
+      "archive": {
+        "run_id": 47687488868,
+        "job_id": 146202253071,
+        "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+        "archive_id": 16003337997,
+        "archive_name": "q151-extension-47687488868-1-read-H010-90-control3-and-H020-45-full-intermediate-actual-material-responses",
+        "archive_bytes": 20795,
+        "archive_sha256": "91fcb53a927582df1a5d09034d978566e86019884ac586a692aa47daf706363b"
+      },
+      "fields": {
+        "H010_90_i03": {
+          "kind": "original",
+          "document": "H010_90_i03/actual_90_third_material_field.json",
+          "response": "H010_90_i03/H010_fixed90_i03_material_response.json",
+          "control": {
+            "body": "H010",
+            "degree": 90,
+            "control_index": 3,
+            "displacement_coordinates": 3045
+          }
+        },
+        "H020_45_i00_middle": {
+          "kind": "original",
+          "document": "H020_45_i00/actual_45_intermediate_after_80.json",
+          "control": {
+            "body": "H020",
+            "degree": 45,
+            "control_index": 0,
+            "displacement_coordinates": 3009
+          }
+        }
+      }
+    },
+    "two_intermediate": {
+      "archive": {
+        "run_id": 47687488868,
+        "job_id": 146202253059,
+        "source_commit": "177e2b3396a6dcb0d84cc879b0427b2c32982cec",
+        "archive_id": 16003384262,
+        "archive_name": "q151-extension-47687488868-1-read-H010-fixed90-two-actual-intermediate-material-fields",
+        "archive_bytes": 12998,
+        "archive_sha256": "d4af4a8bb1a2efc325cb4235264fbfb473f83b5ca63ce9e6e155e685491016f8"
+      },
+      "fields": {
+        "H010_90_i00_middle": {
+          "kind": "original",
+          "document": "H010_fixed90_i00_actual_3009_and_3045.json",
+          "control": {
+            "body": "H010",
+            "degree": 90,
+            "control_index": 0,
+            "displacement_coordinates": 3009
+          }
+        },
+        "H010_90_i04_middle": {
+          "kind": "original",
+          "document": "H010_fixed90_i04_actual_3009_and_3045.json",
+          "control": {
+            "body": "H010",
+            "degree": 90,
+            "control_index": 4,
+            "displacement_coordinates": 3009
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "publish-H080-return310-two-original-3599-field-documents",
+  "script": "publish_H080_fixed_sync_return310_two_measured_3599_source_documents_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/publish_H080_fixed_sync_return310_two_measured_3599_source_documents_4f20805d.json",
+    "--plan-sha256",
+    "998cab4ab4e99fcc47a99cd6ae3333a0e484f69792b18e0380055e8176442c9a",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

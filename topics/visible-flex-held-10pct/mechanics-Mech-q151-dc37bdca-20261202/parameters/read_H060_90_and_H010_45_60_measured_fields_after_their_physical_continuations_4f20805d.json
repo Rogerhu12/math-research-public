@@ -1,0 +1,24 @@
+{
+  "endpoint_reader": [
+    "scripts/read_H060_resumed_full_amplitude_from_its_original_material_source_fields_4f20805d.py",
+    "3ff0e5efc650cdec353860544080e38e820a5cbacae66c60db9da6a0f61913ba"
+  ],
+  "intermediate_reader": [
+    "scripts/read_H010_45_and_60_resumed_intermediate_material_controls_4f20805d.py",
+    "889ea2672393e7b6a7d6462e5a0fce04b1f0cc497be098930db5f773dc6afa96"
+  ],
+  "cases": {
+    "H060_90": [
+      "parameters/read_H060_fixed90_original_full_amplitude_source_after_its_measured_start_4f20805d.json",
+      "025b5a2fdab62814dc0fbbb0eefbd48288f745ce5455091c64cd7b9d65ef940c"
+    ],
+    "H010_45": [
+      "parameters/read_H010_fixed45_two_intermediate_fields_after_their_original_eightieth_iterates_4f20805d.json",
+      "8a5e152b98e22d427b528108a992027c09701bd96cf11d3f2f222e39a4d3ef3f"
+    ],
+    "H010_60": [
+      "parameters/read_H010_fixed60_two_intermediate_fields_after_their_original_eightieth_iterates_4f20805d.json",
+      "bdbaefad003c0466da0c26aa2f936927022d8955d9c1e9be968cf09c0f8bce66"
+    ]
+  }
+}
