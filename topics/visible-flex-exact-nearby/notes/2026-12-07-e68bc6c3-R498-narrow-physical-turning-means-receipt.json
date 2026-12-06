@@ -1,18 +1,120 @@
 {
-  "status": "running new physical turning means with narrow true metric radii",
+  "status": "new complete physical turning means certified on the unchanged final field",
   "run": "47693083627",
   "sourceHead": "3606848340b4e073556e3f86de60afd514e1703d",
-  "seconds": 27.644,
+  "seconds": 207.432,
   "identity": {
     "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
     "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
     "fileSha256": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb"
   },
-  "progress": {
-    "stage": "new exact root radii",
-    "metricLeaves": 3500,
-    "last": 5.676300400493604,
-    "rejected": 784,
-    "logWidth": 1.6218025873484337e-19
+  "result": {
+    "status": "directed complete physical turning means with the exact metric primitive",
+    "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "metricPrimitive": {
+      "pieces": 11908,
+      "rejected": 4001,
+      "tolerance": "1e-18",
+      "maxPrimitiveLocalWidth": 1.3864463798260898e-20,
+      "finalLogWidth": 3.1318981533034813e-18,
+      "finalLog": [
+        -4.632203555643406,
+        -4.632203555643404
+      ],
+      "southJoin": [
+        4.631767316312725,
+        4.631767316312727
+      ]
+    },
+    "bounds": [
+      {
+        "side": "south",
+        "rootWindow": [
+          4.67141821484562,
+          4.6714182148456285
+        ],
+        "rootQ160": [
+          "6827285369654282501598337877197869669147582736088",
+          "6827285369654282501598337877197869681236840932234"
+        ],
+        "physicalW": [
+          1.0019709582258167,
+          1.0019709582258176
+        ],
+        "physicalLogW": [
+          0.0019690184360645862,
+          0.001969018436064984
+        ],
+        "physicalU": [
+          0.04466829380807395,
+          0.04466829380807397
+        ],
+        "q0": [
+          1.0070042426722345,
+          1.0070042426723733
+        ],
+        "q0Integer": [
+          "1471738349464636967830807966386974586115997177824",
+          "1471738349464839319171756267459843686384040200008"
+        ],
+        "fractionBits": 160,
+        "nodes": 4096,
+        "completePhysicalStrip": ".017",
+        "rationalPullbackStrip": ".045",
+        "analyticHeightUpper": 3.9499084302079046,
+        "aliasFeeUpper": 4.5375733593030195e-30,
+        "sampleMean": [
+          1.0070042426722345,
+          1.0070042426723733
+        ],
+        "gridWLower": 0.6514641231687317,
+        "gridMinusBttLower": 0.5684004181092291
+      },
+      {
+        "side": "north",
+        "rootWindow": [
+          6.230920331077974,
+          6.230920331077983
+        ],
+        "rootQ160": [
+          "9106500265948876830923871758691998752393616417467",
+          "9106500265948876830923871758691998764482874613613"
+        ],
+        "physicalW": [
+          1.5927925183504474,
+          1.5927925183504532
+        ],
+        "physicalLogW": [
+          0.4654887765885904,
+          0.465488776588594
+        ],
+        "physicalU": [
+          0.3895506599545688,
+          0.3895506599545689
+        ],
+        "q0": [
+          0.9195273961498135,
+          0.919527396149947
+        ],
+        "q0Integer": [
+          "1343890795043574389247461978878957363614841236973",
+          "1343890795043769206910780042156194882774702857302"
+        ],
+        "fractionBits": 160,
+        "nodes": 4096,
+        "completePhysicalStrip": ".017",
+        "rationalPullbackStrip": ".045",
+        "analyticHeightUpper": 3.5775248846536982,
+        "aliasFeeUpper": 4.109786820550112e-30,
+        "sampleMean": [
+          0.9195273961498135,
+          0.919527396149947
+        ],
+        "gridWLower": 1.1534484872056885,
+        "gridMinusBttLower": 0.5001229632962026
+      }
+    ],
+    "scope": "new q0 means only; fixed true field and both genuine roots, no complete return or nonlinear zero"
   }
 }
