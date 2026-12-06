@@ -1,0 +1,223 @@
+{
+  "contract": "19537bfaf87c05bb2a3ff2dcdc59c1d0626273527e25b920574655605cf3be90",
+  "history": [
+    {
+      "iteration": 0,
+      "rule": "G3",
+      "step": 1.0,
+      "energy_J": 0.0017029854599325716,
+      "slope_Nmm": -3.5412416231570996e-06,
+      "search": "current_G3",
+      "real_actions": [
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 2.8044618352891865e-06,
+          "roundoff_scale": 9.67482479643056e-22,
+          "step": 1.0906844932240982,
+          "remaining_linear_residual_l2_ratio": 1.1890458780730886,
+          "energy_slope_Nmm": -3.3361672250535417e-06
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 0.00011890758044645452,
+          "roundoff_scale": 4.414554444046872e-20,
+          "step": 0.03636941824351958,
+          "remaining_linear_residual_l2_ratio": 0.4728714892677039,
+          "energy_slope_Nmm": -3.493450393935161e-06
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 9.788624404499695e-06,
+          "roundoff_scale": 2.910095562012224e-21,
+          "step": 0.06987362393749512,
+          "remaining_linear_residual_l2_ratio": 0.25785524404248533,
+          "energy_slope_Nmm": -3.5412416231570996e-06
+        }
+      ],
+      "search_status": "short physical model ready"
+    },
+    {
+      "iteration": 1,
+      "rule": "G3",
+      "step": 1.0,
+      "energy_J": 0.0017029854338344987,
+      "slope_Nmm": -5.21961884870188e-08,
+      "search": "current_G3",
+      "real_actions": [
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 2.4620660046913627e-06,
+          "roundoff_scale": 7.091392206825301e-22,
+          "step": 0.08260459488471544,
+          "remaining_linear_residual_l2_ratio": 0.8262014784693872,
+          "energy_slope_Nmm": -1.6799954398791254e-08
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 1.1546787707696633e-06,
+          "roundoff_scale": 5.5374696379842325e-22,
+          "step": 0.12023049956800953,
+          "remaining_linear_residual_l2_ratio": 1.099896574150022,
+          "energy_slope_Nmm": -3.3491266755900736e-08
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 3.236378419773857e-06,
+          "roundoff_scale": 1.6059972887529075e-21,
+          "step": 0.076023576913011,
+          "remaining_linear_residual_l2_ratio": 0.5546023230070272,
+          "energy_slope_Nmm": -5.21961884870188e-08
+        }
+      ],
+      "search_status": "short physical model ready"
+    },
+    {
+      "iteration": 2,
+      "rule": "G3",
+      "step": 1.0,
+      "energy_J": 0.0017029854255882699,
+      "slope_Nmm": -1.6492453050508438e-08,
+      "search": "current_G3",
+      "real_actions": [
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 4.473296040951967e-07,
+          "roundoff_scale": 1.4163253352909265e-22,
+          "step": 0.13984289000986508,
+          "remaining_linear_residual_l2_ratio": 1.0164879841292283,
+          "energy_slope_Nmm": -8.747992896035849e-09
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 1.1163828491827763e-06,
+          "roundoff_scale": 4.380244763560432e-22,
+          "step": 0.05789744164867483,
+          "remaining_linear_residual_l2_ratio": 0.7439666407938935,
+          "energy_slope_Nmm": -1.2490235194444668e-08
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 2.995361107225556e-07,
+          "roundoff_scale": 1.3990399513027142e-22,
+          "step": 0.11559146537357727,
+          "remaining_linear_residual_l2_ratio": 0.7866081644598361,
+          "energy_slope_Nmm": -1.6492453050508438e-08
+        }
+      ],
+      "search_status": "short physical model ready"
+    },
+    {
+      "iteration": 3,
+      "rule": "G3",
+      "step": 1.0,
+      "energy_J": 0.0017029854218127815,
+      "slope_Nmm": -7.550980841508394e-09,
+      "search": "current_G3",
+      "real_actions": [
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 5.49255984643638e-07,
+          "roundoff_scale": 1.4831736534166833e-22,
+          "step": 0.0704706691228344,
+          "remaining_linear_residual_l2_ratio": 0.6920632835787038,
+          "energy_slope_Nmm": -2.727668497665815e-09
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 1.8137419289912301e-07,
+          "roundoff_scale": 7.875865391532634e-23,
+          "step": 0.10221139552999399,
+          "remaining_linear_residual_l2_ratio": 0.8715318422899991,
+          "energy_slope_Nmm": -4.622515411352504e-09
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 2.9516123611213476e-07,
+          "roundoff_scale": 1.4948848510661544e-22,
+          "step": 0.09960712168027776,
+          "remaining_linear_residual_l2_ratio": 0.649338538491088,
+          "energy_slope_Nmm": -7.550980841508394e-09
+        }
+      ],
+      "search_status": "short physical model ready"
+    },
+    {
+      "iteration": 4,
+      "rule": "G3",
+      "step": 1.0,
+      "energy_J": 0.0017029854197341768,
+      "slope_Nmm": -4.15720751903117e-09,
+      "search": "current_G3",
+      "real_actions": [
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 1.2694389262149264e-07,
+          "roundoff_scale": 3.9626030460867344e-23,
+          "step": 0.12856226801296314,
+          "remaining_linear_residual_l2_ratio": 0.9880886011017391,
+          "energy_slope_Nmm": -2.0981612509349834e-09
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 2.728622404690763e-07,
+          "roundoff_scale": 1.0603010189321858e-22,
+          "step": 0.05839473263672549,
+          "remaining_linear_residual_l2_ratio": 0.7325537312113785,
+          "energy_slope_Nmm": -3.0286064288609975e-09
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 6.796231238966115e-08,
+          "roundoff_scale": 3.447749361533858e-23,
+          "step": 0.12886535044750613,
+          "remaining_linear_residual_l2_ratio": 0.897778060718547,
+          "energy_slope_Nmm": -4.15720751903117e-09
+        }
+      ],
+      "search_status": "short physical model ready"
+    },
+    {
+      "iteration": 5,
+      "rule": "G3",
+      "step": 1.0,
+      "energy_J": 0.0017029854184566152,
+      "slope_Nmm": -2.555122223443557e-09,
+      "search": "current_G3",
+      "real_actions": [
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 1.9086059463441337e-07,
+          "roundoff_scale": 5.142478563698862e-23,
+          "step": 0.06892017636680782,
+          "remaining_linear_residual_l2_ratio": 0.6873288413439569,
+          "energy_slope_Nmm": -9.06586051500971e-10
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 6.482125914957562e-08,
+          "roundoff_scale": 2.7847342679045464e-23,
+          "step": 0.0958681453455749,
+          "remaining_linear_residual_l2_ratio": 0.8535786121345896,
+          "energy_slope_Nmm": -1.5023388817160602e-09
+        },
+        {
+          "source_blocks": 328,
+          "d_H_d_Nmm": 8.724898818384907e-08,
+          "roundoff_scale": 4.5872558762867495e-23,
+          "step": 0.10984727875650974,
+          "remaining_linear_residual_l2_ratio": 0.7213255470806759,
+          "energy_slope_Nmm": -2.555122223443557e-09
+        }
+      ],
+      "search_status": "short physical model ready"
+    }
+  ],
+  "source": "G3",
+  "field": {
+    "member": "correction/454180bda2e21c86b2ff3291ed32615b96a6fb18f9a0061ac9260fc36697011d.npz",
+    "x_sha256": "454180bda2e21c86b2ff3291ed32615b96a6fb18f9a0061ac9260fc36697011d",
+    "g_sha256": "bb68fbb6b66938d8bd2038c4d530e5224e1800e500fded39ab7847d8982c6b9b",
+    "sha256": "2350dce657131d612f2335e9d4dd541b1ee4cec4e8a8335b0734fdd3849edd57",
+    "iteration": 6
+  }
+}
