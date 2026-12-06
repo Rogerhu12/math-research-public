@@ -198,6 +198,10 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_retained_sources_and_completed_operations_274_02_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_saved_field_index_members_and_completed_runtime_reports_276_01_4f20805d.json",
+                  "q151-retained-preservation-members-and-closed-run-operations-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json",
+                  "q151-retained-preservation-members-and-closed-run-operations-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -207,6 +211,8 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_saved_field_index_members_and_completed_runtime_reports_276_01_4f20805d.json": "5c71172416c34f41a6995975312fda0f4f7c37c364624816b3a99ddcf0e0f39e",
+                "archived_saved_field_index_members_and_completed_runtime_reports_276_02_4f20805d.json": "9f67e29c6bd608f09ca6936cb149fb569d6f796edc759587585ef31d22bdc1fb",
                 "archived_retained_sources_and_completed_operations_274_01_4f20805d.json": "3cb2657afc10358f6d06ea2e31543a26210dfcb5e2e1dab90592b4ef44b7f4cd",
                 "archived_retained_sources_and_completed_operations_274_02_4f20805d.json": "18d8316f666f7e9ec5e43d8a3427dc0beafd5f623fc2f24ca52a4558d92826b5",
                 "archived_copied_chronological_node_receipts_4f20805d.json": "1f89b2d37787cbffcdc0a808ea2a42b934608c7510e20cfd813b884ddd9149f4",
@@ -397,6 +403,22 @@ def main():
                 output_document = (len(parts) >= 6 and parts[4] == "output"
                                    and item["record_type"] != "publication_merge_receipt")
                 source_statistics = in_case and name.name in allowed_names and (case_document or output_document)
+            if item.get("record_type") == "archived_field_shard_index":
+                parts = name.parts
+                source_statistics = (
+                    len(parts) == 7 and parts[:3] == ("results", "runs", "47577725236")
+                    and parts[3] == "extension-1-five-shells-625-original-amplitude-fields-and-same-state-source-gradients"
+                    and parts[4:6] == ("output", "numerical")
+                    and re.fullmatch(r"original_[0-9]+_(?:H010|H020|H040|H080|D060)_a(?:0|30|45|60|90)\.json", parts[6]) is not None
+                    and item["archive_member"] == "/".join(parts[5:]))
+            if item.get("record_type") == "closed_mapped_material_transport":
+                parts = name.parts
+                source_statistics = (
+                    len(parts) == 6 and parts[:2] == ("results", "runs") and parts[2].isdigit()
+                    and re.fullmatch(r"extension-1-[A-Za-z0-9._-]+", parts[3]) is not None
+                    and parts[4] == "output" and parts[5] in (
+                        "mapped_samples.json", "connected_wall_mapped_samples.json", "M11_endpoint_work_mapped_samples.json",
+                        "fold_mapped_samples.json", "zero_mapped_samples.json"))
             if item.get("record_type") == "completed_identical_reference_copy":
                 parts = name.parts
                 retained = Path(item["retained_regular_path"])
