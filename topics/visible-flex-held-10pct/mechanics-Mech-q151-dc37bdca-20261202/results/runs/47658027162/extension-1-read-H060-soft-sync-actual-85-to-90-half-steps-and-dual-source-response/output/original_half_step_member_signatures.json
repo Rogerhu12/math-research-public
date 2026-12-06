@@ -1,0 +1,90 @@
+{
+  "held_85_to_90_step_2p5/angle_step_comparison.json": {
+    "bytes": 29799,
+    "sha256": "5463507caa703248291d8d345773e838d5f988a91febf27fe5918151c17e7f58"
+  },
+  "held_85_to_90_step_2p5/source_path_progress.json": {
+    "bytes": 7271,
+    "sha256": "14e528c908898f75b77afb9926c69d127cdbfb3cde81457ece198b955770e719"
+  },
+  "source_path_progress.json": {
+    "bytes": 26677,
+    "sha256": "fb1dc6decb3b72995abc4bf307ae5318828635dca08a46ebf8e55ed218bd8405"
+  },
+  "held_85_to_90_step_2p5/path_objects/34378a6e996dfda137aab0872453b6c19da01b188b00c291e2627f32818a95d9.json": {
+    "bytes": 4816,
+    "sha256": "34378a6e996dfda137aab0872453b6c19da01b188b00c291e2627f32818a95d9"
+  },
+  "held_85_to_90_step_2p5/source_step_016.json": {
+    "bytes": 4816,
+    "sha256": "34378a6e996dfda137aab0872453b6c19da01b188b00c291e2627f32818a95d9"
+  },
+  "held_85_to_90_step_2p5/path_objects/ba7c9228bfdd82214279d391ea58ba1d7244659f70df2b0e9d23c4613c1df5e5.npz": {
+    "bytes": 5402,
+    "sha256": "ba7c9228bfdd82214279d391ea58ba1d7244659f70df2b0e9d23c4613c1df5e5"
+  },
+  "held_85_to_90_step_2p5/path_objects/28da6b4f726f54f3d0d4231b037750c64387189e27d9857c61bd4a2ed340401e.json": {
+    "bytes": 4616,
+    "sha256": "28da6b4f726f54f3d0d4231b037750c64387189e27d9857c61bd4a2ed340401e"
+  },
+  "held_85_to_90_step_2p5/source_step_017.json": {
+    "bytes": 4616,
+    "sha256": "28da6b4f726f54f3d0d4231b037750c64387189e27d9857c61bd4a2ed340401e"
+  },
+  "held_85_to_90_step_2p5/path_objects/9937c85ab670c9ba1117d8d727f12e578ae04234bdfafd6726b7386aa5b90393.npz": {
+    "bytes": 5401,
+    "sha256": "9937c85ab670c9ba1117d8d727f12e578ae04234bdfafd6726b7386aa5b90393"
+  },
+  "held_85_to_90_step_2p5/path_objects/b845f830013070c3e479a1154750ca6ebd07fa1a99f30a53a397583186f909fc.json": {
+    "bytes": 4356,
+    "sha256": "b845f830013070c3e479a1154750ca6ebd07fa1a99f30a53a397583186f909fc"
+  },
+  "held_85_to_90_step_2p5/source_step_018.json": {
+    "bytes": 4356,
+    "sha256": "b845f830013070c3e479a1154750ca6ebd07fa1a99f30a53a397583186f909fc"
+  },
+  "held_85_to_90_step_2p5/path_objects/ef7c8b249de0381ffbdb53e346a9ba64b8c6a326a9cfb38f279cfd1a223ec01c.npz": {
+    "bytes": 5404,
+    "sha256": "ef7c8b249de0381ffbdb53e346a9ba64b8c6a326a9cfb38f279cfd1a223ec01c"
+  },
+  "held_85_to_90_step_2p5/materials/saved_g5_87fbbe25b0a88d0e26dc3f528f9eefe8e435a52b28ef73f6292501ed879f197c.npz": {
+    "bytes": 6028,
+    "sha256": "1f6239e6040fc95db9d811f268be66666256cd554038317d12761f170cbd5743"
+  },
+  "held_85_to_90_step_2p5/path_objects/8752d24be74f1ca309e4f736cf5e4dc7c5963562ab850a4c7f91d9ac420db80e.json": {
+    "bytes": 4744,
+    "sha256": "8752d24be74f1ca309e4f736cf5e4dc7c5963562ab850a4c7f91d9ac420db80e"
+  },
+  "held_85_to_90_step_2p5/source_step_019.json": {
+    "bytes": 4744,
+    "sha256": "8752d24be74f1ca309e4f736cf5e4dc7c5963562ab850a4c7f91d9ac420db80e"
+  },
+  "held_85_to_90_step_2p5/path_objects/db6695e626ea7ed9f393fe981809fb22181402901783156d3df228328dfef701.npz": {
+    "bytes": 5413,
+    "sha256": "db6695e626ea7ed9f393fe981809fb22181402901783156d3df228328dfef701"
+  },
+  "held_85_to_90_step_2p5/materials/saved_g5_354378fa3dfc8801b35def5b0282a53f091d95cf7b3b12b31af8c796dfbf756e.npz": {
+    "bytes": 6051,
+    "sha256": "0a086c2df24b4846e24a325b83baae8bb03c285e46b8d731db4cb1e5341e7c88"
+  },
+  "path_objects/52d6b72cd04b2b7929895a8cfd877f2ce3a850006c6f5dab6b0e7e1fc2149a4e.json": {
+    "bytes": 4625,
+    "sha256": "52d6b72cd04b2b7929895a8cfd877f2ce3a850006c6f5dab6b0e7e1fc2149a4e"
+  },
+  "source_step_018.json": {
+    "bytes": 4625,
+    "sha256": "52d6b72cd04b2b7929895a8cfd877f2ce3a850006c6f5dab6b0e7e1fc2149a4e"
+  },
+  "path_objects/9cf4652dffadf256dcfc0c2b5d33d4ca690afd6fde7fbe201cd85e9f75fb5cec.npz": {
+    "bytes": 5431,
+    "sha256": "9cf4652dffadf256dcfc0c2b5d33d4ca690afd6fde7fbe201cd85e9f75fb5cec"
+  },
+  "held_85_to_90_step_2p5/physical_019.json": {
+    "bytes": 17758,
+    "sha256": "5a929a9f7566a3421b7b57b0c2fa2dfeb19340ac1445b8de858c4b318a047764"
+  },
+  "physical_018.json": {
+    "bytes": 17728,
+    "sha256": "2f0d3d86f64a14cc66220ae10f4d1d50fb0c3ba6bafd65ac19a20ef153d55172"
+  }
+}
