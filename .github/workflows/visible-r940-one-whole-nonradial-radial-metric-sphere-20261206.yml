@@ -1,0 +1,71 @@
+name: One whole nonradial closed surface with a fixed rotational metric
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/run-one-whole-nonradial-radial-metric-sphere-20261206.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r940-one-whole-nonradial-radial-metric-bvp-20261206
+  cancel-in-progress: false
+jobs:
+  actual-whole-radial-metric-bvp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      SCRIPT: topics/visible-flex-new-mechanism/scripts/r940_solve_one_entire_nonradial_closed_surface_with_a_common_rotational_metric_and_the_true_periodic_stadium_belt.py
+      CONFIG: topics/visible-flex-new-mechanism/computations/20261206-one-entire-nonradial-sphere-with-a-fixed-rotational-metric.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_one_entire_nonradial_closed_surface_with_a_common_rotational_metric_and_the_true_periodic_stadium_belt.py
+            /topics/visible-flex-new-mechanism/computations/20261206-one-entire-nonradial-sphere-with-a-fixed-rotational-metric.json
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py
+      - name: Verify current rules and literal whole-belt input
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,os
+          def blob(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()
+          pairs=[('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+                 ('topics/visible-flex-new-mechanism/README.md','54ea7190110fd3437ef032ea4d51363d401ac264'),
+                 (os.environ['SCRIPT'],'a73f0444da165885dd4d0ab2caeca9a492a0d092'),(os.environ['CONFIG'],'41dba13620f6190da13b9d33d8b11de086afd76e'),
+                 ('topics/visible-flex-new-mechanism/scripts/r940_transport_two_opposed_stadium_axes_through_an_entire_isometric_constant_negative_curvature_belt_in_all_phases.py','bd8c05633dfba6d46899bd656c6bb3448e8f753a')]
+          for name,want in pairs:
+              actual=blob(Path(name).read_bytes())
+              assert actual==want,(name,actual,want)
+              print('LITERAL_RADIAL_BVP_INPUT',name,actual,flush=True)
+          compile(Path(os.environ['SCRIPT']).read_bytes(),os.environ['SCRIPT'],'exec')
+          PY
+      - name: Prepare the physical metric solver
+        run: |
+          python3 -m venv "$RUNNER_TEMP/one-radial-sphere-runtime"
+          "$RUNNER_TEMP/one-radial-sphere-runtime/bin/pip" install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve the actual complete sphere with both reflected caps and one target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          "$RUNNER_TEMP/one-radial-sphere-runtime/bin/python" "$SCRIPT" --config "$CONFIG" --out one-complete-radial-metric-sphere
+      - name: Preserve the entire physical fields, fixed-target candidates and actual histories
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: one-complete-radial-metric-sphere
+          path: one-complete-radial-metric-sphere/
+          if-no-files-found: error
+          retention-days: 45
