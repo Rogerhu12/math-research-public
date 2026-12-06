@@ -1,0 +1,8 @@
+{
+  "source_commit": "26dce30b67d72cac8c3d668e132a06226fa01bf7",
+  "retained_current_manifest": "results/runs/47679276088/extension-1-read-H040-fixed-free-269-and-soft-sync-274-actual-held-controls/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2232,
+  "tracked_directory_before_bytes": 199938314,
+  "registry_sha256": "fb0e63da78cd744f380f4b31dcc5283303c2f1444a8b8cb58e53ea42a88cf159"
+}
