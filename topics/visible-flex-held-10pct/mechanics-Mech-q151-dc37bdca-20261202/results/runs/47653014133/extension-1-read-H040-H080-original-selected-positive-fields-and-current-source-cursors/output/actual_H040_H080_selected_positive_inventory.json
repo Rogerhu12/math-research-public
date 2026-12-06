@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "archive": {
+        "archive_bytes": 217029835,
+        "archive_id": 15987129445,
+        "archive_name": "q151-extension-47624028778-1-H040-actual-selected-positive-amplitudes-with-matching-source-gradients",
+        "archive_sha256": "55e8ed7484ff2d55d54a4fdad99ebe3d42fc96a426f375dc85c9f7a2756a92a5",
+        "job_id": 146001967780,
+        "run_id": 47624028778,
+        "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d"
+      },
+      "body": "H040",
+      "file": "H040/actual_selected_positive_sources_and_saved_fields.json",
+      "remaining": [
+        4500,
+        6000,
+        9000
+      ],
+      "sha256": "a19b85a8070fa4e53fe608e65344ed257c836aac689a9b86531f9a97cea72f24",
+      "stationary": [
+        3000,
+        3003
+      ]
+    },
+    {
+      "archive": {
+        "archive_bytes": 216795484,
+        "archive_id": 15987780303,
+        "archive_name": "q151-extension-47624028778-1-H080-actual-selected-positive-amplitudes-with-matching-source-gradients",
+        "archive_sha256": "e65010089f88d8cb90c50b8225637395eaa23ff97ccc5af0a7427c6795dc4cc6",
+        "job_id": 146001967693,
+        "run_id": 47624028778,
+        "source_commit": "6dd20860b8e5f536912d8dbaaedd588a25d10f2d"
+      },
+      "body": "H080",
+      "file": "H080/actual_selected_positive_sources_and_saved_fields.json",
+      "remaining": [
+        6000,
+        9000
+      ],
+      "sha256": "1efd341c550cc4f776ea32c1f9c3b541a63b0815cd904e8b8111b4dac976d125",
+      "stationary": [
+        3000,
+        4500
+      ]
+    }
+  ],
+  "new_equilibria": 0,
+  "new_integrations": 0
+}
