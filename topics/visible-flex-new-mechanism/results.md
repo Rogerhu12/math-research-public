@@ -102,3 +102,9 @@
 - [释放全部端点位置的两正交分支宏下界](notes/2026-12-07-all-endpoint-positions-are-free-and-two-global-orthogonal-minima-retain-the-material-macro.md)：新完整族的可检验约束及唯一实际续算。
 - [固定P4初g的一个自由点厚度反证](results/R940-one-free-material-point-rules-out-every-thick-completion-of-the-fixed-nonreal-sphere-at-the-prescribed-quarter-pi-hard-phase.md)，及[原正相全段分类](https://github.com/Rogerhu12/math-research-public/commit/184ca5dc1b07aced9d0cbedc1188866e92eac674)。
 - [固定原生Enneper初g的三个位置反证](results/R940-a-single-complementary-material-point-obstructs-the-prescribed-full-Enneper-motion-on-the-fixed-thick-source-sphere.md)：裸弦全对门通过仍不足，明确须改的初内距条件。
+
+- [The complete prescribed P4 phase interval and the genuine whole-hard-disk marked-motion bound](results/R940-every-phase-of-the-fixed-nonreal-hard-disk-either-has-insufficient-marked-motion-or-excludes-the-required-thick-completion.md)
+
+- [An exact four-dimensional simplex test for the five physical balls](results/R940-five-rational-spheres-lift-to-a-simplex-whose-concave-minimum-excludes-the-entire-physical-endpoint.md)
+
+- [Separating the fixed initial cap from geodesics and path fractions in arbitrary completions](results/R940-the-five-active-nonreal-sphere-obstruction-has-not-transferred-to-geodesic-points-forced-by-the-prescribed-hard-disk-alone.md)
