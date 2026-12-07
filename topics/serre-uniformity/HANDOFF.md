@@ -8,13 +8,17 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成：须全部
 
 ## 实际pull、规则与恢复
 
-2026-12-07 10:43:46 UTC公库实际git pull --rebase成功HEAD60a21ad6cc7273833c369b7475ce30d1465d27ca；10:43:52私库成功HEADbbdaee7f96b51194b5bd2dcfc5f1af1e78ff4adb。run47758374113/job146573605443完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714全未变。下一双库实pull≤11:43 UTC。
+2026-12-07 11:05:35 UTC公库实际git pull --rebase成功HEAD3c86c9004b9ef51853afbcfc8f88892dba9d843a；11:10:49私库成功HEAD21206e4ff33dacf7adc627fd0b3ca7827e249c04。run47758374113/job146585909114完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤12:05 UTC。
 
-R2100对角首次CAS10:43:32 UNKNOWN后立即实际双pull；fresh核仍旧H和原R2100，失败ad5a6e06未落地，已从fresh树重建。10:23 API限流403，10:28单次退避恢复；两本地pull各40秒exit124没有作为成功。10:29实际双pull全文读；R2102首次CAS10:31:08 UNKNOWN后立即再实际双pull，fresh534420ea仍旧H且新页无，确认失败357f7bdf未落地；fresh树重建成功818edbcc。所有更早收据在log及前档。API读取不冒充pull。每次pull比README blobs，有变只读diff立刻执行；至少每小时。CAS/non-ff/409/未知写结果后立即实pull，读新日志和规则后从fresh树重建，不重放失败树、不force。
+R2102正接触首次CAS11:05:20 UNKNOWN后立即触发上述实际双pull；完整读日志并fresh核仍旧H/旧R2102，失败0bc1a3b36819af40a79f9822a5bbf2a80c31fc0f未落地，已换fresh树重建。更早CAS、限流与终端超时收据见log及前档。API读取不冒充pull。每次pull比README blobs，有变只读diff立刻执行，至少每小时。CAS/non-ff/409/未知写后立即实pull，读日志和规则后fresh重建，不重放、不force。
 
 根LOG不动；Markdown<100KB，HANDOFF<10KB，open尽量<30KB。凭据只CLI/env，禁文件/输出/提交。原p探针DONE含983/run47187329247，禁扩扫重跑；固定证明证书可。工作区近满时用/dev/shm，不删别题。终端频繁掉线重连，本地旧checkout先核；恢复目录/workspace/scratch/b147cc10ef34/serre-recovery-20261207，直连git可能超时，继续可用仓库接口。
 
 ## 最新正式结论
+
+- **R2102应用补充：正接触的全部Cartan共同号**：[同一R2102附录](results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md)。q≥5、v_qJ正且非3倍时同一真几何C₃给εp|D_q=δ|D_q，含q=p；真野3同样。实k有q7mod12或5/11两接触，或奇次奇极点配q5（及7/11对），全P²≲D_k^(1/2+ε)；b6u5实k配7/11接触或野3补全部局部镜像类。v₃J0且(J/3)=sgn(J−1728)时任二型全P亦同界；b6u5实k的v₃J正、k₃非裂只对全部p1mod3层给此界（v₃J>3自动）。无效常数与任大D不消，非新绝对界。
+
+源50b2cf29/blob54141bbd全文root和kummer核通过。R2100对角补充成功e55f6fd1b7fa0cbbaae743972a4d69c6ceb8111f/blobe25009cc6b42ca06162559a61c220ca33fe277cb。
 
 - **R2100应用补充：原Gaussian对角的全层见证**：[同一R2100附录](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。负平方c₄的J=1728U²/(U²+V²)在原同一n再取t′=4UV/2^a，U,V,U±V每e|P分别迫4e|r−χi(r)，全部四组见证互异。由此全整数A的x³+3A²x+(2A³±B)，当B支撑不能提供大p模数时全p37排；特别B1全A，分子和c₆均可非立方。此为R2100已有原则的真实新消费，轴上单位常数族不重复计数。
 
@@ -36,11 +40,11 @@ R2098全部非同二号相容组P_s²≲(3DU)^(1+ε)、J>1728真c一次全负、
 
 1. 拟R2104 primitive母稿：a40d9491fd66be31cf0a6d36b44f47e85514acea/blob7a427999115ab76bd5f6691abd7951e3c3c327d6，notes/2026-12-07-primitive-short-equations-with-an-odd-perfect-power-constant-term.md。root全文与BVY原表已核，height独核。全(A,B)=1的原K仅{i,M}真二表；B=b^p奇则全p37，故B±1全A；4∥B全空（共同奇因子仅1/3mod8亦全空）；4|B,3∤A,B去6部分pth幂全排，单位E±27完整2下降付。等待合并height线性幂最终全B升级，不拆小号。
 
-2. height线性母稿5878b23b5eb9549dca5d98477cb3d66a1869f22f/bloba6adff915f098b98e346c09e33e435c591b0b16c，notes/2026-12-07-a-perfect-power-in-the-linear-coefficient-of-a-primitive-short-equation.md。root全文已读，待BS原§2–3精确复核。B奇、A3u、u去6所有估值p整除全排；原K=M迫5|u，aux层24在5乘性同余但唯一a5−2，det32排。一般squarefree P0真实不整除支撑S在同一个S₂(24S)整Hecke determinant，非深层。全B/96层升级仍未冻结。
+2. height全A或B母稿27dad2a0e51b543d6ce2d553d58ad59e8c7a98f0/blob76b05d756749c37e75e6cd6b3f6733c39aa0b130，notes/2026-12-07-a-perfect-power-in-the-linear-coefficient-of-a-primitive-short-equation.md。root全文已读；BS原§2、Cor3.1、Lem3.2–3.3及BVY原表直接核。任一primitive短系数在6外所有估值p整除全p37排；三核24/96/162，root fixed96模型7迹±4已实际计数，81/54/162原谱正在核。一般squarefree P0与24S的真Hecke determinant非深层。
 
-3. global aux24最终ebab2d81f6e42d185caef5b9d1a490ef970fee6e/blob7590d4a071f69fe5246cbea138c8992f9b749669，notes/2026-12-07-the-level-twenty-four-frey-curve-at-the-original-cubic-c6-primes.md，root待读；height/kummer独核。拟与41b098a04e417dd2f8f6e913cf1cd56f9b0b140a/blob83b49b4a4ac0a136844d7a2e5bebd69506a73ee6的三处/密度源同母R2105。c₆cube全p1mod3空、K在5/7/11/13全裂、真5理想阶≥5，故hK≤4全排；primitive(A,2v³)=1全v因此全p37；大K仍留。完整原level与辛性尚须根审，不提前覆盖。
+3. global aux24最终85e1c719518cf5c1a318f033d07d8e899360cc3d/blobed377f5e72a406d75ee5d902e4fffac4fe96ef8d，notes/2026-12-07-the-level-twenty-four-frey-curve-at-the-original-cubic-c6-primes.md。root全文已读前版8a879，最新hK≤5及q≥p²/4待读diff；height/kummer独核。拟与41b098a04e417dd2f8f6e913cf1cd56f9b0b140a/blob83b49b4a4ac0a136844d7a2e5bebd69506a73ee6的三处/密度源同母R2105。c₆cube全p1mod3空、K在5/7/11/13全裂、primitive(A,2v³)=1全v全p37；完整接口尚须根审，不提前覆盖。
 
-4. height共同C₃源50b2cf290adfa71c47fc84d733a3d33125b8bcb1/blob54141bbdb0661d210d5bc4219294663c36919764，notes/2026-12-07-simultaneous-cartan-signs-at-a-positive-cubic-contact.md。root全文核，通过同一真实D_q的δ=εp，q5/7/11mod12和真野3构造同一全负，拟增补R2102消费者；最后p1正3迹及3普通unit行kummer已全文独核通过。全部k1/i仍守R2065常数。
+4. 共同C₃与三处源已正式并入R2102应用。没有条件的任大D仍开。
 
 5. kummer全primitive固定CM标定在写：K{i,M}真λ与固定{2,3}单位扭同构，并拟提升全实际P。5处Gaussian立方角消除已是R1332，不重记；两固定小素钉同一Q同源类，不能拿有限迹断言原E同源。Gaussian/三次范数的新数值界往往已被R2100更强轴界覆盖，只保新P²同余及同一对象。
 

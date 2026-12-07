@@ -440,3 +440,15 @@ R2102恢复后成功818edbccc3390de2e81b14c98242b964c389950b，逐字核blobd73a
 R2103成功b1252674866b4fe57059642d1c801b1579ba0592/blob2a5a4169f6eb08077fac8cc9f2ae531ec00ca870逐字回读。HANDOFF当前9638B，逐字归档至R2103，再压缩当前交接以守10KB限额；旧精确前提不撤回。
 
 R2100对角应用首次CAS10:43:32 UNKNOWN，失败commitad5a6e06477bd584e839c6def054a0eee585f1f8未落地，fresh读取H仍R2103、R2100逐字仍初版。已同次立即rerun实际双pull：2026-12-07 10:43:46 UTC公库实际git pull --rebase成功HEAD60a21ad6cc7273833c369b7475ce30d1465d27ca；10:43:52私库成功HEADbbdaee7f96b51194b5bd2dcfc5f1af1e78ff4adb。run47758374113/job146573605443完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714全未变。下一双库实pull≤11:43 UTC。 完整日志含两库真实fast-forward与规则blob均读；只从fresh基树新建，不重用失败树。
+
+## 2026-12-07 — R2102应用补充：同一正三次接触与三处符号
+
+- **R2102应用补充：正接触的全部Cartan共同号**：[同一R2102附录](results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md)。q≥5、v_qJ正且非3倍时同一真几何C₃给εp|D_q=δ|D_q，含q=p；真野3同样。实k有q7mod12或5/11两接触，或奇次奇极点配q5（及7/11对），全P²≲D_k^(1/2+ε)；b6u5实k配7/11接触或野3补全部局部镜像类。v₃J0且(J/3)=sgn(J−1728)时任二型全P亦同界；b6u5实k的v₃J正、k₃非裂只对全部p1mod3层给此界（v₃J>3自动）。无效常数与任大D不消，非新绝对界。
+
+50b2cf29/blob54141bbd全文root核，共同C₃由同一D_q真实几何自同构读两种共轭号；p=q用原p处SS/inert真输入，不把prime-to-q忠实性误用在残余素。kummer独核主体及最终q3两段通过。普通模型a₁1,Δ=−a₆−432a₆²的Hensel单位解、每个真F3的0/±3迹及同一乘积符号逐项核。此是R2090/R2102的实际消费者，不新立弱分析窗口。
+
+R2100对角补充成功e55f6fd1b7fa0cbbaae743972a4d69c6ceb8111f，逐字核新blobe25009cc6b42ca06162559a61c220ca33fe277cb。height新note写409后root同次立即触发实际双pull：2026-12-07 10:49:40 UTC公库实际git pull --rebase成功HEAD47c7a13a63795f4096fdb854613f400041703409；10:49:48私库成功HEAD59ea10c865accc76fab7bbd300b0266c46f44d86。run47758374113/job146576946648完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤11:49 UTC。 height亦报告自己10:49稀疏公共检出实际pull到d7230d93dc461f243e4624c6ab3efcb865596476，两README同上述不变；其fresh重试已成功27dad2a0。原终端又offline不影响继续。
+
+### 2026-12-07 11:10 UTC — R2102正接触提交恢复与真实双pull
+
+首次payload因HANDOFF10020B在API写入之前被本地尺寸门槛拦下；缩至9820B后首次CAS于11:05:20回UNKNOWN，失败对象0bc1a3b36819af40a79f9822a5bbf2a80c31fc0f未落地。立即重跑实际pull工作流run47758374113/job146585909114，公库11:05:35 HEAD3c86c9004b9ef51853afbcfc8f88892dba9d843a，私库11:10:49 HEAD21206e4ff33dacf7adc627fd0b3ca7827e249c04；完整setup至cleaning日志root已读。三份README blobs分别b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714，均未变。fresh main逐字旧H与旧R2102仍一致，故废弃失败树，从新main基树重建此附录及五元。下一实pull≤12:05 UTC。
