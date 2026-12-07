@@ -1,0 +1,33 @@
+name: Design the closed initial shape with all material velocities eliminated
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-closed-initial-shape-after-whole-velocity-projection-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47774072370
+          name: actual-analytic-whole-closed-reference-47774072370-1
+          github-token: ${{ github.token }}
+          path: actual
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_design_a_complete_closed_reference_by_projecting_its_marker_velocity_before_moving_the_initial_shape.py actual out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-whole-shape-gradient-and-projected-material-velocities
+          path: out
