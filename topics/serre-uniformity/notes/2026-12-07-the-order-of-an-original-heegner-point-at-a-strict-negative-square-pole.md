@@ -86,3 +86,83 @@ where the arrow is the norm. This parametrization identifies the smooth group wi
 Changing the square root inverts \(z_q\) and preserves the test. This gives an actual reduction test on any specified basic Heegner point and includes the branch with completely \(p\)-prime Tamagawa product. Establishing a violation on all original curves in that branch would require an additional nondivisibility input.
 
 For \(W=V\), \(uv\) square and \(u,v>1\), the inverse twist is \(E=C\). The two original independent rational points give rank at least two. Gross–Zagier–Kolyvagin then forces every such basic Heegner point on this curve to be torsion, and \(E(H)[p]=0\) makes these tests automatic on this member of the pair.
+
+## 7. A basic Heegner point that excludes all exceptional primes on the smallest two-prime CM support
+
+This application uses the positive CM comparison already supplied by the original curve. It does **not** require a match of the two-division fields. Write the associated curve as \(A_b:y^2=x^3+b^2\), so that multiplying \(b\) by a rational cube leaves its rational isomorphism class unchanged. Assume \(u,v>1\), and that \(C\) has nonsplit multiplicative reduction at every \(q\mid uv\), equivalently \((3/q)=-1\) at each such \(q\). If
+\[
+ [b]=[4n]\text{ in }\mathbf Q^\times/\mathbf Q^{\times3},
+ \qquad n>0\text{ cube-free},\qquad \operatorname{rad}(n)=5\cdot7,
+ \tag{5}
+\]
+then there is **no** original exceptional \(p>37\), at any depth. In terms of the cube-free part of \(b\), this is the complete first two-prime support \(R=35\) with \(v_2(b)=2\bmod3,\ v_3(b)=0\bmod3\). Both a positive and a negative local cubic orientation are allowed. The proof in the two rank-one cases supplies a basic Heegner point indivisible by every prime \(p>37\) in one fixed imaginary quadratic field.
+
+Indeed R2112 transfers the full Kummer image of \(C(\mathbf Q)/P\) into \(\operatorname{Sel}_P(A_b/\mathbf Q)\) under these pole conditions. At a nonsplit multiplicative pole the rational component group has order at most two. After restricting to the maximal unramified extension, the smooth group is \(P\)-divisible, so every local Kummer class is unramified and is in the good Mordell curve's Kummer image. Away from the poles the common good models and the finite-flat comparison at \(p\) are those in R2112. The two original rational sections are independent for \(u,v>1\); hence the **saturated rational Mordell–Weil group** has rank at least two and its image contains \((\mathbf Z/P)^2\). This applies even if the two displayed sections do not generate a \(p\)-saturated subgroup.
+
+For the odd integer \(n\) of (5) set \(E_n:Y^2+Y=X^3+(n^2-1)/4\). The transformation \(x=4X,\ y=8Y+4\) identifies this model with \(A_{4n}\). The four possibilities, written in Cremona numbering, are as follows.
+
+| \(n\) | Curve | Rank over \(\mathbf Q\) | Generator of the free part if the rank is one |
+|---:|---|---:|---|
+| \(35\) | 33075ci1 | 1 | \([-6:9:1]\) |
+| \(175\) | 33075v1 | 0 | |
+| \(245\) | 11025j1 | 0 | |
+| \(1225\) | 33075ch1 | 1 | \([37758:448244:343]\) |
+
+Here the projective coordinates mean \(X=X_0/Z_0,\ Y=Y_0/Z_0\). In all four rows \(E_n(\mathbf Q)_{\rm tors}\) has order three. The models, optimality code 1, and Manin constant 1 are certified by Cremona's modular-symbol and saturation tables. In particular the modular parametrization used below is the optimal one, normalized at infinity; the integral in the Gross–Zagier formula uses its Néron differential. No isogeny of unknown degree is used. See also the computed Manin constant for every optimal conductor at most 60000, Grigorov–Jorza–Patrikis–Stein–Tarnita, Prop. 3.18. In each rank-zero row the **exact modular-symbol** analytic BSD quotient is 1, so Burungale–Flach, Cor. 2 and its rational CM consequence, gives trivial Tate–Shafarevich group, contradicting the transfer. The printed rank-one analytic Sha entries are not used. [Cremona's data and exactness conventions](https://johncremona.github.io/ecdata/); [generators](https://github.com/JohnCremona/ecdata/tree/master/allgens); [optimality and Manin constants](https://github.com/JohnCremona/ecdata/tree/master/opt_man); [rank-zero modular symbols](https://github.com/JohnCremona/ecdata/tree/master/allbsd); [Burungale–Flach](https://arxiv.org/abs/2206.09874).
+
+For both rank-one rows take \(H=\mathbf Q(\sqrt{-59})\). The discriminant is \(-59\), and \(3,5,7\) split, since \(-59\) is congruent to \(1,1,4\) at those primes. Thus this is a Heegner field for \(N=33075\). Its only units are \(\pm1\). Write \(Y_H\) for the trace of the conductor-one point under the optimal parametrization. The following bounds use only fixed-curve calculations:
+\[
+\begin{array}{c|cc|c}
+ n&L'(E_n,1)&L(E_n^{(-59)},1)&
+       \Omega_n=\int_{E_n(\mathbf R)}|\omega|\\ \hline
+ 35 &(3.95,3.97)&(2.18,2.21)&(1.61,1.63)\\
+ 1225 &(4.46,4.48)&(0.66,0.68)&(0.49,0.50).
+\end{array} \tag{6}
+\]
+In particular \(L(E_n/H,s)\) has a simple zero at one. Write \(\Lambda_n\) for the period lattice of \(\omega=dX/(2Y+1)\). Gross–Zagier for the traced point, with \(u_H=\#\mathcal O_H^\times/2=1\) and \(c_\varphi=1\), gives
+\[
+ h_H(Y_H)=
+ \frac{\sqrt{59}\,L'(E_n,1)L(E_n^{(-59)},1)}
+ {2\,{\rm area}(\mathbf C/\Lambda_n)} .
+\]
+The height \(h_H\) is relative to \(H\); it restricts to twice the rational height. These are (3.2), (3.5) and Lemma 3.19 in Grigorov et al.; for the Galois and Kolyvagin hypotheses we use the later corrected theorem of Matar–Nekovář. The factor \(\deg\varphi\) cancels after writing the Petersson norm as the period integral using \(\varphi^*\omega\). Since \(\mathcal O_M\) has class number one, \(\Lambda_n=\alpha\mathcal O_M\). It is stable under complex conjugation, so \(\bar\alpha/\alpha\in\mu_6\). Its primitive real period is \(\Omega_n\) (the real curve is connected). Up to a unit either \(\alpha\) is real or \(\alpha\sqrt{-3}\) is real, giving
+\[
+             2\,{\rm area}(\mathbf C/\Lambda_n)
+                      \ \ge\ \Omega_n^2/\sqrt3 .
+\]
+Consequently \(h_H(Y_H)<46\) in the first row of (6), and \(<172\) in the second. Gross–Zagier–Kolyvagin gives rank one over \(H\). If \(Z\) generates the torsion-free quotient over \(H\), the rational generator \(G\) in the table has index one or two there. Indeed conjugation acts trivially on this rank-one quotient, and \(Z+cZ\) is rational. This argument allows new torsion over \(H\). [Gross–Zagier](https://math.bu.edu/people/svh/GZ1.pdf); [Grigorov et al., §§3.2–3.5](https://ctarnita.scholar.princeton.edu/sites/g/files/toruqf2676/files/bsd_0.pdf); [Matar–Nekovář, (0.3), (0.12)](https://arxiv.org/pdf/1808.09544v2#page=1).
+
+Here is a height check independent of the tabulated regulator. In short coordinates put \(z=x^3/(4n)^2\). Doubling induces
+\[
+ f(z)=z(z-8)^3/(64(z+1)^3).
+\]
+For a reduced fraction \(z=A/B\), the two homogeneous output coordinates have gcd dividing \(2^6 3^6\). At two, either the numerator is odd or \(B,A+B\) are odd. At three any common divisor requires \(A\equiv-B\bmod3\), and the two linear factors \(A-8B,A+B\) differ by \(9B\). If \(H_0=\max(|A|,|B|)\), the maximum of the two unreduced output coordinates is between \(H_0^4/8192\) and \(729H_0^4\). For the lower bound use \(|A|\ge16|B|\), or \(|A+B|\ge |B|/2\) with \(|A|<16|B|\), or \(|A+B|<|B|/2\). Thus \(|h(f(z))-4h(z)|<20\). Two exact iterations at the displayed \(G\)'s give \(117<h(f^2(z))<118\) and \(432<h(f^2(z))<433\), respectively. The absolute canonical height in the half-\(x\)-height convention is \(\lim_j4^{-j}h(f^j(z))/6\). This gives lower bounds \(1.14,4.42\), even with the telescoping error \(20/(3\cdot 6\cdot16)\). These smaller convention-independent lower bounds suffice also for the rational height \(h_{\mathbf Q}\) used in (3.5). It follows that \(h_H(Z)\ge h_{\mathbf Q}(G)/2>0.57,2.21\) in the two cases. Therefore
+\[
+ \big[E_n(H)/E_n(H)_{\rm tors}:\mathbf Z Y_H\big]<10
+\]
+in both cases. For every \(p>37\) inert in \(M\), \(E_n\) has good supersingular reduction at \(p\), with irreducible residual inertia of level two. Theorem (0.12)(1) of Matar–Nekovář now gives \(\Sha(E_n/H)[p^\infty]=0\), also when \(p=59\). Restriction and corestriction give \(\Sha(E_n/\mathbf Q)[p^\infty]=0\). Thus \(\operatorname{Sel}_P(E_n/\mathbf Q)\) is cyclic of order \(P\), contradicting the actual rank-two transfer. This finishes all four rows without a rank-one BSD assertion.
+
+### Fixed arithmetic for (6)
+
+Put \(c=2\pi/\sqrt{33075}\), \(\chi(j)=(j/59)\), the quadratic character of \(-59\). Set \(a_1=1\). At \(r=3,5,7\), \(a_r=0\) and the Euler polynomial is 1. At all other primes \(r\equiv2\bmod3\), \(a_r=0\) (including the good prime two). At the remaining primes use
+\[
+ a_r=-\sum_{j\bmod r}\left(\frac{j^3+(4n)^2}{r}\right).
+\]
+For \(m=rk\) with \(r\) prime, use \(a_m=a_ra_k-r a_{k/r}\) if \(r\mid k\) and \(r\nmid33075\); otherwise \(a_m=a_ra_k\). These relations give all the integers required below. Deligne's bound gives \(|a_m|\le d(m)\sqrt m\le2m\). The two real sums \(\sum_{j\ge1}a_j e^{-cjt}\), for \(t=3/2,2/3\), have opposite signs in both cases: the respective pairs lie in \((-0.43,-0.42),(0.95,0.96)\) and \((0.85,0.86),(-1.94,-1.92)\). The Fricke functional equation therefore gives the odd sign of \(L(E_n,s)\). Twisting by \(-59\) reverses the sign since \(\chi(-33075)=-1\). Its conductor is \(59^2\cdot33075\). The two approximate functional equations in this normalization are
+\[
+ L'(E_n,1)=2\sum_{j\ge1} \frac{a_j}{j} E_1(cj),\quad
+ L(E_n^{(-59)},1)=2\sum_{j\ge1}\frac{\chi(j)a_j}{j}e^{-cj/59},
+ \qquad E_1(z)=\int_1^\infty e^{-zt}\,\frac{dt}{t}.
+\]
+For clarity the following finite bounds reproduce the enclosures using just exponentials and integers.
+
+* For the two Fricke tests truncate at 1300. For \(x=e^{-ct}\), add error \(2x^{1301}(1301-1300x)/(1-x)^2\). For the twisted value truncate at 40000, with error \(4e^{-40001c/59}/(1-e^{-c/59})<7\cdot10^{-7}\).
+* For the derivative take \(M_0=1024,\ K_0=1244857,\ J=\lfloor K_0/M_0\rfloor\). For \(j\le J\) sum
+\[
+ B_j=\sum_{k=M_0}^{\lfloor K_0/j\rfloor} e^{-cjk/M_0}/k .
+\]
+Monotonicity gives \(B_j-e^{-cj}/M_0\le E_1(cj)\le B_j+e^{-40}\). After the \(J\)-th term use \(4e^{-c(J+1)}/(1-e^{-c})\) as absolute tail. Including the signs of \(a_j\), the lower and upper endpoints lie in \((3.956,3.962)\) and \((4.463,4.469)\), respectively for the two curves.
+* All exponentials in these tests can be enclosed by fixed-point powers. For exponents \(3c/2,2c/3,c/59,c/M_0\), use \(d=949497065813750,977230847485059,999414602609938,999966261741688\), respectively, with \(|e^{-\text{exponent}}-10^{-15}d|<10^{-15}\). These four inequalities follow from the alternating exponential series through degree 12 and \(3.1415926535897932384<\pi<3.1415926535897932385\). Start \(A_0=10^{25}\), \(A_{i+1}=\lfloor d A_i/10^{15}\rfloor\). For each \(i\) the difference between \(A_i/10^{25}\) and the true \(i\)-th power is at most \(i(10^{-15}+10^{-25})\). All remaining sums and the rounding-error comparisons are rational. For \(B_j\) one can use the uniform error \(K_0(10^{-15}+10^{-25})(1+\log(K_0/(jM_0))+1/M_0)\).
+* The real period on the minimal model is \(2(4n)^{-1/3}\Omega_1\), where \(\Omega_1=\int_{-1}^{\infty}(1+t^3)^{-1/2}\,dt\). Integrating the three monotone functions \(2/\sqrt{3-3s^2+s^4}\), \(1/\sqrt{1+s^3}\), \(2/\sqrt{1+s^6}\) on \(0\le s\le1\) gives this integral after splitting at 0 and 1. The left and right endpoint sums on 1000 equal intervals give \(4.20<\Omega_1<4.21\).
+
+This certificate concerns the given positive CM target and the rank of the actual original curve. The rank-zero rows can also be read from earlier small-support methods. The rank-one rows use a nondivisible point over the same field \(H\), and do not depend on an unspecified threshold for fixed support or on an upper bound for the denominator of \(J\).
