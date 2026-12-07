@@ -1,0 +1,60 @@
+name: Twenty-five physical meridional modes
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68bc6c3-twenty-five-material-moments.yml
+      - topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R563-twenty-five-signed-material-moments.py
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read current rules and enclose all radial functions at orders 0 through 24
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          cache="$RUNNER_TEMP/material25"
+          mkdir -p "$cache"
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$cache"
+          python -m pip install --only-binary=:all: --quiet 'numpy==2.2.6' 'scipy==1.15.3'
+          sourcefile=topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R563-twenty-five-signed-material-moments.py
+          for stage in grid coefficients moments inertia; do
+            python "$sourcefile" "$stage" "$cache" | tee "$cache/$stage.log"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-25-meridional-summary
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/material25/*.log
+            ${{ runner.temp }}/material25/moment-inertia.json
+      - name: Preserve the certified local radial moments for a distinct follow-up estimate
+        uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: signed-25-meridional-elements
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/material25/certified-moments.bin
+            ${{ runner.temp }}/material25/moment-inertia.json
+            ${{ runner.temp }}/material25/directional-head.json
