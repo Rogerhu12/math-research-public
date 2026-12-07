@@ -57,37 +57,64 @@ In fact $s^2\ge (p-3)/4$. Write $\eta$ for the Legendre symbol, take $\lambda$ n
 
 For $F\le p^{3/4-\delta}$ the two bounds contradict each other for all sufficiently large $p$, proving integrality. For an integral point apply (17) of the integral-trace and Gram estimate with the original **cubic** $\theta$ (hence $f$), together with the principal CM-period bound, to get $D^{3/4}f\ge p^{1-o(1)}$ when $f\le p^{1-\delta'}$ for a fixed power margin; the complementary range gives the same exponent statement by letting $\delta'$ decrease. Equivalently this is its stated unconditional integral consequence. Since $F\le fD$, having $fD\le p^{3/4-\delta}$ would first force integrality and then contradict $D^{3/4}f\le fD$. This proves the theorem.
 
-## A single physical parity gives a conductor window independent of the Cartan discriminant
+## A window independent of the Cartan discriminant for each large prime
 
-For the bare cubic character above there is a second implication, valid for every original $K$ without measuring its conductor:
+For the bare cubic character above and every fixed $\delta>0$, there is a second implication
 $$
-                    f\le p^{11/20-\delta}
-           \quad\Longrightarrow\quad J\in\mathbf Z.                \tag{4}
+ \begin{split}
+ f\le p^{\beta-\delta}&\quad\Longrightarrow\quad J\in\mathbf Z,\\
+ \beta&=\begin{cases}2/3,&p\equiv1,5,7\pmod {12},\\5/8,&p\equiv11\pmod {12}.\end{cases}              \tag{4}
+ \end{split}
 $$
-Only the even principal types on $X_{\rm ns}^+(p)$ are used. This gives a deterministic window at every sufficiently large $p$, including primes for which the divisor conditions in the exact-order estimate of R2057 Part III need not hold. It complements the larger two-orientation window (1).
+This uses only even principal types on the rational normalizer quotient. It holds uniformly in the original $K$ and does not bound $D$, $f'$ or the denominator. It includes primes outside the existing density-one exact-order window of R2057 Part III.
 
-The finite coefficient in (3) in fact needs many Mellin characters of **each** parity separately. Work in the fixed algebraic residue field of characteristic $q>p+1$. Write $\psi(x)=\zeta^x$, and, allowing an arbitrary common nonzero additive frequency $a_0$, put
+Work in the fixed algebraic residue field of characteristic $q>p+1$. Write $\psi(x)=\zeta^x$ and allow any common $a_0\ne0$. Set
 $$
- F_0(v)=\sum_{x^2=d+v}\psi(a_0x),\qquad 
+ F_0(v)=\sum_{x^2=d+v}\psi(a_0x),\qquad
  C=-d,\quad B=-a_0^2/4,\quad P(t)=Ct+B/t.
 $$
-Let $\eta$ be the quadratic character of $\mathbf F_p^\times$. For a multiplicative character $\alpha$ put $G(\alpha)=\sum_{t\ne0}\alpha(t)\psi(t)$. The quadratic Gauss sum and completion of the square give the exact identity
+Let $\eta$ be the Legendre character, $G(\alpha)=\sum_{t\ne0}\alpha(t)\psi(t)$, and $R(\alpha)=G(\alpha)/G(\alpha^{-1})$. All the Gauss factors are nonzero: $G(1)=-1$, and $G(\alpha)G(\alpha^{-1})=\alpha(-1)p$ for nontrivial $\alpha$. Since $x^2-d\ne0$ for all $x$, multiply the sum by $G(\alpha)$ and insert the elementary Gauss expansion at $x^2-d$. Completing the square in $x$ gives
 $$
  \sum_{v\ne0}\alpha^{-1}(v)F_0(v)
-       =\frac{G(\eta)}{G(\alpha)}
-           \sum_{t\ne0}(\alpha\eta)(t)\psi(P(t)).                   \tag{5}
+   =\frac{G(\eta)}{G(\alpha)}
+             \sum_{t\ne0}(\alpha\eta)(t)\psi(P(t)).                 \tag{5}
 $$
-Indeed $x^2-d$ is nonzero for every $x$, so insert $G(\alpha)\alpha^{-1}(x^2-d)=\sum_{t\ne0}\alpha(t)\psi(t(x^2-d))$ before summing over $x$. This holds also at $\alpha=1$ with $G(1)=-1$. All Gauss factors are nonzero in the given residue field by $G(\alpha)G(\alpha^{-1})=\alpha(-1)p$ for nontrivial $\alpha$.
+This holds even for $\alpha=1$. Put $e=\eta(-1)$, $X(t)=\psi(P(t))$, $H_e(t)=X(t)+eX(t)^{-1}$. Since $P(-t)=-P(t)$, the number $s$ of nonzero coefficients on the left at **even** $\alpha$ is the full size of the multiplicative Fourier support of $H_e$ by (5). A Mellin coefficient throughout this section is $\sum_t\mu(t)h(t)$. Denote this support by $S$, and by $S_{\le k}$ the union of all products of up to $k$ elements of $S$, including the identity. Its cardinality is $O_k((1+s)^k)$. Dilation of the argument does not change Fourier support.
 
-For a chosen physical parity $\alpha(-1)=\sigma$ put $e=\sigma\eta(-1)$, $X(t)=\psi(P(t))$, and $H_e(t)=X(t)+eX(t)^{-1}$. Since $P(-t)=-P(t)$, Fourier projection in (5) identifies the number $s_\sigma$ of nonzero coefficients of $F_0$ in that parity with the entire multiplicative Fourier support size of $H_e$ (the multiplier $2$ is a unit). For the integer polynomials $D_0(Z,e)=2$, $D_1(Z,e)=Z$, $D_{n+1}=ZD_n-eD_{n-1}$ one has $D_n(X+eX^{-1},e)=X^n+e^nX^{-n}$. On the original $\mathbf F_p^\times$ the two identities
+Use the integer polynomials $D_0(Z,e)=2$, $D_1(Z,e)=Z$, $D_{n+1}=ZD_n-eD_{n-1}$. Thus $D_n(H_e(t),e)=X(t)^n+e^nX(t)^{-n}$. Choose distinct positive integers $m,n$ with $mn(m^2+n^2)$ invertible modulo $p$, and let $L=(m^2+n^2)/(2m^2)$. Form the difference of
 $$
-       P(t)+7P(7t)=10P(5t),\qquad P(t)-7P(7t)=-48Ct
+ D_m(H_e(t),e)D_n(H_e(nt/m),e)
+ \quad\hbox{and}\quad
+ D_m(H_e(Lt),e)D_n(H_e(mLt/n),e).
 $$
-are exact. Hence in the same residue field
+The two sums of phases $mP(t)+nP(nt/m)$ and $mP(Lt)+nP(mLt/n)$ coincide. The differences of phases are $a t$ and $b/t$, where
 $$
- H_e(t)D_7(H_e(7t),e)-D_{10}(H_e(5t),e)
-       =e\big(\psi(48Ct)+\psi(-48Ct)\big).                          \tag{6}
+ a=C(m^2-n^2)/m,\qquad b=2mB(m^2-n^2)/(m^2+n^2).
 $$
-This single identity works for both signs. Multiplicative dilation of $t$ preserves Fourier support, and a pointwise product multiplies its support bound. Thus the number of Mellin characters on the left is at most $O((1+s_\sigma)^{10})$ with an absolute constant. The right has all $(p-1)/2$ even characters in its support: each coefficient is twice a nonzero Gauss sum times a unit. Here $p>37$ ensures $48C,5,7$ are nonzero. This proves $s_\sigma\gg p^{1/10}$ separately for each sign.
+Therefore the displayed difference equals $e^n(T_h(at)-T_h(b/t))$ for $h=e^{m+n}$ and $T_h(x)=\psi(x)+h\psi(-x)$. It has support in $S_{\le m+n}$. Taking the Mellin coefficient for $\mu(-1)=h$ gives
+$$
+ \mu\notin S_{\le m+n}\quad\Longrightarrow\quad
+ R(\mu)=\mu(k_{mn}),\qquad
+ k_{mn}=ab=2CB\,\frac{(m^2-n^2)^2}{m^2+n^2}.                      \tag{6}
+$$
+Indeed the two coefficients are $2\mu(a)^{-1}G(\mu)$ and $2\mu(b)G(\mu^{-1})$. In particular $k_{12}=18CB/5$ and $k_{13}=64CB/5$.
 
-At an original pole, (2) for $\chi_+=\theta$ alone gives $s_+\ll p^{o(1)}(1+f^2/p)$. All the selected even $g$ descend already to the rational normalizer quotient and the calculation takes place at the single original pole, independent of $K$ and the conductor of $\epsilon$. This contradicts the just-proved lower bound when $f\le p^{11/20-\delta}$. This proves (4). The character used in (5) is the bare physical Cartan line with coefficient one. The separate-parity bound here has not been asserted for a general cubic weight inside the square-root fiber.
+For a character $\omega$ of order $d_0$ the Davenport–Hasse product formula applied to $\mu$ and $\mu^{-1}$ and then divided gives
+$$
+ \prod_{j=0}^{d_0-1}R(\mu\omega^j)
+       =\mu(d_0)^{-2d_0}R(\mu^{d_0}).                               \tag{7}
+$$
+This is an identity of cyclotomic algebraic numbers with only Gauss sums in denominators; it reduces in our given residue field with the prescribed roots. In the quadratic case one can also see it directly: $J(\mu,\mu)=\mu(4)^{-1}J(\mu,\eta)$ by counting preimages of $4x(1-x)$. Substitute the Gauss expressions for both Jacobi sums (the finitely many trivial products can be discarded). For $d_0=2,3$ together, the stated form of the product formula with $G(1)=-1$ is in [Fuselier–Long–Ramakrishna–Swisher–Tu, Theorem 2.7, p. 14](https://par.nsf.gov/servlets/purl/10533162#page=14).
+
+If $p\equiv1\pmod4$, take even $\mu$ and $d_0=2$, $\omega=\eta$. The three characters $\mu,\mu\eta,\mu^2$ are even. If all three avoid $S_{\le3}$, (6) with $(1,2)$ and (7) imply $\eta(k_{12})\mu(16)=1$. A positive absolute fraction of even characters fail this condition: the evaluation at $16$ on the even-character group has order $\operatorname{ord}_{p}(16\bmod\{\pm1\})>1$ for $p>37$. The two translations of the character group are bijective, and squaring has kernel of size two. Hence $|S_{\le3}|\gg p$ and $s\gg p^{1/3}$.
+
+If $p\equiv3\pmod4$, take odd $\mu$. The character $\mu$ has the parity $e$ selected by $(1,2)$, while $\mu\eta,\mu^2$ are even, the parity selected by $(1,3)$. If all three avoid $S_{\le4}$, (6) and (7) imply
+$$
+               \eta(k_{13})\,\mu(16 k_{12}/k_{13})
+                    =\eta(k_{13})\,\mu(9/2)=1 .
+$$
+Again $9/2\not\equiv\pm1\pmod p$ for $p>37$, so a positive absolute fraction of this coset of characters fail the condition. Thus $|S_{\le4}|\gg p$ and $s\gg p^{1/4}$.
+
+For $p\equiv7\pmod {12}$ strengthen this last bound using $d_0=3$ and either primitive cubic $\omega$. All $\mu,\mu\omega,\mu\omega^2,\mu^3$ are odd. If they all avoid $S_{\le3}$, applying (6) with $(1,2)$ to all four makes (7) imply $\mu(3^6)=1$. On the even-character subgroup evaluation at $3^6$ is nontrivial unless $3^6=\pm1\bmod p$; the finitely many exceptions can be absorbed in the absolute threshold. The same positive-fraction and bounded-preimage argument proves $s\gg p^{1/3}$ here as well.
+
+At any pole in (4), (2) with $\chi_+=\theta$ alone gives $s\ll p^{o(1)}(1+f^2/p)$. Comparing with the lower bounds in the three cases proves (4). Therefore every original point also satisfies the alternative $f>p^{\beta-\delta}$ or $J$ integral and $D^{3/4}f\ge p^{1-o(1)}$. The one-parity argument uses the unweighted square-root fiber of the genuine bare marking.
