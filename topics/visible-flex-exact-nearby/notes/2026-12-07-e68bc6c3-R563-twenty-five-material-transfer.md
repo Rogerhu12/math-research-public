@@ -11,3 +11,9 @@ On the zero-node radial complement of the R565 19,601-element clock the common c
  .1004-2(.437)\sqrt{.1004}\,72q-16.4(72q)^2-39q^2,\qquad q=(1449\cdot3.14)^{-1}.
 \]
 The [25-mode signed-moment source](2026-12-07-e68bc6c3-R563-twenty-five-signed-material-moments.py) uses this bound in the full zero-node Schur price, Fourier coefficients through physical index 48, and a nodal field and border of dimension \(19602\cdot25+2=490052\).
+
+For use in a nonuniform inertia comparison the symmetric body price also has a diagonal majorant in the physical material basis. Put \(g=.000017658,\lambda=.000024,I=.000044896,\omega_j=\sqrt{1+9j^2}\). Its absolute quadratic form is bounded by the sum of the individual material mode energies with weights
+\[
+ d_j=g+\frac{\lambda-g}{\omega_j^2}+\frac{1.000000001 I}{\omega_j}.
+\]
+Indeed the complete timewise supremum of the potential difference is at most \(\lambda+(d(t)-\lambda)_+\), with excess integral at most \(I\). After replacing the coefficient by this scalar in the absolute quadratic form, orthogonality gives the separate modes. A modal point evaluation costs \(\coth(T\omega_j)/\omega_j\) in squared energy, and the remaining constant term costs \(g+(\lambda-g)/\omega_j^2\). This prices the full symmetric change without dropping cross-frequency terms. In the self-adjoint dilation it applies to both rotated field copies. Cap and parameter perturbations are separate.
