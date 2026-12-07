@@ -1,0 +1,74 @@
+# Two explicit ideal classes in the pure cubic field of the original two-division point
+
+Let \(u,v\) be distinct positive coprime integers prime to six, \(U=u+v,\ V=u-v,\ S=UV,\ D=u^2+v^2,\ t=U/V\). Suppose \(J=-432S^2/(uv)^2\) has an actual exceptional nonsplit-normalizer level \(P=p^h,\ p>37\), for a non-CM rational curve. Write \(M=\mathbf Q(\omega)\), \(\omega=\zeta_3\), and \(F=\mathbf Q(z)\), where \(z=\sqrt[3]t\) is real. This is the cubic field of a nonzero two-point of \(y^2=x^3-3S^2x+2DS^2\). The [two linear contact theorem](2026-12-07-a-separate-active-prime-in-each-linear-factor-at-negative-square-poles.md) gives a prime outside six of noncube valuation in each of \(U,V\), so \(F\) is a cubic field of signature \((1,1)\). Its ordinary ideal class group is meant throughout. No equality of two-division fields between this curve and its CM comparator is assumed.
+
+The pole conditions give \(u=x^P,v=y^P\), \(p\equiv2\bmod3\), \(p\nmid uv\), and \(q\equiv\chi_M(q)\bmod P\) for each prime \(q\mid uv\). Multiplication gives \(x,y\equiv\pm1\bmod P\), and lifting the exponent gives
+\[
+               s=v_p(S)=h+v_p(x^2-y^2)\ \ge 2h .
+\]
+The [Tate parameter condition](2026-12-07-the-tate-unit-at-negative-square-poles-and-an-obstruction-beyond-the-cm-rays.md) also gives \(432\in\mathbf F_q^{\times P}\) at every split pole \(q\mid uv\). Only the specified local consequences of the exceptional level are used. In particular an ideal-class condition deduced here need not suffice for the existence of an exceptional curve.
+
+Two consequences at the full attained exponent are as follows.
+
+1. If \(u\) and \(v\) each have a prime divisor split in \(M\) at which \(2\) is not a \(p\)th power, then \(F\) has an ideal class of order \(P\).
+2. Suppose \(q\mid D\), \(q\equiv1\bmod12P\), and \(2\) and \(2+\sqrt3\) are both non-\(p\)th powers in \(\mathbf F_q^\times\). Then \(F\) has an ideal class of order \(P\). Either square root of three may be used. All the poles may be inert in \(M\) for this test.
+
+Thus if the ordinary class number of the actual field \(F\) is prime to \(p\), each of these combinations excludes \(p\) already at its first layer. At depth \(h\), insufficient exponent in the actual class group excludes that depth. There is no bound on the positive-contact radical \(R\), the number of poles, or the height of the parameter. The last section gives intermediate orders, including a test using a single split pole and the local depth at \(p\).
+
+## Principal \(P\)th powers of fractional ideals
+
+Take the two actual field elements
+\[
+                 H_-=\frac{(z-1)^3}{t-1},
+              \qquad H_+=\frac{(z+1)^3}{t+1}.                               \tag{1}
+\]
+They have norm one. For \(q\mid v\) let \(\mathfrak q_+\) be the degree-one prime corresponding to the simple residue root \(z=1\). For \(q\mid u\) take \(\mathfrak q_-\) corresponding to \(z=-1\). All such \(q\) are at least five and unramified in \(F\); \(t\) is a unit, and the defining cubic is separable in the residue field. Define
+\[
+ \mathfrak a_-=\prod_{q\mid y}\frac{\mathfrak q_+^{\,3v_q(y)}}{(q)^{v_q(y)}},
+ \qquad
+ \mathfrak a_+=\prod_{q\mid x}\frac{\mathfrak q_-^{\,3v_q(x)}}{(q)^{v_q(x)}} .
+\]
+Then \((H_\pm)=\mathfrak a_\pm^P\). At \(q\mid v\), \(t-1=2v/V\), with valuation \(v_q(v)\), and \(z^2+z+1\) is a unit at the root \(z=1\). This gives \(v_{\mathfrak q_+}(z-1)=v_q(v)\), while \(z-1\) is a unit at the remaining primes over \(q\). Interchanging \(u,v\) and the two residue roots gives the other formula. At any odd prime of \(S\) precisely one of \(U,V\) has positive valuation, so \(v(z)\ne0\) and both ratios (1) are units. The same conclusion holds at \(2\), where the valuations of \(U,V\) are \(1\) and at least two in some order. The prime \(3\) divides \(S\). Outside \(6uvS\) the units \(t-1=2v/V,\ t+1=2u/V\) give units in (1). This verifies the ideal equalities at every place.
+
+Let \(\mathcal V_P(F)\subset F^\times/F^{\times P}\) be the subgroup of classes with valuations divisible by \(P\) everywhere finite. Taking the class of the \(P\)th root of the fractional ideal gives the exact sequence
+\[
+ 1\longrightarrow\mathcal O_F^\times/\mathcal O_F^{\times P}
+ \longrightarrow\mathcal V_P(F)\longrightarrow\mathrm{Cl}(F)[P]
+ \longrightarrow 1 .                                                        \tag{2}
+\]
+The first group is cyclic, since \(F\) has unit rank one and its roots of unity have order prime to \(p\). Write \(\mathcal H=\langle H_-,H_+\rangle\) in this sequence. If it admits a quotient \((\mathbf Z/p^e)^2\), its image in the class group has exponent at least \(p^e\). Indeed the image of \(\mathcal H\) intersected with the unit kernel removes at most one cyclic subgroup of that quotient. A quotient of \((\mathbf Z/p^e)^2\) by a cyclic subgroup still maps onto \(\mathbf Z/p^e\): choose a primitive linear form annihilating its generator, dividing out the common \(p\)-power of its two coordinates first. Thus the conclusion gives a class of the stated exact order inside \(\langle[\mathfrak a_-],[\mathfrak a_+]\rangle\). It does not rely on class-number size alone. In particular at least one of these two specified classes has order divisible by \(p^e\).
+
+## Two split poles and the rational residue root
+
+Use additive notation for local \(P\)-power classes. At \(q\mid v\) split in \(M\), take the rational embedding \(F\hookrightarrow\mathbf Q_q\) with \(z\equiv1\bmod q\). For \(t-1=2v/V\) its class is \([2]\): the rational number \(v\) is a \(P\)th power, \(V/u\) is a principal unit, and \(u\) is a \(P\)th power. The principal units are \(P\)-divisible. The identity \((z-1)(z^2+z+1)=t-1\) now gives
+\[
+        [H_-]=2[2]-3[3]=6[2],\qquad [H_+]=2[2] .
+\]
+The equality uses \(4[2]+3[3]=[432]=0\), at this very pole and at the full depth \(P\). The second component follows by the unit reduction \(H_+\equiv4\). At \(q\mid u\) split in \(M\) choose \(z\equiv-1\); \(t+1=2u/V\) has class \([2]\) since \(V\equiv-v\), and \(-1\) is a \(P\)th power. The two values exchange. In particular the vanishing numerator has been divided by its actual denominator and the remaining unit evaluated.
+
+Identify the cyclic group generated by the local residue class of \(2\) with \(\mathbf Z/p^{k_q}\) by sending that class to \(1\). Here \(p^{k_q}\) is its order in \(\mathbf F_q^\times/\mathbf F_q^{\times P}\), and \(q\equiv1\bmod P\). It equals \(P\) whenever \(2\) is a non-\(p\)th power. A prime on each side gives the two rows \((6,2),(2,6)\) on the ordered generators in (1). Their determinant is \(32\), a unit at \(p\), proving the first assertion using (2).
+
+## A single good contact at \(1728\)
+
+For an odd \(q\mid D\), \(U,V\) are units and \(t^2\equiv-1\bmod q\), in particular \(q=1\bmod4\). Such a \(q\) is different from \(p\): at \(p\), \(u,v\equiv\pm1\bmod p\), so \(D\equiv2\). At the root \(z=-t\) of \(X^3-t\) both entries (1) reduce to \(-2\). This gives a row proportional to \((1,1)\), reading the class of \(2\) in the residue field. If \(q\equiv1\bmod3\) the other two roots are \(-t\omega,-t\omega^2\). At these roots
+\[
+                H_-/H_+ = -(2+\sqrt3)^{\pm3}\pmod q.                         \tag{3}
+\]
+To verify the sign, do the calculation first in \(\mathbf Q(i,\omega)=\mathbf Q(\zeta_{12})\) with \(t=i,\ z=-i\omega=\zeta_{12}\). Then \((z-1)/(z+1)=i(2-\sqrt3)\) and \((t+1)/(t-1)=-i\). At \(z=-i\omega^2\) the other expression follows by conjugating over \(\mathbf Q(i)\). Replacing \(t=i\) by \(-i\) conjugates the same formulas. They can be reduced since \(q\ne2,3\). Thus one local row has identical coordinates equal to the class of \(2\), and the coordinate difference of the next row equals, up to sign, three times the class of \(2+\sqrt3\). When \(q\equiv1\bmod12P\) and both specified residues are non-\(p\)th powers, their coordinates in the cyclic residue quotient are nonzero modulo \(p\). The two rows form an invertible matrix over \(\mathbf Z/P\). This proves the second assertion. Inverting the unit \(2+\sqrt3\) changes no order or nonvanishing condition.
+
+A first-layer variant allows these two detections to occur at different primes of \(D\). Suppose \(p\nmid h_F\), so the image of \(\mathcal H\) in \(F^\times/F^{\times p}\) lies on a single unit line by (2) with \(P=p\). If \(2\) is a non-\(p\)th power at one \(q\mid D\) with \(q=1\bmod p\), the common nonzero value at \(z=-t\) forces \([H_-]=[H_+]\) globally on that line. It follows that \((z-1)/(z+1)\) is a \(p\)th power in \(F\): their ratio is its cube times \(u/v\), a \(p\)th power. Thus (3) forces \(2+\sqrt3\) to be a \(p\)th power at **every** \(q'\mid D,\ q'=1\bmod12p\), and the split-pole rows force \(2\) to be a \(p\)th power at **every** split pole. This uses the same rational relation on the two global generators at all the places.
+
+## Intermediate depths
+
+Let \(k_u,k_v\) be the maximum \(k_q\) at split poles of the respective coordinates (zero if none). Let \(k_D\) be the maximum order exponent of the class of \(2\) over primes of \(D\), using the residue group modulo \(P\) and the embeddings with \(z=-t\). Finally let
+\[
+                        k_p=\max(0,h-\lfloor(s-1)/3\rfloor).
+\]
+At any place over \(p\), choose \(Z=z\) or \(z^{-1}\) of positive valuation \(s/3\), with \(v(p)=1\). In either case \(H_\pm=(1\pm Z)^3/(1\pm Z^3)\). The logarithm of \(H_+\) has exact depth \(s/3\). The product \(H_+H_-=(1-Z^2)^3/(1-Z^6)\) has logarithm of depth \(2s/3\). The local ramification index is at most three, so \(\log,\exp\) are inverse on the maximal ideal for \(p>37\). The residue units have order prime to \(p\). Hence the first class has order \(p^{k_p}\) modulo \(P\)th powers, and the product is a \(P\)th power since \(s\ge2h\) gives \(2s/3-h\ge h/3>1/(p-1)\). In coordinates with generator \([H_+]\) the local row is \((-1,1)\).
+
+The four available row directions are now \((2,6),(6,2),(1,1),(-1,1)\) with the respective exponents \(k_u,k_v,k_D,k_p\). Any pair has determinant a unit at \(p\). For \(e\) the second largest of those four exponents, \(\langle[\mathfrak a_-],[\mathfrak a_+]\rangle\) contains an element of order \(p^e\). Keep the global level \(P\) when using a shortened local exponent: first identify the subgroup generated by the indicated local element with its abstract cyclic group and only then quotient by \(p^e\). Reducing the original Kummer level before this operation could lose local order. For \(h=1,\ 2\le s\le3\), one non-\(p\)th-power \(2\) at either a split pole or a prime of \(D\) therefore forces an ordinary \(p\)-class.
+
+The field \(F\), its two fractional ideals, and their orders depend on the single original rational parameter. The ordinary \(p\)-classes here are separate from the unramified quadratic characters of this cubic field and from the two-division comparison of its Galois closure with the CM curve. They give an effective test when the exponent of the indicated ideal subgroup is known; in the absence of such a bound the residue tests assert divisibility, not an exclusion of all primes.
+
+
+For several exceptional primes use the same field, not separate height bounds. The product of all the detected powers \(p^e\) divides \(\exp\mathrm{Cl}(F)\), hence \(h_F\). If \(P_{\rm all}\) is the product of the attained levels, the common rational \(P_{\rm all}\)th roots of \(u,v\) give one pair of fractional ideals by the formulas above; the ideals for the individual \(P\) are their \(P_{\rm all}/P\) powers, prime to the particular \(p\). This also locates the detected prime factors in the exponent of one specified ideal subgroup. For a crude effective size comparison, choose a signed cube-free representative \(a_1a_2^2\) for \(t\bmod\mathbf Q^{\times3}\) with \(a_1,a_2\) square-free and coprime. The integral basis candidates \(1,\gamma,\gamma^2/a_2\), \(\gamma^3=a_1a_2^2\), span an integral order of discriminant \(-27a_1^2a_2^2\). As \(|a_1a_2|\le6R\), every ideal class has an integral representative of norm \(O(R)\) by Minkowski. The number of ideals of norm at most \(X\) is at most \(\sum_{n\le X}d_3(n)\ll X(1+\log X)^2\), by comparing local Euler factors in degree three. Thus the detected product is at most \(O(R(1+\log R)^2)\). The ideal-order tests above remain applicable with arbitrarily large \(R\); the size estimate is only one way to consume them.
