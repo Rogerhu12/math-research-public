@@ -1,0 +1,31 @@
+{
+  "archive": {
+    "run_id": 47765298998,
+    "job_id": 146449022312,
+    "source_commit": "8b0efd85c9f1556df843274687509c5759023e0c",
+    "archive_id": 16040461323,
+    "archive_name": "q151-extension-47765298998-1-a30-K81-M13-saddle-third-section-after-the-original-39-G3-blocks",
+    "archive_bytes": 3183787551,
+    "archive_sha256": "9f90811f8a3162972dfde752cfe36ede73f9b07269be3a2a01c14af1e9af5742"
+  },
+  "worker": [
+    "scripts/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.py",
+    "34f7bd2fb4024df9907e00f0286999cb35712e28db984275e73194559e6b84f3"
+  ],
+  "request": [
+    "parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.json",
+    "81a1bdbea5d5e3c5c39449d0951dc9a5517745ccac398f1309e791f71e2cbdd9"
+  ],
+  "job": [
+    "parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d_job.json",
+    "2459597965b7d5b0dcdeb69f4edea5f6945ac9c92191e1c698855dd878621726"
+  ],
+  "previous_reader": [
+    "scripts/read_a30_K81_M13_saddle_and_same_thickness_signed_pair_after_the_independent_continuation_4f20805d.py",
+    "f37b754239abd701100298f92ac018e1ddea9d464643b4acfa082b964ad40c80"
+  ],
+  "previous_registration": [
+    "parameters/read_a30_K81_M13_saddle_and_same_thickness_signed_pair_after_the_independent_continuation_4f20805d.json",
+    "be835ea5fa3f5473a9883c5ec5e827265355e8904f4cb681b817122789b0a158"
+  ]
+}

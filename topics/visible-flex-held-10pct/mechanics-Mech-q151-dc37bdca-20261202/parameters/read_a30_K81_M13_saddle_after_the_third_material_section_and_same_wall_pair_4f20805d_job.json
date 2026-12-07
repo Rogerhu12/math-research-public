@@ -1,0 +1,14 @@
+{
+  "name": "read-a30-M13-third-saddle-section-and-signed-same-thickness-barrier",
+  "script": "read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d.json",
+    "--request-sha",
+    "10ced8aec56191e13efdade932c9f54d0f032cddee872b31840414ee1e410dfe",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
