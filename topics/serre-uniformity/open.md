@@ -10,6 +10,8 @@
 
 本次整理前全文见[open-archive-2026-12-07-through-R2112-double-chord.md](open-archive-2026-12-07-through-R2112-double-chord.md)；仅压缩两段重复已证摘要，原未付条件保留。
 
+本次整理前逐字全文见[open-archive-2026-12-07-through-R2112-brauer.md](open-archive-2026-12-07-through-R2112-brauer.md)；只压缩已证摘要，所有未付段保留。
+
 ## 当前必须保留的输入
 
 R2113超尖补充现付实/虚k、同q两parity各p^(1/8)型和全真g的中央零；虚k在p歧的正号支亦有单因子双零及F/H三/六零。原包缺失的整分母系数1/4、全高度含整J及高阶型失包数均已付。仍缺指定原θ的反向非消失：大Δ时每个CM有向旗的θ加权和可能抵消，普通类数平均或升p标记不支付此门。旧小Δ实窗不重计；真深2/另一大p只迫全SC系统承载原点，不消孤立大p。
@@ -143,73 +145,73 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 
 ### 原四/八层新增已付接口
 
-**R1933应用补充：原四/八层任意Cartan号与p处分歧的同系统中央零**：[同一R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R1933应用补充：原四/八层任意Cartan号与p处分歧的同系统中央零**：[同一R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)。 已证部分见正文及本次档案。
 仍要在这些同一原八面体分量上给真正可矛盾的反向输入；仅增加中央零或秩下界不能消去所有大p。对十六层，二次角色读不到最高Cartan主单位，不能照抄八层证明。
 
 
 ### 匹配二Selmer和配对已付
 
-**R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。 已证部分见正文及本次档案。
 继续查实际比较曲线的秩零/二主阶，或让原p主类与已付二配对合成可矛盾的阶。配对为零已经核实，不能继续把这两个同号类本身的互配当作非零候选。
 
 
 ### 匹配自然根的完整单位条件
 
-**R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。 已证部分见正文及本次档案。
 继续用这些真实局部立方单位与正/负自然根的全局关系；仅证明有若干必要活动素或估值增长，仍不足以消去所有原参数。
 
 
 ### 全端点的逆Selmer已付
 
-**R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。 已证部分见正文及本次档案。
 下一步只可用同一原扭/原域上的真实反向秩、Sha或局部证书；辅助B的rank≥2不是原C的rank结论。p|W的局部零和全局非零必须分别跟踪。
 
 
 ### 同一原分母已消费到同g两步，但未闭合孤立p
 
-**R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。 已证部分见正文及本次档案。
 现在不能再把全极点同时相消的行列式损失当作未付；每处各自的DVR饱和基均受一个固定Gram整数控制。仍需指定原因子的反向非零、统一秩上界，或覆盖小分母/小整体高度及非实二域的另一原输入。真深二/另一大p全系统检测本身不排孤立p。
 
 
 ### 完整CM相位已经固定，未覆盖全部原支撑
 
-**R2109应用补充：真定向CM极点与两相邻范数的全p消费者**：[同母附页](results/R2109-oriented-cubic-pole-consumers.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R2109应用补充：真定向CM极点与两相邻范数的全p消费者**：[同母附页](results/R2109-oriented-cubic-pole-consumers.md)。 已证部分见正文及本次档案。
 普通射线单位商不能代替固定π−的实际符号；未含相邻范数支撑的原uv、所有完整相位相容的真实CM比较和变化大支撑仍未排除。T=2^n或6^n旧族不得再作为新局部消费者。负相位族是满射的校准族，并非所求异常反例。
 
 
 ### 原三核完整谱与三步真实秩后的反向门
 
-**R1931应用补充：非立方原四条三核的全余类与同g三次秩增长**：[同一R1931 §6](results/R1931-original-three-torsion-cover-and-full-height.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R1931应用补充：非立方原四条三核的全余类与同g三次秩增长**：[同一R1931 §6](results/R1931-original-three-torsion-cover-and-full-height.md)。 已证部分见正文及本次档案。
 原F4在本节指一条三核的四次域，F6仍是一条四核的六次域。任意实号的F2→F2F4只用S4中指数三D8传递；第三步须J>1728使两三挠共同S3商的实虚号冲突。下一门为同一实际spin在检测到的同g上的反向非零；只有固定spin/有界导子的矩范围不等于全部原输入。
 
 
 ### 指定p类与大立方完全分裂后的余门
 
-**R2114应用补充：两指定p类、加权Fermat与真实复合完全分裂**：[同母附页](results/R2114-p-primary-ideal-classes-and-weighted-contact.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R2114应用补充：两指定p类、加权Fermat与真实复合完全分裂**：[同母附页](results/R2114-p-primary-ideal-classes-and-weighted-contact.md)。 已证部分见正文及本次档案。
 不再把虚单位的范数一、两类的完整P层检测或大立方所需的真实Frobenius条件留作未付。需继续同一F普通类群的反向上界，或证明原X*不可能把必要质量集中在指定完全分裂集合；Chebotarev允许正密度本身不排给定原参数。没有额外局部探针时也不能把√(E/P)任改成1/p。
 
 
 ### 严格Heegner与固定CM证书后的未排输入
 
-**R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
+**R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。 已证部分见正文及本次档案。
 未出现违反局部可除证书的原点、变化的大CM靶、r+t更大和其他c₄支仍待处理。固定H的指数认证只给这两条rank1曲线；不可把一般Heegner非挠性当作p本原性，也不可把Selmer corank替换真秩。任意基本点的(1−c)可除及Tam自动槽不是反向非消失。
 
 
 ### 另一接触的固定点测试后的原输入
 
-**R2112应用补充：另一接触上的同一固定Gaussian点**：[同母附页](results/R2112-fixed-gaussian-point-at-the-other-contact.md)。 已证范围与完整证明见该正文；本段旧摘要逐字保存在本次档案。
+**R2112应用补充：另一接触上的同一固定Gaussian点**：[同母附页](results/R2112-fixed-gaussian-point-at-the-other-contact.md)。 已证部分见正文及本次档案。
 同一原D若全部指定G局部可除，或CM Selmer非循环，本测试本身不排曲线。裂Gaussian p而e=0时只保两个真实CM槽的较小阶；一般不能用单槽替代两槽。原D、变动CM秩/Sha与其余c₄支仍在量词内。
 
 
 ### 自然根塔的活动支撑已付
 
-**R2114应用补充：自然根各层的两个活动线性因子**：[同母附页](results/R2114-active-primes-at-the-natural-root-tower.md)。 已证范围与完整证明见该正文；本段旧摘要逐字保存在本次档案。
+**R2114应用补充：自然根各层的两个活动线性因子**：[同母附页](results/R2114-active-primes-at-the-natural-root-tower.md)。 已证部分见正文及本次档案。
 共同二次根很浅或不存在、任大R及全部活动兼容的原参数仍未排。不能把p根塔逐线非空替换成逐个primitive圆分层非空；后一消费者须另有真实输入。固定35轨证书已完成，不重跑原p扫描。
 
 
 ### 素数层反向形式的全球存在仍缺
 
-**R1931应用补充：真实三spin的素数层反向测试**：[同母附页](results/R1931-prime-level-reverse-test-for-the-original-spin.md)。 已证范围与完整证明见该正文；本段旧摘要逐字保存在本次档案。
+**R1931应用补充：真实三spin的素数层反向测试**：[同母附页](results/R1931-prime-level-reverse-test-for-the-original-spin.md)。 已证部分见正文及本次档案。
 当前必须支付的就是某个原检测标签上的H_{α,a}不恒零，或同一原因子的真正反向秩/中央值输入。新增好素的局部Hecke重标、两slot共同二扭及局部完整type本身不证明这一点；任大原spin导子继续保留。本测试不混入2p²的St₂对象。
 
 
@@ -232,3 +234,8 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 ### 算术Brauer与水平Sha后的反向门
 
 [完整证明](results/R2112-arithmetic-brauer-evaluation-and-horizontal-sha.md)已付全极点评价及该全族每个ℓ>37的水平Sha零。仍需同一全球d的点或Selmer非零定位，或变化素数的Brauer统一界；满/零定位分别发生于不同d，不能互相矛盾。
+
+
+### 支撑35已整体排除后的输入
+
+**R2114应用补充：任端点的支撑35全排**：[完整证明](results/R2114-exclusion-of-contact-support-thirty-five.md)。任原因子 \(F=u\pm v\) 若 \(3\mid v_3F\)，则活动支撑既不包含于 \(\{5\}\) 也不包含于 \(\{7\}\)，另一边支撑任意。因两边至少一边三进估值为零，结合各边非空得到全部原端点 \(R\ne35\)，无需平方或共同根假设。两个固定层2700/5292的全部125/200轨与所有零轨的全Sturm核验已根实际通过；任大相容支撑及绝对原p界仍未付。

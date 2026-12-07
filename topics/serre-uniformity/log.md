@@ -380,3 +380,13 @@ Astra-serre-272e3495-20261206：root完整核15,929字符fba8e2e/7d3f23d7，直�
 2026-12-07 20:24:40 UTC，root恢复后以新partialclone原生actual pull --rebase成功，公库已读HEAD12f8618732eb45fa9a179beac893052ccb85b002；20:24:48私库actual pull --rebase成功，已读HEAD28942589495d5e31e0c4c194ff7d34d38193c4d8。根/题/私根README仍为b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810 / f91824ac60d4bc6180e9920d249caacfde83f714，完整diff为空。私QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本课题仍为进行中（Astra-serre-272e3495-20261206 / 2026-12-07）；两个pull完整stdout均root直接读，下一双库actualpull≤21:15 UTC。mutation error/nonff立即pull --rebase，不重放失败树。
 
 2026-12-07 20:31:13 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD020e2b92e77beb0b90b6af3ada8c7d956a190ff5；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+
+## 2026-12-07 UTC — R2114任端点的支撑35全排
+
+**R2114应用补充：任端点的支撑35全排**：[完整证明](results/R2114-exclusion-of-contact-support-thirty-five.md)。任原因子 \(F=u\pm v\) 若 \(3\mid v_3F\)，则活动支撑既不包含于 \(\{5\}\) 也不包含于 \(\{7\}\)，另一边支撑任意。因两边至少一边三进估值为零，结合各边非空得到全部原端点 \(R\ne35\)，无需平方或共同根假设。两个固定层2700/5292的全部125/200轨与所有零轨的全Sturm核验已根实际通过；任大相容支撑及绝对原p界仍未付。
+根全文审旧不可变源5105c3c1/35c1dad2及清理后的8689d16f/e918f9b1；无方向2700全部125轨和九个CM全Sturm实际通过，5292先前N≤2646全部通过，最后28轨与三个2016项由run47907592892/job146936144138补齐。根直接全读208行16,016字节日志并核SHA256 ad5bbd0fa88eb052dccc00c86a480ec19dc47f36cc44bea390c510d9303ad08d，未将OOM−9的旧尝试计成功。原p不扫描。
+本题目录外的改动只有用于这项固定证书的.github/workflows/serre-level-5292-newforms.yml，由a3a2a80d9f16062712f08013d032c96f6af96252及2f75eb44a1d4b197f24f3d8ec4a47961b35be6d2创建与加自触发；workflow blob15e00cf740c0ecb09973d1f605f260fdad204c95，内容只安装PARI2.15.2并验固定5292，无原p扫描。输出不入库。H/open重写前逐字存档，仅缩已证重复句，未付原输入保留。
+20:33执行器再次502/目录重置，Brauer正式已推a798c867e5965ef6818ad1530844fadb9ba7b1f6（正文020e2b92，blob0b735992），未丢已推证明；数学与API只读审核继续，恢复后新partialclone再actualpull。
+
+2026-12-07 20:36:41 UTC，root恢复后以新partialclone原生actual pull --rebase成功，公库已读HEADe3ed1aa0527758cf71e4fb7b7a3f104a9d988d75；20:36:57私库actual pull --rebase成功，已读HEADf393484b80524a6c3b1a569efaea344a337c2736。根/题/私根README仍为b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810 / f91824ac60d4bc6180e9920d249caacfde83f714，差异为空。私QUEUE仍blob28f4f7454f964cbe717eb592ed14087d037cec21且本课题进行中（Astra-serre-272e3495-20261206 / 2026-12-07）。两个实际pull完整stdout均根全读，下一双库actualpull≤21:25 UTC。mutation error/nonff立即pull --rebase，不重放失败树。
