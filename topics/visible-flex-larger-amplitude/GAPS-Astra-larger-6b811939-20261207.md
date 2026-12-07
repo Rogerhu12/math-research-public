@@ -14,6 +14,8 @@ Astra-larger-6b811939-20261207。题目仍开。原输入、已排除的特例�
 
 ## 2026-12-08 新实际推进
 
+[R1397](results/R1397-prescribed-angular-jacobi-lines-on-one-smooth-metric.md)已在同一C∞平端g上配任有限/可数指定Jacobi线，保外germ、参考改动任意C²小；无统一内场/频率逆/非线性逆，完整闭体任务未消失。[全12档平端C3](notes/2026-12-08-c3-flat-return-full-budget.md)已真实跑完、源码公开：b0=.1南G16.21、缝2.5144、CD约8.29e6；不原样重跑。现在释放正北纬以外负袖，内部宏标随实际物面重算，普通正南极联立全II或真XYZ、受迫j6和全部角尾。光滑全jet锁不外推一般C²；只g光滑不提供II高阶导。
+
 [R1396](results/R1396-threefold-polar-disk-with-a-strong-negative-rim.md)付原C3真北(.38负C,.05,2.96)的完整精确有号嵌入盘、全角曲率和连续支持/球界，π/3材料三标>.8133106406。倒置内法因三颗内切球不容；同体D3闭延拓短轴必须负转>.48，单负袖接一只全正南盘已排。osc改完整多signed南域，spatial另用真XYZ三Gram硬接全jet；新的弱北参数各自是新g。双轴七返回、径向K过零或完整Codazzi矩均不付全角Gauss/单姿/整闭法管/正像差，原亏矩g不盲升J。
 
 [R1395](results/R1395-explicit-flat-polar-cores-and-regular-angular-modes.md)现给两个全显式真平端g、每个固定角频的完整强平Jacobi线、对数型exp(Cj)传输与单指定线精确横截调节；全参考C<2.45已有独立纯有理核。仅是线性参考输入；不能把各j线、有号南帽与北宏标的证书合并，完整同g非圆南world的全Gauss/全迹/单姿及同体几何仍须一起解。

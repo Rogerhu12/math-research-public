@@ -6,6 +6,8 @@
 
 ## 逐项完整证明
 
+- [R1397](results/R1397-prescribed-angular-jacobi-lines-on-one-smooth-metric.md)：同一C∞平端g的任有限/可数指定角Jacobi线精确返回；有限正shear控制与可数层证明，参考任意C²小改、外germ固定，未付统一逆或非线性闭体。
+
 - [R1396](results/R1396-threefold-polar-disk-with-a-strong-negative-rim.md)：奇k=3精确有号北盘真嵌入、全角C<2.504798、材料三标>.8133106406及连续支撑；完整有理核，闭延拓须真反向转动，南闭合/像差/全法管仍开。
 
 - [R1395](results/R1395-explicit-flat-polar-cores-and-regular-angular-modes.md)：两个全显式真平极盘参考、各整数角频的强平端Jacobi线、完整Cauchy传输的指数界及单指定线横截调节；参考曲率<2.45有纯有理冷核，未付非线性/整闭。

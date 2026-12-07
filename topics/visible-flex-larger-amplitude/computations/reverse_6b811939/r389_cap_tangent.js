@@ -53,8 +53,8 @@ function makeSpin(metric,J=7,N=14,chart="C"){
 // C audits every radial step of the differentiated Cartesian development; formC is prescribed II.
 // Stored rings alone remain sparse. All extrema are finite-grid diagnostics.
 function rayWorld(cap,Q=128,steps=160,FFTClass=null){
- const q=Array.from({length:Q},(_,i)=>2*Math.PI*i/Q),fr=q.map(v=>[0,0,0,Math.cos(v),Math.sin(v),0,-Math.sin(v),Math.cos(v),0,0,0,1]),max={gram:0,gauss:0,C:0,formC:0,frame:0,minArea:1,poleCompatibility:0},h=1/steps,rings=[];
- const cs=q.map(q=>Array.from({length:cap.coeff(1).length},(_,k)=>Math.cos(2*k*q))),sn=q.map(q=>cs[0].map((_,k)=>Math.sin(2*k*q))),diff=q.map((a,i)=>i===0||2*i===Q?0:-.5*(i%2?-1:1)/Math.tan(a/2));
+ const q=Array.from({length:Q},(_,i)=>2*Math.PI*i/Q),fr=q.map(v=>cap.initial?cap.initial(v):[0,0,0,Math.cos(v),Math.sin(v),0,-Math.sin(v),Math.cos(v),0,0,0,1]),max={gram:0,gauss:0,C:0,formC:0,frame:0,minArea:1,poleCompatibility:0},h=1/steps,rings=[];
+ const cs=q.map(q=>Array.from({length:cap.coeff(1).length},(_,k)=>Math.cos((cap.fundamental||2)*k*q))),sn=q.map(q=>cs[0].map((_,k)=>Math.sin((cap.fundamental||2)*k*q))),diff=q.map((a,i)=>i===0||2*i===Q?0:-.5*(i%2?-1:1)/Math.tan(a/2));
  function data(x){let a=cap.coeff(x),A=cap.metric(x),K=cap.KAt(x);return q.map((v,i)=>{let l=0,m=0,n=0;for(let j=0;j<a.length;j++){l+=a[j][0]*cs[i][j];m+=a[j][1]*sn[i][j];n+=a[j][2]*cs[i][j]}max.gauss=Math.max(max.gauss,Math.abs(l*n-m*m-K));max.formC=Math.max(max.formC,Math.abs((l+n)/2)+Math.hypot((l-n)/2,m));return [A,l,m]})}
  function rate(y,a){let z=new Float64Array(12);for(let j=0;j<3;j++){let t=y[j+3],u=y[j+6],n=y[j+9];z[j]=a[0]*t;z[j+3]=a[0]*a[1]*n;z[j+6]=a[0]*a[2]*n;z[j+9]=-a[0]*(a[1]*t+a[2]*u)}return z}
  const ft=FFTClass?new FFTClass(Q):null;
@@ -69,7 +69,7 @@ function rayWorld(cap,Q=128,steps=160,FFTClass=null){
  max.poleCompatibility=Math.max(Math.abs(pole[0][2]-l0),Math.abs((pole[1]?.[1]||0)+l2),Math.abs((pole[1]?.[2]||0)+l2),...pole.slice(2).flat().map(Math.abs));
 for(let s=0;s<steps;s++){let C=data((s+1)*h),B=data((s+.5)*h);for(let i=0;i<Q;i++){let y=fr[i],a=rate(y,A[i]),b=rate(y.map((v,j)=>v+h*a[j]/2),B[i]),c=rate(y.map((v,j)=>v+h*b[j]/2),B[i]),d=rate(y.map((v,j)=>v+h*c[j]),C[i]);for(let j=0;j<12;j++)y[j]+=h*(a[j]+2*b[j]+2*c[j]+d[j])/6}A=C;
   {
-   const r=(s+1)*h*cap.metric((s+1)*h),V=angularDerivative(fr,0,r),Uq=angularDerivative(fr,3,r),Vq=angularDerivative(V,0,r);
+   const r=cap.radius?cap.radius((s+1)*h):(s+1)*h*cap.metric((s+1)*h),V=angularDerivative(fr,0,r),Uq=angularDerivative(fr,3,r),Vq=angularDerivative(V,0,r);
    for(let i=0;i<Q;i++){
     const y=fr[i],v=V[i],uq=Uq[i],vq=Vq[i];let E=0,G=0,F=0;
     for(let k=0;k<3;k++){E+=y[3+k]**2;G+=v[k]**2;F+=y[3+k]*v[k];max.frame=Math.max(max.frame,Math.abs(v[k]-y[6+k]));}
