@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 import numpy as np
 
-a, b, h, z = 1.85, 3.71, 1.015, 3.34
+a, b, h, z = 1.85, 3.71, 1.015, 3.37
 sine, cosine = 180/181, 19/181
 beta, end = math.atan2(sine,cosine), math.pi-math.acos(49/50)
 core_a, core_b, hc, base_roll = 3.91,3.77,.01,1.005
@@ -124,6 +124,10 @@ def main(out):
     times=np.linspace(0,end,9)
     W9=np.stack([field(np.array([a,b])[:,None],u[None,:],spec,t) for t in times])
     np.savez_compressed(out/"genuine-nine-time-two-hard-rims-and-physical-material-clock.npz",times=times,u=u,W=W9,spec=spec)
+    # For every listed branch, f_angle >= f_height and f_angle >= .5 on the last half.
+    # On the first half r*beta < 2.78*1.467; on the last half (1-f_angle)<=.5.
+    # Z-r*sin(theta) >= (1-f_angle)*(3.37-r*beta) thus keeps the graph strictly above the bottom.
+    assert h+min(0.,z-2.78*1.467,.5*(z-b*1.467))>-h
     summary=dict(selected=i,records=records,shape=list(W.shape),times=times.tolist(),selected_spec=spec,hard_signed_radius=1,
                  phase_family="R_phase Y(r,u-phase), with the complete lower oval stationary and the true tilted upper disk moving rigidly",
                  geometry="nested projected ellipses; whole embedded after checking the upper graph stays above the base underside",
