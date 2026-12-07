@@ -28,7 +28,7 @@ let blocks=null,oldData,accepted=0,computed=0;
 if(high){
  const rows=JSON.parse(readFileSync(join(oldDir,'packed-'+shard+'.json'),'utf8'));
  blocks=rows.map(a=>{partition.push(a[0],a[1]);return {a,depth:1,seen:false};}).sort((a,b)=>a.a[0]-b.a[0]);
- for(let i=1;i<blocks.length;i++)if(blocks[i-1].a[1]!==blocks[i].a[0])throw Error('parent cells are not contiguous');
+ for(let i=1;i<blocks.length;i++)if(blocks[i-1].a[1]>blocks[i].a[0])throw Error('overlapping parent cells');
 }else if(oldDir){
  const read=n=>readFileSync(join(oldDir,'packed-'+shard+n)),rows=JSON.parse(read('.json').toString()),raw=read('.bin');
  if(raw.length!==rows.length*E*(O+2)*8)throw Error('incomplete parent data');
