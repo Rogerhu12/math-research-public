@@ -1,0 +1,60 @@
+name: Reconstruct the whole harmonic sphere registration and its two material derivatives
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261207-smooth-physical-harmonic-registration-with-exact-shoulder-and-spindle-cores.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  welded_chart:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261207-smooth-physical-harmonic-registration-with-exact-shoulder-and-spindle-cores.json
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12.14"
+      - name: Restore the registered whole body, hard angular atlas and two-boundary harmonic chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p data out
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16079922324/zip > F.zip
+          echo "d110ddd42bf3f36b540633acd9215ae122b9ad351309052becad405092547ebd  F.zip" | sha256sum -c -
+          unzip -q F.zip 'complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz' -d data
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16080369309/zip > Q.zip
+          echo "c7ea4f8c08088cb4633f03e5dc586d760d9ffc5c4d48f4a33c5e0e6267d9729a  Q.zip" | sha256sum -c -
+          unzip -q Q.zip 'positive-angular-area-chart-with-both-exact-hard-cores-and-the-complete-soft-mask.npz' -d data
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16080889556/zip > harmonic.zip
+          echo "6157cc57b9eb13087eafbe5c614735784ceb3f6fbf031334e3b85cdefa77f726  harmonic.zip" | sha256sum -c -
+          unzip -q harmonic.zip 'complete-physical-harmonic-two-boundary-welded-sphere-vertices.npz' -d data
+      - name: Evaluate the smooth ambient chart and both exact hard two-jets
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py)" = "ec45fc26b60c95cb8fbab644ba2fa8762417e609"
+          python topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py topics/visible-flex-new-mechanism/computations/20261207-smooth-physical-harmonic-registration-with-exact-shoulder-and-spindle-cores.json out data | tee out/smooth-reconstruction.txt
+          test -s out/smooth-ambient-physical-harmonic-sphere-map-with-hard-two-jets.npz
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: smooth-ambient-physical-harmonic-spindle-atlas-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          if-no-files-found: error
+          compression-level: 1
