@@ -96,4 +96,8 @@
 
 ### R195：原两条divided graph周期的全局adjoint扩张
 
-[完整证明](results/R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md)。真Φ/barΦ的整cycle lifts给原dot/m单位。Jacobain m²层pull/push与实际CM整格extension的Baer差构成被m杀的全球End(V)自扩张；无需假定q i为0或单位。ℓ处除以m的monodromy给primitive rank1 tame矩阵；旧坏处unram，研究p有限平坦，anti diagonal恰唯一真实ℓ-ray log的单位倍。保原η后与固定P的真正CM一轴Kummer相杯在局部H²非零。原conductor-one mother尚未由该扩张识别，无无限p通常Sha结论。
+[完整证明](results/R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md)。真Φ/barΦ的整cycle lifts给原dot/m单位。Jacobian m²层pull/push与实际CM整格extension的Baer差构成被m杀的全球End(V)自扩张；无需假定q i为0或单位。ℓ处除以m的monodromy给primitive rank1 tame矩阵；旧坏处unram，研究p有限平坦，anti diagonal恰唯一真实ℓ-ray log的单位倍。保原η后与固定P的真正CM一轴Kummer相杯在局部H²非零。原conductor-one mother尚未由该扩张识别，无无限p通常Sha结论。
+
+### R195 补篇：两种实际 divided monodromy 类与完整 relaxed adjoint Selmer
+
+[完整证明](results/R195-supplement-the-two-divided-monodromy-classes-and-the-relaxed-adjoint-selmer-group.md)。固定原 Π 的 DFG adjoint Selmer 在统一有限研究素例外外为零；原两个真实 graph 类在一枚 ℓ 处给所有 relaxed ramification，完整群及每个有限深度分别为 (O/p^{v_p(ℓ+1)})² 与 (O/p^{min(b,v_p(ℓ+1))})²。逐个除原反对角单位后，(C₊+C₋)/2 恰为原 anti ℓ-ray character 乘 J，差落在 off-diagonal CM 部分。对原 E137 usual single-axis x，两个全球 cup 各自的精确阶都等于 λℓ(x) 的阶；Poitou–Tate 的全局 kernel 经 CM scalar/Chebotarev 自足消去。保 good-reduction short extension 的实际格条件，未由 adjoint 非零推出原 mother/c_p 非零。

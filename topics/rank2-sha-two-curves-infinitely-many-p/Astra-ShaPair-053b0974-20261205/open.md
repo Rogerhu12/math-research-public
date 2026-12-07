@@ -89,3 +89,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## R195: the global adjoint class is available
 
 [The actual divided-graph extension](results/R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md) now has primitive division-prime ramification, the genuine anticyclotomic ray projection, and a nonzero cup with the fixed marked elliptic class after the original $\eta$ twist. The remaining comparison must reach the actual conductor-one mother $q_f\kappa(P_0)$ or the prescribed original angular row. A nonzero class in $H^2(K,V\otimes\eta)$ alone does not evaluate that $H^1$ mother or its coefficient $c_p$.
+
+## R195 adjoint supplement: the exact comparison with the original localization
+
+[Complete proof](results/R195-supplement-the-two-divided-monodromy-classes-and-the-relaxed-adjoint-selmer-group.md) identifies the whole one-prime relaxed adjoint Selmer group, at every finite depth, with the two constructed graph classes. Their normalized half-sum is the anti-invariant ray character times J. Each cup with an original usual single-axis elliptic class vanishes exactly when that class has zero finite localization at ℓ. Thus the conductor-one mother's existing local zero persists under both tests; a proof of its global nonvanishing still requires a further arithmetic input. The variable-character CM point and its integral residual quotient are being investigated directly.

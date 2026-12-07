@@ -36,7 +36,9 @@ R192的CFJ/DR/DN/Collins/Tunnell primary均读；weight1 companion空档自足�
 
 [Gauss补篇](results/R194-supplement-the-original-gauss-unit-in-the-marked-two-isogeny-norm.md)，c58c0cf6d231b3641d51a17866be6c3dfce24ace，#85 **7484002169**精确读回。保χ137的U=L_I(P−T)/L_I(P+T)，true hχ norm=U_target/U_source^degree。全r-star∏U_C=U^r U([r]P,[r]T)^χr，齐次k的Hecke值1+χr r^{k−1}，Hecke交换old算子不能投原Π；整片inert r≡1p可使值2。Q普通退化各branch同[Q]，centered norm当地n幂。原U_ar/reference速度未识别。
 
-**R195真实global adjoint。** [证明](results/R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md)：原Φ/barΦ两整graph周期给dot(x_f,x_g)/m=-2((ℓ+1)/m)||Φ||²单位。A[m²] pull/push减真CM系数extension的Baer差被m杀，给H¹(Q,EndV)实际类；ℓ tame矩阵为ν→−ν的primitive rank1。fixed-old unram、study finite flat，K上anti diagonal为原ℓ-ray log单位倍。保η后fixedP的真实一轴Kummer在ν+给primitive H² cup。未识conductor-one mother，故未消c_p。完整proof root/global独核。
+**R195真实global adjoint。** [证明](results/R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md)，9d0c5768250bf555a65944f5e82172fbaa7865de，#85 7484340130精确回读：原Φ/barΦ两整graph周期给dot(x_f,x_g)/m=-2((ℓ+1)/m)||Φ||²单位。A[m²] pull/push减真CM系数extension的Baer差被m杀，给H¹(Q,EndV)实际类；ℓ tame矩阵为ν→−ν的primitive rank1。fixed-old unram、study finite flat，K上anti diagonal为原ℓ-ray log单位倍。保η后fixedP的真实一轴Kummer在ν+给primitive H² cup。未识conductor-one mother，故未消c_p。完整proof root/global独核。
+
+[两符号补篇](results/R195-supplement-the-two-divided-monodromy-classes-and-the-relaxed-adjoint-selmer-group.md)：root/global/original全文独核。已刊DFG付固定adjoint Selmer=0；原两graph类给完整relaxed群(O/p^k)²，有限b为(O/p^min(b,k))²。单位归一后(C₊+C₋)/2=θJ，差在off-diagonal。对usual原一轴x，两cup的精确阶都为λℓ(x)阶；CM scalar+Chebotarev付全局H²局部化注入。因此原mother的strict local zero仍为两cup共同kernel，非原NV证明。
 
 R178/R183–190的整Cartier、真实Frobenius、kerT3、SS星、固定MW log深界已归档。R112固定J提升至vlogT，R189正密ray有界；这些不消derived Robert系数。
 
@@ -44,15 +46,15 @@ R178/R183–190的整Cartier、真实Frobenius、kerT3、SS星、固定MW log深
 
 继续实际B_{2,ℓ} Poincaré relative边界/原CM mother及原primitive trace算术。局部graph/同一Γ torsor或某非零torus读数，均须真正送到全局原marked输入；原double bad尚未排除。已知jΓ非零不能替c_p非零。
 
-Actions47830865918/job146669077486两库actual partial clone/pull均成功：公8a7d10fac3671c5b4f09d310a159aee63ffac3c0（13:28:54 UTC），私3311b13a9544f5d1b3c8a0f8aeebfff95ccca2f0（13:30:24 UTC）；三pins不变，clean。日志hash e4a36cfee4fdcd1f768e96e5797dbc63c3e45d50181ce3581369c9afd98518f6。native tmp曾被清，workspace满；13:46恢复仍保全V8与本会staging，API读不计pull。13:28 secondary限流的两评论已于13:46补成并逐字读回。13:58已随R195请求下一次只读两库runner；仍以成功回执计actual pull，须在14:28/14:30 UTC前完成。
+Actions47836563741/job146688958636两库actual partial clone/pull成功：公9d0c5768250bf555a65944f5e82172fbaa7865de（13:59:55 UTC），私b6f1e6a0234bccd87ba53cf639bf6a39f54f420e（14:01:26 UTC）；三README pins未变、clean。decoded log SHA256 efbc83931c04e0cd8ddc9cedb844757cb605bd8611ae07a13b6a7357508ce37b。native tmp清除/满盘/离线的内容与故障保旧档；当前native又离线，V8和immutable blob保全，API读不计pull。下一actual pull须在14:59/15:01 UTC前；研究不中断。
 
 每小时actual pull两库并查三README pins，有变只读diff立刻从新；非FF即literal pull --rebase再非force重推；每结论单推及issue附完整SHA；H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI。
 
-- public_read_commit: 8a7d10fac3671c5b4f09d310a159aee63ffac3c0
-- private_read_commit: 3311b13a9544f5d1b3c8a0f8aeebfff95ccca2f0
+- public_read_commit: 9d0c5768250bf555a65944f5e82172fbaa7865de
+- private_read_commit: b6f1e6a0234bccd87ba53cf639bf6a39f54f420e
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 13:28:54 UTC (GitHub Actions run47830865918)
-- private_pull_observed_utc: 2026-12-07 13:30:24 UTC (GitHub Actions run47830865918)
-- public_api_read_commit: bee7de98b50b1cd6f0e7df313e1d51d02db48c67
+- public_pull_observed_utc: 2026-12-07 13:59:55 UTC (GitHub Actions run47836563741)
+- private_pull_observed_utc: 2026-12-07 14:01:26 UTC (GitHub Actions run47836563741)
+- public_api_read_commit: 37e10776bb46b8d508a98c4ae47eec4fae0724f8

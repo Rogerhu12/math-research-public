@@ -591,3 +591,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 全文root/global独核：原两graph周期dot/m单位，经m² Baer差成为真正Galois自扩张；各local条件及原η-twisted fixedP一轴已核。
 - anti diagonal识原inert division-ray log；primitive marked H² cup尚未识原conductor-one mother，两个通常Sha目标未完成。
 - 13:46来源提交7138d860c096bccedf54b57a971c4fd7a4cec9ad已#85 7484140413精确回读；随本提交请求下一次只读双库actual pull。
+
+## 2026-12-07 14:20 UTC — R195两符号与完整adjoint局部化
+- R195补篇全文root/global/original三方独核；已刊DFG定理的残余绝不可约、short条件、整深度及trace-zero均逐项付清。
+- 两原graph类生成完整relaxed adjoint群；half-sum为原ray，usual一轴cup精确只检测原finite localization，未消c_p。
+- Actions47836563741/job146688958636两库actual pull成功：公13:59:55 9d0c5768250bf555a65944f5e82172fbaa7865de、私14:01:26 b6f1e6a0234bccd87ba53cf639bf6a39f54f420e，三README pins未变；日志hash写H。原主篇#85 7484340130已逐字回读。
