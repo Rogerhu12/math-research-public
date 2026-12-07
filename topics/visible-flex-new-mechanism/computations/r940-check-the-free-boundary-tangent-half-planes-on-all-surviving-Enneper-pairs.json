@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "measure.py": "20856fef6790b834f0f8608c7493575ad627e07d"
+  },
+  "archives": {
+    "ledger": {
+      "id": 16042957205,
+      "sha256": "f7298c08e2383501a473e649d7b5a340bac47e4b9189677dd92e523abacf90d1"
+    }
+  },
+  "q": [
+    43,
+    40
+  ],
+  "initial_radius": [
+    4299,
+    10000
+  ]
+}
