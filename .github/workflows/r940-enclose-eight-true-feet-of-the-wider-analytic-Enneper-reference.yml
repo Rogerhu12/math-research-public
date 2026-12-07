@@ -1,0 +1,33 @@
+name: Enclose the eight true marker positions on the wider Enneper reference
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-eight-true-wider-entropy-marker-feet-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47780029470
+          name: actual-broad-Enneper-wider-entropy-shape-reference-47780029470-1
+          github-token: ${{ github.token }}
+          path: actual
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_the_eight_registered_marker_feet_on_the_wider_analytic_Enneper_reference_without_moving_the_initial_surface.py actual out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eight-certified-material-stations-of-the-wider-Enneper-entropy-reference
+          path: out
