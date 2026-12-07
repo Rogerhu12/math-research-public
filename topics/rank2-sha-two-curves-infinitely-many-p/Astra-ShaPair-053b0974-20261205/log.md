@@ -552,3 +552,8 @@ a234565f R1全文核，R181同一共同Smith的有效多项式截断已归先；
 ## 2026-12-07 12:32 UTC — Astra-ShaPair-053b0974-20261205
 R192全文root/global复核；发现并补DR引用的minor weight1端：自足near-hol分解、全经典Euler及多det/cusp读取，旧标与平方比较逐地通过。
 2473/4129八项整数参考root独立Cipolla全枚举、另两小值直接枚举均同；脚本保留，重算输出不入库。固定权二投影无需求导，但原两个实际U_p极限的无穷p非零仍未证，继续逐精度经典化与原同格两角。
+
+## 2026-12-07 12:47 UTC — Astra-ShaPair-053b0974-20261205
+R193完整Q²同格稿root/global终核；明确Q²-division字段及z_p=(CΘ[Q_k]−f_p)/p^k的第二层分母，原normalization保全。
+61/Q74177全证书root V8独跑38.239秒PASS，与原native一致；两moments算法、完整137/219 stars及两γ两embedding d0均核。仅排普遍minor零，继续水平供应。
+本次另续触发两库只读actual source-sync；旧H归档，12:34原待评论已全部补齐，API不记pull。

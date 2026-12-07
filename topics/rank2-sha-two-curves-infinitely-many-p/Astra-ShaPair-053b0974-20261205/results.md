@@ -73,3 +73,7 @@
 ### R192：两个原首导的同一固定权二普通投影
 
 [完整证明](results/R192-the-two-original-first-derivatives-on-one-fixed-ordinary-weight-two-form.md)。t=2473单侧quadratic ray使两列各只保一个原rank2 factor；w=4129再给同dominant的四rank0 reference。两变量实际toric periods保全部2/3/73/137 old operators、73^{s+2r}及p-unit轴；bilinear sharp把Waldspurger/Ichino作真正平方比较，逐地常数在固定face均非零。自足near-hol分解处理weight1 companion，Euler式保重复minor根。设u=s+2r=0，两原M′各自零等价于同L0 e_ord作用h_A D/h_B D为零，D是原Gaussian log ratio theta输入；投影不求导。多det/cusp Sturm只给U_p极限，D为nonclassical generalized Hecke向量，未将有限经典输出误当有限输入。八个Tunnell参考的独立exact证书附脚本；水平非消失仍开放。
+
+### R193：同一Fourier格中的两原普通首导与两原辅助角
+
+[完整证明](results/R193-the-two-actual-angles-and-the-ordinary-derivatives-in-one-fourier-lattice.md)。真正Q²两步同源保每个旧标与dual微分，直接读R168/R180两原star而无需full-old Q。只加CV、CGΣ两列；所有非Q Fourier频率的DFT给两纯格不变和真实mixed商O/p^k⊕O/p^a。两个原charge后的像精确为〈B/p^k,J/p^a〉，其长由两列与真实B1J2−B2J1的2×2 Smith给出。普通与角条件不得独立累加。p61/Q74177实物例在同一框架给两原B=(49,34)、物理角(30i,0)及两个d0单位，实际mixed minor为unit；完整可重算证书已独跑。仅排普遍成比例关系，无无限素数结论。

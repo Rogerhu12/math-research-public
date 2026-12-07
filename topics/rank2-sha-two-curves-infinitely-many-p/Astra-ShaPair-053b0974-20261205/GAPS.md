@@ -52,6 +52,8 @@ R192已将两原首导分别归到同一个固定权二普通投影的两个固�
 
 R181共同Smith的统一有效截止已由a234565f R1补齐，精度j为O_N((a+j+1)^4X^9)，全指数为O_N((a+1)^8X^17)，不再列作未解；短窗/高度收益仍缺，且未自动给R191不同矩阵的行截止。[归先](notes/source-attribution-effective-common-smith-cutoff-20261207.md)
 
+R193把原B及两原辅助角J置入一张真实Q²退化Fourier矩阵，mixed marked像为〈B/p^k,J/p^a〉。真cross minor在61有已核unit例，因而不是普遍几何零；无穷p的供给仍未证，也未由两种条件虚计双倍长度。[完整同格及例证](results/R193-the-two-actual-angles-and-the-ordinary-derivatives-in-one-fourier-lattice.md)
+
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。

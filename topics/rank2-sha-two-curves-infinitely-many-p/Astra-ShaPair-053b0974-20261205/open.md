@@ -63,3 +63,7 @@ R189已对原E137/E219固定非挠MW点给正密split ray上的双place log深�
 ## 9. R191精确全局相对gcd之后
 
 同一矩阵的pure物理与pure比较饱和现已精确除掉，并用双测试cover及C≡1排所有非目标素数。原两个residue约束的index是∏p^{min(k_p,vB137,vB219)}，无约束版是∏p^{k_p}；这里target p>3√s+7、p≡1mod4、(p/137)=1，无χ73/full-old条件。故此前仅有O((aX)²)某minor范数不能当该净index的新上界；新的净上界来自Katz权作用。全bad占满预算而不矛盾，下一输入必须证明两理想商有任有限S外的素因子，或给等价原period非消失。全部Fourier行gcd无已付统一有限cutoff。
+
+## 10. 普通与辅助角的同一marked格
+
+R193已经将两种原测试放入同一实际Fourier矩阵，Q²两步同源同步全部旧标；不同研究p的长度来自同一pure饱和。其像〈B/p^k,J/p^a〉的长取决于真实cross minor B1J2−B2J1，不能把两种预算直接相加。p61/Q74177已给一个原normalized minor单位，排除普遍成比例；须在任有限S外供应真实非零，或在双bad前件下得到严格全局预算。单一例、任意raw行的选择与抽象格代换均不完成此项。[同一格证明](results/R193-the-two-actual-angles-and-the-ordinary-derivatives-in-one-fourier-lattice.md)
