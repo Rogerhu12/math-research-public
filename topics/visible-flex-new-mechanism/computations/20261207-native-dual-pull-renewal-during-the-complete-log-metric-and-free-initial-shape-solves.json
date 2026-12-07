@@ -7,11 +7,13 @@
   },
   "period_minutes": 20,
   "maximum_duration_minutes": 320,
-  "superseded_own_run": 47788029494,
-  "superseded_own_head": "e8a17a4d7c6add8c1e9c1ff2cfd033ae7b2ba367",
+  "superseded_own_run": 47834708849,
+  "superseded_own_head": "550658802e578f8931959c2e75d26f771fab0d92",
   "previous_replacement_commits_without_registered_runs": [
     "50a1014482eb437cea172ae20d100308e59da412",
     "c6a6a8b6813a31dde5bd85996127601c04d6af2a"
   ],
-  "scope": "This configuration only triggers the pinned native_dual_pulls job. It performs a fresh real partial clone/pull of both repositories, checks the public root and topic README, preserves the private in-progress QUEUE owner, publishes the actual HANDOFF sync fields, and only after this succeeds retires the superseded own run. Scientific jobs explicitly skip this native keeper tag. No mathematical computation is repeated."
+  "scope": "This configuration only triggers the pinned native_dual_pulls job. It performs a fresh real partial clone/pull of both repositories, checks the public root and topic README, preserves the private in-progress QUEUE owner, publishes the actual HANDOFF sync fields, and only after this succeeds retires the superseded own run. Scientific jobs explicitly skip this native keeper tag. No mathematical computation is repeated.",
+  "prepared_UTC": "2026-12-07 18:09 UTC",
+  "registered_workflow_blob": "1149d340485b2cea36baa660af074b6abef2b61e"
 }
