@@ -41,3 +41,5 @@ Heegner cf1a2556/8f2d5d21、p类2a97da7、R1931全三余类3b18de8、R2109定向
 root已直接读2509.18275v1 §3原文：Lemma6从D_r∩H′=1推L^D_r⊃K′不成立；p=41,q=3,r=2时ord₄₁2=20、2在Qζ₃惰，分解群为图而交平。此为中间群推理反例，不是原Diophantine方程反例。Definition4理想交集的max估值与Lemma4(3)全称量词也不相容，Lemma5缺乘积互素性。故该稿不能作为剩余立方层排除的输入。
 
 指定原theta/八面体因子的反向非零、任变大支撑/导子和全部相容CM、孤立任大异常p仍开放。必要秩/中央零、类群/几何或算术Brauer非零、正密度局部族均非矛盾。每条完整根核结论即推，随后接原open；不在阶段报告结束。
+
+2026-12-07 20:08:05 UTC，root原生提交前实际git pull --rebase成功，已读HEAD732575178ad0cff2661de2dd80c145da388e9746；根/题README仍为已读b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，完整diff为空。
