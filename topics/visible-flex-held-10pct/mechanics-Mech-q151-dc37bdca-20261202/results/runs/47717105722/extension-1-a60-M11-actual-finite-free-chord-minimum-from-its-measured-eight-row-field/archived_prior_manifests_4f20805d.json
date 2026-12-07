@@ -1,0 +1,8 @@
+{
+  "source_commit": "2f70f584526883e2290f030861fed671f5c07690",
+  "retained_current_manifest": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-minimum-from-its-measured-eight-row-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199772587,
+  "registry_sha256": "e16abc0fc6a32d963047c5bb709b123667c7464bae75731e010df4bc2bd212cc"
+}
