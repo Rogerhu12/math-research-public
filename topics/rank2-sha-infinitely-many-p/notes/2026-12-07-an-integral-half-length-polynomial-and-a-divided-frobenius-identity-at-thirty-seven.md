@@ -180,3 +180,62 @@ $$
 is zero for every scalar $\lambda$, since $C(Y\mathcal L_j)=C_p(\beta_1-Z\beta_0)$ and $C(Y^2\mathcal L_j)=C_p^2(\beta_2-2Z\beta_1+Z^2\beta_0)$.
 
 The single additional Laurent monomial here cannot by itself give a rational primitive with poles only at $O$ in this model. Such a primitive, if it has precisely the allowed principal part $\lambda Y^{1+p-q}+Y^{-1}$, has derivative divided by $dz$ with principal part $\lambda Y^{p-q}-Y^{-2}$. Let $F_{p-1}$ be the uniquely constant-normalized Faber function with principal part $Y^{1-p}$ at $O$ and no other poles. It exists since $dz=dY$ there and the differential residue obstruction to this one prescribed principal part vanishes. As $x=Y^{-2}+O(Y^4)$, that global derivative must then be $\lambda F_{p-1}^p-x$ plus a constant. Cartier on its differential is $-C(x\,dz)=-c\,dz\ne0$: the other two terms vanish by supersingularity and the coefficient of $Y^{p-1}$ in $x$ is $c$ as above. This contradicts exactness. The argument concerns this one-pole primitive. It does not decide cancellations in the native weighted residue.
+
+
+## The full normalized germ at all fixed conductor marks
+
+The lifting freedom in (10) makes the *entire* meromorphic representative explicit on the original conductor marking without changing its germ needed at $O$. This leaves one specified dyadic residue in the global formula. Put $W=-x^2/y$ and $b_T=a_T-W(T)$. Write $\mathcal O$ for the ring of integers of a finite unramified local field containing the actual fixed markings, their coordinates, and the values $a_T$. Work throughout at the chosen embedding and arithmetic Frobenius $\phi$ of this local field. For a residue-field scalar $C_p\in\mathbf F_p^\times$ write $[C_p]\in\mathbf Z_p^\times$ for its Teichmüller lift. All reductions and the displayed evaluations use this common choice of place.
+
+In fact $R(T)=C_p\bar b_T^p$. To see the sign, the normalized three-translate formula (6) of the [rational-primitive calculation](2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md) gives $R(T)=C_p\sum_{D\in E[2]\setminus O}\bar a_{T+D}^p/3$. The three points have $a_D=0$, and the zeta addition slope at $D=(\alpha,0)$ is $y_T/(x_T-\alpha)$. Their average is $x_T^2/y_T$ by $\prod_\alpha(x-\alpha)=x^3+1$. This proves the assertion. Equivalently the fixed $a_T$ can be calculated using the division-polynomial equation (7) of the same source.
+
+Let $\mathcal T$ denote the full set of primitive conductor marks and $\mathcal D$ the sum of the three nonidentity $2$-torsion points. Choose once an integer $N$ with $3N-4>|\mathcal T|$. For every sufficiently large $p$ one can choose $f_p\in L(N\mathcal D-4O)$ integral on the marked model with
+$$
+ \widetilde R_*(T)=[C_p]\phi(b_T),\qquad
+ \widetilde R_*=\widetilde R+p f_p,\qquad  T\in\mathcal T.       \tag{11}
+$$
+The required values of $f_p$ at the marks are integral by the previous paragraph. The evaluation on $L(N\mathcal D-4O)$ is surjective in the special fiber: its kernel line bundle after subtracting $\mathcal T$ has positive degree and hence zero first cohomology. The same assertion holds on the generic fiber. For example, realize this evaluation on a fixed characteristic-zero basis after inverting finitely many primes, use the full-rank evaluation minors, and solve over $\mathcal O$ to get the exact values in (11). The lift can be taken of type $[\nu]^*\widetilde R_*=\nu\widetilde R_*$ under $\nu\in\mu_6$. The prescribed values transform in this way because $b_{\nu T}=\nu^{-1}b_T$ and $\phi(\nu)=\nu^{-1}$, and projection onto this character preserves integral interpolation for $p>3$.
+
+Write $\delta R_*=(\widetilde R_*^p-\Phi(\widetilde R_*))/p\bmod p$ and $Z_*=J+c\,\delta R_*$. Then $\delta R_*=\delta R-\bar f_p^p$. It follows that the full $Z_*$ has exactly the same relevant germ at $O$ as (10), since the difference vanishes there to order at least $4p$. At every $T\in\mathcal T$ there is the direct formula
+$$
+ \delta R_*(T)=
+ C_p\,\frac{\phi(b_T)^p-\phi^2(b_T)}{p}
+     -\frac{x_T^p-\phi(x_T)}{2p\,\phi(y_T)}\pmod p.             \tag{12}
+$$
+Here the additive Frobenius quotient in the first term is also defined at zero. For the proof, evaluate the chosen generic Frobenius lift at the integral point $T$. This gives a point near $\phi(T)$ modulo $p^2$ with coordinate $x=x_T^p$ and the same residual $y$-branch as $\phi(T)$. The coordinate $x$ is étale there because $y_T$ is a unit. Thus Taylor expansion at $\phi(T)$ yields
+$$
+ \Phi(\widetilde R_*)(T)\equiv
+ \phi(\widetilde R_*(T))+
+          \frac{x_T^p-\phi(x_T)}{2\phi(y_T)}
+       \pmod {p^2}.
+$$
+Only the reduction of the derivative enters, and it equals $1/(2y)$ by (9). Substitution of (11), with $[C_p]^p=[C_p]=\phi([C_p])$, proves (12). Together (5)–(7) and (12) evaluate $Z_*(T)$ on *every* fixed mark by a bounded principal-part problem and fixed algebraic additive or multiplicative Frobenius quotients; no truncated logarithm at a fixed mark is interpreted as an ordinary logarithm.
+
+Define the rational differential and the known coefficients
+$$
+ \Xi=-y^p\sum_{T\in\mathcal T}e_T(Z_*-a_T)^2 r_T\,dz,\qquad
+ \gamma_T=e_T y_T^p(Z_*(T)-a_T)^2,\qquad D_0=(-1,0).
+$$
+Then
+$$
+ \boxed{\ \frac{h_{3,j}^{1/p}}{C_p^2}
+           = \sum_{T\in\mathcal T}\gamma_T
+                      -3\,\operatorname{Res}_{D_0}\Xi\ }.       \tag{13}
+$$
+Indeed $-y^p=Y^{-3p}+O(Y^{3p})$ in the true strict coordinate. The local calculation of (2) and (10), including its permitted scalar gauge, gives the left side as the residue at $O$. The residue at $T$ is $-\gamma_T$, since $r_T\,dz$ has residue $+1$ there. Under $P\mapsto\nu P$ the factors $y^p,Z_*,a_T,r_T,dz$ have respective weights $3,-1,-1,-1,1$, with the mark transported where required, and $e_{\nu T}=\nu^{-1}e_T$. In particular $\Xi$ is invariant under $\mu_6$, and its residues at the three members of $\mathcal D$ all agree.
+
+There are no additional poles. For an explicit bound let $\widetilde A_H=y^p\widetilde R$ be the polynomial lift from (9)–(10). Then generically
+$$
+ \delta R=\frac{\big(\widetilde A_H(x)^p-
+                   \widetilde A_H^\phi(x^p)\big)/p\bmod p}{y^q}
+$$
+because $\Phi(y)^p/y^q\equiv1\bmod p^2$. Thus $\delta R$ has pole order at most $q$ along $\mathcal D$, and $\bar f_p^p$ has order at most $Np<q$ there for large $p$. The single factor $y^p$ vanishes there to order $p$. At $O$ the germ bound for $\Xi$ is at most $3p+3<q$. The residue theorem therefore gives (13). A change of normalized interpolant in (11) leaves every $\gamma_T$ and the original $O$ residue unchanged. In particular it leaves $\operatorname{Res}_{D_0}\Xi$ unchanged in the equivariant normalization.
+
+More explicitly, the twice Cartier transform has the following entire expression, with $X=x^3$:
+$$
+ C^2\Xi=\left(
+       \frac{(\operatorname{Res}_{D_0}\Xi)^{1/q}}{2(X+1)}
+       -\sum_{T\in\mathcal T/\mu_6}
+                \frac{\gamma_T^{1/q}}{X-X_T}
+       \right)dX .                                               \tag{14}
+$$
+At $\mathcal D$ the pole of $\Xi$ has order at most $2q-p$. After two Cartier operations it has order at most two. The stabilizer $[-1]$ of each such point preserves $C^2\Xi$, and excludes a double pole by changing the sign of a local odd parameter. At $O$ and at the marked points there are at most simple poles after the two operations. Since the invariant differential descends to the tame quotient $E/\mu_6=\mathbf P^1_X$, its residues determine it on that quotient. The ramification index at each dyadic point is two and the primitive marking is unramified, giving (14) including its factor of two. Formula (13) includes the entire native coefficient. Its remaining dyadic residue has not been evaluated or proved to avoid the indicated known sum for infinitely many inert primes.
