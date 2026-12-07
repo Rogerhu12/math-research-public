@@ -29,23 +29,23 @@ def up(x):
     n=math.ceil(math.nextafter(float(x.upper())*scale,math.inf))+1
     if not x<n/arb(scale):raise ArithmeticError("up")
     return n
-def gr(path):
+def gr(path,C="0.25",Pstop=35680):
     a=np.load(path)["V_J_A_K"]
-    if len(a)!=35664:raise ValueError(len(a))
+    if len(a)!=Pstop-16:raise ValueError(len(a))
     q=[]
     lo=arb(99998)/100000; hi=arb(100002)/100000
     # P=0..1/1000: Z=1+P²z with z>0 and z<4, w<1.000001.
     v=h(arb(999997)/1000000,one);w=h(one,arb(1000001)/1000000)
     c=h(arb(199998)/100000,arb(200002)/100000)
-    q.append((0,16,(v,v*w**3/4,v*c,v*w*c)))
+    q.append((0,16,(v,v*w**3*arb(C),v*c,v*w*c)))
     for i in range(0,len(a),GROUP):
         v=a[i:i+GROUP]
         t=tuple(h(arb(float(np.min(v[:,j]))),arb(float(np.max(v[:,j+1])))) for j in (0,2,4,6))
         q.append((16+i,16+i+len(v),t))
     return q
-def main(radius_file,out,slab):
+def main(radius_file,out,slab,C="0.25",Pstop=35680):
     out=Path(out);out.mkdir(exist_ok=True,parents=True)
-    pieces=gr(radius_file)
+    pieces=gr(radius_file,C,Pstop)
     index=[];data=[]
     for idx in range(slab,NPHI+1,16):
         ang=arb(idx)*arb.pi()/(2*NPHI)
@@ -72,7 +72,7 @@ def main(radius_file,out,slab):
             e+=dp*(abs(V-vm)+V.upper()*(en+dp*(om+ed))).upper()
             en+=(dp*ed+(dp*om)**3/48).upper()
             q=qmul(q,inc)
-            if j==0 or j%BLOCK_GROUPS==0 or right==35680:rows.append(emit(right))
+            if j==0 or j%BLOCK_GROUPS==0 or right==Pstop:rows.append(emit(right))
         index.append(idx);data.append(rows)
     z=np.array(data,dtype=np.int64)
     np.savez_compressed(out/("enclosed-disk-%02d.npz"%slab),theta_index=index,
