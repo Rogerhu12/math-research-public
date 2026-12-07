@@ -30,3 +30,31 @@ Let \(\rho\) denote the rotation of this solution and \(\alpha=(-1114+3\sqrt3)/1
  g_j=\begin{cases}.6012329&1\le j<200,\\ .6107572&j\ge200.\end{cases}
 \]
 Indeed R515 prices \(|b(v_b,w_b)-b(c_*)|<.000006384954\) and supplies its all-integer and large-integer chord bounds at \(\alpha\). The complex exponential is 1-Lipschitz in its real argument in radians. This comparison keeps the physical rotation error explicit at every frequency.
+
+## The point where the 25 equations and physical rotation hold together
+
+At the actual R580 controlled solution, with the moderate pulse \(d_1\) supported strictly between the two turns,
+\[
+ \rho=\alpha,\qquad .69235791178<b<.70735567359,\qquad
+ \inf_{j\ge1}j\,|1+\exp(2\pi i(j\alpha+b/j))|>.5714555 .
+\]
+All 25 material Gauss rows through angular index 24, their two raw polar boundaries and both gauges hold on this same field. The displayed chord concerns its signed diagonal model. The remaining physical harmonics and their nonlinear interaction still require control. [R580 actual rotation and field](R580-the-prescribed-physical-rotation-at-a-twenty-five-mode-meridional-zero.md)
+
+Write the field as \(v_b+\xi d_1A_3+z\), with metric radius \(w_b\exp(\xi d_1+g\,\delta\eta)\). For the entire comparison tube \(|\xi|\le10^{-6}\), use \(E\le1.1\,10^{-10}\), \(|\delta\eta|<6.88\,10^{-12}\) and six negative-band jet bounds \((9.010\,10^{-10},2.393\,10^{-8},3.862\,10^{-9},3.660\,10^{-6},9.266\,10^{-7},2.020\,10^{-7})\). Compare first to its own smooth pulse field at the same \(\xi\). The fixed pulse vanishes on each .0009 root collar. The root movements are below \(8\,10^{-13},1.4\,10^{-11}\). On the rest of the band bound the fixed pulse in \(q=-k,\ q_\tau,u,w\) before taking the finite difference. In the relative Hessian comparison include the common pulse's log-radius and slope when converting the supplied original-frame jets. This gives the following bounds.
+
+| Southern collar | Common material interval, 23177 cells | Northern collar | Directed total |
+|---:|---:|---:|---:|
+| .000083195803 | .000544182329 | .000341007213 | .000968385345 |
+
+The R549 wide smooth column bounds \(|\partial_\xi b_0|<22365.31914\) for \(b_0=b(v_b+\xi d_1A_3,w_b e^{\xi d_1})\). The original input bounds treat all additional quintic coefficients in symmetric intervals containing zero. At the R580 solution the iterated phase and strong-field enclosure gives \(|\xi|<2.482509\,10^{-7}\), \(E<4.505093\,10^{-11}\). Thus \(|b-b(v_b,w_b)|<.006520595951\). Applying the R515 base interval gives the displayed enclosure. With \(d=.09095\) the discriminant test of R515 excludes \(|j(j\alpha-t/2)+b|\le d\) for odd \(t\) and \(j\ge200\). For \(1\le j<200\) the exact square-root bracket gives a minimum larger than .10057496 at \(j=7,t=-9\). The directed sine bound gives weighted chords above .6214687 on the finite range and .5714555 on the infinite range. [Smooth scalar and metric pulse](../notes/2026-12-07-e68bc6c3-R549-expanded-smooth-x-column.md) · [Complete moderate comparison](../notes/r508_physical_material_integral/p24_phase_continuation.py) · [Integer calculation](../notes/2026-12-07-e68bc6c3-R579-moderate-signed-chord.mjs)
+
+The true narrower R580 point admits separate six-jet bounds on the southern and northern root groups. Evaluate the complete 97-mode background and its balanced time integrals on each root box. Enclose the perturbation in physical degree 72, using its measured angular second and mixed derivatives for the base of each Bernstein bound. On 1024 half-angle cells for the principal and 2048 for the Liouville potential the following strict bounds result.
+
+| True R580 quantity | South | North |
+|---|---:|---:|
+| Root time | (4.671418214845317,4.671418214845931) | (6.230920331072435,6.230920331083521) |
+| Material density mean \(q_0\) | (1.00700402338196,1.00700446196270) | (.91952730798238,.91952748431739) |
+| \(\|V\|_\infty,\ \|\partial_\phi V\|_\infty\) | 2.519588, 8.770201 | 1.295750, 4.643397 |
+| \(\max(\|A_1^{(4)}\|,\|D_1^{(4)}\|)\) | 1267.706 | 161.428 |
+
+These root, amplitude and mean-density intervals fit inside the R556 inputs for the pure radial comparison, and the moderate pulse is identically zero on the positive collars. The angular fourth derivatives have their own new prices. The root-symbol calculation does not determine the two global analytic foot labels. [Root and angular evaluator](../notes/2026-12-07-e68bc6c3-R579-physical-root-symbols.mjs) · [Full phase and root receipt](../notes/2026-12-07-e68bc6c3-R579-moderate-phase-and-root-symbols-receipt.json)
