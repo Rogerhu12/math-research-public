@@ -93,6 +93,28 @@
       "record_type": "publication_merge_receipt",
       "completed_job_id": 146295493191,
       "completed_utc": "2026-12-06T23:39:48Z"
+    },
+    {
+      "path": "results/runs/47601112973/extension-39-rules-refresh/source_manifest_merge_4f20805d.json",
+      "bytes": 21989,
+      "git_blob": "beaa321ac8e28bd878fd1e2371dadf5650f4b550",
+      "sha256": "55714c80852a8f2d128d56a9ed7911de050afc9c7abdcbaaaa55ccf19dc209fe",
+      "git_mode": "100644",
+      "record_type": "publication_merge_receipt",
+      "completed_job_id": 146304990234,
+      "completed_utc": "2026-12-07T00:07:44Z",
+      "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6"
+    },
+    {
+      "path": "results/runs/47601112973/extension-40-rules-refresh/source_manifest_merge_4f20805d.json",
+      "bytes": 21989,
+      "git_blob": "609712c06f0dd0c35e51e9fee4345f3755def1c0",
+      "sha256": "316aab4b1dc38509e3c07dac73ae5c4b86485ef7116fad9c81b6bf595333fbe5",
+      "git_mode": "100644",
+      "record_type": "publication_merge_receipt",
+      "completed_job_id": 146315583615,
+      "completed_utc": "2026-12-07T00:38:14Z",
+      "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6"
     }
   ]
 }
