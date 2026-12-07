@@ -57,3 +57,34 @@ const pairs=[[20,20,834],[21,20,'125.106'],[21,21,'24.602']];
 for(const [l,r,lim] of pairs) if(repeated(l,r)>=dec(lim)) throw Error('ordered wave');
 const readable=x=>Number(ceil(x*1000000n,S))/1e6;
 console.log(JSON.stringify({collar:readable(collar),repeated:pairs.map(([l,r])=>readable(repeated(l,r)))}));
+
+function edgeChain(power) {
+  const [m1,m2]=({19:[42500,33000],20:[44500,34600],21:[45900,36400]})[power].map(BigInt);
+  function cutoff(j,m) {
+    const k1=j*47n/125n-m,k2=(j-m)*25n/78n;
+    return k1<k2?k1:k2;
+  }
+  function leakage(m) {
+    const a=m*31n*S/20000n;
+    let term=S,lower=S;
+    for(let k=1n;k<=160n;k++){term=term*a/(S*k);lower+=term;}
+    return ceil(18000000000000000000n*S*S,lower);
+  }
+  const k1=cutoff(1n<<BigInt(power),m1),k2=cutoff(k1,m2);
+  const s=ceil(S,3n*k1),t=ceil(S,3n*k2),e1=leakage(m1);
+  return {g:[S,mul(X,s),mul(mul(X,s),mul(X,t))],e:[0n,e1,mul(X,e1)+mul(mul(X,s),leakage(m2))]};
+}
+function asymmetric(left,right) {
+  const a=edgeChain(left),b=edgeChain(right),fac=[2,6,24,120];
+  let sum=0n;
+  for(const [i,[m,n]] of [[1,0],[1,1],[2,1],[2,2]].entries()){
+    const ordered=ceil(mul(a.g[m],b.g[n]),BigInt(fac[i]));
+    sum+=mul(X,ordered+mul(a.e[m],b.g[n])+mul(a.g[m],b.e[n])+mul(a.e[m],b.e[n]));
+  }
+  sum+=mul(130n*mul(Y,Y),mul(ceil(a.g[2],2n)+a.e[2],ceil(b.g[2],2n)+b.e[2]));
+  return ceil(2n*mul(mul(dec('1.000001'),dec('1.000001')),sum),3n);
+}
+
+const laterPairs=[[19,19,11258],[20,19,1546],[21,19,331],[20,20,224],[21,20,52],[21,21,17]];
+for(const [l,r,limit] of laterPairs)if(asymmetric(l,r)>=dec(limit))throw Error('asymmetric ordered wave');
+console.log(JSON.stringify({asymmetric:laterPairs.map(([l,r])=>readable(asymmetric(l,r)))}));
