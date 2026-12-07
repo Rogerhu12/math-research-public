@@ -62,3 +62,42 @@ $$
       |\Gamma'(s)-v-\omega\times\Gamma(s)|.
 $$
 This number is positive. The vector fields $v+\omega\times\Gamma$ form a finite-dimensional closed subspace in the uniform norm. If $\Gamma'$ belonged to it, the nonconstant compact curve would be a periodic orbit of a one-parameter Euclidean group, necessarily a circle in a plane. For $m(t)=\inf_{Q,b}\sup_s|\Gamma(s+t)-Q\Gamma(s)-b|$ one has $m(t)=d_*|t|+o(|t|)$. The upper estimate follows by differentiating rigid motions. For the reverse estimate use the identity motion as an $O(|t|)$ competitor. Four affinely independent original curve points bound $|Q-I|+|b|=O(|t|)$ for any minimizer. Subsequence limits of $(Q-I)/t$ are skew, and Taylor's formula gives the lower bound. The two caps' separate marked rigid-quotient displacements sum to at least $m(t)$, by applying their two independently optimal comparisons on the identified boundary. Thus their maximum is at least $(d_*/2)|t|+o(|t|)$. This is a positive rate for complete disks and gives no claimed $0.3D$ or unchanged global weld.
+
+## Independent boundary controls on one complete round hemisphere
+
+There is an explicit initial cap and a choice of the first-order motion of its entire boundary. Take the unit sphere with stereographic chart
+$$
+X(z)=\frac{(2\Re z,2\Im z,1-|z|^2)}{1+|z|^2}.
+$$
+The fixed material cap $D=\{|z|\le1\}$ is the entire standard northern hemisphere, with a planar geodesic boundary initially. Fix $\eta>0$, and let $w$ be a holomorphic polynomial. Regard $w$ as a real coordinate vector field in the chart. Put
+$$
+\sigma=\Re w'(z)-\frac{2\Re(\bar z w(z))}{1+|z|^2},
+\qquad V=dX(w)-\sigma X.
+$$
+The round metric is $4|dz|^2/(1+|z|^2)^2$, whose Lie derivative along $w$ is $2\sigma g$. The radial part $-\sigma X$ contributes $-2\sigma g$ to the linearized induced metric. In particular $2\operatorname{sym}(dX\cdot dV)=0$ on $|z|\le1+\eta$.
+
+Extend $V$ to the whole sphere by a smooth cutoff equal to one on $|z|\le1+\eta$ and zero on $|z|\ge1+2\eta$, including an open neighborhood of the south pole. Write $G=2\operatorname{sym}(dX\cdot dV)$ for the tensor computed **after** cutting off. For $|t|$ small the whole smooth metric $g_t=g+tG$ remains positive definite with Gaussian curvature uniformly bounded below. It agrees exactly with the round metric on the full fixed cap and its open collar. Fix a rigid gauge for the family of positive Weyl realizations $X_t$ through $X$. Smooth dependence gives a differentiable map from $t$ to $C^{2,\alpha}$ embeddings. Its derivative differs from $V$ by an infinitesimal isometry of the entire round sphere in Euclidean space. For completeness, the tangential part of such a field is conformal Killing and its normal part is minus the conformal factor. Global conformal Killing fields on the Riemann sphere correspond to polynomials of degree at most two, a space of six real dimensions. The independent restrictions of the three rotations and three translations already span it. A smooth rigid change of gauge therefore gives $X'_0=V$. The construction works jointly for any finite number of real fields by using $g_{\boldsymbol t}=g+\sum t_jG_j$. [An and Huang, *Existence of static vacuum extensions with prescribed Bartnik boundary data*, Lemma 5.2](https://par.nsf.gov/servlets/purl/10335658).
+
+In particular choose $w=z^{m+1}$ with any integer $m\ge2$. On the equator $z=e^{i\theta}$ the entire rim velocity in this gauge is
+$$
+V=-m\cos(m\theta)e_r+\sin(m\theta)e_\theta-\cos(m\theta)e_z .
+$$
+Multiplying $w$ by $i$ supplies the other real phase. Independent modes therefore have independent normal-to-the-original-plane response. For this pure mode the full rim stays nonplanar at every sufficiently small nonzero $t$. Indeed, if a sequence of rims were planar, three noncollinear marked points would give a consistently oriented unit plane normal $e_z+O(t)$ and an offset $O(t)$. Dividing the plane equation by $t$ and passing to a subsequence would express $-\cos(m\theta)$ as a constant plus a first angular harmonic.
+
+There is also a marked estimate in the full rigid-motion quotient. At $\theta_j=j\pi/m$, $0\le j<2m$, test each velocity by the unit vector
+$$
+v_j=(-1)^j\,\frac{-m e_r(\theta_j)-e_z}{\sqrt{m^2+1}}.
+$$
+The average of $v_j\cdot V(\theta_j)$ is $\sqrt{m^2+1}$. Translations and infinitesimal rotations have zero average in this test, by discrete sine and cosine orthogonality. Any nearly minimizing rigid placement of the complete marked cap differs from the identity by $O(t)$, as is seen on four fixed affinely independent northern points. Thus the distance of its embedding from every rigid placement of $D$, measured by the largest displacement of a common material label, is at least $\sqrt{m^2+1}\,|t|+o(|t|)$. The nonplanar boundary also distinguishes the unmarked cap from the initial hemisphere. Smooth small positive Weyl spheres retain, for example, reach $>0.8$ and diameter $<2.2$ by the same support-radius argument used above. The smallness interval here depends on the chosen fields. The auxiliary southern metric varies and the estimates give no macroscopic amplitude or fixed-metric closed movie.
+
+More generally, on a strictly positively curved smooth closed convex embedding the same extension argument integrates any smooth infinitesimal bending known on a neighborhood of a compact disk: cut the field off on the complementary side, vary the complementary metric by its linearized induced tensor, use smooth Weyl realization, and apply closed convex infinitesimal rigidity to identify the prescribed tangent up to rigid motion. The explicit hemisphere construction needs only the elementary round rigidity established above.
+
+### The complete cap prescribes a boundary relation
+
+On this specific round receiver the control has a converse at the linearized level. This relation includes the surface normal that a neighbouring band must meet. Use a rigid gauge so that the holomorphic tangential coordinate field has $w(0)=0$, which can be achieved by subtracting a global conformal Killing field of the round sphere. Set $f=w/z$. If $h=\dot X\cdot e_z$ on the equator, then $\Re f=-h$ there. Let $\mathcal H$ be the circular Hilbert transform with $\mathcal H(\cos m\theta)=\sin m\theta$ for $m>0$, and $|D_\theta|$ the multiplier $|m|$. A residual rotation about $e_z$ removes the imaginary constant of $f$. Every whole-cap infinitesimal isometry then satisfies
+$$
+\dot X=|D_\theta|h\,e_r-\mathcal H h\,e_\theta+h\,e_z,\qquad
+\dot N=-(\mathcal Hh+\partial_\theta|D_\theta|h)e_\theta
+                -(\partial_\theta^2h)e_z .
+$$
+Indeed the tangential field is conformal Killing on the whole open northern disk, so $f$ is holomorphic. Its real and imaginary round boundary values are harmonic conjugates, and the outgoing radial derivative of $\Re f$ is $|D_\theta|(-h)$. Direct differentiation of the conformal factor gives $\sigma=\Re(zf')$ at $|z|=1$. Orthogonality to the displaced surface gives $\dot N=dX(w+\nabla_g\sigma)$. For $f=z^m$, the radial derivative of $\sigma$ at the equator is $(m^2-1)\cos m\theta$, while the meridional coordinate vector points in direction $-e_z$. These identities yield both formulas, including the constant mode; the sine modes follow by linearity. The same formulas hold distributionally for differentiable families with only $C^2$ spatial regularity, by taking radial limits of the holomorphic fields. Conversely every real trigonometric polynomial $h$ gives both traces of an actual smooth family of complete fixed-metric caps by the auxiliary positive sphere above. For example a neighbouring band producing height $-\cos(m\theta)$ must also produce the radial position velocity $-m\cos(m\theta)$ and vertical normal velocity $-m^2\cos(m\theta)$ in this gauge. A match of rim heights alone leaves two spatial matching conditions untested.
