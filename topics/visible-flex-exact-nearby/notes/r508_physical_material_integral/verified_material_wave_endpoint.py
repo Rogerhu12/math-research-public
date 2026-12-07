@@ -11,7 +11,7 @@ from verified_material_wave_panels import ScalarAngular,WaveAngular
 def outward(x):
     return float(np.nextafter(x,np.inf))
 
-def full_trial_norm(T):
+def full_trial_norm(T, roots):
     a=T.rows[:-1,1:].reshape((-1,4,T.m+1))
     b=T.rows[1:,1:].reshape((-1,4,T.m+1))
     maxima=np.zeros(2)
@@ -25,7 +25,18 @@ def full_trial_norm(T):
                 c=x.mag();y=Ball(c[:,0])*Ball(c[:,0])
                 y=y+(Ball(c[:,1:])*Ball(c[:,1:])).sum(axis=1)/2
                 maxima[off]=max(maxima[off],outward(np.max((y*2.509).sqrt().mag())))
-    return maxima
+    growth=Ball(1.)
+    for side in (0,1):
+        index=0 if side==0 else -1
+        inner=1 if side==0 else -2
+        root=Ball.endpoints(*roots[side]['root'])
+        jump=Ball(T.time[index])-root
+        width=Ball(T.time[inner])-Ball(T.time[index])
+        if side==1:width=-width
+        fraction=Ball(jump.mag())/width
+        v=Ball(1.)+2*fraction
+        growth=Ball(max(float(growth.mag()),float((v*v*v).mag())))
+    return (Ball(maxima)*growth).mag()
 
 def endpoint(data,left,right,cut,N):
     cs=root_table(N);Z=Scalar(data/'meta.json',data/'jets.bin');AF=ScalarAngular(Z,N,cs)
@@ -48,7 +59,7 @@ def endpoint(data,left,right,cut,N):
     d=2*cut;x=.04499*(N-d);factor=(1+x/2048)**(-2048)
     rem=2.00001*(2*d+1)*10*factor*(1+1e-10)*outward(np.max(poly.rng().mag()))+1e-280
     lo=float(np.nextafter(weighted.c-weighted.r-rem,-np.inf));hi=outward(weighted.c+weighted.r+rem)
-    hn,pn=full_trial_norm(R)
+    hn,pn=full_trial_norm(R,raw)
     # sqrt A<3.89, inverse(J W^(3/2))<2.01 on the whole locked band.
     # Use hypot via Cauchy in the two true forcing components.
     tester=(Ball(hn)*3.89)*(Ball(hn)*3.89)
