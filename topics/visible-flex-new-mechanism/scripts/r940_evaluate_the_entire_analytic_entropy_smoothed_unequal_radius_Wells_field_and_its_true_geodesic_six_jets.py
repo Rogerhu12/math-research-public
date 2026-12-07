@@ -111,9 +111,10 @@ class EntropyWells:
         arrays["status"]=[a["status"] for a in ans]
         return arrays
 
-    def project(self,points,normal_hint=None,*,steps=8,value_tolerance=2e-11):
+    def project(self,points,normal_hint=None,*,warm_mean=None,steps=8,value_tolerance=2e-11):
         X=np.array(points,dtype=float,copy=True)
-        warm=None if normal_hint is None else X-self.R*np.asarray(normal_hint)
+        warm=(np.asarray(warm_mean,dtype=float).copy() if warm_mean is not None else
+              (None if normal_hint is None else X-self.R*np.asarray(normal_hint)))
         records=[]
         for step in range(int(steps)):
             a=self.evaluate(X,warm)
