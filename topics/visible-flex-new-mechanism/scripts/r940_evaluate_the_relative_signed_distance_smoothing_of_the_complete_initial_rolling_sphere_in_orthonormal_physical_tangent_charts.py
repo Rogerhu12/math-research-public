@@ -53,7 +53,7 @@ class Initial:
         values=split_profile((center[:,None]+radius[:,None]*x).ravel()).reshape(len(center),order,9)
         tang=values[:,:,3:6]-anchor[:,None,3:6]
         V=np.polynomial.chebyshev.chebvander(x,order-1)
-        ct=np.einsum('ij,njk->inj',np.linalg.inv(V),tang)
+        ct=np.einsum('ij,njk->ink',np.linalg.inv(V),tang)
         ct[0]+=anchor[:,3:6]
         pos=np.polynomial.chebyshev.chebint(ct,lbnd=0,axis=0)*radius[None,:,None]
         pos[0]+=anchor[:,:3]
