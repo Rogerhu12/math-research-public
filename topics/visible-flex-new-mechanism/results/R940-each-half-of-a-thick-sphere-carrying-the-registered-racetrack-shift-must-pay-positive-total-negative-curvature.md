@@ -18,6 +18,8 @@ The Lipschitz oriented Gauss map of the limit double has degree one, using its $
 
 Rigidity of closed convex surfaces in the sense of intrinsic length metrics extends the limiting isometry to one Euclidean rigid motion. Its restriction moves the true planar loop by $\Delta$, contradicting the initial choice. This proves the positive uniform gap without assuming regularity of a varying second fundamental form beyond the two-sided reach bound. The argument supplies no numerical value for $c$ or $\epsilon$. [Pogorelov's convex rigidity theorem, also stated and applied to symmetries in Ghomi–Howard](https://ralph-howard.com/Papers/Reprints/chord.pdf).
 
+The gap is also uniform over a compact $C^2$ family of normalized waist loops with a common period and width, provided the specified shift still fails to be a Euclidean motion at every limiting loop. For example one fixed station can remain in the weak circular seat while its shifted station stays in a disjoint curvature interval throughout the compact parameter box. Pass to a $C^2$-convergent subsequence of loops before the compactness argument. The close material identifications of the cap boundaries then send parametrized points to within a uniformly vanishing error of the same limiting label, which suffices for the limiting boundary isometry. This permits genuine changes of the hard waist while preserving the obstruction. It gives no common bound for a family approaching a round waist or a loop on which the shift becomes a rigid symmetry.
+
 **The radial metric has a one-dimensional price.** For a genuine radial metric $dv^2+P(v)^2d\theta^2$ with $\theta$ of period $2\pi$ and $v$ meridional arclength directed from waist to pole,
 $$
  \int_D K_-\,dA=2\pi\int (P''(v))_+\,dv.
