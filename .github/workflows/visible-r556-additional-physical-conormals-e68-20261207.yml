@@ -65,6 +65,8 @@ jobs:
           const d=JSON.parse(readFileSync(base+'-coefficient-receipt.json','utf8'));
           writeFileSync(out,JSON.stringify({cuts:d.groups,bounds:middleDirectionalRows(d,3).map(r=>r.map(x=>Number(x)*(1+1e-12)+1e-25))}));
           JS
+          node "$src/positive_cap_trial_metric.mjs" "$data" "$CAP" "$data/extension.ndjson" --turn-extension
+          cat "$data/extension.ndjson" >> "$data/clock.ndjson"
           case "$GROUP" in
             0) orders=(8 9 11 12 14) ;;
             1) orders=(15 16 17 18 19) ;;
