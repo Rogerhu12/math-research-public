@@ -4,8 +4,8 @@
 
 ## 同步、规则、验收
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 20:30:57 UTC / 39893e2e13383d33a759988754874736572780db**。
-私库最近实际终端 pull 为 **2026-12-07 20:30:57 UTC / 9a95154d236cb0badb1b28bfb20446f3da2e23b0**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 20:50:52 UTC / deb954371fdd2a765724c79cae3bec35258302a7**。
+私库最近实际终端 pull 为 **2026-12-07 20:50:51 UTC / 54b0fa4f27ab942c2acb4f88bcddc94a7fd96847**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。20:33、20:39再次同；每实际pull/NFF查双README，有变只读diff立即照做并记SHA，禁force。
 native **47887360052/J146867948979** 每20min真双partial pull；18:10 bootstrap退旧成功。触9ebdccc06b5573aabc9aaaa7b0f79e5403eec24a，源8ae463c0/2470ecfe；320min约23:31结束，**23:00前续，新真双pull成功才退旧**。
 无电脑/attach，根§8小UTF8 connector＋native；PAT未用/存。18:38及19:28缓存丢失已按外部提交恢复。App#43末40320:19:21，根唯一20:33:12恢复；再403全员暂停≥12min后根唯一探，native和数学继续。20:33 keeper临时日志BlobNotFound，20:30:57真实双pull由其新H回执确认，不重触发。
