@@ -12,6 +12,7 @@ def setup():
     base.extract("dual.py",["subsimplices","dual_envelope"])
     base.extract("smaller.py",["circles","hard"])
     src=inspect.getsource(base.measure).replace("def measure(","def world_load(")
+    src=src.replace("worst[chosen]+.007","worst[chosen]+.050").replace("pd[ii,jj]+.009","pd[ii,jj]+.003")
     src=src.replace("    free=x[mat.n:];","    return J,info,x,dx,values,ds\n    free=x[mat.n:];")
     exec(compile(src,"true-registered-route-loads","exec"),base.__dict__)
 
@@ -109,7 +110,7 @@ def joint_diameter_load(mat,x,ds,D,T):
             gt[improve]=(-2*rem*dh+2*m*(1-m)*np.dot(AB,ABt))[improve]
             gr[improve]=(2*rem*Lr)[improve]
         loc=np.flatnonzero(mat.free);ix=loc[np.argsort(g[loc])[-min(35,len(loc)):]]
-        price=np.maximum(g[ix]+.007,0.)/len(ix)
+        price=np.maximum(g[ix]+.050,0.)/len(ix)
         dJdt+=np.dot(price,gt[ix]);dJdr+=np.dot(price,gr[ix])
     pd=mat.chord/phi-ds[:,:mat.n];pd[(mat.chord<.95)|np.tri(mat.n,dtype=bool)]=-100
     ii,jj=np.unravel_index(np.argsort(pd,axis=None)[-40:],pd.shape)
@@ -118,7 +119,7 @@ def joint_diameter_load(mat,x,ds,D,T):
         station=int(np.argmax(np.linalg.norm(where,axis=1)))
         unit=where[station]/max(np.linalg.norm(where[station]),1e-11)
         time_speed=np.dot(unit,velocities[station,i]-velocities[station,j])*station/(nt-1)
-        dJdt+=4*max(pd[i,j]+.009,0.)/len(ii)*time_speed/phi
+        dJdt+=4*max(pd[i,j]+.003,0.)/len(ii)*time_speed/phi
     # Verify which of the four singular-value prices is active, rather than assuming it.
     hard_branch=2*1.075**2*np.sin(T)
     if abs(hard_branch-macro(T))>5e-10:raise ArithmeticError("different orthogonal branch")
@@ -153,8 +154,8 @@ def run():
     accepted=np.load(next(Path("accepted").rglob("actual-differentiated-complete-cap.npz")))
     A=accepted["evaluated_sites"].copy();base.R=.5;base.ROUTE_R=.42
     h,n,_=base.hard(1.075,352,1024);bank=cKDTree(h+base.R*n)
-    work=base.Material(orig["Y"],orig["oracle"][:,1:4],.081)
-    held=base.Material(orig["Y"],orig["oracle"][:,1:4],.054)
+    work=base.Material(orig["Y"],orig["oracle"][:,1:4],.061)
+    held=base.Material(orig["Y"],orig["oracle"][:,1:4],.039)
     result,_=base.dual_envelope(A,base.R,203319)
     geom=float(result["global_gradient_radius"]);base.ROUTE_R=min(.42,.995*geom)
     D=calc_d(A,base.R);J,rec,x,mean,dual,spread,ch,T,dload=material_info(work,A,D)
