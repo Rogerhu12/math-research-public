@@ -70,6 +70,8 @@ def pack(old,nrad,raw,inp):
             lb=length*be
             off=(lb/(r0+length)).atan()
             theta=angle-off/p
+            if not length.is_finite():
+                raise ArithmeticError(f"nonfinite i={i} row={j} P={P} p={p} r0={r0} w={w} c={c} angle={angle} k={kk} beta={be} x={x} term={term} radicand={r0*r0+(1+be**2)*term}")
             lt,el=nearest(length);bt,eb=nearest(lb)
             xi,ei=nearest(theta)
             # Original frame boxes include the entire angular cell. The true
