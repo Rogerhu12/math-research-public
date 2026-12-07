@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2093：原p平二挠角的双反演近线性窗**：[R2093](results/R2093-two-physical-fourier-inversions-for-the-original-unramified-two-division-character.md)。K=k₂、真S₃二挠角θp=1，2惰且θ₂平或θ₂与λ₂三惯同非平，则全部有理J有√D f₂>p^{1−ε}。换用B₂∞及p处真PS，固定κ|C[12]，大α全Galois轨逐κ好，同一q两反演和≤24点不确定性迫整，再原R1837消费完整裸f₂。指定相消相对a仅得√D a近p整性，不能代裸f₂。二处分歧裸窗旧已含；二分裂或θ₂野而λ₂无三余型仍留。
+
 - **R2092：同一原尖的全部PS近线性窗与三处无限制的正向积**：[R2092](results/R2092-simultaneous-physical-characters-and-the-original-eisenstein-conductor-directions.md)。K=M的原三平分划/两低标适配/真二sign各PS源，真实去3p导子f一律全有理>p^{1−ε}；保留各原小处前提。固定κ|C[6]不改导子，大阶α全Galois轨迫每κ好，同一极点两次Fourier及十二支持不确定性迫整。和μ6/μ12 Weyl相关SC源接合后，3∤vpJ时同一Q_poleQ_forward>p^{1−ε}，无二三条件，反向及B可任大。p11mod24、v₂J8、平方分母的Q_residue窗也提升近p；同一v₂8平方分母且p三活动时两向给P_pole²A_num^(p)>p^{2−ε}，整数A>p^{3−ε}；大导子仍留。
 
 - **R2091：原p可见方向的四分之五判别式指数**：[R2091](results/R2091-the-original-visible-inertia-direction-and-the-five-fourths-discriminant-bound.md)。原K=k₂、θp三歧，c=−δ(p−1)/4mod3，A_c只计原旋转与二挠角在惯性上同为c方向的正活动q≠p。全有理√D A_c≤p^{1−ε}迫整，且D^{5/4}A_c>p^{1−ε}；无二处条件，另一方向可任大。六Weyl格递降付所有余特征，GHS自相关在同一复尖选真κ多项式幅，固定κ的纯下降Hecke列配对/Gram有效秩付复端。旧3/2被同稿5/4包含，R2083二消向不同，不混选。

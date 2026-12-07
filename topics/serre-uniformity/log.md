@@ -318,3 +318,12 @@ R2090已成功2099abb060dc15def593de72692b2c604bb13e12，逐字核blobfb76be4f28
 height再独核原v₂8平方分母两真方向互补：reverse导子确P_poleQ_-、forward确P_poleQ_+，没有拿QR超集冒等号。相乘给全有理P_pole²A_num^(p)>p^{2−ε}，已整且p真三活动时A>p^{3−ε}。原三处不适配/超窗仍未全排。
 
 R2091成功40e2d6bf8d6a0554f0de7fd490adffa4ae7e71b0，逐字核blob1b548a27aa8d6e8b4d7f0233d1618d5bf48d34a4。根另全文读R1837，读R1327 §1并直接核Lemos原1702.01985 Theorem1.1；下一条θp平共同二号明确真S3而非假三角。
+
+
+## 2026-12-07 — R2093：原p平共同二号的PS双反演
+
+- **R2093：原p平二挠角的双反演近线性窗**：[R2093](results/R2093-two-physical-fourier-inversions-for-the-original-unramified-two-division-character.md)。K=k₂、真S₃二挠角θp=1，2惰且θ₂平或θ₂与λ₂三惯同非平，则全部有理J有√D f₂>p^{1−ε}。换用B₂∞及p处真PS，固定κ|C[12]，大α全Galois轨逐κ好，同一q两反演和≤24点不确定性迫整，再原R1837消费完整裸f₂。指定相消相对a仅得√D a近p整性，不能代裸f₂。二处分歧裸窗旧已含；二分裂或θ₂野而λ₂无三余型仍留。
+
+45f38fe3/blob5265c80e全文根审，height/global独审通过。root全文重读R1837原R及所有最高层段，读取R1327 §1并直接读Lemos1702.01985原Th1.1：真二号原点必S₃，未暗取阶1为三角。θp平时Raynaud真实B=1，原Bp∞物理κ缺权，确换B₂∞/p主系；相消固定C[12]而非逐型任挑。每κ坏谱由同一X压缩计，α在固定ζp与ζ3(p+1)上仍有φ(d)/2轨，≤24点两反演全程模q成立。完整二部在p惯性上使额外CM二域ram p，大α²比排除；偶源两分量和同一完整2p尖逐项保。完整裸f₂在整支控制R≪Df₂，不能用较小相对a替换。
+
+R2092已成功2a1eb1cdb974eee977f1f775fe19c05c9f99ea15，逐字核blob09a0b0c7e46ffedf25f369e6b40aad282811b51b。open接近30KB，本次把至R2092原文逐字归档，只缩短旧结果重复索引并更新正在审的输入。其全部原量词与去重规矩保留。
