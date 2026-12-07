@@ -1,0 +1,18 @@
+{
+  "name": "H060-fixed-free80-measure-small-8192-work-from-three-complete-trials",
+  "script": "contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.json",
+    "--request-sha",
+    "448e45e68f2b0f92ffad04658d68d2c0f8b42f480858c7b61949715934d44afd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}
