@@ -1,0 +1,37 @@
+name: Sixteen-mode meridional singular vectors
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r562-sixteen-material-modes.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+          persist-credentials: false
+      - name: Select new finite singular vectors on the complete material meridian
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          run_dir="$RUNNER_TEMP/e68-sixteen-modes"
+          mkdir -p "$run_dir"
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$run_dir"
+          test "$(sha256sum "$run_dir/physical-input.v8" | cut -d' ' -f1)" = 089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb
+          python -m pip install --quiet 'numpy==2.2.6' 'scipy==1.15.3'
+          node --max-old-space-size=4800 topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-select-sixteen-modes.mjs "$run_dir/physical-input.v8" "$run_dir"
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-banded-material-design.py "$run_dir" 15 6
