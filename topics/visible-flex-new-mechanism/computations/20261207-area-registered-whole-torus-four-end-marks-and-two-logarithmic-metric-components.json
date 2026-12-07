@@ -16,5 +16,6 @@
   "held_geometry": 32,
   "iterations": 9,
   "corrugation": "1/200",
-  "initial_mean_density": "integral of the actual corrugated area / 4 pi^2"
+  "initial_mean_density": "integral of the actual corrugated area / 4 pi^2",
+  "workflow_schema": 2
 }
