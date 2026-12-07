@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1285。此前原公式、执行史及完整交接逐字保存在[截至 R1282 的交接](notes/2026-12-07-handoff-through-r1282.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1286。此前原公式、执行史及完整交接逐字保存在[截至 R1285 的交接](notes/2026-12-07-handoff-through-r1285.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -36,14 +36,10 @@ R1280 给 $E_{24}$ 的三同源模型 $E_{-648}$ 与严格解析秩一曲线 $E_
 
 [完整证明](results/R1285-one-fixed-field-heegner-divisor-and-the-native-siegel-unit-regulator.md)。在每层的一条模曲线上，原 $C_{34},C_5$ 二阶杯积是固定数域 CM 除子的广义 Jacobian Kummer 类与同一 Siegel 单位的配对。底部旧标记、两独立运动纤维及完整余限制都保留。尖点盖在每个相关尖点的分歧指数都为 $p^m$；由此给 proper Jacobian 上恰为 $p^m$ 阶的尖点类。此为全局精确阶，指定 $p$ 处的原配对深度仍须证明。最后一次迹中的循环同源位于两条实际商曲线上，不能用同一 $[p]$ 范数取代。
 
-**实际同步。** 2026-12-07 21:18:41 UTC 执行器恢复后重新部分克隆并真实 pull–rebase，本次 origin/main **4f03387ddffd7db9737f97b5b1f363f6e7c1c6b5**。两 README 相对固定 blob b9484a59/b886e004 差异为空。此前 21:09:50、21:13:49 等逐次账目见上方逐字归档；R1282 已推 703e9d4b949d094bf6517fec5b8a8e3a2566d153。19:35 私 QUEUE 核为进行中。此处原同步的下一截止为 22:18:41 UTC。
+## R1286 的原范数差与真除点
 
-补充实际同步：2026-12-07 21:28:25 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **c81a99cef9e580a9efe1faae9c28701a793d6718**，相对4f03387d两README diff空。非快进时立即rebase重试。
+[完整证明](results/R1286-the-complete-norm-tower-at-every-primitive-division-point-and-both-native-angles.md)。给 $H=N\mathcal J/\mathcal J$、$e=\min v_p\log_E T$。其正规化约化为非零奇有理函数，原点消失阶 $k_p$ 为不超过 288076800 的奇数。充分大惰素的每个原始 $p^m$ 除点都满足 $v_p\log H(Y_m)=e+k_p/((p^2-1)p^{2m-2})$。每个奇 tame 角（含 $1,p$）约化非零，且在充分深处逐点非零。范数极限是一项真实 tame 单位，其一阶变分含原椭圆对数。后续固定 $11^C$ 循环投影把所有正位移阶精确消掉；R1277 指定低矩仍需在原零阶整轨均值证明非零。
 
-以上次 21:28:25 UTC 实际 pull 为准，下一次实际 pull 不迟于 22:28:25 UTC。
+**实际同步。** 2026-12-07 21:37:37 UTC 已作新的 blob:none 部分克隆并真实 git pull --rebase 到 origin/main **d9ee18fcc0f7acab323641f9e0be048481789860**。两 README 相对固定 blob b9484a59/b886e004 差异均空。下一次实际 pull 不迟于 22:37:37 UTC。此前逐次账目及 19:35 私 QUEUE 的进行中状态见此次逐字归档。
 
-补充实际同步：2026-12-07 21:29:48 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **149deada17b857efbffc5653e97ed0900cdf2bb9**，相对c81a99ce两README diff空。非快进时立即rebase重试。
-
-以上次 21:29:48 UTC 实际 pull 为准，下一次实际 pull 不迟于 22:29:48 UTC。
-
-补充实际同步：2026-12-07 21:32:22 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **56d951326ad694d56ab79dccbc1dc388b544ce69**，相对149deada两README diff空。非快进时立即rebase重试。
+补充实际同步：2026-12-07 21:40:21 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **0121b48b742e8cd44382925c2ce1dbf4fe7aa1e3**，相对d9ee18fc两README diff空。非快进时立即rebase重试。

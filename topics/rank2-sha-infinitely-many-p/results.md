@@ -4,6 +4,7 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1286（全部原始除点上的精确范数差及两个原 tame 角）**。每个充分大惰素、每一正深层的原始点均给实际范数差的非零值及精确估值；正规化后任意奇 Teich 投影非零。真正 tame 范数极限的一阶变分由原非挠椭圆对数和原标记单位给出，指定 Honda 低矩仍待证。[完整证明](results/R1286-the-complete-norm-tower-at-every-primitive-division-point-and-both-native-angles.md)。
 - **R1285（固定域 Heegner 除子、原 Siegel 单位及最后两条循环同源）**。每个精度的原二阶杯积化为同一模曲线上的广义 Jacobian Kummer 配对；尖点盖给 proper 尖点类的全局精确阶 $p^m$。完整相对范数与两个移动商曲线保留，指定素位的非零深度尚待证明。[完整证明](results/R1285-one-fixed-field-heegner-divisor-and-the-native-siegel-unit-regulator.md)。
 
 - **R1284（两原立方杯积的实商与全精度有理迹）**　在同一局部框架，参考 $E_{-8}$ 的 Rubin 函数是单位，原商 $R=\mathscr L_{-648}/\mathscr L_{-8}$ 满足 $\sigma R=\iota R$。$r_p=[t^2]R\in\mathbf Z_p$ 的首层由一个非负有理迹读取；全部奇层的 Lagrange 有理迹 $D_{p,h}$ 满足 $D_{p,h}\equiv-s^{-d}r_p\pmod {p^h}$。某层读数不被 $p^h$ 整除即足通常主部有限，尚待无穷多个不同 $p$。 [完整证明](results/R1284-the-real-cubic-cup-quotient-and-rational-character-traces-at-all-precisions.md)。
