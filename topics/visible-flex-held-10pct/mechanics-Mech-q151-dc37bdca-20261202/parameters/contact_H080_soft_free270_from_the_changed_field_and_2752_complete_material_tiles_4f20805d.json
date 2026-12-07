@@ -1,0 +1,37 @@
+{
+  "thickness_mm": 0.8,
+  "published_recovery": [
+    "results/runs/47745916090/extension-1-read-H080-soft-free270-actual-material-progress-after-the-five-field-trial/output/actual_H080_soft_free_270_after_the_five_fields_at_tile_3744.json",
+    "1f9f7573450799423fa973c44285619b7d802755797c56efe2c44653e0889f55"
+  ],
+  "inspection_worker": [
+    "scripts/read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d.py",
+    "23c5180bd386458e23227050fa58052a3ab122feebef96d199bd1b3199f9e90c"
+  ],
+  "inspection_plan": [
+    "parameters/read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d.json",
+    "d1e96ac53649e5e0888c2f3cdbfe49d45bdb3343175f8a4c4467b4787386da9d"
+  ],
+  "archive": {
+    "archive_id": 16027996025,
+    "archive_name": "q151-extension-47714984157-1-H080-soft-free270-continue-original-five-fields-at-tile-3744",
+    "archive_bytes": 618522,
+    "archive_sha256": "ee8de1b73dad168d7e213ac5c80d4e2a1f86d704283e1697f2b66d7a78f20ca0",
+    "run_id": 47714984157,
+    "job_id": 146289076996,
+    "source_commit": "38978f632d3f3aea9152fd4a1dc0b4b10e97012d"
+  },
+  "producer": [
+    "scripts/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py",
+    "aa27491419036ac108b9ab7aa0d1d89502f4e8a5003a3ca54f056ae283657657"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.json",
+    "9913ee9648560d7f6d0c61ad764cd5219cae8e24de03433aba053630f93fb3f4"
+  ],
+  "expected_x": "90f6602304a6a1184f57d1a66b4f9ecc3ccda9963333184baf8dc39e4c289fd5",
+  "expected_travel": "32ccbfa73296568c839408d2efc91a326161eebb1b99521de7b6784e3bb3977b",
+  "expected_endpoint": "c790721353f43f775870c43eabe8c9c5bb18456fb25ff5539d1efa2485f1e46e",
+  "expected_material_gradient": "1fd6c2a60a34d3d8cddb37276e05d520ef86106f5c0a5f750b63438da95904ee",
+  "completed_current_tiles": 2752
+}
