@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1274**。此前全部公式、完整审稿和执行史在[截至 R1273 的逐字交接](notes/2026-12-07-handoff-through-r1273.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1275**。此前全部公式、完整审稿和执行史在[截至 R1274 的逐字交接](notes/2026-12-07-handoff-through-r1274.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -47,12 +47,14 @@ R1272 对固定秩二 $E_{24}$ 把普通 Brauer 类降到 $F=\mathbf Q((2/3)^{1/
 
 令 $r$ 为整个通常 $p^\infty$-Selmer 的 corank，$s$ 为模 $p$ Selmer 维数。对 $a=p^t$，实际正、负两条正规化 Honda 行均满足 $v_p(T_\pm(a))\ge r(t+1)$，在零的渐近 Taylor 系数至 $r-1$ 阶全为零。全局正行的 augmentation 是原 finite Kummer 杀子；负行使用原物理单位的外系数共轭复形，两行在 wild 群的权同为 $(\rho/\bar\rho)^{ad}$。坏通常主部结合 Selmer corank parity 分别给 $r\ge4,5$。短窗多项式分别为 $\bar\mu_h a^h/h!$，$h=4,5$，尚无横向上界控制首系数；这不恢复已撤回的二重根。
 
-研究推进仍用原两个 Jacobi 标记。526acab5 的完整 RVY–Fricke 平方公式已核，原 $n!\mathcal R_n$ 的非零估值在充分大惯素均为偶数；正 $n=p+1$、负 $n=p$ 的成功门分别要求 $v_p(m_{p+1,+})<3$ 或 $v_p(m_{p,-})<5$。不同辅助素数处的单位不能代入研究素数。global 代理仍专职维护全局缺口。
-
 ## R1274 与实际同步
 
 [完整证明](results/R1274-the-two-signed-global-units-and-the-secondary-cup-at-the-central-coefficient.md)。对 $E_8,E_{37^3}$，真正两套正负系统给 $C_2=-[\widehat A_1\smile B_0+A_0\smile B_1]$，局部原 $B_0=du$ 须保 $B'_1(g)=B_1(g)-\ell(g)gu$。指定惰 $p$ 处 $C_2$ 等于秩一非零因子乘 $[t^2]\mathscr L_E$。固定 $43+5\sqrt{74}$ 的两种 Bockstein 分别在相应局部方向非零；原 strict 类 $B_0=c_p(\log P\,Q-\log Q\,P)$ 的 $c_p$ 仍须控制。完整穿孔曲线转移中两个运动标记均保留。
 
-**实际同步**：2026-12-07 20:08:36 UTC，在内存文件系统上的同一部分克隆中真正完成 git pull --rebase --autostash，实际读取 origin/main **8fd16bf9576fefe47d524411efbd7f1430ba0b6e**。相对 123cd51a，根与本题 README 的 diff 均空，blob 仍为 b9484a59、b886e004。19:35 已核私有 QUEUE 为进行中。磁盘写满与 autostash 的恢复经过保存在上述逐字归档；R1273 已推 759d01d7。下次实际 pull 不迟于 21:08:36 UTC。
+## R1275 与研究素数上的估值
 
-补充实际同步：2026-12-07 20:26:26 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **86c7b56234d7f83593ed7adb859232086ed2c808**，相对fe15adc3两README diff空。非快进时立即rebase重试。
+[完整证明](results/R1275-the-two-original-rational-square-rows-and-their-simultaneous-characteristic-zero-nonvanishing.md)。固定 $E_{506},E_{-506}$ 的两条正号中央行经 RVY、Fricke 及 CM 下降，给 $n!\mathcal R_n=c e^j h_j^2$，$h_j\in\mathbf Q$。校正后短窗为 $Q_+=\sum\binom aj\bar\mu_j$ 与 $Q_-=a\sum\binom{a-1}j\bar\mu_j$，两者都是标量乘平方。负窗只用一重因子。经两个独立辅助 ordinary 素数，在同一正密度研究素数剩余类上，$m_{p+1,+}$ 与 $m_{p,-}$ 在特征零同时非零；尚须对无穷研究素数证其中之一的本处估值小于 $3,5$ 对应阈值。继续两原 Jacobi 标记、固定除子及整 Coleman 矩比较。
+
+**实际同步。** 2026-12-07 20:26:26 UTC，根在内存文件系统的同一部分克隆完成实际 git pull --rebase --autostash，已读 origin/main **86c7b56234d7f83593ed7adb859232086ed2c808**。相对 fe15adc3 两 README diff 空，blob 为 b9484a59、b886e004。私有 QUEUE 于 19:35 核为进行中。R1274 已推 8289b252。下次实际 pull 不迟于 21:26:26 UTC。
+
+20:34 UTC 核验 R1275 尚未到达远端。原终端在实际提交传输中断开，已从逐字备份恢复本批五文件，按远端最新父提交重新组树并以分支比较交换发布。上次实际 pull 仍为 20:26:26 UTC。

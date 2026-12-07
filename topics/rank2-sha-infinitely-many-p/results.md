@@ -4,6 +4,7 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1275（两条原中央行的有理平方与特征零同时非零）**。固定 $E_{\pm506}$ 全 dyadic 局部因子、Fricke 相位及 CM 下降给有理平方根。完整 Honda 短窗是两条标量平方，负行保留 $a$ 因子。存在一个正密度惰素剩余类使正、负两条原行均非零；本处估值小于 $3,5$ 的无穷供给仍开。[完整证明](results/R1275-the-two-original-rational-square-rows-and-their-simultaneous-characteristic-zero-nonvanishing.md)。
 - **R1274（两套原全局椭圆单位与确切二阶杯积）**。固定 $E_{37^3}$ 与严格解析秩一的 $E_8$，完整二阶杯积等于指定定义系的负次级杯积；给出局部修正、同曲线 strict/relaxed Bockstein 及运动参数的穿孔曲线转移。该原类非零足以推出整个通常主部有限。两个固定单位 Bockstein 的非零已分素数情形证明，仍缺与原类比较的非零系数。[完整证明](results/R1274-the-two-signed-global-units-and-the-secondary-cup-at-the-central-coefficient.md)。
 - **R1273（原 Honda 第一壳与两条通常 Selmer-corank 行）**。完整水平周期给共轭物理 local 模的一重共同因子；以正确留数核取 $a=p^t$，两原行的估值皆不低于 $r(t+1)$，坏通常主部下的短窗分别为 $a^4$、$a^5$ 的标量倍。共同二重根已撤回，首系数的跨素数界仍未证。[完整证明](results/R1273-the-exact-honda-first-shell-and-true-selmer-corank-in-both-native-rows.md)。
 - **R1272（固定实嵌入六次数域的三位原 Brauer 类）**。完整 E24 两槽在全部充分大惰素上给普通 $H_p\in\operatorname{Br}(\mathbf Q((2/3)^{1/6}))[p^3]$，保原阶，所有上层归至三层。固定单位给同一线上的显式对数类；原类的无穷非零仍开。[完整证明](results/R1272-the-complete-e24-brauer-class-over-one-fixed-sextic-field.md)。
