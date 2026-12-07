@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync90-original-three-column-stop-and-material-work",
+  "script": "read_H080_soft_sync90_three_column_stop_and_saved_material_work_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_three_column_stop_and_saved_material_work_4f20805d.json",
+    "--plan-sha256",
+    "17cd41264bbe754d1c9eae2ff0b46fb0913253e59a6b873a0b55631d535ea937",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "archive": {
+    "run_id": 47829089007,
+    "job_id": 146663048360,
+    "source_commit": "57f4b9d0b39f8d7df33e96ac6ea57447f0dd2e70",
+    "archive_id": 16064697167,
+    "archive_name": "q151-extension-47829089007-1-H080-soft-sync90-three-curvature-columns-at-the-shared-surface-peak",
+    "archive_bytes": 57131,
+    "archive_sha256": "8053ff3001e47a6496d40771bf9d6733c6f722cea85d1367cdd7c8ad6a8149ab"
+  },
+  "original_entry": [
+    "scripts/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+    "aa50e604efac98d9876bc85cb18052c569e5ea6506649602bd1ea109ac886a10"
+  ],
+  "original_plan": [
+    "parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.json",
+    "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db"
+  ],
+  "original_job": [
+    "parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d_job.json",
+    "4ec173fb31078d021b8b0f5317167dcffb2e72a0d25ce6d59399ff5e57261c65"
+  ],
+  "original_documents": [
+    "failed_H080_soft_sync90_measured_surface_curvature.json",
+    "actual_H080_soft_sync90_curvature_at_both_signed_surface_extrema.json"
+  ],
+  "work_directories": {
+    "new_natural_frame": [
+      "cross",
+      "small",
+      "local",
+      "top"
+    ],
+    "new_material_work/g5t512": [
+      "g",
+      "gram",
+      "source_map"
+    ],
+    "new_material_work/g3t512": [
+      "g",
+      "gram",
+      "source_map"
+    ]
+  }
+}
