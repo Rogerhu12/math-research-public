@@ -1,0 +1,43 @@
+{
+  "source_blobs": {
+    "mounted.py": "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d",
+    "separator.py": "fd128008551af8365c82aaca549c86af9f1e2b92",
+    "throat.py": "b71905d4aeddc10925886225de227aa38fa61ec3",
+    "bank.py": "f2090a54fa537ea657935570cd2c2f856962726f",
+    "finalwide.py": "6faff62feb93cd87b95cb5065191dbd8bf0f11fd",
+    "second.py": "d465785532bfdf5cb479e830a54c8601d18136fc",
+    "world.py": "5f3b2d0ee88acde212c2fcaed90103c4afe19b86",
+    "surface.py": "feff239ee16c8120ac5cf5eace4014b8b41efd32",
+    "active.py": "885c94279d1dbe0127ed5ac2f17a81897b091ead",
+    "wells-original.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "admission.py": "86e23173fafa226eb9bd1021893f950f567290eb",
+    "body.py": "a457976845a973a35129a6025ac14c5a48f7fcff"
+  },
+  "original_signed_caps": 47913141403,
+  "original_static_bank": 47914385738,
+  "remaining_wide_phase_slabs": {
+    "first": [
+      6
+    ],
+    "plane": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rounding": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "body_requires_all_hard_and_ambient_checks": true,
+  "maximum_diameter": 4.82
+}
