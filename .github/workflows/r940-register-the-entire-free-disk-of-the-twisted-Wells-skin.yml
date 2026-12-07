@@ -20,7 +20,7 @@ jobs:
       - name: Restore only the frozen physical surface and the true protected material rim
         run: |
           set -euo pipefail
-          python -m pip -q install numpy scipy
+          python -m pip -q install numpy scipy pyamg
           gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-use-the-actual-whole-twisted-wells-surface-and-its-original-nonradial-hard-rim-to-register-every-free-cap-triangle.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
           jq -r '.sources|to_entries[]|[.key,.value]|@tsv' input.json | while read -r file sha; do
             curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/${sha}" -o "${file}"
