@@ -65,3 +65,55 @@ $$
 The projection in this equation is part of the formula. The proof of (5) uses the absence of exponents outside $M\mathbf Z$ in $F$.
 
 A [finite-field certificate](../scripts/certify_inert_rational_primitive_four_coefficients.mjs) independently inverts a strict primitive, composes polynomials and tests the four coefficients for $p=5,7,11$. It includes a nonzero $[Y^p]R$ as a sensitivity check. In the latter case, with $a=a_1$, the two additional entries in row three are $a^{p+1}h_{p+1}-2a^{p+q}h_2$, and in row four the additional entry is $-2a^{p+q}h_{p+1}$. Indeed the missing numerator term is $[Y^M]e^{p+1}=a^{p+1}$; the denominator contributes only the minimal-degree cross term $e^pe^q$ at $pM$, with the displayed multipliers. This gives $-2a^p(a+a^q)h_2$ for the total correction when (3) holds. Formula (1) always has $a=0$. The certificate tests a formal identity and involves no search over curves or primes.
+
+## Normalized values on the fixed conductor torsion
+
+There is a unique odd rational function $S_p$ on the reduced curve with $dS_p=\omega$ and only a pole at $O$ of order at most $p$. To construct it, start with (1), whose pole orders are at most $p$. Regularity of $dR$ implies that each nonzero principal part is a single term of order $p$ in a local parameter. Over an algebraic closure choose their $p$th roots and realize these prescribed simple principal parts by a function $h$ allowed one additional simple pole at $O$. The evaluation map from $L(O+\sum T)$ to those principal parts is surjective by Riemann–Roch on the elliptic curve, with kernel $L(O)$ of dimension one. Thus $R-h^p$ has its only possible pole at $O$. Taking its odd part preserves the differential. A second choice differs by a $p$th power having pole order at most $p$ at $O$, hence by a constant; oddness settles uniqueness. The function descends to $\mathbf F_p$. Its leading coefficient $C_p$ for the parameter $t=-x/y$ is nonzero, since a nonconstant function regular off $O$ with regular differential must here have pole order exactly $p$.
+
+Let $D$ be the set of the three nonidentity points of $E[2]$ for $j(E)=0$. For $j(E)=1728$ take the two with $x\ne0$: at $(0,0)$ the numerator of (1) vanishes to order at least $p+1$, and the denominator has order $p$. The finite unit group permutes $D$ transitively. The principal-part coefficient of $R$ in the translated parameter $t(P-T)$ is the same at each $T\in D$, since $[\nu]^*R=\nu R$ and $\nu^{p+1}=1$. Subtracting a common multiple of the translates $S_p(P-T)$ cancels these poles and leaves a constant. Oddness makes that constant zero since $2T=0$ for every $T$. Comparing differentials determines that multiple and gives
+$$
+ R(P)=\frac1{|D|}\sum_{T\in D} S_p(P-T).
+ \tag{6}
+$$
+
+For a fixed odd integer $n>1$ with $p\nmid n$, let $\psi_n$ be the division polynomial and put $A_n=(1/n)(d\log\psi_n)/\omega$. Then
+$$
+ S_p([n]P)-n S_p(P)=C_p A_n(P)^p .
+ \tag{7}
+$$
+Indeed both sides have zero differential. Their poles can only occur at $E[n]$ and have order at most $p$. At a nonidentity kernel point the leading coefficients of both sides in the translated parameter are $C_p n^{-p}$. At $O$ the left side has coefficient $C_p(n^{-p}-n)$ and the right side has coefficient $C_p((1-n^2)/n)^p$ by $\operatorname{div}(\psi_n)=[n]^*(O)-n^2(O)$. These agree, and the difference is an odd constant.
+
+Given a fixed torsion point $Q\notin D$, choose $n\equiv1\bmod 2\operatorname{ord}(Q)$ as above, outside the finitely many primes dividing $n(n-1)$ or needed for good reduction of the marking. Equations (6) and (7) give
+$$
+ \frac{R(Q)}{C_p}=\left(\frac{1}{(1-n)|D|}\sum_{T\in D}A_n(Q-T)\right)^p .
+ \tag{8}
+$$
+The algebraic number in parentheses is fixed over the number field of the marking. The normalization costs no factor in the four coefficients, because $C_p\in\mathbf F_p^\times$ and $C_p^{jM}=1$.
+
+## Two Cartier operations and the remaining polar support
+
+Let $C$ be Cartier for differentials on the curve over a perfect residue field. In the geometric tame average choose the CM lifts $a\in\mathcal O_K$ to represent the Teichmüller classes modulo $p^2$ and satisfy $a\equiv1\bmod 2f$ by the Chinese remainder theorem, where $(f)$ is the original conductor. Denote their reductions in $k^\times$ by $\bar a$ in this paragraph. Put $R_a=[a]^*R/\bar a$ and write $\operatorname{Av}$ for this normalized average. Each $R_a$ is a strict primitive of $\omega$, regular at $O$, of weight one under $\mu_w$. The argument for (4) shows $\operatorname{ord}_O(R_a/R-1)\ge(w-1)p-1$, so
+$$
+ (R_a/R)^q=1+O(R^{N+1}).
+$$
+Changing the variable of a residue at $O$ by the inverse Teichmüller class and using $\bar a^{lM}=1$ gives
+$$
+ H_l=\operatorname{Res}_O\frac{G\omega\,\operatorname{Av}(R_a^{\,l-1})}{R^{lq}},
+ \qquad
+ H_l^{1/q}=\operatorname{Res}_O R^{-l} C^2\!\left(G\omega\,\operatorname{Av}(R_a^{\,l-1})\right).
+ \tag{9}
+$$
+Indeed the inverse lifted CM endomorphism agrees on $E[p^2]$ with the formal inverse, to degree greater than $N+1$. The factors of the linear term cancel in the residue. Replacing $R_a^{lq}$ by $R^{lq}$ does not affect the residue: the multiplicative error begins above $N$, and the original pole is of order at most $lM+1$. The last equality uses $C^2(u^q\eta)=u C^2(\eta)$ and compatibility of Cartier with residues. The weighted sum of the four first kernels in (9) has the equivalent expression
+$$
+ R^{-q}\operatorname{Av}\!\left((X_a^p+X_a)^2+2X_a\right),
+ \qquad X_a=R_a/R^q ,
+$$
+to be multiplied by $G\omega$ before reading its residue at $O$.
+
+The poles of the native $G$ are simple and lie on the original primitive conductor marking. For the two curves in the preceding note these markings avoid $D$. At such a point $Q$ each $[a]Q=Q$, so $R_a(Q)=R(Q)/\bar a$. All exponents $l-1\in\{1,2,p+1,2p\}$ are strictly between $0$ and $M$. The average in (9) consequently vanishes at every original pole of $G$. The differentials inside $C^2$ therefore have poles only in $\bigcup_a[a]^{-1}D$. Their pole orders are at most $2p^2$, since the lifts are étale and the source is regular at these preimages. After two Cartier operations every pole has order at most two: for a pole of order at most $2q$ the surviving exponents $m$ satisfy $m\ge-2q$ and $m\equiv-1\bmod q$, hence $(m+1)/q-1\ge-2$. This controls orders and identifies the remaining support. The number and positions of the preimages can vary with $p$ and the lifts. Formula (8) and the vanishing at the original poles supply the fixed-marking part of the calculation; they do not evaluate the residue in (9).
+
+The cost of using the full isogeny trace to return these moving poles to $D$ can also be determined. For the chosen lifts one has $[a]_*(G\omega)=G\omega$. Over the complex lattice this follows by grouping the absolutely convergent Eisenstein sums for $\operatorname{Re}(s)>3/2$ over the kernel of $[a]$: the lattice is then $a^{-1}L$, so continuation to $s=1$ gives $\sum_{U\in E[a]}\mathcal E_1^*(P+U)=a\,\mathcal E_1^*([a]P)$. Apply this to the original translates, using $[a]T_b=T_b$. The factor $a$ is canceled when pushing forward the differential. The rational identity descends under good reduction for these separable isogenies. Cartier commutes with the trace for a separable morphism, so the projection formula gives, for $k=l-1$,
+$$
+ [a]_* C^2(G\omega R_a^k)=\bar a^{-k} C^2(G\omega R^k).
+$$
+The average of these complete pushforwards is zero for each of the four positive $k<M$. The residue at the single branch $O$ in (9) therefore retains information beyond the complete trace of the polar data to $D$.
