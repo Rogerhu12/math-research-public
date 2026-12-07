@@ -24,4 +24,26 @@ For a pair with $\max_{\sigma,\eta=\pm1}|\Delta+r(\sigma n_p+\eta n_q)|\ge4r$, o
 
 ### New candidate disks
 
-A search over sixteen values each of $C$ and $d$ in the polar two-harmonic family tested positive outlet cuts, both choices of outward orientation, the initial two-inward-ball lower radius, full eight-mark $O(3)$ Procrustes movement, both independent free-flight lengths at several positive values, and ordinary opposite-center prices. Run **47765585596** tested 3,204 radius/normal choices after the outlet and amplitude cuts. The 16 surviving rows represent nine distinct parameter/orientation combinations. Four actual $97\times256$ six-jet fields were retained. At $(C,d,P)=(.26,.23,1.7112417071)$ the first flight-price margin was $.07468$ at $r=.31030$, the marked RMS was $1.03376$, $K_b=.04112$, and $k_{\min}\simeq.0150$. At $(.31,.27,1.5794045777)$ the respective values were $.07578$, $.29137$, $.94653$, $.18924$ and $.06029$. These finite prices identify new physical inputs for stronger testing. [Search and field source](../scripts/r940_search_new_positive_exit_donors_with_both_unconstrained_tangent_flights_before_selecting_any_lower_cap.py) · [Continuous flight-length kernel](../scripts/r940_test_all_two_ended_flight_lengths_on_the_real_new_positive_outlets_before_constructing_a_closure.py)
+A search over sixteen values each of $C$ and $d$ in the polar two-harmonic family tested positive outlet cuts, both choices of outward orientation, the initial two-inward-ball lower radius, full 32-mark $O(3)$ Procrustes movement, both independent free-flight lengths at several positive values, and ordinary opposite-center prices. Run **47765585596** tested 3,204 radius/normal choices after the outlet and amplitude cuts. The 16 surviving rows represent nine distinct parameter/orientation combinations. Four actual $97\times256$ six-jet fields were retained. At $(C,d,P)=(.26,.23,1.7112417071)$ the first flight-price margin was $.07468$ at $r=.31030$, the marked RMS was $1.03376$, $K_b=.04112$, and $k_{\min}\simeq.0150$. At $(.31,.27,1.5794045777)$ the respective values were $.07578$, $.29137$, $.94653$, $.18924$ and $.06029$. These finite prices identify new physical inputs for stronger testing. [Search and field source](../scripts/r940_search_new_positive_exit_donors_with_both_unconstrained_tangent_flights_before_selecting_any_lower_cap.py) · [Continuous flight-length kernel](../scripts/r940_test_all_two_ended_flight_lengths_on_the_real_new_positive_outlets_before_constructing_a_closure.py)
+
+### Complete flight lengths on the four saved disks
+
+Run **47767045176** applied the preceding formulas to the saved world fields, using 25 radial stations and 128 initial angles. For each disk and radius the kernel priced 2,692,608 pairs. Each pair was allowed all destination angles, bounded using sampled chords and the true arc-speed bound. The table records the higher work radius. An unresolved short pair means the selected sufficient supporting directions leave a gap. The final column counts actual violations found by quadratic acceleration upper bounds on the sampled tangent flights. Bounds between the registered initial stations require further certification.
+
+| $C$ | $d$ | $r$ | Far support | Finite-angle support | Short unresolved | Long unresolved | Actual violations found |
+|---|---|---|---:|---:|---:|---:|---:|
+| 0.26 | 0.23 | 0.310300 | 1275110 | 1038606 | 378892 | 0 | 0 |
+| 0.31 | 0.27 | 0.291370 | 1266010 | 1047856 | 378742 | 0 | 0 |
+| 0.18 | 0.198 | 0.331011 | 1356644 | 976136 | 359828 | 0 | 0 |
+| 0.22 | 0.23 | 0.314160 | 1301992 | 1018320 | 372296 | 0 | 0 |
+
+At the lower tested radius of each disk the long unresolved count and the observed violation count were also zero. The favorable long-pair results leave local material geometry and the whole closure to be checked together. The 32-mark calculation uses the complete set of 32 azimuths in the Procrustes comparison.
+
+The four native JSON outputs, listed by their actual artifact names, are
+
+```text
+actual-all-length-prices-1 16036877565 968 sha256:38e22ec04ae6c15e61724015ce358ae7f5b9601a386324479c7b3c0637c190cc
+actual-all-length-prices-3 16036696560 965 sha256:118f9059acdd37bd5ae3fb034188bd6da6a5e8b4a3cf31719a25651719750d77
+actual-all-length-prices-0 16036408738 969 sha256:37f189a09c4d1843b5bb592c1c3120f099bc0359ffcdbe15fb94404ea1df4688
+actual-all-length-prices-2 16035599968 971 sha256:0f5b56d19c60f6a39045f04113bc24ecb78184e6c0716d78b7850ac08f9c90ab
+```
