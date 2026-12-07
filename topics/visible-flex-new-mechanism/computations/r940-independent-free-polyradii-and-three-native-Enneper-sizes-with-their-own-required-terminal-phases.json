@@ -12,7 +12,7 @@
     "joint.py": "1adf18932b49c9cb0ded2e79a03f33c12cf41654",
     "weighted.cpp": "f5766135c292430b3e4c6706ef50a677f2b19b4b",
     "powercells.py": "a93a485e481a46358bd67b9a27de2cee310e387a",
-    "weighted_run.py": "d1c078e96b395c4855c11ea8f591cf143b0ea846"
+    "weighted_run.py": "5c48b64899022ff828c1c68fbf47b6bec1483d8b"
   },
   "archives": {
     "original": {
@@ -29,5 +29,6 @@
     1.075,
     1.1,
     1.125
-  ]
+  ],
+  "uniform_reference_run": 47821062261
 }
