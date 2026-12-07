@@ -44,4 +44,4 @@ R1377同a072ec已证闭宏幅/像变/全时reach，Gram仍.003807。R1381精确�
 
 此前全部原生/CI实际读取链及逐次三规空差，见[本次恢复前固定H](https://github.com/Rogerhu12/math-research-public/blob/dbeffc89113af82aa29c1f8c4063f072df5627af/topics/visible-flex-larger-amplitude/HANDOFF.md)。API不冒实际pull。
 
-恢复后实际pull/read（每次立即比较三规）：`1fc773aec333701689faba5406494cda9a45c877`、`52b1600f4a0177159c166e1f8e4209b3cab02c39`。该次及更早完整读取链见[固定60bec H](https://github.com/Rogerhu12/math-research-public/blob/60bec1d635668014a35031f2b4b4133be10f26ce/topics/visible-flex-larger-amplitude/HANDOFF.md)。
+恢复后实际pull/read（每次立即比较三规）：`2db152c0992aa118db4819fc3d2d0438910dd833`、`d1a992c5fb4062dcf9b942ab7ba56805548e7f8e`、`1fc773aec333701689faba5406494cda9a45c877`、`52b1600f4a0177159c166e1f8e4209b3cab02c39`。该次及更早完整读取链见[固定60bec H](https://github.com/Rogerhu12/math-research-public/blob/60bec1d635668014a35031f2b4b4133be10f26ce/topics/visible-flex-larger-amplitude/HANDOFF.md)。
