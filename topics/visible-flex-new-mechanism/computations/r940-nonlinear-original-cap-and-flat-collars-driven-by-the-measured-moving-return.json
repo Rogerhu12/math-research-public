@@ -1,0 +1,29 @@
+{
+  "source": "c196e75f3d742b924bdffdb6a207a199903ff457",
+  "initial_and_transfer": 16018929687,
+  "exact_source_return": 16020140496,
+  "loads": [
+    "0-0",
+    "2-1"
+  ],
+  "phases": [
+    0,
+    0.0001,
+    0.0005,
+    0.001,
+    0.002,
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "width": [
+    0,
+    0.001,
+    0.005,
+    0.025,
+    0.1
+  ],
+  "material": "Actual original 64 circular material labels, 244 cap vertices, 665 metric edges and a literally flat continuum cylindrical strip around the recovered arclength curve."
+}
