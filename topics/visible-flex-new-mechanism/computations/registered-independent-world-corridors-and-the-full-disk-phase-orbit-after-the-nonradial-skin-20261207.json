@@ -1,0 +1,18 @@
+{
+  "source_script": "scripts/r940_enclose_actual_short_initial_paths_and_identify_the_spatial_corridors_a_common_metric_completion_must_leave.py",
+  "source_git_blob": "75e6936e5236751f7699381972c4e433fed8c2bc",
+  "dependency_blobs": {},
+  "native": [
+    5739680,
+    "44f86b9686c6b5c436cda11dd20b446a49190809d08dd4ddb5f0059ec9e9515f"
+  ],
+  "skin": [
+    192886286,
+    "74e0525bf0ffdb55053ae6135208b7786b300cef068808681c9632713e4b0d62"
+  ],
+  "proof": [
+    193528,
+    "6317427579c772e3c8310774846a5b5797d61e2bd26190386a75cb5394c87723"
+  ],
+  "definition": "Use existing graph routes and directed original physical coordinates in new proofs. Candidate-independent corridors require only hard points, the reach/diameter requirement and the closed initial surface visiting the listed ambient balls."
+}
