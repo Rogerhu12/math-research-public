@@ -69,7 +69,9 @@ def main():
         if abs(raw['s'][ii]-width)>1e-8:continue
         F=raw['W'][ii,:,0];ns=raw['N'][ii];chart.curve=outer_curve(F,ns)
         for n,m in [(10,96),(20,192),(40,384)]:
-            W,N,G,II,k,X,face,st=chart.look(t,n,m)
+            try:W,N,G,II,k,st=chart.patches(t,n,m)
+            except (ValueError,np.linalg.LinAlgError) as err:
+                cert.append(dict(sleeve_width=width,grid=[n,m],passes_all_sampled_geometry=False,failure=str(err)));continue
             HH,HN=donor(t,m);SH,SN=saddle(t,m);cen=np.array([0.,0.,-1.12+.60*t])
             sl0=raw['W'][:ii+1,::384//m];slF=sl0[...,0,:];slN=raw['N'][:ii+1,::384//m]
             parts=[(HH,HN),(slF,slN),(W[...,0,:],N),(SH,SN)]
