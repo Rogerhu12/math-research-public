@@ -1,0 +1,40 @@
+{
+  "lockedNormalDisc": 0.00014,
+  "complexVUpper": 686913132,
+  "quadraticAnalyticBound": 100000000000000000,
+  "rows": [
+    {
+      "end": "south",
+      "physicalWindow": ".00000755310",
+      "ellipse": 37,
+      "degree": 9,
+      "quadraticMinusFace": 9883.43725855,
+      "regularOpticalVariation": 0.780001282,
+      "afterExplicitXQuadratic": 0.765650069,
+      "regularOpticalEndpoint": 0.089001803,
+      "afterExplicitEndpoint": 0.07465059
+    },
+    {
+      "end": "north",
+      "physicalWindow": ".00000918954",
+      "ellipse": 30,
+      "degree": 11,
+      "quadraticMinusFace": 50.04177464,
+      "regularOpticalVariation": 1.18323222,
+      "afterExplicitXQuadratic": 0.005816818,
+      "regularOpticalEndpoint": 1.177875263,
+      "afterExplicitEndpoint": 0.000459861
+    },
+    {
+      "end": "north",
+      "physicalWindow": ".0000183790",
+      "ellipse": 15,
+      "degree": 14,
+      "quadraticMinusFace": 221.356659357,
+      "regularOpticalVariation": 2.416993637,
+      "afterExplicitXQuadratic": 0.062172438,
+      "regularOpticalEndpoint": 2.358889513,
+      "afterExplicitEndpoint": 0.004068315
+    }
+  ]
+}
