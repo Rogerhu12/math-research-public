@@ -79,14 +79,21 @@ def positioned(disks,tags,shift,clock):
 
 def main():
     OUT.mkdir(exist_ok=True)
-    base=next(Path("skin").rglob("all-complete-skins.json"))
-    rec=json.loads(base.read_text())
-    viable=[row for row in rec if row["finite_topology"]["regular_boundary_components"]==1
-            and row["global_gradient_radius"]>.04]
-    if not viable:
-        print("NO_REGULAR_SPHERICAL_FINITE_SKIN",[(r["index"],r["finite_topology"]) for r in rec]);return
-    chosen=max(viable,key=lambda r:r["global_gradient_radius"])
-    data=np.load(next(Path("skin").rglob("whole-two-positive-exit-skin-"+str(chosen["index"])+".npz")))
+    routed=list(Path("skin").rglob("whole-two-positive-exit-skin-routed.npz"))
+    if routed:
+        data=np.load(routed[0]);chosen=dict(global_gradient_radius=float(data["global_gradient_radius"]))
+        rows=json.loads(next(Path("skin").rglob("all-complete-nonconvex-routes.json")).read_text())
+        if not any(row["topology"]["regular_boundary_components"]==1 and row["topology"]["b1"]==0 for row in rows):
+            print("NO_CONNECTED_REGULAR_ROUTED_SURFACE",flush=True);return
+    else:
+        base=next(Path("skin").rglob("all-complete-skins.json"))
+        rec=json.loads(base.read_text())
+        viable=[row for row in rec if row["finite_topology"]["regular_boundary_components"]==1
+                and row["global_gradient_radius"]>.04]
+        if not viable:
+            print("NO_REGULAR_SPHERICAL_FINITE_SKIN",[(r["index"],r["finite_topology"]) for r in rec]);return
+        chosen=max(viable,key=lambda r:r["global_gradient_radius"])
+        data=np.load(next(Path("skin").rglob("whole-two-positive-exit-skin-"+str(chosen["index"])+".npz")))
     A=data["A"];np.savetxt("sites.txt",A,header=f"{len(A)} {R}",comments="",fmt="%.17g")
     disks=physical();tags=material_stations(disks[0][0].shape,disks[1][0].shape)
     X0=positioned(disks,tags,0,0)
