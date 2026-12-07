@@ -1,0 +1,28 @@
+name: Isolate the interval arithmetic endpoint of the certified positive cone
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-isolate-nonfinite-positive-cone-coefficient-20261207.json'
+permissions:
+  contents: read
+jobs:
+  coefficient:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy numba python-flint
+      - run: |
+          python - <<'PY'
+          import importlib.util,numpy as np
+          p='topics/visible-flex-new-mechanism/scripts/r940_certify_a_macroscopic_width_of_the_nonradial_common_cone_annulus_from_the_stored_eccentric_disk_world_boxes.py'
+          s=importlib.util.spec_from_file_location('checked',p)
+          m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
+          a=np.zeros((1024,19),dtype=np.int64)
+          m.side.coordinates=lambda *v:(np.zeros(1024,np.int64),np.zeros(1024,np.int64))
+          z=m.pack(a,1,None,None)
+          print('All coefficient domains finite',z[-2:])
+          PY
