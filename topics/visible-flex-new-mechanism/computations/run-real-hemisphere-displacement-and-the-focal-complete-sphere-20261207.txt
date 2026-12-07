@@ -1,0 +1,1 @@
+Use the stored initial metric and the full polar and belt coefficients as literal global C2 displacement directions. Correct only the remainder, with true two-sided focal and support terms, and retain the two independent grid families and physical finite equations.
