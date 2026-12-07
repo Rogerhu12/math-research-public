@@ -86,8 +86,14 @@ Both terms tend to zero as $S\to\infty$. Dyadic summation, partial summation and
 
 ## Scope for the marked elliptic sources
 
-The fixed weights can be genuinely algebraic. To apply the result to $\sum_T e_Ta_T\log_p a_T$ one must establish the nonzero tensor after all multiplicative relations and verify the stated projective action on the effective coefficient vector at the desired primes. Galois permutation of the pairs $(c_i,\alpha_i)$ by itself need not make $\sigma(c_i)/c_i$ independent of $i$. Complete splitting in the coefficient field and an imposed inert condition in an imaginary quadratic field can also be incompatible. Finally the result supplies a fixed finite depth depending on the density of the chosen ray. A comparison with the complete original Selmer invariant to that depth, with a unit multiplier, is still required. A first-order Bockstein calculation and a bound on the depth of a separate logarithm do not establish it.
+The actual fixed logarithmic form from the quadratic coefficient in the conductor-37 calculation has arguments and weights
+$$
+\Gamma_{j,\sigma}=\sum_T e_Ta_T\,\sigma(x_T)\log_p\sigma(\xi_T),\qquad
+\xi_T=\gamma_T^2/x_T^{222^2},\qquad \gamma_T=(D\psi_{222})(T)/222.
+$$
+Here $a_T=\mathcal E_1^*(T)$, $x_T=x(T)$, the sum ranges over all primitive conductor marks, and $e_T=-w_j(T)^{-1}$. For $\nu\in\mu_6$ one has $e_{\nu T}=\nu^{-1}e_T$, $a_{\nu T}=\nu^{-1}a_T$. At an inert Frobenius, $\sigma(x_{\nu T})=\nu^2\sigma(x_T)$, so the displayed coefficient has the required unit character. The bare expression $\sum e_Ta_T\log_p a_T$ vanishes identically by summing $\nu^{-2}$ on each $\mu_6$-orbit. The complete quadratic-coefficient computation is recorded in [the division-slope calculation at f4601144](https://github.com/Rogerhu12/math-research-public/commit/f4601144).
 
+To apply the theorem to the actual $\Gamma_{j,\sigma}$ one must prove that its tensor survives all multiplicative relations and verify projective invariance of the effective coefficients, or verify the joint criterion below. Complete splitting in the coefficient field can be incompatible with the required inert condition in the CM field. The estimate gives a fixed depth depending on the prime ray. One also needs a comparison to that depth with the complete original Selmer invariant, including the other terms accompanying the displayed quadratic coefficient, and a unit multiplier.
 
 ## A fixed finite family on a ray with nonscalar Frobenius
 
