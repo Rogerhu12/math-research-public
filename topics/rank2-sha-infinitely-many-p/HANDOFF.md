@@ -1,16 +1,12 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1281**。此前全部公式、完整审稿和执行史在[截至 R1280 的逐字交接](notes/2026-12-07-handoff-through-r1280.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1282**。此前全部公式、完整审稿和执行史在[截至 R1281 的逐字交接](notes/2026-12-07-handoff-through-r1281.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
 R1252 的原全局单位给 $s\le\min(v_p y,1+v_p\beta)$，$\beta=(x-(1+p)y)/p^2$。正、负坏 usual 主部分别须 $s\ge4,5$；较小即得整个通常主部为零。
 
-固定 K=Q√−7，E_d:y²=X(X²+21dX+112d²)，d=±506，正rank≥2/负≥3（R1260）。原χ±=χ7(v)χ±2024(Nv)，f=2024δ，4,646,400全marks/2,323,200真norm。共同模型Φ+(P+R)=Φ−(P)，2R=T0；φ−(t)=φ+(1/(ct))，c²=b。P=1+at²+bt⁴，I=∫P^-1/2，J=∂tlogΦ；**f_n=[t^n]J(I/t)^−n−1**。全mass J0的normal contact正2/负3；正ψ⁵/负ψ⁷非零已有exact Manin/AFE，其他tame角不可移用。
-
-R1262：全JLK minors、derived TorH²、integral I_R^s已付。q=p²，M=q−1；**v(p^(l−1)f_lM)≥max{s,(r−1)(1+v_pl)}**，**v(p^l f_(p−1+lM))≥s**。第二窗真外系数ι=1⊗σ，物理unit/坐标/全部marks固定。h4+或h5−非零足够，ST序列估值ke_p+c_p的常数依p，无横界。
-
-R1264 全部充分大研究素数均有 $v f_{p-1}\ge s$。固定级数 $F_R$ 回算原系数模 $p^R$；无穷正 $F_4$ 或负 $F_5$ 的低估值尚开。
+固定 $K=\mathbf Q(\sqrt{-7})$，$E_d:y^2=X(X^2+21dX+112d^2)$，$d=\pm506$，正秩至少二、负秩至少三。原 4646400 个旧标记和两个相对整窗口均须保留。R1262 给 $v(p^{l-1}f_{lM})\ge\max(s,(r-1)(1+v_p(l)))$ 与 $v(p^l f_{p-1+lM})\ge s$，$M=p^2-1$。R1264 给全部充分大研究素数 $v f_{p-1}\ge s$；固定级数 $F_R$ 可回算，但正 $F_4$ 或负 $F_5$ 的无穷低估值尚开。
 
 ## 原整窗口与两个全局 K₂ 门
 
@@ -52,6 +48,10 @@ R1275 的两原中央值在同一正密度剩余类上特征零同时非零，�
 
 [完整证明](results/R1281-the-original-jacobi-quotient-its-ordered-tame-boundaries-and-the-exact-norm-defect.md)及[独立证书](scripts/check_original_jacobi_old_translation_separation.py)。原 $E_1$ 与其 2 同源商给 $r=R_J^2/c$，在全部 4646400 个原旧标记上 $r(P)\notin\mathbf Q^{\rm ab}$，同范数 $557$ 的两实际读值之商非根单位。各有序 tame 边界完整确定，$\pm P$ 的无权对数总和仍消。运动 Weil 互易将扭点除子严格保为 $-8\,\mathrm{div}\Phi$；原 $[14168]$ 的 124 维行列式模 $512579$ 为 $470995$，证明不同非挠点的旧扭平移只在指定 $E[2]$ 轨相交。因此对每个充分大惰 $p$，固定 CM 纤维上的完整范数商减一在特殊纤维泛点的估值恰为 $\min_T v_p\log_E T$。原点值仍为一。相对变形中另有两对趋向 $O,U$ 的碰撞零极，须保留；R1277 指定原矩尚待比较。
 
-**实际同步。** 2026-12-07 21:06:26 UTC 新 blob:none 部分克隆并实际 pull；21:06:48 UTC 再次实际 git pull --rebase --autostash。两次读取 origin/main **10ddce16c1191c02ff49da57ed50973afd5949da**，根及本题 README 与固定 blob b9484a59/b886e004 均无差异。21:01:40 及更早各次实拉记录均在逐字归档。19:35 核私 QUEUE 仍在进行。R1280 已推 73733ca2fc2f2c2203ca4e7d920133c7ac84d82d。下次实际 pull 不迟于 22:06:48 UTC。
+## R1282 的有序三次 tame 边界
 
-补充实际同步：2026-12-07 21:09:50 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **01aabffd865223bafba8c6e08537964ccb205561**，相对10ddce16两README diff空。非快进时立即rebase重试。
+[完整证明](results/R1282-the-complete-ordered-cubic-tame-boundary-and-its-actual-weight-one-tangent.md)。$E_{-648},E_{-72}$ 两个完整原始导子 $72$ 行的有序边界恰为 $2592(r_1^2-1)(r_2^2-1)u_6 e_\eta(\sqrt[3]{9}-2)$。其圆分与反圆分局部对数在惰素均非零，但原权一 Hida 切向将二者抵消。运动层上的两个 Kato 平滑算子须分别保留；原二阶与固定边界仍待比较。
+
+**实际同步。** 2026-12-07 21:09:50 UTC 真实 git pull --rebase --autostash 读 origin/main **01aabffd865223bafba8c6e08537964ccb205561**，相对 21:06:26、21:06:48 所读 10ddce16，两 README 差异空，固定 blob b9484a59/b886e004。早前账目见逐字归档。19:35 核私 QUEUE 仍进行。R1281 已推 83d33047fd6236f3e7e4510739c05b230076f677。下次实际 pull 不迟于 22:09:50 UTC。
+
+补充实际同步：2026-12-07 21:13:49 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **9d2faf48caa805e85c41e8bb1ccab6eff8153b73**，相对01aabffd两README diff空。非快进时立即rebase重试。

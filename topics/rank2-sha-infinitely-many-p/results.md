@@ -4,6 +4,7 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1282（两原立方行的完整有序 tame 边界及实际权一切向）**。全部原导子 $72$ 标记的两重 Gauss 变换给显式固定单位倍数，两独立局部对数在全部充分大惰素均非零。DLR 原切向上的组合恰为零；独立运动杯积的无穷非零仍开。[完整证明](results/R1282-the-complete-ordered-cubic-tame-boundary-and-its-actual-weight-one-tangent.md)。
 - **R1281（原 Jacobi 商、有序 tame 边界和整范数差的精确估值）**。固定 CM 纤维的全部旧标记均给非绝对阿贝尔的真值，范数 $557$ 的两有向值之商均非根单位。运动互易的扭点部分是 $-8\,\mathrm{div}\Phi$；124 维整证书分开非挠点的全部旧平移。惰 $p$ 上范数差在泛点的估值等于固定非挠椭圆对数的最小估值，原点值仍一。[完整证明](results/R1281-the-original-jacobi-quotient-its-ordered-tame-boundaries-and-the-exact-norm-defect.md)。
 - **R1280（两条原 signed 椭圆单位在固定纯三次域的二阶杯积）**。秩二 $E_{24}$ 的原二阶系数在某个精度非零，等价于 $\mathbf Q(\sqrt[3]{3})$ 上至少一个指定 Brauer 类非零。另给 $E_{-72}$ 的严格解析秩一证书，算出同一固定单位的两个相反局部不变量。原比较在无穷研究素数非零仍待证。[完整证明](results/R1280-two-genuine-signed-elliptic-units-over-one-fixed-pure-cubic-field.md)。
 - **R1279（高斯原二阶杯积在一条完整 Weil 纤维的转移式）**。保留两原导子、两移动角、真实二项式权、逆圆分扭与全部余限制；每个精度均等于一个指定的全局符号。与 R1278 联合给整个通常主部的非零测试，尚须无穷素数的非零。[完整证明](results/R1279-the-complete-gaussian-second-coefficient-on-one-transferred-weil-fibre.md)。
