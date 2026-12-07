@@ -1,0 +1,37 @@
+# An entire soft annulus with fixed material rim labels has a two-boundary harmonic test independent of the latitude registration
+
+Let the unknown carrier have a smooth annulus $A$ between a genuine rotational shoulder and a genuine rotational polar piece. The circle coordinate on each boundary is fixed by the corresponding material hard piece, up to a constant rotation and a common choice of angular direction. Write $\Lambda_g(f,h)=\int_A du_f\cdot du_h\,dA_g$, where $u_f,u_h$ are the harmonic extensions of the two boundary traces. This pairing includes both boundary components. Its use does not identify any of the interior material rows with a rotational parallel.
+
+For a metric agreeing with a rotational metric on the whole annulus there are conformal coordinates $(t,\phi)\in[0,\ell]\times(\mathbb R/2\pi\mathbb Z)$ with
+$$
+ g=\omega(t)^2(dt^2+d\phi^2).
+$$
+In those coordinates the Dirichlet pairing is precisely that of the flat cylinder. In particular every pair of distinct absolute Fourier frequencies of the two hard boundary labels is orthogonal, even when the data are prescribed on opposite sides. For a real sine or cosine mode $m>0$, a diagonal boundary energy for unit amplitude equals $\pi m\coth(m\ell)$. The magnitude of the mixed bilinear coefficient for the coherent choice of phase on the two boundaries equals $\pi m/\sinh(m\ell)$, with a negative sign in the co-phased cosine or sine pairing. A relative angular phase rotates this real two-dimensional mixed block by $m$ times that phase. The conductance of the constant boundary voltage $(0,1)$ is $2\pi/\ell$. These follow by solving $u_{tt}-m^2u=0$ for each frequency. The interior conformal factor $\omega$ cancels from the energy.
+
+## Exact one-ppm gate
+
+Suppose an arbitrary interior identification preserving the stated hard rim parameterizations makes $(1-\epsilon)\hat g\le g\le(1+\epsilon)\hat g$, where $\hat g$ is rotational in compatible coordinates. In two dimensions the energy matrix $\sqrt{\det g}\,g^{-1}$ is within the multiplicative factors $k^{\pm1}$ of the corresponding matrix for $\hat g$, where $k=\sqrt{(1+\epsilon)/(1-\epsilon)}$. This follows by diagonalizing $g$ relative to $\hat g$ at each point. Dirichlet minimization over all extensions of the same traces then gives
+$$
+ k^{-1}\Lambda_{\hat g}\preceq\Lambda_g\preceq k\Lambda_{\hat g}.
+$$
+If $\Lambda_{\hat g}(f,h)=0$ and both physical energies are positive, rescale $h$ so its $\Lambda_g$ norm equals that of $f$. The ideal energies of $f+h$ and $f-h$ coincide. Their physical energies can therefore differ by a factor at most $k^2$. Writing out those two energies proves
+$$
+ \frac{|\Lambda_g(f,h)|}
+ {\sqrt{\Lambda_g(f,f)\Lambda_g(h,h)}}\ \le\
+ \frac{k^2-1}{k^2+1}=\epsilon .
+$$
+This applies in particular to distinct angular frequencies for $\epsilon=10^{-6}$. A directed violation excludes the tested physical annulus under all compatible interior registrations. A finite-element value is a mesh diagnostic until its continuum energy error has been enclosed.
+
+## Intrinsic coordinate and remaining shape equation
+
+Let $u$ be the harmonic measure with values 0 and 1 on the respective hard boundaries, and $c=\Lambda_g(u|_{\partial A},u|_{\partial A})$. Then $t=(2\pi/c)u$ has conjugate differential $d\phi=*dt$ of period $2\pi$ with consistent boundary orientation. The Hopf boundary lemma gives a nonzero normal derivative on both boundaries. Every interior critical point of a nonconstant harmonic function has strictly negative index in a local isothermal chart, as seen from the first nonzero term of its holomorphic harmonic conjugate. The sum of the indices is zero: in a smooth planar annulus representation the gradient is transverse to each boundary and the two oriented boundary winding numbers cancel. Thus no critical point occurs. The resulting proper local coordinate map to the cylinder has degree one on a boundary circle by the normalization of the flux, and is a global diffeomorphism. It is unique up to angular constant, and the actual metric is
+$$
+ g=|\nabla t|_g^{-2}(dt^2+d\phi^2).
+$$
+Azimuthal invariance for this physical shape requires the actual $|\nabla t|_g$ to be constant along every full level loop. Its angular boundary traces must agree with the prescribed labels, the normal fluxes per unit of those labels must be uniform, and the conformal modulus must match the constants allowed by the two hard metrics. Conversely, if the boundary coordinate matches, the level density is constant on each loop, and the conformal expressions have the required regular two-sided joins to those hard pieces, the rotations in $\phi$ extend the same intrinsic circle action across the annulus. At any regular level, if the physical densities range from $a>0$ to $b$, the radial density $(a+b)/2$ minimizes the largest relative pointwise error, with optimal value $(b-a)/(b+a)$. Thus the genuine harmonic-level spread supplies the missing pointwise shape diagnostic after boundary welding. Boundary energy information alone cannot test an arbitrary interior conformal factor.
+
+For a genuine infinitesimal change of an embedded triangulated annulus, or in smooth form for a smooth shape variation, the derivative of the boundary pairing needs no derivative of the two recomputed harmonic functions. The harmonic first-variation terms vanish for fixed material Dirichlet data. Its covariant form is
+$$
+ \delta\Lambda_g(f,h)=\int_A\delta(\sqrt{\det g}\,g^{ij})\ \partial_i u_f\partial_j u_h\,d^2x .
+$$
+For a compactly supported normal shape velocity $wN$ with $II_{ij}=N\cdot X_{ij}$, one has $\delta g=-2wII$, so the same derivative reduces to $2\int_A w\,II^0(\nabla u_f,\nabla u_h)\,dA_g$ with $II^0=II-(\operatorname{tr}_g II)g/2$. A compactly supported tangential reparameterization has zero pairing derivative. On an actual spatial triangle let $a,b$ denote the two constant physical gradients and $\eta$ a local nodal hat. Its vector contribution to the gradient of the pairing is $|T|[(a\cdot b)\nabla\eta-(a\cdot\nabla\eta)b-(b\cdot\nabla\eta)a]$. This formula gives a nonlocal physical shape load after a single harmonic factorization. The [whole physical implementation](../scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py) uses the [fixed matched spindle and saddle reference](R940-the-fixed-equal-meridian-sphere-with-two-entire-saddle-shoulders-and-two-spindle-caps-has-a-continuous-tube-through-the-whole-moving-panel-family.md), reflects the two mirror meridians, and prices even cosine modes of both full hard boundary circles.
