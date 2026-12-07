@@ -1,0 +1,9 @@
+{
+  "source": "86dd1a930f7ffcb573a8f5d9cae81aeb2c38a12c",
+  "restore_run": 47939846357,
+  "restore_artifact": 16114161956,
+  "sha256": "0e9480214892989b738f8a4d0f19c916fedae97d2fca1a5a962fe6ae5d64d747",
+  "R": 0.49,
+  "r": 0.482,
+  "objective": "Uniform sufficient proximal-normal inequality for the entire actual center body. Positive unresolved counts remain undetermined."
+}
