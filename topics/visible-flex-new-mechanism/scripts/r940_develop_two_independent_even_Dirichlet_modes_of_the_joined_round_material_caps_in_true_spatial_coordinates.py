@@ -32,7 +32,7 @@ def const(v):
 def scalar(x):
     return const(np.asarray(x,dtype=float))
 
-def rec(x):
+def reciprocal(x):
     t=1/x[...,0]
     return unary(x,t,-t*t,2*t**3)
 
@@ -50,9 +50,9 @@ def coords(x,z):
 
 def sphere_angles(x,z):
     den=coords(x,z)
-    a=mul(z,rec(R*den));t=a[...,0];s=np.sqrt(1-t*t)
+    a=mul(z,reciprocal(R*den));t=a[...,0];s=np.sqrt(1-t*t)
     lat=unary(a,np.arcsin(t),1/s,t/s**3)
-    at=mul(x,rec(R*(2*one(x)-den)));t=at[...,0];b=1+t*t
+    at=mul(x,reciprocal(R*(2*one(x)-den)));t=at[...,0];b=1+t*t
     th=unary(at,np.arctan(t),1/b,-2*t/b**2)
     return lat,th
 
@@ -195,7 +195,7 @@ def compose(F,X,Z):
     return V
 
 def material_map(L,TH):
-    ca=cosine(L);d=2*R*rec(one(L)+mul(ca,cosine(TH)))
+    ca=cosine(L);d=2*R*reciprocal(one(L)+mul(ca,cosine(TH)))
     X=mul(d,mul(ca,sine(TH)));Z=mul(d,sine(L))
     rr=mul(X,X)+mul(Z,Z)
     ii=rr[:,0]>.66**2
@@ -203,7 +203,7 @@ def material_map(L,TH):
     v=np.clip((r[:,0]-.66)/.22,0.,1.)
     q=.66+.22*(v-2.5*v**4+3*v**5-v**6)
     d=1-(10*v**3-15*v**4+6*v**5);dd=-30*v*v*(1-v)**2/.22
-    scale=one(rr);scale[ii]=mul(unary(r,q,d,dd),rec(r))
+    scale=one(rr);scale[ii]=mul(unary(r,q,d,dd),reciprocal(r))
     return mul(X,scale),mul(Z,scale)
 
 def geometry(W,N0):
@@ -248,15 +248,15 @@ actual_report=[]
 for case,amp in enumerate(cfg["amplitudes"]):
     stages=[];previous=None;held=None
     for order in cfg["orders"]:
-        G=Graph(order,amp);rec=G.report(order)
+        G=Graph(order,amp);stage=G.report(order)
         hx,hz,_=samples(18,15,.23)
         pred=G.jet(hx,hz)
-        rec["six_height_refinement"]=None if previous is None else np.max(abs(pred-previous),axis=0).tolist()
+        stage["six_height_refinement"]=None if previous is None else np.max(abs(pred-previous),axis=0).tolist()
         previous=pred
         np.savez_compressed(out/f"cap-Dirichlet-coefficients-case{case}-degree{order}.npz",
              order=order,amplitude=amp,indices=np.asarray(G.indices),coefficient=G.coef,history=G.history)
-        stages.append(rec)
-        print("elliptic physical solve",case,json.dumps(rec),flush=True)
+        stages.append(stage)
+        print("elliptic physical solve",case,json.dumps(stage),flush=True)
     held=audit(G)
     W=G.develop(xx,zz,17);W[:,0,1]-=G.jet(np.array([0.]),np.array([0.]))[0,0]
     D=W-reference
