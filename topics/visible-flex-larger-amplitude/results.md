@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1384](results/R1384-a-sixth-power-waist-with-a-certified-material-gap-and-two-moving-sectors.md)：**已证更大四标预算的新真腰与短带**。ω=1/5、六次余弦和同一光滑截断给材料绝对下界>.71189498；c=3.60/L=.02的新g有完整嵌入、含边界reach=5/18及两真quarter旋窗。完整512格整数核和根独立1024格核均给有向界。任何同全域H圆作用、strict reach>D/10的静态闭receiver，经双微标就有同g闭电影δmat/D>.2562、δE>0；这样的闭体尚未构造。
+
 - [R1383](results/R1383-a-finite-rotational-sector-reduces-a-macroscopic-movie-to-one-static-closure.md)：**已证强腰常曲率扇区的静态闭合归约**。显式单调截断保全带 reach=1/3.82 和四标绝对材料下界>.53295；两个固定C²微标的整个quarter轨道各在真局部旋转区，唯一两奇点弦长变化付δE>0。任何包含该真带、具有全局内禀相移且严格reach>D/10的一个静态闭体，足以给固定g的完整宏幅厚电影。这样的闭体及最终数值/mesh仍未付。
 
 - [R1382](results/R1382-the-opposite-rolled-polar-disk-forces-a-strict-radius-slope-beyond-one.md)：**已证指定双滚平帽的普遍严格坡度障碍**。任何径向g的C²精确外接在一整邻圈K≤0、向外r_s>1；完整平展直线定理排任意额外平环。故限制|r_s|≤1的参数化不能接R1330相反双滚帽，不排单滚/其他帽、不推出C0 Gram误差下界。
