@@ -174,3 +174,8 @@ R151已把每个真实137原最高角系数保frame/全部34分支搬到同一�
 ## R153 的原Robert导类
 
 [R153](results/R153-the-original-angular-series-and-the-anticyclotomic-robert-class.md)已在真实global CM module证明 c_a=u·T·Z，u为augmentation处char0 unit；sp(c_a/S)=u(0)T′(0)κ。原Robert导类的独立非零会同时支付所需原ordinary导数与Kato特殊化，但这个导类自身仍需跨p非零。没有用compact Selmer特殊化满射，也没有把两regulator约定比或Katz约定比冒作固定跨p有理数。
+
+
+## Compact控制不能免去原点障碍
+
+[R154](results/R154-compact-control-at-the-anticyclotomic-augmentation.md)给真实rank≥4 CM反例及正确单射/余核公式：高层rank1并不限制全finite reversed Selmer为rank1。Castella主ThB的κ非零判据仍由discrete控制和char支撑等价成立。不能引用该Prop6.2.1印出的compact isomorphism来完成本题；R153只专门化自己的两个实际类，完全不依赖此满射。

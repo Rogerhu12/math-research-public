@@ -14,6 +14,8 @@
 
 指定 GRH 只按实际 Lean 陈述用。Bachmann f4299ce9096c29d65393aec86c31cfbd94ba0ac7 主定理和同提交 CI axioms 仅 propext、Classical.choice、Quot.sound；分别无穷不冒作共同 split 子列或原 Robert 接口。[regulator/对数乘积核查](notes/literature-increment-integral-regulators-and-log-products-20261206.md)保 Longo–Vigni integral-regulator Conj3.18 前件与适用范围；Hexagon Ga/Gm 抽象未冒作原椭圆高度。
 
+[R154](results/R154-compact-control-at-the-anticyclotomic-augmentation.md)核实Castella v3 Prop6.2.1的compact满射表述过强：真实29274 CM曲线六行二下降给rank≥4，而big relaxed为rank1。正确compact单射、H²[S]误差及Theorem B所需char支撑等价均完整证明；不否定主ThB，不从characteristic length误推块数。
+
 本轮重新逐式读 Hsieh §3.3–3.6、(3.3)、Def3.3/3.5、(3.17)，Brunault–Neururer Th5.3 矩阵归一，Castella Prop3.3.1 proof 的 principal-series 共层豁免。R150补篇使用第一 Hida 族 barΠ 经 tame inverse twist 回原函数 Π，目标第二 constituent 是 rank2 E137；R149只付其三个 rank0 伴值，未称目标 central L 非零。
 
 ## 已登记接口与本轮结论
@@ -40,6 +42,8 @@
 
 **R153：** 原twisted Robert单位类与逐σ实际投影diagonal类在同一global relaxed/reversed Selmer中给 c_a=uσ,p·T·Zσ；u为characteristic-zero augmentation DVR的unit，保真实两regulator比和Katz约定比。局部residual H⁰/H²零⇒H¹自由线，pseudo-null Log cokernel为零，限制W₂=0无Tor；global loc单射把局部式升全局。sp(c_a/S)=u(0)T′κ，不除T′，不需compact control满射，尚无跨p非零。
 
+**R154：** compact控制勘误已给四实际点/六square-class行的root/global独立证书；R153及后续只用自然specialization/单射。一般余核是Selmer-complex H²[S]，不能把norm-compatible大类的全部rank1特殊化当作全finite Selmer。
+
 ## 新来源归先
 
 [上轮来源](notes/source-increment-heights-total-length-fixed37-and-ray-symbols-20261206.md)：私957/R365 的 Θ′公式保 usual primary 有限前件，cyclodet式另保非零前件；R367付全长2v_p(c_p)，R368付fixed37（连同旧fixed29仍有限）；公7c95/R1的任意ε修改未保原moving norm。root全部全文已读。
@@ -52,7 +56,7 @@
 
 00:11公库新partial checkout actual pull至8139e2b1，166文件实质核同；R150补篇native已推b59d9601，其实际rebase读2e697c71。R152首轮因共享满盘失败且CAS API首读403；本会缓存移至临时盘后原生重试成功438cd6a5，actual rebase读96418f5c，根/题面同。私库checkout已恢复，但本轮pull超时；最近成功私pull仍23:48至50fb04a0。API不算actual pull，继续清理本会可恢复缓存并重试。每次actual pull立刻比较三README，非快进立刻pull --rebase再推，不force；至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
 
-- public_read_commit: b852b1078d12632ec46c4a41ca66a782d7e7c8ba
+- public_read_commit: 74366f08f24f6d918379857e1e1020bcc2f29529
 - private_read_commit: 50fb04a04fd54f7d9432bea4939e6f90c2a7ea90
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

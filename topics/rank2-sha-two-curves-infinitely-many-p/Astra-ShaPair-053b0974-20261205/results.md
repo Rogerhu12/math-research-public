@@ -288,3 +288,8 @@ R151 [both original tables, their common conormal and full Weil product](results
 ## R153 — The actual Robert class, original angular series and projected Kato class
 
 [R153](results/R153-the-original-angular-series-and-the-anticyclotomic-robert-class.md) identifies the actual twisted Robert class and original diagonal projection in one global CM Selmer module. Over the characteristic-zero augmentation DVR, c_a=uσ,p·T·Zσ with uσ,p a unit. The proof includes actual local base change, the full regulator ratio, the two independently normalized Katz branches and the global localization injection. Its derived specialization is uσ,p(0)T′(0)κσ,p. The identity retains all normalizations and works even when that derivative or class is zero. It provides no independent nonvanishing at varying p.
+
+
+## R154 — Compact control at augmentation: correction and exact counterexample
+
+[R154](results/R154-compact-control-at-the-anticyclotomic-augmentation.md) proves the natural compact Selmer specialization is injective, identifies the H²[S] obstruction to surjectivity, and supplies an explicit CM rank-at-least-four counterexample to the stronger surjectivity as printed in Castella v3 Proposition 6.2.1. Exact rational substitutions and six independent two-descent square-class rows certify the needed rank without a rank table or Sha assumption. The discrete control and a support-only argument retain Theorem B's nonvanishing equivalence; the characteristic-ideal equality is not misread as an elementary-divisor count. The original Robert and angular comparisons require no compact surjectivity.
