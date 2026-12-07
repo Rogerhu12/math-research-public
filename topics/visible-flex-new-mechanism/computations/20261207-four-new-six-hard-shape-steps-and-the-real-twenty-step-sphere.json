@@ -1,0 +1,27 @@
+{
+  "status": "completed_native_finite_scientific_run",
+  "run": 47914830454,
+  "job": 146961756133,
+  "trigger": "47ca505a2a715c8c3b3178d004dc61cf6df11aad",
+  "source_git_blob": "055dffb6622bfbac3ef5d22d5cb4455e21c1d9fb",
+  "config_sha256": "76c18909cf1678873ab3c0b1ec7b764cd0bdf3d3d25973a9fb4dd32aa3b44455",
+  "seconds": 4468.860785082999,
+  "prior_joint_steps": 16,
+  "new_joint_steps": 4,
+  "total_joint_steps": 20,
+  "prior_physical_steps": 10,
+  "cones": 17,
+  "artifact": {
+    "id": 16109616060,
+    "bytes": 236742505,
+    "sha256": "c9ed1fc87c5dc16756082c0947efdb381e0cbb0e12d391e5d0c302ba89229ff5"
+  },
+  "full_member": "complete-actual-joint-sphere-with-two-closed-waist-parameters-four-caps-and-free-modulus.npz",
+  "complete_log_peak": 0.25026148371165,
+  "complete_relative_gram_peak": 0.28435053621548856,
+  "hard_relative_gram_peak": 2.842170943040401e-14,
+  "all_finite_geometry_passed": true,
+  "full_continuous_tube_not_certified": true,
+  "completion_claimed": false,
+  "next_original_run": 47930254220
+}
