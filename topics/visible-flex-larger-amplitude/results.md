@@ -1,5 +1,9 @@
 # 结论索引
 
+## R1391 — 固定混合曲率带的全角紧性与真实 C² 极限
+
+[完整证明](results/R1391-angular-compactness-for-a-fixed-mixed-curvature-belt.md)：同一固定 g、非零 hoop 与一致曲率界下，全肩物理 m/n 的统一角尾（或 H^σ、σ>1/2、共同角模连续性）、Gauss 一致残差及每固定模径向积分 Codazzi 残差趋零，给全 II 强一致子列和真正 C² 展开，允许 K 变号/过零。真实闭口或整极盘支付空间 holonomy；真世界序列强 C² 收敛，角 Hölder 给联合 Hölder。有限网尾/只腰尾/不同 g 样本不满足假设；全体嵌入、厚度、宏幅及像变仍须同体支付。
+
 课题的当前状态见 [HANDOFF](HANDOFF.md) 与 [open](open.md)。R771 起的记录接入[续索引](results/INDEX-after-R770.md)，R875 起见[后续结论索引](results/INDEX-after-R874.md)。
 
 本页在 R770 封段。[原索引全文](https://github.com/Rogerhu12/math-research-public/blob/56663882b101566dc1d85aacf8f388a33b3f6d5a/topics/visible-flex-larger-amplitude/results.md)有 99,199 字节，Git blob `dcfc555775248189244ef928580e40519326606d`，SHA-256 `b1708fa0e8dc70b60a5da8a063d788d42029cafc3060829b8612e740ce69a4cb`。该固定页逐项给出原结论、数值、来源、未付条件与行政恢复入口，并衔接[此前的完整索引](https://github.com/Rogerhu12/math-research-public/blob/6a520319b255d63f5fe4eebcb7d94e584d91b088/topics/visible-flex-larger-amplitude/results.md)。原证明、研究记录、源码及参数仍由各条原链接进入。
