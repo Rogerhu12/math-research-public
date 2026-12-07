@@ -1,37 +1,28 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1276**。此前全部公式、完整审稿和执行史在[截至 R1275 的逐字交接](notes/2026-12-07-handoff-through-r1275.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1277**。此前全部公式、完整审稿和执行史在[截至 R1276 的逐字交接](notes/2026-12-07-handoff-through-r1276.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
-R1252：全原5-smoothed unit 的 x=(p/π)P1logu，y=φ((p/π^p)Pplogu)，β=(x−(1+p)y)/p²，π^(p²−1)=p，φ先local后外O线性。**s≤min(v_py,1+v_pβ)**；s是整个通常Sel_p维数。finite Gras、strict Sel→Cl、virtual BK高线和LT break1均已付。正rank≥2/root+坏usual⇒s≥4；负rank≥3/root−坏⇒s≥5。s≤3/4分别给rank恰2/3及整个通常Sha[p∞]=0。
+R1252 的原全局单位给 $s\le\min(v_p y,1+v_p\beta)$，$\beta=(x-(1+p)y)/p^2$。正、负坏 usual 主部分别须 $s\ge4,5$；较小即得整个通常主部为零。
 
 固定 K=Q√−7，E_d:y²=X(X²+21dX+112d²)，d=±506，正rank≥2/负≥3（R1260）。原χ±=χ7(v)χ±2024(Nv)，f=2024δ，4,646,400全marks/2,323,200真norm。共同模型Φ+(P+R)=Φ−(P)，2R=T0；φ−(t)=φ+(1/(ct))，c²=b。P=1+at²+bt⁴，I=∫P^-1/2，J=∂tlogΦ；**f_n=[t^n]J(I/t)^−n−1**。全mass J0的normal contact正2/负3；正ψ⁵/负ψ⁷非零已有exact Manin/AFE，其他tame角不可移用。
 
 R1262：全JLK minors、derived TorH²、integral I_R^s已付。q=p²，M=q−1；**v(p^(l−1)f_lM)≥max{s,(r−1)(1+v_pl)}**，**v(p^l f_(p−1+lM))≥s**。第二窗真外系数ι=1⊗σ，物理unit/坐标/全部marks固定。h4+或h5−非零足够，ST序列估值ke_p+c_p的常数依p，无横界。
 
-R1264：split étale finite Kummer0、完整Euler1−b^-p是unit（有理2扭+a_p偶+Hasse），因此 **v f_(p−1)≥s 对所有充分大p及每个系数位**。固定无p级数 F_R=Σ_(j<R)(−1)^j(θ+1)^j[J(log(I/t))^j]/j! 给 f_(p−1)≡[t^(p−1)]F_R modp^R；J偶/J0=0付分母。无穷p使正F4非p⁴或负F5非p⁵仍未证。
+R1264 全部充分大研究素数均有 $v f_{p-1}\ge s$。固定级数 $F_R$ 回算原系数模 $p^R$；无穷正 $F_4$ 或负 $F_5$ 的低估值尚开。
 
-## R1265–69：已付全部窗口及真正原normal门
+## R1265–69 的原整窗口
 
-R1265–67完整证明和归档保全cyclic/Igusa/Drinfeld、四branch及全部polynomial ends。**D²A=A0、D²B=B0**恒补偿；勿重算单fixed cubic或端部矩阵。fixed strip、Kronecker全函数和heat公式把所有h4+/h5−回到原native GM组合，未留下另一motive的fixed unit。没有把ordinary-only theta整性用于惯p。
-
-R1266 Tsuji真正universal lift给 **v(m!GM^j f_m)≥s**，m=l(p−1)，j=l−1,l；strict Y的L=Y+(U/p)Yp+O(Yq)，KS∈O[[U^(p+1)]]×。固定V_h的Selmer维数s_h属于别的motive，不可替换原s。
-
-R1269增强symplectic帧上R整、∇Rω=η、∇Rη=0。SS受限幂R^p=−uF，sl2给R^(h(p+1))M≡u^h(h!)²M，故 **v R^(h(p+1))M≥s**。horizontal e=A E0+B F0、τ=B/A；整connection n!分母、逆及复合给完整divided rows。最终原整normal系数为
-**v m_(j(p+1))≥s−j，v m_(j(p+1)−1)≥s−j+1**（固定j/all large p，或1≤j<p−1）。
-
-central root号=(-1)^n w_E。真正最短normal充分门：**无穷惯p有正m_(p+1)非p³，或负m_p非p⁵（负raw R^pM非p⁶）**。相反parity的值exact0。高阶周期/Hecke和半整数权中央因子仍在原值上推进，不能用不同motive的单位替代。
+R1265–67 的 cyclic/Igusa/Drinfeld、四 branch primitive、全 $k$ Kronecker strip 与 heat 均已核。二次端 $D^2A=A_0,D^2B=B_0$ 全补偿。R1266 的 Tsuji 普遍提升给 $v(m!\,\mathrm{GM}^j f_m)\ge s$，$m=l(p-1)$、$j=l-1,l$。别的固定 motive 的 Selmer 维数不可代替原 $s$。R1269 全 local Cartier–Hecke 与周期分母三角最终给 $v m_{j(p+1)}\ge s-j$、$v m_{j(p+1)-1}\ge s-j+1$。无穷惰 $p$ 有正 $m_{p+1}\notin p^3$ 或负 $m_p\notin p^5$ 足够；其余 parity 的中央值恒零。
 
 ## E24 和 E37³ 的全局 K₂ 门
 
 R1268：同秩二 $E_{24}$ 的三层 $K_2$ 类由真正 72/2592 标记、Weil fibre、六阶 flex 及全部 $p$ 端确定。二次互易和所有非 $p$ 端消去已付，须证原全局类非零。R1270 在 $E_{37^3}$ 把原 class 降至 $\mathbf Q(\sqrt{37},\mu_N)$ 或 $\mathbf Q(\sqrt{-111},\mu_N)$；两个指定 $p$ 端互负。原阶与完整 74 点数组保留；互补因子在旧标记上的贡献仍须计入。
 
-## R1271–73、已勘误的重数与剩余门
+## R1271–73 与已撤回的重数
 
-R1271 的两个高斯原单位分别来自解析秩一的 $C_5$ 及秩至少二的 $C_{34}$。完整有向旧边界与同张量 Beilinson–Flach 行列式投影均给 $13+\sqrt{170}$ 的非零单位线。两个中央常数在互易差中相消，尚需原二阶杯积与此线的全局比较。
-
-R1272 对固定秩二 $E_{24}$ 把普通 Brauer 类降到 $F=\mathbf Q((2/3)^{1/6})$，签名 $(2,2)$。对充分大惰 $p$，先解 Weil 根的扭再余限制，六个 $p$ 处与完整旧标记保留；三层 $m=k=3$ 即保原阶。物理共轭 $cb=-\bar b$，外迹为 $\operatorname{Tr}(b/\sqrt{-3})/2$。须证无穷 $p$ 的实际 $H_p\in\operatorname{Br}(F)[p^3]$ 非零。
+R1271 的两高斯原单位给 $13+\sqrt{170}$ 的非零有向边界；原二阶杯积与此线的全局比较仍开。R1272 将秩二 $E_{24}$ 的完整六处 Brauer 类降到 $\mathbf Q((2/3)^{1/6})$，三层即保原阶；须证无穷研究素数上该类非零。
 
 [R1273 的完整证明](results/R1273-the-exact-honda-first-shell-and-true-selmer-corank-in-both-native-rows.md)。对 $E_{\pm506}$ 置 $\pi=-p,d=p+1$。整水平标架为 $A,B$，$\tau_{\rm per}=B/A$。全部首层 cyclic 商给 $\alpha=u_C^{d}$；在完整物理共轭 local 模上 $b_v(X)=\sum_{a\ge1}m_{ad-1,v}X^{a-1}$ 被 $X-\alpha$ 整除。深层只有平均式。
 
@@ -51,6 +42,12 @@ R1272 对固定秩二 $E_{24}$ 把普通 Brauer 类降到 $F=\mathbf Q((2/3)^{1/
 
 [完整证明](results/R1276-the-reciprocal-original-jacobi-sections-and-all-their-nontorsion-zeros.md)及[算术证书](scripts/check_original_jacobi_124_and_its_torsion_support.py)。在 $Y^2=s(s^2-42s-7)$ 上原两标记精确由 $Q(s)$ 及 $s^{124}Q(-7/s)/Q(0)$ 给出。全有限 theta 系数保持 $11,23$ 两个互素 CM 固有方向和 dyadic 相位。固定辅助素 $512579$ 的 Miller 算法给两个真多项式互素且各自无重根。reduced Cartan 限制固定点的潜在挠素因子至 $249$，124 个剩余次数群阶与一次 Montgomery 梯排掉全部挠点。正除子是 $2[O]+3[U]$ 加 248 个不同非挠点；负除子作 $U$ 平移，两族非挠点互不相交。原两条 study-$p$ 读数含不同 $H$、不同截断与 $-p\log H$ 修正。模 $p$ 原 Bol 形式在同一 CM 标记的接触阶正一、负二；尚无跨素估值界。
 
-**实际同步。** 2026-12-07 20:38:52 UTC，执行器恢复后重新作 blob:none 部分克隆并完成实际 git pull --rebase。本次已读 origin/main **fe0374b14e03861a2723543e787b4c6ab6020784**，两 README 相对固定 blob b9484a59/b886e004 的 diff 均空。19:35 已核私有 QUEUE 为进行中。R1275 通过带租约的分支更新推至 f90004e3，远端五文件逐字回读。下次实际 pull 不迟于 21:38:52 UTC。
+## R1277 的全部 Coleman 对数矩
 
-补充实际同步：2026-12-07 20:42:03 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **c92ff22ff120e5e739488120d83f212f72c76aef**，相对32bbf0c3两README diff空。非快进时立即rebase重试。
+[完整证明](results/R1277-the-honda-corank-rows-as-complete-systems-of-coleman-logarithmic-moments.md)。$\tau=B/A$、$\alpha=u_C^{p+1}$。对正确 tame 投影 $M_0=Am^0,M_-=Am^-$，从原点到首壳取 $\log^k(\tau^{p+1}/\alpha)$ 对数矩，正行乘 $M_0\,d\tau/\tau$、负行乘 $M_-\,d\tau$。在 $t=u^{p+1}/\alpha$ 上固定 0、1 的单位切向，以逐阶 Coleman 原函数取端值；其二项式积分递推给一共同形式单位。两实际 $T_\pm(a)$ 的全部有限 Taylor 阶分别为这些矩的指数生成函数乘已明非零因子及 $a$。坏 usual 主部须正行 $k=0,1,2$ 或负行 $k=0,1,2,3$ 在特征零全消。原 Jacobi heat 对角的代数/Honda 换帧已付。还需把其中一个完整矩的非零接到固定算术输入。
+
+**实际同步。** 2026-12-07 20:42:03 UTC 已实际 git pull --rebase --autostash 并读取 origin/main **c92ff22ff120e5e739488120d83f212f72c76aef**。两份 README 相对 32bbf0c3 差异均空；固定 blob 为 b9484a59、b886e004。逐次 20:08:36、20:25:19、20:26:26、20:38:52、20:41:46、20:41:54、20:42:03 的七次真实 pull 与完整 SHA 均逐字保存在截至 R1276 归档。19:35 已核私 QUEUE 为进行中。R1276 两次非快进后实际第三次推为 9cfb1896。下次实际 pull 不迟于 21:42:03 UTC。
+
+补充实际同步：2026-12-07 20:55:08 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **c9da022a279db7e4351136f3bfde0825bd04bd40**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
+
+补充实际同步：2026-12-07 20:55:48 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **c9da022a279db7e4351136f3bfde0825bd04bd40**，相对c9da022a两README diff空。非快进时立即rebase重试。

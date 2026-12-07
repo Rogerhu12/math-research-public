@@ -4,6 +4,7 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1277（两条原 corank 行的完整 Coleman 对数矩）**。全部有限 Taylor 阶在同一真实首壳作 Coleman 积分；写出含共同形式单位的精确换算，正、负两行分别保留 $d\tau/\tau,d\tau$。坏通常主部分别须前三、前四个矩在特征零同时消失。原固定 Jacobi heat 输入与水平标架均已识别；指定矩的跨素数非零仍未证。[完整证明](results/R1277-the-honda-corank-rows-as-complete-systems-of-coleman-logarithmic-moments.md)。
 - **R1276（原两 Jacobi 除子及全部 248 个非挠零点）**。固定 $-28$ 曲线上，完整两原标记由一个有理 $124$ 次多项式及其倒数变换给出。两个 CM 方向的真实 Miller 推导、整插值、相对素性和 124 个剩余次数的一次群乘证明两组额外零点都非挠且不交。两原 $p$ 窗及其不同分母、原 Bol 形式的准确接触阶保留。[完整证明](results/R1276-the-reciprocal-original-jacobi-sections-and-all-their-nontorsion-zeros.md)。
 - **R1275（两条原中央行的有理平方与特征零同时非零）**。固定 $E_{\pm506}$ 全 dyadic 局部因子、Fricke 相位及 CM 下降给有理平方根。完整 Honda 短窗是两条标量平方，负行保留 $a$ 因子。存在一个正密度惰素剩余类使正、负两条原行均非零；本处估值小于 $3,5$ 的无穷供给仍开。[完整证明](results/R1275-the-two-original-rational-square-rows-and-their-simultaneous-characteristic-zero-nonvanishing.md)。
 - **R1274（两套原全局椭圆单位与确切二阶杯积）**。固定 $E_{37^3}$ 与严格解析秩一的 $E_8$，完整二阶杯积等于指定定义系的负次级杯积；给出局部修正、同曲线 strict/relaxed Bockstein 及运动参数的穿孔曲线转移。该原类非零足以推出整个通常主部有限。两个固定单位 Bockstein 的非零已分素数情形证明，仍缺与原类比较的非零系数。[完整证明](results/R1274-the-two-signed-global-units-and-the-secondary-cup-at-the-central-coefficient.md)。
