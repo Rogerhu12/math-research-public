@@ -469,3 +469,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R171 固定整Legendre投影与原始首导的有限代数数组
 
 [完整证明](results/R171-an-integral-legendre-projector-and-finite-algebraic-coefficients-for-the-original-derivatives.md)。固定full2-cover和z=256λ把原CM坐标整化；固定CM坐标环中的乘法矩阵/adjugate令C_m在每个原极点精确同值c_m，同时在m=(p−1)/2的SS点降模为零。逐cusp固定log截断多项式与全部harmonic theta给一个不含变p-log或V_p残项的四索引代数数组，模p^(a+1)恰读(p−1)log(1+p)M′/b，首位为单一m序列。完整固定整化和全嵌入高度O(ap log(2+ap))均付；不同p仍选不同条目，尚未证明同一整数的横向高整除足够强。
+
+
+### R172：同一个部分Hecke除子的两个原Artin读数
+
+[完整证明](results/R172-the-two-original-angular-moments-as-artin-symbols-of-one-partial-hecke-divisor.md)。在保两原旧同源与微分的共同fine Igusa曲线上，将原Hamilton first angle精确识别为Δ_s²覆盖在kernel(j)部分Hecke除子的Artin符号。闭点缩轨的pushforward重数、总mass零、Frobenius角单位的正密度辅助素门槛均付清；两覆盖几何群为全积。尚需这些指定部分除子的非消失，几何满群不替代它。

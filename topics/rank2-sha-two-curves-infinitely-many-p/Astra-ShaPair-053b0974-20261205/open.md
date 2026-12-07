@@ -353,3 +353,8 @@ R169补篇在真正SS jet环上给明确共同周期和精确起点差，所有p
 ## 固定代数数组与真正共同矩阵
 
 R171已用固定Legendre多项式及固定CM坐标环adjugate，使全部原极点具有同一个精确标量，并把所有p-log和ordinary substitution并入一个固定数域的四索引有限代数数组。m=(p−1)/2处的值精确读原首导，整化、高度和额外lcm估值均保留。不同p选择不同数组位置，须从同一二维矩阵的真列关系推出共同minor的Smith增量；不能从孤立p²条目或小零矩形直接断言全det降秩。
+
+
+## 特定部分Hecke除子的原Artin坐标
+
+[R172](results/R172-the-two-original-angular-moments-as-artin-symbols-of-one-partial-hecke-divisor.md)的两覆盖在固定study p有全几何积群，且原通常bad蕴涵所有适用kernel(j)部分Hecke除子的两个剩余Artin坐标为零。它们的第一层投影由全星mass零恒消失。必须证明这些实际部分除子在剩余坐标的供给；任意闭点的Chebotarev、整个点集的Zariski密度和任意除子的满群都没有给出该结论。
