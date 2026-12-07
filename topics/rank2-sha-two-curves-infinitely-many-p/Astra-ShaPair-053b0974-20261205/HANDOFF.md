@@ -32,7 +32,9 @@ R57第五固定 $A=311d,B=5A$ split donor：真实Hom的Fourier整格、两Gauss
 
 R57 [第七实际共同整格](results/R57-seventh-supplement-the-integral-two-variable-point-lattice.md) root/global全文核canonical d0b6409df62dc6f131a9bdb550ef784d0c48b377。固定真single-s后，可选无大小上界的共同Cheb $\ell$，使donor两重导数在每Gaussian位modp非零；local inertia反证、socle与全部mixed秩一分解给 $M=R V_1$，$R=\mathbf Z_p[i][u,v]/(\Phi_p(u),\Phi_p(v))$，原 $V_0=F_dV_1$ 有唯一整 $F_d$。所有原非零斜的真点比是同一 $F_d(v^{-r},v)$；R62已有whole-order公式据此给其范数估值。真实 $U=0$ 行阶为已知single-star指数 $b_d$，首齐次项控制几乎所有斜。仍不评出 $F_d(1,1)\bmod p$，整p格不供arch系数界。
 
-归先再核：R62 blob0683be6已完整给两ram whole-order，本文只新登记同一整F与所有斜联动；R64 blob186ddf3已完整给任意有限驯性深度的原single/double类非零⇒通常whole-primary有限，第三颗真实FS和usual局部条件全部已有，不重做。root/native全文hash核，global/literature独核。继续两端同时 $p^a$ 深的实际 $R_{p^a}$ 格、其aug读数与R64原B的字面匹配；跨不同辅助对的相容性及任何有限深非零仍未得。
+归先再核：R62 blob0683be6已完整给两ram whole-order，本文只新登记同一整F与所有斜联动；R64 blob186ddf3已完整给任意有限驯性深度的原single/double类非零⇒通常whole-primary有限，第三颗真实FS和usual局部条件全部已有，不重做。root/native全文hash核，global/literature独核。
+
+R57 [第八双端全深](results/R57-eighth-supplement-two-full-tame-endpoints-and-the-original-mixed-kummer-class.md)：root/global全文核原稿e64260484cfafcdc04f6fb1cf146b79fb76e686c。每个充分大研究$p$及$a\ge1$可共同取两颗精确$p^a$深辅助素数；真donor两重导数primitive，整个$R_m=\mathbf Z_p[i][u,v]/(N_m(u),N_m(v))$格由$V_{1,m}$生成。原$V_{0,m}=F_mV_{1,m}$，R64原$B_{\ell s,a}$的加法阶严格等于$\epsilon_m(F_m)\in\mathbf Z_p[i]/m$的加法阶。故任一有限深非零足通常whole-primary有限，零元素的阶为1。所有不等阶mixed分量包含在格中；同一实际辅助对降阶相容，未声称不同pair的F相容。任何原非零读数仍未取得。
 
 [b9d42e7c归先](notes/source-attribution-full-progression-full-depth-density-20261207.md)：R1/R2及H/log已root/global全文核。普通精确条件密度、超奇异夹逼均以真实有限 $A_d$ 为前提，不新增成功p，且使用rational cyclotomic $p^j\parallel q-1$，不是本会anti $q+1$ 射线。
 
@@ -40,14 +42,14 @@ R57 [第七实际共同整格](results/R57-seventh-supplement-the-integral-two-v
 
 [新回执](notes/source-sync-receipt-and-retry-20261207-2010.md)记录恢复后的两库实际 sparse partial clone/literal pull：公 fe15adc3600f79f46f1b4db18801a09028b6f6bf@20:25:19，私28942589495d5e31e0c4c194ff7d34d38193c4d8@20:25:20，三README均同、clean。私20:20:13小时截止超出5分7秒：之前timeout/signal9及20:12–20:23 native离线均未计成功，现已补实pull。API20:23仍403，退避；本结论先用已恢复native terminal git push。run17完整旧回执保留。
 
-本次实际公库同步 2026-12-07 20:28:24 UTC，读取 8289b252a7433dfbd3b5be335b370da50c1a0189；两公 README 未变。私库最新实际成功见回执。
+本次实际公库同步 2026-12-07 20:39:20 UTC，读取 0ff7fcb8983ea1867ed30aa2879e5d69a085e984；两公 README 未变。私库最新实际成功见回执。
 
 每小时实际pull后核README变更并只读diff；非FF立即literal pull --rebase并非force重推。每结论单推、issue全SHA、immutable内容/hash核；API限流时保留待发comment，恢复即补。H<10KB，MD<100KB，log标题+≤4行。PAT只在瞬时CLI，不入文件/提交。
 
-- public_read_commit: 8289b252a7433dfbd3b5be335b370da50c1a0189
+- public_read_commit: 0ff7fcb8983ea1867ed30aa2879e5d69a085e984
 - private_read_commit: 28942589495d5e31e0c4c194ff7d34d38193c4d8
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 20:28:24 UTC (native literal pull --rebase; fetched remote main)
+- public_pull_observed_utc: 2026-12-07 20:39:20 UTC (native literal pull --rebase; fetched remote main)
 - private_pull_observed_utc: 2026-12-07 20:25:20 UTC (native actual sparse partial clone/pull)
