@@ -1,0 +1,9 @@
+{
+  "purpose": "New complete oblate rotational metric, regular anisotropic Cartesian pole, branchwise normal equation and actual physical two-jets",
+  "height": 0.6,
+  "mode": 2,
+  "source_blob": "9d142295591aefaedee82685b355ce571b87f8b5",
+  "source_path": "topics/visible-flex-new-mechanism/scripts/r940_continue_complete_two_wave_oblate_caps_with_a_regular_anisotropic_pole_and_a_curvature_matched_equator.py",
+  "arclength": "both static t and belt length L free",
+  "base_case": "round axisymmetric tangent only for new oblate cap"
+}
