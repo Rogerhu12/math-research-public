@@ -1,0 +1,54 @@
+name: Exact nearby three-speed repeated wave interactions
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r540-three-speed-repetitions.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Fetch the exact mathematical sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+      - name: Verify both local rules and the live main revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          echo "THREE_SPEED_SOURCE_PULL $(git rev-parse HEAD) $(date -u +%FT%TZ)"
+      - name: Download the verified physical scalar
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 47685692130
+          artifact-ids: 16005690625
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r549-input
+      - name: Enclose the full interior transport and its radial variation
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          set -euo pipefail
+          phase_dir="$RUNNER_TEMP/r549-phase"
+          mkdir "$phase_dir"
+          notes="topics/visible-flex-exact-nearby/notes"
+          psrc="$notes/r508_physical_material_integral"
+          raw=$(find "$RUNNER_TEMP/r549-input" -type f -name physical-input.v8)
+          echo "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb  $raw" | sha256sum -c
+          node --max-old-space-size=4500 "$psrc/physical-time-input.mjs" "$raw" "$phase_dir" --jets-only
+          node "$notes/2026-12-07-e68bc6c3-R540-three-speed-curvature.mjs" "$phase_dir/meta.json" "$phase_dir/metric.json"
+          python -c 'import numpy' || python -m pip install --quiet numpy
+          python "$notes/2026-12-07-e68bc6c3-R540-three-speed-fields.py" "$phase_dir" "$phase_dir/metric.json" "$phase_dir/cells.json" 256
+          python "$notes/2026-12-07-e68bc6c3-R540-three-speed-repetitions.py" "$phase_dir/cells.json" "$phase_dir/metric.json" > "$phase_dir/price.json"
+          echo "THREE_SPEED_PRICES $(tr -d '\n' < "$phase_dir/price.json")"
