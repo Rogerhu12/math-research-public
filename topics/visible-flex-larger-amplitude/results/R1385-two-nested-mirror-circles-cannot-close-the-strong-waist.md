@@ -50,3 +50,7 @@ Ordinary polar caps remain permitted away from the waist. This theorem does not 
 ## Literal verification
 
 Root ran the complete extended Python source with exit 0 and reproduced all six numerical bounds above. The extended source has 4096 bytes, Git blob `c87ad47a2d4ada0e4996af00195bd15d049610d9`, SHA-256 `f6f9e65af85642459bef93047c8e5e71b0b05d8f5db7d75c71eaace79d0bd60d`. The earlier four-bound source remains at Git blob `62a6a59610567b385135eea093104692e16d050b` and in its recorded public run. This new execution is a source-level extension, not a claim that the old public job ran the new lines.
+
+## Public return of the extended kernel
+
+Public run 47793639228/job 146541836000 completed successfully on 2026-12-07 at 09:48 UTC. Its actual pull/read commit was ac36f34cf833485df1c4134093e16ffb0487ec38, with all three README differences empty. Root read the full returned job log: Python 3.14.4 reproduced all six exact scaled integers, and Node 22.23.5 independently reproduced the original 1024-cell bounds. Artifact 16046534478 contains eight files, 1,638 ZIP bytes; the uploader reports SHA-256 219778a38951e1dbe55a7c82d5c15f62e7d23e1c0cafa37779dd4aa6e7cae879. This receipt is based on actual returned stdout and artifact metadata, without a separate local ZIP download claim.

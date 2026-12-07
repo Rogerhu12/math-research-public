@@ -6,7 +6,7 @@
 
 ## 当前实际接续
 
-[R1384](results/R1384-a-sixth-power-waist-with-a-certified-material-gap-and-two-moving-sectors.md)：ω=.2/c3.6/L=.02、六次余弦和真单调截止的完整硬带有reach=5/18、绝对四标>.71189498；两固定小盘在整个quarter内都是真刚转。含此实际带的一个全域H有材料圆作用且strict reach>D/10的C²,¹静态闭体，经双微标即给同g电影材料>.2562D和正像差。完整两有向核公共47785908331/job146515947420已实返；此闭体、整D<10/3.6、全跨对法管及最终mesh仍未构造。正文明确原字面与归一canonical_scaled是不同腰选择，同一证明适用，两份数值不可混作固定输入精化。
+[R1384](results/R1384-a-sixth-power-waist-with-a-certified-material-gap-and-two-moving-sectors.md)原ω=.2/c3.6/L=.02硬带有reach=5/18、四标>.71189498与真quarter窗；一个strict厚度静态闭receiver可双标成宏幅像变电影，闭体仍欠。[新宽窗输入](notes/2026-12-07-wide-waist-and-shorter-material-phase.md)把截止区改[.72,1.02]，用h=π/2−.49保固定反点gap>.581554；两完整有向核实际通过，条件材料比>.20935D。两腰是不同输入，每份独立固定全部参数后精化。主线同时解真正整肩/正帽、全材料均值和真实XYZ两阶导数；仍须整D、全跨对法管及同材料mesh。
 
 R1385已排原腰共面嵌套双镜圈闭接（完整有向核与证明已付）；正帽仍开。当前求完整正帽m→n与整个肩的返回，直接核真实XYZ Gram、真实Cartesian曲率及单一帽位姿，径向原函数保持一个g。R1382仅排指定相反双滚帽的|r_s|≤1接入；单滚/别帽未排。
 
