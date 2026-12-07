@@ -53,6 +53,13 @@ def new_reserve(M,F,r,ids=None):
 
 def full_state(M,z,cfg,mesh=True):
     result=old_full_state(M,z,cfg,mesh=mesh)
+    if M.latest_complete is None:
+        metrics=result["report"]["metric"]
+        expected=cfg["retained_parent_metric"]
+        errors={key:abs(float(metrics[key])-float(value)) for key,value in expected.items()}
+        if max(errors.values(),default=0.)>cfg["parent_metric_reconstruction_tolerance"]:
+            raise ArithmeticError(("The actual retained polar metric did not reconstruct",errors,metrics,expected))
+        result["report"]["retained_parent_metric_reconstruction_errors"]=errors
     M.latest_complete=result
     return result
 
