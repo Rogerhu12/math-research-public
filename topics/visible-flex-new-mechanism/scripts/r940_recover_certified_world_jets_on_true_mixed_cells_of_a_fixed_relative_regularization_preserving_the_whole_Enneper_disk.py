@@ -94,11 +94,11 @@ def main():
     ids=cKDTree(X).query(X,k=16)[1];S=X[ids]-X[ids].mean(axis=1)[:,None]
     _,frame=np.linalg.eigh(S.transpose(0,2,1)@S);nn=frame[:,:,0]
     candidates=[];world_id=[];active=[];axis=[];xx=[];yy=[]
-    for sign in [-1,1]:
-        Y0=X+sign*.48*nn
+    for sign in [1]:
+        Y0=X+z["gradient_axis"]/Q
         dist,nd=ftree.query(Y0,k=6);nd+=stop
         for i in range(len(X)):
-            if dist[i,0]>.56 or dist[i,0]<.35:continue
+            if dist[i,0]>1.04 or dist[i,0]<.72:continue
             for m in range(1,5):
                 ix=nd[i,:m]
                 try:p=proposal(X[i],A[ix]/Q)
