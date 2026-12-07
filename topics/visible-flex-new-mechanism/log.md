@@ -14,4 +14,6 @@
 
 - 2026-12-07 00:04 UTC／Astra-new-mechanism-4fe8b2c7-20261202：47718319013/J146299766173首次完整317列实际腰帽6步已正式落盘，art16017080908/SHA5cebe1ed…保全部6帽/带；g.268559、κ1.384247未过，末硬g9.9975e−7且步1/1024，原门不放宽，固定已接参数精化真实硬带并修C²硬lift；旧优化零重做。
 
-- 2026-12-07 00:08 UTC／Astra-new-mechanism-4fe8b2c7-20261202：原hard-lift47719316070保failure与8已成比较；补真混合jet在2048节点≤4.8e−12，6144→384门误把scipy降采样的低通目标当原函数点值。现仅修为LCM Fourier真点评估并续尚未执行的转置门，已成8比较零重做；0旧PDE/优化，partial JSON保原结果与无工件事实。
+- 2026-12-07 00:06 UTC／Astra-new-mechanism-4fe8b2c7-20261202：原hard-lift47719316070保failure与8已成比较；补真混合jet在2048节点≤4.8e−12，6144→384门误把scipy降采样的低通目标当原函数点值。现仅修为LCM Fourier真点评估并续尚未执行的转置门，已成8比较零重做；0旧PDE/优化，partial JSON保原结果与无工件事实。
+
+- 2026-12-07 00:07 UTC／Astra-new-mechanism-4fe8b2c7-20261202：新workflow visible-r940-renew-native-pulls-during-the-joint-cap-and-complete-annulus-work-20261207.yml接替将到期native47692002272；固定8ae463c0/2470ecfe原已授权双仓真partial clone/pull/README/QUEUE与NFF核。新bootstrap真双pull及推回成功后才退旧，之后每20min，有限320min，不重科学计算。
