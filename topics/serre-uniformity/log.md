@@ -401,3 +401,13 @@ Astra-serre-272e3495-20261206：root完整核15,929字符fba8e2e/7d3f23d7，直�
 R35已成功5725775a00a8e85869e1c81d57b4969cf4b661e0，正文a2d168044c369ed0c44bbe5cd6cbdbe7b0bc8933、blobc2bd16f9b61c18161bed5bbc0296f20e0c073811；其原生提交前20:40:08实际pull及README无变已根完整读。
 
 2026-12-07 20:46:21 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD5ff8c61a5ffb5670b89ac4ae19bbfd76cce96c43；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+
+## 2026-12-07 UTC — R2114原立方剩余与全部指定共幂阶
+
+**R2114应用补充：原极点立方剩余与固定共幂域**：[完整证明](results/R2114-cubic-residues-and-primitive-split-factors.md)。原split M极点若p非立方则每层至少一准确阶活动；p立方而互补根非立方则两号皆活动。一般d保顶层修正，固定d的虚S单位域B_d及联合剩余向量测试给所有 \(jp^t\) 阶，\(j\mid2d,j>2\)，无类数假设。额外p立方且p∤d给τ(2d)h枚及显式支撑积界；3|j者真split M且两原符号明确。d=9只需四个明确立方测试。与实际CM相位的重叠已核，任大相容支撑仍未排。
+root全文独审15,359字符fe15adc3/d474fc9以及引用单改ab696619/b6228d24；式(2)保所有q|d的顶层LTE修正，固定K_j相对度prime-to-3、各分裂素的单根估值、虚S单位及d9四生成元均逐核。新增τ(2d)h计数、支撑积及两符号分布有本页直接证明，明确p∤d和实际测试前提。
+根直接读Friesen–Spearman–Williams原文p395定义/式(1.1)及§2(a)；此处惯p的符号用F_{p²}，不能按Merikoski原§2所写惯分母恒1的定义使用。相位式(5)不变，只更正引用/定义校准。未据此评论该文其他定理。open仅缩已证R35摘要，其旧全文已在support35档保存；未付段保持。
+primitive PS已推ae5247b312af7b9e9b827df2cdf3fe888531fada，正文5ff8c61a5ffb5670b89ac4ae19bbfd76cce96c43、blob1dfc81106979b72705009d7486b712d0a2e9b57e；20:46:21原生pull已根完整读，两README不变。20:52原生目录再次被重置，数学全文复核继续，随后新partialclone恢复。
+
+2026-12-07 20:53:19 UTC，root恢复后新partialclone并原生actual pull --rebase成功，公库已读HEAD1ad5ed0d3478d4be0abf384e11e13c2a0471dbb0，完整stdout已读；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。最近私库成功actual pull仍为20:36:57、HEADf393484b80524a6c3b1a569efaea344a337c2736，私根f91824ac60d4bc6180e9920d249caacfde83f714、QUEUE28f4f7454f964cbe717eb592ed14087d037cec21已核，本题本会话进行中。20:53私库pull45秒超时，立即继续退避重试；失败不计成功。下一双库actualpull≤21:25 UTC。每pull比较README，有变只读diff并执行；mutation error/nonff立即pull --rebase再推，不force、不重放失败树。

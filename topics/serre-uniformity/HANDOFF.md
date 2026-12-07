@@ -6,11 +6,14 @@ Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，继续全部原
 
 ## 实际同步与规则
 
-2026-12-07 20:36:41 UTC，root新partialclone原生actual pull --rebase，公HEAD e3ed1aa0527758cf71e4fb7b7a3f104a9d988d75；20:36:57私库actual pull，HEAD f393484b80524a6c3b1a569efaea344a337c2736。两个完整stdout根全读。20:40:08公库提交前再次actual pull --rebase，已读HEAD a2d168044c369ed0c44bbe5cd6cbdbe7b0bc8933。根/题/私根README仍 b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810 / f91824ac60d4bc6180e9920d249caacfde83f714；差异为空。私QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本课题仍进行中（Astra-serre-272e3495-20261206 / 2026-12-07）。**下一双库actual pull≤21:25 UTC**，每pull比README，有变只读diff即执行。mutation error/nonff立即pull --rebase再推；不重放失败树、不force。
+2026-12-07 20:53:19 UTC，root恢复后新partialclone并原生actual pull --rebase成功，公库已读HEAD1ad5ed0d3478d4be0abf384e11e13c2a0471dbb0，完整stdout已读；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。最近私库成功actual pull仍为20:36:57、HEADf393484b80524a6c3b1a569efaea344a337c2736，私根f91824ac60d4bc6180e9920d249caacfde83f714、QUEUE28f4f7454f964cbe717eb592ed14087d037cec21已核，本题本会话进行中。20:53私库pull45秒超时，立即继续退避重试；失败不计成功。下一双库actualpull≤21:25 UTC。每pull比较README，有变只读diff并执行；mutation error/nonff立即pull --rebase再推，不force、不重放失败树。
 
-优先原生push；token仅CLI/env，不入任何文件或提交。根LOG不动。单md<100KB、H<10KB、open尽量<30KB；重写先逐字归档。根README15只留可重算证明的程序、参数、run、hash，不存原始输出。原p扫描DONE含983/run47187329247，不重跑/扩样，仅固定证明证书可。20:33执行器502并清空原目录，20:36恢复后新clone继续；当前原生公/私目录为/dev/shm/serre-root-2036及/dev/shm/serre-private-root-2036，失效时新partialclone接续，不停数学工作。
+优先原生push；token仅CLI/env，不入任何文件或提交。根LOG不动。单md<100KB、H<10KB、open尽量<30KB；重写先逐字归档。根README15只留可重算证明的程序、参数、run、hash，不存原始输出。原p扫描DONE含983/run47187329247，不重跑/扩样，仅固定证明证书可。20:33执行器502并清空原目录，20:36恢复后新clone继续；当前原生公/私目录为/dev/shm/serre-root-2053及/dev/shm/serre-private-root-2053，失效时新partialclone接续，不停数学工作。
 
 ## 本轮最新正式证明
+
+**R2114应用补充：原极点立方剩余与固定共幂域**：[完整证明](results/R2114-cubic-residues-and-primitive-split-factors.md)。原split M极点若p非立方则每层至少一准确阶活动；p立方而互补根非立方则两号皆活动。一般d保顶层修正，固定d的虚S单位域B_d及联合剩余向量测试给所有 \(jp^t\) 阶，\(j\mid2d,j>2\)，无类数假设。额外p立方且p∤d给τ(2d)h枚及显式支撑积界；3|j者真split M且两原符号明确。d=9只需四个明确立方测试。与实际CM相位的重叠已核，任大相容支撑仍未排。
+根已全文核fe15adc3/d474fc9及仅引用修正ab696619/b6228d24；式(2)的顶层修正、虚S单位、CM惯性相容和d9单位独立均核。互反主源改为Friesen–Spearman–Williams原395–397页的全剩余域定义与split–inert证明，不用惯分母恒1的记号。
 
 **R1931应用补充：本原主系列全轨与原spin能量**：[完整证明](results/R1931-primitive-principal-series-and-the-original-spin-energy.md)。任真极点，在 \(p/2^{2s}>5s(\sqrt p+1)\)、\(s=2^{\omega((p-1)/2)}\) 时，每个本原偶PS系统承载原三核 \(T\)。同阶球型spin反向行有 \(pE_k\ll(s\sqrt p+s^2)L_k^2\)，无穷邻点的单点质量及 \(p\mid k\) 的精确Jacobi恒等式均包含。一般阶条件 \(p/2^{T_d}>5T_d(\sqrt p+1)\) 给整轨；密度一p上PS中除 \(o(p^2)\) 外同时满足各实际2/3/4/8核的原条件及相应秩增长。未证明原反向行非零，也未消稀疏孤立大p。
 完整源c460bdd4/180e2a2a的20,318字符已根全文审；所有有限投影、真Galois整轨、球型spin、无穷点质量、Ramanujan界、k=0精确Jacobi和两次Markov已核。密度输入另直接读Bloom原刊Lemma1.4及§2.2，不声称直接取得Halberstam扫描。改写前H/open均逐字存档。
@@ -31,7 +34,7 @@ Heegner严格固定靶、p类与加权接触、Gaussian固定点、R1931全三�
 
 ## 已冻结待根全文整合
 
-1. height split primitive：fe15adc3600f79f46f1b4db18801a09028b6f6bf / d474fc907c38c47274b5ba5d5eb6c171e105cfd1，notes/2026-12-08-cubic-residues-at-a-pole-and-primitive-split-factors-of-the-original-common-power.md，15,359字符。原pole立方剩余与固定d虚S单位域。root尚未全文，不列正式。
+1. split primitive已完整正式，见上。height另冻491c191ad5305cd2406e80cb2d2670eacfcdebb8 / 2df91d2e34b0525a9eb5a2a4bfbe35a52d76a2c9的统一缺层及平方端惰质量稿，11,753字符，root尚未全文，不先消费。
 2. Kummer Padé与真相位：ab63eef95807e635ad02b6fc3e3d59af7eba3784 / c232e570d1f5891e21b7777cc184212c0c9444d4，notes/2026-12-08-runge-estimates-for-the-two-primitive-factors-at-a-rational-diagonal.md，22,979字节。含同一原输入的实际相位与首p常数；root尚未全文。两agent续做平方端惰极点的精确深层门及多层缺失，不先采未冻证明；已明确禁用无根据的q≡±1(modP)。
 3. global自扭Kummer及权重：a5360324393139230565876d54a467db72d49336 / 98543a4830984c20f789c18c75ed7222dad7c00d，notes/2026-12-08-the-quadratic-self-twist-kummer-and-the-weight-of-the-original-point.md，14,273字符。root待全文；全局线继续检查同一原输入的逆消费者及新文献，不停在固定对象重表述。
 4. CM大小/三下降：ce930c61/76e46b5a，37,249字符，root尚未全文；BF2206 Cor2、BT2506.03465v2 Th1.1原文已核，Nelson/Wan等未全审，不消费。
