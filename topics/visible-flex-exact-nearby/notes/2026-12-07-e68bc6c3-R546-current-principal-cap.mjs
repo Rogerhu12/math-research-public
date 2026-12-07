@@ -37,7 +37,7 @@ function coefficients({con,plus,minus,prod,quot},z){
  H=plus(minus(minus(con(zero),quot(prod(u,X),b)),detTerm),quot(prod(p,k),prod(w2,b)));
  return{a:plus(g,H),d:minus(g,H),difference:plus(H,H),b,W};
 }
-function rangeFields(c,specs,half,tab,fn){
+function rangeFields(c,specs,half,tab,fn,perturb=scalarPerturbation){
  const fields=[],step=div(I('3.141592653589794'),I(half)),fee=div(sq(step),I(8));
  for(const [key,n] of specs){
   let z=c[key].map(h=>h.reduce(hull));
@@ -51,10 +51,10 @@ function rangeFields(c,specs,half,tab,fn){
   q=add(q,mul(f.z[l],tab[idx]));}return q;});}
  let last=evalAt(0);
  for(let j=1;j<=half;j++){
-  const right=evalAt(j),m={};fields.forEach((f,k)=>{const h=hull(last[k],right[k]);const qe=scalarPerturbation(f.key,f.k);(m[f.key]??=[]).push([h[0]-f.err-qe,h[1]+f.err+qe]);});fn(m);last=right;
+  const right=evalAt(j),m={};fields.forEach((f,k)=>{const h=hull(last[k],right[k]);const qe=perturb(f.key,f.k);(m[f.key]??=[]).push([h[0]-f.err-qe,h[1]+f.err+qe]);});fn(m);last=right;
  }
 }
-function closeRoot(c,g,q0,side,out,half,tab){
+export function closeRoot(c,g,q0,side,out,half,tab,perturb=scalarPerturbation){
  const Al=algebra(4),{con,prod,quot,root,der,plus,scale}=Al;
  rangeFields(c,[['v',6],['p',5],['q',4]],half,tab,m=>{
   const jet=(v,off=0)=>Array.from({length:5},(_,j)=>div(v[j+off],I(fact[j])));
@@ -65,7 +65,7 @@ function closeRoot(c,g,q0,side,out,half,tab){
    if(!side)A=A.map(neg);
    for(let j=0;j<5;j++){out[label][j]=out[label][j]?hull(out[label][j],A[0]):A[0];A=prod(speed,der(A));}
   }
- });
+ },perturb);
 }
 function rawQtime(packet,l){
  const a=packet.times;let i=0,h=a.length-1;while(h-i>1){let m=(h+i)>>1;if(a[m]<=l)i=m;else h=m;}
