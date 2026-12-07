@@ -151,6 +151,7 @@ function kernelJet([x, y], value, n) {
 
 let constant = zero, lowKernel = zero;
 const primitiveMarks = [];
+const bottomMarks = [];
 for (let i = 0; i < 4; i++) {
   for (let a = 0; a < 3; a++) {
     for (let b = 0; b < 3; b++) {
@@ -164,6 +165,7 @@ for (let i = 0; i < 4; i++) {
       const miller = div(power(sub(power(add(x,one),2),scale(y,3)),2), add(x,one));
       check(equal(power(K,6), miller), "Miller evaluation");
       const weight = scale(omegaPower[cubic[a][b]], -sign[i]);
+      bottomMarks.push({X, Y, i, a, b, weight});
       constant = add(constant, mul(weight, K));
       lowKernel = add(lowKernel, mul(weight, kernelJet(Y,K,70)[70]));
       for (let s = 0; s < 2; s++) for (let t = 0; t < 2; t++) for (let j = 0; j < 3; j++) {
@@ -219,5 +221,33 @@ const native = add(scale(F1,1n-p),scale(F2,p*p*inverseScalar(5111n)));
 const digit = native.map(n => Number((n%lowModulus)/(p*p)));
 check(native.every(n => n % (p*p) === 0n), "lower digits");
 check(digit[0] === 29 && digit[1] === 58, "native third digit");
+// The opposite sixth powers distinguish all 36 old fibres. The six lifts
+// checked below differ from j*A by possible magnetic deck translations.
+const oppositeValues = new Set();
+for (const {Y:[x,y]} of bottomMarks) {
+  const f = div(power(add(power(add(x,one),2),scale(y,3)),2),add(x,one));
+  oppositeValues.add(f.map(n => String(n % lowModulus)).join("/"));
+}
+check(oppositeValues.size === 36, "old fibres do not separate");
+const slopes = [];
+for (const mark of bottomMarks) {
+  if (mark.i > 1 || (mark.a+mark.b)%3 !== 0) continue;
+  const shift = addPoints(mark.X,negatePoint(bottomMarks[0].X));
+  let value = zero, slope = zero;
+  for (const h of bottomMarks) {
+    const point = addPoints(h.X,negatePoint(shift));
+    const [x,y] = cm(point,2,4);
+    let K = zero;
+    for (let j = 0; j < 3; j++) {
+      K = add(K,mul(omegaPower[j],signedDyadicKernel(addPoints(point,times(R,j)))));
+    }
+    const term = mul(h.weight,div(K,beta));
+    value = add(value,term);
+    slope = sub(slope,mul(term,add(one,div(add(y,elem(3)),sub(x,elem(2))))));
+  }
+  check(equal(value,zero), "nonzero marked branch value");
+  slopes.push(slope.map(n => Number(n % p)));
+}
+check(JSON.stringify(slopes) === "[[28,0],[70,0],[0,31],[68,0],[33,0],[0,55]]", "branch slopes");
 console.log(JSON.stringify({p:71, bottom:36, marks:432, low:low.value.map(n=>Number(n%lowModulus)),
   highFactorialValuation:high.valuation, highMod71:high.value.map(n=>Number(n%p)), nativeThirdDigit:digit}));
