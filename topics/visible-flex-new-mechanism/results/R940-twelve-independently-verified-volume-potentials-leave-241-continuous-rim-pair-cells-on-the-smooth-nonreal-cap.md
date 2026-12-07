@@ -1,6 +1,6 @@
 # Twelve certified complementary-cap calibrations on the fixed nonreal initial sphere
 
-For the particular smooth initial sphere with the protected material disk (P\le 3.999), 408,847 of 409,088 nonlocal unordered angular rectangles now satisfy the hard-disk length test throughout the whole time interval. Of 523,776 unordered pairs of distinct angular grid centers, the other 114,688 rectangles were covered by the intrinsic short-arc result. The 1,024 same-center squares also lie strictly in that short-arc window. There are 241 nonlocal off-diagonal rectangles still undecided by this calculation.
+For the particular smooth initial sphere with the protected material disk $P\le 3.999$, 408,847 of 409,088 nonlocal unordered angular rectangles now satisfy the hard-disk length test throughout the whole time interval. Of 523,776 unordered pairs of distinct angular grid centers, the other 114,688 rectangles were covered by the intrinsic short-arc result. The 1,024 same-center squares also lie strictly in that short-arc window. There are 241 nonlocal off-diagonal rectangles still undecided by this calculation.
 
 ## Fixed data and proof
 
@@ -8,7 +8,7 @@ Use the same continuous donor, relative smoothed cap, true complementary domain 
 
 Choose a still poorly separated source and a distribution of target loads. A finite alternating-direction iteration proposes nodal values. Multiply by a fixed scale and round each value to an integer. On every retained tetrahedron, certify the norm of the tangential gradient with the actual integer normal cone. The maximum upward-rounded norm rescales the potential. Integrating along any rectifiable path in the true complementary cap shows that its length dominates the resulting endpoint-potential difference. Use the full spatial gradient norm for the endpoint location uncertainties. The solver residual plays no role in this inequality.
 
-Each pair’s lower bound is the maximum over all certified potentials and its original lower bounds. Compare with the maximum of the full moving-world chord at 129 phase nodes. Enclose the motion between those nodes with the true angular second derivative. The physical costs for variation of the two endpoint angles are included at both ends of this comparison. The integer allowances remain 160,811 for the initial boundary paths and 162,660 for the terminal chord, in units of (1/6{,}553{,}600).
+Each pair’s lower bound is the maximum over all certified potentials and its original lower bounds. Compare with the maximum of the full moving-world chord at 129 phase nodes. Enclose the motion between those nodes with the true angular second derivative. The physical costs for variation of the two endpoint angles are included at both ends of this comparison. The integer allowances remain 160,811 for the initial boundary paths and 162,660 for the terminal chord, in units of $1/6{,}553{,}600$.
 
 | Source and principal target, in turns of 1/1,024 | Nonlocal rectangles covered cumulatively |
 | --- | ---: |
