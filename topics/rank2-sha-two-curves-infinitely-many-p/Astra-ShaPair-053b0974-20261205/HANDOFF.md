@@ -48,6 +48,8 @@ I_s=∏target∏𝔭|p 𝔭^{min(k_p,v𝔭M′137,v𝔭M′219)}。
 
 native11:08 fresh公库克隆后两次推送成功，随后/tmp检出消失；私库150秒/90秒超时不计成功。11:16/11:33终端断联；守head/root/topic/own-H门API保全。11:18 GitHub限流，退避至11:26恢复，待评论已补#7480629663。恢复时改用本会workspace检出，令牌只瞬时CLI不入文件。
 
+2026-12-07 12:05:17 UTC：native仍502；续触发根13只读runner请求。11:53/12:04评论secondary限流，53f7d681ecb2902b507e72a223a0e6d4845ba666来源归先评论保留待补，提交与3文件已immutable核；未把API读算pull。
+
 至少每小时两库actual pull；每次对三pins，只读变化并立刻遵从，API不计pull。非快进立即literal pull --rebase再非force重推。每结论提交并#85附SHA、精确读回；H<10KB、MD<100KB、log标题+≤4行、不存可重算输出。
 
 - public_read_commit: 8a7e7aafbba0be0a8bbafb7caab46e98d8127533
@@ -57,4 +59,4 @@ native11:08 fresh公库克隆后两次推送成功，随后/tmp检出消失；�
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 11:18:43 UTC (GitHub Actions run47808601664)
 - private_pull_observed_utc: 2026-12-07 11:21:06 UTC (GitHub Actions run47808601664)
-- public_api_read_commit: a9159dd85a3945cea279492623aad244c6454930
+- public_api_read_commit: 8b59e53c6f20a17ecca5c1638698fdbaf5f2cad6
