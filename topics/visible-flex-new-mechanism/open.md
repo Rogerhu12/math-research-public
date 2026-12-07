@@ -52,6 +52,8 @@
 
 [九时独立物理测量](results/R940-two-independent-physical-layouts-price-the-registered-metric-and-area-moments-of-the-complete-period-controlled-torus.md)在已证同模母体首末测得 $|Z_{11}|$ 差0.009497，数值超过异标必要窗。[转弯半径与真侧长联立的新物](results/R940-all-spine-radii-in-the-marked-period-search-have-a-global-reach-margin-and-the-independent-Dirichlet-fields-narrow-the-period-brackets.md)在整个 $2.106\le B\le2.151$ 参数窗有全域 reach>0.9940391366，规定初径<9.933470010，末径>10.0099567935。九时低阶周期根的末半弦变化3.109306、真实Gram谱0.06068至18.8762。在五个相位上，七次调和试场从两侧夹住同模半径；整相位有向求积仍欠。下一实体改变平筒以外的三维核心，同时求奇次面积模式与周期。另一组[五次真实环境场凸优化](notes/2026-12-07-five-strictly-convex-world-directions-move-the-whole-rolling-torus-with-all-current-geometry-rows.md)将独立半对数峰从1.522680降至1.492720，收末后的连续厚度尚欠。
 
+[真实调和面积系数](results/R940-a-one-dimensional-divergence-free-current-bounds-the-actual-harmonic-area-mode-and-excludes-a-large-symmetric-phase-at-one-ppm.md)把原对称同模母体在1 ppm下允许的连续经向平移严格限制到周期的 .000186292 内。此前 .1973 相移所给幅度只对原形的自由注册成立。[时间变空间反演](notes/2026-12-07-moving-ambient-inversion-poles-on-the-complete-period-controlled-torus.md)在一个有限候选上付了实际两幅与两侧球测量，留存度量谱仍为 .07705 至 15.18051。相邻课题 R1058 的正曲率翻向排除已明确核对。[保持正曲率片定向的负曲率腰](results/R940-a-sign-reversal-on-saddle-waists-needs-opposite-turns-and-staggered-circular-mouths-on-a-thick-rotational-surface.md)每个耗负曲率积分 $4\pi$。单翻与共半径叠口已排，错位或错轴环口仍待联立真实初径、厚度与共同度量。
+
 ## D cap　两块完整隔板和具有共同球核的移动鞍面
 
 [同一正宽材料带](results/R940-a-plane-quadrant-carries-an-entire-positive-width-material-band-from-a-bending-saddle-across-a-rounding-and-onto-a-spherical-cap.md)从鞍片经静平面、真圆角抵达球帽。原宽端 $.84$ 进入一个真实硬球。改用 $s\le.755$ 的宽带加到 $.806$ 的窄接头后，[所有真实跨件双号球](results/R940-the-shorter-wide-saddle-and-its-narrow-material-throat-pass-every-ordered-cross-ball-test-against-the-entire-fixed-receiver.md)已严格通过。
