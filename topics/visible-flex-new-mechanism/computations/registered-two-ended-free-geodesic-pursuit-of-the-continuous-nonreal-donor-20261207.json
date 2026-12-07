@@ -1,0 +1,8 @@
+{
+  "source_script": "scripts/r940_pursue_both_actual_geodesic_feet_from_the_nonreal_twisted_disk_and_prove_a_completion_obstruction_from_directed_world_data.py",
+  "source_git_blob": "8f48175e3f985ee1c3dc842f9fda80d734e35cdb",
+  "dependency_blobs": {},
+  "bytes": 5739680,
+  "sha256": "44f86b9686c6b5c436cda11dd20b446a49190809d08dd4ddb5f0059ec9e9515f",
+  "definition": "Directed necessary two-ended freely continued geodesic test on actual phase pairs of the native nonreal disk. Initial diameter lower bound 7.27 from either possible outward normal sign forces r=.727. No receiver or static cap is assumed."
+}
