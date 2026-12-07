@@ -1,0 +1,30 @@
+# A smooth closed initial surface containing the genuine nonreal donor
+
+There exists a connected smooth closed initial surface that agrees on an open neighborhood of the complete material core \(P\le3.999\) with the analytic nonreal donor \(\kappa=0.10+0.04i\). It has **reach at least 0.814 and diameter below 8.112**. The same eight native material witnesses at the cropped radius force displacement greater than 2.450416 at the prescribed terminal phase in any realization that carries them there. This exceeds \(0.3(8.112)=2.4336\). This theorem concerns the initial surface and the prescribed hard motion; a closed family with a common metric and visible image change remains to be constructed.
+
+## The initial body being certified
+
+Use the whole continuum of inside centers \(p-RN(p)\) of the native disk \(0\le P\le4\), with \(R=181/200\). Add the 10,007 free sites from the rad-02 long cap, taking their stored binary coordinates as exact. The 16,897 rows of its previous finite hard block are removed, including both nonradial shoulder rings. Put \(U=199/200\), \(c=181/380\). The closed surface is the regular level \(H=R^2\) of
+\[
+ H(x)=\min_\mu\{|x-\bar a|^2+c\,\mathrm{Var}_\mu(a)\}
+\]
+on this new compact site set. The two parts of the site set are paired with the **outer** continuum \(p+UN(p)\). The [full native separation theorem](R940-the-complete-genuine-twisted-disk-separates-unequal-interior-and-exterior-tangent-balls-at-radii-0930-and-0998.md) proves the necessary separation between every true inner and outer native site. The coupled intervals \(R\le0.930\) and \(U\le0.998\) follow by containment of the corresponding capped tangent balls. The additional free sites were checked separately.
+
+The [directed physical coordinate bank](R940-directed-midpoint-frame-transport-encloses-every-signed-tangent-center-of-the-nonreal-donor-disk.md) supplies all \(257\times1024\) nodes, position and normal errors, and bounds for the first derivatives and the two pure second derivatives throughout every material cell. Each derivative estimate for \(X\pm0.88N\) was derived as a nonnegative affine expression of that radius. Multiplying its positive endpoint by \(r/0.88\) therefore covers both new radii \(r\). Tensor-product linear interpolation gives the source-to-barycenter error from the two pure derivatives. The variance of the four corner positions under the interpolation probabilities is bounded by \((h_P^2 L_P^2+h_u^2 L_u^2)/4\) using the variance decomposition of two independent Bernoulli choices. Nominal vertex rounding adds \(\eta\) to the error in the mean and at most \(\eta\) to the square root of the variance.
+
+| Center family | Distinct nominal sites | Mean error in lattice units | Variance upper bound in squared units | Nominal vertex to true site, in lattice units |
+| --- | ---: | ---: | ---: | ---: |
+| Inside, radius 0.905 | 262,145 | 1,218 | 17,443,805,625 | 159 |
+| Outside, radius 0.995 | 262,145 | 1,329 | 21,083,040,000 | 165 |
+
+One lattice unit equals \(1/6{,}553{,}600\). For any query \(y\), conditional mean error \(e\) and variance bound \(V\) imply \(d(y,A_{\rm true})\ge(\sqrt{(d(y,A_{\rm nominal})^2-V)_+}-e)_+\). This follows by averaging squared distances to the nominal corners and using the displacement of their barycenter. Applying this to every new free center versus the outer native family leaves all 10,007 free sites and gives an additional clearance of at least 20,084 lattice units above \(R+U=1.9\), including rounding of each free center.
+
+## Exhaustive whole-space result
+
+The primal and dual spatial bounds are those of the [earlier integer certificate](R940-the-asymmetric-long-cap-has-whole-space-reach-at-least-084-and-its-registered-free-disk-has-no-detected-terminal-shortcut.md), with separate exact nearest-neighbor searches for the actual finite free class and the nominal continuous-donor class. Floating arithmetic only proposes the active simplex and probability weights. The dyadic primal, exact integer dual and every cube comparison include the applicable transfer budgets above. The maximum distance of the nominal inside and free sites is found by an exact bounding-box farthest-neighbor search. Adding twice the mean error and \(2R\) bounds the diameter of the actual level by **8.11093017578125**.
+
+The octree visited **382,225** spatial cubes through depth 13. Both gradient-radius thresholds, above 0.817 and above 0.815, discharged every possible level point. The complete compact regular level consequently has reach above 0.817. It contains every true donor position and its true normal by the coinciding inside-site primal and outside-site dual witnesses at that position. Its component containing the connected donor satisfies the same reach lower bound. The exact connected component need not be identified with the older extracted triangle sphere in order to obtain this result.
+
+The [relative smoothing theorem](R940-relative-signed-distance-smoothing-preserves-an-open-donor-collar-and-the-strict-thickness-of-a-compact-wells-level.md) now applies. Choose reach 0.814 and Hausdorff error below 0.0005, reducing the error further if needed. This gives the claimed diameter and retains the exact material position and both derivatives on an open neighborhood of \(P\le3.999\). Moving each of the eight hard rim markers inward by 0.001 costs at most 0.002 in the two-state, all-\(O(3)\)-and-translation displacement bound. The lower bound uses the actual hard phase action. A static closing surface with those markers at all times would require separate verification.
+
+Run 47770295777, job 146464908148, took 19.325591864 seconds in the scientific driver. Artifact 16037749528, 2955032 bytes, SHA256 6e9ce46f7d531ce1f018409e4708c0e806158e02377cc5e09e45d270750f82b2, saves the integer nominal bank, exact free sites and indices, full octree counts and the empty unresolved list. [Registered continuous-site input and sources](../computations/registered-continuous-donor-replacement-with-a-real-smooth-buffer-in-the-asymmetric-initial-cap-20261207.json)
