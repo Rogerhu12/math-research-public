@@ -103,7 +103,7 @@ def observe(Z,rows,n):
                 n0,n1=sig[i],sig[j]
                 if n1==0:b=(2*z-3*w2*F/(W*z))/(2*ell*C)
                 elif n0==0:b=ell*z
-                else:b=(-g+n0*d)*.5
+                else:b=(-g-n0*d)*.5
                 s=b/((n0-n1)*z) if n0!=0 else Jet(ell/(-n1))
                 block[i,j]=mag(b.v-ca) if n0*n1<0 else mag(b.v)
                 base[i,j]=mag(s.v)
@@ -118,7 +118,7 @@ def observe(Z,rows,n):
                 if n0==n1:bb=(ca+.5*g.v+h.v) if n0==0 else B(0.)
                 elif n1==0:bb=(2*z.v-3*w0*w0*F.v/(W.v*z.v))/(2*ell*C.v)
                 elif n0==0:bb=ell*z.v
-                else:bb=-ca+(-g.v+n0*d.v)*.5
+                else:bb=-ca+(-g.v-n0*d.v)*.5
                 matr[i][j]=bb
         rates=[]
         for i in range(3):

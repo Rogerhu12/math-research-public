@@ -39,11 +39,24 @@ def price(source,metric,l,r):
     G=np.cumsum(gain);Lsum=np.cumsum(dt*K*L*np.exp(-(G-gain)))
     p3=np.sum(dt*K*R*L)
     p4=math.sqrt(rmax/rmin)*np.sum(dt*K*R*np.exp(G)*Lsum)
+    # The second insertion at its upper endpoint has the exact signed
+    # material phase on the diagonal. Non-diagonal external branches
+    # have only the intermediate zero-speed channel.
+    second_faces=R[0]*op(first[:,[0,2]])/rmin
+    second_body=sum(R[k]*op(dl[k][:,[0,2]]) for k in range(n))/rmin
+    second_cross=[]
+    for i in [0,2]:
+        cur=s[:,i,1]
+        reg=np.array([2*u['dr'][i][1]+u['dl'][i][1] for u in a])
+        variation=np.sum(dt*(reg+cur*(habs+2*z*beta)))
+        second_cross.append(.5*2.74*math.sqrt(rmax)/(rmin**2.5)*
+                            (cur[0]+cur[-1]+variation))
+    second=second_faces+second_body+max(second_cross)
     inflation=1.0000002
     return {'from':l,'to':r,'cells':n,'absH':float(np.sum(dt*habs)*inflation+1.e-12),
         'etaAngle':float(sum(angle)*inflation+1.e-12),'absoluteMixing':float(np.sum(K*dt)*inflation),
         'logPhysicalGain':float(sum(gain)*inflation+1.e-12),'frontPrimitive':float(max(L)*inflation),
-        'rearPrimitive':float(max(R)*inflation),'third':float(p3*inflation),
+        'rearPrimitive':float(max(R)*inflation),'secondBeyondLocalDiagonal':float(second*inflation),'third':float(p3*inflation),
         'fourAndHigher':float(p4*inflation),'entireThreeAndHigher':float((p3+p4)*inflation)}
 if __name__=='__main__':
     s,m=[json.loads(Path(p).read_text()) for p in sys.argv[1:3]]
