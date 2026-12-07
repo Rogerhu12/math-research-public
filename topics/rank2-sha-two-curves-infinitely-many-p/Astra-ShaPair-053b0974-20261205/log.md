@@ -131,3 +131,9 @@ R156第二补篇全文根/global双核，136²标准库证书及原Q17 142-state
 
 R157两mark已推3372d9df，literal rebase后读0748b62c、双README同；全文root/global核验。新R155补篇由原复形Smith块、AH整ideal及local Tate duality付准确L+v(jΓ)+t−1，finite-primary前件始终保留。
 旧H逐字归档至cross-ratio；GitHub评论限流时正文与SHA保留。继续两原实际单位的横向非幂，不以精确指数式代非消失。
+
+
+### 2026-12-07 02:06 UTC — 全深高代数CM权
+
+R155整指数已推884cd9f3，actual pull读ab866450，双规则同。R158全文root/global核验：C_n=res W_h^{−κp^h}，保真实全kernel、角色、整精度与忠实下降；两p处仍零。
+a091/R28原稿完整归先其两d所有大split量词，未重做阶判据；executor再连后重新partial clone并actual pull，失效终端不计成功。

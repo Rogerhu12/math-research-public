@@ -214,3 +214,8 @@ R156固定标记补篇用同一121点rational algebra或真实P,T的441²有向f
 ## 原导类的整除深度
 
 R155整指数补篇在usual primary有限时付v_p(b_p(g))=L+v_p(jΓ)+t−1，首次真实非幂深度为L+v_p(jΓ)+t。这个精确式的前件不得反向取消；无限primary时b_p=0。须从原单位或其他已核输入证明某深度实际非零，不能仅在假设有限下计算该深度。
+
+
+## 高代数权的同一真实幂类
+
+R158以n=(p−1)p^{h−1}和l=2h+1把原W_h精确写成一个高代数CM权积mod p^{2h}，没有改变source或local lattice。所得高权global类在两个p处仍为零，因此该权critical L值在特征零非零不能单独作此有限精度证书。a091/R28原先已经支付两d所有大split的actual AH augmentation阶判据；其BSV子族限制不应再套到纯Robert计算。

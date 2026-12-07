@@ -320,3 +320,8 @@ R157 [the fixed two-mark cross ratio and actual local character](results/R157-th
 
 
 R155 [the exact integral Mordell–Weil index](results/R155-second-supplement-the-integral-mordell-weil-index-of-the-derived-robert-class.md) proves, under finite usual primary, v_p(b_p(g))=L+v_p(jΓ)+t−1 in the original two-point lattice. The integral ordinary Selmer complex, its Smith block, the AH integral ideal and local Tate duality fix every length and the logarithmic factor. It gives the first nontrivial original power-test depth, while the infinite-primary case retains the zero class from R155.
+
+
+## R158 — One algebraic CM moment at every integral depth
+
+[R158](results/R158-the-algebraic-cm-moment-of-the-derived-robert-unit-at-every-depth.md) expresses the complete original logarithmically weighted Robert derivative as a single genuine algebraic CM-weight product modulo p^{2h}. Its high-level fibers collapse by the exact norm law, the ordinary augmentation kills the weight-zero term, and the full coefficient character and injective power-quotient descent are retained. Both localizations at p remain zero at that precision. The all-large-split scope is credited to a091/R28; characteristic-zero critical-value nonvanishing alone does not supply this global nonpower.
