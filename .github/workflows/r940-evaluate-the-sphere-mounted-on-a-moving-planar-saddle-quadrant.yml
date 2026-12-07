@@ -1,0 +1,27 @@
+name: Certify a common material strip through the entire mounted sphere and its lower saddle
+on:
+  push:
+    paths: ['topics/visible-flex-new-mechanism/computations/r940-complete-rigid-quadrant-belt-and-mounted-sphere.json']
+permissions:
+  contents: read
+jobs:
+  directed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ["portal","terminal-0","whole-0","whole-1","whole-2","whole-3","whole-4","whole-5","whole-6","whole-7","whole-8","whole-9","hard-0","hard-1","hard-2","hard-3","hard-4","hard-5","hard-6","hard-7","hard-8","hard-9","lane-0","lane-1","lane-2","lane-3","lane-4","lane-5","lane-6","lane-7","lane-8","lane-9"]
+    steps:
+      - name: Restore immutable evaluator
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > geometry.py
+          test "$(git hash-object geometry.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+      - run: python -m pip install python-flint
+      - run: python geometry.py '${{ matrix.mode }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mounted-full-strip-${{ matrix.mode }}
+          path: mounted/
