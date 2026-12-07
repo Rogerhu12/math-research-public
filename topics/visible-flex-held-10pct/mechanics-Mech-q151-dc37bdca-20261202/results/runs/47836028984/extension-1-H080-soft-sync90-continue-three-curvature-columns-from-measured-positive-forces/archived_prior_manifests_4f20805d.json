@@ -1,0 +1,8 @@
+{
+  "source_commit": "ec03c677827da3a11c654a8b28fc44a22635235f",
+  "retained_current_manifest": "results/runs/47836028984/extension-1-H080-soft-sync90-continue-three-curvature-columns-from-measured-positive-forces/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199985527,
+  "registry_sha256": "061dac12166883ea9bf2b240b9c338b37e31bb6e5400fe89008407c63b673e8c"
+}
