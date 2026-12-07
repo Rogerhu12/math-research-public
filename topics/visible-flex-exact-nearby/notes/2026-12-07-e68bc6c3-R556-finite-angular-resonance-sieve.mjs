@@ -23,7 +23,7 @@ function inverse(a,b){
 }
 const norm=(a,q)=>((a%q)+q)%q,ceil=(a,b)=>(a+b-1n)/b,abs=n=>n<0n?-n:n;
 export function finiteCandidates(limit,threshold){
- const B=1n<<180n,root=isqrt(3n*B*B);
+ const B=1n<<BigInt(Math.max(180,64+2*BigInt(limit).toString(2).length)),root=isqrt(3n*B*B);
  const alo=(1114n*B-3n*(root+1n))/1693n-1n,ahi=(1114n*B-3n*root)/1693n+1n;
  const maxN=BigInt(limit),T=BigInt(threshold),mass=T*B/4n+ceil(78n*B,100n);
  const cfs=[[0n,1n]];let p0=1n,q0=0n,p=0n,q=1n,a=B,b=(alo+ahi)/2n;
@@ -39,16 +39,25 @@ export function finiteCandidates(limit,threshold){
    const lo=j*alo,hi=j*ahi,near=(2n*lo/B+1n)/2n,upper=(2n*near+1n)*B;
    for(const odd of [upper-2n*B,upper]){
     const yl=50n*j*(odd-2n*hi)+62n*B,yr=50n*j*(odd-2n*lo)+78n*B;
-    if(yl<=25n*T*B && yr>=-25n*T*B){retained.push(Number(j));break;}
+    if(yl<=25n*T*B && yr>=-25n*T*B){retained.push(j);break;}
    }
   }
   perDyad.push(retained.length-prev);
  }
- retained.sort((a,b)=>a-b);return {retained,perDyad};
+ retained.sort((a,b)=>a<b?-1:a>b?1:0);
+ return {retained:retained.map(j=>j<=BigInt(Number.MAX_SAFE_INTEGER)?Number(j):j.toString()),perDyad};
 }
 const wanted=[275,1020,7238,49527];
 for(const [i,T] of [32,128,1024,8192].entries()){
  const {retained,perDyad}=finiteCandidates(2**28,T);
  if(retained.length!==wanted[i])throw Error('angular sieve mismatch');
  console.log(JSON.stringify({T,total:retained.length,perDyad,sha256:createHash('sha256').update(JSON.stringify(retained)).digest('hex')}));
+}
+
+if(process.argv.includes('--mixed-border')){
+ const all=finiteCandidates(1n<<60n,1024);
+ const head=all.retained.filter(j=>BigInt(j)>=(1n<<24n));
+ const sha256=createHash('sha256').update(head.join(',')).digest('hex');
+ if(head.length!==12770||sha256!=='09f16634567decd3d59b8ad10cc9c323f2975c2712c7dbfc9aaafa3a4988df50')throw Error('mixed border');
+ console.log(JSON.stringify({count:head.length,perDyad:all.perDyad.slice(20),sha256}));
 }
