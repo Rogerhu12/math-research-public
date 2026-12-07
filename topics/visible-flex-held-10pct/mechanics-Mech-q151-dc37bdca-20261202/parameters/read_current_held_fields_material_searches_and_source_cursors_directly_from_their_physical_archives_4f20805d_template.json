@@ -1,0 +1,102 @@
+{
+  "physical_reader": [
+    "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+    "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+  ],
+  "compact_reader": [
+    "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+    "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+  ],
+  "previous_requests": [
+    "parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json",
+    "bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1"
+  ],
+  "cases": [
+    {
+      "key": "H020_free295",
+      "expected_execution": null,
+      "request": [
+        "parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+        "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46"
+      ],
+      "job": [
+        "parameters/contact_H020_soft_free295_continue_the_current_4096_source_after_1120_tiles_4f20805d_job.json",
+        "3a03005fdab0271ed04bd69f551724c744156d8333ccc51908d6d473c05669d7"
+      ],
+      "resumed_measurement": [
+        "results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H020_free295_material_state_and_search.json",
+        "92fd581ebbadbf38ef0ebb640478f5115f938b6253d728834bdc114384529a5b"
+      ],
+      "archive": null
+    },
+    {
+      "key": "H040_free75",
+      "expected_execution": null,
+      "request": [
+        "parameters/contact_H040_fixed_free75_after_13_accepted_material_steps_and_342_uniform_tiles_4f20805d.json",
+        "d6e45a11452dec0947b039001c325893cc5fc6bddeb36949ac113dccb89516c3"
+      ],
+      "job": [
+        "parameters/contact_H040_fixed_free75_after_13_accepted_material_steps_and_342_uniform_tiles_4f20805d_job.json",
+        "afbaeada11ddd53051c366dd5d6621e988575f6dda35dce94d63072eb0aeeaf7"
+      ],
+      "resumed_measurement": [
+        "results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H040_free75_material_state_and_search.json",
+        "ec99ca76bfa302860996b667f6159f2f648e0caaca7e503f519067e2cac8f756"
+      ],
+      "archive": null
+    },
+    {
+      "key": "H080_sync310",
+      "expected_execution": [
+        47761076997,
+        146435472140,
+        "161821ab016716c0d39bf07c9e90d2866c8c5e53"
+      ],
+      "request": [
+        "parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d.json",
+        "0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957"
+      ],
+      "job": [
+        "parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d_job.json",
+        "7e29b07bb340467360f8e4722fb5eadfc6c7cf9272c082f60753d2b79f91a693"
+      ],
+      "resumed_measurement": null,
+      "archive": null
+    },
+    {
+      "key": "H080_free50",
+      "expected_execution": null,
+      "request": [
+        "parameters/contact_H080_fixed_free50_after_3_accepted_material_steps_and_27_rectangles_4f20805d.json",
+        "dcf51c02144d3a54a88eb2c3c8c9d9193c7d4aaec332b1b380c1e9b9eb7361e0"
+      ],
+      "job": [
+        "parameters/contact_H080_fixed_free50_after_3_accepted_material_steps_and_27_rectangles_4f20805d_job.json",
+        "125fbdaed7432dcfb9a35efcc6c78a92f8a321c436edb80ed0108f8acf467ac1"
+      ],
+      "resumed_measurement": [
+        "results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H080_free50_material_state_and_search.json",
+        "5f0e1542ec36ab00df199a92ad99101ded0eb2d49a6cceb31a55879fc7a152fe"
+      ],
+      "archive": null
+    },
+    {
+      "key": "H080_soft90",
+      "expected_execution": null,
+      "request": [
+        "parameters/contact_H080_soft_sync90_after_14_accepted_material_steps_and_329_uniform_tiles_4f20805d.json",
+        "90b4a33dba4bc78c62760a62abb52f8441ad513a5a2f6bacee04c7834c9211d7"
+      ],
+      "job": [
+        "parameters/contact_H080_soft_sync90_after_14_accepted_material_steps_and_329_uniform_tiles_4f20805d_job.json",
+        "fed811173acc68aaa45c93dadd10a1e84cb53ba3d7d1e19aadd3f7cd3466ae44"
+      ],
+      "resumed_measurement": [
+        "results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H080_soft90_material_state_and_search.json",
+        "778c683dc1d25453100f0e8a672945d5b6f40b41330b46f1e4f54a9c2e0eedba"
+      ],
+      "archive": null
+    }
+  ]
+}
