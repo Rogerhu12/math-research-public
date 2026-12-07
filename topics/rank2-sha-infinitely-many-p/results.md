@@ -4,6 +4,7 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1289（固定四元数代数上的原未平方一阶矩）**。原两个 toric test 均在仅 $3,\infty$ 分歧的固定代数上。奇层球面的完整原迹给整 signed 元素，固定实结构令 $s^{-d}R=c_D P^2$。首个导数的非零足以得整个通常主部有限，跨研究素数的非零仍开。[完整证明](results/R1289-the-signed-quaternionic-first-moment-of-the-original-cubic-cup.md)。
 - **R1288（首个原反圆分层的固定分母非负整数迹）**。弱分歧首层的形式点格正规基精确给非平凡 resolvent 的估值。两份原零秩参考值的除以 $p^2$ 的乘积是单位，三个固定曲线的归一化在 $p$ 外分母有一致界。同一正 Rankin 中心值的完整有理迹清固定分母后为非负整数，模 $p$ 非零等价原 $r_p$ 是单位。其跨素数非整除未证。[完整证明](results/R1288-a-fixed-denominator-positive-integer-trace-of-the-original-first-layer.md)。
 
 - **R1287（完整相对 Jacobi 商的两对碰撞及指定 Honda 矩）**。在原物理变形上 Hensel 分出两对二挠碰撞零极；其第一法向系数非零，原两 tame 角均不保留该阶。完整 étale 和、碰撞和及运动椭圆单位在同一切向端点恢复每个原矩。范数极限保留两个真实单位，指定低矩的无穷非零未证。[完整证明](results/R1287-the-two-relative-jacobi-collision-pairs-and-the-actual-honda-moment-identity.md)。

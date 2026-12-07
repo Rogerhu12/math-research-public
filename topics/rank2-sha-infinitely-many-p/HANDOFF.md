@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1288。此前原公式、执行史及完整交接逐字保存在[截至 R1287 的交接](notes/2026-12-07-handoff-through-r1287.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1289。此前原公式、执行史及完整交接逐字保存在[截至 R1288 的交接](notes/2026-12-07-handoff-through-r1288.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -34,12 +34,14 @@ R1280 给 $E_{24}$ 的三同源模型 $E_{-648}$ 与严格解析秩一曲线 $E_
 
 [完整证明](results/R1288-a-fixed-denominator-positive-integer-trace-of-the-original-first-layer.md)。BKO 的 $c_1^-$ 在整个第一层负号形式点格给出正规基，非平凡 resolvent 估值均为一，$\delta_\chi(v_+)$ 估值为负一。参考 $E_{-8}$ 的两原中心值乘积除以 $p^2$ 后是单位。固定清分母的 Rankin 迹因此成为非负有理整数，模 $p$ 非零等价 $r_p$ 是单位；其无穷非零频率尚开。全精度仍可用 R1284。
 
-**实际同步。** 2026-12-07 21:40:21 UTC 真实 git pull --rebase --autostash 后已读 origin/main **0121b48b742e8cd44382925c2ce1dbf4fe7aa1e3**，两 README 相对已读固定 blob b9484a59/b886e004 差异均空。下一次实际 pull 不迟于 22:40:21 UTC。此前逐次账目及 19:35 私 QUEUE 的进行中状态见逐字归档。
+## R1289 固定四元数代数上的原未平方一阶矩
 
-补充实际同步：2026-12-07 21:44:05 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **7712363b5c92df3dc0d3e8a645b40122d20ff030**，相对0121b48b两README diff空。非快进时立即rebase重试。
+[完整证明](results/R1289-the-signed-quaternionic-first-moment-of-the-original-cubic-cup.md)。$A=E_{-72}$ 与 $B=E_{-8}$ 的指定 toric test 在同一个仅 $3,\infty$ 分歧的定四元数代数上。球面矩阵系数给全部局部因子，带符号范数递推给两个整幂级数 $Q_A,Q_B$、$Q_B(0)$ 是单位。取保旧角的实测试向量，$P=Q_A/Q_B=\sigma\iota P$ 且 $s^{-d}R=c_D P^2$，$c_D$ 是固定正有理数。每个研究素数若原一阶矩 $P^\prime(0)\ne0$，则原曲线的整个通常主部有限。固定有限环、正首层迹及非零 Iwasawa 函数尚未证明该一阶矩在无穷素数处非零。
 
-按最后一次 21:44:05 UTC 实际 pull，下一次实际 pull 不迟于 22:44:05 UTC。
+## 最近实际同步
 
-2026-12-07 21:56:38 UTC API 核验 main 655bb392d6d15a3ddb79c7e62476e8b62a9982f5 的根及本题 README，blob 分别为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。最后一次已证实的实际 pull 仍为 21:44:05 UTC。
+补充实际同步：2026-12-07 22:29:18 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **568d15eef68076f29f4d5c717dc249307780fe8d**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
 
-2026-12-07 22:03:00 UTC 已执行 blob:none 部分克隆及实际 git pull --rebase，读到 origin/main **7eaa34c54644a280bccd4db6eb0f445e2767f86d**。两份 README 与上记已读 blob 相同，差异为空。下一次实际 pull 不迟于 23:03:00 UTC。[同步执行日志](https://github.com/Rogerhu12/math-research-public/actions/runs/47929685833/job/147014460203)。
+此前的逐次 pull、两个 README 的固定 blob、19:35 私 QUEUE 进行中状态及原留数勘误见[完整归档](notes/2026-12-07-handoff-through-r1288.md)。各次真实同步后至迟一小时再次实际 pull。
+
+补充实际同步：2026-12-07 22:33:45 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d082c10e62a71f8f382c321b17f86be9d04221c4**，相对568d15ee两README diff空。非快进时立即rebase重试。
