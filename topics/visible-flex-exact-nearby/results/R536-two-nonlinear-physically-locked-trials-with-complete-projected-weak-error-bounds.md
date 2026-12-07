@@ -77,3 +77,5 @@ Adding all errors proves the table for the actual irrational parameters. In part
 [Q128 shell integration](../notes/2026-12-07-e68bc6c3-R536-locked-particular-shell.mjs) · [Physical and weak error prices](../notes/2026-12-07-e68bc6c3-R536-locked-particular-prices-receipt.json)
 
 [Radial regularity of the particular corrections, both turning intervals and the fixed smoothing kernel](../notes/2026-12-07-e68bc6c3-R536-quintic-turn-germs.md)
+
+[Complete nonlinear residual on all material angle and radial modes, both actual caps and both gauges](../notes/2026-12-07-e68bc6c3-R536-complete-angular-forcing.md)
