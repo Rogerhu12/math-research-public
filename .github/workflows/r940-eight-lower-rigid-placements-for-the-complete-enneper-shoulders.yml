@@ -1,0 +1,48 @@
+name: Fit the moving planar receivers to the actual complete reference route tables
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-eight-freely-moving-receiver-poses-for-two-complete-free-Enneper-shoulders.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  full-tail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        pose: [0, 1]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the two new collars and the earlier physical reference field
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-eight-freely-moving-receiver-poses-for-two-complete-free-Enneper-shoulders.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          jq -r '.sources|to_entries[]|[.key,.value]|@tsv' input.json | while read -r file sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/${sha}" -o "${file}"
+            test "$(git hash-object "${file}")" = "${sha}"
+          done
+          curl --retry 3 --retry-all-errors -fsSL -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/16026817527/zip" -o retained.zip
+          echo 'c1fef91bde109b7bb64f77b73c605c6ff9a717186175e9f5a0166a1c4ec5b023  retained.zip' | sha256sum --check
+          unzip -q retained.zip -d retained
+          idx="$(jq -r '.pose_artifacts[] | select(.name|endswith("-${{ matrix.pose }}")) | .id' input.json)"
+          digest="$(jq -r '.pose_artifacts[] | select(.name|endswith("-${{ matrix.pose }}")) | .sha256' input.json)"
+          curl --retry 3 --retry-all-errors -fsSL -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/${idx}/zip" -o current.zip
+          echo "${digest}  current.zip" | sha256sum --check
+          unzip -q current.zip -d fresh
+          python -m py_compile *.py
+      - name: Price actual receiver poses in eight phases using all retained hard labels and material paths
+        run: python -u positions.py ${{ matrix.pose }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eight-moving-enneper-receivers-on-reference-body-${{ matrix.pose }}
+          path: out
+          if-no-files-found: warn
