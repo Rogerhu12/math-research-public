@@ -31,7 +31,7 @@ def nested(x):return b.Ball([v[:,:,None] for v in x.c],np.broadcast_to(x.e,x.c[0
 def cball(c,at):return b.Ball([v[:,at,:] for v in c.c],c.e[:,at,:])
 def endpoint_total(a):
     return [float(np.nextafter(math.fsum(np.ravel(y)),np.inf)) for y in a.T]
-def material_verify(target,m,sig,model_data,clock,head):
+def material_verify(target,m,sig,model_data,clock,head,additional_observer=None):
     grid=np.array(head["grid"]);anchor=int(head["anchor"]);e=m+1;n=grid.size
     xs=np.load(target/("selected-m%d.npz"%m));r=xs["right"];l=xs["left"];all_=np.concatenate([r,l],axis=1);border=all_[-2:]
     field=all_[:-2].reshape(n,e,4);swapped=[2,3,0,1];sig=np.array([*sig,*sig]);pars=border.copy();pars[0]/=16.;pars[:,2:]=0
@@ -107,6 +107,8 @@ def material_verify(target,m,sig,model_data,clock,head):
         mode=abs(pc[0]-c)+pvar+pe+FEE*(abs(pc[0])+abs(c)+pvar+pe+1e-270)
         row=np.sum(mode**2/nu[None,:,None],axis=1)*widths[:,None]
         return np.sqrt(np.array(endpoint_total(row)))*(1+FEE)+1e-250
+    if additional_observer is not None:
+        return additional_observer(pc,pe,ie,L,R,grid,offset,local_,nu)
     bulk=integral_price(offset)[:4];allZero=integral_price(local_[ie]);zero=allZero[4:8]
     running=running[:,:4];runerr=runerr[:,:4];offset=offset[:,:4]
     brS=.225620999*(3*j*nu)[:,None]*field[0];brN=.143429934*(3*j*nu)[:,None]*field[-1]
