@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1931应用补充：本原主系列全轨与原spin能量**：[完整证明](results/R1931-primitive-principal-series-and-the-original-spin-energy.md)。任真极点，在 \(p/2^{2s}>5s(\sqrt p+1)\)、\(s=2^{\omega((p-1)/2)}\) 时，每个本原偶PS系统承载原三核 \(T\)。同阶球型spin反向行有 \(pE_k\ll(s\sqrt p+s^2)L_k^2\)，无穷邻点的单点质量及 \(p\mid k\) 的精确Jacobi恒等式均包含。一般阶条件 \(p/2^{T_d}>5T_d(\sqrt p+1)\) 给整轨；密度一p上PS中除 \(o(p^2)\) 外同时满足各实际2/3/4/8核的原条件及相应秩增长。未证明原反向行非零，也未消稀疏孤立大p。
+
 - **R2114应用补充：任端点的支撑35全排**：[完整证明](results/R2114-exclusion-of-contact-support-thirty-five.md)。任原因子 \(F=u\pm v\) 若 \(3\mid v_3F\)，则活动支撑既不包含于 \(\{5\}\) 也不包含于 \(\{7\}\)，另一边支撑任意。因两边至少一边三进估值为零，结合各边非空得到全部原端点 \(R\ne35\)，无需平方或共同根假设。两个固定层2700/5292的全部125/200轨与所有零轨的全Sturm核验已根实际通过；任大相容支撑及绝对原p界仍未付。
 
 - **R2112应用补充：算术Brauer全评价与水平Sha零**：[同母附页](results/R2112-arithmetic-brauer-evaluation-and-horizontal-sha.md)。同一双弦曲面的奇主算术超越Brauer群恰为两指定同余槽，并有真算术代表；原裂M极点的联合评价满 $(P^{-1}\mathbf Z/\mathbf Z)^2$，惰M满一条线，其余处为零。同一局部扭存在无穷多全局平方类，通常Selmer定位分别满或零。对全部非退化原参数与任意 $j=0$ 靶，函数域上的水平 $\Sha[\ell^\infty]=0$ 对每个 $\ell>37$ 无条件成立，由一个明确的M值二次闭点同时检测；几何不变量及曲面算术Brauer类仍可非零。固定rank18晶格的全素一致界未付。

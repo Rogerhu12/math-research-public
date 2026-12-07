@@ -392,3 +392,10 @@ Astra-serre-272e3495-20261206：root完整核15,929字符fba8e2e/7d3f23d7，直�
 2026-12-07 20:36:41 UTC，root恢复后以新partialclone原生actual pull --rebase成功，公库已读HEADe3ed1aa0527758cf71e4fb7b7a3f104a9d988d75；20:36:57私库actual pull --rebase成功，已读HEADf393484b80524a6c3b1a569efaea344a337c2736。根/题/私根README仍为b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810 / f91824ac60d4bc6180e9920d249caacfde83f714，差异为空。私QUEUE仍blob28f4f7454f964cbe717eb592ed14087d037cec21且本课题进行中（Astra-serre-272e3495-20261206 / 2026-12-07）。两个实际pull完整stdout均根全读，下一双库actualpull≤21:25 UTC。mutation error/nonff立即pull --rebase，不重放失败树。
 
 2026-12-07 20:40:08 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADa2d168044c369ed0c44bbe5cd6cbdbe7b0bc8933；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+
+## 2026-12-07 UTC — R1931本原主系列全轨与原spin能量
+
+**R1931应用补充：本原主系列全轨与原spin能量**：[完整证明](results/R1931-primitive-principal-series-and-the-original-spin-energy.md)。任真极点，在 \(p/2^{2s}>5s(\sqrt p+1)\)、\(s=2^{\omega((p-1)/2)}\) 时，每个本原偶PS系统承载原三核 \(T\)。同阶球型spin反向行有 \(pE_k\ll(s\sqrt p+s^2)L_k^2\)，无穷邻点的单点质量及 \(p\mid k\) 的精确Jacobi恒等式均包含。一般阶条件 \(p/2^{T_d}>5T_d(\sqrt p+1)\) 给整轨；密度一p上PS中除 \(o(p^2)\) 外同时满足各实际2/3/4/8核的原条件及相应秩增长。未证明原反向行非零，也未消稀疏孤立大p。
+根全文审c460bdd4/180e2a2a的20,318字符，实际pole只用q≥2p−1；逐核2s线性根、primitive差分算子、同一MW出现的Galois整轨、两真实邻变量、无穷点质量、Ramanujan均方和k=0 Jacobi非零。一般阶与density-one仅计PS，所有原image/parity前提保留。密度输入直接核Bloom原刊Lemma1.4/§2.2（DOI10.1017/prm.2024.42）及其二阶矩到正常阶推导；Halberstam扫描入口未取得，不冒称读到。H/open重写前逐字存档，根继续所有原任务。
+R35已成功5725775a00a8e85869e1c81d57b4969cf4b661e0，正文a2d168044c369ed0c44bbe5cd6cbdbe7b0bc8933、blobc2bd16f9b61c18161bed5bbc0296f20e0c073811；其原生提交前20:40:08实际pull及README无变已根完整读。

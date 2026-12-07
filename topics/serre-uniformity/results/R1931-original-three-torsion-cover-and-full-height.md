@@ -285,3 +285,8 @@ The actual saturated two- and four-kernel theorem gives the first two strict inc
 ## Further reverse test at prime level, including the ramified original spin
 
 The complete [prime-level reverse-test supplement](R1931-prime-level-reverse-test-for-the-original-spin.md) constructs, for every actual order d>4 and both parities, a holomorphic weight-two form with primitive level-p nebentypus. Its component at the true twist of a specified level-p² principal-series g is nonzero exactly when the original scalar-times-octahedral central product is nonzero. This includes spin representations ramified at p, with an explicit one-shell Kirillov test there and a common tame tensor independent of all unit Satake parameters. The proof fixes the original T, δ and ε throughout. It makes no assertion that the global form is nonzero and imposes no false conductor bound. Earlier cube-D8 and noncube-S4 results in this mother proof remain unchanged.
+
+
+## 本原主系列全轨与同阶spin能量
+
+**R1931应用补充：本原主系列全轨与原spin能量**：[完整证明](R1931-primitive-principal-series-and-the-original-spin-energy.md)。任真极点，在 \(p/2^{2s}>5s(\sqrt p+1)\)、\(s=2^{\omega((p-1)/2)}\) 时，每个本原偶PS系统承载原三核 \(T\)。同阶球型spin反向行有 \(pE_k\ll(s\sqrt p+s^2)L_k^2\)，无穷邻点的单点质量及 \(p\mid k\) 的精确Jacobi恒等式均包含。一般阶条件 \(p/2^{T_d}>5T_d(\sqrt p+1)\) 给整轨；密度一p上PS中除 \(o(p^2)\) 外同时满足各实际2/3/4/8核的原条件及相应秩增长。未证明原反向行非零，也未消稀疏孤立大p。
