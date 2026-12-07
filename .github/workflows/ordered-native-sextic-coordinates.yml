@@ -1,0 +1,36 @@
+name: Ordered native sextic coordinates
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_ordered_native_sextic_coordinates.gp'
+      - '.github/workflows/ordered-native-sextic-coordinates.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/check_ordered_native_sextic_coordinates.gp
+          sparse-checkout-cone-mode: false
+      - name: Install PARI/GP
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends pari-gp
+      - name: Verify the genuine 37-isogeny and its marked real embedding
+        env:
+          CERTIFICATE: topics/rank2-sha-infinitely-many-p/scripts/check_ordered_native_sextic_coordinates.gp
+        run: |
+          set -euo pipefail
+          gp --version
+          sha256sum "$CERTIFICATE"
+          gp -fq -s 512000000 < "$CERTIFICATE" | tee "$RUNNER_TEMP/ordered-sextic.txt"
+          grep -Fx "ORDERED REAL LINE CERTIFIED" "$RUNNER_TEMP/ordered-sextic.txt"
+          sha256sum "$RUNNER_TEMP/ordered-sextic.txt"
