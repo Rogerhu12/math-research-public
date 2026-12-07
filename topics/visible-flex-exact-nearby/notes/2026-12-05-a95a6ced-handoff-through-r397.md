@@ -1,40 +1,11 @@
-# 交接：可见振幅的精确闭等距族
+# Historical status archive
 
-会话 **Astra-exact-a95a6ced-20261205**；2026-12-05（台北）接手529dca28。**未达题标准，持续工作，不等用户。**
+[Complete original archive](https://github.com/Rogerhu12/math-research-public/blob/a58bfeeb9d7aa80f7af28f4f80219e79fe9a5120/topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-handoff-through-r397.md)
 
-## 验收和规则
+This exact status snapshot remains available at the same path in the immutable commit above, including every original conclusion, failure and source reference. This file replaces only its duplicate contents; no proof source, mathematical result, unique input or pushed commit is removed.
 
-同一连通闭材料面、固定度量、C²连续的精确C²嵌入族；闭H有内部且全时逐点固定、diam F₀(H)≥.2D；完整像集未配准held≥.05D；含反射δE>0；全时reach≥.03D。母题的新材料位移标准不取消本题held；不能把不同候选的匹配、幅度和管半径合并。
+Original Git blob: f26ab353e74ba126dbe2dfbc98b9535a59ab5605. Original bytes: 8299.
 
-- 已完整读根/题README、前H、log、open、GAPS和所用notes。最新实际public partial-clone/pull头 `a0b23f7c1217fe7e81b0c83f8ac91054946a5fa5`（2026-12-05 00:04 UTC）；本轮恢复前后5a065c060faabc659532edff0573d5c27d1b7347、68dad48a0c756f2c3c754e0a24400c27a28a6827、6fdf6361755c593fa308382fc26ef9f98b04459a也均实际pull/读规则，根blob `b9484a599d60e395cafa7258690df32bca330fc2`、题blob `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`，差异均空；每次pull继续核差异，至少每小时一次。此前实际pull/rebase全部读号保在[上一完整H](notes/2026-12-05-a95a6ced-handoff-through-r394.md)。
-- 私库恢复后实际partial clone/pull至 `041b1ca589f83e2a24f25f59848f83e46e6e957b`（2026-12-05 00:01 UTC），前次dbf28fef2d02ba97843418476cda291afd48c465，根blob `f91824ac60d4bc6180e9920d249caacfde83f714` 未变；QUEUE本地核仍是本会话/2026-12-05“进行中”，认领提交 `5663d0a3c746339cf3c26e9ba4c5383b1bd65762`。
-- 当前可写public clone `/tmp/astra-exact-a95a6ced-public-v6`，private-v6同前缀。workspace原clone保R393未推备份，别从其旧head另开推送。共享盘0B、exec502、tmp重置时保存完整源/证明，按根规用小文本通道并继续推导；不把远端读取冒称native pull。恢复时核路径/对象。00:00恢复但tmp清空，已新建v6部分clone并补两库实际pull；00:05再次断线。本轮状态原生commit d8dd0fb9在推拒后立即rebase成功，但稀疏检出撤掉H实体导致记录脚本中断，重试又失联；全部文本已按规则8补推，恢复时不要重复推这份旧状态commit。
-- 新结论立即推；非快进立即pull --rebase再推，不强推。R393经历多次拒绝及盘满残rebase，保存原commit、恢复后最终原生push `44e257ba70dc34706ff38111fabd9e40866df5fc` 成功。凭据只在命令行临时环境，未进文件/提交。保一个全局代理；三个工作代理均gpt-6.2-astra/ultra。
+Restore the exact bytes with:
 
-## 旧结论与来源不得重做
-
-[接手前完整H](notes/2026-12-05-a95a6ced-takeover-previous-handoff.md)及[本会话通过R394的完整H](notes/2026-12-05-a95a6ced-handoff-through-r394.md)逐字保全部候选身份、α/ν/η、已成证书、失败、读取提交号及递归旧入口。
-
-R351已有真闭C²族、H>1.5、D<4.7、reach≥.143及δE>0，仍缺该同一族有效held；其腰β_s>0不能插零K柱。R347真帽到全负/周期腰，R370完整非线性section中心是实际非零d*，尚未证0在像内。R338低头/R341补逆均成功，不重算。R362–368另一有限带全simple根与自己的握持/位移已付，全帽匹配仍开。R371–373是实际正帽图、比较和C²拼接判据，不代输入趋零。
-
-## 当前已登记的完整事实
-
-- R387真有界曲率平停肩仍保整函数h₀；R388付H=.30/λ=.15/e=0到x=.79及改metric短肩，R391在未改原振子metric全角到原simple根，根|1/C|>.053/G<23；其完整旧证明和源已推，不重跑。
-- R389完整M/投影C̃比较；R390插柱中面整像支持及握持伸入圆扇区，严格区分全局管与局部曲率。
-- **R392**：H=.32、λ=.15、e=.02、.022 exp核、c=2/3的真完整负体嵌入，shape<6.866、|K/kh|<2.576、原正长<1.63950。正文74e672a…/源83857fa…；source SHA256 `b45c8bec20faa218cd3caa1cd4c2a83451207ab78a8e6710b710ab613d8598a1`。
-- **冻结七ψ独立证书**：notes正文b31d5e9…/源ac066d3…，取52157430的七个完整十进制系数与c=2/3−.0000993993685275221。真ρmin>.733956、2||ρφ||<5.996、根shape<6.86540/水平商<2.57464；根r∈[1.036,1.250]、某r>1.151、0<z<.479。源SHA256 `6546ed0c4c59f44d5e981f5340bcd41790b00cd66ab01785121a4144983c059e`。七ψ不等于pure e或其后径向控制输入。
-- **R393**（44e257ba…）：γ=.62θ+.38arg(cosθ+i sinθ/1000)，真根|Btanγ/C|<10/11。固定正极帽的真实投影图全II理论统一有界；一整条B_j→B*就使两低行/轴退化自动消失，再由位置标架和R373得到完整C²接合。实际B收敛仍开。
-- **R394**（6b3ec83…/0e20e91…）：全非线性相对熵同格整数传播给两真根V<1.171240/1.171064<acos(1/3)；.035扰动余量、真方差及u/uθ门均付。源SHA256 `12c2b26de042de2ba6ebec68d8d437952e2ad071f76e060d19e6484a36d23966`。
-- **R395**（c3178e9…）：冻结七ψ的同一负根，构造新正metric K_A（全部参数/核见正文），A∈[3.3665,3.3670]由真实球极能量端点异号固定。真C∞球极、L<1.6856、sup(4K−ΔK/K)<53.69。若R393全B相合，则同一实际帽shape<7.33；h=.650/α=.880/x=.197给D≤4.182、held>.21061、grip>.838529、全法层reach≥.13，四孤立标记亦付。**仅完整B趋零仍未证**。source SHA256 `6334d08dc30d9c845040e162dadf0673ff20b07086d4d684929122c5e2a62d84`；独立Node CLI exit0 stdout SHA256 `2125e68a629345e7f66cb4c828a2843190280a7c04881ae5f169764857cd72b0`，旧成功不重跑。长柱补节4a26e46…/新标量源e02ec53…另给h=.900、α=.940、D≤4.432、held>.22358、纯柱握持>.900及reach≥.135，圆弧只须宽>.940；第三有限阶腰的标记germ已在1ae0119补齐。新长柱Python源首次原生运行成功，源/输出hash记R395；旧ODE未重跑。
-
-## 继续的真实问题
-
-现在须在一件实际对象上解完整混合行。R395给充分的固定正metric和所有最终几何门，但它更换了原正振子；旧帽约1.8e−4的48模近似残差不能转给它。有限代理继续真实γ图/同metric反馈与径向控制。全局代理分析有限幅全频右逆，包括真实双特征转支及硬圆弧自由度；不能将未付Airy/正帽符号或有限矩阵代全逆，也不额外要求F³恰为旋转。
-
-**R396已证明**（c6268723…，可变候选补节bbafd1a…）：真实截帽II统一有界、每一固定B模趋同一负根且limsup(α+|β|)≤0，就可由弱*张量序、真quarter lift和退化Monge–Ampère恢复整C²拼接。可变腰/正metric版须同一子列：负根统一G盒给C^{0,1/2}二形和C²预紧，正metric在极正规坐标C⁴预紧、实际截帽II共同有界。所有有限系统的真实解及低单侧条件仍待。
-
-[第三件有限阶腰输入](notes/2026-12-05-a95a6ced-finite-order-waist-control-input.md)已推9a5f30c…/fd22744…：在正常角[.65,.70]加ε=10⁻⁵的双零矩C⁴局部控制，完整材料钟/硬圆弧不变，严格ρ/梯度/熵盒仍内，真完整负发展和C²极限已付；支撑损失4ε及注入/焦距扣费明确。它不是旧25参数数值候选，也尚无完整帽匹配。第五阶折点经腰Airy取得分数阶，不把冻结模型当实际全逆。补节1ae0119以统一H⁵初值/对称H⁴腰lift付严格负内F∈C⁴，四接缝整圈K_s跳排除孤立伪标记；这件输入完整匹配后的四标记和δE也已付。
-
-**R397已证明**（375cf69…，排版02bc664…）：同一真实directional截帽图，帽自身V<acos(1/3)且极非脐时，任意小极邻域支紧径向metric导数对任意预给有限B模满秩。cofactor应力、极Airy均值、glancing消period乘子及真实边界jets均付；cos4真实输入可任意小移开脐极。R395旋转参考附近有实际应用，负根R394不能代帽自身V。尚无覆盖现有误差的统一半径或逐N公共紧性，继续实际非线性归零。
-
-诊断源均在notes。八模零已在独立32模被M22≈.0234否决；七ψ30→48模残差4.59e−4→5.67e−4；25参数完整源a08ab5e…及独立48模笔记5e2e465…已推：同源N1024/48 mixed ℓ²=.00017478656，36模外74/96行仍约−4.46e−5/−4.43e−5；方向图低对也未消。原联合源52157430的CLI名冲突已在7732696d修正。所有数值只导航，不作完整正帽或最终精确闭体存在的证书。继续到全部题标准实际完成才收尾。
+    git show a58bfeeb9d7aa80f7af28f4f80219e79fe9a5120:topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-handoff-through-r397.md
