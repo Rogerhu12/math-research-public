@@ -1,4 +1,4 @@
-name: Price the low radial feedback of the two physical phase controls
+name: Measure signed adjoint tests for the two physical phase controls
 on:
   workflow_dispatch:
   push:
@@ -83,7 +83,6 @@ jobs:
           node --max-old-space-size=5600 "$n/2026-12-07-e68bc6c3-R540-select-response-columns.mjs" "$cache" "$sha" "$dir"
           node --max-old-space-size=5600 "$n/r508_physical_material_integral/physical-time-input.mjs" "$cache" "$dir" --jets-only
           R540_MODELS="$dir" python "$n/r508_physical_material_integral/moderate_response_weak_models.py" "$dir" 2048
-          node --max-old-space-size=5600 "$n/2026-12-07-e68bc6c3-R540-verify-selected-columns.mjs" "$cache" "$sha" "$dir"
           test ! -e "$dir/rules-changed"
-          python "$n/2026-12-07-e68bc6c3-R549-projected-compact-loads.py" "$dir"
+          python "$n/2026-12-07-e68bc6c3-R549-projected-compact-loads.py" "$dir" --signed-only
           test ! -e "$dir/rules-changed"

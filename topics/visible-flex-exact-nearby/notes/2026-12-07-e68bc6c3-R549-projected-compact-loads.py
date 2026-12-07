@@ -24,7 +24,12 @@ tiny=1.e-248
 def integrated(p,h):
     c,e=b.average(p)
     e=np.broadcast_to(e,c.shape)
-    return c*h[:,None,None],(e+eps*(abs(c)+e))*h[:,None,None]+tiny
+    if c.shape[0]!=len(h):raise ValueError('mismatched meridional panels')
+    width=h.reshape((len(h),)+(1,)*(c.ndim-1))
+    value=c*width
+    error=(e+eps*(abs(c)+e))*width+tiny
+    if value.shape!=c.shape or error.shape!=c.shape:raise ValueError('integration changed tensor rank')
+    return value,error
 
 def exact_material_pair(grid,first,second):
     from fractions import Fraction
@@ -148,4 +153,45 @@ def run(path):
     out={'m':3,'raw':head['cache'],'state':head['state'],'time':head['clock'],'frameSame':match,'leftHash':hc,'rightHash':hr,'ritz':{a:actual[a] for a in ['sig','physicalBulkUpper','twoPrincipalEndpointResidualUpper','additionalTruePolarUpper','zeroNodalDerivativeDualUpper','completeZeroNodalParameterSourceUpper','nominalScalarRows','scalarRowsError','gramDeviation']},'rows':out}
     (path/'moderate-nodal-source.json').write_text(json.dumps(out,indent=2)+'\n')
     print('COMPLETE_M3_COMPACT_NODAL_SOURCE '+json.dumps(out,separators=(',',':')),flush=True)
-if __name__=='__main__':run(Path(sys.argv[1]))
+def signed_only(path):
+    head=json.loads((path/'directional-head.json').read_text())
+    grid=np.asarray(head['grid'])
+    rc=np.memmap(path/'directional-head.bin',mode='r',dtype='<f8',shape=(len(grid)-1,3,9,15))
+    actual=old.direction_receipt(head,rc,3,path)
+    wanted=json.loads((here/'2026-12-07-e68bc6c3-R487-specific-material-newton-receipt.json').read_text())['newFrames'][0]
+    if (actual['leftCoefficientHash'],actual['rightCoefficientHash'])!=(wanted['leftHash'],wanted['rightHash']):
+        raise ValueError('new left/right fields do not match the certified frames')
+    adj=np.load(path/'selected-m3.npz')['left'][:-2,0].reshape(len(grid),4,1)
+    s,s2=b.slopes(adj,grid,head['anchor'])
+    source=np.load(path/'moderate-certified-load.npz')
+    se=source['edges']
+    union=np.unique(np.r_[se,grid[(grid>se[0])&(grid<se[-1])]])
+    left,right=union[:-1],union[1:]
+    i=np.searchsorted(grid,left,side='right')-1
+    k=np.searchsorted(se,left,side='right')-1
+    if np.any(right>grid[i+1]) or np.any(right>se[k+1]):raise ValueError('crossed interval')
+    out=[]
+    for col in range(2):
+        centers=[];errors=[]
+        for lo in range(0,len(left),64):
+            ix=slice(lo,min(len(left),lo+64));ii=i[ix];kk=k[ix]
+            t=b.coordinates(left[ix],right[ix],grid[ii],grid[ii+1],True)
+            u=b.extend(b.coordinates(left[ix],right[ix],se[kk],se[kk+1],False))
+            z,zp=b.hfield(adj,s,s2,grid,ii,t)[:2]
+            def model(beta):
+                d=source['m3'][kk,col,beta]
+                return b.compose([b.plain(d[:,:,r,None]) for r in range(2)],u,d[:,:,2,None])
+            q=b.plus(b.inner(zp,model(0)),b.inner(z,model(1)))
+            h=right[ix]-left[ix]
+            central,radius=integrated(q,h)
+            if central.shape!=(len(ii),1) or radius.shape!=central.shape:raise ValueError('scalar weak test')
+            centers.extend(central[:,0]);errors.extend(radius[:,0])
+        mid=math.fsum(centers)
+        rad=math.fsum(errors)+eps*(sum(abs(vv) for vv in centers)+abs(mid))+tiny
+        out.append(dict(column=col+1,mid=mid,radius=(1+1.e-10)*rad+tiny,panels=len(centers)))
+    result=dict(state=head['state'],clock=head['clock'],cache=head['cache'],left=actual['leftCoefficientHash'],right=actual['rightCoefficientHash'],rows=out)
+    print('SIGNED_TWO_COMPACT_SOURCE_TESTS '+json.dumps(result,separators=(',',':')),flush=True)
+
+if __name__=='__main__':
+    if '--signed-only' in sys.argv:signed_only(Path(sys.argv[1]))
+    else:run(Path(sys.argv[1]))
