@@ -119,3 +119,7 @@ R97原作业146379182217（47601112973、attempt46）计算及归档成功，发
 ### 第321批：保留原材料模型的数值类型
 
 319的80°纯读停于材料梯度身份校验，[错误原件](results/runs/47743812913/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/output/failure_H080_fixed_free_80_read.json)为79字节，SHA `65908b8df80d00668817dd02227d76d66d43a636b0a1fceac13fb8838939b9c5`。原指针的指垫数以256.0、1.0存储，登记副本为256、1；数值相等而重编码的JSON哈希不同。321从两个官方档各自的原指针模型计算身份，仍核每一实际场和梯度，并绑定已受[313原件](results/runs/47730851445/extension-1-read-H060-H080-fixed-free-and-H040-soft-synchronous-actual-windows/output/H080_fixed_free/actual_held_window.json)的材料owner `1dc7950abe962b35f1a9372f0fa89c58e0970e03bc3f2dcc97b16a75e39286a4`。该原件12120字节，SHA `c4b40df532e6a0f82e16d1fd45ebd318af5918de0854bfcbcba096056a56d7e9`。不新增80°求解。
+
+### 第322批：0.8 mm软指自由270°原场及实际停点
+
+305原作业146289076996的计算于03:48:45 UTC停止，03:48:47归档成功、03:48:50发布失败。本批只读618522字节官方档16027996025，SHA `ee8de1b73dad168d7e213ac5c80d4e2a1f86d704283e1697f2b66d7a78f20ca0`。入场的五候选3744/4436块单列；末场、每组实际完成块、原停止类型及驻定门均从本次档读取，不把入场游标写成实际终点。[固定回读作业](parameters/read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d_job.json)不新增积分或平衡求解。

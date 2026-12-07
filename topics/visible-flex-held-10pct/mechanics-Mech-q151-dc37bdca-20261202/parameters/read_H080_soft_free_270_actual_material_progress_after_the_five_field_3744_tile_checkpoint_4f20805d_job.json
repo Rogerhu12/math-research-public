@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free270-actual-material-progress-after-the-five-field-trial",
+  "script": "read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d.json",
+    "--plan-sha256",
+    "d1e96ac53649e5e0888c2f3cdbfe49d45bdb3343175f8a4c4467b4787386da9d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

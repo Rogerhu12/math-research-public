@@ -1,19 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "321: read the original H080 fixed/free 80-degree control using the material owner computed from each archived native model, preserving original JSON number types.",
+  "purpose": "322: read the original H080 soft/free 270-degree termination, current field and all retained material cursors after the five-field source continuation.",
   "jobs": [
     {
-      "name": "read-H080-fixed-free-80-and-its-75-degree-predecessor",
-      "script": "read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.py",
+      "name": "read-H080-soft-free270-actual-material-progress-after-the-five-field-trial",
+      "script": "read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d.py",
       "args": [
-        "--out",
-        "{out}",
+        "--plan",
+        "{task}/parameters/read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d.json",
+        "--plan-sha256",
+        "d1e96ac53649e5e0888c2f3cdbfe49d45bdb3343175f8a4c4467b4787386da9d",
         "--grid-dir",
         "{grid}",
-        "--plan",
-        "{task}/parameters/read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.json",
-        "--plan-sha256",
-        "58e0a30ae41350c02d58fa8d8a0743d10e086cbf60cc4b6af61a2c70a541a8d9"
+        "--out",
+        "{out}"
       ]
     }
   ]
