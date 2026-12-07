@@ -1,0 +1,41 @@
+name: Evaluate the entire changing closed capsule with genuine global geometry and conserved area and pole distance
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-the-complete-varying-radius-capsule-with-constant-area-and-true-pole-distance.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Evaluate the actual complete material surface and interval-check the physical parameters
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py)" = "6b5205f091c44054eca359cf56870489ea3d6626"
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          python topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-changing-closed-capsule-equal-area-equal-intrinsic-pole-distance
+          path: result/*
+          retention-days: 14
