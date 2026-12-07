@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2094：原正分子四次尺度、首二进脱层及全异常深度乘积**：[R2094](results/R2094-positive-numerator-support-and-the-first-escaping-dyadic-stratum.md)。真二号k、D=|disc k|、U只计正三活动q≥5。K≠k且D≤Π_K^η时有效U≳Π_K^{4−ε}，任意分母不计入U。K=k的实际首脱层m∈{2,3,4}给真满S₄，DU≤Π_k^η时相应极点层V_(m−1)≳Π_k^{4−ε}；全部K联合亦有DU≤P_all^η⇒V16≳P_all^{4−ε}。无小前提时P_≠k≲(6DU)^C、P_all≲(6BUV16)^C均有效，V16仅保非16倍极点。小DU、变化大支撑与孤立p未全排；不得把必要增长界记成绝对完成。
+
 - **R2093：原p平二挠角的双反演近线性窗**：[R2093](results/R2093-two-physical-fourier-inversions-for-the-original-unramified-two-division-character.md)。K=k₂、真S₃二挠角θp=1，2惰且θ₂平或θ₂与λ₂三惯同非平，则全部有理J有√D f₂>p^{1−ε}。换用B₂∞及p处真PS，固定κ|C[12]，大α全Galois轨逐κ好，同一q两反演和≤24点不确定性迫整，再原R1837消费完整裸f₂。指定相消相对a仅得√D a近p整性，不能代裸f₂。二处分歧裸窗旧已含；二分裂或θ₂野而λ₂无三余型仍留。
 
 - **R2092：同一原尖的全部PS近线性窗与三处无限制的正向积**：[R2092](results/R2092-simultaneous-physical-characters-and-the-original-eisenstein-conductor-directions.md)。K=M的原三平分划/两低标适配/真二sign各PS源，真实去3p导子f一律全有理>p^{1−ε}；保留各原小处前提。固定κ|C[6]不改导子，大阶α全Galois轨迫每κ好，同一极点两次Fourier及十二支持不确定性迫整。和μ6/μ12 Weyl相关SC源接合后，3∤vpJ时同一Q_poleQ_forward>p^{1−ε}，无二三条件，反向及B可任大。p11mod24、v₂J8、平方分母的Q_residue窗也提升近p；同一v₂8平方分母且p三活动时两向给P_pole²A_num^(p)>p^{2−ε}，整数A>p^{3−ε}；大导子仍留。
