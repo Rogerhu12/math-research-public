@@ -1,0 +1,58 @@
+name: Release the spherical boundary through one complete isometric cylindrical sector
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-real-parabolic-release-of-the-complete-spherical-cap-on-the-rising-saddle.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ['analytic','old-rim','sector0','sector1','sector2','sector3','sector4','sector5','sector6','sector7','0','0.25','0.5','0.75','1']
+    steps:
+      - name: Restore the fixed scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/93a7fc1aa05c4f58f30d01d183ab6d07aadba32c --jq .content | base64 -d > base.py
+          test "$(git hash-object base.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
+          gh api repos/${{ github.repository }}/git/blobs/c6520751b5d2260bd7bdaaf90bc696c10420717e --jq .content | base64 -d > deep.py
+          test "$(git hash-object deep.py)" = "c6520751b5d2260bd7bdaaf90bc696c10420717e"
+          gh api repos/${{ github.repository }}/git/blobs/342c7dcb84d7ef3ae5165f31459074a95580b35f --jq .content | base64 -d > chart.py
+          test "$(git hash-object chart.py)" = "342c7dcb84d7ef3ae5165f31459074a95580b35f"
+          gh api repos/${{ github.repository }}/git/blobs/18ffc3ab36c3b593c339da718ac9f2b4efc0d71b --jq .content | base64 -d > latitude.py
+          test "$(git hash-object latitude.py)" = "18ffc3ab36c3b593c339da718ac9f2b4efc0d71b"
+          gh api repos/${{ github.repository }}/git/blobs/7291e52a33a36b49dffa609719a72efba8de50b9 --jq .content | base64 -d > face.py
+          test "$(git hash-object face.py)" = "7291e52a33a36b49dffa609719a72efba8de50b9"
+      - name: Recover the previous directed mixed barriers
+        if: matrix.mode == 'old-rim'
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47884799845
+          artifact-ids: 16089930212,16089755393,16089586305,16089241123,16088902051,16088793986,16088712174,16087429636
+          path: input
+      - name: Recover the original five complete surfaces
+        if: contains(fromJSON('["0","0.25","0.5","0.75","1"]'), matrix.mode)
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47884799845
+          artifact-ids: ${{ fromJSON('{"0":"16088567877","1":"16089775181","0.5":"16088906981","0.25":"16087854009","0.75":"16087788572"}')[matrix.mode] }}
+          path: input
+      - name: Install numerical dependencies
+        run: python -m pip install numpy scipy python-flint
+      - name: Construct the complete fixed cap and price its physical moving boundary
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python face.py '${{ matrix.mode }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: curved-cylindrical-release-of-the-whole-upper-cap-${{ matrix.mode }}
+          path: parabolic/
