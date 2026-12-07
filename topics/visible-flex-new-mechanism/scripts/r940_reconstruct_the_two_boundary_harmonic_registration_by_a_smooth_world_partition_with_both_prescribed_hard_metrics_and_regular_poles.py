@@ -103,12 +103,22 @@ def fit_cloud(radius):
     V=np.cross(ncenter,U);frame=np.stack([U,V],axis=1)/radius
     fits=[];cn=0.
     for i,ids in enumerate(neigh):
-        ids=np.asarray(ids);z=sample[ids]-centers[i]
-        t=1-dot(z,z)/(1.25*radius)**2
+        ids=np.asarray(ids);fit_radius=1.25*radius
+        if len(ids)<48:
+            dist,ids=tree.query(centers[i],k=64)
+            fit_radius=max(fit_radius,1.12*float(dist[-1]))
+        z=sample[ids]-centers[i]
+        t=1-dot(z,z)/fit_radius**2
         wt=np.sqrt(weight[ids])*t*t
         A=wt[:,None]*design(z@frame[i].T)
         coef,_,rank,sing=np.linalg.lstsq(A,wt[:,None]*qsample[ids],rcond=1.e-11)
-        if rank!=6:raise ValueError(("insufficient ambient patch",i,len(ids),rank))
+        if rank!=6:
+            # Across sparsely sampled smooth sectors the nearest pixels may occupy one grid line.
+            # A small quadratic ridge amounts to a local affine fit in those unresolved directions.
+            ridge=1.e-6*np.sqrt((wt*wt).sum())*np.eye(6)
+            aug=np.r_[A,ridge];rhs=np.r_[wt[:,None]*qsample[ids],np.zeros((6,3))]
+            coef,_,rank,sing=np.linalg.lstsq(aug,rhs,rcond=1.e-13)
+            if rank!=6:raise ValueError(("empty local chart",i))
         cn=max(cn,sing[0]/sing[-1]);fits.append(coef)
     coef=np.asarray(fits);lin=np.einsum("nia,nik->nak",frame,coef[:,1:3])
     H=np.einsum("nia,nijc,njb->nabc",frame,coef[:,[3,4,4,5]].reshape(-1,2,2,3),frame)
