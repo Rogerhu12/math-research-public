@@ -8,8 +8,14 @@
 - [原有限Fourier及超几何取系数](notes/2026-12-07-fourier-multipliers-on-the-complement-of-the-six-original-cones.md)：保住两真实log矩，固定Fermat项严格消去；独立校准与原判据一致。
 - [degree-p同源与native Cartier](notes/2026-12-07-the-degree-p-isogeny-and-cartier-polynomial-of-the-original-generic-integral.md)：原I_gen落E17上六维exact primitive的最高项，系数仍随p。
 - [全48个17扭点的Mellin读数与非零log供体](notes/2026-12-07-a-nonzero-logarithm-trace-on-all-48-level-17-torsion-orbits.md)：完整全深公式与逐p非零供体已付，原比较未付且两直接归一被排。
-- [固定辅助CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)：保原两运动因子、共同tame层gcd3、同射线distinguished；解析同阶未给横向非零。
+- [固定辅助CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)：保原两运动因子、共同tame层gcd3、同射线distinguished；实际指定类非零与整个通常Sha主部有限等价，横向非零仍缺。
 - [非CM rank2与单tame二次系数](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)：固定曲线双下降、已发表Ota门及无穷合格q已付，原二阶余数非零未证。
+
+- [原17度type零空间与真core](notes/2026-12-07-the-degree-seventeen-core-cubic-spectrum-and-original-type-zero-descent.md)：原U0V0=S、degree17/34共同core及13处三有限角；保真实混合边界。
+- [全部étale标记的first-divided Cartier](notes/2026-12-07-the-first-divided-cartier-transfer-and-its-actual-etale-torsion-marks.md)：真分次导数给固定平移与具名第三类微分；非标记项最高系数严格零。
+- [实际最高项与两固定zeta组](notes/2026-12-07-the-actual-weighted-top-from-etale-division-points-and-two-fixed-zeta-triples.md)：共同有限部分和极项逐对相消，原I_gen模p为真实p挠点的加权代数log和；未证全和非零。
+- [17度raising与五个挠点核](notes/2026-12-07-degree-seventeen-raising-and-five-torsion-measures.md)：真负权质量及斜率非零，原导数仍含加法卷积。
+- [椭圆单位的互逆17有限角](notes/2026-12-07-an-elliptic-unit-multiplier-between-reciprocal-degree-seventeen-lines.md)：三实际配对均可逆，完整双程中心说明有限比较还不供普通权斜率。
 
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 

@@ -37,9 +37,13 @@ $$
 $$
 所有有限极点已经消除。这是**随p变化**的原向量；不能据有限维性直接声称固定兼容系统或非零。
 
+[17度type零分解](notes/2026-12-07-the-degree-seventeen-core-cubic-spectrum-and-original-type-zero-descent.md)给原U0V0=S及真实core标量、三个13有限角；[first-divided transfer](notes/2026-12-07-the-first-divided-cartier-transfer-and-its-actual-etale-torsion-marks.md)付全部étale标记。[实际加权最高项](notes/2026-12-07-the-actual-weighted-top-from-etale-division-points-and-two-fixed-zeta-triples.md)进一步消去共同第三类常数与极项，把I_gen写成两组固定CM zeta函数在真实E[barπ]点的加权代数对数和。该等式仍只模p；全和的非零未付。
+
+[五挠点raising](notes/2026-12-07-degree-seventeen-raising-and-five-torsion-measures.md)及[椭圆单位互逆角比较](notes/2026-12-07-an-elliptic-unit-multiplier-between-reciprocal-degree-seventeen-lines.md)付两个真核的全深负权斜率和17处全部有限配对。正确双程却把U0的零质量改成非零，固定归一只能回恒等；原混合加法卷积仍待算。
+
 [全部48个17扭点](notes/2026-12-07-a-nonzero-logarithm-trace-on-all-48-level-17-torsion-orbits.md)同时读这个最高系数与整个原Mellin函数：$84G'_S=\sum_T\beta_T L'_T(0)$，$\beta_T=X_T^{42}/D'_{17}(X_T)$。每个真实质量 $L_T(0)=-84(1-1/\bar\pi)g(X_T)$ 非零。原 $g(X_T)$ 的48个对数逐p对代数数线性独立，非零对数供体已付；**与实际对数斜率的比较未付**。同一个p=13873已否定两种直接归一相等。须给真实全深算术比较，或直接证明原最高系数在无穷p非零。
 
-**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶。真正目标仍是指定原导数或该实际类的无穷p非零，辅助中心值不供给它。
+**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶；补入实际Hsieh-vector类kappa非零 iff 通常Selmer维数2 iff 整个Sha主部有限的完整专门化证明。仍须在无穷p上证明该实际类非零；不把类非零反推原G的一阶导数非零。
 
 **另一条固定非CM曲线。** [双2同源下降和Ota门](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)对 $E:y^2=x^3+5x^2-12x$ 手证秩恰二。Baker–Harman给无穷q有 $p=P^+(q-1)>q^{0.677}$；所有充分大者自动满足已发表Ota2018的局部条件，允许普通和超奇异p。剩余明确充分命题是：其中无穷q有
 $$
@@ -59,8 +63,8 @@ R1215–R1221、全部新笔记和两组公开脚本均已独立推送，具体�
 
 ## 同步与执行环境
 
-公开读取点 22314085f0367be93e36f21e0803386353a1bd10；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。本轮多次核对均未新增规则；题README只由本会话更新过状态，完成标准不变。私根blob f91824ac60d4bc6180e9920d249caacfde83f714也未变；QUEUE当前仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
+真实部分克隆/pull：公开[run47718100990](https://github.com/Rogerhu12/math-research-public/actions/runs/47718100990)/job146299065688于2026-12-06 23:45:37 UTC成功。运行匿名 `git clone --filter=blob:none --sparse --depth=1 --single-branch --branch main`、仅检出本题、fetch已读点22314085f0367be93e36f21e0803386353a1bd10，再 `git pull --ff-only origin main`；实际HEAD为520282d0edaa68bcff8e10322d751d7071e94757。两README的git diff为空，工作树干净；.git为63MB、本题76MB。下次实际pull不晚于2026-12-07 00:45 UTC，可更新notes/source-sync-request.json触发同一workflow。
 
-**本轮未成功执行部分克隆或实际git pull。** 所选终端环境持续unavailable，最近重试为2026-12-06 22:55 UTC；一直使用根规则8/17允许的小文本API及可用的JS/公开Actions继续。API于21:14–21:30、22:15–22:30、23:17–23:30 UTC三度限流，统一退避后恢复并补交。每次提交使用最新main tree及expected-sha非强推；竞态失败后重读、合并、重建直到成功。恢复终端后仍应部分克隆/pull，再只读根与题README差异。前会话历史实际pull回执仅见旧交接，不冒充本次git操作。
+最新API读点4d949cbfb9f8ea92e7161f175a5f9a68932cbfd7；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb，未新增规则。私根blob f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
 
-远端git同步已配置专用公开Actions，实际部分克隆/pull及两README差异回执待取；本地终端状态不变。
+本地终端最近于2026-12-07 00:00 UTC重试仍unavailable，远端git成功不表示本地恢复。API曾在21:14–21:30、22:15–22:30、23:17–23:30 UTC限流，退避后补交。小文本提交以最新main tree和expected-sha非强推；竞态失败后重读、合并、重建到成功。专用同步workflow只读且无令牌落盘，继续用可用JS/公开Actions推进研究。

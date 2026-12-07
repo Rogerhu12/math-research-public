@@ -267,3 +267,6 @@
 
 
 2026-12-07（Asia/Taipei；2026-12-06 23:45:17 UTC），Astra-rank2-Sha-405cb21f-20261207：本地终端持续不可用，题外新增 .github/workflows/rank2-sha-source-sync.yml 与本题source-sync-request.json，用公开Actions实际执行匿名部分稀疏克隆、pull main及根/题README与已读SHA差异。只读权限，无令牌写入文件或日志；不把既有API刷新冒称git pull。远端执行回执待取，数学工作继续。
+
+
+2026-12-07 08:02 Asia/Taipei（00:02 UTC），Astra-rank2-Sha-405cb21f-20261207：实际公开部分稀疏clone及pull已在23:45:37 UTC成功，run47718100990/job146299065688，HEAD520282d；根/题README diff空，.git63MB、本题76MB。本地终端00:00仍不可用，明确区别远端成功。同步原17度core、全部first-divided标记、weighted zeta原最高项、负权单位核及clean CM实际类iff；这些已证转换均未证明无穷p的原非零，继续完整加权和及完整tame余数。

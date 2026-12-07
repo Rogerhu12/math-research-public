@@ -17,9 +17,13 @@ $$
 $$
 所有有限极点已经消除。这是**随p变化**的原向量；不能据有限维性直接声称固定兼容系统或非零。
 
+[17度type零分解](notes/2026-12-07-the-degree-seventeen-core-cubic-spectrum-and-original-type-zero-descent.md)给原U0V0=S及真实core标量、三个13有限角；[first-divided transfer](notes/2026-12-07-the-first-divided-cartier-transfer-and-its-actual-etale-torsion-marks.md)付全部étale标记。[实际加权最高项](notes/2026-12-07-the-actual-weighted-top-from-etale-division-points-and-two-fixed-zeta-triples.md)进一步消去共同第三类常数与极项，把I_gen写成两组固定CM zeta函数在真实E[barπ]点的加权代数对数和。该等式仍只模p；全和的非零未付。
+
+[五挠点raising](notes/2026-12-07-degree-seventeen-raising-and-five-torsion-measures.md)及[椭圆单位互逆角比较](notes/2026-12-07-an-elliptic-unit-multiplier-between-reciprocal-degree-seventeen-lines.md)付两个真核的全深负权斜率和17处全部有限配对。正确双程却把U0的零质量改成非零，固定归一只能回恒等；原混合加法卷积仍待算。
+
 [全部48个17扭点](notes/2026-12-07-a-nonzero-logarithm-trace-on-all-48-level-17-torsion-orbits.md)同时读这个最高系数与整个原Mellin函数：$84G'_S=\sum_T\beta_T L'_T(0)$，$\beta_T=X_T^{42}/D'_{17}(X_T)$。每个真实质量 $L_T(0)=-84(1-1/\bar\pi)g(X_T)$ 非零。原 $g(X_T)$ 的48个对数逐p对代数数线性独立，非零对数供体已付；**与实际对数斜率的比较未付**。同一个p=13873已否定两种直接归一相等。须给真实全深算术比较，或直接证明原最高系数在无穷p非零。
 
-**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶。真正目标仍是指定原导数或该实际类的无穷p非零，辅助中心值不供给它。
+**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶；补入实际Hsieh-vector类kappa非零 iff 通常Selmer维数2 iff 整个Sha主部有限的完整专门化证明。仍须在无穷p上证明该实际类非零；不把类非零反推原G的一阶导数非零。
 
 **另一条固定非CM曲线。** [双2同源下降和Ota门](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)对 $E:y^2=x^3+5x^2-12x$ 手证秩恰二。Baker–Harman给无穷q有 $p=P^+(q-1)>q^{0.677}$；所有充分大者自动满足已发表Ota2018的局部条件，允许普通和超奇异p。剩余明确充分命题是：其中无穷q有
 $$
