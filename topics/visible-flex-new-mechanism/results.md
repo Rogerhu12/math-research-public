@@ -363,3 +363,7 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [Full periodic shooting and both clamped spatial two-jets on the compact polar shoulders](results/R940-full-hoop-shooting-and-clamped-harmonic-forces-give-actual-two-jet-diagnostics-on-the-two-area-certified-polar-shoulders.md). All endpoint derivatives match through second order, but both resulting physical shoulders fail diameter, metric and short-chord tests in the interior.
 
 - [A transverse parabolic-latitude degree test for Hölder second forms](results/R940-Young-integration-extends-the-transverse-parabolic-latitude-degree-test-to-second-forms-with-Holder-exponent-greater-than-one-half.md). For exponent greater than 1/2 the meridional crossing derivative follows from the weak Codazzi equations and a thin-rectangle Young estimate.
+
+- [Two nonminimal physical rims and a large conformal length](results/R940-stable-harmonic-moments-transfer-arbitrary-nonminimal-physical-six-trace-rims-and-resolve-a-mode-with-conformal-length-1024.md). A manufactured second-jet transfer at angular frequency 128 and conformal length 8 had absolute errors below 3.31e-12 on all six traces.
+
+- [Rolling-ball constraints on every plane of a mirrored double](results/R940-an-inward-rolling-ball-diameter-and-an-opposite-mirror-ball-bound-constrain-every-plane-of-a-reflected-disk-double.md). A single maximum-radius screen controls all smaller thickness ratios. Finite measurements on the positive-exit disk locate two conflicting plane heights for the less restricted normal orientation.
