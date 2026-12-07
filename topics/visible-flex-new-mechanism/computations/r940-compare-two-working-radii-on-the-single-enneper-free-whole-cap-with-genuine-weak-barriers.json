@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "close.py": "3e2141d279b946a6585e8e69dd823b2803bf882d",
+    "directed.py": "d52aaf25ae34a58402f98bb73a23b2589976987b",
+    "shared.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "fill.py": "2c036a2287b3154eda9a6d18983a355b6531a93c",
+    "body.py": "7ff07da5d82ad64574a26277a65f5f73d711c311",
+    "price.py": "2bb118051945a028757dc0b4be13d12bee63f99d"
+  },
+  "archives": {
+    "obstacle": {
+      "id": 16035549400,
+      "sha256": "557b61986abf608257488da6a80e49116e65bd7b5ec640ab250d6ec3aaec8a6a"
+    }
+  },
+  "R": 0.5
+}
