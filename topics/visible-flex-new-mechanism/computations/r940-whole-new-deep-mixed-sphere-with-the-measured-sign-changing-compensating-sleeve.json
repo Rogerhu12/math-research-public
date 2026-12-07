@@ -1,0 +1,13 @@
+{
+  "source": "545d94a759cc1eeb87aef68b1ceb217b18086892",
+  "restore_run": 47880944082,
+  "restore_artifact": 16087821035,
+  "restore_sha": "411652fc36fc437dd8d22e50d37e12e5806aba2a94c99aa19400a03864b170d4",
+  "widths": [
+    0.001,
+    0.002,
+    0.003
+  ],
+  "full_mesh_at": 0.002,
+  "old_three_patch_single_pair": "128/116"
+}
