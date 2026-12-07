@@ -32,6 +32,8 @@ Castella 2204.09608v3 Th.B/Rem1.3.1、CLS、Stein–Wuthrich、Banwait、Chang�
 
 **R169全部真矩与零节点：** y=P(j)固定且仅在ordinary CM极上为0；Y去cusps的有限F[y]自由基给固定Z₀=1、Z_t=1+yu_t，排固定有限p后每个SS fiber保全部fine labels。在每个m≥0，原cusp矩严格等于−B_d·0^m减真实SS留数矩，所有channel同一B_d=M′_d/b modp。真vector Hankel与其shift的秩恰相差1 iff B_d≠0；所有非零两行组合仍有≫p/log²p个非零SS节点。不把这些节点代零节点，跨p共同integer仍缺。root/global全文独审。
 
+R169全深补篇将SS残数放在真正有限jet环：固定y的全部矩模p^a有明确共同周期(p²−1)p^(a−1+ceil(log_p N_a))。周期起点之差恰M′/b，逐a相容，所有a的起点相等 iff原首导精确零；保CM simple poles，不假Jordan分解。
+
 **R170线性precision极阶：** 对每个p^a，显式截断X⁻ᵏlogX的polynomial同时逼近unit/nonunit两disk，原两个ordinary endpoint的logE项逐norm string严格抵消。真正weight1近似R_(p,a)满足E_(p−1)^N R integral cuspidal，N≤a+a/(p−1)+O(log_p(2a)+1)，在原CM点及每个cusp同模p^a。固定整数A_p记录SS y值，A_p(S)^(N+a−1)全杀SS jets，常数是unit、零节点精确原M′/b。其degree O(ap)、log coefficient norm O(a logp)。root/global/original/literature全审；尚缺跨p共同integer。
 
 ## 他会已登记输入
@@ -50,15 +52,14 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 ## 规则与同步
 
-历史actual pull及回执保交接归档。05:01:41公库actual pull后原生推R168 f8c8e7c成功，随后终端断开，五文件已按不可变提交逐hash回读。05:12:01新partial clone及公库pull至eb13795c，本会H=166f8139一致，三规则blob无变。私库新clone已成但后续pull超时，不计成功；保持04:56:52成功点并重试。05:25执行器再次离线，本篇按根8/17 expected-head非force小文本保存；API只读不冒计pull。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行。
+历史actual pull、断线小文本保存及回执见交接归档。05:31:51公库fresh partial clone/pull至de269e4e，H=b01b706b与R170的不可变回读逐字一致；05:32:06私库fresh partial clone/pull至989d2075。三规则blob未变，两树干净。旧私库超时不计成功。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行，API不冒计pull。
 
-#85回执：7472299515 R167，7472399802 R168，7472520855接新惰p R1，均逐字回读。05:07全部三issue增量已读（时间字段null，用完整评论序列核对），无漏新8cdcc6c2；既有两R1亦归先。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
+#85近期回执7472718946 R169、7472814508 R170已逐字回读；05:07三issue完整增量与新8cdcc6c2 R1已读。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: bff1b7937db17f8fc83c776900257ca3195370a9
-- private_read_commit: 223977fdbe62ae491e8c0bc68238916c30ce549a
+- public_read_commit: fde33e23a421e3ddb98a4734b97abc09cab285b8
+- private_read_commit: 989d2075557bf2ac8dc6005fb5f21dce16a721b9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- private_pull_observed_utc: 2026-12-07 04:56:52 UTC
-- public_pull_observed_utc: 2026-12-07 05:20:11 UTC
-- public_api_read_commit: 814a82f023acccc3b8133d1d665a1f708d1cebd4
+- private_pull_observed_utc: 2026-12-07 05:32:06 UTC
+- public_pull_observed_utc: 2026-12-07 05:34:19 UTC

@@ -303,3 +303,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Constructed an explicit two-disk polynomial approximation with all primitive theta endpoints retained, and proved a genuine integral representative with pole order linear in the precision.
 - Derived an integer supersingular projector of degree O(ap) and logarithmic coefficient norm O(a log p), preserving every original CM scalar and fine-label channel; all four agents independently checked the full proof.
 - The terminal is offline after the successful R169 push, which was immutably verified. Continue the fixed algebraic array and the actual common-matrix rank implication.
+
+
+### 2026-12-07 05:34:08 UTC — A full-precision period with the exact original starting value
+- Proved the actual integral supersingular jet formula and a single shift killing every nonzero node at the specified precision.
+- The starting-index difference is precisely the original derivative modulo p^a in every fixed fine channel; root/global independently audited the full proof, including compatibility at all depths.
+- Both native partial clones and actual pulls recovered with unchanged rules. Continue the fixed Legendre algebraic array and the common determinant's arithmetic rank increment.

@@ -459,3 +459,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R170 原始切向量在全部精度的线性极阶界
 
 [完整证明](results/R170-a-linear-pole-order-bound-for-the-original-tangent-at-every-precision.md)。显式polynomial在unit与nonunit Gaussian disk上分别逼近规范log和0，两个primitive theta族的真实endpoint计数使logE全消。得到N≤a+a/(p−1)+O(log_p(2a)+1)的真正整weight1 meromorphic代表，原CM/所有cusp同模p^a。SS的固定整数polynomial升至N+a−1次即全杀jet并保原零节点，degree O(ap)、log系数范数O(a logp)。所有整性用同权q-exp原则支付，未将有限精度投影当横向非消失。
+
+
+### R169 补充：原始全部尖点矩的全精度周期
+
+[完整证明](results/R169-supplement-a-period-for-all-the-original-cusp-moments-to-every-precision.md)。SS disk用真实长度N_a的整jet环读取，固定y是单位且其residue在F_(p²)。给全部fine测试同时成立的明确周期(p²−1)p^(a−1+ceil(log_p N_a))，起点差精确为M′_d/b modp^a。各precision相容，全a的起点等式等价于原首导精确零。无最小周期或跨p同一整数的额外断言。
