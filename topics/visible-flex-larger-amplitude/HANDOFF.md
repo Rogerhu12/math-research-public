@@ -6,7 +6,7 @@
 
 ## 同步与完整历史
 
-两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。16:25实际read82584220837816a02ab54ee3a03e1eb2d113c0a4后原生又离线；18:17恢复实际read91bf818854ff7d7a144ad6b86a58c23cccd8f6a8；18:28再恢复实际read68cffcf2f7d68fd039f170fb7643419053e97991；18:30旧workspace/shm均被重置，18:34从公开源重建稀疏克隆并实际pull/read9746eac3fd3f3653ab1ea59c5ba461c00f8b416d。四次均即时比较三规、差空。原生失效期间按根8/17小UTF8补交；API新note一次409未成功，不冒push。旧ad655 bundle本地副本这次已失效，原哈希/恢复责任仍见固定H；未取回的L=.015三任务零字节，均不报科学返回。继续每小时及每次实际pull后立即读差，NFF直接rebase再推，不强推。
+两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。16:25实际read82584220837816a02ab54ee3a03e1eb2d113c0a4后原生又离线；18:17恢复实际read91bf818854ff7d7a144ad6b86a58c23cccd8f6a8；18:28再恢复实际read68cffcf2f7d68fd039f170fb7643419053e97991；18:30旧workspace/shm均被重置，18:34从公开源重建稀疏克隆并实际pull/read9746eac3fd3f3653ab1ea59c5ba461c00f8b416d。四次均即时比较三规、差空。原生失效期间按根8/17小UTF8补交；API新note一次409未成功，不冒push。旧ad655 bundle本地副本这次已失效，原哈希/恢复责任仍见固定H；未取回的L=.015三任务零字节，均不报科学返回。18:55原生再次502/offline，刚发的CLI推送状态不可回收，API确认新note未到main后按根8/17逐件补发11小源及完整note；未冒实际pull，恢复后保留并处理自己的未推commit。继续每小时及每次实际pull后立即读差，NFF直接rebase再推，不强推。
 
 [整理前完整H及全部更早读取链](https://github.com/Rogerhu12/math-research-public/blob/902373eb8e6b5404ce3fc2277f1b27e0a2e965fa/topics/visible-flex-larger-amplitude/HANDOFF.md)保留旧结论、实际输入、行政及未知尾责任。本页只作当前导航，完整证明/原源/参数仍在各正文；[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)的未解项继续，不重做已登记结论。
 
@@ -20,7 +20,7 @@
 
 [完整南输入说明](notes/2026-12-07-positive-south-cap-inputs-and-polar-flat-core.md)及八源已推：原D18固定g J7→15真G1.88e−8/C2.36612，但位置/框.14767/.47335。原北R/p/K、八n及204个七位舍入框已从原240→480步冷重生完全核对；默认256→512是另一字。另两真脐n/m盘完整输入及四阶实际Cartesian已留，是不同南帽，不借作原北闭解。
 
-δE仍须真实握口，裸相移始终同像。[R1393](results/R1393-signed-phase-height-barrier-on-a-convex-flat-core-disk.md)完整有号最大原理/四冷字整数核已推，排指定强双轴roll正桥，并给真Euclidean自由平核。公开旧核心只在r≤ρ使用，辅助外延C³不够；新非负C³单轴核/全二jet负K桥继续，完整canonical E*须冻结。逐真实断点积分已去掉旧Q192的19ppm离散峰；普通盘冷11阶约3.55149ppm，固定g14阶137未返。端矩e3≈−.047174的实算提示当前g与强三jet端锁不相容，正在修整个g端阶；不是靠加J重复原输入。整体宏厚闭接和同g精化未消失。
+δE仍须真实握口，裸相移始终同像。[R1393](results/R1393-signed-phase-height-barrier-on-a-convex-flat-core-disk.md)完整有号最大原理/四冷字整数核已推，排指定强双轴roll正桥，并给真Euclidean自由平核。公开旧核心只在r≤ρ使用，辅助外延C³不够；新非负C³单轴核/全二jet负K桥继续，完整canonical E*须冻结。[完整11源/冷字/真XYZ及端矩](notes/2026-12-08-single-roll-physical-collar-and-endpoint-moment.md)已公开fdbbca92/a216d1ce：最密Q160×64真实Gram3.48673ppm，整canonical参考亦失败。e3=−.047174与旧t4平窗trial不相容，不外推所有C²。普通正盘同g J17/19/21真G3.91e−10/5.60e−11/5.53e−12已至原容差，不能替旧J7桥。新正宽平环+C∞另近脐口正做真XYZ与固定g细化；宏厚全闭仍开。
 
 [R1392](results/R1392-embedded-umbilic-overhanging-caps-and-a-same-metric-twofold-family.md)已完整证明并公开：任偶k≥4、P>0、|p|<1、0<KP²<1−p²有整正极盘；当前4重盒全盘嵌入、C<1.31且共同中心支持>.96。真局部全正n图配cos2极差非零导数，给同一个g的D2破4重、脐极、真实像变光滑帽族。根独读R371局部逆及全部证明，冷源320/640独验。它是可调整的真实接收输入，仍须南北全圈n/m、一个共同姿态及整闭管。纯相位重标仍同像；完整全闭返回未解。
 
