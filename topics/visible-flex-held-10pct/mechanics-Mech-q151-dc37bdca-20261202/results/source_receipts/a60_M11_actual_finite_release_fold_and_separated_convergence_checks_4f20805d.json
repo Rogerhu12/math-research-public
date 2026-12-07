@@ -1,0 +1,399 @@
+{
+  "schema": "q151-actual-finite-release-fold-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "run_id": 47717105722,
+  "job_id": 146295903341,
+  "source_commit": "4f10b2a19efdf7b305a74f2693211977883e549d",
+  "source_files": [
+    {
+      "path": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field/output/finite_M11_free_chord_local_branch.json",
+      "bytes": 41722,
+      "sha256": "7fdf203b4aab2a0a39338eb24229fd192bd14b0deb4d728a7cb4b9c367438995",
+      "git_blob": "40c0f10f57375969892e8e582139a682e37279bd",
+      "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6"
+    },
+    {
+      "path": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field/output/finite_G3_source_history.json",
+      "bytes": 34273,
+      "sha256": "6dacd968d2b63c1ff4f65d8a0e08a7046dcbf7a0a83f8a22373e03e5e282d2b8",
+      "git_blob": "1e31da2fdac2a120d2eaa93d2f92057cdb8f0c74",
+      "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6"
+    },
+    {
+      "path": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field/output/finite_G5_source_history.json",
+      "bytes": 34275,
+      "sha256": "aade9693a4e7ae8a720ef7eb7fa28086823ead2c0158455c83af2f9c26185374",
+      "git_blob": "d745f852a68025d828a9c63bff19745639b26215",
+      "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6"
+    },
+    {
+      "path": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field/output/finite_original_chord_G3_mapped_samples.json",
+      "bytes": 16898,
+      "sha256": "aa0fb0764bfe0b1ea1f19de8ab1db33a5086b65941b31526812bdf86bf3a775a",
+      "git_blob": "1f1ff4575d4d9f096a2773d2ef89a17c27ed4737",
+      "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6"
+    },
+    {
+      "path": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field/output/finite_original_chord_G5_mapped_samples.json",
+      "bytes": 16899,
+      "sha256": "b833cd7eb1e61a572568ee3487490a45170d66678237e918f08e5692865d937c",
+      "git_blob": "16a14b482338690135f8611c4a8bbbd5bcd49edc",
+      "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6"
+    },
+    {
+      "path": "results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json",
+      "bytes": 27375,
+      "sha256": "b94f2dfd4c7c7d0f6fee10c4111856e9b7e93bd146271f14ee40f7b6f03fc9c5",
+      "git_blob": "bb172350becd780f1134cee0773025ce6ff1020f",
+      "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6"
+    },
+    {
+      "path": "scripts/fold_a60_M11_finite_chord_field_and_direct_equilibrium_actions_4f20805d.py",
+      "bytes": 8860,
+      "sha256": "4ae453ea446c57d0dc6b474e1364c06eb9552ab5861b6151d915b2f700cbaf90",
+      "git_blob": "c199a7fcd552c42e365262fb84c9b3bdacf0fc33",
+      "source_commit": "0378d08c5cb8eb36df120a6b02699d4fb44f6a6a"
+    },
+    {
+      "path": "scripts/fold_a60_M11_equilibrium_after_a_finite_release_of_the_original_chord_4f20805d.py",
+      "bytes": 17862,
+      "sha256": "3370ed817d6d95a980fa3f3b072f8ee5995833d395a9f44b25943b39fbdde609",
+      "git_blob": "3c0e6b348af905683f3ed3cfa215ea1278108abc",
+      "source_commit": "d2dce0842b4088b5b26315de644268ba8cc598b6"
+    }
+  ],
+  "role": "fold",
+  "angle_deg": 60,
+  "size": "H150",
+  "by_rule": {
+    "G3": {
+      "h_mm": 0.0025625822294978763,
+      "C_mm": 7.334642742714261,
+      "membrane_J": 1.247662766910919e-9,
+      "bending_J": 8.554455736634155e-9,
+      "energy_J": 9.802118503545075e-9,
+      "physical_rows": {
+        "pose": [
+          -5.94757365166915e-19,
+          -5.112678381138412e-18,
+          7.098189462772774e-17,
+          -9.76480884597458e-17,
+          9.675152280003848e-17,
+          4.653704868857485e-15
+        ],
+        "C_S_mm": [
+          7.334642742714264,
+          3.552713678800501e-15
+        ],
+        "errors": [
+          -5.94757365166915e-19,
+          -5.112678381138412e-18,
+          7.098189462772774e-17,
+          -9.76480884597458e-17,
+          9.675152280003848e-17,
+          4.653704868857485e-15,
+          2.6645352591003757e-15,
+          3.552713678800501e-15
+        ],
+        "registration_min_eigen_mm2": 1869.295743297097
+      },
+      "source": {
+        "contract_sha256": "80157acf8f10ab15ae02f33eaa0010058f158b0454dab4247640e38ef8e83041",
+        "resumed_blocks": 0,
+        "completed_blocks": 328,
+        "index_sha256": "74daf54733afd74acfaf648b029a828d249d82658956c598e0920529682fc522"
+      },
+      "normalized_chord_mm": 0.000001340969720365645,
+      "material_displacement_rms_from_chord_mm": 0.000001340972265871743,
+      "original_fixed_direction_force_inf": 5.953484391961728e-14,
+      "normalized_chord_force_N": -1.6045710402796715e-16,
+      "relaxed_amplitude_force_N": 4.69568793753105e-14,
+      "measured_slope_N_per_mm": -4.318027980739188e-13,
+      "dr_dh_N_per_mm": 0.0007924570757761992,
+      "dk_dC_N_per_mm2": 5.747509433779753e-7,
+      "fixed_section_stationary": true,
+      "radial_tangent_resolved": true,
+      "local_fold_transverse": true,
+      "local_h_resolution_mm": 1.1892798064933068e-9,
+      "state": {
+        "member": "points/free_G3/fields/release_03.npz",
+        "sha256": "90733838ac90785d9a3b8c54371eebf4abb405dc6f4ac4e2335bac7fa3ef61e9"
+      }
+    },
+    "G5": {
+      "h_mm": 0.002562586842320279,
+      "C_mm": 7.334641909140607,
+      "membrane_J": 1.2476700159404862e-9,
+      "bending_J": 8.55450127257632e-9,
+      "energy_J": 9.802171288516806e-9,
+      "physical_rows": {
+        "pose": [
+          -2.7764852084307178e-18,
+          -6.28555130302739e-18,
+          6.960342657851182e-17,
+          1.5161653595787092e-17,
+          6.774077753265731e-19,
+          2.333922357043938e-15
+        ],
+        "C_S_mm": [
+          7.334641909140611,
+          3.552713678800501e-15
+        ],
+        "errors": [
+          -2.7764852084307178e-18,
+          -6.28555130302739e-18,
+          6.960342657851182e-17,
+          1.5161653595787092e-17,
+          6.774077753265731e-19,
+          2.333922357043938e-15,
+          4.440892098500626e-15,
+          3.552713678800501e-15
+        ],
+        "registration_min_eigen_mm2": 1869.2957515922888
+      },
+      "source": {
+        "contract_sha256": "8486d881063ee12737b8adb747ef7192d8e9320118d98f463029075d8624264e",
+        "resumed_blocks": 0,
+        "completed_blocks": 556,
+        "index_sha256": "0373689668915c3779eb32c3ab42e4aa365ac34cefeaebae13a6690e7f3f45f9"
+      },
+      "normalized_chord_mm": 0.0000013257143569066019,
+      "material_displacement_rms_from_chord_mm": 0.0000013257166060369916,
+      "original_fixed_direction_force_inf": 5.968555766069613e-14,
+      "normalized_chord_force_N": -1.4260123921826267e-16,
+      "relaxed_amplitude_force_N": 4.564756442714284e-14,
+      "measured_slope_N_per_mm": -5.150992490988184e-13,
+      "dr_dh_N_per_mm": 0.0007924597906224082,
+      "dk_dC_N_per_mm2": 5.747469104802431e-7,
+      "fixed_section_stationary": true,
+      "radial_tangent_resolved": true,
+      "local_fold_transverse": true,
+      "local_h_resolution_mm": 4.682824511802461e-7,
+      "state": {
+        "member": "points/free_G5/fields/release_03.npz",
+        "sha256": "995f01dc448bad3955da8cefc06c2c07ca3be4d0e82fd8d71c73c7a03ffc568b"
+      }
+    }
+  },
+  "verified_comparisons": {
+    "h9_fixed_mm": 0.002537558809979872,
+    "h11_fixed_mm": 0.0025628953481476808,
+    "h11_released_G5_mm": 0.002562586842320279,
+    "h11_released_G3_mm": 0.0025625822294978763,
+    "fixed_space_relative": 0.00988590430979584,
+    "same_M11_release_relative": 0.00012038843808407685,
+    "total_space_plus_release_relative": 0.009766706020290667,
+    "relative_source_h": 0.000001800064812054901,
+    "local_h_resolution_mm": 4.682824511802461e-7,
+    "local_h_interval_mm": [
+      0.002562118559869099,
+      0.002563055124771459
+    ],
+    "release_effect_plus_local_resolution_relative": 0.00030312661633689366,
+    "H150_06_to_hc": 234.13840658634365,
+    "physical_rows_max": {
+      "G3": 4.653704868857485e-15,
+      "G5": 4.440892098500626e-15
+    },
+    "markers": {
+      "G3": {
+        "sets": 6,
+        "points": 472,
+        "regular_before": true,
+        "regular_after": true,
+        "minimum_area_relative_to_original": 0.9999999749803576,
+        "minimum_normal_dot_with_original": 0.999999999999617,
+        "sets_details": [
+          {
+            "chart": "shoulder",
+            "set": "off_grid",
+            "material_points": 20,
+            "maximum_absolute_six_jet_changes": [
+              0.000032790316950581655,
+              0.00003883716808417148,
+              0.00004428149231117118,
+              0.0018021488978653272,
+              0.0006887806064677093,
+              0.000736877892776544
+            ]
+          },
+          {
+            "chart": "shoulder",
+            "set": "off_grid",
+            "material_points": 20,
+            "maximum_absolute_six_jet_changes": [
+              0.00003279034084613386,
+              0.00003883689500838727,
+              0.00004428175353510255,
+              0.0018021458943616661,
+              0.000688794570105733,
+              0.0007368784357404401
+            ]
+          },
+          {
+            "chart": "cap",
+            "set": "off_grid",
+            "material_points": 20,
+            "maximum_absolute_six_jet_changes": [
+              0.000005092274008688946,
+              0.00002216158234080723,
+              0.000006701278390544574,
+              0.00042320625066233353,
+              0.00006596018696569672,
+              0.00008134050545344218
+            ]
+          },
+          {
+            "chart": "cap",
+            "set": "fixed_polar_markers",
+            "material_points": 196,
+            "maximum_absolute_six_jet_changes": [
+              0.000004411263930137466,
+              0.000009469351470056223,
+              3.575012864572801e-15,
+              23888.359619581057,
+              0.000013418120863029873,
+              5.639833533926281e-15
+            ]
+          },
+          {
+            "chart": "cap",
+            "set": "off_grid",
+            "material_points": 20,
+            "maximum_absolute_six_jet_changes": [
+              0.000005093258522492761,
+              0.000022142330633023732,
+              0.000006707716017489984,
+              0.00042322203191191843,
+              0.00006581985939080326,
+              0.00008136333209113333
+            ]
+          },
+          {
+            "chart": "cap",
+            "set": "fixed_polar_markers",
+            "material_points": 196,
+            "maximum_absolute_six_jet_changes": [
+              0.0000044112435801935135,
+              0.000009338264167086896,
+              3.5621603746438855e-15,
+              0.00026325468576622103,
+              0.000009338264098505041,
+              3.562160436707879e-15
+            ]
+          }
+        ]
+      },
+      "G5": {
+        "sets": 6,
+        "points": 472,
+        "regular_before": true,
+        "regular_after": true,
+        "minimum_area_relative_to_original": 0.9999999744585025,
+        "minimum_normal_dot_with_original": 0.9999999999996196,
+        "sets_details": [
+          {
+            "chart": "shoulder",
+            "set": "off_grid",
+            "material_points": 20,
+            "maximum_absolute_six_jet_changes": [
+              0.000033515076275136835,
+              0.00003931771702170295,
+              0.00004522589672006916,
+              0.00178553613314162,
+              0.0006936564965143166,
+              0.0007316944544739634
+            ]
+          },
+          {
+            "chart": "shoulder",
+            "set": "off_grid",
+            "material_points": 20,
+            "maximum_absolute_six_jet_changes": [
+              0.00003351517409555527,
+              0.0000393187768139569,
+              0.00004522661604156042,
+              0.001785534036351219,
+              0.000693668068775688,
+              0.0007316913762025479
+            ]
+          },
+          {
+            "chart": "cap",
+            "set": "off_grid",
+            "material_points": 20,
+            "maximum_absolute_six_jet_changes": [
+              0.00000564227816823859,
+              0.000018976847251828133,
+              0.00000776674748109718,
+              0.00031159429448734954,
+              0.00007380762213182734,
+              0.00009166947933458847
+            ]
+          },
+          {
+            "chart": "cap",
+            "set": "fixed_polar_markers",
+            "material_points": 196,
+            "maximum_absolute_six_jet_changes": [
+              0.000004343736122791597,
+              0.000009837918152605339,
+              3.713586941180501e-15,
+              23650.41589709949,
+              0.000013724349202076598,
+              5.719810081558829e-15
+            ]
+          },
+          {
+            "chart": "cap",
+            "set": "off_grid",
+            "material_points": 20,
+            "maximum_absolute_six_jet_changes": [
+              0.000005643197383164988,
+              0.000018952961674312263,
+              0.000007766702780298562,
+              0.0003113409614758922,
+              0.00007381732740507907,
+              0.00009169905353717533
+            ]
+          },
+          {
+            "chart": "cap",
+            "set": "fixed_polar_markers",
+            "material_points": 196,
+            "maximum_absolute_six_jet_changes": [
+              0.000004343726800470904,
+              0.000009705218570971031,
+              3.702138277921222e-15,
+              0.0001024293544264164,
+              0.000009705218548687607,
+              3.7021383000097394e-15
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "original_M9_number_source_fields": [
+    "$.a60.adjacent_M9_M11.G3.h_mm.original_M9",
+    "$.a60.adjacent_M9_M11.G5.h_mm.original_M9"
+  ],
+  "acceptance": {
+    "engineering_local_fold_value_mm": 0.002562586842320279,
+    "reported_rounded_hc_mm": 0.0025626,
+    "physical_rows_within_original_tolerance": true,
+    "independent_source_h_difference_within_two_percent": true,
+    "fixed_chord_M9_to_M11_space_difference_within_two_percent": true,
+    "release_effect_and_local_resolution_sum_within_two_percent": true,
+    "unrestricted_model_independent_two_level_space_comparison_measured": false,
+    "scope": "Report the original fixed-chord spatial check, same-M11 finite-release effect and actual source/local resolution separately. Their measured combined comparison is not a distinct same-constraint spatial convergence proof."
+  },
+  "limitations": {
+    "same_thickness_released_well_saddle_pair_not_yet_received": true,
+    "released_barrier_J": null,
+    "old_fixed_chord_energy_components_unchanged": true,
+    "marker_count_per_source": 472,
+    "marker_scope": "All measured positions remain regular with positive areas and proper orientation; large near-pole parametric second-jet changes are recorded and do not establish unmeasured polar strain or global curvature convergence.",
+    "no_new_global_rank_or_spectral_gate": true
+  }
+}
