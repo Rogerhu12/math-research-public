@@ -452,3 +452,7 @@ R2100对角补充成功e55f6fd1b7fa0cbbaae743972a4d69c6ceb8111f，逐字核新bl
 ### 2026-12-07 11:10 UTC — R2102正接触提交恢复与真实双pull
 
 首次payload因HANDOFF10020B在API写入之前被本地尺寸门槛拦下；缩至9820B后首次CAS于11:05:20回UNKNOWN，失败对象0bc1a3b36819af40a79f9822a5bbf2a80c31fc0f未落地。立即重跑实际pull工作流run47758374113/job146585909114，公库11:05:35 HEAD3c86c9004b9ef51853afbcfc8f88892dba9d843a，私库11:10:49 HEAD21206e4ff33dacf7adc627fd0b3ca7827e249c04；完整setup至cleaning日志root已读。三份README blobs分别b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714，均未变。fresh main逐字旧H与旧R2102仍一致，故废弃失败树，从新main基树重建此附录及五元。下一实pull≤12:05 UTC。
+
+### 2026-12-07 11:16 UTC — R2104任一primitive系数母定理
+
+完整合并a40d9491/blob7a427999和27dad2a0/blob76b05d75，两全文root已核、三代理交叉核。任一C∈{A,B}在6外全部估值被p整除即全p37满，符号、奇偶、2/3估值及另一个互素系数均任意。真K二表仅i/M，4∥B及指定共支撑全排。BS完整§2/Cor3.1/Lem2.1,3.2–3.3及BVY1.5/3.3/3.4原接口直接核；root实际Cremona54/96/162有限点数和完整亏格递推，81a7=2直接亲读。辅助层24、96、162及剩余54均付，无非有理未排余谱；所有单位边独立付清。Hecke24S只无重复P₀；R2099固定支撑M_T消费不记新绝对原则。H9598B及open29089B原文各逐字存档，保持原未排输入。R2102正接触已成功b903cd1e446fb2b473c0e0b172489bb18fdcfbb2/blob39a922f6365f2f7956020fd455edaa4ffc68cdb8并回读一致。下一实双pull≤12:05 UTC，规则未变。
