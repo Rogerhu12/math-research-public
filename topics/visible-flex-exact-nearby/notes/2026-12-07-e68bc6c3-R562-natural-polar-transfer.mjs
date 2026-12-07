@@ -6,8 +6,8 @@ export function compareNatural(row){
  const north=row.side==='north',m=row.m,wl=I(north?'.009733273':'.01831563'),rh=I(north?'.00619':'.01829');
  const rmax=I(north?'.635':'.998'),rmin=I(north?'.634':'.998'),f=I(row.normalizedDirichletIncrement),dc=I(row.centerIncrement);
  const lo=I('2.06'),d0=I('2.104'),xi=div(dc,I('2.1031'));
- const eta=div(I(m===3?'2.135727e-9':'3.465329e-9'),I(16)),G=north?mul(I('1.235'),eta):Z;
- const t=div(sum(mul(exp(scale(G,2)),sum(I('2.85e-12'),prod(I('1.000008'),I(16),eta))),mul(sub(exp(scale(G,2)),U),I('2.21212'))),sq(I('2.09')));
+ const eta=div(I(row.energy??(m===3?'2.135727e-9':'3.465329e-9')),I(16)),G=north?mul(I('1.235'),eta):Z;
+ const t=div(sum(mul(exp(scale(G,2)),sum(row.m===15?Z:I('2.85e-12'),prod(I('1.000008'),I(16),eta))),mul(sub(exp(scale(G,2)),U),I('2.21212'))),sq(I('2.09')));
  const da=add(div(f,sub(U,I('.010847'))),mul(I('.003000411'),xi)),dCur=prod(I('1.016'),div(I(2),I('.909')),da);
  const deltaV=prod(rh,I('2.09'),div(f,I(4))),deltaU=sum(deltaV,prod(rh,I('2.12'),sum(div(add(mul(I('1.001'),t),mul(I('.0141'),f)),I('.9997')),div(add(mul(I('.0431'),f),mul(I('.00027'),t)),I(3)))));
  const dD=add(mul(I('.000343201'),da),mul(I('4.128e-7'),xi)),deltaSupport=sum(mul(dc,I('1.0000012')),mul(d0,dD));

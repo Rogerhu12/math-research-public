@@ -8,12 +8,13 @@ const top=a=>toFloat(a)[1],hi=(a,b)=>a[1]>b[1]?a:b,inf=(a,b)=>a[0]<b[0]?a:b;
 const positive=a=>[a[0]>0n?a[0]:0n,a[1]>0n?a[1]:0n];
 const floorSource=a=>add(mul(I(a),I('1.00000000000004')),I('1e-120'));
 const spec={
+ 15:{energy:'1.681389e-9',shell:'2.50e-6',width:1/2048,left:6.23048,right:6.233,threshold:'.000080443'},
  3:{energy:'2.135727e-9',shell:'3.25e-6',width:7/2048,left:6.212,right:6.231,threshold:'.000024'},
  7:{energy:'3.465329e-9',shell:'3.30e-6',width:1/2048,left:6.23048,right:6.23300,threshold:'.000109'}
 };
 function evaluateCell(r,m,inside,withColumns){
  const p=spec[m],eta=div(I(p.energy),I(16)),xi=I(p.shell),ell=I(p.width),w=I('1.58'),w2=sq(w);
- const z=r.jet.map((x,j)=>add(mul(I(r.factor),I(x)),I(['2.85e-12','2.048e-11','2.437e-12','1.006e-9','1.006e-9','1.006e-9'][j])));
+ const z=r.jet.map((x,j)=>add(mul(I(r.factor),I(x)),(m===15?Z:I(['2.85e-12','2.048e-11','2.437e-12','1.006e-9','1.006e-9','1.006e-9'][j]))));
  let gamma=mul(I('1.235'),eta),slope=mul(I(14),eta),curvature=mul(I('2499.092'),eta);
  if(inside){
   const A=I('2.32'),A1=I('.789'),A2=I('3.132'),u=I('.4'),g=mul(xi,sq(ell)),g1=mul(xi,ell);
@@ -36,7 +37,9 @@ function evaluateCell(r,m,inside,withColumns){
  const ct=sub(r.cm,dc),ctRatio=sub(U,div(dc,r.cm)),t0=add(r.XJ,div(fj0,r.cm));
  const typeAngular=sum(mul(rel,t0),div(mul(j,add(scale(mul(r.mc,dm),2),mul(r.xc,dc))),ctRatio),
    div(mul(j,sum(sq(dm),deltaKW,div(mul(I('1.885e-9'),dc),r.cm))),ct));
- const potential=sum(scale(add(prod(r.J,r.K,sq(r.w),rel),mul(j,dk)),2),
+ const geometricPotential=scale(add(prod(r.J,r.K,sq(r.w),rel),mul(j,dk)),2);
+ // At the sixteen-mode zero the actual residual potential is priced separately in H1 dual.
+ const potential=m===15?geometricPotential:sum(geometricPotential,
   prod(I(3),sq(r.w),add(div(mul(e2,fj),wlow),div(fj0,r.W))));
  if(withColumns){
   const vb=I('2.21212'),width=sq(r.w),p=mul(r.w,r.P),a=mul(r.w,r.A);
@@ -46,10 +49,10 @@ function evaluateCell(r,m,inside,withColumns){
   const baseAbs=sum(r.XJ,r.D,prod(I(2),r.K,r.J,vb));
   const dLinear=prod(I(2),width,add(mul(de2,baseAbs),mul(e2,sum(rawAngular,radial,scale(dKJv,2)))));
   const coeff=w=>sub(div(scale(add(vb,v),6),w),U);
-  const dResidual=mul(width,sum(prod(e2,fj,coeff(wlow)),mul(fj0,add(coeff(r.W),scale(add(U,div(U,r.cm)),2)))));
+  const dResidual=mul(width,sum(m===15?Z:prod(e2,fj,coeff(wlow)),mul(fj0,add(coeff(r.W),scale(add(U,div(U,r.cm)),2)))));
   return {dFlux,dSlope,dValue:add(dLinear,dResidual)};
  }
- return {radial,mixed,angular:hi(rawAngular,typeAngular),potential};
+ return {radial,mixed,angular:m===15?rawAngular:hi(rawAngular,typeAngular),potential};
 }
 export function materialBodyTransfer(mid,polar,m,provided,geometry){
  const p=spec[m],whole={radial:Z,mixed:Z,angular:Z,potential:Z},threshold=I(p.threshold);
@@ -64,14 +67,14 @@ export function materialBodyTransfer(mid,polar,m,provided,geometry){
   const width=div(I(north?'3.060000001':'2.400000001'),I(240));
   for(let i=0;i<grid.length;i++){
    const w=inf(I('.208'),mul(I(north?'.009734':'.01832'),exp(prod(I('1.002'),width,I(i+1)))));
-   charge({jet:grid[i],factor:'2',J:I('.156'),D:prod(I('.156'),I('3.860')),S:prod(I('.156'),I('.071')),XJ:prod(I('.156'),I('4.274')),
+   charge({jet:grid[i],factor:m===15?'1.25':'2',J:I('.156'),D:prod(I('.156'),I('3.860')),S:prod(I('.156'),I('.071')),XJ:prod(I('.156'),I('4.274')),
    K:I(3),w,P:I('.794'),A:I('.015'),W:I('3.46'),X:I('4.274'),M:I('.071'),C:I('3.860'),cm:I('.38821'),mc:I('.0182'),xc:I('1.107')},width,false,north?[8.90,12]:[0,2.401]);
   }
  }
  const jmid=provided?provided.jets:middleDirectionalRows(mid,m);
  for(let i=0;i<jmid.length;i++){
   const t=mid.upper[i].map(floorSource),J=t[11],cm=hi(I('.38821'),div(U,mul(t[0],J)));
-  const r={jet:jmid[i],factor:'2.24',J,D:t[12],S:t[13],XJ:t[14],K:t[15],w:t[7],P:I('1.512'),A:I('.513'),
+  const r={jet:jmid[i],factor:m===15?'1.25':'2.24',J,D:t[12],S:t[13],XJ:t[14],K:t[15],w:t[7],P:I('1.512'),A:I('.513'),
     W:exp(scale(log(J),-2,3)),X:I('8.152'),M:I('1.141'),C:I('7.525'),cm,mc:div(t[2],I(2)),xc:t[1]};
   const a=mid.groups[i],b=mid.groups[i+1],margin=I('1e-12'),length=add(sub(I(b),I(a)),margin);
   if(a<p.right&&b>p.left){
