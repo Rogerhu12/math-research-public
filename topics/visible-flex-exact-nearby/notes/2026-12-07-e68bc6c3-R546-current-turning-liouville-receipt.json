@@ -1,0 +1,61 @@
+{
+  "field": "both actual R540 q_m; the new physical root principal density is retained",
+  "status": "Current complete curvature-angle Liouville potential and its angular derivative",
+  "baseState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "halfAngularCells": 2048,
+  "rootSpans": [
+    [
+      4.67141821484562,
+      4.6714182148456285
+    ],
+    [
+      6.230920331077974,
+      6.230920331077983
+    ]
+  ],
+  "count": [
+    1,
+    1
+  ],
+  "bounds": [
+    {
+      "side": "south",
+      "physicalMean": [
+        1.0070042400069326,
+        1.0070042453376753
+      ],
+      "integer": {
+        "potential": "857338841415812994270480265336505944451",
+        "derivative": "2981841568901794786098497338852155274880",
+        "logSlope": "477500041649344769959413665427239724304",
+        "wmin": "221681445246882652034306781891360172726",
+        "bmin": "193416146070722099792528399202782250618"
+      },
+      "upper": {
+        "potential": 2.519492412062043,
+        "derivative": 8.762844798227851,
+        "logSlope": 1.403246503690535
+      }
+    },
+    {
+      "side": "north",
+      "physicalMean": [
+        0.9195273937160422,
+        0.9195273985837183
+      ],
+      "integer": {
+        "potential": "440914899240401542579116381667589879172",
+        "derivative": "1579470194284320909757375175762858461891",
+        "logSlope": "215805429938881990748350304970844594389",
+        "wmin": "392496848111954671625627762566326888484",
+        "bmin": "170182603347586016357844766602937569679"
+      },
+      "upper": {
+        "potential": 1.2957324331261804,
+        "derivative": 4.641645726683519,
+        "logSlope": 0.6341951594248294
+      }
+    }
+  ],
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8"
+}
