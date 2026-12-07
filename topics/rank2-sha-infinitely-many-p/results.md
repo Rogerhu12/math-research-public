@@ -44,9 +44,13 @@
 - [辅助局部符号与完整偶二阶](notes/2026-12-07-the-auxiliary-torus-signs-and-the-even-negative-second-moment.md)：全四项sigma式，一阶被p-power角全杀；二阶原N−2(xS)明确但未证非零。
 - [原返回微分的完整Mellin伴随](notes/2026-12-07-the-exact-mellin-adjoint-of-the-returning-five-dimensional-differential.md)：所有两端边界和unit例外盘；真实t-cylinder自Fourier与单Kronecker核，generic相消仍在。
 
+- [原条件均值逐层对数迹及同 core 零导数对照](notes/2026-12-07-nonvanishing-of-the-original-conditional-mean-logarithmic-trace-at-every-division-level.md)：R1226 的工作证明与完整门槛审计。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1226（原条件均值的每层对数迹严格非零）**：[完整证明](results/R1226-every-original-conditional-mean-logarithmic-trace-is-nonzero.md)。每个分裂 $p>35$、每个 $n\ge1$，原六 sigma 轨道给出的 $L_n=\sum m_a\log_p d_a$ 超越且 $\log_p(1+p)J_S-L_n\in p^{2n}\widehat{\mathcal O}^{\mathrm{nr}}$；所有有限真实 Bell 修正仍超越。证明在共轭素位抽取质量与对数的 faithful Galois 分量，再用对数独立性；并得固定对数素位下的跨 conductor 联合独立。固定 degree-238 的同 core 零导数源却在密度一素数上每层都有上述超越值且全部落在 $p^{2n}$ 内，故没有把逐层非零误当原导数非零。
 
 - **R1225（已证明，中间结果）**　[单惰性Heegner轨道的二阶整格商与整个主部指数](results/R1225-the-second-inert-heegner-quotient-and-the-exponent-of-the-whole-primary-group.md)。固定389a1，实际Bℓ∈kerN/(σ−1)²kerN满足b=v_p ordBℓ>0、p^a∥ℓ+1⇒p^(a−b)Sha[p∞]=0；使用Darmon已发表整除定理及p-parity，全深且不需aℓ或ordinary条件。无穷p仍需实际ordBℓ的无穷素支撑。
 

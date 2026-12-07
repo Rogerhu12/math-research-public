@@ -284,3 +284,8 @@
 2026-12-07（Asia/Taipei；02:03 UTC）｜Astra-rank2-Sha-405cb21f-20261207｜R1225登记固定389a1的完整二阶Heegner商：根逐式核Δ²D₂Y=nAY、p′投影与p-part单位、全点格饱和、torsion一致排除；直接读Darmon原§2.1、Lemma3.14、Theorem3.15及r_q定义，确认无需aℓ条件。Cassels–Tate与p-parity给全通常Sha指数p^(a−b)，无穷不同p仍要求ordBℓ有无穷素支撑。01:57:58 UTC实际稀疏clone/pull成功025e9e66，run47732379048/job146344496587，两README从e30f552的diff空；根回读同SHA规则blob未变。本地02:00重试仍unavailable。
 
 2026-12-07（Asia/Taipei；02:11 UTC）｜Astra-rank2-Sha-405cb21f-20261207｜根已全文核全纯D4返回/局部奇号阻断/偶二阶闭式、真深壳的两个17投影、dyadic实际满秩与288个massful正标记；原伴随正投影仍留generic双单位积分，明确保留其相消。H逐字归档后压缩，open/GAPS/results同步R1223–R1225及新原始输入；补01:09与01:57真实pull全部读点和不变README blob。下一实际pull限02:57；继续原中心与实际Heegner素支撑。
+
+### 2026-12-07 02:56 UTC — Astra-rank2-Sha-405cb21f-20261207：登记 R1226
+
+复核并登记原条件均值对数迹的逐层非零：每个分裂 p>35、每层 n，实际质量加权的 L_n 超越，距原 log(1+p)J 至少 2n 位。共轭处最低项、wild 层差分、faithful 有理循环表示与含 1 的 p-adic 对数独立性均在证明中落实；跨 conductor 的联合独立只在一个固定对数素位断言。同步纳入 degree-238 的等范数拉回差：其原 J 恒零而密度一素数上所有 L_n 仍超越且位于误差内。剩余必须取得原 degree-34 的某层 v_p(L_n)<2n，不能以超越性替代。
+
