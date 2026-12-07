@@ -1,0 +1,23 @@
+{
+  "source_script": "scripts/r940_test_simultaneous_terminal_ball_intersections_at_new_interior_material_points_and_recover_the_best_single_pair_macro_witnesses.py",
+  "source_git_blob": "c8b595dbe532ce92ab5f9ccb8c753928f16a3ddb",
+  "dependency_blobs": {},
+  "restore": [
+    {
+      "id": 16023045016,
+      "bytes": 49467652,
+      "sha256": "8ec00c5386f5135da8f089701adc253f5a8d2ae98f86db567b95d4acc1125769",
+      "files": [
+        {
+          "name": "new-all-circle-augmented-initial-BLW-graph.npz"
+        },
+        {
+          "name": "all-circle-augmented-nodes.npz"
+        },
+        {
+          "name": "all-new-terminal-circles-and-upper-path-costs.npz"
+        }
+      ]
+    }
+  ]
+}
