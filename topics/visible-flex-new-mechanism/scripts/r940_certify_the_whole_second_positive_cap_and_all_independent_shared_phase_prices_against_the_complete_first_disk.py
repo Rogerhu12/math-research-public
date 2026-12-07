@@ -12,6 +12,7 @@ def mod(f):
     s=importlib.util.spec_from_file_location(f,Path(__file__).with_name(f+".py"))
     m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 k=mod("r940_bound_every_large_positive_exit_disk_pair_using_its_actual_tangent_or_boundary_tangent")
+norm2=k.d2
 S=1000000;L=100000000;R=375000;C=-1.05
 def ri(a,b):return arb(a).union(arb(b))
 def approx(v,m):
@@ -103,7 +104,7 @@ def check(x,y,ex,ey,tree,idx,threshold,upper):
             if n[6]:
                 stack[sp]=n[7];stack[sp+1]=n[8];sp+=2;continue
             for v in range(n[7],n[8]):
-                j=idx[v];diff=x[i]-y[j];d=k.d2(diff)
+                j=idx[v];diff=x[i]-y[j];d=norm2(diff)
                 lim=threshold-ex[i]-ey[j] if upper else threshold+ex[i]+ey[j]
                 if (upper and d<lim*lim) or (not upper and d>lim*lim):counts[1]+=1
                 else:counts[2]+=1;sample=i
@@ -127,7 +128,7 @@ def tangent(a,ae,b,be,tr,boxes,ids,threshold):
             for jj in range(node[7],node[8]):
                 j=ids[jj];best=0
                 for h in range(2):
-                    for q in range(2):best=max(best,k.d2(a[h,i]-b[q,j]))
+                    for q in range(2):best=max(best,norm2(a[h,i]-b[q,j]))
                 if best<=(threshold+ae[i]+be[j])**2:bad+=1;sample=i
                 else:counts[1]+=1
     return counts,bad,sample
