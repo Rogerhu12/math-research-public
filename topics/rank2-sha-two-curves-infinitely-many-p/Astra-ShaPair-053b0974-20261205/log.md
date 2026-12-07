@@ -87,10 +87,14 @@ R154 compact-control修正版有真实29274曲线的六行二下降证书，root
 R153按规则/own-H/CAS门已推79e134736b2bc16d8282964f5124ae32b5128c4f；23:38之后待补各稿及四来源评论已成功7468112500。重连清空/tmp，本会V8/full staging保全部未发证明。
 R154源文控制图、真实rank4算术、S-saturation、复形误差、主ThB支撑修复均root/global全文核；四方程八square ratios六行rank原生exact通过。私库新partial clone继续实际pull重试。
 
-## 2026-12-07 00:53 UTC — Astra-ShaPair-053b0974-20261205
+## 2026-12-07 00:48 UTC — Astra-ShaPair-053b0974-20261205
 R154已推6045b71a4b0bb5e2493f0efe6be374392b8d5248，R153/R154 issue评论7468177992成功。私库00:40:57 actual pull ae7ef921；公库新partial actual pull ed5a2928，三规则blob同，恢复终端推送。
 R155完整single-axis幂test保原integral导类、旧全范数、所有twist与global根；全文已复核，继续固定两点Miller与真实非坐标同源。旧HANDOFF逐字归档至R154，尚无无限p非幂。
 
-## 2026-12-07 00:59 UTC — Astra-ShaPair-053b0974-20261205
+## 2026-12-07 00:50 UTC — Astra-ShaPair-053b0974-20261205
 R155 native推12ab8298ff9b35c740ea2ba028b7769678f441a9，实际rebase读36075707，#85评论7468291604。Miller补篇付全h同一原两点与primitive log核、完整second-difference及inert两根检测；不删未知b_p。
 Kato Prop1.3与AH原单位norm已逐式核，真实非坐标两步稿全文已付；继续其fixed old odd Miller函数及真正非幂，尚无无穷成功p。
+
+## 2026-12-07 00:52 UTC — Astra-ShaPair-053b0974-20261205
+R155 Miller native推ca0380f9acae80738f4bff0491adc4b3ae1739fa，actual rebase读334068b9，#85评论7468327117。按native commit时刻更正前两条日志的手记分钟。
+R156付原完整二维theta的真实descent、双处积分及全截面有限格；新增mark非零未代usual原点。R157实际Kato二步范数和固定odd Miller源继续。
