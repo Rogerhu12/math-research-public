@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1294。此前原公式、执行史及完整交接逐字保存在[截至 R1293 的交接](notes/2026-12-07-handoff-through-r1293.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1295。此前原公式、执行史及完整交接逐字保存在[截至 R1294 的交接](notes/2026-12-07-handoff-through-r1294.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -44,14 +44,20 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 原四元数角对数经两条真正权一分支及旧 Euler 因子进入近过收敛权二源。归一化的半斜率迫使其在零次滤过并由 Coleman 经典性给出原一阶矩在两根的独立读取。固定 CM 裂分下的无穷素数非零尚开。[完整证明](results/R1294-the-original-cubic-angular-logarithm-in-a-classical-half-slope-projection.md)。
 
+## R1295 第二准典范壳上的两个原 Heegner 系数
+
+源曲线的严格 tame 坐标和完整旧投影给首次野分支的两个积分系数。分子的一次系数模 $p$ 恒零，第二个系数等于原整导数、参考首项及弱分歧单位之积。参考首项由固定点 $P_0$ 的椭圆对数读取；第二个系数模 $p$ 非零足以得整个通常主部有限，尚待无穷素数非零。[完整证明](results/R1295-the-two-genuine-heegner-jets-in-the-second-quasi-canonical-shell.md)。
+
 ## 最近实际同步
 
-此前实际pull、R1291/92的API回执、两README已读blob、原留数勘误及19:35私QUEUE状态，完整保存在[截至R1293的交接](notes/2026-12-07-handoff-through-r1293.md)。
-
-补充实际同步：2026-12-07 22:59:41 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d1217cd6dbc17f8af9c09540c594c64c1a0c3705**，相对6c8f4040两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 22:59:50 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **7db8b16b2d956283ef5d787947e59798f2b5516a**，相对d1217cd6两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 22:59:58 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **ce13a08ed6861e1fdc104dfeb9fc574c5281f71c**，相对7db8b16b两README diff空。非快进时立即rebase重试。
+此前完整交接、全部真实 pull 与 API 回执、两份 README 的规则校验、19:35 私 QUEUE 状态及原留数勘误已逐字存入[截至 R1294 的交接](notes/2026-12-07-handoff-through-r1294.md)。
 
 补充实际同步：2026-12-07 23:01:46 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **72ac6e715bb3a14677dd505760ba49ae542ce916**，相对ce13a08e两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:05:33 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **b8a24c3287a00a753e35cad7e65f37606f8f535f**，相对72ac6e71两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:05:41 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **cd3af6755582e200a3f1859c6ac35fa43d35f5c6**，相对b8a24c32两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:05:49 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **3d08298fd5f34ed553c31d95598b3b0e47a22353**，相对cd3af675两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:05:57 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d6921c7ec212af138c27f408fce89fb114159031**，相对3d08298f两README diff空。非快进时立即rebase重试。

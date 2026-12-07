@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1295（第二准典范壳上的两个原 Heegner 系数）**。源曲线的严格 tame 坐标和完整旧投影给首次野分支的两个积分系数。分子的一次系数模 $p$ 恒零，第二个系数等于原整导数、参考首项及弱分歧单位之积。参考首项由固定点 $P_0$ 的椭圆对数读取；第二个系数模 $p$ 非零足以得整个通常主部有限，尚待无穷素数非零。[完整证明](results/R1295-the-two-genuine-heegner-jets-in-the-second-quasi-canonical-shell.md)。
+
 - **R1294（真正立方角导数在经典半斜率投影的读取）**。原四元数角对数经两条真正权一分支及旧 Euler 因子进入近过收敛权二源。归一化的半斜率迫使其在零次滤过并由 Coleman 经典性给出原一阶矩在两根的独立读取。固定 CM 裂分下的无穷素数非零尚开。[完整证明](results/R1294-the-original-cubic-angular-logarithm-in-a-classical-half-slope-projection.md)。
 
 - **R1293（原四元数除子每个分裂素位的一致估值界）**。在前项同一原有向代数数上，二元格的向量值 theta 差为尖点形式。Petersson 范数、未归一 Hecke 系数与非本原项的 Möbius 恢复给所有分裂素位同时有效的估值上界。仍须证明真正的原局部算术非零。[完整证明](results/R1293-a-uniform-bound-at-every-split-prime-of-the-native-quaternion-divisor.md)。
