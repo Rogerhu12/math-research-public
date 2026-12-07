@@ -31,3 +31,5 @@ root全文核ce930c61/76e46b5a；固定角权重、M格点四次矩、六次矩/
 **R2116：两个真实极点的同一三次特征**（已证明）：[完整证明](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)。每个$p>37$、$p\equiv2\bmod3$及任有限预检集，有无限非CM原$J$，恰两pole且各价$-4p$、两个实际Tate参数均为$p$次幂，并在预检集及$p$处与$A_1[p]$同模；所有$p'>37$却全满射。真实$\chi_b=(\lambda/\psi_1)^4$在两pole须满足相反CM取值，循环三次域的tracezero范数把全部正活动支撑送入共同字符核，给全局矛盾。可加任多任大估值一接触，单行仍各有全部相位。全局有理三次类及旧无界分母族不重计；一般相容支撑、无指定极点的原$J$仍留。
 root全文核84ff79eb/c2c39eca，完整CRT次序、p处同好SS模块、2处原Cartan唯一性与两pole真实Tate参数均付；R2052原VI–VII比对明确，旧global cubic class不重计。
 22:41 native重置后部分重建公库22:42:59 actual pull读e8c6f31947cf8323334d5e41a1ed4fb9e268f29d，两README未变；私pull超时仍退避，最近成功22:30:06。open改写前逐字存through-R2112-CM-size，继续全t强化、原halfpoint和全称反向门。
+
+2026-12-07 22:46:00 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADb34ecd60be1b03c4b95603d9181bdabc25c64df7；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。

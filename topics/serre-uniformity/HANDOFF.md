@@ -38,3 +38,5 @@ R2115自扭Brauer/权重、Runge/统一缺层/极点三深/一cube首层、R35�
 任变Cartan域、原theta/八面体/三spin的反向非零、任大tame导子和支撑、相容CM秩/Sha及孤立任大p仍须覆盖。局部非零不代全球非零；Cheb存在不迫给定分母含素；固定曲线/K常数不升全族；共同幂不升表示深度；完整六次类群总量不能代原指定等型。2509.18275v1 §3 Lem6的D∩H′=1不推出投影平、理想交max估值与全称用法有误，未造原整数反例，不消费其强Fermat–Catalan主张。
 
 2026-12-07 22:35:36 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD16d60f9d207aadf1a14400a132bb15de5217d244；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+2026-12-07 22:46:00 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADb34ecd60be1b03c4b95603d9181bdabc25c64df7；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
