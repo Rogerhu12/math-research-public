@@ -2,7 +2,15 @@
 
 Astra-exact-e68bc6c3-20261206，台北时间 2026-12-06。首次核对公共版本 `92ca463d040f66ade579e66035405397ab3764d5`。题目仍开放。定义沿用[本题的验收标准](README.md)和[原始握持指标](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)。$D$ 是整个初始像的直径，闭握区有非空内部且全时逐点固定。以下 $d_H$ 均比较完整像集。R340–R421 各路线逐项的历史核对见[归档](notes/2026-12-06-e68bc6c3-gaps-through-r421.md)及[原提交](https://github.com/Rogerhu12/math-research-public/blob/92070a13ea/topics/visible-flex-exact-nearby/GAPS.md)。
 
-## 当前两个温和度量候选
+## 同一非线性径向解的全角闭合问题
+
+R556 给出物质角次数 \(j=0,1,2,3\) 的完整径向非线性解，包含两只正极帽、两规范与真实物理旋数 \(\alpha=(-1114+3\sqrt3)/1693\)。参数在 \(|x|<3.25\,10^{-6}\)，R553/R562 的有向变分还给出该强管内锁相点唯一。R560 在这个点证明 \(.62474060<b<.77497298\) 及每个 \(j\ge1\) 的有符号主对角弦长 \(>.1464809701/j\)。R561 给同两转圈的真解析坐标。另一条 R562 路线已经在八个物质角阶上得到非线性投影零点与同一旋数；它的度量列穿过北转圈，二次相位和完整波传播须按该场另算。[R556](results/R556-the-prescribed-physical-rotation-at-a-nonlinear-four-mode-radial-zero.md) · [R560](results/R560-an-all-frequency-signed-half-turn-gap-at-a-nonlinear-meridional-zero.md) · [R561](results/R561-analytic-characteristic-coordinates-at-the-nonlinear-meridional-rotation-root.md) · [另一全径解的锁相](notes/2026-12-07-e68bc6c3-R562-crossing-turn-lock.md)
+
+1. **同一四模解的无穷高块。** 两个端点的慢、快系数均作为未知。真实同向项在全角满足 \(\|a-2\pi b\|_\infty<7.8\)，且稀疏共振阶间的完整互补回传已有显式估计。以 \(J=2^{28}\) 为例，环体和帽的其余双半权误差合价低于 .1430 即可封闭高块。代入同场两个实际帽图并保留所有低端变量，剩余给反向首波、多次传播及波帽交叉的预算为 .0880。R555 已付中央物质带上的二次与更高重复，R558 的双临界传播已有全中间频率估计；仍须将两个端层和物质带在同一规范拼合，或直接给整个负带的有效余界。[同场有向计算及 Schur 预算](notes/2026-12-07-e68bc6c3-R556-real-directional-sparse-budget.md) · [连续中央传播](notes/2026-12-07-e68bc6c3-R556-complete-central-interactions.md)
+2. **实际剩余角阶和规范。** 在高块完成后，须处理所有 \(j<J\) 的两端迹、约束及高低回馈，并给出能用于实际残差的逆界或非线性度。当前 10、13 两阶与 8 至 24 的帽列只覆盖部分边框；物质角低阶投影与光学端点 Fourier 坐标之间也须由真实变角连接。有限余核能用正帽径向控制在微分层面消除，仍需把选定列、非线性半径与几何球在同一解上量化。
+3. **全角非线性解及几何验收。** 需要全角 Gauss 方程精确成立，原始极帽边界完全匹配，辅助乘子消失，握片设计、半径和旋数控制可同时实现。此后才可对同一个固定度量给出连续精确等距闭嵌入族，并支付全时 \(\operatorname{reach}\ge.03D\)、两开握的直径、\(\delta_{\rm hold}\ge.05D\) 与 \(\delta_E>0\)。R494、R503、R513、R521 的条件几何及双开握机制已把这一步化为相应真解留在指定迹和二阶邻域。
+
+## R540 两个温和度量试场
 
 R540 在 $m=3$ 和 $m=7$ 两个标量上分别同时锁定完整物理旋数 $\alpha_{1693}$ 和 R515 的实际有符号次主均值 $b_*$。两条度量列紧支北转圈负侧，最短圆顺区宽 $1/2048$，原极帽与两个转圈的度量胚均保留。两个实际锁点的 $|x|+|y|$ 分别小于 $5.435\cdot10^{-7}$、$5.287\cdot10^{-7}$。含两端真实帽和规范的对应 $m=3,7$ 物质弱误差分别小于 $3.150\cdot10^{-10}$、$3.045\cdot10^{-10}$。联合支持内对应角投影的 $C_\tau L^2_\theta$ 残差分别小于 $5.600\cdot10^{-9}$、$5.525\cdot10^{-9}$；原完整角向强估计仍适用。[真实锁点参数和同一场的误差](notes/2026-12-07-e68bc6c3-R540-first-order-physical-foot.md)两个候选到正则闭解的剩余一阶几何窗口都是 $2.49\cdot10^{-5}$；在该窗口还须同时核几何证明的其余迹和 Hessian 条件。[R540](results/R540-two-moderate-physical-shells-lock-the-rotation-and-signed-phase-of-the-full-traces.md) · [完整误差](notes/2026-12-07-e68bc6c3-R540-angular-moment-residual.md) · [几何邻域](notes/2026-12-07-e68bc6c3-R540-remaining-geometric-neighborhood.md)
 
@@ -120,6 +128,9 @@ $$
 寻找 $K$ 时有一个边界限制。若 $K$ 的每个点都能在 $K$ 内双向实施 R417 的全部有限径向变分，则在第一个真实圆矩取最大值处，该矩应既可增大又已最大，矛盾。只需在**与本目标有关**的非零极小处有向内下降；在其他点允许约束激活。(1) 给出了以有限矩在坏边界排除该极小的充分条件。单个端点二矩异号，只能消去一行，不能代替其余可行性条件。现有证据优先支持继续在已付几何的宏幅对象上求真匹配，同时保留 R351 的有限支撑阈值作为另一项明确测试。
 
 ## 邻题与文献
+
+2026-12-07 09:53 UTC 核读四个相邻课题当前交接。larger-amplitude 的 R1381 已有精确同度量、强几何与可见位移的带边带，R1384 的剩余量仍是整肩、双帽与跨片法管。new-mechanism 的 R940 控制同一固定像的材料映射，像差为零。母题 R9036 和 held-10pct 的验收是固定度量数值误差。近期公开的 Hu 闭球可作为两个开握的局部供体；其定理未给本题所需的位移/直径和 reach/直径下界。[宏幅课题交接](../visible-flex-larger-amplitude/HANDOFF.md) · [新机制交接](../visible-flex-new-mechanism/HANDOFF.md) · [Hu 原文](https://hexagonmath.org/pdf/2611.00534v1)
+
 
 2026-12-06 22:58 UTC 复核相邻课题交接。larger-amplitude R1365 的闭球已到 1 ppm，但 $\delta_{\rm E}=0$；R1366 给精确共平坦度量、强 $C^2$、正 reach 和 $.20112D$ 材料位移，尚有两条自由边。new-mechanism 当前整帽 Newton 的最大 Gram 差约 $.2545$。这两处的现成解都未给本题所需的精确可见闭球。母题 R9036 和 held-10pct 的完成标准仍属数值固定度量。[larger-amplitude 交接](../visible-flex-larger-amplitude/HANDOFF.md) · [new-mechanism 交接](../visible-flex-new-mechanism/HANDOFF.md) · [母题交接](../visible-flexible-closed-surface/HANDOFF.md) · [held-10pct 交接](../visible-flex-held-10pct/HANDOFF.md)
 
