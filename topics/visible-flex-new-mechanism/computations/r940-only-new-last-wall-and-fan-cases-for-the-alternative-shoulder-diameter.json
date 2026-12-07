@@ -1,0 +1,7 @@
+{
+  "source": "740068e9954e6a2c6d98911026bd316a80345358",
+  "only_label": "LH+7/2",
+  "retained_sphere_half_lower": 6.283084,
+  "retained_whole_wall_half_lower": 6.7,
+  "rule": "last visit to the planar cylinder is horizontal at a minimizing reflection-plane foot"
+}
