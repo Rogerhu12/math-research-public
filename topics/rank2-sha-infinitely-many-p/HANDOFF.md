@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1291。此前原公式、执行史及完整交接逐字保存在[截至 R1290 的交接](notes/2026-12-07-handoff-through-r1290.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1292。此前原公式、执行史及完整交接逐字保存在[截至 R1291 的交接](notes/2026-12-07-handoff-through-r1291.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -16,15 +16,9 @@ R1276 的 $Q(s)$ 与倒数变换各给 248 非挠点且两组不交。R1277 由�
 
 R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278 对两个秩二模型给真实惰性混合高度与 signed 二阶数门；R1279 保留 Weil 纤维的运动系数与逆圆分扭。R1280–R1285 的原立方杯积、固定域模单位及 Bianchi 读数见逐字归档；固定供体非零仍须转到原 signed 投影。
 
-## R1284 的实商及有理迹
+## R1284–R1288 的有理迹及固定全局类
 
-[完整证明](results/R1284-the-real-cubic-cup-quotient-and-rational-character-traces-at-all-precisions.md)。$A=E_{-72}$ 解析秩一，$B=E_{-8}$ 解析秩零。在固定三次框与相反 signed 单位上，两个真实杯积给 $R=\mathscr L_{-648}/\mathscr L_{-8}$，$\sigma R=\iota R$，故 $r_p=[t^2]R\in\mathbf Z_p$。首个非负有理迹模 $p$ 等于 $s^{-d}r_p$；对任意 $h$，(6) 的有符号有理迹模 $p^h$ 等于 $-s^{-d}r_p$。若无穷个惰素各有某精度非零，即得原目标；固定秩零分母在这些素数为单位。首层迹正仍须排 $p$ 整除。
-
-**R1285–R1287。** 固定域 Heegner 除子的 Siegel 单位配对保留两个运动纤维及固定域余限制。原范数差在每个原始除点的估值与奇 tame 角已付；相对 Jacobi 变形的两处二挠碰撞在同一 Honda 端点给原矩 $8J_{\pm,k}$。固定 $11^C$ 投影后仍须原零阶整轨的低矩非零。全公式与执行记录见本页首段的逐字归档。
-
-## R1288 的首层固定分母迹
-
-[完整证明](results/R1288-a-fixed-denominator-positive-integer-trace-of-the-original-first-layer.md)。BKO 的 $c_1^-$ 在整个第一层负号形式点格给出正规基，非平凡 resolvent 估值均为一，$\delta_\chi(v_+)$ 估值为负一。参考 $E_{-8}$ 的两原中心值乘积除以 $p^2$ 后是单位。固定清分母的 Rankin 迹因此成为非负有理整数，模 $p$ 非零等价 $r_p$ 是单位；其无穷非零频率尚开。全精度仍可用 R1284。
+固定曲线 $E_{-648}$ 的原 Rubin 商二次项由任意精度的有理迹读取。首野层通过整个参考形式点格得到真实单位及带固定分母的正整数，仍须排除它在无穷素数处的整除。固定域 Heegner、双原始除点、两条 CM Jacobi 碰撞与更早完整公式见本页首段归档。
 
 ## R1289 固定四元数代数上的原未平方一阶矩
 
@@ -38,8 +32,14 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 固定分裂素理想 $\lambda\mid11$ 和指数 $C$，在一个正密度惰素集合上，同一个 $11^C$ 项相对 Galois 范数在全部 992 个原标记上消去位移后的椭圆单位。指定 Honda 矩正好等于剩余相对 Jacobi 商在此循环轨道上的归一化完整迹。原始除点处的非零范数差在此投影中全消，低矩的跨素数非零仍待证。[完整证明](results/R1291-a-fixed-length-old-conductor-norm-for-both-original-honda-moment-systems.md)。
 
+## R1292 两个原 toric 分量与全部偶球面上的一个代数对数
+
+两条原曲线在同一固定四元数代数的真实局部测试及全部偶球面给出未平方导数的有向代数对数。一个多素同球面的代数数同时实现各个不同惰素的原整同余，保留全部旧权、素数幂的两项球面差及固定非零归一。其在无穷素数上越过指定整除界仍待证。[完整证明](results/R1292-the-two-toric-packets-and-one-algebraic-logarithm-on-all-native-quaternion-spheres.md)。
+
 ## 最近实际同步
 
 2026-12-07 22:36:07 UTC 已实际 git pull --rebase --autostash 至 origin/main **f69fbdbaecba407c6797c00fb0b82356e0fc9482**，相对 d082c10e 两 README diff 空。此前全部 pull、固定 README blob、19:35 私 QUEUE 状态和原留数勘误逐字保存在[截至 R1290 的交接](notes/2026-12-07-handoff-through-r1290.md)。上次实际同步后至迟一小时再次实际 pull。
 
 2026-12-07 22:43:49 UTC，原发布会话中断后以 GitHub Contents API 逐件核验并补齐 R1291。已在提交 4d76caf8ac9bf32dc5b26a3e831d7cfc2d34bb36 读取根及题 README 的 blob，分别为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb，均与已核规则一致。上段的 22:36:07 UTC 保留为最近一次有回执的实际 pull。
+
+补充实际同步：2026-12-07 22:46:09 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **e15b815842d22f4235f36aebe1e57e2002ad4504**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
