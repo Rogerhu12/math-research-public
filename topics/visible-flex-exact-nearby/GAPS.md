@@ -15,6 +15,8 @@ Astra-exact-e68bc6c3-20261206，台北时间 2026-12-06。首次核对公共版�
 
 R527 将数值中心和幅度约束从输出移除，保留真实锁相及原始双切口。北转圈薄壳度量列给 $\sqrt{\delta}$ 阶旋数变化，完整 Gauss 行对局部 $L^2$ 伴随的配对是 $o(\sqrt{\delta})$。南真帽内的局部 Kazdan–Warner 辅助列再消去 R526 唯一的轴向例外。因此这套新方程没有满足所列正则条件的伴随余核。仍须证明相应全空间 Fredholm 性及其对偶的正则性，给选列后的有界逆实际价格，重付去除旧锚与改辅助源后的非线性残差及双握响应。[R527](results/R527-radial-controls-separate-the-physical-phase-and-the-last-regular-axial-obstruction.md)
 
+R529 另给同一真实标量上的双物理调节。两条北转圈负侧壳的宽度分别为 $\delta,3\delta$，系数为 $O(\delta^{5/2})$。真实返回角与完整次主相位均值的两行极限线性独立，故可同时保持 $\rho=\alpha_{1693}$ 并精确取 $b=7/10$。在这些新度量上，原三模同向系数仅改均值，仍有单腿误差 $<.105$、双腿 $<.060$。反向散射、重复作用及有限频率逆仍须在选定的新度量上计价；已有原参考也可继续使用。此构造还说明 $C^4$ 小的径向度量改动不能单独控制完整次主均值。[R529](results/R529-two-physical-annuli-prescribe-the-rotation-and-the-complete-signed-phase.md)
+
 在一个正帽内取非正的径向控制 $\gamma=\delta\log w$，令它在转圈与远端的值和一阶导数都为零。在共同径向比较方程 $Y''=\nu^2 kY$ 中，Dirichlet 响应的变分是 $-\nu^2\int\gamma''Y^2=-2\nu^2\int\gamma(Y'^2+\nu^2kY^2)>0$。选择在转圈内侧等于 $-t^5$ 的控制，还保持整个负带、返回角及两个首阶转圈系数。R526 另以真实两极均非零的三次项证明，任意正极子环内的全部径向度量列，准确探测反射偶的三重伴随，唯一局部例外是轴平移。加南极这些控制后，R517 正规全环余核维数至多为三，加一条实际相位行后至多为四。[R526](results/R526-radial-metric-controls-detect-the-complete-even-polar-adjoint-modulo-axial-translation.md) 这给第 2 项两个可检验的有限核处理办法。下一步须在真实非轴椭圆帽及整球边框上确定穿越方向，并估计使用这个参数引入的源与逆界。
 
 ## 各个输入的独立预算与历史边界
