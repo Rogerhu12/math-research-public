@@ -9267,6 +9267,14 @@
       "git_blob": "1429d282022437c6466e18b48ab8543677f1c339",
       "source_commit": "bc6e948f346b46d2595fac6d4ba6923c7d8fac6c",
       "producer_script": "read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/run.json",
+      "bytes": 2140,
+      "sha256": "5f273049ddac6511aab4b4ee35c84429551cc144713f5b8b6d42356899dbbd4c",
+      "git_blob": "91e9d9090e9ddb764264db35156efcf3eaadae9c",
+      "source_commit": "c1db64a65933fd8812b7ffda9ddc37c30cfaa3f8",
+      "producer_script": "read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.py"
     }
   ]
 }
