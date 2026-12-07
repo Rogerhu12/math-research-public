@@ -1,0 +1,55 @@
+# The counterpropagating first wave at the actual twenty-five-mode rotation root
+
+Use the physical nonlinear solution of [R580](../results/R580-the-prescribed-physical-rotation-at-a-twenty-five-mode-meridional-zero.md), its [signed mean and arithmetic](../results/R579-the-signed-physical-phase-at-the-unshelled-twenty-five-mode-zero.md), and its [true labels](../results/R582-analytic-characteristic-coordinates-at-the-twenty-five-mode-rotation-root.md). In the R518 matching row with \(\sqrt{|j|}\) at both ends, the first interaction after retaining both same-foot plane terms costs the following. It includes the whole different-foot interaction, both Hardy signs and all departures of the two exact waves from the planes. The characteristic variable is \(u=3(x+s)\) and the frequency is \(n=3j\).
+
+| \(J\) | \(2^{60}\) | \(2^{61}\) | \(2^{62}\) | \(2^{63}\) | \(2^{64}\) | \(2^{65}\) |
+|---|---:|---:|---:|---:|---:|---:|
+| Upper norm | .446223 | .256724 | .155033 | .098691 | .066153 | .046409 |
+
+The \(J=2^{62}\) high matching block has inverse norm below **4.769 provided that the two actual raw Frobenius cap errors at this or a smaller cutoff sum to at most .35**. This last condition is a separate cap input. The central estimates in the table are unconditional. Even after meeting the cap condition, retaining every \(0\le |j|<2^{62}\) as a border leaves \(2^{62}\) absolute frequencies. A smaller working border requires additional complementary bands and their exact feedback. The published four-mode border with 62225 frequencies uses a different field.
+
+[Q160 arithmetic](2026-12-07-e68bc6c3-R580-counterpropagating-wave.mjs) · [Complete R580 repeated and remote interactions](2026-12-07-e68bc6c3-R580-complete-wave-interactions.md) · [Full physical root cancellation](../results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)
+
+## Fourth derivatives and the volume variation
+
+Write \(q=-k,\ D=r_+r_-,\ D_u=\partial_\tau|_u,\ D_0=\partial_\tau-(M/C)\partial_\theta\). The actual residual potential is \(U=P/D-V_0\), with \(P=-q''/(4q^2)+5q'^2/(16q^3)-Hq'/(4q^2)+B/q\). The six scalar-input comparisons and all metric enclosures in the linked R580 interaction proof hold for this solution. Its scalar increment, including the pulse, has physical angular degree 72. The genuine projected differentiated equation has mass \(-P_{24}(C/W^{3/2})P_{24}\ge .020\); the underlying bounds are \(-C>.385,\ W<7.04\). Supremum evaluation on the 25 cosine modes has norm 7 in normalized \(L^2\). In solving for each new highest time derivative, freeze it at zero on the right before applying this mass inverse. The frozen \(\kappa\) column remains in both differentiations, with \(|\kappa|<4.506\,10^{-11}\) and the three raw profile inputs \(2,2.238,4000\). Its two appearances of \(C\) are independently enclosed as in the R566 recurrence.
+
+The source propagates the normalized bivariate coefficient \(\partial_\tau^i\partial_\theta^j/(i!j!)\) with positive convolutions. The background is the verified R566 polynomial enclosure on the complete true annulus. Add at scalar time orders \(0,1,2\) the respective real bounds \(1.36\,10^{-8},6.7\,10^{-7},.0001\) times \(72^j\). With the actual field-dependent denominator floors this gives the following global estimates on either side of every material knot:
+\[
+ |Y_{\tau\tau\tau}|<1.761\,10^7,\quad |Y_{\tau\tau\tau\tau}|<5.94\,10^{14},\quad
+ |B|<8.3\,10^9,\quad |D_uB|<2.8\,10^{17},\quad |D_uH|<8.1\,10^9 .
+\]
+Here \(Y=v-v_b\). The actual exterior radius computed through the projected equation gives \(|Y_{\tau\tau\tau}|<65\) outside both .0008 collars. The same inequality holds inside both .000019 collars by the physical root bounds in R579. With 65 substituted before the fourth-derivative solve the three bounds improve to \(2.04\,10^8,2.11\,10^{14},4.1\,10^6\). The actual total low field solves its finite radial differential equation, the smooth compact pulse and fixed column are retained, and the original whole field is at least \(C^3\) across its finite material partition. Consequently \(U\) is continuous on every retained characteristic. The piecewise derivative used below integrates through every such knot.
+
+For positive inward distance \(t<d=.0008\), set \(l=(\log\sqrt\mu)'\), \(h=\pm H\), \(w_1=l-h\), \(\mu=q/t\). The scalar metric enclosures used in R566 still contain this parameter box. They give \(2<\mu<36,\ |\mu'|<116,\ |\mu''|<9,\ |\mu'''|<3090\). The new field part of \(|D_0h|\) is bounded by \(2.646(5.505)\); \(|h_\theta|<.189\) is unchanged because it uses only the three mixed third derivatives and the six smaller R580 slots. The same-cell original \(.14<Q<17,\sqrt\mu<4.54\) enclosures hold. Thus \(|w_1|<60,\ |w_1'|<2000,\ |l''|/2+|ll'|/2+|(hl)'|/2<3\,10^5\). The opposite-leg rate correction remains bounded by \(1600t^{3/2}\), since its numerator is at most \(2(4.54)(.189)(17)e^{2(24)d}/.14^2<1600\).
+
+Apply the twice-subtracted pole identity of R566 on the true curvature-normalized foot. In the notation there,
+\[
+ U={N\over qD}+\Delta,\qquad
+ N={5P_0\over16t^2}-{l'\over2}+{l^2\over4}-{hl\over2}+B .
+\]
+For \(b=\sqrt\mu\,r_{\Phi,-}\), its maximum ratio over a collar is below 1.10 by integration of \(60+1600t^{3/2}\). The positive kernel \(3\sqrt y/2\) for \(3s_\Phi/(2t^{3/2}b)\) gives the constants \(d_2,d_1,P_2,P_p\) in the source, and \(|(P_0/t^2)'|\le (P_p+2P_2)/t\). This is the R566 kernel inequality with the new \(w_1,w_1'\), retaining the same \(1600t^{3/2}\) remainder. For the true angular change the forward label bounds in the complete R580 interaction proof give \(m>.6395,\ B_2<42,\ B_3<50000\) in physical angle. Thus \(|\Delta|<10^6\) by subtracting the midpoint Taylor terms in the two reciprocal pole factors, and
+\[
+ |\Delta'|\le {2(1.60)(5/36)\over t}
+ \left({4B_3\over3m^3}+{12B_2^2\over m^4}\right)+2000 .
+\]
+The integral comparison gives \(s_\Phi'/s_\Phi<1.60/t\). The actual real bound \(|zr_-U|\le20000t^{-1/2}\), \(\mu>2,\ r_->1/1.89\), gives \(|U|<27000/t\); since \(qD/t<36/.59^2\), this implies \(|N|<3\,10^6\). Cauchy on the actual .0008 strip gives \(|D_u\log D|<90000\), using \(r_\pm>1/1.89,\ |r_-|<3,\ r_+<1/.59,\ z<1,\ |H|<24\). These comparisons bound both endpoint values of \(U\) and the integral of its derivative for each cutoff \(t_0\) in the source.
+
+On the exterior \(\int |P|<4.121\,10^9\), \(\int |q'''|/(4q^2)<.680\,10^{15}\) by the R566 positive radial table, with all original parameter displacements included. All terms in its remaining differentiated polynomial are positive. Their new coefficients are bounded by 1.90 times the old ones, since only the bound on \(D_uB\) increases, from \(1.13\,10^{14}\) to \(2.11\,10^{14}\). Thus \(\int|D_uP|\) without that \(q'''\) term is below \(1.90(2.282\,10^{15})\). The opposite cosecant pole on this exterior costs the same bound, since the real action to either moving root is \(>.49d^{3/2}\).
+
+Integrate by parts on the material characteristic. The volume \(zr_-d\tau\,du\) and the opposite phase derivative \(-6zr_-\) cancel; primitive evaluation costs \(1/(\sqrt{.30}\,J)\). The two cross terms in the sine waves have modulus \(1/4\) each. This gives the final multiplier \(1/(18\sqrt{.30}J)\) on the total variation with both endpoint charges. In the discarded two collars the two absolute density powers in R580 give mass \(2.646(2.389211+10.643272)\sqrt{t_0/d}+(6.084563+.387734)(t_0/d)^{3/2}\). On the retained part the plane-wave error at action \(s_e\) costs \(10/J^2+1.453(1.00001)5/(54Js_e)\). Integrating the two positive powers on \([t_0,d]\), with \(s_e>.49t^{3/2}\), gives the column of upper bounds. This counts the exact normalization \(2/3\) and both Hardy signs.
+
+## The cap gate and the exceptional frequencies
+
+The single-leg profile \(q_{\rm leg}=-\int U\,ds/2\) obeys \(\|q_{\rm leg}\|_\infty<(2.102)(1918)/2\). Indeed \(ds/d\tau|_u=zr_-\) and \(zr_-/\ell=(1+r_-/r_+)/2<2.102\) for \(\ell=\partial_\tau s|_x\). D3 reflection gives the other leg. The real mean-zero round-trip multiplier has norm \(B<1360\) and \(\|(q_{\rm leg}-3\pi b)/3\|<700\). The .00016-strip bound on the full integrated characteristic density is \(10^{44}\), including the moving endpoints. Geometric summation after a contour shift gives a two-sided tail \(<10^{-12}\) past \(K=10^6\) for both profiles. The same-foot Hankel prices use indices at least \(2J\).
+
+Take \(T=10^8,\ J=2^{62}\), \(E=\{j\ge J:j\,\mathrm{dist}(j\alpha+b/j,\mathbb Z+1/2)<T\}\) on both Hardy copies. Since \(\mathrm{dist}(k\alpha,\mathbb Z)>.09615/k\) for \(k\ge1\), and \(2(T+.708)/J<.09615/K\), no two different magnitudes in \(E\) differ by \(K\) or less. The complementary diagonal has modulus at least \(4T\), by concavity of sine on \([0,\pi/2]\). The full same-foot multiplier therefore costs \(<10^{-12}\) from \(E\) back to \(E\). This step requires no global small real bound on the nonconstant multiplier.
+
+Let \(e_S+e_N\le .35\) in the actual double-halfweighted Frobenius graphs, keeping every smaller exterior slow and fast trace in the border before taking the high equations. Test the northern raw graph with its adjoint. The direct linear cap coefficients cost \(1/\sqrt3+\pi(T+.708)/J\) on \(E\), and \(2/\sqrt3\) globally, by the exact two-port cosine identity of R561/R566. For the mixed cap terms the whole two-component wave deviation has norm \(<12000\): the first centroid variation is at most \(1.89^2(1918)\), followed by the endpoint change factor \(2.312\sqrt3/3\), and the directed higher-order terms cost \(<1\) at this cutoff. The intervening \(P_JD^{-1}P_J\) in each mixed product supplies \(1/J\). The positive ordered formula of the complete R580 interaction proof at \(J\) gives a matching error \(<10^{-12}\) for all orders two and higher. Include the mean fractional normalization as in R561 with its former constants \(10,7.8,2.435\) replaced by \(700,1360,2.23\). The bound \(10^{-9}\) covers all these corrections, the Fourier and Hankel tails, and the pure two-cap product. With \(c=.155032489\) before decimal rounding, use
+\[
+ h=c+(1/\sqrt3+\pi(T+.708)/J)(e_S+e_N)+10^{-9},\quad
+ o=B+c+(2/\sqrt3)(e_S+e_N)+10^{-9},\quad v=4T-o .
+\]
+The full exceptional Schur perturbation costs \(h+o^2/v\). Reconstruction costs \((1+o/v)^2/(\,.5714555-h-o^2/v\,)<4.769\). This is a bound for an infinite compression. It retains all intermediate angular orders in each physical cap and the physical central propagator.
+
+The width of the root shoulder between material distances .000019 and .0008 is where the present bound on \(D_uB\) is largest. Its absolute contribution to the variation uses \(2.8\,10^{17}\log(.0008/.000019)\) at each end before the density factors. Angular fourth derivatives of the turning-circle impedance do not appear in that term. A finite-border proof can use the exceptionally sparse diagonal and additional complementary bands, or move the large signed meridional term into a separately verified reference transfer. Such a change must also transform the inhomogeneous third constraint slot, both physical end maps and their return through the remaining angular orders.
