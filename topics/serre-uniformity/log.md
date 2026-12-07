@@ -199,3 +199,14 @@ R2095模四补充已成功c87c33ede2460d24ad656139addac7874a900cbd/blob3d5165dce
 16:14:39 kummer note409后立即16:14:52 rerun产生上述双实际pull；root亲读全日志。16:22代理API403限流，待交补文全保。执行器短暂恢复后root独立稀疏部分克隆/dev/shm/serre-root-sync-20261207并实际git pull --rebase成功：16:26:45 UTC HEAD1a0d59c987caac3067a1da3704b2b6e5f7a1529c，公根及题blob仍b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810，二规则不变；session53498全部终端输出已root收齐。随后环境再次offline，保留完整稿并继续API恢复/数学核验；私库仍以16:15实际收据计，下次双pull不晚于17:15。
 
 16:30:29 API恢复后kummer即时触发最新实pull，2026-12-07 16:30:58 UTC公库实际git pull --rebase成功HEADc3c5828515f280e790dc6f6243e05da11acfa2d8；16:31:04私库成功HEADafc2d36c24373574f0f563c40d5f0c5e2e594ea1。run47758374113/job146797230230完整setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤17:30 UTC。 root亲读全日志才按fresh主线写本次正式SC结果。
+
+
+## 2026-12-07 — R1933原四/八层同系统中央零补充
+
+**R1933应用补充：原四/八层任意Cartan号与p处分歧的同系统中央零**：[同一R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)。原单极点两parity各≳p^(1/3)活动PS型，每型每g承载真实四线块或同g两八线块；两值乘积零且各正号。偶型内≳p^(1/3)/logp个g的固定η−4/η−8标量非零，指定原三维单因子至少双零，原四次域扭后增秩，δ奇时至少三零。J>1728真S3二域时四线每个活动g均单因子双零。R1936两块及首槽是旧输入，不重计；主系互逆扭使共导平方自由，p未歧与ε=δ限制已去掉。指定反向非零、二/四活动交集和首脱16仍缺。
+
+冻结源16bace5db231fc20a94569f7bca256a5c5081af0/blob4e8271cbff33d470aa527b87e3a122448f1ef749全文根审，kummer独核群/两Tate四提升，固定标量矩源e648aa2ba0deb1e650418ab6b71ed40d2fe826f1全文根审。R1932/33及R1936 blob0bc580ed5d12a56f2f692b742d27ec9569304900根读，明确八线分解和固定伴随早已登记；只把新ram-p/任K桥、同g两块和固定标量计数消费者加入R1933。Zhang原刊ThA第28页与AstBSV1 Ass6.3/ThB/Cor8.2直接核，严格性使用已刊R2113四稳定证明，不将一条非晶类误称全部Selmer为零。
+
+16:34 height单点note409后执行器pull502，立即触发真实双库pull；2026-12-07 16:35:25 UTC公库实际git pull --rebase成功HEAD575e3ef776a6d2c35aaf7fcd9d4cc26874338479；16:40:36私库成功HEADecd39e46a556445228f876e2f3a26a2ba3500052。run47758374113/job146800508637完整setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤17:35 UTC。
+
+R2113尖型补充已成功2c2b0167a0258ceeaebee0511307be95b4f01a69/blobbc5fec25c5f69f61137918ef00089034b9c4356d，完整回读同文。单点逆Selmerroot全文及全p s≥2h/W=V局部恒零补充已核，individualSelmer全文含w6/7真实Kummer点已核。CMray早期T=2^n、6^n族均撤回：最底Φ3(A^{3^k})由q≡1(P)迫P|A^{3^k}+1，p≡2(3)立方自同构迫p|A+1，原大p不可能，不能重计。新的三阶射线相位族仍待root全文核，未当作全排。旧HANDOFF逐字归档如下。
