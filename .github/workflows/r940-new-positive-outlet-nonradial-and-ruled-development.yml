@@ -1,0 +1,37 @@
+name: Nonradial common metric and long registered developable exit
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-new-positive-nonradial-and-ruled-20261207.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        strength: [0,1,2]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47750499099
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          name: new-side-disk-actual
+          path: hard
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_transport_a_nonradial_shared_positive_to_flat_transition_and_its_registered_long_ruled_annulus_at_the_new_side_disk.py hard out ${{ matrix.strength }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: positive-side-nonradial-ruled-${{ matrix.strength }}
+          path: out/
+          if-no-files-found: warn
