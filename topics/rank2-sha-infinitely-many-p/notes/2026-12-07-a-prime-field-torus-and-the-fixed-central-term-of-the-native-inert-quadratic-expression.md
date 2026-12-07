@@ -78,3 +78,98 @@ $$
 Indeed $\sum\alpha^{-1}=0$ and $\sum\alpha^{-1}y_T/(x_T-\alpha)=3x_T/y_T$. In the normalization based at $D_0=(-1,0)$, write $D_\alpha=[v']D_0$, $v'\in\mu_3$. Then $\alpha=-v'$ and $\alpha^{-1}=-\rho(D_\alpha)$ for the dyadic character $\rho([v']D_0)=(v')^{-1}$. With $e_T=-w_j(T)^{-1}$ the two minus signs cancel. If $\mathcal L_j^\vee=\sum w_j(T)^{-1}\mathcal E_1^*(z+T)\,dz$ is the genuine dual-weight completed-zeta sum, this gives $6K_j=(Q_\rho\mathcal L_j^\vee/dz)(O)/3$.
 
 Use the characteristic-zero identity $Q_\theta\mathcal L_{6-j}=2u_0^2\mathcal L_j^\vee$ from the translated formula. Direct dyadic convolution gives $\rho*\theta=3\mathbf1_{\{O\}}-\mathbf1_{E[2]\setminus\{O\}}$. The complete translation sum on $\mathcal L_{6-j}$ is zero because the three nonzero dyadic weights have sum zero. Thus $Q_\rho Q_\theta\mathcal L_{6-j}=4\mathcal L_{6-j}$. Evaluating at the identity proves (3). The quadratic terms remaining in (2) need an arithmetic comparison as $p$ varies before the nonzero central value $c_5$ could imply a conclusion about the usual primary group at infinitely many primes.
+
+
+## Two independent leading coefficients for the actual two-curve comparison
+
+For $m=0,\ldots,M$ write $u_m=[t^m]P_p$. The two actual native outputs in (2), for $j=1,3$, depend affinely on their **shared** $u_M,u_{M-1}$ for large $p$, after fixing all lower $u_m$. Their $2$ by $2$ coefficient matrix is the reduction of a fixed nonsingular algebraic matrix. This does not allow varying either input of the original functions. It means that simultaneous vanishing prescribes one specific pair of values once the lower coefficients are given.
+
+To see this, expand the orbit formula as $N_{p,j}=A_jP_p^2-2B_jP_p+C_j$ in rational functions of $t$, using
+$$
+ A_j=K_j-\sum_T\frac{b_T(1-t_T)t_T}{t-t_T},\qquad
+ B_j=-\sum_T\frac{b_T(1-t_T)t_Tp_T}{t-t_T}.
+$$
+They are regular at zero. In characteristic zero put $P_\infty=y\zeta(z)/x^2$ in this coordinate, and $D_j=A_jP_\infty-B_j$. For every fixed $r$, $P_p\bmod t^{r+1}$ agrees with the reduction of $P_\infty\bmod t^{r+1}$ once $p$ is sufficiently large: the missing entry $k_0$ in the integral formula goes to infinity, and the remaining binomial coefficients are reductions of the characteristic-zero ones. Thus a variation $s t^{M-r}$ through the mod $t^{M+1}$ input changes the right-hand side of (2) by $12s[t^r]D_j$, provided $2(M-r)>M$. If a polynomial satisfying all the marking conditions is wanted after this comparison, one reinterpolates its terms above degree $M$; these cannot affect (2).
+
+By (4), $tD_j=E_0P_\infty-E_1$. The fixed Fay identity identifies
+$$
+ D_j(t)=\tfrac16 y(z)\sum_{T\in\mathcal T}e_T F_{-T,2}(z).
+$$
+Indeed the sum of the $F_{-T,2}$ is $\zeta\,\beta_0/dz-\beta_1/dz$. Write $V_{j,r}=[z^{6r+3}]\sum_Te_TF_{-T,2}$. Since $y=-z^{-3}+O(z^3)$ and $t=z^6+O(z^{12})$, the two rows $([t^0]D_j,[t^1]D_j)$ are obtained from $(V_{j,0},V_{j,1})$ by the same invertible triangular transformation. The [Bannai–Furusho–Kobayashi expansion, Theorem 3.2](https://arxiv.org/pdf/0807.4007) expresses $V_{j,r}$ as $A^{-1}\sum_Te_Te^*_{1,6r+4}(-T,0)$, with $A$ the lattice area divided by $\pi$. These double-index numbers are absolutely convergent sums of $\bar z/z^{6r+4}$ over the appropriate translated lattice. Grouping the six generators of each ideal gives a common nonzero period factor for each column times the following Euler values.
+
+Write $\omega=(-1+\sqrt{-3})/2$. For $m=4,10$, take the unique generator $\alpha=a+b\omega\equiv1\bmod 2\sqrt{-3}$ of each integral ideal coprime to $f$. The congruence is $a$ odd, $b$ even and $a+b\equiv1\bmod3$. This choice is possible and unique because the six units map bijectively to $(\mathcal O_K/2\sqrt{-3})^\times$. Let $\eta(2)=1+\omega$ on $\mathbf F_{37}^\times$, cyclic with generator $2$, and put
+$$
+ L(m,j)=\sum_{\alpha}\eta\big((a+10b)/(a+26b)\big)^j
+                            \frac{\bar\alpha}{\alpha^m}.
+$$
+The two residues of $\omega$ at $37$ are $10,26$. The original twist character is $\eta$ or $\eta^{-1}$ on the ratio. Indeed the local extension obtained by extracting a sixth root of $37$ is totally ramified of degree six at each split place, and the product character is trivial on the rational diagonal. The latter follows also from $\psi_{37^j}((n))=\psi_0((n))$ for rational positive integers coprime to the conductor, by the conjugate split factors and the common value $-\ell$ at inert primes. A primary generator contributes no base-character factor. Thus the columns of $(V_{j,r})$ are proportional to the corresponding columns of $(L(6r+4,j))$ using one common orientation (the index $1$ is $1$ or $5$, and $3$ is $3$). Each individual value is nonzero by its absolutely convergent Euler product. The following elementary bounds also separate their ratios in both orientations.
+
+For $|\alpha|\le50$ the lower and upper endpoints after multiplying the real part of the sum by $10^{12}$ are as follows. The full sums are real because conjugation pairs the generators and inverts the ratio character.
+
+| $m$ | $j$ | lower | upper |
+|---:|---:|---:|---:|
+| 4 | 1 | 939978979118 | 939978979827 |
+| 4 | 3 | 1078788828188 | 1078788828897 |
+| 4 | 5 | 996824457078 | 996824457787 |
+| 10 | 1 | 1000289722158 | 1000289722868 |
+| 10 | 3 | 1000000631558 | 1000000632268 |
+| 10 | 5 | 999710452478 | 999710453188 |
+
+The primary lattice coset has Voronoi cell area $6\sqrt3$ and circumradius $2$, by scaling the Eisenstein lattice by $2\sqrt{-3}$. For $R=50$ the absolute tail is at most
+$$
+ \frac{2\pi}{6\sqrt3(m-3)}(1+2/R)^{m-1}(R-2)^{3-m}.
+$$
+In fact a point $z$ in the cell at $|\alpha|>R$ has $R-2<|z|\le(1+2/R)|\alpha|$. Integrating $|z|^{1-m}$ over the entire exterior gives the bound, which is below $0.015$ for $m=4$ and $10^{-12}$ for $m=10$. The table therefore gives
+$$
+ L(4,j)L(10,3)-L(4,3)L(10,j)<0\qquad(j=1,5).
+$$
+All entries of the jet matrix are algebraic by their rational-mark expressions. Its nonzero determinant remains nonzero except at finitely many primes. This proves the claimed independence for the two original curves. The table can be recomputed by the following integer summation, with a lower and upper rounding for each real summand.
+
+```python
+from itertools import product
+
+scale = 10**12
+indices = [(m, j) for m in (4, 10) for j in (1, 3, 5)]
+lo = dict.fromkeys(indices, 0)
+hi = dict.fromkeys(indices, 0)
+log37 = {pow(2, i, 37): i for i in range(36)}
+
+
+def multiply(x, y):
+    a, b = x
+    c, d = y
+    return a*c - b*d, a*d + b*c - b*d
+
+
+def power(x, n):
+    ans = (1, 0)
+    while n:
+        if n % 2:
+            ans = multiply(ans, x)
+        x = multiply(x, x)
+        n //= 2
+    return ans
+
+
+count = 0
+for a, b in product(range(-58, 59), repeat=2):
+    norm = a*a - a*b + b*b
+    if norm > 2500 or a % 2 != 1 or b % 2 or (a+b-1) % 3:
+        continue
+    u, v = (a+10*b) % 37, (a+26*b) % 37
+    if not u or not v:
+        continue
+    count += 1
+    phase = (log37[u] - log37[v]) % 6
+    for m, j in indices:
+        num = multiply(power((1, 1), (phase*j) % 6),
+                       power((a-b, -b), m+1))
+        num_real = scale * (2*num[0] - num[1])
+        den = 2 * norm**m
+        lo[m, j] += num_real // den
+        hi[m, j] += -((-num_real) // den)
+
+assert count == 712
+for key in indices:
+    print(*key, lo[key], hi[key])
+```
