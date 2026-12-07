@@ -446,3 +446,8 @@ R183 f1c15a94逐文件immutable核回；终端继续offline而Git-data CAS可用
 R99惯p全a稿13cb4ed1已root/global逐式核；真DFT/Ramanujan给Frobenius线，完整self组合二次矩的valuation精确取两原角最小值，未有NV。
 source-sync47785746563/job146515409019成功：public actual pull78e91f97于09:02:12，private e7aaac7b于09:04:35，三pins同；已更新H实际读点，不把API计pull。
 R183 residual、R184 exact level4 mask、R185 short quadratic probe及true m-component稿均获授权为无ref blobs保存，root续全文审，正式ref仍仅root写。
+
+## 2026-12-07 09:22 UTC — R183固定精度残余谱
+
+完整核Wiersema inertia两方向、CG scalar-Frob weight1与Katz filtration；固定Hecke测试排全部fixed-weight/unramified/reducible，只留原rho_G和wild ordinary。原m非半单及marked值不据此付。
+四条旧结果#85评论已退避补齐并精确回读；09:22 API core403未写ref，09:30终端恢复后fresh partial clone/actual pull，rule pins未变，转native提交。归档大results索引与旧H，链接作相对路径重定位。
