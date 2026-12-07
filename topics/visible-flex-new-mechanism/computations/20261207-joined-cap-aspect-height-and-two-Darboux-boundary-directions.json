@@ -1,0 +1,25 @@
+{
+  "base_kernel": "topics/visible-flex-new-mechanism/scripts/r940_released_spindle_cap_physical_six_jets_and_its_two_parameter_jacobian.py",
+  "four_parameter_kernel": "topics/visible-flex-new-mechanism/scripts/r940_release_the_two_higher_Darboux_boundary_modes_and_their_full_nonlinear_implicit_spatial_derivatives_on_the_joined_spindle_caps.py",
+  "density": "topics/visible-flex-new-mechanism/scripts/r940_hard_locked_radial_density_for_the_joined_shoulder_and_stereographic_spindle.py",
+  "order": 32,
+  "parameters": [
+    [
+      0.64,
+      -0.009,
+      0.00072,
+      -0.00028
+    ],
+    [
+      0.8,
+      -0.014,
+      -0.00052,
+      0.00031
+    ]
+  ],
+  "finite_difference_steps": [
+    0.003,
+    0.00055
+  ],
+  "source": "3a61f32e0e88d6074ea6059529452c2635e98802"
+}
