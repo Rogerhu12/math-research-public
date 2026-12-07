@@ -174,3 +174,9 @@ R105实际公开／私有pull在07:48:04.068486／07:48:06.708456 UTC完成，�
 336实际读取于08:10:21–08:10:53 UTC完成，08:11:22发布成功。原井与第三鞍均满足原受理条件；G5鞍幅5.62948837703 mm，净／膜／弯差3.24843561710e−10／+1.76318578963e−9／−1.43834222792e−9 J。净垒双源差.0000213662%，M11→M13差5.25261947%未过，已启动333的M15共母继续作必要空间核对。[30372字节实际井鞍](results/runs/47777281390/extension-1-read-a30-M13-third-saddle-section-and-signed-same-thickness-barrier/output/a30_K81_M13_actual_third_saddle_section_and_signed_pair_at_00365.json) SHA `ca3f64dcfc8ee96c3547b43f76b498fc40d54824686c208f370d1145f2db2899`，运行47777281390／1、源88915fec4768ec3cead5a2927eae2c669070b0d5。根与独立复核均以原源鞍减井重算，未用任务成功代替根受理。
 
 R106实际两仓pull于08:19:02.705208／08:19:05.957928 UTC完成，三README对象未变。[1548字节原记录](results/runs/47761635857/extension-5-rules-refresh/output/rules.json) SHA `c631dfc5bd07cc74845bfcfc16978b06124ef38f1ad0d8041e7685650fc909f3`，1700字节清单SHA `66b48687275eecc65cd4ff7b7be91195617bcbe4e068ed71dfbc41cfdd831185`。八份≤226旧复现历史经连续461行、45题头与逐段SHA重建后改作固定原文索引，原件保存在88915fec4768ec3cead5a2927eae2c669070b0d5；主线提交670b0f59fef2d376528c3c8d426a52a7cbff11ae，节省50476字节。
+
+### 第337批：0.4 mm软指自由270°原材料源的实际归档
+
+原319运行47743812913／job146380964454的计算步骤于08:17:35 UTC失败退出，08:17:36归档成功，小件发布失败；不由退出状态判定源积分进度。官方ZIP16041777620共96626字节，SHA `379a827782df4fb8f5b2db82c3ad311f0ea238b75f0c2562ceb2f962d271ceee`。337沿原2451坐标／2445壳方向加两指簧、原算子与场身份，只读取真正保存的G3/4096、G5/4096、G5/8192源、48×512/48×1024表面峰、停因和块游标；缺失量留空，原317的G5源明确标注继承。[纯读作业](parameters/read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d_job.json)。新增求解、积分、路径控制均为0。
+
+08:27:03 UTC唯一终端探测仍返回环境不可用，当前通过已授权仓库小件通道与Actions继续，不重复发起无效终端调用。

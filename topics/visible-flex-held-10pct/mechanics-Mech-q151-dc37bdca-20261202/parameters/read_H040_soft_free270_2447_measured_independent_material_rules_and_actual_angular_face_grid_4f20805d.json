@@ -1,0 +1,29 @@
+{
+  "worker": [
+    "scripts/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.py",
+    "4f471905b9056a945a850db1068d1871c5663e1326fa0f1648d3f908261cc98c"
+  ],
+  "parameters": [
+    "parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.json",
+    "d9fc9698a246b98e733fe6cb101588aeebb6446a0f43a08621bd64b681f7124f"
+  ],
+  "job": [
+    "parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d_job.json",
+    "e8a1e82992968c2c7dfe138a040009e183cbfabedd4df35decc4300d14b71e7d"
+  ],
+  "numerical_reader": [
+    "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+    "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+  ],
+  "common": "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+  "source_commit": "1de1aa0995687d7934b08e0a7c94a72175d72418",
+  "archive": {
+    "run_id": 47743812913,
+    "job_id": 146380964454,
+    "source_commit": "1de1aa0995687d7934b08e0a7c94a72175d72418",
+    "archive_id": 16041777620,
+    "archive_bytes": 96626,
+    "archive_sha256": "379a827782df4fb8f5b2db82c3ad311f0ea238b75f0c2562ceb2f962d271ceee",
+    "archive_name": "q151-extension-47743812913-1-H040-soft-free270-2447-two-material-sources-and-angular-face-grid"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-2447-actual-sources-faces-and-material-cursors",
+  "script": "read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.json",
+    "--plan-sha256",
+    "b5c40f943742261f38107a0a3c6cb2a6680e91ce122377539138e77d92d8cf7c",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
