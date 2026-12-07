@@ -89,10 +89,10 @@ def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
         if tlim<.000099 and not pulse:mu=Ball(max(lo(mu),[18.,1.8][side]))
         local=dict(lwa=mag(Wa/W),ha=mag(Ha),mu=Ball(lo(mu)))
     return dict(H=h,ga=ga,gd=gd,lk=logloss,a=a0,d=d0,q=Q,w=wt,j=jt,W=W,F=F,k=kaMax,
-                t=t,dt=Ball(r)-Ball(l),mu=mu,local=local,isgerm=isgerm,slope=slope,c=mag(M/C),
+                kbase=kap,t=t,dt=Ball(r)-Ball(l),mu=mu,local=local,isgerm=isgerm,slope=slope,c=mag(M/C),
                 km=Ball(lo(kn)) if not isgerm else None)
 
-def half(data,side,nt=512,physical=False):
+def half(data,side,nt=512,physical=False,collect=False):
     Z=Scalar(data/'meta.json',data/'jets.bin');AF=FullAngular(Z,nt)
     rows=[json.loads(v) for v in (data/'metric.ndjson').read_text().splitlines()]
     if any(a['r']!=b['l'] for a,b in zip(rows,rows[1:])):raise ValueError('metric gap')
@@ -136,6 +136,7 @@ def half(data,side,nt=512,physical=False):
     if xs[0]>lo(root) or xs[-1]<hi(root) or not (0<rootmin<=rootmax<1e8):
         raise ValueError('initial density misses the exact root')
     qstart=Ball.endpoints(rootmin,rootmax)
+    if collect:return cells,qstart,mid
     htop=Ball(0.);hlow=Ball(0.);ex1=Ball(0.);ex0=Ball(0.);haInt=Ball(0.)
     local=[dict(dhi=0.,dlo=1e20,ahi=0.,ax=0.,mu=1e20,drift=0.,physdl=1e20) for _ in lv]
     omega=Ball(1.);mean=Ball(1.)
