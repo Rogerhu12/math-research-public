@@ -414,3 +414,28 @@ A native 12-step invocation was interrupted with exit137; only the observations 
 That observed step had cost .0490268227467, sampled C*D 9.9627046011, gap .5105546835, D0 2.5230068869 and outer position/frame .0631605376/.1726126489. Its retained collocation residual 7.04e−13 does not remove the whole pose or curvature-field discrepancies. No completed 12-step result is asserted. The original parent18 word above maps to20 by inserting two zeros.
 
 The public workflow .github/workflows/visible-larger-6b811939-full-density.yml first cold-audits the parent18 input at512/J9 and then starts from exactly these20 scalars, with a cold polar solve; 256/320/J7/nr9 permits16 further design steps, followed by a frozen512/640/J9/nr13 full Cartesian audit. Every evaluation clears the inherited class-level SleeveMetric.atpoint LRU after copying its returned arrays and collects unreachable objects. This releases previous metric instances retained by cache keys; it does not change any equation, input or tolerance. Complete driver is3849B/SHA256 4ce765a59a7a7bba79c7c6b48ffa6efdb387158e1ebba93398efaf59a0c0114a; complete parent is15190B/SHA256 fd77405e67b04ce304fff5945f259c0c1a5fcc227d5973884d0dc607640f1575. Changing physical controls changes g, so these design steps are not a fixed-g refinement test.
+
+## 2026-12-07 20:56：完整五密度公开续算的实际返回
+
+[公共47824516051](https://github.com/Rogerhu12/math-research-public/actions/runs/47824516051)/job146647239551实际完成。所有七个父源及3849B驱动身份均通过；先独立冷复算上列18字面，所有主要全角/一姿六jet值重现，再从上列20字面完整执行16步256/320/J7/nr9，最后冻结同一字面另算512/640/J9/nr13（帽实际q256）。CI actual pull/read89037f6883cf6d7ce6cf9e35596d7782188b3167，三README差异为空。19条科学JSON和完整控制均已实读；artifact16061837625有7文件、26374ZIPB，SHA2564e55f33b968aa5b88da98a640efaa8e70800fc913cf6241b3fe6d840241fd59e。读取了stdout与元数据，未另声称ZIP下载。
+
+16步cost从 .05036655983586665 到 .04882412005322874。初始设计gap−.2D=.00595467，第二步后一直近.004的实际接受边界；阻尼一度248.7。它说明这个物理输入的接受条件确实限制步长，不给几何不可行性定理。最终20个独立控制为：
+~~~json
+[0.4967188244896135,0.5158082676882396,0.9353046499938852,0.8388456119512605,0.4452550144823293,5.778216155678946,0.2556547426500808,0.017828883877101704,0.33036824874204795,0.04342452538973933,-1.0770836835960989,-0.35000374567731357,-0.7341822426029705,-0.014666973310943358,-0.014722138940031014,0.09300601711599567,0.104215357090144,0.026234564614100907,0.003918477305912457,3.544571020448103]
+~~~
+这是另一整个g，不能把16步参数变化算固定g精化。冻结审计的肩Gram7.94302059511616e−6、肩实际C3.9538362620923033；帽Gram1.8150440875830398e−6、全Gauss.005417012892815019、Codazzi.0001674968958777709、实际C2.5745132814029255。保留collocation2.25e−15不消掉这些全函数误差。同一帽实际轴向位置1.2086168750956507、centered2R2.5219013018825307、support样本.27627891406424926；腰样本gap.5083285964090825、相位h1.245975894960112。所有这些仍属于未接的片。
+
+| 全物理缝或全函数差 | outer | inner |
+|---|---:|---:|
+| position | 0.06251768961126133 | 0.06253858262887688 |
+| fs | 0.05915873820499656 | 0.05916080431675 |
+| fq | 0.1559017623635466 | 0.15592327943581882 |
+| ss | 0.29413400106100057 | 0.29441234371801817 |
+| sq | 0.1213511895153624 | 0.12141844812688776 |
+| qq | 1.1286454260822234 | 1.1288620274350403 |
+| capMinusShoulderMixed | 0.007932619901844129 | 0.008417783918376887 |
+| capMinusShoulderNormal | 1.3008394313906249 | 1.3006956980110118 |
+| perpendicularFullHighL1 | 0.13782786479105155 | 0.13768823989510628 |
+
+两真圈分别s=.2750557639933579/.2754151511873917，K=.016541547210435853/.01774257516568733，quarter V1.0173254120116126/1.0171731075120218；两采样绕数1。整n差仍约1.30、位置约.06252，完整C²闭口没有解决；全5密度仅给小幅改进。继续换曲率峰更低、宏材料与厚度余量更大的实际宽腰输入，保原完整数据，不把这次返回当任何完成证。
+
