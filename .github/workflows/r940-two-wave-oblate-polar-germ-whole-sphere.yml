@@ -1,0 +1,36 @@
+name: R940 oblate two-wave pole and complete physical reflected sphere
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/r940-the-complete-two-wave-oblate-sphere-with-a-regular-anisotropic-pole.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  continue-oblate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      RESULTS_DIR: oblate-sphere
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the three complete numerical sources by Git object
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/c3400be8b2d9aaaf9ad1f7fa372e6b841ab004b3 --jq .content | base64 -d > core.py
+          gh api repos/${{ github.repository }}/git/blobs/b8e21bfbfadf6890129bb860c899e3e86b2c697e --jq .content | base64 -d > arc.py
+          gh api repos/${{ github.repository }}/git/blobs/9d142295591aefaedee82685b355ce571b87f8b5 --jq .content | base64 -d > oblate.py
+          test "$(git hash-object oblate.py)" = 9d142295591aefaedee82685b355ce571b87f8b5
+          python -m pip install numpy scipy
+      - name: Follow the new oblate branch and reconstruct all actual Cartesian two-jets
+        run: python -u oblate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-physical-oblate-anisotropic-pole-${{ github.run_id }}
+          path: oblate-sphere/
+          if-no-files-found: warn
