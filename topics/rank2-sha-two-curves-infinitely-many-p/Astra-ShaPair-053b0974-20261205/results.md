@@ -404,3 +404,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R165 supplement — The complete finite toric projection of the original operators
 
 [Proof](results/R165-supplement-the-full-finite-toric-projection-of-the-two-original-operators.md) pays the entire marked C₄ or C₁₂ orbit, including the initial 4 or 16 local markings, their Gaussian-unit quotient, the level-ℓ direction, the six dyadic integral values and the ternary four-neighbour test. Every nonbaseline finite toric character is killed by the original old operators at all m divisible by four. Thus the actual single CM value equals its normalized full toric average, with all classical degeneracy, raising, differential and Galois scalars retained. The elliptic factors remain the original E_d and its reference E_h. This removes the finite-orbit comparison; it does not supply a nonzero first derivative.
+
+
+### R165 第二补充：两个普通CM族与原始带标首导
+
+[完整证明](results/R165-second-supplement-the-two-ordinary-cm-families-and-the-original-marked-tangent.md)。对所有4|m的pure方向逐常数恢复P_d^{(m)}与零支，给出两真实普通CM族及其原Igusa评价；在irregular研究p，两族广义权一差经原old算子和additive shift后的值恰为b^{-1}Ω_p M′_d(0)。保留V_p后的真正phase及p^m误差。q⁵的Gaussian log非零仅证明形式本身非零，原CM值的跨p非消失仍未证明。

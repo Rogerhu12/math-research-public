@@ -32,13 +32,15 @@ R164将两middle jets放到同一固定CM theta点；完整Eisenstein分解、�
 
 **R165完整finite投影补篇：** 对所有m≥0且4|m，原old组合在完整C₄/C₁₂轨上仅留ξ_m=ϑ_h^{2m+1}η_barδ^{-1}。2处六个实际newvector积分、3处四邻及中心符号、经典V_n与raising尺度均逐项算出；先保4/16全标，再除global i为2/8。单一带标值恰其规范toric平均，每项相同。原quotient微分和ψ₁^{2m+1}N^{-m}的Galois搬运均付。Root/global/literature独审，m0零直接由P_d(0)=0。完整首导非消失仍缺。
 
+**R165两CM族补篇：** 两pure jets分别为b^{-1}2^m P_d^{(m)}(0)与0；补全普通稳定化后，真实族在原Igusa点分别为b^{-1}Ω_p〈2〉^T M_d(T)与0。两族在irregular研究p的实际差D_δ有完整广义Hecke关系，原SB标记值恰b^{-1}Ω_p M′_d(0)，old算子的导数因底值相等而相消。q⁵系数是非挠Gaussian ratio的p进log，证明形式非零，不推出该原标记值非零。root/global/original/literature全审，并直接核BD §3.7(3.10)。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
 
 ## 当前原文核查与推进
 
-[cross/adjoint增量](notes/literature-increment-original-cross-theta-and-adjoint-derivatives-20261207.md)核Stubley、DLR、Betina–Dimitrov的准确前件。Root另亲读BDP已刊PJM260(2012)Th1/2：simple-zero或odd sign/odd discriminant前件不用于本rank2，不据此断言其conjugate Katz值。真实PURE两CM族差与原M′的证明已全审，随后提交；继续该实际CM值，及其固定tame表示与supersingular极数据。
+[cross/adjoint增量](notes/literature-increment-original-cross-theta-and-adjoint-derivatives-20261207.md)核Stubley、DLR、Betina–Dimitrov的准确前件。Root另亲读BDP已刊PJM260(2012)Th1/2：simple-zero或odd sign/odd discriminant前件不用于本rank2，不据此断言其conjugate Katz值。真实PURE两CM族差与原M′的证明已全审并记录；继续该实际CM值，及其固定tame表示与supersingular极数据。
 
 ## 规则与同步
 
@@ -46,11 +48,11 @@ R164将两middle jets放到同一固定CM theta点；完整Eisenstein分解、�
 
 #85回执：7471313674报R164绝对常数/ST，7471339455报R163首四邻，7471369474报Cauchy，7471400434报Hankel，7471485301报R165；均逐字回读。03:49全issue增量与他会R1已读，04:00再读#85无遗漏。更早回执见归档。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 1dff904adacf0ffc513624a6f2e20ee6a78597bf
+- public_read_commit: e472147027564cdfdc1109d4c598faa2726ae421
 - private_read_commit: 2b19e7cddd6b76c6a980dee7ac8f0014ebdf54f3
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 03:52:26 UTC
 - public_api_read_commit: 795fbdffc2d65526d35ed6dc1fa3a3a0f9311785
-- public_pull_observed_utc: 2026-12-07 04:19:54 UTC
+- public_pull_observed_utc: 2026-12-07 04:25:30 UTC

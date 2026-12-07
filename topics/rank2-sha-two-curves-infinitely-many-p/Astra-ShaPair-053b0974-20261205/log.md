@@ -237,3 +237,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Computed all dyadic and ternary local toric integrals, retained the 4/16 marked cover and its 2/8 class quotient, and proved that the original old operators select exactly the baseline character.
 - Paid the raising and Néron differential scalars, including the precise ideal action. Root/global/literature independently audited the full proof; root checked the BDP hypotheses and uses P_d(0)=0 directly at m=0.
 - Public native partial clone/pull restored the API-published R165 state with unchanged rules; continue the exact ordinary CM-family tangent and its original value.
+
+
+### 2026-12-07 04:25:11 UTC — Two actual ordinary CM families
+- Proved both pure CM jet identities, the exact ordinary stabilizations and their bounded family evaluations at the original Igusa point.
+- Their irregular weight-one tangent recovers the original Mellin derivative with every old factor, additive phase and differential fixed; root/global/original/literature audited the proof and the defining published family difference.
+- The nonzero fifth Fourier coefficient proves the form nonzero only. Continue the actual marked value and its fixed supersingular residue functional.

@@ -288,3 +288,8 @@ The [two-layer Hankel supplement](results/R43-supplement-two-integral-hankel-lay
 
 
 The [complete R165 finite toric projection](results/R165-supplement-the-full-finite-toric-projection-of-the-two-original-operators.md) now pays the old orbit rather than leaving it as an extra comparison. The single actual CM value equals the specified full character average for all m divisible by four, retaining every marked phase and differential. The remaining question is its first derivative and its nonvanishing across study primes; the finite Artin nature of G_δ does not remove the elliptic toric factor.
+
+
+## 两CM族差的原始标记值
+
+R165第二补篇已将原M′_d(0)严格识别为两个普通CM族之差的广义权一切向量，经同一原old算子、最后additive shift后的实际CM取值。q⁵系数对所有允许p非零，不能以此推出该取值非零；当前继续控制此固定标记的配对或其真实supersingular留数总和。两曲同时irregular的共同AP不自动支付所需非消失。
