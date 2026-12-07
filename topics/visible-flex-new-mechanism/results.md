@@ -375,3 +375,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [A common nonradial metric on four simultaneous physical Cauchy sectors](results/R940-four-sectors-common-to-all-phases-of-a-twisted-donor-support-an-exact-nonradial-metric-and-detect-unmarked-motion.md). The construction extends all phases over a whole circle. Any exact closed extension can have a congruent unmarked initial image at only finitely many times.
 
 - [Nine physical phases on the first nonradial shoulder](results/R940-a-nonradial-physical-shoulder-on-nine-material-phases-retains-a-single-prescribed-metric-and-both-angular-spatial-derivatives.md). Independent angular differentiation gives a fixed-metric Gram error of 2.25e-11 on the finer grid at width 0.18. The actual second derivatives, phase comparisons and a separate complete receiver price are retained.
+
+- [R940 当前均值共同g的完整物理导数＋真实九时非径环独立核](results/R940-the-current-mean-common-metric-operator-has-the-full-physical-derivative-and-passes-an-independent-nine-time-coordinate-audit.md)：原固定P谱峰2.24036e−11，位置独径阶4→12到7.63e−10；非零真XYZ扰动完整mean导到5.7e−16绝差，尚为局部.18带，二阶/闭合继续。
