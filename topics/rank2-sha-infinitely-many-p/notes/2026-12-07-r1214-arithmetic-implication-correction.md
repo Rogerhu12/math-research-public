@@ -41,3 +41,7 @@ $$
 ## 读取与环境
 
 本轮已读两库根 README、题 README/HANDOFF/open/GAPS、最近 log 和相应结果/notes 索引。终端连接在启动和退避重试时均报告 selected environment unavailable，尚未实际部分克隆或 git pull。依根规矩 8、17 使用 GitHub 集成读取及提交小文本；API 读取不记作实际 pull。私库 QUEUE 接手提交：47d8ec01042fda384927f147e40dc948e2c63b32。
+
+## 2026-12-07 的新增证明：R1227
+
+[R1227](../results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)已另行证明此前缺失的逆命题。其输入是无条件非零的真实混合高度，以及在 Sha 主部有限的假设下 Perrin–Riou/Rubin/AH 的原通常 Selmer 首项；并非重新解释 R295 的阶不等式。在 R1214 自己的适用素数范围内，完整 dagger exact 现在与通常主部无限等价。上文保留当时纠正错误推理的理由，不能据后来的新证明删除历史审计；所有有限位近似仍不具有这个双向含义。

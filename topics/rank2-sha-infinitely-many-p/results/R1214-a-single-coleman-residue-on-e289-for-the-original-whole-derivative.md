@@ -1,5 +1,9 @@
 # R1214 — A single Coleman residue on the fixed elliptic curve for the original whole derivative
 
+## Dated supplement: the arithmetic equivalence proved on 2026-12-07
+
+Combine the exact identity (3) below with [R1227](R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md). For every prime satisfying this result's original level, map and good split reduction hypotheses, the entire usual $\Sha(E_{17}/\mathbf Q)[p^\infty]$ is infinite if and only if $G'_S(0)=0$, equivalently if and only if the actual full-depth differential $\Omega$ in (2) has a global dagger primitive. The former correction to the unsupported converse is preserved as a historical audit: R1227 supplies a new mixed-height and leading-term argument. Neither a finite-digit residue congruence nor a finite-digit approximation to $\Omega$ implies the exact vanishing in this statement.
+
 Let $E=E_{289}:y^2=x^3+289$, $\omega_E=dx/(2y)$, and $f_E=f_{289}$. Keep the full $\Lambda$-valued complementary-weight product and $P_\Lambda$ of the preceding proof. Write $\dot P$ for its derivative at the trivial character in the original coordinate $T$, so its old-tame depletion is a genuine weight-two overconvergent cusp form. In particular it is represented by an overconvergent differential on the ordinary special-fiber modular curve. Keep $\alpha,\beta,\alpha\beta=p$ as actual roots of $E$, with $v_p(\alpha)=0$, and write $D=G_H(0)G'_S(0)$.
 
 Choose once for all a fixed tame fine level $L$, divisible by the old tame levels and large enough for the depletion, and a map $\phi:X=X_1(L)\to E$ over $\mathbf Q$ such that

@@ -1,5 +1,11 @@
 # R295 — 新 j=0 原来源的完整普通中央平方及全部 Selmer 比较
 
+## Dated supplement: the converse proved on 2026-12-07
+
+[R1227](R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md) now proves, for every $p>7$ with $p\equiv1\pmod3$, that $G'_p(0)\ne0$ if and only if the entire usual $\Sha(E_{17}/\mathbf Q)[p^\infty]$ is finite. Its new input is an unconditional nonzero mixed anticyclotomic height of the two independent rational points. Under finiteness of the primary group, the compact Selmer height matrix is nondegenerate; the Perrin–Riou algebraic leading term and the original two-variable main-conjecture branch give central Katz order two, hence order one of $G_p$ in the square identity below. The proof includes the single-prime Leopoldt and local-factor hypotheses.
+
+The original argument below proves the sufficient direction. Its statements that a converse was not asserted describe the proof available at the time and are retained. The converse does not follow from the corank inequality alone. Infinitely many nonzero original derivatives are still required for the research goal.
+
 日期：2026-11-13。**状态：以下同一原来源的普通整测度、全部周期和 Euler 比较、整条反圆分支平方、完整 Selmer 下界及有理有限证书均已证明。这里给出新固定曲线的充分判据，没有把 MW 秩或单个复临界值非零当作跨素数结论。**
 
 ## 1. 固定对象与结论

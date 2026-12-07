@@ -4,7 +4,13 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## 原中心与无穷素数的当前缺口（R1223–R1225后）
+## 原条件均值与已补足的算术逆箭头（R1226–R1227）
+
+[R1227](results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)新证明：对每个 $p>7$、$p\equiv1\pmod3$，原 $J_p=G'_p(0)\ne0$ 当且仅当整个通常 $\Sha(E_{17}/\mathbf Q)[p^\infty]$ 有限。固定两独立点的混合反圆分高度经广义 Jacobian/AST 无条件非零；在 Sha 有限的假设下，Perrin–Riou 的通常 Selmer 首项与原 Katz 平方使 $\operatorname{ord}_0G_p=1$。这是真正新增的逆箭头；此前只从 R295 阶不等式不能推出逆命题的更正仍正确。在 R1214 原适用范围内，完整 $\Omega_p$ dagger exact 因而也等价于通常主部无限；有限位近似为零没有这个含义。clean pair 的实际 $\kappa$ 与原 J 的非零素数集合一致，尚无比例常数。
+
+[R1226](results/R1226-every-original-conditional-mean-logarithmic-trace-is-nonzero.md)给每个 split $p>35$、每层 n 的原质量加权条件均值迹 $L_n$ 超越，且 $\log_p(1+p)J_p-L_n\in p^{2n}\widehat{\mathcal O}^{\rm nr}$。有限个真实 Bell 修正后仍超越，固定一个对数素位时跨 conductor 联合独立。**未付的定量命题**是无穷不同 p 各有一层 $v_p(L_n)<2n$。同 core、degree-238 等范数拉回差已有原 J 恒零的严格对照：在密度一素数上各层超越却全部落入误差。故必须使用原 degree-34 输入的新约束，不能从逐层非零或联合独立直接完成。
+
+## 原中心与无穷素数的其它缺口（R1223–R1225）
 
 [R1223](results/R1223-five-independent-reflected-moments-of-the-original-degree-thirty-four-source.md)已给每个好分裂p>7的原34度H5全部五个负一单位矩代数线性独立，并移除17度单射的强射线限制。[五个真标记](notes/2026-12-07-five-independent-marked-directions-through-the-original-derivative.md)通过同一原S，梯度五坐标独立；原J若为零，标记零集合仍可为光滑超曲面。需要原算术零关系产生真实代数切向，不能以梯度非零替代原值非零。
 
@@ -28,7 +34,7 @@ $$
 $$
 一个固定g对无穷真实好split p可用，证明来自线性筛和有限17候选；S用R300全split core，单轨不再需68-ray。所有精度的residues落同一固定2/3/7/g扭集合。**未证命题**：该完整迹在无穷p非零（第一位非零是更强的充分命题）。H、点域和原权仍随p；固定有理核与有界高度均不自行解决它。单p=13873独立quotient迹复核与原603一致，只校准归一。
 
-**实际类的双向门已付。** [固定clean CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)已补指定Hsieh-vector $\kappa_{\xi,p}\ne0$ iff 通常Selmer维数2 iff 整个Sha主部有限的专门化证明。其无穷p非零仍缺；不反推原J非零。
+**实际类的双向门已付。** [固定clean CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)已补指定Hsieh-vector $\kappa_{\xi,p}\ne0$ iff 通常Selmer维数2 iff 整个Sha主部有限的专门化证明。其无穷p非零仍缺；R1227已使其非零素数集合与原J一致。
 
 **原17度反射输入。** [R1222负权矩单射](results/R1222-injective-reflected-unit-moments-and-the-original-marked-derivative.md)已把真实H5的三个负一单位矩接到同一CM三维簇的非挠点：finite向量、同位Katz平方极限及common period均已付，AST给代数线性单射。[实际标记导数](notes/2026-12-07-a-nonzero-marked-derivative-through-the-original-zero-mass-plane.md)在原零质量平面逐p单射，但只断言坐标参数的切向非零。原 $J_{S,p}$ 仍是a=1的值；不能由简单零的导数非零推断该值非零。三个monomial的pure connection与actual slopes在同p不成公共仿射关系。
 
@@ -44,7 +50,7 @@ R1217把原一次七邻36对上界缩至四对，8曲线全秩零。R1218的居�
 
 标准V12等权CM对照属于伴随秩(0,2)。原两独立点给已知非零的全局向量(log_p P)Q−(log_p Q)P，其p处局部化为零。辅助中心值/局部积分非零只处理辅助因子；与实际广义Kato类作非零系数比较，仍是Darmon–Rotger猜想3.12在本标记上的新算术内容。直接移用(2,0)定理、假设Selmer维数二后再写比例、或只取两个局部log的行列式都不关闭此项。
 
-**最短充分命题仍是**：对固定E17证明无穷互异适用好普通p有D_p=G_H(0)G'_S(0)≠0。R295仅给这个充分方向。新样本M0,p=(Omega_p/omega)(0,17)满足原留数≡M0,p mod p^5；证明无穷p有v_p(M0,p)<5也是充分而未证的命题。本轮减少了局部实现疑问，横跨素数的非消失仍完整待证。
+**最短充分命题仍是**：对固定E17证明无穷互异适用好普通p有D_p=G_H(0)G'_S(0)≠0。R295本身给充分方向，R1227另证其逆。新样本M0,p=(Omega_p/omega)(0,17)满足原留数≡M0,p mod p^5；证明无穷p有v_p(M0,p)<5也是充分而未证的命题。本轮减少了局部实现疑问，横跨素数的非消失仍完整待证。
 
 ## 六个异常锥之后的同一横向缺口
 
@@ -56,7 +62,7 @@ R1217把原一次七邻36对上界缩至四对，8曲线全秩零。R1218的居�
 
 完成标准仍是：存在固定秩至少二的 $E/\mathbf Q$，对每个有限素数集 $S$ 找到 $p\notin S$，使整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。有限固定曲线族也可先满足此量词再抽屉。
 
-对 E17 的 $D_p=G_H(0)G'_{S,p}(0)$，R295/R1214 只给 $D_p\ne0$ **充分**，以及通常主部无限 $\Rightarrow D_p=0\Leftrightarrow\Omega_p$ dagger exact。当前 HANDOFF/索引中的反向误述已纠正；见[依据](notes/2026-12-07-r1214-arithmetic-implication-correction.md)。对 E137/E219 的 R1154 双向依赖另一独立全深 tame 比较，其适用素数首先是普通素数，不能混入未经核对的超奇异链。
+对 E17 的 $D_p=G_H(0)G'_{S,p}(0)$，R295/R1214 原有论证只给非零充分；[此前更正](notes/2026-12-07-r1214-arithmetic-implication-correction.md)保留。R1227 已新增逆向证明，因此在 R1214 全部原前件下，通常主部无限 $\Leftrightarrow D_p=0\Leftrightarrow\Omega_p$ 全深 dagger exact；有限近似零不等价。对 E137/E219 的 R1154 双向依赖另一独立全深 tame 比较，其适用素数首先是普通素数，不能混入未经核对的超奇异链。
 
 R1213/R1214 将同一个指定导数变成普通投影/留数，尚没有供给新的无穷成功素数集合；固定的是经典 E289 线，输入微分仍随 $p$ 变化，不能据此直接套固定代数连接的 $p$-curvature 定理。
 

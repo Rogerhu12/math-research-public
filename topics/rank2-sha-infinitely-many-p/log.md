@@ -293,3 +293,8 @@
 
 完整复核两个固定独立点的混合反圆分高度：第三类差分的二次周期精确相消，留下在反仿射广义 Jacobian 平方上非零的代数线性对数式，AST 排零。在整个 Sha 主部有限的假设下，紧 Selmer 群等于两维 Mordell–Weil 部分，混合矩阵行列式非零；Perrin–Riou V.8/V.17 的通常 Selmer 首项、Rubin/AH 及 R295 的原平方恒等式给原 G 阶恰一。逐项核了 abelian-over-imaginary-quadratic 单素 Leopoldt、一重性证明、全 split p>7 的 Euler/finite ray 因子及 branch 参数。于是原 J 非零与整个通常 Sha[p∞] 有限等价；这补充了此前正确的单向审计，仍不支付无穷不同 p。
 
+### 2026-12-07 03:02 UTC — Astra-rank2-Sha-405cb21f-20261207：同步新双向门与小时 pull 回执
+
+将 R1226/R1227 写入 HANDOFF、open、GAPS 和结果索引；在 R295、R1214 及最初箭头更正稿加日期补记，保留先前不等式不足以证明逆向的历史审计。R1214 的完整 dagger exact 仅在其自身全部前件下可升级为通常主部无限的等价；有限位零读数不升级。
+
+实际稀疏部分克隆与 pull main 于 02:52:58 UTC 成功，run47738541855/job146364169219；请求提交 da1fae503a964d345efe69b84ff80189e102fda6，实际HEAD 5f0eab4ce2538c3a5b18cefccc704e263fab63bf。从025e9e66b8f4ed9c2e74cbf69834312bef5c1d3d到实际HEAD的根/课题README diff空；根又按实际HEAD核对两个blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。git filter=blob:none，工作树干净，.git65MB、本题76MB。下次真实pull须在03:52 UTC前。02:54本地exec仍unavailable，远端成功不表示本地恢复。未改题外文件。

@@ -4,7 +4,13 @@
 
 [本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)逐字保留旧问题、原公式及全部归档链；本页压缩不撤销其中任何未解决分支。读数、局部实现和非零供体都须接到原算术充分条件，不能用新增等价读数代替横向非零。
 
-## 原中心与无穷素数的当前缺口（R1223–R1225后）
+## 原条件均值与已补足的算术逆箭头（R1226–R1227）
+
+[R1227](results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)新证明：对每个 $p>7$、$p\equiv1\pmod3$，原 $J_p=G'_p(0)\ne0$ 当且仅当整个通常 $\Sha(E_{17}/\mathbf Q)[p^\infty]$ 有限。固定两独立点的混合反圆分高度经广义 Jacobian/AST 无条件非零；在 Sha 有限的假设下，Perrin–Riou 的通常 Selmer 首项与原 Katz 平方使 $\operatorname{ord}_0G_p=1$。这是真正新增的逆箭头；此前只从 R295 阶不等式不能推出逆命题的更正仍正确。在 R1214 原适用范围内，完整 $\Omega_p$ dagger exact 因而也等价于通常主部无限；有限位近似为零没有这个含义。clean pair 的实际 $\kappa$ 与原 J 的非零素数集合一致，尚无比例常数。
+
+[R1226](results/R1226-every-original-conditional-mean-logarithmic-trace-is-nonzero.md)给每个 split $p>35$、每层 n 的原质量加权条件均值迹 $L_n$ 超越，且 $\log_p(1+p)J_p-L_n\in p^{2n}\widehat{\mathcal O}^{\rm nr}$。有限个真实 Bell 修正后仍超越，固定一个对数素位时跨 conductor 联合独立。**未付的定量命题**是无穷不同 p 各有一层 $v_p(L_n)<2n$。同 core、degree-238 等范数拉回差已有原 J 恒零的严格对照：在密度一素数上各层超越却全部落入误差。故必须使用原 degree-34 输入的新约束，不能从逐层非零或联合独立直接完成。
+
+## 原中心与无穷素数的其它缺口（R1223–R1225）
 
 [R1223](results/R1223-five-independent-reflected-moments-of-the-original-degree-thirty-four-source.md)已给每个好分裂p>7的原34度H5全部五个负一单位矩代数线性独立，并移除17度单射的强射线限制。[五个真标记](notes/2026-12-07-five-independent-marked-directions-through-the-original-derivative.md)通过同一原S，梯度五坐标独立；原J若为零，标记零集合仍可为光滑超曲面。需要原算术零关系产生真实代数切向，不能以梯度非零替代原值非零。
 
@@ -28,7 +34,7 @@ $
 $
 一个固定g对无穷真实好split p可用，证明来自线性筛和有限17候选；S用R300全split core，单轨不再需68-ray。所有精度的residues落同一固定2/3/7/g扭集合。**未证命题**：该完整迹在无穷p非零（第一位非零是更强的充分命题）。H、点域和原权仍随p；固定有理核与有界高度均不自行解决它。单p=13873独立quotient迹复核与原603一致，只校准归一。
 
-**实际类的双向门已付。** [固定clean CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)已补指定Hsieh-vector $\kappa_{\xi,p}\ne0$ iff 通常Selmer维数2 iff 整个Sha主部有限的专门化证明。其无穷p非零仍缺；不反推原J非零。
+**实际类的双向门已付。** [固定clean CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)已补指定Hsieh-vector $\kappa_{\xi,p}\ne0$ iff 通常Selmer维数2 iff 整个Sha主部有限的专门化证明。其无穷p非零仍缺；R1227已使其非零素数集合与原J一致。
 
 **原17度反射输入。** [R1222负权矩单射](results/R1222-injective-reflected-unit-moments-and-the-original-marked-derivative.md)已把真实H5的三个负一单位矩接到同一CM三维簇的非挠点：finite向量、同位Katz平方极限及common period均已付，AST给代数线性单射。[实际标记导数](notes/2026-12-07-a-nonzero-marked-derivative-through-the-original-zero-mass-plane.md)在原零质量平面逐p单射，但只断言坐标参数的切向非零。原 $J_{S,p}$ 仍是a=1的值；不能由简单零的导数非零推断该值非零。三个monomial的pure connection与actual slopes在同p不成公共仿射关系。
 
@@ -38,7 +44,7 @@ $
 
 ## 先前原始读数与保持开启的比较
 
-**E17原源。** R295只给 $G'_{S,p}(0)\ne0$ 充分；其逆尚未证明。R1219–R1221的真实E289迹、全精度尾界和固定挠点读取已付，仍可从无穷p的 $v_p(M_{0,p})<5$ 完成。R1215的proper映射phi固定；R1219的单孔实际映射 $[\beta^m-1]\phi$ 和输入随p变。
+**E17原源。** R295给 $G'_{S,p}(0)\ne0$ 充分；R1227已用新混合高度与首项论证补其逆。R1219–R1221的真实E289迹、全精度尾界和固定挠点读取已付，仍可从无穷p的 $v_p(M_{0,p})<5$ 完成。R1215的proper映射phi固定；R1219的单孔实际映射 $[\beta^m-1]\phi$ 和输入随p变。
 
 [六sigma分解](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)以度17+17保留互补坐标，付清六个近相消锥；在固定正密度射线上 $(1-1/\bar\pi)G'_S(0)\equiv I_{\rm gen}\pmod p$。[完整有限Fourier](notes/2026-12-07-fourier-multipliers-on-the-complement-of-the-six-original-cones.md)消掉两固定Fermat商，保留真实谐和矩及两输入的第一对数矩。常规二项重组恰回原门，不能从某个kernel值非零完成。
 
@@ -55,7 +61,7 @@ $$
 
 [全部48个17扭点](notes/2026-12-07-a-nonzero-logarithm-trace-on-all-48-level-17-torsion-orbits.md)同时读这个最高系数与整个原Mellin函数：$84G'_S=\sum_T\beta_T L'_T(0)$，$\beta_T=X_T^{42}/D'_{17}(X_T)$。每个真实质量 $L_T(0)=-84(1-1/\bar\pi)g(X_T)$ 非零。原 $g(X_T)$ 的48个对数逐p对代数数线性独立，非零对数供体已付；**与实际对数斜率的比较未付**。同一个p=13873已否定两种直接归一相等。须给真实全深算术比较，或直接证明原最高系数在无穷p非零。
 
-**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶；补入实际Hsieh-vector类kappa非零 iff 通常Selmer维数2 iff 整个Sha主部有限的完整专门化证明。仍须在无穷p上证明该实际类非零；不把类非零反推原G的一阶导数非零。
+**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶；补入实际Hsieh-vector类kappa非零 iff 通常Selmer维数2 iff 整个Sha主部有限的完整专门化证明。仍须在无穷p上证明该实际类非零；R1227已给原G一阶导数非零的等价，尚未识别两者归一比例。
 
 **另一条固定非CM曲线。** [双2同源下降和Ota门](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)对 $E:y^2=x^3+5x^2-12x$ 手证秩恰二。Baker–Harman给无穷q有 $p=P^+(q-1)>q^{0.677}$；所有充分大者自动满足已发表Ota2018的局部条件，允许普通和超奇异p。剩余明确充分命题是：其中无穷q有
 $$
