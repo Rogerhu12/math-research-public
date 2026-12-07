@@ -142,3 +142,5 @@
 - [A fixed analytic initial sphere with radius above 0.43571 and diameter below 4.346153](results/R940-a-selected-analytic-34355-center-entropy-sphere-has-a-certified-normal-graph-reach-above-0_43571-and-diameter-below-4_346153.md)
 - [Whole-sphere circular bends, their genuine material points and their volume tests](results/R940-an-injective-circular-bend-of-an-entire-selected-analytic-sphere-has-a-controlled-pair-of-material-marks-and-an-intrinsic-volume-test.md)
 - [Two short-phase material-pair windows, their complete-surface geodesic obstructions, and a released pair with continuous rolling contact](results/R940-two-independent-cap-marks-open-a-macroscopic-short-phase-window-on-the-certified-Enneper-sphere.md)
+
+- [The entire first shoulder crosses the weak characteristic domain and admits a flat conical exit](results/R940-the-first-saddle-shoulder-of-a-thick-circular-seat-has-a-quantitative-characteristic-range-and-the-full-changed-arc-develops-through-the-weak-wavefront.md).
