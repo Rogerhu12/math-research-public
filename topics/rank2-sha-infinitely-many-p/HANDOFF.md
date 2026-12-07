@@ -50,6 +50,6 @@ v_d=a_d μ_p(h_d(P₁,P₋)P₂−h_d(P₂,P₋)P₁)。
 
 最近实际部分稀疏 clone/pull：2026-12-07 **05:31:05 UTC**，[run47756858894](https://github.com/Rogerhu12/math-research-public/actions/runs/47756858894)/job146422073138；请求及实际 HEAD=de269e4e2b7245f520e8642122a55913a063e5f8。从 c115bbd08a9ef36971acf1028f108b83a5f46d74 的两 README diff 空；根按实际 HEAD 再核同 blob：根 b9484a599d60e395cafa7258690df32bca330fc2 / 题 b886e004cde6a04de19351954aca986d939db3bb。下次实际 pull 不晚于06:31 UTC，reviewed_commit 用 de269e4e2b7245f520e8642122a55913a063e5f8。.git65MB、本题77MB、工作树干净。
 
-私 QUEUE 最后05:30 UTC核“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取47d8ec01042fda384927f147e40dc948e2c63b32。06:05本地 exec 重试仍 unavailable；授权远端 git 与小文本 CAS 继续，每次最新 main/expected-sha 重建并保留并发改动。05:18限流协调退避后05:29恢复；全局代理专责缺口、量词、邻题/外部现状，局部代理继续全 Fay/Witt 推导。
+私 QUEUE 最后05:30 UTC核“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取47d8ec01042fda384927f147e40dc948e2c63b32。06:04前本地 exec 重试仍 unavailable；授权远端 git 与小文本 CAS 继续，每次最新 main/expected-sha 重建并保留并发改动。05:18限流协调退避后05:29恢复；全局代理专责缺口、量词、邻题/外部现状，局部代理继续全 Fay/Witt 推导。
 
 下一项仍是原 h₃、h_(p+2)、原 J 或原 μ_p 的无穷 p 非零，或换一个固定有限族并付同一量词。交接与新等价公式均不是停止点。
