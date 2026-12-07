@@ -74,11 +74,11 @@ $$
  L(g\otimes W,1)\ne0
  \quad\Longrightarrow\quad
  L'(g,1)=L'(g^*,1)=0.
-$
+$$
 Every such $g$ satisfies
-$
+$$
  \operatorname{ord}_{s=1}L(g/H,s)\ge6.
-$
+$$
 
 Indeed, $\operatorname{Gal}(H/\mathbf Q)=S_3$ and $W\otimes\delta\simeq W$ by the character table. Over $H$, the quadratic twist $A_g^\delta$ identifies with $A_g$ and its Mordell–Weil space carries the original action multiplied by $\delta$. The rational augmentation from the three original points therefore supplies a copy of $W$ also in $A_g^\delta(H)\otimes\mathbf Q$. Its subspace fixed by the transposition defining $F$ is one-dimensional, and its subspace fixed by $S_3$ is zero. Consequently
 $$
