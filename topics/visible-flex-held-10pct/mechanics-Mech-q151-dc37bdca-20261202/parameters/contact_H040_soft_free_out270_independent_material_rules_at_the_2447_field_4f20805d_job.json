@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-2447-two-material-sources-and-angular-face-grid",
+  "script": "contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.json",
+    "--plan-sha256",
+    "d9fc9698a246b98e733fe6cb101588aeebb6446a0f43a08621bd64b681f7124f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

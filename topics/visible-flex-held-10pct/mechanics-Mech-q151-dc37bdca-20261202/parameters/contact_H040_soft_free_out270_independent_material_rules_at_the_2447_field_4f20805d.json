@@ -1,0 +1,38 @@
+{
+  "receipt": [
+    "results/runs/47738526522/extension-1-read-H040-soft-free-270-actual-2447-field-and-4096-trial/output/actual_H040_soft_free_270_after_the_archived_531_tile_trial.json",
+    "f06d47628bf719f81974b8451f0f829737503925cd7840a072034e010a3d56bd"
+  ],
+  "frame_receipt": [
+    "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/H040_soft_free270/actual_soft_free_270_2447_measured_field_and_source_trials.json",
+    "1b7bb4f9ee9c1330eadb124aa6e37404b097e50a786f8337ebda0d7b244f5dd2"
+  ],
+  "archive": {
+    "run_id": 47714984157,
+    "job_id": 146289077018,
+    "source_commit": "38978f632d3f3aea9152fd4a1dc0b4b10e97012d",
+    "archive_id": 16022077773,
+    "archive_name": "q151-extension-47714984157-1-H040-soft-free270-continue-original-scalar-trial-at-tile-531",
+    "archive_bytes": 565936,
+    "archive_sha256": "ca9e02de69a469d7224b0f31ac7a2564686a0c4a0a9c1b868ef4e015fdfda200"
+  },
+  "physical_plan": [
+    "parameters/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.json",
+    "155753be1085f0772cb763a78116acb871442129940d3474481b88c2b8eab128"
+  ],
+  "endpoint": "aabd2f3af15f190d5b013d92ee17b124a8b6c68d449a1607bd1364b01cea2c58",
+  "operators": [
+    [
+      "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py",
+      "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d"
+    ],
+    [
+      "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+    ],
+    [
+      "scripts/contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py",
+      "800cce448e0590644166c9ee758ce953cb2e4b9105f409ce02b7cac0e4516a8f"
+    ]
+  ]
+}
