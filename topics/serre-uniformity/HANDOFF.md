@@ -44,3 +44,5 @@ Heegner固定b140/700/980/4900的原条件支、Gaussian固定点、p类与加�
 2509.18275v1 §3的Lemma6中D∩H′=1不推出投影平，p41/q3/r2仅反驳该中间群推理；理想交的max估值与全称用法也不合。未构造其原整数反例，不用强Fermat–Catalan主张。每条完整根核结论立即连全文证明/五元推送并继续open，不在阶段报告结束。
 
 2026-12-07 21:09:06 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADa2df4a7a981e1011faaa5490cf553e3b38fa1972；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+2026-12-07 21:12:12 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADe1771cb04500daeb19d21adea0a2475d9966e150；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。

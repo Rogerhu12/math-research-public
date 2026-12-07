@@ -430,3 +430,5 @@ root全文审ab63eef9/c232e570共22,974字符；独核不同分圆零点的Kumme
 **R2114应用补充：全塔统一缺层与平方根的惰质量门**：[完整证明](results/R2114-uniform-gaps-and-inert-mass-at-square-endpoints.md)。原u=a^(p^h),v=b^(p^h)任意互素根，若v₁是两根split M素因子数的较小者，则全部2h本原层只有O(log(2+v₁)log(2+h))个可能不活动，常数有效绝对。任k=2+⌈log₃(4v₁+2)⌉个缺层另有明确间距界。若u=a^(2p^h),v=b^(2p^h)，任t≥2的两号同时不活动迫H₀≤20^((p−1)/p^(t−1))min(B(a),B(b))^p；任一根仅惰素或等于1时每个t≥2必活动，另一根任意。首层另保H₀>650^(p−1)条件。
 完整源491c191a/2df91d2e的11753字符已root独核，正文给所有系数、范数、相位与零值处置，常数有效且绝对。平方端点t≥2仅使用真实q≥2p−1，再由根的幂深给分母q^p；不使用虚假模P同余。首层H₀>650^(p−1)与混合split质量原样保留。GAPS顺带校正两句过时状态：R35固定证书及齐次范数条件性消费者均早已正式，未重记结论。
 Runge正式已推06f3da1360fc191bdbd7d61a777f730a53069154，正文a2df4a7a，blobd5ed36086c7b6376053aac51982cfb2ec80ae7a8；H/open逐字档blob分别与旧文件d5d456c8/56d4df23相同。21:09:06原生pull成功，两README仍旧blob，完整回执已读。
+
+2026-12-07 21:12:12 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADe1771cb04500daeb19d21adea0a2475d9966e150；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
