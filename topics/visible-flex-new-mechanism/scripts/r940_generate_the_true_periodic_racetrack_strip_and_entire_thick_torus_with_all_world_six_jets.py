@@ -142,7 +142,7 @@ def run(cfg,out):
             if level==len(cfg['grids'])-1:
                 all_rims.append(Wh);allN.append(Nh);all_shapes.append(kh);allG.append(k.prod(axis=-1))
                 np.savez_compressed(out/f'complete-racetrack-mesh-phase-{len(stats)-1}.npz',vertices=F,
-                                    faces=tri,world_normals=N,U=U,S=S,principal=k,metric_uu=A**2)
+                                    faces=tri,world_six=W,world_normals=N,U=U,S=S,principal=k,metric_uu=A**2)
         np.savez_compressed(out/f'whole-initial-transverse-data-level-{level}.npz',U=U,S=S,initial_gram_uu=baseA**2)
         allstats.append(stats)
         print('physical level',n,m,'initial',stats[0],'terminal',stats[-1],
