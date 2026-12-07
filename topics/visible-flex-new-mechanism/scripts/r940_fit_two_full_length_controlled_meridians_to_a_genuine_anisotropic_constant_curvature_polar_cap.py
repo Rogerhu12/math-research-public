@@ -136,7 +136,7 @@ for _,i,z in sorted(scores)[:cfg['refined_cases']]:
     fine=Model(1601)
     T,X,no,curv,C,CN,k1,k2,co,beta=fine.physical(z)
     rec=diagnose(fine,z)
-    # Hold every meridian point, all available true donor rim points, the hard cylinder and the whole polar patch.
+    # Hold every meridian point, all available true donor rim points and the whole polar patch.
     R,a,H,ang,L=z[:5]
     th,omega=np.meshgrid(np.linspace(0,ang,51),np.arange(512)*2*np.pi/512,indexing='ij')
     CC,NN,kap1,kap2=cap_curve(R,a,H,th,omega)
