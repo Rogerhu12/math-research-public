@@ -52,3 +52,6 @@
 
 - 2026-12-07：[有限真最近投影给整个厚初球的精确材料同胚](results/R940-finite-registered-translations-and-true-nearest-projections-give-a-complete-geometrically-feasible-material-isotopy.md)，严格小步条件、空间C²连续、真KKT导数；固定像seed仍δE=0。
 - 2026-12-07：[新q1.075实际完整解析参考](notes/2026-12-07-the-actual-broadened-Enneper-analytic-whole-reference-and-its-certified-positive-slab.md)，原47778994622/5008点，另整slab认证使ε1e−5 reach>.45728/D<4.285290；全族仍待解。
+
+- [较宽解析 Enneper 初球上八个真正材料足的有向证明](results/R940-eight-true-material-stations-on-the-broadened-analytic-Enneper-reference-retain-the-full-motion-budget-at-entropy-width-one-ten-thousandth.md)。全初球 reach 大于 .435189、初径小于 4.28717；保八足世界初位和原相对位移后，全刚体标动下界仍大于 1.3047019。正时整面共同度量待求。
+- [严消元速度和加速度后选择完整闭初形的真实结果](notes/2026-12-07-choosing-an-entire-initial-metric-after-eliminating-its-marked-material-velocity.md)。整物物理曲率与直径活动约束推进了两个时阶的实际兼容方程，已算的 P4 物形仍有显著度量残差。
