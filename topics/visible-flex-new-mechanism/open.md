@@ -22,7 +22,7 @@
 
 [有限标平移与最近投影定理](results/R940-finite-registered-translations-and-true-nearest-projections-give-a-complete-geometrically-feasible-material-isotopy.md)给新的准确起点。对完整参考S，每小步取八点高斯cardinal位移u，定义T_s(x)=π_S(x+s u(x))；若δ=Σ|C_i|<reach/2且exp(−1/2)δ/σ<sqrt(1−(2δ/reach)^2)，整个T_s都是微分同胚。有限组成Ψ_t在空间C²拓扑中连续。中间标轨明确是投影弦，端点另付宏误差。
 
-实现必须用真最近投影的4×4 KKT，不以单纯level Newton代替；携带真实第一材料导数。全族 F_t=B_t∘Ψ_t 的共同g在移动材料点用DB_t DΨ_t计算；几何在固定完整Eulerian面用B_t的真六迹计算。仅初、末八标的B_t值恒等，中途标轨自由；时间控制多项式只在两端控制值施加标nullspace，初形自由且无运动lift。同一物理系数决定两种计算。真投影源aadad93c/aa478f8b；首次NumPy2批量向量维度错误已修复，唯一47782703347/J146505278849正在跑整映射。全约束整族源fe2f4a45/e8ea392e已推，待原映射工件启动。
+实现必须用真最近投影的4×4 KKT，不以单纯level Newton代替；携带真实第一材料导数。全族 F_t=B_t∘Ψ_t 的共同g在移动材料点用DB_t DΨ_t计算；几何在固定完整Eulerian面用B_t的真六迹计算。仅初、末八标的B_t值恒等，中途标轨自由；时间控制多项式只在两端控制值施加标nullspace，初形自由且无运动lift。同一物理系数决定两种计算。**47782703347/J146505278849实际整映射已完成**：64固定步、5008点、17时，真实第一导FD≤6.425e−8，level及normal方程残差≤1.5e−9，全像仍保持初球。材料Gram范围.06468–14.6329、当前共同g峰1.934975，仍非等距。见[原映射与完整回执](notes/2026-12-07-the-complete-geometry-preserving-material-map-and-the-endpoint-only-constrained-family.md)。所有520标的全熵有向足点及64高斯矩阵严格证正在e94d0f95原生运行。**仅端标整族47785493154/J146514598045** 已接原映射实际启动，源fe2f4a45/e8ea392e；中途轨迹和初形自由，几何为约束。
 
 后续求解把曲率、法球、直径作为实际可行约束，包含held点/时的非线性检查。不能用均方罚项交换几何失真。保形seed本身δE=0，不计完成；仍须真不同像、共同g及全部连续证。
 
