@@ -1,0 +1,8 @@
+{
+  "source_commit": "48543ac9bb6c158f83c57cd318d532c8d0aec2d5",
+  "retained_current_manifest": "results/runs/47840257641/extension-1-read-a30-K81-M15-measured-saddle-and-signed-barrier-with-the-received-well/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199994748,
+  "registry_sha256": "498e99b06078f871858c647cf5950f2f6b8160f4c4de58620e7cd2aaaf4d4e8e"
+}
