@@ -75,3 +75,36 @@ $$
 By $\mathcal C\mathcal L_j=\beta_0$, the term $\lambda$ in (2) multiplies $[Y^{q+p-2}]\beta_0/\omega=h_{p+1}^{1/p}=0$ for both original curves.
 
 It follows that (2) equals $[Y^t](-\mathcal E_2(\ell(Y))+bY^p\mathcal E_1(\ell(Y)))$. The relation $\ell(Y^q-pY)=-p\ell(Y)$ gives $\ell(Y)=Y+aY^q+O(Y^{2q-1})$. Since $t<2q-1$, changing variable gives exactly (1) before reducing. For the claimed divisibility of its low bracket, $-f_{2,2p-1}+b f_{1,p-1}$ is integral and zero modulo $p$ by the same source for $h_2=0$; its potential $\lambda$ term vanishes since $f_{1,p-1}\equiv h_1^{1/p}=0$. For the last equality here, two Cartier operations on $\mathcal L_j$ extract the index $q-1$; in particular $f_{1,p-1}^p$ extracts the same index in $\mathcal L_j$ directly from $\beta_0=\mathcal C\mathcal L_j$. Writing the bracket as $(2p-1)(f_{2,2p-1}-b f_{1,p-1})+p b f_{1,p-1}$ proves its divisibility. Integrality of the high pair follows from (2). All reductions refer to the indicated combinations, including the first strict logarithm correction.
+
+
+## A differential equation on the genuine mixed mark
+
+The functional in (2) also has a first descent on the canonical marked extension. Write $n=(p+2)(q-1)+1$, $m=q+2p-1$, and use $D$ for the invariant derivation in characteristic $p$. At the fixed conductor points the canonical extension coordinate is $u=a_T$ with $\widehat D u=-x$; for a scalar function $D=\widehat D$. With $V=F_{p+2}$ and $B=F_m$, there exist unique rational functions $A,U$ such that
+$$
+ F_n=A^p+S B^p,\qquad B=U^p+S V^p.                                 \tag{7}
+$$
+All four functions have no pole away from $O$. Indeed $D F_n=B^p$ and $D B=V^p$: the principal parts agree since $n\equiv m\equiv-1\bmod p$, and the respective $\mu_6$ characters rule out a constant difference. As $DS=1$, the residual functions are killed by $D$ and hence are $p$th powers over the perfect ground field. Define
+$$
+ J(P,u)=A(P)+C u B(P).
+$$
+Since $S(T)=Ca_T^p$ and $C^p=C$, $J(T,a_T)=F_n(T)^{1/p}$. The sum with the original residues is exactly $h_{p+2}^{1/p}$, by $\operatorname{res}_O F_n\mathcal L_j=h_{p+2}$ on the proper curve.
+
+One obtains a single scalar forcing term:
+$$
+                    \boxed{\quad \widehat D^2 J=F_{q+p+1}.\quad}     \tag{8}
+$$
+To see it, write $\operatorname{PP}$ for principal part at $O$. In (7), $Y B^p$ has principal part $Y^{-n}$. Thus $\operatorname{PP}(A)=-C\operatorname{PP}(Z Y^{-m})$; replacing $B$ by $Y^{-m}$ here introduces no pole since $B-Y^{-m}=O(Y^2)$ by its phase. Likewise $\operatorname{PP}(U)=-C\operatorname{PP}(Z Y^{-p-2})$. Apply $D^2$ to the first formula. In the strict parameter $D=d/dY$, $D Z=-x-C^{-1}Y^{p-1}$ and $Dy=3x^2$, $Dx=2y$. Since $m+1=(p+2)p$, the principal part of $D^2 A$ is that of
+$$
+  (2C(x+Yy)+Y^{p-1})Y^{-p(p+2)} .
+$$
+Replacing $Y^{-p(p+2)}$ in front of $x$ by $V^p$ makes no pole. Replacing $Y^{1-p(p+2)}$ in front of $y$ by $B$ can introduce at worst a simple pole at $O$, as $y$ has pole order three. The remaining monomial is the principal part of $F_{q+p+1}$. Hence the rational difference
+$$
+ D^2A-2C(xV^p+yB)-F_{q+p+1}
+$$
+is regular away from $O$ with at most a simple pole there, and therefore is constant on $E$. Its $\mu_6$ character is nontrivial, so it is zero. Finally $D B=V^p$, $D^2B=0$, $\widehat D u=-x$ give (8).
+
+For comparison with bounded extension-degree equations, the genuine right side of (8) satisfies
+$$
+                 D^{p-1}F_{q+p+1}=-F_{q+2p}=-V^p\ne0.               \tag{9}
+$$
+Its principal part gives the coefficient $(p-1)!=-1$ in the residue field, with no constant correction since $q+2p\equiv5\bmod6$. In the canonical map $\iota$ sending scalars to their $p$th powers and the extension coordinate to a nonzero scalar multiple of $S$, any element represented by a polynomial in $u$ of degree $<p-1$ has image killed by $D^{p-1}$. Formula (9) prevents such a polynomial from representing the complete right side as a rational function. It does not determine which terms survive the original finite weighted sum. In particular (8) alone does not remove the visible $x^pD^{p-4}(y+xu)^2$ component of the separate equation for $h_3$.
