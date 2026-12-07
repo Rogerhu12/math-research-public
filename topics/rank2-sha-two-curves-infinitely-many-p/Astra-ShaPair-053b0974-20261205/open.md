@@ -328,3 +328,8 @@ R165第七补篇已把固定h构造中的抽象Hecke projector压为219的identi
 ## 原系数矩阵的共同整性与高度
 
 R167已使固定cusp首位矩阵的所有Gaussian列统一整化，并把任意s阶子式高度压至O((X+s)log(2+X+s))。这一步保原h和ordinary修正。实际坏p仍只使自己的研究行与本p的Gaussian log向量配对为零；下一步必须从实际原值双零建立共同非零整数的整除，不能从高度界或逐行核关系跳过该蕴涵。
+
+
+## 完整普通Hecke星上的原角向权
+
+R168把原Hamilton角表与真实权一CM形式在全部普通Q邻点的读数作成完整群环恒等式；Q与study p分离，所有frame/scalar、四重商和Fourier反演因子保留。参考augmentation为单位时可比较每一augmentation层；一般仍有未除恒等式和第一角向矩。须证明这组带原j权的读数非零；既有无权Hecke迹或SS局部响应不替代它。

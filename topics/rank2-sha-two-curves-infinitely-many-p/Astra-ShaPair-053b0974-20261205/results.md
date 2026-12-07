@@ -444,3 +444,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R167 原始尖点系数的共同整子式
 
 [完整证明](results/R167-the-integral-minors-of-the-fixed-original-cusp-coefficients.md)。将两个原h的所有CM极点用固定level-one常1因子清除，证明各cusp乘后系数有统一分母及全嵌入多项式界。用单位三角Toeplitz解恢复原系数，Schur complement给任意原s阶minor的整块行列式，log高度为O((X+s)log(2+X+s))，对所有split prime列一致。含完整ordinary endpoint修正；实际坏p只给本p研究行的变log配对为零，未据此断言共同minor被p整除。
+
+
+### R168 原始Hamilton群环与完整普通权一Hecke星
+
+[完整证明](results/R168-the-complete-hamilton-group-ring-comparison-on-an-ordinary-weight-one-star.md)。从原CM canonical lift的étale graph quotients构造同一Igusa周期下的全部Q邻点，证明代数化后的有限Fourier读数严格等于两原unary cells的乘法卷积。保留真实R87 scalars和原opposite mark，给三条完整群环恒等式、Gauss群环元的仅除Q真逆，以及有条件的全augmentation深度等价。无单位前件仍保原第一角向矩与精确4/Q常数。每个等式可在不同study p处约化，不以无权迹代原加权和。

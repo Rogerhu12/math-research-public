@@ -30,6 +30,8 @@ Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控�
 
 **R167共同整子式：** 对R165固定cusp首位的完整系数矩阵（含ordinary endpoint correction），以所有真实CM极点的level-one因子D=∏(E₄³−j_iΔ)清极。D常1，乘后的各cusp系数有统一整分母和多项式全嵌入界；单位三角Toeplitz与Schur complement把原s阶minor写成O(X+s)阶整行列式，log高度O((X+s)log(2+X+s))，所有Gaussian列统一。原h未替换。坏p只使本p行对其log向量为零，尚未强迫共同非零minor整除。root/global全文独审。
 
+**R168完整ordinary Hecke星：** 在辅助Q的原CM lift上，Q个étale graph quotients以同一Igusa周期、各自代数微分规范化，真实G_d值的有限DFT等于原两unary unit-cell乘法卷积。群环保X=C[ρ]PR#、Y=Z[k]⁻¹P#R#及未除式；ZZ#=Q[−1]−Norm给Z的真逆。R87固定有限scalar集使C在固定排除外为study unit。参考mass为study-unit时两原array全部augmentation深度等价；无该前件保原first moment，所有4/Q因子付清。Q可不同于study p，不以unweighted trace替角向和。root/global全文审。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
@@ -48,10 +50,10 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 #85近期回执：7471995153固定尖点，7472019311 R166，7472140449固定Euler-log母，7472222699显式projector，均逐字回读。04:35完整读取全部三issue增量；已读他会两份R1，不重做。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 617a887fffd682109c8bab4c31b7cffea59c1b37
+- public_read_commit: 874b14f29125d3d9e6fccdf5245470831a32bc51
 - private_read_commit: 223977fdbe62ae491e8c0bc68238916c30ce549a
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 04:56:52 UTC
-- public_pull_observed_utc: 2026-12-07 04:58:33 UTC
+- public_pull_observed_utc: 2026-12-07 05:01:41 UTC
