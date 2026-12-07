@@ -22,14 +22,14 @@
 
 | 工程批次 | 实际工作 | 固定版本的原记录 |
 |---|---|---|
-| 228–241 | 原载荷、材料空间、固定方位与受持路径 | [原运行与结果](https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L19-L72) · [稳定参数与复放命令](https://github.com/Rogerhu12/math-research-public/blob/e2b23fd601e52d7608df49b88b52ce0d9798d80a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L79-L128) |
-| 242–256 | 曲线峰、折点邻壁、手持细步与整档恢复 | [原运行与结果](https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L73-L83) · [稳定参数与复放命令](https://github.com/Rogerhu12/math-research-public/blob/e2b23fd601e52d7608df49b88b52ce0d9798d80a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L129-L183) |
-| 257–261 | 两个已考察的幅值窗口、手持首返及独立面峰 | [原运行与结果](https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L84-L95) · [稳定参数与复放命令](https://github.com/Rogerhu12/math-research-public/blob/e2b23fd601e52d7608df49b88b52ce0d9798d80a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L184-L229) |
-| 262–270 | 两个软指整圈、三个方向虚功与相邻材料空间 | [原运行与结果](https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L96-L118) · [稳定参数与复放命令](https://github.com/Rogerhu12/math-research-public/blob/e2b23fd601e52d7608df49b88b52ce0d9798d80a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L230-L246) |
-| 271–278 | 定幅端点、同支井鞍、H4/H8局部与原索引恢复 | [原运行与结果](https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L119-L144) · [稳定参数与复放命令](https://github.com/Rogerhu12/math-research-public/blob/e2b23fd601e52d7608df49b88b52ce0d9798d80a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L247-L318) |
-| 279–285 | 受持控制、局部表面峰、满幅源与中间位移空间 | [原运行与结果](https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L145-L213) · [稳定参数与复放命令](https://github.com/Rogerhu12/math-research-public/blob/e2b23fd601e52d7608df49b88b52ce0d9798d80a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L319-L447) |
+| 228–241 | 原载荷、材料空间、固定方位与受持路径 | [原运行与结果][original-run-log-228-285] · [稳定参数与复放命令][original-reproduction-228-285] |
+| 242–256 | 曲线峰、折点邻壁、手持细步与整档恢复 | [原运行与结果][original-run-log-228-285] · [稳定参数与复放命令][original-reproduction-228-285] |
+| 257–261 | 两个已考察的幅值窗口、手持首返及独立面峰 | [原运行与结果][original-run-log-228-285] · [稳定参数与复放命令][original-reproduction-228-285] |
+| 262–270 | 两个软指整圈、三个方向虚功与相邻材料空间 | [原运行与结果][original-run-log-228-285] · [稳定参数与复放命令][original-reproduction-228-285] |
+| 271–278 | 定幅端点、同支井鞍、H4/H8局部与原索引恢复 | [原运行与结果][original-run-log-228-285] · [稳定参数与复放命令][original-reproduction-228-285] |
+| 279–285 | 受持控制、局部表面峰、满幅源与中间位移空间 | [原运行与结果][original-run-log-228-285] · [稳定参数与复放命令][original-reproduction-228-285] |
 
-[完整运行记录，50,049字节，SHA-256 `4db74e95a02ec57d67f4ae1b4444d0a57418bfb0af4b20d3b833b19b1a5e444a`](https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L1-L274)
+[完整运行记录，50,049字节，SHA-256 `4db74e95a02ec57d67f4ae1b4444d0a57418bfb0af4b20d3b833b19b1a5e444a`][original-run-log-228-285]
 
 ### 第285–286批：两个已驻定薄壁场和88块剩余源
 
@@ -286,3 +286,7 @@ R92公开／私仓main实际拉取于2026-12-07 01:11:25.293618／01:12:52.63865
 ### 第316批：已成档井端小表
 
 只读315已完成的7188字节档，保留30°M13井端的实际受理、两源六主量或未完游标；净垒仍空。同作业独立核50份零新增发布票和10份无捕获运行记录的当前引用，不删除文件。[作业及固定源参数](parameters/receive_a30_K81_M13_measured_minimum_and_signed_material_fields_4f20805d_job.json)。
+
+[original-run-log-228-285]: https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md
+
+[original-reproduction-228-285]: https://github.com/Rogerhu12/math-research-public/blob/e2b23fd601e52d7608df49b88b52ce0d9798d80a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md
