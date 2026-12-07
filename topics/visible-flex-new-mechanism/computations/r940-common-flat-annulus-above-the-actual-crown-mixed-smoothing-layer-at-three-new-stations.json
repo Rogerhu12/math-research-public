@@ -1,0 +1,9 @@
+{
+  "source": "888e86ccc37cbe9ea448a1867fefad13959efde0",
+  "lambda0": "261125/262144",
+  "gauge": "actual smoothed bare cylinder exterior to mixed cutoff",
+  "Hfrom": 0.4201,
+  "Hto": 0.905,
+  "hard": 0.38,
+  "reference_kernel_radius": 1e-9
+}
