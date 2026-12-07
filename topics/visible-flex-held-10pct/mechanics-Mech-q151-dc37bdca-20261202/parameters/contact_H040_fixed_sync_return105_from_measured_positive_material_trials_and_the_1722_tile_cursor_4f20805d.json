@@ -1,0 +1,28 @@
+{
+  "archive": {
+    "archive_id": 16028394031,
+    "archive_name": "q151-extension-47717105722-1-H040-fixed-sync-return105-actual-material-4-8-correction",
+    "archive_bytes": 488383,
+    "archive_sha256": "0c3a4f1755c9aeacb842f5c56b9c3a5711acf76a5e763f2e496d30390cfd37d0",
+    "run_id": 47717105722,
+    "job_id": 146295903277,
+    "source_commit": "4f10b2a19efdf7b305a74f2693211977883e549d"
+  },
+  "measured": [
+    "results/runs/47748669915/extension-1-read-H040-fixed-sync-return105-650-positive-source-correction-and-cursors/output/actual_H040_return105_positive_source_correction_and_material_cursors.json",
+    "f4fd46f1bc9bfb295400403080dacb9623c9e69d37f71b135d8e630108fe3d6a"
+  ],
+  "reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d.py",
+    "333503b903be3917a68545957a14ad9bcaa3927f8bd814adfb387591ad78014d"
+  ],
+  "reader_plan": [
+    "parameters/read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d.json",
+    "6282b96de3a339157abe682285d30472efdd62f39a1b1fb336fa8989a6051d90"
+  ],
+  "physical_plan": [
+    "parameters/H040_fixed_sync_return105_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "53c38d45c3220c0c1606a21b10e2e65da9d6addb755a0414d886618e04164f33"
+  ],
+  "trial_x": "a898ee83896186890a41921ceb5afbaa6fe1fc4528c3e9e21e60a3c051c7b5a5"
+}
