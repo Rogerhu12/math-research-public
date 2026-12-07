@@ -112,3 +112,7 @@
 - [A thick racetrack torus with a wide flat periodic strip, intrinsic retraction and a macroscopic meridional motion](results/R940-a-thick-closed-racetrack-torus-preserves-the-whole-distance-metric-on-a-wide-periodic-material-strip-through-a-macroscopic-chord-change.md)
 
 - [Complete common-metric saddle shoulders on the racetrack motion](results/R940-the-wide-racetrack-strip-continues-through-two-half-unit-common-saddle-shoulders-with-an-entire-normal-tube.md) · [Both closed high caps, global tube and whole weak-line route bounds](results/R940-an-entire-thick-racetrack-sphere-carries-both-half-unit-isometric-saddles-and-the-macroscopic-closed-strip.md)
+
+- [All centered reflected ports and the rigid marked displacement threshold](results/R940-the-rigid-marks-of-two-centered-reflected-circular-ports-cannot-attain-the-thick-macroscopic-clamp-stroke.md)
+- [Five protected replacement balls and six former obstructions](results/R940-five-new-protected-inner-balls-remove-all-six-obstructed-world-neighborhoods-from-the-new-nonreal-initial-surface.md)
+- [Five subsequent center enrichments and remaining reach boxes](results/R940-five-enrichments-of-the-modified-nonreal-cap-add-24216-protected-centers-and-leave-the-required-reach-open.md)
