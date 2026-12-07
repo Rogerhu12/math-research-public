@@ -54,3 +54,17 @@ $$
  \gamma_z=(C_x+B\gamma_x)/A .
 $$
 Integrating the last two quantities along material rays gives $\gamma$. Integrating the first two along those same rays then gives $U$. Differentiating this coframe gives all three material second derivatives. For an approximate scalar solution, the resulting derivative fields require an independent spatial comparison because the coframe can fail to be closed. [Physical cap solver and independent derivative checks](../scripts/r940_develop_two_independent_even_Dirichlet_modes_of_the_joined_round_material_caps_in_true_spatial_coordinates.py)
+
+## Five finite cap developments
+
+The complete joined reference was restored once. Each signed case was solved separately at polynomial orders 14, 24 and 32 with the actual spindle boundary height plus the specified two modes. All 37,378 affected stations and the associated complete material two-jets were retained. The other stations use the original physical field. Each development used two successively integrated fields along the same material rays. The independent spatial test differentiated the resulting positions at eleven interior points; one derivative error was at most $2.83\cdot10^{-12}$ and the second derivative error at most $2.38\cdot10^{-8}$ over the five cases.
+
+| Boundary coefficients $(a_4,a_6)$ | Independent degree-32 Darboux residual | Largest measured physical displacement |
+| --- | ---: | ---: |
+| $(.001,0)$ | $2.09\cdot10^{-17}$ | .0010300 |
+| $(-.001,0)$ | $2.09\cdot10^{-17}$ | .0009733 |
+| $(0,.00055)$ | $6.94\cdot10^{-12}$ | .0004456 |
+| $(0,-.00055)$ | $3.62\cdot10^{-11}$ | .0004864 |
+| $(.001,.00055)$ | $5.03\cdot10^{-11}$ | .0011107 |
+
+On the independent test sets the largest eigenvalue of the height covariant Hessian stayed below $-.0271$. The coframe hard relative metric errors stayed below $1.78\cdot10^{-15}$; this algebraic coframe check is distinct from comparing derivatives with the ray-integrated physical positions. All 540,930 sampled physical stations gave maximum curvature $1.05351403$, point diameter $9.41292814$, diameter of the inward radius-$.944$ balls $9.41294959$, and minimum inward capsule support $.07843821$. The theorem supplies exact solutions on an open amplitude neighbourhood. These finite amplitude residuals and samplewise geometry controls have not been upgraded to directed uniform bounds on their whole disks. The free annulus still requires its global metric solve. [Native whole cap fields, coefficients at all three orders and checks](https://github.com/Rogerhu12/math-research-public/actions/runs/47884735350/artifacts/16089286240)
