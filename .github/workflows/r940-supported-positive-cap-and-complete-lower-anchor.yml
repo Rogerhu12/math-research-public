@@ -1,0 +1,84 @@
+name: R940 one full anchored positive cap sphere and the saved rolling boxes
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-separate-the-actual-positive-cap-and-small-planar-lower-anchor-through-its-whole-movie.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  support-recovery:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        cut: [6, 7]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47856106295
+          github-token: ${{ github.token }}
+          name: two-disk-self-support-${{ matrix.cut }}-47856106295
+          path: old
+      - name: Check only the saved unresolved boxes in this part
+        shell: bash
+        run: |
+          cp topics/visible-flex-new-mechanism/scripts/r940_enclose_the_inward_parallel_support_on_every_radial_chord_of_the_two_exact_positive_polar_disks.cpp original_support.cpp
+          cp topics/visible-flex-new-mechanism/scripts/r940_finish_only_the_saved_unresolved_positive_disk_support_boxes_using_two_chord_factorizations.cpp resume.cpp
+          cp old/pending-${{ matrix.cut }}.txt .
+          g++ -std=c++17 -O2 -ffp-contract=off -fno-fast-math resume.cpp -o resume
+          ./resume ${{ matrix.cut }} ${{ matrix.shard }} 8 | tee support.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: positive-rolling-recovery-${{ matrix.cut }}-${{ matrix.shard }}-${{ github.run_id }}
+          path: |
+            support.txt
+            remaining.txt
+  anchor-enclosure:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enclose the entire initial diameter and all lower anchor points
+        run: |
+          g++ -std=c++17 -O2 -ffp-contract=off -fno-fast-math topics/visible-flex-new-mechanism/scripts/r940_enclose_the_entire_lower_flat_anchor_and_the_initial_width_of_the_moving_positive_cap_convex_completion.cpp -o inspect
+          ./inspect ${{ matrix.mode }} | tee report.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-anchor-directed-${{ matrix.mode }}-${{ github.run_id }}
+          path: |
+            report.txt
+            pending-body.txt
+  full-sphere:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        phase: ["0", ".50", "1"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Evaluate every material chart and both polar stations
+        env:
+          PHASE: ${{ matrix.phase }}
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 1
+        run: |
+          python -m pip install numpy scipy python-flint
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_two_genuinely_isometric_positive_Enneper_disks_from_the_separated_Gauss_angle_and_price_the_moving_pair.py positive.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_and_mark_the_complete_positive_disk_convex_offset_with_a_moving_lower_planar_open_patch.py whole.py
+          python whole.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: entire-anchored-true-cap-reference-${{ matrix.phase }}-${{ github.run_id }}
+          path: body
