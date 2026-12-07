@@ -1,19 +1,25 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "352: publish the actual completed H080 soft-free 270-degree independent material sources and face grids from official archive 16051033614; no repeated integration or shell correction.",
+  "purpose": "353: continue the actual third material-search direction of H040 fixed-sync return105 from its saved 397/2218 background cursor, preserving both accepted updates and all completed trial integrals.",
   "jobs": [
     {
-      "name": "read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks",
-      "script": "read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.py",
+      "name": "H040-fixed-sync-return105-finish-the-measured-third-direction-from-tile-397",
+      "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_return105_continue_the_saved_third_direction_at_397_tiles_4f20805d.json",
         "--plan-sha256",
-        "5b5e3af2630cd685832082d1dbad861040065d87c89c2570223fcb26fd91ae56",
+        "3766275bb8ebbd44e18dddc2cc51b4d98a7ed1550031092748125029ffff8d4b",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
       ]
     }
   ]

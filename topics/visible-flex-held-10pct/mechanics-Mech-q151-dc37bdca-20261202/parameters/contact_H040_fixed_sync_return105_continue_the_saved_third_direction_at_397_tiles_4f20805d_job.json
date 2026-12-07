@@ -1,0 +1,20 @@
+{
+  "name": "H040-fixed-sync-return105-finish-the-measured-third-direction-from-tile-397",
+  "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_sync_return105_continue_the_saved_third_direction_at_397_tiles_4f20805d.json",
+    "--plan-sha256",
+    "3766275bb8ebbd44e18dddc2cc51b4d98a7ed1550031092748125029ffff8d4b",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

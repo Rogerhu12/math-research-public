@@ -367,3 +367,14 @@ python scripts/read_H080_soft_free270_3023_terminal_material_sources_and_surface
 ```
 
 入口验签340原ZIP及脚本／参数／作业，原件 `actual_3023_soft_free270_terminal_material_rules_and_face_grids.json` 小于100000 B时完整复制；原大小、SHA-256、归属及输出摘要另存 `original_340_terminal_material_document_source.json`。若原件超过普通读取上限，按完整材料源、面网、终场比较生成语义摘要。不计算新平衡点。
+
+### 353：返105°第三方向的真实材料尾部
+
+```sh
+python scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py \
+  --plan parameters/contact_H040_fixed_sync_return105_continue_the_saved_third_direction_at_397_tiles_4f20805d.json \
+  --plan-sha256 3766275bb8ebbd44e18dddc2cc51b4d98a7ed1550031092748125029ffff8d4b \
+  --cache /tmp/q151-cache --grid-dir /tmp/q151-353-grid --out /tmp/q151-353-out --tile-rings 4 --minutes 270
+```
+
+复用原脚本SHA-256 `43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132`，参数链及运行清单核签不变。新参数仅加入官方ZIP16050431000（901156 B，SHA-256 `d0fe9ba8cb25219e46703ab5269c8ae6ddad3542a65ff7ea7f6dcdd78dee980c`）。恢复须核实际父场、方向δ、α和试场x/d；确认07285122…游标从397增长，才能记为续接该尾部。

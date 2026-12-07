@@ -554,11 +554,11 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。平衡总势对转角�
 | 控制 | 已有实测与尚未闭合项 |
 |---|---|
 | .4 mm固定／自由75° | 原内面拉峰.615231%的空间／面网差已过；正权源初始余力约.00124237未过。已受一次校正步，当前余力.013664仍未驻，暂无新面峰。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点) |
-| .4 mm固定／同步返105° | 650方向实场每指约2.8455 N、合矩−.0472299 N·m；正权8阶余力.0558504未过。续算在旧试步坐标校验处停止，原积分与场均未变。[实际停止及游标](results/runs/47754978080/extension-1-read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722/output/actual_return105_650_stop_and_changed_material_trials_after_1722.json) |
+| .4 mm固定／同步返105° | 650方向正权源已受两次降能校正，当前每指2.84544／2.84552 N、合矩−.04723006 N·m，余力.08485294仍未驻。第三方向整步拒绝，实际缩步已积397/2218背景块，接原尾部；暂无新面峰。[实际场、方向与游标](results/runs/47799456614/extension-3-read-H040-sync-return105-actual-saved-directions-and-material-progress/output/actual_H040_return105_650_material_fields_and_directions_after_the_measured_restart.json) |
 | .4 mm软指／自由270° | 2447方向G5/4096、G3/4096、G5/8192余力1.508×10⁻⁶、1.499×10⁻⁵、1.471×10⁻⁵均过，三源主量最大差.00374052%。场未变，每指2.20108 N；48×512→48×1024三绝峰不变，外压／内拉1.26306%／1.25006%。2435→2447两表面空间差17.749%／17.485%未过，按实际峰位作局部空间核对。[完整原源与分项差](results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json) |
 | .6 mm固定／自由80° | 4197方向最后接受场的G5/8192余力2.0013935×10⁻⁵略超门；每指8.33378 N、上矩+.1290033 N·m。续算尚未接受新驻点，原表面读数的空间差仍按各面保留。[实场与未完试步](results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/output/actual_H060_fixed_free80_4197_field_and_8192_trial_cursors.json) |
 | .8 mm固定／自由50° | 同1869方向1024源每指约13.0630 N、合矩+.40693619 N·m；正权8阶实际余力.00178377未过，当前场未变，试步剩158背景块。原512／1024互代不驻的记录保留。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点) |
-| .8 mm软指／自由270° | 3023方向主G5/4096场余力2.499×10⁻⁶已过；每指9.64950／9.64944 N，幅比.089433。3017→3023外／内面峰差1.0970%／.1851%过。G3/4096还余159/2614块，G5/2048未成；独立源和新面网未齐。[实场与逐项差](notes/held_and_free_shell_final_comparisons_4f20805d.md#08-mm软指自由270的主源驻场与独立积分) |
+| .8 mm软指／自由270° | 同一3023场G5/4096、G3/4096余力2.499×10⁻⁶／2.363×10⁻⁶过，G5/2048的3.932×10⁻⁵未过。每指9.64950／9.64944 N、幅比.089433；主量源差最大.004093%，经／角面网均过。先补同场8192角源，再核邻角；3017→3023两面空间差仍过。[完整源与三面网](results/runs/47806577248/extension-1-read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks/output/actual_3023_soft_free270_terminal_material_rules_and_face_grids.json) |
 | .8 mm软指／同步90° | 原手力与幅比空间差已过、外／内面峰差未过。正权源校正接受三步，当前每指9.981344 N、幅比.110764126、余力.00170066仍未驻；新试步尚余19矩形块。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点) |
 | .8 mm固定／同步返310° | 3596→3599三面空间差过；同3599场4096源余力2.79013×10⁻⁴未过，原完整梯度用于同空间校正。 |
 
