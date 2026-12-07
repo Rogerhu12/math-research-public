@@ -312,3 +312,6 @@
 - [同模环面的真实调和面积系数和百万分之一材料相移界](results/R940-a-one-dimensional-divergence-free-current-bounds-the-actual-harmonic-area-mode-and-excludes-a-large-symmetric-phase-at-one-ppm.md)。初物保留的左右反射将经向平移限制在周期的 .000186292 以内，排除原粗相位。
 - [时间变空间反演对同一九时实体的实际测量](notes/2026-12-07-moving-ambient-inversion-poles-on-the-complete-period-controlled-torus.md)。20个有限候选中的留存大幅场谱 .07705 至 15.18051。
 - [负曲率整腰反接所需的两种转向和错位圆口](results/R940-a-sign-reversal-on-saddle-waists-needs-opposite-turns-and-staggered-circular-mouths-on-a-thick-rotational-surface.md)。单个反接腰耗去负曲率积分 (4π)。两端正向嵌入须抵消子午转数；当初径不超过十个管半径时，共柱水平口的单纯反接排尽。
+
+- [闭材料测地的有号法曲率反转所需的周长](results/R940-reversing-the-mean-normal-curvature-of-a-closed-material-geodesic-costs-a-definite-length-above-the-reach-systole.md)。任中间物形中反转平均法曲率要求周长超过 $1.14\cdot 2\pi r$。[两条错位负腰的完整五转球面试验](notes/2026-12-07-two-staggered-saddle-waists-on-the-complete-five-turn-sphere.md)实际覆盖 393216 组参数，两端球门均满足的输入为零。
+- [含拐点的闭渐近线和共用五阶度量数据](results/R940-an-explicit-closed-inflected-asymptotic-line-supports-a-continuum-of-periodic-transverse-curvatures-and-one-common-higher-metric-jet.md)。完整周期方程给出连续横曲率参数，原闭脊的空间 reach 至少 1.4。真圆管的子午纤维由同调类最短路等号恢复。
