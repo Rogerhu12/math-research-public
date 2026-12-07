@@ -1,0 +1,54 @@
+name: Continue actual complete sphere modes with the whole surface focal floors
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-real-hemisphere-displacement-and-the-focal-complete-sphere-20261207.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical-sphere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_the_second_and_third_order_whole_cap_obstruction_at_the_mixed_curvature_sphere_mode.py
+            /topics/visible-flex-new-mechanism/scripts/r940_tune_the_initial_mixed_curvature_bridge_for_simultaneous_first_and_third_order_full_cap_matching.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_a_finite_height_on_the_reflected_complete_mixed_curvature_sphere_at_one_fixed_intrinsic_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_actual_complete_first_and_second_hemisphere_modes_while_pricing_a_finite_mixed_curvature_sphere_with_real_focal_bounds.py
+      - name: Reuse the already solved full initial profiles and both deformation orders
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_compute_the_second_and_third_order_whole_cap_obstruction_at_the_mixed_curvature_sphere_mode.py)" = 4080fdca327b229d6e0d3ce6e403e23038eac34b
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_tune_the_initial_mixed_curvature_bridge_for_simultaneous_first_and_third_order_full_cap_matching.py)" = 04fc788d823818c14005574ec47106784e366563
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_continue_a_finite_height_on_the_reflected_complete_mixed_curvature_sphere_at_one_fixed_intrinsic_metric.py)" = 9afeee9450ebe0bc6200860f0872f1e24a23df4c
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_keep_the_actual_complete_first_and_second_hemisphere_modes_while_pricing_a_finite_mixed_curvature_sphere_with_real_focal_bounds.py)" = e700fabc5be496ccb6cf79a977acaffd82e8ff39
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16019851014/zip" > "$RUNNER_TEMP/parent.zip"
+          echo "6dd17986adbe00041d63fb4cd3d887eff2addb71189f76d04fb35f2610d01636  $RUNNER_TEMP/parent.zip" | sha256sum -c -
+          mkdir -p inputs
+          unzip -q "$RUNNER_TEMP/parent.zip" 'chosen-complete-model.json' 'fixed-model-expansion/matched-sphere-n640.npz' -d inputs
+          python3 -m venv "$RUNNER_TEMP/flex"
+          "$RUNNER_TEMP/flex/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/flex/bin/python" topics/visible-flex-new-mechanism/scripts/r940_keep_the_actual_complete_first_and_second_hemisphere_modes_while_pricing_a_finite_mixed_curvature_sphere_with_real_focal_bounds.py --input inputs --out fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: anchored-actual-whole-sphere-nonlinear-focal-fields
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
