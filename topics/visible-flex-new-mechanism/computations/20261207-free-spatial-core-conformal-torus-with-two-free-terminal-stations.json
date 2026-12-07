@@ -35,5 +35,10 @@
     "configuration": "topics/visible-flex-new-mechanism/computations/20261207-anchored-killing-transport-on-the-one-circular-seat-sphere.json",
     "source_blob": "3f484d92e521ee37b555fde4ec2b365adc822b08",
     "source_data": 16057786721
+  },
+  "complete_reversing_carrier": {
+    "source_blob": "322fcef3fd7873198483249baebec4792acfe974",
+    "configuration": "topics/visible-flex-new-mechanism/computations/20261207-one-complete-reversing-nonconvex-carrier-with-equal-mirror-geodesics.json",
+    "original_sphere": 16057786721
   }
 }
