@@ -1,0 +1,12 @@
+{
+  "source": "dfb0e790139b8078249124204b2cb9561bfb9da3",
+  "stages": [
+    "directed",
+    "0",
+    "0.5",
+    "1"
+  ],
+  "original": "342c7dcb84d7ef3ae5165f31459074a95580b35f",
+  "branch": "full upper cone and lower translation graph; whole original spindle side admits convex filling",
+  "optimize": false
+}
