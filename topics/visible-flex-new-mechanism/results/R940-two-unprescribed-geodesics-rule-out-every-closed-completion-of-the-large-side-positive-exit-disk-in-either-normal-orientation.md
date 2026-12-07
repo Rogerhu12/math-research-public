@@ -1,0 +1,21 @@
+# Two freely continued geodesics exclude the large side positive-exit disk
+
+The whole upper disk $C=.20,d=.17,P_{\mathrm{end}}=2.05$ cannot realize its prescribed phase interval through $\pi/4$ in any closed completion satisfying the diameter-dependent normal radius and one-part-per-million metric condition. The conclusion holds for either choice of outward normal, any motion of a second piece, and any material metric on the free region. It uses only the upper disk. In particular, the earlier successful hard ball, direct chord, and interior-center corridor tests for the independent positive lower disk do not provide a surviving candidate. [Directed hard-disk result](R940-two-independently-clocked-positive-exits-have-a-strict-entire-rolling-ball-and-initial-diameter-window.md) · [Center corridor and finite initial shells](R940-a-connected-volume-of-certified-inward-ball-centers-runs-outside-the-old-hull-between-the-two-real-positive-exit-disks.md)
+
+Write $r=D_0/10$ and $R=3/8$. For any hard point $P$ with outward normal $N$, the ball of radius $r$ centered at $P-rN$ belongs to the enclosed solid. For an antipodal pair related by a half turn about the vertical axis, the diameter of its two trial balls at radius $R$ is $D_{\rm pair}(R)=2R+2|(P-RN)_{xy}|$. Changing a radius from $R$ to $r$ changes this expression by at most $4|R-r|$. The frozen directed data give trial diameters at least $3.4760015875$ for the original outward choice and $3.7028146225$ for the opposite choice. If $r<R$, then $10r\ge D_{\rm pair}(R)-4(R-r)$, hence
+$$
+r\ge (3.4760015875-1.5)/6>r_0=.32932.
+$$
+For $r\ge R$ the same final inequality holds immediately.
+
+Take the two true weak rim points at bearings $\pi/2$ and $3\pi/2$. On the initial closed surface follow geodesics for length $v=.21$, starting in the respective true outward radial material tangents $T$. The curves exist on a complete $C^2$ surface; the proof only uses the initial tangents and unit speed. Each world acceleration has norm at most $1/r_0$ by the curvature bound, so the departure from its tangent line is at most $v^2/(2r_0)$. Half-turn symmetry at the two starting points gives an upper bound $2|(P+vT)_{xy}|\le .518346039$ for the tangent-line endpoint chord, including the certified errors in $P$ and $T$. Therefore the actual chord $d$ of the two new points satisfies
+$$
+d\le .518346039+.21^2/.32932<.652258344<2r_0=.65864.
+$$
+The continuation may break every symmetry of the hard disk. The argument places no condition on either new material label or any later placement of the continued geodesics.
+
+At the terminal phase the two original rim labels have a chord at least $2.66939062$. A rigid placement of the entire terminal disk preserves this chord. The initial intrinsic distance of the original labels is at least $.999998$ times that value, since $.999998^2<(1-10^{-6})/(1+10^{-6})$. The triangle inequality gives a distance at least $2.24938528$ between the two new initial points. On a closed surface of reach at least $r_0$ their world chord below $2r_0$ instead gives intrinsic distance at most $2r_0\arcsin(d/(2r_0))\le\pi r_0<1.035006$. These inequalities contradict one another. The same reasoning rules out any phase in any proposed movie at which these two labels have world distance greater than $(2v+\pi r_0)/.999998$.
+
+The certificate used only angular rows from the original first directed slab, including rows 96, 128 and 256 at the exact terminal radial node. All estimates after reading its integer rows are rational. The newly evaluated moderate-density numerical surface also showed a 19-station route of length $.87087570$ against terminal chord $2.67244025$ on a particular finite spherical realization. The all-completions argument above is independent of that numerical reference and its projected labels.
+
+The standalone certificate is [the two-geodesic driver](../scripts/r940_rule_out_every_closed_completion_of_the_large_side_positive_exit_disk_by_two_freely_continued_rim_geodesics.py). Run 47765224928, job 146448731563, produced artifact 16035347619 of 1,542 bytes, SHA-256 `05b82ca43014d7009c3a06fbd80d67bcebb879699ebe1f798c4119974673abd0`. The numerical routes are in run 47764400048, artifact 16035429148, SHA-256 `ab8c4bd4796324b5d52bbfc94fbdbcb12ccb25c19482bbb46874aca3db69f1df`.
