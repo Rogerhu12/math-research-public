@@ -54,3 +54,26 @@ The even quotient $g_{2p+1}/y$ extends at the dyadic points. Taking derivative i
 There is also a direct elliptic constant-term check on (1). For $1\le i\le N$ put $\operatorname{CT}=[z^0]$. The substitution $s=x^{-1/2}$ gives $6i[u^i]\log H_\infty=\operatorname{res}_s s^{-6i}d\log z(s)=\operatorname{CT}x(z)^{3i}$. Filtering the polynomial $\mathscr L_p(X)=\sum_{n=1}^{p-1}X^n/n$ by the three cube roots of unity and using $x(\omega z)=\omega x(z)$ gives $2L_N(-b^3)=\operatorname{CT}\mathscr L_p(-bx)$. Reflection and inversion of the finite logarithm give $\mathscr L_p(-bx)=-(1+bx)^p\mathscr L_p(1/(1+bx))$. For the constant term of this last product the only contributing term from $(1+bx)^p$ is $b^p z^{-2p}$: $x(z)=z^{-2}+O(z^4)$, and $1/(1+bx)$ vanishes at $O$. The first term omitted from $-\log(1-1/(1+bx))$ by the finite logarithm contributes $b^{-p}/p$ to the $z^{2p}$ coefficient, with higher omitted terms giving zero. The same fixed-divisor logarithmic derivative used for (3) recovers $(1+b^pg_{2p}(P_b))/p$. All Laurent coefficients used through degree $2p$ are $p$-integral before the explicit omitted logarithm term, by inverse-series integrality for $sH_\infty(s^6)$ at these degrees.
 
 Formula (2) leaves the actual arithmetic of two varying weights on fixed torsion, and (1) removes the truncated logarithm from the complete *linear* summand of the full conductor formula. The quadratically truncated product in the other summand must still be included in either original $h_{3,j}$. None of these individual marked evaluations asserts nonvanishing of the full readout for infinitely many $p$.
+
+
+## The quadratically truncated summand in fixed germs
+
+Write $k=(p+1)/6$, $K=k-1=M-2k$, and $L(z)=\log(z/s(z))=\tfrac12\log(z^2x(z))$. In the original integral formula expand $B^2=(B_0+c u^k\log H)^2$. The term containing the square of the logarithm, including its full truncation, is exactly
+$$
+       c^2[z^{p-1}]L(z)^2\,\beta_0(z)/dz,\qquad
+       \beta_0=\sum_T e_T\,\frac{y(z)+y_T}{x(z)-x_T}\,dz.           \tag{5}
+$$
+All marks in this sum have the original weights. To prove it, take a square root $b^2=1/x_T$ in the residue field extension. The change of variable in the constant term gives
+$$
+ [s^n](dz/ds)\log^2(z/s)=\operatorname{CT}_z s(z)^{-n}(z/s(z))L(z)^2 .
+$$
+For the evaluation through degree $K$ in $u$, sum the right side with $b^n$ over $0\le n\le p-1$. Only multiples of six survive by the symmetry of $s$ and $z$. Since $(dz/ds)=(1+u)^{-1/2}\equiv(1+u)^M$ through the required terms, the result is the entire needed truncation at $b^6$. In characteristic $p$ the geometric series is $(1-(b/s)^p)/(1-b/s)$. Its numerator term one gives no constant after multiplying the displayed factor. Using $s(z)^{-p}=z^{-p}+O(z^{5p})$ in the remaining term gives $b^p[z^{p-1}]L(z)^2/(b-s(z))$. The even part of $(b-s)^{-1}$ is $b^{-1}x/(x-x_T)$. The outer coefficient in the native formula is $c^2e_T y_Tx_T(x_T^3)^K$; the identity $(x_T^3)^K b^{p-1}=x_T^{-2}$ cancels its growing power. Finally $\sum e_T y_T/x_T=0$ by cubic symmetry and pairing $T,-T$ cancels the $y(z)$ part of the slope sum. This gives (5).
+
+The fixed Taylor coefficients in this factor are explicit. For $i\ge1$, zeta addition at $T_0,-T_0$ gives
+$$
+ [z^{6i}]L=(g_{6i}(O)-g_{6i}(T_0))/(6i)
+         =(3-\delta^{6i})g_{6i}(O)/(12i),\qquad \delta=\sqrt{-3}.
+$$
+Here $T_0,-T_0$ are the two nonidentity $\delta$-division points. Summing their lattice translates identifies $2g_{6i}(T_0)=(\delta^{6i}-1)g_{6i}(O)$.
+
+Equation (5) is a component of the original quadratic expression. In particular the cross term must be retained: a characteristic-zero lift of $B_0/s$ through the required window is $\zeta(z)+(d/p)s^p$, where $d=\binom{-1/2}{k}$ and $d\equiv c\bmod p$. Locally $s^p=z^p\exp(-pL)$, so adding $c s^p L$ over the residue field to the integral lift removes precisely its $-d z^p L$ contribution. This comparison uses the series only through pole order $3p$ for the native readout; its required coefficients of $L$ have integral denominators there. It recovers the complete zeta expression up to the allowed scalar multiple of $z^p$. In particular the separated square in (5) by itself supplies no additional nonvanishing implication.
