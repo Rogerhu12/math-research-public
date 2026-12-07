@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "close.py": "3e2141d279b946a6585e8e69dd823b2803bf882d",
+    "directed.py": "d52aaf25ae34a58402f98bb73a23b2589976987b",
+    "shared.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "fill.py": "2c036a2287b3154eda9a6d18983a355b6531a93c",
+    "body.py": "7ff07da5d82ad64574a26277a65f5f73d711c311",
+    "price.py": "2bb118051945a028757dc0b4be13d12bee63f99d",
+    "smaller.py": "f2d05997d15aaaa6da6a89f34686d9cd0f85fba5",
+    "verify.py": "72c5baac872089fbe90f4007527ccb8b149a8c06",
+    "diameter.py": "1cac6bdef312cb0ab3ca095bbaeb84ca23e3fbc4"
+  },
+  "archives": {},
+  "q": "11/10"
+}
