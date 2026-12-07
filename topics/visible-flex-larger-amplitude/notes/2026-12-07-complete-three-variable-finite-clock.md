@@ -12,7 +12,7 @@ $$Y_u(s,q)=Z(s,q+u/4,u),\qquad 0\le u\le2\pi.$$
 
 The actual Cartesian map $Z$ is periodic in all three variables. Thus the entire maps, and all spatial jets, satisfy $Y_{2\pi}=Y_0\circ\psi$, where $\psi(s,q)=(s,q+\pi/2)$. Repeating four such steps gives one pointwise periodic movie. This is a structural identity for every coefficient vector, not an endpoint collocation condition. The grid computes all three actual spatial Gram entries. Their continuous Fourier support must satisfy $m+4k=0$ to give one metric on the material movie; the exact Fourier projection $P$ implements this transport equation.
 
-The real cylindrical basis uses $R,Z$ cosine atoms and tangential sine atoms with phase $2j\theta+ku$. For $j>0$ it retains **both signs of $k$**. Only the joint reflection $(\theta,u)\mapsto(-\theta,-u)$ is built in; a separate angular reflection at every time is not assumed. The spatial symmetry $(s,\theta)\mapsto(-s,\theta+\pi/2)$ gives the existing proper $S_4$ action. The zero-angular sectors remove duplicate or zero columns. Cartesian derivatives retain the derivative of the moving cylindrical frame, including every mixed second derivative used by the physical curvature constraints.
+The real cylindrical basis uses $R,Z$ cosine atoms and tangential sine atoms with phase $2j\theta+ku$. For $j>0$ it retains **both signs of $k$**. Only the joint reflection $(\theta,u)\mapsto(-\theta,-u)$ is built in; a separate angular reflection at every time is not assumed. The spatial symmetry $(s,\theta)\mapsto(-s,\theta+\pi/2)$ gives the order-four orthogonal rotoreflection $A=R_z(\pi/2)\operatorname{diag}(1,1,-1)$. Its determinant is $-1$; the simultaneous material reflection reverses orientation too, so the outward normal transforms by the same $A$. The zero-angular sectors remove duplicate or zero columns. Cartesian derivatives retain the derivative of the moving cylindrical frame, including every mixed second derivative used by the physical curvature constraints.
 
 With orders $(n_s,n_q,n_t)$, the main grid is $(2(2n_s+1),8n_q,2(2n_t+1))$. These sizes resolve the full quadratic Gram products without aliasing. The independent reported evaluation uses oversampling factor three. A finite sample is still not a continuous error bound.
 
@@ -40,7 +40,7 @@ The material_differential_spectrum routine sums the complete complex spatial der
 
 The full principal-curvature, centered-ball, area, and actual normal-chord constraints are inherited from the complete physical solver. The $C^1$ positive-part width is $10^{-6}$; it makes the zero-penalty set stricter and leaves all physical metric equations unchanged. Actual normal-chord exchange compares only points at the **same time**. It uses a whole quarter angular source sector, because the old eighth-sector reflection is unavailable for a general movie. Every target point is retained. Sampled diameters are reported separately for each time; they are lower bounds on the continuous diameter, while twice the maximum centered radius is the sampled centered-ball proxy used by the current objective. Neither is yet a certified continuous $D_0$.
 
-At $u=0$, four $S_4$ labels have images $(\pm a,0,\pm c)$ and quarter-shifted images $(0,\pm b,\pm d)$. The exact all-$O(3)$ RMS lower bound is
+At $u=0$, the four fixed labels $((-1)^j s_*,j\pi/2)$ have images $A^j(a,0,c)$ and quarter-shifted images $A^j(0,b,d)$, $j=0,1,2,3$. Both centroids vanish; the cross-covariance singular values are $|ab|/2,|ab|/2,|cd|$. The exact all-$O(3)$ RMS lower bound is
 
 $$\sqrt{(|a|-|b|)^2+(|c|-|d|)^2}.$$
 
@@ -72,3 +72,7 @@ The native full solve actually saved its initial and every fifth accepted-iterat
 ## Recovered tenth-iteration state
 
 After actual exit137, the saved tenth-iteration checkpoint was independently evaluated with the complete published three-variable map. Its sampled relative Gram is1.1552917174939592e−6, curvature product9.864808120759896, minimum target determinant .04448905606406595 and material ratio .005771749987442315. True material differential L2 amplitudes at indices0,2,4,6,8,10 are respectively1.2535384903123297, .009417376441805018, .0001424284019927954, 5.162629428156265e−6, 1.7194591790064047e−8 and9.77192035413634e−10. This is a recovered nonterminal iterate, not an optimization success, continuous estimate or macroscopic example. Ordinary CLI commit aa22a3a6e4579a80c5915cd94934e4be1df3e189 has published the full public continuation after six immediate pull/rebase attempts; every actual root/topic/definition README difference was empty.
+
+## Input compatibility now being corrected
+
+The [third-order compatibility note](2026-12-07-finite-clock-cubic-compatibility.md) distinguishes the raw transported mode2 return from the mean-corrected static cubic return. The old static mean cannot cancel a different time Fourier coefficient. The continuing normal-profile input changes the pinned metric design and tests all four real cubic radial returns; it is not presented as refinement of the old target. The actual contact meridian is numerical and does not inherit R1367’s different strict parameter enclosure.
