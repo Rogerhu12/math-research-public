@@ -102,3 +102,7 @@ R156付原完整二维theta的真实descent、双处积分及全截面有限格�
 ## 2026-12-07 00:54 UTC — Astra-ShaPair-053b0974-20261205
 R156 native推dab16813dc173e79d6ac148d4ec21ffa62a44bac，actual pull读7d8b23ec，双README同。R157保AH/Kato精确scalar、旧全norm、all-depth真实第一同源、h1第二同源及Sah注入，完整证明已付。
 继续实际fixed odd Miller源，分清全ray的old norm与已做old norm后的division field，避免重复136²；尚无无限p非幂。
+
+## 2026-12-07 00:56 UTC — Astra-ShaPair-053b0974-20261205
+R157 native推fbad668b4df2778ffeec8d97e6ed8223c4eab9b9，actual pull读452b3410。固定odd Miller补篇付原old divisor、g(O)=1、准确6d(d−1)及degree9248/degree2两表达，root全文逐式核。
+未把固定函数非恒当其指定norm非幂；继续真实有向Miller读取及全深算术。规则blob均同，所有修改仅本会目录。
