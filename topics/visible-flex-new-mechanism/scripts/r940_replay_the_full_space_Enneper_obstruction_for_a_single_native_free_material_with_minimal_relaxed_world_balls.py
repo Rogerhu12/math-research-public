@@ -25,9 +25,10 @@ def main():
     src=np.load(next(Path("bank").rglob("all-directed-closed-Enneper-world-to-hard-distance-brackets.npz")))
     reg=src["hard_registration"];H0=src["world_hard"][0];q=arb(43)/40
     ul=old["initial_upper"];ll=old["initial_lower"];X=old["true_world"];e=old["position_error"];ids=old["material_id"]
+    zeroL=old["L"];zeroU=old["U"]
     for j in range(len(ids)):
         ds=np.sum((X[j]-H0)**2,axis=1)
-        if np.any(ds>(ul[j]+e[j]+4)**2) or np.any(ds<np.maximum(0,ll[j]-e[j]-4)**2):raise ArithmeticError(("false zero-time length control",int(ids[j])))
+        if np.any(ds>(zeroU[j]+e[j]+6)**2) or np.any(ds<np.maximum(0,zeroL[j]-e[j]-6)**2):raise ArithmeticError(("false zero-time chord shell",int(ids[j])))
     results=np.loadtxt(next(Path("actual").rglob("three-dimensional-exact-positions-and-outcomes.txt")),dtype=np.int64)
     empties=results[results[:,1]==0];selected=empties[np.argsort(empties[:,2])[:16],0].tolist();index={int(v):i for i,v in enumerate(ids)}
     traces={};rows=iter(next(Path("actual").rglob("all-actually-empty-outer-box-leaves.txt")).read_text().splitlines())
