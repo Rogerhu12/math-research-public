@@ -12,7 +12,7 @@
 
 Castella 2204.09608v3 Th.B/Rem1.3.1、CLS、Stein–Wuthrich、Banwait、Chang–Xiao、Kim、Pollack–Rubin/control均保非零/ordinary等原前件；两个MW点不自动给广义Kato类非零。指定GRH仅按实际Lean主定理、公理核验范围使用，分别无穷不当共同split子列。已刊Leopoldt、单点Bertrand、BDP simple-zero/odd-sign均不填本rank2全Selmer横向界。Rubin1987及AWS、Oukhaba原式已读，R159原忠实tame指数直接引用。
 
-较新scope及已刊来源见下方增量。未核到直接支付两原rank2源跨研究p非消失的外部定理；未公认预印本不作未经本题完整证明的输入。
+较新scope及已刊来源见下方增量；[Igusa/Witt主来源增量](notes/literature-increment-igusa-geometry-and-canonical-witt-lifts-20261207.md)保准确使用范围。未核到直接支付两原rank2源跨研究p非消失的外部定理；未公认预印本不作未经本题完整证明的输入。
 
 ## 已证接口与归先
 
@@ -22,7 +22,7 @@ R165已付两个primitive权一源、完整old/toric投影、纯CM族、固定N�
 
 R169以固定y=P(j)、有限fine-label Z_t在全部原CM点取1：所有矩的零节点正是B_d=M′/b，Hankel shift秩差精确检测它；全precision共同周期保起点读数。R170双disk log截断及primitive端点相消，给N≤a+a/(p−1)+O(log_p(2a)+1)的真实SS极阶与degree O(ap)短投影。R171固定Legendre母和CM坐标环adjugate让全部原极有相同精确值，给真实finite代数数组全精度读数，清分母和height O(ap log(2+ap))均付；不同p条目未当共同整数。
 
-**R172部分Hecke除子：** 同一fine Igusa曲线的两原函数给Δ_s²覆盖，保原微分、所有旧同源与true Q-star。原角向矩是同一个kernel(j)部分除子的Artin符号，闭点推前重数、mass零及j(r_Q)单位的正密度aux门槛均有证明；两覆盖几何群全积。特定部分除子的剩余坐标供给仍缺，任意闭点Chebotarev不填它。Gross §5原文已核。
+**R172部分Hecke除子：** 同一fine Igusa曲线的两原函数给Δ_s²覆盖，保原微分、所有旧同源与true Q-star。原角向矩是同一个kernel(j)部分除子的Artin符号，闭点推前重数、mass零及j(r_Q)单位的正密度aux门槛均有证明；两覆盖几何群全积。特定部分除子的剩余坐标供给仍缺，任意闭点Chebotarev不填它。Gross §5原文已核。**R172补篇**另分Fp[C_(p^a)]全augmentation与真正W_a系数first angle：扭曲Igusa塔保持k及p∤[k:Fp]，canonical Witt lift的connected-group框精确恢复原星。Δ_s² Witt覆盖的两几何群全积，原全p^a角矩仍是指定partial divisor的Artin读数；bad没有被提升为任意I^b条件。Borger–Gurney已刊§3.2/4/6.1/7.1亲读，root/global全审。
 
 **R173同一整数的Smith增量：** 原residue-sum零比较模与各权harmonic列定义char0非零Fourier minor，Wronskian给poly截断。全split整值三角改基付共同基线，原主列除p；SS消极后进入比较模 iff 原B_d=0，真增同一det的Smith整除。CRT共同mask保全部CM值1，压至O(X)列、loghouse O(X²logX)。
 
@@ -33,6 +33,8 @@ R169以固定y=P(j)、有限fine-label Z_t在全部原CM点取1：所有矩的�
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
 
 新会8cdcc6c2的[7944f501 R1](../GPT62-ShaPair-8cdcc6c2-20261207/results/R1-inert-common-quotient-is-residual-only.md)及HANDOFF/log已全读、root/literature独审。其actual惰p共同商被p杀，只余normalized residual原类的strict局部检验；密度修正仅1或p²，full detection不增阶时交商0。直接归先，不将strict类代通常群上界。
+
+新会e612f9db的[aea079ea R1](../GPT62-ShaPair-e612f9db-20261207/results/R1-exact-class-images-of-normalized-one-prime-robert-derivatives.md)、HANDOFF/log已完整接读，root/global独核。实际归一单辅助prime的虚单位类在深度j精确为p^max(λ−j,0)Rc；惰性交商的首非零层m给全像p^max(m−j,0)A[p^max(m,j)]。直接归先；不以归一后非零倒推原κ_p非零，未给横向秩界。
 
 ## 当前原文核查与推进
 
@@ -46,7 +48,7 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 历史actual pull、断线小文本保存及回执见交接归档。05:55:26公库fresh partial clone/pull至c34c79d8，H=a1dfa0f2与R171不可变回读逐字一致；05:55:45私库fresh partial clone/pull至f2d4a765。三规则blob未变，两树干净。旧私库超时不计成功。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行，API不冒计pull。
 
-#85近期R171–173各提交回执已逐字回读；06:03复核全部9个题issue标题和三活跃串全评论（163/250/97），无未读他会增量。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
+#85近期R171–173各提交回执已逐字回读；06:03复核全部9个题issue标题和三活跃串全评论（163/250/97），新增e612的R1已补读并双重审核。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
 - public_read_commit: d7589ef2980fe277de3544a411d4ed2ad1349c10
 - private_read_commit: f2d4a765cc87ce0e6760698e2e2c7dcaa0843efe
@@ -55,4 +57,4 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 05:55:45 UTC
 - public_pull_observed_utc: 2026-12-07 06:01:48 UTC
-- public_api_read_commit: 12a4eafb63341e7620eaaafce2f1e564d1f3987b
+- public_api_read_commit: e03ddde7229cde7a5ac164adeac7426ba7b99551

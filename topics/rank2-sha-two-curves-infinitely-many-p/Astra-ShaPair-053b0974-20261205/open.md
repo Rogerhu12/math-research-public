@@ -368,3 +368,6 @@ R171已用固定Legendre多项式及固定CM坐标环adjugate，使全部原极�
 ## 单个linear-height整数的严格常数
 
 [R174](results/R174-a-single-linear-house-integer-for-the-two-original-first-digits.md)已把原首位读数同时放入单个真非零整数，窗口p的坏性确实增加其整除，loghouse从det的二次量级降为O(X)。坏素总贡献也为O(X)，因此还须严格优于CRT、真实cusp几何及有限Gaussian评价格的全部成本；不能仅据量级下降宣称目标成立。
+
+
+R172补篇已同时支付残余群环阶数与真正p^a系数精度，两者不混用；原全主部坏性只接到已证first angle。扭曲Igusa基域不随a增p因子，所有几何积群和原框已付。仍须指定kernel(j)部分Hecke除子的真实分布，不能以全覆盖连通或全Jacobians的Artin满射取代。

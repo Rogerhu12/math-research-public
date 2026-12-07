@@ -484,3 +484,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R174：保所有原首位的单个线性对数高度整数
 
 [完整证明](results/R174-a-single-linear-house-integer-for-the-two-original-first-digits.md)。全Gaussian四次幂整值格的leading factorial给log d_r=2rlogr+O(r)，配逐cusp有限值CRT和共同SS mask，将所有窗口p的原首导首位放入一个非零A_i(X)，loghouse O(X)。固定Serre-residue校准给独立q₀处非零；A_i/p的精确同余使v(A_i)≥2 iff 原首位零。全部irregular split prime适用；同阶上下界的常数尚不足证明无限非零。
+
+
+### R172 补充：全残余角商与真正全系数精度的Igusa读数
+
+[完整证明](results/R172-supplement-the-complete-residual-angular-quotient-and-the-integral-first-moment-in-the-igusa-tower.md)。Fp[C_(p^a)]的全I^b测试由Hasse导数精确化为Δ幂Artin投影；另以扭曲Igusa塔、canonical lift和原Néron框构造真正W_a系数的Δ_s²覆盖，原first angle全精度仍由指定部分除子读取。−1的相反作用与Nakayama证明两覆盖全几何积群，Kummer/cyclotomic独立支付每层辅助门槛。未把first moment bad蕴涵扩为任意augmentation阶，也未取得partial-divisor供给。
