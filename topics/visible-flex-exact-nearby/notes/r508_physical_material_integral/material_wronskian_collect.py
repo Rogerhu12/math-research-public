@@ -18,6 +18,8 @@ def collect(directory,pilot):
         for k in ['integral','southReciprocal','northSqrt','southSqrt']:
             item[k]=sum(Decimal.from_float(r[k]) for r in rows)
         item['peak']=max(Decimal.from_float(r['peak']) for r in rows)
+        if all('northReciprocal' in r for r in rows):
+            item['northReciprocal']=sum(Decimal.from_float(r['northReciprocal']) for r in rows)
         both.append(item)
     old=json.loads(pilot.read_text())['observations'];new=directory/'new-endpoint.json'
     if new.exists():endpoint=json.loads(new.read_text())
@@ -29,12 +31,16 @@ def collect(directory,pilot):
     EN=D('138.726')*(D('.395')*ES+L['northSqrt'])
     product=D('3.89')*(ES*R['southSqrt']*D('1.241')+EN*R['northSqrt']*D('28.575'))
     product+=D('3.89')*D('1.241')*L['northSqrt']*R['northSqrt']
-    uniform=D(1239756)*L['peak']*R['peak']
+    north_test=R.get('northReciprocal',D('4.45')*R['peak'])
+    instantaneous=D('3.89')*D('1.241')*(ES*R['southSqrt']+EN*north_test)
+    uniform=D(157683)*L['peak']*R['peak']
     linear=D.from_float(endpoint['boundOnTestOfDisplacementAndMomentumResidual'])*L['integral']
-    fee=linear+min(product,uniform)
+    # Allows old endpoint receipts before both infinitesimal clock extensions were charged.
+    linear*=D('1.000001')
+    fee=linear+min(product,instantaneous,uniform)
     lo,hi=map(D.from_float,endpoint['minusTerminalWronskian'])
-    return dict(waves=both,southEnergy=ES,northEnergy=EN,linear=linear,localProduct=product,uniformProduct=uniform,
-                minusExactWronskianLower=-(-lo+fee),minusExactWronskianUpper=hi+fee,
+    return dict(waves=both,southEnergy=ES,northEnergy=EN,linear=linear,localProduct=product,instantaneousProduct=instantaneous,uniformProduct=uniform,
+                minusExactWronskianLower=(lo.copy_negate()+fee).copy_negate(),minusExactWronskianUpper=hi+fee,
                 convention='exact propagation with the recorded dyadic southern and northern material Cauchy data')
 
 if __name__=='__main__':
