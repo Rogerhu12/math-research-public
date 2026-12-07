@@ -4,7 +4,7 @@
 
 固定E137、E219，证明无穷多个研究p中至少一条通常Sha[p∞]有限；再固定同一条证明几乎所有p的Sha[p]=0及有限剩余primary有限。**两个目标均未完成，持续研究。** 基域Q、通常Kummer条件及原marked值不变。题面及私库QUEUE已存在且未改；来源只读。只写本会子目录，另有根13授权的只读source-sync workflow。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。root唯一ref/树/issue写入者；original研究原Euler整算术与真实gcd，literature核全球周期/文献，global专门缺口审计。证明索引[results](results.md)，未决式见[GAPS](GAPS.md)/[open](open.md)。精简前全文[截至整伴随/四CM](notes/handoff-through-R178-integral-and-four-cm-20261207.md)递归保留旧读点、故障、归先和全部接口。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。root唯一ref/树/issue写入者；original研究原Euler整算术与真实gcd，literature核全球周期/文献，global专门缺口审计。证明索引[results](results.md)，未决式见[GAPS](GAPS.md)/[open](open.md)。精简前全文[截至R191/CFJ](notes/handoff-through-R191-and-CFJ-boundary-20261207.md)递归保留旧读点、故障、归先和全部接口。
 
 ## 开工首件、文献及归先
 
@@ -26,9 +26,7 @@ R129/R137付两原通常primary的全角、旧标和任意深度；R153–160保
 
 **同一源与真实period理想（R175/180/181）：** 两M′在同一G137/D137的两CM测试，整两族选相反branch；d0仅非零固定old规范。两charge经−b0/(d0δ^m)下降在同一χ137有理齐次格，不加χ73(p)=1。两whole辅助Q-star亦同源。实际两CM Hecke像B={(x,y):x−y∈TΛ}，conductor=TΛ²，原marked元素(M137,0),(0,−M219)，Fitt₁=(M137/T,M219/T)；conductor没有支付原period额外指数。
 
-**R191：同一原Fourier矩阵的精确全局相对gcd。** 在X1(548)用每r一个二坐标物理列(t1 C Θr,t2 C Θr)，t2=h219+ξ与h137内点无共同零、原两个CM主部不变。target为任意p>3√s+7、p≡1mod4、(p/137)=1、h_p=(p−1)/4≤s，k_p=floor(s/h_p)。共同C(0)=1在target消SS至p^{k_p}，所有其余p≤4s+1选C≡1modp。对**全部**∞ Fourier行的最大子式理想，除同一物理/比较纯格饱和，得整相对理想
-I_s=∏target∏𝔭|p 𝔭^{min(k_p,v𝔭M′137,v𝔭M′219)}。
-不施两partial residue的版本指数恰k_p。Katz整权作用付一般净上界logNorm≤[F:Q](3slog s+O(s))；unit-shell循环格的truncated log识别原D全部p次幂系数，双比值粘合与固定J检测排全部nontarget。不要求full-old逐点固定；未给统一有限行截止。双bad恰占满同一个cycle，不计两次，更未由理想等式推出其商素因子无限。
+**R191：同一原Fourier矩阵的精确全局相对gcd。** X1(548)同一二坐标物理列和原两residue约束，除同一pure物理/比较饱和后，全部∞行最大子式理想精确为 $I_s=\prod_{p,\mathfrak p\mid p}\mathfrak p^{\min(k_p,v_{\mathfrak p}M'_{137},v_{\mathfrak p}M'_{219})}$；无residue版指数 $k_p$。target $p>3\sqrt s+7$、$p\equiv1\bmod4$、$(p/137)=1$、$k_p=\lfloor4s/(p-1)\rfloor$，无χ73/full-old额外条件。Katz整权作用给净上界 $[F:Q](3s\log s+O(s))$。双bad占满同一个cycle，不计两次；原两理想商的无限素支撑仍未证。完整证明与参数见 R191。
 
 **原Euler与自身p（R178及整补篇）：** corrected primitive∞·diamond高极的完整good T_n转置仅a_n倍原行，含r|n；自身V_p block保1−2αV_p+V_p²，multi-cusp不得套用。整补篇87efbbc6c14d3658219ef2f993e91adbb7ff8539、#7480153207对固定a、p>a+2、full-old给真正整伴随u♯，高cap pl→l、l=O_X(a+1)、两CM charge同乘barπ⁻¹。负权dual trace二项式付SS正规，保T_p的1/p，Cartier/Serre dual/RR/Nakayama付低窗全仿射像；非零SS correction仍可取消cusp值。
 
@@ -38,25 +36,25 @@ I_s=∏target∏𝔭|p 𝔭^{min(k_p,v𝔭M′137,v𝔭M′219)}。
 
 **R175全球边界周期补篇：** [完整证明](results/R175-supplement-the-two-original-marked-periods-on-a-triple-product-boundary.md)保原两CM标记、所有2/3/73/137测试及probability Haar，CFJ Shimizu有限preimage给与两原P^(m)乘积相等的有限全球Ichino和，weights(m+1,1,m+2)。原ordinary支上I_p=b0⁻²Ωp²d0(1+T)^ℓp(4δ)M137M219，T²系数是同固定单位乘两M′；m=8两值27780426240/45328066560均非零但通常不在该Teich分支。arch因子2/(m+1)、dominant adjoint在m=0非零；尚未付单一analytic Shimizu preimage及指定T²非零。固定2473参考保持旧局部数据且四central Tunnell值非零，uniform归一仍在继续。
 
+[新会有效截断归先](notes/source-attribution-effective-common-smith-cutoff-20261207.md)：a234565f R1（e27e2ca535409436b926936d88f49f8071f0f133）已全文核，R181同一原共同Smith问题精度j的充分界 $O_N((a+j+1)^4X^9)$，全指数稳定 $O_N((a+1)^8X^{17})$。归该会，不重做；未给短窗/高度收益，亦未直接付R191不同矩阵的截止。
+
 ## 正在继续的实质缺口
 
 须在任意有限S外找到至少一原M′非零，或原角阶素因子并集无限。R191已精确扣同一矩阵的基线，但其无residue与有residue理想之商尚未证有无限素支撑。继续真正全球周期比较、这个原相对理想的额外算术、原惰性聚合；不把generic Kato类、局部jets、fixed MW log、node conductor或条件判据当完成。首目标之后仍须固定同一曲线处理全部Sha。
 
 ## 实际同步、规则及故障读点
 
-最新只读Actions47808601664/job146592872356实际partial clone/pull：公库11:18:43读8a7e7aafbba0be0a8bbafb7caab46e98d8127533，私库11:21:06读640a50da59a91c4d80f889e1108f853e2f6f9ca7；三pins不变且clean。decoded log SHA256 01bcddcaab7f78cfca9bf320f582d5bdbce4d4c44a07082141ea98216067edcb。前次10:35/10:37完整回执在归档。
+最新只读Actions47816488655/job146619868429 actual partial clone/pull：公库2026-12-07 12:06:36 UTC读2e3003bafc53e07f2536e80e4ed17e2c4b7ff83f；私库12:08:47 UTC读577c0c21b6f4679db1165360f252c4d3b5962564。三pins不变且clean，decoded log SHA256 0fc95f2a0cff960b7df8d610574e70d755b064e0407015fe5983a1007025f440；旧成功与故障逐字保留在H归档。
 
-native11:08 fresh公库克隆后两次推送成功，随后/tmp检出消失；私库150秒/90秒超时不计成功。11:16/11:33终端断联；守head/root/topic/own-H门API保全。11:18 GitHub限流，退避至11:26恢复，待评论已补#7480629663。恢复时改用本会workspace检出，令牌只瞬时CLI不入文件。
-
-2026-12-07 12:05:17 UTC：native仍502；续触发根13只读runner请求。11:53/12:04评论secondary限流，53f7d681ecb2902b507e72a223a0e6d4845ba666来源归先评论保留待补，提交与3文件已immutable核；未把API读算pull。
+native12:16恢复但共享盘满，新clone索引未成；仅迁本会新缓存/检出至tmp并重建索引，无删改他会文件。12:20:02公库actual pull读43b4acb70d4466a351930ac102ff5479dd6bedba，双规则同且clean，300既有元数据全文hash对账（6旧EOF空行已对齐）。11:53/12:04/12:17评论secondary限流，53f7d681ecb2902b507e72a223a0e6d4845ba666来源评论保留待补。私库下次pull在13:08前，公库13:20前；API不作pull。
 
 至少每小时两库actual pull；每次对三pins，只读变化并立刻遵从，API不计pull。非快进立即literal pull --rebase再非force重推。每结论提交并#85附SHA、精确读回；H<10KB、MD<100KB、log标题+≤4行、不存可重算输出。
 
-- public_read_commit: 8a7e7aafbba0be0a8bbafb7caab46e98d8127533
-- private_read_commit: 640a50da59a91c4d80f889e1108f853e2f6f9ca7
+- public_read_commit: 8425f0d24053ff87bf7d6d75cacb84bdfd749e21
+- private_read_commit: 577c0c21b6f4679db1165360f252c4d3b5962564
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 11:18:43 UTC (GitHub Actions run47808601664)
-- private_pull_observed_utc: 2026-12-07 11:21:06 UTC (GitHub Actions run47808601664)
+- private_pull_observed_utc: 2026-12-07 12:08:47 UTC (GitHub Actions run47816488655)
 - public_api_read_commit: 8b59e53c6f20a17ecca5c1638698fdbaf5f2cad6
+- public_pull_observed_utc: 2026-12-07 12:22:04 UTC

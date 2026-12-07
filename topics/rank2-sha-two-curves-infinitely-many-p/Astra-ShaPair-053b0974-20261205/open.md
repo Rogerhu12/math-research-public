@@ -22,7 +22,7 @@ R182现在给每个大惰性p、任意深度的固定λ Lang torsor，原乘法�
 
 R173确将原bad变成同一个非零det的额外Smith关系，R174及全深补篇再压为loghouse O(aX)的共同非零整数。R176付有理下降、真实cusp半径及Gaussian factorial。R177将SS和harmonic坐标的CRT合并一次，主部成本用Faber基压到O(√D+log D)，并证明完整signed有限Int像；自由调整一个固定坐标可得0<|A|≤CM。
 
-R178共同primitive补篇给更强的跨p兼容：m_p=m−α_p mS_p，L≤CaX时变化只在r≤Ca；同一monic C(j)保全p^a实际SS jets且Q上的joint图满射。R181共同补篇现在在充分大但未控的截断求出每p唯一循环整余核，坐标(w₀−α_pw_p)·Λ；若原读数全零，joint精确零目标确能在有限全部p同时整实现。这仍未控制为O(aX)截断或给可用height；几何整像与raw整像必须区分。
+R178共同primitive补篇给更强的跨p兼容：m_p=m−α_p mS_p，L≤CaX时变化只在r≤Ca；同一monic C(j)保全p^a实际SS jets且Q上的joint图满射。R181共同补篇现在在充分大但未控的截断求出每p唯一循环整余核，坐标(w₀−α_pw_p)·Λ；若原读数全零，joint精确零目标确能在有限全部p同时整实现。新会a234565f的R1（e27e2ca535409436b926936d88f49f8071f0f133）已给精度j截断O_N((a+j+1)^4X^9)、全Smith稳定O_N((a+1)^8X^17)，归先见[记录](notes/source-attribution-effective-common-smith-cutoff-20261207.md)；仍未控制为O(aX)短窗或给可用height，几何整像与raw整像必须区分。
 
 R183将共同mask的每个SS极阶控制为M=3(N_{p,a}+a−1)，p>M时同一O_old((a+1)X)窗的p′系数唯一确定第一层候选，并给两个固定quadratic投影。仍须识别这些p′系数只在Λ线上；残余谱补篇现只留wild ordinary（扭后权p−2h，0≤h≤M−1）及原m非半单方向，extra wild仍未排；R185已在O_N((M+1)X log²X)窗把原m的全广义投影识别成sD，含旧项和p-shell。R184实际X₀(4) lifted mask进一步使M=B_p，首位M=1，仅留wild unipotent ordinary权p。R186给B=R_a[t]/t²；其全极界补篇去M+a−1<p后保F_m在有限V_p^jD张成。在固定full-old ray两原marked泛函仍共同缩为同s乘各M′。Fourier投影整成本、互补wild总读数及M′非消失仍未付。附录固定p、深度的平方截止不能代共同linear整界。
 
@@ -36,7 +36,7 @@ R190现给整个真实超奇异ker T₃（含wild）的O_N(p/logp)维数界，�
 
 R165–171保同一个固定meromorphic test、所有fine节点和原CM residue；R166还给所有非零双行组合的许多SS极与小Gaussian log两星rank。须从两个指定CM读数为零推出一个真实的跨p约束。不能将固定点值零传给全部移位、全部SS节点或任意固定connection矩阵。R179已算清完整原mask在两个ordinary特殊纤维均为p^h次幂（centered lift时恒1）；这种约化及其零p-curvature是无条件的，不检测混合特征原W(O)。
 
-R169全矩的零节点判据、R170线性精度极阶和R171有限数组都是已证接口。它们在每p选择不同数据；R178现已证明真实primitive∞ orbit的规范k_n只读单个Fourier系数，固定J全部不见原signed harmonics；积分Serre提升准确实现原SS校准。R178 Euler补篇进一步给所有prime指数的有理满射和 t+v_p(M′+i_pd∞ b·log)≥a 的整分母下界；同时处理所有目标的统一逆必损失 a−O(1)。R181已完整识别固定p,S的仿射整格：充分大截断下唯一循环余核为p^{b(S)}，原目标w的精确分母损失是max(0,b(S)−v_p(M′+i_pd∞w·Λ))。这是原M′的准确坐标化，仍须证明两指定坐标不同时为零；充分大截断的统一大小尚缺。
+R169全矩的零节点判据、R170线性精度极阶和R171有限数组都是已证接口。它们在每p选择不同数据；R178现已证明真实primitive∞ orbit的规范k_n只读单个Fourier系数，固定J全部不见原signed harmonics；积分Serre提升准确实现原SS校准。R178 Euler补篇进一步给所有prime指数的有理满射和 t+v_p(M′+i_pd∞ b·log)≥a 的整分母下界；同时处理所有目标的统一逆必损失 a−O(1)。R181已完整识别固定p,S的仿射整格：充分大截断下唯一循环余核为p^{b(S)}，原目标w的精确分母损失是max(0,b(S)−v_p(M′+i_pd∞w·Λ))。这是原M′的准确坐标化，仍须证明两指定坐标不同时为零；统一有效但较大的截断已由a234565f上述R1补齐；可用线性窗及原非消失仍缺。
 
 ## 6. 固定辅助量与归先的class像
 
