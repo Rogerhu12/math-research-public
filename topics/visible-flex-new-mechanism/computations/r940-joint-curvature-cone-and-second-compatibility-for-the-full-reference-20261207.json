@@ -1,0 +1,10 @@
+{
+  "reference_run": 47774072370,
+  "source": "568795359093c3a64d8bf0120e20f330f40a0b47",
+  "objective": "first and second genuine common-metric equations with a projected adjoint",
+  "reach_sample": 0.815,
+  "Kmax": 1.221993865030675,
+  "Dmax": 8.147,
+  "mu": 0.001,
+  "eta": 0.0025
+}
