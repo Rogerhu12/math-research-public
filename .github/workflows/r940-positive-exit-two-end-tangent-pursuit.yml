@@ -1,0 +1,42 @@
+name: Test all lower-disk points against the actual positive-exit surface
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-all-lower-disk-tangents-versus-the-positive-exit-donor.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the exact mother, Cartesian tensor and complete geometry objective
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-all-lower-disk-tangents-versus-the-positive-exit-donor.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          artifact_id="$(jq -r .mother_artifact input.json)"
+          archive_sha="$(jq -r .mother_sha256 input.json)"
+          mkdir -p retained out
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${artifact_id}/zip" > mother.zip
+          echo "${archive_sha}  mother.zip" | sha256sum -c -
+          unzip -q mother.zip -d retained
+          test -n "$(find retained -name actual-positive-exit-complete-disk.npz -print -quit)"
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cf9e57b884dc74a74184a41b74499a2155c0d6ea" -o solve.py
+          test "$(git hash-object solve.py)" = 'cf9e57b884dc74a74184a41b74499a2155c0d6ea'
+          python -m py_compile solve.py
+      - name: Compute the two-end directional minimax over the entire lower disk
+        run: python -u solve.py
+      - name: Store all work and independent complete surfaces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: whole-positive-disk-versus-all-lower-receiver-curvature-pursuits
+          path: out/
+          if-no-files-found: warn
