@@ -1,0 +1,15 @@
+{
+  "source": "9d2932b66be1bfbc5c95c65b5b4199cbcf4f0942",
+  "reference_sphere": 3.991,
+  "phase": [
+    0.82,
+    0.825,
+    0.84
+  ],
+  "caps": [
+    "wall",
+    "canal",
+    "sphere"
+  ],
+  "deformed": "individual shoulder heights, all initial path points, four true material endpoints"
+}
