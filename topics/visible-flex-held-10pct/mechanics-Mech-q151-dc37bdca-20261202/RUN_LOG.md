@@ -31,257 +31,60 @@
 
 [完整运行记录，50,049字节，SHA-256 `4db74e95a02ec57d67f4ae1b4444d0a57418bfb0af4b20d3b833b19b1a5e444a`][original-run-log-228-285]
 
-### 第285–286批：两个已驻定薄壁场和88块剩余源
+<a id="batch-286-315-history"></a>
 
-第285批已推`d89876dd16248d0887261e279956403197d0520c`，实际运行[47661783888](https://github.com/Rogerhu12/math-research-public/actions/runs/47661783888)，原手持膜峰和两个定幅中间层分别按本场参数运行。[285逐项来源](results/source_receipts/public_batch_285_sources_4f20805d.json)
+## 第286–315批的运行索引
 
-#269 H010、60°原六选控中，本次实际续算i0/i3/i4。i0从第80至82步，i4从第19至24步，两个场均已双源驻定；三能三面峰的跨源比较12/12，相邻2985→3045空间9/12。待核主量是满幅i0的中面峰（6.95239%），i4的膜能（21.04598%）及中面峰（32.44829%）。相位反力、矩及近零S按实际表另列，不把主量通过替代辅助量。原i12半幅沿用，i2/i5/i24没有在此原作业中被接受为新驻点。
+固定提交 `9a251d49b73a583026a246a778ca8ed187c44f1b` 保存了两份原文。下表的链接保留当时的运行号、实际停因、受理量、命令与逐件来源。完整 [RUN_LOG.md](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md) 为48,662字节，SHA-256 `91e1ff73f4b85ee610a3c81c7e597febd0fc9760be2177c7d8b0544f84a54c58`。完整 [REPRODUCE.md](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md) 为49,874字节，SHA-256 `70d2c73812a2d856493c7a476f516c310fb41c3345a09f8d1c2a43b99867cd73`。
 
-i3从第80至81步后，G3投影余力1.9534541405550698e-5，当前G3已完328/328块，G5仅468/556块。原保存的当前x为5c8a019ab9cf2403000f3f3eb8c81629b7dd19f62478f9ed37d9f784be257a07。其done小端int64原SHA、两种源数组、能量和完整原81步历史均从原档核对；只接续余88块，不能把部分G5记为驻定。若完整G5不合格，再按原余力门继续校正。本批另只为已驻定的i0/i4各求3009中间场，保留原六行源、各自当前3045终场和本厚自然矩阵。
-
-#280 H040/30 i3与H080/30 i0的两个3009中间场于14:27:21 UTC完成计算，数组归档于14:27:33成功，小结果写回于14:27:42失败。官方档案15991983766，416942054 B，SHA-256 236d3d767f0ac3409d65476612905282abb6ab38606075d3661e3b4d3e9fa8df。本批首任务只读该原档，核两例各自原场、当前场与完整源的ForceProvenance，分例输出小表，不重新计算两例平衡。
-
-R73实际双pull分别于2026-12-06 14:37:18.836130 UTC（公）和14:37:23.195490 UTC（私）完成，两个根README均未变。第286批来源表列明原计算、档案、各接收器和实际入口；发布前已修正中间层脚本中的非物理角度字符串误替换，旧版本未启动过作业，计划与数值输入未改。原全圈和所有已受结果继续复用。[286来源](results/source_receipts/public_batch_286_sources_4f20805d.json)
-
-
-### 第286–287批：受持两表面峰、零幅端与原档续接
-
-第286批已推`d9b46938ca9fbddefa3bf2ae44dcc8a466da453e`，实际运行[47662536221](https://github.com/Rogerhu12/math-research-public/actions/runs/47662536221)。16种细化握持主路径仍是570点，独立局部场不加入主路径计数。
-
-H040固定指距、两极同步返105°的原两窗恢复修复已通过，#282于14:41:18 UTC完成计算、14:41:34完成小结果发布。638→644允许方向场每指2.84487687938 N，上/下/合矩为−.02652044/−.02068503/−.04720547 N·m；各力矩空间差≤.11205%，中面绝峰.06473847%、相邻差.06330%。同G5/512、48×512网下，外/内绝峰1.02350336%/1.02115215%，相邻差13.11958%/15.45487%，仍未达2%，并跨过原1%筛线。两峰已转到不同负肩位置，原/新场最大材料位置差仅.00226584 mm；不由此略去应变峰的未过量。独立源与后续曲率方向另列，不把空间比较误写为积分比较。
-
-H020、90°的原两控从#284官方原档纯读正式接收；#282稍后完成的同档纯读不重复计数。零幅端真实校正6次，G5总能.001702985420013 J，膜能.00002117135769 J、弯能.00168181406232 J；中/外/内绝峰.0267587191%/.1818334998%/.1674482620%。六主量跨源、相邻空间均6/6；全部12量空间10/12，近零C绝差1.776e-15 mm、S反力绝差3.1695e-8 N保留。满幅仍是原G3第80步c828c59e…，未有末态G5，本批只沿该实际场继续；半幅和零幅均不重算。
-
-本批两个纯读分别取#244 H060的45/60/90三个满幅原档15993451559（218507511 B，70af2c453050061c811bcc195d4908e679303d96beafbb3f94efde34adf97925），以及#282 H020/60满幅3009场15993102172（216900247 B，b61739db6adb4a5be5792496beacb08fbb64432a1c099a0be131cff2cf79a669）。原求解步骤均已成功；只核实际当前场、原源、驻点或部分游标，不重新计算物理场。
-
-#285 H080去50°的原2479字节失败记录（SHA-256 d686d31b57a597be1123286c6f7241d5c915fe4e201a118999f9fe2fa8365898）表明冻结原模型前提前导入局部窗口模块，强身份检查拒绝了该实现。新入口把窗口与恢复模块移至原模型冻结后的首次物理回调，并绑定两层原恢复的入口身份；原三方向、两种独立源、已受状态和全部严格比较不变，失败时尚未产生新平衡或积分结果。
-
-容量提交`b33e504e5799c822c292d48ffa2ca67984292796`依既有完整块索引范围净释放828133字节；8份原索引由其独立小progress、完整328/556块、contract和index SHA及有效官方档逐一签定。未读大索引正文，未替换数值数组或任何已登记保留目标。[287全部来源和入口](results/source_receipts/public_batch_287_sources_4f20805d.json)
-
-
-### 第287–288批：两个中间层通过、两个薄壁内点及已成原档
-
-第287批已推`3cdea549dddc8c406576bbc490f79d13f5bcf98c`，实际运行[47664098992](https://github.com/Rogerhu12/math-research-public/actions/runs/47664098992)。两项原档接收、原H080入口修复及H020/90原满幅续接按该批参数执行。16种细化握持主路径仍为570个已受点，本批独立场不重复计数。
-
-#280 H040/30 i3、H080/30 i0的3009中间场分别实际校正18次、19次。#286纯读于14:49:44 UTC完成，第12步14:50:04成功写回。两例各自三能三面峰的G3/G5比较和3009→3045相邻比较均6/6通过；中面峰相邻差分别.00134940%与.00591672%。旧2985→3009的中面差8.19622%与5.13053%仍保留，不回写旧层为通过。两例末级中面峰分别为.06217946%与.12542864%。
-
-#274 H010/30的i4、i5已分别实际校正4次、5次，计算于14:48:02 UTC成功、14:48:37写回。两源三能三面12/12通过，原2985→3045空间仅6/12；i4的膜能、中面、外面差36.8254%、38.1793%、2.59560%，i5相应34.6054%、37.3530%、2.53867%。末级总能分别.00019775415833、.00019102932885 J。本批只为这两个已驻定控制补3009中间层，复用本厚自然矩阵、原行源和已成3045场；半幅及其他已受控制不重算。
-
-三个纯读任务只读取已完成的物理归档：#274 H060软指自由从110°后的两个实控；#270 H010/90原续算三个场及其完整或部分源；#284、#285 H020/30 i4与i11的两个原3009中间场。各原作业第7步成功而小结果写回失败，不能把写回失败当成物理失败，也不能由第7步成功推断每个请求场已驻定。新入口逐项保留实际源游标及原场身份，不求新平衡或新积分。
-
-H040固定同步返105°只针对实际两表面峰加入六个二次曲率方向，仍用.76781 mm原半径。先求实际外压峰及内拉峰的主应变方向，经原坐标变换形成每峰三个笛卡尔曲率方向；初系数为零，原场及其约束保持。新场与原场分别接受独立源比较，不转借旧源通过标记。原644允许方向到新650允许方向，原手力、矩及中面通过记录保留，外/内13.12%/15.45%未通过仍是该接续的直接原因。
-
-GitHub在15:05 UTC后返回主API配额403，15:16:45 UTC单次探测仍为同一限流；普通读取、发布及轮询已暂停退避。待提交文件已在会话内逐字及逐SHA保存，继续整理实际结果与复现参数；R74已于15:04单次触发，未读到实际原件前不声称完成双pull。该状态不是数值收敛结论。[288逐文件原件及稳定入口](results/source_receipts/public_batch_288_sources_4f20805d.json)
-
-
-限流于15:36:46 UTC的单次探测后恢复。R74原件显示公共库、私库分别在15:09:54.431014、15:09:57.754651 UTC实际pull完成，两根README及课题README均未改变。容量提交`3ec8d257e23dc80b168ad77a9d0c4ff8f9388b2b`将27份已登记的同一原件副本连同恢复注册共29件按原方式处理，真主树净减483400字节至199511202；此前限流期间新写入的147933字节按现树计算，不重复扣旧回收量。
-
-#272的90°、M13第二个正厚度鞍接续已于15:11:59 UTC完成，第10步15:13:39保存成功，第12步15:14:11写回失败。本批第四个纯读仅接收官方档15993907650（3277785940 B，SHA-256 19f4b7a61c4b1b88b5503c8735ffa7d2865ad1f604ac97288a63a7fd04733baf）：原.0021146 mm井直接保留，鞍按实际受理根、双源、括区及同一中间场验证；尚未读回的净垒不先填值。六任务中四项为原档读取，两项为已明确定量误差对应的局部补算。
-
-
-### 第288–289批：已测握持两控、满幅原状态与两个正厚度井鞍
-
-第288批已推`2231ea80276f7bcf062dcde976c67eaa75fbe0c1`，运行[47668491374](https://github.com/Rogerhu12/math-research-public/actions/runs/47668491374)。第289批逐文件原件、参数SHA及六项入口见[来源表](results/source_receipts/public_batch_289_launch_sources_4f20805d.json)。
-
-H060软指自由原115°、120°在#288纯读中实际接收，第7步15:46:07 UTC、第12步15:46:27成功。两控每指力4.989946、4.576051 N，合矩−.16071569567、−.15048807776 N·m；120°两独立源投影余力1.820879e−5、1.820683e−5，按原2e−5门通过。120°中／外／内绝峰.056235%／.432665%／.468729%，相对最佳等距族RMS .53225 mm，相对规定相位族4.97834 mm。当前已受25控，16案库存570→572；原90°每指5.962824 N、原70°+.16095462887 N·m仍分别是已测前缀的力与绝对矩峰，110°负峰−.16095459736 N·m未超过它。此项正常到请求120°，没有新增完整细级整圈。
-
-H010/60零幅端与原90°零幅细场由两条实际末步连接核对：材料RMS分别1.61510e−7、1.69061e−7 mm，均约各自最后一步的1.1e−6。零幅C=S=0的控制集合相同；六主量对应相对差.0000562%、.011582%、.0000222%、.215322%、.079952%、.006794%，原90°细场自身双源及空间通过。转到60°坐标后的二反力向量相对差.03679%。这是数值同支路复用，不是新的60°独立细场或支路唯一性证明。
-
-H060/45实际61步满幅G5总／膜／弯能.0880868862143／.0028277904853／.0852590957290 J，中／外／内绝峰.1312499142%／.7171152371%／.6977953449%。六主量双源6/6、原2985→3045空间5/6，中面差2.607167576%未过；全部12量跨源12/12、空间10/12，近零S绝差1.776e−15 mm原样保留。原60°是第80步G3当前场、没有完整当前G5；原90°尚未创建校正场，但原初场的双源银行完整。只为这两个缺项继续原状态，保存三个角的原源银行。H020/60满幅3009也停在实际第80步G3场，其既有3045第81步直接复用；旧空间中面7.243%失败保留。三续项只把每次线性求解的Hessian向量作用上限从3增至24，不改原余力、Armijo及2%门。
-
-90°第二个正厚度井鞍的#288纯读第7步15:47:07 UTC、第12步15:47:17成功。h=.00218→.0021146 mm，实际井C 7.89642430→8.02844559 mm、鞍C 6.78962108→6.62991357 mm。净垒5.87552447544e−11→1.14365304811e−10 J，薄档膜垒+1.12985112708e−9 J、弯垒−1.01548582227e−9 J；和差残差2.07e−25 J。等距族垒8.09369725e−9→7.38689895e−9 J，比值R .007259382576→.01548218077；实测割线ΔR/Δlnh=−.2699610027，同场局部导数−.232285、−.305907。每个井鞍均核完整328/556源及原中间场，M13→M15空间检查尚待其已成原档接收，不把两厚度结果当作h趋零的证明。
-
-另三项纯读分别取#265/#266四个原握持档案、#282 H010/45两原3009场、#286 H010/60 i3与#285 H020/45满幅3009场。所有实际停因、源游标和当前场身份单列，任务成功不替代驻点条件。R75公共库、私库于15:45:26.641728、15:45:33.672789 UTC实际pull，根README与课题README未变。容量提交`805e54ce038259855ab862a6b04542a3408fdcdf`仅按已有闭合运行回收类处理80份可恢复操作记录及索引，共83件，净减348649字节至199480489；并发新增字节仍按发布时真树计，不重复扣旧回收。
-
-### 第289–291批的实际启动与规则更新
-
-| 批次 | 主提交与实际运行 | 已登记内容 |
+| 工程批次 | 当批实测与执行范围 | 固定版本 |
 |---|---|---|
-| 289 | [58d25063](https://github.com/Rogerhu12/math-research-public/commit/58d2506355eabdf61d6a492262601e5396ac098e) · [47674598249](https://github.com/Rogerhu12/math-research-public/actions/runs/47674598249) | 六个稳定入口先行提交。该次提交未改主报告；上节的正式数表和三份科学文稿由后续数据提交接入。 |
-| 290 | [5d5187bb](https://github.com/Rogerhu12/math-research-public/commit/5d5187bbee108e53d94ad1af11b1c2f73f5e0ced) · [47674805680](https://github.com/Rogerhu12/math-research-public/actions/runs/47674805680) | 从原档读90°同厚M15和30°M13折点，数值结论以实际发布的正式小表为准。 |
-| 291 | [bd6a67aa](https://github.com/Rogerhu12/math-research-public/commit/bd6a67aac107e47c44a49afb82fae3656e6fe849) · [47679276088](https://github.com/Rogerhu12/math-research-public/actions/runs/47679276088) | 提交12个作业。每项分别按原场与正式结果判断。尝试从工作日志中转写ZIP的Base64内容偏离仓库README第8条，未解码或采用该来源作科学数据。后继按原档发布普通小JSON。 |
-
-规则刷新R76在UTC 16:42:49与16:44:09分别完成两库pull。R77在17:31:24与17:32:46完成，间隔分别为2914.77秒与2916.71秒，两根README与上一轮相同。17:10的请求被限流，17:25:26的重试获受理。[R76实际原件](results/source_receipts/rules_refresh_round76_original_4f20805d.json) · [R77实际原件](results/source_receipts/rules_refresh_round77_original_4f20805d.json)
-
-### 第293批：578个实际握持控制与H010/60中级场
-
-第292批已推[267dd9e8](https://github.com/Rogerhu12/math-research-public/commit/267dd9e86c1f8aaecd935b2d51797acc22fd5b1c)，[运行47681907783](https://github.com/Rogerhu12/math-research-public/actions/runs/47681907783)，接入64份小文件并启动8项原门核对。本批从实际原档接H040固定自由／软指同步各去100°、105°，以及H020软指自由去90°、95°，共增6点为578；H020固定自由仍18点到85°，未把其另一候选算成已受控制。四案各五种历史载荷极值与572表相同；2/16条高阶整圈、16条粗圈的范围保持。
-
-H010固定60°中级i0、i4均停在自己的第80步，各有当前G3 328/328块而无当前完整G5；其3045细端分别在第82、24步已驻，直接复用。两中级的空间比较仍为空，从各自原80步继续，线性子解只沿已登记24次Hessian向量作用上限。H010低井4035的纯读取修正原HVP相对误差的末位差：仍分别按原2e−8判据核两份实际作用误差，其余矩阵、力、合同和场SHA逐字匹配。H080旧前驱NPZ若未留在续档中，从同案已签原档取，不把它要求成最新档成员。
-
-其余两项纯读只接H060固定60°原续场，以及固定同步115°–125°的实际窗口与停因。H040软指同步从实际105°和未完成110°候选继续到原115°止点，核仍在增长的负矩竞争峰；不新开整圈。来源及每项稳定参数见[第293批数表和源](results/source_receipts/public_batch_293_sources_4f20805d.json)。
-
-### 第294–301批及593个实际握持控制
-
-第294–296批的源续算分别见主提交2d69fbbc、54e14b2f、177e2b33及运行47685393050、47686146545、47687488868。它们保留实际已完成的材料源块、前驱位移和梯度；目录恢复入口的失效与物理计算结果分开记录，已受场不重新积分。
-
-| 批次 | 主提交／运行 | 数值工作 |
-|---|---|---|
-| 297 | aba3b701357c741c4a7971230ce1223379cbe109／47692785762 | 0.2 mm软指自由295°从完整4096梯度缩短线搜索；0.8 mm固定自由50°在原1869场核1024源。 |
-| 298 | b4ae1bb1411b4ffef31b3571f4e8c6581f1e3864／47694304106 | 读取16个实际材料场、0.6 mm固定自由95°／100°、其他完成归档及R81真实双pull。13个定幅驻场的六主量源比较78/78通过，其中8个控制的空间六主量48/48通过。 |
-| 299 | 46d11aa96df7ae473eb0017d47298b978f3469cb／47695599067 | 0.4 mm固定自由75°沿实际内面拉峰补三个方向；0.8 mm软指同步90°在自身材料空间核手力与两面峰。 |
-| 300 | ff2adc052cbe8e37d9001812a128ad24a852f17c／47698475120 | 修复0.8 mm固定自由75°读档入口；接续0.6 mm固定自由105°；补五个定幅3009场、两个原80步3009场和自由3999场；三个完成结果组只收原档。 |
-
-[第300批全部脚本、参数与来源](results/source_receipts/public_batch_300_launch_sources_4f20805d.json)。请求提交不表示该量已通过；实际残差和逐量差见相应数表及GAPS。
-
-握持库存从578先接三案十点为588，再接0.6 mm固定同步115°／120°为590，再接固定自由95°／100°为592；固定同步125°追加一实点后为593。后两点从原90°前驱逐个接合，余力分别约1.1011×10⁻⁸及7.8401×10⁻¹⁰。每指开力峰仍在85°，上／合矩绝峰仍在60°，下矩零值的观测数从19增到21。未把105°候选算作平衡点。[593表](results/source_receipts/sixteen_grip_load_bounds_with_actual_593_controls_4f20805d.json) · [两点原场](results/source_receipts/contact_H060_fixed_free_actual_95_and_100_from_4131_held_path_4f20805d.json)
-
-报告本次同时接入实际源网与面网差：0.8 mm固定自由50°的新中面峰仍超差，0.4 mm固定自由75°应沿实际内面拉峰核对；0.8 mm软指同步的90°手力／面峰、105°中面峰和110°矩峰分别报告。0.1 mm自由30°低井4035场已双源驻定，膜能2.001722%、内面2.690858%空间差继续保留。原报告第11节之前、11.7起尾段和22个图引用逐字保留。
-
-四张无当前相对引用、可由原数据重绘的旧PNG已普通提交移除，保留生成器、原CSV与完整来源，不改既有数值。[原图重绘来源](notes/superseded_four_report_render_sources_4f20805d.json)
-
-规则R82两仓实际pull为UTC 20:08:48.211621／20:08:52.182232；R83为20:37:51.158423／20:37:53.975497，间隔1742.946802／1741.793265秒。两根README与公开课题README均未变。[R82原件](results/source_receipts/rules_refresh_round82_original_4f20805d.json) · [R83原件](results/source_receipts/rules_refresh_round83_original_4f20805d.json)
-
-第300批普通副本随后核收四个0.1 mm中间场及0.6 mm／45°中间场，六主量双源和空间再增30/30通过，与前八个控制合计13个控制、78个通过主量；随后90°第3控制的3009→3045六项也通过，合计增至14个控制、84个主量。0.8 mm固定同步返310°3596→3599的三面空间差均过，新场独立材料积分仍单列。0.6 mm固定同步125°合矩回落至−.206561716 N·m，120°采样负峰有115°、125°两侧支持，本窗口不再外延。
-
-四个已闭合0.1 mm中间场的原普通全文保留于主历史57456026f562f0ca5900010522bb98445b4b110d，当前改保一份可重放的逐量科学表及原全文身份，普通整理净减164569字节；三能三面及两源、两空间的所有比较不变。[四场与重放输入](results/source_receipts/H010_fixed45_and_fixed60_four_measured_intermediate_controls_4f20805d.json)
-
-第301批同时登记0.4 mm固定同步返105°的实际1024源只读、0.6 mm／90°满幅20370字节原响应只读，以及0.8 mm固定同步返310°新3599实场的独立材料规则。前两项不新增平衡，后一项只在同一位移上求原两个规则的实际能量、梯度和面峰，不扩空间或重新加载整圈。[第301批来源](results/source_receipts/public_batch_301_launch_sources_4f20805d.json)
-
-30°K81/M13折点在第300批原件中完成：厚度.004234334516886404 mm、幅6.551601060025551 mm；M11→M13分别差.5934148%和.01767435%，相邻八量及独立两源均通过原门。本次直接接入报告开头与临界厚度表；30°同厚井鞍净垒仍是另一项未完计算。[原21394字节科学JSON](results/runs/47698475120/extension-1-read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source/output/actual_K81_M13_fold_after_G5_continuation.json)
-
-第299批0.4 mm固定自由75°的1824方向真场已完成：内面空间差.0000103182%、面网差.314046%，原内面大差据自身新后级接续；本批只在同一新x核G3/512、G5/256。0.1 mm固定60°第三控制的原3009重建在物理行身份校验处停止，尚未形成新中级场；续算复用已验证的原八物理行和天然边界恢复，不放松原矩阵、材料源及约束核验。90°原作业随后成功，实际3009投影另经两源积分后驻定，六主量空间差最大.00060433%，直接沿用该场，取消其备用作业。四个已验临界厚度另由签名原数直接绘图。
-
-R84实际双pull为UTC 21:09:32.758729／21:11:14.494440，与R83相隔1901.600306／2000.518943秒；两根README及公开课题README均未变。[R84原件](results/source_receipts/rules_refresh_round84_original_4f20805d.json)
-
-### 第301批已发布结果与第302批接续
-
-第301批主提交为`eda957b463aaff3155c62493f1f2705788ab1ff6`，运行47704104686，48份小文件和6项执行任务。0.1 mm／90°第三控制沿用原第300批成功场，未执行备用入口。0.6 mm／90°满幅的20370字节科学原响应已发布并过六主量源／空间，当前新增闭合15个控制、90个主量。四角临界厚度PNG在job146254628352生成，16622字节、SHA256 `2f3e534fd288d47495c83c0eac31ffb683f77a7fa1d734d9f957cb1db4fee84e`，没有新增平衡或材料积分。
-
-0.4 mm返105°的现1024角驻场已普通只读接收，载荷差过门，但旧／新驻场表面峰差约44%／46%，且互相回代源余力未过；接着在原650空间核完整正权角分区。0.4 mm去75°的同场双源任务在首个档案case字面检查处停止，尚未做新物理。原manifest.case与job.name相同，extension-1-仅是存放目录前缀；修复只改这一等式，保持原场、约束、H0、原梯度及源规则。
-
-R85两仓实际pull完成于UTC 21:45:33.455137／21:46:54.978052，与R84间隔2160.696408／2140.483612秒；两根README与公开课题README均未变。[R85原件](results/source_receipts/rules_refresh_round85_original_4f20805d.json)
-
-第302批另在60°已有M11折点、同厚井和鞍三个实际场上，直接积分原弦方向及固定截面松弛后的虚功、曲率和幅值耦合。复用各自原位移、梯度、切线及4516方向截面，不用近相消的大刚度之差替代直接作用。此阶段只判断局部释放是否可分辨，未产生完全放弦的hc或净垒；原固定弦结果保持其条件。[本批逐项来源](results/source_receipts/public_batch_302_launch_sources_4f20805d.json)
-
-
-### 303：0.2 mm、90°满幅端的真实空间核对
-
-运行47698475120／作业146236851680于2026-12-06 21:53:30 UTC完成计算、21:53:39完成原数组留档、21:53:52发布小数表。原3045场第82步直接复用，本案3009天然投影场新做G3/G5原积分，余力均低于2×10⁻⁵；六主量双源差最大.1168237508%、相邻空间差最大.0011519993%，均过2%。不再重算此控制。主文和逐量表将其列为第16个附加闭合控制（96个主量）；近零S只保留其绝对和相对差，不增设额外门。
-
-2026-12-06 22:03:30 UTC，第302批H150／.1 mm、90°只读作业完成，22:03:47发布原两场。原3009空间分别由80步接至86／82步，G3／G5驻定；六主量在3009→3045最大差.01061972353%／.0004680314223%，本3009场源差最大.01520637448%／.07576381390%。附加闭合计18控制／108主量。近零S及相位矩的原绝对差和相对差继续分列。
-
-第302批还实收0.4 mm软指同步110°、115°两个同支控制，总计593→595，本案22→24。原五分量载荷绝峰未提高；115°负矩尚在增长，下一执行只做120°右邻。两个270°局部接触作业到单次时限，原H4档16011109440／573495字节／SHA256 `29ad4ea7e1e5618bb374fd5b02145343612433a57f9e041d8eca209b64ba1251`，H8档16011986385／399093字节／`70f8028d95a2b85ef104e38029c285e5453d7ef090ffa0908bc5a68344cfa8e8`均已实际保存；第303批先读原x、g与每个积分游标，不从作业结论推断驻定或物理原因。0.4 mm／45°已完成原3009计算，第303批只转存其两份科学JSON。
-
-R86于2026-12-06 22:09:05.090400／22:09:08.010100 UTC分别完成公开／私有仓库真实main拉取，距各上次1411.635263／1333.032048秒。公开根、课题README及私有根README仍为原blob，差异为空；运行47601112973／attempt35／作业146266153906。
-
-
-### 304：原数回读、满幅空间核对与三个局部握持续接
-
-2026-12-06 22:34:10 UTC，第303批H150／.4 mm、45°满幅的两份原科学JSON发布成功。自身3009天然投影场在G3／G5完整积分下余力均8.72229048×10⁻⁶，无额外校正；六主量源差最大.147971690%、3009→3045空间差最大.006218792%，新增闭合为19控制／114主量。原3045第22步实场保持。
-
-第302批0.4 mm固定同步返105°正权角积分、固定自由75°两独立源，以及60° M11原弦直接作用的折点、极小点，已完成计算并存档。第303批两个270°部分场读者亦已完成。第304批逐个接收其完整普通JSON和实际SHA，保留0.4 mm软同步120°的真实启动错误；计算成功、成功存档和数值通过分别判断。
-
-本批另只读30°同h的M13井鞍、90°同h的两个M15原支、.1 mm／60°第三控制与.8 mm／90°满幅的原3009场、.8 mm软同步90°原材料空间。三个物理任务限于.2 mm固定自由90°的两份已有试探接续，以及从自身固定同步270°实场分别向275°前进、向265°局部卸载。两邻点不冒充原首圈计数，595个主路径控制保持，已受结果不重算。[完整来源、原档和执行参数](results/source_receipts/public_batch_304_launch_sources_4f20805d.json)
-
-第304批首次运行47711820104在既有排程校验处停止，九个科学任务均未启动：普通原件读者的case名86字符，超过原规则80字符上限。本次仅缩短该case名，并在job、主清单和来源回执保持一致；源码、参数及九个任务的物理范围不变。随后按原workflow再次执行。
-
-
-### 305：两处定幅验收与原积分接续
-
-第304批运行47712100813中，H150／.1 mm、60°第3控制与.8 mm、90°满幅的两套完整材料积分均驻定；各自3009→3045六主量最大差.00406497599%／.00251354450%，源差最大.0433972373%／.0601568566%，按原2%门接入。原细场第81／5步复用，新增闭合累计21控制、126主量。[原数与固定提交身份](results/source_receipts/two_fixed_amplitude_controls_after_304_original_readback_4f20805d.json)
-
-90° M15两支读回和60° M11鞍的原弦直接作用已完成且官方ZIP已留存，但普通原文未成功发布。第305批只逐字取回其完整科学JSON及M15各原截面，不重复平衡或积分。30°同厚M13读回实际止于井侧第2截面G3的224/328块，井根、鞍根及净垒仍空；分别从同一已测负反力中场继续两原支，井侧保留已完成的01截面与02游标。
-
-0.4／0.8 mm软指自由去270°分别恢复原531/2218个标量试探块、3744/4436个五场联合块及原x、g和方向；原当前余力2.23636×10⁻⁵／.00583898均未过2×10⁻⁵，不能据存档状态判收敛。0.4 mm软指同步120°上次因已完成115°窗口没有Timeout记录而在恢复门停止；本次核原#293独立档的实际24节点、最后源步和完成标记，仍只续120°。595个已受主路径控制保持。[第305批源码、参数和原档](results/source_receipts/public_batch_305_launch_sources_4f20805d.json)
-
-
-第304批完整原数读回进一步区分了“物量接近”和“本源驻定”：H4固定自由75°的G3/512与G5/256六主量均过、余力仍失败；H4固定同步105°六窗正权8阶余力约.05585；H8软同步90°手力与瓣幅空间差已过，但两面应变仍差约48%／45%。两270实际余力与未完积分游标均按原档登记，未增加新路径计数。60°直接原弦的正曲率超过两源实差，但有限位移的物理约束与实际松弛尚须计算；旧固定弦hc保持条件。
-
-R88实际公开／私有main拉取分别完成于2026-12-06 23:09:05.389888／23:09:08.567783 UTC，距前轮1785.750319／1785.487615秒；两根README及公开课题README均未变。第305批主提交`38978f632d3f3aea9152fd4a1dc0b4b10e97012d`，运行47714984157，22份小文件、6个独立任务；发布出现两次GraphQL错误，每次读取新main后重放，以非强制更新成功。
-
-
-### 306：同厚实际净垒与指定局部补算
-
-第305批运行47714984157第1项于23:19:27 UTC完成原文回读，23:19:37发布。90°同h=.00218 mm的M15实井鞍净垒6.00519361776×10⁻¹¹ J，M13→M15差2.15928329%，井中面峰差7.487%，尚未过2%；两端其他原验收量通过。原两根局部能量分辨不足解释超门，下一空间只补同h井鞍。M13两个厚度的比较保留同空间，不混入M15端点。60°M11鞍直接原弦亦为超过独立源差的正曲率，有限释放未算完前不更新完全放弦hc与能垒。
-
-第306批登记九项：三处已测握持场的正权二维材料积分（H4固定自由75°、固定同步返105°、H8软同步90°），从H2固定同步270°原母场到275°及局部卸载265°的两项，60°原折点／井／鞍有限放弦三项，以及H1自由幅30°的3999空间与H8固定自由50°的1024源两份已完成物理的原文回读一项。H2上次实际`KeyError: fine_270`来自恢复函数局部同名变量，修复仅改闭包注册名，未开始的新邻角不算重算。三处二维源使用正权4×4／8×8材料块，只替换原窗口覆盖的完整原块，保留其余材料域；仅H4返105°在该源下重新校正原650空间。60°保原物理标记与六姿态、C/S，直接在有限实场算能、力与切线；没有新增全谱、全圈或新角度门。
-
-已完成H1 3999、H8 50°原物理任务的正式档分别16014945972／16013903720，纯转录不增加平衡或积分；作业完成不预判数值通过。本批入口、参数、原档及哈希见[306来源](results/source_receipts/public_batch_306_launch_sources_4f20805d.json)。
-
-
-### 307：0.6 mm原材料块接续与90°同厚下一空间
-
-第306批已以主提交`4f10b2a19efdf7b305a74f2693211977883e549d`推送27份小文件，运行47717105722，9项原范围任务已通过排程。主报告97092字节，原第1–10节、11.7节及全部23张现有图引用保持；实际净垒与逐量超差已写回，不把作业完成等同验收通过。
-
-第296批H6固定自由80°的8192材料校正于23:33:00 UTC停下，数组归档23:33:01成功，普通发布23:33:03失败。第307批先读原`failure_small.json`、受理场及试探逐块存档，核真4203壳梯度、4197方向及原哈希；只有原停因为Timeout且确有未完材料块，才按原入口接剩余块。官方档16016016195，5821428字节，SHA256 `10b4417fc55e5d9b98f3aafe45f1e86e6b94c54746ac9b4b39cf452fd8165849`。未见原数前不更改驻定或应变判定。
-
-90°仍取原h=.00218 mm，保留M15的6084个坐标与6076固定截面，完整加入16、17两个角阶的780个方向至M17的6864／6856。复用原天然矩阵及井、鞍和共同负中场各自完整G3／G5分块，只实算新增作用；先受理同一新负中场，再接两个原端支。仅两端均完成原条件时输出净垒、三能三面及其M15→M17相对差；不足时保存实际游标。本次没有新增角度、厚度或完整往返循环。源文件、原参数、档案身份与执行参数见[307来源](results/source_receipts/public_batch_307_launch_sources_4f20805d.json)。
-
-
-### 第306批原文回读后的逐量接收
-
-运行47717105722的普通原件读者于23:39:42 UTC完成、23:39:51发布。H150／.1 mm自由幅30°的3999实际场四材料规则均驻定，3999→4035的三能三面同规则及含迹各6/6过，膜能.0243143%、内面.0032810%，本局部原缺口关闭；固定幅新增计数仍为21控制／126主量，不把自由幅点混入该计数。H8固定自由50°在原1869方向的1024源重新驻定，手力和矩仍稳定，但两源互代余力约.0282／.0289、同网中面换源差93.0158%，继续仅核局部原材料源。[本次原数及验收范围](results/source_receipts/free30_3999_actual_completion_and_out50_material_source_readback_4f20805d.json)
-
-R89实际公开／私有main分别于2026-12-06 23:38:46.304185／23:38:51.960998 UTC拉取完成，距R88为1780.914297／1783.393215秒；两根README和公开课题README均未变。完整原结果及官方档身份见[原拉取结果](results/source_receipts/rules_refresh_round89_original_4f20805d.json)和[来源回执](results/source_receipts/rules_refresh_round89_artifact_4f20805d.json)。
-
-
-### 308：原数值分派修复及50°实际材料源差
-
-第306批H4固定自由75°的材料源入口于23:44:02 UTC在原`extended_frame`身份校验停止，23:44:15已发布完整停止原文（2649字节，SHA256 `599a86bc913772fc78f7cbc79d496784560d9cdc5c60614aa9abe40ba1a8142e`），新正权积分未启动。查得原#299／#302入口在首次NumPy导入前固定Zen、四个单线程设置和七项AVX512禁用项，而共用入口先导入了NumPy。第308批仅以独立外层恢复该原顺序，数学脚本6cc2e81b…及参数312c1f63…不变；原owner和A身份等式保留，若仍停止则记录真实抛错帧两侧身份。
-
-H8固定自由50°的1024实场与512源互代余力失败已实证；保持1875坐标／1869方向、原四个材料支持窗与控制，从新受理x9cc0bb3e…及原五梯度检查正权4／8阶局部二维源，只在同一空间依实测余力校正。原1024全域积分的已有数组复用，独立G3与相同面网按实际实场测量；旧1866原峰、1869原512峰、1869新1024峰分别保留，不把不同材料源的1.81%数差冒充同源空间验收。入口、参数及来源见[308来源](results/source_receipts/public_batch_308_launch_sources_4f20805d.json)。
-
-
-### 第308批实际材料源与60°分项核对
-
-H4固定自由75°原入口在恢复原数值分派后于2026-12-07 00:03:23 UTC完成，00:03:34发布；这代表测量完成。1830坐标／1824允许方向的原x上，G3／G5各正权4／8阶余力约.00124237均未过2×10⁻⁵；各4→8阶投影差5.10579×10⁻⁸，分能稳定。因此不增加已验驻点或路径控制，继续同空间实场校正。另以原274批完整端点逐项重算60°固定弦鞍减井，膜／弯／净能差1.328834%／2.184054%／.270905%；弯分项未过，不由净垒通过掩盖。原JSON、脚本来源、官方ZIP及核算见[完整来源](results/source_receipts/positive_material_stationarity_and_signed_a60_component_comparisons_4f20805d.json)。
-
-R90公开／私有main实际拉取完成于2026-12-07 00:07:19.811667／00:07:24.103850 UTC，距R89为1713.507482／1712.142852秒；两根README与公开课题README未变。[原结果](results/source_receipts/rules_refresh_round90_original_4f20805d.json) · [官方来源](results/source_receipts/rules_refresh_round90_artifact_4f20805d.json)
-
-
-### 309：从四套已完成材料源续原75°驻点
-
-第308批实测的H4固定自由75°正权G3／G5各4／8阶均不驻定。此批仅在原1830坐标／1824方向、原支持窗、同一75°控制下续算。入口按官方214152字节ZIP及原7470字节manifest逐项恢复两套已完成的积分游标、八个完整力向量和两个测量JSON；初始场新增积分为零。以真实G5正权8阶总势作Armijo步，终态重新测四源驻定和48×512／96×512面峰；原驻定门与2%门保持。原run.json的首发字节另存为稳定小来源，原SHA不变。该项不增加路径控制，也不重启其他已运行窗口。[来源与执行参数](results/source_receipts/public_batch_309_launch_sources_4f20805d.json)
-
-
-### 310：按实际材料源续场及原窗口恢复
-
-第301批H8固定同步返310°的3599场完成G5/4096全梯度，三能三峰均过2%，但余力2.7901276×10⁻⁴未过，故原循环未进入G3/2048。第306批H8软同步90°的四套正权材料源余力约.00330569皆未过，原x/d未更新；第308批H8固定自由50°在旧K36窗的完整owner恢复处停止，未开始新正权积分。[原文及逐量判读](results/source_receipts/H080_same_field_material_sources_after_301_and_306_and_308_stop_4f20805d.json)。
-
-本批仅接三个原局部任务：H2软自由295°先读第297批完整官方档的实际停因、短步决策和2218块游标，只有真实未完材料块满足原续算条件才从保存处继续；H8固定自由50°恢复第264批两宽窗的完整定义，保留原owner、矩阵和数组SHA校验，再执行原1875×1869任务；H8软同步90°复用两源95/95区间、八个完整力向量及G3背景游标，在原644壳方向、两簧中作真实势能Armijo校正。来源、参数及原文件SHA见[310入口登记](results/source_receipts/public_batch_310_launch_sources_4f20805d.json)。
-
-R91公开／私有main实际拉取完成于2026-12-07 00:37:56.944772／00:37:59.715830 UTC，与R90相隔1837.133105／1835.611980秒；两根及公开课题README未变。[原结果](results/source_receipts/rules_refresh_round91_original_4f20805d.json) · [来源](results/source_receipts/rules_refresh_round91_artifact_4f20805d.json)
-
-
-### 311：返310°的原4096实源校正
-
-H8固定同步返310°的原301档保留完整G5/4096材料积分及3606壳梯度、3599投影力，但余力2.7901276×10⁻⁴未过。此批恢复相同原场、完整游标及七个极片控制，原4096累计器从已完成位置读回，不重复初始积分。新试场按真实4096势能与梯度在原3606×3599空间续算；仅终态驻定后核G5/2048、G3/2048及48／96×512两面网。每一新试形和已受步均保留可恢复状态。没有新增控制角、位移方向或往返圈。[源文件、原档与参数](results/source_receipts/public_batch_311_launch_sources_4f20805d.json)
-
-
-### 60°有限放弦折点的实际接收
-
-运行47717105722的fold job146295903341于2026-12-07 00:42:55 UTC数值完成、00:43:15发布。已整读41722字节主结果、G3／G5各34273／34275字节历史及两份完整映射记录；各源328／556块、四个有限场完成。G5的h=.00256258684232 mm、C=7.33464190914 mm，G3的h=.00256258222950 mm。原固定弦空间差.988590%、同M11放弦变化.0120388%、双源差.000180006%、局部h分辨±4.68282×10⁻⁷ mm分开报告。六姿态和C/S实误差≤4.66×10⁻¹⁵，截面驻定、径向切线与横截均实测受理；取h_c≈.0025626 mm为本级工程估计。完全放弦井、鞍未完成，不更新其能量或净垒。[逐字来源及验收范围](results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json)
-
-## 第312批：取回0.2 mm固定腰距、自由下极的90°实际选支
-
-第304批运行`47712100813`、作业`146279983178`的物理计算于2026-12-07 00:59:30 UTC完成，归档于00:59:33成功，小结果提交于00:59:44失败。本批从原签名归档逐字恢复90°两候选比较、选定场、双源与三面结果；实际新增控制数由原指针读取，读取前不增加595的验收计数。不重复平衡计算或积分，也不预加95°。科学原件写完后附一次12份已完运维登记的只读引用检查；不删文件，检查成败不改变物理结果。脚本、参数、归档签名见[本批来源](results/source_receipts/public_batch_312_launch_sources_4f20805d.json)。
-
-## 第313批：三档实控回读与四方位临界厚度图
-
-第300批H6固定自由105–120°、H8固定自由75–80°均已产生官方归档，但物理步骤返回失败；第305批H4软同步120°物理步骤成功、原提交失败。本批仅按各自原代码、参数和归档签名读回已受控制、当前候选及实际停止记录；计数由原件决定。三案独立读取，不以作业结论代替驻定检查。另由已验30°／45°／90°及60°有限放弦折点生成新PNG，原固定弦历史图保留。科学读取后附一次已完运维登记的引用检查，失败独立记录，不改数值。[入口、参数与官方档](results/source_receipts/public_batch_313_launch_sources_4f20805d.json)
-
-R92公开／私仓main实际拉取于2026-12-07 01:11:25.293618／01:12:52.638651 UTC完成，R93于01:37:33.492396／01:37:36.229267完成；两根及公开课题README均未变。[R92原件](results/source_receipts/rules_refresh_round92_original_4f20805d.json) · [R92来源](results/source_receipts/rules_refresh_round92_artifact_4f20805d.json) · [R93原件](results/source_receipts/rules_refresh_round93_original_4f20805d.json) · [R93来源](results/source_receipts/rules_refresh_round93_artifact_4f20805d.json)
-
-### 第312批90°和第306批放弦井的实际受理
-
-原H2固定自由90°选支已逐字重放，载荷表595→596；只改本案18→19控制及零下矩同值次数，原五峰和其余15案逐行不变。该90°源、面网和手力／幅值／两表面空间比较过，膜能及中面空间差未过，谱未分辨。来源脚本与六份原件见[596控制及逐项误差](results/source_receipts/sixteen_grip_load_bounds_with_actual_596_controls_4f20805d.json)。
-
-60°有限放弦井的原47717105722／146295903334已受理：在h=.0019089911941051888 mm，G3／G5各4个场、每场328／556块，八物理行及原反力门均过。G5总能4.186541183×10⁻⁹ J、径向刚度+7.384194603×10⁻⁷ N/mm；此时只接收井端，鞍与净垒字段留空。两个小接收脚本均经独立相同函数重放，输出字节与提交JSON完全一致。[井端源链与接受范围](results/source_receipts/a60_M11_actual_finite_release_minimum_and_source_comparisons_4f20805d.json)
-
-## 第314批：同厚放弦鞍回读与两个真实候选续接
-
-第313批纯读回各新增一控制，合计596→599：H4软同步120°合矩−.0554060317 N·m，较115°的−.0563376443绝值回落，不续125°；H8固定自由75°每指21.39265551 N，尚高于70°，保留原80°候选；H6固定自由105°每指8.28486760 N、合矩−.1702702712 N·m，原110°候选及已完成材料梯度保留。三点均过原驻定门，谱未另评；599接收脚本已独立逐字重放。[599载荷及各自原场](results/source_receipts/sixteen_grip_load_bounds_with_actual_599_controls_4f20805d.json)
-
-第306批60°有限放弦鞍于2026-12-07 01:48:14 UTC物理完成、01:48:17归档成功、01:48:24小结果提交失败。此批从原官方档核两源及原固定M11场；仅同厚同源的实际鞍与已受井相减。另两个作业只恢复上述80°和110°候选，保持原75–80°／95–120°窗口，已受75°和105°不重走。完整原件、代码、参数和归档签名见[314来源](results/source_receipts/public_batch_314_launch_sources_4f20805d.json)。
-
-### 第315批：30° M13井端原件和第94次双仓pull回读
-
-30°、h=0.00365 mm井端原作业47714984157/146289077005的物理步骤及归档均完成；本批只回读其2,562,204,615字节官方归档，核原224/328块起点、截面、两源和实际受理状态。同厚鞍端另在运行，不能先报M13净垒。另一纯读作业恢复原第94次双仓pull记录，并检查108份已完成、无新增科学对象的操作票是否存在当前Markdown或符号链接引用；检查本身不删除文件。参数、原档哈希和代码提交见[315来源](results/source_receipts/public_batch_315_launch_sources_4f20805d.json)。
-
-### 60°实际放弦井鞍接收
-
-同h=.0019089911941051888 mm的G3/G5实井鞍已配对，G5净垒5.6241554353×10⁻¹⁰ J，双源差.001040458%。[接收原件与全部SHA](results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json)区分固定弦空间差、同M11释放效应和两项合成；固定弦弯能分项2.184054%仍未过。报告和后续逐量表同步更新；不由几何标记推断未输出的自由场应变峰。
+| 286 | 0.1 mm、60°两个双源驻定薄壁场及另一个控制剩余88块积分。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L34-L46) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L145-L163) |
+| 287 | 0.4 mm返105°两表面峰、0.1 mm零幅端及已完成的满幅原档。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L47-L61) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L164-L184) |
+| 288 | 0.4／0.8 mm两个3009中间场六主量通过。读回0.6 mm软指自由115°、120°及原井鞍。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L62-L81) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L185-L209) |
+| 289 | 受持原档、0.6 mm满幅原场和90°第二厚度净垒。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L82-L95) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L210-L234) |
+| 290–291 | 30° M13折点及90° M15端点原档、两处270°局部。291曾尝试编码中继，科学表使用后续普通JSON。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L96-L105) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L235-L238) |
+| 292–293 | 同案四条路径实际新增六点，握持受理数572→578；保存0.1 mm两个3009场的原80步。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L106-L113) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L239-L260) |
+| 294–296 | 恢复归档入口并接此前已保存的材料块、状态与源梯度；对应运行号分别为47685393050、47686146545、47687488868。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L114-L125) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L261-L292) |
+| 297–298 | 0.2 mm去295°短步、0.8 mm去50°角向源；读回16个定幅场及0.6 mm去95°、100°。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L118-L130) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L261-L292) |
+| 299–300 | 0.4 mm固定自由75°内面峰、0.8 mm软指同步90°、返310°空间与3009中间场。固定同步125°读回显示120°负矩峰后回落。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L122-L145) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L261-L298) |
+| 301–302 | 四角临界厚度绘图及0.6 mm／90°满幅源；读回0.4 mm软指同步110°、115°。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L147-L157) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L293-L303) |
+| 303 | 已受手持控制593→595；两个270°原局部档读游标。0.1／0.2 mm的90°定幅场按各自中间空间复核。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L158-L168) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L304-L322) |
+| 304 | 普通原档转存及三个受持局部。首次计划因案例名超长停止，九项实际由第二次运行47712100813启动。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L169-L179) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L323-L329) |
+| 305 | 两处定幅六主量接收；0.4／0.8 mm去270°分别从531／2218、3744／4436块接续；30° M13同厚井鞍分别接续。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L180-L193) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L330-L334) |
+| 306 | 60° M11有限放弦折点、井和鞍，正权材料积分及0.2 mm固定同步270°的两个邻点。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L194-L202) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L335-L343) |
+| 307 | 0.6 mm固定自由去80°的8192源恢复；90° M17同厚井鞍。自由30°、3999→4035的局部六主量通过。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L203-L218) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L344-L350) |
+| 308 | 0.4 mm固定自由75°四套正权源在原点余力约0.00124237；0.8 mm去50°同场512与1024源检验。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L219-L232) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L351-L357) |
+| 309 | 在0.4 mm原75°的1824方向内，以实际正权8阶势能校正。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L233-L237) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L358-L362) |
+| 310 | 0.2 mm软指自由295°保存短步；0.8 mm固定自由50°原窗恢复、软指同步90°两簧校正。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L238-L246) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L363-L371) |
+| 311 | 0.8 mm固定同步返310°在3599方向续4096源；60°有限放弦折点的两源读回。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L247-L255) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L372-L375) |
+| 312 | 0.2 mm固定自由去90°从两个实候选选支，受理数595→596。手力、幅及两表面空间比较通过，膜能、中面空间比较未过。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L256-L259) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L376-L379) |
+| 313 | 读取0.4 mm软同步120°、0.8 mm固定自由75°、0.6 mm固定自由105°，并由实数重绘四角临界厚度。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L260-L271) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L380-L391) |
+| 314 | 596→599。0.4 mm去120°合矩绝值回落，0.8 mm去75°每指达到21.39265551 N。另接60°放弦同厚鞍与井净垒。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L272-L277) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L392-L399) |
+| 315 | 30° M13同厚井的实际受理与材料源原档读回；第94次双仓拉取及引用审计。 | [运行记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md?plain=1#L278-L285) · [复现记录](https://github.com/Rogerhu12/math-research-public/blob/9a251d49b73a583026a246a778ca8ed187c44f1b/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md?plain=1#L400-L407) |
+
+<a id="active-20261207-024421"></a>
+
+## 在运行的源与窗口
+
+2026-12-07 02:44:21 UTC时，以下14项仍在执行。每行链接到原运行中的单项作业，以及该项使用的稳定 `*_job.json`，其中保留脚本、全部参数和原前驱身份。第316批读回作业已完成。
+
+| 批次 | 原控制或材料源 | 运行号 | 作业号 | 复现参数 |
+|---:|---|---:|---:|---|
+| 305 | 30°、K81/M13，h=.00365 mm同厚鞍端 | 47714984157 | [146289076964](https://github.com/Rogerhu12/math-research-public/actions/runs/47714984157/job/146289076964) | [单项作业](parameters/fold_a30_K81_M13_saddle_at_00365_from_the_actual_connected_source_4f20805d_job.json) |
+| 305 | 0.8 mm软指自由去270°，五场既有积分游标 | 47714984157 | [146289076996](https://github.com/Rogerhu12/math-research-public/actions/runs/47714984157/job/146289076996) | [单项作业](parameters/H080_soft_free270_finish_the_measured_692_joint_tiles_4f20805d_job.json) |
+| 306 | 0.4 mm固定同步返105°，650方向正权4/8阶材料源校正 | 47717105722 | [146295903277](https://github.com/Rogerhu12/math-research-public/actions/runs/47717105722/job/146295903277) | [单项作业](parameters/H040_fixed_sync_return105_positive_material_subdomains_at_the_measured_field_4f20805d_job.json) |
+| 306 | 0.2 mm固定同步，从去270°加载至275° | 47717105722 | [146295903303](https://github.com/Rogerhu12/math-research-public/actions/runs/47717105722/job/146295903303) | [单项作业](parameters/contact_H020_fixed_sync_outgoing_275_from_actual_270_4f20805d_job.json) |
+| 306 | 0.2 mm固定同步，从去270°局部卸载至265° | 47717105722 | [146295903308](https://github.com/Rogerhu12/math-research-public/actions/runs/47717105722/job/146295903308) | [单项作业](parameters/contact_H020_fixed_sync_local_unloading_265_from_actual_270_4f20805d_job.json) |
+| 307 | 90°、K65/M17，h=.00218 mm同厚井、鞍 | 47717520831 | [146297246772](https://github.com/Rogerhu12/math-research-public/actions/runs/47717520831/job/146297246772) | [单项作业](parameters/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d_job.json) |
+| 307 | 0.6 mm固定自由去80°，4197方向的8192材料源 | 47717520831 | [146297246853](https://github.com/Rogerhu12/math-research-public/actions/runs/47717520831/job/146297246853) | [单项作业](parameters/contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d_job.json) |
+| 309 | 0.4 mm固定自由去75°，1824方向正权源校正 | 47722804074 | [146314185342](https://github.com/Rogerhu12/math-research-public/actions/runs/47722804074/job/146314185342) | [单项作业](parameters/contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d_job.json) |
+| 310 | 0.8 mm软指同步去90°，原两弹簧及正权源校正 | 47724257271 | [146318786870](https://github.com/Rogerhu12/math-research-public/actions/runs/47724257271/job/146318786870) | [单项作业](parameters/contact_H080_soft_sync90_correct_two_springs_from_complete_positive_material_sources_4f20805d_job.json) |
+| 310 | 0.8 mm固定自由去50°，1869方向及原四窗正权源 | 47724257271 | [146318786896](https://github.com/Rogerhu12/math-research-public/actions/runs/47724257271/job/146318786896) | [单项作业](parameters/contact_H080_fixed_free50_positive_sources_with_the_two_signed_K36_windows_4f20805d_job.json) |
+| 310 | 0.2 mm软指自由去295°，4096材料源及短步 | 47724257271 | [146318786913](https://github.com/Rogerhu12/math-research-public/actions/runs/47724257271/job/146318786913) | [单项作业](parameters/contact_H020_soft_free295_actual_shorter_step_state_and_remaining_material_tiles_4f20805d_job.json) |
+| 311 | 0.8 mm固定同步返310°，3599方向的4096材料源校正 | 47724795299 | [146320483097](https://github.com/Rogerhu12/math-research-public/actions/runs/47724795299/job/146320483097) | [单项作业](parameters/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d_job.json) |
+| 314 | 0.6 mm固定自由，从已受105°继续110°至120° | 47732832309 | [146345960472](https://github.com/Rogerhu12/math-research-public/actions/runs/47732832309/job/146345960472) | [单项作业](parameters/contact_H060_fixed_free_4131_from_actual_105_and_pending_110_to_120_4f20805d_job.json) |
+| 314 | 0.8 mm固定自由，从已受75°继续原80°候选 | 47732832309 | [146345960532](https://github.com/Rogerhu12/math-research-public/actions/runs/47732832309/job/146345960532) | [单项作业](parameters/contact_H080_fixed_free_80_from_its_measured_75_and_current_80_field_4f20805d_job.json) |
 
 ### 第316批：已成档井端小表
 
