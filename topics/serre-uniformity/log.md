@@ -69,3 +69,11 @@ R2110已成功34d4416edce8daa988cc62b5e47c4b675b7d1703/bloba102c9da226ff9dd894cd
 R2111首次CAS13:23:24 UNKNOWN，失败对象4225bf0acc1865547b15986e235af706ab1ad033；同调用即刻触发双实pull。13:23:36起REST403限流，CLI随即断线，待交全稿和五元保留且继续推导；13:30退避后REST恢复，root读全新日志和规则，再查fresh H后从新main整树重建，不重放失败对象。
 
 2026-12-07 13:23:38 UTC公库实际git pull --rebase成功HEAD4899e1a89ea7b0cd3c01af5c02ee57759ca39d7d；13:23:44私库成功HEAD363d7cdb9d26115ba47b6ffcbf2ef6e92ddf91b8。run47758374113/job146666230958完整setup至cleaning日志root亲读。实际git对象给公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤14:23 UTC。
+
+## 2026-12-07 — R2111完整分母与固定原频反向应用
+
+- **R2111应用补充：整分母与全型反向二择**：[同一R2111 §4](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。原S₃二挠、任J符号/分母，若某偶PS真g的三邻差全挠，则n^(1/p)|C_{p,d}≤p^((p−1)/4)、h(J)≪p²logp，C为明定Bessel范数的整数content。超过界或非整真深度2/另有更大异常素，全部偶高阶PS在同一F增秩。固定复频的均值另给bα(1+log⁺|J|)≪p²logp；整J及D_K≤p^(2−δ)仅o(p²)失原秩，正J小D_K更给单W双零多数。整个n与同一g/频率均保留；全增秩一侧、任变D仍未绝对排。
+
+初版99fce0524b1a6e911600cb9b7e30322712fef1b2/blob5c21699a5ce63ec71501e0b5619482138ee95ae3，最终ff7fb6be21544261244f1cc6cbbf9687a34598b8/blob52436c56ab541f37888cfb7315f799f3d256a723均根全文直接读。root独核t/−t消偶后v_qS≥v_qn/p、所有u同时取同q位、norm/content整n、Parseval Jacobi精确p、原实际a的共轭地板及全类型均值。R1928与R1947全文再核，六次H处改用D₆(T₅/₇)真消子，原CM高度(2)直接核，未把整J窗挪给任有理J。height全链独核，global独核真两核/完整局地深度。原谱维数和旧短格不另编号；新消费者为同一三核W及整n精确常数。
+
+R2111主体重推已成功7834b062309192d2713a5348bd3de5de00730e01/blob31b0483f5a909859ddca3fb182f1dcc842191118逐字回读；初次4225bf0acc1865547b15986e235af706ab1ad033未落地，fresh H仍逐字R2110版后才重建。H本次压缩前逐字归档。

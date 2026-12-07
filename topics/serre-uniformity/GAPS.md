@@ -4,6 +4,9 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2111应用补充：整分母与全型反向二择**：[同一R2111 §4](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。原S₃二挠、任J符号/分母，若某偶PS真g的三邻差全挠，则n^(1/p)|C_{p,d}≤p^((p−1)/4)、h(J)≪p²logp，C为明定Bessel范数的整数content。超过界或非整真深度2/另有更大异常素，全部偶高阶PS在同一F增秩。固定复频的均值另给bα(1+log⁺|J|)≪p²logp；整J及D_K≤p^(2−δ)仅o(p²)失原秩，正J小D_K更给单W双零多数。整个n与同一g/频率均保留；全增秩一侧、任变D仍未绝对排。
+
+
 - **R2111**：[原二次同源在真实三次域的整型秩与中心零](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。J>1728非整、原E[2]为S₃时，不限原K/D_F及p分歧；≳p^(1/3)偶PS型中每个g在同一真F增秩且L(g/F)中心至少三零，共≳p^(4/3)系统。每型≳p^(1/3)/logp有L′(g)真非零，指定g⊗W至少双零。实δ扭保W，同一g/δg共用Rankin因子，原六次H上至少六零；Zhang A与系数域相等付准确秩桥。仍缺实际同一g的共同非零或秩上界，不能把三/六零本身作排点。
 
 
