@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07 16:34 UTC。未完成，持续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-07 16:48 UTC。未完成，持续闭题。**
 [此前完整H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/c0842daaa9147864df69610d20f1b1f07bf53059/topics/visible-flex-exact-nearby/HANDOFF.md)保留旧证、失败、勘误、输入身份和读号；已登记数学不重做。阶段结果不是结束。
 
 ## 验收、规矩、输入与工作树
@@ -8,9 +8,9 @@
 同一连通闭M、固定g、C²连续精确C²嵌入族；两真实开握全时逐点固定、diam H≥.2D；整像未配准Hausdorff≥.05D；模含反射全部Euclid δE>0；全时reach≥.03D，D为整个初像直径。
 私QUEUE179150e已进行中。每结论即推，拒推立即实际pull --rebase再推，不force；每小时至少实际pull，每次比两README，只读差异照新规矩做，完整SHA入[ledger](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。global始终保留。执行器/盘/网络/限流/时长皆非停止理由，失败不算pull或证明。
 H<10000 UTF8B；题≤200000000B；md/API文本<100KB；只保源、必要参数/hash/短回执，不存可重生大输出；根§12不做独立重播/整快照重复。规则blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12、私根f91824ac60d4bc6180e9920d249caacfde83f714。
-445f1bcf与dbe4b6d7至712eb30f仅将56旧整H/open/log重复副本换准确历史入口，净省631674B。15:33目录snapshot为199944704B/17524 blobs；902373eb再将97737B当前log换f759afaf同路径不可变历史入口+3341B最新记录，净省94396B；所有原blob/bytes与恢复命令保留，后续新增另计。
+445f1bcf与dbe4b6d7至712eb30f仅将56旧整H/open/log重复副本换准确历史入口，净省631674B。902373eb将旧97737B当前log换f759afaf历史入口，省94396B。16:46题目录超额至200030723B，ad9410ff..793a1ce3再将旧整log及三旧open快照换74f725c4同路径历史入口，核原文SHA、省184711B，回到推算199846012B；以后新增另计。
 physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。artifact47685692130在12-07 19:23:49Z过期；用既有cache勿重生。
-根持久树/workspace/scratch/273ae71315f0/root-live为root-only cone+sparse-index；16:26:44.955098 UTC真pull至1a0d59c987caac3067a1da3704b2b6e5f7a1529c，两规未变、status干净。四份14:58已main草稿逐hash核后仅移自身scratch备份，不动代理树。旧/workspace/math-research-e68-root-public仍有autostash/未推commit不可删。纯规则runner47857140955只真pull/比两README，最近16:05/20/23/24/26全部团队pull在ledger。16:22 shared quota403后16:28:58单probe恢复，宿主16:27再offline，继续V8/API；恢复仍走原生。
+根持久树/workspace/scratch/273ae71315f0/root-live为稀疏根树；16:26:44.955098 UTC真pull至1a0d59c987caac3067a1da3704b2b6e5f7a1529c，两规未变、status干净。已推草稿仅移自身备份。旧/workspace/math-research-e68-root-public仍有autostash/未推commit不可删。纯规则runner47857140955只真pull/比两README，最近16:05/20/23/24/26全部团队pull在ledger。16:22 shared quota403后16:28:58单probe恢复，宿主16:27再offline，继续V8/API；恢复仍走原生。
 
 ## 中央符号与不同实际点
 
@@ -26,7 +26,7 @@ R562 P7+α另用跨北根metric；八模同α，E<3.465329e−9，不能搬P3标
 **[同点两个完整正帽](notes/2026-12-07-e68bc6c3-R571-fixed-width-complete-positive-caps.md)** 36019d31：自然图=raw图，Robin≥−1.719628/−1.398467；Riccati代价<.001702521/.000410532，真极三次>.00113377/.00012706。北输入.000150425已重新证T=.0004球，不偷用旧.00015输入。无握donor性质不自动属于平握核。
 **[全体角损与几何管](notes/2026-12-07-e68bc6c3-R571-complete-angular-body-after-polar-matching.md)** d3230b52：一/二角损H1dual<2.559e−6/.001362；j≥1120一角损<6.669e−30，j≥2049<1.634e−54，j≥4097<9.067e−109，全部经向测试均保。物理归一角strip .062覆盖真双帽，但不转给C∞平握。相对27cdd梯度<8e−6w，正/负Hess变化<.013/.001，落R494允许.23管；全Gauss零仍需。
 **[同点ambient P15头](notes/2026-12-07-e68bc6c3-R571-ambient-material-head.md)** 67e457d7：高collar独立变动，移去人工供应导数.000060后raw逆<3781.798；重锚R501 type-fixed完整逆<13890.21，含全部径向/两natural帽/ηκ/gauge。真实χ两过渡保正区椭圆；实残差作用于χzθφθ/(w²C)付精确差。P15forcing严格0，不代表P16起已消。
-**[R575同点全E24逆](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)** 2687a131：新局部Loewner有向惯量覆盖490052 P1/四边及无限径补，两真natural=raw帽、ηκ/两gauge全部在；真0..24原type-fixed全逆与消E15后的16..24 Schur均<64921.163。原一标量例外已排；不是25模非线性零。新核8a3b466f、run47864769759/job146788017283，nodal gap>.0000173959768195。
+**[R575同点全E24逆](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)** 2687a131：新局部Loewner有向惯量覆盖490052 P1/四边及无限径补，两真natural=raw帽、ηκ/两gauge全部在；真0..24原type-fixed全逆与消E15后的16..24 Schur均<64921.163。原一标量例外已排；不是25模非线性零。新核8a3b466f/run47864769759，nodal gap>.0000173959768195。024cca15再证原格全0..354零节点强制性>.08797911330，另2152元素亦>.06005806838，节点规模≤764672；真节点谱待。
 
 [R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)与[R572](results/R572-a-full-angular-physical-direction-changing-only-the-signed-phase.md)已2adc1b3e/0104721a转到上述**真正固定宽**同一点：全Fredholm，高逆limsup<1.615；完整线性DF=0、Dρ=0、Db=1方向及所有有限Sobolev提升。改紧支极aux/删gauge/有限真径metric列的满射系统须与旧冻结κ投影系统区分；无有效全有限逆或足容实际源的非线性像。
 
