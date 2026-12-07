@@ -1,0 +1,41 @@
+{
+  "source_script": "scripts/r940_move_registered_true_free_material_neighborhoods_of_the_nonreal_cap_together_over_the_complete_time_interval.py",
+  "source_git_blob": "760965b6b086be4f7c44d7f81d7a0a8e9787b467",
+  "dependency_blobs": {
+    "scripts/r940_price_real_material_routes_across_the_complete_continuous_donor_cap_with_integer_chord_costs_and_enclosed_surface_vertices.py": "dd750a2b35eb44b6e58ec7965e04906f3fdcf550",
+    "scripts/r940_place_many_actual_free_nonreal_cap_points_together_with_every_fixed_hard_rim_station_by_a_single_spatial_cone_problem.py": "851e90e57c21e7c5b8e264f18ee6abe342518190"
+  },
+  "coupled": [
+    638990,
+    "883e84c9b724a3bd36491ab1c2f142dd0d9ad897ad674c45ff1773ff8d544875"
+  ],
+  "transfer": [
+    3121923,
+    "fa98b97e55e6edbc9ea33d0dea19e0ba57cbff6595688d8db25eb5c96a70cd4d"
+  ],
+  "rim": [
+    7701790,
+    "7826dd5692e3697f37211eaa02e387ff56db28a3a010883c4fdf1fa63ef4277b"
+  ],
+  "phase_steps": [
+    0,
+    1,
+    4,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72,
+    80,
+    88,
+    96,
+    104,
+    112,
+    120,
+    128
+  ]
+}
