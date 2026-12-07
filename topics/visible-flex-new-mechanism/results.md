@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [冻结同一球面度量时，全局平均曲率方程、弱紧性和精确 $C^2$ 升级的不同条件](results/R940-one-global-mean-curvature-equation-characterizes-the-frozen-metric-sphere-carrier.md)
+- [真凹片的保护带法管转移及由切除体积严格检出的去标变化](results/R940-the-moving-panel-retains-its-normal-tube-at-smaller-radii-and-its-removed-volume-detects-unmarked-change.md)
 - [有位置误差的整闭面弦应力给物理二形变化速度的连续下界](results/R940-measured-edge-work-on-a-smooth-closed-reference-gives-a-continuum-lower-bound-for-the-spatial-second-derivative-of-an-isometric-velocity.md)。固定精确共同度量时，有限时刻的中点恒等把同一门延至不可微时间族；数值应力无需精确顶点平衡。
 
 - [整个当前均值共同度量残差的精确矩形 Jacobian 与伴随](results/R940-the-entire-current-mean-common-metric-residual-has-an-exact-rectangular-jacobian-and-adjoint-with-free-initial-metric.md)。初始度量自由；已在真实完整物理场验证。它是求解工具，不是已构成的闭族。
