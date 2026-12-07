@@ -1,0 +1,40 @@
+{
+  "schema": "q151-identical-reference-copy-and-publication-sources-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "82d64260e2c01f5f6043932df7b051c29a7a8f51",
+  "scope": "The completed round-101 rules publication receipt and exact blob transport report; full originals remain at the first published commit. Rules and native capture records are unchanged.",
+  "files": [
+    {
+      "path": "results/runs/47601112973/extension-50-rules-refresh/source_manifest_merge_4f20805d.json",
+      "bytes": 21989,
+      "git_blob": "b7f27e57e73529910eb6fd813c756e5b466968e8",
+      "sha256": "7f3645cd08f99ef4e28c30bacedf846b104bc3461c8601dd053c815fc88ba6a0",
+      "git_mode": "100644",
+      "record_type": "publication_merge_receipt",
+      "source_commit": "82d64260e2c01f5f6043932df7b051c29a7a8f51",
+      "completed_job_id": 146423319458,
+      "completed_utc": "2026-12-07T05:37:44Z",
+      "pointer": {
+        "bytes": 863,
+        "git_blob": "03e96f023ddc990b4a655bac36b6421b07db4c3f",
+        "sha256": "31a9b27785b9a7026d774aa18cb2bf5bfd2547977b597eacbf6295e09675ff75"
+      }
+    },
+    {
+      "path": "results/runs/47601112973/extension-50-rules-refresh/output/registered_blob_prefetch.json",
+      "bytes": 13090,
+      "git_blob": "9a4e2c8d99270c2399c3c06478821abb18e71d51",
+      "sha256": "167d429ab3c1ca58bcafe56f14d9fe7934b92ac2254133894ad90a3e4548f531",
+      "git_mode": "100644",
+      "record_type": "finished_transport_or_timing",
+      "source_commit": "82d64260e2c01f5f6043932df7b051c29a7a8f51",
+      "completed_job_id": 146423319458,
+      "completed_utc": "2026-12-07T05:37:44Z",
+      "pointer": {
+        "bytes": 707,
+        "git_blob": "6860d7bc7251413a87c1a5a70f1685d01a06413a",
+        "sha256": "23959bd80d639242fadc9f222f6ed3c41d24c2d8a3c8c70a7138f632b39eab95"
+      }
+    }
+  ]
+}
