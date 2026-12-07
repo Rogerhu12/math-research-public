@@ -166,3 +166,5 @@
 - [当前自由初形上的96步独立真材料修正与390个未训练材料](results/R940-independent-projected-material-corrections-reduce-the-true-log-strain-on-the-floating-initial-34355-sphere-at-new-held-materials.md)。真正分开物形与材料牵引，训练/留出峰31.49/22.41。
 - [整个34355解析球及小物变形上的所有连续两标收缩界](results/R940-the-complete-selected-34355-sphere-and-its-small-world-deformations-cannot-carry-the-required-two-mark-chord-contraction-even-with-all-material-labels-free.md)。25134真夹站全空间0余，1.5%全域小位移导内任何两标不足。
 - [真闭胶囊全时守面积、两极完整内距及厚度，材料和图像同末大幅](results/R940-a-smooth-closed-bending-capsule-preserves-area-and-its-complete-intrinsic-pole-distance-and-exceeds-both-visible-motion-thresholds-with-global-reach.md)。全时reach≥.98，δmat>3.31179、δE>1.00723；真Gram与Gauss分布仍变。
+
+- [A common area form in both capsule pole charts and the independent held-time failure of a full physical fit](results/R940-the-complete-capsule-has-a-common-material-area-form-in-both-pole-charts-and-free-physical-fitting-reveals-an-intermediate-thickness-failure.md)
