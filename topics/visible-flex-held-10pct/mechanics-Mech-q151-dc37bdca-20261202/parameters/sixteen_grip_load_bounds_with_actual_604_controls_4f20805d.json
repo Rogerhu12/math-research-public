@@ -1,0 +1,49 @@
+{
+  "stem": "sixteen_grip_load_bounds_with_actual_604_controls_4f20805d",
+  "base": {
+    "commit": "5a939021cd6c4c6e7e87852f369f68798180bff6",
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_599_controls_4f20805d.json",
+    "bytes": 31532,
+    "sha256": "ec4169ddc2390b860140834250b193981a4687e4a7d44fda1c0d0583c067580f"
+  },
+  "previous600": {
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_600_controls_4f20805d.json",
+    "commit": "ea8dda5830a33d19e72fc5479b14c08eae26be80",
+    "bytes": 5531,
+    "sha256": "c6c9cb5ecd7a0fbea14ed5b8af46e3c29e84c689a1287a59c21517c4dc9c4e21"
+  },
+  "previous": {
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.json",
+    "commit": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+    "bytes": 10484,
+    "sha256": "4016c839334f7775711b0e702191b4ec297a6853ccee69c40634ee1ccedf84f4"
+  },
+  "current": {
+    "path": "results/runs/47798504521/extension-1-read-H060-fixed-free-125-and-the-signed-115-120-125-window/output/actual_H060_fixed_free_125_after_the_measured_120.json",
+    "commit": "2534aeb693036c43d48190cd749a63d69dc2210a",
+    "bytes": 23782,
+    "sha256": "5f8207392883835aca7832180b3c164cf586e40243399244f07225ecf3963899"
+  },
+  "manifest": {
+    "path": "results/runs/47798504521/extension-1-read-H060-fixed-free-125-and-the-signed-115-120-125-window/run.json",
+    "commit": "ffd5d27ff5d5173fea8dc609b7d7a55904a5eb75",
+    "bytes": 2260,
+    "sha256": "a917f5dc6dd6c529d7aaf4d73ce24fb801ec60dd146979c2bcb7d3ef9f1a622c"
+  },
+  "readback_run_id": "47798504521",
+  "readback_source": "7ae81cfb9415217199066bfd471a82ff89e3dde7",
+  "reader_sha256": "bee209416d2f4718e3373f2e37c5efb053f96e44d28e7ba728047b907d1e3703",
+  "producer_sha256": "d46e96a166f7177e3b0bffffe17f4ec6fc4bfadea2e86d3c669d86e679fd87f9",
+  "producer_plan": "0305b898ac5223739b1edb00f4b0b7ea6e7bf4ac7ea2f41613bac43aaa9245aa",
+  "previous_control_sha256": "f7635bb79acc156bb4af93c801373fb8309c18c1982a3513db029bd71f05b315",
+  "physical_archive": {
+    "run_id": 47768057529,
+    "job_id": 146457800114,
+    "source_commit": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+    "archive_id": 16049265720,
+    "archive_name": "q151-extension-47768057529-1-contact-H060-fixed-free-one-125-degree-control-from-its-actual-120-field",
+    "archive_bytes": 136573727,
+    "archive_sha256": "05f518c6b34babecb8e0b1554a78d70306e07365713f795fc2f980e12daf4098"
+  },
+  "physical_model": "e06f47a5ead3c9c23dd7ffb2bee8abc5a63885ae44e4521177cfdc40d8154d1c"
+}

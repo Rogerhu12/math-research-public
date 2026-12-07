@@ -8,7 +8,7 @@
 
 ## 最近的实测和接续
 
-603个实受控制覆盖16种握持工况。0.6 mm固定指距、下极自由的110°、115°、120°均已受理；五项载荷的全表绝峰保持原值，当前单点125°用于核实反矩下降侧。按工况、角度及具体量查阅[正式603控制表](results/source_receipts/sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.json)、[16案工程表](notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md)和[当前数值缺口](notes/global_4f20805d/GAPS.md)。
+604个实受控制覆盖16种握持工况。0.6 mm固定指距、下极自由已受至125°，115°、120°、125°矩绝值先升后降；五项载荷的全表绝峰保持原值，该负矩窗口已闭合。按工况、角度及具体量查阅[正式604控制表](results/source_receipts/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json)、[16案工程表](notes/contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md)和[当前数值缺口](notes/global_4f20805d/GAPS.md)。
 
 各工况截止角、数值空间和待验收量按真实回件更新。[主报告](REPORT.md) · [当前缺口](notes/global_4f20805d/GAPS.md) · [复现入口](REPRODUCE.md)
 
@@ -199,3 +199,7 @@ R109双仓实际pull于09:48:13.957421／09:48:16.801976 UTC完成，根整读�
 ## 348：接收0.4 mm固定／同步返105°原方向与材料游标
 
 328于2026-12-07 18:18:03（Asia/Taipei）停止，官方归档16050431000已保留901156字节，SHA-256 `d0fe9ba8cb25219e46703ab5269c8ae6ddad3542a65ff7ea7f6dcdd78dee980c`；小文件发布未成功。348仅从此归档读原650方向的真实试步、实际材料块和已受场变化，并区别原九个试场与此次实方向；没有新积分、控制或门槛。脚本SHA-256 `07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6`，绑定参数SHA-256 `63b99fc744932e173145f73d0aeba3672f471baeb04ed0cf85b80ce392e8e712`。是否新增受理场及停因由原件确定。
+
+## 349：125°实场、604控制与2447完整独立源接收
+
+346原件23782字节、SHA-256 `5f8207392883835aca7832180b3c164cf586e40243399244f07225ecf3963899`；其原run.json已转入固定提交 `ffd5d27ff5d5173fea8dc609b7d7a55904a5eb75`，2260字节、SHA-256 `a917f5dc6dd6c529d7aaf4d73ce24fb801ec60dd146979c2bcb7d3ef9f1a622c`。349接收脚本逐字重放9343字节的604表，SHA-256 `f1344bd5481d78b5f11e750df8db3a9af61ee5d415b1cb9ecfa7520e71da7295`；五项全表峰不变，下极零矩并列计数25→26。125°后矩绝值已下降，未增130°。338原件27978字节、SHA-256 `40d3a239e5b4d7d3e69148ea756b7a899c5880a23ff884418d46657d5d573d69`，三源驻场及65个源／面／空间数值元组复核通过；外内两空间差仍保留未过。R110两仓实际pull时刻10:20:51.073892／10:20:55.527001 UTC，距上次1957.116471／1958.725025秒，三README对象未变。348仅重试纯读取发布，不新增物理计算。
