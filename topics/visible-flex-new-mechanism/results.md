@@ -38,3 +38,8 @@
 
 - [真实自由帽最坏弦对的切梯校准](results/R940-tangent-lipschitz-potentials-and-intrinsically-protected-balls-bound-the-true-complementary-cap-distance-across-the-nonreal-donor.md)。整自由帽内距≥6.557840621，对应末态弦≤5.157779236；全闭初面的另组内距≥4.923940055。
 - [原硬盘的均匀短角窗及全部相位长弦账](results/R940-a-uniform-native-minimizing-window-and-certified-cap-potentials-test-continuous-rim-materials-through-every-physical-phase.md)。角距≤.69557666450在整个初面中沿真盘最短；26,036个额外长角矩形已全相过门，383,052个长角矩形待查。
+- [两张严格保留整片解析 Enneper 盘的厚闭初球](results/R940-the-entire-analytic-Enneper-disk-and-two-real-path-barriers-belong-to-one-certified-thick-initial-sphere.md)。在 q=1.075 和 1.10 两个初形上，相对光顺后法管半径分别至少 .4299 和 .4449，直径分别小于 4.285080 和 4.426512。
+- [任意相位真弦与全正交群下的八标位移](results/R940-two-orthogonal-alignment-branches-and-an-exact-all-time-chord-formula-shorten-the-required-Enneper-motion.md)。两种初形到 τ=.60 的标记位移分别超过 1.305029914 和 1.366458601。
+- [用自由帽的边圈距离核验整个硬盘的路径约束](results/R940-the-full-hard-disk-length-test-reduces-exactly-to-its-rim-and-an-Enneper-circle-has-a-uniform-free-near-angle-window.md)。任意硬盘点对的长度条件严格归结为边圈点对。两个 Enneper 初形各有连续短角区可直接验证。
+- [加宽 Enneper 自由帽后的完整网格和斜向材料路径](results/R940-broadening-the-physical-Enneper-cap-removes-the-detected-oblique-material-shortcuts-over-a-macroscopic-motion.md)。初网包含完整闭体；加宽后在较短时间区间的有限标检查中，原观察到的捷径消失。
+- [两张较窄的自由帽及其斜向材料捷径](results/R940-two-smaller-free-Enneper-caps-have-complete-thick-initial-reference-spheres-and-explicit-oblique-material-shortcuts.md)。原初形的轴向检查通过，斜向指定材料路径限制了其末相位。
