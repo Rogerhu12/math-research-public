@@ -1,0 +1,93 @@
+name: Actual turning-circle characteristic feet
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/visible-larger-6b811939-characteristic-feet.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  feet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: 512, nr: 25, steps: 800, maps: 256}
+          - {n: 1024, nr: 31, steps: 1800, maps: 512}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/reverse_6b811939/r389_characteristic_flow.js
+          sparse-checkout-cone-mode: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/feet"
+          git fetch --no-tags --filter=blob:none --depth=1 origin 7912b5122d8de074821d049f553b447e5eeac5bc
+          set +e
+          git -c merge.stat=false pull --rebase origin main
+          rc=$?
+          set -e
+          git diff 7912b5122d8de074821d049f553b447e5eeac5bc HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/feet/rules.diff"
+          git rev-parse HEAD | tee "$RUNNER_TEMP/feet/actual-read-commit.txt"
+          test "$rc" = 0
+          test ! -s "$RUNNER_TEMP/feet/rules.diff"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47844979943
+          name: entire-fixed-metric-reverse-17
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/fixed-input/
+      - name: Verify the exact solved word and all source dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import os,hashlib,shutil
+          root=Path(os.environ["RUNNER_TEMP"])/"fixed-input"
+          source=root/"source"
+          expected={
+           "r389_receiver_core.js":"d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523",
+           "r389_receiver_cold.js":"79c99a08ac6851be6ad3e7fe369c0b19a26db990ab5537306483f8630f756dee",
+           "r389_inner_m_disk.js":"106ef8eaf9167d4173ec3ae31c107cdc6590d9c27ccf071db5f218411eae7842",
+           "r389_free_waist_metric.js":"d4aa33e42b44d6c0c5100a923a4c0a3a05c6eedf73569b8d72cdb98d6559cdad",
+           "r389_reverse_hooks.js":"29bf895b1e1d45fa63af3422acc30028e473761a5ab4317b6e6ab66f053eed6c",
+           "r389_fixed_metric_inverse.js":"92d7469b69a9e8169982182b1c979aa70ebe170fb4d7acb6afc8edaae2868e24"}
+          for p,h in expected.items():
+              assert hashlib.sha256((source/p).read_bytes()).hexdigest()==h,p
+          assert hashlib.sha256((root/"final.json").read_bytes()).hexdigest()=="71712caf924be207b717c1c22dac81557787b600648e60d99a96f6c89677e8b6"
+          flow=Path("topics/visible-flex-larger-amplitude/computations/reverse_6b811939/r389_characteristic_flow.js")
+          assert hashlib.sha256(flow.read_bytes()).hexdigest()=="8a64c1983da6035c15fea83ca8b99267a086a9b4b0bcb681bf76f41ab8e3e468"
+          shutil.copyfile(flow,source/flow.name)
+          shutil.copytree(source,Path(os.environ["RUNNER_TEMP"])/"feet/source",dirs_exist_ok=True)
+          shutil.copyfile(root/"final.json",Path(os.environ["RUNNER_TEMP"])/"feet/input.json")
+          PY
+      - name: Exact flow comparisons and full physical feet
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/feet/source"
+          node r389_characteristic_flow.js --check | tee "$RUNNER_TEMP/feet/check.jsonl"
+          node r389_characteristic_flow.js --j 17 --n ${{ matrix.n }} --nr ${{ matrix.nr }} --steps ${{ matrix.steps }} --mapN ${{ matrix.maps }} --start "$RUNNER_TEMP/feet/input.json" --out "$RUNNER_TEMP/feet/complete.json" | tee "$RUNNER_TEMP/feet/summary.jsonl"
+          sha256sum *.js "$RUNNER_TEMP/feet/"*.json* > "$RUNNER_TEMP/feet/identities.sha256"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-characteristic-feet-${{ matrix.n }}
+          path: ${{ runner.temp }}/feet/
+          if-no-files-found: error
