@@ -82,3 +82,5 @@
 - [Local velocity enrichment improves spherical tests and worsens the independent peak](results/R940-local-world-first-velocity-enrichment-improves-spherical-witnesses-but-increases-the-held-nonreal-cap-strain.md)
 - [Simultaneous vector rim balls for 24,335 free nonreal material points](results/R940-every-sampled-free-nonreal-material-point-admits-a-simultaneous-world-position-in-all-256-necessary-moving-rim-balls.md)
 - [The full numerical Hamiltonian flow and its late-time material stretch](results/R940-the-complete-nine-time-nonreal-hamiltonian-flow-preserves-area-and-develops-large-material-stretch-on-the-closed-surface.md)
+- [A closed non-tight torus with fixed material area, thick normal tube and macroscopic endpoint marks](results/R940-a-complete-area-registered-genus-one-motion-has-a-third-diameter-material-displacement-and-two-free-intrinsic-metric-components.md)
+- [Harmonic period registration, the reflection obstruction and a closed conformal movie with two marked points](results/R940-the-full-torus-harmonic-registration-and-a-conformal-closed-movie-with-two-material-marks-leave-one-scalar-density-to-match.md)
