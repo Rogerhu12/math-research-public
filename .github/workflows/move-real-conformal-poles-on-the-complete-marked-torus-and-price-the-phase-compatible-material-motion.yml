@@ -1,0 +1,77 @@
+name: Move real ambient poles on the complete torus and test the compatible nine-state material registration
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/move-real-conformal-poles-on-the-complete-marked-torus-and-price-the-phase-compatible-material-motion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 95
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_same_area_density_at_every_material_point_and_all_continuous_times_on_a_complete_visible_thick_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_equalize_the_physical_period_modulus_of_the_complete_rolling_tori_and_measure_the_remaining_density_in_harmonic_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_two_cylinder_period_equation_and_measure_the_entire_registered_metric_on_the_strictly_thick_visible_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_both_actual_flat_cylinder_dimensions_and_total_area_before_solving_the_period_by_changing_the_curved_spine.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_period_by_both_high_order_physical_dirichlet_trials_on_the_fixed_cylinder_and_area_constraint.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transform_the_whole_spatial_two_jet_the_principal_curvatures_and_both_real_rolling_balls_under_a_moving_ambient_Mobius_map.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_retained_nine_complete_harmonic_torus_charts_in_their_true_spatial_reflection_gauges.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_a_continuously_moving_spatial_inversion_pole_and_price_the_symmetry_compatible_zero_phase_on_the_whole_torus.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore both original periodic potentials and verify the old artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api /repos/${GITHUB_REPOSITORY}/actions/artifacts/16100769906/zip > prior.zip
+          echo '983b5de813e0220303d2882143b661425cff1157a3efa957c020beb6064542a1  prior.zip' | sha256sum -c
+          mkdir -p old
+          unzip -jo prior.zip 'actual-period-cylinder-torus-harmonic-world-fields-*.npz' independent-actual-period-cylinder-material-densities.json -d old
+      - name: Evaluate the complete nine real conformal images and their free two-mark witnesses
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          mkdir -p staged result
+          cp topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py staged/loops.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py staged/rolled.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_restore_the_same_area_density_at_every_material_point_and_all_continuous_times_on_a_complete_visible_thick_torus.py staged/area.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_equalize_the_physical_period_modulus_of_the_complete_rolling_tori_and_measure_the_remaining_density_in_harmonic_coordinates.py staged/harmonic.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_solve_the_two_cylinder_period_equation_and_measure_the_entire_registered_metric_on_the_strictly_thick_visible_torus.py staged/sleeves.py
+          test "$(git hash-object staged/loops.py)" = 8e4e3933c2efb9c5d069b0d85c1352d6c24e4eb7
+          test "$(git hash-object staged/rolled.py)" = f91a08631a8a045a9713d6ec22fda965c8a4560d
+          test "$(git hash-object staged/area.py)" = fac95711b76fe5e5019fda230399520fea6f26a8
+          test "$(git hash-object staged/harmonic.py)" = a1996b3a70a331b98f47f73a1d3414caead51712
+          test "$(git hash-object staged/sleeves.py)" = 9fce4259b4aeb4e05216cac8ae678ee5013f51e4
+          cp topics/visible-flex-new-mechanism/scripts/r940_match_both_actual_flat_cylinder_dimensions_and_total_area_before_solving_the_period_by_changing_the_curved_spine.py staged/fiber.py
+          test "$(git hash-object staged/fiber.py)" = 8d386fb741a483387c876a8eafcc68a35e9cb0fe
+          cp topics/visible-flex-new-mechanism/scripts/r940_enclose_the_period_by_both_high_order_physical_dirichlet_trials_on_the_fixed_cylinder_and_area_constraint.py staged/high_order.py
+          test "$(git hash-object staged/high_order.py)" = e9680bb07f9b9a45a1d8bfae528de218477e2e31
+          cp topics/visible-flex-new-mechanism/scripts/r940_transform_the_whole_spatial_two_jet_the_principal_curvatures_and_both_real_rolling_balls_under_a_moving_ambient_Mobius_map.py staged/mobius.py
+          test "$(git hash-object staged/mobius.py)" = 30f467b22107d95a2dc2bd8ddd4ca3be86812192
+          cp topics/visible-flex-new-mechanism/scripts/r940_restore_the_retained_nine_complete_harmonic_torus_charts_in_their_true_spatial_reflection_gauges.py staged/restore_charts.py
+          test "$(git hash-object staged/restore_charts.py)" = fbb0c708af1b805b30ae94d2ffb14b88ea6821ab
+          cp topics/visible-flex-new-mechanism/scripts/r940_optimize_a_continuously_moving_spatial_inversion_pole_and_price_the_symmetry_compatible_zero_phase_on_the_whole_torus.py staged/price.py
+          test "$(git hash-object staged/price.py)" = 960008c602f57125e08fd8380d09ba88aa260124
+          python staged/price.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: nine-physical-Mobius-images-of-the-marked-rolling-torus-and-their-real-material-registration
+          path: result/*
+          retention-days: 14
