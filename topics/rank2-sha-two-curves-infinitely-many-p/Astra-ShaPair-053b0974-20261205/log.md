@@ -255,3 +255,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Constructed one characteristic-zero test section by the fixed tame Hecke projection and Serre duality, and proved the original Mellin derivative equals its supersingular residue sum at every precision.
 - Proved integral compatibility of the individual lifted-pole residues and the true six-edge nonzero Hecke responses; root/global audited the complete argument, retaining the ordinary Frobenius term.
 - Both partial clone/pulls recovered with unchanged rules, including the private read at 04:29:39 UTC. Continue the original signed sum, the fixed-cusp reading and the shared small-prime logarithm input.
+
+
+### 2026-12-07 04:40:21 UTC — Concentration at the original fixed cusps
+- Moved the full-precision residue formula to a fixed cusp set on a common split ray, using only unit congruences at the actual CM poles.
+- Proved the exact first-digit coefficient, every cusp width and the algebraic Gaussian replacement of the Igusa period; root/global independently audited the complete proof.
+- Read the new average-depth preprint without using it as an unproved input, and attributed the existing small-base method. Continue the two actual signed sums and their common Gaussian Hecke responses.

@@ -419,3 +419,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R165 第四补充：固定meromorphic测试函数与原始首导的全深留数
 
 [完整证明](results/R165-fourth-supplement-the-fixed-meromorphic-test-and-the-original-supersingular-residues.md)。以固定primitive曲线上的good-Hecke投影和Serre对偶构造一个特征零h，证明原M′/b在所有p^a等于同一h对实际两theta族除差的supersingular留数总和。单点residue整且随a相容；不需残余multiplicity-one。原T₅方程另给除O(1)顶点的真实六边非零局部和，不能以其代原未输送h的全局带符号总和。
+
+
+### R165 第五补充：原始首导在固定尖点上的全深读取
+
+[完整证明](results/R165-fifth-supplement-concentration-at-the-fixed-cusps-for-the-original-marked-tangent.md)。在共同固定字段全split的研究素数上，将原固定h的留数总和移到固定尖点，所有精度的Δ分母仅在实际CM极点用单位同余比较。首位为未归一level-one迹的第p系数，逐尖点width和KS尺度完整，Igusa周期可在该精度以实际barπ的幂替换。系数及其index仍随p变化，未证明其无穷非零。
