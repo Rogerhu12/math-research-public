@@ -18,21 +18,9 @@ Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控�
 
 ## 已证接口与归先
 
-截至R159的逐项结论、来源和同步记录逐字保于[交接归档](notes/handoff-through-R159-20261207.md)，递归链接旧档；完整证明仍按[结果目录](results.md)查。归档不表示缺口闭合。
+截至R162的接口、原文核查与同步逐字保于[交接归档](notes/handoff-through-R162-20261207.md)，递归链接旧档；全部证明仍按[结果目录](results.md)查。归档不表示缺口闭合。
 
-R129/R137保两原曲、全部旧标和通常whole-primary，适用充分大split/inert p、全部深度。137原相容c_p非零足给primary有限，普通split反向亦已付；不需要unit。R149全部32固定伴值非零、R152原17/28归先；私957/R372 d8b96f8d的绝对乘积与固定支持已全文读，未付变量导数。R365保finite-primary前件；R367的一个Gaussian轴等于全Q上长度，不能翻倍。
-
-R153同一global Robert类与原angular/Kato比较保全部regulator/period因子。R154修正compact控制为单射、coker H²[S]，真实rank≥4反例及ThB支撑修复均已付。a091/R28原integral补篇（blob a60e20ff）已对两原曲所有大split证明AH类finite-primary时U阶1、infinite时≥3；只有其另BSV比较有子族限制，纯Robert计算不应加上限制。
-
-R155保完整旧norm、inverse CM twist、全部Mackey权及唯一global根，Hilbert90将原全h幂test下降单侧F0。Miller补篇用同一原P、P′和primitive local-log核写z_g=b_p(l₂P−l₁P′)。整指数补篇884cd9f3在finite-primary前件下付v_p(b_p)=L+v_p(jΓ)+t−1，首次非幂深度L+v_p(jΓ)+t；全长度、积分Bockstein与local log格均实付。无限primary时b_p=0，不套该有限式。
-
-R156将完整二维theta固定在E²上的有限整截面集，原H是(O,O)读取；121点与有向441² fibres给完整重现式。64 odd lifts与4 primary lifts的对称性不同，真实未倍乘P,T处有exact非零证书；未增加usual局部条件。R157付AH Θ=Kato θ^12的规范、实际非坐标同源、完整old norm；同一fixed g的原W指数6d(d−1)，可固定smoothing5用120。g²是全137²旧平移积，非恒不代指定norm非幂。
-
-R157交比3372d9df用原g、P,T给固定C非根单位，与R112完整Heisenberg测试独立；实际V的residue阶受connected ρ(Fr)−1限制，原−I ray上全深为幂。C、Z的四模式辅助q密度不能替代V。
-
-R158高代数权7f7c20ac付n=(p−1)p^{h−1}、l=2h+1时C_n=res W_h(g)^{−κp^h} mod p^{2h}，κ为明确unit；全kernel norm不添p，角色ρ_c^{n+1}ρ_e^{−n}及忠实下降完整。所得类在两个p处仍零，critical L非零不代指定精度。惰辅助补篇727ac8cc把同一g拉回Q有理G，其完整cofactor网格在两ε射线给ζ^{−b_p(l_{P′}+ε i_p l_P)}，一方向括号unit，全h读原b_p；单交比不代全mask。
-
-R159主稿328d3226对两d及所有大good split/inert p，原tame忠实分量R eχg_d(t)=p^ℓU，ℓ为真实class的R-length；R=Z_p或W(F_{p²})。单smoothing全elliptic-unit生成、Rubin finite Gras及实际idèle格完整付。原global p³非幂足给Sha[p∞]=0；split同一R8 local p⁴非幂亦足给whole-primary零。惰p不冒用local秩1，ℓ和class p-rank不可混同。补篇6ecf3e53证明同一原Euler系统最小非零mod p canonical导数support恰为class p-rank r，故≤2 iff whole-primary零；大M全order到p的universal cocycle/H90兼容已付。辅助素必须保完整ray导子/Frobenius，现有marked单值不替代它。
+R129/R137保两原曲、全旧标、split/inert研究p和全h的whole-primary；R149已付32固定伴值，未付变量导数。a091/R28原integral补篇对所有大ordinary split付AH U阶finite时1、infinite时≥3；BSV比较另有子族前件。R153保实际Robert比较，R154保自然单射和H²[S]余核，R155保原单轴全h幂test；其原全局派生类在两个p处integrally strict，局部幂关系本身不能区分usual有限。R155整指数、R158两ray/高权及R159忠实tame指数与两aux导数的全部前件见归档和原文件。R159的class length≠p-rank，≤2 aux canonical非零尚无无穷研究p供给。
 
 **R160共同固定源：** 在K′=Q(i,√30003)上的E137构造同一固定g_+，原两完整old源恰为g_+σg_+及g_+/σg_+。φ:E219→E137的Néron period比、dyadic/CRT重标、3/73/137各额外old Euler因子及其固定p-unit例外都逐项付。对所有大split p，全h用同一division grid、同一原权−L(a/b)/b组成Wcal；σ固定整个p-field，两个±分量精确给两实际原导类。因此某h Wcal非幂 iff至少一条usual primary有限。横向非幂尚未证明。
 
@@ -40,18 +28,20 @@ R159主稿328d3226对两d及所有大good split/inert p，原tame忠实分量R e
 
 **R162原mask的Gaussian平移：** W(Z)在各私有simple old-pole的valuation为p-unit，故任意有限不同非挠平移在函数域模p^h全独立。对固定p,h，以分歧Kummer覆盖和Faltings、再用L含μ_{p^{h+1}}从mod p提升，除有限Gaussian标外取值同时模p^h独立。O(n)格点的between-coset碰撞理想log norm为O(n²)；不把它当完整det分母。例外集依p,h、未控O；原usual条件不能仅靠两周期/partial fractions推广到所有平移。
 
+**R163两端与真Hecke方程：** 同Q primitive Q²字保两个角端点、中心U₀及固定origin rank-one投影；不同Q/ℓ完整primary字给integral群环分布和含全部endpoint partial masses的frame式。原log卷积在j_Q(p)≠0时满足X^p−X=j_Q(p)，给p维增广轨。负ray的原137、17-star端点计算留下18^{16}及一个固定Gaussian比的对数；Kummer惯性供给非零forcing。移位表质量−2e_i≠0，p维轨不保持原齐次Π空间，尚未给原moment非零。Root/global独审及raw整数checker均通过。
+
 ## 文献与当前推进
 
 Root已重读Bachmann作者12月6日五页原稿：[原PDF](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。旧Lean同提交归先；该短区间整矩阵的local 27/2与arch13不能直接套到原椭圆全mask。真实p扭点平移通常不下降到y/x的P¹，原完整点积尚无同样rank缺口。继续原共同g_+的全mask和原theta同度迹算子的实际复合，不停在等价判据。
 
 ## 规则与同步
 
-私库在02:21:20–02:23:10 UTC重新partial clone后actual pull至b850b9bf，根blob未变；公库02:42:56–02:43:33 UTC重新partial clone/actual pull至9ef67b97，两个README blob与本会H均逐项校准。随后executor再次offline，R162以同一own-subtree内容和expected-head非force Git提交保稿，恢复后继续native pull；公库每次结论前literal pull --rebase并核根/题面，最后读号见下。之前超时不记成功；非快进立刻rebase再推，不force。共享盘/重连时仅搬移本会缓存并校验，已推内容及V8保稿。02:18 UTC重读#84/#85/#86全评论，新增均已登记。
+公库2026-12-07 03:18:35 UTC–03:22:19 UTC在重连后partial clone/actual pull至958dbf00，根/题面及本会H逐项校准；私库2026-12-07 03:06:51 UTC–03:08:11 UTC actual partial clone/pull至36d4b17e，根blob未变。03:16:36 UTC API core限流后退避，R163改用原生Git提交和pull/rebase同步。每次结论前核README，非快进立即rebase再推。02:18 UTC已重读#84/#85/#86全评论。
 
-#85评论7469618728实际报R157交比/R155整指数/R158三项；旧字段漏掉的R156四lift/R157小smoothing已在7469694402补齐。7469785486报R158两ray、R159主稿及补篇；7469927025报R160/R161。持续逐结论commit/push/评论，只写本会目录。每次pull比较README、变则先读diff；两库至少每小时actual pull。token仅临时CLI，HANDOFF<10KB、单MD<100KB、log每条≤5行。
+#85评论7469618728实际报R157交比/R155整指数/R158三项；旧字段漏掉的R156四lift/R157小smoothing已在7469694402补齐。7469785486报R158两ray、R159主稿及补篇；7469927025报R160/R161，7470279007报R162。持续逐结论commit/push/评论，只写本会目录。每次pull比较README、变则先读diff；两库至少每小时actual pull。token仅临时CLI，HANDOFF<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 5f0eab4ce2538c3a5b18cefccc704e263fab63bf
-- private_read_commit: b850b9bff01de51803637b3b2e024dc73d6d51ed
+- public_read_commit: 29208d2dc294201b83c4a752da3e1a0ccf9d77b0
+- private_read_commit: 36d4b17ea99cebecfee4975e91a2075162d13be5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

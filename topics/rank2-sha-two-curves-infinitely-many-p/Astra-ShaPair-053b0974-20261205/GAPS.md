@@ -63,3 +63,8 @@ R161已付真实有限合同群、完整相位及原种子。所缺在每个变�
 ## H. A moving-centre rank statement must retain the identity value
 
 R162 proves actual full-mask Kummer independence, at every fixed p,h, for any finite family of distinct Gaussian non-torsion translates and all but finitely many Gaussian specializations. These exceptional sets depend on p,h and may contain the prescribed identity reading. Its O(n²) collision divisor bound is not a determinant denominator estimate. The needed high-nullity congruence for one common matrix still has to follow from the two usual conditions at the actual original mark.
+
+
+## I. The actual Hecke averages retain arithmetic identification as a gap
+
+R163 pays the complete Hecke frame relation and its nonzero 18^{16} forcing. Giving each translated omitted-end table the original usual-primary implication would discard its nonzero mass. The Artin–Schreier dimension lower bound and the inhomogeneous equation are proved, but no bounded-dimensional arithmetic space containing their whole orbit has been obtained.

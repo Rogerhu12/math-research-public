@@ -248,3 +248,7 @@ R161逐式构造同度Hamilton迹的有限合同表示，保全部相位和重�
 ### R162: the exact scope of moving Gaussian centres
 
 The actual W(Z) has private simple-divisor valuations, so every finite non-torsion translate family is independent modulo p^h in the function field; Faltings gives the same at all but finitely many Gaussian specializations, for fixed p,h. This proves that a proposed rank-defect argument must retain the original Z=O evaluation as an explicit hypothesis. A fixed de Rham period quotient or partial-fraction decomposition does not transmit that value to all centres. The O(n²) collision ideal only excludes support coincidences, and does not clear a determinant with repeated pole factors. Continue the actual old projection and its multiple-shell/local relations. See [R162](results/R162-gaussian-translates-of-the-original-two-curve-robert-product.md).
+
+### R163: retain the two endpoint masses
+
+The full-star equation (4) in [R163](results/R163-two-labelled-ends-and-the-hecke-equations-for-the-original-angular-products.md) includes both determinant-frame changes, multiplied by A_Q−D_Q(t_i)−D_Q(u_i). In the actual negative 137 ray its 17-neighbour old projections have masses −2e_i and yield j_Q(18^{16}). Only the original two-frame evaluation currently has the usual-primary interpretation. The p independent logarithmic-convolution functions do not remain in the proposed homogeneous Π space. Continue the centred translated packets or another arithmetic identification while retaining these actual masses.

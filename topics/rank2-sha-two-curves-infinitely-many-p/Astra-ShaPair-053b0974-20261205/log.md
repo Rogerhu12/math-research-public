@@ -172,3 +172,8 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved full p^h Kummer independence of finite Gaussian translates of the same W(Z), and simultaneous independent specializations outside a finite set for fixed p,h.
 - Paid ramified covers/Faltings and μ_{p^{h+1}}; isolated the O(n²) collision divisor from any whole determinant budget. Original identity value and infinite-study-prime goal remain open.
 - Actual public pull 02:42:56–02:43:33 to 9ef67b97 verified both README blobs and own H; executor then disconnected, so preserve this one result with a checked nonforce expected-head commit and continue research.
+
+### 2026-12-07 03:16 UTC — R163 true two-end Hecke equation
+- Proved the whole same-Q two-end, origin-projector and mixed-prime frame identities, with all endpoint masses and central phases.
+- Paid the Artin–Schreier orbit and fixed 18^{16} forcing on the negative original ray; translated terms still lack an individual usual-primary interpretation.
+- Root/global audited the proof and reran the raw quaternion verifier. Both repos actually pulled after reconnect; README blobs unchanged. A further executor reconnect required checked nonforce remote publication.
