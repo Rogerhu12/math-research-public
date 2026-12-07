@@ -10,13 +10,23 @@ permissions:
 jobs:
   polar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
           persist-credentials: false
-      - name: Read current rules and verify the published physical input
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - uses: actions/checkout@v4
+        with:
+          ref: c56f5fbf7d7df0f985d2273718c5ee987579eac3
+          path: frozen-input-generator
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: topics/visible-flex-exact-nearby/notes
+      - name: Read current rules and restore the published numerical input
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -28,7 +38,26 @@ jobs:
           test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           d="$RUNNER_TEMP/material47"
           mkdir -p "$d"
-          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$d"
+          source_path="frozen-input-generator/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-build-local-physical-cache.mjs"
+          node --max-old-space-size=5600 "$source_path" "$d" >"$d/input-build.log" &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          previous=$(date +%s)
+          while kill -0 "$pid" 2>/dev/null; do
+            now=$(date +%s)
+            if [ "$((now-previous))" -ge 2400 ]; then
+              git pull --rebase --no-stat origin main
+              date -u --iso-8601=ns
+              git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+              test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+              test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+              previous=$now
+            fi
+            sleep 30
+          done
+          wait "$pid"
+          trap - EXIT
+          tail -n 1 "$d/input-build.log"
           echo "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb  $d/physical-input.v8" | sha256sum -c -
       - uses: actions/upload-artifact@v4
         with:
