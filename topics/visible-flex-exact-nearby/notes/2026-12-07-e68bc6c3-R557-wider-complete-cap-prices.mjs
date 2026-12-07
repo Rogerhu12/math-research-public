@@ -12,13 +12,13 @@ export function widerRadialTail(c,lambda){
  }
  return best;
 }
-export function priceWiderCurrentCaps(whole,turns){
+export function priceWiderCurrentCaps(whole,turns,{Js}={}){
  // All selected spectral cuts already satisfy lambda*A_old >= 2.
  // Every additional collar is longer, so each lambda*B continuation is valid.
  for(const c of currentRadialParameters)for(const b of widerCollars.filter(x=>x.side===(c.side==='south'?0:1))){
   if(I(b.A)[0]<=I(c.A)[1])throw Error('new collar must contain original collar');
  }
- return priceSmallCurrentCaps(whole,turns,{radialTail:widerRadialTail});
+ return priceSmallCurrentCaps(whole,turns,{radialTail:widerRadialTail,...(Js?{Js}:{})});
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)){
  const read=f=>JSON.parse(readFileSync(new URL(f,import.meta.url),'utf8'));
