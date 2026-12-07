@@ -1,0 +1,49 @@
+# A thick smooth positively curved sphere can have a nonplanar simple closed geodesic, and a complete smooth cap with geodesic boundary can bend at fixed metric
+
+Two implications sometimes suggested by the upper positive cap fail as general theorems. A geodesic boundary and total Gaussian curvature $2\pi$ do not make that boundary planar. Even with a thick convex ambient sphere one of two complete smooth geodesic-boundary disks can have a continuous nonrigid fixed-metric bending. In the second assertion a relative shift in the identification of the two disks changes with time. This distinction matters for the project's *closed* common material metric.
+
+## A specific ellipsoid and its closed geodesic
+
+Take the oblate ellipsoid $E:x^2+y^2+z^2/a^2=1$ with $a=9/20$. Its diameter is 2 and the ordinary two-sided normal radius is $a^2=81/400>.2$. In fact write $A=\operatorname{diag}(1,1,a^{-2})$. For $p,q\in E$, $\Delta=q-p$ and $N_p=Ap/|Ap|$,
+$$
+ 2Ap\cdot\Delta=-\Delta\cdot A\Delta,\qquad |Ap|\ge1,\qquad
+ 2|N_p\cdot\Delta|\le |\Delta|^2/a^2.
+$$
+Thus the two tangent open balls of radius $a^2$ miss the whole surface. The meridional curvature at the equator is $1/a^2$, so the lower bound is sharp.
+
+Write $(x,y,z)=(\cos v\cos u,\cos v\sin u,a\sin v)$. For a unit-speed geodesic its conserved angular momentum is $c=\cos^2v\,u'$. For $0<c<1$ the latitude oscillates between $\pm v_c$, $\cos v_c=c$, and longitude advances strictly. Its advance over one full latitude oscillation is
+$$
+ D(c)=4\int_0^{\pi/2}
+ \frac{c\sqrt{a^2+(1-a^2)(1-c^2)\sin^2\theta}}
+      {1-(1-c^2)\sin^2\theta}\,d\theta .
+$$
+This follows from the unit-speed equation with $g_{vv}=\sin^2v+a^2\cos^2v$ and the change $\sin v=\sqrt{1-c^2}\sin\theta$. As $c\uparrow1$, $D(c)\to2\pi a<\pi$. As $c\downarrow0$, set $t=\arctan(c\tan\theta)$. The rational factor times $d\theta$ becomes $dt$ and the square root converges to one for $0<t<\pi/2$, bounded by one. Hence $D(c)\to2\pi$. Continuity provides $c$ with $D(c)=\pi$.
+
+The resulting space curve $\Gamma$ closes smoothly after two oscillations. Strictly increasing longitude makes it simple. It is invariant under rotation through $\pi$ about the vertical axis. Any plane containing it would be its unique containing plane (the curve is not a line) and would be invariant under this rotation. Such a plane is horizontal or is a vertical plane through the axis. The latitude oscillation excludes the former; increasing longitude through a full revolution excludes the latter. Both disks cut off by $\Gamma$ have positive curvature and each has curvature integral exactly $2\pi$ by Gauss–Bonnet.
+
+## Put a common positive rotational collar metric on that very same space curve
+
+Orient $\Gamma$ by arclength $s$ of period $L$, retain its ellipsoid position, oriented tangent plane and outward normal, and use a transverse unit material variable $v$. Take the positive shape operator to be $dN$, so $S=-N\cdot X_{ij}$ in a tangent frame. Along the geodesic let its longitudinal and mixed entries be $k(s)>0,m(s)$, and denote the old transverse entry by $n_0(s)$. They are periodic analytic data. Fix $K_*=\tfrac12\min_\Gamma K_E>0$. Prescribe on a small two-sided collar
+$$
+ g=dv^2+P(v)^2ds^2,\qquad P(v)=\cos(\sqrt{K_*}v).
+$$
+For the frame $e_1=\partial_v,\ e_2=P^{-1}\partial_s$, write the components of $S$ as $(n,m,k)$. Solve $n=(K_*+m^2)/k$ and the two Codazzi equations
+$$
+ m_v=n_s/P-2(P'/P)m,\qquad
+ k_v=m_s/P+(P'/P)(n-k).
+$$
+The coefficient $k$ on the initial whole rim is strictly positive. Analytic Cauchy–Kowalevski therefore gives a unique periodic solution on a uniform positive width, by compactness and local uniqueness. The moving-frame connection and position equation are flat by Gauss–Codazzi. Along $v=0$ they coincide with the original ellipsoid frame and position equations, because $P'(0)=0$ and the longitudinal and mixed entries were preserved. Their Euclidean holonomy around this generator is the identity; the whole collar develops to a single-valued immersion on the actual annulus. It contains the original nonplanar geodesic with the same normal. On this curve $n=(K_*+m^2)/k<n_0$, so the entire new shape operator is positive and at most the old one as a quadratic form. Its eigenvalues there are at most $1/a^2$.
+
+This collar can be retained inside a smooth strongly convex closed sphere without losing the thick window. The old and new Gauss maps agree on $\Gamma$, whose normal image $\Lambda$ is a regular simple curve because the Gauss map of the ellipsoid is a diffeomorphism. The new map is a local diffeomorphism near the compact curve. Its restriction to a sufficiently narrow band is injective (otherwise colliding pairs converge to the same point of the injective core curve and contradict a local inverse). On a normal band about $\Lambda$ let $h_1$ be the support function in these local Gauss coordinates. Thus $X=h_1 N+\nabla h_1$ and $Q_1=\nabla^2h_1+h_1 I=S^{-1}$. For the global ellipsoid support $h_0$, $Q_0\ge.2025 I$. The new $Q_1$ obeys the same bound on $\Lambda$, hence $Q_1>.202 I$ on a smaller neighborhood. Positions and normals agree on $\Lambda$, giving $h_1-h_0=O(d^2)$ and $\nabla(h_1-h_0)=O(d)$ for signed spherical distance $d$ to the smooth curve.
+
+Choose a smooth cutoff $\chi$ equal to one on $|d|\le d_0$ and zero on $|d|\ge d_1$. One may make $d_1$ small and $|d\chi'|+|d^2\chi''|$ arbitrarily small, by using a fixed smooth step in $\log(|d|/d_0)/\log(d_1/d_0)$ and then making the ratio $d_1/d_0$ large. For $h=h_0+\chi(h_1-h_0)$ the curvature-radius matrix is the convex combination of $Q_0,Q_1$ plus the symmetric derivative cross terms. Their norms tend to zero by the two vanishing orders just proved and boundedness of the Hessian of signed distance in the normal band. Choose $Q>.2005 I$ everywhere and $\|h-h_0\|_\infty<.0004$. The map $hN+\nabla h$ is the boundary of a smooth strictly convex body. Indeed a smooth function with positive $Q$ is a support function: its one-homogeneous extension is convex by its tangential Hessian, and its derivative gives the supporting point. This applies also to $h-.2005$, so the body is a Minkowski sum with the radius-.2005 ball. Both signs of tangent balls are valid, and its diameter is at most $2+.0008$. A smaller true two-sided constant-$K_*$ collar remains intact next to $\Gamma$.
+
+## Two complete retained caps and a genuine smooth one-parameter motion
+
+Cut this sphere along $\Gamma$ into $D_+,D_-$. Glue their same two intrinsic metrics by identifying arclength $s$ on one boundary with $s+t$ on the other. Both collars have the exact metric just constructed and it is even in $v$ and independent of $s$. Every glued sphere thus has a smooth strictly positive metric. These form a smooth one-parameter family of metrics on a fixed differentiable sphere by a smooth identification of the varying gluings: in one collar extend the boundary translation using $s\mapsto s+t\zeta(v)$, with $\zeta=1$ by the seam and $\zeta=0$ before leaving the collar. Each canonical inclusion of the material disks into its own glued sphere still preserves its full original metric.
+
+The positive-curvature Weyl embedding theorem realizes the glued spheres as smooth convex surfaces. Normalizations can be chosen continuously in the $C^2$ topology for small $t$. The exact smooth dependence statement is Zhongshan An and Lan-Hsuan Huang, *Existence of static vacuum extensions with prescribed Bartnik boundary data*, Lemma 5.2. Apply it to the uniform positive curvature lower bound on the compact sphere and the smooth family above; choose the ambient frame at zero to be the constructed one. The strict global normal-radius/diameter inequality persists for small $t$: convexity, the strict lower bound for the principal radii and diameter persist under $C^2$ closeness, and the global support-function inner-parallel argument again gives the normal radius. [An–Huang, Lemma 5.2](https://par.nsf.gov/servlets/purl/10335658) · [Miao–Shi–Tam, Appendix, Lemma 5.1](https://arxiv.org/pdf/0906.5451).
+
+Suppose both cap embeddings at a value of $t$ were individually rigid relative to their own initial *material* embeddings. Their two Euclidean motions would then differ by one symmetry of the original space curve $\Gamma$ acting as the arclength translation $s\mapsto s+t$ (up to reversing the fixed orientation convention). Only finitely many such shifts occur. In fact the ambient stabilizer of a compact curve is compact after centering at its arclength centroid. The arclength shifts it induces form a closed subgroup of the circle. If this subgroup were infinite, it would be the full circle. Since $\Gamma$ is nonplanar, each isometry inducing a given parametrized shift is unique (four affinely independent points determine it). Thus the shift group would act faithfully by a continuous circle of Euclidean rotations about one axis. Its one-dimensional orbit would be a plane circle, contradicting the construction. For every sufficiently small nonzero shift outside that finite group, at least one of the two complete disk embeddings is nonrigid. Along a sequence $t\to0$ the same choice of disk works on a subsequence. Its continuous motion on the small interval is therefore a nontrivial exact isometric bending of a smooth complete positive disk, including its closed geodesic rim. The rim remains nonplanar for small time by continuity of the affine volume of four noncoplanar original marks.
+
+This closes neither the strong stadium positive cap nor the research problem. Here the *weld* between the two boundary material labels changes with $t$. A family on the closed surface with one fixed global material metric must realize that relative motion physically in a further connecting region, or supply a different fixed identification. Convex rigidity prevents interpreting the varying positive sphere metric as a nonrigid closed fixed-metric family.
