@@ -18,10 +18,10 @@ def normalized(a,t):
     return T([a[i]*power_ball(t,i) for i in range(D+1)])
 def scaled_euler(t,qbar,qt,a,b,c,d):
     r=qbar.sqrt().inv();r3=r*r*r;r5=r3*r*r;r7=r5*r*r
-    U0=power_ball(t,3)*a.a*qt*qt*r5+power_ball(t,4)*b.a*qt*r3+power_ball(t,5)*c.a*r+power_ball(t,6)*d.a/r
-    U1=power_ball(t,2)*a.b*qt*qt*r5+power_ball(t,3)*b.b*qt*r3+power_ball(t,4)*c.b*r+power_ball(t,5)*d.b/r
-    U2=-2.5*a.v*qt*qt*r7-1.5*t*b.v*qt*r5-.5*t*t*c.v*r3+.5*t*t*t*d.v*r
-    U3=2*a.v*qt*r5+t*b.v*r3
+    U0=a.a*qt*qt*r5*power_ball(t,3)+b.a*qt*r3*power_ball(t,4)+c.a*r*power_ball(t,5)+d.a/r*power_ball(t,6)
+    U1=a.b*qt*qt*r5*power_ball(t,2)+b.b*qt*r3*power_ball(t,3)+c.b*r*power_ball(t,4)+d.b/r*power_ball(t,5)
+    U2=-2.5*a.v*qt*qt*r7-1.5*b.v*qt*r5*t-.5*c.v*r3*t*t+.5*d.v*r*t*t*t
+    U3=2*a.v*qt*r5+b.v*r3*t
     return U0[0]-U1[1]+2*U2[2]-6*U3[3]
 def execute(directory,turns,means,spec,angles,cells,power,amplitude,upper_power):
     paths=[directory/'meta.json',directory/'jets.bin']
