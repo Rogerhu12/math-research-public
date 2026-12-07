@@ -63,7 +63,7 @@ def physical_fields(V,w,u,k,ex,whole=False):
 
     return W,S,M,C,H,g,Ha,ga,L,wv,speed,Q
 
-def cuts(Z,caps,side,n):
+def cuts(Z,caps,side,n,observer=None):
     eps=1-2*side
     root=bp(caps[0]['root'])+Ball(0.,caps[0]['rootShift']+1e-14)
     tables=root_table(n)
@@ -79,9 +79,9 @@ def cuts(Z,caps,side,n):
         if i not in cache:
             v,p,h,acc=Z.data(i);mat=[v,p,*acc,Z.ca,Z.cb]
             ms=[]
-            for j in range(4):
+            for j in range(5 if observer else 4):
                 ms.append(angular_matrix(mat,j,grid,tables,n,ang))
-                if j<3:mat=[diff(z,j%2==1) for z in mat]
+                if j<(4 if observer else 3):mat=[diff(z,j%2==1) for z in mat]
             cache[i]=ms
         h=Ball(Z.times[i+1])-Ball(Z.times[i]);tau=J(lr,1.);dt=tau-Z.times[i];x=dt/h
         le=Ball(6.)-Ball(5.05)
@@ -102,10 +102,17 @@ def cuts(Z,caps,side,n):
         ww=bp(r['w'])*(1+Ball(0.,r['dlogW']*(1+1e-8)))
         u=J(val('u','deltaU',0),val('u','deltaU',1));k=J(val('k','deltaK',0),val('k','deltaK',1))
         w=J(ww,ww*u.a[0])
+        if observer:
+            u=J(*[val('u','deltaU',i) for i in range(3)])
+            k=J(*[val('k','deltaK',i) for i in range(3)])
+            w=J(ww,ww*u.a[0],ww*(u.a[0]*u.a[0]+u.a[1])/2)
         left,right=low(tau),hi(tau)
         for i in np.flatnonzero((Z.times[1:]>=left)&(Z.times[:-1]<=right)):
             lr=Ball.endpoints(max(left,Z.times[i]),min(right,Z.times[i+1])); rows+=1
             V=fields(i,lr)
+            if observer:
+                observer(V,w,u,k,ex,side,t)
+                continue
             W,S,M,C,H,g,Ha,ga,L,wv,speed,Q=physical_fields(V,w,u,k,ex)
             for name,b in [('H',H.a[0]),('g',g.a[0]),('Ht',H.a[1]+speed.a[0]*Ha.a[0]),
                            ('gt',g.a[1]+speed.a[0]*ga.a[0]),('Htheta',Ha.a[0]),
