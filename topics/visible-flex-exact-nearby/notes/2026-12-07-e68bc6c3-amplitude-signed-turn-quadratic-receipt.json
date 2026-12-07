@@ -1,0 +1,301 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "inputsSHA256": {
+    "turns": "80a362f60d0069d0a4dc6d0084fc05e34678f105c3a9592685dd7c28e6ce64dc",
+    "means": "4621f3b4d1330b78812ed21acb1056782c5ef052b1866f17751bb43fb18b9bc0"
+  },
+  "analyticMetricTimeRadius": 0.0004,
+  "analyticMaterialStrip": 0.008,
+  "complexBoundsRoundedOut": [
+    {
+      "mass": 58.755355,
+      "deltaYFlux": 0.11716332,
+      "materialPhaseMove": 0.001629312,
+      "sourceUpper": 117.49309,
+      "displacement": 0.002493695,
+      "dJ": 0.0393316,
+      "phi1": 2.421564,
+      "phi2": 13.685071,
+      "secondDensity": 0.129371,
+      "qmin": 0.4857114,
+      "Wmin": 0.5997366,
+      "Cmin": 0.5087063,
+      "curvatureTraceLower": 0.7004036,
+      "wmin": 1.001953,
+      "wmax": 1.001989,
+      "Wmax": 4.45609,
+      "Y0": [
+        4.5002988,
+        4.50029917
+      ],
+      "kappa0": [
+        20.53739403,
+        20.53739405
+      ],
+      "k3": 451.644
+    },
+    {
+      "mass": 45.915189,
+      "deltaYFlux": 0.03744081,
+      "materialPhaseMove": 0.000648035,
+      "sourceUpper": 106.11586,
+      "displacement": 0.000801536,
+      "dJ": 0.00180734,
+      "phi1": 1.304705,
+      "phi2": 1.965172,
+      "secondDensity": 0.003934,
+      "qmin": 0.6566053,
+      "Wmin": 0.6056652,
+      "Cmin": 0.3592323,
+      "curvatureTraceLower": 0.8065341,
+      "wmin": 1.5925443,
+      "wmax": 1.5930408,
+      "Wmax": 4.45017,
+      "Y0": [
+        1.6397735,
+        1.63977364
+      ],
+      "kappa0": [
+        2.27351126,
+        2.27351127
+      ],
+      "k3": 95.71927
+    }
+  ],
+  "order": 12,
+  "angularCells": 1024,
+  "curvatureNormalTaylor": [
+    {
+      "taylor": [
+        [
+          1.7831962179302352,
+          7.875515633601589
+        ],
+        [
+          -38.577285998324264,
+          23.030978998997035
+        ],
+        [
+          -618.3959088356504,
+          544.4467994431525
+        ],
+        [
+          -9116.358296332235,
+          9558.572320062887
+        ],
+        [
+          -141894.24852776632,
+          132631.02678852552
+        ],
+        [
+          -2327213.7671013875,
+          1567786.3587855892
+        ],
+        [
+          -37471173.73814814,
+          17716214.917887416
+        ],
+        [
+          -516972300.64627063,
+          255899994.82851252
+        ],
+        [
+          -5630563606.484968,
+          4691202860.497747
+        ],
+        [
+          -13602017180.805544,
+          162889927806.24615
+        ],
+        [
+          304652312518.5888,
+          4225274849413.065
+        ],
+        [
+          -3112715053989.6177,
+          88789855364748.52
+        ],
+        [
+          -526943654713703.6,
+          1526021421155338.2
+        ]
+      ],
+      "firstAngularDerivativeOfV1": 541.7828893975174
+    },
+    {
+      "taylor": [
+        [
+          58.266692467788,
+          63.1226576147913
+        ],
+        [
+          2396.4983857714183,
+          2709.9407480532354
+        ],
+        [
+          77313.97178745472,
+          91371.80052555497
+        ],
+        [
+          2187852.2855057553,
+          2711184.4603081876
+        ],
+        [
+          47853383.418942116,
+          87563154.93626451
+        ],
+        [
+          -2035469050.731883,
+          5410935774.031424
+        ],
+        [
+          -653224103129.0603,
+          736696059706.045
+        ],
+        [
+          -85005886671825.22,
+          87036837045857.95
+        ],
+        [
+          -7653106520339744,
+          7702548757339143
+        ],
+        [
+          -545304484901470600,
+          546498744977053200
+        ],
+        [
+          -32894270686217535000,
+          32922781182207870000
+        ],
+        [
+          -1.750583528804541e+21,
+          1.7512578360464617e+21
+        ],
+        [
+          -8.457025672632776e+22,
+          8.458608911181225e+22
+        ]
+      ],
+      "firstAngularDerivativeOfV1": 485.1922606153691
+    }
+  ],
+  "finiteWindowPrices": [
+    [
+      {
+        "curvatureNormalWindow": 0.000005,
+        "bothMaterialSides": true,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 618.44371,
+        "curvatureCauchyTail": 0.00001,
+        "lockedQuadraticUpper": 4357.72318,
+        "warpFactor": 3.0725346,
+        "warpSpatialRemainder": 2457.53356,
+        "lockedIndoorWindowLower": 0.00000377655498
+      },
+      {
+        "curvatureNormalWindow": 0.00001,
+        "bothMaterialSides": true,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 618.49152,
+        "curvatureCauchyTail": 0.00001,
+        "lockedQuadraticUpper": 11783.47791,
+        "warpFactor": 3.0725346,
+        "warpSpatialRemainder": 9883.14141,
+        "lockedIndoorWindowLower": 0.00000755310997
+      },
+      {
+        "curvatureNormalWindow": 0.00002,
+        "bothMaterialSides": true,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 618.59065,
+        "curvatureCauchyTail": 0.00351,
+        "lockedQuadraticUpper": 42080.47995,
+        "warpFactor": 3.0725346,
+        "warpSpatialRemainder": 40179.83886,
+        "lockedIndoorWindowLower": 0.00001510621994
+      },
+      {
+        "curvatureNormalWindow": 0.00004,
+        "bothMaterialSides": true,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 626.14527,
+        "curvatureCauchyTail": 7.36679,
+        "lockedQuadraticUpper": 170402.93079,
+        "warpFactor": 3.0725346,
+        "warpSpatialRemainder": 168479.07784,
+        "lockedIndoorWindowLower": 0.00003021243988
+      },
+      {
+        "curvatureNormalWindow": 0.00006,
+        "bothMaterialSides": true,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 1273.22835,
+        "curvatureCauchyTail": 654.25841,
+        "lockedQuadraticUpper": 407585.68898,
+        "warpFactor": 3.0725346,
+        "warpSpatialRemainder": 403673.65095,
+        "lockedIndoorWindowLower": 0.00004531865981
+      }
+    ],
+    [
+      {
+        "curvatureNormalWindow": 0.000005,
+        "bothMaterialSides": true,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 91385.35866,
+        "curvatureCauchyTail": 0.00002,
+        "lockedQuadraticUpper": 128148.35209,
+        "warpFactor": 1.4022445,
+        "warpSpatialRemainder": 3.73856,
+        "lockedIndoorWindowLower": 0.0000045947731
+      },
+      {
+        "curvatureNormalWindow": 0.00001,
+        "bothMaterialSides": true,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 91398.95624,
+        "curvatureCauchyTail": 0.03511,
+        "lockedQuadraticUpper": 128175.64254,
+        "warpFactor": 1.4022445,
+        "warpSpatialRemainder": 11.96187,
+        "lockedIndoorWindowLower": 0.00000918954621
+      },
+      {
+        "curvatureNormalWindow": 0.00002,
+        "bothMaterialSides": false,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 91499.75864,
+        "curvatureCauchyTail": 73.69936,
+        "lockedQuadraticUpper": 128346.95075,
+        "warpFactor": 1.4022445,
+        "warpSpatialRemainder": 41.92047,
+        "lockedIndoorWindowLower": 0.00001837909243
+      },
+      {
+        "curvatureNormalWindow": 0.00004,
+        "bothMaterialSides": false,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 250434.53313,
+        "curvatureCauchyTail": 158954.14478,
+        "lockedQuadraticUpper": 351326.92313,
+        "warpFactor": 1.4022445,
+        "warpSpatialRemainder": 156.48465,
+        "lockedIndoorWindowLower": 0.00003675818486
+      },
+      {
+        "curvatureNormalWindow": 0.00006,
+        "bothMaterialSides": false,
+        "negativeMaterialSide": true,
+        "curvatureQuadraticUpper": 14612020.79768,
+        "curvatureCauchyTail": 14520486.00968,
+        "lockedQuadraticUpper": 20489970.76793,
+        "warpFactor": 1.4022445,
+        "warpSpatialRemainder": 345.43907,
+        "lockedIndoorWindowLower": 0.00005513727728
+      }
+    ]
+  ],
+  "metricInputGitBlob": "b844742506799542ecd964a445608022326d098d"
+}
