@@ -164,12 +164,12 @@
   ],
   "box_radius": 1e-8,
   "contraction_norm": 3.89338414841234e-8,
-  "full_curvature": {
+  "auxiliary_periodic_curvature": {
     "cells": 3008,
     "minimum": 0.9282143313567344,
     "maximum": 1.0463232186522302,
     "derivativeMaximum": 0.8708988666343213,
-    "curvature_outside_the_strong_arc": 1
+    "auxiliary_curvature_outside_the_strong_arc": 1
   },
   "all_stated_gates_passed": true,
   "continuous_shoulder_PDE_not_numerically_solved": true,
