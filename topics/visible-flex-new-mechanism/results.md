@@ -289,3 +289,13 @@
 - [弯脊半径全窗的严格厚度以及两套独立高阶调和试场](results/R940-all-spine-radii-in-the-marked-period-search-have-a-global-reach-margin-and-the-independent-Dirichlet-fields-narrow-the-period-brackets.md)。
 
 - [Complete two-disk adjoint pressure, a sufficient zero-defect stationarity condition, and four accepted finite physical shape steps](results/R940-two-global-adjoint-potentials-give-the-full-physical-shape-pressure-and-a-zero-defect-stationarity-criterion.md)
+
+- [第二区隔盘的55个内部滚动球](results/R940-fifty-five-interior-balls-cover-a-second-entire-path-separator-past-the-interior-phase-maximum-of-the-saddle-motion.md)。把材料点对的全部初始路径下界定到3.666，超过真实中间相弦长峰值3.665758。
+
+- [修正宽窄接头的完整双号球](results/R940-the-shorter-wide-saddle-and-its-narrow-material-throat-pass-every-ordered-cross-ball-test-against-the-entire-fixed-receiver.md)。剩余15组跨件检查全部通过。
+
+- [全星形曲面的线性双侧半径窗](results/R940-a-linear-bound-on-the-reciprocal-radial-function-controls-both-global-normal-balls-of-an-entire-star-shaped-surface.md)。给倒半径及其球面Hessian的双号充分窗和更宽的局部矩阵充分窗。
+
+- [整个移动无界图的共同核](results/R940-a-fixed-491-thousandths-ball-sees-the-entire-unbounded-mounted-saddle-epigraph-at-every-phase.md)。以4824个纯整数区间证固定半径.491球在每个相位都能看见整个上图。
+
+- [原生鞍片上的固有曲率坐标](results/R940-two-independent-intrinsic-curvature-invariants-fix-the-continuous-identity-registration-of-the-moving-saddle.md)。以有理内点验证两个固有量独立，使连续的精确等距身份分支固定真实材料开带。
