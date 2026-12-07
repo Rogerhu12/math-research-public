@@ -1,4 +1,4 @@
-import {I,U,Z,add,sub,mul,div,sqrt,exp,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+import {I,U,Z,add,sub,mul,div,sqrt,exp,log,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 const A=(...v)=>v.map(I).reduce(add),P=(...v)=>v.map(I).reduce(mul),D=(a,b)=>div(I(a),I(b)),S=x=>sqrt(I(x)),up=x=>toFloat(I(x))[1];
 const lt=(a,b)=>{if(I(a)[1]>=I(b)[0])throw Error('enclosure: '+up(a)+' vs '+up(b));};
 const w='1.724',u='.40',xi='2.483e-7',sh='.00342',sw=P(sh,sh),n=['3.266e-10',P(w,'8.844e-9'),P(w,'1.40e-9'),A(P(w,w,'1.37955e-6'),P(u,w,'8.844e-9')),A(P(w,w,'3.42514e-7'),P(u,w,'1.40e-9')),A(P(w,w,'7.3185e-8'),P(u,w,'8.844e-9'))];
@@ -28,5 +28,23 @@ lt(HS,1599);lt(HN,4636);
 const d=I('1e-9'),mass=A(P(150,'1e17'),D(P(4,2,2,'2.1e18',S(S(d))),S(S(2))));
 const rho='.00231',ap='.62',constW=D(P(2,'3.2',mass),S(P(sub(U,exp(P(-2,rho,ap))),sub(U,exp(P(-2,rho))))));
 lt(D('.630','1.015669'),'.622');lt(ap,D('.630','1.015669'));lt(rho,P('.00235',dp));lt(constW,'3e22');
+
+// Two primitives on each physical source graph, including the resulting mean.
+const physicalEll=I('.775490'),weightedEll=I('.779929'),physicalCombo=I('5.896817');
+const hUpper=I('1.010295'),hLower=I('.989718'),band=I('.010'),center=I('.981'),half=I('.257');
+lt(sub(center,half),D(1,P(dmax,hUpper)));
+lt(D(1,P(dmin,hLower)),A(center,half));
+const scaled=D(A('2.168',center),half);
+// Maximum over a circle of the Green function of C minus [-1,1] is asinh(scaled).
+const bSlope=D(P(half,log(A(scaled,S(A(1,P(scaled,scaled)))))),band);
+const bmax=D(1,P(dmin,hLower));
+const rx=P(3,D(A(P(hUpper,bSlope),P('4.31',bmax)),hLower));
+lt(rx,270);
+const den=P(dmax,S(dmax)),C2=P(den,A(physicalCombo,P(weightedEll,rx)));
+const freeCost=P(coef,S(dmax)),firstCost=P(coef,A(S(dmax),P(D(ZD,3),S(dmax),weightedEll)));
+const secondCost=P(D(coef,3),A(P(den,physicalEll),P(D(ZD,3),C2)));
+export const primitivePrice=j=>minCost(firstCost,A(freeCost,D(secondCost,j)));
+function minCost(a,b){return a[1]<b[1]?a:b;}
+
 export const weightedMass=[I(1599),I(4636)];
 if(process.argv.includes('--receipt'))console.log(JSON.stringify({dF:up(dF),fullGain:[[6.646966,2.180194],[6.088851,1.923981]],graph:graphTable.map(([j,c])=>[j,up(c)]),mass:[up(HS),up(HN)],outer:up(constW)}));
