@@ -543,3 +543,7 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R181 补充：同一共同 Euler 图在每个研究 p 的唯一整障碍
 
 [完整证明](results/R181-supplement-one-obstruction-at-each-prime-for-the-common-primitive-euler-problem.md)。对共同primitive与所有ordinary shifts的真实全系数候选，先在标循环子群的 Γ₀(t) 层用 degree t+1 trace 逐个排 t≠p，未除t±1或level-raising因子；在自身p用两个真正高权Hecke背景及SS pole pd+1>2排额外primitive方向。高精度先扩大极除子再逐位归纳，避开假设D已属原S_X的循环。共同S_X下每p唯一余核坐标为(w₀−α_pw_p)·Λ modp^{b_p}。若这些p原M′全零，存在同一个有理校准在全部p整且所有joint Euler指数严格零；充分大截断及height仍未控。
+
+### R181 第二补篇：同一有理 primitive 整格中的两原仿射类
+
+[完整证明](results/R181-second-supplement-both-original-marked-affine-classes-in-the-same-rational-primitive-euler-lattice.md)。对R175第二whole algebraic family逐weight严格乘−b₀/(d₀δ^m)，两行pure值同为有理；Galois/diamond字符均χ137。所有共轭取同一趋零weight列，保primitive→ordinary误差除T仍零、两个branch weight0全曲相等、Ω只消一次，得两个固定测试分别读原M′137、M′219。两完整CM charges下降到同一几何齐次格，尖点定标同i_p·136，χ73(p)可为−1。它们仍是两个不同仿射类，未证不同零。

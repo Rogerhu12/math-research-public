@@ -417,3 +417,8 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved complete joint finite-ring rigidity with degree t+1 cyclic-subgroup traces, two actual p-backgrounds, and the original low supersingular pole bound; high-depth induction first enlarges the polar divisor to avoid assuming the desired lift.
 - Identified the single local cyclic quotient for one shared S_X and proved simultaneous semilocal integrality of the exact joint zero target under the original vanishing, with no uniform cutoff or height claim.
 - Native public clone/pull recovered with fixed rules; private pull again timed out. Trigger the existing authorized read-only source-sync workflow while continuing native retries and the mathematical work.
+
+### 2026-12-07 08:06:09 UTC — Both original marked affine classes in the same rational primitive lattice
+- Normalized the entire second algebraic family by −b₀/(d₀δ^m), proved both fixed readings have the same χ137 descent through the actual ordinary limit, and retained all conjugate CM and fixed cusp polar data.
+- Identified the two original values in the same homogeneous quotient with factor i_p·136, without requiring χ73(p)=1 or identifying the two affine classes.
+- Merged the independently updated global gap ledger, including f4's exact free-cusp quotient and the common finite-prime obstruction; continue the unresolved original horizontal nonvanishing.

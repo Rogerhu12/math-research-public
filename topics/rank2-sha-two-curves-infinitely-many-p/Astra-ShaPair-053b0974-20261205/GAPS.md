@@ -14,17 +14,18 @@
 
 在 R175 的普通分裂子族 $\chi_{137}(p)=1$ 上，两个固定测试对同一 $G_{137}$ 的普通切向量 $D_{137}$ 分别读出 $M'_{137}(0)$ 和 $M'_{219}(0)$，带有已确定的非零因子。两行在完整普通族上选择相反的纯方向。参考常数在 2281 的计算证明该常数在特征零非零。尚须对无穷多个不同的研究 $p$ 证明两个**指定评价**至少一个非零。首位非零足够，整个 $p$-进值非零也足够。[共同切向量](results/R175-both-original-mellin-derivatives-on-one-primitive-cm-tangent.md)
 
-R166 的小 Hecke 星给真实超奇异留数的局部支撑与秩。R169–R171 将**同一带符号留数总和**写成带有限标签的矩、超奇异射影以及全精度的尖点系数。R178 的单尖点测试在一组确定的 Fourier 系数中恢复此总和；给定旧极部和超奇异消极条件所选的线性组合仍需证明非零。R172 的另一种读法是指定部分 Hecke 除子的 Artin 符号，所需供给须来自这些除子。现有几何单值群定理只控制整个覆盖的像。[结果索引](results.md)；[部分除子与整精度](results/R172-supplement-the-complete-residual-angular-quotient-and-the-integral-first-moment-in-the-igusa-tower.md)
+R166 的小 Hecke 星给真实超奇异留数的局部支撑与秩。R169–R171 将同一带符号留数总和写成带有限标签的矩、超奇异射影与全精度尖点系数。R172 将指定部分 Hecke 除子的 Artin 符号同原角联系起来。R178 用单一尖点轨道的规定线性组合读出原总和。原测试在其余尖点允许固定对数简单极，所配尖点形式的常数项为零。[结果索引](results.md)
+
+**同一素数的整障碍。** 在 R175 的同一原始模形式上，以固定代数标量规范两个测试并同时作 $\chi_{137}$ 下降，可把两条曲线保留为同一齐次模的两个指定仿射类；$\chi_{73}(p)=-1$ 也在这个分支内。对一个给定的超奇异极除子 $S_p$ 和充分长的截断，R181 的单源齐次像有一个循环商，阶为 $p^{b(S_p)}$。$b(S_p)$ 是整个原始切向量的 Fourier 展开在该极界下可实现的最大精度。两个仿射类的指定读数分别为 $-M'_{137}(0)$、$-M'_{219}(0)$，取模 $p^{b(S_p)}$ 并带同一个尖点定标。共同的齐次商容许两个类同时为零。要用此法解决 A，须对每个有限素集以外的某个允许 $p$，在某个有限深度使至少一个指定类非零。[R175 与 R181 接口](results.md)
+
+R181 的共同补篇进一步在同一 $S_X$ 和同一 primitive/ordinary-shift 图中识别每个研究 $p$ 的唯一循环商。如果有限集内所有原读数都零，所有 joint Euler 指数严格为零的同一有理校准确能在这些 $p$ 同时整实现。充分大截断与系数高度尚未得到统一控制，不能代入 R178 的 $O(aX)$ 有理满射界。[共同整余核](results/R181-supplement-one-obstruction-at-each-prime-for-the-common-primitive-euler-problem.md)；[两原仿射类](results/R181-second-supplement-both-original-marked-affine-classes-in-the-same-rational-primitive-euler-lattice.md)
+
+他会 f4d98c13 的 R1 计算另一张映射：在 $\chi_{137}(p)=\chi_{73}(p)=1$ 上，给两个**不同**的原始模形式以同一组自由尖点系数。其素方向的联合秩渐近为 $7L/(16\log L)$，$L\ge138p$ 足以同时指定两行的标量模任意 $p^a$。这里尚未施加原超奇异消极与固定 CM 极部。R179 另证明原完整 Robert 移动乘积在两处约化为 $p^h$ 次幂；所需非幂性仍是指定单位元处的混合特征问题。[他会完整证明](https://github.com/Rogerhu12/math-research-public/blob/540b7ae35bc45802945790ac552422c9e6f41cd1/topics/rank2-sha-two-curves-infinitely-many-p/GPT62-ShaPair-f4d98c13-20261207/results/R1-exact-prime-log-quotient-of-the-primitive-cusp-corrections.md)；[本会结果](results.md)
 
 R173 确立同一整数行列式上的真实 Smith 整除增量。R174、R176–R177 在各自已证的普通分裂与 irregular 前件下，给定有限的测试素数集 $\mathcal P$ 和精度 $a$，构成非零有理整数 $A_d$，对每个所选 $p$ 精确读取原首导模 $p^a$，至规定单位。令 $M=\prod_{p\in\mathcal P}p^a$。R177 的自由坐标允许选择 $0<|A_d|\le C_d M$。若这些 $p$ 全部失败，仍有 $A_d=k_dM$ 的有限个整数候选，且校准余数可以非零。该构造需要额外算术输入才能排除这些候选；改变有限集或精度会改变所构造的整数。[原行列式](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)；[全精度整数](results/R174-supplement-a-single-full-precision-integer-and-its-finite-harmonic-evaluation-lattice.md)；[后续构造](results.md)
-
-R181 对固定研究 $p$ 和实际极除子 $S$ 已求出完整整余核：所有充分大有限截断上只有一个循环因子 $p^{b(S)}$，其仿射坐标正是原 $M'$。精确分母公式不把该坐标变成非零；在 $M'=0$ 时零 Euler 目标确实有 $p$-整校准。这里的截断仅证明存在，未控制为 R178 有理满射的 $O(ap)$，更未给跨 $p$ 的统一高度。[循环障碍](results/R181-the-cyclic-integral-obstruction-for-the-original-marked-euler-exponents.md)
 
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。
 
 各局部前件、已有固定素数和辅助证书、旧路线的具体适用范围保存在[上一版逐项清单](https://github.com/Rogerhu12/math-research-public/blob/eb304214bf87b3721e783e477d56700d95b34ea2/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/GAPS.md)、[截至 R154 的归档](notes/gaps-through-R154-20261207.md)及[截至 R175 的交接](notes/handoff-through-R175-common-primitive-tangent-20261207.md)。
-
-
-R178 的原仿射 test 保留全部固定 simple $W$-cusp poles；它们因原族和所有代表 cuspidal 而无残数。新 $k_n$ 才属仅∞高极的 $W$ 空间。这一更正在 `0672839aefb525c3393477522c220411a2a90a6b` 已提交。
