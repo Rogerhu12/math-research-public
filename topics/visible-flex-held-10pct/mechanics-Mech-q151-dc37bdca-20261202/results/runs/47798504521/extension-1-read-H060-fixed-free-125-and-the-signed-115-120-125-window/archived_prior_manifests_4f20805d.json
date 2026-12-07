@@ -1,0 +1,8 @@
+{
+  "source_commit": "b9ec6e3c520fad6e370e28b59f37633739c629b9",
+  "retained_current_manifest": "results/runs/47798504521/extension-1-read-H060-fixed-free-125-and-the-signed-115-120-125-window/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2316,
+  "tracked_directory_before_bytes": 199905898,
+  "registry_sha256": "a6810b10fcf6541960bd95cbddc24b0fb529e5696af7ca14facd4e28dd8b615f"
+}
