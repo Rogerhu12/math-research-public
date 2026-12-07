@@ -4,8 +4,8 @@
 
 ## 同步、规则、验收
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 19:50:46 UTC / 2621cd14b7c2218c9a6fd389af2a8a9ad0930630**。
-私库最近实际终端 pull 为 **2026-12-07 19:50:45 UTC / 2e4cd8217b740902abfca1beb7834054b1fce78d**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 20:10:52 UTC / 759d01d7d43ccd7a3793aa5c0707c688be1ead80**。
+私库最近实际终端 pull 为 **2026-12-07 20:10:52 UTC / 28942589495d5e31e0c4c194ff7d34d38193c4d8**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查双README，仅读新diff立即执行并记SHA；禁force。
 native **47887360052/J146867948979** 每20min真双partial pull；18:10 bootstrap/退旧成功。host actual-dual-partial-pull-continuation.yml，触9ebdccc06b5573aabc9aaaa7b0f79e5403eec24a，源8ae463c0/2470ecfe；320min约23:31结束，**23:00前续，新真pull成功才退旧**。旧触2daf1038无run，回执保留。
 无电脑/attach，根§8小UTF8 connector＋native；PAT未用/存。18:38缓存/agent中断后19:08恢复；19:28再次缓存丢失，外部提交/native仍在，按本轮记录恢复稿件。App#42末40319:18:28，root唯一19:31:10恢复；再403全员暂停≥12min后root唯一探，native/数学继续。H<10KB/open<30KB/其他MD<100KB；ownlog≤5行/批；**global只管全局/GAPS，二Γ局部核交root**。
