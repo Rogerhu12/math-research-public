@@ -1,0 +1,54 @@
+[
+  {
+    "m": 3,
+    "side": "south",
+    "normalizedDirichletIncrement": 3.0123528445624086e-7,
+    "centerIncrement": 1.3110427363466115e-9,
+    "shape": 0.0011944312327009403,
+    "preliminarySlopeOverRadiusSquared": 5.165407060018316e-7,
+    "relativePrimitiveMultiplier": 0.0012110269031639133,
+    "fullSlopeGapOverRadiusSquared": 1.351741403656791e-8,
+    "fullAngularDerivativeGapOverRadiusSquaredLowerStrip": 0.0000025272236688054347,
+    "fullRawPrimitiveWiener": 1.0244118809570583e-12,
+    "seamFormOnIndices0Through15": 6.691369455991431e-8
+  },
+  {
+    "m": 3,
+    "side": "north",
+    "normalizedDirichletIncrement": 5.109588709932579e-7,
+    "centerIncrement": 2.2043466315949997e-9,
+    "shape": 0.00014155642399879683,
+    "preliminarySlopeOverRadiusSquared": 4.844231235290832e-7,
+    "relativePrimitiveMultiplier": 0.00014385733865873013,
+    "fullSlopeGapOverRadiusSquared": 6.034700685373427e-9,
+    "fullAngularDerivativeGapOverRadiusSquaredLowerStrip": 8.243010525548925e-7,
+    "fullRawPrimitiveWiener": 8.205168859391885e-14,
+    "seamFormOnIndices0Through15": 2.9872428082047524e-8
+  },
+  {
+    "m": 7,
+    "side": "south",
+    "normalizedDirichletIncrement": 0.0000010214895200224233,
+    "centerIncrement": 2.607869927303474e-9,
+    "shape": 0.0011951593870421211,
+    "preliminarySlopeOverRadiusSquared": 0.0000014981409682803404,
+    "relativePrimitiveMultiplier": 0.001212234811048761,
+    "fullSlopeGapOverRadiusSquared": 1.5111446207799227e-8,
+    "fullAngularDerivativeGapOverRadiusSquaredLowerStrip": 0.0000025931407954777597,
+    "fullRawPrimitiveWiener": 1.1452163607660658e-12,
+    "seamFormOnIndices0Through15": 7.480444803805005e-8
+  },
+  {
+    "m": 7,
+    "side": "north",
+    "normalizedDirichletIncrement": 0.0000019372453346076167,
+    "centerIncrement": 4.577436838155664e-9,
+    "shape": 0.0001429983540957607,
+    "preliminarySlopeOverRadiusSquared": 0.0000016582241090209026,
+    "relativePrimitiveMultiplier": 0.00014619980713543755,
+    "fullSlopeGapOverRadiusSquared": 8.246853674271898e-9,
+    "fullAngularDerivativeGapOverRadiusSquaredLowerStrip": 9.070350704397847e-7,
+    "fullRawPrimitiveWiener": 1.1212981220196028e-13,
+    "seamFormOnIndices0Through15": 4.082282720085106e-8
+  }
+]
