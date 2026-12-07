@@ -1,0 +1,56 @@
+# The positive caps admit independent even physical boundary modes while preserving their full round metric
+
+The [registered positive cap](R940-the-joined-sphere-can-vary-both-positive-cap-shapes-and-their-separation-without-changing-either-prescribed-cap-metric.md) has spherical radius $R=11$, material stereographic radius $.64$, and spindle aspect $h_0=.51$. On this same sphere, any finite set of sufficiently small, smooth, even boundary height modes on the slightly larger disk of radius $.80$ gives an actual family of positive cap embeddings preserving precisely the same round metric. In particular the fourth and sixth azimuthal height modes give two independent physical variations beyond the spindle aspect and the height translation. The waist, both entire negative shoulders, the material sphere chart, and the prescribed radial density on both positive caps remain fixed.
+
+## The elliptic cap problem
+
+On $D=\{x^2+z^2<.80^2\}$ write
+$$
+ g=\bigl(1+(x^2+z^2)/(4R^2)\bigr)^{-2}(dx^2+dz^2),\qquad K=R^{-2}.
+$$
+Let $f_0$ be the physical upper height of the spindle relative to its old plane. Its graph over its own horizontal development has $|\nabla_g f_0|<1$ and $\nabla^2_g f_0$ negative definite on the closed disk. These facts follow from the two strictly positive principal curvature magnitudes of the spindle, its upward normal at the disk centre, and its positive vertical normal everywhere on this compact disk. Directly, the axial normal turns by at most the maximum principal curvature times the spherical radial arclength, which here is below $.80$. Each principal curvature is smaller than $.19$ throughout $D$.
+
+For a boundary perturbation $\varphi$ solve
+$$
+ \det(\nabla^2_g f)=K\det(g)\bigl(1-|\nabla_g f|_g^2\bigr),
+ \qquad f|_{\partial D}= f_0+\varphi .
+$$
+On zero boundary values the derivative in $f$ at $f_0$ is, in the displayed Cartesian coordinates,
+$$
+ L v=\operatorname{cof}(\nabla_g^2 f_0):\nabla_g^2v
+      +2K\det(g)\langle\nabla_g f_0,\nabla_gv\rangle_g.
+$$
+The leading matrix of $-L$ is uniformly positive, and there is no zeroth-order term. The classical Schauder Dirichlet theorem therefore gives a bounded inverse on the zero-trace $C^{2,\alpha}$ space onto $C^{0,\alpha}$, with the usual higher-regularity version on this smooth disk. Extend the boundary data into the disk and apply the Banach implicit function theorem. For sufficiently small $\varphi$ the solution exists, varies smoothly with the data, keeps its strict concavity and has $|\nabla_g f|<1$. Uniqueness near $f_0$ preserves both material reflections for doubly even data. [Gilbarg and Trudinger, *Elliptic Partial Differential Equations of Second Order*, Chapter 6](https://link.springer.com/book/10.1007/978-3-642-61798-0)
+
+The positive metric $\bar g=g-df\otimes df$ is flat. Its curvature is
+$$
+ K_{\bar g}=\frac{K}{1-|\nabla_g f|^2}
+  -\frac{\det(\nabla_g^2 f)}{\det(g)(1-|\nabla_g f|^2)^2}.
+$$
+For instance this follows by representing $\bar g$ as the graph metric of $f$ in the Lorentzian product $g-dy^2$ and applying Gauss with the unit timelike normal. Since $D$ is simply connected, its parallel orthonormal coframe integrates to a planar development $U=(U_1,U_2)$. Fix the origin and the positive horizontal frame at the centre. Then $B=(U_1,f,U_2)$ induces exactly $g$. The reconstructed map is close to the embedded initial cap in $C^1$ on a slightly smaller closed disk, so the resulting caps remain embedded. Subtracting the centre height fixes the free vertical translation.
+
+## Two new directions
+
+Use boundary data $a_4\cos4\phi+a_6\cos6\phi$. In the two-reflection gauge the vertical speed of an ambient rigid motion can contribute only a constant. Indeed the two tilt terms are multiples of the odd horizontal coordinates of the initial spindle. The two prescribed traces therefore give independent physical speeds modulo rigid motions. If a combination were rigid on the smaller hard disk, analyticity of the linearized elliptic equation in the interior would continue that rigid vertical speed throughout $D$. The boundary traces then give the same independence on the actual hard disk.
+
+For completeness, the spindle aspect direction has a nonzero $\cos2\phi$ coefficient on the very same test circle. Put $\rho=.80$, $t=\rho^2/(4R^2)$ and use the material latitude and longitude of the [aspect formula](R940-the-joined-sphere-can-vary-both-positive-cap-shapes-and-their-separation-without-changing-either-prescribed-cap-metric.md). On that circle $|\alpha-z/R|<.00017$, $|\theta-x/R|<.00023$, $|\alpha|<.073$ and $|\beta|=|\theta/h_0|<.144$. For example $|\arctan u-u|\le |u|^3/3$ and $|\arcsin u-u|\le |u|^3/(6(1-u^2)^{3/2})$ in this range. Expanding
+$$
+ \partial_h(B_h)_y=R\big[\cos\alpha(\cos\beta+\beta\sin\beta)-1\big]
+$$
+to second order differs from $(x^2/h_0^2-z^2)/(2R)$ by less than $.004$ uniformly. The constant bound follows from the cosine fourth-order remainder, the sine cubic remainder and the angle errors above. The quadratic's $\cos2\phi$ coefficient is $\rho^2(1+h_0^{-2})/(4R)>.070$. The remainder changes that coefficient by at most $.008$. Thus these two height modes stay independent of the old aspect and centre height columns.
+
+## Attaching the free taper
+
+The two real cap maps act on the same material disk. To extend their difference over the whole old taper, retain the true material polar angle and replace radius $p$ by $\bar p=p$ through $.66$. On $.66<p<.88$ put $z=(p-.66)/.22$ and
+$$
+ \bar p=.66+.22(z-2.5z^4+3z^5-z^6).
+$$
+For $p\ge.88$ put $\bar p=.77$. The derivative on the transition is $1-10z^3+15z^4-6z^5$, so radius, derivative and second derivative match at each endpoint. Multiply the developed physical displacement at this material point by the same original two-jet cutoff from $1$ to $0$ between $.64$ and $1.38$. At both poles compute Cartesian derivatives. On the lower cap reflect the vertical coordinate. This gives a true $C^2$ physical variation on the complete original material sphere with the whole positive hard metric and the entire negative hard position field fixed. The previous strict tube and diameter inequalities persist for sufficiently small parameters. The rotational metric equation on the free annuli remains part of the whole-sphere problem.
+
+A numerical construction can recover the planar development without a new world mesh. Let $A>0$, $C>0$ and $B$ satisfy $\bar g_{xx}=A^2$, $\bar g_{xz}=AB$, $\bar g_{zz}=B^2+C^2$. With $e=(\cos\gamma,\sin\gamma)$ and $Je=(-\sin\gamma,\cos\gamma)$,
+$$
+ U_x=Ae,\quad U_z=Be+CJe,\quad
+ \gamma_x=(B_x-A_z)/C,\quad
+ \gamma_z=(C_x+B\gamma_x)/A .
+$$
+Integrating the last two quantities along material rays gives $\gamma$. Integrating the first two along those same rays then gives $U$. Differentiating this coframe gives all three material second derivatives. For an approximate scalar solution, the resulting derivative fields require an independent spatial comparison because the coframe can fail to be closed. [Physical cap solver and independent derivative checks](../scripts/r940_develop_two_independent_even_Dirichlet_modes_of_the_joined_round_material_caps_in_true_spatial_coordinates.py)
