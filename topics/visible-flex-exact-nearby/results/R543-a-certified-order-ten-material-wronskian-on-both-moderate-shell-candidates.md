@@ -86,3 +86,27 @@ The southern energy bounds the three error norms by $e_S\sup D^{-1/2}$, $e_S/\sq
 | Pulse union | $.000138952$ | $.000719651$ | $.0000208256$ | $2.396$ |
 
 Integrate these bounds using the hemispheric costs above. The unchanged right residual keeps its own integrated northern displacement test. The sum of both portions of the product costs $<.008460086$. Together with the signed cost $<.002402734$ this gives $<.010862819$ relative to the same trial endpoint. The implementation retains the previous strong test as a separate observable and takes the smaller certified price. [Refined receipt](../notes/2026-12-07-e68bc6c3-amplitude-order-ten-material-band-weak-test-receipt.json)
+
+## Two distinct incident orders, with both directed cross entries
+
+The two incoming southern traces and two northern test traces for material design orders $10,13$ define a real $2\times2$ matrix $M_{ij}=-\mathcal W(L_i,R_j)$. On the full rectangles for both R540 candidates,
+$$
+\begin{pmatrix}
+ (.601397,.623257)&(.0009223,.014858)\\
+ (-.010930,.026336)&(.2284848,.253770)
+\end{pmatrix}
+\ \ni\ M .
+$$
+Here membership in the displayed interval matrix is entrywise. In particular,
+$$
+ .1370188<\det M<.158326,\qquad
+ \sigma_{\min}(M)>.203407,\qquad
+ \sigma_{\min}\big((2\sqrt{ij}\,M_{ij})_{i,j=10,13}\big)>5.04584 .
+$$
+On the original locked-field rectangle the unnormalized determinant is $>.1429697$ and the last normalized singular value is $>5.35405$. For order thirteen alone its original interval is $(.2346954,.2475591)$. The off-diagonal entries are computed independently in their own orientations.
+
+Use the same complete continuous calculation for the pair of order-thirteen material waveforms. Run 47747320000, job 146391997130, verifies both sides and prices the angle derivatives of those exact waves. For the two off-diagonal trial endpoints, the independent run 47748586574, job 146395958969, regenerated all four waveforms, checked their full hashes against the four full-band and geometry inputs during combination, and used only their two rows at the northern end for evaluation. Its intervals for the **trial** entries $(10,13)$ and $(13,10)$ are $(.00783086,.00794890)$ and $(.00768379,.00772188)$. The complete rational weight uses the same analytic tail and actual turning-time box as the diagonal test.
+
+For entry $(i,j)$ use the left residual integrals and left trial geometry from $i$ and the right residual integrals, right geometry and weak testing bounds from $j$. The signed Green identity holds for arbitrary two trials, so the same two-test proof applies without symmetry or frequency diagonality. On each entry assemble both complete alternatives for the error, retaining the smaller bound. The original-field error for the $(13,13)$ case also benefits from its observed northern $(1+\kappa^{-1/2})B_R$ integral. Four-endpoint interval multiplication then encloses $M_{10,10}M_{13,13}-M_{10,13}M_{13,10}$. The determinant and the Euclidean and weighted Frobenius upper bounds use the exact binary interval endpoints on a 210-bit integer grid. In dimension two, dividing the absolute determinant lower bound by the Frobenius upper bound gives the stated minimum singular value lower bound. The normalization multiplies the determinant by $4\cdot10\cdot13$. All propagation between these prescribed traces remains unprojected. Inputs outside this two-dimensional boundary span and the positive-cap impedance corrections still require their own estimates.
+
+[Order-thirteen integral and geometry certificate](../notes/2026-12-07-e68bc6c3-amplitude-order-thirteen-material-band-input.json) · [Independent cross traces](../notes/2026-12-07-e68bc6c3-amplitude-order-ten-thirteen-cross-traces.json) · [Two-order price](../notes/2026-12-07-e68bc6c3-amplitude-material-wave-pair.mjs) · [Final block receipt](../notes/2026-12-07-e68bc6c3-amplitude-material-wave-pair-receipt.json)
