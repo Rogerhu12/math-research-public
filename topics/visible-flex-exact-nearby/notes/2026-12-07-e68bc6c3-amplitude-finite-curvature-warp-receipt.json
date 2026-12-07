@@ -1,0 +1,191 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "curvatureStrip": [
+    {
+      "materialWidth": 0.000245,
+      "deltaW": 0.0008511382256722537,
+      "deltaQ": 0.00563967777635873,
+      "deltaPhiPrime": 0.005600451083483337,
+      "realPartPhiPrime": 0.6948031538862997,
+      "curvatureWidth": 0.0001702267727021428,
+      "curvatureLabelDerivative": 10.755769244667553
+    },
+    {
+      "materialWidth": 0.0018,
+      "deltaW": 0.00446127784518399,
+      "deltaQ": 0.014600375777891195,
+      "deltaPhiPrime": 0.015878130899677906,
+      "realPartPhiPrime": 0.7906559902586054,
+      "curvatureWidth": 0.0014231807824654846,
+      "curvatureLabelDerivative": 1.4799060657686445
+    }
+  ],
+  "finitePrices": [
+    [
+      {
+        "curvatureWindow": 0.000125,
+        "negativeX": true,
+        "maxComplexThird": 497.8987484391,
+        "inversePrincipalFactor": 2.3207605745,
+        "normalSlopeAdditive": 1496.536956076,
+        "pureProjective": 1496.5348522024,
+        "transformedWindowRatioLower": 0.7553109966339726
+      },
+      {
+        "curvatureWindow": 0.000125,
+        "negativeX": false,
+        "maxComplexThird": 333.93424,
+        "inversePrincipalFactor": 2.320760547,
+        "normalSlopeAdditive": 1013.4332447957,
+        "pureProjective": 1013.4318235065,
+        "transformedWindowRatioLower": 0.755310996805121
+      },
+      {
+        "curvatureWindow": 0.00025,
+        "negativeX": true,
+        "maxComplexThird": 920.324984767,
+        "inversePrincipalFactor": 2.3208367445,
+        "normalSlopeAdditive": 2741.2695890102,
+        "pureProjective": 2741.2541388136,
+        "transformedWindowRatioLower": 0.7553109897880362
+      },
+      {
+        "curvatureWindow": 0.00025,
+        "negativeX": false,
+        "maxComplexThird": 333.93424,
+        "inversePrincipalFactor": 2.3208363378,
+        "normalSlopeAdditive": 1013.4455812008,
+        "pureProjective": 1013.4398959661,
+        "transformedWindowRatioLower": 0.7553109944660927
+      },
+      {
+        "curvatureWindow": 0.0005,
+        "negativeX": true,
+        "maxComplexThird": 5637.7996396848,
+        "inversePrincipalFactor": 2.3210706625,
+        "normalSlopeAdditive": 16644.1032826281,
+        "pureProjective": 16643.7272036995,
+        "transformedWindowRatioLower": 0.7553106367090369
+      },
+      {
+        "curvatureWindow": 0.0005,
+        "negativeX": false,
+        "maxComplexThird": 333.93424,
+        "inversePrincipalFactor": 2.3210507264,
+        "normalSlopeAdditive": 1013.4856793081,
+        "pureProjective": 1013.4629374843,
+        "transformedWindowRatioLower": 0.7553109757538671
+      },
+      {
+        "curvatureWindow": 0.001,
+        "negativeX": true,
+        "maxComplexThird": 1003975.7568266889,
+        "inversePrincipalFactor": 2.3503327606,
+        "normalSlopeAdditive": 3022791.438885661,
+        "pureProjective": 3022519.516827772,
+        "transformedWindowRatioLower": 0.7547974839010648
+      },
+      {
+        "curvatureWindow": 0.001,
+        "negativeX": false,
+        "maxComplexThird": 333.93424,
+        "inversePrincipalFactor": 2.3216572699,
+        "normalSlopeAdditive": 1013.6207597599,
+        "pureProjective": 1013.5297823581,
+        "transformedWindowRatioLower": 0.7553108263413426
+      },
+      {
+        "curvatureWindow": 0.01,
+        "negativeX": false,
+        "maxComplexThird": 333.93424,
+        "inversePrincipalFactor": 2.3506644461,
+        "normalSlopeAdditive": 1028.7187777175,
+        "pureProjective": 1019.5570429735,
+        "transformedWindowRatioLower": 0.7551402159081908
+      }
+    ],
+    [
+      {
+        "curvatureWindow": 0.000125,
+        "negativeX": true,
+        "maxComplexThird": 177.9500203901,
+        "inversePrincipalFactor": 1.2886016913,
+        "normalSlopeAdditive": 217.1378969902,
+        "pureProjective": 217.1363344187,
+        "transformedWindowRatioLower": 0.9189546213838686
+      },
+      {
+        "curvatureWindow": 0.000125,
+        "negativeX": false,
+        "maxComplexThird": 164.11543,
+        "inversePrincipalFactor": 1.2886016872,
+        "normalSlopeAdditive": 200.2730507689,
+        "pureProjective": 200.2716095767,
+        "transformedWindowRatioLower": 0.9189546213838686
+      },
+      {
+        "curvatureWindow": 0.00025,
+        "negativeX": true,
+        "maxComplexThird": 179.7271829894,
+        "inversePrincipalFactor": 1.2886065722,
+        "normalSlopeAdditive": 219.31042699,
+        "pureProjective": 219.3041143013,
+        "transformedWindowRatioLower": 0.9189546202016
+      },
+      {
+        "curvatureWindow": 0.00025,
+        "negativeX": false,
+        "maxComplexThird": 164.11543,
+        "inversePrincipalFactor": 1.2886065393,
+        "normalSlopeAdditive": 200.2775655667,
+        "pureProjective": 200.2718007883,
+        "transformedWindowRatioLower": 0.9189546203704955
+      },
+      {
+        "curvatureWindow": 0.0005,
+        "negativeX": true,
+        "maxComplexThird": 213.9953522876,
+        "inversePrincipalFactor": 1.2886205764,
+        "normalSlopeAdditive": 261.1116671212,
+        "pureProjective": 261.0816054902,
+        "transformedWindowRatioLower": 0.9189546091389437
+      },
+      {
+        "curvatureWindow": 0.0005,
+        "negativeX": false,
+        "maxComplexThird": 164.11543,
+        "inversePrincipalFactor": 1.2886202633,
+        "normalSlopeAdditive": 200.2954157924,
+        "pureProjective": 200.2723565723,
+        "transformedWindowRatioLower": 0.9189546120101674
+      },
+      {
+        "curvatureWindow": 0.001,
+        "negativeX": true,
+        "maxComplexThird": 327.1846997254,
+        "inversePrincipalFactor": 1.2886629109,
+        "normalSlopeAdditive": 399.2675307381,
+        "pureProjective": 399.083718491,
+        "transformedWindowRatioLower": 0.9189544698846128
+      },
+      {
+        "curvatureWindow": 0.001,
+        "negativeX": false,
+        "maxComplexThird": 164.11543,
+        "inversePrincipalFactor": 1.2886590819,
+        "normalSlopeAdditive": 200.3662863391,
+        "pureProjective": 200.2740482159,
+        "transformedWindowRatioLower": 0.918954545465339
+      },
+      {
+        "curvatureWindow": 0.01,
+        "negativeX": false,
+        "maxComplexThird": 164.11543,
+        "inversePrincipalFactor": 1.2904999645,
+        "normalSlopeAdditive": 209.7925901175,
+        "pureProjective": 200.5570770563,
+        "transformedWindowRatioLower": 0.9188785313018253
+      }
+    ]
+  ]
+}
