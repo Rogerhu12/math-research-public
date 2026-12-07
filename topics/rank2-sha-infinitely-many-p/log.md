@@ -428,3 +428,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 10:08:01 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1246：第一有限积分在全原曲线为同一flex单位的真实Frobenius对数差；根补λK=−1、μ₃自动同构商、精确linear1的LT归一并核全Laurent系数。原B全扩张/全germ/mark及固定连接一并成立，独立20点modp²证书已推。未丢J或两层L，继续原整表达式。
+
+### 2026-12-07 10:15:52 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1247：根严核fixed CM split elliptic-log横向有限深度全证明；补明确S先定后Y趋无穷、两个素位/有限点列同集，重引作者原文Frobenius归一。新工具不是inert或moving-point结论，须继续付实际原全读值。
