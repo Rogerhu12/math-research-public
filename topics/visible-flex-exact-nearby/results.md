@@ -73,3 +73,7 @@
 
 R574新增[完整三槽约束列与真根trace](notes/2026-12-07-e68bc6c3-R574-triangular-constraint-column.md)（62eb6f0）：w=v−ic/(2n)保全部槽与独立forcing；真根输出精确为(n/m)R_(m−n)，零输入非零w行消去但constraint/stationary槽保留。新内部j⁻²费不是Frobenius端点界。
 R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exterior-profile.md)（1b20de1f）：明定闭根管内KW>2.103故κ=0；当前仅P24零的实际|κ|<2.297958e−13，未宣称0。[同点完整重复波](notes/2026-12-07-e68bc6c3-R580-complete-wave-interactions.md)（421bb8b）付全二阶及以后作用与远频双向块，首Born、完整有限反馈及非线性根另付。
+
+- **R583 已证明**：[同R580的完整物理两帽](results/R583-complete-physical-cap-graphs-at-the-twenty-five-mode-rotation-root.md)，全中转/零模和真握响应齐付；新4096正格、当前高角喷射、全Poisson、有限矩和径向/主项，J2^30全帽和<.818604449、2^62<.000631991。
+- **R584 已证明**：[同R580的有效混合高频逆](results/R584-an-effective-mixed-frequency-inverse-at-the-twenty-five-mode-rotation-root.md)，完整双向混合高压缩逆<7.828、余>.1283467；保留4845095绝对频号的安全有限集，实际有限Schur仍待。
+- R581 当前点补充：[完整R580终端帽与357维等价化约](notes/2026-12-07-e68bc6c3-R581-locked-twenty-five-terminal-caps.md)；原始非对称帽/均值迹全付，未将新的数值终端谱设计当连续隙。

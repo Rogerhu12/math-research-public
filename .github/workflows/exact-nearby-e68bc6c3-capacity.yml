@@ -1,0 +1,34 @@
+name: exact-nearby topic capacity
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/exact-nearby-e68bc6c3-capacity.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Count the current topic from Git tree metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request,datetime
+          base='https://api.github.com/repos/Rogerhu12/math-research-public'
+          def get(path):
+              req=urllib.request.Request(base+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'exact-nearby-capacity'})
+              with urllib.request.urlopen(req,timeout=60) as r:return json.load(r)
+          commit=get('/git/ref/heads/main')['object']['sha']
+          root=get('/git/trees/'+commit)
+          topics=get('/git/trees/'+next(x['sha'] for x in root['tree'] if x['path']=='topics'))
+          target=next(x['sha'] for x in topics['tree'] if x['path']=='visible-flex-exact-nearby')
+          tree=get('/git/trees/'+target+'?recursive=1')
+          if tree.get('truncated'):raise RuntimeError('incomplete metadata')
+          rows=[x for x in tree['tree'] if x['type']=='blob']
+          size=sum(x['size'] for x in rows)
+          print(json.dumps({'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'commit':commit,'tree':target,'files':len(rows),'bytes':size,'limit':200000000,'remaining':200000000-size},sort_keys=True))
+          if size>200000000:raise RuntimeError('topic capacity exceeded')
+          PY
