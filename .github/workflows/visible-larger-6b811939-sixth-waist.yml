@@ -29,12 +29,12 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/sixth-waist"
-          git fetch --filter=blob:none --depth=1 origin 261de8141650a5d93aa91b69a6ac006b96156ac0
+          git fetch --filter=blob:none --depth=1 origin 0b550f2ade7b3156957f250928a894b15b7c9bf7
           pull_status=0
           git pull --rebase origin main || pull_status=$?
           read_commit=$(git rev-parse origin/main)
           printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/sixth-waist/read-commit.txt"
-          git diff 261de8141650a5d93aa91b69a6ac006b96156ac0 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/sixth-waist/rules.diff"
+          git diff 0b550f2ade7b3156957f250928a894b15b7c9bf7 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/sixth-waist/rules.diff"
           test ! -s "$RUNNER_TEMP/sixth-waist/rules.diff"
           test "$pull_status" -eq 0
           git rev-parse HEAD | tee "$RUNNER_TEMP/sixth-waist/source-commit.txt"
@@ -46,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
-          test "$(git hash-object 6b811939_six_power_waist.py)" = 62a6a59610567b385135eea093104692e16d050b
+          test "$(git hash-object 6b811939_six_power_waist.py)" = c87ad47a2d4ada0e4996af00195bd15d049610d9
           test "$(git hash-object 6b811939_six_power_waist_independent.js)" = 3c55e1bda78e07ccd6432e32dc095ed2cb7b565a
           python3 --version | tee "$RUNNER_TEMP/sixth-waist/python-version.txt"
           node --version | tee "$RUNNER_TEMP/sixth-waist/node-version.txt"

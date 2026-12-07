@@ -72,6 +72,8 @@ assert 2*pi[1]*1000 < 5*2705*iw[0]
 
 total = rational(0)
 cut_total = rational(0)
+cut_sin_sum = rational(0)
+cut_cos_sum = rational(0)
 for j in range(N):  # left sums: sin(phi)-cos(phi) increases on this quadrant
     phase = scale(pi, j, 2*N)
     for k, p, q in [(2,3,5), (4,3,25), (6,1,75)]:
@@ -87,7 +89,10 @@ for j in range(N):  # left sums: sin(phi)-cos(phi) increases on this quadrant
         assert q[0] >= 75*S//100
         ratio = rational(1)
     cut_phase = add(scale(q,1,5),mul(scale(pi,2,5),ratio))
-    cut_total = add(cut_total,add(trig(cut_phase),neg(trig(cut_phase,True))))
+    sine, cosine = trig(cut_phase), trig(cut_phase, True)
+    cut_total = add(cut_total, add(sine, neg(cosine)))
+    cut_sin_sum = add(cut_sin_sum, sine)
+    cut_cos_sum = add(cut_cos_sum, cosine)
 gap_sum = mul(scale(pi,1,2*N), total)
 assert gap_sum[0] > 0
 gap_lower = scale(gap_sum,859,1000)[0]  # r0 > .859
@@ -106,3 +111,11 @@ print("integral_0_to_.72_lower_scaled",iw[0])
 print("uncut_semiaxis_gap_lower_scaled",gap_lower)
 print("truncated_semiaxis_gap_lower_scaled",cut_lower)
 print("one_.88_waist_chord_lower_scaled",schur[0])
+
+a_lower = scale(mul(scale(pi,1,2*N),cut_sin_sum),859,1000)[0]
+b_upper = scale(mul(scale(pi,1,2*N),cut_cos_sum),8591,10000)[1]
+assert a_lower > rational(1151,1000)[1]
+assert b_upper < rational(44,100)[0]
+assert 5*b_upper < 2*a_lower
+print("truncated_long_semiaxis_lower_scaled", a_lower)
+print("truncated_short_semiaxis_upper_scaled", b_upper)
