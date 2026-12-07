@@ -218,3 +218,4 @@
 - [完整材料环的两标量物理误差和精确伴随](results/R940-complete-material-rings-reduce-a-rotational-comparison-metric-to-two-scalar-physical-errors-with-an-exact-adjoint.md) — 79de2737；真实全环积分与相位均微分。
 
 - [十次完整材料环物形更新及全部实际拒步](notes/2026-12-07-ten-canonical-full-ring-physical-steps-preserve-finite-geometry-but-the-two-ended-metric-error-remains-large.md) — 78c75d10；47873004246全log10.13495→10.08730，art16083623718，不达共同g。
+- [非凸脊滚动环面全时reach≥.994，初径<9.903370；同一末态材料幅>3.02887488、像幅>.62536858](results/R940-a-complete-thick-torus-has-simultaneous-visible-and-material-motion-after-a-shear-of-its-convex-meridian-cores.md)；两个周期已闭合，原注册末Gram峰10.03103，仍欠共同g。
