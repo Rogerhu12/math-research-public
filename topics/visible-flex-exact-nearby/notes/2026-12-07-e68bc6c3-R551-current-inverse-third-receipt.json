@@ -1,0 +1,93 @@
+{
+  "status": "Current R540 fields and actual R545 labels, normalized period 2pi; complete real inverse third derivatives",
+  "precision": "directed Q160 integers",
+  "physicalStrip": ".003",
+  "MobiusDegree": 98,
+  "checks": [
+    {
+      "name": "old southern correction second",
+      "upperQ160": "79062690038820121362948078737852643003726184070",
+      "strictBound": ".0542"
+    },
+    {
+      "name": "old southern correction third",
+      "upperQ160": "116713492529279901236334808716541249689726859943547",
+      "strictBound": "80"
+    },
+    {
+      "name": "new to old correction first",
+      "upperQ160": "1496316534669567909376698198782000045723916963911",
+      "strictBound": "1.02383"
+    },
+    {
+      "name": "new to old correction second",
+      "upperQ160": "78165022372289960011753073159810735890205144426832",
+      "strictBound": "54"
+    },
+    {
+      "name": "new to old correction third",
+      "upperQ160": "209064644131287448863476965889885226390589426637422749",
+      "strictBound": "143100"
+    },
+    {
+      "name": "complex current curvature density",
+      "upperQ160": "59889689378710360440272909873371162828846746186363",
+      "strictBound": "42"
+    },
+    {
+      "name": "third derivative of current to old curvature change",
+      "upperQ160": "115104080872103119743229378930706113237165049999471",
+      "strictBound": "100"
+    },
+    {
+      "name": "south complete inverse third derivative",
+      "upperQ160": "2594808897013959907531704736261046434617727015717602515",
+      "strictBound": "1800000"
+    },
+    {
+      "name": "north complete inverse third derivative",
+      "upperQ160": "557339266515679165586188721476218787323154894463813074",
+      "strictBound": "390000"
+    }
+  ],
+  "rows": [
+    {
+      "side": "south",
+      "forwardSecondQ160": [
+        "122399151750522718311934298217265089398367419717689",
+        "122399151750522718311934298217265089398367419718244"
+      ],
+      "forwardThirdQ160": [
+        "389790387721468857114338121551143213684237598840688738",
+        "389790387721468857114338121551143213684237598843556573"
+      ],
+      "inverseThirdQ160": [
+        "2594808897013959907531704736261046434617727015652935339",
+        "2594808897013959907531704736261046434617727015717602515"
+      ],
+      "forwardSecondUpper": 83.74889813606825,
+      "forwardThirdUpper": 266705.4061145847,
+      "inverseThirdUpper": 1775440.294239275,
+      "strictInverseThird": "1800000"
+    },
+    {
+      "side": "north",
+      "forwardSecondQ160": [
+        "96860990346271579737961122309868183034084202064283",
+        "96860990346271579737961122309868183034084202064721"
+      ],
+      "forwardThirdQ160": [
+        "282715871764801136596526077286757021035527153579860016",
+        "282715871764801136596526077286757021035527153581865699"
+      ],
+      "inverseThirdQ160": [
+        "557339266515679165586188721476218787323154894455928459",
+        "557339266515679165586188721476218787323154894463813074"
+      ],
+      "forwardSecondUpper": 66.27497901621646,
+      "forwardThirdUpper": 193442.04928919327,
+      "inverseThirdUpper": 381347.0011114948,
+      "strictInverseThird": "390000"
+    }
+  ]
+}
