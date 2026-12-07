@@ -1,20 +1,28 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "323: receive the two actual five-degree changes from the same H020 fixed-gap synchronous 270-degree field, keeping local unloading distinct from the chronological first cycle.",
+  "purpose": "324: finish only the remaining 1684 material tiles for the actual changed H080 soft/free 270-degree field, then continue its original stationary-source and face checks.",
   "jobs": [
     {
-      "name": "read-H020-fixed-sync-275-and-local-unloading-265-from-measured-270",
-      "script": "read_H020_fixed_sync_275_and_local_unloading_265_from_the_same_measured_270_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_fixed_sync_275_and_local_unloading_265_from_the_same_measured_270_field_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d.json",
         "--plan-sha256",
-        "2e5932200ec1ab3316bbfce7babfeb9e1cef7e81e5035d89e85e79ba170ae722",
+        "888226c73136fb1a433d71f071edc30684696ec92a20b231a26dce7a1007d94d",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ]
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000"
+      ],
+      "name": "H080-soft-free270-finish-five-current-material-trials-from-tile-2752",
+      "script": "contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d.py"
     }
   ]
 }

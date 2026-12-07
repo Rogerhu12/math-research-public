@@ -133,3 +133,9 @@ R97原作业146379182217（47601112973、attempt46）计算及归档成功，发
 ### 第323批：0.2 mm固定同步270°两侧的原实场
 
 306的275°继续加载与265°局部卸载分别于03:53:19／03:54:33 UTC完成计算，均归档成功、原发布失败。本批读取官方档16027387835（5697931字节，SHA `29cf9d10cfa1f6f7570fae2a488449875bddd46c6b1cd36202223ca84a064f38`）及16028206236（5697853字节，SHA `d9210d32e06ba0481a5b02586ea8d04437709d3408385ae2779e758a1bcf187b`），共同亲本为原270°实际细垫场。[双邻角纯读作业](parameters/read_H020_fixed_sync_275_and_local_unloading_265_from_the_same_measured_270_field_4f20805d_job.json)逐端核五力向量、各独立源余力、两指活动集和面峰。新主圈控制计数为零；从270°局部卸到265°不记作完整360°返程。
+
+### 第324批：0.8 mm软指270°新场自己的剩余积分
+
+322从原305档确认真实Timeout及一次场更新。旧c1fc…组完整4436块，新90f660…场余力.000307056823仍高于2×10⁻⁵；新组2752/4436，剩1684。324恢复原17件科学文件、真实新位移与两指行程、G5 raw梯度、两组五候选及六项累计数组，从当前2752游标接续。原3027壳坐标、3021壳方向与2簧、各驻定和独立源门不变，已满旧组不重算；不生成邻角。[原停点](results/runs/47745916090/extension-1-read-H080-soft-free270-actual-material-progress-after-the-five-field-trial/output/actual_H080_soft_free_270_after_the_five_fields_at_tile_3744.json) · [续算作业](parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d_job.json)。
+
+第11节历史逐量记录以固定原文提交`27398df2202ee722f802f2ffcf6bbb94e663281d`保存：97924字节、SHA `35bee35be333330835883e467e3b18e82e513e3b17ac3170b6758a94bcd037ee`。[25节索引](notes/section11_measured_comparisons_4f20805d.md)的标题、1–494行连续范围及每段含换行SHA已逐字核验；当前结论仍以报告及后续实际逐量表为准。
