@@ -596,3 +596,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - R195补篇全文root/global/original三方独核；已刊DFG定理的残余绝不可约、short条件、整深度及trace-zero均逐项付清。
 - 两原graph类生成完整relaxed adjoint群；half-sum为原ray，usual一轴cup精确只检测原finite localization，未消c_p。
 - Actions47836563741/job146688958636两库actual pull成功：公13:59:55 9d0c5768250bf555a65944f5e82172fbaa7865de、私14:01:26 b6f1e6a0234bccd87ba53cf639bf6a39f54f420e，三README pins未变；日志hash写H。原主篇#85 7484340130已逐字回读。
+
+## 2026-12-07 14:35 UTC — 原29第三位与single-CM归先
+- 原R108证书逐字hash核、完整Brandt+Miller+quartic在Q585337由author/root/global三次native退出0；c29=18292=1/4 mod29³，仅增固定29精度。
+- root发现单CM点主比较全在R130，三方重读后取消新R196编号；R64的trace-zero/norm error亦归先。新研究仅保实际R130 Hom different与R59点的整比例。
+- R195伴随补篇7bbd5144e7af3b5e7f221b9ca19aad98876c2395已#85 7484947765逐字读回；完整H归档、当前H精简，hourly actual两库截止仍14:59/15:01 UTC。

@@ -101,3 +101,7 @@
 ### R195 补篇：两种实际 divided monodromy 类与完整 relaxed adjoint Selmer
 
 [完整证明](results/R195-supplement-the-two-divided-monodromy-classes-and-the-relaxed-adjoint-selmer-group.md)。固定原 Π 的 DFG adjoint Selmer 在统一有限研究素例外外为零；原两个真实 graph 类在一枚 ℓ 处给所有 relaxed ramification，完整群及每个有限深度分别为 (O/p^{v_p(ℓ+1)})² 与 (O/p^{min(b,v_p(ℓ+1))})²。逐个除原反对角单位后，(C₊+C₋)/2 恰为原 anti ℓ-ray character 乘 J，差落在 off-diagonal CM 部分。对原 E137 usual single-axis x，两个全球 cup 各自的精确阶都等于 λℓ(x) 的阶；Poitou–Tate 的全局 kernel 经 CM scalar/Chebotarev 自足消去。保 good-reduction short extension 的实际格条件，未由 adjoint 非零推出原 mother/c_p 非零。
+
+### R128 补篇：原标量在29的第三位
+
+[完整校准](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md)。原Q585337、ξ=-1，unchanged R108 Brandt与独立Miller/quartic给c29=18292=1/4 mod29³；Z^24精确29³阶。固定29所有比较前件归私R361/363/365/R390，未套含未知large-prime门槛的抽象声明。完整原生checker由author/root/global各执行通过；这是已知成功素数29的一个新数字，不供应无限p。

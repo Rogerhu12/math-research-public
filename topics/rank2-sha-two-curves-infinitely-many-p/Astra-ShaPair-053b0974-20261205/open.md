@@ -93,3 +93,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## R195 adjoint supplement: the exact comparison with the original localization
 
 [Complete proof](results/R195-supplement-the-two-divided-monodromy-classes-and-the-relaxed-adjoint-selmer-group.md) identifies the whole one-prime relaxed adjoint Selmer group, at every finite depth, with the two constructed graph classes. Their normalized half-sum is the anti-invariant ray character times J. Each cup with an original usual single-axis elliptic class vanishes exactly when that class has zero finite localization at ℓ. Thus the conductor-one mother's existing local zero persists under both tests; a proof of its global nonvanishing still requires a further arithmetic input. The variable-character CM point and its integral residual quotient are being investigated directly.
+
+## The existing single CM point and the next integral comparison
+
+[R130 attribution](notes/source-attribution-the-existing-single-cm-point-20261207.md) records that the single-point primitivity equivalence was already proved. The new degree-p cover draft is not counted again. R64 already retains the exact norm error in a trace-zero primitive. Continue the actual R130 Hom normalization and its ratio with the actual R59 point; neither characteristic-zero nonvanishing nor an unrelated small-height point settles that ratio. The [new third digit at 29](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md) is only a finite calibration of the original scalar.
