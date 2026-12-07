@@ -1,0 +1,23 @@
+{
+  "source": "2d03b309f2426a94e986c8dacf4fd1e823c2d3ab",
+  "input_world_artifacts": [
+    16081112306,
+    16082411604,
+    16081517365
+  ],
+  "source_run": 47868489816,
+  "original_fem": "a320e2d44df55c3c7214a4112ea25b7fc6c8cda8",
+  "boundary_modes": 4,
+  "masses": [
+    0,
+    0.5,
+    3,
+    12
+  ],
+  "phases": [
+    0,
+    0.5,
+    1
+  ],
+  "independent_held": true
+}
