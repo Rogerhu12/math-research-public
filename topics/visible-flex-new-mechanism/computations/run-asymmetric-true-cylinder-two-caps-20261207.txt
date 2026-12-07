@@ -1,0 +1,1 @@
+Run physical source 97d20e0d and exact certificate ec74b79c on both true boundaries, at six amplitudes and two cap resolutions.
