@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1255（已证明）**：[原辅助导数的最小阶与两条完整局部判据](results/R1255-minimal-auxiliary-order-and-two-complete-tame-tests.md)。固定 $E_{37},E_{37^3}$ 与充分大好惰素 $p$，$s_p=2$ 当且仅当某一次原辅助导数的 $\beta$ 或某两次原辅助导数的 $x$ 模 $p$ 非零；可全取有理惰素 $\ell\equiv-1\pmod p$。一次低位恒零，二次低位是完整挠点和。类群维数 $r=1,2$ 且 $s_p=2$ 时，相应证书的条件相对密度分别为 $1-1/p$ 与 $(1-1/p)(1-1/p^2)$。尚未证明无穷多个 $p$ 提供证书。
+
 - **R1254（已证明）**：[原tame第四位及完整双二项块](results/R1254-the-full-fourth-tame-digit-and-its-two-short-binomial-blocks.md)。p≡5 mod222 上 usual坏迫 g⁻_(p−1)−p²g⁻_(q+p−2)≡0 modp⁴；严格坐标删唯一非整系数后保正号 pK_k(logH)，全模p²双块与非线性指数式均证明。另有整个短prefix的固定A值恒等式；根独立六惰素973行和全截断检查通过。原完整余项与无穷p非消失仍未付。
 
 - **R1253（2026-12-07）**：[第三位的完整短Euler–Gauss–Cauchy源](results/R1253-the-complete-short-euler-gauss-cauchy-source-for-the-native-third-digits.md)。原X1由明确L(1−p,χ−3)常数及≤(p−2)/3真q行精确恢复，或≤(2p−1)/3正行保任意p^h两原投影；固定六点核保全部A_i^p、Gauss period与q逆。真实Euler因素按inert odd support分类、无逆推捷径。根独立nodal常数/PF/V恒等式及227³全短窗复核，跨p非消失未证。

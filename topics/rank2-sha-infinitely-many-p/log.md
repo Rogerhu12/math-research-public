@@ -488,3 +488,5 @@ HANDOFF压至8785B并逐字归档R1249旧页，open同步R1250/51及尚待核的
 ### 2026-12-07 12:44:29 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整个通常Sha[p∞]=0；用已付parity先排divisible，再finite Cassels alternating消最后可能维数。更新HANDOFF/open至正式R1254、BSS core与全深稿的准确审核状态，旧HANDOFF逐字归档。真partial pull12:38:58 HEADde7663bdce7528a1b55e68ccf4ccc52e937671fd/run47822213435成功，两README相对53f7d681空diff，记录已读HEAD与下一截止13:35。私QUEUE12:39重核仍本会话进行中。exec12:38仍不可用，沿已授权CAS继续。
+
+2026-12-07 12:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜登记 [R1255](results/R1255-minimal-auxiliary-order-and-two-complete-tame-tests.md)。BSS原文从有限Stark分量经regulator到原Robert单位的未修正导数。全局有限Gras证明原Euler系统导数生成，投影素理想类成基时最小阶等于原类群维数。选有理惰辅助素，用实半线性类向量定固定p的精确相对密度；一次读高位、二次读完整低位均得通常Sha整个p部分为零。p变化时的非零仍待证明。
