@@ -125,7 +125,7 @@ for q,answer in targets.items():
 default(parisizemax,450000000);
 qs=[5,7,11,13];
 sets=[[-3,0,3],[-4,-1,5],[0],[-7,2,5]];
-absnorm1(z)=abs(if(type(z)=="t_POLMOD",norm(z),z));
+absnorm1(z,pol)=abs(polresultant(pol,lift(z),y));
 check35()={
   my(L=List(),levels=divisors(972));
   for(i=1,#levels,
@@ -135,7 +135,7 @@ check35()={
       for(k=1,#qs,
         my(z=1);
         for(e=1,#sets[k],z*=a[1+qs[k]]-sets[k][e]);
-        g=gcd(g,absnorm1(z))
+        g=gcd(g,absnorm1(z,mfparams(fs[j])[4]))
       );
       listput(L,[N,j,g])
     )
