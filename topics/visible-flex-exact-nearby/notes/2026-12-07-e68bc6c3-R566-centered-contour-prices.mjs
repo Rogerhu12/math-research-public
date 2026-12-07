@@ -36,13 +36,14 @@ const bore=product(sum(sum(p1,p2),p3),reciprocal(rho,13,100));
 const pole=scale(product(product(rho,mu),sq(reciprocal(a,44,100))),div(dec(5),dec(36)));
 const collar=bore[3]+pole[3]+mul(d,dec(6000));  // t^3 times regular cosecant
 if(collar>=dec(2000000000000000000n)) throw Error('collar');
-const five=process.argv.includes('--current-five-bands');
+const six=process.argv.includes('--current-six-bands');
+const five=six||process.argv.includes('--current-five-bands');
 const X=five?dec('2669.3'):mul(mul(dec('1.89'),dec('1.89')),dec('1847.842')),Y=mul(dec(five?'1.21582':'1.89'),dec(9350));
 function edgeChain(power) {
  const J=1n<<BigInt(power);
- const m1=9200n,m2=9200n,n1=16100n,n2=13700n;
- const cut=(j,m)=>(five?9n*j/20n:8n*j/25n)-m;
- function loss(m) {const a=m*478n*S/100000n;let term=S,t=S;for(let i=1n;i<=200n;i++){term=term*a/(S*i);t+=term}return ceil(600000000000000000000n*S*S,t)}
+ const [m1,m2,n1,n2]=six?(power>=17?[10000n,9800n,15900n,14400n]:[10200n,9600n,13900n,11500n]):[9200n,9200n,16100n,13700n];
+ const cut=(j,m)=>(six?27n*j/50n:five?9n*j/20n:8n*j/25n)-m;
+ function loss(m) {const a=m*(six?468n:478n)*S/100000n;let term=S,t=S;for(let i=1n;i<=200n;i++){term=term*a/(S*i);t+=term}return ceil((six?1000000000000000000000n:600000000000000000000n)*S*S,t)}
  const gain=j=>ceil(S,3n*j),k1=cut(J,m1),a1=cut(J,n1),k2=cut(k1,m2),a2=cut(k1,n2),c2=cut(a1,n2),s=gain(k1),t=gain(k2);
  const f=mul(loss(m1),gain(a1)),er1=f+loss(n1);
  const er2=mul(mul(X,s),mul(loss(m2),gain(a2))+loss(n2))+mul(f,mul(X,gain(c2))+loss(n2))+mul(X,loss(n1));
@@ -55,19 +56,19 @@ function asymmetric(left,right) {
     const ordered=ceil(mul(a.g[m],b.g[n]),BigInt(fac[i]));
     sum+=mul(X,ordered+mul(a.e[m],b.g[n])+mul(a.g[m],b.e[n])+mul(a.e[m],b.e[n]));
   }
-  sum+=mul(130n*mul(Y,Y),mul(ceil(a.g[2],2n)+a.e[2],ceil(b.g[2],2n)+b.e[2]));
+  sum+=mul(mul(dec(six?'25.73':130),mul(Y,Y)),mul(ceil(a.g[2],2n)+a.e[2],ceil(b.g[2],2n)+b.e[2]));
   return ceil(2n*mul(mul(dec('1.000001'),dec('1.000001')),sum),3n);
 }
 
 
-const ns=five?[21,20,19,18,17]:[21,20,19,18],li=ns.map(n=>1n<<BigInt(n)),id=ns.map((_,i)=>i);
+const ns=six?[21,20,19,18,17,16]:five?[21,20,19,18,17]:[21,20,19,18],li=ns.map(n=>1n<<BigInt(n)),id=ns.map((_,i)=>i);
 const rem=ns.map(k=>ns.map(l=>asymmetric(Math.max(k,l),Math.min(k,l))));
 const waves=rem.map(row=>row.map(r=>dec(8900)+mul(dec('2.01'),r)));
-const capsS=['.172044','.234316','.339802','.534608','.954852'].map(dec);
-const capsN=['.378647','.538705','1.623058','13.230034','156.270441'].map(dec);
-const highS=['.005114066','.005830778','.006770836','.008173336','.010587339'].map(dec);
-const highN=['.011460403','.014019501','.024417608','.069433718','.234807468'].map(dec);
-const nu=['41.921','70.786','125.036','230','432'].map(dec);
+const capsS=['.172044','.234316','.339802','.534608','.954852','2.01152'].map(dec);
+const capsN=['.378647','.538705','1.623058','13.230034','156.270441','733.667098'].map(dec);
+const highS=['.005114066','.005830778','.006770836','.008173336','.010587339','.015324261'].map(dec);
+const highN=['.011460403','.014019501','.024417608','.069433718','.234807468','.505141545'].map(dec);
+const nu=['41.921','70.786','125.036','230','432','829'].map(dec);
 const rt=dec('.816497'),inv3=dec('.577351'),e=(side,i,j)=>side[Math.max(i,j)];
 function mix(left,right,i,j) {
  let fee=0n;
@@ -95,16 +96,16 @@ for(const k of id){
  for(const l of id)hh+=ceil(mul(inv3,mul(highN[k],mul(waves[k][l],highS[l]))),li[k]*li[l]);
 }
 if(hh>=dec('.0526'))throw Error('exceptional diagonal');
-const limits=five?[[892,921,977,1098,1482],[921,922,979,1103,1511],[977,979,985,1122,1634],[1098,1103,1122,1215,2255],[1482,1511,1634,2255,6895]]:[[1379,1439,1648,2750],[1439,1581,2290,6626],[1648,2290,5389,25427],[2750,6626,25427,146770]];
+const limits=six?[[974,1003,1060,1187,1600,3501],[1003,1004,1061,1187,1602,3521],[1060,1061,1063,1190,1609,3607],[1187,1187,1190,1198,1637,4013],[1600,1602,1609,1637,1804,6479],[3501,3521,3607,4013,6479,51437]]:five?[[892,921,977,1098,1482],[921,922,979,1103,1511],[977,979,985,1122,1634],[1098,1103,1122,1215,2255],[1482,1511,1634,2255,6895]]:[[1379,1439,1648,2750],[1439,1581,2290,6626],[1648,2290,5389,25427],[2750,6626,25427,146770]];
 for(const i of id)for(const j of id)if(B[i][j]>BigInt(limits[i][j]))throw Error('complement cost exceeds table');
-const hu=(five?['.232','.236','.250','.305','.513']:['.220','.225','.247','.355']).map(dec),w=five?[35n,40n,50n,70n,110n]:[20n,24n,40n,80n];
+const hu=(six?['.288','.292','.307','.365','.591','1.484']:five?['.232','.236','.250','.305','.513']:['.220','.225','.247','.355']).map(dec),w=six?[65n,70n,90n,120n,225n,750n]:five?[35n,40n,50n,70n,110n]:[20n,24n,40n,80n];
 for(const i of id)if(h[i]>hu[i])throw Error('sparse cross exceeds table');
-if(id.reduce((ss,i)=>ss+ceil(mul(hu[i],hu[i]),w[i]),0n)>mul(dec(five?'.0891':'.0879'),dec(five?'.0891':'.0879')))throw Error('weighted cross');
-// Lower Taylor bound of sin through degree seven; x<.4 at all cuts.
-const thresholds=five?[384n,1152n,1280n,1536n,2816n]:[384n,3072n,7168n,32768n],piLo=3141592653589793238n*S/1000000000000000000n;
+if(id.reduce((ss,i)=>ss+ceil(mul(hu[i],hu[i]),w[i]),0n)>mul(dec(six?'.096':five?'.0891':'.0879'),dec(six?'.096':five?'.0891':'.0879')))throw Error('weighted cross');
+// Alternating sine lower bound through degree seven; x<1 at all cuts.
+const thresholds=six?[384n,2400n,2600n,2600n,3600n,17000n]:five?[384n,1152n,1280n,1536n,2816n]:[384n,3072n,7168n,32768n],piLo=3141592653589793238n*S/1000000000000000000n;
 const dLo=id.map(i=>{const x=piLo*thresholds[i]/li[i],x2=mul(x,x),x3=mul(x,x2),x5=x*x/S*x/S*x/S*x/S,x7=mul(mul(x3,x2),x2);return 2n*li[i]*(x-ceil(x3,6n)+x5/120n-ceil(x7,5040n));});
 const diag=dLo.map((d,i)=>d-w[i]*S-B[i][i]*S), off=B.map(row=>row.map(x=>x*S));
-const piv=five?[1480n,5600n,5600n,5400n,500n]:[1013n,15654n,35546n,8586n];
+const piv=six?[1300n,12000n,13000n,12800n,15000n,500n]:five?[1480n,5600n,5600n,5400n,500n]:[1013n,15654n,35546n,8586n];
 for(const i of id){
  if(diag[i]<=piv[i]*S)throw Error('positive pivot');
  for(const j of id.filter(j=>j>i)){
