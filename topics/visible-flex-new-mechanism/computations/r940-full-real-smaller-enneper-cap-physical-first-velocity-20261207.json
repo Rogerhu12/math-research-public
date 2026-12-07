@@ -1,0 +1,17 @@
+{
+  "source": "2c99049c03d7530757ef239206fba3df2d82844a",
+  "workflow": "a2985e59d3387c5da51e015c0d62117ac0b42a58",
+  "analytic_upper": "q=1.075, F_t=Rz(-t) F(p,u+t), native parameter t",
+  "source_artifact": 16036729850,
+  "source_run": 47769332293,
+  "full_reference_radius": 0.4795,
+  "hard_anchor_radii": [
+    1.075,
+    1.055,
+    1.02,
+    0.975,
+    0.895
+  ],
+  "mandatory_boundary": "only independent analytic upper points; the raw PL cut remains free",
+  "goal": "nested physical chord projections and acceleration-normalized continuum stress candidates; no inference of C2-continuous temporal differentiability"
+}
