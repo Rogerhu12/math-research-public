@@ -1,0 +1,8 @@
+{
+  "source_commit": "253880953de056c09a55ae25bb258db6e2474756",
+  "retained_current_manifest": "results/runs/47777281390/extension-1-read-a30-M13-third-saddle-section-and-signed-same-thickness-barrier/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199978885,
+  "registry_sha256": "5d65df3c9569351299c82a2280bb2b5cf939de42679d25176b567802b4407600"
+}

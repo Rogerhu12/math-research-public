@@ -9349,6 +9349,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47761635857/extension-4-rules-refresh/run.json",
+      "bytes": 1700,
+      "sha256": "55353f7ee139208a9e3949932bfc1c8cd144b61e9d73133793ff9a2c0c6ce266",
+      "git_blob": "7ab5335db9c0305d1b63565f3bc1c717bfc936c5",
+      "source_commit": "253880953de056c09a55ae25bb258db6e2474756",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47765862921/extension-1-read-H060-fixed-free-4131-measured-controls-from-105-toward-120/run.json",
       "bytes": 2112,
       "sha256": "e89a452fdcba9012eb649d743a01f7ce8f26cb33dab489406cee4b04a1f98f0c",
