@@ -95,3 +95,26 @@ The factor $L_x$ converts the true kernel from ordinary to normalized spatial me
 This is the total variation of the derivative at fixed optical time, with the singular part on each fixed material-time knot included. It permits separate directional estimates of the two terms and an actual spectral sum for the intermediate orders nearest the tail. The charged powers or rates in these formulas concern the two R518 reference lines on the full negative band; matching to the true positive caps requires their separate port estimates.
 
 [All-frequency reference waves](../results/R523-finite-reference-waves-and-the-first-interaction-on-the-locked-negative-band.md) · [Full Born operators at material seams](2026-12-07-e68bc6c3-R540-complete-born-remainders-across-material-jet-jumps.md)
+
+## Integral of both physical columns on the complete moderate media
+
+A direct enclosure of the two logarithmic column sums on the selected R540 fields improves the full all-frequency impulse bound to
+\[
+ \sqrt{z(s,x)z(t,x')}\,|G(s,x;t,x')|<7804.220 .
+\]
+It applies to the same ordinary optical space measure and the same physical weak impulse as above. In particular one may replace \(9306906\) by \(7804.220\) in the stated bound for \(C_{\ge4}\).
+
+Use \(B=-B_{22}\), \(P=v_\tau/w\), \(A=v_\theta/w\), \(M=B_{12}\). The pointwise nonnegative choice of logarithmic integrand, after removing \(\tfrac12|(\log z)'|\), is the maximum of zero and
+\[
+ \frac{|g|+|d|}{2}+\ell z e^{.015657},\qquad
+ \frac g2+\frac{e^{.385036}}{\ell B}\left(2z+
+                    \frac{3w^2|F|}{Wz}\right),
+ \quad
+ g=-u+\frac{2P(z^2-w^2F/W)}{wB},\quad
+ d=\frac{2z(A-MP/B)}{\sqrt W}.
+\]
+These are the two distinct material columns of the impulse inequality. The maximum is taken over the complete angular cells before radial integration. The field observer reads the signed physical-radius oracle and the SHA-verified 27cddce base polynomial. It intersects each element's coefficients with the R540 pointwise bounds for the new scalar, including both pulses. Its 2952 closed subintervals cover from \(0.000100000001\) past the south turning center to that distance before the north turning center. They split at both pulse boundaries, both radial-balance cuts and the R500 switch. The 256 closed angular cells use all 97 Möbius coefficients, the derivative allowance for every frequency across each closed cell, and the even reflection. The directed logarithmic integrals are below \(1.88220005331472\) and \(.76553475284329\), respectively.
+
+At both uncharged root ends the actual inward distance is at most \(T=.000101\). The R531 germ gives \(2t<z^2<22t\), \(|u|<.41\); neither R540 pulse intersects these ends. In the two formulas above use \(|P|,|A|\le2.106,\quad B>.387,\quad |M|<1.143,\quad W>.63,\quad w>.995,\quad w^2<2.969,\quad |F|<2.1\,10^{-8}\). They imply the upper bound \(.22+13.5z+20(2.1\,10^{-8})/z\). Its integral is less than \(.000065075\) at each end. Thus the full regular logarithmic gain is below \(2.647864956\). For a pair enclosing the switch the adverse curvature factor is less than \(.395\exp(2.932+4.030)<417.01846\); same-side pairs have the smaller bounds displayed above. At the final *material* time used to recover displacement, \(w,z\) are constant in angle. Therefore \(\sup f/\inf f\le\sqrt{4.42428/.63}<2.650032\). The product of these factors, the exponential of the full gain and the initial half-impulse factor proves the claim.
+
+[Physical radius and clock cells](2026-12-07-e68bc6c3-R540-riemann-true-metric-panels.mjs) · [Closed angular observer](2026-12-07-e68bc6c3-R540-riemann-angular-prices.py) · [Directed endpoint prices](2026-12-07-e68bc6c3-R540-riemann-integrated-prices.mjs) · [Integral receipt](2026-12-07-e68bc6c3-R540-riemann-integrated-prices-receipt.json)

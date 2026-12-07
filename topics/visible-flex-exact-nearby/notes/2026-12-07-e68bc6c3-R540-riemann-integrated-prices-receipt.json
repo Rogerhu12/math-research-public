@@ -1,0 +1,24 @@
+{
+  "base": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "objects": [
+    "R540 m=3",
+    "R540 m=7"
+  ],
+  "integral": {
+    "trimmedSouth": 1.8822000533147176,
+    "trimmedNorth": 0.7655347528432778,
+    "peak": 4.873595921909278
+  },
+  "prices": {
+    "rows": 2952,
+    "closedAngularCells": 256,
+    "endpointT": 0.00010100000000000002,
+    "oneEndpointLog": 0.00006507449767436127,
+    "south": 1.8822651278123945,
+    "north": 0.7655998273409644,
+    "log": 2.6478649551533593,
+    "variation": 417.0184585466392,
+    "amplitudeRatio": 2.650031446354301,
+    "kernelConstant": 7804.219024252577
+  }
+}
