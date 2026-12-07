@@ -629,3 +629,8 @@ At such a pole \(a_0=U/V\) is a local cube since \(a_0\equiv\pm1\bmod q,\ q\ge5\
 The previously chosen active prime \(q\ge5,\ q\ne p,\ell\) shows \(B[P](K)=0\) by its order-three inertia, so restriction on global \(H^1\) is injective. Thus one obtains the order bound (1) on \(C^{(2U)}\) over a cyclic degree-\(P\) field when \(W=U\), and on \(C\) over fields of degree at most \(2P\) and \(6P\) in the two directions respectively. In fact these maps preserve the orders of the full subgroup \(B(\mathbf Q)/P\).
 
 The two specializations also give an independent lower bound free of heights. Let \(m_u\) be the maximum, over \(q\mid u\), of the order of \(R_8\) in \(E_8(\mathbf F_q)/P E_8(\mathbf F_q)\), with maximum one for an empty set; define \(m_v\) in the same way. Reduction gives \(\#\langle Q_+,Q_-\rangle\ge m_u m_v\) modulo \(P\): the two selected primes see opposite coordinates, and each remaining coordinate specializes to a two-torsion point. Thus if both maxima are \(P\), the two sections retain the entire group \((\mathbf Z/P)^2\) under each applicable inverse transport above. This assertion uses their reductions before passing to the extension and the already established injectivity on the rational Kummer classes.
+
+
+## 应用补充：同一严格极点的基本 Heegner 点与全层正交
+
+完整证明见同母附页[严格Heegner与固定CM消费者](R2112-heegner-strict-pole-consumers.md)。上述真实逆类的全局阶直接强迫原扭上基本Heegner点的全局反不变部分与各严格极点的可除性；固定四CM靶的基本点指数给真实Sha消杀及全P局部正交消费者。最后的奇偶计算还给临界r+t=2/3时原曲线的Selmer corank与Sha有限商；不以corank三冒充真秩三。原正文全部点、饱和秩与二/三下降证明保留。

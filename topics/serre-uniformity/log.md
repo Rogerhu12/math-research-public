@@ -289,3 +289,17 @@ R1931上次重建成功3b18de844adc8648c1bb38865936a9e61ba3dc3a/blob7b99480216d5
 
 
 18:11 R2114附页CAS报GraphQL UNKNOWN，立即重跑实际双pull；2026-12-07 18:12:08 UTC公库实际git pull --rebase成功HEAD43f7b8903cdc95bfff34e2bdd2c840ee7f38f793；18:12:15私库成功HEAD52bc5b03342afafdf0d5ebfade6e2cd8036111dc。run47758374113/job146869481157全setup至cleaning日志root亲读；私库真实fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤19:12 UTC。 失败树不重放，按fresh六guard重建后再写。
+
+
+## 2026-12-07 — R2112严格Heegner与固定CM的完整P正交
+
+**R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。匹配逆类真阶p^a迫(1−c)Y_H全局p^a可除及每原pole的Y_H局部p^a可除，Tam自动槽与真norm-one约化测试均付。b=140/700/980/4900且u,v>1、全部pole非裂时全p>37排；两rank1以H=Q√−59的基本Heegner指数<10认证Sha_p=0，不用rank1BSD。仍在u,v>1下，任实际CM靶rank r、Sha_p=0且r+t=2/3，原C的p∞Selmer corank恰r+t、Sha有限商零；r+t=2真rank2且Sha_p=0。rank1靶t=1/2时原G在每split惰M pole都须完整P可除。一般变化靶与全部相容局部条件仍留。
+
+root完整审读Heegner主体及各追加。Matar–Nekovář1808.09544v2原(0.3)/(0.12)、Jetchev基本点光滑分量引理、GJPST的GZ式(3.2)/(3.5)、Prop3.18/Lem3.19直接查刊本。其有错误的旧Galois消杀不使用，改用Matar–Nekovář；新Wan rank1BSD不使用。Mazur–Rubin2007原Th1.4及Prop2.1直接全文核，独立支持奇偶和有限Sha商；不假称2023勘误已读。
+
+固定两CM实际a_j以点计数及Euler递推至40000独算；四固定底幂以BigInt舍入复算，十二/十三项交错级数与有理π/sqrt界精确核通过。B_j给导数区间(3.956718732,3.961459000)、(4.463856791,4.467532618)，twist值2.192126089、0.670156420且误差<4.61e−7。1000格有理上下Riemann和给Omega1在4.205684272与4.207408252间，两生成点精确在曲线上且两次倍点的h落(117,118)/(432,433)，用有理e上下界核；足以指数<10。Cremona allgens/opt_man/allbsd原行与其全生成、rank0 exact约定根直接取阅，rank1 analytic Sha小数未作证明。
+
+R2114两指定P类附页成功2a97da757ffd83b2b2d2e91ca628663e31d7d38f：附页blob7d5e575533c49260855c4df392d2d2cf55435483、母稿blobab21cdf64c81714e6b030ab2a808f91c681bd978，二文件不可变全文同文。18:18用户API403后统一退避，18:34单probe恢复；期间继续固定证明。18:38环境切换使root V8缓存全丢，18:39从main98579870bf1601f0a95fa5226a4b535ce38fdfc3重新取全五元与两母稿；七blob均与已推版相同，未以丢失缓存重做旧结论。执行器一度恢复但workspace满，随后断；已登记证明与审核证据仍在本次日志及不可变源。
+
+
+最终Heegner冻结5d9b76775e766ca01d9a0e248413dfee3a684d53/blob191e6e100081dbb95611571509a00848e4789dec，全34033字符；2854字符奇偶追加root逐字独核。正式附页以c691基础源完整证明加root独立第8节表达同一全P加强，第9节记录独立固定证书。基础源中的§8口头指前述局部正交段，正式标题已明确，未把此文字编号当额外结论。

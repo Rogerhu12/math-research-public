@@ -273,3 +273,9 @@ q分裂M时两个本地比较为同一A1的互逆三次扭；非平角会迫π=b
 
 **R2114应用补充：两指定p类、加权Fermat与真实复合完全分裂**：[同母附页](results/R2114-p-primary-ideal-classes-and-weighted-contact.md)。不需匹配或uv平方，原F的H±真P虚单位及两实际理想受两侧2、单1728的2与2+√3、原p深度检测；各完整P阶/中间阶与同域多p积均付。指定指数E|P给logA≤4√(E/P)log(16H)+3log2；E<P迫primitive商整立方部分>H^(5/4)。最高层X*的余质量G*须在L_C L_b或L_C M((P))全裂，log(X*/G*)≤1.5log27+24√(E/P)log(16H)；三真实探针给48/p、6/p、24/p并迫G*>1。任大指数与全部分裂相容仍留。
 局部Smith检测先在原P层保持类，所有探针秩来自同一两理想；仅缩到p层会丢阶。非立方质量用Norm(γ−1)，大立方分裂质量用γ的三次最小多项式判别式，各自全局高度只付一次。剩余的完全分裂者按实际b是否当地立方分为L_C L_b与L_C M((P))，后者有q≥P²−P+1。48/p等改进须原非剩余或p深度条件；未满足时只用一般24√(E/P)。全部相容的大类群、大G*与任变导子仍在原量词内。
+
+
+### R2112基本Heegner与两实际局部结构
+
+**R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。匹配逆类真阶p^a迫(1−c)Y_H全局p^a可除及每原pole的Y_H局部p^a可除，Tam自动槽与真norm-one约化测试均付。b=140/700/980/4900且u,v>1、全部pole非裂时全p>37排；两rank1以H=Q√−59的基本Heegner指数<10认证Sha_p=0，不用rank1BSD。仍在u,v>1下，任实际CM靶rank r、Sha_p=0且r+t=2/3，原C的p∞Selmer corank恰r+t、Sha有限商零；r+t=2真rank2且Sha_p=0。rank1靶t=1/2时原G在每split惰M pole都须完整P可除。一般变化靶与全部相容局部条件仍留。
+逆类的阶保持同一原曲线、同一个P；先用Matar–Nekovář精确指数消杀再消全局指数，不假定p好约化或p不歧H。pole局部真正p^a可除另需所有非零Smith长度≥h，不能只由阶不等式普遍推出。四固定CM的rank0部分与旧小支撑证书去重，rank1部分直接计算基本点指数；不调用未经核实的新rank1BSD。两局部结构的交在q=1(P)保留unit线，在q=−1(P)为零；正交与奇偶使用同一全局Weil配对。r+t=3只给corank三及Sha模div零，未排可能可除Sha。各处真正全P条件均相容时，原异常量词仍开放。
