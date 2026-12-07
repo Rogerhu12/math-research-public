@@ -267,6 +267,10 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py
             /topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json
+            /topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_full_cutoff_shoulder_curvature_and_vertical_capsule_transversality_by_one_dimensional_exact_rational_inequalities.py
+            /topics/visible-flex-new-mechanism/computations/20261207-area-and-circumference-coordinates-on-the-height-matched-closed-racetrack-with-two-true-saddles-and-two-positive-caps.json
             /topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py
@@ -284,14 +288,46 @@ jobs:
         run: |
           python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py)" = 'aef389a1727f0b148d224d7363468975b647e1a7'
-      - name: Fit the entire off-axis positive disk and both full radial mirror meridians at a common length
+      - name: Construct the entire new closed fields and register both precise open cores
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json output donor
+          mkdir -p previous output
+          python topics/visible-flex-new-mechanism/scripts/r940_bound_the_full_cutoff_shoulder_curvature_and_vertical_capsule_transversality_by_one_dimensional_exact_rational_inequalities.py | tee output/entire-shoulder-curvature-and-support.json
+          prior="$(gh api 'repos/Rogerhu12/math-research-public/actions/runs?head_sha=4ebfcbed1d6d5cd84d206d2dbfe4c2bab1272965&event=push' --jq '.workflow_runs[] | select(.name=="Compute the actual whole reference and complete physical sphere coordinates") | .id' | head -n 1)"
+          if test -n "$prior"; then
+            gh run watch "$prior" --exit-status || true
+            ar="$(gh api "repos/Rogerhu12/math-research-public/actions/runs/$prior/artifacts" --jq '.artifacts[] | select(.expired==false) | .id' | head -n 1)"
+            if test -n "$ar"; then gh api "repos/Rogerhu12/math-research-public/actions/artifacts/$ar/zip" > prev.zip && unzip -qo prev.zip -d previous; fi
+          fi
+          if ! find previous -name 'complete-two-negative-shoulders-and-two-anisotropic-positive-caps.npz' | grep -q .; then
+            python - "topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py" "topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json" previous donor <<'PY'
+          import runpy,sys,numpy as np
+          sys.argv=sys.argv[1:]
+          try:
+              runpy.run_path(sys.argv[0],run_name='__main__')
+          except BaseException as exc:
+              tr=exc.__traceback__
+              while tr:
+                  d=tr.tb_frame.f_locals
+                  if isinstance(d.get('layers'),np.ndarray):
+                      np.savez_compressed('output/retained-actual-subwidth-shoulder-checkpoint.npz',**{k:d[k] for k in ('sample','layers','checks','wall','newwall','small') if k in d})
+                  tr=tr.tb_next
+              raise
+          PY
+          fi
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py)" = '3b142c5cc5b87ea6d789e848b0134da5a5f08db9'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py)" = 'bd4f38ed73493bb43bc7fb85fe6cd76b56d3fade'
+          python topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py topics/visible-flex-new-mechanism/computations/20261207-area-and-circumference-coordinates-on-the-height-matched-closed-racetrack-with-two-true-saddles-and-two-positive-caps.json output .
+          python topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py topics/visible-flex-new-mechanism/computations/20261207-area-and-circumference-coordinates-on-the-height-matched-closed-racetrack-with-two-true-saddles-and-two-positive-caps.json output .
+
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: whole-closed-racetrack-two-saddle-shoulders-and-two-off-axis-positive-caps-${{ github.run_id }}-${{ github.run_attempt }}
-          path: output/
+          name: complete-true-hard-shoulders-and-positive-spindle-atlas-on-one-closed-racetrack-carrier-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            output/
+            previous/
           retention-days: 60
 
   native_dual_pulls:
