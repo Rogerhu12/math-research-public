@@ -17,9 +17,9 @@ art16099297713/235616405B/SHA40be6258621bdad9d35f7b70299235ba1eca4555dc3dbd2cbb6
 ### 新两腰参数实际通过，513参从末场继续
 
 [真实原物审计](notes/2026-12-07-two-closed-waist-parameters-pass-the-original-complete-material-and-spatial-audits.md)：47906565718/J146932521529，16566活动站，131真实中央墙层；hard注册9.318e−14/新hardg1.133e−14，参数FD2.953e−9，真空间一阶1.212e−10/二阶3.668e−8，角零边界全部0。art16097782543/SHA7291d8bbf97f6a0786b9d945cbca5da81e706920c17610f476186cfc78ebec26。原YAML零jobs/错误131层adapter零科研失败完整保留。
-此独立审计field不替换16步实际parent。新核da713533保持真弱圆座和全硬g；根正在把严格闭合区间和退化GC局部支撑证成文，已有nonanalytic肩结论不重复。
+此独立审计field不替换16步实际parent。新核da713533保持真弱圆座和全硬g；[严格闭合和局部GC支撑证](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md)已推db3453d5；辅助强κ界不能套真弱κ=1/300；当前闭合点及其开邻域有效，整试参盒尚未自动认证。
 
-唯一触0ff7fcb8983ea1867ed30aa2879e5d69a085e984；源bbd7ac33f584d1785fe7d284a6d4ff5848f6229c；host actual-six-hard-shape-parameters-joint-sphere.yml。513参：243F+243Q+19内径+1真模+4帽+2腰+D；全保parent工作约束，16outer/8exchange/4200s。新run先读原触发，不盲重触发。
+原新run **47914830454/J146961756133** 正在继续；修正触47ca505a2a715c8c3b3178d004dc61cf6df11aad、源055dffb6622bfbac3ef5d22d5cb4455e21c1d9fb。首0ff/run47913910362在新锥前遇parent浮点数组整数标签，44.33s/0锥0步；已校验无损cast并保持全部约束。host actual-six-hard-shape-parameters-joint-sphere.yml。513参：243F+243Q+19内径+1真模+4帽+2腰+D；全保parent工作约束，16outer/8exchange/4200s。新run先读原触发，不盲重触发。
 
 ### 仍须真正完成的命题
 
