@@ -369,3 +369,9 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [Rolling-ball constraints on every plane of a mirrored double](results/R940-an-inward-rolling-ball-diameter-and-an-opposite-mirror-ball-bound-constrain-every-plane-of-a-reflected-disk-double.md). A single maximum-radius screen controls all smaller thickness ratios. Finite measurements on the positive-exit disk locate two conflicting plane heights for the less restricted normal orientation.
 
 - [R940：完整材料相位与径坐标的 reach 必要门及实际XYZ导数](results/R940-complete-material-orbit-and-radial-coordinate-reach-constraints-with-their-physical-derivatives.md)：全闭g的S1量词、1ppm比例和完整转置已证；原47747238116两全盘布局发现正K盘自身相位缺口.2449867，活动分支FD尚未称机器核完，不继续该供体。
+
+- [An explicit nonreal second harmonic gives a twisted disk](results/R940-a-nonreal-Hopf-invariant-gives-a-smooth-two-harmonic-disk-with-rotating-principal-data-and-explicit-entire-radial-evolution.md). The complete radial evolution supplies a true negative-curvature donor with changing principal directions.
+
+- [A common nonradial metric on four simultaneous physical Cauchy sectors](results/R940-four-sectors-common-to-all-phases-of-a-twisted-donor-support-an-exact-nonradial-metric-and-detect-unmarked-motion.md). The construction extends all phases over a whole circle. Any exact closed extension can have a congruent unmarked initial image at only finitely many times.
+
+- [Nine physical phases on the first nonradial shoulder](results/R940-a-nonradial-physical-shoulder-on-nine-material-phases-retains-a-single-prescribed-metric-and-both-angular-spatial-derivatives.md). Independent angular differentiation gives a fixed-metric Gram error of 2.25e-11 on the finer grid at width 0.18. The actual second derivatives, phase comparisons and a separate complete receiver price are retained.
