@@ -6,7 +6,8 @@ import {physicalRadiusOracle} from './2026-12-06-e68bc6c3-R487-low-schur-physica
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
 const [file,sha,dir]=process.argv.slice(2);
 const P=readVerifiedPhysicalCache(file,sha),R=P.makeRuntime(),T=R.times.at(-1);
-const O=physicalRadiusOracle(P.metricData,R.state.gamma,R.state.cfg.lambda_metric,{averageLogWidth:'.00002'});
+// These are the exact binary64 parameters of the verified 27cddce packet.
+const O=physicalRadiusOracle(P.metricData,4.061398403453756e-6,6.581255954053919e-7,{averageLogWidth:'.00002'});
 const {ONE,upper}=pairedFieldPrimitives();
 const grid=Array.from({length:513},(_,i)=>T*i/512);
 grid[0]=0;grid[512]=T;
