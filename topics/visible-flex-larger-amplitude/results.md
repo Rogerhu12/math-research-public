@@ -6,6 +6,10 @@
 
 ## 新增结论
 
+- [R1383](results/R1383-a-finite-rotational-sector-reduces-a-macroscopic-movie-to-one-static-closure.md)：**已证强腰常曲率扇区的静态闭合归约**。显式单调截断保全带 reach=1/3.82 和四标绝对材料下界>.53295；两个固定C²微标的整个quarter轨道各在真局部旋转区，唯一两奇点弦长变化付δE>0。任何包含该真带、具有全局内禀相移且严格reach>D/10的一个静态闭体，足以给固定g的完整宏幅厚电影。这样的闭体及最终数值/mesh仍未付。
+
+- [R1382](results/R1382-the-opposite-rolled-polar-disk-forces-a-strict-radius-slope-beyond-one.md)：**已证指定双滚平帽的普遍严格坡度障碍**。任何径向g的C²精确外接在一整邻圈K≤0、向外r_s>1；完整平展直线定理排任意额外平环。故限制|r_s|≤1的参数化不能接R1330相反双滚帽，不排单滚/其他帽、不推出C0 Gram误差下界。
+
 - [R1381](results/R1381-an-exact-embedded-moving-shoulder-of-full-width-on-the-strong-waist.md)：**已证同一强腰环带的全部精确几何条件**。固定显式g、整个λ∈[0,1]全角非线性Cauchy解与强C²像变；曲率恰3.82、含两真实边界reach恰1/3.82、δmat>.2152D_band、δE>0，完整有理核真实通过。完整闭帽/整闭D与法管仍缺，97→193→385数值末层反升另诚实列出，未当完成。
 
 - [R1380](results/R1380-a-full-circle-curvature-bound-and-a-short-axis-obstruction-on-a-repaired-strong-waist.md)：**已证真强腰的短轴特征障碍**。指定c=2.55修复g在v≤.039全角C<3.58，但同一R1304腰正则延拓到.045强迫|ℓ|>7.72；640/1152箱有理核真实通过，排该快速回归目标的足厚闭延拓，不排一般弱支/别g。
