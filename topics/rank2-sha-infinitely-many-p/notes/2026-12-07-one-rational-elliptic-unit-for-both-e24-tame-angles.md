@@ -68,3 +68,27 @@ $$
 For the first formula $[p]$ acts on every primitive mark as $[-1]$, and $U(-P)=U(P)^{-1}$. Evaluation at $O$ fixes the constant by pairing $Q$ with $-Q$. For the other two, the actual Galois orbit on $E'$ is the kernel of $w$ in $(\mathcal O_K/(72))^\times$ acting on the base mark. This follows directly from $g:P'_1\mapsto[g/w(g)]P'_1$ on $g\equiv1\bmod2\delta$. A top dyadic element congruent to $1\bmod36$ with $w(g)=-1$ makes $[2]\mathcal P$ stable under $[-1]$. A top ternary element congruent to $1\bmod(72/\delta)$ with $w(g)=\omega$ makes $[\delta]\mathcal P$ stable under $[\omega]$. The former kills the pushforward of $\operatorname{div} f$, the latter the pushforward of $(2-[\omega]^*-[\omega^2]^*)\operatorname{div} f$. The constants are $1$ by the values on $E'[2]$ and the inverse pair on $E'[\delta]$. These arguments allow pushforward multiplicities. In particular the complete dyadic norm of the rational mother function carries no residual scalar.
 
 The primitive criterion of the original source requires a nonzero complete coefficient modulo $p^3$ at infinitely many varying $p$, or another usual-Selmer detection result. Equations (1)–(7) place the two tame angular tests on the rank-two curve and give their exact common rational distribution. They do not establish such horizontal nonvanishing.
+
+## An explicit rational function before convolution
+
+There is also a formula for $U$ requiring only the elementary degree-six quotient
+$$
+ W(P)=y'(P)^2/x'(P)^3=1-648/x'(P)^3,\qquad
+ \operatorname{div}W=2[E'[2]]-3[E'[\delta]]+[O].
+$$
+Brackets around a kernel mean the sum of **all** its geometric points, including $O$. For $\mathcal D=\operatorname{div}U=\sum_T m_T[T]$ both kernel-sums convolved with $\mathcal D$ vanish by the two pushforwards in (7). Hence $\mathcal D*\operatorname{div}W=\mathcal D$. Evaluation at $O$ fixes the factor by $W(-T)=W(T)$ and $m_{-T}=-m_T$. We obtain, exactly on $E'$,
+$$
+ U(P)=\prod_T W(P-T)^{m_T},\qquad
+ D'\log U(P)=3888\sum_T\frac{m_T}{x'(P-T)y'(P-T)}.              \tag{8}
+$$
+Indeed $D'\log W=6(x'^3-y'^2)/(x'y')$. Every factor in (8) uses the original divisor multiplicities. For any rational function $H$ for which the expression is defined, write $[H](P)=\prod_T H(W(P-T))^{m_T}$. In particular $[W]=U$, with $W$ in the bracket denoting the identity variable. If $L_2,L_\delta$ are the rational maps induced on the variable $w=W$ by $[2],[\delta]$, then $[H\circ L_2]=[H\circ L_\delta]=1$ by the same pushforwards. The duplication and $\delta$-division formulae give
+$$
+ L_2(w)=\frac{(8w^2-36w+27)^2}{(9-8w)^3},\qquad
+ L_\delta(w)=\frac{w(8w-9)^2}{(4w-3)^3}.
+$$
+For the latter use $x'([\delta]P)=-x'(P)(4W(P)-3)/3$. Applying the last two identities to $H(w)=w,1-w$ gives
+$$
+ [9-8w]=U^4,\qquad[1-w]=U^9,\qquad[4w-3]=U^3,\qquad
+ [8w^2-36w+27]=U^6.                                             \tag{9}
+$$
+For instance, with $A=[w]$, $B=[9-8w]$, $C=[8w^2-36w+27]$, $D=[4w-3]$, $V=[1-w]$, the four relations are $C^2=B^3$, $AB^2=D^3$, $VA^3=B^3$ and $V=D^3$. The root constants are $1$ at $O$: each new factor is finite and nonzero at the primitive $72$-marks, since the excluded fibres are supported on points of lower $2,3$-power order. These identities retain the entire weighted product and do not evaluate an isolated branch at a constant.
