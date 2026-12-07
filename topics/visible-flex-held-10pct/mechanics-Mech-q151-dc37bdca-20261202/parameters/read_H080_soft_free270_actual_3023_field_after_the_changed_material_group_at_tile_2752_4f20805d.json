@@ -1,0 +1,27 @@
+{
+  "archive": {
+    "run_id": 47747641183,
+    "job_id": 146393076578,
+    "source_commit": "d16e0a3e97b0cae0e7da33890d7ef7452227db31",
+    "archive_id": 16044008190,
+    "archive_name": "q151-extension-47747641183-1-H080-soft-free270-finish-five-current-material-trials-from-tile-2752",
+    "archive_bytes": 881843,
+    "archive_sha256": "a0d1894b1adb865632ff987ca5bd01ec04e5167dd2d92533a5a3ee45a499f88c"
+  },
+  "run_id": 47747641183,
+  "job_id": 146393076578,
+  "source_commit": "d16e0a3e97b0cae0e7da33890d7ef7452227db31",
+  "case": "H080-soft-free270-finish-five-current-material-trials-from-tile-2752",
+  "worker": [
+    "scripts/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d.py",
+    "4efd6daf8146277ca66e5a70198e81a8e9ecc4ffb209746997a992fdcafa3b16"
+  ],
+  "worker_plan": [
+    "parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d.json",
+    "888226c73136fb1a433d71f071edc30684696ec92a20b231a26dce7a1007d94d"
+  ],
+  "worker_job": [
+    "parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d_job.json",
+    "3ec483c21d155f60d42659513da0ec1689de8622f2adbe1dd8ea647e3b90cca6"
+  ]
+}

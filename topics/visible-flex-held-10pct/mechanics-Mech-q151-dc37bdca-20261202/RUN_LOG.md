@@ -188,3 +188,9 @@ R106实际两仓pull于08:19:02.705208／08:19:05.957928 UTC完成，三README�
 ### 第338批：同一2447场的775个剩余材料块
 
 337已证原319的G3/4096全部1308块及两角网完整，G5/8192仅剩775块。338先用337原接收器重新核同一96626字节归档及完整27718字节回执，再恢复原G3四件和G5/8192的1443块部分缓存。已有x、d、operator、A、W、H0全部相同时复用两面网；旧317主源沿用原力数组。原2451系数／2445形变方向加两指簧、六刚体行和2×10⁻⁵门不变。完整第三源若需校正，仍在原空间，之后新场各验自身三源与两面网。[登记续算](parameters/contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d_job.json)。
+
+### 第339批：0.8 mm软指自由270°原324末场接收
+
+原324运行47747641183／job146393076578于08:51:18 UTC停止计算，归档08:51:20、小件发布08:51:32成功；源d16e0a3e97b0cae0e7da33890d7ef7452227db31。官方ZIP16044008190为881843字节，SHA `a0d1894b1adb865632ff987ca5bd01ec04e5167dd2d92533a5a3ee45a499f88c`。主线原[终场JSON](results/runs/47747641183/extension-1-H080-soft-free270-finish-five-current-material-trials-from-tile-2752/output/peak_field/terminal.json)13803字节／SHA `5ffbf0ccaedcfdfccf8dc28336e4dc3acc950761c8ba602f7cc796da48e3808e`写出G5/4096余力2.49902121×10⁻⁶，原停止位于独立G3源积分。339只从该实际档验证末场及五个力数组、原3027／3021+2空间和已成面峰，并抽取真实独立源游标；源未齐仍留未定。[纯读命令](parameters/read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d_job.json)。
+
+R107实际双仓pull于08:48:32.107726／08:48:35.047874 UTC完成，三README对象未变。[原1548字节记录](results/runs/47761635857/extension-6-rules-refresh/output/rules.json) SHA `785ed888fd08ee2538e58c061814ae3c2388a3a03742db896b4a12766afccab7`，原1700字节清单SHA `826fdfc6d73cd400cc0b959afea0b6622146ca7563f78664616acd0bc7965a65`，根均整读核验。

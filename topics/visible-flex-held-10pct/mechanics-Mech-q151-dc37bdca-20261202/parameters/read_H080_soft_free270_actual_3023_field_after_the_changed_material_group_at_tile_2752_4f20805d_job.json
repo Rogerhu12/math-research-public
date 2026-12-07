@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free270-3023-current-material-sources-after-tile-2752",
+  "script": "read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.json",
+    "--plan-sha256",
+    "4ebea64559f482c085ab4fdc3b292fd80dc2d36287aa8dc5332135bf3d00277d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
