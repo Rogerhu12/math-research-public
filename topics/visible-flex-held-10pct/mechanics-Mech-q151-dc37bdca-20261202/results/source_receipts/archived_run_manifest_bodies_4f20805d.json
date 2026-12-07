@@ -9195,6 +9195,14 @@
       "git_blob": "25f4058ad7bbf85fd8309aa1cd70d78d23a7a196",
       "source_commit": "b6d1cd36578d3eb0f35e8c98fabe08ccdba8f549",
       "producer_script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47743812913/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/run.json",
+      "bytes": 2064,
+      "sha256": "1d88845ef570eb37c64656ed63d1af467f6b5b3da612fcaf22ee97fd8f4eeb76",
+      "git_blob": "8b0e049e245673455ec78150522ccf3fa323b28c",
+      "source_commit": "210222a429435e12f32f0c9fced13423a88d2826",
+      "producer_script": "read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.py"
     }
   ]
 }
