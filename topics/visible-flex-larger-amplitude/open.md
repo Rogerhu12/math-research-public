@@ -1,18 +1,18 @@
 # visible-flex-larger-amplitude — 未完成问题与当前续接
 
-2026-12-07 更新：R1381已付真强腰完整开带的全部几何，R1383进一步把完整宏幅像变电影归约成一个静态闭体；真正闭口、同体全局法管和固定输入精化仍开。R1377闭体Gram约.003807，不能拼证。
+2026-12-07 更新：R1384的新六次真腰把完整宏幅像变电影归约到一个合格静态闭体；已证短带全角/全法管及绝对材料>.71189。真正闭口、同体全域法管与固定输入数值精化仍开，不能拼接别物体证书。
 
 **未完成。Astra-larger-6b811939-20261207 / 2026-12-07（Asia/Taipei）接手。[当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)。上一会话全部未决问题保留。**
 
 ## 当前实际接续
 
-[R1383](results/R1383-a-finite-rotational-sector-reduces-a-macroscopic-movie-to-one-static-closure.md)的新真腰在q=.72/.75截断，保全带reach=1/3.82、四标绝对位移>.53295；两个固定小盘各在整个quarter轨道有真实空间刚转。任意小C²双标付同g正像差。因此可以用正球帽求一个静态闭接：必须包含该实际硬带，整个H有q相移内禀等距作用，并严格reach>D/10。新闭体及其数值/mesh尚未构造，D<10/3.82及全部跨帽法管仍须支付。
+[R1384](results/R1384-a-sixth-power-waist-with-a-certified-material-gap-and-two-moving-sectors.md)：ω=.2/c3.6/L=.02、六次余弦和真单调截止的完整硬带有reach=5/18、绝对四标>.71189498；两固定小盘在整个quarter内都是真刚转。含此实际带的一个全域H有材料圆作用且strict reach>D/10的C²,¹静态闭体，经双微标即给同g电影材料>.2562D和正像差。完整两有向核公共47785908331/job146515947420已实返；此闭体、整D<10/3.6、全跨对法管及最终mesh仍未构造。正文明确原字面与归一canonical_scaled是不同腰选择，同一证明适用，两份数值不可混作固定输入精化。
 
-[R1382](results/R1382-the-opposite-rolled-polar-disk-forces-a-strict-radius-slope-beyond-one.md)已证R1330指定相反双滚平帽的所有径向C²接入在近端向极r_s<−1，限制|r_s|≤1的参数化不能接；单滚/别帽/角变g未排。可继续真rolled端矩或正帽完整m→n返回，有限模式与一个均值根均不替代全函数。
+当前求完整正帽m→n与整个肩的返回，直接核真实XYZ Gram、真实Cartesian曲率及单一帽位姿，径向原函数保持一个g。R1382仅排指定相反双滚帽的|r_s|≤1接入；单滚/别帽未排。
 
-[完整肩帽冷源及公共实返](notes/2026-12-07-complete-signed-shoulder-and-robin-cap.md)：真Robin盘同mixed字面三档G至2.11e−10，但强腰整个n返回未付。新增full_mean两径向控在J9令原n均差约−1.36e−11，固定word J12/16/20却回到1e−7量级，J20 G3.52e−5/CD10.399/材料.1570D、二jet缝.00865。其refine省C端行且腰gap仍是未知，不能声称全闭边界精化；继续三真实径向控、完整C行与全圈曲率半径保护。
+[完整原材料均值冷审](notes/2026-12-07-complete-physical-mean-boundary.md)公共47783870162全返：J9均差1e−11，固定word高阶反回1e−7，J20 G3.52e−5/CD10.399/材料.157D、二jet缝.00865。该refine省C端且gap未知，非全闭问题精化；完整端行新设计继续。此前八冷源/Robin帽见原note。
 
-[R1381](results/R1381-an-exact-embedded-moving-shoulder-of-full-width-on-the-strong-waist.md)原完整λ带及R1383的新静态旋窗带各有自身准确输入；新封口只能调用实际使用的一份腰/带。正球响应的辅助支持图不是物理帽，须用原g/S完整GW发展并匹配同r、r_s、K、材料钟及全部n后配单一空间位姿。
+R1381的整λ强开带、R1383原常窗及短核、R1384六次新腰各有明确不同输入。球帽辅助支持势图不是物理帽；须用原g/S的GW发展，付同r/r_s/K/材料钟及完整n后配单一空间位姿。
 
 [R1380](results/R1380-a-full-circle-curvature-bound-and-a-short-axis-obstruction-on-a-repaired-strong-waist.md)在新的c=2.55、回归[.039,.075]输入上已付真R1304强腰的全圈核心界与实际短轴依赖锥；v=.045强迫C>7.72，不能把通过平均必要界当可接旧肩。现转显式圆子午负K硬核和完整正帽返回，须真闭同g全函数相合。
 

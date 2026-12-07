@@ -33,6 +33,17 @@ $$
 $$
 The increasing function $\sin\phi-\cos\phi$ therefore gives a lower integral bound using either comparison. The [integer verifier](../computations/6b811939_six_power_waist.py) evaluates left sums on 512 equal subintervals, using $r_0>.859$. They give respectively $\Delta>.67716036$ and $\Delta>.71189498$. The code uses outward fixed-point operations, Machin's identity with alternating arctangent bounds, and trigonometric Taylor polynomials with a proved final remainder below $10^{-20}$. The cutoff transition itself requires no numerical quadrature.
 
+### The complete cutoff class and a normalized numerical choice
+
+The proof above holds uniformly for every nonincreasing cutoff of the stated regularity that equals one on $[0,.72]$ and zero on $[.75,\pi/2]$. The curvature bound uses only $I_w\ge J(.72)$, the material bound uses normalized cumulative dominance, and the rigid patches use the same exact constant arc. None of the directed kernels integrates a particular transition function.
+
+A distinct computational choice is to set $u=(q-.72)/.03$ on the transition and
+$$
+ w_{\rm scaled}(q)=\frac{\beta(1-u)}{\beta(1-u)+\beta(u)},\qquad
+ \beta(v)=\begin{cases}e^{-1/v}&v>0,\\0&v\le0.\end{cases}
+$$
+Use the same constant pieces and periodic reflections. This normalized cutoff has midpoint derivative $-2/.03$, whereas the original literal cutoff in R1383 has derivative $-2/.03^2$. Thus the original literal has a much sharper numerical transition. Both produce genuine, separately specified waists covered by this theorem; their induced static designs and numerical convergence records must not be identified. The name `canonical_scaled` denotes the normalized choice in the subsequent construction. A cutoff is selected once before any fixed-input refinement.
+
 ## Complete isometric belt and reach
 
 On the positive half let $B=-K=c\omega\cos(cs)/r>0$, $k=\sqrt B$, $h=r'/r$, $a=k'/(2k)=-(h+c\tan(cs))/4$. Start from the actual waist, its constant axial conormal, zero mixed curvature and angular curvature $\phi'/r_0$. The characteristic variables $U,V$ and the periodic continuation argument are those of R1381. Now the exact upper barrier is $M=r/(\omega\cos(cs))$, so $BM=c$. At an upper face the coefficient of the other variable is
