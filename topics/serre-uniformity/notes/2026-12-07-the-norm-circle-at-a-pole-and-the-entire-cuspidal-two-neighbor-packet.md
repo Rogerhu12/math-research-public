@@ -97,3 +97,74 @@ $$
 最后算各个号。深度零酉参数为自未歧二次扩张诱导的 $\widetilde\beta$，单位上即 $\beta$，在有理均匀子 $p$ 取 $-1$ 以使行列式平。标准导子零加性角色的局部号为 $-\beta(-1)$：有限 Gauss 和按 $\mathbb F_p^\times$ 的直线分组，只有迹零线多出 $p$ 倍，而该线在 $C$ 的标签为 $-1$。未歧二次诱导的 $\lambda$ 常数为一。若 $p$ 在 $k$ 裂，$W\epsilon^e$ 在此为互逆对，故张量局部号为 $1$。若 $p$ 在 $k$ 惰，基变换给两个同域诱导角 $\widetilde\beta\theta_e^{\pm1}$。它们都是真导子一次，单位上 $\theta_e$ 阶至多三，$\theta_e|_{\mathbb Q_p^\times}=1$；两 Gauss 号之积仍是一。其余有限号 $\delta_v(-1)$ 全乘为一（$p$ 处 $\delta$ 未歧、无穷为偶），权二无穷号的平方为一，故 $L(GW)$ 的号正。又 $w(g)=\beta(-1)$，而有理二次号 $\xi=\epsilon^e$ 或 $\epsilon^e\delta$ 在 $p$ 未歧，$g$ 的导子指数二，故 $w(g\xi)=w(g)\xi_\infty(-1)=-1$。Artin 分解如 R2113 得三、六阶结论。
 
 若 $p\mid D_k$，原 $H$ 在 $p$ 的惰性因 $p>3$ 为循环，含一个换位；其正规化子在 $S_3$ 恰为相同的二阶群，所以 $W_p=1\oplus\delta_p$。$\delta_p$ 的惯性非平二次。其对 $\widetilde\beta$ 的扭在剩余域上乘 $\eta\circ N$，且在均匀子 $p$ 的范数 $p^2$ 上平凡。上述两个有限 Gauss 号之积即 $\eta(N(\sqrt d))=\eta(-d)=-\delta_p(-1)$，$\epsilon$ 未歧扭不动。乘其它各处得到 $w(GW)=-1$。这一步独立于辅助环类角的导子。
+
+
+## 六、虚二次二挠号及在 $p$ 分歧的正号行
+
+若 $J<1728$ 非整且原二挠群仍为 $S_3$，则 $k$ 为虚二次域，三次域 $F$ 有一个实嵌入。于同一个原 $q$ 和每个奇偶性仍有 $\gg p^{1/48}$ 个深零尖型，使该型每个精确 $p^2$ 系统满足
+$$
+ W\epsilon^e\subset A_g(HK)\otimes\overline{\mathbb Q},\qquad
+ \operatorname{rank}A_{g\otimes\epsilon^e}(F)>
+ \operatorname{rank}A_{g\otimes\epsilon^e}(\mathbb Q),\qquad
+ L(gW\epsilon^e,1)=0 .
+$$
+$k\ne K$ 时 $HK$ 的 Galois 群仍为直积；$k=K$ 时，三点的置换和定向按照同一个 $S_3$ 元素同时作用，故增广空间为 $W\delta^e\simeq W$。前三节在本分支毫无改动。二次扭的秩比较仍只用 $W$ 的换位不变线，并不要求三次域全实。
+
+现在 $k/\mathbb Q$ 是 CM，$\theta_e=\theta(\epsilon^e\circ N_{k/\mathbb Q})$ 是有理 idèle 上平凡的有限阶角。所选 $g$ 非 CM，其阿贝尔簇满足 Eichler–Shimura 的相容性。若该中央值非零，则 [Nekovář，Canad. J. Math. 64 (2012)，Th. A′，pp. 592–593](https://webusers.imj-prg.fr/~jan.nekovar/pu/level.pdf#page=5) 给 $A_g$ 在 $\theta_e$ 与 $\theta_e^{-1}$ 各自的真实分裂域上的对应角色部分有限；可取该定理给出的正密度辅助素来满足 (A1′)–(A3′)，不要求三种导子互素（见同文 §0.12）。而上述 $W\epsilon^e$ 在 $G_k$ 上正是这两个角色之和，其对应非零向量由角色核固定，于有理系数点空间按有限群下降到相应的实际分裂域。矛盾。
+
+无穷处 $W$ 是两个相反符号，权二离散系被实符号扭后同构，故张量无穷号仍为正。第五节在其余各处的局部计算保留，但 $\delta_\infty(-1)=-1$。因此
+$$
+ w(gW\epsilon^e)=
+ \begin{cases}-1,&p\nmid D_k,\\ +1,&p\mid D_k.\end{cases}
+$$
+特别地，当 $p\mid D_k$ 时 $K\ne k$ 且 $\operatorname{ord}_{1}L(gW\epsilon^e)\ge2$。这给 $B_{p,\infty}$ 的同一个虚二次环面正号分量，无须假设 $H/k$ 的判别式小，亦未主张该分量已有一个反向非零中央值。
+
+## 七、有限首项及指定嵌入的算术分量
+
+为列明两个可同时核查的局部归一，令 $\gamma=\beta\eta_C$，$S_\gamma(t)=\sum_{z\in C}\gamma(z)\psi(\operatorname{Tr}(tz))$。复共轭先用 $z\mapsto z^{-1}$、再以 $z\mapsto-\bar t z/t$ 换元，精确给出
+$$
+ \overline{S_\gamma(t)}=\gamma(-t/\bar t)S_\gamma(t).
+$$
+故在每个 $q$ 位都可同时对两个因子取赋值。若原正规化子反射的两种标记之一为 $e$，取 $\sigma=-(-1)^e\eta_C(-1)$。行 $P_t+\sigma P_{-t}$ 在 $\gamma$ 的 Mellin 系数为 $(1+\sigma\gamma(-1))S_\gamma(t)$，在目标标记上为 $2S_\gamma(t)$，在相反标记上为零。固定同一个实际 $q$ 位和 $\psi$，$t\in S$ 只把该系数乘以 $\gamma$ 的根单位。第二节在 $\overline{\mathbb F}_q$ 的秩因而逐个给出第三节 $e_b e_T e_b$ 的实际单位。投影作用在算术满层：在两条有序不同 $p$ 线确定的分裂环面线上用精确层 $p^2$ 新形式，再施 $e_b$ 选取此满尖的第一频。限制于 $U$ 的每个非零频各一次，真实首 Fourier 泛函除其本频外全零，故最后 $e_T$ 所得首系数确是矩阵系数 $\operatorname{tr}(e_b e_T)$。完整同一 $2$ 标的两个横核的满尖参数分别为 $t_0$ 及 $-t_0$；若 $q$ 是原极点，则 $v_q(t_0)\ge1/2$，且对 $n\ge2$ 有 $n v_q(t_0)-v_q(n)\ge2v_q(t_0)$。因此该差的非零性是在同一 $q$ 的同一首项检出。
+
+第四节的局部标架可以始终选成真正的全局嵌入。就所需未歧二次代数而言，$\mathcal O_{k,p}$ 的两种整最优嵌入由 $\operatorname{GL}_2(\mathbb Z_p)$ 共轭（模格分别为未歧整环的秩一自由模或两个 $\mathbb Z_p$ 直加因子）。以中央化子的单位范数调共轭矩阵的行列式为一，再提升 $\operatorname{SL}_2(\mathbb Z/p^v)$ 的所需元素至 $\operatorname{SL}_2(\mathbb Z)$。于是第四节可从全局整 $i_0$ 开始，逼近每个指定的整邻域。一般固定有理基变换的分母亦可通过选取保持整数格的子序之全正单位先行清除。
+
+在 $p$ 处取剩余环面上的指定单位特征向量 $v_p$，把 $\mathbb F_p^\times$ 标量包括在其稳定子里。取 $K'_p$ 为 $\operatorname{GL}_2(\mathbb Z_p)$ 中该单位角核的逆像。此处只需阶一或三的角，故其核含非平方行列式（整个环面行列式满、核指数为奇数），配合全体标量单位即有 $\det K'_p=\mathbb Z_p^\times$；其它有限处可直接取整最大紧群。为了在每个有限标架都获得同一无穷号，令 $j_\infty=\operatorname{diag}(-1,1)$，在权二离散系中由权 $+2$ 极小向量 $v_+$ 取
+$$
+ v_\infty=v_+ + s\,\pi_\infty(j_\infty)v_+,\qquad s=\pm1 .
+$$
+同一有限张量的实右反射恒取本征 $s$，无需假设 $j$ 的有限部固定 $v_p$。对竖直切向量，这两个实权给相应全纯及反全纯谐调分量。其在恒等有限标架、正行列式组件上的谐调类非零：全纯权投影是 $v_+$；$\det K'=\widehat{\mathbb Z}^\times$ 以及 $\operatorname{SL}_2$ 的强逼近给 $\operatorname{GL}_2(\mathbb Q)^+\backslash\operatorname{GL}_2(\mathbb A_f)/K'$ 为单点。若真全纯微分在该组件恒零，便在所有正组件恒零；负组件也由有负行列式、有限像入 $K'$ 的有理矩阵交通（取固定行列式 $-1$ 的有限开条件再用同一强逼近）。这与 $v_+\otimes v_f\ne0$ 矛盾。固定有限向量的 $+2$ 与 $-2$ 两权也不能在全部切向量上互相抵消。
+
+在主同余覆盖上可将宽统一为 $M'$，取该谐调类自身一个非零频率 $n_0$，并依其全纯或反全纯部分选用相应符号的平均。第四节近端取 $n_0$ 的一个主项；相反权频率在 $Q/B_*>2n_0$ 后不会含这一项。选择的矩阵 $\gamma$ 确定一个实共轭标架 $h_\infty$，把其正向选为基准对角轴。对环面 idèle 在实处的另一符号分量右乘的作用，代至同一实标架严格为 $(t h_\infty)j_\infty$，所取的 $s$ 在每个有限理想类上于是相同。若稳定子有负范数单位会迫某一号的周期为零；这里从指定号的非零轴周期出发，故有限环类 Fourier 分解恰得到同号的非零分量。$p$ 单位作用在 $v_p$ 上由同一 $i_0$ 的剩余嵌入给出；周期取其逆特征或改取倒数角后得到第四节所需的 $\alpha'|_{\mathcal O_{k,p}^\times}$。该步骤不把用来证非零的辅助角色当作原 $\theta$。
+
+## 八、所有深零型的整分母反向界
+
+对前述实或虚 $k$，若任一 $\operatorname{ord}\beta>4$ 的一份精确 $p^2$ 系统 $g$ 未出现上述 $W\epsilon^e$，则
+$$
+ \log\operatorname{den}(J)\ \le\ \frac{p(p-1)}{2}\log\!\left(\frac{p(p+1)}{p-1}\right).
+ \tag{2}
+$$
+因而分母超过 (2) 时，两种奇偶性的**全部**这些型的每一份 $g$ 都出现原角色，且全有上述中央零。此推论是本地深零型的指定系统检验。主系列已有相应整分母方法，见 [原证](2026-12-07-the-entire-denominator-and-height-from-one-original-two-neighbor-packet.md)。
+
+固定一个非平方 $d_0$ 及一个非零 $v_0$，使 $N(v_0)=d_0/4$。记
+$$
+ T_\beta(a)=|S_{\beta\eta_C}(a v_0)|^2,\qquad a\in\mathbb F_p^\times .
+$$
+任意原极点的 $d$ 都与 $d_0$ 同平方类；改变 $b$ 或规范化的 $v$ 只重标 $a$、按 $C$ 乘一个根单位，或以逆角交换定向，故式 (1) 的分子在每个 $q$ 恰等于某个 $T_\beta(a_q)$。当 $\gamma=\beta\eta_C$ 且 $\gamma^2\ne1$，所有 $S_\gamma(a v_0)$ 在特征零中都非零。将和按 $x=\operatorname{Tr}(v_0 z)$ 分组：由于 $N(v_0)$ 非平方，每个非空纤维恰有两个点且有空纤维。若在 $a\ne0$ 处为零，$\Phi_p$ 在 $\mathbb Q(\beta)$ 上不可约，会迫所有纤维的系数相等，故全为零。可是每个二点纤维的两项若均相消，就会使 $\gamma(z)^2=-\gamma(\bar v_0/v_0)$ 对全部 $z\in C$ 成立，矛盾。同一二点计数给出精确的 Parseval 等式
+$$
+ \sum_{a\in\mathbb F_p^\times}T_\beta(a)=p(p+1).
+$$
+事实上对所有 $a$ 用加性正交，保留 $z'=z$ 和 $z'=\bar v_0/(v_0 z)$ 两个互不相交的支；第二支给 $\sum_C\gamma(z)^2=0$，而 $S_\gamma(0)=0$。
+
+令 $F_\beta=\mathbb Q(\beta+\beta^{-1})$（写作该角色值所生成的最大实子域），$b_\beta=[F_\beta:\mathbb Q]$，$F_p^+=\mathbb Q(\zeta_p+\zeta_p^{-1})$。由式 (1)，$T_\beta(a)$ 是 $F_\beta F_p^+$ 的代数整数：$\beta\mapsto\beta^{-1}$ 不改类型，$a\mapsto-a$ 也不改平方模。这两域无交。若一个指定 $g$ 的原增广分量为零，$A_g$ 上的有理 Hecke 作用及有理 Galois 模使同一 Hecke 轨的全部共轭都为零。因此对所有 $\sigma\in\operatorname{Gal}(F_\beta/\mathbb Q)$，头三节的微分可以在同一个 $q$ 和同一标架用于相应的 $g^\sigma$；该两邻差在该分量的形式积分为零。系数在 $q$ 处整，两个横核是 $t_0,-t_0$，所以只剩奇数项。$h=v_q(t_0)=v_q(\operatorname{den}J)/(2p)\ge1/2$，奇数 $j\ge3$ 满足 $(j-3)h\ge v_q(j)$。由首系数为 $T_{\beta^\sigma}(a_q)/(p(p+1))$ 得
+$$
+ v_q(T_{\beta^\sigma}(a_q))\ge2h=\frac{v_q(\operatorname{den}J)}p .
+$$
+这里没有假设该首系数预先是单位。
+
+取 $C_\beta(a)=\prod_\sigma T_{\beta^\sigma}(a)\in\mathcal O_{F_p^+}$。全部 $C_\beta(a)$ 互为共轭，因此 $N_0=|N_{F_p^+/\mathbb Q} C_\beta(1)|$ 为同一个正整数。对每个 $q\mid\operatorname{den}J$，在给定的 $q$ 位取相应 $a_q$ 即得 $p\,v_q(N_0)\ge b_\beta v_q(\operatorname{den}J)$。这也可直接从 $q=\pm1\bmod p$ 故其在 $F_p^+$ 全裂读出。另一方面，按 $\pm a$ 取一半，逐个 $\sigma$ 用上述 Parseval 等式和算术几何平均，得
+$$
+ \operatorname{den}(J)^{b_\beta}\ \mid\ N_0^p,\qquad
+ N_0\le\left(\frac{p(p+1)}{p-1}\right)^{b_\beta(p-1)/2}.
+$$
+这给 (2)，不收费 $b_\beta$，也不要求不同极点的 $a_q$ 或所选 $q$ 位固定。
