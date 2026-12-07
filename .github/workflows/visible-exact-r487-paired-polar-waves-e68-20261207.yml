@@ -1,0 +1,123 @@
+name: Visible exact matched polar wave traces
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-paired-polar-waves-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r487-paired-polar-waves-e68-20261207
+  cancel-in-progress: false
+jobs:
+  traces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [0, 1]
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Extract both ends of the new waves
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data="$RUNNER_TEMP/positive"
+          mkdir -p "$data"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          node "$src/directional_clock.mjs" "$data/meta.json" "$data/metric6.json" 6
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          python "$src/cap_corrected_material_traces.py" wave "$data" "$data" "$RUNNER_TEMP/paired" --side "$CAP"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-wave-endpoints-${{ matrix.side }}
+          path: ${{ runner.temp }}/paired
+          retention-days: 1
+  opposite:
+    needs: traces
+    runs-on: ubuntu-latest
+    timeout-minutes: 285
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [0, 1]
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: paired-wave-endpoints-*
+          path: ${{ runner.temp }}/paired
+          merge-multiple: true
+      - name: Enclose new cap tests and the full signed first cross correction
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data="$RUNNER_TEMP/positive"
+          ports="$RUNNER_TEMP/paired"
+          out="$RUNNER_TEMP/paired-price"
+          mkdir -p "$data" "$out"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          node "$src/directional_clock.mjs" "$data/meta.json" "$data/metric6.json" 6
+          node "$src/positive_cap_design_clock.mjs" "$data/meta.json" "$data/design.json"
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          opp="$ports/opposite-$((1-CAP)).npz"
+          python "$src/paired_cap_wave_endpoints.py" "$data" "$ports/own-$CAP.npz" "$opp" "$out/endpoint.json" --side "$CAP"
+          python "$src/finite_cap_trace_error.py" "$opp" "$out/opposite-trace.json" --side "$CAP" --m 64
+          python "$src/finite_cap_trace_error.py" "$ports/own-$CAP.npz" "$out/own-trace.json" --side "$CAP" --m 64
+          python "$src/finite_cap_response_design.py" "$data" "$data/design.json" "$out/new-design.json" --side "$CAP" --m 64 --angles 480 --elements 260 --orders 10 13 --trial-dir "$data" --height "$opp"
+          python "$src/finite_cap_trial_fields.py" "$data" "$data/design.json" "$data/cap-candidate-$CAP.npz" "$data/opposite.npz" --side "$CAP" --height "$opp" --orders 10 13
+          python "$src/cap_corrected_material_traces.py" mix "$data/cols.npz" "$data/opposite.npz" "$data/mix.npz"
+          python "$src/verified_finite_cap_trial.py" "$data" "$data/clock.ndjson" "$data/mix.npz" "$out/whole.json" --side "$CAP" --orders 10 13 110 113 --energy --already-priced 10 13 --nodes 2048
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polar-first-cross-${{ matrix.side }}
+          path: ${{ runner.temp }}/paired-price
+          retention-days: 1
