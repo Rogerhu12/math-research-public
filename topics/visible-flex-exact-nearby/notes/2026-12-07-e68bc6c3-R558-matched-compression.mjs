@@ -136,5 +136,10 @@ if(process.argv[1]&&import.meta.url===new URL('file:'+process.argv[1]).href){
  const bins=[[10,13],[8,11,12],[14,15],[16],[17],[18],[20,21],[22]];
  const result=priceCompressed(input,geometry,price('.0000005435'),moderateMaterialTransfer,data,blockInverseCost,bins,null);
  if(!result.regular || result.comparisonRadius>=.842784 || result.inverseNorm>=113.299)throw Error('interval comparison failed');
- console.log(JSON.stringify(result));
+ const ext=read('./2026-12-07-e68bc6c3-R558-fourteen-mode-physical-compression.json');
+ const rows=new Map(input.waves.map(w=>[w[0]+':'+w[1],w]));
+ for(const w of ext.waves){if(!/^[0-9a-f]{64}$/.test(w[8]))throw Error('missing quartic digest');rows.set(w[0]+':'+w[1],w);}
+ const larger=priceCompressed({...input,waves:Array.from(rows.values())},geometry,price('.0000005435'),moderateMaterialTransfer,data,blockInverseCost,ext.groups,ext.gram);
+ if(!larger.regular || larger.comparisonRadius>=ext.upper[0] || larger.inverseNorm>=ext.upper[1])throw Error('quartic comparison failed');
+ console.log(JSON.stringify({completeCubic:result,completeQuartic:larger}));
 }
