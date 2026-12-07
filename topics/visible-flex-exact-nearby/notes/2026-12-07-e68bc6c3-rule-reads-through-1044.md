@@ -58,3 +58,26 @@ root11:24前先前空no-checkout浅树没有用户文件，仅有不完整clone�
 - 20e9a120bafddf69d4ec83805735e7837d535be5（12:05:53.167450200 / 12:06:25.298632858 UTC，root新相位CI结束 / amplitude新CI；两规同）
 - 43b77901e0454863e33efa2eec4d97baaf104ec3（12:07:47.943062138 UTC，amplitude新物理低trace CI；两规同）
 root独读47816097478/job146618540807全日志，实际128/256相位design通过；其物理输入重取既有缓存，不复算旧证明。amplitude12:02拒写已在之后真pull后重推21b3fef7成功。
+
+## 12:18 后的实际 pull（两规则同上）
+
+- da57bc294863e55ef94155bb6f16998433d5057b（12:18:18.330734357 UTC，matching；两规同）
+- da57bc294863e55ef94155bb6f16998433d5057b（12:18:35.950058400 UTC，amplitude；两规同）
+- 43b4acb70d4466a351930ac102ff5479dd6bedba（12:19:52.891377699 UTC，global；两规同）
+- 1888066eb756eb0e40deeff086660fd7b2359202（12:22:24.091073103 UTC，root；两规同）
+- aa6638c8d9fa825d6920a6ccc2bc9a9b5abd0305（12:31:20.479037350 UTC，amplitude；两规同）
+- 3ed9514f38f6770acf536815d820167f86824e12（12:35:30.550394581 UTC，root；两规同）
+- a98da14853a798addc9685c711924dfc649ad1f3（12:38:05.750977989 UTC，global；两规同）
+- de7663bdce7528a1b55e68ccf4ccc52e937671fd（12:39:52.125072235 UTC，global；两规同）
+- 4041ff9adfe0f67ebbbdd0d1acf35a256322a195（12:45:34.191484268 UTC，root；两规同）
+- 70a464b4ce80b77e640bdda401e7e5791bc7b083（12:49:47.315416553 UTC，amplitude新CI，首worker数学失败不当成证；两规同）
+- f98cc9f7df7b8f8fcae933d00df5a057eecd1915（12:55:31.928813128 UTC，global；两规同）
+- cd7cbc4aa9114966c440538983400ef5c4ed3535（12:59:37.654839276 UTC，global；两规同）
+
+root12:18持久树index磁盘满、12:30 tmpfs路径被host重置、12:42 patch断线、12:47 sparse add旗错与额外blob磁盘失败、13:08/13:12执行器502均未记成pull。12:51 root-live status干净；恢复先缩回两README及精确源路径。global12:42:57 GAPS CAS拒后经root12:45真正pull，再推7819d511；amplitude12:27/29拒推经12:31真正pull再推。继续。
+
+- 89037f6883cf6d7ce6cf9e35596d7782188b3167（12:54:19.265961379 UTC，amplitude新25模修正CI，双规同；本次首惯性严格成功）
+
+- 3294f7c75b7178c1808f7844199048df529bc600（13:18:29.918503239 UTC，matching原生新partial；两规同）
+- bd4430f3c0a62d422701e6e480ca98af0d4eaf37（13:19:31.850897029 UTC，root新tmpfs partial实际pull；两规同）
+root13:16先缩旧sparse在index写入时空间不足，未执行到pull；改用独立tmpfs partial实际完成，不动他人工作树。
