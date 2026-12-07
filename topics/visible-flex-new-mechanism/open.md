@@ -32,7 +32,9 @@
 
 [非凸脊环面](results/R940-a-complete-thick-torus-on-a-nonconvex-spine-has-exact-meridian-distances-and-a-periodic-binormal-continuation-of-nine-moving-marked-ovals.md)的同一经线上任两点的全环面内距等于较短经线弧长。九时定度量空间曲线方程在宽.03的独立角导误差≤7.23e−7，但二阶纵导跨网误到.03987，正相的单向延拓在宽.033375–.05625触数值守门。
 
-[完整的新滚动环面](results/R940-a-complete-thick-torus-has-simultaneous-visible-and-material-motion-after-a-shear-of-its-convex-meridian-cores.md)已在两个材料方向严格闭合。全时初径<9.903370、reach≥.994，同一末态对任意刚动的材料幅>3.02887488、像幅>.62536858。第47875432725次运行保存九时全环面真空间两阶导；17时末相对初Gram谱为[.14034930,11.03103384]，原注册度量明显未合。当前整周期XYZ边值求解47879307010（真曲率、普通/异号球和双宏约束）与新逐点等面积环面47879322719均直接使用完整物体。前者的改形若非零，须独立重付全时厚度和宏门。总任务仍欠同一固定g的全域全时1 ppm及继续精化。
+[完整滚动环面](results/R940-a-complete-thick-torus-has-simultaneous-visible-and-material-motion-after-a-shear-of-its-convex-meridian-cores.md)在两个材料方向闭合。初径<9.903370，全时reach≥.994，同一末态材料幅>3.02887488、像幅>.62536858。首个全周期XYZ试验[48步实返](results/R940-the-first-cartesian-fit-on-the-complete-thick-torus-closes-both-periods-but-held-curvature-and-opposite-ball-constraints-fail.md)，独立33时Gram峰9.74366，真实焦曲率与球门已坏。
+
+[换初脊和物理偏移后的整环面](results/R940-a-complete-visible-thick-torus-preserves-one-material-area-form-and-both-opposite-marks-throughout-its-motion.md)在全时间逐点精确保面积形式，初径<9.903370、全时reach≥.994、同末δmat>3.08425438、δE>.12753667。[新积分材料图](results/R940-integrating-spine-curvature-before-area-transport-removes-the-large-transition-shear-and-fixes-both-marks-on-the-whole-torus.md)给出九时全空间二阶迹及两固定标，面积实误≤3.068e−9，六迹跨阶≤6.84e−9。九时逐点任SPD共同张量的最优相对误仍达到.89270626。[全等平面经线刚性](results/R940-a-common-geodesic-meridian-metric-locks-a-torus-swept-by-congruent-material-ovals-in-arbitrarily-oriented-planes.md)允许经线所在平面任意倾斜，说明精确g支须放开经线形或平面性。当前47882493796同时释放真实初形、全时间环境场和一个正定公共张量，以两套物理布局核Loewner双锥、双曲率/球、初径和两幅。几何证明适用于已证等面积母族。全表面全时固定g的1 ppm与继续精化仍欠。
 
 ## D cap：同一厚闭球上的正曲率盘、深鞍片和完整补环
 
