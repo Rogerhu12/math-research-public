@@ -23,12 +23,15 @@ def read_radial():
     return mod
 
 
-def validated(out):
+def validated(out, profile=None):
+    if profile is None:
+        profile=dict(C=".25",d=".13",end=[223,100],B="2.251",K=".163",k=".075")
     rad = read_radial()
     N = 16000
     x0 = N//1000
     p0 = arb(1)/1000
-    c0, d = rad.num(".25"), rad.num(".13")
+    c0, d = rad.num(profile["C"]), rad.num(profile["d"])
+    ep, eq=profile["end"]
     two = arb(2)
     t0 = p0**2
     t = rad.hull(arb(0), t0)
@@ -46,7 +49,8 @@ def validated(out):
     first = None
     h = arb(1)/N
     span = rad.hull(arb(0), h)
-    pk = 223*N//100
+    pk = ep*N//eq
+    assert pk*eq==ep*N
     bmax = capB.upper()
     pps = [rad.limits(1+t*z)[0]]
     grid = []
@@ -82,12 +86,12 @@ def validated(out):
         Z+=h*rd0[2]+h*h*Zpp/2
         c+=h*rd0[3]+h*h*cpp/2
         s+=h*rd0[1]+h*h*Vp/2
-    w=1/(1-d*(arb(223)/100)**2).sqrt()
+    w=1/(1-d*(arb(ep)/eq)**2).sqrt()
     K=c0**2*w**4-c**2
     kmin=c0*w-c/w
-    if not (bmax<rad.num("2.251") and K>rad.num(".163") and kmin>rad.num(".075") and min(pps)>.99):
+    if not (bmax<rad.num(profile["B"]) and K>rad.num(profile["K"]) and kmin>rad.num(profile["k"]) and min(pps)>.99):
         raise ArithmeticError(("true radial endpoint",str(bmax),str(K),str(kmin),min(pps)))
-    box = dict(P=[223,100],C=[1,4],d=[13,100],c0=2,radial_cells=pk-x0,
+    box = dict(P=[ep,eq],C=profile["C"],d=profile["d"],c0=2,radial_cells=pk-x0,
                Pprime=lohi(Z.sqrt()),s=lohi(s),c=lohi(c),w=lohi(w),K=lohi(K),
                first_zero_P=lohi(first),rim_k_min=lohi(kmin),rim_k_max=lohi(c0*w+c/w),
                curvature_bound=lohi(bmax)[1],all_Z_lower=min(pps))
@@ -97,7 +101,8 @@ def validated(out):
     print("DIRECTED_RADIAL",json.dumps(box),flush=True)
 
 
-def transport(n,steps,nrad):
+def transport(n,steps,nrad,constants=(C0,D0,PEND)):
+    C0,D0,PEND=constants
     # All spatial derivatives are of the same physical F; rows are evaluated in world xyz.
     pu=np.linspace(0,PEND,nrad)
     u=2*np.pi*np.arange(n)/n
