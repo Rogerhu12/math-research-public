@@ -6,7 +6,7 @@
 
 ## 同步、授权与恢复
 
-两仓库已实际blob:none部分克隆；私库QUEUE普通CLI推4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。三README全读，blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次实际pull后立即读三规差异、至少每小时；NFF立即重拉重推，不强推。12:17原生恢复，actual pull/read3402243a0c819dc5f8fb140926370321480a8d6a三规空；恢复普通CLI。离线期间按根8/17顺序小UTF8回退，API读取未冒actual pull。完整每次读取表见末节；API读取不冒actual pull。
+两仓库已实际blob:none部分克隆；私库QUEUE普通CLI推4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。三README全读，blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次实际pull后立即读三规差异、至少每小时；NFF立即重拉重推，不强推。12:34原生恢复且c3f4b20d持久checkpoint验头干净；actual pull/read7d562dccc1e5fad34addcc64d4bce84c68862633三规空，回普通CLI。离线按根8/17顺序小UTF8回退，API读取不冒actual pull；完整读取表见末节。
 
 [前完整H](https://github.com/Rogerhu12/math-research-public/blob/8a58a3f9a0f4638624fe099190388216a26c55e0/topics/visible-flex-larger-amplitude/HANDOFF.md)保存所有此前结果、科学/公共回执及412d0489/174ef4/eeedf历史导航；全部未知原件责任沿GAPS/open保留。根15已退19份可重算记录与自然完成Run65/67/71/74/75/76生成JSON，完整数学报告、独立输入/参数/源码与逐项恢复方法留retirement note。Run73未知尾段保留。退Run65/67仅48551B派生JSON；21个绑定源/参数全留。另自然exit0 Run149仅退27718B派生JSON，五独立科学源/参数、完整request/delivery及R1185全证明全留；固定历史/逐项身份/完整恢复均入retirement note。Run54/56的完整科学子进程均自然exit0，25个不同源/参数绑定全核留存；仅退两派生JSON共36478B（Run54外层job在完整导出后取消，未冒整job成功），两完整数学报告/全request/身份表不变，恢复固定65d888d9。Run39b也仅退自然RC0/148条完整返回的72716B生成终态；13独立输入含Run39原观察全留，完整失败报告/请求/恢复表留存，逐字恢复6c439547。
 
@@ -21,7 +21,7 @@ R1384原六次腰ω=.2/c3.6/L=.02有绝对材料>.71189、含边界reach=5/18和
 
 完整双圈源34a93dca的公共47815732725已实返n/m各J5/7/9，保同一正g从s=.166至.169和真极；n均值仍+.071，m帽J9真C1.841/G5.42e−6却全Gauss.0449、遗漏m输入L1 .1702、位置/框缝.2326/.4928。CI actual read5bc697b2ba2569df286f8774663d8448365dd2dc三规空。全文R389允许用inner完整m+outer一条固定方向的全高C及真实空间周期/V条件恢复完整张量；比较定理未给反演存在。
 
-当前更好的宏形候选来自新角腰13控自足Node源8ecdc761，omega/c/截止/角密度均已改变，不借旧R1384证。公共47819272139/job146629275657已完整实返六步及同一13控三阶，精确字面参数全入note；actual CI readc3f4b20dfc29dbdf518195c610bf8cfdc2f80d35三规空。512肩G5.074e−6/C3.5000014，J9帽G8.883e−7/C2.323913，但帽物理q仍128、全Gauss.001665、位置/框缝.077918/.223526。样本gap.5445315与2R2.678960均属未接两片。双圈/新角自由度继续联合；根独立从这同一字面做256/J7的24步继续设计，参数改变不冒固定g精化。12:25宿主再断，根continuation进程创建未返数值，已转独立公开驱动。
+新角腰13控自足源8ecdc761已改变omega/c/截止/角密度，不借旧腰证。公共47819272139完整六步/三阶：512肩G5.074e−6、J9/q128帽G8.883e−7，位置/框.077918/.223526仍开；CI读c3f4b20d三规空。根公共47820818456再做256/J7的24步完整实返、末512/J9独验；Kedge卡.08，cost虽降至.02036，单姿位置/框.079724/.219776未降，肩C4.002507、帽2R2.480079、样本gap.511170均属未接两片。全字面/全部返回/源与artifact身份入同note；CI实际读02f3909d0c7cf20a68944d932ccc2d308d133cbe三规空。换真正双圈、完整正帽5密度和自由负肩/角腰；oscillator另从真正帽反推到r_s=0且整m=0镜腰，所有body均未闭。
 
 oscillator完整signed/full_mean源及公共47783870162已付：J9真材料n均差−1.36e−11，固定径向word J12/16/20又回约−5.64e−7/−7.68e−7/−4.42e−7，末G3.52e−5/CD10.399/材料.1570D/二jet缝.00865。refine仍省C端行且腰gap未知，非完整闭问题精化。当前全角新BVP保留全C端行、真原材料均值与自由腰e；不能借旧物体证书。
 
@@ -42,4 +42,4 @@ R1373/74/76同ce3/e75闭环面严格全时Gram<7.56243e−7、D<2.749994、reach
 公共47755190516完整后续160×8×3和192×10×4，整个g逐字不变，1f1dd209全8192盒G<3.32e−10、cecc52eb全16384盒G<2.75e−10；artifact16041571835/ZIPd3a152a9。全部pass达评价上限，原容差及宏幅仍欠。新soft-block公共47780439532/job146497828534从同cecc52、同g/域/基仅降可逆坐标floor到1e−7，已实际完整返回：末state2afb82b2全16384盒G<2.80e−10，略差于原2.75e−10；三个pass均到12评价上限。全g逐字相同，角2/时0残差仍主导，继续解真实耦合低模。完整coarse源e328f438公开，八个物理软方向保留实际全Gram行/原几何并逐字冻结整个g，公共47815944627运行中；原生试算exit137不冒成功。CI actual reada43df6b4e8c226e62fb3b8a7ed1df0b1c4717559三规空；完整回执在whole-frozen note。
 ## 后续每次实际 pull 的规则读取
 
-最近读取完整提交 `fe52d28680ec5c096aab6176cd95eff6c09b3d49`；与上次读取相比，根、课题及定义 README 均无变化。此前读取全表见[固定历史H](https://github.com/Rogerhu12/math-research-public/blob/74834aab166e5c8a334164f1aa2018dbfd54a942/topics/visible-flex-larger-amplitude/HANDOFF.md)；此后已记录的实际读取提交（前缀唯一）：`8f07d8ba7433`, `a044bb23b436`, `709e8fe7c54e`, `9397fea8f2a2`, `a0dcc21f056b`, `87efbbc6c14d`, `8a7e7aafbba0`, `fe2dd75c639b`, `3402243a0c81`, `fe52d28680ec`。每次 push 前均重新 pull --rebase；非快进即重复。
+最近读取完整提交 `f6f98e5e1c3fb1134bd311dd794a7fae4cdc1f8d`；与上次读取相比，根、课题及定义 README 均无变化。此前读取全表见[固定历史H](https://github.com/Rogerhu12/math-research-public/blob/74834aab166e5c8a334164f1aa2018dbfd54a942/topics/visible-flex-larger-amplitude/HANDOFF.md)；此后已记录的实际读取提交（前缀唯一）：`8f07d8ba7433`, `a044bb23b436`, `709e8fe7c54e`, `9397fea8f2a2`, `a0dcc21f056b`, `87efbbc6c14d`, `8a7e7aafbba0`, `fe2dd75c639b`, `3402243a0c81`, `fe52d28680ec`, `7d562dccc1e5`, `f6f98e5e1c3f`。每次 push 前均重新 pull --rebase；非快进即重复。

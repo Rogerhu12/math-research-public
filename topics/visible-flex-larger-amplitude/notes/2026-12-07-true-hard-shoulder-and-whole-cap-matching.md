@@ -329,3 +329,35 @@ The fine sampled cap-plus-mirror centered 2R is 2.6789602715134935; the shoulder
 Artifact 16057654605 contains 11 runtime files, 68148 ZIP bytes, SHA-256 af9b1a720e2a12d83a162039a67fb8cec4a211ba4c50adeda69306b9dfdc07c6. Root read all six actual iteration records, all three complete audit JSONs, source checks and uploader identity; it did not separately download the ZIP.
 
 The next root continuation begins with exactly this public 13-control word, cold-initializes the complete cap and uses n=256, steps=320, J=7, nr=12 for at most 24 new joint iterations. It stops that numerical invocation if no physical control is accepted, records every returned word and then independently audits its final word at 512/640/J9/nr15. This is a new design search, not fixed-g refinement while controls change. Its complete executable driver is in visible-larger-6b811939-macro-continue.yml. The failed native process-creation attempt returned no numerical result; the public return is recorded separately.
+
+## 2026-12-07 20:32（Asia/Taipei）：真实十三控的高阶继续完整返回
+
+公开工作流 [47820818456](https://github.com/Rogerhu12/math-research-public/actions/runs/47820818456) / job146634546076，源提交7fbf48e33da9285ac9c37918b496c72b5d5b6545，Node v22.23.5，24步全部返回后独立512/J9复算，完整job成功。实际pull后立即比较三README，读取02f3909d0c7cf20a68944d932ccc2d308d133cbe，三差异为空。整源仍8ecdc761/d779284d，驱动全文保存在仓库外层 .github/workflows/visible-larger-6b811939-macro-continue.yml；只读前节公开六步的13个字面控制，帽场冷初始化，不依赖私有状态文件。每步重求全帽/全肩，设计n256/steps320/J7/nr12，初reg=.03，24步后固定最后一字面做n512/steps640/J9/nr15审计；cap的物理角仍128、径向不少于180，未冒全帽512角。
+
+24次接受的cost依次：
+0.02820239730, 0.02313096279, 0.02214836464, 0.02162358462, 0.02154504169, 0.02112158802, 0.02101503272, 0.02081721500, 0.02074760453, 0.02071127711, 0.02064547621, 0.02055802665, 0.02051653531, 0.02048699181, 0.02046685989, 0.02046500004, 0.02045042318, 0.02044427237, 0.02041662376, 0.02040707897, 0.02040585767, 0.02039459321, 0.02038809122, 0.02036083740。
+原输入及原g在设计中改变，以上不是固定g精化。最终独立参数（与上一节六步物体不同）为：
+~~~json
+[0.4682398519246134,0.5476904246148934,0.9750880207418712,1.0192407851247862,0.4725068754726781,6.534975621942501,0.25241436184684074,0.08,0.2920942263324972,0.34735342935390806,-1.0580367520907228,-0.32854337057707306,-0.8100101695786394]
+~~~
+全部中间控制字面/字段及完整stdout保存在9文件artifact16060192906，ZIP47964B，SHA256 7f3b7c161ace042faf16d4551aafaf6f2bea78502a8d37d8f511f4978aa0823c。这里实际读取了完整job输出及artifact元数据，未声称另行下载该ZIP。
+
+同一最终字面的独立细审计：
+
+| 项目 | 实际值 |
+|---|---:|
+| 肩实际相对Gram | 0.000007199223397120258 |
+| 肩实际最大曲率 | 4.002507324997594 |
+| 肩实际面积比下界样本 | 0.9999965564793654 |
+| 肩 centered2R / 最小欧氏support | 2.343295929550282 / 0.2500953781331007 |
+| 帽实际相对Gram / Gauss残差 | 9.511433380904322e-7 / 0.0019626916934380456 |
+| 帽实际曲率 / 所给张量曲率 | 2.474769002787268 / 2.4855857723816746 |
+| 帽 centered2R / 欧氏support | 2.48007928128 / 0.3060518548808604 |
+| 腰4096样本固定反点半径差 / q0 / h | 0.5111696352905378 / 0.1231019582278227 / 1.1662088939900588 |
+| 真单姿四组缝（X,U,T,N） | 0.07972389354212633, 0.07098571956060343, 0.21503327147693055, 0.21977558963657223 |
+| 全quarter V / n均值差 | 0.9620497280909436 / 0.013577365012867548 |
+
+完整原方向C返回差（k=0,2,...,20）为 [-0.08471117316202947,-0.18892454885689947,-0.2891686266636328,-0.34761803567523664,-0.2668240000575545,-0.14676793645661482,-0.07315486538479808,-0.030132799301909992,-0.006922968569069602,-0.0013509880737863596,0.002604159691800368]。
+固定垂直方向高C（k=4,6,...,20）为 [0.016616772994129447,0.049257656507115194,0.020551803746340733,-0.013557389747168039,-0.015048394361163953,-0.00814307467980916,-0.001127347114891884,0.008109782591712925,0.005572033604062812]。
+保留m行虽在其有限方程中吻合，全Gauss和实际一姿二jet并不吻合；不能调用R389推出完整粘合。最终Kedge实际顶到本驱动下界.08；cost下降主要伴随缩小物体和改变腰形，位置/框缝仍约.07972/.21978，并没有向零下降。没有全闭面、没有全时reach证，也未产生合格mesh。后续换完整正帽密度与真实同g双圈，不再重复这13个受限控制的继续迭代。
+
