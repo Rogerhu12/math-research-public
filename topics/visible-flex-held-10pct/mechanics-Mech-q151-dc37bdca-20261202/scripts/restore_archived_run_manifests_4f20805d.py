@@ -228,6 +228,8 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_rules_publication_and_transport_45_47_48_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_rules_publication_and_transport_49_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -238,6 +240,7 @@ def main():
         if member == "completed_publication_transaction":
             registered_digests = {
                 "archived_completed_rules_publication_and_transport_45_47_48_4f20805d.json": "e03b094c71abddc51b60d52833f9cc0fda1e23e2bb798ddbd4900fe473c923d9",
+                "archived_completed_rules_publication_and_transport_49_4f20805d.json": "3e3d44b8e649abcb3cffcb61f6a920539af148864eef10d6c5ade48de5b277f4",
                 "archived_completed_rules_workflow_publication_receipts_308_4f20805d.json": "24aaae58385b086421307e26e10de480b9ed1831f516a14c01c309e5c5d1a7fe",
                 "archived_completed_numerical_block_member_indexes_286_4f20805d.json": "bcb7a3344f73245e7fb56371c56c271df6881b2c9d294f7dc0e6a20009c797c0",
                 "archived_completed_numerical_block_member_indexes_281_4f20805d.json": "6e1d0fda3787229a33107223c4e80fbe7f8ca89d72b07bc3035f16c1dfbdd4e0",
