@@ -1,0 +1,42 @@
+name: Certify a receiver-independent two-label obstruction from the true positive-exit rim
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-two-true-upper-rim-marks-and-no-lower-receiver-in-the-positive-exit-disk.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the exact mother, Cartesian tensor and complete geometry objective
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-two-true-upper-rim-marks-and-no-lower-receiver-in-the-positive-exit-disk.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          artifact_id="$(jq -r .mother_artifact input.json)"
+          archive_sha="$(jq -r .mother_sha256 input.json)"
+          mkdir -p retained out
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${artifact_id}/zip" > mother.zip
+          echo "${archive_sha}  mother.zip" | sha256sum -c -
+          unzip -q mother.zip -d retained
+          test -n "$(find retained -name enclosed-disk-00.npz -print -quit)"
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/5d7fefe7959e68c99f5a2350bc84ab75ceb33820" -o solve.py
+          test "$(git hash-object solve.py)" = '5d7fefe7959e68c99f5a2350bc84ab75ceb33820'
+          python -m py_compile solve.py
+      - name: Evaluate integer certificates using only the two validated rim stations
+        run: python -u solve.py
+      - name: Store all work and independent complete surfaces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: two-hard-upper-material-labels-force-a-complete-short-chord-contradiction
+          path: out/
+          if-no-files-found: warn
