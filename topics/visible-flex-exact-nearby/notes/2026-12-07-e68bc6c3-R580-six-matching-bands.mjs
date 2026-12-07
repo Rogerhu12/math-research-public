@@ -1,29 +1,49 @@
 import {I,U,Z,ONE,add,sub,mul,div,log,exp,sqrt,scale,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 const A=(...z)=>z.map(I).reduce(add),P=(...z)=>z.map(I).reduce(mul),D=(a,b)=>div(I(a),I(b)),S=x=>sqrt(I(x)),up=x=>toFloat(I(x))[1],lo=x=>toFloat(I(x))[0];
 const max=(a,b)=>I(a)[1]>I(b)[1]?I(a):I(b),min=(a,b)=>I(a)[1]<I(b)[1]?I(a):I(b);
-const powers=[18,19,20,22,26,42],J=powers.map(n=>2**n),n=5,L=J[0],H=J[n];
+import {graphTable,weightedMass} from './2026-12-07-e68bc6c3-R580-interior-graph-impulse.mjs';
+const full=process.argv.includes('--full-green');
+const powers=full?[16,18,20,23,26,42]:[18,19,20,22,26,42],J=powers.map(n=>2**n),n=5,L=J[0],H=J[n];
 const cutoff=a=>Number(45n*BigInt(a)/100n)-29000,c=a=>D(1,3*a), X=P('1.21582','1.21582',1918),Y=P('1.21582',9810),E=P('5e20',exp(P('-.0032547',29000)));
 const h1=a=>P(X,c(cutoff(a))),h2=a=>P(h1(a),X,c(cutoff(cutoff(a))));
-const s='8.286',B='6.517',beta='2.23',caps=[20.42626,16.14620,12.99781,9.38301,5.42701,.0812991].map(I);
-const Ts=[14000,9000,5400,3400,1600],ds=Ts.map(x=>4*x);
-function R(a,b){
- if(a<b)return R(b,a);
+const s='8.286',B='6.517',beta='2.23',caps=(full?[53.00817,20.42626,12.99781,7.94525,5.42701,.0812991]:[20.42626,16.14620,12.99781,9.38301,5.42701,.0812991]).map(I);
+const Ts=full?[12800,6180,4330,3400,1110]:[14000,9000,5400,3400,1600],ds=Ts.map(x=>4*x);
+function chain(a,b){
  const u=h2(a),v=h2(b),eps=P(2,X,E);
  return P(D(2,3),'1.000003',A(D(P(X,h1(a)),2),D(P(X,min(u,P(h1(a),h1(b)))),6),D(P(X,u,h1(b)),24),D(P(X,u,v),120),
   P(5,X,X,X,X,E),P(130,Y,Y,A(D(u,2),eps),A(D(v,2),eps))));
 }
+// The full retarded operator after the first and before the last insertions.
+const [ys,yn]=weightedMass.map(v=>P('1.21582',v)),sy=A(ys,yn);
+const im=A(D(P(ys,ys),2),P('.329',ys,yn),P('.052',yn,yn));
+const g=k=>D(graphTable.filter(([j])=>j<=k).at(-1)[1],k);
+const edges=[20000,20400,20800,21200,21600,22000,22400,22800,23200,23600,24000,24500,25000];
+const k0=(a,m)=>Number(62n*BigInt(a)/100n)-m,delta=m=>min(sy,P('3e22',exp(P('-.00231',m))));
+const cs=new Map(),loss=m=>{if(!cs.has(m))cs.set(m,delta(m));return cs.get(m);};
+const memo=new Map();
+function R(a,b){
+ if(a<b)return R(b,a);if(!full)return chain(a,b);
+ const id=a+','+b;if(memo.has(id))return memo.get(id);
+ let ans=b>=262144?chain(a,b):null;
+ for(const m of edges)for(const p of edges){const k=k0(a,m),l=k0(b,p),step=650;if(Math.min(k,l)<=step)continue;
+  const r=A(P(g(k),im),P(g(l),loss(m),sy),P(g(k-step),loss(m),loss(p)),P(g(l-step),loss(m+step),loss(p)),P(130,loss(m+step),loss(p+step)));
+  const bound=P(D(2,3),'1.000003',r); ans=ans?min(ans,bound):bound;}
+ if(!ans)throw Error('empty outer projection'); memo.set(id,ans);return ans;
+}
+const far=(i,j)=>{const k=Math.min(i,j),m=Math.max(i,j);return k<n-1&&.00155*J[m]-.0052*J[k+1]>500;};
 const er=(i,j)=>caps[Math.min(i,j)],wave=(i,j)=>{
  const k=Math.min(i,j),m=Math.max(i,j);
- if(k<n-1&&powers[m]-powers[k]>=5){
+ if(full&&far(i,j))return I('1e-10');
+ if(!full&&k<n-1&&powers[m]-powers[k]>=5){
    if(.00155*J[m]-.0052*J[k+1]<2000)throw Error('far graph gap');return I('1e-10');}
  return A(10000,P(3,R(J[i],J[j])));};
 function raw(i,j){
- let c=i===n&&j===n?A('.136356',P('.578',caps[n])):A(i===n||j===n?'.279943':1920,P('1.155',er(i,j)));
+ let c=i===n&&j===n?A('.136356',P('.578',caps[n])):A(i===n||j===n?'.279943':full&&far(i,j)?30:1920,P('1.155',er(i,j)));
  for(let p=0;p<=n;p++){
   c=A(c,D(P('.409',A(P(er(i,p),wave(p,j)),P(wave(i,p),er(p,j)))),J[p]),D(P(er(i,p),er(p,j)),J[p]));
   for(let q=0;q<=n;q++)c=A(c,D(P(er(i,p),wave(p,q),er(q,j)),P(J[p],J[q])));
  }
- return A(c,R(J[i],J[j]),'1e-8');
+ return A(c,full&&far(i,j)?0:R(J[i],J[j]),'1e-8');
 }
 const rawA=J.map((_,i)=>J.map((_,j)=>raw(i,j)));
 const col=(i,j)=>A(rawA[i][j],D(A(P(s,A(...rawA.map(row=>row[j]))),P(A(s,beta),B),P(2,s,beta)),sub(I(L),I(s))),D(P(2,beta,beta,beta),P(3,L,L)),'1e-9');
@@ -38,7 +58,7 @@ for(let i=0;i<n;i++){
  for(let p=0;p<n;p++){I0[i][p]=D(I0[i][p],di);M[i][p]=D(M[i][p],di);} }
 const sum=(u,v)=>A(...ds.flatMap((_,i)=>ds.map((_,j)=>P(u[i],I0[i][j],v[j])))),ones=ds.map(()=>U);
 const m=sub(sub(I('.5714555'),col(n,n)),sum(lhs,rhs)),inverseNorm=A(sum(ones,ones),D(P(A(1,sum(ones,rhs)),A(1,sum(lhs,ones))),m));
-if(lo(m)<.128||up(inverseNorm)>8)throw Error('reconstruction');
+if(lo(m)<(full?.015:.128)||up(inverseNorm)>(full?70:8))throw Error('reconstruction');
 const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
 const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
 function convergent(M){let b=(a[0]+a[1])/2n,c=ONE,p0=0n,q0=1n,p1=1n,q1=0n;
@@ -54,6 +74,6 @@ function count(M,N,T){const [p,q]=convergent(M),inv=inverse(p,q),B=I('.708')[1],
    if(lo<=2n*tt&&hi>=-2n*tt)n++;}}
  return n;}
 
-const counts=Array.from({length:24},(_,k)=>{const p=k+18;return count(1n<<BigInt(p),1n<<BigInt(p+1),p===18?Ts[0]:p===19?Ts[1]:p<22?Ts[2]:p<26?Ts[3]:Ts[4]);});
-const total=counts.reduce((z,k)=>z+k,L);if(total!==363343)throw Error('count');
+const counts=Array.from({length:42-powers[0]},(_,k)=>{const p=k+powers[0];let i=0;while(i+1<n&&powers[i+1]<=p)i++;return count(1n<<BigInt(p),1n<<BigInt(p+1),Ts[i]);});
+const total=counts.reduce((z,k)=>z+k,L);if(total!==(full?174928:363343))throw Error('count');
 console.log(JSON.stringify({piv,margin:lo(m),inverse:up(inverseNorm),counts,total,R:J.map(j=>up(R(j,j)))}));
