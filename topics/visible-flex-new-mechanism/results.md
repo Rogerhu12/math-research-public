@@ -326,3 +326,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 
 - [完整硬边六迹：已知混合导数、真材料点评估及精确转置](results/R940-the-known-mixed-derivative-restores-all-six-actual-hard-traces-with-an-exact-periodic-lift-transpose.md)：原八组不重跑，新六迹≤3.81e−11，转置≤1.23e−10；不等同整帽完成。
 - [固定已接受非平腰线的完整负带精化](results/R940-refining-one-fixed-accepted-nonplanar-waist-removes-its-coarse-entire-belt-metric-barrier.md)：同一原始Fourier函数/θ/弦目标/g/带宽，4096级真实Gram1.19e−11，16384级1.24e−10；末ss舍入差仍明确保留。
+
+- **2026-12-07／三实际帽与光滑物形**。18 次真正改形将六对边界能量的最坏有向误差下限由 0.30161 降至 0.20726。随后四次正材料图更新，在 16,525 个逐面面积分数核对的交区上将实测峰降至 0.88216。[全部三态结果](results/R940-three-physical-cap-shapes-reduce-all-six-boundary-energy-gaps-and-positive-material-maps-reduce-the-entire-three-way-gram-peak.md)。十二层实际光滑坐标变形在五个时刻检查真曲率，末帽曲率超过 15；原 PL 估计 6.00525 位于固定耳部。[光滑传递与真实失效位置](results/R940-an-all-parameter-smooth-cap-transfer-resolves-a-fixed-collar-hinge-and-exposes-a-different-true-fillet-curvature-obstruction.md)。中面直通孔被实际终宽排除。对内平行柱与凸穹顶的交集外滚，另得到带完整非均高盖的法管充分条件。[宽度门与滚球证明](results/R940-the-shortened-annulus-excludes-a-straight-through-hole-and-admits-an-explicit-rolling-cap-against-a-convex-roof.md)
