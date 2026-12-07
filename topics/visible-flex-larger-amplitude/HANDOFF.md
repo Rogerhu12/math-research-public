@@ -18,6 +18,8 @@ spatial的[全角Jacobi完整源](notes/2026-12-07-complete-angular-jacobi-match
 
 新方向复用相邻完整R371：每个固定光滑正K旋转盘且向外a′>−1，P≥4的方向曲率全幅图返回真正整盘、两个低阶标量与另一完整边界函数。根已全文审读cc97ff50。wide实际首次严格正K口s≈.635968/r≈.990182/a′out≈−.450053/K≈.063919；把全正肩并入端帽，避免椭圆区正向Cauchy推进。spatial负责极正则spin2全盘算子，oscillator负责真实负肩/低0和2/另全行/位姿匹配，global检查整体存在路线与完整缺口。R371不付耦合存在、任意谱曲率预算或闭体法管；R1386完整正盘metric与spin源码已根原生复核：独立旧帽J8/18实际G2.824e−11、Gauss2.291e−11；过腹真圆/非圆帽也实返。R1386公共47802341193已实际返回：同参考J5/8/11全角Gauss1.21e−7→2.29e−11→2.44e−15，实际G约2.82e−11；CI读2235f12524160415f5d23e0f4cba29d0c40c940d三规空。新compact高幅帽实际C约7.82，正重设计同g与真全边行。旧warm负肩的全角框架不闭；从强腰纯Cauchy全q重建发现旧切口曲率过高，改保.02硬核的短肩，仍未与真帽闭合。
 
+[全冷强肩—正帽完整源](notes/2026-12-07-true-hard-shoulder-and-whole-cap-matching.md)已刊六个自足文件及全部输入公式：从同一硬腰纯Cauchy全q出发，真XYZ曲率与处方II分列，多片全正帽/隐式返回/单姿二jet和同g双圈完整驱动均给出。公共47806487317/job146585640149正在真实运行，未借代理未返输出作证。
+
 oscillator完整signed/full_mean源及公共47783870162已付：J9真材料n均差−1.36e−11，固定径向word J12/16/20又回约−5.64e−7/−7.68e−7/−4.42e−7，末G3.52e−5/CD10.399/材料.1570D/二jet缝.00865。refine仍省C端行且腰gap未知，非完整闭问题精化。当前全角新BVP保留全C端行、真原材料均值与自由腰e；不能借旧物体证书。
 
 R1385完整核公共47793639228已付a>1.151、b<.440；新增完整证明：原窄腰中心若在闭体外，法弦迫D≥10a/3>3.836，与焦距D<2.778冲突，故排所有保此腰且自由材料半转对应轴向环境半转的闭receiver；不排正帽/新宽窗。R1382排指定相反双滚帽的近端向极r_s<−1；R1383给两真旋窗微标的静态闭体条件归约，未给实际receiver。完整m→n、面积均值、同r/r_s/K/钟、单一空间位姿仍须共同支付；有限法弦只给reach上界。
@@ -37,4 +39,4 @@ R1373/74/76同ce3/e75闭环面严格全时Gram<7.56243e−7、D<2.749994、reach
 公共47755190516完整后续160×8×3和192×10×4，整个g逐字不变，1f1dd209全8192盒G<3.32e−10、cecc52eb全16384盒G<2.75e−10；artifact16041571835/ZIPd3a152a9。全部pass达评价上限，原容差及宏幅仍欠。新soft-block公共47780439532/job146497828534从同cecc52、同g/域/基仅降可逆坐标floor到1e−7，10:41仍运行，未冒未返结果。
 ## 后续每次实际 pull 的规则读取
 
-最近实际读取完整提交 `8f07d8ba7433458db220ed2b64ff8656e8e8628d`；三规与上次相比均无差。至此所有实际pull（含失败后立即比对）的已读提交完整表保存在[固定历史H](https://github.com/Rogerhu12/math-research-public/blob/74834aab166e5c8a334164f1aa2018dbfd54a942/topics/visible-flex-larger-amplitude/HANDOFF.md)。每次push前重新pull --rebase，非快进立即重复；宿主离线时不把API读取叫pull。
+最近读取完整提交 `87efbbc6c14d3658219ef2f993e91adbb7ff8539`；与上次读取相比，根、课题及定义 README 均无变化。此前读取全表见[固定历史H](https://github.com/Rogerhu12/math-research-public/blob/74834aab166e5c8a334164f1aa2018dbfd54a942/topics/visible-flex-larger-amplitude/HANDOFF.md)；此后已记录的实际读取提交（前缀唯一）：`8f07d8ba7433`, `a044bb23b436`, `709e8fe7c54e`, `9397fea8f2a2`, `a0dcc21f056b`, `87efbbc6c14d`。每次 push 前均重新 pull --rebase；非快进即重复。
