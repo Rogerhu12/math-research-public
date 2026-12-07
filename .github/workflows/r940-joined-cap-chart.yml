@@ -1,0 +1,58 @@
+name: Register the complete two-cap area chart from retained spatial jets
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261207-true-polar-racetrack-area-chart-from-retained-world-jets.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  polar_chart:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 22
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261207-true-polar-racetrack-area-chart-from-retained-world-jets.json
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12.14"
+      - name: Restore the whole matched physical sphere and its original Cartesian polar charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16079922324/zip > new.zip
+          echo "d110ddd42bf3f36b540633acd9215ae122b9ad351309052becad405092547ebd  new.zip" | sha256sum -c -
+          unzip -q new.zip 'complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz' -d input
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16067485333/zip > original.zip
+          echo "414133ccc6f363c8b035dafc6ba48e5db6f2efbbcdade76cbb3628e5309a1dff  original.zip" | sha256sum -c -
+          unzip -q original.zip 'full/complete-nonconstant-strong-arc-carrier-with-unchanged-large-circular-seat.npz' -d input
+      - name: Compute the complete atlas and both regular polar six jets
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py)" = "9d166c67a8174c7f4ea68d8049b5b997e116b1cb"
+          python topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py topics/visible-flex-new-mechanism/computations/20261207-true-polar-racetrack-area-chart-from-retained-world-jets.json output input | tee output/actual-area-chart.txt
+          test -s output/area-and-circumference-coordinates-with-exact-regular-poles-and-whole-soft-mask.npz
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: matched-shoulders-and-spindle-regular-area-chart-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          if-no-files-found: error
+          compression-level: 1
