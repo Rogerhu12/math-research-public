@@ -1,0 +1,17 @@
+{
+  "source": "ec45fc26b60c95cb8fbab644ba2fa8762417e609",
+  "world_file": "complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz",
+  "world_artifact": 16079922324,
+  "reference_chart_artifact": 16080369309,
+  "welded_artifact": 16080889556,
+  "radii": [
+    0.24,
+    0.34,
+    0.46
+  ],
+  "sample_voxel": 0.032,
+  "shoulder_weld_width": 0.24,
+  "polar_inner_world_radius": 0.6505,
+  "polar_outer_world_radius": 1.01,
+  "description": "A fitted ambient polynomial partition defines the true derivatives. The shoulder and spindle stereographic cores use their actual formulas. All original physical fields remain fixed."
+}
