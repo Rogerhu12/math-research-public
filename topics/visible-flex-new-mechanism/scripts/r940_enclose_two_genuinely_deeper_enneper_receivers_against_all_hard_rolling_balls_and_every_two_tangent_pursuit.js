@@ -16,7 +16,8 @@ const cross=(a,b)=>[0,1,2].map(i=>sub(mul(a[(i+1)%3],b[(i+2)%3]),mul(a[(i+2)%3],
 const z=rat(0),one=rat(1),two=rat(2),r=rat(49,100),a=rat(3,25),q=rat(23,20);
 const poses=[
  {id:'coaxial',L:[z,z,rat(-27,10)],e:[z,z,one]},
- {id:'offset-and-tilted',L:[rat(3,25),z,rat(-27,10)],e:[rat(-20,101),z,rat(99,101)]}
+ {id:'offset-and-tilted',L:[rat(3,25),z,rat(-27,10)],e:[rat(-20,101),z,rat(99,101)]},
+ {id:'remote-side-and-tilted',L:[rat(9,10),z,rat(-61,25)],e:[rat(-8,17),z,rat(15,17)]}
 ];
 const octs=[[1,0],[0,1],[-1,0],[0,-1]];
 function field(p,t,quad){
@@ -53,4 +54,4 @@ function certify(pose){
     }
     return {pose:pose.id,checks,leaves,all_four_quadrants:true,integer_bounds:hull.map(String),scale:String(sc),decimal:hull.map(x=>Number(x)/Number(sc))}
 }
-const report=poses.map(certify);console.log(JSON.stringify(report,null,2));
+const pick=typeof process==='undefined'?[]:process.argv.slice(2);const report=poses.filter(p=>pick.length===0||pick.includes(p.id)).map(certify);console.log(JSON.stringify(report,null,2));
