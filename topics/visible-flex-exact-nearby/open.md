@@ -1,17 +1,17 @@
 # 待解：同一可见精确闭等距族的实际存在
 
-## 2026-12-07 16:35 UTC 当前真正缺口
+## 2026-12-07 18:02 UTC 当前真正缺口
 
-**R571已在明确正领e=2^-15上同时得到P15全径向零、α/b=.7及两完整极帽C²匹配；尚无全部角向Gauss零。** 该宽度的真零已完成，不再作为待办。中央[负Newton勘误](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)仍有效；P3/P7/P15与薄壳双锁是不同真实介质，具体逆价须属于所用同一点。
+**原R497无壳的真正P24非线性投影零已由R577完成；固定宽P15的α/b=.7与全角两帽C²匹配由R571完成。两者是不同实际场，尚无全部角向Gauss零。** 已成结论直接引用，中央[负Newton勘误](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)保留。
 
-1. **同固定宽P15的全部余角。** [完整同点极帽与体源](notes/2026-12-07-e68bc6c3-R571-complete-angular-body-after-polar-matching.md)已付，两raw口源严格0；全体H1dual<4.448e−9、一/二角损<2.559e−6/.001362，j≥1120一角损<6.669e−30。[同点ambient头](notes/2026-12-07-e68bc6c3-R571-ambient-material-head.md)完整raw/R501 type-fixed P15逆<3781.798/<13890.21，低forcing严格0；同点[R575](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)已完整排去E24最后一标量，0..24全径逆与16..24径向Schur逆均<64921.163；继续j25起全部角/径向反馈，以及新增有限角的真正非线性零。完整Fredholm/R572线性相位方向已转此同点，但定性满射不能替足容实际残差的非线性像。全部全角Gauss零和κ消失仍须证。
-2. **同P3有效全有限接回。** [R566七带](notes/2026-12-07-e68bc6c3-R566-seven-current-angular-bands.md)完整混合逆<12，只留下j<32768及48142个上段可能角阶；所有中转/零模、双raw帽、北adjoint和带间反馈均保。[R573](results/R573-exponential-frequency-separation-for-the-complete-two-ended-wave.md)整二向中央波给远隔频指数块，帽另价。[加权全帽及谱环](notes/2026-12-07-e68bc6c3-R557-weighted-langer-continuation.md)在2^16全北帽<13.400462204，H2^50不等块<.074965654590。继续剩余有限方向与完整反馈，不能把有限压缩或模型弦隙当全逆。R574真实一阶物理系数+固定光学时真角均参考及全四向光学Green已成，不能把新一阶预算直接代旧二阶Born质量。
-3. **原场25模的特定响应与更强极图。** [R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)同P3每角全径向/双帽/参数/gauge原raw逆<299211，除≤1/≤2方向后近似数<3989.856/<1579.429。既有元素上的真负Newton及单位南北mean响应已完整求出；特定raw响应<1.7809342e−8，mean raw<403.29375/556.13213。[原场真j>7极源](notes/2026-12-07-e68bc6c3-R570-seven-mode-polar-comparison.md)<9.304e−18/4.331e−21。全部signed极图/mean已在[原R497真实极图](notes/2026-12-07-e68bc6c3-R570-verified-polar-meridian.md)完成：whole弱源<2.58916e−17/1.00116e−19，完整raw极Jac距固定主项<.000088310/.000016162。新分解确定体源系数半径占旧5.1128173e−13的几乎全部；继续同exact Hermite中心的高精度抵消、nodal与零节点余及P2补空间；不得将原27cdd的精确极源移作R571源，也未声称25模非线性零。
-4. **同一闭族验收。** 全零后消κ、安装两个真实开握、冻结同一g并构造整个C²连续精确C²闭嵌入族。整像未配准Hausdorff≥.05D、握径≥.2D、全时reach≥.03D、模含反射全部Euclid δE>0须同时在此族成立。R494条件几何管、R571已付的正/负Hess变化<.013/.001及C1<8e−6w并不替代上述全零和同族证明。
+1. **R577同一点锁真实旋数并继续全角。** [R577](results/R577-twenty-five-nonlinear-material-modes-with-the-two-genuine-polar-graphs.md)的25材料Gauss行包含全部径向、两真polar图的投影primitive与两R512规范；无额外壳，‖(z,16δη,δκ)‖<2.4770e−11。旋数ρ与b尚自由，κ未消，高角体及口残仍在。当前优先原P3内负窗的宽d1：保持根/cut胚，但必须付随真实P24解支的方向响应，固定场正横截不是完成锁相。同点完整b的移动根/有限部另由新核支付。锁ρ后按同一点的全jet盒转移有效高域，不能直接搬P3数字。
+2. **同固定宽P15的余角与全部反馈。** [同点源及极帽](notes/2026-12-07-e68bc6c3-R571-complete-angular-body-after-polar-matching.md)给两raw口源严格0、全体H1dual<4.448e−9；[R575](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)给0..24全部径向/两真实natural=raw帽/ηκ/gauge type-fixed逆<64921.163。新[正翼整消](notes/2026-12-07-e68bc6c3-R575-positive-wing-reduction.md)在0..354仅留328022维完整节点/参数/规范，[同点宽带回传](notes/2026-12-07-e68bc6c3-R575-wide-material-return.md)使j≥355回E24反馈<2.61649e−7、一角损<.000278656。E31/39/46的普通行后验未过足门，新真实Riesz/高精度继续；不得先认全中频逆。R569/R572定性高域/Fredholm不提供有效截止；薄负δ壳的j~δ^-3/2过渡不能借P3跳过。
+3. **同P3有限全反馈及可转移输入。** [R566非均匀七带](notes/2026-12-07-e68bc6c3-R566-seven-current-angular-bands.md#nonuniform-lower-cutoffs-and-the-finite-border)完整混合逆<11.792，保j<28672与33553上段候选（总62225）；另一最低24576方案总79351。各投影独立、不取交集，所有中转/零模/双帽/北adjoint/真实乘子漏均保。[R557三线与完整Riccati](notes/2026-12-07-e68bc6c3-R557-three-lines-complete-caps.md)在J32768全北帽<216.418614549、J65536<12.441099441；所有非径项、两向块和无限Sturm尾保。新平均径传递/参数导数整λ覆盖正在并行。R573/R574真正全波与参考均值可用，各自条件不省略；完整保留有限Schur仍待。
+4. **同一闭族最终验收。** 在同一个对象上完成全Gauss后消κ、安装两个真开握、冻结同一g并构造整条C²连续精确C²闭嵌入族。R576已给真实闭有平握族的任意小共同三凸起后处理，排全部Euclid含反射并保严格reach/直径/整像余；不能提前当已存在该闭族。整像未配准Hausdorff≥.05D、握径≥.2D、全时reach≥.03D仍须在同一族同时验证。R494/R571条件几何管不代全零。
 
-固定宽零、完整positive caps、极三次非退化、全体解析尾和ambient头直接引用最新正式证，不重做。R569/R572更换紧支极aux、删数值gauge、加有限真径metric列的满射系统，与原冻结κ投影系统必须分清。做完一项继续余项，不以阶段报告、时间或执行环境结束。
+原4×4行费疑点已按真实source blob ca53ec0b及R575生成器bd5b78e逐字排除：每个L_iD_iL_j绝对值本来就在费内；R570/R575/R577原证保持有效，不重跑旧矩。换极aux/删gauge/用有限metric列时须加回旧κ冻结源并重新计实际残差。全局命题及替代有限度方案见[GAPS](GAPS.md)。做完当前子项继续，不因阶段、时间、执行器或额度而收尾。
 
-以下保留历史入口；遇“待付/当前”以本节、最新HANDOFF和正式结果为准。[此前完整open](https://github.com/Rogerhu12/math-research-public/blob/f759afaf48ca50b2304e4b8d3ad4a63435a1c3a1/topics/visible-flex-exact-nearby/open.md)可准确恢复。
+以下为历史记录，遇“待付/当前”以本节、最新H和正式证为准。[此前完整open](https://github.com/Rogerhu12/math-research-public/blob/d141f273f5f66c661b875d2def6b478d1700f671/topics/visible-flex-exact-nearby/open.md)保留全部旧义务和递归入口。
 
 ## 2026-12-07 08:01 UTC 先前缺口记录
 
