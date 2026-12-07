@@ -514,3 +514,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R178：单一primitive尖点上的逐Fourier系数与原SS校准
 
 [完整证明](results/R178-one-primitive-cusp-and-exact-single-fourier-readings-of-the-original-tangent.md)。在真实Γ₁(4ℓ)的∞ diamond orbit构造规范weak test k_n：极部为i(q^−n+固定J校正)。完整weight1含Eisenstein的Fourier minor可取ε(j)=+的good primes，故J校正对所有真正signed harmonics及ordinary tangent恒零，残数严格读单个a_n。固定原CM charges与R170的真实lifted SS jets通过积分Serre对偶给degree O(ap)的局部组合，保原usual读数。各选定弱测试可非零，但未证明SS所选的原组合非零。
+
+
+### R175 补充：共同primitive form上两原测试的精确环类槽
+
+[完整证明](results/R175-supplement-the-two-exact-toric-sectors-on-the-common-primitive-form.md)。原第二算子严格为−K*/288·M_a E73 E3，保全部有限/∞项、最终137标及微分。在3、73处两测试分别为(1,1)与两个norm-quadratic槽；dyadic表包括m≡4 mod8的两个变号相消，选出唯一τ=(χ−3χ73)∘N。三条quadratic selftwist均保持这两局部type，不能互换。完整ordinary族与原两M′系数不变，未得同时非消失。

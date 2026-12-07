@@ -381,3 +381,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Corrected R178's description of the R165 test: it is in ω=W(C_cusps), so its fixed simple W-poles at cusps must be retained; only the new k_n basis uses W and the full weight-one obstruction.
 - The original families and R170 representatives are cuspidal, so these fixed cusp constants have zero residue and the displayed original-value and calibration formulas are unchanged.
 - Updated the subsequent affine-lattice convention. Issue comments hit secondary limits and read-only API hit primary limits; retain pending receipts and continue work during backoff.
+
+
+### 2026-12-07 07:30:57 UTC — The two exact toric sectors of the shared primitive form
+- Proved the full −K*/288·M_a E73 E3 operator, including both infinity cells, transported marks and the single dyadic genus selection; paid the m≡4 mod8 sign cancellation explicitly.
+- Identified the two original tests as distinct local toric sectors fixed by every quadratic self-twist of G137; the original diagonal-family constants remain unchanged.
+- Read and checked 7c219f3a R1 at 69d42a84, including its full signed-factorial scope, and directly attribute it. Continue the actual two marked cosets and common auxiliary stars; API comments remain queued after rate limits.
