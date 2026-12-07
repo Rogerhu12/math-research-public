@@ -211,3 +211,44 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python topics/visible-flex-larger-ampli
 ~~~
 If the original driver returns75 at its complete-iteration handoff, rerun this same command and the same output directory; it restores its entire continuation state and remaining original suffix. Do not replace the original256-iteration/12-stage budget by a short test. Mathematical reruns can differ in floating roundoff and execution identifiers, and are separate from exact byte recovery above. Official complete artifact15444643626, run156-full-46519269848-1,10184747B, SHA2564cb4b1d37b4cf5356ee5bde90ec73dcd1a44fad0ca902d2a677283d37f2daba0 was reported in the retained mathematical report. This retirement does not claim a fresh artifact download or new scientific computation.
 
+## Run134 normal-reserve：完整科学预算已返回的可重算观察（2026-12-07）
+
+仅退下 `notes/run134-positive-clamped-mast-spheres-normal-reserve-46332716721-1.json`，99784B，Git blob `ecf6d8517bffc81a8aa11a016816d87a3292acd1`，SHA256 `55851bd663383a8f5d63bce00eff5f7f32fb6d86a89daf7c8c0d324eec5d40ba`。固定恢复提交 `c925530e5114f8be988a1e397f23209e0120ff3e`。这是从完整原源/参数可重算的观察输出，没有删源、参数、数学证明或改写历史。
+
+### 完成范围与失败结论
+
+原公开run46332716721/attempt1、source ac6e6c89e7f44c7d0429468585cc23075aae4859、normal-reserve job141565998136。完整观察与保留的[官方三族逐项总表](2026-11-30-run134-mast-three-original-official-returns.json)实际给出本族6个训练阶段、3个冻结原字评估、3个固定目标refit、全部69相位和7个完整同材料mesh。family-return.json 19900B/SHA256 7a45cdff4445a72c53173cf46f476ad1b57a366e9466783ab2854e1796e47853是主科学函数最后写出的完整终项；终场系数SHA256 38dd38ae5d1c8ef59fb378f8a74013a1cf620558308bde5a27372856ed2c4d2b。实际完整末目录和mesh索引已由原总表记录。
+
+**外层job确为cancelled，观察的terminal=false、原child_returncode=null。** 原完整日志本次查询仍无内容，不能反称科学进程自然RC0；这里“全部返回”指实际收到的本族原科学预算，而非外层成功。另两族仅58/69与67/69相位、5/7与6/7网格，本次完全保留它们的观察和缺口。也保留完整17770B原request及18773B官方表，不把三个家族合报完成。
+
+本族自己的初始网格D=14.911901212996913，69相位最大原/本初始Gram均.04410984661615825（相位1.718058482431918）；最大采样主曲率2.078434416432964，最大反序法弦2.078393672250654，所得有限法半径/D=.03226492477233914，材料held/D=.25849676856223613，grip/D=.4962479226693314。有限PL像差下界最大.00012454952898721672；有限接触/重合计数均0，不当作全时连续无自交证明。固定字3级最大Gram为.04405420636417199、.0440892646604775、.0444627356462478；3次原目标refit为.04402340952225622、.04395571057318019、.043836136007107326。可见此路线没有付ppm或本题.1D厚度；不重跑它来冒充当前闭帽进展。
+
+[R1070完整正矩物理图](../results/R1070-a-global-positive-moment-chart-for-the-clamped-nonplanar-meridians-and-the-actual-poisson-clock.md)和[R1074两真刚性领的混合行障碍/修复证明](../results/R1074-rigid-collar-transport-removes-a-real-mixed-metric-floor-on-the-positive-mast-sphere.md)均保留。后者在原固定领给>1.7e−6的真实mixed下界，另构造只支付径向行及小领厚度延续，没宣称中间另两Gram行已解。此数值本族与上述连续条件证明的范围分开。
+
+### 全部独立输入仍在当前树
+
+以下14个已声明科学源/参数的当前完整路径均与原字节、Git blob、SHA256吻合；原Python入口的本地import闭包均在此表，未读任何被退观察作为输入。前11个源在 `scripts/resume_20261129/`，两个closed_body源在 `scripts/resume_20261128/`，参数在 `computations/`。全源继续保留，表不是源的替代。
+
+|角色|文件|字节|Git blob|SHA256|
+|---|---|---:|---|---|
+SOURCE_ROWS
+
+原request `computations/run134-positive-clamped-mast-spheres-request.json` 17770B，SHA256 5edbc40906120e64c3cb16ac54b6da927ac92771a433697ca2b943f00cb6be00也保留；其中含完整参数预算、14输入、监督/回执程序及工作流身份。独立参数包含原三种子107007/107041/107093、全部四级训练/三级原目标refit、真Poisson donor参数及终端69相位/7网格；不需要下载某个未列出的初始场。当前文件索引搜索未返回该被退文件的命中；这不作为全仓无消费者的证明，任何旧读取者可按下面固定历史恢复原路径后继续。
+
+### 恢复与完整重算
+
+逐字恢复本观察，不要求科学数值在另一平台按位重演：
+~~~sh
+git show c925530e5114f8be988a1e397f23209e0120ff3e:topics/visible-flex-larger-amplitude/notes/run134-positive-clamped-mast-spheres-normal-reserve-46332716721-1.json > /tmp/run134-normal-original.json
+sha256sum /tmp/run134-normal-original.json
+~~~
+
+在仓库根，Python3.12.14、numpy2.2.6、scipy1.15.3、jax/jaxlib0.4.38，CPU双精度；运行完整原预算（由原参数控制，不删阶段）：
+~~~sh
+export PYTHONPATH=topics/visible-flex-larger-amplitude/scripts/resume_20261129:topics/visible-flex-larger-amplitude/scripts/resume_20261128
+export PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 JAX_PLATFORMS=cpu JAX_ENABLE_X64=true
+python -u topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1070_run134_positive_mast_spheres.py \
+ --parameters topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-parameters.json \
+ --family normal-reserve --out /tmp/run134-normal-replay
+~~~
+原有限回执器 `scripts/resume_20261129/r1070_run134_positive_mast_receipt.py` 与监督源仍按request完整保留。重算产生的场、mesh及逐步观察留临时目录/Actions，不再加入Git。旧时间戳和取消状态由固定历史负责，不能从一次新计算伪造。
