@@ -1,0 +1,101 @@
+name: Continue actual dual pulls through the endpoint only family and free torus input
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r940-native-pulls-during-the-endpoint-only-family-and-free-torus-input-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: visible-r940-native-pulls-astra-4fe8b2c7-20261207-0915
+  cancel-in-progress: false
+jobs:
+  session-native-pulls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py
+      - name: Check the two exact authorized native synchronization sources
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          from pathlib import Path
+          pairs=[
+            ('topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py','8ae463c06bf8fdf99efad161607c810b014f2255'),
+            ('topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py','2470ecfeb89d2d37fe985e4e705282ea178fe999')]
+          for name,want in pairs:
+              data=Path(name).read_bytes()
+              got=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              if got!=want:raise ValueError('Pinned native source changed: '+name)
+              compile(data,name,'exec')
+          PY
+      - name: Complete a fresh actual dual git pull before retiring the previous run
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          STAGED_BRANCH: main
+        run: |
+          python3 - <<'PY'
+          import json,os,subprocess,sys
+          from pathlib import Path
+          source=Path('topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py').resolve()
+          out=Path('native-bootstrap-pull-receipt').resolve();out.mkdir()
+          answer=subprocess.run([sys.executable,str(source)],cwd=out,env=os.environ)
+          receipt=json.loads((out/'publication-receipt.json').read_text())
+          if answer.returncode or not receipt.get('pushed'):
+              raise SystemExit('Fresh actual pulls did not succeed; the previous maintainer is deliberately still active')
+          print('FRESH_DUAL_PULL_AND_RULE_CHECK_COMPLETE',receipt['pushed_commit'],flush=True)
+          PY
+      - name: Retire only the superseded own session after the new successful receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json,os,urllib.request
+          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47751626644'
+          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
+          with urllib.request.urlopen(urllib.request.Request(base,headers=headers),timeout=60) as response:
+              old=json.load(response)
+          if old['head_sha']!='965cc545b0668474a3997947b298389ee798404d':
+              raise ValueError('Superseded native session identity changed')
+          if old['path']!='.github/workflows/visible-r940-native-pulls-through-the-three-new-whole-surface-inputs-20261207.yml':
+              raise ValueError('Superseded run is not the authorized own native maintainer')
+          if old['status']!='completed':
+              with urllib.request.urlopen(urllib.request.Request(base+'/cancel',data=b'',headers=headers,method='POST'),timeout=60) as response:
+                  print('Retired previous own native run after actual successful replacement',old['id'],'HTTP',response.status,flush=True)
+          else:
+              print('Previous own native run already completed',old['id'],flush=True)
+          PY
+      - name: Maintain actual pulls while this session owns the ongoing topic
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          python3 topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py \
+            topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py \
+            native-session-pull-receipts
+      - name: Preserve each actual pull receipt and the finite task summary
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-session-pulls-through-endpoint-only-family-and-free-torus-input
+          path: |
+            native-session-pull-receipts/
+            native-bootstrap-pull-receipt/
+          if-no-files-found: warn
+          retention-days: 30
+
+# Finite 320-minute replacement. The previous session maintainer stays active until the new actual dual pull succeeds.
+
+# Replacement prepared at 2026-12-07 09:15 UTC; only retire run 47751626644 after the new real dual-pull receipt.
