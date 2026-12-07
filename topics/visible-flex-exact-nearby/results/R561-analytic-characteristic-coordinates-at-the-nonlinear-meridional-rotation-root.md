@@ -86,3 +86,7 @@ For \(h_*\), the original receipt gives \(.9999728693<h_*'<1.0000271307\), \(|h_
 | North inverse | .88214 | 1.16503 | 15.233 | 7790 |
 
 The two root widths .060 and .120 were independently observed in run 47785516081, job 146514678825. The live pull was 38ce606e842b6d028cbab2a1e691765f284db35c at 08:59:58 UTC.
+
+### The signed shooting polynomial in the foot estimate
+
+The true total field is expressed around \(v_b-q_3+xd_1a_3\); its correction \((\widetilde z,16\delta\eta,\delta\kappa)\) has norm below \(2.135727\,10^{-9}\). The frozen auxiliary profile uses the original plus-quintic input. In the complex-foot observer the scalar comparison to \(v_b+c_*\) uses \(2.85\,10^{-12}+8.960\,10^{-11}\) and the absolute quintic derivative bounds. The moving northern endpoint uses \(6.021\|\widetilde z\|_{H^1}+9(2.85\,10^{-12})\). The same unsigned bounds occur in the shell-free real comparison, its \(Q_N\) coordinate ratio and the wide shell slope. Thus both the four schedules and the two density comparisons apply in these signed shooting coordinates with the constants above.

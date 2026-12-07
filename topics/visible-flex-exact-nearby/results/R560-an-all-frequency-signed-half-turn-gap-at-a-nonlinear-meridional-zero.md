@@ -43,3 +43,7 @@ Set \(d=\operatorname{dist}(j\alpha+b/j,\mathbb Z+1/2)\). The preceding rational
 This proves the uniform chord bound. The arithmetic uses a 160-bit integer square root and rational endpoints throughout.
 
 [Physical enclosure source](../notes/r508_physical_material_integral/expanded_projected_phase.py) · [Integer gap checker](../notes/2026-12-07-e68bc6c3-nonlinear-meridian-halfturn-gap.py) · [Physical and arithmetic receipt](../notes/2026-12-07-e68bc6c3-nonlinear-meridian-halfturn-receipt.json)
+
+### Choice of shooting coordinates
+
+The signed weak Ritz polynomial approximates \(B^{-1}f\). The nonlinear degree estimate uses the physical total \(v_b-q_3+xd_1a_3+\widetilde z\), with the frozen auxiliary profile still evaluated at \(v_b+q_3+xd_1a_3\). In the finite-part comparison above use \(b_0(x,0)\) for the explicit **minus-quintic** field. The endpoint code puts each known quintic derivative through order five in a centered interval. The bulk and shell codes likewise charge the absolute value of each quintic derivative; the .00014134 center comparison includes the additional constant as \(|q_3|+|c_*|\). The coefficient \(\partial_x b_0\) retains its sign because the shell and its direction are unchanged. The \(C_x/C_b\) factor in the frozen source uses the original plus quintic and the displayed .0110 bound. These observations preserve the stated interval for \(b\) and the signed gap at the same true projected solution. In the original plus-quintic coordinates the correction is \(\widetilde z-2q_3\).
