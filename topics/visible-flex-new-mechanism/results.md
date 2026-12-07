@@ -20,3 +20,6 @@
 - [完整物理约束 Jacobian 已验证，但原带移动小下盘的完整族仍失败](notes/2026-12-07-the-full-physical-constraint-jacobian-is-verified-but-the-complete-moving-disk-family-remains-infeasible.md)。47764472814 五个方向、四次接受；held 共同度量峰 .989733，曲率 11.7387，初内球径 5.11868，跨时弦缺 .144421；停止重复这个输入。
 
 - [不等径 Wells 场的解析熵平滑、完整 Hessian 夹界及全局梯度误差](results/R940-entropy-smoothing-of-the-entire-unequal-radius-Wells-field-preserves-its-two-Hessian-bounds-and-has-a-global-gradient-error-budget.md)。精确三维均值/协方差公式，梯误≤√(Kδ)；完整窄层梯度条件下保闭拓扑并给 reach/直径预算。硬接触不自动保留，完整共同 g 仍待求。
+
+- [整张解析非实硬盘已有同初径厚度余量的闭初面](results/R940-the-complete-analytic-nonreal-donor-has-a-smooth-closed-initial-cap-with-reach-above-one-tenth-of-its-own-diameter.md)。新固定连续内心集的真正零面 reach>.817、D≤8.11093017578125，P≤3.999 保开领。
+- [指定盒样条相对光顺的同一确定全闭初度量](results/R940-a-fixed-relative-box-spline-regularization-defines-the-complete-smooth-nonreal-initial-metric-with-explicit-geometric-error.md)。零面的世界位移<4×10⁻²³、法差<2×10⁻¹¹、reach≥.814；全时共同 g 仍待求。
