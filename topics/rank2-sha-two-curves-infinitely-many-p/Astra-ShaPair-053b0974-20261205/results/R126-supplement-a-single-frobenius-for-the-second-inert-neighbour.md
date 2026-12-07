@@ -14,7 +14,7 @@ over $K=\mathbf Q(i)$ after the same full $\eta$-weighted trace as in R118. Here
 There is a fixed finite Galois extension $B/\mathbf Q$ for this study prime, containing $K,E_1[p],E_{137}[p]$, all old character fields and the roots of unity of the specified fixed-old progression. It can be taken abelian over $K$. In the set of rational primes $s\ne q$ whose Frobenius in $\mathrm{Gal}(B/\mathbf Q)$ is conjugate to complex conjugation, the relative density of $c_{q,s}\ne0$ is
 $$
                  \begin{cases}
-                 0,& z_q=0,\$$2pt]
+                 0,& z_q=0,\\[2pt]
                  (1-1/p)^2,&z_q\ne0 .
                  \end{cases}                                          \tag{1}
 $$

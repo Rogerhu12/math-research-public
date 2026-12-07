@@ -660,3 +660,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文核完整组件character、全old normalizers、primitive格及精确degree correction；R108 dyadic原文重读，重数一理由已纠正，非仅compactness。
 - 第五补篇b5f2741b27b830039b79c44043f16d96ae1a42e6已六文件exact及#85 7488498114；第六补篇将总指数强化为每系数位同d，仍无新成功p。
 - 16:22 API core quota再次耗尽后退避；native端恢复并重建partial clone，公/私actual pull16:24:14/16:24:31成功、三README同；16:27端再offline、未确认本地写入，正文V8保，16:33 API恢复后续推。
+
+## 2026-12-07 16:40 UTC — inert second Frobenius and exact shell-source attribution
+- root全文核惰study的两semilinear translation块、原R126有限/奇异行和条件精确density；不会把split四条独立k线搬到Fp²，仍保d=0前件。
+- 4dc7b6e1两proof、H/log及issue增量全文读并归先；private957最新H仍既有R393/R394，未新添原137 NV。
+- 反射2bf13c9549dc20601cd0649e55e06ca823801f50五文件exact及#85 7488870715；完整旧H逐字归档，native16:24两库actual回执保当前H。

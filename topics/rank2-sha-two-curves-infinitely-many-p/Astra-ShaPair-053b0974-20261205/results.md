@@ -145,3 +145,7 @@
 ### R130 第六补篇：moving division Hom的真实反射与逐位指数
 
 [完整证明](results/R130-sixth-supplement-the-reflection-of-the-moving-division-hom.md)。同一实际single-lift P的共轭通过完整det组件、137 Weyl、dyadic全toric线及ell uniformizer送回同一Hom格，全部反向操作整且old p-unit；degree-zero修正保原evaluation。故cP=eP、e在每个p位皆unit，P两split指数相等。与第五补篇的总指数及R59真y phase合得每个λ上dλ(P)=dλ(y)=d，进而每个真实Hecke位的first digit非零恰原usually Sha[p]=0。未评出共同d。root/global全文独核，2处重数一准确引用R108的Tunnell–Saito输入。
+
+### R126 补篇：惰性研究p的一枚第二Frobenius
+
+[完整证明](results/R126-supplement-a-single-second-frobenius-at-inert-study-primes.md)。保原two-star系数及R126 finite/singular identity。在R130实际共同包上，d=0的strict D与relaxed reference各为Fp²线，semilinear conjugation使每块Fr²读数为t+a t^p（Fp秩1）；两不同Fp不可约块独立，条件相对density恰(1−1/p)²。d>0原mother零，完整old progression所有第二系数零。未产生非零第一mother；不是无限成功p结论。root精确重建author blob并全文核，旧split cases一处排版修复。

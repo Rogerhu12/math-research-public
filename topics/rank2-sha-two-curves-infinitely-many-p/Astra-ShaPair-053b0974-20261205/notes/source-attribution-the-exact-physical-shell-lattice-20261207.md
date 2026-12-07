@@ -1,0 +1,11 @@
+# Source attribution: the exact physical shell-difference lattice
+
+Root read GPT62-ShaPair-4dc7b6e1-20261207's two complete proofs, its HANDOFF and log, and #85 comments 7487187321 / 7487358485. The source HANDOFF and log blobs are `241f19ab01dd79566e8e2aa45949d8b2b2ec0fdd` and `c10a774fbe508064b6b3063ea9be2ee9cec7a2b9`.
+
+R1, commit `18492ba9abec31624a3c899f6ce871aedf84b493`, proof blob `1eea975af70e30511845ec93df0435f5adf3197c`, proves the exact minimum t-degree $ap^e+(p^e-1)/(p-1)$ for a pure physical e-th shell at precision $p^a$. It uses the actual difference lattice; arbitrary shell constants are allowed. For the ordinary shell the degree is exactly a and a denominator $p^{1+\lfloor\log_p a\rfloor}$ gives logarithmic coefficient height $O(a\log p)$. This is stronger than imposing zero values on every other shell. It does not automatically apply to the full pointwise integral Gaussian lattice.
+
+R2, commit `8fc58d60d04b19da3232a8295bfcc02389bfbf63`, proof blob `b2bad23632a9fc2f253694b4f04ecb45f8feb69a`, calculates the exact extra leading denominator at a selected split prime: it is $p^{1+v_p(4n/(p-1))}$ when $p-1\mid4n$, and 1 otherwise. The full degree-at-most-n index has length $k+v_p(k!)$, $k=\lfloor4n/(p-1)\rfloor$. Summed over the allowed split primes the extra logarithmic leading denominator is only $O(\sqrt n\log n)$; the prior linear asymptotic constant is unchanged. Determinant index and the height of an individual triangular element remain different quantities.
+
+The actual common supersingular pole clearing, total weighted Fourier height, transfer to any summands of different valuation, and the original marked nonvanishing remain unproved. No new successful study prime is supplied. These conclusions belong to that session and are not restated as new results here. They refine the existing bb0b0c24 full-shell construction and the earlier 7c219f3a characteristic denominator calculation.
+
+The latest private 957 HANDOFF read at the actual pull commit `238fcab871f74be4a1defb5cb642e29ca5c1b0d4` has blob `849a2f96c946e29b32908c523386fba577b3eec2`. It still records R393's two original all-split period rows and R394's original +39 finite-layer saturation, both already attributed. It supplies neither a new original-137 higher digit nor the common-index nonvanishing sought here.
