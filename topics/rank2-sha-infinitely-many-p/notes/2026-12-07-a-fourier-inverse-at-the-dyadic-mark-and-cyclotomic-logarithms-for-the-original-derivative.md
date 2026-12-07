@@ -95,3 +95,43 @@ There exists $a$ with $a^6\ne1\bmod p$.
 For completeness, on $G=(\mathbf Z/P)^\times/\{\pm1\}$ the only algebraic linear relation among $\ell_a=\log_p(1-\xi^a)$ is their full sum zero, up to scalar. Indeed the full product over all primitive roots is $p$ and $\ell_{-a}=\ell_a$. For a rational relation first clear denominators and subtract the mean coefficient. This leaves a rational relation of coefficient sum zero. After clearing denominators again its multiplicative product is a unit at $p$ with zero logarithm, hence a root of unity. At every complex embedding its absolute logarithm vanishes. The convolution matrix with function $\log|1-\xi^a|$ has nonzero eigenvalue on every nontrivial character of $G$. For a character of conductor $p^r$ reduce to that conductor by the preceding product formula. The eigenvalue at its primitive conductor is a nonzero multiple of its Gauss sum times $L(1,\bar\chi)$, by the power series for the complex logarithm and radial limit. This proves the rational assertion. For an algebraic relation apply the $p$-adic linear independence theorem to the independent logarithms of the ratios $(1-\xi^a)/(1-\xi)$ for $a\ne1$ in $G$. Positive integer powers put these units in any required convergence disk. The same theorem with the constant $1$ yields transcendence of each nonzero algebraic linear form in these logarithms. See [Brumer, Mathematika 14 (1967), 121–124](https://doi.org/10.1112/S0025579300003703).
 
 Since $C_n$ is algebraic, even and nonconstant, $V_n$ is transcendental for every $n\ge1$ and every good split $p>35$. Formula (5) requires a bound $v_p(V_n)<n$ for some $n$ at infinitely many $p$ to deduce the desired horizontal nonvanishing by this route. The finite nonvanishing argument supplies no such valuation bound.
+
+## 5. Removing all nonprincipal Teichmüller characters
+
+The strict finite-level result survives projection to the unique tame character that actually contributes to $J_S$. Put $[a](T)=(1+T)^a-1$, $\Delta=\mu_{p-1}\subset\mathbf Z_p^\times$ and
+$$
+ A_0^\circ(T)=\frac1{p-1}\sum_{\epsilon\in\Delta}A^\circ([\epsilon](T)).
+$$
+Its unit logarithmic integral is still $dJ_S$. Form $V_{n,0}$ from $A_0^\circ$ by §3. For each $p$ the number of integers $n\ge1$ with $V_{n,0}=0$ is at most
+$$
+ 1+v_p(m)+v_p(h_m/m!),\qquad h_m=S^{(m)}(0),
+ \tag{6}
+$$
+where $m$ is the least positive multiple of $p-1$ with $h_m\ne0$. Every other $V_{n,0}$ is transcendental and still satisfies (5). At $n=1$ the projected coefficient is constant on primitive roots, so this level really is zero.
+
+Such an $m$ always exists, with $m\le\operatorname{lcm}(p-1,13872)$. In fact $h_k\ne0$ at each positive multiple of $13872$ by the [fixed-prime unit verification and its propagation](2026-12-07-simultaneous-nonvanishing-at-positive-principal-weights-for-almost-every-split-prime.md). In the additive variable $\log(1+T)$ the projection keeps exactly the multiples of $p-1$. The first nonzero Taylor coefficient of $A_0^\circ$ is thus at $T^m$, with value $a_m=(1-b^{-1}\kappa^m)\Omega^m h_m/m!$.
+
+The single integral series $C(T)=\sum_{j\ge0} A_0^\circ([p^j](T))$ has, on each primitive level, the coefficients of §4, after inverting the root. The sum converges coefficientwise, since for each fixed $k$ the first $k$ coefficients of $[p^j](T)$ tend to zero; it converges on every closed disk of radius less than one for the same reason, or by iterating $[p]$. Each torsion specialization uses only finitely many terms. Put $H=C([1+p](T))-C(T)$. It has order $m$ and leading coefficient $a_m((1+p)^m-1)/(1-p^m)$. If $V_{n,0}=0$, §4 applies because each projected weight is a finite average of algebraic values on connected torsion. The coefficient function is even and hence constant on all primitive roots of level $p^n$. Thus $H$ vanishes at all $\xi-1$ for primitive roots $\xi$ at that level. The distinguished polynomial $\Phi_{p^n}(1+T)$ divides $H$ in $\mathcal O[[T]]$ by Weierstrass division. For any finite set of distinct such levels their product divides $H$, by successively evaluating the quotient at the remaining distinct roots. Each divisor has constant term $p$, so the number of levels is at most the valuation of the leading coefficient of $H$. The elementary identity $v_p((1+p)^m-1)=1+v_p(m)$ gives (6). The archimedean bound for $84h_m$ in the linked calculation also makes (6) $O_E(p)$, since $m\le13872(p-1)$.
+
+## 6. An integral norm-coherent Coleman unit with the prescribed restriction
+
+Let $\phi$ be the arithmetic Frobenius on $\mathcal O=\widehat{\mathbf Z_p^{\rm nr}}$ and use $\partial=(1+T)d/dT$. Define
+$$
+ B(T)=\int_U x^{-1}(1+T)^x\,d\nu(x),\qquad
+ L(T)=\sum_{j\ge0}p^{-j}(\phi^j B)([p^j](T)).
+$$
+Here $B(0)=0$ by evenness, $\partial B=A^\circ$, and $B$ has order seven because $A^\circ$ has order six. The true period gives $\phi A^\circ=A^\circ\circ[b^{-1}]$ and $\phi B=b B\circ[b^{-1}]$, so one can equivalently write $L=\sum_{j\ge0}\pi^{-j} B\circ[\pi^j]$. On every closed disk $|T|\le r<1$, the image under $[p^j]$ has norm $O_r(p^{-j})$ for large $j$ by the convergent exponential of $p^j\log(1+T)$. The order of $B$ proves convergence even with the denominators $p^j$.
+
+Then $f=\exp L$ as a formal series belongs to $1+T^7\mathcal O[[T]]$. Indeed
+$$
+ f^p/((\phi f)\circ[p])=\exp(p B)\in1+pT\mathcal O[[T]].
+$$
+Here integrality of $f$ needs its zero linear coefficient. Induct on degree $k\ge2$ and let $g$ be its integral truncation through $k-1$. Since $[p](T)\equiv T^p\bmod p$ and $\phi$ lifts the $p$th power, $g^p/((\phi g)\circ[p])\in1+pT\mathcal O[[T]]$. Write $f/g=1+aT^k+\cdots$. Comparing the two quotients gives $a-p^{k-1}\phi(a)\in\mathcal O$. A negative valuation of $a$ would give the same negative valuation to this difference. This proves the induction. Consequently $\log f=L$ throughout the open unit disk by the formal identity and convergence of the logarithm there.
+
+The Coleman norm fixes $f$ up to arithmetic Frobenius in the exact sense
+$$
+ \prod_{\zeta^p=1} f(\zeta(1+T)-1)=(\phi f)([p](T)).
+$$
+Summing $L$ over the $p$ arguments kills $B$ since its measure is unit-supported; the remaining sum is $(\phi L)([p](T))$. The analytic quotient therefore has derivative zero. At $T=0$ its value is a unit congruent to $1$ with zero logarithm. The product is invariant under cyclotomic inertia and lies in the unramified coefficient field, which contains no nontrivial $p$-power roots of unity. Its value is $1$.
+
+Finally $\partial\log f=\sum_{j\ge0}(\phi^j A^\circ)\circ[p^j]$. Terms with $j\ge1$ are supported on $p\mathbf Z_p$. Thus its unit measure restricts to exactly the original $\nu|_U$. For a compatible system of primitive roots $(\xi_n)$ the units $(\phi^{-n} f)(\xi_n-1)$ are norm coherent in the cyclotomic tower over the completed unramified field. The series $C$ in §5, by comparison, has no $\phi^j$ in its summands; these endomorphisms cannot be discarded when evaluating the Coleman unit at finite level. The norm coherence obtained here is local. The proof gives neither global algebraicity of the resulting unit values nor a valuation bound below the error in (5).
