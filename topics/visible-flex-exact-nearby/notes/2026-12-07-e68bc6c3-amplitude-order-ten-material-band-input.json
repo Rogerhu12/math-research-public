@@ -1,0 +1,137 @@
+{
+  "run": 47743899240,
+  "job": 146381192684,
+  "artifact": 16028860952,
+  "artifactZipSHA256": "5612c8a4bd433a4f57d3b11b4d75b8dda35d5851d27b00eff96303a8c575c503",
+  "checkout": "ed75278d482607dc11fdbd5aeb82f75fd975fd7d",
+  "endpoint": {
+    "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "cWindow": 8.96e-11,
+    "minusTerminalWronskian": [
+      0.6122598546409612,
+      0.6123932059731823
+    ],
+    "northTrialH": 1.2572143246227105,
+    "northTrialScaledP": 34.87686721076174,
+    "boundOnTestOfDisplacementAndMomentumResidual": 87.08887934646482,
+    "endpointConvention": "exact at the true roots on the dyadic polynomial traces; close finite clocks are separately identified"
+  },
+  "parts": [
+    {
+      "side": 0,
+      "part": 0,
+      "parts": 2,
+      "cut": 268,
+      "nodes": 2048,
+      "hash": "461332b68a8f4a54e270d755a93f0ae21a27661353653348c5428dc9849ccc98",
+      "steps": 18113,
+      "indices": [
+        0,
+        9056
+      ],
+      "times": [
+        4.671418214845624,
+        5.543972272024343
+      ],
+      "subcells": 9266,
+      "reusedCertifiedSubcells": 0,
+      "peak": 1.2137335710760588,
+      "peakAt": [
+        4374,
+        5.182789455497535,
+        5.182789455497571
+      ],
+      "integral": 0.000020542304740623883,
+      "southReciprocal": 0.000052899776534024206,
+      "southSqrt": 0.00003125987721283371,
+      "northSqrt": 0.0000015891555733205033
+    },
+    {
+      "side": 0,
+      "part": 1,
+      "parts": 2,
+      "cut": 268,
+      "nodes": 2048,
+      "hash": "461332b68a8f4a54e270d755a93f0ae21a27661353653348c5428dc9849ccc98",
+      "steps": 18113,
+      "indices": [
+        9056,
+        18113
+      ],
+      "times": [
+        5.543972272024343,
+        6.230920331077978
+      ],
+      "subcells": 9429,
+      "reusedCertifiedSubcells": 0,
+      "peak": 18.9969395163455,
+      "peakAt": [
+        13316,
+        5.819075160128225,
+        5.819075160128226
+      ],
+      "integral": 0.00000479328203202215,
+      "southReciprocal": 0,
+      "southSqrt": 0,
+      "northSqrt": 0.000005833606087003554
+    },
+    {
+      "side": 1,
+      "part": 0,
+      "parts": 2,
+      "cut": 268,
+      "nodes": 2048,
+      "hash": "3f280ea1474ab1146ea7c5c1903acdc7a5abf0ab67be7d0899b84704bedc6f10",
+      "steps": 18113,
+      "indices": [
+        0,
+        9056
+      ],
+      "times": [
+        4.671418214845624,
+        5.543972272024343
+      ],
+      "subcells": 9266,
+      "reusedCertifiedSubcells": 0,
+      "peak": 1.643859648623705,
+      "peakAt": [
+        4215,
+        5.13249067511275,
+        5.132490675112783
+      ],
+      "integral": 0.000032225683437667574,
+      "southReciprocal": 0.00008269750819624843,
+      "southSqrt": 0.00004900855865132232,
+      "northSqrt": 0.0000025612817695586354
+    },
+    {
+      "side": 1,
+      "part": 1,
+      "parts": 2,
+      "cut": 268,
+      "nodes": 2048,
+      "hash": "3f280ea1474ab1146ea7c5c1903acdc7a5abf0ab67be7d0899b84704bedc6f10",
+      "steps": 18113,
+      "indices": [
+        9056,
+        18113
+      ],
+      "times": [
+        5.543972272024343,
+        6.230920331077978
+      ],
+      "subcells": 9429,
+      "reusedCertifiedSubcells": 0,
+      "peak": 37.540823139101555,
+      "peakAt": [
+        13316,
+        5.819075160128225,
+        5.819075160128226
+      ],
+      "integral": 0.000007174828836910803,
+      "southReciprocal": 0,
+      "southSqrt": 0,
+      "northSqrt": 0.000008750214870022195
+    }
+  ]
+}
