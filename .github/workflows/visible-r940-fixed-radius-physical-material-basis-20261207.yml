@@ -47,8 +47,8 @@ jobs:
           test "$(git hash-object refined_joint.py)" = 'd1d0795032dd77459830bb8ef10c871bc2566501'
           curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/a5d6c4163823914958baa444959790976be3c9da" -o harmonic_study.py
           test "$(git hash-object harmonic_study.py)" = 'a5d6c4163823914958baa444959790976be3c9da'
-          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/47c802ae288ec2c19cb44173263be6b39693076c" -o physical_basis.py
-          test "$(git hash-object physical_basis.py)" = '47c802ae288ec2c19cb44173263be6b39693076c'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/f95d7684c128208608c3a9c97356ff48c5154356" -o physical_basis.py
+          test "$(git hash-object physical_basis.py)" = 'f95d7684c128208608c3a9c97356ff48c5154356'
           gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
           echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
           unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
