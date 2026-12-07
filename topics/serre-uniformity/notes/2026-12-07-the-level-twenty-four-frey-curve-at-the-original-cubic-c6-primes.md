@@ -3,7 +3,7 @@
 Let $E/\mathbf Q$ be non-CM, $c_6(E)\in\mathbf Q^{\times3}$ and $p>37$ exceptional for $E$. Let $K$ be the original quadratic Cartan field and $J=m/n$ in lowest terms, $n>0$. Then:
 
 * $p\equiv2\bmod3$. If $m$ is a signed cube then $p\equiv11\bmod12$.
-* $5,7,11,13$ split in $K$ and $3$ does not remain inert. The ideal class of either prime of $K$ above $5$ has order at least $5$. In particular the entire locus with $h_K\le4$ has surjective mod-$p$ image for every $p>37$.
+* $5,7,11,13$ split in $K$ and $3$ does not remain inert. The ideal class of either prime of $K$ above $5$ has order at least $6$. In particular the entire locus with $h_K\le5$ has surjective mod-$p$ image for every $p>37$.
 * $n>1$. There is an actual congruence with the unique weight-two eigenform of level $24$ for a Frey curve determined by the same $J$. Below we give the remaining $2,3$ valuations and the constraints from the symplectic type of that congruence.
 
 All numerators and denominators are allowed. In the first bullet the condition on the prime by itself excludes every $c_6$-cube input with $p\equiv1\bmod3$.
@@ -81,7 +81,7 @@ At $13$ the same Hasse coefficient is $20A^3+15B^2$, giving exactly one supersin
 
 ## A verified class-group consequence
 
-Write $K=\mathbf Q(\sqrt{-d})$ with $d>0$ squarefree. If a prime $\mathfrak l\mid5$ has order $e\le4$ in the ideal class group, let $\mathfrak l^e=(\alpha)$. Its conjugate is a different prime power, so $\alpha\notin\mathbf Q$ and $5\nmid t=\operatorname{Tr}(\alpha)$. Then $1\le|t|<2\sqrt{5^e}$ and
+Write $K=\mathbf Q(\sqrt{-d})$ with $d>0$ squarefree. If a prime $\mathfrak l\mid5$ has order $e\le5$ in the ideal class group, let $\mathfrak l^e=(\alpha)$. Its conjugate is a different prime power, so $\alpha\notin\mathbf Q$ and $5\nmid t=\operatorname{Tr}(\alpha)$. Then $1\le|t|<2\sqrt{5^e}$ and
 $$
  d=\operatorname{sf}(4\cdot 5^e-t^2).
 $$
@@ -93,8 +93,9 @@ The following finite integer certificate includes square divisors of the raw tra
 | 2 | 9 | $6$ |
 | 3 | 22 | none |
 | 4 | 49 | $6,41$ |
+| 5 | 111 | $12491,761,8531,5939,1361,131$ |
 
-One verification takes each nonmultiple $t$ of $5$ in the displayed interval, divides $4\cdot 5^e-t^2$ by all its square factors, discards $d\equiv1\bmod3$, and retains $-d\bmod7$ in $\{1,2,4\}$ and $-d\bmod11$ in $\{1,3,4,5,9\}$. Neither $-6$ nor $-41$ is a square modulo $13$. This contradicts the required splitting at $13$.
+One verification takes each nonmultiple $t$ of $5$ in the displayed interval, divides $4\cdot 5^e-t^2$ by all its square factors, discards $d\equiv1\bmod3$, and retains $-d\bmod7$ in $\{1,2,4\}$ and $-d\bmod11$ in $\{1,3,4,5,9\}$. Neither $-6$ nor $-41$ is a square modulo $13$. For $e=5$ the test at $13$ leaves precisely $d=8531,1361,131$, obtained from $|t|=63,84,102$. Their elimination uses the contact comparison below.
 
 ## Symplectic signs at $2$ and $3$ in the same Frey curve
 
@@ -125,8 +126,8 @@ Consequently every such short curve with $\gcd(A_0,2v_0^3)=1$ has full mod-$p$ i
 
 ## A quadratic-size ramified contact for every surviving cube numerator
 
-At every $q\mid ab$ with $q\nmid 6p$ the same specialization gives $a_q(A)\equiv\pm a_q(H)\bmod p$. If $q<p^2/16$, the Hasse bounds give equality up to sign over the integers. The order-eight rational torsion subgroup of $A=24a1$ injects at odd primes of good reduction. The quotient of $H$ by $(0,0)$ has equation $y^2=x(x^2-2x+4/3)$, which becomes $y^2=x^3+8/27$ after translation. This is a quadratic twist of $E_0:y^2=x^3+1$. If $q\equiv2\bmod3$, the trace of $H$ is zero, so $8\mid q+1$ and $q\equiv23\bmod24$. If $q\equiv1\bmod3$, the Frobenius on $E_0$ is an Eisenstein integer $\pi$ of norm $q$. The trace comparison gives $8\mid q+1\pm\operatorname{Tr}\pi=N(\pi\pm1)$ for some sign. Since $2$ is inert in the Eisenstein field, this forces $4\mid\pi\pm1$, hence $q\equiv1\bmod4$. Thus every such small contact prime belongs to $\{1,13,23\}\bmod24$ and in particular $(3/q)=+1$. For $q\equiv2\bmod3$ the same conclusion $q\equiv23\bmod24$ already holds for $q<p^2/4$, since one of the two traces is zero.
+At every $q\mid ab$ with $q\nmid 6p$ the same specialization gives $a_q(A)\equiv\pm a_q(H)\bmod p$. Both good traces are even since both curves have a rational point of order two. Thus $2p$ divides the chosen signed difference. If $q<p^2/4$, the Hasse bounds give equality up to sign over the integers. The order-eight rational torsion subgroup of $A=24a1$ injects at odd primes of good reduction. The quotient of $H$ by $(0,0)$ has equation $y^2=x(x^2-2x+4/3)$, which becomes $y^2=x^3+8/27$ after translation. This is a quadratic twist of $E_0:y^2=x^3+1$. If $q\equiv2\bmod3$, the trace of $H$ is zero, so $8\mid q+1$ and $q\equiv23\bmod24$. If $q\equiv1\bmod3$, the Frobenius on $E_0$ is an Eisenstein integer $\pi$ of norm $q$. The trace comparison gives $8\mid q+1\pm\operatorname{Tr}\pi=N(\pi\pm1)$ for some sign. Since $2$ is inert in the Eisenstein field, this forces $4\mid\pi\pm1$, hence $q\equiv1\bmod4$. Thus every such small contact prime belongs to $\{1,13,23\}\bmod24$ and in particular $(3/q)=+1$. For $q\equiv2\bmod3$ the same conclusion $q\equiv23\bmod24$ already holds for $q<p^2$, since one of the two traces is zero and the other is even. This completes the class-group calculation: $8531=19\cdot449$, and $19$ is ramified, congruent to $7\bmod12$, and smaller than $p^2/4$. For $d=1361$ or $131$ the respective prime itself ramifies, is $17$ or $11\bmod24$, and is smaller than $p^2$ for every prime $p>37$. In each case the ramified prime must divide $b$, contradicting the small-contact rule.
 
 Now assume $m$ is a cube. The remaining rows have $j=3$, $i=0$ or $3$. If $i=3$, then $a,b$ are odd and $v_2(J)=3$. If $i=0$, survival at level $24$ gives $v\equiv1\bmod4$, so $Q=3v^p\equiv3\bmod4$ and exactly one of $a,b$ has $2$-adic valuation one. When $a$ is even we have $v_2(J)=9$. When $b$ is even we have $v_2(J)=6$ and $v_2(J-1728)=9$. In this last case write the actual local cube root of $J$ as $s=4u_2$. Then $v_2(u_2^3-27)=3$, so $u_2\equiv3\bmod8$. In all three cases R2102 gives the actual ramified local field $K_2=\mathbf Q_2(\sqrt{-3(s^2+12s+144)})$. For $v_2(s)=1,2,3$ the quadratic polynomial in this formula has respectively valuation $2,4,4$: write $s=2w,4w,8w$ with $w$ odd and cancel the indicated power of $2$. Therefore in $K=\mathbf Q(\sqrt{-d})$ the squarefree $d$ is odd. Ramification at $2$ gives $d\equiv1\bmod4$, while splitting at $3$ gives $d\equiv2\bmod3$. In particular $d\equiv5\bmod12$ and $(3/d)=-1$.
 
-Choose a prime $q\mid d$ with $(3/q)=-1$. It is an actual ramified prime of $K$, different from $2,3,p$, and by the preceding section $v_q(b)$ is positive and odd. The small-contact rule just proved forces $q\ge p^2/16$. If $q\equiv2\bmod3$, then $q\ge p^2/4$. This lower bound concerns an individual ramified prime in the actual cubic contact. In particular it excludes the entire cube-numerator locus when every such contact prime is below $p^2/16$.
+Choose a prime $q\mid d$ with $(3/q)=-1$. It is an actual ramified prime of $K$, different from $2,3,p$, and by the preceding section $v_q(b)$ is positive and odd. The small-contact rule just proved forces $q\ge p^2/4$. If $q\equiv2\bmod3$, then $q\ge p^2$. This lower bound concerns an individual ramified prime in the actual cubic contact. In particular it excludes the entire cube-numerator locus when every such contact prime is below $p^2/4$.
