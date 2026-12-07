@@ -65,3 +65,19 @@ For these same primes the full coefficient is
        B_{E,p^j}(q)=2c+\sum_{a<h<q-a} m(h/q){k_h\choose2}\pmod {p^j}.
 \]
 The argument gives no value for this middle sum. Excluding the residue \(-2c\) for infinitely many distinct \(p\) would suffice by (2). Equation (3) permits ever larger \(j\) at each \(p\) without a size bound on \(q\). Baker–Harman's large-prime-factor family in the preceding note instead gives \(p>q^{0.677}\) and \(j=1\). No intersection of these two prime families is used or asserted.
+
+## Varying the complete end contribution through every residue
+
+The two end intervals together can realize every element of \(\mathbf Z/p^j\), keeping the cutoff, the fixed congruence conditions on \(q\), and the Frobenius conjugacy class on \(E[p]\) fixed. The auxiliary prime \(q\) varies with the chosen residue. In particular, this result does not compare the middle sums at two such primes.
+
+Keep \(b,d_0,c\) from the proof of (4). Choose any sufficiently large integer \(A\); the prime number theorem in the fixed progression \(b\bmod d_0\) gives three distinct primes \(s_1,s_2,s_3\in(A/2,A]\) in that progression, avoiding \(Nd_0\). Apply (3) with fixed \(M=Ns_1s_2s_3,\ d=d_0\), and all primes at most \(A\) as the log inputs. Take \(q>2A+1\). Formula (4) and translation give \(m(s_i/q)=m(s_i/d_0)=c\) for each \(i\). Prescribe \(k(s_i)=z_i\in\mathbf Z/p^j\) and \(k(\ell)=0\) at all other primes \(\ell\le A\). Because no \(s_i\) has a proper multiple at most \(A\), the only possible nonzero summands in the first interval are at these three primes. Including the symmetric last interval gives exactly
+\[
+                    c\sum_{i=1}^3 z_i(z_i-1)\pmod {p^j}.             \tag{5}
+\]
+
+Fix a sufficiently large odd \(p\) for which \(c\) is a unit and \(j\ge1\). To set (5) equal to a prescribed \(h\), it suffices to solve
+\[
+              y_1^2+y_2^2+y_3^2=3+4h/c\pmod{p^j},
+              \qquad y_i=2z_i-1 .
+\]
+Every element of \(\mathbf F_p\) is a sum of two squares: the two translates of the square set used in \(x^2=t-y^2\) each have size \((p+1)/2\), hence meet. Set \(y_3=1\) modulo \(p\), and use this observation for the remaining two squares. At least one partial derivative of the ternary form is a unit, namely \(2y_3\). Keeping any lifts of \(y_1,y_2\), the elementary one-variable Hensel lemma supplies \(y_3\bmod p^j\). With these \(z_i\), (3) gives a positive-density set of \(q\) realizing \(h\). Neither \(M,d_0\) nor the prescribed action on \(E[p]\) has changed. The same construction works for every \(h\) and leaves the corresponding middle interval unevaluated.
