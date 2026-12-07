@@ -466,3 +466,8 @@ root/global全文独核；两篇是同一原分量结论的主证与截止改进
 
 实际E-lift、统一总同源pole bound、高权free CM二平面、B/p≤2和flat line逐p除法给全精度F_m=sD；M+a−1<p与window限制保留。root/global全文审计，不把它说成原affine分母saving。
 R185已推7df1993a并原提交hash核回；终端09:37断连后09:41重建公库并actual pull。私库两次原生失败未冒记成功，触发已授权只读runner续接actual pull，继续两原非消失。
+
+## 2026-12-07 09:59 UTC — R187固定ray格与原仿射分母
+
+母R1239逐式根/global核通过后，固定Gaussian mismatch、三二次probe及real unit在任预指定正密study ray同时有界深；原两测试的零/单列校准有精确max公式，未构造saving。
+明确Z_p加法长度与Fp群环长度的区别，d=1给长度p反例。R186已推565842b7并7文件immutable核回，runner47794498388继续actual source pull；临时检出再次消失后保既有readme/own-H门非force发布。

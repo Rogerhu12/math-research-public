@@ -40,6 +40,8 @@ R129/R137付全部原四角、旧标、任意深度及split/inert usual-primary�
 
 **R186：** 真lift SS管、M+a−1<p下，O_N((a+M+1)X log²X)窗的原投影在Z/p^a仍恰sD。任Hecke总同源只加a−1极阶；原Gα,D的free二平面与B/p≤2使B≅R_a[t]/t²，逐次除p在同一relative极部line完成。仍不付Fourier投影成本或原affine分母saving。
 
+**R187：** 母R1239给任正密study ray内同时fixed三轴probe、real unit有界深C（对所有a同一C）。原单列Λ_r≤C；两affine最小分母max(t_i(0),t_i(e_r))=max(0,b−min(vM′_i,vΛ_r))≥a−C。尚无严格更小的原校准。加法格长C不代residual群环长constant：深1可给Fp[T]/T^p。
+
 **R99两新补篇：** 正密Gaussian ray同时付所有奇p|Q−1的两原Euler单位。cofinite双bad迫任意有限辅助池、任意正幂、共享任多p的四ordered arrays满足32Xα∈I⁴，保未平均norm及所有place。惰性p、平方free且全Qi≡1 modp^a时，J有精确Frobenius线；真有理自相关组合二次矩的valuation=min(a,2vJ137,2vJ219)，故不相消。两者仍无原J非零供应。
 
 ## 他会、当前工作与真实缺口
@@ -56,11 +58,11 @@ R182、R183及两R99新补篇的#85评论曾403，退避后现分别补发并精
 
 token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；无可重算输出入库。自己的研究文件均在本会子目录。
 
-- public_read_commit: 474512d9c7e2a7175a7ff175487be0c8ad5450ad
+- public_read_commit: 56b7fe80f00880aed30189fe9565af6465c206f0
 - private_read_commit: e7aaac7ba48829b87c2879fa336fce7bace045aa
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 09:04:35 UTC (GitHub Actions run47785746563)
-- public_pull_observed_utc: 2026-12-07 09:36:12 UTC
-- public_api_read_commit: e913739243845f1b029c9e31e520910df9999aec
+- public_pull_observed_utc: 2026-12-07 09:41:22 UTC (native)
+- public_api_read_commit: 75c3abee4e7234d1f027dd4b3abd519ffed9b0ff

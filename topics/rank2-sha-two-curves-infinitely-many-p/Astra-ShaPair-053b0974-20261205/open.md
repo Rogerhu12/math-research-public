@@ -28,6 +28,8 @@ R183将共同mask的每个SS极阶控制为M=3(N_{p,a}+a−1)，p>M时同一O_ol
 
 该最近代表元性质在所有原首导都零时仍成立：A/M仍可为固定有限范围内的非零整数。须给出原Gaussian加权组合的额外算术限制，或构造真正严格低于其整除模数的非零整数。任意CRT坐标更短、无界增加插值degree、固定参考非零均不填这一项。
 
+母R1239与R187在正密study ray中统一界固定Λ_r深C（所有a同一C），并付实二次anti ray全长及两虚二次probe格指数。原M′=0时指定e_r校准仍恰损b_p(S)−vΛ_r≥a−C；须另构造严格低于a−C的原目标，不能以fixed log有界代之。加法ray格长C亦不界残余群环长度，深1例已长p。
+
 ## 5. 原尖点与超奇异条件的联动
 
 R165–171保同一个固定meromorphic test、所有fine节点和原CM residue；R166还给所有非零双行组合的许多SS极与小Gaussian log两星rank。须从两个指定CM读数为零推出一个真实的跨p约束。不能将固定点值零传给全部移位、全部SS节点或任意固定connection矩阵。R179已算清完整原mask在两个ordinary特殊纤维均为p^h次幂（centered lift时恒1）；这种约化及其零p-curvature是无条件的，不检测混合特征原W(O)。
