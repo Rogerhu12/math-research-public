@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r940_continue_the_complete_joint_sphere_with_two_closed_waist_angles_four_true_caps_and_free_modulus.py",
-  "source_git_blob": "bbd7ac33f584d1785fe7d284a6d4ff5848f6229c",
+  "source_git_blob": "055dffb6622bfbac3ef5d22d5cb4455e21c1d9fb",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -169,5 +169,18 @@
     "prior_physical": 10,
     "complete_log_peak": 0.26229378837740236,
     "complete_relative_gram_error": 0.2999083843112804
+  },
+  "retained_station_dtype_repair": {
+    "prior_run": 47913910362,
+    "prior_job": 146958467735,
+    "scientific_cones_completed": 0,
+    "accepted_updates": 0,
+    "failure": "The saved geometry work-set labels had integer values in a floating NumPy array after concatenation with an empty list. They previously passed through the representative selector's integer conversion. Retaining the entire parent set exposed that dtype before the audit station lookup.",
+    "repair": "Verify exact integrality and convert restored labels to int64; preserve every parent label; keep new empty exchanges integral; save the actual restored baseline before choosing audit stations.",
+    "partial_artifact": {
+      "id": 16101073589,
+      "bytes": 414,
+      "sha256": "bb82aa052e538818ad4b7fcc18db1e282e314993670a34d2cbb481f1f183cf48"
+    }
   }
 }
