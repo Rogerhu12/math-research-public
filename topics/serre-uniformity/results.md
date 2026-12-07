@@ -6,6 +6,8 @@
 
 **去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
 
+- **R2060：原六级指定点的统一本原性与原曲线严格 Selmer 类**：[R2060](results/R2060-uniform-primitivity-and-the-original-bounded-degree-strict-selmer-class.md)。任意整J的有理六次扭指定点若非扭，均不能被超过绝对常数的大整数整除；解扭后固定E₁、分母12、全部复嵌入同模和David下界支付统一性。对全部原K=Q√−3、整J和充分大异常p，在保留给定E的次数d₀|gcd(12,p+1)域F上得到指定非零p-Selmer类；d₀>1时trace零。若v_pJ≥4或v_p(J−1728)≥3，该类在全部p位严格零，原F(E[p])的普通S类群有真实E[p]商。四个可能扭值已全算，非CM两值由5处直接排除。尚未证明该指定类必须消失，故不是全部异常p的排除。
+
 - **R2059：全部原旋转三商的统一独立与两座完整除法塔**：[R2059](results/R2059-uniform-independence-of-original-rotation-fields-and-intersections-of-division-towers.md)。任意同一非CM E/Q、固定原Cartan域K，任何实际旋转三角的非零F₃关系，其支撑素数积有绝对上界，常数与支撑个数无关；不同K在全部二次商合成后亦分解为独立三角。任意p≠r>37且pr超过绝对常数时，Q(E[p∞])∩Q(E[r∞])为阿贝尔；同一E在R2058混合平面至多有一枚充分大的异常p。全主系Petersson误差2^k/√N、同一尖多变量Fourier、同一个原始N阶Siegel单位的Bernoulli主项和R1838单次同E周期判据依次支付；无随k指数损失。未排首枚孤立异常，也未将阿贝尔交当成异常不存在。
 
 - **R2058：原混合六分点平面的整性及三个剩余族**：[R2058](results/R2058-integrality-and-four-residual-families-on-the-original-mixed-six-division-plane.md)，正文cc273a27ec82257f5c31ac9aae121c619ef39319，二进补证bcfb78ab64a9157955b570cc5682f5179bc3ffb8。原K=k(E[2])=M=Q√−3、H₂与H_J独立、H_R为另两条混合S₃线时，每p>500迫J整；充分大p进一步有J=27z(16−z)、z=Cx³、C∈{2,p,p²}。B₂∞中M′=−11的真周期付18p²各非二次主系的Q秩零，同一6p尖单角排全部分母；3∥p+1与9|p+1分别支付真实惯性及根号。一般原输入v₂J=4或8的奇单位必须3mod4；由此及原三分拆惯性排尽系数4的旧候选族。又在p5、3∥p+1时排U2行的y≡−1mod3且y²+y+1 cubefree全部无界子族，以及p系数正参数的互补因子cubefree子族；每个固定p的p系数两深度均余上密度零。其余三个族尚未全部排除；一个Q尖轨不能直接套2p的Runge。

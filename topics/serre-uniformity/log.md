@@ -531,3 +531,10 @@ root全文核48cb9d6a、debb21e3、8c822c00源稿与正式正文；height另逐�
 证明D、E并入原R2058，不新编号。U=2行在p5且3∥p+1时，x=2y，所有活跃q|V的同一线性标记强制(q/p)=(σ/q)；Q=y²+y+1的整体符号−1在y≡−1mod3时迫一个奇三倍指数、且真正向的普通因子，因此Q cubefree的全部参数被排。最终见证的(q/p)=−1使Frob非标量，补齐指数为三倍时的Normalizer方向；原note修正275f2e9e已根审。p或p²系数行必8|x，统一(q/p)^r=(-1/q)；浅层正x的W=V/16整体符号迫奇三倍因子，两深度的固定p参数均由无限冲突素位给上密度零。未把固定p密度改成统一p排除。root亲核FK1/2、Prop6/Table5、原全局u的2进c6单位和同一Weil sign；源8474d455独审。
 
 已推辅助证明：全2^a3^bp^c仍单有理尖轨ebbf88cb8e68f3ef4088571d22f16a8d2da2b6d1；实际有理CM种子/小有理挠/每p完整算法6f6ec886b44cbc67d22c79b6fce1508c3e820055；真实辅助与CM环面交叉Brandt值3824b0517b36302beca78df99b7492dfdd54e071。root亲核Mieda Th5.3、Carayol Th(A)、SGA7 IX7.2和Emerton Appendix A.2/A.4。最后的2单位边值仍不能直接提升成原点整数微分：真正原2new/old同余与fine参数的不可分变化均需继续支付。真p11同域二扭、正辛及原Q8源8faff53adfcf2b75c473505a80f69655aab23e8b已根全文审，包括自足Ferrari、3处唯一保留窗、惰素全裂与原半点；待正式整合。单个孤立大p仍未全排。
+
+
+## 2026-12-07 — R2060：同一原曲线的有界次指定类
+
+- **R2060：原六级指定点的统一本原性与原曲线严格 Selmer 类**：[R2060](results/R2060-uniform-primitivity-and-the-original-bounded-degree-strict-selmer-class.md)。任意整J的有理六次扭指定点若非扭，均不能被超过绝对常数的大整数整除；解扭后固定E₁、分母12、全部复嵌入同模和David下界支付统一性。对全部原K=Q√−3、整J和充分大异常p，在保留给定E的次数d₀|gcd(12,p+1)域F上得到指定非零p-Selmer类；d₀>1时trace零。若v_pJ≥4或v_p(J−1728)≥3，该类在全部p位严格零，原F(E[p])的普通S类群有真实E[p]商。四个可能扭值已全算，非CM两值由5处直接排除。尚未证明该指定类必须消失，故不是全部异常p的排除。
+
+root全文独核0a92c7a、3a9b52cd及ab866450；直接重读David定理2.1、Bosser–Surroca定理4.2全部参数，重核R21类数一同框与R294真实Hasse深度。大整数本原界用固定曲线次数六点的Northcott正下界，而非变化曲线的假统一常数；扭值0/1728/6912/−13824以q≡2mod3约化及2/3除法直接列全。Mackey只有一个双陪集，所有局部比较均用同一个T，p处共同绝对e=12严格满足Raynaud界。深盘之外仅给Selmer、未写成strict；类群商的导子未控，继续真正消去。另已独审并推height的fine二坐标/唯一有理CM中心56918b3b，满尖域挠指数6证明907a66b1；前者仍缺2-new整数格，后二者未当作p排除。
