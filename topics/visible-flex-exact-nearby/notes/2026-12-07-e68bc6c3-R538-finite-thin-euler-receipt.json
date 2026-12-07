@@ -1,0 +1,68 @@
+{
+  "status": "whole R536 north germ and finite thin metric amplitude; strict directed Euler sign",
+  "inputHashes": {
+    "meta.json": "ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b",
+    "jets.bin": "55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5"
+  },
+  "thinDeltaPower": 48,
+  "zetaAbs": 100000000.0,
+  "baseDistanceRange": [
+    0,
+    1.1920928955078125e-07
+  ],
+  "closedTimeCells": 32,
+  "closedAngularCells": 512,
+  "quinticRawRadialDerivatives": [
+    4e-12,
+    4e-11,
+    3.1e-09,
+    0.000141,
+    1.94,
+    10090.0
+  ],
+  "bumpDerivativeBounds": [
+    1.0,
+    5.0,
+    40.0,
+    600.0,
+    15000.0,
+    600000.0,
+    50000000.0
+  ],
+  "scaledEulerDensity": [
+    0.2603997850106479,
+    0.4050008591258599
+  ],
+  "WLower": 1.1493278582301223,
+  "Qlower": 0.7362981809910591,
+  "curvatureRatioLower": 2.2735055582295676,
+  "componentOrder": [
+    "w",
+    "u",
+    "p",
+    "va",
+    "S",
+    "C",
+    "M",
+    "W",
+    "Q",
+    "g",
+    "Wtheta/W",
+    "q_t"
+  ],
+  "componentAbs": [
+    1.5927925183506741,
+    0.3895506599545897,
+    2.0972058928213673,
+    0.16740324456946806,
+    0.040605620385538575,
+    0.9247468498284801,
+    0.17081934962997347,
+    1.7397465398932106,
+    1.119181176744039,
+    0.3958638411088287,
+    0.6331241631803878,
+    2.273511263555901
+  ],
+  "interpretation": "The enlarged normalized interval includes every actual thin-shell point, all real angles, both R536 quintics, all |x|<=1e-6 (whose broad profile vanishes here), and all stated zeta. No nonlinear Gauss zero or full angular inverse is asserted."
+}
