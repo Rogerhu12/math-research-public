@@ -1,5 +1,5 @@
 """Change actual cap source centers using both active three-ball paths and active rolling cells."""
-import inspect
+import ast
 import itertools
 import json
 import time
@@ -21,7 +21,9 @@ MIN_MARGIN = .00070
 
 def install_cell_engine():
     # Retain enough cells to see both sides of the remaining two angular sectors.
-    src = inspect.getsource(base.dual_envelope)
+    source = Path('dual.py').read_text()
+    node = next(n for n in ast.parse(source).body if isinstance(n,ast.FunctionDef) and n.name=='dual_envelope')
+    src = ast.get_source_segment(source,node)
     src = src.replace('[:12]', '[:64]').replace('[:16]', '[:112]')
     exec(compile(src, 'entire-mixed-cells-with-more-critical-sites', 'exec'), base.__dict__)
 
