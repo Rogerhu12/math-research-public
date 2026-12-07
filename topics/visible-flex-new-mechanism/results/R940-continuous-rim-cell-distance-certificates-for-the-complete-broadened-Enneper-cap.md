@@ -31,3 +31,34 @@ The 38 true fields were each recalibrated on 400 intervals of their own value ra
 ## Independent world-path upper tests
 
 An upper test used the same 33,622 directed actual zero-surface vertices and added the exact material endpoints for 94 dispersed oblique pairs unresolved by the lower certificates. Every edge of every chosen route satisfies the short-chord condition, and its true initial intrinsic length is at most $2r\arcsin(d/(2r))$ evaluated with an upward world chord enclosure. All 94 paths were tested against the actual hard chords through $.59$, $.60$ and $.62$. None yielded a contradiction. The closest tested comparison occurred for indices 1077 and 1472 on the 4096 midpoint grid. Its 19 segments have total length at most 1.321618817, and the chord at $t=.400368986$ is at least 1.316357634. This upper test supplies no lower estimate on the shortest path. [World path witnesses](https://github.com/Rogerhu12/math-research-public/actions/runs/47787174437)
+
+## A complete quantitative initial time interval
+
+For this same closed reference and **every** material pair on its entire Enneper disk, the initial intrinsic distance dominates its moving chord throughout $0\le t\le 3/250$. This assertion already covers the full continuous set of angles, including off-diagonal pairs beyond the near-angle interval. The macro condition concerns a much later time near $.60$.
+
+Write $D=F_0(q,v)-F_0(q,u)$ and $d=|D|$. Let $N_i$ be the Enneper normals and $S_i$ the unit radial conormals pointing into the complement at the two feet. Define
+$$
+e_a=(D\cdot N_a)^2+\min(0,D\cdot S_a)^2,\qquad e_b=(D\cdot N_b)^2+\max(0,D\cdot S_b)^2 .
+$$
+For a path in the complement the sine of the initial steering angle relative to $D/d$ is $s_a=\sqrt{e_a}/d$. At the other end, with the reversed chord, it is $s_b=\sqrt{e_b}/d$. If $d\ge2r$, the two steering windows of true lengths $r s_a,r s_b$ fit without overlap. For $s=\sin\alpha$, their individual losses in projected travel are at least
+$$
+ r\int_0^s(1-\cos(\alpha-x))\,dx\;\ge\;r(s-\sin s)\;\ge\;(19/120)r s^3 .
+$$
+The future chord can exceed the initial chord by at most $2BT/d$, since its square varies by at most $4BT$. Thus the single algebraic comparison
+$$
+ (19/120)r(e_a^{3/2}+e_b^{3/2})>2BTd^2
+$$
+suffices for an angular pair through time $T$. The angle cap uses the actual outward tangent half-planes and the proved turning estimate for the complementary geodesic. [Endpoint turning estimate](R940-the-outward-unit-tangent-half-planes-at-both-rim-marks-give-a-lower-bound-for-any-path-confined-to-the-closing-cap.md)
+
+The midpoint angle modulo quadrants and the nonnegative half-difference up to $\pi/2$ are each represented by $c=(1-a^2)/(1+a^2),\ s=2a/(1+a^2)$ for $0\le a\le1$. Only integer interval arithmetic with denominator $2^{50}$ is needed. If the half-difference parameter is at most $.14$, the whole separation is at most $4\arctan(.14)<.56$ and the existing local estimate applies. For $r=4299/10000$ and $T=3/250$, 265,068 boxes were examined. The final partition consists of 32 near cells and 132,504 directly positive cells, with depth at most 22 and zero unresolved cells. Every direct cell also proved $d>2r$. The smallest retained lower bound on the displayed algebraic slack was $182188139/2^{50}$.
+
+The strict sign has a geometric explanation. Write $z_a,z_b$ for the complex material feet, $\delta=z_b-z_a$ and $w=1+q^2$. Direct evaluation gives
+$$
+w N_a\cdot D=w\Re(\delta^2)+\tfrac23\Re(z_a\overline\delta^3),\qquad
+w N_b\cdot(-D)=w\Re(\delta^2)-\tfrac23\Re(z_b\overline\delta^3).
+$$
+The sum is $(2w-2|\delta|^2/3)\Re(\delta^2)$. For $q<\sqrt3$ the coefficient is positive. If both normal terms vanish for distinct equal-radius feet, first $\Re(\delta^2)=0$, then $z_a\overline\delta$ is real. The points are antipodal on a material diagonal, where the straight segment between the two world points runs into the hard disk at both ends. Consequently no nontrivial rim chord satisfies both outward boundary half-planes with zero steering loss. The nonlocal compact set has a uniform strict gap. The integer comparison supplies its explicit time interval for $q=43/40$.
+
+[Exact integer verification source](https://github.com/Rogerhu12/math-research-public/blob/5668661b513203ac2ad51da4086c2281d8fd6f49/topics/visible-flex-new-mechanism/scripts/r940_bound_the_full_early_material_motion_of_the_Enneper_rim_by_rational_endpoint_tangent_half_planes.mjs)
+
+The eight new two-ended boundary loads on the refined domain used 101,075 potential nodes and all 248,387 potentially active tetrahedra. The 24 retained integer potentials cleared 1,576 of the 4,865 remaining coarse rectangles through $.60$, leaving 3,289 under this comparison alone. The most demanding first targeted pair, coarse stations 154 and 368, attained the directed center distance lower bound 2.899468994. Its complete-cell price was 2.902265168. The fine angular margins can be checked separately. [Actual refined-domain solves](https://github.com/Rogerhu12/math-research-public/actions/runs/47784748686)
