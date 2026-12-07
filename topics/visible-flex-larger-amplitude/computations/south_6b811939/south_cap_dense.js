@@ -3,6 +3,7 @@
 const {FFT}=require('../reverse_6b811939/r389_receiver_core');
 const {solveCase}=require('./south_cap_probe');
 function denseCartesian(cap,Q=256,N=220,observe=null) {
+ if(!Number.isInteger(Q)||Q<4||(Q&(Q-1)))throw Error('physical angle count must be a power of two');
  if(observe)observe(0,0,[0,0,0],[0,0,1]);
  const ft=new FFT(Q),a=Array.from({length:Q},(_,i)=>2*Math.PI*i/Q),J=cap.coeff(1).length;
  const cos=a.map(t=>Array.from({length:J},(_,j)=>Math.cos(2*j*t))),sin=a.map(t=>Array.from({length:J},(_,j)=>Math.sin(2*j*t)));
