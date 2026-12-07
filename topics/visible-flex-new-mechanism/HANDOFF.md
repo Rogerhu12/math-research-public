@@ -4,8 +4,8 @@
 
 ## 同步、规则、验收
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 18:10:53 UTC / a3553eee53dc61b4a52df533f8024d42dbe40d1a**。
-私库最近实际终端 pull 为 **2026-12-07 18:10:53 UTC / 871f4fcb49df45b5521ea3854720e5e5ede05deb**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 18:30:43 UTC / 2ab6f992681854455bf81c9a00c157e74663d936**。
+私库最近实际终端 pull 为 **2026-12-07 18:30:43 UTC / da5e7b1cb65bbbe1bf7eee654a76aeca04076f32**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查双README，仅读新diff、立即执行并记SHA；禁force。
 native **47887360052/J146867948979** 每20min真双partial pull；18:10 bootstrap/退旧成功，科学不重。短host actual-dual-partial-pull-continuation.yml，触9ebdccc06b5573aabc9aaaa7b0f79e5403eec24a，源8ae463c0/2470ecfe；有限320min约23:31结束，**23:00前续，新真pull成功才退旧**。旧host触2daf1038未登记，保留回执；新旧concurrency同1810防双活。
 无电脑/attach，根§8小UTF8 connector＋native；PAT未用/存。App#40末40317:15:57，全停≥12min后root唯一17:28:27恢复；再403全员暂停App≥12min，从末真实403起算、root唯一探，native/数学继续。
