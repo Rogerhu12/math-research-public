@@ -58,3 +58,22 @@ $$
 Indeed $\binom{3p-1}{p}\equiv2$, $\binom{2p-1}{p}\equiv1\bmod p^3$ match the three coefficients after the two whole divisions, and $(3p-1)!/p^2\equiv-2\bmod p$. Replacing $\kappa_0$ by $\kappa$ is permitted by precisely the two lower sums just proved. Take the $p$th power, insert (4) and $\iota F=-2K^2\overline{\Omega_p}$, and use $C^2K^2=1$. This proves (1).
 
 The argument turns the two genuine divided operations into a coefficient of one fixed Coleman function with its actual Frobenius translate. It still requires a coefficient of degree $2p^2$. Nonzero values of $H(X)$ at the individual tame points do not determine this coefficient.
+
+## The other full native coefficient on the same marked Coleman function
+
+Restrict now to the inert ray $p\equiv-1\bmod 222$, so that $\Phi=[-p]$ fixes each conductor point in characteristic zero. Set $M=q-1$ and $n=(p+2)M+2=p(q+2p-1)$. For the same $B_p$ and original $j=1,3$ one has
+$$
+                     h_{p+2,j}=2[Y^n]\overline{B_p(Y)}.             \tag{5}
+$$
+Here is a second-integration proof that keeps the strict coordinate through the full degree $n$. Let $A(Y)=\sum_X c_X^p H(X+P(Y))$ and $G(Y)=\sum_Xc_X^p g(X+P(Y))$. Then $D^2 A=G$ and $B_p(Y)=(A(Y^q-pY)+p^3 A(Y))/p^2$. The function $2G$ has precisely the original residues $e_T^p=-w_j(T)$ for the native differential at $T=X\pm R_3$: $g\eta$ has residues $\pm1/2$ at $\pm R_3$ and $c_{-X}=c_X$. The remaining difference from the native $G_j$ is constant. In particular $2\bar G_{kM}=h_{k,j}$ for $k>0$, writing subscripts for power series coefficients.
+
+Write $\ell'(Y)=1+bY^M+\cdots$ with $b=-p/(1-p^{q-1})$. Every further coefficient contributing through degree $n$ has valuation at least $q-p-5$. Indeed $\ell$ contains only degrees $1+iM$ by the strict unit action. In $\ell(Y^q-pY)=-p\ell(Y)$, for $2\le i\le p+2$, any earlier term of degree $1+rM$, $r\ge1$, contains a factor $(-p)^{1+rM-i+r}$ with exponent at least $q-i+1$. The term $r=0$ cannot contribute. Dividing by $(-p)^{1+iM}+p$ costs one power of $p$, and the coefficient $\ell_q$ has valuation $-1$. This also proves by induction the asserted uniform bound. Integrating twice can cost at most six powers of $p$ in degrees up to $n<2p^3$. The initial derivative value is a sum of integral logarithms divided by six; the marked constants are integral by the whole-affinoid comparison. Thus $v_p(A_i)\ge-6$ in this range.
+
+In the coefficient of $Y^n$ in $A(Y^q-pY)$, an index $i$ must satisfy $i=n-kM$, $0\le k\le i$. The smallest possible index is $q+1$, since $i=2$ would require $k=p+2$. Each surviving summand has a factor $p^{i-k}$ and disappears even after division by $p^2$. Therefore $[Y^n]\bar B_p=\overline{p A_n}$. The two ordinary integrations $A'= \ell'(\mathrm{const}+\int G\ell' dY)$ now give, up to a term in $p\mathcal O$,
+$$
+ pA_n=
+ \frac p{n(n-1)}G_{(p+2)M}
+ +\frac {pb}{n}\left(\frac1{n-1}+\frac1{n-1-M}\right)G_{(p+1)M}
+ +\frac {pb^2}{n(n-1-M)}G_{pM}.
+$$
+The constant term of the first primitive contributes zero because $n\equiv2\bmod M$. Here $n/p\equiv(n-1-M)/p\equiv b/p\equiv-1\bmod p$, and $n-1\equiv-1\bmod p$. It follows that $[Y^n]\bar B_p=\bar G_{(p+2)M}-\bar G_{(p+1)M}$. The [second actual lower relation](2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md) gives $h_{p+1,j}=0$. This proves (5). Both (1) and (5) are genuine sufficient tests for the whole usual primary group. Their degrees differ by $p(q-1)$ and both are divisible by $p$. The reduction of the ordinary first derivative of $B_p$ therefore does not by itself compare them.
