@@ -6,7 +6,7 @@ const sharp=process.argv.includes('--short-border'),wide=sharp||process.argv.inc
 const powers=sharp?[15,16,19,42]:wide?[15,16,18,20,23,26,42]:full?[16,18,20,23,26,42]:[18,19,20,22,26,42],J=sharp?[32768,57344,524288,2**42]:powers.map(n=>2**n),n=J.length-1,L=J[0],H=J[n];
 const cutoff=a=>Number(45n*BigInt(a)/100n)-29000,c=a=>D(1,3*a), X=P('1.21582','1.21582',1918),Y=P('1.21582',9810),E=P('5e20',exp(P('-.0032547',29000)));
 const h1=a=>P(X,c(cutoff(a))),h2=a=>P(h1(a),X,c(cutoff(cutoff(a))));
-const s='8.286',B='6.517',beta='2.23',caps=(sharp?[72.31755,31.91294,5.95542,.019607]:wide?[146.21153,53.00817,7.92335,4.59544,2.11598,.81460,.019607]:full?[53.00817,20.42626,12.99781,7.94525,5.42701,.0812991]:[20.42626,16.14620,12.99781,9.38301,5.42701,.0812991]).map(I);
+const s='8.286',B='6.517',beta='2.23',caps=(sharp?[66.76284,51.37385,5.95542,.019607]:wide?[146.21153,53.00817,7.92335,4.59544,2.11598,.81460,.019607]:full?[53.00817,20.42626,12.99781,7.94525,5.42701,.0812991]:[20.42626,16.14620,12.99781,9.38301,5.42701,.0812991]).map(I);
 const Ts=sharp?[4091,1843,449]:wide?[6900,2950,2255,1920,2070,770]:full?[12800,6180,4330,3400,1110]:[14000,9000,5400,3400,1600],ds=Ts.map((t,i)=>sharp?Number(P('6.28318',t,sub(U,D(P('3.14160','3.14160',t,t),P(6,J[i],J[i]))))[0]/U[0]):4*t);
 function chain(a,b){
  const u=h2(a),v=h2(b),eps=P(2,X,E);
@@ -31,7 +31,7 @@ function R(a,b){
  if(!ans)throw Error('empty outer projection'); memo.set(id,ans);return ans;
 }
 const far=(i,j)=>{const k=Math.min(i,j),m=Math.max(i,j);return k<n-1&&.00155*J[m]-.0052*J[k+1]>500;};
-const cross=(sharp?[.927791,.927791,.320874,.019607]:[.927791,.603601,.369442,.282789,.196605,.126136,.019607]).map(I);
+const cross=(sharp?[.906303,.906303,.300474,.019607]:[.927791,.603601,.369442,.282789,.196605,.126136,.019607]).map(I);
 const er=(i,j)=>wide&&Math.max(i,j)===n?cross[Math.min(i,j)]:caps[Math.min(i,j)],wave=(i,j)=>{
  const k=Math.min(i,j),m=Math.max(i,j);
  if(full&&far(i,j))return I('1e-10');
@@ -59,7 +59,7 @@ for(let i=0;i<n;i++){
  for(let p=0;p<n;p++){I0[i][p]=D(I0[i][p],di);M[i][p]=D(M[i][p],di);} }
 const sum=(u,v)=>A(...ds.flatMap((_,i)=>ds.map((_,j)=>P(u[i],I0[i][j],v[j])))),ones=ds.map(()=>U);
 const m=sub(sub(I('.5714555'),col(n,n)),sum(lhs,rhs)),inverseNorm=A(sum(ones,ones),D(P(A(1,sum(ones,rhs)),A(1,sum(lhs,ones))),m));
-if(lo(m)<(sharp?.27256822:wide?.25432520:full?.015:.128)||up(inverseNorm)>(sharp?4.161606:wide?4.717935:full?70:8))throw Error('reconstruction');
+if(lo(m)<(sharp?.23780443:wide?.25432520:full?.015:.128)||up(inverseNorm)>(sharp?4.911788:wide?4.717935:full?70:8))throw Error('reconstruction');
 const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
 const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
 function convergent(M){let b=(a[0]+a[1])/2n,c=ONE,p0=0n,q0=1n,p1=1n,q1=0n;
