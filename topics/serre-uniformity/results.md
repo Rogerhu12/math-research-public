@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2087：任意二处的同二号近线性导子窗**：[R2087](results/R2087-the-near-linear-two-division-conductor-window-with-every-dyadic-type.md)。原K=k₂且H₂/k在p三歧，则全部有理J满足√D f₂>p^{1−ε}，f₂含二三；不设2惰/好扭条件，也不设两个三域不同。真球形二处在物理2-old标准型读同一尖，环类孤点及支持剔norm线、t=1/3下降、偶源两分量和额外CM实二次B(c)完整支付。相关β=τ^{±1}κ^B仅用同一q频率，有限Weil三权与短递推排极点，再以R2086/2040消费整数。Siegel阈值未有效化；θp平、大导子或不同K仍留。
+
 - **R2086：全部原非立方与异商立方的四次导子尺度**：[R2086](results/R2086-fourth-power-conductor-scales-from-the-original-cubic-and-four-cycle-detectors.md)。非cube且K≠M的全部有理原点、同K最高深度积Π_K满足Π_K²≲(D_K A)^{1/2+ε}，A计全部正负三活动素，常数有效；p|A时D_K(A/p)≥p^{3−o}。真cube、K≠K₃,M则Π_K²≲H^{1/2+ε}，H为D_K,D_K₃联合素积；同K有p1mod4时H≤D_K，得D_K≥Π_K^{4−ε}，无三进/分母限制，Siegel常数未有效化。固定Eisenstein短盘矩及Dirichlet四卷积逐项付边界、删素和全层真迹；大导子仍留。
 
 - **R2085：二处好扭余型的双歧二分点导子窗**：[R2085](results/R2085-the-remaining-dyadic-good-twist-and-ramified-two-division-conductor-window.md)。原K=k₂、2惰，裸H₂/k在2和p均三歧，则全部有理J满足D^{5/6}f₂>p^{1/3−ε}。真正未被R2079覆盖的是原E在Q₂可二扭为好SS、v₂J≥12且3|v₂J的余型；整数及非Eisenstein全极点三倍赋值旧窗不重计。Bp中所有maximal orders的BT球计数不付h_K额外因子，正标签无+1计数给clean行；同一二旧/新奇首槽、全q范数和变化D的复尖完成一般分母窗。Siegel使阈值未有效化。

@@ -247,3 +247,19 @@ c89a64f9与d210bdb9两冻结全文根审；height/kummer独审二维矩与原窗
 二维原点格盘的两U区间、m₀剩余类平移、yU<Q真实乘积碰撞与除数平方、split两个F_q及inert F_q²均逐项核。大坏d只分配给非零差，没有+1；共同删素的小/大d分界以δ/2支付。到H⁸之后改用周期格边界，不将恒定幂节省积分到无穷；主项非实六阶一处值有效。1D七二角的primitive conductors每边乘积H²，8部固定算术级数，四卷积first-long-coordinate及完整Euler等式，正边实二次L(1)必须保Siegel无效性。立方K≠L/M与p3mod4只联合H的边界明确；R2082旧v₃J0子窗不重计。
 
 R2085成功976e9a061fcd8c26541a84c45d1778cbbfaca0c5，正文逐字核blobc5f003827e0de7009b8f5bdf34eb09e796bf39a9。global二维源在07:36实pull恢复后成功c89a64f9；height偶源在07:38实pull恢复后成功c2b6d849214d16bc005b438b0af6b2dc1a74b37e，blob b37e2446d0f2e9e3e470be023886bb70e84ee238，代理逐字核。根正在全文读kummer68eed有限型、56930偶分量与新ca07球形二处一般化；后者尚未根核不改覆盖。
+
+
+## 2026-12-07 — R2087：原共同二号的全部二进近线性窗
+
+- **R2087：任意二处的同二号近线性导子窗**：[R2087](results/R2087-the-near-linear-two-division-conductor-window-with-every-dyadic-type.md)。原K=k₂且H₂/k在p三歧，则全部有理J满足√D f₂>p^{1−ε}，f₂含二三；不设2惰/好扭条件，也不设两个三域不同。真球形二处在物理2-old标准型读同一尖，环类孤点及支持剔norm线、t=1/3下降、偶源两分量和额外CM实二次B(c)完整支付。相关β=τ^{±1}κ^B仅用同一q频率，有限Weil三权与短递推排极点，再以R2086/2040消费整数。Siegel阈值未有效化；θp平、大导子或不同K仍留。
+
+68eed004、56930a16与2efb4997三冻结全文根审。GH Th2.2与AppendixA原文、Nek TheoremA/A′/B(c)原文直接核；实际有限型椭圆迹、ψ(r0)与κ同一方次、δ±相位相同、A_v可逆及短递推支持上下界均独核。一般球形二处用完整a=fΩ环类层，norm线全支持与h_a=o(p)剔除，物理Std来自真2-old而非从二处测试格强配尖点。两个三域重合时原Goursat指数t=3保限制角色，Ω1/2由两有理扭分解。偶源真算术两分量、额外CM的实二次HilbertAI及辅助split惯性满足B(c)，不假奇底域次数也不要求另一det扭秩零。root另核Furio–Lombardo原Th1.5页3，满C来自全局真像，不从B局部模N倒推。2efb较ca07只补此引用句，根逐字差异核。
+
+R2086已成功6f8df09b63cadad45154809c1733c60986be8efc，正文逐字核blobf541d8ba742f5438bf056acdc0ed7b1acf8aabf2。本条原整数消费用同一A≤pf与该四次界，提升早稿旧5/6而不另计旧窗。K=M时R2040另一B根基由共同二号平凡，根再次全文读该原证。变化类数Siegel阈值仍未有效化。
+
+2026-12-07 07:59:09 UTC公库实际git pull --rebase成功HEAD6bb48f8f9c5fe72f6052efaf716c8cecfdbc270c，07:59:13私库成功HEADe581ead473ac0273b1b9b857440b4e1e17fb3929；既有只读run47758374113新job146484222731，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:59 UTC。
+该新双实pull覆盖kummer补FL句时Contents409；其独立CLI实际pull尝试网络超时不算成功。恢复后fresh blob重建成功2efb4997，未重复旧失败写入。根在私实HEAD e581ead4再次读取QUEUE，本课题仍为进行中（Astra-serre-272e3495-20261206 / 2026-12-07）。本次把至R2086 HANDOFF逐字归档。
+
+
+2026-12-07 08:07:14 UTC公库实际git pull --rebase成功HEAD37238dc3e74236aff485a29a3205c42eb130601d；08:11:26私库成功HEAD61616b9031031c403a8237203be8db984a2e12e2；既有只读run47758374113新job146488002939，root已亲读完整新日志。另height在08:14:04–30新浅稀疏检出实际pull，公库从82c1bbec快进到e8882aa8226fd2dec531550f0d59d0eee7577968，root亲读/dev/shm/serre-height-actual-0813.log全文。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于09:11 UTC。
+R2087首次CAS/UNKNOWN拒绝于08:07:01，旧commit9541e55777d04d79b5baf7b6a18f266dad70100d未应用。立即触发实际双pull，私pull跨4分钟仍完成；root逐字读日志及08:14本地另一收据。fresh HEAD pinned HANDOFF逐字仍R2086，之后重建整树，只写本课题本条及五元。未force，未回放失败树。
