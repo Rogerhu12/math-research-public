@@ -4,6 +4,21 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 截至 R1272 的原算术门与跨素数缺口
+
+固定 $E_d:y^2=X(X^2+21dX+112d^2)$，$d=506,-506$ 各有至少两个、三个独立有理点。以 [R1269](results/R1269-integral-high-gauss-manin-rows-full-local-cartier-hecke-and-native-normal-coefficients.md) 的完整权一标记及指定整标架写 $m_{n,d}$。对充分大的好惰素，通常主部无限迫使正曲线 $v_p(m_{p+1,506})\ge3$、负曲线 $v_p(m_{p,-506})\ge5$。故下式足够：
+$$
+ \#\{p\text{ 在 }\mathbf Q(\sqrt{-7})\text{ 中惰}: v_p(m_{p+1,506})<3
+       \text{ 或 }v_p(m_{p,-506})<5\}=\infty.
+$$
+两条曲线预先固定，若此并集无限，至少一条曲线上整个通常主部为零的素数无限。固定二、三阶接触的非零导数已证，其剩余角色与上述原数位不同。完整 Honda 留数修正仅给第一壳一重零；旧二重根结论已经撤回。[R1264](results/R1264-one-original-coefficient-at-all-large-primes-and-two-fixed-precision-series.md) 的 $f_{p-1,d}$ 门仍适用于所有充分大的好素。
+
+固定秩二曲线 $E_{24}$ 的 [R1272](results/R1272-the-complete-e24-brauer-class-over-one-fixed-sextic-field.md) 给出另一充分命题。对每个充分大的好惰素 $p$，从 R1268 完整 $72$ 阶标记、固定三挠点及实际 Weil 根，先解去一个 Tate 扭，再作 Brauer 余限制和复共轭迹，得到固定六次数域 $F=\mathbf Q((2/3)^{1/6})$ 的普通类 $H_p\in\operatorname{Br}(F)[p^3]$。其阶与原局部类相同，所有允许的除法层可精确归至 $m=k=3$。须证
+$$
+ \#\{p\text{ 在 }\mathbf Q(\sqrt{-3})\text{ 中惰}:H_p\ne0\}=\infty.
+$$
+原群、曲线、数域、层数及积分精度均已固定，受支撑的素位仍随 $p$ 变化。固定单位的圆分循环代数有显式非零 $p$ 进对数坐标；还缺把原两椭圆槽完整杯积同该坐标作保精度的算术比较。R1239 只给可依输入选择的有界深度。R1270 对固定 $y^2=x^3+37^3$ 的阿贝尔二次下降及 R1271 两高斯单位的非零旧边界同样未给原二阶标量在无穷素数上的非零。
+
 ## R1259–R1262 的固定二次扭曲与同一权 $p$ 系数
 
 取 $K=\mathbf Q(\sqrt{-7})$，$E_d:y^2=X(X^2+21dX+112d^2)$，$d=506,-506$。两条固定曲线的有理点分别给出 $\operatorname{rank}E_d(\mathbf Q)\ge2,3$。各取自己的完整有符号椭圆单位 $\Phi_d$，在固定不变微分的对数坐标 $z$ 展开 $D\log\Phi_d=\sum_m f_{m,d}z^m$。两个数列都已随曲线固定。

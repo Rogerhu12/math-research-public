@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1271**。此前全部公式、完整审稿和执行史在[截至 R1269 交接](notes/2026-12-07-handoff-through-r1269.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1272**。此前全部公式、完整审稿和执行史在[截至 R1269 交接](notes/2026-12-07-handoff-through-r1269.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -52,3 +52,5 @@ lit正在原BKO全局二阶杯积、Gaussian rank1/rank2两原unit的有向边�
 **必须保留的更正（19:11 UTC）**：完整R_n=[τ^n]A m的留数是Res m A^n K/B^(n+1)，不是A^(n−1)。55df1双根及依赖它的P(−1)/P′(−1)推论撤回。修正极限只重证全local b(α)=0；526acab完整RVY/Fricke平方与此前R1269/1270不受影响。更正提交9743fcb1（随后更新同步记录再推）。
 
 **R1271（高斯两原单位）**：$C_5$ 解析秩一、$C_{34}$ 秩至少二。原导子 $5\lambda^3,17\lambda^4$ 的有向旧边界及同张量 Beilinson–Flach 行列式投影均给 $13+\sqrt{170}$ 的非零单位线；两侧配对的常数中央项相消。完整运动参数为 $W=[\alpha]Q-[\beta]P$，原二阶非零仍开。[证明](results/R1271-the-two-gaussian-elliptic-units-and-a-nonzero-fixed-boundary.md)。本次原生终端中断，已按根规矩用集成提交小文本。
+
+**R1272，固定六次数域上的完整 E24 门。** 令 $F=\mathbf Q((2/3)^{1/6})$ 取正实根，签名 $(2,2)$。所有充分大惰 $p$，直接以完整第二槽和固定三挠点测试。先用实际 Weil 根解扭，六个 $p$ 处的 Brauer 余限制各无度数损失；范数递降只差符号，原精度只需 $m=k=3$。物理共轭 $cb=-\bar b$，取外迹 $\operatorname{Tr}(b/\sqrt{-3})/2$，六处的头两坐标 $B,(B-A)/2$ 即可恢复原阶。再余限制至 $F$ 得普通类 $H_p\in\operatorname{Br}(F)[p^3]$。无穷惰 $p$ 上 $H_p\ne0$ 才给结题；固定单位比较的原比例未知。[完整证明](results/R1272-the-complete-e24-brauer-class-over-one-fixed-sextic-field.md)。19:35 UTC 根再读私 QUEUE，本会话仍为“进行中”。
