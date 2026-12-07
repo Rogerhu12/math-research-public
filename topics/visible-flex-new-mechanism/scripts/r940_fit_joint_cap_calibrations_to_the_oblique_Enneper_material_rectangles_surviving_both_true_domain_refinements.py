@@ -29,6 +29,14 @@ def main():
     cube=allc[active_cube];cones=alln[active_cube].reshape(-1,5)
     xyz,tet,codes=make_shell(cube,d);box=set(map(tuple,cube))
     if not np.array_equal(fine_nodes,xyz):raise ArithmeticError("new field material atlas mismatch")
+    # Extend every fine field to the full eight-child volume before evaluating the
+    # 4096 true rim endpoints. The extension agrees on every possible surface
+    # tetrahedron. Its full spatial norm is independently priced at the endpoints.
+    from scipy.spatial import cKDTree
+    compact=xyz.copy();cube=allc;cones=alln.reshape(-1,5)
+    xyz,tet,codes=make_shell(cube,d);box=set(map(tuple,cube))
+    _,lift=cKDTree(compact).query(xyz,k=1);lift=lift.astype(np.int64)
+    if not np.array_equal(compact[lift[tet[cones[:,0]!=0]]],xyz[tet[cones[:,0]!=0]]):raise ArithmeticError("active physical values lost during extension")
     live=cones[:,0]!=0;sl=cones[live,1:].astype(float);nn=np.linalg.norm(sl[:,:3],axis=1)
     unit=sl[:,:3]/np.maximum(nn,1)[:,None];unit[nn==0]=[1.,0.,0.];sine=np.minimum(1.,sl[:,3]/np.maximum(nn,1));cos=np.sqrt(np.maximum(0.,1-sine*sine))
     co=np.load(next(Path("world").rglob("entire-true-free-cap-tangent-cones-over-all-tetrahedra.npz")))
@@ -52,8 +60,8 @@ def main():
         val=p["integer_potential"].astype(float);val=(val[vlo]+val[vhi])*h/(Q*cn[f.name]);basis.append(val-val[0])
     for f in ff:
         p=np.load(f)
-        if not np.array_equal(p["nodes"],xyz):raise ArithmeticError("fine material chart mismatch")
-        v=p["integer_potential"].astype(float)*h/(Q*int(p["edge_norm_ceil"]));basis.append(v-v[0])
+        if not np.array_equal(p["nodes"],compact):raise ArithmeticError("fine material chart mismatch")
+        v=p["integer_potential"][lift].astype(float)*h/(Q*int(p["edge_norm_ceil"]));basis.append(v-v[0])
     basis=np.stack(basis,axis=1)
     IArr=[];JArr=[];req=[];prev=[]
     for t in ("3-5","31-50"):
@@ -80,7 +88,9 @@ def main():
     fst=tet[:,:-1];lst=tet[:,1:]
     # Verify all new individual fields against every surviving child.
     for f in finefiles:
-        p=np.load(f);pot=p["integer_potential"];norm=int(p["edge_norm_ceil"]);sp=int(p["global_spatial_norm_ceil"]);pay=(pot[rim]*weight).sum(axis=1)
+        p=np.load(f);pot=p["integer_potential"][lift];norm=int(p["edge_norm_ceil"]);df=pot[lst]-pot[fst]
+        if abs(df).max()>1000000000:raise ArithmeticError("extended spatial slope overflow")
+        sp=isup(int(np.sum(df*df,axis=1).max()));pay=(pot[rim]*weight).sum(axis=1)
         for t,(ii,jj) in enumerate(zip(IArr,JArr)):
             est=(abs(pay[ii]-pay[jj])-sp*(E[ii]+E[jj]))//norm
             prev[t]=np.maximum(prev[t],est)
@@ -122,7 +132,9 @@ def main():
         if best is None:continue
         pot=np.rint((basis@best)*1e7).astype(np.int64)
         if abs(pot).max()>1500000000:raise ArithmeticError("potential overflow")
-        df=pot[lst]-pot[fst];sp=isup(int(np.sum(df*df,axis=1).max()));norm=tangent_certificate(df[live],cones[live])
+        df=pot[lst]-pot[fst]
+        if abs(df).max()>1000000000:raise ArithmeticError("combined spatial slope overflow")
+        sp=isup(int(np.sum(df*df,axis=1).max()));norm=tangent_certificate(df[live],cones[live])
         if norm<=0:continue
         pay=(pot[rim]*weight).sum(axis=1);before=[int(np.sum(a>b)) for a,b in zip(req,prev)]
         for t,(ii,jj) in enumerate(zip(IArr,JArr)):
