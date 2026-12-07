@@ -1,6 +1,6 @@
 {
-  "source_script": "scripts/r940_audit_the_new_free_hard_annulus_modulus_on_the_retained_complete_physical_and_coordinate_fields.py",
-  "source_git_blob": "4453aa2a28d25d87412659f4d2802a9fb988db14",
+  "source_script": "scripts/r940_refine_only_the_unresolved_spatial_difference_of_the_actual_free_modulus_coordinate_map.py",
+  "source_git_blob": "42ead3ba898669fd4123cec0a2818d24dd5a1cda",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -32,10 +32,12 @@
   ],
   "physical_member": "complete-actual-canonical-physical-annuli-with-both-exact-hard-cores.npz",
   "atlas_member": "smooth-ambient-physical-harmonic-sphere-map-with-hard-two-jets.npz",
-  "actual_modulus_values": [
-    -0.18,
-    0,
-    0.13
+  "scope": "Finish only the two new spatial difference steps on the same 193 true material stations and the same alpha=.11 map. The original three complete fields, both hard metrics, original parameter chain audit and its exact source kernel are retained unchanged from run 47892026718. No complete field, old difference step, parameter-chain audit, physical update, harmonic solve or PU fitting is repeated. Keep the original spatial gates without relaxation.",
+  "new_spatial_steps": [
+    0.00001,
+    0.000003
   ],
-  "scope": "Restore the complete retained tenth physical field and the actual C2 harmonic coordinate field. Compute only the previously untested free annulus-modulus coordinate map, simultaneous two-hard-core radial target and exact full chain. Audit all actual hard stations, complete Q geometry, true regular polar charts, full physical/Q/internal-density/modulus adjoint, independent parameter finite differences and spatial finite differences of the actual point map. Do not repeat any physical step, harmonic PDE, PU fitting, cap or shoulder solve, original fixed-density audit or previous geometry certificate. The full soft metric need not agree in this kernel audit and no completion is asserted."
+  "original_run": 47892026718,
+  "original_job": 146884540392,
+  "original_complete_field_reports_blob": "c6a0e4bb03fdd7856d1aee0a07c1fa8fcc34168d"
 }
