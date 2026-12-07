@@ -54,3 +54,35 @@ The [160-bit calculator](../notes/2026-12-07-e68bc6c3-R556-full-return-kam.mjs) 
 Let \(a_N=H_0\circ\Phi_N^{-1}\) and \(a_S=H_0\circ f_+\circ\Phi_S^{-1}\). At the south the factor \(Q_S\) cancels: \(a_S'=H_0'(f_+)\bar Q_S e^{\int H}/Q_N(f_+)\). At the north the analogous derivative is \(H_0'\bar Q_N/Q_N\). The actual [two-turn data](../notes/2026-12-07-e68bc6c3-R556-current-two-turns-receipt.json) cover both means. The finite real derivative has \(.8896<H_0'<1.0881\), also obtained from the R516 true material slope and the R516 real correction. For real bounds use the .060 row, \(L_-<.256965,\ L_+<.006055\). Both \(a_e'\) are holomorphic and bounded on the curvature strip of width .073: in the .185 tube the material derivative with respect to \(\Phi_S\) is at most \(\bar Q_S\sup| (dy/dX)/Q |e^{.020056}<2.49\); the north requires only \(\bar Q_N\sup|(dy/dX)/Q|\). These same continuation bounds justify the starting inverse charts. The north output ordinate in \(X\) is below .105 at these launches. Hence \(|a_S'|<1.62,\ |a_N'|<1.46\) there, by the finite polynomial and the north modulus lower bound. Apply Cauchy's inequalities to \(a'_e\) and the chain rule to \(h\circ a_e\); the constant southern shift has no derivative. For the inverse use \(1/M,1/m,B/m^3,C/m^4+3B^2/m^5\) with the unrounded direct bounds. This gives the table.
 
 [Directed numerical receipt and four schedules](../notes/2026-12-07-e68bc6c3-R556-analytic-labels-receipt.json)
+
+
+## Comparison with the original curvature coordinates on both moving circles
+
+Let \(R_e=\Phi_{e,0}\Phi_{e,1}^{-1}\), where 0 denotes the R516 reference and 1 the R556 solution. The [root density observer](../notes/2026-12-07-e68bc6c3-R556-root-density-ratio.py) compares the fields at the same physical angle on their respective true turning circles. On \(|\Im y|\le .12\) the raw relative errors in \(Q\) are below \(3.816846\,10^{-6}\) south and \(1.115359\,10^{-6}\) north. The observer uses the complete derivative of \(B_{\theta\theta}\) and \(W\) in material time over the two root brackets. A relative error \(\epsilon\) gives \(2\epsilon/(1-\epsilon)\) for the normalized ratio, including the two different circle means. On \(|\Im\Phi_1|\le .05\) this gives
+\[
+ \|R'_S-1\|<.000007634,\qquad \|R'_N-1\|<.000002231 .
+\]
+Indeed the supremum of \(|(dy/dX)/Q_1|\) is below 1.395037 and 2.257559 respectively; multiplication by the actual means places these input strips inside \(|\Im y|<.12\). Cauchy's inequalities give the real second and third derivatives of \(R\) by multiplying its derivative error by \(1/.05\) and \(2/.05^2\).
+
+Put \(D_S=(H_0 f_{+,1}-H_0 f_{+,0})\Phi_{S,0}^{-1}\), \(D_N=0\). Then \(\|D_S\|_{.023}<5.963\,10^{-7}\). Along the whole interpolating south-to-north leg in the .060 tube, its material derivative with respect to the old launch curvature angle is bounded by \(1.007006(1.000004)(2.4)e^{.006055}\); the last material bound follows from the one-leg Jacobian divided by the north density in the receipt above. The corresponding physical north output derivative is below \(1.007006(1.000004)e^{.006055}/.738552\). These bounds continue the entire .023 input strip into the .060 material tube and give physical output ordinate below .035. Before the last \(H_0\), the physical-radian leg variation is at most
+\[
+ 1.633\,10^{-8}
+ +\frac{2.225011e^{.006055}}{.738552}(3.606\,10^{-8})
+ +\frac{3.620\,10^{-8}}{.738552}.
+\]
+Here the first two terms use the complete north/south moving-circle terms, and the last uses the full volume numerator from the .060 observation. Multiplication by \(3(1.138)\) gives the claimed normalized error.
+
+Write \(h_* H_0\) for the original northern label and \(h_{e,*}\) for the old curvature-coordinate labels. Up to the respective fixed translations inside and outside the composition the new maps are
+\[
+ h\circ\big(h_*^{-1}\circ(h_{e,*}+\text{constant})+D_e\big)\circ R_e .
+\]
+For \(h_*\), the original receipt gives \(.9999728693<h_*'<1.0000271307\), \(|h_*''|<.054035\), \(|h_*'''|<79.78924\). Apply the first three inverse and composition derivative formulas to this factorization, with \(j!\|D_S\|/.023^j\) for the new leg. This sharpens the derivative bounds on the real circles.
+
+| Actual map | Lower first derivative | Upper first derivative | Absolute second | Absolute third |
+|---|---:|---:|---:|---:|
+| South forward | .63957 | 1.26107 | 13.664 | 5534 |
+| South inverse | .79298 | 1.56354 | 52.224 | 38303 |
+| North forward | .85835 | 1.13360 | 9.634 | 3905 |
+| North inverse | .88214 | 1.16503 | 15.233 | 7790 |
+
+The two root widths .060 and .120 were independently observed in run 47785516081, job 146514678825. The live pull was 38ce606e842b6d028cbab2a1e691765f284db35c at 08:59:58 UTC.
