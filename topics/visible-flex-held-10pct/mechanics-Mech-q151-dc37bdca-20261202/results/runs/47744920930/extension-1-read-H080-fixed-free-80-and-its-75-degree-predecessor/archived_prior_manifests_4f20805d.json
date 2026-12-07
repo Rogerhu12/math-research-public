@@ -1,0 +1,8 @@
+{
+  "source_commit": "3918dc2a7f0922139699590867313c90384abc33",
+  "retained_current_manifest": "results/runs/47744920930/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1988,
+  "tracked_directory_before_bytes": 199927126,
+  "registry_sha256": "c310ed952a4e10c64265eafa153631e2e91f52e32e73fad7716aca88c7869fb3"
+}
