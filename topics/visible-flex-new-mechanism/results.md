@@ -400,3 +400,13 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [完整当前共同g残差的精确矩形Jacobian与伴随](results/R940-the-entire-current-mean-common-metric-residual-has-an-exact-rectangular-jacobian-and-adjoint-with-free-initial-metric.md)：逆平方根的全微分及重复谱公式已证；在精确g处核保留所有时共同δg，不冻结旧初面。新算子对原实际全场的唯一核/一步GN为47762065415，原430步不重。
 
 - [正则整补圆盘保全硬圈2jet且在夹持C²类中稠密](results/R940-a-regular-whole-cartesian-closing-disk-preserves-every-hard-two-jet-and-is-dense-in-the-complete-clamped-C2-class.md)：Cartesian零迹Cheb全帽与非奇异Hermite lift已证；47762065415原三时真六迹误≤8.62e−14、转置相对4.78e−16。仅参数空间/实际硬迹已核，未把内部当几何合格帽。
+
+- [有向包围整个复扭曲原盘的真实位置与法向](results/R940-directed-midpoint-frame-transport-encloses-every-signed-tangent-center-of-the-nonreal-donor-disk.md)。257×1024整盘站可复用，最大位置/法误分别为0.00001569/0.00000927。
+
+- [七个空间球判别一批不可能的初帽](results/R940-an-initial-surface-must-leave-a-seven-ball-corridor-to-realize-the-twisted-disk-terminal-hard-chord.md)。任何初边界穿过所列七球的1ppm族都与终态硬弦矛盾，至少余0.54099。
+
+- [整原盘全部两序球与连续全相短弦门](results/R940-the-entire-nonreal-donor-disk-separates-both-signed-balls-and-satisfies-the-full-phase-short-chord-test.md)。严格半径分别为0.88及0.82，盘积和边圈积全部处理。
+
+- [真正加长的初帽与剩余厚度缺口](results/R940-an-enlarged-initial-cap-clears-the-measured-seven-ball-shortcuts-and-localizes-its-remaining-thickness-deficit.md)。新D=8.0567259，六个新物消掉已测捷径，独立精网的最优方差半径仍差0.01630。
+
+- [不等内外切球的完整零面方差界](results/R940-unequal-interior-and-exterior-tangent-radii-control-opposite-curvatures-of-the-complete-wells-level.md)。同一零面的两种有向曲率尺度、直径与活混胞范围均由实际半径决定。
