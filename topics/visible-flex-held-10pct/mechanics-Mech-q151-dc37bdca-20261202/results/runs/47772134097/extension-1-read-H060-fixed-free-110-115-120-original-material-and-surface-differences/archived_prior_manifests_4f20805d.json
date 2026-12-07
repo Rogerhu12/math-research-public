@@ -1,0 +1,8 @@
+{
+  "source_commit": "3ba1f5935989e269a277d5174227563c7fb3746d",
+  "retained_current_manifest": "results/runs/47772134097/extension-1-read-H060-fixed-free-110-115-120-original-material-and-surface-differences/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199920899,
+  "registry_sha256": "afb625d4827725fa115523cd3f099f501d9fe7668d2cebc72090db8e4dd7f3e4"
+}
