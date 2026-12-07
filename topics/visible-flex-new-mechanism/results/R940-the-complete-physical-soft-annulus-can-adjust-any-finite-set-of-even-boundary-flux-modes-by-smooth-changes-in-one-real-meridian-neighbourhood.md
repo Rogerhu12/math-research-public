@@ -1,0 +1,25 @@
+# Local control of the registered fluxes on both hard circles
+
+Consider the complete upper soft annulus of the [height-matched sphere](R940-the-fixed-equal-meridian-sphere-with-two-entire-saddle-shoulders-and-two-spindle-caps-has-a-continuous-tube-through-the-whole-moving-panel-family.md). Keep both closed hard regions fixed, including their two-jets, and keep both spatial meridian reflections. For each fixed finite list of independent even boundary modes, its vector of flux responses has an open neighbourhood of attainable values under smooth physical shape changes supported in the free region. One can choose the support in any sufficiently small open neighbourhood of a real subarc of either polar mirror meridian just outside the prescribed spindle disk. The tube and the macroscopic panel margins persist for all sufficiently small changes. The size of this neighbourhood has yet to be bounded for the measured response vector.
+
+Let $U$ be the harmonic potential with boundary values $0,1$. On each of the two boundary circles take any finite set of even cosine Fourier data invariant under both meridian reflections, extending each by zero on the other boundary. Let $V_j$ be their harmonic extensions. One may also include $V_0=U$ to vary the conductance. The only linear independence assumption is that these Dirichlet data are independent modulo the single common constant. Write the physical energy pairings as
+$$
+R_j(F)=\int_A \langle dU,dV_j\rangle_g\,dA_g,\qquad g=F^*e .
+$$
+For a normal variation $fN$ supported away from the edges, using $II_{ab}=N\cdot F_{ab}$, differentiation of the actual Dirichlet minimum gives
+$$
+D R_j[fN]=2\int_A f\, II^0(\nabla U,\nabla V_j)\,dA_g .
+$$
+The two terms containing variations of harmonic potentials vanish by the fixed Dirichlet data and the weak harmonic equation. This formula is for material boundary data.
+
+Choose a short free mirror arc on which the two principal curvatures differ. Such an arc exists on the actual carrier. On the prescribed spindle the two curvatures at its equator are $h/R$ and $1/(Rh)$, with $R=11$ and $h=.51$. More generally on the spindle at latitude $v$ their magnitudes are $h\cos(v)/(R\sqrt{1-h^2\sin^2v})$ and its reciprocal divided by $R^2$. Equality would require $h^2=1$. The prescribed polar disk lies in the regular part of that spindle. Continuity across its edge keeps the shape operator nonumbilic on a sufficiently short adjacent open soft arc. The chosen supports lie on its smooth interior and avoid the edge.
+
+Suppose a real linear combination of the differentials annihilates all symmetric normal variations in this neighbourhood. Put $V=\sum c_jV_j$. Reflection invariance and the variational formula force $II^0(\nabla U,\nabla V)$ to vanish pointwise there. At a point of the fixed mirror, its unit tangent $e$ and unit transverse tangent are principal directions, even harmonic functions have zero transverse derivative, and the vanishing integrand is
+$$
+\tfrac12(\kappa_e-\kappa_\perp)\,dU(e)\,dV(e)=0 .
+$$
+A nonconstant harmonic function on an annulus has isolated interior critical points, as follows locally by taking an isothermal coordinate and the holomorphic derivative. On some subarc $dU(e)$ is nonzero. Both components of $dV$ therefore vanish along that subarc. The identity theorem for the local holomorphic derivative and continuation along the connected annulus make $V$ constant everywhere. The assumed boundary independence yields all $c_j=0$.
+
+The responses restricted to the mirror arc are thus linearly independent even on small subarcs. One can choose as many points as there are responses, giving an invertible evaluation matrix. Smooth normal bumps about those points, reflected across both meridians, give an invertible matrix of actual integrated shape derivatives when their supports are sufficiently small. Reflection into the lower half sphere produces a complete closed physical perturbation. The potentials depend differentiably on these finitely many shape parameters by the uniformly elliptic fixed-boundary variational problem. The ordinary inverse function theorem yields the claimed local open set of attained *nonlinear* responses. The strict curvature, capsule support, diameter, and panel clearances of the reference are stable under small $C^2$ changes. The hard opening and moving material seat agree exactly throughout this construction.
+
+In particular each measured finite vector of constant-to-cosine fluxes can be moved a positive distance towards its rotation-invariant value while keeping the conductance fixed. The other Fourier pairings and the conformal density on the true equipotential circles impose further conditions. Neither uniform control as the number of modes grows nor an open neighbourhood reaching the entire measured discrepancy is asserted. [Actual physical responses, norms and computed shape action](R940-the-two-hard-boundary-circles-of-a-complete-soft-annulus-impose-a-one-ppm-harmonic-flux-test-under-arbitrary-interior-registration.md)
