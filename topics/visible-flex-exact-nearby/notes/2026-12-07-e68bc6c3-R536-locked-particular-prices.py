@@ -9,7 +9,7 @@ def sqrt_up(v):
 def fmt(x):
     a=10**24;v=-(-(x.numerator*a)//x.denominator)
     return f"{v//a}.{v%a:024}"
-def calc(m,root):
+def calc(m,root,shell_extent=None):
     H=D('0.003438');wr=D('1.723');WL=D('.63144');SL=D('.7946');C=D('.3879')
     A=D('.513');P=D('1.512');M=D('1.142');V=D('2.21212');K=D('2.477');F=D('1.885e-9')
     wm=D('1.59065');wneg=D('.9987');wp2=D('2.966');e=Q(7,32);h=Q(1,256)
@@ -25,6 +25,9 @@ def calc(m,root):
     lower=(Q(int(root['leadingLowerQ128']),2**128)-H*regular/D('.999'))/D('1.154693')
     xi=initial/lower
     assert xi<D('1e-6') and lower>D('.006411')
+    if shell_extent is not None:
+        assert 0<=shell_extent<=D('1e-6')
+        xi=shell_extent
     def fee(shell):
         d0=xi*d if shell else Q(0);d1=xi*dp/wm if shell else Q(0);d2=xi/wm**2 if shell else Q(0)
         a0=q0+(xi*d*alpha if shell else 0);a1=ps+(xi*dp*alpha/wm if shell else 0);a2=ang+(xi*d*alpha1/wm if shell else 0)

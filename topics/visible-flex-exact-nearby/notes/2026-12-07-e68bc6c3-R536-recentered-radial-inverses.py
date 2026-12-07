@@ -16,8 +16,8 @@ def sc(v,A):return tuple(abs(q(v))*a for a in A)
 def inv(A,lower):
  x,y=A;l=q(lower);assert y<l
  return 1/l,y/(l*(l-y))
-def price(m):
- x=q(['4.346666e-7','7.301401e-7'][m==7]); h=Q(1,256);l=Q(7,32);d=h*h*l*l;dp=h*l
+def price(m,extent=None):
+ x=q(['4.346666e-7','7.301401e-7'][m==7]) if extent is None else extent; h=Q(1,256);l=Q(7,32);d=h*h*l*l;dp=h*l
  a=q('2.319474');a1=q('.788363');a2=q('3.131725')
  p=q(['2.047814e-11','1.857430e-11'][m==7]);z=q(['2.849424e-12','2.650316e-12'][m==7]);va=q('2.436718e-12')
  hs=q('1.006e-9');wmin=q('1.59065');wmax=q('1.723');WL=q('.63144');SL=q('.7946');Cmin=q('.3879')
@@ -81,4 +81,5 @@ def price(m):
  return dict(m=m,interior={k:up(v) for k,v in inside.items()},exterior={k:up(v) for k,v in out.items()},
              R=up(t*du,18),field=up(field),shellH1=up(shellField),rawCap=up(raw),eta=up(metric+etaCap),
              etaCap=up(etaCap),kappa=up(kw),operator=up(total),inverse=up(inverse,9),source=up(rhs),step=up(inverse*rhs))
-print(json.dumps([price(m) for m in (3,7)],indent=2))
+if __name__=='__main__':
+ print(json.dumps([price(m) for m in (3,7)],indent=2))
