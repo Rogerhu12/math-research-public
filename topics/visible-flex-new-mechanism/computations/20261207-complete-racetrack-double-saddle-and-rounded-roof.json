@@ -1,0 +1,15 @@
+{
+  "source": "topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_rounded_racetrack_caps_with_the_two_preserved_half_unit_saddles.py",
+  "source_blob": "1b46e6a4cc11fbc890497d20ac8be465355b0314",
+  "boxes_per_clock_piece": 4096,
+  "retained_half_shoulder": 0.5,
+  "turn_span": 0.4,
+  "tail": 0.05,
+  "elliptic_guide": [
+    3.1,
+    0.03,
+    0.055
+  ],
+  "roof_B": 3.55,
+  "smoothmax_relative_epsilon": 0.000001
+}
