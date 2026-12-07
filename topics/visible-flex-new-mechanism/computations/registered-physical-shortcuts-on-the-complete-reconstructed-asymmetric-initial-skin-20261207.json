@@ -1,0 +1,12 @@
+{
+  "source_script": "scripts/r940_measure_all_hard_phase_chords_against_paths_on_the_complete_saved_asymmetric_sphere_with_its_true_material_marks.py",
+  "source_git_blob": "72a5e215a3a84985563496bb75933232e85eb492",
+  "dependency_blobs": {},
+  "archive": [
+    14189359,
+    "18930a08a35b2070beb359c9fda14829807d4846f68ce320f41d7a4dda5658be"
+  ],
+  "hub_cell": 0.155,
+  "long_chord": 0.95,
+  "top_sources": 120
+}
