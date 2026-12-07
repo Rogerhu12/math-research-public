@@ -1,0 +1,66 @@
+{
+  "source_check_receipt": [
+    "results/runs/47865030423/extension-1-H080-soft-free270-complete-the-remaining-806-angular-source-tiles/output/actual_H080_soft_free270_G5_8192_at_the_accepted_3023_field.json",
+    "446101ded50a7aaf1fadec618b2570c2a20cade594d8422fd1a4f3ad56474eff"
+  ],
+  "source_check_archive": {
+    "run_id": 47865030423,
+    "job_id": 146789140832,
+    "source_commit": "67dd8b41a008cde46396937bc834c70bccea4f95",
+    "archive_id": 16086099962,
+    "archive_name": "q151-extension-47865030423-1-H080-soft-free270-complete-the-remaining-806-angular-source-tiles",
+    "archive_bytes": 135414,
+    "archive_sha256": "f01b96f292376874cbb70b0c5ccaa797bb463c3516273cfd775ea5583dfc720d"
+  },
+  "source_check_run": 47865030423,
+  "source_check_commit": "67dd8b41a008cde46396937bc834c70bccea4f95",
+  "source_check_worker": [
+    "scripts/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d.py",
+    "47b6e1c97d2f7e72a629e6c41e852b0ce45af1cf8f71ffe857b6146b1dae13e3"
+  ],
+  "source_check_plan": [
+    "parameters/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d.json",
+    "b282443be8f719e9416a7ee6ca8fbb9b0c9c053eedba87edf5979be494ea81f6"
+  ],
+  "source_check_job": [
+    "parameters/contact_H080_soft_free270_complete_the_remaining_806_angular_source_tiles_4f20805d_job.json",
+    "0832ac2d2b621d346fd5658d6b5509a2871f8b6fb3718c60065d47809c95c6d3"
+  ],
+  "actual_3023": [
+    "results/runs/47785237853/extension-1-read-H080-soft-free270-3023-current-material-sources-after-tile-2752/output/actual_H080_soft_free270_3023_field_and_material_sources_after_2752_tiles.json",
+    "1f5e93ff8308894c44da130836d666ec58dc71c4840cadf6d83959de9def5c3a"
+  ],
+  "archive_worker": [
+    "scripts/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d.py",
+    "4efd6daf8146277ca66e5a70198e81a8e9ecc4ffb209746997a992fdcafa3b16"
+  ],
+  "archive_request": [
+    "parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d.json",
+    "888226c73136fb1a433d71f071edc30684696ec92a20b231a26dce7a1007d94d"
+  ],
+  "archive_job": [
+    "parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d_job.json",
+    "3ec483c21d155f60d42659513da0ec1689de8622f2adbe1dd8ea647e3b90cca6"
+  ],
+  "parent_worker": [
+    "scripts/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.py",
+    "aa27491419036ac108b9ab7aa0d1d89502f4e8a5003a3ca54f056ae283657657"
+  ],
+  "parent_plan": [
+    "parameters/contact_H080_soft_free270_curvature_at_two_measured_surface_extrema_4f20805d.json",
+    "9913ee9648560d7f6d0c61ad764cd5219cae8e24de03433aba053630f93fb3f4"
+  ],
+  "coarse_csv": [
+    "results/runs/47639361083/extension-1-plot-H080-both-measured-soft-finger-cycles/output/H080_soft_free_145_actual_held_controls.csv",
+    "3d46da13e28e035eeb81e390440216b46d48236f4349c43b419f5482c4ee92b4"
+  ],
+  "coarse_endpoints": {
+    "53": "69d81aec6478bb83b0bc488dfaf05232e87cb70a3aac0ffc993f7fec72a8cc92",
+    "54": "1f6b04973d6dd5660170bdde5c9fca2637fc61323fc7108ad2dc4ea5f7660f52",
+    "55": "d114627223edbc475fda662a14689f7a6530ed20271e6bf52eeb43c174f26b17",
+    "89": "d114627223edbc475fda662a14689f7a6530ed20271e6bf52eeb43c174f26b17",
+    "90": "1f6b04973d6dd5660170bdde5c9fca2637fc61323fc7108ad2dc4ea5f7660f52",
+    "91": "69d81aec6478bb83b0bc488dfaf05232e87cb70a3aac0ffc993f7fec72a8cc92"
+  },
+  "target_degree": 275
+}

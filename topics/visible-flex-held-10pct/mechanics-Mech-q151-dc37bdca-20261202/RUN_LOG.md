@@ -284,4 +284,4 @@ L324–326
 
 ## 第408批：0.8 mm软指自由270°三套材料源已齐
 
-388的最后806块在run47865030423／job146789140832完成，主求解步骤17:45:28 UTC成功，17:45:53发布。原3023场无新平衡步，G5/8192余力1.15901509×10⁻⁵；15个非零角源量过2%，最大差6.57777×10⁻⁸%，三个近零矩绝差0。原G3、两面网及相邻空间比较复用，旧2048未驻仍列出。[35864 B实际表](results/runs/47865030423/extension-1-H080-soft-free270-complete-the-remaining-806-angular-source-tiles/output/actual_H080_soft_free270_G5_8192_at_the_accepted_3023_field.json)（SHA-256 `446101ded50a7aaf1fadec618b2570c2a20cade594d8422fd1a4f3ad56474eff`）。同母275°加载／265°局卸的物理计划已绑定，待派发。
+388的最后806块在run47865030423／job146789140832完成，主求解步骤17:45:28 UTC成功，17:45:53发布。原3023场无新平衡步，G5/8192余力1.15901509×10⁻⁵；15个非零角源量过2%，最大差6.57777×10⁻⁸%，三个近零矩绝差0。原G3、两面网及相邻空间比较复用，旧2048未驻仍列出。[35864 B实际表](results/runs/47865030423/extension-1-H080-soft-free270-complete-the-remaining-806-angular-source-tiles/output/actual_H080_soft_free270_G5_8192_at_the_accepted_3023_field.json)（SHA-256 `446101ded50a7aaf1fadec618b2570c2a20cade594d8422fd1a4f3ad56474eff`）。411用这份同母实场分别续275°加载／265°局卸，保持原25941 B程序、270分钟与两环分块；结果待实收。

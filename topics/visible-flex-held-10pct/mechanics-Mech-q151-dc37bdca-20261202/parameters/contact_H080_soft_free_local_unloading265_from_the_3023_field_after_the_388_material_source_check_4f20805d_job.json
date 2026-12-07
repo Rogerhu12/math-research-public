@@ -1,0 +1,22 @@
+{
+  "name": "H080-soft-free-local-unload-265-from-the-verified-3023-field-at-270",
+  "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+    "--plan-sha256",
+    "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000"
+  ]
+}
