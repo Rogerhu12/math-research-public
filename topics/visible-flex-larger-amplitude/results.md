@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1380](results/R1380-a-full-circle-curvature-bound-and-a-short-axis-obstruction-on-a-repaired-strong-waist.md)：**已证真强腰的短轴特征障碍**。指定c=2.55修复g在v≤.039全角C<3.58，但同一R1304腰正则延拓到.045强迫|ℓ|>7.72；640/1152箱有理核真实通过，排该快速回归目标的足厚闭延拓，不排一般弱支/别g。
+
 - [R1379](results/R1379-the-stored-radial-target-excludes-tenth-reach-at-a-convex-geodesic-waist.md)：**已证两份实际径向目标的厚度障碍**。对原03eed的129真profile及84公开fcd10e4b的全部44新控制，完整Fraction核在v=1/40给全圆Codazzi矛盾；排任何凸平面geodesic腰的精确g实现兼reach≥.1D，84缺口>2.2750。不推广为一般g的否证，也不把C0度量误差当曲率误差；改变近腰二阶轨迹/整肩输入继续。
 
 - [R1378](results/R1378-a-regular-elliptic-polar-core-with-a-sign-changing-outer-ring.md)：**已证新极盘度量整族的正则核与变号外环**。精确有理p/R/β、0≤b≤.11保rim半径/斜率与整盘0<r_s≤1；b*约.07844405后唯一简单K零，固定v≤.917仍K>.013。完整Fraction/Bernstein核；[局域帽缘补充](notes/2026-12-07-polar-core-jets-and-negative-gauss-mass.md)将m3输入延至b≤.50、固定内核K>.015，并精确计负Gauss质量。非旋转帽/闭等距延拓和宏幅几何仍欠。
