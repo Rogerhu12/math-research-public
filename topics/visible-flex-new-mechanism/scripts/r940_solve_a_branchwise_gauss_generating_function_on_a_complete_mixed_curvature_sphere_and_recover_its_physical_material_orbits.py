@@ -125,13 +125,15 @@ class Model:
             if np.max(np.abs(fun))<3e-14: break
             new=v-fun/a
             lo=np.where(fun<0,v,lo);hi=np.where(fun>0,v,hi)
-            v=np.where((new>lo)&(new<hi),new,(lo+hi)/2)
+            v=np.where(np.abs(fun)<3e-14,v,np.where((new>lo)&(new<hi),new,(lo+hi)/2))
         cv,sv=np.cos(v[:,:,None]*self.n),np.sin(v[:,:,None]*self.n)
         def dot(co,ang):
             return np.einsum('sk,suk->su',co,ang)
         b=dot(bc,sv); bs=dot(bsc,sv); bv=dot(bc,cv*self.n)
         h=dot(hc,sv); hv=dot(hc,cv*self.n); hvv=dot(hc,-sv*self.n**2)
         a=1+bv; j=p+hv; rr=d*d-2*p*hv-hv*hv
+        if np.max(np.abs(v+b-ugrid))>2e-12:
+            raise ValueError('complete material inverse failed its angular residual')
         if rr[1:].min()<=0 or a.min()<=0:
             raise ValueError('Gauss coordinate lost regularity')
         r=np.sqrt(np.maximum(0,rr)); cg,sg=np.cos(p*b-h),np.sin(p*b-h)
