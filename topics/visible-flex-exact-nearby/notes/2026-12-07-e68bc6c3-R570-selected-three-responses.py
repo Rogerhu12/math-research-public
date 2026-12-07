@@ -84,9 +84,20 @@ def select():
     north=json.loads((notes/(prefix+'R487-final-radius-cap-source-receipt.json')).read_text())
     lo=np.asarray(json.loads((directory/'specific-load-head.json').read_text()))
     force=np.memmap(directory/'specific-load.bin',mode='r',dtype='<f8',shape=(len(lo),25,8))
-    overlay=np.unique(np.r_[grid,lo[:,0],lo[:,1]]);l,r=overlay[:-1],overlay[1:]
-    parent=np.searchsorted(grid,l,side='right')-1;child=np.searchsorted(lo[:,0],l,side='right')-1
-    if np.any(child<0) or np.any(r>lo[child,1]) or np.any(r>grid[parent+1]):raise ValueError('changed source clock')
+    # observeLoad writes in subdivision traversal order. Sort only the clock
+    # lookup; retain the row IDs of the matching polynomial data on disk.
+    order=np.argsort(lo[:,0],kind='stable')
+    ordered=lo[order,:2]
+    if (np.any(ordered[:,1]<=ordered[:,0]) or
+            np.any(ordered[:-1,1]!=ordered[1:,0]) or
+            grid[0]!=ordered[0,0] or grid[-1]!=ordered[-1,1]):
+        raise ValueError('forcing panels do not cover the material interval')
+    overlay=np.unique(np.r_[grid,ordered[:,0],ordered[-1,1]])
+    l,r=overlay[:-1],overlay[1:]
+    parent=np.searchsorted(grid,l,side='right')-1
+    child=order[np.searchsorted(ordered[:,0],l,side='right')-1]
+    if np.any(r>lo[child,1]) or np.any(r>grid[parent+1]):
+        raise ValueError('source cell crosses an integration panel')
     load=np.zeros((ng,e))
     # Four-point Gauss integration of degree-six source times a linear nodal
     # test is exact for the centers. The rigorous check below uses all remainder radii.
