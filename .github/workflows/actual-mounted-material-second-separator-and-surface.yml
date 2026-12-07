@@ -1,0 +1,54 @@
+name: Certify the second whole path separator and thicken the common initial surface
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-true-second-oblique-separator-and-the-active-material-surface.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Restore both actual shape formulas, the 55 sites and the retained initial shell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = "fd128008551af8365c82aaca549c86af9f1e2b92"
+          gh api repos/${{ github.repository }}/git/blobs/fbdba507375e75476531b727c8efd494736cc4d5 --jq .content | base64 -d > second.py
+          test "$(git hash-object second.py)" = "fbdba507375e75476531b727c8efd494736cc4d5"
+          gh api repos/${{ github.repository }}/git/blobs/5f3b2d0ee88acde212c2fcaed90103c4afe19b86 --jq .content | base64 -d > world.py
+          test "$(git hash-object world.py)" = "5f3b2d0ee88acde212c2fcaed90103c4afe19b86"
+          gh api repos/${{ github.repository }}/git/blobs/feff239ee16c8120ac5cf5eace4014b8b41efd32 --jq .content | base64 -d > surface.py
+          test "$(git hash-object surface.py)" = "feff239ee16c8120ac5cf5eace4014b8b41efd32"
+          gh api repos/${{ github.repository }}/git/blobs/54f0fe0b0765adc42489885ddc1ba1dd0b252914 --jq .content | base64 -d > wells-original.py
+          test "$(git hash-object wells-original.py)" = "54f0fe0b0765adc42489885ddc1ba1dd0b252914"
+          gh api repos/${{ github.repository }}/git/blobs/885c94279d1dbe0127ed5ac2f17a81897b091ead --jq .content | base64 -d > active.py
+          test "$(git hash-object active.py)" = "885c94279d1dbe0127ed5ac2f17a81897b091ead"
+          gh api repos/${{ github.repository }}/actions/artifacts/16097612650/zip > previous.zip
+          sha256sum -c <<< 'a1c1c37b504635ca6762d2b58c013b067741e56c1744fbc09bf55723f815ffc9  previous.zip'
+          python -c "from pathlib import Path; p=Path('wells-original.py'); s=''.join(l for l in p.open() if not l.startswith('from r940_restore_')); Path('wells.py').write_text(s.replace('[:12]', '[:256]').replace('[:16],', '[:768],'))"
+      - run: python -m pip install numpy scipy python-flint
+      - name: Cover the complete ellipse and check all phases and all continuous hard sites
+        run: |
+          for part in fixed cover time lower plane rounding first arc; do
+            python second.py "$part"
+            cp second/result.json "second/$part.json"
+          done
+      - name: Publish directed certificates
+        uses: actions/upload-artifact@v4
+        with:
+          name: true-second-oblique-separator-and-all-continuous-charts
+          path: second/
+      - name: Measure and thicken the complete two-separator initial surface
+        run: OPENBLAS_NUM_THREADS=1 python active.py combined
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whole-two-separator-surface-and-its-actual-active-cell-work
+          path: active/
