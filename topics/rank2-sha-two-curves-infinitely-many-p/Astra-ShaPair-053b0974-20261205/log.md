@@ -486,3 +486,8 @@ CM connected Frobenius的Gaussian双site、Ga×E surface交数、Gaussian intege
 
 任意pole bound逐p-Frobenius peeling给原积分投影有限V-span；真canonical quotient以hatφ*ω定义，full-old π≡1使全部CM曲/level/diamond与同barπ微分因子归位。根另逐项核R175/R181完整point-evaluation格式。
 root/global全文通过；两原marked共一个scalar，不将一般ray或raw mixed F强行识别sD，不宣原M′非消失，继续global derived coefficient。
+
+## 2026-12-07 10:14 UTC — R189上密度尾界
+
+在已经证明的d/S+(1+logd)/d中取d=ceil√(S(1+logS))，得高深坏素上密度O(√((1+logS)/S))；常数独立于d,S且各极限先固定参数。未主张任意S(Y)的有限窗估计。
+原固定点Kummer格与derived scalar的区别保持，继续两原通常Sha目标。

@@ -28,7 +28,7 @@
 
 ### R189：两原CM曲线上固定非挠点的局部对数深度与实际Kummer指数
 
-[完整证明](results/R189-bounded-local-logarithmic-depth-for-fixed-points-on-the-square-cm-curves.md)。任有限组固定E137(K)、E219(K)非挠点，任ε>0有常数S，使任一split place的Néron log深≥S的坏素数上密度<ε；因而在预指定正密ray同时有界深。证明以Gaussian Frobenius两site矩阵、Ga×E的2Ad交数zero estimate、Gaussian Int格及同一最大minor的全素数范数完成，不用未证外部非消失。对原rational P_j与iP_j，两处通常local Kummer余格长度精确2(t_p−1)，在同一集合有界。未界R155余下height/derived-class因子，未证明原marked总和非零。
+[完整证明](results/R189-bounded-local-logarithmic-depth-for-fixed-points-on-the-square-cm-curves.md)。任有限组固定E137(K)、E219(K)非挠点，任ε>0有常数S，使任一split place的Néron log深≥S的坏素数上密度<ε；因而在预指定正密ray同时有界深。证明以Gaussian Frobenius两site矩阵、Ga×E的2Ad交数zero estimate、Gaussian Int格及同一最大minor的全素数范数完成，不用未证外部非消失。优化fixed d给高深坏素上密度O(√((1+logS)/S))；不据此让S随有限窗口任意增长。对原rational P_j与iP_j，两处通常local Kummer余格长度精确2(t_p−1)，在同一集合有界。未界R155余下height/derived-class因子，未证明原marked总和非零。
 
 ### R186 补篇：所有极阶和精度上的完整Frobenius张成与两个原标记
 

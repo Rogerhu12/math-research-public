@@ -34,7 +34,7 @@ R129/R137付通常primary的全部原角、旧标和任意深度；R153–160保
 
 **真实局部行（R188）：** 两原G137/G73与R166的h保全部标记，固定5/13角log深界给正密ray上的Ω(p)不交SS星、有界两列Smith损失；每primitive方向支撑≥(|SS|−O(1))/6。读的是a+1个完整jets；原h(T₅D)、h(T₁₃D)的完整signed总和仍无条件零。
 
-**实际MW点（R189）：** 新自足CM/Ga×E插值证明：任有限组固定非挠E137(K)、E219(K)点，在任正密split ray上去任小上密度后，两place的所有Néron log深同时有统一界。Gaussian双site、surface交数2Ad、整值多项式及同一minor范数全付。对固定rational P_j及iP_j，真两处local Kummer余格长恰2(t_p−1)，单CM轴t_p−1，因而横向有界，无Sha有限前件。未控制派生Robert类系数或两原M′。
+**实际MW点（R189）：** 新自足CM/Ga×E插值证明：任有限组固定非挠E137(K)、E219(K)点，在任正密split ray上去任小上密度后，两place的所有Néron log深同时有统一界。Gaussian双site、surface交数2Ad、整值多项式及同一minor范数全付；高深坏素的上密度尾界为O(√((1+logS)/S))，先固定S再取素数极限。对固定rational P_j及iP_j，真两处local Kummer余格长恰2(t_p−1)，单CM轴t_p−1，因而横向有界，无Sha有限前件。未控制派生Robert类系数或两原M′。
 
 ## 他会、当前工作与真实缺口
 
@@ -57,4 +57,4 @@ token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；不提交可重算
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 09:56:10 UTC (GitHub Actions run47794498388)
 - public_pull_observed_utc: 2026-12-07 09:54:13 UTC (GitHub Actions run47794498388)
-- public_api_read_commit: 86989a50f43fd546e32b30616e4dd130939ac065
+- public_api_read_commit: 3dfa57df2fd44038a0a53b3e5dd48a6f7b00d4d4

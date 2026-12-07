@@ -103,6 +103,15 @@ All integrality and rank assertions here were made with $d,S$ fixed before $Y$ g
 
 On the square-CM split ray the original quantity $t_p=\min_j v_p(\log_E P_j)$ in the integral Mordell--Weil calculation is therefore bounded on the same subset. The finite-usual-group formula involving its length and the anticyclotomic height still has those other factors. The theorem proves a transverse statement about the actual fixed elliptic points; it gives neither nonzero height nor a nonzero marked Mellin derivative.
 
+## A quantitative tail of the limiting prime density
+
+For the fixed finite family, let $\mathcal B_S$ denote the split primes where at least one of the indicated local logarithms has depth at least $S$. The proof also gives
+$
+ \overline\delta(\mathcal B_S)
+       \ll_{\{E,P\}}\sqrt{\frac{1+\log S}{S}}\qquad(S\ge64),
+$
+where $\overline\delta$ is upper natural density relative to all rational primes. In the preceding estimate choose $d=\lceil\sqrt{S(1+\log S)}\rceil$. Both $d/S$ and $(1+\log d)/d$ have the displayed bound. The constants in (4) and in the fixed finite box decomposition do not depend on $d,S$; the finite excluded primes have density zero. Dyadic summation and partial summation change only the constant. For a finite family sum these bounds. For each chosen $S$, the limit in $Y$ is still taken with $d,S$ fixed. This corollary supplies no uniform threshold that would permit an arbitrary prescribed $S=S(Y)$ in the finite-$Y$ estimate.
+
 ## The actual local Kummer index
 
 For either original curve, take the fixed rational points $P_1,P_2$ used in R155 and also their images under $[i]$. At an odd good prime the reduction has full rational 2-torsion, so its order is divisible by 4. If $p$ divided this order, it would be at least $4p$, contrary to the Hasse bound $p+1+2\sqrt p<4p$. Hence the reduction has no $p$-part. At a split prime the actual local $p$-completed Mordell--Weil group at the two places is consequently
