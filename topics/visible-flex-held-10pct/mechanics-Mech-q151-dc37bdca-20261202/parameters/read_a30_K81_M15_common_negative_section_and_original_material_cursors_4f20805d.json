@@ -1,0 +1,19 @@
+{
+  "archive": null,
+  "run_id": 47765862921,
+  "job_id": 146450828055,
+  "source_commit": "08db5b6bd8442938f697085074155318714608de",
+  "case": "a30-K81-M15-common-negative-section-from-the-measured-M13-field",
+  "producer_entry": [
+    "scripts/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.py",
+    "ac7ec1c28249218bf4197965c283ac7de05818141c990a8aa6926e8a59439792"
+  ],
+  "producer_request": [
+    "parameters/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.json",
+    "902037ceb5b91d810f6a1b1437f4b2459ee462861c6a49d0476d45167b6833e7"
+  ],
+  "producer_job": [
+    "parameters/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d_job.json",
+    "effe3f8f26f07a5e52a2490b5979d5960c96711b4f2050c8ad1564097a013139"
+  ]
+}
