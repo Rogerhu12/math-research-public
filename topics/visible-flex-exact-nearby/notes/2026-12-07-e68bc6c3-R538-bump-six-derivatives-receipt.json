@@ -1,0 +1,72 @@
+{
+  "status": "directed complete compact bump derivatives through order six",
+  "formula": "psi(1+z)=exp(4-1/(z(1-z))) for 0<z<1; zero outside",
+  "recursion": "P_(n+1)=h^2 P_n' + (h'-2n h h')P_n; psi^(n)=exp(4-1/h)P_n/h^(2n)",
+  "roundedBounds": [
+    1,
+    5,
+    40,
+    600,
+    15000,
+    600000,
+    50000000
+  ],
+  "rows": [
+    {
+      "n": 0,
+      "max": 1.0000000000000002,
+      "arg": 2047,
+      "scaleBits": 160,
+      "closedCells": 2048,
+      "domain": "[0,1/2]; reflection gives [1/2,1]"
+    },
+    {
+      "n": 1,
+      "max": 4.240899445452067,
+      "arg": 1242,
+      "scaleBits": 160,
+      "closedCells": 2048,
+      "domain": "[0,1/2]; reflection gives [1/2,1]"
+    },
+    {
+      "n": 2,
+      "max": 32.3432137851724,
+      "arg": 751,
+      "scaleBits": 160,
+      "closedCells": 2048,
+      "domain": "[0,1/2]; reflection gives [1/2,1]"
+    },
+    {
+      "n": 3,
+      "max": 459.38256985910186,
+      "arg": 498,
+      "scaleBits": 160,
+      "closedCells": 2048,
+      "domain": "[0,1/2]; reflection gives [1/2,1]"
+    },
+    {
+      "n": 4,
+      "max": 11124.217636543053,
+      "arg": 363,
+      "scaleBits": 160,
+      "closedCells": 2048,
+      "domain": "[0,1/2]; reflection gives [1/2,1]"
+    },
+    {
+      "n": 5,
+      "max": 461084.51726696896,
+      "arg": 478,
+      "scaleBits": 160,
+      "closedCells": 2048,
+      "domain": "[0,1/2]; reflection gives [1/2,1]"
+    },
+    {
+      "n": 6,
+      "max": 36934066.717029,
+      "arg": 1177,
+      "scaleBits": 160,
+      "closedCells": 2048,
+      "domain": "[0,1/2]; reflection gives [1/2,1]"
+    }
+  ]
+}
