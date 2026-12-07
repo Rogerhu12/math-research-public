@@ -1,0 +1,23 @@
+{
+  "archive": {
+    "archive_id": 16027996025,
+    "archive_name": "q151-extension-47714984157-1-H080-soft-free270-continue-original-five-fields-at-tile-3744",
+    "archive_bytes": 618522,
+    "archive_sha256": "ee8de1b73dad168d7e213ac5c80d4e2a1f86d704283e1697f2b66d7a78f20ca0",
+    "run_id": 47714984157,
+    "job_id": 146289076996,
+    "source_commit": "38978f632d3f3aea9152fd4a1dc0b4b10e97012d"
+  },
+  "submitted_worker": [
+    "scripts/contact_soft_free270_from_retained_4096_trial_integrals_4f20805d.py",
+    "a3bef589833bd78552bb54995f458b8c1503b090936bd7211a870e80ba852778"
+  ],
+  "submitted_plan": [
+    "parameters/H080_soft_free270_finish_the_measured_692_joint_tiles_4f20805d.json",
+    "c8d858c111e8a19e0aa7635dc517b8ea526231ff5d8332c9dbc5e12177c6f33e"
+  ],
+  "submitted_job": [
+    "parameters/H080_soft_free270_finish_the_measured_692_joint_tiles_4f20805d_job.json",
+    "5df9bf8c6af9894a6030d4661eb6c16bdec4d5737ecdce8a19dd796d139d5823"
+  ]
+}
