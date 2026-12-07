@@ -102,3 +102,29 @@ $$
 In particular the second finite tame projection of the actual deep shell is nonzero for every sufficiently large $j$, unconditionally at each of these split primes.
 
 There is a direct check on the remaining moving poles. The original $\mathcal D_n$ is even, so $\iota W\mathcal D_n=W\mathcal D_n$. On a coset with $b^nP\in E[2]\setminus\{O\}$, every nonidentity $U_{a,b}$ moves its pole support to a disjoint $E[17]$-translate: equality of two such translated cosets would put a nonzero point of $E[17]$ in $E[2]$ after multiplication by $b^n$. Thus the coefficient of the original residue on this coset in $\Pi_+\mathcal D_n$ is $(1+1/17)/2=9/17$, and in $\Pi_-\mathcal D_n$ it is $8/17$. For all sufficiently large $n$ there are genuine nonzero residues there since $F$ has just $34$ zeros counted with multiplicity while each coset has $p^n$ points. The two projections separate the full-depth derivatives while retaining these moving poles at each finite returning level.
+
+## The one shell supplies the entire reflected five-dimensional space
+
+In fact the negative projection just obtained, together with fixed seventeen-torsion magnetic translates, supplies all five reflected inverse moments. This uses an explicit third-order jet of the marked source. Let $B=17$ and write
+$$
+ H=F Dt=-\sigma^{34}xy\,Q(X),\qquad
+ Q(X)=(X-2B)(X-8B)(X^2-4BX/7+16B^2/7).
+$$
+Indeed $Dt=(X-2B)/(X+B)$ and the factor $X+B$ occurs in the actual quartic of $S$. At each nonzero $T=(a,0)\in E[2]$ one has $a^3=-B$ and $\zeta(T)=\eta(T)$ for a half-period representative. Up to its constant, the translated degree-34 sigma factor starts with $1-17az^2+O(z^4)$ by its second logarithmic derivative. The equations $Dx=2y$, $Dy=3x^2$ give
+$$
+ xy(T+z)=3a^3 z(1+5az^2+O(z^4)),\qquad
+ X(T+z)=-B+9a^4z^2+O(z^4).
+$$
+Here $xy(T+z)$ means $(xy)(T+z)$. Logarithmic differentiation of the displayed factorization gives $Q'(-B)/Q(-B)=-10/(9B)$ with $Q(-B)\ne0$. It follows that any fixed magnetic lift of this translation has
+$$
+                     U_T H(z)=c_T z(1-2a z^2+O(z^4)),\qquad c_T\ne0 .
+$$
+
+The span of the dyadic magnetic translates of $H$ is stable under cubic rotation: $H$ is an eigenvector and rotation permutes the translation points, up to scalars of the lifts. The $z$ and $z^3$ terms give nonzero cubic rotation components of exponents $1$ and $0$. Together with $H$ of exponent $5\equiv2\bmod3$, the span has dimension at least three. The two- and seventeen-torsion Heisenberg groups commute since their commutators have coprime orders. On this space they furnish the two full matrix algebras in the tensor decomposition $V_{17}\otimes V_2$: the first factor and its multiplicity two were proved above; two independent dyadic lifts anticommute by the actual degree-34 pairing and hence generate the full matrix algebra on that multiplicity space. If a tensor has rank $r$ across these two factors, its orbit span under the dyadic matrix algebra has dimension $2r$ (expand in $r$ independent first-factor columns). It follows that the specific $H$ has rank two. The seventeen-torsion matrix algebra alone therefore carries $H$ to a spanning set of all $V_{17}\otimes V_2$. Every statement here holds over $\overline{\mathbf Q}$ with the algebraic magnetic lifts.
+
+For any one of these seventeen-torsion operators $U$ the same termwise marked derivative computation gives
+$$
+ \lim_{j\to\infty}\frac{J(U\Pi_-\mathcal D_{Lp^j})}{Lp^j\log_p b}
+      =-\frac{\Omega_p}{\log_p(1+p)}N_p(UH).
+$$
+Composition uses only seventeen-torsion translations, all regular for the $t$ factor on their formal disks. For the inverse moment, rotation by $\xi\in\mu_6$ multiplies the value by $\xi^{-1}$, as follows by the unit substitution. Thus only the rotation-$5$ component of $UH$ contributes. Since the $UH$ span the entire degree-34 space, these projections span its complete rotation-$5$ subspace. The reflected injectivity theorem now says that the displayed limits of a single actual deep shell span a space of dimension **five** over $\overline{\mathbf Q}$, for every prime in scope. This rank statement uses the genuine $H$ above and the negative finite projection. The positive projection continues to read the separate central value $J(S)$.
