@@ -4,6 +4,20 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## R1259–R1262 的固定二次扭曲与同一权 $p$ 系数
+
+取 $K=\mathbf Q(\sqrt{-7})$，$E_d:y^2=X(X^2+21dX+112d^2)$，$d=506,-506$。两条固定曲线的有理点分别给出 $\operatorname{rank}E_d(\mathbf Q)\ge2,3$。各取自己的完整有符号椭圆单位 $\Phi_d$，在固定不变微分的对数坐标 $z$ 展开 $D\log\Phi_d=\sum_m f_{m,d}z^m$。两个数列都已随曲线固定。
+
+[R1262](results/R1262-the-entire-selmer-determinant-and-both-integral-native-coefficient-windows.md) 在所有充分大的好惰素上给出 $v_p(f_{p-1,d})\ge \dim_{\mathbf F_p}\mathrm{Sel}_p(E_d/\mathbf Q)$。同一原函数在普通分裂处的原范数有附加因子 $1-\psi(\bar{\mathfrak p})^{-p}$；有理二扭和 Hasse 界使它在所有充分大分裂素数上为单位，因而得到[分裂处的同一估值不等式](notes/2026-12-07-the-same-native-coefficient-at-all-large-split-and-inert-primes.md)。可检验的跨素数命题现为
+$
+ \#\{p:\ v_p(f_{p-1,506})<4\ \text{或}\ v_p(f_{p-1,-506})<5\}=\infty .
+$
+若成立，抽屉原理给出一条符合原要求的固定曲线。每个系数的非零复 Euler 乘积尚未控制对应素数处的估值。
+
+[R1260](results/R1260-two-fixed-reciprocal-cm-units-and-the-entire-normal-local-digit.md) 识别了互为倒数代换的两个完整源与惰素处的一阶曲线参数导数。[R1261](results/R1261-exact-normal-orders-and-the-original-third-and-fourth-transverse-units.md) 给出正曲线的三阶、负曲线的四阶曲线参数导数在所有大惰素处均为单位。R1262 的两个角色也分别控制 $f_{l(p^2-1)}$ 与 $f_{p-1+l(p^2-1)}$，并给出全二变量的低阶 Selmer 约束。要从这些结果推出上述无穷命题，仍需把同一 CM 点处的高阶参数导数接到整个原 Selmer 读数，或独立证明上述估值上界在无穷多个 $p$ 中至少实现一个。[R1259](results/R1259-a-fixed-rank-two-quadratic-cm-unit-and-its-complete-local-gate.md) 的 $d=11$ 另给一个秩至少二的固定输入，其全局条件仍须在无穷多个 $p$ 上满足。
+
+在其他已证分支，[R1255](results/R1255-minimal-auxiliary-order-and-two-complete-tame-tests.md) 给出 $E_{37},E_{37^3}$ 的单、双辅助素原导数判据，仍须在无穷多个不同的 $p$ 上得到所需非零导数。[R1258](results/R1258-one-rational-e24-distribution-and-all-inert-coupled-digits.md) 把 $E_{24}$ 的原单位降到有理模型并保留完整第五位；已算出的固定数域对数和局部非零项尚未证明其整个读数在无穷多处非零。
+
 ## R1250–R1252 的驯分歧层 Selmer 上界
 
 固定 $E_j:y^2=x^3+37^j$，$j=1,3$。对充分大的好惰性 $p$，令 $u_j$ 是下节平滑椭圆单位 $u_0$ 的原 CM 角色投影。在一阶分点域唯一的 $p$ 位，取其两个归一化局部对数 $x_j,y_j$，并令 $z_j=(x_j-(1+p)y_j)/p^2$。[R1250](results/R1250-three-global-tame-digits-and-the-coupled-fifth-local-digit.md) 证明 $z_j$ 整，通常主部无穷时，全局单位 $u_j$ 是 $p^3$ 倍。[R1252](results/R1252-an-exact-selmer-bound-from-the-native-tame-coordinates.md) 识别了有限局部 Kummer 条件，并给出通常剩余 Selmer 群的上界
