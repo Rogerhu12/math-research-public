@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/propagate-two-slanted-twisted-donor-windows.yml'
-      - 'topics/visible-flex-new-mechanism/computations/registered-slanted-common-material-cuts-at-the-two-diameter-feet-of-the-nonreal-donor-20261207.json'
+      - 'topics/visible-flex-new-mechanism/computations/registered-slanted-common-material-cuts-at-the-two-diameter-feet-with-flat-slope-of-the-nonreal-donor-20261207.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 240
     env:
       PROJECT: topics/visible-flex-new-mechanism
-      CFG: computations/registered-slanted-common-material-cuts-at-the-two-diameter-feet-of-the-nonreal-donor-20261207.json
+      CFG: computations/registered-slanted-common-material-cuts-at-the-two-diameter-feet-with-flat-slope-of-the-nonreal-donor-20261207.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
       PYTHONUNBUFFERED: '1'
@@ -29,7 +29,7 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_propagate_a_common_warped_metric_from_two_slanted_noncharacteristic_windows_at_the_actual_twisted_diameter_feet.py
             /topics/visible-flex-new-mechanism/scripts/r940_propagate_every_physical_frame_on_four_simultaneous_noncharacteristic_material_sectors_of_the_actual_twisted_donor.py
-            /topics/visible-flex-new-mechanism/computations/registered-slanted-common-material-cuts-at-the-two-diameter-feet-of-the-nonreal-donor-20261207.json
+            /topics/visible-flex-new-mechanism/computations/registered-slanted-common-material-cuts-at-the-two-diameter-feet-with-flat-slope-of-the-nonreal-donor-20261207.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -46,7 +46,7 @@ jobs:
           import hashlib,json,os,runpy,sys,time,traceback
           from pathlib import Path
           project=Path(os.environ['PROJECT']);cfg=project/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
-          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='6661a152694e27505412921af0e1eed1da034601'
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='92eff410c1a8b690c8b1fe8c52b8c074ef80243f'
           for path,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
               data=(project/path).read_bytes()
               assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
