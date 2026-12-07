@@ -55,7 +55,7 @@ class CapForm:
         inner=self.half*(np.outer(j,j)*(hori[diff]-hori[ss])+pot[diff]+pot[ss])
         return mass,cross,inner
 
-def destination(field,form,side,nelem,orders,trialDir=None):
+def destination(field,form,side,nelem,orders,trialDir=None,prescribed=None):
     # Positive-cap local t increases out from the turning circle.
     orient=-1 if side==0 else 1
     turn=field.ends[side];oldcut=0. if side==0 else field.scalar.times[-1]
@@ -85,6 +85,10 @@ def destination(field,form,side,nelem,orders,trialDir=None):
         impedance=(impedance+impedance.T)/2
         transforms.append(t)
     boundary=np.eye(m+1)[:,orders]
+    if prescribed is not None:
+        tr=np.load(prescribed); ids=[list(tr['orders']).index(j) for j in orders]
+        physical=tr['raw'][ids,0,0,:m+1].T
+        boundary=physical/form.s[:,None]
     values=boundary.copy();bulk=[]
     for t in transforms[::-1]:
         local=(t@values).reshape(3,m+1,len(orders));bulk.append(np.concatenate([values[None],local],axis=0))
@@ -93,10 +97,10 @@ def destination(field,form,side,nelem,orders,trialDir=None):
         trialDir.mkdir(exist_ok=True,parents=True)
         np.savez(trialDir/f'cap-candidate-{side}.npz',grid=grid,knots=knots,orders=orders,
                  values=np.stack(bulk),impedance=impedance,boundary=boundary)
-    roi=np.ix_(orders,orders);eigen=np.linalg.eigvalsh(impedance[roi])
+    selected=boundary.T@impedance@boundary;eigen=np.linalg.eigvalsh(selected)
     return dict(cap=side,angularOrder=m,angularNodes=field.N,elements=len(grid)-1,incident=orders,
-                selectedDiagonal=np.diag(impedance)[orders].tolist(),selectedEigen=[eigen[0],eigen[-1]],
-                cross10x13=impedance[10,13],cutMeanSup=float(np.max(np.abs(values[0]))),
+                selectedDiagonal=np.diag(selected).tolist(),selectedEigen=[eigen[0],eigen[-1]],
+                cross10x13=float(selected[orders.index(10),orders.index(13)]) if 10 in orders and 13 in orders else None,cutMeanSup=float(np.max(np.abs(values[0]))),
                 cutNonconstantSup=float(np.max(np.sqrt(np.sum((1+3*form.j[1:,None])*values[1:]**2,axis=0)))),
                 fullMatrixSymmetry=float(np.max(np.abs(impedance-impedance.T))))
 
@@ -106,8 +110,9 @@ if __name__=='__main__':
     q.add_argument('--m',type=int,default=48);q.add_argument('--angles',type=int,default=384)
     q.add_argument('--elements',type=int,default=180);q.add_argument('--trial-dir',type=Path)
     q.add_argument('--orders',type=int,nargs='+',default=list(range(8,25)))
+    q.add_argument('--height',type=Path,help='prescribed R543 height coefficients')
     a=q.parse_args();field=PolynomialWave(a.folder,a.folder/'metric6.json',a.angles,0.)
-    result=destination(field,CapForm(field,a.clock,a.m),a.side,a.elements,a.orders,a.trial_dir)
+    result=destination(field,CapForm(field,a.clock,a.m),a.side,a.elements,a.orders,a.trial_dir,a.height)
     result['numericalDesignOnly']=True
     a.out.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result),flush=True)
 
