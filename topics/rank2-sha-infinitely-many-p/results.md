@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1298（原立方导数等于固定椭圆曲线的一个留数）**。用有理 Gram 行把固定旧模曲线的全部原微分推至秩一曲线，所有超奇处经 [p+1] 落到原点。原立方二次门由该处的一个指定留数读取，含原 p 依赖权一切向的归一。[完整证明](results/R1298-the-original-cubic-derivative-as-one-residue-on-a-fixed-elliptic-curve.md)。
+
 - **R1297（原 dyadic 环上的一次固定权相对切向）**。两条权一 CM 分支的右旧环向量在二进邻接树上有确切非零系数。左归一 Gram 常数与右原 toric 标记一并给出原立方导数的固定权二、半斜率读取。需证明该具体投影在无穷惰素上非零。[完整证明](results/R1297-one-constant-weight-ordinary-tangent-on-the-native-dyadic-annulus.md)。
 
 - **R1296（整 Heegner 比值在整个带标记形变圆盘上的正权和反向权读数）**。原两组奇层整点的关系延至整个带标记形变圆盘。固定代数 Gauss–Manin 初值给两列正权系数，商精确读出 $F(b^{k(p+1)}-1)$。Ax–Schanuel 给每个所需同余类无穷多个非零参考系数，局部极限恢复 $F'(0)$ 与零点阶数。第一壳反向坐标在 $p+1$ 整除权时两原系数都为零。跨素数非消失仍开。[完整证明](results/R1296-the-canonical-and-opposite-weight-readings-of-the-original-integral-heegner-quotient.md)。
