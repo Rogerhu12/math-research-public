@@ -115,3 +115,8 @@ R156补篇付同固定121点和实际P,T的有向441² residue重现式；原文
 
 R156第二补篇全文根/global双核，136²标准库证书及原Q17 142-state H独立通过；全64平均与primary4的不同对称性已区分。
 当前H逐字归档并压缩；新marked非零未称原usual导类非零。executor断线及GitHub限流时保留稿件，持续推导，恢复后补交。
+
+### 2026-12-07 01:41 UTC — 原packet的小smoothing
+
+证明[t]℘=s℘并由规范divisor付完整W指数6t(t−s)，t=5为120；AH对应factor−20。非幂缺口不变。
+公库actual pull/read在4c8d7c5之前为9fbd9c73；私库重建clone后fetch被signal9终止，继续tree:0实际pull，失败不计成功。

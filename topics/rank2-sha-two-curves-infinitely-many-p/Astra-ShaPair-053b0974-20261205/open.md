@@ -201,3 +201,7 @@ R156固定标记补篇用同一121点rational algebra或真实P,T的441²有向f
 ## R156 primary 有向读取之后
 
 全64 lift平均在每个变量μ4不变，故杀有向差；双primary四lift只强制交换对称。原P、T处完整读取确可非零并非原H同一scalar。现在须对这些真实marked读数建立与通常原类的算术联系；既有固定fibres重现式仍只是恢复(O,O)，不能从某个mark非零推出该值非零。
+
+## R157小smoothing之后
+
+真实H5与固定g的原导类指数为120，故所有充分大p、全h的实际power test等价。该化简只减小theta求值，不证明此指定值对某个新study p非幂，更不证明无穷多个p。

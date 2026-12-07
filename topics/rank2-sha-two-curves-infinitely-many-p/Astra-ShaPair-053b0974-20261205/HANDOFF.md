@@ -42,6 +42,8 @@ R132–152 的真实 theta 定标、mixed 几何、共享标记、全部旧值�
 
 **R156 primary 四lift补篇：** 每个非identity角有64个odd lift及4个双primary lift；前者独立μ4平均杀有向差，后者只保变量交换。原P、T的完整有向截面在Q17精确为52577/45911/19820 mod69149，非原H的同一scalar；136²固定空间插值保未倍乘的真实点。根及global分别复跑标准库证书，原142-state H亦独核。只证新marked读取可非零，未搬通常Selmer条件。
 
+**R157小smoothing补篇：** 任意t>1与6·137互素，s=±1按t mod4；整packet满足[t]℘=s℘，完整原W(H_t)=W(g)^{6t(t−s)}。AH smoothing factor为−t(t−s)，可固定t=5，指数120、factor−20；未添旧norm或期刊约定比。未知非幂不变。
+
 ## 新来源归先
 
 [上轮来源](notes/source-increment-heights-total-length-fixed37-and-ray-symbols-20261206.md)：私957/R365保finite-primary前件，R367付全长2v_p(c_p)，R368付fixed37；公7c95/R1任意ε变更未保原moving norm。root全文已读。
@@ -52,9 +54,9 @@ R132–152 的真实 theta 定标、mixed 几何、共享标记、全部旧值�
 
 继续原Robert导类的固定两点Miller值、全部非坐标同源范数、两原二维完整theta及marked evaluation；须对真实原类付跨p非幂，series非恒0不代原点非零。HANDOFF持续更新，达标前不收尾。
 
-00:40:57私库actual pull至ae7ef921，reflog及根blob已核；01:31公库新partial clone actual pull至0482b85b，根/题面同。其后executor断线且API一度限流，草稿和校核回执保留，恢复后逐条补交；未把失败pull或API读数算作actual pull。每次actual pull立刻比较README，非快进立刻pull --rebase再推、不force，至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
+00:40:57私库actual pull至ae7ef921，reflog及根blob已核；01:31公库新partial clone actual pull至0482b85b，根/题面同。其后executor断线及API限流，恢复后已重建public并逐条补交；private新partial clone成功后fetch被signal9终止，正在用tree:0过滤和sparse-index继续actual pull；未把失败pull或API读数算作actual pull。每次actual pull立刻比较README，非快进立刻pull --rebase再推、不force，至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
 
-- public_read_commit: 9fbd9c7322c1413c3404811e7d68c64c3e2c39e6
+- public_read_commit: 58a86eedc7d5f2d9e1de747456cd66c9313c1565
 - private_read_commit: ae7ef9212ecd0bdfc499e90f828153f3d469c443
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
