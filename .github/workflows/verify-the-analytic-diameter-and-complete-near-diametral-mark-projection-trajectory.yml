@@ -1,0 +1,62 @@
+name: Enclose the true analytic diameter and the entire pair of marked trajectories
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-the-analytic-diameter-and-complete-near-diametral-mark-projection-trajectory.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_selected_sphere_diameter_and_both_marked_trajectories_of_the_thirty_full_projected_maps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_small_entropy_on_the_true_finite_Wells_normal_graph_using_the_sharp_active_simplex_and_centered_dual_Gibbs_coordinates.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the exact initial integer sites and all actual projected controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p result staged
+          gh api repos/${{ github.repository }}/actions/artifacts/16057607650/zip > original.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16066289121/zip > maps.zip
+          cp topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_selected_sphere_diameter_and_both_marked_trajectories_of_the_thirty_full_projected_maps.py staged/study.py
+          test "$(git hash-object staged/study.py)" = "02b78f7d07322fc4fcde827fc9580f22289e315d"
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_small_entropy_on_the_true_finite_Wells_normal_graph_using_the_sharp_active_simplex_and_centered_dual_Gibbs_coordinates.py staged/stable_graph.py
+          test "$(git hash-object staged/stable_graph.py)" = "01359f0a59f277a97101ab2250a3b1eee38ee35a"
+          gh api repos/${{ github.repository }}/git/blobs/f6fe0bb6a062a9f23f815a32ad125af53a9457e4 --jq .content | base64 --decode > staged/oracle-source.cpp
+          test "$(git hash-object staged/oracle-source.cpp)" = "f6fe0bb6a062a9f23f815a32ad125af53a9457e4"
+          if ! test -f /usr/include/eigen3/Eigen/Dense; then sudo apt-get update -qq && sudo apt-get install -y libeigen3-dev; fi
+          python - <<'PY'
+          from pathlib import Path
+          src=Path('staged/oracle-source.cpp').read_text()
+          src='\n'.join(l for l in src.splitlines() if 'include <CGAL/' not in l and 'using Kernel = CGAL' not in l)
+          src=src[:src.index('if(cmd!="mesh")')]+'return 2;\n}\n'
+          Path('staged/oracle.cpp').write_text(src)
+          PY
+          g++ -O3 -std=c++17 -I/usr/include/eigen3 staged/oracle.cpp -o staged/oracle
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Prove the complete integer diameter and both actual marked paths
+        run: python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: directed-analytic-34355-diameter-and-the-complete-near-diameter-material-motion
+          path: result/*.json
+          retention-days: 14
