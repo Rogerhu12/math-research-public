@@ -1,0 +1,17 @@
+{
+  "source_script": "scripts/r940_fit_a_genuine_surface_hamiltonian_to_minimize_initial_shear_while_extending_the_exact_nondrifting_nonreal_disk_motion.py",
+  "source_git_blob": "2e699527a98f7505460b4234d708e71273455924",
+  "dependency_blobs": {
+    "scripts/r940_price_real_material_routes_across_the_complete_continuous_donor_cap_with_integer_chord_costs_and_enclosed_surface_vertices.py": "dd750a2b35eb44b6e58ec7965e04906f3fdcf550"
+  },
+  "mesh": [
+    13264939,
+    "3374395d6ae7b8fd56e0388a3dcdea72e6f0d4f9d612fc998b463a709f6cebc2"
+  ],
+  "far_centers": 108,
+  "rounds": 9,
+  "ridge": 2e-8,
+  "inner": 0.055,
+  "outer": 0.445,
+  "definition": "The stream function agrees through all third material derivatives with H_s=P on the true native circle. Fit the ambient continuation by the two components of the traceless intrinsic Hessian measured on the complete existing free cap, then retain the actual scalar field for its true area-preserving time flow."
+}
