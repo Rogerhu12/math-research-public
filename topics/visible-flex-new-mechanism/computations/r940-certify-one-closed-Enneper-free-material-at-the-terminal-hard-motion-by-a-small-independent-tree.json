@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "measure.py": "c5bb66993d069b299fc2805a6a00d706c58d0ded",
+    "independent-box.py": "b442489e76e92090377d135d04cad21ccafdfb87"
+  },
+  "archives": {
+    "bank": {
+      "id": 16048586457,
+      "sha256": "ef9c17f884e405c91c682de60ccbeb73250275928ccdf08d39d8e316eceae02e"
+    },
+    "actual": {
+      "id": 16050037549,
+      "sha256": "46f5789b7b39e9e35324416cf647b43d782740721482b4e59f24803d96b102f1"
+    }
+  }
+}
