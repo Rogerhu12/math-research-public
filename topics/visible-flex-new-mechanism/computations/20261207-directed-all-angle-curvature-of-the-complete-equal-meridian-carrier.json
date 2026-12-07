@@ -1,0 +1,10 @@
+{
+  "source": "topics/visible-flex-new-mechanism/scripts/r940_certify_the_continuous_focal_margin_of_the_full_nonconvex_parallel_racetrack_cap_with_every_intermediate_support_direction.py",
+  "source_blob": "002d9b0cbeb54a35c516d34075cd391d02f1bcaf",
+  "geometry": "topics/visible-flex-new-mechanism/computations/20261207-one-complete-reversing-nonconvex-carrier-with-equal-mirror-geodesics.json",
+  "geometry_blob": "1bc2c35c623f278fd1055934b14702d8051dc199",
+  "target_bare_radius": 0.944,
+  "target_final_radius": 0.943,
+  "target_diameter": 9.42,
+  "global_positive_convolution": 0.000002
+}
