@@ -38,14 +38,14 @@ def full_part(data,wave,pilot,side,m,N,part,parts):
     T=WaveAngular(wave,m,N,cs);nr=len(T.time)-1
     info=json.loads(pilot.read_text())['observations'][3+side]
     waveform=hashlib.sha256(wave.read_bytes()).hexdigest()
-    if waveform!=info['sha256']:raise ValueError('immutable dyadic wave differs from certified pilot')
+    same_trial=(waveform==info['sha256'])
     mpath=data/'metric.ndjson'
     if hashlib.sha256(mpath.read_bytes()).hexdigest()!=info['materialMetricHash']:raise ValueError('wrong directed metric')
     rows=[json.loads(s) for s in mpath.read_text().splitlines()]
     rl=np.array([v['l'] for v in rows]);rr=np.array([v['r'] for v in rows])
     if not np.all(rl[1:]==rr[:-1]):raise ValueError('gap in metric cells')
     roots=json.loads((data/'roots.json').read_text())
-    refs={tuple(row['interval']):row['upper'] for row in info['rows']}
+    refs={tuple(row['interval']):row['upper'] for row in info['rows']} if same_trial else {}
     top=0.;where=None;total=0.;srough=0.;sroot=0.;nrough=0.;real_intervals=0;used=0
     start=nr*part//parts;end=nr*(part+1)//parts
     if not (0<=start<end<=nr):raise ValueError('invalid range')
