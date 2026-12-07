@@ -221,3 +221,5 @@
 - [非凸脊滚动环面全时reach≥.994，初径<9.903370；同一末态材料幅>3.02887488、像幅>.62536858](results/R940-a-complete-thick-torus-has-simultaneous-visible-and-material-motion-after-a-shear-of-its-convex-meridian-cores.md)；两个周期已闭合，原注册末Gram峰10.03103，仍欠共同g。
 - [原滚动环面全周期XYZ实48步，独立33时度量峰9.74366、主曲率与法球越界](results/R940-the-first-cartesian-fit-on-the-complete-thick-torus-closes-both-periods-but-held-curvature-and-opposite-ball-constraints-fail.md)。
 - [另一个完整环面在整个连续运动中逐点精确保原面积形式；全时reach≥.994，末δmat>3.08425、δE>.12753，首配准的局部剪切仍大](results/R940-a-complete-visible-thick-torus-preserves-one-material-area-form-and-both-opposite-marks-throughout-its-motion.md)。
+- [用脊曲率原函数建立整环面等面积坐标，Hamiltonian送回两个真标；九时任SPD实际最优误仍.892706](results/R940-integrating-spine-curvature-before-area-transport-removes-the-large-transition-shear-and-fixes-both-marks-on-the-whole-torus.md)。
+- [固定经线测地度量使任意倾斜平面中的全等卵形经线环面只能刚动](results/R940-a-common-geodesic-meridian-metric-locks-a-torus-swept-by-congruent-material-ovals-in-arbitrarily-oriented-planes.md)。
