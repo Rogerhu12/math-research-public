@@ -1,81 +1,17 @@
 # 第56批前的手持代表点与薄垒记录（4f20805d）
 
-以下两段保留第55批报告正文的原始字节与工程相对路径。可从[第55批原报告](https://github.com/Rogerhu12/math-research-public/blob/102b1c1994c3c6b147aae75f6ee9679e54909732/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md)打开原数据链接。
+历史快照共 14386 B，全文 SHA-256 `aeb3a9af2ad5aaac119bdc29247c8165f45f3ccc67999d59aa81e0b452966e10`。[打开固定版本](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch56_held_and_thickness_4f20805d.md)
 
-第11.2节 7479 B，SHA256 `807b7793f897d6dd032351bb9c6ff853409644a2ad0eea4f80f6bb734729b190`。第11.4节 6347 B，SHA256 `b128052030576dc6f528d19ccd74e55844a0fd43eda307273729c452793b62ec`。
+[第 1–6 行](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch56_held_and_thickness_4f20805d.md#L1-L6) · 560 B · SHA-256 `f5f07b62a27bc26ec4d0f09940d5a9edad5e4791e9f5c8d77a24bb23d0ea67cd`
 
 ### 11.2 手持循环、相位与松手的实际结果
 
-16条L2原生圈全部收齐：每条145加载态，共2320加载、146去重释放。最后H8固定／同步保原88态，实际续57加载和10释放；139个加载谱为正、6未决，释放5正、5中性或未决。**原生覆盖完成不等于逐态源、空间及角步收敛。** 该圈返310°原峰为每指22.70904 N、总矩−.651401 N·m，原圈功+.08756544 J主要来自四对尚未双双通过源门的场，不称物理滞回。[完整原圈及功分解](results/contact_h080_fixed_sync_full_cycle_received_4f20805d.json) · [88→145实际父链](results/contact_h080_fixed_sync_88_to_145_lineage_4f20805d.json)
+[第 7–35 行](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch56_held_and_thickness_4f20805d.md#L7-L35) · 5539 B · SHA-256 `850f27659a30acd96c1adfec2c7c25895890b6512f64a2cd3eef721e0c5d7b7b`
 
-**实际加载历史上的源校正代表点。** 力为每指；总势包括壳、接触罚与指簧。表中有限空间驻点均不替代整圈峰或重复性判断。
-
-| h/mm、工况、实际角度 | 当前空间 | 每指力/N | 驱动力矩/N·m | 总势/J | 二维幅比 |
-|---|---|---:|---:|---:|---:|
-| .2，固定／自由，去90° | K20/M8 | 1.03196664 | .0276781294 | .00827589760 | 1.33961072 |
-| .2，软指／自由，去295° | K16/M8 | .31503750 | −.0019217307 | .00482004094 | .98677287 |
-| .2，软指／自由，返295° | K16/M8 | 1.17738730 | −.0366613280 | .00621947402 | 1.34348673 |
-| .4，固定／自由，去75° | K16/M8 | 4.43282382 | .1166655650 | .04576458194 | 1.32617441 |
-| .4，软指／自由，去270° | K16/M8 | 2.27035678 | 约0 | .04357804931 | .75075962 |
-| .6，固定／自由，去30° | K24/M24 | 2.28605676 | .0502819063 | .00659965512 | 1.23766735 |
-| .6，固定／自由，去80° | K24/M20 | 8.38042971 | .1301327268 | .1463801325 | 1.09518481 |
-| .8，软指／自由，去270° | K24/M12 | 9.68798043 | 约0 | .18535446717 | .08432922 |
-
-H2固定去90°的K20源余力5.02×10⁻⁶，1029维完整最低谱+.00168324。K16→20每指力、力矩、膜能、总势分别差17.28%、15.78%、30.70%、4.32%；中面、外面、内面绝对峰差.751%、5.779%、.990%。H4固定去75°的K16驻定且825维最低谱+.00218830，K12→16每指力、矩、膜能仍差13.82%、9.51%、50.63%，三面峰差2.050%至7.928%。[H2实际K20](results/contact_H020_fixed_90_K20_actual_neighbor_4f20805d.json) · [H4实际K16](results/contact_H040_fixed_free_75_K16_measured_4f20805d.json)
-
-H4软指去270°在K16原指网每指行程2.27035678 mm，完整827维最低谱+.00079651。K12→16膜能、膜峰差29.90%、65.71%；同场把指垫网改细后完整余力升至.07560951。第一次细指网校正在源校正前停于五分项联合重放，未产生新松弛场。重试分别保留壳梯度、指行程梯度、完整投影、球心及材料区权重的实际差值，原门仍适用。[K16及指网](results/contact_H040_soft_i54_K16_measured_4f20805d.json) · [首次回执](results/runs/47191054342/extension-1-contact-H040-soft-270-K16-finer-pads/output/failure.json)
-
-H6去30°的M20→24在相同K24、固定指距和自由下端下，每指力、驱动力矩、膜能分别差0.1562%、0.2045%、0.1840%，中面和内表面绝对主应变峰分别差1.1216%、0.7839%。外表面峰由0.0025027173降至0.0024516759，相差2.08190%，仍超2%。另在**同一M24场**上，固定512个周向点将经向峰搜索从24加至48，中面峰由0.0006267104升至0.0006400476，差2.08378%。M24的两源积分核对及周向峰搜索均过，源余力4.19×10⁻⁷，完整3537维允许截面最低特征值+0.0395612。后继保留该场，M28与M24将用共同96×512网核峰。这些力和应变属于去程30°，整圈峰值与重复性仍待。[30°M24逐量实收](results/contact_F15_30deg_K24_M24_measured_4f20805d.json) · [同场峰网与原谱](results/runs/47170403207/extension-1-contact-F15-outgoing30-K24-M20-to-M24/output/ritz_summary.json)
-
-H6去80°的K24/M20源余力2.67×10⁻⁶，2961维最低谱+.00073062，径、角峰网均过。M16→20每指力和矩差0.1247%、0.4633%；同96×512网的中面与内面绝对峰差10.9956%、2.7118%，外面差1.6672%。该点续M24。30°去返在原K24精度不可分辨，其他角度须各按真实历史核对。[80°逐量接收](results/contact_F15_80deg_K24_M20_measured_4f20805d.json)
-
-H8软指去270°在K24/M12的两指各退9.68798056 mm，原指网完整1811维最低谱+.00055129。M8→12每指力仅差.193%，二维幅比差3.335%，中面、外面、内面绝对峰差.572%、5.972%、9.963%。同一实际场将两指垫网从48×1536改为96×3072，完整投影余力为.01524065，超过2×10⁻⁵。幅比.08433表明此分支有显著整体塌幅，不能把总的法向位移全部计作接触区压痕。[M12实收](results/contact_H080_soft_270_K24_M12_actual_neighbor_4f20805d.json) · [同场细垫](results/runs/47191054342/extension-1-contact-H080-compliant-free-270-K24-M8-to-M12/output/moving_pad/same_field.json)
-
-**H2软指的同角两条历史。** 两个295°实场分别沿自己的K12父系进入K16，两个827维允许截面最低谱均为正。去程与返程每指力相差.86235 N；K12→16的去/返每指力分别差2.39%/14.45%，力矩差3.12%/8.02%。三层绝对峰去程差5.53%、1.22%、.27%，返程差3.27%、5.23%、19.30%。两场在细指网的完整余力分别为.04232及.03634，须继续分支、接触网及对应空间核对。这个同角差值还不能量化整圈耗散。[去程295°](results/contact_H020_soft_out295_K16_actual_neighbor_4f20805d.json) · [返程295°](results/contact_H020_soft_return295_K16_actual_neighbor_4f20805d.json)
-
-**压痕与释放。** 原H8软指K12/270°相位族基准内移8.328323 mm含全局塌幅；排除两压区，用m≤2或m≤4背景得到局部残差1.785567/.555513 mm，两种定义的512→1024采样差.6051%/1.0297%通过。这是两种分解，不是唯一压痕的误差上下界。[原场、定义与PNG哈希](results/contact_H080_outer_skin_ring_received_4f20805d.json)
-
-![原H8软指270度材料环与两种背景残差](results/runs/47149935428/extension-1-contact-F15-outgoing80-K24-M12-to-M16/output/held_h080cf_ring/outer_skin_and_local_residual.png)
-
-H2固定／自由真实返零i144的原源余力.00478059未过，现从该存场校正并分别松腰、松极，再核真实返270°矩峰候选；θ回零不自动等于材料回A。松腰保形状方向，松极重新放开六个世界姿态。两球形无摩擦指垫允许整壳绕实际球心连线的等能姿态轨道，这不消除其他负模。H8软指同步原去45°松极仍有负模，未判稳定回A。[H2实际末态与释放参数](parameters/contact_H020_fixed_return_zero_and_torque_sources_4f20805d.json) · [释放姿态](notes/HAND_RELEASED_POSE_CENTER_LINE_4f20805d.md) · [H8原同步圈](results/contact_h080_compliant_sync_full_cycle_received_4f20805d.json)
-
-保幅、靠近等距族、α=−θ分别验。原H6软指自由端5°、70°、90°的最佳α约−.01228°、−29.90382°、−90.00008°。16个工况开始只读原i0、去360°及返0°三个保存态的材料形状、片姿态与接触集。H8软指同步下端另从45°原历史核持住、先松腰和先松极三态。能否反复留手仍待实际结果与相邻级；线弹性准静态模型不评疲劳寿命。[原手持历史](notes/HAND_SOURCE_STATUS_before_batch52_4f20805d.md)
-
-![四厚度手持载荷与瓣幅，L1未收敛](figures/q151_contact_loads_L1_4f20805d.png)
-
-![四厚度壳能与表面应变，L1未收敛](figures/q151_contact_shell_L1_4f20805d.png)
+[第 36–47 行](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch56_held_and_thickness_4f20805d.md#L36-L47) · 1940 B · SHA-256 `34d8efcb06dc40da57e4d37b4357dbc8e6219887b610f58ada6c8f2f2306a717`
 
 ### 11.4 厚度缩放、方位循环与薄壳极限的判据
 
-固定同一变形场时，Koiter能严格为 $U(X;h)=h\mathcal M(X)+h^3\mathcal B(X)$；最小化后X随h改变，故实际两项不必仍为一次、三次幂。规定等距族的已接受弯曲能垒直接缩放，不重算：
+[第 48–77 行](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch56_held_and_thickness_4f20805d.md#L48-L77) · 5002 B · SHA-256 `11211e4741ae0265931edf131c8616362ca7de50532c6704065bbd83e174a854`
 
-| H150 h/mm | 0.1 | 0.2 | 0.4 | 0.6 | 0.8 |
-|---|---:|---:|---:|---:|---:|
-| 规定族弯曲垒/J | .0007812274132 | .006249819305 | .04999855444 | .1687451212 | .3999884355 |
-
-来源为run46709564962、提交330d45e32及[厚度后处理](results/thickness_scaling_reference_c813950b.json)。自然A在B形状的能为 $.04719183428(h/.6)^3$ J；其与规定族垒之比约.2796634，与h无关。它不是从A到B的路径能垒，也不证明B是自由驻点。
-
-**实际薄侧谷—鞍势垒。** 检验薄壳约束应取同一h的真实高幅井至相邻鞍点 $\Delta U_{\rm esc}$，除规定族弯垒B；端态“零幅减30°低幅井”不能替代它。90°同一64环/M5目前得到：
-
-| h/mm | 经向空间 | 真鞍减井/J | 膜能差/J | 弯能差/J | 除规定族B |
-|---|---|---:|---:|---:|---:|
-| .01459487970664 | K65 | 7.61389285836e−10 | +5.71158423e−8 | −5.63544530e−8 | .0313492913% |
-| .010 | K49 | 8.26064572124e−8 | +1.86302131e−7 | −1.03695673e−7 | 10.57393223% |
-| .010 | K65 | 7.66148137175e−8 | +1.77506118e−7 | −1.00891305e−7 | 9.806979687% |
-
-每行双源驻定和差量源门通过；.010的两级真实鞍C=7.593636111/7.623813548 mm、井C=8.840600375/8.837356351 mm。**共同绝对h=.010的势垒相邻差7.82048%，未过2%**，不能标成已收敛逃逸垒。两根各自总能、C、弯能及两面峰K轴已过，但两根膜能差4.65944%/3.19289%、井膜峰2.76062%未过。只细化这些剩余量，不重开已过的90°hc经向门。[.010两真空间及逐量门](results/free_shell_fold_a90_h010_true_K49_K65_4f20805d.json) · [原较厚薄侧](results/free_shell_fold_a90_K65_actual_two_sides_and_local_hc_4f20805d.json)
-
-在K65同支的两个实际厚度，减薄使势垒比从.03135%升至9.80698%，但这只是两个有限空间样本，尚非h→0幂律或整个区间单调证明。两级分别从自身真实.010谷/鞍继续到.005，不以另一空间父代替；另按同一.010的实际父细化剩余空间量。[K65源与运行](results/free_shell_fold_a90_K65_common_h010_pair_received_4f20805d.json) · [K49源与运行](results/free_shell_fold_a90_K49_common_h010_pair_received_4f20805d.json)
-
-驻定谷/鞍的局部包络导数为 $\Delta U'=(\Delta U_m+3\Delta U_b)/h$，且 $d(\Delta U/B)/dh=-2\Delta U_m/(hB)$。K65在.0145948797处两斜率为−7.67032816e−6 J/mm及−3.22260464 mm⁻¹；G3/G5能量斜率绝对差约4.68e−15 J/mm。在.010处为−1.25167796e−5 J/mm及−45.44288013 mm⁻¹。该局部估计仍有有限余力、空间误差；不能外推极限。前一完整推导见[分项与来源](notes/global_4f20805d/Q4_K65_FOLD_BARRIER_SLOPE_4f20805d.md)，后一逐级导数见上表的跨空间JSON。
-
-四个非零角的近满幅折点当前候选.01474–.02516 mm，均低于.6 mm及本题最薄.1 mm。故在这些已计算离散支上，.6 mm位于高幅井消失后的厚侧；独立空间与其他支仍需核。30°可保留约48%的低幅谷，不能说所有角都塌到零。严格Fα一般不是有限厚自由幅驻点，hc含义见11.3。
-
-**各厚度的完整路径与方位历史。** H150另四厚的16个非零角满幅源端、各厚零幅/30°自由幅源锚均已实收，两源驻定及物量读取过；16个满幅C反力全正，故各有容许减幅下降方向，不能据此推完整E(C)无垒。五厚度同L2的零幅减30°低幅能差为4.74148e−5、.000376685、.00295072、.00975277、.0226769 J；它们及重加权有效幂只是端态比较。完整表、两项能量、全部C反力和来源逐字保留在[本批前厚度状态](notes/THICKNESS_AND_PHASE_STATUS_before_batch51_4f20805d.md)，实际CSV见[各厚源锚](results/free_shell_actual_L2_other_thickness_anchors_4f20805d.csv)。另四厚的首两正幅节点现存36/40场，其中32场（16条完整i1→i2历史）双源及全部所列物量门通过；H010的45°/60°/90°与H020的60°四条i1用尽原65步预算，未验收，对应i2尚无。只续这四个实际预算场及其i2，另16条从各自真i1/i2继续i3，不重解已过32场。[逐态CSV](results/free_shell_H150_four_actual_L2_five_i1_to2_received_4f20805d.csv) · [来源与逐支门](results/free_shell_H150_four_actual_L2_five_i1_to2_received_4f20805d.json)
-
-只规定 $S_\alpha=0,C_\alpha\ge0$ 时，实际加载从自然A走0→180→0，回程不重置。早期K17五厚原生往返在约45°出现数值零幅平台，但尚不能给最终跳变、滞回与峰矩；H060真L2往返与接缝进度见11.6。H010旧5°能量为真同方位等距竞争场约4.907倍，已由独立相位空间核对，不能以径向加密代替相位载体。[竞争场](notes/AMPLITUDE_TWO_THICKNESS_COMPETITORS_4f20805d.md)
-
-D150相对H150尺度 $c=.8268001397202$，满足 $U_{cL,h}[cX]=c^3U_{L,h/c}[X]$、$h_c^{D150}=ch_c^{H150}$；D150/.6对应H150/.7256893的相对厚度，不能直接挪用H150/.6松弛场。D150已实收四满端、零幅/30°源锚及五角i1–3共15内点，各自两源及物量门过；α0前3点减幅升能，其他四角下降，完整五条曲线仍待源内段和空间核。各角从真实i3续i4…23共100点，无重解旧15点。[15态CSV](results/free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d.csv) · [实际来源](results/free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d.json) · [尺度推导](notes/AMPLITUDE_THICKNESS_SCALING_c813950b.md)
-
-H150另外四厚的五角首两步有32个已驻定场，D150/.6的五角首三步有15个。对各自原G5/128实际场补奇数128点组成256点，两组的完整和保留空间余力、三能、幅反力和两面峰均通过。H150的0°中面峰仍有四点超2%（.1及.2 mm各i2，.4 mm的i1、i2，差2.011%至2.763%）；D150仅0°i3由.000236126至.000241703，差2.307%。自然对称方向的近零力矩另列绝对差。后续只需这五个场补峰搜索。[H150的32场](results/free_shell_H150_fixed32_source_angular_received_4f20805d.json) · [D150的15场](results/free_shell_D150_fixed15_source_angular_received_4f20805d.json)
-
+[第 78–81 行](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch56_held_and_thickness_4f20805d.md#L78-L81) · 1345 B · SHA-256 `d4c69c8af145a557dc418619086cf8550073a2fb2c7392cb9622732c36fe4309`

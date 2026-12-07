@@ -1,45 +1,11 @@
 # 薄壳共同厚度势垒、各厚路径和尺寸比较原表（4f20805d）
 
-以下内容逐字摘自第59批REPORT.md，共8758 B，SHA256 `663e6824f3611bb9592e850bbefe3b832dbde253e1aba35a0f6311eaa7187927`。文中相对链接以[原文件](https://github.com/Rogerhu12/math-research-public/blob/08135df36946e9306a8031418daa6b1d492777b2/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md)为基准。
+历史快照共 9190 B，全文 SHA-256 `b793cf8ae9bbf4dbfd4b9a30e66e976e011dfd580cc4f266b9cdc88aff78e15d`。[打开固定版本](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch60_thin_barriers_and_paths_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch60_thin_barriers_and_paths_4f20805d.md#L1-L4) · 432 B · SHA-256 `e5a2e45888908298a2ba10ea412a2931cc4eaae434fc7f49bd1342418e46736a`
 
 ### 11.4 厚度缩放、方位循环与薄壳极限的判据
 
-固定同一变形场时，Koiter能严格为 $U(X;h)=h\mathcal M(X)+h^3\mathcal B(X)$；最小化后X随h改变，故实际两项不必仍为一次、三次幂。规定等距族的已接受弯曲能垒直接缩放，不重算：
+[第 5–33 行](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch60_thin_barriers_and_paths_4f20805d.md#L5-L33) · 4227 B · SHA-256 `8b59fe6209ee4ea3c814309988de4de27d172a68e2f0a94897cb39bb33c3c6dc`
 
-| H150 h/mm | 0.1 | 0.2 | 0.4 | 0.6 | 0.8 |
-|---|---:|---:|---:|---:|---:|
-| 规定族弯曲垒/J | .0007812274132 | .006249819305 | .04999855444 | .1687451212 | .3999884355 |
-
-来源为run46709564962、提交330d45e32及[厚度后处理](results/thickness_scaling_reference_c813950b.json)。自然A在B形状的能为 $.04719183428(h/.6)^3$ J；其与规定族垒之比约.2796634，与h无关。它不是从A到B的路径能垒，也不证明B是自由驻点。
-
-**实际薄侧谷—鞍势垒。** 检验薄壳约束应取同一h的真实高幅井至相邻鞍点 $\Delta U_{\rm esc}$，除规定族弯垒B；端态“零幅减30°低幅井”不能替代它。90°同一64环/M5目前得到：
-
-在原64环90°的同一绝对厚度.005 mm，K49/G5逃逸垒8.69900556×10⁻⁸ J，除以同一规定等距族弯垒得.890804；K65的对应值为8.30091237×10⁻⁸ J及.850038，相邻垒差4.79578%。同两级在.010 mm的垒比分别.105739及.098070。两级都表明减薄令该局部逃逸垒相对于等距弯垒变大；两厚度的垒相邻误差仍分别超过2%，尚不足以给出精确的交越厚度。 [同厚两空间的两套源谷鞍](results/fold_a90_common_h005_K49_K65_actual_pair_received_4f20805d.json)。
-
-| h/mm | 经向空间 | 真鞍减井/J | 膜能差/J | 弯能差/J | 除规定族B |
-|---|---|---:|---:|---:|---:|
-| .01459487970664 | K65 | 7.61389285836e−10 | +5.71158423e−8 | −5.63544530e−8 | .0313492913% |
-| .010 | K49 | 8.26064572124e−8 | +1.86302131e−7 | −1.03695673e−7 | 10.57393223% |
-| .010 | K65 | 7.66148137175e−8 | +1.77506118e−7 | −1.00891305e−7 | 9.806979687% |
-| .005 | K65 | 8.30091236874e−8 | +1.00183809e−7 | −1.71746853e−8 | 85.00380021% |
-
-每行双源驻定和差量源门通过；.010的两级真实鞍C=7.593636111/7.623813548 mm、井C=8.840600375/8.837356351 mm。**共同绝对h=.010的势垒相邻差7.82048%，未过2%**，不能标成已收敛逃逸垒。两根各自总能、C、弯能及两面峰K轴已过，但两根膜能差4.65944%/3.19289%、井膜峰2.76062%未过。只细化这些剩余量，不重开已过的90°hc经向门。[.010两真空间及逐量门](results/free_shell_fold_a90_h010_true_K49_K65_4f20805d.json) · [原较厚薄侧](results/free_shell_fold_a90_K65_actual_two_sides_and_local_hc_4f20805d.json)
-
-同一.010 mm的K65鞍、井在G5上由128角点复用偶数节点，补奇数节点得到256角点。两场完整一阶余力均通过，256点逃逸垒7.66148137131×10⁻⁸ J，规定族垒比9.806979686%；垒的角积分相邻差5.82×10⁻¹¹（无量纲）。鞍与井的中面应变峰仍分别差5.131%和2.163%，两表面峰通过。K49→K65在此厚度的垒差仍为7.82048%。[相同两场的源角读回](results/fold_a90_K65_common_h010_field_angular_received_4f20805d.json)
-
-在K65同支的三个实际厚度，局部高幅谷至邻鞍的垒比随减薄由0.03135%升至9.80698%及85.00380%。由.010降至.005 mm，真实分子仅增加8.35%，规定族分母按h³减为八分之一。最薄点G3/G5对鞍谷差的相对差4.93×10⁻¹⁰；本点还缺同厚相邻位移空间的2%核对。它给出这条局部分支的有限厚度趋势，跨方位逃逸及h→0极限仍待。[.005 mm谷、鞍、两环读数与来源](results/fold_a90_K65_actual_common_h005_received_4f20805d.json)
-
-驻定谷/鞍的局部包络导数为 $\Delta U'=(\Delta U_m+3\Delta U_b)/h$，且 $d(\Delta U/B)/dh=-2\Delta U_m/(hB)$。K65在.0145948797处两斜率为−7.67032816e−6 J/mm及−3.22260464 mm⁻¹；G3/G5能量斜率绝对差约4.68e−15 J/mm。在.010处为−1.25167796e−5 J/mm及−45.44288013 mm⁻¹，在.005处为+9.73195062e−6 J/mm及−410.3647457 mm⁻¹。该局部估计仍有有限余力、空间误差；不能外推极限。前一完整推导见[分项与来源](notes/global_4f20805d/Q4_K65_FOLD_BARRIER_SLOPE_4f20805d.md)，后一逐级导数见上表的跨空间JSON。
-
-四个非零角的近满幅折点当前候选.01474–.02516 mm，均低于.6 mm及本题最薄.1 mm。故在这些已计算离散支上，.6 mm位于高幅井消失后的厚侧；独立空间与其他支仍需核。30°可保留约48%的低幅谷，不能说所有角都塌到零。严格Fα一般不是有限厚自由幅驻点，hc含义见11.3。
-
-**各厚度的完整路径与方位历史。** H150另四厚的16个非零角满幅源端、各厚零幅/30°自由幅源锚均已实收，两源驻定及物量读取过；16个满幅C反力全正，故各有容许减幅下降方向，不能据此推完整E(C)无垒。五厚度同L2的零幅减30°低幅能差为4.74148e−5、.000376685、.00295072、.00975277、.0226769 J；它们及重加权有效幂只是端态比较。完整表、两项能量、全部C反力和来源逐字保留在[本批前厚度状态](notes/THICKNESS_AND_PHASE_STATUS_before_batch51_4f20805d.md)，实际CSV见[各厚源锚](results/free_shell_actual_L2_other_thickness_anchors_4f20805d.csv)。另四厚的五角首两正幅节点（20条实际i1→i2）现40/40通过原48环L2的两源驻点及各能量、力和两面峰读回。原32个已完成场保持原件，补出的8个场属于H150/.1的45°、60°、90°和H150/.2的60°；这四条从各自真实i1和i2接至i12。尚未通过相邻位移空间，也未据两点判断整段垒高。[逐支及原场SHA](results/free_shell_H150_actual_four_all_i1_to2_corrected_received_4f20805d.json)
-
-只规定 $S_\alpha=0,C_\alpha\ge0$ 时，实际加载从自然A走0→180→0，回程不重置。早期K17五厚原生往返在约45°出现数值零幅平台，但尚不能给最终跳变、滞回与峰矩；H060真L2往返与接缝进度见11.6。H010旧5°能量为真同方位等距竞争场约4.907倍，已由独立相位空间核对，不能以径向加密代替相位载体。[竞争场](notes/AMPLITUDE_TWO_THICKNESS_COMPETITORS_4f20805d.md)
-
-D150相对H150尺度 $c=.8268001397202$，满足 $U_{cL,h}[cX]=c^3U_{L,h/c}[X]$、$h_c^{D150}=ch_c^{H150}$；D150/.6对应H150/.7256893的相对厚度，不能直接挪用H150/.6松弛场。D150已实收四满端、零幅/30°源锚及五角i1–3共15内点，各自两源及物量门过；α0前3点减幅升能，其他四角下降，完整五条曲线仍待源内段和空间核。0°、30°、45°各从真i3续至i23，共60个新场均通过G3/G5驻点及能、力和逐面峰。三支G5幅反力范围依次为−10.133至−2.409、−4.813至+4.735、+.452至+10.107 N；另外两支60°和90°的i4–23共40个场也已实际通过双源驻点及所列能、力、应变，G5反力分别为+5.6625至+14.5424 N和+10.8205至+18.3795 N。至此5个满端（含解析A）与五角各23个非零内点共120个控制均有数据。五条历史分别到达D150自身公共零幅场的材料接缝、路径的相邻位移空间仍待核。[另两支40点及来源](results/free_shell_D150_actual_a60_a90_i4_to23_received_4f20805d.json)。[三支60场来源](results/free_shell_D150_actual_three_i4_to23_received_4f20805d.json) [15态CSV](results/free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d.csv) · [实际来源](results/free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d.json) · [尺度推导](notes/AMPLITUDE_THICKNESS_SCALING_c813950b.md)
-
-H150另外四厚的五角首两步先返回32个已驻定场，D150/.6的五角首三步有15个。对各自原G5/128实际场补奇数128点组成256点，两组的完整和保留空间余力、三能、幅反力和两面峰均通过。H150的0°中面峰仍有四点超2%（.1及.2 mm各i2，.4 mm的i1、i2，差2.011%至2.763%）；D150仅0°i3由.000236126至.000241703，差2.307%。自然对称方向的近零力矩另列绝对差。五场原512角峰读因文件路径与字符串拼接出错，实际积分0块；修复后只补五个场的奇角峰。[H150的32场](results/free_shell_H150_fixed32_source_angular_received_4f20805d.json) · [D150的15场](results/free_shell_D150_fixed15_source_angular_received_4f20805d.json)
-
-H150/.1的0°和30°各有i3至i12十个连续定幅驻点，20/20通过G3/G5余力及所列能、力、应变；G5反力分别为−.024868至−.009085 N和+.001058至+.021400 N。两支各从实际i11、i12接续i13–23。另把D150已收60态与H150新补8态放在各自原格上复用偶角，补读奇角后再验完整一阶余力；早先32个H态已有此项读回。[20点与来源](results/free_shell_H150_h010_actual_a0_a30_i3_to12_received_4f20805d.json)
-
+[第 34–45 行](https://github.com/Rogerhu12/math-research-public/blob/35554a1163643bd941d4f821e3a63ddcd92ca168/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch60_thin_barriers_and_paths_4f20805d.md#L34-L45) · 4531 B · SHA-256 `6530ece3c8e15014dacbc78c56808d891686ab1f7910377bd40de4bd69942a41`
