@@ -1,0 +1,33 @@
+name: Whole sphere with positive and negative isometric material patches
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-a-whole-sphere-of-positive-and-negative-isometric-material-patches.json'
+permissions:
+  contents: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ['top','end','square','star','integral','marks','0','0.5','1']
+    steps:
+      - name: Restore the fixed scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/93a7fc1aa05c4f58f30d01d183ab6d07aadba32c --jq .content | base64 -d > whole.py
+          test "$(git hash-object whole.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
+      - name: Install numerical dependencies
+        run: python -m pip install numpy scipy python-flint
+      - name: Compute the complete signed core and outward surface
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python whole.py '${{ matrix.mode }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-complete-sphere-${{ matrix.mode }}
+          path: whole/
