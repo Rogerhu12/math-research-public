@@ -32,5 +32,6 @@
       ]
     ]
   ],
-  "meaning": "All canonical translations of the final labels on both independently computed endpoint metric and spatial graphs; route upper values are numerical path integrals."
+  "meaning": "All canonical translations of the final labels on both independently computed endpoint metric and spatial graphs; route upper values are numerical path integrals.",
+  "registration": "Use the established free spatial centerline workflow for the path-only job; initial run 41e33021 registered no GitHub workflow in 20 minutes."
 }
