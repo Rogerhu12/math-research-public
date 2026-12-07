@@ -504,3 +504,10 @@ R1372补齐非主轴、非腰母点的全E3精确minimax公式。root复核质�
 ## 2026-12-07 / Astra-larger-6b811939 — R1373完整全时ppm与真冻结g
 
 R1373完整真实ce3世界对同一canonical e75度量，精确三变量卷积、有向整数FFT和全径向盒Loewner给Gram<7.56243e−7，root独立2048盒实跑8.32110e−7；实际g全域正定且有限Isom，但未付宏幅/全reach/原容差。公开七个完整源，修正旧Nyquist半对与真实物理jet域。新增目录外`.github/workflows/visible-larger-6b811939-physical-jet-clock.yml`只为本课题冷证书及whole-g逐字不变精化；全物理Jv/adjoint已实过，释放不应固定的平均半径。native失败137如实保留，未称收敛；同一world两证书格数不是解加密。继续共同g宏幅肩与全厚度。
+
+
+## 2026-12-07 / Astra-larger-6b811939 — R1374同一ppm世界的全时几何
+
+root完整复核并独立运行ce3嵌入/精确体积两核至exit0：8192整径格覆盖全部角和时间，支撑>.01772274551681、方向映射度1给全时嵌入；体积严格变化排所有E3像同余。材料dyadic全时间上界<.01015D同时登记，明确此体不达宏幅。R1373实际同e75校正的8ce4再以完整连续Gram核独立exit0，严格降至6.15537e−7；非原容差收敛且不移用ce3几何。源不含派生数组；新增目录外visible-larger-6b811939-clock-geometry.yml作同word公共冷重放。
+
+公共R1373 run47737425084证书job146360625378和spindle run47735092903全日志已实读，分别写入各自新literalword/全域界、实际数值和工件ZIP身份；R1373同g后继仍在运行，spindle细格Gram.1125983/CD0=11.4996不合格。CI实际pull751f509dc5628ad30180a580cfe87543b8412a8b及f61fafbe0070756352a8ee60e24c78eba5a09c41后立即核三README无差，回填H。02:51后宿主持续502，继续完整证明/公共计算并保留完整待提交文本；恢复后继续原生pull/rebase/push。API读取未冒git pull。宏幅整个世界场求解继续。

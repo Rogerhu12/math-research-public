@@ -5,7 +5,7 @@ $$
 \left\|g^{-1/2}(F_\tau^*e-g)g^{-1/2}\right\|_{\rm op}
 < 756243\,10^{-12}.
 $$
-In particular this single world and single metric meet completion condition 4. The bound also proves that every $F_\tau$ is an immersion. Global embedding, reach, macroscopic material motion, positive unmarked image displacement for an exact common-metric path, and refinement at this fixed $g$ remain open. The two box sizes below validate the same finite field and the same metric. They do not constitute a sequence of refined isometric solutions.
+In particular this single world and single metric meet completion condition 4. The bound also proves that every $F_\tau$ is an immersion. For this same finite world, [R1374](R1374-an-embedded-ppm-clock-with-positive-image-change.md) now proves all-time embedding, positive unmarked image displacement, and the strict all-time material upper bound $\delta_{\rm mat}/D<0.01015$. Global reach and convergence at this fixed $g$ remain open, and this particular finite world cannot meet the macroscopic threshold. The two box sizes below validate the same finite field and the same metric. They do not constitute a sequence of refined isometric solutions.
 
 **Status: proved for the displayed finite world and frozen metric.** The native root independently read the entire exact coefficient and continuous-cell kernels, reran the 2048-cell certificate with the same strict result, and independently reran global positivity and the uncertain intrinsic-rank box.
 
@@ -73,3 +73,22 @@ The complete new physical projector is [larger_clock_symmetric_jet.py](../comput
 
 
 The first actual frozen-g native solve then completed six residual evaluations and five accepted steps before the host killed the subsequent independent fine-grid assessment (actual exit137). It saved the completed coarse iterate: cost $2.5023998857311635\times10^{-10}$, optimality $6.132528410231199\times10^{-5}$, status0 at the evaluation budget, sampled relative Gram $3.2806883852886394\times10^{-7}$ and sampled $CD_0=9.86414711879939$. Both complete metric arrays were independently compared to the initial frozen checkpoint and are identical. This is an actual decrease against the same entire metric, but it is not yet a converged solution, a bandwidth refinement or a completed independent fine-grid certificate.
+
+
+## Strict same-metric improvement and completed public cold certificate
+
+The saved native frozen-metric iterate has SHA-256 `8ce4ba37edb1f89e939e3f5be72c3163cc816ab41bbd95d0f368a1d100ab07ac`. The root then independently ran the full exact Laurent/continuous-cell certificate to actual exit0 against the original canonical `e75eb1f3bd64e5da6207806c0e06d36238f225ffb1054deaeeadd0d231a43673` metric. All 2048 radial cells and all angle-time phases satisfy
+$$
+\left\|g^{-1/2}(F_\tau^*e-g)g^{-1/2}\right\|_{\rm op}
+<615537\,10^{-12}.
+$$
+The smallest final determinant margin is
+$$
+\frac{665370244553752872875582623052011575266864297205888443137564034614}
+{26959946667150639794667015087019630673637144422540572481103610249216000000000000},
+$$
+at cell 711. The unchanged full metric arrays were compared literally before this certificate. Thus a real nonlinear correction improves the continuous bound from $8.32110\times10^{-7}$ to $6.15537\times10^{-7}$ at the same $g$. It does not yet establish continued bandwidth refinement to the original solver tolerance. R1374's embedding and volume computations concern the original ce3 word; they are not asserted for this new word without a new check.
+
+The public cold certificate in [run 47737425084](https://github.com/Rogerhu12/math-research-public/actions/runs/47737425084), job `146360625378`, completed successfully and its full numerical log was read. Its actual pull/read commit is `751f509dc5628ad30180a580cfe87543b8412a8b`; all three README differences were empty. The fresh public world SHA-256 is `f61892e28869c6a474cfda9fe26868485d3143c7cd6b5f3e36206e1f3fa302bc` and its own fresh canonical metric is `9ece4b3a46aab2af4c5550c34d7d217fbb74041518a7ef7fc7c358fee3323129`. They are different literal words from the native pair. On this public pair the same complete kernel gave $\lambda_{\min}\ge.061460359610790$, true ranks $12,9,12$, uncertain intrinsic Jacobian in $(.43102612048354616,1.0061206009971748)$ and full relative Gram $<8.32110\times10^{-7}$. The canonical rounding bounds were $2.2308\times10^{-16}$ in operator norm and at most $3.524937901\times10^{-11}$ through derivative order four.
+
+The public frozen checkpoint SHA-256 is `787a8888c69e9a033ebdb06023297efdc45c0d3d692efc59252c95b625783598` and its complete metric-content digest is `3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474`. Artifact `16024037838` has 82071 bytes and ZIP SHA-256 `71215c6b6030311dd3d817f2d40bd4a2fd42dd2aa7c1fc4da9b2f9a413bef686`. Its dependent job `146360873526` is doing the actual whole-metric refinement; no unreturned result is included here.

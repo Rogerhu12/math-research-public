@@ -1,0 +1,58 @@
+name: Larger clock all-time embedding and positive image change
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-clock-geometry.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/clock_embedding_certificate.py'
+      - 'topics/visible-flex-larger-amplitude/computations/clock_exact_volume.py'
+      - 'topics/visible-flex-larger-amplitude/computations/clock_material_displacement_bound.py'
+permissions:
+  contents: read
+jobs:
+  all-time-geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p topics/visible-flex-larger-amplitude/runtime
+          git fetch --filter=blob:none --depth=1 origin 44eb4425dbb36a044ab2be3705ec1aa383e38c40
+          git pull --rebase origin main
+          git rev-parse HEAD | tee topics/visible-flex-larger-amplitude/runtime/read-commit.log
+          git diff 44eb4425dbb36a044ab2be3705ec1aa383e38c40 HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee topics/visible-flex-larger-amplitude/runtime/rules.diff
+          test ! -s topics/visible-flex-larger-amplitude/runtime/rules.diff
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Cold one-word metric and complete geometry
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          python computations/generate_larger_clock_state.py computations/contact_cubic_torus_seed.py --kind symmetric --out runtime/physical-jet-initial.npz | tee runtime/cold.log
+          python computations/clock_physical_metric_error.py runtime/physical-jet-initial.npz runtime/canonical.npz --write-canonical --certify-positive | tee runtime/canonical.log
+          python computations/clock_full_gram_bound.py runtime/physical-jet-initial.npz runtime/canonical.npz --radial 2048 --epsilon .000001 | tee runtime/gram.log
+          python computations/clock_embedding_certificate.py runtime/physical-jet-initial.npz --radial 8192 | tee runtime/embedding.log
+          python computations/clock_exact_volume.py runtime/physical-jet-initial.npz | tee runtime/volume.log
+          python computations/clock_material_displacement_bound.py runtime/physical-jet-initial.npz | tee runtime/material-upper.log
+          sha256sum computations/clock_embedding_certificate.py computations/clock_exact_volume.py computations/clock_material_displacement_bound.py runtime/*.npz runtime/*.log > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-clock-all-time-geometry
+          path: topics/visible-flex-larger-amplitude/runtime/
+          retention-days: 30
+          if-no-files-found: error

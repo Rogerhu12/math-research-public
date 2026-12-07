@@ -50,3 +50,23 @@ python computations/generate_spindle_clock_movie.py --rows spindle-clock-run/row
 
 The corrected audit of the original cold rows produced receipt SHA-256 `db78d59d56f8a70e8436bcbcf06bf22de8e8346f7e8f34b4018f4772b7bdba63` and mesh SHA-256 `85dba802d7625ecf007607a99a526b87f869dea16c602366d55df6520de0587d`. Cold replay on another numerical stack may produce different fitted coefficient words. Preserve the cold row identity together with the audit of that word.
 
+
+
+## Completed public cold replay
+
+[Run 47735092903](https://github.com/Rogerhu12/math-research-public/actions/runs/47735092903), job `146353162860`, completed the entire cold chain and both movie assessments successfully. The root read its full numerical log. Its source and actual pull/read commit were `f61fafbe0070756352a8ee60e24c78eba5a09c41`; all three README differences were empty. This regenerated the nine axis starts, angular unit-field stages and three successive Cartesian phase fits from the independent parameters.
+
+The final public cold axis data had $W=1.3937957192020487$, $x_c=-.9231212812963215$, sampled axis diameter $3.1990884016128223$ and axis curvature $2.8669999999919344$. The three complete angular stages had Gram diagnostics $.1442528341,.1124096520,.1259606260$. The Cartesian phase fits used 111, 215 and 169 coefficients. These are actual returned diagnostics, not assumed input values.
+
+| Public assessment | 60×80×17 | 80×120×33 |
+|---|---:|---:|
+| Complete sampled relative Gram | .11110296658353357 | .11259825625573247 |
+| Initial diameter proxy $D_0$ | 3.2636862883996054 | 3.263672804756381 |
+| Largest phase diameter proxy | 3.2733540689045557 | 3.2732514522155425 |
+| Largest curvature times initial $D_0$ | 11.423120397888178 | 11.499599493515849 |
+| Largest phase-normalized curvature product | 11.456832410495574 | 11.529219238993225 |
+| Support diagnostic | .38968943704740705 | .38968943704740705 |
+| Material marker diagnostic | .7163507786614983 | .7165285569337241 |
+| Mesh vertices / faces | 10162 / 20320 | 19082 / 38160 |
+
+The finer diagnostic reconstructs its reference metric, so this pair is not refinement against a frozen whole metric. Both the true physical metric and the curvature-thickness budget still fail. Artifact `16022998779` contains 613112 bytes; ZIP SHA-256 is `818a48fcf9b38a356e35e147db179272828dfdf3bdc49a9fce149d8f69284aa4`. The public rerun has its own actual fitted word; the earlier native row identity and its audit remain separately recorded above.

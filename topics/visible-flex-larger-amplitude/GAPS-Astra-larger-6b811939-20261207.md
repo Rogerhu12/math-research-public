@@ -54,3 +54,12 @@ Hu 的旋片在真实开平圆领上与平面标准参数化相合，领外存�
 ## R1370与有限时钟全肩
 
 [R1370](results/R1370-a-finite-intrinsic-clock-step-on-a-thick-closed-sphere.md)给实际共同g厚闭球的真有限材料步及中途像变，完整Isom(g)有限，任意4|N。重复并不放大原小幅弦差；仍欠20%。新整体未知为共动Z(s,θ,u)，全部Gram仅允许m+Nk=0；保两整个R1243真盘、周期非恒a(u)、固定同一材料镜腰与全部空间二喷射。必须真的解出整肩和全相位法管，不能只作C4端点等距。详细硬数据及时间频率范围见[继续记录](notes/2026-12-07-finite-clock-and-protected-double-spindle.md)。
+
+
+## R1372–R1374 后：同对象证据及分开的缺口
+
+[R1372](results/R1372-certified-eight-label-budget-for-mirrored-strong-caps.md) 对两真实强帽的同一平镜八轨给全E3材料下界>.79730462346330（c≥.806），若实际闭延拓D≤3.555即可>.2242D；仍须造共同g的完整肩、按真实镜面对法弦支付厚度。任意母点的八轨公式已给出，不再把宏标限定在腰。
+
+[R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md) 与 [R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md) 对同一个ce3闭解析环面世界、同一个canonical e75度量付清全域Gram<7.56243e−7、g正定且Isom有限、全时间嵌入及严格正像差。其全时间材料上界却为.01015D，不能靠选相位达到20%；全reach尚未证明。一个真实保持整个e75不变的后继8ce4已有全域Gram<6.15537e−7；尚未完成到原容差的持续加密，且原ce3的几何证明不自动转给8ce4。
+
+另一S4完整双spindle比较族已有同体D<2.728951、reach≥.275、材料比>.227及体积变化的有向核和独立全局复核，完整冷源正登记；它对已选同g的实际Gram约.5147，不能和上述小环面的ppm相加。宏幅主线仍要实际改变完整世界场来解同g；小环面的固定g精化继续解决它自身的数值缺口。
