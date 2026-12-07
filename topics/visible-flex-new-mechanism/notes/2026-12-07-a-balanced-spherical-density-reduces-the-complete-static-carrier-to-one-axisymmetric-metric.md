@@ -120,3 +120,44 @@ SHA-256
 It contains the original physical mesh, all raw and corrected spherical
 coordinates, the entire harmonic history, the balanced chart and the actual
 barycenter history. The complete physical carrier itself remains unchanged.
+
+
+## The unstarted axis fit is now actually completed
+
+Run **47821303691**, job **146636215361**, trigger
+**d62c967d7f4796dd3816ad42f9ae5859c8296e47**, restored every saved physical and
+balanced spherical vertex unchanged. Its source blob is
+**1f5970e4f80b2fe3c0ea16027704efc1a2d2024a**, configuration blob
+**65788158da47fd2543f0e1e67d57ae9e1bb94448**. The containing-face search needed
+at most 3072 candidates; no nearest-face substitute was used. The run made
+zero FLASH calls, zero harmonic updates and zero barycenter updates.
+
+Nineteen finite axis starts were evaluated on 24 Gaussian latitudes and 64
+longitudes. Three actual BFGS fits were independently evaluated on 72 Gaussian
+latitudes and 193 longitudes:
+
+| Fit | Actual iterations | Solver status | Held log-density RMS | Held maximum absolute deviation |
+|---|---:|---|---:|---:|
+| 1 | 1 | precision loss | .094190395 | .396759053 |
+| 2 | 11 | precision loss | .094252985 | .395812983 |
+| 3 | 9 | success | **.094171364** | **.396524231** |
+
+The last fitted axis in the saved balanced coordinates was
+(.5710102341,.4575675119,−.6816005316); its largest measured within-latitude
+log-density range was .737407735. The vertex log-density range was
+[1.8064127582,3.3519277506]. These fits do not certify a global axis optimum.
+The previously measured conformal errors also remain, so the residual cannot
+be read as an exact metric lower bound.
+
+The physical shape never changed. This completes its first spherical
+representation and rotational-density diagnostic, and the same fixed
+carrier diagnostic is not continued merely by increasing its budget.
+The next task changes the actual soft physical shape, jointly with sphere
+coordinates and a radial metric whose genuine flat collar is preserved.
+
+The fit itself took **3.337454302 seconds**; the native receipt including imports
+records **3.906036062 seconds**. Artifact **16059907816** is **6,361,687 bytes**,
+SHA-256
+**ad6f40513a57d167fcdaf68454c806e7157759a4d34555a397419cc5a38fe908**.
+It retains the actual fit starts, all three held residual arrays, the balanced
+sphere, vertex densities, fitted axis and unchanged physical mesh.
