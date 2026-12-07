@@ -14,6 +14,8 @@ Astra-larger-6b811939-20261207。题目仍开。原输入、已排除的特例�
 
 ## 2026-12-08 新实际推进
 
+[R1396](results/R1396-threefold-polar-disk-with-a-strong-negative-rim.md)付原C3真北(.38负C,.05,2.96)的完整精确有号嵌入盘、全角曲率和连续支持/球界，π/3材料三标>.8133106406。倒置内法因三颗内切球不容；同体D3闭延拓短轴必须负转>.48，单负袖接一只全正南盘已排。osc改完整多signed南域，spatial另用真XYZ三Gram硬接全jet；新的弱北参数各自是新g。双轴七返回、径向K过零或完整Codazzi矩均不付全角Gauss/单姿/整闭法管/正像差，原亏矩g不盲升J。
+
 [R1395](results/R1395-explicit-flat-polar-cores-and-regular-angular-modes.md)现给两个全显式真平端g、每个固定角频的完整强平Jacobi线、对数型exp(Cj)传输与单指定线精确横截调节；全参考C<2.45已有独立纯有理核。仅是线性参考输入；不能把各j线、有号南帽与北宏标的证书合并，完整同g非圆南world的全Gauss/全迹/单姿及同体几何仍须一起解。
 
 [R1394](results/R1394-signed-smyth-caps-at-prescribed-negative-rims.md)已付任偶k≥4、指定负口三数据的完整脐极有号浸入盘及独立冷源；纯k负圈spin绕−k，不能保持严格负K连续接正n的绕0北口。它给完整径向输入，不给嵌入/全闭。osc改同g旋转起点，再用宽浅有号g；完整Codazzi与全口矩已积分消元，真正Gauss/物面不能由这些线性零行代付。直接平握大南盘新字虽实际标比.20450，南物面G.2811、C11.69、单姿差.24098，仍未接。spatial用两整正帽和浅南新径向g；原折支已实际绕过折点，幅约.106D且CD超18，不原样延长。

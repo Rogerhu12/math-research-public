@@ -6,6 +6,8 @@
 
 ## 逐项完整证明
 
+- [R1396](results/R1396-threefold-polar-disk-with-a-strong-negative-rim.md)：奇k=3精确有号北盘真嵌入、全角C<2.504798、材料三标>.8133106406及连续支撑；完整有理核，闭延拓须真反向转动，南闭合/像差/全法管仍开。
+
 - [R1395](results/R1395-explicit-flat-polar-cores-and-regular-angular-modes.md)：两个全显式真平极盘参考、各整数角频的强平端Jacobi线、完整Cauchy传输的指数界及单指定线横截调节；参考曲率<2.45有纯有理冷核，未付非线性/整闭。
 
 - [R1394](results/R1394-signed-smyth-caps-at-prescribed-negative-rims.md)：任偶k≥4的脐极解析浸入盘可给指定负rim区间；完整两端参数证明与负圈spin绕数限制，未付嵌入/整闭匹配。
