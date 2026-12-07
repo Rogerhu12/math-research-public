@@ -22,3 +22,7 @@ R1379公共47766210073两完整核成功，实读科学stdout/上传回执，CI 
 ## 2026-12-07 16:00（Asia/Taipei）/ Astra-larger-6b811939 — 两严格核公共完成与真开带网格
 
 公共47774036825/job146476924686完整成功，CI actual read2053e197三规空；Node22两lambda实际Gram和artifact16038963885/ZIP76c6bf90全身份入R1380/81。根另下载验ZIP及三个mesh完整哈希/相同49152脸索引、24960点、Euler0/768边界边，仍如实是开带；末另存scratch回执ENOSPC不影响已印出的逐项验证。恢复blob:none实际pull/read d6d5d9d4三规空，精确topic字节199827935；继续真Robin全函数闭帽与原始n均值。
+
+## 2026-12-07 16:18（Asia/Taipei）/ Astra-larger-6b811939 — 八冷源公共完成与真实静态帽端
+
+八完整源/独立字面/统一解析metric已公开，公共47778334206/job146490920123全成功，actual readbace5213三规空；真帽三档同材料网格及G到2.11e−10，整肩J16 G.0001568/CD10.445/材料.15674及原均差、二jet坏缝全部如实回填，artifact16040868361/ZIPe9e2f9aa。global复用R1314面积与R1324/30完整rolled三标端，把非平凡闭λ支与单静态闭解两条责任区分；完整GAPS更新，不另编号旧定理。恢复actual pull/read e8882aa8三规空，普通CLI续推。

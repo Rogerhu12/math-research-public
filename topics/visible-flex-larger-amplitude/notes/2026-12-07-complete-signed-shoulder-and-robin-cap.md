@@ -164,3 +164,31 @@ $$
 A static cap root does not give a nontrivial fixed-g movie. The current work therefore continues with the complete complementary function, the genuine mean equation, and actual fixed-metric parameter dependence. Any closed successor must separately retain the material lower bound, positive image change, full-body diameter and all cap/shoulder normal pairs.
 
 The public workflow visible-larger-6b811939-cap-and-signed.yml runs the complete new curvature-mass cold chain, the exact-metric consistency checks, and the spherical cap and retains numerical returns and meshes as runtime artifacts. Its outcomes are recorded only after the complete job logs actually return.
+
+## Actual completed public replay
+
+Run [47778334206](https://github.com/Rogerhu12/math-research-public/actions/runs/47778334206), job 146490920123, completed successfully on 2026-12-07 at 08:13:36 UTC. Its actual pull read bace52133a09ad03159c5d996a24464d4b731fba and found empty differences in all three README files. Node 22.23.5 verified all eight complete source hashes above and the existing Lobatto dependency before starting from the independent literals.
+
+The spherical-cap Gram samples were 9.180072481518309e-6, 1.9412706220300897e-8 and 2.1132448889130107e-10. The public check compared every UV and face row across the three 2049-vertex, 4032-face meshes. Its separate output identities are:
+
+| Public mesh | Bytes | SHA-256 |
+|---|---:|---|
+| cap-j4.obj | 323136 | 690f565f8128ab996aafc091c0fda235d70eacbc798cba6d7b915ab9a0a66095 |
+| cap-j6.obj | 323136 | f8b0f59d7f50faba8fef634069ed2201fbd3333e2e93a38791e35c4e61bf2621 |
+| cap-j7.obj | 323136 | c19f5939fa273717fa8abe19c212b3cd0868db92f27d8081d869d14a88e47ab4 |
+
+The independent metric check returned r/p/K differences 4.440892098500626e-16, 8.881784197001252e-16 and 3.0142555118573e-14 between the two quadrature cell sizes; K+r_ss/r was at most 4.440892098500626e-16 and the spherical closed-form curvature discrepancy was 1.3322676295501878e-15.
+
+The complete new mass chain used precisely the same entire word, including radial_solver=gauss16, at all three resolutions:
+
+| J / cap radial order | Actual Cartesian Gram sample | Sampled C D | Material witness / D | Original physical hoop-mean residual |
+|---|---:|---:|---:|---:|
+| 9 / 8 | .00039584378048873603 | 9.647068709523744 | .15501958869107213 | -1.3232343178499558e-6 |
+| 12 / 9 | .0002516210827846605 | 9.930055650404451 | .15578204101125406 | -8.695043231350433e-7 |
+| 16 / 10 | .00015679769118593447 | 10.445156464354055 | .1567414645578376 | -1.3017208708181939e-6 |
+
+All retained homotopies reached fraction one. The final retained collocation residuals were 1.1336114338900135e-11, 2.98589450598043e-9 and 4.547031279921505e-9. The J16 physical seam discrepancies in position, first derivative and second derivative were .000011589855247182365, .00026845970303220144 and .009193116151609258. Its diameter sample was 2.59154495341246 and curvature sample 4.030474736932586. The J9 raw unpatched Gram diagnostic, including the corrected radial E term, was .000303816921480448.
+
+Thus the actual spatial Gram improved across this sequence, but the original mean did not converge monotonically, the final thickness budget failed, the material ratio stayed below .2, and the second derivative seam remained substantial. None of these numbers is promoted to a whole-domain or full-time certificate.
+
+The complete scientific returns and upload receipt were read. Artifact 16040868361 contains 15 runtime files, 360862 bytes, ZIP SHA-256 e9e2f9aa3fecaa5a666f206f6a7fcffe59111de725b7e1ebbb035d80ef4282eb. All generated states and meshes remain outside Git. These are completed cold computations with their actual limitations, not a completed research topic.

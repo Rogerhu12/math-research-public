@@ -6,6 +6,8 @@
 
 ## 当前实际接续
 
+[八完整肩帽冷源及公共实返](notes/2026-12-07-complete-signed-shoulder-and-robin-cap.md)：真Robin盘同mixed字面三档G到2.11e−10，但强腰完整n返回未付；Gauss+C+角原函数整肩J16实际G.0001568/CD10.445/material.15674D仍失败。另一具体闭端是R1324/30的完整rolled平帽：λ恒0强腰只需一个静态径向闭解，原三标已给固定g像变机制；新接缝及全闭体D/reach仍必须解，见GAPS。
+
 [R1381](results/R1381-an-exact-embedded-moving-shoulder-of-full-width-on-the-strong-waist.md)已正式给出同一强腰开带的完整解析族与全域reach，整个混合参数0≤λ≤1都成立。当前把R1246正球帽的完整mixed曲率响应接到真实外肩；径向GC自动付m均值后，还须解一个完整n返回函数及正K转坡。自由腰角函数可参与设计，但静态返回解不自动给固定g的正像变分支。闭体D≤10/3.82及帽/肩跨对仍须重新核，详本会话GAPS。
 
 [R1380](results/R1380-a-full-circle-curvature-bound-and-a-short-axis-obstruction-on-a-repaired-strong-waist.md)在新的c=2.55、回归[.039,.075]输入上已付真R1304强腰的全圈核心界与实际短轴依赖锥；v=.045强迫C>7.72，不能把通过平均必要界当可接旧肩。现转显式圆子午负K硬核和完整正帽返回，须真闭同g全函数相合。
