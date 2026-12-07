@@ -5,7 +5,7 @@ $$
  s=h_\tau+c h_\theta-A\pi,\qquad r=\pi_\tau+\partial_\theta(c\pi-dh_\theta)+Vh,
  \qquad V=(2k+3JF/W)W^{-3/2}.
 $$
-The operator has $C<0$, $W>0$, including its two turning sections. In the actual R556 neighborhood put $v_0=v_b+q_3+xd_1 A_3$ with the **same** radius, slope and curvature as $v=v_0+z$. Thus $z$ has only the four real even material modes through frequency nine.
+The operator has $C<0$, $W>0$, including its two turning sections. In the actual R556 neighborhood put $v_0=v_b-q_3+xd_1 A_3$ with the **same** radius, slope and curvature as $v=v_0+z$. Here $z$ denotes the correction about the corrected $-q_3$ center in commit 29272de3c3e44dc2ba974f9219a7b872728dd763. It has only the four real even material modes through frequency nine. The frozen augmentation retains its original profile.
 
 For the integration variable $\xi$ set $C_\xi=(v_{\theta\theta}+u\xi)/J-1$, $W_\xi=2v-(a^2+\xi^2)/J$ and $g_\xi=3C_\xi W_\xi^{-5/2}$. Define
 $$
