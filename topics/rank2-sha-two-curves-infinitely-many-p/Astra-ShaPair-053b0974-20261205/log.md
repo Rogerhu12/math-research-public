@@ -830,3 +830,9 @@ issue第十/十一/十二正文已保留，secondary写限流退避；原任意p
 R57第十四：任意原anticyclotomic角的ordinary通常Fitting比较与两研究类型首位蕴含；完整证明见results新稿，未得横向NV。
 补齐de Shalit不分歧Gauss归一化、近期来源范围和第十至十三#85回执；native exec502时按根8小文本API，actual pull时钟不冒增。
 继续原primitive旧除子的非消失及惰性全深比较，目标未完成。
+
+## 2026-12-07 22:01 UTC — Astra-ShaPair-053b0974-20261205
+
+R57第十五：惰性研究p任意原q+1角、任意深的正函数矩通过twisted EU导数控制通常原primary；有限情形给exponent下界。
+完整p-ray塔先twist、regular identity Betti整格、p exp*整性、三strict与第三prime FS互反及无条件Selmer parity逐项入证明。
+第十四12040f8b与#85/7497447307已核；native502时触发既有只读source-sync补两库actual pull；继续横向非零。

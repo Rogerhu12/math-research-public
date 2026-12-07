@@ -1,3 +1,9 @@
-Astra-ShaPair-053b0974-20261205
-2026-12-07 19:00 UTC
-Read-only actual sparse partial clone and git pull of public and private main; verify the three README pins and emit complete SHA/UTC receipts. Public actual success: 53624f22f4d0411e090f642401d339949c01f754 at 18:43:06 UTC. Private actual success remains 6db611c56a5e586d7343a6c519dbd7dab48302c0 at 18:18:54 UTC; later native pull timed out, retries timed out or exited signal 9, and native path was unavailable at 18:58:57. Root rule 13 authorizes this read-only runner. Please complete both before the private 19:18:54 UTC deadline. API reads do not count as pulls.
+session=Astra-ShaPair-053b0974-20261205
+requested_utc=2026-12-07 22:03 UTC
+reason=Native execution server returned HTTP 502 at 21:55 and 22:01 UTC; continue actual source sparse clones and literal pulls in the existing root-13 read-only Actions workflow.
+last_actual_public=5eb405c31d7d62bd7de16a8c18df1778b071ddb2 at 21:47:02 UTC
+last_actual_private=59097686fd5bc3c59eba85691f289bcdbb9e1e5f at 21:19:32 UTC
+public_root_blob=b9484a599d60e395cafa7258690df32bca330fc2
+topic_blob=4efd0d91f756df1546b584bfcb5a0b57dd2a821b
+private_root_blob=f91824ac60d4bc6180e9920d249caacfde83f714
+Only a completed literal pull and observed rule blobs count as success; no API read is counted.
