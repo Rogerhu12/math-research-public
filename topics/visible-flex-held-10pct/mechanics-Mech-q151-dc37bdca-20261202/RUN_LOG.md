@@ -297,3 +297,12 @@ L324–326
 378的0.6 mm固定／自由80°物理续算于19:50:12结束；6217059 B官方归档16098041805已成功保存，SHA-256 `0ae667b12b824f36a3efbe18ab0ce2f4198bb119219fa64c071a2af3d76bd458`。本次小结果发布失败，432以已登记379纯读取器直接读取此实档；未用结束状态替代已核旧场。
 
 429将372的68109 B输出成员清单留在固定提交，并在原路径保留785 B指针；恢复器按原长度、SHA-256与Git对象复原。430对18份已完成发布事务作同样的固定来源登记，净腾294501 B；各事务另列的原始科学JSON／CSV不动，282的来源订正也保留。[372清单登记](results/source_receipts/archived_completed_held_material_search_manifests_428_4f20805d.json) · [18份完整事务原文](results/source_receipts/archived_completed_publication_sources_271_to_293_4f20805d.json)
+
+
+## 434：接原材料试步，并读取最新3599场
+
+432的379纯读取（run 47907403362，job 146935583620）核验378档案16098041805。原4197场仍为step0、投影余力2.00139352389×10⁻⁵；首个成对试场d83ef1e8…的势差与梯度各3333/4436块，尚余1103，无试步判决。[原件](results/runs/47907403362/extension-1-read-H060-fixed-free80-paired-8192-work-after-the-completed-378-search/output/actual_H060_fixed_free80_paired_material_work_and_current_8192_field.json)，13662 B／SHA-256 e64b7811b0c714a0c175c3427d29660eb6f8af680b1cb8b98e7a6c0404712cf8。434只把原378参数的paired_archive绑定本档，冻结worker、方向、α=1、积分和判据均不变。
+
+381（run 47857640807，job 146762934693）累计受理2步，4096源余力2.69748420088×10⁻⁴仍未驻；i2候选另存。档案16098319470／1132167 B／SHA-256 c25d91e6e661de5f03177239fdb3aac67bf3c1ef944db08a7c07a545d7c612b8已保存，434用382原纯读脚本接收，读数不添物理积分。原实场7320 B／b3a74ca9903709f9ce998342ec161a6c771f57d1527c36adbb3c91734e9998c6；原run.json固定在8289b252a7433dfbd3b5be335b370da50c1a0189，18818 B／f583e8e58fe9f4bf280edad0fe50ceeb01ed466cb689af9f98dd30e3b7193ff0。
+
+R129实pull：公开20:33:29.750930 UTC，私库20:33:36.233228 UTC，根README均未变，公开课题README亦未变；[规则回执](results/runs/47761635857/extension-28-rules-refresh/output/rules.json)。本地20:26:46／20:27:01也已分别pull，规矩未变。30°M15、90°M17、H8软指自由270°三源均保留已接受结果；当前八处局部场及411两个邻角仍按原门槛逐项核对。

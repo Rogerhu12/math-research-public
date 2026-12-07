@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-fixed-sync-return310-after-the-381-saved-material-search",
+  "script": "read_H080_fixed_sync_return310_material_sources_and_search_after_the_measured_restart_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_fixed_sync_return310_material_sources_and_search_after_the_381_measured_restart_4f20805d.json",
+    "--plan-sha256",
+    "d1234688dc3de980e449c0d0ab312a67a58bdb50e403c5290c16b58cc87a95d9",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

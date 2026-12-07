@@ -1,0 +1,59 @@
+{
+  "direct_reader": [
+    "scripts/read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
+    "3d5c53893fc6f9c57c7641a77c7d687ef31261594c2e80997875e3ed3133831e"
+  ],
+  "physical_reader": [
+    "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+    "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+  ],
+  "compact_reader": [
+    "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+    "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+  ],
+  "previous_requests": [
+    "parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json",
+    "bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1"
+  ],
+  "cases": [
+    {
+      "key": "H080_sync310",
+      "expected_execution": [
+        47857640807,
+        146762934693,
+        "3e1b3d7051a55397fd696bb2d0c6a55422cbe69c"
+      ],
+      "physical_commit": "3e1b3d7051a55397fd696bb2d0c6a55422cbe69c",
+      "request": [
+        "parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d.json",
+        "0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957"
+      ],
+      "job": [
+        "parameters/contact_H080_fixed_sync_return310_resume_the_second_3599_direction_after_254_tiles_4f20805d_job.json",
+        "04830b7bbf27e768f700a377da156de8ed3bfe6c62d61c35c055167bd1f055ce"
+      ],
+      "resumed_measurement": [
+        "results/runs/47855400582/extension-1-read-H080-sync-return310-after-one-measured-material-step-and-next-trial/output/current_H080_sync310_material_state_and_search.json",
+        "0f31d1c8836cdc9cf929621382c33eeb7c273d4f9075710a667fed5bec3b2261"
+      ],
+      "parent_archive": {
+        "run_id": 47761076997,
+        "job_id": 146435472140,
+        "source_commit": "161821ab016716c0d39bf07c9e90d2866c8c5e53",
+        "archive_id": 16075395115,
+        "archive_name": "q151-extension-47761076997-1-H080-fixed-sync-return310-complete-403-tiles-and-correct-the-measured-field",
+        "archive_bytes": 840782,
+        "archive_sha256": "a94d8650deb9640b6bc44efdced562b757ecabdbbe651a42f6cd6968da3e0ece"
+      },
+      "archive": {
+        "run_id": 47857640807,
+        "job_id": 146762934693,
+        "source_commit": "3e1b3d7051a55397fd696bb2d0c6a55422cbe69c",
+        "archive_id": 16098319470,
+        "archive_name": "q151-extension-47857640807-1-H080-fixed-sync-return310-resume-current-3599-trial-after-254-tiles",
+        "archive_bytes": 1132167,
+        "archive_sha256": "c25d91e6e661de5f03177239fdb3aac67bf3c1ef944db08a7c07a545d7c612b8"
+      }
+    }
+  ]
+}

@@ -1,35 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "432: finish the original H080 synchronous i7 trial at its measured 1915/2218 material cursor before using the registered fine natural Gram for new proposals; independently read the completed H060 paired-work archive without new integration.",
+  "purpose": "434: finish the same H060 fixed-free80 paired 8192 material trial from its verified 3333/4436 gradient and work cursors; independently read the actual completed381 fixed-sync return310 archive without new physical integration.",
   "jobs": [
     {
-      "name": "H080-soft-sync90-finish-the-1915-tile-trial-before-fine-Gram-proposals",
-      "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+      "name": "H060-fixed-free80-resume-the-paired-8192-trial-after-3333-material-tiles",
+      "script": "contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
       "args": [
         "--request",
-        "{task}/parameters/H080_soft_sync90_curvature_direction_model_after_the_1915_tile_original_material_search_4f20805d.json",
-        "--request-sha256",
-        "327bea3aae4af22bdb0f0cb4de5c59e43aee01568b433ed251150a81ed61cdf8",
+        "{task}/parameters/contact_H060_fixed_free80_resume_the_paired_8192_trial_after_3333_material_tiles_4f20805d.json",
+        "--request-sha",
+        "8bba37b7c508db856c83953c69821e2a80d778ba4f010822e10a9169d13ffa09",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "read-H060-fixed-free80-paired-8192-work-after-the-completed-378-search",
-      "script": "read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.py",
+      "name": "read-H080-fixed-sync-return310-after-the-381-saved-material-search",
+      "script": "read_H080_fixed_sync_return310_material_sources_and_search_after_the_measured_restart_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.json",
+        "{task}/parameters/read_H080_fixed_sync_return310_material_sources_and_search_after_the_381_measured_restart_4f20805d.json",
         "--plan-sha256",
-        "f9a59a69dbdd809ff468cc8095e6c5c3ea976c40fc89032b99431e2cfc943b0e",
+        "d1234688dc3de980e449c0d0ab312a67a58bdb50e403c5290c16b58cc87a95d9",
         "--grid-dir",
         "{grid}",
         "--out",
