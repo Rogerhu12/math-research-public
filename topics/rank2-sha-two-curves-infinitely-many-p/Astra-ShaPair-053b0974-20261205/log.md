@@ -291,3 +291,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Built every marked quotient and algebraic differential from one canonical lift, then proved the complete group-ring Fourier comparison with both genuine unary cell rows.
 - Retained the actual finite scalars, Gaussian labels, fourfold angular quotient, Fourier factor and reference-unit exception; root/global independently checked all identities and R87's uniform finite-ambiguity theorem.
 - The exact angular functional remains the target. Continue its all-auxiliary-prime constraints and the true fixed-test moment module, preserving the separate study prime.
+
+
+### 2026-12-07 05:20:02 UTC — All true cusp moments with the original zero node retained
+- Constructed fixed fine-label tests equal to one at every original simple CM pole, and proved their integral spreading and complete supersingular-fiber recovery.
+- Derived all moment recurrences and the exact block-Hankel rank difference detecting the original first digit; root/global audited every principal part and cusp width.
+- Read and independently checked the new inert residual-only common quotient in 7944f501, and restored native public synchronization. Continue the low-pole full-precision and fixed-mother arithmetic constraints.

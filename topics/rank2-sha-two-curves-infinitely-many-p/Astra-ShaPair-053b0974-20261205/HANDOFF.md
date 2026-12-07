@@ -32,9 +32,13 @@ Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控�
 
 **R168完整ordinary Hecke星：** 在辅助Q的原CM lift上，Q个étale graph quotients以同一Igusa周期、各自代数微分规范化，真实G_d值的有限DFT等于原两unary unit-cell乘法卷积。群环保X=C[ρ]PR#、Y=Z[k]⁻¹P#R#及未除式；ZZ#=Q[−1]−Norm给Z的真逆。R87固定有限scalar集使C在固定排除外为study unit。参考mass为study-unit时两原array全部augmentation深度等价；无该前件保原first moment，所有4/Q因子付清。Q可不同于study p，不以unweighted trace替角向和。root/global全文审。
 
+**R169全部真矩与零节点：** y=P(j)固定且仅在ordinary CM极上为0；Y去cusps的有限F[y]自由基给固定Z₀=1、Z_t=1+yu_t，排固定有限p后每个SS fiber保全部fine labels。在每个m≥0，原cusp矩严格等于−B_d·0^m减真实SS留数矩，所有channel同一B_d=M′_d/b modp。真vector Hankel与其shift的秩恰相差1 iff B_d≠0；所有非零两行组合仍有≫p/log²p个非零SS节点。不把这些节点代零节点，跨p共同integer仍缺。root/global全文独审。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
+
+新会8cdcc6c2的[7944f501 R1](../GPT62-ShaPair-8cdcc6c2-20261207/results/R1-inert-common-quotient-is-residual-only.md)及HANDOFF/log已全读、root/literature独审。其actual惰p共同商被p杀，只余normalized residual原类的strict局部检验；密度修正仅1或p²，full detection不增阶时交商0。直接归先，不将strict类代通常群上界。
 
 ## 当前原文核查与推进
 
@@ -46,14 +50,14 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 ## 规则与同步
 
-根/题面每次actual pull校准并记录；历史回执及断线恢复见交接归档。04:46终端离线时按根8/17作两个expected-head非force小文本提交，逐文件hash回读并在#85报精确提交；API不冒计pull。04:56重新partial clone并actual pull两库成功，公库3459c1c6、本会H=b2f81dd3逐字一致，私库223977fd，根和题面blob未变且树干净。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行。
+历史actual pull及回执保交接归档。05:01:41公库actual pull后原生推R168 f8c8e7c成功，随后终端断开，五文件已按不可变提交逐hash回读。05:12:01新partial clone及公库pull至eb13795c，本会H=166f8139一致，三规则blob无变。私库新clone已成但后续pull超时，不计成功；保持04:56:52成功点并重试。API只读不冒计pull。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行。
 
-#85近期回执：7471995153固定尖点，7472019311 R166，7472140449固定Euler-log母，7472222699显式projector，均逐字回读。04:35完整读取全部三issue增量；已读他会两份R1，不重做。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
+#85回执：7472299515 R167，7472399802 R168，7472520855接新惰p R1，均逐字回读。05:07全部三issue增量已读（时间字段null，用完整评论序列核对），无漏新8cdcc6c2；既有两R1亦归先。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 874b14f29125d3d9e6fccdf5245470831a32bc51
+- public_read_commit: bff1b7937db17f8fc83c776900257ca3195370a9
 - private_read_commit: 223977fdbe62ae491e8c0bc68238916c30ce549a
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 04:56:52 UTC
-- public_pull_observed_utc: 2026-12-07 05:01:41 UTC
+- public_pull_observed_utc: 2026-12-07 05:20:11 UTC

@@ -449,3 +449,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R168 原始Hamilton群环与完整普通权一Hecke星
 
 [完整证明](results/R168-the-complete-hamilton-group-ring-comparison-on-an-ordinary-weight-one-star.md)。从原CM canonical lift的étale graph quotients构造同一Igusa周期下的全部Q邻点，证明代数化后的有限Fourier读数严格等于两原unary cells的乘法卷积。保留真实R87 scalars和原opposite mark，给三条完整群环恒等式、Gauss群环元的仅除Q真逆，以及有条件的全augmentation深度等价。无单位前件仍保原第一角向矩与精确4/Q常数。每个等式可在不同study p处约化，不以无权迹代原加权和。
+
+
+### R169 两个原始切向量的全部尖点矩与零节点
+
+[完整证明](results/R169-all-cusp-moments-of-the-two-original-tangents-and-their-zero-node.md)。以固定y=P(j)和固定有限自由模基构造Z_t，所有原CM极的测试值都是1，而每个非零y-fiber的全部fine标记残数都被完整检测。每个非负矩恰为原M′/b的零节点加真实SS节点之和，给精确最小递推、周期和vector Hankel移位秩差；R166的所有非零两行组合保≫p/log²p非零节点。m≤Cp时ordinary correction仅用固定有限符号，所用log列仍与p有关；未证明跨p共同子式整除。
