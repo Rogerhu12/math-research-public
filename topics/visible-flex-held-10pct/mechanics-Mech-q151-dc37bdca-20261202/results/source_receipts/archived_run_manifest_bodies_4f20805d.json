@@ -9179,6 +9179,14 @@
       "git_blob": "77614b5e41bcfa4d1eb51a89e5e9f881c7aa07db",
       "source_commit": "6390b7491a4d4407c21266de0897a2041a751e43",
       "producer_script": "read_H040_soft_free_270_actual_field_after_the_531_tile_continuation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47738526522/extension-1-read-original-round95-two-repository-pull-record/run.json",
+      "bytes": 1988,
+      "sha256": "354c78330d57b0772450fd9c4d778b86860f97b216d1beb1b9dc17bf21dacdc3",
+      "git_blob": "25f4058ad7bbf85fd8309aa1cd70d78d23a7a196",
+      "source_commit": "b6d1cd36578d3eb0f35e8c98fabe08ccdba8f549",
+      "producer_script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py"
     }
   ]
 }
