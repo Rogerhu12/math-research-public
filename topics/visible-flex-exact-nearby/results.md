@@ -397,7 +397,7 @@
 
 - [R535. R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail](results/R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail.md)：完整单足真角复带和Hankel全高尾，以及全一阶同向gauge的双半权费用；反向和完整高次另计。
 
-## R536–R572 的实际范围与接续
+## R536–R573 的实际范围与接续
 
 首Newton符号统一按[中央修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)；旧R540试场、真R556四模点、真R562八模点与真R567/R568十六模点分别对待。
 
@@ -443,7 +443,7 @@
 
 - [R556](results/R556-the-prescribed-physical-rotation-at-a-nonlinear-four-mode-radial-zero.md)：同一点的四物质模式真全径向零与指定旋数α；尚非全角零。
 
-- [R557](results/R557-complete-cap-forms-at-the-prescribed-nonlinear-rotation.md)：同一R556真点的完整双帽Frobenius图，设计握区及全部中转均含。新宽正Langer领和全二阶泄漏给更小cut；真异频两端块H2^50,L2^18南/北<.008173335176/.069433716643，保每项真实双列及全角内部反馈。
+- [R557](results/R557-complete-cap-forms-at-the-prescribed-nonlinear-rotation.md)：同一R556真点的完整双帽Frobenius图，含全正form、全部有限Sturm及无限尾、真实变角与北adjoint。新[高导泄漏](notes/2026-12-07-e68bc6c3-R557-high-derivative-finite-leakage.md)给J2^18全南/北<.533650334/1.196102324，H2^50,L2^18两向全块<.008161631961/.019013219764；不转不同P15场。
 
 - [R558](results/R558-the-complete-material-10-and-13-polar-pair-on-both-double-locks.md)：旧R540两场的完整10/13物质极帽配对；扩充有限压缩见其后续短证。
 
@@ -461,17 +461,19 @@
 
 - [R565](results/R565-sixteen-material-modes-at-both-projected-rotation-locks.md)：十六材料角的全部径向H¹、两真raw帽、参数与gauge的完整逆；两实际P3/P7锁点分别<2377.482/<5164.674，P15非线性零另付。
 
-- [R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)：同R556真场的完整高角匹配逆，含全部内部频率和两真帽；J2^60逆<19，四带联合消2^18起指定非例外角的完整混合逆<13；余j<2^18及80362个上段可能角阶和全Schur反馈。
+- [R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)：同R556真场完整高角匹配逆，保所有内部频率/零模/双真帽/北adjoint。新[六带](notes/2026-12-07-e68bc6c3-R566-six-current-angular-bands.md)联合逆<13，留下j<65536及59839上段可能角阶；全部有限回接仍须。五带j<131072+30155为另一有效划分。
 
 - [R567](results/R567-sixteen-nonlinear-material-modes-and-the-prescribed-physical-rotation.md)：真十六材料角的所有径向方程、两完整原raw帽、双规范与指定α同点为零，E<1.681389e−9；原raw逆<2420.841，余全角方程另付。
 
 - [R568](results/R568-sixteen-radial-equations-with-both-physical-phases-prescribed.md)：在同一真P15径向零上以真根内薄壳同时锁α及任意有限b；b=.7时全整数模型弦*j>.61948073。δ只定性存在，全角非线性零及有效全逆未由此得到。
 
-- [R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)：同R568 P15双相位点的完整高匹配逆limsup≤1/.61948073<1.615，原raw及设计握帽同面；无握donor的physical控制分离有限余核。无有效起始cut/全有限逆/非线性半径。
+- [R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)：同P15双相位点完整Fredholm，高匹配逆limsup<1.615；已2adc1b3e用真正R571固定宽两帽/极三次/根germ重新核假设。无握donor控制分离有限余核，尚无有效全有限逆或足容实际残差的非线性像。
 
 
-- [R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)：同R556真P3点25角每角所有径向、两真raw帽/参数/gauge的完整逆<299211；消全E15后的j16..24径向Schur同界。除至多一/二方向后的逆近似数<3989.856/<1579.429；仍非25模非线性零。
+- [R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)：同R556真P3的25角每角全部径向/双帽/参数/gauge原raw逆<299211；消E15后j16..24完整径向Schur同界。除≤1/≤2方向逆近似数<3989.856/<1579.429。新真实负Newton特定raw响应<1.7809342e−8，单位南/北mean raw<403.29375/556.13213；原场j>7真极弱源<9.304e−18/4.331e−21。尚非25模非线性零。
 
-- [R571](results/R571-sixteen-nonlinear-radial-equations-with-complete-polar-cauchy-matching.md)：以低动量及高帽jet供应同时求真P15/α/b零和两真帽全角Cauchy匹配；足小正领强Hess不一致有界。固定ε2^-15比较场另有完整C²拼接及Jac逆2817.175，明确宽度真零仍在闭合。
+- [R571](results/R571-sixteen-nonlinear-radial-equations-with-complete-polar-cauchy-matching.md)：明确正领e=2^-15上真P15全径向/α/b=.7共同零及两真帽全角Dirichlet、p、q匹配，位移<9.462e−13，含供应Jac逆<4900；两完整raw口源严格0，整余体H1dual<4.448e−9。同点完整正帽、极三次、全体角损/解析尾及R494几何管已付；[ambient头](notes/2026-12-07-e68bc6c3-R571-ambient-material-head.md) raw/R501 type-fixed逆<3781.798/<13890.21，j16起全部余角与非线性全零仍须。
 
-- [R572](results/R572-a-full-angular-physical-direction-changing-only-the-signed-phase.md)：未植握P3/P15完整线性物理系统中有DF=0、Dρ=0、Db=1方向，真材料时角Sobolev提升及全反馈已付；不等于全非线性相位叶。
+- [R572](results/R572-a-full-angular-physical-direction-changing-only-the-signed-phase.md)：未植握P3/P15完整线性物理系统有DF=0、Dρ=0、Db=1方向，真材料时全Sobolev提升及全部反馈已付；0104721a已转真正R571固定宽双锁同点，不等于全非线性相位叶。
+
+- [R573](results/R573-exponential-frequency-separation-for-the-complete-two-ended-wave.md)：同P3两真根间完整二向2×2中央波含slow/fast、零模和所有中转；j≥262144与k≤25/4096/8192/16384的整块<1.4e−53/8.4e−38/1.2e−27/3.1e−8。任意三速度切换共享实际QJ密度，只各付一次真实路径积分；双极帽另计。
