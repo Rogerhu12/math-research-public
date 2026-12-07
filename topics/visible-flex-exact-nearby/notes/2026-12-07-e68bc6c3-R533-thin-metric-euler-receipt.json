@@ -1,0 +1,81 @@
+{
+  "status": "whole real north-germ Euler and two-foot phase bounds at the actual physical lock",
+  "inputHashes": {
+    "meta.json": "ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b",
+    "jets.bin": "55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5"
+  },
+  "parameterWindow": {
+    "constantAbs": 8.9594e-11,
+    "eta": "fixed R516 value"
+  },
+  "control": "gamma(t)=delta^(9/2) exp(4-1/((t/delta-1)*(2-t/delta))) on delta<t<2delta; zero elsewhere",
+  "psiDerivativeBounds": [
+    1,
+    16,
+    416,
+    18000,
+    1300000
+  ],
+  "moment11over2": [
+    0.012764025918778564,
+    0.2124012947057449
+  ],
+  "leadingEulerSelfCheck": [
+    0.3915327587231034,
+    0.39153275872371734
+  ],
+  "rows": [
+    {
+      "deltaPower": 24,
+      "delta": 5.960464477539063e-8,
+      "closedTimeCells": 32,
+      "closedAngularCells": 512,
+      "scaledEulerDensity": [
+        0.15865778556260043,
+        0.5571841928037284
+      ],
+      "directDb": [
+        0.00021487106598852557,
+        0.012556968921040705
+      ],
+      "scaledPhaseDerivativeAbs": 627.612804477999,
+      "physicalGaussSourceDerivatives": [
+        2.4743503760839604e-16,
+        1.7962230602810685e-7,
+        217.64616074120295
+      ],
+      "gaussCoefficientDerivatives": [
+        [
+          0.6857528250077223,
+          0.5387872979975037,
+          3.716276807611068
+        ],
+        [
+          0.6802112967648295,
+          1.3244342959635345,
+          69.75506306122958
+        ],
+        [
+          1.8551232321574334,
+          4.244461205854517,
+          89.20753172666427
+        ]
+      ],
+      "kappaLower": 2.202461093362534,
+      "WLower": 1.1493278686312087,
+      "Qlower": 0.7362981868435544
+    }
+  ],
+  "postprocess": {
+    "method": "Monotone endpoint multiplication of the positive Euler and bump-moment bounds, recomputed at Q160. The broad centered-ball product is not used as the positive lower bound.",
+    "lowerFactors": [
+      ".15865778556260",
+      ".01276402591877"
+    ],
+    "upperFactors": [
+      ".55718419280373",
+      ".21240129470575"
+    ],
+    "scaleBits": 160
+  }
+}
