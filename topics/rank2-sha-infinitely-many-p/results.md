@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1249（2026-12-07）**：[全深度的原全局二阶椭圆单位类](results/R1249-the-entire-global-second-elliptic-unit-class-at-every-precision.md)。原signed L_j/t²常数的全部奇层整Newton余式、D₂局部类及其精确阶；AH全局自由Λ秩一与usual坏⇒z∞∈t³S；固定平滑5（因子30）或223、单一实际Robert单位在同一K^ab的非p^n幂充分判据；真惰rational辅助ℓ检测与任意prime-to-5 cyclic-isogeny分布。全原twist/坐标/范围已核，无穷研究p非幂仍开。
+
 - **R1248（整个J、两次整除及双原门同一Coleman源）**：[完整证明](results/R1248-both-native-inert-tests-from-one-fixed-coleman-function.md)。H=(Ecol21(P−R)−Ecol21(P+R))/2，Ω=(H∘[−p]+p³H)/p²整个good affinoid整，ι(Dp−1(u²/x))=−2K²redΩ；保全部gauge与低门后h₃=4[Y²q]Σc^pΩ，在−1 mod222另h_(p+2)=2[Y^(p(q+2p−1))]同和。J、周期和两L均已付，尚缺同一两个高系数无穷非零；四素数精确Faber独立通过。
 
 - **R1247（固定CM点在分裂射线的统一有限深度）**：[完整证明](results/R1247-bounded-depth-of-fixed-cm-elliptic-logarithms-at-split-primes.md)。类数一K上固定全CM曲线及有限非挠K点，深度≥S的split素数上密度随S→∞趋零；任意原指定正密度split集可保同一正下密度子集和统一S。完整二维格整值polynomial、交数rank与同一minor整除/高度证明；不直接替代whole原门、inert source或固定Coleman双积分。
