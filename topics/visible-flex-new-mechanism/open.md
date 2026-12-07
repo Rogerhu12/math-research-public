@@ -1,63 +1,53 @@
-# OPEN：完整共同度量闭族仍未完成
+# OPEN：完整固定度量闭族仍未完成
 
-## 必须完成的整体命题
+## 最终要交付的同一对象
 
-构造连通闭材料面M、固定g及空间C²连续的C²嵌入族F_t。整个M×[0,1]相对Gram谱误≤1e−6，并在g、所有参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t满足δmat≥.3D(F0)、δE>0；完整可复现脚本及若干<5MB真网。初始厚闭体、局部g、标点窗和宏门分别通过，均不替代整族。
+连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-初始形状、初g、补帽、genus都可选。构造候选期间自由初g；找到候选后才固定它精化。全时厚度只相对**初始**D0，不另强加每时刻Dt≤D0。任一有限空间的失败不是全类否证。旧已登记结论不重算；每个新结论即推，并保持HANDOFF里的真实run、工件和规则已读SHA。
+## A root：完整非凸静态载体是否能具有内禀S¹
 
-## A. root：完整非凸载体的真实F／球图Q／径λ联合
+[精确联合核](results/R940-the-complete-static-carrier-metric-has-an-exact-joint-physical-coordinate-and-radial-density-differential.md)令实际F、二维球图q及径密度λ共同自由，求F*e=λ(q_y)q*g_round，只锁硬平柱。最终选择λ后在标准球上固定g*=λg_round，真实嵌入F∘q⁻¹须另核全局可逆。
 
-### 已有整体几何
+已有[完整非凸初体](results/R940-an-entire-nonconvex-racetrack-sphere-has-equal-long-mirror-meridians-and-a-continuous-normal-radius-above-one-tenth-of-its-diameter.md)及全尺寸径2.08/深.055可见凹片的连续管引理；这些保证真实几何余量和材料钟宏幅，并不保证完整度量有S¹。旧正确290050点初体的连续证不得搬给变形后的物形。
 
-[完整非凸球](results/R940-an-entire-nonconvex-racetrack-sphere-has-equal-long-mirror-meridians-and-a-continuous-normal-radius-above-one-tenth-of-its-diameter.md)已通过全高度正卷积修复。真实V290050/F580096，原生成47823196877、连续证47824581336给裸reach≥.944、D<9.4190、固定材料钟4.00的宏>2.90336。完整装件引理保径2.08/深.055凹片后的reach≥.943。两镜经线等长不等于有S¹共同度量。
+原三物理步、帽角图及[后来十七个真实log联合步](notes/2026-12-07-seventeen-unsaturated-log-metric-updates-preserve-finite-geometry-but-do-not-produce-a-common-metric.md)全部完成。最后全290k对数目标9.031→7.392，最大真实相对g误却19587→27676；全点有限几何仍过。实际17步都未进入ADMM，小物形步主要伴随整体径信赖缩放，不能误说约束锁死。checkpoint art16070901010保存累计20个物理步；若延续须从该实系数恢复，不能重解旧步。
 
-[精确联合方程与伴随](results/R940-the-complete-static-carrier-metric-has-an-exact-joint-physical-coordinate-and-radial-density-differential.md)求F*e=λ(q_y)q*g_round，只锁完整平柱硬带。实际物形和球坐标全XYZ自由，不强迫软横截面凸或两镜轴不动。最终g*=λg_round固定后，辅助图q可继续改，物理嵌入须用F∘q⁻¹并验证真整体可逆。
+[纬角图的平柱剪切下界](results/R940-a-latitudinal-angular-twist-on-a-true-flat-cylinder-has-an-unavoidable-metric-error.md)定位了旧快速扭角在物理直带内的额外失真，仅排这种受限图。新498434点非恒强弧体的[六延迟图](notes/2026-12-07-six-delayed-charts-on-the-new-complete-nonconstant-carrier-still-have-large-metric-error.md)已完成：最佳宽2.6全log目标3.840904、g9385.14943，全部面正和直带六迹保持；仍非共同g。
 
-### 已完成的实际新结果
+**正在执行47846138434/J146722287832**：恢复最佳新图的完整W/Q六迹，优化一般二维C²环境球坐标和自由λ。物形固定，故不重复生成/旧物理步/法球核。每接受步必须真实全498k面积目标下降、实际图Jac正、全部面正及次数1。之后若图改善，恢复其实际完整六迹释放物形；一般Q/λ预调本身不是旋转内度量存在证明。
 
-[首轮三步](notes/2026-12-07-three-joint-updates-on-the-complete-nonconvex-carrier-do-not-yet-give-a-rotational-metric.md)47824637171接受3真实更新，均恢复全290k几何；但真实H相对g误由3377.94升到9988.98。当前均值目标下降不能替代真实相对误。第四方向在12次二分下均无held下降，非驻点/no-go。
+## B global：真正完整肩、两极帽和中间桥
 
-[真实帽角球图](notes/2026-12-07-the-actual-cap-angle-produces-a-positive-whole-sphere-chart-but-not-a-low-strain-metric.md)47829646317给全580096面正向／次数1、hard六迹不变，改变的仅是自由球图初值；真实g误19592.90，没有改善。旧物理三步绝未重跑。
+新Γ改变强弧曲率，保弱半径300座6.20与钟4。[完整静态新体及特征范围](results/R940-the-first-saddle-shoulder-of-a-thick-circular-seat-has-a-quantitative-characteristic-range-and-the-full-changed-arc-develops-through-the-weak-wavefront.md)给V498434/F996864、r裸≥.944/装件≥.943、D<9.414、宏>2.88757。该物形和后来共同g Cauchy肩是不同输入。
 
-[非饱和SPD对数残差与完整伴随](results/R940-an-unsaturated-log-metric-residual-has-an-exact-joint-physical-coordinate-and-radial-adjoint.md)同时求导目标逆平方根、矩阵log、物理切向、球图及自由λ，含重根。它是新求解核，不是存在性。
+完整W1.10共同负肩虽然局部全周连续管过，闭体必要初径界排除它；D≤9.42要求W<.91548。W.85肩与双真球帽的全部跨法球约束已过，但整个中环欠缺。**旧固定五次J及双镜轴已经由弱轴弦预算排除，不能再把它冻结后求解。**
 
-### 当前执行
+真正倒数角131072及独立材射线变分已在47842783764完成：W.43/.80物理位置差至1e−10，独立两迹至1e−7；.80口采样内球D9.302948。短.02退K尾的两分辨率二迹仍差.00197/.01366，不能声称机器级。工件16072900562保存全真口，不重旧FFT。
 
-唯一 **47833071480/J146676741101**，触bdae2512，恢复已存三步C并逐项核held六迹。更换帽图，保原小坐标校正，统一完整物理面积权；ADMM查原、对偶两残差，固定零中心阻尼；每次接受仍检查全290k真实g／κ／两号球／两径／球图。不要重触原作业，等原完成回执；若失败，改变实际输入或数学表示继续，不能把预算终点当研究终点。
+下一完整输入使用固定长度、曲率限和端切角的有向平面曲线可达性反选两轴及同一桥长，并接**常正K旋转梭面的赤道内真圆盘**作为非圆边正帽。该盘不包括梭面的奇极，原球度量与两镜DN迹必须真实计算；其可达性不能代整桥嵌入或跨球证。两完整桥、一个固定g及全体D/法球仍须一起支付。
 
-## B. global：真正不同的Γ、完整正宽肩与两极之间的中环
+## C exact：真正大幅可见闭胶囊，释放初态与全材料层
 
-旧Γ的长强恒曲率弧被第一K≤0肩的特征域／中央直径约束卡住；该限制量词已明确，不能推广成全部闭面不可能。
+旧34355解析厚球及30次纯材映射已完成，严格全材标两点追逐界排除了离刚体Lip≤.015的旧小形分支：弦收缩≤2.588861<.6D0。它不排多标或真实大改形；旧全物6步/材16步不续。
 
-真正新Γ把强角改成θ=s−.08s(1−(s/sp0)²)^6，保弱半径300的6.20座与材料钟4.00。已从可靠host原生核实最初3294f7c7没有任何run。新47833682500已实际产生κ、κ_s、两固定径度量表及两个完整真球冠六迹。原FFT在v=.315失真实k正性，不冒出口。当前唯一e2ec6fe8改用单调特征转运及真实整框更新，复用已完成的密度／极／角数据。
+[新的完整光顺胶囊](results/R940-a-smooth-closed-bending-capsule-preserves-area-and-its-complete-intrinsic-pole-distance-and-exceeds-both-visible-motion-thresholds-with-global-reach.md)有固定面积和真正两极内距、全时reach≥.98、初D≤9.600765、同末δmat>3.3117954与δE>1.0072309。两端柱帽接及极点是实际C²。原圆管窄族g误3.477570，负K总量2K改变，故该原族本身非等距；自由全XYZ是不同问题。
 
-这里必须完成的是**整个全周正宽Cauchy肩→退K平口→完整中环→两个真正极**的物理接合与同一g。定性小退肩存在、轴上形式jet、两侧独立厚度、球冠小自由度都不能代替中环。帽可以使用严格保持其内g的非轴对称Weyl控制，其完整Dirichlet-to-Neumann二迹要实际支付，不能指定任意自由边。
+[实际全物与等面积材层](results/R940-the-complete-capsule-has-a-common-material-area-form-in-both-pole-charts-and-free-physical-fitting-reveals-an-intermediate-thickness-failure.md)已分别执行：自由t0的24真物理步得到held logRMS.302573/g3.39628/宏3.35726，独立49时几何仍违8.56e−4；art16072010546。原严格种子的全两极等面积坐标精确面积误2.14e−14，但g3.190982；art16071626364。等面积或共形都不等于共同g。
 
-## C. exact：明确解析厚初球＋近直径材料标，释放初g的整族
+当前恢复24步系数并修复实际未采时间的几何余，再加入真正可逆材料校正层及适合常曲率管的Möbius初猜。保持真极标和完整六迹，初态自由后宏/像变形须用当前形重证，不沿用原种子的严界。
 
-[选定34355中心解析球](results/R940-a-selected-analytic-34355-center-entropy-sphere-has-a-certified-normal-graph-reach-above-0_43571-and-diameter-below-4_346153.md)固定ε=2⁻²⁷，是原sharp球0..1e−6法图中的一个明确解析零面分支；reach>.435712、D0<4.346153，拓扑、真实g/II来自同一世界函数。它不保持原Enneper hard盘，不混用原相对光顺g。
+## D cap：完整Gauss生成函数的非线性闭合与大幅形状
 
-实际47832775579已解决该ε下的数值投影，7242/7242真初面全收，level3.8e−16。原固定此任意初g、末弦1.27的whole bend只是初猜；后续 **47833116011** 的220真全自由后续步仍g3.21836/κ10.28386，已经退役，不续相同预算。
+[完整生成函数方程和实际分支](results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md)以h_s=p′b及u=v+b准确实现Gauss面积和联络，只余一个法向闭合标量；h不除p′，混K的不同物质纬度可有独立分支。积分后的实际XYZ及两极/镜中纬二迹才用于g和几何检查，不能把未闭的形式frame当嵌入。
 
-新的 **47834533362** 在同一厚球上选择接近真正直径的材标：初弦4.3448257633。30次正规最近投影小映射给1051真实六迹、全像仍是已证厚球；末弦1.719659、有限宏1.3125832，g误122.99。它只作几何可行的全域初猜，不计可见变形或共同g。
+m3连续七个新状态已得实际g约1e−8，但材料幅很小且下一点先触κD>10。m2真各向异性极、精确极gauge的两整支也在g<1ppm时先到焦门：H.60支为经向曲率，H.72/B.25支为弱侧平面曲率。B.25已满足Xss=Xsu=0可插真正宽柱；再换退K条件不能解决已定位的弱侧压薄。旧两支停止重复。
 
-当前下一真正输入同时放开t=0全XYZ和所有时间物形。可用缩放自由固定Dbar=4.346153、r=.1Dbar，初D0≤Dbar且初弦−末弦≥.6Dbar；两初点、两末点都由当前同一物理场重算，其他Dt不封顶。用非饱和度量核，避免当前均值残差把压缩饱和为−1。找到候选后才固定所选g和参数作全空间／全时精化。恒像材料映射的δE=0，最终必须实际改变像并验证δE>0。
+当前唯一触8b5de409829d61874ab791c0406a761ee4d09287，真正m2/m4双临界初g的两种全非线性整帽求解：两角控制两个线性出口条件，再实际匹配两个有限幅度、极各向异性、整面六迹。有限生成谐波可生成无限Cartesian角谱，不触已证有限Cartesian谱刚性；线性双根不代非线性存在。另核一个固定圆盘上的解析正K极片作为精确非线性边数据。
 
-## D. cap：停止任意初g的无结构GN，寻找可执行的完整柔性结构
+从整面各纬度取上下镜八材料标，可用全O3协方差得到真实幅度下界；腰部两点幅度不是唯一可用见证。选定静态g后才用同一S¹相位，且还需真实全尺寸可见座/装件；恒像相位仍δE=0。
 
-[旧短相窗口及后来的排除](results/R940-two-independent-cap-marks-open-a-macroscopic-short-phase-window-on-the-certified-Enneper-sphere.md)已证明一个关键区别：旧七时两自由点的全部连续hard法球都过，仍可由未指定测地追逐排除每一个末N，甚至坐标有小扰动也不救。真D0下界使r=.434的排除覆盖题设所需半径。不得再回旧XYZ只换N。
+## 共同完成门
 
-新放开XYZ/N的次对窗口虽然连续hard六序球过，t=.175还有完整面的追逐缺；它也只是热启。既有两标局部片升级不解决整面连接。
+任一路都必须在同一对象上取得完整共同g、全时厚度、同一时刻的材料幅与像改变。随后固定g/参数/材料钟/时段，做独立空间和时间精化并控制全部未采点，连续两号法球余量与覆盖误全部付清。最后实际网格与复现文件按README验收。预算、环境故障或某分支失败都不是停点，保留回执并改输入继续。
 
-[原生hard完整帽的实际首速度和八相](results/R940-the-entire-certified-native-Enneper-cap-has-a-real-Cartesian-first-velocity-and-eight-physical-extensions-but-the-complete-metric-fails.md)47832551830已完成：22862真站、221自由XYZ核，首速三应变峰10.39618/RMS1.19118；末共同g峰6.0632，法球严重穿。该输入退役，不再扩大同一固定g的GN。
-
-cap下一任务是完整闭C²等距柔性机制、全周期闭合方程或能跨过宏门的已知局部精确分支延拓。先核已读primary与旧档：Sabitov的旋转内度量归类不自动供应非旋转闭嵌入；Hu/Weyl小分支并不自动给本题的大宏幅。任genus可选，但不能把局部面、浸入、自交或薄软铰链替换题设嵌入与厚度。
-
-## E. 共同收口门
-
-任一路先同时得到完整共同g及几何可行物形。随后固定同一个g、全部形参／材料时钟／宏标与时段，做真实独立空间和时间精化，完整控制所有未采点。reach必须给全表面两号法球与全时证书；若采用有限网，局部余量和覆盖误须全部付清。必须同一时刻满足全O3商下δmat与δE；禁止只取不同分支各自的有利条件。最后生成真物理网和可复现文件，再按README全部标准核验。
-
-## 已登记历史与退役边界
-
-此前open全文已原样保存在[初形释放前的完整开放账](notes/2026-12-07-open-before-releasing-the-initial-shape-and-continuing-the-complete-nonconvex-log-metric.md)。其中旧34000/旧117k/旧P4/单高口杆等的具体工件、失败量词和已成引理保留，不重已登记计算。最新状态以本页与HANDOFF为准；所有正式结论仍由results.md和历史索引访问。
+完整历史从[本轮之前的HANDOFF](notes/2026-12-07-handoff-before-the-complete-capsule-and-two-mode-gauss-branches.md)、results.md及其归档索引续读；已登记结论不重做。最新实际run、工件、规则已读SHA和原生真pull记录在HANDOFF。
