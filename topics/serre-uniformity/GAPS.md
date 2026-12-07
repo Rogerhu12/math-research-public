@@ -6,6 +6,10 @@
 
 ## 1. 唯一完成量词与当前接口
 
+- **R2114应用补充：分裂辅助指数与同一有理三下降**（已证明）：[完整证明](results/R2114-split-auxiliary-orders-and-the-actual-rational-three-descent.md)。原共同指数含满足条件的split辅助素$\ell$时，每个指定准确阶给非立方估值，顶层LTE抵消逐素扣除；$\ell=31$可含首个$3\cdot31p$阶。同一$C_3^N/\mathbf Q$在两个原纯三次域上均未分歧、全部指定标记处分裂，并在实际$A_B$上给$t\times N$的有理$\varphi$-Selmer矩阵，秩$\le t-1$。$t\ge N$，粗核下界至多一；任大相容支撑及绝对$p$界仍留。
+
+本条把新的分裂辅助指数接到两个实际原三次域和同一有理三下降，未证明指定标记类群或实际矩阵的统一上界。$t\ge N$使粗下界至多一；即使得到真实非零Selmer或Sha仍无矛盾。一般分裂辅助素数、浅三深、任大相容支撑及原全族均继续。
+
 - **R2115：原二次自扭Kummer的检测次数与原点权重**（已证明）：[完整证明](results/R2115-self-twist-brauer-detection-and-the-weight-of-the-original-point.md)。任非CM E/Q和原异常p>37，其自扭Kummer有真p主算术Brauer类、NS秩19及判别式16。若有理曲线上的正规化评价非零，则几何像D∈pNS、p_a(D)≡1(modp²)，逆双覆盖满足p|g+1且每个分支点度数被p整除；光滑有理曲线和所有低亏格覆盖均评价零。原非CM点的单个高权Sym^rH¹⊗有限Artin无不变量，直接标记的tautological Chow投影也零；同权两份只留标量，不能借任意高权非消失反消原权二零。全族变p界仍缺。
 
 全局缺口的数学形式现可进一步固定：要么证明原自扭曲面不存在上述高p可除NS类的非零评价像（或给全族变p Brauer界），要么构造并控制同一原权二/Artin因子的真实反向类。光滑有理曲线、低亏格Mestre族及直接tautological升权都不能支付该门。原非CM点的存在仍未被排除，剩余清单未因换对象而变成已完成。

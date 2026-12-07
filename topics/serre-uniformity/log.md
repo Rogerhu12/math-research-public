@@ -465,3 +465,10 @@ root全文审a5360324/98543a48并直接核Frengley3.4、VAV1.3/1.8/Cor1.6、O’
 本条同时给最近四个正式证明补明确“已证明”标签并统一为根README规定的美元数学分隔符；只做排版，不改变任何数学结论。单立方根已推43e417f897933ed3dbe07a51e895565578b3c342，正式正文537c6c78e3153f708804f4fcbd6ecade64764496；21:21:22 actual pull成功已读HEADc0b935827f86e6152663b9497e22cce66e7aebe3，两README不变。
 
 2026-12-07 21:26:54 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD8d0d01ce83050f2d1dc2b40436ab81a940944154；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+## 2026-12-07 UTC — 分裂辅助指数与同一有理三下降
+
+**R2114应用补充：分裂辅助指数与同一有理三下降**（已证明）：[完整证明](results/R2114-split-auxiliary-orders-and-the-actual-rational-three-descent.md)。原共同指数含满足条件的split辅助素$\ell$时，每个指定准确阶给非立方估值，顶层LTE抵消逐素扣除；$\ell=31$可含首个$3\cdot31p$阶。同一$C_3^N/\mathbf Q$在两个原纯三次域上均未分歧、全部指定标记处分裂，并在实际$A_B$上给$t\times N$的有理$\varphi$-Selmer矩阵，秩$\le t-1$。$t\ge N$，粗核下界至多一；任大相容支撑及绝对$p$界仍留。
+root全文核901f36f5/eefaab86的19118字符；同一两个原标记类群、真实LTE逐素损失及Q-φ-Selmer矩阵均给完整证明，明确y−B属于对偶下降并用iφ=[√−3]、dual i⁻¹=[−√−3]付方向。Chevalley主源已直接核；t≥N，粗维数至多一，非零Selmer/Sha不作排点。
+2026-12-07 21:37:09/21 UTC，root执行器恢复清空后重新partial clone并实际git pull --rebase；公库已读HEAD5435356d243099bf62e7c70d11ac531fe52b5589，私库已读HEAD8db4f21d9bf8700145830da395b64ec9d566a1a6，完整stdout均已读。公根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，私根仍f91824ac60d4bc6180e9920d249caacfde83f714，无差异。QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本题仍本会话进行中。下一双库actual pull≤22:30 UTC。
+H/index/open改写前逐字存through-R2115三档，只压缩已证导航；同时把最近五篇证明独立成行的单美元修为显示数学所需双美元，数学内容不改；任大相容支撑、全族变p Brauer和指定原反向非零仍未付，继续全部原任务。

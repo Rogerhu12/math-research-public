@@ -4,11 +4,13 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
-本次整理前逐字全文见[最新开放档](open-archive-2026-12-07-through-R2114-uniform-gaps.md)，内链全部旧档；仅压缩已证摘要与重复导航，所有未付段保留。
+本次整理前逐字全文见[最新开放档](open-archive-2026-12-07-through-R2115.md)，内链全部旧档；仅压缩已证摘要与重复导航，所有未付段保留。
 
 ## 当前必须保留的输入
 
-R2115已给所有原异常点的rank19自扭Kummer与精确检测次数：非零有理曲线评价须[D]∈pNS及p|g+1；低亏格/光滑有理路径不再作为候选。单个高权tautological类亦已证明零。仍须同一原对象的高亏格/非tautological消费者或全族变p Brauer界，见[完整证明](results/R2115-self-twist-brauer-detection-and-the-weight-of-the-original-point.md)；固定p或固定K界不支付这个存在量词。
+R2114分裂辅助指数已接到两个原标记类群和实际有理三下降矩阵，见[完整证明](results/R2114-split-auxiliary-orders-and-the-actual-rational-three-descent.md)。$t\ge N$，粗核下界至多一；仍缺这个指定矩阵的逆约束，非零Selmer/Sha不排异常p。一般指数、浅层及任大相容支撑继续。
+
+R2115已付原自扭Kummer的NS可除性、低亏格检测障碍和单高权tautological零。仍须同一原对象的高亏格/非tautological消费者或全族变p Brauer界；固定p/K界不足，见[完整证明](results/R2115-self-twist-brauer-detection-and-the-weight-of-the-original-point.md)。
 
 R2113的双parity尖型包、中央零及高度二择已付，完整范围见正式正文。仍缺指定原θ的反向非消失：大Δ时每个CM有向旗的θ加权和可能抵消，普通类数平均或升p标记不支付此门。旧小Δ实窗不重计；真深2/另一大p只迫全SC系统承载原点，不消孤立大p。
 

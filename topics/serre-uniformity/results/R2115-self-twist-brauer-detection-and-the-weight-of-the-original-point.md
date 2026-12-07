@@ -19,23 +19,23 @@ Let $E/\mathbb Q$ be non-CM and let $p>37$ be an exceptional prime. Put $K=\over
 ## 1. A rank-19 surface at every original point
 
 In the usual nonsplit Cartan basis $E[p]=\mathbb F_{p^2}$, choose any $t\ne0$ with $t^p=-t$. Multiplication by $t$ commutes with rotations and anticommutes with the semilinear elements. It therefore gives a genuine $\mathbb Q$-rational isomorphism of finite group schemes
-$
+$$
                  t:E[p]\longrightarrow E'[p].
-$
+$$
 The full Cartan-normalizer description of Furio–Lombardo, Theorem 1.5, gives dimension one for this space of homomorphisms over $\mathbb F_p$. Concretely the commuting algebra of the rotations is $\mathbb F_{p^2}$, and conjugation negates exactly its trace-zero line. Its determinant is $N(t)=-t^2$, with $t^2$ a nonsquare in $\mathbb F_p^\times$. Thus the map cannot be rescaled over $\mathbb F_p$ to have multiplier $-1$. This is also Frengley's odd-level quadratic twist-type congruence (Proposition 3.4). It rules out a principal product-polarized Frey–Kani gluing over $\mathbb Q$ by this particular graph.
 
 Set
-$
+$$
           A=E\times E',\qquad Y=\operatorname{Kum}(A).
-$
+$$
 The geometric group $\operatorname{Hom}(\bar E,\bar E')=\mathbb Z$ has character $\epsilon$; its reduction modulo $p$ has no rational invariants. The product formula of Skorobogatov–Zarhin, Proposition 3.3, and their odd-primary Kummer pullback, Theorem 2.4, give an arithmetic class $\beta\in\operatorname{Br}(Y)[p]$ with nonzero geometric image. Choose the normalized lift given by the cup of the two multiplication-by-$p$ torsors using $t$ and the Weil pairing, pulled back through the blowup and descended by the involution. Equivalently take one half of the corestriction on the open double cover. Restriction multiplies residues at the branch divisor by the ramification index two. Its invertibility modulo p and purity therefore extend the odd class, and the double pullback recovers the original cup. Along a split two-torsion point of the product the cup evaluates to zero since its two point Kummer classes vanish. The projective exceptional line of the blowup maps isomorphically to its image on the Kummer resolution, since minus identity acts by a scalar on its tangent space. Thus the restriction of the normalized $\beta$ to every exceptional line is zero over the field of that point. This fixes the choice of constants used below.
 
 Over $K$ the two factors are isomorphic. In the product $E^2$ the factors and the diagonal generate the geometric Néron–Severi lattice. The factors span $U$, and the diagonal minus their sum gives a perpendicular vector of square $-2$. The integral Künneth description $H^2(E^2,\mathbb Z)\simeq U^3$, or the two symplectic bases on $H^1(E,\mathbb Z)$, gives $T(E^2)=U\oplus\langle2\rangle$. The Kummer formula $T(Y)=T(E^2)(2)$ yields
-$
+$$
  \operatorname{rk}\operatorname{NS}(\bar Y)=19,\qquad
  T(Y)=U(2)\oplus\langle4\rangle,\qquad
  |\operatorname{disc}\operatorname{NS}(\bar Y)|=16 .
-$
+$$
 No bound here uses the discriminant of $K$. Conversely the unconditional bound in Várilly-Alvarado–Viray, Theorem 1.8, assumes an actual cyclic isogeny over $\mathbb Q$ between the two elliptic factors. Our two factors have $\operatorname{Hom}_{\mathbb Q}(E,E')=0$. Their Theorem 1.3 relates the larger uniform Brauer problem to uniform bounds on abelian division fields over fields of bounded degree, while Corollary 1.6 fixes the prime first. These fixed-prime and actual-isogeny statements give no absolute varying-prime bound here.
 
 ## 2. Which rational curves can carry a nonzero evaluation?
@@ -55,9 +55,9 @@ Hence every smooth rational $(-2)$-curve on $Y$, including any section on an ell
 ## 3. Why the original point does not supply a single arbitrary coefficient weight
 
 Let $r=k-2>0$, let $V=H^1_{\mathrm{\acute et}}(\bar E,\mathbb Q_\ell)$ for any fixed coefficient prime, and let $W$ be any finite-image coefficient representation, including an actual Artin representation coming from the markings. For every finite extension $L/\mathbb Q$ and every Tate shift $a$,
-$
+$$
           \left(\operatorname{Sym}^r V(a)\otimes W\right)^{G_L}=0 .
-$
+$$
 Indeed pass to a finite extension trivializing $W$. The non-CM open-image theorem implies the Zariski closure on $V$ contains $\mathrm{SL}_2$ even after this base change. Tate shifts are trivial on $\mathrm{SL}_2$ and its characteristic-zero irreducible $\operatorname{Sym}^r$ has no invariant vector. In particular no ordinary algebraic cycle in the fibre of the weight-$k$ Kuga–Sato family at this original point supplies a *nonzero cycle class* in the single indicated coefficient summand.
 
 For the cycles that one can make directly from the marked point there is a Chow-level statement. In powers of $E$ use coordinate origins, graphs of integer homomorphisms, pairwise diagonals, and translations of these constructions by marked torsion points. A translated diagonal divisor is a pullback of a torsion point divisor on $E$, rationally equivalent over $\mathbb Q$-coefficients to the corresponding origin divisor. Products, pullbacks and pushforwards of these cycles by homomorphisms and permutations are symmetrically distinguished in the sense of O'Sullivan, Theorem 6.2.5 and its functoriality. The usual $h^1$ and Schur projectors preserve this subspace. Its map to numerical classes is injective; the vanishing of the preceding cohomological projection therefore makes the indicated projected tautological cycle itself zero with rational coefficients. This does not assert the vanishing of every homologically trivial higher Chow cycle or Abel–Jacobi class. Such a class would require a separate construction with the original point and a separate nonvanishing theorem.
@@ -65,12 +65,12 @@ For the cycles that one can make directly from the marked point there is a Chow-
 Pairing two copies of the same high coefficient changes the assertion. After killing finite Artin characters, the invariant space of $\operatorname{Sym}^r V\otimes(\operatorname{Sym}^r V)^\vee$ is its scalar line by Schur's lemma. Multiplying the previous weight-two point class by the identity correspondence inserts exactly this scalar component. Its projection onto the trace-zero component vanishes. Alternatively the diagonal between the fibre and an additional constant copy of $E^r$ retains a genuine varying $\operatorname{Sym}^r H^1(E)$ on the other side of the tensor; that Rankin problem has a new degree and conductor and is not the prescribed fixed Artin factor. Likewise a mod-$p$ invariant of the residual Cartan is a statement with finite coefficients, and does not lift the missing rational $\ell$-adic cycle. Thus an arbitrary-weight nonvanishing theorem does not contradict the original weight-two zero by any of these operations.
 
 There is an analytic factorization in the special case of a dihedral factor induced from an imaginary quadratic field $M$. In unitary normalization, for a finite order character $\chi$ of $M$ and a Hecke character $\psi$ of nonzero angular weight, restriction and induction give
-$
+$$
  \operatorname{AI}_M(\chi\psi^n)\otimes\operatorname{AI}_M(\psi^{-n})
  =
  \operatorname{AI}_M(\chi)\ \oplus\
  \operatorname{AI}_M\!\left(\chi(\psi/\psi^c)^n\right).
-$
+$$
 Both nonzero angular weights give CM forms of the same increasing holomorphic weight at the archimedean place, using conjugation to exchange the two signs. If $L(g\otimes\operatorname{AI}_M\chi,1/2)=0$, all these central triple products vanish by factorization, regardless of $n$. A reverse application would need a nonvanishing result for precisely this correlated pair, retaining the same $g$ and the fixed factor. For an irreducible three-dimensional octahedral Artin factor the two summands in the displayed identity both have degree two, so the identity does not realize that factor.
 
 ## Primary references
