@@ -1,4 +1,4 @@
-name: Price the small-radius positive collars of the actual phase-constrained steps
+name: Price the positive collars with the signed elliptic denominator
 on:
   push:
     paths:

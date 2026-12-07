@@ -23,7 +23,7 @@ function cell(fs,P){const z=[fs.Btt,fs.Bst,fs.Bss,fs.W,fs.v,fs.va,fs.p].map(x=>s
    return up(sum*7.527);}
  // Derivative bounds in the true physical angle on the whole closed cell.
  const dw=harmonicDerivative(fs.W),dv=harmonicDerivative(fs.v);
- for(let n=0;n<=H;n++){const [C,Mix,X,W0,v0,va,p]=z.map(q=>field(q,n)),W=B.add(W0,B.scale(cc,2)),v=B.add(v0,cc),b=B.sqrtInverse(W),f=B.multiply(b,B.multiply(b,b)),Fc=B.multiply(F,B.inverse(C)),
+ for(let n=0;n<=H;n++){const [C,Mix,X,W0,v0,va,p]=z.map(q=>field(q,n)),W=B.add(W0,B.scale(cc,2)),v=B.add(v0,cc),b=B.sqrtInverse(W),f=B.multiply(b,B.multiply(b,b)),Fc=B.multiply(F,B.inverse(B.scale(C,-1))),
   facV=B.multiply(f,B.add(B.scale(K,2),B.scale(B.multiply(F,B.multiply(b,b)),3))),
   G0=B.multiply(f,B.scale(B.add(B.add(X,C),B.scale(B.multiply(K,v),2)),-2)),
   // Coefficient of the constant northern log-radius profile per unit amplitude,
