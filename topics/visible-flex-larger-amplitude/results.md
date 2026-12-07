@@ -6,6 +6,7 @@
 
 ## 逐项完整证明
 
+- [R1393](results/R1393-signed-phase-height-barrier-on-a-convex-flat-core-disk.md)：凸平核正环带的有号相移高度障碍与完整四冷输入核；真平核公式已付，负曲率连接及整闭返回仍开。
 - [R1392](results/R1392-embedded-umbilic-overhanging-caps-and-a-same-metric-twofold-family.md)：同rim三数据的完整嵌入正帽与同g、脐极、真实像变的D2光滑帽族；仍须与北肩全圈焊接及整闭几何。
 - [R1391](results/R1391-angular-compactness-for-a-fixed-mixed-curvature-belt.md)：固定g全肩角尾与积分Codazzi残差的强C²极限；统一尾假设及同体几何仍待付。
 - [R1390](results/R1390-a-twofold-near-umbilic-polar-disk-with-a-genuine-flat-grip.md)：充分近脐D2极盘的真平握；定量邻域和全闭返回仍待付。
