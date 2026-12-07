@@ -18,7 +18,7 @@
 
 [R1396](results/R1396-threefold-polar-disk-with-a-strong-negative-rim.md)是C=−.38,b0=.05,S=2.96的真解析C3北盘：完整Gauss/Codazzi、极点及整个盘嵌入已证明；842有理径格给全角C<2.504798，三标>.8133106406。独立全Cartesian浮点Q128×300实G4.7411e−10；连续星形核全域支撑正。短轴闭延拓必须反向转动>.48；单负袖接一只全正南盘不够。盘不是闭体，开放盘的reach不冒闭面reach。新弱北(C=−.55,.15,2.475)与(C=−.65,.1,3)各是另一个输入，须重算宏标和全几何。
 
-[R1398](results/R1398-the-full-second-angular-return-on-a-rotational-meridian.md)给受迫二阶全两态返回，以及任有限幅实际XYZ的逐角Wronskian恒等式/Gram缺陷界；均值行与所有子区间仍须付，两个端矩不冒全域Gauss或真闭体。
+[R1398](results/R1398-the-full-second-angular-return-on-a-rotational-meridian.md)给受迫二阶全两态返回、任有限幅实际XYZ的逐角Wronskian恒等式/Gram缺陷界，并导出第三阶共振的显式正常位移核与必要物理幅度；纯切向mean严格无效；均值行与所有子区间仍须付，两个端矩不冒全域Gauss或真闭体。
 
 [R1400](results/R1400-threefold-whole-sphere-codazzi-kernels-and-physical-tail-bound.md)专化R940B11，付同全S²一径矩、双极显式Codazzi核/紧区间公式/无穷角光滑尾及保护口迫高II谱；未给非线性逆，固定有限频仍受R1238/R938限制。
 [R1401](results/R1401-a-closed-cartesian-sphere-from-a-controlled-gauss-residual.md)从严格Codazzi的全Gauss残差构造真正闭XYZ，双极各自积分、单姿平滑接，给所有三Gram及含全角Gauss一阶导数的真实曲率界；几何和像变仍须同成品另证。
@@ -49,4 +49,4 @@ R1377闭宏/像变/reach但G.003807；R1381宏精确开带有768边界边；R136
 [完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146两份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
 在4f658eff由完整非递归树差精确计本题199928231B；其后仅Run146保全6559B和两删除120063B，ac3088cf为199814727B。新源继续计预算；不存派生数组、不切块、不改历史。
 
-恢复后实际pull/read（每次立即比较三规）：`049d888ec26766e97eaa86803952b1886033805e`、`ede6ece741ae85f723faafbabcaf901692e9eff8`、`72ac6e715bb3a14677dd505760ba49ae542ce916`、`b46b36112c90d7ec6ba3b9ee817e7c6352423dbd`、根最近成功 `ade57d39f953534c6916ba5850c8f4b0077c5c49`，随后磁盘满失败仍立即比 `ae870d2323fe466b4a064be6603ee6c5f1ccb1f1`；global独立 `39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40`。均空差，全部更早实际链见上述f7fc73c固定H。
+恢复后实际pull/read（每次立即比较三规）：`3254741194eed70eb5c8ff2e6c9efe412548af51`、`049d888ec26766e97eaa86803952b1886033805e`、`ede6ece741ae85f723faafbabcaf901692e9eff8`、`72ac6e715bb3a14677dd505760ba49ae542ce916`、`b46b36112c90d7ec6ba3b9ee817e7c6352423dbd`、根最近成功 `ade57d39f953534c6916ba5850c8f4b0077c5c49`，随后磁盘满失败仍立即比 `ae870d2323fe466b4a064be6603ee6c5f1ccb1f1`；global独立 `39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40`。均空差，全部更早实际链见上述f7fc73c固定H。
