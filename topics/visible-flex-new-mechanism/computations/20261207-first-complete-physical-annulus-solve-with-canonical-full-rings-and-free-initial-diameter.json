@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r940_solve_the_complete_actual_physical_annuli_with_full_ring_metric_cones_and_a_free_initial_diameter.py",
-  "source_git_blob": "c5aae23337208374834de4dcdd9c4be89e98c968",
+  "source_git_blob": "164db0bef5193ce9c89dd072e7d153349c4f1657",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -68,5 +68,14 @@
   "new_geometry_sites_per_trial": 32,
   "maximum_new_metric_sites": 128,
   "maximum_new_geometry_sites": 128,
-  "scope": "First genuine full XYZ physical solve on the completed 540930-vertex reference with both exact saddle shoulders and both actual positive-curvature hard polar cores. Restore the complete physical field and full true soft-mask jets; do not repeat any Cauchy shoulder, cap generation, geometry enclosure, or old coordinate fit. Eliminate Q and radial density by the canonical complete-ring arclength/area construction. Every selected ring retains all 256 true angular nodes; all ring integrals and the phase are differentiated. Batch the entire physical Jacobian and audit it against its independent JVP/VJP, including two native full-ring audits and both real pole charts in geometry. Optimize two full log-matrix cones at selected sites with all three curvature/rank PSD pencils and true capsule support/diameter inequalities at selected physical sites. The actual initial diameter is free, with r=.1d+.001 as a construction budget; this does not already certify the old moving panel for a changed shape. Scale physical columns with true covariant second derivatives rather than artificial tangential coordinate acceleration. Save every proposed direction. Accept only a decreasing full-mesh absolute log spectrum together with every full finite physical inequality, preserved hard two-jets, and positive physical mesh faces. No extra expansive-error monotonicity gate. Full-ring quadrature and sampled geometry still require fixed-parameter continuum refinement; no completion is asserted."
+  "scope": "First genuine full XYZ physical solve on the completed 540930-vertex reference with both exact saddle shoulders and both actual positive-curvature hard polar cores. Restore the complete physical field and full true soft-mask jets; do not repeat any Cauchy shoulder, cap generation, geometry enclosure, or old coordinate fit. Eliminate Q and radial density by the canonical complete-ring arclength/area construction. Every selected ring retains all 256 true angular nodes; all ring integrals and the phase are differentiated. Batch the entire physical Jacobian and audit it against its independent JVP/VJP, including two native full-ring audits and both real pole charts in geometry. Optimize two full log-matrix cones at selected sites with all three curvature/rank PSD pencils and true capsule support/diameter inequalities at selected physical sites. The actual initial diameter is free, with r=.1d+.001 as a construction budget; this does not already certify the old moving panel for a changed shape. Scale physical columns with true covariant second derivatives rather than artificial tangential coordinate acceleration. Save every proposed direction. Accept only a decreasing full-mesh absolute log spectrum together with every full finite physical inequality, preserved hard two-jets, and positive physical mesh faces. No extra expansive-error monotonicity gate. Full-ring quadrature and sampled geometry still require fixed-parameter continuum refinement; no completion is asserted.",
+  "continuation_of_failed_reader": {
+    "run": 47871378978,
+    "job": 146811464011,
+    "artifact": 16083041529,
+    "artifact_bytes": 432,
+    "artifact_sha256": "62bbcd8d68dfe1e9010c75085ba213422e86b003c686d3706eff44d724e81202",
+    "actual_failure": "The retained scalar soft mask has shape (2113,6), one true v-jet per complete material ring. The reader incorrectly required an already broadcast (2113,256,6,1) array. No metric audit, geometry evaluation, cone solve or physical step executed.",
+    "correction": "Broadcast each retained row to its actual complete angular ring after verifying s, ss and sv components are exactly zero. Preserve the v and vv derivatives unchanged; perform only the previously unexecuted scientific chain."
+  }
 }
