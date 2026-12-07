@@ -155,3 +155,7 @@
 - [真实近直径材料点的 30 步投影同胚及完整二阶导](results/R940-thirty-small-projected-maps-carry-two-nearly-diametral-materials-on-the-complete-34355-site-analytic-sphere-with-independent-second-jet-checks.md)。47834533362 保初厚度和整像，两标真弦由 4.344826 降至 1.719659；相对度量实峰 122.991，去标像差为零。
 
 - [初态与后时共同变形的非饱和对数度量拟合和中间时刻复核](results/R940-the-initial-and-later-shapes-of-the-near-diameter-sphere-move-together-in-the-unsaturated-metric-fit-and-an-intermediate-time-violates-a-geometric-bound.md)。47836033591 同时松开初形和全部正时世界坐标，六步后 37 时复核仍见几何违反，实峰相对度量 122.358。
+
+- [闭球与闭环面的有限材料角 Fourier 展开刚性](results/R940-a-closed-surface-with-a-rotational-metric-and-finite-angular-Fourier-coordinates-is-a-surface-of-revolution.md)。旋转型度量下，径均曲率联立全局 Hopf 微分迫使完整嵌入为旋转面。
+
+- [材料分支 Gauss 生成函数与整球唯一法向闭合方程](results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md)。五个完整实形已保存，最小真度量误差峰为 2.263×10⁻⁷，相应材料 RMS 下界为 .03827。大幅候选仍失败。
