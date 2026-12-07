@@ -1,0 +1,47 @@
+name: Validate only the new larger nonlinear cap cuts
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-flex-exact-r557-larger-cuts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  larger-cuts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R551-current-conformal-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-larger-current-cap-cuts*
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - name: Compare four new rows with the compact directed receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          old=$(git rev-parse HEAD)
+          git -c credential.helper= -c credential.helper='!gh auth git-credential' pull --rebase --no-stat origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          git diff --exit-code "$old" HEAD -- README.md topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          source=topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-larger-current-cap-cuts
+          node "$source.mjs" > "$RUNNER_TEMP/e68-larger-cuts.json"
+          cmp "$RUNNER_TEMP/e68-larger-cuts.json" "$source-receipt.json"
+          sha256sum "$RUNNER_TEMP/e68-larger-cuts.json"
+          cat "$RUNNER_TEMP/e68-larger-cuts.json"
