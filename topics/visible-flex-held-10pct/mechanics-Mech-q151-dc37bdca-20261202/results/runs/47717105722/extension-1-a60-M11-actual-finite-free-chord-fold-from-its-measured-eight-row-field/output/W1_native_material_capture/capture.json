@@ -1,0 +1,115 @@
+{
+  "plan_sha256": "585cec7b519aac424b5a12f86526f0e9df4f28810b564a755437992ca2550bda",
+  "entry_sha256": "e9b13484a23bc44cd681304879795a986cd7b7bf940c40f9ee2a23d5e2ebe1d4",
+  "producing_run": "47717105722",
+  "attempt": "1",
+  "job": "compute",
+  "case": "a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field",
+  "source_sha": "4f10b2a19efdf7b305a74f2693211977883e549d",
+  "runtime_scope": "These runtime settings belong to the capture interpreter. A subprocess that generated this cache may have selected a different CPU dispatch.",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "machine": "x86_64",
+    "cpu": {
+      "model": "AMD EPYC 9V74 80-Core Processor",
+      "numpy_active": [
+        "MMX",
+        "SSE",
+        "SSE2",
+        "SSE3",
+        "SSSE3",
+        "SSE41",
+        "POPCNT",
+        "SSE42",
+        "AVX",
+        "F16C",
+        "FMA3",
+        "AVX2",
+        "AVX512F",
+        "AVX512CD",
+        "AVX512VPOPCNTDQ",
+        "AVX512VL",
+        "AVX512BW",
+        "AVX512DQ",
+        "AVX512VNNI",
+        "AVX512IFMA",
+        "AVX512VBMI",
+        "AVX512VBMI2",
+        "AVX512BITALG",
+        "AVX512_SKX",
+        "AVX512_CLX",
+        "AVX512_CNL",
+        "AVX512_ICL"
+      ]
+    },
+    "runner_os": "Linux",
+    "image_version": "20261129.15.1",
+    "core": null,
+    "numpy_disabled_cpu_features": null
+  },
+  "cases": [
+    {
+      "relative_path": "native/ritzgrid6_48_128_0.05000_2.npz",
+      "bytes": 14557000,
+      "cache_sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40",
+      "charts": {
+        "shoulder/1": {
+          "material": "4fac422917c86dafee2766bafcf9e70bcd570419d28af759b2f91c59eb53acf9",
+          "q": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+          "rows": 200,
+          "material_exact": true,
+          "q_exact": true
+        },
+        "cap/1": {
+          "material": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2",
+          "q": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+          "rows": 32,
+          "material_exact": true,
+          "q_exact": true
+        },
+        "shoulder/-1": {
+          "material": "69939f435ea740223fbb2707b056fe294af2b9e1160e33259358ac99d8a66b0d",
+          "q": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+          "rows": 200,
+          "material_exact": true,
+          "q_exact": true
+        },
+        "cap/-1": {
+          "material": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59",
+          "q": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+          "rows": 32,
+          "material_exact": true,
+          "q_exact": true
+        }
+      },
+      "candidate_native_13_sha256": {
+        "q": "e127bb9b8e60a4cd5b39f0a863e324cdde91d121071761859a3efa2b9c2b208b",
+        "w": "fc2cc36fbe0216ba43d6761df238990e1d84251f84be72b09c43ac1d4da6e6c4",
+        "d": "fab90de4486500c52dbe0b79fffd7059faef94ef9694dcfed3a950464775a44c",
+        "dq": "b7a93903f95d991f33cfcce997a0f7c92c11555db6a285e80c9aea2e6f840489",
+        "dqq": "01229014efef4979b4533f6319f436e107764f2b42a069b9ea0d89f2b44e3c76",
+        "side": "4e7277b61fb7f956060d4d14439fc32f3181d4f1ad6ccc4d64f213d9ee947be1",
+        "polar": "6f66fe01bac009c8ad4716527ed411e8dd75adcb2c699e89ec81012329dde101",
+        "polq": "88af9d837d41baf5bf3c5808278bcea5ee2bb308badd7b795a9c0c38985fbe6d",
+        "polqq": "3f80081f3ce384d1885715dee059e172368e58a7be8ddd3a11cc563532fd6c0e",
+        "y0": "a88ac7cef218aad20b0b667200296952991e70e6f64a8a37714c0e0b87ee17b8",
+        "yr": "9697611b41c2a5e28178acf40e52dcd9037bfc5fee40b96e9b575e7313c234f9",
+        "samples": "03ffa90370489d965775556e57e1cbf27560077f31cfedd550ade542a840e43a",
+        "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+      },
+      "u_origin": "reconstructed using the original Grid angular formula",
+      "outcome": "all four material fields and radial coordinates matched",
+      "archive_member": "ritzgrid6_48_128_0.05000_2.npz",
+      "archive_bytes": 14557000,
+      "archive_sha256": "5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40"
+    }
+  ],
+  "captured": true,
+  "new_equilibria": 0,
+  "new_integrations": 0,
+  "original_carrier_sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051",
+  "grid": "ritzgrid6_48_128_0.05000_2.npz",
+  "scope": "Historical equality is tested on the four material arrays and their radial nodes. Other cache identities are newly measured."
+}
