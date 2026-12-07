@@ -1,0 +1,45 @@
+{
+  "run": 47725110532,
+  "job": 146321448408,
+  "time": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "results": [
+    {
+      "m": 3,
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "bodyL2": 7.62e-9,
+      "leaves": 4789,
+      "rates": [
+        0.5,
+        0.75,
+        1,
+        1.5
+      ],
+      "closedHalfAngles": 1024,
+      "radialOverW": 1.8415274573251629e-7,
+      "mixedOverW2": 0.0000012263651382344013,
+      "fullFieldRiesz": [
+        5.389806053527759,
+        36.585194082328094
+      ]
+    },
+    {
+      "m": 7,
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "bodyL2": 7.62e-9,
+      "leaves": 4789,
+      "rates": [
+        0.5,
+        0.75,
+        1,
+        1.5
+      ],
+      "closedHalfAngles": 1024,
+      "radialOverW": 5.2526224285892e-7,
+      "mixedOverW2": 0.000007783981707929519,
+      "fullFieldRiesz": [
+        13.243855861464521,
+        197.40162824969633
+      ]
+    }
+  ]
+}

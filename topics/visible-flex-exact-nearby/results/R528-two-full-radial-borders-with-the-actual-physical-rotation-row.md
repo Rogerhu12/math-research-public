@@ -91,3 +91,45 @@ $$
 For the particular currently known old-block corrections the corresponding bounds on $|\delta\xi|$ are $.000247$ and $.000296$. The available finite physical interval here is $.000020$ in each direction.
 
 [Complete compact trial and signed moment validator](../notes/2026-12-07-e68bc6c3-R487-compact-primal-phase-column.mjs) · [Projected vectors and true full shell receipts](../notes/2026-12-07-e68bc6c3-R487-compact-primal-phase-column-receipt.json)
+
+
+## A common smooth control whose two particular metric steps stay inside the type window
+
+Use a single log-radius direction $d=h^2\psi((R-\tau)/h)$ with $h=a=1/256$, $\ell=7/32$ and $\epsilon=1/1024$. In the dimensionless variable take the piecewise constant function $s$ with successive values $+1,-1,+1$ on intervals of lengths $\ell,2\ell,\ell$ starting at $a$, zero elsewhere. Convolve $s$ with any fixed nonnegative smooth unit-mass kernel supported in $[0,\epsilon]$ and let $\psi$ be its double primitive from the left. Both moments $\int s$ and $\int y s$ vanish. Hence $\psi$ is smooth and supported in $[a,a+4\ell+\epsilon]$. The unsmoothed primitives are nonnegative for the second primitive and have one interior sign change for the first. Direct integration and contraction under convolution give
+$$
+ \|\psi''\|_\infty\le1,\quad \|\psi'\|_\infty\le\ell,\quad
+ \|\psi'\|_1\le2\ell^2,\quad \|\psi'\|_2^2\le4\ell^3/3,\quad
+ \|\psi\|_\infty\le\ell^2,\quad \|\psi\|_1=2\ell^3,\quad \|\psi\|_2^2\le2\ell^5 .
+$$
+
+For the singular optical term use the same true north endpoint and R516 endpoint derivative as in the first part. For each of the three constant intervals divide into 256 equal pieces and enlarge each integration argument on the right by $\epsilon$. Evaluating $1/\sqrt{-k(R-hy)/h}$ on those closed boxes encloses every translated step entering the convolution. On the whole interval up to the genuine root, the bound for $|uX/C+Fv_\tau/(CW)|$ is $.022666998$ by the full angle boxes, so the positive and negative mass in the leading integral can respectively be multiplied by $\exp(-A h(a+4\ell+\epsilon))$ and $\exp(A h(a+4\ell+\epsilon))$. The regular terms are bounded by
+$$
+ e^{Ah(a+4\ell+\epsilon)}\left(39h^2\cdot2\ell^2+109h^3\cdot2\ell^3\right).
+$$
+Multiplication by the genuine two-foot endpoint weight $2\cdot .88967364/1.154693$ gives the physical direct lower bound $.01160106138$. In the actual support $w>1.59065983$ and $-k>.00003360192$. Thus every $|\xi|\le.000024$ preserves negative sign there and the unperturbed metric and germs elsewhere.
+
+The compact trial from the previous section, tested on all 65 intersecting meridional pieces, gives the following estimates. The Riesz norm is the material $H^1$ norm including both real raw caps, two gauges and the normalized $\eta,\kappa$ unknowns.
+
+| actual finite angular block | compact-trial residual upper | phase feedback upper | signed Schur absolute lower | particular $|\delta\xi|$ upper |
+|---|---:|---:|---:|---:|
+| $j=0,\dots,3$ | $1.538362\,10^{-7}$ | $.001771126$ | $.0098299358$ | $7.525166\,10^{-6}$ |
+| $j=0,\dots,7$ | $1.795445\,10^{-7}$ | $.001393818$ | $.0102072440$ | $8.678192\,10^{-6}$ |
+
+Write $E_m$ for the compact-trial residual upper and use that its $\eta$ coordinate vanishes. The added $\eta$ component costs at most $|\delta\xi|M_mE_m/16$ above the earlier particular bound. Therefore $|\delta\eta|<1.941667\,10^{-9}$ or $2.115303\,10^{-9}$, respectively. Since $\sup |c_1'|/w^2<1833.044332$, the combined normalized logarithmic second metric derivative is below $6.534\,10^{-6}$ or $7.308\,10^{-6}$ after adding $|\delta\xi|/(1.59065983)^2$. Even on the shell, using the global $w<1.722$ gives the conservative unweighted change $|\delta k|\le1833.044332(1.722)^2|\delta\eta|+|\delta\xi|<.0000203$, below the proved local negative margin. Off the shell there is only the original allowed R487 $\eta$ change, and the southern parameter stays fixed. Thus the entire linear metric step stays in the two-turn family in both cases.
+
+These statements concern the particular Newton directions of the two finite angular systems at the R516 anchor. They use the same actual profile, with each system's own solution and scalar parameters. A nonlinear zero and the untruncated angular equations remain open.
+
+[Complete signed profile selection and compact trial](../notes/2026-12-07-e68bc6c3-R487-broad-positive-negative-positive-phase-column.mjs) · [Selected true full-shell receipt](../notes/2026-12-07-e68bc6c3-R487-broad-phase-control-receipt.json)
+
+## Two derivatives of the original unbordered particular field on the negative band
+
+For the R517 correction before the new $\xi$ direction is added, the complete meridional weak equation also yields
+$$
+ \sup |z_\tau|/w <1.842\,10^{-7},\ 5.253\,10^{-7},
+ \qquad \sup |z_{\tau\theta}|/w^2 <1.227\,10^{-6},\ 7.784\,10^{-6},
+$$
+respectively. These are uniform over the true negative band and all angles. To evaluate $p(t)=D z'(t)+S z(t)$, use a test vanishing at both outer cuts whose one-sided limiting values differ by one at $t$. The left and right profiles at distance $d_s$ from the corresponding cut are proportional to $\pm e^{-\lambda|s-t|}(1-e^{-2\lambda d_s})/[2(1-e^{-2\lambda d_t})]$. The two integrations by parts retain the true signed metric and KW source projections and the derivative-test coefficient at $t$. Eliminate the remaining value $z(t)$ with the Neumann Green evaluation profile for $-\partial_\tau^2+o_j^2$, where $o_0=1,o_j=3j$ otherwise. Propagate the entrywise Gram matrix of these two tests over all 11906 radial leaves using the exponential recurrences with exact dyadic rates. Use the $1+9j^2$ material norm in the Gram integrand. The small matrix $D(t)$ is inverted by a full interval Neumann check before applying the angular evaluation vectors. The 4789 retained leaves cover both true endpoint circles. The body is written for $n_*+c_*1+\kappa_*e_\kappa$ to keep the two known source directions out of the estimate. The [transport checker](../notes/2026-12-07-e68bc6c3-R487-left-singular-particular-at-the-lock.mjs) bounds its product norm by the term called field there, before adding the positive constant-shift price. Both reported derivatives are unchanged by the shift. The actual body input is $7.620\,10^{-9}$ in the normalized material $L^2$ norm. The four rate choices are separate valid enclosures, so their cellwise minimum is valid.
+
+[Directed jumped tests and full angular cells](../notes/2026-12-07-e68bc6c3-R487-meridional-jump-dual.py) · [Two meridional receipts](../notes/2026-12-07-e68bc6c3-R487-meridional-jumps-receipt.json)
+
+The pure finite log-metric remainder of these two phase-selected steps, with the scalar and original metric parameter held at the anchor, is below $8.580\,10^{-15}$ and $1.142\,10^{-14}$ in the full material weak norm. [Exact determinant expansion and rational prices](../notes/2026-12-07-e68bc6c3-R487-broad-phase-gauss-remainder.md)

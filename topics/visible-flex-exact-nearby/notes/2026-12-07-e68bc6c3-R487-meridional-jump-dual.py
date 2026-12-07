@@ -101,7 +101,34 @@ def trig_cells(m,K=1024):
     ph=j*k;w=(np.pi/(2*K)+1e-15)*j
     c=cs(ph);ss=cs(K//2-ph)
     return [Ball(c,inflate(np.broadcast_to(w,c.shape)+1e-13)),Ball(-3*j*ss,inflate(3*j*(w+1e-13)+np.zeros_like(ss)))]
-def read_matrices(dest,m):
+
+def compact_profiles(t):
+    # The exact profile is the convolution of the centered two primitives with
+    # a fixed nonnegative unit mass supported on [0,1/1024]. On each full
+    # interval include every possible translation before estimating the hull.
+    h=1/256;a=1/256;ell=7/32;eps=1/1024
+    yl=(6.230920331077976-t[1:])/h-eps-2.e-11
+    yh=(6.230920331077981-t[:-1])/h+2.e-11
+    c=[np.zeros(len(yl)) for k in range(3)]
+    r=[np.zeros(len(yl)) for k in range(3)]
+    for i in np.where((yh>=a)&(yl<=a+4*ell))[0]:
+        lo,hi=max(a,yl[i]),min(a+4*ell,yh[i])
+        points=[lo,hi]+[a+x*ell for x in range(5) if lo<=a+x*ell<=hi]
+        q=[];qp=[]
+        for y in points:
+            v=[max(0.,y-a-b*ell) for b in [0,1,3,4]]
+            q.append(h*h*.5*(v[0]**2-2*v[1]**2+2*v[2]**2-v[3]**2))
+            qp.append(-h*(v[0]-2*v[1]+2*v[2]-v[3]))
+        qpp=[]
+        for l0,r0,k in [(-np.inf,a,0),(a,a+ell,1),(a+ell,a+3*ell,-1),(a+3*ell,a+4*ell,1),(a+4*ell,np.inf,0)]:
+            if yl[i]<=r0 and yh[i]>=l0:qpp.append(k)
+        if yl[i]<=a or yh[i]>=a+4*ell:q.append(0.);qp.append(0.)
+        for j,(xx,fee) in enumerate([(q,4.e-18),(qp,4.e-16),(qpp,1.e-14)]):
+            bl,br=min(xx)-fee,max(xx)+fee
+            c[j][i]=(bl+br)*.5;r[j][i]=max(c[j][i]-bl,br-c[j][i])+fee
+    return tuple(Ball(x,inflate(y)) for x,y in zip(c,r))
+
+def read_matrices(dest,m,phase=False):
     cl=np.asarray(json.loads((dest/"ritz-clock.json").read_text()),dtype=float)
     idx=cl[:,2].astype(int);t=np.r_[cl[:,0],cl[-1,1]];N=len(idx);j=np.arange(m+1)
     if np.any(cl[1:,0]!=cl[:-1,1]) or t[0]!=0 or t[-1]<11.96:raise ValueError('incomplete coefficient clock')
@@ -112,6 +139,9 @@ def read_matrices(dest,m):
         du=series(cl[:,a:a+4]);gv=series(cl[:,a+4:a+8])
         par.append((du[:,None]*x[:,4,:m+1],gv[:,None]*x[:,5,:m+1]+du[:,None]*x[:,6,:m+1]))
     par.append((Ball(np.zeros((N,m+1)),np.zeros((N,m+1))),x[:,7,:m+1]))
+    if phase:
+        d,dp,dpp=compact_profiles(t)
+        par.append((dp[:,None]*x[:,4,:m+1],d[:,None]*x[:,5,:m+1]+dp[:,None]*x[:,6,:m+1]))
     return t,D,S,G+V,par
 def whole_targets(values,where):return values[where]
 def weighted_gram(A,w):
@@ -131,7 +161,7 @@ def both_states(rates,h,Q,keep,reverse=False):
             z=midpoint_hull(lv,hv);co[inds[i]]=z.c;re[inds[i]]=z.r
         state=then
     return Ball(co,re)
-def functionals(dest,m,ratefactor,loaded):
+def functionals(dest,m,ratefactor,loaded,normal=None):
     t,D,S,G,par=loaded;e=m+1;j=np.arange(e);n=3*j
     o=np.where(j,3*j,1.).astype(float);lam=o*ratefactor
     rates=np.r_[lam,o];pair=rates[:,None]+rates[None,:]
@@ -160,7 +190,7 @@ def functionals(dest,m,ratefactor,loaded):
         # and frozen auxiliary amplitude. Each column includes its signed
         # value-test and derivative-test contributions.
         source=stack([A*bp+B*bq for bp,bq in par],axis=-1)
-        agg=both_states(lam[:,None]+np.zeros((e,3)),Hlen,source,keep,sign<0)*ct[:,:,None]
+        agg=both_states(lam[:,None]+np.zeros((e,len(par))),Hlen,source,keep,sign<0)*ct[:,:,None]
         param=agg if param is None else param+agg
     param=param-stack([bp[keep] for bp,bq in par],axis=-1)
     ident=np.broadcast_to(np.eye(e),(sum(keep),e,e))
@@ -173,6 +203,8 @@ def functionals(dest,m,ratefactor,loaded):
     fweight=Ball(weights/(lam),ROUND*weights/lam)/(den*den)
     GF=invD.T().matmul(invD*fweight[None,:,None])
     Hn=[3.264217e-8,3.908859e-8][m==7];Et=[1.602290e-9,1.814232e-9][m==7]
+    if normal is not None:
+        return second_jets(m,normal,keep,hit,t,invD,sm,lift,tot,param,fweight,zeta)
     angleResults=[];raw=[]
     for wave in zeta:
         result=np.zeros(len(hit));rawv=np.zeros(len(hit))
@@ -197,17 +229,84 @@ def functionals(dest,m,ratefactor,loaded):
             result[sl]=np.max(out,axis=1);rawv[sl]=np.max(hf,axis=1)
         angleResults.append(result);raw.append(rawv)
     return angleResults,raw
-def main(dest):
+def compare_clock(dest,m,loaded):
+    t,D,S,G,par=loaded;e=m+1;j=np.arange(e)
+    cl=np.asarray(json.loads((dest/"ritz-clock.json").read_text()));meta=np.asarray(json.loads((dest/"strong-jump-clock.json").read_text()))
+    keep=(t[1:]>4.67141821484562)&(t[:-1]<6.23092033107799)
+    # The extra-equal endpoint case is absent on the calibrated original clock.
+    if not np.array_equal(keep,(t[1:]>=4.67141821484562)&(t[:-1]<=6.23092033107799)):raise ValueError("turn unexpectedly equals a material knot")
+    order=np.argsort(meta[:,0]);meta=meta[order]
+    if not np.array_equal(t[:-1][keep],meta[:,0]) or not np.array_equal(t[1:][keep],meta[:,1]):raise ValueError("different true negative clocks")
+    small=np.fromfile(dest/"strong-jump-coefficients.bin","<f8").reshape(len(meta),3,15,2)[order]
+    h=Ball(small[:,:,:,0],small[:,:,:,1]);xall=np.memmap(dest/'ritz-coefficients.bin',dtype='<f8',mode='r',shape=(len(cl),8,15,4))
+    x=series(xall[cl[keep,2].astype(int)]);u=midpoint_hull(meta[:,6],meta[:,7]);w=midpoint_hull(meta[:,4],meta[:,5])
+    dc=midpoint_hull(meta[:,2],meta[:,3]);body=Ball(np.ones((len(meta),15))*0.,np.ones((len(meta),15))*1.31e-8)
+    # D and S are positive-conormal meridional and mixed matrices. A projected
+    # coefficient c acting against z_theta has the signed odd moment -c_j.
+    T=(-mat(h[:,0,:],j,0))-2*S[keep]
+    XF=x[:,2,:]+body;U=mat(XF,j,0)*(9*j*j)[None,None,:]+mat(-h[:,1,:],j,1)+mat(x[:,3,:],j,0)-mat(body,j,2)
+    # For the auxiliary frozen profile its global relative correction is
+    # charged to the signed body. The southern control has no support here.
+    eta=(par[0][1][keep]+series(cl[keep,3:7])[:,None]*h[:,2,:e])-dc[:,None]*x[:,4,:e]
+    aux=x[:,7,:e];zero=Ball(np.zeros((len(meta),e)),np.zeros((len(meta),e)))
+    fc=[eta,zero,aux]
+    if len(par)==4:
+        d,dp,dpp=compact_profiles(t)
+        fc.append(d[keep,None]*x[:,5,:e]+dp[keep,None]*(x[:,6,:e]+h[:,2,:e])-dpp[keep,None]*x[:,4,:e])
+    forcing=stack(fc,axis=-1)
+    return T,U,u,w,forcing
+def second_jets(m,normal,keep,hit,t,invD,sm,lift,tot,param,fweight,zeta):
+    T,U,u,w,forcing=normal;e=m+1;j=np.arange(e);nn=3*j
+    ide=np.broadcast_to(np.eye(e),(len(hit),e,e));I=Ball(ide,np.zeros_like(ide));Zero=Ball(np.zeros_like(ide),np.zeros_like(ide))
+    E=Ball(np.broadcast_to(np.diag(1/np.where(j,2.,1.)),ide.shape),np.zeros_like(ide))
+    Hn=[3.264217e-8,3.908859e-8][m==7];Et=[1.602290e-9,1.814232e-9][m==7]
+    phase=forcing.c.shape[-1]==4
+    Xi=[7.525166e-6,8.678192e-6][m==7] if phase else 0.
+    if phase:
+        Hn=inflate(Hn+Xi*[.000781874,.000615376][m==7])
+        Et=[1.941667e-9,2.115303e-9][m==7]
+    scenarios=[(T.T().matmul(invD),U.T().matmul(invD),zeta[0],True),
+               (T.T().matmul(invD)-I*u[:,None,None],U.T().matmul(invD),zeta[0],True),
+               (I,-I*u[:,None,None],zeta[1],False),
+               (I*u[:,None,None],I*(-nn*nn)[None,:,None],zeta[0],False)]
+    output=[];raw=[]
+    for V0,V1,wave,normal_source in scenarios:
+        A=invD.matmul(V0)
+        L=cat([A,sm.matmul(A)-V1],axis=-2)
+        GE=L.T().matmul(tot).matmul(L);PE=A.T().matmul(param);GF=A.T().matmul(A*fweight[None,:,None])
+        if normal_source:PE=PE+invD.T().matmul(forcing)
+        PF=invD.T().matmul(E).matmul(invD)
+        vals=[];rprice=[]
+        for i in range(0,len(hit),16):
+            sl=slice(i,min(i+16,len(hit)))
+            def quad(Q):
+                z=Q[sl].matmul(wave)*wave
+                return inflate(np.sqrt(np.maximum(0.,z.c.sum(axis=1)+inflate(np.sum(z.r+ROUND*abs(z.c),axis=1)))))
+            def mag(k):return PE[sl,:,k,None].T().matmul(wave).mag()[:,0,:]
+            a=quad(GE);b=mag(0);c=mag(2);nu=mag(1);v=quad(GF)
+            compact=mag(3)*Xi if phase else 0.
+            known=1.14e-8*quad(PF) if normal_source else 0.
+            full=inflate(np.minimum(Hn*np.sqrt(a*a+(b/16)**2+c*c),Hn*a+Et*b+Hn*c)+7.620e-9*v+7.860204e-10*nu+known+compact)
+            low=w.c[sl]-w.r[sl]-ROUND*abs(w.c[sl])
+            if np.any(low<.998):raise ValueError("physical weight outside the negative enclosure")
+            vals.extend(inflate(np.max(full,axis=1)/low**2));rprice.extend(inflate(np.max(a,axis=1)/low**2))
+        output.append(np.asarray(vals));raw.append(np.asarray(rprice))
+    return output,raw
+def main(dest,second=False,phase=False):
     output=[]
     for m in [3,7]:
-        data=read_matrices(dest,m);allvals=[];plain=[]
+        data=read_matrices(dest,m,phase);allvals=[];plain=[]
+        normal=compare_clock(dest,m,data) if second else None
         for factor in [.5,.75,1.,1.5]:
-            v,r=functionals(dest,m,factor,data)
+            v,r=functionals(dest,m,factor,data,normal)
             allvals.append(np.asarray(v));plain.append(np.asarray(r))
             print("JUMP_RATE",m,factor,[float(np.max(c)) for c in v],flush=True)
         v=np.min(np.asarray(allvals),axis=0);r=np.min(np.asarray(plain),axis=0)
+        if second:
+            output.append(dict(m=m,leaves=v.shape[1],phaseIncrementIncluded=phase,units="orthonormal physical Hessian at the lock",pureCoordinate=float(v[0].max()),normalNormal=float(v[1].max()),normalTangent=float(v[2].max()),tangentTangent=float(v[3].max()),weightedFieldRiesz=[float(z.max()) for z in r]))
+            continue
         output.append(dict(m=m,state='27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203',bodyL2=7.620e-9,leaves=v.shape[1],rates=[.5,.75,1.,1.5],closedHalfAngles=1024,
                           radialOverW=float(inflate(v[0].max()/.9987)),mixedOverW2=float(inflate(v[1].max()/.9987**2)),
                           fullFieldRiesz=[float(np.max(t)) for t in r]))
-    print("CONTINUOUS_MERIDIONAL_JUMPS "+json.dumps(output),flush=True)
-if __name__=='__main__':main(Path(sys.argv[1]))
+    print(("CONTINUOUS_ORTHONORMAL_HESSIAN " if second else "CONTINUOUS_MERIDIONAL_JUMPS ")+json.dumps(output),flush=True)
+if __name__=='__main__':main(Path(sys.argv[1]),'--second' in sys.argv,'--phase' in sys.argv)
