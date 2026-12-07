@@ -1,0 +1,8 @@
+{
+  "source_script": "scripts/r940_enclose_every_native_signed_ball_and_every_short_chord_of_the_full_twisted_disk_using_intrinsic_routes.py",
+  "source_git_blob": "abcc5da019457a61f7ad6f9f244abc5b3bffd0dc",
+  "dependency_blobs": {},
+  "bytes": 5739680,
+  "sha256": "44f86b9686c6b5c436cda11dd20b446a49190809d08dd4ddb5f0059ec9e9515f",
+  "definition": "Enumerate the complete continuous native disk product via directed true tangent-center interpolation or certified native geodesic paths. Independent signed-ball first-contact and full-phase near-chord gates; retain all unfinished pairs."
+}
