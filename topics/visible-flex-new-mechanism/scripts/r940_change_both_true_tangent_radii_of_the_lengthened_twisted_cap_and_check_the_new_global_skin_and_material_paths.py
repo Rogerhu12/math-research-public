@@ -26,8 +26,8 @@ def asymmetric_decomposition(A,R,outer_radius,seed=940,retain=False):
     simplices={1:edges,2:tris,3:T};maps={2:map_tri,3:map_tet};pts={}
     tree=cKDTree(X)
     for dim,ii in simplices.items():
-        c,rho,inside=circles(X,ii)
-        pts[dim]=dict(c=c,rho=rho,inside=inside)
+        centers,rho,inside=circles(X,ii)
+        pts[dim]=dict(c=centers,rho=rho,inside=inside)
     pts[1]["M"]=pts[1]["rho"]
     for dim in (2,3):
         d=pts[dim]
