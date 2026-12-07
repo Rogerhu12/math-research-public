@@ -1,0 +1,21 @@
+{
+  "upper_world_run": 47750499099,
+  "lower": {
+    "C": -1.05,
+    "d": 0,
+    "c0": 0.35,
+    "s": [
+      0.45,
+      0.6,
+      0.75,
+      0.9
+    ]
+  },
+  "orientation": "lower proper Q; physical outward +Q N; global F_s points into lower pole",
+  "phase": "whole set Rz(-tau) about eccentric upper rotation axis; independent lower material angle gamma*tau",
+  "source": {
+    "commit_sha": "7d82c12d6a0dd93e046bfa0f40204576ae52e73d"
+  },
+  "normal_radius": 0.375,
+  "diameter_ceiling": 3.75
+}
