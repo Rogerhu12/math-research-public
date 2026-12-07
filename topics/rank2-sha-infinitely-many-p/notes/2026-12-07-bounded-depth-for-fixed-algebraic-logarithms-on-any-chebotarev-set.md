@@ -85,4 +85,14 @@ Choose $d$ large, then $S$ large. Summing over the finitely many $\sigma,\gamma_
 
 For a true full-precision invariant $J_{p,E}$ a congruence $J_{p,E}\equiv b_p\log_p\gamma\bmod p^S$ with $v_{\mathfrak p}(b_p)=0$ on the chosen ray would suffice on its subset of bounded depth, provided $J_{p,E}\ne0$ implies finite usual $\Sha(E/\mathbf Q)[p^\infty]$. Likewise an integral fixed linear combination of logarithms may be combined into the logarithm of the fixed product if that product has infinite order. The $S$ in the comparison must be at least the bound obtained for that ray. The proposition applies to the separate norm-one fixed logarithms in R1228 and the neighbouring common-twist calculation. A congruence of this strength for the complete marked elliptic quantity has not been proved. An algebraic-coefficient linear form, a changing family of torsion fields of unbounded degree, and a single known residue modulo $p$ would require additional arguments.
 
+## Application to the actual odd term on the strong split ray
+
+Use the exact identity in [R1228](../results/R1228-the-original-source-as-two-unshifted-rank-zero-products.md). On its strong split ray the odd term has the coefficient $m=1-\bar\pi^{-1}$, with $\pi\bar\pi=p$ at the selected ordinary place. At any sufficiently large $p$ with $m$ a nonunit, $p$ divides $N(1-\bar\pi)=p+1-\mathrm{Tr}(\pi)$. Since $|\mathrm{Tr}(\pi)|\le2\sqrt p$, this forces $\mathrm{Tr}(\pi)=1$. In a fixed imaginary quadratic lattice the integers with trace one lie on a line, which contains only $O(\sqrt X)$ elements of norm at most $X$. Thus requiring that $m$ be a unit discards a set of prime density zero. In fact on any ray forcing an even trace the exception is empty at large $p$.
+
+Here $\rho=\omega^2\gamma/\bar\gamma$ with $\gamma=(7+\sqrt{-3})/2$. The ideals of $\gamma,\bar\gamma$ are the two distinct primes above $13$, so $\rho$ has infinite order. The proposition now applies to the actual odd term $m\log_p\rho$. Given any $\epsilon$ smaller than the density $\delta$ of the strong ray, there exists one integer $S$ such that $v_p(m\log_p\rho)<S$ on a subset of lower density $\delta-\epsilon$. The identity reads
+$
+-672\sqrt{-3}\,L_p(S_{\rm original})=m\log_p\rho+E_p .
+$
+If on all but a subset of upper density less than $\delta-\epsilon$ of that ray the actual even term $E_p$ were in $p^S\mathcal O$, this formula would give the required infinite nonvanishing for $E_{17}$. Only the stated density bound for the odd term is proved here. The even term remains the same complete four-integral expression of R1228.
+
 Session Astra-rank2-Sha-405cb21f-20261207.
