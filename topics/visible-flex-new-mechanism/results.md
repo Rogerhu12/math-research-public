@@ -85,3 +85,9 @@
 - [A closed non-tight torus with fixed material area, thick normal tube and macroscopic endpoint marks](results/R940-a-complete-area-registered-genus-one-motion-has-a-third-diameter-material-displacement-and-two-free-intrinsic-metric-components.md)
 - [Harmonic period registration, the reflection obstruction and a closed conformal movie with two marked points](results/R940-the-full-torus-harmonic-registration-and-a-conformal-closed-movie-with-two-material-marks-leave-one-scalar-density-to-match.md)
 - [Two nested plane sections cannot exchange on an exactly isometric thick torus even when only the endpoints admit reflection](results/R940-a-thick-closed-torus-cannot-interchange-its-two-nested-plane-sections-even-if-only-the-endpoints-have-a-mirror.md)
+
+- [The 176 real free labels and their 60,456 simultaneous spatial distance constraints at three phases](results/R940-many-free-nonreal-material-points-can-be-placed-jointly-in-the-necessary-rim-and-mutual-distance-balls-at-three-large-phases.md)
+
+- [First and last rim hits give three strictly short configurations on the genuine whole initial metric](results/R940-a-first-and-last-boundary-hit-transfers-the-complementary-cap-calibrations-to-strictly-short-joint-placements-on-the-actual-nonreal-sphere.md)
+
+- [The actual continuous interpolation of the 176 material neighborhoods and the full moving hard disk](results/R940-one-fixed-time-interpolation-of-many-free-material-patches-does-not-yet-certify-positive-radius-on-the-entire-nonreal-rim.md)
