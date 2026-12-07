@@ -1,0 +1,16 @@
+# Third meridional derivative on the two moving R549 turning collars
+
+Write the actual nonlinear solution as \(v_b+q_3+\Gamma a_3+z\) in the notation of [R549](../results/R549-a-full-radial-nonlinear-zero-through-physical-frequency-nine.md). Both moderate profiles vanish on the intervals below. The two true roots lie inside them by the [moving-root certificate](2026-12-07-e68bc6c3-R549-projected-moving-roots.md). For every material angle,
+
+| Physical time interval containing the true turn | Lower bound for the projected mass | Upper bound for \(|z_{\tau\tau\tau}|\) |
+|---|---:|---:|
+| \([4.671415214846,4.671442214845]\) | .76653 | .006914 |
+| \([6.230896331079,6.230923331077]\) | .33606 | .015769 |
+
+Additional physical angular derivatives of order \(p\) cost a factor \(9^p\). These conclusions concern the low scalar added by the nonlinear meridional solve. The explicitly known \(q_3\) and \(v_b\) derivatives must be added for the full scalar. The intervals include the entire inward collar of length \(2.39\,10^{-5}\) based at either new root.
+
+At fixed angle, the original scalar and metric give the real signed residual \(|F_b|<1.885\,10^{-9}\) everywhere by R497. The enclosed Taylor polynomials on the slightly larger cells give \(|F_b'''|<1371.043,91.448\), respectively. The centered difference across \(2h\), \(h\le2\,10^{-6}\), bounds \(|F_b'|\le 1.885000000001\,10^{-9}/h+\sup|F_b'''|h^2/6<.000943\). All difference points and their intervening intervals belong to one original scalar and smooth metric piece. This uses the signed nonlinear residual before taking angular absolute values.
+
+Differentiate the four genuine projected equations once. In \(\partial_\tau(w^2F/W^{3/2})\) the unknown \(z_{\tau\tau\tau}\) has coefficient \(C/W^{3/2}\), where \(C=B_{\theta\theta}\) has the unit-frame normalization. Delete just this unknown in the derivative, retaining the known \(q_3'''\). Compute the resulting finite change from the original field by propagating ordered pairs \((A,\Delta A)\), using the exact cross term \(\Delta A\Delta B\) in multiplication. The metric and all its signed \(\eta\) changes use directed Taylor evaluation, and the six field increments come from the 96 original meridional windows multiplied by 1.607, since twice the R549 ratio .803435 is smaller. The quintic bounds are those of the [turn germs](2026-12-07-e68bc6c3-R536-quintic-turn-germs.md). The term from the fixed auxiliary profile is included with \(|\delta\kappa|<3.006\,10^{-9}\), the bound 2 for its harmonic multiplier and 2.238 for its derivative from the two real root collars in R537. Its coefficient \(w^2\sqrt W/(4v^2)\) uses the R540 base. The positive multiplication lower bounds in the table survive orthogonal compression to \(E_3\). Apply the inverse in normalized \(L^2(d\theta/2\pi)\), then the finite Fourier evaluation bound \(\sqrt 7\). No radial derivative of the unknown trial is inferred from a mesh.
+
+The directed metric driver writes two temporary tables. Run the accompanying Python program from the material integral folder with those tables and the two hash-checked original scalar arrays. Its 27 overlapping closed time boxes on each side and 512 closed angular cells cover the stated intervals. The full finite-part phase also uses the region outside these collars.

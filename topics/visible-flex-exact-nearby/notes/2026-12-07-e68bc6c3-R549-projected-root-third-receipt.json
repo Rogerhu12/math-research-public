@@ -1,0 +1,21 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203 plus actual R549 correction",
+  "angularCells": 512,
+  "cellsPerTurn": 27,
+  "south": {
+    "massLower": 0.76653,
+    "FPureThirdUpper": 1371.043,
+    "FPureFirstUpper": 0.000943,
+    "remainingFinitePhysicalFPrimeChange": 0.000505,
+    "auxDerivativeUpper": 1.362,
+    "zThirdUpper": 0.006914
+  },
+  "north": {
+    "massLower": 0.33606,
+    "FPureThirdUpper": 91.448,
+    "FPureFirstUpper": 0.000943,
+    "remainingFinitePhysicalFPrimeChange": 0.00006354,
+    "auxDerivativeUpper": 2.187,
+    "zThirdUpper": 0.015769
+  }
+}
