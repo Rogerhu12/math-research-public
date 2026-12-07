@@ -1,10 +1,10 @@
 import {I,U,Z,fromFloat,add,sub,mul,div,scale,abs,exp,sqrt,sq,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {directedR487Metric} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
 
-export function projectedMovingRoots(data,old){
+export function projectedMovingRoots(data,old,selected=null){
  const opt={lambda:old.lambdaMetric,order:9};
  const m=directedR487Metric(data,{...opt,eta:old.eta}),m0=directedR487Metric(data,{...opt,eta:0}),m1=directedR487Metric(data,{...opt,eta:1});
- const radius=I('1.879e-10')[1],eta=[-radius,radius];
+ const radius=I(selected?.eta||'1.879e-10')[1],eta=[-radius,radius];
  function at(box){
   const x=sub(box,m.southJoin),B=m.evaluate(x,U,x),L=m0.evaluate(x,U,x),H=m1.evaluate(x,U,x);
   if([B,L,H].some(a=>abs(a.kError)||abs(a.uError)))throw Error('local germ contains a flat error');
@@ -23,7 +23,7 @@ export function projectedMovingRoots(data,old){
   const etaMax=[0n,radius],shift=[0n,raw],A=(...x)=>x.reduce(add,Z),P=(...x)=>x.reduce(mul,U);
   const oldW=i?[I('1.5927925183504474')[0],I('1.5927925183504532')[1]]:[I('1.0019709582258167')[0],I('1.0019709582258176')[1]],uAbs=[0n,abs(a.u[0])];
   const wLog=A(mul(I('1.235'),etaMax),mul(uAbs,shift)),newW=mul(oldW,exp([-wLog[1],wLog[1]]));
-  const v=I('9.605e-9'),zp=I(i?'6.655e-8':'9.430e-8'),za=I(i?'9.791e-9':'1.540e-8'),zC=I(i?'6.222e-8':'1.189e-7'),du=mul(etaMax,[0n,abs(a.vu[0])]),dg=mul(I('1.235'),etaMax);
+  const row=selected?.jets?.[i],v=I(row?.[0]||'9.605e-9'),zp=I(row?.[1]||(i?'6.655e-8':'9.430e-8')),za=I(row?.[2]||(i?'9.791e-9':'1.540e-8')),zC=I(row?.[5]||(i?'6.222e-8':'1.189e-7')),du=mul(etaMax,[0n,abs(a.vu[0])]),dg=mul(I('1.235'),etaMax);
   const dist=sqrt(add(sq(zp),sq(za))),grad=add(I('2.106'),dist);
   const dW=A(scale(v,2),P(add(I('4.212'),dist),dist),P(sq(grad),sub(exp(scale(dg,2)),U)));
   const dC=A(zC,P(div(grad,I('.995')),du),P(I('8.54'),sub(exp(scale(dg,2)),U)));
