@@ -134,3 +134,88 @@ The signs can be chosen simultaneously at all exceptional primes and all attaine
 [R2106](R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4-locus.md) 已完整排除任一接触在 $6$ 外立方和全部整 $J$，本稿不重复这些覆盖。它补的是剩余非整、两接触均任意时的同一真实商、全层 CM 比较、真裂极点深度界以及可变曲线族的固定超奇异集合。
 
 [R2107](R2107-one-rational-CM-curve-at-all-primitive-Cartan-depths.md) 在 primitive 短式有更强的同一有理 CM 曲线跨全部 $p$；本稿一般正平方 $c_4$ 不声称该更强跨素数同源类。各个 $p^h$ 的极点界不能在有限角色未统一时直接写成同一全 $P$ 的同样界。最后的 $P^4$ 接触之所以可统一，是实际 $K$ 固定以后每个极点的 $\chi_K(q)$ 本来就是同一个整数符号。大极点、两个 CM 接触剩余和一般平方类仍待处理。
+
+
+## 5. 应用补充：同一分母上的两个二次符号
+
+**状态：已证明；2026-12-07（台北）。** 设 \(u,v>0\)，\((u,v)=1\)、\((uv,6)=1\)、\(u\ne v\)，并设
+\[
+        J=-432\frac{(u^2-v^2)^2}{u^2v^2}.
+\]
+对每条该不变量的非 CM 有理曲线，令 \(P_5\) 为全部真实异常素数 \(p>37,\ p\equiv5\pmod {12}\) 各取一个实际整正规化深度 \(p^{h_p}\) 的乘积。则同一对整数同时满足
+\[
+ \frac uv\equiv\chi_{-4}(uv)\equiv\chi_{-3}(uv)\pmod {P_5}.
+\]
+故若 \(\chi_{12}(uv)=(3/uv)=-1\)，这个原分支完全为空。这里不限制两个接触或分母的素支撑，也不把某条辅助曲线的异常性移到原曲线。
+
+选任意 \(p_0>37,\ p_0\equiv5\bmod12\)，以及任意大的不同素数
+\[
+ r\equiv5\bmod12,\qquad s\equiv11\bmod12,\qquad
+ r\equiv s\equiv-1\bmod p_0 .
+\]
+则 \(u=r^{p_0},v=s^{p_0}\) 给出**原全部 \(p>37\) 满像**的非 CM 曲线。既约分母恰为 \(r^{2p_0}s^{2p_0}\)，Tate 惯性迫任意异常素数等于 \(p_0\)，两符号再排掉它。这两枚真极点均惰于原候选 \(M=\mathbf Q(\sqrt{-3})\)，因此不是前文真裂极点小界的改写。还可用独立 CRT 条件，使 \(u^2-v^2\) 与 \(u^2+v^2\) 各有任意大的素数恰一次；两个原接触遂各有六外估值二，R2106 的三次和四次充分条件均不满足。
+
+### 5.1 根审、旧结论与准确范围
+
+冻结源为 [两二次符号原稿](../notes/2026-12-07-two-quadratic-signs-on-the-same-denominator-of-a-square-c4-curve.md)，commit `5b6bc577229b0d893f00dc8ce12a65e90a72b08d`、blob `ce1c04c7f8a81c31ed920b452628f1e519277034`。root 全文逐字读取并独立核对以下接口；kummer 另作全链独核。以下保留完整证明。
+
+内陪集与 split Gaussian 代数的交为标量要在整层说明：若 \(x+yi\) 非标量，减去 \(x\)，按 \(y\) 的精确 \(p\)-赋值除去 \(p\)-幂；非裂整 Cartan 是饱和的，约化会含一个有两个不同 \(\mathbf F_p\) 特征值的非标量 \(i\)，矛盾。外陪集则整层迹零。四次扭 \(3\) 的比值正好给 \((3/q)=\chi_{-3}(q)\)（这些接触素数 \(q\equiv1\bmod4\)），故消掉原内外号，留下同一个高斯因子的实性。
+
+\((u+iv)/(1+i)\) 的范数为奇数，剩余单位由实、虚坐标的奇偶唯一决定到 \(\pm1\)：\(uv\equiv1\bmod4\) 时必须实，\(uv\equiv3\bmod4\) 时必须纯虚。这正给 \(\chi_{-4}(uv)\)，不能任意选择各素数的单位。另一边每个真实极点的号是固定的 \(\chi_{-3}\)，按 \(u,v\) 的真实指数相乘后得到第二同余。所有 \(p^{h_p}\) 共用这两个整数符号，故可直接合为 \(P_5\)。
+
+接触处高斯坐标的逐素及乘法原则已见 R2051；本节不另编号该原则。新增消费者是把它与**同一原分母**的 Tate 号比较，以及两枚均可变化的惰极点全素数族。只声称正文条件下的分支或整族排除；\(\chi_{12}(uv)=1\)、其他参数及 \(p\equiv11\bmod12\) 的一般情形仍须继续。无任何“所有其他局地检验都通过”的附加断言。
+
+### 5.2 冻结证明全文
+
+### Two quadratic signs on the same denominator of a square-\(c_4\) curve
+
+Let \(u,v\) be coprime positive integers, prime to six, with \(u\ne v\). Set
+\[
+ a=u^2,\quad b=-v^2,\quad S=u^2-v^2,\quad D=u^2+v^2,\quad
+ t=D/S,\qquad J=-432S^2/(uv)^2.
+\]
+The model \(E_t:y^2=x^3-3x+2t\) has \(j=J\) and square \(c_4=144\). For any non-CM rational curve with this invariant, an exceptional \(p>37\) with \(p\equiv5\bmod12\) requires
+\[
+                    \chi_{12}(uv)=(3/uv)=1.                         \tag{1}
+\]
+Here and below the symbols on odd composite arguments are Jacobi symbols. The argument proves two congruences modulo the product \(P_5\) of every attained \(p^{h_p}\) in this residue class, taking one depth per prime. The support of \(S,D,uv\) has no prescribed size.
+
+#### The same Gaussian product and the same Tate signs
+
+At such a prime the original Cartan field is \(M=\mathbf Q(\sqrt{-3})\). This follows directly from R1927, since the reduced denominator \((uv)^2\) is a square, \(J<1728\), and \(J-1728=-432D^2/(uv)^2\) has square class \(-3\). It also follows from the full two-field calculation for this square-\(c_4\) family. All the following congruences use this field on the same curve. [Two-field and full-depth calculation](../notes/2026-12-07-the-gaussian-or-eisenstein-pole-and-fixed-supersingular-reductions-for-square-c4.md)
+
+For every odd prime \(q\mid D\), one has \(q\equiv1\bmod4\), since \(q\nmid uv\) and \((u/v)^2=-1\bmod q\). Also \(D\equiv2\bmod3\), so \(q\ge5\). We have \(q\nmid S\), and \(E_t\) has good reduction \(A:y^2=x^3-3x\) at \(q\). The residual prime \(p\) cannot divide \(D\), since \(J\bmod p=1728\) would then be ordinary at \(p\equiv1\bmod4\), contrary to R294.
+
+Write \(\pi_q\) for the Frobenius of \(A_0:y^2=x^3-x\), in either Gaussian orientation. Its norm is \(q\). Its real coordinate is odd and its imaginary coordinate is even, since \(A_0[2]\) is rational and the Gaussian CM order acts faithfully modulo two. At each \(p^{h_p}\) we claim
+\[
+                         \pi_q=\bar\pi_q\bmod p^{h_p}.               \tag{2}
+\]
+For \(A\) the Frobenius differs from \(\pi_q\) by a Gaussian unit \(\epsilon\) with \(\epsilon^2=(3/q)\). Indeed \(A\) is the quartic twist by \(3\), and on a fourth root of \(3\) the square of the Frobenius twisting factor is the quadratic character of \(3\). Quadratic twists of the original \(E_t\) change neither eigenvalue ratio.
+
+At an outer Frobenius the trace is zero at the attained depth. At an inner Frobenius the endomorphism lies in the integral nonsplit Cartan modulo \(p^{h_p}\) and in the split Gaussian algebra. It is scalar there. In fact, writing it as \(x+yi\), if \(v_p(y)<h_p\), subtract \(x\) and divide by \(p^{v_p(y)}\) using the saturation of the integral Cartan. Modulo \(p\) the Cartan would contain the nonscalar \(i\) with distinct rational eigenvalues. Thus \((\epsilon\pi_q)/\overline{\epsilon\pi_q}\) equals \(\chi_{-3}(q)\) modulo \(p^{h_p}\). As \(q\equiv1\bmod4\), this character equals \((3/q)=\epsilon^2\), proving (2). This local statement and its multiplicativity on Gaussian norm factors are the square-denominator case of the earlier R2051 Gaussian-coordinate criterion.
+
+Now form the specific Gaussian integer
+\[
+           \alpha=\frac{u+iv}{1+i}=\frac{u+v}{2}+i\,\frac{v-u}{2}.
+\]
+Its norm \(D/2\) is odd, and every prime factor is one of the split primes just treated. Factor \(\alpha\) in \(\mathbf Z[i]\), taking the generators \(\pi_q,\bar\pi_q\) with odd real and even imaginary coordinate. Their product in this factorization is real modulo \(P_5\) by (2), and is \(1\bmod 2\mathbf Z[i]\). The remaining unit is real if \((u+v)/2\) is odd and purely imaginary otherwise. Thus
+\[
+                       u/v=\chi_{-4}(uv)\pmod{P_5}.                 \tag{3}
+\]
+The prime divisors of \(uv\) are precisely the genuine poles. Each such \(r\) satisfies \(r=\chi_{-3}(r)\bmod p^{h_p}\) by the integral Tate-line calculation. Multiplying with the actual exponents of \(u\) and \(v\), and dividing the resulting units, gives
+\[
+                       u/v=\chi_{-3}(uv)\pmod{P_5}.                 \tag{4}
+\]
+If \(P_5>1\), equality of the signs in (3) and (4) is equality over the integers. Their product is \(\chi_{12}(uv)\), proving (1).
+
+#### Two varying inert poles and complete surjectivity
+
+Fix any prime \(p_0>37\) with \(p_0\equiv5\bmod12\). By Dirichlet's theorem choose distinct, arbitrarily large primes
+\[
+ r\equiv5\bmod12,\qquad s\equiv11\bmod12,\qquad
+ r\equiv s\equiv-1\bmod p_0 .
+\]
+Set \(u=r^{p_0}\), \(v=s^{p_0}\). The reduced denominator of \(J\) is exactly \(r^{2p_0}s^{2p_0}\), so \(J\) is nonintegral and the curve is non-CM. Any original exceptional prime above \(37\) must divide each pole order by the Tate inertia criterion (and cannot itself be a pole by R2). Thus only \(p_0\) is possible. Both poles are inert in the proposed \(M\), and both satisfy its required norm residue \(-1\bmod p_0\). But \(\chi_{12}(uv)=(3/r)(3/s)=-1\). Equation (1) eliminates \(p_0\) as well. Every rational curve with any of these invariants has full image at every prime above \(37\).
+
+Even the two independent cubic and fourth-power contact tests in R2106 can both be inapplicable on this family. Choose two additional large primes \(\ell_1,\ell_2\nmid6p_0\), with \(\ell_2\equiv1\bmod4\). In the preceding construction require \(r/s\equiv1+\ell_1\bmod\ell_1^2\); this gives \(v_{\ell_1}(S)=1\). At \(\ell_2\) choose a fourth root of unity of order four as the residue for \(r/s\). It is a simple root of \(Z^{2p_0}+1\) there, so choose any lift other than its unique root modulo \(\ell_2^2\). This gives \(v_{\ell_2}(D)=1\). The additional congruences are compatible with the two prime choices by CRT. Both reduced contact numerators now have a valuation two away from six. The Gaussian product and the two Tate signs still apply.
+
