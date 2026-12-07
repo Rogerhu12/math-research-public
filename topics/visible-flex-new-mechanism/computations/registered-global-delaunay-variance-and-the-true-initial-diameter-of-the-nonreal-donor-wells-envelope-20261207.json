@@ -1,0 +1,27 @@
+{
+  "source_script": "scripts/r940_measure_the_complete_zero_set_variance_of_the_wells_envelope_of_actual_nonreal_donor_tangent_balls.py",
+  "source_git_blob": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+  "dependency_blobs": {
+    "scripts/r940_restore_a_whole_nine_time_nonneutral_twisted_donor_the_two_ended_curved_shoulder_and_its_movable_flat_lower_disk.py": "fd24dcf65444ac273a19a8dabe640029deec7e0d"
+  },
+  "input_size": 9344501,
+  "input_sha": "76bf9d10d2f6eb622c94a40454b7e27b0955734dc34176ee2dcc2ae7865ae457",
+  "shoulder_size": 16916015,
+  "shoulder_sha": "9acad8ad09f1a1801408bf00bbdd11a20814586a207e5eb8f8913ed027f8bfaa",
+  "radii": [
+    0.8,
+    0.84,
+    0.88,
+    0.92
+  ],
+  "fill_spacing": [
+    0,
+    0.34
+  ],
+  "clearance": 0.055,
+  "marked_input": {
+    "id": 16030506542,
+    "bytes": 3148,
+    "sha256": "a0468a334016c75340dad3eb40b4ccb7274fda9868ef3f13438f056a1e960dfe"
+  }
+}
