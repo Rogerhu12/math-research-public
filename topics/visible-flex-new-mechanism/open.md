@@ -4,19 +4,17 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：完整非凸静态载体是否能具有内禀S¹
+## A root：完整载体的全物形、真二维球图与径向共同度量
 
-[精确联合核](results/R940-the-complete-static-carrier-metric-has-an-exact-joint-physical-coordinate-and-radial-density-differential.md)令实际F、二维球图q及径密度λ共同自由，求F*e=λ(q_y)q*g_round，只锁硬平柱。最终选择λ后在标准球上固定g*=λg_round，真实嵌入F∘q⁻¹须另核全局可逆。
+[联合精确导数](results/R940-the-complete-static-carrier-metric-has-an-exact-joint-physical-coordinate-and-radial-density-differential.md)求 F*e=λ(q_y)q*g_round。初F、全二维q、径密度均自由，两个真实硬负肩与正帽保持。最后须冻结λ/全部参数，证明q全局可逆，并覆盖完整族与几何；目前未达成。
 
-已有[完整非凸初体](results/R940-an-entire-nonconvex-racetrack-sphere-has-equal-long-mirror-meridians-and-a-continuous-normal-radius-above-one-tenth-of-its-diameter.md)及全尺寸径2.08/深.055可见凹片的连续管引理；这些保证真实几何余量和材料钟宏幅，并不保证完整度量有S¹。旧正确290050点初体的连续证不得搬给变形后的物形。
+旧290k累计20物步、498k六延迟图与59一般Q步均已完整保存。[后来两个log锥方向](notes/2026-12-07-two-full-log-cone-directions-reveal-an-extra-monotonicity-gate-and-the-actual-weak-axis-coordinate-layer.md)的28试步实际都降低最大|log|，却被多余的单侧正谱门拒，0接受且未调用候选全KD；该门已经删除。不能据此说物形约束锁死。
 
-原三物理步、帽角图及[后来十七个真实log联合步](notes/2026-12-07-seventeen-unsaturated-log-metric-updates-preserve-finite-geometry-but-do-not-produce-a-common-metric.md)全部完成。最后全290k对数目标9.031→7.392，最大真实相对g误却19587→27676；全点有限几何仍过。实际17步都未进入ADMM，小物形步主要伴随整体径信赖缩放，不能误说约束锁死。checkpoint art16070901010保存累计20个物理步；若延续须从该实系数恢复，不能重解旧步。
+[世界定义的全正球图与双端径拟合](notes/2026-12-07-the-full-orientation-selected-world-chart-is-positive-but-its-balanced-radial-metric-is-still-far-from-common.md)在原498k体上完成，全有向pencil选a=.3877240272、全996864面正；15系数径LP的log5.398425、相对eig[.00452370,221.058]仍远未达标。它是保存的完整输入，不重旧图或旧几何。
 
-[纬角图的平柱剪切下界](results/R940-a-latitudinal-angular-twist-on-a-true-flat-cylinder-has-an-unavoidable-metric-error.md)定位了旧快速扭角在物理直带内的额外失真，仅排这种受限图。新498434点非恒强弧体的[六延迟图](notes/2026-12-07-six-delayed-charts-on-the-new-complete-nonconstant-carrier-still-have-large-metric-error.md)已完成：最佳宽2.6全log目标3.840904、g9385.14943，全部面正和直带六迹保持；仍非共同g。
+[完整材料环的两标量度量及全伴随](results/R940-complete-material-rings-reduce-a-rotational-comparison-metric-to-two-scalar-physical-errors-with-an-exact-adjoint.md)消去环长/面积坐标；每工作环保全部256角并微分全部积分。根在B的新540930点完整双硬芯体上用全XYZ、自由初D与完整log双矩阵锥，所有候选再价全网几何。[实际十个新物步](notes/2026-12-07-ten-canonical-full-ring-physical-steps-preserve-finite-geometry-but-the-two-ended-metric-error-remains-large.md)47873004246完成：全log10.13495→10.08730，相对g仍20.1456；各接受步有限几何、硬六迹、1081856面均过。完整art16083623718存所有系数/原始方向/拒步，不能重解后冒新进展。连续管证和panel证未自动搬给该变形。
 
-[一般二维球图59步](notes/2026-12-07-fifty-nine-general-coordinate-updates-on-the-complete-new-carrier-improve-the-expansive-error-but-not-the-compressive-extreme.md)47846138434已完成：物形完全固定，最大真实相对g误9385→124.80365，但minEig仍1.57478e−5、maxabslog11.05881；全局有限图正性保持。工件16070184255含全部当前真实W／Y／q六迹，后续不重59步。
-
-**正在执行47849839854/J146735291454**：恢复该图作为真实基底，放开全F／Q／λ。每点[两个完整log矩阵锥](results/R940-two-complete-log-matrix-cones-control-both-metric-extremes-with-the-full-varying-target-differential.md)同时控制上下特征值，完整微分包含目标H的逆根两项及log重根。实际全498k最大|log|必须下降、最大相对误不增、整个球图过，再做完整昂贵法球检查。所有原未缩放锥和线性几何另审计；构造期λ未冻结，有限接受不能代全连续证明。
+**正在接入新的实际C² harmonic图**：B从保留harmonic顶点生成真正世界C4分片函数，经F六迹得全Q两导；原物形上的实际全log已到.617185，两硬开区解析匹配。下一联合恢复十步末F与这张真材料q，同时释放F/Q和两硬端C²锁定的径密度；检查全几何方向在未入工作集站的表现，再扩实际约束。完整g、全域管及冻结后的精化仍须实际支付。
 
 ## B global：同一厚闭球上的两个硬肩、两顶梭面帽与自由环
 
