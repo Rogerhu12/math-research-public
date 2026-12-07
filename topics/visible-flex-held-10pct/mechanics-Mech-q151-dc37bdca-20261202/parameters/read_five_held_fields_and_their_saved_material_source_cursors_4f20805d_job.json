@@ -1,0 +1,14 @@
+{
+  "name": "read-five-measured-held-fields-and-their-material-source-cursors",
+  "script": "read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.json",
+    "--plan-sha256",
+    "9f6408046eead6a5b7e8640ba1bf04f24720d1089e3c82d7a3889892e5475dc6",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

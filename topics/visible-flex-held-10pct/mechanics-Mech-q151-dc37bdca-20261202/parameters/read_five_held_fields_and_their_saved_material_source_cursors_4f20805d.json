@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "key": "H040_free75",
+      "archive": {
+        "run_id": 47722804074,
+        "job_id": 146314185342,
+        "source_commit": "1ab8bebf3dd596e495bc50930743b29b01b30cd5",
+        "archive_id": 16030913041,
+        "archive_bytes": 1521533,
+        "archive_sha256": "ccf02b6c03f9a03d2d24ad423e1e2a0a36cec0d06cacbe228a0a24a16eb63cce",
+        "archive_name": "q151-extension-47722804074-1-H040-fixed-free75-correct-the-measured-positive-material-force"
+      },
+      "worker": [
+        "scripts/contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.py",
+        "745020640f011fd7c837019dd2344d4930b8d535ade146593bf63b1a0c16e9c1"
+      ],
+      "parameters": {
+        "request": [
+          "parameters/contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.json",
+          "231c1b3dfd5458a575b8b9150c8c28a0ddfb2eb7be813265ab7e85262b332026"
+        ]
+      }
+    },
+    {
+      "key": "H020_free295",
+      "archive": {
+        "run_id": 47724257271,
+        "job_id": 146318786913,
+        "source_commit": "a16a27a887ac4454ccf864560bd033e80aad9a77",
+        "archive_id": 16032021574,
+        "archive_bytes": 403750,
+        "archive_sha256": "5ae6ec64731a931971576bcd971d623461faccdf2d98be3dc8ae96429c921e8a",
+        "archive_name": "q151-extension-47724257271-1-H020-soft-free295-receive-short-steps-and-finish-saved-source-tiles"
+      },
+      "worker": [
+        "scripts/contact_H020_soft_free295_actual_shorter_step_state_and_remaining_material_tiles_4f20805d.py",
+        "7d47899e7cc074dc727d6b9c1d19278eaf31da3d4b87492f7b68e9cbb927dadb"
+      ],
+      "parameters": {
+        "plan": [
+          "parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+          "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde"
+        ],
+        "trial_registration": [
+          "parameters/contact_H020_soft_free295_original_4096_trials_and_resumable_material_sums_4f20805d.json",
+          "e2beef4dc8a6142802fcb207fc0445297d867f71629705d4375f986047247f1c"
+        ],
+        "resume": [
+          "parameters/contact_H020_soft_free295_shorter_steps_from_both_measured_4096_trials_4f20805d.json",
+          "d8187cf60ca80910bea4d316872949fd51c28f759cd5e54c8979d9dceea28114"
+        ],
+        "checkpoint": [
+          "parameters/contact_H020_soft_free295_actual_shorter_step_state_and_remaining_material_tiles_4f20805d.json",
+          "bb8c2ed2ff68e0bf8abf5a67a3c7e2f829f8d63341f7def592db5248ce79a7e6"
+        ]
+      }
+    },
+    {
+      "key": "H080_free50",
+      "archive": {
+        "run_id": 47724257271,
+        "job_id": 146318786896,
+        "source_commit": "a16a27a887ac4454ccf864560bd033e80aad9a77",
+        "archive_id": 16031637088,
+        "archive_bytes": 520699,
+        "archive_sha256": "0b06523614e92001e252aebf006a6d9e5cd27692bc7c9c4a2568b1a8590b15ba",
+        "archive_name": "q151-extension-47724257271-1-H080-fixed-free50-positive-sources-from-two-signed-K36-windows"
+      },
+      "worker": [
+        "scripts/contact_H080_fixed_free50_positive_sources_with_the_two_signed_K36_windows_4f20805d.py",
+        "7a9dd60752fb5ea5a292cc57d8e48e98349c691f75845988e2b3b05fa0947cb3"
+      ],
+      "parameters": {
+        "request": [
+          "parameters/contact_H080_fixed_free50_positive_sources_with_the_two_signed_K36_windows_4f20805d.json",
+          "6ccd64f9e9be42c0b83ce48f8a09d675bcf80fa499691a863f8614f2e886e367"
+        ]
+      }
+    },
+    {
+      "key": "H080_soft90",
+      "archive": {
+        "run_id": 47724257271,
+        "job_id": 146318786870,
+        "source_commit": "a16a27a887ac4454ccf864560bd033e80aad9a77",
+        "archive_id": 16032075153,
+        "archive_bytes": 693694,
+        "archive_sha256": "4f6339a739fca957e3a6673ef041e934a5188712a831b7019e7d06a9b4569183",
+        "archive_name": "q151-extension-47724257271-1-H080-soft-sync90-correct-two-springs-and-measured-positive-material-force"
+      },
+      "worker": [
+        "scripts/contact_H080_soft_sync90_correct_two_springs_from_complete_positive_material_sources_4f20805d.py",
+        "c94d1584bb94c8987e06e11bf86b516eb07d83b8f3b999963390c7192a7539ed"
+      ],
+      "parameters": {
+        "request": [
+          "parameters/contact_H080_soft_sync90_correct_two_springs_from_complete_positive_material_sources_4f20805d.json",
+          "bbb90ed8b747b7ad36c916ef106253558e502cc4d5a6aa6525aa4bdf086e440c"
+        ]
+      }
+    },
+    {
+      "key": "H080_sync310",
+      "archive": {
+        "run_id": 47724795299,
+        "job_id": 146320483097,
+        "source_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6",
+        "archive_id": 16032416734,
+        "archive_bytes": 250155,
+        "archive_sha256": "cc02106662b4ab82275b4cd67a3b1ad00521f0af1d9918a66fb0303d7544b5e5",
+        "archive_name": "q151-extension-47724795299-1-H080-fixed-sync-return310-correct-actual-4096-force-and-compare-final-sources"
+      },
+      "worker": [
+        "scripts/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py",
+        "235b4abcd9e688f15ed918947957f23cf55fce538522da67af5319407e4750cc"
+      ],
+      "parameters": {
+        "plan": [
+          "parameters/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.json",
+          "e75361470f647cd504ac65fd9d3933f32aab92191897481ebb23fcf6f925bad3"
+        ]
+      },
+      "original_4096_document": [
+        "results/runs/47704104686/extension-1-contact-H080-sync-return310-two-sources-at-actual-3599-field/output/actual_return310_same_3599_field_independent_material_rules.json",
+        "eb4e1e81b1529e7c51c043ac55d4e128073febb6ab78764cfeb77f0568cc5d58"
+      ]
+    }
+  ]
+}
