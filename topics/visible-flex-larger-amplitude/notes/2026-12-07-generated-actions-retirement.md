@@ -231,7 +231,20 @@ If the original driver returns75 at its complete-iteration handoff, rerun this s
 
 |角色|文件|字节|Git blob|SHA256|
 |---|---|---:|---|---|
-SOURCE_ROWS
+|poisson_clock_and_frame|`scripts/resume_20261129/r1070_poisson_clock_and_bishop_frame.py`|6156|`b8102fd109cab50faa1e7a6537fc957ca1d1dc68`|`de2c5f6e5163849c0427ab9944c96dee3f2c5fd3c3a0144841c6f695faad958e`|
+|positive_three_component_moments|`scripts/resume_20261129/r1070_positive_ray_moments.py`|5604|`5f95594943df36995c097492d2f6a6c78760323a`|`1309f7053d98b5c7cfa6a9fcc5c0bb60a2eefef26c0351847cce35ad12206c74`|
+|clamped_spatial_ray_model|`scripts/resume_20261129/r1070_clamped_spatial_ray_model.py`|9793|`6f23a712142e1fa05db29c972e695a6bc6951e72`|`a904af951a7c5c49e6a460504b261876c1c939fbd3771c0eb345128d1db9326e`|
+|physical_mast_world|`scripts/resume_20261129/r1070_positive_mast_world.py`|8842|`954e64f7923ac69f1af4a80ec83d702c0e82a268`|`698b209a9c3feb04222f53c4d7ec8d2aa67ef94166d9cfda788f1bc010bd50f6`|
+|positive_physical_inverse|`scripts/resume_20261129/r1070_positive_physical_inverse.py`|6816|`9c4eed0bf96e7033429fc5a87b287055e2b9e3f9`|`445d501dc78143b0dd1e93e061c071d07d67889649c0a22a4b858cb36b10a65c`|
+|independent_whole_geometry|`scripts/resume_20261129/r1070_positive_mast_observations.py`|4542|`f16cc66242890906a55d6db0b3de5008f5b7f6f7`|`5476da6e00c4bcb0def8762a5661646f0955d11c359afcf18ebe75586cfdc090`|
+|script|`scripts/resume_20261129/r1070_run134_positive_mast_spheres.py`|10316|`074c0be2426845ec80b94ae015a01c09fa24cbf7`|`92b5b5920ca0a9a607dd8d3ed1782c146f3ada649733bb05f11d4fcc60fae9c6`|
+|rigid_mast_and_fixed_housing|`scripts/resume_20261129/r1067_rigid_mast_and_fixed_housing.py`|7296|`06affc2ede9496e1c0ad68adfbdbf4dce259fc50`|`d065e3e78f4dcb73472f13b7a53739c56fd7f1c40be03d8278c22d94d0664007`|
+|whole_terminal|`scripts/resume_20261129/r1067_whole_mast_sphere_terminal.py`|19044|`60c4b96de42803b0b4fcb2473407f1aacdfe376c`|`428a189fe710fed3e444dde29e9f22a284efcc9eb0242b8ef79caf7f296d0098`|
+|original_wide_geometry|`scripts/resume_20261129/r1036_wide_sphere_geometry.py`|6728|`128e4119c8c1413e94215cb70fe872902b8c03e1`|`f7ef457fbcaf83d4fe6856b5a639581480d11eb16c98314f358cf65a497c661d`|
+|original_physical_rows|`scripts/resume_20261129/r1036_wide_physical_rows.py`|7066|`ee3a33b80f95af7713990aa860b2069e6230105d`|`e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227`|
+|original_sphere_mesh_terminal|`scripts/resume_20261128/closed_body_mesh_terminal.py`|16874|`e86f09bfd360b67abfe8075f0a1b6bf0dace7279`|`fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197`|
+|original_all_normal_chords|`scripts/resume_20261128/closed_body_mesh_geometry.py`|8315|`23ce25eeb6c3ca89667537152fe59c59a5c2d1a1`|`eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050`|
+|parameters|`computations/run134-positive-clamped-mast-spheres-parameters.json`|13329|`d2a681ead30d4a26c40f815b6de24fe3a4b3e2d2`|`ce998632c0b3f22a7cf62fd3e32c610477270f5038afa2c88fd2d0c00153527e`|
 
 原request `computations/run134-positive-clamped-mast-spheres-request.json` 17770B，SHA256 5edbc40906120e64c3cb16ac54b6da927ac92771a433697ca2b943f00cb6be00也保留；其中含完整参数预算、14输入、监督/回执程序及工作流身份。独立参数包含原三种子107007/107041/107093、全部四级训练/三级原目标refit、真Poisson donor参数及终端69相位/7网格；不需要下载某个未列出的初始场。当前文件索引搜索未返回该被退文件的命中；这不作为全仓无消费者的证明，任何旧读取者可按下面固定历史恢复原路径后继续。
 
@@ -296,3 +309,47 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1070_run
 ```sh
 git show d258a2f88e06dc5613fde02780756b2c9720e7ee:topics/visible-flex-larger-amplitude/notes/run157-curved-caps-46570754223.json
 ```
+
+## Run143 cap-and-rim：已经真实结束的生成观察，完整科学失败保留
+
+只退 `notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json`，70536 B，Git `83b819031cfaa7ca2e285e5d75b6b1dbeebb04ba`，SHA256 `40fc99a6e76659494e1be707f463a046fd00a804d96464be9624777df4e57302`。原run `46397440638/1`、科学源 `90c13716b9d9222fb86383c2a5c08f17d86018f6`，该家族原子进程**terminal=true、child_returncode=0**，不是只由外层Actions状态推断完成。另两家族的观察仍保持原路径。本条不重新执行已经结束的原数值预算。
+
+### 完整结论与范围
+
+该家族原6次训练和3次refit都遇到原callback重复keyword `optimization` 的TypeError；每次refit记录0 iterations、0 accepted、相对原场与前次场的六jet变化均为0。程序原有异常处理后，3个冻结评估、69个终相位和7张完整网格实际全部返回；本次完整读原记录核69/69、7/7且七张mesh的实际字节/vertex SHA均与原index相合。不能把自然RC0解释成优化或科学条件通过。
+
+原固定target SHA `ff1fa8175c068f00dfe5570b3c41be1f77e1dc4e61a1fee08e6f052c240f8b8d`，immutable原场係数SHA `b0501b84240498f6e58e98fc154ee10f8b3f84907aeaa40b726907e16c70224e`，末场係数SHA `11126758f41335029005a20871cbc70e130c81aa3d26ef436d13f39715ecec66`；末场NPZ 117892 B、SHA256 `5fc4bb539d7454a0853b8f34f7656a64c40cf3c7b09443d000f448f4982314e2`。全部系数由下面原字面源/参数的fallback路径再生，不是删除的观察文件输入。
+
+三次冻结native/doubled最大Gram依次 .6947827158396862/.6947827158396862、.6947827158396862/.696706420302057、.6956207931766504/.696121352630022。三个失败refit的对应数值相同。终69相位doubled最大Gram为.6965633151240641（t=1），原初始采样D=8.610517091852683；样本最大曲率1.0505463902414296、最大反法弦1.050516000551682，held/D峰.23079259928368942、有限像商下界峰.3643252910042185。有限接触/法球样本无异常，不等于连续reach、全时共同度量或完整非全等证明。该原输入未达ppm、精化容差，不能借给本轮双帽。
+
+`family-return.json` 23102 B、SHA256 `2edbb178d881c04227417802df705ebb9d5ad41fa55d6016b2b5da6763fdbc13`；完整终端receipt SHA256 `0ec122bca4d13df6ad865142f97db13ebbe805ef15ed0b6337af7a5ea470b58b`。所有69条原报告、7网格身份和完整错误行可由下述固定旧观察逐字恢复；新文字只解释科学范围，不冒充全部原数据。
+
+### 独立完整输入与复算
+
+原 [request](../computations/run143-r1152-moving-parallel-thick-spheres-request.json) 19808 B，Git `3ca7e3d2283de5541cbd9e66d2d6b1b8a9289c5a`，SHA256 `f9b2d9f7906ce509839af0358a898a095bb2ceee4653e4a6c26240d2f3adec55`，保留全部family、四阶与三级refit预算和全69相位/7网格。Python入口已完整读，唯一读入的科学文件为所列参数；原场在该次run内部生成，不读已退观察作为起始场。2026-12-07再整读以下11源，当前路径、字节、Git blob及独立SHA256均吻合原request：
+
+|保留完整源或参数|B|Git blob|SHA256|
+|---|---:|---|---|
+|`scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py`|7752|`b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc`|`e4ac28a6d76b4830b31f635de58216166cf5df84c735346aa26421a52bf67f15`|
+|`scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py`|6250|`be39acdf7337b7f4e00e8482c733906be64c81c7`|`35af2c493e4b1515e14ae043e7b9c793d41b2ea8381f0fae0d764f7842f30a23`|
+|`scripts/resume_20261130/r1152_parallel_world.py`|9932|`201fb81e10398ff2febd62a9c6911f3515aab509`|`c4a5514503673432b513681277895de81f6682e7d9609193231cb5cfdb9c0b29`|
+|`scripts/resume_20261130/r1152_parallel_inverse.py`|9588|`a8368d404e9f57f495915896238f182d7b30a57b`|`196a7fdf8a530710ba5be959fd0580050334e0830d9452d6ee03208dc8d92abd`|
+|`scripts/resume_20261130/r1152_parallel_measurements.py`|9553|`024227ac92b9a73d33da72366b90716f27ff2229`|`66fa595758a84a31b18008d6554148cb998c0556fa03b84ceef1eb381527859b`|
+|`scripts/resume_20261130/r1152_run143_moving_parallel.py`|8859|`dac6de918992b3b4cab893f3d457f872ee67f718`|`a1f981f6365c554c93ca6a8ffa3fecc8f3bad9de2d4890c3b908d8716726c6b8`|
+|`scripts/resume_20261129/r1036_wide_physical_rows.py`|7066|`ee3a33b80f95af7713990aa860b2069e6230105d`|`e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227`|
+|`scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py`|18585|`61819934c446199b1b860879e44c3454a800c148`|`60add03e7db092d1953a1f3232c9f0f899a9064d8671161941195f55f27184d4`|
+|`scripts/resume_20261128/closed_body_mesh_terminal.py`|16874|`e86f09bfd360b67abfe8075f0a1b6bf0dace7279`|`fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197`|
+|`scripts/resume_20261128/closed_body_mesh_geometry.py`|8315|`23ce25eeb6c3ca89667537152fe59c59a5c2d1a1`|`eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050`|
+|`computations/run143-r1152-moving-parallel-thick-spheres-parameters.json`|9684|`5f01c625cd92b085d39747b4c360b995656a4950`|`bcb96b9c80e7b34166ff161b1df0b2216c9c50cadcd87648071bb12d697cf0ee`|
+
+在仓库根使用Python3.12.14、numpy2.2.6、scipy1.15.3；BLAS单线程，双精度：
+```sh
+export PYTHONPATH=topics/visible-flex-larger-amplitude/scripts/resume_20261130:topics/visible-flex-larger-amplitude/scripts/resume_20261129:topics/visible-flex-larger-amplitude/scripts/resume_20261128
+export PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run143_moving_parallel.py --parameters topics/visible-flex-larger-amplitude/computations/run143-r1152-moving-parallel-thick-spheres-parameters.json --family cap-and-rim --out /tmp/run143-cap-rim-original
+```
+这保留原callback失败和后续fallback预算；修callback是另外的科学输入，不能冒充原Run143。任何将来需要原逐字观察的读取者，先恢复：
+```sh
+git show 471034e0eb44bbf6423bb354ed37c05324e2bec5:topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json > /tmp/run143-cap-rim-original-observation.json
+```
+旧 [Run143派生总表恢复说明](2026-12-01-run143-derived-summary-complete-recovery.md) 和12958 B的完整恢复源继续保留；它使用固定Git输入，旧cap观察的不可变对象不变。未声称已对全仓所有历史消费者作新穷举。Run164仍有四种子的D2原预算未完成，Run151/122也有未知尾；这些文件本次不删、不改成完成。
