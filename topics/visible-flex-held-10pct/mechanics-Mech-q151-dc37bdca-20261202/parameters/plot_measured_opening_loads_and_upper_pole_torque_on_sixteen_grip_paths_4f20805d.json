@@ -1,0 +1,23 @@
+{
+  "finger_radius_m": 0.01,
+  "receipts": [
+    {
+      "ref": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_599_controls_4f20805d.json",
+      "bytes": 31532,
+      "sha256": "ec4169ddc2390b860140834250b193981a4687e4a7d44fda1c0d0583c067580f"
+    },
+    {
+      "ref": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_600_controls_4f20805d.json",
+      "bytes": 5531,
+      "sha256": "c6c9cb5ecd7a0fbea14ed5b8af46e3c29e84c689a1287a59c21517c4dc9c4e21"
+    },
+    {
+      "ref": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.json",
+      "bytes": 10484,
+      "sha256": "4016c839334f7775711b0e702191b4ec297a6853ccee69c40634ee1ccedf84f4"
+    }
+  ]
+}
