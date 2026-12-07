@@ -32,13 +32,13 @@ R178/R183–190的整Cartier、真实Frobenius、kerT3、SS星、固定MW log深
 
 **原单CM点归先。** [核对记录](notes/source-attribution-the-existing-single-cm-point-20261207.md)：R130已完整证明order-p cover上的饱和single-point、两sign及GZ消inactive、实际varpi-primitivity⇔c_p modp非零；原607bfc4/e69abd5方向修正不重报新R196。R64补篇已有trace-zero primitive与norm error。当前只推进R130物理Hom的不同理想及其与R59真小height点的整比例，不能以char0导数NV代原primitive。
 
-**29第三位。** [精确校准](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md)：Q585337=24·29³+1，旧ξ=-1，原B_im=63814，Miller/独立quartic同Z416485；Z^24阶29³，B_im^24=(Z^24)^6097，故c29=18292=1/4 mod24389。fixed29前件承私R361/363/365/R390；原R108证书hash不变，root/author/global三次native PASS。仅增已知29的一位。
+**29第三位。** [精确校准](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md)：Q585337=24·29³+1，旧ξ=-1，原B_im=63814，Miller/独立quartic同Z416485；Z^24阶29³，B_im^24=(Z^24)^6097，故c29=18292=1/4 mod24389。提交d41291b43249b487359df9b4f9852e01d38d0b06，#85 7485493945精确读回；fixed29前件承私R361/363/365/R390；原R108证书hash不变，root/author/global三次native PASS。仅增已知29的一位。
 
 ## 当前研究与同步
 
 继续实际R130 CM mother、物理Hom格与R59点的整比例，以及原primitive trace/Robert系数算术。局部graph/同一Γ torsor或某非零torus读数，均须真正送到全局原marked输入；原double bad尚未排除。已知jΓ非零不能替c_p非零。
 
-Actions47836563741/job146688958636两库actual partial clone/pull成功：公9d0c5768250bf555a65944f5e82172fbaa7865de（13:59:55 UTC），私b6f1e6a0234bccd87ba53cf639bf6a39f54f420e（14:01:26 UTC）；三README pins未变、clean。decoded log SHA256 efbc83931c04e0cd8ddc9cedb844757cb605bd8611ae07a13b6a7357508ce37b。native tmp清除/满盘/离线的内容与故障保旧档；当前native又离线，V8和immutable blob保全，API读不计pull。下一actual pull须在14:59/15:01 UTC前；研究不中断。
+Actions47836563741/job146688958636两库actual partial clone/pull成功：公9d0c5768250bf555a65944f5e82172fbaa7865de（13:59:55 UTC），私b6f1e6a0234bccd87ba53cf639bf6a39f54f420e（14:01:26 UTC）；三README pins未变、clean。decoded log SHA256 efbc83931c04e0cd8ddc9cedb844757cb605bd8611ae07a13b6a7357508ce37b。native tmp清除/满盘/离线的内容与故障保旧档；当前native又离线，V8和immutable blob保全，API读不计pull。14:40 UTC已再次请求只读双库runner；下一actual pull须在14:59/15:01 UTC前，仍以成功回执计，研究不中断。
 
 每小时actual pull两库并查三README pins，有变只读diff立刻从新；非FF即literal pull --rebase再非force重推；每结论单推及issue附完整SHA；H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI。
 
@@ -49,4 +49,4 @@ Actions47836563741/job146688958636两库actual partial clone/pull成功：公9d0
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 13:59:55 UTC (GitHub Actions run47836563741)
 - private_pull_observed_utc: 2026-12-07 14:01:26 UTC (GitHub Actions run47836563741)
-- public_api_read_commit: d81f015ed085036fd351041115d7a453045f20b0
+- public_api_read_commit: c7f7847651de531f26a4ea7400fab59569b45540

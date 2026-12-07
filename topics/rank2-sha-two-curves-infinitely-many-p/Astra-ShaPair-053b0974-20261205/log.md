@@ -601,3 +601,7 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 原R108证书逐字hash核、完整Brandt+Miller+quartic在Q585337由author/root/global三次native退出0；c29=18292=1/4 mod29³，仅增固定29精度。
 - root发现单CM点主比较全在R130，三方重读后取消新R196编号；R64的trace-zero/norm error亦归先。新研究仅保实际R130 Hom different与R59点的整比例。
 - R195伴随补篇7bbd5144e7af3b5e7f221b9ca19aad98876c2395已#85 7484947765逐字读回；完整H归档、当前H精简，hourly actual两库截止仍14:59/15:01 UTC。
+
+## 2026-12-07 14:40 UTC — 续actual双库同步
+- 原29第三位及归先提交d41291b43249b487359df9b4f9852e01d38d0b06已#85 7485493945精确读回。
+- native再离线，按根13继续请求只读两库partial clone/pull；API读取不计actual pull，原13:59/14:01成功回执保留，研究同时继续。
