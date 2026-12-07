@@ -47,7 +47,8 @@ def radial():
         eq+=step_err
         P,J,c=P+h*(1-ri(J.lower(),Jhi)),J+h*ri(P.lower(),Phi)*(C2-cr*cr),c+h*2*cr*ri(rlo,rhi)
     p=1-J;B=arb("1.05")+c
-    d=p*(arb("-1.05")-c)**2+2*c*(arb("-1.05")-c)
+    strong=arb("-1.05")-c
+    d=p*strong*strong+2*c*strong
     if not (B<arb("1.52") and p>arb(".74") and d>arb(".30") and (arb(".75")*B).cos()>arb(".41")):
         raise ArithmeticError(f"Gauss cap {B} {p} {d}")
     return np.array(tab,dtype=np.int64),up(eq),up(ex),dict(P=[lower(P)/S,up(P)/S],p=[lower(p)/S,up(p)/S],
