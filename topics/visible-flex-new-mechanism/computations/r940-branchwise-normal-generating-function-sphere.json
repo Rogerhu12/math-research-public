@@ -1,0 +1,14 @@
+{
+  "source_blob": "6043217f0d52248ff7aabd0381410ed23e68309b",
+  "reference_atlas": "two full round hemispheres and a middle mixed-curvature belt with free L",
+  "initial_mode": 3,
+  "equator_inverse_longitude_amplitudes": [
+    0.04,
+    0.14,
+    0.28,
+    0.42
+  ],
+  "reconstruction": "solve u=U+b, enforce both hard-pole and midpoint traces, integrate real E1, make an explicit vertical C2 correction at the mirror, reflect full cap",
+  "objective": "normal exterior derivative and true orientation of complete canonical Gauss data",
+  "independent_check": "whole true XYZ six jets, normalized Gram, principal curvature, support, extent and marked RMS"
+}
