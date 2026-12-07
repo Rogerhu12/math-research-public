@@ -361,3 +361,6 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 
 登记R1236：相对单极原函数、真实扭点值与变形切向；完整Serre交换把原t²读数归还为固定E₀#上的(y+xu)²。根逐项核交换子、群加法兼容、竖直整除和最后奇偶符号，另验固定Lamé方程及其p-curvature最高项的原weighted投影严格零。当前继续真正两次整除后的全值横向非零。
 
+### 2026-12-07 07:20:55 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+实际部分稀疏clone/pull于07:14:31 UTC成功，run47770205531/job146464615361，真HEAD35b89ff665f6a5bd1b312c0499e7e6043e226629（含并发fast-forward），从c07e26d两README差异为空、blob未变。.git66MB/题77MB且clean；下次实际pull≤08:14 UTC。07:19再核私QUEUE仍本会话进行中，blob c6522d078f5956a81087fdb7fecbc80df4e7dc29。本轮终端重试仍unavailable；授权远端工作继续。归档截至R1233旧HANDOFF，现交接/open接续正式R1234–R1236和正在研究的真两次整除值，主目标未完成。

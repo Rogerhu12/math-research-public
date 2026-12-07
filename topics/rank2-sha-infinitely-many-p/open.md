@@ -21,6 +21,30 @@ $$
 
 [R1233](results/R1233-one-rational-two-torsion-window-for-the-native-inert-coefficient.md)另给完整三个二扭平移后的一个固定有理窗口：h₃,₁^(1/p)=(3/(2u₀²))[Y^(2p²+p−3)]G₅(D₀+P(Y))，D₀=(-1,0)。同窗前两指定系数零；三个经典值是同一全纯Hecke族的非零Euler积，但必须保LT对数给出的p⁻¹/p⁻²修正后再约化。当前首p层真实完整代数迹虽可证明非零，usual失败只迫它有正p阶，仍需新的整除控制。[固定纯CM及有界极比较判据](notes/2026-12-07-nonvanishing-from-one-low-weight-complete-frobenius-trace.md)明确什么样的全值Frobenius比较能付无穷量词；原graph reader并不消灭所有exact cochains，固定canonical对数子空间的完整比较尚缺。
 
+
+### 固定族与同一固定向量扩张（R1235–R1236）
+
+[R1235](results/R1235-two-integral-invariant-operators-on-one-fixed-deformation.md)把完整三项合成全部尖点整的 M_p=(F₃−2AF₂+A²F₁)/p²，并在固定 E_t:y²=x³+tx+1 及所有原T(t)上证明
+$
+h_{3,j}^{1/p}/C_p^2=
+\overline{\frac{72p^2}{(3p-1)!}[t^2](L_H^2D^{p-3}g_t)(O)} .
+$
+H=[X^(p−1)](X³+tX+1)^((p−1)/2)、L_H=(D^p−HD)/p、g_t为全部原e_T平移zeta和。Hasse提升变动由原h₁,h₂零关系消除，算子保真整性。充分问题仍是**同一真实二次系数**在无穷p非零；任意固定来源加p次算子不足，G_m上的同型操作可读固定Fermat商。
+
+[R1236](results/R1236-the-relative-primitive-and-the-complete-fixed-vector-extension-source.md)进一步付相对 R=D^(p−2)x、dR=(Hx−K)η、R(T(t))=a_T(t)^p−Ha_T(t)。真Serre流使全二次变形归还到固定 E₀#：
+$
+h_{3,j}^{1/p}/C_p^2=
+\overline{\frac{6p^2}{(3p-1)!}\sum_T e_T
+(\widehat L_0^2D^{p-4}(y+xu)^2)(T,a_T)},\qquad
+\widehat L_0=(D^p-6h_p\partial_u)/p ,
+$
+其中 Dx=2y,Dy=3x²,Du=−x，h_p=((p−1)/2)!/(((p−2)/3)!((p−5)/6)!)，整数分母写法见正式全文。两次vertical修正与整除均保留。固定v=y+xu满足 D²v=6xv，其平方满足固定rank3微分方程。原加权投影却严格杀掉普通p-curvature最高项；要证明的是上述完整两次整除的全值。
+
+此路线后续研究在[固定族研究稿](notes/2026-12-07-a-divided-eisenstein-form-and-two-invariant-operators-on-one-fixed-deformation.md)：真实两原函数 F=D^(p−4)v²=Ru²/6+Υu/3+Ψ，DΥ=Rx、DΨ=x(Υ/3+K/6)，Υ常数由原D^(p−2)v−uR定，不能任意去掉；全L̂²和移动marks必须一起。global继续固定有限秩connection的完整比较；仅中心kerD³空间或非零p-curvature不够。
+
+[R1234](results/R1234-the-nonzero-first-tame-division-trace-and-the-actual-logarithmic-second-moment.md)已经正式付首tame层Z_p的特征零非零及真正ST单位log²二阶矩；其无穷p的单位性仍开。正p阶没有由复非零排掉。
+
+
 ## 原惰性四系数（R1229）及 Heegner 标量（R1230）
 
 [R1229](results/R1229-four-native-coefficients-for-the-inert-plus-quadratic-term.md)为 K=Q(i)/Q(√−3) 的原 rank≥2 CM 曲线付原 Gauss 相位、plus 插值和整个通常 Selmer 控制。q=p²、g_i=bar c_((i+1)(q−1))：
