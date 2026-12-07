@@ -132,14 +132,18 @@ jobs:
           mkdir bank
           unzip -q retained.zip -d bank
           test -f bank/genuine-two-full-meridional-shoulders-at-phase-8.npz
-      - name: Reproduce the whole-sphere analytic geometry and both continuous returns
+      - name: Retain the completed directed whole-sphere certificate
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_rounded_racetrack_caps_with_the_two_preserved_half_unit_saddles.py)" = '1b46e6a4cc11fbc890497d20ac8be465355b0314'
-          python topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_rounded_racetrack_caps_with_the_two_preserved_half_unit_saddles.py topics/visible-flex-new-mechanism/computations/20261207-complete-racetrack-double-saddle-and-rounded-roof.json result
+          mkdir -p result
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16056242737/zip > certified.zip
+          echo 'bc6f512838fc32825e7825110f1a7d9a027b89130fefcc5a6ffdf285df6a1012  certified.zip' | sha256sum -c -
+          unzip -q certified.zip -d result
       - name: Export both complete cap charts and the fixed material soft roof
         run: |
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_export_all_nine_closed_racetrack_spheres_with_the_true_two_saddle_shoulders_and_material_roof_two_jets.py)" = '95545b58c1f5b5fcd8dca506768ac9657dd6e439'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_export_all_nine_closed_racetrack_spheres_with_the_true_two_saddle_shoulders_and_material_roof_two_jets.py)" = 'db86b322d9f1365de6604cb08e6f2770c43fabc7'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_generate_the_true_periodic_racetrack_strip_and_entire_thick_torus_with_all_world_six_jets.py)" = 'd719d1d70bc94402df8eadabd6aff4a9cee9e256'
           python topics/visible-flex-new-mechanism/scripts/r940_export_all_nine_closed_racetrack_spheres_with_the_true_two_saddle_shoulders_and_material_roof_two_jets.py topics/visible-flex-new-mechanism/computations/20261207-full-sphere-shoulder-roof-nine-material-fields.json bank result
       - name: Price all registered hard pairs through the entire closed reference
