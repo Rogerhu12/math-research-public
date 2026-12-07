@@ -73,12 +73,12 @@ $$
 $$
 In fact, removing the factors $q!, (2q)!$ and shifting each of the remaining $p$-unit factors by $q$ or $2q$ leaves $(p-2)/(p-1)$ times $\binom{2q}{q}^{-1}$. The binomial equals $2\bmod p^2$: in $\binom{2q-1}{q-1}=\prod_{i=1}^{q-1}(1+q/i)$ the terms for $p\nmid i$ are one modulo $p^2$, and the remaining first-order term is $p\sum_{j=1}^{p-1}1/j\equiv0\bmod p^2$.
 
-Let $\beta=-Ar c_0/c_1$. This is a unit congruent to $1$ modulo $p$: the integer unit $r n_1!/(r!q!)$ is one modulo $p^2$ and Bannai–Kobayashi's Lemma 5.7 gives $-Aq!/\varpi^M\equiv1\bmod p$ for this normalization. Subtracting $c_2x^r(x^M-\beta)^2$ from $P_N$ leaves
+Let $\beta=-Ar c_0/c_1$. Put $c=v_p(\varpi)=p/M$. Integrality of the degree-$q$ coefficient $\varpi^q/q!+A\varpi$ of $\exp(\varpi\ell(Y))$ gives $v_p(1+\varpi^M/(Aq!))\ge 1-c$. The integer unit $r n_1!/(r!q!)$ is one modulo $p^2$. Thus $\beta$ is a unit and $\epsilon=v_p(1-\beta)\ge1-c>1/2$. Subtracting $c_2x^r(x^M-\beta)^2$ from $P_N$ leaves
 $$
  A(n_1-2rR)P_{n_1}
  +\left(Br+A^2\left(\binom r2-rn_1+r^2R\right)\right)P_r .
 $$
-Both multipliers are integral by the congruence for $R$. Replacing $\beta$ by $1$ changes the two multipliers by integral terms: the linear part has coefficient $2(1-\beta)c_2/c_1$ and the constant part has coefficient $-(1-\beta)^2c_2/c_0$, with valuations $v(c_2/c_1)=-1$, $v(c_2/c_0)=-2$. The two lower unit integrals already vanish modulo $p$. This proves (3).
+Both multipliers are integral by the congruence for $R$. Replacing $\beta$ by $1$ adds terms with coefficients $2(1-\beta)c_2/c_1$ and $-(1-\beta)^2c_2/c_0$ on $P_{n_1}$ and $P_r$. Since $v(c_2/c_1)=-1$, $v(c_2/c_0)=-2$ and both lower unit integrals have valuation at least one, these two integrated errors have valuations at least $\epsilon$ and $2\epsilon-1$ respectively. Both are strictly positive. This proves (3).
 
 One can take an actual logarithmic second derivative in (3). Let $\langle x\rangle=x/\omega(x)$. Then
 $$
