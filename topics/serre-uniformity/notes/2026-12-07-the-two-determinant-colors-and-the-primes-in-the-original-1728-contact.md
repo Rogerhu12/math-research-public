@@ -68,3 +68,16 @@ $$
 Equation (4) would give $h(J)\le p^{3/2+c+o(1)}$, again contradicting $p^2\ll_k1+h(J)$. This proves the rational assertion. In the fixed-$S$ consequence the square classes of $J-1728$ form a finite set, including the possibilities of negative sign and of the rational sign field. No estimate for the largest pole or numerator prime of $J$ itself was used.
 
 The comparison fields have bona fide CM examples with the same two-division sign: $8000=1728+2\cdot56^2$ for discriminant $-8$, and $287496=1728+2\cdot378^2$ for discriminant $-16$. They fall outside the non-CM hypotheses. The restriction in (1) is effective in the displayed logarithmic-form step and applies without a bound on the cube-free part of $J$; it leaves open $\mathbf Q(\sqrt2)$ with unrestricted positive-contact support.
+
+
+## All varying sign fields
+
+The same argument gives a bound for each original point with both quadratic fields unrestricted. Fix $\eta>0$. For sufficiently large $p$,
+$$
+ P^+(J-1728)>
+ \begin{cases}
+ (1-\eta)\log p,&p\equiv1\bmod4,\\
+ (1/2-\eta)\log p,&p\equiv3\bmod4 .
+ \end{cases}                                                   \tag{5}
+$$
+To see this assume that all support is $\le c\log p$ with $0<c<1$ in the first row, or $0<c<1/2$ in the second. The pole test already gives integrality. For $D=|\Delta_K|$, the odd ramification inclusion of R1318 gives $D\le8\prod_{q\le c\log p}q\le p^{c+o(1)}$. Exactly as in (2), the contribution $C^{s+1}(s+2)^5\prod_{\ell\in S}\log(2\ell)$ is $p^{o(1)}$ in this shorter range. The actual quadratic field of the unit in (3) gives $h(J)\le p^{3/2+o(1)}$ for $p\equiv1\bmod4$ and $h(J)\le p^{3/2+o(1)}\sqrt D$ for $p\equiv3\bmod4$. The absolute integral lower bound from the principal CM lattice is $1+h(J)\gg p^2/(\sqrt D\log^2(2D))$. The first row would require $D\ge p^{1-o(1)}$, and the second would require $D\ge p^{1/2-o(1)}$. Both contradict the chosen $c$. The constants here do not depend on which Cartan field occurs.
