@@ -1,0 +1,23 @@
+{
+  "source": "21866e6381af576a1fb270e8814c2cf93c46287c",
+  "integer_kernel": "1738d02bca295f2ba9a4bedefd36baa208b92348",
+  "workflow": "5f9c65c9e6f70ceed5c3212b47372f1aa10c1cfb",
+  "physical_reference_run": 47773015867,
+  "directed_hard_run": 47759615833,
+  "fixed_first_motion": "V=Fu on the genuine native P<=3.999 open subset",
+  "radius": [
+    407,
+    500
+  ],
+  "world_coordinate_units": 1000000,
+  "free_site_error_units": 326,
+  "hard_site_error_units": 18,
+  "hard_velocity_error_units": 80,
+  "hard_speed": 4,
+  "hard_derivative_bound": [
+    23,
+    4
+  ],
+  "free_vertices": 24335,
+  "continuum_interpretation": "global lower bound on maximum ambient geodesic acceleration of a spatially C2 physical first velocity on this one fixed initial metric"
+}
