@@ -43,8 +43,9 @@ def main():
     # In the present physical gauge, |d_t F|<2.86, |d_t N|<=2.
     speed=((4*q**3/3)**2+(2*q*q)**2).sqrt()
     if not speed<arb(29)/10:raise ArithmeticError("true hard trajectory speed")
-    for radius in [arb(2)/5,arb(21)/50,arb(107)/250]:
-        R=math.floor(float((Q*radius).lower()));assert arb(R)/Q<=radius and int(src["diameter_lower"])>10*R+100
+    for num,den in [(2,5),(21,50),(107,250)]:
+        R=Q*num//den
+        if R*den>Q*num or int(src["diameter_lower"])<=10*R+100:raise ArithmeticError("invalid rational rolling radius")
         previous=msgs.copy()
         for half in [10000,2000,0]:
             if msgs:break
