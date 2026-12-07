@@ -24,7 +24,7 @@
 
 现已用实际物形的调和电势选自由纬线，使两条真硬边的材料角均固定。整球调和焊合的最细网全正，细网两边角差 $<6.7\cdot10^{-16}$；用 64 个纬度区间分别拟合标量密度，软区最大绝对对数误差仍为 $.689648$。零模与二模的物理通量相关在三网分别为 $-.07571,-.07260,-.07136$。对任意内区换标，若实际度量达到 $1$ ppm，连续相关绝对值必须 $\le10^{-6}$。 [两边界通量门、实际形导与整球注册](results/R940-the-two-hard-boundary-circles-of-a-complete-soft-annulus-impose-a-one-ppm-harmonic-flux-test-under-arbitrary-interior-registration.md)
 
-已将真实世界空间的紧支二次分片统一接到两张硬图。新核从同一物形计算整张 $C^2$ 球面映射的一、二导，极点沿用正则材料坐标；纬向对数密度的样条在两个接口固定到二阶。运行只复用已存的调和节点，独立检查真实导数的定向、全部三角形与整软区 Gram。目前尚待该次完整输出，求解中的自由度仍是软区物形及一个共同材料度量。 [复现源码](scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py)
+恢复同一物形的真实 $C^2$ 坐标导数后，三种世界分片支撑半径的全部 $540{,}930$ 站和 $1{,}081{,}856$ 个三角形都保持正向。所留半径 $.24$ 直接给整球六迹，两个硬芯误差 $<3\cdot10^{-14}$；两端固定到二阶的真实径向样条使最大绝对对数 Gram 误差为 $.617185$。固定硬区的软物形仍要改变。在真实非脐镜经线的一小段外侧，可以用完整空间改形独立调节任意有限组镜偶边界通量和模量；已证明的局部邻域大小还不足以判定能否把全部通量调至目标。 [完整六迹和径向样条](https://github.com/Rogerhu12/math-research-public/actions/runs/47873922007/artifacts/16085160428) · [实际软环的局部形状自由](results/R940-the-complete-physical-soft-annulus-can-adjust-any-finite-set-of-even-boundary-flux-modes-by-smooth-changes-in-one-real-meridian-neighbourhood.md)
 
 ## C exact：双肘球的全像障碍、非凸脊环面的完整初态与公共度量延拓
 
