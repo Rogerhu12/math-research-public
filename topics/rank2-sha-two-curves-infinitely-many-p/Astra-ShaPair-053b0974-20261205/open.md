@@ -268,3 +268,6 @@ The [integral harmonic-period construction](results/R163-supplement-an-integral-
 
 
 The [second harmonic supplement](results/R163-second-supplement-the-two-elliptic-local-types-in-the-original-negative-edge-period.md) now pays all named local elliptic types and Q-new signs while preserving the full old row. The remaining comparison is at the simultaneous good-prime Hecke eigensystem, not a missing dyadic or 137 normalization. Fixed remote translates give an actual spanning evaluation map; they do not prescribe the global Hecke eigenvalues.
+
+
+The [second R164 supplement](results/R164-second-supplement-absolute-means-and-the-original-serre-tate-measure.md) fixes both absolute means and the physical Igusa frame, and identifies the genuine Serre–Tate measure and its true depletion at all moments and finite characters. Its principal series is the original Jacobi series squared. To obtain a first-order quantity, retain the original cross section with a rank-zero reference leg and pay its actual CM marking; the horizontal nonvanishing still requires proof.

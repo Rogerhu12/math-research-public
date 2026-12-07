@@ -374,3 +374,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R163 second supplement — Exact local elliptic types with the same full angular row
 
 [Proof](results/R163-second-supplement-the-two-elliptic-local-types-in-the-original-negative-edge-period.md) constructs two fixed tensor tests. One is a characteristic-zero harmonic edge class with the reference E1 Q-new sign; the other is harmonic modulo p^a with the original E137 sign. The complete dyadic representation, the two distinct 137 compact types, an auxiliary 89 character and fixed remote evaluations give the whole original angular row on every one of eight shells. The remote evaluations span by a proved weak-approximation argument, with only a fixed denominator. Both period residues are the same original product to power 16D. The simultaneous good-prime Hecke localization and the marked Selmer map remain open.
+
+
+### R164 second supplement — Absolute means and the original Serre–Tate measure
+
+[Proof](results/R164-second-supplement-absolute-means-and-the-original-serre-tate-measure.md) computes the exact signed constants 136/√274 and −288/√438 from the original Heisenberg sections. It fixes the transported Igusa differential and identifies the entire actual Serre–Tate measure with the multiplicative product of the two same-orientation original Jacobi measures, including every finite-character specialization. The true p-depletion has the explicit squared Euler factor at every algebraic CM derivative. The principal Mellin series remains a specified unit times the square of the original series; no new nonvanishing is inferred.

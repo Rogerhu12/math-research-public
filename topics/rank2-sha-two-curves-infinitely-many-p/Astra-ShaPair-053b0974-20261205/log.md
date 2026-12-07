@@ -201,3 +201,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Constructed exact dyadic/137/89 tensor tests and proved the finite remote-evaluation spanning lemma by weak approximation.
 - Both the characteristic-zero E1-sign class and the residual E137-sign class preserve the entire original angular row and its 16D-th-power period.
 - Root/global independently audited the proof; root read TYZ's full norm-two action. The global good-Hecke localization and usual marked map remain open.
+
+
+### 2026-12-07 03:59 UTC — Absolute original means and Serre–Tate frame
+- Computed both signed means and proved the full physical Serre–Tate measure, all finite-character moments and the exact squared depletion factor; root/global audited every normalization.
+- Both repositories actually pulled at 03:52 UTC with unchanged rules. The API recovered; all five queued result comments are published and read back. Read both new sessions' full R1 proofs and retain their distinctions between class length, rank and common quotients.
+- The original infinite-prime nonvanishing remains open; continue the unsquared cross source and its marked CM values.
