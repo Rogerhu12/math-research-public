@@ -1,0 +1,39 @@
+{
+  "attempt": "1",
+  "case": "read-a60-M11-finite-free-chord-saddle-and-compare-its-measured-well",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_a60_M11_actual_finite_free_chord_saddle_and_same_thickness_pair_4f20805d.json",
+      "--plan-sha256",
+      "b4874f8c9fdf494f3b5b756328b86743819bc811e01a0e3ba658e9ceab346e1a",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-a60-M11-finite-free-chord-saddle-and-compare-its-measured-well",
+    "script": "read_a60_M11_actual_finite_free_chord_saddle_and_same_thickness_pair_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1810, "sha256": "3d9f152b2799f6e70087c168088b692b481ebab27bebb84297087c81bad68e97"},
+    "finite_M11_free_chord_local_branch.json": {"bytes": 41128, "sha256": "c0981e692604d2620dae7fc2d215633c897fdec02247332629090595396a99fa"},
+    "measured_a60_M11_released_pair_and_fixed_chord_comparison.json": {"bytes": 5420, "sha256": "4195752704acb7ec03c8dca6dc4d922e234f380101f9285548c3576e02e4eeb4"},
+    "original_finite_saddle_document_sources.json": {"bytes": 1679, "sha256": "63550082c28b9d6cf71466cc0c3a7033b4a73c56426cbddf0c9ccddc66e30845"},
+    "registered_blob_prefetch.json": {"bytes": 23661, "sha256": "943e5de5b94754a4958c11436f557bd79d1c51dae458ebb260ae8bd9f2b2c06a"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "00afd6ac2eca42c97dd1fc72dac42c38f0ce882ed55d902b21c8c5c0e93ce8cb"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "b3a241dbf1f8da37b5e4fdbb10074649d2d2b78cb96560b29dde0c1e5d5c9b51",
+  "run_id": "47732832309",
+  "script_sha256": "b50ba71511472a91c9886288b318ec60bb1f7b5ebac84a3879b042eadbab30d1",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "5a939021cd6c4c6e7e87852f369f68798180bff6"
+}
