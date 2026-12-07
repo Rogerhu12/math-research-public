@@ -249,3 +249,9 @@ q分裂M时两个本地比较为同一A1的互逆三次扭；非平角会迫π=b
 
 **R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。匹配时Q_d=(-d,2(uv)²/W)，d=σuv，非挠且真入原C^(d)的Sel_P；全部pole局部为零，s≥2h，p∤W浅区2h≤s≤3h有精确非零p阶，p|W恒局部零。全局阶≳P√(log(2Rsfuv)/log2H)。平方uv的辅助B两显点真独立，模P子群≳P²log2R/log2H；可共用依支撑的循环P域或固定≤P²除点域，原C总次数≤2P/6P或2P²/6P²，限制注入全付。仍缺原秩/Sha反向输入。
 单点的全端d=σuv保持原比较与同一个二下降类；sfuv进入height底，odd pole不能按good模型误算。双点K域依支撑、H_P固定仅依P是两个量词，p处先在≤12 tame good域作有限平坦比较，再限制到可能大分歧H_P；不以H_P的小总次数去假定p处小分歧。单有真Selmer非零/阶数增长不排点；Heegner局部阶或实际CM/原曲线rank0的后续证书尚未在本节证明普适。
+
+
+### R2111饱和谱后的精确边界
+
+**R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。任d>4两parity，m2/4/适用8映射各有r logden≲p²logp；同一全实Gram D在全极点只付一次范数，高d另有r(1+hJ)同界。真实二层或另更大p迫每型每g所有适用映射非挠；J>1728真S3且n^(1/p)≥p11，每型至少(1/30−o1)同g在Q⊂F2⊂F6两次增秩且L(G/F6)至少五零。反向非零与绝对p界仍缺。
+首个非零Hecke行在特征零选择，较早非枢轴行也精确消失；r≥2保k≥r−1，r=1取a1=1。2∑e≤v(D)来自全k阶子式，不能逐素另付一份Gram范数。奇数n<p模±互异，固定非零Bα由Parseval一次控制所有原极点。m2单系统阈值为旧，新增m4/8与同g交集消费者。正实S3条件是F2/F6至少五零消费者所需；任J的有限分母不等式不带该条件。无条件二/四活动交集及首脱十六仍未全部解决。

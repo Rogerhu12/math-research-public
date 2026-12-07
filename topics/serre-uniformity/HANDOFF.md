@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；既有2026-12-07登记。**未完成，持续原
 
 ## 最新正式结论
 
+**R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。任d>4两parity，m2/4/适用8映射各有r logden≲p²logp；同一全实Gram D在全极点只付一次范数，高d另有r(1+hJ)同界。真实二层或另更大p迫每型每g所有适用映射非挠；J>1728真S3且n^(1/p)≥p11，每型至少(1/30−o1)同g在Q⊂F2⊂F6两次增秩且L(G/F6)至少五零。反向非零与绝对p界仍缺。
+
+R2112补充成功707352ba193037d8083a2f74f2e7903e1a5cf40a/blob9b2b3b20da42f912e9e151dba109a71495c08df4，原子正文五元旧H且不可变全文同文。
+
 **R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。匹配时Q_d=(-d,2(uv)²/W)，d=σuv，非挠且真入原C^(d)的Sel_P；全部pole局部为零，s≥2h，p∤W浅区2h≤s≤3h有精确非零p阶，p|W恒局部零。全局阶≳P√(log(2Rsfuv)/log2H)。平方uv的辅助B两显点真独立，模P子群≳P²log2R/log2H；可共用依支撑的循环P域或固定≤P²除点域，原C总次数≤2P/6P或2P²/6P²，限制注入全付。仍缺原秩/Sha反向输入。
 
 R2114自然底/NR单位补充成功8da309d313b8292b5848d0111b8146557ad0a694/blob9ee378a8026b46c5778228592810043c636d3267，完整回读。任匹配W=x^P±y^P的NR q必4P(x±y)/y当地立方；p11 Gaussian底奇数NR3mod6与W=V互补全付，残余t>s v₂t1mod6保留。p5底旧空/p23无增量不重计。
@@ -26,13 +30,13 @@ R2095c87c33ed真m2/Psum无半点、sfuv²精确二号导子、全正squarec4最�
 
 ## 下一批已冻原输入
 
-1. 饱和DVR/全原分母谱：初b8b47195e1df0bf57222a16129d456055c286a6b/blob00384c3919838705f8d8b925fc8df353768908d5全17730字root已审。更新03464227abce9a04809f03928cf9f043f83c4c24/blob9bf29b3765ff88d9a98462ae75a51b3d445f4502，notes/2026-12-08-saturated-fourier-rows-and-simultaneous-rank-growth-in-the-original-four-kernel-field.md，全20606字；新增两节root已从agent逐字消息看并数学核，17:30不可变全文取回、blob一致及新增两节全文根核。固定全实Gram D、所有q各DVR饱和基只付一次范数；rlogden≲p²logp，高d r hJ同界。m2/4/8单系统阈mp(p−1)logp/8；真深2或另更大p全maps每g真。n^(1/p)≥p11每型至少(1/30−o1)个同g二/四，两次rank升、真F6至少五零。原R1947整谱pigeonhole root全文复核。待并R2111，不新编母。
+1. 饱和DVR源03464227/blob9bf29b37已正式并R2111完整证明，含最终两节数值门；全20606字符root不可变回读并核，不再待入账。三核新源584a07968f4483213c06919d7877690fd54a216c/blobaab7ce55919b1d5fb049bdfd163a14ecbac499d1，notes/2026-12-08-all-three-fourier-classes-on-the-original-four-cyclic-three-kernels.md，全20994字root已读；all-three Sturm与μ3低行污染根核，待本源Lemos与旧R1931/2041/2086去重源归档后正式。
 
 2. 原CM pole定向9a91c79ffc66bcc55195a29c2ecdd40c04782263/blobb8bbf799dd8b4e5859b7c49d72589b99d4df63c6，notes/2026-12-07-the-oriented-cubic-symbol-of-the-original-negative-square-poles.md，全19341字root全文/两norm/交域/Thue已核。真π_−³=1(P)，matched再π_−=1；T mod12四对四强P|T或T+1，rad N(T)N(T+1)在uv且T2/5/8mod12全p37排。另每固定惰M p的负相位Cheb族过旧µ6/µ4商、432和任预指定有限原localN，真实R无界，但检测q不通过固定A1[p]Fr1，已明确。2^n,6^n旧Tate早空不重计。R2109母86k需同母附页，不越100k；主源proof不依未核新预印本。
 
 3. CM三下降/大小ce930c6197c3f5cff1f92f43d840be5c5c6431d6/blob76e46b5aa51e6983f25290d8fccc949224634e26，notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md，37249字待root全文。BF2206.09874v3 Cor2、BT2506.03465v2 Th1.1（已刊Annals2026）root已直接核；Nelson混合3下降/2奇类数待审，WanXiangXu2611.29641rank1预印本未核不作无条件。
 
-4. working未登记：global原三核T₃真MW/μ3与三个étale的两标架、三次rank升，须先完整查重R1931/2041/2086且全文核；height真F₂两个P虚单位的local2/2+√3矩阵→P理想类，须核vanishing根单位与Smith；kummer原逆Sel strict pole×Heegner local阶≤P，须Matar–Nekovář全部hyp原文。三项都不预宣排全p。
+4. working未登记：global原三核T₃真MW/μ3与三个étale的两标架、三次rank升，须先完整查重R1931/2041/2086且全文核；height真F₂两个P虚单位源9cd1920e/blobd2f1cf9，待根全文，更新真指定ideal指数/高层Fermat大立方消费者在working；kummer Heegner300616a14a47387305eb0085173169c278b7c47a/blob52dcfc35c67930f91325e8c877ff7740bdd59671全12382字根读，Matar–Nekovář1808.09544v2 pp1–2原(0.3)/(0.11)已根核；含global(1−c)真可除/strict pole Smith，Tam自动槽去重增量待最终源。三项都不预宣排全p。
 
 ## 全局余门
 

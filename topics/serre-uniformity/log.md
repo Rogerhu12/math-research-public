@@ -245,3 +245,14 @@ R2114Gaussian补充成功8da309d313b8292b5848d0111b8146557ad0a694/blob9ee378a802
 
 
 17:32 R2112第一次CAS报GraphQL UNKNOWN，立即触发actual双pull；2026-12-07 17:32:19 UTC公库实际git pull --rebase成功HEAD2dc924b99a5e8c009d1a4226bad8748066c57528；17:32:25私库成功HEAD2b5557fb8b627b9a564e985bda9abbca4f93f837。run47758374113/job146841649362全setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤18:32 UTC。 root从新head核五元与R2112六guard全为原稿，7680599尝试未落地；不重放失败树，保新并发commit重新建树。
+
+
+## 2026-12-07 — R2111饱和DVR与同g原二/四域增长
+
+**R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。任d>4两parity，m2/4/适用8映射各有r logden≲p²logp；同一全实Gram D在全极点只付一次范数，高d另有r(1+hJ)同界。真实二层或另更大p迫每型每g所有适用映射非挠；J>1728真S3且n^(1/p)≥p11，每型至少(1/30−o1)同g在Q⊂F2⊂F6两次增秩且L(G/F6)至少五零。反向非零与绝对p界仍缺。
+
+冻结03464227abce9a04809f03928cf9f043f83c4c24/blob9bf29b3765ff88d9a98462ae75a51b3d445f4502全20606字符根读。初稿17730字符全根核，最终不可变回读与两节增量根核：a1=1给单系统mp(p−1)logp/8；Hadamard精常数给3/(2M/m−1)，m2/4在M11余1/30。R1947整谱积分Hecke构造全文复核，R1936八层已有分解不重计。所有q允许不同饱和基，同一D与同一B范数只各一次；不假设复|J|大来消费整个分母。
+
+R2112全端点逆Selmer与双域补充重建后成功707352ba193037d8083a2f74f2e7903e1a5cf40a/blob9b2b3b20da42f912e9e151dba109a71495c08df4，正文五元旧H原子同步并不可变全文同文。此前UNKNOWN恢复收据已记，最新实际双pull17:32:19/25且三README无变。
+
+正式写前六guard检查发现缓存R2111仅前19265字符，main/blob8175e3d82ac41b088164c0d1cc26250e1d642756已有完整39137字符（含已登记§4全分母单系统/大阶复高）。未发mutation；root只读缺失19872字符，完整保留并在新base追加。本条不重计旧单系统或旧复高矩。
