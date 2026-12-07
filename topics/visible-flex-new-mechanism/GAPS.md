@@ -16,6 +16,8 @@ Enneper 的两个较宽侧翼已有严格连续硬源。$q=1.075$ 的相对光�
 
 ## 已知完整族与缩放检验
 
+若一个闭环面的整个提升都是 $X(u,v)=a(u)+b(v)$，则不能嵌入。任一格周期给 $a',b'$ 各自坐标方向的周期；投影周期稠密时相应导数常量，而紧像只容零导数。两个投影周期都离散时存在只含坐标平移的矩形有限覆盖，$a,b$ 在其上分别闭合。有符号体积积分 $\frac13\int(a+b)\cdot(a'\times b')$ 的两项分别含 $\int b'=0$ 或 $\int a'=0$，故体积为零，与闭嵌入矛盾。此结论仍容许局部平移片经不同坐标的曲面接合。
+
 对任何真正同一度量的闭连通 $C^2$ 弯曲族，若一个固定仿射变换后仍有全族共用的另一度量，且原材料运动扣除刚体后非零，该仿射变换必须是相似变换。因此各向异性的整体缩放不能将既有精确族放大到本题比例；有限 1ppm 物仍须单独定量。对 R1373/74/76 的实际共转闭环面，任线性缩放均有整时材料幅小于新初径的 $.05075$：相同材料的原位移 $<.027913$，初内球半径 $.275$。其完整固定度量等距群有限。[全闭仿射定理与有限环面量价](results/R940-a-fixed-affine-rescaling-preserves-a-genuine-closed-isometric-motion-only-when-it-is-a-similarity.md)
 
 08:53 UTC 已重新核对四个邻题的最新交接。闭球 R9036 在同一输入的材料位移上界仍为 $.171259D$，法管可达 $.1022D$。larger-amplitude 的完整 R1377 有 $.2017D$、正去标差及足够厚度，Gram 误差约 $.003807$；R1373/74/76 的同物体通过 1ppm 及全管门但原幅小于 $.01015D$。新 R1381/83 是精确全宽负曲率环带，有全时材料幅、法管和两个局部刚转盘，还缺静态接收体的完整闭面和全管；其绝对标记下界 $.53295$。exact-nearby 新 R559/560 仍在全体非线性闭合前。 [闭球 R9036](../visible-flexible-closed-surface/HANDOFF.md) · [新静态闭口归约 R1383](../visible-flex-larger-amplitude/results/R1383-a-finite-rotational-sector-reduces-a-macroscopic-movie-to-one-static-closure.md) · [精确邻题现状](../visible-flex-exact-nearby/HANDOFF.md)
