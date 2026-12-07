@@ -137,3 +137,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The actual finite Flach coordinate
 
 [The supersingular square-sum formula](results/R195-fifth-supplement-the-supersingular-square-sum-for-the-quartic-flach-class.md) identifies the R195 adjoint obstruction with the self-pairing of the actual supersingular reduction vector of a fixed quartic elliptic parametrization. Ihara supplies a nonzero vector, while its self-pairing may vanish in the residue field. The required arithmetic must now decide that self-pairing on enough auxiliary/study primes and relate the conclusion to the original Kummer common index; neither step follows just from the formula.
+
+## The two specified classes in the common genus quotient
+
+[The canonical norm-root and Poincaré construction](results/R63-supplement-the-canonical-flach-norm-root-and-original-genus-class.md) places both original curves in the same actual quotient $\operatorname{Cl}(H_\ell H_s)_G[p^\infty]\simeq\mathbf F_p$. The coordinate of the specified class is exactly $2\Gamma_{d,p}$ times the original two-row determinant. Global units have zero first augmentation coordinate. It remains to show that at least one of these specified classes survives in that quotient for infinitely many study primes. The existence of the quotient, of a generator coming from another ideal, or of a nonzero higher augmentation component supplies none of this first-layer assertion.

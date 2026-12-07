@@ -666,7 +666,12 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 4dc7b6e1两proof、H/log及issue增量全文读并归先；private957最新H仍既有R393/R394，未新添原137 NV。
 - 反射2bf13c9549dc20601cd0649e55e06ca823801f50五文件exact及#85 7488870715；完整旧H逐字归档，native16:24两库actual回执保当前H。
 
-## 2026-12-07 17:04 UTC — the exact finite quartic Flach coordinate
+## 2026-12-07 16:58 UTC — the exact finite quartic Flach coordinate
 - root/global全文独核两norm maps、Stange net divisor/完整Th6、Tate pairing符号及全SS因子24；DP已刊2026章§11–12几何构造和Ihara原文范围已查。
 - 两实际R195 scalar同时零恰Σu²零；两向量非零不付self-pairing非零，亦不冒识原Kummer母类。R126惰study deebdb607457d102bc31735dc543a1cc61d7af19已八文件exact及#85 7489222933。
 - 当前H逐字归档并精简；实际双库16:24回执及17:24截止保留，继续原指定genus类首层非消失。
+
+## 2026-12-07 17:00 UTC — the canonical norm root and the original genus classes
+- root/global全文独核全Δ-product、prime-to-p坏处valuation、unit generator及真实共同Cl coinvariant；原R63(1)–(6)全文重读，指定Poincaré坐标恰2Γ_d,p det。
+- GW已刊整/vertical correction与Milne BW兼容原文已核；Somekawa boundary保原点及actual cofactor，未证明两个指定center值任一非零。
+- Flach平方和6b543a56d0cfae15fec7aae6c4988a3fb1ec1da4七文件exact及#85 7489555813完成；上条UTC改为实际16:58。native重试仍502，研究与API提交继续。

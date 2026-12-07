@@ -24,6 +24,8 @@ E137/E219原Q上通常Kummer条件；先证明无穷研究素数p至少一曲通
 
 ## 当前工作、同步与待补评论
 
+**两原Poincaré类的共同genus坐标。** [R63补篇](results/R63-supplement-the-canonical-flach-norm-root-and-original-genus-class.md)全文root/global核：原Flach全isogeny Δ-unit给compatible W_q、Norm W_q=q；实际units由σW/W生成，故Cl(HℓH_s)_G[p∞]精确Fp且对应真Heisenberg中心。两原双导数点在同一Poincaré纤维给同一ideal的双norm；其指定首层坐标精确2Γ_d,p乘原Mordell–Weil二行det，含R63 singular负号与当地restriction因子2。Somekawa residue另保原点并无extra p。Gillibert–Wuthrich整/vertical修正、Milne BW兼容及原R63(1)–(6) root重读。尚未证任一指定class非零，抽象中心非零不代之。
+
 **原R195有限坐标的超奇异平方和。** [第五补篇](results/R195-fifth-supplement-the-supersingular-square-sum-for-the-quartic-flach-class.md)全文root/global独核：固定quartic曲线E:y²=x³−137x、M=32·137²上，真Flach Δ比的两norm maps、Stange nets与reduced Tate pairing给C^((ell²−1)/p)=ζ^(24Σu_s²)。两坐标向量各非零，但可各向同性；故两原sν同时零恰该全SS平方和零。DP已刊2026章§11–12仅用几何构造，不借CM不满足的large-image结论；Ihara只给向量非零。尚无平方和非零供给，也未将此adjoint坐标当原Kummer母类。
 
 **惰study的第二辅助Frobenius。** [R126新补篇](results/R126-supplement-a-single-second-frobenius-at-inert-study-primes.md)全文author/root核：在第五篇真共同包上，d=0时两原mother各非零，严格D线与relaxed rank0-reference线都在k=Fp²上一维且被semilinear c保持。两不同Fp不可约translation给独立t+a t^p，各秩1，第二素成功相对density精确(1−1/p)²；d>0全old progression恒零。R126已有finite/singular公式归先，不copy split四线独立。仅第二素分布，仍需首次mother非零；原split公式一处cases排版另修，无数学改动。
@@ -47,4 +49,4 @@ native重建两库partial clone（blob:none）并实际pull：公82584220837816a
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 16:24:14 UTC (native partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 16:24:31 UTC (native partial clone/pull)
-- public_api_read_commit: dd49879b2f682f92d1b65735fab211709867f75d
+- public_api_read_commit: c52f9f845adf359f1eeb80d475674b35ce7d2cef
