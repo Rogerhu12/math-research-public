@@ -37,10 +37,16 @@ class PolynomialWave(PhysicalCoefficients):
         return np.stack([M/C,-1/C,-k*T/C,1.5*Ta/T,-u+1.5*Tt/T,-J*(3*f/T+2*k),
                          T/J,C/J,np.full_like(T,w)]),float(k)
 
-def polynomial_probe(P,L,side,order,cap,start_panel=None,end_panel=None,trial_dir=None):
-    initial=physical_start(P,L,side,[order])[:,0]
-    t0=P.ends[side];W,_,_,_,_,_,w,*_=P.at(t0,True)
-    initial[1]*=w*w*W**1.5
+def polynomial_probe(P,L,side,order,cap,start_panel=None,end_panel=None,trial_dir=None,initial_numerator=None):
+    t0=P.ends[side]
+    if initial_numerator is None:
+        initial=physical_start(P,L,side,[order])[:,0]
+        W,_,_,_,_,_,w,*_=P.at(t0,True)
+        initial[1]*=w*w*W**1.5
+    else:
+        initial=np.asarray(initial_numerator)
+        if initial.shape!=(2,P.N) or not np.all(np.isfinite(initial)):
+            raise ValueError('expected two complete real material Cauchy rows')
     grid=P.clock if side==0 else P.clock[::-1];mask=np.abs(P.freq)<=cap
     def proj(v):return np.fft.ifft(np.fft.fft(v)*mask).real
     def rhs(z,K):
