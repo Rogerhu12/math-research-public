@@ -7,8 +7,14 @@ import base
 import deep
 from deep import rat,box,sq,norm,dot,parms,up,neg,spin
 O=A(0);I=A(1);Q=rat(27,500);R=rat(93,200);rho=rat(464,1000);S=rat(23,25);E=rat(3,50);M=10**8
-def lower(v):return int((v*M).lower().floor())
-def upper(v):return int((v*M).upper().ceil())
+def lower(v):
+    n=int(np.floor(float(v.lower())*M))-2
+    if not rat(n,M)<v:raise ArithmeticError('integer lower proposal')
+    return n
+def upper(v):
+    n=int(np.ceil(float(v.upper())*M))+2
+    if not rat(n,M)>v:raise ArithmeticError('integer upper proposal')
+    return n
 def section(s,v,_):
     x2,y2,fx,fy,fz,nx,ny,nz,d=base.cap(O,Q**2*s,v)
     l,m,h,cz,b=parms(O);nh=(x2*sq(nx)+y2*sq(ny)).nonnegative_part().sqrt()
