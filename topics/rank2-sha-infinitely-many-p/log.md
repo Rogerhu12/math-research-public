@@ -25,3 +25,5 @@
 2026-12-07 20:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1276：登记两原 Jacobi 标记的完整 CM 核、degree124 有理互反、原研究素数两窗、Bol 接触及全部 248 非挠零点。标准库脚本与根独立 Montgomery 算法得同 416-bit 倍数和 gcd 1。逐字归档截至 20:38:52 真实 pull 的旧 H。尚待把原 Coleman 对数矩与这些固定点直接比较。
 
 2026-12-07 20:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1277：登记两原 corank 行在实际首壳上逐有限 Taylor 阶的 Coleman 对数矩公式。两个单位切向、共同 beta 单位、负共轭 physical tame 投影、原 heat 对角换帧及端点收敛已核；尚未证原矩无穷非零。逐字归档截至 R1276 的七次 actual-pull 账目。
+
+2026-12-07 20:56:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1278：登记两条确切秩二曲线的惰性混合高度、紧支撑及 signed Bockstein、两个简单初等因子与整个通常主部的双向判据。归档截至 R1277 的交接及 20:55 两次真实 pull；继续原二阶系数横向非零。
