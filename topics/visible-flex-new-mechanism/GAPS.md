@@ -1,5 +1,8 @@
 # 离完成还缺什么
 
+新跑道现有一个实际完整闭球电影。在原宽 $.5$ 周期平带两侧各保 $.50$ 宽的真实共同负曲率肩，取 $K(v)=-(.055v)^2$、$P''=-KP$。这整宽 # 离完成还缺什么
+.50$ 的有边实体已证全时精确同 $g$、reach 至少 $.978$，九相两网实返细格全体 Gram 偏差 $<3.911\,10^{-11}$。把这两肩接到同一完整圆帽和实体返回后，整球有 $D_0<9.101$、全时 reach 至少 $.925$、$\delta_{\rm mat}>3.045$、$\delta_E>.00008$，初两弱材料线间所有路径长 $>8.55$ 而全时裸弦 $<8.35$。两自由帽和实际返回还须满足同一全闭 $g$。[双肩完整证明及实际全部六迹](results/R940-the-wide-racetrack-strip-continues-through-two-half-unit-common-saddle-shoulders-with-an-entire-normal-tube.md) · [真闭球、严格直径与两弱线全路径](results/R940-an-entire-thick-racetrack-sphere-carries-both-half-unit-isometric-saddles-and-the-macroscopic-closed-strip.md)
+
 截至 2026-12-07 10:54 UTC，仍须构造一整个闭面在同一材料度量下的连续大幅弯曲，并在同一族上验证全管、标记位移与去标变化。新参考有完整、可复现的光滑初面和一阶必要量。现有计算尚未把这个初面推进到合格的非零相位。
 
 ## 闭环面上的一个标量度量条件
