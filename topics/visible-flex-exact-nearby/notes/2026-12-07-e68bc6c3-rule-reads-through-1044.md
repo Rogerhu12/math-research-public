@@ -72,3 +72,5 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 | 2026-12-07T21:09:29.707366+00:00 | root原生 before-current-cap-write；两规未变 | 06f3da1360fc191bdbd7d61a777f730a53069154 |
 
 | 2026-12-07T21:09:48.079489+00:00 | root原生 before-push；两规未变 | 01aabffd865223bafba8c6e08537964ccb205561 |
+
+| 2026-12-07T21:10:30.309544+00:00 | root原生 immediate-rebase-after-rejected-push；两规未变 | 83d33047fd6236f3e7e4510739c05b230076f677 |
