@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-非轴心的常正曲率梭面帽提供一张具有精确旋转度量、两个方向的边界位置、法向和主曲率均可计算的真实正帽。取两张此类帽，当前已将两侧完整镜经线的长度、端点、切线和曲率同时接到非恒强弧的真实 $v=.43$ 负肩。所得等长 $5.0169$ 的三组经线在内部仍达到曲率 $1.3857$，已超过法管许可，尚不能作闭面的经线。整正帽的空间自由和整镜经线的曲率、边界法球需同时保留；全部其他经线与同一径向度量的相容性仍是全局方程。[真实正帽、两端可达判据与两次完整经线试验](results/R940-an-off-axis-constant-positive-curvature-cap-has-two-independently-shaped-mirror-ends-and-a-complete-planar-meridian-reachability-test.md)
+已把非恒强弧的两个整周负曲率肩和两张具有精确球面度量的各向异正帽接入同一个厚闭面的空间构造。镜面经线在保留全硬片后可以校准为等长。对实际 $v=.43$ 的两个出口，另有两组有界曲率的真实经线分别以 $4.38231$、$4.40445$ 的共同长度到达同一正帽。在完整闭面的两个过渡环内，须让全部材料点符合一张径向指标；两轴和硬片上已满足的相容条件不能替代这一步。[同一整闭体上的双肩与双正帽](results/R940-one-whole-racetrack-sphere-can-retain-two-exact-rotational-saddle-shoulders-two-anisotropic-positive-caps-and-equal-mirror-meridians.md) · [完整两条物理经线和正帽证据](results/R940-an-off-axis-constant-positive-curvature-cap-has-two-independently-shaped-mirror-ends-and-a-complete-planar-meridian-reachability-test.md) · [用内平行面及凸线段验证整个法管](results/R940-positive-support-from-a-convex-spine-on-the-inward-parallel-controls-the-normal-tube-of-a-non-star-shaped-closed-surface.md)
 
 新非恒强弧同一负曲率共同度量可沿上下两侧各严格延到 $W=1.10$，全宽 $4.36$ 且 reach 至少 $.944$。完整闭体的两强轴内球同时迫 $W<.91554$（若 $D_0\le9.42$），只用题设相对半径也迫 $W<1.06384$。因此正在完整物上改变的外帽须提前开始；两个旧正帽与长负带没有已证的共同接缝。 [整带与完整直径门](results/R940-two-long-periodic-common-metric-saddle-shoulders-have-reach-0944-and-a-sharp-necessary-diameter-test-for-the-closed-carrier.md)
 
