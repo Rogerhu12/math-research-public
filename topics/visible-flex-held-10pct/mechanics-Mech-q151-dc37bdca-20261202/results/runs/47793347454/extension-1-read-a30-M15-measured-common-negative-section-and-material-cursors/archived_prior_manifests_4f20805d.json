@@ -1,0 +1,8 @@
+{
+  "source_commit": "55f9bf130e75fbde68e249f15edd4777b13a6545",
+  "retained_current_manifest": "results/runs/47793347454/extension-1-read-a30-M15-measured-common-negative-section-and-material-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199862902,
+  "registry_sha256": "34f770ee1d67fc75c37001c02d726926ec6b96244c881c6b0bfea68984a64bcf"
+}
