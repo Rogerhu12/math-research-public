@@ -1,0 +1,54 @@
+name: Evaluate the true two-boundary harmonic response of the complete soft annulus
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261207-two-boundary-harmonic-flux-on-the-fixed-saddle-and-spindle-sphere.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  harmonic_annulus:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261207-two-boundary-harmonic-flux-on-the-fixed-saddle-and-spindle-sphere.json
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12.14"
+      - name: Read only the registered fixed physical whole sphere
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p input out
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16079922324/zip > sphere.zip
+          echo "d110ddd42bf3f36b540633acd9215ae122b9ad351309052becad405092547ebd  sphere.zip" | sha256sum -c -
+          unzip -q sphere.zip 'complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz' -d input
+      - name: Price three angular grids and the independent physical variation
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py)" = "a320e2d44df55c3c7214a4112ea25b7fc6c8cda8"
+          python topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py topics/visible-flex-new-mechanism/computations/20261207-two-boundary-harmonic-flux-on-the-fixed-saddle-and-spindle-sphere.json out input | tee out/native-harmonic-prices.txt
+          test -s out/whole_harmonic_annulus_summary.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: whole-soft-annulus-harmonic-cauchy-flux-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          if-no-files-found: error
+          compression-level: 1
