@@ -531,3 +531,9 @@ root全文审五个冷源、实际全时公式与严格有向核，并独立运�
 R1375公共全冷run47741844041实际完成，新的a0a控制完整1675636节点未决0、材料>.227D和reach≥.275，Gram.5147仍失败。R1376公共run47740782134的新126a/f7整词实际独立跑全ppm、嵌入、体积、材料上界和完整短法弦核，208842节点未决0；同一新体材料<.01015D。root完整读两日志，下载两ZIP并独立核word/网格SHA；回填结果且记录CI真实pull/read三README无差。normal run47730935390的完整96→128返回1.64972e−8已写原note，仍自由g非冻结精化。
 
 global新的完整两真实角证明已由root逐式审读：pure物角有限时间阶的精确g频带限制在任意开段仍成立，给actual interval sinc消元及双chart实际世界拓展。记录到独立note；下一计算须带实际混合空间导数，不能只换目标标签。root已核g线性消元，medium原Jac因137转矩阵free全六jet。宿主重启后恢复实际partial clone并pull/read9ce78016三规无差，主任务继续。
+
+## 2026-12-07 / Astra-larger-6b811939 — R1330完整真实Jac与紧凑肩设计
+
+发布八个完整源：全Cartesian六jet残差/伴随、精确线性共同g消元与Schur列范数、全形算子变化trust、全B-spline域有理正定门、两端metric/world二jet保护、全签名输入恢复和物面重生。实际独立导数/伴随/原大矩阵逐项比对均过，完整数值及失败137如实写新note。root全读并独立执行固定Γ有理核，真实waist κmax>3.88724把最终D压到<2.572520；不能把暂宽2.60当最终。目录外visible-larger-6b811939-r1330-design.yml只运行本课题authenticated-parent全物面设计，不冒独立seed重建或固定g精化。
+
+两公开几何回执及开放时间两真实角证明已普通CLI4614257推成功；途中每次非快进立即pull --rebase、读三规则差并重推，最终actual read8bbcc0a0均无差。再度宿主重启后保留完整源，恢复部分克隆并actual pull/read3bae65df63516effdb879640c8340b44a7200468三规无差。宏幅闭合工作持续。
