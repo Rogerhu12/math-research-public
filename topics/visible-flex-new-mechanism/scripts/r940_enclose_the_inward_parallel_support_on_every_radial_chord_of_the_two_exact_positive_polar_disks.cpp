@@ -57,12 +57,13 @@ I cost(const Box& b){
  // B=[X(q)-X(p)-len dX_p(v)]/len^2 and J=[N(q)-N(p)]/len.
  // Factor the axial B term as W^2*(3 ch/2+len*W)-3 ch*cG/2.
  I Bz=Q(4,3)/(H*c)*(sq(wp)*(ch/I(2)+zz)-Q(3,2)*ch*c*G);
- I nz=I(2)*k/e-I(1),Jz=I(2)/E*((zz+ch)*wp+k*u/e);
- I val=(I(0)-nz)*Bz-R/I(2)*sq(Jz);
+ I nz=I(2)*k/e-I(1);
+ I val=(I(0)-nz)*Bz;
+ // Stereographic poles t=y/ch give the exact squared normal chord with no longitudinal cancellation.
  for(int i=0;i<2;i++){
    I Bi=Q(-2,3)/H*(u*v[i]+p[i]+(I(4)*A+I(2)*len*G)*w[i]+I(2)*G*y[i]);
-   I Ji=I(2)/E*(wp*y[i]+zz*w[i]+ch*y[i]*u/e);
-   val=val-I(2)*ch*y[i]/e*Bi-R/I(2)*sq(Ji);
+   I Ji=ch*w[i]-wp*y[i];
+   val=val-I(2)*ch*y[i]/e*Bi-I(2)*R/(e*E)*sq(Ji);
  }
  return val;
 }
