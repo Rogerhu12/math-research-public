@@ -37,7 +37,7 @@ At two the change \(z\mapsto z^{-1}\) preserves each square class. Take \(v_2(z)
  N\mathfrak d_{F(\sqrt{\xi_+})/F}=\operatorname{sf}(v)^2,\qquad
  N\mathfrak d_{F(\sqrt{\xi_-})/F}=\operatorname{sf}(u)^2.                 \tag{2}
 \]
-In particular if both coordinates are squares and both individual classes are detected, then the ordinary class group of \(F\) has two independent quadratic characters. For example a single \(5\bmod8\) prime of \(D\) suffices. The field here is the cubic field of a nonzero two-point, not the separate cubic resolvent of the three-division partition. Formula (2) is an arithmetic property of the parameters when its stated hypotheses hold; by itself it is not a new exceptional-prime exclusion.
+In particular if both coordinates are squares and both individual classes are detected, then the ordinary class group of \(F\) has two independent quadratic characters. For example, a nonsplit multiplicative pole on each side, one dividing \(u\) and another dividing \(v\), detects the two classes by the component calculations above. For the displayed representative these are poles with \((3/q)=-1\). The separate test using a \(5\bmod8\) divisor of \(D\) applies to general parameters only. Indeed when \(u=a^2,v=b^2\), every odd \(q\mid D=a^4+b^4\) has \((a/b)^4=-1\bmod q\), whence \(8\mid q-1\). The field here is the cubic field of a nonzero two-point, not the separate cubic resolvent of the three-division partition. Formula (2) is an arithmetic property of the parameters when its stated hypotheses hold; by itself it is not a new exceptional-prime exclusion.
 
 ## Transfer to the actual CM two-Selmer group
 
