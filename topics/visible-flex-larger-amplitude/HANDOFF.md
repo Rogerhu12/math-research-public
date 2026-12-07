@@ -6,7 +6,7 @@
 
 ## 同步与完整历史
 
-两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。此前逐次实际读取链、18:30workspace/shm失效与旧bundle本地副本丢失责任，均保留于[本次完整恢复H](https://github.com/Rogerhu12/math-research-public/blob/01358c6b6cd9d36e0ad4f7b875fa09a440b22541/topics/visible-flex-larger-amplitude/HANDOFF.md)。18:55原生502时按根8/17已补发11小源和完整note；恢复后合并自身未推commit，无强推。原生journal确认实际read ba216ce167e0be6758c1fb2bc30084c8a4491baf；后续实际read b0f249bea685fdde30ab8e2c82a3012fb49f14c0时磁盘满，仍即时比较三规为空；仅将本任务克隆移到tmpfs释放空间，恢复rebase并在01358c6b成功CLI推送。19:14/19:27环境再次重置tmpfs；19:18新partialclone实际read08b8048c36afb23c5d059378121085d3075a166f，19:21实际read52b1600f4a0177159c166e1f8e4209b3cab02c39，均三规差空；native成功60bec1d6。Run145两份已经全11源/真实预算核对后普通退库faf0a293/122901a8，b31e21c3保完整恢复；未知项目不动。下面列最新pull/read，全部三规差空。继续至少每小时一次和每次pull立即检查；API快照不冒pull。
+两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。[19:35固定完整H](https://github.com/Rogerhu12/math-research-public/blob/daa34548cba1288a5517b433d7294156edb37832/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部恢复、旧workspace/bundle丢失、NFF/rebase、磁盘满与实际读取链责任。19:43恢复后旧tmpfs克隆已失，新建depth1/blob:none精确稀疏克隆；实际pull/read 1fc773aec333701689faba5406494cda9a45c877即时三规差空。随后宿主再次断线，按根8/17公开小源与完整note。继续至少每小时一次和每次pull立即比较；API快照不冒pull。Run145两份已普通退库faf0a293/122901a8，完整恢复b31e21c3及retirement正文。
 
 [整理前完整H及全部更早读取链](https://github.com/Rogerhu12/math-research-public/blob/902373eb8e6b5404ce3fc2277f1b27e0a2e965fa/topics/visible-flex-larger-amplitude/HANDOFF.md)保留旧结论、实际输入、行政及未知尾责任。本页只作当前导航，完整证明/原源/参数仍在各正文；[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)的未解项继续，不重做已登记结论。
 
@@ -20,21 +20,17 @@
 
 [完整南输入说明](notes/2026-12-07-positive-south-cap-inputs-and-polar-flat-core.md)及八源已推：原D18固定g J7→15真G1.88e−8/C2.36612，但位置/框.14767/.47335。原北R/p/K、八n及204个七位舍入框已从原240→480步冷重生完全核对；默认256→512是另一字。另两真脐n/m盘完整输入及四阶实际Cartesian已留，是不同南帽，不借作原北闭解。
 
-δE仍须真实握口，裸相移始终同像。[R1393](results/R1393-signed-phase-height-barrier-on-a-convex-flat-core-disk.md)完整有号最大原理/四冷字整数核已推，排指定强双轴roll正桥，并给真Euclidean自由平核。公开旧核心只在r≤ρ使用，辅助外延C³不够；新非负C³单轴核/全二jet负K桥继续，完整canonical E*须冻结。[完整11源/冷字/真XYZ及端矩](notes/2026-12-08-single-roll-physical-collar-and-endpoint-moment.md)已公开fdbbca92/a216d1ce：最密Q160×64真实Gram3.48673ppm，整canonical参考亦失败。e3=−.047174与旧t4平窗trial不相容，不外推所有C²。普通正盘同g J17/19/21真G3.91e−10/5.60e−11/5.53e−12已至原容差，不能替旧J7桥。新正宽平环+C∞另近脐口正做真XYZ与固定g细化；宏厚全闭仍开。
+δE仍须真实握口，裸相移始终同像。[R1393](results/R1393-signed-phase-height-barrier-on-a-convex-flat-core-disk.md)完整有号最大原理/四冷字整数核已推，排指定强双轴roll正桥，并给真Euclidean自由平核。公开旧核心只在r≤ρ使用，辅助外延C³不够；新非负C³单轴核/全二jet负K桥继续，完整canonical E*须冻结。[完整11源/冷字/真XYZ及端矩](notes/2026-12-08-single-roll-physical-collar-and-endpoint-moment.md)已公开fdbbca92/a216d1ce：最密Q160×64真实Gram3.48673ppm，整canonical参考亦失败。e3=−.047174与旧t4平窗trial不相容，不外推所有C²。普通正盘同g J17/19/21真G3.91e−10/5.60e−11/5.53e−12已至原容差，不能替旧J7桥。新C∞门保持r≤.0681严格Euclidean g，另近脐口；[完整新输入/七源/真实微分](notes/2026-12-08-gated-flat-disk-and-analytic-cartesian-refinement.md)已公开bec0dde7：同E★8→11阶实际G9.13984e−11→4.70458e−11，仍未原容差。初14阶两次137无末字，继续拆分；指数平端相容及全角尾未付，不能用很小roll藏固定缺陷。宏厚全闭仍开。
 
 [R1392](results/R1392-embedded-umbilic-overhanging-caps-and-a-same-metric-twofold-family.md)已付同rim三数据的任偶k≥4正帽与同g、脐极、真实像变D2小族；当前盒C<1.31/支持>.96。完整范围及原独核见证明，局部帽不替全闭返回。
 
-[R1394](results/R1394-signed-smyth-caps-at-prescribed-negative-rims.md)已完整证明并公开0771c108：任偶k≥4、P>0、−1<p*<0及(k−p*)²−(k+1)²<KP²<0有真脐极解析有号浸入盘，完整冷源99be1402。纯k负圈spin绕−k，不能保全负K直接连续到n>0的绕0北口；嵌入、厚度和全口匹配未付。osc改从该g旋转支，完整Codazzi和n/m/均值先积分消元，再求全Gauss；当前实际物面仍失败。
+[R1394](results/R1394-signed-smyth-caps-at-prescribed-negative-rims.md)已完整证明并公开0771c108：任偶k≥4、P>0、−1<p*<0及(k−p*)²−(k+1)²<KP²<0有真脐极解析有号浸入盘，完整冷源99be1402。纯k负圈spin绕−k，不能保全负K直接连续到n>0的绕0北口；嵌入、厚度和全口匹配未付。osc改旋转支及宽浅新g，完整Codazzi/全n,m,ℓ/脐极可积分消元；真实Gauss/物面仍失败。现直接真开平握南盘连大负北口，避免把正K脐锁当必须中间关；首轮实材料.20450D但南G.2811、C11.69、单姿X.24098，不报闭合。spatial两整正盘加浅南并重解whole g，原折支实际绕过折点仍幅不足/CD超18，继续新输入。
 
-## 固定g镜腰与宏幅设计：完整返回已登记
+## 固定g镜腰与宏幅设计：完整预算均已登记
 
-[R1387](results/R1387-a-whole-mixed-row-gives-a-convex-planar-mirror-waist.md)给全m=0、r_s=0、K<0、TV(r_s)<3下的凸平面镜腰及全部C²反射；整嵌入/管/宏幅/像变须同体。原J5/9四档、J13七档和J17六档完整失败字/输出见[反向记录](notes/2026-12-07-reverse-positive-cap-and-mirror-waist.md)，高幅曲率超限及guard未运行部分不能重称完成。
+[R1387](results/R1387-a-whole-mixed-row-gives-a-convex-planar-mirror-waist.md)付全m=0/r_s=0/K<0/TV(r_s)<3的凸镜腰及C²反射；原J5/9、J13七档/J17六档完整失败与未运行guard见[原反向正文](notes/2026-12-07-reverse-positive-cap-and-mirror-waist.md)。[整g固定反演](notes/2026-12-07-entire-fixed-metric-reverse-return.md)47844979943的J17/21/25均全返：末m2.538e−5、G2.645e−8、CD8.71672、材料.127135D。R1391统一全尾条件未付，三个有限网不代它。
 
-[整个g固定反演](notes/2026-12-07-entire-fixed-metric-reverse-return.md)公共 `47844979943` J17/21/25全成功；W=.43882287330679576和所有g控制严格不动，全腰m .000632→.00012579→.00002538，真实肩G7.75e−7→1.31e−7→2.65e−8，最后CD8.71672/材料.127135D。全级统一尾及宏幅未付。[真实特征脚](notes/2026-12-07-true-characteristic-feet.md) `47847119639` 两格全返；P′=.4793–2.0866、有限轨道约.16309，不是Diophantine或有界逆。R1391已付统一全肩角尾+积分Codazzi残差的真实C²极限，不能拿三个有限网代其假设。
-
-[整g宏幅联合设计](notes/2026-12-07-coupled-macro-metric-design.md)47850226418的J9/J13原预算均完整返回，末材料.150661D/.152015D、CD9.7275/9.5631、肩G.0002139/.0005813、全m.01083/.00736，仍失败；原源/全字/实际返回均在正文，两个原预算不重跑。设计变g不冒同g精化。
-
-正向窄/宽20控与固定宽g的8→12角全34JSON已完整失败，位置/Fqq/n/m差及原字/末字均在[whole-cap正文](notes/2026-12-07-true-hard-shoulder-and-whole-cap-matching.md)。R373同字更逼近正根并未消除实际缝，已转两真正正帽。每evaluate后释放旧缓存，禁止原样只加ν重跑。
+[宏设计原预算](notes/2026-12-07-coupled-macro-metric-design.md)47850226418的J9/J13均已全返：材料.150661/.152015D、CD9.7275/9.5631、G.0002139/.0005813、m.01083/.00736，失败不原样重跑。[真实两脚](notes/2026-12-07-true-characteristic-feet.md)47847119639两格全返，仅给有限非恒返图，非Diophantine/有界逆。[正向全部34JSON](notes/2026-12-07-true-hard-shoulder-and-whole-cap-matching.md)及R373原字仍未闭，禁止只加ν重跑；每evaluate释放旧缓存。各原字/完整失败/未知责任均在链接正文。
 
 ## 已付而未完成的其他输入
 
@@ -48,4 +44,4 @@ R1377同a072ec已证闭宏幅/像变/全时reach，Gram仍.003807。R1381精确�
 
 此前全部原生/CI实际读取链及逐次三规空差，见[本次恢复前固定H](https://github.com/Rogerhu12/math-research-public/blob/dbeffc89113af82aa29c1f8c4063f072df5627af/topics/visible-flex-larger-amplitude/HANDOFF.md)。API不冒实际pull。
 
-恢复后实际pull/read（每次立即比较三规）：`52b1600f4a0177159c166e1f8e4209b3cab02c39`。该次及更早完整读取链见[固定60bec H](https://github.com/Rogerhu12/math-research-public/blob/60bec1d635668014a35031f2b4b4133be10f26ce/topics/visible-flex-larger-amplitude/HANDOFF.md)。
+恢复后实际pull/read（每次立即比较三规）：`1fc773aec333701689faba5406494cda9a45c877`、`52b1600f4a0177159c166e1f8e4209b3cab02c39`。该次及更早完整读取链见[固定60bec H](https://github.com/Rogerhu12/math-research-public/blob/60bec1d635668014a35031f2b4b4133be10f26ce/topics/visible-flex-larger-amplitude/HANDOFF.md)。
