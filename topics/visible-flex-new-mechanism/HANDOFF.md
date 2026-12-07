@@ -1,71 +1,71 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202。** 完整固定g闭族仍欠；沿真实保留末场继续，每结论即推，不重做已登记计算。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202。** 完整固定g闭族仍欠。只从真实保留末场继续，每结论即推，不重做已登记计算。
 
 ## 同步、规则、验收
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-07 20:30:57 UTC / 39893e2e13383d33a759988754874736572780db**。
 私库最近实际终端 pull 为 **2026-12-07 20:30:57 UTC / 9a95154d236cb0badb1b28bfb20446f3da2e23b0**；QUEUE本会话/2026-12-02进行中。
-已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查双README，仅读新diff立即执行并记SHA；禁force。
-native **47887360052/J146867948979** 每20min真双partial pull；18:10 bootstrap/退旧成功。host actual-dual-partial-pull-continuation.yml，触9ebdccc06b5573aabc9aaaa7b0f79e5403eec24a，源8ae463c0/2470ecfe；320min约23:31结束，**23:00前续，新真pull成功才退旧**。旧触2daf1038无run，回执保留。
-无电脑/attach，根§8小UTF8 connector＋native；PAT未用/存。18:38缓存/agent中断后19:08恢复；19:28再次缓存丢失，外部提交/native仍在，按本轮记录恢复稿件。App#42末40319:18:28，root唯一19:31:10恢复；再403全员暂停≥12min后root唯一探，native/数学继续。H<10KB/open<30KB/其他MD<100KB；ownlog≤5行/批；**global只管全局/GAPS，二Γ局部核交root**。
-[本轮前原样H归档](notes/2026-12-07-handoff-before-the-eight-step-parent-and-free-modulus-continuation.md)沿链保存旧全部源、工件、退役路线；results/archive-20261207-index/INDEX.md为旧结论总索引。
+已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。20:33、20:39再次同；每实际pull/NFF查双README，有变只读diff立即照做并记SHA，禁force。
+native **47887360052/J146867948979** 每20min真双partial pull；18:10 bootstrap退旧成功。触9ebdccc06b5573aabc9aaaa7b0f79e5403eec24a，源8ae463c0/2470ecfe；320min约23:31结束，**23:00前续，新真双pull成功才退旧**。
+无电脑/attach，根§8小UTF8 connector＋native；PAT未用/存。18:38及19:28缓存丢失已按外部提交恢复。App#43末40320:19:21，根唯一20:33:12恢复；再403全员暂停≥12min后根唯一探，native和数学继续。20:33 keeper临时日志BlobNotFound，20:30:57真实双pull由其新H回执确认，不重触发。
+H<10KB/open<30KB/其他MD<100KB；本会话log每批≤5行。**global只管全局/GAPS，不开局部核。**
+[本轮前H原样归档](notes/2026-12-07-handoff-before-the-sixteen-step-sphere-and-two-closed-waist-continuation.md)沿链保留全部旧源/工件/退役路线；results/archive-20261207-index/INDEX.md为旧总索引。
 
-验收：连通闭M，全t C²嵌入/空间C²连续；**一个固定g**全M×t相对Gram误≤1e−6，冻结g/全部参数/时段再精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB。初g/形/genus自由，只初D量规；有限失败≠全类no-go，恒像流δE0，C⁰谱近不推K近。弱C¹,¹精确极限加C²平滑仍非精确C²解，不降低标准。
+验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结g/全部参数/时段后再精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；可复现真mesh各<5MB。初g/形/genus自由，只初D0量规。有限失败≠全类no-go，恒像流δE0，C⁰谱近不推K近，C¹,¹精确极限不等于C²解。
 
-## A root：完整F、真球图、径度量、真帽与新模量
+## A root：完整F、真二维球图、径度量及六个硬形状参
 
-求F*e=λ(q_y)q*g_round；旧单侧峰门已删。最终须固定λ/全部参数、q全局可逆，并付变化后的连续几何/真实panel和精化。
+求F*e=λ(q_y)q*g_round。全域q/λ/全部形参数最终需冻结、连续证几何和q可逆、真实panel及精化。初物Γ仍保弱R300座6.20/钟4；负肩硬v≤.105至.28软返，正R11硬ρ≤.64至1.38。
 
-### 已完成八步，唯一续算parent
+### 唯一新parent：累计十六联合步
 
-**47879359037/J146839599751**，源9a698523/d7088b25、触4b6b7613：恢复十物步末F和真Q，506参，4313.735s/40同base锥/8真接受。全540930站max|log| **.63224367356→.51119913161**，相对g **.8818280540→.6672892960**，eig[.6037715235,1.6672892960]。
-末d9.400709539/r.941070954/κ1.062533125，最小几何PSD8.0771e−5/支持.0813673/内球D界9.393126686；全有限几何与1081856物理/球图面过；hard6差0/g7.55e−15。40锥AlmostSolved，原最大违反5.25104e−11/列-JVP差2.61850e−12，非精确驻点。8步均首试接受，末全线性factor.320799964；完整工作集12932metric/13605geom。
-[八步正文](notes/2026-12-07-eight-complete-physical-coordinate-radial-steps-reduce-the-full-spectrum-while-preserving-finite-geometry.md)7560d635，[小回执](computations/20261207-eight-complete-physical-coordinate-radial-updates-and-their-retained-parent.json)e6f4a337。
-**art16094375033/190102803B/SHA2e835ba6cf46fa9735661a309bf78acce16a435fcc63bdca9a761afca4623737**；
-member complete-actual-joint-physical-C2-sphere-map-and-both-hard-locked-radial-metrics.npz；
-checkpoint latest-actual-smooth-coordinate-joint-coefficients.npz。
-保存全部方向/base/试步，**前10F及8joint零重做**，不能退回原Q。
+**47897502656/J146903930116**，3771.336s，源0c1885fb/**fc8ee1a100020c4e17a622091f67e079017968fa**，触b0f249bea685fdde30ab8e2c82a3012fb49f14c0。恢复上8步F/Q/λ，只做新511参：243F+243Q+19内径+1真模+4帽+D。
+**8新真接受/33同base锥**；全540930站max|log| **.51119913161→.262293788377**，相对g **.66728929601→.299908384311**，eig[.770363299964,1.299908384311]，RMS.1750721。
+末d9.387557299831/r.939755729983/κ1.06407747205，最小几何PSD2.89692e−5/支持.08268245，内球D9.387210732。全有限几何和1081856物理/球图面过；q面积≥.50980855/normalizer≥.98534334/degree1；hardg7.55e−15。**不是连续reach证。**
+末真帽[.785015223950,.0111810161064,−.00181507495827,−.000408348583995]，c13.02828607349305/α.0799692435911。后4步大试步主要撞**Darboux32残差1e−10门**，最后残差9.98797e−11；下一提高阶数，原门不降。33锥AlmostSolved，原违反≤3.144e−9/列Jac≤8.373e−12。
+**art16099297713/235616405B/SHA40be6258621bdad9d35f7b70299235ba1eca4555dc3dbd2cbb69c8a735c34b3a**。
+member **complete-actual-joint-sphere-with-four-isometric-caps-and-free-hard-annulus-modulus.npz**；checkpoint latest-actual-smooth-coordinate-joint-coefficients.npz。新8+继承8=16，前十F步另计。
+[新8步正文](notes/2026-12-07-eight-more-full-sphere-steps-release-the-positive-caps-and-annulus-modulus.md) cc4f0dd7/88cd1b08；小回执f279ffac/4b94bb2d。
+旧506parent47879359037/art16094375033只作历史，不重解。其原8步及40锥全保上轮H。
 
-### 当前511参native，勿重触
+### 两闭合腰参实际完整审计通过
 
-**47897502656/J146903930116**，触b0f249bea685fdde30ab8e2c82a3012fb49f14c0，源0c1885fb/fc8ee1a1，host actual-joint-sphere-free-modulus-and-caps.yml；
-cfg computations/20261207-complete-joint-sphere-with-four-true-cap-parameters-and-a-free-hard-annulus-modulus.json(3617dc46)。
-恢复同一末F/Q/λ，F243/Q243/径20/帽4/D1，12outer/3600s。α=log(c/cparent)±.35/step.06；四帽基[.51,0,0,0]。真Q双链及实际dQ信赖域已接。有限工作集按实际镜反材料组取最坏代表，仅为选点；**全部540930站仍在完整线性守卫/非线性接受**，不冒精确约束冗余。
-四帽核5eb2ce89/5a9cde63，真Darboux m4/m6及隐式全导：47887062490/J146866877347混态FD≤2.52e−9/hardg≤2.11e−15/方程残≤6.12e−14，art16089644199。
-cap cache **16087856546**，完整SHA/member见511 cfg；原ρ≤.64硬、至1.38 taper，height0相对+.0843436074。旧508/510准备源未运行。
+**47906565718/J146932521529**，9.246s，触0986367c3904fbd679b7bfc60d4c77bf5bc20f39；审计源ad372377/**158c8005906192ddb422e6448d94ac4e4cba999e**；kernel6feced01/**da713533eda2b8c87c499d74f9a47d155c85664f**。
+真实original upper_wall_y只有131层（不是1057半球层）；16566活动站/50s/94v。原hard6注册9.318e−14；参数(.015,−.02)硬g1.133e−14，正hard0，参数FD2.953e−9，adj0；36真空间探针一阶1.212e−10/二阶3.668e−8，角零边界6迹0，全部原门通过。有限原物几何也过，连续全管仍未证。
+**art16097782543/49487491B/SHA7291d8bbf97f6a0786b9d945cbca5da81e706920c17610f476186cfc78ebec26**，cache original-strong-waist-and-shoulder-material-map.npz；summary/receipt可校验。配置SHA **0316663bd40af8cd8993a1777b2847ee43b2c263f68df8b029af883468b2f01e**。
+此audit原物**不可取代上述16步parent**。零科研失败：最初YAML冒号/零jobs已修0ce7c4b；首真47905766906/J146929736645误当131→1057，.27387s、Cauchy/FD零执行，art16097487532/409B完整留证。
+[审计正文](notes/2026-12-07-two-closed-waist-parameters-pass-the-original-complete-material-and-spatial-audits.md) ca69729a/ddf232f9。
+根已对读旧nonanalytic肩8e903b0c、changed肩f74651f6；新τ=v²/2阻尼Riemann系统给局部变化支撑≤1.2056056，位于1.215角cut内；(.015,−.02)有向闭合Krawczyk及全sκ范围正在完整成文，不把离线草稿当已发表证。
 
-### 真模量已证且实现通过，不是全g解
+### 新513参续算已唯一触发，先读原run
 
-[参数化引理](results/R940-a-free-annulus-modulus-preserves-both-hard-metrics-and-the-exact-moving-panel-seat.md)c6e02952；核22e88f50/6c1446cf。c=c0e^α/η1=η10+α，轴图η→η+αχ，两端三控制重锁；保持真material正帽/负肩g及原弱座，含q和固定q下λ两导链。
-**47892026718/J146884540392**三α全场hardg7.55e−15/Q正degree1，参数导过；空间h3e−5一导3.04760e−6略超3e−6，保原失败art16093181008/小回执36a8b270。
-只新增空间步 **47894560085/J146893485374**，193站含极，h1e−5/3e−6末一导3.05e−8/二导4.96e−7，原两门过，.233s，art16091983490。旧full/参数零重复。完整SHA/source见[审计正文](notes/2026-12-07-the-actual-free-annulus-modulus-preserves-both-hard-metrics-and-passes-the-new-spatial-refinement.md)。
+触 **0ff7fcb8983ea1867ed30aa2879e5d69a085e984**（20:39），config **968a70c0433079aff1d4b85143facce9ca4b02b6**：
+computations/20261207-six-hard-shape-parameters-and-the-free-modulus-continue-the-actual-sixteen-step-sphere.json。
+脚本 r940_continue_the_complete_joint_sphere_with_two_closed_waist_angles_four_true_caps_and_free_modulus.py，**7c2b1e5f/bbd7ac33f584d1785fe7d284a6d4ff5848f6229c**。
+host **35d7157a/e979405427057b86b56d661b4eb8c3b9fbaa5b22** .github/workflows/actual-six-hard-shape-parameters-joint-sphere.yml。
+恢复16步parent+原真帽cache16087856546+过审腰cache16097782543；全保parent工作站（8477metric/5420geom），不先合并重丢旧约束；16outer/8exchange/4200s，四帽阶48/ray25且残差门仍1e−10。两腰界±(.05,.06)/步.02；全hardg、真弱座6迹、物理/球图全部站/面接受门不变。**runID尚未读，先查此触发，勿盲重触发**。
+所有dependency完整SHA见config；原真帽cacheSHAca17004d，原二参帽89466d5d，四参帽5a9cde63，自由模6c1446cf，根primitive与完整链都已保存。
+自由模连续参数化formal8b018421/1c9e6147，新的独立空间h精化47894560085/art16091983490已过；旧audit微超原3e−6门保留，不再重跑。
 
-### root接手二Γ/负肩新核，未审计
+## B global（专责全局，不得再投入root局部核）
 
-源 **23e353eb/70c780d6**：scripts/r940_release_two_closed_strong_waist_angles_and_both_complete_isometric_saddle_shoulders_with_their_material_jacobian.py。
-ReleasedStrongWaistShoulders(cache).evaluate(α,β,stations)给ΔW和两Jac六迹。两角自由+两闭合校正保持P/弱R300座/钟4；真p,q Cauchy、Jacobi/frame导。**无adapter/native审计，不可冒已通过**。
-原art16079922324的material_s、upper_wall_y给adapter：|local_s|<1.24/y≤1.36，v=max(y−1.08,0)，反射diag(op,sgn,op)、raw_v链sgn。先匹配原hard六迹与新混态/闭合/导数/全几何，再接joint；不能重旧GC当新。p,q公式已独立代数核，v0弱双曲存在仍须原regular证明，有限FD不替代连续证明。
+统一进展见GAPS.md **e4097704/8567d857**、issue#18。全局H标量＋六CK矩＋无迹Codazzi构造3b6562b5/a04107f6；混型不能套普通椭圆Newton。reach紧性仅C¹,¹；实际H的内禀W1p预算p>2通过弱ΔF=2HN＋Schauder升级C²。
+双完整调和盘 criterion：两E=π及全部非径面积矩0等价真全球S1；有限ppm用 **E≤πcoshδ** /正频矩阵二阶门，连续变分上下能和λ1误差须付，最新17d10f7f/4325923d。旧massless DN看不见二维共形密度。
+真panel已证较小r转移，原固定K支持不能转用于panel；两相3.95/4至少一相惯性差>.0033，δmat>2.83757，δE定量>4.5e−8（依全裸物连续reach）。formal5c03feb0/dcca4381。
+新实际几何W1pH预算给紧类全局defect最小元544d2734/cee26575，**inf=0未证**。每侧半帽需严格负曲率总量统一缺口81e47eca/a2eabeb3；固定ambient Möbius不放大精确闭flex9643db78/b4e2c3b6；两篇刚推待root全文核。Hu旧非转动S1闭球不是本宏厚解，邻题截至20:37无完成品。
 
-## B global：全局专职，GAPS与真正完整原载体
+## C exact：真闭T²，全g仍欠
 
-原 **11ff8554** 连续171228极叶/560肩slab：裸reach≥.944/D<9.418、真panel族reach≥.943、宏>2.88757，余环g欠。原Γ弱R300座6.20/钟4、双负肩/双R11帽。
-原全场 **47863396683/art16079922324**，540930V/1081856F、2113×256六迹+2极；原member/SHA见归档。真C² Q **47873922007/art16085160428**(4ef11fb8/8cf3fb37)，C4 PU+两硬解析锁，原F log.6171847094/hard<3e−14/全正；已被A末Q取代。
-global逐文核：旧panel并不满足裸体固定K支持；须用原移动水平原点/保护slab证明传递r≤min(r0,.943)，b<2r0及同一完整带。新裸体r0仍须连续证。真单凹体/两原单位速标已核，t3.95/4至少一时以惯量排O3且保宏；完整新引理正在登记。
-另一全局表述：固定g上div T=dH、六共形Killing矩条件、唯一tracefree T，Gauss H²−|T|²/2=Kg；负K为混合型，不冒普通椭圆Newton逆。弱GC/BLW只给C¹,¹极限；H一致正Hölder或二形等连续等可升级真C²，仍须构造趋零全域残差序列。global正在写完整证明/引文并维护GAPS，不承担局部实现。
+同模/恒面积/宏厚完整formal **9efbce92/985b860f**；旧只调两平筒插长的精确同g被其本征周长/宽与总积不变量排除。新真实弯侧长度修复平片和面积 **70196036/c80ed571**；任Q/M/任重标ppm密度Fourier门903cfe1d/9b31e284。
+原新run **47912859271/J146954735437/art16100452840/13187433B/SHAf38a9ee5e7ebef2159f0cfaade105e312254c9a279bd9ae1c080cfe144560bd2**：九时9/9 FE周期根，B2.148→2.10739/s.36→.49047；完整参数括号/连续同g密度仍欠。新的2.6长短弦reach锐证正在做，旧粗证失败−.0244不隐。
+**47912843284/art16100769906**同模真场密度仍大，(1,1)幅差.009497 vsppm门7.33e−6只是有限诊断，须付Hodge/积分误。
+真ambient-vector严格凸QP **47912875408/J146954796349/art16100978250** 五真接受，九时谱1.52268→1.49272、RMS.6064；其D0=9.91316超固定9.91，旧r.991有限球不能冒比例达标。停同22中心空转，换真实新形/高阶双能括号。旧法向图κ1150零接受、旧24轮LP跳脸均已保正式，不复算。
 
-## C exact：真T²两周期Hodge与完整法向变分
+## D cap：正宽共同带后改实际初体
 
-旧U2ppm严排(e2bbdb1b)、135×8/三时13SPD失败见归档，不重。真rolling **47875432725** reach≥.994/D0<9.90337/材宏>3.028875/像宏>.62537但g10.03；面积图47880516234面积误3.07e−9，中心g仍.89270626。
-[两正规化周期约化](results/R940-two-normalized-periods-reduce-the-marked-metric-on-the-symmetric-rolling-torus-to-one-physical-modulus-and-one-scalar-density.md) **8a6af1bc/b8e8e2c7**；**47891573009/J146882918224**，细E11=1.65716075/detM1.00191844，非连续定标证；t.75/.875双标3.100688/3.083890过宏，t1的2.92461不够。art16092366426存真G/II/F/逆标。
-exact新完整法向F+fN核，固定t≤.75种子，逐试步重解两period/原面积；P_Q消tracefree与独立FEM微分互核，再付全几何。新源e78c2226/8957d176已推，唯一触e5a430a444a43f3a3e06c69b6af58b4262c87fa5已执行；三网实稿99f0f236/b57945d0，不重原三网。另从保存试势误差给整参窗的period证，或以零集连续路取代不必要的唯一根。旧有限位移圈85707afb、R1367/R9006/R1264已登记。
-
-## D cap：真有限抛物扇与新同g贯通带
-
-旧整像g>1/107(49878795)、三片短路909f85c8、粗b/cz退役。静帽/负盘 **d58d9178/16d150cf**，47884799845全hard距余>.048513；47885375464全时管/4标O3=1.4346，reach.465/D0=4.630但余环g欠。
-[真有限抛物释放](results/R940-a-parabolic-sector-moves-the-receiving-boundary-of-the-whole-spherical-cap-through-a-finite-angle-with-the-hard-metric-fixed.md) **1e655275/5788d425**；θ=(.01t+.08t^512)S(s)，非旧.09t。**47891706924**15job全过，220205有向盒、92160新混距；接收真转.0614304rad/g3.4e−16，但字面全面积66.5878→54.8996，余域非同g。末art16092860199/SHA见正文。
-cap换真输入：μ同步L平移图，p/q过硬矩形端延常至四真平象限，一象限刚框承载球/圆角，从下硬至上帽真正宽同g贯通带；余切盘欠g。新宏标已发现对侧圆角短路，正在按必须填的2r-lens改变实际初形，不能重注册或搬旧管/宏。
-
-## 紧接实际工作
-
-收511原run；二Γ新审计后接joint或换全局H输入。global全局充分条件/旧真证据；exact全法向Hodge；cap新贯通带/剩盘。每结论推送索引、H真同步；**23:00前续native双pull**；全部完成门前继续。
+真鞍p=.075sin2x/q−.075sin2y延至平扇，平扇frame带整球帽/圆角，formal99bbea31/8bf45f83；旧raw全路径/面积不同已退，不把共同带当闭g。
+新a2.18/.49长宽口**已证违规**：s=.84,v−.05与圆角球r=.47穿.002155；另平台p(.03218,.04775,0)逆(s=.82898,v−.00832)在下盘内，圆角从同切面升出，连C¹嵌入亦不可能。
+真实修复：宽主条s≤.755,|v|≤.05＋窄接s.73...806,|v|≤.003；保两强标、真平扇开接和两隔板。新唯一触 **d727fa67d9e176b299c44ac5a382678aad5eeeaa** /run47913141403，全相hard↔hard先有向。
+旧b313/run47907089573的55心/整椭圆713盒已过，但P′中间相弦3.660008超旧3.659；同55心改覆3.666整椭圆重新全μ，原已过子集不重做。
+主隔板3.659路径、整圆第一盘、340采样填心和球coreS1.920仅作为新输入预算；旧Wells全skin reach.418不合格，不再继承违规长口下心。完整新壳、全部法管及软区共同g仍需构造。
