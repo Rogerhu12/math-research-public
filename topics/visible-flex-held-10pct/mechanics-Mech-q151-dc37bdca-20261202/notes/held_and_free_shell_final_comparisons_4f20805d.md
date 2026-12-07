@@ -1,301 +1,80 @@
 # 后续实测对照
 
-本页续接[逐量表](held_and_free_shell_measurement_tables_4f20805d.md)，只用相应原场、原前驱和实测积分。已接受值继续沿用，各项误差仍按原2%门逐量判断；普通驻点的谱未另评时不作稳定性结论。
+当前握持场与逐量验收见[报告第11节](../REPORT.md#11-瓣幅路径与厚度依赖)和[当前比较表](global_4f20805d/GAPS.md)。本页末两节保留30°M15、90°M17的已受井鞍量；其他标题各自链接原始逐量表及运行来源，旧失败和更正均保留在原文中。
+
+固定原文件38703字节，SHA-256 `1f7ffe184f41258f1efd3991c38183626185c02ee7e37df80eccf7e7a7b3779d`，提交 `fa0d6f409129ed1bdd89e263efc19dd296b586f0`。[完整原文](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md)。
 
 ## 第313批的三个真实控制
 
-[完整原文](https://github.com/Rogerhu12/math-research-public/blob/74f9c52c1c52e70a84b2a38a958949e330e947f9/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md)（46693 字节，313 行，SHA-256 `33350f85f2d26b9e524dae66497a6c4bebe3196d687c9b5b1a57adfc3a892d2e`）。下列行号与分段 SHA-256 指向该版本，包含标题及原换行。
-
-第313批使握持库存增至599点。0.4 mm软指同步在115°的负合矩为−.056337644260 N·m，120°绝值回落1.653624%，上、下分矩也回落；65°正峰+.0563376673 N·m。0.8 mm固定自由在70°／75°／80°的每指开力约21.2073／21.3927／21.3548 N，75°为三点局部峰；80°使库存增至600，五项总峰沿用。0.6 mm固定自由105°的手力低于85°的8.38530895 N，负矩窗口在本页125°段收束。三个普通点的积分应变另见原表。
-
-[八份原件逐字重放的599表](../results/source_receipts/sixteen_grip_load_bounds_with_actual_599_controls_4f20805d.json) · [600小表及599底表](../results/source_receipts/sixteen_grip_load_bounds_with_actual_600_controls_4f20805d.json) · [6281字节原档回读](../results/runs/47744920930/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/output/actual_H080_fixed_free_80_after_75.json)
-
-原文 L5–18 · `fdaaa8e81c13e7d07112ff1106d7ee033b0112efdf4c919015de49b2ed5f3880`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L5-L14)（原文第5–14行）。
 
 ## 临界厚度的当前图
 
-![实际四角临界厚度与60度有限释放](../results/runs/47730851445/extension-1-plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release/output/measured_fold_thickness_with_released_chord_at_60_degrees.png)
-
-四角H150临界厚度为30° .00423433451689、45° .00309202444907、60° .00256258684232、90° .00227999044496 mm。0°自然A记正无穷。60°固定弦M9→M11空间差.988590%、同M11释放变化.0120388%、G3/G5差.000180006%、局部厚度分辨±4.68282451×10⁻⁷ mm分别列出；其余角空间差及完整来源见[绘图实数](../results/runs/47730851445/extension-1-plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release/output/measured_fold_thickness_with_released_chord_sources.json)。图为第313批原件，24397字节，Git blob `d29eeb336354252ed47d955fa95bf1158000f70d`，未生成新平衡或积分。
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L15-L20)（原文第15–20行）。
 
 ## 对应原材料源比较
 
-五例为当时的同场读数；后续见348、352、355及末节。
-
-| 工况 | 已测空间或面网 | 当时的材料余力 |
-|---|---|---|
-| .4 固定自由75° | 内拉峰.615231%，空间差.0000103%、面网差.314046% | 1824方向正权源约.00124237 |
-| .4 固定同步返105° | 650方向，均匀1024角源每指约2.8455 N | 正权8阶.0558543 |
-| .8 固定自由50° | 1024驻场与512场的中面峰.182138%与.351486%，两表面及面网已稳 | 场源互代.02818／.02891 |
-| .8 软指同步90° | 639→651手力、幅比差.048724%／.322501%，外／内峰差47.6506%／44.6404% | 原四正权源约.00330569 |
-| .8 固定同步返310° | 3596→3599三面空间差均低于2%；同3599场2048→4096三能三峰最大差.000012764% | 4096余力2.79013×10⁻⁴ |
-
-[实际四源与验收范围](../results/source_receipts/positive_material_stationarity_and_signed_a60_component_comparisons_4f20805d.json) · [完整材料源与梯度](../results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/H040_fixed_sync_return105/return105_six_window_positive_quadratures_at_actual_650_field.json) · [实际材料源与面网](../results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/output/H080_fixed_free50/actual_H080_fixed_free50_1869_source_and_faces.json) · [实际四源及原场身份](../results/source_receipts/H080_same_field_material_sources_after_301_and_306_and_308_stop_4f20805d.json) · [实源、分矩和停止范围](../results/source_receipts/H080_same_field_material_sources_after_301_and_306_and_308_stop_4f20805d.json)
-
-原文 L25–38 · `ad795081622f74960494247cf999e449a20086d6ad07e3a999d20f52fd86433a`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L21-L36)（原文第21–36行）。
 
 ## 60°实际有限放弦的同厚井鞍
 
-h=.0019089911941051888 mm，G3、G5各以本源鞍能减本源井能。
-
-| G5量 | 井 | 鞍 | 鞍减井 |
-|---|---:|---:|---:|
-| 幅值 mm | 8.4902015818 | 5.9635299204 | — |
-| 径向刚度 N/mm | +7.38419460×10⁻⁷ | −3.75510277×10⁻⁷ | — |
-| 总能 J | 4.1865411832×10⁻⁹ | 4.7489567267×10⁻⁹ | +5.6241554353×10⁻¹⁰ |
-| 膜能 J | 1.3048818855×10⁻¹⁰ | 1.7443575095×10⁻⁹ | +1.6138693209×10⁻⁹ |
-| 弯能 J | 4.0560529946×10⁻⁹ | 3.0045992173×10⁻⁹ | −1.0514537774×10⁻⁹ |
-
-以下各差以相应新值绝对值为分母，单位%。弯能差为负也取绝对分母。
-
-| 比较 | 膜能差 | 弯能差 | 净垒 |
-|---|---:|---:|---:|
-| 固定弦M9→固定弦M11，空间加密 | 1.328834 | **2.184054，未过** | .270905 |
-| 固定弦M11→放弦M11，释放效应 | .084694 | .103880 | .048824 |
-| 固定M9→放弦M11，两项合成 | 1.414654 | **2.290203** | .222213 |
-| 放弦G3→G5，积分源 | .000508022 | .000223225 | .001040458 |
-
-前两行分别是空间与约束变化；第三行不能充当独立的两级放弦空间比较。旧固定弦井自身膜能、径向刚度、外面峰18.763%／19.536%／2.49865%和鞍刚度6.77963%的超差保留。G5井/鞍八物理行最大误差5.3291×10⁻¹⁵／6.3219×10⁻¹⁴；两根局部残余能量尺度合计1.51634×10⁻²¹ J，只作局部分辨，不能当全局误差证明。两场各472几何标记不能给出此次未输出的自由场应变峰。
-
-同厚全族弯垒5.4348711139×10⁻⁹ J、本角弯能4.2975104386×10⁻⁹ J；净垒比分别为10.34827748%／13.08700820%。局部dR/dln h分别为−.59389424／−.75107174，取自实际膜能差和规定族h³缩放。这个有限正厚度邻域随减薄而提高垒比；本数据不推出零厚度极限或所有逃逸方向。
-
-[分项接收结果](../results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json)
-
-原文 L39–63 · `0018014dcc1ce4d9eccb81cbe8c0290b451ae5b79483174d695528df3c4b389a`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L37-L65)（原文第37–65行）。
 
 ## 30° M13同厚井与M11的实际对照
 
-30°、h=.00365 mm的M13井幅为7.71563102089 mm。反力区间[−4.11785091×10⁻¹⁰,+1.03657091×10⁻¹⁰] N包含零，径向刚度为正。相邻空间以较细值为分母，双源以G5为分母。
-
-| 量 | M11 G5 | M13 G5 | 空间差 G3 / G5，% | M13源差，% |
-|---|---:|---:|---:|---:|
-| 总能 / J | 1.0798612445e-8 | 1.0778317683e-8 | 0.18829249 / 0.18829249 | 2.3478970e-7 |
-| 膜能 / J | 8.7226996623e-10 | 8.5207266577e-10 | 2.3703729 / 2.3703730 | 0.0000034282848 |
-| 弯能 / J | 9.926342479e-9 | 9.9262450169e-9 | 0.00098186234 / 0.00098186234 | 3.9341126e-8 |
-| 中面绝峰 / 比例 | 0.000010000864445 | 0.000010280366293 | 2.7190150 / 2.7187927 | 0.033170903 |
-| 外面绝峰 / 比例 | 0.000032632918077 | 0.00003285643389 | 0.68066456 / 0.68028020 | 0.000036067443 |
-| 内面绝峰 / 比例 | 0.000031194864951 | 0.00003092873754 | 0.86041862 / 0.86045352 | 0.0013449284 |
-| 瓣幅 / mm | 7.7156310209 | 7.7156310209 | 0.0000000 / 0.0000000 | 0.0000000 |
-| 径向刚度 / N·mm⁻¹ | 5.5190271407e-7 | 5.8070992661e-7 | 4.9606886 / 4.9606888 | 0.0000071550627 |
-
-六个井端主量在M13两源间均过2%；M11→M13井端各4/6通过。膜能、中面峰及另列径向刚度仍超2%。下面的336实际鞍与本井按同源配对；旧M9→M11净垒差30.4091%保留为前一级比较。
-
-[2852字节接收结果](../results/source_receipts/a30_M13_measured_minimum_and_adjacent_M11_observables_4f20805d.json)
-
-原文 L64–84 · `58eb0cafb1831a3652d26e086bd09616a642552c89031be3163bca881b718a16`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L66-L86)（原文第66–86行）。
 
 ### M13同厚鞍已受理，原净垒空间差超2%
 
-336从332原数据收到30°、.00365 mm、K81/M13同厚鞍。6600坐标／6592固定截面方向，鞍幅5.629488377026401 mm，反力区间[−2.8258733664×10⁻¹⁰,+2.9994690152×10⁻¹⁰] N，刚度区间[−3.2304745042×10⁻⁷,−3.2304736535×10⁻⁷] N/mm。两源定幅截面均正定。
-
-| 鞍端量 | M13 G5实值 | M11→M13差，% | G3→G5差，% |
-|---|---:|---:|---:|
-| 总能 / J | 1.110316124440858e-8 | .0291085241 | .000000853028 |
-| 膜能 / J | 2.6152584554023313e-9 | .0635102083 | .000003824222 |
-| 弯能 / J | 8.487902789006249e-9 | .0576458353 | .000000062445 |
-| 中面绝峰 / 比例 | .000014193737721637408 | .418285051 | .0355538541 |
-| 外面绝峰 / 比例 | .00003561924514152548 | .439017385 | .0007264625 |
-| 内面绝峰 / 比例 | .0000317163645137164 | .821277420 | .0139034343 |
-| 幅 / mm | 5.629488377026401 | .242146179 | 0 |
-| 径向刚度 / N·mm⁻¹ | −3.2304742141350686e-7 | 2.06463572，未过 | .000008374790 |
-
-| 同源鞍减井 / J | M11 G5 | M13 G5 | 相邻差，% | M13双源差，% |
-|---|---:|---:|---:|---:|
-| 净垒 | 3.077807655561809e-10 | 3.248435617097410e-10 | 5.25261947，未过 | .0000213662 |
-| 膜分项 | +1.7413275330820357e-9 | +1.7631857896320987e-9 | 1.23970240 | .000004015561 |
-| 弯分项 | −1.4335467675258546e-9 | −1.438342227922356e-9 | .333401906 | .000000096997 |
-
-G3净垒为3.248436311164032e−10 J。G5三能分解余量−1.65e−24 J，井鞍局部线性／二次修正合尺度2.85470857196e−16 J；该尺度远小于净垒空间差，不能当连续问题的严格误差界。按原Fourier能量全族峰3.7988843073075335e−8 J与本角1.1571048688878036e−8 J归一，G5的R为.00855102539145／.02807382204017，局部dR/d ln h为−.0928265062582／−.304758166185。它们是当时M13本厚度本支的实测估计，后续M15净垒比较见本页末节。
-
-实鞍能高于原截面7.286835043 pJ，同源实净垒324.843561710 pJ取代原下界317.556726667 pJ。
-
-[历史条件与三原件](../results/source_receipts/a30_M13_connected_arc_energy_bound_from_the_measured_fixed_sections_4f20805d.json) · [336完整原件](../results/runs/47777281390/extension-1-read-a30-M13-third-saddle-section-and-signed-same-thickness-barrier/output/a30_K81_M13_actual_third_saddle_section_and_signed_pair_at_00365.json) · [第336批复现](../REPRODUCE.md#第336批原332同厚m13鞍点小表)
-
-原文 L85–111 · `844737da7b7bdd8b1298ff8b530af3a3c00698c8aff9ccc0cd5335284564ee2d`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L87-L115)（原文第87–115行）。
 
 ## 0.4 mm软指自由270°的2447场
 
-原2451壳坐标、2445个壳允许方向和两个指簧行程，六行约束残差2.44249×10⁻¹⁵。317读回完整G5/4096场；338又完成同场其余两源，三套实际驻定余力见本页125°与2447场一节。
-
-两腰指分别2.20107557508022、2.20107557508064 N，行程各2.201075575095 mm，每片接触面积1.8914925661 mm²。手力空间差均.011476504%通过。上／合矩−2.5872637366×10⁻¹⁵ N·m，下矩0；相邻上矩绝对差7.5309203318×10⁻¹⁶ N·m，近零矩不作相对2%判定。有符号投影为−.740154442，二维幅比为+.740154442，不是零瓣。
-
-以下能量取实际G5/4096驻场；三面峰采用两空间相同48×512读网。每项相邻差以当前值绝对值为分母。
-
-| 量 | 2435方向 | 2447方向 | 空间差 / % | 2%门 |
-|---|---:|---:|---:|---|
-| 壳总能 / J | 0.037525351456 | 0.037522552980 | 0.0074581 | 通过 |
-| 膜能 / J | 0.00086079323284 | 0.00086044451390 | 0.0405278 | 通过 |
-| 弯能 / J | 0.036664558223 | 0.036662108466 | 0.0066820 | 通过 |
-| 总势能 / J | 0.042399419928 | 0.042393813407 | 0.0132249 | 通过 |
-| 接触罚势 / J | 0.000028222708743 | 0.000026526739238 | 6.3934338 | 未过 |
-| 两指簧能 / J | 0.0048458457632 | 0.0048447336873 | 0.0229543 | 通过 |
-| 幅值比 | 0.74030295659 | 0.74015444213 | 0.0200653 | 通过 |
-| 中面绝峰 / % | 0.16448472639 | 0.16291338648 | 0.9645247 | 通过 |
-| 外面绝峰 / % | 1.0388762047 | 1.2630568998 | 17.7490575 | 未过 |
-| 内面绝峰 / % | 1.0314937178 | 1.2500637235 | 17.4847091 | 未过 |
-
-当前外面控制峰是压应变−1.263056900%，内面为拉应变+1.250063724%，两者均位于正肩、材料角u=π，原q坐标分别.00479052571434和.00728559119056；外／内线弹性von Mises峰分别23.32407243／23.93586027 MPa。这两个表面读数已越原1%工程筛查线，但空间差未过，不能称为已收敛的全圈绝峰。当前面网的能量读数不是主G5/4096积分能，未混入上表。
-
-48×512→48×1024，中面、外面和内面绝峰及两表面VM均相同。六个有号峰仅内面较小的压峰有差，从−.005178982140005627到−.005178835125350121，差.00283875914%。
-
-319原G5/8192游标为1443/2218；其775个剩块已在338读全。
-
-[当前原读数](../results/runs/47738526522/extension-1-read-H040-soft-free-270-actual-2447-field-and-4096-trial/output/actual_H040_soft_free_270_after_the_archived_531_tile_trial.json) · [337完整原读数](../results/runs/47780609256/extension-1-read-H040-soft-free270-2447-actual-sources-faces-and-material-cursors/output/actual_H040_soft_free270_2447_independent_sources_faces_and_cursors.json)
-
-原文 L112–155 · `63f3b5e7407b0ce6210a6cd8cefc08412e2988a98eb3b4bd24e52b6f3b34db46`
-
-<a id="08-mm软指自由270的实际未驻场"></a>
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L116-L148)（原文第116–148行）。
 
 ## 0.8 mm软指自由270的主源驻场与独立积分
 
-3027个壳坐标、3021个壳允许方向加两个指簧。G5/4096末场六行约束残差1.38777878×10⁻¹⁶，投影余力2.49902120530×10⁻⁶。
-
-| 同规则、同48×512读网 | 3017方向 | 3023方向 | 相邻差 / % |
-|---|---:|---:|---:|
-| 每指力+ / N | 9.64947119368 | 9.64950271882 | .000326702 |
-| 每指力− / N | 9.64947119367 | 9.64944120560 | .000310775 |
-| 瓣幅比 | .0894323719769 | .0894326573869 | .000319134 |
-| 膜能 / J | .00408444797661 | .00408446580699 | .000436541 |
-| 弯能 / J | .08696673120235 | .08696676373364 | .000037407 |
-| 壳能 / J | .09105117917896 | .09105122954063 | .000055311 |
-| 接触罚势 / J | .000279011896658 | .000278908200028 | .037179484 |
-| 两指簧势 / J | .09311229463452 | .09311230915099 | .000015590 |
-| 总势 / J | .18444248571014 | .18444244689165 | .000021046 |
-| 中面绝峰 / 比例 | .00185793713487 | .00185800677289 | .003747996 |
-| 外面绝峰（压）/ 比例 | .01596896277633 | .01614608496465 | 1.096997747 |
-| 内面绝峰（拉）/ 比例 | .01436811320864 | .01439475362363 | .185070309 |
-
-加两指行程，共14个非零比较均过2%。上／合矩约−1.16023×10⁻¹⁴ N·m，相邻绝差6.35825×10⁻¹⁶；下矩0，绝差0，三者不报相对通过。旧639完整圈与3017同角开力差3.49043%仍是另一项空间／历程比较。当前两面VM峰28.86187375／28.13749997 MPa，来自该场48×512读网；面网包络能量不替代上表的主材料源能量。
-
-339留下G3/4096的2455/2614块；在本页352段可查补齐后的三源余力及独立面网。
-
-[339实际终场与全部成员](../results/runs/47785237853/extension-1-read-H080-soft-free270-3023-current-material-sources-after-tile-2752/output/actual_H080_soft_free270_3023_field_and_material_sources_after_2752_tiles.json) · [339复现](../REPRODUCE.md#第339批3023场原末点与独立源游标)
-
-原文 L156–182 · `b4a5de7bbfe35ab3d22410b0774af3a2d9b7865fcaccd5666306b233e4f810b2`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L149-L175)（原文第149–175行）。
 
 ## 0.2 mm固定同步270°和两个真实邻点
 
-同一去270°母场，96×3072接触网、罚256。
-
-| 控制与到达方式 | 每指力 N | 上／下／合矩 N·m | 幅比 | 膜能 J | 弯能 J | 总势 J |
-|---|---:|---|---:|---:|---:|---:|
-| 原去270°母场 | .3362528994 | +2.6544×10⁻¹⁵／−1.9475×10⁻¹⁵／+7.0687×10⁻¹⁶ | .9988043742 | .000004220904718 | .006236900202 | .006242613805 |
-| 270°继续加载到275° | .3491741426 | −.001321136385／−.001114824603／−.002435960988 | 1.027198745 | .000007665375295 | .006123264704 | .006132507284 |
-| 270°局部卸载到265° | .3491741832 | +.001321137193／+.001114825627／+.002435962819 | 1.027198814 | .000007665389885 | .006123264690 | .006132507284 |
-
-主G5/512在三个控制的余力为2.62663×10⁻⁸、5.96367×10⁻⁶、8.02293×10⁻⁶，G3/512与G5/256也均驻定。两源差最大.0065993%／.8263902%，经／角面网差最大.2804348%／.00014824%。48×512中／外／内峰，母场.00652516%／.31552740%／.31392549%，两邻约.01084305%／.32065450%／.32565427%。近零矩按绝对值记录。母场两垫各44个活动点，两邻各46个，集合不同。
-
-粗去270°／275°的每指力1.56542／.55140 N，合矩+.04014965／+.00875470 N·m。局部细275°合矩变号；粗去265°与从270°局卸的265°到达路径不同。原相对差以两者绝对值较大者（这些项均为粗值）为分母。三点不构成纯空间比较，也不能判定整圈滞回或载荷上限。
-
-270°同场罚128→256的两指力、幅、膜／弯／壳能、三面均过2%；罚能、接触面积与最大穿透差40.8660%、38.8060%、41.4958%。上／下／合矩绝差2.42188×10⁻¹³／6.10479×10⁻¹³／3.68291×10⁻¹³ N·m。
-
-[原60962字节读回](../results/runs/47746826409/extension-1-read-H020-fixed-sync-275-and-local-unloading-265-from-measured-270/output/H020_fixed_sync_270_and_its_outgoing_275_and_local_unloading_265.json) · [确定性分项表](../results/source_receipts/H020_fixed_sync_measured_270_and_its_loading_and_unloading_neighbors_4f20805d.json)
-
-原文 L183–199 · `525b6c514b8d29229bf596aaa66973911bb2ca89c842fc5953cab40f61903519`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L176-L195)（原文第176–195行）。
 
 ## 两个续算点的实际停止与原场
 
-326的0.4 mm返105°旧试步坐标校验失败，63个已存材料成员逐字未变；348的两步受理另列在下。0.6 mm去80°的原4197方向第0步余力2.0013935238865992×10⁻⁵，超过2×10⁻⁵；原整步总势增加.07375160457 N·mm，半步当时积至2373/4436。两项原档均可恢复相应场和试步。
-
-[16653字节原读数](../results/runs/47754978080/extension-1-read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722/output/actual_return105_650_stop_and_changed_material_trials_after_1722.json) · [原场、实试步及游标](../results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/output/actual_H060_fixed_free80_4197_field_and_8192_trial_cursors.json)
-
-原文 L200–206 · `247f010731f6ec1bc71f4729608b5489816be3e317fb76323ac7ab0ae540ce36`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L196-L203)（原文第196–203行）。
 
 ## 五个局部材料校正的实际停点
 
-328读回五个预算停点。0.4固定自由75°、0.8软同步90°、0.8固定自由50°及0.2软自由295°的后继数值见355段；90°最终受理见末节。0.8固定同步返310°原3599维G5/4096实梯度与下降方向完整，余力2.7901275957×10⁻⁴；试步积至1815/2218。
-
-0.8固定同步返310°两指为13.270741040／13.265592132 N，上／下／合矩−.19891951594／−.20544490076／−.40436441670 N·m，幅比1.3959242416，膜／弯／总势为.0099402602925／.092466858527／.10269960192 J。
-
-[0.4固定／自由75°](../results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/output/actual_H040_free75_material_state.json) · [0.8软指／同步90°](../results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/output/actual_H080_soft90_material_state.json) · [0.8固定／自由50°](../results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/output/actual_H080_free50_material_state.json) · [0.2软指／自由295°](../results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/output/actual_H020_free295_material_state.json) · [0.8固定／同步返310°](../results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/output/actual_H080_sync310_material_state.json)
-
-原文 L207–233 · `1cb82908a47e901f05dd1ebf6b36b59c03e767ac9d2be47f2868f92d43075e1e`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L204-L213)（原文第204–213行）。
 
 ### 0.6 mm固定指距、下极自由的110–120°实际反矩窗
 
-110°／115°／120°的上极矩为−.196634097840／−.209652391084／−.210954961824 N·m，下极矩为零，每指开力8.10604625／7.80634389／7.36536907 N。三场的G5/512、G3/512和G5/256均驻定。96项非零源差、66项面网差均过2%，24项零分母绝差均为零；最大源差.5587738418%，最大面网差.3449326023%。120°绝矩比60°正峰小1.9259×10⁻⁷ N·m，后继125°回落见下。
-
-下表能量取333原G5/512材料场，总势含固定指距的接触罚势；应变取335的96×512细面网。细面读网自带的能量估计未覆盖正式材料能量。
-
-| θ（°） | 膜能（J） | 弯能（J） | 总势（J） | 中面绝峰（%） | 外面绝峰（%） | 内面绝峰（%） |
-|---:|---:|---:|---:|---:|---:|---:|
-| 110 | 0.006058451476 | 0.110655881941 | 0.116875214232 | 0.237730 | 0.887526 | 1.062358 |
-| 115 | 0.005835417417 | 0.093060605554 | 0.099048126988 | 0.229527 | 0.789956 | 0.971967 |
-| 120 | 0.005446318526 | 0.075012531589 | 0.080599104128 | 0.216829 | 0.736814 | 0.875511 |
-
-[实际原数](../results/runs/47765862921/extension-1-read-H060-fixed-free-4131-measured-controls-from-105-toward-120/output/actual_H060_fixed_free_controls_after_105_toward_120.json) · [603控制载荷表](../results/source_receipts/sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.json) · [335实际逐量表](../results/runs/47772134097/extension-1-read-H060-fixed-free-110-115-120-original-material-and-surface-differences/output/H060_110_115_120_original_material_and_surface_differences.json)
-
-原文 L234–250 · `76b78ac575984bb9eb658bc4c0e0dd283f01d52afebeea0e76911051992ecab5`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L214-L229)（原文第214–229行）。
 
 ## 90° M17第三截面的实际停点
 
-90°、h=.00218 mm，K65/M17的6864坐标／6856固定截面方向。已受井沿用。341时第三截面C=6.677403259484885 mm从第一截面的G5场出发，G3只有108/328块，当时未取得鞍根。两个已完成截面的有符号区间如下。
-
-| 截面幅 C / mm | 原反力区间 / N | 原径向刚度区间 / N/mm |
-|---|---|---|
-| 6.78962107630 | [−2.3749066760e−9, −1.4016240524e−9] | [−2.5268605154e−7, −2.5268599697e−7] |
-| 6.56518544267 | [+6.2098759151e−8, +6.3173414481e−8] | [−3.1959765757e−7, −3.1959757995e−7] |
-
-[341原数与完整签名](../results/runs/47790802259/extension-1-read-a90-M17-resumed-saddle-and-same-thickness-signed-barrier/output/a90_M17_actual_resumed_saddle_and_same_thickness_signed_barrier.json)
-
-原文 L251–261 · `84b9e1ca40ed70faf8c9c821d29fe5dcefb233bff663c7860758d5d19ec3878f`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L230-L242)（原文第230–242行）。
 
 ## 30° M15实际共同截面与两支入口
 
-30°、h=.00365 mm，K81/M15的7572坐标、7564固定C/S方向。共同截面C=6.76198212952455 mm，G3/G5均测得正的固定截面最低特征值，反力合包[−2.396266213457325×10⁻⁷,−2.3906657407447796×10⁻⁷] N。G5总／膜／弯能1.0935083937038951×10⁻⁸／1.8466796577531264×10⁻⁹／9.088404279285824×10⁻⁹ J，六量双源最大差.03431819657%。345井、鞍两支从同一已受负截面分别接续。
-
-[342实际原件](../results/runs/47793347454/extension-1-read-a30-M15-measured-common-negative-section-and-material-cursors/output/actual_a30_K81_M15_common_negative_section_and_material_sources.json)
-
-原文 L262–265 · `5839f8f347f1b65199534dca3377e1b57c9f0b53bf105f4bec826545065315f3`
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L243-L250)（原文第243–250行）。
 
 ## 125°负矩下降侧与2447场的第三套完整材料源
 
-346原件核定0.6 mm固定／自由125°受理，主G5/512余力9.21798431353×10⁻⁸，独立G3/512与G5/256分别9.48032384991×10⁻⁸、9.21943175717×10⁻⁸。两源32个非零比较过2%，最大1.12894784%为G5/256中面峰，8个零分母保留绝差；两面网22项最大.138446956%。96×512中／外／内绝峰.197634494%／.687225366%／.770902763%。115°、120°、125°上／合矩−.209652391084／−.210954961824／−.200135846226 N·m，最后一步绝值下降5.12863765%。603→604仅增这一个控制，五项总体载荷峰均不变。[实际125°](../results/runs/47798504521/extension-1-read-H060-fixed-free-125-and-the-signed-115-120-125-window/output/actual_H060_fixed_free_125_after_the_measured_120.json) · [604表](../results/source_receipts/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json)。
-
-338原件核定0.4 mm软指／自由270°在原2447方向未移动。G5/4096、G3/4096、G5/8192驻场余力分别1.50766393991×10⁻⁶、1.49891665926×10⁻⁵、1.47130311283×10⁻⁵；两独立源量差最大.00374051810%。48×512与48×1024的三绝峰均为.1629133865%／1.2630568998%／1.2500637235%。本次仅补原第三套源，不产生新的空间比较；旧2435→2447外／内差17.74905747%／17.48470911%仍未过。[完整源与原空间差](../results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json)。
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L251-L256)（原文第251–256行）。
 
 ## 348返105°的两次校正与352完整270°角源
 
-348从#328官方档16050431000读回650方向的真实搜索。两次受理α为.00004544167282444942、.08391297180719447，实际势差−6.35375841×10⁻⁹、−7.12915948×10⁻¹⁰ N·mm。末场25b775f7…正权8阶余力.08485294418未驻；膜／弯／总势为.000443606007215／.0421983273623／.0426734404268 J。第三方向整步增势6.62764421×10⁻⁹ N·mm已拒；α=.31901456330380723试场07285122…背景397/2218。所有已成试步势差及Armijo功由原数重放，旧1722块的不同方向试场未改写。[348原件](../results/runs/47799456614/extension-3-read-H040-sync-return105-actual-saved-directions-and-material-progress/output/actual_H040_return105_650_material_fields_and_directions_after_the_measured_restart.json)（56487 B，SHA-256 `9dbeac14b9127671f7faf530cfc8e7ba84453c81064bb1f502c21987148a7405`）。
-
-352完整回读#340（run47787613389，原ZIP16051033614）同一3023场，没有新平衡点。G5/4096、G3/4096、G5/2048余力依次2.49902120530×10⁻⁶、2.36295192169×10⁻⁶、3.93233421532×10⁻⁵；末者未过。两个独立源30个非零比较最大.00409279037%，6近零矩均列绝差0。经／角两次读网共22包络及12有号峰比较全部过2%，最大.182052333%；96×512中面／外压／内拉绝峰.18580575394%／1.61456729935%／1.43957293338%。这些面网能量只用于读网比较，不替代主源分能。下一层只对原位移场补8192角源，原2048失败记录保留。[352完整原件](../results/runs/47806577248/extension-1-read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks/output/actual_3023_soft_free270_terminal_material_rules_and_face_grids.json)（30285 B，SHA-256 `57bc6f15a721e9364b29882b70c7264b5b674fa8641112c1330467fee885a882`）。
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L257-L262)（原文第257–262行）。
 
 ## 四个材料校正场在355回收后的实际进度
 
-350纯读运行47806026067已完成原四个官方档案验签，355运行47810967936、job146601017820从其45186 B归档接收下表。目录与run.json逐项绑定脚本、参数、输出字节及SHA；四个原物理运行仍为329／47761076997。当前场的膜、弯、指簧及接触能之和与总势的最大浮点闭合差为2.78×10⁻¹⁷ J。下表均未驻定，无新独立面网或主圈控制，库存仍604。
-
-| 当前原件 | 已受步总数（本轮新增） | 正权8阶余力 | 当前同方向待完工作 |
-|---|---:|---:|---|
-| [H020_free295](../results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H020_free295_material_state_and_search.json) | 2（+1） | 2.06761555e-5 | 第2方向两短步1120/2218，余1098 |
-| [H040_free75](../results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H040_free75_material_state_and_search.json) | 13（+12） | 5.09820232e-4 | 第13方向整步背景342/2218，余1876 |
-| [H080_free50](../results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H080_free50_material_state_and_search.json) | 3（+3） | 4.02615248e-4 | 第3方向整步背景已全，矩形27/51，余24 |
-| [H080_soft90](../results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H080_soft90_material_state_and_search.json) | 14（+11） | 4.45578419e-5 | 第14方向整步背景329/2218，余1889 |
-
-| 工况 | 每指力 / N | 上／下／合矩 / N·m | 幅比 | 膜／弯／总势 / J |
-|---|---|---|---:|---|
-| H020_free295 | 0.300970989706／0.300970989706 | -0.00786272221633／0／-0.00786272221633 | 1.2727537071 | 0.0000928812660733／0.00365260007127／0.00383753808391 |
-| H040_free75 | 2.58214500966／2.58211428686 | 0.0502563071346／0／0.0502563071346 | 1.17896261236 | 0.00132223618302／0.0395346112535／0.0408874123327 |
-| H080_free50 | 13.0629642483／13.0630268088 | 0.406939743945／0／0.406939743945 | 1.40483349331 | 0.0083066811019／0.0929898653804／0.101635838014 |
-| H080_soft90 | 9.98132230679／9.98132218561 | 4.95379422944e-8／-6.52174967365e-8／-1.56795544421e-8 | 0.110764894935 | 0.00104381770943／0.0897244492074／0.190708737903 |
-
-H2当前全步／半步的实际增势为4.9591295423×10⁻⁴／1.2397907672×10⁻⁴ N·mm，均拒收，转至已保存的两个短步；其旧128块与H8自由50°的旧2060块各属较早方向，不能混作本次进度。358复用原求解器，参数只登记对应后续归档，受理场、割线、方向、试步和源累加器均随本案恢复。各量在驻定后再按原源、空间与面网逐项比较。
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L263-L282)（原文第263–282行）。
 
 ## 0.8 mm软指同步90°的16步实场与四材料规则
 
-358物理运行47814390232、job146612784627于12:48:14 UTC成功结束，官方归档16061721463为2096078 B，SHA-256 `fd30d59d178a8feb595b91f3e8b7473eccdaaa68faae2691e09da29e367900c0`。小表发布失败后，362纯读运行47824607744、job146647664042从原归档取回数据，首次提交`22d54fd036653196b944a63032d234ddcefb5d3e`。没有重算物理。原14步前缀逐项不变，两个新增整步后当前位移SHA为`b31a555bd7b70eef0c958ca32e2b278f7b247fd6b0377cbf006119d5535e5366`，两指行程SHA为`05b547d5d19cc4812d02937d8a88743697db9aa943ca92845151467e7e2fe2ff`。651坐标、644壳方向、两簧及七极控均沿用原场。
-
-| 同一末场材料规则 | 归一余力 | 驻定门2×10⁻⁵ |
-|---|---:|---|
-| G3/512、正权4阶 | 1.50102131574e-5 | 过 |
-| G3/512、正权8阶 | 1.50101387245e-5 | 过 |
-| G5/512、正权4阶 | 1.49977051249e-5 | 过 |
-| G5/512、正权8阶 | 1.49976306918e-5 | 过 |
-
-主G5/8阶的膜、弯、壳、指簧、接触及总势分别为.00104381775180、.0897244503884、.0907682681402、.0996267925691、.000313677194138、.190708737903 J；总势闭合差2.78×10⁻¹⁷ J。两指力9.98132205609／9.98132233132 N，两独立行程9.98132204934／9.98132232150 mm，幅比.110764884774。上、下、合矩−2.87862996×10⁻⁸／+2.47647076×10⁻⁸／−4.02159196×10⁻⁹ N·m，属于近零量，按绝差比较。
-
-G3→G5及正权4→8分别保持另一轴不变，四条比较共44个非零量全部过2%，最大1.58727028×10⁻⁷%；12个三矩绝差最大2.29903039×10⁻¹⁵ N·m。24×512→48×512与48×256→48×512各有11包络、6有号峰比较，34项全过，最大.537894765%。细面网中／外／内绝峰.0528929334%／1.2509792284%／1.1676127115%，外／内等效应力22.10295575／21.32980368 MPa；外压与内拉峰同在肩部、side=+1、q=.010805997591381046、u=0。读网能量仅用于读网比较，分能采用主材料源。
-
-本次只关闭该末场的材料积分、驻定与面网缺口，没有产生新位移空间比较或主圈控制。旧639→651中／外／内峰空间差3.22066%／47.65058%／44.64039%仍未过。[21804 B实场](../results/runs/47824607744/extension-1-read-H080-soft-sync90-completed-material-field-from-its-original-archive/output/current_H080_soft90_material_state_and_search.json)（SHA-256 `220f06bcf04c768d762cccfcfbe0e6ef1cbacb0fa16360935baaf25560b01d6d`）与[逐量复算表](../results/source_receipts/H080_soft_sync90_four_material_rules_and_three_face_grids_after_16_corrections_4f20805d.json)绑定原归档、前14步及所有比较；可用[标准库摘要脚本](../scripts/summarize_H080_soft_sync90_four_material_rules_and_three_face_grids_at_the_16th_correction_4f20805d.py)重放。根以原数独立重放，Python入口已静态核读，当前不可用终端未执行该入口。
+[原始逐量表与运行来源](https://github.com/Rogerhu12/math-research-public/blob/fa0d6f409129ed1bdd89e263efc19dd296b586f0/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/held_and_free_shell_final_comparisons_4f20805d.md#L283-L299)（原文第283–299行）。
 
 ## 90°M17净垒通过及30°M15实际井
 
