@@ -41,5 +41,9 @@
     "configuration": "topics/visible-flex-new-mechanism/computations/20261207-one-complete-reversing-nonconvex-carrier-with-equal-mirror-geodesics.json",
     "original_sphere": 16057786721,
     "height_convolution": "positive on the full profile"
+  },
+  "directed_returning_carrier": {
+    "configuration": "topics/visible-flex-new-mechanism/computations/20261207-directed-all-angle-curvature-of-the-complete-equal-meridian-carrier.json",
+    "source_blob": "002d9b0cbeb54a35c516d34075cd391d02f1bcaf"
   }
 }
