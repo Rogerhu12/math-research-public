@@ -94,3 +94,36 @@ The saved first nonzero field was refined twice at the same static shoulder leng
 The second state violates the focal condition $D\max|\kappa_i|\le10$ at the sampled points. The first still requires a global tube check and sufficient marked motion. The solver stopped at that geometric crossing after seven accepted correctors. Both state files retain the full physical two-jets, the reflection and the actual Gram and curvature fields. These finite diagnostics locate a crossing on this particular static branch. Each continuation parameter has its own reference metric. Material angle shifts use one fixed state at a time.
 
 The source commit is 07a43881fd156bd467bdd5341fc209ffc1e771f8 and the source blob is b8e21bfbfadf6890129bb860c899e3e86b2c697e. Run 47841135669, job 146704794268, produced artifact 16068028403 with 82,372,877 bytes and SHA-256 3c07fdae8aee5244ea2514da4a11c73ae11ad197929d8a857355516e88fda2f4. [Reproduction and complete continuation states](https://github.com/Rogerhu12/math-research-public/actions/runs/47841135669).
+
+## A regular anisotropic pole and two full oblate branches
+
+The new meridian begins on the oblate cap $P=\sin\phi$, $z=H\cos\phi$ with true meridian arclength. The pole normal map admits the exact finite anisotropy
+$$
+u=v+b_0(v),\qquad b_0=\arg(e^{-t}\cos v+i e^t\sin v)-v .
+$$
+Putting $T=\mathrm{diag}(e^t,e^{-t})$, direct differentiation gives $\sqrt{1+b_0'}e_v=T e_u$. Extend the complete angular function into the hemisphere using $\eta=1-s/P(S)$. Its second generating component is explicit,
+$$
+h_\eta=p-1-\frac{sp-P}{P(S)},\qquad (h_\eta)'=p'\eta,\qquad h_\eta(S)=0 .
+$$
+The remaining meridional splines vanish at the pole and have zero weighted moment there-to-midpoint. Near the pole integration gives
+$$
+X(\xi)=X(0)+(\xi,0)-\tfrac12 H(\xi^T T\xi)e_z+O(|\xi|^3),\qquad \xi=s e_u .
+$$
+Here the remainder and its first two Cartesian derivatives have the corresponding orders from the smooth radial and angular expansions. The absolute principal curvatures at the pole are $He^{\pm t}$. The polar parameter describes the anisotropy of a static surface. The proposed subsequent material-angle action uses one fixed metric and one such surface.
+
+Beyond the oblate cap the turning angle is
+$$
+\alpha=\pi/2+\frac{L}{\pi H^2}\{\sin x+B(\sin 2x-2\sin x)\},\qquad x=\pi(s-C)/L .
+$$
+At $B=1/4$, both $p(S)$ and $p'(S)$ vanish. With $h(S,v)=0$ the actual terminal traces are $X_s=-e_z$, $X_{ss}=0$ and $X_{su}=0$. They match a vertical extrusion of that noncircular planar rim with full second-order continuity. At $B=0$ the second meridian trace generally has a horizontal component.
+
+| $H,B$ | Static $t$ | Measured peak relative Gram error | Sampled $D\max|\kappa_i|$ | Opposing diameter change divided by two |
+| --- | ---: | ---: | ---: | ---: |
+| $.60,0$ | .07570294 | $2.100\times10^{-7}$ | 9.46503 | .23009 |
+| $.60,0$ | .09765769 | $3.331\times10^{-7}$ | 10.21516 | .29581 |
+| $.72,.25$ | .05954255 | $2.813\times10^{-7}$ | 8.82225 | .28098 |
+| $.72,.25$ | .06781596 | $4.063\times10^{-7}$ | 10.52871 | .31959 |
+
+The two focal crossings occur on opposite azimuthal axes of the material midpoint. In the first case the meridional curvature has magnitude $|p'| (1+b_v)$. In the second case it vanishes and the reciprocal radius of the planar curve, $1/[P(1+b_v)]$, accounts for the peak up to the measured Gram error. For the preceding state of the second branch, the sampled diameter was 3.345148 and the sampled minimum support was .3438055. The physical metric figures use all three Gram coefficients of the reflected Cartesian surface. Global tube inequalities, a noncongruent sliding seat, the required marked amplitude and directed continuum enclosures remain open for a full construction.
+
+The first oblate shooting run 47843170231, job 146711898056, produced artifact 16070036547 (46,727,013 bytes, SHA-256 fed809de27fa042192711f4f8271c4d19906c820f4e504903e22b52924612923). The refined source is 300dff8ab1d37fc8fc965b9b76e4ff3221033061, blob aef4c75cf4fdb121bf2757390a0e16641d4ab2b5. Run 47844067348 produced two complete Cartesian two-jet archives. Job 146715027196 produced 16071655140 (80,888,941 bytes, SHA-256 1174a77018f818617e257ac4bcec2b56ad166983af87b819262fc445634bf195). Job 146715027793 produced 16070536801 (80,826,591 bytes, SHA-256 f9a79668f3a485f3919721f8832d1fcb434ee0be43b10ca022aea41346fe70d0). [Physical fields and continuation histories](https://github.com/Rogerhu12/math-research-public/actions/runs/47844067348).
