@@ -1,0 +1,8 @@
+{
+  "source_commit": "953d48034539f1676815f1d8e8e4247d030f8d0f",
+  "retained_current_manifest": "results/runs/47754978080/extension-1-read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199994177,
+  "registry_sha256": "a160ef7c2489582d4d8531c1aa52b4ed1860f492f7b3a64d079258160bf76762"
+}
