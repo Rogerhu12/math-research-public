@@ -34,6 +34,8 @@
 
 **R151（a94d849a）：** 真137每个角保完整theta frame化为固定T+上的单残数；odd两腿、唯一mixed消零branch与33units全保。Φ(O)=0消top分母；原X-line Hasse式和Q73 degree5000证书root原生通过。二次contact被Cartier杀掉，未作原非零。
 
+**R152：** 已逐σ计算 bσ=(17/28)σ(barβ)，全部非零且almost-all-p unit；原3312 signed态/142维/5376 norm证书root和global分别全跑。Good Hecke在exact tame newform level投影给逐σ完整period；finite-level分离及Steinberg例外证明指定ordinary分支相对density1时η同余数unit，十六条canonical series与原ordinary角同理想。原augmentation阶未定。
+
 ## 新来源归先
 
 [上轮来源](notes/source-increment-heights-total-length-fixed37-and-ray-symbols-20261206.md)：私957/R365 的 Θ′公式保 usual primary 有限前件，cyclodet式另保非零前件；R367付全长2v_p(c_p)，R368付fixed37（连同旧fixed29仍有限）；公7c95/R1的任意ε修改未保原moving norm。root全部全文已读。
@@ -44,9 +46,9 @@
 
 继续逐个旧字符的原period和积分同余因子、两原最高残数的真实Weil乘积、Robert原类与真正广义Kato类的同一Selmer比较；任何级数非恒0都不冒作原点值非零。HANDOFF持续更新，达标前不收尾。
 
-00:11在workspace重建公库isolated partial checkout并actual pull至8139e2b1，根/题面blob同；本会166文件实质对账一致，仅6份既有末尾换行差。私库新partial clone已取到5e428837，但checkout被SIGKILL，尚无这轮actual pull；最近私pull仍23:48至50fb04a0。API读取不冒作actual pull。每次actual pull立刻比较三README，非快进立刻pull --rebase再推，不force；至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
+00:11公库新partial checkout actual pull至8139e2b1，166文件实质核同；R150补篇native已推b59d9601，其实际rebase读2e697c71。R152 push非快进后立即rebase，因共享盘满失败，本地commit保留，CAS API首读403限流；本会可恢复git对象移至临时缓存后立即重试原生。私库checkout已恢复，但本轮pull超时；最近成功私pull仍23:48至50fb04a0。API不算actual pull，继续清理本会可恢复缓存并重试。每次actual pull立刻比较三README，非快进立刻pull --rebase再推，不force；至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
 
-- public_read_commit: 2e697c7175bbe77e02e352b74a5fe56a8d3f59ae
+- public_read_commit: 96418f5cb1e896b2436b6b1b584b6f4c7c86ce29
 - private_read_commit: 50fb04a04fd54f7d9432bea4939e6f90c2a7ea90
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

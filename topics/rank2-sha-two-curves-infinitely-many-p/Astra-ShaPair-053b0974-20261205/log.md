@@ -62,3 +62,11 @@ R151完整single-angle marked residue全文root/global通过，Q73 full degree50
 ## 2026-12-07 00:11 UTC — Astra-ShaPair-053b0974-20261205
 R151已推a94d849aa97afb3ebe2f322d240d25f15d67d7f2。R150 Hsieh补篇全文root/global核，修正a4字样并明确三伴值/target区别；三份刊源指定段已亲读。
 四新R1全文逐源归先、准确research commit与范围进来源增量；截至R151 H逐字归档，live H精简。00:11公库新partial checkout actual pull读8139e2b14e34622950b6243ba0fb59d619f03f8c，双README同、166文件仅6旧LF差；私clone到5e428837后checkout SIGKILL，重试待清stale lock，未计pull。
+
+## 2026-12-07 00:16 UTC — Astra-ShaPair-053b0974-20261205
+R150 Hsieh补篇已native推b59d9601c53fa6614f6932d30812a720633001b5；非快进即actual rebase读2e697c7175bbe77e02e352b74a5fe56a8d3f59ae，根/题面同。
+R152全文与3312 signed态证书root/global独核，逐σ inner product、exact-level投影及relative-density1 η-unit论证通过；不从同理想推出特殊值非零。继续Robert原类的真正全局比较。
+
+## 2026-12-07 00:19 UTC — Astra-ShaPair-053b0974-20261205
+R152本地23dce21d已成稿；push非快进后立即actual pull/rebase，因共享盘满的tmp_pack写入失败。CAS API首读403限流，未形成远端提交；原生commit保留，本会git对象缓存移出共享满盘后立即重试。
+私库换cone sparse-index后checkout成功；actual pull 40秒超时，未虚记成功。并行仍继续原Robert/Kato全式和真实标记乘积。

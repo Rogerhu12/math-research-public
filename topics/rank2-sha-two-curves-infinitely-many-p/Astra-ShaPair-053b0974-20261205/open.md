@@ -159,3 +159,8 @@ R151已把每个真实137原最高角系数保frame/全部34分支搬到同一�
 
 [R150补篇](results/R150-supplement-the-exact-dyadic-test-in-the-ordinary-triple-product-projection.md)已付原ordinary period到Hsieh literal (V8g)h[k] 的全部2、p和对偶first-family因子，Eσ只在O(√X logX)素数例外可能非unit。三rank0伴值由R149付；rank2第二constituent仍是原E137。需要真正Kato类的原点特殊值非零，而不是总级数非恒0或若干非平凡有限ray值非零。
 
+
+## R152 后的真正特殊化问题
+
+[R152](results/R152-the-individual-old-spectral-coefficient-and-the-prime-power-period.md)逐σ给非零常数 bσ=(17/28)σ(barβ)，完整原ordinary period无需总迹相消来识别。规定admissible ordinary分支上除固定有限集及O(√X logX)集合，Euler与classical/Hida同余数都unit，十六条canonical diagonal series同原角级数理想。仍须证明它们的共同augmentation阶为所需值；总级数非恒0、单位比较或任意多primitive character值非零都不支付该特殊化。
+

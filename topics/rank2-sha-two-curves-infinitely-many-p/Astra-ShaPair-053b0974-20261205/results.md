@@ -275,3 +275,8 @@ R147 [full untwisted period](results/R147-fourth-supplement-the-full-untwisted-o
 
 R150 [exact Hsieh test and all dyadic factors](results/R150-supplement-the-exact-dyadic-test-in-the-ordinary-triple-product-projection.md) identifies the literal original ordinary period with the normalized star-vector projection for the conjugate first Hida family. Both surviving dyadic translates give exactly 4q_g³; every one-sided depletion, Euler and stabilization factor is retained. All displayed Euler corrections are units outside O(√X logX) split primes up to X. The three fixed companion central values are nonzero; the rank-two target central value vanishes. Its generalized Kato specialization remains an unproved nonvanishing input.
 
+
+## R152 — Every old spectral coefficient and its integral ordinary comparison
+
+[R152](results/R152-the-individual-old-spectral-coefficient-and-the-prime-power-period.md) computes the actual coefficient bσ=(17/28)σ(barβ) separately for every old embedding. All are nonzero and almost-everywhere units. A complete independent signed-state certificate pays the inner product before the coefficient trace. Good Hecke projection at the exact original tame newform level then gives the individual, fully normalized prime-power period. On a density-one subset of the specified ordinary branches the classical congruence generator is also a unit, so all sixteen canonical Hsieh diagonal series generate the same ideal as the original ordinary series. Their common augmentation order remains undetermined.
+
