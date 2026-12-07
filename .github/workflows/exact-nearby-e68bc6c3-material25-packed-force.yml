@@ -20,7 +20,7 @@ jobs:
         with:
           fetch-depth: 1
           persist-credentials: false
-      - name: Project one range of the exact Hermite and balanced double integral
+      - name: Subdivide only material intervals above the signed weak tolerance
         env:
           GH_TOKEN: ${{ github.token }}
           SHARD: ${{ matrix.shard }}
@@ -34,7 +34,8 @@ jobs:
           d="$RUNNER_TEMP/material25-packed"
           mkdir -p "$d"
           gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$d"
-          node --max-old-space-size=8000 topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-packed-force-stream.mjs "$d/physical-input.v8" "$d" "$SHARD" 4 | tee "$d/packed-$SHARD.log"
+          gh run download 47867743568 --repo "$GITHUB_REPOSITORY" --name "material25-q136-$SHARD" --dir "$d/previous"
+          node --max-old-space-size=8000 topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-packed-force-stream.mjs "$d/physical-input.v8" "$d" "$SHARD" 4 "$d/previous" | tee "$d/packed-$SHARD.log"
       - uses: actions/upload-artifact@v4
         with:
           name: material25-q136-${{ matrix.shard }}
