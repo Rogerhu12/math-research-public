@@ -27,7 +27,7 @@ function table(half){
  function cos(j){j=((j%n)+n)%n;if(j>half)j=n-j;if(j>half/2)return neg(cos(half-j));return tab[j]??(tab[j]=rt(div(add(one,cos(2*j)),two)));}
  return Array.from({length:n},(_,j)=>cos(j));
 }
-function priceCircle(c,g,q0,half,tab){
+export function priceCircle(c,g,q0,half,tab,perturb=scalarPerturbation){
  const {w,u}=g,w2=sq(w),phase=I('3.141592653589794'),width=div(phase,I(half)),errScale=div(sq(width),I(8)),fields=[];
  for(const [a,n] of [[c.v,4],[c.p,3]]){
   let h=a.map(v=>v.reduce(hull));fields.push({z:h,odd:false});
@@ -41,7 +41,7 @@ function priceCircle(c,g,q0,half,tab){
  });}
  let left=values(0),vmax=0n,dmax=0n,gmax=0n,wmin=null,bmin=null;
  for(let j=1;j<=half;j++){
-  const right=values(j),[v,v1,v2,v3,v4,p,p1,p2,p3]=fields.map((f,k)=>{const z=hull(left[k],right[k]),qe=scalarPerturbation(k<5?'v':'p',k<5?k:k-5);return [z[0]-f.error-qe,z[1]+f.error+qe];});
+  const right=values(j),[v,v1,v2,v3,v4,p,p1,p2,p3]=fields.map((f,k)=>{const z=hull(left[k],right[k]),qe=perturb(k<5?'v':'p',k<5?k:k-5);return [z[0]-f.error-qe,z[1]+f.error+qe];});
   const W=sub(mul(two,add(v,lockedC)),div(add(sq(p),sq(v1)),w2)),b=sub(one,div(add(v2,mul(u,p)),w2));if(W[0]<=0n||b[0]<=0n)throw Error('loss of pole or angular metric type');
   const W1=sub(mul(two,v1),div(mul(two,add(mul(p,p1),mul(v1,v2))),w2)),
    W2=sub(mul(two,v2),div(mul(two,add(add(sq(p1),mul(p,p2)),add(sq(v2),mul(v1,v3)))),w2)),
