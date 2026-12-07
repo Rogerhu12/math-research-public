@@ -45,5 +45,12 @@
   "directed_returning_carrier": {
     "configuration": "topics/visible-flex-new-mechanism/computations/20261207-directed-all-angle-curvature-of-the-complete-equal-meridian-carrier.json",
     "source_blob": "002d9b0cbeb54a35c516d34075cd391d02f1bcaf"
+  },
+  "new_complete_nonconstant_strong_arc": {
+    "configuration": "topics/visible-flex-new-mechanism/computations/20261207-complete-nonconstant-strong-arc-sphere-and-its-entire-moving-circular-seat.json",
+    "physical_source": "e26eed9360550d758da2c7b8e8624742df7c62a9",
+    "continuous_source": "2d5aff89ad9be361c2da7318797977e8ccf9fee2",
+    "original_strong_signal_upper": 1.088,
+    "original_circular_half_length": 1.50026299
   }
 }
