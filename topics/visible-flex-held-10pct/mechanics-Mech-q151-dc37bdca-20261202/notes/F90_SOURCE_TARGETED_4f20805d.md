@@ -1,16 +1,5 @@
 # F90 首连接的时间细分、角向读场与规定等距场的度量核对
 
-已完成 run 47044728558/1 的 G3、G5 在 128 个方位上读了 25 条连接各 17 个时间点。G5 最终积分上界与本规则规定起点同为 0.16874512124239188 J，较归档参考 0.16874512124234298 J 高 4.8905324234738146×10⁻¹⁴ J。400 个时间子区间中，首连接最后的 [15/16,1] 尚无全区间单调导数证书。近零起点膜能径向相对差 10.42545%，绝对差 1.70×10⁻¹⁴ J。这是本次定向入口的已有数据。
+原页 3828 B，全文 SHA-256 `17ac48ffb3518f0b2c34dc9544ebcc36adc236c6594d76a9efacaa22dce6b4b7`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_SOURCE_TARGETED_4f20805d.md)
 
-首连接左端取规定 F90 空间场，右端取原 H150 h=0.6 mm、K17/M5、90° 满幅松弛场。输入仍为同一批原始 25 态。归档读入器验证原 25 个位移和原生签名；源跨度的新数值积分只取规定场、第一松弛场及零幅端。855 个源肩跨度取 G5，帽区 32 段，从轴到肩连接覆盖完整材料域。时间样点处重用原 Frame 的膜能、弯能及一阶导数，保持焦耳单位。所有连续时间上界都针对固定空间求积规则。
-
-- 128 方位继承原 G5 工件的 17 点与零幅端，逐项核实末前缀、全部六个数组的原始 SHA-256 和 25 场身份。首连接仅增 31/32、63/64、127/128、255/256、511/512 五点。重读 t=0、1 和全段二阶导绝对界作为身份与数值一致性核对。
-- 256 方位读首连接相同 22 点以及独立的零幅端。两个层级依次在每对相邻时间点使用导数 Lipschitz 上界，列出尚未证明非增的子区间。首连接膜、弯、总能及对应导数用 |fine| 作分母。零分母记录绝对差并将相对判定置空。其余 24 条连接尚无 256 方位核验。
-- 每个材料肩、帽和正负半面以同一组来源笛卡尔一阶导数分别在 float64 和平台 longdouble 计算规定场与自然参考的协变度量差，重算正交参考基及正定膜能。输出各分量最大绝对误差、面积加权应变 RMS、膜能和超出固定向量点积舍入包络的采样点数，同时报告有效尾数位。输入几何与拟合的误差仍存在于两种运算精度中。
-- 规定族已有材料等距恒等式给出解析膜能 0 J。原 90° 直接读场给出膜能 1.4999349946841723×10⁻¹³ J、弯能 0.1687451212421929 J。新读回将这对原浮点分项、来源直接总能与旧归档参考的差、两级新浮点分项及其变化一并列出。保留原 2% 数值门及归档起点能量门。来源系数精度与积分误差的尺度需看实际回件。
-
-运行命令为 `python scripts/F90_source_targeted_4f20805d.py --cache CACHE --grid-dir GRID --out OUT --minutes 90`。程序先执行制造解、协变度量和断点恢复测试，随后读取两份既有 ZIP。可用 `--archive` 提供原平衡 ZIP，用 `--prior-quadrature-archive` 提供已完成全路径读场 ZIP。两者都绑定原来源。每八块原子封存一次数值 NPZ 与签名组回执；最后短组也封存。本地原输出目录可以直接继续，跨运行传 `--resume-artifact-id ID --resume-archive-sha256 SHA` 或已下载的 `--resume-archive FILE --resume-archive-sha256 SHA`。程序核输入、数值数组和组父链，已封组只读回。
-
-只有两层都结束才生成 `F90_targeted_comparison_4f20805d.json`。时限不足时给出最后封存块与身份摘要。准备代码时没有运行新的物理读场；完整自由壳位移空间、受限最小能量曲线与逃逸垒仍待相应物理计算。
-
-[原源跨度读场作业](https://github.com/Rogerhu12/math-research-public/actions/runs/47044728558/job/144042716100) · [原规定相位场及 90° 直接分项](https://github.com/Rogerhu12/math-research-public/tree/b11f63af6311775b28f21bb77277481a79dfc4e7/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46709564962/phase-fine)
+[第 1–16 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_SOURCE_TARGETED_4f20805d.md#L1-L16) · 3828 B · SHA-256 `17ac48ffb3518f0b2c34dc9544ebcc36adc236c6594d76a9efacaa22dce6b4b7`

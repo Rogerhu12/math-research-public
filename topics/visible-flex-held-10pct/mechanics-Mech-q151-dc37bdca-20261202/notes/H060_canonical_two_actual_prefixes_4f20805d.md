@@ -1,55 +1,28 @@
 # H150、0.6 mm：两条真实方位历程的首段与续算
 
-会话：Mech-q151-4f20805d-20261202。此记录只读接收运行 `47270394616` 的两个实际归档。它不增加物理积分，不重算已接受的自然张量、白化、几何或平衡点。几何、Koiter 能量、材料参数、只固定方位的控制、源余力 `2e-5` 和相邻差 `2%` 均沿用原请求。
+原页 5869 B，全文 SHA-256 `ea5d8ca67129b79eb39a30422588e2dddb635ef328de45ceddb467833c33c942`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/H060_canonical_two_actual_prefixes_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/H060_canonical_two_actual_prefixes_4f20805d.md#L1-L4) · 385 B · SHA-256 `8c2d449cceead492d45c9cc2bda212196e0e2028cfa7f1bbcb35a27ecbc286d3`
 
 ## 已经算到哪里
 
-5°步长实际接受 A、5°、10°、15°；2.5°步长实际接受 A、2.5°、5°、7.5°。非零点均通过原 G3/G5 源驻定与能量、反力、膜及双面应变的相邻核对。下面列的是 G5 实际点值；表面应变为两面的绝对主应变最大值。
-
-| 步长 | 方位 | C / mm | C/C0 | 拉伸能 / J | 弯曲能 / J | 总能 / J | 力矩 / N m | 最大表面应变 |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 5° | 5° | 8.814425958 | 0.981843758 | 0.000060400578 | 0.001542943522 | 0.001603344100 | 0.036043823 | 0.108733445% |
-| 5° | 10° | 8.346551450 | 0.929726959 | 0.000221081796 | 0.005846693767 | 0.006067775563 | 0.064560249 | 0.214578278% |
-| 5° | 15° | 7.621689991 | 0.848984243 | 0.000443478010 | 0.012091931941 | 0.012535409952 | 0.081661598 | 0.303008854% |
-| 2.5° | 2.5° | 8.936300217 | 0.995419399 | 0.000015507139 | 0.000391169449 | 0.000406676588 | 0.018549922 | 0.054289558% |
-| 2.5° | 5° | 8.814424700 | 0.981843618 | 0.000060400602 | 0.001542943498 | 0.001603344100 | 0.036043798 | 0.108733564% |
-| 2.5° | 7.5° | 8.615894380 | 0.959729216 | 0.000130591100 | 0.003393030811 | 0.003523621911 | 0.051589362 | 0.162817688% |
-
-全部位数及膜、内面、外面分量在 [数值表](../results/H060_canonical_two_actual_prefixes_received_4f20805d.csv) 中；[审核 JSON](../results/H060_canonical_two_actual_prefixes_received_4f20805d.json) 给出每个原点文件、数组、前驱和源余力。A 由 `X=A` 的零能量恒等式直接保留。
+[第 5–19 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/H060_canonical_two_actual_prefixes_4f20805d.md#L5-L19) · 1533 B · SHA-256 `62df977c180958bfbc232de222026b6210f492eba3614e3aa507f2afd70960cb`
 
 ## 目前实际可做的步长比较
 
-两条从自然 A 出发的独立历程目前只有一个共同非零控制角 5°。以 2.5°历程的该点为分母，瓣幅相对差 `1.426410968e-7`，力矩相对差 `6.902459595e-7`，膜应变峰、外面峰、内面峰相对差分别为 `1.807535440e-6`、`1.100310756e-6`、`1.154473931e-7`，全部小于 `0.02`。这些是无量纲相对差；CSV 中应变也按无量纲存放。
-
-这一核对仅适用于实际共同的 5°。尚未算出的控制点、完整往返、整圈步长收敛、各点的完整变形稳定性和全部位移空间收敛均未宣称完成。5°粗历程使用原已接受的首点；2.5°历程使用自己的 2.5°前驱得到自己的 5°点。没有把它们的数组或前驱替换为同一份。
+[第 20–25 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/H060_canonical_two_actual_prefixes_4f20805d.md#L20-L25) · 780 B · SHA-256 `db7f00386464bdb0eeed1394be1d60bc6ffa3b66e2d773782f69fce128dcbf8c`
 
 ## 实际断点与下一步
 
-两次结束均为原 270 分钟数值预算到达，`incomplete.json` 的真实状态是 `time_budget`。两份末端 `progress.json` 均是 `correcting`，没有下一控制点的正式 `point_result.json`。
-
-| 历程 | 未完控制 | 已保存迭代 | 实际 x 的 SHA-256 | 最后记录的全空间余力 | 接受为平衡点 |
-|---|---:|---:|---|---:|---|
-| 5° | 20° | 9 | `9912c223fd843a8aa4390bb0adf321991fcabd36df2bdaae37cc97990f32bdf6` | 0.4775927962 | 否 |
-| 2.5° | 10° | 3 | `be8de2ebd6b724ea7485b84f70978b3be6c957f2d25bff7282a80cceaa7c04cb` | 0.1148164731 | 否 |
-
-这里的未完成余力不是跳变或失稳判据；校正器用于预条件的原生矩阵特征值也没有当作完整物理切线谱。
-
-[两个续算请求](../parameters/H060_canonical_two_actual_cache_resume_jobs_4f20805d.json) 分别指定上述真实生产者，从各自的未完迭代继续。只增加已经逐位核对的固定几何数组缓存，原物理程序 `amplitude_canonical_F5_thickness_history_4f20805d.py`（SHA-256 `04ca5ad247f10eca7f396ae2a8977693273c9df7226dc460c79dc9e4fb28803f`）的字节、控制顺序和验收门不变。缓存驱动的实际入口身份单列，不改写原工作流收据或假冒旧入口。原 5°参数 SHA-256 为 `49510ef671aed6b9d28b7ea6bc2536d28fd287043aac6abae3bd87ccc848e2e7`，2.5°参数为 `663f74412b3a30b0f7c5f3410ee19a081ffa8ee7b0113ff12387ddad28ad6a4a`。
+[第 26–38 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/H060_canonical_two_actual_prefixes_4f20805d.md#L26-L38) · 1441 B · SHA-256 `24b1498cb491cbd7ba76c78a83ab40c0d30496671eb5bc5ba7105f0d1633eccc`
 
 ## 来源与原档核验
 
-两档源提交均为 `10299d12c452c9e5233a92c7642a3bd5ac608cd3`，运行号均为 `47270394616`。
-
-| 实际工况 | artifact | ZIP 字节数 | ZIP SHA-256 | 已核归档成员 / NPY 原始载荷 |
-|---|---:|---:|---|---:|
-| H060-actual-canonical-F5-phase-history-step5 | 15827336039 | 201568568 | `477031bee24118f7f68bff5673473c20a5652167d51dd6dc26a2b9a8fb10fbe0` | 55 / 59 |
-| H060-actual-canonical-F5-phase-history-step2p5 | 15827130933 | 201675545 | `0ccc38d5384738c859b275ba0782c307fb4bee332fac06f77f63e76ea8676fac` | 67 / 77 |
-
-各档完整字节、全部成员和全部已归档 NPY 原始载荷均按原 `run.json` 独立核对。5°历程原首点的两份力数组没有在此首段归档重复存放，审核器保留其原已接受生产者和原收据引用，不声称在本次档案重新读取了这两份数组。新点的实际 G3/G5 力数组、所有实际 x 和未完 x 均逐档核验。没有重新生成大数组。
+[第 39–49 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/H060_canonical_two_actual_prefixes_4f20805d.md#L39-L49) · 968 B · SHA-256 `351a3a7cf0ce51dfbdb7067e08111bc1730c53c4dc2919127bb53b7e9fc242a1`
 
 ## 重现这次只读审核
 
-取两个指定 artifact，分别保存为 `q151-canonical-81-step5-4f20805d.zip` 和 `q151-canonical-81-step2p5-4f20805d.zip`。在当前工程目录运行：
+[第 50–61 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/H060_canonical_two_actual_prefixes_4f20805d.md#L50-L61) · 762 B · SHA-256 `8a634acab7331c138e702b3fec9c1126643838d09001f4cd25a1bf8822af1882`
 
 ```bash
 python scripts/read_H060_canonical_two_actual_prefixes_4f20805d.py \
@@ -57,5 +30,3 @@ python scripts/read_H060_canonical_two_actual_prefixes_4f20805d.py \
   --archive-dir /absolute/path/to/official-archives \
   --out /absolute/path/to/reproduced-small-receipts
 ```
-
-审核器默认从工程目录下原 `results/runs/47270394616/.../run.json` 读取清单，也可通过 `--manifests` 指定带 `5/run.json`、`2p5/run.json` 的目录。输出记录脚本自身和参数的 SHA-256。原始大档不提交，正式 JSON/CSV 和恢复它们的脚本保留在本目录。

@@ -1,17 +1,11 @@
 # 30° 局部角步的两个真实 F15 父场
 
-运行 47016983500 的 1.25° 双向结果都在各自小路径第 4 个索引达到 30°。增角场 SHA-256 为 `fc82605dd525b3aec90a36c1bc302f733445499069b1da388ee6d6f2eaed14c6`，减角场为 `a4aac2adcc278e4ceeae9a6d2a9dcab2a137867afb56b4d09e22bd9744df0a2e`。归档 15688949018、官方签收及 6 个原生壳与接触源文件在运行器内核对。原读场按其存储 SHA 关联两态，以原始全局和区域门列出具体失败项，同时列出以细级绝对值为分母的差。
+原页 3366 B，全文 SHA-256 `e627779634db896439ec49ede402e845e9e1bff076caba9599c4eae2d86685ee`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/CONTACT_F15_30DEG_FINE_4f20805d.md)
 
-`scripts/contact_F15_30deg_fine_4f20805d.py` 的 `--direction increasing` 与 `--direction decreasing` 分别从这两个系数场开始。H150、h=0.6 mm、固定指距、自由下极片、上极片按规定转角驱动并保持平均位置和倾角的 6 行约束均沿用各父场。原 16×128 的六行上极片位姿、参考刚度白化及冻结的 627 个系数定义贯穿各规则。全部 621 个允许变化方向均在余力及切线中。半径 10 mm、腰区积分 48×1536、腰区分界 3L/16、原 kp=128 N/mm³ 均保持。此处的腰区分界只是全壳接触的积分分片。
-
-默认以 24×128、48×128、48×256 三个壳积分规则顺序处理。每级记录输入场和全允许余力。输入场余力超过 2e−5 时才重新平衡，按原六行约束沿同父场热启动。每个新规则先对实际场做独立笛卡尔块能量和全梯度核验，已完成的规则保存密度、坐标及两指行程的小摘要与签名端点 NPZ。每次接受的更新保存最近两个真实场。可用 `--from-artifact-id`、`--from-zip-sha`、`--from-sha` 接实际工件继续，或用 `--from-state` 与 `--from-sha` 选择本地签名状态。需要原始 855 段时可选 `--rules g3t256,g5t256`。直接请求源规则时可给 `--rules g3t256,g5t256 --source-final-check radial`。程序在全谱之前，用同一个最终系数场复用已完成的 G5 端点，补读 G3 全余力，并比较三项壳能和六个积分节点应变极值。需要检验角轴时改用 `--source-final-check both`，额外独立读 G5 方位 512；若新余力失败，仍需从保存的 G5 父场真实松弛。修改后的最终场重做边界、极区、接触邻域和局部极值搜索。径向与方位积分轴分别改变，热点搜索的尺度仍受冻结读场器的实际网格间距控制。
-
-实际父上的加载接触解析切线先与原生产接触全梯度和双侧步半结果校准，记录活动材料节点集合、两侧切线、实测耗时和完整无对称化的残差。校准后最多做两次线搜索 Newton 提议，每次均从当前场重新组装壳与接触切线，并用真实总势重新评价步长。余力仍超门或接触切换未决时使用原标准的全梯度 L-BFGS。选择 `--spectrum` 对最终驻点构造全允许二次变分，并以最弱模态及原梯度两步交叉核验。原已排队的 5° 全圈和 F5/kp8 模型不使用这个入口。
+[第 1–17 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/CONTACT_F15_30DEG_FINE_4f20805d.md#L1-L17) · 3366 B · SHA-256 `e627779634db896439ec49ede402e845e9e1bff076caba9599c4eae2d86685ee`
 
 ```bash
 python scripts/contact_F15_30deg_fine_4f20805d.py \
   --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT" \
   --direction increasing --spectrum
 ```
-
-本版本交付时实际完成的是原 24 个局部角态的源核对、软件子证书接收和独立双超对偶局部解析式检查。新 F15 规则下的真实余力、再驻定、全谱和耗时均由运行后的小回执提供。

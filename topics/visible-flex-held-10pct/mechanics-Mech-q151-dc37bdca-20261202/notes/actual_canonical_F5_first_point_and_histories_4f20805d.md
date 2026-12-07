@@ -1,23 +1,17 @@
 # 首个固定材料 F5 平衡与各厚度方位往返
 
-会话：Mech-q151-4f20805d-20261202。本文记录工程算例的实际来源与下一步计算范围。
+原页 3368 B，全文 SHA-256 `5fb566ff79c813b12eae7f666d6e0bfb34e132b7b2ead33cb68b138e5fcfba4d`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/actual_canonical_F5_first_point_and_histories_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/actual_canonical_F5_first_point_and_histories_4f20805d.md#L1-L4) · 163 B · SHA-256 `be0b9126ab8c17093c4cfa9e719875b917d78e7f268c4214ef5828bc489da97d`
 
 ## 已测得的首个 5° 状态
 
-运行 47256585748（#76），job 144785315156，源提交 `ca222279b815f65abe86d23bbe06302b993d87ba`。完整输入登记在 `parameters/amplitude_actual_canonical_F5_first_point_receipt_inputs_4f20805d.json`，回执为 `results/amplitude_actual_canonical_F5_first_point_run76_4f20805d.json`。归并器只读取已发布的小型 JSON 并逐件核对字节数及 SHA-256；不重做物理计算。
-
-H150、0.6 mm、自然 A → 5° 的实际 G5 平衡：C=8.814425957779429 mm（初值 8.977422205948898 mm 的 0.9818437582158652），膜能 0.000060400577850613555 J、弯能 0.0015429435222650647 J、总能 0.0016033441001156784 J、力矩 0.03604382311468505 N·m。最大膜应变 0.00017690307412174754，外/内表面应变绝对值峰分别为 0.0010873344485854003 / 0.0010798503850094228。G3/G5 投影残差分别为 1.1221285524634097e-6 / 1.1218346519768126e-6，均低于原门槛 2e-5。
-
-旧单个真实 F5 方向与本次固定材料 F5 字典在这个点的幅、能、力矩、膜及内外表面峰均满足原相邻 2% 标准；最大相对差为外表面峰的 0.47720947142025705%。这里通过的是此点的两种字典与源积分比较，不能扩展为完整往返、所有变形方向或失稳分类的通过。
+[第 5–12 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/actual_canonical_F5_first_point_and_histories_4f20805d.md#L5-L12) · 1279 B · SHA-256 `26c73a7f63c3fcb3910ac6f013908e947be159847b4b583fd4a79f6a867468a8`
 
 ## 可复用的天然参考
 
-2970 列既有天然单位分量直接复用；只补了当前显式坐标中的 39 列，328 个 G3 源块、668928 个材料节点，归一化六分量场与独立原始场的最大相对误差 2.6209590053838383e-13。3009 维完整字典去除六个刚体规范后有 3003 个方向；完整及保留字典的天然参考均为正，白化误差分别 8.039183452268617e-8 / 5.717256417124636e-8，均满足原 1e-5 门槛，未裁剪特征值。天然参考的正性不能代替变形状态的稳定性。
+[第 13–16 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/actual_canonical_F5_first_point_and_histories_4f20805d.md#L13-L16) · 541 B · SHA-256 `68e4550aab2b3582df66b9b3428101ca389a5aa39af9746d6ea84a4247b77489`
 
 ## 实际后继请求
 
-`parameters/extension_jobs_actual_canonical_F5_histories_4f20805d.json` 登记六条独立历史：H150 的 0.6 mm 分别取 5° 与 2.5°；0.1、0.2、0.4、0.8 mm 各取 5°，均从 0° 到 180° 再返回。全部调用已在主分支的 `amplitude_canonical_F5_thickness_history_4f20805d.py`（SHA-256 04ca5ad247f10eca7f396ae2a8977693273c9df7226dc460c79dc9e4fb28803f）。每个参数锁定入口、厚度参考算子、源脚本、首点参数、实际 artifact、场数组、运行小件及物理合同的哈希。
-
-同厚度 5° 路径直接复用此次首点；2.5° 路径由自然 A 经自己的 2.5° 父状态继续，不能借用 5° 历史的父节点。其他壁厚复用单位天然分量，按 h·Cm+h³·Cb 建立各自的天然参考和预条件，不能把 0.6 mm 的平衡或白化标成其他壁厚的结果。每一步只规定方位、幅允许非负并自行变化，移除六个整体刚体规范，不加逐点位移约束；实际父链逐步存档。尚未计算的后段、往返稳定性、相位步长与变形空间收敛继续明确留空。
-
-复现首点小型回执：在该工程目录中运行 `node scripts/reduce_actual_canonical_F5_first_point_4f20805d.mjs > /tmp/q151-first-F5-receipt.json`，其输出应与已提交回执逐字相同。大数组只在已登记的 Actions artifact 中；不提交大数组或 PDF。
+[第 17–23 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/actual_canonical_F5_first_point_and_histories_4f20805d.md#L17-L23) · 1385 B · SHA-256 `08233a6842d0a34741c8d0be8f81ab87529376dd20697ae5219f01ee6a7eb60d`

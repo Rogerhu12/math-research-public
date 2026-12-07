@@ -1,24 +1,20 @@
 # 0.8 mm 软指、自由下端、去270°：M20实场的局部试形覆盖
 
-会话：`Mech-q151-4f20805d-20261202`。本项只读取已完成场的材料坐标和自然度量，并在这些坐标上调用既有紧支撑试形函数；新增几何求值、壳能积分、平衡求解和完整谱计算均为0。可复现入口为 `scripts/contact_H080_M20_pressure_support_coverage_4f20805d.py`，参数同名置于 `parameters/`，详细值和逐点表同名置于 `results/`。
+原页 3745 B，全文 SHA-256 `e97dd801d80c2f21b261344cc42d711f17d659e88744da6d5674ed1c73313c5e`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_M20_pressure_support_coverage_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_M20_pressure_support_coverage_4f20805d.md#L1-L4) · 480 B · SHA-256 `ca4c19be788c66e80ae3a7d1e4a352be42f86a9904bfee894eb6e04a5d517340`
 
 ## 实际来源
 
-父回件为运行 `47270394616`、任务 `contact-H080-soft-out270-K24-M16-to-M20-same-fine-pads`、源提交 `10299d12c452c9e5233a92c7642a3bd5ac608cd3`、工件 `15813299535`。原 `ritz_summary.json` 为65838字节，SHA-256 `b8977c9266d3b26d3dd5ff612e0e4eaf275a3549ac5808019602097b8d3a9665`；其正式接收文档 `contact_H080_M20_and_H040_two_finepad_fields_4f20805d.json` 为83406字节，SHA-256 `6509ff764160e2206570aff0c47fb044045eb403dd039b6094ccc37c18c36dc6`。原系数场SHA为 `2cca7035141323fc1a56d660c8576a5ed15b65aeec60fba9c95617d2acb66c0d`，两指行程SHA为 `1526e90a1269c3d2641e2132031c9c4792ac8b0478aeb86b34aee01e77ec8cba`。所有来源及算子SHA也在参数、结果内保留。
+[第 5–8 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_M20_pressure_support_coverage_4f20805d.md#L5-L8) · 726 B · SHA-256 `750350c72b98e410aa09382e1de8e012fbb5553c37c9d5afc924e39876bb62a3`
 
 ## 覆盖结果与后续选择
 
-两侧实测接触面积均为 `3.195157278656608 mm²`，最大压力点均在北肩 `q=0.01164959169458124`，周向分别为 `π` 和 `0`。沿用已有 `contact_material_footprint_ritz_4f20805d.py` 的C³窗口，以及此前压力区方案的半径倍数5：每个窗口的自然材料度量半径为 `5.042445214646599 mm`。两窗口各有六个标量多项式乘窗口，每项取三个笛卡尔分量，共36个新试形方向。
-
-当前中面最大绝对应变、外面最大绝对应变、内面最大绝对应变分别对应 `middle_min`、`exterior_min`、`interior_max`。它们到最近压力峰的**当前中面三维弦长**分别为 `0.6821162775`、`0.5714377616`、`1.2533145010 mm`。原紧支撑函数在三点的常数窗口值均不小于 `0.7752655217`，三点均处在候选窗口内部。JSON/CSV另列定义支撑的**自然周期度量距离**，不能把它与当前三维弦长混为一项。
-
-另外两个远处有符号峰在当前壳上离两侧压力峰约 `86.00393 mm`，都在局部窗口外。它们仍需作为全域峰读取的一部分保留：外面最拉峰为 `0.0059161266`，内面最压峰为 `-0.0056057679`，约为各面当前最大绝对值的 `66.16%`、`66.42%`。其M16→M20相邻差为 `0.42687%`、`1.52986%`，已经低于原2%门槛；当前三项最大绝对应变的相邻差仍未过。因此，现有位置证据支持优先在**同K24/M20**上检查36个局部方向的实际虚功。
-
-这只是选取下一试形空间的依据。新局部虚功、自然归一化边框和新平衡尚未由本项计算。后续应复用这个实际M20父场、自己的天然参考和两根手指弹簧，先读新增方向的完整余力；需要时才松弛。相邻验收仍用同一源规则、同一指垫和罚系数，并重新检查全域正负峰，防止局部变形后控制峰迁到远处。此覆盖结果不表示变形空间已经收敛，也不代替真实材料相位方向的独立核对。
+[第 9–18 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_M20_pressure_support_coverage_4f20805d.md#L9-L18) · 1993 B · SHA-256 `658a3eb730c9358b7523d4db53383fb83779aa3378e09f607171ccf8fa93fd47`
 
 ## 复现
 
-在本工程目录运行：
+[第 19–31 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_M20_pressure_support_coverage_4f20805d.md#L19-L31) · 546 B · SHA-256 `eeb01438c15db68c86609ae5df0bd154e15848d9c9e19f83fccdff8843c81e24`
 
 ```bash
 python scripts/contact_H080_M20_pressure_support_coverage_4f20805d.py \
@@ -27,5 +23,3 @@ python scripts/contact_H080_M20_pressure_support_coverage_4f20805d.py \
   --plan-sha256 f33711a815318dba19db4ebd8d33b331873cf726fb39399d6a94d11b128e102b \
   --out /tmp/q151-H080-M20-pressure-coverage
 ```
-
-部分检出时，可用 `--source-summary` 和 `--source-received` 指向上述两份原文档；两者仍必须通过同一SHA。此读场计算不需要下载大数组，不提交新的大数组。

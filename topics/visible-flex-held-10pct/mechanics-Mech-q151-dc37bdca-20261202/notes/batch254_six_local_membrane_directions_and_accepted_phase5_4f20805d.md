@@ -1,17 +1,17 @@
 # 254：只补剩余中面峰，并采用已收敛的5°实场
 
-会话：Mech-q151-4f20805d-20261202。
+原页 2541 B，全文 SHA-256 `41d9d409eb1097abbdc6ded4e1dcdcd648cb306144891ad8dd482241d71d4c91`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch254_six_local_membrane_directions_and_accepted_phase5_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch254_six_local_membrane_directions_and_accepted_phase5_4f20805d.md#L1-L4) · 105 B · SHA-256 `60982f717e57ed3fd60ae44da88e1e7fa796c255d48d4426b6d0d416c05657b5`
 
 ## 已接原结果
 
-H080弹性指、下极自由、270°的实际3011允许方向场已经完成G5×4096、G3×4096和独立G5×8192，源余力分别为5.1384×10⁻⁶、5.1272×10⁻⁶、5.1618×10⁻⁶。原48×512表面网的中、外、内绝应变峰为.1854814%、1.4424620%、1.3190760%。读点两轴各11/11项通过2%。同48×512网、旧2999→3011实空间三峰相邻差为3.867712%、1.936355%、.543245%，仅中面未过。该实际运行后来在全切线求谱时达到预算；它不取消已经完成的源积分和表面读数，本场完整谱仍未完成。正式接收文件及其脚本按原5份小正文重演，完整原归档与签名梯度留在原Actions工件。
-
-H010只控方位去5°的W1→W2已在原实际嵌套经向空间完成：新增231方向，物理坐标3168，除六刚体并固定S后3161个允许方向。双源及周向加密已过；同G5/512、含赤道和控制材料环的十项工程量均过2%。W2总能7.9220879349994×10⁻⁶ J、膜能7.353236803161824×10⁻⁸ J、弯能7.848555566967783×10⁻⁶ J，C=8.852987679485809 mm，矩.0001784409049073374 N·m。另一个已经驻定的3010加弦场与独立W2九项响应均过，膜能差.468158%、中面差.008318%。这些原结果直接采用，不重算W1、W2、加弦场或它们的天然矩阵；原较粗canonical曲线在该角的膜能差仍保留为历史精度说明。本次没有把单点替换成一条新连续历史。
+[第 5–10 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch254_six_local_membrane_directions_and_accepted_phase5_4f20805d.md#L5-L10) · 1454 B · SHA-256 `09ad705a324a4b3cfe7efecaa6c69032f8cdae022c6347b386d572780b11da2c`
 
 ## 唯一新数值请求
 
-在H080自由端270°原真实场的正肩中面峰q=.003194062189534906处，对两指对应的材料方位0与π各加一个C³窗的三个笛卡尔位移，共六列。壳物理坐标3015→3021，原3009壳允许方向增至3015，另两弹簧坐标仍是原两个，总允许方向3011→3017。原H0/W、六行姿态条件、完整同场壳及接触梯度、原25环接触权重保持。新增功、缺的天然交叉及真实校正之后，仍用原G5×4096与48×512全表面网逐量比较。新场是否需要再加积分或表面网，依据实际新结果决定；不继承旧场的8192判定。
+[第 11–14 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch254_six_local_membrane_directions_and_accepted_phase5_4f20805d.md#L11-L14) · 635 B · SHA-256 `ec1c6ee7a26d721269885a9de1f33e9c93e15f3d6f226713e5b09596822f55b3`
 
 ## 原规矩与范围
 
-R59两个仓库实际main pull在2026-12-06 07:41:01.884896和07:41:04.767883 UTC完成，根README与已读版本相同。报告仍保护原第1–10节、完整11.7尾部和20个图引用。16个握持首圈的当前已接数仍为256；本次单点及松手均不增加它。每个文件与原来源见同批小清单。
+[第 15–17 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch254_six_local_membrane_directions_and_accepted_phase5_4f20805d.md#L15-L17) · 347 B · SHA-256 `568ae487758a056bd4474bd3f3b12116d0d6e0818148dcf54a455dc9747d60c7`

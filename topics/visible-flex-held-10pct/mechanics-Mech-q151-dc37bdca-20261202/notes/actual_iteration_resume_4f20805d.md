@@ -1,19 +1,9 @@
 # 方位历程中实际迭代状态的续算
 
-会话：Mech-q151-4f20805d-20261202。
+原页 3569 B，全文 SHA-256 `7851ff68a2954bf9d9839cf040da28268607bfb17e64ee23aa97e88768ee7c6f`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/actual_iteration_resume_4f20805d.md)
 
-适用于已经签名的 H150 与 D150 方位历程。该补充只为数值预算或时间预算中断保留已算的源梯度和 BFGS 逆近似，不增加物理计算任务，不改变原来的壳模型、控制量、节点前驱、驻点门或相邻差门，也不把逆近似解释为变形态稳定性。
-
-原始物理校正器是 scripts/amplitude_multithickness_source_corrector_4f20805d.py，SHA-256 为 7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8。原程序在每次接续时会再次计算所恢复形状的源梯度，并从当前切线重建首次逆近似。新增缓存从下一次真实接续起工作：仅在原校正器的两个时间停止处或迭代预算耗尽处，保存当时已有的 E、g、inv 及实际形状哈希；不会推算或制造过去未保存的迭代矩阵。
-
-恢复需要节点合同、实际前驱、原物理参数、源积分布局、形状哈希、向量维数和载荷单位一致。梯度读回还核对 NPZ 和原始数组哈希；逆近似另要求受控截面基 D 的所有位完全相同。若仅 D 改变，仍可复用同物理坐标的源梯度，逆近似按原程序重新生成。缓存未写出、校验不符或空间不足时，照原程序求值；这不会放宽任何物理门。缓存预留 2 GiB 磁盘空间，写入临时文件后替换；原有形状和材料迹断点先已保存。G3 校正合格后删除该点不再需要的数值大阵，保留小的实际使用回执，随后仍执行原 G5、量值和后续物理检查。
-
-运行时只在原 correct 函数中插入缓存读写，且逐项核对原语句位置。把这些插入和两次缓存读取替换撤回后，AST 必须与原函数完全相同。既有 BFGS 更新、下降方向、线搜索、非负瓣幅、约束、余力和源检查语句都保留。源函数文件字节不变；新的执行入口和适配函数哈希单列在 cache_driver.json 中，恢复时的原物理身份不重写。
-
-原始梯度和逆近似大数组只随 Actions 实际工件保存。仓库仅保留本脚本、后继实际参数、运行编号和输出哈希。该文件描述数值执行方式；采用它的真实运行、复用次数、节省的源调用和是否发生缓存回退须由运行回件给出。当前没有预设加速比例或新增收敛结果。
-
-原0.6 mm的5°与2.5°历程使用 amplitude_canonical_F5_thickness_history_4f20805d.py（04ca5ad2…），保留该原入口及其原参数和完整前驱合同。新增执行入口也接受这两个实际历程，但显式限为H150、0.6 mm；其他厚度仍使用已修复的对应原入口。其0.6 mm准备分支与已签恢复版逐行相同，其他厚度的材料分支不借此路径调用。
+[第 1–16 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/actual_iteration_resume_4f20805d.md#L1-L16) · 2803 B · SHA-256 `757f0e76d1646bf266d85d96075ab346dd3ea4150b1037e62d5239a998e1f65e`
 
 ## 本机执行核对（终端恢复后）
 
-2026-12-04（终端恢复后），对已提交适配器 `197f98d003a9baabefbf31a366bf61af2679489e3672ca913a3694cb4e17bc63` 实际导入并执行：逆移全部缓存插入后，源校正器 AST 与原件 `7a9fe60e…` 一致；同场保存的能量、梯度和 BFGS 逆矩阵逐位恢复；换约化基位模式只拒收逆矩阵；更换实际场、源布局、父节点和篡改可选 NPZ 均拒收。只在原 `G3_assessed` 状态清除缓存，停滞状态保留。这是可丢弃续算状态的执行核对，不增加壳平衡或收敛证据。原/适配 AST SHA-256 分别为 `497f9c2c79e3e5625440b6708c782cf89cf5bf7802d7dbf33d4aea41e564d2cc`、`55e5a7cfab52aff64e119497d06c9b14833f417409ddeffc8bc3b008e0c2d4bb`。
+[第 17–19 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/actual_iteration_resume_4f20805d.md#L17-L19) · 766 B · SHA-256 `c77c88fa6462383d0a45cbbeb2b888c17b755de826cb8236796e3023bc6cb3b4`

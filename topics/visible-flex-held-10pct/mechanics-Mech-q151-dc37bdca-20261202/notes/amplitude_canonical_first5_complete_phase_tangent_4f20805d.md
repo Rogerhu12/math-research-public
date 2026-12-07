@@ -1,31 +1,17 @@
 # H150、0.6 mm、首个 5° 实际平衡点的完整固定方位切线
 
-会话：`Mech-q151-4f20805d-20261202`。这是原工程目录内的补算请求；本文件没有提前给出新的稳定性数值或收敛结论。
+原页 4851 B，全文 SHA-256 `c35ae027393d77fb277a88db14d79aacaa048875bfdff6b96366ac189271d18a`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_canonical_first5_complete_phase_tangent_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_canonical_first5_complete_phase_tangent_4f20805d.md#L1-L4) · 224 B · SHA-256 `d433c54750052c831134228fc92ba25bfad554f8e704117617a15bffd56f1908`
 
 ## 已接受的父状态
 
-直接读取运行 `47256585748`、尝试 1、工况 `H060-explicit-native-canonical-F5-natural-and-first5` 的实际 3009 维场。源提交为 `ca222279b815f65abe86d23bbe06302b993d87ba`，Actions 工件为 `15809750471`，ZIP SHA-256 为 `61b6102ff394f4ac712216ef1f9e97012bd17e9a4e3274a29817967aaf01340c`。原入口 `amplitude_actual_canonical_F5_first_point_4f20805d.py` 的 SHA-256 为 `1c91cfc572c4a0c3be228b81fbdc3209221ee4ec35f2a7ab5b8f1624d5482f2c`。
-
-原 `point_result.json` SHA-256 为 `6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65`，原系数场 payload SHA-256 为 `a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542`。原有 G3、G5 力数组、单位天然膜/弯曲张量以及完整和保留空间的天然白化映射均按原签名读取；不重新求这个平衡点，不重新形成天然张量，不重新对天然张量作特征分解。
-
-原 G5 小结果为：瓣幅 `8.814425957779429 mm`，`C/C0=0.9818437582158652`，膜能 `0.000060400577850613555 J`，弯曲能 `0.0015429435222650647 J`，总能 `0.0016033441001156784 J`，力矩 `0.03604382311468505 N m`，最大表面应变 `0.0010873344485854003`，归一化平衡残差无穷范数 `1.1218346519768126e-6`。这些是上述父文档中的已有数，均不是本请求的新产出。
+[第 5–12 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_canonical_first5_complete_phase_tangent_4f20805d.md#L5-L12) · 1335 B · SHA-256 `5a2e6fb98f9093b656c42572b285b4a05857da5cad5976f3d13d6873752afc3e`
 
 ## 本次实际新增计算
 
-使用 `amplitude_canonical_first5_complete_phase_tangent_4f20805d.py`，参数为 `parameters/amplitude_H060_canonical_first5_complete_phase_tangent_4f20805d.json`，请求为同名 `..._job_4f20805d.json`。参数逐项签署原物理算子、恢复入口和本次完整切线算子的 SHA-256。
-
-控制仍是固定材料环的 `S(5°)=0`、`C>0`，瓣幅可自由变化；只去掉六个整体刚体自由度，没有逐点位移约束。完整物理系数为 3009，允许的固定方位切向维数为 `3009-6-1=3002`。采用既有 `amplitude_actual_deformed_section_4f20805d.py`，分别在原 G3、G5 规则上形成此实际变形态的全部 Hessian，再求完整允许空间的广义谱。
-
-每个源块的 Hessian 与独立解析 Hessian-vector 作用核对；两个真实可行物理方向还与中心差分的梯度变化核对。完成变形态切线时得到的能量和梯度同时与已归档的同场数据核对，用于防止错误移植；这不是重新松弛一个平衡点。稳定性符号使用原 `1e-7` 符号门槛及其原残差/弱模方向检查。G3/G5 的特征值差异单独列为诊断，不增加“相邻特征值相差 2%”验收条件。整体问题仍沿用原报告的相邻层级物理观测量 2% 门槛。
-
-接口审查已补上两个现有数值恢复措施：JSON 输出前只把 NumPy 标量转为对应的 Python 标量，防止自由瓣幅状态的布尔标量导致完整谱计算后无法保存；保存的物理模态采用既有 `amplitude_saved_section_coordinates_4f20805d.py` 的完整列缩放、带主元 QR 恢复到当前允许空间坐标，保留原未缩放物理重构误差门槛，不截掉任何方向。两项都不修改原物理算子，也不替代任何稳定性或平衡验收。
-
-只有两种源规则都实际完成且同号，才给出这个离散空间内一致的稳定性分类。正号不能替代后续相位点、材料相位方向细化或连续壳的收敛核对；负号需以实际保存的可行物理方向作为后续支路工作的依据。尚未计算的全周期、临界厚度和跳变结果不由本点外推。
+[第 13–24 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_canonical_first5_complete_phase_tangent_4f20805d.md#L13-L24) · 2142 B · SHA-256 `25af17b4cba020843f156920aa9fcf232cdfbedc8a4f8ca74f756c2e173d0b30`
 
 ## 续算和大数组
 
-完整物理 Hessian、已完成源块、两个物理核对方向以及完整谱先保存在 Actions 工件；超时后用 `--resume` 指向该实际工件接续。任务身份固定到原系数场、控制、源规则、天然物理参考、全部算子和参数 SHA。已完成谱直接读取，不再作特征分解；已完成源块直接复用。
-
-现有精确运行时恢复入口仍要求原十三个材料网格数组、三十九个完整额外材料方向和整体姿态矩阵的原 payload SHA 全部匹配，不放松任一身份门槛。匹配之后，本次仅把内存中这些已经观察到的数组压缩归档为 `native_coordinate_capture/accepted_arrays.npz`，附逐数组形状、类型和 SHA-256，以便后续精确恢复。捕获不再生成几何、不作天然积分、不作平衡求解。大数组只留在 Actions 工件，Git 中提交生成脚本、参数及小 JSON/CSV/图和哈希。
-
-本地验证仅检查 Python 语法、JSON、直接算子 SHA、父参数 SHA 以及原小结果文档 SHA。物理数值须等待实际 Actions 回件；不能把请求排入队列写成计算已完成。
+[第 25–31 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_canonical_first5_complete_phase_tangent_4f20805d.md#L25-L31) · 1150 B · SHA-256 `9660499942a64c338d951402ce3f35c8580f449120e6abc7c177cad679e941b0`

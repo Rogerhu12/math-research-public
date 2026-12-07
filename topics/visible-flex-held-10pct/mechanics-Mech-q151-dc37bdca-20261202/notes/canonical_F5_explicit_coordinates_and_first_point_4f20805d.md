@@ -1,36 +1,21 @@
 # 显式坐标恢复后继续真实 F5 首点
 
-会话：Mech-q151-4f20805d-20261202。工程计算；不改课题和研究会话文件。
+原页 4626 B，全文 SHA-256 `a66fa87c8dd718bd0bf405b642a1aa13738d5602a17efaa965aa11a55c49831c`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/canonical_F5_explicit_coordinates_and_first_point_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/canonical_F5_explicit_coordinates_and_first_point_4f20805d.md#L1-L4) · 139 B · SHA-256 `38bad48d74402e5f1b8aa4957f042d57779e92fd49026ba876b420fe54f244a0`
 
 ## 已发生的错误和保留的结果
 
-#62 的 run 47213375578（source 7c4c1360fe5800b57f072cd615f4410c2ccdc658）完成了固定解析材料 F5 空间的 16 组源采样审计，最大归一列六 jet 误差为 2.913225216616411e−13，低于原 1e−7 门槛。这项验收保留。它没有计算新的自然参考矩阵或平衡态。
-
-#70 的 run 47244827216 和 #73 的 run 47250893159 在恢复原生坐标时停止；两次均没有新增自然积分或平衡。#71 的诊断与 #73 的两次构造得到相同的当前 15 列和三角系数。#73 在同一个 NPZ 文件重读前后，13 个材料数组与全部六 jet 逐数相同，因而缓存内存布局并不是已观察到的差异来源。原 #62 没有保存 120 个三角系数实数和质心，只有哈希；不能从哈希恢复它们，也不能把当前值假称为旧值。
-
-实际诊断文件：
-
-- results/runs/47247251839/extension-1-H060-canonical-F5-exact-source-replay-diagnostic/output/source_identity_replay.json，22652 B，SHA256 ed2101729ef31d6b12d9bb00a59e04cd0483aa73c2a7792648bb2aae8ffa2f34。
-- results/runs/47250893159/extension-1-H060-canonical-F5-exact-native-replay-and-first-physical-point/output/canonical_native_coordinate_replay.json，29579 B，SHA256 01ea1f212fce1dab626dc7b4b417a9a34f537c55a4e97e2aeb08abe8a0f7f762。
+[第 5–15 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/canonical_F5_explicit_coordinates_and_first_point_4f20805d.md#L5-L15) · 1325 B · SHA-256 `aa59d267328fc1897172ac66743d01264c451fc9882ed858078c493cff462b57`
 
 ## 继续计算的坐标约定
 
-把 #73 实际测得的三角系数、质心、原生材料数组身份及当前 15 列身份保存在小参数文件 amplitude_canonical_F5_explicit_native_frame_4f20805d.json。此后直接恢复这一显式坐标，不再依靠重新执行 Gram–Schmidt 获得同一舍入结果。
-
-15 个原始方向是三刚转、B−A 以及十一条固定材料标记的 F15−A；三角变换对角正。另 24 个原始相位方向由同一个已签名的可逆相位图组合。改变三角坐标不改变这些解析方向与 2970 个 Cartesian 主体方向的共同跨度。刚转中心改变只增加常平移；主体中 Y00 的三 Cartesian 分量表示这些平移。脚本在实际原生基上核该常量和导数，并保留原材料环、方位及刚体规范。这里说明的是计算空间的关系，不把有限精度核对称为连续体证明。
-
-旧原生 15 列的逐字身份仍明确为 false。旧候选向量不移作当前初值。此次首点直接用当前坐标内的解析 F5 种子，前驱为自然 A；在相同 5° 条件下以真实源能和梯度求平衡。旧 one-F5 的已经验收数值只作结果比较，不重新求解。
+[第 16–23 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/canonical_F5_explicit_coordinates_and_first_point_4f20805d.md#L16-L23) · 1192 B · SHA-256 `a1cdfbcf3808d4a5cd902364e5427cd52a1b831e13e977bd37d33096c9aca12f`
 
 ## 数值复用和本次必须计算的量
 
-签名的膜、弯自然矩阵只复用左上 2970×2970 的相同主体块。旧 15 个额外方向的行列全部弃用；当前 15+24=39 列的两个交叉块和自身块均实算。在必须进行的 328 块 G3 自然积分内，顺便把当前 39 个归一列与独立原始解析字段组合逐列、逐 jet 核对，仍用原 1e−7 门槛。检查进度与自然积分游标同时保存，可从真实前缀续算。无需重跑已经接受的 16 组解析空间遍历。
-
-同一遍历保留原 2e−8 物理 HVP 核对，包括被复用的整个主体方向作用；矩阵完整性、正性、白化与刚体规范检查均保留，未截断特征值。只有当前矩阵和列通过这些检查，才能进入 5° 平衡修正。G3/G5 一阶门槛仍是 2e−5；既有相邻物理量门槛仍为 2%。本次只有第一个实际新平衡点，没有预报整圈、厚度或收敛结论。
+[第 24–29 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/canonical_F5_explicit_coordinates_and_first_point_4f20805d.md#L24-L29) · 945 B · SHA-256 `d320bff9eb688fe62b9f8292948d23bcf7ced182205f65c858ebf20fa8277def`
 
 ## 复现入口
 
-通过本会话现有 GitHub Actions 工作流提交 parameters/extension_jobs_canonical_F5_explicit_frame_first_4f20805d.json。物理源由签名参数和已提交 manifest 定位；新增大数组仅存在 Actions artifact，JSON 记录生成脚本、参数、父来源和哈希。实际 run 号由工作流回件补入，不使用虚构的将来 producer。
-
-终端在 2026-12-04 02:48 UTC 的实际探测仍返回 HTTP 502，故按根 README 的普通 UTF-8 小文本后备方式保存此次源码；没有二进制编码、分片上传或借用他人会话。两仓实际 partial clone 和 pull 已由本会话 read-only job 144773836327 完成，公仓 02:39:10 UTC、私仓 02:45:31 UTC，根规则 blob 均未变。
-
-恢复身份只包括冻结参数、物理数组和原始源身份。条件数、重新读得的近零控制量以及被弃用旧额外方向的数值布局仍完整记录，但不以它们的舍入末位人为划分新任务。实际源梯度、几何与 HVP 门槛没有改变。
+[第 30–36 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/canonical_F5_explicit_coordinates_and_first_point_4f20805d.md#L30-L36) · 1025 B · SHA-256 `0b55ad182bc174ea56e89087d0c7519db58be6c342410a54574f599be981c987`

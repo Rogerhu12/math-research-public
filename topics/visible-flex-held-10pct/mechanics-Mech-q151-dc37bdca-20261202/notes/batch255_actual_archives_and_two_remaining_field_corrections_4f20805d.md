@@ -1,20 +1,17 @@
 # 255：实档接收与两处尚缺的工程量
 
-会话：Mech-q151-4f20805d-20261202。
+原页 3023 B，全文 SHA-256 `a261d048da023e913e85b538bfc750e9673e8061fb14125f5d849588ad513547`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch255_actual_archives_and_two_remaining_field_corrections_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch255_actual_archives_and_two_remaining_field_corrections_4f20805d.md#L1-L4) · 90 B · SHA-256 `1873ed9dc00db341091cc2ff3cac0b9a58adcc734a7522876748c004da691d72`
 
 ## 本次采用的实际数值
 
-原247运行 `47615756103` 的H020真实2.5°历史力矩峰已完成新增36材料方向。它是去程160°、第64控制，父控制为157.5°。3009→3045物理坐标、固定S后3038允许方向下，原场已满足两源余力门槛，无物理校正。G5：C=6.701909868604449 mm，总能.0007787072964363275 J，膜能.000011847994175984511 J，弯能.000766859302260343 J，力矩−.003381501427683954 N·m；中、外、内面绝应变峰为.0002375687316514797、.0012510320584433474、.0011688693891578378。双源9/9与空间9/9通过2%，最大相对差分别.0112197%与.0000028389%。原生产提交9c726aa8199e5d8dc3e6a826f1a629035a1bae89，原发布a0f6c370d5a74f16420ae22084c18d5d9723c10a，归档15977053396。正式接收器从完整原manifest与实际响应重演，保留真x和两g的签名；JSON/CSV一并提交。
+[第 5–8 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch255_actual_archives_and_two_remaining_field_corrections_4f20805d.md#L5-L8) · 877 B · SHA-256 `bf89fbdee5f85505c4e087de3a81b09063dae81a0524ffa1b83d8a9b382412dd`
 
 ## 两份不重积分的原档
 
-1. H080弹性握腰、两极同步，原246运行47615121425的实际归档15976468939。逐点核原19点、真实中间父链、每个639维壳梯度、两个弹簧及实际加载角；只有原归档真有145个连续控制并返回零角，才记录完整首圈。未读取前不改256个已接握持点的统计。
-2. 60°、M11原238运行47600992866的实际归档15976573634。按保存的井、鞍和源积分游标读取，是否形成两根取决于实际结果；作业成功退出不替代两根的记录。已保存数组不重新求解。
+[第 9–13 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch255_actual_archives_and_two_remaining_field_corrections_4f20805d.md#L9-L13) · 587 B · SHA-256 `2989ffe9e61a53731e1eed9aa1c3213e8cd6752ac97d188ccad3ac3be3a98756`
 
 ## 两处新场计算
 
-H020弹性指、下极自由295°：原同一x,d在G5×4096的真实余力2.0588997147388704×10⁻⁵略高于2×10⁻⁵，继续标未通过。直接绑定其完整4096梯度和能量，保留原壳H0/W、六行及双弹簧；最多先作两次以原H0和当前接触/弹簧刚度提出的真4096 Armijo步，必要时回到原当前变形切线校正。新同场再核G3×2048、G5×2048和48×512的三面峰，原门槛不变，在全谱步骤前返回。
-
-H010固定30°、C自由的正幅低井：保留原3735坐标、3728允许方向的已驻场及两原梯度。使用原3711→3975自然矩阵的明确父索引，在原24材料列仍保留的条件下增加264个经向和36个材料方向，得到4035坐标、4028允许方向。已经测定的3975和3735矩阵、3009×36及36×36块直接复用，只补264×24和990×36两种交叉，并作两次全矩阵Hessian作用核对。新增两组虚功分别输出；最终工程量只作这个联合相邻空间的比较，不把一个联合结果单独归因为任一方向。C仍为自由正幅，只固定S与六个刚体条件，不作逐点位移约束。
-
-所有原件的提交号、字节数与哈希列于同批清单；本次读取/计算请求尚不代表新结果已通过。REPORT只增加实际H020峰值，与既有H010/H080两个峰的同类逐量计数为27/27，完整原历史仍保留原等级和来源。原第1–10节、11.7尾与20个原图引用已核保持。
+[第 14–20 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch255_actual_archives_and_two_remaining_field_corrections_4f20805d.md#L14-L20) · 1469 B · SHA-256 `428774d3dbf6b0252deb036f758e41bd691e0062c70d5119dde41dca1079b5bf`

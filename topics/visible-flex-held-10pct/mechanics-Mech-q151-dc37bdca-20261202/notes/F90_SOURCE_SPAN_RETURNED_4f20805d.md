@@ -1,34 +1,21 @@
 # H150、h = 0.6 mm 的 F90 固定场路径读回
 
-原生 K17/M5 路径的 25 个保存场取自工件 15645460880。此次在每个半壳完整的 855 个原始肩部跨度上分别采用三点和五点高斯，帽区分 16 和 32 段，角向均取 128 点。作业 144042716100 已通过制造算例、断点恢复和损坏输入自测，完成 G3 的 436 块和 G5 的 742 块。两级都从规定的 F90 开始，经第一个原生满幅松弛场，沿逐段线性位移插值走到零幅。本次没有重新求驻点。保存的场和有限积分路径不足以确定连续的能量极小值曲线或真实逃逸能垒。[原作业状态](../results/runs/47044728558/extension-1-F90-source-span-g3g5-H150-five-figures/output/F90_source_span_five_figures_status_4f20805d.json)
+原页 5794 B，全文 SHA-256 `b69ea0106aafd426cba968c407ab28d14bb32aa15d39d588aed4c10bf06d0db2`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_SOURCE_SPAN_RETURNED_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_SOURCE_SPAN_RETURNED_4f20805d.md#L1-L4) · 784 B · SHA-256 `866c99cd105e0ad911d0472cd31e8ec8f9167be627ac51d98aee40b5059d49d4`
 
 ## 参考能量与首段
 
-规定 F90 的已接受参考为 0.16874512124234298 J。两条有限积分规则的全时间能量上界均等于该规则自己的 F90 起点值。此前均匀细积分的上界相对参考高 5.81186847×10⁻⁵ J。此次 G3 比参考低 7.23323623×10⁻¹¹ J，G5 比参考高 4.89053242×10⁻¹⁴ J。G5 的正差仍大于事先规定的 4.79602480×10⁻¹⁵ J 舍入容差，因此相对已接受参考的严格判定为未过。[两规则的固定场比较](../results/runs/47044728558/extension-1-F90-source-span-g3g5-H150-five-figures/output/F90_source_span_blocks/compare-G3-n128-G5-n128.json)
-
-| 指标 | G3、128 角点 | G5、128 角点 |
-|---|---:|---:|
-| 各自 F90 起点及全时间能量上界（J） | 0.16874512117001061 | 0.16874512124239188 |
-| t 分为 16 段后可证明不增的子区间 | 399 / 400 | 399 / 400 |
-| 首连接全部 17 点的最大采样导数（J） | −1.03391505×10⁻⁵ | −1.03391560×10⁻⁵ |
-| 首连接连续时间导数上界（J） | +8.76642807×10⁻⁵ | +8.76643050×10⁻⁵ |
-| 其余 24 条连接的最高能量上界（J） | 0.16690339233165732 | 0.1669033923982553 |
-| 全路径在积分节点上的最小面积比 | 0.99934386974 | 0.99934386237 |
-
-首连接的 17 个采样导数均为负，唯一未能证成不增的子区间为 `t ∈ [15/16, 1]`。G5 下其余 24 个连接的能量上界至少低于已接受参考 0.00184172884409 J。时间导数的包络只适用于当前有限空间积分。[G3 终值](../results/runs/47044728558/extension-1-F90-source-span-g3g5-H150-five-figures/output/F90_source_span_blocks/G3-n128/complete.json)、[G5 终值](../results/runs/47044728558/extension-1-F90-source-span-g3g5-H150-five-figures/output/F90_source_span_blocks/G5-n128/complete.json)
+[第 5–19 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_SOURCE_SPAN_RETURNED_4f20805d.md#L5-L19) · 1795 B · SHA-256 `0d9dc7e3153dfc9f5d7cd1e3713230adc62058dc243b14cd8d901fcedcc1c08c`
 
 ## 相邻空间积分
 
-25 个连接、每段 17 个时间点共 425 次比较。总能、弯曲能及三类一阶能量导数全部通过按细值绝对值作分母的 2% 门。总能最坏相对差为 8.56×10⁻¹⁰。膜能有一个不通过点，位于规定 F90 起点。G3 和 G5 分别为 1.80226702×10⁻¹³ 和 1.63211199×10⁻¹³ J，绝对差 1.70155031×10⁻¹⁴ J，相对细级为 10.42545%。梯度积分与端点能量差的数值余量在 25 个连接上的严格相对比较均未过。G5 这些余量的绝对峰值为 3.92047506×10⁻¹⁶ J。原先均匀规则的近零失败仍保留。[小汇总与逐项统计](../results/F90_source_span_returned_4f20805d.json)
+[第 20–23 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_SOURCE_SPAN_RETURNED_4f20805d.md#L20-L23) · 696 B · SHA-256 `712d61558dfec977dde1e7f2c9dbb0a4fc1506ace12390c44ccc139a48e67774`
 
 ## 尚需检验的固定场
 
-1. 仅细分首连接的最后 1/16。沿用同一原生满幅场、规定 F90 和已有 G5 全段二阶导绝对界 0.006802271432815043 J。在未决区间计算新的中点导数，用两端导数均值加半个 Lipschitz 界乘区间宽度作为上界。只继续细分仍有正上界的子区间，记录各点实际导数和最终区间证书。首段预算之外的 399 个已证子区间不需要重复计算。
-2. 角向 128 → 256 的第一批只读规定 F90、首个松弛满幅场和首连接未决区间。若需核径向普通总能与弯能最坏原位，再加最后零幅场的端点。分别保留膜、弯、总能及首连接导数的独立角向误差。由此得到的是指定场的角向检查。整条路径的角向接受仍需覆盖其他场或严格界定其误差。
-3. 对规定 F90 的第一基本形式与自然 A 的参考度量，在相同源节点记录 Gram 矩阵逐分量误差及面积权重。先用更高精度点积与补偿求和复核同一组浮点切向量，再按原几何表示检查能否解析证明对应度量相同。这样可区分点积、求和舍入与输入几何截断。近零膜能和参考上界的符号均保留原值，是否可作严格判定取决于得到的误差界。
+[第 24–29 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_SOURCE_SPAN_RETURNED_4f20805d.md#L24-L29) · 1272 B · SHA-256 `588e0f513e172de6fa9d898f2f313758cf752247b8d86f661c1eac09a8fa8854`
 
 ## 图与清单发布
 
-五套实际小表共含 1,620 个 K17 原生状态。此次新生成 h = 0.8 mm 分项能量图和五厚度相位曲线。另由同一次正常 Git 提交将本会话 progress16–21 的六份增量回执写入来源清单，新增九个键，无异值覆盖或延后项。新清单 SHA-256 为 `34906ccbe5bfc83625662f2bbc6074588350bc5eef8c06ecf79f80582bb60663`。小汇总复核了十份文本的实际字节，其中包括终块摘要。NPZ 与 PNG 的字节哈希来自生产回执。[h = 0.8 mm 三项能量](../results/runs/47044728558/extension-1-F90-source-span-g3g5-H150-five-figures/output/returned_figures/q151_amplitude_H150_h080_K17_4f20805d.png)、[五厚度相位曲线](../results/runs/47044728558/extension-1-F90-source-span-g3g5-H150-five-figures/output/returned_figures/q151_phase_only_H150_h010_H150_h020_H150_h040_H150_h060_H150_h080_K17_4f20805d.png)、[清单发布回执](../results/runs/47044728558/extension-1-F90-source-span-g3g5-H150-five-figures/source_manifest_merge_4f20805d.json)
-
-从工程目录运行 `node scripts/F90_source_span_returned_4f20805d.mjs /tmp/F90_source_span_returned_4f20805d.json` 可复现小汇总。[实际汇总脚本](../scripts/F90_source_span_returned_4f20805d.mjs)
+[第 30–34 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_SOURCE_SPAN_RETURNED_4f20805d.md#L30-L34) · 1247 B · SHA-256 `9c66359562be60221d542942d1faee7b238b91b033bc9632112a7acff4ec9260`

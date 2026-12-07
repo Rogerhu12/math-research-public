@@ -1,61 +1,25 @@
 # H150、0.6 mm、方位 5°：原实际平衡的完整切线与材料数组读回
 
-会话 `Mech-q151-4f20805d-20261202`。此次补齐的是已接受首个 5° 平衡点的稳定性检查，没有重求这个平衡点。**在当前固定真实 F5 材料字典的完整有限空间里，这个正瓣幅、只规定方位的平衡是局部极小的数值候选。**两套源积分都没有检出负模或未分辨模。此结论仅限这个场，不代表后续相位都保瓣，也不替代厚度阈值和空间加密。
+原页 5892 B，全文 SHA-256 `c25e15132e77099f8b3d52cb0a753d433fdc1dc083093832920001861e115177`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.md#L1-L4) · 522 B · SHA-256 `c4c56706141363f854711e8ef6fb7a23098f788880cba9fb47f05f789341366d`
 
 ## 同一实际场、同一控制
 
-原平衡来自 [47256585748](https://github.com/Rogerhu12/math-research-public/actions/runs/47256585748)，源提交 `ca222279b815f65abe86d23bbe06302b993d87ba`。实际系数 SHA-256 为 `a23f5d9d7abdf13fb1455d3fd3d3fa1660e22f226572dc4e83c8f37594472542`，原平衡文档 SHA-256 为 `6233326f8d35befdee1f1d366592c36c9bd615210054829a00ebc83ff5208a65`。本次稳定性入口在读取原系数、原完整自然参考及原梯度后工作；原有数值没有改写。
-
-控制仍是材料二次谐波的 S=0、正的 C 自由，只去掉六个整体刚体自由度，无逐点位移固定。总物理系数 3009，完整固定方位切线为 3002 维，包含幅值变化方向。
-
-| 原 G5 平衡量 | 值 |
-|---|---:|
-| C0 / C，mm | 8.977422205948898 / 8.814425957779429 |
-| C/C0 | 0.9818437582158652 |
-| 总能 J | 0.0016033441001156784 |
-| 膜能 J | 0.000060400577850613555 |
-| 弯曲能 J | 0.0015429435222650647 |
-| 力矩 N·m | 0.03604382311468505 |
-| 最大膜应变 | 0.00017690307412174754 |
-| 最大表面应变 | 0.0010873344485854003，即 0.1087334449% |
-
-上表直接取原平衡记录。0.6 mm 的这个起步状态保留约 98.18% 的初始瓣幅；不能据此把 30°、45°、60°或 90°的幅值控制结论外推回来，也不能据此把整条方位驱动曲线称为已完成。
+[第 5–23 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.md#L5-L23) · 1344 B · SHA-256 `1ef208b6fab2ee4dbbcdeb85367df3058a6ba8ffe5be22081bf6b84884987f8b`
 
 ## 新完成的完整切线
 
-本次源是 [47289328048](https://github.com/Rogerhu12/math-research-public/actions/runs/47289328048)，源提交 `38d7711485f948b7836353b7e193af361e4132a4`、作业 `H060-canonical-first5-full-fixed-phase-tangent-G3-G5`。计算入口 `amplitude_canonical_first5_complete_phase_tangent_4f20805d.py` 的 SHA-256 为 `153d4d97cb52db24172ef53d0044c55976a7ec79d876d692dd9ca6d5e3a4be66`，参数哈希 `6f183f1f56f54c80d93dffcac548b697c8d0322501c4bc1bda9189d04b27e882`。
-
-| 实际源规则 | G3 | G5 |
-|---|---:|---:|
-| 完整实际变形切线源块数 | 328 | 556 |
-| 允许方向数 | 3002 | 3002 |
-| 广义最小特征值 | +0.2074241048552026 | +0.2074241051176677 |
-| 广义最大特征值 | 4.754992052872321 | 4.754992054137834 |
-| 最低特征对相对残差 | 1.5268222445563432e-11 | 1.7368844944250304e-11 |
-| 独立局部 HVP 比较最大相对差 | 3.1163205903582943e-13 | 3.5486628544813533e-13 |
-| 完整梯度相对原保存梯度的差 | 0 | 1.255946105668532e-14 |
-| 负模 / 未分辨模数 | 0 / 0 | 0 / 0 |
-
-仍用原谱符号分辨门槛 `1e-7`。最低模态的物理坐标通过保留全部 3002 列的列尺度化主元 QR 重建，原绝对重建门槛不变，实际误差分别为 `1.2065402101841156e-15` 和 `8.912116096852978e-16`。原始自然矩阵只作正定度量，不把自然刚度的正定性冒充变形后的稳定性。完整变形矩阵的独立 HVP、中心差分、对称性和原驻定门均沿用原实现；未添加“特征值相邻差 2%”这一新门槛。
-
-接收脚本实际解读两个 `complete_spectrum.npz` 中全部 **6004 个特征值**、两个最低物理模态、控制行和六行刚体规范，核对 NPZ 字节与每个原始数组哈希、排序、维数、符号计数和保存的模态约束。它不重新求特征值。具体逐项数据在同名 JSON 和双行 CSV 中。
+[第 24–42 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.md#L24-L42) · 1877 B · SHA-256 `6063ac301c215d2ce698c4868e22284661b620570a19a9b09311e63eb20b5f64`
 
 ## 原材料网格恢复
 
-这个运行还保存了 53 个已验证的原坐标数组：13 个网格量、39 个固定材料附加列和六行规范矩阵。接收端逐数组核对原始哈希、形状和 dtype；大 NPZ 采用逐数组流式读取以控制内存。它们只保存在 Actions 产物里。
-
-此外，原 48×128 缓存 `ritzgrid6_48_128_0.05000_2.npz` 真实捕获，大小 14557000 B、SHA-256 `5a6eccc3d5ec227e686a99b563a9b1d22106544215416e78431881f0fd811e40`。接收端直接读取原 NPZ，确认十二个保存数组与官方原始 payload 哈希一致，再与完整字典的网格逐数组相等。四张材料片的 200/32/200/32 个经向节点及其完整材料样本，分别与历史载体 `phase_F1p875.json`（SHA-256 `ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051`）一致。
-
-这里的历史一致范围明确是四张原材料样本及其径向节点；其它缓存量的哈希是本次实测。原 W1 的后续恢复可用这个真实缓存接回已完成的 2937×2937 自然矩阵，但其独立物理 HVP 和白化验收另有自己的运行。本接收不宣称 W1 已恢复成功，不重组其旧源块。
+[第 43–50 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.md#L43-L50) · 1168 B · SHA-256 `4d730e399a5e57700e05a78daf4afcc4e5e256e3039edf9ed6093f19666d1c3a`
 
 ## 复现与保存
 
-原产物 `15820922454` 为 704669874 B，ZIP SHA-256 `7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b`。源运行的 `run.json` 为 105359 B、SHA-256 `a5c1b433fe4592e2e3218f29c038ec56ade454a41bcda71e2e5dd8528f5c47f9`。参数文件列明全部绑定；完整原数组不入 Git。
-
-在本工程目录中运行：
+[第 51–61 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/amplitude_H060_canonical_first5_complete_tangent_received_4f20805d.md#L51-L61) · 981 B · SHA-256 `d7c21c37b279785d85475ad9a252da9b07f0357d500cbe9be6979ca1d6efba5a`
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python scripts/receive_canonical_first5_complete_tangent_4f20805d.py --plan parameters/receive_H060_canonical_first5_complete_tangent_4f20805d.json --plan-sha256 427bba19409c23104616196e77ba9367989286f3f3785e7b4df22dc9056c002a --base . --archive /path/to/15820922454.zip --out /path/to/received
 ```
-
-本接收的新增几何、积分、平衡和谱计算数均为零。相邻源积分的相同符号与完整模态检验支持当前有限空间中的稳定性判断，不能提升为连续薄壳的数学证明；方位步长、其它相位、厚度和空间加密按各自实际场继续验收。
