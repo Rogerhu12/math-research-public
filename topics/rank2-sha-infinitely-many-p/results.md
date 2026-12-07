@@ -4,6 +4,14 @@
 
 ## 本会话后续独立研究笔记
 
+- [原惰性四系数的三固定极点有理primitive](notes/2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md)：保持完整E[p²] Teich投影的特殊纤维公式；根正独立复核，不以固定极点推无穷p非零。
+- [degree26旧rankzero来源的完整谱](notes/2026-12-07-the-entire-degree-twenty-six-source-of-the-rank-zero-logarithm.md)：五维完整M7谱分开唯一已知非零log线与其它非零质量。
+- [37两条rank2线和共同theta因子](notes/2026-12-07-two-rank-two-lines-at-thirty-seven-and-their-common-theta-factor.md)：固定E37/E37³、独立点和degree74完整谱；[两原Katz平方及通常Selmer界](notes/2026-12-07-the-ordinary-katz-square-and-full-selmer-bound-for-both-rank-two-lines-at-thirty-seven.md)保37/2/3全部局部数据，待根全稿审核。
+- [原二阶Heegner的完整Cartan trace morphism](notes/2026-12-07-the-full-nonsplit-cartan-trace-morphism-for-the-original-second-heegner-derivative.md)：完整C_m平均、p-saturation及任意frame本原，原CM frame仍未付。
+- [真实二阶差与原height spectrum](notes/2026-12-07-genuine-second-differences-with-the-original-heegner-height-spectrum.md)：说明同类jets和极限谱不能单独付原二阶商。
+- [原二阶值到正密度一次供体](notes/2026-12-07-from-an-original-second-heegner-value-to-a-positive-density-of-first-derivatives.md)及[全部一次导数的同一整交替标量](notes/2026-12-07-one-integral-alternating-scalar-for-all-original-first-heegner-derivatives.md)：全Selmer与层兼容新研究稿，根正复核；无穷p标量非零未证。
+- [regular惰性素处原未平方Heegner高度](notes/2026-12-07-the-exact-unsquared-heegner-height-at-a-regular-inert-prime.md)：实际(r,d) Shapiro类与一次W_d的原归一比较，新研究稿待根独立审核。
+
 - [原六sigma与全部异常锥](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)：完整I_gen公式；p=13873双递推公开run47713237104成功。
 - [原有限Fourier及超几何取系数](notes/2026-12-07-fourier-multipliers-on-the-complement-of-the-six-original-cones.md)：保住两真实log矩，固定Fermat项严格消去；独立校准与原判据一致。
 - [degree-p同源与native Cartier](notes/2026-12-07-the-degree-p-isogeny-and-cartier-polynomial-of-the-original-generic-integral.md)：原I_gen落E17上六维exact primitive的最高项，系数仍随p。

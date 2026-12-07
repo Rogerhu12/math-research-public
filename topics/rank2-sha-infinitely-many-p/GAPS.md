@@ -4,6 +4,20 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 原惰性plus四系数与完整特殊纤维（R1229）
+
+[R1229](results/R1229-four-native-coefficients-for-the-inert-plus-quadratic-term.md)已为K=Q(i)/Q(√−3)的原rank≥2 CM曲线付原Gauss相位、plus插值和整个通常Selmer控制。固定原生有理函数G在真严格LT坐标Y的系数给q=p²、g_i=bar c_((i+1)(q−1))：
+$
+g_0=0,\quad g_p+g_1=0,\qquad
+B_p=g_{2p}+2g_{p+1}+g_2+2g_1\ne0
+\iff[T^2]L_p^+\text{为单位}.
+$
+此时整个通常Sha[p∞]=0。通用p=5/7/11多项式及E39,p=7的1152轨证书均由根独立实际运行；它们不提供无穷p的量词。**当前充分命题是固定E39或固定有限CM族的实际B_p在无穷不同惰性p非零。**
+
+[三固定极点primitive](notes/2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md)研究稿把同一B_p改成E[p²]上原Teich群概形投影eΔG在明确有理primitive R的四系数；严格μ4/μ6等变及原两低位消掉换坐标误差，eΔ仍须完整保留。根正复核；固定极点不使p变投影或下标自动消失。
+
+[37新有限族](notes/2026-12-07-two-rank-two-lines-at-thirty-seven-and-their-common-theta-factor.md)与[两原Katz平方门](notes/2026-12-07-the-ordinary-katz-square-and-full-selmer-bound-for-both-rank-two-lines-at-thirty-seven.md)已另换固定rank≥2输入；其无穷p原中心非零仍缺，局部全稿待根审核。Heegner的[完整Cartan trace](notes/2026-12-07-the-full-nonsplit-cartan-trace-morphism-for-the-original-second-heegner-derivative.md)已保原C_m平均，但原CM frame没有从任意frame本原性中付出。[同一μ_p研究稿](notes/2026-12-07-one-integral-alternating-scalar-for-all-original-first-heegner-derivatives.md)明确所有原一阶Heegner供体共享一个整交替标量；还须证明它在无穷p非零，当前根核全Selmer及层兼容。
+
 ## 原源的无平移秩零卷积（R1228）及新输入
 
 [R1228](results/R1228-the-original-source-as-two-unshifted-rank-zero-products.md)已在原 $B=1$ 相容frame完整证明

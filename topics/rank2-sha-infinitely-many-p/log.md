@@ -312,3 +312,9 @@
 ### 2026-12-07 04:54 UTC — R1229：原惰性signed二次首位的四项公式
 
 正式登记固定原CM有理函数的四LT系数判据。根逐式复核原Gauss sum、PR原plus插值、通常Selmer精确控制、野迹different=(p)、尾界、height-one小球收缩及两lower消元；又独立实际运行通用p=5,7,11证书和E39,p=7全部1152旧导子轨道，六项(0,0,5,0,3,5)、B7=2均一致。非零四项给原plus二次系数为单位，继而整个通常Sha[p∞]=0；未把零首位当全系数零，未把有限校准或高度经验式当无穷p结论。原p相关input已仅留严格LT坐标与四个下标，固定有理源保完整CM角色。
+
+### 2026-12-07 05:00 UTC — 补记实际04:35同步并更新全题读点
+
+只读工作流run47750273695/job146401274655实际于04:35:02 UTC完成部分稀疏clone及pull --ff-only，读点c115bbd08a9ef36971acf1028f108b83a5f46d74；请求50057e2de4fd0055daf710b69aaa7c8b2a704001，从b34b8bc23309cb9e17e9ab7d24eccba8047f9423两README diff空，根按实际HEAD复核blob b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。工作树干净，.git66MB、本题77MB；下次实际pull≤05:35 UTC。04:55本地exec重试仍不可用，继续用已授权远端git和最新head CAS提交，没有使用或保存用户令牌。
+
+逐字归档旧HANDOFF，压缩新交接并加入R1229正式结论、待独立审核的特殊纤维primitive、37新有限族及Heegner完整Cartan/μ稿；同步open/GAPS的准确横向非零缺口。新增读数与等价量不作为主目标完成。
