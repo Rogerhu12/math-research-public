@@ -1,0 +1,60 @@
+name: Price the actual continuous reflected-cylinder family and its two macroscopic displacements
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/certify-a-continuous-marked-conformal-family-with-both-moving-rolling-torus-measurements.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bounds:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_even_part_of_the_actual_rolling_torus_conductivity_on_every_tangent_plane.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_a_real_straight_period_control_on_the_nonconvex_rolling_torus_together_with_its_area_and_both_macroscopic_motions.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_straight_period_control_and_its_actual_initial_and_terminal_geometric_margins.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Recover the preceding world-field exchange diagnostic without a new solve
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16096523846/zip" > diagnostics.zip
+          echo "07c3a013777872bff22e5d42580172077a2518666789ab31521e3e789cc4eb9d  diagnostics.zip" | sha256sum --check
+          python - <<'PY'
+          import json, zipfile
+          with zipfile.ZipFile("diagnostics.zip") as z:
+              hist=json.loads(z.read("full-world-training-history.json"))["history"]
+          print("PREVIOUS_WORLD_EXCHANGE",json.dumps(hist),flush=True)
+          PY
+      - name: Bound the altered rolling radius on every tangent plane and evaluate the global margins
+        run: |
+          cp 'topics/visible-flex-new-mechanism/scripts/r940_bound_the_even_part_of_the_actual_rolling_torus_conductivity_on_every_tangent_plane.cpp' paired.cpp
+          cp 'topics/visible-flex-new-mechanism/scripts/r940_certify_a_real_straight_period_control_on_the_nonconvex_rolling_torus_together_with_its_area_and_both_macroscopic_motions.cpp' sleeve.cpp
+          cp 'topics/visible-flex-new-mechanism/scripts/r940_price_the_full_straight_period_control_and_its_actual_initial_and_terminal_geometric_margins.py' margins.py
+          test "$(git hash-object paired.cpp)" = '0dbfed05e18b59fe266ef237fdcb52efb1d33584'
+          test "$(git hash-object sleeve.cpp)" = '3549313e3b2d8c7582a519b8a81aa0e012ad21eb'
+          test "$(git hash-object margins.py)" = '585ea5ee11c2fee830d13b8f75f918dec8191690'
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          g++ -O3 -ftrapv -std=c++17 -Wall -Wextra sleeve.cpp -o sleeve
+          ./sleeve
+          python margins.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-conformal-two-cylinder-torus-directed-global-margins
+          path: |
+            real-straight-period-control.json
+            physical-cylinders-global-margins.json
+          retention-days: 14
