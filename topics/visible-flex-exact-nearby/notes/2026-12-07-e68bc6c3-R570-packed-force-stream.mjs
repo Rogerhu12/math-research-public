@@ -1,5 +1,6 @@
 import {closeSync,openSync,writeFileSync,writeSync} from 'node:fs';
 import {join} from 'node:path';
+import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
 import {I,fromFloat,add,sub,mul,div,scale,U} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {bernsteinTimePowers} from './2026-12-06-e68bc6c3-R487-angular-time-model.mjs';
 import {prepareDirectedMetricClock} from './2026-12-06-e68bc6c3-R487-directed-metric-primitive.mjs';
@@ -28,14 +29,23 @@ const alias=pr.tailQ128.map(v=>upper(Number(v)/2**128*(1+1e-15)+1e-35)),a=fromFl
 const J=cosine([[scale(div(add(U,a2),den),3)],[scale(div(a,den),6)]]);
 const Y=v=>cosine(v.map(bernsteinTimePowers));
 const pt=(s,i)=>B.make(s.powers.map(v=>v[i]),s.error),fd=openSync(join(dir,'packed-'+shard+'.bin'),'w'),head=[];
+const packetJets=packBalancedJets(runtime);
+const A=pairedFieldPrimitives(), ratio=(x,n)=>A.div(x,A.I(n));
+packetJets.originalControls=i=>{
+ const h=A.sub(A.as(times[i+1]),A.as(times[i])),d1=ratio(h,5),d2=ratio(A.sq(h),20),e=packetJets.e;
+ return Array.from({length:e},(_,j)=>{const k=3*(i*e+j),g=packetJets.jets,q=A.as(g[k]),r=A.as(g[k+3*e]),
+  a=A.mul(d1,A.as(g[k+1])),b=A.mul(d1,A.as(g[k+3*e+1])),c=A.mul(d2,A.as(g[k+2])),d=A.mul(d2,A.as(g[k+3*e+2]));
+  return [q,A.add(q,a),A.add(A.add(q,A.scalar(a,2)),c),A.add(A.sub(r,A.scalar(b,2)),d),A.sub(r,b),r];});
+};
 let ordinal=0,peak=0,low=0,worst,pre=0;
 const lo=Math.floor(mt.pieces.length*shard/count),hi=Math.floor(mt.pieces.length*(shard+1)/count);
 try{
- visitBalancedElements(packBalancedJets(runtime),mt.times,(i,l,r,v)=>{
+ visitBalancedElements(packetJets,mt.times,(i,l,r,v)=>{
   const k=ordinal++;if(k<lo||k>=hi)return;
   const h=mt.byInterval.get(l+'|'+r);if(!h)throw Error('changed scalar/metric clock');
   const m=h.model,wi=cosine([h.reciprocal],[h.reciprocalRemainder]),u=cosine([m.u],[m.uRemainder]),kk=cosine([m.k],[m.kRemainder]);
-  const M=physicalFields(Y(v.v),Y(v.p),Y(v.q),u,kk,wi,J);
+  const vv=v.v.map(bernsteinTimePowers),pp=v.p.map(bernsteinTimePowers),M=physicalFields(cosine(vv),cosine(pp),Y(v.q),u,kk,wi,J,
+    {vy:cosine(vv,[],1),py:cosine(pp,[],1),vyy:cosine(vv,[],2)});
   const WF=output(M.F,O),WW=output(M.W,O),wout=output(wi,O),uout=output(u,O);
   const F=sampleAngularTimeModel(WF,basis,O),W=sampleAngularTimeModel(WW,basis,O),
    bs=m=>B.fromIntervals(m.l.map((a,k)=>[a[0],m.h[k][0]]),m.error[0]),
