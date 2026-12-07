@@ -320,3 +320,7 @@ GAPS删除重复已闭历史正文、保完整固定原文及10原标题，九�
 395运行47872223732、源码fc5b9b185a183d7d149b618a6ce1859316ca4aed只接672／813／360块的当前试点。H8的全步已实测增能并拒绝，新缩步.126532452由原方向功及该能差确定。H2三个接受步的余力未持续下降，当前短步仍有实测曲率依据；先接余1546块，不把旧128块不同点迁来。360六曲率作业16:48:04停止，原ZIP16083121659／352238 B／7ac99645…由395第四作业纯读，尚未记新接受结果。
 
 392与394分别把15／31份旧空规则网格检查保留在固定原提交并建索引，实树差净−22003／−44366 B，全部科学输入与响应不变。R123实际双pull16:51:13／16:51:20 UTC，三README不变。
+
+## 第398–399批：2453方向场的首个材料试点
+
+395纯读job146814598240于16:59:02 UTC完成并发布，398整核[15758 B实际表](results/runs/47872223732/extension-1-read-H040-soft-free270-last-accepted-curvature-field-and-material-progress/output/actual_H040_soft_free270_2453_accepted_field_and_material_tile_cursors.json)／SHA `d8eb82094620199543399d7314219a80d80645a801ed3e90496a097577f9aeed`与[4444 B恢复登记](results/runs/47872223732/extension-1-read-H040-soft-free270-last-accepted-curvature-field-and-material-progress/output/restore_2453_measured_field_and_material_sources.json)／ab3ebb9c…。原形嵌入场x5764eca2…、d9fea5a4f…在新2453方向上r.0140658256，零新接受步。i0方向f5a63bb4…，全步材料齐2218块后进入α2.37314779×10⁻¹⁰缩步；该试点x34f37c8f…、de53c00bc…已1826块，余392。独立源、面网、空间比较均未新成。399仅更换原360作业的--resume及其签名，原全部物理与数值参数不变。

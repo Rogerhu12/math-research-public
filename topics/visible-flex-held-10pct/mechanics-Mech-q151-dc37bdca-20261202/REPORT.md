@@ -574,6 +574,8 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 | .8 mm软/同步90° | 646（644壳＋两簧） | 四材料规则均过，最大1.50102132×10⁻⁵ | 16步末场每指9.98132206/9.98132233 N，幅比.110764885；外压/内拉1.250979%/1.167613%。44源量、34面网量均过2%，近零矩按绝差。旧639→651中/外/内峰空间超差仍在，待新空间实比。[同场四源与三面网](results/source_receipts/H080_soft_sync90_four_material_rules_and_three_face_grids_after_16_corrections_4f20805d.json) |
 | .8 mm固定/同步返310° | 3599 | G5/4096为2.7905462×10⁻⁴未驻 | 已受1步，每指13.270741/13.265592 N、合矩−.404364414 N·m。次方向已积254/2218块，暂无新面网。原空间比较另列。[实场与游标](results/runs/47855400582/extension-1-read-H080-sync-return310-after-one-measured-material-step-and-next-trial/output/current_H080_sync310_material_state_and_search.json) |
 
+.4 mm软指270°新增至2453方向后，原形嵌入场余力.01406583，尚无受理新步。首方向缩步已1826/2218块，余392；暂无新源或面峰替换上表。 [新增空间实测](results/runs/47872223732/extension-1-read-H040-soft-free270-last-accepted-curvature-field-and-material-progress/output/actual_H040_soft_free270_2453_accepted_field_and_material_tile_cursors.json)
+
 .4 mm软指同步去110/115°的合矩为−.054292818/−.056337644 N·m，每指2.217572/2.156104 N。115°幅比1.142001、偏相31.0979°。120°矩回落至−.055406032 N·m，确认115°局部负峰。65°正峰+.056337667 N·m控制已测绝对峰。 [实场配准](results/runs/47707167941/extension-1-read-H040-soft-sync-actual-110-and-115-after-measured-105/output/H040_soft_sync_signed_path.json)
 
 **局部压痕。** .8 mm软指去270°原层每指接触3.1952 mm²。半径1.369/1.916 mm内，经向增凹.01526/.03012 mm，横向.01743/.03406 mm。总内移8.65 mm含整体形变。 [压痕](notes/measured_subspace_and_held_refinements_4f20805d.md#受持与释放)
