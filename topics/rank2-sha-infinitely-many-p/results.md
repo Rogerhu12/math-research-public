@@ -30,9 +30,13 @@
 - [原17度三负权矩的单射](notes/2026-12-07-the-three-reflected-degree-seventeen-unit-moments.md)：真实有限向量、共同CM周期与一个K-simple三维簇的点对数给逐p代数线性独立，完整证明登记R1222。
 - [原零质量平面的真实标记导数](notes/2026-12-07-a-nonzero-marked-derivative-through-the-original-zero-mass-plane.md)：全深加法卷积的坐标伸缩导数在整个平面上单射；原值仍可能为简单零。
 
+- [原34度五个反射对数及真标记导数](notes/2026-12-07-five-reflected-logarithms-and-a-marked-derivative-of-the-original-source.md)：完整证明登记R1223，适用于每个好分裂p>7；同时移除R1222单射结论的强射线限制。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1223（已证明，中间结果）**　[原34度反射空间的五个全深负权矩](results/R1223-five-independent-reflected-moments-of-the-original-degree-thirty-four-source.md)。五个完整有限角色、五个严格simple central zeros和共同周期的一个稠密点给原H5五维单射；真实标记导数经过原S，非零不排原中心值为零。
 
 - **R1222（已证明，中间结果）**　[原17度反射空间的全深负权矩单射](results/R1222-injective-reflected-unit-moments-and-the-original-marked-derivative.md)。完整finite Schwartz向量和经典平方的同位极限接到固定CM三维簇的同一非挠点；AST给三坐标代数线性独立。真实标记导数在原零质量平面上单射，未将切向非零误作原值非零。
 
