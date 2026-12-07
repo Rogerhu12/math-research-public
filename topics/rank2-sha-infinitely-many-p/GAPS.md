@@ -4,6 +4,14 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## R1231 与 R1230 的当前缺口
+
+[R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md) 固定两条有严格独立点的曲线 $E_j:y^2=x^3+37^j$，$j=1,3$。对充分大的惰性素数 $p\equiv5\bmod6$，令 $h_{\ell,j}(p)=[Y^{\ell(p^2-1)}]G_j(P(Y))\bmod p$，其中 $G_j$ 是固定导子 $2\sqrt{-3}\,37$ 的原生有理函数，$Y$ 是原严格 Lubin–Tate 坐标。圆分 plus 与反圆分 Rubin 两条通常 Selmer 界给 $h_{1,j}=h_{2,j}=h_{p+1,j}=0$。同导子全部第一层有限角色的函数方程给 $h_{3,j}=h_{2p+1,j}$。单独 $h_{3,j}\ne0$ 或单独 $h_{p+2,j}\ne0$ 均足以推出整个通常 $\Sha(E_j/\mathbb Q)[p^\infty]$ 有限。根号为正及已发表的 $p$-奇偶定理还给出充分条件 $h_{4,j}-3h_{p+3,j}\ne0$。[三次条件的证明](notes/2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md)
+
+**惰性方向的一条最短剩余命题**是有无穷多个不同的 $p\equiv5\bmod6$ 满足 $(h_{3,1}(p),h_{3,3}(p))\ne(0,0)$。固定有限族的抽屉原理即给同一条曲线。也可在上述任一已证充分条件之间取并集。单个充分条件在某个 $p$ 取零，不能判定该通常主部无限。固定曲线、导子、极点和同导子秩零伙伴都已确定。Faber、Fay 和 Frobenius 展开须控制原标记加权的完整系数；目前正密度的非零子项、有限样本和各因子的单独非零均未证明这个无穷性。
+
+[R1230](results/R1230-one-integral-heegner-scalar-and-the-unsquared-regular-height.md) 给出另一条精确命题。固定 $E=389\mathrm a1$、$K=\mathbb Q(\sqrt{-7})$。对充分大的普通研究素数 $p$，原 Heegner 系统的全部一次导数共享 $\mu_p\in\mathbb Z_p$，且 $\mu_p\ne0$ 当且仅当整个通常 $\Sha(E/\mathbb Q)[p^\infty]$ 有限；有限时其阶为 $p^{2v_p(\mu_p)}$。尚须证明无穷多个这样的研究素数满足 $\mu_p\ne0$。在固定研究素数下，原二阶非零导数可转移到正密度的辅助素数，未平方的 regular 高度也已归一；辅助素数的密度不改变研究素数的量词。
+
 ## 原惰性plus四系数与完整特殊纤维（R1229）
 
 [R1229](results/R1229-four-native-coefficients-for-the-inert-plus-quadratic-term.md)已为K=Q(i)/Q(√−3)的原rank≥2 CM曲线付原Gauss相位、plus插值和整个通常Selmer控制。固定原生有理函数G在真严格LT坐标Y的系数给q=p²、g_i=bar c_((i+1)(q−1))：
@@ -14,9 +22,9 @@ B_p=g_{2p}+2g_{p+1}+g_2+2g_1\ne0
 $
 此时整个通常Sha[p∞]=0。通用p=5/7/11多项式及E39,p=7的1152轨证书均由根独立实际运行；它们不提供无穷p的量词。**当前充分命题是固定E39或固定有限CM族的实际B_p在无穷不同惰性p非零。**
 
-[三固定极点primitive](notes/2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md)研究稿把同一B_p改成E[p²]上原Teich群概形投影eΔG在明确有理primitive R的四系数；严格μ4/μ6等变及原两低位消掉换坐标误差，eΔ仍须完整保留。根正复核；固定极点不使p变投影或下标自动消失。
+[三固定极点primitive](notes/2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md)研究稿把同一B_p改成E[p²]上原Teich群概形投影eΔG在明确有理primitive R的四系数；严格μ4/μ6等变及原两低位消掉换坐标误差，eΔ仍须完整保留。该坐标推导及相应证书已经复核；固定极点不使随素数变化的投影或下标固定。
 
-[37新有限族](notes/2026-12-07-two-rank-two-lines-at-thirty-seven-and-their-common-theta-factor.md)与[两原Katz平方门](notes/2026-12-07-the-ordinary-katz-square-and-full-selmer-bound-for-both-rank-two-lines-at-thirty-seven.md)已另换固定rank≥2输入；其无穷p原中心非零仍缺，局部全稿待根审核。Heegner的[完整Cartan trace](notes/2026-12-07-the-full-nonsplit-cartan-trace-morphism-for-the-original-second-heegner-derivative.md)已保原C_m平均，但原CM frame没有从任意frame本原性中付出。[同一μ_p研究稿](notes/2026-12-07-one-integral-alternating-scalar-for-all-original-first-heegner-derivatives.md)明确所有原一阶Heegner供体共享一个整交替标量；还须证明它在无穷p非零，当前根核全Selmer及层兼容。
+[37 两条曲线的独立点和原生线](notes/2026-12-07-two-rank-two-lines-at-thirty-seven-and-their-common-theta-factor.md) 进入 R1231；它们的[普通分裂素数 Katz 平方门](notes/2026-12-07-the-ordinary-katz-square-and-full-selmer-bound-for-both-rank-two-lines-at-thirty-seven.md)也仍可使用。[完整 Cartan trace](notes/2026-12-07-the-full-nonsplit-cartan-trace-morphism-for-the-original-second-heegner-derivative.md) 保留原 $C_m$ 平均；任意 frame 的本原性尚未推出原 CM frame 的本原性。共享整交替标量及 regular 高度已登记为 R1230。
 
 ## 原源的无平移秩零卷积（R1228）及新输入
 
