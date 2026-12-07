@@ -4,7 +4,8 @@ const n=4, ids=[];for(let d=0;d<=n;d++)for(let t=0;t<=d;t++)ids.push([t,d-t]);
 const make=f=>Array.from({length:n+1},(_,t)=>Array.from({length:n+1},(_,a)=>t+a<=n?f(t,a):0));
 const scalar=v=>make((t,a)=>t+a===0?v:0),scale=(p,c)=>make((t,a)=>p[t][a]*c),add=(...p)=>make((t,a)=>p.reduce((s,x)=>s+x[t][a],0));
 function mul(x,y){return make((t,a)=>{let h=0;for(let s=0;s<=t;s++)for(let b=0;b<=a;b++)h+=x[s][b]*y[t-s][a-b];return h;});}
-const broad=process.argv.includes('--broad-complex');
+const center=process.argv.includes('--centered-complex');
+const broad=center||process.argv.includes('--broad-complex');
 const complex=broad||process.argv.includes('--complex-envelope');
 const cap=(x,b)=>{if(complex)return x;x[0][0]=Math.min(x[0][0],b);return x;};
 function power(x,lower,index){
@@ -18,7 +19,7 @@ const metric=v=>make((t,a)=>(a===0?v[t]:0)/fac[t]);
 const w=metric([1.724,1.90,4,50,70000]),u=metric([1.1,.93,22,36000,0]),k=metric([.93,22,36000,0,0]);
 const iw2=power(w,.99,-2),w2=mul(w,w),w3=mul(w2,w);
 function fields(d3,d4){
- const o=[1.36e-8,6.7e-7,.0001,d3,d4],v=make((t,a)=>((broad?2.3:complex?1.6:1)*background[t][a]+(broad?1.08:complex?1.05:1)*o[t]*9**a)/(fac[t]*fac[a]));
+ const o=[1.36e-8,6.7e-7,.0001,d3,d4],v=make((t,a)=>((center?7.4:broad?2.3:complex?1.6:1)*background[t][a]+(center?1.2:broad?1.08:complex?1.05:1)*o[t]*9**a)/(fac[t]*fac[a]));
  const p=der(v,1,0),a=der(v,0,1);
  const W=cap(add(scale(v,2),mul(iw2,add(mul(p,p),mul(a,a)))),7.04);
  const C=cap(add(scalar(1),mul(iw2,add(der(a,0,1),mul(u,p)))),51);
@@ -40,6 +41,7 @@ function fields(d3,d4){
  const cplus=(broad?c0[0][0]:12)+Qinv[0][0],along=x=>x[1][0]+cplus*x[0][1];
  const err3=2.646*(mul(fw,F)[1][0]+2.136e-9*mul(frozen,Z)[1][0])/.020;return {lowThree:err3,lowFour:err4,B:B[0][0],alongB:along(B),H:H[0][0],alongH:along(H),cplus};
 }
+if(center){const b=fields(6.655e6,8.187e13);if(!(b.B<5.83e12&&b.H<1e6&&b.alongH<5.2e12))throw Error('centered strip budget');console.log(JSON.stringify({B:b.B,H:b.H,alongH:b.alongH}));process.exit(0);}
 if(broad){
  const b=fields(6.655e6,8.187e13);
  if(!(b.B<2.48e10&&b.H<31000&&b.alongH<2.61e10))throw Error('wide strip budget');
