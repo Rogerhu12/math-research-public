@@ -28,7 +28,7 @@ function quadrant(r,inp,Q,fn){
  if(jj!==n+1)throw Error('lost quadrant node');return {E,xy:xx.map((v,i)=>[x-v,yy[i]]),unwrappedAngleError:Math.abs(angle-Math.PI/2)};
 }
 function ring(cap,inp,v,r,Q,height){
- const n=Q/4,t=(r-inp.rho)/inp.span,p=v.p,chi=t**4*(35+t*(-84+t*(70-20*t))),w=v.x.slice(1+v.m*(v.j+1)),port=P.wrap(cap,r,48,true),memo=new Map(),geom=new Map();
+ const n=Q/4,t=(r-inp.rho)/inp.span,p=v.p,chi=(p.gate?require('./four_roll_gated').gate(t,...p.gate)[0]:1)*t**4*(35+t*(-84+t*(70-20*t))),w=v.x.slice(1+v.m*(v.j+1)),port=P.wrap(cap,r,48,true),memo=new Map(),geom=new Map();
  if(inp.kx||inp.ky||p.axes.join(',')!=='x')throw Error('physical x-roll required');
  const ch=q=>{let z=[0,0,0,0,0,0];for(let k=0;k<w.length;k++){let b=B.rollBasisJet(r,q,inp,'x',k,p.deg);for(let j=0;j<6;j++)z[j]+=w[k]*b[j];}return z;};
  function pp(q){if(!memo.has(q))memo.set(q,port(q));return memo.get(q);}
@@ -44,7 +44,7 @@ function ring(cap,inp,v,r,Q,height){
 }
 const dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
 function audit(cap,inp,v,Frozen,Q,N,dr){
- if(Q%4)throw Error('Q divisible by four');const get=W.heightProvider(cap,inp,v.x,v.m,v.j,v.p),d1=new Float64Array(Q),d2=new Float64Array(Q);
+ if(Q%4)throw Error('Q divisible by four');const H=v.p.gate?require('./four_roll_gated').heightProvider:W.heightProvider;const get=H(cap,inp,v.x,v.m,v.j,v.p),d1=new Float64Array(Q),d2=new Float64Array(Q);
  for(let i=0;i<Q;i++){let tt=2*Math.PI*i/Q;for(let k=1;k<Q/2;k++){d1[i]-=2*k*Math.sin(k*tt)/Q;d2[i]-=2*k*k*Math.cos(k*tt)/Q;}d2[i]-=(Q/2)**2*Math.cos((Q/2)*tt)/Q;}
  let max=0,C=0,at=[],comp=[0,0,0],corr=0,mn=1,change=0;
  for(let i=0;i<N;i++){let r=inp.rho+inp.span*(i+.37)/N;if(!(r-2*dr>=inp.rho&&r+2*dr<=inp.rho+inp.span))throw Error('external sample');
@@ -62,5 +62,6 @@ function audit(cap,inp,v,Frozen,Q,N,dr){
 module.exports={quadrant,ring,audit};
 if(require.main===module){let [warm,reference='-',qq='64',nn='12',step='.00005']=process.argv.slice(2);
  const word=JSON.parse(fs.readFileSync(warm)),inp={...I.INPUT,kx:0,ky:0,a:word.p.cut,span:word.p.span},cap=P.positiveCap('n',word.capJ,word.capNr,word.chart).cap;
- let target=null;if(reference!=='-'){const v=JSON.parse(fs.readFileSync(reference)),c=P.positiveCap('n',v.capJ,v.capNr,v.chart).cap;target=canonical(c,inp,v.x,v.m,v.j,v.p,160);}
+ let target=null;if(reference!=='-'){const v=JSON.parse(fs.readFileSync(reference)),c=P.positiveCap('n',v.capJ,v.capNr,v.chart).cap;const makeTarget=v.p.gate?require('./four_roll_gated').canonical:canonical;target=makeTarget(c,inp,v.x,v.m,v.j,v.p,160);}
  console.log(JSON.stringify(audit(cap,inp,word,target,+qq,+nn,+step)));}
+
