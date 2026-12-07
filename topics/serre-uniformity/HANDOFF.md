@@ -16,9 +16,13 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成，持续原
 
 ## 最新正式结论
 
+- **R2112应用补充：原三分划的指定负理想类**：[同一R2112 §6](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。F₃=Q∛(2uv/S)=Q∛J上L₃=F₃√(1+γ²)非平、全部未歧且6uvS全裂。每枚负素理想𝔮|q均迫p²ʰ≤16q，故Minkowski给p²ʰ≤128/(9π)√|discF₃|≤128√3/(3π)rad₃(2uv/S)。同一真三挠靶支付任剩余次数，无ray模数；单层去log，不把不同CM迹误合全积。F₃异于原二挠三次域；变化判别式仍留。
+
+R2112§6源a6f0159e/blobd4f322d9已根全文独核并完整证明正式；F₃分划与F₂二挠准确区分。不同p迹不可并同差。
+
 - **R2113**：[固定实域无条件张成与全部原二邻系统中央零](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。任实二次k、任同余群的k型闭轨无条件张成紧模曲线复H₁；固定裂素幂的双截断分别余C^(−1/3+ε)、C^(−1/6+ε)。原J>1728非整S₃二挠，任何同一q首项单位的两parity高阶PS、每个p²或2p² St₂真g，均有L(gWε_K^e,1)=0；p²全双零，真扭G在原F增秩、F/H至少三/六零。不限p|D_k、L′g或辅助角导子；同一g的反奇偶周期、一次全张量降导、四独立奇线和原A_g的AST对数全付。复张成不声称整指数；指定原W的反向非零仍缺，非绝对界。
 
-本次R2113主源3d8540dd4c603adeb700edeb3e38740adbfb6dfc/blobabf8c28a35170dfc292e97c3e9e24b5c0fd7e0d0，root全文独核、kummer独核核心。固定k双截断与全部谐调类、同一g反奇偶周期、任辅助导子一次全张量降层、四独立奇线、原A_g的AST均已完整并入正式页；有向算术图c96e5849、二新首项71c3dbab、BSV原点源d620b9ce全根读。Wald Th2 pp221–222、DR Lem6.9、Ast BSV ThB/Cor8.2/(3)/(5)/(192)/(193)、Fuchs–Pham Th2.2及Kloosterman Lem2.5主文根读。对每个活动g给零，不需L′g非零；指定原W的反向非零仍缺。
+R2113成功5f38d639485ede76fcc7853a8747b53848259ef7/blob0e11bc6ffbeef03af43489fc3a7596ea49d51734，完整回读。主源3d8540dd4c603adeb700edeb3e38740adbfb6dfc/blobabf8c28a35170dfc292e97c3e9e24b5c0fd7e0d0，root全文独核、kummer独核核心。固定k双截断与全部谐调类、同一g反奇偶周期、任辅助导子一次全张量降层、四独立奇线、原A_g的AST均已完整并入正式页；有向算术图c96e5849、二新首项71c3dbab、BSV原点源d620b9ce全根读。Wald Th2 pp221–222、DR Lem6.9、Ast BSV ThB/Cor8.2/(3)/(5)/(192)/(193)、Fuchs–Pham Th2.2及Kloosterman Lem2.5主文根读。对每个活动g给零，不需L′g非零；指定原W的反向非零仍缺。
 
 上次R2112§5成功857a9fd135de26f6ffabdc39650b861b7a934215/blob8e1107c3ae36a106974ab4498a0cd83c5636177d：固定原C与两点，CM平方类1/−3，经三同源取有Q三挠的A_b；7·13·37|S，13/37真新迹闭支与两任大惰极点p0族。源6ed6497c/blobe41ed75e根全文，固定7/13/37完整JS已独立执行。
 R2108§6成功04612f290c5ac0f847eafc218082879d042702be/blob310d32e2270eb0ee72110687a567e0959bf01814：p11的D⁺本原M范数、全部p各自选向的非零整数整除、D⁺1负号全排与真无界族；D⁺任大余支仍留。
@@ -27,7 +31,7 @@ R2111/§4真原F秩包与整n-content/高度二择、R2110固定d两幂方程及
 
 ## 正在根审的真实消费者
 
-1. 负ideal源a6f0159e8d93592c9cfcd187a1820d858fef2264/blobd4f322d951c98e620e5b6ecb71a6949e58cadecc，notes/2026-12-07-the-negative-ideal-class-of-the-original-pure-cubic-field-and-its-least-prime.md。root已全文/独核：F=Q∛(2uv/S)、L=F√(1+γ²)处处未歧、6uvS全裂，负类Minkowski与真三标记给单p无log界。尚待正式；不同p可匹配不同CM迹，不误合整积。
+1. 负ideal源a6f0159e8d93592c9cfcd187a1820d858fef2264/blobd4f322d951c98e620e5b6ecb71a6949e58cadecc，notes/2026-12-07-the-negative-ideal-class-of-the-original-pure-cubic-field-and-its-least-prime.md。已正式R2112§6，root全文独核；F₃=Q∛(2uv/S)为三分划域，异于C[2]的F₂。L₃处处未歧、6uvS全裂；负类Minkowski给单p无log界。继续消费者，不重复登记或误合不同p迹。
 
 2. R⁴源42f0afc2e6c87fd9e6447cf864a6fc2f4cc2ae2e/blobd2b558013fe0532ec9a0e8874eb7a8d6171b58ce，notes/2026-12-07-a-fourth-power-positive-contact-bound-from-the-two-actual-two-division-fields.md。root待全文及R2086原源c89a64f95a9f8c8421bff0f6cf9d63b1a03c55a1/notes/2026-12-07-short-eisenstein-ideal-sums-and-the-fourth-power-conductor-product-of-every-noncube.md §§2–4短和/去坏Euler/有效非实留数核。非等二域才给R≳p^(4h−ε)，等二域另处理，不删任大R。
 

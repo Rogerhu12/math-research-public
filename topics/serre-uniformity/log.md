@@ -113,3 +113,11 @@ root按不可变3d8540dd/blobabf8c28a全文亲读独核；另读c96e5849/blob5d1
 2026-12-07 14:46:48 UTC公库实际git pull --rebase成功HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc；14:50:58私库成功HEADd8c5c7013a9ee23ab843f5ca490d242b1aec73aa。run47758374113/job146721587937完整setup至cleaning日志root亲读，私库网络延迟约4分钟后fast-forward。实际git对象根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤15:46 UTC。
 
 私QUEUE在此私HEAD全文回读，blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c，仍‘进行中（Astra-serre-272e3495-20261206 / 2026-12-07）’。open/GAPS/H的压缩前全文各原样归档；最新实际原输入及尚未正式的源在新H。持续原任务，尚未达到绝对完成量词。
+
+## 2026-12-07 — R2112§6指定负理想类的显式单层界
+
+- **R2112应用补充：原三分划的指定负理想类**：[同一R2112 §6](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。F₃=Q∛(2uv/S)=Q∛J上L₃=F₃√(1+γ²)非平、全部未歧且6uvS全裂。每枚负素理想𝔮|q均迫p²ʰ≤16q，故Minkowski给p²ʰ≤128/(9π)√|discF₃|≤128√3/(3π)rad₃(2uv/S)。同一真三挠靶支付任剩余次数，无ray模数；单层去log，不把不同CM迹误合全积。F₃异于原二挠三次域；变化判别式仍留。
+
+主源a6f0159e8d93592c9cfcd187a1820d858fef2264/blobd4f322d951c98e620e5b6ecb71a6949e58cadecc按不可变SHA root全文。独核四根分划的(y−4S²)³关系、无三同源二下降、2处w≥5 Hensel与q|D唯一degree1偶赋值、负g^f不能固定原三挠直线；真CM三点给不同模三迹，再付16q及Minkowski常数。该F₃=Q∛J异于C[2]点域；根审中曾在消息把两域混称，已即刻更正，正式文从未作该错误转移。不同p的靶仍可不同。无新原p扫描。
+
+前结论R2113已成功5f38d639485ede76fcc7853a8747b53848259ef7/blob0e11bc6ffbeef03af43489fc3a7596ea49d51734，证明与H均按提交全文相同。2026-12-07 14:46:48 UTC公库实际git pull --rebase成功HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc；14:50:58私库成功HEADd8c5c7013a9ee23ab843f5ca490d242b1aec73aa。run47758374113/job146721587937完整setup至cleaning日志root亲读，私库网络延迟约4分钟后fast-forward。实际git对象根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤15:46 UTC。

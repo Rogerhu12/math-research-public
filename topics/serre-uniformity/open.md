@@ -6,6 +6,8 @@
 
 ## 当前必须保留的输入
 
+R2112§6已正式给原三分划域F₃的负素理想与显式单层判别式界；F₃可任大，此必要条件不替代绝对界。它与原二挠域F₂通常不同，不能把F₃的类数偶性硬套于匹配CM靶的F₂。
+
 R2113已把固定实域的复张成和同一g的BSV接口全部支付：原J>1728非整S₃分支所有活动两parity系统都有指定原Wε_K^e的中央零；余门是这个同一原因子的相反非消失或统一秩上界。辅助环类角可任意升导而非零，不能替换原θ，故任大D_k和全部中央零相容的原点仍保留。p²与2p²两水平的适用符号已分清；复同调张成没有整格本原性结论。
 
 R2112§5进一步把同一原两点的对照固定到有Q三挠的M曲线，13/37真迹新增闭支，仍保留7·13·37|S及所有已付必要条件相容的原输入。不能以单ℓ的BSD小窗重记BVY既已排的原单ℓ支；继续实际多活动素下降及负号理想消费者。
@@ -111,7 +113,7 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 
 ## 继续中的具体证明输入
 
-1. 负号ideal源a6f0159e（notes/2026-12-07-the-negative-ideal-class-of-the-original-pure-cubic-field-and-its-least-prime.md）root全文和独立数学已核，尚待正式。原真三次域的未歧二扩与Minkowski给不含log的单p界；不同p可有不同CM迹，不合并成一个假整积。
+1. 负号ideal源a6f0159e已完整根审并正式R2112§6，原三分划F₃与真三挠靶给显式单p界；不同p可有不同CM迹，不合并成假整积。继续同一负类或真正原二挠F₂上的后续消费者，不重复登记。
 2. 原正接触R⁴源42f0afc2（notes/2026-12-07-a-fourth-power-positive-contact-bound-from-the-two-actual-two-division-fields.md）及R2086原解析源c89a64f9，待root完整短理想和/删坏Euler核；全w两线性因子源02cbe19a待核。固定972证书可重用，不扩原p扫描。
 3. 同一CM真下降源ce930c61（notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md）含37e前版，待root全文；辛号/匹配二域源32e5162c待核。单ℓ旧BVY空支不计BSD新覆盖；真实多活动素、全wild3、Weyl固定∞型、已刊/预印本条件逐项分开。
 4. R2113后继续指定真实Wε_K^e的反向非零；八线bf0e41/单因子666bdc与七母dacd92的旧未付接口仍在HANDOFF档，不因本页S₃实域BSV完成而宣S₄全部完成。
