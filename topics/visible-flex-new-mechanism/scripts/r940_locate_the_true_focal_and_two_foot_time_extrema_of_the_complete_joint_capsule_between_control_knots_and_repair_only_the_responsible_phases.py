@@ -64,7 +64,9 @@ def cloud(obj,t,pts,scale=1.,nf=3):
     def add(tag,vals,others=None):
         score=vals.copy();lst=[];ids=np.arange(len(X))
         for _ in range(nf):
-            i=int(np.argmax(score));j=int(others[i]) if others is not None else None
+            i=int(np.argmax(score))
+            if not np.isfinite(score[i]):break
+            j=int(others[i]) if others is not None else None
             lst.append(dict(t=float(t),kind=tag,margin=float(score[i]),A=pts[i].tolist(),B=None if j is None else pts[j].tolist(),
                xyz=X[i].tolist(),other_xyz=None if j is None else X[j].tolist()))
             score[np.linalg.norm(X-X[i],axis=1)<.35]=-np.inf
@@ -81,7 +83,7 @@ def native_old(data,obj):
     original=np.r_[joint.grid(22,36,.61),joint.sections()]
     tags=[]
     for t,indices in data['geometry']['bad_sites']:
-        a=backward(t,original)
+        a=np.r_[backward(t,original),[[4.,-1.,1.,0.],[4.,1.,1.,0.]]]
         z=cloud(obj,t,a,1.,1)
         for tag,b in z.items():tags+=b
     return sorted(tags,key=lambda d:-d['margin'])
