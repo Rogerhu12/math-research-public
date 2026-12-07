@@ -66,3 +66,54 @@ Here are details of the outward arithmetic. The R542 two-jet fees are $\epsilon=
 ## Numerical design
 
 The [finite-element generator](r508_physical_material_integral/finite_cap_response_design.py) uses 259 radial elements, 64 angular cosine orders in the Möbius coordinate and 480 angular points. It uses a spherical inner boundary comparison to design the trial functions of the base field. The complete variational proof above allows any trial, including one with this origin. The refined projected $10,13$ blocks have diagonal/cross entries $(16.663099,20.012702,-.751312)$ south and $(3.397072,3.938985,-.149764)$ north. All 17 incident orders $8,\ldots,24$ are recorded in the [design reference](r508_physical_material_integral/finite_cap_response_design_reference.json). To construct compact columns, multiply their angular coefficients by the quintic smooth cutoff falling from one to zero on $[.55,1.25]$. In the preliminary floating [independent flux diagnostic](r508_physical_material_integral/finite_cap_flux_residual.py), the sampled values of $R$ on the $10,13$ columns were $.04842,.05482$ south and $.05097,.02105$ north. These samples leave the continuous numerical enclosure of these particular columns open. The independent raw interface bound, the analytic trace estimate and the coefficient transfer above already hold on the two actual fields.
+
+## Full output of one column
+
+The same residual fields give an error estimate on the entire conormal. Let $P_g$ be any bounded linear extension of turn data $g$ which vanishes at the old polar cut. Write $\mathcal E$ for the current natural form, $B_f$ for the boundary multiplier from the ground-state transform at the turn, and
+$$
+ G(g)^2=\mathcal E(P_g,P_g)-\langle B_f g,g\rangle .
+$$
+Define
+$$
+ M(t)^2=51.5E e^t\min\{m^{-2},e^{2z_{\max}t}\}.
+$$
+For the true raw turning Dirichlet-to-Neumann operator and every test trace in $H^{1/3}$,
+$$
+ |\langle\Lambda h(0)+P(0),g\rangle|
+ \le R(h,P)G(g)+\|g\|_2\int M(t)(\|r(t)\|_2+z_{\max}\|s(t)\|_2)\,dt .
+$$
+All quantities multiplying $R$, $r$ and $s$ use the same actual cap as the Dirichlet-to-Neumann operator.
+
+Indeed let $z$ extend $g$ by the natural equation. The raw adjoint extension is $z+d$, where $d$ has zero trace at the turn. The nonsymmetric perturbation observes only the old polar cut. There $z$ and $z-P_g$ have exactly the same trace, so by R544
+$$
+ \|d\|_0\le\frac{\delta}{1-\delta}\|z-P_g\|_0,\qquad
+ \|z-P_g\|_0^2=\mathcal E(P_g,P_g)-\langle\Lambda_{\rm natural}g,g\rangle .
+$$
+The two summands $z,d$ are orthogonal for $\mathcal E$. Since $\delta/(1-\delta)<1$, the energy $\mathcal E(z+d,z+d)-\langle B_f g,g\rangle$ is bounded by $G(g)^2$. Its ground-state identity bounds the same transported derivative as above. The inhomogeneous initial trace contributes
+$f(t)\sqrt{\sup J_t}\|g\|_2/f(0)$ to $\|(z+d)(t)\|_2$. The density identity gives $J_t=Q(0)\exp(\int H)/Q(t)$, with
+$$
+ \frac{Q(0)}{Q(t)}\le e^t\frac{7.526}{.38822}\sqrt{\frac{4.425}{.63157}}<51.5e^t .
+$$
+The old-cut forcing for $h,P$ is identically zero. Integrating their residual against $z+d$ leaves the turn term $-\langle P(0),g\rangle$ and the two bulk bounds above. This estimate contains no Fourier projection on $g$.
+
+## Continuous quadrature
+
+The [directed metric primitive](r508_physical_material_integral/positive_cap_trial_metric.mjs) anchors each active collar at its own true turn radius. It covers the full active intervals and stores temporary Taylor rows in either orientation. The [Bernstein trial generator](r508_physical_material_integral/finite_cap_trial_fields.py) produces shared endpoint coefficients for the trial and an auxiliary scaled flux, with exactly prescribed cosine trace and exact outer zero. Write $J=w^2$, $C=J B_{\theta\theta}<0$, $M=J B_{s\theta}$, $T=JW$, $f=J^2 F$, $p_0=\sqrt J/T^{3/2}$. The trial scalar $h$ and the flux numerator $L=P/p_0$ have degrees $64,144$ in $y$ and piecewise degrees $8,5$ in $t$. For transfer between the two physical fields keep the physical trial flux $P$ computed with the base $p_0$. The [$4096$-node enclosure](r508_physical_material_integral/verified_finite_cap_trial.py) uses
+$$
+ s=p_0(-C h_t+\sigma M h_\theta-L),\qquad D_1=-\sigma ML-kT h_\theta,
+$$
+$$
+ r=\frac{p_0}{C^2T}
+ \bigl\{C^2[(L_t+\sigma uL)T-\tfrac32\sigma T_\tau L]+CT(D_1)_\theta-
+ (C_\theta T+\tfrac32 CT_\theta)D_1+JC^2(2kT+3f)h\bigr\}.
+$$
+Thus the base numerator of either residual is a finite trigonometric polynomial in $y$. The signed energy of $h,g$ has weight $p_0/(CT)$ and finite numerator
+$$
+ -C^2T h_tg_t+\sigma MCT (h_tg_\theta+h_\theta g_t)
+ -(M^2+kT)T h_\theta g_\theta-JC(2kT+3f)hg .
+$$
+Here the integration weight includes $3/(dy/d\theta)$ in the normalized $y$ variable. Every unsquared numerator has degree below $664$ by the actual degree-$96$ scalar and first, second and third physical angular derivative degrees $97,98,99$. On the entire base strip $|\Im y|\le .045$ the existing full-field enclosure gives $\Re W>.568$, $-\Re(C/J)>.243$. On the active collars $w>.27$, by $|u|\le1$ starting from the known two turning radii. Every quadrature weight of these formulas, including the weights for squared residuals, is analytic there and bounded by $10^{18}$ from these denominators. For a polynomial $A$ of degree $\le664$, the discrepancy in its $|A|^2$ quadrature with such a weight is at most
+$$
+ (4\cdot664+1)\frac{2\cdot10^{18}e^{-.044(4096-1328)}}{1-e^{-.044\cdot4096}}\,\|A\|_{L^2(dy/2\pi)}^2 <10^{-25}\|A\|_2^2 .
+$$
+This follows by summing the aliased weight coefficients and using $|(\widehat{|A|^2})_j|\le\|A\|_2^2$. For a single signed numerator replace $\|A\|_2^2$ by $\|A\|_2$. The unweighted squared norm has exact trapezoidal quadrature. The time enclosure treats each material, metric and trial seam explicitly. A single common cubic Taylor variable retains cancellation between the terms of a residual on a closed radial cell. At the tiny seams whose position uses the exact turn, both adjacent polynomial extensions are enclosed. The compact first and last trace are also included. Only the actual computed continuous receipts determine how close each column is to its full-cap conormal.
