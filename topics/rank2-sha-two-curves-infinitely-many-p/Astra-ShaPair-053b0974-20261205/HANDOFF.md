@@ -4,7 +4,7 @@
 
 固定E137/E219，在无穷研究素数p至少一条通常Sha[p∞]有限；随后固定同一条证明几乎所有p的Sha[p]=0，并解决有限剩余完整primary。**两个目标均未完成，持续研究。** Q上通常Kummer条件、题面和原标记不变；既有题面和私QUEUE未改，来源只读。只写本会子目录，另有根13授权只读同步workflow。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一ref/tree/issue写者；original做原角/真实relative几何，literature做原指定period与Robert系数，global专职独审。证明索引[results](results.md)，待证[GAPS](GAPS.md)/[open](open.md)。完整旧H逐字归档[截至adjoint补篇](notes/handoff-through-the-relaxed-adjoint-selmer-comparison-20261207.md)，递归连接全部来源、操作、故障和旧结论，均可直接引用，不重做。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一ref/tree/issue写者；original做原角/真实relative几何，literature做原指定period与Robert系数，global专职独审。证明索引[results](results.md)，待证[GAPS](GAPS.md)/[open](open.md)。完整旧H逐字归档[截至full CM Hecke迹](notes/handoff-through-the-full-cm-hecke-trace-20261207.md)，递归连接全部来源、操作、故障和旧结论，均可直接引用，不重做。
 
 ## 首件文献核对与最新归先
 
@@ -14,9 +14,7 @@
 
 **原jΓ非零早已登记。** 母R37/4ec5R9、本R90及私R365对同137/219给AST证明；R392只提供同一固定Y的新绝对比较，不能另报新NV。Fuchs–Pham Th2.2的point-containment与代数ℓ条件root/global已核。私R299四维法还给+39高度深度O(p³)，不供原c_p非零。
 
-[13:07归先](notes/source-attribution-own-p-shells-and-complete-auxiliary-derivatives-20261207.md)，69cbc1ea78008c6070b2d8d00a08f1d09e39bcb5，#85 7482973083。f6 R1/R2的原all-p-shell Smith在p+1≤k≤2p−2为p^k,p；full-old真标两格各加1，净仍k−min(k,vB1,vB2)。母R1252/R1255是37/37³给定p最小辅助导数判据与条件辅助密度；私R758–761是E34真实theta/newclass输入。a234有效截止、母R1247–49/私R754–56、Hexagon2612.00633及所有更早核对保于旧档。
-
-R192的CFJ/DR/DN/Collins/Tunnell primary均读；weight1 companion空档自足补证。Bullach–Honnor要求SL2像；Calonge Fabregat保持有限Sha和未知q_p；Castella rank-one CM因子假设不覆盖本rank2 Hecke因子。已有generic字符族NV不能换成两指定原投影。
+更早13:07及以前来源逐一归先于上述递归旧H，包含f6首非单位壳、母R1252/1255、私E34诸输入；均未给原指定系数跨p非零。R192的CFJ/DR/DN/Collins/Tunnell primary均读；weight1 companion空档自足补证。Bullach–Honnor要求SL2像；Calonge Fabregat保持有限Sha和未知q_p；Castella rank-one CM因子假设不覆盖本rank2 Hecke因子。已有generic字符族NV不能换成两指定原投影。
 
 ## 当前原对象接口
 
@@ -32,9 +30,11 @@ R178/R183–190的整Cartier、真实Frobenius、kerT3、SS星、固定MW log深
 
 **原单CM点归先。** [核对记录](notes/source-attribution-the-existing-single-cm-point-20261207.md)：R130已完整证明order-p cover上的饱和single-point、两sign及GZ消inactive、实际varpi-primitivity⇔c_p modp非零；原607bfc4/e69abd5方向修正不重报新R196。R64补篇已有trace-zero primitive与norm error。当前只推进R130物理Hom的不同理想及其与R59真小height点的整比例，不能以char0导数NV代原primitive。
 
-**29第三位。** [精确校准](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md)：Q585337=24·29³+1，旧ξ=-1，原B_im=63814，Miller/独立quartic同Z416485；Z^24阶29³，B_im^24=(Z^24)^6097，故c29=18292=1/4 mod24389。提交d41291b43249b487359df9b4f9852e01d38d0b06，#85 7485493945精确读回；fixed29前件承私R361/363/365/R390；原R108证书hash不变，root/author/global三次native PASS。仅增已知29的一位。
+**29第三位。** [校准](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md)，d41291b43249b487359df9b4f9852e01d38d0b06，#85 7485493945精确回读：c29=18292=1/4 mod29³；unchanged R108、Miller及quartic三方native核，仅增固定29精度。
 
 ## 当前研究与同步
+
+**R130真实polarization分子。** [第二补篇](results/R130-second-supplement-the-polarized-fourier-numerator-of-the-division-morphism.md)：完整old极化上的D(x)=Σr h^a r†x^a被Δ=(1−x)(1−x⁻¹)整除，商首残值恰两原Gaussian descended arms的Weil配对；r h^a W r†逐个恒零，故原两sign contraction相等。实际raw GZ几何moving因子为D/(c_old ℓ)，相对R59为D/ℓ²；完整old tests、负L、adjoint及Néron periods仍留待integral比较。未用Gr推sν=0。
 
 **R195 moving Hecke补篇。** [完整证明](results/R195-second-supplement-the-ordinary-hecke-trace-on-the-full-cm-packet.md)：full CM quotient恰Λ[C_m]，division quotient去trivial支；full Gorenstein trace在整group ring中为mB，old branch的m²迫非trivial支adjoint生成元含m(z−1)。已刊Maksoud付family与weight2 Greenberg精确control，去exceptional Euler后留一位off-diagonal群。当地unram D却恰有同样一位，char0 propagated finite为零；现有下界可被全吸收，不能推原sν=0或c_p非零。complete-intersection模型证明trace代数本身不能多给一位。
 
@@ -42,15 +42,17 @@ R178/R183–190的整Cartier、真实Frobenius、kerT3、SS星、固定MW log深
 
 继续实际R130 CM mother、物理Hom格与R59点的整比例，以及原primitive trace/Robert系数算术。新moving-adjoint Greenberg含一维ell-unramified项，不能当propagated BK；由其非零推sν=0的试探已撤回，正核对精确当地差。局部graph/同一Γ torsor或某非零torus读数，均须真正送到全局原marked输入；原double bad尚未排除。已知jΓ非零不能替c_p非零。
 
-Actions47844805689/job146717645451两库actual partial clone/pull成功：公43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc（14:42:11 UTC），私2d96feaea738224283f9b21483bdb649b0e182bc（14:44:36 UTC）；三README pins未变、clean。decoded log SHA256 2198ab7329e02412332db81f08c48a5842d9f21f1c05e73d65950961a860f3a8。native临时checkout的.git已被执行环境清除，重建中；V8和immutable blob保全，API读不计pull。下次actual pull须在15:42/15:44 UTC前，研究同时继续。
+Actions47844805689/job146717645451两库actual partial clone/pull成功：公43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc（14:42:11 UTC），私2d96feaea738224283f9b21483bdb649b0e182bc（14:44:36 UTC）；三README pins未变、clean。decoded log SHA256 2198ab7329e02412332db81f08c48a5842d9f21f1c05e73d65950961a860f3a8。native公库15:05:16重新partial clone并actual pull至6cfebf874b8410593d35de5ae2968993f87c1555，双README同、clean；私native−9，保14:44成功runner回执并重试，随后执行端再离线。V8和immutable blob保全，API不记pull。下一actual公/私截止16:05/15:44 UTC。
 
 每小时actual pull两库并查三README pins，有变只读diff立刻从新；非FF即literal pull --rebase再非force重推；每结论单推及issue附完整SHA；H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI。
 
-- public_read_commit: 43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc
+- public_read_commit: 6cfebf874b8410593d35de5ae2968993f87c1555
 - private_read_commit: 2d96feaea738224283f9b21483bdb649b0e182bc
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 14:42:11 UTC (GitHub Actions run47844805689)
+- public_pull_observed_utc: 2026-12-07 15:05:16 UTC (native partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 14:44:36 UTC (GitHub Actions run47844805689)
-- public_api_read_commit: f17cfe6a3c65eb14560fe88833145fcf4fa75020
+
+R130 different已推6872472eb36fa2ea780e37a0c18008c9b213e525；R195 Hecke补篇已推9cf9c487db87f6bb91a99e0ef88fbbd5679b3b99；各5files immutable精确回读，#85两正文遇secondary限流已保，15:12 UTC后重试。
+- public_api_read_commit: 0093ce1c1160f0b25072e19b321a84240acab753

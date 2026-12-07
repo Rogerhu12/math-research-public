@@ -113,3 +113,7 @@
 ### R195 第二补篇：完整CM族上的整Hecke迹与精确当地差
 
 [完整证明](results/R195-second-supplement-the-ordinary-hecke-trace-on-the-full-cm-packet.md)。普通CM good-Hecke image为Λ[C_m]，division image去trivial支；Frobenius双性给整group-ring等式π(D_A)=mB。已刊Maksoud旧branch公式与精确weight2控制给非trivial CM伴随Greenberg群至少一位，且该位在off-diagonal。当地unram D与char0传播条件恰差同一位；无由此推出sν=0或原usual母类NV。另给有限平坦complete-intersection模型取等号，说明更强结论需新算术输入。root/global/author全文与原文核对。
+
+### R130 第二补篇：物理极化Fourier分子与两原sign
+
+[完整证明](results/R130-second-supplement-the-polarized-fourier-numerator-of-the-division-morphism.md)。实际D(x)/Δ(x)整且首残值为完整old类型上两Gaussian descended arms的配对；global crossed endomorphism r h^a W r†恒零使两个实际sign contraction相等。topological cell复形给ker N=(h−1)V，未把全部Tate模错误称free。原unaveraged toric sum、Hom norm、area与compact local factor共给D/(c_old ℓ)；相对R59的几何比例为D/ℓ²，其余真正period/L因子仍保留。此结果不证明任何sν或原c_p的非零。

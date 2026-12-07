@@ -105,3 +105,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The moving adjoint: one exact remaining local factor
 
 [The full CM Hecke trace](results/R195-second-supplement-the-ordinary-hecke-trace-on-the-full-cm-packet.md) proves the integral congruence and nonzero classical off-diagonal Greenberg group. At the ramified auxiliary prime its permitted unramified discrete local group has exactly the guaranteed length. The stricter characteristic-zero propagated local group is zero there. The present lower bound can therefore be exhausted locally. A second independent congruence, a stronger length bound, or a smaller actual local image would be required before this can constrain the original graph-class Frobenius coordinate. The proof does not supply such an improvement.
+
+## The original polarized Fourier numerator
+
+[R130's second supplement](results/R130-second-supplement-the-polarized-fourier-numerator-of-the-division-morphism.md) computes the actual integral numerator and the equality of its two signed contractions. The first remaining quotient is the pairing of the two original descended Gaussian arms; the crossed uniformizer pairing is zero. The geometric moving factor is now explicit. Continue with the integral comparison of the remaining old, adjoint, Néron and negative-central-value factors in the two actual point constructions. The split ordinary congruence ideal by itself is not the polarization of the division Jacobian's saturated map.
