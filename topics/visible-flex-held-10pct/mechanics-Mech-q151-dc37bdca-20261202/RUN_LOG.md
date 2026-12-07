@@ -123,3 +123,9 @@ R97原作业146379182217（47601112973、attempt46）计算及归档成功，发
 ### 第322批：0.8 mm软指自由270°原场及实际停点
 
 305原作业146289076996的计算于03:48:45 UTC停止，03:48:47归档成功、03:48:50发布失败。本批只读618522字节官方档16027996025，SHA `ee8de1b73dad168d7e213ac5c80d4e2a1f86d704283e1697f2b66d7a78f20ca0`。入场的五候选3744/4436块单列；末场、每组实际完成块、原停止类型及驻定门均从本次档读取，不把入场游标写成实际终点。[固定回读作业](parameters/read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d_job.json)不新增积分或平衡求解。
+
+第97次实际双仓pull分别在2026-12-07 03:38:22.401184／03:38:27.795211 UTC完成，根及课题README均未变。[1548字节原记录](results/runs/47744231556/extension-1-read-original-round97-two-repository-pull-record/output/rules.json) SHA `3d3b489de39f9268edf7f05c471323aa38eeccc9cd777b5199ee6df7b42f4980`；纯读作业146382284829仅复制原件。
+
+### 0.8 mm固定自由80°受理及600控制
+
+321纯读作业146384499978成功恢复原80°驻点，17控制由原父链逐节点核实，两指力21.3547755138／21.3547755026 N，均低于75°。70／75／80°三点的力峰在75°；不新增85°。80°上／合矩+.30483248995 N·m，余力1.17691569×10⁻⁷，原60°矩峰不变。[原6281字节实测](results/runs/47744920930/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/output/actual_H080_fixed_free_80_after_75.json) SHA `fe5545c353e0ecf536841dc526a44eabd4b8c9493bb6d4b8a0654fc7ad4f531e`。599底表加这一实点为600；只修正本案覆盖及下极零矩同值次数，其余已受数值不重算。

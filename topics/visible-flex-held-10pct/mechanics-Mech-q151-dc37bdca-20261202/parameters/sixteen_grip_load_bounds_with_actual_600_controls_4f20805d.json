@@ -1,0 +1,36 @@
+{
+  "stem": "sixteen_grip_load_bounds_with_actual_600_controls_4f20805d",
+  "previous": {
+    "commit": "5a939021cd6c4c6e7e87852f369f68798180bff6",
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_599_controls_4f20805d.json",
+    "bytes": 31532,
+    "sha256": "ec4169ddc2390b860140834250b193981a4687e4a7d44fda1c0d0583c067580f"
+  },
+  "prior": {
+    "commit": "2657dc5dec66cdc46fcb8f077ec5e17654d2e343",
+    "path": "results/runs/47730851445/extension-1-read-H060-H080-fixed-free-and-H040-soft-synchronous-actual-windows/output/H080_fixed_free/actual_held_window.json",
+    "bytes": 12120,
+    "sha256": "c4b40df532e6a0f82e16d1fd45ebd318af5918de0854bfcbcba096056a56d7e9"
+  },
+  "current": {
+    "commit": "d31ef58a0dea91efde155325c61baaa4b8673b51",
+    "path": "results/runs/47744920930/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/output/actual_H080_fixed_free_80_after_75.json",
+    "bytes": 6281,
+    "sha256": "fe5545c353e0ecf536841dc526a44eabd4b8c9493bb6d4b8a0654fc7ad4f531e"
+  },
+  "physical_archive_id": 16026108536,
+  "physical_archive_sha256": "6ba8b324f95462fbbc3a13a2b780d2c9327a787085ab3343fd52e1053fa43d5d",
+  "reader": [
+    "scripts/read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.py",
+    "93d45b40e27baf48bbaee4d70aea5d6f8e17addfe2c8a4a928e4a3c3767302ad"
+  ],
+  "output_layout": "Replace updated_case in previous.cases under the same thickness, waist, and lower pole. Other cases retain their earlier sources and coverage.",
+  "manifest": {
+    "commit": "d31ef58a0dea91efde155325c61baaa4b8673b51",
+    "path": "results/runs/47744920930/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/run.json",
+    "bytes": 2208,
+    "sha256": "bdddf2c5ef95d47e63478a7bd58677d5e55f75f80b37eaebb1c7033a6bb41347"
+  },
+  "readback_run_id": "47744920930",
+  "readback_source": "daa60f239d3db367eaefc817d3da49fcc130bcf9"
+}
