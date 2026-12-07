@@ -1,0 +1,13 @@
+{
+  "new_initial_g": {
+    "S": "98/25",
+    "lambda0": "261125/262144",
+    "R": ".998",
+    "CZ": "3.1212",
+    "diameter": "9.836 +/- 4e-18"
+  },
+  "source": "301af7604272ea56f6f339a38ff2f815185d3584",
+  "old_data": "material template only",
+  "cases": 12,
+  "terminal": "fixed canonical hard family including .82"
+}
