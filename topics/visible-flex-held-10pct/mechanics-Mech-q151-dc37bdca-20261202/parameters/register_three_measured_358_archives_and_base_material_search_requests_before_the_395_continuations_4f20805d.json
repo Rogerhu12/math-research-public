@@ -1,0 +1,81 @@
+{
+  "reader": [
+    "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+    "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+  ],
+  "reader_plan": [
+    "parameters/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.json",
+    "9f6408046eead6a5b7e8640ba1bf04f24720d1089e3c82d7a3889892e5475dc6"
+  ],
+  "archive_registrations": [
+    "parameters/read_three_held_material_fields_from_their_next_measured_searches_4f20805d.json",
+    "e5a8eec1fc9aba61f42cce5bb3db46ce4f749ca61bfeb9234608f0c80f1d8422"
+  ],
+  "original_search_requests": [
+    "parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json",
+    "bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1"
+  ],
+  "scope": "Each archive belongs to the completed 358 physical search. Each request names its original search before the restart_archive override.",
+  "cases": [
+    {
+      "key": "H020_free295",
+      "worker": [
+        "scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+        "ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4"
+      ],
+      "request": [
+        "parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+        "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46"
+      ],
+      "archive": {
+        "run_id": 47814390232,
+        "job_id": 146612784616,
+        "source_commit": "4e95313b2a2a19b26b8dec8172a6d50cd189c599",
+        "archive_id": 16080052478,
+        "archive_name": "q151-extension-47814390232-1-H020-soft-free295-continue-the-current-paired-4096-source-after-1120-tiles",
+        "archive_bytes": 1083459,
+        "archive_sha256": "8939c00c769bc558d2a23ff5856cd7f88898fa94a6034928934294a459aeef0f"
+      }
+    },
+    {
+      "key": "H040_free75",
+      "worker": [
+        "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+        "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+      ],
+      "request": [
+        "parameters/contact_H040_free75_continue_its_measured_positive_material_trial_4f20805d.json",
+        "5b98c415fa503d9aa32755323180b559dc41e738255713a4836a67fada494bda"
+      ],
+      "archive": {
+        "run_id": 47814390232,
+        "job_id": 146612784708,
+        "source_commit": "4e95313b2a2a19b26b8dec8172a6d50cd189c599",
+        "archive_id": 16080712903,
+        "archive_name": "q151-extension-47814390232-1-H040-fixed-free75-from-13-accepted-steps-and-342-uniform-tiles",
+        "archive_bytes": 7115881,
+        "archive_sha256": "ea2dac8258e48e75eb2232c758327a39bc16050c1d80e93dba5796d975acc17b"
+      }
+    },
+    {
+      "key": "H080_free50",
+      "worker": [
+        "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+        "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+      ],
+      "request": [
+        "parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d.json",
+        "bad33e7d0761658da60d448db788672998f15975d1ee11f78240b4d587b82382"
+      ],
+      "archive": {
+        "run_id": 47814390232,
+        "job_id": 146612784760,
+        "source_commit": "4e95313b2a2a19b26b8dec8172a6d50cd189c599",
+        "archive_id": 16081002796,
+        "archive_name": "q151-extension-47814390232-1-H080-fixed-free50-from-3-accepted-steps-and-27-of-51-rectangles",
+        "archive_bytes": 3337496,
+        "archive_sha256": "08e1e61268dfa74b598761b5f3246cec5425c8742c03848b6529ece0cb677c91"
+      }
+    }
+  ]
+}

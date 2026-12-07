@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "437: read the completed389 H040 return105 physical archive, retain actual accepted-field history and material-trial progress, and regenerate only compact numerical receipts.",
+  "purpose": "438: receive the three completed395 physical archives through the frozen original readers and compare their current accepted histories with the registered3,20,9-step predecessors.",
   "jobs": [
     {
-      "name": "read-H040-fixed-sync-return105-389-field-and-material-search",
-      "script": "read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_954_tile_trial_4f20805d.py",
+      "name": "read-three-395-held-fields-and-current-material-trials",
+      "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_fixed_sync_return105_actual_389_material_field_and_current_search_4f20805d.json",
+        "{task}/parameters/read_three_395_held_fields_and_actual_material_trials_after_the_measured_restarts_4f20805d.json",
         "--plan-sha256",
-        "53122ee54f018e16d32ff572d82810a219df6a0e1a38e6bdf0e730c3e554e791",
+        "2addae03ef804c295c7b74c62a9a0908b1870af78caa005249d32eb4eae475ce",
         "--grid-dir",
         "{grid}",
         "--out",

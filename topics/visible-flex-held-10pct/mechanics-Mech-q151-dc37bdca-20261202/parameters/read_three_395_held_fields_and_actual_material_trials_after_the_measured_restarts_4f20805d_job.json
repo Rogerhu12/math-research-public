@@ -1,0 +1,14 @@
+{
+  "name": "read-three-395-held-fields-and-current-material-trials",
+  "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_three_395_held_fields_and_actual_material_trials_after_the_measured_restarts_4f20805d.json",
+    "--plan-sha256",
+    "2addae03ef804c295c7b74c62a9a0908b1870af78caa005249d32eb4eae475ce",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

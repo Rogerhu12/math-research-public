@@ -1,0 +1,103 @@
+{
+  "physical_reader": [
+    "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+    "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+  ],
+  "compact_reader": [
+    "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+    "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+  ],
+  "previous_requests": [
+    "parameters/register_three_measured_358_archives_and_base_material_search_requests_before_the_395_continuations_4f20805d.json",
+    "56ea5e9b81ee6868fce2530551eb62a94f5603081d29404518a454fd03451ae9"
+  ],
+  "cases": [
+    {
+      "key": "H020_free295",
+      "expected_execution": [
+        47872223732,
+        146814598010,
+        "fc5b9b185a183d7d149b618a6ce1859316ca4aed"
+      ],
+      "request": [
+        "parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+        "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46"
+      ],
+      "job": [
+        "parameters/contact_H020_soft_free295_continue_the_current_short_step_after_672_tiles_4f20805d_job.json",
+        "bdb665835b3c94b2e37964bc3ea7836874b3d09c2ca7a4f335f313d502019897"
+      ],
+      "resumed_measurement": [
+        "results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/current_H020_free295_material_state_and_search.json",
+        "fc27278474ac446490ef2e7bb9c89bfd650bbd35d0cbbf5b64b1e2cdff745a3c"
+      ],
+      "archive": {
+        "run_id": 47872223732,
+        "job_id": 146814598010,
+        "source_commit": "fc5b9b185a183d7d149b618a6ce1859316ca4aed",
+        "archive_id": 16107041389,
+        "archive_name": "q151-extension-47872223732-1-H020-soft-free295-from-three-measured-steps-and-672-current-short-step-tiles",
+        "archive_bytes": 1333962,
+        "archive_sha256": "8b21d6ab12976fbe3c87cd6ca310d1dff6b405cfabac84f7516670ee1458f028"
+      }
+    },
+    {
+      "key": "H040_free75",
+      "expected_execution": [
+        47872223732,
+        146814598170,
+        "fc5b9b185a183d7d149b618a6ce1859316ca4aed"
+      ],
+      "request": [
+        "parameters/contact_H040_fixed_free75_after_20_accepted_material_steps_and_813_uniform_tiles_4f20805d.json",
+        "231a6c869ddb007852ea794db39a874c87eada64f9a50c89ab5d746c7f12b479"
+      ],
+      "job": [
+        "parameters/contact_H040_fixed_free75_after_20_accepted_material_steps_and_813_uniform_tiles_4f20805d_job.json",
+        "d66bb3c4213a8f63aa5e2d9637f755e4e60c329c9e240718cd6d63947491d8cd"
+      ],
+      "resumed_measurement": [
+        "results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/current_H040_free75_material_state_and_search.json",
+        "b1aa066fbaa95a9d1e423db1d5affc247fb0e02b5ab8ef945314cd7878827b8c"
+      ],
+      "archive": {
+        "run_id": 47872223732,
+        "job_id": 146814598170,
+        "source_commit": "fc5b9b185a183d7d149b618a6ce1859316ca4aed",
+        "archive_id": 16106576362,
+        "archive_name": "q151-extension-47872223732-1-H040-fixed-free75-from-20-accepted-steps-and-813-uniform-tiles",
+        "archive_bytes": 10688441,
+        "archive_sha256": "ac090d62bb126d1ee97d74fe9616eeab1e446dc06c5a2c9f49f44d9b71c6a7d2"
+      }
+    },
+    {
+      "key": "H080_free50",
+      "expected_execution": [
+        47872223732,
+        146814598398,
+        "fc5b9b185a183d7d149b618a6ce1859316ca4aed"
+      ],
+      "request": [
+        "parameters/contact_H080_fixed_free50_after_9_accepted_material_steps_and_360_uniform_tiles_4f20805d.json",
+        "c4aa566cf0847fbdf16a5b1071e4e0c643a85d7688a2cd983536e2b4da300d00"
+      ],
+      "job": [
+        "parameters/contact_H080_fixed_free50_after_9_accepted_material_steps_and_360_uniform_tiles_4f20805d_job.json",
+        "ac2e4f0cf3c23069877daa21bc92b63a655a29fb307fb4469b41fe7df5f58323"
+      ],
+      "resumed_measurement": [
+        "results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/current_H080_free50_material_state_and_search.json",
+        "f216355e3be40bf06676f8b30c3017fbdbeac08451de87c7e550bc3fc75f748a"
+      ],
+      "archive": {
+        "run_id": 47872223732,
+        "job_id": 146814598398,
+        "source_commit": "fc5b9b185a183d7d149b618a6ce1859316ca4aed",
+        "archive_id": 16106372220,
+        "archive_name": "q151-extension-47872223732-1-H080-fixed-free50-from-9-accepted-steps-and-360-uniform-tiles",
+        "archive_bytes": 4510793,
+        "archive_sha256": "7cad0ec75dd82d71de6dac22fdfc7796b14574ba397fd2eec69c3fa80d268d95"
+      }
+    }
+  ]
+}
