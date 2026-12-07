@@ -37,17 +37,17 @@ function frame(c,s){
  const N=mvec(i,[mul(mul(rat(-2),q),c),mul(mul(rat(2),q),s),sub(one,sq(q))]);
  return {X,T,N,c2};
 }
-function midpoint(c,s){
+function midpoint(c,s,arc=Y){
  const {X,T,N,c2}=frame(c,s),v=pow(mul(rat(1,2),sub(one,c2)),6),K=mul(rat(2),inv(sq(add(one,sq(q)))));
  let A=zero,B=zero;const n=128,Ri=inv(R);
  for(let j=0;j<n;j++){
- const t=mul(Y,rat(2*j+1,2*n)),a=smoothIntegral(t,h),b=smoothIntegral(sub(t,sw),width);
+ const t=mul(arc,rat(2*j+1,2*n)),a=smoothIntegral(t,h),b=smoothIntegral(sub(t,sw),width);
  const phi=add(mul(mul(K,sub(t,a)),c2),sub(mul(v,sub(mul(mul(rat(2),Ri),a),mul(add(late,Ri),b))),mul(Ri,a)));
  const [co,si]=trig(phi);A=add(A,co);B=add(B,si);
  }
- const mid=vadd(X,mvec(mul(Y,rat(1,n)),vadd(mvec(A,T),mvec(B,N))));
+ const mid=vadd(X,mvec(mul(arc,rat(1,n)),vadd(mvec(A,T),mvec(B,N))));
  // T is unit, |T'|<=2: per-panel midpoint chord-integral error <= 2*Delta^2/4.
- const er=mul(sq(Y),rat(1,2*n))[1];
+ const er=mul(sq(arc),rat(1,2*n))[1];
  return mid.map(x=>[x[0]-er,x[1]+er]);
 }
 const c=rat(9,41),s=rat(-40,41),L=[rat(9,10),zero,rat(-61,25)],Q=vadd(L,[zero,rat(-3,25),zero]),axis=[rat(-8,17),zero,rat(15,17)];
@@ -57,3 +57,22 @@ const final=vadd(L,vadd(mvec(rt2,vsub(W,cross(axis,W))),mvec(mul(sub(one,rt2),do
 const far=len(vsub(final,Q));if(!(bare[1]<rat(87,100)[0]&&diam[0]>rat(9,2)[1]&&far[0]>rat(313,100)[1]))throw Error('bounds');
 const result={scale:String(sc),initial_chord:bare.map(String),initial_diameter_lower:String(diam[0]),final_chord:far.map(String),euclidean_midpoint_error:0.875**2/256};
 console.log(JSON.stringify(result));
+function tangentAt(c,s,arc) {
+ const {T,N,c2}=frame(c,s),a=smoothIntegral(arc,h),b=smoothIntegral(sub(arc,sw),width);
+ const v=pow(mul(rat(1,2),sub(one,c2)),6),Ri=inv(R),K=mul(rat(2),inv(sq(add(one,sq(q)))));
+ const phi=add(mul(mul(K,sub(arc,a)),c2),sub(mul(v,sub(mul(mul(rat(2),Ri),a),mul(add(late,Ri),b))),mul(Ri,a)));
+ const [co,si]=trig(phi);return vadd(mvec(co,T),mvec(si,N));
+}
+const near=[];
+for (const [ex,ez,x] of [[zero,one,zero],[rat(-20,101),rat(99,101),rat(3,25)]]) {
+ const C=[x,zero,rat(-27,10)],e=[ex,zero,ez],B=vadd(C,[zero,rat(3,25),zero]),ey=[zero,one,zero],s0=rat(9,10);
+ const X=midpoint(zero,one,s0),T=tangentAt(zero,one,s0),u=rat(3,20),v=rat(1,4);
+ const raw=len(vsub(vadd(X,mvec(u,T)),vadd(B,mvec(v,ey))));
+ const upper=add(raw,mul(add(sq(u),sq(v)),rat(10,9)));
+ const W=vsub(frame(neg(rt2),rt2).X,C);
+ const moved=vadd(C,vadd(mvec(rt2,vsub(W,cross(e,W))),mvec(mul(sub(one,rt2),dot(e,W)),e)));
+ const far=len(vsub(moved,B));
+ if(!(upper[1]<rat(87,100)[0]&&far[0]>rat(3)[1]))throw Error('two geodesic near disk '+[upper,far]);
+ near.push({source_x:x.map(String),chord_upper:String(upper[1]),terminal_chord_lower:String(far[0])});
+}
+console.log(JSON.stringify({other_two:near,scale:String(sc)}));
