@@ -40,13 +40,12 @@ jobs:
           d="$RUNNER_TEMP/f47"
           mkdir -p "$d/parent"
           gh run download "$PORT_RUN" --repo "$GITHUB_REPOSITORY" --name verified-material47-input --dir "$d"
-          echo "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb  $d/physical-input.v8" | sha256sum -c -
           archives=(16083149731 16086425460 16085935469 16086300211)
           hashes=(225ab42a7fbbb833e0f295644de4ff47214981224dc564a0c19551736e7fd949 8402f4b43cb1a6f30de3acaf0ba535275cfeae0e16af37f6703b25d1ebb2d64a 4b8f05c2ade79403862c861b2479f96e87d80e3511c632214ef6005cd6ccbf44 5d6d0f5d15e8329081d2862437e0c28a472fb6bc949610ce4f679933683c985c)
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/${archives[$SHARD]}/zip" > "$d/parent.zip"
           echo "${hashes[$SHARD]}  $d/parent.zip" | sha256sum -c -
           unzip -q "$d/parent.zip" "packed-$SHARD.json" -d "$d/parent"
-          node --max-old-space-size=8000 topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-packed-force-stream.mjs "$d/physical-input.v8" "$d" "$SHARD" 4 "$d/parent" 25..46
+          node --max-old-space-size=8000 topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-packed-force-stream.mjs "$d" "$d" "$SHARD" 4 "$d/parent" 25..46
       - uses: actions/upload-artifact@v4
         with:
           name: material47-moments-${{ matrix.shard }}
