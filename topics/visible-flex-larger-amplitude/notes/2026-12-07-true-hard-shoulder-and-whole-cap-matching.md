@@ -154,3 +154,41 @@ does not pay them. A finite spectral word and a whole solved shoulder
 must be identified separately.
 
 This is a strict-positive corollary of the complete comparison identities, not a new cap-existence assertion. Root read R399 at Git 1247def0d1fb35c7ede0c19d7088e786a0b89929 and R423 at a7ca34eee618d598bc7b2b44231801387bc0bc64 in full. At a given numerical shoulder, a finite sampled rotation-order scan remains a diagnostic until its full angular interpolation, all maxima and the actual Cauchy-to-trace error have been controlled.
+
+## Changing the actual negative shoulder while retaining the literal hard waist
+
+The complete new source r1386_new_gate.py imports only the already published r371_true_hard_shoulder.py and ordinary NumPy/SciPy. It keeps the entire original wide waist, e=0, and the exact hard interval 0<=s<=.02. Put z=(s-.02)/.15, clipped to [0,1], and
+\[
+ \psi(s)=\sin^2(\pi z)\sum_{j=0}^4\kappa_j\cos(j\pi z),\qquad
+ \kappa=(.30,-.09,-.22,.03,-.106).
+\]
+If K_old=-r_old''/r_old is the complete WideReference function above and S is the same quintic cutoff on [.158,.17], the new literal curvature is
+\[
+ K_{\rm new}(s)=(1-S(s))K_{\rm old}(s)e^{\psi(s)}+.25S(s).
+\]
+Solve r''=-K_new r from the same exact hard endpoint. This is a new entire metric design; it does not borrow the old shoulder's certificates. The parameter --amplitude 0 multiplies psi by zero and recovers the original A for a comparison. The final high-resolution commands keep amplitude=1 and every physical parameter fixed.
+
+For this inward meridional orientation, n=1/R and m=V/R. The diagnostic forms the even pi-periodic Fourier interpolation of n and the primitive of m (the positive constant r^2 does not affect its extrema). For each listed positive phase it evaluates the shift difference on a full search grid, refines every sampled local maximum, and reports the smallest delta n / sin(alpha) among the largest found maxima. Thus it is an explicitly finite search, including its Fourier/symmetry projection; it does not certify all extrema, all phases, the true Cauchy trace, or cap existence.
+
+The branch's actual fixed-input 1024/850 and 1536/1300 runs returned sampled Cartesian Gram maxima about 3.921e-7 and 1.94479248101654e-8, with actual sampled C about 3.75858 and 3.75880258704178. The latter used 202 phases, a 2049-point angle search and five cuts from the located K-zero plus .00001 through .17; its smallest reported normalized order margins were .0305537494, .0293972289, .0271531487, .0240661616 and .0214569277. These change the former numerical wrong-sign diagnostic while preserving the exact hard waist. They are preliminary finite results; the independent public cold reproduction is separate. The whole positive-cap return, all physical seam jets and the full closed-body tube remain unpaid.
+
+The circular-sector normalization is omega=.2. Its actual characteristic travel is the integral of sqrt(-K)/sqrt(omega^2-r_s^2), not the omega=1 rotational-reference expression. The complete interval source short_A_window_check.py uses the literal original A before .158, where its tail cutoff is zero. It bounds |r_s|<.09, r<.873, and sqrt(-K)>.90, .75, .65 on [0,.02], [.02,.08], [.08,.158], respectively. Consequently the travel is greater than
+\[
+ (.02\cdot.90+.06\cdot.75+.078\cdot.65)/.2
+ =.5685>\pi/2-1.02.
+\]
+The original A has therefore already exhausted this guaranteed rigid sector before its positive transition. R382's surviving-sector obstruction cannot reject it using an omega=1 estimate. The kernel's complete analytic integral for the endpoint normalization and every interval cell are in its source; this fact does not establish a matching cap.
+
+| New entire source under computations/ | Bytes | Git blob | SHA-256 |
+|---|---:|---|---|
+| r1386_new_gate.py | 4845 | 02668cc6db416f9fd58865d0452847b481af2e94 | d9f067fbd08107f3c591c93a2c045f4ce4ec217222e70201e5aac6ac9d4a99ae |
+| short_A_window_check.py | 1741 | b60bb30b8a615454df122911ae5ed554d7efc219 | ec7d204eb6512926b718a41c728cfb9a60a239f49acd7b5c47f064f7f56323a6 |
+
+Cold reproduction from the computations directory, with runtime output prefix OUT:
+```bash
+python -B short_A_window_check.py
+python -B r1386_new_gate.py --nq 1024 --steps 850 --phase 101 --angle-grid 1537 --amplitude 0
+python -B r1386_new_gate.py --nq 1024 --steps 850 --phase 101 --angle-grid 1537 --save "$OUT/new-1024"
+python -B r1386_new_gate.py --nq 1536 --steps 1300 --phase 201 --angle-grid 2049 --save "$OUT/new-1536"
+```
+The directed optical calculation uses mpmath 1.3.0; the physical calculation uses NumPy 2.3.5 / SciPy 1.17.0. Each saved cut is a full runtime state with the actual Cartesian position/frame and all three form entries, regenerated from these literal inputs. No generated state is an unpublished input or is committed to Git.
