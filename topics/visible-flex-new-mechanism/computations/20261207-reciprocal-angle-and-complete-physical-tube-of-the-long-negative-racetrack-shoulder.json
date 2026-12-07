@@ -14,13 +14,14 @@
   ],
   "independent_material_rays": 2048,
   "reciprocal_angular_resolutions": [
-    4096,
     8192,
     16384,
     32768
   ],
   "max_temporal_step": 0.0006,
-  "source_blob": "81267beabe477a68663ea58147f88415b042ac91",
+  "source_blob": "87ba7ead893d5dd71925248faff7728739dbf4cd",
   "directed_certificate_blob": "5f566ee8f58db09cd167cf49fdba377e4b3764e5",
-  "prior_world_run": 47834894777
+  "prior_world_run": 47834894777,
+  "prior_directed_width_run": 47839347051,
+  "weak_angle_density_gain": 65
 }
