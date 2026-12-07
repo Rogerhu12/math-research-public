@@ -1,0 +1,20 @@
+{
+  "name": "H080-fixed-free50-from-3-accepted-steps-and-27-of-51-rectangles",
+  "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_after_3_accepted_material_steps_and_27_rectangles_4f20805d.json",
+    "--plan-sha256",
+    "dcf51c02144d3a54a88eb2c3c8c9d9193c7d4aaec332b1b380c1e9b9eb7361e0",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "357: restore the previously successful numerical-library initialization order before rebuilding the frozen H040 parent, then perform the same six-component surface-curvature calculation without changing its physical parameters or identity checks.",
+  "purpose": "358: continue the four measured held-shell fields from their accepted physical coordinates, signed material directions and actual unfinished integration cursors; reuse the original solver and all completed work.",
   "jobs": [
     {
-      "name": "H040-soft-free270-six-curvature-components-at-the-two-measured-2447-hotspots",
-      "script": "contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
+      "name": "H020-soft-free295-continue-the-current-paired-4096-source-after-1120-tiles",
+      "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
         "--plan-sha256",
-        "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00",
+        "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -21,7 +21,71 @@
         "--tile-rings",
         "4",
         "--kernel-cache-mib",
-        "0"
+        "0",
+        "--later",
+        "{task}/results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H020_free295_material_state_and_search.json",
+        "--later-sha256",
+        "92fd581ebbadbf38ef0ebb640478f5115f938b6253d728834bdc114384529a5b"
+      ]
+    },
+    {
+      "name": "H040-fixed-free75-from-13-accepted-steps-and-342-uniform-tiles",
+      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_free75_after_13_accepted_material_steps_and_342_uniform_tiles_4f20805d.json",
+        "--plan-sha256",
+        "d6e45a11452dec0947b039001c325893cc5fc6bddeb36949ac113dccb89516c3",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-fixed-free50-from-3-accepted-steps-and-27-of-51-rectangles",
+      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_free50_after_3_accepted_material_steps_and_27_rectangles_4f20805d.json",
+        "--plan-sha256",
+        "dcf51c02144d3a54a88eb2c3c8c9d9193c7d4aaec332b1b380c1e9b9eb7361e0",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-soft-sync90-from-14-accepted-steps-and-329-uniform-tiles",
+      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_soft_sync90_after_14_accepted_material_steps_and_329_uniform_tiles_4f20805d.json",
+        "--plan-sha256",
+        "90b4a33dba4bc78c62760a62abb52f8441ad513a5a2f6bacee04c7834c9211d7",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
       ]
     }
   ]

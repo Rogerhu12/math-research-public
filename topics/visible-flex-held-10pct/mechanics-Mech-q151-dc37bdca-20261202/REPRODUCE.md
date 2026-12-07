@@ -389,3 +389,14 @@ python scripts/contact_H040_return105_positive_material_search_after_the_measure
 ### 357：恢复原数值库顺序后执行351原命令
 
 沿用351的参数和完整命令，脚本改用提交中SHA-256 `9c17032a03c7b100796205c9ddd9fef92f9156fd1e6f75c448fbe32946e21ba8` 的同名版本。先导入原物理模块，让其设置数值库native profile，再使用该父模块的NumPy实例。351原失败在六列积分之前，故此次无新六列积分块可续；338已经通过的位移场、三套完整材料积分和面网仍直接读取。原失败见运行47806390854及其 `failure_2453_surface_curvature_field.json`。
+
+### 358：四个保存场按实际游标继续
+
+下列 `_job.json` 保存完整可运行命令。H2复用原329参数，以 `--later` 读取355的16813 B原件及其归档；三个正权案各参数只增加本案 `restart_archive`。原命令中 `{task}` 为本目录、`{cache}` 为四源缓存、`{grid}` 与 `{out}` 为各案独立输出目录。真实x/d、方向和材料游标由原程序核对，已完成累加器直接读取。
+
+- `parameters/contact_H020_soft_free295_continue_the_current_4096_source_after_1120_tiles_4f20805d_job.json`，SHA-256 `3a03005fdab0271ed04bd69f551724c744156d8333ccc51908d6d473c05669d7`。
+- `parameters/contact_H040_fixed_free75_after_13_accepted_material_steps_and_342_uniform_tiles_4f20805d_job.json`，SHA-256 `afbaeada11ddd53051c366dd5d6621e988575f6dda35dce94d63072eb0aeeaf7`。
+- `parameters/contact_H080_fixed_free50_after_3_accepted_material_steps_and_27_rectangles_4f20805d_job.json`，SHA-256 `125fbdaed7432dcfb9a35efcc6c78a92f8a321c436edb80ed0108f8acf467ac1`。
+- `parameters/contact_H080_soft_sync90_after_14_accepted_material_steps_and_329_uniform_tiles_4f20805d_job.json`，SHA-256 `fed811173acc68aaa45c93dadd10a1e84cb53ba3d7d1e19aadd3f7cd3466ae44`。
+
+H2入口SHA-256 `ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4`；三正权入口SHA-256 `aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b`。本批未改求解器、接触参数或验收门。原物理档案及当前读数见运行47810967936的 `original_four_measured_held_material_documents.json` 和四份 `current_*_material_state_and_search.json`。整体请求SHA-256 `67aacb85c9ec8c273c40a500db28abdad2c1cb926afc90ac52c5a3d6c3d5c90a`。

@@ -1,0 +1,26 @@
+{
+  "name": "H020-soft-free295-continue-the-current-paired-4096-source-after-1120-tiles",
+  "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+    "--plan-sha256",
+    "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0",
+    "--later",
+    "{task}/results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H020_free295_material_state_and_search.json",
+    "--later-sha256",
+    "92fd581ebbadbf38ef0ebb640478f5115f938b6253d728834bdc114384529a5b"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "H040-fixed-free75-from-13-accepted-steps-and-342-uniform-tiles",
+  "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_free75_after_13_accepted_material_steps_and_342_uniform_tiles_4f20805d.json",
+    "--plan-sha256",
+    "d6e45a11452dec0947b039001c325893cc5fc6bddeb36949ac113dccb89516c3",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

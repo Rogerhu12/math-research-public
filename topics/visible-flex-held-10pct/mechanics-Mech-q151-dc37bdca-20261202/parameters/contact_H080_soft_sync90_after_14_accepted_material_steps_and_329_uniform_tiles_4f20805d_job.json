@@ -1,0 +1,20 @@
+{
+  "name": "H080-soft-sync90-from-14-accepted-steps-and-329-uniform-tiles",
+  "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync90_after_14_accepted_material_steps_and_329_uniform_tiles_4f20805d.json",
+    "--plan-sha256",
+    "90b4a33dba4bc78c62760a62abb52f8441ad513a5a2f6bacee04c7834c9211d7",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
