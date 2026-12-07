@@ -183,3 +183,9 @@
 
 - [新完整体的59个真二维球图更新](notes/2026-12-07-fifty-nine-general-coordinate-updates-on-the-complete-new-carrier-improve-the-expansive-error-but-not-the-compressive-extreme.md) — 79f89fcc/40dc2774；g9385→124.8，但压缩极端未改善；完整art16070184255。
 - [两个完整log矩阵锥与自由目标全导数](results/R940-two-complete-log-matrix-cones-control-both-metric-extremes-with-the-full-varying-target-differential.md) — 1c59ef4c/5b5f9a28；全上下谱凸子问题及真实非线性全物接受，非存在性结论。
+
+- [Full focal failure and the repaired terminal motion of the twice-fitted capsule](results/R940-ten-joint-capsule-steps-lower-the-held-common-metric-error-but-a-true-terminal-focal-direction-fails-and-a-local-time-repair-preserves-both-motion-bounds.md)
+
+- [A complete two-elbow sphere with simultaneous geometric and material motion and uniform common tensor error below .217](results/R940-a-closed-two-elbow-opening-sphere-has-uniform-reach-and-simultaneous-large-image-and-material-motion-with-an-explicit-common-tensor-below-twenty-two-percent.md)
+
+- [A complete inward-facing sphere with a single tensor below .099234 throughout the motion](results/R940-an-initially-open-inward-facing-two-elbow-sphere-has-global-reach-two-terminal-motion-witnesses-and-a-single-tensor-with-uniform-error-below-one-tenth.md)
