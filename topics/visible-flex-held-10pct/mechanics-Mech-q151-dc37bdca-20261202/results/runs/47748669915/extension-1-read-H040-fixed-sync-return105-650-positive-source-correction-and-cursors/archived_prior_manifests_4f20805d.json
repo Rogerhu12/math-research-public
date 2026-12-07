@@ -1,0 +1,8 @@
+{
+  "source_commit": "cb00934c88970e660d661ef7ca4f239890c0d309",
+  "retained_current_manifest": "results/runs/47748669915/extension-1-read-H040-fixed-sync-return105-650-positive-source-correction-and-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199938158,
+  "registry_sha256": "899ca015ccfa12f19161913b9e0f28851dad6cfe02dfe5d59231df181009b5c1"
+}
