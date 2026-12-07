@@ -1,14 +1,19 @@
 name: New signed physical forcing in modes 25 through 46
 on:
-  push:
-    paths:
-      - .github/workflows/exact-nearby-e68bc6c3-material47-force.yml
+  workflow_run:
+    workflows: [Signed outer polar inputs for forty-seven material modes]
+    types: [completed]
   workflow_dispatch:
+    inputs:
+      polar_run:
+        description: Run containing the verified physical input
+        required: true
 permissions:
   actions: read
   contents: read
 jobs:
   new-moments:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 240
     strategy:
@@ -23,6 +28,7 @@ jobs:
       - name: Enclose the missing physical moments on the certified source clock
         env:
           GH_TOKEN: ${{ github.token }}
+          PORT_RUN: ${{ github.event.workflow_run.id || inputs.polar_run }}
           SHARD: ${{ matrix.shard }}
         run: |
           set -euo pipefail
@@ -33,8 +39,7 @@ jobs:
           test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           d="$RUNNER_TEMP/f47"
           mkdir -p "$d/parent"
-          run=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow exact-nearby-e68bc6c3-material47-polar-inputs.yml --limit 1 --json databaseId --jq '.[0].databaseId')
-          gh run download "$run" --repo "$GITHUB_REPOSITORY" --name verified-material47-input --dir "$d"
+          gh run download "$PORT_RUN" --repo "$GITHUB_REPOSITORY" --name verified-material47-input --dir "$d"
           echo "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb  $d/physical-input.v8" | sha256sum -c -
           archives=(16083149731 16086425460 16085935469 16086300211)
           hashes=(225ab42a7fbbb833e0f295644de4ff47214981224dc564a0c19551736e7fd949 8402f4b43cb1a6f30de3acaf0ba535275cfeae0e16af37f6703b25d1ebb2d64a 4b8f05c2ade79403862c861b2479f96e87d80e3511c632214ef6005cd6ccbf44 5d6d0f5d15e8329081d2862437e0c28a472fb6bc949610ce4f679933683c985c)
