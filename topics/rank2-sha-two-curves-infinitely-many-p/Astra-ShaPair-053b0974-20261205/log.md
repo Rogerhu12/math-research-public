@@ -705,3 +705,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核cyclotomic联合指定、真p^a-star范数、socle及整annihilator；两原缺失orbit总数独立a有界。
 - primitive D含p^(k−1)，本家族不增加原c_p读数深度；高层s分裂/局部格未付，不搬一层Selmer结论。
 - R63第二 b21735a4984a4fcf2742b19ad2f8865f4590f969六文件exact、#85 7490589806；非FF已立即literal pull尝试后CAS新head推成，17:39 native重试仍502。
+
+## 2026-12-07 17:43:42 UTC — restore display delimiters and renew actual source sync
+- 按固定manifest仅改64篇result的764个独占行数学定界符，逐个旧/new blob精确核对，公式内容、归档及任何数学结论均未改。
+- 已纠正两条issue评论的改动文件数并逐字回读；R63第三f2090d8a8c8d884d3089bb438f65805a6fee0fce为五文件，不是六文件。
+- 根13只读双库partial clone/pull请求续发，17:04/17:06 actual成功回执和18:04/18:06截止保留；API读取不计pull。继续双小素数真均值。

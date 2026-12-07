@@ -13,14 +13,14 @@ There is a fixed finite set $J$ of primes prime to $N$, each satisfying $\epsilo
 Every $j\in J$ satisfies $a_j(\Theta_m)=0$ exactly for every such $m$. If $\chi_{-4}(j)=-1$ there is no Gaussian ideal of norm $j$. In the other case $\chi_\ell(j)=+1$ and the two conjugate Gaussian ideals have equal finite weights and opposite signed harmonics. For any sufficiently large irregular study prime $p\notin J$, the ordinary stabilizations have the same coefficients at $j$ as the primitive series. Their ordinary difference quotient gives $a_j(D_{i,p})=0$ exactly.
 
 For $n\ge0,\ n\notin J$, let $c_{nj}$ be the unique coefficients for which
-$
+$$
              a_n(f)+\sum_{j\in J}c_{nj}a_j(f)=0
                     \quad(f\in H^0(X,\omega)_\epsilon).                     \tag{1}
-$
+$$
 There are sections $k_n$ of $W$, regular away from the infinity orbit, in its $\epsilon$-diamond and $\chi_\ell$-geometric Galois type. At the primitive cusp their complete polar part in the Tate coefficient is
-$
+$$
                    i\left(q^{-n}+\sum_{j\in J}c_{nj}q^{-j}\right).           \tag{2}
-$
+$$
 Indeed the obstruction to principal parts in $W$ pairs with $H^0(\omega)$ by the sum of residues. All other diamond types are annihilated by the projected orbit; in the indicated type the obstruction is $i d_\infty$ times (1). At the marked Tate cusp $\sigma$ changes the root of unity by diamond $t=\chi_{\rm cyc}(\sigma)$, while $q$ is fixed. Thus the factor $i$ on this chart and the diamond character combine to give $\chi_{-4}\epsilon=\chi_\ell$, as in R176. Equation (1) is stable under Galois on Fourier coefficients, so $c_{nj}\in\mathbf Q$. The sign at the stabilizer $-1$ on $\omega^{-1}$ agrees with $\epsilon(-1)$. Averaging Serre lifts under the finite groups realizes these two types. A fixed integer clears all principal-part denominators: choose a fixed integral Fourier basis and invert its one fixed minor. Equivalently the weight-one Hecke eigenbases have integral positive Fourier coefficients up to a fixed denominator by the Artin and Eisenstein formulas (and the constant terms have fixed denominators). Over a fixed ring of integers with a finite set inverted these lifts may be chosen integral simultaneously for all $n$. Relative Serre duality and base change make the obstruction module torsion free after the same finite exclusion, so the integral principal parts with zero pairings have integral lifts. The choice of their holomorphic summands has no effect on any cusp reading.
 
 For each $n\notin J$, the complete cusp sum of the pairing with $\Theta_m$ is exactly $i d_\infty a_n(\Theta_m)$. For the tangent it is $i_p d_\infty a_n(D_{i,p})$ whenever its cusp expansion is used, including to every finite precision. Indeed the correction terms in (2) vanish by the preceding paragraph; every orbit term is identical. These are physical linear readings of the individual coefficients. In particular if $r=\lambda\bar\lambda$ is a good split rational prime with $\chi_\ell(r)=-1$, its coefficient is $2\eta_\delta((\lambda))(\bar\lambda^m-\lambda^m)$; for $p\ne r$ its tangent coefficient is $2\eta_\delta((\lambda))\log_p(\bar\lambda/\lambda)/\log_p(1+p)$. This last nonzero $p$-adic number is the coefficient of the specified test $k_r$.
@@ -36,20 +36,20 @@ For each irregular split study $p$ and $a\ge1$, R170 gives a true weight-one mer
 The polar parts in (2), for $n\le L,\ n\notin J$, form an integral basis of the possible polar-part tuples after inverting the single fixed minor; the kernel consists of holomorphic sections of $W$. Thus write the local correction as $\sum v_{n,p}k_n$ plus a holomorphic term, with $v_{n,p}\in\mathbf Z_p$ on the chosen rational chart after dividing out its $i_p$ factor. In detail one may work over the fixed unramified old coefficient field and descend the whole projected tuple, since the input, the lifted Hasse divisor and the rational residue conditions have the R176 geometric type; equivalently divide chart coefficients by $i$ and take normalized finite-field-coefficient trace in the unramified coefficient extension. In particular the reduction of the local formula to $\mathbf Z_p$ incurs no moving index. The holomorphic summand affects neither the marked charges nor any cusp residue. It is retained when making the supersingular numerator regular.
 
 The fixed simple cusp poles of $h$ are retained throughout the affine correction; multiplying them by the cuspidal representative produces no cusp residue. The global residue theorem applied to $h_0+v$ and the meromorphic representative now gives the original marked value, up to the single negative cusp sign, as the sum of its infinity coefficients. This is a congruence modulo $p^a$; R170 identifies the cusp expansions and the ordinary CM evaluations integrally. With the constant $i_p d_\infty$ it is
-$
+$$
  -M'_i(0)\equiv i_p d_\infty\left(a_{r_0}(D_{i,p})
              +\sum_{\substack{0\le n\le L\\n\notin J}}
                          v_{n,p}a_n(D_{i,p})\right)\pmod{p^a}.              \tag{3}
-$
+$$
 Each coefficient $a_n(D_{i,p})$ is a signed sum of normalized logarithms in the fixed Gaussian study embedding and is integral; at indices divisible by $p$ it is the actual ordinary coefficient, with the two primitive unit endpoints and their matching finite coefficients as in R174. The formula does not replace it there by the derivative of the undepleted full Euler factor.
 
 ## A joint integer and its range
 
 For a window of irregular primes and any common precision $a$, let $M=\prod p^a$ and take $L\ll_{\rm old}a p_{\max}+1$ large enough for all the preceding local corrections. At each $n$ prescribe the **whole single coefficient** $i_p d_\infty v_{n,p}a_n(D_{i,p})\pmod{p^a}$; at $r_0$ add its fixed coefficient from (3). These scalar residues can alternatively be computed from the original signed Gaussian norm shell and the normalized local logarithms, including their old signs. In characteristic zero at the calibrating prime prescribe zero for the variable correction and keep $i d_\infty a_{r_0}(\Theta_4)$ for the fixed contribution. A fixed integer $b_1$ clears the fixed normalizations. Choosing centered integer lifts jointly modulo $q_0M$ and summing gives a nonzero rational integer $A$ with
-$
+$$
  A\equiv -b_1 M'_i(0)\pmod{p^a},\qquad
  |A|\ll_{\rm old} M\bigl(1+\#\{n\le L:n=x^2+y^2\}\bigr)\ll M(L+1).       \tag{4}
-$
+$$
 All nonnorm indices have zero primitive and ordinary signed coefficients and may be lifted as zero. The old Fourier correction at $J$ vanishes as established above. The fixed calibration forces the nonzero assertion, including when all studied derivatives vanish. This polynomial bound does not require positive-density ordinarity. Normalizing by $(p-1)\log_p(1+p)/p$ on the local side instead gives the R174 convention.
 
 In (3), a chosen single weak test has an explicit individual Euler logarithm, and the coefficients of the required linear combination depend on the supersingular divisor. Formula (4) alone permits $A$ to be a nonzero multiple of $M$. It supplies no nonvanishing assertion for the original marked combination.

@@ -85,15 +85,15 @@ Equations (3) and (4) give the full Hecke averages of the actual moving angular 
 For this calculation use the original R147 Hamilton chart for the 137 row. For $h=A+Bj$ write $w(h)=2(w_{\rm Re}(h),w_{\rm Im}(h))$ in the notation of R147 (4), retaining its first-diagonal convention at $137$. Thus $w$ is the full old Gaussian table in the two integer coordinates. The slope of the matrix image is $x=-\bar B/A$ and the original R147 angle is $i_0 A/\bar B$. Its logarithm is $-j(x)$ at the finite nonzero positions. The fixed physical pair of frames in this chart is therefore $(0,\infty)$. This coordinate convention is used in the rest of the proof.
 
 Write $\ell=17$ and fix the following oriented ray for $Q$:
-$
+$$
         \lambda_Q\equiv25+52i\pmod{4\cdot17\cdot137},\qquad
         \lambda_Q\equiv-1\pmod{pO}.                              \tag{6}
-$
+$$
 The first congruence is a class of units. It has $Q\equiv1\bmod 8$ and $(Q/137)=-1$, as can already be checked at $Q_0=3329=25^2+52^2$. The positive-function constituent for this old test is $\Pi=\mathrm{AI}(\rho\chi_\delta)$ of R147. At $Q$ its two Satake values are the two CM roots multiplied by opposite quadratic signs because $(Q/137)=-1$. By (6) their sum $a_Q(\Pi)$ is zero modulo $p$. On $E_{137}[p]$ the arithmetic Frobenius is $I$. At $17$ the eigenvalue of this same original table is $-2$. Thus for any primary $H$ or $N_i$ in the corresponding unramified old Hecke calculation the full right sums are
-$
+$$
             \sum_i w(HN_i)=-2w(H),\qquad
             \sum_x w(N_iH_x)=a_Q(\Pi)w(N_i).
-$
+$$
 These are the spherical double cosets on the original R108 signed state, transported by the R147 convention. The same power of the common scalar $\lambda_Q\lambda_{17}$ is used for both sides of (3) before applying the old functional to a composite word.
 
 For $t=0,\infty$ set $s_{i,t}=N_i^{-1}t$. Each $N_i H_{s_{i,t}}$ has the alternative factorization $H_t L_{i,t}$. Here $H_t$ is $\operatorname{diag}(\bar\lambda_Q,\lambda_Q)$ or its swap, respectively. The image of $L_{i,t}$ at the chosen prime of $17$ is precisely $H_t^{-1}\operatorname{im}_{17}(N_i)$, so this norm-$17$ primary factor is determined by the residue of $\lambda_Q$ modulo $17O$. The old value $w(H_tL_{i,t})$ is determined by the entries modulo $4\cdot137$. This proves that the following table holds throughout (6). In the table $e_i$ is the common value of the two endpoint coefficients. The data include all eighteen prime-$17$ directions.
@@ -109,14 +109,14 @@ For $t=0,\infty$ set $s_{i,t}=N_i^{-1}t$. Each $N_i H_{s_{i,t}}$ has the alterna
 For example the table can be computed at $Q_0$ using the published R147 integer vectors $a_{j,k}$. For a composite word with legs $C,D$, reduce each modulo $\bar\delta$ by $i\mapsto-37$. If either vanishes its old value is zero. Otherwise put $b=\log_3 C$, $b'=\log_3 D$ in $\mathbf Z/136$. Its component is $\chi_8(NC_{\rm odd})\big((-1)^b a_{j,b'-b}+(-1)^{b'}a_{j,b-b'}\big)$ with the $a$ indices modulo $17$, where $C_{\rm odd}$ is the odd-norm leg. The checker runs the norm factorizations, verifies this table, and separately tests the integer $T_{17}$ eigen-equation for every input in this star.
 
 In (4) the projected partial mass multiplying the change of frame is congruent to $-2e_i$ by the second spherical relation. Let $d_{i,t}$ be the first nonzero coordinate of $N_i^\dagger e_t$. Thus $d_{i,0}=\bar A$, and $d_{i,\infty}=-B$ if $B\ne0$, with value $A$ otherwise. At the named prime of $Q$ these are nonzero for all sufficiently large $Q$. Since $N_iN_i^\dagger=17I$, $b_i(s_{i,t})=17/d_{i,t}$. The entire inhomogeneous term in (4), with the fixed original old projection and ordered frames $(0,\infty)$, has components
-$
+$$
   j\left(\prod_i(d_{i,\infty}/d_{i,0})^{2e_{i,j}}\right).
-$
+$$
 In the real component the two nontrivial four-element groups give $(9/8)^{16}$ and $4^{32}$. In the imaginary component the two conjugate groups give a Gaussian ratio. Consequently the pair is exactly
-$
+$$
        \left(j(18^{16}),       j\left(\left(\frac{-3-2i}{-3+2i}\right)^{32}\right)\right).
                                                                   \tag{6a}
-$
+$$
 The determinant characters have order prime to $4$, so the Gaussian unit factors disappear. The same difference of inhomogeneous terms is obtained from the two single potentials, since the two endpoint coefficients $e_i$ agree for each $i$.
 
 For each sufficiently large split study prime $p$ there are auxiliary primes satisfying (6) with both $j(18)\ne0$ and $j(p)\ne0$ at depth one. Indeed the ray field for the displayed modulus contains $\mu_p$ and has degree prime to $p$ over $K$ after excluding the finitely many fixed divisors. This follows from the ray exact sequence, class number one, and the size $(p-1)^2$ of $(O/p)^\times$. The specified ray class fixes $\mu_p$ since its norm is $1$ modulo $p$. In the ray field the classes of $18,p$ modulo $p$th powers are independent, by valuation first at $3$, then at a prime of $p$ whose ramification degree is prime to $p$. Kummer theory therefore allows a lift of the specified ray automorphism acting nontrivially on both radicals. Chebotarev gives degree-one primes of $K$ in this class, hence the required oriented rational split primes. Neither test depends on the choice of generator for the target $\mathbf F_p$. At $p=13,Q=3329,i_0=1600$, a least-positive-primitive-root logarithm gives $j(p)=2$ and the real term of (6a) equals $2$.

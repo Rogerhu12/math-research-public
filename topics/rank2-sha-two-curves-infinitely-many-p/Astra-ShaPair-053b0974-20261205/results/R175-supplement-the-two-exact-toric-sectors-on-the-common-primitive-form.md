@@ -3,47 +3,47 @@
 **Status: proved.** This identifies the exact two original toric sectors and their operators; it supplies no simultaneous nonvanishing assertion.
 
 Keep the conventions of [R175](R175-both-original-mellin-derivatives-on-one-primitive-cm-tangent.md). Write $K=\mathbf Q(i)$, $\delta=11-4i$, $d=137\cdot 219$, $j=3$, $l=73$, $c=4j\cdot137$, $z_*=i/(4d)$, and $\epsilon=\chi_{-4}\chi_{137}$. The primitive form is $G=\theta_{\eta_\delta}$, of nebentype $\epsilon$, and $F=H_{\pm,m}$ is either of its two original pure branches at nonnegative integral weight parameter $4\mid m$. Its weight is $k=m+1$. The following calculation also holds for either ordinary stabilization at a split study prime prime to $2d$. At the places $3,73$ it exhibits the two actual marked tests of R175 as the sectors
-$
+$$
        (1,1),\qquad(\chi_{-3}\circ N,\ \chi_{73}\circ N).
-$
+$$
 The second factor is the quadratic character of the ratio of the two split coordinates. We specify the unaveraged constants before identifying the sectors.
 
 ## The two complete finite orbits
 
 Write $u=-(4\cdot219\cdot37)^{-1}\pmod{137}$,
 $a(n)=e_{137}(un)\epsilon_2(n)$, with $\epsilon_2(n)=1$ for $4\mid n$ and $-1$ otherwise. Write $M_a$ for the coefficient multiplier and $V_tF(z)=F(tz)$. Set
-$
+$$
 \begin{split}
  E_3F(z)&=F(z)-F(z+1/3)-F(z+2/3)+3^k F(9z),\\
  E_{73}F(z)&=\sum_{b\bmod l}\chi_l((cb)^2+1)\,F(z+b/l)
                          +l^kF(l^2z).
 \end{split}                                                     \tag{1}
-$
+$$
 The zero values of $\chi_l$ are included. The exact fixed operator of R175 obeys
-$
+$$
       K_* B_*(m)F=-\frac{K_*}{288}\, M_a E_{73}E_3F,
                  \qquad K_*=-4\cdot 288/\sqrt{438}.             \tag{2}
-$
+$$
 This is an identity of forms, evaluated with the original $z_*$ marking. In particular the factor $1/288=1/(4\cdot72)$ remains in its comparison to the original unit Mellin series.
 
 Indeed $\epsilon_3(n)=-1/2+(3/2){\bf1}_{3\mid n}$ on the R175 Gaussian norms. Inertness of 3 makes $3\mid N\alpha$ equivalent to $\alpha\in3\mathbf Z[i]$, and $\eta_\delta(3)=(3\mid137)=-1$. Thus $M_{\epsilon_3}F=-\tfrac12(F+3^kV_9F)$. The exact Hecke equation at 3 reads
-$
+$$
      F(z)+F(z+1/3)+F(z+2/3)+3^k F(9z)=0.
-$
+$$
 It follows from $a_3=0$ and $\epsilon(3)=1$, by taking $T_3 F$ at $3z$. Consequently $M_{\epsilon_3}F=-E_3F/4$. This step retains both opposite entries; it suppresses odd characters by their opposite signs and suppresses the constant character by $T_3 F=0$.
 
 In R175 the formula
-$
+$$
  L(n)=\frac{1}{72}\sum_{t\bmod l}\chi_l(t(t-1))
                        e_l\!\left((t-1/2)n/(2i_l\cdot3\cdot137)\right),
                     \qquad i_l=46,
-$
+$$
 also gives $L(0)=-1/72$, by the quadratic sum. Putting $t=1/2+2i_l\cdot3\cdot137\,b$ shows that $72M_L$ is the finite translation sum in $E_{73}$, since $\chi_l(-1/4)=1$. The supplementary $V_{l^2}$ in R175 is exactly the infinity term: $\eta_\delta(73)=(73\mid137)=1=\epsilon(73)$. Finally $M_{\epsilon_3}$ commutes with $V_{l^2}$, since $l^2\equiv1\bmod3$. This proves (2) in the indicated order. The multiplier $M_a$ reads the final index. In particular one does not interchange its additive translation at 137 with an uncompensated degeneracy.
 
 Here are the labels at the marked curve. The common parent of the two stars is $3l z_*=i/(4\cdot137)$. A rational translation $v/N$ occurring in $M_a$ has $N\mid4\cdot137$; on the parent it adds $3l v/N$, which vanishes modulo both star primes. In particular the old 137 mark of the parent is $219 u=-(4\cdot37)^{-1}\bmod137$, exactly the R165 horizontal mark. For finite indices $a_3,b$ the combined additive label on the parent is $la_3+3b\bmod3l$. At 3 the four lines in the residue algebra $\mathbf F_9$ have representatives $4\cdot137\cdot l a_3+i$ and $1$ for infinity, modulo rational scalars. Their norm characters are $+,-,-,+$ in the order in (1), since their finite norms are $1+(4\cdot137\cdot l a_3)^2$. This is the quadratic character on the simply transitive $\mathbf F_9^\times/\mathbf F_3^\times$. At $l$ the two coordinates give the nonaxis slope
-$
+$$
       s_b=(cb+i_l)/(cb-i_l),\qquad s_\infty=1 .
-$
+$$
 The two axes have zero weight. The other 72 slopes run over $\mathbf F_l^\times$ once, and $\chi_l(s_b)=\chi_l((cb)^2+1)$. In either star the classical infinity value is $\epsilon(r)r^k F(r^2z)$ relative to a finite value; both nebentype values equal one here. In the mixed finite/infinity cells the isogeny at the other prime acts by an invertible diagonal change of coordinates: for instance $V_9$ multiplies both the $l$-numerator of the shift and its imaginary coordinate by 9. Their ratio stays $s_b$. Equivalently the two local isogenies commute on the other prime's Tate module with its transported marking. The common projective image of $i$ has trivial value under both quadratic characters, since $N(i)=1$ and $\chi_l(-1)=1$. Formula (2) uses the complete orbits before removing any common stabilizer. The original 137 test is unramified at both places; the original vector and all its 2- and 137-operators there are spherical, and the level-zero CM parent is fixed by both compact tori. This gives its trivial pair of characters.
 
 ## The rest of the marking and the ordinary tangent

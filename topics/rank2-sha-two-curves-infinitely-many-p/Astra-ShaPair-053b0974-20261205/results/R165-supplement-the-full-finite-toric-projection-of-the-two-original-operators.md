@@ -71,9 +71,9 @@ The right translates in (2) must be multiplied by $2^{-j/2}$ for the classical $
 ## Differential normalization of the original marked value
 
 In the original model let $\phi_0:E_1\to E_0$ be the original quotient isogeny of degree $4d$, with $\phi_0^*\omega_0=dz$ and the period lattice of $E_0$ equal to $\Omega(\mathbf Z+i\mathbf Z/(4d))$. Passing from $i/(4d)$ to $\tau'$ accounts for the specified additive translation; it does not scale the analytic differential. Keep the fixed prefactor $4\kappa_d/\sqrt{2h}$ of the original operator and $\kappa_0=1/(2\sqrt2\,i)$. Then its Néron-normalized value in (1) is precisely the original
-$
+$$
  D^mG_d(E_0,\omega_0)=\kappa_0^{-1}4^m P_d^{(m)}(0)\,\delta^m P_h^{(m)}(0)
-$
+$$
 with the original embedding used for $\kappa_d$. This statement uses the heat identity from the preceding single-root result and the preceding $n^m$ normalization. Haar projection is linear, so the common fixed scalar is retained on both sides. For a prime-to-level ideal $\mathfrak a$ the compatible quotient isogeny satisfies $\phi_{\mathfrak a}\phi_0=\phi_0^{\sigma_{\mathfrak a}}[\psi_1(\mathfrak a)]$. Normalizing $\phi_{\mathfrak a}^*\omega_{\mathfrak a}=\omega_0$ gives $\omega_{\mathfrak a}=\psi_1(\mathfrak a)^{-1}\omega_0^{\sigma_{\mathfrak a}}$. This records the weight-$k$ factor $\psi_1(\mathfrak a)^k$ when converting a marked evaluation to its Galois conjugate. The angular normalization uses $N(\mathfrak a)^{-m}$ algebraically, or the additional $N(\mathfrak a)^{-1/2}$ unitarily. A fixed scalar outside the field of definition of a chosen Galois element must be retained as a scalar at the original embedding, or conjugated explicitly if one rewrites the summands as Galois conjugates.
 
 ## The elliptic factor at the central point

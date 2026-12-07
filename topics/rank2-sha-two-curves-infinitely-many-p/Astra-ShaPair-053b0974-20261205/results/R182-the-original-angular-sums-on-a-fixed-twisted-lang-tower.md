@@ -5,22 +5,22 @@ Put $K=\mathbf Q(i)$. Use the doubled Gaussian curve $E$ of R85 and its symmetri
 ### A simultaneous auxiliary ray
 
 Fix a sufficiently large prime $p=3\bmod4$ and $a\ge1$. Fix $k\ge1$ so $2^{k+2}$ exceeds the finitely many old exceptional rational primes in the composite formula. There are arbitrarily large auxiliary primes $Q=\lambda\bar\lambda$ and an $n_0$ satisfying all the following conditions:
-$
+$$
  v_p(Q-1)=a,\quad j_\lambda(-p)\in(\mathbf Z/p^a)^\times,\quad
  \lambda\bmod p\notin\mathbf F_p,\quad
  (-p)^{n_0}=i\bmod\lambda,\quad v_2(n_0)=k.
-$
+$$
 Here $j_\lambda$ is any surjection $(O_K/\lambda)^\times\to\mathbf Z/p^a$; it kills $\mu_4$. The prime can also have trivial fixed odd old ray.
 
 Indeed choose a Gaussian ray generator congruent to $1+2^{k+2}\bmod 2^{k+3}$, so its norm has $v_2(Q-1)=k+3$. Modulo $p$ prescribe a generator $t$ of the norm-one group of $\mathbf F_{p^2}$. Lift its Teichmüller representative modulo $p^{a+1}$ and multiply by $1+p^a/2$, so the norm is $1+p^a\bmod p^{a+1}$. Impose the odd old classes by CRT. For this primary prime, quartic reciprocity with the primary element $-p$, whose norm is $1\bmod8$, gives
-$
+$$
  \left(\frac{-p}{\lambda}\right)_4
  =\left(\frac{\lambda}{-p}\right)_4=t^{(p^2-1)/4}=-1 .
-$
+$$
 Consequently $v_2(\operatorname{ord}_Q(-p))=k+2$. Further require that $-p$ be a non-$p$-th power modulo $\lambda$. The extension $K(\mu_p,\sqrt[p]{-p})/K$ has group $\mathbf F_p\rtimes\mathbf F_p^\times$: $K\cap\mathbf Q(\mu_p)=\mathbf Q$ and the valuation of $-p$ above $p$ in $K(\mu_p)$ is $p-1$. Its maximal abelian subextension is $K(\mu_p)$, on which the selected ray acts trivially. Chebotarev therefore supplies degree-one primes in the required joint class, with nontrivial Kummer translation. This gives $v_p(\operatorname{ord}_Q(-p))=a$. The order divided by four, or three times that integer, is a choice of $n_0$. The factors $1-\epsilon_h/\lambda$ and $1-\epsilon_h/\bar\lambda$ for $h=1,3$ are all units at the study place since $\lambda\bmod p\notin\mathbf F_p$. To place the true opposite axis on $E[\lambda]$, use $\bar\pi=\lambda$ in R87/R168, hence $1-\epsilon_h/\lambda$. Thus R87 and R168 imply that vanishing of each original Hamilton first moment modulo $p^a$ at this $Q$ forces vanishing of the corresponding true unary moment
-$
+$$
  J_{\lambda,d}=\sum_{c\in\mathbf F_Q^\times}j_\lambda(c)P_{d,\mathrm{ar}}([c]T_\lambda).
-$
+$$
 Use any generator $T_\lambda$ on the physical opposite division axis. Changing the generator only adds a multiple of the unweighted mass, zero by R99(3) and $P_d(O)=0$. The other conjugate orientation is covered by conjugating the original algebraic comparison, keeping all its old factors.
 
 ### A fixed isogeny gives the entire angular weight
@@ -30,20 +30,20 @@ Set $k_0=\mathbf F_{p^{2n_0}}$. On the fixed quartic twist $E^\flat/k_0$ the Fro
 The map $x\mapsto t=[1+i]x$ from $E^\flat(k_{0,r})$ to $E[\alpha]$ has fibres of size two, where $k_{0,r}/k_0$ has degree $r$. The fixed $[\lambda]$-torsor has Kummer residue $d_{\lambda,r}(x)=(\Phi^r-1)y$, for any $[\lambda]y=x$. Its deck group $E[\lambda]$ is defined over $k_0$. Because $\Phi^r-1=-(1+i)\alpha$, the residue equals $-[\beta]t$. Identify this deck group with the *additive* group of $\mathbf F_Q$ using $T_\lambda$, then apply $j_\lambda$ to the nonzero scalar and set $j_\lambda(0)=0$. This is a fixed class function on one finite isogeny torsor. Its definition does not assert additivity for the group law on its deck group.
 
 For both $d$ one has the full, weighted identity
-$
+$$
  \frac12\sum_{x\in E^\flat(k_{0,r})}
       j_\lambda(d_{\lambda,r}(x))\,P_{d,\mathrm{ar}}([1+i]x)
      =\epsilon_d(\beta)\,\beta\, J_{\lambda,d}
                \pmod {p^a},
  \qquad \epsilon_d(\beta)=\prod_{\mu^e\parallel\beta}(N\mu/d)^e. \tag{1}
-$
+$$
 For precision $a$ read the true arithmetic values at the unique prime-to-$p$ torsion lifts on the original good model; take the residue identification at the fixed study embedding. Indeed the complete sum of $P_{d,\mathrm{ar}}(t)$ over $[\beta]t=y$ equals $\epsilon_d(\beta)\beta P_{d,\mathrm{ar}}([\bar\beta]^{-1}y)$ by successive unaveraged R99(3). This includes repeated prime factors, including $\lambda$ itself. All generators of the factors of $\beta$ are primary. The extra shift contributes $j_\lambda(\bar\beta)\sum_{c\ne0}P_{d,\mathrm{ar}}([c]T_\lambda)=0$, while $j_\lambda(-1)=0$. There is no unit assumption on an Euler factor at any prime of $\beta$. The multiplier on the right is a study unit. Hence varying $r$ in this family preserves the one original test at the selected $\lambda$.
 
 In fact the entire deck-value array has a two-term formula before reduction. For $a'\in\mathbf F_Q$, set $K_{r,d}(a')=\sum_{d_{\lambda,r}(x)=[a']T_\lambda}P_{d,\mathrm{ar}}([1+i]x)$, using the canonical lifts in the characteristic-zero sum. The same unaveraged trace gives
-$
+$$
  K_{r,d}(a')=2\epsilon_d(\beta)\beta\,
       P_{d,\mathrm{ar}}\left(\left[-\frac{\bar\lambda}{1+i}\,a'\right]T_\lambda\right).
-$
+$$
 Indeed $u=i\bmod\lambda$ implies $\bar\alpha=(-i)(u+i)/(1-i)=1+i\bmod\lambda$, so $\bar\beta\bmod\lambda=(1+i)/\bar\lambda$ independently of $r$. To fix the old sign for both rows, restrict $r$ to $1\bmod L_0$, with $L_0$ a common multiple of four and the multiplicative order of $(-p)^{n_0}$ modulo $2\cdot 137\cdot219$; division by $\lambda$ is invertible modulo the fixed odd factors because $Q\nmid 137\cdot219$. Then $\epsilon_d(\beta)=(N\beta/d)$ is constant. With $r=1+L_0 t$, each coordinate is a fixed constant times $1+i(-p)^{n_0}((-p)^{n_0L_0})^t$, from $\beta=(1+i u)/((1+i)\lambda)$. Its generating sequence therefore has at most the two characteristic roots $1,(-p)^{n_0L_0}$. The angular projection does not acquire an additional independent test under this progression.
 
 ### Why the arithmetic section still matters

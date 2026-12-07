@@ -27,9 +27,9 @@ $$
 Indeed $\Delta(q)^{-(p-1)}\equiv\Delta(q)/\Delta(q^p)\bmod p$. The series $h_c J_c\Delta(q_c^{w_c})$ has zero constant term and no negative terms, so only the leading $q_c^{-pw_c}$ of the reciprocal contributes. Equivalently the right side of (2) is minus the $p$th coefficient of the unnormalized cusp-coset trace of $\Delta\,hJ$ to level one. In this expression one may replace $J$ by the ordinary weight-one $D$ **in the Tate frame modulo $p$** by the Igusa $q$-expansion principle at each tame cusp. There are no irregular cusps here: if a conjugate of a unipotent translation belonged to $-\Gamma_1(M)$, its trace would give $2\equiv-2\bmod M$, impossible for $M=292,548$. The trace statement uses the cosets of $\{\pm1\}\Gamma_1(4\ell)$, since the product has even weight. Summing the $w_c$ translated cusp expansions picks multiples of $w_c$ with precisely the coefficient $w_c$ in (2). All formulas are for the original $p$-stabilized derivative. In particular $G_\alpha$ and $G$ have different reductions on the ordinary curve.
 
 The apparent period in (1) can also be removed to its full stated precision. In the Néron parameter on $E_1$, the leading coefficient of the original Igusa map $\iota:\widehat{\mathbf G}_m\to\widehat E_1$ is $\Omega_p$. With the actual primary Gaussian roots, $\pi$ is the connected one and its reduction is $p$-power Frobenius. Indeed Frobenius belongs to the ordinary CM endomorphism algebra, has roots $\pi,\bar\pi$ for its characteristic equation and is the unique root with zero tangent map. Compare the degree-$p$ terms of $[p]_{E_1}\iota=\iota[p]_{\mathbf G_m}$ in characteristic $p$. They are $\bar\pi\Omega_p^p$ and $\Omega_p$, respectively. Thus $\bar\pi\Omega_p^{p-1}\equiv1\bmod p$. The Igusa coefficients lie in the completed unramified integers, and raising this congruence to $12p^{a-1}$ gives
-$
+$$
                       \Omega_p^{s}\equiv\bar\pi^{-12p^{a-1}}\bmod p^a.   \tag{3}
-$
+$$
 This uses the ordinary generator convention of the absolute finite-field calibration. It makes (1) an algebraic congruence at the original Gaussian prime.
 
 Equations (1) and (2) use a fixed curve, fixed section, fixed cusp set and fixed principal parts. The tangent and the Fourier index or the pole order still vary with $p$. The formulas alone do not imply that the cusp sum is nonzero.

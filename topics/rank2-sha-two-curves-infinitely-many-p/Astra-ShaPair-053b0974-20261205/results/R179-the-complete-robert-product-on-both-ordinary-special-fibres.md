@@ -1,14 +1,14 @@
 # Specialization of the complete Robert product at the two ordinary places
 
 Let $K=\mathbf Q(i)$, and keep the curve, fixed quadratic extension $K'$, normalized function $g_+$ and old packet of [R160](R160-one-fixed-miller-function-for-both-original-wild-derivatives.md). Fix a sufficiently large split study prime $p$, put $m=p^h$, $M=p^{h+1}$, $h\ge1$, and work over the actual division field $L=K'(E[M])$ of [R162](R162-gaussian-translates-of-the-original-two-curve-robert-product.md). Write $U=(\mathbf Z/M)^\times$. Use the two specified primitive CRT points $A,B$, with $A$ connected at the first ordinary place, $B$ connected at the opposite place, and the original exponents
-$
+$$
  w_{a,b}\equiv-b^{-1}j(a/b)\pmod m,\qquad
  j(t)=\log_{1+p}\langle t\rangle\bmod m .
-$
+$$
 As in R162 the moving function is
-$
+$$
  W(Z)=\prod_{a,b\in U}g_+(Z+[a]A+[b]B)^{w_{a,b}} .
-$
+$$
 Its class modulo $m$-th powers and its arithmetic value at $Z=O$ use the whole original logarithmic weight.
 
 **Claim.** At every place of $L$ over either of the two study places, the reduction of $W$ is an $m$-th power in the function field of the good special fibre. If each exponent is represented by its unique integer in $[-(m-1)/2,(m-1)/2]$, the reduction is identically $1$ at both places.

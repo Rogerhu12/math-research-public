@@ -3,23 +3,23 @@
 Retain R186's split irregular study family, the three good Hecke probes, and the two normalized marked functionals on the primitive curve of level $N=548$ supplied by R181. For $R=\mathbf Z/p^a$, let $F$, $M$, $S_X$ and the shared Fourier window $L$ be as in R186, except that no inequality between $M+a-1$ and $p$ is required. Keep $L\ge C_N(a+M+1)X\log^2(2X)$, the true integral local multiplicity $M$, and $M\ge N_{p,a}$. Write $D=D_{137}$ for the same ordinary weight-one tangent. On the ordinary tame curve let $V$ denote the canonical Frobenius operator normalized by $f(q)\mapsto f(q^p)$ in the primitive chart.
 
 At every sufficiently large study prime the true good-Hecke projection satisfies
-$
+$$
                     F_{\mathfrak m}=\sum_{j\ge0}s_j V^jD
                     \quad\text{over }R,                              \tag{1}
-$
+$$
 with finitely many coefficients $s_j\in R$, on the ordinary curve including its cusps. No uniform degree in $V$ is asserted. Moreover take the fixed subfamily on which the connected Gaussian Frobenius $\pi$ of $E_1$ is $1$ modulo a sufficiently divisible fixed rational integer. This is a positive-density split ray, for example by taking completely split primes in a fixed full CM torsion field. On this subfamily a *single* $s\in R$ gives
-$
+$$
  L_{137}(F_{\mathfrak m})=s M'_{137}(0),\qquad
  L_{219}(F_{\mathfrak m})=s M'_{219}(0),\qquad
                     s=\sum_j s_j\bar\pi^{-j}.                        \tag{2}
-$
+$$
 The two $L$'s here are the distinct R181 marked residue functionals in their rational Néron normalizations.
 
 **The first digit at arbitrary pole order.** The pole argument and the integral two-dimensional algebra in R186 precede its use of $M+a-1<p$. They give the true projection and a mismatch $w$ with $d_w=a_w(D)$ a unit. On the projection the exact operators
-$
+$$
  T_q-a_q(G)-(d_q/d_w)(T_w-a_w(G)),\qquad (T_w-a_w(G))^2
                                                                     \tag{3}
-$
+$$
 vanish for every $q\nmid Np$. The same operators kill $D$ and all its $V$-images, as follows by the good Fourier formula. The ratio in (3) is taken from the actual ordinary derivative in $\mathbf Z_p$. Tame depletion commutes with (3). Let $H$ be the reduction of the projection, depleted at $2,\ell$ with $\ell=137$, at the fixed raised tame level. More generally allow any such depleted form satisfying (3), both R185 Fourier signs and the true residual system, meromorphic only above the supersingular points and regular at all cusps. The signs give $a_1(H)=0$. For $n$ prime to $2\ell p$, $T_n$ is a polynomial in the good operators. By (3) the functional $T\mapsto a_1(TH)$ is a scalar multiple of the first derivative on the actual two-dimensional algebra. Thus $a_n(H)=s_0a_n(D)$ at every such index. Writing $D^{\rm dep}$ for the tame depletion, $H-s_0D^{\rm dep}$ is supported on the $p$-multiples.
 
 In characteristic $p$ write $\operatorname{Ha}$ for the Hasse invariant. For a nonzero rational local frame $B$ of weight one the rational function $\operatorname{Ha}(H-s_0D^{\rm dep})/B^p$ has Laurent expansion in $q^p$, since $\operatorname{Ha}(q)=1$. Its differential vanishes. Over a perfect residue field the kernel of the function-field differential consists of the $p$-th powers. Consequently $H-s_0D^{\rm dep}=V H_1$, incorporating inverse coefficient Frobenius in the root if necessary. This also gives the true tame diamond action or, equivalently, the generator convention from the normalized $V$. At a supersingular point $\operatorname{Ha}$ has a simple zero. The tame depletion of $D\bmod p$ has pole order at most one by R184 and the prime-to-$p$ correspondences. If $H$ has pole order at most $P$, $H_1$ has pole order at most $\lfloor(\max(P,1)-1)/p\rfloor$ and no poles at ordinary points or cusps. The two signs pass to the root because their characters have value $+1$ on $p$, and (3) passes because normalized $V$ is injective on expansions and commutes with all the good operators. Its constants reduce to $\mathbf F_p$.

@@ -7,9 +7,9 @@ On the smooth proper fine curve $X_1(N)$, set $W=\Omega^1\otimes\omega^{-1}$, $\
 Let ${\cal R}$ consist of $\ell$ and the good split mismatched primes $r=\lambda\bar\lambda$ with $\chi_\ell(r)=-1$. Put $\beta_r=\bar\lambda/\lambda$, taking $\lambda=\bar\delta$ for $\ell$, and put $\Lambda_r=\mathcal l_p(\beta_r)$. We use the integral $e_p(n)$ of the R178 Euler supplement, so $a_n(D)=e_p(n)\cdot\Lambda$. For $u$ with primitive polar part $i\sum_{0\le n\le L}x_nq^{-n}$ in the $dq/q$ frame use ${\bf m}(u)=\sum x_ne_p(n)$, with $e_p(0)=0$. The target $\mathcal V_L$ is the free $p$-local coordinate module on $r\in{\cal R},r\le L$; the factors 2 on the mismatch columns are units here. Let $b(S)$ be the largest $j$ for which the **whole** infinity expansion of $D\bmod p^j$ belongs to $H^0(X_{\mathbf Z/p^j},\omega(S))$ in the indicated type.
 
 **Theorem.** One has $a\le b(S)<\infty$. For all sufficiently large finite $L$ (depending on $p,S$), the quotient of $\mathcal V_L$ by ${\bf m}(H^0(W(C_L-S)))$, over $\mathbf Z_p$, is cyclic of order $p^{b(S)}$. Its quotient map, with specified coordinate, is $w\mapsto w\cdot\Lambda\bmod p^{b(S)}$. For every rational target $w$ integral at $p$, the minimum denominator exponent of an actual rational affine solution $u$, keeping its fixed data as above and satisfying ${\bf m}(u)=w$, is
-$
+$$
  t_{p,S,L}(w;h)=\max\{0,\ b(S)-v_p(M'+i_p d_\infty\,w\cdot\Lambda)\}.       \tag{1}
-$
+$$
 The convention is $v_p(0)=+\infty$. Thus for $M'=0$ the exact rational zero exponent vector is attained $p$-integrally for every requested precision, with the cutoff allowed to grow. Formula (1) identifies the affine obstruction even when $M'$ is divisible by $p$. It does not bound the cutoff by the characteristic-zero $O(ap)$ cutoff of R178.
 
 ## Integral jets and an all-coefficient modularity question
@@ -17,9 +17,9 @@ The convention is $v_p(0)=+\infty$. Thus for $M'=0$ the exact rational zero expo
 Write $R_j=\mathbf Z/p^j$. We may extend to a fixed unramified coefficient ring to split the tame marks and then use the fixed descent projectors. At our primes the indicated Galois character is trivial on the local Frobenius ($\chi_\ell(p)=1$). In the chosen primitive chart the descended $W$ coefficients are $i_p x_n$; the dual Fourier coefficients with the opposite descent are in $R_j$. The ordered cusp charts, fixed twist, and $d_\infty$ are those of R178. Faithful flat base change, or averaging over the fixed old coefficient field of degree prime to $p$, preserves all stated images.
 
 For $L$ large the degree of $W(C_L-S)$ exceeds $2g-2$, so its global sections commute with reduction. Also $H^1(\omega(S))=0$ already for our large $p$. Dualize the restriction sequence for $\omega(S-C_L)\subset\omega(S)$ over $R_j$. The annihilator of the complete polar parts of $H^0(W(C_L-S))$ under the residue pairing consists precisely of the images of $\omega(S)$-sections in the jets at $C_L$. Indeed the boundary pairs perfectly with $H^0(W(C_L-S))$ by relative Serre duality; equivalently $R_j$ is a self-injective Frobenius ring in the dual complex. Include $n=0$, and propagate the jet by diamonds from infinity. The unit $i_p d_\infty$ does not alter an annihilator. Thus an exponent covector $z=(z_r)$ kills this geometric lattice mod $p^j$ precisely if
-$
+$$
                a_n(f)=\sum_{r\le L}z_r e_{p,r}(n)\quad(0\le n\le L)       \tag{2}
-$
+$$
 for some $f\in H^0(\omega(S);R_j)$.
 
 In this last finite module the sets of possible $f$'s for increasing $L$ form a decreasing chain: coefficients at $n=r$ recover $z_r$ uniquely, since $e_{p,r}(r)=\pm2$ at good mismatches and $e_{p,\ell}(\ell)=\pm1$. Thus for each fixed $j$ the chain eventually equals its intersection, whose sections have compatibles $z_r$ at every prime and (2) for every $n$. This stabilization imposes no uniform estimate on the terminal $L$.
@@ -49,9 +49,9 @@ Choose $L$ large enough for the characteristic-zero surjectivity of the R178 Eul
 Take an initial integral solution $u_0=h+v_0$ of the prescribed interpolation on $S$ by the restriction surjectivity for $W(C_L)$; it may be chosen over the rational geometric lattice localized at $p$, since the fixed descent data, $S$, and all old charges are defined there. One can also apply faithful flatness to the completed solution. Let $f_b\in H^0(\omega(S);R_b)$ realize $D$ to order $b$. At the CM poles and at every cusp this section gives the actual tangent to order $b$. To see this even when $B<N_{p,b}$, compare with R170's true representative at precision $b$: multiply both by a *single* large enough power of $E_{p-1}$ to clear both pole bounds. Their $q$-expansions agree at the primitive cusp at the same weight, hence the two sections agree there and globally over $R_b$ by the integral $q$-expansion principle on the geometrically connected fixed curve. The Hasse lift is a unit on the ordinary CM points and at the cusps. Thus one may divide there; at all cusps the constant terms still vanish.
 
 Pair $f_b$ with $u_0$, whose zeros along $S$ cancel its poles integrally. Only the old marked sum and the primitive cusp orbit contribute. The residue theorem over $R_b$ gives
-$
+$$
                   i_pd_\infty\,{\bf m}(u_0)\cdot\Lambda=-M'\pmod{p^b}.      \tag{3}
-$
+$$
 The other allowed fixed logarithmic poles multiply zero cusp constants. Consequently the set of integral affine exponents is given precisely by (3), with $w$ in place of ${\bf m}(u_0)$. For general $w$ the least denominator exponent equals the order exponent of $[w-{\bf m}(u_0)]$ in the cyclic cokernel. In detail, if $p^t(w-{\bf m}(u_0))$ is in the homogeneous image, divide a homogeneous preimage by $p^t$ and add $u_0$. Conversely a solution with $p^t u$ geometrically integral gives $p^t(u-u_0)$ in the homogeneous lattice; the jet vanishing is integral since $S$ is flat. The corresponding image over $\mathbf Z_{(p)}$ is recovered from its $p$-adic completion by faithful flatness of these finite modules. This proves (1) for actual rational affine solutions with their exact characteristic-zero jet bounds and fixed original principal parts.
 
 The argument gives a scalar obstruction for one specified $p,S$. It neither supplies a uniform stabilization length for varying study primes nor a single small-height rational solution for their simultaneous affine problems.

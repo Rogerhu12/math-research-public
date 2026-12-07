@@ -1,16 +1,16 @@
 # R195 third supplement: the original Frobenius coordinate and the strict classical adjoint localization
 
 Use the actual fixed weight-two lattice and auxiliary inert prime of R195, the fixed unramified coefficient DVR $\mathcal O$ at a sufficiently large split study prime $p$, and the ordinary CM packets in the full-Hecke trace comparison. For every nontrivial auxiliary character of $p$-power order with value $z$, put $\mathcal O_z=\mathcal O[z]$, $\lambda=z-1$ and $k=\mathcal O_z/\lambda$. This $\lambda$ is a uniformizer. Over $K=\mathbf Q(i)$ write $\xi=\psi/\psi^c$ for the ratio of the original inducing characters. Let
-$
+$$
  D_z=\mathrm{Ind}_{K}^{\mathbf Q}\big((\xi\vartheta_z^2)
                        \otimes(\operatorname{Frac}\mathcal O_z/\mathcal O_z)\big).
-$
+$$
 Exchange the two CM axes throughout if necessary. Let $S_z$ be the *classical* Greenberg Selmer group of this discrete off-diagonal summand, unramified away from $p$ and with the raising-line ordinary condition at $p$. Let $S_z^0$ impose in addition zero local class at $\ell$. The full-Hecke trace comparison and its weight-two specialization give $S_z\ne0$. Let $C=(C_+-C_-)/2\bmod p$ be the normalized off-diagonal generator of the fixed R195 one-prime relaxed Selmer group. Write $b_\ell$ for its Frobenius coordinate over $K_\ell$, by local Shapiro in the indicated inducing line, taking the square of the rational Frobenius lift.
 
 Then $S_z[\lambda]=kC$ under the residual coefficient identification, and
-$
+$$
      S_z^0\ne0\quad\Longleftrightarrow\quad b_\ell=0.
-$
+$$
 If $b_\ell\ne0$, restriction identifies the entire $S_z$ with $k$. If one of the classical $S_z$ has length at least two or is infinite, every such $z$ has nonzero strict group. These assertions give a dichotomy, without selecting which alternative holds.
 
 Indeed the residual global off-diagonal module has zero invariants: it is a summand of the trace-zero adjoint of an absolutely irreducible residual representation, in odd characteristic. The full discrete module has no invariants either, since a nonzero invariant would yield one killed by $\lambda$. Thus $H^1(\mathbf Q,D_z[\lambda])$ identifies with $H^1(\mathbf Q,D_z)[\lambda]$. Each class of $S_z[\lambda]$ has this unique residual lift. Away from $\ell,p$ and the fixed exceptional set of R195 the lift is unramified, since the discrete inertia invariants there are divisible. At the fixed old primes R195 permits unrestricted classes.

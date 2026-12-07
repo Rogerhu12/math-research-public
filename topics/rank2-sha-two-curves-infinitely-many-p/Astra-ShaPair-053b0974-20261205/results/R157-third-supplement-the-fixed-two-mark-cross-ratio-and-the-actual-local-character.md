@@ -5,10 +5,10 @@
 Use the [fixed odd Miller function](R157-supplement-the-fixed-odd-miller-function-in-the-original-robert-derivative.md), the full [R112 marked division field](R112-auxiliary-primes-detecting-the-fixed-generalized-jacobian-point.md), and the [exact finite checker](../scripts/actual-robert-two-mark-cross-ratio.mjs).
 
 On $E=E_{137}:y^2=x^3-137^2x$ over $K=\mathbf Q(i)$, take the R112–R113 points $P=(-3136/25,77112/125)$, $P'=(-38025/289,2151240/4913)$, $T=[i]P'$. Use the original descended odd Robert function $g\in K(E)^\times$, normalized by $g(O)=1$, from the fixed-Miller theorem. With the original positive old packet $\mathcal P$,
-$
+$$
  D_{\rm old}=\operatorname{div}g=\sum_{J_0\in\mathcal P}([-J_0]-[J_0]),\qquad
  C=\frac{g(P+T)g(-T)}{g(P-T)g(T)}\in K^\times .                       \tag{1}
-$
+$$
 The four arguments are non-torsion because $P,P'$ are independent over $\mathbf Z[i]$. Thus they avoid the full old torsion divisor. The number $C$ is not a root of unity.
 
 For every sufficiently large $p$, the reduction of $C^{N_Q}$ and the R112 torus value $Z_Q=[N_Q]\bar v$, $N_Q=\#E(\mathbf F_Q)$, have independent power/nonpower tests on the same auxiliary ray. More precisely each of the four patterns of being a $p$-th power or a nonpower for these two values occurs on a positive-density set of degree-one auxiliary places with $Q\equiv1\bmod8p,\ (Q/137)=1,\ {\rm Frob}_Q|_{E[p]}=-1$. All finite exclusions for evaluating (1) and the two Miller functions are understood. The prime $p$ may split or remain inert in $K$.
@@ -16,11 +16,11 @@ For every sufficiently large $p$, the reduction of $C^{N_Q}$ and the R112 torus 
 ## An old-packet certificate at one good reduction
 
 Write the two primitive $137$-axes as $C_1,C_2$, with $J$ the actual old dyadic mark satisfying $[2]J=T_0=(0,0)$, and $\chi$ the quadratic character modulo 137. In the exact fixed-Miller formula
-$
+$$
  w=y/x,\quad h_J=(w+w(J))/(w-w(J)),\qquad
  g(Z)^2=\prod_{a,b\in\mathbf F_{137}^{\times}}
  h_J(Z+[a]C_1+[b]C_2)^{\chi(a)\chi(b)}                               \tag{2}
-$
+$$
 one must retain both characters. Formula (2) follows already in characteristic zero from $\operatorname{div}h_J=2([-J]-[J])$, the packet
 $\chi(a)\chi(b)J+[a]C_1+[b]C_2$, and the value at $O$.
 
@@ -38,10 +38,10 @@ Every permitted $C^4$ specializes to one of the last two numbers or its inverse.
 ## The original translated Miller divisors
 
 Use $t_R(Z)=Z+R$. At a good finite auxiliary place, let $f_{N,P}$ have divisor $N([P]-[O])$ with $N=N_Q$. That divisor is principal on this reduction because $[N]\bar P=O$. Weil reciprocity gives
-$
+$$
  f_{N,P}\bigl(t_T^*D_{\rm old}-t_{-T}^*D_{\rm old}\bigr)=C^{N_Q}
                                       \quad\hbox{in }\mathbf F_Q^\times .       \tag{3}
-$
+$$
 The divisors have disjoint supports after fixed finite exclusions, since their characteristic-zero intersections would force non-torsion combinations of $P,T$ to be torsion. The scale of $f_{N,P}$ cancels. To check the direction, $f_{N,P}(t_R^*D_{\rm old})=(g(P+R)/g(R))^N$ on this reduction. In characteristic zero the usual scalar Miller divisor is $N[P]-[[N]P]-(N-1)[O]$; its value on the same translated old divisor instead has the extra factor $g(R)/g([N]P+R)$ when defined. Thus (3) uses the finite auxiliary group order. Equation (1) defines $C$ independently of that specialization.
 
 ## The two extensions over the original division base

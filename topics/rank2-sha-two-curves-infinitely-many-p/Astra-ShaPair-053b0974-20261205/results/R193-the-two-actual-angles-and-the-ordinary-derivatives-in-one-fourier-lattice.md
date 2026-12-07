@@ -1,10 +1,10 @@
 # One Fourier lattice for the ordinary derivatives and the two original auxiliary angles
 
 Let $G=\theta_{\eta_{11-4i}}$ at primitive level $N=548$. Use the two actual algebraic weight-one evaluation maps of the second supplement to R181,
-$
+$$
  R_1=b_0L_{137,0},\qquad R_2=-b_0L_{*,0}/d_0,\qquad
  b_0=(2\sqrt2\,i)^{-1},\quad d_0=D_{\rm old}(0)\ne0 .
-$
+$$
 Here $L_{*,0}$ includes the original final-index multipliers and the $73^2$-degeneracy in R175. Each $R_i$ is a finite linear combination of evaluations at marked Gaussian CM points in specified algebraic differentials. Keep the individual isogenies and their markings, also when some terms have the same underlying unmarked point. On the primitive ordinary tangent $D=H'_--H'_+$ in the Néron frame these maps give $B=(M'_{137}(0),M'_{219}(0))$. This uses the raw algebraic maps in R181 before its optional rational Hecke projection and Galois averaging. This choice matters for lifting individual old summands to auxiliary level.
 
 Use $s,\mathcal P,k_p$, the signed primitive harmonics $\Theta_r=H_{-,4r}-H_{+,4r}$, and the good primes of R191. Thus $p\in\mathcal P$ is split, $(p/137)=1,\ p>3\sqrt{s}+7$, and $k_p=\lfloor4s/(p-1)\rfloor>0$. Invert the fixed bad primes for the curve, the old marks, coefficients, R168/R180 constants and R191. Let $n>1$ be any odd integer outside these exclusions (that is, prime to them). Its factors may include inert primes and members of $\mathcal P$. Choose a large auxiliary $Q=\pi\bar\pi>4s+1,\ Q=1\bmod8,\ n\mid(Q-1)/4$ and $(Q/137)(Q/73)=1$. No full old splitting or horizontal principal identification at the old marked points is needed. For prescribed $n,\mathcal P$ one may for instance choose a Gaussian primary prime $\pi\equiv1$ modulo a fixed old rational modulus and $\pi\equiv-1\bmod n$, using the prime theorem in Gaussian ray classes and the density zero of degree-two primes. This example makes both reference Euler factors units; the proof applies also when one vanishes.
@@ -14,27 +14,27 @@ Fix a surjection $j:\mathbf F_Q^\times/\mu_4\longrightarrow\mathbf Z/n$, retaini
 ## Two extra columns on the actual tame cover
 
 On the curve with full auxiliary $Q^2$-basis $(A,B)$ above the primitive tame curve take the following two universal quotient steps. Write
-$
+$$
  w:E\longrightarrow E_*=E/\langle QA\rangle,\quad
  V_0=\widehat w:E_*\longrightarrow E,\quad e=w(QB),\quad f=w(A).
-$
+$$
 Then $e,f$ form a basis of $E_*[Q]$ and $e$ generates $\ker V_0$. Give $E_*$ the tame marking transferred by $V_0^{-1}$ and differential $V_0^*\omega$. For $b\in\mathbf F_Q^\times$ let $G_b$ be the value of $G$ on $E_*/\langle e+bf\rangle$ with the induced tame marking and differential pulling back to $V_0^*\omega$. These are weight-one maps, integral away from $NQ$ and the fixed exclusions, on the original variable source curve with its given differential. Both axes are omitted. Put
-$
+$$
   g_t=\sum_{j(b)=t}G_b,\quad G_\Sigma=\sum_{t=0}^{n-1}g_t,\qquad
   V=n g_0-G_\Sigma,\qquad H=\sum_{t=0}^{n-1}((n-1)/2-t)g_t .       \tag{1}
-$
+$$
 The integral $H$ is the mean-zero cyclic antiderivative of $V$: with $\gamma g_t=g_{t+1}$, $(1-\gamma)H=V$. The diagonal determinant-one basis changes preserve the first subgroup and act by squares on the slopes, which suffice for the odd quotient. Formula (1) also defines all the forms without a determinant lift.
 
 At the starting mark of each original tame operator choose $A$ on the connected ordinary $Q^2$-axis and $B$ on the étale axis with the R168 indexing. Carry both through every individual prime-to-$Q$ old isogeny in the specified order. The two prime-to-one-another quotients commute with this transport on the tame marking and the pullback differential. On such a CM fiber $e$ generates the étale origin and $f$ the connected displacement. Thus $G_b$ uses the actual R168 graph with parameter $b$. A common rescaling in an entire row is harmless to its moment modulo $n$ by its complete zero mass below. No individual old summand is independently relabeled. It is legitimate to retain all Weil-pairing components of full $Q^2$-level, with the same rational columns on each: one component is sufficient for the necessity of coefficientwise integrality proved below, and all the forms with integral coefficients obtained there are integral on every component. No square-root condition on the degrees of old isogenies or division by a deck-group order is required. Denote the two resulting lifts of the original maps by $\widetilde R_i$. They have the original values on primitive pullbacks. For the complete physical stars in R168 and R180 one now has
-$
+$$
  \widetilde R_1(g_t)=b_0\sum_{j(v)=t}F_v^{137},\qquad
  \widetilde R_2(g_t)=-b_0d_0^{-1}\sum_{j(v)=t}F_v^* .
-$
+$$
 Both steps of differential transport occur in $G_b$ itself, so there is no $\bar\pi$ in this display. Both sums over *all* $t$ are zero exactly, by the zero total mass and zero cell in R168 and R180. Consequently
-$
+$$
    \widetilde R(G_\Sigma)=0,\qquad
    J:=-\widetilde R(H)=\sum_{t=0}^{n-1}t\,\widetilde R(g_t)\in\mathcal O_F[1/S_0Q]^2 .       \tag{2}
-$
+$$
 Modulo $n$, R168(2) and R180(5) identify $J_i$ with the original $\sum_{x\in\mathbf F_Q^\times/\mu_4}j(x)H_Q^{i}(x)$, multiplied respectively by $+2QAes\,c_{137}c_1/\bar\pi$ and $-2QAes\,c_{219}c_3/\bar\pi$, with the constants of each respective row. These are units at the retained study primes. The full four lifts and the two different original reference rows have already been included. These integral comparisons apply at inert study primes; ordinarity in R168 refers to $Q$.
 
 ## The matrix and both of its pure saturations
@@ -44,19 +44,19 @@ In the primitive chart let $y=P(j_{\rm inv})$, a monic polynomial in the ellipti
 The physical columns are $C\Theta_1,\ldots,C\Theta_s,CV$. The comparison columns are a basis of $A$ pulled back to the same $Q$-cover and $C G_\Sigma$. In all columns multiply by the *same primitive* sufficiently large power $W$ of $\Delta$ to clear all cusp poles. Take every Fourier coefficient in the one full-$Q^2$ Tate chart. Use $A$ rather than the entire higher-level space; the primitive weight-one saturation below uses precisely this comparison. The rational spans of the two lists are disjoint by weights and the two true extra forms, as also follows from the frequency test below.
 
 Define a second matrix by appending two rows to this matrix. Their value on a general vector, with the notation referring to its un-cleared presentation, is
-$
+$$
   \rho\big(C\Theta[P]+x CV+f+y_0 C G_\Sigma\big)
        =R(f)+x\,\widetilde R(H),\qquad
        \Theta[P]=\sum c_r\Theta_r,\quad f\in A.                          \tag{3}
-$
+$$
 Indeed $\widetilde R(CG_\Sigma)=0$ and $\widetilde R(CH)=\widetilde R(H)$. The added entry in the new physical column is the actual inverse difference (1) evaluated by the two original CM functionals. These rows are defined before testing any divisibility of their entries. All full-row maximal-minor ideals are taken in their indicated ranks, or in local integral bases over a DVR; a finite set of rows attains each ideal by Noetherianity. No specified finite truncation is asserted.
 
 Here is the pure and mixed integrality calculation. At the Tate cusp take $A=q^{1/Q^2}$, $B=\zeta_{Q^2}$. The first map is induced by $x\mapsto x$ into $\operatorname{Tate}(q^{1/Q})$, and its dual sends $x\mapsto x^Q$. Thus $e=\zeta_Q,\ f=q^{1/Q^2}$. For nonzero $b$ the same line is generated by $\zeta_Q^{1/b}q^{1/Q^2}$, modulo the parent period. The last map is again induced by $x\mapsto x$. The output differential is $Q\,dX/X$; the old Tate generator is raised to $Q^{-1}\bmod N$. Consequently $G_b=d_Q\sum_m a_m(G)\zeta_Q^{m/b}q^{m/Q^2}$, with common unit $d_Q=Q^{-1}\epsilon(Q^{-1})$. The diamond is quadratic. Write $d_t=nx\,1_{t=0}+y_0-x$. The primitive columns and $f$ have only integral exponents in $q$. At every residue prime to $Q$ modulo $Q^2$, projection to that residue in the parameter $q^{1/Q^2}$ gives $WC$ times the corresponding subseries of $\sum_t d_t g_t$. The primitive series $WC$ has integral exponents and unit Gauss content at every retained prime: $W$ is primitive and $C(P(j_{\rm inv}))$ reduces to a nonzero Laurent series since $P$ is monic and $C(0)=1$. Thus content in each separate residue class is unchanged by this multiplication, by reducing primitive Laurent series modulo the maximal ideal.
 
 For each $m\in\mathbf F_Q^\times$ one can take a positive rational prime $l\equiv m\bmod Q$, $l\equiv1\bmod4\cdot137$. It splits in $K$, has equal signs on both Gaussian factors, and $a_l(G)=\pm2$, a unit at every good odd study prime. Hence integrality of the full series implies integrality of every nonzero-frequency additive Fourier coefficient of the function $b\mapsto d_{j(b^{-1})}$ on $\mathbf F_Q$, extended by zero at $b=0$. The sum of all its Fourier coefficients is zero because its value there is zero. This supplies the missing zero frequency integrally; inverse Fourier transform only divides by the inverted $Q$. Every $d_t$ is therefore integral. Conversely this makes the entire ray component integral. The remaining primitive component has precisely its old full-row integrality. In particular the two ray coefficients obey
-$
+$$
                      nx\in O,\qquad y_0-x\in O                              \tag{4}
-$
+$$
 in the mixed matrix over any good local DVR $O$. In the physical part alone this gives $x\in O$, and in the comparison part alone it gives $y_0\in O$. The primitive physical saturation is exactly that of the naked signed harmonics. The primitive comparison saturation is its geometric lattice by same-weight q-expansion after clearing with $W$ and regularity on the good model. Indeed its equal-weight integral full expansion after clearing by $\Delta$ excludes a vertical denominator on the smooth primitive curve. The horizontal orders are bounded by the chosen cusp divisor and $\Delta$ is a unit at each smooth interior point. Its old evaluations in integral frames remain integral. Appending (3) consequently changes **neither** pure saturation.
 
 For clarity, the primitive part of this calculation is the following immediate variant of R191. The Teichmüller and principal weight actions after common clearing give its upper bound (4) there. At target $p$, R191(5)--(6) show its only possible cyclic denominator has length $k_p$; the signed difference polynomial $Q_{k_p}=p^{-1}\sum_{j=1}^{k_p}(-1)^{j+1}(u^{(p-1)/4}-1)^j/j$ has integral primitive Fourier numerator $\Theta[Q_{k_p}]\equiv c_p^{\rm wt}D\bmod p^{k_p}$, where $c_p^{\rm wt}=(p-1)\log(1+p)/p$ is a unit. R170 and the mask supply $f_p\in A$ lifting $C\Theta[Q_{k_p}]\bmod p^{k_p}$. The integral mixed vector is $z_p=(C\Theta[Q_{k_p}]-f_p)/p^{k_p}$. Its appended charge is $-R(f_p)/p^{k_p}$, hence it reads $-c_p^{\rm wt} B/p^{k_p}$ modulo integral vectors, using $C(0)=1$. Here $A_0=b_0L_{137,0}$ and $B_0=-b_0L_{*,0}/d_0$ are R181's two maps. Its common sequence of weights tending to zero kills the stabilization error even after division by the weight parameter. Derivatives of the changing old factors multiply the identically zero difference of the two branches at weight zero. Converting to the algebraic frame removes the single $\Omega_p$ in R175; no additional period scales a row. At each conjugate place both raw maps have the same $\chi_{137}$-sign on $D$, a common unit on this column, and the $J$-column in (6) uses that very place as well. At nontargets $p\le4s+1$ a congruent primitive integral signed difference modulo $p$, if present, would by $C\equiv1$ be the pullback of a weight-one section regular on the interior by the definition of $A$. Katz integral divided congruences for the naked signed combination give cusp regularity at *all* cusps. There are no interior poles to glue away: the primitive comparator $A$ itself is regular throughout the interior, including the supersingular points. The section has the primitive diamond character by equality on the ordinary Igusa curve. R178's fixed matched prime coefficients detect all of $M_1(N,\epsilon)$ after the fixed exclusions and vanish identically on all signed harmonics. This rules out a primitive match. Larger primes are excluded by the same weight determinant bound. This proves the variant directly and requires no descent of a higher-level newform. The unramified coefficient extensions at study primes preserve these local calculations.
@@ -64,18 +64,18 @@ For clarity, the primitive part of this calculation is the following immediate v
 ## The single marked image
 
 Modulo its two pure saturated lattices the matrix with just the Fourier rows has at a retained $p$ group
-$
+$$
                       O/p^{k}O\ \oplus\ O/p^{a}O,                       \tag{5}
-$
+$$
 where $k=k_p$ on $\mathcal P$, zero otherwise, and $a=v_p(n)$. Indeed (4) gives a single extra generator $C g_0=(CV+CG_\Sigma)/n$; its order ideal is $nO$, and the primitive generator was calculated above. Each pure lattice has integral (3). Thus the quotient of the unrestricted and marked relative indices, formed from these same columns and pure saturations, has length equal to the length of the following actual submodule of $(\operatorname{Frac}(O)/O)^2$:
-$
+$$
           \mathcal D_p=\left\langle\,B/p^k,\;J/p^a\,\right\rangle_O.     \tag{6}
-$
+$$
 Omit an absent column. We have absorbed independent units multiplying either column: the ordinary unit was displayed above, and the angular column in (3) actually gives $-J/n$. The matrix with the two appended rows has mixed-over-pure length $k+a-\operatorname{length}\mathcal D_p$. At an inert $p^a\Vert n$ this is $\min(a,v J_1,v J_2)$; at a lone ordinary target it is the R191 formula. With both columns present, putting $v(B)=\min_i v(B_i)$, $v(J)=\min_i v(J_i)$, one obtains from the two-by-two minors of $(I_2,B/p^k,J/p^a)$
-$
+$$
  \operatorname{length}\mathcal D_p
  =\max\{0,\ k-v(B),\ a-v(J),\ k+a-v(B_1J_2-B_2J_1)\}.              \tag{7}
-$
+$$
 The expression is independent of the choices of lifts in (2). All valuations in (5)--(7) have $v(p)=1$, and $v(0)=+\infty$. The total available log norm divided by $[F:\mathbf Q]$, omitting inverted primes, is precisely $\sum_{p\in\mathcal P}k_p\log p+\log n$; this uses the one mixed Fourier saturation (4)--(5). The marked length measures which part of that exact budget survives the two rows. In particular, an inert constraint from the genuine auxiliary star adds only its one finite cyclic length, regardless of the two entries in (2). When a prime carries both tests their contributions interact through (7). Both original entries vanishing to the prescribed precision is compatible with this exact calculation. A separate source of strictness for the actual two evaluations, or for the actual minor in (7), is still required.
 
 ## A nonzero mixed minor for the two prescribed evaluations
@@ -86,10 +86,10 @@ Take $p=61,\ Q=74177=121^2+244^2,\ n=61,\ s=15$, the original Brandt orientation
 2. The original 137 Brandt program with the complete integral shell gives products $(1,45421)$ of combined order $1159=19\cdot61$ in $\mathbf F_Q^\times/\mu_4$. A second enumeration using the unique primary integral representatives, binning by the logarithm of the inverse image-line slope in the program, gives the two physical coordinates $(0,18208)\bmod18544$, or $(0,30)\bmod61$; every quartic bin has four lifts. The original 219 eigenvector, with its entire ternary neighbor test and the program's indicated opposite slope, gives $(0,6832)\bmod18544$, or $(0,0)\bmod61$. Independently its vanishing follows from R134(2), since $\epsilon_3\bar\pi-1=0\bmod61$. A change by inversion or another generator multiplies the active coordinate by a unit. With the displayed conventions the determinant against the two original physical angular coordinates is $49\cdot0-34\cdot30i=17i\bmod61$.
 3. The R133 and R135 Hamilton constants $-2,-1$ are units. The R87 phases $c_{d,Q,1}\in K^\times$ have norm one. At each of the two places of $K$ over 61 the forward $Q$-Fourier cells are integral: their $1/Q$-Fourier formula uses prime-to-61 torsion arithmetic values of $P_d$ and roots of unity. The values of $U_{\rm ar}$ there are units, by R85's division-divisor and good-model calculation (R133 gives the dyadic-denominator normalization). The $x,t,A_d$ factors are integral on the odd grid, whose nonzero elements do not reduce to two-torsion or to the origin. Also some opposite $P_{d,\rm ar}$ is a unit at each place: the displayed $A_d$ is nonzero in reduction there, the grid injects under reduction, and has more than $4d$ points, the degree of the doubled-lattice section. R87's exact scalar formula implies nonnegative valuations of $c_{d,Q,1}$ at both places; their sum is zero. The two reference constants $c_1=1,\ c_3=\epsilon_3$ are units as well.
 4. The denominator $d_0$ of the second marked functional is controlled directly. At $i=11,50\bmod61$, respectively, the actual R175 sum gives $d_0^2=59,44$. For each odd multiplier used here let $F_\beta$ be the monic polynomial on the $x$-coordinates of the nonzero pairs in its kernel. As in R175,
-$
+$$
  B_\beta(V)=F_\beta(-1/x(V))/F_\beta(0)
            = U_{\rm ar}(\beta V)/U_{\rm ar}(V)^{N\beta}.
-$
+$$
 Translation by $T_0$ sends $x$ to $-1/x$. The divisor and the value one at the origin give the indicated rational division function. For $\beta=a-bi$, take the monic gcd of the numerator tests $x([a]S)=-x([b]S)$, $y([a]S)=i\,y([b]S)$; the checker verifies the exact degrees. On the nonzero $\delta$-kernel, $U^{-137}=B_\delta$, $U^{1-N\gamma}=B_\gamma$, with $\gamma=1+2\delta$ of norm 593. Repeat independently with $\gamma=1-2\delta$ of norm 505. The identities $121\cdot137-28\cdot592=1,\ -103\cdot137+28\cdot504=1$ determine the arithmetic value without any choice of a 137th root. Negating a kernel multiplier does not change its polynomial. In the quotient by $F_\delta$, sum R175's actual terms on $V=[22t]S$ against $(t/137)$, using its original half-point expression for the signed factor of $P_{219}$; then square. Both computations give the two stated constants and prove the normalization is a unit at either embedding.
 
 The marked image contains the two claimed independent classes directly at 61. At $s=15$, $\Theta_{15}/61$ is integral and the $k=1$ unit/nonunit computation R191(6) gives its congruence to $c^{\rm wt}_{61}D\bmod61$, with $(61/137)=1$ ensuring equality of the two finite signs on the own-61 shells. Dividing the integral weight-61 form by the Hasse invariant gives the corresponding weight-one representative on the ordinary locus with at most simple supersingular poles. The common mask removes those poles and equals one at the Gaussian CM points; taking a sufficiently ample cusp divisor gives $f_{61}\in A$ lifting $C\Theta_{15}/61\bmod61$. Here $Q_1=(u^{15}-1)/61$ and the signed theta at the constant polynomial is zero. The extra mixed class is represented by $z_{61}=(C\Theta_{15}/61-f_{61})/61$; its charge is $-R(f_{61})/61$. This second division and the independent angular class represented by $Cg_0=(CV+CG_\Sigma)/61$ for $n=61$ give the two columns in (6). The change from the physical pair to $J$ in (2) multiplies the entire active coordinate by a unit and preserves the zero in the other coordinate. Thus the actual normalized mixed minor is a unit. This verifies that no universal polarization identity forces it to vanish and supplies no assertion about an unbounded set of study primes.

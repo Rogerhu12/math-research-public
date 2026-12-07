@@ -4,16 +4,16 @@ Let $K=\mathbb Q(i)$, $N=548$, $X=X_1(N)$, $Y=X-\{\text{cusps}\}$. Use the **one
 $\Theta_r=H_{-,4r}-H_{+,4r}$, $r\ge1$. Its weight is $1+4r$, its diamond character is $\epsilon=\chi_{-4}\chi_{137}$, and its coefficients at infinity are the signed sum $\eta(z)(\bar z^{4r}-z^{4r})/4$ over $Nz=n$, $\eta=\eta_{11-4i}$. Put $B_1=M'_{137}(0), B_2=M'_{219}(0)$, in the individual normalization of the two-marked supplement to R181. They refer to the same ordinary tangent $D=D_{137}$ at each eligible $p$, with the Néron period used there. In the second functional the normalization is $-b_0/d_0$ at weight one; the nonzero old value $d_0$ and all fixed normalization factors are included in its test. No second ordinary tangent or assumption about $\chi_{73}(p)$ is needed.
 
 Fix a normal number field $F$ containing the original data. Invert a fixed finite set $S_0$ of rational primes throughout, including $2N$, ramification of $F$, and the fixed bad divisors for all the test and integral models below. Ideals and their norms below omit these primes. Write $\mathcal R=\mathcal O_F[1/S_0]$. For $s\ge1$ choose any finite set of eligible primes
-$
+$$
  \mathcal P\subset\{p>3\sqrt s+7:\ p=1\bmod4,\quad (p/137)=1,\quad
                            h_p=(p-1)/4\le s\}.
-$
+$$
 Put $k_p=\lfloor s/h_p\rfloor$. In particular $1\le k_p<p-2$ and $k_p<4h_p-1$. One integral matrix with infinitely many Fourier rows, defined before testing the values of either $B_i$, has an integral **relative maximal-minor ideal** $I_s$ satisfying
-$
+$$
  I_s = \prod_{p\in\mathcal P}\ \prod_{\mathfrak p\mid p}
        \mathfrak p^{\,\min(k_p,v_{\mathfrak p} B_1,v_{\mathfrak p} B_2)} .
  \tag{1}
-$
+$$
 For $B_i$ in this formula use the study embedding corresponding to $\mathfrak p$. R176 and the two marked R181 descent give their original rational $p$-adic values and the same two valuations at the conjugate embeddings. We set $v(0)=+\infty$. With the two residue restrictions omitted, the right side is the same product with exponent exactly $k_p$ everywhere. The quotient of these two ideals has exponent $k_p-\min(k_p,v B_1,v B_2)$. Formula (1) is an identity of characteristic-zero lattice indices. It gives no independent strict inequality between those two indices.
 
 ## The matrix and the two tests
@@ -28,16 +28,16 @@ Choose $y=P(j)\in\mathbb Z[j]$ nonconstant, vanishing at every original interior
 Here is a direct construction. For target $p$ put $A_p(Y)=\prod_{u\in y(\mathrm{SS}_p)}(Y-u)\in\mathbb F_p[Y]$; $A_p(0)\ne0$. Choose an integral lift with $p$-unit constant coefficient and divide it by its constant coefficient modulo $p^{k_p}$. Use its $(N_{p,k_p}+k_p-1)$st power there, with $N_{p,k_p}$ the pole cap of R170. In local coordinates for the lifted supersingular divisor this normalized polynomial belongs to $(p,\tau)$, whose indicated power is contained in $(p^{k_p},\tau^{N_{p,k_p}})$. This ensures the required divisibility on $\mathbb Z/p^{k_p}$. Pad the coefficient vectors by zeros, prescribe the second condition at all remaining primes as above, and use coefficientwise CRT with constant coefficient exactly 1. No monicity at the nontargets is required. The linear pole bound of R170 gives degree $O(s)$ since $p k_p=O(s)$; no coefficient-height bound enters the proof.
 
 Take one physical column for each $1\le r\le s$, with two coordinates
-$
+$$
             \big(t_1C(y)\Theta_r,\ t_2C(y)\Theta_r\big).                    \tag{2}
-$
+$$
 The comparison columns span two independent copies of the weight-two space obtained by Kodaira--Spencer from $\Omega^1(D_i+L_s)$, where $L_s$ is an effective divisor at all cusps large enough for the cusp poles of $t_i C(y)$, with fixed extra margin. In row $i$ impose the *one* condition $\sum_{x\in D_i}\operatorname{Res}_x=0$. Use the entire good integral lattices in these two comparison spaces. After replacing $L_s$ by a larger cusp bound, still of degree $O(1+\deg C)$, they commute with reduction modulo every good prime power. Indeed the full spaces lift by $H^1=0$, and the prescribed simple residues at $D_i$ lift independently by the exact residue sequence and $H^1(\Omega^1(L_s))=0$; unrestricted cusp residues can balance the sum. These statements also follow from the polynomial bases of R173. They apply to the variant imposing no partial residue condition. Add a common factor $W$, as in R173, simultaneously to all physical and comparison columns in both coordinates. It clears every cusp and interior pole globally, and we may choose it with nonzero mod-$\mathfrak p$ Fourier expansion at all good primes independently of $s,C$ (a fixed product at the old $j$'s and a growing power of $\Delta$). A fixed old integer clears the fixed denominators. The two coordinates are Fourier expanded in the same primitive Tate chart, with all nonnegative indices. The comparison lattice may be described using locally free coefficient modules over $\mathcal R$; equivalently define all its maximal-minor ideals in local integral bases and glue.
 
 For each of the whole matrix, its physical columns alone and its comparison columns alone, take the ideal generated by **all** maximal minors of their indicated rank. No claim is made that one predetermined finite cutoff realizes the ideal. Each ideal is nonzero by independence in characteristic zero: different weight blocks are independent, the comparison spaces have been taken without redundant columns, and each $\Theta_r\ne0$ by its coefficient at 5. These are finitely generated ideals by Noetherianity. Denote their quotient, whole over the product of the other two, by $I_s$. Equivalently, for a DVR $O=\mathcal O_{F,\mathfrak p}^{\wedge}$ take $L_M,L_P,L_C$ to be the lattices in the whole rational span, its physical subspace and its comparison subspace, respectively, of vectors having integral full expansions. Then
-$
+$$
           v_{\mathfrak p}(I_s)=\operatorname{length}_O
                                L_M/(L_P\oplus L_C).                       \tag{3}
-$
+$$
 This is Smith normal form after taking sufficiently many rows. To justify passage to full rows, any one nonzero minor bounds all enlarged saturated lattices between two finite-index lattices. The decreasing sequence stabilizes. These descriptions prove that the quotient ideal is integral, and remove exactly the saturation of *this same* physical and comparison lattice.
 
 ## The global upper bound before choosing the mask
@@ -45,10 +45,10 @@ This is Smith normal form after taking sufficiently many rows. To justify passag
 Katz, Higher congruences between modular forms, Ann. of Math. 101 (1975), pp. 336--339, Corollaries 1.6--1.7 and §2(2.0), shows on prime-to-$p$ full tame level that integrality of the *entire* expansion of a finite sum of holomorphic modular forms at one cusp gives integrality on the Igusa tower and at the other cusps. The action $[a]$ multiplying weight $w$ by $a^w$, $a\in\mathbb Z_p^\times$, preserves this lattice. Apply this on a full-level cover of our $\Gamma_1(N)$, extending to unramified coefficients if necessary; faithful flatness brings the conclusions back. The common factor $W$ was attached **before** applying this result. Its weight plus two is the base weight $w_0$. After twisting the action by $a^{-w_0}$, comparison vectors are fixed and $r$th physical vectors are multiplied by $a^{4r}$. Projecting away the comparison components gives an injection of (3) into the invariants in $V_P/L_P$, where $V_P=L_P\otimes\operatorname{Frac}(O)$.
 
 For any good odd $p$, choose $a$ primitive modulo $p^2$. Its action minus 1 on $V_P$ is nonsingular; its invariant subgroup in $V_P/L_P$ has length at most
-$
+$$
  U_p(s)=\sum_{\substack{1\le r\le s\\ (p-1)\mid4r}}(1+v_p(4r)).
  \tag{4}
-$
+$$
 Indeed this is the valuation of its determinant, independent of the lattice $L_P$. In particular primes above $4s+1$ cannot contribute. Independently of the size of the mask, the good part has $\log\operatorname{Norm}I_s\le[F:\mathbb Q](3s\log s+O(s))$: sum (4) over $p$, put $h=(p-1)/(p-1,4)$, use the prime number theorem in the two odd classes modulo 4 for $\sum_{p\le 4s+1}\log p/h$. Its logarithmic coefficient is 3; the floor errors and the further sum from $v_p(4r)$ are $O(s)$. One can equivalently use Mertens' theorem in the fixed progression. This is a bound after exact division in (3).
 
 ## Target computation at all the prescribed digits
@@ -58,15 +58,15 @@ On the chosen chart write a physical combination as $\Theta[P]$ for $P(u)=\sum_{
 Write $p\in\mathcal P,\ h=h_p,\ k=k_p$. On this projected physical subspace $P$ is a polynomial of degree at most $k$ in $u^h$, modulo constants. Its integral lattice is exactly the set whose pairwise differences on $(\mathbb Z_p^\times)^4$ are integral. Necessity follows from coefficients at old-mismatch split Gaussian primes $w\bar w$: they are a fixed unit times $P(\bar w^4)-P(w^4)$. By the prime theorem in Gaussian ray classes, impose independent arbitrary unit residues at the two primes over $p$ to any depth, simultaneously with the two unequal signs at 137 and the Gaussian primary convention. Degree-two prime ideals have density zero in the prime ideal theorem, so degree-one choices exist. For sufficiency put $v=(u^h-1)/p$. On unit fourth powers $v$ ranges over all $\mathbb Z_p$, since $u=x^4$ and $4h=p-1$. As $k<p$, testing $v=0,\ldots,k$ shows the integral-difference lattice is freely spanned by $v,\ldots,v^k$ modulo constants (over $O$ as well). For a nonunit argument $u=z^4$, each of these polynomials differs from its value at $0$ by an element of $p^{4h-k}O$, hence by an integral element. On the norm $p^e n_0$, $p\nmid n_0$, the factors $\pi^j\bar\pi^{e-j}$ carry the same multiplier $\alpha^e$, $\alpha=\eta(\pi)=\eta(\bar\pi)$, in the matched old character. Reversing $j$ in one leg pairs the unit shell with a unit shell and each nonunit shell with one of the same valuation. Thus all inner differences are integral, including $e=0$. This proves sufficiency at the full set of Fourier rows.
 
 Choose a principal unit scalar with $a^{4h}=1+p$. Its action $S$ on $v$ is $Sv=(1+p)v+1$. On the above integral difference lattice $S-1$ has determinant $\prod_{j=1}^k((1+p)^j-1)$, of valuation $k$, and rank $k-1$ modulo $p$, since finite difference on $v^j$ has highest term $jv^{j-1}$ and constants are quotiented. Its invariant subgroup in $V_P/L_P$ is therefore cyclic of order ideal $p^k$. An explicit generator is represented by $Q_k/p^k$ with
-$
+$$
         Q_k(u)=p^{-1}\sum_{j=1}^k(-1)^{j+1}(u^h-1)^j/j .                 \tag{5}
-$
+$$
 It is integral and primitive as a difference polynomial ($Q_k=v\bmod p$). On unit arguments it agrees with $p^{-1}\log(u^h)$ modulo $p^k$, because $k\le p-2$. Thus $SQ_k-Q_k$ is constant on the unit shell modulo $p^k$, which suffices by the lattice computation. The same reasoning applies to every weight scalar $a$. At nonunit arguments $Q_k(u)-Q_k(0)\in p^{4h-1}O$.
 
 More precisely the full un-stabilized expansion satisfies
-$
+$$
  \Theta[Q_k]\equiv ((p-1)\log(1+p)/p)\,D\pmod {p^k}.                    \tag{6}
-$
+$$
 Indeed at norm $p^e n_0$, after the reindexing above, all nonunit terms cancel modulo $p^k$, and the common factor $\bar\pi^{4e}$ inside the logarithm of both surviving arguments cancels. Their original finite weights are $\alpha^e\eta(z_0)$. What remains is exactly $\alpha^e$ times the coefficient at $n_0$ of the signed normalized ordinary logarithms of R165, with the displayed unit. Here $\bar\pi$ denotes the unit at the study embedding. This checks the own-$p$ rows including $a_p=0$; the ordinary roots of both original packets coincide. The constant $1/4$ is present in both signed series.
 
 For $1\le b\le k$ the unique candidate subgroup of length $b$ in (3) is generated, as an $O$-module, by $Q_k/p^b$; it occurs precisely if both $W t_i C(y)\Theta[Q_k]\bmod p^b$ belong to the respective comparison reductions. By (6), R170's genuine meromorphic model and the defining high-precision mask, the un-cleared weight-two differentials $\operatorname{KS}(t_i C(y)D)$ have only the allowed poles and the bounded cusp cap. Their prescribed partial residues are $B_i$, since $C(0)=1$ and $\xi$ is interior regular. Equality with the comparison space can be tested by the complete infinity expansion: reduce after clearing all poles; the q-expansion principle in equal weight applies, and cancel $W$, which is regular at the generic point of the special fiber. Flatness gives the same cancellation through $p^b$. Base change for the comparison lattice supplies the converse integral lifts. Thus the exponent in (3) is precisely $\min(k,v B_1,v B_2)$. If both partial residue restrictions are removed, every $b\le k$ occurs.

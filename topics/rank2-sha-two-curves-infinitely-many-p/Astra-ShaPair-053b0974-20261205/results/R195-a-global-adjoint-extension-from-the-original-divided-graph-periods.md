@@ -5,26 +5,26 @@
 Let $K=\mathbf Q(i)$, $\Pi=\operatorname{AI}_K^{\mathbf Q}(\rho\eta^c)$ in the original outgoing convention, and $T$ the rank-two integral $p$-adic coefficient representation of $\Pi$. Write $p$ for a sufficiently large split ordinary study prime, $m=p^k$, $k\ge1$, $V=T/mT$, $R=\mathcal O/m$, allowing the original unramified coefficient extension. Let $\ell$ be an inert division prime as in R118 and the integral R129, with $v_p(\ell+1)=k$. This exact valuation is available by imposing the cyclotomic condition one digit higher, as in R363. Retain the same finite old markings, fine cover, determinant components, central idempotent, signed newvector, product polarization and positive point action. In particular $\chi_{137}(\ell)=1$. Exclude $2$, the fixed indices in those integral results, the fixed even-vertex norm below, and the finitely many old-place eigenvalue norms specified below. All calculations use the original Gaussian columns $\Phi,\bar\Phi$.
 
 Write $A$ for the Jacobian, with all indicated components, of the division-$\ell$ curve of discriminant $2\ell$. For $\nu=\pm1$ we construct a class
-$
+$$
                 c_{\ell,\nu}\in H^1(\mathbf Q,\operatorname{End}_R(V)).
-$
+$$
 Its value on a normalized tame generator at $\ell$ has a primitive rank-one entry. Its restriction to $K$, followed by the anti-invariant diagonal projection, is a unit multiple of the primitive anticyclotomic $\ell$-ray character at this depth. These assertions do not require a nonzero conductor-one Mordell–Weil class.
 
 ## A divided integral pairing on the actual graph
 
 Let $\partial,\partial^*$ be the signed incidence and its transpose on the thickness-one graph in R118. The integral cycle lattice $X=\ker\partial$ is both the period and character lattice, with monodromy map $\operatorname{mon}:X\to X^\vee$ given by the edge dot product. On even vertices put $F=\Phi$; put $F=0$ on the other side. Let $W$ be the geometric division uniformizer, including its determinant permutation and signed action on edges. Put
-$
+$$
  f=F+\nu WF,\qquad g=\bar F+\nu W\bar F .
-$
+$$
 The Laplacian sends each to $(\ell+1)$ times itself, as the inert spherical eigenvalue is zero. In particular the sums on each component vanish integrally. Put $h=(\ell+1)/m$. There are integral edge chains $c_f,c_g$ with boundaries $hf,hg$; this is the integral incidence image on a connected graph, applied on each component. Thus
-$
+$$
  x_f=\partial^*f-mc_f,\quad x_g=\partial^*g-mc_g
-$
+$$
 are integral lifts in $X\otimes\mathcal O$ of the original period cycles $\xi_f,\xi_g$ modulo $m$. Their reductions annihilate every integral cycle under the monodromy pairing. Expanding the four terms gives
-$
+$$
              \frac{(x_f,x_g)}{m}
                 \equiv -h(f,g)=-2h\sum_{\rm even}|\Phi|^2\pmod m.       \tag{1}
-$
+$$
 Indeed the leading term before division is $(\ell+1)(f,g)$, and each cross term subtracts this same quantity. Changing either lift by $mX$ leaves (1) unchanged by the annihilator assertion. The edge and vertex products here are bilinear, with coefficient conjugation already included in $g$. The two parity halves have disjoint support, and $W$ is a permutation on vertices. On the neat definite cover the set of even vertices is the original Hamilton finite double quotient, with spherical level at $\ell$, up to its fixed marked copies. Taking all determinant components as in R115/R118 preserves the original sum with its fixed multiplicity. Equivalently, the adelic description of a vertex uses the full maximal vertex stabilizer at $\ell$; the division descent height records its parity, adding no growing $\ell$-level. Thus the norm is a fixed positive integer up to a bounded positive covering multiplicity. Outside its fixed prime divisors and those of these bounded multiplicities, (1) is a unit.
 
 The class of $\operatorname{mon}(x_g)/m$ is canonical in $X^\vee/(\operatorname{mon}X+mX^\vee)$ with coefficients extended as above. Its evaluation on $\xi_f$ is (1). This construction by itself gives a component-group class. The following construction makes its evaluated entry an actual global Galois cocycle.
@@ -34,11 +34,11 @@ The class of $\operatorname{mon}(x_g)/m$ is canonical in $X^\vee/(\operatorname{
 Use R118/R129 for the two conjugate columns. The arm for $f$ has positive-cycle coefficient $\bar\Pi$ and gives the polarized quotient $q_f:A[m]\to V$. The arm for $g$ has positive-cycle coefficient $\Pi$ and gives $i_g:V\hookrightarrow A[m]$. Tensor by $R$ where needed. Fix their integral coefficient identifications by the original period lifts $j_f,j_g$ and the Weil evaluation in R118. Equivalently one may retain an input and an output lattice isomorphic to $V$; simultaneous identification with the single $T$ fixes the remaining scalar conventions. Each isomorphism uses a primitive lattice generator. Let $s=q_f i_g$.
 
 In the category of Galois modules pull $0\to A[m]\to A[m^2]\xrightarrow{[m]} A[m]\to0$ back by $i_g$, then push its kernel out by $q_f$. From this extension of $V$ by $V$ subtract, in the Baer group, the standard sequence of $T/m^2T$ whose kernel is pushed out by $s$. Multiplication by $m$ in both extensions induces $s$ from quotient to kernel. Their difference is killed by $m$ and is free over $R$, since its quotient and kernel are free. It defines the stated class $c_{\ell,\nu}$. There is no assumption on whether $s$ is a unit, zero, or a nonzero nonunit. Explicitly an $\mathcal O/m^2$-linear lift $\widetilde i:T/m^2T\to A[m^2]$ gives the representative
-$
+$$
        g_0\longmapsto q_f\left(\frac{g_0\widetilde i g_0^{-1}
                                          -\widetilde i}{m}\right).
                                                                     \tag{2}
-$
+$$
 Division here uses the $m$-multiple submodule of the free module of maps and gives a map modulo $m$. Changing the lift adds a coboundary. In (2) the source action is the genuine CM action to depth $m^2$, including at $\ell$.
 
 Choose compatible primitive roots and normalize tame inertia so that the Kummer character of the uniformizer at depth $m^2$ is $+1$. The source $T$ is unramified at $\ell$. In Raynaud uniformization the period component of a lift of $j_g$ at depth $m^2$ can be represented by $x_g$. Its tame change on that lift is toric, with coordinate $\operatorname{mon}(x_g)/m\bmod m$. This follows by taking $m^2$-th roots of the evaluated periods; the unit parts are $m^2$-divisible over the maximal unramified field. Other allowable lifts add toric inertia with monodromy in $\operatorname{mon}X$, killed upon evaluation at $\xi_f$. Evaluating the output of (2) against the genuine $j_f$, in R118's positive torus/period convention, yields exactly (1). The other input Frobenius line in $i_g(V)$, of eigenvalue $-\nu$, lies in the toric kernel: the whole period quotient on the chosen $W=\nu$ part has Frobenius $\nu$. This toric input has an inertia-fixed lift at depth $m^2$, since the torus is unramified there. The output toric line is dual to $j_f$ and has Frobenius eigenvalue $\ell/\nu=-\nu\bmod m$. Thus the full tame matrix is rank one, from the $\nu$ input line to the $-\nu$ output line, and vanishes on the other line. This is divided monodromy at depth $m^2$; the ordinary same-sign Weil pairing of the two depth-$m$ period lifts is zero.
@@ -54,11 +54,11 @@ Over $K$ the two CM summands of $T$ are interchanged by complex conjugation. Wri
 At the two $p$-places each diagonal component is unramified. Indeed pull and push the finite flat extension there along the indicated integral CM projectors. A self-extension of an étale line by itself is étale, and Cartier duality gives the same unramified extension character for a line of multiplicative type. The anti-invariant diagonal character is now unramified away from $\ell$. Since $K$ has class number one, class field theory identifies its possible $p$-part with the dual of the $p$-part of $\mathbf F_{\ell^2}^\times/(\mathbf F_\ell^\times\mu_4)$: the principal $\ell$-units are pro-$\ell$, rational units are killed in an anti-invariant character at odd $p$, and global units are divided out. With $p^k\Vert \ell+1$, a unit on inertia is precisely a primitive character at depth $k$. This is the genuine anticyclotomic **inert division-prime ray**, distinct from an auxiliary split $Q$-ray.
 
 For a marked class $x$ on $V$, the coefficient-sequence boundary of (2) gives
-$
+$$
  c_{\ell,\nu}\cup x
   =q_{f,*}\,\partial_{A[m^2]}(i_{g,*}x)
        -s_*\,\partial_{T/m^2T}(x) .                                 \tag{3}
-$
+$$
 Here one may restrict to $K$ and first twist all the coefficients by the genuine old $\eta$: $\operatorname{End}V$ is unchanged. The two quotient axes then are $\bar\rho$ for $E_1$ and $\rho\tau_{137}$ for $E_{137}$, as in the corrected R118/R125. Concretely let $P\in E_{137}(\mathbf Q)$ be the fixed point of R112. Restrict its ordinary Kummer cocycle to $K$, take the idempotent for the $\rho\tau_{137}$ axis in $T_pE_{137}|_{G_K}$, and include that component as the second direct summand of $W=(T|_{G_K}\otimes\eta)/m$. This gives the global input $x=(0,\kappa(P)_{\rho\tau_{137}})\in H^1(K,W)$; the other CM component of $T_pE_{137}$ is its conjugate $\bar\rho\tau_{137}$ and lies in the conjugate dual packet. There is no identification of the full rational $T_pE_{137}$ with $T$ over $\mathbf Q$. At $\ell$ the old twist is unramified and $\eta((\ell))=(\ell\bmod137\mid137)=1$ from the old $-1$ congruence. The finite coordinate is taken at $\mathrm{Fr}_{K_\ell}=\mathrm{Fr}_{\mathbf Q_\ell}^2$. In a basis $e,e^c$ of the original two inducing lines, $\mathrm{Fr}_{\mathbf Q_\ell}$ interchanges these two basis lines with unit coefficients and has square 1 modulo $m$. The projection $(1+\mathrm{Fr}_{\mathbf Q_\ell})e/2$ is therefore primitive in the $+1$ line. This use of a local change of basis follows restriction and the original twist, without defining a Kummer class of $P$ in $H^1(\mathbf Q,V)$. The fixed Mordell–Weil input has $\partial_{T/m^2T}(x)=0$ from its compatible divisions. To see a nonzero marked cup use the original finite localization with unit Frobenius value on that axis and the plus sign $\nu=1$, available in the R128/R129 division-prime selection (with exact determinant depth). At $K_\ell$, an unramified cocycle on a single inducing CM axis with unit finite coordinate has unit projection to the plus-Frobenius input in (2); the change of basis uses only units and 2. Pairing its finite coordinate with the tame matrix gives a nonzero, in fact primitive, local two-cocycle in $H^2(K_\ell,V\otimes\eta)$ by local Tate duality. It therefore gives a nonzero restriction of the global cup with this actual marked class. If the full rational untwisted local Kummer point is used over $\mathbf Q_\ell$ in the corresponding unramified two-line local module, its finite Frobenius class belongs to the $+1$ coinvariants and the output belongs to the $-1$ target line. This calculation uses $\nu=+1$ there; it asserts no such nonzero cup of that rational input for $\nu=-1$.
 
 The valuation of the Kummer of the actual conductor-$Q$ divisor on the division curve, polarized against $j_f$, is already the complete original signed angular row by R118 and R140, with the latter's $U_{\rm ar}$ velocities. Formula (1) instead computes a divided pairing of its graph test with its conjugate graph test, and (3) gives its cup with a fixed elliptic class. The actual conductor-one mother in R128/R363 is $q_{f,*}\kappa(P_0)$. Its comparison with the strict Mordell–Weil vector is still required to identify the marked central term with the original angular coefficient independently of $c_p$. The unit in (1) does not identify that mother with a fixed point or establish nonvanishing of the usual primary group comparisons as $p$ varies.

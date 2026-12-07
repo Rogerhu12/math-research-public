@@ -1,15 +1,15 @@
 # R128 supplement: the second digit of the original common scalar at 233
 
 **Status: an exact finite calibration.** Let $c_{233,2}\in\mathbf Z/233^2\mathbf Z$ denote the original common comparison scalar at this finite precision, in the normalization
-$
+$$
  j_{Q,2}(\mathcal B_{\mathrm{Im},Q})
        =c_{233,2}\,\xi_Q\,j_{Q,2}(Z_Q).
  \tag{1}
-$
+$$
 Then
-$
+$$
                     c_{233,2}=40717=1/4\pmod{54289}.                 \tag{2}
-$
+$$
 It reduces to the already registered $175\bmod233$. This adds one digit at an already successful study prime. It does not supply infinitely many study primes or prove the identity $c_p=1/4$ as $p$ varies.
 
 ## Fixed-prime applicability at exactly the required depth
@@ -25,31 +25,31 @@ Thus (1) is available for the nonsingular auxiliary fibre below. We require only
 ## The original auxiliary fibre and point
 
 Put
-$
+$$
  p=233,\quad m=54289,\quad Q=8686241=160m+1,\quad i_Q=1839141.
-$
+$$
 Trial division through $\lfloor\sqrt Q\rfloor$ proves that $Q$ is prime. The checker verifies $i_Q^2=-1\bmod Q$, with $i_Q$ the smaller positive square root, and
-$
+$$
  \pi=1705+2404i,\qquad \pi\bmod(Q,i-i_Q)=0,\qquad
  (Q/137)=1.
-$
+$$
 The original old sign and the elliptic group order are
-$
+$$
  \xi_Q=\left(\frac{1705+37\cdot2404}{137}\right)=-1,\qquad
  N=\#E_{137}(\mathbf F_Q)=Q+1-3410=8682832,\quad 233\nmid N.
-$
+$$
 Retain the exact original points
-$
+$$
  P=(-3136/25,77112/125),\quad
  P'=(-38025/289,2151240/4913),\quad T=[i]P',
  \quad c=\frac{1073-840i}{1073+840i}.
-$
+$$
 The marked generalized-Jacobian coordinate is
-$
+$$
  Z_Q=c^N\,\frac{f_{N,P}(T)}{f_{N,P}(-T)},\qquad
  \operatorname{div}(f_{N,P})=N([P]-[O]).
  \tag{3}
-$
+$$
 Every displayed denominator and every denominator used by the checker is tested before inversion.
 
 ## The complete outgoing angular logarithm
@@ -57,51 +57,51 @@ Every displayed denominator and every denominator used by the checker is tested 
 The [checker](../scripts/the-second-digit-of-the-original-scalar-at-233.mjs) uses the unchanged original [R108 certificate](../scripts/brandt137-certificate.mjs), immutable blob e3e66d78e0f00218e54be153288b3a7fe2c8f5e2. It reconstructs the same primitive 142-dimensional signed Hamilton vector and verifies that source hash. Only the enumeration of the large auxiliary sphere is reorganized; neither the vector nor any old mark is altered.
 
 Here is the exact multiplicity calculation behind that reorganization. For an integral quaternion $\alpha=a+bi+cj+dij$ of norm $Q$, the first split column at $Q$ is
-$
+$$
                   (A,C)=(a+i_Qb,-c+i_Qd).
-$
+$$
 On a nonaxis line its outgoing angle in R108 is $A/C$, not the inverse. Let $h_\alpha$ be the imaginary component of the original signed value evaluated on $\bar\alpha$. It depends only on the image line, by the original left-unit invariance. Two norm-$Q$ integral quaternions with the same image differ by an integral norm-one right unit: their matrices satisfy $\bar\alpha\beta=0\bmod Q$, so $\alpha^{-1}\beta=\bar\alpha\beta/Q$ is integral of norm one. There are exactly eight such units, $\{\pm1,\pm i,\pm j,\pm ij\}$. Jacobi's four-square formula gives $8(Q+1)$ integral norm-$Q$ quaternions. Hence every projective line has exactly eight representatives. Removing the two axes leaves $8(Q-1)$ representatives.
 
 The four slopes in each $\mu_4$-orbit have the same signed Hamilton value; $j_{Q,2}$ kills $\mu_4$. The original angular exponent is twice that value. Therefore the exact identity is
-$
+$$
  16j_{Q,2}(\mathcal B_{\mathrm{Im},Q})
    =\sum_{\substack{a^2+b^2+c^2+d^2=Q\\ A C\ne0}}
       h_\alpha\bigl(j_{Q,2}(A)-j_{Q,2}(C)\bigr)\pmod m.
  \tag{4}
-$
+$$
 The factor is $8\cdot4/2=16$, and is invertible modulo $m$. This also fixes the outgoing orientation.
 
 The checker stores nonnegative two-square pairs by their norms and expands all signs, counting a zero coordinate once. Its cache for the old signed value is exactly the original dyadic coordinate modulo 4 and the original first column
 $(a-37b,c-37d)\bmod137$ of $\bar\alpha$. The same quadratic sign in R108's old-line action is retained. This is a finite rearrangement of (4). The complete nonaxis count is $69489920$, and the signed augmentation is zero.
 
 The primitive generator of $\mathbf F_Q^\times$ found and checked by the code is 3; its order is verified using the prime factors $2,5,233$ of $Q-1$. In its logarithm modulo $m$, (4) gives
-$
+$$
  j_3(\mathcal B_{\mathrm{Im},Q})=41288,\qquad
                  \mathcal B_{\mathrm{Im},Q}^{160}=2534126.
  \tag{5}
-$
+$$
 Only the indicated primary projection of the angular product is needed. No full-field product identity is claimed.
 
 ## Two independent marked-coordinate evaluations
 
 Binary Miller addition and doubling computes the ratio in (3). Vertical-line factors cancel at $T,-T$, whose $x$-coordinates agree, and the final accumulated point is checked to be $[N]P=O$. Independently, the complete R113 quartic-slope formula enumerates every slope in $\mathbf F_Q$, with its exact quadratic sign; the two exceptional slopes are restored using the signed tangent leading terms. These evaluations agree:
-$
+$$
  \frac{f_{N,P}(T)}{f_{N,P}(-T)}=3138386,\qquad
                        Z_Q=6693937.
-$
+$$
 They are independent of the quaternion enumeration. Raising to the tame complement gives
-$
+$$
  z=Z_Q^{160}=2865268,\qquad z^{54289}=1,\qquad z^{233}\ne1.
-$
+$$
 Thus this is a primitive coordinate at the full required depth. Exact multiplication in the group of order $54289$ yields
-$
+$$
                     2534126=z^{13572}.
-$
+$$
 Use (1), the sign $\xi_Q=-1$, and the unit logarithm of $Z_Q$. They give
-$
+$$
  c_{233,2}=-13572=40717\pmod{54289},\qquad
                        4\cdot40717\equiv1\pmod{54289},
-$
+$$
 which proves (2).
 
 ## Reproducibility and scope

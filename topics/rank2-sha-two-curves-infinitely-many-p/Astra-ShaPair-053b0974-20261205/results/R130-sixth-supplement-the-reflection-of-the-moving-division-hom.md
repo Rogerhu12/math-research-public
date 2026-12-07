@@ -1,26 +1,26 @@
 # Reflection of the moving division-level Hom and the individual marked point indices
 
 Let $P=r(D')$ and $y=y_{137}$ be the two points compared on the common large-factor packet of the preceding R130 supplements. The comparison uses the actual single lift on the varying quaternion algebra $B$ of discriminant $2\ell$, the full old $\eta$-trace, and the active integral elliptic Hom of $J_Y$ to $E=E_{137}$. The coefficient field is $F=\mathbf Q(i,\zeta_p)$. We let $c$ act on the Gaussian factor by conjugation and on the degree-$p$ ring-class rotations by inversion. Both actions together give complex conjugation on the coefficient field acting on $M=\ker N\subset E(H)_{\rm free}$. R59 proves the individual reflection identity for its fixed quartic fibre $y$. We prove the following identity on the different geometric Hom giving $P$:
-$
+$$
               cP=e_{\ell,p} P,\qquad
               e_{\ell,p}\in F^\times,\quad
               e_{\ell,p}\overline{e_{\ell,p}}=1,\quad
               v_\lambda(e_{\ell,p})=0\quad(\lambda\mid p).             \tag{1}
-$
+$$
 The element can depend on the primitive choice of $r$. Its unit property holds simultaneously at both split places. Consequently
-$
+$$
        d_\lambda(P)=d_\lambda(y)=d_{p,\ell}
          \quad\text{at every }\lambda\mid p.                          \tag{2}
-$
+$$
 This gives the equality of the individual split exponents, even when they are positive. It does not bound the number of pairs at which the common exponent is positive.
 
 ## The component character and the geometric involution
 
 Write $\chi=\chi_{137}$, $\tau=\chi\circ N_K=\eta\eta^c$. On the full adelic curve, refine the fixed old level $U$ to $U'=U\cap\ker(\chi\circ\mathrm{nrd})$. If an explicit full level at 137 or 3 is used to implement both old views, take the common refinement of those two fixed levels. All these extra degrees have fixed prime factors. Keep all determinant components. Multiplication on each geometric component Jacobian by the sign $\chi(\mathrm{nrd}\,g_f)$ defines an invertible integral map $D_\chi$; take the upper archimedean representative or equivalently use that $\chi$ is even. It is well defined because positive rational norms have trivial global character and the level is in the kernel. The Shimura component reciprocity law gives
-$
+$$
  D_\chi^\delta=(\chi\circ N_K)(\delta)D_\chi\quad(\delta\in G_K),
  \qquad D_\chi R_b=\chi(\mathrm{nrd}\,b)R_bD_\chi.                    \tag{3}
-$
+$$
 In particular it commutes with ring-class Galois over the full old field. Its interaction with a good Hecke correspondence is multiplication by $\chi(s)$ at $T_s$. Although multiplying a divisor component by its sign need not preserve a global degree correction, it does preserve the componentwise Jacobian, and on individual uncorrected CM points the component sign is the displayed one.
 
 A rational normalizer $j_0\in B^\times$ implements Gaussian conjugation and exchanges the two infinite fixed points of the torus. One model is $B=(-1,\ell)$, $j_0^2=\ell$: it is split at infinity, ramified exactly at $2,\ell$ since $\ell\equiv3\bmod4$, and contains the prescribed $K$ up to rational conjugacy. In the full double quotient, $c[z,tg]=[\bar z,tg]=[z,\bar t\,j_0^{-1}g]$, after choosing the equivalent normalizer orientation. Reindexing the complete old trace by $t\mapsto\bar t$ changes its character from $\eta$ to $\eta^c$. Retain the central label in this reindexing. In particular, at 137 discarding a central unit before transporting its character would give an incorrect transformation.
@@ -34,16 +34,16 @@ The remaining right translations and their integral old types are as follows.
 * At 2 use an anti-normalizer of the actual ramified CM torus in the fixed local division algebra. The unramified rational determinant twist of the $E_1$ dyadic representation in [R108 §3](R108-one-value-brandt-pair-for-the-original-137-resolvent.md) has the prescribed nonzero toric functional by the Tunnell–Saito dichotomy verified there. Local toric multiplicity one gives $\dim\operatorname{Hom}_{K_2^\times}(\Pi_2,\eta_2^{-1})=1$; compactness of the torus modulo the center identifies the dual functional line with the actual toric eigenspace by character averaging. This eigenspace includes the uniformizer of $K_2$, as explicitly retained in R108 §4. Conjugating the torus preserves its character: the fixed central character is trivial on $\mathbf Q_2^\times$, the old toric character has order at most two, and new unramified anticyclotomic characters of odd order are trivial here. The determinant twist itself is trivial throughout $\mathbf Q_2^\times$, since $(2/137)=1$. On a common compact refinement the right translation and its inverse are integral; spherical or toric projection is the original fixed-prime-to-large-$p$ averaging. This uses the full toric line, without requiring a particular fine-level representative of the CM point to be fixed at 2.
 
 Let $R_w$ be the product of those translations, with the good spherical factors suppressed on the projected module. Work first on this common old refinement. By (3), evaluation of $D_\chi$ on each old translate of the original mark multiplies its coefficient by $\chi(N_K t_{\rm old})=\tau(t_{\rm old})$ and the common determinant sign of its base mark. Thus the two complete old traces are interchanged. Translating by the idèle $t$ permutes the old orbit with that old character and shifts the $\ell$-label by a single power of $h$; old and degree-$p$ ray groups are disjoint for sufficiently large $p$. Under refinements use full old fibres with their actual degrees, pulled back and pushed forward by prime-to-$p$ maps. These relations first hold on the uncorrected divisors. For the componentwise correction take the original good inert $s$, outside the refinement places, acting by zero on all these Hom's. If its original exponent was $a$, replace it on the common refinement by a multiple $A$ of $2a$ also killing its permutation of the refined components. For $U_s=(s+1)^{-1}T_s$, one has $1-U_s^A=(1+U_s^a+\cdots+U_s^{A-a})(1-U_s^a)$. Applying the selected Hom to the latter corrected degree-zero divisor gives exactly its original evaluation, since the Hom kills $T_s$. Pullback or pushforward of a full old fibre commutes with the good Hecke operator, up to the stated prime-to-$p$ old degree. Now $D_\chi$ commutes with $T_s^A$ by (3) and $\chi(s)^A=1$, $w_s$ is integral spherical, and the CM reciprocity and Galois transports commute with the correction. Thus the divisor identities give an identity of the actual corrected elliptic evaluations. In particular $cP$ agrees, up to old units and one rotation, with the evaluation at $D'$ of
-$
+$$
                              r'=r^c R_wD_\chi .                         \tag{4}
-$
+$$
 
 ## The primitive lattice on both sides
 
 All right translations in (4) are defined on the canonical tower and commute with its Galois action. The component-character map has exactly the Galois twist (3). Consequently $r^c$ has new Galois action by $h^{-1}$, which the division uniformizer interchanges with $h$; its old $\eta^c$ becomes $\eta$ after $D_\chi$. For a good prime $s$, write $\alpha_s(h)$ for the Gaussian/cyclotomic Hecke coefficient on the Hom using the original positive/polarized convention. Conjugating the elliptic coordinate conjugates the Gaussian coefficients; commuting past $w_\ell$ also inverts $h$. One has
-$
+$$
         \overline{\alpha_s}(h^{-1})=\chi(s)\alpha_s(h).
-$
+$$
 Indeed on each nontrivial deck character this is $\overline{\Pi_{\theta^j}}=\Pi_{\theta^j}\otimes\chi$ of R130, and the same identity holds using the covariant (complex conjugate) coefficients. The determinant sign in (3) supplies the remaining $\chi(s)$. This verifies the good Hecke equations as well as the full original old/new type and the Hom Galois equation. Hence (4) belongs to the same rational $F$-line of physical Hom's as $r$. The transformation is semilinear for conjugation of the Gaussian coefficients and inversion of the deck variable. In particular it exchanges the two Gaussian places when $p$ splits. Its inverse is obtained from the inverse right translations, $D_\chi^{-1}=D_\chi$, and conjugation. All its denominators on descent and those of the inverse have only fixed old prime factors. Equivalently pull to the above common refinement by the norm/pullback identities, whose composite on the selected types is an old unit at $p$. Thus it identifies the two saturated local Hom lattices, and (4) is primitive at every $\lambda\mid p$. Writing $r'=u r$ gives $v_\lambda(u)=0$ at all these places. The variable $h$ on the evaluation of $r$ becomes $\gamma=\sigma^{(p+1)/2}$ as in the coefficient-trace supplement. This substitution preserves all primes above $p$. The old units and the rotation in (4) consequently give (1); its norm identity follows from $c^2P=P$ and $P\ne0$. Combined with the earlier norm index and the corresponding real phase of $y$, it gives (2).
 
 In particular at either individual Hecke coefficient place, in both splitting types, the reduction of the active saturated $Q_r(D')$ is nonzero exactly when $d_{p,\ell}=0$. For a split prime use the trace congruence of the coefficient-different supplement on the chosen Gaussian summand of $E(H)_{\rm free}\otimes\mathbf Z_p$; there $\Phi'_p(\gamma)P\in pA$ if and only if $P\in(\gamma-1)\ker N$. The same proof at the unique inert place is given in the common-packet supplement. Both use the usual $\Sha(E)[p]$-criterion from R59. They do not yet establish a nonzero value of this original digit on infinitely many study primes.

@@ -1,39 +1,39 @@
 # The rank-zero degree-three Jacobi reference and the two old Hamilton tests at 2 and 3
 
 Use $E_1:y^2=x^3-x$, its Néron differential, square lattice $\Omega\mathbf Z[i]$, and the degree-one theta section $U$ of R42, with $U(0)=1$. Keep the original $P_{219}$ of R43. Define the rank-zero reference by the fixed normalized degree-three section
-$
+$$
               P_3(z)=U((1+i)z)U(z)=\frac{\sigma(2z)}{2\sigma(z)}.
-$
+$$
 We establish the two-term annular recursion for this section and identify the dyadic torus line and the complete ternary neighbor projection on the tensor $P_{219}\boxtimes P_3$ in the specified R18 packet. The period of a single ternary neighbor is not used.
 
 ## The four norm-three summands
 
 Let $F(z_1,z_2)=U(z_1)U(z_2)$. Use the four norm-three Hamilton generators $\gamma_{\epsilon,t}=1+\epsilon i+tj$, $\epsilon,t=\pm1$, with matrix $\bigl(\begin{smallmatrix}1+\epsilon i&t\\-t&1-\epsilon i\end{smallmatrix}\bigr)$. They have the prescribed parity of $r=1+i+j$. They represent the four different image lines modulo 3: write $j$ as $x\mapsto c\bar x$ on $\mathbf F_9$, $Nc=-1$. The image line of $x\mapsto Ax+B\bar x$ has $y/\bar y=A/\bar B$, here $A=1+\epsilon i,B=tc$. These are four distinct ratios. For that line the sign of the nonsplit torus character $v_3$ is $Ny=(y/\bar y)^2=(A/\bar B)^2$, equal to $\epsilon$ times the value at the $++$ line. For the old dyadic sign compute
-$
+$$
  r\gamma_{\epsilon,t}^{-1}
   =\big(1+\epsilon+t+(1-\epsilon)i+(1-t)j+(\epsilon-t)k\big)/3.
-$
+$$
 Its last two coordinates give the R42/R40 sign $(-1)^{(z+w)/2}=\epsilon$; a central minus sign has no effect. Thus the complete old product of signs is constant. Normalize its common scalar at the center. The resulting exact identity is
-$
+$$
                 \tfrac14\sum_{\epsilon,t}F(g_{\gamma_{\epsilon,t}}^tZ)
                        =P_3(z_1)P_3(z_2).                         \tag{1}
-$
+$$
 Indeed each side of the sum is a section of the same index-three line in each coordinate. A shift by $\Omega$ or $i\Omega$ in either slot gives the usual degree-three Gaussian multiplier times a minus sign: the integer translation sign of $U$ on $a+ib$ is $(-1)^{ab}$, one shift has both coordinates odd and the other is an axis unit. The mixed exponential vanishes by orthogonality of the two columns and their norm is 3. Replacing just one argument by its negative interchanges the terms with $t,-t$, because $U$ is even. Every even section with these two negative multipliers vanishes at all three nonzero two-torsion points, by evaluating the half-period formula, including the extra sign in the mixed shift. The line has degree three, so its even subspace has dimension one. The normalized even section with the same multipliers and divisor is $\sigma(2z)/(2\sigma(z))$. Evaluating once at zero in both slots gives (1); putting only the second argument to zero gives $P_3=U((1+i)z)U(z)$ since $U(iz)=U(z)$. Equivalently $P_3^2=U^6(1-\wp^{-2})$ by the duplication formula. Its fourth derivative is $-6$.
 
 In R43–R67's rational real/imaginary polarization the unary reference has the odd half-shift, half-modulation at 2, the odd line on $3^{-1}\mathbf Z_3/\mathbf Z_3$ at 3 and the spherical vector elsewhere, with additive character $\psi(3\,\cdot)$. One can check this directly before any compact transfer. The rational comb has $x=n/6$ with $n$ prime to 6. The dyadic modulation contributes a constant times $\chi_{-4}(n)$, since changing an odd $n$ by 2 negates its value. The ternary Legendre on $3x=n/2$ gives a constant times $\chi_{-3}(n)$. Its normalized entire theta function is consequently
-$
+$$
  e^{3\pi w^2/2}
  \frac{\sum_{n\in\mathbf Z}\chi_{12}(n)e^{-\pi n^2/12+\pi i n w}}
       {\sum_{n\in\mathbf Z}\chi_{12}(n)e^{-\pi n^2/12}},
                    \qquad w=z/\Omega .
-$
+$$
 The $n=\pm1$ terms dominate the absolute sum from $|n|\ge5$. Since $\chi_{12}(n+6)=-\chi_{12}(n)$, this has precisely the same two negative multipliers and is even. This identifies the actual section with the fixed normalization above.
 
 For a sufficiently large split ordinary $p=\pi\bar\pi$, $v_p(\pi)=1$, its measure is integral: use the same Igusa frame on $E_1$ as in R43 and take the additive convolution of $[1+i]_*\mu_U$ and $\mu_U$. In (1) the four old generators have exactly the same unmarked-to-marked dyadic sign transport as R40 (J2): writing $c_3=(r^{-1})_2$ one has $\gamma_y^{-1}=c_3u_y$ with the preceding computed sign $W(y)$; conjugation by $r$ preserves the R42 subgroup and its sign. For the unique horizontal letter $\alpha=\pm\mathrm{diag}(\bar\pi,\pi)$ in R45 write $y'=\alpha^{-1}y$, so $\beta_y=\gamma_y^{-1}\alpha\gamma_{y'}$ is the primary norm-$p$ letter for the corresponding image line. Its sign obeys $W(y)\sigma_{\beta_y}=W(y')$. The remaining factor transported along the four original lines is $v_3(\alpha y')/v_3(y')=(p/3)=:\epsilon_3$. Applying R45 (5) on the entire clopen $\mathbf Z_p^\times\times p\mathbf Z_p$ and cancelling the common first unary factor therefore gives
-$
+$$
         \mu_3|_{p\mathbf Z_p}=(\epsilon_3/\bar\pi)[\pi/\bar\pi]_*\mu_3.
                                                                   \tag{2}
-$
+$$
 The common factor is nonzero since $P_3^{(4)}(0)=-6$ has unit fourth moment up to the common Igusa period and the removed nonunit fourth moment is divisible by $p^4$. Consequently the centered balls have mass $(\epsilon_3/\bar\pi)^j$. In the R87 opposite-side rigidification for degree $12$ on the doubled lattice, the common level scalar $c_{3,p,j}$ is exactly $\epsilon_3^j$: apply the Weyl projection calculation to this same symmetric section and evaluate at its nonzero central value $P_3(0)=1$. The scalar in the projection is independent of the label, and the central value on the other side is $\bar\pi^j\mu_3(p^j\mathbf Z_p)$. Its theta divisor consists of fixed prime-to-$p$ torsion, and the rigidification at the central section is defined. In particular the first-layer sum over nonzero opposite labels is $\epsilon_3\bar\pi-1$.
 
 ## The complete old factors

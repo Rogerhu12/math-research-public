@@ -5,24 +5,24 @@ Use the elliptic curve, points and cyclic isogenies of [R194](R194-the-original-
 ## The two marked values before and after transfer
 
 Put $h=h_{P,T}$ as in R194, and define
-$
+$$
  U_I(P,T)=\prod_{s\in I^\times}h(s)^{\chi(s)},\qquad
  h^{\chi}(z)=\prod_{s\in I^\times}\big(h(z+s)/h(s)\big)^{\chi(s)}.
-$
+$$
 Then
-$
+$$
  U_I(P,T)=\frac{L_I(P-T)}{L_I(P+T)},\qquad
  h^{\chi}(z)=
  \frac{L_I(z+P-T)L_I(z+T)}{L_I(z+P+T)L_I(z-T)}
  \frac{L_I(P+T)}{L_I(P-T)}.                                      \tag{1}
-$
+$$
 For the first identity use the R194 sigma quotient $h(s)=H_T(s+P)H_T(0)/(H_T(s)H_T(P))$, $H_T(z)=\sigma(z-T)/\sigma(z+T)$. As a function of $P$ in the product, the common $H_T(P)$ disappears and the divisor is $\sum_s\chi(s)([T-s]-[-T-s])$. This is the divisor on the right by $\chi(-s)=\chi(s)$. Both sides take value one at $P=O$. For the second identity compare divisors in $z$, using $\operatorname{div}h=[-T]+[T-P]-[-T-P]-[T]$, then evaluate at $O$. The identities are rational in the two points and specialize at the stated independent marks.
 
 For each isogeny $v:E\to E'$ of degree $d$ prime to 137, transport the original label by $\chi'(vs)=\chi(s)$. The normalized norm $\operatorname{Nm}_v L_I/(\operatorname{Nm}_v L_I)(O)$ equals $L_{vI}$, since it has the requisite divisor and its unnormalized norm has neither a zero nor a pole at $O$. Pairing the conjugate translates in (1) gives exactly
-$
+$$
  \prod_{u\in\ker v}h^{\chi}(u)
        =U_{vI}(vP,vT)/U_I(P,T)^d.                                \tag{2}
-$
+$$
 Indeed the four moving factors become the two marked evaluations of $L_{vI}$ and the ratio $L_{vI}(vT)/L_{vI}(-vT)=1$. The fixed factor is $U_I(P,T)^{-d}$. Apply (2) on every R193 graph to get the identical degree $d=Q^2$ and retain all old isogenies where the 137 kernel remains injective. The centered angular product removes this common denominator.
 
 In the generalized Jacobian the difference of the naive lifts $[P+s]-[s]$ and $[P]-[O]$ is represented by $-\operatorname{div}g_{P,s}$, with torus value $g_{P,s}(-T)/g_{P,s}(T)=h(s)$. The last equality follows from the same sigma quotient. To represent the same original $v_0=\iota(c)+[P]-[O]$ on this sheet, its torus coordinate must therefore be $c/h(s)$. The Gauss sum of these corrected lifts vanishes because all the lifts then equal $v_0$. If instead one uses the same $c$ on all sheets, the Gauss sum of the resulting lifts is the torus point $U_I(P,T)$, whose pushforward is $U_I(P,T)^d$. The varying factor in (2) records the target divisor frames. In particular the 137 sign in (1) is the original quadratic sign, with no remaining square-root normalization. This computation keeps the relative marked scalar and the actual pushforward of the fixed lift distinct.
@@ -38,10 +38,10 @@ Consequently, for any allowed odd $n\mid(Q-1)/4$, the corresponding complete cen
 ## The complete remote Hecke norm
 
 For a rational prime $r\ne137$ in characteristic zero let $v_C:E\to E/C$ range through all cyclic order-$r$ quotients. There is a distribution identity of rational functions on the marked curve:
-$
+$$
  \prod_C U_{v_C I}(v_CP,v_CT)
        = U_I(P,T)^r\,U_I([r]P,[r]T)^{\chi(r)} .                    \tag{3}
-$
+$$
 Expand each evaluation as the quotient of the products of $L_I(P-T+u)$ and $L_I(P+T+u)$ over $u\in C$. Every nonzero $r$-torsion point occurs once and $O$ occurs $r+1$ times. The full $E[r]$ norm gives $L_I^{\chi(r)}$ after normalization, because the pushforward of the divisor under $[r]$ multiplies it by $\chi(r)$. Every norm constant cancels between numerator and denominator. This proof allows any compatible auxiliary tame marks. It gives (3) before specialization to nontorsion points.
 
 In the formal neighbourhood of $(O,O)$, expand $\log U_I(P,T)$ in the two additive formal-logarithm coordinates determined by an invariant differential. The constant and linear terms vanish, and all occurring total degrees $k$ are even. Transport differentials so that $v_C^*\omega_C=\omega$. The endomorphism $[r]$ acts by $r$ on each additive variable, hence (3) gives eigenvalue $r+\chi(r)r^k$ on the total degree $k$ piece for the raw sum over all $r+1$ isogenies. In the classical normalized sum, dividing by $r$ gives $1+\chi(r)r^{k-1}$. This is also the distribution for the signed old Eisenstein–Kronecker coefficients of $d\log L_I$. Each displayed eigenvalue is nonzero at an inert prime $r$ for $k\ge2$, whereas the actual $\Pi$ has $a_r=0$. Thus a finite homogeneous piece cannot give a nonzero image in that eigenspace by an operator commuting with this remote Hecke action. The same statement holds after any fixed old correspondences commuting with $T_r$. At a fixed odd study prime $p\ne137$, one may select a remote prime $r\equiv1\bmod p$, $r\equiv3\bmod4$, $r\equiv1\bmod137$ away from the finite bad set. Then every displayed normalized eigenvalue is $2\bmod p$. Any homogeneous piece defined in an integral Hecke lattice has zero image under localization at the original residual eigensystem there as well.

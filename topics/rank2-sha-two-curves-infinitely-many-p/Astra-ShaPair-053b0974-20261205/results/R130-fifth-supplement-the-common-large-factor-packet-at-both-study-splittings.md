@@ -3,11 +3,11 @@
 Use the two Gross–Zagier tests of the same homomorphism and the complete old-weighted single inert Hamilton star of the preceding R130 supplements. Write $K=\mathbf Q(i)$, $E=E_{137}$, $H/K$ for the degree-$p$ ring-class quotient at the inert division prime $\ell$, $F=K(\zeta_p)$ and $S=\mathbf Z[i,\zeta_p]$. The two points in the comparison are $P=r(D')$, evaluated on the original single lift with its complete old $\eta$-trace, and $y=y_{137}$, the actual R59 quartic fibre. The homomorphism $r$ generates the physical elliptic Hom lattice locally at every coefficient prime over $p$. We use the free, norm-zero group $M=\ker(N:E(H)_{\rm free}\to E(H)_{\rm free})$. On the R57 packet $M\otimes\mathbf Q$ is a line over $F$; the ring-class generator acts as $\zeta_p$. Write $d_\lambda(v)$ for the index exponent of $Sv$ in $M_\lambda$. Changing the generator by an automorphism of the cyclotomic field preserves its uniformizer ideal.
 
 There is a fixed positive $c$, a fixed old modulus $m$ divisible by 1244, and a fixed $c'>0$ such that for every sufficiently large $X$ at least $cX/\log X$ primes $\ell\in[c'X,X]$, $\ell\equiv-1\bmod m$, have a unique $p>X^{667/1000}$ dividing $\ell+1$. On these pairs the signed coefficients of both original $W_\ell$-quotients and the calibrated $E_{311}$ coefficient $k_j$ are units at every Hecke coefficient place for $1\le j<p$. On exactly the same pairs one has
-$
+$$
  \sum_{\lambda\mid p} f_\lambda d_\lambda(P)
     =\sum_{\lambda\mid p} f_\lambda d_\lambda(y)=2d_{p,\ell}<p-1,
  \qquad f_\lambda=[S/\lambda:\mathbf F_p].                             \tag{1}
-$
+$$
 Here $d_{p,\ell}$ is the R59 reflection-normalized index, with $d_{p,\ell}=0$ exactly when the original usual $\Sha(E/\mathbf Q)[p]$ is zero. R59 proves $d_\lambda(y)=d_{p,\ell}$ at every Gaussian place. In particular an inert study prime gives the individual identity $d_\lambda(P)=d_{p,\ell}$ at its unique prime of $F$. When $p$ splits, (1) gives the sum of the two indices of $P$. The packet makes no assumption on the splitting of its large prime factor. It gives unbounded study primes in the union of the two splitting types.
 
 ## The integral comparison at an inert study prime
@@ -25,17 +25,17 @@ The calibrated trace uses the same split Weyl translation at 137, the genuine 31
 For clarity, the definite Fourier sum $A(x)$ of the calibrated single star has $A(1)=0$ and $v_pN_{F/\mathbf Q} A(x)=2$. Indeed the two fixed negative-sign curves $E_{311}$ and $E_{42607}$ have rank one with finite usual $\Sha$; their chosen rational generators have nonzero finite localization at $\ell$. On each actual augmentation variety, R53 gives zero coefficient-primary Selmer by its strict-kernel computation, also for inert study $p$. The rank-zero CM comparison gives $v_p(L(A_i,1)/\Omega_{A_i})=1$, the single factor $p$ from the component at $\ell$. The integral squared-period identity uses $[i]$ interchanging the two Betti eigenspaces and the Néron bases in an extension unramified over the study prime; it is valid at either splitting type. Multiplying the Waldspurger formula over all $j\ne0$, as in the preceding single-star supplement, supplies the asserted norm. At an inert $p$, one has $v_pN(\alpha)=2v_\lambda(\alpha)$ and hence $v_\lambda(A(x))=1$. The resulting star first moment is nonzero in $k$ for both sign evaluations. In the full residual calibration class $a_+z^\beta_+-a_-z^\beta_-$ the nonzero terms are on distinct rational Frobenius lines, so the class is nonzero before selecting an elliptic axis. The complementary moving elliptic coordinate vanishes integrally by rank zero and the $H^0$ check above. The remaining coordinate is $k_jR_{311}$ up to a unit on the saturated Hom. Hence $k_j$ is a unit. Both $a_\nu$ are nonzero as well: either single rational Frobenius line projects nontrivially on both elliptic coordinates, because rational Frobenius interchanges their inducing axes. This proves the claimed unit assertions at the unique place. At a split prime the preceding single-star result proves them at each of the two places separately.
 
 The same-Hom Gross–Zagier quotient and its comparison to R59 use the same polarized Hom and the same Hermitian CM slot in both toric tests. The archimedean formulas and fixed old factors are independent of the study localization. In the product over $j$, the moving negative squared real period and its true Tamagawa at $\ell$ give the identical subtraction of 2. The exact rational norm is therefore
-$
+$$
  v_p N_{F/\mathbf Q}(P/y)=v_p N_{F/\mathbf Q}(B_1)-2
    =\sum_{\lambda\mid p} f_\lambda v_\lambda(k_1)=0,                 \tag{2}
-$
+$$
 where $B_1=(\zeta_p-1)k_1$ and $N_{F/\mathbf Q}(1-\zeta_p)=p^2$. This proves (1).
 
 At the inert place the primitive elliptic quotient itself admits a single test. Let $Q_r=\Phi_p(Z)/(Z-h)|_{Z=\zeta_p}\,r$ denote the R130 coefficient-different Hom and let $A_0=E(H)_{\rm free}\otimes\mathbf Z_p$. The trace of its evaluation on $D'$ is $t=\Phi_p'(\gamma)P$, where $\gamma=\sigma^{(p+1)/2}$, and $(\gamma-1)t=p\gamma^{-1}P$. All external coefficients of $Q_r(D')$ are actual points in $A_0$, since evaluation of $rh^a$ is $\gamma^aP$. Trace of each $\zeta_p^j$ over $K$ is $-1\bmod p$, including $j=0$, so $Q_r(D')\bmod\lambda=0$ exactly when $t\in pA_0$. If $t=pv$, torsion freeness and $Nt=0$ give $Nv=0$ and $P=(\gamma-1)\gamma v$. Conversely $P=(\gamma-1)w$ with $Nw=0$ gives $t=p\gamma^{-1}w$ by the cyclotomic derivative identity. The operators $\gamma-1$ and $\sigma-1$ generate the same ideal on the norm-zero $S_\lambda$-lattice. Consequently
-$
+$$
  Q_r(D')\bmod\lambda\ne0\quad\Longleftrightarrow\quad
  d_\lambda(P)=0\quad\Longleftrightarrow\quad\Sha(E_{137}/\mathbf Q)[p]=0.   \tag{3}
-$
+$$
 The final equivalence uses the actual fixed-quartic index formula in R59. The finite-index change to the fixed old marked field is harmless at $p$, since its degree over $H$ is prime to $p$. Formula (3) requires no identification of a second-prime angular distribution at a supersingular study prime.
 
 ## The common large-factor family

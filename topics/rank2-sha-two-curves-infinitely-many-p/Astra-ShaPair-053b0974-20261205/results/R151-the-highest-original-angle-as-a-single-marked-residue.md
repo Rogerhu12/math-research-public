@@ -47,10 +47,10 @@ For the true residue take the integral parameter $\tau=-x_E/y_E=z+O(z^5)$. The e
 
 
 Here is a coefficient-level way to justify the change from the flat parameter without assuming integrality of its unknown top coefficient. For $1\le k\le Q-2$,
-$
+$$
  [\tau^{Q-1}]z(\tau)^kz'(\tau)
     =\frac{Q}{k+1}[\tau^Q]z(\tau)^{k+1}\equiv0\pmod Q.
-$
+$$
 The expression on the right uses only coefficients of $z$ through degree $Q-1$, all integral. For $k=Q-1$ the coefficient is one. The only dangerous case is $k=0$, and it has coefficient $\Phi(O)=0$. Thus no unproved integrality at degree $Q$ is used.
 
 ## Which part of the full mixed norm is marked

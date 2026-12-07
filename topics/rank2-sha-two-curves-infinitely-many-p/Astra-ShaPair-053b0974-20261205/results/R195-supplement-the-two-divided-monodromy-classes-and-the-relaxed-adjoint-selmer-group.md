@@ -3,22 +3,22 @@
 This supplements [R195](R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md), published at `9d0c5768250bf555a65944f5e82172fbaa7865de`. All original coefficient lattices, old operators, CM axes and usual elliptic Kummer conditions remain those fixed there. The adjoint Selmer group below is an auxiliary object; the final statement identifies precisely its action on the original usual elliptic Selmer classes.
 
 Let $f$ be the fixed weight-two newform of R195 with automorphic representation $\Pi$, and use its integral outgoing representation $T$. Let $\mathcal O$ be the original unramified coefficient ring at a sufficiently large split ordinary study prime $p$, with field $L$. Put
-$
+$$
  M=\operatorname{ad}^0_{\mathcal O}T,\quad M_b=M/p^bM,\quad
  D=M\otimes_{\mathcal O}L/\mathcal O .
-$
+$$
 Fix once and for all a finite set $\Sigma$ of rational primes containing the primes of the level and the fixed bad primes of the geometric realization. Write $\mathrm{Sel}_{\Sigma}(D)$ for the Diamond–Flach–Guo adjoint Selmer group, unramified outside $\Sigma\cup\{p\}$, with the short crystalline extension condition at $p$ and no condition at $\Sigma$. At finite depth we impose the corresponding short extension condition at $p$ and the unramified condition away from the indicated exceptional places. Let $\ell\notin\Sigma\cup\{p\}$ be an original R195 inert division prime with $k=v_p(\ell+1)\ge1$, $R=\mathcal O/p^k$. Choose the tame generator $\tau$ and the two original period and sign conventions of R195.
 
 After finitely many exclusions on $p$, independent of $\ell,k$, restriction to tame inertia gives an isomorphism
-$
+$$
  \mathrm{Sel}_{\Sigma\cup\{\ell\}}(D)
    \xrightarrow{\ \sim\ } H^1(I_\ell,D)^{\mathrm{Fr}_\ell}
    \simeq R^2 .                                                     \tag{1}
-$
+$$
 The two basis elements can be taken to be the actual R195 graph classes. Over $K=\mathbf Q(i)$, let $J=\operatorname{diag}(1,-1)$ in the ordered inducing CM axes. Choose the inert anticyclotomic $\ell$-ray character $\vartheta$ of depth $k$ with $\vartheta(\tau)=1$, and individually divide the two R195 classes by their anti-invariant diagonal coefficients, namely the units $\operatorname{tr}(J c_{\ell,\nu}(\tau))/2$ along the matrix $J$. Denote the results by $C_\nu$. Then
-$
+$$
        (C_++C_-)/2=\vartheta J \quad\text{in } H^1(\mathbf Q,M_k).    \tag{2}
-$
+$$
 Here $\vartheta J$ denotes the unique descent of the anti-invariant character times $J$. The complementary generator $(C_+-C_-)/2$ lies in the summand of matrices off the two CM diagonal lines.
 
 ### The fixed Selmer group and the finite coefficient lattices
@@ -27,9 +27,9 @@ For the fixed newform and the fixed $\Sigma$, Diamond, Flach and Guo give
 $\operatorname{length}_{\mathcal O}\mathrm{Sel}_{\Sigma}(D)=v_p(\eta_f^\Sigma)$, where $\eta_f^\Sigma$ is a fixed nonzero fractional ideal in the coefficient field, localized at the chosen place. We discard its finite support, the primes in $\Sigma$, those dividing $2N_f$, and the fixed exceptions in R195. The absolute irreducibility required by their theorem also holds for all remaining sufficiently large split $p$. Indeed the residual CM lines are distinct on $G_K$, as already checked in R118, and conjugation interchanges them. More specifically, in the compositum of $K$ with the quadratic subfield of $\mathbf Q(\mu_p)$, the ratio of their ordinary inertial characters at $p$ still has order at least $(p-1)/2>1$. An element of the Galois group over that quadratic subfield still exchanges the lines because the latter field differs from $K$. These checks give the required absolute irreducibility after restriction. Extension of scalars by the fixed unramified coefficient extension preserves the vanishing. If the realization uses the dual modular lattice, the adjoint is identified by negative transpose, and dualizing the extensions gives the same short local test. Homothetic changes of the irreducible residual lattice leave its endomorphism lattice unchanged. We obtain $\mathrm{Sel}_{\Sigma}(D)=0$. [Diamond–Flach–Guo, published Theorem 0.2 = Theorem 3.7 and §1.7.3](https://www.numdam.org/item/10.1016/j.ansens.2004.09.001.pdf)
 
 There is an injection
-$
+$$
        H^1(\mathbf Q,M_b)\longrightarrow H^1(\mathbf Q,D)
-$
+$$
 from $M_b=D[p^b]$, with the identification $x\mapsto p^{-b}x$. Indeed $H^0(\mathbf Q,D)[p]=0$ by residual Schur and $p\ne2$, hence $H^0(\mathbf Q,D)=0$. At $p$ the local test in the cited theorem accepts finite extensions occurring as subquotients of sums of lattices in short crystalline representations. The R195 Baer construction uses pullbacks, pushouts and differences of the torsion of the good-reduction Jacobian and of the fixed CM lattice. They are obtained by exactly these subobject, quotient and direct-sum operations. In the cohomological convention their lattices have filtration weights in $[0,1]$. The normalized classes at finite depth therefore map to the stated Selmer group. The finite short condition is stable under maps to greater coefficient depth and the divisible condition is its direct limit. [Published §1.1.2, p. 670](https://www.numdam.org/item/10.1016/j.ansens.2004.09.001.pdf) [Authors’ extended proof, §7.1 and Theorem 7.15](https://arxiv.org/html/2512.02348v1)
 
 The trace of each unnormalized R195 class vanishes as a global character. At $\ell$ its inertia matrix maps the $\nu$-line to the $-\nu$-line and kills the other input. At $p$ both diagonal self-extension characters are unramified by the split ordinary finite flat argument in R195. At all other finite places the class itself is unramified by R195, including the fixed bad places for the specified cofinite range. This makes the trace an everywhere-finitely-unramified additive character over $\mathbf Q$, hence zero. We may thus take the classes in $H^1(\mathbf Q,M_k)$.
@@ -45,10 +45,10 @@ The anti-invariant ray character times $J$ extends from $G_K$ to $G_{\mathbf Q}$
 ### What the global cups detect on the elliptic Selmer group
 
 Take any single-axis usual Selmer class $x$ for $E_{137}[p^k]$ over $K$, included in $W=(T|_{G_K}\otimes\eta)/p^k$ exactly as in R195. Let $\lambda_\ell(x)=x(\mathrm{Fr}_{K_\ell})$ in the fixed elliptic coordinate. Then, in unrestricted global cohomology,
-$
+$$
        C_\nu\cup x=0\text{ in }H^2(K,W)
           \quad\Longleftrightarrow\quad \lambda_\ell(x)=0.           \tag{3}
-$
+$$
 The order of the cup as a $p$-primary element equals the order of this coordinate. Outside $\ell,p$ and the fixed bad places the local classes are both unramified, so their cup is zero. At the fixed bad places $H^2(K_v,W)=0$ for all large $p$ by local duality: the dual axes are constituents of the two fixed CM elliptic curves and the prime-to-residue-characteristic torsion of their local points has bounded order. At the split $p$-places neither curve has rational $p$-torsion for large $p$. Their full rational two-torsion makes the order of the reduction divisible by four, and Hasse's bound excludes a positive multiple of $p$ other than $p$ for $p\ge7$. Their formal groups over $\mathbf Q_p$ have no $p$-torsion either. The dual source axes again give $H^2(K_v,W)=0$. At $\ell$, $W$ and $\mu_{p^k}$ are trivial over $K_\ell$. The local tame–unramified cup is, up to a unit, $J(1+\nu S)$ on the single-axis value $x(\mathrm{Fr}_{K_\ell})$. The projection of this inducing CM line to each $S$-eigenline is primitive. Consequently this local cup has the stated order for either $\nu$.
 
 For the global implication use Poitou–Tate duality for finite modules. Its everywhere locally trivial kernel in $H^2(K,W)$ is dual to the corresponding kernel in $H^1(K,W^\vee(1))$. Check the latter on each of the two separate CM characters $U$. A locally trivial cocycle restricts to zero on the absolute Galois group of the field $K(U)$ cutting out that character: in the finite extension cut out by the cocycle and $U$, Chebotarev realizes every element of the kernel of the coefficient action, on which a locally trivial cocycle takes value zero. Thus the class inflates from the abelian group $\operatorname{Gal}(K(U)/K)$. Some element of this group acts by a scalar different from one modulo $p$, by the split connected inertia at one of the two $p$-places. The central element argument on cocycles then kills $H^1$ of the group with these coefficients. This proves the required injectivity of global localization and (3). In particular the actual R128 conductor-one mother, whose finite localization at its own division prime is zero, has zero cup with both adjoint classes at that depth whenever the stated local vanishing holds. The graph classes furnish all the new adjoint ramification at $\ell$; evaluating their cups on the original usual elliptic Selmer group recovers its existing finite localization functional.

@@ -3,10 +3,10 @@
 Use the primitive CM form of level 548 common to the two original markings in R175 and R181. Let $\mathcal P$ be any fixed Chebotarev set of rational primes of density $\delta>0$ on which $p$ splits in $\mathbf Q(i)$ and $(p\mid137)=1$. Fix $0<\epsilon<\delta$. The statement below permits any fixed further Chebotarev restrictions inside these two conditions. Write $\ell_p(z)=\log_p(z)/\log_p(1+p)$ at a chosen split embedding, with logarithm zero on roots of unity and $v_p(p)=1$.
 
 Choose once and for all a good rational prime $r=\lambda\bar\lambda$ split in $\mathbf Q(i)$ with $(r\mid137)=-1$; fix its orientation and put $\beta_r=\bar\lambda/\lambda$. For each of the three quadratic fields
-$
+$$
  F=\mathbf Q(i),\qquad \mathbf Q(\sqrt{137}),\qquad
  \mathbf Q(\sqrt{-137}),
-$
+$$
 choose one fixed good prime $s_F$ split in $F$ and a place $\mathfrak s_F$ above it. One can impose the nonidentity projective coset isolated by that quadratic axis in R185: its restriction to $F$ is trivial and the coset has positive Chebotarev density. The Gaussian choice may be $s_F=r$. No smallness condition on these fixed primes is needed.
 
 There exist an integer $C\ge0$ independent of $p$ and of the precision $a$, and a subset $\mathcal P_0\subset\mathcal P$ of lower density among the rational primes at least $\delta-\epsilon$, with the following properties.
@@ -14,11 +14,11 @@ There exist an integer $C\ge0$ independent of $p$ and of the precision $a$, and 
 1. For both embeddings, $0\le v_p(\ell_p(\beta_r))\le C$. At the physical normalization of the R165 ordinary difference tangent $D_{137}$ the good coefficient $a_r(D_{137})$ is $\pm2\ell_p(\beta_r)$; it has this same valuation.
 2. Let $A_{F,p}^-$ be the minus quotient under quadratic conjugation of the maximal abelian pro-$p$ Galois group of $F$ unramified outside $p$ and the fixed old places. For every $F$, the quotient $A_{F,p}^-/\overline{\mathbf Z_p\operatorname{Fr}_{\mathfrak s_F}^-}$ has $\mathbf Z_p$-length at most $C$. For the real field the entire module has length at most $C$; for either imaginary field it is free of rank one. In particular a character into $\mathbf Z/p^j$ killed by its specified Frobenius has image of order at most $p^C$, for every $j$. The assertion is integral and allows a probe to be zero modulo $p$.
 3. Fix either of the two complete R181 affine tests $h_i$, $i=137,219$. For every precision $a\ge1$ and permitted supersingular divisor $S$ at this $p$, take the cutoff $L$ sufficiently large for R181 and $L\ge r$. Write $t_i(w)$ for the smallest $p$-denominator exponent of a rational exact calibration with target $w$, the prescribed complete polar data of $h_i$, and vanishing on $S$. In the common primitive chart, let $w_r$ be the unit vector at $r$ in the unshifted block, all remote blocks being zero. Then
-$
+$$
  \max(t_i(0),t_i(w_r))=
  \max\!\left(0,b_p(S)-\min\!\left(v_p(M'_i(0)),v_p(\ell_p(\beta_r))\right)\right)
  \ \ge\ \max(0,a-C).
-$
+$$
 If $M'_i(0)=0$, the exact single-column cost is $t_i(w_r)=\max(0,b_p(S)-v_p(\ell_p(\beta_r)))$. In particular the prediction of two vanishing original derivatives forces this cost for each of the two distinct tests. The same set $\mathcal P_0$ works in all three statements, for every precision.
 
 ## Density and the ray computation
@@ -32,10 +32,10 @@ Remove also the finitely many primes dividing $2h_F$, the finite roots of unity,
 ## The marked denominators
 
 R181 and its second supplement identify the exact minimum exponent for either fixed affine test as
-$
+$$
  t_i(w)=\max(0,b_p(S)-v_p(M'_i(0)+i_p\,136\, (w_0-\alpha_p w_p)\cdot\Lambda)),
  \qquad b_p(S)\ge a,\quad \Lambda_r=\ell_p(\beta_r).
-$
+$$
 The tests include the two distinct CM charges and their allowed fixed simple logarithmic cusp terms. The scalar $136=\varphi(548)/2$ and the chosen embedding $i_p$ are common units, and the second marked test includes R175's minus sign and its reference normalization. There is no hypothesis on $(p\mid73)$. At $w=0,w_r$ the two arguments of $v_p$ differ by $i_p136\ell_p(\beta_r)$. For any $x,y$ in the local field, $\min(v(x),v(x+y))=\min(v(x),v(y))$, with $v(0)=\infty$. This proves part 3, including possible cancellation at exactly one target. In particular, for $a>C$, an independently constructed calibration with $t_i(w_r)<a-C$ on this subset forces $M'_i(0)\ne0$. Presently R178 supplies rational calibrations without this saving and R181 permits integral calibration at the zero target under the vanishing hypothesis. The bounded-depth input controls a fixed physical Euler coordinate; it leaves the values at both original CM marks open.
 
 The bound on a ray quotient concerns additive $\mathbf Z_p$-length. For example, if $\Gamma=\langle g\rangle\simeq\mathbf Z_p$ and a fixed Frobenius is $g^{p^d u}$, $u\in\mathbf Z_p^\times$, the index of its closed subgroup has length $d$. In the residual completed group ring $\mathbf F_p[[T]]$, however, $(1+T)^{p^d u}-1$ has order $p^d$ and leading coefficient $\bar u$. Already for $d=1$ its quotient has length $p$. Thus the bounded-depth theorem alone cannot replace the residue-unit probes used in R185 or bound these residual group-algebra lengths independently of $p$.

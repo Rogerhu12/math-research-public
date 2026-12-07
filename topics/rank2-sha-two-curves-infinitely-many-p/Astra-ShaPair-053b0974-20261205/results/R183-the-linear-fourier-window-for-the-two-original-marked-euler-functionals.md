@@ -1,10 +1,10 @@
 # The linear Fourier window for the two original marked Euler functionals
 
 Set $N=548$, $\ell=137$, $G=\theta_{\eta_\delta}$ on $X_1(N)$, with $\delta=11-4i$, and $\epsilon=\chi_{-4}\chi_{137}$. Both of the original marked functionals use this primitive form. The $137$-functional and the $219$-functional have separate fixed affine data, and their homogeneous Euler problem is the same by the common-primitive descent. In the first assertion $F$ is a meromorphic section of $\omega$ of diamond type $\epsilon$, over an algebraic closure of the residue field at $p$. It is holomorphic at the cusps. Its interior poles are bounded by $S_X=\operatorname{div}_0 C(j)$ for the common polynomial $C$. At the primitive infinity cusp its coefficients of index $0\le n\le L$ are those of some sum
-$
+$$
  {\cal L}(c_0)+\sum_{t\in{\cal P}}V_t{\cal L}(c_t),\qquad
  {\cal L}(c)=\sum_r c_r{\cal E}^0_r,\qquad V_t q^n=q^{tn}.
-$
+$$
 Here ${\cal P}$ consists of the study primes in $[X,2X]$, split in $\mathbf Q(i)$ and with $\chi_{137}(t)=1$. The prime indices $r$ are the split mismatch primes and the old prime $137$. The integral primitive columns ${\cal E}^0_r$ are the coefficientwise infinitesimal variations of $G$ in the Gaussian prime-ratio directions before applying $(1-\alpha_tV_t)$, with the old entry of multiplicity one and the good split entries of multiplicity two as in the common primitive Euler formula. Only finitely many columns contribute through $L$. No relation between the coefficients $c_t$ for different $t$ is assumed. This is the section side of relative Serre duality; the two fixed differentials on the other side retain their original CM polar data and fixed simple logarithmic cusp parts.
 
 For $p>M=3(N_{p,a}+a-1)$ and outside the fixed exclusions below, the first digit has an injective restriction to the Fourier coefficients of indices prime to $p$ in length $O_{\rm old}((a+1)X)$. The same length suffices for the two tame character identities and for any prescribed finite collection of good Hecke tests, with a constant depending on that collection. The proof does not give rank one for the restricted data.

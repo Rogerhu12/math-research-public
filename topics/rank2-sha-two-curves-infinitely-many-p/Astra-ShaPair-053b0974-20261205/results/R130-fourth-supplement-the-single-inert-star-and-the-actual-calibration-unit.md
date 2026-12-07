@@ -3,40 +3,40 @@
 Use the orientations of R108, R118/R129 and R130, including the signed old $137$-newvector, the complete dyadic torus line, projectively neat 3-mark, all determinant components and the positive divisor convention. Use the calibration test of the two-period supplement to R130. Put $E_0'=E_{311}$, $E_1'=E_{137\cdot311}$, $K=\mathbf Q(i)$, $\eta((a))=(a\bmod\delta_{137}\mid137)$, $\tau=\eta\eta^c$, and $\beta_0=\epsilon_{-311}\circ N_K$. Both fixed elliptic curves have analytic rank one, by the integral certificates for 311 and 42607, and finite usual $\Sha$. Fix nonzero rational points $R_0,R_1$ on them. Exclude the fixed primes of these point indices, torsion, Tamagawa numbers, finite usual $\Sha$, fixed old forms, correspondences and their integral calibrations. Let $p$ be a remaining sufficiently large split study prime. Assume an R126/R130 first inert division prime $\ell$ with $v_p(\ell+1)=1$, the full old conditions enlarged at the fixed 311 test, and nonzero $p$-projections of both $R_0,R_1$ at $\ell$. Choose the full old ray deep enough that the old CM labels and their fixed rational markings are defined locally over $K_\ell=\mathbf Q_{\ell^2}$. For instance at a fixed prime-to-$\ell$ Gaussian ray conductor impose $-\ell\equiv1$ there, with the full old condition at 2. All new fixed auxiliary conditions can simply be included as hypotheses. As in R57, adding the reduction of one further fixed nontorsion point to its large-factor counting argument costs $O_R(X^{.999})$ in the summed $\log\ell$; this does not prove any assertion about splitting of its large factor $p$ in $K$.
 
 Write $\sigma$ for the generator of the degree-$p$ ring-class quotient at $\ell$, $x=\theta(\sigma)$ a primitive $p$-th root, $F=K(x)$. We first show, independently of the positive moving factors of R57, that the following *specific* inert star has exact order one at both coefficient primes. Start with R108's outgoing definite form $\Phi$ for $\Pi=\operatorname{AI}(\rho\eta^c)$. Move its 137 test by the split Weyl representative, move 311 to a single neighbour, and use the full old $\eta^c\beta_0$-trace on the resulting marked torus orbit. At $\ell$ take a single neighbour of the maximal vertex and traverse its **entire** $\ell+1$ element sphere by the unramified projective torus $U_\ell$. Let
-$
+$$
  A(X)=\sum_b (\eta^c\beta_0)(b)\,
          \Phi(b\,g_\ell u)\,X^{J_\ell(b)}\in\mathbf Z[i][C_p]          \tag{1}
-$
+$$
 with any once-cleared, primitive, fixed old normalization. Here the sum includes the complete old ray and all new sites, with the usual finite Gaussian-unit quotient or its full unaveraged fine lift; their ratio is a fixed $p$-unit. $u$ contains exactly the two specified old translations and the old weights are evaluated on all the sheets. $J_\ell:U_\ell\twoheadrightarrow\mathbf F_p$ is any fixed nonzero logarithm compatible with $\theta$. Moving the starting neighbour by a torus translate on any old parent shifts the exponent on its sphere by a constant. Its first moment is unchanged because $T_\ell\Phi=a_\ell\Phi=0$. In particular $A(1)=0$.
 
 ## The norm of this definite period
 
 At each nontrivial character $x^j$, the complete arithmetic Rankin factors are
-$
+$$
  L_K(\rho\beta_0\theta^j,1)\quad\text{and}\quad
  L_K(\rho\tau\beta_0\theta^{-j},1).                                  \tag{2}
-$
+$$
 This follows by restricting $\Pi$ to $K$, multiplying by $\eta^c\beta_0\theta^j$, and conjugating the ideals of the second factor. For each of the two fixed rank-one curves, the R53 strict-kernel argument applies. In detail its original usual residual Selmer is the single line of its fixed rational point, whose finite localization at $\ell$ is nonzero. The coefficient uniformizer on each cyclic augmentation variety has residual module the original elliptic $E'_i[p]$. Away from $\ell$ its local structures agree with the usual ones (good study prime, the old bad quadratic twists and their fixed inertia indices prime to large $p$); at $\ell$ it is the transverse line. This is the same actual tensor $I\otimes E'_i$ and local calculation as in R53 and the primary-order supplement to R59. Pair against the active original point under local Tate duality. Orthogonality forces the transverse component to vanish, so the residual moving Selmer is the strict kernel, hence zero. It follows that its full coefficient-primary Selmer is zero. The CM rank-zero converse of Burungale–Tian used in R53 gives nonzero central value for every character in (2). Alternatively these conclusions and rank zero can be imposed on the same orbit. No positive-factor rank-one assertion is used here.
 
 Denote the two rational augmentation varieties by $A_0,A_1$; thus each is the actual norm kernel on its indicated fixed elliptic curve over the reflection subfield of the ring-class field, with the integral augmentation lattice $I$. Their negative-branch rank-zero $p$-BSD inputs, integral local calculations, and real periods give
-$
+$$
  v_p(L(A_i,1)/\Omega_{A_i})=1,\qquad
  \Omega_{A_i}^{\,2}/\mathcal A_{E'_i}^{p-1}\ \text{an algebraic $p$-unit}.    \tag{3}
-$
+$$
 For the first statement, the only $p$-component group is the one at $\ell$ with order $p$: its geometric part is the original diagonal $E'_i[p]$ and local Frobenius fixes one line, since $a_\ell=0,\ \ell=-1\bmod p$. There is no rational $p$-torsion, on the variety or its dual. Rank-zero CM $p$-BSD is Burungale–Flach, as in R59. The real period assertion follows from integral product coordinates over the ring-class splitting extension unramified at $p$; on $I\otimes E'_i$, $[i]$ preserves the Néron differential lattice and exchanges the plus and minus integral Betti lattices. The full volume is the product elliptic area to the power $p-1$, up to a $p$-unit. These are the same arguments as R59 (6),(7) and the squared period proof of the preceding supplement.
 
 Waldspurger on the fixed definite $\Pi$, in the R108/R126 convention, now gives
-$
+$$
  |A(x^j)|^2=C\,\ell\,\mathcal A_{E_1}^{-1}
  L_K(\rho\beta_0\theta^j,1)L_K(\rho\tau\beta_0\theta^{-j},1),          \tag{4}
-$
+$$
 where $E_1:y^2=x^3-x$ and $C\ne0$ is fixed algebraic. To check the normalization, the global homogeneous norm and adjoint are those of R108, which calibrates their quotient against its fixed elliptic area. At 2 use the same actual dyadic line; the negative quadratic character is locally trivial there. At 137 the Weyl conjugation takes the character on the ramified second diagonal to the first, and changes $\theta^j$ to $\theta^{-j}$ on transporting it back. The R108 new-line calculation with this inverse parameter keeps both split local $L$-factors; its normalized factor is the same fixed one for every value of the moving unramified parameter. At 311 use the nontrivial quadratic projective residue character. The normalized factor is $311/312^2$ by the trace-zero sphere calculation of the two-period proof. This place and its unaveraged 312-member orbit contribute fixed algebraic factors. At $\ell$, the raw spherical matrix-coefficient integral equals $1/\ell$ for every nontrivial $\theta^j$, since distinct neighbour coefficients are $-1/\ell$. The normalized factor is $\ell/(\ell+1)^2$; the complete unaveraged projective sphere supplies $(\ell+1)^2$ in the two toric arguments. The only further orbit indices are fixed old ones and the Gaussian units. All remaining good spherical factors are one, and the old fine 3-mark is projected to the original spherical line. This proves (4) on the original fixed vector; choosing the conjugate outgoing coefficient embedding also conjugates the weights and labels in this formula.
 
 Take the full product of (4) over $j=1,\ldots,p-1$. Its left side is the absolute rational norm of $A(x)$ from $F$. The two right-hand products of $L$-values are respectively $L(A_0,1), L(A_1,1)$. Both fixed elliptic square-lattice areas differ from $\mathcal A_{E_1}$ by fixed algebraic factors unit at sufficiently large $p$. From (3) it follows that $v_p N_{F/\mathbf Q}(A(x))=2$. Since $A(1)=0$, its value has positive valuation at each of the two primes of $F$ over $p$, both of residue degree one. Thus each valuation is exactly one. Equivalently,
-$
+$$
              \sum_b J_\ell(b)(\eta^c\beta_0)(b)\Phi(b\,g_\ell u)
                    \quad\text{is a unit at both Gaussian $p$-places}.   \tag{5}
-$
+$$
 This is a weighted *single*-star assertion. The two-place conclusion uses the actual integral coefficients and the complete rational norm, with no square-root or phase inference at an individual place.
 
 ## Finite localization at the same division prime
@@ -44,9 +44,9 @@ This is a weighted *single*-star assertion. The two-place conclusion uses the ac
 The same-component difference, the signed Cayley node evaluation, and the full away-level Frobenius convention were already established in [R126's actual finite Frobenius-row supplement](R126-supplement-the-actual-finite-frobenius-row-and-inert-descent.md). They are used here on the new fixed 311 toric trace. The new content is the single-star norm of the two fixed rank-one twists and its full two-dimensional residual comparison with the actual calibration coefficient; the old node formula is not claimed again as a new result.
 
 Put $X=X_\ell$, the original maximal division level of discriminant $2\ell$; the $p$-division cover $Y$ will only be used after the computation on $X$. Write $D_\beta$ for the pushforward of the single lift with the same two old translations, complete $\eta^c\beta_0$ trace and original degree correction. For $\nu=\pm1$ let $q_\nu:J_X[p]\to V_{\Pi,k}$ denote the actual polarized quotient of R118/R129 from the (positive) $\bar\Pi$ column, with $k=\mathbf F_p$ in the given Gaussian embedding. We claim that its conductor-one class
-$
+$$
              z^\beta_\nu=q_\nu\kappa_X(D_\beta)
-$
+$$
 has a nonzero local component at $K_\ell$. Strictly the global object includes the finite old twist; at $K_\ell$ that character is trivial on the full old ray. Denote by $S=\operatorname{Fr}_\ell$ the original rational Frobenius of the unramified irreducible coefficient representation before restricting to $G_K$; $S^2=1\bmod p$ on this ray. The geometric torus $T$ of the totally degenerate Jacobian is split over $K_\ell$, as is its period lattice. Over $K_\ell$ the exact uniformization $T/\Lambda=J_X$ gives a torus lift of every rational Jacobian point since $H^1(K_\ell,\Lambda)=0$. Taking roots of such a lift puts its Kummer cocycle in $T[p]$. The image $q_\nu(T[p])$ is the one-dimensional $S=-\nu$ line: it pairs with the genuine $S=\nu$ period lift, and Frobenius on the Tate twist is $\ell=-1\bmod p$. This statement applies before projection onto either Gaussian elliptic axis.
 
 Here is a direct computation of the nonzero finite value. Apply $1-W_\ell^{-1}\operatorname{Fr}_\ell$ to the divisor. In Cerednik–Drinfeld uniformization over $K_\ell$, the operator $W_\ell^{-1}\operatorname{Fr}_\ell$ fixes every vertex/edge label and acts as the residue Frobenius on the split vertex chart. This uses the maximal division level, with every away-$\ell$ marking retained: in Boutot–Zink, Theorem 1.1, the descent diagram after (1.6) is the coefficient Frobenius paired with the division uniformizer, and has identity away from the division place. Using geometric instead of arithmetic reciprocity inverts all local parameters together. A possible central square is the original central diamond and acts trivially here by the full old condition. On the toric output of $q_\nu$ the indicated difference on the **unramified** Frobenius coordinate acts by $1-\ell$, a unit modulo $p$. If there is also a tame coordinate, this assertion about the unramified value can equivalently be made after choosing an unramified Frobenius lift before taking the difference; below the resulting class itself comes from the integral torus. Nonzero localization of the difference alone already implies nonzero localization of $z_\nu^\beta$, by equivariance.
@@ -64,17 +64,17 @@ Finally $a\mapsto (a-z)/(a-z^\ell)$ is the orbit coordinate on this sphere. Conj
 Use the R130 integral rank-two polarization quotient $q:T_p J_Y\otimes\mathcal O_{\mathfrak P}\to I_\theta^\vee(1)$, for each of the two Hecke coefficient primes separately. Start with the single lift and the old $\eta^c\beta_0$-twist and $\theta^{-j}$-orientation; on the opposite deck vector use $W_\ell$, exactly as in the preceding two-period proof. Over $K$ the resulting two characters are $\rho\beta_0$ and $\bar\rho\tau\beta_0\theta^{-2j}$. These two integral lines split: a study-place inertia element with distinct residual eigenvalues gives the two spectral projectors with unit denominator. The descent of the single Kummer class from $H$ and the old field, and its compatibility with reduction, are unique by the same inflation–restriction calculation as R130: the fields are unramified at the study places and the complementarily ramified elliptic axes have no residual invariants. The Kummer coordinates are actual elliptic homomorphism coordinates by R130's saturated Hom argument, before reduction. In particular the second coordinate is zero integrally: the negative moving factor on $E'_{1}$ has rank zero by the strict-kernel calculation and integral cohomology has no uniformizer torsion by the residual invariants check. The nonzero character-zero location of a denominator-cleared projector alone would not suffice in this step.
 
 In the common two-dimensional residual target, R130's integral inclusion descends through $f^*$ on this non-Eisenstein old type with coefficients $a_+,a_-\in k$, not both zero, by residual $G_{\mathbf Q}$-irreducibility **before** the finite toric twists over $K$. Taking adjoints, $f_*$ returns the actual $D_\beta$ with its old translations, since this is one new lift. There is no $p$-fold trace. In this full target the residual calibration class at $K_\ell$ is therefore
-$
+$$
                        a_+ z^\beta_+-a_- z^\beta_- .                   \tag{6}
-$
+$$
 The old twist is locally trivial and $\theta=1\bmod\mathfrak P$. The two terms take values on the distinct $S=-1,+1$ lines proved above and both classes are nonzero there. Hence (6) is nonzero for any such coefficient pair. This calculation is made *before* projection to a Gaussian elliptic axis. Since the complementary integral character was proved zero globally, (6) must be nonzero in the surviving $E'_{0}=E_{311}$ coordinate. In the normalization of the primitive integral $r$ at this Hecke place it is exactly a unit times the Kummer class of $k_j R$, where $k_j$ is (2) of the two-period supplement. The division by $x-1$ here is exactly once, provided by the coefficient-different formula for the primitive single-lift Hom. Thus $k_j$ is a unit. Moreover each rational $S$-line projects nontrivially to **both** Gaussian axes (rational Frobenius interchanges the two residual inducing axes with unit coefficients). If just one of $a_+,a_-$ were nonzero, (6) would have a nonzero complementary projection, a contradiction. Both signed coefficients are units. Repeat the argument independently at the other Hecke coefficient place, choosing the same integral $r$ primitive at both as allowed by R130.
 
 On the intersection with the analytic R57/R59 positive packet of the two-period supplement, its equation (6) now yields
-$
+$$
         v_p |N_{F/\mathbf Q}(P/y_{137})|=0,\qquad
         d_{\mathfrak P}(P)+d_{\mathfrak P^c}(P)
            =d_{\mathfrak P}(y_{137})+d_{\mathfrak P^c}(y_{137}).
-$
+$$
 This compares the original moving division-level point with the actual fixed-curve quartic fibre. It leaves the common sum of indices to determine, and gives neither a first-digit supply for the original $y_{137}$ nor a horizontal assertion for the original usual $\Sha(E_{137})$.
 
 Sources: R53, R57, R59 and its primary-order supplement; R108 §§3–5 and R126; the marked integral graph and polarized quotient of R118/R129/R195; R130 and its two-period supplement. Boutot–Zink, *On the $p$-adic uniformization of quaternionic Shimura curves*, Theorem 1.1 and the descent datum after (1.6), https://doi.org/10.1007/s00229-026-01760-0 ; Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, the normalized local integrals of §§3A–3D and (2-1), https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf.
