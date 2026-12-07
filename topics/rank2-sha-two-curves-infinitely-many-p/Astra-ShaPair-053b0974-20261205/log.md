@@ -755,3 +755,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global完整核div m、F(m)=m∘[-1]、norm-one值与短h幂，signed old cycle先扣或proper P1推后逐项消。
 - 保真实8Σu²；g固定于p但branch cycle仍随ell动，无新fixed rep/NV。Fell单scalar的p-power class恒平凡不作替代。
 - dense bins与native实际回执f41c074d44e3ae6691d72000268668eb454a0e8c五文件exact、#85 7492017357；继续同一原目标。
+
+## 2026-12-07 18:34 UTC — actual arbitrarily large zero-cross-localization packets
+- root全文独核global 00b，重读R121与R57：E1单素线由usual Sel零及PT构造，真reciprocity双向零，actual Cheb保六mark/一位且密度p^(−N)(1−1/p)^7。
+- 可任意N且真modified Sel维N，但无共同小区间；不以uniform维数反证，也未认未核geometric KS为此线。完整旧H逐字归档。
+- fixed Miller a2fe8bb2bd0db5c6793949d80aa07e3c072bc726四文件exact、#85 7492114906；两原目标仍open，继续量化原读数。

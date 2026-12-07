@@ -4,7 +4,7 @@
 
 先证明原E137/E219在无穷研究素数p至少一曲通常Sha[p∞]有限，再固定同一曲证明几乎所有p的Sha[p]=0并处置剩余完整primary。局部条件始终为Q上的通常Kummer像。**两目标均未完成，持续研究。** 不改题面README、私QUEUE或只读来源；仅写本会目录，另依根13请求只读两库source-sync。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。root唯一tree/ref/issue写者；original研究原CM/Poincaré、literature研究真实Flach/Hecke几何、global专职独审。完整证明见[results](results.md)，缺口见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至genus与Hecke分歧](notes/handoff-through-deep-mixed-orbits-20261207.md)，递归保存全部前件、来源、提交和issue回执，不重做已登记结论。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。root唯一tree/ref/issue写者；original研究原CM/Poincaré、literature研究真实Flach/Hecke几何、global专职独审。完整证明见[results](results.md)，缺口见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至fixed Miller坐标](notes/handoff-through-fixed-miller-coordinate-20261207.md)，递归保存全部前件、来源、提交和issue回执，不重做已登记结论。
 
 ## 开工首件文献核对与来源
 
@@ -32,11 +32,15 @@ R63 canonical norm/genus补篇77cb8f48541a248d3b163ef5734210fee1f80b79：compati
 
 17:14两处行分隔已还原。17:43另精确修复64篇result共764个独占行单$为成对$（早期JS replacement字面值问题），只改显示定界符，逐文件旧/新Git blob核对；新转换用callback并保双反斜杠。2611.09192增查仍Nov6 v1，既有finite-primary/regulator前件不变，不重记为新结果。
 
-优先真正的原c_p非零/共同d=0，且分清whole-primary有限与残余unit。R195第七[固定p trace](results/R195-seventh-supplement-a-fixed-study-prime-trace-for-the-supersingular-square-sum.md)已由root/global全文独核：fine4/p与fixed-target Kummer cover在p²>4ell精确隔离SS，原平方和为分母p价3的整trace，modp⁴足；一个完整ordinary j纤维在窗外可给非零读数。第八[两腿semistable trace](results/R195-eighth-supplement-the-two-division-coordinates-on-the-semistable-hecke-correspondence.md)以真实w_ell F只留nodes：special=p²N_t、generic=(1+ell)p²N_t，所有ell均读到平方和；DR6.9/Illusie triangle原文与branch负号root/global核。此表示随ell变，仍无fixed-field短素供应或原Kummer识别。[R63第二补篇](results/R63-second-supplement-simultaneous-nontorsion-in-mixed-conductor-subfields.md)root/global全文独核：同一实际两原星的斜order-p范数各有≥p−1−b_d条非挠，交集≫logX；两CM L因子非零且negative辅助primary零。positive辅助残余Sha维数却精确等于原Sha[p]，故未消原障碍。只用s的高度，ell无短界。[R63第三补篇](results/R63-third-supplement-uniformly-bounded-missing-mixed-orbits-at-arbitrary-auxiliary-depth.md)root/global全文核：固定(p,s)，任意a可选深ell，全部a(p−1)个真实mixed orbit仅≤b137+b219个缺失；但primitive导数含p^(k−1)，同精度类阶至多p，不供应原c_p新位。高层Selmer未套一层结论。另已补普遍norm论证：保阶p^b的真norm-zero因素且point Kummer类可下降，则0=N[Z]=p^b[Z]及restriction注入迫其阶≤p^b；非仅特定D，不能靠别的integral算子绕过。[R57双小素补篇](results/R57-supplement-two-small-auxiliary-primes-and-four-separate-mixed-moments.md)root/global已全文独核且重读R57原文：full packet正比例可分越来越大同p小素组，真双星高度o(p²)、四个独立mixed均值全付。正负均值可能不同r，尚无same-orbit产品/双星非挠。继续真实带相位的joint平均及两端深层。
+优先原c_p非零/共同d=0，whole-primary有限弱于残余unit。R195第七fixed-p trace需ell<p²/4；第八真实双腿wF以special p²N_t、generic (1+ell)p²N_t精确读全部ell平方和，但节点gluing表示随ell动。DR6.9全proof、Illusie triangle/branch负号root/global已核，所有细节与SHAs保上列逐字旧H。
+
+R63第二真实mixed norms在两原曲各有≥p−1−b_d条非挠斜orbit，交集≫logX，negative辅助primary零；positive辅助残余Sha维数恰原维数，ell无短界。第三在任意单端深a仅有≤b137+b219条缺失orbit，但固定阶p的另一norm-zero因素使任何可下降point Kummer类都被p杀：N[Z]=p[Z]=0再restriction注入。原c_p未添位。R57双小素包已真保六mark、四分离mixed均值及双星高度o(p²)，但正负均值可占不同r。全proof root/global独核，单端深度未套高层Selmer结论。
 
 R195第九[真分歧cycle/Miller读数](results/R195-ninth-supplement-the-horizontal-branch-divisor-and-its-miller-reading.md)root/global全文核：actual H=φπ1+φπ2的B_ell减2倍old correction恰2倍全SS像；实函数Nm_H(1+r)的ell^(d(ell+1))首单位为Hasse²/f^(ell−1)的真norm。Miller多项式读8Σu²，完整cusps与节点重数保留。cycle仍随ell变，不以CH0/degree代二次读数，未付水平NV/原mother比较。新增root/global核fixed shift2b：g_b=m(−Z)/m(Z)是固定degree2p函数，actual rational节点值在μ_(ell+1)，取短幂h=(ell+1)/p仍读8Σu²。先扣old cycle或proper push保0/∞，不能分别强套fixed shift；B_ell仍变。
 
 R57第二[真实joint对角/余项](results/R57-second-supplement-the-true-diagonal-and-signed-remainder-of-the-joint-moment.md)root/global全文核：angular条件是z/w同label，rational对角含实际ψ²ε Hecke值，主项正且~log(sell)。厚annulus上非对角绝对质量≥c sell/p²≫log(sell)，故逐项绝对值法不够；未给signed余项或same-orbit NV。继续保相位与fixed E1 crossloc条件。R57分组另用有界Σ1/p保正比例且每组≫H_p/logH_p；至少半相邻cofactor差O(logX)，不把有理小差当椭圆Kummer读数。
+
+R57第三[实际全零crossloc包](results/R57-third-supplement-arbitrarily-large-zero-cross-localization-packets.md)root全文独核global稿：固定E1 usual Sel_p=0给唯一单素transverse线κ_s；真reciprocity使crossloc双向零等价。固定充分大p任意N能Cheb依次保六mark、v_p=1且全cross零，modified Sel维恰N，下一素条件density p^(−N)(1−1/p)^7。两study型均可，但不供应共同short interval；只用N增长不能矛盾。几何KS代表仍须另核其usual/transverse与sing unit。
 
 [最新actual回执](notes/source-sync-receipt-20261207-1818.md)：native18:17恢复，旧/tmp已失，重新双库blob:none sparse clone及literal pull成功；公91bf818854ff7d7a144ad6b86a58c23cccd8f6a8（18:18:53 UTC），私6db611c56a5e586d7343a6c519dbd7dab48302c0（18:18:54）。三README pins同、clean；私957H仍149d4ab...。旧Actions回执逐字保留。API18:17:57再次403、18:28退避后恢复；native18:23又失联，18:18的成功回执保留，不以API计pull。下一双库截止19:18:53/19:18:54 UTC。
 
@@ -49,4 +53,4 @@ R57第二[真实joint对角/余项](results/R57-second-supplement-the-true-diago
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 18:18:53 UTC (native actual partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 18:18:54 UTC (native actual partial clone/pull)
-- public_api_read_commit: e73230ce8e9bed7fdc8aa80157adee73c57f9372
+- public_api_read_commit: 3f0bf3ccc9902c200de5859f1f98a5617e666a81
