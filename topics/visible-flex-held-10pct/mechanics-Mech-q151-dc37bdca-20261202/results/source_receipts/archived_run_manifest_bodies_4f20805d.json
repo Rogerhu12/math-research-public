@@ -9229,6 +9229,14 @@
       "producer_script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py"
     },
     {
+      "path": "results/runs/47740856602/extension-1-H040-soft-free270-2447-two-material-sources-and-angular-face-grid/run.json",
+      "bytes": 2228,
+      "sha256": "e0c938f08c6f6330bb8a6770c3001088e6370a9d7d00d0b0ff3759d7dabbf3b0",
+      "git_blob": "6f1e5a3cde0cf9b16c76f4e30d2dbe6744105823",
+      "source_commit": "98181ec541c0131514c6750cea00d2303a0b229f",
+      "producer_script": "contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.py"
+    },
+    {
       "path": "results/runs/47743812913/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/run.json",
       "bytes": 2064,
       "sha256": "1d88845ef570eb37c64656ed63d1af467f6b5b3da612fcaf22ee97fd8f4eeb76",
@@ -9322,6 +9330,14 @@
       "sha256": "cb392348a734b6971526a1ea94326f39b9061334e6127d570155223b781fb67d",
       "git_blob": "e05d621f15fc8677e6d8460f0948824fd6aff392",
       "source_commit": "791994538b49ccf119efb3e78cb1c4355fdb5943",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47761635857/extension-2-rules-refresh/run.json",
+      "bytes": 1700,
+      "sha256": "6ff94b2f44756b8ef57d2f5af3843b74f606552ac2ed97cf9a0d696fcc48ebb4",
+      "git_blob": "f595c6699518794d3765a119d424afa6ba9f40a6",
+      "source_commit": "98181ec541c0131514c6750cea00d2303a0b229f",
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
