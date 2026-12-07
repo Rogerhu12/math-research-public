@@ -4,7 +4,8 @@ import json
 import math
 from pathlib import Path
 import numpy as np
-from entropy import EntropyWells
+from scipy.spatial import cKDTree
+from stable_graph import one
 
 Q=6553600
 R=F(1,2)
@@ -19,7 +20,7 @@ def certify(data):
     A=np.rint(data['centers']*Q).astype(np.int64)
     assert np.max(abs(A/Q-data['centers']))<4e-15
     Afloat=A/Q
-    E=EntropyWells(Afloat,.5,.5,float(EPS),mean_tolerance=2e-9,max_iterations=110)
+    tree=cKDTree(Afloat)
     W=data['all_reference_six']
     N=data['all_reference_normal']
     ms=data['marks']
@@ -35,18 +36,24 @@ def certify(data):
             zi=[int(k) for k in np.rint(v*D)]
             z=[F(k,D) for k in zi]
             zf=np.array([float(t) for t in z])
-            ans=E.evaluate_one(zf,data['reference_mean'][i])
-            prob=E.probability(zf,ans['mean'])
-            ids=np.asarray(prob['ids'])
+            y0=2*x-data['reference_mean'][i]
+            result=one(zf,Afloat,tree,float(EPS),y0,np.zeros(3))
+            tilt=result[4]
+            center=Afloat[tree.query(y0)[1]]
+            off=Afloat-center
+            score=-.5*np.einsum('ij,ij->i',off,off+2*(center-y0))/float(EPS)+off@tilt
+            score-=score.max()
+            ids=np.flatnonzero(score>=-50)
+            weights=np.exp(score[ids]);weights/=weights.sum()
             denom=2**40
-            wt=np.floor(prob['weights']*denom).astype(np.int64)
-            wt[np.argmax(prob['weights'])]+=denom-int(wt.sum())
+            wt=np.floor(weights*denom).astype(np.int64)
+            wt[np.argmax(weights)]+=denom-int(wt.sum())
             assert np.all(wt>=0) and int(wt.sum())==denom
             mean=[F(sum(int(w)*int(A[j,h]) for w,j in zip(wt,ids)),denom*Q) for h in range(3)]
             second=F(sum(int(w)*sum(int(t)**2 for t in A[j]) for w,j in zip(wt,ids)),denom*Q**2)
             high=norm2([t-a for t,a in zip(z,mean)])+(second-norm2(mean))/2-R*R
             # For any y, the sharp minimum |z-m|²+Var/2 is at least 0.5 min_i|y-ai|²−|y-z|².
-            y_num=[int(k) for k in np.rint((2*zf-ans['mean'])*D)]
+            y_num=[int(k) for k in np.rint((y0+float(EPS)*tilt)*D)]
             y=[F(k,D) for k in y_num]
             near=min(sum((u-1024*int(a))**2 for u,a in zip(y_num,site)) for site in A)
             low=F(near,2*D**2)-norm2([u-t for u,t in zip(y,z)])-R*R
