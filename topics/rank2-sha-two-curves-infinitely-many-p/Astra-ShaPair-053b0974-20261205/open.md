@@ -109,3 +109,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The original polarized Fourier numerator
 
 [R130's second supplement](results/R130-second-supplement-the-polarized-fourier-numerator-of-the-division-morphism.md) computes the actual integral numerator and the equality of its two signed contractions. The first remaining quotient is the pairing of the two original descended Gaussian arms; the crossed uniformizer pairing is zero. The geometric moving factor is now explicit. Continue with the integral comparison of the remaining old, adjoint, Néron and negative-central-value factors in the two actual point constructions. The split ordinary congruence ideal by itself is not the polarization of the division Jacobian's saturated map.
+
+## Fixed 233 precision
+
+[The original depth-two common scalar](results/R128-supplement-the-second-digit-of-the-original-common-scalar-at-233.md) is now exactly 40717 modulo 54289, using the actual fixed-depth hypotheses already verified by private R390. This is a new digit, not a new study prime. Further numerical precision is not the current direction; continue the actual Hom and prescribed toric-point index comparison.

@@ -117,3 +117,7 @@
 ### R130 第二补篇：物理极化Fourier分子与两原sign
 
 [完整证明](results/R130-second-supplement-the-polarized-fourier-numerator-of-the-division-morphism.md)。实际D(x)/Δ(x)整且首残值为完整old类型上两Gaussian descended arms的配对；global crossed endomorphism r h^a W r†恒零使两个实际sign contraction相等。topological cell复形给ker N=(h−1)V，未把全部Tate模错误称free。原unaveraged toric sum、Hom norm、area与compact local factor共给D/(c_old ℓ)；相对R59的几何比例为D/ℓ²，其余真正period/L因子仍保留。此结果不证明任何sν或原c_p的非零。
+
+### R128 补篇：原共同标量在233的第二位
+
+[完整证明](results/R128-supplement-the-second-digit-of-the-original-common-scalar-at-233.md)及[完整checker](scripts/the-second-digit-of-the-original-scalar-at-233.mjs)：Q8686241=160·233²+1，原符号−1，69489920个完整四平方非轴代表给angular log41288；独立Miller/quartic同Z6693937，Z^160精确233²阶，原B^160=(Z^160)^13572。私R390已付固定233²的真实graph/old/local全部前件；故唯一原finite-level c_(233,2)=40717=1/4 mod54289，兼容旧175 mod233。只增加一个已知成功p的精度；未扩成任意p标量恒等式。author native，root/global各完整V8独核。

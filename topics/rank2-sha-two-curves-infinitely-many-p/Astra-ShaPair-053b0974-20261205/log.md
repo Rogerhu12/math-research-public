@@ -625,3 +625,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 私R393两补篇和bb0b0c24 R1完整root核并归先，保各自全split/全shell精确范围，均不付原指定跨p非零。
 - 完整旧H逐字归档；233²数值全核但fixed233全深适用范围待明，不先冒标全球第二位；R130三个结果合并评论15:13仍secondary限流，15:24后续试。
 - native再offline，按根13续请求只读两库actual partial clone/pull；原15:05/14:44成功回执保留。修正上条UTC分钟为实际15:08。
+
+## 2026-12-07 15:39:09 UTC — original233 second digit and recovered source receipts
+- 完整R108原vector、69489920项、16倍重数及两独立marked算法核，c_(233,2)=40717；root/global已重读私R390固定233²全适用段，未借unknown large-p界。
+- author native及root/global完整V8通过，root28.565s；只增固定233精度，继续真正两原母类问题。
+- Actions47851994325两库actual pull15:17:16/15:19:06成功，完整SHA及decoded log hash入H；15:21 API core quota耗尽后退避，15:37恢复取回，研究V8持续。

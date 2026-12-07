@@ -30,21 +30,21 @@ R191原相对gcd只读min(k_p,vM′137,vM′219)，全bad仍可占满Katz预算�
 
 **Moving Hecke与当地一位差。** [R195第二补篇](results/R195-second-supplement-the-ordinary-hecke-trace-on-the-full-cm-packet.md)，9cf9c487db87f6bb91a99e0ef88fbbd5679b3b99，5files exact：真实CM quotient Λ[C_m]上π(D_A)=mB，old m²迫非trivial支m(z−1)。Maksoud已刊定理及精确weight2控制给offdiag Greenberg至少一位；当地unram D恰有同样一位，char0传播finite=0。现有下界可被当地全吸收，不能推sν=0或原c_p非零；sharp complete-intersection模型已付。
 
-**有限数值。** [29第三位](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md)，d41291b43249b487359df9b4f9852e01d38d0b06，#85 7485493945：c29=18292=1/4 mod29³，fixed29全部前件有来源，三方native核。新Q8686241的233² angular/Miller/quartic及满阶比值已author/root/global核为40717=1/4 mod54289；发布前正核fixed233全深common-scalar前件，未以unspecified large-p门槛替代。停止扩数字，继续实际算术。
+**有限数值。** [29第三位](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md)，d41291b43249b487359df9b4f9852e01d38d0b06，#85 7485493945：c29=18292=1/4 mod29³，fixed29全部前件有来源，三方native核。[233第二位](results/R128-supplement-the-second-digit-of-the-original-common-scalar-at-233.md)现证唯一原finite-depth common c_(233,2)=40717=1/4 mod54289。root/global逐段核私R390 fixed233²实际ℓ及全local/old准则；无需未知large-p门槛或任意更深扩展。原R108不改，完整69489920组与Miller/quartic由author native、root/global V8独核，root28.565s。停止扩数字，继续实际算术。
 
 ## 当前工作、同步与待补评论
 
 继续同一个原Hom的两种真实toric测试与R59点的积分比例，目标是保全部old角色消去真实共同period因素，再控制原母类系数；辅助Gr或某非零角不计完成。latest #85增量已读至14:40评论，新增bb0b0c24来源已归先。三个新结论的合并评论在15:01/15:13遇secondary限流；全部正文及SHA已保，15:24 UTC后再试，未冒报发布。
 
-Actions47844805689/job146717645451于14:42:11/14:44:36 actual partial clone/pull两库成功：公43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc、私2d96feaea738224283f9b21483bdb649b0e182bc；三README同、clean，decoded log SHA256 2198ab7329e02412332db81f08c48a5842d9f21f1c05e73d65950961a860f3a8。公native15:05:16重建partial clone并pull至6cfebf874b8410593d35de5ae2968993f87c1555、规则同、clean；私native−9后执行端再offline。现续请求只读runner，成功前仍保原回执；API不记actual pull，公/私截止16:05/15:44 UTC。
+Actions47844805689/job146717645451于14:42:11/14:44:36 actual partial clone/pull两库成功：公43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc、私2d96feaea738224283f9b21483bdb649b0e182bc；三README同、clean，decoded log SHA256 2198ab7329e02412332db81f08c48a5842d9f21f1c05e73d65950961a860f3a8。公native15:05:16重建partial clone并pull至6cfebf874b8410593d35de5ae2968993f87c1555、规则同、clean；私native−9后执行端再offline。新Actions47851994325/job146742809596实际两库pull成功：公6ac2414fec24e6e52c9060fbc925e72056b2c184（15:17:16 UTC）、私25a7143d3be599c5cb9c5685532c863ddea45d35（15:19:06 UTC），三pins同、clean；decoded log SHA256 07b1c83899d1061395284a4fd601ec9de715db136141e33bb348b9cfc0e6952f。15:21起API core quota短暂用尽，正文V8保，15:37恢复取日志；API从不记pull。下一公/私截止16:17/16:19 UTC。
 
 每小时两库actual pull并查三README，有变只读diff从新；非FF立即literal pull --rebase再非force；每条结论单推及issue完整SHA。H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI，未落文件或提交。
 
-- public_read_commit: 6cfebf874b8410593d35de5ae2968993f87c1555
-- private_read_commit: 2d96feaea738224283f9b21483bdb649b0e182bc
+- public_read_commit: 6ac2414fec24e6e52c9060fbc925e72056b2c184
+- private_read_commit: 25a7143d3be599c5cb9c5685532c863ddea45d35
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 15:05:16 UTC (native partial clone/pull)
-- private_pull_observed_utc: 2026-12-07 14:44:36 UTC (GitHub Actions run47844805689)
-- public_api_read_commit: f78ec963a56f73df99486a518c4d8fe9190f6c67
+- public_pull_observed_utc: 2026-12-07 15:17:16 UTC (GitHub Actions run47851994325)
+- private_pull_observed_utc: 2026-12-07 15:19:06 UTC (GitHub Actions run47851994325)
+- public_api_read_commit: d038324546b3c348e7c0cc89277996211dc907a5
