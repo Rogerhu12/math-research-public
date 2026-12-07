@@ -40,7 +40,7 @@ $$
  \mathcal M=(F_3-2AF_2+A^2 F_1)/p^2 .
  \tag{3}
 $$
-For the holomorphic Serre derivative $S_m=\theta-mE_2/12$, $\theta=q_{\rm mod}\,d/dq_{\rm mod}$, one has $\delta_m=S_m+mE_2^*/12$. At $\tau_0$ the weight-two almost holomorphic form $E_2^*$ and its weight-four derivative $\delta_2E_2^*$ both vanish by the elliptic stabilizer. The equalities $\delta F=SF$ and $\delta^2 F=S^2F$ there hold for arbitrary tame-level forms. The derivation $S$ preserves integral holomorphic modular forms over $\mathbb Z_{(p)}$ by its expansion at every cusp. Néron evaluations are integral by the full-level $q$-expansion principle at $p\nmid 6N$, with $N$ any fixed rational level defining the given marking. [Katz, Chapters I and III, modular differential operators and the full-level Eisenstein expansion](https://doi.org/10.2307/1970966). [Katz, *p-adic properties of modular schemes and modular forms*, Corollary 1.6.2 and §§2.0–2.1](https://doi.org/10.1007/978-3-540-37802-0_3).
+For the holomorphic Serre derivative $S_m=\theta-mE_2/12$, $\theta=q_{\rm mod}\,d/dq_{\rm mod}$, one has $\delta_m=S_m+mE_2^*/12$. At $\tau_0$ the weight-two almost holomorphic form $E_2^*$ and its weight-four derivative $\delta_2E_2^*$ both vanish by the elliptic stabilizer. The equalities $\delta F=SF$ and $\delta^2 F=S^2F$ there hold for arbitrary tame-level forms. The derivation $S$ preserves integral holomorphic modular forms over $\mathbb Z_{(p)}$ by its expansion at every cusp. Néron evaluations are integral by the full-level $q$-expansion principle at $p\nmid 6N$, with $N$ any fixed rational level defining the given marking. [Katz, Chapters I and III, modular differential operators and the full-level Eisenstein expansion](https://doi.org/10.2307/1970966). [Katz, *p-adic properties of modular schemes and modular forms*, Corollary 1.6.2 and §§2.0–2.1](https://web.math.princeton.edu/~nmk/old/padicpropMFMS.pdf).
 
 The normalized $B$ has constant $-B_{p+1}/(p+1)$ and remaining coefficients $2\sigma_p(n)$. The Bernoulli Kummer congruence gives $B\equiv-E_2/12\bmod p$ in the $q$-expansion. Also $SA_0\equiv E_2/12\bmod p$ and both sides being compared, $B$ and $SA_0$, have weight $p+1$. The Hasse invariant has a simple zero at the marked CM point, as also computed explicitly below, hence $SA_0$ there is a Néron unit. The ratio $\gamma_p$ is a rational $p$-unit congruent to one modulo $p$. Rationality follows by evaluating the two rational level-one forms of the same weight on the rational Néron model. The elliptic stabilizer gives $A(\tau_0)=\delta^2A(\tau_0)=0$ (weights $p-1$ and $p+3$). By definition $\delta A(\tau_0)=-B(\tau_0)$.
 
@@ -143,3 +143,55 @@ $$
  \tag{13}
 $$
 All quantities in (13) are reductions of fixed algebraic numbers attached to the étale torsion lift over the characteristic-zero family. The equality at infinitely many inert primes therefore also proves (13) in characteristic zero. This computes the motion of the marks. The horizontal target (9) still requires the two further fibre primitives in $D^{p-4}x$ and the complete action of $L_{a_*}^2$.
+
+## The entire second derivative returns to one fixed function on the vector extension
+
+Use universal short coefficients $a,b$ and, in characteristic zero, let $u$ denote the affine coordinate of the vector extension with the slope addition cocycle above. Extend the invariant derivation by $Du=-x$, and put $V=\partial_u$. There is a lift of the Serre derivation to this group with
+$$
+ \begin{aligned}
+ Sa&=6b,& Sb&=-4a^2/3,\\
+ Sx&=2x^2+2yu+4a/3,& Sy&=3xy+(3x^2+a)u,& Su&=-xu-y.
+ \end{aligned}                                                    \tag{14}
+$$
+Here $S$ computes the derivative on the actual moving prime-to-$p$ torsion lifts. One way to check this directly is to define (14) as a derivation: it preserves $y^2=x^3+ax+b$. At $O$ use $s=-x/y$ and $v=u-s^{-1}$ as regular coordinates. Then $x=s^{-2}+O(s^2)$, $y=-s^{-3}+O(s)$, $Ds=1+O(s^4)$. The expressions for $Ss,Sv$ are regular: the coefficient of $u$ in $Ss$ is $Ds$, and its remaining term is $-s^{-1}+O(s^3)$. Hence $Ss=v+O(s^3)+O(vs^4)$ and $Sv=O(s)+O(vs^2)$. The lifted field is tangent to the zero section. Directly on the generators
+$$
+ [S,D]=-aV/3,\qquad [S,V]=-D,\qquad [D,V]=0.                    \tag{15}
+$$
+The two fibre fields $D,V$ are invariant. For $D$ this is the zeta addition law, or its derivative $D_P m=x(P)-x(P+Q)$. The difference between the pushforward under addition of the diagonal lift of $S$ and $S$ on the sum is vertical. By (15) its coefficients in the invariant basis are constant in both fibre variables: differentiating in either factor with $D,V$ gives zero because the bracket coefficients come from the base. Evaluating at the two zero sections makes this constant zero. Thus $S$ respects addition and multiplication by integers. Its tangent on a prime-to-$p$ torsion section is the derivative of that section, by étaleness in characteristic zero. This also gives $a_T'(0)=-(x_T a_T+y_T)/6$ and $x_T''(0)=(y_T+x_Ta_T)^2/6$ independently of cohomological splitting.
+
+Take the integral homogeneous lift $H=[X^{p-1}](X^3+aX+b)^{(p-1)/2}$ and put $J=SH$. On the affine group in characteristic $p$ one has
+$$
+ D^p=H D+K V,\qquad SH=K,\qquad SK=aH/3,\qquad
+ K=[X^{p-2}](X^3+aX+b)^{(p-1)/2}.
+$$
+The first identity follows on $x,y$ from the Hasse identity and on $u$ from (10). Commuting it with $S$ using (15) proves the other two. Thus the following characteristic-zero operator preserves the integral algebra:
+$$
+ \widehat L=(D^p-HD-JV)/p.
+$$
+It restricts to $L_H$ on elliptic functions independent of $u$. Its full commutator is
+$$
+ [S,\widehat L]=-\frac a3 D^{p-1}V-\frac{S^2H-aH/3}{p}V.        \tag{16}
+$$
+The second multiplier is integral by the characteristic-$p$ identities. It has weight $p+3$, hence vanishes **in characteristic zero** at the level-one locus $a=0$. Both coefficients in (16) vanish identically on that fibre. The derivative by $S$ of (16) there has a factor $V$ in every surviving term. These observations also hold for $[S,D]$ and its derivative. Consequently, for $U=\widehat L^2 D^{p-4}$, $[S,U]$ specializes to zero at $a=0$. Moreover $[S,[S,U]]x$ specializes to zero there. Indeed expand by the product rule. The terms differentiating (16) or $[S,D]$ contain $V$ acting on a word in $D,\widehat L$ applied to $x$, which is still independent of $u$. All terms with undifferentiated commutator-coefficients vanish on that fibre; $D,\widehat L,V$ differentiate only along the fibre. Hence
+$$
+ (S^2 Ux)|_{a=0}=(U S^2x)|_{a=0}.
+$$
+By (14), $S^2x=6(y+xu)^2$ at $(a,b)=(0,1)$.
+
+Finally $D^{p-3}g_t(P)=-\sum_Te_T(D^{p-4}x)(P-T(t))$ by the zeta addition law. Substituting in (9) and carrying each true marking through $S$ gives
+$$
+ \boxed{\quad
+ \frac{h_{3,j}^{1/p}}{C_p^2}
+ =\overline{\frac{6p^2}{(3p-1)!}
+       \sum_Te_T\,\big(\widehat L_0^{\,2}D^{p-4}(y+xu)^2\big)(T,a_T)},
+ \qquad
+ \widehat L_0=\frac{D^p-6H'(0)V}{p}.
+ \quad}                                                         \tag{17}
+$$
+Here $H'(0)$ is the integer multinomial in (6), and $D,V$ act on the **fixed** characteristic-zero $E_0^\#$ before reduction. The sign in (17) uses that the final function is odd under simultaneous inversion: the square is even, $p-4$ is odd and the two odd operators $\widehat L_0$ occur twice. Thus evaluation at $(-T,-a_T)$ contributes another minus sign. Formula (17) contains the vertical correction at both divided derivatives and evaluates one fixed algebraic function at the actual torsion lifts. Although the source function is a square, the weighted sum of its divided derivatives has no established nonvanishing for infinitely many $p$.
+
+The source in (17) is the symmetric square of a fixed second-order equation. In fact $v=y+xu$ and $x$ both solve $D^2s=6xs$ on this $b=1$ curve, with $xDv-vDx=-2$. Thus
+$$
+ D^3(v^2)-24xD(v^2)-24y v^2=0,\qquad D(v/x)=-2/x^2 .
+$$
+These are identities before reduction and retain the same $u=a_T$ at every mark.
