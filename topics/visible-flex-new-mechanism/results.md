@@ -108,3 +108,5 @@
 - [An exact four-dimensional simplex test for the five physical balls](results/R940-five-rational-spheres-lift-to-a-simplex-whose-concave-minimum-excludes-the-entire-physical-endpoint.md)
 
 - [Separating the fixed initial cap from geodesics and path fractions in arbitrary completions](results/R940-the-five-active-nonreal-sphere-obstruction-has-not-transferred-to-geodesic-points-forced-by-the-prescribed-hard-disk-alone.md)
+- [Uniform near-isometric torus registration and coordinate-free area Fourier tests](results/R940-every-nearly-isometric-marking-of-two-closed-tori-is-uniformly-close-to-one-canonical-period-translation.md)
+- [A thick racetrack torus with a wide flat periodic strip, intrinsic retraction and a macroscopic meridional motion](results/R940-a-thick-closed-racetrack-torus-preserves-the-whole-distance-metric-on-a-wide-periodic-material-strip-through-a-macroscopic-chord-change.md)
