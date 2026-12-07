@@ -390,3 +390,7 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [Compact tangent-ball completion with an exact diameter and a global variance bound](results/R940-opposite-tangent-balls-determine-a-bounded-Wells-envelope-with-an-exact-diameter-and-a-global-variance-thickness-test.md). The probability-measure formula gives a finite mixed-cell test and a conditional transfer to a continuous source.
 
 - [The first finite closed skin and eight actual marked points](results/R940-admissible-interior-balls-give-one-connected-finite-twisted-disk-skin-with-positive-diameter-and-marked-margins.md). The native finite sphere has radius 0.795589 at diameter 7.883536. Eight physical marks give a rigorous displacement of at least 2.452416319041.
+
+- [Frozen nonradial skin on fourteen actual spatial and time layouts](results/R940-a-frozen-interior-fill-of-the-nonradial-shoulder-retains-positive-full-skin-thickness-under-spatial-and-phase-refinement.md). The fixed 610 fill sites give a positive 0.07444781 finite thickness margin on both finest endpoint meshes.
+
+- [Integer whole-space thickness proof for the selected nonradial skin](results/R940-an-exact-spatial-dual-certificate-bounds-the-thickness-of-the-entire-nonradial-skin-and-nearby-continuous-sources.md). All 742,329 spatial cubes finish with a proved radius of 0.83 for the rational sites and a separate conditional continuous-source budget.
