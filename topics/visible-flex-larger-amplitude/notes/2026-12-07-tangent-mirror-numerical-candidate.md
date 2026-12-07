@@ -39,3 +39,7 @@ From the topic directory, cold reproduction is
 The public `visible-larger-6b811939-tangent-mirror.yml` workflow runs these complete commands and keeps only its runtime outputs as artifacts. A successful script exit means the stated finite reconstruction ran; the actual Gram values show why it is not an accepted isometric solution. The continuing solver acts directly on the two missing physical Gram rows, with the curvature of the complete blended map in the objective.
 
 The root independent native cold64 replay has now exited zero. It reproduces every displayed64-angle value above, with sampled curvature4.273361138783865, centered diameter2.336618557830356 and waist two-jet discrepancy1.393383253137946e−32. This confirms cold reproducibility of the finite diagnostic, with the stated continuous and metric gaps unchanged.
+
+## Actual public cold replay
+
+Run47724830463, job146320555037, at source commit c4d1add952ca39b46c0233b808695e496832b1d4 completed successfully; its complete decoded log has been read. Artifact16018941613 is2,274 bytes, ZIP SHA256 4a6e4b60c82aa1dd327574fec5dd772d1237530e78e05c6476c1c920e105db34. The64-angle C2 replay gave material ratio .20228153695321574, curvature product9.985214941193442, Gram .05019147748995101 and sampled normal-radius ratio .10014806950970641. The96-angle replay gave .20227985446236935, 9.98529844056079, .05019145291258542 and .10014723204846329 respectively. The96-angle long-chord ratio was .13916431428372653. All values retain the above continuous-evaluation and fixed-metric limitations.
