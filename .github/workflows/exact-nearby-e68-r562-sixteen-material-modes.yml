@@ -18,6 +18,9 @@ jobs:
           sparse-checkout: |
             topics/visible-flex-exact-nearby
           persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Select new finite singular vectors on the complete material meridian
         env:
           GH_TOKEN: ${{ github.token }}
@@ -32,6 +35,6 @@ jobs:
           mkdir -p "$run_dir"
           gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$run_dir"
           test "$(sha256sum "$run_dir/physical-input.v8" | cut -d' ' -f1)" = 089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb
-          python -m pip install --quiet 'numpy==2.2.6' 'scipy==1.15.3'
+          python -m pip install --quiet --only-binary=:all: 'numpy==2.2.6' 'scipy==1.15.3'
           node --max-old-space-size=4800 topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-select-sixteen-modes.mjs "$run_dir/physical-input.v8" "$run_dir"
           OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-banded-material-design.py "$run_dir" 15 6
