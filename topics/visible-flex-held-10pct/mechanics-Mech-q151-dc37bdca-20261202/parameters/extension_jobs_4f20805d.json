@@ -1,109 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "329: continue five measured held-shell material searches in their original spaces, preserving actual accepted fields and remaining source integrals.",
+  "purpose": "330: receive the actual 30-degree M13 saddle and same-thickness signed energy barrier from the completed original archive; no new shell integration.",
   "jobs": [
     {
-      "name": "H040-free75-continue-positive-material-trial-at-uniform-tile-777",
-      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "name": "read-a30-M13-saddle-and-same-wall-signed-barrier-against-the-accepted-well",
+      "script": "read_a30_K81_M13_saddle_and_same_thickness_signed_pair_after_the_independent_continuation_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H040_free75_continue_its_measured_positive_material_trial_4f20805d.json",
-        "--plan-sha256",
-        "5b98c415fa503d9aa32755323180b559dc41e738255713a4836a67fada494bda",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-soft90-continue-positive-material-trial-at-rectangle-76",
-      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft90_continue_its_measured_positive_material_trial_4f20805d.json",
-        "--plan-sha256",
-        "171b3f0122d2af8e5956bb0ad60c9bf45385be0ac18df2bdc28a700d82bfb53c",
-        "--cache",
-        "{cache}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-free50-continue-positive-material-trial-at-uniform-tile-2060",
-      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d.json",
-        "--plan-sha256",
-        "bad33e7d0761658da60d448db788672998f15975d1ee11f78240b4d587b82382",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H020-soft-free295-correct-from-accepted-first-step-and-measured-sources",
-      "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
-        "--plan-sha256",
-        "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H080-fixed-sync-return310-complete-403-tiles-and-correct-the-measured-field",
-      "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d.json",
-        "--plan-sha256",
-        "0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
+        "--request",
+        "{task}/parameters/read_a30_K81_M13_saddle_and_same_thickness_signed_pair_after_the_independent_continuation_4f20805d.json",
+        "--request-sha",
+        "be835ea5fa3f5473a9883c5ec5e827265355e8904f4cb681b817122789b0a158"
       ]
     }
   ]
