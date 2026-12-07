@@ -36,18 +36,45 @@ def interpolate(field, points):
     j = points*(n/(2*np.pi))
     i = np.floor(j).astype(np.int64)-3
     t = j-i
-    w = np.ones((len(j),8))
-    for k in range(8):
-        for h in range(8):
-            if h != k:
-                w[:,k] *= (t-h)/(k-h)
+    factors = t[:,None]-np.arange(8)
+    a = np.cumprod(factors,axis=1)
+    b = np.cumprod(factors[:,::-1],axis=1)[:,::-1]
+    w = np.ones_like(factors)
+    w[:,1:] *= a[:,:-1]
+    w[:,:-1] *= b[:,1:]
+    w /= np.array([-5040,720,-240,144,-144,240,-720,5040])
     return np.einsum('ij,ij...->i...',w,field[(i[:,None]+np.arange(8))%n])
+
+# The two narrow Gauss-angle transition zones, together with their translated characteristics,
+# receive extra stations by one fixed periodic change of independent coordinate.
+GAIN = 65.0
+left = np.pi/2-.12
+width = .04
+mean_weight = 1+GAIN*(.12-width/2)/(np.pi/2)
+def angle_map(angle,derivative=False):
+    whole = np.floor(angle/(np.pi/2)).astype(np.int64)
+    u = angle-whole*(np.pi/2)
+    u = np.where(whole%2==0,u,np.pi/2-u)
+    z = np.clip((u-left)/width,0.,1.)
+    rise = z**3*(10-15*z+6*z*z)
+    if derivative:
+        return (1+GAIN*rise)/mean_weight
+    integral = width*z**4*(2.5-3*z+z*z)+np.maximum(0.,u-left-width)
+    r = (u+GAIN*integral)/mean_weight
+    return whole*(np.pi/2)+np.where(whole%2==0,r,np.pi/2-r)
 
 def maxnorm(x):
     return float(np.linalg.norm(x,axis=-1).max())
 
 def solve(n):
-    x = np.arange(n)*2*np.pi/n
+    xi = np.arange(n)*2*np.pi/n
+    probe = np.linspace(0,2*np.pi,100001)
+    x = np.interp(xi,angle_map(probe),probe)
+    for _ in range(3):
+        x -= (angle_map(x)-xi)/angle_map(x,True)
+    dx_dxi = 1/angle_map(x,True)
+    assert abs(dx_dxi.mean()-1)<2e-8
+    spectral_filter = np.exp(-20*np.maximum(0.,(np.arange(n//2+1)/(n//2)-.70)/.30)**8)
     modes = np.arange(n//2+1)
     wave = (1j*modes).astype(complex)
     wave[-1] = 0
@@ -59,6 +86,8 @@ def solve(n):
     for _ in range(5):
         orig = np.clip(orig-(g['sol'](orig)[0]-quarter)/g['curvature'](orig)[0],0,g['qq'])
     initial = np.array([1/g['curvature'](orig)[0],np.zeros(n)])
+    print('actual initial reciprocal-coordinate quadrature',n,2*np.pi*(initial[0]*dx_dxi).mean()-period,
+          'minimum angle step',dx_dxi.min()*2*np.pi/n,flush=True)
     # State is flat for the RK stages: p,q then L,J,J',beta,axis x/y, followed by independent physical rays.
     offset = 2*n+6
     z = np.r_[initial.ravel(),[1.,1.,0.,0.,float(g['A']),height],inward_rays().ravel()]
@@ -69,36 +98,41 @@ def solve(n):
         (p,q),(length,J,j,beta,ax,ay),rays = parts(y)
         alpha = j/J
         C = q*q-(decay*p)**2
-        primitive = irfft(rfft(C)*inv,n=n)
+        primitive = irfft(rfft((C-(C*dx_dxi).mean())*dx_dxi)*inv,n=n)
         B = alpha*(primitive-primitive[0])
         return p,q,length,J,j,alpha,C,B,beta,rays
 
     def rhs(y,decay):
         p,q,length,J,j,alpha,C,B,beta,rays = partials(y,decay)
-        dx = irfft(rfft(np.stack([p,q]),axis=1)*wave,n=n,axis=1)
-        dp = -B*dx[0]-dx[1]/length+alpha*p*(1-C)
-        dq = -B*dx[1]-decay*decay*dx[0]/length-alpha*q*(1+C)
+        flux = np.stack([B*p+q/length,B*q+decay*decay*p/length])
+        divergence = irfft(rfft(flux,axis=1)*wave,n=n,axis=1)/dx_dxi
+        cmean = (C*dx_dxi).mean()
+        dp = -divergence[0]+alpha*p*(1-cmean)
+        dq = -divergence[1]-alpha*q*(1+cmean)
         xx = rays[:,0]
-        pp,qq,bb = interpolate(np.column_stack([p,q,B]),xx).T
+        pp,qq,bb = interpolate(np.column_stack([p,q,B]),angle_map(xx)).T
         m = qq/pp
         nn = qq*m-decay*decay*pp
         _,E,V,N = np.split(rays[:,1:],4,axis=1)
         raydot = np.column_stack([bb+qq/(length*pp),V,m[:,None]*N,nn[:,None]*N,
                                   -m[:,None]*E-nn[:,None]*V])
-        return np.r_[dp,dq,alpha*length*C.mean(),j,decay*decay*J,decay*decay*p[0],
+        return np.r_[dp,dq,alpha*length*cmean,j,decay*decay*J,decay*decay*p[0],
                      np.sin(beta),np.cos(beta),raydot.ravel()]
     def advance(start,until,y,d):
         v = start
         steps = 0
         while v < until-1.e-14:
             p,q,length,J,j,alpha,C,B,beta,rays = partials(y,d(v))
-            speed = max(.001,np.abs(B).max()+d(v)/length)
+            speed = max(.001,((np.abs(B)+d(v)/length)/dx_dxi).max())
             h = min(config['max_temporal_step'],.65*(2*np.pi/n)/speed,until-v)
             k1 = rhs(y,d(v))
             k2 = rhs(y+h*k1/2,d(v+h/2))
             k3 = rhs(y+h*k2/2,d(v+h/2))
             k4 = rhs(y+h*k3,d(v+h))
             y = y+h/6*(k1+2*k2+2*k3+k4)
+            # Filter only the top unresolved frequencies of the two conservative densities.
+            conserved = y[:2*n].reshape(2,n)*dx_dxi
+            y[:2*n] = (irfft(rfft(conserved,axis=1)*spectral_filter,n=n,axis=1)/dx_dxi).ravel()
             v += h
             steps += 1
             if not np.isfinite(y).all() or y[:n].min()<.25:
@@ -127,10 +161,10 @@ def solve(n):
             a[:,2,1] = L*qq
             a[:,0,3] = L*pp
             return a
-        a = conn(p,q)
+        a = conn(p,q)*dx_dxi[:,None,None]
         shift = np.exp(1j*modes*dx/2)
-        pm,qm = irfft(rfft(np.array([p,q]),axis=1)*shift,n=n,axis=1)
-        am = conn(pm,qm)
+        pm,qm,jmid = irfft(rfft(np.array([p,q,dx_dxi]),axis=1)*shift,n=n,axis=1)
+        am = conn(pm,qm)*jmid[:,None,None]
         ident = np.eye(4)
         k1 = a
         k2 = (ident+dx*k1/2)@am
@@ -139,13 +173,15 @@ def solve(n):
         a0 = np.array([[0,np.sin(beta),-np.cos(beta),blocks[4]],
                        [0,np.cos(beta),np.sin(beta),blocks[5]],[1,0,0,0],[0,0,0,1]])
         frames = a0@prefix(ident+dx/6*(k1+2*k2+2*k3+k4))
-        primitive = irfft(rfft(p)*inv,n=n)
-        native = (L/J)*(p.mean()*x+primitive-primitive[0])
-        actual_period = 2*np.pi*L*p.mean()/J
+        density = p*dx_dxi
+        primitive = irfft(rfft(density)*inv,n=n)
+        native = (L/J)*(density.mean()*xi+primitive-primitive[0])
+        actual_period = 2*np.pi*L*density.mean()/J
         # This inverse is computed independently of the evolved dx/dv material-ray equation.
         xx = CubicSpline(np.r_[native,actual_period],np.r_[x,2*np.pi])(s)
-        px,qx = interpolate(np.column_stack([p,q]),xx).T
-        fx = interpolate(frames[:-1,:3,:].reshape(n,12),xx).reshape(nray,3,4)
+        matxi = angle_map(xx)
+        px,qx = interpolate(np.column_stack([p,q]),matxi).T
+        fx = interpolate(frames[:-1,:3,:].reshape(n,12),matxi).reshape(nray,3,4)
         E,V,Ni,X = fx.transpose(2,0,1)
         k = 1/px
         m = qx/px
@@ -158,7 +194,7 @@ def solve(n):
         ds = 1j*np.arange(nray//2+1)*(2*np.pi/period)
         ds[-1] = 0
         er = irfft(rfft(np.stack([Xr,J*Er,Vr]),axis=1)*ds[None,:,None],n=nray,axis=1)-W[:,[1,3,4]].transpose(1,0,2)
-        qs = irfft(rfft(q)*wave,n=n)*J/(L*p)
+        qs = irfft(rfft(q)*wave,n=n)*J/(L*p*dx_dxi)
         first_focus = j*(1+q*q)-qs
         tight = -J/first_focus.min() if first_focus.min()<0 else np.inf
         jac_closure = float(np.max(np.abs(frames[-1]-a0)))
