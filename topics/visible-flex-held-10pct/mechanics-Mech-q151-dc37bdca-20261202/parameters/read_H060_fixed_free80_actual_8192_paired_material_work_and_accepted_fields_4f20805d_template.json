@@ -1,0 +1,22 @@
+{
+  "run_id": 47850693856,
+  "job_id": null,
+  "source_commit": "26f1050e4fc2296d556c5839537e9b0180adf65f",
+  "producer": [
+    "scripts/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+    "9012c6ed0871d467670c2100ae6b7cf89d668409588bd79196f0e4d63300f2b8"
+  ],
+  "producer_request": [
+    "parameters/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.json",
+    "448e45e68f2b0f92ffad04658d68d2c0f8b42f480858c7b61949715934d44afd"
+  ],
+  "producer_job": [
+    "parameters/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d_job.json",
+    "436e7e858b6f9a5e34cadea1c725184ab2269f21b0f5a96431834179a081694e"
+  ],
+  "earlier_reader": [
+    "scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py",
+    "9cd009878143b31244bba3f6a7d145132a39302d73be41d0210156ec590ba650"
+  ],
+  "archive": null
+}
