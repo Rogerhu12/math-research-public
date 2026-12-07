@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1236（已证明）** [相对单极原函数与固定向量扩张上的完整原平方来源](results/R1236-the-relative-primitive-and-the-complete-fixed-vector-extension-source.md)：R=D^(p−2)x 满足 dR=(Hx−K)η、R(T(t))=a_T(t)^p−Ha_T(t)。真实Serre流把R1235全t²项归还到固定E₀#、固定(y+xu)²及两次含竖直修正的整算子。全p-curvature最高项被原低阶零关系杀掉；无穷非零仍缺。
+
 - **R1235（已证明）** [同一固定椭圆族上保全原第三系数的两次整算子](results/R1235-two-integral-invariant-operators-on-one-fixed-deformation.md)：完整Fay三项合成全部尖点整的除以p² Eisenstein形式；在 E_t:y²=x³+tx+1 上恰读 t² 系数。原h₁,h₂零关系消去Hasse提升，得显式 L²D^(p−3) 原标记公式；真实非零性仍缺。
 
 - **R1234（已证明）** [第一层惰性扭点的完整非零代数迹与真实对数二阶矩](results/R1234-the-nonzero-first-tame-division-trace-and-the-actual-logarithmic-second-moment.md)：同一原二扭第三系数由完整E[p]代数迹Z_p读出；三个低权原Hecke值及根式非阿贝尔次数证明每个Z_p在特征零非零。完整ST单位depletion和分布误差给真正log²二阶矩。Z_p在无穷p的单位性仍缺，正p阶未排。
