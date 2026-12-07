@@ -1,0 +1,45 @@
+name: R940 interval enclosure of both exact disks in their common physical budget
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/r940-directed-inball-diameter-cross-rolling-and-all-four-focus-windows-for-the-separated-disks.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { mode: diameter, slab: 0, count: 1 }
+          - { mode: cross, slab: 0, count: 1 }
+          - { mode: focus, slab: 0, count: 8 }
+          - { mode: focus, slab: 1, count: 8 }
+          - { mode: focus, slab: 2, count: 8 }
+          - { mode: focus, slab: 3, count: 8 }
+          - { mode: focus, slab: 4, count: 8 }
+          - { mode: focus, slab: 5, count: 8 }
+          - { mode: focus, slab: 6, count: 8 }
+          - { mode: focus, slab: 7, count: 8 }
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Recover and compile the directed box checker
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/6255c4d1c58971e2184747f5afe2cab70e5be6b0 --jq .content | base64 -d > checker.cpp
+          test "$(git hash-object checker.cpp)" = 6255c4d1c58971e2184747f5afe2cab70e5be6b0
+          g++ -std=c++17 -O2 -fno-fast-math -ffp-contract=off checker.cpp -o checker
+      - name: Enclose every material point and its independent azimuth
+        run: |
+          mkdir enclosure
+          cd enclosure
+          ../checker ${{ matrix.mode }} ${{ matrix.slab }} ${{ matrix.count }} | tee summary.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-directed-positive-${{ matrix.mode }}-${{ matrix.slab }}-${{ github.run_id }}
+          path: enclosure/
+          if-no-files-found: warn
