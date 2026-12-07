@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-07 16:59 UTC。** 完整固定g闭族尚未得到，继续实际构造；已登记计算不重做，每结论即推。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-07 17:09 UTC。** 完整固定g闭族尚未得到，继续实际构造；已登记计算不重做，每结论即推。
 
 ## 同步、规则、验收
 
@@ -17,16 +17,16 @@ native **47834708849/J146682426254** 每20min真双partial pull；13:49 bootstra
 ## A root：真实整环F-only矩阵锥；Q联合入口仍开放
 
 目标F*e=λ(q_y)q*g_round，冻结λ且全局q可逆后给真固定g。旧290k20物步/498k六图/59Q步全部已存，不重。
-旧两log方向47849839854被多余单侧峰门拒，0接受、未测候选全KD；formal805a2452/art16075570495。新世界正图47864021253全正而双端λ log5.398425仍坏；formal34358244/art16077589406，原F未动，详情见正文。
+旧两log方向额外单侧门已删（805a2452）；新世界正图双端LP仍log5.398（34358244）。原工件/全部Hash沿归档，不重。
 
 ### 当前使用B的新完整540930点双硬芯物体
 
 整环核 **ee7251b16f882ab7158af7c1ecf0670c63215eea**，scripts/r940_exact_full_ring_arclength_area_metric_and_its_physical_adjoint.py；正式79de2737/688661ce。真共同(s,v)完整周积分给相对Gram=[[1,p],[p,p²+r²]]，max|log|=|log r|+acosh((1+p²+r²)/(2r))。整环前缀/均值/角相位全部微分，每work ring保256角；全XYZ可变真实材料纬圈。完整定义见正文，非固定圈类no-go。
 胶囊核 **a679f066320af8b4a4ce50a5f086a75be5790fdb**：G±rII/G−.04I全PSD、2|X|≤d、2|X−rN|+2r≤d、N·(C−projK C)>1e−5，K=[−3.16,3.16]ey；r=.1d+.001，d自由。全行进锥、clip导/伴随保真；改F后连续几何和panel须重付。
 driver r940_solve_the_complete_actual_physical_annuli_with_full_ring_metric_cones_and_a_free_initial_diameter.py；80轨道全XYZ场，列尺度用真covariant二阶去掉坐标假加速。全参数batch整环Jac与独立JVP/VJP比；全点|log|降+全有限几何+hard六迹+真面正才接受，保存每原始方向。
-首 **47871378978/J146811464011** 只在mask shape(2113,6)读取失败，**0审计/几何/方向/物步**。失败art16083041529/432B/SHA62bbcd8d68dfe1e9010c75085ba213422e86b003c686d3706eff44d724e81202。正确mask逐v行且s/ss/sv零，broadcast全角不改v/vv。
-修source **666cb83afb03d666fa141588fc6a037cc250c324 /164db0bef5193ce9c89dd072e7d153349c4f1657**。短host canonical-full-ring-physical-annuli.yml；触 **dd49879b2f682f92d1b65735fab211709867f75d →47873004246** 已实际in_progress，仅执行原未做链。
-cfg computations/20261207-first-complete-physical-annulus-solve-with-canonical-full-rings-and-free-initial-diameter.json。恢复下列B完整F/art16079922324与全mask/art16080369309，不重肩ODE/帽证/旧Q。全积分当前固定trapezoid，未付连续积分证。
+首47871378978只在row mask读取失败，0科学更新；432B回执保留。修源666cb83a/164db0be，触dd49879b，独立host canonical-full-ring-physical-annuli.yml。
+**47873004246/J146817227127完成216.943s、10真物步**；全log10.13494758→10.08729536，相对g20.14560451。全有限几何/hard6/1081856面过；d9.41539536、κ1.06054576、最小pencil.00038536。大步真曲率拒，需分清未入工作站/非线性。
+正式 **78c75d10/56e32c50**，十步全环物形记录。art **16083623718/105809773B/SHAb4fb05332f47770bf6d3cc76677d57c5cdfe122c953ce3ecc5992747a804b873**，member complete-actual-canonical-physical-annuli-with-both-exact-hard-cores.npz；十方向/base都存。**不重十步**。恢复末F+下列新Q作全联合；连续积分/新管/panel未付。
 
 ## B global：新完整双负肩／双正帽体与真C²图入口
 
@@ -37,7 +37,8 @@ cfg computations/20261207-first-complete-physical-annulus-solve-with-canonical-f
 mask shape2113×6，仅v依赖，s/ss/sv零、lower v已翻、极零。该Q全1081856面正、hardg≤7.8e−15，但全log10.13495；首次FFT前缀11104翻面已修，不重。
 DN正式fcfead56：旋转g两hard圆固定钟⇒异Fourier频DN正交；ε近必归一相关≤ε；shapeδΛ=2∫f II⁰(∇ui,∇uj)。实际 **47868531696** 三mesh相关−.0757→−.0726→−.07136、密度log范围1.232；art16080628115。P1非有向证明。
 全harmonic **47870343250/J146807792689**：Q_vertex全正、c12.0269937413、边钟误6.7e−16、64bin λ的P1log.689648。art **16080889556/7172772B/SHA6157cc57b9eb13087eafbe5c614735784ceb3f6fbf031334e3b85cdefa77f726**，member complete-physical-harmonic-two-boundary-welded-sphere-vertices.npz；只有顶点，非C²。
-当前source **29078e93/ec45fc26**，唯一触 **7fc93588e1d40853edfeff13f787ff28a4e80d2d**：世界紧支C4二次PU经真F六迹链式，肩解析J/梭帽显式逆锁hard全部2jets，真两端C² λ样条；返回全Q6/Gram/定向。0旧PDE或几何重跑，暂缓DN物形优化。后续root联合F/Q/λ，旧flat-only径基不能冒精确正帽。
+真C² Q已返 **47873922007/J146820434610**，源4ef11fb8/8cf3fb37。世界C4 PU/肩解析J/梭帽逆锁hard2jet，全1081856面与真导正，全log **.6171847094**，hard误<3e−14。
+art **16085160428/35582741B/SHA84d1baa4277c91e26f92c34af227a97346e01785344faad5b29e5559a395f65d**；member smooth-ambient-physical-harmonic-sphere-map-with-hard-two-jets.npz，存全Q6/两极/rowmask、c12.0269937413、logλ三次样条knots/coeff/η界[.3943410875663,2.933440704569]。边外真肩Jacobi/帽解析λ，root接联合；全连续图证仍欠。
 
 ## C exact：旧向内U严格退场，新整闭管的periodic Cauchy
 
@@ -58,4 +59,4 @@ DN正式fcfead56：旋转g两hard圆固定钟⇒异Fourier频DN正交；ε近必
 
 ## 紧接的实际工作
 
-收root **47873004246**的真全F锥；global触7fc93588/source29078e93供完整C² harmonic Q接口，exact价新闭非紧torus+周期Cauchy，cap真五片补环与自由初g。每新结论立即推且索引；H保持真同步。**18:45前续native双pull**。全部完成门达到前继续。
+root恢复十步末F+新C² Q作全F/Q/λ锥；global真DN法形与密度接口，exact价新闭非紧torus+周期Cauchy，cap真五片补环与自由初g。每新结论立即推且索引；H保持真同步。**18:45前续native双pull**。全部完成门达到前继续。
