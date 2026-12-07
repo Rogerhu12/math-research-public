@@ -125,3 +125,9 @@ R156第二补篇全文根/global双核，136²标准库证书及原Q17 142-state
 
 固定C非挠、与全R112 marked场独立，root/global双核全旧packet；原V的Frobenius阶界排原−I ray误读。R372全文归先并收紧固定例外支持。
 私库native actual pull至2281ef7a已成功，根同；GitHub评论secondary限流退避，稿件及提交号保留补发。首目标仍未证明，继续原source。
+
+
+### 2026-12-07 02:04 UTC — 原导类的整MW指数
+
+R157两mark已推3372d9df，literal rebase后读0748b62c、双README同；全文root/global核验。新R155补篇由原复形Smith块、AH整ideal及local Tate duality付准确L+v(jΓ)+t−1，finite-primary前件始终保留。
+旧H逐字归档至cross-ratio；GitHub评论限流时正文与SHA保留。继续两原实际单位的横向非幂，不以精确指数式代非消失。
