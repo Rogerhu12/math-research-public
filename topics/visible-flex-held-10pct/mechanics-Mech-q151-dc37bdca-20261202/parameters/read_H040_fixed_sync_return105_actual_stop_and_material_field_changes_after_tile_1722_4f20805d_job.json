@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722",
+  "script": "read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.json",
+    "--plan-sha256",
+    "322b25a8b72c67a4bbdb5968016365a8f9178b4026578396b60cb737dca55f8f",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
