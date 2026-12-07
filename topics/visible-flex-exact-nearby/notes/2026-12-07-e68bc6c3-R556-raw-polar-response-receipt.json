@@ -1,0 +1,67 @@
+{
+  "scope": "R556 actual nonlinear four-mode zero with prescribed irrational rotation; both genuine raw caps, all angular orders and all intermediate modes",
+  "baseState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "currentPositiveF": 0.00006489500000000001,
+  "caps": [
+    {
+      "side": "south",
+      "analyticNormFromPointwise": {
+        "all": 2.725920221541159,
+        "meanFree": 2.5237117314792514
+      },
+      "angularInput": 3.0123509944650317e-7,
+      "centerMove": 1.311042289347709e-9,
+      "curvatureChange": 3.0454028327524375e-7,
+      "curvatureTotal": 0.001194431232513901,
+      "annularNormalChange": 1.1055782528277644e-10,
+      "polarNormalChange": 5.89608324577315e-11,
+      "polarAngularNormalChange": 1.674678214411793e-10,
+      "currentPolarSlope": 0.056823846325231124,
+      "p0": 0.00006926957548722442,
+      "p1": 0.00010736963205096247,
+      "angularMultiplier": 0.00003311198993393885,
+      "derivativeMultiplier": 0.00001155180735560978,
+      "capD": 0.22591212432697308,
+      "constantMeanDerivative": 0.00015939682811196254,
+      "constantAngularDerivative": 4.2981251195956854e-8,
+      "fullRaw": 0.00015387031216226873,
+      "constantRaw": 1.1924592032008384e-9,
+      "Qbridge": 0.01825613807678619,
+      "logJacobianLoss": 0.006453505619975205,
+      "zeroTurnL2Squared": 12164.417616662164,
+      "nonmeanTraceSquared": 8.108404256842,
+      "relativeRaw": 0.0483552050849791,
+      "rawVersusNaturalPoissonExcess": 0.05081224144067018
+    },
+    {
+      "side": "north",
+      "analyticNormFromPointwise": {
+        "all": 2.725920221541159,
+        "meanFree": 2.5237117314792514
+      },
+      "angularInput": 5.109583209341886e-7,
+      "centerMove": 2.2043458546478493e-9,
+      "curvatureChange": 5.165640882873583e-7,
+      "curvatureTotal": 0.00014155642344270474,
+      "annularNormalChange": 2.766369954163802e-11,
+      "polarNormalChange": 1.789116287098084e-11,
+      "polarAngularNormalChange": 5.102519734901335e-11,
+      "currentPolarSlope": 0.022743216469155177,
+      "p0": 0.000007674598093169691,
+      "p1": 0.000009071621216738906,
+      "angularMultiplier": 0.0000057580715097650875,
+      "derivativeMultiplier": 9.753484153919325e-7,
+      "capD": 0.14351987295479632,
+      "constantMeanDerivative": 0.000028628172494940784,
+      "constantAngularDerivative": 7.719568123538384e-9,
+      "fullRaw": 0.000014620343990697323,
+      "constantRaw": 2.3660382140762123e-11,
+      "Qbridge": 0.006172781631774837,
+      "logJacobianLoss": 1.9250582902181783,
+      "zeroTurnL2Squared": 905523.9419844442,
+      "nonmeanTraceSquared": 8.108404256842,
+      "relativeRaw": 0.039638025143644035,
+      "rawVersusNaturalPoissonExcess": 0.04127404685048344
+    }
+  ]
+}
