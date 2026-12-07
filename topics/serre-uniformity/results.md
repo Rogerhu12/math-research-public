@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2070：三平原三次导子的近线性窗与全有理高度**：[R2070](results/R2070-nearly-linear-original-cubic-conductor-window-and-full-rational-height.md)。真实θ₃平、f≤p^{1−ε}时，全部p及所有原分母h(J)≪εp^{2−ε/4}log²p；裸角任意变化K和两类p，相对角K=M。真实整轴的ELMV表示数配同一群代数元Plancherel给多份同α秩零谱；有限处型域Gram行列式与物理首槽全嵌入范数支付完整分母。原整点D_K^{3/4}f≥p^{1−o}，每个固定K的该整数窗全排；任意分母仍仅在已有整性条件下排。全分母的真p深度为一且无另一ℓ≥p异常。K=M未排的非整点须logden≳p^{4/3}、h∼logden，孤立首层仍开。
+
 **去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
 
 - **R2069：原行列式三/四色单位、近二次整高度与第二层排除**：[R2069](results/R2069-determinant-cubic-and-quartic-units-near-quadratic-integral-height-and-depth-exclusions.md)。整J、任意变化K：p1mod3给h≪p²log³p/h₃+p logp，p1mod8给h≪p²log⁴p/(h₄/h₂)+p log²p；p5mod8保真实f=pD_K。真首常数在小域内吸收，四色消二次基本单位只付相对秩二。全深度P_E≤p^{2+o}、≥p深度和≤2；同K高层CM比较进一步在D_K≤cp⁴/log^{10}p（三色）或log^{12}p（四色）排p²层及同K另一ℓ≥p，固定K两类均只有首层。Shanks素数p=n²+3n+9时h≪p log³p，原D_K≤p^{2−ε}整支全排；任K也无第二≥p层。一般首层和一般分母仍开。

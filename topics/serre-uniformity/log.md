@@ -49,3 +49,14 @@ R2067已推15b949d0d45ce7f075e75acedd978346b46030d0。终端再次offline，正�
 同K二层以R2065保G≤144给h≳p⁴/(√D log²D)，与本条近二次上界比较；这是第二层非存在性，不是重记原旋转满出现。全变化K的logD上界是p²logp，依旧不压到完成所需的绝对范围。
 
 root公库在终端重置后03:56:33 UTC实际pull到dd38a0ea5fa2ac48835f489043902a0160b12db5，两README unchanged；覆盖height note 409后未完成的旧promisor pull。私库最后成功仍03:38:41到4fac2314bb3e06011b2ae416dc2a3591e7b0b6f6；后来一次private进程退出247，未记作成功。R2068已推1227ad3f8808d77bf32e4826f23fd4e73dc0f33b。本次逐字归档HANDOFF至R2068，所有未审源和真正原量词继续保留。
+
+
+## 2026-12-07 — R2070：近线性原三次导子与全部分母
+
+- **R2070：三平原三次导子的近线性窗与全有理高度**：[R2070](results/R2070-nearly-linear-original-cubic-conductor-window-and-full-rational-height.md)。真实θ₃平、f≤p^{1−ε}时，全部p及所有原分母h(J)≪εp^{2−ε/4}log²p；裸角任意变化K和两类p，相对角K=M。真实整轴的ELMV表示数配同一群代数元Plancherel给多份同α秩零谱；有限处型域Gram行列式与物理首槽全嵌入范数支付完整分母。原整点D_K^{3/4}f≥p^{1−o}，每个固定K的该整数窗全排；任意分母仍仅在已有整性条件下排。全分母的真p深度为一且无另一ℓ≥p异常。K=M未排的非整点须logden≳p^{4/3}、h∼logden，孤立首层仍开。
+
+冻结源e1c4827e85ed31248dabfc07cb3fade0b6f62b99及blob b19f2516bbe08699c1c07d86c54511d196f4778f已逐字根审。ELMV命题3.4刊本纸页270和作者版均亲核，不需本原/基本判别式，最大公共平方损失完整计入。第8节同一eX_rs e的有限群Plancherel、真双陪集大小和模p²整轴比较除去逐项p^{-3/2}误差；只需Gram核o(k)得D^{3/4}f门。第6节各q、各α和k个首频的S嵌入标签逐项不同，Δ_j只按实型域付范数，未多乘p。全部原分母计入h，单p仍未全排。
+
+既有只读工作流run47748038687/job146394242352的两段实际git pull --rebase origin main成功：公04:16:02 UTC至5676de9b0345c9cd869f68a337b19237b827d501，私04:16:07 UTC至1f18d8bb157821454670d83f996fd98752ce13e3；root读完整日志，两根/题README blobs不变。私QUEUE在该私库提交再读仍本会话进行中。global04:12:51实际公pull d16e0a3e97b0cae0e7da33890d7ef7452227db31两README不变。API读和触发不算pull。
+
+04:30:40 UTC首CAS（候选7bdcd973cf06faa4dcc077905f48aa22bdf8c4c9）因主线并发/UNKNOWN未落地；global04:31:13立即实际git pull --rebase origin main成功至5f50276b7b0beaf3153a55f84a780b480d75749e，两README blob不变，root据新头重建原子提交。
