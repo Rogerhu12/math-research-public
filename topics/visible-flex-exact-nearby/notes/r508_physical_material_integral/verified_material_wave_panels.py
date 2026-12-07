@@ -62,8 +62,9 @@ class WaveAngular:
             vals.append((v,q))
         return vals
 
-def price_cell(AF,trial,i,j,row,l,r,regime):
-    u,k,_,w=radial_fields(row,l,r);J=w*w
+def price_cell(AF,trial,i,j,row,l,r,regime,metric_values=None):
+    u,k,_,w=radial_fields(row,l,r) if metric_values is None else metric_values
+    J=w*w
     (v,a,aa,aaa),(p,pa,paa,_)=scalar_fields(AF,i,l,r,regime)
     v=v+Ball(0.,8.96e-11)
     q=acceleration(AF,i,l,r,regime)
