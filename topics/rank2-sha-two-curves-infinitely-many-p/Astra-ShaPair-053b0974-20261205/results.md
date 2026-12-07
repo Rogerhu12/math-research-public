@@ -213,3 +213,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第十七补篇：两原完整角函数的整留数读数、形式解与代数独立
 
 [完整证明](results/R57-seventeenth-supplement-residues-and-formal-primitives-of-the-two-original-functions.md)。真实 $g_+,\sigma g_+$ 的两个原留数行给 $M\delta_{ij}$；扩到真实辅助division点的兼容权消全部指定rational dilation coboundary。原完整双角函数的读数为 $M\delta_{ij}n_sn_\ell\bmod p^a$，精确aux深度时张成split rank2。原未平移两源另有整ordinary formal差分解；用有限轨道/ML构造并用不变多项式、Hasse偏导和极点树证明两个解在特征0及modp对几何函数域代数独立。没有把极点泛函、形式解或函数类非零认作指定 $V_j(O)$ 非零。
+
+
+### R57 第十八补篇：两个固定 genus ray 的大素因子
+
+[完整证明](results/R57-eighteenth-supplement-large-factors-in-the-two-fixed-genus-rays.md)。对 $1/2<\theta<1-e^{-1/4}/2$，两种符号分别有正比例 $q\asymp X$，附 $p>X^\theta$、精确一次 $p$-整除和真实 rank-one 条件；固定射线的 log mass 分割使用 Huxley BV 与 Hinz–Lodemann BT，全部高素数幂和大 inert ideal 都为 $o(X)$。排除大小 $X^\delta$ 的所有非零 rational MW 核向量，$4\delta<2\theta-1$。通过任意对数精度的异常集界与 Gaussian 格计数，同一 p 保留两种较长 sign 供给。该短范围的 signed Hecke 全局系数域次数至少4；Sturm 比较包括 ordinary $a_p$ 同余。短符号分别计数，不声称共 p；未证原周期非零。

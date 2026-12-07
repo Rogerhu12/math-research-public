@@ -1,5 +1,9 @@
 # 两条固定曲线的通常群：未决命题与已证接口
 
+## Short primes in each prescribed genus ray
+
+The [eighteenth supplement](results/R57-eighteenth-supplement-large-factors-in-the-two-fixed-genus-rays.md) proves a positive proportion of short auxiliary primes in either fixed sign separately: \(q\asymp X\), \(p>X^\theta\), \(q<p^{1/\theta}<p^2\), for \(1/2<\theta<1-e^{-1/4}/2\). On the visible original rational point span no nonzero coefficient vector of size at most \(X^\delta\) is locally zero, for \(4\delta<2\theta-1\). Each resulting study prime still has both longer-sign supplies of supplement sixteen. The short signs are not asserted to share a study prime. The associated signed level-32 newform has global coefficient field degree at least four; local ramification degree four is not asserted. Neither these bounds nor absence of short kernel vectors proves nonvanishing of the original marked period.
+
 ## 当前增量与全局缺口
 
 [R57第十六补篇](results/R57-sixteenth-supplement-joint-short-rank-one-admissible-primes.md)给几乎所有 split study p 同时两类短 rank-one 辅助素数及原 MW 非零局部像；所有同 sign 映射仍可共核。缺口清单的主命题未缩短：仍需原 compatible scalar 在某有限深非零，或证明真正 signed reciprocity 后取得对应非零 period。旧 genus 模型直接归先 c9 R17，不重复登记。

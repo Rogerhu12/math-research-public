@@ -1,5 +1,9 @@
 # Remaining work on the two original usual Tate–Shafarevich groups
 
+## Short primes in each prescribed genus ray
+
+The [eighteenth supplement](results/R57-eighteenth-supplement-large-factors-in-the-two-fixed-genus-rays.md) proves a positive proportion of short auxiliary primes in either fixed sign separately: \(q\asymp X\), \(p>X^\theta\), \(q<p^{1/\theta}<p^2\), for \(1/2<\theta<1-e^{-1/4}/2\). On the visible original rational point span no nonzero coefficient vector of size at most \(X^\delta\) is locally zero, for \(4\delta<2\theta-1\). Each resulting study prime still has both longer-sign supplies of supplement sixteen. The short signs are not asserted to share a study prime. The associated signed level-32 newform has global coefficient field degree at least four; local ramification degree four is not asserted. Neither these bounds nor absence of short kernel vectors proves nonvanishing of the original marked period.
+
 Both completion targets remain open. The complete preceding list, with every earlier equation, qualifier and source, is retained verbatim in [the previous open file](notes/open-through-small-cross-localizations-20261207.md). [GAPS.md](GAPS.md) retains the detailed original formulations. The published auxiliary results below do not count as original success primes.
 
 ## Current joint-prime result and the remaining original scalar
