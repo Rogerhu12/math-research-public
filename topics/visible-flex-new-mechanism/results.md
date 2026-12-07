@@ -122,3 +122,6 @@
 - [全球共形坐标、Möbius材料配准和原实算回执](notes/2026-12-07-whole-sphere-uniformization-separates-physical-shape-from-material-registration.md)：原47808381167完成27210新参考；续47811957698初图1翻面/末图0翻面，密度配准未执行，两端全网真实曲率均超原r=.433门。原物理场与全参考不重，续正图方向见HANDOFF。
 
 - [全角材料路径驱动的新 Enneper 厚初球](results/R940-a-route-driven-change-of-the-Enneper-cap-produces-a-new-certified-thick-initial-sphere-and-exposes-further-coupled-material-constraints.md)。34355 个有限代表经全空间整数覆盖转到整个解析硬盘，真 $C^2$ 初球 reach 至少 .4359、直径低于 4.346151；原八组三标数值通过，新增材料角仍给出障碍。
+
+- [One high rigid port and the full oval-base hard geometry](results/R940-a-high-single-circular-port-pays-the-hard-macroscopic-motion-against-an-oval-base-and-passes-the-ordered-hard-ball-tests.md)
+- [Whole single-port movie, both actual displacements, and the complete initial diameter](results/R940-one-complete-moving-tilted-port-over-an-oval-base-pays-both-congruence-amplitudes-and-the-actual-initial-diameter.md)
