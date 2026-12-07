@@ -125,6 +125,34 @@ def main():
                     vertex_weighted_rms=float(np.sqrt(np.sum(weight*((fit[:,0]-Z)**2).sum(1)))),
                     hard_six=np.max(np.abs(raw-W),axis=(0,2)).tolist(),regular_pole=J[0].tolist(),
                     uniform=info(J),vertices=info(fit),triangle_centers=info(test))
+        # Include the actually retained hard cap, ending at the .015 collar.
+        # The outer .030 row supplies the open buffer and is replaced by the fitted free disk.
+        retained_count=1+64*256+256
+        if len(Xhard)!=retained_count+256:raise ValueError(('hard material order',len(Xhard)))
+        capN=geometry(J)[1];HR=Nhard[1+64*256:retained_count]
+        NN=np.cross(WJ[:,1],WJ[:,2]);NN/=np.linalg.norm(NN,axis=1)[:,None]
+        aligned=float(np.mean(np.einsum('ij,ij->i',NN[::4],HR)))
+        orient=1 if aligned>0 else -1
+        X=np.r_[Xhard[:retained_count],J[:,0]];N=np.r_[Nhard[:retained_count],orient*capN]
+        required=.782;inside=X-required*N;outside=X+required*N
+        # Inclusive contacts at the same hard point give exactly zero artificial margin.
+        tp=cKDTree(X);oe=cKDTree(outside)
+        result['signed_rim_normal_alignment']=aligned
+        result['finite_ordinary_out_distance']=float(tp.query(outside)[0].min())
+        result['finite_ordinary_in_distance']=float(tp.query(inside)[0].min())
+        result['finite_opposite_center_distance']=float(oe.query(inside)[0].min())
+        verts=X[ConvexHull(X).vertices];centered=inside[ConvexHull(inside).vertices]
+        from scipy.spatial.distance import cdist
+        def diameter(P):
+            return max(float(cdist(part,P).max()) for part in np.array_split(P,max(1,(len(P)+119)//120)))
+        result['finite_diameter']=diameter(verts)
+        result['finite_inside_ball_diameter']=diameter(centered)+2*required
+        # Audit the material edge vectors on the complete recovered triangulation.
+        ref=Z[tri[:,1:]]-Z[tri[:,0,None]]
+        target=fit[tri[:,1:],0]-fit[tri[:,0,None],0]
+        lens=np.linalg.norm(ref,axis=2)
+        result['largest_reference_edge_length']=float(lens.max())
+        result['relative_edge_error_peak']=float(np.max(abs(np.linalg.norm(target,axis=2)/lens-1)))
         rows.append(result);key=f'cartesian-whole-free-cap-{n}'
         np.savez_compressed(out/(key+'.npz'),uv=sample,six=J,coeff=C,affine=aff,L=L,spans=n,hard=W,
                             hard_fixed_circle=raw,material_vertex_output=fit,independent_triangle_output=test)
