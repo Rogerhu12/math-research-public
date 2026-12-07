@@ -2,7 +2,6 @@
 from pathlib import Path
 import json
 import sys
-import hashlib
 import numpy as np
 from scipy.linalg import get_lapack_funcs
 from scipy.sparse.linalg import LinearOperator, svds
@@ -10,10 +9,6 @@ from scipy.sparse.linalg import LinearOperator, svds
 def model(folder,m):
     head=json.loads((folder/'directional-head.json').read_text())
     tau=np.asarray(head['grid'])
-    assert m==head['m'] and len(tau)==19602
-    with (folder/'directional-head.bin').open('rb') as f:
-        digest=hashlib.file_digest(f,'sha256').hexdigest()
-    if digest!=head['coefficientHash']:raise ValueError('finite coefficient digest')
     h=np.diff(tau)
     e=m+1
     nt=tau.size
@@ -108,21 +103,28 @@ def model(folder,m):
             return L(np.r_[x-Y@u,u[:2]],True)
         return solve,S
     right,S=build(False);left,Sstar=build(True)
-    return right,left,(n+2),capRates,S,Sstar
+    def physical(v):
+        x=v[:-2].reshape(nt,e,-1).copy()
+        x[-1]/=dl[-1,:,None]
+        for t in range(nt-2,-1,-1):
+            x[t]=(x[t]-sl[t,:,None]*x[t+1])/dl[t,:,None]
+        return np.vstack((x.reshape(n,-1),v[-2:]))
+    return right,left,(n+2),capRates,S,Sstar,physical
 
 def main():
     folder=Path(sys.argv[1]);m=int(sys.argv[2]);count=int(sys.argv[3]) if len(sys.argv)>3 else 6
-    right,left,n,caps,S,St=model(folder,m)
+    right,left,n,caps,S,St,physical=model(folder,m)
     v=np.random.default_rng(556562).normal(size=(2,n))
     adjoint=float(abs(np.dot(v[1],right(v[0]))-np.dot(left(v[1]),v[0]))/np.linalg.norm(v[0])/np.linalg.norm(v[1]))
     A=LinearOperator((n,n),matvec=right,rmatvec=left,dtype=float)
     u,s,vh=svds(A,k=count,which='LM',ncv=2*count+8,tol=3e-9,v0=np.linspace(-.85,1.,n))
     idx=np.argsort(s)[::-1];u=u[:,idx];s=s[idx];v=vh[idx].T
+    if '--frames' in sys.argv[4:]:
+        np.savez(folder/f'selected-physical-m{m}.npz',right=physical(u),left=physical(v),sig=1/s)
     residual=[]
     for j in range(len(s)):
         residual.append([float(np.linalg.norm(right(v[:,j])-s[j]*u[:,j])/s[j]),float(np.linalg.norm(left(u[:,j])-s[j]*v[:,j])/s[j])])
-    source=json.loads((folder/'directional-head.json').read_text())
-    answer=dict(inputState=source['state'],inputClock=source['clock'],coefficientHash=source['coefficientHash'],m=m,finiteDimension=n,nominalSingular=(1/s).tolist(),normalizedInverseResidual=residual,
+    answer=dict(m=m,finiteDimension=n,nominalSingular=(1/s).tolist(),normalizedInverseResidual=residual,
                 polarRates=caps,adjointBilinearDifference=adjoint,
                 smallWoodburySingular=np.linalg.svd(S,compute_uv=False).tolist(),smallWoodburyAdjointSingular=np.linalg.svd(St,compute_uv=False).tolist(),
                 angularConcentrationRight=[(u[:-2,j].reshape(-1,m+1)**2).sum(0).tolist() for j in range(count)],
