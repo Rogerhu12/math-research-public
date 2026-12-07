@@ -344,3 +344,7 @@ L391–400
 第369批首答采用604个实收控制。偏航约束、腰指开力与端部切力的口径见[运行记录](RUN_LOG.md)及[工程报告](REPORT.md)。
 
 [through-369]: https://github.com/Rogerhu12/math-research-public/blob/9e7d5080dc83d50426348b603593de00e0696fd8/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md
+
+## 第371批：只读取新鞍、复用已验井
+
+[入口](scripts/read_a30_K81_M15_saddle_and_signed_pair_with_the_received_minimum_4f20805d.py)3104 B／SHA `9851fdf463fea5096063831276e74f3bec2d2e0e7ab992bb3e7d1e84ddd2433c`；[参数](parameters/read_a30_K81_M15_saddle_and_signed_pair_with_the_received_minimum_4f20805d.json)3326 B／`1a17e27c34740f91be627e162c04f4b455705c156f7f6bc8407a738cbf94342f`；[具体作业](parameters/read_a30_K81_M15_saddle_and_signed_pair_with_the_received_minimum_4f20805d_job.json)。原15778 B配对读取器、同母场与M13基准的SHA均不变。只下载16066719727鞍档。minimum角色先走原空档身份校验，再逐字段复用364的实际井；写出时返回其原commit/path/bytes/SHA，原井文件不复制到新目录。鞍追踪与主结果仍完整保存。两源分别取鞍减井，空间分母用新M15同一量，源分母用G5同一量；不把井的全负反力区间改写为严格零根。
