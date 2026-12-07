@@ -1,0 +1,25 @@
+# Full periodic Hopf development on two extended shoulder metrics
+
+The incoming Enneper disk has radius 23/20 in its polynomial parameter and center principal curvatures of magnitude 2. The lower receiver is the full radius-1/4 flat polar disk at height −2.5. This experiment used two different exact functions P(s), respectively obtained by lengthening the 5.8 and 6.2 input-clock Hermite angular means in the interior. The true radial lengths are 6.2717252925879 and 6.6167570440417. The latter includes an explicit oscillating curvature tail accumulating at the planar edge. The construction changes the intrinsic metric relative to either original Hermite angular mean.
+
+The unknown was a periodic real mean curvature with five even angular modes up to 8 and a cubic radial basis. The program eliminated both ends of every linear Codazzi transport in the direction in which its exponential decays. It also imposed the lifted tangent angle on both reflection meridians as linear constraints. It then minimized the pointwise Gauss residual, both curvature excesses and the physical positions at the two reflected meridians. Finally it developed each meridian as a spatial Darboux frame, differentiating the frame twice with respect to the material angle. These spatial derivatives give the six actual traces even when the prescribed tensors fail to integrate.
+
+| Measured quantity | First metric | Second metric |
+|---|---:|---:|
+| Physical radial length | 6.2717253 | 6.6167570 |
+| Coarse linear endpoint and angle residual | 5.6e−16 | 4.6e−16 |
+| Independent normalized linear residual | .012150 | .014493 |
+| Independent Gauss peak | 3.63236 | 3.51240 |
+| Maximum position error at the actual receiving rim | 5.84095 | 6.17862 |
+| Maximum circumferential derivative mismatch with P times the transported tangent | 21.5763 | 22.2902 |
+| Peak actual Gram error | 7537.77 | 8047.87 |
+| Actual principal curvature range | −3924.69 to 8053.64 | −1565.92 to 1803.53 |
+| Smallest opposite-center gap at radius .49 | −.97623 | −.97220 |
+
+The two true spatial returns fail the hard pose, common metric and normal tube. Their small coarse linear residuals do not extend to a closed shoulder. Full fields and constraint matrices are preserved in artifact 16026677535, 2,752,232 bytes, SHA-256 7cf1383054426b48501ae66fa641ca10aaa2be5177b471f165e90a4f1c454735. The first spatial field has 1,390,777 bytes, SHA-256 c90dc367f58132e1b8b04536f5cbe590d3badf3b462af25b32908cf4c6add51a. The second has 1,391,843 bytes, SHA-256 a9156609edd84f05fffb94091a7f1d204834ba8a68853e94370d35c4fb1d62e8. Run 47742881246, job 146377924995, source c0dcc87367d30508e90679a4fff967e00d956619, config e6097557dffafbad993e94ace2e4735ff88f010e.
+
+A separate whole-surface test explains why additional curvature optimization on either of these exact metrics cannot produce the required closed sphere. For a compact embedded C² sphere of diameter D and reach at least r=D/10, the open double tube has volume 2rA+(8π/3)r³ by the normal-coordinate Jacobian and Gauss–Bonnet. This holds by using widths strictly below the reach and passing to the limit. Its diameter is at most D+2r=12r. The Euclidean isodiametric inequality gives A≤(428π/3)r². For a surface containing the given donor disk, its center curvature forces r≤1/2, so A≤107π/3<112.051. This test treats the entire closed metric, including the donor and polar disk. A static perturbation of the lower planar disk used as a material landmark only raises the area relative to the planar spanning disk for that circumference.
+
+Run 47743504458, job 146379913475, proved total areas exceeding 130.86412270 and 142.35253679 using only the first 90% of the two shoulder clocks, the whole disk and the lower planar area. On 180 rational Bernstein cells per metric the proof uses a lower bound for P times a lower bound for increment of true radial arclength. The last 10% of clock already carries more than 0.4 radial length, so the second profile's oscillatory terminal replacement is disjoint from the charged cells. Both exact metrics are thereby excluded independent of the chosen mean-curvature basis, the discretization or the pose fit. Replacing the one-ppm equality by the two-metric relative area inequality changes the budget by less than 0.001 and preserves both strict gaps, provided the actual donor disk and polar boundary are retained and diameter/reach gates hold.
+
+For two new, more compact profiles with respective true lengths 6.2 and 6.45, the same run encloses P in [1/4,83/25], intrinsic |K| below 1.625496 and 2.082262 and total areas 84.7847503556 and 85.9918170119. Both have the full original endpoint radial metric two-jets and clear the preceding area and signed turning necessities. These are different fixed metric inputs, each specified by six rational radial nodes. Their three-dimensional realizations remain to be found. Exact parameters, bounds, and cell prices are stored in artifact 16025839887, 4644 bytes, SHA-256 e57a7ed9326229347ff89880b0d75393bece30b64ad075aaad742122a176ac72. Source 55d80f05fe1bcd1f37081a64f272be7cf2402630, config 7aaebfedd251396d0ece56d5d2d31a7c46bdbe20.
