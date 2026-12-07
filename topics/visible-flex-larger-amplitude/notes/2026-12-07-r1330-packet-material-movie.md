@@ -76,4 +76,23 @@ Source SHA256 identities are respectively
 `434bca1a2baa03bdc069c6845f1f953cb2bd35a6110c7bcb2a460e8fd4a6ef90`
 and
 `ed252dfe4a6e5fac0172ce70ba76b12863a1b2f0da70a2555d6f4f8a82e68fe9`.
-The full public run has been prepared from these complete sources; no returned public numerical result is asserted here. The remaining obligations are one candidate's uniform Gram error, fixed-entire-metric refinement, full geometry and same-material mesh delivery.
+The normal public run from these complete sources has now returned; its actual outcome is recorded below. The remaining obligations are one candidate's uniform Gram error, fixed-entire-metric refinement, full geometry and same-material mesh delivery.
+
+## Completed public run: four grids and 49 phases
+
+The normal zero-control run [47759903911](https://github.com/Rogerhu12/math-research-public/actions/runs/47759903911), job 146431714119, completed on 2026-12-07 at 06:01 UTC. All scientific output was read. The actual partial checkout and pull read source commit `91177d771115d2efeeeb06fa272e1daf9e49827f`; the immediate root/topic/definition README difference was empty. The parent archive and both complete packets were authenticated, and the actual ABI compiled successfully.
+
+The four grids were 124 by 49, 195 by 97, 251 by 145 and 297 by 193. The largest material inversion residual was 4.779e−13. Nine static iterations selected factor .75 using the prescribed three grids. At that stage the unused-grid peak was .0037892307417965935 and its sampled curvature–diameter product was 9.999071971246657.
+
+Nine dynamic iterations then used the specified nine training phases; two selected a zero step. The independent final 49-phase audit returned:
+
+| Grid | Peak before dynamic correction | Final peak | Final sampled C D |
+|---|---:|---:|---:|
+| Training A | .003765961727336365 | .003765026753071708 | 9.998267315709702 |
+| Training B | .003768749796830946 | .0037659766378254243 | 9.998446399201280 |
+| Validation | .003790222401716476 | .0038167806402761065 | 9.998537426778654 |
+| Independent | .0037892307417968876 | .0038212456086239165 | 9.999737926649704 |
+
+The final independent samples had $C=3.8920589022097527$ and centered $D=2.569266852814653$. The printed global multiplier coefficient diagnostic was .9997071436792737. These finite numerical values do not certify a new whole-body tube. The dynamic training improvement failed to carry to the independent grids, so this returned candidate is not a successful common-metric improvement.
+
+The uploaded runtime artifact is 16033856878, named `r1330-packet-material-movie`, size 12050 bytes. Its uploader and metadata both report ZIP SHA256 `029e881ff25e407e7b3b59acf7238995eef606ee377aa20048c8da21160782d0`. It contains both complete control arrays, observations, the full numerical log and source/read identities. This receipt reads the completed log and archive metadata; it does not claim an independent local ZIP download during the host outage. The source, parameters and failed outcome are retained while the next design changes the high angular world/chart space.
