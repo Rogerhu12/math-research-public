@@ -23,7 +23,7 @@ def kw_derivative(checkpoint):
     # |chi|=1, chi'=0 at both turning neighborhoods.
     return 2.001*out
 
-def observe(AF,i,side,row,t0,t1,with_forcing=False):
+def observe(AF,i,side,row,t0,t1,with_forcing=False,background=None):
     eps=1-2*side;root=Ball.endpoints(*row['root'])
     get=lambda k:[Ball.endpoints(*a) for a in row[k]]
     K=get('kap');kap=J(*K[:3]);kp=J(K[1],2*K[2],3*K[3]);zk=kap.sqrt()
@@ -41,6 +41,10 @@ def observe(AF,i,side,row,t0,t1,with_forcing=False):
             v=v+((tau-6.)*l/140+(l*l)/280)*a-(l*l)*b/2520
             p=p+l*a/140
         vv.append(v);pp.append(p);qq.append(pol(cf,x))
+    if background:
+        vv=[f+background(0,j) for j,f in enumerate(vv)]
+        pp=[f+background(1,j) for j,f in enumerate(pp)]
+        qq=[f+background(2,j) for j,f in enumerate(qq)]
     v=vv[0]+Ball(0.,CSTAR);a=vv[1];p=pp[0];w2=w*w;W=v*2-(p*p+a*a)/w2;rt=W.sqrt()
     C=(vv[2]+u*p)/w2-1;S=(qq[0]-u*p)/w2-1;M=(pp[1]-u*a)/w2
     de=S*C-M*M;F=de-k*W/w2;Q=-w*C/rt;G=p*de*2/(W*C)-u;Hh=(p*M+a*C)*(-2)/W;T=R+t*G

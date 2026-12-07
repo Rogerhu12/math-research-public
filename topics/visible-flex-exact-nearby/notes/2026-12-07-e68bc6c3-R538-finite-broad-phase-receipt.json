@@ -1,0 +1,45 @@
+{
+  "sourceState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "gridSha256": "1d00a75586aacc966e2b68397de7844e396fc2ae42fffde61c4eb0488ab5d57f",
+  "wholeBulkAndShell": {
+    "gridCells": 7594,
+    "wideIntersectedCells": 119,
+    "broadLowerCurvaturePerInwardDistance": 2.0043527232546605,
+    "broadUpperSlope": 2.271612786583007,
+    "fixedMetricFifthOrderTrialMiddle": 0.0001371881974032202,
+    "profiles": [
+      {
+        "m": 3,
+        "absoluteParameter": 4.346666e-7,
+        "maxCoefficientChange": 1.0564635091284409e-10,
+        "principal": 5157.400266319769,
+        "other": 91.29395992620869,
+        "broadFullChange": 5248.694227295717
+      },
+      {
+        "m": 7,
+        "absoluteParameter": 7.301401e-7,
+        "maxCoefficientChange": 1.7746161594197706e-10,
+        "principal": 9166.892106196507,
+        "other": 91.68194281812187,
+        "broadFullChange": 9258.574050866344
+      },
+      {
+        "m": "entire rectangle",
+        "absoluteParameter": 0.000001,
+        "maxCoefficientChange": 2.4305145816112466e-10,
+        "principal": 13551.603907531002,
+        "other": 93.39571387331223,
+        "broadFullChange": 13644.999624133314
+      }
+    ]
+  },
+  "rootQuintic": {
+    "angles": 512,
+    "rootCells": 16,
+    "actualFiniteFieldChangeAtEndpoint": [
+      0.0000017576247448421675,
+      0.0000023888105785980132
+    ]
+  }
+}
