@@ -1,0 +1,111 @@
+name: Visible exact full material Wronskian at angular index ten
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-whole-material-wave-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r487-whole-material-wave-e68-20261207
+  cancel-in-progress: false
+jobs:
+  scalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Enclose every closed radial panel and all material angular frequencies
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        shell: bash
+        run: |
+          set -euo pipefail
+          notes=topics/visible-flex-exact-nearby/notes
+          source_dir="$notes/r508_physical_material_integral"
+          output_dir="$RUNNER_TEMP/material-dual"
+          mkdir -p "$output_dir"/{input,clock,results}
+          gh run download 47685692130 --name r487-final-27cddce-86e3bde-47685692130 --dir "$output_dir/input" --repo "$GITHUB_REPOSITORY"
+          gh run download 47712306600 --name r487-actual-material-sections-47712306600 --dir "$output_dir/clock" --repo "$GITHUB_REPOSITORY"
+          node --max-old-space-size=4500 "$source_dir/physical-time-input.mjs" "$output_dir/input/physical-input.v8" "$output_dir/input" --jets-only
+          node "$source_dir/directional_clock.mjs" "$output_dir/input/meta.json" "$output_dir/input/metric6.json" 6
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009714893/zip" > "$output_dir/metric.zip"
+          unzip -q "$output_dir/metric.zip" -d "$output_dir/actual-metric"
+          radial_model=$(find "$output_dir/actual-metric" -type f -name metric.ndjson -print -quit)
+          test -f "$radial_model"
+          cp "$radial_model" "$output_dir/input/metric.ndjson"
+          cp "$(dirname "$radial_model")/roots.json" "$output_dir/input/roots.json"
+          pilot="$notes/2026-12-07-e68bc6c3-amplitude-complete-material-pilot-receipt.json"
+          export MATERIAL_INPUT="$output_dir/input" MATERIAL_NOTES="$notes" MATERIAL_CLOCK="$output_dir/clock" MATERIAL_TRIAL="$output_dir/trial" MATERIAL_SRC="$source_dir"
+          python - <<'PY'
+          import os,sys
+          from pathlib import Path
+          sys.path.insert(0,os.environ['MATERIAL_SRC'])
+          from material_mobius_wave_design import PolynomialWave,polynomial_probe
+          d,n,k,t=[Path(os.environ['MATERIAL_'+a]) for a in ['INPUT','NOTES','CLOCK','TRIAL']]
+          m=PolynomialWave(d,d/'metric6.json',1536,-1.0058324694667465e-11)
+          lab=m.label(n,k)
+          for s in (0,1):
+              polynomial_probe(m,lab,s,10,268,start_panel=len(m.clock)+1,trial_dir=t)
+          PY
+          if ! python - "$pilot" "$output_dir/trial" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          r=json.loads(Path(sys.argv[1]).read_text())['observations']
+          def sha(f):
+              with f.open('rb') as h:
+                  return hashlib.file_digest(h,'sha256').hexdigest()
+          sys.exit(int(any(sha(Path(sys.argv[2])/r[3+s]['wave'])!=r[3+s]['sha256'] for s in (0,1))))
+          PY
+          then
+            python "$source_dir/verified_material_wave_endpoint.py" "$output_dir/input" "$output_dir/trial/j10-cut268-side0.bin" "$output_dir/trial/j10-cut268-side1.bin" "$output_dir/results/new-endpoint.json" --cut 268 --nodes 2048
+          fi
+          check_stamp=$(date +%s)
+          parts=2
+          processes=()
+          for side in 0 1; do
+            for part in 0 1; do
+              python "$source_dir/whole_material_wronskian.py" "$output_dir/input" "$output_dir/trial/j10-cut268-side$side.bin" "$pilot" "$output_dir/results/part-$side-$part.json" --side "$side" --part "$part" --parts "$parts" --cut 268 --nodes 2048 &
+              processes+=("$!")
+            done
+          done
+          while jobs -pr | read -r first; do
+            if (( $(date +%s) - check_stamp > 2400 )); then
+              git pull --rebase --no-stat origin main
+              test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+              test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+              check_stamp=$(date +%s)
+            fi
+            sleep 20
+          done
+          for pid in "${processes[@]}"; do wait "$pid"; done
+          python "$source_dir/material_wronskian_collect.py" "$output_dir/results" "$pilot" "$output_dir/results/final.json"
+      - name: Retain the short full material-wave certificates
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: material-complete-wronskian-${{ github.run_id }}
+          path: ${{ runner.temp }}/material-dual/results/*.json
+          retention-days: 2
