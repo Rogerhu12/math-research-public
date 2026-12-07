@@ -1,0 +1,12 @@
+{
+  "source_script": "scripts/r940_prove_the_whole_space_radius_of_the_registered_asymmetric_long_cap_using_integer_primal_and_dual_witnesses.py",
+  "source_git_blob": "caf7c89493eace9df961915e7fb6e9b3410651c8",
+  "dependency_blobs": {
+    "scripts/r940_classify_every_spatial_cube_of_the_unequal_radius_wells_cap_with_exact_asymmetric_primal_and_dual_bounds.cpp": "9a473a9d87b802e53781e2493f282859c66861c0",
+    "scripts/r940_evaluate_the_actual_unequal_inside_and_outside_radius_envelope_and_its_regular_boundary.cpp": "f6fe0bb6a062a9f23f815a32ad125af53a9457e4"
+  },
+  "archive_bytes": 5838345,
+  "archive_sha256": "0cbc06e8ecc9d57953e872242e5ef6fe63cbc43bf55afa1427dd86eab19837d3",
+  "Q": 6553600,
+  "definition": "Exact asymmetric Ri=181/200,Ro=199/200, shrink=181/380. Complete finite initial body, retained actual float input, and a separate conditional source-distribution transfer; enumerate every zero-candidate cube with rigorous upper/lower envelopes."
+}
