@@ -49,3 +49,9 @@ root直接核arXiv作者页仅v1与BT正式出版记录；依题README，标注�
 R2117正文d7750e2e/blob0a07f3ff已推ae870d23；22:52:16 actual pull读d7750e2e62f37a6c99031b69ec7901146652d0c5，两README无变。open改写前逐字存through-R2117-half-points，完成标准未放宽。 native再重置后22:55:46公库actual pull读ca11fa85be81aec83ecd8544104bd1590b45c8f4，两README未变；私库另由job147047832311实际pull运行中，未虚报。
 
 2026-12-07 22:58:13 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADea4b68d06e8b241fcdedde5e7283e866b71b4931；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+## 2026-12-07 UTC — 整个范数族与无界二号域
+
+**R2116补充：整个范数族与无界二号域**（已证明）：[完整证明](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)。两个固定标记素处任意$t$都给pole或1728接触，同一Gaussian/Eisenstein真实四次角色统一处理；第一标给固定有限候选$r$，第二标的双CM射线同时剔除额外候选，剩余有限指定集由同一全支撑三次范数矛盾排尽。$2$处同一下降作用控制全部奇素，$7$处真迹2排$K=\mathbf Q\sqrt{-3D}$，故$D$沿素数进程无界仍只剩M再被排。允许任意额外分母、整J及任多估值一接触；每个允许的非CM原点全部$r>37$满射。一般J不满足这些范数/局部条件时仍留。
+root全文核d89c496b/61dbd648；R21B/R294真原p列、Gaussian两枝、共同det射线像、2处全部奇模和7迹均付。新覆盖是同一范数族的任意标记价及任意分母，一般输入量词保留。
+rank1输入修正已推90069eb4，CM正文a321cbf6；22:58:13 actual pull读ea4b68d06e8b241fcdedde5e7283e866b71b4931，两README未变。H/open改写前逐字存through-rank-one-input-correction，继续真实支撑二类及变K六次反向。

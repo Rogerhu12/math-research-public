@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2116补充：整个范数族与无界二号域**（已证明）：[完整证明](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)。两个固定标记素处任意$t$都给pole或1728接触，同一Gaussian/Eisenstein真实四次角色统一处理；第一标给固定有限候选$r$，第二标的双CM射线同时剔除额外候选，剩余有限指定集由同一全支撑三次范数矛盾排尽。$2$处同一下降作用控制全部奇素，$7$处真迹2排$K=\mathbf Q\sqrt{-3D}$，故$D$沿素数进程无界仍只剩M再被排。允许任意额外分母、整J及任多估值一接触；每个允许的非CM原点全部$r>37$满射。一般J不满足这些范数/局部条件时仍留。
+
 **秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。须付真rank1上界及分母，单$p$部分整除不能自动变为实数大小。
 
 - **R2117：原个别半点界与真实二类**（已证明）：[完整证明](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)。若$P_-$可二除，必$u$平方且每个$\ell^e\Vert v$满足$\ell^e\le15\sqrt u+63v/\ell^e$；另一点交换端点。失败时指定$\xi_\pm=z^2\pm z+1$给非零二类，平方端点且$w\ge8$时普通未歧，$w\ge9$及明确极点分裂条件给标记，双类独立且在真实匹配靶上进$\mathrm{Sel}_2$。$u=1$任支撑完美幂的可半点$v$属于绝对有效有限集，由固定二次多项式的Schinzel–Tijdeman Cor1，未枚举且不宣阈值小于37。相应类群/Selmer小条件排匹配，接R2114四次界；任大非匹配R及测试相容仍留。

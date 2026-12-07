@@ -2,15 +2,19 @@
 
 ## 会话与完成标准
 
-Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，持续全部原任务。** 完成仅为全部非CM E/Q的绝对异常素界，或完整无界异常反例族。根README全部18条、题README及接手来源已读；root写正式证明和五元，global专职全局，其他agents写notes。旧结论不重做，全部未付量词继续有效。改写前H逐字在[本次H档](HANDOFF-archive-2026-12-07-through-R2116-two-poles.md)、open在[本次开放档](open-archive-2026-12-07-through-R2116-two-poles.md)；内链此前全部档案，完整证明见results索引。
+Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，持续全部原任务。** 完成仅为全部非CM E/Q的绝对异常素界，或完整无界异常反例族。根README全部18条、题README及接手来源已读；root写正式证明和五元，global专职全局，其他agents写notes。旧结论不重做，全部未付量词继续有效。改写前H逐字在[本次H档](HANDOFF-archive-2026-12-07-through-rank-one-input-correction.md)、open在[本次开放档](open-archive-2026-12-07-through-rank-one-input-correction.md)；内链此前全部档案，完整证明见results索引。
 
-最新root公库actual pull：2026-12-07 22:46:14 UTC，读HEAD86ec06b73a872653f0bd72bee1eb927eb223a335，随后推768351526991474678993f213663ffcc9fcda33b。前一次22:46:00读b34ecd60be1b03c4b95603d9181bdabc25c64df7，push非ff后立即rebase再推成功。根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，差异空。私库最近成功root actual pull为22:30:06，读0cc50a375cfcf0835b55b6f118a3f541720e61df，根f91824ac60d4bc6180e9920d249caacfde83f714、QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21仍本会话进行中；重建后的私库pull连续45秒超时，正在退避重试，不能虚报成功。下一双库actual pull目标≤23:20 UTC，私库硬间隔≤23:30。
+最新root公库actual pull：2026-12-07 22:58:13 UTC，已读HEADea4b68d06e8b241fcdedde5e7283e866b71b4931，随后推90069eb461a85d07ac525d5dc54f7c97bc49af38。根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，diff空。私库最近成功仍22:30:06读0cc50a375cfcf0835b55b6f118a3f541720e61df，根f91824ac60d4bc6180e9920d249caacfde83f714、QUEUE 28f4f7454f964cbe717eb592ed14087d037cec21进行中；原生240秒重试与Actions job147047832311私pull均运行，未虚报成功。私库下次成功目标≤23:20、硬间隔23:30。
 
 每pull检查README，变化只读diff并照新规矩，已读HEAD记H。每条完整结论立即五元推；nonff或mutation error后actual pull --rebase再推到成功，不force。原p扫描DONE含983/run47187329247，禁止重跑扩样；固定证明证书可。单md<100KB、H<10KB、open尽量<30KB；数学美元分隔。根LOG不动，每轮本题log≤5非空行，多次pull回执合并一行。可重算数据只留脚本/参数/run/hash；token只CLI/env，不进文件提交或回复。
 
 22:41 native再次502且/dev/shm重置，V8缓存仍在；现公部分clone /dev/shm/serre-root-2258、私 /dev/shm/serre-private-root-2258，helper /dev/shm/serre-publish.py。公重建22:42:59 actual pull读e8c6f31947cf8323334d5e41a1ed4fb9e268f29d，两README未变。此前21:54–22:28中断/Actions实际双pull回执及全部恢复记录在H档，不重复运行扫描。
 
 ## 最新完整结论
+
+**R2116补充：整个范数族与无界二号域**（已证明）：[完整证明](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)。两个固定标记素处任意$t$都给pole或1728接触，同一Gaussian/Eisenstein真实四次角色统一处理；第一标给固定有限候选$r$，第二标的双CM射线同时剔除额外候选，剩余有限指定集由同一全支撑三次范数矛盾排尽。$2$处同一下降作用控制全部奇素，$7$处真迹2排$K=\mathbf Q\sqrt{-3D}$，故$D$沿素数进程无界仍只剩M再被排。允许任意额外分母、整J及任多估值一接触；每个允许的非CM原点全部$r>37$满射。一般J不满足这些范数/局部条件时仍留。
+
+root全文读d89c496b/61dbd648的16948字符；两局部型、共det双ray的残域满射与有限坏值计数、2处全odd同下降和7处真迹均直接核。原p列已亲读R21B/R294.4–.5及§4切向符号。本条不需新预印本或数值扫描。
 
 **秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。须付真rank1上界及分母，单$p$部分整除不能自动变为实数大小。
 
@@ -28,8 +32,8 @@ R2115自扭Brauer/权重、Runge、统一缺层、极点三深、一cube首层�
 
 ## 正在推进
 
-1. kummer全t/任分母及变大二sign域稿已推d89c496b58a5f4d93b5d51c1c8887eb2952e5749，blob61dbd6483cc26cd413f4e2a1260714c5a49e2665，16957B，notes/2026-12-08-a-norm-pencil-with-arbitrary-denominators-and-an-unbounded-two-division-sign-field.md。root全文已读并逐式核：两标各为pole或1728接触，双CM ray只共同det约束，有限额外r由第二标排，2处全odd惯性/7迹2锁K=M。已直接读R21B及R294.4–.5/§4，p处χ_b支持也含原p，方向切向固定。准备独立正式补充；仍只是范数族，不是一般全J。
-2. height4bdb224a初始半点+ST现正式R2117。新增固定E₀:y²=x³+3x的奇阶必要条件、Perucca正密度及固定指数高亏格覆盖源a9d095b5f15ba794ce603b103f6bbd32c73a4296/blob7e050c6e2ff7f17cfe4edc3c68ccb0693f42a9e2，15744B，同一notes路径；待root读新增节。优先接小系数广义Fermat以给全p半点反向，不能循环用Serre一致性。
+1. kummer全t/任分母及变大二sign源d89c496b/61dbd648现正式补充。下一稿为每个预定k内原w的相对范数证书、明确非薄w像和有限并不穷尽机制，native稿bc600e86待完整root读；不能将w非薄说成J非薄，更不能当全题完成。
+2. height4bdb224a初始半点+ST现正式R2117。新增固定E₀:y²=x³+3x的奇阶必要条件、Perucca正密度及固定指数高亏格覆盖源a9d095b5f15ba794ce603b103f6bbd32c73a4296/blob7e050c6e2ff7f17cfe4edc3c68ccb0693f42a9e2，15744B，同一notes路径；待root读新增节。三二次型补充ca11fa85/22db37e3全文已root读，正定质量H≤9√3 V₋₂²和三种筛后支撑有效界待正式；BBG2013 Th2.1/2.3主原文已读。固定E₀的真q^p升阶必要条件仍在推导。
 3. global从已发表Kolyvagin/Gross–Zagier/BF重建rank1上界，须处理真分母；同时继续变K、原theta/指定等型类群/孤立p反向输入。邻ℓ-isogeny可修成真genus2反辛Jacobian，但R2115归一Brauer沿此仍零；无真消费者不另记完成。反圆分惰pole当地项可增长，活动素在原χ类群本已零，不能伪扣维数。
 4. c7d6d4f7模四首脱/精确sf旧覆盖核对及R2113真Wε_K^e反向非零、八线/单因子/七母接口继续。
 

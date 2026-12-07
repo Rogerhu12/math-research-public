@@ -4,13 +4,13 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
-改写前全文见[最新开放档](open-archive-2026-12-07-through-R2117-half-points.md)及其旧档链；所有未付量词保留。
+改写前全文见[最新开放档](open-archive-2026-12-07-through-rank-one-input-correction.md)及其旧档链；所有未付量词保留。
 
 ## 当前必须保留的输入
 
 [R2117个别半点与真实二类](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)已付主导素幂门、普通/标记二类、真实匹配靶的双Selmer类，以及端点一时任支撑完美幂半点的绝对有效有限性。仍须处理半点不被排除、二进深度未满足、实际类群/Selmer足够大及非匹配任大R；未枚举的有效阈值不等于首p已排。
 
-[R2116](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)已排指定两pole的全支撑字符不相容原族；无指定pole、无共同消去字符或全部真实标签/辛型相容的原$J$仍留，列满秩本身不判总相容。
+[R2116全参数补充](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)已把明确范数族扩至任意分母、整J及无界二号域D；两标各为pole/1728均由同一四次角色排除全部r>37。一般J仍可能不满足该范数条件、有限局部条件或双标；列满秩只阻止单消去字符，真实二元/辛型约束仍在。
 
 [R2112同一CM靶的大小与二三下降](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付Weyl、rank0大小、二三下降及解析rank1判定。**rank1大小排除撤回**：[缺口](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX无库内完整证明，须付真Sha上界及分母；原条件和相容输入保留。
 
@@ -18,7 +18,7 @@
 
 共同幂在原分点塔亦无第三条一般截面，专化跳秩仍开。原三下降只有$t\ge N$及至多一维的粗核下界；非零Selmer/Sha不排异常p，一般指数、浅层和任大相容R仍留。R2115低亏格/tautological门已闭，原高亏格/非tautological消费者及全族变p Brauer界仍缺，固定p/K不够。完整证明均见results。
 
-R2113的双parity尖型包、中央零及高度二择已付，完整范围见正式正文。仍缺指定原θ的反向非消失：大Δ时每个CM有向旗的θ加权和可能抵消，普通类数平均或升p标记不支付此门。旧小Δ实窗不重计；真深2/另一大p只迫全SC系统承载原点，不消孤立大p。
+R2113原指定系统检测已付。仍缺指定原θ的反向非消失：大Δ时每个CM有向旗的θ加权和可能抵消，普通类数平均或升p标记不支付此门。旧小Δ实窗不重计；真深2/另一大p只迫全SC系统承载原点，不消孤立大p。
 
 R2095模四补充已付全正平方c₄的P_all²≲ε(R₊W₄)^(1+ε)；共M、分母四次行的全部极点已从界中消失，仍须处理R₊任大。无有理半点给真实m2，不能再保留该支m3/4为未付；sfuv>1旧已付不重计。指定F₂的普通类数偶性成立于原负平方模型平方uv，却本身不是排点；一般三歧参数仅用m2，不擅延精确L/F判别式。
 
@@ -54,7 +54,7 @@ R2109虽给每个固定奇二挠分歧支撑的正密度单极点集，及单点
 
 R2108在正平方c4的两接触任意剩余上付全层：同一K、真裂极点pⁿ≤2√q+1(M为√q+1)，709极点全37。2或3|ab只能出现62固定非CM的SS素，O(X³ᐟ⁴)仍不排孤立大p；ab素6则只迫同一个0/1728的全P⁴接触，不能混用非CM计数。任大极点与这两CM接触继续保留。
 
-R2107在全部primitive短式把所有真实pⁿ同时比到同一有理CM同源类，并在A9x²两行得到全P²同一相位，已排x=±5rʰ任r/h/互素B及>.9906充分常数竖族。Gaussian已空坐标不重复；一般primitive两个任变系数、一般不可primitive化的扭类仍留。twice-odd全族原p只属固定j1296的SS集，零密度不是孤立大p的排除。
+R2107同一CM比较及所列全排支已付。一般primitive两个任变系数、不可primitive化扭类仍留；twice-odd的固定j1296 SS集零密度不排孤立大p，已空Gaussian坐标不重计。
 
 R2106把正平方c4的任一接触m或m−1728n在6外立方或四次、以及全部整J完整排除，原K仅i/M；ab素6时另容任一a±b指定九个平方自由核。剩余该类只能p2mod3、非整，且每个接触都不满足6外立方或四次条件，选中参数接触也不满足指定核条件。负平方c4其它未付支和一般c4平方类继续保留。
 
