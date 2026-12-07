@@ -276,3 +276,5 @@
 - [五个严格凸空间方向的实际接受步和独立几何复核](notes/2026-12-07-five-strictly-convex-world-directions-move-the-whole-rolling-torus-with-all-current-geometry-rows.md)。
 - [双平筒同模环面九时实场与独立面积密度差](results/R940-two-independent-physical-layouts-price-the-registered-metric-and-area-moments-of-the-complete-period-controlled-torus.md)。
 - [弯脊半径全窗的严格厚度以及两套独立高阶调和试场](results/R940-all-spine-radii-in-the-marked-period-search-have-a-global-reach-margin-and-the-independent-Dirichlet-fields-narrow-the-period-brackets.md)。
+
+- [Complete two-disk adjoint pressure, a sufficient zero-defect stationarity condition, and four accepted finite physical shape steps](results/R940-two-global-adjoint-potentials-give-the-full-physical-shape-pressure-and-a-zero-defect-stationarity-criterion.md)
