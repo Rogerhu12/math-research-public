@@ -147,3 +147,146 @@ $$
  \quad\text{in characteristic }p.                               \tag{9}
 $$
 Indeed the underlying differential is $(A+Bt^2)dt/P(t)=\sum c_r\,dt/(t-r)$. Cartier replaces each residue $c_r$ by its $p$th root. In an integral strict coordinate agreeing with $z$ through the required degrees, the indicated coefficient is the $p$th power of the coefficient of degree two of this Cartier image. Since $t(z)=z+(a/6)z^3+O(z^5)$, the degree-two coefficient of $(dt/dz)/(t-r)$ is $-r^{-3}-(a/2)r^{-1}$. This proves (9). The first row of (8), its determinant, and the horizontal nonvanishing of any original Selmer test do not follow from this last Cartier computation.
+
+
+## Evaluation of the two polynomial ends
+
+In fact both end coefficients in (8) agree identically with the fixed pair on the simultaneous reciprocal ray. This evaluation uses all the marks of each divisor. We give a direct proof to determine whether (8) supplies an additional horizontal congruence.
+
+First, $W_2(0)=f_{p-3}$ in the residue field: by coefficient extraction it is $[t^{p-1}]JT^2=[t^{p-3}]J(I(t)/t)^2$, and the last equals $[t^{p-3}]J(I(t)/t)^{-(p-2)}$ by Frobenius to this order. The proper part of $W_2$ at zero is $-Z/D^2$, where
+$$
+ Z=\sum_i m_i v_i^2/u_i.
+$$
+Here and below in the fixed sums $u_i,v_i$ have **already** been permuted by the fixed Frobenius on the tame coefficient field. Thus
+$$
+ D^2\mathsf A=Z+D^2 f_{p-3}.                                      \tag{10}
+$$
+
+On the elliptic quartic $C$ use $x=(1+y)/(2t^2)+a/12$ and $y_C=(\partial_z x)/2$, where $y^2=P(t)$. Thus the short Weierstrass expansions begin $x=z^{-2}+O(z^2)$ and $y_C=-z^{-3}+O(z)$. In characteristic $p$ choose the unique odd rational function $S$ with only pole $O$ and principal part $Y^{-p}$ in the strict LT coordinate. Existence is the genus-one principal-parts criterion (the residue against the invariant differential $dY$ is zero), and oddness fixes the additive constant. Then $DS=k$ is constant, since its derivative has no pole, and $k\ne0$: otherwise $S$ would be a $p$th power whose root has a single simple pole. Consequently
+$$
+ S=Y^{-p}+kY+O(Y^p).
+$$
+For any fixed prime-to-$p$ torsion point $Q\ne O$ one has $S(Q)=a_Q^p$, where $a_Q$ is its algebraic completed Weierstrass zeta value. Here the equality is after good reduction and concerns this same normalization. Indeed, for fixed $Q$, compare $S(P+Q)-S(P)-S(Q)$ with $((y_C(P)-y_C(Q))/(x(P)-x(Q)))^p$. At $P=O,-Q$ their principal parts coincide. Translation has the same strict parameter centered at each pole; the simple poles of the slope have coefficients $-1,+1$, and Frobenius removes all other negative terms. The constant term at the origin is zero on both sides. This proves the equality of rational functions and hence the $p$th-power Weierstrass zeta addition formula for $S$. On a fixed torsion subgroup the difference $S(Q)-a_Q^p$ is additive, hence zero. To see this directly even at the omitted inverse pair, use oddness, use the tangent slope for doubling, and sum the addition formula for successive multiples of each point; the order is prime to $p$. For the points of order two both values are zero.
+
+The established [four-branch primitive](2026-12-07-the-entire-high-quartic-coefficient-as-one-normal-derivative.md) gives $2k=\Delta D$. For an independent coefficient check, $S=\partial_z^{p-2}x$ since its leading coefficient is $(-1)^{p-2}(p-1)!=1$ and all other negative Laurent terms vanish. Thus $k=\partial_z^{p-1}x=-[t^{p-1}]xH_0$ at the origin, the last equality being the Cartier residue of $x\,dt/y$ (the pole of $x$ is of order two and $z=Y+O(Y^q)$). For an elementary scalar verification put $N=(p-1)/2$, $c^2=b$, and write $P_n$ for the Legendre polynomial. The even coefficient $h_{2n}=[t^{2n}]H_0=c^nP_n(-a/(2c))$. Now $h_{p-1}=0$ at this point and its $a$-derivative is $D$. The standard Legendre recurrence and derivative identity give $(N+1)P_{N+1}(x)=(x^2-1)P_N'(x)$ at a root of $P_N$. Thus $h_{p+1}=-\Delta D/(2(N+1))=-\Delta D$, and $[t^{p-1}]xH_0=h_{p+1}/2$, proving $2k=\Delta D$. This is also the one-pole scalar $c_p$ of the four-branch primitive: its value on each tame point is $a_Q^p$, and the four-branch identity for $T/y^p$ gives $T/y^p=S(2P-B)/(\Delta D)$, where $B=(0,-1)$. Both functions have poles of order at most $p$ on the four preimages of $B$. This last equality also follows directly by matching their principal parts, as in the cited proof; differentiating yields $2k=\Delta D$.
+
+The unique odd Faber function with sole principal part $Y^{-(p-2)}$ is exactly
+$$
+ F_{p-2}=\frac{S^3-3Sx^p-2y_C^p}{3k^2}.
+$$
+Indeed the powers $Y^{-3p}$ and all terms linear in $S-Y^{-p}$ cancel, leaving the sole negative term $3k^2 Y^{2-p}$; $x=Y^{-2}+O(Y^2)$ and $y_C=-Y^{-3}+O(Y)$ to the required orders. Oddness removes the constant. The global residue theorem on $C$ applied to $F_{p-2}\,d\log\Phi$ therefore gives
+$$
+ D^2 f_{p-3}=-\frac4{3\Delta^2}
+   \sum_{P\ \mathrm{in\ the\ original\ signed\ divisor}}
+           m_P\bigl(a_P^3-3a_P x(P)-2y_C(P)\bigr)^p .              \tag{11}
+$$
+In particular this value is a reduction of a fixed algebraic number on each fixed Frobenius ray. The expression inside the power is six times the quadratic coefficient of the completed Kronecker function at the indicated torsion point; it cannot simply be replaced by the second normal derivative of the central mass.
+
+To compare with $A_0$, work in characteristic zero on one Frobenius-conjugate old fiber. Its two points on $C$ are $P,P'=B-P$, with common coordinate $u$ and opposite square roots $y,-y$. Both multiplicities are $m_i$. With $A_*=a_{2P-B}$ one has $v_i=-y A_*/\Delta$ by the original flat-mark formula. Indeed $dt/dz=y$ and the fixed-normalized period derivative gives $I_a-\partial_a z=A_*/\Delta$ at the marked point. Put $x_B=-a/6$. A direct differentiation gives $y_C(P)=-(x(P)-x_B)/u$. The Weierstrass addition formula for $a$ now gives
+$$
+ a_P+a_{P'}=1/u,\qquad
+ a_P-a_{P'}=A_*+(u^{-1}+au/2)/y .
+$$
+One can obtain the first equality by adding $-P$ and $B$; the second uses the slope $(y_C(P)+y_C(P'))/(x(P)-x(P'))$ when adding $P,-P'$. Thus, writing $S_3(P)=a_P^3-3a_Px(P)-2y_C(P)$, ordinary expansion yields
+$$
+ S_3(P)+S_3(P')
+   =\frac3{4u}\left(A_*^2-\frac{u(a+2bu^2)A_*}{y}
+                         +\frac{u^2\Delta}{4y^2}\right).           \tag{12}
+$$
+Here $x(P)+x(P')=u^{-2}+a/6$, $x(P)-x(P')=y/u^2$, and $(a+2bu^2)^2-4bP(u)=\Delta$.
+
+To compute $A_0$ directly from (6), put $x_0=r^2$ and $\eta_r=r'/r=-1/(2(a+2bx_0))$. Pair the opposite marks in $2L_r$. In the sum over all $i$ their net expression is
+$$
+ \sum_i m_i\,\frac{u_i(v_i^2+\eta_r^2x_0)-2\eta_r x_0v_i}
+                         {u_i^2-x_0}.
+$$
+Use $bx_0^2=-1-ax_0$, $\eta_r^2=1/(4\Delta)$ and $(u^2-x_0)^{-1}=(bu^2+a+bx_0)/P(u)$. Reading its constant and linear coefficients in $x_0$ gives
+$$
+\begin{aligned}
+ A_0&=\sum_i\frac{m_i}{P(u_i)}
+  \left\{u_i(bu_i^2+a)v_i^2-\frac{u_i}{4\Delta}
+                       -\frac{(2bu_i^2+a)v_i}{\Delta}\right\},\\
+ B_0&=b\sum_i\frac{m_i}{P(u_i)}
+  \left\{u_i v_i^2+\frac{u_i^3}{4\Delta}
+                       -\frac{(2+au_i^2)v_i}{\Delta}\right\}.
+\end{aligned}
+$$
+Subtract $Z=\sum m_i v_i^2/u_i$ from $A_0$ and substitute $v_i=-y_i A_*/\Delta$. For each individual fiber the difference is $-4m_i(S_3(P)+S_3(P'))/(3\Delta^2)$ by (12). Frobenius on the old coordinates is already included in $u_i,v_i$ here, so comparison with (11) gives
+$$
+ D^2 f_{p-3}=A_0-Z,\qquad D^2\mathsf A=A_0 .                       \tag{13}
+$$
+
+For the reciprocal pair write $C_0=c^p$ in the residue field (or use the corresponding fixed automorphism of $c$ in characteristic zero), so $C_0^2=b$. Mark and branch coordinates on the other source are $u^\#=1/(C_0u),\, v^\#=-v/(C_0u^2),\,r^\#=1/(C_0r)$, with $\eta_{r^\#}=-\eta_r$. The exact reciprocal identity is
+$$
+ 2L_r+2C_0r^2 L_{r^\#}^{\,\#}
+   =Z+r^2 Z_3,\qquad Z_3=\sum_i m_i v_i^2/u_i^3 .
+$$
+Indeed the summand on the left is
+$$
+ m_i\{(v_i-\eta_r r)^2-r(rv_i-\eta_r u_i^2)^2/u_i^3\}/(u_i-r).
+$$
+Its degree-one part in $r$ has signed sums of $(v_i/u_i)^2$, $v_i/u_i$, and $1$, all zero by negation. The displayed constant and quadratic terms remain. Equating coefficients gives $A_0+C_0^{-1}B_0^\#=Z$ for each source. By (13) and the unsimplified end $\mathsf B=-C_0 f_{p-3,\#}$ this implies
+$$
+ D^2\mathsf B=B_0.                                                  \tag{14}
+$$
+Thus each of the two columns on the right of (8) is identically compensated on the indicated simultaneous reciprocal ray. Testing invertibility of its $2$ by $2$ coefficient matrix could not give an extra bad-prime restriction there. The complete integral Selmer and Gauss–Manin inequalities above it, including the native coefficient of index $p-1$, retain their stated consequences. This closes these two particular reductions without proving the required infinitude of primes.
+
+
+### Finite strips of reciprocal Laurent coefficients
+
+The formula underlying (11) treats every bounded strip just below a fixed positive multiple of $p$. For fixed integers $d_0\ge1$ and $b_0\ge0$, define in characteristic zero the fixed polynomials in a variable $A$ with elliptic meromorphic coefficients on $C$
+$$
+ K_j(Z,A)=[W^{j-1}]e^{(A-\zeta(Z))W}
+                 \frac{\sigma(Z+W)}{\sigma(Z)\sigma(W)},\qquad j\ge1,
+$$
+and put $\zeta_c(Z)=\zeta(Z)-A_C Z$, with $A_C=9d/4$ for this curve. These coefficients are polynomials over the fixed coefficient field in $A,x(Z),y_C(Z)$ and the Weierstrass invariants, by the Taylor series of the logarithm of sigma. Their only geometric pole is at $O$. Let $\mathscr D$ be invariant differentiation on the elliptic coefficients with $\mathscr D A=-x-A_C$. Set
+$$
+ H_{d_0,b_0}=\frac{(-1)^{d_0-1}}{(d_0-1)!}
+                 \mathscr D^{d_0-1} K_{b_0+1}.
+$$
+For every fixed such pair and all sufficiently large inert primes,
+$$
+ k^{b_0} f_{d_0p-b_0-1}
+ =-b_0!\sum_{P}m_P H_{d_0,b_0}(P,a_P)^p \pmod p .               \tag{15}
+$$
+The sufficiently large threshold may depend on both fixed integers. No uniform conclusion for a strip growing with $p$ or for positive excess above $d_0p$ is asserted.
+
+Here is the precision needed in the single-pole primitive. Write $s_j=[Y^{jp}]S$ for $j\ge1$; all its nonconstant regular coefficients outside degrees divisible by $p$ consist of $kY$. Write $b_j=[Z^j]\zeta_c(Z)$. For any fixed bound $d_1$, for all sufficiently large inert primes and $1\le j\le d_1$ one has $s_j=b_j^p$. Indeed the fixed rational function
+$$
+ H_\delta(P)=a_{[\delta]P}-\bar\delta a_P
+        =\zeta_c(\delta Z)-\bar\delta\zeta_c(Z),\qquad \delta=\sqrt{-7},
+$$
+was established explicitly in [the fixed complementary scalar](2026-12-07-the-fixed-complementary-scalar-and-the-third-quartic-coefficient.md). The identity $S([\delta]P)-\delta S(P)=H_\delta(P)^p$ follows from the zeta addition law just proved: the difference is additive (first on a Zariski-dense family of prime-to-$p$ torsion points, or directly from the two addition laws), hence is zero. More concretely its values agree on every tame torsion point over $\overline{\mathbf F}_p$: for each such point lift its prime-to-$p$ order étale-locally and apply the finite addition identity there. In the strict coordinate $[\delta]Y=\delta Y+O(Y^q)$. The negative $p$th-power monomial can change only beyond degree $p(q-2)$ under this replacement. Through degrees $d_1p<q$ the remaining terms are unaffected. Comparing $Y^{jp}$ gives
+$$
+ (\bar\delta^j-\delta)s_j
+     =([Z^j]H_\delta)^p=(\bar\delta^j-\delta)b_j^p.
+$$
+The fixed denominator $\bar\delta^j-\delta$ is nonzero (also for $j=1$), and its prime factors can be excluded. Only finitely many coefficients of the characteristic-zero Laurent expansion are used.
+
+For the needed principal part, work first in characteristic zero with a separate additive variable $U=A-\zeta_c(Z)$. At $Z=0$ the kernel $\sigma(Z+W)/(\sigma(Z)\sigma(W))$ has sole negative term $1/Z$ independent of $W$. Its Laurent expansion after multiplication by $e^{(U-A_C Z)W}$ shows that $K_{b_0+1}(Z,\zeta_c(Z)+U)$ has sole polar term $U^{b_0}/(b_0! Z)$. Acting by $\mathscr D$ holds $U$ fixed. Therefore the sole polar term of $H_{d_0,b_0}$ in these variables is $U^{b_0}/(b_0! Z^{d_0})$. Reduce the polynomial $H_{d_0,b_0}$, evaluate its coefficients at $(x(P)^p,y_C(P)^p)$ using Frobenius also on the fixed coefficients, and set $A=S(P)$. In the Laurent expansion put $Z=Y^p$. The finitely many expansions required for negative terms are legal after excluding their fixed denominators: $x(Y),y_C(Y)$ agree with their characteristic-zero invariant expansions in all these bounded degrees before raising to $p$, since $\ell(Y)=Y+O(Y^q)$. The primitive estimate with $d_1>d_0+b_0+2$ gives $U=kY+O(Y^{(d_0+1)p})$ to the required precision. All unretained terms are regular. This gives the single principal part $k^{b_0}Y^{b_0-d_0p}/b_0!$ and no poles away from $O$. Adding a constant to the Faber function has no effect on the marked sum because $\sum m_P=0$. Applying the residue theorem as in (11) proves (15). It accounts, in particular, for all fixed small negative offsets from $2p$ or $3p$ in a future higher-window comparison. Additional $p$-adic digits and the full $p^2$-scale windows require their own arguments.
+
+## Polynomial ends of the next window and the regularization range
+
+For the cubic section $W_3=C_{p-1}(JT^3)$ the proper part is $-D^{-3}\sum_i m_i v_i^3/(u-u_i)$. Its polynomial part has the form $A_3u+B_3u^3$. Indeed $J$ is even, $T$ is odd, and $T$ has degree at most $2p-1$; at infinity $J=O(t^{-4})$ by the reciprocal central mass. Thus the possible nonnegative degrees after applying $C_{p-1}$ are the displayed two. Irrespective of a full cubic-window evaluation, both coefficients have finite-Frobenius descriptions after multiplication by $D^3$.
+
+In the notation of the preceding section let $C_0=c^p$. We have $T(1/(ct))=-C_0^{-1}t^{-2p}T(t)$. This follows by differentiating both sides, since $P(1/(ct))=P(t)/(c^2t^4)$; neither Laurent polynomial has a degree divisible by $p$, so the integration constant in $k(t^p)$ is zero. The pullback compatibility of the Cartier operator on differentials (here coefficients are not conjugated in $C_{p-1}$) gives, for any fixed $j$,
+$$
+ W_{j,+}(1/(C_0u))=(-1)^{j+1}C_0^{1-j}u^{2-2j}\,W_{j,-}(u).
+$$
+Indeed pull back $JT^jdt$ first and use that $t^{-2pj}$ is a $p$th power. Looking at the leading $u^{-3}$ for $j=3$ gives $B_{3,+}=C_0 W_{3,-}'(0)$, and conversely. Also
+$$
+ W_3'(0)=[t^{2p-1}]JT^3=f_{2p-4}-3g_1 f_{p-3}\pmod p,
+ \qquad Dg_1=\kappa .
+$$
+In fact $Y=T+g_1t^p+O(t^{2p+1})$, since $t^p$ is the only odd positive $p$-divisible degree below $2p$, and $Y=I(t)$ through all these orders. In Lagrange inversion for $f_{2p-4}$ the factor multiplying $JI(t)^3$ is $(I(t)/t)^{-2p}$, whose nonconstant terms start at $2p$. Any potential nonintegral coefficient from degrees $p^2-1$ onward is beyond the truncation. The analogous identity for $f_{p-3}$ was proved above. Finally $A_3=W_3'(0)-D^{-3}\sum_i m_i v_i^3/u_i^2$ by the proper fraction. Formula (15) with $(d_0,b_0)=(2,3),(1,2)$ and $2k=\Delta D$ now yields the stated finite-Frobenius evaluations of both ends.
+
+The regularization of $Z(z)=\zeta(2z-z_B)+\zeta(z_B)-2A_Cz$ needs removal of only its $z^p$ coefficient in any **fixed** range of degrees below $C_1p$ for $p$ sufficiently large depending on $C_1$. Indeed $Z'=-2x_C(2z-z_B)-2A_C$, whose associated differential on $C$ has at most double poles with zero residues. Its Cartier image is therefore holomorphic, hence a scalar multiple of the invariant differential. For $2\le i\le C_1$ its coefficient of degree $i-1$ in the strict coordinate vanishes modulo $p$. Since the strict and invariant coordinates agree below degree $q$, this says that $[z^{ip-1}]Z'$ is divisible by $p$. The loss on integration by $ip$ is one, so $[z^{ip}]Z$ is integral. The other required coefficients are integral by ordinary differentiation and integration. Integration in the residue field still permits additional terms in degrees divisible by $p$; this argument does not determine their integral coefficients.
+
+For reference the characteristic-zero recurrence for the higher proper parts is also exact. Put $U_j=H_0^{j-1}\sum_i m_i(v-v_i)^j/(t-u_i)$, so $U_0=F_z,\ U_1=\nabla F$, and write $L(z)=d'd+2ad/\Delta+z/(4\Delta)$. For every $j\ge2$,
+$$
+ \partial_z U_j=(\nabla+j d'+(j-1)2a/\Delta)U_{j-1}
+ -(j-1)L(z)U_{j-2}
+ +(j-1)H_0^{j-2}\sum_{r,i}
+ \frac{m_i(v-v_i)^{j-2}(v_i-r')^2}{2(u_i-r)(t-r)} .
+$$
+Indeed apply $\partial_t$ to the unscaled sum for $j$ and subtract $\nabla$ of the sum for $j-1$: their negative double-pole terms coincide. Substitute the accelerations of the mark and of the moving variable from (6), and combine $H_{0,t}/H_0=-A(t)$ with $v_t=d'-H_{0,a}/H_0+A(t)v$ and $B(t)=-2H_{0,a}/H_0-2a/\Delta$. The remaining divided differences are exactly the three already evaluated in (6). For $j=3$ the last term is $2H_0\sum_r(vL_r-M_r)/(t-r)$, with $M_r=\sum_i m_i v_i(v_i-r')^2/(2(u_i-r))$ fixed algebraic. The full cubic section also includes the lower $W_2$ polynomial end and the regularized primitive, as well as the just-evaluated $W_3$ ends. The recurrence and these separate evaluations do not give its full native value or its nonvanishing for infinitely many primes.
