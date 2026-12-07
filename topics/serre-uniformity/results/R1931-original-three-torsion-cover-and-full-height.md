@@ -280,3 +280,8 @@ The actual saturated two- and four-kernel theorem gives the first two strict inc
 
 
 这里只给真实秩增长、必要中心零和其精确覆盖量。无界次数域上的更多秩并不形成矛盾；对随原曲线变化的三挠 spin 的指定中心值反向非消失仍未证明。一般奇型的变导子标量不作固定导子矩估计，合成域也不擅加未证明的张量解析阶结论。
+
+
+## Further reverse test at prime level, including the ramified original spin
+
+The complete [prime-level reverse-test supplement](R1931-prime-level-reverse-test-for-the-original-spin.md) constructs, for every actual order d>4 and both parities, a holomorphic weight-two form with primitive level-p nebentypus. Its component at the true twist of a specified level-p² principal-series g is nonzero exactly when the original scalar-times-octahedral central product is nonzero. This includes spin representations ramified at p, with an explicit one-shell Kirillov test there and a common tame tensor independent of all unit Satake parameters. The proof fixes the original T, δ and ε throughout. It makes no assertion that the global form is nonzero and imposes no false conductor bound. Earlier cube-D8 and noncube-S4 results in this mother proof remain unchanged.

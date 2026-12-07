@@ -325,3 +325,13 @@ run47758374113/job146904799403：19:02:57 UTC公库实际git pull --rebase成功
 本次正式写入前原生实际pull：2026-12-07 19:17:44 UTC，HEAD1b20de1f9f594f631e56b4536a2ab99af8da04ce；根README b9484a599d60e395cafa7258690df32bca330fc2、题README ff744c6830a98acbdfad473790b5efdc39abf810均与已读版相同。此后若push非快进，立刻rebase并逐次复核两README。
 
 2026-12-07 19:23:44 UTC，根代推height已冻primitive原稿blob840c571316d407ca0c1c4199040775e60b31fe47；当前仅notes，5,541字符基础及7/13/37附式根已全文，未正式重编号。此前actual pull --rebase HEADef63cbd6d5c71244d3a427aa909ea67589b13e28，根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810；完整输出根核。
+
+
+## 2026-12-07 UTC — R1931全部tame的指定素数层反向测试
+
+**R1931应用补充：真实三spin的素数层反向测试**：[同母附页](results/R1931-prime-level-reverse-test-for-the-original-spin.md)。任原非cube J、p>37、两parity及d>4，在实际spin的p处分歧也用真Kirillov单shell造测试。对每个原level p²的PS g，指定L(gδε^j,1)L(gTε^j,1)非零，当且仅当同一spin的权二Γ0(p)、neb α^(±2)形式在该g的真扭有非零分量。可选只依两spin、对所有单位Satake均真的共同tame张量；Sturm界⌊(p+1)/6⌋。局部存在不宣全球形式非零；任变tame复杂度与原反向非消失仍缺。
+root全文核b9c52的20383字符，包括新增6051字符的Satake整圆共测试。实际有限K1/U标架、单shell、Borel字符抵消、全处split、两奇偶与固定p²标签、共同tame组合的Lipschitz测零和开性逐项核。直接查Casselman刊本p302Theorem1扫描、Prasad1.1/1.2/5.5及9.3/9.4、HK主定理/Remark5.4的(5.14–17)。所有新增证明与五元同次推送，绝不由local≠0跳到global≠0。
+
+kummer于2026-12-07 19:22:05 UTC实际partialclone并pull私库成功HEADe23a751cebf3e6d19fabc8be44f6ed0c4b9e0196；root在同一真实目录亲查HEAD、README blobf91824ac60d4bc6180e9920d249caacfde83f714、QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本课题仍进行中（Astra-serre-272e3495-20261206 / 2026-12-07），规则未变。 公库自然根正式08b8048c36afb23c5d059378121085d3075a166f，附页09c4893b17f4a0f96f734cec212d51404bdc4e5b、母稿bc88278edd5d3863f5cec43b42f728b323bf5b3b和H档0b48c25bc4e23c32a0aa3ffb6f26ab65f327669a在不可变提交中逐字核过。primitive初稿ccef56209b97b0da324eb47e4bf8f366da99bdb5/840c571316d407ca0c1c4199040775e60b31fe47已推notes；同源全3-adic V2已根读新增且直接核Sharifi定义4.5.1及Th4.5.6、原刊Sairaiji–Yamauchi Prop7.1，尚待其正式独立消费者整合。
+
+2700分层单线程复跑已通过所有真N≤1350；N2700在mfisCM处仍OOM退出−9，故全125轨未记通过。下一步把范数与CM识别分开，零轨用具体j0曲线的Sturm全系数替代耗内存的mfisCM。5292及全部200轨仍待根完整验证。无原p扫描。

@@ -306,3 +306,6 @@
 
 
 **R2114应用补充：自然根各层的两个活动线性因子**：[同母附页](results/R2114-active-primes-at-the-natural-root-tower.md)。原u=a^d、v=c^d且a,c为p次幂，5∤d、6∤d时a±c各有6外三活动素，无二三估值或极点分裂条件。若u=A^(2^k)、v=B^(2^k)，原S的k+2个两两奇素互素因子各有活动，ω(R)≥k+2且R≥5∏(2^(j+1)+1)。全部平方端点的任意两素支撑全排；p根各层的两线活动不自动互异。
+
+
+**R1931应用补充：真实三spin的素数层反向测试**：[同母附页](results/R1931-prime-level-reverse-test-for-the-original-spin.md)。任原非cube J、p>37、两parity及d>4，在实际spin的p处分歧也用真Kirillov单shell造测试。对每个原level p²的PS g，指定L(gδε^j,1)L(gTε^j,1)非零，当且仅当同一spin的权二Γ0(p)、neb α^(±2)形式在该g的真扭有非零分量。可选只依两spin、对所有单位Satake均真的共同tame张量；Sturm界⌊(p+1)/6⌋。局部存在不宣全球形式非零；任变tame复杂度与原反向非消失仍缺。
