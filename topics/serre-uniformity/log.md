@@ -358,3 +358,18 @@ R2094已成功1f34df79198b083160ec5f35c6d8b7574504e8cf，blob064391cd467fb757f21
 同一完整2p尖及已占Weil分量上的双反演迫整。额外有理号移到gε_k，CM条件仅在真实H内，不加D_k谱数代价。非cube整后用DA四次；K=M及一般ram复端用真实固定κ的conic Weil矩，非恒简单极保证AS不被任阶tameKummer消。固定ζp及κ的原始α轨维持Hecke秩，两个反射Frob以物理好约化消挠，不要求点域不歧。R=p^(ε/4)√D时S²R³/p²≤p^(−5ε/4)，联合整格及原高度完成消费。旧p1mod4平方分母ram交集已由R1940空，不另计。
 
 R2095已成功78e91f97d643e2620a6720a36118992a8e3a21ba，逐字核blobf711a8b026cd2dc304c85fc1f3785d2321742807。原HANDOFF 8971字节本次逐字归档至R2095。新74bbdbc1/blobbe061820的绝对dyadic排除与1f7e15b5/blobe0f081aa的全非同商检测器待根全文核，不能提前写覆盖。
+
+
+## 2026-12-07 — R2097：原二分歧域的绝对排除与空入口校准
+
+- **R2097：二分歧原Cartan域的绝对排除与完整局部校准**：[R2097](results/R2097-the-ramified-dyadic-cartan-field-and-the-original-trace-zero-frobenius.md)。K=Q√−d、d正平方自由、2歧。d偶必d≡2mod8、e₂=4、p5/7mod8、v₂J6及J/64≡5mod8；d≡6mod8对全部p>37/全部J分母全排，新增旧表的p7mod8行。d奇1mod4必e₂=8、p3mod4，真K₂=[−3(t₂²+12t₂+144)]且v₂J∈{3,6,9}及准确单位表。当地诱导φ(t)^(p−1)=ε_K(−1)、同一F₂迹及真3/p惯性比较无导子窗。共同K=k₂的全部偶d亦全排，二歧余支仅v₂J6和指定u表。偶支迫k₂K₂分歧，故R2096的二歧匹配入口全空，条件估量不算原应用；其二惰三惯结论保留。
+
+74bbdbc1全文与2635763d新增§5（最终17942字符/blob979483cb）根全文核；kummer独核同一3/p几何I、所有单位表，global核残留CM局部可实现而不得继续凭地方条件虚称全排。root全文重读R15和R1940，直接读FK原Prop6/Table5及Prop8 pp33–34，明确是Prop8不是此前速记7。当地真线性诱导和transfer给φ(t)^(p−1)=ε_K(−1)，d偶的真正一次Artin Frob在同F₂好模型上若scalar迫a²≡8、|a|≤2矛盾。d6mod8全排的新增是旧p7mod8行；e8偶d被3端奇Frob不能中央化正常V₄排除。剩余偶d e4真非abelian给J/64=5，k₂/K₂分别正2或10/负2或10，所以整个R2096 ram matched入口对原曲线全空。其抽象谱论不撤，正式页首与索引/覆盖同步注明不得算新应用；inert三惯A保持。
+
+共同K=k₂时所有偶d由同一局部差全排，奇d ram e8的v₂J3/9分别让k₂disc指数3/未歧，与K₂指数2相冲，只剩价6及[u−3]=[−3]；已给精确u表。不存在新素数扫描。R2096此前成功2b3dbcdc8a2cc2ae0da9c4d518603210c95a481d、原blob7bed6c4e64b3893a3c8d2fd0a3d4921be7cf59dc；本次有意加首段校准而保全证明。
+
+2026-12-07 09:17:30 UTC公库实际git pull --rebase成功HEAD e10e9b717040151d837bf38e4b0ce492c125f803（c1b3592f→e10e9b71快进）；09:17:37私库成功HEAD 121954c2e25ba7732243b0e0ab552ead5eba58d3（62253ebb→121954c2快进）。现有只读run47758374113、job146524334214；root于09:25:48取回并亲读完整9427字符日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。09:20取日志遇账号API403限流，退避后恢复；未把先前status冒作日志收据。下一双库实pull不晚于10:17 UTC。
+
+2026-12-07 09:27:27 UTC公库实际git pull --rebase成功HEAD f86b9f77f61fcb1ec4fc23ee1bdfb3f2cd3bb726（Already up to date）；09:27:36私库成功HEAD62af5f927bacefe205fa1e3287b6b70a770022cf（f73784d9→62af5f92快进）。run47758374113新job146529972201；root09:30亲读完整9352字符日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。本次立即恢复height09:26:47单path409（actual bf0e41d7、expected fccab857）；代理CLI502不算pull，根核后允许fresh重试。下一双库实pull≤10:27 UTC。09:30终端pwd已恢复成功。
+
+height额外实际公库pull于09:31:48–54从0b9aed3c快进到a1940ea548ba379bbc096f5d664369e04dcc8214；root09:35亲读/dev/shm/serre-height-actual-0931.log，根/题blobs未变。V2 fresh重试成功2635763d，未回放409的旧expected。09:30终端短暂恢复，/workspace仅2.8MB余、/dev/shm4.7GB余，后续大写走/dev/shm；09:35后环境再次offline仍继续API/推导。

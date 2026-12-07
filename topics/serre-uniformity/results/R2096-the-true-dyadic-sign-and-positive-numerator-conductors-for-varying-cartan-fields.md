@@ -1,5 +1,7 @@
 # R2096 — 真二进符号与变化 Cartan 域的正分子导子窗
 
+> **原应用校准（R2097）**：[R2097](R2097-the-ramified-dyadic-cartan-field-and-the-original-trace-zero-frobenius.md) 已证明：实际二分歧且 $e_2=4$ 时，原 $\varepsilon_k\varepsilon_K$ 在二惯性上必非平。因此本文定理 B 及下附源 §4 的匹配入口对全部原曲线为空，其条件谱估量不计作任何新原整性或高度覆盖。**定理 A 的二惰三惯输入、近线性导子界及完整证明继续有效。** 下文保留原证明并明确此后续校准，不把空入口列为剩余支。
+
 ## 1. 结论与两个实际局部入口
 
 设 $p>37$ 是同一非 CM $E/\mathbf Q$ 的原异常非分裂正规化子素数，$K$ 是其真实虚二次 Cartan 商，$D=|\operatorname{disc}K|$。原二挠作用的符号域记作 $k$，允许平凡，记其有理二次角色为 $\varepsilon_k$。写 $J=j(E)=a/n$ 既约，$n>0$，并置

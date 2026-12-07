@@ -4,7 +4,9 @@
 
 ## 新增结论
 
-- **R2096：一般原Cartan域的真二sign与正分子导子窗**：[R2096](results/R2096-the-true-dyadic-sign-and-positive-numerator-conductors-for-varying-cartan-fields.md)。D=|disc K|，F=A_+^(p)P_odd；A只计正三活动q≠p，P_odd仅奇赋值极点，k₂任意。2惰于K、原射影I₂含三且k₂在2未歧时，全部rat√D F>p^{1−ε}；v₂J≥8且非三倍给实际入口，平方分母时完全不付偶极点。2歧于K且e₂=4、ε_kε_K在I₂平时，√D F近p迫整，D^{5/4}F>p^{1−ε}；非cube再升√D F近p，p1mod3有A_+=1。真实二号消全部e4导子、同尖双反演及同κ原始α二阶矩/下降Gram付复端。阈值Siegel无效；p1mod4平方分母的歧二入口旧R1940已空，不另计。
+- **R2097：二分歧原Cartan域的绝对排除与完整局部校准**：[R2097](results/R2097-the-ramified-dyadic-cartan-field-and-the-original-trace-zero-frobenius.md)。K=Q√−d、d正平方自由、2歧。d偶必d≡2mod8、e₂=4、p5/7mod8、v₂J6及J/64≡5mod8；d≡6mod8对全部p>37/全部J分母全排，新增旧表的p7mod8行。d奇1mod4必e₂=8、p3mod4，真K₂=[−3(t₂²+12t₂+144)]且v₂J∈{3,6,9}及准确单位表。当地诱导φ(t)^(p−1)=ε_K(−1)、同一F₂迹及真3/p惯性比较无导子窗。共同K=k₂的全部偶d亦全排，二歧余支仅v₂J6和指定u表。偶支迫k₂K₂分歧，故R2096的二歧匹配入口全空，条件估量不算原应用；其二惰三惯结论保留。
+
+- **R2096：一般原Cartan域的真二sign与正分子导子窗（R2097校准）**：[R2096](results/R2096-the-true-dyadic-sign-and-positive-numerator-conductors-for-varying-cartan-fields.md)。D=|disc K|，F=A_+^(p)P_odd；k₂任意。2惰于K、原射影I₂含三且k₂在2未歧时，全部rat√D F>p^{1−ε}；平方分母完全不付偶极点，v₂J≥8非三倍给实际入口。真实ε_kκλ消全部e4导子，同尖双反演和固定κ原始α矩/下降Gram付复端，阈值Siegel无效。原稿二歧e4且ε_kε_K惯性平的条件估量，经R2097证原入口全空，不计任何新增原整性/高度覆盖；其抽象蕴含保留。
 
 - **R2095：首二进脱层的有效线性导子界**：[R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原K=k₂、D=|disc k₂|、U仅正三活动，R2094实际首脱层m给e=m−1。全部有理J且无DU小前提，P_k²≲DUV_e log⁵(3DUV_e)有效；高于该层的极点不付。真S₄的换位/三循环/双换位各使两四维导子指数2，保坏Euler因子，三重Stark留数与d₄ Tate估量付全最高层迹。结合全异商界得P_all²≲(6DU)^C V_e log⁵(3DUV_e)（共同商出现时）。大DU/V仍留；小DU的R2094四次界继续更强。
 
