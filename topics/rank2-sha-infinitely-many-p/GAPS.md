@@ -4,6 +4,12 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## R1238–R1239 的新输入与剩余命题
+
+[R1238](results/R1238-the-complete-mixed-inert-readout-and-two-digit-faber-reciprocity.md) 给出了惰性分支第二个原系数 $h_{p+2,j}$ 的完整四项公式。两位 Faber 互反补足所需精度，并得到同一标记上的严格等式 $\sum_T e_T J(T,a_T)=-h_{p+2,j}^{1/p}$ 和 $\widehat D^{\,2}J=F_{p^2+p+1}$。现在 $h_{3,j}$ 与 $h_{p+2,j}$ 均可从真实有理函数及其积分延拓计算。须证明无穷多个惰素数上至少一条固定曲线的至少一个完整系数非零；单项、供体或特征零首层迹的非零尚未给出这个结论。
+
+[R1239](results/R1239-bounded-depth-of-fixed-algebraic-logarithms-on-prescribed-primes.md) 给出跨素数的统一估计。固定有限组非扭代数数和任意正密度 Chebotarev 集以后，可以保留正下密度的素数，使每个数在所有嵌入下的 $p$ 进对数赋值均小于同一个整数 $S$。对 R1228 强分裂射线上的原奇部，$\rho=\omega^2\gamma/\bar\gamma$ 固定，$m=1-\bar\pi^{-1}$ 除零密度例外外为单位，故实际 $m\log_p\rho$ 有上述深度界。若能在该射线上相对密度一的素数处证明原偶部 $E_p$ 属于 $p^S\mathcal O$，则 R1228 的完整等式和 R1227 立即给出固定 $E_{17}$ 的无穷素数结论；证明完整和在正下密度子集不抵消也足够。目前两种比较均未证明。R1239 的固定代数数假设并不覆盖 R1234 的动分点迹。
+
 ## R1231–R1237 的惰性命题及 R1230 的普通命题
 
 [R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md) 固定两条有严格独立点的曲线 $E_j:y^2=x^3+37^j$，$j=1,3$。对充分大的惰性素数 $p\equiv5\bmod6$，令 $h_{\ell,j}(p)=[Y^{\ell(p^2-1)}]G_j(P(Y))\bmod p$，其中 $G_j$ 是固定导子 $2\sqrt{-3}\,37$ 的原生有理函数，$Y$ 是原严格 Lubin–Tate 坐标。圆分 plus 与反圆分 Rubin 两条通常 Selmer 界给 $h_{1,j}=h_{2,j}=h_{p+1,j}=0$。同导子全部第一层有限角色的函数方程给 $h_{3,j}=h_{2p+1,j}$。单独 $h_{3,j}\ne0$ 或单独 $h_{p+2,j}\ne0$ 均足以推出整个通常 $\Sha(E_j/\mathbb Q)[p^\infty]$ 有限。全局根数为 $+1$ 及已发表的 $p$-奇偶定理还给出充分条件 $h_{4,j}-3h_{p+3,j}\ne0$。[三次条件的证明](notes/2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md)
