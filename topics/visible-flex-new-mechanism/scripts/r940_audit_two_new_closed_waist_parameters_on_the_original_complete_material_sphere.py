@@ -27,10 +27,13 @@ def material_adapter(data,destination):
     if raw.ndim!=4 or raw.shape[-2:]!=(6,3):raise ValueError(("Unexpected actual six-jet layout",raw.shape))
     nr,na=raw.shape[:2];s=np.asarray(data["material_s"],float).reshape(-1)
     y=np.asarray(data["upper_wall_y"],float).reshape(-1);period=float(data["period"])
-    if len(s)!=na or nr%2!=1 or len(y)!=(nr+1)//2:raise ValueError(("Original axes differ",nr,na,s.shape,y.shape))
+    if len(s)!=na or nr%2!=1 or len(y)>(nr+1)//2:raise ValueError(("Original component axes differ",nr,na,s.shape,y.shape))
     if not np.all(np.diff(s)>0) or not np.all(np.diff(y)>=0):raise ValueError("Retained axes are not ordered")
     if abs(s[0])>1e-12 or s[-1]>=period or abs(y[0])>1e-12:raise ValueError("Original material origin differs")
-    mid=nr//2;row=np.arange(nr);side=np.where(row>=mid,1.,-1.);yy=y[np.abs(row-mid)]
+    # upper_wall_y labels only the original cylindrical/shoulder component.
+    # The remaining rows belong to the positive-cap chart, not this wall axis.
+    mid=nr//2;row=np.arange(nr);side=np.where(row>=mid,1.,-1.);distance=abs(row-mid)
+    wall=distance<len(y);yy=np.full(nr,np.inf);yy[wall]=y[distance[wall]]
     local=np.remainder(s+period/4,period/2)-period/4
     opposite=np.rint((s-local)/(period/2)).astype(int)%2;op=(-1.)**opposite
     mask=(yy[:,None]<=1.36+1e-13)&(abs(local)[None,:]<1.24)
@@ -47,7 +50,7 @@ def material_adapter(data,destination):
     geo=dict(rows=rr,angles=aa,unsigned_wall_y=yy[rr],reference_half_width=float(raw[mid,0,0,0]),
              reflection=reflection,dv=side[rr],whole_wall_y=np.repeat(yy,na),nr=nr,na=na)
     report=dict(all_material_stations=nr*na+2,active_material_stations=len(ids),
-        unique_local_s=len(ss),unique_shoulder_v=len(vv),maximum_shoulder_v=float(vv.max()),
+        original_positive_wall_levels=len(y),unique_local_s=len(ss),unique_shoulder_v=len(vv),maximum_shoulder_v=float(vv.max()),
         period=period,old_complete_physical_builder_repeated=False,old_scientific_solves_repeated=False)
     return cache,geo,report
 
