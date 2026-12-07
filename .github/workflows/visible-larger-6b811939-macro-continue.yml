@@ -1,0 +1,78 @@
+name: Continue the actual whole angular-waist input at higher retained order
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-macro-continue.yml'
+permissions:
+  contents: read
+jobs:
+  macro-continue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/larger_macro_coupled.js
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/macro-continue"
+          git fetch --filter=blob:none --depth=1 origin fe52d28680ec5c096aab6176cd95eff6c09b3d49
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/macro-continue/read-commit.txt"
+          git diff fe52d28680ec5c096aab6176cd95eff6c09b3d49 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/macro-continue/rules.diff"
+          test ! -s "$RUNNER_TEMP/macro-continue/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/macro-continue/source-commit.txt"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Authenticate the whole self-contained source
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          test "$(git hash-object larger_macro_coupled.js)" = 8ecdc761a8ed085cd5269704b6725d097a53ccd1
+          node - <<'JS'
+          const fs=require('node:fs'),crypto=require('node:crypto'),s=fs.readFileSync('larger_macro_coupled.js');
+          if(s.length!==28374||crypto.createHash('sha256').update(s).digest('hex')!=='d779284d4932d4d29b5b0d4163b320ef6648e799503e75aadcf317b48f160d06')throw Error('whole source identity');
+          console.log('Whole self-contained macro source authenticated');
+          JS
+          node --version | tee "$RUNNER_TEMP/macro-continue/node-version.txt"
+      - name: Continue all thirteen physical controls and audit the whole returned world
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          node - "$RUNNER_TEMP/macro-continue" <<'JS' | tee "$RUNNER_TEMP/macro-continue/continuation.jsonl"
+          const fs=require('node:fs'),m=require('./larger_macro_coupled.js');
+          let state={v:[0.45493449556401483,0.4319356066531516,0.8813927501841737,0.698007374581067,0.35002401942736966,5.520935764231282,0.25841236418779556,0.129402708525492,0.22289150926640086,0.001310539993458825,-0.5599791831386752,-0.10809582397454504,-0.18715236040816063]};const root=process.argv[2];fs.mkdirSync(root,{recursive:true});
+          const opts={n:256,steps:320,j:7,nr:12,iter:1};
+          for(let i=0;i<24;i++){
+           const before=state.v.slice();state=m.globalRun(state,opts);
+           const diff=Math.max(...state.v.map((x,j)=>Math.abs(x-before[j])));
+           const record={iteration:i,changed:diff,controls:state.v,reg:state.reg,...state.rec};
+           console.log(JSON.stringify(record));fs.writeFileSync(root+'/state.json',JSON.stringify(state)+'\n');
+           if(diff<1e-12){console.log(JSON.stringify({stoppedForNoAcceptedPhysicalChange:true,iteration:i}));break;}
+          }
+          fs.writeFileSync(root+'/controls.json',JSON.stringify(state.v)+'\n');
+          m.runCli({mode:'audit',start:root+'/state.json',n:512,steps:640,j:9,nr:15,out:root+'/audit-512.json'});
+          JS
+          sha256sum larger_macro_coupled.js "$RUNNER_TEMP/macro-continue"/*.json "$RUNNER_TEMP/macro-continue"/*.jsonl "$RUNNER_TEMP/macro-continue"/*.txt > "$RUNNER_TEMP/macro-continue/identities.sha256"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-macro-continue
+          path: ${{ runner.temp }}/macro-continue/
+          if-no-files-found: warn
