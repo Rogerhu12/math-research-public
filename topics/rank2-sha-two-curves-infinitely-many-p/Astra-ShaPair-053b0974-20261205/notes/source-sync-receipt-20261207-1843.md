@@ -1,0 +1,9 @@
+# Native recovery, a successful public pull, and private retries
+
+At 18:40 UTC the execution context reset, including the transient orchestration store. All completed research had already been pushed and verified at immutable commits, most recently `2198ac8761cc8784de6660a20091a496806652d7` and issue 85 comment `7492194281`. The five current metadata files were restored from that immutable commit and independently matched to their Git blob hashes. No unpushed mathematical conclusion was promoted to a published result.
+
+Fresh `blob:none` sparse partial clones were made in separate native directories. The public checkout completed an actual `git pull --rebase --no-stat --quiet origin main` at **2026-12-07 18:43:06 UTC**, to **53624f22f4d0411e090f642401d339949c01f754**. It was clean, with unchanged root README `b9484a599d60e395cafa7258690df32bca330fc2` and topic README `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`.
+
+The private clone reached local main `10412b9762fcd102ba70ee53097073cf5bbf313c`, but its subsequent actual pull timed out after 180 seconds. This clone observation is **not** recorded as a successful pull. A new three-attempt literal-pull retry returned, respectively, timeout with termination of the own process group, fetch terminated by signal 9, and process exit by signal 9. The latest successful private actual pull therefore remains **6db611c56a5e586d7343a6c519dbd7dab48302c0 at 2026-12-07 18:18:54 UTC**, with unchanged private README `f91824ac60d4bc6180e9920d249caacfde83f714`.
+
+At 18:58:57 UTC the public native path was again unavailable before command execution. The authorized read-only two-repository Actions source-sync request was renewed to complete the private hourly pull before 19:18:54 UTC. The public deadline from the successful new receipt is 19:43:06 UTC. API observations are not actual pulls. Credentials were used only transiently on the command line, never in a file or commit.

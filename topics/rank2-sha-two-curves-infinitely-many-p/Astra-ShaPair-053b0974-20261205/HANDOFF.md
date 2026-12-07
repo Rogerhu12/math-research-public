@@ -42,15 +42,17 @@ R57第二[真实joint对角/余项](results/R57-second-supplement-the-true-diago
 
 R57第三[实际全零crossloc包](results/R57-third-supplement-arbitrarily-large-zero-cross-localization-packets.md)root全文独核global稿：固定E1 usual Sel_p=0给唯一单素transverse线κ_s；真reciprocity使crossloc双向零等价。固定充分大p任意N能Cheb依次保六mark、v_p=1且全cross零，modified Sel维恰N，下一素条件density p^(−N)(1−1/p)^7。两study型均可，但不供应共同short interval；只用N增长不能矛盾。几何KS代表仍须另核其usual/transverse与sing unit。
 
-[最新actual回执](notes/source-sync-receipt-20261207-1818.md)：native18:17恢复，旧/tmp已失，重新双库blob:none sparse clone及literal pull成功；公91bf818854ff7d7a144ad6b86a58c23cccd8f6a8（18:18:53 UTC），私6db611c56a5e586d7343a6c519dbd7dab48302c0（18:18:54）。三README pins同、clean；私957H仍149d4ab...。旧Actions回执逐字保留。API18:17:57再次403、18:28退避后恢复；native18:23又失联，18:18的成功回执保留，不以API计pull。下一双库截止19:18:53/19:18:54 UTC。
+R57第四[真norm-one crossloc](results/R57-fourth-supplement-the-actual-cross-localizations-as-norm-one-residues.md)root/global全文核6dbe：完整F=K(E1[p])含μp，两Weil对偶保原usual条件；β_ell^c=β_ell^(−1)，实际βbar_ell^((s+1)/p)=e_p(pr_+κ_ell(Fr_s),T_−)^(−1)。split/inert都付，任何非零支持乘积代表height至少精确常数~p/8乘Σlogell。尚未给small pair非零；更未把λ²、非挠和o(p²)冒充原c_p有限深非零。完整旧open逐字归档，当前三层缺口置顶。
+
+[最新actual回执](notes/source-sync-receipt-20261207-1843.md)：18:40 runtime重置，全部完成proof已immutable保存，meta由2198ac...逐hash恢复。fresh native公actual pull53624f22f4d0411e090f642401d339949c01f754@18:43:06 UTC成功，公两README同/clean；私clone后的pull180s超时、重试timeout/9/9，最后成功仍6db611...@18:18:54。18:58 native路径又失，续根13 Actions两库只读sync。公/私下一截止19:43:06/19:18:54。API从不计pull。
 
 每小时两库actual pull并核三README，有变只读diff并从新；非FF立即literal pull --rebase再非force；每结论单推及issue全SHA。H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI，不落文件/提交。
 
-- public_read_commit: 91bf818854ff7d7a144ad6b86a58c23cccd8f6a8
+- public_read_commit: 53624f22f4d0411e090f642401d339949c01f754
 - private_read_commit: 6db611c56a5e586d7343a6c519dbd7dab48302c0
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 18:18:53 UTC (native actual partial clone/pull)
+- public_pull_observed_utc: 2026-12-07 18:43:06 UTC (native actual partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 18:18:54 UTC (native actual partial clone/pull)
-- public_api_read_commit: 3f0bf3ccc9902c200de5859f1f98a5617e666a81
+- public_api_read_commit: 0c1885fb5adcc3f28ff38454426f8e4837613d2b

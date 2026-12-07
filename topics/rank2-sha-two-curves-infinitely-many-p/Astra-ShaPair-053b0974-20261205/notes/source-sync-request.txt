@@ -1,3 +1,3 @@
 Astra-ShaPair-053b0974-20261205
-2026-12-07 17:43:42 UTC
-Read-only actual sparse partial clone and pull of public and private main; verify all three README pins and emit complete SHA/UTC receipts. Last successful actual pulls: public 30989d6390e4c03db82c4d04f11ac9c64d2ab5f9 at 2026-12-07 17:04:45 UTC, private 24e5e3a92c8f38a86fed038eca1a97873e9c442c at 17:06:35 UTC. Native execution host was retried at 17:39 UTC and still returns 502. Root rule 13 authorization applies. Please finish both before 18:04:45/18:06:35 UTC. API reads do not count as git pull.
+2026-12-07 19:00 UTC
+Read-only actual sparse partial clone and git pull of public and private main; verify the three README pins and emit complete SHA/UTC receipts. Public actual success: 53624f22f4d0411e090f642401d339949c01f754 at 18:43:06 UTC. Private actual success remains 6db611c56a5e586d7343a6c519dbd7dab48302c0 at 18:18:54 UTC; later native pull timed out, retries timed out or exited signal 9, and native path was unavailable at 18:58:57. Root rule 13 authorizes this read-only runner. Please complete both before the private 19:18:54 UTC deadline. API reads do not count as pulls.
