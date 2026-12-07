@@ -79,14 +79,14 @@ print('whole conformal modulus from actual spatial sections',c0,'range lower',pc
 tvalue[toprows]=np.log(c0/rawrho)
 # Repair the numerical arc integral on the analytically known lower cylinder/shoulder.
 hr=np.flatnonzero(np.isin(hard[:,0],[1,2]))
-v=np.maximum(0.,wall[hr]-1.08);J,j,E=jsol(v);E=np.where(wall[hr]<=1.08,sigma*wall[hr],E)
-hgap=abs(tvalue[hr]-E).max();tvalue[hr]=E;tv[hr]=sigma/J;tvv[hr]=-sigma*j/J**2
+v=np.maximum(0.,wall[hr]-1.08);J,Jprime,E=jsol(v);E=np.where(wall[hr]<=1.08,sigma*wall[hr],E)
+hgap=abs(tvalue[hr]-E).max();tvalue[hr]=E;tv[hr]=sigma/J;tvv[hr]=-sigma*Jprime/J**2
 eta=Jet(tvalue[:,None],0,tv[:,None],0,0,tvv[:,None])
 si=1/np.cosh(eta.v);z=np.tanh(eta.v)
 sine=eta.unary(si,-si*z,si*(2*z*z-1));zj=eta.unary(z,si*si,-2*si*si*z)
 Q=encode([sine*phi.cos(),zj,sine*phi.sin()])
 es=(2*np.pi/P)*ang_s[None,:];phard=Jet(es,sigma)
-ew=Jet(E[:,None],0.,(sigma/J)[:,None],0.,0.,(-sigma*j/J**2)[:,None])
+ew=Jet(E[:,None],0.,(sigma/J)[:,None],0.,0.,(-sigma*Jprime/J**2)[:,None])
 zz=np.tanh(ew.v);dd=1/np.cosh(ew.v)
 sh=ew.unary(dd,-dd*zz,dd*(2*zz**2-1));th=ew.unary(zz,dd**2,-2*dd**2*zz)
 qhard=encode([sh*phard.cos(),th,sh*phard.sin()]);hQerror=norm(Q[hr]-qhard).max(axis=(0,1));Q[hr]=qhard
@@ -162,7 +162,7 @@ np.savez_compressed(out/'area-and-circumference-coordinates-with-exact-regular-p
      pole_stereographic_xi_1_and_2_six_upper_rows=xi,upper_xi_row_ids=toprows,
      regular_xi_pole_six=np.array([[[0,0],[1,0],[0,1],[0,0],[0,0],[0,0]],[[0,0],[0,1],[1,0],[0,0],[0,0],[0,0]]]),
      averaged_density_upper=lam,t_upper=tvalue,t_v_upper=tv,t_vv_upper=tvv,angular_circumference_upper=per,
-     hard_negative_upper_row_ids=hr,hard_J_Jprime_isothermal_t=np.c_[J,j,E],cap_R=R,cap_plane_radius=pc,modulus_c=c0,
+     hard_negative_upper_row_ids=hr,hard_J_Jprime_isothermal_t=np.c_[J,Jprime,E],cap_R=R,cap_plane_radius=pc,modulus_c=c0,
      capsule_test_half_lengths=segment_half,capsule_test_minima=np.array(values),capsule_test_radius=rtest,
      upper_raw_metric_eigenvalues=relative,tangential_shear_discrepancy=shear,meridian_speed_discrepancy=spread,
      material_geodesic_curvature=kg,full_normal_sweep=j/h,exact_shear_p=pfield,exact_speed_ratio=rfield,
