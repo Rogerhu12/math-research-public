@@ -1,0 +1,28 @@
+{
+  "mother_artifact": 16027235643,
+  "mother_sha256": "6b1f6480a344f08d13c365781b77e0f98ec27e252b1c0df7ec93e46e6a570e37",
+  "source": "08e6e0107e61d50a872e6f612fc684c3399cc246",
+  "variants": [
+    [
+      0.045,
+      0.25,
+      0.45,
+      1
+    ],
+    [
+      0.07,
+      0.36,
+      0.32,
+      1
+    ],
+    [
+      0.085,
+      0.49,
+      0.25,
+      1
+    ]
+  ],
+  "offset": 0.434,
+  "reach_price": 0.43,
+  "dimension_price": 4.3
+}
