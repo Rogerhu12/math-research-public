@@ -137,3 +137,15 @@ root14:23对results.md误用手抄blob SHA导致409，当即原生pull已实际�
 
 
 - c8d26c5758ff228cc3f938c24bf0eacd7a4338a6（2026-12-07 16:50:32.344377 UTC，root纯规则runner真实partial clone后pull --rebase；run47857140955/job146811492165）。两README仍为根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，已读完整日志，差异空。解除amplitude 16:48小validator CAS；该拒推后的即时原生pull先遇502，失败未算成功。
+
+
+- deebdb607457d102bc31735dc543a1cc61d7af19（2026-12-07 16:43:25.205458469 UTC，amplitude新精确Hermite后验链真实pull；两README同首部，代理已核）
+- 78c75d1011b9748b2c4be9df13d043e24c393121（2026-12-07 17:09:01.110480 UTC，global重启纯规runner47857140955/job146824848264真partial clone及pull--rebase；root亦读全日志）。根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12均未变，解除matching17:04:13 CAS后ab6d3c958144c85aa0e63c10839b3893ac51a40a补推；早次native502未计成功。
+
+17:16:30起同用户共享API403，17:22:06 root单probe仍403，native亦502。继续V8推导、保留源/证明/文档待恢复；没有因完成job未读输出而声称数学通过。
+
+17:32:47单probe恢复，根README blob仍同首部；17:33 native仍502。恢复probe不是git pull。继续补推保留的新证明和文档。
+
+- 6aba1d52c0169746577965f00aaefa5030fdd6aa（2026-12-07 17:12:42.005699735 UTC，matching宽C/正翼新科学CI，代理已读两规未变）
+- 69fb6693d12b13b70b4a4d616f5759c0cc64e47a（2026-12-07 17:22:07.304612699 UTC，amplitude真正P24后验run47877745140/job146833892368，代理已读两规未变）
+- d1bee39c7702eab181f5e79d5e215a08fdf4397e（2026-12-07 17:35:19.132864 UTC，root纯规run47857140955/job146843726994真partial clone及pull--rebase；之前dba28494d2d80efef9ca36fc613f665e046291b8）。两README仍根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，差异空，日志已取。此为root 17:34 ledger CAS被拒后的立即原生pull遇502、转纯规runner的真实成功；现在重推，失败不记成功。
