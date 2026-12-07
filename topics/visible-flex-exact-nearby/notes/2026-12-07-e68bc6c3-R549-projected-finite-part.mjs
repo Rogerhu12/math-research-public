@@ -1,12 +1,12 @@
 import {readFileSync,writeFileSync} from 'node:fs';
 import {I,U,Z,ONE,fromFloat,sub,add,scale,mul,div,neg,exp,log,sq,abs,hull,sym,jets,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {directedR487Metric} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
-function generateAlignedCaps(data,old){
- const et=I('1.879e-10')[1],g=I('1.235'),
+function generateAlignedCaps(data,old,opt={}){
+ const et=I(opt.eta??'1.879e-10')[1],g=I('1.235'),
  ms=[old.eta,0,1].map(eta=>directedR487Metric(data,{eta,lambda:old.lambdaMetric,order:8}));
  return old.roots.map((rr,j)=>{
   const t=[BigInt(rr.lowerQ160),BigInt(rr.upperQ160)],orientation=j?-1:1,
-   shift=[0n,I(j?'3.691727e-10':'2.031946e-11')[1]],
+   shift=[0n,I(j?(opt.northShift??'3.691727e-10'):(opt.southShift??'2.031946e-11'))[1]],
    logwBound=scale(I(j?'.40':'.05'),1),hull=(a,b)=>[a[0]<b[0]?a[0]:b[0],a[1]>b[1]?a[1]:b[1]],
    w0=j?[I('1.5927925183504474')[0],I('1.5927925183504532')[1]]:[I('1.0019709582258167')[0],I('1.0019709582258176')[1]];
   function val(box){
@@ -138,4 +138,5 @@ function main(){
  const report={closedPanels:fine.length,...exteriorBound(fine,z.groups,z.rows)};
  writeFileSync(dir+'/exterior-result.json',JSON.stringify(report));console.log('R549_EXTERIOR',JSON.stringify(report));
 }
+export {amplitudeCells,generateAlignedCaps};
 if(process.argv[1]?.endsWith('R549-projected-finite-part.mjs'))main();
