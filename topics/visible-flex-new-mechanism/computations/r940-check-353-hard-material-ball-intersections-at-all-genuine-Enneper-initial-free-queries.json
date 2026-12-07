@@ -1,0 +1,21 @@
+{
+  "sources": {
+    "measure.py": "d26165bdeafef829d46e9c519cae4686ffd47ee1",
+    "power.cpp": "a116607505f4b3fa97ce2ff8b46d3004d27c73ab",
+    "checked-power.py": "9e0dace9dccb2c39e7a9029f0d4fd971eeb99717"
+  },
+  "archives": {
+    "bank": {
+      "id": 16048586457,
+      "sha256": "ef9c17f884e405c91c682de60ccbeb73250275928ccdf08d39d8e316eceae02e"
+    }
+  },
+  "batch": 768,
+  "phase_micro": [
+    0,
+    300000,
+    590000,
+    593719,
+    600000
+  ]
+}
