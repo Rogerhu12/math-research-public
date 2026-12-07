@@ -80,6 +80,21 @@ def main():
     geom, slack, normals = geometry(kernel,w,diameter,faces,1.)
     if geom['maximum_violation'] > 2e-9 or geom['nonpositive_mesh_faces']:
         raise ValueError('The restored true parent is infeasible')
+    def focal(w,n):
+        high = 0.
+        for j in range(0,len(w),16000):
+            x = w[j:j+16000]
+            nn = n[j:j+16000]
+            a = x[:,1:3]
+            g = a @ a.swapaxes(1,2)
+            b = np.einsum('nki,ni->nk',x[:,3:6],nn)[:,[0,1,1,2]].reshape(-1,2,2)
+            inverse_chol = np.linalg.inv(np.linalg.cholesky(g))
+            orthogonal_shape = inverse_chol @ b @ inverse_chol.swapaxes(1,2)
+            high = max(high,float(abs(np.linalg.eigvalsh(orthogonal_shape)).max()))
+        return dict(maximum_absolute_curvature=high, focal_radius=1/high,
+                    required_radius=.1*diameter+.001,diameter=diameter)
+    geom.update(focal(w,normals))
+    emit('ACTUAL_WHOLE_ALPHA_ZERO',geom)
     current = original['disks']
     summary = dict(reused_baseline=True, original=original, accepted=[],
                    continuous_geometry_certified=False, fixed_metric_completion=False)
@@ -149,6 +164,7 @@ def main():
                 ds, _, _=evaluate(trial[:,0],False)
                 rec['objective']=value(ds)
                 if value(ds)<=value(current)+.05*step*pred:
+                    later.update(focal(trial,later_normal))
                     current,load,mass=evaluate(trial[:,0],True)
                     w,geom,slack,normals=trial,later,later_slack,later_normal
                     rec['disks']=current
