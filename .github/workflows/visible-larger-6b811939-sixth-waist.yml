@@ -1,0 +1,61 @@
+name: Verify the stronger sixth-power waist with two directed implementations
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-sixth-waist.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/6b811939_six_power_waist.py'
+      - 'topics/visible-flex-larger-amplitude/computations/6b811939_six_power_waist_independent.js'
+permissions:
+  contents: read
+jobs:
+  two-directed-waist-verifiers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/6b811939_six_power_waist.py
+            /topics/visible-flex-larger-amplitude/computations/6b811939_six_power_waist_independent.js
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/sixth-waist"
+          git fetch --filter=blob:none --depth=1 origin 261de8141650a5d93aa91b69a6ac006b96156ac0
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/sixth-waist/read-commit.txt"
+          git diff 261de8141650a5d93aa91b69a6ac006b96156ac0 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/sixth-waist/rules.diff"
+          test ! -s "$RUNNER_TEMP/sixth-waist/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/sixth-waist/source-commit.txt"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Authenticate and run both complete directed bounds
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          test "$(git hash-object 6b811939_six_power_waist.py)" = 62a6a59610567b385135eea093104692e16d050b
+          test "$(git hash-object 6b811939_six_power_waist_independent.js)" = 3c55e1bda78e07ccd6432e32dc095ed2cb7b565a
+          python3 --version | tee "$RUNNER_TEMP/sixth-waist/python-version.txt"
+          node --version | tee "$RUNNER_TEMP/sixth-waist/node-version.txt"
+          sha256sum 6b811939_six_power_waist.py 6b811939_six_power_waist_independent.js | tee "$RUNNER_TEMP/sixth-waist/source-sha256.txt"
+          python3 6b811939_six_power_waist.py | tee "$RUNNER_TEMP/sixth-waist/python-bounds.log"
+          node 6b811939_six_power_waist_independent.js | tee "$RUNNER_TEMP/sixth-waist/independent-bounds.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-sixth-waist-directed-bounds
+          path: ${{ runner.temp }}/sixth-waist/
+          if-no-files-found: warn
