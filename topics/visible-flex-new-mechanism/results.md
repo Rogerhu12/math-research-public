@@ -27,3 +27,7 @@
 - [指定盒样条相对光顺的同一确定全闭初度量](results/R940-a-fixed-relative-box-spline-regularization-defines-the-complete-smooth-nonreal-initial-metric-with-explicit-geometric-error.md)。零面的世界位移<4×10⁻²³、法差<2×10⁻¹¹、reach≥.814；全时共同 g 仍待求。
 
 - [实际解析整闭参考、八真材料标消元与完整物理链](notes/2026-12-07-an-actual-analytic-whole-closed-reference-and-an-exact-material-marker-parameter-space.md)（数值证据）：47774072370原生9.486s，新参考held κ1.15745/内球D8.13121，组合Jac绝差3.9e−12/伴随5.53e−15；整族另求，不宣硬片或全时reach已保。
+
+- [26,904站不等径熵参考的完整梯度薄层](results/R940-an-integer-spatial-slab-certifies-the-entire-analytic-entropy-reference-of-the-asymmetric-cap.md)。338,305个整数盒全清，解析初参考的reach大于.82725，直径小于8.133352。
+- [连续硬盘闭初帽的完整世界网与长弦实路上界](results/R940-the-complete-smooth-nonreal-initial-cap-has-registered-world-enclosures-and-directed-short-route-prices-for-every-long-material-chord.md)。全31,484点图对184个长弦源新增实路，末弦下5.0441333008的标对有初路上5.0852067566；仍待独立距离下界与共同度量变形。
+- [修复角索引后的全盘双端测地追逐证](results/R940-the-complete-auxiliary-nonreal-immersion-certifies-every-rim-pair-against-two-freely-continued-geodesic-pursuers.md)。对实际复扭盘的全标、全相与r≤.814，指定必要判据不排；整周与整盘余格均归零。
