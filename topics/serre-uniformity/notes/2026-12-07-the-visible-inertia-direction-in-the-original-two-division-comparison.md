@@ -18,7 +18,7 @@ $$
                       J\in\mathbf Z,\qquad
        D^{3/2} A_c>p^{1-\epsilon}.                                    \tag{3}
 $$
-The class-number estimates do not make the threshold effective. There are no conditions on $2$, the common cubic subfield of the two division fields, the denominators, or the other inertia product.
+Section 5 strengthens the second inequality to $D^{5/4} A_c>p^{1-\epsilon}$ by using the Gram matrix of the descending prime columns. The class-number estimates do not make the threshold effective. There are no conditions on $2$, the common cubic subfield of the two division fields, the denominators, or the other inertia product.
 
 ## 1. The single group of tests that sees this product
 
@@ -84,3 +84,31 @@ $$
 Thus the integral period is the zero vector. A surviving differential at the chosen original cusp, from the same physical $\kappa$, has first coefficient of modulus $\ge p^{-C}$ and polynomial Petersson norm as proved in §3. Its integral along this path cannot vanish for $0<|t|\ll\exp(-c_1p/(\sqrt D\log^2(2p)))$: the leading term has size $\ge p^{-C}|t|$ whereas the tail is $O(p^C|t|^2)$ by the fixed-radius cusp-disc Cauchy bound of R2062. This contradiction proves the second assertion of (3).
 
 The integral noncube bound that uses the product of *all* active primes does not itself bound $A_c$: the complementary $A_{-c}$ can account for that product even after proving integrality. Here the definite divisional test, archimedean label and short-correspondence construction all use (4) for the same direction. The earlier oriented result with exponent $D^{5/4}$ chooses the direction canceled at a particular dyadic comparison and requires the dyadically selected local assumptions. Formula (3) chooses by the original local character at $p$ and has no dyadic hypothesis; when the two directions happen to agree the previous stronger $D$ exponent remains available under its stated assumptions.
+
+## 5. Pairing the prime columns improves the discriminant exponent
+
+With the same choice of $c$ and no other hypotheses, one has in fact
+$$                         D^{5/4}A_c>p^{1-\epsilon}.                \tag{8}$$
+Use the $\kappa$ selected at the original complex cusp in §3. The following count takes place at this single $\kappa$, in the complex Brandt space with its usual stabilizer-weighted inner product. Write $S=\sqrt D\,a$, and normalize the class sum $w$ by multiplying by its total class mass, so each transported summand has a fixed unit-vector normalization and a coefficient of absolute value one, up to the bounded CM unit index. This does not change any of its nonzero Hecke components.
+
+At an auxiliary prime $r\nmid 2paD$ subtract the horizontal part of $T_rw$. There is no horizontal edge at an inert prime. At a split prime $r=\mathfrak r\bar{\mathfrak r}$ the two horizontal isogenies act on the entire weighted CM orbit by multiplication by the respective ideals. Reindexing the class sum, with its transported local weights, gives $(\Omega(\mathfrak r)+\Omega(\mathfrak r)^{-1})w$. Here the unnormalized spherical Hecke operator counts each edge once; replacing the two values by their inverses leaves this scalar unchanged. Thus the column $v_r$ of descending edges only lies in the same joint Hecke support as $w$. Each automorphic system contributes at most one dimension to the span of these columns: all good Hecke operators act by scalars on that system, including its possible old multiplicity.
+
+For primes $r,s$ in $(R/2,3R/4)$ let $C_{rs}$ count ordered pairs of descending candidates with the same underlying supersingular target and nonparallel normalized embeddings, allowing the bounded special-fiber isomorphisms. Section 4 and the maximal-order count it cites give *for each pair of primes*
+$$                 C_{rs}\ll p^{o(1)}Da^2rs/p.                     \tag{9}$$
+Indeed, for a given nonparallel ordered pair $(X,Y)$, the order of the first normalized embedding has conductor $ar$ and that of the second has conductor $as$. Each normalized optimal embedding recovers its unique CM lift; on each side its unique ascending edge recovers the source and the descending label. Thus the bound for maximal orders containing $(X,Y)$ also bounds the number of actual ordered pairs up to a constant, with no $h_a$, $r$ or $s$ multiplier. The two-sided ideal ambiguity and the unit groups are bounded as in the proof of (3) of the two-wild-places count. The diagonal self-comparisons by a noncentral automorphism not preserving the embedding are likewise nonparallel and included in (9); an automorphism preserving it is in the order of conductor $ar>1$ and is central. Parallel comparisons force the same normalized lift, $r=s$, and the same descending label up to its CM unit symmetries. Those copies have the same phase by invariance under the stabilizing principal idèle. All these statements also apply with the spherical test at $2$. At the division place each class contributes a transported unit vector in dimension at most two. The inner product of any two of these vectors has absolute value at most a fixed constant, independent of the order of $\Omega$.
+
+Let $G_{rs}=\langle v_r,v_s\rangle$ and $h=h_a$. There are $\asymp hr$ descending candidates in the $r$ column. For different primes, there are no parallel comparisons. For the same prime, removing the at most $O(C_{rr})$ labels in nonparallel comparisons gives singleton candidates; each contributes a norm bounded below by an absolute positive constant. In a stabilizer model, the same bound follows by removing candidates for which a noncentral special-fiber automorphism gives a nonparallel self-comparison. The remaining stabilizer is central and acts trivially. The diagonal upper estimate follows by summing the parallel terms and bounding each nonparallel term by its absolute value. Consequently
+$$ \begin{split}
+       hR-O(C_{rr})&\ll G_{rr}\ll hR+C_{rr},\\
+                 |G_{rs}|&\ll C_{rs}\qquad (r\ne s)
+ \end{split}                                                        \tag{10}$$
+where the first lower estimate means $G_{rr}\ge c_0hR-C_1C_{rr}$ with fixed positive constants. Meanwhile $h=S p^{o(1)}$ in the logarithmic range at issue, with the lower bound given by Siegel and the upper by the imaginary quadratic class-number formula.
+
+Suppose $S R^{3/2}\le p^{1-\delta}$ for a fixed $\delta>0$, with $R$ growing by a positive power of $p$. Then $C_{rr}=o(hR)$. There are $k\gg R/\log p$ auxiliary primes in the interval, after omitting those dividing $2paD$. The positive Hermitian Gram matrix on these primes satisfies
+$$
+ \frac{(\operatorname{tr}G)^2}{\operatorname{tr}(G^2)}
+ \gg \frac{k}{1+k p^{o(1)}(SR/p)^2}\gg k .                        \tag{11}
+$$
+Here the denominator uses the *squares* of the off-diagonal absolute values in (9). By Cauchy–Schwarz on the nonnegative eigenvalues, the left side is a lower bound for the rank. Removing the possible one-dimensional norm system still leaves $\gg R/\log p$ different cuspidal Hecke systems carrying the required period for this fixed label. Neither independence of the class phases nor a moment over different local types is needed.
+
+If (8) fails, take $R=\lfloor p^{\epsilon/8}\sqrt D\rfloor$. Then $S R^{3/2}\ll p^{1-13\epsilon/16}$ and $R\ll p^{2/5}$ (on decreasing $\epsilon$ to a fixed smaller positive value if needed). Integrality already follows from (3). Substituting the rank from (11) into (7) gives $(p/k_0)\log p=o(p/(\sqrt D\log^2(2p)))$, at the same physical label where §3 supplies a polynomial first coefficient. The final torsion and integral-period argument of §4 now proves (8). The older dyadic direction and (8) have the same discriminant exponent; their selections of the inertia primes and their local hypotheses differ.
