@@ -1,0 +1,32 @@
+{
+  "original_dispatch": [
+    "scripts/contact_H040_fixed_free75_positive_material_sources_on_the_registered_numerical_dispatch_4f20805d.py",
+    "1a1f7f24a244bbf3cb3f8b9e5aaf7f52ea2b5b4d8c7ad96f7bfb1e6cd542c876"
+  ],
+  "original_plan": [
+    "parameters/H040_fixed_free75_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "312c1f63e711209165bb462218995b6c4644a5f469335a5ccf79fe5ec7e2094d"
+  ],
+  "positive_worker": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "original_manifest": [
+    "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/run.json",
+    "168a3783790b621cf9795f7272f6c461a086d9058628ee7c5e8ae2938b87581c"
+  ],
+  "measured_result": [
+    "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/output/positive_material_rules_and_measured_held_field.json",
+    "456ac70496b8ed3c3301e1aa9224772eae515aed1eb1fc7acb67a8f3e2b11004"
+  ],
+  "run_request_sha256": "72dd0a7321ca10855635ce0838fe00abba0eda517f4d71cf7188dceb9f7c982e",
+  "original_archive": {
+    "run_id": 47718558560,
+    "job_id": 146300584560,
+    "source_commit": "2e6dab1e18b163132931f8ba4cb60a41686c9c55",
+    "archive_id": 16017455239,
+    "archive_name": "q151-extension-47718558560-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch",
+    "archive_bytes": 214152,
+    "archive_sha256": "a31bafc7b4daf6a20e94902fd15cf2e116855967fcc23acf5fbd447f9fdabaab"
+  }
+}

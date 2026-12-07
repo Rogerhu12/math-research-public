@@ -1,0 +1,20 @@
+{
+  "name": "H040-fixed-free75-correct-the-measured-positive-material-force",
+  "script": "contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.json",
+    "--request-sha",
+    "0144301b69695ba2e18b0659361b7e6666c017174755fe7fe33cb1068ce4a722",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
