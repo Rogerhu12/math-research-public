@@ -45,3 +45,6 @@ R158惰辅助射线让原两mark的全部cofactor网格忠实读取b_p，并提�
 ## E. 原tame单位的更强有限精度目标
 
 R159给两原g_d在忠实tame格的精确class指数；其global p³非幂足给whole-primary零，split原R8的local p⁴非幂亦然。尚无无穷研究p的成功供给。class p-rank、class length与local regulator指数不同，非零p-adic logarithm不能替代所需上界。
+
+
+R159两辅助素补篇的mod p证书是必要且充分的，但给定p的自适应Chebotarev构造需要r个辅助素，仍缺无穷p的r≤2。不得把原R112 −I处几何nonpower或R158全mask直接当新增导子的canonical Kolyvagin类。

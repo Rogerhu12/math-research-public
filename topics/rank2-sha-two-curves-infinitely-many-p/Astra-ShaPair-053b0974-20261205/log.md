@@ -149,3 +149,9 @@ R158高CM权已推7f7c20ac，非快进即rebase核规则后成功。惰辅助补
 
 R158两ray已推727ac8cc；R159源R8、Rubin Th1/AWS、Oukhaba三式root全文亲核，original独立复核通过。global p³及split原local p⁴非幂都给whole usual primary零，惰p保正确R-length及local秩。
 #85评论7469618728实际报三项，旧字段漏掉的两项已在7469694402补齐；再读三协调issue无未读新结论。pull超时后增大异步等待并保literal rebase，成功才计同步；继续横向非幂。
+
+
+### 2026-12-07 02:21 UTC — 原Euler系统的最小辅助素数目
+
+R159主稿已推328d3226，literal pull读fc81f010，根/题面同。补篇root全文读Rubin AWS §§8–9与逐项论证，original独审：最小非零mod p原导数support恰为class p-rank，≤2 iff whole usual primary零。
+大M全order经universal cocycle/H90兼容降p，不将任意大层非零冒作首层非零；继续真正横向供给。

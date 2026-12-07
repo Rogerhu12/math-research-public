@@ -42,6 +42,8 @@ R157第三补篇3372d9df证明同一g在原P,T的交比C非根单位，并与R11
 
 **R159原tame单位指数：** 两d及所有大good split/inert p，F=K(E[𝔭])的忠实χ分量为秩1 R-unit格U；原同一g_d(t)精确生成p^ℓU，ℓ=length_R eχCl(F)。R=Z_p或W(F_{p²})。单smoothing全C_F生成由Robert规范及Oukhaba三式完整付，Rubin finite Gras给指数。原global p³非幂足给Sha[p∞]=0；split原R8的local p⁴非幂亦足给Sha[p∞]=0（强化原finite结论）。r=3由真实idèle序列给全局units在本地再多一p，r≥4由class index给四p；inert不冒用local秩1。root已亲读R8、Rubin1987/AWS、Oukhaba原段，original独审通过。横向成功供给未证。
 
+**R159原Euler两辅助素补篇：** r=dim_{R/p}(eχCl(F)/p)恰等于同一个真实Robert Euler系统中mod p非零canonical Kolyvagin导数的最小辅助素数目。因此usual Sha[p∞]=0 iff某至多两辅助素的原导数非零。下界用真实principal divisor/φ_q，上界用exact单unit指数、逐次α同时择q及全order M；universal integral cocycle付κ_M→κ_p的H90根兼容。原两曲split/inert皆同一R-length，不依未证primitivity。辅助素须满足完整division/Frobenius条件，未当固定角或R158 mask，仍无横向供给。
+
 ## 当前工作与规则同步
 
 继续两原源的完整加权单位、Mordell–Weil整格与允许的Frobenius读取；须证明对无穷不同p的真实原导类非零，series非恒0、固定函数非挠均不够。私957与其他会话新增来源已读并在归档归先；新结论逐条推送并在#85报SHA。
@@ -50,7 +52,7 @@ R157第三补篇3372d9df证明同一g在原P,T的交比C非根单位，并与R11
 
 每次actual pull立刻比较README，变更先读diff并遵守；至少每小时，两库均pull。只写本会目录；token只临时CLI；HANDOFF<10KB，单MD<100KB，log每条≤5行；不force。
 
-- public_read_commit: fc81f010a597907565b3a63c53794f54a496d484
+- public_read_commit: b2ab1105446ba477fd5460582690c595d78b15c3
 - private_read_commit: 2281ef7a4059933e6a780894278efa4a69e5aea2
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

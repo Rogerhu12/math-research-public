@@ -229,3 +229,8 @@ R158补篇对每个研究p和h供两条正密度惰辅助q射线，固定有理C
 ## 同一原tame单位的全局指数
 
 R159对两d、所有大split/inert研究p给R eχg_d(t)=p^ℓU，ℓ为真实class component的R-length。全局p³非幂或split原R8的local p⁴非幂都足给whole usual primary零；反向不能把class p-rank≤2当ℓ≤2。须证明两源中至少一源的实际有限精度test在无穷不同p成功，当前无横向ℓ或local regulator界。
+
+
+## 原Euler系统的两辅助素证书
+
+R159补篇把whole usual primary零精确写为原同一Euler系统存在至多两辅助素的非零mod p canonical导数。辅助素必须在F(μ_p)/K完全分裂，导数保新增ray conductor和H90根；现有单个marked交比或R158的p^{h+1}-torsion mask不能直接替代它。Chebotarev是在给定class rank r后产生r个素，并未证明r≤2横向发生。
