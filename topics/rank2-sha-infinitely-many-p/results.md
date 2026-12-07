@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1284（两原立方杯积的实商与全精度有理迹）**　在同一局部框架，参考 $E_{-8}$ 的 Rubin 函数是单位，原商 $R=\mathscr L_{-648}/\mathscr L_{-8}$ 满足 $\sigma R=\iota R$。$r_p=[t^2]R\in\mathbf Z_p$ 的首层由一个非负有理迹读取；全部奇层的 Lagrange 有理迹 $D_{p,h}$ 满足 $D_{p,h}\equiv-s^{-d}r_p\pmod {p^h}$。某层读数不被 $p^h$ 整除即足通常主部有限，尚待无穷多个不同 $p$。 [完整证明](results/R1284-the-real-cubic-cup-quotient-and-rational-character-traces-at-all-precisions.md)。
+
 - **R1283（每个精度的绝对开 Bianchi 环路）**。两次实际下剪切与中央旋转在原 $340p^m$ 扭向量上闭合；完整未分歧差由旧角色消去。原 Eisenstein 像转移精确为 $(3/4)[t^2]\mathcal C^{7,7}$，仍须证无穷素数非零。[完整证明](results/R1283-an-absolute-bianchi-cycle-for-the-complete-gaussian-second-coefficient.md)。
 - **R1282（两原立方行的完整有序 tame 边界及实际权一切向）**。全部原导子 $72$ 标记的两重 Gauss 变换给显式固定单位倍数，两独立局部对数在全部充分大惰素均非零。DLR 原切向上的组合恰为零；独立运动杯积的无穷非零仍开。[完整证明](results/R1282-the-complete-ordered-cubic-tame-boundary-and-its-actual-weight-one-tangent.md)。
 - **R1281（原 Jacobi 商、有序 tame 边界和整范数差的精确估值）**。固定 CM 纤维的全部旧标记均给非绝对阿贝尔的真值，范数 $557$ 的两有向值之商均非根单位。运动互易的扭点部分是 $-8\,\mathrm{div}\Phi$；124 维整证书分开非挠点的全部旧平移。惰 $p$ 上范数差在泛点的估值等于固定非挠椭圆对数的最小估值，原点值仍一。[完整证明](results/R1281-the-original-jacobi-quotient-its-ordered-tame-boundaries-and-the-exact-norm-defect.md)。

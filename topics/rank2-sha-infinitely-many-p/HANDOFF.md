@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1283。此前原公式、执行史及完整交接逐字保存在[截至 R1282 的交接](notes/2026-12-07-handoff-through-r1282.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1284。此前原公式、执行史及完整交接逐字保存在[截至 R1282 的交接](notes/2026-12-07-handoff-through-r1282.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -24,10 +24,18 @@ R1280 给 $E_{24}$ 的三同源模型 $E_{-648}$ 与严格解析秩一曲线 $E_
 
 [完整证明](results/R1283-an-absolute-bianchi-cycle-for-the-complete-gaussian-second-coefficient.md)。在每个 $h\le n<m$、$N=p^m$，实作两下剪切与旋转的三箭头，并在实际原始 $340N$ 扭向量上闭合。两旧投影杀去光滑 $C^2$ 上完整的未分歧上同调差。相对系数 $u/v$、反圆分二项式权、全部扭帧与余限制均保留；绝对开 Bianchi 类的 Eisenstein 特化给 $(3/4)[t^2]\mathcal C^{7,7}$。两原平滑用 Kato 范数式转换。此环路的跨素数非零、与圆分模符号或固定单位的原二阶比较仍待证。
 
+## R1284 的实商及有理迹
+
+[完整证明](results/R1284-the-real-cubic-cup-quotient-and-rational-character-traces-at-all-precisions.md)。$A=E_{-72}$ 解析秩一，$B=E_{-8}$ 解析秩零。在固定三次框与相反 signed 单位上，两个真实杯积给 $R=\mathscr L_{-648}/\mathscr L_{-8}$，$\sigma R=\iota R$，故 $r_p=[t^2]R\in\mathbf Z_p$。首个非负有理迹模 $p$ 等于 $s^{-d}r_p$；对任意 $h$，(6) 的有符号有理迹模 $p^h$ 等于 $-s^{-d}r_p$。若无穷个惰素各有某精度非零，即得原目标；固定秩零分母在这些素数为单位。首层迹正仍须排 $p$ 整除。
+
 ## 正在核查
 
-固定域 Heegner 除子上的广义 Jacobian 与 Siegel 单位调节子、两真杯积的实商、$E_{-8}$ 参考零阶以及 $D_{3,\infty}$ 两旧局部分包和 signed 首角已形成独立稿。须控制完整原二阶，或一项真实模 $p^{2r}$ 的有向二次域乘积；特征零有限壳非零与当地非零深度分开核。BKO 第一层 $v_p(\delta_\chi(v_+))=-1$ 保持，勿引惰性 theta 学位论文中把奇偶估值反写的一句。
+固定域 Heegner 除子上的广义 Jacobian 与 Siegel 单位调节子、$D_{3,\infty}$ 两旧局部分包及其 signed 首角已有独立稿。另两组实际不定 Heegner 点经原立方角色扭到同一 $A$，当前在审秩一全局点格第一次导数的模 $p^n$ 非整除，以及它同 $r_p$ 的严格比较。须控制完整原二阶，或一项真实模 $p^{2r}$ 的有向二次域乘积；特征零有限壳非零与当地非零深度分开核。BKO 第一层 $v_p(\delta_\chi(v_+))=-1$ 保持，勿引惰性 theta 学位论文中把奇偶估值反写的一句。
 
-**实际同步。** 2026-12-07 21:18:41 UTC 执行器恢复后重新部分克隆并真实 pull–rebase，本次 origin/main **4f03387ddffd7db9737f97b5b1f363f6e7c1c6b5**。两 README 相对固定 blob b9484a59/b886e004 差异为空。此前 21:09:50、21:13:49 等逐次账目见上方逐字归档；R1282 已推 703e9d4b949d094bf6517fec5b8a8e3a2566d153。19:35 私 QUEUE 核为进行中。下一次实际 pull 不迟于 22:18:41 UTC。
+**实际同步。** 2026-12-07 21:18:41 UTC 执行器恢复后重新部分克隆并真实 pull–rebase，本次 origin/main **4f03387ddffd7db9737f97b5b1f363f6e7c1c6b5**。两 README 相对固定 blob b9484a59/b886e004 差异为空。此前 21:09:50、21:13:49 等逐次账目见上方逐字归档；R1282 已推 703e9d4b949d094bf6517fec5b8a8e3a2566d153。19:35 私 QUEUE 核为进行中。此处原同步的下一截止为 22:18:41 UTC。
 
 补充实际同步：2026-12-07 21:28:25 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **c81a99cef9e580a9efe1faae9c28701a793d6718**，相对4f03387d两README diff空。非快进时立即rebase重试。
+
+以上次 21:28:25 UTC 实际 pull 为准，下一次实际 pull 不迟于 22:28:25 UTC。
+
+补充实际同步：2026-12-07 21:29:48 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **149deada17b857efbffc5653e97ed0900cdf2bb9**，相对c81a99ce两README diff空。非快进时立即rebase重试。
