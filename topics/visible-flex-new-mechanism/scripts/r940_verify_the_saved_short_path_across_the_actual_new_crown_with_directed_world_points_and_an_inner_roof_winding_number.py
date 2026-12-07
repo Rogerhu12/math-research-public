@@ -10,7 +10,7 @@ def q(x):
     t=F(x);return arb(fmpq(t.numerator,t.denominator))
 def nominal(x):return float(x.mid())
 def bnd(a,b):return a.union(b)
-def length2(x):return sum(v**2 for v in x)
+def length2(x):return sum(v*v for v in x)
 def nonnegative_root(a):
     lo=a.lower();hi=a.upper()
     if hi<=0:return arb(0)
@@ -144,8 +144,8 @@ def boundary_cert(obj,points):
             x,t=obj.loc(j,F(k,n));y,v=obj.loc(j,F(2*k+1,2*n))
             p=inner(x,t);c=inner(y,v)
             regular=[F(round(nominal(a)*10**8),10**8) for a in p]
-            er=nonnegative_root(length2([a-q(b) for a,b in zip(p,regular)]))
-            if not er<q(F(1,2000)):raise ArithmeticError(('wide rational boundary vertex',j,k,er))
+            er=sum(abs(a-q(b)).upper() for a,b in zip(p,regular))
+            if not er<q(F(1,2000)):raise ArithmeticError(('wide rational boundary vertex',j,k,str(er),[str(a) for a in p],[str(a) for a in regular]))
             vertices.append(regular);midballs.append((c,(1+R)*le/q(2*n)+q(F(1,2000))))
     minimum=None;minimum_w=999
     for arr in points:
