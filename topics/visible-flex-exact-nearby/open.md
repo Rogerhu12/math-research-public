@@ -1,15 +1,15 @@
 # 待解：同一可见精确闭等距族的实际存在
 
-## 2026-12-07 18:02 UTC 当前真正缺口
+## 2026-12-07 18:48 UTC 当前真正缺口
 
-**原R497无壳的真正P24非线性投影零已由R577完成；固定宽P15的α/b=.7与全角两帽C²匹配由R571完成。两者是不同实际场，尚无全部角向Gauss零。** 已成结论直接引用，中央[负Newton勘误](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)保留。
+**R580已在同一真实P24解上锁实际ρ=α1693；R579给该点全整数主模型弦下界>.5714555。R571另一固定宽P15点的α/b=.7与全角两帽C²匹配仍有效。尚无全部角向Gauss零，也尚无最终闭族。** 中央[负Newton勘误](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)保留，既成结论直接引用。
 
-1. **R577同一点锁真实旋数并继续全角。** [R577](results/R577-twenty-five-nonlinear-material-modes-with-the-two-genuine-polar-graphs.md)的25材料Gauss行包含全部径向、两真polar图的投影primitive与两R512规范；无额外壳，‖(z,16δη,δκ)‖<2.4770e−11。旋数ρ与b尚自由，κ未消，高角体及口残仍在。当前优先原P3内负窗的宽d1：保持根/cut胚，但必须付随真实P24解支的方向响应，固定场正横截不是完成锁相。同点完整b的移动根/有限部另由新核支付。锁ρ后按同一点的全jet盒转移有效高域，不能直接搬P3数字。
-2. **同固定宽P15的余角与全部反馈。** [同点源及极帽](notes/2026-12-07-e68bc6c3-R571-complete-angular-body-after-polar-matching.md)给两raw口源严格0、全体H1dual<4.448e−9；[R575](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)给0..24全部径向/两真实natural=raw帽/ηκ/gauge type-fixed逆<64921.163。新[正翼整消](notes/2026-12-07-e68bc6c3-R575-positive-wing-reduction.md)在0..354仅留328022维完整节点/参数/规范，[同点宽带回传](notes/2026-12-07-e68bc6c3-R575-wide-material-return.md)使j≥355回E24反馈<2.61649e−7、一角损<.000278656。E31/39/46的普通行后验未过足门，新真实Riesz/高精度继续；不得先认全中频逆。R569/R572定性高域/Fredholm不提供有效截止；薄负δ壳的j~δ^-3/2过渡不能借P3跳过。
-3. **同P3有限全反馈及可转移输入。** [R566非均匀七带](notes/2026-12-07-e68bc6c3-R566-seven-current-angular-bands.md#nonuniform-lower-cutoffs-and-the-finite-border)完整混合逆<11.792，保j<28672与33553上段候选（总62225）；另一最低24576方案总79351。各投影独立、不取交集，所有中转/零模/双帽/北adjoint/真实乘子漏均保。[R557三线与完整Riccati](notes/2026-12-07-e68bc6c3-R557-three-lines-complete-caps.md)在J32768全北帽<216.418614549、J65536<12.441099441；所有非径项、两向块和无限Sturm尾保。新平均径传递/参数导数整λ覆盖正在并行。R573/R574真正全波与参考均值可用，各自条件不省略；完整保留有限Schur仍待。
-4. **同一闭族最终验收。** 在同一个对象上完成全Gauss后消κ、安装两个真开握、冻结同一g并构造整条C²连续精确C²闭嵌入族。R576已给真实闭有平握族的任意小共同三凸起后处理，排全部Euclid含反射并保严格reach/直径/整像余；不能提前当已存在该闭族。整像未配准Hausdorff≥.05D、握径≥.2D、全时reach≥.03D仍须在同一族同时验证。R494/R571条件几何管不代全零。
+1. **同一P24+α点的完整余角。** [R580](results/R580-the-prescribed-physical-rotation-at-a-twenty-five-mode-meridional-zero.md)用负带内部宽d1，vanish于两根/cut/规范附近；25材料Gauss行的全部径向、两真polar投影primitive与两规范同零，53维非零度；κ和高角体/帽残仍在。正式初界E<7.017e−11、|ξ|<3.594e−7；[R579](results/R579-the-signed-physical-phase-at-the-unshelled-twenty-five-mode-zero.md)已使用实际逐槽收窄E<4.505093e−11、|ξ|<2.482509e−7，给同点b∈(.69235791178,.70735567359)及全j主模型下界。新的0..46完整节点谱/无限径补已通过，并分别用R571/R577/R580实际逐群管作同点转移，R581 source/receipt/正文正在推；不预支未提交证明。随后复用全46矩和原signed forcing求实际特定响应与同支d1列，升真正P46+α；继续全体更高角反馈，不能把有限46头当完整Gauss。
+2. **同点有效高域和完整有限Schur。** [R578](results/R578-cell-averaged-complete-radial-impedance-and-parameter-boxes.md)已完成8192径子格/128闭λ箱与全无穷尾，完整同R556 J32768南北帽<4.731663850/39.379324282，J65536<1.985422750/7.619451357；非径项、双向块、全部Sturm谱均保。R579已实证R580 root/η/q0落其纯径输入，V/V′亦有实际新界，全球label及其余symbol导数还须各自价。R566原P3非均匀七带全逆<11.792仅属其原点；j<28672加33553上段候选的总62225未解有限Schur不能省去或把不同投影取交集。global继续新点全label、波、帽、北adjoint、真实乘子漏；root研究将R574精确角均三槽参考真正接入完整传播，不把一阶30.875直接替旧Born量。
+3. **同固定宽P15另一完整中频路径。** [R575](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)同R571全E24逆<64921.163；[两正翼整消](notes/2026-12-07-e68bc6c3-R575-positive-wing-reduction.md)使0..354仅留328022维真节点/ηκ/规范，[宽C回传](notes/2026-12-07-e68bc6c3-R575-wide-material-return.md)使j≥355回E24全反馈<2.61649e−7、一角损<.000278656。新E31/E46谱已通过原先普通行后验门的困难，完整0..354及全Schur仍须。R569/R572的定性Fredholm/全相位方向不提供有效非线性像；薄δ壳j~δ^-3/2过渡不能借P3跳过。
+4. **κ、真握及同一闭族验收。** 同一完整Gauss根成立后，使用该点真实输出锚/完整原冻结κ列付KW消元；当前只P24零不能宣称κ=0。然后安装两真开握、冻结同一g，构造整条C²连续精确C²闭嵌入族，并在同一族证握径≥.2D、整像未配准Hausdorff≥.05D、全时reach≥.03D。R576的三固定凸起排全部Euclid含反射是对已存在真实闭平握族的条件后处理，不能代替该族的存在。R494/R571的条件几何管亦不能代全零。
 
-原4×4行费疑点已按真实source blob ca53ec0b及R575生成器bd5b78e逐字排除：每个L_iD_iL_j绝对值本来就在费内；R570/R575/R577原证保持有效，不重跑旧矩。换极aux/删gauge/用有限metric列时须加回旧κ冻结源并重新计实际残差。全局命题及替代有限度方案见[GAPS](GAPS.md)。做完当前子项继续，不因阶段、时间、执行器或额度而收尾。
+旧4×4疑点已按真实ca53ec0b源及bd5b78e生成器排除，各乘积绝对和原本齐全，R570/R575/R577原证有效，不重跑旧矩。换aux/输出锚/规范时须保原κ冻结源与真实残差。全题其他路线见[GAPS](GAPS.md)。已成子项后继续，环境、时长、阶段或限流均不是结束。
 
 以下为历史记录，遇“待付/当前”以本节、最新H和正式证为准。[此前完整open](https://github.com/Rogerhu12/math-research-public/blob/d141f273f5f66c661b875d2def6b478d1700f671/topics/visible-flex-exact-nearby/open.md)保留全部旧义务和递归入口。
 
