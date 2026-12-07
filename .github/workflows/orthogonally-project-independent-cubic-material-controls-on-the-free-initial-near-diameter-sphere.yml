@@ -50,7 +50,26 @@ jobs:
           test "$(git hash-object staged/original_projection.py)" = "aa478f8b5f8269e56d2837ec831bff911631895a"
           cp staged/entropy_field.py staged/entropy.py
           cp topics/visible-flex-new-mechanism/scripts/r940_carry_two_genuine_nearly_diametral_materials_across_the_analytic_34355_sphere_by_certified_small_projected_maps_with_complete_material_two_jets.py staged/marked_map.py
-          test "$(git hash-object staged/study.py)" = "a7ccc7dfc1219860057355f8e3acadb37dd7a7c4"
+          test "$(git hash-object staged/marked_map.py)" = "a7ccc7dfc1219860057355f8e3acadb37dd7a7c4"
+          cp topics/visible-flex-new-mechanism/scripts/r940_correct_the_full_material_shear_on_the_moving_initial_and_later_thick_spheres_by_periodic_time_sections_of_projected_cubic_splines.py staged/study.py
+          test "$(git hash-object staged/study.py)" = "cc7fea2bff3170375a5dae6be89ea1184b4a459c"
+          cp topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_and_later_surfaces_of_the_near_diameter_mark_family_with_log_metric_and_joint_focal_and_ball_constraints.py staged/floating.py
+          test "$(git hash-object staged/floating.py)" = "dd197f106dfcca84cff256cea285cfc0e00cf18a"
+          gh api repos/${{ github.repository }}/git/blobs/e8ea392e03a5cf6f849df86e7fbccaab6c21d3b3 --jq .content | base64 --decode > staged/geometry_rows.py
+          test "$(git hash-object staged/geometry_rows.py)" = "e8ea392e03a5cf6f849df86e7fbccaab6c21d3b3"
+          gh api repos/${{ github.repository }}/git/blobs/a2c0d4a905e216f858ed8692c83b685561c6f075 --jq .content | base64 --decode > staged/geometry_jacobian.py
+          test "$(git hash-object staged/geometry_jacobian.py)" = "a2c0d4a905e216f858ed8692c83b685561c6f075"
+          gh api repos/${{ github.repository }}/git/blobs/170fda5df629a7e9116bd3c436cc5a06f7d480a1 --jq .content | base64 --decode > staged/physical.py
+          test "$(git hash-object staged/physical.py)" = "170fda5df629a7e9116bd3c436cc5a06f7d480a1"
+          gh api repos/${{ github.repository }}/git/blobs/711a5b6f678b8c4424eeeac0a4856c39dd074725 --jq .content | base64 --decode > staged/binary_full.py
+          test "$(git hash-object staged/binary_full.py)" = "711a5b6f678b8c4424eeeac0a4856c39dd074725"
+          python - <<'PY'
+          import ast
+          from pathlib import Path
+          source=Path('staged/binary_full.py').read_text()
+          node=next(n for n in ast.parse(source).body if getattr(n,'name','')=='BinaryLogMetric')
+          Path('staged/binary_log.py').write_text('import numpy as np\nfrom metric_jacobian import symmetric_coordinates,symmetric_load\n'+ast.get_source_segment(source,node)+'\n')
+          PY
           cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_small_entropy_on_the_true_finite_Wells_normal_graph_using_the_sharp_active_simplex_and_centered_dual_Gibbs_coordinates.py staged/stable_graph.py
           test "$(git hash-object staged/stable_graph.py)" = "01359f0a59f277a97101ab2250a3b1eee38ee35a"
           cp topics/visible-flex-new-mechanism/scripts/r940_bend_the_entire_certified_analytic_34355_site_initial_sphere_through_a_shortening_of_two_free_material_marks.py staged/seed.py
