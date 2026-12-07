@@ -219,3 +219,5 @@
 
 - [十次完整材料环物形更新及全部实际拒步](notes/2026-12-07-ten-canonical-full-ring-physical-steps-preserve-finite-geometry-but-the-two-ended-metric-error-remains-large.md) — 78c75d10；47873004246全log10.13495→10.08730，art16083623718，不达共同g。
 - [非凸脊滚动环面全时reach≥.994，初径<9.903370；同一末态材料幅>3.02887488、像幅>.62536858](results/R940-a-complete-thick-torus-has-simultaneous-visible-and-material-motion-after-a-shear-of-its-convex-meridian-cores.md)；两个周期已闭合，原注册末Gram峰10.03103，仍欠共同g。
+- [原滚动环面全周期XYZ实48步，独立33时度量峰9.74366、主曲率与法球越界](results/R940-the-first-cartesian-fit-on-the-complete-thick-torus-closes-both-periods-but-held-curvature-and-opposite-ball-constraints-fail.md)。
+- [另一个完整环面在整个连续运动中逐点精确保原面积形式；全时reach≥.994，末δmat>3.08425、δE>.12753，首配准的局部剪切仍大](results/R940-a-complete-visible-thick-torus-preserves-one-material-area-form-and-both-opposite-marks-throughout-its-motion.md)。
