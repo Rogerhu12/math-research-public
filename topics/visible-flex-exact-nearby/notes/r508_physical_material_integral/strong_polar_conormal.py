@@ -80,7 +80,7 @@ def coeff(u,k,w,W,S,C,M,p,a,ca,ma,ct,mt):
     return ([AX.d,2*BX.d,EX.d,AX.dt+BX.da,BX.dt+EX.da,dV],
             [AX.v,BX.v,EX.v,AX.t+BX.a,BX.t+EX.a,V])
 
-def cell(AF,T,i,j,row,l,r,root,sg,projected=None):
+def cell(AF,T,i,j,row,l,r,root,sg,projected=None,coefficients=None):
     u,k,w=metric(row,l,r);J=w*w
     v,a,aa,aaa,p,pa,paa,q=scalar_at(AF,i,l,r,sg==1)
     x=centered(l,r,Ball(AF.Z.times[i]))/(Ball(AF.Z.times[i+1])-Ball(AF.Z.times[i]))
@@ -96,7 +96,8 @@ def cell(AF,T,i,j,row,l,r,root,sg,projected=None):
     if projected is None:extra,absolute=coeff(*coeff_input)
     else:
         from projected_polar_coefficients import coefficient_fees
-        extra,absolute,_=coefficient_fees(*coeff_input,projected,l,r)
+        evaluate=coefficients if coefficients is not None else coefficient_fees
+        extra,absolute,_=evaluate(*coeff_input,projected,l,r)
     ans=[]
     for h,ht,ha,htt,hta,haa in T.at(j,l,r,root,sg):
         Z=-C*ht+sg*M*ha;Za=-Ca*ht-C*hta+sg*(Ma*ha+M*haa)
