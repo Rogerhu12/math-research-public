@@ -4,7 +4,7 @@
 
 E137/E219原Q上通常Kummer条件；先证明无穷研究素数p至少一曲通常Sha[p∞]有限，再固定同一曲证明几乎所有p的Sha[p]=0并解决剩余完整primary。**两目标均未完成，持续研究。** 题面README、私QUEUE和只读来源均未改。只写本会子目录，另按根13授权请求只读两库source-sync。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一tree/ref/issue写者。original做实际CM母类与同一Hom的toric比较；literature做真实积分period/原系数；global为专职独审。全部证明见[results](results.md)，剩余问题见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至同Hom两周期](notes/handoff-through-the-same-hom-period-comparison-20261207.md)，递归连接全部来源、提交、issue回执和旧结论，均可直接引用，不重做。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一tree/ref/issue写者。original做实际CM母类与同一Hom的toric比较；literature做真实积分period/原系数；global为专职独审。全部证明见[results](results.md)，剩余问题见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至single-star校准](notes/handoff-through-single-star-calibration-20261207.md)，递归连接全部来源、提交、issue回执和旧结论，均可直接引用，不重做。
 
 ## 开工首件文献核对与最新归先
 
@@ -26,25 +26,27 @@ R195原Baer类9d0c5768250bf555a65944f5e82172fbaa7865de、full relaxed补篇7bbd5
 
 ## 当前工作、同步与待补评论
 
+**两种study分裂型的共同无穷测试族。** [R130第五补篇](results/R130-fifth-supplement-the-common-large-factor-packet-at-both-study-splittings.md)全文root/global核：在R57原large-factor包中保全部旧模数及E311活动，仍有≳X/logX个ell和无界p>X^.667。R53惯性/Lubin–Tate与原通常Kummer比较付惰性分支，无ordinary替代。原a±及k在每个系数位皆unit；P和y总指数皆2d<p−1，惰性唯一位直接d(P)=d(y)。d=0仍是未知原Sha[p]=0；未宣某分裂型单独无穷或任何新成功p。pairing满射域明确是整个ambient Tate模，不假设Hom自配对perfect。
+
 **原single-star校准单位。** [R130第四补篇](results/R130-fourth-supplement-the-single-inert-star-and-the-actual-calibration-unit.md)全文root/global核：在两个fixed rank1 E311/E42607都ell-active及原full-old条件下，同一真实definite β-star的全Norm p价恰2，augmentation0迫两Gaussian first moments皆unit。R126既有同ell Cayley公式保全部旧标；R130先full 2-d residual再投CM轴、互补真rank0槽整零，故原k_j两位unit。与第三补篇合得P/y的总norm指数零；两点共同指数仍未知，不宣原成功p。
 
 **真实整Hecke→极化。** [R195第四补篇](results/R195-fourth-supplement-the-ordinary-annihilator-on-the-polarized-division-hom.md)全文root/global核：actual split-Hecke Btilde经完整old/ordinary投影作用原J′；完美Poincaré及真实两Gaussian Hom给codifferent。Cartan–Leray去Eis、原period投影付Raynaud abelian-part两侧primitive；Pan两parity整投影消额外λ，得到D_j/(ζ^j−1) | B₂(ζ^j)。结合已证strict二分与真Baer Frobenius差，λ²|B₂⇔strict群非零⇔两sν零；另一支vB₂=1、Gr长1、vD=2。提交bd7590585c4bab09e90a6e149f01e821484455ea，7files exact；未选实际哪支，不等同原usual Sha。
 
-**同Hom的两GZ比较。** [R130第三补篇](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md)：换真实old角色η→η^cβ0并保同r，137 Weyl与311单邻星给fixed E311点B_jR，k_j=B_j/(ζ^j−1)整。两height公式消同极化、volume及moving adjoint；再与R59原y比较并用真实负augmentation BSD，得到v_p N(P/y)=v_𝔓(k)+v_𝔓c(k)。[i]整交换Betti±付单独period²；本篇本身未付k两指数；第四补篇现于其activity条件下付单位。原R57/split交集无限性仍待另证。root/global全文核，311原R57函数root独跑正下界。已推2cb464974f087645aea2b87a100b01c420634e09，#85 7487685996 exact。
+**同Hom的两GZ比较。** [R130第三补篇](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md)：换真实old角色η→η^cβ0并保同r，137 Weyl与311单邻星给fixed E311点B_jR，k_j=B_j/(ζ^j−1)整。两height公式消同极化、volume及moving adjoint；再与R59原y比较并用真实负augmentation BSD，得到v_p N(P/y)=v_𝔓(k)+v_𝔓c(k)。[i]整交换Betti±付单独period²；本篇本身未付k两指数；第四补篇现于其activity条件下付单位。第五补篇现付两种study分裂型并集上的共同无穷测试族。root/global全文核，311原R57函数root独跑正下界。已推2cb464974f087645aea2b87a100b01c420634e09，#85 7487685996 exact。
 
 **严格adjoint的实际二分。** [R195第三补篇](results/R195-third-supplement-the-classical-strict-adjoint-localization.md)全文root/global核：每个z的classical Gr λ-tors恰原C_off线；其ell严格子群非零当且仅当原C_off(Fr_Kell)=0。若该坐标非零，整个Gr群恰一位；任一z长度≥2则所有z严格非零。p处τ137(p)的±号由Gaussian-unit norm一并排异常，保真正short lift。提交1eb833f1861fc864579b64b071bccd921a564563，#85 7487505080 exact。未选择哪一支，也未推原mother非零。
 
-继续同一个原Hom的两种真实toric测试与R59点的积分比例，目标是保全部old角色消去真实共同period因素，再控制原母类系数；辅助Gr或某非零角不计完成。latest #85增量已读至14:40评论，新增bb0b0c24来源已归先。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
+共同period及calibration指数已付；继续原P逐位反射和共同d的算术非零输入。辅助Gr、某非零角或仅测试族无穷均不计完成。latest #85增量已读至14:40评论，新增bb0b0c24来源已归先。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
 
-Actions47844805689/job146717645451于14:42:11/14:44:36 actual partial clone/pull两库成功：公43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc、私2d96feaea738224283f9b21483bdb649b0e182bc；三README同、clean，decoded log SHA256 2198ab7329e02412332db81f08c48a5842d9f21f1c05e73d65950961a860f3a8。公native15:05:16重建partial clone并pull至6cfebf874b8410593d35de5ae2968993f87c1555、规则同、clean；私native−9后执行端再offline。新Actions47851994325/job146742809596实际两库pull成功：公6ac2414fec24e6e52c9060fbc925e72056b2c184（15:17:16 UTC）、私25a7143d3be599c5cb9c5685532c863ddea45d35（15:19:06 UTC），三pins同、clean；decoded log SHA256 07b1c83899d1061395284a4fd601ec9de715db136141e33bb348b9cfc0e6952f。15:21起API core quota短暂用尽，正文V8保，15:37恢复取日志；API从不记pull。下一公/私截止16:17/16:19 UTC。
+Actions47861601433/job146776861140两库actual partial clone/pull成功：公66f0a89ec441a263441b53a94d680ab11e4e8d19（2026-12-07 16:04:25 UTC），私90f90a56725b2bb6aaf809ead9501f8e39842981（16:06:41 UTC）；三README pins不变、clean，decoded log SHA256 a022a66e481024728034d7ea1e1c47338261814e07484b9bce008825c34a46ab。上一15:17/15:19回执及native15:05实际公pull保旧H。执行端offline时按根13用只读runner，API从不记pull；下一两库截止17:04/17:06 UTC。
 
 每小时两库actual pull并查三README，有变只读diff从新；非FF立即literal pull --rebase再非force；每条结论单推及issue完整SHA。H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI，未落文件或提交。
 
-- public_read_commit: 6ac2414fec24e6e52c9060fbc925e72056b2c184
-- private_read_commit: 25a7143d3be599c5cb9c5685532c863ddea45d35
+- public_read_commit: 66f0a89ec441a263441b53a94d680ab11e4e8d19
+- private_read_commit: 90f90a56725b2bb6aaf809ead9501f8e39842981
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 15:17:16 UTC (GitHub Actions run47851994325)
-- private_pull_observed_utc: 2026-12-07 15:19:06 UTC (GitHub Actions run47851994325)
-- public_api_read_commit: c4a75931bff6e0186944d855ae5a00575e19b26c
+- public_pull_observed_utc: 2026-12-07 16:04:25 UTC (GitHub Actions run47861601433)
+- private_pull_observed_utc: 2026-12-07 16:06:41 UTC (GitHub Actions run47861601433)
+- public_api_read_commit: 74c3c116ddb32dd5ca3b33e376af522a7cd0b51a

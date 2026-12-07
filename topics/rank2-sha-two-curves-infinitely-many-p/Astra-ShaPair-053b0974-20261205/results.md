@@ -137,3 +137,7 @@
 ### R130 第四补篇：原single-star及真实calibration单位
 
 [完整证明](results/R130-fourth-supplement-the-single-inert-star-and-the-actual-calibration-unit.md)。在固定E311/E42607于ell活动的明确前件下，双rank0 augmentation的整BSD/period使同一真实definite β星全Norm p价2；augmentation0迫两个Gaussian一阶读数皆unit。既有R126 Cayley节点机制归先；完整old trace、两符号真实toric quotient及full 2-d残余Schur比较先于CM投影，互补真rank0槽整零，于是原k_j在两位皆unit。与第三补篇合得P与R59 y总指数相等。共同首位和无穷成功p均未证明。
+
+### R130 第五补篇：两种study分裂型上的同一无穷测试族
+
+[完整证明](results/R130-fifth-supplement-the-common-large-factor-packet-at-both-study-splittings.md)。既有R57 large-factor族可加全old模数与E311活动，仍有≳X/logX个ell及无界p>X^.667；R53的实际惯study系数格、usual Kummer与CM分轴使同Hom/calibration比较延至惰性研究p。原a±和k每位unit，P/y总指数零，两总指数皆2d<p−1；惰性唯一位给d(P)=d(y)，而d=0恰原通常Sha[p]=0。未证明任何新d=0，也不宣每种分裂型各自无穷。root/global全文及R53/R57 primary scope独核。

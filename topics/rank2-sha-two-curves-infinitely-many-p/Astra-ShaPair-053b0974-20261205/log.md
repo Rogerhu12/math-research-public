@@ -650,3 +650,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文核双rank1活动前件、真星Norm价2、完整old labels与先2维后CM的残余比较，故原k两位单位，P/y总指数零。
 - 同ell Cayley/degree-zero机制明确归R126 finite Frobenius-row补篇，未重报旧节点结论；root重读Boutot–Zink已刊Th1.1下降图，保inverse uniformizer方向。
 - R195整极化bd7590585c4bab09e90a6e149f01e821484455ea七文件exact且issue正文已精确回读；共同y指数与无限成功p仍缺，继续惯study/全packet及实际点算术。
+
+## 2026-12-07 16:19 UTC — both study splittings on the actual common packet
+- root/global全文核惯性、完整ambient pairing、原usual局部条件及新增E311例外高度界；既有R53/R57整篇重读归先，测试族无穷不冒作成功族。
+- Actions47861601433/job146776861140实际公/私pull16:04:25/16:06:41成功，完整SHA及decoded log hash入H，三README不变。
+- single-star 9d4232721968d764567d021a43d6ef5a1d3258b5已五文件exact及#85 7488083366逐字回读；继续同P逐位反射和真正共同d非消失。
