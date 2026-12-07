@@ -14,6 +14,7 @@ jobs:
     timeout-minutes: 120
     env:
       PROJECT: topics/visible-flex-new-mechanism
+      GLOBAL_RUN_MESSAGE: ${{ github.event.head_commit.message }}
       CFG: computations/20261207-true-whole-hemisphere-energy-and-area-descent-on-step-sixteen.json
       OPENBLAS_NUM_THREADS: '1'
       PYTHONDONTWRITEBYTECODE: '1'
@@ -40,7 +41,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p "$PROJECT/scripts" "$PROJECT/computations"
-          if [ -n "${{ github.event.head_commit.message }}" ] && [[ "${{ github.event.head_commit.message }}" == *R940_REGISTERED_DISK_LOADS* ]]; then
+          if [[ "$GLOBAL_RUN_MESSAGE" == *R940_REGISTERED_DISK_LOADS* ]]; then
             CFG=computations/20261207-global-disk-loads-with-flat-hard-shielding-and-a-true-capsule-radius-check.json
             echo "CFG=$CFG" >> "$GITHUB_ENV"
           fi
