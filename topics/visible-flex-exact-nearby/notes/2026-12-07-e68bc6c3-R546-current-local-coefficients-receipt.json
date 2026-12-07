@@ -1,0 +1,194 @@
+{
+  "status": "Complete current q_m physical root and near-collar enclosures; all angles and every radial piece",
+  "baseState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "physicalDegree": 21,
+  "rawRadialDerivativeUpper": [
+    2.8494240000000005e-12,
+    3.528383522000001e-11,
+    3.0218252092200006e-9,
+    0.00014100000000000004
+  ],
+  "addedControlsZeroOnWholePositiveRegions": true,
+  "currentMeanQ0": [
+    [
+      1.0070042400069326,
+      1.0070042453376753
+    ],
+    [
+      0.9195273937160422,
+      0.9195273985837183
+    ]
+  ],
+  "currentMeanQ160": [
+    [
+      "1471738345569293938266696340572692024067172765466",
+      "1471738353360182349173445776511389887051064458359"
+    ],
+    [
+      "1343890791486613572895407962174049618696226771394",
+      "1343890798600730023662426836644663658603550106594"
+    ]
+  ],
+  "originalWideQ0EnclosuresContainCurrentMeans": true,
+  "requestedCurrentRoundedBoundsAllPass": true,
+  "tests": [
+    {
+      "name": "south.potential",
+      "valueQ128": "857338841415812994270480265336505944451",
+      "strictBound": "2.520",
+      "pass": true
+    },
+    {
+      "name": "south.derivative",
+      "valueQ128": "2981841568901794786098497338852155274880",
+      "strictBound": "8.764",
+      "pass": true
+    },
+    {
+      "name": "south.logSlope",
+      "valueQ128": "477500041649344769959413665427239724304",
+      "strictBound": "1.404",
+      "pass": true
+    },
+    {
+      "name": "south.a.derivative2",
+      "valueQ128": "272581676235205267675105685579419522419",
+      "strictBound": ".804",
+      "pass": true
+    },
+    {
+      "name": "south.a.derivative3",
+      "valueQ128": "6026392897095078785966924419300783919535",
+      "strictBound": "17.73",
+      "pass": true
+    },
+    {
+      "name": "south.a.derivative4",
+      "valueQ128": "176711931887398030670861492922809999227530",
+      "strictBound": "520",
+      "pass": true
+    },
+    {
+      "name": "south.d.derivative2",
+      "valueQ128": "272730515744617300540693324243549411836",
+      "strictBound": ".804",
+      "pass": true
+    },
+    {
+      "name": "south.d.derivative3",
+      "valueQ128": "6024804255096860724663272567790994531115",
+      "strictBound": "17.73",
+      "pass": true
+    },
+    {
+      "name": "south.d.derivative4",
+      "valueQ128": "176683735278571798238624985919816817654853",
+      "strictBound": "520",
+      "pass": true
+    },
+    {
+      "name": "south.A1minusD1",
+      "valueQ128": "6427326491084957220989714709175874098",
+      "strictBound": ".0189",
+      "pass": true
+    },
+    {
+      "name": "south.full006.a",
+      "valueQ128": "34777849231330466262461874314456101773164",
+      "strictBound": "103",
+      "pass": true
+    },
+    {
+      "name": "south.full006.d",
+      "valueQ128": "33474517040754900812880608190335118509251",
+      "strictBound": "99",
+      "pass": true
+    },
+    {
+      "name": "north.potential",
+      "valueQ128": "440914899240401542579116381667589879172",
+      "strictBound": "1.297",
+      "pass": true
+    },
+    {
+      "name": "north.derivative",
+      "valueQ128": "1579470194284320909757375175762858461891",
+      "strictBound": "4.644",
+      "pass": true
+    },
+    {
+      "name": "north.logSlope",
+      "valueQ128": "215805429938881990748350304970844594389",
+      "strictBound": ".635",
+      "pass": true
+    },
+    {
+      "name": "north.a.derivative2",
+      "valueQ128": "208457568591050402031907187297586988699",
+      "strictBound": ".615",
+      "pass": true
+    },
+    {
+      "name": "north.a.derivative3",
+      "valueQ128": "1890022491890985520713609297271149408966",
+      "strictBound": "5.57",
+      "pass": true
+    },
+    {
+      "name": "north.a.derivative4",
+      "valueQ128": "15815457133698582605375847971432286958887",
+      "strictBound": "47",
+      "pass": true
+    },
+    {
+      "name": "north.d.derivative2",
+      "valueQ128": "208469924329965329628369217165198341190",
+      "strictBound": ".615",
+      "pass": true
+    },
+    {
+      "name": "north.d.derivative3",
+      "valueQ128": "1889832247609711765017327383023129348320",
+      "strictBound": "5.57",
+      "pass": true
+    },
+    {
+      "name": "north.d.derivative4",
+      "valueQ128": "15813046442698757143656698072470936955348",
+      "strictBound": "47",
+      "pass": true
+    },
+    {
+      "name": "north.A1minusD1",
+      "valueQ128": "15512975348368849395356223073966475926",
+      "strictBound": ".0483",
+      "pass": true
+    },
+    {
+      "name": "north.full006.a",
+      "valueQ128": "17875692039886642960461796458690739986453",
+      "strictBound": "54",
+      "pass": true
+    },
+    {
+      "name": "north.full006.d",
+      "valueQ128": "26022111473330866649207977554714985975012",
+      "strictBound": "78",
+      "pass": true
+    },
+    {
+      "name": "north.inner001.a",
+      "valueQ128": "4680204621900027438433171714978523725059",
+      "strictBound": "14",
+      "pass": true
+    },
+    {
+      "name": "north.inner001.d",
+      "valueQ128": "6832560493282474392099431275839962305413",
+      "strictBound": "21",
+      "pass": true
+    }
+  ],
+  "scope": "These are actual current local coefficients and Liouville bounds. R542 and R544 give complete far-cap and raw interfaces; numerical all-order tails remain separate."
+}
