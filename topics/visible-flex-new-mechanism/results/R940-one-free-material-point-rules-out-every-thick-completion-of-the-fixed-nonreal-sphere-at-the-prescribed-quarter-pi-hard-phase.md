@@ -1,0 +1,27 @@
+# One free material point excludes the prescribed final phase on the fixed smooth nonreal sphere
+
+There is **no** one-ppm common-metric family with the registered $C^4$ initial sphere, its prescribed hard-disk phase $\pi/4$, and final reach at least one tenth of the initial diameter. The endpoint obstruction applies to every choice of the rest of the closing surface. It uses one genuine initial material point and five balls in ordinary three-space. Only the initial and final states enter the proof. A new initial metric or a shorter hard motion changes the question.
+
+## Which point and which bounds enter
+
+Use lattice unit $1/Q$ with $Q=6,553,600$. The material point is number **17,787** in the registered complementary cap. Its initial world coordinates lie in the ball of radius $164/Q$ centered at $(7,922,336,-13,417,052,-10,813,573)/Q$. Two other registered material points give $D_0\ge52,958,542/Q>8.0808322$ after subtraction of both initial world-coordinate errors. Every qualifying endpoint therefore has reach greater than $r=4/5$.
+
+Suppose that the endpoint existed, and denote the world position of point 17,787 by $y$. If both induced metrics are within relative form error $10^{-6}$ of one fixed SPD metric, their distances differ by at most the factor $\sqrt{(1+10^{-6})/(1-10^{-6})}<1.000002$. Three types of necessary restrictions on $y$ follow.
+
+1. A true initial path to a hard material label of length at most $U$ implies that the final straight chord to that label is at most $1.000002\,U$. The proof uses two of these closed upper balls.
+2. A true initial intrinsic distance lower bound $L$ implies a final intrinsic distance of at least $L/1.000002$. On any closed embedded surface with reach at least $r$, a chord shorter than $2r$ connects points at intrinsic distance no greater than $2r\arcsin(d/(2r))$. Thus the endpoint chord has length at least $2r\sin(\min(L/1.000002,\pi r)/(2r))$. Two hard labels supply open balls that $y$ must avoid.
+3. Both open radius-$r$ tangent balls at an interior point of the smooth prescribed hard disk must be empty of the endpoint surface. The certificate uses one of these balls, on the negative side of the stored native normal.
+
+The initial upper lengths were read directly from the saved graph of true initial surface routes. Its source row and positional error were checked against the initial coordinates above. The whole-surface lower lengths were rebuilt from the first-rim-hit transfer of the 41 complementary-cap calibrations. Every hard-rim coordinate and uncertainty was reconstructed from the original directed 257-by-1024 native bank at $P=3.999$ and the registered phase shift by 128 angular stations. The independent checker verified agreement with the original terminal coordinates and errors. The hard normal ball comes from a native station strictly inside the retained disk. Each upper radius was increased and each lower radius decreased by the applicable center uncertainty. The trigonometric lower bounds were rounded outward with Arb at 144-bit precision.
+
+## Exhausting all possible positions
+
+Take the closed axis-aligned cube circumscribing the tighter of the two upper balls. It contains every possible $y$. A binary subdivision gives 140 closed leaves. For every leaf, an upper-ball squared distance minimum exceeds its squared radius, or an excluded ball's squared distance maximum is smaller than its squared radius. The minimum **strict** gap in squared lattice units is 5,262,853,219. The final pass recomputes the exact minima and maxima with unbounded integer arithmetic, checks both children at every branch, and checks the complete root against the chosen upper ball. These computations also cover all split planes and cube boundaries.
+
+The discovery run tested 176 free points against 256 moving hard labels and 3,584 directed native normal balls. Its outer boxes were empty at six free labels. The five-ball replay proves the claim with a single one of them. In particular, the earlier strictly short placement of all 176 points together at the terminal phase cannot be promoted to an endpoint of the required thickness on this same initial metric.
+
+## Records for independent replay
+
+- [Discovery source](../scripts/r940_test_the_reach_lower_chords_normal_balls_and_material_upper_distances_together_for_the_same_nonreal_free_cap_points.py) and [registered inputs](../computations/registered-reach-lower-chords-and-true-material-upper-distances-of-the-coupled-nonreal-free-points-20261207.json). Workflow 47797658211, job 146555372649, artifact 16048788293, 1,696,765 bytes, SHA-256 f2657f4ca25d7ebe310c15c1f6fb64f1203a0d4ff7eea67142f6505f2268f7be.
+- [Independent checker](../scripts/r940_verify_a_single_free_point_obstruction_on_the_fixed_nonreal_sphere_by_exact_three_dimensional_box_certificates.py) and [registered sources](../computations/registered-independent-single-free-point-curvature-and-distance-obstruction-on-the-nonreal-sphere-20261207.json). Workflow 47798474831, job 146558134226, artifact 16049977283, 2,046 bytes, SHA-256 eb86564452b472285ee6db21b6e28e737156ab19c0ab536e590ede62fde07d49. The standalone JSON tree is 3,485 bytes with SHA-256 6e072f5700923e5be055d3cafecde5483645212d7cdadbf054f912ed0095e8cd. Its full reconstruction, constraint reduction and independent replay took 0.686 seconds.
+- [First-rim and last-rim transfer on the same complete initial metric](R940-a-first-and-last-boundary-hit-transfers-the-complementary-cap-calibrations-to-strictly-short-joint-placements-on-the-actual-nonreal-sphere.md).
