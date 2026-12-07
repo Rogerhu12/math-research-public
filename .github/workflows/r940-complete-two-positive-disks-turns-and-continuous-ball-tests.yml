@@ -1,0 +1,76 @@
+name: R940 actual positive disk shoulders and continuous tangent windows
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-actual-two-positive-disks-common-clock-turns-and-remaining-tangent-windows.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: "0.0", radius: "0.51"}
+          - {phase: "0.0", radius: "0.55"}
+          - {phase: "0.5", radius: "0.55"}
+          - {phase: "1.0", radius: "0.55"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore the two exact physical disks and evaluate the entire closed trial
+        env:
+          PHASE: ${{ matrix.phase }}
+          TURN_RADIUS: ${{ matrix.radius }}
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          python -m pip install numpy scipy python-flint
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_two_genuinely_isometric_positive_Enneper_disks_from_the_separated_Gauss_angle_and_price_the_moving_pair.py positive.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_construct_curvature_matched_turns_and_a_middle_chord_over_the_whole_crossed_positive_cap_pair.py turning_shoulder.py
+          python turning_shoulder.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-disk-whole-shoulder-${{ matrix.phase }}-${{ matrix.radius }}-${{ github.run_id }}
+          path: whole-turns
+  self-support:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        slab: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bound the normalized support defect on true disk chords
+        run: |
+          g++ -std=c++17 -O2 -ffp-contract=off -fno-fast-math topics/visible-flex-new-mechanism/scripts/r940_enclose_the_inward_parallel_support_on_every_radial_chord_of_the_two_exact_positive_polar_disks.cpp -o support
+          ./support ${{ matrix.slab }} 8 | tee result.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-disk-self-support-${{ matrix.slab }}-${{ github.run_id }}
+          path: |
+            result.txt
+            pending-*.txt
+  clock-focus:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        slab: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bound the remaining independent two-foot shapes for the cubic clock
+        run: |
+          g++ -std=c++17 -O2 -ffp-contract=off -fno-fast-math topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_remaining_angular_chase_windows_of_the_crossed_disks_with_a_cubic_material_clock.cpp -o audit
+          ./audit focus ${{ matrix.slab }} 5 | tee result.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: two-disk-cubic-clock-chase-${{ matrix.slab }}-${{ github.run_id }}
+          path: |
+            result.txt
+            pending-*.txt
