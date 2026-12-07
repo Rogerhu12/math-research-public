@@ -67,3 +67,7 @@ R189已对原E137/E219固定非挠MW点给正密split ray上的双place log深�
 ## 10. 普通与辅助角的同一marked格
 
 R193已经将两种原测试放入同一实际Fourier矩阵，Q²两步同源同步全部旧标；不同研究p的长度来自同一pure饱和。其像〈B/p^k,J/p^a〉的长取决于真实cross minor B1J2−B2J1，不能把两种预算直接相加。p61/Q74177已给一个原normalized minor单位，排除普遍成比例；须在任有限S外供应真实非零，或在双bad前件下得到严格全局预算。单一例、任意raw行的选择与抽象格代换均不完成此项。[同一格证明](results/R193-the-two-actual-angles-and-the-ordinary-derivatives-in-one-fourier-lattice.md)
+
+## 11. 首非单位壳层与新增来源的精确范围
+
+f6 R1/R2 已将 R191 的真实 all-shell 格推进到 p+1≤k≤2p−2，Smith 为 p^k,p。full-old ray 的两原标记使新增 Frobenius residue 仍为同一单位乘原 B，故无约束和受约束格同时加一，净商未增加支持。母 R1252/R1255 的一/二辅助导数等价判据只在固定 p；私 R758–761 的某角非零及新层实现亦未给本题指定读数非零。见[逐源归先](notes/source-attribution-own-p-shells-and-complete-auxiliary-derivatives-20261207.md)，不重复已付格计算，继续原指定至少一行的跨 p 非零。

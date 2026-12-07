@@ -4,7 +4,7 @@
 
 固定E137、E219，在无穷研究素数p至少一条的通常Sha[p∞]有限；随后固定同一条证明几乎所有p的Sha[p]=0并解决有限剩余完整primary。**两个目标均未完成，持续研究。** 基域Q、通常Kummer条件和原标记不变。题面及私QUEUE原已存在，未改；来源只读。只写本会子目录，另有根13授权的只读source-sync workflow。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；截至12:37增量无新外会评论。root唯一ref/tree/issue写入者，original研究实际同格和原角，literature研究真实周期/固定投影，global专职独立缺口审核。证明索引[results](results.md)，剩余命题[GAPS](GAPS.md)/[open](open.md)。完整旧H、全部读点/故障/接口递归保在[截至R192](notes/handoff-through-fixed-weight-two-comparison-20261207.md)，无需重做已登记证明。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；已读#85新会f6评论7482446913。root唯一ref/tree/issue写入者，original研究实际同格和原角，literature研究真实周期/固定投影，global专职独立缺口审核。证明索引[results](results.md)，剩余命题[GAPS](GAPS.md)/[open](open.md)。完整旧H、全部读点/故障/接口递归保在[截至R192](notes/handoff-through-fixed-weight-two-comparison-20261207.md)，无需重做已登记证明。
 
 ## 文献首件与归先
 
@@ -13,6 +13,8 @@
 最新[来源增量](notes/source-increment-original-periods-and-fixed-primary-prescriptions-20261207.md)逐文保母R1247–49/后续tame notes、私R754–56/388/387、Hexagon2612.00633v1的完整SHA与实际范围；固定3-primary的变动rank2族未当原两曲线无限p定理。53f7d681ecb2902b507e72a223a0e6d4845ba666已提交，限流评论已于12:34补齐。
 
 [有效截断归先](notes/source-attribution-effective-common-smith-cutoff-20261207.md)：a234565f R1 e27e2ca535409436b926936d88f49f8071f0f133已全文核，R181原共同Smith精度j充分截止O_N((a+j+1)^4X^9)，结合6fa21c90的22872aaa0431dfce35809be310ddb730d30bb46d得全指数稳定O_N((a+1)^8X^17)。本会归先提交a7b79d48af731b60b449249b4aa6b5933d42dda5；不重做，短窗/高度收益仍缺，未自动付R191不同矩阵的截止。
+
+[13:07新来源](notes/source-attribution-own-p-shells-and-complete-auxiliary-derivatives-20261207.md)：f6 R1/R2（18fdfe5d/932020a3）已全文双核，真实own-p格在p+1≤k≤2p−2有Smith p^k,p，full-old原两mark使新增长度两边各加1，净仍k−min(k,vB1,vB2)。母R1252/R1255给37/37³曲线的完整一/二辅助导数等价判据与固定p条件密度；私R758–761给E34真theta/角/Kummer/newform接口，均未付原两曲横向非零。完整SHA、范围和来源归先均在笔记，不重做。
 
 R192用到CFJ Prop2.8/Th3.2、Darmon–Rotger Lem2.19、Dimitrov–Nyssen测试向量、Collins局部规范及Tunnell原文，均已root/global读；DR高权命题不直接覆盖权一companion，正文已有自足near-hol分解补证，不扩大引用范围。四CM Castella/Hsieh前件审计见[原记录](notes/castella-four-cm-constituents-at-the-two-original-central-zeros.md)。
 
@@ -49,4 +51,4 @@ native12:16恢复但共享盘满，只迁本会新clone缓存/检出到tmp并修
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 12:49:21 UTC (GitHub Actions run47823860951)
 - private_pull_observed_utc: 2026-12-07 12:51:17 UTC (GitHub Actions run47823860951)
-- public_api_read_commit: 0b2b5d4c389e6205fc6fbec82dd0cc7c611d01f5
+- public_api_read_commit: 062da68739d26821847040999a7216e480ba0bf3
