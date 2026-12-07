@@ -48,25 +48,42 @@ def check(out, stem=STEM, expected_sha=PARAMETER_SHA, publication=False):
             raise ValueError("Different completed registration audit plan")
         plan = json.loads(settings)
         if publication:
-            if plan['schema'] != 'q151-completed-synchronized-publication-reference-check-v1':
+            mixed = plan['schema'] == 'q151-finalized-publications-and-empty-runtime-captures-v1'
+            if not mixed and plan['schema'] != 'q151-completed-synchronized-publication-reference-check-v1':
                 raise ValueError('Different completed publication request')
             selected = set(plan['prefixes'])
-            if len(selected) != plan['completed_job_count'] or any(len(v) != 12 for v in selected):
-                raise ValueError('Different publication identities')
+            capture_ids = set(plan['empty_capture_prefixes']) if mixed else set()
+            if (len(selected) != plan['completed_job_count'] or any(len(v) != 12 for v in selected)
+                    or not capture_ids <= selected or (mixed and len(capture_ids) != plan['empty_capture_count'])):
+                raise ValueError('Different operating receipt identities')
             records, candidates, bad, identities = [], {}, {}, []
             for path, (mode, oid, size) in files.items():
-                if (not path.startswith(prefix+'results/runs/') or not path.endswith('/source_manifest_merge_4f20805d.json')
-                        or oid[:12] not in selected):
+                if not path.startswith(prefix+'results/runs/') or oid[:12] not in selected:
                     continue
-                if mode != '100644' or size != 717:
-                    raise ValueError('Changed completed transaction')
                 rel = path[len(prefix):]
-                body = read(path, '100644')
-                transaction = json.loads(body)
-                if (transaction['publication'] != 'synchronized' or transaction['added_keys'] or
-                        transaction['retained_different_keys'] or transaction['deferred_receipts'] or
-                        transaction['original_manifest_sha256'] != transaction['result_manifest_sha256']):
-                    raise ValueError('Changed publication result')
+                parts = rel.split('/')
+                if oid[:12] in capture_ids:
+                    if (len(parts) != 7 or not parts[2].isdigit() or not parts[3].startswith('extension-1-')
+                            or parts[4:] != ['output','W1_native_material_capture','capture.json']):
+                        continue
+                    body = read(path, '100644')
+                    capture = json.loads(body)
+                    if (capture['captured'] is not False or capture['cases'] != [] or
+                            capture['new_equilibria'] != 0 or capture['new_integrations'] != 0 or
+                            str(capture['producing_run']) != parts[2] or str(capture['attempt']) != '1' or
+                            capture['case'] != parts[3][len('extension-1-'):]):
+                        raise ValueError('Runtime capture contains different fields or belongs to a different job')
+                else:
+                    if len(parts) != 5 or parts[4] != 'source_manifest_merge_4f20805d.json':
+                        continue
+                    if mode != '100644' or size != 717:
+                        raise ValueError('Changed completed transaction')
+                    body = read(path, '100644')
+                    transaction = json.loads(body)
+                    if (transaction['publication'] != 'synchronized' or transaction['added_keys'] or
+                            transaction['retained_different_keys'] or transaction['deferred_receipts'] or
+                            transaction['original_manifest_sha256'] != transaction['result_manifest_sha256']):
+                        raise ValueError('Changed publication result')
                 candidates[path] = oid
                 records.append({'path':rel, 'git_blob':oid})
                 identities.append(rel+' '+oid+' '+sha(body))
