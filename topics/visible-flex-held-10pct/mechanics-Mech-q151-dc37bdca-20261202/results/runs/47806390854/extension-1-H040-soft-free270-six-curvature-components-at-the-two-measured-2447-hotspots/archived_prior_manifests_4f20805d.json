@@ -1,0 +1,8 @@
+{
+  "source_commit": "32e062b670db391aba3977576465b3b1eb02f345",
+  "retained_current_manifest": "results/runs/47806390854/extension-1-H040-soft-free270-six-curvature-components-at-the-two-measured-2447-hotspots/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2325,
+  "tracked_directory_before_bytes": 199879885,
+  "registry_sha256": "62afceeb4ab05a69e0e2dd9094da1a61c1c6305db588a69941d909676cdfe391"
+}

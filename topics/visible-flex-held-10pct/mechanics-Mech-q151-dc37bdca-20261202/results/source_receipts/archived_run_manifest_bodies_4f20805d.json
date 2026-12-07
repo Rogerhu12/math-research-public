@@ -9507,6 +9507,14 @@
       "git_blob": "015f774252f806011d08ced9a9312403df5b75b7",
       "source_commit": "fff56afd61cda5c9b4dbf2ff808253bbebeba068",
       "producer_script": "read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47806577248/extension-1-read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks/run.json",
+      "bytes": 2325,
+      "sha256": "6d1d61ca851bf355df9a2e6570cff32c38f4704de3186d50f9ce1d6512ea1cb2",
+      "git_blob": "7ff90c50170c386c5e80a2331fd32fde215007b7",
+      "source_commit": "32e062b670db391aba3977576465b3b1eb02f345",
+      "producer_script": "read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.py"
     }
   ]
 }
