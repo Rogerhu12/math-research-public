@@ -261,3 +261,33 @@ python -B r1386_inverse_ports.py "$OUT/new-1536-1.npz" "$OUT/new-1536-3.npz" --o
 python -B r1386_inverse_ports.py "$OUT/new-1536-1.npz" "$OUT/new-1536-3.npz" --orders 5 7 --j 9 --nr 10 --angles 128 --component m --out "$OUT/mixed"
 ~~~
 Artifact 16057252530 contains 19 runtime files, ZIP 5884404 bytes, SHA-256 3b6d7b5526a796b1b0b4447d101c4b2cb85037b297c6c182b2bdf290a284f0bc. Root read all six disk JSON returns, shoulder return, source checks and uploader receipt; no separate ZIP download is claimed.
+
+## A different full angular waist: coupled one-cut design
+
+The complete self-contained Node source computations/larger_macro_coupled.js is 28374 bytes, Git 8ecdc761a8ed085cd5269704b6725d097a53ccd1, SHA-256 d779284d4932d4d29b5b0d4163b320ef6648e799503e75aadcf317b48f160d06. It has no unpublished input arrays or scientific dependencies. This source is explicitly a finite-mode one-cut design; it does not assert the two-circle hypotheses or a closed body.
+
+The literal initial 13-control word is (.39,.37,.77,.45,.035,5,.26,.25,.11,-.03,0,0,0). It means omega, cutoff start/end, two angular exponential coefficients, angular power, negative-shoulder width, final positive K, two curvature-pulse controls and three positive-cap density controls. The remaining curvature-pulse coefficient is fixed at -.12, r0=.8590125446526646, c=3.5 and hard width=.02. All old radial reference constants and complete integration formulas are literal source inputs.
+
+For q in the first quadrant, the positive angular density is
+\[
+ \phi'(q)=\omega+A\chi_{a,b}(q)\cos^P q
+           \exp(t_1\cos2q+t_2\cos4q),\qquad
+ A={ (1-\omega)\pi/2 \over
+       \int_0^{\pi/2}\chi_{a,b}(q)\cos^P q
+           \exp(t_1\cos2q+t_2\cos4q)\,dq}.
+\]
+The source's flat logistic cutoff is one before a, zero after b, and reflected to the full D2 waist. The plane curve is integrated at speed r0, centered by the two spatial mirrors. The entire negative radial metric is integrated from the literal hard r=r0+omega(1-cos(cs))/c. Outside the hard core, the full reference curvature is multiplied by the smooth pulse exp(sin^2(pi u) sum k_j cos(j pi u)), then blended by the explicit final quintic to K_edge. The source retains the whole angular GC system, develops actual Cartesian meridians, and independently measures all three Gram rows and actual second-form curvature. The dormant ectrl interface is not used: every active call sets ectrl=[] and both the physical waist and initial GC word use the same angular density above.
+
+The positive disk uses a strictly positive Bernstein density with endpoint fixed by K_edge r_edge^2/4 and total coefficient sum fixed by (1-p_edge)/2. Its integrated p, lambda and positive K, regular pole spin equations, actual mixed boundary input and every control formula are in the source. The objective retains one entire selected high directional projection up to the stated order, the other full retained tensor rows, one physical position/frame placement, sampled curvature/diameter costs and the actual-phase antipodal material witness. All coefficients outside the retained order and continuous geometry remain debts. Different frequencies do not choose different comparison directions.
+
+The admissible sampled phase is h<=min(pi/2,pi-2b-.025), changing with the actual design; no old pi/2 witness is inherited when b grows. The antipodal numerical witness is the difference of two centered waist radii at the actual selected q,h, which is a lower bound only after its integration/interpolation error is enclosed. The entire proposed movie's phase range and metric must subsequently be frozen. Old R1384 certificates are not certificates for this new omega/c/cutoff/shape.
+
+The reproducible cold design runs six iterations at n=128, meridian steps=150, J=5, nr=10. It then keeps all 13 physical controls fixed and independently regenerates the fields at (128,150,5,10), (256,320,7,12) and (512,640,9,15). Here n is the full shoulder's angular resolution; the cap Cartesian audit always uses 128 angles and at least 180 radial steps. The cap's J and nr increase, but this must not be called a 512-angle cap audit.
+
+~~~bash
+node larger_macro_coupled.js '{"mode":"design","n":128,"steps":150,"j":5,"nr":10,"iter":6,"out":"/tmp/free-word.json"}'
+node larger_macro_coupled.js '{"mode":"audit","start":"/tmp/free-word.json","n":128,"steps":150,"j":5,"nr":10}'
+node larger_macro_coupled.js '{"mode":"audit","start":"/tmp/free-word.json","n":256,"steps":320,"j":7,"nr":12}'
+node larger_macro_coupled.js '{"mode":"audit","start":"/tmp/free-word.json","n":512,"steps":640,"j":9,"nr":15}'
+~~~
+The branch's actual six-step word has sampled position/frame gaps about .0779/.2235, finite waist witness .54453 and cap-plus-mirror 2R about 2.679; it is not joined. The independent public cold run is separate. Its complete controls, physical audit output, generated states and identities stay in runtime artifacts; this full source generates them from the independent seed. Joint design of a genuine positive overlap continues.

@@ -1,0 +1,78 @@
+name: Cold full angular-waist co-design and independent Cartesian audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-macro-coupled.yml'
+permissions:
+  contents: read
+jobs:
+  macro-coupled:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/larger_macro_coupled.js
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/macro-coupled"
+          git fetch --filter=blob:none --depth=1 origin 3402243a0c819dc5f8fb140926370321480a8d6a
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/macro-coupled/read-commit.txt"
+          git diff 3402243a0c819dc5f8fb140926370321480a8d6a "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/macro-coupled/rules.diff"
+          test ! -s "$RUNNER_TEMP/macro-coupled/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/macro-coupled/source-commit.txt"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Authenticate the whole self-contained source
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          test "$(git hash-object larger_macro_coupled.js)" = 8ecdc761a8ed085cd5269704b6725d097a53ccd1
+          node - <<'JS'
+          const fs=require('node:fs'),crypto=require('node:crypto'),s=fs.readFileSync('larger_macro_coupled.js');
+          if(s.length!==28374||crypto.createHash('sha256').update(s).digest('hex')!=='d779284d4932d4d29b5b0d4163b320ef6648e799503e75aadcf317b48f160d06')throw Error('whole source identity');
+          console.log('Whole self-contained macro source authenticated');
+          JS
+          node --version | tee "$RUNNER_TEMP/macro-coupled/node-version.txt"
+      - name: Complete six-step cold design
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          node - "$RUNNER_TEMP/macro-coupled/design.json" <<'JS' | tee "$RUNNER_TEMP/macro-coupled/design.jsonl"
+          require('./larger_macro_coupled.js').runCli({mode:'design',n:128,steps:150,j:5,nr:10,iter:6,out:process.argv[2]});
+          JS
+      - name: Freeze every physical control and independently regenerate all three audits
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          node - "$RUNNER_TEMP/macro-coupled" <<'JS' | tee "$RUNNER_TEMP/macro-coupled/audits.jsonl"
+          const m=require('./larger_macro_coupled.js'),root=process.argv[2];
+          for(const [n,steps,j,nr] of [[128,150,5,10],[256,320,7,12],[512,640,9,15]]){
+            m.runCli({mode:'audit',start:root+'/design.json',n,steps,j,nr,out:root+'/audit-'+n+'.json'});
+          }
+          JS
+          sha256sum larger_macro_coupled.js "$RUNNER_TEMP/macro-coupled"/*.json "$RUNNER_TEMP/macro-coupled"/*.jsonl "$RUNNER_TEMP/macro-coupled"/*.txt > "$RUNNER_TEMP/macro-coupled/identities.sha256"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-macro-coupled
+          path: ${{ runner.temp }}/macro-coupled/
+          if-no-files-found: warn
