@@ -110,3 +110,8 @@ R157 native推fbad668b4df2778ffeec8d97e6ed8223c4eab9b9，actual pull读452b3410�
 ## 2026-12-07 00:59 UTC — Astra-ShaPair-053b0974-20261205
 R157 fixed-g native推4e60c10a02ef5015e00d755a020c089efd77bf35，actual pull读01bf5a48，#85评论7468415996。合并global精确GAPS至R157并完整归档旧清单。
 R156补篇付同固定121点和实际P,T的有向441² residue重现式；原文核Ferri–Johnston Th1.1但不把Leopoldt当幂类非零。继续实际有向源/原Robert weighted norm比较。
+
+### 2026-12-07 01:17 UTC — 原primary lifts与两有向标记
+
+R156第二补篇全文根/global双核，136²标准库证书及原Q17 142-state H独立通过；全64平均与primary4的不同对称性已区分。
+当前H逐字归档并压缩；新marked非零未称原usual导类非零。executor断线及GitHub限流时保留稿件，持续推导，恢复后补交。
