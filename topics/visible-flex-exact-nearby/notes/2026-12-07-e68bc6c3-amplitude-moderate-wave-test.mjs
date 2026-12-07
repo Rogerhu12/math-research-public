@@ -85,10 +85,18 @@ function moderateMaterialTransfer(geom,arrow){
     const EN=src(src(ES,'.395')+mul(one,improve('northL',src(a,'.979'),true))+src(st,'.198')+src(rt,'.780')+src(rk,'.346')
            +src(dy(I.HsL),'.00324')+src(dy(I.HrL),'.018')+src(dy(I.HrKL),'.00054'),'141.472');
     const south=src(mul(one,improve('southR',src(b,'1.245')))+src(dy(O.HrR),'.781')+src(dy(O.HrKR),'.346')+src(dy(O.HsR),'.464'),'3.89');
-    const north=src(mul(one,improve('northR',src(b,'4.450'),true))+src(dy(O.HrR),'3.67')+src(dy(O.HrKR),'.199')+src(dy(O.HsR),'.780'),'3.89')
+    const northAdded=src(src(dy(O.HrR),'3.67')+src(dy(O.HrKR),'.199')+src(dy(O.HsR),'.780'),'3.89')
        +src(src(dy(I.HrR),'.176')+src(dy(I.HrKR),'.00528')+src(dy(I.HsR),'.018'),'.945');
+    const northOriginal=src(mul(one,improve('northR',src(b,'4.450'),true)),'3.89');
+    let originalProduct=src(mul(EN,northOriginal),'1.241');
+    if(oldIntegrals && oldIntegrals.northPlainR!==undefined && oldIntegrals.plainL!==undefined){
+      const direct=src(mul(one,dy(oldIntegrals.plainL))+src(st,'.780')+src(dy(I.HsL),'.018'),'1.241');
+      const viaDisplacement=prod(dec('3.89'),one,dy(oldIntegrals.northPlainR),
+                                  src(EN,'28.691')+direct);
+      if(viaDisplacement<originalProduct)originalProduct=viaDisplacement;
+    }
     const signed=mul(improve('plainL',src(a,'1.561')),dy(testPrice))+src(dy(t),'1.561')+src(dy(p),'.018');
-    const product=src(mul(ES,south)+mul(EN,north),'1.241');
+    const product=src(mul(ES,south)+mul(EN,northAdded),'1.241')+originalProduct;
     return {ES:lnPrice(ES),EN:lnPrice(EN),signedFee:lnPrice(signed),dualFee:lnPrice(product),total:lnPrice(signed+product)};
   }
   return {outside:O,pulses:I,atPeak1e4:finalGate(.0001,.0001),atPeak5e4:finalGate(.0005,.0005),finalGate};
