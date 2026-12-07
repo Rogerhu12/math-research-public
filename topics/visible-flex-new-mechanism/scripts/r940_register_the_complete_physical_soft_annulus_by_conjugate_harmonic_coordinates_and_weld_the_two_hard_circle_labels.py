@@ -41,6 +41,10 @@ class AngularTrace:
         # sums bound its second and third derivatives on the unit interval.
         bound2=np.dot(np.abs(self.coef),self.freq**2)+max(np.abs(self.error)/self.rad**2)*sum(abs(bump[2].coef))
         self.min_derivative=self.value(test,1).min()-bound2*(test[1]-test[0])
+        for size in [131073,524289,1048577]:
+            if self.min_derivative>0:break
+            test=np.linspace(0,np.pi/2,size)
+            self.min_derivative=self.value(test,1).min()-bound2*(test[1]-test[0])
         self.max_third=np.dot(np.abs(self.coef),self.freq**3)+max(np.abs(self.error)/self.rad**3)*sum(abs(bump[3].coef))
         if self.min_derivative<=0:raise ValueError(("boundary interpolation derivative",self.min_derivative))
     def value(self, x, k=0):
@@ -173,6 +177,7 @@ def run(stride):
                             source_rows=rows,source_angular_ids=cols,raw_harmonic_quarter=np.c_[tau,p],
                             welded_harmonic_quarter=np.c_[Z,A],local_weld_jacobian=np.stack([zt,zp,at,ap],axis=-1),
                             raw_per_level_eigen_table=traw,welded_per_level_eigen_table=tcor,report=json.dumps(report))
+    (output/f"harmonic-welding-resolution-{stride}.json").write_text(json.dumps(report,indent=2)+"\\n")
     print("physical harmonic two-boundary welding",json.dumps(report),flush=True)
     return report
 
