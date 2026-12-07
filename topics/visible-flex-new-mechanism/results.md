@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [有位置误差的整闭面弦应力给物理二形变化速度的连续下界](results/R940-measured-edge-work-on-a-smooth-closed-reference-gives-a-continuum-lower-bound-for-the-spatial-second-derivative-of-an-isometric-velocity.md)。固定精确共同度量时，有限时刻的中点恒等把同一门延至不可微时间族；数值应力无需精确顶点平衡。
+
 - [整个当前均值共同度量残差的精确矩形 Jacobian 与伴随](results/R940-the-entire-current-mean-common-metric-residual-has-an-exact-rectangular-jacobian-and-adjoint-with-free-initial-metric.md)。初始度量自由；已在真实完整物理场验证。它是求解工具，不是已构成的闭族。
 - [整个规则 Cartesian 补圆盘保留硬边二阶迹并在完整夹持 C² 类中稠密](results/R940-a-regular-whole-cartesian-closing-disk-preserves-every-hard-two-jet-and-is-dense-in-the-complete-clamped-C2-class.md)。无预置下硬盖；参数空间的稠密性不自动保证厚度。
 - [P4 原硬盘的全部有向球及完整相位短弦必要门](results/R940-the-entire-nonreal-donor-disk-separates-both-signed-balls-and-satisfies-the-full-phase-short-chord-test.md)。该门只覆盖原硬盘中的路径。
