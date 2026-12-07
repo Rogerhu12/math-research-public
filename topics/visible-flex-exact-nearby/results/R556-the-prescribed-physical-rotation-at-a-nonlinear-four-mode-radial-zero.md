@@ -75,3 +75,35 @@ $$
 Since the end charts commute with reflection, the reflected negative foot has the reverse ordering and its inverse yields the corresponding strict order of full return lifts. A strict comparison with a lift of irrational rotation forces strict rotation-number comparison, by R553's monotone semiconjugacy argument. This proves the opposite signs of $\rho-\alpha_{1693}$ on the two faces **where the ten low rows vanish**.
 
 Finally adjoin the real control $x$ as an eleventh shooting coordinate. The true physical return and its chosen rotation lift are continuous in the open shooting tube (simple physical turns, strictly positive $Q$ and continuously varying ODE). On its boundary, either the ten low rows do not vanish, or $x$ is on an end face with the strict rotation sign just proved. Homotope the last row from the rotation difference to $x$ in its consistent orientation. These boundary alternatives exclude a zero throughout. At the end the last row is $x$ and the degree equals the nonzero slice degree at $x=0$ by excision and the product formula. Specifically, excise around the compact zero set on that slice and then freeze the first ten rows at $x=0$ there; along this second homotopy any common zero must have $x=0$. The original eleven-dimensional degree is nonzero. No uniqueness or continuous choice of low roots is required.
+
+## A narrower actual rotation lock from the two harmonic lifts
+
+The same argument gives a solution with
+$$
+ |x|<3.25\cdot10^{-6},\qquad
+ \|(z,16\delta\eta,\delta\kappa)\|<2.135727\cdot10^{-9}.
+$$
+At $|x|=3.25\cdot10^{-6}$ the strict end margin in the north primitive is $>1.4694\cdot10^{-11}$. For comparison the margin at $3.60\cdot10^{-6}$ exceeds $1.47474\cdot10^{-9}$. No additional PDE discretization is needed for these comparisons. [Directed combination](../notes/2026-12-07-e68bc6c3-R556-harmonic-lift-prices.mjs) · [Both meridional inverse bounds and physical face costs](../notes/2026-12-07-e68bc6c3-R556-harmonic-lift-receipt.json)
+
+Write $N$ for the R512 piecewise-linear nodal space, including the two Euclidean coordinates, and $Z$ for its zero-nodal complement equipped with $\|\partial_\tau z\|$. Denote by $i_N,i_Z$ the actual embeddings into the material Hilbert space. On each radial element $\int n_\tau z_\tau=0$ exactly, since $n_\tau$ is constant in material time and $z$ vanishes at both ends. With $s=\sqrt{1+9m^2}/(1449\cdot3.14)$, the value and angular terms therefore give
+$$
+ |\langle i_N n,i_Z z\rangle_{H^1\oplus\mathbb R^2}|
+ \le s\|n\|\|z_\tau\|,\qquad \|i_Zz\|\le H_Z\|z_\tau\|,\quad H_Z=\sqrt{1+s^2}.
+$$
+These statements require no orthogonality of the two subspaces in the full norm. Let $A_{ij}=i_i^*B i_j$ be the original R512 blocks and $S$ their reduced nodal Schur complement. The right and left lifts are respectively
+$$
+ E_R=i_N-i_ZA_{ZZ}^{-1}A_{ZN},\qquad
+ E_L=i_N-i_ZA_{ZZ}^{-*}A_{NZ}^* .
+$$
+R512 gives $\|A_{ZZ}^{-1}A_{ZN}\|\le r_R=\sqrt{\alpha^2+\beta^2}$ and $\|A_{ZZ}^{-*}A_{NZ}^*\|\le r_L=\alpha$. The transposed lift has no gauge contribution on $Z$; in the other direction both physical columns enter $\beta$. Thus $\|E_j\|^2\le1+H_Z^2r_j^2+2s r_j$. Solving the two exact block equations gives the full inverse from the whole material dual
+$$
+ B^{-1}=E_R S^{-1}E_L^*+i_Z A_{ZZ}^{-1}i_Z^* .
+$$
+This factorization retains the nonsymmetric finite raw-cap/gauge terms. Substituting the two R512 values of $a_Z,\alpha,\beta,\|S^{-1}\|$ gives $\|B^{-1}\|<3011.35,1885.25$ for $m=3,7$ respectively. Both bounds cover every radial degree of freedom at that original input.
+
+On the present enlarged $m=3$ family the already established complete $\|L_x-B\|<.000098$ now gives $\|L_x^{-1}\|<4272.0990$. In the earlier signed Newton estimate insert this value in both occurrences of $M$. The complete nonlinear remainder in the same common strong tube costs $<9.377\cdot10^{-14}$. Hence on every slice, every low zero in the tube obeys the sharper affine bound
+$$
+ \|(z,16\delta\eta,\delta\kappa)\|
+ <1.312689\cdot10^{-9}+.000129983|x|+4.005948\cdot10^{-10}.
+$$
+Use the unrounded directed values in the face calculation. All prior strong, chart and transported metric bounds still apply. With $|x|\le3.25\cdot10^{-6}$ the reference and total volume cost is $<1.681727\cdot10^{-8}$ compared with the direct $3.25\cdot10^{-6}(.00517906290)$. The same relative degree on this narrower interval gives the conclusion. A sharper location of this root is not inferred from a pointwise lower bound on the derivative of the smooth input alone.
