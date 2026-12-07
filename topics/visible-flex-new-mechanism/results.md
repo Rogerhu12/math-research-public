@@ -132,3 +132,7 @@
 - [Lower-tilt rigid port and the all-parameter parallel-translation test](results/R940-a-lower-tilt-physical-port-pays-both-amplitudes-while-every-parallel-translated-rigid-cap-on-the-same-oval-misses-the-material-threshold.md)
 
 - [Independent free-source radii, exact zero-cell gradient formula and changing whole-cap diameter](results/R940-independent-free-source-radii-change-the-whole-Enneper-complement-and-its-actual-diameter-and-terminal-phase-budget.md)
+
+- [Whole nonconvex sphere, equal mirror meridians and a directed normal tube](results/R940-an-entire-nonconvex-racetrack-sphere-has-equal-long-mirror-meridians-and-a-continuous-normal-radius-above-one-tenth-of-its-diameter.md)
+
+- [A finite moving panel on any carrier with the prescribed full hard cylinder](results/R940-a-large-inward-moving-panel-preserves-the-normal-radius-of-any-thick-closed-carrier-with-the-prescribed-periodic-hard-cylinder.md)
