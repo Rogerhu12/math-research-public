@@ -46,3 +46,14 @@ $$
  a_{nQ}-a_Q=\frac{y_Q}{x_Q-x_D}\ne0 .
 $$
 The point $Q$ has order divisible by four, hence neither the numerator nor the denominator vanishes. The difference stays nonzero after removing finitely many primes. Accordingly the complete residue array of $C(S_pJ\eta)$ cannot be a linear combination of these native rational-curve residue arrays, even with arbitrary algebraic coefficients. This test is on the full marked differential. It leaves open a possible identity after the single ordinary or signed coefficient functional. Also $S_p^2$ changes the coefficient extraction in (1); the Cartier identity alone does not identify the native Sha criterion with (1).
+
+## The same single terminal coefficient after one Cartier transform
+
+There is an exact lower-degree readout which does keep the correction from multiplication by $S_p^2$. Put $V=(S_p-Y)^{1/p}$ on the original strict disk, so $V$ has a simple pole there. Then
+$$
+ \left([Y^{2q+p-3}]\,dJ/\eta\right)^{1/p}
+ =-2[Y^{2p}]\frac{C(S_pJ\eta)-V C(J\eta)}{\eta}.                 \tag{3}
+$$
+Indeed $C(YdJ)=-C(J\eta)$ by $d(YJ)$, while $C(dJ)=0$. Expanding $C((Y+V^p)^2dJ)$ and using $d(S_p^2J)$ gives $C(Y^2dJ)=-2(C(S_pJ\eta)-V C(J\eta))$. The Cartier exponent on the left is $p(2p)+p-1-2=2q+p-3$. Both transformed differentials in (3) have only their indicated fixed tame simple poles. If the original weights are $\mu_6$-invariant, $J\eta$ is invariant, so $C(J\eta)$ has this same character and has no holomorphic ambiguity. For rational weights, it equals $J\eta$ in this case by its residues. For a fixed residue-field Frobenius action on the weights, either differential is determined by the marked residues described above and its character. The extra Laurent series $V$ remains in the single-coefficient formula. In particular its product cannot be replaced by one scalar coefficient at a mark.
+
+The displayed comparison uses an even residue array $r_Q$ in the lower differential, since the fixed primitive $J$ is odd. In the two conductor-$37$ arithmetic tests the original arrays of residues change sign under $Q\mapsto-Q$. This parity and the correction in (3) both have to be accounted for in any comparison with an original mixed coefficient.
