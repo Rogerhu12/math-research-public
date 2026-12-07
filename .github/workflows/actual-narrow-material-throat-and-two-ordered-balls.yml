@@ -1,0 +1,72 @@
+name: Certify both ordered rolling balls across the complete revised moving saddle throat
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-corrected-narrow-mounted-throat-and-interior-time-maximum.json'
+permissions:
+  contents: read
+jobs:
+  true-hard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        region: ['wide','narrow']
+        chart: ['plane','rounding','first','arc']
+    steps:
+      - name: Restore the exact lower and upper charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = "fd128008551af8365c82aaca549c86af9f1e2b92"
+          gh api repos/${{ github.repository }}/git/blobs/b71905d4aeddc10925886225de227aa38fa61ec3 --jq .content | base64 -d > throat.py
+          test "$(git hash-object throat.py)" = "b71905d4aeddc10925886225de227aa38fa61ec3"
+          gh api repos/${{ github.repository }}/git/blobs/d465785532bfdf5cb479e830a54c8601d18136fc --jq .content | base64 -d > enlarged.py
+          test "$(git hash-object enlarged.py)" = "d465785532bfdf5cb479e830a54c8601d18136fc"
+      - run: python -m pip install python-flint
+      - name: Check both ordered hard-ball inequalities throughout the parameter interval
+        run: |
+          for i in 0 1 2 3 4 5 6; do
+            python throat.py "${{ matrix.chart }}:${{ matrix.region }}:$i"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ordered-true-hard-${{ matrix.chart }}-${{ matrix.region }}
+          path: throat/
+  fixed-geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Restore fixed witness formulas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = "fd128008551af8365c82aaca549c86af9f1e2b92"
+          gh api repos/${{ github.repository }}/git/blobs/b71905d4aeddc10925886225de227aa38fa61ec3 --jq .content | base64 -d > throat.py
+          test "$(git hash-object throat.py)" = "b71905d4aeddc10925886225de227aa38fa61ec3"
+          gh api repos/${{ github.repository }}/git/blobs/d465785532bfdf5cb479e830a54c8601d18136fc --jq .content | base64 -d > enlarged.py
+          test "$(git hash-object enlarged.py)" = "d465785532bfdf5cb479e830a54c8601d18136fc"
+      - run: python -m pip install python-flint
+      - run: python throat.py setup
+      - name: Check the stronger ellipse and its actual all-phase upper chord
+        run: |
+          for part in cover time lower plane rounding first arc; do
+            python enlarged.py "$part"
+            cp second/result.json "second/$part.json"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-witnesses-and-expanded-second-separator
+          path: |
+            throat/
+            second/
