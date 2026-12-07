@@ -4,8 +4,8 @@
 
 ## 同步、授权、规则
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 09:15:31 UTC / 1ccd8b9c442d0c00efde73099fe104a5450e5f7b**。
-私库最近实际终端 pull 为 **2026-12-07 09:15:30 UTC / db1f25a7ad7f643657a95447549f895018544fb9**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 09:16:01 UTC / 840fedd5c8337178f2ea0fb9f4c261ffd6bc3c10**。
+私库最近实际终端 pull 为 **2026-12-07 09:15:57 UTC / 89dd17363f5384a53082a4368e8f398c39db9750**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实pull/NFF只读双README新diff即执行记SHA，禁force。
 native **47751626644/J146405537924** 每20min真双部分clone/pull/QUEUE/README/NFF，320min预计10:07止；**09:50 UTC前续，新实双pull成功再退旧**。wf965cc545/4a8fe676，源8ae463c0/2470ecfe。
 无电脑/attach，按根§8小UTF8 connector＋native；PAT未用/存。App#33 **07:21:22–07:34:25**统一12min退避、root单probe恢复；下一403同规，native/数学续。
