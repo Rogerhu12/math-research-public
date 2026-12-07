@@ -1,0 +1,33 @@
+name: Certify the centered two-portal clamp over its complete geometric parameter range
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-the-entire-centered-two-portal-clamp-parameter-range.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_all_centered_reflected_circular_actuators_against_the_full_thickness_and_rigid_mark_amplitude.py
+      - name: Verify and classify every parameter box with integer interval arithmetic
+        run: |
+          source_path=topics/visible-flex-new-mechanism/scripts/r940_certify_all_centered_reflected_circular_actuators_against_the_full_thickness_and_rigid_mark_amplitude.py
+          test "$(git hash-object "$source_path")" = "44fa6e18fbd60df7cb804cafc05dbef6a9b07e71"
+          python "$source_path" result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: exact-entire-centered-portal-parameter-cover
+          path: result/
+          retention-days: 14
