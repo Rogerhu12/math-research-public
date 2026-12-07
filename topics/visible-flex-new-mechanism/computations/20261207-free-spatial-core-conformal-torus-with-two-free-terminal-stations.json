@@ -37,8 +37,9 @@
     "source_data": 16057786721
   },
   "complete_reversing_carrier": {
-    "source_blob": "322fcef3fd7873198483249baebec4792acfe974",
+    "source_blob": "1bc2c35c623f278fd1055934b14702d8051dc199",
     "configuration": "topics/visible-flex-new-mechanism/computations/20261207-one-complete-reversing-nonconvex-carrier-with-equal-mirror-geodesics.json",
-    "original_sphere": 16057786721
+    "original_sphere": 16057786721,
+    "height_convolution": "positive on the full profile"
   }
 }
