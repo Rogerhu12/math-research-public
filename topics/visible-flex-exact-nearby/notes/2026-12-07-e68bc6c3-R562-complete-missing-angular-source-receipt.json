@@ -1,0 +1,121 @@
+{
+ "method": "two true projected zeros; directed full material strip and raw polar Wiener including the constant harmonic",
+ "rows": [
+  {
+   "m": 3,
+   "leaves": 577,
+   "positiveRealPartW": 0.5688977751474534,
+   "strip": ".017",
+   "peak": 0.000749417889586777,
+   "continuationL2": 0.000421338458092752,
+   "rows": [
+    {
+     "firstMaterialIndex": 16,
+     "dual": 0.000009455457340646016,
+     "oneLoss": null,
+     "twoLosses": null
+    },
+    {
+     "firstMaterialIndex": 47,
+     "dual": 0.000001900705285567713,
+     "oneLoss": null,
+     "twoLosses": null
+    },
+    {
+     "firstMaterialIndex": 128,
+     "dual": 1.7611187278415755e-7,
+     "oneLoss": 0.00006762718846106207,
+     "twoLosses": null
+    },
+    {
+     "firstMaterialIndex": 256,
+     "dual": 9.993900361040271e-9,
+     "oneLoss": 0.000007675321983721718,
+     "twoLosses": 0.005894652280450577
+    },
+    {
+     "firstMaterialIndex": 512,
+     "dual": 6.436598031981546e-11,
+     "oneLoss": 9.886616672370187e-8,
+     "twoLosses": 0.00015185846427059963
+    },
+    {
+     "firstMaterialIndex": 1120,
+     "dual": 9.546405525417753e-16,
+     "oneLoss": 3.207592398599967e-12,
+     "twoLosses": 1.0777510936616177e-8
+    },
+    {
+     "firstMaterialIndex": 2049,
+     "dual": 7.222760136314987e-23,
+     "oneLoss": 4.439830714543108e-19,
+     "twoLosses": 2.729163976343449e-15
+    },
+    {
+     "firstMaterialIndex": 4097,
+     "dual": 2.7376789031910573e-38,
+     "oneLoss": 3.364881150975578e-34,
+     "twoLosses": 4.135775436352469e-30
+    }
+   ]
+  },
+  {
+   "m": 7,
+   "leaves": 577,
+   "positiveRealPartW": 0.5688765458181559,
+   "strip": ".017",
+   "peak": 0.0028292610718200187,
+   "continuationL2": 0.0016789332630893564,
+   "rows": [
+    {
+     "firstMaterialIndex": 16,
+     "dual": 0.00003767774204809668,
+     "oneLoss": null,
+     "twoLosses": null
+    },
+    {
+     "firstMaterialIndex": 47,
+     "dual": 0.000007573857120553324,
+     "oneLoss": null,
+     "twoLosses": null
+    },
+    {
+     "firstMaterialIndex": 128,
+     "dual": 7.017637793013148e-7,
+     "oneLoss": 0.0002694782050050767,
+     "twoLosses": null
+    },
+    {
+     "firstMaterialIndex": 256,
+     "dual": 3.982330343575187e-8,
+     "oneLoss": 0.00003058432296527629,
+     "twoLosses": 0.023488779948992348
+    },
+    {
+     "firstMaterialIndex": 512,
+     "dual": 2.564827541528521e-10,
+     "oneLoss": 3.939575938692518e-7,
+     "twoLosses": 0.0006051189924245615
+    },
+    {
+     "firstMaterialIndex": 1120,
+     "dual": 3.8040148367062186e-15,
+     "oneLoss": 1.2781490417406518e-11,
+     "twoLosses": 4.294580970449336e-8
+    },
+    {
+     "firstMaterialIndex": 2049,
+     "dual": 2.8780976460272593e-22,
+     "oneLoss": 1.7691666464235437e-18,
+     "twoLosses": 1.0875067519470406e-14
+    },
+    {
+     "firstMaterialIndex": 4097,
+     "dual": 1.0908997471680686e-37,
+     "oneLoss": 1.3408248836772185e-33,
+     "twoLosses": 1.6480078699821672e-29
+    }
+   ]
+  }
+ ]
+}
