@@ -1,0 +1,17 @@
+{
+  "seat_source": "topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py",
+  "positive_R": 11,
+  "spindle_ratio": 0.51,
+  "whole_cap_planar_radius": 0.64,
+  "top_blend_end_radius": 1.38,
+  "height_root_bracket": [
+    0.034,
+    0.133
+  ],
+  "registered_whole_filename": "complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz",
+  "complete_world_artifact": "this native job, same output directory",
+  "candidate_radius": 0.9425,
+  "spindle_source": "3b142c5cc5b87ea6d789e848b0134da5a5f08db9",
+  "coordinates_source": "bd4f38ed73493bb43bc7fb85fe6cd76b56d3fade",
+  "shoulder_certificate": "caa2e30d07621747f9cc26defe34983aa4b1fd32"
+}
