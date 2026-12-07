@@ -1,0 +1,52 @@
+name: Complete the three remaining narrow physical center sweeps
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-complete-the-three-unfinished-narrow-swept-segment-charts.json'
+permissions:
+  contents: read
+jobs:
+  narrow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        chart: [plane, rounding, first]
+        group: ['0 1', '2 3 4', '5 6']
+    steps:
+      - name: Restore immutable geometry sources and the new certified center family
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = "fd128008551af8365c82aaca549c86af9f1e2b92"
+          gh api repos/${{ github.repository }}/git/blobs/b71905d4aeddc10925886225de227aa38fa61ec3 --jq .content | base64 -d > throat.py
+          test "$(git hash-object throat.py)" = "b71905d4aeddc10925886225de227aa38fa61ec3"
+          gh api repos/${{ github.repository }}/git/blobs/f2090a54fa537ea657935570cd2c2f856962726f --jq .content | base64 -d > bank.py
+          test "$(git hash-object bank.py)" = "f2090a54fa537ea657935570cd2c2f856962726f"
+          gh api repos/${{ github.repository }}/git/blobs/6bd0af15af760fdc41166dcd69b4c82fa8f48504 --jq .content | base64 -d > support.py
+          test "$(git hash-object support.py)" = "6bd0af15af760fdc41166dcd69b4c82fa8f48504"
+          gh api repos/${{ github.repository }}/git/blobs/5397bd5bd914c6607f31e8acf442fa2e962cf44a --jq .content | base64 -d > star.py
+          test "$(git hash-object star.py)" = "5397bd5bd914c6607f31e8acf442fa2e962cf44a"
+          gh api repos/${{ github.repository }}/git/blobs/648d975adda56f266072287893e42705c9a10824 --jq .content | base64 -d > epigraph.mjs
+          test "$(git hash-object epigraph.mjs)" = "648d975adda56f266072287893e42705c9a10824"
+          gh api repos/${{ github.repository }}/git/blobs/a5acf0038cb1a614a79fb40ffc36bc3c9e5768ef --jq .content | base64 -d > tail.py
+          test "$(git hash-object tail.py)" = "a5acf0038cb1a614a79fb40ffc36bc3c9e5768ef"
+      - run: python -m pip install numpy python-flint
+      - name: Certify both orders on the remaining actual material cells
+        env:
+          GROUP: ${{ matrix.group }}
+          CHART: ${{ matrix.chart }}
+        run: |
+          read -ra SLABS <<< "$GROUP"
+          python tail.py "$CHART" "${SLABS[@]}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last-three-narrow-sweeps-${{ strategy.job-index }}
+          path: tail/
