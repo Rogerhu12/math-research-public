@@ -196,8 +196,20 @@ def main():
     orbit_trace = trace(primitive_p * kernel.pow_mod(P, modulus))
     # The full etale trace is six times the quotient trace, pZ=-34d, b=2 mod p.
     original_j = -6 * pow(2 * DEGREE, -1, P) * orbit_trace % P
+    # Fixed-tame residue formula (3), computed from its two separate kernels.
+    # The 2/3/7 term uses D log v_S; the 5 term uses D log r_5.
+    plain_section = quotient(4 * (X + B) + 6 * X * (X + B)
+                             * quotient(source_poly.derivative(), source_poly), d_scaled)
+    division_section = quotient(3 * X * (X + B)
+                                * quotient(multiplier.den.derivative(), multiplier.den),
+                                25 * d_scaled)
+    source_part = -6 * pow(34, -1, P) * trace(mass_p * plain_section.pow_mod(P, modulus)) % P
+    primitive_part = -6 * trace(primitive_p * division_section.pow_mod(P, modulus)) % P
+    assert (source_part, primitive_part) == (10023, 5056)
+    assert (source_part + primitive_part) % P == 2 * original_j % P
     print(f"p={P} b_mod_p=2 quotient_degree={H} generator={GENERATOR}")
     print(f"etale_quotient_trace={orbit_trace} original_J_mod_p={original_j}")
+    print(f"bJ_native_237={source_part} bJ_5_primitive={primitive_part}")
     assert original_j == 603, "the independent original sigma recurrence gives 603"
 
 
