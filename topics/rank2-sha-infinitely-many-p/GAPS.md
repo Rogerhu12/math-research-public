@@ -4,7 +4,7 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## R1231–R1235 的惰性命题及 R1230 的普通命题
+## R1231–R1237 的惰性命题及 R1230 的普通命题
 
 [R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md) 固定两条有严格独立点的曲线 $E_j:y^2=x^3+37^j$，$j=1,3$。对充分大的惰性素数 $p\equiv5\bmod6$，令 $h_{\ell,j}(p)=[Y^{\ell(p^2-1)}]G_j(P(Y))\bmod p$，其中 $G_j$ 是固定导子 $2\sqrt{-3}\,37$ 的原生有理函数，$Y$ 是原严格 Lubin–Tate 坐标。圆分 plus 与反圆分 Rubin 两条通常 Selmer 界给 $h_{1,j}=h_{2,j}=h_{p+1,j}=0$。同导子全部第一层有限角色的函数方程给 $h_{3,j}=h_{2p+1,j}$。单独 $h_{3,j}\ne0$ 或单独 $h_{p+2,j}\ne0$ 均足以推出整个通常 $\Sha(E_j/\mathbb Q)[p^\infty]$ 有限。全局根数为 $+1$ 及已发表的 $p$-奇偶定理还给出充分条件 $h_{4,j}-3h_{p+3,j}\ne0$。[三次条件的证明](notes/2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md)
 
@@ -13,6 +13,8 @@
 [R1233](results/R1233-one-rational-two-torsion-window-for-the-native-inert-coefficient.md) 在 $j=1$ 把同一原系数化为固定秩零函数 $H(P)=(G_5+c_5)((-1,0)+P)$ 的指定系数。若 $q=p^2$、$M=q-1$、$r=p-1$，则 $h_{3,1}^{1/p}=3[Y^{r+2M}]H(P(Y))/(2u_0^2)\bmod p$；次数 $r,r+M$ 的读数已知为零。[R1234](results/R1234-the-nonzero-first-tame-division-trace-and-the-actual-logarithmic-second-moment.md) 把指定系数读成第一层 $E[p]$ 上完整的代数迹 $Z_p$ 的剩余类，并保留 Schneider–Teitelbaum 单位分布的完整对数二阶矩。对每个所述 $p$，已证明 $Z_p$ 是非零代数数且在选定的 $p$ 处整。**本支剩余命题是无穷多个这样的 $p$ 满足 $v_p(Z_p)=0$**。特征零非零仍允许 $v_p(Z_p)>0$；同一固定秩零函数在原点的单位值也不决定指定窗口。第一层分点、根 $s^{p^2-1}=p$ 的配对和赋值都随 $p$ 变化。
 
 [R1235](results/R1235-two-integral-invariant-operators-on-one-fixed-deformation.md) 将两个 $j$ 的完整 $h_{3,j}$ 都读在固定族 $\mathscr E_t:y^2=x^3+tx+1$ 上。原导子分点有唯一 étale 提升；$D$ 是纤维上的不变导数，$a_{*,p}(t)=[X^{p-1}](X^3+tX+1)^{(p-1)/2}$。令 $L_p=(D^p-a_{*,p}D)/p$，则同一 $h_{3,j}^{1/p}$ 是 $[t^2](L_p^2 D^{p-3}g_{j,t})(O)\bmod p$ 的非零倍数。原先的 $h_1,h_2$ 零关系已经消去 Hasse 提升选择，读数所需的基底展开降为二阶。$L_p$ 和 $D^{p-3}$ 仍随研究素数而变；所缺的是这两个固定标记至少有一个在无穷多个不同惰性素数给出非零的**完整二阶系数**。
+
+[R1236](results/R1236-the-relative-primitive-and-the-complete-fixed-vector-extension-source.md) 在中心曲线的通用向量扩张上给出同一原值。以 $u$ 为第二类坐标，$v=y+xu$，$\widehat L$ 为保留竖直项的整算子。原值由 $W=\widehat L^2 D^{p-4}(v^2)$ 在原导子分点 $(T,a_T)$ 的完整加权和决定。[R1237](results/R1237-four-derivatives-determine-the-complete-marked-value.md) 证明，对竖直次数小于 $p$、总极仅在 $O$ 且阶至多 $3p+C$ 的候选，两次至四次不变导数的任一种完整比较已足以比较原加权和。所有末端积分常数在该范围内都被原 $\mu_6$ 角色与秩二中心零值消去。特别可用线性源 $D^2W=(c/3)\widehat L^2v$。固定连接的 Frobenius 比较还保留每个 $(T,a_T)$ 的实际取值，但整个 $W$ 的标量代表极阶仍可随 $p^2$ 增长。**尚缺在无穷多个惰性 $p$ 上，证明至少一个固定 $j$ 的完整原加权和非零。** 免去末端积分常数并未给出这条非零性。
 
 [固定 CM 张量的二次 Frobenius 与完整留数](notes/2026-12-07-nonvanishing-from-one-low-weight-complete-frobenius-trace.md) 给出一个可能处理这一量词的机制。若完整读数可比为固定纯张量、固定代数标记上的正规化二次 Frobenius，则 $E_0$ 在惰性 $p$ 上的 $\Phi_p^2=-p$ 使读数由有限 Galois 类决定。原 Kronecker 全留数在非平凡平移分量有唯一有界极代表，但当前图上的读数会在某些联络恰微分上非零。尚未得到所需的固定标记比较。随 $p$ 变化的整算子或低阶导数表达可以化简计算，仍须证明同一原值对无穷多个 $p$ 非零。
 
