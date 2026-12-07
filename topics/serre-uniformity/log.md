@@ -384,3 +384,11 @@ height额外实际公库pull于09:31:48–54从0b9aed3c快进到a1940ea548ba379b
 R2097已成功8b242f34c97f109284e3f5825e0b6cf280820ec4，逐字核blobb813283c7295adcfe5525a9b75f12074ffe3c416；同次R2096页首校准blob1c56311b69f98ffb70e086bd21919a3617c76876。没有把R2065已全排的平凡/Qi号重新作新增。
 
 新BBG42beafb8与BHVd6dc6882冻结待根完整审。height已独核BBGMOS Th2.2只依S-norm、复合P、Th2.1(ii)整数3,3及R1838的d_T≤P^1/5吸收；根目前直接读原论文Th2.1，下一核Th2.2和全文。八线bf0e41及七母dacd92cb均待根完整读，非零/窗口未提前写覆盖。
+
+## 2026-12-07 — R2099：固定单项支撑的全部原曲线族
+
+- **R2099：无极点的两项有效支撑界**：[R2099](results/R2099-two-effective-support-bounds-with-no-denominator-primes.md)。原J=m/n、T=m−1728n、全部实际最高层积P满足P≲min{rad(6m)R₂(T),R₃(m)rad(6T)}^C，绝对有效、全部商与全部有理分母。因整模型g同时除c₄³/c₆²，亦P≲min{rad(6c₄),rad(6c₆)}^C；固定任一整短式系数的素支撑，另一项任意的全族由同一有效界覆盖。非整以真n=B^P及BBGMOS的S-norm版指数界付任大S单位；整J用Th2.1(ii)再保R1838真实d_T≤P^1/5吸收。两端支撑可增长，未给全题绝对界。
+
+42beafb8/blob5e55d3c1全文根核；height独核两原始定理通过。root直接读arXiv2310.09704 §2全部定义、Theorem2.1(ii)和2.2完整式，确认非S单位B、系数S-norm≤1728、复合P无需素数及s的全部因子有效吸收；两项分解分别只倒置x或y的支持。R1838全文回读blob685ed0a26650029b55afff8925897735936cbfb4，保留真实d_T后以P^1/5吸收，没有借假P≲h。c4/c6推论直接同一g同时整除两幂，故全模型/任二次扭都可用。
+
+R2098已成功0b550f2ade7b3156957f250928a894b15b7c9bf7，逐字核blob6f457c98c942f3139fac3147451685af95b49147。当前HANDOFF逐字归档through-R2098，不撤回任何旧条件。BHV d6dc全文根核算术并已得kummer独审通过，正在核BHV原定义及固定F23证书；新height反向二表c1c7、正负平方dc62/6b09、八线bf0e41与七母dacd92均继续待根完整审，不预记覆盖。
