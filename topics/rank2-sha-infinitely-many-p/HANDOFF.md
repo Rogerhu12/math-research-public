@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1275**。此前全部公式、完整审稿和执行史在[截至 R1274 的逐字交接](notes/2026-12-07-handoff-through-r1274.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1276**。此前全部公式、完整审稿和执行史在[截至 R1275 的逐字交接](notes/2026-12-07-handoff-through-r1275.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -25,15 +25,7 @@ central root号=(-1)^n w_E。真正最短normal充分门：**无穷惯p有正m_(
 
 ## E24 和 E37³ 的全局 K₂ 门
 
-R1268：E24↔E′−648同rank2；原U全部72/2592marks及432Q轨保留，原单列自动p²、非p³足够usual Sha0。固定Frob类的六阶T再取R=4T，x_R³=2592,y_R²=1944，h(R)=1；t=3x_R/y_R、t⁶=2/3，D0=K(t)的六个共轭恰[λ]R。只第一槽用(t²x,t³y)送到rankzero E_-432的有理flex(12,36)，第二槽仍原U。
-
-原norm-one Weil fibre的Dhat=𝒟^2592/∏primitive72𝒟(A)。proper K3严格把 **2592Cor{h(Pm−R),U(γS)}** 写成全部闭点的 **−Σm_A Cor{Dhat(Z),h(Z−R)}**；两entry全global units，所有常数/2,3,p端均付。全γ平均给B_m,k(R)，其六p端unit等变，BHN得指定local非零 iff 单一global B_m,k(R)非零。无穷p在m≥3,k3非零仍开。half-orbit仅乘原U、mixed fixed units、单Q division ratio均不自动隔出深位。
-
-R1270：原rank2 E:y²=x³+37³、原R1250完整u保持。J=K√37上first test V=-g(P−D)（E1，D=(-1,0)，g=(y−1)/(y+1)），或r_-1，斜率−6√37/−4√37。α_m,k=Cor_{JLm/JCm}{v_m,u} 两p端互负，其余端零；全局非零 iff 指定p端非零。更降到 Q(√37,μN) 或 Q(√−111,μN)，由(37/p)决定，实际类为½Cor，二次反号。
-
-全order74数组给 **2W=3Σc_X log r_xX**；r_a=(a−A)/(a−B)，A=2(1+y)/x²，B=2(1−y)/x²，原(25+ω5)/3与1/7776不变。联合quadratic transfer为2{(w+w^-1−2)/(v+v^-1−2),(w−v)/(1−vw)}，不等输入/独立旋转全保。
-
-任固定j0模型，C_N=ω²Ψ_(N−barω)/Ψ_(N−ω)，C_N(P)=e_N(P,ωP)。unram系数估值与LT ramification严格给 ord_t(C_Nbar−1)=(p+1)p^(m−1)。唯一形式Weierstrass因子即原Weil fibre；互补因子在tame marks处的贡献不能删。阿贝尔域下降及精确因子未给无穷非零。
+R1268：同秩二 $E_{24}$ 的三层 $K_2$ 类由真正 72/2592 标记、Weil fibre、六阶 flex 及全部 $p$ 端确定。二次互易和所有非 $p$ 端消去已付，须证原全局类非零。R1270 在 $E_{37^3}$ 把原 class 降至 $\mathbf Q(\sqrt{37},\mu_N)$ 或 $\mathbf Q(\sqrt{-111},\mu_N)$；两个指定 $p$ 端互负。原阶与完整 74 点数组保留；互补因子在旧标记上的贡献仍须计入。
 
 ## R1271–73、已勘误的重数与剩余门
 
@@ -55,6 +47,10 @@ R1272 对固定秩二 $E_{24}$ 把普通 Brauer 类降到 $F=\mathbf Q((2/3)^{1/
 
 [完整证明](results/R1275-the-two-original-rational-square-rows-and-their-simultaneous-characteristic-zero-nonvanishing.md)。固定 $E_{506},E_{-506}$ 的两条正号中央行经 RVY、Fricke 及 CM 下降，给 $n!\mathcal R_n=c e^j h_j^2$，$h_j\in\mathbf Q$。校正后短窗为 $Q_+=\sum\binom aj\bar\mu_j$ 与 $Q_-=a\sum\binom{a-1}j\bar\mu_j$，两者都是标量乘平方。负窗只用一重因子。经两个独立辅助 ordinary 素数，在同一正密度研究素数剩余类上，$m_{p+1,+}$ 与 $m_{p,-}$ 在特征零同时非零；尚须对无穷研究素数证其中之一的本处估值小于 $3,5$ 对应阈值。继续两原 Jacobi 标记、固定除子及整 Coleman 矩比较。
 
-**实际同步。** 2026-12-07 20:26:26 UTC，根在内存文件系统的同一部分克隆完成实际 git pull --rebase --autostash，已读 origin/main **86c7b56234d7f83593ed7adb859232086ed2c808**。相对 fe15adc3 两 README diff 空，blob 为 b9484a59、b886e004。私有 QUEUE 于 19:35 核为进行中。R1274 已推 8289b252。下次实际 pull 不迟于 21:26:26 UTC。
+## R1276 的原 Jacobi 除子与本处缺口
 
-20:34 UTC 核验 R1275 尚未到达远端。原终端在实际提交传输中断开，已从逐字备份恢复本批五文件，按远端最新父提交重新组树并以分支比较交换发布。上次实际 pull 仍为 20:26:26 UTC。
+[完整证明](results/R1276-the-reciprocal-original-jacobi-sections-and-all-their-nontorsion-zeros.md)及[算术证书](scripts/check_original_jacobi_124_and_its_torsion_support.py)。在 $Y^2=s(s^2-42s-7)$ 上原两标记精确由 $Q(s)$ 及 $s^{124}Q(-7/s)/Q(0)$ 给出。全有限 theta 系数保持 $11,23$ 两个互素 CM 固有方向和 dyadic 相位。固定辅助素 $512579$ 的 Miller 算法给两个真多项式互素且各自无重根。reduced Cartan 限制固定点的潜在挠素因子至 $249$，124 个剩余次数群阶与一次 Montgomery 梯排掉全部挠点。正除子是 $2[O]+3[U]$ 加 248 个不同非挠点；负除子作 $U$ 平移，两族非挠点互不相交。原两条 study-$p$ 读数含不同 $H$、不同截断与 $-p\log H$ 修正。模 $p$ 原 Bol 形式在同一 CM 标记的接触阶正一、负二；尚无跨素估值界。
+
+**实际同步。** 2026-12-07 20:38:52 UTC，执行器恢复后重新作 blob:none 部分克隆并完成实际 git pull --rebase。本次已读 origin/main **fe0374b14e03861a2723543e787b4c6ab6020784**，两 README 相对固定 blob b9484a59/b886e004 的 diff 均空。19:35 已核私有 QUEUE 为进行中。R1275 通过带租约的分支更新推至 f90004e3，远端五文件逐字回读。下次实际 pull 不迟于 21:38:52 UTC。
+
+补充实际同步：2026-12-07 20:42:03 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **c92ff22ff120e5e739488120d83f212f72c76aef**，相对32bbf0c3两README diff空。非快进时立即rebase重试。
