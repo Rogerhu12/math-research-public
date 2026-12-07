@@ -404,3 +404,20 @@ discarding a low intermediate response in a pre-multiplied return.
 The complete negative-band propagator, its high errors, the actual
 finite Schur inverse, the all-angle nonlinear zero and the auxiliary
 obstruction are still separate obligations.
+
+
+### 6.4 Independent replay and actual rule checks
+
+The new read-only run47796229233/job146550540630 completed all ten rows
+and matched the compact receipt **byte for byte**: 18986 bytes, SHA256
+5408c0c6856905dc41337a89334ea9689b09e8cc47da099a58052e685ef0f4d5.
+It actually ran `git pull --no-stat --rebase origin main` at
+2026-12-07 10:03:28.450017817 UTC to
+9fd4329f994d210bd5328b015a10f0d41b0e58d0. Both README blobs remained
+b9484a599d60e395cafa7258690df32bca330fc2 and
+7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. Root independently inspected
+the complete job log. This was the first independent replay of this
+new complete certificate, not a rerun of an already passed old result.
+Earlier local sparse-checkout invocation and disconnected file transfers
+did not finish a mathematical test and are not counted as successful
+replays.
