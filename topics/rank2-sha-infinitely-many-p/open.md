@@ -18,7 +18,8 @@ rank2/root+坏usual⇒s≥4；rank3/root−坏⇒s≥5。所以同时坏要求
 正第二窗口：f_(p−1),f_(p−1+M),f_(p−1+2M),f_(p−1+3M)分别p⁴,p³,p²,p；
 负第二窗口：上述前四项及第五项分别p⁵,p⁴,p³,p²,p。
 第一窗口同递减（从f_M到f4M/5M）。
-**当前最短充分命题：任意有限素集外有惯p使正f_(p−1)非p⁴，或负f_(p−1)非p⁵。**
+**当前最短充分命题：任意有限素集外有p使正f_(p−1)非p⁴，或负f_(p−1)非p⁵。**
+17dd1d34全split稿已根全文审，给v_p(f_(p−1))≥s对每个充分大split p和每个系数位：在𝔭取étale T，finite Kummer=0；drop另一整轴的primitive norm恰Φ(Y)/Φ([b^-1]Y)，CW行真Euler1−b^-p。两曲都有有理2扭，a_p偶且Hasse界排全部大异常，Euler皆unit。故与R1262惯素界联合，单系数门覆盖所有足够大素数。
 成功时相应s≤3/4，R1252/parity给rank恰2/3及整个Sha[p∞]=0；两元固定族抽屉给一条固定曲线无穷p。这个横向非零未证。
 
 第一野p²层另有更强向量门：
@@ -45,7 +46,7 @@ c4a759稿已根全文/脚本审：quartic CM阶−28（非原j−3375）；kerδ
 完整h3=[t^(3q−1)−3K2 t^(q−1)]JY²，K2=−a/6。两轮Cartier有W2主部分Σm_i V_i²/(u−σt_i)和poly A+B u²；reciprocal把B±接到**另一原源f_(p−3)**，不可丢。g′=(κh−h_a)/D+Y^(p−1)h，g=−Znatural(I)/(ΔD)+λu^p；λ效应在h2,J0零时消。
 在坏假设下，R1262才允许删f_M/p²、f2M/p。一般原公式仍保这两项。不能裸用∂a^j/p^j：原mass正常阶2/3正可能产生分母障碍。
 
-audit已算全cyclic p^n及D^{j(p−1)} leading tame angles，成熟稿待根审；新Morava-frame even/odd正常残余桥另核。无论哪一条，必须给原tame projector、原Hodge frame、所有低层迹及integral corrections，不能以某个未平均邻居有unit替代原门。
+audit 18ea1b全cyclic p^n及D^{j(p−1)} leading tame angles已根全文审：normal单位首raw角总在奇n的1+(r+1)(p−1)或偶n的1−r(p−1)，不是两native角；新Morava-frame even/odd正常残余桥另核。无论哪一条，必须给原tame projector、原Hodge frame、所有低层迹及integral corrections，不能以某个未平均邻居有unit替代原门。
 
 ## C. 固定E24：全单位、独立第一槽与全global余量
 
@@ -61,7 +62,10 @@ R1257–58：E24:y²=x³+24与E′:y²=x³−648为同一rank2三同源类；全
 **DlogU_R0≠0**：71时原432 sum=5+10ω，全2592直接derivative=72sum；根重跑全部旧marks/no pole一致。
 ep U_R的第一filtration在外Frob component非零；Norm(1+cπ_m+...)≡1+c^qπ_(m−1)保非零。若原e1U(S1)=p^(k−1)v且v是BK deep line非零，则高层µp^k Hilbert(ep U_R(P_m),e1U(S1))≠1。这确实读原深位，未证明该位存在。
 
-**剩余**：global reciprocity的所有nonp项全和非零，而非某一个primitive divisor。lit正给固定F=K(72)与六条R+ε^jT0的EDS完整求和；ν重数、同ℓWeil取向、共轭权和原U residue全部要保。此稿尚待根审。不能从Streng存在或ν<p²（仅浅层）宣称第三位非幂；m=3时高度界不是ν<p³。
+**R1263新完整固定域求和**（5a0f545已根全文审）：F=K(72)固定度432、A_j=R+ε^jT0(j=0…5)。对N=p^m，完整原local symbol的离散指数为
+±(6/M)Σ_j ε^-j Σ_(ℓ∤6p,Ann(Ajbar)=(N)) ν_(ℓ,Aj) Σ_(γ∈Fq×) Teich(γ)^-1 log_(ξℓAj)( U([γp^(m−1)]Ajbar)^((Nℓ−1)/p^k) ) modp^k。
+ξℓA=e_N(Abar,ωAbar)^(N/p^k)，也由fixed A上的相邻CM除法函数 **C_N=ω² Ψ_(N−barω)/Ψ_(N−ω)** 完全代数求得。Ann条件使E[N]全在同一residue field，因此无需增添根或损失k位。432 modified Galois轨和六旋转严格给常数6/M。原U无good vertical，2,3第二槽全p可除；每个ν及原幂剩余留在和内。
+**剩余充分命题**：m≥3,k=3时，这个完整和在无穷不同p非零。则原global e1U非p³，R1252/58给s≤3、整个Sha[p∞]=0。不能只证一个primitive divisor或一个非零项；m=3高度界是O(p⁶/logp)，没有ν<p³。
 另一正在核的实际T-dependent W-扰动回U^4，不得先替换成任意加性参数。
 
 ## D. 其它原输入继续开启

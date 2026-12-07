@@ -524,3 +524,7 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 ## 2026-12-07 16:33:00 UTC — R1262：整个Selmer的全两变量与两个原整窗口
 
 根全文复核fbefb9d、eb146f83及4810b1b；audit独立核外σ/physical坐标次序、真实Kummer核和同一全norm。登记A∈I_R^s、全l第一/第二整窗口、原f_(p−1)单值门、exact analytic row及p^k斜率；JLK5.1/SV8.7/ST首源已根读。第二窗口迫两源∂af_low∈p²，原高normal三/四阶unit到真实深层窗口仍未接成无穷非零。HANDOFF/open逐字归档截至R1261并压缩更新。补记实际16:01:34 partial-clone/pull run47861201711/job146775446652，actual38a57f50b9931f5a35ec8921009eabb583826a34，相对c17943f2两README diff空；已读actual记入HANDOFF，下次≤16:50 UTC。私QUEUE16:13复核本会话进行中。501f816 E24 same72/singlep-place原稿根全文审、432/2592旧点script重跑PASS（48ms），完整nonp总和仍未证。主目标持续未完成。
+
+## 2026-12-07 16:51:23 UTC — R1263：完整E24回归、单p位探针与六固定EDS
+
+完整登记541e871、4edb038、1ed141、501f816、5a0f545；根全文审五稿及原首源，母多项式/全orbit/minor与singleplace 432/2592导数均独立复跑通过。根逐项核六EDS的field/orbit下降、Teich权的Norm补偿、ν重数和C_N相邻CM除法函数的Weil取向。整个和仍无跨p非零证明。另17dd1d34 split全axis Euler稿已根全文核，同一f_(p−1)单列现覆盖每个足够大素p；未把强整界当跨p解。实际16:41:43 partial clone/pull run47869578623/job146805079396，actual5121bc3f0f31226b5e63c98c7decdc39dcc16665，相对38a57f50两README diff空、clean；HANDOFF记已读actual，下次≤17:25。16:49 native exec重试仍不可用，继续授权CAS/只读Actions和对话推导。

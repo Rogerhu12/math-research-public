@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中，未完成。** 完成标准：固定E/Q秩≥2或固定有限族、无穷不同p的整个通常Sha[p∞]有限。不得以阶段结论、逐p辅助密度、有限校准或环境故障收尾。
 
-最新正式 **R1262**。[截至R1261交接](notes/2026-12-07-handoff-through-r1261.md)与[完整open归档](notes/2026-12-07-open-through-r1261.md)逐字保留旧页和全部归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)均有效。禁止重做已登记结论。
+最新正式 **R1263**。[截至R1261交接](notes/2026-12-07-handoff-through-r1261.md)与[完整open归档](notes/2026-12-07-open-through-r1261.md)逐字保留旧页和全部归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)均有效。禁止重做已登记结论。
 
 ## 已付的整个原算术门
 
@@ -40,7 +40,7 @@ q=p²,M=q−1；第一p²野层z=y^M，R=O[(Fq,+)]，m_T=Rz自由，z(z−p)^M=p
 因此普遍f_low,+∈p²、f_low,−∈p³，f_high,+∈p、f_high,−∈p²，**两源∂af_low∈p²**。原第三位的normal项现在单独消。坏usual迫正第二窗口p⁴,p³,p²,p，负p⁵,p⁴,p³,p²,p；第一窗口同递减。特别 **正f_(p−1)非p⁴或负非p⁵即可成功**。无穷p尚未付。
 
 r为通常p∞ Selmer真实corank。loc z∈I_Γ^(r−1)（在augmentation prime证明再contract），整row若exact aug杀finite则值∈I_Γ^r。指定ST Fourier原矩𝓜(g;s)中心ord e_p≥r且有限；正权m∈MZ的真值=(1−(−p)^(m+1)/q)Ω_p^−m m!f_m，Euler product非零。v(p^(p^k−1)f_(p^kM))最终=k e_p+c_p。无跨p统一上界，不能当结论。
-global继续完整第二轮Cartier与m=p−1+2M的normal比较。c4a759 complementary稿根全文/脚本核：quartic CM阶−28，A_C=9d/4，κ=5/(14d)，sD=κ，Hδ=δ⁻¹Dlog(u³+63u²+1211u+7357)。h3全公式及另一原源f_(p−3)端部保留；坏假设下f_M/p²与f2M/p才真消。audit的cyclic全层相位稿及ST bridge待正式根审，不许先当normal→native结论。
+17dd1d34全split稿已根全文审：T在𝔭是étale，非异常finite Kummer=0；全部另一原轴primitive norm恰Φ(Y)/Φ([b^-1]Y)，Euler1−b^-p为unit。有理2扭使a_p偶，排全部大异常。因此同一 **v_p(f_(p−1))≥s 对所有充分大素p、每个系数位成立**，不限惯素。global继续完整第二轮Cartier与m=p−1+2M的normal比较。c4a759 complementary稿根全文/脚本核：quartic CM阶−28，A_C=9d/4，κ=5/(14d)，sD=κ，Hδ=δ⁻¹Dlog(u³+63u²+1211u+7357)。h3全公式及另一原源f_(p−3)端部保留；坏假设下f_M/p²与f2M/p才真消。18ea1b cyclic全层估值与leading raw角已根全文审；原三/四阶unit的首角始终非native。a66b9 ST两normal residue稿已根读，α_k≡1 modold N的真实CM isogeny补证正固定framing/全部旧marks；待补后登记，不能先当高normal→native矛盾。
 
 ## E24当前可用输入
 
@@ -49,10 +49,10 @@ R1257–58：E24↔E′−648同rank2三同源，全72/2592marks、432 Q轨、�
 4edb038 rank1纤[1−h]=U5 U_R，R来自E108(6,18)。Streng primitive divisor给e1/ep U_R(S)非p²，未给原U非p³。根MainThm/Weber/Cremona首源已读，三脚本重跑PASS。
 1ed141两真Steinberg marks的Σm{z,g}=−3{2,U}及独立第一槽/完整平移算子已根审；constant2的角在p位全消，不能用q2。
 501f816 same72/singlep-place稿根全文/脚本已核：3+Στ_(εa,εQ)在原support可逆，恰回{U_R(P_m),U(S1)}。固定DlogU_R0≠0由全2592项mod71：432 sum=5+10ω、直接导数=72sum，无零分母。深BK真digit若存在，ep U_R高层通过norm与µp^k Hilbert确实读出。余下全nonp reciprocity求和仍未知，单primitive divisor不供无限study p。
-lit正在把全部nonp项用fixed K(72)及六条rank1平移EDS写出；尚未根审，不得忽略ν倍数/Weil取向/完整共轭和。389a1、E17、nonCM Ota、BSS双辅全部旧门在open归档继续有效。
+**R1263**完整登记五篇全函数/Steinberg/深位/EDS证明。5a0f545六EDS式已根全文审：fixed F=K(72)度432，A_j=R+ε^jT0；完整nonp exponent=±6/M Σ_j ε^-j Σ_Ann(Aj)=(p^m) ν_(ℓ,Aj) Σ_γ Teich(γ)^-1 log_(ξℓAj)(U([γp^(m−1)]Aj)^((Nℓ−1)/p^k)) modp^k。ξ以真Weil pairing定向，亦等C_N(A)^(N/p^k)，C_N=ω² Ψ_(N−barω)/Ψ_(N−ω)。432全modified轨/六旋转/valuation及change-of-base Normγ全部根独核。m≥3,k=3全和非零⇒原global e1U非p³⇒s≤3⇒整个Sha0；无穷p的全和非零未证。389a1、E17、nonCM Ota、BSS双辅全部旧门在open归档继续有效。
 
 ## 同步、授权与执行
 
-最近实际partial clone/pull **2026-12-07 16:01:34 UTC**，run47861201711/job146775446652；request14ed5b596a961fa8b9ceb20ea1af43770817b79a，actual HEAD **38a57f50b9931f5a35ec8921009eabb583826a34**，FF期间另一课题提交到达。相对已读c17943f2550339c7bedfe685d861bbbe111df60f，两README diff空；根blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb。blob:none/topic sparse，.git67MB/topic79MB，clean；根全文读实际日志。下次实际pull **≤16:50 UTC**；reviewed_commit用上述actual HEAD，变化只读diff立即执行。
+最近实际partial clone/pull **2026-12-07 16:41:43 UTC**，run47869578623/job146805079396；request5bdff322ce9027839d8247b3c0323738d78d280a，actual HEAD **5121bc3f0f31226b5e63c98c7decdc39dcc16665**。相对已读38a57f50b9931f5a35ec8921009eabb583826a34，两README diff空；根blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb。blob:none/topic sparse，.git67MB/topic79MB，clean；根全文读实际日志。下次实际pull **≤17:25 UTC**；reviewed_commit用上述actual HEAD，变化只读diff立即执行。
 
-私QUEUE16:13 UTC复核仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”；原领取47d8ec01。native exec最近15:43–44重试仍unavailable；根README已授权remote真git/只读Actions+CAS。写者串行，每结论即推，CAS拒则freshhead重建不force。令牌不写文件或提交。持续研究。
+私QUEUE16:13 UTC复核仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”；原领取47d8ec01。native exec最近16:49:24重试仍unavailable；根README已授权remote真git/只读Actions+CAS。写者串行，每结论即推，CAS拒则freshhead重建不force。令牌不写文件或提交。持续研究。

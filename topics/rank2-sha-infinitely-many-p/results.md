@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1263（2026-12-07）**：[原E24的全Steinberg回归、同一单p位深输入与六条固定EDS](results/R1263-complete-steinberg-returns-and-six-fixed-sequences-for-the-native-e24-residue.md)。全部原72/2592marks，真𝒯h=U^-2、𝒯B*=U^-3；同T两变量把第一槽变为rank1 U_R、第二槽保持原U。same72算子在原support整可逆；DlogU_R0的432/2592 exact证书根复跑，真实高层norm/Hilbert读原BK深位。所有nonp项恰化为fixed F=K(72)中六A_j=R+ε^jT0的全primitive-EDS加权和，含ν和相邻CM除法函数的精确Weil取向。m≥3,k3全和非零即整个Sha[p∞]=0；无穷study p全和非零仍未证。
+
 - **R1262（2026-12-07）**：[整个Selmer的两变量determinant与同一原单位的两个整系数窗口](results/R1262-the-entire-selmer-determinant-and-both-integral-native-coefficient-windows.md)。对固定E±506、q=p²,M=q−1，原第一野层A∈I_R^s integrally且所有混合矩保留；全l≥1有v(p^(l−1)f_lM)≥max{s,(r−1)(1+v_p l)}，全l≥0有v(p^l f_(p−1+lM))≥s。外共轭只动系数，physical单位/坐标/全old norm不变，derived残余保H² Tor，s为整个Sel_p。原正f_(p−1)非p⁴或负非p⁵即usual全主部0；真实high普遍消并迫∂af_low∈p²。指定原解析矩ord e_p≥r且有限，p^k整序列最终斜率e_p。跨p非零仍待证明。
 
 - **R1261（已证明）**：[固定reciprocal两源的精确正常阶与原三/四阶导数单位](results/R1261-exact-normal-orders-and-the-original-third-and-fourth-transverse-units.md)。−506的ψ³中心由168列/rank166的Q模符号关系精确为零，−8对照不零；+ψ⁵与−ψ⁷中心用原全Hecke系数和定向BigInt区间证明非零。Maass三角化给完整weight-one源正常阶恰2/3，因f=M^p−HM，原f_(p−1)的三/四阶正常导数全大惯p为unit；两native g1全零。根完整证明及脚本独立重跑。坏Sha的真实deep x/β尚未推出这些高jet消，横向完成门仍开。
