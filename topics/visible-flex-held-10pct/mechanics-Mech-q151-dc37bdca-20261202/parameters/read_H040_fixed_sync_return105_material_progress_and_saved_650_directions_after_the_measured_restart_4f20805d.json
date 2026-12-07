@@ -1,0 +1,30 @@
+{
+  "producer": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.json",
+    "35addb44412309b264bc3ec4b7b438e8133a87b9e6b876ae056382fb216c1bdc"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d_job.json",
+    "7afae58de75668dd8e43e02901a5a75d468bc07570ecc48e58e705d72f261017"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "source_commit": "67ec1c576494f68765cab98aa591cecf11073104",
+  "run_id": 47758404375,
+  "job_id": 146426988315,
+  "archive": {
+    "run_id": 47758404375,
+    "job_id": 146426988315,
+    "source_commit": "67ec1c576494f68765cab98aa591cecf11073104",
+    "archive_id": 16050431000,
+    "archive_name": "q151-extension-47758404375-1-H040-sync-return105-correct-same-650-field-after-direction-replay",
+    "archive_bytes": 901156,
+    "archive_sha256": "d0fe9ba8cb25219e46703ab5269c8ae6ddad3542a65ff7ea7f6dcdd78dee980c"
+  }
+}

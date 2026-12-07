@@ -1,23 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "347: continue the actual H060 fixed-free 80-degree projected-gradient trial from its 1873 retained material tiles, preserving the two completed rejected trial sources and the original acceptance rules.",
+  "purpose": "348: read the actual H040 fixed-synchronous return105 saved direction, field updates and material-source cursors after its measured restart, without new integration or control points.",
   "jobs": [
     {
-      "name": "H060-fixed-free80-finish-the-saved-8192-projected-gradient-trial",
-      "script": "contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.py",
+      "name": "read-H040-sync-return105-actual-saved-directions-and-material-progress",
+      "script": "read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
       "args": [
-        "--request",
-        "{task}/parameters/contact_H060_fixed_free80_4197_continue_the_saved_projected_gradient_trial_4f20805d.json",
-        "--request-sha",
-        "e323976e699def35320df8e7ff83a06b499c24d3a89f4d3057ac9204b1154ea8",
-        "--cache",
-        "{cache}",
+        "--plan",
+        "{task}/parameters/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.json",
+        "--plan-sha256",
+        "63b99fc744932e173145f73d0aeba3672f471baeb04ed0cf85b80ce392e8e712",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     }
   ]
