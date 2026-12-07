@@ -382,3 +382,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 
 - [偏心正曲率出口的完整上下硬件](results/R940-a-sideways-stationary-polar-cap-meets-a-large-positive-exit-disk-without-the-short-changing-orbit-of-the-earlier-disk.md)。全盘所有跨相短弦、普通球、异号球均闭；八点位移至少 1.261322811。[完整弯曲欧氏接收盘](results/R940-a-complete-bent-Euclidean-receiving-disk-retains-both-normal-balls-and-the-diameter-margin-at-the-eccentric-positive-outlet.md) 使硬内球凸包直径不超 3.676183，六序跨球均有正余量。
 - [偏心出口的非径共同度量及任长正则可展环](results/R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)。真实正曲率接圈全九相已发展；小宽版有定量存在证，之后任长规则浸入为精确公式。闭面几何仍待两口合拢。
+
+- [R940 真相位 .70 的八标全O3宏下界](results/R940-a-shorter-true-Enneper-material-phase-still-strictly-exceeds-the-required-three-tenths-of-the-complete-initial-diameter.md)：q23/20、τ7/10严格RMS>781/500，故D≤5已达.3D。新完整Nt释放全桥/下盘，r=.5全部重价；旧指定receiver轨迹的短路否证不冒推广到自由末姿。
