@@ -71,3 +71,34 @@ $$
       = J(S)-\frac{\Omega_p}{\log_p(1+p)}N_p(FDt).                              \tag{4}
 $$
 Thus if the original derivative vanishes, the stated normalized deep shell has a nonzero limit and each rotated single-mark reader gives one third of it. Its residue formula still carries the translated $F(P)$ on an étale coset of growing cardinality. Formula (4) does not determine $J(S)$ without another evaluation of this shell.
+
+## A finite seventeen-torsion projector separates both full-depth slopes
+
+The geometric inversion on the sections will be denoted by $\iota$, with $\iota H(z)=H(-z)$. Choose a symplectic basis of $E[17]$ for the commutator pairing of the degree-34 theta group. It is nondegenerate there since $34/17=2$ is prime to $17$. Choose lifts $X,Y$ with $X^{17}=Y^{17}=1$ and $XY=\zeta YX$ for a primitive $\zeta\in\mu_{17}$. They can be chosen to satisfy $\iota X\iota=X^{-1}$, $\iota Y\iota=Y^{-1}$: after the order normalization any discrepancy is in $\mu_{17}$ and can be removed by rescaling the lift by its inverse square root in that group. These are algebraic theta operators and use only the fixed prime-to-$p$ level. Define
+$$
+ U_{a,b}=\zeta^{-ab/2}X^aY^b,\qquad
+ W=\frac1{17}\sum_{a,b\bmod17}U_{a,b},\qquad
+ C=\iota W,\qquad \Pi_\pm=(1\pm C)/2 .
+$$
+The $1/2$ in the exponent is taken modulo $17$. With the Weyl convention just specified, inversion sends $U_{a,b}$ to $U_{-a,-b}$ by conjugation. On the 17-dimensional Schrödinger representation with $Xv_j=v_{j+1},\,Yv_j=\zeta^{-j}v_j$, summation in $b$ gives $Wv_j=v_{-j}$. A representation with this central character is a sum of copies of this model: decompose into $Y$ eigenspaces and use $X$ to carry a basis around the seventeen distinct characters. In particular $W^2=1$ and $W$ implements inversion on the finite group, also on all meromorphic sections. The operators in the display are genuine idempotents after taking $\Pi_\pm$.
+
+On $H^0(E,\mathcal O(34O))$ there are two copies of the 17-dimensional representation. Hence $\iota W$ acts on the two-dimensional multiplicity space. The geometric $\iota$ has trace $18-16=2$: the even basis is $\sigma^{34}x^j$ for $0\le j\le17$ and the odd basis is $\sigma^{34}yx^j$ for $0\le j\le15$. The trace of $W$ on the Schrödinger factor is $1$. The multiplicity involution therefore has trace $2$ in dimension two and is the identity. Thus $C=+1$ on the whole holomorphic degree-34 space. A germ $\log_E(P)H(P)$ has the opposite sign if $H$ is holomorphic of that degree: the local elliptic logarithm is unchanged under translation by a torsion point, and inversion negates it. The following evaluation uses these signs through actual tame translates on the relevant ordinary disks.
+
+Enlarge $L$ above so that $b^{L}=1$ on $E[17]$. For each fixed tame magnetic translate by $T\in E[17]$, the second term of (1) is then the translate of $F$ in its fixed frame times $t(b^nz+T)$. The translates of $t$ are regular on the whole formal disk at $T$: the three polar points have exact order two and reduce distinctly from $E[17]$ at these primes. Their formal series are bounded there, using the good model and integral affine coordinate at a nonzero tame point (at $O$ use $t$ itself). The translated $F$ is likewise a bounded ordinary measure: its tame theta translation is an algebraic holomorphic section of the same degree and R295's integral ordinary sigma applied to a fixed pole-order basis gives bounded coefficients, after a fixed scalar. This applies to every one of the finitely many translates.
+
+Consequently their individual ordinary principal moments can be differentiated at $b^n\to1$ directly as in (4). For $\mathcal D_n$ the additive germ of the normalized derivative is
+$$
+                  S(z)-zH(z),\qquad H(z)=F(z)Dt(z).
+$$
+At the $T$ translate it is the true translate of $S$ minus $z$ times the true translate of $H$. Indeed on the returning sequence $b^nT=T$ as a marked point; the derivative of $t(b^nz+T)$ in $b^n$ contributes $zDt(z+T)$. At an additional inversion the sign of $z$ is reversed. In this calculation the inverse unit moment of the translated $H$ is defined by differentiating the product of the two bounded measures, so there is no assumption that $zH$ is itself a bounded measure. Linearity of the finite weighted sum now gives the exact two limits
+$$
+ \begin{aligned}
+ \lim_{j\to\infty}\frac{J(\Pi_+\mathcal D_{Lp^j})}{Lp^j\log_p b}
+    &=J(S),\\
+ \lim_{j\to\infty}\frac{J(\Pi_-\mathcal D_{Lp^j})}{Lp^j\log_p b}
+    &=-\frac{\Omega_p}{\log_p(1+p)}N_p(FDt)\ne0 .
+ \end{aligned}
+$$
+In particular the second finite tame projection of the actual deep shell is nonzero for every sufficiently large $j$, unconditionally at each of these split primes.
+
+There is a direct check on the remaining moving poles. The original $\mathcal D_n$ is even, so $\iota W\mathcal D_n=W\mathcal D_n$. On a coset with $b^nP\in E[2]\setminus\{O\}$, every nonidentity $U_{a,b}$ moves its pole support to a disjoint $E[17]$-translate: equality of two such translated cosets would put a nonzero point of $E[17]$ in $E[2]$ after multiplication by $b^n$. Thus the coefficient of the original residue on this coset in $\Pi_+\mathcal D_n$ is $(1+1/17)/2=9/17$, and in $\Pi_-\mathcal D_n$ it is $8/17$. For all sufficiently large $n$ there are genuine nonzero residues there since $F$ has just $34$ zeros counted with multiplicity while each coset has $p^n$ points. The two projections separate the full-depth derivatives while retaining these moving poles at each finite returning level.
