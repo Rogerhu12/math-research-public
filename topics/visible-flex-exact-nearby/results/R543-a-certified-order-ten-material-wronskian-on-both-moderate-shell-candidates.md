@@ -59,3 +59,30 @@ $$ 3.89(1.000002)\int_N B_R\,\left\{28.691e_N+
 where $T_{\rm out},T_{\rm pulse}$ are the two added position-residual bounds of the south-starting wave. The whole observed $\int_N(1+\sqrt{\kappa_b})B_R$ also bounds $\int_N B_R$. This avoids a supremum price at the nearly coincident clock boundaries. For the added right sources, the instantaneous energy test uses $\sup\sqrt A<.945$ and $\int_{\rm pulse}\kappa^{-1/2}<.176$ on the pulse. Both estimates test the same left error so they can be added. The complete signed fee is $<.002402734$, and the two-source fee is $<.134188605$. The total $<.136591338$ gives the second asserted interval. [Instantaneous estimate](../notes/2026-12-07-e68bc6c3-amplitude-instantaneous-material-product.md) · [Final calculator](../notes/2026-12-07-e68bc6c3-amplitude-order-ten-material-band.mjs) · [Directed prices](../notes/2026-12-07-e68bc6c3-amplitude-order-ten-material-band-receipt.json)
 
 The full-band run was 47743899240, job 146381192684, at checkout `ed75278d482607dc11fdbd5aeb82f75fd975fd7d`. All four partitions covered their full index intervals and exited successfully. The separate actual-wave geometry calculation used run 47745167645. The short input records both wave identities and the exact hand-off times. The small final calculator adds the endpoint extrapolation and uses the improved two-way northern test; its result above supersedes the first job's internal final rounding.
+
+## Sharper transfer by angular integration of the opposite-trial error
+
+For the same moderate-shell equations, the stronger interval
+$$                           .601397<-\mathcal W<.623257 $$
+holds. The original-field enclosure is unchanged. This refinement uses the same certified wave files, radial cover and geometric coefficients.
+
+Let $e=(e_y,e_p)$ be the error of the south-starting trial on the new medium. In its paired test with the right trial, separate the old right residual and the changes $\Delta r_R,\Delta s_R$. Integrating the angular divergence in the latter against $e_y$ gives the bound at any interior time
+$$
+ \|(e_y)_\theta\|\,g_R + \|e_y\|\,v_R + \|e_p\|\,p_R^\circ,
+$$
+where
+$$
+ g_R=|\Delta c_0|_{\max}\|p_R\|+
+     |\Delta(\kappa D)|_{\max}\|(h_R)_\theta\|,\qquad
+ v_R=|\Delta V|_{\max}\|h_R\|,\qquad
+ p_R^\circ=|\Delta c_0|_{\max}\|(h_R)_\theta\|
+                 +|\Delta(A^{-1})|_{\max}\|p_R\|.
+$$
+The southern energy bounds the three error norms by $e_S\sup D^{-1/2}$, $e_S/\sqrt{.65}$ and $e_S\sqrt\kappa\sup\sqrt A$. The northern bounds are $e_N\sup D^{-1/2}/\sqrt\kappa$, $e_N/\sqrt{.65\kappa}$ and $e_N\sup\sqrt A$. The inverse-square-root weight is integrable at the northern turn. The formula therefore extends to the complete closed band by integration from the interior.
+
+| Region | $g_R$ | $v_R$ | $p_R^\circ$ | $\sup D^{-1/2}$ |
+|---|---:|---:|---:|---:|
+| Complement | $.000000454083$ | $.000000675760$ | $.00000128349$ | $7.699$ |
+| Pulse union | $.000138952$ | $.000719651$ | $.0000208256$ | $2.396$ |
+
+Integrate these bounds using the hemispheric costs above. The unchanged right residual keeps its own integrated northern displacement test. The sum of both portions of the product costs $<.008460086$. Together with the signed cost $<.002402734$ this gives $<.010862819$ relative to the same trial endpoint. The implementation retains the previous strong test as a separate observable and takes the smaller certified price. [Refined receipt](../notes/2026-12-07-e68bc6c3-amplitude-order-ten-material-band-weak-test-receipt.json)
