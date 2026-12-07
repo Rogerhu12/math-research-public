@@ -42,7 +42,7 @@ The symmetric forms are bounded self-adjoint forms in the real or complex $H^1$ 
 
 ## The two physical columns and the actual 16-mode bordered forms
 
-On angular indices $0,\ldots,15$, with **all meridians** and both genuine cap primitives, the operator from the R512 center to the true four-mode lock changes by less than $.00008247$. At the true eight-mode lock the change is less than $.00030946$. The column variables are $(16\,\delta\eta,\delta\kappa)$. The shooting equations, both gauges and the fixed auxiliary profile are those of the sign correction above. The statement compares operators at the two distinct solutions separately to the R512 center. A lower bound for the sixteen-mode singular gap at that center is a separate question.
+On angular indices $0,\ldots,15$, with **all meridians** and both genuine cap primitives, the operator from the R512 center to the true four-mode lock changes by less than $.000082465$. At the true eight-mode lock the change is less than $.000309455$. The directed receipt gives $.00008246444107896758$ and $.00030945410423881405$, respectively. The column variables are $(16\,\delta\eta,\delta\kappa)$. The shooting equations, both gauges and the fixed auxiliary profile are those of the sign correction above. The statement compares operators at the two distinct solutions separately to the R512 center. A lower bound for the sixteen-mode singular gap at that center is a separate question.
 
 For the amplitude column let $g' = c_1$, $\partial_\eta\log w=g$. Compare the raw physical derivative at the solution to the physical type-fixed derivative at the anchor. The differentiated-test coefficient up to sign is $c_1 W^{-1/2}$ and the value-test coefficient is $c_1 D_g+gG_g$, with
 $$

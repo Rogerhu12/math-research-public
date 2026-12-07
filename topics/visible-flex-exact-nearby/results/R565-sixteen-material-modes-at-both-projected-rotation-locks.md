@@ -1,12 +1,13 @@
 # Sixteen material modes have a bounded inverse at both projected rotation locks
 
-At the original R497 field and at each of the actual R556 and R562 locked fields, let $B_{15}$ be the derivative of the augmented Gauss problem in the [R512 material normalization](R512-two-finite-angular-material-borders-have-genuine-inverses-on-every-radial-mode.md). Restrict fields and tests to $\sum_{j=0}^{15}u_j(\tau)\cos(3j\theta)$ with every $u_j\in H^1$. Use $d\tau\,d\theta/(2\pi)$, the full material $H^1$ norm, and two Euclidean coordinates $(16\,\delta\eta,\delta\kappa)$. Include the full true raw polar maps applied before projection, their mean channels, the north metric derivative, the center and fixed material amplitude rows, and the distributed exterior column. At the two locks the latter is frozen as in R517 and the [shooting sign correction](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md). The three operators are bijective onto the entire dual product space.
+At the original R497 field and at each of the actual R556 and R562 locked fields, let $B_{15}$ be the derivative of the augmented Gauss problem in the [R512 material normalization](R512-two-finite-angular-material-borders-have-genuine-inverses-on-every-radial-mode.md). Restrict fields and tests to $\sum_{j=0}^{15}u_j(\tau)\cos(3j\theta)$ with every $u_j\in H^1$. Use $d\tau\,d\theta/(2\pi)$, the full material $H^1$ norm, and two Euclidean coordinates $(16\,\delta\eta,\delta\kappa)$. Include the full true raw polar maps applied before projection, their mean channels, the north metric derivative, the center and fixed material amplitude rows, and the distributed exterior column. At the two locks the latter is frozen as in R517 and the [shooting sign correction](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md). At R497 use the R512/R501 type-fixed annular derivative with its original raw normal multiplier at both cuts. At the two actual locks use the raw annular equation and the slope primitives in the shooting equations. Each maps bijectively onto the full dual product. The fourth row below also gives the R497 slope-primitive derivative.
 
 | Physical point | $\|B_{15}^{-1}\|$ upper bound | Minimum modulus lower bound |
 |---|---:|---:|
-| R497 trial | 1987.763 | .00050307 |
+| R497 type-fixed trial, original raw normal multiplier | 1987.763 | .00050307 |
 | R556 true $P_3$ zero with prescribed rotation | 2377.482 | .00042061309 |
 | R562 true $P_7$ zero with prescribed rotation | 5164.674 | .00019362309 |
+| R497 raw density and both nonlinear slope primitives | 1990.204 | .000502460 |
 
 The two locks are separate physical fields. The estimates give the response of all sixteen material angles and all their radial functions. Solving the nonlinear $P_{15}$ equations, imposing the rotation on the resulting field, and adjoining the higher angles require further estimates.
 
@@ -40,3 +41,19 @@ $$
 The [whole bordered transfer](../notes/2026-12-07-e68bc6c3-R562-whole-material-body-transfer.md) bounds the true differential changes on this same sixteen-angle product by $.000082465$ and $.000309455$, respectively. These bounds include the corrected annular operator, actual endpoint graphs and both parameter columns. Neumann's estimate $M/(1-M\delta)$ gives the last two rows of the table.
 
 [Signed radial moments](../notes/2026-12-07-e68bc6c3-R562-signed-schur-moments.py) · [Directed inertia and true caps](../notes/2026-12-07-e68bc6c3-R562-signed-schur-moments.mjs) · [Short numerical receipt](../notes/2026-12-07-e68bc6c3-R565-sixteen-material-modes-at-both-projected-rotation-locks-receipt.json)
+
+
+## The raw nonlinear shooting derivative at the original trial
+
+Write $H=p_{\rm ann}-P(v_b)$, where $P$ is the genuine cap normal map at the physical cut. The R506 south and refined R512 north evaluations give $\|H\|_{\mathcal A}\le 8.46263\,10^{-13}/.225$ and $4.828840\,10^{-14}/.143$. Put $d=\|H\|_{\mathcal A}/w^2$ with $w>.0183156,.00973327$, respectively. Integrating $D=-CJ$ from the cap slope to the annular slope changes the original two forcing rows together by less than $2.43\,10^{-21}$, since $w^2|D_p|\le.112$. [Physical cut values and whole signed source](../notes/2026-12-07-e68bc6c3-R562-complete-projected-polar-gap.md)
+
+For data through $j=15$ the R484 differential satisfies $\|DP h\|_2<170\|h\|_{H^{1/2}}$. Indeed $\||D_\theta|h^\circ\|_2\le\sqrt{45}\|h\|_{H^{1/2}}$, and the weighted Wiener cost for the two nonconstant input derivatives divided by $\|h\|_{H^{1/2}}$ is at most $1.162\sqrt{30}(45^{3/2}+\sqrt{45})$. The nonprincipal slope coefficient is bounded by $2(.0141/.9997+.0431/3)$ times this sum using the extremal cut radii and centers. The constant-input row costs less than one. Both cap graphs include all output harmonics. The R539 primitive differentiation then bounds the change of the field form at a cut by
+$$
+ 1.0000161\,d[.112(170)+.57w_-^2+.00069\sqrt{45}+.11\,(45)^{3/2}].
+$$
+In this expression use the cut lower bound $w_-$ in $d=\|H\|_{\mathcal A}/w_-^2$; the product with $.57w_-^2$ equals $.57\|H\|_{\mathcal A}$. The joint trace operator costs the larger of the two expressions. The raw annular angular coefficient changes by at most $\|\chi FJ/C\|_\infty<10^{-8}$. In the physical metric column charge the two omitted correction terms bounded, in $L^2(d\tau)$ and after division by 16, by
+$$
+ {\sqrt{11.971}\over16}\,1.885\,10^{-9}\,2
+ [13.261(2.62)/.3882+2(1.235)(1.724)^2(1+1/.3882)] .
+$$
+The original R501 column conversion costs less than $4.283\,10^{-8}$. At the north the change of $D$ times the homothety slope derivative costs less than $.112 d\,16w^2$ before dividing by 16, and the integrated fixed-slope metric integrand costs less than $50(1.235)\|H\|_{\mathcal A}$ there. The south metric column vanishes. The complete scaled metric-column change is less than $1.6\,10^{-7}$. The frozen external column and gauge derivatives agree. Combining the two blocks in quadrature gives $\delta<.000000616947$ and $1987.763/(1-1987.763\delta)<1990.204$. [Primitive and cut derivatives](../notes/2026-12-07-e68bc6c3-R539-primitive-node-jacobian.md) · [Full metric column](../notes/2026-12-07-e68bc6c3-R562-whole-material-body-transfer.md)
