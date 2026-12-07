@@ -430,3 +430,13 @@ R2102首次CAS10:31:08返回UNKNOWN，提交357f7bdf20a9804742b244819dfbe5cc0837
 c5ce3b2807fc849a1b342d679546dfd23d58ac38/blob4521215aac97ac98e19c16a64f0e3db99d215053全文根读，height/global独核；root核六单位P幂吸收、两个带号Lehmer对的非零互素定义、每个本原素的真阶e/2e，以及三个旋转相差ω使跨列不重合。6e的新模数由所有r>3的−3符号直接付。根实际JS完整23计数(3,2),(6,2),(6,16)给零/平方/非方(1,13,9),(1,14,8),(1,7,15)，迹−4/−6/8；四个可能K的23符号全−1。固定边界证书，不扩扫原p。
 
 R2102恢复后成功818edbccc3390de2e81b14c98242b964c389950b，逐字核blobd73ae454587a4e95edf35eb20c3bcf9595dabf23。10:31:23/31最新实际双pull完整日志及不变规则已读，job146566637707；此前UNKNOWN的失败357f7bdf没有重用。
+
+## 2026-12-07 — R2100应用补充：Gaussian两对角
+
+- **R2100应用补充：原Gaussian对角的全层见证**：[同一R2100附录](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。负平方c₄的J=1728U²/(U²+V²)在原同一n再取t′=4UV/2^a，U,V,U±V每e|P分别迫4e|r−χi(r)，全部四组见证互异。由此全整数A的x³+3A²x+(2A³±B)，当B支撑不能提供大p模数时全p37排；特别B1全A，分子和c₆均可非立方。此为R2100已有原则的真实新消费，轴上单位常数族不重复计数。
+
+源8d9c78e3/blob00878e19完整root读（消息两段和API固定源均核），kummer独核。再选t′的整数/严格区间/与原n互素、F=i精确类群、跨轴对角素数排重及真4e条件全核。新示例A≥1,B1的原m二价8mod6和c₆二价5确非cube；不能将既有固定单位常数轴族重记。原R2100主证明逐字保留并追加完整应用。
+
+R2103成功b1252674866b4fe57059642d1c801b1579ba0592/blob2a5a4169f6eb08077fac8cc9f2ae531ec00ca870逐字回读。HANDOFF当前9638B，逐字归档至R2103，再压缩当前交接以守10KB限额；旧精确前提不撤回。
+
+R2100对角应用首次CAS10:43:32 UNKNOWN，失败commitad5a6e06477bd584e839c6def054a0eee585f1f8未落地，fresh读取H仍R2103、R2100逐字仍初版。已同次立即rerun实际双pull：2026-12-07 10:43:46 UTC公库实际git pull --rebase成功HEAD60a21ad6cc7273833c369b7475ce30d1465d27ca；10:43:52私库成功HEADbbdaee7f96b51194b5bd2dcfc5f1af1e78ff4adb。run47758374113/job146573605443完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714全未变。下一双库实pull≤11:43 UTC。 完整日志含两库真实fast-forward与规则blob均读；只从fresh基树新建，不重用失败树。

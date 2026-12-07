@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2100应用补充：原Gaussian对角的全层见证**：[同一R2100附录](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。负平方c₄的J=1728U²/(U²+V²)在原同一n再取t′=4UV/2^a，U,V,U±V每e|P分别迫4e|r−χi(r)，全部四组见证互异。由此全整数A的x³+3A²x+(2A³±B)，当B支撑不能提供大p模数时全p37排；特别B1全A，分子和c₆均可非立方。此为R2100已有原则的真实新消费，轴上单位常数族不重复计数。
+
 - **R2103：原c₆立方的六坐标全层本原素**：[R2103](results/R2103-six-eisenstein-coordinates-at-every-original-exceptional-depth.md)。J=1728U³/(U³+V³)、原全最高层积P的每e>1因子，在U/V/U−V/2U−V/U−2V/U+V分别迫6e|r−χ−3(r)，全部6(τ(P)−1)枚互异；同一固定Eisenstein环三旋转两符号。整边界864/1536/192以固定23迹−4/−6/8全付。全部整数A的x³+Ax+2及二次扭每p>37满射；2v³常数项若v支撑不容大p的r−χ亦同样全排。无m立方、K或分母限制；一般c₆与六线皆可见证者仍留。
 
 - **R2102：完整二处反向表与全深度四次界**：[R2102](results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md)。任原p>37的v₂J不能为1/2/5/7/10/11；全局部表区分真e3/6、e4、e8及好二扭的迹±2/0。k为二挠号、D=|disc k|，b8、b12、b6u1，以及b6u5且J<1728或n非平方时，全部实际商的最高层积P²≲εD^(1/2+ε)，一次同一群元素全负；正J平方分母的b6u5只遗漏K₂=−k₂局部镜像类。K=k在2裂当且仅当b0，且原E[2]整局部群平凡。负平方c₄的U,V同奇子支全p37排，无m立方前提。常数无效、D可变大，未成绝对界。
