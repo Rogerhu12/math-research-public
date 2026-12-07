@@ -1,0 +1,20 @@
+{
+  "source": "bbfc078c35ba270388b011421076a1d79226309e",
+  "workflow": "b2a5751c7cc1fb7bb1d10ec7b46b37f7982a2d45",
+  "first_donor": 47750499099,
+  "second_donor": 47757582066,
+  "second_raw_artifact": 16032992323,
+  "physical_normal_radius": 0.371,
+  "initial_diameter_limit": 3.71,
+  "translation_scale": 0.77,
+  "lambda": [
+    0.1,
+    10
+  ],
+  "material_clocks": [
+    1,
+    0
+  ],
+  "T": 0.7,
+  "independent_placements": 4
+}
