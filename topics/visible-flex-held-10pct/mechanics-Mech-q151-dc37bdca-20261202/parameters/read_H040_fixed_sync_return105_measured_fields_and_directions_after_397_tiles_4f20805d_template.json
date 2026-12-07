@@ -1,0 +1,28 @@
+{
+  "producer": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_fixed_sync_return105_continue_the_saved_third_direction_at_397_tiles_4f20805d.json",
+    "3766275bb8ebbd44e18dddc2cc51b4d98a7ed1550031092748125029ffff8d4b"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_fixed_sync_return105_continue_the_saved_third_direction_at_397_tiles_4f20805d_job.json",
+    "4df56b9a7ed7e73c95dee71df8b31e092b29b7bff107f96d87df4cc4d3c51d4f"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "source_commit": "d82b52455fb6df9b2e9721bee636b0757b2784ff",
+  "run_id": 47808629841,
+  "job_id": 146593066814,
+  "archive": null,
+  "previous_measured_run": {
+    "commit": "e690a9849a313e2df8ba9a71b932f1f8df7e9628",
+    "path": "results/runs/47799456614/extension-3-read-H040-sync-return105-actual-saved-directions-and-material-progress/output/actual_H040_return105_650_material_fields_and_directions_after_the_measured_restart.json",
+    "bytes": 56487,
+    "sha256": "9dbeac14b9127671f7faf530cfc8e7ba84453c81064bb1f502c21987148a7405"
+  }
+}
