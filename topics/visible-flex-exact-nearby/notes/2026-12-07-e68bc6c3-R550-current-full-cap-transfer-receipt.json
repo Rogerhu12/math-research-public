@@ -27,12 +27,12 @@
     },
     {
       "name": "old/current complex curvature derivative ratio",
-      "upperQ160": "21779958903369936866993420907490126747888",
+      "upperQ160": "21640645326336657702590950787980423785138",
       "strictBound": "1e-7"
     },
     {
       "name": "old/current curvature map second derivative",
-      "upperQ160": "135324225678787307241081928955211390708883334",
+      "upperQ160": "270648451357574614482163857910422781417766667",
       "strictBound": ".001"
     },
     {
