@@ -67,25 +67,42 @@ heat精确 **[z^n v^b]σK=m! GM^b f_m^σ/(n!b!)，n=m+b**。第一reader的ratio
 
 R1265全cyclic/Igusa/Drinfeld原式见正式全文及归档：cyclic leading raw角非native；Selmer迫两normal residue classes而未杀m_2/m_3；Igusa Cartier高unit仍在r0类；非normalizer Drinfeld unit不等原CM evaluation。所有全标记、1p cyclic cofactor和canonical双零轴已确定，不重复以函数独立或某邻居非零替代原点。
 
-## C. 固定E24：全单位、独立第一槽与全global余量
+## C. 固定E24：完整原配对与一个指定的 global K₂ 类
 
-R1257–58：E24:y²=x³+24与E′:y²=x³−648为同一rank2三同源类；全部72/2592原marks、432 Q轨与同一个Q有理U保留。所有大惯p原单列自动p²，非p³即可整个Sha[p∞]=0。U(O)=U(E2)=1,U(−P)=U^-1，Norm[p]U=U∘[−p]，Norm[2]=Norm[δ]=1。
-全五Faber Z=Σ_(k≤5)p^(k−1)Σ_Tm_TF_(kM)(P−T)/k、x=π^-1P1Z(S)、y=π^-pPpZ(S) modp⁵；完整尾项/π精度/同一norm与BK高轴已付。全部72固定Q-rank35/合43/实unitsrank5及短源根算证都在旧open。
+R1263以及[R1268完整证明](results/R1268-complete-e24-pairings-a-fixed-cubic-flex-and-one-global-k2-class.md)保留原E24↔E′−648同rank2类、72/2592全部marks、432Q轨、同一个Q有理U。U(O)=U(E2)=1、U(−P)=U^-1、Norm2=Normδ=1。所有大惯p原单列自动p²，原非p³即可整个usual Sha[p∞]=0。
 
-已根全文与三脚本核：541e871 primitive18母B*、h=8W−17+9/W给𝒯B*=U^-3、𝒯h=U^-2；全部432 positive translations和常数。4edb038 rank1纤[1−h]=U5U_R，R来自E108(6,18)，Streng CM ideal primitive divisor给e1/ep U_R(S)非p²；全118次gcd、81/27多项式及minor证根复算。
-1ed141：同T Steinberg ΣmT{z,g}=−3{2,U}，z=2W/3,g=(1−2z)/(1−z)；constant2角在p位全消。真正独立第一槽的平移算子3+Στ_(εa)为unit，保完整第二槽U。
+原全Faber五位、同一π、BK高轴及norm losses已付。固定母h=8W−17+9/W和primitive18 B*完整𝒯回U^-2/U^-3；同T Steinberg仅−3{2,U}，其constant2原native角全消。真正独立第一槽UR保完整U，DlogUR0根全432/2592计算71非零；它能读原深位，但未证明深位存在。R1263 six EDS完整求和、Weil ξ=ω²Ψ_(N−barω)/Ψ_(N−ω)、每个ν、幂剩余、432轨及2/3全p可除见原结果。不能拿单一primitive divisor替代完整和。
 
-501f816 **同72和单p-place**稿已根全文/脚本审：
-两独立变量有∏T(1−(W(X−T)−r)/(W(Y)−r))^mT =U(X)^3∏εU(X−εY)。
-在Am×E72上算子3+Στ_(εa,εQ)的tame augmentation=|1+u+v|²。唯一零order3块由Norm[2]U=1杀，故原support上可逆（除固定有限p）。经leading-unit specialization精确回{U_R(P_m),U(S1)}；两项在L_m=K(E[p^m])、只有一个p-place。
-**DlogU_R0≠0**：71时原432 sum=5+10ω，全2592直接derivative=72sum；根重跑全部旧marks/no pole一致。
-ep U_R的第一filtration在外Frob component非零；Norm(1+cπ_m+...)≡1+c^qπ_(m−1)保非零。若原e1U(S1)=p^(k−1)v且v是BK deep line非零，则高层µp^k Hilbert(ep U_R(P_m),e1U(S1))≠1。这确实读原深位，未证明该位存在。
+### R1268：已经付完的几种原全改写
 
-**R1263新完整固定域求和**（5a0f545已根全文审）：F=K(72)固定度432、A_j=R+ε^jT0(j=0…5)。对N=p^m，完整原local symbol的离散指数为
-±(6/M)Σ_j ε^-j Σ_(ℓ∤6p,Ann(Ajbar)=(N)) ν_(ℓ,Aj) Σ_(γ∈Fq×) Teich(γ)^-1 log_(ξℓAj)( U([γp^(m−1)]Ajbar)^((Nℓ−1)/p^k) ) modp^k。
-ξℓA=e_N(Abar,ωAbar)^(N/p^k)，也由fixed A上的相邻CM除法函数 **C_N=ω² Ψ_(N−barω)/Ψ_(N−ω)** 完全代数求得。Ann条件使E[N]全在同一residue field，因此无需增添根或损失k位。432 modified Galois轨和六旋转严格给常数6/M。原U无good vertical，2,3第二槽全p可除；每个ν及原幂剩余留在和内。
-**剩余充分命题**：m≥3,k=3时，这个完整和在无穷不同p非零。则原global e1U非p³，R1252/58给s≤3、整个Sha[p∞]=0。不能只证一个primitive divisor或一个非零项；m=3高度界是O(p⁶/logp)，没有ν<p³。
-另一正在核的实际T-dependent W-扰动回U^4，不得先替换成任意加性参数。
+全quadratic half-orbit严格回 (J/M)e1logU，J≡−2p²(1+2p q_p2)modp⁴。它只乘原unit，不给独立深位；不能凭未证的非Wieferich频率关闭本题。
+全cyclotomic Weil norm fibres保全部闭点及degree；mixed E2/Eδ六值是固定global units，三个cubic共轭秩2，但尚未由此隔出原native high component。
+B=(22,100)的固定Q有理division ratio d_m=h(p^mB)/h(p^(m−1)B)给两个全互反和：后一和的观测p阶严格降到≤p^(m−1)，p^k精度原样保留。H仍在Cm，完整和非零未证。
+
+固定Q=(97,−955)、F=Q(E72,[72]^-1Q)、σ=Frob71，定义T=−4(σ²−1)Qtilde。T∈E6\G且σT=T；指定Frob共轭类中的每个p选择同一place，T∈Qp，Tbar=[(p+1)/18]Qbar。Dlogh(T)mod71=60，故真正first-test slope在全部大study p为unit。原rational marks与±T的p^k近似保完整local cup。div(g)=6T−6O、proper K3{g,H,Ua}把原配对变为两个global units，6是punit，所有支撑/常数/原fielddegree均付。
+
+### 最紧的固定三阶版本：指定端 iff 一个 global class
+
+取R=[4]T，x_R³=2592,y_R²=1944，R∈E[3]\Eδ，h(R)=1，Dlogh(R)非零（71=24）。
+设t=3x_R/y_R，则t⁶=2/3，D0=K(t)是六阶Kummer扩域。全Gal共轭正是[λ]R（λ∈μ6）。精确ι(x,y)=(t²x,t³y)送E′至rankzero E_-432、送R至(12,36)，并有
+h_E′(P−R)=h_E_-432(ιP−(12,36))。
+**这一同构只付第一槽；第二槽仍原E24的U。**
+
+N=p^m，M=p²−1，L_m=K(E′[N])，C_m=KµN，B=D0 C_m，J=D0 L_m，ζ=e_N(P_m,ωP_m)。定义
+𝒟(X)=∏_{±Y,e_N(Y,ωY)=ζ}(xX−xY)，
+Dhat(X)=𝒟(X)^2592/∏primitive72 A 𝒟(A)。
+对γ∈Fq×取a∈6O、amodpγ，Ua(X)=U(ap^(m−1)X)。proper reciprocity在全部divisors给
+**2592 Cor_J/B{h(P_m−R),U(γS)}
+=−Σ_{[ap^(m−1)]Z=A}m_A Cor_B(Z)/B{Dhat(Z),h(Z−R)}**。
+两腿都是global units，包括2、3和p；normalizing constant由完整WR乘积1消。不同a的左边相同，因为p^mP_m=0。sum over γ与Teichγ^-1/(2592M)给原全class B_m,k(R)，全第二槽、output Weil方向、外系数嵌入均保。
+
+Norm-one Galois旋转完整移槽并重排γ给 **B_m,k([λ]R)=λ B_m,k(R)**。D0在study p分裂、C_m/K只有一个全分歧p端，故B恰六个p端而其localizations都是unit倍；非p端两units的Hilbert符号为零，complex也零。degree2 norm-residue与BHN injection（外O/p^k是free）因此给
+**B_m,k(R)≠0 iff 指定原place v0的localization≠0**。
+
+剩余充分命题现可准确写为：**无穷不同study p，在m≥3,k=3时，上述完整B_m,k(R)不为零。** 由R1252/58即s≤3、整个usual Sha主部为零。rankzero first test、正密度Frob类、global两unit表达、所有p端等变，均未单独证明这个primitive命题。
+
+接续输入：lit在E37³原rank2源上使用E1的fixed quadratic first test，把原两槽共同corestriction落实至阿贝尔域；必须证明实际cup comparison，不能仅匹配Artin角色，也不能分别Norm两槽后再cup。该新稿尚未正式登记。
+
 
 ## D. 其它原输入继续开启
 
