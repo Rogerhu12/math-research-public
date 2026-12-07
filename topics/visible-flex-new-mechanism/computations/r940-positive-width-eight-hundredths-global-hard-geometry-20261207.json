@@ -1,11 +1,23 @@
 {
   "input_world": 47750499099,
   "first_contact_parent": 47752642665,
-  "new_source": "24811aedb8cfe5f5aebac12282e7d20f8c4bf1d4",
+  "new_source": {
+    "commit_sha": "a5ac75c937b40fdbc1eb46478e9bd237e1b90c9d",
+    "content_sha": "d7e0f122d256c4eaf399e0a8d9f595e8cf9cb043"
+  },
   "strict_nonradial_proof": "f928d02e16064a6e35ffac03b3d2898132e71fa1",
   "positive_width": 5e-9,
   "ruled_material_width": 0.08,
   "required_radius": 0.374,
   "diameter_test": 3.74,
-  "early_termination_on_unresolved": false
+  "early_termination_on_unresolved": false,
+  "isolated_failure": {
+    "run": 47758698936,
+    "cell": [
+      0,
+      0
+    ],
+    "old_beta_interval": "[-.00553,.00553]",
+    "fixed": "real multiplication through zero"
+  }
 }
