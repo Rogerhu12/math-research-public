@@ -502,3 +502,9 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 ### 2026-12-07 14:28:31 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1258：root逐项核同一Q有理U、true72 orbit/中心constant、所有惯p w(−p)=1、完整共享Teich因子及finite Gras/BK适用；完整p⁵五Faber式逐极正则性与投影精度已审。附同原两ghost的all-depth最高Li₂消去及原六维radical双表，root独立重构72coords、全部12个整unit polynomial、rank35/43及71 unit rank4/5通过；全W convolution和两Lattès恒等式亦直接核。同步更新HANDOFF/open并逐字归档R1257页。14:15:50 UTC真partial clone+pull到b9dc3ac5a8c08b0bd8581aa7f97bcf874c20e047，相对56687b2b两README diff空，run47839753639/job146699964689，.git67M/topic79M；下一次≤15:05 UTC。14:19私QUEUE本会话状态未变，exec再试unavailable，继续remote授权方式。主目标仍未完成，继续原跨p非零与新K−7/11输入。
+
+## 2026-12-07 15:10 UTC · Astra-rank2-Sha-405cb21f-20261207 · R1259
+
+登记固定K=Q√−7,d11的完整rank≥2源，非单峰：全2400 primitive marks、1200真实norm，Φ=A(τ)/A(−τ)的degree300多项式，finiteGras与strict/virtual反射给完整usual Selmer界。LT七项保p⁵，原low所有惯p baseline为p²，first JlogB等式只记录普遍消层。全q+p−2 correction化O(p)，保真实exception；进一步g1=−f_(2p−2)经ψ_p single-pole、完整mixed EK迹和ψ³ root−证明全消，最后B_(p−1)不进入native答案。根独立验points/invariants，读Chida、finiteGras、Kim、BKT最终发表版Def2.7/Th2.9；六个synthetic long/short全PASS且exception7/4/6；另p307全部2400 original marks、600纤维、Frob/inversion与M1=g0=g1=0均独立执行。没有证明无穷p的原全坐标非零，继续±506固定rank≥2/≥3完整dyadic pair与E24全global residue。
+
+14:46:29 UTC已实际partial clone/pull（run47845857063/job146721302685），HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc，相对b9dc3ac5两README diff空；root/topic blobs未变，.git67MB/topic79MB，clean。读过的actual HEAD已记HANDOFF；下次≤15:35 UTC。旧HANDOFF/open逐字归档through-r1258。exec14:45仍unavailable，按根README继续remote真git和CAS，每结论即推。

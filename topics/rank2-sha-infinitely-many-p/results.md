@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1259（固定−7/11二次CM原单位、完整p⁵门和全high O(p)）**：[全文](results/R1259-a-fixed-rank-two-quadratic-cm-unit-and-its-complete-local-gate.md)。两点2下降rank≥2；真f=44δ全部2400 marks/1200 norm、Φ=A(τ)/A(−τ)固定degree300；finiteGras/strictSel反射给s≤min(vpy,1+vpβ)，七项local坐标保全。所有大惯p baseline Σα0、f_low∈p²；完整high保exception降O(p)。native g1=−f_(2p−2)由固定L(barψ³,2)的负root全消，去最后dividedHasse；根读BKT最终2.7/2.9并独立复算p307全部2400原marks。完整第三/四/五位无穷非零仍开。
+
 - **R1258（已证明）**：[同一Q有理E24单位、全部惯素的完整双轴及耦合第五位](results/R1258-one-rational-e24-distribution-and-all-inert-coupled-digits.md)。原两72角色精确下降到rank2三同源E−648的同一U∈Q(E)，真norm[p]、norm2/δ与有限指数432均付；所有大惯p同共享Teich单位接R1252的s≤min(vpy,vpβ+1)。完整五个严格Faber函数保x,y modp⁵及坏必要x,y∈p⁴/coupling∈p⁵，逐极整性、constant和除π精度已核。U又是W=y²/x³的全原divisor卷积，两Lattès及五个全乘积恒等式精确。双horizontal最高Li₂全阶消，留下完整A_p/W_p纠正。两谱全部72个固定元素的6×12精确表根独立重构通过，12个relative norm为ordinary units且71矩rank5；多嵌入不增加原有理同余。仍须证明原完整门在无穷不同p成功。
 
 - **R1257（已证明）**：[固定E24的一个原tame权及四条完整部分Fourier比较](results/R1257-one-native-e24-weight-and-four-complete-partial-fourier-comparisons.md)。真导子72全部2592标记化成同36项BA源，p≡−1 mod72原J_p自动p²、非p³给整个Sha[p∞]=0；高列由原signed/Cartier全消。6Y=−A的同c逐格固定于2/3/6部分Fourier，给四条保全部H/V修正的真Lagrange公式及两个全代数差。两谱分别有dyadic norm3、ternary norm−8，完整log与平方保留；S16/p、S23/p在71为29/22，不能当同值。root重跑原71^74低双算/高vp72得第三位29+58ω，以及108个Z[ζ36]相位，全通过。原J的无穷p非零仍未证。

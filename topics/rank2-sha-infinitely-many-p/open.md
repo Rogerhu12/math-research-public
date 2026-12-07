@@ -2,7 +2,19 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 固定秩≥2曲线或固定有限族，证明无穷不同p的整个通常Sha主部有限。
 
-[截至R1257的完整open](notes/2026-12-07-open-through-r1257.md)逐字保留所有旧公式、研究笔记及其归档链。本页只更新当前可用结论；下述任一真正跨p门成功即可完成，不能以一个给定p的无穷辅助素数代替。
+[截至R1258的完整open](notes/2026-12-07-open-through-r1258.md)逐字保留所有旧公式、研究笔记及其归档链。本页只更新当前可用结论；下述任一真正跨p门成功即可完成，不能以一个给定p的无穷辅助素数代替。
+
+## 新固定二次CM主门（R1259）
+
+固定K=Q√−7及E:y²=x³−35·121x−98·1331，二点2下降证明rank≥2。全f=44√−7的2400原marks，1200真norm，g5完整(25+ω5)因子及finiteGras/strictSel反射已付。Φ(Q)为globalunit，同样s≤min(vpy,1+vpβ)。未证主命题：任意有限素集外有惯p，失败x,y∈p⁴或x−(1+p)y∈p⁵；成功给rank2、整个Sha[p∞]=0。
+
+Φ=A(τ)/A(−τ)，τ=2y/(X²−13552)，A∈K[t]固定degree300，J=A'/A+A'(-t)/A(-t)，P=1+231t²+13552t⁴，h=P^-1/2，I=∫h，B=I/t。完整f_j=[t^j]JB^-j−1；原Néron/LT七项两坐标已付，不能去掉B。算术baseline逐所有大惯p给Σα=0及f_(p−1)∈p²，故第一层JlogB与固定Σσαlogσα/p等式仅是普遍消层。
+
+完整high f_(q+p−2)已化O(p)：H=P^((p−1)/2)，𝓗=H_(p−1)，T=Σ_(i≠p−1)H_i t^(i+1)/(i+1)，g=Σ_(β=±α)mβ β^pT(β^-1)/(1−β^pt)。
+f_high=[t^p]{−(h/B)g+(tJ/∂a𝓗)∂a logB} modp。
+唯一b_(q−1)删除用真f_low∈p²；exception以quartic reciprocal/[p](t)得−1/∂a𝓗。g1=−f_(2p−2)，native值全惯p为0：single-pole Sx^p+y^p−d_pS将全迹送Σχ(xa+y)，BKT两槽zw系数给L(barψ³,2)，其root−中心零。故最后B_(p−1)乘子也真消，整个high在Fp完成。根全部proof及两脚本重跑；真实p307全2400marks/600纤维/M1=g0=g1=0。
+
+真正剩余是全low log²与完整high及更高coupling的无穷非零，不能以O(p)长度或额外中心消失宣称完成。global继续偶d/−d同导子reciprocal包，现已找到d=±506的rank≥2/≥3固定pair，exact原source与各自parity阈待核。
 
 ## 最新主门与已付算术
 
@@ -42,68 +54,17 @@ modp²仅r1/2，全部A_p仍在。最高J_i在两列Frob后全阶消掉，故固
 **该正Q矩在E(1)，不是usual central表示**。完整analytic FE t↦ε/t^c将ιε送(ιc)^−1而不送ι。Kings k0的reg注入仍需H²有限；其determinant式不能反向宣称有限。
 [完整原circulant](notes/2026-12-07-the-native-torsion-circulant-its-uniform-nullity-and-the-central-weights.md)modp nullity有固定上界。一个额外zero可迫m|(−p)^(d/2)−1，但usual坏⇒该额外zero尚未证；全群迹本身不能给随m增长的缺秩。若走Bachmann放大，需要真实截断子矩阵及原全读数的比较。
 
-最近实际partial pull14:15:50 UTC，HEADb9dc3ac5a8c08b0bd8581aa7f97bcf874c20e047，两README diff空。下次≤15:05 UTC；全部同步依据HANDOFF最新记录。
+最近实际partial pull14:46:29 UTC，HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc，两README diff空。下次≤15:35 UTC；全部同步依据HANDOFF最新记录。
 
 ## 固定除法单位的仍存余项（R1240–42）
 
 全部原相对Ξ母、六个真实权、L/SL/S²L的Taylor和Serre归一在[前版完整open](notes/2026-12-07-open-through-r1257.md)逐字保留。R1241已付W−2x^pF=uτ(E_x)/(6C)+R0+uR1及固定Γ=Σeaσx·logσξ的一位比较；R1242四固定logs在真关系之后独立、原交空间为0。R1239能给这些固定log同时统一有限深度，但完整Q/R0/R1并未消除；一位比较不能自动提升到这个深度。相对r(t)不得先冻结，Ξ(O)的裸sum恒零。后续完整双ghost/原finite unit坐标以本页R1258为准，未关闭原余项的跨p问题。
 
-## 最新单系数门（R1231）与完整三项公式
+## 已有固定37与相对变形门（R1231–39）
 
-[R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md)已完整证明固定 E37 和 E37³ 两条 rank≥2 曲线的两原惰性方向及有限函数方程。在共同 E0、原导子 f=2√−3·37 的严格 LT 坐标，q=p²、h_l=[Y^{l(q−1)}]G_j(P(Y)) mod p，充分大好惰性 p 满足
-$$
-h_1=h_2=h_{p+1}=0,\qquad h_3=h_{2p+1}.
-$$
-若整个通常 Sha[p∞] 无限，则 h₃=h_(p+2)=0。因此任一原 h₃ 或 h_(p+2) 非零均充分。**当前充分命题：对每个有限素数集 S，存在 p∉S 与 j∈{1,3} 使上述一个原系数非零。** 固定有限族即可抽出一条曲线有无穷成功素数。圆分 plus、反圆分 Rubin、同导子 j=5 rank-zero Λ 单位、原有限正规基与混合 FE 都已给完整证明，不再列为待接算术箭头。
+[截至R1258完整open](notes/2026-12-07-open-through-r1258.md)逐字保留本节全部公式、原参考和未闭门。R1231原h3/h_(p+2)、R1232完整三临界值、R1233固定二挠window、R1234真tame trace/ST二阶矩、R1235全族两算子、R1236固定向量扩张、R1237四导数kernel、R1238全mixed/Witt两位均已付比较，各完整原读数的跨p非零仍开。不得把一个临界值、最高极、非零p-curvature或裸对数首位替代全读数。
 
-[全 Hasse/Faber 核](notes/2026-12-07-hasse-derivatives-and-a-fixed-inert-faber-summand.md)的单 h₃ Cartier 根只有3p+2及3p+1极阶。[R1232 完整低次数 Kronecker 公式](results/R1232-three-complete-low-index-terms-for-the-native-inert-coefficient.md)给
-$$
-h_3^{1/p}/C_p^2
-=\overline{2[z^{3p-1}]E_3-2b_p[z^{2p-1}]E_2+b_p^2[z^{p-1}]E_1},
-$$
-其中 E_k=Σ_Te_TF_(−T,k)、e_T=−w_j(b)^−1、b_p=[z^p]ζ，v_p(b_p)=−1。根已核完整 Fay、原 Cartier 与唯一 p 项规范。**仅整个组合可取模**，三个经典值均属原 ψ_j 的同一 p 变临界族，非秩零参考；单项非零或固定 CM 完整分点迹只是原值的标量变换，均不付横向非零。下一步保持截断 log 与全 Witt 补偿，或另换原输入。
-
-[R1233](results/R1233-one-rational-two-torsion-window-for-the-native-inert-coefficient.md)另给完整三个二扭平移后的一个固定有理窗口：h₃,₁^(1/p)=(3/(2u₀²))[Y^(2p²+p−3)]G₅(D₀+P(Y))，D₀=(-1,0)。同窗前两指定系数零；三个经典值是同一全纯Hecke族的非零Euler积，但必须保LT对数给出的p⁻¹/p⁻²修正后再约化。当前首p层真实完整代数迹虽可证明非零，usual失败只迫它有正p阶，仍需新的整除控制。[固定纯CM及有界极比较判据](notes/2026-12-07-nonvanishing-from-one-low-weight-complete-frobenius-trace.md)明确什么样的全值Frobenius比较能付无穷量词；原graph reader并不消灭所有exact cochains，固定canonical对数子空间的完整比较尚缺。
-
-
-### 完整mixed方向、同mark比较与统一有限深度（R1237–R1239）
-
-[R1237](results/R1237-four-derivatives-determine-the-complete-marked-value.md)已付固定扩张总极3p+O(1)内kerD^k(k≤4)的完整原读数零，以及真实ι与-Lellι=ιD。**[R1238](results/R1238-the-complete-mixed-inert-readout-and-two-digit-faber-reciprocity.md)**给第二原方向：
-\[
-h_{p+2}^{1/p}/C=
-\overline{-f_{2,t}+bf_{1,t-p}-a((2p-1)f_{2,2p-1}-b(p-1)f_{1,p-1})},
-\quad t=q+2p-2,\ a=-1/[p(1-p^{q-1})].
-\]
-两位Faber互反已补齐Z至q+2p−6与所有整除；不能再把该高阶primitive当未知、也不能删最后LT修正。真J=A+CuF_(q+2p−1)满足D̂²J=F_(q+p+1)，**Σe_TJ=−h_(p+2)^(1/p)**。
-
-[真实同mark二次下降](notes/2026-12-07-the-two-actual-wild-readouts-in-the-same-conjugate-marked-space.md)在p≡−1 mod222保原权，W−2x^pF+J/(3C²)的F_q图消最高两极，但仍有2/15与1/(21C)的真下一项，L²/L⁴均非零。不可从最高两极抵消宣称Lamé齐次槽Z被两门消掉。固定Z已[化作全Coleman双对数和](notes/2026-12-07-the-surviving-linear-lame-term-as-one-fixed-elliptic-dilogarithm-sum.md)的精确赋值2门，仍未给Z→Sha或无穷首位非零。
-
-**[R1239](results/R1239-bounded-depth-of-fixed-algebraic-logarithms-on-prescribed-primes.md)**新付真正跨p工具：有限固定非扭代数数的全部嵌入，可在任意正密度Cheb类中同时保留统一log深度<S，例外上密度任意小。全数域Frobenius双半区、同一非零minor的同步整除/高度已证明。其S固定而不随p增长。R1228原odd项m log(ω²γ/barγ)直接适用，m非unit仅迹1零密度；现在若对**完整even量**E_p付同一S精度，便能推出无穷原J≠0。尚未证明E_p∈p^S，也未消去它。
-
-[base2非Wieferich加强](notes/2026-12-07-nonwieferich-primes-outside-a-thin-chebotarev-set.md)由新Bachmann原矩阵得排除δ<1/27 Cheb集后的正下密度；五独立CM域/固定rank≥2 twists能覆盖规定类型，但尚无原Sha读数比较。固定首位或固定log分别非零，均不能代整个原weighted值。
-
-### 固定族与同一固定向量扩张（R1235–R1236）
-
-[R1235](results/R1235-two-integral-invariant-operators-on-one-fixed-deformation.md)把完整三项合成全部尖点整的 M_p=(F₃−2AF₂+A²F₁)/p²，并在固定 E_t:y²=x³+tx+1 及所有原T(t)上证明
-$
-h_{3,j}^{1/p}/C_p^2=
-\overline{\frac{72p^2}{(3p-1)!}[t^2](L_H^2D^{p-3}g_t)(O)} .
-$
-H=[X^(p−1)](X³+tX+1)^((p−1)/2)、L_H=(D^p−HD)/p、g_t为全部原e_T平移zeta和。Hasse提升变动由原h₁,h₂零关系消除，算子保真整性。充分问题仍是**同一真实二次系数**在无穷p非零；任意固定来源加p次算子不足，G_m上的同型操作可读固定Fermat商。
-
-[R1236](results/R1236-the-relative-primitive-and-the-complete-fixed-vector-extension-source.md)进一步付相对 R=D^(p−2)x、dR=(Hx−K)η、R(T(t))=a_T(t)^p−Ha_T(t)。真Serre流使全二次变形归还到固定 E₀#：
-$
-h_{3,j}^{1/p}/C_p^2=
-\overline{\frac{6p^2}{(3p-1)!}\sum_T e_T
-(\widehat L_0^2D^{p-4}(y+xu)^2)(T,a_T)},\qquad
-\widehat L_0=(D^p-6h_p\partial_u)/p ,
-$
-其中 Dx=2y,Dy=3x²,Du=−x，h_p=((p−1)/2)!/(((p−2)/3)!((p−5)/6)!)，整数分母写法见正式全文。两次vertical修正与整除均保留。固定v=y+xu满足 D²v=6xv，其平方满足固定rank3微分方程。原加权投影却严格杀掉普通p-curvature最高项；要证明的是上述完整两次整除的全值。
-
-此路线后续研究在[固定族研究稿](notes/2026-12-07-a-divided-eisenstein-form-and-two-invariant-operators-on-one-fixed-deformation.md)：真实两原函数 F=D^(p−4)v²=Ru²/6+Υu/3+Ψ，DΥ=Rx、DΨ=x(Υ/3+K/6)，Υ常数由原D^(p−2)v−uR定，不能任意去掉；全L̂²和移动marks必须一起。global继续固定有限秩connection的完整比较；仅中心kerD³空间或非零p-curvature不够。
-
-[R1234](results/R1234-the-nonzero-first-tame-division-trace-and-the-actual-logarithmic-second-moment.md)已经正式付首tame层Z_p的特征零非零及真正ST单位log²二阶矩；其无穷p的单位性仍开。正p阶没有由复非零排掉。
-
+R1239已证任意正密度Cheb类中固定代数log全部嵌入统一有限深度S；S不是2/3/4，原余项尚未消到S。R1240–42保全Q/R0/R1。Bachmann加强已付删δ<1/27 Cheb集的base2非Wieferich，五CM域固定族覆盖可用，但没有原Sha⇒q2比较，不要重复覆盖。
 
 ## 原惰性四系数（R1229）及 Heegner 标量（R1230）
 
