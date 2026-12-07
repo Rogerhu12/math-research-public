@@ -1,0 +1,37 @@
+{
+  "model": "variable-mean polar disk in its native frame",
+  "C": ".2",
+  "d": ".17",
+  "c0": "2",
+  "end_P": "2.05",
+  "phase_interval": [
+    "0",
+    "pi/4"
+  ],
+  "normal_radius": ".375",
+  "donor_outward": "-(Ts cross E); stored normal is Ts cross E",
+  "receiver": {
+    "center": [
+      "0",
+      "1.8",
+      "-.2"
+    ],
+    "radius": ".12",
+    "outward": [
+      0,
+      0,
+      1
+    ]
+  },
+  "action": "c+Rz(-tau)(F(s,u+tau)-c)",
+  "common_metric": "ds^2+P(s)^2 du^2 on donor; Euclidean disk on the fixed lower cap",
+  "sources": [
+    "95e0a3a4d6c30925e552f3e1bbb10af343ab7b64",
+    "da80aa07204958530a7c72b8d9de9c6c2acbb5b4",
+    "d5e55982a5e43a9d0db9dca034738f5a3855d265",
+    "493588b0c411f5e316af6885251e2ecfec2442ae",
+    "778c00487719cf6f8fdcccfc8d7680909c53ea7b",
+    "321fe4b16272132bffee6df8476eb92eac6ae09d"
+  ],
+  "endpoints": "Only a positive-exit donor and the receiver are developed. The closing annulus has not been constructed."
+}
