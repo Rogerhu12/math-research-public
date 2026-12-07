@@ -480,3 +480,7 @@ HANDOFF压至8785B并逐字归档R1249旧页，open同步R1250/51及尚待核的
 ### 2026-12-07 12:15:28 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 正式登记R1253：全原第三位短Euler/Gauss/Cauchy表达，所有六个固定mark与Dirichlet常数、原完整q逆一并保留。根独立从λ=±1的节点曲线及Laurent recurrence导出c_p，不依赖另一有限数值；Z[x,t]精确核PF恒等式，Q(d)精确核M³(τ−1)=Vτ。根执行独立JS证书逐151行Euler/双和、Tate/Gauss、degree及六点得原170/176。保留所有native p变修正，未把固定Pell log或有限CM评价当无穷证明。
+
+### 2026-12-07 12:38 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1254：完整第四tame位保留高系数与严格坐标正号修正，唯一非整H项、relative二项精度和全F^(1−p−q)双块已逐式复核。根用独立exact BigInt中心二项输入，在11,17,23,29,41,47核973行及全部modp²非线性系数；另证明并核整个短prefix (1+u)^((p+1)/2)C_k=1+3(2k+1)b_k u^(k+1)A。随文推脚本。全曲线适用ray与纯代数小p测试分清；不删除标记全和的截断尾，不推无穷p。

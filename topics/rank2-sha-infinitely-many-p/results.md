@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1254（已证明）**：[原tame第四位及完整双二项块](results/R1254-the-full-fourth-tame-digit-and-its-two-short-binomial-blocks.md)。p≡5 mod222 上 usual坏迫 g⁻_(p−1)−p²g⁻_(q+p−2)≡0 modp⁴；严格坐标删唯一非整系数后保正号 pK_k(logH)，全模p²双块与非线性指数式均证明。另有整个短prefix的固定A值恒等式；根独立六惰素973行和全截断检查通过。原完整余项与无穷p非消失仍未付。
+
 - **R1253（2026-12-07）**：[第三位的完整短Euler–Gauss–Cauchy源](results/R1253-the-complete-short-euler-gauss-cauchy-source-for-the-native-third-digits.md)。原X1由明确L(1−p,χ−3)常数及≤(p−2)/3真q行精确恢复，或≤(2p−1)/3正行保任意p^h两原投影；固定六点核保全部A_i^p、Gauss period与q逆。真实Euler因素按inert odd support分类、无逆推捷径。根独立nodal常数/PF/V恒等式及227³全短窗复核，跨p非消失未证。
 
 - **R1252（2026-12-07）**：[真双tame坐标对普通Selmer维数的精确上界](results/R1252-an-exact-selmer-bound-from-the-native-tame-coordinates.md)。s≤min(v_p y,v_p((x−(1+p)y)/p²)+1)，全s无需截断近似；LT分点唯一break1实名有限Kummer高AH线，finite Gras/反射/DMM/strict Sel给完整全局箭头。两rank2坏进一步迫x,y∈p⁴、耦合p⁵；j5原x,y单位不靠Hilbert矩阵。真第四位须保高项，跨p成功仍开。
