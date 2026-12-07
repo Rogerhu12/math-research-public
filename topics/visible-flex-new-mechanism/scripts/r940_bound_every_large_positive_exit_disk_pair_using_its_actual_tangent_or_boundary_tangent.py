@@ -154,7 +154,7 @@ def cannot(a,b,tag):
     return 0
 
 @njit
-def query(a,src,err,trees,ids,tag,nrad):
+def query(a,src,tar,err,trees,ids,tag,nrad):
     counts=np.zeros(6,np.int64);bad=np.zeros((48,2),np.int64);nbad=0
     for i in range(257*nrad):
         stack=np.empty(96,np.int64);stack[0]=0;sp=1
@@ -167,7 +167,11 @@ def query(a,src,err,trees,ids,tag,nrad):
             if node[6]!=0:
                 stack[sp]=node[7];stack[sp+1]=node[8];sp+=2;continue
             for m in range(node[7],node[8]):
-                j=ids[m];c=cannot(a[i],a[j],tag);counts[c]+=1
+                j=ids[m]
+                if d2(src[i]-tar[j])>(rr+err[j])**2:
+                    counts[5]+=1
+                    continue
+                c=cannot(a[i],a[j],tag);counts[c]+=1
                 if c==0:
                     if nbad<48:bad[nbad,0]=i;bad[nbad,1]=j
                     nbad+=1
@@ -186,7 +190,7 @@ def main(inp,out):
         x,n=a[:,:3],a[:,3:6]
         src=x+rounded_div(tag*R*n,S);tar=x-rounded_div(tag*R*n,S)
         err=a[:,12]+ceildiv(tag*R*a[:,13],S)+2
-        tr,idx=tree(tar,err);c,bad=query(a,src,err,tr,idx,tag,nrad)
+        tr,idx=tree(tar,err);c,bad=query(a,src,tar,err,tr,idx,tag,nrad)
         out[str(tag)]={"counts":c.tolist(),"open_examples":[[a[i,16:].tolist(),a[j,16:].tolist()] for i,j in bad]}
         print("DIRECTED_CONTACT_TEST",tag,json.dumps(out[str(tag)])[:2400],flush=True)
     (p/"first-contact-proof-or-open-cells.json").write_text(json.dumps(out,indent=2)+"\n")
