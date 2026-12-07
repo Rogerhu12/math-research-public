@@ -79,6 +79,40 @@ def main():
         if t=="3-5":
             new=np.load(next(Path("newloads").rglob("updated-complete-rim-pair-ledger.npz")))
             keep&=new["certified_continuum_margin"][ii//8,jj//8]<0
+        # The complete-surface injectivity estimate acts on the hard geodesic as well.
+        # Reprice it at the actual tiny child cells, where the two endpoint arcs are shorter.
+        from flint import ctx
+        ctx.prec=128
+        hardq=arb(43)/40;P=hardq*(1+hardq**2);loss=2*P*arb.pi()/nang
+        def high(x):
+            v=math.ceil(float(x.upper()))+1
+            if not x<=v:raise ArithmeticError("invalid upward lattice price")
+            return v
+        def low(x):return -high(-x)
+        U=np.empty(nang,np.int64);mon=np.zeros(nang,bool);T=arb(3)/5 if t=="3-5" else arb(31)/50
+        inj=low(arb(4299)/10000*arb.pi()*ss)
+        for dtheta in range(nang):
+            delta=2*arb.pi()*min(dtheta,nang-dtheta)/nang
+            # Three polygonal hard paths. Each inscribed segment has a closed exact
+            # conformal length and any rounded interior vertex is strictly inside p<=q.
+            ax=hardq*(delta/2).cos();by=hardq*(delta/2).sin()
+            usual=2*by*(1+(3*ax**2+by**2)/3)
+            candidates=[usual]
+            for bend in [arb(1)/6,arb(1)/3,arb(1)/2]:
+                vs=[(ax,by)]
+                for kk in [3,2,1,0,-1,-2,-3]:
+                    z=arb(kk)/4;v=(ax*(1-bend*by**2*(1-z*z)),by*z)
+                    vs.append(v)
+                vs.append((ax,-by));L=arb(0)
+                for (a,b),(c,dv) in zip(vs,vs[1:]):
+                    L+=((a-c)**2+(b-dv)**2).sqrt()*(1+(a*a+b*b+a*c+b*dv+c*c+dv*dv)/3)
+                candidates.append(L)
+            U[dtheta]=min(high((v+loss)*ss) for v in candidates)
+            ph=2*arb.pi()*(2*dtheta%nang)/nang;error=4*arb.pi()/nang
+            mon[dtheta]=(ph-error>=arb.pi() and ph+error+2*T<=2*arb.pi())
+        uc=U[(jj-ii)%nang];future=pp["upper_center_chord"]+high(loss*ss)
+        old_count=int(keep.sum());keep&=(uc>=inj)&(uc+future>=2*inj)&(~mon[(ii+jj+1)%nang])
+        print("FINE_PHYSICAL_HARD_GEODESIC_AND_MONOTONE_PHASE",t,old_count-int(keep.sum()),flush=True)
         IArr.append(ii[keep]);JArr.append(jj[keep]);req.append(target[keep]);prev.append(lower[keep])
     # Interpolate rim potentials, allowing for the full spatial endpoint error.
     rim=[];weight=[];E=[]
