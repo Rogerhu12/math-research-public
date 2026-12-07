@@ -1,0 +1,60 @@
+name: Evolve the complete bounded Darboux frame and the actual closed high-port surface
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/evolve-the-high-port-darboux-frame-and-its-complete-physical-two-jets.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 95
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_graphical_single_high_port_spindle_and_its_real_time_two_jets_over_the_stationary_oval.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evolve_the_complete_single_port_darboux_frame_with_bounded_bending_and_test_the_actual_closed_cartesian_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_high_single_port_with_free_static_cartesian_modes_the_true_angle_mean_metric_and_complete_shape_rows.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the full original physical and angular metric modules
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p staged result
+          gh api repos/${{ github.repository }}/actions/artifacts/16060360911/zip > unit.zip
+          cp topics/visible-flex-new-mechanism/scripts/r940_solve_the_high_single_port_with_free_static_cartesian_modes_the_true_angle_mean_metric_and_complete_shape_rows.py staged/parent.py
+          test "$(git hash-object staged/parent.py)" = "ed623122e11894a1547a566103f274efe813703e"
+          gh api repos/${{ github.repository }}/git/blobs/35bdf9c7828fa19cd4d90fcf167ff298e7a067cb --jq .content | base64 --decode > staged/metric_jacobian.py
+          test "$(git hash-object staged/metric_jacobian.py)" = "35bdf9c7828fa19cd4d90fcf167ff298e7a067cb"
+          gh api repos/${{ github.repository }}/git/blobs/a2c0d4a905e216f858ed8692c83b685561c6f075 --jq .content | base64 --decode > staged/geometry_jacobian.py
+          test "$(git hash-object staged/geometry_jacobian.py)" = "a2c0d4a905e216f858ed8692c83b685561c6f075"
+          gh api repos/${{ github.repository }}/git/blobs/170fda5df629a7e9116bd3c436cc5a06f7d480a1 --jq .content | base64 --decode > staged/physical.py
+          test "$(git hash-object staged/physical.py)" = "170fda5df629a7e9116bd3c436cc5a06f7d480a1"
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_graphical_single_high_port_spindle_and_its_real_time_two_jets_over_the_stationary_oval.py staged/seed.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_evolve_the_complete_single_port_darboux_frame_with_bounded_bending_and_test_the_actual_closed_cartesian_shoulder.py staged/study.py
+          test "$(git hash-object staged/seed.py)" = "6f8edcdeb40b2eb5a1a80fc977b509c870080183"
+          test "$(git hash-object staged/study.py)" = "5b9bee4a4bea523ad5e2377b779ef27b1d78829b"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve the complete angle-dependent integrated Darboux frame with physical shape constraints
+        run: python staged/study.py result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: full-surface-spatial-darboux-control-with-bounded-raw-bending-and-complete-port-closure
+          path: result/
+          retention-days: 14
+          if-no-files-found: warn
