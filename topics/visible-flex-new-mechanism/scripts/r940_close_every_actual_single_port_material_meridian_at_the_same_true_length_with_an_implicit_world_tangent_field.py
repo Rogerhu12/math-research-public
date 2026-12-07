@@ -191,6 +191,7 @@ def main(out):
             c[0]=np.clip(c[0],8.22,9.6)
             records.append(trial(c))
     best=sorted(records,key=lambda r:r['score'])[:3]
+    (out/"all-shooting-parameters-and-first-measures.json").write_text(json.dumps(records)+"\n")
     detailed=[]
     from geometry_jacobian import CompleteGeometryResidual
     for i,rec in enumerate(best):
@@ -201,7 +202,9 @@ def main(out):
         phases=[0.,.57,1.44,2.39,seed.end]
         hard=[parent.hard_sites(52,10,t) for t in phases]
         takes=np.unique(np.r_[np.arange(0,len(s2),2),len(s2)-1])
-        WS=W2[takes]; ss=np.broadcast_to(s2[takes,None],WS.shape[:2])
+        WS=W2[takes]
+        guide=A+(B-A)*s2[takes,None]/c[0]
+        ss=np.broadcast_to(guide,WS.shape[:2])
         geom=[]
         for j,(hx,hn) in enumerate(hard):
             model=CompleteGeometryResidual(WS,ss,hx,hn,radius=1.,diameter_limit=10. if j==0 else None,
