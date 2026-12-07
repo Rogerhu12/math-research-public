@@ -1,0 +1,8 @@
+{
+  "source_commit": "0692377852015237e4ece8736d33238e8c3d4679",
+  "retained_current_manifest": "results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199990257,
+  "registry_sha256": "25942433102f048a21943ef01bac3539ae39dc6d49aac5af8061ae17ef20ea01"
+}
