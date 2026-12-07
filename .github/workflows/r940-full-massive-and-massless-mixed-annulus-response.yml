@@ -1,0 +1,45 @@
+name: Full harmonic and positive-mass response on the complete annulus
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-fixed-mixed-sphere-full-annulus-harmonic-and-positive-mass-responses.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ['baseline','0.5','1']
+    steps:
+      - name: Restore the fixed scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/93a7fc1aa05c4f58f30d01d183ab6d07aadba32c --jq .content | base64 -d > base.py
+          test "$(git hash-object base.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
+          gh api repos/${{ github.repository }}/git/blobs/a320e2d44df55c3c7214a4112ea25b7fc6c8cda8 --jq .content | base64 -d > original_dn.py
+          test "$(git hash-object original_dn.py)" = a320e2d44df55c3c7214a4112ea25b7fc6c8cda8
+          gh api repos/${{ github.repository }}/git/blobs/2d03b309f2426a94e986c8dacf4fd1e823c2d3ab --jq .content | base64 -d > whole.py
+          test "$(git hash-object whole.py)" = "2d03b309f2426a94e986c8dacf4fd1e823c2d3ab"
+      - name: Retrieve the three existing whole physical spheres
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47868489816
+          artifact-ids: 16081112306,16082411604,16081517365
+          path: input
+      - name: Install numerical dependencies
+        run: python -m pip install numpy scipy python-flint
+      - name: Compute the complete signed core and outward surface
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python whole.py '${{ matrix.mode }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-mixed-sphere-annulus-response-${{ matrix.mode }}
+          path: response/
