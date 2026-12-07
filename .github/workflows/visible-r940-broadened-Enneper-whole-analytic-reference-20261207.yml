@@ -279,12 +279,19 @@ jobs:
       - name: Install the pinned numerical and interval runtimes
         run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_develop_the_complete_nonconstant_strong_racetrack_beyond_its_weak_circular_characteristics_and_into_a_flat_cone.py)" = '983ab365e0bb14718c32f00c9b644b2ec03af0db'
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py)" = 'e26eed9360550d758da2c7b8e8624742df7c62a9'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_develop_the_complete_nonconstant_strong_racetrack_beyond_its_weak_circular_characteristics_and_into_a_flat_cone.py)" = '726cd4a6502065aab3a46221aaa5a892872fdfef'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py)" = '06513a039116f13dcff0027d2ffaf6d962056120'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_bound_every_normal_offset_of_the_new_complete_carrier_after_removing_the_constant_strong_arc.py)" = '2d5aff89ad9be361c2da7318797977e8ccf9fee2'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py)" = '4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py)" = '1bc2c35c623f278fd1055934b14702d8051dc199'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_the_continuous_focal_margin_of_the_full_nonconvex_parallel_racetrack_cap_with_every_intermediate_support_direction.py)" = '002d9b0cbeb54a35c516d34075cd391d02f1bcaf'
+      - name: Recover the already computed spherical densities, pole caps and 256 true angular curvature derivatives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16065672371/zip > previous.zip
+          echo '0a30e908fb4b2e92d8cd79a148ddaf270d85b7b4df13c8f5688234ab8569edf7  previous.zip' | sha256sum -c -
+          unzip -q previous.zip -d previous
       - name: Recover the original complete nonconstant-arc sphere only if its original push never registered
         if: steps.original.outputs.count == '0'
         run: |
@@ -297,7 +304,7 @@ jobs:
       - name: Develop the new entire collar, positive caps, both regular-pole densities and first two hard angular derivatives
         if: always() && steps.original.outcome == 'success'
         run: |
-          python topics/visible-flex-new-mechanism/scripts/r940_develop_the_complete_nonconstant_strong_racetrack_beyond_its_weak_circular_characteristics_and_into_a_flat_cone.py topics/visible-flex-new-mechanism/computations/20261207-new-racetrack-negative-two-shoulder-characteristics-and-its-positive-flat-cone.json collars
+          python topics/visible-flex-new-mechanism/scripts/r940_develop_the_complete_nonconstant_strong_racetrack_beyond_its_weak_circular_characteristics_and_into_a_flat_cone.py topics/visible-flex-new-mechanism/computations/20261207-new-racetrack-negative-two-shoulder-characteristics-and-its-positive-flat-cone.json collars previous
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
