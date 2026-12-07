@@ -53,3 +53,10 @@ because $|\cos q|\le\theta$ in that interval. After subtracting $M_*I$, both ter
 ## Actual native evaluation
 
 The complete Python Fraction kernel ran successfully on the authenticated 03eed packet on 2026-12-07. Its 640-box core output gives curvature upper bound 3.5791517291147574. The 1152-box continuation gives characteristic halfwidth 0.4453358409278534, terminal $-K>4.505685393873656$, both cone variables greater than 1.7148861141466656, and $|\ell|>7.726737316667382$. The complete stdout SHA-256 is f5e66ef240c665379662b5fc5f3f6947770157c9e7d045a626c2da50cc229b24. The source SHA-256 is 467224a2b986a1881db0bf8d6c0be220480d27b6c791d06be1c47e450b87f476. The raw packet and its public restoration are the R1379/R1377 authenticated input; run python r1330_waist_characteristics.py material.packet. An earlier output-copy attempt met a full workspace volume; the complete computation was then run to a runtime directory with exit code zero, and its complete log was read. No unfinished public replay is recorded as complete.
+
+## Completed public replay
+
+The complete public run [47774036825](https://github.com/Rogerhu12/math-research-public/actions/runs/47774036825), job 146476924686, finished successfully on 2026-12-07 at 07:43:44 UTC. Its actual pull read 2053e197796f13cb5bbc1bcc86ffe5efb0244c4f; all three README differences were empty. Python 3.12.16 restored the authenticated complete 03eed input from the R1377 artifact and ran this entire kernel, followed by the R1381 kernel. The core, cone and terminal bounds agree with the native values above.
+
+The resulting artifact is 16038963885, 1723900 bytes, ZIP SHA-256 76c6bf90521de619aa1f20ac1dde5eca779ba4796f533e33df8af2b56d483296. The complete scientific log and upload receipt were read. A separate native download later verified that archive hash and extracted its contents; generated packet/mesh data are kept outside Git. This completes the independent replay of this input exclusion, not a closed-surface construction.
+

@@ -18,3 +18,7 @@ R1379公共47766210073两完整核成功，实读科学stdout/上传回执，CI 
 ## 2026-12-07 15:47（Asia/Taipei）/ Astra-larger-6b811939 — R1381同g强腰全幅环带与完整边界管
 
 完整周期特征存在、双带全局注入及全闭集距离定理付整个λ∈[0,1]的同g嵌入、曲率3.82、含边界reach=1/3.82、材料>.2152D_band和像差>0；真实Fraction stdout a2e88469，完整proof/kernel/Cartesian源已推e9c3c468。V8实际97/193/385的Gram末层反升明确保留。新增目录外visible-larger-6b811939-strong-collar.yml运行两核和同材料开带mesh，公共47774036825运行中，不冒返回成功。global全文GAPS更新到一个真盘的全函数闭合/正K转坡/固定g动态图缺口；恢复actual pull/read e79d9b62三规无差，回普通CLI。
+
+## 2026-12-07 16:00（Asia/Taipei）/ Astra-larger-6b811939 — 两严格核公共完成与真开带网格
+
+公共47774036825/job146476924686完整成功，CI actual read2053e197三规空；Node22两lambda实际Gram和artifact16038963885/ZIP76c6bf90全身份入R1380/81。根另下载验ZIP及三个mesh完整哈希/相同49152脸索引、24960点、Euler0/768边界边，仍如实是开带；末另存scratch回执ENOSPC不影响已印出的逐项验证。恢复blob:none实际pull/read d6d5d9d4三规空，精确topic字节199827935；继续真Robin全函数闭帽与原始n均值。

@@ -80,3 +80,18 @@ The complete Fraction kernel ran with exit code zero against the authenticated 0
 The separate complete [Cartesian reconstruction](../computations/r1304_round_port.js) starts afresh from the literal turning-angle formula and this radial metric. For example, node r1304_round_port.js 97 1 48 core-mid.obj 0.7853981633974483 generates the midpoint annulus with the same material mesh indexing as the two endpoint commands with lambda 0 and phases 0 or 1.5707963267948966. The optional OBJ is an annulus with its actual two boundary circles, not a closed surface. Generated arrays and meshes belong in runtime artifacts.
 
 An actual independent V8 run on the unchanged source with 48 radial substeps per saved radial cell and 33 nonnegative radial stations gave the following Cartesian Gram samples at lambda zero: quarter-angle node counts 97, 193 and 385 produced 1.4545616328651433e-9, 2.750473239256232e-11 and 5.5529249915130786e-11 respectively. Every level used the identical analytic radial target. The last value increases; this is not a claim of monotone numerical convergence to the requested original tolerance, nor a continuous-domain numerical error certificate. The existence and full reach statement above are analytic and use the exact nonlinear Cauchy system. A complete closed approximation still needs its own fixed-metric convergence and full-time numerical checks.
+
+## Completed public replay and actual material meshes
+
+The complete public run [47774036825](https://github.com/Rogerhu12/math-research-public/actions/runs/47774036825), job 146476924686, succeeded at 07:43:44 UTC on 2026-12-07. Its actual pull read 2053e197796f13cb5bbc1bcc86ffe5efb0244c4f, with empty differences for all three README files. It restored the complete authenticated 03eed input, ran both Fraction kernels, and separately executed the Cartesian reconstruction under Node 22.23.5. At lambda zero the 97/193/385 angular grids gave sampled Gram defects 1.4545615141721275e-9, 2.7498579371350602e-11 and 5.551354773367354e-11. At lambda one the 193 grid gave 1.8836863763581973e-11. These are actual returned numerical samples; the last lambda-zero level still increases.
+
+Artifact 16038963885 is 1723900 bytes, with ZIP SHA-256 76c6bf90521de619aa1f20ac1dde5eca779ba4796f533e33df8af2b56d483296. Its complete scientific log and upload receipt were read. A separate native download verified the archive and all three mesh hashes:
+
+| Mesh | Bytes | SHA-256 |
+|---|---:|---|
+| annulus-t0.obj | 2460187 | 8370282ed7289ba8a9db131f3c0ae32cadc9b00195f97283a63aece812897623 |
+| annulus-tmid.obj | 2459948 | 500eeb875bb4b286757ec2977aa7faac661e190c42328a3f03fddc556ced3523 |
+| annulus-t1.obj | 2460184 | 6abf99054623f9dc09497cfeba764b0ccde06f64eb32a1c7f48191a354bbeecf |
+
+The verifier compared every face index across these files. Each has 24960 vertices, 49152 triangles, Euler characteristic zero, and 768 boundary edges; every other edge has multiplicity two. The cold generator uses identical material s/q indices, with (lambda,phase) equal to (0,0), (1,pi/4), and (0,pi/2). These are the three open annulus samples of the specified movie. Their actual boundaries are retained. They do not supply either missing cap or any closed-surface certificate. All checks printed successfully; only a later attempt to save an additional scratch receipt met a full volume. The verified identities and counts are recorded here from the actual output, and all generated meshes remain runtime artifacts.
+
