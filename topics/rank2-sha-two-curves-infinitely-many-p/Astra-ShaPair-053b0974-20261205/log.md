@@ -797,3 +797,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 第七已native推39893e2e13383d33a759988754874736572780db，8文件immutable hash核；#85回执7495337345原文复取一致。
 第八双端全深原稿e642已root/global全文核：真R_m整格、原B与aug加法阶相等、同pair降阶全付；补明a≥1与非零元素/阶>1。不改R64既有有限性桥。
 20:37:15恢复后重做实际partial clone/pull至1900b70d8e098db26ddb7866e0ff9044327964ca，公根/题面未变；继续原aug非零。
+
+## 2026-12-07 20:43 UTC — Astra-ShaPair-053b0974-20261205
+第八已native推0a7df1f86febd2f322e47784c0de07546eef2e96，6文件immutable核；#85回执7495478217逐字复取一致。
+第九每mixed primitive阶原稿e36f566已root/global全文核，含不等局部阶的integral核、对偶、Fourier和Tam；仍只辅助完整primary。
+root重读R83/R89全文并归先跨pair Γ与split finite半长度，不重复登记；原非消失继续。
