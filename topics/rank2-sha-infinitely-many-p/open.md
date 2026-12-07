@@ -4,6 +4,8 @@
 
 [本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)逐字保留旧问题、原公式及全部归档链；本页压缩不撤销其中任何未解决分支。读数、局部实现和非零供体都须接到原算术充分条件，不能用新增等价读数代替横向非零。
 
+**原完整源继续简化至R1244。** 整族V严格为−d²Σe log y/4；74阶原点列E1/E2/E3为2〈1/x〉、2〈u/x〉、〈u²/x〉，原平方/一次门全LT修正未删。[finite-binomial整母](notes/2026-12-07-a-finite-binomial-square-and-dilogarithm-for-the-true-flex-source.md)付相对仿射trivialization及真mark的Ψ两L共轭，再显式算完D^(p−1)(u²/x)有限平方和二log；根7p全函数环独立证书已推，完整两L仍要施于全式。最新真实pull09:27:37 HEAD9b28e81fa8c413c5cfdca3541a3ce7a1462cde14，两README空diff，下次≤10:27 UTC。
+
 ## 最新：固定除法单位、四张量与完整相对原门（R1240–R1242）
 
 [R1241](results/R1241-fixed-division-slopes-in-the-complete-native-quadratic-coefficient.md)在原j1/j3标记上完整证明

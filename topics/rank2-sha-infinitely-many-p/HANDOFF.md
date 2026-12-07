@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中；主目标未完成。** 须固定秩至少二的 E/Q 或固定有限族，证明无穷不同 p 的整个通常 Sha[p∞] 有限。不得把原读数重写、条件命题或有限验证当完成。
 
-[截至R1239交接](notes/2026-12-07-handoff-through-r1239.md)保全部旧入口及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。最新正式结果R1242。先从本页接续，不重做已登记结论。
+[截至R1239交接](notes/2026-12-07-handoff-through-r1239.md)保全部旧入口及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。最新正式结果R1244。先从本页接续，不重做已登记结论。
 
 ## 原两惰性门与完整固定源
 
@@ -56,11 +56,21 @@ D^2\sum e_T\log Ξ_T=-d^2\sum e_Tx(Z+T).
 \]
 原W全值因此为−(6d²)^-1 S²L_H²D^(p−2)Σe logΞ于中心O的值；S/D/Lhat交换均靠R1236的scalar竖直消项。不是只在CM中心微分；分母不能冻结x。**裸Σe logξ=0**，所以不能把高正阶系数替为O值Γ。
 
-[literature完整两原门与R0/R1研究稿](notes/2026-12-07-the-two-native-tests-and-both-remaining-vertical-coefficients-from-one-division-family.md)，90f7e064，根待完整复核：L=d^-2Σe logΞ有E1=−DL,E2=−SL,DE3=−S²L/2；把R1232/38两门写为L,SL,S²L真Taylor，全部低位与除p保。三窗逆及ea^r、eσx a^r六固定权+二扭anchor分别追回scalar/linear余项。优先付其全精度约束，勿把“同一family”当非消失。
+[literature完整两原门与R0/R1研究稿](notes/2026-12-07-the-two-native-tests-and-both-remaining-vertical-coefficients-from-one-division-family.md)，90f7e064，根已全核，正式R1243：L=d^-2Σe logΞ有E1=−DL,E2=−SL,DE3=−S²L/2；把R1232/38两门写为L,SL,S²L真Taylor，全部低位与除p保。三窗逆及ea^r、eσx a^r六固定权+二扭anchor分别追回scalar/linear余项。优先付其全精度约束，勿把“同一family”当非消失。
 
 [固定Coleman全Ξ](notes/2026-12-07-the-complete-division-function-quotient-on-the-original-thirty-seven-marks.md)已根核：d^-2logΞ=H(δ(Z+T))−H(Z+T)−H(δZ)+H(Z)，H=Ecol11；ξ皆2-units，不能由它们精确产生非零代数倍log2。剩余原Σw x Ecol21值已降为74标两fixed logarithmic Coleman积分，有限几何逆矩阵消母J；仍是长度2积分，常数log2乘torsion elliptic log为0。
 
 audit继续同family真norm全p-shell与原全signed Taylor比较；无标签有限log组合的Galois角色不一定有实际Γ权。global继续跨p量词和新ray/Heegner入口；literature继续true heat/Hecke比较。新负面结论须限定证明范围。
+
+## 当前完整源的新简化
+
+[R1244](results/R1244-the-complete-native-relative-logarithm-is-a-single-log-y-source.md)在整族上严格给V=−d²Σe log y/4=−d²Σe log(x−r)/3；实际常数、两Serre与whole W=N_p(Σe logy)/(24p²)全付。[74标记全三函数](notes/2026-12-07-three-exact-kronecker-functions-on-the-original-order-seventy-four-marks.md)根已核：c_X=e_(X+R)，E1=2〈1/x〉、E2=2〈u/x〉、E3=〈u²/x〉，h3平方与mixed一次源保全部LT修正；真实Fermat2 carry在两指数不可见。
+
+[finite-binomial原母](notes/2026-12-07-a-finite-binomial-square-and-dilogarithm-for-the-true-flex-source.md)，ff06467f，根正核一般证明：N=(p−2)/3，P=4^-N T^-N(1−T)^(2N)，CT=K，I=Σa_nT^n/n，J=Σa_nT^n/n²（n≠0），
+D^(p−1)(u²/x)=−x^p(u/x^p+I/6)²−Kx^p(J−J(1))/18。
+真仿射modt³与Ψ付全部74标记运动及两L，不能仅用CM零阶。根09:46:03独立全环算p11/17/23/29/41/47/59全部通过；[脚本](scripts/check_native_flex_laurent_identities.js)推185423626658687aa5f1a56268df41db57164790。
+
+audit的新37商六点Laurent/六次场稿4662dfcf、global固定CM点split-log有限深度7fabdf4d均待根全核；不能把固定小数域、split点供体当原inert全门非零。lit继续原有限I/J的真实Frobenius/Witt比较。
 
 ## 其它真实入口保留
 
@@ -70,10 +80,10 @@ R1226各层Ln超越仍缺vpLn<2n，degree238反例禁止偷换；R1223梯度/R12
 
 ## 同步、队列与运行证据
 
-最近实际部分稀疏clone/pull：**2026-12-07 08:48:27 UTC**，[run47783761195](https://github.com/Rogerhu12/math-research-public/actions/runs/47783761195)/job146508776058，实际HEAD **82024a302509060ccca1d26c257c5074f65536c2**（request c87b77b6eb07113c7e6b888976d220b41913a835；pull快进保留他课题并发提交）。相对ce7268a03d7e6d4a2b37f15894b2daedcf3dfe95的两README diff为空；根blob b9484a599d60e395cafa7258690df32bca330fc2 / 题blob b886e004cde6a04de19351954aca986d939db3bb。.git66MB、题77MB、clean。**下次实际pull不晚于09:48 UTC**，reviewed_commit用上述实际HEAD。
+最近实际partial clone/pull：**2026-12-07 09:27:37 UTC**，[run47790133500](https://github.com/Rogerhu12/math-research-public/actions/runs/47790133500)/job146530036645，实际HEAD **9b28e81fa8c413c5cfdca3541a3ce7a1462cde14**（request88256969334a2caaf5e060caee8b82c1e2377d3b）。相对82024a302509060ccca1d26c257c5074f65536c2两README diff为空；根blob b9484a599d60e395cafa7258690df32bca330fc2 / 题blob b886e004cde6a04de19351954aca986d939db3bb。.git66MB、题78MB、clean。**下次实际pull≤10:27 UTC**，reviewed_commit用上述实际HEAD。
 
 私QUEUE09:08:12 UTC核仍本会话进行中，blob5c57919c53d2b3569e9f75af4e0e443bdc52446a；领取47d8ec01042fda384927f147e40dc948e2c63b32。本地exec同次再试仍unavailable；沿根README授权远端真实git与小文本CAS，lease冲突重取head/保并发，无force。用户PAT未存文件或传连接器。
 
 2663证书公开run47784849537/job146512398074于08:55:26成功；source SHA256 dd3474ee0d294570e7073a63a2916556cb94aaed314a4af99aa8c2f5c257f18e，stdout 55a35d36e491df0e9c8acfbc18ee6ae198888d4327ebb2945af10e14b5afad28。根09:06:57重跑BigInt全区间成功。
 
-R1240原52d0527afb45c5772be278a9dea5ed5658898a1e、相位示例修订3dce5b1dae908e8e44d9e5c2afc4c112b24782b9；R1241=655e5289fd1bd2f92008843550256f843e020b5e；R1242=bc4643b1e89b1bde0d4a1442bfc5ca1846cc2b9c。交接随工作更新，继续直到题README完成标准。
+R1240原52d0527afb45c5772be278a9dea5ed5658898a1e、相位示例修订3dce5b1dae908e8e44d9e5c2afc4c112b24782b9；R1241=655e5289fd1bd2f92008843550256f843e020b5e；R1242=bc4643b1e89b1bde0d4a1442bfc5ca1846cc2b9c；R1243=dacdcbf048f1853cf8e2d5b741658a08c1d84d4a；R1244=484e0c0a4ed3475f88727a9af7dcdb7b1c7aedcb。继续直到题README完成标准。
