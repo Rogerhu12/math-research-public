@@ -63,9 +63,13 @@
 - [原degree34固定代数源在完整九个有限prime角上的质量](notes/2026-12-07-the-fixed-algebraic-sources-in-the-degree-34-invariant-space-detected-on-prime-rays.md)。
 - [固定17窗口Teich提取与不得省略的完整[m]回归](notes/2026-12-07-finite-torsion-window-interpolation-and-the-full-degree-return.md)。
 
+- [惰性原plus二次项的四个native系数](notes/2026-12-07-four-native-coefficients-for-the-inert-plus-quadratic-term.md)：R1229的完整展开、固定未平滑源和单p独立算术证书。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1229（惰性原plus二次项的四系数判据，已证明）**：[完整证明](results/R1229-four-native-coefficients-for-the-inert-plus-quadratic-term.md)。固定未平滑原CM有理函数 $G_{\rm native}\in K(X)$、$q=p^2$，真LT系数 $g_i=\bar c_{(i+1)(q-1)}$ 满足 $[T^2]L_p^+$ 为单位 iff $g_{2p}+2g_{p+1}+g_2+2g_1\ne0$；同时 $g_0=g_p+g_1=0$。完整Gauss相位、野迹、不同理想和height-one根已付，原通常Sha主部随之为零。根独立通用p5/7/11及E39,p7的1152轨证书均通过；无穷p的四项非零仍未证。
 
 - **R1228（原源的无平移秩零卷积，已证明）**：[完整证明](results/R1228-the-original-source-as-two-unshifted-rank-zero-products.md)。实际 $H(2z)(H(\gamma z)-H(\bar\gamma z))=-336\delta S$，经原native普通变换给两项各自单unit掩码的完整卷积；固定广义Jacobian点 $T-O$ 的像满足 $R(T)=\omega^2\gamma/\bar\gamma$，其非零log恰是反演奇部。剩余反演偶差不可删除；无穷p上不抵消仍待证明。
 

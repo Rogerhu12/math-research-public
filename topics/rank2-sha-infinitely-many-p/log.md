@@ -308,3 +308,7 @@
 实际只读Actions run47744158238/job146382004848于03:42:02 UTC完成匿名blob:none稀疏clone、fetch旧读点、pull main，实际HEAD=b34b8bc23309cb9e17e9ab7d24eccba8047f9423。从5f0eab4ce2538c3a5b18cefccc704e263fab63bf的根/题README diff为空，根按实际HEAD复核blob仍b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb；已读提交号写HANDOFF。工作树干净、.git65MB、本题76MB。下次实际pull不晚于04:42 UTC。私QUEUE03:32:51 UTC复核原会话进行中；本地exec03:53重试仍unavailable，继续可用连接器、V8和已授权远端git。
 
 逐字归档R1227版HANDOFF，新的小于10KB页保原两通常Sha门及R1228。open/GAPS/results登记degree14真ordinary式、新rank(2,1,1,0)固定triple、原Heegner全局互反/cofinite jets/height谱和二阶水平mark，以及固定torsion提取不可省略完整同源迹的界限。已有原精确算术门不改；新几何或辅助primitive均不写成无穷p主群结论。R1228已单独推3c21ce80e69f752ccabf595b7db6827e803cc423；继续原非抵消与实际Bℓ素支撑。
+
+### 2026-12-07 04:54 UTC — R1229：原惰性signed二次首位的四项公式
+
+正式登记固定原CM有理函数的四LT系数判据。根逐式复核原Gauss sum、PR原plus插值、通常Selmer精确控制、野迹different=(p)、尾界、height-one小球收缩及两lower消元；又独立实际运行通用p=5,7,11证书和E39,p=7全部1152旧导子轨道，六项(0,0,5,0,3,5)、B7=2均一致。非零四项给原plus二次系数为单位，继而整个通常Sha[p∞]=0；未把零首位当全系数零，未把有限校准或高度经验式当无穷p结论。原p相关input已仅留严格LT坐标与四个下标，固定有理源保完整CM角色。
