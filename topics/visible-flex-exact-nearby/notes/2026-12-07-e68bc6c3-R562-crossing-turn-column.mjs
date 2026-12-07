@@ -32,12 +32,12 @@ export function crossingTurn(P,selected){
  const positive=I('0.000008'),ell=as(L),ga=sym(mul(positive,sq(ell))),gp=sym(mul(positive,ell)),gpp=sym(positive);
  const eg=[ep(ga[0])[0],ep(ga[1])[1]],invE2=div(one,sq(eg)),A0=sym(I('2.32')),A1=sym(I('.789')),A2=sym(I('3.132'));
  const Y0=sym(I('.00000000000285')),Y1=sym(I('.00000000002048')),Ya=sym(I('.000000000002437')),Y2=sym(I('.000000001006'));
- const peak=[0n,0n,0n,0n],boxes={};let previous=L0,leaves=0;
+ const peak=[0n,0n,0n,0n],boxes={};let previous=L1,leaves=0;
  function observe(k,v){const prev=boxes[k];boxes[k]=prev?[min(prev[0],v[0]),max(prev[1],v[1])]:v;}
  visitBalancedElements(packBalancedJets(run),extra,(ix,l,r,co)=>{
   if(r<=L0||l>=L1)return;
-  if(l!==previous||r>L1)throw Error('gap in true collar');
-  previous=r;leaves++;
+  if(r!==previous||l<L0)throw Error(`gap in descending true collar ${l} ${r} ${previous}`);
+  previous=l;leaves++;
   const met=radius.atMaterial(l,r),w=met.w,W2=sq(w),wnew=mul(w,eg),w2=sq(wnew),iw=div(one,W2),k=sub(met.k,gpp),K=div(k,w2),u=add(met.u,gp);
   const table=Array.from({length:7},()=>[]);
   function calculate(raw,closed){
@@ -81,7 +81,7 @@ export function crossingTurn(P,selected){
   const q2=G.map((row,j)=>add(dot(row.map((v,i)=>add(v,V[j][i])),a),rows[5][j]));
   [p1,p0,q1,q2].forEach((v,j)=>peak[j]=max(peak[j],norm(v)[1]));
  });
- if(previous!==L1||leaves<128)throw Error('incomplete crossing coefficient sweep');
+ if(previous!==L0||leaves<128)throw Error('incomplete crossing coefficient sweep');
  const [p1,p0,q1,q2]=peak.map(v=>[0n,v]);
  const fourth=mul(sq(ell),sq(ell)),L3=mul(ell,sq(ell));
  const unit=sum([mul(p1,rt(div(scalar(L3,4),I(3)))),mul(p0,rt(scalar(mul(fourth,ell),2))),
