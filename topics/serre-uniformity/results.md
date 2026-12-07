@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2079：变化同商的二分点全窗与原旋转消惯性**：[R2079](results/R2079-the-full-two-division-conductor-window-with-original-rotation-cancellation.md)。原K=k₂、2惰，若H₂/k在2未歧或原p射影惯性在2含C₃，则任意有理J均有√D f₂>p^{3/4−ε}；特别3∤v₂J时适用。两个二处角都野时用完整ρ选Ω=θ₂ρ^{±1}消野，真实fΩ≤C f₂、√D fΩ小先迫整，再接旧R2042/R1837全排原裸f₂窗。任意增长L、两p型奇偶、同q物理首槽与全原分母均付；原整数/Gaussian/2歧旧窗不重计。
+
 - **R2078：原正符号 Hecke 矩阵与五分之四界**：[R2078](results/R2078-hecke-moment-multiplicity-and-the-four-fifths-original-sign-discriminant-bound.md)。R1947两原正号表的任意适配行、全部有理J：去p实际导子D₀满足D₀D_K^{3/2}≫p²/log²⁰p，原去p二号判别式D₂′≫p^{4/5}/log⁸p；固定K的D₀几乎平方。移动m=rs,r²的真实第一矩及HS秩给同一确阶主系列型的多份中央非零系统，零模双Gauss、重复素gcd尾和原短整格均付。只覆盖真正号行，不给变化判别式上界。
 
 - **R2077：满三初旋转的深零物理线和统一窗**：[R2077](results/R2077-the-visible-cuspidal-lines-of-the-full-original-three-primary-rotation.md)。原K=k₂=M、满Ω=χ₂^aχ_J^bρ^{±1}，Ω₃野且同一标架测试β不等物理κ±时，任意二处与全部分母fΩ≤p^{1/3−ε}排；整J窗近线性。有限处全同时嵌入范数、复端Gram与首槽双计数约去增长φ(L)，真实2-old的a_{n/4}保留。低低θp平、9|p+1、3∤v_pJ由原R294惯性直接满足缺线条件；只限乘积实际导子，不以低低导子代替。

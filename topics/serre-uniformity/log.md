@@ -151,3 +151,16 @@ R2076成功22e4a2c99de9de344db3cd93726ac6247958cd13，正文按提交逐字回�
 
 
 R2077已成功推送 **1da281b9ff82a775cbf228be3c989d572ef7b78f**，正文按提交逐字回读一致，blob **2b5473318f3cb8b10edaa2db5cecd14dbbefe170**。
+
+
+## 2026-12-07 — R2079：完整旋转消二惯性与真正全有理消费者
+
+- **R2079：变化同商的二分点全窗与原旋转消惯性**：[R2079](results/R2079-the-full-two-division-conductor-window-with-original-rotation-cancellation.md)。原K=k₂、2惰，若H₂/k在2未歧或原p射影惯性在2含C₃，则任意有理J均有√D f₂>p^{3/4−ε}；特别3∤v₂J时适用。两个二处角都野时用完整ρ选Ω=θ₂ρ^{±1}消野，真实fΩ≤C f₂、√D fΩ小先迫整，再接旧R2042/R1837全排原裸f₂窗。任意增长L、两p型奇偶、同q物理首槽与全原分母均付；原整数/Gaussian/2歧旧窗不重计。
+
+三冻结源791994538b49ccf119efb3e78cb1c4355fdb5943、161f1a753e31e54f2535f8aa88bdbaec44d72101、a03d8e667b1457097ba35d4ec910de1203889acf全文根审。新两标不含三分点；θ₂=1直接用裸周期，只有θ₂、ρ₂都非平才选相消符号。高L在原真实三阶惯性上仍忠实，q≥5分歧只能落在原E[2]已见的三/六型；3导子有绝对上界。固定Hurwitz格、指定Ω联合槽及同q Hadamard支付增长L且任意原K。R2042/R1837主定理原文已根再次读，整数消费逐例完成，不把旧整数高度界计新。FK Prop6/Table5原页直接核，未歧行v₂J=4被单位Δ符号排去，故≥14且2mod3。
+
+R2078已成功2761802c3ba0009e3cefe2ba50c646c38d790aaa，正文逐字回读一致，blob1cb9885b0769ad6825cdfec95992944608195068。R2077成功及完整CAS恢复收据见上。
+
+root独立新稀疏本于2026-12-07 06:41:46.473665 UTC实际git pull --rebase成功，HEAD418f37904a19a05161e3aad177312def9243e5a7；公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810不变。新本/dev/shm/serre-root-current-20261207-0639，旧未推本不回放。私库新clone退出247且环境再次offline，未计实pull；私最新成功仍06:32:27 HEAD8f9154ab88ece5cc6c9f6a03fd2efec65ade4edb，根f91824ac60d4bc6180e9920d249caacfde83f714不变，QUEUE该头已再读为本会话进行中。下次实pull公不晚于07:41、私不晚于07:32 UTC。
+
+global06:38:06独立稀疏本实际pull至8b0efd85c9f1556df843274687509c5759023e0c、两README不变，覆盖其新六级notes Contents409；未执行或ENOSPC失败不记成功。完整新六级源1d5a12e5、三ram强谱de3db、sign2扩展5d6b和双野edb已保存待后续正式根审。
