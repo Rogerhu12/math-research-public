@@ -1,0 +1,20 @@
+{
+  "source": "579444af21f6e21798453053e6223d4ebf50197b",
+  "initialMeshes": [
+    16,
+    32,
+    64
+  ],
+  "input": {
+    "actualInitial": 16018103165,
+    "fullOriginal64": 16011631217,
+    "waistInitial": 16018181562
+  },
+  "perturbations": 10,
+  "horizontalGauge": [
+    "x translation",
+    "z translation",
+    "y axis rotation"
+  ],
+  "test": "original triangle edge derivatives and all three Gram entries, all prescribed vertical loads, horizontal freedom with B fixed, all rim compared to four axial marked vertices and polygon-compatible projection"
+}
