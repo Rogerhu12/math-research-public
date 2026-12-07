@@ -417,8 +417,8 @@ def full_state(M,z,cfg,mesh=True):
         polar_density_coefficients=M.radial.snapshot(metric.coeff)["polar_density_coefficients"].tolist(),
         full_metric_error_on_the_released_polar_disk=float(abs(metric.common.ce[M.polar_mask_raw[:,0,0]>0]-1).max(initial=0)),
         additional_polar_physical_and_coordinate_six_jets_at_the_poles=float(max(
-            abs(M.basis.eval(M.split(z)[0])[-2:]).max(initial=0),
-            abs(M.basis.eval(M.split(z)[1])[-2:]).max(initial=0))))
+            abs(F[-2:]-M.W[-2:]-M.cap_data(z)[0][-2:]-M.waist_data(z)[0][-2:]).max(initial=0),
+            abs(Y[-2:]-M.Y[-2:]).max(initial=0))))
     if mesh:
         report.update(C.physical_mesh_report(F,geo.N,M.faces))
         signed=M.qsign*S.sphere_area(Q[:,0],M.faces)
