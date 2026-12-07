@@ -2,7 +2,7 @@ name: Continue a measured convex cap across physical phases with intrinsic flips
 on:
   push:
     branches: [main]
-    paths: ['topics/visible-flex-new-mechanism/computations/run-the-true-positive-cap-with-moving-intrinsic-diagonals-20261206.txt']
+    paths: ['topics/visible-flex-new-mechanism/computations/run-the-world-anchored-initial-positive-cap-with-moving-diagonals-20261207.txt']
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,7 +35,7 @@ jobs:
           test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_continue_four_complete_registered_cap_meshes_in_their_edge_length_kernel_and_restore_every_material_subface.py)" = c5f2f6820b9442e06d547f1507d6d7f6bb55343f
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_restore_every_upper_material_rim_subedge_and_fit_one_rigid_placement_to_the_full_hard_receiver.py)" = a01af26164d24e39f6f6d0f454f309b072919024
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_continue_a_true_initial_convex_stadium_cap_over_the_actual_negative_belt_phases_with_flat_intrinsic_diagonal_changes.py)" = 78bb83a688444c040ac0a1728b2ae538b985ee93
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_continue_a_true_initial_convex_stadium_cap_over_the_actual_negative_belt_phases_with_flat_intrinsic_diagonal_changes.py)" = 849309ad0204d9fa1fd653999c21eda526cccbf0
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16011631217/zip" > "$RUNNER_TEMP/caps.zip"
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16010181373/zip" > "$RUNNER_TEMP/curved.zip"
           echo "6b41ee8a40fb0b424e7437cab6ab988456d8ffd5a83ee653a0d1f4a0c4c5f3b9  $RUNNER_TEMP/caps.zip" | sha256sum -c -
