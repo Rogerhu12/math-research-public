@@ -93,3 +93,7 @@
 ### R194 补篇：原137 Gauss单位的真实marked norm和全Hecke分配
 
 [完整证明](results/R194-supplement-the-original-gauss-unit-in-the-marked-two-isogeny-norm.md)。保原χ137，U_I(P,T)=L_I(P−T)/L_I(P+T)且h^χ的实际kernel norm恰U_target/U_source^degree；同一个v在old translates上的torus修正明确。Q处普通两步星全退化为[Q]，排固定有限碰撞后centered norm为局部n幂。完整远端r-star给∏U_C=U^rU([r]P,[r]T)^χ(r)，每个偶齐次k≥2有Eisenstein值1+χ(r)r^{k−1}，故不能经交换的old算子投至原CMΠ；整片residual版本保同一Hecke格条件。未识原U_ar非线性参考速度。
+
+### R195：原两条divided graph周期的全局adjoint扩张
+
+[完整证明](results/R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md)。真Φ/barΦ的整cycle lifts给原dot/m单位。Jacobain m²层pull/push与实际CM整格extension的Baer差构成被m杀的全球End(V)自扩张；无需假定q i为0或单位。ℓ处除以m的monodromy给primitive rank1 tame矩阵；旧坏处unram，研究p有限平坦，anti diagonal恰唯一真实ℓ-ray log的单位倍。保原η后与固定P的真正CM一轴Kummer相杯在局部H²非零。原conductor-one mother尚未由该扩张识别，无无限p通常Sha结论。

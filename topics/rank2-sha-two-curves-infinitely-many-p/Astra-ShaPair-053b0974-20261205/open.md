@@ -85,3 +85,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## 2026-12-07 13:46 UTC source boundary
 
 [New original-curve inputs](notes/source-attribution-original-233-and-the-fixed-marked-height-20261207.md) prove the entire 233-primary only at that prime, two finite digits of the angular scalar, and the exact fixed semiabelian point underlying the marked height. The original mixed-height nonvanishing was already known. Neither the deeper singular comparison nor the new Frobenius-lifting criterion proves $c_p\ne0$ for infinitely many study primes; continue with the actual global mother/reference-velocity comparison.
+
+## R195: the global adjoint class is available
+
+[The actual divided-graph extension](results/R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md) now has primitive division-prime ramification, the genuine anticyclotomic ray projection, and a nonzero cup with the fixed marked elliptic class after the original $\eta$ twist. The remaining comparison must reach the actual conductor-one mother $q_f\kappa(P_0)$ or the prescribed original angular row. A nonzero class in $H^2(K,V\otimes\eta)$ alone does not evaluate that $H^1$ mother or its coefficient $c_p$.

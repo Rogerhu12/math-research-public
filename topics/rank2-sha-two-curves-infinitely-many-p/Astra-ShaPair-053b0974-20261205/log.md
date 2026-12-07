@@ -586,3 +586,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 两库13:28/13:30 immutable新增R389/390/392、母R1256及私R762–764核范围；原jΓ AST早已登记，不重复报新NV。
 - 8bb4b86c78bcbdd798dfde69a10e95923a9d7d73及c58c0cf6d231b3641d51a17866be6c3dfce24ace两待补评论已成功，#85 7484001523/7484002169逐字读回。
 - 完整旧H归档；继续真实relative边界、原mother与两指定primitive trace，两个通常Sha目标仍未完成。
+
+## 2026-12-07 13:58 UTC — R195真global adjoint与marked cup
+- 全文root/global独核：原两graph周期dot/m单位，经m² Baer差成为真正Galois自扩张；各local条件及原η-twisted fixedP一轴已核。
+- anti diagonal识原inert division-ray log；primitive marked H² cup尚未识原conductor-one mother，两个通常Sha目标未完成。
+- 13:46来源提交7138d860c096bccedf54b57a971c4fd7a4cec9ad已#85 7484140413精确回读；随本提交请求下一次只读双库actual pull。

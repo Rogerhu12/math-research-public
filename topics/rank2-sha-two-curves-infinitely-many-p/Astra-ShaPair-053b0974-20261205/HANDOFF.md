@@ -10,7 +10,7 @@
 
 开工先读原三会H/log/open、六issue全部462评论、母R1082/R1084、私19份BSD H和路线REPORT；arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math及指定RH Lean主定理/公理均已核，见[索引](notes/literature-handoff-index-20261206.md)。尚未核到完成原无限量词的外部证明。
 
-[13:28/13:30同步归先](notes/source-attribution-original-233-and-the-fixed-marked-height-20261207.md)：私R389证明原137完整233-primary为零，独立于旧R43标量；R390仅给c29=1/4 mod29²、c233=1/4 mod233；R392给同一固定四维Y的[N]Y=(1,Z^-2)、ℓlogY=-4i jΓ log(1+p)与精确marked Frobenius深度min(vlogP,vlogR,1+vjΓ)。R363真实奇异cofactor与c_p比较已root全文重读，深化不消c_p。所有immutable anchors在笔记。母R1256/单辅助对多p的Kummer处方仍留原导数NV；私R762–764是E34，不代原曲。
+[13:28/13:30同步归先](notes/source-attribution-original-233-and-the-fixed-marked-height-20261207.md)，7138d860c096bccedf54b57a971c4fd7a4cec9ad，#85 7484140413逐字回读：私R389证明原137完整233-primary为零，独立于旧R43标量；R390仅给c29=1/4 mod29²、c233=1/4 mod233；R392给同一固定四维Y的[N]Y=(1,Z^-2)、ℓlogY=-4i jΓ log(1+p)与精确marked Frobenius深度min(vlogP,vlogR,1+vjΓ)。R363真实奇异cofactor与c_p比较已root全文重读，深化不消c_p。所有immutable anchors在笔记。母R1256/单辅助对多p的Kummer处方仍留原导数NV；私R762–764是E34，不代原曲。
 
 **原jΓ非零早已登记。** 母R37/4ec5R9、本R90及私R365对同137/219给AST证明；R392只提供同一固定Y的新绝对比较，不能另报新NV。Fuchs–Pham Th2.2的point-containment与代数ℓ条件root/global已核。私R299四维法还给+39高度深度O(p³)，不供原c_p非零。
 
@@ -36,13 +36,15 @@ R192的CFJ/DR/DN/Collins/Tunnell primary均读；weight1 companion空档自足�
 
 [Gauss补篇](results/R194-supplement-the-original-gauss-unit-in-the-marked-two-isogeny-norm.md)，c58c0cf6d231b3641d51a17866be6c3dfce24ace，#85 **7484002169**精确读回。保χ137的U=L_I(P−T)/L_I(P+T)，true hχ norm=U_target/U_source^degree。全r-star∏U_C=U^r U([r]P,[r]T)^χr，齐次k的Hecke值1+χr r^{k−1}，Hecke交换old算子不能投原Π；整片inert r≡1p可使值2。Q普通退化各branch同[Q]，centered norm当地n幂。原U_ar/reference速度未识别。
 
+**R195真实global adjoint。** [证明](results/R195-a-global-adjoint-extension-from-the-original-divided-graph-periods.md)：原Φ/barΦ两整graph周期给dot(x_f,x_g)/m=-2((ℓ+1)/m)||Φ||²单位。A[m²] pull/push减真CM系数extension的Baer差被m杀，给H¹(Q,EndV)实际类；ℓ tame矩阵为ν→−ν的primitive rank1。fixed-old unram、study finite flat，K上anti diagonal为原ℓ-ray log单位倍。保η后fixedP的真实一轴Kummer在ν+给primitive H² cup。未识conductor-one mother，故未消c_p。完整proof root/global独核。
+
 R178/R183–190的整Cartier、真实Frobenius、kerT3、SS星、固定MW log深界已归档。R112固定J提升至vlogT，R189正密ray有界；这些不消derived Robert系数。
 
 ## 当前研究与同步
 
 继续实际B_{2,ℓ} Poincaré relative边界/原CM mother及原primitive trace算术。局部graph/同一Γ torsor或某非零torus读数，均须真正送到全局原marked输入；原double bad尚未排除。已知jΓ非零不能替c_p非零。
 
-Actions47830865918/job146669077486两库actual partial clone/pull均成功：公8a7d10fac3671c5b4f09d310a159aee63ffac3c0（13:28:54 UTC），私3311b13a9544f5d1b3c8a0f8aeebfff95ccca2f0（13:30:24 UTC）；三pins不变，clean。日志hash e4a36cfee4fdcd1f768e96e5797dbc63c3e45d50181ce3581369c9afd98518f6。native tmp曾被清，workspace满；13:46恢复仍保全V8与本会staging，API读不计pull。13:28 secondary限流的两评论已于13:46补成并逐字读回。下一两库actual pull在14:28/14:30 UTC前。
+Actions47830865918/job146669077486两库actual partial clone/pull均成功：公8a7d10fac3671c5b4f09d310a159aee63ffac3c0（13:28:54 UTC），私3311b13a9544f5d1b3c8a0f8aeebfff95ccca2f0（13:30:24 UTC）；三pins不变，clean。日志hash e4a36cfee4fdcd1f768e96e5797dbc63c3e45d50181ce3581369c9afd98518f6。native tmp曾被清，workspace满；13:46恢复仍保全V8与本会staging，API读不计pull。13:28 secondary限流的两评论已于13:46补成并逐字读回。13:58已随R195请求下一次只读两库runner；仍以成功回执计actual pull，须在14:28/14:30 UTC前完成。
 
 每小时actual pull两库并查三README pins，有变只读diff立刻从新；非FF即literal pull --rebase再非force重推；每结论单推及issue附完整SHA；H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI。
 
@@ -53,4 +55,4 @@ Actions47830865918/job146669077486两库actual partial clone/pull均成功：公
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 13:28:54 UTC (GitHub Actions run47830865918)
 - private_pull_observed_utc: 2026-12-07 13:30:24 UTC (GitHub Actions run47830865918)
-- public_api_read_commit: 71093411e547566de55fb45b39ad887d10e80688
+- public_api_read_commit: bee7de98b50b1cd6f0e7df313e1d51d02db48c67
