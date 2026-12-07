@@ -1,0 +1,11 @@
+{
+  "source_blobs": {
+    "mounted.py": "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d",
+    "separator.py": "fd128008551af8365c82aaca549c86af9f1e2b92",
+    "throat.py": "b71905d4aeddc10925886225de227aa38fa61ec3",
+    "bank.py": "f2090a54fa537ea657935570cd2c2f856962726f"
+  },
+  "failed_joint_boxes_run": 47913141403,
+  "region": "wide only; no narrow or second-separator experiment repeated",
+  "static_box_integer_scale": 10000000
+}
