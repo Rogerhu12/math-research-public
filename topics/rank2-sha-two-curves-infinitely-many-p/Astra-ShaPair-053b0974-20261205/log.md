@@ -645,3 +645,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global完整核28KB原稿，Haar/old双对偶、CL非Eis、Raynaud primitive及Pan同惯性parity给真实D_j/λ|B₂；原Frob²差识两sν与额外λ位。
 - 已证strict二分明确归R195第三补篇；未决定实际分支或原母类NV。原同Hom 2cb464974f087645aea2b87a100b01c420634e09已五文件exact及#85 7487685996。
 - 完整旧H逐字归档；按根13续请求只读双库actual pull，15:17/15:19成功回执保留，研究继续。
+
+## 2026-12-07 16:05:39 UTC — true single-star calibration and the remaining common index
+- root/global全文核双rank1活动前件、真星Norm价2、完整old labels与先2维后CM的残余比较，故原k两位单位，P/y总指数零。
+- 同ell Cayley/degree-zero机制明确归R126 finite Frobenius-row补篇，未重报旧节点结论；root重读Boutot–Zink已刊Th1.1下降图，保inverse uniformizer方向。
+- R195整极化bd7590585c4bab09e90a6e149f01e821484455ea七文件exact且issue正文已精确回读；共同y指数与无限成功p仍缺，继续惯study/全packet及实际点算术。

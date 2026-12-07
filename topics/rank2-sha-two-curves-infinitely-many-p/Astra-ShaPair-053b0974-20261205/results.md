@@ -133,3 +133,7 @@
 ### R195 第四补篇：原几何极化与ordinary同余因子的整可除性
 
 [完整证明](results/R195-fourth-supplement-the-ordinary-annihilator-on-the-polarized-division-hom.md)。在原J′上构造实际integral good-Hecke算子；完整old投影、ordinary control与双Gaussian saturated Hom保各本体。Poincaré codifferent、Cartan–Leray非Eis精确列及Pan同惯性两parity，在真实Raynaud abelian quotient给D_j/(ζ^j−1)|B₂(ζ^j)。原Baer Frob²差商识sν，故ordinary同余额外λ位⇔classical strict非零⇔两sν零；非零支精确vB₂=1、Gr长1及vD=2。未证明某ℓ属于何支，也未称辅助adjoint为原通常Sha。
+
+### R130 第四补篇：原single-star及真实calibration单位
+
+[完整证明](results/R130-fourth-supplement-the-single-inert-star-and-the-actual-calibration-unit.md)。在固定E311/E42607于ell活动的明确前件下，双rank0 augmentation的整BSD/period使同一真实definite β星全Norm p价2；augmentation0迫两个Gaussian一阶读数皆unit。既有R126 Cayley节点机制归先；完整old trace、两符号真实toric quotient及full 2-d残余Schur比较先于CM投影，互补真rank0槽整零，于是原k_j在两位皆unit。与第三补篇合得P与R59 y总指数相等。共同首位和无穷成功p均未证明。

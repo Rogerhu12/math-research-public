@@ -120,8 +120,12 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 
 ## The remaining index after the same-map period comparison
 
-[Two actual Gross–Zagier tests](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md) now eliminate the common division-level polarization, area and adjoint period. The relative norm index of the true original point P and R59's y is the sum of the two indices of the prescribed integral calibration coefficient k on fixed E311. The complete old Weyl and 311 data remain in k. Its characteristic-zero nonvanishing does not make its first digit a unit. The common index of P and y, and infinitude in the opening packet intersection, still require separate proofs.
+[Two actual Gross–Zagier tests](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md) now eliminate the common division-level polarization, area and adjoint period. The relative norm index of the true original point P and R59's y is the sum of the two indices of the prescribed integral calibration coefficient k on fixed E311. The complete old Weyl and 311 data remain in k. The fourth supplement now proves its two first digits are units under the two fixed rank-one activity conditions. The common index of P and y, and infinitude in the required packet intersection, still require separate proofs.
 
 ## The integral polarization and the actual first congruence digit
 
 [The fourth R195 supplement](results/R195-fourth-supplement-the-ordinary-annihilator-on-the-polarized-division-hom.md) now supplies the missing integral implication from the actual ordinary Hecke annihilator to the polarized division Hom: D_j/(ζ^j−1) divides B₂(ζ^j). The extra digit of B₂ is equivalent to the actual strict adjoint obstruction and to vanishing of both original graph Frobenius scalars. This is a precise arithmetic alternative, still to be decided on the necessary set of auxiliary/study primes. It is not a nonvanishing theorem for either original mother.
+
+## The common point index after the actual calibration units
+
+[The fourth R130 supplement](results/R130-fourth-supplement-the-single-inert-star-and-the-actual-calibration-unit.md) pays both calibration indices on its stated packet. Hence the original division point P and the R59 fixed-curve quartic point y have the same total index. This removes the prior unknown relative factor. Their shared index is still not known to vanish for infinitely many study primes; R59's bound below half the cyclotomic ramification degree is not a first-digit nonvanishing theorem. The inert-study extension and the joint-packet infinitude are being treated separately.
