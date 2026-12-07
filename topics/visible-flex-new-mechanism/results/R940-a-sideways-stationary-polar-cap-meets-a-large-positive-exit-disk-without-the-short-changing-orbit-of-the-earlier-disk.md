@@ -50,3 +50,32 @@ Sixteen separately preserved interval integrations cover the entire disk. Reflec
 For the whole-disk self-chord assertion take arbitrary material points in any phase for which the ambient chord $d$ is below $.75$. A complete interval tree discards any cell pair already separated by $.75$. For each remaining pair it constructs a material path through the pole, or a radial path joined to the smaller radius's circle arc. All these upper lengths are strictly below $\pi r$. The radial leg is integrated from the certified $ds/dP$ intervals. Reflection symmetry reduces only the common first-point angle; the second ranges through the complete disk. The intrinsic shortest path therefore has length $\ell<\pi r$. This path is a smooth disk geodesic, including for rim endpoints: the rim has strictly positive inward geodesic curvature $P'/P$, so a minimizing path between different endpoints cannot locally run along it or touch it at an interior parameter. The pole is a regular interior point. Its ambient curvature is at most $2.53<1/r$. Comparing its unit-speed tangent dot products to $\cos((t-s)/r)$ and integrating over the squared length gives $d\ge2r\sin(\ell/(2r))$. Since every phase has exactly this disk metric, every other phase chord of the same material pair is at most $\ell$. This proves the short-chord condition throughout the continuum of phase, angle and radius.
 
 The directed hard job was **146402990792**. Job **146402990814** proved the short-chord statement on **145,420,704** separated boxes or leaves and **5,016,269,169** short-path cell pairs, with **zero** undecided. [Directed physical pair prices](../scripts/r940_certify_the_eccentric_positive_exit_disk_its_orbit_short_chords_and_both_rolling_balls.py).
+
+## Injectivity and the two opposite rolling balls of the whole disk
+
+Position job **146405649378** checked the full material cover, with $3,351,416$ local boxes and $4,939,747$ separated nodes or leaves and no undecided pair. Locally a nonzero shortest geodesic of length at most $.205$ has strictly positive chord by the curvature bound, so these cells involve no self-intersection except equal material positions. The preceding all-chord result gives
+$$
+d_M(p,q)\le2r\arcsin(|p-q|/(2r))\qquad(|p-q|<2r).
+$$
+The converse in Theorem 1 of Boissonnat, Lieutier and Wintraecken, *The reach, metric distortion, geodesic convexity and the variation of tangent spaces* (2019), applies to this compact embedded set including its boundary. Thus the donor alone has reach at least $.375$. In particular equal-signed smooth normal parallels below this radius are one-to-one and have their base point as nearest point.
+
+For two different feet write $D=F_b-F_a$. The desired stronger two-sided statement is
+$$
+|D-t(N_a+N_b)|\ge2t,\qquad 0\le t\le r,
+$$
+including the reversed order. At a first contact for $t<r$ the center displacement is orthogonal to every admissible stationary tangent of its endpoint offset. Off the diagonal, a failure at $r$ produces such a first contact by decreasing $t$. No first failure can tend to the diagonal: uniformly in this compact smooth disk, a short geodesic of length $h$ has $|D|^2/h^2\to1$, $|N_a-N_b|\le Bh$ and $D\cdot(N_a+N_b)=o(h^2)$ by the cancellation of the two second-order Taylor terms. Here $rB<1$. Squaring the displayed inequality proves the uniform diagonal assertion. For an interior foot the derivative of the offset has the same tangent plane because $rB<1$. For short $h\le.205$ one obtains $D\cdot T\ge\sin(Bh)/B$ on the initial geodesic tangent, whereas $t|N_b\cdot T|\le2r\sin(Bh/2)$, strictly less since $\cos(Bh/2)>Br$ with $B=2.53$. The analogous test holds with reversed feet. When both feet are actually on the rim and their angular separation lies in this local test, the rim estimate below applies directly; a shorter path through the pole cannot put two near-pole cells on the rim.
+
+For the remaining cells the signed tree first compares actual center boxes, then checks parallel normals when both feet are interior, and tests displacement along the two offset tangent-plane directions of each guaranteed interior foot. It leaves 41,505 cells. A possible interior foot $a$ gives exactly two signs for the unit center displacement:
+$$
+D=t(3N_a+N_b)\quad\text{or}\quad D=t(N_b-N_a).
+$$
+The latter would make the same-side offset points identical. It has already been excluded by the reach just established. If $b$ is the interior foot the first alternative reads $D=t(N_a+3N_b)$. For $h\le .60$ the first alternative forces $t\le h/2$. Since $Bh<\pi/2$, the opposite endpoint normal has $|N_b\cdot T|\le\sin(Bh)$. But $D\cdot T\ge\sin(Bh)/B$ and $h/2<1/B$. For other interior cell pairs the exact cross product of the two enclosed integer vectors and their component intervals test the same vector identity for all $0\le t\le r$.
+
+For two true boundary feet the material rim has arclength $\ell=P\Delta u$. On it the normal speed is below $.79$ and the spatial curvature below $1.22$. Indeed
+$$
+|N'|^2=c^2+(Cw)^2+2Cc z-c^2(1-w^{-2})z^2
+ \le c^2+(Cw)^2+C^2/(1-w^{-2}),\quad z=\cos2u,
+$$
+and $|\gamma''|^2=(P'/P)^2+k^2$; the radial interval quantities given above yield the stated bounds. For $\ell\le1.60$ the chord ratio satisfies $|D|/\ell\ge\sin(.61\ell)/(.61\ell)$. Integrating the unit tangent dotted with $N_a-N(s)$ and $N_b-N(s)$ gives $|D\cdot(N_a+N_b)|\le .79\ell^2$, and $|N_a-N_b|\le .79\ell$. The squared chord ratio strictly exceeds $(.375\cdot .79)^2+2(.375)(.79)$ over this interval. These give the desired signed inequality by expanding its square. In particular no assumption on the angle between an offset rim tangent and the unshifted tangent was used. On a Voronoi cell that could contain a rim foot, the implementation tests the applicable interior, mixed and boundary cases separately.
+
+The eight disjoint angular sectors accounted for **31,430** remaining cells by the interior/mixed alternatives and **10,075** by the rim alternative, with **zero** open. Run **47752642665**, source **20bde52af3c446e14bc635616b484ecc8e963724**, used the same sixteen directed three-dimensional enclosures. Together with the ordinary balls and component cross-prices this proves all required ordered hard-piece ball inequalities for the two prescribed hard pieces. [Normal-stratum kernel](../scripts/r940_resolve_the_remaining_first_contacts_by_the_actual_normal_strata_of_the_side_disk.py) · [frozen input](../computations/r940-positive-eccentric-first-contact-strata-20261207.json).
