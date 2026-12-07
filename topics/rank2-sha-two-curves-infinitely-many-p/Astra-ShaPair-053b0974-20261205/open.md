@@ -224,3 +224,8 @@ R158以n=(p−1)p^{h−1}和l=2h+1把原W_h精确写成一个高代数CM权积mo
 ## 原两mark上的惰辅助完整网格
 
 R158补篇对每个研究p和h供两条正密度惰辅助q射线，固定有理C_G的完整cofactor网格精确测b_p(l_{P′}±i_p l_P)。至少一括号为unit，但完整mask可能平凡，恰对应未知b_p。须证明同一完整乘积在无穷研究p非平凡；任意一因子的非挠、Chebotarev标记供给均未给该结论。
+
+
+## 同一原tame单位的全局指数
+
+R159对两d、所有大split/inert研究p给R eχg_d(t)=p^ℓU，ℓ为真实class component的R-length。全局p³非幂或split原R8的local p⁴非幂都足给whole usual primary零；反向不能把class p-rank≤2当ℓ≤2。须证明两源中至少一源的实际有限精度test在无穷不同p成功，当前无横向ℓ或local regulator界。

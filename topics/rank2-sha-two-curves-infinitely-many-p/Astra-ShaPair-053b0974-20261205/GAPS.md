@@ -40,3 +40,8 @@ R158的高代数权与原导类在精确p^{2h}商相同，研究p改变时高权
 
 
 R158惰辅助射线让原两mark的全部cofactor网格忠实读取b_p，并提供两个方向的辅助q；其完整norm-one乘积自身的横向非平凡仍缺，不能把固定C的Kummer独立偷换为全mask独立。
+
+
+## E. 原tame单位的更强有限精度目标
+
+R159给两原g_d在忠实tame格的精确class指数；其global p³非幂足给whole-primary零，split原R8的local p⁴非幂亦然。尚无无穷研究p的成功供给。class p-rank、class length与local regulator指数不同，非零p-adic logarithm不能替代所需上界。

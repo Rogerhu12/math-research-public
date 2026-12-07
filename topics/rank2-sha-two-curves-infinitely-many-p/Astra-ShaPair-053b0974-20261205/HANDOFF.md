@@ -40,15 +40,17 @@ R157第三补篇3372d9df证明同一g在原P,T的交比C非根单位，并与R11
 
 **R158原两mark惰辅助射线：** 将同一g经λ=1±i拉回为Q有理G，固定C_G在R=A′+B′、S=A′−B′的完整cofactor网格给norm-one积。两ε=±1的正密度惰辅助q实现nP=R、nT=εS和v_p(q+1)=h+1；真实读数为ζ^{−b_p(l_{P′}+ε i_p l_P)}。一ε的括号为unit，故全mask准确读b_p整除度；单个固定交比非挠不替代全mask，尚无无穷研究p非零。
 
+**R159原tame单位指数：** 两d及所有大good split/inert p，F=K(E[𝔭])的忠实χ分量为秩1 R-unit格U；原同一g_d(t)精确生成p^ℓU，ℓ=length_R eχCl(F)。R=Z_p或W(F_{p²})。单smoothing全C_F生成由Robert规范及Oukhaba三式完整付，Rubin finite Gras给指数。原global p³非幂足给Sha[p∞]=0；split原R8的local p⁴非幂亦足给Sha[p∞]=0（强化原finite结论）。r=3由真实idèle序列给全局units在本地再多一p，r≥4由class index给四p；inert不冒用local秩1。root已亲读R8、Rubin1987/AWS、Oukhaba原段，original独审通过。横向成功供给未证。
+
 ## 当前工作与规则同步
 
 继续两原源的完整加权单位、Mordell–Weil整格与允许的Frobenius读取；须证明对无穷不同p的真实原导类非零，series非恒0、固定函数非挠均不够。私957与其他会话新增来源已读并在归档归先；新结论逐条推送并在#85报SHA。
 
-私库01:43–01:47 UTC完成tree:0 partial clone后的actual pull至2281ef7a，根blob同。公库3372d9df前actual pull/read至0748b62c，根/题面同；一次非快进即pull --rebase后成功。共享盘满，本会Git缓存及worktree逐文件hash验证迁至临时缓存，全部已推或另有稿本；不删他会文件。GitHub评论secondary content-creation限流，完整正文与提交号已保存退避补发。API只读不计actual pull。
+私库01:43–01:47 UTC完成tree:0 partial clone后的actual pull至2281ef7a，根blob同。公库3372d9df前actual pull/read至0748b62c，根/题面同；一次非快进即pull --rebase后成功。共享盘满，本会Git缓存及worktree逐文件hash验证迁至临时缓存，全部已推或另有稿本；不删他会文件。GitHub评论secondary限流退避后已补发：#85的7469618728报R157交比/R155整指数/R158；旧字段导致遗漏的R156四lift与R157小smoothing已在7469694402补齐。02:18 UTC再读#84/#85/#86全评论，新增已登记。API只读不计actual pull。
 
 每次actual pull立刻比较README，变更先读diff并遵守；至少每小时，两库均pull。只写本会目录；token只临时CLI；HANDOFF<10KB，单MD<100KB，log每条≤5行；不force。
 
-- public_read_commit: c4ac3a817dadb683559ad7f2c4a6df0923aa9498
+- public_read_commit: fc81f010a597907565b3a63c53794f54a496d484
 - private_read_commit: 2281ef7a4059933e6a780894278efa4a69e5aea2
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -328,3 +328,8 @@ R155 [the exact integral Mordell–Weil index](results/R155-second-supplement-th
 
 
 R158 [the two inert marked rays](results/R158-supplement-the-original-robert-derivative-on-two-inert-marked-rays.md) writes the genuine full angular norm as an explicit norm-one product of one rational two-mark function on the complete cofactor grid. Both oriented rays through the original Mordell–Weil points have positive auxiliary-prime density. One orientation detects exactly the valuation of the same original b_p at every depth. No individual cross-ratio value is substituted for the complete weighted product, and the horizontal nonvanishing remains open.
+
+
+## R159 — The exact faithful tame elliptic-unit index
+
+[R159](results/R159-the-exact-tame-unit-index-and-the-fourth-local-digit.md) identifies the faithful component of the actual original single-smoothed Robert unit with p^ℓ times the full global rank-one unit lattice, where ℓ is the exact R-length of the corresponding ideal class group. It proves the split and inert global cubic test, and strengthens the same original split local fourth-digit test to vanishing of the entire usual primary group. Rubin's actual idèle sequence supplies the extra local digit in odd class rank. Neither the index formula nor Leopoldt bounds these depths horizontally.

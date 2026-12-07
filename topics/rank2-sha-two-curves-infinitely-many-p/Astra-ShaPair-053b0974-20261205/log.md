@@ -143,3 +143,9 @@ a091/R28原稿完整归先其两d所有大split量词，未重做阶判据；exe
 
 R158高CM权已推7f7c20ac，非快进即rebase核规则后成功。惰辅助补篇root/global全文核：全角权、Q有理G、norm-one商、两ε原点cofactor与真实b_p的all-depth deck式齐备。
 每个p有辅助q密度尚不供无穷p的非零mask；继续其算术。两库小时pull与所有限流待发正文持续记录。
+
+
+### 2026-12-07 02:19 UTC — 同一原tame单位的精确指数
+
+R158两ray已推727ac8cc；R159源R8、Rubin Th1/AWS、Oukhaba三式root全文亲核，original独立复核通过。global p³及split原local p⁴非幂都给whole usual primary零，惰p保正确R-length及local秩。
+#85评论7469618728实际报三项，旧字段漏掉的两项已在7469694402补齐；再读三协调issue无未读新结论。pull超时后增大异步等待并保literal rebase，成功才计同步；继续横向非幂。
