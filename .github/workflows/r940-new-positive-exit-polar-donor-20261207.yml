@@ -1,0 +1,31 @@
+name: Large positive-exit polar donor
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-new-positive-exit-polar-donor-20261207.json'
+permissions:
+  contents: read
+jobs:
+  whole-disk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: [radial, actual]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_build_the_large_positive_exit_polar_disk_and_bound_its_radial_field.py out ${{ matrix.stage }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: positive-exit-donor-${{ matrix.stage }}
+          path: out/
+          if-no-files-found: warn
