@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "measure.py": "eb4d228437765533418dac3efa9520de12b7f440",
+    "prepare_oblique.py": "53471b3c06c4f535ff4de483ee39f01db87bb0af"
+  },
+  "archives": {
+    "stage": {
+      "id": 16044080684,
+      "sha256": "cff9025b7fcc401cd2875895b8842eddb9d5b2cf4ff03c699f2bc1cf6278e5f4"
+    },
+    "world": {
+      "id": 16040734750,
+      "sha256": "843555b3bd9c890299f3cc52e7a5ebe05c528cad9cc6f7ea01721bad6f6fe0d2"
+    },
+    "fine": {
+      "id": 16043748176,
+      "sha256": "d6b48e073f059fcf8a3f7e9eacb646b89645f13e7e0f9eb2992db17908b56b11"
+    }
+  },
+  "angle_levels": 3,
+  "maximum_parent_count": 130000
+}
