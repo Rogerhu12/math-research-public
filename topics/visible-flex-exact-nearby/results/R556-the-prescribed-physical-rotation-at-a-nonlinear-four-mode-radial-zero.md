@@ -55,7 +55,7 @@ The full weak nonlinear remainder is $<9.3770\cdot10^{-14}$. The R549 estimates 
 
 ## Ordering both parameter faces against the physical irrational target
 
-Let $\Theta'(\theta)=Q_{N,0}(\theta)$, $Q=-wC/\sqrt W$, where the north circle belongs to $v_b+q_3$. Since the controls and all their jets vanish near that circle, the same $\Theta$ applies to every smooth input on this interval. The new 730 radial panels with 1024 angle cells give
+Let $\Theta'(\theta)=Q_{N,0}(\theta)$, $Q=-wC/\sqrt W$, where the north circle and its angular density are evaluated at the comparison field $v_b-q_3$. The signed control observer encloses each quintic jet in a symmetric interval and so includes this field. Since the controls and all their jets vanish near that circle, the same $\Theta$ applies to every smooth input on this interval. The new 730 radial panels with 1024 angle cells give
 $$
     Q_{N,0}(f_x)\,\partial_x f_x>.00517906290,\qquad |x|\le6\cdot10^{-6}
 $$

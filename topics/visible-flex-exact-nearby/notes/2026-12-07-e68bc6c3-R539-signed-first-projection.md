@@ -2,13 +2,13 @@
 
 The complete signed linear estimate in this note applies at the negative-quintic shooting center. The positive-quintic fixed trial requires the extra source in the correction. [Source sign and corrected shooting coordinates](2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
 
-At either R540 smooth lock leave the metric, field, both moderate controls and the original two physical phase values fixed. Let $L$ be its smooth-state complete radial derivative of the R539 raw slope-primitive weak system with $m=3$ or $7$. The full Newton correction for the actual remaining weak equation and both gauges satisfies
+Fix either pair of R540 moderate controls and its physical metric. Recompute the smooth field, both true cut primitives and their full radial derivative at $v_b-q_m+\Gamma a_m$. Let $L$ be the resulting derivative of the R539 raw slope-primitive weak system with $m=3$ or $7$. The full Newton correction for the actual remaining weak equation and both gauges satisfies
 $$
  \|L^{-1}r_{\rm whole}\|_{H^1_{\rm mat}\oplus\mathbb R^2}<
  2.259053\,10^{-9}\quad (m=3),\qquad
  4.439324\,10^{-9}\quad (m=7).
 $$
-The two coordinates are $(16\delta\eta,\delta\kappa)$. This estimate restores these coordinates in a comparison trial for the linear equation. The original R540 data still have zero additional amplitude and auxiliary multiplier. All statements use the original smooth $v_b+q_m+\Gamma a_m,w_b e^\Gamma$, before any piecewise Dirichlet replacement. The four compact-column comparisons and their input rectangles are those of [the complete signed response proof](2026-12-07-e68bc6c3-R540-four-certified-material-responses.md).
+The two coordinates are $(16\delta\eta,\delta\kappa)$. This estimate restores these coordinates in a comparison trial for the linear equation. The assumed data are the control pair and the metric $w_b e^\Gamma$, with zero additional amplitude and auxiliary multiplier. The two phase values originally measured at the positive-quintic trial require separate evaluation after the sign change. The estimate here precedes any piecewise Dirichlet replacement. The four compact-column comparisons and their input rectangles are those of [the complete signed response proof](2026-12-07-e68bc6c3-R540-four-certified-material-responses.md).
 
 ## Pairing an actual residual with the first left singular space
 
