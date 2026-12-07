@@ -1,14 +1,18 @@
 # visible-flex-larger-amplitude — 未完成问题与当前续接
 
-2026-12-07 更新：R1381已在同一显式g的整强腰环带上付全角精确存在、强C²、材料>.2152D_band、正像差与全时含边界reach=1/3.82；现在真实缺口是匹配端圈的一个同g盘及整个闭体的D、法管和数值精化。R1377完整宏幅闭体的Gram仍约.003807，两对象不拼证。
+2026-12-07 更新：R1381已付真强腰完整开带的全部几何，R1383进一步把完整宏幅像变电影归约成一个静态闭体；真正闭口、同体全局法管和固定输入精化仍开。R1377闭体Gram约.003807，不能拼证。
 
 **未完成。Astra-larger-6b811939-20261207 / 2026-12-07（Asia/Taipei）接手。[当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)。上一会话全部未决问题保留。**
 
 ## 当前实际接续
 
-[八完整肩帽冷源及公共实返](notes/2026-12-07-complete-signed-shoulder-and-robin-cap.md)：真Robin盘同mixed字面三档G到2.11e−10，但强腰完整n返回未付；Gauss+C+角原函数整肩J16实际G.0001568/CD10.445/material.15674D仍失败。另一具体闭端是R1324/30的完整rolled平帽：λ恒0强腰只需一个静态径向闭解，原三标已给固定g像变机制；新接缝及全闭体D/reach仍必须解，见GAPS。
+[R1383](results/R1383-a-finite-rotational-sector-reduces-a-macroscopic-movie-to-one-static-closure.md)的新真腰在q=.72/.75截断，保全带reach=1/3.82、四标绝对位移>.53295；两个固定小盘各在整个quarter轨道有真实空间刚转。任意小C²双标付同g正像差。因此可以用正球帽求一个静态闭接：必须包含该实际硬带，整个H有q相移内禀等距作用，并严格reach>D/10。新闭体及其数值/mesh尚未构造，D<10/3.82及全部跨帽法管仍须支付。
 
-[R1381](results/R1381-an-exact-embedded-moving-shoulder-of-full-width-on-the-strong-waist.md)已正式给出同一强腰开带的完整解析族与全域reach，整个混合参数0≤λ≤1都成立。当前把R1246正球帽的完整mixed曲率响应接到真实外肩；径向GC自动付m均值后，还须解一个完整n返回函数及正K转坡。自由腰角函数可参与设计，但静态返回解不自动给固定g的正像变分支。闭体D≤10/3.82及帽/肩跨对仍须重新核，详本会话GAPS。
+[R1382](results/R1382-the-opposite-rolled-polar-disk-forces-a-strict-radius-slope-beyond-one.md)已证R1330指定相反双滚平帽的所有径向C²接入在近端向极r_s<−1，限制|r_s|≤1的参数化不能接；单滚/别帽/角变g未排。可继续真rolled端矩或正帽完整m→n返回，有限模式与一个均值根均不替代全函数。
+
+[完整肩帽冷源及公共实返](notes/2026-12-07-complete-signed-shoulder-and-robin-cap.md)：真Robin盘同mixed字面三档G至2.11e−10，但强腰整个n返回未付。新增full_mean两径向控在J9令原n均差约−1.36e−11，固定word J12/16/20却回到1e−7量级，J20 G3.52e−5/CD10.399/材料.1570D、二jet缝.00865。其refine省C端行且腰gap仍是未知，不能声称全闭边界精化；继续三真实径向控、完整C行与全圈曲率半径保护。
+
+[R1381](results/R1381-an-exact-embedded-moving-shoulder-of-full-width-on-the-strong-waist.md)原完整λ带及R1383的新静态旋窗带各有自身准确输入；新封口只能调用实际使用的一份腰/带。正球响应的辅助支持图不是物理帽，须用原g/S完整GW发展并匹配同r、r_s、K、材料钟及全部n后配单一空间位姿。
 
 [R1380](results/R1380-a-full-circle-curvature-bound-and-a-short-axis-obstruction-on-a-repaired-strong-waist.md)在新的c=2.55、回归[.039,.075]输入上已付真R1304强腰的全圈核心界与实际短轴依赖锥；v=.045强迫C>7.72，不能把通过平均必要界当可接旧肩。现转显式圆子午负K硬核和完整正帽返回，须真闭同g全函数相合。
 
