@@ -1,0 +1,11 @@
+{
+  "source": "1fc4fcf8df5b60672e5bdb222767bd1ef91fe179",
+  "original": "261125/262144",
+  "new_material_y": "181/200",
+  "initial_paths": [
+    "0.7700",
+    "0.8000",
+    "0.8150"
+  ],
+  "finite": "1ppm norm comparison and two fixed hard heights .05/.30"
+}
