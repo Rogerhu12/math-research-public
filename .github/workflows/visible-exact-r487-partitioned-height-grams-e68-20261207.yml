@@ -1,0 +1,41 @@
+name: Physical Gram matrices for grouped material wave columns
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-partitioned-height-grams-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Verify project rules and evaluate both physical Gram matrices
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          for end in 0 1; do
+            old="$RUNNER_TEMP/old-$end"
+            fresh="$RUNNER_TEMP/new-$end"
+            gh run download 47757561565 --repo "$GITHUB_REPOSITORY" --name "paired-wave-endpoints-$end" --dir "$old"
+            gh run download 47792202077 --repo "$GITHUB_REPOSITORY" --name "new-physical-traces-$end" --dir "$fresh"
+            python "$src/partitioned_material_height_grams.py" "$old/opposite-$end.npz" "$fresh/opposite-$end.npz" "$((1-end))" "$RUNNER_TEMP/gram-$end.json"
+          done
