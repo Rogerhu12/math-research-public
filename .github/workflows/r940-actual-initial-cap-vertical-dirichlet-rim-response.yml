@@ -1,0 +1,41 @@
+name: Recover three physical cap rim Dirichlet responses from their original vertices and every triangle
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-whole-original-cap-vertical-dirichlet-comparison-at-three-resolutions.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the exact initial meshes and previously computed independent waist derivatives
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/579444af21f6e21798453053e6223d4ebf50197b" -o response.py
+          test "$(git hash-object response.py)" = '579444af21f6e21798453053e6223d4ebf50197b'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16018103165/zip" > meshes.zip
+          echo 'bbf1051bfcc4062d942a1941d86ef6cad35e7f2d825e6e2faba0310cf7aff089  meshes.zip' | sha256sum -c -
+          unzip -oq meshes.zip '*actual-initial-material.npz' -d meshes
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16011631217/zip" > original.zip
+          echo '6b41ee8a40fb0b424e7437cab6ab988456d8ffd5a83ee653a0d1f4a0c4c5f3b9  original.zip' | sha256sum -c -
+          unzip -oq original.zip '*n64*source.npz' -d original
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16018181562/zip" > waist.zip
+          echo 'c43872e6b082a47d3cf2a2445d38b1ae20e90439baca581c2f8638035ba96870  waist.zip' | sha256sum -c -
+          unzip -p waist.zip '*complete-hard-tangent-traces.npz' > hard.npz
+      - name: Recover all vertical traces and verify each actual face
+        run: python response.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: three-original-cap-Dirichlet-rim-response-maps-and-physical-waist-costs
+          path: out/
+          if-no-files-found: warn
