@@ -1,6 +1,10 @@
 # 离完成还缺什么
 
-截至 2026-12-07 03:37 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
+截至 2026-12-07 05:07 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
+
+## 真实偏心接收盘与非径共同度量出口
+
+新正口 $C=.20,d=.17,P=2.05$ 的整个圆盘和偏心弯接收盘 $b=.24$ 在所有相位已有同一组材料。半径 $.375$ 的普通与异号球全部通过，初硬内球凸包直径至多 $3.676183$，八标全刚体均方根位移至少 $1.261322811$。全部材料双点的跨相短弦门经过连续域检验。整圆出口已有共同非径正曲率过渡层，并在其后精确接出任长的正则可展浸入。完整闭面尚需确定一段同时满足直径、全法球与接收边界的实体，并实现两个真口之间的共同度量。非径过渡的严格宽度是 $5\,10^{-9}$；较大 $.012,.025$ 已有真实九相场与独立网格收据。 [整盘和全部异号球](results/R940-a-sideways-stationary-polar-cap-meets-a-large-positive-exit-disk-without-the-short-changing-orbit-of-the-earlier-disk.md) · [完整欧氏弯盖](results/R940-a-complete-bent-Euclidean-receiving-disk-retains-both-normal-balls-and-the-diameter-margin-at-the-eccentric-positive-outlet.md) · [同一非径度量及完整平带](results/R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)
 
 ## 大幅圆盘的两次完整否证
 
