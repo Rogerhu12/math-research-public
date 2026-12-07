@@ -1,0 +1,31 @@
+{
+  "source_script": "scripts/r940_price_whole_orbits_and_all_lower_points_of_a_tilted_round_pole_against_the_genuinely_twisted_physical_donor.py",
+  "source_git_blob": "609f242efef9730d84732f999af475c9c2978c61",
+  "dependency_blobs": {
+    "scripts/r940_test_two_ended_curvature_pursuit_for_every_lower_disk_point_against_the_actual_positive_exit_upper_disk.py": "cf9e57b884dc74a74184a41b74499a2155c0d6ea"
+  },
+  "pursuit_source": "scripts/r940_test_two_ended_curvature_pursuit_for_every_lower_disk_point_against_the_actual_positive_exit_upper_disk.py",
+  "input_size": 9344501,
+  "input_sha": "76bf9d10d2f6eb622c94a40454b7e27b0955734dc34176ee2dcc2ae7865ae457",
+  "member": "held-complete-twisted-donor-1.npz",
+  "radii": [
+    0.76,
+    0.78,
+    0.8
+  ],
+  "receiver_radii": [
+    0.1,
+    0.25,
+    0.42
+  ],
+  "directions": 36,
+  "distances": [
+    2.5,
+    3,
+    3.5,
+    4,
+    4.5,
+    5
+  ],
+  "held": 5
+}
