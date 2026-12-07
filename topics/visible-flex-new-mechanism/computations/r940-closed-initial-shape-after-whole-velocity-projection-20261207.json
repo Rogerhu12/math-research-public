@@ -1,0 +1,18 @@
+{
+  "reference_run": 47774072370,
+  "source": "76032a9ed259b0645e2b9faa3d6b1b26b3ac0cc7",
+  "sampled_target_radius": 0.815,
+  "marker_count": 8,
+  "phases_verified": [
+    0.001,
+    0.005,
+    0.01,
+    0.025,
+    0.05
+  ],
+  "regularization": [
+    0.001,
+    0.0001
+  ],
+  "purpose": "Change initial shape on the actual entire analytic cap while recomputing velocity and acceleration with exact marker constraints."
+}
