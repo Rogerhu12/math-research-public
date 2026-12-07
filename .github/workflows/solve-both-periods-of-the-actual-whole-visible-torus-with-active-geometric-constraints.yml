@@ -1,0 +1,48 @@
+name: Solve the complete Cartesian two-period boundary-value fit on a visible thick torus
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/solve-both-periods-of-the-actual-whole-visible-torus-with-active-geometric-constraints.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_both_periods_of_the_closed_rolling_torus_with_a_full_world_field_and_the_metric_curvature_ball_and_motion_constraints.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Check both period seams and solve the actual constrained Cartesian field
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py)" = "8e4e3933c2efb9c5d069b0d85c1352d6c24e4eb7"
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+          mkdir -p staged
+          cp topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py staged/loops.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py staged/rolled.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_solve_both_periods_of_the_closed_rolling_torus_with_a_full_world_field_and_the_metric_curvature_ball_and_motion_constraints.py staged/study.py
+          test "$(git hash-object staged/rolled.py)" = "f91a08631a8a045a9713d6ec22fda965c8a4560d"
+          test "$(git hash-object staged/study.py)" = "e10a8014fa4b2896914c6a1899f3a304a807fc5d"
+          python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-entire-periodic-torus-with-free-world-coefficients-and-complete-held-metric
+          path: result/*
+          retention-days: 14
