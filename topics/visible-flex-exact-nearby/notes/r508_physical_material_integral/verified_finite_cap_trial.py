@@ -23,9 +23,9 @@ def jet(poly_rows,x,width):
     return poly(poly_rows,x),poly([poly_rows[k]*k*2/width for k in range(1,d+1)],x)
 def real_rms(z,N):
     a=Ball(z.rng().mag());return (a*a).sum()/N
-def weighted_square(z,wt,N):
+def weighted_square(z,wt,N,alias=1e-25):
     # Quadrature of |z|^2 is exact before multiplication by wt.
-    a=Ball(z.rng().mag());return ((a*a)*(wt+1.e-25)).sum()/N
+    a=Ball(z.rng().mag());return ((a*a)*(wt+alias)).sum()/N
 def safe_sqrt(z):
     x=float(z.mag());return Ball(upward(np.sqrt(x))+1e-280)
 def hull(x,y):
@@ -35,14 +35,14 @@ class Fields:
     def __init__(self,path,N,cs):
         d=np.load(path);self.h=d['u'];self.F=d['flux'];self.grid=d['grid'];self.orders=list(d['orders'])
         self.base={};self.N=N
-        if self.h.shape[2]>65 or self.F.shape[2]>145 or N!=4096:raise ValueError('angular degree or quadrature')
+        if self.h.shape[2]>65 or self.F.shape[2]>145 or N not in (2048,4096):raise ValueError('angular degree or quadrature')
         self.b=[basis(self.h.shape[2]-1,N,cs,3),basis(self.F.shape[2]-1,N,cs,2)]
         for v in (self.h,self.F):
             if not np.array_equal(v[1:,0],v[:-1,-1]):raise ValueError('discontinuous flux or trial')
             if np.any(v[-1,-1]):raise ValueError('nonzero far trace')
         h=self.h[0,0];e=np.zeros_like(h)
         for k,j in enumerate(self.orders):e[j,k]=1
-        if not np.array_equal(h,e):raise ValueError('wrong near trace')
+        if not np.array_equal(h,d['boundary'] if 'boundary' in d else e):raise ValueError('wrong near trace')
         self.pi=-1
     def init(self,i,ids):
         if i==self.pi:return
@@ -100,12 +100,21 @@ def enclose(AF,trial,ids,i,j,row,l,r,side,root,energy):
     alpha=(ep(eta*x)-1)/eta;beta=Ball((2.490001,4.300001)[side])*Ball((2.490001,4.300001)[side])*(ep(x)-1)
     lbound=safe_sqrt(Ball(24.10001)*Ball((1.000021,6.80001)[side])*Ball(min(float(alpha.mag()),float(beta.mag()))))
     price=[];h_norm=[];N=AF.N;weight=Ball(2.51)
+    # Numerator degrees for E,R and signed energy are at most 162,552,518.
+    # For N=2048, exp(-.044*(2048-1104))<1e-18.
+    # Positive lower bounds also hold on the complex y strip, uniformly in time.
+    ji=J.rng().recip();ja=mag(ji);j2=ja*ja;j4=j2*j2
+    aliasR=1e-25 if N==4096 else (Ball(6.4e-11)*j4*j4).mag()
+    aliasS=1e-25 if N==4096 else (Ball(1e-24)*j2).mag()
+    fmi=Ball((2.490001,4.300001)[side])
+    mtrace=safe_sqrt(Ball(51.500001)*Ball((1.000021,6.80001)[side])*ep(x)*
+                     Ball(min(float(ep(2*zeta*x).mag()),float((fmi*fmi).mag()))))
     for h,dh,ha,haa,P,dtP,Pa in fields:
         E=-C*dh+orient*M*ha-P;G=-orient*M*P-k*T*ha
         Ga=-orient*(Ma*P+M*Pa)-k*(Ta*ha+T*haa)
         R=C*C*((dtP+orient*u*P)*T-1.5*orient*Tt*P)+C*T*Ga-(Ca*T+1.5*C*Ta)*G+J*C*C*(2*k*T+3*f)*h
-        s=safe_sqrt(weighted_square(E,sweight,N));s0=safe_sqrt(weighted_square(E,sw0,N))
-        b=safe_sqrt(weighted_square(R,rweight,N))
+        s=safe_sqrt(weighted_square(E,sweight,N,aliasS));s0=safe_sqrt(weighted_square(E,sw0,N,aliasS))
+        b=safe_sqrt(weighted_square(R,rweight,N,aliasR))
         norm=lambda v:safe_sqrt(weight*real_rms(v,N))
         nh,nt,na,naa=[norm(v) for v in (h,dh,ha,haa)]
         # P is the stored numerator. The common physical flux is P*sqrt(J)/T^(3/2).
@@ -115,7 +124,7 @@ def enclose(AF,trial,ids,i,j,row,l,r,side,root,energy):
         ds=4.503e-9*nt+2.385e-9*na
         dr=.000260949*np0+1.023e-8*npa+.000602441*na+2.127e-8*naa+5.175e-7*nh
         s=s*1.000000109+4.898*ds
-        price.append((s*s,lbound*(b+dr+zeta*(s0+ds))))
+        price.append((s*s,lbound*(b+dr+zeta*(s0+ds)),mtrace*(b+dr+zeta*(s0+ds))))
         h_norm.append((nh,nt,na))
     energies=[];dx=Ball(r)-Ball(l)
     if energy:
@@ -125,14 +134,14 @@ def enclose(AF,trial,ids,i,j,row,l,r,side,root,energy):
             for ib in range(ia,len(fields)):
                 g,dg,ga,*_=fields[ib]
                 n= -C*C*T*dh*dg+orient*M*C*T*(dh*ga+ha*dg)-(M*M+k*T)*T*ha*ga-J*C*(2*k*T+3*f)*h*g
-                value=(n*ww).mean(N).integral(dx);tail=safe_sqrt(real_rms(n,N))*1e-25
+                value=(n*ww).mean(N).integral(dx);tail=safe_sqrt(real_rms(n,N))*(1e-25 if N==4096 else 1e-17)
                 hu,ht,ha0=h_norm[ia];gu,gt,ga0=h_norm[ib]
                 fee=4.503e-9*ht*gt+2.385e-9*(ht*ga0+ha0*gt)+5.152e-8*ha0*ga0+5.175e-7*hu*gu
                 plus=(dx*(fee+tail)).mag();energies.append(Ball(value.c,value.r+plus+abs(value.c)*1e-15+1e-280))
     return price,energies
 
 def run(args):
-    if args.nodes!=4096:raise ValueError('alias budget fixed to 4096')
+    if args.nodes not in (2048,4096):raise ValueError('alias budget requires 2048 or 4096')
     rows=sorted([json.loads(s) for s in args.metric.read_text().splitlines()],key=lambda x:x['l'])
     if any(a['r']!=b['l'] for a,b in zip(rows,rows[1:])):raise ValueError('metric gap')
     cs=root_table(args.nodes);Z=Scalar(args.data/'meta.json',args.data/'jets.bin')
@@ -148,7 +157,7 @@ def run(args):
     indices=[T.orders.index(j) for j in args.orders]
     def enc(b):return [float(b.c),float(b.r)]
     done=min(args.stop or len(points)-1,len(points)-1);begin=args.start
-    sums=[[Ball(0.),Ball(0.)] for j in indices]
+    sums=[[Ball(0.),Ball(0.),Ball(0.)] for j in indices]
     energies=[Ball(0.) for _ in range(len(indices)*(len(indices)+1)//2)]
     for n in range(begin,done):
         a,b=points[n:n+2];i=Z.times.searchsorted(a,'right')-1
@@ -170,7 +179,7 @@ def run(args):
             eacc=[hull(e,Ball(0.)) for e in eacc]
         dt=Ball(b)-Ball(a)
         for j in range(len(indices)):
-            for h in (0,1):sums[j][h]=sums[j][h]+dt*acc[j][h]
+            for h in (0,1,2):sums[j][h]=sums[j][h]+dt*acc[j][h]
         energies=[x+y for x,y in zip(energies,eacc)]
         if (n+1)%100==0:print('closed cap cells',side,n+1,'/',done,flush=True)
     out=dict(side=side,orders=args.orders,angularNodes=args.nodes,totalCells=len(points)-1,closedCells=[begin,done],
