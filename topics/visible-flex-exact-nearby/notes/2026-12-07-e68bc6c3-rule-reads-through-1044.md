@@ -124,3 +124,13 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 
 | 2026-12-07T22:47:13.679431+00:00 | root R587发布前实际pull --rebase，两规同 | d89c496b58a5f4d93b5d51c1c8887eb2952e5749 |
 | 22:43:29.781655155 | amplitude实际pull及双规，均同 | 7ded82465811b9741cdd8a9c2b012411cb367e6a |
+
+| 2026-12-07T23:07:05.770067+00:00 | root R588发布前实际pull --rebase，两规同 | a9749a5140a9b0e58121e9a2cd250c00a57ce75c |
+| 22:45:34.874780916 | global实际pull及双README，均同 | 920ee81c5131d9fd9308f846ab88669a0db9cd16 |
+| 22:44:18.562006664 | matching实际pull及双README，均同 | 0da315930d1f13340e56a76463a5e3162e037538 |
+| 22:45:51.863856 | matching实际pull及双README，均同 | 61a445b55ea3bb087cbc75d77667c7ddd0c1a906 |
+| 22:57:07.124777 | matching实际pull及双README，均同 | c48be1dc89aeca1f4256b7a2bffe6f84b992be01 |
+| 22:59:12.174515833 | global实际pull及双README，均同 | ad577d2ff9660e29ed8b24cffdd6b4257e889f2f |
+| 23:00:57.666599625 | amplitude实际pull及双README，均同 | accebbb0f39ede0f4e4ca243f820214a13b796e9 |
+| 22:44:28.038343081 | amplitude六阶实际CI实际pull及双README，均同 | 18f73cfe9148072916eadae6cfd4f37a2f58b614 |
+| 23:02:34.994840165 | global实际pull及双README，均同 | 243505bb36007b27308de60e33c912373d254c8e |

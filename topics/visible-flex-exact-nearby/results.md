@@ -84,3 +84,6 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 - **R586 已证明**：[两不同Fourier截口的完整混帽](results/R586-complete-mixed-cap-blocks-with-two-different-fourier-cuts.md)。同一R580原两帽、真握及全部中转；正form/纯径全因式分解、moment和principal在√(HL)定价、angular两交叉项保留。双向H2^42↔L2^15/16/18全帽和<.906302767/.580850851/.346542854。22:44修正原§5漏计高阶：R578可至16阶，撤11/3逆向外推，直接取已存低截止证书并仅正向1/3；已知Q160径项原位替换，R585不受影响。
 
 - **R587 已证明**：[七个较低实际Fourier截口的完整物理两帽](results/R587-complete-physical-caps-at-seven-lower-fourier-cuts.md)。同R580原点、全部中转与真握；R578真实已存径向容器仅正向1/3，J32768/57344/65536双帽和<66.762839378/51.373845142/21.169163086。七点含四非dyadic，源核12blob及5182B精确短回执。
+
+- **R588 已证明控制价格／条件旋数面**：[同原R497的全47材料紧支控制与真实旋数端点](results/R588-forty-seven-material-control-and-true-rotation-faces.md)。ξ≤3e−7全L变化<4.807519481e−7、unit控制列变化<1.361487164e−11、逆<232592；真实平滑d1积分范数与三测试行完整付。C47<31.509222160，实际全径tube E3.8e−11及R567全部脚图门若成立，则ξ±3e−7严格夹旋数并给97维degree。未把条件tube列为已成。
+- R584最新23766cf5：同场五投影全高逆<4.086425、余>.28182545，有限幅值43864；实际有限Schur仍待。
