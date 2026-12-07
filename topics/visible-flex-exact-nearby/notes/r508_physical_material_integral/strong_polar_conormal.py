@@ -110,8 +110,9 @@ def cell(AF,T,i,j,row,l,r,root,sg,projected=None):
         ans.append(err)
     return ans,absolute
 
-def trace_fees(AF,T,root,sg,row,receipt,projected=None):
-    l,r=lo(root),hi(root);i=AF.Z.times.searchsorted(l,'right')-1
+def trace_fees(AF,T,root,sg,row,receipt,projected=None,bounds=None):
+    l,r=(lo(root),hi(root)) if bounds is None else bounds
+    i=AF.Z.times.searchsorted(l,'right')-1
     if r>AF.Z.times[i+1]:raise ValueError('scalar split at the turning point')
     u,k,w=metric(row,l,r);J=w*w
     v,a,aa,_,p,pa,_,_=scalar_at(AF,i,l,r,sg==1)
@@ -179,9 +180,18 @@ def run(args):
         for j,x in enumerate(obs):sums[j]+=Ball(x)*(Ball(r)-Ball(l))
         mask=obs>peak;peak_cell[mask]=n;peak=np.maximum(peak,obs)
         if (n+1)%400==0:print('strong cells',side,n+1,'/',len(points)-1,flush=True)
-    jroot=left.searchsorted(lo(root),'right')-1
-    if rows[jroot]['r']<hi(root):raise ValueError('metric split at the turn')
-    target=np.load(args.incident);edge,tail=trace_fees(AF,T,root,sg,rows[jroot],target,projected)
+    print(json.dumps(dict(side=side,throughAllVolumeCells=len(points)-1,volume=[hi(x) for x in sums])),flush=True)
+    target=np.load(args.incident)
+    a,b=lo(root),hi(root)
+    cuts=np.unique(np.r_[a,b,left[(left>a)&(left<b)],Z.times[(Z.times>a)&(Z.times<b)]])
+    edge=[Ball(0.) for _ in sums];tail=[[Ball(0.) for _ in range(3)] for _ in sums]
+    for l,r in zip(cuts,cuts[1:]):
+        jr=left.searchsorted(l,'right')-1
+        if jr<0 or r>rows[jr]['r']:raise ValueError('uncovered turning piece')
+        one,ht=trace_fees(AF,T,Ball.endpoints(l,r),sg,rows[jr],target,projected,bounds=(l,r))
+        for col in range(len(sums)):
+            edge[col]=Ball(max(hi(edge[col]),hi(one[col])))
+            tail[col]=[Ball(max(hi(x),hi(y))) for x,y in zip(tail[col],ht[col])]
     Jsum=[Ball(0.) for _ in args.orders]
     for j in range(1,len(T.grid)):
         dl=Ball(T.grid[j])-Ball(T.grid[j-1])
