@@ -61,3 +61,28 @@ At every other finite place the quadratic character of \(M\) is unramified, so t
 If \(t\) is odd, at least one of the two explicitly specified rational curves has sign \(+1\). For that curve every \(Y_H\) is divisible by \(p^a\) in \(E(H)\). Indeed the usual action of complex conjugation on the traced CM isogeny is the Fricke involution up to ideal-class permutation: its action on the modular quotient is multiplication by \(-w(E)\), up to a cuspidal torsion translation. That translation has order prime to \(p\) since \(E(H)[p]=0\). Now (1) gives the asserted divisibility, as \(p\) is odd. Equivalently the same implication for an infinite \(Y_H\) follows from Gross–Zagier: nonvanishing of the first derivative over \(H\) and the factorization into the two rational twists give analytic rank zero over \(\mathbf Q\) for the sign \(+1\) curve, and hence rank zero there by Gross–Zagier–Kolyvagin. Formula (1) and the strict local conclusions also apply when \(t\) is even.
 
 These conclusions specify actual Heegner points on the original twist, including cases in which the two-division cubic field or the numerator support is large. A uniform nondivisibility theorem for these particular Heegner points at a strict place has not been obtained.
+
+## 6. Which pole can detect a failure of local divisibility?
+
+At an odd pole \(q\mid uv\) the Heegner hypothesis gives \(H_w=\mathbf Q_q\). Up to a rational torsion translation, a basic Heegner point specializes to the identity component. This is the geometric reduction statement in Jetchev, *Global divisibility of Heegner points and Tamagawa numbers*, Compositio Math. 144 (2008), §4.3.1, Lemma 4.2, extracted there from Gross–Zagier, III.1 and III.3. Tracing from the unramified class field preserves the identity component. The rational torsion translation is \(p\)-divisible, by the scalar calculation above. The separate global Tamagawa theorem in that paper assumes surjectivity of the residual representation and \(p\nmid 2N_E\); the local tests here use the geometric lemma only. [Jetchev, pp. 819–820](https://doi.org/10.1112/S0010437X08003497).
+
+When \(v_q(uv)\) is odd the additive group and the component group both have order prime to \(p\). When it is even, let \(\delta_q=1\) for split multiplicative reduction of \(E\) and \(-1\) for nonsplit. The smooth reduction has order \(q-\delta_q\). Consequently the local condition on a basic Heegner point is automatic at poles with \(\delta_q\ne\chi_M(q)\), since \(q\equiv\chi_M(q)\bmod P\). When both signs are positive the split component group itself has order divisible by \(P\), since \(-v_q(J)=2v_q(uv)\). For both signs negative the smooth group has order divisible by \(P\) and the rational component group has order at most two.
+
+In particular consider \(uv\) square, \(W=U\), and every \(q\mid uv\) inert in \(M\). Then \(E\) is rationally isomorphic to \(C^{(-1)}\). Write \(t_0\) for the member of \(\{u,v\}\) that is a unit at \(q\). The reduced short equation is
+\[
+ y^2=(x+t_0^2)^2(x-2t_0^2).
+\]
+Its tangent directions at the node are \(\pm t_0\sqrt{-3}\). All poles therefore have nonsplit multiplicative reduction. At all other finite places the curve is potentially good, so every rational Tamagawa number of \(E\) is prime to \(p\). Multiplication by two sends \(Y_H\) into the smooth subgroup at the pole. For its reduced point put \(d=y/(x+t_0^2)\) and
+\[
+ z_q=\frac{d+t_0\sqrt{-3}}{d-t_0\sqrt{-3}}
+       \quad\in\ker(\mathbf F_{q^2}^{\times}\longrightarrow
+                         \mathbf F_q^\times),
+ \qquad z_q(O)=1 ,
+\]
+where the arrow is the norm. This parametrization identifies the smooth group with the cyclic norm-one torus. The formal reduction kernel and the component group are prime to \(p\) in the sense of \(p\)-divisibility. Formula (2) is thus equivalent in this case to the concrete equality
+\[
+ z_q^{(q+1)/p^a}=1 .
+\]
+Changing the square root inverts \(z_q\) and preserves the test. This gives an actual reduction test on any specified basic Heegner point and includes the branch with completely \(p\)-prime Tamagawa product. Establishing a violation on all original curves in that branch would require an additional nondivisibility input.
+
+For \(W=V\), \(uv\) square and \(u,v>1\), the inverse twist is \(E=C\). The two original independent rational points give rank at least two. Gross–Zagier–Kolyvagin then forces every such basic Heegner point on this curve to be torsion, and \(E(H)[p]=0\) makes these tests automatic on this member of the pair.
