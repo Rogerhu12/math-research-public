@@ -41,7 +41,7 @@ with tempfile.TemporaryDirectory() as dn:
     val=tuple((x['zThirdUpper']+1e-8)*(1+1e-8) for x in third)
     (py/'projected_aligned_phase.py').write_text(change((ROOT/'projected_aligned_phase.py').read_text(),[
        ('(.006914,.015769)',repr(val)),('.0004/W','.0010/W'),('.0004.', '.0010.'),('4.0e-10','4.6e-10'),('4e-10','4.6e-10')]))
-    aligned=json.loads(run([sys.executable,str(py/'projected_aligned_phase.py'),str(out),str(physical),'384']))
+    aligned=json.loads(run([sys.executable,str(py/'projected_aligned_phase.py'),str(out),str(physical),'512']))
     common=json.loads((out/'exterior-result.json').read_text())
     # Use the unchanged direct pointwise radius bound at the moving outer
     # edge in the original Python certificate. This is coarser than the
