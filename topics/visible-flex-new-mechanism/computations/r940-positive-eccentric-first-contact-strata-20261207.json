@@ -1,0 +1,10 @@
+{
+  "world": 47750499099,
+  "first_pass": 47751660654,
+  "previous_unresolved": 41505,
+  "new_source": {
+    "commit_sha": "20bde52af3c446e14bc635616b484ecc8e963724",
+    "content_sha": "9456aa005b9055ce60e240790c26b1fa8f512838"
+  },
+  "sectors": 8
+}
