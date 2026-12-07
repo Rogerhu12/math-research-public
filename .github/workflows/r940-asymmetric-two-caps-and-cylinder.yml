@@ -1,0 +1,29 @@
+name: Both unequal caps and finite cylinder
+on:
+  push:
+    paths: ['topics/visible-flex-new-mechanism/computations/run-asymmetric-true-cylinder-two-caps-20261207.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Replay the directed reference and cylinder certificate
+        run: node topics/visible-flex-new-mechanism/scripts/r940_certify_two_unequal_round_caps_two_mixed_shoulders_and_a_finite_isometric_cylinder.js
+      - name: Fit two physical cap-and-shoulder disks including both focal signs
+        run: python topics/visible-flex-new-mechanism/scripts/r940_fit_both_complete_unequal_positive_caps_to_the_actual_edges_of_the_finite_developable_cylinder.py --out artifacts
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: all-physical-six-jets-on-both-unequal-caps
+          path: artifacts/
