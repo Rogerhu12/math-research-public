@@ -70,10 +70,12 @@ class RadialReachScreen:
         # A fixed number of source rows. Each uses its largest necessary violation.
         # The objective does not change its normalization as the near-pair list changes.
         source=np.r_[i,j];target_index=np.r_[j,i];values=np.r_[violation,violation]
-        order=np.argsort(values,kind="stable")
-        best=np.full(n,-1,dtype=int)
-        best[source[order]]=order
-        used=np.where(best>=0)[0];edge=best[used];b=target_index[edge]
+        maximum=np.zeros(n)
+        np.maximum.at(maximum,source,values)
+        active=(values==maximum[source])&(values>0)
+        best=np.full(n,len(values),dtype=int)
+        np.minimum.at(best,source[active],np.flatnonzero(active))
+        used=np.where(best<len(values))[0];edge=best[used];b=target_index[edge]
         residual=values[edge]
         value=.5*float(weight)*np.sum(residual**2)/n
         report["maximum_radial_chord_violation"]=float(residual.max(initial=0.))
