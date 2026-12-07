@@ -26,6 +26,8 @@ R2088首写98a92707于08:19:16 CAS/UNKNOWN失败，即上述08:19实双pull；�
 
 ## 最新正式结果
 
+- **R2091：原p可见方向的四分之五判别式指数**：[R2091](results/R2091-the-original-visible-inertia-direction-and-the-five-fourths-discriminant-bound.md)。原K=k₂、θp三歧，c=−δ(p−1)/4mod3，A_c只计原旋转与二挠角在惯性上同为c方向的正活动q≠p。全有理√D A_c≤p^{1−ε}迫整，且D^{5/4}A_c>p^{1−ε}；无二处条件，另一方向可任大。六Weyl格递降付所有余特征，GHS自相关在同一复尖选真κ多项式幅，固定κ的纯下降Hecke列配对/Gram有效秩付复端。旧3/2被同稿5/4包含，R2083二消向不同，不混选。
+
 - **R2090：原二号四次尺度与全部异商深度乘积**：[R2090](results/R2090-the-fourth-power-two-division-discriminant-and-all-eligible-cartan-depths.md)。k非平且非Q(i)、T=k(i)、D=|disc k|；任原K不含于T有Π_K²≲D^{1/2+ε}，所有有理J。更强同一相容符号s的P_s²同界，全部eligible最高层总积P_elig²≲D^{1+ε}。真T分裂偶二挠Frob迹非零；四Burgess卷积和保留同一Siegel留数的短块Tate筛支付所有q+1污染，常数无效。D的≥5根基精确B·sf(den J)，不含三活动积；K⊂k(i)及大D仍留。
 
 - **R2089**：[有效纯三次四次接触](results/R2089-effective-fourth-power-contact-from-the-original-pure-cubic-ideal-lattice.md)。K=M、非cube，A全部正负三活动；A≤Π_M^η迫B≥Π_M^{4−ε}，η与常数有效，全分母。真正b₀导子、3D单位扇区短和、Stark三重留数与原四循环全层迹均核。5mod12旧支不重计；A<p时θp平不能接R2087。成功60bb695a33ebe9b08876e1832afcf732b1dde3e9，blob70508f572ff8c7a6e27adb85d95a6a1c8a83e029。
@@ -40,6 +42,8 @@ R2085二处好SS扭且裸θ₂,θp均野的D5/6 f>p1/3窗口被R2087相关范围
 R2084原ξ二位a=0、全部rat p11mod24及准确原反向素(q/p)测试；R2083共同K的二消向A*有整数D5/4A*近p/allrat两阈值；R2082有理cube双号S近平方整性、p1mod4原D_K四次及u23任分母原族；更早全部量词见档/open/GAPS。
 R2052旧平方分母Hilbert恒等(3,J−1728)₂=(3,J−1728)₃已迫t₂20mod32且v₃J≥6的消费者窗口为空；一般s_T/普通Frob独立有效，R2084不受影响。该旧空支更正不另计结果。
 
+R2090成功2099abb060dc15def593de72692b2c604bb13e12，逐字核blobfb76be4f28c9dc151652ce32d630c9d24d51f124。
+
 ## 当前已读待正式与正在验证
 
 1. **height a676445e21c501023f4da13acb8eb751cb920eb5**，blob98404a5b7505d28a52ed6271a97b100fd81e97f0，
@@ -47,11 +51,7 @@ notes/2026-12-07-independent-weyl-translates-and-the-original-forward-cubic-cond
 root全文已读；固定μ6/μ12全嵌入格极大点递降给任char q>p+1 Weyl独立；同一无二标完整3p尖。
 K=M、3∤vpJ、指定forward Ω₃非平给Q_poleQ_forward近p全部rat，另一向可任大；原p型g非平及复端尚须最后汇总登记。
 
-2. **kummer481581865b9529d535151414a87f0403d2647e50**，blobdeb2c707bb0bede28c0b1c5c9fe525dabadc704f，
-notes/2026-12-07-the-visible-inertia-direction-in-the-original-two-division-comparison.md。
-root全文已读；K=k、θp三歧，c=−δ(p−1)/4mod3，A_c取真在p可见方向。
-√D A_c近p迫整，D5/4 A_c近p全rat排；另一向不限。旧3/2由§5真正descending列Gram改善，非另一个结果。
-height独审§5通过。root直接读GHS同作者arxiv0808.1495的I.1和nonsplit全权定义，2/√p已核；正式版文字IV-B.1已读，扫描图因终端502未声称已看。复端先同一cusp选κ多项式幅、再固定κ做Hecke列，不拼不同型。
+2. **R2091正式**：481581865b9529d535151414a87f0403d2647e50/blobdeb2c707bb0bede28c0b1c5c9fe525dabadc704f。root全文核，height全§5独核。真p可见方向A_c的D5/4全rat窗，无二条件；六Weyl模q与GHS复幅分开，固定κ纯下降Gram用真有序碰撞对，无h_a额外乘数。原3/2被包含。
 
 3. **global1d388f10cb2e6369a79705f9de4a8462007708c7**，blobbd9290f7e3c79defc0fadf99f1596b13c6c5812c，
 notes/2026-12-07-a-short-positive-numerator-witness-over-the-varying-two-division-sign-field.md，

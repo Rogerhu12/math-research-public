@@ -298,3 +298,12 @@ R2089已成功60bb695a33ebe9b08876e1832afcf732b1dde3e9，逐字核blob70508f572f
 
 2026-12-07 08:29:12 UTC公库实际git pull --rebase成功HEAD46e849cda18e3c8664148690551a7a6a37571bf8（从dd5a3f92快进），08:29:20私库成功HEADe5ea59ec07afc2f00519c0424193092f5f42a286；现有只读run47758374113新job146498913154，root已亲读完整日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull不晚于09:29 UTC。
 本次立即覆盖R2090首写b0bfb827022e0dcfb9d1585831b1e8f557008c22于08:28:56的CAS/UNKNOWN，及height08:28:55单note409；代理CLI502失败未算pull。根亲核新真实日志后从fresh tree重建。GHS正式PDF扫描web仅有占位、本地读取502；root改直接读同作者arxiv0808.1495全文I.1的2/√p与nonsplit全权定义，不称已看扫描。
+
+
+## 2026-12-07 — R2091：原p可见方向的D四分之五窗
+
+- **R2091：原p可见方向的四分之五判别式指数**：[R2091](results/R2091-the-original-visible-inertia-direction-and-the-five-fourths-discriminant-bound.md)。原K=k₂、θp三歧，c=−δ(p−1)/4mod3，A_c只计原旋转与二挠角在惯性上同为c方向的正活动q≠p。全有理√D A_c≤p^{1−ε}迫整，且D^{5/4}A_c>p^{1−ε}；无二处条件，另一方向可任大。六Weyl格递降付所有余特征，GHS自相关在同一复尖选真κ多项式幅，固定κ的纯下降Hecke列配对/Gram有效秩付复端。旧3/2被同稿5/4包含，R2083二消向不同，不混选。
+
+48158186/blob deb2c707全文根审，含140d80旧§1–4与新§5。固定六Weyl格长下降在每个余特征上直接证独立，root未用复Gram代模q。复幅独立使用GHS同作者arxiv0808.1495 I.1原式2/√p及nonsplit全权定义；正式版IV-B.1文字已核，本地扫描因502未称已看。Hilbert–Schmidtδ0=I/√p、六项交叉总60/√p、同一复尖先选κ的多项式幅均核。纯下降列的两个水平标量真Ω(𝔯)+Ω⁻¹(𝔯)，双方唯一上升恢复使C_rs是候选有序对而非遗漏多重的轴数；含非中心自比较。Gram非对角平方付S R^{3/2}，有效秩R/logp，联合实角色域、反射消挠与原整高度接通。height独审§5全过程、global独审原方向及复端。较弱3/2包含不另计，R2083异二处选向不可混。
+
+R2090已成功2099abb060dc15def593de72692b2c604bb13e12，逐字核blobfb76be4f28c9dc151652ce32d630c9d24d51f124。其08:28失败与08:29实际双pull恢复已记录。下一步审原θp平的PS双Fourier稿和K=M同一forward两三处类型合并，尚未核完不计覆盖。
