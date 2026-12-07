@@ -536,7 +536,11 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 | .8 mm软指 | 同步/自由整圈每指峰9.98628，合矩峰.282179/.282207。 |
 | .8 mm固定 | 同步至125°，每指峰21.39242（105°），上/下/合矩绝对峰−.273832/−.244302/−.518134（120°）。自由去70/75/80°每指21.20731/21.39266/21.35478，局部力峰在75°，上矩峰+.518117（60°）。 |
 
-[604控载荷](results/source_receipts/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json) · [219点图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
+[604控载荷](results/source_receipts/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json) · [早期219点图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
+
+![16种握法在604个已接受高阶控制中的腰部每指开力峰、上极矩峰与端部每指切向力；方框标完整往返，其余为已算段的采样峰](results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.png)
+
+[五载荷、有号峰值、峰角及去返的CSV](results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.csv) · [图与原数来源](results/source_receipts/measured_604_grip_load_figure_sources_4f20805d.json)。图按各自已算路径取峰，0.8 mm软指270°另行细化后的9.6495 N及265°／275°邻角不并入此圈峰。
 
 ![0.8 mm软指、双极同步的145个真实控制，按去返次序给出手力、分矩、瓣幅、能量和三面源点峰](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png)
 
@@ -572,7 +576,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 | .8 mm固定/自由50° | 1869 | 正权8阶6.77916511×10⁻⁴未驻 | 已受9步，每指13.063083/13.063187 N、上矩+.406948291 N·m；i9全步拒后，缩步360/2218。 [场与游标][q151-9] |
 | .8 mm软/自由270° | 3023 | G5/4096、G3/4096、G5/8192均过（2.499×10⁻⁶、2.363×10⁻⁶、1.159×10⁻⁵）；旧2048未过 | 每指9.64950/9.64944 N、幅比.089433。两独立源30项非零量差≤.004093%，8192角源15项最大差6.578×10⁻⁸%；三近零矩绝差0。34面网量与14项非零相邻空间量均过2%。275°加载／265°局卸待实算。 [三套材料源及同场面网](results/runs/47865030423/extension-1-H080-soft-free270-complete-the-remaining-806-angular-source-tiles/output/actual_H080_soft_free270_G5_8192_at_the_accepted_3023_field.json) |
 | .8 mm软/同步90° | 646（644壳＋两簧） | 四材料规则均过，最大1.50102132×10⁻⁵ | 16步末场每指9.98132206/9.98132233 N，幅比.110764885；外压/内拉1.250979%/1.167613%。44源量、34面网量均过2%，近零矩按绝差。旧639→651中/外/内峰空间超差保留。372的新649允许方向已受7步，正权8阶余力.0104083仍未驻，未得新面峰。[372实场](results/runs/47841377866/extension-1-H080-soft-sync90-continue-the-signed-three-column-curvature-basis/output/actual_H080_soft_sync90_curvature_at_both_signed_surface_extrema.json) [同场四源与三面网](results/source_receipts/H080_soft_sync90_four_material_rules_and_three_face_grids_after_16_corrections_4f20805d.json) |
-| .8 mm固定/同步返310° | 3599 | G5/4096为2.6974842×10⁻⁴未驻 | 已受2步，每指13.270745/13.265596 N、合矩−.404364564 N·m。i2候选已保存，暂无新独立终场源或面网；其游标由434纯读原档。 [实场](results/runs/47857640807/extension-1-H080-fixed-sync-return310-resume-current-3599-trial-after-254-tiles/output/actual_return310_4096_correction_and_final_sources.json) |
+| .8 mm固定/同步返310° | 3599 | G5/4096为2.6974842×10⁻⁴未驻 | 已受2步，每指13.270745/13.265596 N、合矩−.404364564 N·m。434实读i2的α1试场2011/2218块，余207；435先接原候选，再给新方向使用细自然Gram。暂无新终场源或面网。 [实场与游标](results/runs/47914206687/extension-1-read-H080-fixed-sync-return310-after-the-381-saved-material-search/output/current_H080_sync310_material_state_and_search.json) |
 
 .4 mm软指270°新增至2453方向后，原形嵌入场余力.01406583，尚无受理新步。首方向缩步已1826/2218块，余392；暂无新源或面峰替换上表。 [新增空间实测](results/runs/47872223732/extension-1-read-H040-soft-free270-last-accepted-curvature-field-and-material-progress/output/actual_H040_soft_free270_2453_accepted_field_and_material_tile_cursors.json)
 

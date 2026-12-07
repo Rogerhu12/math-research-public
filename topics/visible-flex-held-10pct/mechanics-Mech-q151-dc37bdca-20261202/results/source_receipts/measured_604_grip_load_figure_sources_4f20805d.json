@@ -1,0 +1,76 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "operation": "Local rendering of the already accepted604-control inventory; zero new shell solves or material integrations.",
+  "script": {
+    "path": "scripts/plot_measured_opening_loads_and_upper_pole_torque_on_sixteen_grip_paths_4f20805d.py",
+    "original_commit": "d7dc06e3a515fc5b8140324e6a0ebd5e4de6911c",
+    "bytes": 10223,
+    "sha256": "f5b08fce5c1ca5e579dd7d1e9e8d240767031946362947ecb32a34c6f362b342"
+  },
+  "parameters": {
+    "path": "parameters/plot_measured_opening_loads_and_upper_pole_torque_on_sixteen_grip_paths_4f20805d.json",
+    "bytes": 1168,
+    "sha256": "5aee8fc2091093d4eade13f07075cfd6f902b3c67fbf6c44ec18c5feea0a5e5b"
+  },
+  "inputs": [
+    {
+      "ref": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_599_controls_4f20805d.json",
+      "bytes": 31532,
+      "sha256": "ec4169ddc2390b860140834250b193981a4687e4a7d44fda1c0d0583c067580f"
+    },
+    {
+      "ref": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_600_controls_4f20805d.json",
+      "bytes": 5531,
+      "sha256": "c6c9cb5ecd7a0fbea14ed5b8af46e3c29e84c689a1287a59c21517c4dc9c4e21"
+    },
+    {
+      "ref": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.json",
+      "bytes": 10484,
+      "sha256": "4016c839334f7775711b0e702191b4ec297a6853ccee69c40634ee1ccedf84f4"
+    },
+    {
+      "ref": "92855493ed3fa8040504c20d900267cd6a7699ae",
+      "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json",
+      "bytes": 9343,
+      "sha256": "f1344bd5481d78b5f11e750df8db3a9af61ee5d415b1cb9ecfa7520e71da7295"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.csv",
+      "bytes": 14759,
+      "sha256": "bafa24fba5a9ab4d63d1751e718446ec63810b7aa7cd84cf4fe996d095465e59"
+    },
+    {
+      "path": "results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.json",
+      "bytes": 3207,
+      "sha256": "28641ee5a675233548952f928efb1e6915b9a5b41c20bf12cf890097b7583637"
+    },
+    {
+      "path": "results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.png",
+      "bytes": 32408,
+      "sha256": "6a034db0ab276d8ce0b3832a10536c8189a67fb15d441fdce5cd4ebd1dc73d94"
+    }
+  ],
+  "validation": {
+    "case_count": 16,
+    "accepted_controls": 604,
+    "complete_case_count": 2,
+    "prefix_case_count": 14,
+    "compared_original_load_fields": 480,
+    "load_fields_exactly_equal": true,
+    "tangential_force_conversions": 16,
+    "lever_radius_m": 0.01,
+    "formula": "abs(upper_torque_Nm)/(2*0.01 m)",
+    "image_dimensions_px": [
+      1192,
+      577
+    ],
+    "visual_inspection": "Both panels, labels, outlines and captions read without clipping.",
+    "neighbor_265_275_included": false,
+    "maximum_scope": "Sampled extrema on each stated numerical first path; unfinished prefix extrema are lower bounds for completions of that same path."
+  }
+}

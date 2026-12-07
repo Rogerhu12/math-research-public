@@ -1,37 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "434: finish the same H060 fixed-free80 paired 8192 material trial from its verified 3333/4436 gradient and work cursors; independently read the actual completed381 fixed-sync return310 archive without new physical integration.",
+  "purpose": "435: finish the same H080 fixed synchronous return310 trial at its verified 2011/2218 material cursor, then use the measured three-column natural Gram only for new search proposals. Existing physical jobs continue independently.",
   "jobs": [
     {
-      "name": "H060-fixed-free80-resume-the-paired-8192-trial-after-3333-material-tiles",
-      "script": "contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+      "name": "H080-fixed-sync-return310-finish-2011-tiles-before-fine-Gram-proposals",
+      "script": "contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
       "args": [
         "--request",
-        "{task}/parameters/contact_H060_fixed_free80_resume_the_paired_8192_trial_after_3333_material_tiles_4f20805d.json",
-        "--request-sha",
-        "8bba37b7c508db856c83953c69821e2a80d778ba4f010822e10a9169d13ffa09",
+        "{task}/parameters/contact_H080_fixed_sync_return310_finish_the_2011_tile_original_trial_then_registered_three_column_gram_4f20805d.json",
+        "--request-sha256",
+        "91e5c05c046457d9c5b6684c602fcaf7299ce65e24c0f34835cd9de74a53e391",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "read-H080-fixed-sync-return310-after-the-381-saved-material-search",
-      "script": "read_H080_fixed_sync_return310_material_sources_and_search_after_the_measured_restart_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_fixed_sync_return310_material_sources_and_search_after_the_381_measured_restart_4f20805d.json",
-        "--plan-sha256",
-        "d1234688dc3de980e449c0d0ab312a67a58bdb50e403c5290c16b58cc87a95d9",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

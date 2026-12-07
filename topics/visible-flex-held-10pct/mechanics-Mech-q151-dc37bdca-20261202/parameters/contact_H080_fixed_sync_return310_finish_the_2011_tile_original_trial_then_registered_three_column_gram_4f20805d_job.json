@@ -1,0 +1,22 @@
+{
+  "name": "H080-fixed-sync-return310-finish-2011-tiles-before-fine-Gram-proposals",
+  "script": "contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/contact_H080_fixed_sync_return310_finish_the_2011_tile_original_trial_then_registered_three_column_gram_4f20805d.json",
+    "--request-sha256",
+    "91e5c05c046457d9c5b6684c602fcaf7299ce65e24c0f34835cd9de74a53e391",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
