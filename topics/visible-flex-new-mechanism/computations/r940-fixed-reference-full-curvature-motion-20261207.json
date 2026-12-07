@@ -1,0 +1,10 @@
+{
+  "reference": "fixed relative box-spline C4 from 1bdff8fee83846b84b234687e8c8048b866297ff",
+  "source": "1990cedf112321f18943f862cb4af3db3120f3f5",
+  "direction": "native angle increases, no ambient rotation",
+  "Pmax": 3.999,
+  "reach": 0.814,
+  "meshed_foot_error": 0.000326,
+  "integer_work_run": 47774405506,
+  "native_bank_run": 47759615833
+}
