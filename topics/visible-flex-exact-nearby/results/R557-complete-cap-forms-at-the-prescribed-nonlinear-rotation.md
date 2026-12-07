@@ -467,3 +467,36 @@ R556-positive-collar-metric.mjs,
 r508_physical_material_integral/nonlinear_positive_collar.py,
 R556-positive-form-envelope.mjs, and R556-langer-germs.mjs,
 with the date/session prefixes appearing in the linked sources.
+
+### 6.6. Larger cuts without new physical estimates
+
+The same actual R556 point, complete caps, designed grips and normalization
+admit the following additional bounds.
+
+| \(J\) | South | North |
+|---:|---:|---:|
+| \(2^{29}\) | \(.023104043\) | \(.052187422\) |
+| \(2^{30}\) | \(.018324671\) | \(.041415290\) |
+
+Keep each minimizing spectral cutoff already used at \(J_0=2^{28}\).
+In the positive form and moment arguments their two column terms are
+nonnegative constants times \(J^{-5/3}\) and \(J^{-1/3}\). The angular
+remainder adds a nonnegative \(J^{-1}\) cross term. The radial
+impedance-to-Airy estimate has the same two column powers. Therefore, at
+\(J\ge J_0\), each of these complete prices is at most its recorded
+\(J_0\) price times \((J_0/J)^{1/3}\). This keeps the entire finite and
+infinite intermediate spectrum, including the old fixed-cutoff leakage.
+
+The full angular principal price is evaluated afresh at the new \(J\).
+Its potential and gamma contributions are the recorded constants divided
+by \(J\). The conformal calculation retains all 64 dyadic annuli and the
+whole smaller-radius tail; no decay claim is made for an artificially
+discarded numerical floor. It uses precisely the same true inverse-label
+jet bounds and admissible displacement models as Section 6.3.
+
+The [short calculation](../notes/2026-12-07-e68bc6c3-R557-larger-current-cap-cuts.mjs)
+reads the published complete-cap receipt and evaluates only these new
+rows. The [new receipt](../notes/2026-12-07-e68bc6c3-R557-larger-current-cap-cuts-receipt.json)
+retains their Q160 numerators and separate component prices.
+These are complete physical cap graph estimates. The negative-band
+propagator and the finite-border feedback require their own bounds.
