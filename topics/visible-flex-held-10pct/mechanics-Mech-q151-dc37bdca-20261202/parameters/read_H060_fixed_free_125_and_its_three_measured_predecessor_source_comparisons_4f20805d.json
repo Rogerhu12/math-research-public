@@ -1,0 +1,45 @@
+{
+  "archive": {
+    "run_id": 47768057529,
+    "job_id": 146457800114,
+    "source_commit": "0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25",
+    "archive_id": 16049265720,
+    "archive_name": "q151-extension-47768057529-1-contact-H060-fixed-free-one-125-degree-control-from-its-actual-120-field",
+    "archive_bytes": 136573727,
+    "archive_sha256": "05f518c6b34babecb8e0b1554a78d70306e07365713f795fc2f980e12daf4098"
+  },
+  "worker": [
+    "scripts/contact_H060_fixed_free_125_from_the_measured_4131_state_at_120_4f20805d.py",
+    "d46e96a166f7177e3b0bffffe17f4ec6fc4bfadea2e86d3c669d86e679fd87f9"
+  ],
+  "request": [
+    "parameters/contact_H060_fixed_free_125_from_the_measured_4131_state_at_120_4f20805d.json",
+    "0305b898ac5223739b1edb00f4b0b7ea6e7bf4ac7ea2f41613bac43aaa9245aa"
+  ],
+  "job": [
+    "parameters/contact_H060_fixed_free_125_from_the_measured_4131_state_at_120_4f20805d_job.json",
+    "824ea8f65e87293d26f14582a3f147678e885f6d727ad1652f62c17b36c54611"
+  ],
+  "measured_120": [
+    "results/runs/47765862921/extension-1-read-H060-fixed-free-4131-measured-controls-from-105-toward-120/output/actual_H060_fixed_free_controls_after_105_toward_120.json",
+    "f7635bb79acc156bb4af93c801373fb8309c18c1982a3513db029bd71f05b315"
+  ],
+  "accepted14": [
+    "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+    "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+  ],
+  "readers": [
+    [
+      "scripts/read_two_fixed_free_windows_and_the_soft_synchronous_120_degree_control_4f20805d.py",
+      "b2a5a86172ff5ee4bba7cc65603b8f08fa3dd966575c590c370e97ea7f42ab1f"
+    ],
+    [
+      "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py",
+      "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65"
+    ],
+    [
+      "scripts/read_H060_fixed_free_4131_measured_controls_toward_120_after_its_105_degree_field_4f20805d.py",
+      "5c85248ce43f141fe43a11138326b55b05ec6d02b8967ec9c729846f27011bff"
+    ]
+  ]
+}

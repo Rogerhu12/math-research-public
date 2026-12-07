@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-free-125-and-the-signed-115-120-125-window",
+  "script": "read_H060_fixed_free_125_and_its_three_measured_predecessor_source_comparisons_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free_125_and_its_three_measured_predecessor_source_comparisons_4f20805d.json",
+    "--plan-sha256",
+    "063efaa10572b82c8c5954fd806db2e2bc9ae2f8c33541236b754df363186331",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
