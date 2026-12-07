@@ -41,7 +41,7 @@ def main(out):
             audit.append(dict(layout=j,patch=patch,points=len(q),area=area,raw_area_independent=area0,
                 min_support=float(z['support'].min()),physical_frame_error=e,radial_projection_error=projection,
                 eigen_range=[float(np.linalg.eigvalsh(z['physical_II']).min()),float(np.linalg.eigvalsh(z['physical_II']).max())]))
-        records.append(dict(rule=[n,degree,order,pr],areas=parts,total=sum(parts),analytic_raw_integrals=ar.tolist(),profile_errors=M.profile_check.tolist()))
+        records.append(dict(rule=[n,degree,order,pr],areas=parts,total=sum(parts),analytic_raw_integrals=ar.tolist(),profile_errors=M.profile_check.tolist(),position_velocity_acceleration_errors=M.profile_derivative_check.tolist(),speed_error=M.speed_error))
     # Test the two exact transitions from both analytic source charts, at identical material feet.
     h=np.array([.471,2.033,8.171,14.771,21.345,29.321])
     F=M.frame(h);Q=F[4];b=F[5];ls=[];comparisons=[]
