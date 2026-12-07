@@ -109,3 +109,22 @@ $$
 Here $W^{p+1}=W^pW$ and $W^{2p}=(W^p)^2$ are computed in the residue ring. On applying the two lower equalities, the last two contributions disappear. The common scalar $-(q-1)h_2 a^2$ is nonzero. This proves (1).
 
 The [integer-polynomial check](../scripts/certify_inert_signed_quadratic_trace_coefficients.mjs) verifies the approximation in the exact ramified polynomial ring modulo $p^2$ and the coefficient table at $p=5,7,11$. The argument above proves them for every admitted prime. The remaining question for this sufficient test is whether the displayed combination of four native coefficients is nonzero for infinitely many inert primes for a fixed rank-two $E$. A zero first digit leaves the possible nonzero higher digits of the signed coefficient open.
+
+## The same four coefficients from the unmodified CM conductor
+
+For the two stated curves the smoothing integer can be omitted entirely. Work in the short analytic coordinates $x=\wp(z),\,y=\wp'(z)/2$, adapted to the Néron differential at the admitted primes. Write $w_b=\overline{\epsilon(b)}$. Since $w_{-b}=-w_b$, $\sum_b w_b=0$. The untwisted lattice formula at conductor $f$, without any $p$ in the modulus, gives $\sum_b w_b\mathcal E_1^*(T_b)=0$: it is a fixed nonzero factor times $L(E,1)$, which vanishes by signed control and Pollack–Rubin (12). The addition formula for the Weierstrass zeta function, with all linear and anti-linear correction terms canceling in the difference, gives the meromorphic identity
+$$
+ \sum_b w_b\mathcal E_1^*(z+T_b)
+      =\sum_b w_b\frac{y(z)-y(T_b)}{x(z)-x(T_b)}
+      =-\sum_b\frac{w_b y(T_b)}{x(z)-x(T_b)} .
+$$
+At each admitted prime this rational function is integral at $O$; $T_b$ has good nonzero reduction and prime-to-$p$ order. It descends to $K$. Indeed at primes of good reduction prime to $f$ the action on $E[f]$ is multiplication by the residue of $r=\psi((u))=\epsilon(u)u$ for an ideal generator $u$. Because $\epsilon(\nu)=\nu^{-1}$ on units, $\epsilon(r)=1$. Such Frobenius elements exhaust the Galois action on the conductor points by Chebotarev, and each leaves the sum fixed.
+
+Put $h=w/2$, $X=x^h$. The conductor points in these two examples have trivial unit stabilizers (their conductors include respectively the rational prime $17$ or the primes over $13$). For a unit $\nu$, $x([\nu]T)=\nu^{-2}x(T)$, $y([\nu]T)=\nu^{-3}y(T)$ and $w_{\nu b}=\nu w_b$. Summing the elementary fractions in each unit orbit therefore gives the single fixed function
+$$
+ G_{\rm native}(X)
+   =-w\sum_{b\in(\mathcal O/f)^\times/\mu_w}
+          \frac{w_b\,y(T_b)x(T_b)^{h-1}}{X-x(T_b)^h}\in K(X).
+ \tag{6}
+$$
+Its value at $O$ is zero. In (2) the original lattice sum is exactly the evaluation of (6), prior to applying any smoothing. Thus (3)–(5) and criterion (1) hold directly for its expansion $G_{\rm native}(X(P(Y)))$ after removing the smoothing factor and the exclusions specific to $m$. The heights of the four Taylor orders and the formal coordinate still depend on $p$.
