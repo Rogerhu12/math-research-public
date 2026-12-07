@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "measure.py": "7dbf758af485737eb633bea601aae1bd8ce22e38",
+    "prepare_oblique.py": "53471b3c06c4f535ff4de483ee39f01db87bb0af",
+    "tangent.certificate.py": "b866fbce49a77dc18fbfaeb792c6eba5c50e8b21"
+  },
+  "archives": {
+    "fine": {
+      "id": 16043748176,
+      "sha256": "d6b48e073f059fcf8a3f7e9eacb646b89645f13e7e0f9eb2992db17908b56b11"
+    },
+    "combo": {
+      "id": 16046609207,
+      "sha256": "731af2b3d84a1407397b88911173ba836464d5f3dd87307591c45f6fde04ba4e"
+    },
+    "sections": {
+      "id": 16045818370,
+      "sha256": "1ca3273a73411dc1c13fdf91c0cfaf3c154c11b60cfb3971eb0e53c6d52bb156"
+    }
+  },
+  "source_limit": 5,
+  "save_at": [
+    80,
+    180,
+    360
+  ]
+}
