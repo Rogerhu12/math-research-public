@@ -28,6 +28,9 @@ R=\frac1{2y^p}\sum_{n\ne p-1}
 $$
 保持E[p²]上真实Teich群概形投影eΔ，H_j=[R^{j(q−1)}]eΔG，研究稿证明B_p=H_(2p+1)+2H_(p+2)+H_3+2H_2。μ4/μ6等变杀掉会改变读数的Y^p项；原有限投影不能删。p变阶数与p²层仍在，固定极点本身不供横向非零。新固定torsion Frobenius表达及Cartier化在继续核，尚未登记正式结果。
 
+
+[两原inert方向及完整有限函数方程](notes/2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md)研究稿已使E37/E37³的h₁=h₂=h_(p+1)=0，h₃=h_(2p+1)，单h₃或h_(p+2)非零即足。根正核AH/BKO原usual门、同导子rankzero比与FE全归一；未列正式R。[全局Hasse及Faber核](notes/2026-12-07-hasse-derivatives-and-a-fixed-inert-faber-summand.md)给完整K的D²K=−2y^q，K=X^p+S Y^p−S²y^q。单h₃核的根极阶仅3p+2/3p+1；继续保全部项证明原非零，不以单分项正密度非零完成。
+
 ## 原普通E17门与完整源
 
 E17秩恰二见R294。[R1227](results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)：每个split p>7，原J=G′(0)≠0 iff整个通常Sha主部有限。逆箭头用原两点混合高度无条件非零、Sha有限时紧Selmer矩阵和PR/Rubin/AH通常首项。R295历史单向更正保留；R1214全深dagger exact现等价于Sha无限，有限位零不等价。clean pair实际κ与J同非零集，比例和无穷p非零未付。
@@ -62,12 +65,12 @@ R1222–R1223：所有好split p>7，原17/34度H5三/五个负一单位矩在Qb
 [全局互反observer](notes/2026-12-07-global-reciprocity-for-the-moving-heegner-division-point-on-389a1.md)：w=min(a,v_pW)、barX阶p^s、p^sξ=kη、d_k=min(w,v_pk)，b=a−d_k+s。真实observer比值全部为{z:p^sz=k}，每值同相对密度，仍需实际原k/s非零。[cofinite CM jets](notes/2026-12-07-cofinite-cm-taylor-nonvanishing-and-the-varying-divisors-of-the-389a1-orbit.md)使c_m最终全非零并控制原C_m首jet，未给Δ²本原。[原height spectrum](notes/2026-12-07-native-hecke-height-correlations-in-the-389a1-heegner-orbit.md)有w₂(1)=1/15，不能把Δ逆点高度压零。
 
 [完整nonsplit Cartan trace](notes/2026-12-07-the-full-nonsplit-cartan-trace-morphism-for-the-original-second-heegner-derivative.md)已保真实C_m平均；固定parent的所有frame中某个D₂非零，但原K-embedding选中的frame仍未付。[真二阶差对照](notes/2026-12-07-genuine-second-differences-with-the-original-heegner-height-spectrum.md)区分全谱/jet和实际B。
-[原二阶源到正密度一阶](notes/2026-12-07-from-an-original-second-heegner-value-to-a-positive-density-of-first-derivatives.md)及[同一整交替标量μ_p](notes/2026-12-07-one-integral-alternating-scalar-for-all-original-first-heegner-derivatives.md)为最新研究稿，根正复核真实Euler类、全Selmer探测与层兼容；不能把固定p供体多读作无穷p μ_p≠0。regular a_d单位的原W_d与未平方Bockstein高度比较在继续，不先假定Sha有限。
+[R1230](results/R1230-one-integral-heegner-scalar-and-the-unsquared-regular-height.md)已正式证明原二阶源到正密度一次供体、全部原一次导数的同一整交替标量μ_p，以及regular a_d单位时的原未平方高度式。根核整个Selmer双对偶、J=2j−1、层兼容、全Ind局部杯并亲读Zhang原条款；ordinary大p上μ_p≠0 iff整个通常Sha主部有限，有限时阶p^(2v_pμ_p)。不能把固定p供体多读作无穷p非零。新固定半阿贝尔/Miller全d实现仍独立待核。
 
 ## 同步与读点
 
-最近实际部分稀疏clone/pull：2026-12-07 **04:35:02 UTC**，[run47750273695](https://github.com/Rogerhu12/math-research-public/actions/runs/47750273695)/job146401274655；请求50057e2de4fd0055daf710b69aaa7c8b2a704001，实际HEAD=c115bbd08a9ef36971acf1028f108b83a5f46d74。从b34b8bc23309cb9e17e9ab7d24eccba8047f9423的两README diff空；根按实际HEAD再核同blob：根b9484a599d60e395cafa7258690df32bca330fc2 / 题b886e004cde6a04de19351954aca986d939db3bb，已照全部规则。下次实际pull不晚于05:35 UTC，reviewed_commit用c115bbd08a9ef36971acf1028f108b83a5f46d74。.git66MB、本题77MB、工作树干净；旧回执在log/归档。
+最近实际部分稀疏clone/pull：2026-12-07 **05:31:05 UTC**，[run47756858894](https://github.com/Rogerhu12/math-research-public/actions/runs/47756858894)/job146422073138；请求及实际HEAD=de269e4e2b7245f520e8642122a55913a063e5f8。从c115bbd08a9ef36971acf1028f108b83a5f46d74的两README diff空；根按实际HEAD再核同blob：根b9484a599d60e395cafa7258690df32bca330fc2 / 题b886e004cde6a04de19351954aca986d939db3bb，已照全部规则。下次实际pull不晚于06:31 UTC，reviewed_commit用de269e4e2b7245f520e8642122a55913a063e5f8。.git65MB、本题77MB、工作树干净；旧回执在log/归档。
 
-私QUEUE最后03:32:51 UTC核“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取47d8ec01042fda384927f147e40dc948e2c63b32。04:55本地exec重试仍unavailable；用授权远端git和CAS保持推进，每次最新main/expected-sha重建，保并发改动，限流协调退避。
+私QUEUE最后05:30 UTC核“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取47d8ec01042fda384927f147e40dc948e2c63b32。04:55本地exec重试仍unavailable；用授权远端git和CAS保持推进，每次最新main/expected-sha重建，保并发改动，限流协调退避。
 
-原13873双递推J=603、Igen=7238；最终étale quotient run47724398208/job146319189013已核10023+5056=1206=2·603。证书不重做。正式提交：R1226=cd97270e1206a586f2d649844cdd11eb4097d01b；R1227=516911b0dc3799f2523f8fc2756b87fa1b9ae9e4；R1228=3c21ce80e69f752ccabf595b7db6827e803cc423；R1229=8c999485a6c1586f99679316c8fbb54893e6a4d3。交接不作为停止点。
+原13873双递推J=603、Igen=7238；最终étale quotient run47724398208/job146319189013已核10023+5056=1206=2·603。证书不重做。正式提交：R1226=cd97270e1206a586f2d649844cdd11eb4097d01b；R1227=516911b0dc3799f2523f8fc2756b87fa1b9ae9e4；R1228=3c21ce80e69f752ccabf595b7db6827e803cc423；R1229=8c999485a6c1586f99679316c8fbb54893e6a4d3；R1230=2953e5c6dfe988faf4c6cb1a8718c6ff6a3cf634。交接不作为停止点。

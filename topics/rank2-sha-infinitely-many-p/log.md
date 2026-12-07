@@ -322,3 +322,9 @@
 ### 2026-12-07 05:15:27 UTC — R1230：原Heegner系统的单一整标量和未平方高度
 
 根全文复核ecf3转移、75ad整标量、bd93 regular高度三稿，并直接读取魏张原文Thm1.1/1.2、§3.8及Remark18。正式登记真实局部opposite face、有限层J=2j−1、整个Selmer双对偶、层兼容及完整Ind杯积，保所有prime-to-p标签；ordinary只用于最后精确通常主部阶。一个研究p内的正密度辅助供体与跨p标量非零明确区分，主目标继续。新半阿贝尔实现留独立研究稿，不作为本定理前提。
+
+### 2026-12-07 05:43 UTC — 实际05:31 pull、README读点与新原inert两方向
+
+请求de269e4e2b7245f520e8642122a55913a063e5f8触发run47756858894/job146422073138，实际05:31:05 UTC部分稀疏clone和pull --ff-only成功，HEAD同请求；从c115bbd08a9ef36971acf1028f108b83a5f46d74两README diff空，按实际HEAD复核原两blob不变。git65MB、本题77MB、工作树干净。私QUEUE05:30仍本会话进行中；05:18共享限流后协调暂停API，05:29:45探测恢复，CAS一次head冲突重建成功。下次pull≤06:31 UTC。
+
+根已独立核R1230全证明；特殊纤维primitive与全部六轮证书通过，另审双inert原usual控制、normal basis、全mixed角色函数方程与完整Faber二阶核。新的单系数门尚在独立审核，所有横向非零仍严格保留全核，不以正密度子项非零替整个目标。
