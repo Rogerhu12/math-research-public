@@ -14,23 +14,23 @@ The following bounds are strict. The same proof applies to every pair in the sho
 
 | $H$ | $L$ | South | North | Sum |
 |---:|---:|---:|---:|---:|
-| $2^{40}$ | $2^{16}$ | 0.290245833 | 0.470357083 | 0.760602915 |
-| $2^{40}$ | $2^{18}$ | 0.210988511 | 0.254592270 | 0.465580780 |
-| $2^{40}$ | $2^{20}$ | 0.165259789 | 0.191135203 | 0.356394991 |
-| $2^{42}$ | $2^{14}$ | 0.459434302 | 1.618789838 | 2.078224139 |
-| $2^{42}$ | $2^{15}$ | 0.293974330 | 0.633816059 | 0.927790388 |
-| $2^{42}$ | $2^{16}$ | 0.230321316 | 0.373279181 | 0.603600497 |
-| $2^{42}$ | $2^{17}$ | 0.192067702 | 0.246562894 | 0.438630595 |
-| $2^{42}$ | $2^{18}$ | 0.167417289 | 0.202024550 | 0.369441839 |
-| $2^{42}$ | $2^{20}$ | 0.131129174 | 0.151659451 | 0.282788624 |
-| $2^{42}$ | $2^{23}$ | 0.090541496 | 0.106062984 | 0.196604480 |
+| $2^{40}$ | $2^{16}$ | 0.290245833 | 0.441694325 | 0.731940158 |
+| $2^{40}$ | $2^{18}$ | 0.210988511 | 0.225741356 | 0.436729866 |
+| $2^{40}$ | $2^{20}$ | 0.165259789 | 0.168236217 | 0.333496006 |
+| $2^{42}$ | $2^{14}$ | 0.410963626 | 1.200243552 | 1.611207177 |
+| $2^{42}$ | $2^{15}$ | 0.293974330 | 0.612328437 | 0.906302767 |
+| $2^{42}$ | $2^{16}$ | 0.230321316 | 0.350529536 | 0.580850851 |
+| $2^{42}$ | $2^{17}$ | 0.192067702 | 0.220859651 | 0.412927353 |
+| $2^{42}$ | $2^{18}$ | 0.167417289 | 0.179125565 | 0.346542854 |
+| $2^{42}$ | $2^{20}$ | 0.131129174 | 0.133484514 | 0.264613687 |
+| $2^{42}$ | $2^{23}$ | 0.090541496 | 0.093211363 | 0.183752859 |
 | $2^{42}$ | $2^{26}$ | 0.061694343 | 0.064441091 | 0.126135433 |
-| $2^{48}$ | $2^{15}$ | 0.146958514 | 0.316868255 | 0.463826768 |
-| $2^{48}$ | $2^{16}$ | 0.115122921 | 0.186589491 | 0.301712411 |
-| $2^{48}$ | $2^{18}$ | 0.083670462 | 0.100965440 | 0.184635902 |
-| $2^{62}$ | $2^{14}$ | 0.045574121 | 0.160594731 | 0.206168852 |
-| $2^{62}$ | $2^{15}$ | 0.029159041 | 0.062873207 | 0.092032248 |
-| $2^{62}$ | $2^{16}$ | 0.022842194 | 0.037021590 | 0.059863784 |
+| $2^{48}$ | $2^{15}$ | 0.146958514 | 0.306124444 | 0.453082958 |
+| $2^{48}$ | $2^{16}$ | 0.115122921 | 0.175214668 | 0.290337589 |
+| $2^{48}$ | $2^{18}$ | 0.083670462 | 0.089515948 | 0.173186409 |
+| $2^{62}$ | $2^{14}$ | 0.040765221 | 0.117899203 | 0.158664423 |
+| $2^{62}$ | $2^{15}$ | 0.029159041 | 0.060271788 | 0.089430828 |
+| $2^{62}$ | $2^{16}$ | 0.022842194 | 0.034577541 | 0.057419734 |
 
 ## 1. Full factorization for the positive-form and radial pieces
 
@@ -136,26 +136,30 @@ The 60 candidate annular radii and their validity gates are unchanged from R585.
 
 For $p_0=24,\ldots,28$, retain the separate first-derivative radial prices in R585. With the finite Sturm cut fixed, the terms are nonnegative multiples of $J^{-5/3}$ and $J^{-1/3}$. A move from $2^{p_0}$ to $2^p$ can therefore use the factor $2^{(p_0-p)/3}$ forward and $2^{5(p_0-p)/3}$ backward.
 
-Also use the complete [R578](R578-cell-averaged-complete-radial-impedance-and-parameter-boxes.md) bounds at three cuts:
+Use the following already recorded [R578](R578-cell-averaged-complete-radial-impedance-and-parameter-boxes.md) bounds. The southern column is the complete nonnegative certificate, which contains its radial summand; the northern column is the separately recorded pure radial price.
 
-| $p_0$ | South | North |
+| $p_0$ | South, containing total | North, pure radial |
 |---:|---:|---:|
-|15|4.731663850|39.379324282|
-|16|1.985422750|7.619451357|
-|17|.951490278|2.088698685|
+|14|12.414845737|214.788679839|
+|15|4.731663850|34.570056165|
+|16|1.985422750|5.482307712|
+|17|.951490278|.944675630|
+|50|.000176582941|.000337941411|
 
-Each nonnegative radial certificate component is at most the corresponding total. For these optimized certificates the finite column may use two derivatives. Freeze that selected column and use the valid forward exponent $1/3$ or backward exponent $11/3$. This accounts for both possible derivative orders and does not give a first-derivative backward exponent to a second-derivative column.
+Freeze the finite annular partition, its chosen derivative orders, and its infinite continuation. A column using $r$ derivatives has squared price proportional to $J^{-(2r-1/3)}$; a fractional whole column or infinite tail has exponent $1/3$. Thus every nonnegative term is bounded at $J\ge J_0$ by its recorded price times $(J_0/J)^{1/3}$. This proves the forward transfer for every selected order, including all $1\le r\le16$ in the actual finite-annulus source. Only this forward transfer is used for the R578 rows. At smaller $J$, the candidates are omitted.
 
-The actual R580 metric, root and pure radial parameters lie in these uniform containers, as already proved in R579/R583. The current real label derivative bounds improve the old ones. Multiply the whole northern radial envelope by $1.155$ for its changed fractional norm, and take the minimum of all the stated containing estimates. In particular the lower-cut bounds above replace a much looser backward continuation of the $2^{17}$ total. These are bounds for the column square required in (2), with no subtraction of separate operator upper bounds.
+The initial version of this section incorrectly described the R578 finite columns as using at most two derivatives and consequently proposed a backward exponent $11/3$. That explanation and its proposed backward rule are withdrawn. The actual source permits sixteen derivatives. The present proof uses the existing lower-cut certificates directly and never applies that backward rule. The first-derivative backward rule for the separately identified $p_0=24,\ldots,28$ prices remains valid. R585 used the R578 input only in the forward direction and is unaffected.
+
+The actual R580 metric, root and pure radial parameters lie in these uniform containers, as already proved in R579/R583. The current real label derivative bounds improve the old ones. Multiply the whole northern radial envelope by $1.155$ for its changed fractional norm, and take the minimum of the stated containing estimates. These are bounds for the column square required in (2), with no subtraction of separate operator upper bounds.
 
 Adding (1)–(5), (2), and the potential/gamma terms proves the table.
 
 ## 6. Reproduction and use
 
-[New two-cut source](../notes/2026-12-07-e68bc6c3-R586-mixed-cap-prices.mjs) and [short exact receipt](../notes/2026-12-07-e68bc6c3-R586-mixed-cap-receipt.json) give the current physical identity, exact Q160 upper endpoints for each end and their sum, and selected component prices. The source validates ten published Git blobs before applying the established whole-form kernels. It reconstructs only the small coefficient-price input needed by this new two-cut calculation. It does not repeat a physical envelope producer, a field recovery or an already completed scientific workflow.
+[New two-cut source](../notes/2026-12-07-e68bc6c3-R586-mixed-cap-prices.mjs) and [short exact receipt](../notes/2026-12-07-e68bc6c3-R586-mixed-cap-receipt.json) give the current physical identity, exact Q160 upper endpoints for each end and their sum, and selected component prices. The source validates eleven published Git blobs, including the precise R578 table before applying the established whole-form kernels. It reconstructs only the small coefficient-price input needed by this new two-cut calculation. It does not repeat a physical envelope producer, a field recovery or an already completed scientific workflow.
 
-The new calculation was executed in the available JavaScript runtime on 2026-12-07. The full reproducible JSON output is 60931 bytes, SHA-256
-78383e687bf2b393a34a9c124be5a9d7b989bbf6aacebe85a46d005d04644843.
-Only its 19041-byte necessary short receipt is retained. Run the new source with Node in the notes directory to regenerate the complete output.
+The corrected radial substitution was executed in the available JavaScript runtime on 2026-12-07. It replaced only the identical Q160 radial summand in the retained additive certificate; all other full-form, angular and principal summands were reused without replay. The full reproducible JSON output is 60948 bytes, SHA-256
+af96fbbac603f82a350297fba9674c87aa391d589a136e7f0e09a6e58328cab0.
+Only its 19028-byte necessary short receipt is retained. Run the source with Node in the notes directory to regenerate the complete output. The superseded source and receipt remain available in Git history; the correction changes the proof of the radial transfer and sharpens the listed bounds.
 
 These are complete mixed exterior blocks in the actual Frobenius coordinates. They can be restricted further to the exceptional set or to any individual ordinary band. The separate change between Cayley coordinates, true central propagation and the finite material Schur complement must still use their proved interfaces. This theorem does not assert invertibility of the remaining finite block or existence of the complete nonlinear closed family.

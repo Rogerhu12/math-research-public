@@ -39,8 +39,8 @@ export const mixedCaps = function(A,input){
  const radialBases=[[24,'.033829682','.305196035'],[25,'.014372513','.161873778'],[26,'.007477108','.103167339'],[27,'.004696598','.073911203'],[28,'.003337751','.056152096']];
  const radial=(side,p)=>{
   const candidates=radialBases.map(b=>mul(I(b[side+1]),pow(I(2),p>=b[0]?b[0]-p:5*(b[0]-p),3)));
-  for(const b of [[15,'4.731663850','39.379324282'],[16,'1.985422750','7.619451357'],[17,'.951490278','2.088698685']])
-   candidates.push(mul(I(b[side+1]),pow(I(2),p>=b[0]?b[0]-p:11*(b[0]-p),3)));
+  for(const b of [[14,'12.414845737','214.788679839'],[15,'4.731663850','34.570056165'],[16,'1.985422750','5.482307712'],[17,'.951490278','.944675630'],[50,'.000176582941','.000337941411']])
+   if(p>=b[0])candidates.push(mul(I(b[side+1]),pow(I(2),b[0]-p,3)));
   return mul(minimum(candidates),I(side?'1.155':'1'));
  };
  const q128=s=>{const q=BigInt(s)<<32n;return[q,q];};
@@ -94,7 +94,8 @@ const manifest={
   "2026-12-07-e68bc6c3-R580-positive-form-envelope-summary.json": "1a68783b6fe8617f634d634f5cf18f157113a460",
   "2026-12-07-e68bc6c3-R551-current-conformal-prices.mjs": "35f2992013012039713fa15ef5e4c66545bb3187",
   "2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius-receipt.json": "fa4a79d270a63b390143c3681a30f7aa5dab038a",
-  "2026-12-07-e68bc6c3-R585-symmetric-cap-prices.mjs": "1c78363c9fb60ff61ec2d08a59f88a9992763ad0"
+  "2026-12-07-e68bc6c3-R585-symmetric-cap-prices.mjs": "1c78363c9fb60ff61ec2d08a59f88a9992763ad0",
+  "../results/R578-cell-averaged-complete-radial-impedance-and-parameter-boxes.md": "6ecdc86955f8ebff22bb7f8ada565c537aa2066a"
 };
 if(process.argv[1]===fileURLToPath(import.meta.url)){
  const input={};for(const [name,expected] of Object.entries(manifest)){

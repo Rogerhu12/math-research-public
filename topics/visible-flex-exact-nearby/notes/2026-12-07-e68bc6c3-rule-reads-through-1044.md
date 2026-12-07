@@ -108,3 +108,12 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 | 2026-12-07T22:33:42.645543+00:00 | root拒推后立刻真实pull --rebase，双规同；rebase HEAD 19e80395f24dd6f9f7183ebfcca44d8c4f283a9a | d082c10e62a71f8f382c321b17f86be9d04221c4 |
 
 | 2026-12-07T22:34:39.116265+00:00 | root拒推后立刻真实pull --rebase，双规同；rebase HEAD a75e00f651131cb29feac77ca9127fded223b369 | 6a6d7125e75e362ba205f6ff34af0b47e8f42b34 |
+
+| 2026-12-07T22:43:18.606328+00:00 | root native恢复后的真实pull --rebase，双规同 | e8c6f31947cf8323334d5e41a1ed4fb9e268f29d |
+| 22:31:47.122761623 | amplitude真实pull及两规核对，均同 | 6b340912df5faf28fea69ed98de45c161071b42c |
+| 22:30:26.302550270 | global真实pull及两规核对，均同 | 568d15eef68076f29f4d5c717dc249307780fe8d |
+| 22:33:04.125728664 | global真实pull及两规核对，均同 | 84ff79eba8e9bf1883629c8d5567857daababa4c |
+| 22:33:04.143346113 | matching真实pull及两规核对，均同 | 84ff79eba8e9bf1883629c8d5567857daababa4c |
+| 22:33:27.495186 | matching真实pull及两规核对，均同 | e75d256ab7f8689a524475a865080ce82182b995 |
+| 22:33:58.083706689 | amplitude真实pull及两规核对，均同 | 9d770d533a8dc430606b9c373d4495a6932bca96 |
+| 22:42:28.458958188 | global；rebase HEAD ab1364f245672d1bcc5c48d3efd3247f50ceeaf4真实pull及两规核对，均同 | 3de3d0023c6ac19d9e9dd7e7167d01b02bca8f82 |
