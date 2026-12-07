@@ -52,3 +52,6 @@
 - 2026-12-07 02:07:44 UTC：物理基三新场正式5f028fdf：先降g至.09111、细层反坏.12552/κ7.62，原求积未独立精化。新冠.02真内距已严排；完整三圈又发现.4/.5等其它对障碍，现只核.78/.79/.80全对/多球及独立δE。H/Open同步，初g校准与全闭另路继续。
 
 - 2026-12-07 02:13:38 UTC：在新初整冠固定真实XYZ基上直接核未减去的sphere harmonic弱积分；仅读两旧完整布局，加两新wall/canal/roof规则，固定g/ε/基，0末形求解。严格末相已定4/5，两幅>3.1720049/.9709400；完整同g仍待实际求解。
+
+- 2026-12-07 02:36 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47734177153原始弱积分完成，125固定物理基/59514真点仍负载.1652/.1265；真实全数据art16023007491，results/R940-the-unsubtracted-sphere-identity-exposes-an-unresolved-vertical-wall-coordinate-in-the-complete-new-initial-crown.md，不减初值、不报终端解。
+- 新增上壁纵分段/Piola边通量核只触7d80cd576eccda6d423276aba6a61a5e543b03e1，源508c89e6/bcfbe12c；保原下壁、canal、roof，不重旧几何。共享限流28首02:22:16，root02:34:44唯一读恢复；实际native双pull02:27:45两README未变。
