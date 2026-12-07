@@ -64,7 +64,7 @@ $$
 $$
 L(g,\operatorname{Ind}_k^\mathbf Q\alpha,1)\ne0.
 $$
-这里只用非零积分推出非零中央值，不需要给该 $\alpha$ 的非歧/最小标架公式。参见 [Waldspurger 原定理](https://www.numdam.org/item/CM_1985__54_2_173_0/) 及 [Popa，第 6 节的实环面测地线约定](https://imar.ro/~apopa/spval.pdf#page=48)。$\alpha$ 的有限导子可与 $N,D_k$ 不互素。
+这里只用非零积分推出非零中央值，不需要给该 $\alpha$ 的非歧/最小标架公式。参见 [Waldspurger 定理 2，第 221–222 页](https://www.numdam.org/article/CM_1985__54_2_173_0.pdf#page=50) 及 [Popa，第 6 节的实环面测地线约定](https://imar.ro/~apopa/spval.pdf#page=48)。$\alpha$ 的有限导子可与 $N,D_k$ 不互素。
 
 ## 四、同一原点与不受导子限制的 BSV 接口
 
@@ -82,3 +82,30 @@ $$
 这是同一个三张量；第一因子的导子在 $p$ 的指数变为一（所选主系角的阶大于二），在二处仍分别为零或一。其导子平方自由，三导子的最大公因子自动平方自由，包括 $\alpha$ 在 $p$ 具有任意导子的情形。三个中心特征之积为一。反证两个中央值均非零，则两个自对偶 $L$ 函数的全局号均正。除二处外，$g_v$ 为两个互逆酉角色之和；对任一 $U=W,\operatorname{Ind}\alpha$，$\epsilon(g_v\otimes U_v,1/2)=\det U_v(-1)=\chi_{k,v}(-1)$，这是自对偶局部 ε 因子公式。两个根号相乘为正。无穷处 $(2,1,1)$ 为非平衡，三重局部号正。故剩下的二处三重号也正，这包括二处 Steinberg 时辅助角在二处的全部允许值。
 
 据[前稿关于同一原点的 BSV / 解析子群定理证法](2026-12-07-two-central-values-for-the-same-original-real-cubic-neighbor-and-an-integral-torus-period.md)，取辅助大素 $\ell_0$ 在实乘域 $k$ 惰、避开全部有限导子且 $a_{\ell_0}(g)\ne0$。因 $g$ 非 CM 可作此选；系数域中可选一普通素位，并避去残余可约及分歧的有限集合。有限阶扭不改原普通性，混合的两权一因子在 $\ell_0$ 均正则、无在 $\ell_0$ 分裂的实乘，三张量亦非例外。Bertolini–Seveso–Venerucci 的 Astérisque 434 版定理 B 及其四个稳定化、局部互偶、[前稿](2026-12-07-two-central-values-for-the-same-original-real-cubic-neighbor-and-an-integral-torus-period.md)的真 $A_g$ 对数论证于是排除原有 $W$-Mordell–Weil 分量。这里做解析子群及 Kummer 局地化的是未扭的 $A_g$，因整个张量已识别回原表示。与同一个 $g$ 在实际极点所得的一份非挠 $W$ 矛盾。第三节已证明辅助因子非零，故只能有 $L(g,W,1)=0$。对精确 $p^2$，各有限号之积为 $\prod_{v<\infty}\chi_{k,v}(-1)=1$，无穷处两个权二因素给正号，所以中央零阶为正偶数。
+
+
+## 五、有向原点同时给出另一种奇偶型
+
+保持同一个 $E,p,H,F,k$ 和有限极点 $q$。记原非裂 Cartan 正规化子的虚二次商为 $K$，二次号为 $\epsilon_K$。对每个 $\alpha$ 写 $(-1)^e=\alpha(-1)$，$e=0,1$。在两个层上对各自指定的任何 $g$，若同一原首系数 $S_\alpha(a)$ 在该 $q$ 位非零，则
+$$
+ W\epsilon_K^e\ \subset\ A_g(HK)\otimes_{\mathbf Z}\overline{\mathbf Q},
+ \qquad L(g\otimes W\epsilon_K^e,1)=0 .
+$$
+点空间的包含取 $g$ 的指定 Hecke 嵌入。对 $p^2$ 层，令 $G=g\otimes\epsilon_K^e$，还得到
+$$
+ \operatorname{rank} A_G(F)>\operatorname{rank} A_G(\mathbf Q),\qquad
+ \operatorname{ord}_{s=1}L(G\otimes W,s)\ge2,\quad
+ \operatorname{ord}_{s=1}L(G/F,s)\ge3,\quad
+ \operatorname{ord}_{s=1}L(G/H,s)\ge6 .
+$$
+每个奇偶型各有 $\gg p^{1/3}$ 个合条件的非序对，使用的是 R2074 已证的单个奇偶型支撑估计。
+
+**下降。** 在 $X_{\rm ns}(p)$ 上给 $E$ 的原 $p$ 标记定向；这个点定义在 $K$。对三条 $2$ 核沿真同源运输同一个定向，$2p^2$ 层同时标记靶上的对偶核。三点定义在 $HK$。因 $H$ 全实而 $K$ 虚，$\operatorname{Gal}(HK/\mathbf Q)=S_3\times C_2$。第一因子在三点上按原两挠核置换，另一因子在每点上同时作用切换定向的 $w_p$。在 $V_\alpha$ 的真非裂 Cartan 固定线上，$w_p$ 的作用为 $\alpha(-1)$：共轭映射保持二元范数型且行列式为 $-1$。这条线到实际 $A_g$ 的取值可经完整算术 $p$ 标记曲线在全部 Weil 分量上的有理映射构造：每双横截的 $p$ 直线给以两同源组成的真 $p^2$ 循环同源，再取归一化特征形式商及 Cartan 平均。加标 $2$ 对偶核时此映射同时运输与 $p$ 互素的 $2$ 标记。完整标记上的右平移、平均与 $w_p$ 的关系见[有向原点的算术映射](2026-12-07-the-two-cartan-orientations-at-a-pole-for-every-original-quadratic-field.md)。
+
+在同一个 $q$ 标架，两条横截 $2$ 核给靶参数 $t,-t$，$\mu_2$ 始终是两靶的对偶核。两处有限首频用相同的 $C_{\rm ns}$ 固定向量、相同的 $d_0,a,\zeta_p$；两差的积分首项是 $2S_\alpha(a)t$ 乘 $q$ 单位。正规化 $2$ 处向量在这两个宽一的尖均取同一首系数。原 $v_q(t)\ge1/2$ 和 $q\ge2p-1$ 给每个 $n\ge2$ 的积分项严格较深。故三点增广空间至指定 $g$ 的像非零；$S_3$ 的标准增广模不可约，连同上述 $C_2$ 作用得到 $W\epsilon_K^e$。具体地可以先对三点的差取像，无需选 Galois 不变的单个基点。二次下降把这个分量识别为 $A_g^{\,\epsilon_K^e}(H)$ 中的 $W$。对 $e=1$，$A_g^{\,\epsilon_K}$ 的好素 Tate 迹给 $G$ 的真二次扭，Hecke 域不变，两簇在 $\mathbf Q$ 上同源。$W$ 在 $F$ 的稳定子下有一维不变子空间，在 $S_3$ 下没有不变向量，得所述秩增长。
+
+**同一中央因子。** 原角现在是 $\theta_e=\theta\,(\epsilon_K^e\circ N_{k/\mathbf Q})$；它在有理 idèle 上平凡，诱导为 $W\epsilon_K^e$。当 $e=1$，它在两个实处均为奇。第三节改选 $J_0$ 正不变的非零谐调类，闭轨张成与同一实标架的 Fourier 反演给一个全偶的有限环类角 $\alpha'$，满足 $L(g,\operatorname{Ind}\alpha',1)\ne0$。即使 $\alpha'$ 平凡或二次也适用：张量分解逐项成立，两张权一诱导旋转之比 $\theta_e\alpha'$ 与 $\theta_e/\alpha'$ 在无穷处全奇，故两张均不可约。第四节中把 $\theta,\alpha$ 换为 $\theta_e,\alpha'$，两张权一因子仍有混合符号、相逆行列式和唯一实乘域 $k$； $p$ 的导子一次扭曲仍作用在原 $g$。两诱导的行列式继续同为 $\delta=\chi_k$，在无穷处给各两份实标量（$+1$ 或 $-1$），与 $g_\infty$ 的参数相乘均有正局部号。所以原 BSV 反证给 $L(g\otimes W\epsilon_K^e,1)=0$。
+
+在 $p^2$ 层，有限处的互逆局部对依然给 $w_v(g\otimes W\epsilon_K^e)=\delta_v(-1)$，故该零阶为正偶数。$w(g)=-\alpha(-1)$；对任意二次号 $\xi$，在该层各有限处扭后的互逆对把局部号乘 $\xi_v(-1)$，无穷权二离散系的号不变。因此 $w(G)=w(G\delta)=-1$，包括 $p\mid D_k$。就 $F,H$ 使用 Artin 分解 $1+W$ 和 $1+\delta+2W$ 得三项零阶结论。
+
+所用非例外性可直接对照 [BSV《Reciprocity laws for balanced diagonal classes》§1.2 式 (3)、(5) 及 §9.1](https://www.math.mcgill.ca/darmon/pub/Articles/Research/70.DR3/asterisque.pdf)。两种例外都要求辅助素 $\ell_0$ 在权二形式的导子中恰出现一次。这里 $\ell_0$ 在三形式处均好；权二的两个 Frobenius 根复绝对值为 $\sqrt{\ell_0}$，权一的根为单位根，所以 §9.1 中 $\beta_f\alpha_g\alpha_h\ne\ell_0$ 对四个普通稳定化均成立。定理 B 在此取未改善的同一对角类，推论 8.2 给平衡局地条件，坏素的局部三重符号已在第四节支付。
