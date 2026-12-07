@@ -509,3 +509,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R177：Faber尖点主部、联合一次CRT与精确有限商
 
 [完整证明](results/R177-the-faber-principal-parts-and-one-joint-integer-for-the-original-marked-values.md)。整Faber基把真实cusp主部额外对数成本降至O(√D+log D)，逐Gaussian共轭pair的系数经Vandermonde和几何Gal下降成为固定整分母的纯虚有理数。原SS坐标与harmonic节点乘积一次CRT给真非零有理整数，模每个p^a保原M′；全Int(Z[i])的signed有限评价像满。一个固定非零基坐标可将输出进一步压到0<|A|≤CM。此自由度在全坏时也存在，未据此推出非消失。
+
+
+### R178：单一primitive尖点上的逐Fourier系数与原SS校准
+
+[完整证明](results/R178-one-primitive-cusp-and-exact-single-fourier-readings-of-the-original-tangent.md)。在真实Γ₁(4ℓ)的∞ diamond orbit构造规范weak test k_n：极部为i(q^−n+固定J校正)。完整weight1含Eisenstein的Fourier minor可取ε(j)=+的good primes，故J校正对所有真正signed harmonics及ordinary tangent恒零，残数严格读单个a_n。固定原CM charges与R170的真实lifted SS jets通过积分Serre对偶给degree O(ap)的局部组合，保原usual读数。各选定弱测试可非零，但未证明SS所选的原组合非零。

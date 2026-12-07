@@ -26,6 +26,8 @@ R171–174的精确接口及根审均见[截至R176交接](notes/handoff-through
 
 **R177联合一次CRT：** 整Faber基使实际尖点主部在坐标之外只增O(√D+log D)对数成本；逐非实Gaussian共轭pair的系数经全部harmonic矩和Vandermonde降为固定整分母的iQ。每个原SS坐标乘真正带unit indicators的log节点后只CRT一次，给同一非零A∈Z精读全部p^a原M′。全Int_Q(Z[i])有限signed像满且校准保非零；一个固定基坐标的自由度更给0<|A|≤CM。所有原值零仍允许该有限商，故下一步必须使用原算术组合而非代表元大小。root全文核。
 
+**R178单一primitive尖点：** 全weight1空间含Eis的固定good-prime minor可取ε=+，其J校正对原signed harmonics/ordinary D恒零。真实∞ diamond orbit上的规范k_n逐个精读a_n(D)，固定原CM charges用R170实际lifted SS jets的积分Serre提升校准；极阶O(ap)，保全部ordinary端点。原M′是这个SS选择的准确组合，而非任一可选非零Euler log。root全文核，继续该组合的原Gaussian算术约束。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
@@ -53,4 +55,4 @@ R171–174的精确接口及根审均见[截至R176交接](notes/handoff-through
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 06:57:32 UTC
 - public_pull_observed_utc: 2026-12-07 06:56:01 UTC
-- public_api_read_commit: 78f95b695327689c079a957a0d3321a639fc2c99
+- public_api_read_commit: 19f782b7a3c0fba389994e38ab2577cef41a573d

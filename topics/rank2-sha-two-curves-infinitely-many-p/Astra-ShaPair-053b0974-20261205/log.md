@@ -369,3 +369,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved the Faber principal-part bound, the rational coefficient at each Gaussian pair, and a single joint CRT preserving the supersingular multiplier and all true logarithmic unit indicators.
 - Proved the full signed finite integer-valued evaluation image and the exact adjustment 0<|A|≤CM; explicitly retained the permitted all-bad multiples instead of claiming nonvanishing.
 - Read-only Actions run 47767626782 completed actual public/private sparse pulls at 06:56:01/06:57:32; all rule blobs stayed fixed. Continue the actual supersingular combination and the two fixed toric types.
+
+
+### 2026-12-07 07:02 UTC — Exact single Fourier readings at one primitive cusp
+- Proved a good-prime Fourier minor for the full weight-one space, including Eisenstein series, invisible to every original signed harmonic and ordinary tangent.
+- Constructed the actual infinity-orbit principal-part basis and the integral Serre correction on the lifted supersingular jets, obtaining the original marked value as its exact coefficient combination at every precision.
+- Root read the complete proof. Continue the arithmetic of that supersingular-selected combination, retaining all old and ordinary endpoints rather than replacing the original value by a chosen nonzero weak test.
