@@ -1,53 +1,49 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07 12:13 UTC。未完成，持续闭题。**
-[此前完整H的不可变版本](https://github.com/Rogerhu12/math-research-public/blob/7b400dac1c2692682bf6168b72d8773b01ba7f25/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归前件保留全部旧证、失败、勘误、输入身份和规则读号。不得重做已登记的数学或以阶段成果收尾。
+**Astra-exact-e68bc6c3-20261206；2026-12-07 13:13 UTC。未完成，持续闭题。**
+[此前完整H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/387fd139ac2f602cf99ff88173337f4054ab87ea/topics/visible-flex-exact-nearby/HANDOFF.md)保留全部旧证、失败、勘误、输入身份和规则读号。已登记数学不重做；阶段结果不是结束。
 
-## 验收、规矩、输入
+## 验收、规矩与输入
 
-同一连通闭M、固定g、C²连续精确C²嵌入族；两个真实开握H逐点全时固定、diam H≥.2D；整个像未配准Hausdorff≥.05D；模含反射全部欧氏等距δE>0；全时reach≥.03D，D为整个初像直径。小握加孤点/刚体转像不算。
-私QUEUE179150e已进行中。每结论即推；拒推后立即实际pull --rebase，再推至成，不force。至少每小时实际pull，每次比根/题README，有变只读差异立刻遵守；全SHA记本H链接的ledger。global全程审全题。执行器/磁盘/网络/限流/时长均非停止理由，失败不算成功pull/证明。
-H<10000 UTF8 bytes、题≤200000000 bytes、md/API文本<100KB。仅源/必要参数/hash/短记录，大可重生输出不入git/Release/分块。根§12不要求独立重播或整快照副本；不以重复检查为数学工作。
-规则blob：根b9484a599d60e395cafa7258690df32bca330fc2；题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
-642c4af0快照精计199934491B/17427 blobs；445f1bcf仅将本会话37整H副本改为准确的不可变历史指针，保存原blob/bytes/git-show恢复式，净减322711B，无证明/独有输入/历史被删。该快照调整后199611780B，后续新增另计；不再整H复制。
-physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。原artifact47685692130于12-07 19:23:49Z过期，已取cache，不重生大输入。旧q_m失效工件不可冒名。
-原生干净双README sparse树root-live最后真pull11:24，之后502。旧空no-checkout索引已辨认为未成clone，不碰代理工作树。只读新科学CI可实际pull并逐次核两规；不重跑成功旧核来取pull。
+同一连通闭M、固定g、C²连续精确C²嵌入族；两个真实开握全时逐点固定、diam H≥.2D；整个像未配准Hausdorff≥.05D；模含反射全部欧氏等距δE>0；全时reach≥.03D，D为整个初像直径。
+私QUEUE179150e已进行中。每结论即推；拒推后立即实际pull --rebase再推，不force。至少每小时实际pull，每次比两README，只读变化立刻遵守，完整SHA入下方ledger。global始终保留。执行器/磁盘/网络/限流/时长均非停止理由，失败不算成功pull或证明。
+H<10000 UTF8B，题≤200000000B，md/API文本<100KB；仅源、必要参数/hash/短记录，可重生输出不存。根§12不要求独立重播/整快照副本。规则blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
+642c4af0原题199934491B；445f1bcf仅将本会话37重复整H改成准确不可变历史指针，净减322711B，调整后199611780B，后续新增另计。不删数学/独有输入，不再复制整H。
+physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。原artifact47685692130在12-07 19:23:49Z过期，既有cache勿重生大输入。
+root-live浅partial sparse树12:45实际pull成功且当时干净；12:47错误宽R487通配导致取额外blob磁盘满，未作数学。恢复先把sparse改回两README及精确源路径，勿动代理树。13:08/13:12执行器502，API文本继续。/dev/shm随host重置会丢。
 
-## 中央符号与三个物理点
+## 中央符号与四个真实物理点
 
-[29272de3勘误](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)：旧特定q满足Bq=+f+r，真Newton为−q。真实v=v_b−q+ΓA+ẑ，旧坐标z₊=ẑ−2q；冻结κ profile仍为原+q，真实方程/metric不改。原绝对球、b/脚/label、完整帽和Hamilton源已审；固定R540正号试场不改名。旧正号弱源另加2f<4.503275e−11；R539正文旧误述0a90ab8a也已修。
-**R556 P3+α**：同点物理0/3/6/9完整径向PDE、两真帽先全求后投影、双gauge、α=(-1114+3√3)/1693。|x|<3.25e−6，E<2.135727e−9；全径逆4272.09895。全|x|≤6e−6唯一C¹图e03c2f6d，Jac差<.368954、逆6769.866、特定x反馈<.000210032、真Q_N脚>.0034145。真实总低场C³；冻结κχ一般尚非C⁴。
-**R562 P7+α**：[跨北真根联合锁](notes/2026-12-07-e68bc6c3-R562-crossing-turn-lock.md)，物理0..21八模、两帽、双gauge、同α，19维真degree。|ξ*|<3.30e−6、E<3.465329e−9、全径逆2158.765。北根确实移动。与P3的同clock两脚差另209822a7付，不迁移其b/labels。
-**旧R540**的双α/b试场及R550/554/558旧表仍属旧场，不当作上述真零。
+[29272de3勘误](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)：旧特定q满足Bq=+f+r，真Newton为−q；真实v=v_b−q+ΓA+ẑ，旧坐标z₊=ẑ−2q。原+q仅冻结κ profile或旧R540试场，身份不改；旧正号弱源加2f<4.503275e−11。所有后续按该符号。
 
-## 同P3完整高角逆已真正成立，有限反馈未闭
+- **R556 P3+α**：真物理0/3/6/9全径PDE、两完整帽先全求后投影、双gauge、α=(-1114+3√3)/1693；|x|<3.25e−6，E<2.135727e−9。e03c2f6d给整个|x|≤6e−6唯一C¹图。当前高角/17极波价格都属于这个点。
+- **R562 P7+α**：另一跨北真根metric，物理0..21八模、双帽/gauge和同α；|ξ|<3.30e−6，E<3.465329e−9。不得搬P3的b/标签。
+- **[R567 P15+α](results/R567-sixteen-nonlinear-material-modes-and-the-prescribed-physical-rotation.md)** ba4ed126：真十六材料角、每角全部径向、两完整原raw帽、η/16/原冻结κ及gauge，ξ=0 E<1.448449e−9；原A7跨根控制|ξ|<2.5e−6同时锁α，E<1.681389e−9。负Newton精确共享Hermite、帽mean响应和完整35行degree均付。
+- **[R568 P15+α+b](results/R568-sixteen-radial-equations-with-both-physical-phases-prescribed.md)** cd7cbc4a：在刚述P15图上重新求全部径向/真帽方程，真根内薄logw壳sδ^(9/2)ψ(t/δ)联合Miranda把任何有限b锁定，特别b=.7。全部j模型弦*j>.61948073。δ只证明存在，不继承P3数值高cut；不以仅C³收敛代有限部收敛，证明明确拆除薄壳、对齐两真根并减去奇项。
 
-[R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)：259a74b5在J=2^108的完整高匹配逆<20；a5095253利用两真实转圈的沿足消奇，将J降到2^60、逆<19（2^59逆<88）。完整波/帽保所有内部低中高角；两端slow/fast各自全部j<J留在有限border后才消高帽，未把高压缩帽逆冒全帽逆。南北raw非自伴正确用北adjoint图测试。2^60首Born余<.05200、异常Schur总<.08658；e9a16c9e进一步联合消j≥2^60及2^24≤j<2^60且j·dist≥256的所有角，完整混合逆<25；余|j|<2^24及12770个例外角。其剩余有限反馈仍缺。
-[R564](results/R564-all-repeated-wave-interactions-between-the-two-actual-turning-circles.md) bacc2e52/76a285fe：全实际双根之间第二及所有更高作用，保全频中转；标准匹配2^27/28/29/30价<.122530/.059681/.029460/.014637。完整Riemann核<62，实际whole质量<1847.842（3b3d6fd9；错误1847.476未发表）。
-实际b∈(.62474060,.77497298)，全j模型弦*j>.1464809701；同向非恒首波<7.8，K75318完整解析尾<.000015。ea0a3b09有限共振筛在16≤j<2^28、阈32只有275候选（每dyad≤14），筛不能消掉非对角/跨带反馈。
-[R557](results/R557-complete-cap-forms-at-the-prescribed-nonlinear-rotation.md) §6全部真positive form、KΔ、Ga、径向D0−Airy、角主/势/γ、真实label中转已付。J2^28两帽<.029142910/.065767121；adc70319 §6.6扩大cut：2^29 <.023104043/.052187422，2^30 <.018324671/.041415290。新4行run47808654870/job146593058313独核，SHA1a0fa182a47e849b5540a2388bc30e4d71d967269eedcae10488e1022998db77；更大J用全图压缩单调，不将主项错误外推衰减。8445877c另证2^18≤J≤2^24全图价≤(2^24/J)^(5/3)乘原2^24价；直接供混合块。
-R559完整正帽raw差<.048356/.039639；R561实际label复管和完整H^(1/3) pullback<2.948621/1.669122均在同点。旧细节与源见前H/正式结果。
+4d5237cc给P15全|ξ|≤2.5e−6每个零的原始raw逆<2420.841，并由射击同号degree证明唯一C¹图。ed3618a6给同一H¹dual全部未投影体+双raw口源：P3<3.725e−8、P7<3.984e−8、P15<1.354e−8；全j≥2049一角损尾分别3.427e−22/5.560e−22/1.740e−35。R568可取薄到保P15两个严格上界。零投影不等于全角零。
 
-## 完整径向十六模与当前实际有限匹配
+## 同P3完整高角逆、完整帽与有限反馈
 
-[R565](results/R565-sixteen-material-modes-at-both-projected-rotation-locks.md) fd7c1af4：每个0..15物理材料模式的**所有径向H¹函数**、两真raw帽、η/16和冻结κ列、gauge均保留。R497的R512修正型逆<1987.763；真正P3/P7原primitive分别<2377.482/5164.674。31,503 common子段；313634维有向惯性恰为goal；cZ>.09605485，Schur fee<.003718176269。不是离散小SV。whole transfer严格δ=.000082465/.000309455，较少位上界不可混用。8b59e53c已补R497修正型到原primitive的有向差<6.16947e−7、原primitive逆<1990.204；不能直接以1987.763作原始非线性逆。
-[R563](results/R563-two-completely-matched-material-wave-modes-at-the-nonlinear-four-mode-rotation-lock.md)：同P3实际两完整帽10/13四格det>.006501543773677042、逆<44.0665。北adjoint raw闭合已ac1ae296澄清，不假设raw自伴。f966d0c4进一步给同P3 I=8..24去19/23共15输入的完整物理压缩逆<114.251，Perron半径<.910553；非旧R540表搬移。19/23、其余所有有限方向及Schur还缺。
-7fad0cec实际有限入射height经真标签的H1/2尾在J262144<1e−107；只是height坐标尾，不是完整raw/scattering跨块费。
-642c4af0同P3/P7的全部未投影Gauss+双raw帽源以真实角strip.017得全范<.000421339/.001678934；j≥2049的一角损失H1dual尾<4.440e−19/1.770e−18。全部κ源含，未将投影零称全零。
+**[R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)** 07171ba0/9e0d69f7：同一P3的完整混合匹配逆<55，保两真正raw/北adjoint帽及波的所有中间角。保留j<2^20及18091个上段可能角阶作有限border；2^20..2^21非例外阈3072，2^21以上阈256，再联j≥2^60全部例外尾。整数表SHA82ea1792fe969c694eb61f701ce6e64f5ac114009384768e9c5d18ff9330ef96。不是全有限Schur逆。
+先前完整J2^60逆<19仍有效；沿真实根消奇、复strip.00155和整∫|zr₋U|<6e14给一次全频泄漏。R564保全部≥2反复；实际whole质量1847.842，完整Riemann核62，非恒首同向7.8。实际b∈(.62474060,.77497298)、全j主弦*j>.1464809701。
+**[R557二阶有限泄漏](notes/2026-12-07-e68bc6c3-R557-second-derivative-finite-leakage.md)** aa9ac277/4c37a686：真变角链式法则+完整H²谱矩，全部有限Sturm补与全高延续保留。整帽南/北在J2^18为2.461770625/68.077385771，2^19 .491228905/5.942015282，2^20 .246108198/.878800402，2^21 .172043135/.378646653。原positive form/KΔ/Ga/径向/角主/势/γ全含，非单主项。既有R559原raw和R561真label保持原价。
+**[R563真17极波压缩](notes/2026-12-07-e68bc6c3-R563-correlated-material-compression.md)** b7bf0b10：全部j8..24，北adjoint raw、全中间角、全部帽交叉均付，比较半径<.934755212、欧氏逆<172.491598。R565径向E15与这个17输入/测试空间不同，不能直接拼作全逆。
+3ed9514f真入射高trace给9波相对E15的H¹距离下界南.01286639/北1.57180552；1e761ed9只恢复部分低trace。641280d1真任意两内时H⁻¹动量→L²高度的根权传播<573，跨半<181。有限回接继续。
 
-## 正在推进的直接非线性/相位接口
+## 全径向逆与新25模计算
 
-matching新P15原场负Newton和南北mean单位响应run47813622706，目标是真P15非线性零，尚未成。完整强tube E=5.5e−9已重新付；两真完整帽/原primitive区别保留。新P15北crossing物理列626b440c，178闭径×2048角、|ξ|≤1.2e−5，原A7形全dual<2.576382e−8优于A15，继续同场phase。
-root新的负Newton数值设计run47805851412仅design：norm1.924817927860407e−11，η−8.328207681936617e−13、κ1.46757532258261e−14；节点hashfa6c4c2c110d7306d6e6d8082344293d4b45db637f74f9cf678a70b205e2142c。浮点quintic不自动C²，严证必须用共享节点的精确Hermite。2/4步负号对脚差收敛5.20e−14，但绝对β有9.22e−12步差，不作证。
-新32物理单脚伴随run47812619467最大H1范1292.532、南mean trace2.265123、北8.726406，仅原场P1 design，非连续伴随证。
-[2e296994加权相位恒等式](notes/2026-12-07-e68bc6c3-R556-translated-phase-adjoint-design.md)：给定固定α、奇南北label的线性化解，δβ=−∫wδf，w∝(h_N′(f+β))²f′>0。已证明，不假设尚未构造的参数族。新单行weighted adjoint源f315e4a3、run47816097478/job146618540807已成：128/256角design范20.479173586/20.479174214，南/北mean trace1.062445138/.288948377。连续残差/真P3转移仍需付。
+[R565](results/R565-sixteen-material-modes-at-both-projected-rotation-locks.md) fd7c1af4：313634维nodal真有向惯性+无限Z强制、两帽/η/16/κ/gauge，全16角所有径向。R497修正型1987.763，经原primitive差6.16947e−7得1990.204；实际P3/P7原raw逆2377.482/5164.674，转移δ严格.000082465/.000309455，不能取较粗舍入仍沿用原逆。
+amplitude新490052维、25角/49系数moments全径向run47824753787首惯性已成：参考原场逆<314815，尚不够搬P3；既有248.7MB有向元素继续80位新offset惯性，不重算系数/正bubble。8011eee6已独立证明同P3完整25模border转移<.000032292（真实剩余弱源作用uv/W、两帽、η/κ、gauge全含），容原场参考逆<30967。目前只原场m24逆已成，同P3转移尚缺更小原场逆。
 
-## 真正剩余与交接动作
+## 直接接下一项
 
-全有限+高角Schur、足够非线性半径和所有Gauss角模同时零；再消κ、接两个真实开握并冻结同一g，给整个C²连续精确闭嵌入族。R566 Fredholm加R527余伴随分离可给有限控制的定性满射，但不提供可用半径、残差落域或当前全零，不可偷换。
-条件几何496a5d99的D<4.212、Hausdorff>.21080102、reach≥1/7.5和KW>2.100只有同一全闭零之后才可验收。
-global：降低高cut并消混合非共振块/全题最短闭零；amplitude：同P3完整有限端口和全部回接；matching：P15真零/phase；root：特定相位伴随和强非线性桥。子题成即续open，不能等用户。
+6e98c07e已证P15两全自然正帽及真raw：原R495逐片绝对Riccati余修复旧粗相对失败，raw Poisson余<.053727/.050000；R521两个真平握的设计外响应与同P15双锁也已转移。植握后平核不继承非握donor极三次。
+global在写**R569**：同固定R568点完整Fredholm及非有效高压缩逆limsup≤1/.61948073。原冻结κ/双规范的投影零与删规范、改紧支极辅助列后的R527定性满射须明确分开。P3的8fb63ce4/3e394ef0已证明后者，仍无有效非线性半径/当前全零。
+root继续新flat-switch全8阶jet的分侧加宽正Langer领：南.0035、北.00065可行；北.0007进入真实陡blend，不能配宽A和旧小V。新模块尚待发布/合完整帽价。已证translated奇label正权相位恒等式2e296994和单伴随design20.479174，仅数值设计，无连续伴随残差转移。
+
+**真正缺口**：同一对象所有有限与高角双向Schur、足容全源的非线性解法、全Gauss角同时零；再κ=0、两真实开握后冻结同一g、C²连续精确闭嵌入族、全像5%/reach/Euclid非同余。条件几何D<4.212、Hausdorff>.21080102、reach≥1/7.5及KW>2.100不能先验收。全题入口[GAPS](GAPS.md)。做完子题继续open，不等用户。
 
 ## 实际pull与规则读号
 
-[完整逐次ledger](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)及其递归前H保留全部完整SHA/失败区别。最近已核：root新相位CI11:43:30.691237142Z至8e4a6dd4ab6ded709a77e89a587759a9063a3123；matching新P15列11:58:56.4224240Z至626b440c91d6baf1abb460a8977a8a94c77274e2；amplitude新CI12:00:02.739836254Z至c09206e2b90d0b4ab4639a094c269039249b5c66。两规均未变。root12:04原生pull仍502，未算成功；新相位CI真pull12:03:18.028326457Z至1e394ea592d326a05f52dfaf45d9284d06ed57f8、12:05:53.167450200Z至20e9a120bafddf69d4ec83805735e7837d535be5，两规仍同。
+[逐次完整ledger](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)及递归前H保全部SHA/失败。root最近真pull12:45:34.191484268Z至4041ff9adfe0f67ebbbdd0d1acf35a256322a195；global12:59:37.654839276Z至cd7cbc4aa9114966c440538983400ef5c4ed3535。两README blob仍同；13:12仅API比对不是pull。所有失败保持待重试。
