@@ -1,5 +1,8 @@
 # Actual registered metrics on the physical double-cylinder tori
 
+**Material registration.** The reported two-mark lower bound uses the explicitly chosen material map. The [spatial symmetry and material phase theorem](R940-the-spatial-involutions-of-the-rolling-torus-lock-both-material-phases-in-any-exact-continuous-common-metric.md) shows that the moving meridional phase used for this witness is incompatible with a continuous exact common metric on these symmetric surfaces. The diameter, reach and conformal-class statements retain their original hypotheses. The displacement in the symmetry-compatible registration is a separate physical measurement.
+
+
 On the [strict common-conformal-class geometry](R940-a-nonconvex-rolling-torus-has-one-exact-marked-conformal-class-one-total-area-and-simultaneous-strict-thickness-and-two-displacement-bounds.md), the physical inserted length was solved by recomputing both periodic harmonic coordinates on each new spatial surface. Nine clocks used a 42-by-112 base layout and initial, middle, terminal clocks used an independent 76-by-184 base layout. Both were enriched at the true ends and transitions of the two complete inserted cylinders. The native six-jet evaluator includes the physical new bend, both curvature ramps, the insert and the genuine side ripple. The two-material registration comes from the actual reflection section and equality of the terminal long-axis projection. Two terminal translations were found on each layout. The chosen translations in the meridian coordinate are .19750044 and .19732478; their long-axis residuals are below $8\cdot10^{-14}$.
 
 | Value on the true registered layouts | 42 by 112 | 76 by 184 |
