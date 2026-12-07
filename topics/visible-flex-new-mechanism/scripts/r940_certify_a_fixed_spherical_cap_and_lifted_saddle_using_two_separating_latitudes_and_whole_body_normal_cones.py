@@ -16,12 +16,12 @@ deep.parms=params;deep.spin=spin;base.parms=params
 def exactgeom(t,x,y,whole=False):
     _,m,h,_,_=params(t)
     if not (m>0 and m*E<1 and E/m<1):return False
-    F,N,_=base.sadd(t,x,y,12 if whole else 0)
+    F,N,_=base.sadd(t,x,y,32 if whole else 0)
     A=[v-R*n-(cz if i==2 else 0) for i,(v,n) in enumerate(zip(F,N))]
     rad=sum(sq(v) for v in A)
     if not whole:return b*b-rad>rat(1,25)
     if rad>b*b:return True
-    B=list(A);B[2]-=rat(7,10)*t
+    B=list(A);B[2]-=rat(9,10)*t
     # Relative to the ball center allow a mildly negative support only at the intersection.
     # The independent interior center at c+.70t e_z gives strict star support throughout.
     return dot(B,N)>rat(1,500) and (rad<b*b or dot(A,N)>rat(-61,50))
@@ -32,7 +32,7 @@ def gate():
     assert max(float(hi(t).upper()) for t in (0,1))<float((cz+b*nu).lower())
     assert hi(0)<cz+b*edge
     return dict(hard_rectangle=a,whole_saddle_fan=c,full_lower_ceiling=[str(hi(0)),str(hi(1))],
-        star_vertical_shift='.70*t',mixed_edge_support='> -1.22',shoulder_ball_radius='.465')
+        star_vertical_shift='.90*t',mixed_edge_support='> -1.22',shoulder_ball_radius='.465')
 def circle(z,k,n):
     h=2*arb.pi()*rat(k,n);r=rs*(1-z*z).sqrt()
     return [r*h.cos(),r*h.sin(),cz+rs*z]
