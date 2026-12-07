@@ -606,7 +606,12 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 原29第三位及归先提交d41291b43249b487359df9b4f9852e01d38d0b06已#85 7485493945精确读回。
 - native再离线，按根13继续请求只读两库partial clone/pull；API读取不计actual pull，原13:59/14:01成功回执保留，研究同时继续。
 
-## 2026-12-07 15:03 UTC — R130 actual Hom different and source synchronization
+## 2026-12-07 15:01 UTC — R130 actual Hom different and source synchronization
 - 完整补篇root/global/original核：实际Hom系数迹、两原残值、norm误差、非零trace的p²高度下界、真CM分量descent均付；R130/R64旧结论归先。
 - Actions47844805689两库actual pull于14:42:11/14:44:36成功，完整SHA及log hash入H，三README pins未变；API未冒计pull。
 - moving adjoint的Gr当地一位unramified项已发现，推sν=0的试探撤回；继续真实Hom/GZ比例及原标量，而非以辅助Selmer代usual Sha。
+
+## 2026-12-07 15:04 UTC — full CM Hecke trace and the exact Greenberg local term
+- root/global/author全文核：真实Λ[C_m] quotient、整trace等式、Maksoud原文假设、weight2精确control及off-diagonal归属均付。
+- 当地Gr残余unram位与所证最低长度相等；完整反例及sharp Frobenius-order模型入补篇，未推出sν消失或原c_p非零。
+- R130 different 6872472eb36fa2ea780e37a0c18008c9b213e525已immutable五文件精确回读；#85正文遇secondary限流，已存，15:12 UTC后重试。修正上条记录的UTC分钟为实际15:01。

@@ -109,3 +109,7 @@
 ### R130 补篇：实际积分 Hom 的系数迹与原单CM点
 
 [完整证明](results/R130-supplement-the-coefficient-trace-of-the-integral-division-homomorphism.md)。在真实饱和Hom上，外系数eigenvector迹是Φ′p(h)，并与R130本原两Gaussian残值逐一比较；实际P始终有普通primitive，trace-zero primitive的精确norm误差仍保原未知。非零trace高度至少p²倍固定正下界，原点在ell的p-primary reduction恒零。Pan已刊第一cover模型与实际descent另证选定CM分量上的Hom为零；不据此识别不同分量常数。R130单点主比较、R64抽象norm身份均明确归先，无无限p通常Sha结论。
+
+### R195 第二补篇：完整CM族上的整Hecke迹与精确当地差
+
+[完整证明](results/R195-second-supplement-the-ordinary-hecke-trace-on-the-full-cm-packet.md)。普通CM good-Hecke image为Λ[C_m]，division image去trivial支；Frobenius双性给整group-ring等式π(D_A)=mB。已刊Maksoud旧branch公式与精确weight2控制给非trivial CM伴随Greenberg群至少一位，且该位在off-diagonal。当地unram D与char0传播条件恰差同一位；无由此推出sν=0或原usual母类NV。另给有限平坦complete-intersection模型取等号，说明更强结论需新算术输入。root/global/author全文与原文核对。

@@ -36,6 +36,8 @@ R178/R183–190的整Cartier、真实Frobenius、kerT3、SS星、固定MW log深
 
 ## 当前研究与同步
 
+**R195 moving Hecke补篇。** [完整证明](results/R195-second-supplement-the-ordinary-hecke-trace-on-the-full-cm-packet.md)：full CM quotient恰Λ[C_m]，division quotient去trivial支；full Gorenstein trace在整group ring中为mB，old branch的m²迫非trivial支adjoint生成元含m(z−1)。已刊Maksoud付family与weight2 Greenberg精确control，去exceptional Euler后留一位off-diagonal群。当地unram D却恰有同样一位，char0 propagated finite为零；现有下界可被全吸收，不能推原sν=0或c_p非零。complete-intersection模型证明trace代数本身不能多给一位。
+
 **R130实际Hom不同理想。** [补篇](results/R130-supplement-the-coefficient-trace-of-the-integral-division-homomorphism.md)全文root/global/original核对：完整饱和Hom上系数迹恰Φ′p(h)=ph⁻¹/(h−1)，真正单CM点P与trace t满足(γ−1)t=pγ⁻¹P、height(t)≥p²height(P)/4。两原Gaussian残值使P=(γ−1)z，而Nz modp为原old norm误差；此抽象区别归R64，不重复。P的ell处p-primary reduction恒零；Pan真semistable descent付selected component上Hom为零，未把全分量常数混同。Baker给非零t高度≳p²，故不能以o(p²)估计绕过原c_p。
 
 继续实际R130 CM mother、物理Hom格与R59点的整比例，以及原primitive trace/Robert系数算术。新moving-adjoint Greenberg含一维ell-unramified项，不能当propagated BK；由其非零推sν=0的试探已撤回，正核对精确当地差。局部graph/同一Γ torsor或某非零torus读数，均须真正送到全局原marked输入；原double bad尚未排除。已知jΓ非零不能替c_p非零。
@@ -51,4 +53,4 @@ Actions47844805689/job146717645451两库actual partial clone/pull成功：公43d
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 14:42:11 UTC (GitHub Actions run47844805689)
 - private_pull_observed_utc: 2026-12-07 14:44:36 UTC (GitHub Actions run47844805689)
-- public_api_read_commit: 4b59dc42931955ed23a83f814a7064bb6f7102ac
+- public_api_read_commit: f17cfe6a3c65eb14560fe88833145fcf4fa75020
