@@ -195,3 +195,49 @@ $$
  D^3(v^2)-24xD(v^2)-24y v^2=0,\qquad D(v/x)=-2/x^2 .
 $$
 These are identities before reduction and retain the same $u=a_T$ at every mark.
+
+## The two elliptic primitives on the fixed fibre
+
+Let $p=6l-1>7$, $c=K(0)$, $R=D^{p-2}x$, $v=y+xu$ and $B=D^{p-4}v^2$. Work in characteristic $p$ on $E_0^\#$. Then
+$$
+ D^2B=cv/3,\qquad DB=c(x-u^2)/6,\qquad D^{p-1}v=-cu.             \tag{18}
+$$
+Indeed $D^p=cV$ gives $D^pv^2=2cxv=(c/3)D^2v$. The difference $D^{p-2}v^2-cv/3$ is killed by $D^2$, hence by $V$. It is elliptic with possible pole only at $O$, of order at most $p+4$. Its derivative, killed by $D$, is a $p$th power whose root has at most a simple pole and is constant. Its weight $p+5$ excludes that constant. The same argument at weight $p+4$ proves the first equality. Use $D(x-u^2)=2v$ for the second, of weight $p+3$. Use $D^pv=cx$ and $Du=-x$ for the last, of weight $p+2$. For the pole bounds use the regular coordinate $u-s^{-1}$ at $O$, $s=-x/y$. Thus $D^2W=(c/3)\widehat L_0^2v$ for $W=\widehat L_0^2B$ in (17). The [four-derivative comparison](2026-12-07-four-derivatives-and-the-marked-fixed-connection-for-the-complete-lame-value.md) gives the pole bounds under which this derivative determines the marked sum.
+
+There are elliptic functions $U,A_1$ with
+$$
+ D^{p-2}v=uR+U,\quad B=Ru^2/6+Uu/3+A_1,\quad
+ DU=xR,\quad DA_1=x(U/3+c/6).                                    \tag{19}
+$$
+Apply $V$ to the first formula. For the second use $VB=2D^{p-4}(xv)=D^{p-2}v/3$ and the vertical degree bound two. Applying $D$ proves the last two assertions. Write $X=x^3$, $M=(p-1)/2$, $R=yxA(X)$, $U=U(X)$, $A_1=yx^2T(X)$. The shapes follow from the pole bounds and weights $p,p+1,p+2$. The degrees of $A,U,T$ are at most $l-1,l,l-1$. Explicitly
+$$
+ 6X(1+X)A'+(5X+2)A=-c,\quad U'=A/6,\quad
+ 6X(1+X)T'+(7X+4)T=U/3+c/6.                                      \tag{20}
+$$
+Hence $A=-(c/2)\,{}_2F_1(1,1-l;1+2l;-X)$ through $l-1$. Let $U_*$ integrate $A/6$ with $U_*(0)=0$. Exactness of $x(U/3+c/6)\eta$ forces its Cartier coefficient at $x^{p-1}$ to vanish. Since $[X^{2l-1}](1+X)^M=c$,
+$$
+ U=U_*-c/2-c^{-1}[X^{2l-1}](1+X)^M U_*(X).
+$$
+The last equation in (20) uniquely determines $T$ since a difference gives an elliptic $p$th power of odd weight and pole at most $p+2$. Termwise integration yields $U(-1)-U(0)=c(H_{3l-1}-H_{2l-1})/6$ with $H_m=\sum_{j=1}^m1/j$. Indeed the integral is $c/12$ times $\sum_{n=0}^{l-1}(1-l)_n/((1+2l)_n(n+1))$. Differentiating the terminating Vandermonde identity $F(-l,b;2l;1)=(2l-b)_l/(2l)_l$ at $b=0$ evaluates this sum.
+
+One component after both divided operators is explicit. Write $F_m$ for the elliptic Faber function with principal part $Y^{-m}$ in the strict parameter of the Fay calculation. The weights used below exclude additive constants. Put $L=\widehat L_0$ and $L_{\rm ell}=D^p/p$ on characteristic-zero elliptic functions. After reduction,
+$$
+ W=-y^p u^2/3+I(P)u+J(P),\qquad
+ DI=-\tfrac23\big(cF_{2p+1}+xy^p\big).                            \tag{21}
+$$
+Indeed $V^2B=R/3$. The group-additive function $u^p-R$ has constant $L(u^p-R)$: lift its coproduct defect as $ph$ and apply $L$ in the first factor. The defect reduces to zero since $L$ is integral and invariant. The weight excludes a constant. The product rule gives $L(f^p)=-(Df)^p\bmod p$. The terms differentiating just one factor cancel the vertical contribution since $D^p=cV\bmod p$. The term differentiating every factor once has coefficient $(p-1)!\equiv-1$. Each other distribution of derivatives has a multinomial coefficient divisible by $p$ and its cyclic orbit has length $p$. Thus $LR=x^p$ and $L^2R=-2y^p$.
+
+In characteristic zero $L^2u=-D^{2p-1}x/p^2$. Its pole in the additive coordinate $z$ is $(2p)!\,z^{-2p-1}/p^2$, with $(2p)!/p^2\equiv2$. The strict parameter preserves this principal part since $z=Y+O(Y^{p^2}/p)$ and $2p+1<p^2-2$. Thus $L^2u=2F_{2p+1}$ upon reduction and $L_{\rm ell}^2x=-2DF_{2p+1}$. Comparing $u$ coefficients in $D^2W=(c/3)L^2v$ gives $D^2I=-(2c/3)DF_{2p+1}-4y^{p+1}/3$. The ambiguity in $DI$ is a $p$th power with root of pole order at most three since the full pole bound for $W$ is $3p+2$. A root of the required weight one modulo six is absent in $\langle1,x,y\rangle$.
+
+For the characteristic-zero period lattice $\Lambda$ with $\eta=dz$, write $x=\wp_\Lambda(z)$ and $G_m(\Lambda)=\sum_{\lambda\ne0}\lambda^{-m}$. The three nonzero two-torsion marks have the same value of $D^{2p}x$ since $2p+2$ is divisible by six. Summing their absolutely convergent lattice series gives
+$$
+ (L_{\rm ell}^2x)(D_0)=\frac{(2p+1)!}{3p^2}(2^{2p+2}-1)G_{2p+2}(\Lambda),
+ \qquad D_0=(-1,0).                                                \tag{22}
+$$
+Set $s=x^{-1/2}$ with $y=-s^{-3}\sqrt{1+s^6}$, $z=sH_\ell(s^6)$, $N=(p-2)/3$. Matching the polar part in $s$ gives
+$$
+ F_{2p+1}=-yx^{p-1}P(x^{-3}),\quad
+ P(U)=\left[(1+U)^M/H_\ell(U)\right]_{\le N},\quad
+ (L_{\rm ell}^2x)(D_0)\equiv6P(-1)\pmod p .
+$$
+Here $(s/z)^{2p+1}=H_\ell(s^6)^{-1}$ through degree $2p+1$ and $(1+U)^{-1/2}\equiv(1+U)^M\bmod U^{N+1}$. The lowest remaining power of $x$ is $p-1-3N=1$. The differential identity $H_\ell+6UH_\ell'=(1+U)^{-1/2}$ gives $P(-1)=1-6([\log H_\ell]_{\le N})'(-1)$. This identifies one half-length endpoint with the level-one Hurwitz value (22). The original readout in (17) includes both $I$ and $J$ at every marked torsion point. Its horizontal nonvanishing remains open.
