@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r940_audit_two_new_closed_waist_parameters_on_the_original_complete_material_sphere.py",
-  "source_git_blob": "b4444303412513c1bc5d92ffb3d7a10fbb5809f6",
+  "source_git_blob": "158c8005906192ddb422e6448d94ac4e4cba999e",
   "dependency_blobs": {
     "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f"
   },
@@ -45,5 +45,17 @@
     "job_count": 0,
     "scientific_operations": 0,
     "reason": "The unquoted single-line pip command contains a colon followed by a space; place it in a YAML block scalar. Scientific source, parameters and original retained field are unchanged."
+  },
+  "material_adapter_correction": {
+    "failed_run": 47905766906,
+    "job": 146929736645,
+    "artifact_id": 16097487532,
+    "bytes": 409,
+    "sha256": "5b9d841b6030cbb92f6793ccbbdf146ca97f1ca880f1a68abd854a5ff4e35099",
+    "actual_wall_axis_length": 131,
+    "full_material_rows": 2113,
+    "kernel_initializations": 0,
+    "scientific_parameter_trials": 0,
+    "reason": "The original upper_wall_y labels only the central wall/shoulder component; the remaining sphere rows are the positive-cap chart. Keep those outer rows outside this parameter's material adapter."
   }
 }
