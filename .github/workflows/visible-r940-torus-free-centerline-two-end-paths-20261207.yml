@@ -1,8 +1,5 @@
 name: Check both intrinsic paths before selecting two macroscopic torus marks
 on:
-  push:
-    paths:
-      - 'topics/visible-flex-new-mechanism/computations/20261207-all-registered-translations-of-the-free-centerline-torus-and-their-two-surface-detours.json'
   workflow_dispatch:
 permissions:
   contents: read
