@@ -384,3 +384,9 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [偏心出口的非径共同度量及任长正则可展环](results/R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)。真实正曲率接圈全九相已发展；小宽版有定量存在证，之后任长规则浸入为精确公式。闭面几何仍待两口合拢。
 
 - [R940 真相位 .70 的八标全O3宏下界](results/R940-a-shorter-true-Enneper-material-phase-still-strictly-exceeds-the-required-three-tenths-of-the-complete-initial-diameter.md)：q23/20、τ7/10严格RMS>781/500，故D≤5已达.3D。新完整Nt释放全桥/下盘，r=.5全部重价；旧指定receiver轨迹的短路否证不冒推广到自由末姿。
+
+- [A moving lower disk with both hard two-jets and the true diameter feet](results/R940-the-slanted-diameter-feet-and-the-full-movable-polar-disk-shoulder-of-the-actual-nonreal-donor-have-independent-spatial-gates.md). The complete Hermite and rod seeds fail the geometric tests.
+
+- [Compact tangent-ball completion with an exact diameter and a global variance bound](results/R940-opposite-tangent-balls-determine-a-bounded-Wells-envelope-with-an-exact-diameter-and-a-global-variance-thickness-test.md). The probability-measure formula gives a finite mixed-cell test and a conditional transfer to a continuous source.
+
+- [The first finite closed skin and eight actual marked points](results/R940-admissible-interior-balls-give-one-connected-finite-twisted-disk-skin-with-positive-diameter-and-marked-margins.md). The native finite sphere has radius 0.795589 at diameter 7.883536. Eight physical marks give a rigorous displacement of at least 2.452416319041.
