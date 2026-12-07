@@ -1,0 +1,8 @@
+{
+  "source_commit": "f50e232fe20b86d98e3394702da52042fdd6665d",
+  "retained_current_manifest": "results/runs/47907403362/extension-1-read-H060-fixed-free80-paired-8192-work-after-the-completed-378-search/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2287,
+  "tracked_directory_before_bytes": 199717475,
+  "registry_sha256": "99b94e8dd550e30a3baef347c8fcf825c394357f1163c4b5fe79fbd5ebf7318e"
+}
