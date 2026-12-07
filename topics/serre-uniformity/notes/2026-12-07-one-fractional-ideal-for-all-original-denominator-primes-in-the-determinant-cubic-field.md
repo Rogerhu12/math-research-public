@@ -10,7 +10,7 @@ $$
               p^{7/3}\log^{11/3}(2p)(\log B)^{1/3}.              \tag{1}
  \end{split}
 $$
-原曲线若有三个（计重）$\ell\ge p$ 的正规化子深度，则 $\log B\gg p/\log^3(2p)$。所以对于所有 $\log B\le c p/\log^3(2p)$ 的原有理点（充分小的绝对 $c>0$，且 $p$ 充分大），同一曲线上 $\sum_{\ell\ge p} b_\ell\le2$。这里可有任意个不同分母素数。整数原点用[三色前稿](2026-12-07-the-determinant-cubic-units-and-a-near-quadratic-height-for-every-original-quotient.md)，其界不含 $B$。
+(1)提供原复尖高度对每个实际分母的统一上界，独立于素支撑个数。下面也列出三层比较仅作数值校验；对非整点，[R2065 末段](../results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md) 已由 Tate 惯性给更强的两层结论：任意两个计重的原深度 $\ell\ge p$ 使 $\log B\ge p\log(2p-1)$，无需同一商域。整数原点用[三色前稿](2026-12-07-the-determinant-cubic-units-and-a-near-quadratic-height-for-every-original-quotient.md)，其界不含 $B$。
 
 ## 每个分母素处的同一循环尖阶
 
@@ -81,4 +81,4 @@ $$
 $$
  T/p\ll (1+R)H_3\{\log(2p)+\log^+(T/\log B)\}.
 $$
-因 $H_3/\log B\ll p^{O(1)}$ 及 $R\ll p^{O(1)}$，除去 $(1+R)H_3$ 后可吸收未知量的对数，得到 $T\ll p(1+R)H_3\log(2p)$。这一步消除了 $\log\log B$。最后用 $t\le h$、$hR\ll p\log^2(2p)$ 与 $R\gg1$ 得(1)，并有 $h(J)=p\log B+\log^+|J|$。若有三层 $\ell\ge p$，在 [R1838](../results/R1838-original-period-lattice-and-integral-Cartan-depth-bounds.md) 中仅取这三层，真实扩域次数至多八，故 $1+h(J)\gg p^3$。将 $\log B\le c p/\log^3(2p)$ 代入(1)，第二项是 $o(p^3)$，第一项常数可由 $c$ 选够小，得到结论。该估计仍容许一枚孤立的大 $p$。
+因 $H_3/\log B\ll p^{O(1)}$ 及 $R\ll p^{O(1)}$，除去 $(1+R)H_3$ 后可吸收未知量的对数，得到 $T\ll p(1+R)H_3\log(2p)$。这一步消除了 $\log\log B$。最后用 $t\le h$、$hR\ll p\log^2(2p)$ 与 $R\gg1$ 得(1)，并有 $h(J)=p\log B+\log^+|J|$。若有三层 $\ell\ge p$，在 [R1838](../results/R1838-original-period-lattice-and-integral-Cartan-depth-bounds.md) 中仅取这三层，真实扩域次数至多八，故 $1+h(J)\gg p^3$。将 $\log B\le c p/\log^3(2p)$ 代入(1)，第二项是 $o(p^3)$，第一项常数可由 $c$ 选够小，得到这个较弱的三层数值校验。此深度范围已由前述局部整除涵盖；新上界(1)约束的是独立的无穷位。
