@@ -1,0 +1,41 @@
+name: Verify all four new material paths at freely selected high shoulder stations
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-directed-crown-high-shoulder-continuum-at-the-remaining-material-amplitude-window.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the directed meridian evaluator from the verified crown crossing
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy python-flint
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0b812f462cda7662f28c60d691cd7428d10c83b1" -o directed.py
+          test "$(git hash-object directed.py)" = '0b812f462cda7662f28c60d691cd7428d10c83b1'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cb746cacf504356d1b3fc1d495cafc441d792ce9" -o rangegate.py
+          test "$(git hash-object rangegate.py)" = 'cb746cacf504356d1b3fc1d495cafc441d792ce9'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/1fc4fcf8df5b60672e5bdb222767bd1ef91fe179" -o highproof.py
+          test "$(git hash-object highproof.py)" = '1fc4fcf8df5b60672e5bdb222767bd1ef91fe179'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/e27cdda212a9ee7b7622c1ccc05a22fbcbb1418c" -o eval.py
+          test "$(git hash-object eval.py)" = 'e27cdda212a9ee7b7622c1ccc05a22fbcbb1418c'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16024896099/zip" > archive.zip
+          echo '69bea475d4a33552d57a0dbee5fa91c4005c547f933450baedb83cbed38dc469  archive.zip' | sha256sum -c -
+          unzip -p archive.zip '*new-independent-shoulders-and-actual-shortened-crown-curves.npz' > newpaths.npz
+      - name: Enclose each marked chord and both crossings of the complete original wall
+        run: python eval.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: four-directed-paths-at-the-two-finitely-transported-shoulders
+          path: out/
+          if-no-files-found: warn
