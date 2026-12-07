@@ -1,0 +1,41 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "width": "1/262144",
+  "rootGapInWidths": "1/1024",
+  "weakMetricColumn": 1.2379031191782212e-9,
+  "returnHeadNorm": 2.2661448942477183,
+  "singleFootLower": 0.00002187218454234014,
+  "directTrueReturnLower": 0.000038918212073070967,
+  "rootPreservingPhysicalRadius": 2.3437499999999998e-7,
+  "finiteShapeBounds": [
+    1.0668552249626375e-19,
+    7.464413825935955e-14,
+    9.4229876987983e-8
+  ],
+  "rows": [
+    {
+      "oldInverse": 4690.576000000001,
+      "response": 0.000005806478661142504,
+      "annularFeedback": 0.000013158321971506409,
+      "absoluteUnscaledPivotLower": 0.000025759890101564566,
+      "scaledPivotLower": 0.013189063732001058,
+      "scaledResponseUpper": 0.002972917074504962,
+      "fullInverseUpper": 805965.9143097796,
+      "oldParticularPhaseUpper": 7.397188688266604e-8,
+      "particularPhysicalParameterUpper": 0.0028715917106406147,
+      "newParticularOldBlockNormUpper": 4.931600599134843e-8
+    },
+    {
+      "oldInverse": 3091.6140000000005,
+      "response": 0.000003827118613895057,
+      "annularFeedback": 0.000008672805306558686,
+      "absoluteUnscaledPivotLower": 0.000030245406766512288,
+      "scaledPivotLower": 0.015485648264454291,
+      "scaledResponseUpper": 0.001959484730314269,
+      "fullInverseUpper": 452439.32109650364,
+      "oldParticularPhaseUpper": 8.858040865184241e-8,
+      "particularPhysicalParameterUpper": 0.0029287226763277862,
+      "newParticularOldBlockNormUpper": 5.029715906951062e-8
+    }
+  ]
+}
