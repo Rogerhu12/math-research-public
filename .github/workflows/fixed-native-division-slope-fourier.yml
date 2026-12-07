@@ -1,0 +1,31 @@
+name: Fixed native division slope Fourier certificate
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_fixed_native_division_slope_fourier.py'
+      - '.github/workflows/fixed-native-division-slope-fourier.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/check_fixed_native_division_slope_fourier.py
+          sparse-checkout-cone-mode: false
+      - name: Verify the complete finite-field matrix and division unit
+        env:
+          CERTIFICATE: topics/rank2-sha-infinitely-many-p/scripts/check_fixed_native_division_slope_fourier.py
+        run: |
+          set -euo pipefail
+          python3 --version
+          sha256sum "$CERTIFICATE"
+          python3 "$CERTIFICATE" | tee "$RUNNER_TEMP/division-slope-output.txt"
+          sha256sum "$RUNNER_TEMP/division-slope-output.txt"
