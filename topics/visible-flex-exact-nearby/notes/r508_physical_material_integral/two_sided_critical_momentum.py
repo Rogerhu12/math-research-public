@@ -1,5 +1,6 @@
 """Whole material L2-to-L2 momentum-to-height propagation through both critical collars."""
 import argparse,json,hashlib
+from decimal import Decimal,localcontext
 from pathlib import Path
 import numpy as np
 from r508_material_scalar import Ball,Scalar
@@ -58,10 +59,10 @@ def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
     h=eps*(us*S/C+P*F/(C*W))
     dw=-2*eps*P*(-kn/jt+F/W)/C
     ga=h-eps*us-dw;gd=-h-eps*us-dw
-    if isgerm:logloss=Ball(0.)
+    if isgerm:logloss=Ball(0.);slope=None
     else:
         if lo(kap)<=0 or lo(kn)<=0:raise ValueError('nonpositive interior curvature')
-        logloss=pos(eps*kp.rng()/kap)
+        slope=eps*kp.rng();logloss=pos(slope)/Ball(lo(kap))
     ws=W.sqrt()
     a0=positive_ratio(positive_product(W,ws),-C)
     d0=positive_ratio(Ball(1.),positive_product(positive_product(jt,-C),ws))
@@ -85,12 +86,13 @@ def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
         Pa=pa.rng()+Ball(0.,1e-6 if pulse else 2e-9)
         Ha=eps*(us*(Sa/C-S*Ca/(C*C))+(Pa*F+P*Fa)/(C*W)
                 -P*F*(Ca/C+Wa/W)/(C*W))
+        if tlim<.000099 and not pulse:mu=Ball(max(lo(mu),[18.,1.8][side]))
         local=dict(lwa=mag(Wa/W),ha=mag(Ha),mu=Ball(lo(mu)))
     return dict(H=h,ga=ga,gd=gd,lk=logloss,a=a0,d=d0,q=Q,w=wt,j=jt,W=W,F=F,k=kaMax,
-                t=t,dt=Ball(r)-Ball(l),mu=mu,local=local,isgerm=isgerm,
+                t=t,dt=Ball(r)-Ball(l),mu=mu,local=local,isgerm=isgerm,slope=slope,c=mag(M/C),
                 km=Ball(lo(kn)) if not isgerm else None)
 
-def half(data,side,nt=512):
+def half(data,side,nt=512,physical=False):
     Z=Scalar(data/'meta.json',data/'jets.bin');AF=FullAngular(Z,nt)
     rows=[json.loads(v) for v in (data/'metric.ndjson').read_text().splitlines()]
     if any(a['r']!=b['l'] for a,b in zip(rows,rows[1:])):raise ValueError('metric gap')
@@ -100,7 +102,7 @@ def half(data,side,nt=512):
     # This one dyadic time is deliberately common to both inward estimates.
     l0,l1=sorted((start,mid));lv=[.001,.003,.006,.010,.015,.025,.04]
     cuts=[l0,l1,5.05,6.,rl[0],rr[-1]]
-    for d in lv+[.000018]:cuts.extend([(root+eps*d).hull()[0],(root+eps*d).hull()[1]])
+    for d in lv+[.000018,.00005,.00009,.00012,.00024,.00048,.00096,.00192,.00384,.00768,.01536,.03072]:cuts.extend([(root+eps*d).hull()[0],(root+eps*d).hull()[1]])
     nlo=lo(rt[1]-Ball(.0183));nhi=hi(rt[1]-Ball(.00097))
     cuts.extend([nlo,nhi])
     if side:cuts.extend([hi(rt[1]-Ball(.0183)),lo(rt[1]-Ball(.00097))])
@@ -118,6 +120,16 @@ def half(data,side,nt=512):
                 kg=True;m=germ_values(gr[side],side,l,r)
             else:m=radial_fields(rows[j],l,r)
         z=coef(AF,i,m,gr[side],l,r,root,side,kg,l<nhi and r>nlo)
+        z['logInt']=z['dt']*z['lk']
+        if physical and not kg and lo(z['slope'])>=0:
+            # Integrate -(log kappa)' exactly on a sign-definite cell in inward time.
+            first,last=(l,r) if not side else (r,l)
+            kh=hi((-radial_fields(rows[j],first,first)[1]).rng())
+            kl=max(.00000227345,lo((-radial_fields(rows[j],last,last)[1]).rng()))
+            with localcontext() as ctx:
+                ctx.prec=50
+                lg=(Decimal.from_float(kh)/Decimal.from_float(kl)).ln().next_plus()
+                z['logInt']=Ball(max(0.,np.nextafter(float(lg)+1e-13,np.inf)))
         if l<=hi(root) and r>=lo(root):
             rootmin=min(rootmin,lo(z['q']));rootmax=max(rootmax,hi(z['q']))
         cells.append(z)
@@ -125,8 +137,9 @@ def half(data,side,nt=512):
         raise ValueError('initial density misses the exact root')
     qstart=Ball.endpoints(rootmin,rootmax)
     htop=Ball(0.);hlow=Ball(0.);ex1=Ball(0.);ex0=Ball(0.);haInt=Ball(0.)
-    local=[dict(dhi=0.,dlo=1e20,ahi=0.,ax=0.,mu=1e20) for _ in lv]
+    local=[dict(dhi=0.,dlo=1e20,ahi=0.,ax=0.,mu=1e20,drift=0.,physdl=1e20) for _ in lv]
     omega=Ball(1.);mean=Ball(1.)
+    lc=Ball(0.);diag1=Ball(0.);diag0=Ball(0.);cross1=Ball(0.);cross0=Ball(0.)
     for z in cells:
         width=z['dt'];htop+=width*pos(z['H']);hlow-=width*pos(-z['H'])
         jac=Ball.endpoints(lo(qstart)*lo(exp(hlow))/hi(z['q'])*(1-1e-14),
@@ -150,8 +163,26 @@ def half(data,side,nt=512):
         invd=(Ball(lo(dd)).sqrt()*3).recip()
         e0c=sk*(upp(e0mean*(1+V0*jac*mean))+upp(V0*jac*urt(aa))*invd)
         e0s=upp(Vf*jac*mean*e0mean)+upp(Vf*jac*urt(aa))*invd
-        ex1+=(width*(e1diag+upp(e1couple))+invwidth*upp(e1sing))/2
-        ex0+=(width*(e0diag+upp(e0c))+invwidth*upp(e0s))/2
+        if physical:
+            # Material primitive v_theta = p-mean p. Its transport equation
+            # includes -c*mean(p), and uses I(Vy) with unweighted spatial mean.
+            # All transmission estimates here are in physical material angle.
+            ed1=maxb(z['gd'],mag(z['ga']),Ball(0.))
+            ed0=maxb(z['ga'],-z['gd'],Ball(0.))
+            zz=urt(z['a']);invds=(Ball(lo(z['d'])).sqrt()*3).recip()
+            hz=sk*zz*(1+V0*mean)/mean.sqrt()
+            hv=sk*invds*upp(V0*zz)
+            vz=z['c']/(Ball(lo(z['d']))*mean).sqrt()
+            e0couple=maxb(hz+hv,hv+vz,hz+vz)
+            e0sing=upp(Vf*zz)*(mean.sqrt()+invds)
+            diag1+=width*ed1;diag0+=width*ed0
+            cross1+=width*upp(e1couple)+invwidth*upp(e1sing)
+            cross0+=width*e0couple+invwidth*e0sing
+            lc+=z['logInt']
+            ex1=(diag1+cross1+lc)/2;ex0=(diag0+cross0+lc)/2
+        else:
+            ex1+=(width*(e1diag+upp(e1couple))+invwidth*upp(e1sing))/2
+            ex0+=(width*(e0diag+upp(e0c))+invwidth*upp(e0s))/2
         if z['local']:
             haInt+=width*z['local']['ha']*jac
             logax=z['local']['lwa']*jac+Ball([3.66,.673][side])+haInt
@@ -160,11 +191,13 @@ def half(data,side,nt=512):
                     a['ahi']=max(a['ahi'],hi(aa));a['dhi']=max(a['dhi'],hi(dd))
                     a['dlo']=min(a['dlo'],lo(dd));a['ax']=max(a['ax'],hi(aa*logax))
                     a['mu']=min(a['mu'],lo(z['local']['mu']))
+                    a['drift']=max(a['drift'],hi(z['c']));a['physdl']=min(a['physdl'],lo(z['d']))
     # Perturbed curvature's signed log variation, charged only on the northern pulse.
     extra=Ball(.035347 if side else 0.)/2
     G1=exp(ex1+extra);G0=exp(ex0+extra)
     strong=maxb(z['a']/omega,positive_ratio(Ball(1.),z['d']),z['k']/Ball(lo(z['a']))).sqrt()
     weak=maxb(z['a'],z['k']*z['d'],z['k']/(mean*Ball(lo(jac)))).sqrt()
+    if physical:weak=maxb(z['a'],z['k']*z['d'],z['k']/mean).sqrt()
     costs=[]
     for t0,la in zip(lv,local):
         A,D,Dlo,Ax,m=[Ball(la[name]) for name in ('ahi','dhi','dlo','ax','mu')]
@@ -176,13 +209,15 @@ def half(data,side,nt=512):
         c1=h1*G1*strong;c0=h0*G0*weak
         hmean=ell*(D.sqrt()*Ax+(omega*A).sqrt())+shape*(A/(m*ell)).sqrt()
         lmean=ell*A.sqrt()+shape*(mean/(m*ell)).sqrt()
+        if physical:lmean+=shape*Ball(la['drift'])*(ell/(m*Ball(la['physdl']))).sqrt()
         # The interpolation costs are for band [3*2^j, 6*2^j) and include 2^(-j/6).
         band=(c0*c1).sqrt();dc=(hmean*lmean*G0*G1*weak*strong).sqrt()
         total=(dc*dc+band*band*Ball(4.848)).sqrt() # 1/(1-2^(-1/3))<4.848
         costs.append(dict(layer=t0,band=hi(band),mean=hi(dc),total=hi(total)))
     return dict(side=side,cells=len(cells),mid=mid,logE1=hi(ex1+extra),logE0=hi(ex0+extra),
-                gain1=hi(G1),gain0=hi(G0),rootJMid=[lo(jac),hi(jac)],local=local,fees=costs)
+                physicalPrimitive=physical,logAdverse=hi(lc),diagonal=[hi(diag1),hi(diag0)],cross=[hi(cross1),hi(cross0)],gain1=hi(G1),gain0=hi(G0),rootJMid=[lo(jac),hi(jac)],local=local,fees=costs)
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('data',type=Path);p.add_argument('out',type=Path)
     p.add_argument('--side',type=int,required=True);p.add_argument('--nodes',type=int,default=512)
-    a=p.parse_args();v=half(a.data,a.side,a.nodes);a.out.write_text(json.dumps(v,indent=2)+'\n');print(json.dumps(v),flush=True)
+    p.add_argument('--physical',action='store_true')
+    a=p.parse_args();v=half(a.data,a.side,a.nodes,a.physical);a.out.write_text(json.dumps(v,indent=2)+'\n');print(json.dumps(v),flush=True)
