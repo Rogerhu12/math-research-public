@@ -90,3 +90,16 @@ The complete output state is SHA-256 2afb82b2d917a4b28426791995c157d18b67ee6ccfe
 The returned weighted coefficient L1 defect is 1.099698335263584e-9: temporal-zero contributes 1.0177753626308215e-9, angular absolute frequency two contributes 8.177143372847723e-10, and the resonant/nonresonant parts are 1.972838242583365e-10 / 9.024145110052476e-10. The leading rows still occur at radial indices 2 and 3, angular +/-2 and time zero. These diagnostics motivate resolving the true coupled linear operator in those sectors. They do not prove a compatibility floor or justify changing the frozen target.
 
 The final sampled C D is 9.864146395308218; 294,052 sampled normal chords have largest violation -.013645933709854341. These finite samples are not a new all-domain reach certificate. The original small-body material bound remains below .01015D and cannot meet the macro condition. Artifact 16053552160 holds 47 runtime files, 1,389,691 ZIP bytes, SHA-256 d5fde7bb275cdb2cb95c26a716f1db371449e33f22ebb31a0574c41741f51cc8. Root read the actual full progress/return, entire residual-spectrum report, continuous certificate conclusion and uploader identity; no separate ZIP download is claimed.
+
+## Actual coupled coarse correction on the unchanged problem
+
+The complete computations/larger_clock_frozen_coarse.py has 7775 bytes, Git e328f438cfcd2aead5e5856daca72c4ddbb19e5b and SHA-256 978a19cf1394277017b72676c8bd9cac570110873b8d1d0a9c6a9848baadaa95. It imports the complete frozen-metric and meridian-block implementations above. From the SAME cecc52 at 192 x 10 x 4, it selects two largest inverse-reference eigenvectors in each time-zero angular block 0,1,2,3. These eight orthonormal physical directions are an auxiliary subspace; all actual Gram rows and the whole world basis remain.
+
+It builds the actual three-row Cartesian Gram derivative over the full evaluation grid, checks a mixed central difference, normalizes columns and solves coupled least squares by SVD with rcond=1e-12, reporting all singular values and the projected normal residual. Each backtracked trial must decrease the original full residual cost AND actual sampled relative Gram while every original geometric row stays strictly inactive. It then exchanges original normal pairs and rejects new violations. Both entire metric arrays must remain byte-for-byte unchanged in each saved state. The continuous Fourier checker remains required.
+
+The local 128 x 6 x 3 pilot on original 17a6 was killed with exit 137 before a successful return. Public run 47815944627 instead authenticates cecc52 and canonical 9ece4b3 and executes:
+~~~bash
+python computations/larger_clock_frozen_coarse.py work/prior/block-second.npz --out work/coarse.npz --ns 192 --nq 10 --nt 4 --passes 3 --angular 4 --per-block 2 --relative-floor .0000001
+python computations/clock_full_gram_bound.py work/coarse.npz work/prior/parent/canonical.npz --radial 16384 --epsilon .000001
+~~~
+The complete workflow also returns the full spectrum, all identities and actual rule-read commit. No gain is claimed before its actual return, and the small body's macro material limitation is unchanged.
