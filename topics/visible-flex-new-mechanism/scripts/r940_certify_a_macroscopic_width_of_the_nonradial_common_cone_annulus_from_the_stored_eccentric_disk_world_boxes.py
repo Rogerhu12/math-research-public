@@ -57,7 +57,7 @@ def pack(old,nrad,raw,inp):
         kk=W0+c/w*co+interval("-.000003",".000003")
         mu=2*c*co+interval("-.00028",".00028")
         ku=-2*c/w*si+interval("-.00028",".00028")
-        be=m/kk;der=mu/kk-m*ku/(kk*kk);AA=p*(1+be**2)-der
+        be=m/kk;der=mu/kk-m*ku/(kk*kk);AA=p*(1+(be*be))-der
         # The analytic proof A>0 is independent of this interval division.
         Alo=arb(max(0,float(AA.lower())-1e-8))
         if AA.lower()>0 and not Alo<AA:raise ArithmeticError("unpaid A")
@@ -66,12 +66,12 @@ def pack(old,nrad,raw,inp):
             lo=max(0,j*step-step//2);hi=min(W,j*step+step//2)
             x=interval(lo,hi)/S
             term=(2*r0+x)*x
-            length=term/(r0+(r0*r0+(1+be**2)*term).sqrt())
+            length=term/(r0+(r0*r0+(1+(be*be))*term).sqrt())
             lb=length*be
             off=(lb/(r0+length)).atan()
             theta=angle-off/p
             if not length.is_finite():
-                raise ArithmeticError(f"nonfinite i={i} row={j} P={P} p={p} r0={r0} w={w} c={c} angle={angle} k={kk} beta={be} x={x} term={term} radicand={r0*r0+(1+be**2)*term}")
+                raise ArithmeticError(f"nonfinite i={i} row={j} P={P} p={p} r0={r0} w={w} c={c} angle={angle} k={kk} beta={be} x={x} term={term} radicand={r0*r0+(1+(be*be))*term}")
             lt,el=nearest(length);bt,eb=nearest(lb)
             xi,ei=nearest(theta)
             # Original frame boxes include the entire angular cell. The true
@@ -86,7 +86,7 @@ def pack(old,nrad,raw,inp):
             if j==nr-1:
                 bfac=abs(off.cos()+be*off.sin())
                 ratio=P/(P+length*Alo)
-                edge=ratio*kk*(1+be**2).sqrt()*bfac
+                edge=ratio*kk*(1+(be*be)).sqrt()*bfac
                 kedge=ratio*kk*bfac**2
                 peak_speed=max(peak_speed,roof(edge));peak_curve=max(peak_curve,roof(((p/(P+p*x))**2+kedge**2).sqrt()))
         arr.append(group)
