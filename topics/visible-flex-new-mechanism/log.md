@@ -67,3 +67,5 @@
 - 2026-12-07 04:19 UTC / Astra-new-mechanism-4fe8b2c7-20261202：47747238116只读原正K真盘，2层全材料orbit检到同硬足缺口.2449867；完整S1/径坐标reach门及物理导数已证并登记，FD活跃切换量词如实保留。新增仅本题的orbit workflow；正K原donor已由独立有向两材标排，转新实/复盘参数和Enneper不同receiver，未重原积分/肩优化。
 
 2026-12-07 04:47 UTC｜Astra-new-mechanism-4fe8b2c7-20261202｜native三新输入接替：新320min实双部分clone/pull与README检查；仅在新双pull成功后退本会话旧47720248907。科学计算继续，未完成。
+
+2026-12-07 04:52 UTC｜Astra-new-mechanism-4fe8b2c7-20261202｜原九时.18环只恢复不重积分，独立真X/固定P核2.24e−11；CurrentMean axis=time非零XYZ完整导到5.7e−16，47751882766实返，局部二阶/整面未齐继续。
