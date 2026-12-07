@@ -121,3 +121,11 @@ root按不可变3d8540dd/blobabf8c28a全文亲读独核；另读c96e5849/blob5d1
 主源a6f0159e8d93592c9cfcd187a1820d858fef2264/blobd4f322d951c98e620e5b6ecb71a6949e58cadecc按不可变SHA root全文。独核四根分划的(y−4S²)³关系、无三同源二下降、2处w≥5 Hensel与q|D唯一degree1偶赋值、负g^f不能固定原三挠直线；真CM三点给不同模三迹，再付16q及Minkowski常数。该F₃=Q∛J异于C[2]点域；根审中曾在消息把两域混称，已即刻更正，正式文从未作该错误转移。不同p的靶仍可不同。无新原p扫描。
 
 前结论R2113已成功5f38d639485ede76fcc7853a8747b53848259ef7/blob0e11bc6ffbeef03af43489fc3a7596ea49d51734，证明与H均按提交全文相同。2026-12-07 14:46:48 UTC公库实际git pull --rebase成功HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc；14:50:58私库成功HEADd8c5c7013a9ee23ab843f5ca490d242b1aec73aa。run47758374113/job146721587937完整setup至cleaning日志root亲读，私库网络延迟约4分钟后fast-forward。实际git对象根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤15:46 UTC。
+
+## 2026-12-07 — R2114真实二分域的四次方接触界
+
+- **R2114**：[两条真实二分域的四次方正接触界](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。原负平方参数中，C[pʰ]≅有Q三挠A_b[pʰ]而C[2]/A_b[2]不同，必有效p²ʰ≲ε(10+R)^(1/2+ε)，R仅S的非三倍q≥5；极点个数/大小任意。两真实立方角的乘除导子互补，短理想和及非实留数有效；检测素即使是真pole也由全层CM标量线付q≥3p²ʰ/4。等域精确[b/S]=[u±v]，p/3/所有小裂接触的单位类及单一reverse集合同步测试全付。等域与任大R仍留，不误并不同p的靶/迹。
+
+完整源42f0afc2e6c87fd9e6447cf864a6fc2f4cc2ae2e/blobd2b558013fe0532ec9a0e8874eb7a8d6171b58ce；R2086原源c89a64f95a9f8c8421bff0f6cf9d63b1a03c55a1/blob12d5668db46d962037f358651474e3f5d7986521，root均全文亲读并独核全部矩/圆盘/删坏/尾积分，不把固定格直接外推一般数域。两个Euler多集恰在θ,η一平一非平处分异；惯性互补支撑的两个小阈值乘积R^1/2；非实三角的有效L1由root亲读TZ Th3.1及R251原Borel–Carathéodory推导。真pole转运primitive Tate line成CM代数单位、全ph标量；3处一degree1 Frob的两根cube异锁标签，split处单位矩阵条目保full-depth。根另执行02cbe所需固定5/11/17谓词，结果±1/ref0，只是下一消费者固定证明证书，非原p新扫。
+
+R2112§6前次成功3fa4a4210d86a1eb8c8f475de0ca0a94c7bbb54f/blob58d8c19b759d3afdc29a1b50cdf5c6b38863b35b全文相同。2026-12-07 14:46:48 UTC公库实际git pull --rebase成功HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc；14:50:58私库成功HEADd8c5c7013a9ee23ab843f5ca490d242b1aec73aa。run47758374113/job146721587937完整setup至cleaning日志root亲读，私库网络延迟约4分钟后fast-forward。实际git对象根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤15:46 UTC。

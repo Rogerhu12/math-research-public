@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2114**：[两条真实二分域的四次方正接触界](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。原负平方参数中，C[pʰ]≅有Q三挠A_b[pʰ]而C[2]/A_b[2]不同，必有效p²ʰ≲ε(10+R)^(1/2+ε)，R仅S的非三倍q≥5；极点个数/大小任意。两真实立方角的乘除导子互补，短理想和及非实留数有效；检测素即使是真pole也由全层CM标量线付q≥3p²ʰ/4。等域精确[b/S]=[u±v]，p/3/所有小裂接触的单位类及单一reverse集合同步测试全付。等域与任大R仍留，不误并不同p的靶/迹。
+
 - **R2112应用补充：原三分划的指定负理想类**：[同一R2112 §6](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。F₃=Q∛(2uv/S)=Q∛J上L₃=F₃√(1+γ²)非平、全部未歧且6uvS全裂。每枚负素理想𝔮|q均迫p²ʰ≤16q，故Minkowski给p²ʰ≤128/(9π)√|discF₃|≤128√3/(3π)rad₃(2uv/S)。同一真三挠靶支付任剩余次数，无ray模数；单层去log，不把不同CM迹误合全积。F₃异于原二挠三次域；变化判别式仍留。
 
 - **R2113**：[固定实域无条件张成与全部原二邻系统中央零](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。任实二次k、任同余群的k型闭轨无条件张成紧模曲线复H₁；固定裂素幂的双截断分别余C^(−1/3+ε)、C^(−1/6+ε)。原J>1728非整S₃二挠，任何同一q首项单位的两parity高阶PS、每个p²或2p² St₂真g，均有L(gWε_K^e,1)=0；p²全双零，真扭G在原F增秩、F/H至少三/六零。不限p|D_k、L′g或辅助角导子；同一g的反奇偶周期、一次全张量降导、四独立奇线和原A_g的AST对数全付。复张成不声称整指数；指定原W的反向非零仍缺，非绝对界。

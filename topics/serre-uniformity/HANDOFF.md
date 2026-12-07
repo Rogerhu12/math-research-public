@@ -16,9 +16,13 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成，持续原
 
 ## 最新正式结论
 
+- **R2114**：[两条真实二分域的四次方正接触界](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。原负平方参数中，C[pʰ]≅有Q三挠A_b[pʰ]而C[2]/A_b[2]不同，必有效p²ʰ≲ε(10+R)^(1/2+ε)，R仅S的非三倍q≥5；极点个数/大小任意。两真实立方角的乘除导子互补，短理想和及非实留数有效；检测素即使是真pole也由全层CM标量线付q≥3p²ʰ/4。等域精确[b/S]=[u±v]，p/3/所有小裂接触的单位类及单一reverse集合同步测试全付。等域与任大R仍留，不误并不同p的靶/迹。
+
+R2114源42f0afc2/blobd2b55801与R2086原解析c89a64f9/blob12d5668d根全文独核；TZ Th3.1及R251留数证明亲读。两域相等替代、每p可异靶/反向集明确保留。
+
 - **R2112应用补充：原三分划的指定负理想类**：[同一R2112 §6](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。F₃=Q∛(2uv/S)=Q∛J上L₃=F₃√(1+γ²)非平、全部未歧且6uvS全裂。每枚负素理想𝔮|q均迫p²ʰ≤16q，故Minkowski给p²ʰ≤128/(9π)√|discF₃|≤128√3/(3π)rad₃(2uv/S)。同一真三挠靶支付任剩余次数，无ray模数；单层去log，不把不同CM迹误合全积。F₃异于原二挠三次域；变化判别式仍留。
 
-R2112§6源a6f0159e/blobd4f322d9已根全文独核并完整证明正式；F₃分划与F₂二挠准确区分。不同p迹不可并同差。
+R2112§6成功3fa4a4210d86a1eb8c8f475de0ca0a94c7bbb54f/blob58d8c19b759d3afdc29a1b50cdf5c6b38863b35b，源a6f0159e/blobd4f322d9根全文独核；F₃分划与F₂二挠准确区分。不同p迹不可并同差。
 
 - **R2113**：[固定实域无条件张成与全部原二邻系统中央零](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。任实二次k、任同余群的k型闭轨无条件张成紧模曲线复H₁；固定裂素幂的双截断分别余C^(−1/3+ε)、C^(−1/6+ε)。原J>1728非整S₃二挠，任何同一q首项单位的两parity高阶PS、每个p²或2p² St₂真g，均有L(gWε_K^e,1)=0；p²全双零，真扭G在原F增秩、F/H至少三/六零。不限p|D_k、L′g或辅助角导子；同一g的反奇偶周期、一次全张量降导、四独立奇线和原A_g的AST对数全付。复张成不声称整指数；指定原W的反向非零仍缺，非绝对界。
 
@@ -33,13 +37,13 @@ R2111/§4真原F秩包与整n-content/高度二择、R2110固定d两幂方程及
 
 1. 负ideal源a6f0159e8d93592c9cfcd187a1820d858fef2264/blobd4f322d951c98e620e5b6ecb71a6949e58cadecc，notes/2026-12-07-the-negative-ideal-class-of-the-original-pure-cubic-field-and-its-least-prime.md。已正式R2112§6，root全文独核；F₃=Q∛(2uv/S)为三分划域，异于C[2]的F₂。L₃处处未歧、6uvS全裂；负类Minkowski给单p无log界。继续消费者，不重复登记或误合不同p迹。
 
-2. R⁴源42f0afc2e6c87fd9e6447cf864a6fc2f4cc2ae2e/blobd2b558013fe0532ec9a0e8874eb7a8d6171b58ce，notes/2026-12-07-a-fourth-power-positive-contact-bound-from-the-two-actual-two-division-fields.md。root待全文及R2086原源c89a64f95a9f8c8421bff0f6cf9d63b1a03c55a1/notes/2026-12-07-short-eisenstein-ideal-sums-and-the-fourth-power-conductor-product-of-every-noncube.md §§2–4短和/去坏Euler/有效非实留数核。非等二域才给R≳p^(4h−ε)，等二域另处理，不删任大R。
+2. R⁴源42f0afc2e6c87fd9e6447cf864a6fc2f4cc2ae2e/blobd2b558013fe0532ec9a0e8874eb7a8d6171b58ce，notes/2026-12-07-a-fourth-power-positive-contact-bound-from-the-two-actual-two-division-fields.md。已正式R2114，root全文独核；R2086原源c89a64f95a9f8c8421bff0f6cf9d63b1a03c55a1/notes/2026-12-07-short-eisenstein-ideal-sums-and-the-fourth-power-conductor-product-of-every-noncube.md §§2–4短和/去坏Euler及TZ有效非实留数均已核。非等二域才给R≳p^(4h−ε)，等域/任大R继续。
 
-3. 全w两线性因子源02cbe19ac158d1162899297a3d8303fe39972c8a/blobff6ca89f035c80faf26ba11ea85fb7c072eac2c8，notes/2026-12-07-a-separate-active-prime-in-each-linear-factor-at-negative-square-poles.md，root待全文。5/11/17固定原谓词与旧972证书消u±v任一在6外cube；w1且3|s3的单ℓ是旧BVY C1/2空支，不重计。其全w二处选向和两活动素准确大小余支须核。
+3. 全w两线性因子源02cbe19ac158d1162899297a3d8303fe39972c8a/blobff6ca89f035c80faf26ba11ea85fb7c072eac2c8，notes/2026-12-07-a-separate-active-prime-in-each-linear-factor-at-negative-square-poles.md，root已全文，5/11/17固定谓词独立实跑±1/ref0；旧972/BVY适配仍核。目标消u±v任一在6外cube；w1且3|s3的单ℓ是旧BVY C1/2空支，不重计。其全w二处选向和两活动素准确大小余支须核。
 
 4. CM三下降/大小最新ce930c6197c3f5cff1f92f43d840be5c5c6431d6/blob76e46b5aa51e6983f25290d8fccc949224634e26，notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md（包含37e前版）。root待最新版全文：多split/inert真实3下降、精确3位同向、Nelson固定arch权、classno odd二下降，已刊rank0与预印本rank1消费必须分开。BF2206.09874v3 Cor2 root已直接读；BT Annals2026摘要读而完整Th1.1仍待。不得用已空单ℓBSD窗充新覆盖。
 
-5. 辛型/匹配二域源32e5162c5efec898ebb5258db77f9b991186d746/bloba458a2c8c868b43160b5eb7f4830526dd974ce8d，notes/2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md，root待全文。全部reverse q为QR、split大小及等线F/符号只在完整核后正式。
+5. 辛型/匹配二域源32e5162c5efec898ebb5258db77f9b991186d746/bloba458a2c8c868b43160b5eb7f4830526dd974ce8d，notes/2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md，root已全文，数学独核进行；全部reverse q为QR、split大小及等线F/符号只在完整核后正式。
 
 6. R2113后global继续指定原Wε_K^e的反向非零。八线bf0e41d7/单因子666bdc8a/七母dacd92cb全路径与旧核验在档；未付S₄ BSV、七type物理period不因本页实S₃接口完成而删。已否定桥继续封口：同奇偶有向交数恒零、跨导子mod3本原性可失、逐Hilbert共轭另选CM图非同一全局图。
 
