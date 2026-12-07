@@ -23,3 +23,25 @@ A nonconstant harmonic function on an annulus has isolated interior critical poi
 The responses restricted to the mirror arc are thus linearly independent even on small subarcs. One can choose as many points as there are responses, giving an invertible evaluation matrix. Smooth normal bumps about those points, reflected across both meridians, give an invertible matrix of actual integrated shape derivatives when their supports are sufficiently small. Reflection into the lower half sphere produces a complete closed physical perturbation. The potentials depend differentiably on these finitely many shape parameters by the uniformly elliptic fixed-boundary variational problem. The ordinary inverse function theorem yields the claimed local open set of attained *nonlinear* responses. The strict curvature, capsule support, diameter, and panel clearances of the reference are stable under small $C^2$ changes. The hard opening and moving material seat agree exactly throughout this construction.
 
 In particular each measured finite vector of constant-to-cosine fluxes can be moved a positive distance towards its rotation-invariant value while keeping the conductance fixed. The other Fourier pairings and the conformal density on the true equipotential circles impose further conditions. Neither uniform control as the number of modes grows nor an open neighbourhood reaching the entire measured discrepancy is asserted. [Actual physical responses, norms and computed shape action](R940-the-two-hard-boundary-circles-of-a-complete-soft-annulus-impose-a-one-ppm-harmonic-flux-test-under-arbitrary-interior-registration.md)
+
+### Normal motion and the remaining angular density
+
+In an oriented orthonormal frame of the physical surface use $II=N\cdot d^2F$. A physical velocity $fN+W$, with $W$ tangent, produces
+$$
+\dot g=\mathcal L_W g-2fII.
+$$
+On an open conformal patch the trace-free equation $(\mathcal L_Wg)^0=2fII^0$ removes the trace-free metric change. To compute its principal symbol at a nonzero cotangent direction, take its unit dual $e$ as first frame vector. The two trace-free equations have left-hand sides $i|\zeta|W_e$ and $i|\zeta|W_{e^\perp}$, so $\operatorname{div}W$ has symbol $2II^0(e,e)f$. The remaining conformal logarithmic change is $\dot h=\operatorname{div}W-2Hf$, with symbol
+$$
+\sigma_e(\dot h)=-2II(e^\perp,e^\perp)f .
+$$
+The symbol is bounded away from zero in every direction on patches where both principal curvatures have one sign and magnitudes bounded below. On a saddle it vanishes in frequency directions perpendicular to an asymptotic tangent. This local symbol does not eliminate the two registered boundary conditions or supply a global inverse. The two-boundary flux differential above measures those conditions directly.
+
+The joined registered sphere supplies one fixed trial density on the sphere with $z$ the signed axial coordinate and $\eta=\operatorname{arctanh}|z|$. On the negative shoulder $dv/d\eta=J/\sigma$, $J''=(.12v)^2J$, and
+$$
+h=\log\lambda=2\log(J\cosh\eta/\sigma),\quad h_\eta=2J'/\sigma+2\tanh\eta .
+$$
+The central cylinder uses $J=1$. On the positive disk,
+$$
+h=2\log(c/D),\qquad D=1+|z|+\frac{c^2}{4R^2}(1-|z|).
+$$
+The soft cubic B-spline has 25 coefficients. Its six boundary coefficients enforce $h,h_\eta,h_{\eta\eta}$ at both ends, leaving 19 free coefficients with zero boundary jets. At zero increment the physical trial density was recovered to $5.02\cdot10^{-14}$. The independent shoulder integration showed discrepancies below $2.7\cdot10^{-15}$ in value and both derivatives in $\eta$. A joint spatial and coefficient finite-difference check gave $1.48\cdot10^{-8}$ in the first derivative and an independent relative second derivative check gave $1.40\cdot10^{-9}$. [Importable density and full free design](../scripts/r940_hard_locked_radial_density_for_the_joined_shoulder_and_stereographic_spindle.py) · [Independent physical density audit](https://github.com/Rogerhu12/math-research-public/actions/runs/47875854482/artifacts/16085860756)
