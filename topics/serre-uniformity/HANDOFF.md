@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；既有2026-12-07登记。**未完成，持续原
 
 ## 最新正式结论
 
+**R2109应用补充：真定向CM极点与两相邻范数的全p消费者**：[同母附页](results/R2109-oriented-cubic-pole-consumers.md)。原负平方模型每个裂极点的固定π−必π−³=1(P)，匹配再π−=1；T模12的完整符号表使rad N(T)N(T+1)|uv且T≡2,5,8mod12时全p>37满射。每固定惰M的p另有负相位Cheb族，通过旧μ6/μ4商、432及任预定有限原局部N比较，真实R无界仍全p37满射；检测q不声称固定A1[p]的Frob1。一般原uv与相容全部相位仍留。
+
+R2111补充成功16f675585cf8f611ee13411dc30a3c85d2706938/blob9eba1600a1186d1980ef9b5953f7a1d1e0f8db57，完整保原§4后追加并不可变回读。
+
 **R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。任d>4两parity，m2/4/适用8映射各有r logden≲p²logp；同一全实Gram D在全极点只付一次范数，高d另有r(1+hJ)同界。真实二层或另更大p迫每型每g所有适用映射非挠；J>1728真S3且n^(1/p)≥p11，每型至少(1/30−o1)同g在Q⊂F2⊂F6两次增秩且L(G/F6)至少五零。反向非零与绝对p界仍缺。
 
 R2112补充成功707352ba193037d8083a2f74f2e7903e1a5cf40a/blob9b2b3b20da42f912e9e151dba109a71495c08df4，原子正文五元旧H且不可变全文同文。
@@ -32,11 +36,11 @@ R2095c87c33ed真m2/Psum无半点、sfuv²精确二号导子、全正squarec4最�
 
 1. 饱和DVR源03464227/blob9bf29b37已正式并R2111完整证明，含最终两节数值门；全20606字符root不可变回读并核，不再待入账。三核新源584a07968f4483213c06919d7877690fd54a216c/blobaab7ce55919b1d5fb049bdfd163a14ecbac499d1，notes/2026-12-08-all-three-fourier-classes-on-the-original-four-cyclic-three-kernels.md，全20994字root已读；all-three Sturm与μ3低行污染根核，待本源Lemos与旧R1931/2041/2086去重源归档后正式。
 
-2. 原CM pole定向9a91c79ffc66bcc55195a29c2ecdd40c04782263/blobb8bbf799dd8b4e5859b7c49d72589b99d4df63c6，notes/2026-12-07-the-oriented-cubic-symbol-of-the-original-negative-square-poles.md，全19341字root全文/两norm/交域/Thue已核。真π_−³=1(P)，matched再π_−=1；T mod12四对四强P|T或T+1，rad N(T)N(T+1)在uv且T2/5/8mod12全p37排。另每固定惰M p的负相位Cheb族过旧µ6/µ4商、432和任预指定有限原localN，真实R无界，但检测q不通过固定A1[p]Fr1，已明确。2^n,6^n旧Tate早空不重计。R2109母86k需同母附页，不越100k；主源proof不依未核新预印本。
+2. 原CM pole定向9a91c79f/blob b8bbf799已完整入R2109同母附页（旧主稿86KB只添pointer）；冻结全源与三类消费者、检测q无固定A1 Frob1承诺、旧空T族撤回边界均保。
 
 3. CM三下降/大小ce930c6197c3f5cff1f92f43d840be5c5c6431d6/blob76e46b5aa51e6983f25290d8fccc949224634e26，notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md，37249字待root全文。BF2206.09874v3 Cor2、BT2506.03465v2 Th1.1（已刊Annals2026）root已直接核；Nelson混合3下降/2奇类数待审，WanXiangXu2611.29641rank1预印本未核不作无条件。
 
-4. working未登记：global原三核T₃真MW/μ3与三个étale的两标架、三次rank升，须先完整查重R1931/2041/2086且全文核；height真F₂两个P虚单位源9cd1920e/blobd2f1cf9，待根全文，更新真指定ideal指数/高层Fermat大立方消费者在working；kummer Heegner300616a14a47387305eb0085173169c278b7c47a/blob52dcfc35c67930f91325e8c877ff7740bdd59671全12382字根读，Matar–Nekovář1808.09544v2 pp1–2原(0.3)/(0.11)已根核；含global(1−c)真可除/strict pole Smith，Tam自动槽去重增量待最终源。三项都不预宣排全p。
+4. working未登记：global原三核T₃真MW/μ3与三个étale的两标架、三次rank升，须先完整查重R1931/2041/2086且全文核；height真F₂最终efb88698f56d6578afca5b9a2a6997da98285eeb/bloba9e758e3d16f2a747b838dad58788f6fe7fff3b1，notes/2026-12-07-two-explicit-p-primary-ideal-classes-in-the-original-two-division-cubic-field.md，全18104字符root全文独核；两指定ideal、P局部矩阵、指数Smith、Normγ−1以及primitive X大立方>H^(5/4)消费者均通过，待R2114同母附页；kummer Heegner300616a14a47387305eb0085173169c278b7c47a/blob52dcfc35c67930f91325e8c877ff7740bdd59671全12382字根读，Matar–Nekovář1808.09544v2 pp1–2原(0.3)/(0.11)已根核；含global(1−c)真可除/strict pole Smith，Tam自动槽去重增量待最终源。三项都不预宣排全p。
 
 ## 全局余门
 

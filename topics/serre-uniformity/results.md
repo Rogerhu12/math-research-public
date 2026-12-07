@@ -288,3 +288,6 @@
 
 
 **R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。任d>4两parity，m2/4/适用8映射各有r logden≲p²logp；同一全实Gram D在全极点只付一次范数，高d另有r(1+hJ)同界。真实二层或另更大p迫每型每g所有适用映射非挠；J>1728真S3且n^(1/p)≥p11，每型至少(1/30−o1)同g在Q⊂F2⊂F6两次增秩且L(G/F6)至少五零。反向非零与绝对p界仍缺。
+
+
+**R2109应用补充：真定向CM极点与两相邻范数的全p消费者**：[同母附页](results/R2109-oriented-cubic-pole-consumers.md)。原负平方模型每个裂极点的固定π−必π−³=1(P)，匹配再π−=1；T模12的完整符号表使rad N(T)N(T+1)|uv且T≡2,5,8mod12时全p>37满射。每固定惰M的p另有负相位Cheb族，通过旧μ6/μ4商、432及任预定有限原局部N比较，真实R无界仍全p37满射；检测q不声称固定A1[p]的Frob1。一般原uv与相容全部相位仍留。
