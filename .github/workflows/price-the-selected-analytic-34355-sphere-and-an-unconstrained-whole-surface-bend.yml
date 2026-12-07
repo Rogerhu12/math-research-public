@@ -1,0 +1,54 @@
+name: Price the whole selected analytic sphere and a free displacement of the two real marks
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/price-the-selected-analytic-34355-sphere-and-an-unconstrained-whole-surface-bend.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_entire_certified_analytic_34355_site_initial_sphere_through_a_shortening_of_two_free_material_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_an_explicit_relative_34355_center_closed_reference_and_its_true_Enneper_material_address.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the registered whole initial source and both physical material marks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p staged result
+          gh api repos/${{ github.repository }}/actions/artifacts/16060699490/zip > reference.zip
+          gh api repos/${{ github.repository }}/git/blobs/4f246b20cf123c7ea3ee1e9af0c832cd70eba225 --jq .content | base64 --decode > staged/entropy.py
+          test "$(git hash-object staged/entropy.py)" = "4f246b20cf123c7ea3ee1e9af0c832cd70eba225"
+          cp topics/visible-flex-new-mechanism/scripts/r940_bend_the_entire_certified_analytic_34355_site_initial_sphere_through_a_shortening_of_two_free_material_marks.py staged/study.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_an_explicit_relative_34355_center_closed_reference_and_its_true_Enneper_material_address.py staged/address.py
+          test "$(git hash-object staged/study.py)" = "9422344abae262225edb92650f15d35dc30ac101"
+          test "$(git hash-object staged/address.py)" = "ae3b653154b3fcdfff190b3e5a6c6cacafd9b659"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Follow the entire closed world surface together with its material two-jets
+        run: python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-analytic-thick-34355-sphere-and-its-released-material-bending-field
+          path: |
+            result/*.npz
+            result/*.json
+          retention-days: 14
