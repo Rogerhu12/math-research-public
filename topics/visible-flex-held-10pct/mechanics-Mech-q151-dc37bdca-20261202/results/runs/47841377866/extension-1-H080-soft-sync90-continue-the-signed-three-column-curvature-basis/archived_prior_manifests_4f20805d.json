@@ -1,0 +1,8 @@
+{
+  "source_commit": "0f910d8e51e30419042e2b3e7b1a3433a12e762e",
+  "retained_current_manifest": "results/runs/47841377866/extension-1-H080-soft-sync90-continue-the-signed-three-column-curvature-basis/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199944015,
+  "registry_sha256": "3df9d12e35c3721c1679d03ac6acdd05bf000cb5e3a740f0f74cad5b95e06495"
+}
