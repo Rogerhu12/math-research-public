@@ -35,3 +35,6 @@
 - [整张连续闭初帽上两组材料点的真实内距下界](results/R940-integer-lipschitz-potentials-on-an-enclosing-volume-give-intrinsic-distance-lower-bounds-for-the-complete-smoothed-nonreal-cap.md)。实际狭域的103,836个四面体逐个整数验证，初弦2.23687/2.22729提升为初内距下界4.87995942/4.98093727。与真实末弦比较仍留窗口。
 
 - [有限标平移与真实最近点投影给完整几何可行材料族](results/R940-finite-registered-translations-and-true-nearest-projections-give-a-complete-geometrically-feasible-material-isotopy.md)。显式全局可逆条件、投影Jac和有限时间拼合；共同g在随材点算，形状几何在同一整Eulerian面算。seed未标像不变，不能计完成。
+
+- [真实自由帽最坏弦对的切梯校准](results/R940-tangent-lipschitz-potentials-and-intrinsically-protected-balls-bound-the-true-complementary-cap-distance-across-the-nonreal-donor.md)。整自由帽内距≥6.557840621，对应末态弦≤5.157779236；全闭初面的另组内距≥4.923940055。
+- [原硬盘的均匀短角窗及全部相位长弦账](results/R940-a-uniform-native-minimizing-window-and-certified-cap-potentials-test-continuous-rim-materials-through-every-physical-phase.md)。角距≤.69557666450在整个初面中沿真盘最短；26,036个额外长角矩形已全相过门，383,052个长角矩形待查。
