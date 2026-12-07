@@ -272,3 +272,7 @@
 - [正宽共度量材料带跨越鞍片、平面接头、整个圆角与球帽](results/R940-a-plane-quadrant-carries-an-entire-positive-width-material-band-from-a-bending-saddle-across-a-rounding-and-onto-a-spherical-cap.md)。
 - [第一斜截面强制两材料标记的全初内距至少为 4.055](results/R940-an-entire-oblique-interior-disk-forces-a-four-unit-initial-intrinsic-distance-between-the-material-marks-of-a-mounted-saddle-and-spherical-cap.md)。
 - [最短测地穿截面时的连续切向提高距离下界，并给出鞍点无标见证](results/R940-the-continuous-tangent-of-a-shortest-geodesic-improves-an-interior-path-separator-on-the-mounted-saddle.md)。
+
+- [五个严格凸空间方向的实际接受步和独立几何复核](notes/2026-12-07-five-strictly-convex-world-directions-move-the-whole-rolling-torus-with-all-current-geometry-rows.md)。
+- [双平筒同模环面九时实场与独立面积密度差](results/R940-two-independent-physical-layouts-price-the-registered-metric-and-area-moments-of-the-complete-period-controlled-torus.md)。
+- [弯脊半径全窗的严格厚度以及两套独立高阶调和试场](results/R940-all-spine-radii-in-the-marked-period-search-have-a-global-reach-margin-and-the-independent-Dirichlet-fields-narrow-the-period-brackets.md)。
