@@ -1,0 +1,20 @@
+# The unit interior control in the original 25 material rows
+
+Put \(\ell=7/2048\), \(d=d_1\) from R540. Use \(v=v_b+\xi dA_3\), \(w=w_b e^{\xi d}\), with the original R497 material angle, both physical cap graphs, zero auxiliary coefficient at the comparison fields, and the fixed R497 weak exterior column. The real \(A_3\) multiplies the unnormalized cosines: its four frozen coefficients are \(2.084810476073277,-.21652544470742024,.01112847350650719,.004986358903710523\). The support is disjoint from both physical cuts, both turning circles, the center and the amplitude mark.
+
+Write \(D,S,G,V\) for the four actual moment matrices with the convention of the R570 Ritz residual and \(r_4,r_5,r_6\) for its three radial metric rows. The signed functional \(g_1\) obtained by differentiating the geometric weak body has test-slope and test-value vectors
+\[
+ P=d'(r_4-DA_3)-dSA_3,\qquad
+ H=d'(r_6-S^TA_3)+d[r_5-(G+V)A_3].
+\]
+This is the weak variation from R562, now using 25 rows. The 49 angular coefficient channels and their outward radii enclose the full products; the original Ritz intervals of \(G,V,r_5\) cover the true determinant terms. Compact support gives zero polar and scalar gauge sources. The linear operator applied to the response still includes both complete raw end maps, the northern metric-scale column, and its separate auxiliary unknown.
+
+The new selector uses the signed elements from artifact 16062984065 and the Ritz coefficient models from 16076361589, with the exact SHA checks in the read-only workflow. The radial source observer builds a common partition of 19332 cells, including 7437 meeting the shell. On the latter the unnormalized smoothing kernel is \(\beta(x)=e^{4-1/[x(1-x)]}\). Its linear interpolation on 65536 equal intervals has pointwise error below \(52/65536^2\): differentiating twice gives \(|\beta''|\le e^{4-y}(y^4+2y^3+2y^2)\le416\), \(y=1/[x(1-x)]\ge4\). Reflection fixes the first moment. Direct 55-digit parameter evaluation and positive long-double prefix integration give mass greater than .2. Each accumulated normalized moment error from interpolation is bounded by the normalized density's \(L^1\) error \(2(52/65536^2)/.2<1.22\,10^{-7}\); \(1.23\,10^{-7}\) includes conversion and accumulation. Indeed each of the \(65536\) nonnegative cells has absolute floating summation error below \(2^{-61}\) times the preceding sum, which never exceeds 1; the local polynomial evaluations use fewer than 50 operations on numbers below 2 before scaling by the cell width. The omitted tail at \(i\le100\) is below \(e^{-650}\). For the four translated step jumps with absolute sum 6, Taylor integration gives uncertainties \(7\,10^{-12},5\,10^{-10},10^{-6}\) in \(d,d',d''\). Beyond a transition the full normalized mass and first moment agree, so the \(d\) error uses the smoothing width squared, and the \(d'\) error uses its first power even inside a transition. These margins include \(2\,10^{-15}\) in the physical root time. Distinct transition bands are disjoint and \(|d'''|<21000\) on them. The signed radial source polynomials use the corresponding Taylor remainder on every cell, with exact zero outside the support.
+
+Run 47885138468, job 146860086362, validated the particular trial on all 38929 common radial cells. Its product norm is below \(1.236997\,10^{-5}\). The split nodal and zero-nodal dual costs are below \(3.792579\,10^{-10}\) and \(3.503631\,10^{-9}\). With the R570 signed meridional split, the type-fixed error is below \(4.131658\,10^{-5}\); the complete raw error is below \(4.155921\,10^{-5}\). Thus the original raw inverse satisfies
+\[
+ \|L_0^{-1}g_1\|<5.392917\,10^{-5}.
+\]
+The measured nodes are a selector for the exact signed-Hermite trial. The artifact digest is \(\texttt{2c83d71eec2e471aa2c05f7d6f83d9c55592ea4be8bf97a3d83618864df160e5}\). No metric parameter has yet been chosen in this linear calculation.
+
+[Source](2026-12-07-e68bc6c3-R577-interior-shell-response.py) · [Original signed meridional split](2026-12-07-e68bc6c3-R570-packed-material-response.md) · [Continuous smooth physical-foot column](2026-12-07-e68bc6c3-R549-expanded-smooth-x-column.md)
