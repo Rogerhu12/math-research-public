@@ -271,3 +271,6 @@ The [second harmonic supplement](results/R163-second-supplement-the-two-elliptic
 
 
 The [second R164 supplement](results/R164-second-supplement-absolute-means-and-the-original-serre-tate-measure.md) fixes both absolute means and the physical Igusa frame, and identifies the genuine Serre–Tate measure and its true depletion at all moments and finite characters. Its principal series is the original Jacobi series squared. To obtain a first-order quantity, retain the original cross section with a rank-zero reference leg and pay its actual CM marking; the horizontal nonvanishing still requires proof.
+
+
+The [third R163 supplement](results/R163-third-supplement-the-four-first-neighbours-and-their-second-layer.md) proves individual closure of the first four off-axis 5-neighbours and pays their zero endpoint masses. This closure does not iterate: the five forward children carry a nonzero augmentation vector in the exact original example Q=3329, p=13. Any higher-depth closure must control that new torus-to-vertex position and its extra angular data.

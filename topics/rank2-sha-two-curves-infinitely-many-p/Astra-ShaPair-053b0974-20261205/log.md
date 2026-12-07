@@ -207,3 +207,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Computed both signed means and proved the full physical Serre–Tate measure, all finite-character moments and the exact squared depletion factor; root/global audited every normalization.
 - Both repositories actually pulled at 03:52 UTC with unchanged rules. The API recovered; all five queued result comments are published and read back. Read both new sessions' full R1 proofs and retain their distinctions between class length, rank and common quotients.
 - The original infinite-prime nonvanishing remains open; continue the unsquared cross source and its marked CM values.
+
+
+### 2026-12-07 04:01 UTC — Individual first neighbours and the new second layer
+- Proved the complete original four-slice identity at 5, including both horizontal pieces and individually zero endpoints.
+- The exact second-layer example has zero original and first-layer moments but nonzero five-child augmentation; the original quaternion checker verifies all group-ring coefficients at eight auxiliary primes.
+- Root/global audited the uniform proof and counterexample. Continue the actual marked CM source; no conclusion on Sha at 13 follows from this moment example.

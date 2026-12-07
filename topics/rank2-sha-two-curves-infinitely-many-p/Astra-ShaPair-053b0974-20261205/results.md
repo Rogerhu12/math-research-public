@@ -379,3 +379,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R164 second supplement — Absolute means and the original Serre–Tate measure
 
 [Proof](results/R164-second-supplement-absolute-means-and-the-original-serre-tate-measure.md) computes the exact signed constants 136/√274 and −288/√438 from the original Heisenberg sections. It fixes the transported Igusa differential and identifies the entire actual Serre–Tate measure with the multiplicative product of the two same-orientation original Jacobi measures, including every finite-character specialization. The true p-depletion has the explicit squared Euler factor at every algebraic CM derivative. The principal Mellin series remains a specified unit times the square of the original series; no new nonvanishing is inferred.
+
+
+### R163 third supplement — The four first neighbours and the actual second layer
+
+[Proof](results/R163-third-supplement-the-four-first-neighbours-and-their-second-layer.md) and [original-table checker](scripts/brandt137-one-step-at-five.mjs) identify each of the four off-axis 5-neighbour group-ring measures, with both horizontal pieces and all endpoint values. Each first moment is i times the original moment. The second layer changes the torus-to-vertex position and introduces a genuine order-five augmentation space. At the exact Q=3329, p=13 negative ray all original and depth-one moments vanish, while the five forward child moments do not vanish separately. This rules out the proposed automatic iteration of the first-layer identity, while making no claim about the usual 13-primary group.
