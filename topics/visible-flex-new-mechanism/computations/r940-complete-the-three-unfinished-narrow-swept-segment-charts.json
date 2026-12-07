@@ -1,0 +1,14 @@
+{
+  "initial": "4cb7f8f0cacf48a81ba26bf7fb5094f2cdc15104",
+  "completed_groups": 17,
+  "unfinished": [
+    "narrow/plane",
+    "narrow/rounding",
+    "narrow/first"
+  ],
+  "proof": {
+    "commit": "5c618bbe69918f370a56bd4d048a25224c89c22a",
+    "blob": "a5acf0038cb1a614a79fb40ffc36bc3c9e5768ef"
+  },
+  "scope": "The known shared convex plateau resolves the pure terminal boxes. All remaining polynomial endpoint and interior minima use interval arithmetic."
+}
