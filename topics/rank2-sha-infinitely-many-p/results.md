@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1234（已证明）** [第一层惰性扭点的完整非零代数迹与真实对数二阶矩](results/R1234-the-nonzero-first-tame-division-trace-and-the-actual-logarithmic-second-moment.md)：同一原二扭第三系数由完整E[p]代数迹Z_p读出；三个低权原Hecke值及根式非阿贝尔次数证明每个Z_p在特征零非零。完整ST单位depletion和分布误差给真正log²二阶矩。Z_p在无穷p的单位性仍缺，正p阶未排。
+
 - **R1233（已证明）** [一个固定有理二扭窗口与原惰性第三系数](results/R1233-one-rational-two-torsion-window-for-the-native-inert-coefficient.md)：完整三个二扭平移使原h₃,₁^(1/p)等于固定rank-zero G₅在D₀=(-1,0)处次数2p²+p−3的指定系数乘固定单位；前两个指定系数为零。保全LT对数修正的三项同一全纯Hecke族公式。无穷p的整值第三项非零仍缺。
 
 - **R1232（已证明）** [原惰性第三系数的完整三项低次数公式](results/R1232-three-complete-low-index-terms-for-the-native-inert-coefficient.md)：R1231两固定曲线的原h₃，经原Cartier与完整Fay化为次数p−1、2p−1、3p−1的三个Kronecker系数整组合；保b_p的p分母、原有限角色及唯一p项。附单极primitive构造、固定torsion值和七个全局低Faber函数。无穷p的整个组合非零仍缺。
