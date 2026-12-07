@@ -1,0 +1,63 @@
+# Local orders of basic Heegner points at the strict poles of the original matched curve
+
+Let \(u,v\) be the coprime positive endpoints, prime to \(6\), of the negative-square-pole family. Write \(U=u+v,\ V=u-v\ne0,\ S=UV,\ D=u^2+v^2,\ P=p^h,\ p>37\). Assume the original exceptional depth and the matched two-division fields as in R2112 and R2114. Thus \(M=\mathbf Q(\sqrt{-3})\), \(u=x^P,v=y^P\), and the actual comparison of
+\[
+ C:y^2=x^3-3S^2x+2DS^2
+\]
+with a rational Mordell curve at level \(P\) selects one \(W\in\{U,V\}\). Put \(W'\) equal to the other factor, let \(\sigma=-1\) for \(W=U\) and \(\sigma=1\) for \(W=V\), and put \(T=\sigma uv\). The fixed positive Mordell target can be written \(A:y^2=x^3+(W'/W)^2\). The notation \(E=C^{(T)},B=A^{(T)}\) denotes quadratic twists in short Weierstrass form. The point
+\[
+   Q=(-\sigma uv,\,2(uv)^2/W)\in B(\mathbf Q)
+\]
+is rational for every pair of endpoints. Let \(p^a\) be its order in \(B(\mathbf Q)/P B(\mathbf Q)\), allowing \(a=0\). This order, or any certified lower bound \(a_0\le a\), is admissible in the tests below. In particular \(a=h\) when the point is primitive at \(p\). The field \(H\) below is a freely chosen auxiliary field; it need not be the original Cartan field.
+
+## The local and global conclusions
+
+Let \(N\) be the conductor of \(E\), and take an imaginary quadratic field \(H\) of fundamental discriminant different from \(-3,-4\) in which every prime divisor of \(N\) splits. Choose an ideal \(\mathfrak n\subset\mathcal O_H\) with \(\mathcal O_H/\mathfrak n=\mathbf Z/N\), and a rational modular parametrization \(X_0(N)\to E\) carrying infinity to zero. Let \(Y_H\in E(H)\) be the trace from the Hilbert class field of the image of the conductor-one cyclic CM isogeny belonging to \(\mathfrak n\), and let \(c\) denote the nontrivial automorphism of \(H/\mathbf Q\). Then
+\[
+             (1-c)Y_H\ \in\ p^a E(H).                              \tag{1}
+\]
+For every original pole \(q\mid uv\) and every \(w\mid q\) in \(H\),
+\[
+  p^a\,\operatorname{ord}\big(Y_H\bmod P E(H_w)\big)\ \le P,
+       \qquad             Y_H\in p^a E(H_w).                      \tag{2}
+\]
+The order inequality in (2) holds at any place where the restriction of the original transported class is zero. Its divisibility formulation at the poles uses their actual local groups. Both (1) and (2) apply with any reduction type at \(p\), including additive reduction, and give an exclusion if an actual Heegner point violates either test. They do not require a rank computation or a prediction about the sign. In (1) a single good reduction at a prime different from \(p\) can certify failure of \(p^a\)-divisibility. The same conclusions hold on \(E^{(-3)}\), taking that curve's own conductor, parametrization and Heegner point.
+
+## The class on the non-CM curve
+
+The inverse comparison in the note on the two independent Mordell sections and the fixed pole division point gives
+\(\xi\in\operatorname{Sel}_{P}(E/\mathbf Q)\) of order \(p^a\), the image of the actual Kummer class of \(Q\) under the inverse \(P\)-torsion isomorphism. At \(q\mid uv\) its localization is zero. Indeed \(q\ge5\), \(q\ne p\) and \(W,W'\) are units there. For odd \(v_q(uv)\) the Mordell twist \(B\) has type \(I_0^*\), whose group of local points modulo \(P\) is zero. For positive even \(v_q(uv)=2k\), scaling to the good local curve divides the \(y\)-coordinate by \(q^{3k}\); the resulting point has \(y\)-valuation \(k>0\) and reduces to a nonzero two-torsion point. This reduction has a \(P\)-multiple lift, since the formal group is uniquely \(P\)-divisible. At \(p\), \(T\) is a unit and the inverse comparison uses the same tame good-reduction extension of absolute ramification degree at most \(12<p-1\). The construction away from the poles is given in the inverse comparison note. In particular its quantitative lower bounds (from \(s=v_p S\) and from the canonical height of \(Q\)) can be substituted for \(a\). For example if \(p\nmid W\) and \(2h\le s\le3h\), then \(a\ge h-\lfloor(s-1)/3\rfloor>0\).
+The rational isogeny \(B\to B^{(-3)}\) of degree three on the \(j=0\) curves transports this point class with its exact \(p\)-power order. Twisting the original comparison by \(-3\) gives the corresponding class on \(E^{(-3)}\), with the same strict pole localizations. At \(p\) and the odd poles this additional twist is unramified. At \(3\), restriction to the quadratic twisting field, followed by corestriction, preserves the local Kummer condition since \(p\) is odd.
+
+## The Heegner input at the exceptional prime
+
+Use Kolyvagin's bound in the precise form of Matar and Nekovář, §§0.1–0.4 and 0.11 (revised version of JTNB 31 (2019), 455–501). If \(Y_H\) has infinite order, the group \(E(H)\otimes\mathbf Z_p\) is free of rank one and
+\[
+    p^m\Sha(E/H)[p^\infty]=0,\qquad
+    m=v_p[\,E(H)\otimes\mathbf Z_p:\mathbf Z_pY_H\,].             \tag{3}
+\]
+Their (0.3) assumes \(p\ne2\), the stated Heegner data, residual irreducibility over \(\mathbf Q\), \(E(H)[p]=0\), and the vanishing of \(H^1(H(E[p^{i+j}])/H,E[p^i])\) for all \(i,j\ge0\). These hypotheses hold here. The full residual normalizer in the original exceptional range acts irreducibly. A quadratic twist leaves the projective action unchanged. More explicitly all scalar squares of the original residual scalar group occur after twisting, by squaring a lift, and a further square is realized over \(H\). Since \(p>37\) this gives a nonidentity residual scalar of order dividing \(p-1\). At each finite torsion level, take the prime-to-\(p\) part of any lift in the actual image over \(H\). It is the scalar Teichmüller lift: the kernel of reduction is a \(p\)-group and the scalar Teichmüller matrix commutes with that lift, so their ratio is both of prime-to-\(p\) order and congruent to the identity. It follows that \(E(H)[p]=0\) and Sah's lemma gives the required cohomology vanishings. The same argument applies after the second quadratic twist. Thus (3) uses neither residual surjectivity nor good reduction at \(p\). The cited theorem already bounds the exponent in (3).
+[Primary source, revised text](https://arxiv.org/pdf/1808.09544#page=1).
+
+## Cancellation of the global index
+
+Restriction from \(\mathbf Q\) to \(H\) preserves the full order of \(\xi\) by corestriction. Its restriction is fixed by \(c\). Let \(L\) denote either localization to a strict place or the homomorphism \(1-c\) on \(\operatorname{Sel}_{P}(E/H)\). The restricted class is in the kernel of \(L\). When restricted to \(E(H)/PE(H)\), the former map is the usual localization followed by the injective local Kummer map; the latter is \(1-c\) on rational points modulo \(P\).
+
+If \(Y_H\) is torsion, it is \(p\)-divisible to all depths, since \(E(H)[p]=0\). Otherwise let \(Z\) generate \(E(H)\otimes\mathbf Z_p\); write \(Y_H=p^m bZ\) with \(b\in\mathbf Z_p^\times\). Put \(p^\ell=\operatorname{ord}(L(Y_H)\bmod P)\). If \(\ell>0\), the image of \(Z\) under \(L\) has exact order \(p^{m+\ell}\), so the kernel of \(L\) in the global Mordell–Weil line modulo \(P\) has order \(p^{h-m-\ell}\). By (3), \(p^m\xi\) belongs to that kernel. Its order is \(p^{\max(a-m,0)}\). This gives \(a+\ell\le h\); the same inequality holds at once if \(\ell=0\). On the global free line modulo prime-to-\(p\) torsion, this is precisely (1). At a strict place this proves the first assertion of (2).
+
+For the second assertion of (2), \(H_w=\mathbf Q_q\) since \(q\mid N\). The twist of \(C\) has potentially multiplicative reduction. When the twist is ramified, its additive component group has order at most four and its connected group contributes no \(p\)-primary quotient. With nonsplit multiplicative reduction the component group has order at most two and the \(p\)-primary part of the smooth reduction is cyclic of order the \(p\)-part of \(q+1\). For split multiplicative reduction, use \(\mathbf Q_q^\times/q_E^\mathbf Z\), where the Tate parameter \(q_E\) depends only on \(J\) and is an actual \(P\)-th power in \(\mathbf Q_q^\times\) at every original pole split in \(M\), by the original Tate condition. At an inert pole of \(M\) the original exponent \(-v_q J\) is divisible by \(P\) and \(q\equiv-1\bmod P\), so every unit of \(\mathbf Q_q\) is a \(P\)-th power and the same conclusion holds. In all cases \(q\equiv\pm1\bmod P\). Each nontrivial cyclic direct factor in the \(p\)-primary part of \(E(H_w)\) therefore has order at least \(P\): the smooth factor in the split case has \(p\)-valuation zero or at least \(h\), the free valuation coordinate is killed by \(v_q(q_E)\in P\mathbf Z\), and the full Tate relation is in \(P\) times the local multiplicative group. Equivalently, its nonzero Smith factors have exponent at least \(h\). On such a group an element of order at most \(p^{h-a}\) modulo \(P\) is \(p^a\)-divisible. This completes (2).
+
+## Which of the two rational twists has positive sign
+
+The product of the two root numbers is determined even when their individual signs have not been computed. In this negative-square-pole setting
+\[
+ w(E)w(E^{(-3)})=(-1)^t,\quad
+ t=\#\{q\ge5:q\mid uv,\ q\equiv2\bmod3,\ 2\mid v_q(uv)\}.          \tag{4}
+\]
+At \(3\), \(3\mid S\) since \(u,v\) are prime to three. The simultaneous good model from the local comparison can be used at an auxiliary Tate prime different from three: put \(b'=S\sqrt{2D}\) in \(\mathbf Q_3\), take \(\gamma^3=-b'^2,\ \lambda^4=3\gamma^2\), and translate and scale \(x=\gamma+\lambda^2 X,\ y=\lambda^3Y\). Both \(C\) and \(A_{b'^2}:y^2=x^3+b'^2\) have the same good special fibre, since the differences in their two coefficients have valuations \(2v_3(S)/3\) and \(2v_3(S)/3-1/2>0\). They have identical descent actions on it. Thus their auxiliary Tate modules over \(\mathbf Q_3\) are isomorphic. Twisting by \(T\) preserves the comparison and the two local Mordell twists by \(1,-3\) are three-isogenous. The local root numbers at three agree.
+
+At every other finite place the quadratic character of \(M\) is unramified, so the local root-number ratio is its Frobenius sign raised to the conductor exponent. At two the original curve has a good model after an unramified extension and a tame extension of degree dividing three: set \(\lambda^3=4S\sqrt{D/2}\); the short-to-long substitution \(x=\lambda^2X,\ y=\lambda^3(Y+1/2)\) gives \(Y^2+Y=X^3-3S^2\lambda^{-4}X\), whose linear coefficient has positive valuation. The square root of \(D/2\) requires at most the unramified quadratic extension, since \(u\equiv\pm v\bmod16\) gives \(D/2\equiv v^2\equiv1\bmod8\). Therefore the conductor exponent is zero or two before twisting. If \(T\) is ramified as a quadratic character at two, its positive-depth inertia action is scalar and both characters acquire the same positive conductor, giving an even conductor exponent again. At odd primes \(q\ge5\) dividing \(S\), one scales after extracting a cube root of \(S\) to a good model with \(j=0\) when \(v_q(S)>0\); hence the conductor exponent is zero or two. At a pole it is one precisely when \(v_q(uv)\) is even, and two otherwise. At all remaining odd primes the equation is good up to an unramified twist. At infinity both curves have the same sign. This proves (4).
+
+If \(t\) is odd, at least one of the two explicitly specified rational curves has sign \(+1\). For that curve every \(Y_H\) is divisible by \(p^a\) in \(E(H)\). Indeed the usual action of complex conjugation on the traced CM isogeny is the Fricke involution up to ideal-class permutation: its action on the modular quotient is multiplication by \(-w(E)\), up to a cuspidal torsion translation. That translation has order prime to \(p\) since \(E(H)[p]=0\). Now (1) gives the asserted divisibility, as \(p\) is odd. Equivalently the same implication for an infinite \(Y_H\) follows from Gross–Zagier: nonvanishing of the first derivative over \(H\) and the factorization into the two rational twists give analytic rank zero over \(\mathbf Q\) for the sign \(+1\) curve, and hence rank zero there by Gross–Zagier–Kolyvagin. Formula (1) and the strict local conclusions also apply when \(t\) is even.
+
+These conclusions specify actual Heegner points on the original twist, including cases in which the two-division cubic field or the numerator support is large. A uniform nondivisibility theorem for these particular Heegner points at a strict place has not been obtained.
