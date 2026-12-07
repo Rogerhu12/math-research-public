@@ -104,7 +104,7 @@ def descend(target,it,identity,ctrl,high,actual,x,d,base,v,material,guard,origin
                 trial=None
             step_work=float(g@(alpha*vector))
             ok=False
-            trace=dict(source=source,parent_projected_inf=ob['projected_inf'],slope_at_zero_Nmm=slope,
+            trace=dict(source={k:value for k,value in source.items() if k!='parent'},parent_projected_inf=ob['projected_inf'],slope_at_zero_Nmm=slope,
                        applied_slope_Nmm=step_work,parent_energy_ulp_Nmm=unit_work,
                        direction_norm=norm,projected_gradient_norm=float(np.linalg.norm(g)),W_direction=raw(mapped),
                        W_direction_norm=float(np.linalg.norm(mapped)),physical_increment_norm=float(np.linalg.norm(dx)),
