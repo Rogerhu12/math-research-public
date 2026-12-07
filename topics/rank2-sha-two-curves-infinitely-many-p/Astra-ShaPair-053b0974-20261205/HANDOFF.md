@@ -26,7 +26,7 @@ R169以固定y=P(j)、有限fine-label Z_t在全部原CM点取1：所有矩的�
 
 **R173同一整数的Smith增量：** 原residue-sum零比较模与各权harmonic列定义char0非零Fourier minor，Wronskian给poly截断。全split整值三角改基付共同基线，原主列除p；SS消极后进入比较模 iff 原B_d=0，真增同一det的Smith整除。CRT共同mask保全部CM值1，压至O(X)列、loghouse O(X²logX)。
 
-**R174单个linear-height整数：** 全Gaussian四次幂的整值格有固定三角基P_r及log d_r=2rlogr+O(r)。全cusp整数值CRT与同一SS mask构造单个A_i(X)∈O_F，其loghouse O(X)，每个窗口内irregular split p的A_i/p精确读原首位；额外p iff B_i=0。固定Serre-residue校准和独立q₀保证A_i真的非零，q₀从study表剔除。全split/每曲irregular密度及有限相位原样保留；坏素下界与height均linear，尚无严格常数不等式。root/global全文独审。继续全precision、实际有限评价格及两个原marked读数的联合约束。
+**R174单个linear-height整数：** 全Gaussian四次幂的整值格有固定三角基P_r及log d_r=2rlogr+O(r)。全cusp整数值CRT与同一SS mask构造单个A_i(X)∈O_F，其loghouse O(X)，每个窗口内irregular split p的A_i/p精确读原首位；额外p iff B_i=0。固定Serre-residue校准和独立q₀保证A_i真的非零，q₀从study表剔除。全split/每曲irregular密度及有限相位原样保留；坏素下界与height均linear，尚无严格常数不等式。root/global全文独审。**R174全深补篇**把截断log及其除p都放入真整值格，给共同非零A_i/p或另选A_i*，模p^a精确读原首导、loghouse O(aX)且常数不随a改变。所有irregular split的全cusp unit indicators由单权高幂极限付清，log E与log D₀逐系数消去。有限Gaussian评价格按residue簇的Vandermonde给精确index，首位signed pair像满；加形式degree不能免费增加独立读数。继续原加权像的真实常数与两个marked读数的联合约束。
 
 ## 他会已登记输入
 
@@ -57,4 +57,4 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 05:55:45 UTC
 - public_pull_observed_utc: 2026-12-07 06:01:48 UTC
-- public_api_read_commit: e03ddde7229cde7a5ac164adeac7426ba7b99551
+- public_api_read_commit: 7ce1a3da76fd373c5fd9580d33604977bb322f9c

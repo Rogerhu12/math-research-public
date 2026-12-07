@@ -489,3 +489,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R172 补充：全残余角商与真正全系数精度的Igusa读数
 
 [完整证明](results/R172-supplement-the-complete-residual-angular-quotient-and-the-integral-first-moment-in-the-igusa-tower.md)。Fp[C_(p^a)]的全I^b测试由Hasse导数精确化为Δ幂Artin投影；另以扭曲Igusa塔、canonical lift和原Néron框构造真正W_a系数的Δ_s²覆盖，原first angle全精度仍由指定部分除子读取。−1的相反作用与Nakayama证明两覆盖全几何积群，Kummer/cyclotomic独立支付每层辅助门槛。未把first moment bad蕴涵扩为任意augmentation阶，也未取得partial-divisor供给。
+
+
+### R174 补充：同一整数的全精度与真正有限评价格
+
+[完整证明](results/R174-supplement-a-single-full-precision-integer-and-its-finite-harmonic-evaluation-lattice.md)。截断log及其除p本身属于Gaussian整值格，无须附加p^floor(log_p n)；共同非零A_i(X,a)/p和另一直接整化A_i*在全部irregular split窗口精确读原M′/b modp^a，loghouse O(aX)常数统一。单权高幂极限证明全cusp indicators相等，完整取消log E及log D₀。有限Gaussian evaluation全像的局部index为同residue簇的Σ(v_p(x−x′)−1)，首位signed pair像满；逐pair约束与实际原加权和的格严格区分。

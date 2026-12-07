@@ -371,3 +371,6 @@ R171已用固定Legendre多项式及固定CM坐标环adjugate，使全部原极�
 
 
 R172补篇已同时支付残余群环阶数与真正p^a系数精度，两者不混用；原全主部坏性只接到已证first angle。扭曲Igusa基域不随a增p因子，所有几何积群和原框已付。仍须指定kernel(j)部分Hecke除子的真实分布，不能以全覆盖连通或全Jacobians的Artin满射取代。
+
+
+R174全深补篇把同一integer读取推至任意p^a，且直接归一化A_i*无需全局除study-prime乘积。首位实际finite Gaussian pair全像虽满，逐pair保持读数的局部指数为p^(2e)，不能靠加形式degree省掉它；原cusp权汇总后条件更少，尚需联合该真实加权格与完整height获得严格不等式。

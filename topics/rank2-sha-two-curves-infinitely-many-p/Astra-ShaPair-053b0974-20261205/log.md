@@ -339,3 +339,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Separated the full residual angular group algebra from genuine Witt coefficient precision, and constructed the original connected-group frame through a fixed-base twisted Igusa tower.
 - Proved the exact full-precision first-moment Artin identity and full joint geometric monodromy; root/global audited the complete proof and the published canonical-lift source.
 - Read and independently checked e612's exact normalized class-image theorem, retaining its stated scope. Continue the actual partial-divisor supply and common integer constants while the terminal is offline.
+
+
+### 2026-12-07 06:14:17 UTC — One common integer at every true precision
+- Put the truncated logarithm and its division by p inside the actual integer-valued harmonic lattice, proving nonzero common scalars of uniform O(aX) logarithmic house.
+- Retained the full irregular locus by a single-weight high-power limit at every cusp; proved the exact finite Gaussian evaluation index and the surjective first-digit signed image.
+- Root/global audited the complete canonical text. Continue the true weighted output lattice and sharp costs, preserving the original first derivative and whole-primary quantifiers.
