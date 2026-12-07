@@ -1,0 +1,16 @@
+{
+  "source": "topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py",
+  "source_blob": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
+  "angular_resolution": 4096,
+  "export_angles": 256,
+  "clock": 3.9,
+  "low_curvature": 0.0033333333333333335,
+  "constant_arc": 6.2,
+  "transition": 0.12,
+  "seat_length": 2.2,
+  "straight_width": 2.2,
+  "saddle_width": 0.12,
+  "saddle_ramp": 0.18,
+  "roof_B": 3.55,
+  "outer_parallel": 0.98
+}
