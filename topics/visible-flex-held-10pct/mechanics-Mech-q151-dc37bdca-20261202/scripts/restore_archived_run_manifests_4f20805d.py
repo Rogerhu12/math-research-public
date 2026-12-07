@@ -235,7 +235,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
-                "archived_completed_rules_workflow_publication_receipts_308_4f20805d.json": "792516906827a0228848a173b66cff7e234cb03fd75a376066f9f3e8d66f126b",
+                "archived_completed_rules_workflow_publication_receipts_308_4f20805d.json": "24aaae58385b086421307e26e10de480b9ed1831f516a14c01c309e5c5d1a7fe",
                 "archived_completed_numerical_block_member_indexes_286_4f20805d.json": "bcb7a3344f73245e7fb56371c56c271df6881b2c9d294f7dc0e6a20009c797c0",
                 "archived_completed_numerical_block_member_indexes_281_4f20805d.json": "6e1d0fda3787229a33107223c4e80fbe7f8ca89d72b07bc3035f16c1dfbdd4e0",
                 "archived_completed_numerical_block_member_indexes_279_4f20805d.json": "954ecaedb3bcb23ce0d4a0bad3b05315cd6b3865ab45c0897bb3a6862b16751f",
