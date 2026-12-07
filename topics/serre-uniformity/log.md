@@ -265,3 +265,15 @@ R2112全端点逆Selmer与双域补充重建后成功707352ba193037d8083a2f74f2e
 源9a91c79ffc66bcc55195a29c2ecdd40c04782263/blobb8bbf799dd8b4e5859b7c49d72589b99d4df63c6全19341字符已root全文。独核π−的两三挠单位归一、八行Tmod12、相邻范数三个原冲突、I/M局部norm两种pmod12、与p阶432域的互素交集、有限localN的固定A1模型及Thue使R无界。主R2109实际main/blobe8dc4333a8da820bc5c308deafe0251e0c28afae全文缓存相同；只添指向完整同母附页以守100KB，不删正文。
 
 R2111饱和谱补充成功16f675585cf8f611ee13411dc30a3c85d2706938/blob9eba1600a1186d1980ef9b5953f7a1d1e0f8db57，完整保留原39137字符再追加，正文五元原子同步并逐字回读。17:43root终端复试仍502，API工作与原推导继续。
+
+
+## 2026-12-07 — R1931原非立方四三核全余类
+
+**R1931应用补充：非立方原四条三核的全余类与同g三次秩增长**：[同一R1931 §6](results/R1931-original-three-torsion-cover-and-full-height.md)。任非整非cube原J，两parity每型r logden≲p²logp；三étale与μ3保不同p标架，零余类的低Hecke行精确消掉。单pole各≳p^(1/3)型每g有真T3与正号双积零；even或odd K=M可剥固定标量。真S3二域且n^(1/p)≥p8，任实号每型≥(1/7−o1)同g两次增秩；J>1728且≥p14有≥(1/26−o1)同g三次增秩。深二/另大p全系统，K=M全高使相应门内all but o(p²)。指定反向非零仍缺。
+
+冻结584a07968f4483213c06919d7877690fd54a216c/blobaab7ce55919b1d5fb049bdfd163a14ecbac499d1全20994字符root全文。群S4（Lemos1.1亲读、实际cube resolvent）、两个p标架、μ3低行、rank=r的全Sturm矩阵、3s尾深度、同一Gram与Parseval乘积、S3域交和M8/M14两阈独核。旧R1931全7256字符、R2041全5449字符、R2086全22830字符已根读；截断的小段另完整补读，不把工具取回当读过。旧cube的9p²反型定理不改。本节主系互逆扭后的gcd squarefree条件完全援用已正式R1933，不另假p未歧。
+
+R2109定向附页成功493a7ca915a39384f3da6e5e56b56c8cf4904aad，附页blobdfb3844335771b4c5a0116a039f5aa635f897ea4、主稿blob2315cab111249f936a6dd5d5cb1619e8e13df290，两文件不可变逐字回读；五元同步。
+
+
+17:53 R1931 CAS再报GraphQL UNKNOWN，root立即rerun实际双pull；2026-12-07 17:53:27 UTC公库实际git pull --rebase成功HEADc20dd58a47faa0289c8c6c4b94df95b7bedb2c32；17:58:42私库成功HEAD7e24d170c993241dc1274adcab814eed37be05bc。run47758374113/job146856473415全setup至cleaning日志root亲读；私库真实fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤18:53 UTC。 失败尝试fac593d5不重放，先读新head完整六guard，按其现状处理。

@@ -291,3 +291,6 @@
 
 
 **R2109应用补充：真定向CM极点与两相邻范数的全p消费者**：[同母附页](results/R2109-oriented-cubic-pole-consumers.md)。原负平方模型每个裂极点的固定π−必π−³=1(P)，匹配再π−=1；T模12的完整符号表使rad N(T)N(T+1)|uv且T≡2,5,8mod12时全p>37满射。每固定惰M的p另有负相位Cheb族，通过旧μ6/μ4商、432及任预定有限原局部N比较，真实R无界仍全p37满射；检测q不声称固定A1[p]的Frob1。一般原uv与相容全部相位仍留。
+
+
+**R1931应用补充：非立方原四条三核的全余类与同g三次秩增长**：[同一R1931 §6](results/R1931-original-three-torsion-cover-and-full-height.md)。任非整非cube原J，两parity每型r logden≲p²logp；三étale与μ3保不同p标架，零余类的低Hecke行精确消掉。单pole各≳p^(1/3)型每g有真T3与正号双积零；even或odd K=M可剥固定标量。真S3二域且n^(1/p)≥p8，任实号每型≥(1/7−o1)同g两次增秩；J>1728且≥p14有≥(1/26−o1)同g三次增秩。深二/另大p全系统，K=M全高使相应门内all but o(p²)。指定反向非零仍缺。
