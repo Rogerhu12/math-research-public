@@ -1,0 +1,8 @@
+{
+  "source_commit": "f64de2e7c4317685b9eec28a3a888cdb9b45f8d8",
+  "retained_current_manifest": "results/runs/47754978080/extension-1-H060-fixed-free80-4197-from-the-measured-half-step-and-its-8192-source/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2110,
+  "tracked_directory_before_bytes": 199996535,
+  "registry_sha256": "7d2b1b0bb95239bb755b6d18c4d6ebc86131df4f949b53a1065495f9f56f5a9d"
+}
