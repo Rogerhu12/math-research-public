@@ -1,0 +1,29 @@
+name: Choose a positive outlet after pricing the two arbitrary geodesic flights
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-positive-donor-first-test-the-unconstrained-geodesic-flights-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3]
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy numba python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_search_new_positive_exit_donors_with_both_unconstrained_tangent_flights_before_selecting_any_lower_cap.py data ${{ matrix.group }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: donor-new-unconstrained-flight-search-${{ matrix.group }}
+          path: data
