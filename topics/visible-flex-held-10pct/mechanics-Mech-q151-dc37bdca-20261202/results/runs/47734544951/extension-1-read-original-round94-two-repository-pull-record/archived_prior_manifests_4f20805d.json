@@ -1,0 +1,8 @@
+{
+  "source_commit": "f61fafbe0070756352a8ee60e24c78eba5a09c41",
+  "retained_current_manifest": "results/runs/47734544951/extension-1-read-original-round94-two-repository-pull-record/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2388,
+  "tracked_directory_before_bytes": 199997630,
+  "registry_sha256": "132aa1acfe93730b92e57989a6c2114640e122ad14b9597fa7255aa10b36d115"
+}
