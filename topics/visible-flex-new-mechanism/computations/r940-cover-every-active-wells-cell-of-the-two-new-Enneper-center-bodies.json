@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "skin.py": "4c2648e92143b76c5928d217e4d0bc5a7f064b42",
+    "shared.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "joins.py": "d656eae5f417d9d17c4b4d11cf00ff385b4886c0"
+  },
+  "pose_artifacts": [
+    {
+      "name": "true-continuous-upper-to-lower-core-join-and-cleared-fill-0",
+      "id": 16031708591,
+      "sha256": "f3b465fd203f481034eb7cc2169d48e85b95a1ba191787ce1d165145a4b2e63f"
+    },
+    {
+      "name": "true-continuous-upper-to-lower-core-join-and-cleared-fill-1",
+      "id": 16031678696,
+      "sha256": "c41233e764d90085d912c624088c75175bafbc344eb4cd96c626d525f9975c13"
+    }
+  ],
+  "description": "Use both prior center clouds and the exact three shared Delaunay evaluation functions. Price complete finite skin topology and variance; fill the newly located active cells by safe convex combinations."
+}
