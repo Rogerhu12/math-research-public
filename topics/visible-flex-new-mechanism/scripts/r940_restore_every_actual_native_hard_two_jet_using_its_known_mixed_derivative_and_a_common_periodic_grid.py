@@ -7,7 +7,7 @@ sample grid and the 2048 saved true belt grid. No belt PDE or old optimization
 is repeated. The old imperfect reconstruction is measured before replacement.
 """
 from pathlib import Path
-import argparse,hashlib,json,time
+import argparse,hashlib,json,time,math
 import numpy as np
 from scipy import sparse as sp
 from scipy.sparse.linalg import splu
@@ -124,13 +124,19 @@ class ExactLiftTranspose:
         result[:,5]+=scaled*direction[:,1]
         return result
 
+def evaluate_saved_periodic_field(values,nout):
+    # scipy.resample directly to fewer points is an antialiasing projection,
+    # not evaluation of the retained higher-frequency physical function.
+    common=math.lcm(len(values),nout)
+    return resample(values,common,axis=0)[::common//nout]
+
 def make_boundary(J0,hard,n,exact):
     if n!=len(hard):hard=resample(hard,n,axis=0)
     return (ExactSixBoundary if exact else h.Boundary)(J0,hard)
 
 def native_reconstruction(J0,hard,n,exact,sites):
     bound=make_boundary(J0,hard,n,exact)
-    source=resample(J0,sites,axis=0);target=resample(hard,sites,axis=0)
+    source=resample(J0,sites,axis=0);target=evaluate_saved_periodic_field(hard,sites)
     r0,xi=h.stereographic(source)
     base=resample(J0,n,axis=0);rb,zb=h.stereographic(base)
     rh,zh=h.stereographic(bound.hard)
@@ -148,7 +154,7 @@ def existing_squared_radius_trace(J0,hard):
     bound=h.Boundary(J0,hard);r0,xi=h.stereographic(J0)
     z=xi+np.stack(bound.lifts(xi,bound.Zdata,True)[1],axis=2)
     world=h.inverse_map(z.transpose(2,0,1),r)
-    target=resample(hard,n,axis=0)
+    target=evaluate_saved_periodic_field(hard,n)
     return dict(native_hard_six=np.max(np.linalg.norm(world-target,axis=2),axis=0).tolist(),
         radial_native_six=np.max(abs(r-h.stereographic(target)[0]),axis=0).tolist(),
         sphere_native_six=np.max(abs(z-h.stereographic(target)[1]),axis=(0,2)).tolist())
@@ -159,24 +165,25 @@ def main(cfg):
     saved=np.load("actual-hard.npz");hard=saved["jets"][-1]
     n=len(hard);omega=2j*np.pi*np.fft.fftfreq(n,d=h.cap.PERIOD/n)
     hard=np.fft.ifft(np.fft.fft(hard,axis=0)*np.exp(omega*.32*.025/.95)[:,None,None],axis=0).real
-    historical=existing_squared_radius_trace(J0,hard)
-    rows=[];all_world={}
-    for boundary_nodes in (n,int(cfg["aligned_nodes"])):
-        for exact in (False,True):
-            for sites in (n,len(J0)):
-                bound,xi,world,target,error=native_reconstruction(J0,hard,boundary_nodes,exact,sites)
-                row=dict(boundary_nodes=boundary_nodes,known_mixed_jet=exact,evaluation_nodes=sites,hard_six=error.tolist())
-                rows.append(row)
-                all_world[str(boundary_nodes)+"-"+str(exact)+"-"+str(sites)]=world
-                print("ACTUAL_HARD_SIX_INTERPOLATION",json.dumps(row),flush=True)
-    # The common 6144 knot set contains all current material edge stations.
+    rows=list(cfg["prior_interpolation_rows"]);all_world={}
+    historical=dict(prior_run=47719316070,prior_successful_rows_recomputed=0,
+        original_failure="The 6144 lift was compared against a downsampled, frequency-truncated384-point target.")
     bound,xi,world,target,error=native_reconstruction(J0,hard,int(cfg["aligned_nodes"]),True,len(J0))
+    lowpass=resample(hard,len(J0),axis=0)
+    row=dict(boundary_nodes=int(cfg["aligned_nodes"]),known_mixed_jet=True,evaluation_nodes=len(J0),
+        target="the same full2048-frequency physical field at the384 material points",
+        hard_six=error.tolist(),old_lowpass_target_difference=np.max(np.linalg.norm(target-lowpass,axis=2),axis=0).tolist())
+    rows.append(row);all_world["corrected_actual384"]=world
+    np.savez_compressed("out/actual-aligned-hard-six-fields.npz",initial_native=J0,target_native=target,
+        corrected_native=world,old_lowpass_target=lowpass)
+    Path("out/actual-hard-six-progress.json").write_text(json.dumps(dict(historical=historical,rows=rows),indent=2)+"\n")
+    print("ACTUAL_HARD_SIX_TRUE_POINT_VALUES",json.dumps(row),flush=True)
     if max(error)>float(cfg["hard_jet_gate"]):
-        raise ArithmeticError(("The new aligned full-six lift does not reproduce its physical hard data",error.tolist()))
+        raise ArithmeticError(("The corrected aligned lift does not reproduce its actual physical hard data",error.tolist()))
     rng=np.random.default_rng(94020261209)
     checks=[]
     for grid in (len(J0),n):
-        bound,xi,_,_,_=native_reconstruction(J0,hard,int(cfg["aligned_nodes"]),True,grid)
+        xi=h.stereographic(resample(J0,grid,axis=0))[1]
         # Interior and boundary points require the complete C2 jet transpose.
         sites=np.vstack((xi,xi*.83,xi*.46))
         # Scaling all six entries is the native jet of the scaled xi map.
@@ -196,7 +203,7 @@ def main(cfg):
         corrected_native=world,**all_world)
     summary=dict(historical=historical,rows=rows,transpose_checks=checks,
         aligned_grid=int(cfg["aligned_nodes"]),seconds=time.perf_counter()-start,
-        old_belt_pde_calls=0,old_scalar_optimization_steps=0,old_cap_optimization_steps=0,
+        old_belt_pde_calls=0,old_scalar_optimization_steps=0,old_cap_optimization_steps=0,prior_interpolation_rows_recomputed=0,
         source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         scope="A representation correction and exact transpose for the whole native hard six-jet at retained physical material nodes. This does not solve the cap interior, certify off-grid convergence, or close the surface.")
     Path("out/actual-hard-six-interpolation-summary.json").write_text(json.dumps(summary,indent=2)+"\n")
