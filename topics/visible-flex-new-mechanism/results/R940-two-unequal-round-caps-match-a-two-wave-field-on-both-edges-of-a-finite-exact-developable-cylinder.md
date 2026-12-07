@@ -86,3 +86,18 @@ The finite experiment attached both actual shoulders and positive caps to their 
 Each error is the largest absolute relative Gram eigenvalue deviation on the independent grid. The stored numerical lift uses a periodic cubic interpolation and Fourier evaluation of the implicit material inverse. Its reported discarded-coefficient sum only accounts for the finite Fourier truncation; numerical interpolation has its own discretization error. The continuous cylinder definition and its interval proof above do not use this numerical lift.
 
 [Physical cap source](../scripts/r940_fit_both_complete_unequal_positive_caps_to_the_actual_edges_of_the_finite_developable_cylinder.py) · [Run 47730883166, job 146339731614, all 24 physical fields and both complete rim jets](https://github.com/Rogerhu12/math-research-public/actions/runs/47730883166/artifacts/16021787141). Archive size 20,028,637 bytes, SHA-256 `2796252f22d7b013033e60fe68c1ee7b1e13f1e4f7e1e6aadf0f18397131910e`.
+
+### Varying the entire upper curve with both cap fields
+
+A second solve uses the analytic complete $V$ itself, its exact angular derivatives and both meridional derivatives throughout the two caps and shoulders. At the top cylinder edge it keeps the prescribed two-wave height amplitude but varies three even higher height coefficients and four horizontal tangent-angle coefficients. Each trial rebuilds the conserved-speed centerline, recomputes torsion and reverses its material ruling map to obtain the other edge. The same seven controls enter both cap equations. The accepted nonzero fields were independently evaluated on six actual angular and radial derivative arrays on each side.
+
+| Amplitude | North maximum relative Gram error | South maximum relative Gram error | Maximum of the two cap curvatures | Maximum cylinder curvature |
+|---:|---:|---:|---:|
+| 0.0005 | 0.000005721726 | 3.001837e-7 | 1.434511 | 1.433234 |
+| 0.002 | 0.00009112085 | 0.000004885138 | 1.498294 | 1.489876 |
+| 0.008 | 0.001813019 | 0.0001475162 | 1.821889 | 1.753977 |
+| 0.016 | 0.008600715 | 0.001942252 | 2.361061 | 2.155194 |
+| 0.035 | 0.08528801 | 0.1170165 | 3.117808 | 2.852567 |
+| 0.06 | 0.1183021 | 0.2015662 | 4.398199 | 3.127273 |
+
+These rows use the finer of two spaces. The true cylinder remains exactly isometric in its analytic formulation; its new-control table above is sampled. The fitted cap fields at the smallest positive amplitude still exceed the whole-sphere tolerance on the north. [Coupled source](../scripts/r940_match_the_cylinder_shape_and_the_two_complete_positive_caps_together_from_the_actual_analytic_linear_field.py) · [Both resolutions at all six amplitudes](https://github.com/Rogerhu12/math-research-public/actions/runs/47731939910/artifacts/16022366441), job 146343097670, 18,311,911 bytes, SHA-256 `b51a9b3f3a118f7a9fd3492b348b281455da66d118f152740a25c535a7810dde`.
