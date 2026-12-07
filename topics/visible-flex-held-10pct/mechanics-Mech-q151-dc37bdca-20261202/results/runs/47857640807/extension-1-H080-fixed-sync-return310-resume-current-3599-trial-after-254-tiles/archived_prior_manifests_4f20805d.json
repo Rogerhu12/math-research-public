@@ -1,0 +1,8 @@
+{
+  "source_commit": "7baccfde9ffdb82b5636e95a247b065e055ce5a4",
+  "retained_current_manifest": "results/runs/47857640807/extension-1-H080-fixed-sync-return310-resume-current-3599-trial-after-254-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2261,
+  "tracked_directory_before_bytes": 199761441,
+  "registry_sha256": "7106ebf0e36518082377b815db1c813a711f7148bb46d2a433e5b18449c4ad60"
+}
