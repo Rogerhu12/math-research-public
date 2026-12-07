@@ -13,7 +13,11 @@ $$H_R\subset H_2H_J,\qquad H_R\ne H_2,\ H_J.$$
    $$J=27z(16-z),\qquad z=Cx^3,\quad x\in\mathbf Z,\quad C\in\{2,p,p^2\}.$$
    下文给出 $3\parallel p+1$ 与 $9\mid p+1$ 时原旋转域、第四条三次域、原 $p$ 支撑及实际两个中心根号的准确对应。
 
-第二项是全体该分支的必要条件。证明 B 先归约到四个系数，证明 C 再排除全部系数四；三个剩余参数族尚未排除，因而本结果没有给这个混合分支的首枚异常素数统一上界。三个原三商独立时不满足本假设。原旋转域分别等于 $H_2$、$H_J$ 的两支已由 R2056、R2054 处理，不在此重复登记。
+
+3. 进一步假设 $p\equiv5\bmod12$ 且 $3\parallel p+1$。在 $U=2x^3$ 行必有 $x=2y$；若 $y\equiv-1\bmod3$ 且 $y^2+y+1$ 无素数立方因子，则该原点不存在。一般这样的原点必有一个指定的正向普通素因子，其指数为奇数且被三整除；结论不限制 $y$ 或其导子大小。
+4. 同样在五模十二的素数类，系数 $p,p^2$ 两行均满足 $8\mid x$ 及证明 E 的统一局部符号式。若 $3\parallel p+1$ 且 $x>0$，则 $|16-p^c x^3|/16$ 必有指数为奇三倍的素因子，故整个无素数立方因子的子族被排。对每个固定 $p$，两类三进深度的这些行中，全部可能参数 $x$ 的上自然密度为零；这里的素数必须固定，未对变化的异常素数作密度结论。
+
+第二项是全体该分支的必要条件。证明 B 先归约到四个系数，证明 C 再排除全部系数四；证明 D、E 继续排除上述无界子族；三个剩余参数族尚未全部排除，因而本结果没有给这个混合分支的首枚异常素数统一上界。三个原三商独立时不满足本假设。原旋转域分别等于 $H_2$、$H_J$ 的两支已由 R2056、R2054 处理，不在此重复登记。
 
 ## 证明 A：任意原分母的整性
 
@@ -172,3 +176,71 @@ For even $x$, $v_2U=2+3v_2x\ge5$ and $v_2V=4$. In particular $3\mid v_2J$. The r
 源证明分别在 notes 的 c88bc483c0287f312af3c3386b0fe0032ec43705、1d8857984ad829d2fb4154473b0f177b09372bb4；本文件完整保留所需论证并统一量词。没有使用新增素数扫描或有限样本外推。
 
 系数四的完整排除源稿 aba30861063202f9bf6cf73fc86cc67a73c7aa66。一般局部单位结论为：对任意原 Cartan 域及任意有理 J，若 v₂(J) 为4或8，则其奇单位为3模4；这是同一原惯性的结论。三进表的两个中途候选已撤回，未用于本证明。
+
+
+## 证明 D：固定系数族上的强制正向三次因子
+
+Let $p\equiv5\bmod12$, $3\parallel p+1$, and take the hypotheses of the [two residual fields theorem](../notes/2026-12-07-only-two-residual-cubic-fields-on-the-original-mixed-six-division-plane.md). Take $p$ sufficiently large for that theorem. In its row $U=2x^3$, write $x=2y$. The evenness of $x$ follows below. Set
+$$ Q(y)=y^2+y+1,\qquad V=16(1-y^3),\qquad \sigma=(-1)^{y+1}. $$
+For every prime $q\ge5$, $q\ne p$, with $3\nmid v_q(V)>0$ one has
+$$ (q/p)=(\sigma/q). \tag{1} $$
+If $y\equiv-1\bmod3$, there is a prime $q\equiv1\bmod3$, $q\ne p$, at which $v_q(Q(y))$ is an odd multiple of three, $(q/p)=-1$, and the actual ordinary comparison of the two CM directions is forward. Consequently all $y\equiv-1\bmod3$ with cubefree $Q(y)$ are excluded from this row, with no size bound on $y$, $Q(y)$ or the remaining conductor. For odd $y$, (1) says that every prime in its stated range is a square modulo $p$.
+
+## The global marking and the sign at two
+
+Use $U+V=16$, $J=27UV$, $v=3(U-8)$, $X=J-1728=-3v^2$. The quadratic twist and the cubic reference in [R2052, Part III](R2052-one-original-cm-marking-quartic-denominators-and-unbounded-cubic-support.md) give one actual isomorphism
+$$ T:E_*^{(u)}[p]\simeq A[p],\quad E_*:Y^2=X_1^3-3kX_1-2k,\quad k=J/(J-1728),\quad A:Y^2=X_1^3+\gamma^4. $$
+Its positive twisting square class is $[u]=[3^d|J||v|]$ for $d=0$ or $1$. Its Weil multiplier has sign $s_T=(-1)^d$ by Part III (4),(6), since the denominator is one and $J-1728<0$. Here the bracket for $u$ denotes a square class. In the following cubic calculation brackets denote cube classes.
+
+Write $[\Gamma]=[V]^{-b}$, $b=\pm1$, for the oriented genuine lowest rotation. In the marking of the [all-support cubic comparison, (2)](../notes/2026-12-07-the-original-cubic-rotation-inside-an-all-support-mordell-isogeny-selmer-group.md), $[\Gamma]=[4p^e\gamma]$, where $3\nmid e$, and $v_p\gamma\equiv v_pJ\bmod3$. The last equality compares the same fundamental inertia character: $E_*$ has minimal discriminant valuation $2v_pJ\bmod12$ since $p\mid V$ and $p\nmid J-1728$; $A$ has discriminant valuation $8v_p\gamma\bmod12$. A quadratic twist changes this comparison by a multiple of six. The two choices of conjugate fundamental characters cannot be interchanged when matching a bounded-order twist, since $p+1>12$. Thus the two displayed discriminant valuations agree modulo three. Since $p\mid V$, $3\nmid v_pV$ and $v_pJ=v_pV$, setting $b=-1$ would give $v_pV=e+v_pV\bmod3$. Hence $b=1$. In particular
+$$ v_q(\gamma)\equiv-v_qV\bmod3\qquad(q\nmid 6p). \tag{2} $$
+
+If $x$ is odd, $v_2J=2$. Potential inertia contains a three-element and its projective image is cyclic of order three by the $A_4$ and dihedral intersection in R1986 (4.5). A quadratic twist has semistability defect three. Its allowable values of $v_2J$ from Freitas–Kraus, Proposition 6, Table 5, rows $\mathrm C_{3,\mathrm{i}}$–$\mathrm C_{3,\mathrm{iv}}$, exclude $2$ and $11$. Thus $x=2y$. Here $y=0,1$ give $J=0$, and every other integer $y$ gives $J<0$. Put $s=\operatorname{sgn}(y)=\operatorname{sgn}(v)$. For even $y$, $v_2J=8+3v_2y$. Hence $4\mid y$, by the same exclusion of $11$. For odd $y$, put $w=v_2(y-1)$, so $v_2J=8+w$, $v_2V=4+w$. The original rotation cube has nontrivial dyadic inertia if and only if the actual three-partition field does: both detect an element of order three of the finite inertia, since $3\parallel p+1$, and a three-element acts nontrivially in $\mathrm {PGL}_2(\mathbf F_3)\to S_3$. See the [odd-unit lemma](../notes/2026-12-07-the-odd-dyadic-unit-and-the-entire-mixed-coefficient-four.md). At $2$ the two tested rational cube classes $V,J$ are ramified precisely when their valuations are nonzero modulo three. This forces $3\mid w$, with $w=3$ already excluded by $v_2J\ne11$. Thus $y\equiv1\bmod64$ in the odd case.
+
+In both cases $v_2J\ge14$ and $v_2J\equiv2\bmod3$. The actual $E_*^{(u)}$ has defect three, since $A$ is a cubic twist and becomes good over an extension of tame ramification index at most three (use the good model of $Y^2=X_1^3+16$). Equality of the finite inertia representations through $T$ preserves this defect. Only row $\mathrm C_{3,\mathrm{ii}}$ applies, so $\widetilde c_6\equiv1\bmod4$ for the odd unit of the minimal $c_6$. Twelfth-power changes of discriminant and sixth-power changes of $c_6$ between models preserve this unit modulo four. Since $c_6=1728ku^3$, $X=-3v^2$ and $v=24(2y^3-1)$, its unit modulo four is $3^{d+1}s(2y^3-1)$. Therefore
+$$ (-1)^{d+1}s=\sigma . \tag{3} $$
+The two sign computations above apply to the same global $T$. [Freitas–Kraus, Proposition 6, physical Table 5 on PDF p. 31](https://arxiv.org/pdf/1607.01218#page=31).
+
+## All primes of the cyclotomic factor
+
+At $q\mid V$, $q\nmid6p$, reduction gives $v\equiv24\bmod q$. Write $B=-2k$. The quadratic class $Bu$ is unramified and its unit symbol is
+$$ (\operatorname{unit}_q(Bu)/q)=(-s3^d/q). \tag{4} $$
+Indeed $-2ku=-2J u/X$ has class $-2\cdot3^{d-1}|v|$ because $J<0$ and $X=-3v^2$. Substitute $|v|\equiv24s$ and remove the square $16$.
+
+For $q$ split in $M$, R2052 Part IV gives the same-special-fibre comparison of $E_*$ with $Y^2=X_1^3+B$ using one sixth root; it applies to all positive valuations of $J$. Write $\pi$ for the primary Frobenius of the reference $Y^2=X_1^3+1$, with $\pi\bar\pi=q$. The forward identification of its two eigencharacters has trivial $\chi_2(Bu)$ and the reverse identification gives
+$$ (\pi/\bar\pi)^3 =\chi_2(Bu)(\operatorname{Frob}_q)\pmod p. $$
+In fact on the split local decomposition group the two characters are $\psi_1\chi_6(Bu^3)$ and its conjugate, compared with $\psi_1\chi_6(\gamma^4)$ and its conjugate; choose jointly either convention for the sextic twisting character. Their cubic powers remove the target twist and read exactly the source quadratic twist. The finite character $\chi_2(Bu)$ is unramified by (4). If $3\nmid v_qV$, the positive and negative valuation classes in (2) differ; the forward cubic inertia classes cannot then match. If the local image on the comparison module contains a nonscalar, that element generates its nonsplit quadratic algebra; the intertwiner normalizes the two marked Cartan algebras and the forward/reverse alternatives are intrinsic. If the entire local image is scalar then both character identities hold, since the two marked eigencharacters agree, even though the intertwiner need not carry a unique orientation. In particular every Frobenius with $(q/p)=-1$ is nonscalar because the determinant of a scalar is a square. In the reverse case, even for $3\mid v_qV$, raise the displayed equality to the odd power $(p+1)/6$. Since $(\pi/\bar\pi)^{(p+1)/2}=(q/p)$ in $\mathbf F_{p^2}$, this gives $(q/p)=(-s3^d/q)=(\sigma/q)$ for split $q$. The last equality uses $(-3/q)=1$ and (3).
+
+For $q$ inert in $M$ and $3\nmid v_qV$, both curves in $T$ have defect three. Their minimal discriminant valuations modulo three are $2v_qJ$ and $8v_q\gamma$, and are different by (2). The target has rational three-torsion. On the source Freitas–Kraus Theorem 2(A) gives a local three-point exactly when (4) equals $+1$ (its test is the unit of $-6c_6$). Theorem 1(i), with $(3/p)=-1$, now gives $(-1)^d=(q/p)(-s3^d/q)$. Since $(-3/q)=-1$, this is $(q/p)=(\sigma/q)$. [Freitas–Kraus, Theorems 1 and 2, PDF pp. 13–14](https://arxiv.org/pdf/1607.01218#page=13).
+
+Finally $p\mid1-y^3$ and $p\equiv2\bmod3$ imply $y\equiv1\bmod p$, hence $(Q(y)/p)=(3/p)=-1$. When $y\equiv-1\bmod3$ the positive odd $Q(y)$ is prime to three, and its prime divisors are all $1\bmod3$ since they see a primitive cube root $y$. They are prime to $p$, and their valuations are exactly those in $V$. Also $(\sigma/Q(y))=1$: for odd $y$ this is immediate; for even $y$ we proved $4\mid y$, hence $Q(y)\equiv1\bmod4$. Multiplying the symbols forces an odd exponent at a split $q$ with $(q/p)\ne(\sigma/q)$. It is divisible by three by (1). Even at this multiple-of-three exponent the reverse comparison was shown to imply equality, so only the forward comparison survives. It gives $\chi_2(Bu)=1$, whence $(\sigma/q)=1$ and $(q/p)=-1$ as asserted.
+
+The cubefree subfamily has positive density within the allowed dyadic progression. On $y\equiv1\bmod64$, $y\equiv-1\bmod3$, its relative natural density is $\prod_{q\equiv1\bmod3}(1-2/q^3)>1-1/36$ (products here are over primes). All roots of $Q$ at $q\ge7$ are simple. Up to $Y$ each prime cube contributes at most $2Y/(192q^3)+O(1)$ in this progression, and only $q=O(Y^{2/3})$ can occur. The union bound controls the tails, while CRT gives the product for each finite set of primes. The displayed inequality follows from $2\sum_{n\ge7}n^{-3}<1/36$. One may also fix an admissible positive valuation of $y-1$ at any fixed candidate $p$ as a further progression: $Q(y)\equiv3\bmod p$ there. This density is a statement about integral input parameters, not about the existence of exceptional primes for those inputs.
+
+
+## 证明 E：素数系数族的互补因子及固定素数筛
+
+Let $E,J,p$ satisfy the [genuine mixed-plane hypotheses](../notes/2026-12-07-only-two-residual-cubic-fields-on-the-original-mixed-six-division-plane.md), with $p\equiv5\bmod12$ sufficiently large for the integer classification. In either depth of three, suppose the coefficient containing $p$ occurs. Choose the sign of $v$ (interchanging the two sides if needed) to write
+$$ U=p^c x^3,\qquad c=1\text{ or }2,\qquad V=16-U,\qquad J=27UV,\qquad v=3(U-8),\quad J-1728=-3v^2. $$
+Then $8\mid x$. For each $q\ge5$ with $3\nmid v_q(V)>0$, define $r_q=0$ for the forward and $r_q=1$ for the reverse local cubic orientation of [R2052](R2052-one-original-cm-marking-quartic-denominators-and-unbounded-cubic-support.md). On the inert side this means equality or inequality of the two minimal discriminant valuations modulo three. One has
+$$ (q/p)^{r_q}=(-1/q). \tag{1} $$
+In particular $q\equiv3\bmod4$, $(q/p)=1$ is impossible. In the shallow case $3\parallel p+1$, if $x>0$ then $|16-p^c x^3|/16$ has a prime factor $q\ge5$ with valuation an odd multiple of three. This criterion excludes the entire positive-parameter cubefree subfamily for each such original prime, with unbounded complementary conductor.
+
+## The local orientations
+
+If $x$ is odd, $J$ is a dyadic unit. Such an invariant has potentially ordinary reduction and admits a good ordinary quadratic twist over $\mathbf Q_2$, as in R2052 III §5. The true trace on this twist is $\pm1$, incompatible with the outer coset since $2$ is inert in $M$. For $v_2x=1$ the two summands $U,V$ have valuation three, hence $v_2J=6$. R2052 gives a global quadratic twist $E_*^{(u)}$ with the same $p$-torsion as the cubic twist $A:Y^2=X_1^3+\gamma^4$. At two its defect is one or three, since $Y^2=X_1^3+16$ has good reduction. For defect three the rows $\mathrm C_{3,\mathrm{i}}$–$\mathrm C_{3,\mathrm{iv}}$ of Freitas–Kraus, Table 5, exclude $v_2J=6$. For a good supersingular curve over $\mathbf Q_2$ the Hasse parameter $a_1$ is even, and $c_4=(a_1^2+4a_2)^2-24(2a_4+a_1a_3)$ is divisible by $16$, so $v_2J\ge12$. Both cases exclude $v_2x=1$. If $v_2x=2$, $v_2J=10$, also excluded by these same alternatives. Consequently $8\mid x$, $v_2V=4$ and $v_2J=3v_2x+4\ge13$. Its residue modulo three is one, so the defect must be three. The only row is now $\mathrm C_{3,\mathrm{iv}}$, with $\widetilde c_6\equiv1\bmod4$. [Freitas–Kraus, Proposition 6, Table 5](https://arxiv.org/pdf/1607.01218#page=31).
+
+Use the identical global marking as in the [fixed-coefficient proof](../notes/2026-12-07-a-forced-forward-cube-divisor-on-the-original-fixed-mixed-line.md). Write $s=\operatorname{sgn}x=\operatorname{sgn}v$, $k=J/(J-1728)$ and $[u]=[3^d|J||v|]$ modulo squares. In this row $J<0$ and $s_T=(-1)^d$. The odd part of $|v|=24s(U/8-1)$ is $-3s\bmod4$. Taking the odd unit of $1728ku^3$ as in that proof gives $\widetilde c_6\equiv-3^{d+1}s\bmod4$, so $(-1)^{d+1}s=-1$.
+
+Every $q$ in (1) is prime to $p$ since it divides $V$. Again $v\equiv24\bmod q$, and $B=-2k$ satisfies $(\operatorname{unit}_q(Bu)/q)=(-s3^d/q)$. At a split prime the two-eigencharacter comparison with the genuine special fibre of $Y^2=X_1^3+B$ gives this symbol $1$ in the forward case and $(q/p)$ in the reverse case, since $(p+1)/6$ is odd. At an inert prime the Freitas–Kraus multiplier at defect three gives $(q/p)^{r_q}(-s3^d/q)=(-1)^d$. Using $(-3/q)=1$ in the former and $-1$ in the latter proves (1). The split calculation is valid also at an exponent divisible by three when the orientation is specified; the inert calculation here uses a nonzero cubic inertia class.
+
+## The character product and the fixed-prime sieve
+
+Suppose $3\parallel p+1$. In this row the chosen $U$ is the fourth Kummer line and $[\Gamma]=[V]^{-b}$ for one global $b\in\{1,-1\}$. The true identity $[\Gamma]=[4p^e\gamma]$ thus makes the orientation $r_q$ constant at all primes in (1), because there $v_q\gamma=-b v_qJ\bmod3$. Let $r$ be that common value (if there are no such primes set $r=0$). Also $3\nmid V$. Indeed a multiple of three in $U$ leaves $V$ a unit; if $U$ is a unit its allowed class at three is $[4]$, so it is $4$ or $5$ modulo nine. The former would give $V\equiv3\bmod9$, contrary to $3\mid v_3V$; the latter gives $V\equiv2\bmod9$.
+
+Now $W=V/16=1-32p^c(x/8)^3$ is odd and $W\equiv1\bmod 4p$. If $x>0$, $W<0$. Therefore $(-1/|W|)=-1$ and $(|W|/p)=1$, since $p\equiv1\bmod4$. Equation (1) makes the quadratic character $\chi(q)=(-1/q)(q/p)^r$ trivial on every $q$ of exponent prime to three in $W$, whereas $\chi(|W|)=-1$. Some prime has $\chi(q)=-1$ and odd exponent divisible by three. Neither $2,3$ nor $p$ divides $W$.
+
+For either depth and either sign of $x$, (1) also gives a density statement for each fixed $p$. Take primes $q\equiv11\bmod12$, $(q/p)=1$, away from $p$. Their reciprocal sum diverges by Dirichlet's theorem on progressions. For any such $q$, cubing permutes $\mathbf F_q$, so $p^cx^3\equiv16\bmod q$ has one simple root and precisely $q-1$ of its $q$ lifts modulo $q^2$ have $v_qV=1$. Equation (1) excludes them. Finite CRT products $\prod_q(1-(q-1)/q^2)$ tend to zero; hence the upper natural density of admissible $x$ is zero, even inside any fixed progression after omitting its finitely many prime factors. This argument fixes $p$ and gives no uniform assertion about the density of exceptional primes.
+
+
+根审补记：证明 D 源 f1d2b90f699aa563a771d1f5532eaed155dda219，非标量方向补正275f2e9e6f2129f25a0f5aa198fcaa4e0c0d90b1；证明 E 源8474d4558e308c72e44145fc50031a21129f6335。root逐式核R2052 Part III的同一正二扭/Weil乘数、Part IV的真实普通比较，以及Freitas–Kraus Theorems 1–2和Table 5四行。指数被三整除的最终见证处，负Legendre行列式确保Frobenius非标量，因而全局标记的两方向确有定义。没有使用新原p扫描。

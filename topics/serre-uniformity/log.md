@@ -524,3 +524,10 @@ root全文核48cb9d6a、debb21e3、8c822c00源稿与正式正文；height另逐�
 操作：CI47726291339/job146325217584的完整成功日志已根读。公库2026-12-07 01:01:57 UTC（台北09:01:57）实际pull到6ec172ba36e1d47340be77325eb5aa9b7e1ffcf7；私库01:07:05 UTC到48b0c076a8926b0a60f8b971d4caf014c55be6e8。公根/题/私根README仍b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714，未变故未重读。根公库另在00:40:23真实pull到695a683d4658680e2723f45d894fb25ab8f6133e；global独checkout00:31两次非快进均立刻rebase、核两README后再推成功。后续ENOSPC/exec断线使本地6669e325元数据提交仍未推，而更强R2058正文已API成功；不得在恢复时用旧稿覆盖新版。私库clean/ahead0时只重建生成索引至1113字节，公库只压缩索引并恢复原已缺文件skip-worktree位，未删原文件或有效pack；两clone改tree:0。01:13曾读到5.2GB空闲及双库status0，但写backup ref时终端再次断线，未把该命令或后续失败当作成功同步。01:15:39 API亦403限流，保稿、退避、继续证明；下次公库实pull不晚于02:01、私库不晚于02:07 UTC。准确旧HANDOFF逐字归档至R2057。
 
 补记01:26:49 UTC global独占公库实际rebase pull到61d943e70cb093b01f13a0e5b278606ebf51f9da，两README不变；root私库01:30:29.527805实际pull到a7d27e028cd5e65beb35d76e46daa25d5266e1b1，私README不变。root公库backup ref已成功保护6669e325；本次公pull fetch后仍因ENOSPC取promisor树6572241b失败，未冒记成功。API约01:25恢复，继续登记；后续同步时限公02:26、私02:30 UTC。
+
+
+## 2026-12-07 — R2058 补：两种互补因子的无界原子族排除
+
+证明D、E并入原R2058，不新编号。U=2行在p5且3∥p+1时，x=2y，所有活跃q|V的同一线性标记强制(q/p)=(σ/q)；Q=y²+y+1的整体符号−1在y≡−1mod3时迫一个奇三倍指数、且真正向的普通因子，因此Q cubefree的全部参数被排。最终见证的(q/p)=−1使Frob非标量，补齐指数为三倍时的Normalizer方向；原note修正275f2e9e已根审。p或p²系数行必8|x，统一(q/p)^r=(-1/q)；浅层正x的W=V/16整体符号迫奇三倍因子，两深度的固定p参数均由无限冲突素位给上密度零。未把固定p密度改成统一p排除。root亲核FK1/2、Prop6/Table5、原全局u的2进c6单位和同一Weil sign；源8474d455独审。
+
+已推辅助证明：全2^a3^bp^c仍单有理尖轨ebbf88cb8e68f3ef4088571d22f16a8d2da2b6d1；实际有理CM种子/小有理挠/每p完整算法6f6ec886b44cbc67d22c79b6fce1508c3e820055；真实辅助与CM环面交叉Brandt值3824b0517b36302beca78df99b7492dfdd54e071。root亲核Mieda Th5.3、Carayol Th(A)、SGA7 IX7.2和Emerton Appendix A.2/A.4。最后的2单位边值仍不能直接提升成原点整数微分：真正原2new/old同余与fine参数的不可分变化均需继续支付。真p11同域二扭、正辛及原Q8源8faff53adfcf2b75c473505a80f69655aab23e8b已根全文审，包括自足Ferrari、3处唯一保留窗、惰素全裂与原半点；待正式整合。单个孤立大p仍未全排。

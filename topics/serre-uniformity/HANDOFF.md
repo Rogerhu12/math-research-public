@@ -26,18 +26,19 @@ R2030§3 k=1早全有理；R2034原K=−3、v₃J=0早R1318排空（更正7cfa8f
 
 ## 最近正式结果
 
-- **R2059**：[正文](results/R2059-uniform-independence-of-original-rotation-fields-and-intersections-of-division-towers.md)。同E同K的任意F₃旋转关系支撑积绝对有界，常数独立素数个数；不同K在全部二次域合成后亦独立。p≠r>37且pr绝对大时完整p∞/r∞塔交阿贝尔；同E的R2058支至多一枚大异常p。Petersson 2^k/√N、同尖多变量Fourier、无3^-k损失的Bernoulli及R1838同E单次周期全部根/height独核；不排孤立p。源48cb9d6a/debb21e3/8c822c00。
-- **R2058**：cc273a27ec82257f5c31ac9aae121c619ef39319，补bcfb78ab64a9157955b570cc5682f5179bc3ffb8。K=k(E₂)=M、H₂与H_J独立、H_R真正混合时p>500整；充分大p有J=27z(16−z),z=Cx³,C=2,p,p²。真18p²商及6p同尖单角、3∥N与9|N全处理。任意原输入v₂J=4/8奇单位3mod4；系数4全部已排。root全文读c88bc483/1d885798/aba30861及FK Prop6/Table5准确行；剩三族未排。
+- **R2059**：9fbd9c7322c1413c3404811e7d68c64c3e2c39e6，[正文](results/R2059-uniform-independence-of-original-rotation-fields-and-intersections-of-division-towers.md)。同E同K的任意F₃旋转关系支撑积绝对有界，常数独立素数个数；不同K在全部二次域合成后亦独立。p≠r>37且pr绝对大时完整p∞/r∞塔交阿贝尔；同E的R2058支至多一枚大异常p。Petersson 2^k/√N、同尖多变量Fourier、无3^-k损失的Bernoulli及R1838同E单次周期全部根/height独核；不排孤立p。源48cb9d6a/debb21e3/8c822c00。
+- **R2058**：cc273a27ec82257f5c31ac9aae121c619ef39319，补bcfb78ab64a9157955b570cc5682f5179bc3ffb8。K=k(E₂)=M、H₂与H_J独立、H_R真正混合时p>500整；充分大p有J=27z(16−z),z=Cx³,C=2,p,p²。真18p²商及6p同尖单角、3∥N与9|N全处理。任意原输入v₂J=4/8奇单位3mod4；系数4全部已排。root全文读c88bc483/1d885798/aba30861及FK Prop6/Table5准确行；补D/E已排p5浅层U2的y≡−1(3)、Q(y) cubefree子族及p系数正x的W cubefree子族；p系数两深度对每固定p余上密度零。剩三族未全排。
 - **R2057** 6aec1d513e029a6e8a38fff79d8724627bf0b9f6：任K真导子窗整性、K=−3相对窗再排p5或p11正奇号；大r及精确阶窗、密度一p上的近线性导子，无全p结论。
 - **R2056** 116453b98da8b8a106c1ab1a565503af5d24a20c：真二挠S₃同商p<8百万；全2塔公共群仅K−1/−2的e4 D₈可能。充分大p的3挠/p∞交阿贝尔另含R2054阈值。
 - R2055原K=−3全有理立方、R2054同原三商已全支绝对界；更早R2050–53/2047–49详档案，未撤旧量词。
 
 ## 当前继续的同一原点输入
 
-- height全2^a3^bp^c高层仍一个Q尖轨稿9837字节在pending/2026-12-07-the-full-two-and-three-primary-cusp-orbit-of-an-original-mixed-point.md：root已全文核Elkies七整数及Lemos、实际2/3/p野惯性，不提供新p排除，待推。
-- height真实有理CM种子稿pending/2026-12-07-rational-cm-points-in-the-surviving-mixed-cubic-families.md：root已全文核CM种子、SGA7全环面接口及每p有效算法；深零3惯性平方−1使真秩零商有理挠被2杀，p11全为零。U=2与p系数均有相容CM种子；j0处H_J须用实际分拆，不能把M∛0代入。继续真CM点的秩零商纤维及整首项；不能借别的−11周期作此CM值。
-- kummer强制正向三次因子f1d2b90f699aa563a771d1f5532eaed155dda219，root全文但FK Th1/2方向待核；U=2族的一明确无界cubefree子族已候选排，非全族。p系数互补因子8474d4558e308c72e44145fc50031a21129f6335待根审；固定p密度零量词不是统一界。
-- kummer p11真全局二扭/Weil正号/普通Q8桥14058字节稿已根全文审，追加Ferrari公式与惰素全裂后待最终审/推；尚未正式编号。p-St、j54000实际2邻点的整残数接口需同一原KM二变量单位，不能读自动抵消的分数p赋值。
+- height全2^a3^bp^c高层仍一个Q尖轨稿9837字节在pending/2026-12-07-the-full-two-and-three-primary-cusp-orbit-of-an-original-mixed-point.md：root已全文核Elkies七整数及Lemos、实际2/3/p野惯性，已推ebbf88cb8e68f3ef4088571d22f16a8d2da2b6d1，不提供新p排除。
+- height真实有理CM种子稿pending/2026-12-07-rational-cm-points-in-the-surviving-mixed-cubic-families.md：已推6f6ec886b44cbc67d22c79b6fce1508c3e820055，root已全文核CM种子、SGA7全环面接口及每p有效算法；深零3惯性平方−1使真秩零商有理挠被2杀，p11全为零。U=2与p系数均有相容CM种子；j0处H_J须用实际分拆，不能把M∛0代入。继续真CM点的秩零商纤维及整首项；不能借别的−11周期作此CM值。
+- R2058 D/E两份互补因子原稿及方向补正275f2e9e已全文根审并入正式正文；U2最终见证Frob行列式非平方确保指数三倍时仍有真实方向。FK1/2与原T的两三型已支付。固定p密度零不是统一界。
+- kummer p11真全局二扭/正Weil乘数/原Q8桥完整版17041字节已推8faff53adfcf2b75c473505a80f69655aab23e8b并根/height独审，含Ferrari、3处唯一例外、惰素全裂、唯一L和原P半点；尚未正式编号。p-St、j54000实际2邻点的整残数接口需同一原KM二变量单位，不能读自动抵消的分数p赋值。
+- height真交叉Brandt二单位3824b0517b36302beca78df99b7492dfdd54e071已根审；Emerton只给整格/old，不自动给new子格。global攻2new/old整转移，height攻fine参数的精确四支CM深度，均不得凭边值声称原点已排。kummer另攻原Mordell点的大p不可除性及真正strict Selmer消费。
 - global保持任意孤立(E,p)排除任务；Hilbert性质给另一些二扭的p⁴独立点/未歧扩张候选只作接口，不能代替原扭的低秩消费。
 - 旧c04d4ca纯三次指定未歧二扩张、2345744f、b9da120c/96673595/db9ec400/3a8ce5fb及d1c6355c仍待根审；R2056对数高度降230000稿5d6d80e4仅拟附注，不新编号。
 
