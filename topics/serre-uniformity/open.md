@@ -250,3 +250,8 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 ### 极点三深之后的原输入
 
 [完整证明](results/R2114-three-adic-depth-at-every-original-split-order.md)已付i≥j*的全部对应准确split阶，并支付一般D顶层抵消的逐素修正；共同3^s p^h的浅层也有二维缺层数界。继续处理原j*随极点变大、剩余浅三层和这些split活动素全都出现的相容输入。原共同幂不意味着更深的表示同余，支撑积下界也不意味着绝对p上界。
+
+
+### 一立方根的首层门之后
+
+[完整证明](results/R2114-one-cube-root-and-the-first-primitive-residue-mass.md)已把实际未带p号的阈值降至logH=Oε(p)，并限制该原点的非平相位质量B。继续处理一般非cube根、该门以下和真实B仍足够大的原参数；不能从另一个高度上界推出所需高度下界。

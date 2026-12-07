@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2114应用补充：一个立方根与首层的真实相位质量**：[完整证明](results/R2114-one-cube-root-and-the-first-primitive-residue-mass.md)。同一原塔若一根为cube，任实际层令W=w³为此根、V为另根的实际幂，H=max(V,W)。未带p的指定一号若为cube，则其真实非平立方相位素幂积B必须满足H≤(20B)^((p+1)/2)；logH>Cεp时另有H^(2/3−ε)<B<H^(2/3+ε)，有效绝对。另一根仅惰素/1时首层超过20^((p+1)/2)即活动，所有j≥2均活动；两根cube时两个实际轴各自适用。小高度及全部相位相容仍留。
+
 - **R2114应用补充：实际极点三深与全部对应分裂阶**：[完整证明](results/R2114-three-adic-depth-at-every-original-split-order.md)。原u=a^D,v=b^D、3p|D，记j*=min_{r|ab}v₃(r^ord₃r−1)，s=v₃D,h=v_pD。若2D除3外仅惰M素，则每个n=3^i p^t c（c|D₋）均有准确阶Q且3^(1+max(0,j*−i))不整除v_QS；i≥j*给τ(D₋)h(s−j*+1)₊枚真split活动素、明确原符号及支撑积。一般D只按可能抵消顶层估值的实际split素收费，每素至多损一阶；浅三层另有有效二维缺层界。无需未知类数条件，全部相容R仍留。
 
 - **R2114应用补充：全塔统一缺层与平方根的惰质量门**：[完整证明](results/R2114-uniform-gaps-and-inert-mass-at-square-endpoints.md)。原u=a^(p^h),v=b^(p^h)任意互素根，若v₁是两根split M素因子数的较小者，则全部2h本原层只有O(log(2+v₁)log(2+h))个可能不活动，常数有效绝对。任k=2+⌈log₃(4v₁+2)⌉个缺层另有明确间距界。若u=a^(2p^h),v=b^(2p^h)，任t≥2的两号同时不活动迫H₀≤20^((p−1)/p^(t−1))min(B(a),B(b))^p；任一根仅惰素或等于1时每个t≥2必活动，另一根任意。首层另保H₀>650^(p−1)条件。

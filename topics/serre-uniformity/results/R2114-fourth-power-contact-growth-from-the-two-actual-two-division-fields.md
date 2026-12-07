@@ -701,3 +701,9 @@ The quotient is a \(q\)-adic unit with the indicated residue, which proves (3). 
 
 **R2114应用补充：实际极点三深与全部对应分裂阶**：[完整证明](results/R2114-three-adic-depth-at-every-original-split-order.md)。原u=a^D,v=b^D、3p|D，记j*=min_{r|ab}v₃(r^ord₃r−1)，s=v₃D,h=v_pD。若2D除3外仅惰M素，则每个n=3^i p^t c（c|D₋）均有准确阶Q且3^(1+max(0,j*−i))不整除v_QS；i≥j*给τ(D₋)h(s−j*+1)₊枚真split活动素、明确原符号及支撑积。一般D只按可能抵消顶层估值的实际split素收费，每素至多损一阶；浅三层另有有效二维缺层界。无需未知类数条件，全部相容R仍留。
 附页从Qζ3^i的完整定向范数给出证明，不借助未知类数假设，并证明原两符号分布与支撑积式(9)。首层i=1仅是其子情形，不重复记为另一结论。
+
+
+## 应用补充：单个立方根的首层实际相位质量
+
+**R2114应用补充：一个立方根与首层的真实相位质量**：[完整证明](results/R2114-one-cube-root-and-the-first-primitive-residue-mass.md)。同一原塔若一根为cube，任实际层令W=w³为此根、V为另根的实际幂，H=max(V,W)。未带p的指定一号若为cube，则其真实非平立方相位素幂积B必须满足H≤(20B)^((p+1)/2)；logH>Cεp时另有H^(2/3−ε)<B<H^(2/3+ε)，有效绝对。另一根仅惰素/1时首层超过20^((p+1)/2)即活动，所有j≥2均活动；两根cube时两个实际轴各自适用。小高度及全部相位相容仍留。
+附页把首p常数完全支付到logH=Oε(p)，包含可能为零的辅助式和单位端点。一般原根、小高度及所有实际相位质量相容的输入不被删去。
