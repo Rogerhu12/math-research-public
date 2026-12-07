@@ -429,3 +429,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R166 两个共同小Gaussian素数与原始留数的局部秩二
 
 [完整证明](results/R166-two-small-gaussian-primes-and-local-rank-two-at-supersingular-points.md)。每个充分大split p都有q_±≪log²p，满足两原四个Gaussian旧符号且规范化对数是单位；完整短乘积/Teich注入证明不假定固定base的non-Wieferich。两原留数在共同fine曲线上由一个固定h读取，所有精度的全和保留。两个实际Hecke星在几乎所有源点有独立响应，给≫p/log²p个互不重合的非零两阶子式，以及所有两行非零组合的同阶支持下界。没有从局部秩推原signed总和非零。
+
+
+### R165 第六补充：每个原始尖点的不变Gaussian对数母
+
+[完整证明](results/R165-sixth-supplement-the-fixed-gaussian-logarithm-series-at-every-cusp.md)。用明确的有限Weil S/T矩阵构造固定U_γ∈F⊗(K×/μ₄)[[q^(1/M)]]；真实普通D在所有cusp、所有Fourier指数精确为ℓ_p((1−V_p)U_γ)。给全部精度的同一符号数组、首位A_p及其有限普通修正、inverse-Δ生成式和每个split prime坐标的奇次theta dilation。未知仍是变index的实际p进读数非零，未将它当固定unit。

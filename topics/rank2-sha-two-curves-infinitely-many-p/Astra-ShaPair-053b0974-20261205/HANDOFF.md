@@ -30,6 +30,8 @@ R164两middle jets在同一CM点，完整Eisenstein分解、绝对常数与真�
 
 **R166共同小对数与两原SS局部秩：** 对每个充分大split研究p，有两个q_±∈[10⁶log²p,2·10⁶log²p]，两原Gaussian字符按相反相对符取向且同一log单位。短乘积注入Teich群的完整自证保四旧字符；一般小基方法归先BFKS。两原h经共同X₁(4·73·137)的规范拉回/diamond投影合成同一固定h，所有precision完整signed和不变。q_±在同一SS源给两独立响应，产生≫p/log²p个目标互不重合的真实2×2 minor，任意非零两行组合支集同下界；signed全和仍可能双零。root/global全文审。
 
+**R165固定Euler-log母：** 对每个原cusp，有限Weil标签给不随研究p变化的Gaussian符号列U_γ；在共同全split ray，实际ordinary切向量严格为ℓ_p((1−V_p)U_γ)，保所有p-divisible index的两端及T_s归一。原全深值由共同数组B_(m,1)−B_(m,p)读取；首位为固定A_p减有限固定符号的变系数修正。每个r素坐标是实际theta的奇次dilation，仅(r|ℓ)=−1可存活。不是固定代数unit，尚缺跨p共同minor整除。root/global全审。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
@@ -44,7 +46,7 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 根/题面每次actual pull校准并记末尾。04:07终端断开时R165主稿按已读根8/17以expected-head非force小文本保存，六文件在d2d797e9逐hash回读；API只读不计pull。04:12:13公库partial clone/pull至1e3cba92恢复原生；04:27再断开后，PURE原生提交1b95882a的五文件已API逐hash核验，04:29:25再partial clone/pull至fa245b91并核本会H一致。私库早先两pull超时、depth1尝试因浅边界不能fast-forward；重连后fresh partial clone及04:29:39 actual pull至21a72994成功，根规则未变，工作树干净。两库至少每小时actual pull，非快进立即literal pull --rebase再推；README变化只读diff后执行。
 
-#85回执：7471313674报R164绝对常数/ST，7471339455报R163首四邻，7471369474报Cauchy，7471400434报Hankel，7471485301报R165、7471718029报finite投影、7471790693报PURE、7471823609报Hasse、7471920311报固定h；均逐字回读。03:49全issue增量与他会R1已读，04:00及04:35再读全部三issue增量，无新他会结果遗漏。更早回执见归档。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
+#85回执：7471313674报R164绝对常数/ST，7471339455报R163首四邻，7471369474报Cauchy，7471400434报Hankel，7471485301报R165、7471718029报finite投影、7471790693报PURE、7471823609报Hasse、7471920311报固定h；均逐字回读。03:49全issue增量与他会R1已读，04:00及04:35再读全部三issue增量，无新他会结果遗漏。更早回执见归档。04:46执行器再次离线，本补篇按根8/17小文本expected-head非force保存；actual pull字段保最后成功，API读不冒计。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
 - public_read_commit: 150396fbd8cd544eece0b526741e68951b186c20
 - private_read_commit: 21a72994657d279d41ee4249283859a0e116f817
@@ -52,5 +54,5 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 04:29:39 UTC
-- public_api_read_commit: 795fbdffc2d65526d35ed6dc1fa3a3a0f9311785
 - public_pull_observed_utc: 2026-12-07 04:42:09 UTC
+- public_api_read_commit: ba696174512ba9e548250945dbd9215a73813824
