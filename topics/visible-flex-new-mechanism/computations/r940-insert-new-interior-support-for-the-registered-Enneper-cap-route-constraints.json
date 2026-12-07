@@ -1,0 +1,21 @@
+{
+  "sources": {
+    "prepare.py": "890d6b1b7151006bcaf37f0495579cb5499f6f81",
+    "mesh.cpp": "1a6a98a9fd57ff82115a18551b316664d8202a32",
+    "dual.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "paths.py": "5476c418e7148e45f0e440efee66ffb3ed04f053",
+    "smaller.py": "f2d05997d15aaaa6da6a89f34686d9cd0f85fba5",
+    "rebuild.py": "6ce01131515eea9cd17325e4ba07eab6d1f78125",
+    "insert.py": "0bcef1d44d03368ab9d8beb4e5f0e64f4d1064f9"
+  },
+  "archives": {
+    "original": {
+      "id": 16040236707,
+      "sha256": "864600c51227e472d0f7bf029a13e1b81fc369685f7621538fd1290a9ea63d21"
+    },
+    "accepted": {
+      "id": 16056283481,
+      "sha256": "f4de75ea02c4ffb0f084e23de69ed68b8a868922cbeba20cf361805eacf266c9"
+    }
+  }
+}
