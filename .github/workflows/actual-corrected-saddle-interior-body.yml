@@ -1,0 +1,70 @@
+name: Evaluate the original revised physical body after all hard cross inequalities
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-revised-saddle-source-placement-with-a-refined-single-focal-point.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  revised-body:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Restore the corrected full body and its cell solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = "fd128008551af8365c82aaca549c86af9f1e2b92"
+          gh api repos/${{ github.repository }}/git/blobs/b71905d4aeddc10925886225de227aa38fa61ec3 --jq .content | base64 -d > throat.py
+          test "$(git hash-object throat.py)" = "b71905d4aeddc10925886225de227aa38fa61ec3"
+          gh api repos/${{ github.repository }}/git/blobs/f2090a54fa537ea657935570cd2c2f856962726f --jq .content | base64 -d > bank.py
+          test "$(git hash-object bank.py)" = "f2090a54fa537ea657935570cd2c2f856962726f"
+          gh api repos/${{ github.repository }}/git/blobs/6faff62feb93cd87b95cb5065191dbd8bf0f11fd --jq .content | base64 -d > finalwide.py
+          test "$(git hash-object finalwide.py)" = "6faff62feb93cd87b95cb5065191dbd8bf0f11fd"
+          gh api repos/${{ github.repository }}/git/blobs/d465785532bfdf5cb479e830a54c8601d18136fc --jq .content | base64 -d > second.py
+          test "$(git hash-object second.py)" = "d465785532bfdf5cb479e830a54c8601d18136fc"
+          gh api repos/${{ github.repository }}/git/blobs/5f3b2d0ee88acde212c2fcaed90103c4afe19b86 --jq .content | base64 -d > world.py
+          test "$(git hash-object world.py)" = "5f3b2d0ee88acde212c2fcaed90103c4afe19b86"
+          gh api repos/${{ github.repository }}/git/blobs/feff239ee16c8120ac5cf5eace4014b8b41efd32 --jq .content | base64 -d > surface.py
+          test "$(git hash-object surface.py)" = "feff239ee16c8120ac5cf5eace4014b8b41efd32"
+          gh api repos/${{ github.repository }}/git/blobs/885c94279d1dbe0127ed5ac2f17a81897b091ead --jq .content | base64 -d > active.py
+          test "$(git hash-object active.py)" = "885c94279d1dbe0127ed5ac2f17a81897b091ead"
+          gh api repos/${{ github.repository }}/git/blobs/54f0fe0b0765adc42489885ddc1ba1dd0b252914 --jq .content | base64 -d > wells-original.py
+          test "$(git hash-object wells-original.py)" = "54f0fe0b0765adc42489885ddc1ba1dd0b252914"
+          gh api repos/${{ github.repository }}/git/blobs/86e23173fafa226eb9bd1021893f950f567290eb --jq .content | base64 -d > admission.py
+          test "$(git hash-object admission.py)" = "86e23173fafa226eb9bd1021893f950f567290eb"
+          gh api repos/${{ github.repository }}/git/blobs/a457976845a973a35129a6025ac14c5a48f7fcff --jq .content | base64 -d > body.py
+          test "$(git hash-object body.py)" = "a457976845a973a35129a6025ac14c5a48f7fcff"
+          python -c "from pathlib import Path; p=Path('wells-original.py'); s=''.join(l for l in p.open() if not l.startswith('from r940_restore_')); Path('wells.py').write_text(s.replace('[:12]', '[:256]').replace('[:16],', '[:768],'))"
+      - run: python -m pip install numpy scipy python-flint
+      - name: Tighten the original material focal point and keep the same separator test
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          base=Path('mounted.py')
+          s=base.read_text()
+          assert s.count('n=48;I=rat(0)')==1
+          base.write_text(s.replace('n=48;I=rat(0)','n=384;I=rat(0)'))
+          p=Path('admission.py')
+          s=p.read_text()
+          assert s.count('assert outer-rr>rat(4,10000)')==1
+          p.write_text(s.replace('assert outer-rr>rat(4,10000)',"print('ring_coverage_margin',outer-rr,flush=True);assert outer-rr>rat(4,10000)"))
+          PY
+      - name: Certify the placement of every mandatory inward center before generating any new free source
+        run: OPENBLAS_NUM_THREADS=1 python admission.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: revised-ambient-ball-and-all-340-directed-clearances
+          path: ambient/
+      - name: Build the complete new body with the actual shorter exit
+        run: OPENBLAS_NUM_THREADS=1 python body.py .080
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: revised-complete-physical-body-with-two-marked-path-separators
+          path: ball-body/
