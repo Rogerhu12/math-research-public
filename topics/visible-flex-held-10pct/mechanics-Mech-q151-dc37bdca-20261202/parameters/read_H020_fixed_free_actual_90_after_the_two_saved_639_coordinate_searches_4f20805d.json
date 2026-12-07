@@ -1,0 +1,28 @@
+{
+  "producer": [
+    "scripts/contact_H020_fixed_free_90_from_both_measured_same_control_searches_4f20805d.py",
+    "600f44df83d777414918befa8715a4cd4bae677b0ab969aded7fa064857b88ea"
+  ],
+  "producer_job": [
+    "parameters/contact_H020_fixed_free_90_from_both_measured_same_control_searches_4f20805d_job.json",
+    "892a46b671ee07bbc4e11822831eb49b0c767d95bf45586c27847b9d8911273b"
+  ],
+  "producer_request": [
+    "parameters/contact_H020_fixed_free_90_from_both_measured_same_control_searches_4f20805d.json",
+    "2ef6e425d9c228c3309bc2de3bdcbdac21c9288f301dbb6c0d5324c297b2e45a"
+  ],
+  "registration": [
+    "parameters/contact_H020_fixed_free_27phase_own_first_return_4f20805d.json",
+    "6ffcb8c01643dbd29eae7c0a5f1dd02bc2dd27c3715960172257483909cb8395"
+  ],
+  "accepted_reader_sha256": "e479e91f2e5114715c1bf8cfbadab2f895ab155d1a66580679cefef65ea59ef9",
+  "archive": {
+    "run_id": 47712100813,
+    "job_id": 146279983178,
+    "source_commit": "f0d5325006c4ebec3f180367a1d752b131e60817",
+    "archive_id": 16019511814,
+    "archive_name": "q151-extension-47712100813-1-H020-fixed-free-select-actual-90-after-existing-two-searches",
+    "archive_bytes": 3772692,
+    "archive_sha256": "990ffc6b84fa67261f50dd595aa471ab7f2d87c82a7223fc695d9b710a55db64"
+  }
+}
