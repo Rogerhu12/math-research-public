@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1252（2026-12-07）**：[真双tame坐标对普通Selmer维数的精确上界](results/R1252-an-exact-selmer-bound-from-the-native-tame-coordinates.md)。s≤min(v_p y,v_p((x−(1+p)y)/p²)+1)，全s无需截断近似；LT分点唯一break1实名有限Kummer高AH线，finite Gras/反射/DMM/strict Sel给完整全局箭头。两rank2坏进一步迫x,y∈p⁴、耦合p⁵；j5原x,y单位不靠Hilbert矩阵。真第四位须保高项，跨p成功仍开。
+
 - **R1251（2026-12-07）**：[单个原weight-p列的第三位与全精度有限恢复](results/R1251-the-native-single-column-third-digit-and-its-exact-finite-recovery.md)。p≡5 mod222时π1/π3(Tp−)自动p²；whole usual坏迫p³，原h_(p+1)经一次Cartier恰杀全部高修正。任意k≥2的≤6p+4、p∤n真q行modp^k唯一决定两原投影，最后M^p歧义同杀；整Sturm/SS/六标记Frob均已双核。跨p第三位非零仍开。
 
 - **R1250（2026-12-07）**：[原tame单位的全局三位与耦合局部第五位](results/R1250-three-global-tame-digits-and-the-coupled-fifth-local-digit.md)。finite Gras+DMM使whole usual坏⇒同一5-smoothed unit原ξ/ξ^p全单位格p³；精确双log格x−(1+p)y∈p²迫坏时x,y∈p³及耦合∈p⁵。原CRT双角色、完整八系数、固定flex/真norm递推、1296全局norm推广全部好惰ray；16,260个exact local factor复核。无穷研究p非零未得。

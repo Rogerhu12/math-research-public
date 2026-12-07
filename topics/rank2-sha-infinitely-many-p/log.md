@@ -472,3 +472,7 @@ HANDOFF/open同步正式R1248（两个原门同一固定H/Ω完整系数）及�
 ### 2026-12-07 11:56:29 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 HANDOFF压至8785B并逐字归档R1249旧页，open同步R1250/51及尚待核的新AH/BK线。真partial clone/pull于11:53:27完成run47814500820/job146613098335，actual HEAD53f7d681ecb2902b507e72a223a0e6d4845ba666；相对ce3ad648两README空diff，已读提交号与下次≤12:50记录。另修R1251一个R1231引用路径（正文无数学变更）；exec11:52重试仍unavailable，继续已授权路径。
+
+### 2026-12-07 12:03:31 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+正式登记R1252：根逐式审9e215/11631并独立查Dalawat0909.2541 §1的Kummer break，核LT分点π/t(V)统一化元和v(σz−z)=2、原Weil角色ξ=ψ^p、Sel_K半线性descent与virtual image单线。用exact (y,β)格证明全s上界，不将AH modp近似当深层精确等式。usual坏低坐标须p⁴，完整(14)保高系数；秩零低坐标unit亦给无BV证明。主无穷量词仍未完成。
