@@ -53,3 +53,18 @@ For clarity the two nonzero entries at this particular prime also meet the arith
 * All remaining integral normal-basis, finite character separation and quadratic moment arguments in R1231 require $p>5$. Its exact functional equation compares the same lattice and the unit auxiliary group-ring element. The conversion of the strict reader to (2) uses $q-2>3p+2$, $\mu_6$ of order prime to $p$, the integral tame-level expansions from R1235, and the binomial unit $\kappa\equiv179\bmod227$. In particular the auxiliary $1-\xi$ denominators at tame cusps are units and the marked target chart used above is regular by the successful Hensel and inversion checks.
 
 Therefore the two fixed rank-at-least-two curves $y^2=x^3+37$ and $y^2=x^3+37^3$ both have finite **entire usual** $\Sha[227^\infty]$. The finite example also gives a counterexample to the asserted type of scalar proportionality for the full native Frobenius. It supplies one prime for each curve.
+
+## The Frobenius identity for the first whole column
+
+One lower Frobenius identity does hold for the native ordered source. In fact on the entire characteristic-$p$ marked six-point chart, with the dimensionless quotient model of the recursion and its Hasse polynomial $H(\lambda)$, one has
+$$
+ P_p(\lambda)=\frac43\left(\lambda^p-\frac{H(\lambda)}{\lambda}\right),
+ \qquad P_{2p-1}=H P_p,\qquad P_{3p-2}=H^2P_p \quad\bmod p.          \tag{3}
+$$
+For the first identity the product differentiation rule in characteristic $p$ gives $D^pY/Y=(D\log Y)^p+D^p\log Y$. It follows either by the Bell polynomial (all intermediate multinomial coefficients are divisible by $p$) or by the identity $(D+f)^p=D^p+f^p+D^{p-1}f$ for $f=(DY)/Y$. Also $D^p=H D$ on scalar rational functions. Thus at each of the three old marks $D^p\log Y=H D\log Y-(D\log Y)^p$. The two opposite old cubic averages of $f_1(s_i)=-2-4s_i$ are $-4/(3\lambda)$ and $-4\lambda/3$. Frobenius interchanges the coefficients of these averages, giving (3). The last two equalities follow by applying $D^p=HD$ to $D^{p-1}\log Y$ and $D^{2p-2}\log Y$, which are rational on the marked chart. All of (3) holds before specializing to the 37-kernels.
+
+Write $A_1,A_2,A_3$ for the three geometric columns in (2), including their powers of $m$ and factors $(9\cdot37)^{-(i-1)}$ but excluding $2\kappa^2,-4\kappa,1$. Every normalized quotient at a good inert prime is supersingular and has $H=0$. Since $p$ is odd, the odd projection preserves $\lambda^p$, and (3) gives the full identity
+$$
+                         A_1=\frac43\Phi(M)\quad\bmod p .
+$$
+Moreover $B_p=(A_2-\kappa A_1)/p$ is integral. On each quotient in the integral relative marked family this follows by applying the single integral operator $(D^p-H_{\rm source}D)/p$ to the actual scalar $D^{p-1}\log y$, followed by one original source Serre derivative. The pulled-back quotient differential is normalized; its Hasse invariant agrees after reduction with the source Hasse invariant. At the centre $H_{\rm source}=0$ and $\mathscr SH_{\rm source}=\kappa$. The normalized odd projection and transport give precisely the displayed difference. For the two original rank-two characters the second lower gate of R1235, equation (8), gives zero against $B_p$: in that equation $D^{m_k}U=4D^{m_k-1}g_t$ on the entire family, obtained by differentiating the log-divisor identity $D^2U=4Dg_t$. Thus $(B_p)_{\rm odd}$ lies on the same $\Phi(M)_{\rm odd}$ line whenever R1231 applies. The first-column identity and the single-divided lower gate leave the genuine twice-divided reader (2), whose full Frobenius has the values (1).
