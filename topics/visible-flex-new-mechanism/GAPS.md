@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-截至 2026-12-07 01:45 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
+截至 2026-12-07 02:48 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
 
 ## 当前固定对象
 
@@ -28,5 +28,9 @@
 单位圆半球给出另一张完整正帽。在固定整半球度量和正宽圆领上，任有限个 $m\ge2$ 傅里叶边界高度都有光滑真实非线性族，完整边界的位置与外法线首导由同一高度的圆周 Hilbert 变换和 $|D_\theta|$ 决定。用于产生这些嵌入的辅助南半球度量随参数改变。把两个整圆帽接在混合曲率旋转环带两头，已找到严格的 $m=3$ 全闭非刚性首速，初面 reach 至少 $.60$、直径至多 $3.6$；原 $L=0.6108744883$ 的二阶零/六模两口匹配，但三网三阶共振余量收敛到 $10.592705$。仍要在**同一个选定度量**上得到有限幅闭族。该输入与体育场腰的实际初面、指标和宏标数据分开。[整圆帽边界控制及非平测地边](results/R940-a-thick-smooth-positive-disk-with-a-nonplanar-closed-geodesic-boundary-can-bend-at-one-fixed-metric.md) · [两整帽和混合曲率带的全闭匹配](results/R940-two-complete-round-hemispheres-have-a-transversely-matched-three-wave-infinitesimal-bending-through-a-regular-mixed-curvature-belt.md)
 
 一个不同初物已把两个不等完整正半球的二谐首变形经混合曲率肩与真平圆柱接通。初 $D_0<3.46124$、reach 至少 $.60$；中柱在连续 $0\le A\le.06$ 精确共用平度量，实际 $J>.55042$、$|\kappa|<2.64096$。两端完整帽还需满足同一个固定度量的非线性全二迹匹配。[28b6821c 的输入和定向证明](results/R940-two-unequal-round-caps-match-a-two-wave-field-on-both-edges-of-a-finite-exact-developable-cylinder.md)。旧短镜三谐帽在 $A=.0005$ 的独立细场相对谱误差 $5.6449\,10^{-8}$，短镜几何本身把其赤道高度幅限制于 $.047$ 以下。Hu 和 bf5e 的两块明文平领逐材都静止，简单更换偏心刚帽不能增大 bf5e 的材料幅度。[两端的刚姿与模组面积门](results/R940-the-two-fixed-planar-ports-of-the-phase-construction-carry-the-same-material-rigid-motion.md)
+
+两不等整帽在同一完整空间场实解了各自正负曲率预算，$A=.06$ 的独立北/南帽仍有 $.1183/.2016$ 的相对谱误。指定二波首切经四次加密给三阶回投 $-47.8770$。另一个真反对径三波中柱在 $0\le H\le.028$ 已有完整 $.385$ 法管；其完整正半球和混合肩给指定首切的三阶回投 $-7908.81$。这些是两个具体分支的数值相容性结果。[二波全帽](results/R940-two-unequal-round-caps-match-a-two-wave-field-on-both-edges-of-a-finite-exact-developable-cylinder.md) · [反对径三波整柱和完整帽](results/R940-an-antipodally-centered-nonplanar-cylinder-matches-a-complete-three-wave-linear-cap-and-keeps-a-full-positive-normal-radius.md)
+
+新滚动冠的真初卷积在每条正宽直翼接触处给十阶单侧离平。该真实初物的可微等距首速，其墙法向接触迹必沿弧解析。两非平行翼若都用有限角频，它们在同一连通球顶只能接受同一个空间刚速；高墙平材料仍可沿圆弓内弦作完整等距柱弯。另对整翼保持平刚姿、且新高度在曲侧单侧达到 $C^{12}$ 的实际有限嵌入，径向 Darboux 方程的强唯一延拓给接触锁定。一般空间 $C^2$ 族及只保低硬口的自由高墙仍须解。[真直翼与整个球顶](results/R940-the-exact-smoothed-crown-has-a-tenth-order-contact-on-each-straight-wing-and-two-distinct-axes-constrain-its-whole-spherical-roof-velocity.md) · [末端 $.817$ 的整圈材料门](results/R940-the-whole-crown-rim-still-forces-both-motion-margins-at-point-eight-one-seven-while-the-earlier-four-fifths-seed-enters-hard-normal-balls.md)
 
 此前所有数学命题、邻题检查、文献和旧对象的明确限制均保存在[完整前一版缺口清单](notes/GAPS-2026-12-06-2320-before-the-complete-cap-normal-and-rim-test.md)。完整已有结论可在[索引](results.md)定位。
