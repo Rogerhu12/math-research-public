@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.json",
+    "--plan-sha256",
+    "df2a4d51232d6a2347502b1aeb24d5ba1f869bfc0e24bbd5f05e0fcbc9494498",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000"
+  ],
+  "name": "H080-soft-free270-finish-two-terminal-sources-and-check-both-face-grids",
+  "script": "contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.py"
+}

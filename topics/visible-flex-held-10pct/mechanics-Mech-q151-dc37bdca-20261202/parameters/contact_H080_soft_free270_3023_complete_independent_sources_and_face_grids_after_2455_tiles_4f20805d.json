@@ -1,0 +1,18 @@
+{
+  "reader": [
+    "scripts/read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.py",
+    "272f5f03032eb037eeb7a3b5e49c0ca4a34e557773cfe6679425d56909d10995"
+  ],
+  "reader_plan": [
+    "parameters/read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.json",
+    "4ebea64559f482c085ab4fdc3b292fd80dc2d36287aa8dc5332135bf3d00277d"
+  ],
+  "receipt": [
+    "results/runs/47785237853/extension-1-read-H080-soft-free270-3023-current-material-sources-after-tile-2752/output/actual_H080_soft_free270_3023_field_and_material_sources_after_2752_tiles.json",
+    "1f5e93ff8308894c44da130836d666ec58dc71c4840cadf6d83959de9def5c3a"
+  ],
+  "continuation": [
+    "scripts/contact_soft_free270_from_retained_4096_trial_integrals_4f20805d.py",
+    "a3bef589833bd78552bb54995f458b8c1503b090936bd7211a870e80ba852778"
+  ]
+}

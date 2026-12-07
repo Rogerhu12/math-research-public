@@ -1,20 +1,28 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "339: receive the archived spring-held 270-degree field and trial material groups after the 2752-tile continuation, with the terminal gradients, signed face extrema and independent-source cursors recorded for their own field.",
+  "purpose": "340: finish the remaining 159 G3/4096 tiles and independent G5/2048 source of the accepted 270-degree spring-held field. Reuse its signed primary gradient and surface extrema; measure radial and angular face-grid changes at the same field.",
   "jobs": [
     {
-      "name": "read-H080-soft-free270-3023-current-material-sources-after-tile-2752",
-      "script": "read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.json",
         "--plan-sha256",
-        "4ebea64559f482c085ab4fdc3b292fd80dc2d36287aa8dc5332135bf3d00277d",
+        "df2a4d51232d6a2347502b1aeb24d5ba1f869bfc0e24bbd5f05e0fcbc9494498",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ]
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000"
+      ],
+      "name": "H080-soft-free270-finish-two-terminal-sources-and-check-both-face-grids",
+      "script": "contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.py"
     }
   ]
 }
