@@ -28,6 +28,8 @@ R173 确立同一整数行列式上的真实 Smith 整除增量。R174、R176–
 
 R182 对惰性研究素数构造了固定辅助 $\lambda$ 的扭曲 Lang 塔。R99 完整 trace 使每层两个原角各自都是原 $J_{\lambda,d}$ 乘单位；固定旧符号进程的整个 deck 数组只有两个已知特征根。因此这批扩张层没有增加独立的非消失测试。实际规范 theta 向量在任一非零 deck 类仍稠密于线丛去零空间，排除固定有限覆盖的逐点替代，却不排除聚合后的上同调描述。[完整证明](results/R182-the-original-angular-sums-on-a-fixed-twisted-lang-tower.md)
 
+R99 的同时 Euler 单位补篇现在允许任意多辅助因子共享同一研究 $p$，并允许任意正幂。若有限集外两原通常主部全无限，同一正密辅助族的每个完整原相关数组满足 $32X_\alpha\in I^4$。这保留完整群上的混合三阶测试；尚须从实际有限 Gaussian alphabet 证明违反该约束，而非仅构造这组约束。[共享研究素数的完整复合约束](results/R99-supplement-simultaneous-euler-units-and-unrestricted-composite-augmentation.md)
+
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。

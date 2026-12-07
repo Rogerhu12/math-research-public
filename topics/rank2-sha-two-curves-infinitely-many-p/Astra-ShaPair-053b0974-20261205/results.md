@@ -557,3 +557,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R183：两原marked Euler泛函的线性傅里叶窗口
 
 [完整证明](results/R183-the-linear-fourier-window-for-the-two-original-marked-euler-functionals.md)。共同CRT在保全部原p^a SS jets和CM值时，另将各SS极阶控为M=3(N_{p,a}+a−1)。p>M的第一层joint候选，在O_old((a+1)X)窗口内由其p′系数唯一决定：T₃先限制极点，dy=0给F=H^p/Ha，极阶及固定J的a_{pj}=0再迫H=0。同窗得到两depleted twist投影及任意固定有限Hecke测试；不由此宣单一Λ方向。附录用完整Hecke/Sturm与selftwist给固定p、j显式终止，最终O_old(p²(B+b+p^b)²)，仍非共同linear整窗或横向非消失。
+
+
+### R99 补充：两原 Euler 因子的同时单位与无奇Sylow分离的复合四阶约束
+
+[完整证明](results/R99-supplement-simultaneous-euler-units-and-unrestricted-composite-augmentation.md)。Gaussian ray加二维筛给正密辅助Q族，使每个奇p|Q−1上的两原reference Euler因子在全部place均unit，且可预设任有限p的v_p(Q−1)。若有限S外两通常primary均无限，任意有限该族、任意正幂和双向选择的原完整四个ordered correlations均满足32Xα∈I⁴；允许任多因子共享同一奇p。真实unary删除、未平均kernel norm及原双边Fourier相位分别支付混合、分母与另一p-place。保固定有限Gaussian alphabet。尚须证明这些mixed tests在任意有限例外外有实际违反。

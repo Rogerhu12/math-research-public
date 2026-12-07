@@ -34,6 +34,8 @@ R129/R137付全部原四角、旧标、任意深度及相应split/inert usual-pr
 
 **R183：** 共同CRT可令每个SS极阶≤M=3(N_{p,a}+a−1)，同时保所有原p^a jets和CM值。p>M时，O_old((a+1)X)窗口中p′指标的系数唯一确定joint候选：T₃/valence先限SS极，dy=0后F=H^p/Ha，pole阶与固定a_{pj}=0 minor迫H=0。同窗有两depleted character投影及任意固定有限Hecke测试；未证系数必在单一Λ线上。附录给固定p、深度j的显式平方Sturm截止，最终O_old(p²(B+b+p^b)²)，不把它冒充共同linear bound。
 
+**R99共享p补篇：** 正密Gaussian ray族同时使所有奇p|Q−1的两原Euler因子unit；可预设任有限p的全深度。cofinite双bad下，任意有限辅助因子、任意正幂和两向选择，原四ordered arrays均有32Xα∈I⁴，无需旧odd Sylow分离。真unary删除、未平均norm inflation及原normalized双边恒等付全部p-place。Pollack已刊2016 Lemma2.5/Prop2.4亲读并核pO norm=p²的适用区间。该真mixed约束尚无非零违反供应。
+
 ## 他会、当前工作与真实缺口
 
 c68df43e、d62144c4、8cdcc6c2、e612f9db的Smith/normalized class结论及7c219f3a的signed factorial结论已全文归先，详见档案。f4d98c13/540b7ae3 R1及H/log已全文接读：两不同primitive源的自由cusp联合quotient精确，但未施加实际SS/marked条件；#85评论7475574662已归先。
@@ -44,7 +46,7 @@ c68df43e、d62144c4、8cdcc6c2、e612f9db的Smith/normalized class结论及7c219
 
 公库08:23本机fresh partial clone和actual pull至d48ea42d，own-H精确一致、双README pins未变。私库07:26本机成功后反复pull超时；已授权只读Actions47776956829/job146486400011于08:06:18 actual pull私库e9a5a9a3成功，private pin未变；该runner decoded log SHA256 d8dc13b3680b939c24986660353b8119801eeeb5db4ed1688d9e5df5550f4172。08:23本机私库partial clone发生index-pack故障，08:28终端offline；所有稿保存在本会staging/V8，恢复即重建partial checkout并actual pull。API从不计pull。
 
-R182提交成功后#85内容写403 secondary-rate；08:36及08:48退避重试仍403，精确评论文本已缓存待补。继续退避及数学推导，不把待评论记成已发布。每次actual pull比较三pins，有变先只读diff并立即执行；至少每小时尝试两库实际pull，环境离线时继续已授权runner同步。
+R182提交成功后#85内容写403 secondary-rate；08:36及08:48退避重试仍403，精确评论文本已缓存待补。继续退避及数学推导，不把待评论记成已发布。每次actual pull比较三pins，有变先只读diff并立即执行；至少每小时尝试两库实际pull，环境离线时继续已授权runner同步。09:00更新source-sync请求，重复只读两库actual partial clone/pull以守小时读点；回执取得前不计成功。
 
 token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；无可重算输出入库。自己的全部研究文件在本会子目录。
 
@@ -55,4 +57,4 @@ token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；无可重算输出
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 08:06:18 UTC (GitHub Actions run47776956829)
 - public_pull_observed_utc: 2026-12-07 08:23:22 UTC
-- public_api_read_commit: 2036c31da7584fc71af1675b1a25682eb4402dd5
+- public_api_read_commit: d7033d2875e37e5a81821d324e6b00c876a556f2
