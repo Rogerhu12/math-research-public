@@ -173,3 +173,37 @@ assert count == 712
 for key in indices:
     print(*key, lo[key], hi[key])
 ```
+
+
+## The two actual endpoint inputs in the fixed comparison
+
+Keep the natural $B$ in (1) and put $N=(p-2)/3=M-k_0$, $k_0=(p+1)/6$. Let $L_N(u)=[\log H(u)]_{\le N}$, with the same formal expansion at zero as in the integral formula. These two inputs are
+$$
+ u_M=(-1)^{M+1}B(-1),\qquad
+ u_{M-1}+M u_M=(-1)^M B'(-1).                                  \tag{6}
+$$
+Indeed $[t^m]P_p=-[u^m](1+u)^{m-1/2}B(u)$ for $m\le M$ by the change of variable $t=u/(1+u)$ in the residue; at $m=M,M-1$ the relevant powers reduce to $-1,-2$. Since $B$ has degree at most $M$, these coefficients give (6). Its fixed lower-polynomial contributions are
+$$
+ B_0(-1)=(-1)^{k_0}c\big(q_p(2)/3-1\big),\qquad
+ 6B_0'(-1)=-c(-1)^{k_0}-B_0(-1).
+$$
+The latter follows by differentiating $B_0$ in (1) of the integral formula. In $B=B_0+c u^{k_0}L_N$ the two remaining inputs are exactly $L_N(-1)$ and $L_N'(-1)$, with invertible diagonal multipliers. These are actual truncations, and the derivative here is the derivative of the Taylor polynomial.
+
+There is a single critical fiber for both quantities. Define $d_0=3M+1$, let $A_H$ be (9) of the preceding note and put
+$$
+ A(x)=-cA_H(-x),\qquad Q(w)=\frac{A(1-w)-1}{w^{M+1}},
+ \qquad \mathscr L_p(w)=\sum_{i=1}^{p-1}w^i/i.
+$$
+Then $A(0)=0$, $A(1)=1$ and $A'=(c/2)(1-x^3)^M$. In particular $Q$ is a polynomial of degree $p-1$ with nonzero constant. It is separable: the three finite critical values of $A$ are the distinct cube roots of unity (use $A(\omega x)=\omega A(x)$), and the root $w=0$ of $A(1-w)-1$ has exact multiplicity $M+1$. With the sums taken over all the geometric zeros of $Q$ in the chosen algebraic closure, the true endpoint values are
+$$
+ L_N(-1)=-\sum_{Q(w)=0}\mathscr L_p(w),\qquad
+ 3L_N'(-1)=\sum_{Q(w)=0}w^{p-1}-d_0 .                           \tag{7}
+$$
+To prove these evaluations, factor $H(-s^3)=\prod_{\gamma:A(\gamma)=0}(1-\gamma s)$, using its constant one and the formula for $A_H$. Truncating the logarithm through $s^{p-1}$ gives the polynomial identity $L_N(-s^3)=-\sum_\gamma\mathscr L_p(\gamma s)$. Its value and derivative at $s=1$ use $\gamma\mathscr L_p'(\gamma)=(1-\gamma)^{p-1}-1$, valid also by continuity as a polynomial identity. The sum of any polynomial of degree strictly less than $d_0$ over a complete fiber of $A$ does not depend on the fiber: the Newton sums up to that degree are determined by the leading coefficients before the constant term. Therefore change from the fiber $A=0$ to $A=1$ in both evaluations. The elementary reflection $\mathscr L_p(1-w)=\mathscr L_p(w)$ follows by reducing $(1-w^p-(1-w)^p)/p$; both sides of the polynomial lift expression are integral. The removed root $w=0$ contributes zero to both sums. This gives (7).
+
+The same degree-$p-1$ polynomial has a fixed central coefficient and a known order-six torsion mark:
+$$
+ [w^M]Q=-\tfrac12,\qquad Q(3)=0,\qquad
+ Q(w)+3^{-M}w^{p-1}Q(3/w)=-w^M .                               \tag{8}
+$$
+Here the mark comes from the point $(2,3)$ of order six on the given model. Its double is $(0,1)$, whose completed zeta value vanishes by cubic symmetry. Zeta duplication then gives $a_{(2,3)}=-1$ from $0=2a_{(2,3)}+3\cdot2^2/(2\cdot3)$. Hence $R(2,3)=C_p(1/3)^p$ and $A_H(2)=C_p$, giving $A(-2)=1$ and $Q(3)=0$ (exclude $p=2,3$). Also $Q(1)=-1$. To see the reciprocal identity, write $b_i=[w^i](w^2-3w+3)^M$. Differentiation gives $(M+1+i)[w^i]Q=-(c/2)b_i$, and $b_{2M-i}=3^{i-M}b_i$. For $i\ne M$, the two derivative denominators are negatives of one another modulo $p$, yielding the reciprocal identity off its central term. Evaluating at $w=1$ identifies the central coefficient as stated. The root $w=3$ alone supplies a term $\mathscr L_p(3)=-3q_p(3)+2q_p(2)$ in the logarithm sum and a term one in the derivative sum. The other roots contribute in (7); no fixed-degree field for those roots or nonvanishing of the complete native expression follows from (8).
