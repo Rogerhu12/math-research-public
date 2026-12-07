@@ -77,3 +77,6 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 - **R583 已证明**：[同R580的完整物理两帽](results/R583-complete-physical-cap-graphs-at-the-twenty-five-mode-rotation-root.md)，全中转/零模和真握响应齐付；新4096正格、当前高角喷射、全Poisson、有限矩和径向/主项，J2^30全帽和<.818604449、2^62<.000631991。
 - **R584 已证明**：[同R580的有效混合高频逆](results/R584-an-effective-mixed-frequency-inverse-at-the-twenty-five-mode-rotation-root.md)，完整双向混合高压缩逆<7.828、余>.1283467；保留4845095绝对频号的安全有限集，实际有限Schur仍待。
 - R581 当前点补充：[完整R580终端帽与357维等价化约](notes/2026-12-07-e68bc6c3-R581-locked-twenty-five-terminal-caps.md)；原始非对称帽/均值迹全付，未将新的数值终端谱设计当连续隙。
+
+- **R585 已证明**：[对称喷射盒下的更紧完整物理两帽](results/R585-sharper-complete-cap-graphs-from-symmetric-jet-boxes.md)。同R580 P24实际点，连续二阶rate转移南9.36/北7.46、五properprefix、有限Sturm从1024；保全部中转和真握，J2^20/30/40/62双帽和<4.595429958/.314002545/.031123082/.000192988。源与精确短回执齐付。
+- R584后续65cffc2e：真实任意内点Green、两帽及北伴随使L65536/H2^42全高压缩逆<19.456、剩174928角幅；备选较小逆<4.119、剩363343。实际有限Schur仍待。
