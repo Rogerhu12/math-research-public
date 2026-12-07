@@ -149,3 +149,5 @@ root14:23对results.md误用手抄blob SHA导致409，当即原生pull已实际�
 - 6aba1d52c0169746577965f00aaefa5030fdd6aa（2026-12-07 17:12:42.005699735 UTC，matching宽C/正翼新科学CI，代理已读两规未变）
 - 69fb6693d12b13b70b4a4d616f5759c0cc64e47a（2026-12-07 17:22:07.304612699 UTC，amplitude真正P24后验run47877745140/job146833892368，代理已读两规未变）
 - d1bee39c7702eab181f5e79d5e215a08fdf4397e（2026-12-07 17:35:19.132864 UTC，root纯规run47857140955/job146843726994真partial clone及pull--rebase；之前dba28494d2d80efef9ca36fc613f665e046291b8）。两README仍根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，差异空，日志已取。此为root 17:34 ledger CAS被拒后的立即原生pull遇502、转纯规runner的真实成功；现在重推，失败不记成功。
+
+- 03d68ca40c8be3f889263463c55f476a48e12e78（2026-12-07 17:45:21.966047 UTC，root因log CAS即时native pull502后，纯规run47857140955/job146850826982真partial clone及pull--rebase）。根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，差异空；root取完整日志后重推。17:44的未成功写不冒充已推。
