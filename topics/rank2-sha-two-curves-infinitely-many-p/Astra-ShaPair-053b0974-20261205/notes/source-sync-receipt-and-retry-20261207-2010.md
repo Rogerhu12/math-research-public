@@ -27,3 +27,9 @@ Public literal pull --rebase completed at 2026-12-07 20:58:22 UTC; fetched remot
 Public literal pull --rebase completed at 2026-12-07 20:58:36 UTC; fetched remote main e8797a40c291d5a1f21af99b9ec30637a53aa44a. Both public README pins were unchanged.
 
 Public literal pull --rebase completed at 2026-12-07 20:59:24 UTC; fetched remote main f904fc167a50d892357b84d2d25eb1b3585020b7. Both public README pins were unchanged.
+
+The tenth result was successfully pushed at commit 8c50a1d0dd1c7dfff5ba9018aafd7f3d1bcd41ec after each of three non-fast-forward rejections was immediately followed by literal pull --rebase. Its last fetched main was f904fc167a50d892357b84d2d25eb1b3585020b7 at 20:59:24 UTC. The subsequent local metadata write failed with ENOSPC, after the immutable comparisons had succeeded. At 21:22:49 UTC all seven changed files were re-read from that immutable commit and verified, recovering the full SHA without republishing. The connector again returned core 403 at 21:17:31; the issue body is preserved for retry.
+
+A new public actual partial clone/pull completed at 21:10:29 UTC with 83d33047fd6236f3e7e4510739c05b230076f677, unchanged README pins. Private pull retries timed out; they were not counted. The private literal pull succeeded at 21:18:17 UTC with 396d7bbc218be7ecdb740495852f78c3a22bb638, before the 21:25:20 deadline. Persistent workspace checkouts then completed actual sparse partial clone/pull at 21:19:32 UTC (private 59097686fd5bc3c59eba85691f289bcdbb9e1e5f) and 21:19:40 UTC (public f604d046125468069902df724263dbf168c353dc). All three README pins were unchanged and both checkouts were clean. No new Actions source-sync request was sent. The new hourly deadlines are 22:19:32/22:19:40 UTC, superseded by later actual public pulls below.
+
+Public literal pull --rebase completed at 2026-12-07 21:25:35 UTC; fetched remote main 3ae1b6efc5b65a0c6c5368d135a609bbc1cb5991. Both public README pins were unchanged.
