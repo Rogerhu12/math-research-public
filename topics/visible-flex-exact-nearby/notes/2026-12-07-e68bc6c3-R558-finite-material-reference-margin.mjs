@@ -54,7 +54,44 @@ function singularFloor(data) {
     return {scale:Number(scale),determinantSign:signs[0],strictSigmaMinCount:Math.min(...floors),vertexFloors:floors};
 }
 
-export {data,singularFloor};
+function inverseBlockBounds(data){
+ const S=BigInt(data.scale),n=data.orders.length,spots=[2,5],A=spots,D=Array.from({length:n},(_,i)=>i).filter(i=>!A.includes(i));
+ const cells=[A,D], counts=[[0n,0n],[0n,0n]],den=100000n;
+ for(let v=0;v<16;v++) {
+  const m=data.matrix.map(row=>row.map(BigInt));
+  data.capCorners.forEach((p,k)=>{m[A[k>>1]][A[k%2]]=BigInt(p[(v>>k)&1])});
+  const z=m.map((r,i)=>r.concat(Array.from({length:n},(_,j)=>i===j?1n:0n)));
+  let last=1n;
+  for(let k=0;k<n;k++){
+   const pivot=z[k][k]; if(!pivot)throw Error('zero pivot');
+   for(let i=0;i<n;i++)if(i!==k){
+    for(let j=0;j<2*n;j++)if(j!==k){
+     const q=pivot*z[i][j]-z[i][k]*z[k][j];if(q%last)throw Error('non-exact division');
+     z[i][j]=q/last;
+    }
+    z[i][k]=0n;
+   }
+   last=pivot;
+  }
+  if(last<=0n)throw Error('unexpected determinant sign');
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){
+   let u=0n;for(let k=0;k<n;k++)u+=m[i][k]*z[k][n+j];
+   if(u!==(i===j?last:0n))throw Error('inverse identity failed');
+  }
+  const abs=x=>x<0n?-x:x,mx=x=>x.reduce((u,v)=>u>v?u:v,0n);
+  for(let i=0;i<2;i++)for(let j=0;j<2;j++){
+   const R=cells[i],C=cells[j],row=mx(R.map(k=>C.reduce((u,l)=>u+abs(z[k][n+l]),0n)));
+   const col=mx(C.map(l=>R.reduce((u,k)=>u+abs(z[k][n+l]),0n)));
+   const square=S*S*row*col*den*den;
+   let lo=0n,hi=den*100n;
+   while(hi-lo>1n){const mid=(lo+hi)/2n;if(mid*mid*last*last>=square)hi=mid;else lo=mid;}
+   if(hi*hi*last*last<square)throw Error('upper norm not bracketed');
+   counts[i][j]=mx([counts[i][j],hi]);
+  }
+ }
+ return {scale:Number(den),upper:counts.map(r=>r.map(Number))};
+}
+export {data,singularFloor,inverseBlockBounds};
 if(typeof process!=='undefined'&&process.argv[1]?.endsWith('finite-material-reference-margin.mjs')){
-    console.log(JSON.stringify(singularFloor(data)));
+    console.log(JSON.stringify({whole:singularFloor(data),blocks:inverseBlockBounds(data)}));
 }
