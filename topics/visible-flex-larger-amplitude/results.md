@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1371](results/R1371-a-positive-clock-target-with-finite-intrinsic-isometry.md)：**已证指定目标度量**：真实normal初态的完整共振加复钉参考g全域λmin≥.061224701；在(π/6,π/8)的曲率标量Jacobian严格落于(.71856631706610,.71856631706611)，故完整Isom(g)有限。全冷源及有理核，未证明闭体等距实现、宏幅或reach。
+
 - [R1370](results/R1370-a-finite-intrinsic-clock-step-on-a-thick-closed-sphere.md)：**已证明有限步原型**：任意4整除N，同一厚闭球存在真N阶非环境材料等距和连接该一步的共同g强C²闭族；完整内禀等距群有限，中途正像差，reach>.80、D<5.36。重复步的材料下界仍仅原小幅弦差，未达到20%；三方向全肩方程另列待解。
 
 - [R1369](results/R1369-a-thick-plane-mirrored-double-spindle-recipient.md)：**已证明几何比较族**：两只完整指定spindle盘及开放扩大区同在一闭球，整个参数区间D<2.484、reach≥.28、八标δmat/D>.21147与正像差。完整有向源码/材料网格生成器已付；连接区的准确曲率失配表明其尚非共同g族，须改实际肩。

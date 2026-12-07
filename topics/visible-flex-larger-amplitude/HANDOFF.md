@@ -12,19 +12,15 @@
 
 ## 已有结论与不可重复的排除
 
-- R1330：宏幅厚闭体δmat/D>.20177、reach≥.1D、像变已付，Gram≈.0038；R1332/33面积障碍排除仅重注册。
-- R1358/60：同44a宏幅腰及双内肩，固定g全域Gram8.1e−12，|X|<1.27、C<3.84、±.255法管及材料弦.52。run47596211332/artifact15965846185；仍缺两个真实外帽与整闭体证明。
-- R1361：真闭球1ppm/reach已付，但全相位材料比<.12251且δE=0，固定体排除。
-- R1363：圆管内禀管径/中心线弯曲能，排除R1262全部重注册；非圆截面仍开放。
-- R1364：有真实固定极等条件时六标记精确商距离√(Δ²+4H²)，不自动付闭合。
-- R1365：world SHA115788fdcf0aaf48925814286f96e0c2f1e4e20eda595ffee266c99f52f537f3，真闭球Gram<1ppm、D<2.725、reach≥.2735；.13209929<δmat/D<.155239，δE=0。run47702363828/job146249063078/artifact16010605737实际成功。固定g J24物Gram3.111e−11、J28反升5.843e−11，未到原1e−11目标。
-- R1366：宽.012开放空间带，精确共同g、强C²、全时间实际reach≥.21（含边界法锥）、D₀<2.082055、δmat>.418742>.20112D₀、δE>0。run47702614202/job146249873670/artifact16009204310成功；两自由边圈尚缺同g闭合。
+完整旧结论/源/失败计算入口见[42c2原H](https://github.com/Rogerhu12/math-research-public/blob/42c2c4b15e7f538a68e3592ecbd722eddf22a5ea/topics/visible-flex-larger-amplitude/HANDOFF.md)及open.md；不得把不同对象拼成完成。
 
-R1353空号、R1362旧预留不复用。旧p12/H=.19/K14→16无可定位全源，不冒称恢复。前完整责任见30c6原H、open.md及GAPS-Astra-larger-199e704e-20261206.md。[R1367](results/R1367-a-thick-analytic-torus-with-a-validated-two-sided-infinitesimal-isometry.md)已完成严格厚闭环面及双侧无穷小模；[R1368](results/R1368-an-exact-embedded-strong-polar-cap-with-a-certified-material-witness.md)已给同一强非CMC极帽的精确g、全盘嵌入、全角曲率<2.812814与全E3材料位移>.620313；两组完整整数核公有通过，仍未闭。
+- R1330宏幅厚闭像变已付但Gram.0038，R1332/33排除仅重注册；R1358/60固定g宏腰双内肩8.1e−12/法管.255仍缺两外帽。
+- R1361闭球ppm/reach但材料<.12251、δE=0。R1363排除R1262圆管全部重注册，非圆截面仍开放。R1364六标精确商距离只在其固定极等条件下。
+- R1365真闭球ppm、reach≥.2735、D<2.725，材料仅.132099–.155239、δE=0；固定g J24=3.111e−11、J28反升5.843e−11，未到原1e−11。run47702363828/artifact16010605737。
+- R1366宽.012开放带精确g、材料>.20112D、正像差、reach≥.21；仍有两自由边圈。run47702614202/artifact16009204310。
+- R1367严格厚解析环面双侧无穷小模，不是有限弯曲，contact另输入。R1368精确强非CMC全帽、曲率<2.812814、全E3材料>.620313；仍开放。两套整数核已公有成功。
 
-## 可复现的早期计算入口
-
-完整源、冻结输入、已失败物理末态及公有运行身份均在notes：`2026-12-07-lobatto-and-outward-profile-pilots.md`、`2026-12-07-actual-s4-cap-boundaries-and-fixed-metric-refinement.md`、`2026-12-07-exact-strong-caps-and-proper-return.md`、`2026-12-07-protected-cartesian-s4-torus-design.md`。低模帽出口真缝未闭，proper末Gram8.344e−6/材料比.1333，旧wavy环面Gram.205–.243，均已真实登记失败，不重做成新结论。
+R1353空号/R1362旧预留不复用。前会话未定位全源的p12/H=.19/K14→16不冒称恢复；原责任见GAPS-Astra-larger-199e704e-20261206.md。旧低模帽、proper、wavy环面失败已入notes，不重做为新结论。
 
 ## 当前主攻与真实末态
 
@@ -41,6 +37,9 @@ R1369完整平面反射双spindle比较族全参数D<2.484、reach≥.28、八�
 ## 法向运输新输入的真实返回
 
 完整 `larger_clock_normal_input.py` 冷生成16个cos⁴s cos(js)剖面；m2/m6两分支四原始返回与s*=π/6前三jet联合取核rank7。独立缩起点/严容差后max返回1.108e−10，f三阶jet8.79135；直接三维交叉Gram核对1.04e−17。新96×4×1整电影初Gram5.81069e−7、CD9.86415、材料比.00577084、样点法弦.278872；完整导数/伴随通过。新pin取整电影(4,−1)复投影，其他g仍自由，未证正像差/宏幅/连续reach。全源、精确零几何导数加速与公有96→128续算见 `notes/2026-12-07-normal-profile-finite-clock.md`，本机完整检查后、5步断点前真实137，保存文件仅初态；公有全源继续。
+## R1371：该真实初始目标的有限内禀群已付
+
+对初始normal NPZ SHA808c005a57b024c1c9f855eb809ae7d51de61a9ef5002f8f00fd5fad4e1a7b82，完整有理Jensen/Bernstein核给全域g特征值≥.061224701，完整192bit曲率jet核给J∈(.71856631706610,.71856631706611)。因此这个指定目标的Isom有限；不证明近似世界已经实现它。全源/独立输入/冷生产与公有证核入口见R1371。材料四阶jet自由设计正在实检，另一个新目标，不借此结论。
 ## 后续每次实际 pull 的规则读取
 
-最近读取完整提交 `8faff53adfcf2b75c473505a80f69655aab23e8b`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`, `a7da3b47f06c`, `6bb232d9a278`, `fcda976ecf8e`, `2e9a54a3c73d`, `89edf9e221b7`, `22314085f036`, `58984b8970a5`, `687cbc957a12`, `00001d801cb7`, `088f33098e1c`, `e7a0ec3922ec`, `28353777e1dd`, `4d949cbfb9f8`, `0058f7dfd3e6`, `8a89cac1a1f7`, `216d1a9b3ccb`, `32a115dcb882`, `def2dc8d928d`, `598c69905c9c`, `d03f0db09e64`, `ad7e090bb6be`, `5e47432c35db`, `4d4add9cd195`, `0ee1deb833c9`, `5eba124b60f7`, `ebd06f916c23`, `89301d37ce7c`, `db5d4670a3b7`, `3d1c8055f3d1`, `7e8354153fa0`, `1f0e552644b3`, `3824b0517b36`, `1b2a7260ea94`, `8faff53adfcf`。每次 push 前均重新 pull --rebase；非快进即重复。
+最近读取完整提交 `907a66b1a652fc236abb3dbc4322974eb82ca99e`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`, `a7da3b47f06c`, `6bb232d9a278`, `fcda976ecf8e`, `2e9a54a3c73d`, `89edf9e221b7`, `22314085f036`, `58984b8970a5`, `687cbc957a12`, `00001d801cb7`, `088f33098e1c`, `e7a0ec3922ec`, `28353777e1dd`, `4d949cbfb9f8`, `0058f7dfd3e6`, `8a89cac1a1f7`, `216d1a9b3ccb`, `32a115dcb882`, `def2dc8d928d`, `598c69905c9c`, `d03f0db09e64`, `ad7e090bb6be`, `5e47432c35db`, `4d4add9cd195`, `0ee1deb833c9`, `5eba124b60f7`, `ebd06f916c23`, `89301d37ce7c`, `db5d4670a3b7`, `3d1c8055f3d1`, `7e8354153fa0`, `1f0e552644b3`, `3824b0517b36`, `1b2a7260ea94`, `8faff53adfcf`, `72f74c981f8f`, `025e9e66b8f4`, `28e62d7e92d2`, `52c6c90f9859`, `56918b3bb25b`, `907a66b1a652`。每次 push 前均重新 pull --rebase；非快进即重复。

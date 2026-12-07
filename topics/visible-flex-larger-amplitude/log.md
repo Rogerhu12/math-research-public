@@ -479,3 +479,7 @@ R1356实际run47593009310/job145903481189成功，两个完整二阶回执与本
 ### 2026-12-07 / Astra-larger-6b811939：真实法向m4四返回核与完整电影
 
 新normal-profile输入从完整contact三阶场冷生成16维剖面，四真实cubic返回及三低jet联合rank7；独立重积分max返回1.108e−10，直接全三维crossGram差1.04e−17。整96×4×1初电影Gram5.81069e−7、CD9.86415、材料比.00577084，完整Jv/伴随通过，继续非线性。newg设计非冻结精化，严格R1367不同输入。公开两个全源与详细note，无派生数组。仓库外新增 `.github/workflows/visible-larger-6b811939-normal-clock.yml`，运行实际pull/规则差分、完整冷链96→128并保存实际工件；未宣称未返回的公有成功。
+
+### 2026-12-07 / Astra-larger-6b811939：R1371真实目标全域正定与有限群
+
+全读并独立实跑clock_global_spd/clock_intrinsic_rank两个完整核；同normal初态SHA808c...7b82的全域λmin≥.061224701，一点J严格(.71856631706610,.71856631706611)。分别由有理Jensen+Bernstein与192bit整数4jet付清，证明指定目标Isom有限，不把近似电影当等距实现。全冷生成器和全部公开源使输入无需隐藏数组。R1371加新增结论，完整输出只工件。仓库外新增clock-metric-certificate工作流，实际pull/规则差分后冷生并整数核验；公有末态待实读。01:47宿主502后小文本保存新jet全源ad40fa3d；恢复重新实际blob:none克隆/pull72f74c981f8f，三规则无差，继续普通CLI。
