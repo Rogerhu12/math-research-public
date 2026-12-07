@@ -389,3 +389,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R162 supplement — The full denominator cost and the odd Cauchy shell
 
 [Proof](results/R162-supplement-the-full-denominator-cost-and-the-odd-cauchy-shell.md) computes a specific Gaussian Cauchy determinant without identifying its collision divisor with its full denominator. Riemann–Roch proves its characteristic-zero nonvanishing and the unconditional rank |H|−1 on any complete odd subgroup. Private primitive elliptic divisors give disjoint polar matchings and show that the logarithmic denominator grows as Θ(Nβ·m³) for each fixed β. The local original power condition is integrally strict even when the global class is nonzero. These facts account for the actual costs and limits of this proposed matrix; they do not exclude another matrix or prove the original horizontal nonvanishing.
+
+
+### R43 supplement — Two integral Hankel layers of the original middle coefficients
+
+[Proof](results/R43-supplement-two-integral-hankel-layers-of-the-original-middle-coefficients.md) and [exact original-polynomial checker](scripts/original-middle-hankel-at-233.mjs) construct the two integral frequency layers of the signed-square moment sequence. At p=233 both original quadratic digits vanish, but the normalized 116-square Hankel matrices remain invertible. Their raw elementary divisors consist of 58 units and 58 factors of valuation two. The original lower corner is zero without causing an additional rank defect. This checks the actual signed-square sequence, beyond the earlier single-leg rank computation, and does not assert infinite Sha at that prime.

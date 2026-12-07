@@ -277,3 +277,6 @@ The [third R163 supplement](results/R163-third-supplement-the-four-first-neighbo
 
 
 For the specific Gaussian Cauchy matrix in the [R162 denominator supplement](results/R162-supplement-the-full-denominator-cost-and-the-odd-cauchy-shell.md), the full denominator has cubic logarithmic growth in its dimension. Its complete odd-shell rank defect and the local triviality of the original derived class are unconditional. A useful alternative determinant must therefore have a different global cost or an additional rank consequence that actually uses the two usual-primary hypotheses.
+
+
+The [two-layer Hankel supplement](results/R43-supplement-two-integral-hankel-layers-of-the-original-middle-coefficients.md) gives a second concrete constraint on a determinant strategy: at p=233 both original quadratic digits vanish while both normalized two-layer matrices remain invertible. A new pivot cannot be inferred merely from that digit and the stated moment congruences. Any stronger rank implication must use an additional proved consequence of the actual whole-primary hypothesis.
