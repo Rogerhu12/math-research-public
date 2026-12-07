@@ -228,3 +228,11 @@
 - [整环面真实直径支撑矫正后九步联解，独立33时对数谱峰1.50824升至1.59516、焦曲率与法球仍越界](results/R940-a-diameter-support-correction-allows-nine-whole-torus-metric-and-shape-steps-but-the-independent-time-and-material-layout-worsens.md)。
 - [旋转面水平圆的一条有限位移恒等式，把R9006扩展到C²空间中的归一割线极限与任意角谱；R1367已给严格的双支首弯](results/R940-a-finite-displacement-identity-on-a-horizontal-circle-tests-nonzero-secants-without-a-second-time-derivative-or-a-finite-angular-cutoff.md)。
 - [对完整滚动环面解两条归一调和周期，镜面对称把物理共形模化为一个标量；余密度的全法向变分](results/R940-two-normalized-periods-reduce-the-marked-metric-on-the-symmetric-rolling-torus-to-one-physical-modulus-and-one-scalar-density.md)。
+
+- [深鞍和正曲率盘所在的同一厚球通过全部硬材料对的全时内距门](results/R940-a-deep-initial-saddle-and-a-positive-disk-on-one-thick-sphere-pass-every-hard-material-pair-distance-at-every-time.md)。
+- [完整五片补环的实际两边界调和响应与密度缺陷](results/R940-the-whole-registered-complement-of-the-deep-saddle-sphere-has-measurable-boundary-response-and-density-defects.md)。
+- [正盘上真实正负变号的整圆共同度量袖和完整厚球](results/R940-a-complete-thick-sphere-carries-a-true-sign-changing-metric-continuation-with-positive-full-circle-bending-compensation.md)。
+- [三块逐材等距的完整续接在余下两圆角遇到已证的短初路](results/R940-three-entire-exactly-isometric-pieces-of-the-outer-mixed-annulus-are-incompatible-with-the-remaining-two-roundings.md)。
+- [固定整球帽和上升鞍片用两条分离纬圈支付全部硬材料对](results/R940-a-fixed-spherical-cap-and-one-moving-saddle-on-a-thick-sphere-pass-the-full-hard-material-test-through-two-separating-latitudes.md)。
+- [严格凸平面投影的闭曲线不能作负曲率释放区的整闭特征](results/R940-a-convex-planar-projection-cannot-be-a-closed-characteristic-of-the-strictly-negative-part-of-a-fixed-cap-release.md)。
+- [有限弯曲扇区将整个固定球帽的材料边界转过 .0614304 弧度，保持硬度量与全时厚度](results/R940-a-parabolic-sector-moves-the-receiving-boundary-of-the-whole-spherical-cap-through-a-finite-angle-with-the-hard-metric-fixed.md)。
