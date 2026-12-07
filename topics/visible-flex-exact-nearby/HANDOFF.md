@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-07 05:46 UTC。未完成，持续实际闭零。**
-[上一完整H](notes/2026-12-07-e68bc6c3-handoff-before-current-raw-caps-and-analytic-labels.md)递归保全部结论、失败、勘误和完整读号。已证不重做；不以中间报告结束。
+[上一完整H](notes/2026-12-07-e68bc6c3-handoff-before-finite-radial-zero.md)递归保全部结论、失败、勘误和完整读号。已证不重做；不以中间报告结束。
 
 ## 验收、执行、同步
 
