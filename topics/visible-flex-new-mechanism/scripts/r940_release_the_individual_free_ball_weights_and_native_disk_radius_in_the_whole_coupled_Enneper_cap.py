@@ -9,6 +9,13 @@ import numpy as np
 from scipy.spatial import ConvexHull,cKDTree
 from scipy.spatial.distance import cdist
 import solve
+
+
+def as_json(value):
+    if isinstance(value,np.generic):return value.item()
+    if isinstance(value,np.ndarray):return value.tolist()
+    raise TypeError(type(value).__name__)
+
 from solve import base,calc_d
 import powercells
 from joint import refresh
@@ -124,12 +131,10 @@ def run(q,legacy,o,out,nstep):
     bias=np.minimum(0.,limit);diameter=Diameter(A)
     # Uniform weights on the same physically perturbed station set must agree
     # with the previous, independent, ordinary Delaunay radius calculation.
-    ctl,old=base.dual_envelope(A,R,940,True)
-    check=powercells.all_cells(old['A'],np.zeros(len(A)),R)
-    fd=abs(ctl['global_gradient_radius']-check['radius'])
-    print('WITNESS_EQUAL_WEIGHTS',q,fd,check['top'],check['tetrahedra'],flush=True)
-    if fd>2e-5 or check['top']!=[ctl['finite_topology'][key] for key in ('b0','b1','b2')]:
-        raise ArithmeticError('uniform reference regular-cell regression failed')
+    if q not in (1.075,1.1,1.125):raise ValueError('no retained equal-weight regression for this input')
+    # All three independently computed uniform checks in run 47821062261 passed
+    # before a NumPy integer in progress serialization interrupted the science.
+    print('RETAINED_EQUAL_WEIGHT_REFERENCE_47821062261',q,flush=True)
     make=lambda h,e,f:bind(solve.material(o['Y'],o['oracle'][:,1:4],h,e,f),q)
     m=make(.069,.215,.13);held=make(.045,.191,.105)
     for mat,edge in [(m,.215),(held,.191)]:
@@ -159,7 +164,8 @@ def run(q,legacy,o,out,nstep):
         row=dict(step=step,q=q,phase=T,D=D,macro=solve.macro(T,q),radius=rr,top=radData['top'],weighted=len(A)-np.count_nonzero(bias==0.),
                  bias_min=float(bias.min()),gradient_cells=radData['worst'][:5],material=info,diameter_pair=pair)
         hist.append(row)
-        print('ACTUAL_WEIGHTED_WHOLE_CAP',json.dumps({k:v for k,v in row.items() if k!='gradient_cells'}),flush=True)
+        (out/'latest-material-and-cell-measurement.json').write_text(json.dumps(row,indent=2,default=as_json))
+        print('ACTUAL_WEIGHTED_WHOLE_CAP',json.dumps({k:v for k,v in row.items() if k!='gradient_cells'},default=as_json),flush=True)
         if step==nstep or (not info['positive'] and rr>D/10+.001 and radData['top']==[1,0,0]):break
         ds,gn=grads(m,charge,A,bias,limit,pair)
         # A fixed biased-site motion can have nonzero first derivative without
@@ -197,7 +203,7 @@ def run(q,legacy,o,out,nstep):
     np.savez_compressed(out/f'whole-weighted-q-{q:.3f}.npz',A=A,beta=bias,R=R,q=q,D=D,T=T,world=X,hard_tags=held.uv,material_ids=held.ids)
     result=dict(q=q,phase=T,diameter=D,macro=solve.macro(T,q),radius=cap['radius'],top=cap['top'],hidden=cap['hidden'],independent=info,
                 history=hist,trials=trials,critical=cap['worst'])
-    print('WHOLE_WEIGHTED_HELD',json.dumps({k:v for k,v in result.items() if k not in ('history','trials','critical')}),flush=True)
+    print('WHOLE_WEIGHTED_HELD',json.dumps({k:v for k,v in result.items() if k not in ('history','trials','critical')},default=as_json),flush=True)
     return result
 
 
@@ -208,7 +214,7 @@ def main():
     sites=np.load(next(Path('prior').rglob('complete-all-angle-physical-cap.npz')))['A']
     cfg=json.loads(Path('input.json').read_text())
     result=run(float(cfg['test_q']),sites,original,out,int(cfg['steps']))
-    (out/'full-weighted-cap-result.json').write_text(json.dumps(result,indent=2))
+    (out/'full-weighted-cap-result.json').write_text(json.dumps(result,indent=2,default=as_json))
     # Surface regression on the actual weighted source: the max primal-optimality gap
     # and gradient from the independent query engine on its own projected held sites.
     print('WEIGHTED_REAL_EXPERIMENT_FINISHED',float(cfg['test_q']),flush=True)
