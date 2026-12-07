@@ -129,3 +129,7 @@
 ### R130 第三补篇：同一实际Hom的两GZ测试与原点相对指数
 
 [完整证明](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md)。真实η^cβ0角色及137 Weyl/311邻星把同一r的第二toric点送到固定rank1 E311(K)，系数B_j/(ζ^j−1)为真正整数k_j。保持同一Hermitian腿，两完整GZ消共同polarization、volume和moving adjoint；原R59负variety及[i]整Betti互换给v_p N(P/y)=v_𝔓(k_j)+v_𝔓c(k_j)。这消去此前未定period因子，保原实际点；未计算k_j首位或证明交集无穷。root/global全文独核，root另跑unchanged R57 rankOneCertificate(311)通过。
+
+### R195 第四补篇：原几何极化与ordinary同余因子的整可除性
+
+[完整证明](results/R195-fourth-supplement-the-ordinary-annihilator-on-the-polarized-division-hom.md)。在原J′上构造实际integral good-Hecke算子；完整old投影、ordinary control与双Gaussian saturated Hom保各本体。Poincaré codifferent、Cartan–Leray非Eis精确列及Pan同惯性两parity，在真实Raynaud abelian quotient给D_j/(ζ^j−1)|B₂(ζ^j)。原Baer Frob²差商识sν，故ordinary同余额外λ位⇔classical strict非零⇔两sν零；非零支精确vB₂=1、Gr长1及vD=2。未证明某ℓ属于何支，也未称辅助adjoint为原通常Sha。

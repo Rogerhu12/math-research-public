@@ -640,3 +640,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核实际两old toric tests、同一Hermitian腿、137/311完整local factors、原R59 period²和负BSD；相对norm指数恰两真calibration k指数。
 - root核原R57脚本db8822ef并独跑311：lower330913796/10⁸、tail622/2³²；没有新增study p，也未断言k单位或packet交集无限。
 - 严格adjoint补篇1eb833f1861fc864579b64b071bccd921a564563五文件exact及#85 7487505080回读；其CAS非FF即literal pull --rebase尝试后新head正常重推，native仍offline。
+
+## 2026-12-07 16:03:01 UTC — actual ordinary annihilator and polarized lattice
+- root/global完整核28KB原稿，Haar/old双对偶、CL非Eis、Raynaud primitive及Pan同惯性parity给真实D_j/λ|B₂；原Frob²差识两sν与额外λ位。
+- 已证strict二分明确归R195第三补篇；未决定实际分支或原母类NV。原同Hom 2cb464974f087645aea2b87a100b01c420634e09已五文件exact及#85 7487685996。
+- 完整旧H逐字归档；按根13续请求只读双库actual pull，15:17/15:19成功回执保留，研究继续。

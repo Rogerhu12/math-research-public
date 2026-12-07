@@ -121,3 +121,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The remaining index after the same-map period comparison
 
 [Two actual Gross–Zagier tests](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md) now eliminate the common division-level polarization, area and adjoint period. The relative norm index of the true original point P and R59's y is the sum of the two indices of the prescribed integral calibration coefficient k on fixed E311. The complete old Weyl and 311 data remain in k. Its characteristic-zero nonvanishing does not make its first digit a unit. The common index of P and y, and infinitude in the opening packet intersection, still require separate proofs.
+
+## The integral polarization and the actual first congruence digit
+
+[The fourth R195 supplement](results/R195-fourth-supplement-the-ordinary-annihilator-on-the-polarized-division-hom.md) now supplies the missing integral implication from the actual ordinary Hecke annihilator to the polarized division Hom: D_j/(ζ^j−1) divides B₂(ζ^j). The extra digit of B₂ is equivalent to the actual strict adjoint obstruction and to vanishing of both original graph Frobenius scalars. This is a precise arithmetic alternative, still to be decided on the necessary set of auxiliary/study primes. It is not a nonvanishing theorem for either original mother.

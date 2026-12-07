@@ -4,7 +4,7 @@
 
 E137/E219原Q上通常Kummer条件；先证明无穷研究素数p至少一曲通常Sha[p∞]有限，再固定同一曲证明几乎所有p的Sha[p]=0并解决剩余完整primary。**两目标均未完成，持续研究。** 题面README、私QUEUE和只读来源均未改。只写本会子目录，另按根13授权请求只读两库source-sync。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一tree/ref/issue写者。original做实际CM母类与同一Hom的toric比较；literature做真实积分period/原系数；global为专职独审。全部证明见[results](results.md)，剩余问题见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至polarized Hom](notes/handoff-through-the-polarized-hom-numerator-20261207.md)，递归连接全部来源、提交、issue回执和旧结论，均可直接引用，不重做。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一tree/ref/issue写者。original做实际CM母类与同一Hom的toric比较；literature做真实积分period/原系数；global为专职独审。全部证明见[results](results.md)，剩余问题见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至同Hom两周期](notes/handoff-through-the-same-hom-period-comparison-20261207.md)，递归连接全部来源、提交、issue回执和旧结论，均可直接引用，不重做。
 
 ## 开工首件文献核对与最新归先
 
@@ -12,13 +12,13 @@ E137/E219原Q上通常Kummer条件；先证明无穷研究素数p至少一曲通
 
 [最新all-split/全shell归先](notes/source-attribution-all-split-original-projections-and-all-shell-capacity-20261207.md)：私957 R393两个补篇的immutable全文root读过；其保全部Frobenius signs和真reference，扩两原ordinary row到cofinite Gaussian split p，未消任何M′。bb0b0c24 R1全文及H、#85两评论已读；monic全壳容量与Mahler给pure lift度a+O(log_p a)、实际有理H高度界，但未给共同CRT/SS预算或原NV。相关SHA/blob全入笔记。
 
-此前私R389仅付原137的完整233-primary为零；R390付c29 mod29²及233首位；R392给固定四维Y的[N]Y=(1,Z^-2)、marked Frobenius深度和真实log。原jΓ非零早在母R37/4ec5R9/本R90/私R365由AST登记，不重复报新NV。详[13:28归先](notes/source-attribution-original-233-and-the-fixed-marked-height-20261207.md)，7138d860c096bccedf54b57a971c4fd7a4cec9ad，#85 7484140413回读。全部更早来源与外文原文核对保递归旧H；+39/E34和某辅助字符非零不代两原曲指定行。
+私R389付原137 whole233-primary零，R390付原c29/233有限精度前件，R392付固定四维Y与marked log；原jΓ非零早由母R37/4ec5R9/本R90/私R365登记。详旧H及13:28归先笔记。更早全部source及原文核对保递归档，+39/E34或某辅助角不代原两曲。
 
 ## 已付原对象接口
 
 R129/137保通常primary、全部旧标和原全角；R153–160保真正derived Robert系数、MW及tame指数。R175/180/181保共同G137/D137上两raw CM函数及真partial residues。共同循环商仍容两指定值同零。
 
-R191原相对gcd只读min(k_p,vM′137,vM′219)，全bad仍可占满Katz预算。R192两原首导落同固定weight2 ordinary row；逐精度有限公式及primitive weighted field trace均已付，指定row/trace的跨p非零仍缺。R193同Q²星格的ordinary/辅助两角保真cross minor；p61的一次单位仅排普遍成比例。R194真广义Jacobian、两水平kernel norm及χ137-Gauss分配均已付，其Eisenstein片尚未识R140实际reference速度。R189固定MW log在正密ray深度有界，不消derived coefficient。完整证明与旧SHA见results和旧H。
+R191的真实gcd、R192固定普通row/逐精度/weighted trace、R193同Q² mixed格、R194原marked norm及R189 MW log深度均完整登记于results与旧H。它们各自保原M′/c_p，均尚未提供任有限素集外的指定非零。
 
 **R130已有单CM点。** 原607bfc4dc48a79501a472e76cafc7a9ebdbfe51f及方向修正e69abd5dd1ffc930adc7e496f8f5cc12d854ce1e已付饱和single-point、两sign及varpi-primitivity⇔c_p首位非零；取消重复R196主稿。R64已有trace-zero primitive/norm error。
 
@@ -34,7 +34,9 @@ R191原相对gcd只读min(k_p,vM′137,vM′219)，全bad仍可占满Katz预算�
 
 ## 当前工作、同步与待补评论
 
-**同Hom的两GZ比较。** [R130第三补篇](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md)：换真实old角色η→η^cβ0并保同r，137 Weyl与311单邻星给fixed E311点B_jR，k_j=B_j/(ζ^j−1)整。两height公式消同极化、volume及moving adjoint；再与R59原y比较并用真实负augmentation BSD，得到v_p N(P/y)=v_𝔓(k)+v_𝔓c(k)。[i]整交换Betti±付单独period²；k两指数和原R57/split交集无限性尚未证明。root/global全文核，311原R57函数root独跑正下界。
+**真实整Hecke→极化。** [R195第四补篇](results/R195-fourth-supplement-the-ordinary-annihilator-on-the-polarized-division-hom.md)全文root/global核：actual split-Hecke Btilde经完整old/ordinary投影作用原J′；完美Poincaré及真实两Gaussian Hom给codifferent。Cartan–Leray去Eis、原period投影付Raynaud abelian-part两侧primitive；Pan两parity整投影消额外λ，得到D_j/(ζ^j−1) | B₂(ζ^j)。结合已证strict二分与真Baer Frobenius差，λ²|B₂⇔strict群非零⇔两sν零；另一支vB₂=1、Gr长1、vD=2。未选实际哪支，不等同原usual Sha。
+
+**同Hom的两GZ比较。** [R130第三补篇](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md)：换真实old角色η→η^cβ0并保同r，137 Weyl与311单邻星给fixed E311点B_jR，k_j=B_j/(ζ^j−1)整。两height公式消同极化、volume及moving adjoint；再与R59原y比较并用真实负augmentation BSD，得到v_p N(P/y)=v_𝔓(k)+v_𝔓c(k)。[i]整交换Betti±付单独period²；k两指数和原R57/split交集无限性尚未证明。root/global全文核，311原R57函数root独跑正下界。已推2cb464974f087645aea2b87a100b01c420634e09，#85 7487685996 exact。
 
 **严格adjoint的实际二分。** [R195第三补篇](results/R195-third-supplement-the-classical-strict-adjoint-localization.md)全文root/global核：每个z的classical Gr λ-tors恰原C_off线；其ell严格子群非零当且仅当原C_off(Fr_Kell)=0。若该坐标非零，整个Gr群恰一位；任一z长度≥2则所有z严格非零。p处τ137(p)的±号由Gaussian-unit norm一并排异常，保真正short lift。提交1eb833f1861fc864579b64b071bccd921a564563，#85 7487505080 exact。未选择哪一支，也未推原mother非零。
 
@@ -51,4 +53,4 @@ Actions47844805689/job146717645451于14:42:11/14:44:36 actual partial clone/pull
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 15:17:16 UTC (GitHub Actions run47851994325)
 - private_pull_observed_utc: 2026-12-07 15:19:06 UTC (GitHub Actions run47851994325)
-- public_api_read_commit: d9b342d32f2e0b04ab7d31de978f4240655ee8a6
+- public_api_read_commit: ebf2d21635e37a1ba831a456387ee576a72e0c2a
