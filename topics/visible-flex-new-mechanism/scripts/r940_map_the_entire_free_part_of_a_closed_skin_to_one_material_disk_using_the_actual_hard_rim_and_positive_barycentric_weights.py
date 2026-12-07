@@ -10,8 +10,13 @@ def trim_closed_mesh(vertices,faces,level):
     if len(V)!=len(level) or not np.isfinite(level).all():
         raise ValueError('one finite cut level is required per vertex')
     if np.any(level==0):raise ValueError('choose a transverse level excluding original mesh vertices')
-    retained=list(V);cut={};tri=[]
-    for face in F:
+    mask=level[F]<0
+    fixed=F[mask.all(axis=1)]
+    mixed=F[mask.any(axis=1)&~mask.all(axis=1)]
+    extra=[];cut={};tri=[]
+    def point(i):
+        return V[i] if i<len(V) else extra[i-len(V)]
+    for face in mixed:
         poly=[]
         for a,b in zip(face,np.roll(face,-1)):
             if level[a]<0:poly.append(int(a))
@@ -19,16 +24,16 @@ def trim_closed_mesh(vertices,faces,level):
             key=(int(min(a,b)),int(max(a,b)))
             if key not in cut:
                 t=level[a]/(level[a]-level[b])
-                cut[key]=len(retained);retained.append((1-t)*V[a]+t*V[b])
+                cut[key]=len(V)+len(extra);extra.append((1-t)*V[a]+t*V[b])
             poly.append(cut[key])
         if len(poly)==3:tri.append(poly)
         elif len(poly)==4:
-            if np.linalg.norm(retained[poly[1]]-retained[poly[3]])<np.linalg.norm(retained[poly[0]]-retained[poly[2]]):
+            if np.linalg.norm(point(poly[1])-point(poly[3]))<np.linalg.norm(point(poly[0])-point(poly[2])):
                 poly=poly[1:]+poly[:1]
             tri.extend(([poly[0],poly[1],poly[2]],[poly[0],poly[2],poly[3]]))
-    T=np.array(tri,dtype=int);ids=np.unique(T)
-    new=np.full(len(retained),-1,int);new[ids]=np.arange(len(ids))
-    return np.array(retained)[ids],new[T],ids
+    T=np.r_[fixed,np.asarray(tri,dtype=int).reshape(-1,3)];ids=np.unique(T)
+    new=np.full(len(V)+len(extra),-1,int);new[ids]=np.arange(len(ids))
+    return np.r_[V,np.asarray(extra).reshape(-1,3)][ids],new[T],ids
 
 
 def boundary_cycle(F,number_vertices):
@@ -76,10 +81,15 @@ def exact_triangle_signs(uv,F):
     for bits in (43,48,52):
         Z=np.rint(uv*(1<<bits)).astype(np.int64)
         if len(np.unique(Z,axis=0))!=len(Z):continue
-        p=Z[F];a=p[:,1]-p[:,0];b=p[:,2]-p[:,0]
-        det=[int(x)*int(w)-int(y)*int(z) for (x,y),(z,w) in zip(a,b)]
-        if min(det)>0 or max(det)<0:
-            return Z,bits,min(abs(j) for j in det),min(det)>0
+        least=None;greatest=None
+        for block in np.array_split(F,max(1,(len(F)+14999)//15000)):
+            p=Z[block];a=p[:,1]-p[:,0];b=p[:,2]-p[:,0]
+            det=[int(x)*int(w)-int(y)*int(z) for (x,y),(z,w) in zip(a,b)]
+            least=min(det) if least is None else min(least,min(det))
+            greatest=max(det) if greatest is None else max(greatest,max(det))
+            if least<=0<=greatest:break
+        if least>0 or greatest<0:
+            return Z,bits,min(abs(least),abs(greatest)),least>0
     raise ValueError('the solved map has no strictly signed dyadic mesh')
 
 
@@ -87,6 +97,22 @@ def tutte_material_disk(V,F,rim_angles):
     V=np.asarray(V,float);F=np.asarray(F,int)
     ring,edges=boundary_cycle(F,len(V));a,wind,angle_correction=ordered_angles(rim_angles,V[ring])
     def solve(geometric):
+        if len(V)>90000:
+            # Symmetric positive edge weights yield the same barycentric embedding
+            # theorem and allow an SPD multigrid solve on a million-vertex disk.
+            import pyamg
+            i,j=edges.T
+            w=1/np.sqrt(np.maximum(np.linalg.norm(V[i]-V[j],axis=1),1.e-16)) if geometric else np.ones(len(i))
+            A=coo_matrix((np.r_[w,w],(np.r_[i,j],np.r_[j,i])),shape=(len(V),len(V))).tocsr()
+            L=diags(np.asarray(A.sum(1)).ravel())-A;del A
+            interior=np.setdiff1d(np.arange(len(V)),ring)
+            Z=np.empty((len(V),2));Z[ring]=np.c_[np.cos(a),np.sin(a)]
+            rhs=-(L[interior][:,ring]@Z[ring])
+            system=L[interior][:,interior].tocsr();del L
+            solver=pyamg.smoothed_aggregation_solver(system,symmetry='symmetric',max_coarse=200)
+            for k in range(2):
+                Z[interior,k]=solver.solve(rhs[:,k],tol=4.e-13,maxiter=160,accel='cg')
+            return Z
         I=[];J=[];W=[]
         for n in range(3):
             i=F[:,n];j=F[:,(n+1)%3];k=F[:,(n+2)%3]
@@ -133,7 +159,8 @@ def tutte_material_disk(V,F,rim_angles):
     b=cross(v,w)/cross(direction,w);U=exact/b[:,None]
     U[ring]=np.c_[np.cos(a),np.sin(a)]
     return dict(uv=U,polygon=exact,uv_integer=dyadic,dyadic_bits=bits,ring=ring,angles=a,winding=wind,
-                minimum_integer_area=min_det,angular_correction=angle_correction,mean_value_weights=geometric)
+                minimum_integer_area=min_det,angular_correction=angle_correction,mean_value_weights=geometric and len(V)<=90000,
+                symmetric_large_mesh=len(V)>90000)
 
 
 def combine_polar_and_cartesian(fr,fa,frr,fra,faa,x,y):
