@@ -1,0 +1,8 @@
+'use strict';
+function pairedResponse(A,north,o={}){
+ const n=north.q,j0=north.j,row=north.port,y=row.y,d=2*j0+1,R=y[d],p=-y[d+1],K=row.K,j=o.j||7,nr=o.nr||14,weights=o.weights||Array(7).fill(1),f=Array.from({length:j},(_,k)=>o.fOverride?o.fOverride[k]||0:-(y[j0+k+1]||0)/R),trueN=Array.from({length:j+1},(_,k)=>(y[k]||0)/R),metric=A.capMetric(R,p,K,{weights}),disk=A.makeSpin(metric,j,nr,'m');
+ let t=0,h=.22,cap=null,yy=null;while(t<1-1e-12){let a=Math.min(1,t+h);try{cap=disk.fit(f.map(z=>a*z),yy);t=a;yy=cap.y;h=Math.min(.4,h*1.5);}catch(e){h/=2;if(h<.001)throw e;}}
+ const out=cap.boundary(),errN=trueN.map((v,i)=>out.n[i]-v),cp=A.rayWorld(cap,n,o.capSteps||120);let shift=0;for(let k=0;k<n;k++)shift+=(north.rim[k][2]+cp.rim[k][2])/n;
+ const z=[0,0,0,0],dist=[];for(let k=0;k<n;k++){const a=north.rim[k],b=cp.rim[k];for(let l=0;l<4;l++){const gap=[0,1,2].map(h=>a[3*l+h]-(l===1?-1:1)*(h===2?-1:1)*b[3*l+h]-(l===0&&h===2?shift:0));z[l]=Math.max(z[l],Math.hypot(...gap));}}
+ const pts=[...north.northPts,[0,0,shift]];for(const ring of cp.rings){for(let k=0;k<=24;k++){const a=ring[Math.round((n/4)*k/24)];pts.push([a[0],a[1],shift-a[2]]);}}let D=0;for(let i=0;i<pts.length;i++)for(let k=0;k<=i;k++){const a=pts[i],b=pts[k],d=(Math.abs(a[0])+Math.abs(b[0]))**2+(Math.abs(a[1])+Math.abs(b[1]))**2+(a[2]-b[2])**2;D=Math.max(D,d);}D=Math.sqrt(D);const pole=cap.coeff(0);return {j,nr,R,p,K,shift,errN,nTarget:trueN,n:out.n,mout:out.mout,defect:cap.defect,C:cp.max.C,G:cp.max.gram,weld:z,D,mark:north.openBound,ratio:north.openBound/D,CD:Math.max(cp.max.C,north.C,north.capC)*D,actualNorth:[north.G,north.C],pole: [pole[0][0]+pole[1][0],pole[0][2]+pole[1][2]]};}
+module.exports={pairedResponse};
