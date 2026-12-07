@@ -532,3 +532,7 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 ## 2026-12-07 17:01:44 UTC — R1264：同一原系数覆盖全部大素数，固定F4/F5输入
 
 根全文审17dd/31dd并独立核split primitive-axis norm、实际Euler1−b^-p、étale有限Kummer零和整个derived Selmer；rational2扭排所有大异常。登记v(f_(p−1))≥s于全部大p、split全部Hurwitz/缩放CW估值、无p固定F_R的完整p^R同余。根严格核J0=0使B只用至p−3，θ逐单项不引回被排分母。F4+/F5−素数索引无穷非零仍待证明。另c1dd完整二次normal square及8aa Igusa/Drinfeld三稿已根全文读、主恒等式独审；根读Buzzard3.3、Gross5.2和Edixhoven–Parent真实exotic Igusa/semistable equations首源，待正式归档。17:01 UTC私QUEUE复核仍本会话进行中；最近actual pull仍16:41:43/5121bc3f，17:25前继续。
+
+## 2026-12-07 17:13:35 UTC — R1265 全cyclic及semistable原符号正式登记
+
+根全文审18ea1b及8aa09d86的五篇完整证明，亲读Buzzard3.3(v,vi)、Gross5.2与Edixhoven–Parent2.2；补审CRT真CM isogeny逐oldmark兼容。正式R1265保留全cyclic trace、n2/n3不同理想、Igusa全log/Cartier、两native symbol和1p cofactor、Drinfeld完整finite product及tail。非normalizer非pth power仅为重排symbol，不替代原canonical CM。HANDOFF/open截至R1264逐字归档并更新。最新实际pull仍16:41:43/5121bc3，README两diff空，下次≤17:25；私QUEUE17:01复核进行中。Tsuji GM/PF新稿a4a02d17及lit1230efda四稿已收到，继续根审，不以阶段结论停下。

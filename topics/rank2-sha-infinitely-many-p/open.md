@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 固定秩≥2曲线或固定有限族，证明无穷不同p的整个通常Sha主部有限。
 
-[截至R1261的完整open](notes/2026-12-07-open-through-r1261.md)逐字保留全部旧公式、研究笔记和归档链；[交接归档](notes/2026-12-07-handoff-through-r1261.md)保留执行与审稿历史。本页突出当前经过完整证明的强门，不撤销旧门，也不把有限校准、辅助素数密度或一个新的等价式当完成标准。
+[截至R1264的完整open](notes/2026-12-07-open-through-r1264.md)逐字保留全部旧公式、研究笔记和归档链；[交接归档](notes/2026-12-07-handoff-through-r1264.md)保留执行与审稿历史。本页突出当前经过完整证明的强门，不撤销旧门，也不把有限校准、辅助素数密度或一个新的等价式当完成标准。
 
 ## A. 两条固定二次CM源的两个整窗口（R1260–62）
 
@@ -54,6 +54,13 @@ c4a759稿已根全文/脚本审：quartic CM阶−28（非原j−3375）；kerδ
 在坏假设下，R1262才允许删f_M/p²、f2M/p。一般原公式仍保这两项。不能裸用∂a^j/p^j：原mass正常阶2/3正可能产生分母障碍。
 
 audit 18ea1b全cyclic p^n及D^{j(p−1)} leading tame angles已根全文审：normal单位首raw角总在奇n的1+(r+1)(p−1)或偶n的1−r(p−1)，不是两native角；新Morava-frame even/odd正常残余桥另核。无论哪一条，必须给原tame projector、原Hodge frame、所有低层迹及integral corrections，不能以某个未平均邻居有unit替代原门。
+
+### R1265：原几何与实际native位置已完全分清
+
+正式登记18ea1b/8aa09d86五个完整证明。所有cyclic p^n quotient的原mass估值是(d_n+r0)/e_n；同r0=2/3的leading raw角均不是1,p。真CM isogeny CRT逼近固定全部旧marks，full n2/n3 trace给正常系数m_j(p+1)=0(1≤j<s)、m_p+j(p+1)=0(0≤j<s−1)，范围j<p，未杀m_r0。
+全Igusa函数(F+Fp)η=−Σ k^-1 dlogΦ^(p)(kP)，Cartier C(Fη)=Fpη；[U^(p²r0)]Jm=J0p m_r0^(p²)unit，但J∈k[[U^(p+1)]]，仍留原r0类。
+两true native symbol在每个ordinary component有χbar(b)(F+Fp)η；逆cyclic push系数Jχ,ℓ/p≡−χbar(b)^−1，有且仅有1p损失。Drinfeld原leading pair=C/d·(A^(r0p)B^(p−r0),A^(p−r0)B^(r0p))，d=(r0+1)(p−1)+1。非normalizer basis可证scalar非pth power，但canonical CM在AB=0；GL2改basis不保物理CM投影。故这些全局函数的非零不能替代原native值。
+c1dd完整second square与canonicalgraph恒等式已根审：两个窗口读同W/h，charp完整graph在目标degree返回原系数。当前正做真正Tsuji整GM rows/原Φ universal norm lift/完整char0 PF消项；新稿须亲审后另登记，不能假设新候选bound提前过门。
 
 ## C. 固定E24：全单位、独立第一槽与全global余量
 

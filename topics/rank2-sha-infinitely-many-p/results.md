@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1265（完整cyclic／normal残余类／两native semistable symbols）**：[全文](results/R1265-complete-cyclic-traces-normal-residue-classes-and-both-native-semistable-symbols.md)。全部cyclic p^n trace精确估值与首角；真实CM isogeny固定全旧marks，Selmer迫两normal residue classes。完整Igusa Cartier式、两native component矩阵及cyclic cofactor恰损1p；Drinfeld leading pair显式，非normalizer可非pth power而canonical CM在双零轴。五篇全证明与主源已根审，未把modular函数非零代原CM值。
+
 - **R1264（2026-12-07）**：[所有大素数的同一原系数与两个固定精度母级数](results/R1264-one-original-coefficient-at-all-large-primes-and-two-fixed-precision-series.md)。补split全norm与étale finite=0，原Euler恰1−b^-p；有理2扭排全部大异常，联合R1262得每个足够大p、每个系数位v(f_(p−1))≥整个Sel_p维数s。split全Hurwitz和缩放CW行从(p,X)^s∩X^r给精确估值。固定无p级数F_R=Σ_(j<R)(−1)^j(θ+1)^j[J(logB)^j]/j!的p−1系数恢复原f modp^R；J0=0与θ保degree严付p−3分母界。F4+非p⁴或F5−非p⁵无穷次足够完成，尚未证此横向命题。
 
 - **R1263（2026-12-07）**：[原E24的全Steinberg回归、同一单p位深输入与六条固定EDS](results/R1263-complete-steinberg-returns-and-six-fixed-sequences-for-the-native-e24-residue.md)。全部原72/2592marks，真𝒯h=U^-2、𝒯B*=U^-3；同T两变量把第一槽变为rank1 U_R、第二槽保持原U。same72算子在原support整可逆；DlogU_R0的432/2592 exact证书根复跑，真实高层norm/Hilbert读原BK深位。所有nonp项恰化为fixed F=K(72)中六A_j=R+ε^jT0的全primitive-EDS加权和，含ν和相邻CM除法函数的精确Weil取向。m≥3,k3全和非零即整个Sha[p∞]=0；无穷study p全和非零仍未证。
