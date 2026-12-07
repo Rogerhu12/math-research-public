@@ -1,0 +1,26 @@
+{
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json",
+    "--plan-sha256",
+    "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0",
+    "--resume",
+    "{task}/parameters/contact_H040_soft_free270_use_the_measured_six_curvature_components_and_natural_frame_4f20805d.json",
+    "--resume-sha256",
+    "907aa5c527c56236c7b674c79954ae064c59914af0f5573d052a8c15149f370f"
+  ],
+  "name": "H040-soft-free270-reuse-the-six-measured-curvature-works-and-natural-frame",
+  "script": "contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py"
+}

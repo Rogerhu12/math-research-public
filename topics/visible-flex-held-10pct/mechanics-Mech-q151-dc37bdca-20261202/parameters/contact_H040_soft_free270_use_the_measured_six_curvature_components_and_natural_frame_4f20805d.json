@@ -1,0 +1,52 @@
+{
+  "entry": "97b83d6d0a7a65a78de6d43850209c1ed84b30b88836e4d0290c38214d5d8114",
+  "plan": "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00",
+  "endpoint": "aabd2f3af15f190d5b013d92ee17b124a8b6c68d449a1607bd1364b01cea2c58",
+  "archive": {
+    "run_id": 47811770188,
+    "job_id": 146603795479,
+    "source_commit": "22e0509f32f663797b3b20e024d7e1a33bf8eaad",
+    "archive_id": 16058450495,
+    "archive_bytes": 124285,
+    "archive_sha256": "cb7bf8b9c784658ff7945a2ff3cb2fd6e87935629c7e57bc7a4389bff4b9c22f",
+    "archive_name": "q151-extension-47811770188-1-H040-soft-free270-six-curvature-components-at-the-two-measured-2447-hotspots"
+  },
+  "members": {
+    "new_material_work/g5t4096/identity.json": {
+      "bytes": 3833,
+      "sha256": "10a4bee25b8d7570da3ccc1f0022199973eda30bf006481fe312cedf3dd99392"
+    },
+    "new_material_work/g5t4096/reference_arrays/g.npz": {
+      "bytes": 257,
+      "sha256": "84d6212a5902b8bf4b968cbf1dcb130ed187370ddb5b05ebe348338f5be7959b"
+    },
+    "new_material_work/g5t4096/reference_arrays/gram.npz": {
+      "bytes": 463,
+      "sha256": "c08a311349d228dd684329b1021244cc96252b2a693a934a075f67d0afcf37be"
+    },
+    "new_material_work/g5t4096/reference_arrays/source_map.npz": {
+      "bytes": 513,
+      "sha256": "e692eca550ca3d0cf2ad13b90cbf01b932592e560617c882b0134a140bb00187"
+    },
+    "new_natural_frame/identity.json": {
+      "bytes": 4403,
+      "sha256": "e11ad70bd51e39a21f19cda7f969d2dadc3da4516127cf94f9dc9ed71505cc89"
+    },
+    "new_natural_frame/reference_arrays/cross.npz": {
+      "bytes": 109039,
+      "sha256": "efa533f7ac37417d4b6f09aa4d6d3c6b8170de2fe2de62158c1c06422715c7ff"
+    },
+    "new_natural_frame/reference_arrays/local.npz": {
+      "bytes": 513,
+      "sha256": "e692eca550ca3d0cf2ad13b90cbf01b932592e560617c882b0134a140bb00187"
+    },
+    "new_natural_frame/reference_arrays/small.npz": {
+      "bytes": 409,
+      "sha256": "ca3ea52c00a586ba1b19b70b555dea2e8d7647796507f41e81b6d21eed8e8c12"
+    },
+    "new_natural_frame/reference_arrays/top.npz": {
+      "bytes": 351,
+      "sha256": "fbe308838d4916683fdf4b1b95b3c7312f15c5107c81e94b059213ac45d8ded4"
+    }
+  }
+}

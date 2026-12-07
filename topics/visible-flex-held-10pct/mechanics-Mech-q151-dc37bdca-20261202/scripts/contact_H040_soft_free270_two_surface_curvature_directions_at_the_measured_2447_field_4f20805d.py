@@ -254,6 +254,7 @@ def next_space(a,p,archived,ctrl,old_rule,origin,contract,guard):
                 else:
                     common.radial(directory,fresh,xx,dd,rule,origin)
                     _,proj,obs=fresh.read(rule,xx,dd)
+                directory.mkdir(parents=True,exist_ok=True)
                 refs=preserve_arrays(directory,dict(shell_gradient=rule(xx)[1],projected_total=proj))
                 save(path,dict(rule=tag,actual=obs,arrays=refs))
             finally:rule.stream.close()
@@ -273,6 +274,7 @@ def next_space(a,p,archived,ctrl,old_rule,origin,contract,guard):
     if not result['primary_stationarity']:
         return
     _,contact,travel,_,_=fresh.cp.value(xx,fresh.theta,dd,fresh.p.penalty)
+    (a.out/'terminal').mkdir(parents=True,exist_ok=True)
     refs=preserve_arrays(a.out/'terminal',dict(shell_gradient=v[3],projected_total=v[1],contact_gradient=contact,
                          contact_travel_gradient=travel,spring_gradient=fresh.stiffness*dd))
     endfile=a.out/'terminal'/'field.npz'
