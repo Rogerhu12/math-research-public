@@ -1,0 +1,239 @@
+{
+  "stateSha256": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "timesSha256": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "referenceTransport": "R524",
+  "candidates": "R540",
+  "metricArchiveSha256": "96d58a52b1259e9426e755123b5ddd21c675461316dfe0b23b95b24b99d5a9b8",
+  "trialArchiveSha256": "6acc7bc91fea3b49ddcf7a64f30c8463b311e6e5440dfcee6efcf757e09f8136",
+  "radial": {
+    "shapeCells": 256,
+    "physicalCells": 8960,
+    "qLower": 0.0021745833423757323,
+    "scalarSourcePartial": [
+      {
+        "derivativeIntegral": [
+          161992.8723474281,
+          183625.53003974695
+        ],
+        "maxPrefixAbs": 321832.81659336935,
+        "integralAbsDerivative": 477372.6551105398
+      },
+      {
+        "derivativeIntegral": [
+          5016.734485886244,
+          6306.651384069414
+        ],
+        "maxPrefixAbs": 16706.208040124442,
+        "integralAbsDerivative": 32504.08975497862
+      }
+    ],
+    "variation": 0.04576220240369011,
+    "endMagnitude": 0.014627047286789822,
+    "prefixMagnitude": 0.02835096934970429,
+    "deltaInvZ": 0.000001965589138410814,
+    "deltaZ": 2.8511658231066307e-8,
+    "deltaKprimeOverZ3": 0.0029345093902273392
+  },
+  "root": [
+    {
+      "side": 0,
+      "initialVsOldCenter": 0.0005995546400098187,
+      "initialMass": 0.011363167285963687,
+      "initialSpeed": 0.46233479084164586,
+      "oldAbsF1": 0.11895487845552849,
+      "oldThetaF1": 0.002809231960784373
+    },
+    {
+      "side": 1,
+      "initialVsOldCenter": 0.0006534946804949753,
+      "initialMass": 0.023128842679633894,
+      "initialSpeed": 0.24802266738508313,
+      "oldAbsF1": 1.2449643761294138,
+      "oldThetaF1": 0.002375712311779084
+    }
+  ],
+  "middle": [
+    {
+      "side": 0,
+      "subcells": 51040,
+      "invZ": 1.4034039342454772,
+      "KprimeZ3": 156.03876517107219,
+      "Z": 0.4614741615642068,
+      "Kprime": 20.538000000001002,
+      "polynomialSup": 1.615085642176269,
+      "polynomialTheta": 5.458989083742087
+    },
+    {
+      "side": 1,
+      "subcells": 68832,
+      "invZ": 3.494100754117503,
+      "KprimeZ3": 322.6505446904016,
+      "Z": 0.19684818247938082,
+      "Kprime": 20.538000000001002,
+      "polynomialSup": 5.150532785434457,
+      "polynomialTheta": 2.721570359728117
+    }
+  ],
+  "transport": {
+    "fieldOnly": {
+      "g": [
+        134.31300775193802,
+        2.4053677677944037e-7
+      ],
+      "mass": [
+        21.29612434453058,
+        3.3627029794934457e-7
+      ],
+      "Qi": [
+        5.462447254531795,
+        1.5524319458338977e-8
+      ],
+      "ell": [
+        59.88419047619048,
+        4.3044095371126234e-8
+      ],
+      "Zcoef": [
+        13378.049064713772,
+        0.00009526144472534461
+      ],
+      "invZcoef": [
+        2254.9980068050763,
+        0.000008416265965725943
+      ],
+      "c0": [
+        2.9534883720930236,
+        1.0420046872183163e-8
+      ],
+      "dF": 1.858575434256711e-8,
+      "dW": 2.6000000000000003e-10,
+      "dC": 1.0200000000000002e-9,
+      "dM": 1.0200000000000002e-9,
+      "dX": 1.0200000000000002e-9
+    },
+    "pulses": {
+      "g": [
+        0.854420066432332,
+        0.0000018558374659045596
+      ],
+      "mass": [
+        0.04238715499153292,
+        0.00000768186522038648
+      ],
+      "Qi": [
+        3.436478893689388,
+        3.128695239711047e-8
+      ],
+      "ell": [
+        0.9905900783289818,
+        1.0958787862553229e-8
+      ],
+      "Zcoef": [
+        4.03250208458299,
+        7.375983100129419e-8
+      ],
+      "invZcoef": [
+        0.09127256871927977,
+        0.000013657142531983757
+      ],
+      "c0": [
+        0.45994832041343675,
+        4.593803041938367e-9
+      ],
+      "dF": 0.00000151654495221942,
+      "dW": 7.269969689007384e-9,
+      "dC": 2.2966153264680657e-9,
+      "dM": 7.214774151854047e-10,
+      "dX": 5.062350987849212e-7
+    },
+    "sides": [
+      {
+        "old": 0.0017261520000000001,
+        "initialExtra": 0.000011678230233329835,
+        "globalRegularForcing": 0.00006329253554369967,
+        "pulseRegularForcing": 5e-324,
+        "signedPureRadial": 5e-324,
+        "extraExponent": 2.626271026984381e-7,
+        "uniformError": 0.001823871697389682
+      },
+      {
+        "old": 0.0023243410000000006,
+        "initialExtra": 0.000011678230233329835,
+        "globalRegularForcing": 0.00006219832268943219,
+        "pulseRegularForcing": 0.00046219747495805056,
+        "signedPureRadial": 0.014661474292655071,
+        "extraExponent": 3.93910179314843e-7,
+        "uniformError": 0.018110516237636074
+      }
+    ],
+    "bodyAtMidpoint": 0.06584178417073845
+  },
+  "directional": {
+    "southFace": 24.194216224474253,
+    "northFace": 23.688270439009425,
+    "gaugeAbs": 4.375391521117709,
+    "oneLegDeviationOver3": 8.709065950988915,
+    "budget": [
+      {
+        "J": 1024,
+        "known": 0.5760105090653861,
+        "unpricedMultiplier": 1.0172338251713973,
+        "sufficientRemaining": 0.03576708720680188
+      },
+      {
+        "J": 2048,
+        "known": 0.41221031301566335,
+        "unpricedMultiplier": 1.008570906053463,
+        "sufficientRemaining": 0.19848251202055323
+      },
+      {
+        "J": 4096,
+        "known": 0.3308988322015281,
+        "unpricedMultiplier": 1.0042740298199115,
+        "sufficientRemaining": 0.28029716933828336
+      },
+      {
+        "J": 8192,
+        "known": 0.2903891401161427,
+        "unpricedMultiplier": 1.0021341688373546,
+        "sufficientRemaining": 0.3213191106510594
+      },
+      {
+        "J": 11700,
+        "known": 0.27826206298688094,
+        "unpricedMultiplier": 1.001493686402562,
+        "sufficientRemaining": 0.3336335930517398
+      },
+      {
+        "J": 65536,
+        "known": 0.25502269769253566,
+        "unpricedMultiplier": 1.000266460477771,
+        "sufficientRemaining": 0.3572761023465371
+      },
+      {
+        "J": 262144,
+        "known": 0.25123782971015013,
+        "unpricedMultiplier": 1.0000666068082256,
+        "sufficientRemaining": 0.3611321164322266
+      }
+    ],
+    "southernSelectorDrift": 5.318122437606459e-8,
+    "wholeChangeFromSouth": 8.165056454429055e-9,
+    "middlePhysicalFootChange": 6.134628151756077e-8,
+    "complexMiddleChange": 0.000023030040050000003,
+    "derivativeChange": 0.00031888251325530847,
+    "ratio": [
+      0.9761058779990608,
+      1.0240591356171744
+    ],
+    "midAngleChange": 0.000039006748435068,
+    "newMidMinimum": 0.5537391827741619,
+    "oldTrialBody": 8.478069034890005,
+    "oldTrialBodyDerivative": 70.43022531119355,
+    "material": 0.1189039660696235,
+    "densityRatio": 0.2075348795842827,
+    "translation": 0.002747254080938885,
+    "singleBodyChange": 0.3291860997348451,
+    "completePairedRemainder": 0.24997639582323006,
+    "signedArithmeticBudget": 0.36241760417676994
+  }
+}

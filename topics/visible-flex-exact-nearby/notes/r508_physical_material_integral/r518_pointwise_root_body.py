@@ -41,13 +41,15 @@ def eval_jets(i,Z,mat,t,root,eps,side):
         out.append((V,P,pol(cf,x)))
     return out
 
-def projected(rootrow,trace,Z,side,grid,N,cs,rad,interval):
+def projected(rootrow,trace,Z,side,grid,N,cs,rad,interval,perturb=None,details=False):
     eps=1-2*side
     t=J(Ball.endpoints(*interval),1.)
     root=Ball.endpoints(*rootrow['root'])
     i,cf=trace
     vals=[angular_matrix(field,order,grid,cs,N,rad) for order,field in enumerate(cf)]
     vpq=eval_jets(i,Z,vals,t,root,eps,side)
+    if perturb is not None:
+        vpq=perturb(vpq)
     inc=lambda a: J(*[Ball.endpoints(*z) for z in rootrow[a]])
     raw=[Ball.endpoints(*z) for z in rootrow['kap']]
     w,u,k=inc('w'),inc('u'),inc('k')
@@ -77,6 +79,8 @@ def projected(rootrow,trace,Z,side,grid,N,cs,rad,interval):
     # Common derivative hulls; a.a[2] is one half of a''.
     G=2*(a.a[2]+4*ah.a[1]+4*(a*h*h).a[0]-P.a[0]-(t*L).a[0]
          -f0.a[0]*m.a[1]-b*f1a.a[0]-m.a[0]*f1.a[0])
+    if details:
+        return G,b,m.a[0],f1.a[0],f1a.a[0]
     return G,b,m.a[0]
 
 def trace_coefficients(Z,root):
