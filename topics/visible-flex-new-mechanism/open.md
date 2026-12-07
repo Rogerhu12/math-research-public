@@ -4,7 +4,7 @@
 
 构造连通闭材料面 M、一个固定 g 与 C² 连续嵌入族 F_t：整个 M×[0,1] 相对 Gram 谱误≤1e−6，且在 g/参数/时段不变时继续空间、频率、时间精化到求解容差；全 t reach≥.1D(F0)，同一个 t 满足 δmat≥.3D(F0)、δE>0；给可复现脚本及若干<5MB 真网。**初始厚闭体、局部共同 g、宏门、材料路径分别通过，不代替这个命题。**
 
-当前真正未解的是完整共同度量闭族。原真hard P4固定初g已由全相宏上界/厚度反证退休，真hard q1.075固定初g又由三个材料位置的严格不相容退休；两者此前全部硬点对长度门虽通过，仍不足以补成厚闭族。root现解除全部端点位置，只保全O3宏下界；exact/cap实际改变初体，global转正宽整闭材料圈的新torus接口。全部当前任务及原回执见HANDOFF。
+当前真正未解的是完整共同度量闭族。P4原正相段、q1.075及q1.10指定初g均已严格退休；原全hard点对长度门通过仍不足以完成。root的自由两端整族在算，另以真实全球共形坐标分离物形和材料换标。cap真实改变自由中心，exact转不同刚体载荷布局；global已有宽带和两鞍肩的真实共同g，退肩及闭帽仍须补。全部原回执见HANDOFF。
 
 ## 1. 当前整面求解：完整解析初球＋保形材料同胚
 
@@ -29,6 +29,8 @@
 **仅补48缺失节点47791124286已完成**，原17逐比特复用，65接点seed g2.03141494。[接点说明](notes/2026-12-07-the-fixed-material-junctions-require-independent-continuous-physical-time-controls.md)解除额外全时间C1要求，未对实际场冒Killing不相容。65独立连续控制原47795192023接受4步；随后[小对偶精修原47797963016](notes/2026-12-07-the-polished-geometry-dual-completes-twenty-six-further-physical-updates-without-a-common-metric.md)再接受26步/1627Krylov，工作1625点，held g1.777208/RMS.275856、κ2.309462、初内D4.284320。最后方向在work可行但held曲率拒所有试步，非可行族不可能。
 
 **当前47803035570/J146573751160** 恢复原26步最终场，删除全部16端点位置约束。按[两O3分支最小平方定理](notes/2026-12-07-all-endpoint-positions-are-free-and-two-global-orthogonal-minima-retain-the-material-macro.md)，固定两组概率权，要求每个真实全对齐最小误差平方根≥1.297。每试步重新求全Kabsch两分支；初末几何与两宏行联合投影，其余63时独立几何。八材料标签保留，所有初末世界位置及中途轨自由；同g、连续厚度和δE仍未得。
+
+**整球独立换标**：[球面共形密度与六实维Möbius归约](notes/2026-12-07-whole-sphere-uniformization-separates-physical-shape-from-material-registration.md)保留原物理场，只换材料坐标的表示。47808381167已完成其余27210真实参考点，原5000逐比特复用；全网初形κ2.457115揭出旧有限几何的缺口。47811957698从该checkpoint续坐标，原初/末全网κ2.457115/2.518982；初球图有1翻面、末图0翻面，故密度配准未做。新触7ed9efc0只从原有效末图做保持全朝向的谐能下降及未执行的配准，不重投影/FLASH/原物理优化。任何有限chart误差仍需支付。
 
 后续求解把曲率、法球、直径作为实际可行约束，包含held点/时的非线性检查。不能用均方罚项交换几何失真。保形seed本身δE=0，不计完成；仍须真不同像、共同g及全部连续证。
 
@@ -57,7 +59,7 @@ rim分段引理把任意初闭面路径的自由帽段和硬段分别计价，�
 已停止同一g的13方向McShane全XYZ；该解析场保全初态/hard、Lip<1.531但未达到要求。首次47783459855近边PL代表失真；真正近口修复47784372523复用原路，178680真实任意角接点使末缝差.09887→.001303、PL Gram峰30107→25.79/RMS.724。真两jet夹层仍峰272.6/RMS2.444，不能当可行初值。完整九时数组在art16044192554，解析证明96e06eaf/860c0cc8；不把数值代表当解析场的严格几何证。
 
 
-所选固定像Hamilton流在真C4开球片被真实正时间严格排除：47790922147最强t=.000026887063使任一固定SPD相对误差≥89.851623ppm（2c254d6b）。完整XYZ654首速度虽降低训练残差，held峰仍4.727；14997新局部列使held峰27.5943、Hess11902.9，停止同族加列。新独立的单自由点同时256硬球门47792681862全部9×24335必要外球整数共点通过；1490点还有全时/全连续rim更强内球证。随后176free耦合点网在全3相同时严格短；更强reach门仍将固定初g严格排除。[原独立五球反证](results/R940-one-free-material-point-rules-out-every-thick-completion-of-the-fixed-nonreal-sphere-at-the-prescribed-quarter-pi-hard-phase.md)只用一个真free点，两whole U、两whole L经Schur、一个硬负法球即全R³空；另五有理顶点给独立短证，U+.03/L−.03仍空。[全相分类提交](https://github.com/Rogerhu12/math-research-public/commit/184ca5dc1b07aced9d0cbedc1188866e92eac674)覆盖原正[0,π/4]：早相全部hard宏不足，晚相无厚补。另初g、早相free自生宏和未价反相仍不排。exact当前实际改变自由内心/外球，重新证明新初体全厚度及其自身必要距离。
+所选固定像Hamilton流在真C4开球片被真实正时间严格排除：47790922147最强t=.000026887063使任一固定SPD相对误差≥89.851623ppm（2c254d6b）。完整XYZ654首速度虽降低训练残差，held峰仍4.727；14997新局部列使held峰27.5943、Hess11902.9，停止同族加列。新独立的单自由点同时256硬球门47792681862全部9×24335必要外球整数共点通过；1490点还有全时/全连续rim更强内球证。随后176free耦合点网在全3相同时严格短；更强reach门仍将固定初g严格排除。[原独立五球反证](results/R940-one-free-material-point-rules-out-every-thick-completion-of-the-fixed-nonreal-sphere-at-the-prescribed-quarter-pi-hard-phase.md)只用一个真free点，两whole U、两whole L经Schur、一个硬负法球即全R³空；另五有理顶点给独立短证，U+.03/L−.03仍空。[全相分类提交](https://github.com/Rogerhu12/math-research-public/commit/184ca5dc1b07aced9d0cbedc1188866e92eac674)覆盖原正[0,π/4]：早相全部hard宏不足，晚相无厚补。另初g、早相free自生宏和未价反相仍不排。5新保护内球实际移除旧坏世界邻域，但4.3M盒厚度仍未证，停止同体加密。exact回完整固定g关节；[整同轴反射平口刚标类](results/R940-the-rigid-marks-of-two-centered-reflected-circular-ports-cannot-attain-the-thick-macroscopic-clamp-stroke.md)独立47811134089/1907盒/954叶/0余，只排靠该双盘和静座付宏的机制。新离轴、非反射刚体布局继续，未得新整肩。
 
 ## 4. 真hard Enneper：物形已改，两斜向困难对已经严格通过
 
@@ -72,7 +74,7 @@ rim分段引理把任意初闭面路径的自由帽段和硬段分别计价，�
 
 [两O3分支宏和精确全时弦](results/R940-two-orthogonal-alignment-branches-and-an-exact-all-time-chord-formula-shorten-the-required-Enneper-motion.md)把所需时段缩短：q1.075、T=.60、八角−.30+jπ/4给δmat下1.305029914；这不是八等权RMS。q1.10、T=.60下1.366458603。所有时弦极值用精确cos4t公式，不以57个时样代替。
 
-[整个hard长度门精确降为rim/free对](results/R940-the-full-hard-disk-length-test-reduces-exactly-to-its-rim-and-an-Enneper-circle-has-a-uniform-free-near-angle-window.md)，并对近角用实际短测地免检。最新 **47779699049/J146495388228** 对真正连续完整体重建有向坐标/法向管；101442tet中64279真法区的整数势证明旧两斜向困难对d_free≥2.81761673628/2.88187549012，而T=.62完整裸弦分别≤2.773035431/2.812824250，两个都严格过。后续已由原场加真截面两腿连续下界完成全部角域。**47792693965/J146538625733** 将最后363格以y=−.5625的1311真实相交候选多边形全清；全部hard点对/全部t≤.60已严格通过，完整相对C²初球reach≥.4299、D<4.285080，同期δmat>1.305029916。见[完整宏观全对定理](results/R940-continuous-rim-cell-distance-certificates-for-the-complete-broadened-Enneper-cap.md)，当前c3b3fd0d/442e972c。其后[三个硬标位置反证](results/R940-a-single-complementary-material-point-obstructs-the-prescribed-full-Enneper-motion-on-the-fixed-thick-source-sphere.md)已独立完成47802412531：真free#19732到A/B的两上球交集被第三标C的reach下弦排除球包含，全t[.590,.610]不可能；无须硬法向。加权球恒等给闭式严格余。任补必需r>.3844下，新初同一材料点若到A≤2.49969298、到B≤.64894972且初到C裸弦≥1.208，仍不能逃该证。原固定q1.075 g退出；cap正价已有完整厚度证的新q1.10初体，其完整原生领更长，实际检验新路径后才接整族。
+[整个hard长度门精确降为rim/free对](results/R940-the-full-hard-disk-length-test-reduces-exactly-to-its-rim-and-an-Enneper-circle-has-a-uniform-free-near-angle-window.md)，并对近角用实际短测地免检。最新 **47779699049/J146495388228** 对真正连续完整体重建有向坐标/法向管；101442tet中64279真法区的整数势证明旧两斜向困难对d_free≥2.81761673628/2.88187549012，而T=.62完整裸弦分别≤2.773035431/2.812824250，两个都严格过。后续已由原场加真截面两腿连续下界完成全部角域。**47792693965/J146538625733** 将最后363格以y=−.5625的1311真实相交候选多边形全清；全部hard点对/全部t≤.60已严格通过，完整相对C²初球reach≥.4299、D<4.285080，同期δmat>1.305029916。见[完整宏观全对定理](results/R940-continuous-rim-cell-distance-certificates-for-the-complete-broadened-Enneper-cap.md)，当前c3b3fd0d/442e972c。其后[三个硬标位置反证](results/R940-a-single-complementary-material-point-obstructs-the-prescribed-full-Enneper-motion-on-the-fixed-thick-source-sphere.md)已独立完成47802412531：真free#19732到A/B的两上球交集被第三标C的reach下弦排除球包含，全t[.590,.610]不可能；无须硬法向。加权球恒等给闭式严格余。任补必需r>.3844下，新初同一材料点若到A≤2.49969298、到B≤.64894972且初到C裸弦≥1.208，仍不能逃该证。原固定q1.075 g退出；q1.10实际47803894753保旧标176真点不可能、按新q换标295/295不可能，不能仅扩领。4真槽体和7个缩小工作半径的新体也分别触距离或三标门，停止这些输入。当前[真初形/路径树微分](results/R940-differentiating-the-material-path-trees-through-the-actual-finite-initial-surface-allows-the-Enneper-cap-metric-to-change.md)实际47811104614在原6接受步后又接受9个几何约束步：工作最坏三标−.007568，独立12474点仍+.01508178，D4.344826/有限全cell r.453394。当前继续新支撑中心和更全hard/帽标检查，未称所有门通过，未进入已完成整族。
 
 ## 5. 全初g可变的首速/加速精确内消元
 
@@ -87,7 +89,7 @@ global在P4实际5008点/605基上求解所有1815速度系数与24标KKT；外�
 
 原完整genus1非tight小圆管、四标镜类与Möbius同共形类/总面积seed均已实价。真实Hodge密度联解仍g3.694且几何失败；两端嵌套镜圈交换被严格排除。新55模非镜自由端族47797066264虽有限几何过，但g4.9795；原9物形独立路价47802445260证实原两标初路2.00344<终裸弦2.83150，且16²/32²全Hodge平移都有短路。停止同终形拟合。
 
-当前新输入为沿凸平面γ扫闭凸子午跑道Γ_t的完整torus。γ有真正直段，产生正宽I×整闭材料圈的精确平度量；1-Lipschitz重缩保证该整条上任两点的真实完整面内距不随相位改变。完整几何的reach/初径/宏和不同体积另证，剩余软角的g_uu=(1+κγ y_t)²仍变化，必须真正改软角及初形以解全g。规范Hodge近1ppm换标界用于控制全局材料平移，不能拿局部条带或面积一致代替共同度量。详HANDOFF及global维护的GAPS。
+新跑道完整torus的正宽整周期硬条及全内距已得到；进一步[两侧各半单位共同鞍肩](results/R940-the-wide-racetrack-strip-continues-through-two-half-unit-common-saddle-shoulders-with-an-entire-normal-tube.md)原47805289041真实两网/9时Gram≤3.911e−11、六迹兼容≤2.302e−11，但仍是有边带。新的[整闭高帽球](results/R940-an-entire-thick-racetrack-sphere-carries-both-half-unit-isometric-saddles-and-the-macroscopic-closed-strip.md)保持此1.5宽带，初D<9.101、全reach≥.925、宏>3.045，并有真实全像不同；退肩/高帽共同g仍欠。最大内禀平环的中纬在紧等距群中只有有限轨道，故将来任何精确共同g闭补保住严格变宽的Γ_t时，除有限相位外仍有δE>0；不需外帽充当微标。新静态径向g carrier＋真实刚载荷座亦在构造，不把未闭的局部g冒为完成。
 
 ## 6. 已严格退休的输入与全时完成门
 
@@ -95,4 +97,4 @@ global在P4实际5008点/605基上求解所有1815速度系数与24标KKT；外�
 
 只有完整可行候选出现后，才固定一个g、全部参数、实际时段继续精化到solver/机器。全时C²嵌入、全球reach、完整初径、同一时刻δmat与δE、真小网仍都必须支付。global持续维护GAPS、邻题/其他会话/原始文献，局部结果必须说明如何进入此闭族。
 
-native47788029494已09:16真双pull后退旧，每20min真双部分pull/双README diff/QUEUE，**14:15 UTC前续接**。#35 App最后403为10:23:25、10:37:24根单probe已恢复；下一403全员App暂停≥12min、root单probe，原生工作和数学继续。每结论即推，NFF真实pull/rebase再推，禁force。完成前继续。
+native47788029494已09:16真双pull后退旧，每20min真双部分pull/双README diff/QUEUE，**14:15 UTC前续接**。#36 App首403为11:19:37、11:31:40根单probe已恢复；下一403全员App暂停≥12min、root单probe，原生工作和数学继续。每结论即推，NFF真实pull/rebase再推，禁force。完成前继续。
