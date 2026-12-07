@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "case": "plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/plot_measured_critical_thicknesses_with_the_released_60_degree_chord_4f20805d.json",
+      "--plan-sha256",
+      "bbccf45d74a17f0ebeaabc8966dca0be6591f6871f3d6ff7106a896566a7e5c3",
+      "--out",
+      "{out}"
+    ],
+    "name": "plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release",
+    "script": "plot_measured_critical_thicknesses_with_the_released_60_degree_chord_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1791, "sha256": "ff032a235a849664eaa41be6aa333f4b30ee840498f664cd5c8097ff81b54f66"},
+    "measured_fold_thickness_with_released_chord_at_60_degrees.png": {"bytes": 24397, "sha256": "7afb2a32bfdddeca3a60422f0b8c0e1cd1b2af19ac53cb1c34d7ecad270cf603"},
+    "measured_fold_thickness_with_released_chord_sources.json": {"bytes": 3031, "sha256": "212fbfd2ff4d4d51c33550cc55dfe250bf316ccdfcc27481ee4f865d0342159d"},
+    "registered_blob_prefetch.json": {"bytes": 23634, "sha256": "62686d4b700d81d3b03824c21acb8d91aa2bfd4146a497e4f5c491dbbacc38c0"},
+    "registered_blob_prefetch_summary.json": {"bytes": 800, "sha256": "986324a465a553dcf02496697430656b5f832700a0570d9d14f56088d0d787db"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "681762d348f0a14721a53c2ee54e84d629ed56b1300d13c87ec99264787c38dd",
+  "run_id": "47730851445",
+  "script_sha256": "691c4d50e5c75a7939824eeb7c3779d33bc64d0ce60ac26ae64e0a111aadb3ca",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "1b2a7260ea9416e409299889a0c0e5f9d2b4ac98"
+}
