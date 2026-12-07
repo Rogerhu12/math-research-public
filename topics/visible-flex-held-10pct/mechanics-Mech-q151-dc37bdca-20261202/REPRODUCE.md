@@ -418,3 +418,7 @@ H2入口SHA-256 `ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f
 ### 361：正文去重后的出处
 
 第11节和GAPS中的省略过程可由原版本 `ddae40526c92bd3b86a59819c0988e901719b1df` 与 `fec57b25532fa0a65884ea10bb8fa9fdead692d4` 的同路径恢复；当前数值仍引用已刊原件和逐量对照。本次文字整理不改变脚本、参数、验收门或图像。360实际运行47817536355沿前节恢复登记使用已成六曲率材料功，未接受新场前仍保留2447→2453待比较状态。
+
+### 362：0.8 mm软指同步90°的原档小表
+
+按 `parameters/read_H080_soft_sync90_actual_material_field_and_comparisons_after_the_completed_search_4f20805d_job.json`（SHA-256 `96b2a4e1cfc850a7e125e9fae39296ffaa04d0aba9a50ded4e92c2513ae8bf56`）执行359直接读者，入口SHA-256 `3d5c53893fc6f9c57c7641a77c7d687ef31261594c2e80997875e3ed3133831e`。单案参数SHA-256 `44095ecf30983d0c710c7945c1638fffb7bc29b29c78741b64b2430cf124670a`，只含官方归档16061721463和已签355基准，固定实际run/job/source。输出 `current_H080_soft90_material_state_and_search.json` 与来源目录，原物理求解和积分均不再执行。

@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync90-completed-material-field-from-its-original-archive",
+  "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_actual_material_field_and_comparisons_after_the_completed_search_4f20805d.json",
+    "--plan-sha256",
+    "44095ecf30983d0c710c7945c1638fffb7bc29b29c78741b64b2430cf124670a",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

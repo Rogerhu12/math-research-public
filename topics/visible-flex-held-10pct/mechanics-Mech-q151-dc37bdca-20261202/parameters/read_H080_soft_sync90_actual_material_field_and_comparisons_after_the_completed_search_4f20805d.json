@@ -1,0 +1,45 @@
+{
+  "physical_reader": [
+    "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+    "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+  ],
+  "compact_reader": [
+    "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+    "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+  ],
+  "previous_requests": [
+    "parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json",
+    "bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1"
+  ],
+  "cases": [
+    {
+      "key": "H080_soft90",
+      "expected_execution": [
+        47814390232,
+        146612784627,
+        "4e95313b2a2a19b26b8dec8172a6d50cd189c599"
+      ],
+      "request": [
+        "parameters/contact_H080_soft_sync90_after_14_accepted_material_steps_and_329_uniform_tiles_4f20805d.json",
+        "90b4a33dba4bc78c62760a62abb52f8441ad513a5a2f6bacee04c7834c9211d7"
+      ],
+      "job": [
+        "parameters/contact_H080_soft_sync90_after_14_accepted_material_steps_and_329_uniform_tiles_4f20805d_job.json",
+        "fed811173acc68aaa45c93dadd10a1e84cb53ba3d7d1e19aadd3f7cd3466ae44"
+      ],
+      "resumed_measurement": [
+        "results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/output/current_H080_soft90_material_state_and_search.json",
+        "778c683dc1d25453100f0e8a672945d5b6f40b41330b46f1e4f54a9c2e0eedba"
+      ],
+      "archive": {
+        "run_id": 47814390232,
+        "job_id": 146612784627,
+        "source_commit": "4e95313b2a2a19b26b8dec8172a6d50cd189c599",
+        "archive_id": 16061721463,
+        "archive_name": "q151-extension-47814390232-1-H080-soft-sync90-from-14-accepted-steps-and-329-uniform-tiles",
+        "archive_bytes": 2096078,
+        "archive_sha256": "fd30d59d178a8feb595b91f3e8b7473eccdaaa68faae2691e09da29e367900c0"
+      }
+    }
+  ]
+}

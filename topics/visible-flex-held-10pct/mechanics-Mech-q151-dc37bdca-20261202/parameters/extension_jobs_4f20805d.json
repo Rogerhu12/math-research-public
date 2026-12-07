@@ -1,32 +1,20 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "360: resume the completed six curvature-work components and natural-frame arrays after fixing the two missing output parent directories; retain the original physical plan and all identity checks.",
+  "purpose": "362: read the completed H080 soft-sync90 physical archive once; recover the actual accepted field, original fourteen-step prefix, source and face comparisons after publication failed; zero new equilibria or material integrations.",
   "jobs": [
     {
+      "name": "read-H080-soft-sync90-completed-material-field-from-its-original-archive",
+      "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json",
+        "{task}/parameters/read_H080_soft_sync90_actual_material_field_and_comparisons_after_the_completed_search_4f20805d.json",
         "--plan-sha256",
-        "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "44095ecf30983d0c710c7945c1638fffb7bc29b29c78741b64b2430cf124670a",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0",
-        "--resume",
-        "{task}/parameters/contact_H040_soft_free270_use_the_measured_six_curvature_components_and_natural_frame_4f20805d.json",
-        "--resume-sha256",
-        "907aa5c527c56236c7b674c79954ae064c59914af0f5573d052a8c15149f370f"
-      ],
-      "name": "H040-soft-free270-reuse-the-six-measured-curvature-works-and-natural-frame",
-      "script": "contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py"
+        "--grid-dir",
+        "{grid}"
+      ]
     }
   ]
 }
