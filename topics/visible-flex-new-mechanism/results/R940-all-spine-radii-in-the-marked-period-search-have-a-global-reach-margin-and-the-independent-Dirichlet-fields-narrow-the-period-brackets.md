@@ -1,5 +1,8 @@
 # Global reach throughout the marked-period search and independent high-order period tests
 
+**Material registration.** The reported two-mark lower bound uses the explicitly chosen material map. The [spatial symmetry and material phase theorem](R940-the-spatial-involutions-of-the-rolling-torus-lock-both-material-phases-in-any-exact-continuous-common-metric.md) shows that the moving meridional phase used for this witness is incompatible with a continuous exact common metric on these symmetric surfaces. The diameter, reach and conformal-class statements retain their original hypotheses. The displacement in the symmetry-compatible registration is a separate physical measurement.
+
+
 The unwarped rolling torus has a uniform spatial reach greater than 0.9940391366 throughout its enlarged radius search. With the specified initial member its initial diameter is below 9.933470010, so the reach exceeds one tenth of the initial diameter by more than 0.0006921356. The second solve found a marked-period sign change in each of five independently evaluated phase slices. Those computations have a remaining quadrature error bound to discharge before they give exact conformal periods.
 
 ## Physical region
