@@ -89,3 +89,35 @@ $$
 $$
 
 Indeed $\nabla^2_gF_t=\mathrm{II}_t N_t$ on a true isometric immersion. Along any sequence with bounded $C_t$, the additional term tends to zero and the registered hard secant work tends to the first-speed hard work. Sequences with unbounded liminf satisfy the lower estimate directly. Only the prescribed hard motion is assumed differentiable. The estimated quantity refers to the common material metric and the imposed world motion of its hard points. A finite positive lower bound gives required bending variation; it does not rule out a more rapidly varying family.
+
+## The fixed smooth twisted-donor reference
+
+**Proved for this entire initial reference.** Use the continuous-source closed body with the genuine open native disk through $P=3.999$, the fixed relative $C^4$ smoothing, and reach at least $407/500$. Give the hard points the motion $F_t(P,u)=F_0(P,u+t)$. The whole surface must satisfy
+
+$$
+ \liminf_{t\downarrow0}
+ \frac{\|\mathrm{II}_t N_t-\mathrm{II}_0 N_0\|_{\rm op}}{t}
+ \ \ge\
+ \frac{941629835212520766144800}{62076619657359164548249}
+ \ >15.16883 .
+$$
+
+This is a necessary curvature change for exact common-metric completion of this one smooth reference. It applies when only the prescribed upper motion is differentiable. The bound is compatible with a family having a larger curvature-variation rate.
+
+The input radius labels are exactly $P=j/64$ for $j=236,244,249,253,255$. Each is strictly inside the retained native open subset. The 257-by-1024 directed native frame bank is **47759615833 / 146430795531**, artifact **16032744711**. The world mesh of the same continuous-source closed reference and the certified distances of its free material stations to genuine zero points come from **47773015867 / 146473628784**, artifact **16039138631**. In particular the largest raw free-point allowance is $.000324859619140625$. The fixed smooth zero set differs in position by less than $4\times10^{-23}$. After rounding stored coordinates to $10^{-6}$ we allowed $.000326$ at every free site and $.000018$ at every hard site. The native angular tangent is $F_u=P(N\times T)$; the directed frame and integer rounding give the hard-velocity error $.000080$. The softer $P=3.9995$ measurement played no part.
+
+Here $|V|\le4$ on the prescribed stations. In the orthonormal radial frame $(T,E)$, $V=PE$. Consequently for unit coefficients $(a,b)$ its differential has tangential part $P'(aE-bT)$ and normal part $P(am+bk)N$. The native tensor obeys $|S|<1.00011$ and $P$ increases from its regular pole. Integrating $P''=-KP$ from the pole gives $(P')^2\le1+B_{\rm hard}^2P^2$ because $K\ge-B_{\rm hard}^2$ and $P'>0$. Thus $\|dV\|_{\rm op}\le\sqrt{1+2P^2 B_{\rm hard}^2}<23/4$. For the finite-time comparison use the same bounds on all shifted hard data; its secant is the mean of the prescribed angular velocities.
+
+The native second tensor has only angular frequencies $0,\pm2$ in this frame. For fixed unit material coefficients $a$ its real normal curvature $k_a(u)$ satisfies $|k_a'|\le2B_{\rm hard}$ by the degree-two trigonometric Bernstein inequality. Since the metric and the radial orthonormal frame coefficients are independent of $u$, the material Hessian of the hard velocity is $\partial_u(k_a N)$ on this pair of directions. The derivative of $N$ has norm at most $P B_{\rm hard}$ and is orthogonal to $N$. On the entire hard disk this gives $\|\nabla_g^2V\|_{\rm op}\le B_{\rm hard}\sqrt{4+16 B_{\rm hard}^2}<4.474$. The measured whole-reference lower bound therefore requires additional variation on the complementary part.
+
+**Verified computation.** Run **47774405506**, job **146478127028**, used the source and its directed checker below. Weights were rounded to integer multiples of $10^{-7}$. The checker sums forces and signed hard work with integers. Intrinsic edge prices are rounded upward using seven explicit powers in $\arcsin(x)/x$ followed by the eighth-coefficient geometric tail. Every predecessor must decrease its integer path cost by at least the computed genuine edge price and terminate on a hard anchor. The location error is paid edgewise using the preceding theorem. The hard-velocity magnitude and differential bounds, the initial curvature bound $500/407$, rounding errors, and all remaining free forces enter the final rational quotient.
+
+| Registered free feet | Edges | Integer work lower bound for $C$ | Largest used path to an upper anchor |
+|---:|---:|---:|---:|
+| 387 | 2,353 | $1.29097$ | $4.0102$ |
+| 1,141 | 6,574 | $8.54274$ | $3.8239$ |
+| 3,566 | 19,088 | $15.16883$ | $3.7460$ |
+
+On the winning graph the measured hard work was $1.28162038$, the edgewise registration charge independent of $C$ was $.08050101$, and the sum of remaining stored free force norms was below $.002684$. The linear-program time limit on that graph was immaterial: the previously selected least-squares weights were independently evaluated by the complete integer certificate. On the much larger graph using only original triangle edges plus the hard anchors, the finite least-squares RMS normalized chord work was $.004551$ while the free point speed exceeded $11784$; that computation gave no positive certified lower bound.
+
+[Twisted reference integration](../scripts/r940_bound_the_actual_smooth_first_velocity_on_the_continuous_source_twisted_cap_by_complete_graph_work.py) · [Directed weights, forces and paths](../scripts/r940_certify_chord_work_on_a_fixed_smooth_closed_cap_with_registered_position_and_hard_velocity_errors.py) · [Reproduction parameters](../computations/r940-verified-global-first-bending-work-on-the-new-continuous-source-closed-cap-20261207.json). Artifact **16039562120**, 2,512,921 bytes, SHA-256 **6b5ba64b5705faf055f56b41652115bf73f710827d068893d90bba4a32d5c595**, contains all four actual displacement fields, graph edges, integer weights and the rational certificates.
