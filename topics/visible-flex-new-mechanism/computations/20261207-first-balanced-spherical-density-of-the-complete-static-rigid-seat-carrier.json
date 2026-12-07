@@ -1,6 +1,6 @@
 {
-  "source_script": "scripts/r940_compute_the_first_balanced_spherical_density_of_the_complete_static_rigid_seat_carrier.py",
-  "source_git_blob": "60197ca56093190d6b109bb468a1cc30a71278aa",
+  "source_script": "scripts/r940_resume_only_the_axis_density_fit_on_the_saved_balanced_static_sphere.py",
+  "source_git_blob": "1f5970e4f80b2fe3c0ea16027704efc1a2d2024a",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -11,30 +11,21 @@
     "scripts/endpoint_family.py": "e8ea392e03a5cf6f849df86e7fbccaab6c21d3b3",
     "scripts/original_uniformize.py": "530e80bd61a4fd533cf3e4d956da668ed67f63b0",
     "scripts/positive_spherical.py": "60171110f9bfe7678aff03e2d5fe8fcba44c0c2d",
-    "scripts/scale_adapters.py": "59cc093aa21216abe635b88cc8e4a9ca40b6d6a3"
+    "scripts/scale_adapters.py": "59cc093aa21216abe635b88cc8e4a9ca40b6d6a3",
+    "scripts/static_density.py": "60197ca56093190d6b109bb468a1cc30a71278aa"
   },
   "restore": [
     {
-      "artifact_id": 16057786721,
-      "bytes": 10787071,
-      "sha256": "fd4e8d06fec146247dee811c1d4afd2f64bb6f0affee51808115d31e543622b2"
+      "artifact_id": 16059858206,
+      "bytes": 12874315,
+      "sha256": "7ca5c9401b11bda812c9fad40062920c086b76e3656cb2bbe05e04978d157977"
     }
   ],
   "lapy_commit": "053f62856c98d8af07d158600ca3bfd7b55a6595",
   "lapy_conformal_blob": "2c8f75c75cd530e3bc12bfa0223f6902de13cda7",
-  "scope": "First whole-sphere conformal coordinates, physical-area conformal barycenter and rotational-density diagnostic on the already saved 116994-vertex actual static carrier. Restore every physical point unchanged; no old shoulder integration or previous two-shape registration is repeated. Preserve every raw FLASH result, fall back only to the explicitly verified positive radial sphere, preserve all signed faces during harmonic descent, and report actual remaining coordinate distortion and sampled density asymmetry. The true independent Killing transport has already found unequal strong/weak meridian lengths; no existing intrinsic circle metric is presumed. This coordinate representation is for subsequent actual nonconvex soft-region shape changes.",
-  "execution_route": "R940_SPHERE_UNIFORMIZATION R940_STATIC_SPHERE_DENSITY through the proven existing workflow; the old analytic-reference job skips. Static source/config are pinned independently of the former endpoint configuration.",
-  "physical_carrier_member": "complete-static-high-sphere-for-a-rotational-metric-and-one-large-rigid-seat.npz",
+  "scope": "Only finish the axis-density stage which did not complete after run 47819206143 saved all positive sphere coordinates and the physical-area barycenter. Restore the balanced Q and original physical V bitwise; expand actual spherical triangle containment to 3072 candidates and if necessary all faces. No repeated FLASH, harmonic update, barycenter step, old shape registration or physical optimization. Finite chart distortion remains unpaid.",
+  "execution_route": "R940_SPHERE_UNIFORMIZATION R940_STATIC_SPHERE_DENSITY through the proven existing workflow; original analytic reference skips.",
   "original_complete_carrier_run": 47814749864,
-  "initial_harmonic_step": 0.05,
-  "minimum_harmonic_step": 1e-10,
-  "maximum_harmonic_step": 0.5,
-  "maximum_harmonic_steps": 80,
-  "maximum_harmonic_backtracks": 120,
-  "minimum_relative_spherical_face_area": 0.0001,
-  "harmonic_energy_tolerance": 1e-10,
-  "balance_iterations": 32,
-  "balance_tolerance": 5e-13,
   "axis_fibonacci_seeds": 12,
   "axis_optimized_starts": 3,
   "work_latitudes": 24,
