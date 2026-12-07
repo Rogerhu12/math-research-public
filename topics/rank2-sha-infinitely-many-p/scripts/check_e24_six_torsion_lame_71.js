@@ -229,6 +229,26 @@ for (const {Y:[x,y]} of bottomMarks) {
   oppositeValues.add(f.map(n => String(n % lowModulus)).join("/"));
 }
 check(oppositeValues.size === 36, "old fibres do not separate");
+const conjugate = ([a,b]) => elem(a-b,-b);
+const oppositeMasses = Array(6).fill(zero);
+for (const h of bottomMarks) {
+  let alpha = zero;
+  for (let j = 0; j < 3; j++) {
+    alpha = add(alpha,mul(omegaPower[(3-j)%3],signedDyadicKernel(addPoints(h.X,times(R,j)))));
+  }
+  alpha = div(alpha,beta);
+  const dyadicValue = add(h.Y[0],one);
+  const ternary = Y => sub(one,addPoints(Y,D)[1]);
+  const product = mul(ternary(h.Y),mul(ternary(addPoints(h.Y,R)),ternary(addPoints(h.Y,negatePoint(R)))));
+  check(equal(product,elem(-8)), "ternary orbit norm");
+  check(equal(power(alpha,6),mul(power(dyadicValue,3),power(ternary(h.Y),2))), "two spectral factors");
+  const twist = scale(omegaPower[(6-h.a-h.b)%3],h.i<2 ? 1 : -1);
+  for (let j = 0; j < 6; j++) {
+    oppositeMasses[j] = add(oppositeMasses[j],mul(conjugate(h.weight),mul(power(twist,j),alpha)));
+  }
+}
+const oppositeDigits = oppositeMasses.map(z => z.map(n => Number(n%p)));
+check(JSON.stringify(oppositeDigits) === "[[0,0],[10,0],[27,0],[12,0],[4,0],[32,0]]", "opposite masses");
 const slopes = [];
 for (const mark of bottomMarks) {
   if (mark.i > 1 || (mark.a+mark.b)%3 !== 0) continue;
