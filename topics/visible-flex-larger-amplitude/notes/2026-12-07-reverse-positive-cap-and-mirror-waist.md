@@ -52,4 +52,56 @@ The sampled cap and shoulder principal-curvature maxima are 2.83700906 and 3.383
 
 ## Publication and scope
 
-The complete cold sources are retained in [`computations/reverse_6b811939`](../computations/reverse_6b811939/). Source blobs in filename order core, cold, disk, metric are `355ca08255b835eff922e124cfc0f035774772ef`, `84a8688a85a0cd7ca1b40083fa9432ab002c5233`, `cdd5f724fcc4c70c582a230671eb93135f4df83e`, `76bda496d08faa0537fbe1a3e455df05c1e9c6c5`. This is the complete native returned experiment; a separate public cold reproduction is being set up. A workflow request is not a completed return. No numerical field, observation log or generated mesh is an independent input to this driver.
+The complete cold sources are retained in [`computations/reverse_6b811939`](../computations/reverse_6b811939/). Source blobs in filename order core, cold, disk, metric are `355ca08255b835eff922e124cfc0f035774772ef`, `84a8688a85a0cd7ca1b40083fa9432ab002c5233`, `cdd5f724fcc4c70c582a230671eb93135f4df83e`, `76bda496d08faa0537fbe1a3e455df05c1e9c6c5`. The native returned experiment and its complete public reproduction are recorded below. A workflow request is not a completed return. No numerical field, observation log or generated mesh is an independent input to this driver.
+
+
+## Complete public cold return and the higher-amplitude design
+
+**Numerical evidence; the construction remains incomplete.** Public [run 47832609003](https://github.com/Rogerhu12/math-research-public/actions/runs/47832609003), workflow source commit 83fb0587d9ed1a7bb26a4f55905f1fe6b316dd7c, completed both cold jobs. J=5 job146675121913 actually pulled/read cdce704764152b4f0ca2d4480c941fd4fe53fc90; J=9 job146675122584 actually pulled/read 236edcc9db4d388ebf01002a31fa8ee02adca0bb. All three rule-file differences were empty. Both jobs actually returned all four amplitudes and succeeded. The four complete source SHA-256 values are the ones in the preceding table.
+
+The J=5 job used the original command above, and reproduces all four native observations to rounding. Its final W was 0.4387788372200186. The J=9 job used
+
+~~~sh
+node r389_receiver_cold.js --j 9 --n 256 --nr 17 --steps 240 --amp 0.03,0.20,0.38,0.54 --worldQ 512 --worldSteps 800 --worldNr 21 --capSteps 300
+~~~
+
+| Amplitude | Fitted W | Whole waist mixed, finer evaluation | Material witness / sampled diameter | Cap Gram | Shoulder Gram | Sampled C D |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.03000000000 | 0.4383584260 | 3.929533771e-8 | 0.006887229472 | 6.756063360e-11 | 2.446478636e-7 | 6.715435441 |
+| 0.2000000000 | 0.4384196480 | 0.000001293139670 | 0.04594919010 | 6.100819393e-10 | 0.000001631392086 | 7.130164331 |
+| 0.3800000000 | 0.4385850870 | 0.0001760150223 | 0.08809777704 | 5.331457326e-8 | 0.000003664892313 | 7.571728439 |
+| 0.5400000000 | 0.4388231214 | 0.003661052794 | 0.1270833625 | 0.000002240299403 | 0.00004928008876 | 8.570708487 |
+
+Its final full independent design has W=0.43882312138799917 and positive-cap mixed coefficients
+~~~json
+[0.54,0.16712117491471298,0.059707570100507056,0.03439348149777416,0.020714553348848298,0.014988987829369266,0.009099662149990764,0.005647161873001375,0.002537751616996545]
+~~~
+All other independent radial and cap-density controls are the literal original word above. The final nine retained waist mixed coefficients have maximum below 3.1e-12, while the whole finer waist mixed function has maximum .0036610527943647425. The actual finer sampled centered diameter is 2.814506442817515 and the material witness is .35767694261845745. Cap and shoulder actual curvature maxima are 2.8347680157414836 and 3.045190572873299. The three waist correction peaks are [2.3079779198909023e-7,8.883637319070188e-5,1.9933506375375198e-5], the cap second-jet correction is .0015049635383714843, the common plane is 1.3571522508544838, and the minimum sampled area ratio is .9999507120188665. These are values for the corrected sampled position map.
+
+The J5 four-file artifact16065353655 has ZIP bytes2843 and SHA256 de58c9ef84c7d32c0a21cb1e6fea0e5f70d3f6ccecea79a26c58f916fd7321a5. The J9 four-file artifact16066515591 has ZIP bytes3207 and SHA256 9958002e886bae2f05a82a9da0293106f8e66136ee5bddd3efcde1db3fdc7a52. These generated observations are not stored as Git data and are not required as future inputs.
+
+The subsequent [run47834789779](https://github.com/Rogerhu12/math-research-public/actions/runs/47834789779), workflow source828abdc8a6d486325e502b4a3f76e5537f7116d7, uses the identical four source files and original literal word. Its J13 job146682709882 actually pulled/read71093411e547566de55fb45b39ad887d10e80688 with all three rule-file differences empty. Its command is
+
+~~~sh
+node r389_receiver_cold.js --j 13 --n 512 --nr 21 --steps 480 --amp 0.03,0.20,0.38,0.54,0.64,0.72,0.80,0.86 --worldQ 1024 --worldSteps 1600 --worldNr 27 --capSteps 500
+~~~
+
+Only seven complete stages returned. The eighth amplitude .86 triggered the actual positive-hoop/curvature guard at the first cap-to-waist evaluation, and the process ended with exit1. It is not a completed eight-stage chain.
+
+| Amplitude | Fitted W | Whole waist mixed, finer evaluation | Material witness / sampled diameter | Cap Gram | Shoulder Gram | Sampled C D |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.03000000000 | 0.4383589234 | 1.378256748e-9 | 0.006886622783 | 9.066339738e-12 | 8.806253005e-9 | 6.683366664 |
+| 0.2000000000 | 0.4384201214 | 1.066118705e-8 | 0.04595176697 | 9.349159723e-12 | 6.028024080e-8 | 7.114731047 |
+| 0.3800000000 | 0.4385854850 | 0.00001417875179 | 0.08809186293 | 2.541615585e-9 | 1.349636671e-7 | 7.578201903 |
+| 0.5400000000 | 0.4388230079 | 0.001517354464 | 0.1271064779 | 1.929042754e-7 | 0.000005299111068 | 8.684662033 |
+| 0.6400000000 | 0.4390219517 | 0.02264594215 | 0.1526065173 | 5.701468480e-7 | 0.0001034647770 | 12.62260233 |
+| 0.7200000000 | 0.4392430954 | 0.09564702634 | 0.1738794936 | 0.000003523203409 | 0.0007347684588 | 23.27171655 |
+| 0.8000000000 | 0.4395904816 | 0.6021829467 | 0.1962577998 | 0.00001805547217 | 0.1058768665 | 576.0169905 |
+
+At .80 the retained thirteen-mode Newton residual was below 3.2e-10, but the complete mixed function was .11943415297792433 on the solve grid and .6021829466524162 on the finer world evaluation. The finer total normalized hoop turn was .9894083829136799, the shoulder Gram was .105876866544032 and its actual curvature maximum was 204.910603197797. These whole-function and actual-coordinate tests reject that finite projected solve as an accurate closed isometric surface. The last actually returned design, useful only as a failed test input, has W=0.43959048164844017 and mixed coefficients
+~~~json
+[0.8,0.3473393266749618,0.1740640242918235,0.12908204224981915,0.08121493479323405,0.07308640687811263,0.05823536798639768,0.05919804816932153,0.04726381697324228,0.04049797545348583,0.03664139794264349,0.024840020831808602,0.010216406945033587]
+~~~
+The three-file partial artifact16067340487 has ZIP bytes4610 and SHA256 fba2b8b370f0d33faee42c6689d9d77863b9007f7cfa5be3013f45766f6ea89c. The J17 job in the same run was still running when this section was written; no unreturned result is asserted.
+
+Every amplitude solve and every J comparison above refits W and the whole cap mixed data. They are design comparisons, not a fixed-entire-metric refinement sequence. They do show which error is hidden by retaining finitely many mixed rows. Pure material phase of an unmarked mirror body still has zero image-quotient displacement; a genuine moving window or a justified fixed grip on this same solved body is required as well.
