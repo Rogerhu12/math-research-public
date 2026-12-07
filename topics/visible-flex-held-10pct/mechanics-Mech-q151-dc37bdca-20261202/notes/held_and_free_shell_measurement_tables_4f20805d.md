@@ -176,7 +176,7 @@ H150/.1去5°的两原场连线扩维后，双源驻点九项响应较W2差<.469
 
 30° K81/M13的G3及G5完整实场给出 $h_c=.004234334517$ mm、$C=6.551601060$ mm，分别328/328、556/556块。M11→M13的厚度／幅差为.5934148%／.01767435%；G5总／膜／弯能差1.527878%／.153152%／1.760846%，中／外／内峰差1.146097%／1.199412%／.714159%。八量在两个规则下均过。G5幅反力9.90373×10⁻¹¹ N、松弛径向刚度5.01251×10⁻¹¹ N/mm，固定截面最小特征值4.33448×10⁻⁵，折点横截条件按原有限精度分辨。两源同(h,C)的三能三面真实差最大为中面.0346713%；厚度局部分辨区间.004233642773–.004235026261 mm。[完整双源中心、切线与相邻八量](../results/runs/47698475120/extension-1-read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source/output/actual_K81_M13_fold_after_G5_continuation.json)
 
-60°固定原弦系数.1682177821，M9→M11双源折点厚.002537559→.002562895348 mm，幅7.496610→7.334679 mm，厚度差.98859%，幅差2.20774%。M11线性厚度分辨区间为.00256242719–.00256336351 mm。总／膜／弯能相邻差1.8014%／6.9327%／1.0531%，中／外／内峰差6.9171%／4.1929%／.2512%。减厚1%两翼见下文。M11同支井鞍能垒见[分能与归一化表](#60m11同支能垒的分能与归一化)。旧大矩阵相消法的两场曲率未分辨；后继原方向直接积分已在折点／井／鞍分辨正曲率，有限放弦折点已实测，井、鞍仍在计算，见本页末节。90° M13双厚实井鞍结果见后文。 [M9两侧实场](../results/source_receipts/a60_M9_measured_neighbor_walls_and_connected_thinner_flanks_4f20805d.json) · [60°两套折点场与逐量比较](../results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json) · [厚侧原值与两套积分](../results/source_receipts/a60_M9_actual_positive_reaction_at_101_wall_4f20805d.json) · [固定弦中心及源区间](../results/source_receipts/a60_M9_first_two_source_fold_and_a30_M11_measured_connected_sections_4f20805d.json) · [真实井鞍及源链](../results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json) · [已重驻的井及鞍侧原场](../results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json) · [原井鞍的新增方向虚功](../results/source_receipts/a60_M11_measured_virtual_work_at_the_two_affine_M9_roots_4f20805d.json) · [同场几何与消元误差](../results/source_receipts/a60_actual_high_precision_polar_and_positive_weight_chord_response_4f20805d.json) · [同场八约束消元](../results/source_receipts/a60_filtered_chord_response_at_actual_middle_well_and_saddle_4f20805d.json) · [弦的分辨范围与实截面](section11_sources_4f20805d.md#三面应变与局部稳定性的原读数) · [完成的薄侧井鞍与两厚对比](../results/source_receipts/a90_M13_two_positive_thicknesses_actual_connected_barriers_and_normalized_change_4f20805d.json) · [原母场到第二厚度的连接及完成量](../results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json)
+60°固定原弦系数.1682177821，M9→M11双源折点厚.002537559→.002562895348 mm，幅7.496610→7.334679 mm，厚度差.98859%，幅差2.20774%。M11线性厚度分辨区间为.00256242719–.00256336351 mm。总／膜／弯能相邻差1.8014%／6.9327%／1.0531%，中／外／内峰差6.9171%／4.1929%／.2512%。减厚1%两翼见下文。M11同支井鞍能垒见[分能与归一化表](#60m11同支能垒的分能与归一化)。旧大矩阵相消法的两场曲率未分辨；后继原方向直接积分已在折点／井／鞍分辨正曲率，有限放弦折点和同厚井已受理，鞍原件待收，见本页末节。90° M13双厚实井鞍结果见后文。 [M9两侧实场](../results/source_receipts/a60_M9_measured_neighbor_walls_and_connected_thinner_flanks_4f20805d.json) · [60°两套折点场与逐量比较](../results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json) · [厚侧原值与两套积分](../results/source_receipts/a60_M9_actual_positive_reaction_at_101_wall_4f20805d.json) · [固定弦中心及源区间](../results/source_receipts/a60_M9_first_two_source_fold_and_a30_M11_measured_connected_sections_4f20805d.json) · [真实井鞍及源链](../results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json) · [已重驻的井及鞍侧原场](../results/source_receipts/a60_M11_measured_affine_minimum_and_current_saddle_section_4f20805d.json) · [原井鞍的新增方向虚功](../results/source_receipts/a60_M11_measured_virtual_work_at_the_two_affine_M9_roots_4f20805d.json) · [同场几何与消元误差](../results/source_receipts/a60_actual_high_precision_polar_and_positive_weight_chord_response_4f20805d.json) · [同场八约束消元](../results/source_receipts/a60_filtered_chord_response_at_actual_middle_well_and_saddle_4f20805d.json) · [弦的分辨范围与实截面](section11_sources_4f20805d.md#三面应变与局部稳定性的原读数) · [完成的薄侧井鞍与两厚对比](../results/source_receipts/a90_M13_two_positive_thicknesses_actual_connected_barriers_and_normalized_change_4f20805d.json) · [原母场到第二厚度的连接及完成量](../results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json)
 
 ## 定幅端点及半幅窗
 
@@ -418,7 +418,7 @@ H8软同步90°原均匀G5壳能.0907684353484 J、总势.190711010727 J；同x�
 
 在原仿射折点／井的同一实际位移上，G5直接原弦虚功为−2.05444020145×10⁻¹⁷／−5.16249094045×10⁻¹⁸ N·mm，固定截面松弛后的曲率为9.78857541355×10⁻²⁵／7.30183021541×10⁻²⁵ N·mm；两源曲率实差约9.96×10⁻²⁹／9.27×10⁻²⁹。该原单位系数方向的物理位移RMS为6.31637550×10⁻¹⁴／6.32937776×10⁻¹⁴ mm，归一后曲率245.3486／182.2677 N/mm。按此未校正方向的局部Newton预测位移RMS仅1.32569×10⁻⁶／4.47495×10⁻⁷ mm，能量校正预测−2.15594×10⁻¹³／−1.82497×10⁻¹⁴ J；这些是局部预测，尚非真实松弛结果。
 
-折点的原幅耦合9.08626011×10⁻¹⁸ N，Schur项约8.43433×10⁻¹¹ N/mm，是该原折点残余刚度的3.73倍，故不能因能量预测变化小就跳过实际放弦。随后已在有限物理位移上重测六姿态与C/S、壳能、力和切线，放弦折点见本页末节；同厚井、鞍尚未完成，净垒仍空。[折点直接作用](../results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/a60_fold/measured_original_chord_at_M11_affine_field.json)（12509字节，`9912c72c585feb828dba544a2b50ac02f271abf8b3a9df0737a7750aced96781`）· [井处直接作用](../results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/a60_minimum/measured_original_chord_at_M11_affine_field.json)（12218字节，`c4842877e1f7b67361e55e0004d2184b7ccce3f2074d4f6a3a41c8d8f485f05a`），同固定原文提交`3ddc1cb43af683c6ab23eb624eebe3d89153f733`。
+折点的原幅耦合9.08626011×10⁻¹⁸ N，Schur项约8.43433×10⁻¹¹ N/mm，是该原折点残余刚度的3.73倍，故不能因能量预测变化小就跳过实际放弦。随后已在有限物理位移上重测六姿态与C/S、壳能、力和切线，放弦折点见本页末节；同厚放弦井已受理，净垒待鞍原件，见本页末节。[折点直接作用](../results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/a60_fold/measured_original_chord_at_M11_affine_field.json)（12509字节，`9912c72c585feb828dba544a2b50ac02f271abf8b3a9df0737a7750aced96781`）· [井处直接作用](../results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/a60_minimum/measured_original_chord_at_M11_affine_field.json)（12218字节，`c4842877e1f7b67361e55e0004d2184b7ccce3f2074d4f6a3a41c8d8f485f05a`），同固定原文提交`3ddc1cb43af683c6ab23eb624eebe3d89153f733`。
 
 
 ### 90°同厚M15井鞍的实际空间比较
@@ -492,4 +492,22 @@ G3／G5各完成328／556个材料块、第4个有限场受理，六姿态与C/S
 | M9固定弦→M11放弦G5 | .00253755880998→.00256258684232 | .976671% |
 | 放弦G3→G5 | .00256258222950→.00256258684232 | .000180006% |
 
-前两行分别是固定弦空间加密、同空间释放效应，第三行是两项合计。G5的C=7.33464190914 mm，局部厚度分辨±4.68282×10⁻⁷ mm，区间[.00256211856,.00256305512]；释放改变量加分辨为.0303127%。原固定弦幅值空间差2.207744%仍保留。两源各472个实标记保持正面积与方向；近极原参数二阶导数仍有大变化，不由标记结果外推未测极区应变或全域曲率收敛。这里只接收折点，放弦净垒仍待同厚井、鞍。[原数、原代码和全部分项核对](../results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json)
+前两行分别是固定弦空间加密、同空间释放效应，第三行是两项合计。G5的C=7.33464190914 mm，局部厚度分辨±4.68282×10⁻⁷ mm，区间[.00256211856,.00256305512]；释放改变量加分辨为.0303127%。原固定弦幅值空间差2.207744%仍保留。两源各472个实标记保持正面积与方向；近极原参数二阶导数仍有大变化，不由标记结果外推未测极区应变或全域曲率收敛。此处接收折点；后文同厚井已受理，放弦净垒待鞍原件。[原数、原代码和全部分项核对](../results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json)
+
+### 0.2 mm固定腰距、自由下极的实际90°
+
+第312批读回原304档，原85°前驱`6904ca6a…`接到90°端点`446fada9…`；全表由595增至596，原五载荷峰和其余15案不变。两候选均驻定，能差4.39405×10⁻¹⁵ J；选取`source_predecessor`。连续633场G5的膜／弯／总壳能为4.220896861×10⁻⁶／.006236900210／.006241121107 J，每指.336252881 N，幅比.998804375，最佳族RMS .00484283 mm。G3、G5/256的九量最大源差.826330%，面网最大差.280435%。下表是同角同48×512面网的位移空间对照，以1245方向场为分母。
+
+| 量 | 连续633 | 独立1245 | 相对差 |
+|---|---:|---:|---:|
+| 每指开力 N | .336252881 | .336813744 | .166520% |
+| 幅比 | .998804375 | .996254168 | .255980% |
+| 中面绝峰 % | .0065251682 | .0304474188 | 78.5691%，未过 |
+| 外面绝峰 % | .315527474 | .311969249 | 1.14057% |
+| 内面绝峰 % | .313925548 | .309371522 | 1.47203% |
+
+总能／弯能差.89397%／1.70726%通过，膜能差92.1273%未过。近零合矩绝差2.05971×10⁻⁸ N·m，谱未分辨。中面粗圈控制峰在返165°；此90°非其控制点，不以该失败另加95°。外面等效应力5.13201→5.40715 MPa差5.0884%单列，不作强度许可。[六原输入、双源和同控候选](../results/source_receipts/sixteen_grip_load_bounds_with_actual_596_controls_4f20805d.json) · [逐字重放脚本](../scripts/receive_sixteen_grip_load_bounds_with_actual_596_controls_4f20805d.mjs)
+
+### 60°有限放弦井的实际受理
+
+h=.0019089911941051888 mm，G3／G5各4场、每场328／556块。G5的C=8.490201582 mm、径向刚度+7.384194603×10⁻⁷ N/mm；总／膜／弯能4.186541183×10⁻⁹／1.304881886×10⁻¹⁰／4.056052995×10⁻⁹ J，双源差.00001021%／.00051635%／.00002715%。八行误差≤5.3291×10⁻¹⁵，G5局部能量尺度1.51529×10⁻²¹ J。同厚固定弦井到放弦井的总／膜／弯能变化−1.92925×10⁻¹⁴／+7.87995×10⁻¹³／−8.07287×10⁻¹³ J；净垒待同源鞍，不由几何标记推应变。[原场链、判据与可重放来源](../results/source_receipts/a60_M11_actual_finite_release_minimum_and_source_comparisons_4f20805d.json)

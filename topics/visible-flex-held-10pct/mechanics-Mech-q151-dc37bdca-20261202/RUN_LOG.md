@@ -262,3 +262,9 @@ H8固定同步返310°的原301档保留完整G5/4096材料积分及3606壳梯�
 第300批H6固定自由105–120°、H8固定自由75–80°均已产生官方归档，但物理步骤返回失败；第305批H4软同步120°物理步骤成功、原提交失败。本批仅按各自原代码、参数和归档签名读回已受控制、当前候选及实际停止记录；计数由原件决定。三案独立读取，不以作业结论代替驻定检查。另由已验30°／45°／90°及60°有限放弦折点生成新PNG，原固定弦历史图保留。科学读取后附一次已完运维登记的引用检查，失败独立记录，不改数值。[入口、参数与官方档](results/source_receipts/public_batch_313_launch_sources_4f20805d.json)
 
 R92公开／私仓main实际拉取于2026-12-07 01:11:25.293618／01:12:52.638651 UTC完成，R93于01:37:33.492396／01:37:36.229267完成；两根及公开课题README均未变。[R92原件](results/source_receipts/rules_refresh_round92_original_4f20805d.json) · [R92来源](results/source_receipts/rules_refresh_round92_artifact_4f20805d.json) · [R93原件](results/source_receipts/rules_refresh_round93_original_4f20805d.json) · [R93来源](results/source_receipts/rules_refresh_round93_artifact_4f20805d.json)
+
+### 第312批90°和第306批放弦井的实际受理
+
+原H2固定自由90°选支已逐字重放，载荷表595→596；只改本案18→19控制及零下矩同值次数，原五峰和其余15案逐行不变。该90°源、面网和手力／幅值／两表面空间比较过，膜能及中面空间差未过，谱未分辨。来源脚本与六份原件见[596控制及逐项误差](results/source_receipts/sixteen_grip_load_bounds_with_actual_596_controls_4f20805d.json)。
+
+60°有限放弦井的原47717105722／146295903334已受理：在h=.0019089911941051888 mm，G3／G5各4个场、每场328／556块，八物理行及原反力门均过。G5总能4.186541183×10⁻⁹ J、径向刚度+7.384194603×10⁻⁷ N/mm；此时只接收井端，鞍与净垒字段留空。两个小接收脚本均经独立相同函数重放，输出字节与提交JSON完全一致。[井端源链与接受范围](results/source_receipts/a60_M11_actual_finite_release_minimum_and_source_comparisons_4f20805d.json)

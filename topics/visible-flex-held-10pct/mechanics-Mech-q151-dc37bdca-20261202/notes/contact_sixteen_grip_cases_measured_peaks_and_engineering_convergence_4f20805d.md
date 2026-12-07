@@ -1,10 +1,10 @@
 # 十六种持握的整圈结果与局部收敛
 
-本表对应595个已签高阶控制。每案都有F15、K12/M8、5°的145点去返整圈，共2320个受持态及146个去重释放态。下表力、矩取各案高阶已走历程的绝对峰。第一项是正指开口分力，后三项分别是上极、下极、两极合矩，单位为N及N·m。不同列可在不同角度达峰。只走去程时它们是全圈峰的下界。完整粗圈和已测同角比较共同限定结论的适用范围。
+本表对应596个已签高阶控制。每案都有F15、K12/M8、5°的145点去返整圈，共2320个受持态及146个去重释放态。下表力、矩取各案高阶已走历程的绝对峰。第一项是正指开口分力，后三项分别是上极、下极、两极合矩，单位为N及N·m。不同列可在不同角度达峰。只走去程时它们是全圈峰的下界。完整粗圈和已测同角比较共同限定结论的适用范围。
 
 | 厚度 mm / 腰指 / 下极 | 高阶历程 | 开力，上 / 下 / 合矩 | 已测相邻级或控制值 | 决定峰值、跳变或归位的剩余角窗 | 可复用松手来源 |
 |---|---|---|---|---|---|
-| 0.2 / 固定 / 自由 | 18，去85° | 0.414557，0.00731462 / 0 / 0.00731462 | 去90°独立细场每指0.336814 N。连续支仍在比较从85°出发的两个90°候选，其中一个已驻定，另一个未完成。 | 去85–95°及返265–275°。比较去60°这一已测手力竞争峰。 | 本案粗层。复玩从首返偏移场开始。 |
+| 0.2 / 固定 / 自由 | 19，去90° | 0.414557，0.00731462 / 0 / 0.00731462 | 去90°两候选均驻定，所选连续633场每指.336253 N、幅比.998804；独立1245场指力/幅比差.16652%/.25598%，外/内峰差1.14057%/1.47203%过。膜能/中面峰差92.1273%/78.5691%未过，谱未分辨。 | 去85→90°开力继续下降，去60°的已测力/矩峰不变；未见新分支冲突，不增95°。原粗圈中面峰在返165°。 | 本案粗层。复玩从首返偏移场开始。 |
 | 0.2 / 固定 / 同步 | 17，去80° | 0.414235，0.00529721 / 0.00200415 / 0.00729728 | 去270°细垫、罚256，每指0.336253 N，合矩近零。粗圈同角约+0.040150 N·m。 | 去60°实走手力与合矩已跨峰。去265–275°仍需分别核上下矩、两垫活动集及同角粗/细差。 | 本案粗层。首返偏移。 |
 | 0.2 / 软指 / 自由 | 20，去95° | 0.380376，0.00720223 / 0 / 0.00720223 | 去295° K32→36开力差0.826%，中面差11.990%。1931方向原场G5/4096余力2.05890×10⁻⁵，高于2×10⁻⁵。 | 原4096校正的全步与半步均已完成2218个积分块，父场及两次膜弯能、全梯度均已保存。原运行在组装变形切线时到时限。沿原方向检验更短的降能步，驻定后读三层峰。连续支去90°及95°每指分别0.317043和0.328735 N。去240–250°、返290–300°另有竞争峰。 | 本案粗层。第二圈同角中途场最大差约1.67 mm。 |
 | 0.2 / 软指 / 同步 | 18，去85° | 0.380374，0.00510055 / 0.00210165 / 0.0072022 | 去65°罚128→256开力及三面差<0.1%。本支85°每指0.328733 N，合矩+0.00256460 N·m。 | 去60–70°的力与合矩、去245°负指及去50°下矩。 | 本案粗层。首返偏移。 |
@@ -25,7 +25,7 @@
 
 **0.6 mm手感与释放。** 软指在90°约需每指5.96 N，瓣幅约剩自然幅的三分之一。固定自由指距原粗圈峰约10.62 N、0.2824 N·m。其真实80°连续点与独立细场的手力与矩已在0.4%以内，局部4197方向场的外/内绝对应变约1.834%/2.130%。松腰和松极须区分壳形、空间位姿与是否仍被指垫托住。这些是静态弹性反应，现有模型和循环数没有给出材料疲劳寿命。逐量采用相邻两级2%。本表列的中面空间超差保留在中面列，未验证的跨角跳变或释放支不作精确判定。已完成的14案粗圈同场读峰加密只检验读峰网。0.6 mm两软指另列各自同场独立读数。
 
-[各案全圈与释放](HAND_CYCLES_STATUS_0655_4f20805d.md) · [16案实际首返状态](../results/contact_16_native_endpoint_closure_received_4f20805d.json) · [逐案粗圈极值角与各源](contact_16_observed_cycle_peaks_and_targeted_adjacent_levels_4f20805d.md) · [595个实际控制的逐案载荷](../results/source_receipts/sixteen_grip_load_bounds_with_actual_595_controls_4f20805d.json) · [0.6固定自由95°及100°的两个连续受持态](../results/source_receipts/contact_H060_fixed_free_actual_95_and_100_from_4131_held_path_4f20805d.json) · [四案新增六点的原档接收](../results/source_receipts/contact_H020_H040_four_actual_269_271_274_held_path_extensions_4f20805d.json) · [四案新增29点的原档接收](../results/source_receipts/four_measured_253a_held_branches_and_29_additional_loads_4f20805d.json)
+[各案全圈与释放](HAND_CYCLES_STATUS_0655_4f20805d.md) · [16案实际首返状态](../results/contact_16_native_endpoint_closure_received_4f20805d.json) · [逐案粗圈极值角与各源](contact_16_observed_cycle_peaks_and_targeted_adjacent_levels_4f20805d.md) · [596个实际控制的逐案载荷](../results/source_receipts/sixteen_grip_load_bounds_with_actual_596_controls_4f20805d.json) · [0.6固定自由95°及100°的两个连续受持态](../results/source_receipts/contact_H060_fixed_free_actual_95_and_100_from_4131_held_path_4f20805d.json) · [四案新增六点的原档接收](../results/source_receipts/contact_H020_H040_four_actual_269_271_274_held_path_extensions_4f20805d.json) · [四案新增29点的原档接收](../results/source_receipts/four_measured_253a_held_branches_and_29_additional_loads_4f20805d.json)
 
 [0.6固定自由85°与90°两个连续受持态](../results/source_receipts/contact_H060_fixed_free_actual_85_and_90_from_4131_held_path_4f20805d.json) · [0.6固定自由80°同角受持对照](../results/source_receipts/contact_H060_fixed_free_out80_chronological_and_local_source_responses_4f20805d.json) · [0.4固定同步105°罚256](../results/contact_H040_fixed_sync_return105_actual632_penalty256_received_4f20805d.json) · [0.8固定自由50°半径减半的三方向](../results/contact_H080_fixed_free_out50_half_radius_membrane_field_after_K36_4f20805d.json) · [0.8固定自由50°新六方向](../results/contact_H080_fixed_free_out50_two_actual_membrane_windows_after_K36_4f20805d.json) · [0.8软同步两角的四个实际释放](../results/source_receipts/contact_H080_soft_sync_out45_and_out90_measured_destinations_after_two_releases_4f20805d.json)
 
