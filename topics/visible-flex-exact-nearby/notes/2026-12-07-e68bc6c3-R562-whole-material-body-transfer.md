@@ -38,3 +38,27 @@ $$
  \max(g_0,\lambda)+1.000000001\int(d(t)-\lambda)_+\,dt .
 $$
 The symmetric forms are bounded self-adjoint forms in the real or complex $H^1$ inner product, so this diagonal estimate gives the two-sided operator norm. The calculation uses 160-bit directed arithmetic and the complete angular coefficient bounds. [Source](2026-12-07-e68bc6c3-R562-whole-material-body-transfer.mjs) · [Short receipt](2026-12-07-e68bc6c3-R562-whole-material-body-transfer-receipt.json)
+
+
+## The two physical columns and the actual 16-mode bordered forms
+
+On angular indices $0,\ldots,15$, with **all meridians** and both genuine cap primitives, the operator from the R512 center to the true four-mode lock changes by less than $.00008247$. At the true eight-mode lock the change is less than $.00030946$. The column variables are $(16\,\delta\eta,\delta\kappa)$. The shooting equations, both gauges and the fixed auxiliary profile are those of the sign correction above. The statement compares operators at the two distinct solutions separately to the R512 center. A lower bound for the sixteen-mode singular gap at that center is a separate question.
+
+For the amplitude column let $g' = c_1$, $\partial_\eta\log w=g$. Compare the raw physical derivative at the solution to the physical type-fixed derivative at the anchor. The differentiated-test coefficient up to sign is $c_1 W^{-1/2}$ and the value-test coefficient is $c_1 D_g+gG_g$, with
+$$
+ D_g=-J[pC-aM+\chi Fp/C],\quad
+ G_g=-2w^2J(X+C+2Kv)+w^2FJ(1-6v/W+2\chi(C+1)/C).
+$$
+Set $\chi=0$ for the new raw equation. On each of the same complete six-jet intervals we charge $|\Delta W^{-1/2}|\le J_{\rm upper}|\Delta W|/2$. In $D_g$, separate $\Delta(CJ),\Delta(MJ)$, pair them with the base slopes, and pair the new coefficient bounds with the slope changes. Include the original $F_b/C_b$ term. In the first part of $G_g$ use the already priced raw differences $\Delta(XJ),\Delta(CJ)$, and telescope $KJv$ using the true $|\Delta K|$, $|\Delta J|$, and $|\Delta v|$. The remaining terms use the local full $|FJ|$ enclosure above. In particular no unmeasured third derivative occurs. The true amplitude slope vanishes off $\tau\in(4.6473,6.757)$ and $g=0$ to its left, as follows from the actual bridge cutoffs $1/64,17/8$ and the recorded southern join. Elsewhere $|c_1|\le13.261w_b$, $|g|<1.235$. The source integrates both squared coefficient bounds against material time. Cauchy–Schwarz on $(\phi_\tau,\phi)$ gives the annular column differences before adding the genuine boundary terms.
+
+At the north use the homothety $2g_N D(P)(P-DP[v])$ and the corresponding base expression. The two principal $|D_\theta|v^\circ$ terms cancel identically. In the R484 chart $|t_0|=|\langle v\rangle/d_0^2|\le2.213/2.09^2$ and $t_0\ge1/2$ by its exact mean identity. The direction $v$ itself has normalized nonconstant input $U=T$ with $\|T\|<.00297$. From the mean and nonconstant rows of R484, respectively,
+$$
+ \begin{aligned}
+ |\langle P-DP[v]\rangle|&\le
+ [w^2+w\rho|d_0|(1.004-.5+.0141\|T\|+.001|t_0|)]/.9997,\\
+ \|(P-DP[v])^\circ\|&\le (w\rho |d_0|/3)(.00014+.0431\|T\|+.00027|t_0|).
+ \end{aligned}
+$$
+The factor $1.004$ bounds $1+a_0+\langle AD\rangle$, whose lower bound exceeds $.996$. Both ends of the comparison have $w<.009734,\rho<.00619,|d_0|<2.12$, and normal multiplier $<.145$. The northern primitive also has the metric integrand $gJ[-2(C+1)-3C(2v-W)/W]$ across the true slope gap, bounded by $50|g|$ there. Its length is below $8.3\,10^{-9}w^2$ by the complete projected-gap estimate. The original northern cut uses its R512 raw normalization. The southern metric column vanishes. The jointly estimated northern difference divided by $16$ is below $.000007131$. An additional $5\,10^{-8}$ covers the R501 reparametrization allowance $6.847\,10^{-7}/16$ at the comparison anchor. [Original northern column and R484 differential](2026-12-07-e68bc6c3-R536-recentered-radial-inverses.md) · [Complete primitive and actual cap derivative differences](2026-12-07-e68bc6c3-R562-complete-projected-polar-gap.md)
+
+The unchanged external profile uses the historical positive-quintic smooth field and $\ell_b/\ell_x=(C_x/C_b)^\chi$. It has no dependence on the new field variable. Its base magnitude is at most $2w_b^2 J_b<12$ from $2v_b\ge W_b$. Since $0\le\chi\le1$ and the ratio stays positive, $|(\ell_b/\ell_x)-1|\le |\Delta C|/|C_b|$. Outside the shell $|\Delta C|<1.006\,10^{-9}$; inside, include the actual shell derivative and angular Hessian of its finite cosine factor in $|\Delta C|$ at the smooth reference. Sum squared over the full cylinder. The resulting column differences are $<1.286\,10^{-7},1.078\,10^{-7}$. The two gauge rows agree. Combining the scalar field block, amplitude column and frozen column differences in quadrature gives the stated full bordered estimates. The root and angular return equations are not rows of this operator. [Physical-column calculation](2026-12-07-e68bc6c3-R562-complete-border-transfer.mjs) · [Short directed receipt](2026-12-07-e68bc6c3-R562-complete-border-transfer-receipt.json)

@@ -11,7 +11,7 @@ const spec={
  3:{energy:'2.135727e-9',shell:'3.25e-6',width:7/2048,left:6.212,right:6.231,threshold:'.000024'},
  7:{energy:'3.465329e-9',shell:'3.30e-6',width:1/2048,left:6.23048,right:6.23300,threshold:'.000109'}
 };
-function evaluateCell(r,m,inside){
+function evaluateCell(r,m,inside,withColumns){
  const p=spec[m],eta=div(I(p.energy),I(16)),xi=I(p.shell),ell=I(p.width),w=I('1.58'),w2=sq(w);
  const z=r.jet.map((x,j)=>add(mul(I(r.factor),I(x)),I(['2.85e-12','2.048e-11','2.437e-12','1.006e-9','1.006e-9','1.006e-9'][j])));
  let gamma=mul(I('1.235'),eta),slope=mul(I(14),eta),curvature=mul(I('2499.092'),eta);
@@ -38,12 +38,24 @@ function evaluateCell(r,m,inside){
    div(mul(j,sum(sq(dm),deltaKW,div(mul(I('1.885e-9'),dc),r.cm))),ct));
  const potential=sum(scale(add(prod(r.J,r.K,sq(r.w),rel),mul(j,dk)),2),
   prod(I(3),sq(r.w),add(div(mul(e2,fj),wlow),div(fj0,r.W))));
+ if(withColumns){
+  const vb=I('2.21212'),width=sq(r.w),p=mul(r.w,r.P),a=mul(r.w,r.A);
+  const dFlux=scale(mul(j,dw),1,2);
+  const dSlope=sum(mul(p,radial),mul(a,mixed),prod(r.w,rad,add(r.D,radial)),prod(r.w,ang,add(r.S,mixed)),div(mul(fj0,p),r.cm));
+  const dKJv=sum(prod(r.K,r.J,rel,vb),prod(kphys,j,vb),prod(add(r.K,kphys),j,v));
+  const baseAbs=sum(r.XJ,r.D,prod(I(2),r.K,r.J,vb));
+  const dLinear=prod(I(2),width,add(mul(de2,baseAbs),mul(e2,sum(rawAngular,radial,scale(dKJv,2)))));
+  const coeff=w=>sub(div(scale(add(vb,v),6),w),U);
+  const dResidual=mul(width,sum(prod(e2,fj,coeff(wlow)),mul(fj0,add(coeff(r.W),scale(add(U,div(U,r.cm)),2)))));
+  return {dFlux,dSlope,dValue:add(dLinear,dResidual)};
+ }
  return {radial,mixed,angular:hi(rawAngular,typeAngular),potential};
 }
-export function materialBodyTransfer(mid,polar,m,provided){
+export function materialBodyTransfer(mid,polar,m,provided,geometry){
  const p=spec[m],whole={radial:Z,mixed:Z,angular:Z,potential:Z},threshold=I(p.threshold);
- let excess=Z,count=0;
- function charge(r,length,inside=false){
+ let excess=Z,count=0,fl2=Z,val2=Z,val1=Z;
+ function charge(r,length,inside=false,interval){
+  if(geometry){const v=evaluateCell(r,m,inside,true),[c,g]=geometry(interval,r.w),fl=mul(c,v.dFlux),val=add(mul(c,v.dSlope),mul(g,v.dValue));fl2=add(fl2,mul(length,sq(fl)));val2=add(val2,mul(length,sq(val)));val1=add(val1,mul(length,val));count++;return;}
   const v=evaluateCell(r,m,inside);for(const k of Object.keys(whole))whole[k]=hi(whole[k],v[k]);
   excess=add(excess,mul(length,positive(sub(v.potential,threshold))));count++;
  }
@@ -53,7 +65,7 @@ export function materialBodyTransfer(mid,polar,m,provided){
   for(let i=0;i<grid.length;i++){
    const w=inf(I('.208'),mul(I(north?'.009734':'.01832'),exp(prod(I('1.002'),width,I(i+1)))));
    charge({jet:grid[i],factor:'2',J:I('.156'),D:prod(I('.156'),I('3.860')),S:prod(I('.156'),I('.071')),XJ:prod(I('.156'),I('4.274')),
-   K:I(3),w,P:I('.794'),A:I('.015'),W:I('3.46'),X:I('4.274'),M:I('.071'),C:I('3.860'),cm:I('.38821'),mc:I('.0182'),xc:I('1.107')},width);
+   K:I(3),w,P:I('.794'),A:I('.015'),W:I('3.46'),X:I('4.274'),M:I('.071'),C:I('3.860'),cm:I('.38821'),mc:I('.0182'),xc:I('1.107')},width,false,north?[8.90,12]:[0,2.401]);
   }
  }
  const jmid=provided?provided.jets:middleDirectionalRows(mid,m);
@@ -64,10 +76,11 @@ export function materialBodyTransfer(mid,polar,m,provided){
   const a=mid.groups[i],b=mid.groups[i+1],margin=I('1e-12'),length=add(sub(I(b),I(a)),margin);
   if(a<p.right&&b>p.left){
    const l=Math.max(a,p.left),u=Math.min(b,p.right);
-   charge(r,add(sub(I(u),I(l)),margin),true);
-   charge(r,add(sub(length,sub(I(u),I(l))),margin));
-  }else charge(r,length);
+   charge(r,add(sub(I(u),I(l)),margin),true,[l,u]);
+   charge(r,add(sub(length,sub(I(u),I(l))),margin),false,[a,b]);
+  }else charge(r,length,false,[a,b]);
  }
+ if(geometry)return {m,fluxL2:top(sqrt(fl2)),valueL2:top(sqrt(val2)),valueL1:top(val1),volumeEtaOver16:top(div(inf(sqrt(add(fl2,val2)),add(sqrt(fl2),mul(I(1.000000001),val1))),I(16)))};
  const grad=add(hi(whole.radial,whole.angular),whole.mixed),raw=add(hi(grad,threshold),mul(I('1.000000001'),excess));
  return {m,activeAngularModes:'all',cells:count,gradientCoefficient:top(grad),pointwise:Object.fromEntries(Object.entries(whole).map(([k,v])=>[k,top(v)])),threshold:p.threshold,integratedExcess:top(excess),completeH1FormDifference:top(raw)};
 }
