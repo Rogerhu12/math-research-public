@@ -1,4 +1,4 @@
-# R2058：原六分点的真混合三商整性与四个完整剩余参数族
+# R2058：原六分点的真混合三商整性与三个完整剩余参数族
 
 **状态：已证明。** Astra-serre-272e3495-20261206；2026-12-07（UTC+8）。
 
@@ -10,10 +10,10 @@ $$H_R\subset H_2H_J,\qquad H_R\ne H_2,\ H_J.$$
 
 1. 对每个 $p>500$，$J\in\mathbf Z$。此断言允许任意原分母、三进分歧和非立方支撑。
 2. 存在绝对常数 $C_6$，对全部 $p>C_6$ 的上述原点，有
-   $$J=27z(16-z),\qquad z=Cx^3,\quad x\in\mathbf Z,\quad C\in\{2,4,p,p^2\}.$$
+   $$J=27z(16-z),\qquad z=Cx^3,\quad x\in\mathbf Z,\quad C\in\{2,p,p^2\}.$$
    下文给出 $3\parallel p+1$ 与 $9\mid p+1$ 时原旋转域、第四条三次域、原 $p$ 支撑及实际两个中心根号的准确对应。
 
-第二项是全体该分支的必要条件；四个参数族尚未排除，因而本结果没有给这个混合分支的首枚异常素数统一上界。三个原三商独立时不满足本假设。原旋转域分别等于 $H_2$、$H_J$ 的两支已由 R2056、R2054 处理，不在此重复登记。
+第二项是全体该分支的必要条件。证明 B 先归约到四个系数，证明 C 再排除全部系数四；三个剩余参数族尚未排除，因而本结果没有给这个混合分支的首枚异常素数统一上界。三个原三商独立时不满足本假设。原旋转域分别等于 $H_2$、$H_J$ 的两支已由 R2056、R2054 处理，不在此重复登记。
 
 ## 证明 A：任意原分母的整性
 
@@ -132,6 +132,37 @@ $$
 This uniform parametric restriction omits no rational denominators in the original hypotheses. The local coefficient and the identification of the actual fields are more precise in (1).
 
 
+## 证明 C：所有原 Cartan 域的二进单位与整个系数四分支
+
+Let $E/\mathbf Q$ be non-CM, with $J=j(E)$, and let $p>37$ be an original nonsplit-normalizer prime. If $v=v_2(J)$ is $4$ or $8$, then
+$
+ 2^{-v}J\equiv3\pmod4. \tag{1}
+$
+In particular $v_2(J)=4$ forces the local quadratic discriminant character of $E[2]$ to be ramified. This applies to rational $J$ and every Cartan field.
+
+In the genuinely mixed plane over $M=\mathbf Q(\sqrt{-3})$ of the [two residual fields theorem](../notes/2026-12-07-only-two-residual-cubic-fields-on-the-original-mixed-six-division-plane.md), the entire row $U=4x^3$ is impossible. Thus its four-coefficient conclusion becomes
+$
+ J=27z(16-z),\qquad z=Cx^3,\quad C\in\{2,p,p^2\}
+$
+for all sufficiently large original $p$. On $3\parallel p+1$, the only remaining fixed fourth-field row is $U=2x^3$. The distinction between a fourth field and the rotation field in the other rows is as in that theorem.
+
+### The same original inertia and its minimal discriminant
+
+Since $3\nmid v$ and $v_2(J)=3v_2(c_4)-v_2(\Delta)$, any good-reduction extension has ramification degree divisible by three. Potential good reduction here is supersingular. Its projective inertia sits both in the geometric special-fibre group $A_4$ and in the actual dihedral normalizer quotient. The finite inertia is read faithfully on prime-to-two Tate modules, with only the central signs killed projectively at $p$. The projective inertia therefore has order three: the only subgroup of $A_4$ properly containing a subgroup of order three is $A_4$ itself, which does not embed into a dihedral group. This is the argument of [R1986, (4.5)–(4.6)](R1986-original-CM-local-baselines-low-conductor-reciprocity-and-two-negative-branches.md).
+
+The actual semistability defect is $3$ or $6$. It has a quadratic twist of defect $3$ in the latter case by Freitas–Kraus, Lemma 2. One can also extend the invariant quadratic projection of the cyclic inertia group of order six to the decomposition group, since its unramified quotient is procyclic of cohomological dimension one. Use a minimal integral model of the resulting twist, which still has the original $J$ and the same discriminant square class. [Freitas–Kraus, Proposition 6 and Table 5, PDF pp. 30–31](https://arxiv.org/pdf/1607.01218#page=30).
+
+For $v=4$, the sole compatible row in that table is $\mathrm C_{3,\mathrm{iii}}$, with minimal invariant valuations $(4,6,8)$ and $\widetilde\Delta\equiv-1\bmod4$. Here and below tildes denote the odd unit parts. The identity $c_6^2=(J-1728)\Delta$ gives $\operatorname{unit}_2(J-1728)\equiv\widetilde\Delta\bmod4$. Since $1728/16=108$, the left side is $J/16\bmod4$. An odd unit $3\bmod4$ gives a ramified quadratic extension of $\mathbf Q_2$. This proves both assertions at $v=4$.
+
+For $v=8$, only row $\mathrm C_{3,\mathrm{i}}$ remains. It gives valuations $(4,5,4)$ and $\widetilde c_4\equiv-1\bmod4$. Dividing $1728\Delta=c_4^3-c_6^2$ by $2^{10}$ gives $27\widetilde\Delta=4\widetilde c_4^3-\widetilde c_6^2$, so $\widetilde\Delta\equiv1\bmod4$. Now $J/256=\widetilde c_4^3/\widetilde\Delta\equiv3\bmod4$. This derivation uses the four rows $\mathrm C_{3,\mathrm{i}}$ through $\mathrm C_{3,\mathrm{iv}}$ of the displayed table for residue characteristic two.
+
+### The entire fourth-field row
+
+Use the original markings from the linked mixed-plane theorem, where $U+V=16$, $J=27UV$, $J-1728=-3v_0^2$, and the actual lowest rotation cube has Kummer class $[V]^{-b}$ with $b=\pm1$. Suppose $U=4x^3$. For odd $x$, $U,V$ both have dyadic valuation two, so $v_2J=4$. The discriminant class $[-3]$ has odd unit $1\bmod4$, contradicting (1).
+
+For even $x$, $v_2U=2+3v_2x\ge5$ and $v_2V=4$. In particular $3\mid v_2J$. The rational number $J$ is a cube over $\mathbf Q_2$ since cubing is bijective on its units. Its three-partition field $M(\sqrt[3]J)$ is unramified at $2$. The actual rotation cube $[V]^{-b}$ is ramified there, since $M_2/\mathbf Q_2$ is unramified and $3\nmid v_2V$. Thus some element of the finite geometric inertia has order three on the original elliptic curve. Such an element gives a nontrivial projective order-three element on $E[3]$: on $T_3E$ it acts faithfully, the kernel of reduction of $\mathrm{GL}_2(\mathbf Z_3)$ modulo three is torsion free, and the residual scalars have order at most two. Its image on the three partitions is still nontrivial, as the kernel of $S_4\longrightarrow S_3$ is the Klein four group. The actual partition field is precisely the splitting field of $T^3-J$, a contradiction. This disposes of both parities without evaluating a single new original prime.
+
+
 ## 使用的文献与既有输入
 
 整性部分所用的一般环面周期公式见 Cai–Shu–Tian，*Explicit Gross–Zagier and Waldspurger formulae*，Algebra & Number Theory 8 (2014)，§2、公式 (2-1)（允许本证明实际出现的局部型）；Kato，*p-adic Hodge theory and values of zeta functions of modular forms*，Astérisque 295 (2004)，§14 的秩零结论。有限群型与原尖的整格归一化在 R2056 §2，四三线分拆的原三次域在 R2003 §2。
@@ -139,3 +170,5 @@ This uniform parametric restriction omits no rational denominators in the origin
 第二部分使用 R2029 的完整二、三局部根号表、R2032 与 R2036 的同一方向原系数槽、R2052 Part V 的已消去导子消费。这里仅消费固定远处根基 $1$ 的正号排除；不假定余下两个方向导子受界。其母曲线根号表来源为 Anthony Várilly-Alvarado，*Density of rational points on isotrivial rational elliptic surfaces*，Algebra & Number Theory 5 (2011)，Lemma 4.1 与 Proposition 4.3。
 
 源证明分别在 notes 的 c88bc483c0287f312af3c3386b0fe0032ec43705、1d8857984ad829d2fb4154473b0f177b09372bb4；本文件完整保留所需论证并统一量词。没有使用新增素数扫描或有限样本外推。
+
+系数四的完整排除源稿 aba30861063202f9bf6cf73fc86cc67a73c7aa66。一般局部单位结论为：对任意原 Cartan 域及任意有理 J，若 v₂(J) 为4或8，则其奇单位为3模4；这是同一原惯性的结论。三进表的两个中途候选已撤回，未用于本证明。
