@@ -66,3 +66,28 @@ Here is the rank-one input in precisely the degrees used. For $B=\mathbf Q$ with
 This is a necessary condition on a single exceptional prime and its own totally real two-division cubic field. A single simultaneous nonzero $L'(g,1)L(g\otimes W,1)$ in an active type would exclude the original point. The first moment proves nonvanishing of its derivative factor and leaves the specified Rankin factor to be detected.
 
 [The eight-line finite-type differential and its Tate normalization](2026-12-07-the-first-octahedral-escape-at-eight-and-positive-central-values-at-a-genuine-pole.md) · [The weight-two Petersson normalization and the prime-power bounds](2026-12-07-a-single-octahedral-central-zero-and-order-three-over-the-original-quartic-field.md) · [Mao and Rallis, Cubic Base Change for GL(2), Theorem 1](https://doi.org/10.4153/CJM-2000-008-9) · [Nekovář, Level raising and anticyclotomic Selmer groups for Hilbert modular forms of weight two, §§2.10.2–2.10.4](https://webusers.imj-prg.fr/~jan.nekovar/pu/level.pdf#page=38) · [Friedberg and Hoffstein, Nonvanishing theorems for automorphic L-functions on GL(2), Theorem B](https://annals.math.princeton.edu/1995/142-2/p04).
+
+## The real quadratic resolvent and the full splitting field
+
+Retain the same original curve, its cubic field $F$, its sextic splitting field $H$, an active even type, and an individual system $g$ of that type. Put $k=\mathbf Q(\sqrt{\operatorname{disc} F})$ and let $\delta$ be the nontrivial character of $k/\mathbf Q$. Write $g^*=g\otimes\delta$ for the primitive quadratic twist. Then
+$$
+ L(g\otimes W,1)\ne0
+ \quad\Longrightarrow\quad
+ L'(g,1)=L'(g^*,1)=0.
+$
+Every such $g$ satisfies
+$
+ \operatorname{ord}_{s=1}L(g/H,s)\ge6.
+$
+
+Indeed, $\operatorname{Gal}(H/\mathbf Q)=S_3$ and $W\otimes\delta\simeq W$ by the character table. Over $H$, the quadratic twist $A_g^\delta$ identifies with $A_g$ and its Mordell–Weil space carries the original action multiplied by $\delta$. The rational augmentation from the three original points therefore supplies a copy of $W$ also in $A_g^\delta(H)\otimes\mathbf Q$. Its subspace fixed by the transposition defining $F$ is one-dimensional, and its subspace fixed by $S_3$ is zero. Consequently
+$$
+ \operatorname{rank} A_g^\delta(F)>\operatorname{rank} A_g^\delta(\mathbf Q).
+$$
+The primitive twist has the same Hecke field as $g$, since $\delta$ takes rational values and twisting back recovers $g$. Away from their bad primes the Euler factors of $A_g^\delta$ are the products for the coefficient conjugates of $g^*$. In particular Zhang's Theorem A applies directly to this variety over $\mathbf Q$ and its base change to $F$ under its analytic hypothesis. The argument for coefficient fields over $F$ in the preceding section applies to the twist as well.
+
+At every finite place in unitary normalization the two characters for $g^*$ are $\mu_v\delta_v$ and $(\mu_v\delta_v)^{-1}$. Relative to $g$ the sign of this pair is multiplied by $\delta_v(-1)$, even when both characters ramify. Their product over the finite places is one since $k$ is real. At infinity the twist is trivial. Thus $w(g^*)=w(g)=-1$, independently of $p\mid\operatorname{disc}k$. The shared Rankin factor has root number $+1$. If its value is nonzero and $L'(g^*,1)\ne0$, Artin factorization gives a simple zero for $L(g^*/F,s)$. Zhang's Theorem A gives equal ranks over $\mathbf Q$ and $F$, contrary to the strict inequality just proved. The preceding cubic argument gives the same implication for $g$.
+
+Finally the regular representation of $S_3$ is $1\oplus\delta\oplus W^{\oplus2}$. Write $r,r^*,s_W$ for the three central orders of $g,g^*,g\otimes W$. Here $r$ and $r^*$ are positive odd integers, and $s_W$ is a nonnegative even integer. If $s_W=0$, then $r,r^*\ge3$. If $s_W\ge2$, then $r+r^*+2s_W\ge 1+1+4$. This proves the unconditional bound for $L(g/H,s)$ in both cases. It supplies two derivative tests for the same Rankin factor. The existence of an active $g$ for which that factor and one derivative are simultaneously nonzero remains open.
+
+[Mao and Rallis, *Cubic Base Change for GL(2)*, Theorem 1, p. 172](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5049F4E78E15635E58E158F1CF1C93FC/S0008414X00008798a.pdf) · [S.-W. Zhang, *Heights of Heegner points on Shimura curves*, Theorem A, p. 28](https://arxiv.org/pdf/math/0101269#page=2).
