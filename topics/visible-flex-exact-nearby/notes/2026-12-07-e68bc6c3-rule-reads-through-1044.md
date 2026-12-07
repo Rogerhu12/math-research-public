@@ -134,3 +134,6 @@ root14:23对results.md误用手抄blob SHA导致409，当即原生pull已实际�
 - 1a0d59c987caac3067a1da3704b2b6e5f7a1529c（16:26:44.955098 UTC，root持久root-live原生pull--rebase，fast-forward自6e26749217f7379e450de67f2356d13988f85371）
 
 上述每次真正pull后均核根b9484a599d60e395cafa7258690df32bca330fc2和题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无规则变化。root恢复时先逐SHA256核四份14:58草稿正是已main内容，再原子移到自身scratch备份，恢复两个tracked旧文件后pull，最后status干净；未触代理树或旧未推autostash。16:21:59–22:03 shared API403后各线暂停，16:28:58根单probe恢复，根规则blob未变。16:27后终端再次offline，继续保留V8稿和必要API小文本，不作失败pull记录冒成功。
+
+
+- c8d26c5758ff228cc3f938c24bf0eacd7a4338a6（2026-12-07 16:50:32.344377 UTC，root纯规则runner真实partial clone后pull --rebase；run47857140955/job146811492165）。两README仍为根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，已读完整日志，差异空。解除amplitude 16:48小validator CAS；该拒推后的即时原生pull先遇502，失败未算成功。
