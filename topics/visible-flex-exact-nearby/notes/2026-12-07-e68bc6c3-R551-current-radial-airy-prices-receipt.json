@@ -1,0 +1,227 @@
+{
+  "status": "Directed all-frequency tail bounds for D0 minus its exact Airy term and exact order-zero curvature correction",
+  "normalization": "sup j |D0-r_A*kappa1^(1/3)*nu^(2/3)-kappa2/(5*kappa1)|/D0 for j>=J; nu^2>=8j^2",
+  "terms": 32,
+  "rows": [
+    {
+      "side": "south",
+      "J": 262144,
+      "coercivityLower": 0.9998994438540786,
+      "rawAtThresholdUpper": 0.00020633452676227791,
+      "wholeTailIndexWeightQ160": [
+        "4974156679603564960933646542026508797990241947",
+        "4974156679603564960933646542026508797990242246"
+      ],
+      "wholeTailIndexWeightUpper": 0.003403456111542728
+    },
+    {
+      "side": "north",
+      "J": 262144,
+      "coercivityLower": 0.9992118352794795,
+      "rawAtThresholdUpper": 0.01485078589394031,
+      "wholeTailIndexWeightQ160": [
+        "739661696260513381792806237373661408933771472661",
+        "739661696260513381792806237373661408933771497387"
+      ],
+      "wholeTailIndexWeightUpper": 0.5060970698680405
+    },
+    {
+      "side": "south",
+      "J": 524288,
+      "coercivityLower": 0.9999366574091143,
+      "rawAtThresholdUpper": 0.00012998260549295534,
+      "wholeTailIndexWeightQ160": [
+        "3947990733413407648347801391741652141126612575",
+        "3947990733413407648347801391741652141126612884"
+      ],
+      "wholeTailIndexWeightUpper": 0.002701324878857821
+    },
+    {
+      "side": "north",
+      "J": 524288,
+      "coercivityLower": 0.999503721171686,
+      "rawAtThresholdUpper": 0.003828861532033135,
+      "wholeTailIndexWeightQ160": [
+        "240268415788987500774232510769363836054173420393",
+        "240268415788987500774232510769363836054173426112"
+      ],
+      "wholeTailIndexWeightUpper": 0.1643983213236645
+    },
+    {
+      "side": "south",
+      "J": 1048576,
+      "coercivityLower": 0.9999600981808229,
+      "rawAtThresholdUpper": 0.00008188391006987706,
+      "wholeTailIndexWeightQ160": [
+        "3133522309425698562120427031401355026135435110",
+        "3133522309425698562120427031401355026135435488"
+      ],
+      "wholeTailIndexWeightUpper": 0.002144042968811419
+    },
+    {
+      "side": "north",
+      "J": 1048576,
+      "coercivityLower": 0.9996874567253913,
+      "rawAtThresholdUpper": 0.0024120289981867282,
+      "wholeTailIndexWeightQ160": [
+        "190700960649040674239793557456544570212019780136",
+        "190700960649040674239793557456544570212019784105"
+      ],
+      "wholeTailIndexWeightUpper": 0.13048289223767975
+    },
+    {
+      "side": "south",
+      "J": 2097152,
+      "coercivityLower": 0.999974864029332,
+      "rawAtThresholdUpper": 0.000051583630892245615,
+      "wholeTailIndexWeightQ160": [
+        "2487078301311007014073871483593987459694404885",
+        "2487078301311007014073871483593987459694405441"
+      ],
+      "wholeTailIndexWeightUpper": 0.0017017280294349068
+    },
+    {
+      "side": "north",
+      "J": 2097152,
+      "coercivityLower": 0.9998031469010122,
+      "rawAtThresholdUpper": 0.0015194829090465706,
+      "wholeTailIndexWeightQ160": [
+        "151359438344989037110868064507415203718174820349",
+        "151359438344989037110868064507415203718174828295"
+      ],
+      "wholeTailIndexWeightUpper": 0.10356433032905274
+    },
+    {
+      "side": "south",
+      "J": 4194304,
+      "coercivityLower": 0.999984165568947,
+      "rawAtThresholdUpper": 0.00003249565117554352,
+      "wholeTailIndexWeightQ160": [
+        "1973995354697415675986152336405018917428819029",
+        "1973995354697415675986152336405018917428819611"
+      ],
+      "wholeTailIndexWeightUpper": 0.001350662431211822
+    },
+    {
+      "side": "north",
+      "J": 4194304,
+      "coercivityLower": 0.9998760049329722,
+      "rawAtThresholdUpper": 0.0009572142148269656,
+      "wholeTailIndexWeightQ160": [
+        "120134061283250547272809581331867782658542210498",
+        "120134061283250547272809581331867782658542220151"
+      ],
+      "wholeTailIndexWeightUpper": 0.08219906034634887
+    },
+    {
+      "side": "south",
+      "J": 8388608,
+      "coercivityLower": 0.9999900250280408,
+      "rawAtThresholdUpper": 0.00002047097746804665,
+      "wholeTailIndexWeightQ160": [
+        "1566761150930253654342788366101132065401745733",
+        "1566761150930253654342788366101132065401746461"
+      ],
+      "wholeTailIndexWeightUpper": 0.0010720214818175527
+    },
+    {
+      "side": "north",
+      "J": 8388608,
+      "coercivityLower": 0.9999218938022716,
+      "rawAtThresholdUpper": 0.0006030071602091963,
+      "wholeTailIndexWeightQ160": [
+        "95350466198036474800523028164400750021636460757",
+        "95350466198036474800523028164400750021636467231"
+      ],
+      "wholeTailIndexWeightUpper": 0.06524143645310738
+    },
+    {
+      "side": "south",
+      "J": 16777216,
+      "coercivityLower": 0.9999937161989462,
+      "rawAtThresholdUpper": 0.000012895907710705943,
+      "wholeTailIndexWeightQ160": [
+        "1243539149464079016466070164516985427018718390",
+        "1243539149464079016466070164516985427018719303"
+      ],
+      "wholeTailIndexWeightUpper": 0.0008508640139022477
+    },
+    {
+      "side": "north",
+      "J": 16777216,
+      "coercivityLower": 0.9999507984803244,
+      "rawAtThresholdUpper": 0.0003798707049299906,
+      "wholeTailIndexWeightQ160": [
+        "75679714723472692755900319186502268933787387995",
+        "75679714723472692755900319186502268933787402739"
+      ],
+      "wholeTailIndexWeightUpper": 0.0517821621203821
+    },
+    {
+      "side": "south",
+      "J": 33554432,
+      "coercivityLower": 0.9999960414682785,
+      "rawAtThresholdUpper": 0.000008123912790797044,
+      "wholeTailIndexWeightQ160": [
+        "986997676973436304462542311022529554927694375",
+        "986997676973436304462542311022529554927695294"
+      ],
+      "wholeTailIndexWeightUpper": 0.0006753312153491398
+    },
+    {
+      "side": "north",
+      "J": 33554432,
+      "coercivityLower": 0.9999690058982461,
+      "rawAtThresholdUpper": 0.00023930354812425555,
+      "wholeTailIndexWeightQ160": [
+        "60067029240378429399724194374337428998030452378",
+        "60067029240378429399724194374337428998030462180"
+      ],
+      "wholeTailIndexWeightUpper": 0.041099529214402436
+    },
+    {
+      "side": "south",
+      "J": 67108864,
+      "coercivityLower": 0.9999975062871873,
+      "rawAtThresholdUpper": 0.000005117744366239459,
+      "wholeTailIndexWeightQ160": [
+        "783380575346924428284996626969797686456268628",
+        "783380575346924428284996626969797686456270069"
+      ],
+      "wholeTailIndexWeightUpper": 0.000536010740827899
+    },
+    {
+      "side": "north",
+      "J": 67108864,
+      "coercivityLower": 0.9999804753018755,
+      "rawAtThresholdUpper": 0.00015075178865674486,
+      "wholeTailIndexWeightQ160": [
+        "47675232657674406707979935203558411490035566275",
+        "47675232657674406707979935203558411490035578481"
+      ],
+      "wholeTailIndexWeightUpper": 0.03262071792457399
+    },
+    {
+      "side": "south",
+      "J": 134217728,
+      "coercivityLower": 0.9999984290617123,
+      "rawAtThresholdUpper": 0.0000032239769274834354,
+      "wholeTailIndexWeightQ160": [
+        "621769574694808229906603482952226541902271074",
+        "621769574694808229906603482952226541902272886"
+      ],
+      "wholeTailIndexWeightUpper": 0.0004254320069256492
+    },
+    {
+      "side": "north",
+      "J": 134217728,
+      "coercivityLower": 0.999987700354773,
+      "rawAtThresholdUpper": 0.00009496767588361968,
+      "wholeTailIndexWeightQ160": [
+        "37839857222725970033936593505889174215873987908",
+        "37839857222725970033936593505889174215874016801"
+      ],
+      "wholeTailIndexWeightUpper": 0.025891080965076294
+    }
+  ]
+}
