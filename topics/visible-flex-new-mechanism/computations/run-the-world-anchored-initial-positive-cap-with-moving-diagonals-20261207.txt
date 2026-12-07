@@ -1,0 +1,1 @@
+Recover the physical y=1.34 material origin on both full initially convex cap meshes and use the five existing negative-belt fields with frozen intrinsic edges and continuous flat diagonal changes. Verify all marked initial rim coordinates and four ray prices before taking any continuation step.
