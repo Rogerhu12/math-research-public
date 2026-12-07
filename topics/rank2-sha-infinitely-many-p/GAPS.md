@@ -4,6 +4,14 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## R1240–R1244 的完整系数与跨素数条件
+
+固定 $E_j:y^2=x^3+37^j$，$j=1,3$。R1231 的充分条件仍是无穷多个不同的惰性素数 $p$ 各使至少一个 $h_{3,j}$ 或 $h_{p+2,j}$ 非零。每个成功素数给出相应曲线整个通常 $\Sha(E_j/\mathbf Q)[p^\infty]$ 有限，抽屉原理给出一条固定曲线。单个素数处四个值同时为零仍容许其通常主部有限。
+
+[R1241](results/R1241-fixed-division-slopes-in-the-complete-native-quadratic-coefficient.md) 在 $p\equiv-1\bmod 222$ 的原二次系数中辨识了固定代数数的对数和 $\Gamma_{j,c}=\sum_Te_{j,T}a_Tc(x_T)\log_p c(\xi_T)$，其中 $c$ 为复共轭，$\xi_T=(D\psi_{222}(T)/222)^2/x_T^{222^2}$。这项有明确的模 $p$ 归一化；原 $W$ 的其余二次项 $Q$、常数项及一次项均须保留。[R1242](results/R1242-four-independent-native-division-logarithms-and-bounded-inert-projections.md) 证明两条原对数张量和各自只共轭代数系数的张量在有效乘法关系商中线性独立。对这四个张量作对称和反对称投影后，[R1240](results/R1240-bounded-depth-of-fixed-algebraic-logarithmic-forms-and-finite-families.md) 使四个非零投影在同一惰性射线的一个正下密度子集上同时具有固定深度界。两条原张量张成的空间与其系数共轭的交为零。这个深度界仍允许重组为原行时相消，也尚未给出原 $W$ 的其余项在相同精度的值。
+
+[R1243](results/R1243-both-native-inert-tests-and-all-vertical-remainders-in-one-fixed-division-family.md) 把两个原判据的全部项还原为同一族分点函数及其 Serre 导数的泰勒系数，保留全部标记和除 $p$ 修正。[R1244](results/R1244-the-complete-native-relative-logarithm-is-a-single-log-y-source.md) 进一步在整个族上将源写为 $-222^2\sum_Te_T\log y(T+Z)/4$。固定的是曲线族、分点和有理函数；决定 $h_{3,j}$ 和 $h_{p+2,j}$ 的导数次数、整除和末次约化依赖 $p$。目前尚须对上述至少一个完整读数证明无穷多个惰性素数上的非零性。
+
 ## R1238–R1239 的新输入与剩余命题
 
 [R1238](results/R1238-the-complete-mixed-inert-readout-and-two-digit-faber-reciprocity.md) 给出了惰性分支第二个原系数 $h_{p+2,j}$ 的完整四项公式。两位 Faber 互反补足所需精度，并得到同一标记上的严格等式 $\sum_T e_T J(T,a_T)=-h_{p+2,j}^{1/p}$ 和 $\widehat D^{\,2}J=F_{p^2+p+1}$。现在 $h_{3,j}$ 与 $h_{p+2,j}$ 均可从真实有理函数及其积分延拓计算。须证明无穷多个惰素数上至少一条固定曲线的至少一个完整系数非零；单项、供体或特征零首层迹的非零尚未给出这个结论。
