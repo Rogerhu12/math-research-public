@@ -114,7 +114,9 @@ def main():
         poles.append(upper(an([x-ar(f(b)) for x,b in zip(pole,ee[k])]))+WIDTH)
     errs=poles.copy();steps=[]
     for j in range(len(z['O'])):
-        O=arr(z['O'][j]);Oa=[av(row) for row in O];oa=an([a for row in Oa for a in row])
+        O=arr(z['O'][j]);Oa=[av(row) for row in O]
+        assert all(O[k][h]==-O[h][k] for k in range(3) for h in range(3))
+        oa=(sum(a*a for row in Oa for a in row)/2).sqrt()
         ca=[av(row) for row in arr(z['coeff'][j])]
         anchors=[av(row) for row in arr(z['anchors'][j])]
         mid=av(list(map(f,z['center'][j])));tr=av(list(map(f,z['translation'][j])));sig=ar(f(z['sigma'][j]))
