@@ -1,0 +1,97 @@
+{
+  "run": 47740663336,
+  "job": 146370851125,
+  "successfulNativeRuleChecks": [
+    "9fab10ca50c334a5060cc59fc8945554a7c7e866",
+    "8bbcc0a091bbd56563eedac7c382f0e04f747f65"
+  ],
+  "rootRules": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topicRules": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
+  "identity": {
+    "cells": 4704,
+    "raw": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+    "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "trialIds": [
+      "661ac712a9cba9ab20891c7c0bebb89aee345c4946c4aa409ebb93aeb2bf30cc",
+      "d6e16470e0ae2458654392ad97acde042a9648d6efb0abc60e5d1b4680fcdddc"
+    ],
+    "originalTrial": true,
+    "coverage": 5.083072061369108e-28,
+    "densityError": 0.0051301372830815425
+  },
+  "angles": 2048,
+  "subtime": 2,
+  "prices": {
+    "constant": {
+      "center": -0.9959235877454271,
+      "quadratureError": 0.0001307031655724501,
+      "densityCost": 0.009894102365683466,
+      "absolutePhysical": 0.9305313552424492,
+      "trial": [
+        -1.0059483936655178,
+        -0.9858987818253364
+      ],
+      "complete": [
+        -1.0059483936655178,
+        -0.9858987818253364
+      ]
+    },
+    "eta": {
+      "center": 0.2967434939181847,
+      "quadratureError": 0.40910126540092634,
+      "densityCost": 0.03365165383681536,
+      "absolutePhysical": 3.0728965782908144,
+      "trial": [
+        -0.14600942638998388,
+        0.7394964142263534
+      ],
+      "complete": [
+        -0.14600942638998388,
+        0.7394964142263534
+      ]
+    },
+    "lambda": {
+      "center": -5.672664577725622,
+      "quadratureError": 0.3098586814166726,
+      "densityCost": 0.44983645843309045,
+      "absolutePhysical": 40.817901926586295,
+      "trial": [
+        -6.432359730782071,
+        -4.912969424669173
+      ],
+      "complete": [
+        -6.432359730782071,
+        -4.912969424669173
+      ]
+    },
+    "lambda3": {
+      "center": -9.509585500013658,
+      "quadratureError": 3.75068927936911,
+      "densityCost": 0.5879269454483609,
+      "absolutePhysical": 53.58005901095219,
+      "trial": [
+        -13.848201741783146,
+        -5.170969258244171
+      ],
+      "complete": [
+        -20.519478813543145,
+        1.5003078135158283
+      ]
+    },
+    "lambda7": {
+      "center": -9.035537509585662,
+      "quadratureError": 2.9491849942403268,
+      "densityCost": 0.5327088284496765,
+      "absolutePhysical": 48.39170304558735,
+      "trial": [
+        -12.51743134785136,
+        -5.553643671319964
+      ],
+      "complete": [
+        -16.51951140220136,
+        -1.5515636169699647
+      ]
+    }
+  }
+}
