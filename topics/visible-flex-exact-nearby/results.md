@@ -397,7 +397,7 @@
 
 - [R535. R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail](results/R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail.md)：完整单足真角复带和Hankel全高尾，以及全一阶同向gauge的双半权费用；反向和完整高次另计。
 
-## R536–R564 的实际范围与接续
+## R536–R566 的实际范围与接续
 
 首Newton符号统一按[中央修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)；旧R540试场、真R556四模点与真R562八模点分别对待。
 
@@ -458,3 +458,7 @@
 - [R563](results/R563-two-completely-matched-material-wave-modes-at-the-nonlinear-four-mode-rotation-lock.md)：同一R556点的完整10/13实际北伴随闭合块，det>.00650154、逆<44.0665；其余Schur反馈另付。
 
 - [R564](results/R564-all-repeated-wave-interactions-between-the-two-actual-turning-circles.md)：两实际转圈之间第二及所有更高阶波作用，保全部中间频；首阶与有限border另付.
+
+- [R565](results/R565-sixteen-material-modes-at-both-projected-rotation-locks.md)：十六材料角的全部径向H¹、两真raw帽、参数与gauge的完整逆；两实际P3/P7锁点分别<2377.482/<5164.674，P15非线性零另付。
+
+- [R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)：同R556真场的完整高角匹配逆，含全部内部频率；J2^60逆<19，并接非共振中频的混合消元。剩余有限边框及其全部Schur反馈另付。

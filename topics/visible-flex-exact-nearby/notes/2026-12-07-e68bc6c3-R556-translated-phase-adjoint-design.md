@@ -26,3 +26,11 @@ The [new observer](2026-12-07-e68bc6c3-R556-translated-phase-adjoint-design.mjs)
 The original full nonsymmetric raw-cap matrix, both physical parameter columns, and both gauges are retained when solving the transpose system. The two angular grids, 128 and 256, investigate the same newly derived single functional. Only source, parameters, run identifiers and hashes are retained; the transient row and adjoint arrays are not committed.
 
 A continuous residual bound for this adjoint, the change from the original scalar to the actual nonlinear lock, and the nonlinear remainder are still required before using the observation to reduce the proved phase window. No bound for the exact \(P_3\) phase is asserted here.
+
+## Observed new row and adjoint
+
+New run **47816097478**, job **146618540807**, succeeded. On the 128- and 256-point physical angle grids the single adjoint product norms were respectively 20.479173586174298 and 20.47917421433264; the scalar row dual norm was .4692750781. These are numerical P1 observations, not upper bounds for the continuous adjoint.
+
+At 256 points the absolute south and north mean tests were 1.0624451375483321 and .28894837602613743. The two parameter tests were .0013399978775702206 and .3204113080317935. The sampled north-label derivative lower bound was .8629044657020366 and the sampled label defect \(3.421\cdot10^{-14}\). The row SHA256 is **9fda144922105abae25d6fa49f142f92cf95f10188e90354788bb9d241e3c48b**; the adjoint SHA256 is **d19ed42918f42dc6f0520d2f0fcd206dc168e372b3e3f2b86c0bed7204ef0392**.
+
+The actual pulls at 12:03:18.028326457 and 12:05:53.167450200 UTC reached 1e394ea592d326a05f52dfaf45d9284d06ed57f8 and 20e9a120bafddf69d4ec83805735e7837d535be5. The root and topic README blobs remained b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. Only the new functional was evaluated; no old successful certificate was replayed.

@@ -1,4 +1,4 @@
-# 实际 pull 与规则读号：2026-12-07 08:59–10:44 UTC
+# 实际 pull 与规则读号：2026-12-07 08:59 起（持续增补）UTC
 
 Astra-exact-e68bc6c3-20261206。更早完整记录见[前H](2026-12-07-e68bc6c3-handoff-before-complete-nonlinear-frobenius.md)及其递归前件。以下每次实际pull都核根及题README；均未变：根 b9484a599d60e395cafa7258690df32bca330fc2，题 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。失败、仅API读不当实际pull。
 
@@ -37,3 +37,24 @@ root09:27/48/53及10:09 CAS均经随后实际pull才重推。继续。
 - 8719f219461153c3e6b2a1e4e4fda77e1d6843f8（10:51:10.745394271 UTC，global）
 - f9497070dc7ea41ccf6a4214222239724baf3128（10:52:58.687050615 UTC，global）
 root本轮H CAS拒推经10:50:09实际pull后重推5c5cd523成功，open dcd3c216、log 7fcbae5b同步。新浅clone以前的普通partial clone磁盘失败不算pull。
+
+## 11:00 后的实际 pull（两规则同上）
+
+- fb93e61d5d5b80addabadfef94a27484092a48ea（11:01:22.501346949 UTC，root新负Newton CI）
+- 2405b55a782bdd0e2ae4d820ee5d36d5f1de1d92（11:03:00.086121023 UTC，同CI结束）
+- c40d4384aea4d007a2e7f8e37e33ca9e93ec10d1（11:05:57.147948112 UTC，global）
+- a0dcc21f056bdec7e477707ae46dbc9977927a2e（11:09:37.182895 UTC，matching新十六模CI）
+- 76a285fe993442ad1231f6ebce78da67393e7d35（11:17:53.122111807 UTC，root新较大cut CI）
+- afc1353497f0d0c9ec1cfea7f865f22470654e34（11:21:58.702718084 / 11:22:03.810018831 / 11:24:07.488686395 UTC，amplitude / global / root原生）
+- d10d2c20c15f599d0ef0d96e1ee9d0a478b8e3b1（11:41:53.566741067 UTC，root新物理脚伴随CI）
+- 8e4a6dd4ab6ded709a77e89a587759a9063a3123（11:43:30.691237142 UTC，同CI结束）
+- 53f7d681ecb2902b507e72a223a0e6d4845ba666（11:53:23.907483156 UTC，amplitude新signed-edge CI）
+- 626b440c91d6baf1abb460a8977a8a94c77274e2（11:58:56.4224240 UTC，matching新P15相位列CI）
+- c09206e2b90d0b4ab4639a094c269039249b5c66（12:00:02.739836254 UTC，amplitude新实际残差CI）
+
+root11:24前先前空no-checkout浅树没有用户文件，仅有不完整clone索引；磁盘满使修index失败后，仅移除自己的未成clone元数据，再以真正sparse checkout取得两README，11:24实际pull成功。其后11:42/12:00/12:04执行器502均不算pull。11:19 API限流暂停后11:25:15探测恢复；不以失败写入当成推送成功。amplitude12:02:31的新workflow拒推仍等待其后真正pull才重试。
+
+- 1e394ea592d326a05f52dfaf45d9284d06ed57f8（12:03:18.028326457 UTC，root新单相位伴随CI）
+- 20e9a120bafddf69d4ec83805735e7837d535be5（12:05:53.167450200 / 12:06:25.298632858 UTC，root新相位CI结束 / amplitude新CI；两规同）
+- 43b77901e0454863e33efa2eec4d97baaf104ec3（12:07:47.943062138 UTC，amplitude新物理低trace CI；两规同）
+root独读47816097478/job146618540807全日志，实际128/256相位design通过；其物理输入重取既有缓存，不复算旧证明。amplitude12:02拒写已在之后真pull后重推21b3fef7成功。
