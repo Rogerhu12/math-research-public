@@ -1,0 +1,8 @@
+{
+  "source_commit": "65cd3ccfe47139f4980159bf443584de5e28cb4f",
+  "retained_current_manifest": "results/runs/47914206687/extension-1-read-H080-fixed-sync-return310-after-the-381-saved-material-search/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199818870,
+  "registry_sha256": "2e22e2d27ec0983765a3952a3bd300ed1ff64a7be92ea1ffe0a722116b5711a4"
+}
