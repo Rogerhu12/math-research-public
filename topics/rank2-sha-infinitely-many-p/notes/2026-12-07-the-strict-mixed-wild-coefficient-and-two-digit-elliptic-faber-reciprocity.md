@@ -87,7 +87,7 @@ All four functions have no pole away from $O$. Indeed $D F_n=B^p$ and $D B=V^p$:
 $$
  J(P,u)=A(P)+C u B(P).
 $$
-Since $S(T)=Ca_T^p$ and $C^p=C$, $J(T,a_T)=F_n(T)^{1/p}$. The sum with the original residues is exactly $h_{p+2}^{1/p}$, by $\operatorname{res}_O F_n\mathcal L_j=h_{p+2}$ on the proper curve.
+Since $S(T)=Ca_T^p$ and $C^p=C$, $J(T,a_T)=F_n(T)^{1/p}$. Precisely, $\sum_T e_T J(T,a_T)=-h_{p+2}^{1/p}$: the marked residue of $\mathcal L_j$ is $e_T^p$, the residue of $F_n\mathcal L_j$ at $O$ is $h_{p+2}$, and their complete sum on the proper curve vanishes.
 
 One obtains a single scalar forcing term:
 $$
