@@ -1,0 +1,278 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "scope": "Readback and arithmetic comparisons of completed original computations; no new physics.",
+  "sources": {
+    "h4_actual": {
+      "path": "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/output/positive_material_rules_and_measured_held_field.json",
+      "commit": "173d7359de84b013c899374315315ef51b35e552",
+      "bytes": 17240,
+      "sha256": "456ac70496b8ed3c3301e1aa9224772eae515aed1eb1fc7acb67a8f3e2b11004",
+      "git_blob": "6a6361608be293024d1bf10afadee5ee4d7e4383"
+    },
+    "h4_run": {
+      "path": "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/run.json",
+      "commit": "173d7359de84b013c899374315315ef51b35e552",
+      "bytes": 7470,
+      "sha256": "168a3783790b621cf9795f7272f6c461a086d9058628ee7c5e8ae2938b87581c",
+      "git_blob": "adeaef1344a858947a7fa06892f682ef7d3c94e3"
+    },
+    "h4_dispatch": {
+      "path": "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/output/actual_75_material_frame_dispatch.json",
+      "commit": "173d7359de84b013c899374315315ef51b35e552",
+      "bytes": 389,
+      "sha256": "f0b51ac9ff33fe1a4872fec38dfc2d3c528122984c65f94948478ab119bf217f",
+      "git_blob": "dea733b2047fe16a816534d943fec358d135829c"
+    },
+    "a60_original": {
+      "path": "results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json",
+      "commit": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "bytes": 26789,
+      "sha256": "304987b1579e23a9c40461d2c09d70573c6cb151390c7fec3cb441e5cf6f32c5",
+      "git_blob": "c215bff9727f04eba0aca2f6ac86bdd857462e5b"
+    }
+  },
+  "h4_free75": {
+    "run_id": 47718558560,
+    "job_id": 146300584560,
+    "source_commit": "2e6dab1e18b163132931f8ba4cb60a41686c9c55",
+    "actual_solver_step": "success",
+    "artifact": {
+      "id": 16017455239,
+      "bytes": 214152,
+      "sha256": "a31bafc7b4daf6a20e94902fd15cf2e116855967fcc23acf5fbd447f9fdabaab"
+    },
+    "physical_coordinates": 1830,
+    "allowed_directions": 1824,
+    "x_sha256": "158c447b61e47c6b6671f102f2939497db3cefb2ab95bd5571bd6d77afa8a93c",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "accepted_updates": 0,
+    "new_path_controls": 0,
+    "rule_measurements": {
+      "G34": {
+        "source_rule": "g3t512_rect4",
+        "projected_inf": 0.001242330104431368,
+        "stationary_at_2e_5": false,
+        "energies_J": {
+          "membrane": 0.0013222370486011734,
+          "bending": 0.039534610829397035,
+          "shell": 0.040856847877998204,
+          "total_potential": 0.040887413785116435
+        },
+        "x_sha256": "158c447b61e47c6b6671f102f2939497db3cefb2ab95bd5571bd6d77afa8a93c",
+        "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+      },
+      "G38": {
+        "source_rule": "g3t512_rect8",
+        "projected_inf": 0.0012423720436371029,
+        "stationary_at_2e_5": false,
+        "energies_J": {
+          "membrane": 0.0013222370485345821,
+          "bending": 0.03953461082941956,
+          "shell": 0.040856847877954135,
+          "total_potential": 0.040887413785072366
+        },
+        "x_sha256": "158c447b61e47c6b6671f102f2939497db3cefb2ab95bd5571bd6d77afa8a93c",
+        "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+      },
+      "G3_4_to_8": {
+        "membrane_J": {
+          "parent": 0.0013222370486011734,
+          "current": 0.0013222370485345821,
+          "absolute_difference": 6.659126375319069e-14,
+          "relative_to_current": 5.036257592917466e-11,
+          "within_two_percent": true
+        },
+        "bending_J": {
+          "parent": 0.039534610829397035,
+          "current": 0.03953461082941956,
+          "absolute_difference": 2.2523649612082863e-14,
+          "relative_to_current": 5.697197756483784e-13,
+          "within_two_percent": true
+        },
+        "shell_J": {
+          "parent": 0.040856847877998204,
+          "current": 0.040856847877954135,
+          "absolute_difference": 4.406891518371481e-14,
+          "relative_to_current": 1.0786175995601919e-12,
+          "within_two_percent": true
+        },
+        "total_potential_J": {
+          "parent": 0.040887413785116435,
+          "current": 0.040887413785072366,
+          "absolute_difference": 4.406891518371481e-14,
+          "relative_to_current": 1.077811265231062e-12,
+          "within_two_percent": true
+        },
+        "drive_torque_Nm": {
+          "parent": 0.050257463064530127,
+          "current": 0.050257463064530127,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        }
+      },
+      "G54": {
+        "source_rule": "g5t512_rect4",
+        "projected_inf": 0.0012423300449008314,
+        "stationary_at_2e_5": false,
+        "energies_J": {
+          "membrane": 0.0013222370486687376,
+          "bending": 0.039534610843581605,
+          "shell": 0.040856847892250345,
+          "total_potential": 0.040887413799368576
+        },
+        "x_sha256": "158c447b61e47c6b6671f102f2939497db3cefb2ab95bd5571bd6d77afa8a93c",
+        "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+      },
+      "G58": {
+        "source_rule": "g5t512_rect8",
+        "projected_inf": 0.0012423719841065698,
+        "stationary_at_2e_5": false,
+        "energies_J": {
+          "membrane": 0.0013222370486021464,
+          "bending": 0.03953461084360413,
+          "shell": 0.040856847892206276,
+          "total_potential": 0.04088741379932451
+        },
+        "x_sha256": "158c447b61e47c6b6671f102f2939497db3cefb2ab95bd5571bd6d77afa8a93c",
+        "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+      },
+      "G5_4_to_8": {
+        "membrane_J": {
+          "parent": 0.0013222370486687376,
+          "current": 0.0013222370486021464,
+          "absolute_difference": 6.659126375319069e-14,
+          "relative_to_current": 5.036257592660121e-11,
+          "within_two_percent": true
+        },
+        "bending_J": {
+          "parent": 0.039534610843581605,
+          "current": 0.03953461084360413,
+          "absolute_difference": 2.2523649612082863e-14,
+          "relative_to_current": 5.697197754439694e-13,
+          "within_two_percent": true
+        },
+        "shell_J": {
+          "parent": 0.040856847892250345,
+          "current": 0.040856847892206276,
+          "absolute_difference": 4.406891518371481e-14,
+          "relative_to_current": 1.0786175991839364e-12,
+          "within_two_percent": true
+        },
+        "total_potential_J": {
+          "parent": 0.040887413799368576,
+          "current": 0.04088741379932451,
+          "absolute_difference": 4.406891518371481e-14,
+          "relative_to_current": 1.0778112648553689e-12,
+          "within_two_percent": true
+        },
+        "drive_torque_Nm": {
+          "parent": 0.050257463064530127,
+          "current": 0.050257463064530127,
+          "absolute_difference": 0,
+          "relative_to_current": 0,
+          "within_two_percent": true
+        }
+      }
+    },
+    "independent_radial_at_order_8": {
+      "membrane_J": {
+        "parent": 0.0013222370485345821,
+        "current": 0.0013222370486021464,
+        "absolute_difference": 6.756422678277918e-14,
+        "relative_to_current": 5.109842206751603e-11,
+        "within_two_percent": true
+      },
+      "bending_J": {
+        "parent": 0.03953461082941956,
+        "current": 0.03953461084360413,
+        "absolute_difference": 1.4184570185094003e-11,
+        "relative_to_current": 3.5878866346268256e-10,
+        "within_two_percent": true
+      },
+      "shell_J": {
+        "parent": 0.040856847877954135,
+        "current": 0.040856847892206276,
+        "absolute_difference": 1.4252141133930252e-11,
+        "relative_to_current": 3.4883114751123385e-10,
+        "within_two_percent": true
+      },
+      "total_potential_J": {
+        "parent": 0.040887413785072366,
+        "current": 0.04088741379932451,
+        "absolute_difference": 1.4252141133930252e-11,
+        "relative_to_current": 3.485703743425736e-10,
+        "within_two_percent": true
+      },
+      "drive_torque_Nm": {
+        "parent": 0.050257463064530127,
+        "current": 0.050257463064530127,
+        "absolute_difference": 0,
+        "relative_to_current": 0,
+        "within_two_percent": true
+      }
+    },
+    "projected_rule_differences": {
+      "G5_4_to_8": 5.1057875955536746e-8,
+      "G3_4_to_8": 5.1057875955536746e-8
+    },
+    "old_uniform_G5_projected_inf": 4.765173289756963e-8,
+    "per_finger_N": [
+      2.5821872421056886,
+      2.5821867632097604
+    ],
+    "upper_drive_torque_Nm": 0.050257463064530127,
+    "lower_drive_torque_Nm": 0,
+    "C_ratio": 1.178962525303497,
+    "accepted_as_positive_rule_stationary": false,
+    "interpretation": "Four positive material rules agree closely with each other but all fail the original stationarity tolerance at the retained uniform-source field. Energy agreement does not qualify equilibrium. Correct only this same field and displacement space before replacing any accepted endpoint."
+  },
+  "a60_fixed_original_chord": {
+    "h_mm": 0.0019089911941051888,
+    "affine_chord_coefficient": 0.16821778205495375,
+    "comparisons": {
+      "G3": {
+        "energy_J": {
+          "M9": 5.611657933430241e-10,
+          "M11": 5.626901541021403e-10,
+          "relative_to_M11": 0.002709058880812678,
+          "within_2pct": true
+        },
+        "membrane_J": {
+          "M9": 1.6366999936255644e-9,
+          "M11": 1.6152361857220585e-9,
+          "relative_to_M11": 0.013288340177886045,
+          "within_2pct": true
+        },
+        "bending_J": {
+          "M9": -1.07553420028254e-9,
+          "M11": -1.0525460316199178e-9,
+          "relative_to_M11": 0.021840535208937542,
+          "within_2pct": false
+        }
+      },
+      "G5": {
+        "energy_J": {
+          "M9": 5.611657811693938e-10,
+          "M11": 5.626901393679129e-10,
+          "relative_to_M11": 0.0027090544011158127,
+          "within_2pct": true
+        },
+        "membrane_J": {
+          "M9": 1.6366999817370146e-9,
+          "M11": 1.615236171248515e-9,
+          "relative_to_M11": 0.01328834189733935,
+          "within_2pct": true
+        },
+        "bending_J": {
+          "M9": -1.0755342005676213e-9,
+          "M11": -1.0525460318806025e-9,
+          "relative_to_M11": 0.021840535226706797,
+          "within_2pct": false
+        }
+      }
+    },
+    "relative_difference_definition": "abs(M11-M9)/abs(M11); components are signed saddle-minus-well values",
+    "interpretation": "The signed membrane difference and net barrier pass 2%; the signed bending difference fails at 2.18405%. Individual endpoint response errors remain separate. Compare fixed M9 to fixed M11 for spatial change; fixed M11 to released M11 for release effect. Mixed changes are not a separate convergence certificate of the released model."
+  }
+}
