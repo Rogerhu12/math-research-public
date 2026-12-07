@@ -12,9 +12,17 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成：须全部
 
 R2102正接触初次CAS11:05:20 UNKNOWN立即触发上面实际双pull；fresh旧H/旧页确认0bc1a3b36819af40a79f9822a5bbf2a80c31fc0f未落地，另从fresh树重建成功b903cd1e446fb2b473c0e0b172489bb18fdcfbb2。更早失败、限流与超时收据在log/前档。API不冒充pull；每次实际pull比README blobs，有变只读diff立刻执行，至少每小时。CAS/non-ff/409/UNKNOWN写后立即实pull，读新日志和规则再fresh重建，不重放、不force。
 
+11:22:55 root单次API读403，退避后恢复并成功R2105；两CLI实际pull尝试各45秒timeout124无输出，不计成功，最新有效双pull仍11:05/11:10，须≤12:05再pull。终端11:32后再offline，未影响已跑的两个固定证书。
+
 根LOG不动；Markdown<100KB、HANDOFF<10KB、open尽量<30KB。凭据只CLI/env，禁文件/输出/提交。原p探针DONE含983/run47187329247，禁止扩扫重跑；固定证明证书可。工作区近满用/dev/shm，不删别题。终端反复掉线重连，恢复目录/workspace/scratch/b147cc10ef34/serre-recovery-20261207；本地旧checkout先核，git超时继续用可用接口。
 
 ## 最新正式结论
+
+- **R2106**：[正平方c₄的任一接触与全部整J](results/R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4-locus.md)。全J=m/n，若c₄正平方且m或m−1728n任一侧在6外全估值3倍，则全p37满；不限制2/3指数或分母。该类全部整J也全排，无接触条件；含全primitive A=−3w²、B任意互素。两真BVY母曲线在同一原E上，972全部35轨、非有理范数、9CM零系及62整参数均精确付；原全K进一步仅i/M。余支须p2mod3、非整且两接触均非6外cube，不能把本条件删掉。
+
+源a053bb1c/blob4b5f51d3根全文与本地逐字相同，两份GP根实际执行exit0，global独跑、kummer刊本独审，BVY Prop4.3与PARI全轨接口根直接读。primitive正平方180e被包含不另号。
+
+R2105成功6b975a5f128e8e938f31e4927470b92b17abefd0/blob8251c833e91169e926eaa5b0db43550f7ed6b982，逐字回读。
 
 - **R2105**：[原c₆立方的唯一层24与大分歧接触](results/R2105-the-level-24-system-and-ramified-contact-for-a-cubic-c6.md)。全分母/全K：p必2mod3，K在5/7/11/13全裂、3不惰，5理想阶≥6故hK≤5全排；必有q≥17原ram且落立方接触奇赋值。primitive(A,2v³)=1的全v、无支撑限制全p37；非primitive须共同q的奇vA<2vv。m立方再迫p11mod12及一真ram q≥p²/4（q2mod3则≥p²）。固定56个非CM次数≤2不变量给全该族异常素上密度0；大类数/大接触及单个大SS素仍留。
 
@@ -36,11 +44,11 @@ R2102原完整二表成功818edbccc3390de2e81b14c98242b964c389950b：b1/2/5/7/10
 
 ## 已冻结与当前根核
 
-1. 拟R2106 正平方c4的972母稿e5eb499b260efb302146ef658ac8888d96036090/blob656c21fbb44de760514dd9bcd9a881ca51decb8a，notes/2026-12-07-the-level-972-certificate-for-square-c4-and-a-numerator-cube-away-from-six.md。root全文、GP源码均亲读并实际跑：35轨，非零gcd{3,6,9,12,15,18,72,81}，10零项全Sturm匹配9个j0，10单位余空；global独跑、kummer BVY原接口独核。原m在6外立方全p37，含全部primitive A−3w²（180e稿并入不另号）。height在补同一原E的m−1728n在6外立方互补条件；q t0/∞均须单独列，不假反射J′异常。最新稿须根全文核后才更改覆盖。精确GP当前/dev/shm/serre-fixed972/cert-full.gp已执行exit0，终端丢失可从稿复现。
+1. R2106双接触已正式，height/global正在核一般正平方c4的固定K=i/M、q1mod12极点与µ12射线消费者；只残层，不能从ν^12=1擅提所有p^a。完整已排族不重复。
 
 2. kummer同一CM全最高层稿f63bc6ab4356dedbb348fdc05a64777b4383d06f/blobe06ea94ee158fda82d8e20fe8620e1d824b63e2d，notes/2026-12-07-one-rational-cm-curve-at-every-exceptional-depth-of-a-primitive-short-equation.md，root待读。全部primitiveK仅i/M，同一个Q-CM同源类跨全部p再提全P。Gaussian A3x²且8|B输入早由R2101全空不计新；新Eisenstein A9x²两行P²相位、>.9906密度竖族和x=±5r^h任B素于3x全排，理论唯一47以固定j1296的四项Hasse付，不扫原p。有限迹不推原E同源，所有局部整格提升须根核。
 
-3. global原位六次/四次3c42b5be99e2f4c9b9d0c95f2901d8505d8ac02c/blob04130aaab5e755427cc71756cbbb099b61c83110，notes/2026-12-07-primitive-sextic-and-quartic-equations-at-the-same-positive-rational-invariant.md，待根全文与最终主源核。固定d阈不得用旧稿；d2/3原六次及d1/2/3原四次全p37，d5/6/7等有各自阈值，d变大仍留。
+3. global原位六次/四次59bb8a4e35c6d79a01f9c741fed79fbc312cd79d/blobaeb8a58643903a67c5b33763d3d0f10f0cf29f23，notes/2026-12-07-primitive-sextic-and-quartic-equations-at-the-same-positive-rational-invariant.md，待根全文与最终主源核。固定d阈不得用旧稿；d2/3原六次及d1/2/3原四次全p37，d5/6/7等有各自阈值，d变大仍留。
 
 4. 八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c与单因子666bdc8a0f56a5b868adca656770731ae4ad15c9/blobe648aa2ba0deb1e650418ab6b71ed40d2fe826f1，路径见前档。root待全文，global/height独核。必须先非零一个因子；另一因子或S4四次域至少三阶中心零不是绝对矛盾。七母dacd92cbf8c817a604f56d70307d9c26b9dd9ef7/blob9624d7ff30eac5b11f62bb7ef2d57375be76ae34根全文/global独核；Furio–Lombardo Th1.5与ELMV Prop3.4原页已直接读，固定七type与原period接口待根核。
 

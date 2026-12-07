@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2106**：[正平方c₄的任一接触与全部整J](results/R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4-locus.md)。全J=m/n，若c₄正平方且m或m−1728n任一侧在6外全估值3倍，则全p37满；不限制2/3指数或分母。该类全部整J也全排，无接触条件；含全primitive A=−3w²、B任意互素。两真BVY母曲线在同一原E上，972全部35轨、非有理范数、9CM零系及62整参数均精确付；原全K进一步仅i/M。余支须p2mod3、非整且两接触均非6外cube，不能把本条件删掉。
+
 - **R2105**：[原c₆立方的唯一层24与大分歧接触](results/R2105-the-level-24-system-and-ramified-contact-for-a-cubic-c6.md)。全分母/全K：p必2mod3，K在5/7/11/13全裂、3不惰，5理想阶≥6故hK≤5全排；必有q≥17原ram且落立方接触奇赋值。primitive(A,2v³)=1的全v、无支撑限制全p37；非primitive须共同q的奇vA<2vv。m立方再迫p11mod12及一真ram q≥p²/4（q2mod3则≥p²）。固定56个非CM次数≤2不变量给全该族异常素上密度0；大类数/大接触及单个大SS素仍留。
 
 - **R2104**：[本原短式的实际商与任一系数](results/R2104-the-actual-cartan-field-and-either-coefficient-on-primitive-short-equations.md)。全互素整数A,B、全奇偶符号，若任一C∈{A,B}的每个q≥5估值被p整除则全p37满；尤其任一系数为带号2/3单位则另一系数任意互素，全p37。全部primitive原K只{i,M}精确二表，4∥B全空（公共奇因子1/3mod8亦空）。真实辅助核24/96/162、单位边和非有理81全付；一般24S Hecke determinant只无重复P₀，固定支撑M_T有效。非primitive一般支撑仍未全排。
