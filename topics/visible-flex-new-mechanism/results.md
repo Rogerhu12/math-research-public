@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [真极盘的三类自由度与极点曲率锁](results/R940-a-true-free-polar-disk-preserves-the-original-pole-two-jet-when-its-radial-density-starts-at-fourth-order.md)：原未饱和材料半径、F/q新增极点二阶迹为零，径密度从ρ⁴起并含真模数双链；有限核不冒完整变分空间或全局完成。
+
 - [整个两参数矩形的精确闭合与统一紧支肩](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md)：|α|≤.05、|β|≤.06全部有唯一平滑修正；64参块/96512有向角盒、统一Cauchy支撑和原弱座/宏标保护，整球软区共同g仍开放。
 
 - [完整盘高频二变分与单个极点二阶迹给出零缺陷极小判据](results/R940-second-variation-on-one-free-concentric-annulus-forces-zero-entire-disk-defect-at-a-genuine-local-minimum.md)，同时处理全时双盘与有标环面，实际极小的可达性仍开放。
