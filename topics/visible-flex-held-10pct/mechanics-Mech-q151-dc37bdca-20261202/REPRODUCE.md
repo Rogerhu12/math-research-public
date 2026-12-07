@@ -367,3 +367,8 @@ H2软自由295°的`contact_H020_soft_free295_actual_shorter_step_state_and_rema
 H8固定自由50°的`contact_H080_fixed_free50_positive_sources_with_the_two_signed_K36_windows_4f20805d.py`从同一原档的工作矩阵、自然矩阵与受理场互核两宽窗定义。原位置、两垫、六方向、原owner等式及后续半／四分之一半径窗均保留；末级1875×1869控制不变，并输出实际重建值与存值的差。
 
 H8软同步90°的`contact_H080_soft_sync90_correct_two_springs_from_complete_positive_material_sources_4f20805d.py`逐SHA恢复13个原材料成员，651物理坐标、644壳方向和两条行程共同组成646维投影。原x不重复积分；新试步按原真势与13个Armijo步长判断，终态核四源和原面网。三件均保留2×10⁻⁵驻定与2%相邻门。[参数、源文件和官方档](results/source_receipts/public_batch_310_launch_sources_4f20805d.json)
+
+
+### 第311批：从返310°的完整4096源续算
+
+`contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py`从原301官方96027字节ZIP读取实10458字节结果、3606壳梯度及3599投影力。原累计器核算子、source、端点、数组与完整游标，初始剩余块为零。校正沿原自然刚度、实时接触切线、BFGS与13个Armijo步长，固定d=0和七物理行；新x的4096积分、试步方向及已受状态分开保存。主源通过2×10⁻⁵后，才在同一终态读两套2048源及原两面网。所有入口、SHA、归档和执行参数见[311来源](results/source_receipts/public_batch_311_launch_sources_4f20805d.json)。

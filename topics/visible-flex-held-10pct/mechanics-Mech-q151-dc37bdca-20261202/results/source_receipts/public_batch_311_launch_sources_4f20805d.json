@@ -1,0 +1,167 @@
+{
+  "schema": "q151-source-bound-engineering-launch-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 311,
+  "previous_execution": {
+    "run": 47724257271,
+    "source_commit": "a16a27a887ac4454ccf864560bd033e80aad9a77"
+  },
+  "rule_round": 91,
+  "held_controls": 595,
+  "additional_fixed_controls_closed": 21,
+  "additional_primary_quantities_closed": 126,
+  "source_files": [
+    {
+      "path": "scripts/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py",
+      "bytes": 14031,
+      "sha256": "235b4abcd9e688f15ed918947957f23cf55fce538522da67af5319407e4750cc",
+      "git_blob": "60d98e550e1abe77c151a3d4c2b8133aef94bfe9",
+      "source_commit": "0f57c4161b2bddc4f321764207eab7f77434a164"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.json",
+      "bytes": 1469,
+      "sha256": "e75361470f647cd504ac65fd9d3933f32aab92191897481ebb23fcf6f925bad3",
+      "git_blob": "340a1f93b68cb31e8b6eb60c82f76cb7be0d38ed",
+      "source_commit": "0f57c4161b2bddc4f321764207eab7f77434a164"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d_job.json",
+      "bytes": 615,
+      "sha256": "cf10dcfcb1dd9f39a772f41ed084a0a7e093a1951d8cd7d7b6e368ca99234b2d",
+      "git_blob": "4282a180bc3659aca357281aff521d6ab1ceaf6d",
+      "source_commit": "0f57c4161b2bddc4f321764207eab7f77434a164"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 44007,
+      "sha256": "842252d5e02574128d9546a58743abe8ab64baa07bc7eb81822283107ba47599",
+      "git_blob": "5b425a5962d4dade7d1cc64b697fe904512fe302",
+      "source_commit": "91894287fca24a757c80bf0824f2ebb3e4686574"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 44519,
+      "sha256": "77e2bdca64bf20960189a2ba21db5163c13299ffca628d655f2bbf4a838d1bd0",
+      "git_blob": "e65f5e86e5b80cf617085811695f3c799a6782a6",
+      "source_commit": "91894287fca24a757c80bf0824f2ebb3e4686574"
+    },
+    {
+      "path": "scripts/contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.py",
+      "bytes": 14458,
+      "sha256": "3ad1f7d7c222769200ee09b6029d4ea2b36a50ff677a89aa17c27e457879b08b",
+      "git_blob": "1a7f61e76c38ea876e6c38ebc14045900cfbcdbd",
+      "source_commit": "ec6a392e56790da071b4bf8cb15d94b58659cebe"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.json",
+      "bytes": 1931,
+      "sha256": "38132d5c21c22d4757d064a5302fa8a081922ae955d2330f2ed39513e78b4517",
+      "git_blob": "afff3fdfce57569c25664bb71a91c28a977cb83c",
+      "source_commit": "ec6a392e56790da071b4bf8cb15d94b58659cebe"
+    },
+    {
+      "path": "parameters/contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d_job.json",
+      "bytes": 618,
+      "sha256": "88ff3acff8522dc313d5f413c1eb3b8ce94d91f22214671476a24c779a40f1ab",
+      "git_blob": "6195cccfc0e2901aae76c3a60288d144bb78499c",
+      "source_commit": "ec6a392e56790da071b4bf8cb15d94b58659cebe"
+    }
+  ],
+  "execution": {
+    "master": {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 938,
+      "sha256": "7bccfb88778926ff4219ac3f060875f39cfd4d2e47f168fbb54c2334307dee54",
+      "git_blob": "1af9de47db7dd0ee894244cab6639f67d3d5c8e2",
+      "source_commit": "91894287fca24a757c80bf0824f2ebb3e4686574"
+    },
+    "jobs": [
+      "H080-fixed-sync-return310-correct-actual-4096-force-and-compare-final-sources"
+    ],
+    "existing_case_name_limit": 80
+  },
+  "actual_start": {
+    "document": {
+      "path": "results/runs/47704104686/extension-1-contact-H080-sync-return310-two-sources-at-actual-3599-field/output/actual_return310_same_3599_field_independent_material_rules.json",
+      "bytes": 10458,
+      "sha256": "eb4e1e81b1529e7c51c043ac55d4e128073febb6ab78764cfeb77f0568cc5d58",
+      "git_blob": "45b441494904486f829f2bb301dad878018ba3fc",
+      "source_commit": "1ab8bebf3dd596e495bc50930743b29b01b30cd5"
+    },
+    "archive": {
+      "run_id": 47704104686,
+      "job_id": 146254628403,
+      "source_commit": "eda957b463aaff3155c62493f1f2705788ab1ff6",
+      "archive_id": 16017208690,
+      "archive_name": "q151-extension-47704104686-1-contact-H080-sync-return310-two-sources-at-actual-3599-field",
+      "archive_bytes": 96027,
+      "archive_sha256": "37b7daf60c4818520165e598da62826e84762447d7466e8b18c705333b336e0e"
+    },
+    "endpoint": "25c9d34dfbe27b702871f0abce1b62aafcc749b7dbdf1c082bcee959f5218d15",
+    "x": "e8f02862fcae450032435d687302888d224ef31071c7a3260081944619c43410",
+    "operator": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+    "actual_G5_4096_projected_inf": 0.0002790127595686846,
+    "physical_coordinates": 3606,
+    "allowed_directions": 3599,
+    "physical_mean_pose_rows": 7,
+    "complete_old_material_integrals_reused": true,
+    "new_initial_integrations": 0
+  },
+  "scope": {
+    "case": "H150 0.8 mm fixed finger gap, synchronous poles, decreasing to 310 degrees",
+    "fixed_travel_mm": [
+      0,
+      0
+    ],
+    "source_for_actual_new_updates": "G5/4096",
+    "independent_at_the_actual_final_state": [
+      "G5/2048",
+      "G3/2048"
+    ],
+    "final_face_grids": [
+      [
+        48,
+        512
+      ],
+      [
+        96,
+        512
+      ]
+    ],
+    "new_path_controls": 0,
+    "new_displacement_directions": 0
+  },
+  "numerical_limits": {
+    "stationarity": 0.00002,
+    "adjacent_relative": 0.02,
+    "source_acceptance_separate_from_energy_comparison": true,
+    "completion_is_not_acceptance": true
+  },
+  "protections": {
+    "ordinary_text_byte_limit": 100000,
+    "engineering_current_tree_byte_limit": 200000000,
+    "topic_readme_queue_and_research_sessions_untouched": true
+  },
+  "independent_reviews": [
+    "root",
+    "contact_refinement",
+    "pair_finish"
+  ],
+  "rule_sources": [
+    {
+      "path": "results/source_receipts/rules_refresh_round91_original_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "22ff470959d56a67b295c213a507e40f31afc01d4998da79e1939759ddaf2415",
+      "git_blob": "37ece2a294592ad75f8dcc140c7daf29c06847fa",
+      "source_commit": "2ed5e916798a3c2d80b2778df22632598c466e47"
+    },
+    {
+      "path": "results/source_receipts/rules_refresh_round91_artifact_4f20805d.json",
+      "bytes": 2590,
+      "sha256": "9d0ab22b30da8afc1162c654b0e2bee582477f7ca2145b802a2ad7899a7d1aed",
+      "git_blob": "30b68e1eb8bd2b52d0275d6bb5e240e42fed44be",
+      "source_commit": "2ed5e916798a3c2d80b2778df22632598c466e47"
+    }
+  ]
+}
