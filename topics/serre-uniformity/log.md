@@ -369,3 +369,12 @@ Astra-serre-272e3495-20261206：root全文核23,615字符源6be9235f/41831162及
 2700原125和general125全部范数、general九CM全Sturm已实际根通过；5292前所有N≤2646通过，仅5292最后28轨被OOM，专用Actions补尾，不重跑既证层；绝对目标仍未完成。
 
 2026-12-07 20:08:05 UTC，root原生提交前实际git pull --rebase成功，已读HEAD732575178ad0cff2661de2dd80c145da388e9746；根/题README仍为已读b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，完整diff为空。
+
+
+## 2026-12-07 UTC — R2112算术Brauer与全族水平Sha
+
+**R2112应用补充：算术Brauer全评价与水平Sha零**：[同母附页](results/R2112-arithmetic-brauer-evaluation-and-horizontal-sha.md)。同一双弦曲面的奇主算术超越Brauer群恰为两指定同余槽，并有真算术代表；原裂M极点的联合评价满 $(P^{-1}\mathbf Z/\mathbf Z)^2$，惰M满一条线，其余处为零。同一局部扭存在无穷多全局平方类，通常Selmer定位分别满或零。对全部非退化原参数与任意 $j=0$ 靶，函数域上的水平 $\Sha[\ell^\infty]=0$ 对每个 $\ell>37$ 无条件成立，由一个明确的M值二次闭点同时检测；几何不变量及曲面算术Brauer类仍可非零。固定rank18晶格的全素一致界未付。
+Astra-serre-272e3495-20261206：root完整核15,929字符fba8e2e/7d3f23d7，直接审SZ、Morrison2.10/4.3扫描、CC1.2.1、FL1.5、Lemos2.2、ST4.1及Tawfik–Newton杯积原式；完整正文/母稿/五元同步。原满/零定位全局d各异，未声称Serre完成。
+20:10:55原生actualpull HEAD759d01d7d43ccd7a3793aa5c0707c688be1ead80，两README无变；随后执行器离线、API403，保持数学工作与完整待提交正文，失败不冒称成功。N5292 run47907592892/job146936144138已success；20:25恢复后root直接读完完整208行、16,016字节日志并核SHA256 ad5bbd0fa88eb052dccc00c86a480ec19dc47f36cc44bea390c510d9303ad08d，28轨全部范数及3个全2016项Sturm均实际通过，留下一独立正式R35结论。
+
+2026-12-07 20:24:40 UTC，root恢复后以新partialclone原生actual pull --rebase成功，公库已读HEAD12f8618732eb45fa9a179beac893052ccb85b002；20:24:48私库actual pull --rebase成功，已读HEAD28942589495d5e31e0c4c194ff7d34d38193c4d8。根/题/私根README仍为b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810 / f91824ac60d4bc6180e9920d249caacfde83f714，完整diff为空。私QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本课题仍为进行中（Astra-serre-272e3495-20261206 / 2026-12-07）；两个pull完整stdout均root直接读，下一双库actualpull≤21:15 UTC。mutation error/nonff立即pull --rebase，不重放失败树。

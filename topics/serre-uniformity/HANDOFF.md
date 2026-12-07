@@ -2,15 +2,18 @@
 
 ## 会话与完成标准
 
-Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，持续全部原任务。** 仅全部非CM E/Q的绝对异常素界或完整无界异常反例族才完成。根README18条、题README及既有全文已读；root独写正式正文与五元，agents只写notes。完整前交接逐字存[HANDOFF-archive-2026-12-07-through-R1931-prime-reverse.md](HANDOFF-archive-2026-12-07-through-R1931-prime-reverse.md)，内链全部旧档，归档不撤任何结论。本次改写前全文另存[HANDOFF-archive-2026-12-07-through-R2112-double-chord.md](HANDOFF-archive-2026-12-07-through-R2112-double-chord.md)。
+Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，持续全部原任务。** 仅全部非CM E/Q的绝对异常素界或完整无界异常反例族才完成。根README18条、题README及既有全文已读；root独写正式正文与五元，agents只写notes。完整前交接逐字存[HANDOFF-archive-2026-12-07-through-R1931-prime-reverse.md](HANDOFF-archive-2026-12-07-through-R1931-prime-reverse.md)，内链全部旧档，归档不撤任何结论。本轮较早全文另存[HANDOFF-archive-2026-12-07-through-R2112-double-chord.md](HANDOFF-archive-2026-12-07-through-R2112-double-chord.md)。
 
 ## 同步与执行
 
-最近root原生partialclone/actual pull --rebase：2026-12-07 20:04:43 UTC HEADb313ad8a388b876a718f5ddc69fd7667b3b0920f；sparse参数错误后立即20:05:32再pull至06900802726ea732b75bd9c7ace7f3328e612f23，根/题blob差异为空。Actions run47758374113/job146931998438的完整setup至cleanup日志root直接全读：公库20:01:15 HEAD88c3b8db00d7e3db3f224f62e6d6727a1dff0f04，私库20:01:23 HEAD6000efa7f63b2b0d63a7bc23d0acd12367eb3599；三个README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810 / f91824ac60d4bc6180e9920d249caacfde83f714，未变。私QUEUE已核本会话进行中；下一双库actualpull≤20:50 UTC，mutation error/nonff立刻pull --rebase，不重放失败树。
+2026-12-07 20:24:40 UTC，root恢复后以新partialclone原生actual pull --rebase成功，公库已读HEAD12f8618732eb45fa9a179beac893052ccb85b002；20:24:48私库actual pull --rebase成功，已读HEAD28942589495d5e31e0c4c194ff7d34d38193c4d8。根/题/私根README仍为b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810 / f91824ac60d4bc6180e9920d249caacfde83f714，完整diff为空。私QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本课题仍为进行中（Astra-serre-272e3495-20261206 / 2026-12-07）；两个pull完整stdout均root直接读，下一双库actualpull≤21:15 UTC。mutation error/nonff立即pull --rebase，不重放失败树。
 
-每pull比较两README，变则只读diff立刻执行，读过HEAD/blob入记录。token只CLI/env不入文件提交；根LOG不动。单md<100KB、H<10KB、open尽量<30KB。原p扫描DONE含983/run47187329247，不重跑、不扩样；仅固定证明证书可。执行器及V8会分别重置，agents可被中断，检查后显式followup；不因离线停止研究。20:04原生执行与git恢复；此前执行器重置丢失19:44 clone，20:04另建partialclone。不因环境改变停止。
+每pull比较两README，变则只读diff立刻执行，读过HEAD/blob入记录。token只CLI/env不入文件提交；根LOG不动。单md<100KB、H<10KB、open尽量<30KB。原p扫描DONE含983/run47187329247，不重跑、不扩样；仅固定证明证书可。执行器及V8会分别重置，agents可被中断，检查后显式followup；不因离线停止研究。20:04原生恢复，20:10:55再actualpull至759d01d7d43ccd7a3793aa5c0707c688be1ead80，两README空diff。20:13再次离线；20:24原生与20:25 API恢复，双库实际pull及完整待交正文均接续，失败不计actualpull。
 
 ## 最新正式结论
+
+**R2112应用补充：算术Brauer全评价与水平Sha零**：[同母附页](results/R2112-arithmetic-brauer-evaluation-and-horizontal-sha.md)。同一双弦曲面的奇主算术超越Brauer群恰为两指定同余槽，并有真算术代表；原裂M极点的联合评价满 $(P^{-1}\mathbf Z/\mathbf Z)^2$，惰M满一条线，其余处为零。同一局部扭存在无穷多全局平方类，通常Selmer定位分别满或零。对全部非退化原参数与任意 $j=0$ 靶，函数域上的水平 $\Sha[\ell^\infty]=0$ 对每个 $\ell>37$ 无条件成立，由一个明确的M值二次闭点同时检测；几何不变量及曲面算术Brauer类仍可非零。固定rank18晶格的全素一致界未付。
+全文扩展fba8e2e/7d3f23d7已root全读；SZ、Morrison扫描112/115页、Cadoret–Charles1.2.1、FL1.5、Lemos2.2、Saïdi–Tamagawa4.1及杯积原式均核。没有把弱逼近障碍或几何Sha非零换作原p矛盾。
 
 **R2114应用补充：两齐次范数、全层缺失数与首层活动素**：[同母附页](results/R2114-two-homogeneous-cyclotomic-norms-and-the-first-active-layer.md)。在 $3\nmid h_p^-$ 或指定全实域普通类群的反不变商为零条件下，任一空本原层迫原端点深度 $d_0\ge\max(d(x),d(y))$；单浅端点取等号。两原范数的真实消项与曲率给单素幂端每分支至多一空，任多极点给明确缺失数。乘积恒等式补首 $p$ 层：单素幂端或唯一浅极点且余深度差至少二时，每个实际层至少一枚准确阶 $p^t$ 或 $2p^t$ 的原活动素，不限总活动支撑。共同 $2^k$ 根的单素幂端有至少 $\max\{h,(k+2)h-2\}$ 枚；类群假设与任大相容支撑继续保留。
 root完整核6be9235f/41831162的23,615字符；前20,075与最后3,540分段全文核，Dupuy原刊相关全条款直接读。实类群下降显写Gal(E/F)=C₃×C₂后才推指定素完全分裂，未重复错误的一般群交推论。首层辅助2m仅由两原因子恒等式产生，不假定新曲线异常。
@@ -31,9 +34,9 @@ Heegner cf1a2556/8f2d5d21、p类2a97da7、R1931全三余类3b18de8、R2109定向
 ## 已冻结待整合
 
 1. primitive PS c460bdd4/180e2a2a 20,318字符根早已全文审：整个primitive轨、无穷单点、k=0 Jacobi、一般阶条件与density-one p上PS allbut o(p²)。待独立正式附页；不扩到SC，不付全部孤立p。
-2. R35任端点源5105c3c1/35c1dad2数学已核；2700原125轨及general125轨、9个CM的全Sturm均root实际通过。5292全部N≤2646已通过；只余N5292的28轨及3个Sturm2016，在本地mfinit OOM−9，改Actions只补此尾，不重跑已付层。
+2. R35任端点源5105c3c1/35c1dad2数学已核；2700原125轨及general125轨、9个CM的全Sturm均root实际通过。5292全部N≤2646及最后28轨现均已通过；run47907592892/job146936144138完整208行日志root全读并核SHA256 ad5bbd0fa88eb052dccc00c86a480ec19dc47f36cc44bea390c510d9303ad08d，三个零轨全2016项Sturm通过。待下一独立正式结论整合，不重跑已付层。
 3. 双弦源已正式并入，见最新结论，不重做已付局部或几何推导。
-4. 双弦算术Brauer原6,200字符root全审；新fba8e2e49f1f032ba5fb62e9ffdd2f0855f64910/7d3f23d7d8ce3415eab8a7f5b9cc64600d1baf7d共15,929字符待读扩展，含完整局部评价与全ℓ水平Sha零。混合rank18晶格all-prime统一界仍未付。
+4. 双弦Brauer扩展已完整正式，见上；下一步需要同一全局平方类的真正逆消费者，低属多节取迹仍落generic二挠。
 5. CM大小/三下降ce930c61/76e46b5a的37,249字符root未全文；BF2206 Cor2、BT2506.03465v2 Th1.1已核。Nelson混合下降、奇类与Wan2611.29641未全审，不消费。
 
 ## 新文献审核与未闭合量词

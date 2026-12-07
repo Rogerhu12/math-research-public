@@ -227,3 +227,8 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 ### 齐次范数后的剩余立方层
 
 [双范数与首层证明](results/R2114-two-homogeneous-cyclotomic-norms-and-the-first-active-layer.md)已在明确类群条件下支付每层准确阶的首层消费者及缺失数，包含单素幂端和单浅两阶gap的任多极点。仍须处理类群测试不满足、其余相消深度以及全部准确阶已出现的任大支撑；不得删去这些原输入，也不得把条件性活动结论当绝对界。
+
+
+### 算术Brauer与水平Sha后的反向门
+
+[完整证明](results/R2112-arithmetic-brauer-evaluation-and-horizontal-sha.md)已付全极点评价及该全族每个ℓ>37的水平Sha零。仍需同一全球d的点或Selmer非零定位，或变化素数的Brauer统一界；满/零定位分别发生于不同d，不能互相矛盾。

@@ -644,3 +644,8 @@ See [the fixed Gaussian point supplement](R2112-fixed-gaussian-point-at-the-othe
 ## 应用补充：同一水平弦的两满阶类与第三严格方向
 
 完整证明见[双弦附页](R2112-two-sides-of-one-horizontal-chord.md)。原d=2D+S(l³+l⁻³)的两相反M角色通过有理CM三同源进入同一靶；任指定真pole可令两类均满P并独立。负根号纤维有第三满P类，可在原q（惰M时并在p）严格局部零。generic曲线rank0及全部几何Sha不变量恰两槽，但有理特化可能高corank或Sha非零，须另付反向输入。两个固定弦给6/2实单位局部测试；原所有先前正文与附页保持。
+
+
+## 应用补充：算术Brauer代表、局部评价与水平Sha
+
+完整证明见[算术Brauer与水平Sha附页](R2112-arithmetic-brauer-evaluation-and-horizontal-sha.md)。两同余槽都提升为算术Brauer类，原各极点评价及其余处零已完整计算；同一局部扭有Selmer满/零定位的两种无穷纤维族。该等平凡函数域族的水平Sha在全部素数ℓ>37均零，即使不先假定原标记。几何Sha不变量与实际曲面Brauer类不因此消失；逆推原异常点仍须补同一全球d的真实点或Selmer非零定位。
