@@ -32,13 +32,19 @@ def germ_values(row,side,left,right):
 def interiors(xs,a,b):
     return xs[np.searchsorted(xs,a,'right'):np.searchsorted(xs,b,'left')]
 
-def full_part(data,wave,pilot,side,m,N,part,parts):
+def full_part(data,wave,pilot,side,m,N,part,parts,bubbles=None):
     if N<=2*(m+488):raise ValueError('angular grid too short')
     Z=Scalar(data/'meta.json',data/'jets.bin');cs=root_table(N);A=ScalarAngular(Z,N,cs)
-    T=WaveAngular(wave,m,N,cs);nr=len(T.time)-1
+    if bubbles is None:
+        T=WaveAngular(wave,m,N,cs);bubble_hash=None
+    else:
+        from quartic_material_wave import BubbleWave
+        T=BubbleWave(wave,m,N,cs,bubbles)
+        with bubbles.open('rb') as fp:bubble_hash=hashlib.file_digest(fp,'sha256').hexdigest()
+    nr=len(T.time)-1
     info=json.loads(pilot.read_text())['observations'][3+side]
     waveform=hashlib.sha256(wave.read_bytes()).hexdigest()
-    same_trial=(waveform==info['sha256'])
+    same_trial=(bubbles is None and waveform==info['sha256'])
     mpath=data/'metric.ndjson'
     if hashlib.sha256(mpath.read_bytes()).hexdigest()!=info['materialMetricHash']:raise ValueError('wrong directed metric')
     rows=[json.loads(s) for s in mpath.read_text().splitlines()]
@@ -111,15 +117,19 @@ def full_part(data,wave,pilot,side,m,N,part,parts):
             real_intervals+=1
         if (j-start+1)%400==0:
             print(json.dumps(dict(progress=j+1,part=part,side=side,currentPeak=top)),flush=True)
-    return dict(side=side,part=part,parts=parts,cut=m,nodes=N,hash=waveform,steps=nr,
+    result=dict(side=side,part=part,parts=parts,cut=m,nodes=N,hash=waveform,steps=nr,
                 indices=[start,end],times=[float(T.time[start]),float(T.time[end])],
                 subcells=real_intervals,reusedCertifiedSubcells=used,peak=top,peakAt=where,
                 integral=total,southReciprocal=sroot,southSqrt=srough,northSqrt=nrough,northReciprocal=nroot)
+
+    if bubble_hash is not None:result['bubbleHash']=bubble_hash
+    return result
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('data',type=Path);p.add_argument('wave',type=Path)
     p.add_argument('pilot',type=Path);p.add_argument('out',type=Path);p.add_argument('--side',type=int,required=True)
     p.add_argument('--part',type=int,required=True);p.add_argument('--parts',type=int,required=True)
     p.add_argument('--cut',type=int,default=268);p.add_argument('--nodes',type=int,default=2048)
-    a=p.parse_args();q=full_part(a.data,a.wave,a.pilot,a.side,a.cut,a.nodes,a.part,a.parts)
+    p.add_argument('--bubbles',type=Path)
+    a=p.parse_args();q=full_part(a.data,a.wave,a.pilot,a.side,a.cut,a.nodes,a.part,a.parts,a.bubbles)
     a.out.write_text(json.dumps(q,indent=2)+'\n');print(json.dumps(q),flush=True)
