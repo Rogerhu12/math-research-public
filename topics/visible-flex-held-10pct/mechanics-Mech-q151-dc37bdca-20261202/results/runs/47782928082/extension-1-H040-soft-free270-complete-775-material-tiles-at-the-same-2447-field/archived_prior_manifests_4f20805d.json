@@ -1,0 +1,8 @@
+{
+  "source_commit": "900d88e2f356ec451c0499da0ade93bf7d0575be",
+  "retained_current_manifest": "results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2260,
+  "tracked_directory_before_bytes": 199952100,
+  "registry_sha256": "7ef666d24987db4226401b18f1b5072b748e1192bf70ea2e42694d19be7420ef"
+}
