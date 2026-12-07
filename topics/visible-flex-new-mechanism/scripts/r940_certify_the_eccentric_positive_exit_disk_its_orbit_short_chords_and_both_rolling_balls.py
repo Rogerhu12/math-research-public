@@ -95,7 +95,10 @@ def paths(src,dl,du,st,ids,ang,nrad):
                 if nb<48:bad[nb,0]=i;bad[nb,1]=j
                 nb+=1;cnt[3]+=1
     return cnt,bad[:min(nb,48)]
-def main(inp,out,mode):
+def main(inp,out,mode,sector="0",parts="1"):
+    sector,parts=int(sector),int(parts)
+    if not 0<=sector<parts:raise ValueError("angular sector")
+    i0,i1=257*sector//parts,257*(sector+1)//parts
     p=Path(out);p.mkdir(exist_ok=True,parents=True)
     a,nrad,raw=k.recover(inp,32800,25300)
     if np.max(np.abs(a[:,:12]))>=5000000:raise ArithmeticError("integer dot envelope")
@@ -105,8 +108,8 @@ def main(inp,out,mode):
         x,n=a[:,:3],a[:,3:6]
         src=x+k.rounded_div(tag*R*n,S);tar=x-k.rounded_div(tag*R*n,S)
         er=a[:,12]+k.ceildiv(tag*R*a[:,13],S)+2
-        tr,idx=k.tree(tar,er);v,bad=k.query(a,src,tar,er,tr,idx,tag,nrad)
-        report=dict(counts=v.tolist(),open_examples=[(a[i,16:].tolist(),a[j,16:].tolist()) for i,j in bad])
+        tr,idx=k.tree(tar,er);v,bad=k.query(a,src,tar,er,tr,idx,tag,nrad,i0,i1)
+        report=dict(first_angle=i0,exclusive_last_angle=i1,counts=v.tolist(),open_examples=[(a[i,16:].tolist(),a[j,16:].tolist()) for i,j in bad])
     else:
         dl,du=coordinates(a,inp)
         sin_upper=[]
