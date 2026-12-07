@@ -25,11 +25,16 @@
 - [17度的两完整Hecke角色](notes/2026-12-07-the-two-degree-seventeen-hecke-characters-and-the-reflected-weights.md)：真实χ17反射、全部辅助split符号及原双槽gauge。
 - [三个simple central zeros与outside Katz](notes/2026-12-07-three-simple-central-zeros-and-the-reflected-katz-values.md)：固定rankone CM三维簇及逐p非零log；原unary比较另付。
 - [原tame二次系数的任意深端部](notes/2026-12-07-prescribed-ends-of-the-tame-quadratic-coefficient.md)：真实同射线任意残值；不同q的中段仍未匹配。
-- [固定rank2 level11扭与完整Farey式](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)：四斜率、全端点、全部轴、坏11消端及完整divisor卷积；未证无穷p全系数非零。
+- [固定rank2 level11扭与完整Farey式](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)：四斜率、全端点、全部轴、坏11消端及完整divisor卷积；§8证明所有Fourier系数恰为同一新形式乘原标量，未证无穷p全系数非零。
+
+- [原17度三负权矩的单射](notes/2026-12-07-the-three-reflected-degree-seventeen-unit-moments.md)：真实有限向量、共同CM周期与一个K-simple三维簇的点对数给逐p代数线性独立，完整证明登记R1222。
+- [原零质量平面的真实标记导数](notes/2026-12-07-a-nonzero-marked-derivative-through-the-original-zero-mass-plane.md)：全深加法卷积的坐标伸缩导数在整个平面上单射；原值仍可能为简单零。
 
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1222（已证明，中间结果）**　[原17度反射空间的全深负权矩单射](results/R1222-injective-reflected-unit-moments-and-the-original-marked-derivative.md)。完整finite Schwartz向量和经典平方的同位极限接到固定CM三维簇的同一非挠点；AST给三坐标代数线性独立。真实标记导数在原零质量平面上单射，未将切向非零误作原值非零。
 
 - **R1221（已证明，中间结果）**　[原迹的六重对称与固定挠点读数](results/R1221-the-sixfold-symmetry-and-fixed-torsion-readers-of-the-original-trace.md)。真实范数支撑迫n≡1 mod6，pointed模参数和trace给Omega=G_p(x³)omega；小固定挠点轨分别精确读取5、11、17位并含全部尾界，仍缺跨p非零。
 - **R1220（已证明，中间结果）**　[原迹的整古典对数提升与全尾控制](results/R1220-integral-classical-logarithm-lifts-and-controlled-tails-of-the-original-trace.md)。同一实际双单位壳先完成全部算子再作Hasse提升；r≤p−2时目标极阶≤r，任意r有显式N(r)，得到全部坐标的有效衰减。

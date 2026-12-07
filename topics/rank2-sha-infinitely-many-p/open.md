@@ -18,9 +18,9 @@ $
 
 **实际类的双向门已付。** [固定clean CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)已补指定Hsieh-vector $\kappa_{\xi,p}\ne0$ iff 通常Selmer维数2 iff 整个Sha主部有限的专门化证明。其无穷p非零仍缺；不反推原J非零。
 
-**原17度反射输入。** [全Hecke角色](notes/2026-12-07-the-two-degree-seventeen-hecke-characters-and-the-reflected-weights.md)识别χ17 twist及全部好split辅助符号；[固定三个rankone来源](notes/2026-12-07-three-simple-central-zeros-and-the-reflected-katz-values.md)付同一CM三维簇的BDP/AST非零outside值。必须接到原unary负权矩及真实加法卷积；三个平方的非零不供任意二次组合非零。三个monomial的pure connection与actual slopes在同p不成公共仿射关系。
+**原17度反射输入。** [R1222负权矩单射](results/R1222-injective-reflected-unit-moments-and-the-original-marked-derivative.md)已把真实H5的三个负一单位矩接到同一CM三维簇的非挠点：finite向量、同位Katz平方极限及common period均已付，AST给代数线性单射。[实际标记导数](notes/2026-12-07-a-nonzero-marked-derivative-through-the-original-zero-mass-plane.md)在原零质量平面逐p单射，但只断言坐标参数的切向非零。原 $J_{S,p}$ 仍是a=1的值；不能由简单零的导数非零推断该值非零。三个monomial的pure connection与actual slopes在同p不成公共仿射关系。
 
-**非CM完整tame系数。** [原双2同源rank2](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)与[新的固定−47/level11 rank2](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)都有Ota的whole-primary充分门。后者完整Farey全和、加入坏11后的零端点、全部47/q轴和四个divisor卷积系数已付；无穷合格q可以保density-one局部条件。未证的是完整原二次系数对无穷不同p非零。[任意深端部](notes/2026-12-07-prescribed-ends-of-the-tame-quadratic-coefficient.md)可遍历模p^j全部值，但所选q不同，其余中段不相同。
+**非CM完整tame系数。** [原双2同源rank2](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)与[新的固定−47/level11 rank2](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)都有Ota的whole-primary充分门。后者完整Farey全和、加入坏11后的零端点、全部47/q轴和四个divisor卷积系数已付；全部Fourier系数已精确塌到固定level11新形式乘原标量；无穷合格q可以保density-one局部条件。未证的是完整原二次系数对无穷不同p非零。[任意深端部](notes/2026-12-07-prescribed-ends-of-the-tame-quadratic-coefficient.md)可遍历模p^j全部值，但所选q不同，其余中段不相同。
 
 几何实现、尾项、母对象和辅助素数供应的缺口减少了；决定完成标准的横向非消失命题仍未证明。后面的旧路线和估计继续有效，不从本页的新表述撤销。
 

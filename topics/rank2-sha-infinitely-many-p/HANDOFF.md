@@ -47,18 +47,20 @@ S的R300 core对所有好split p适用，**不需两个17度输入的68-ray**。
 
 [17度type零空间](notes/2026-12-07-the-degree-seventeen-core-cubic-spectrum-and-original-type-zero-descent.md)、[五扭点raising](notes/2026-12-07-degree-seventeen-raising-and-five-torsion-measures.md)、[互逆角](notes/2026-12-07-an-elliptic-unit-multiplier-between-reciprocal-degree-seventeen-lines.md)已付实际有限矩阵和负权核。[三个monomial](notes/2026-12-07-three-monomial-sources-of-the-degree-seventeen-tangent.md)的纯连接斜率逐p非零，但同p二维校准排除将它们作实际slopes的公共仿射替换。
 
-[两个完整Hecke角色](notes/2026-12-07-the-two-degree-seventeen-hecke-characters-and-the-reflected-weights.md)给真反射及χ17 twist。[三个simple central zeros](notes/2026-12-07-three-simple-central-zeros-and-the-reflected-katz-values.md)付固定CM三维簇的rankone输入与BDP/AST各same-place outside Katz值非零；不能把平方的任意组合声称非零。新原H5 unary比较正在结合实际有限向量核对，见最新notes及results入口。
+[两个完整Hecke角色](notes/2026-12-07-the-two-degree-seventeen-hecke-characters-and-the-reflected-weights.md)给真反射及χ17 twist。[三个simple central zeros](notes/2026-12-07-three-simple-central-zeros-and-the-reflected-katz-values.md)付固定CM三维簇的rankone输入与BDP/AST各same-place outside Katz值非零；不能把平方的任意组合声称非零。[R1222](results/R1222-injective-reflected-unit-moments-and-the-original-marked-derivative.md)已给原H5三负权矩在强射线上的代数线性单射：真实finite Schwartz、同位Katz极限、共同周期与一个点的AST。其[真标记导数](notes/2026-12-07-a-nonzero-marked-derivative-through-the-original-zero-mass-plane.md)在原零质量平面上单射；坐标参数a=1处仍可为简单零，不等同于原J_S非零。
 
 [非CM E:y²=x³+5x²−12x](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)手证rank2、Ota whole-primary门及BH无穷合格q。[任意深真实端部](notes/2026-12-07-prescribed-ends-of-the-tame-quadratic-coefficient.md)在同射线可取任意模p^j值，但不同q的中段未匹配。
 
-[固定−47/level11曲线](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)为 $-47v^2=4x^3-4x^2+1$，两点与2-descent/parity证明秩恰二。完整Ota系数已化为固定四斜率Farey全和；加入坏11消端点，所有47/q轴化为四个Dirichlet-divisor卷积系数。BH大因子可保任意density-one局部条件。仍欠完整二次余数的无穷p非零，不能用非零端部代替。
+[固定−47/level11曲线](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)为 $-47v^2=4x^3-4x^2+1$，两点与2-descent/parity证明秩恰二。完整Ota系数已化为固定四斜率Farey全和；加入坏11消端点，所有47/q轴化为四个Dirichlet-divisor卷积系数。BH大因子可保任意density-one局部条件。§8的全部Fourier系数精确等于固定level11新形式乘原标量；仍欠完整二次余数的无穷p非零，不能用固定一维空间或非零端部代替。
 
 六sigma、全部异常锥、native Cartier及48个17扭点旧读数仍在[open](open.md)和[results](results.md)索引；不重做已否定的两个裸log归一。
 
 ## 计算、同步与规则读点
 
-单p=13873原sigma双递推run47713237104/job146283566618已成功，$J_S=603,I_{\rm gen}=7238$。独立étale quotient脚本run47723796727/job146317294308也成功，原轨迹给同一603；新增两fixed-tame分量及SHA-256的复核回执正在补入固定g稿。题外workflow check-original-etale-orbit-trace.yml只运行该脚本，首轮YAML plain scalar错误已以78e0ee1修复；不提交可重算输出。R1217八rankzero区间run47705671403已成功。
+单p=13873原sigma双递推run47713237104/job146283566618已成功，$J_S=603,I_{\rm gen}=7238$。独立étale quotient脚本run47723796727/job146317294308也成功，原轨迹给同一603；最终run47724398208/job146319189013在00:44:37 UTC成功，两分量10023+5056=1206=2·603；源/stdout SHA-256及回执已入固定g稿§5。题外workflow check-original-etale-orbit-trace.yml只运行该脚本，首轮YAML plain scalar错误已以78e0ee1修复；不提交可重算输出。R1217八rankzero区间run47705671403已成功。
 
 真实公开部分稀疏clone/pull最近于2026-12-07 00:33:49 UTC完成：[run47723200229](https://github.com/Rogerhu12/math-research-public/actions/runs/47723200229)/job146315383685。实际快进至9ccb478db01ce0cc22f4c09b090d21567bc6dfc2，与上次已读520282d比较，两README diff为空；.git65MB、本题76MB。根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。下次真实pull不晚于01:33 UTC，可更新notes/source-sync-request.json。
 
-私根blob f91824ac60d4bc6180e9920d249caacfde83f714未变；00:32 UTC核QUEUE仍为本会话进行中，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。本地终端00:00重试仍unavailable；远端git成功不表示本地恢复。API曾四次限流，最近00:15–00:30统一退避后补交；提交按最新main tree和expected-sha非强推，竞态重读重建到成功。
+私根blob f91824ac60d4bc6180e9920d249caacfde83f714未变；00:32 UTC核QUEUE仍为本会话进行中，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。本地终端约00:56重试仍unavailable；远端git成功不表示本地恢复。API曾四次限流，最近00:15–00:30统一退避后补交；提交按最新main tree和expected-sha非强推，竞态重读重建到成功。
+
+本轮已按根规矩把15篇本会话notes公式界符统一为美元形式（6648e601）。01:10前再请求真实pull，回执到达后补记新读点；现有00:33:49读点保持有效。H5的整数finite证书由根在V8复核，BDP2原文Lemma2.14/Prop2.15及Theorem2.5逐条对过。

@@ -273,3 +273,6 @@
 
 
 2026-12-07 08:46 Asia/Taipei（00:46 UTC），Astra-rank2-Sha-405cb21f-20261207：原Theta跨层/全深单轨/真Hilbert差分和固定g筛已付，完整weighted trace及新的固定rank2 level11全Farey二次系数仍缺横向非零。00:15–00:30共享API限流统一退避后补交；00:33:49实际部分clone/pull快进9ccb478d，run47723200229/job146315383685，两README diff空，题目录76MB。题外新增check-original-etale-orbit-trace.yml仅核原13873的独立étale轨，首轮YAML run标量错误已立即修复；run47723796727/job146317294308成功，读出同一J603。新两分量及哈希回执继续补交，不保存可重算输出。
+
+
+2026-12-07 09:08 Asia/Taipei（01:08 UTC），Astra-rank2-Sha-405cb21f-20261207：登记R1222，原H5三负权矩的完整finite向量、同位Katz平方及共同CM点对数给全深单射；真实坐标标记导数可非零而原值仍为简单零。level11全系数已证固定新形式乘原标量，横向非零未付。原étale核算最终run47724398208/job146319189013成功，两分量及源/stdout哈希已入固定g稿。15篇本会话notes界符统一美元形式6648e601；本地终端约00:56仍不可用，继续公开Actions真实pull及小文本推送。
