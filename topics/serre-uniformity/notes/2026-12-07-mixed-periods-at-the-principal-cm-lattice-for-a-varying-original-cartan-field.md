@@ -100,3 +100,37 @@ $$
      D\le \ell^4/(\log(2\ell))^{6+\eta},
 $$
 then for $\ell$ sufficiently large (depending only on $\eta>0$), (9) with $P=\ell^2$ and $G\le12$ gives $H_J\gg\ell^2(\log(2\ell))^{1+\eta/2}$. The exact alternative of R2020 bounds $h(J)\le \ell(\ell-1)\log\ell+O(\ell\log\ell)$ if even one nontrivial original rotation is missing. Hence **every nontrivial rotation** occurs on the same marked level-six orbit and its same indicated central $L$-value vanishes. Its rational rank is at least $\ell$; no assertion on the trivial character is needed. The argument also works for fixed $H_\infty/H_J\ge c>0$ and, more generally, for a member $\ell$ of the common-field product whenever $D\le P^2$ and $P^2\sqrt D/(G^2 h_K^2)$ dominates $\ell^2\log(2\ell)$ by an unbounded factor. [R2020, actual degree-wise height alternative](../notes/2026-12-06-the-rational-level-six-cm-neighbors-and-an-all-curves-height-alternative.md). [R2047, prior second-level rank range](../results/R2047-the-cyclotomic-determinant-and-nearly-full-rank-at-a-second-exceptional-level.md).
+
+
+## A second mixed period independent of the archimedean size of the original $j$
+
+One can use the second independent period of $E$ to obtain another inequality, now for every rational $J$ with no archimedean proportion condition:
+$$
+  P^{4/3}D^{1/6}\ \ll\
+        Gh_K\{H_J+\sqrt D+\log(2PGh_K)\}.                    \tag{10}
+$$
+In particular if $D\le P^2$,
+$$
+ H_J\gg\max\left\{P,\frac{P^{4/3}D^{1/6}}{Gh_K}\right\}
+      \gg \max\left\{P,\frac{P^{4/3}}{G D^{1/3}\log(2D)}\right\}.   \tag{11}
+$$
+The single-prime second inequality with $P=p$ and $G\le12$ holds with the same absolute constants for all $D$, since for $D>p^2$ its second term is below $p$. The fixed-CM three-dimensional construction was found in the parallel work on the two marked mixed cubic lines. Here we apply it to the actual maximal-order principal CM lattice and the same original Cartan depths.
+
+Retain the compositum used for (8). In addition to $T:E[P]\to A[P]$ take a Galois-equivariant $u:E[P]\to E[P]$ from the original product Cartan, making its action on the first shortest period divided by $P$ equal to the second reduced period divided by $P$ modulo the lattice. This is possible at every prime-power component because both points are primitive. Write $v_1,v_2$ for this reduced basis of the complex period lattice of $E$ and $v_A$ for the first period of $A$. Form
+$$
+ S_3=(E^2\times A)/\{(x,ux,Tx):x\in E[P]\}.
+$$
+The quotient $\varphi_3$ has degree $P^2$ and the complementary $\rho_3$ satisfying $\rho_3\varphi_3=[P]$ has degree $P^4$. The single actual period $d\varphi_3(v_1/P,v_2/P,v_A/P)$ maps to $(v_1,v_2,v_A)$. The abelian subvariety it generates is all of $S_3$. Indeed its projection on $E^2$ cannot lie in a proper abelian subvariety: as $\operatorname{End}^0 E=\mathbf Q$, such a subvariety would impose a nontrivial rational linear relation on $v_1,v_2$. The projection to $A$ is nonzero. The absence of nonzero homomorphisms between $E$ and $A$ then gives the claim by complete reducibility.
+
+Take the pullback by $\rho_3$ of the product of the three principal polarizations with respective exponents
+$$
+ \lceil y_E^2\rceil,\quad 1,\quad \lceil y_E y_A\rceil.
+$$
+Since $|\Re\tau_E|\le1/2$ and $y_E,y_A\ge\sqrt3/2$, the norm squared of this period is $\asymp y_E$. Its three terms are $\lceil y_E^2\rceil/y_E$, $|\tau_E|^2/y_E$ and $\lceil y_E y_A\rceil/y_A$. The polarization degree is $6P^4\lceil y_E^2\rceil\lceil y_E y_A\rceil$. Thus its cube root divided by the period norm squared is $\gg P^{4/3}y_A^{1/3}\asymp P^{4/3}D^{1/6}$, including when $J$ has arbitrarily large denominator and bounded archimedean absolute value. The dimension-three instance of the same Gaudron–Rémond theorem applies. Its logarithmic term is $O(1+\log(Gh_K)+\log(2y_E))=O(H_J+\log(2Gh_K))$, and $h_F(S_3)\le2h_F(E)+h_F(A)+\log P$. This proves (10). For $D\le P^2$ use R1838, which bounds $H_J\gg P$ without integrality, to absorb the other terms. This proves (11).
+
+There is a useful direct addition to the preceding conclusion on every nontrivial rotation at a second level. Suppose $J$ is **nonintegral** and the original $\ell^2$-image is in a nonsplit normalizer. At a prime $q\mid\operatorname{den}J$ we have $q\ne\ell$ and R2 gives $q\equiv\pm1\bmod\ell$; in particular $q\ge2\ell-1$ since $\ell\pm1$ are even. The true Tate inertia transvection at depth two, after removing the scalar quadratic twist, has coefficient generating $v_q(\operatorname{den}J)\mathbf Z_\ell$. If it were nonzero modulo $\ell^2$, its first nonzero coefficient would be a rank-one nilpotent inside the unramified Cartan as above, an impossibility. Thus
+$$
+ \log\operatorname{den}J\ \ge\ \ell^2\log(2\ell-1)>
+                  \ell(\ell-1)\log\ell.
+$$
+This contradicts the **exact finite-place** bound (3) of R2020 for any missing nontrivial rotation, so for nonintegral $J$ all those rotations occur for **every** $D$ and $\ell>37$. The same argument holds for the smaller exceptional prime $\ell$ of any pair of distinct genuine exceptional primes $\ell<s$, regardless of whether their Cartan fields coincide: $\ell s$ divides the same positive pole valuation and $q\ge2s-1$. No period comparison or asymptotic constant is used in these two nonintegral statements.
