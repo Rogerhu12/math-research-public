@@ -48,3 +48,24 @@ console.log(JSON.stringify({regularClockLength:gate(depth,'23.484'),regularAngul
        physicalPotential:gate(G,'4.975'),completeMeanRemainder:gate(os,'30.874510'),
        meanThreeComponentGrowthExponent:gate(meanExp,'14.806'),
        geometricVariation:gate(meanConst,'36.887'),geometricThreeComponentGrowth:gate(geometric,'235.830')}));
+
+const weak=prod(up('1.724'),sqrt(up('16.012'))), rmax=div(U,dn('.80624'));
+const topA=div(up('7.61'),dn('.627')*sqrtLo(dn('.627'))/U);
+const C1=prod(up('11.5'),sqrt(prod(up('1.38518'),topA)));
+const gain0=['6.646966','2.180194'].map(up),gain1=['6.088851','1.923981'].map(up);
+const rows=[];
+for(const [J,K] of [[1,0],[3072,11],[4096,37],[6144,122],[8192,226],[16384,695],[32768,1688],[65536,3715]]){
+  const j=BigInt(J),k=BigInt(K), H=div(weak,3n*U);
+  let correction=prod(H,C1);
+  if(J>1){
+    const distance=U/j,a=dn('.93179')*(dn('.005')-idiv(U,j))/U;
+    const exponent=a*j-up('.074')*k;
+    const den=2n*a*U/(U+2n*a),amp=div(up('4.08'),distance);
+    const E=prod(amp,prod(sqrt(div((4n*k+2n)*U,den)),div(U,expLo(exponent))));
+    correction=idiv(prod(weak,C1),3n*(k+1n))+prod(H,E);
+  }
+  const cost=prod(sqrt(rmax),sqrt(up('1.38518'))+correction);
+  const four=gain0.flatMap(ls=>gain1.map(rs=>idiv(prod(prod(prod(up('.395062'),ls),rs),cost),3n)));
+  rows.push({J,K,constants:four.map(fmt)});
+}
+console.log(JSON.stringify({opticalGraphImpulse:rows}));
