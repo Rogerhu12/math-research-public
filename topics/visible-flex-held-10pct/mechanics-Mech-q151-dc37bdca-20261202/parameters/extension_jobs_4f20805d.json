@@ -1,19 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "341: receive the actual a90 M17 saddle continuation from its completed archive, and compare the signed same-thickness total, membrane and bending differences against the retained M15 pair without recomputing accepted fields.",
+  "purpose": "342: read the actual a30 M15 common negative section, retained native frame and saved amplitude derivative from the completed original archive; do not infer readiness or recompute accepted sections.",
   "jobs": [
     {
-      "name": "read-a90-M17-resumed-saddle-and-same-thickness-signed-barrier",
-      "script": "read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.py",
+      "name": "read-a30-M15-measured-common-negative-section-and-material-cursors",
+      "script": "read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.py",
       "args": [
         "--out",
         "{out}",
         "--grid-dir",
         "{grid}",
         "--request",
-        "{task}/parameters/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.json",
+        "{task}/parameters/read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.json",
         "--request-sha",
-        "d19e402bcecca8bd29d53b00f575b07a942b7bd82396c069fae943d07fd63022"
+        "dc34662919fb1e6a8dc144fbcdea7b0970e6366a15fbf80e5cb0f8c836b5c6f4"
       ]
     }
   ]

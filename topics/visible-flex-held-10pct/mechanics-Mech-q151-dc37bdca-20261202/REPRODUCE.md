@@ -324,3 +324,13 @@ python scripts/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_fro
 ```
 
 输出`a90_M17_actual_resumed_saddle_and_same_thickness_signed_barrier.json`。仅当原两端受理时列各源的鞍减井三能和相邻空间差；否则输出真实停止记录与游标。中间数组不提交。
+
+## 342. 读取30° M15共母及已存幅值导数
+
+脚本`read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.py`为15943 B／SHA-256 `e33ed9410ddc0fc6d9a599ed5b9ee0b71dfe33d977cbf89c6580cdd2e3e5b9b4`，参数为1226 B／`dc34662919fb1e6a8dc144fbcdea7b0970e6366a15fbf80e5cb0f8c836b5c6f4`。原运行47765862921／job146450828055，源提交`08db5b6bd8442938f697085074155318714608de`，官方归档七字段在参数中。
+
+```sh
+python scripts/read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.py --request parameters/read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.json --request-sha dc34662919fb1e6a8dc144fbcdea7b0970e6366a15fbf80e5cb0f8c836b5c6f4 --grid-dir /tmp/q151-grid-342 --out /tmp/q151-read-342
+```
+
+输出`actual_a30_K81_M15_common_negative_section_and_material_sources.json`。读取全部已存源状态、原H0/D/L和幅值导数身份；只有原G3/G5均完整、固定幅截面正定、反力区间全负且导数确属该终场时，才提供`ready_for_two_roles`。未通过则保留实际游标与停止记录，不能以计算步骤success替代这一字段。
