@@ -36,6 +36,27 @@ P_{\bar\lambda}^{(w)}F=\bar c C(z)A'(z+w)A'(z-w).
 $$
 At $w=0$ the residual polynomials in $x(z)^3$ are $(X-a)^2,(X-a')^2$, while the native residual polynomial is $(X-a)(X-a')$. They are linearly independent since $a\ne a'$. The two transverse traces do not constitute a recovery of the native section by scalar addition.
 
+## The full unramified spherical reading at 7
+
+Fix the split polarization and one of the two neighboring integral lattices. In its configuration model the finite section has the form $\phi(x,y)=1_{\mathbb Z_7^2}(x,y)\,h(y\bmod7)$, with all remaining theta variables treated as coefficient vectors. Indeed the first coordinate has self-dual unit lattice, and the symplectic coefficient of the second has valuation one. Invariance by its integral modulation and translation lattices gives the functions on one residue coordinate. Reversing the polarization interchanges its delta and constant lines. Write $\bar h=7^{-1}\sum_{r\in\mathbb F_7}h(r)$.
+
+For an unramified unitary character $\chi$ of $\mathbb Q_7^\times$ put $\beta=\chi(7)/7$. The map
+$
+T_\chi\phi(g)=\int_{\mathbb Q_7^\times}\phi(g^{-1}t e_1)\chi(t)|t|\,d^\times t,\qquad
+\operatorname{vol}(\mathbb Z_7^\times)=1,
+$
+takes values in the normalized principal series of $\mathrm{SL}_2(\mathbb Q_7)$ with inducing character $\chi$, by direct substitution in its Borel transformation law. After averaging over $\mathrm{SL}_2(\mathbb Z_7)$ its value at 1 equals
+$
+\frac{49}{48}\bar h+\frac{49\beta-1}{48(1-\beta)}h(0).
+$
+For $v_7(t)=0$ the first column modulo 7 is uniform among 48 nonzero vectors. The corresponding average is $(49\bar h-h(0))/48$. For $v_7(t)\ge1$ the averaged value of $\phi$ is $h(0)$, which gives the geometric series $\beta/(1-\beta)$. Both coefficients are nonzero because $|\chi(7)|_{\mathbb C}=1$. This applies to either order of the normalized Satake characters of $\sigma_{a,7}$, taking their quotient.
+
+The two coefficient vectors $\bar h,h(0)$ are independent for the actual $F$. Projecting to the constant or delta line is precisely one of the two magnetic averages above. To compare the residual vectors, descend each in $w$ by its own isogeny. The addition formula gives, on one endpoint,
+$
+cC(z)A(z)^2\sigma(w)^2\,[x(w)-x(\lambda z)]
+$
+and the conjugate expression on the other. Changing from these two isogeny identifications to a common prime-to-seven tensor frame acts on the remaining degree-two $w$-space only. The relative identification preserves its two unit characters: the isogenies commute with $\mu_6$, and the two level-seven endpoint lines have the same unit character (both come from the degree-one sigma line). Thus it scales the $\sigma(w)^2x(w)$ and $\sigma(w)^2$ coordinates separately. The former coordinates $C A^2,C (A')^2$ are linearly independent by their divisors. This proves independence already in the residual tensor space. In particular the full displayed unramified local spherical reading of $F$ is nonzero. A simultaneous global Hecke projection, and then an ordinary toric derivative, are further operations.
+
 ## Literal CM characters and the sign-positive toric line
 
 Write $\psi_{17}$ and $\psi_1$ for the ideals-normalized Hecke characters of $y^2=x^3+17$ and $y^2=x^3+1$ respectively, using the R290 embedding convention. After division by the principal generator $t$, their common 2- and 3-factors are $\omega_2(t)^{-1}s_\delta(t)$ and the additional 17-factor for the former is $(t\bmod17)^{-48}$. Here $s_\delta(t)=\pm1$ is its residue in $\mathbb F_3^\times$, and $\widetilde t$ denotes the multiplicative lift of the reduction at the inert prime 17 with the fixed embedding of its roots of unity. Set
