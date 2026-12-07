@@ -26,7 +26,7 @@ class PolynomialMeridian(Meridian):
     def element(self, stream, l, r):
         width = r-l
         n = self.m+1
-        p = len(self.nodes)
+        p = self.val.shape[1]
         blocks = [[0 for _ in range(p)] for _ in range(p)]
         rhs = [0 for _ in range(p)]
         for node, weight, a, b in zip(self.nodes, self.weights, self.der, self.val):

@@ -84,3 +84,25 @@ has four sequences, each with a little-endian uint16 length followed by
 that many binary64 Fourier coefficients. Half-spectrum truncation is
 charged twice to the corresponding operator error. The full-domain
 sharded calculation uses the same schema.
+
+Run 47927124421 completed all 24 parts. The clock covers the full closed
+annulus. Its 9611 metric intervals produce 9613 parents after the scalar
+moment switches and 9659 accepted time cells. The eight errors in stored
+multiplication-operator norm, maximized over all cells, are bounded by
+$(2.946\,10^{-7},1.493\,10^{-8},3.086\,10^{-7},9.416\,10^{-7},
+2.319\,10^{-8},2.719\,10^{-6},1.903\,10^{-7},.164107)$.
+The last cost is largest near the cutoff. Each archive carries the signed
+centers, its individual accepted row costs and their SHA256 digest.
+
+For a radial polynomial test and trial of degree $p$, split the element at
+all their bank endpoints and at the quadratic control coefficient clock.
+On each intersection the degree of the form integrand is at most $2p+5$,
+including the two metric factors. A Gauss rule of order $p+3$ integrates
+that polynomial in exact arithmetic. The design consumer forms Legendre
+moments through $2p$ and applies them to all endpoint and internal basis
+functions. Its floating-point terminal outputs are numerical diagnostics.
+For the frozen border it uses the earlier enclosed modes $0\ldots96$
+and the new bank above 96. In the dual material norm the upper-frequency
+remainder of a cell with multiplier error $e$ has squared cost at most
+$|I|e^2/(1+9\cdot97^2)$. The lower-frequency component uses the individual
+quadratic coefficient radii on the original clock.
