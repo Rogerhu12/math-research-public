@@ -156,7 +156,7 @@ function determinant(A) {
 }
 const minor=(determinant(rows.map(row=>row.slice(0,5)))%7+7)%7;
 check(minor!==0,"rank");
-console.log(JSON.stringify({origin:origin.map(Number),divisor,rows,minor}));
+if (require.main===module) console.log(JSON.stringify({origin:origin.map(Number),divisor,rows,minor}));
 
 function seventhLog(z) { return rootIndex.get(power(z,720).join(",")); }
 function extendedRow(T) {
@@ -177,4 +177,7 @@ const extendedBase=extendedRow(orbit[0]);
 const extended=indices.map(i=>extendedRow(orbit[i]).map((x,j)=>(x-extendedBase[j]+7)%7));
 const extendedMinor=(determinant(extended.map(row=>row.filter((_,j)=>j!==5)))%7+7)%7;
 check(extendedMinor!==0,"extended rank");
-console.log(JSON.stringify({indices,extended,extendedMinor}));
+if (require.main===module) console.log(JSON.stringify({indices,extended,extendedMinor}));
+
+module.exports={orbit,rotate,leadingProduct,addPoints,negatePoint,pointKey,times,cm,D,P9,
+  elem,mul,add,scale,equal,power,inverse,div,one,zero,check,omega};
