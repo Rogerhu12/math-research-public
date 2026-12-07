@@ -1,0 +1,77 @@
+# Rational sections over every common-power base change of the marked two-point curve
+
+Let $P\ge1$ be an integer prime to $6$. For an indeterminate $z$ set $S=z^2-1$, $D=z^2+1$ and
+$$
+ C_z:\quad y^2=x^3-3S^2x+2DS^2.
+$$
+The two sections are $Q_+=(S,2S)$ and $Q_-=(-S,2zS)$. They are the two marked points of the negative square-contact family after scaling $u/v=z$. For the inclusion $\mathbf Q(z)\hookrightarrow\mathbf Q(t)$, $z=t^P$, one has an equality of groups under base extension,
+$$
+                C_{t^P}(\mathbf Q(t))=C_z(\mathbf Q(z)).
+$$
+The common rank is two, and $Q_+,Q_-$ form a basis after tensoring with $\mathbf Q$. This answers the generic section question for every depth of every original exceptional prime. The rank of an individual specialization over $\mathbf Q$ can exceed the generic rank.
+
+## The fibration over the normalized abscissa
+
+Write $X=x/S$ and $Y=y/S$. The function field of the surface satisfies
+$$
+ Y^2=A(X)t^{2P}-B(X),\qquad
+ A(X)=(X-1)^2(X+2),\qquad B(X)=(X+1)^2(X-2).
+$$
+For $P>1$, the smooth projective generic fiber $H/\mathbf Q(X)$ of this second fibration has genus $P-1$. Let $F_P$ and $B_P$ denote the smooth projective curves
+$$
+  F_P:\ Z^2=T^{2P}-1,\qquad
+  B_P:\ v^P=(s^6-1)/(s^6+1).
+$$
+Both have rational points. Over $\mathbf Q(B_P)$, $H$ becomes the constant curve $F_P$. The formulas are
+$$
+ X=s^2+s^{-2},\qquad t=vT,\qquad
+ Y=(X-1)(s+s^{-1})v^P Z.
+$$
+Indeed $(X-1)(s+s^{-1})=(s^6+1)/s^3$, while $(X+1)(s-s^{-1})=(s^6-1)/s^3$. These identities also give a degree-three morphism defined over $\mathbf Q$,
+$$
+ f:B_P\longrightarrow F_P,\qquad
+ T=1/v,\quad Z=s^3(1-v^P)/v^P.
+$$
+On the product $B_P\times F_P$ its graph maps to $t=1,Y=2$.
+
+The geometric cover $B_P\to\mathbf P^1_X$ has degree $4P$. Over $\mathbf Q(\mu_P)$, its actions on $B_P$ and the corresponding descent actions on the constant $F_P$ are
+$$
+\begin{array}{c|c}
+ (s,v)&(T,Z)\\ \hline
+ (s,\xi v)&(\xi^{-1}T,Z)\quad(\xi\in\mu_P)\\
+ (-s,v)&(T,-Z)\\
+ (1/s,-v)&(-T,-Z).
+\end{array}
+$$
+They fix $X,t,Y$ on the product and $f$ intertwines each pair. The displayed transformations account for the full cover since the function of $s$ has four preimages generically over $X$, and the twelve zeros and poles of the Kummer function of $s$ are simple.
+
+## The Jacobian factor seen from an unramified target at three
+
+Write $J_B=\operatorname{Jac}(B_P)$, $J_F=\operatorname{Jac}(F_P)$. The abelian variety $J_F$ has good reduction at three since the $2P$ roots of its defining polynomial are distinct there. We prove
+$$
+  \operatorname{Hom}_{\mathbf Q}(J_B,J_F)\otimes\mathbf Q
+     = (\operatorname{End}_{\mathbf Q}(J_F)\otimes\mathbf Q)\circ f_* .\tag{1}
+$$
+Work over a sufficiently large unramified extension of $\mathbf Q_3$ containing $\mu_{4P}$, then adjoin $\zeta_3$, put $\pi=\zeta_3-1$ and adjoin $b=\pi^{1/P}$. Denote the last cyclic inertia subgroup by $I_0$, of order $P$. On the $s$-line the twelve branch points consist of four groups $c\mu_3$, $c\in\{1,-1,i,-i\}$. Their centers have distinct reductions and the three pairwise differences within each group have $v_\pi=1$. The main marked component and the four charts $x_c=(s/c-1)/\pi$ therefore separate all marked points. The three reductions on each chart are $0,1,-1$.
+
+On the main component the residue of the Kummer function is $((s^2-1)/(s^2+1))^3$. Its cover is connected since $(3,P)=1$, with four totally ramified points and genus $P-1$. On a numerator chart the Kummer function has vertical valuation $3$ over the field with uniformizer $\pi$. The coordinate $v/b^3$ gives a connected residue cover $y^P=c_0(x_c^3-x_c)$, $c_0\ne0$. On a denominator chart use $1/v$ instead of $v$, with the same conclusion. The three simple branch residues and the pole of order three at infinity give total ramification at all four places, and genus $P-1$ on every tail. The covering node has one preimage on each participating component since the branch index at the joining direction is $P$. Thus the graph has four edges and five vertices and is a tree. The sum of the genera is $5(P-1)=g(B_P)$. For the semistable normalization one may replace the rational Kummer function by $(s^6-1)(s^6+1)^{P-1}$ using the coordinate $v(s^6+1)$. Bouw and Wewers, Theorem 3.4, Proposition 4.5 and Corollary 4.6, apply since $3\nmid P$ and the last ramification index is $P$. Their description of the component equation gives exactly the normalized coordinates used here. [Primary source](https://arxiv.org/pdf/1211.4459#page=14).
+
+The compact-type reduction identifies the rational Tate module away from three with the sum of the five component modules after this extension. A generator $b\mapsto\xi b$ acts trivially on the main component. On each tail it acts as a generator of the covering group, by the exponent $3$ or $-3$ on $\xi$. Its quotient is the rational $x_c$-line, so the corresponding invariant $H^1$ is zero by pullback and trace. The invariant dimension on $H^1(B_P)$ is therefore $2(P-1)$. The good factor $f^*J_F$, of dimension $P-1$, accounts for this entire subspace. The complementary connected kernel of $f_*$ has no invariant in its rational Tate module. A homomorphism from it to $J_F$ induces zero on that module, as the finite $I_0$-action is semisimple and the target is trivial on $I_0$. Faithfulness of the Tate module on homomorphisms and $f_*f^*=[3]$ prove (1).
+
+## The descent-equivariant homomorphisms
+
+For a degree-zero divisor on $H/\mathbf Q(X)$, base change and the explicit trivialization give a rational map $B_P\to J_F$. Properness extends it to a morphism. Its homomorphism on Jacobians is defined over $\mathbf Q$ and commutes with the simultaneous descent actions above. The use of a base point to separate the translation part does not affect this statement about the homomorphism. Under (1), it corresponds to an endomorphism of $J_F$ commuting with $\mu_P$ and $(T,Z)\mapsto(-T,-Z)$. Hyperelliptic involution acts as scalar $-1$, hence this is the centralizer of $(T,Z)\mapsto(\zeta_{2P}T,Z)$, denoted by $\tau$.
+
+The differentials $T^{j-1}dT/Z,\ 1\le j\le P-1$, and their complex conjugates show that on $H^1(F_P)$ each eigenvalue $\zeta_{2P}^j$ other than $1,-1$ occurs exactly once. The centralizer on rational cohomology is therefore $\mathbf Q[\tau]$ of dimension $2P-2$. All of $\mathbf Q[\tau]$ is realized by geometric endomorphisms. Galois sends $\tau$ to $\tau^a$, with $a$ running over all units modulo $2P$. The rational centralizer is spanned by orbit sums of the powers of $\tau$. This uses characteristic-zero averaging and remains valid when different orbit sums satisfy a relation.
+
+Each map $\tau^j f:B_P\to F_P$ defines on $H$ over the splitting field the point $t=\zeta_{2P}^j,\ Y=2$. In particular these are divisors on vertical fibers of the original $t$-fibration. Orbit sums descend to $\mathbf Q$. To read their Jacobian homomorphisms as degree zero, subtract an appropriate rational multiple of a degree-two divisor $t=t_0$ with $t_0\in\mathbf Q$ generic. Its homomorphism is zero because a pair over a specified $T$ is a fiber of the hyperelliptic map, of constant class in $\operatorname{Pic}^2(F_P)$. After subtracting orbit sums and the degree divisor, the remaining map $B_P\to J_F$ has zero homomorphism, so is constant up to multiplication by a nonzero integer. The descent rule for $(-s,v)\mapsto(T,-Z)$ makes this constant a point killed by $2$. Consequently every divisor class on the generic $X$-fiber is spanned over $\mathbf Q$ by restrictions of the stated $t$-vertical divisors. Pullback to the cover loses no classes after tensoring with $\mathbf Q$, by pullback followed by trace.
+
+## Returning to the original generic elliptic curve
+
+Take a smooth projective model resolving the maps to both parameter lines. Restriction to the generic $X$-fiber has kernel generated by divisors on closed fibers of the $X$-map. Indeed a rational function realizing a principal divisor on the generic fiber belongs to the function field of the surface, and subtracting its divisor leaves only vertical components. Rational multiples can be cleared first. Thus when the class of an original section is restricted to the generic $t$-fiber, it belongs to the span of components at constant $X$. This argument also covers exceptional divisors of the resolution. Any such component horizontal over the $t$-line must give a point above the corresponding value of $X$ on the smooth $t$-generic curve.
+
+For a finite value $a$ with $A(a)B(a)\ne0$, the polynomial $A(a)t^{2P}-B(a)$ has only simple zeros over $\overline{\mathbf Q}$. It is not a square in $\overline{\mathbf Q}(t)$. There is then just one horizontal component over this $a$. Its degree-two restriction is the divisor of the two points of a fixed abscissa, linearly equivalent to $2O$. The same statement with degrees multiplied applies to Galois orbits of $a$. Above infinity only $O$ occurs. For $a=1,-2$ one has $Y=\pm2$, and for $a=-1,2$ one has $Y=\pm2t^P$. The horizontal line through $Q_+$ is tangent there and intersects again at $X=-2$ with the same $Y$. The horizontal line through $Q_-$ is tangent there and intersects again at $X=2$. The four abscissae thus contribute precisely the span of $Q_+$ and $Q_-$. This proves the rational rank upper bound of two for every $P>1$.
+
+At $P=1$ the generic $X$-fiber is a conic, so only the degree divisor is needed. The same enumeration works over $\overline{\mathbf Q}$ and gives the span of the two marked rational sections. The original $P=1$ minimal elliptic surface has two fibers of type $I_2$, at $0,\infty$, and two of type IV at $1,-1$. In fact $c_4=144(z^2-1)^2$ and $\Delta=-6912 z^2(z^2-1)^4$. At infinity scale $x,y$ by $z^2,z^3$. The degrees of the short coefficients are at most $4,6$ and the discriminant divisor has degree $12$, so this is a rational elliptic surface with geometric Néron–Severi rank ten. The Shioda–Tate formula gives rank $10-2-2-4=2$. Both marked sections are therefore independent and stay independent after every indicated base change.
+
+Finally let $Q\in C_{t^P}(\mathbf Q(t))$. Rank equality shows that some nonzero multiple of $Q$ descends to $\mathbf Q(t^P)$. On extension of the constants to $\overline{\mathbf Q}$, its translates under the cyclic group of the base change differ from $Q$ by geometric torsion. At a simple root of $t^{2P}=1$ the original elliptic curve has type IV over the characteristic-zero local function field. After the degree-three good extension the generator of inertia acts on torsion via the nontrivial order-three automorphism of the good $j=0$ fiber. Its fixed torsion subgroup has order three since the associated endomorphism $1-\zeta_3$ has degree three. This holds for all torsion orders by smooth proper base change in residue characteristic zero. Hence the global geometric torsion has order at most three. The cyclic group of odd order $P$ acts trivially on this group, whose automorphism group has order at most two. The differences of translates give a homomorphism from a cyclic group of order prime to three to a group of order dividing three and therefore vanish. Thus $Q$ descends to $\overline{\mathbf Q}(t^P)$, and rationality over $\mathbf Q(t)$ gives descent to $\mathbf Q(t^P)$. This proves the asserted integral equality and identifies the exact limit of the generic common-power section construction.
