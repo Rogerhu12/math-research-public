@@ -1,0 +1,8 @@
+{
+  "source": "405b331b84e00b6d1e68e7cd0546b5aa59e2ecca",
+  "source_run": 47780029470,
+  "epsilon": "1/10000",
+  "number_of_sites": 34000,
+  "max_registered_foot_error": "2e-9",
+  "required_native_registration": ".000164"
+}
