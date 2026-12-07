@@ -11,3 +11,5 @@
 2026-12-07 19:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜两原global elliptic-unit系统的整group-ring cup及fixed quadratic Bockstein全文保存；原二阶非零 iff此global C2非零，原比例仍开。根补E8严格Tate/Mellin证书L′>2/35，原usual控制链接R1231/R1249。18:55 native再断、18:58恢复，workspace保留/tmp丢失，待稿均补存workspace与store；继续原Massey及全窗口。
 
 2026-12-07 19:08 UTC 更正 55df1bac。由 $R_n=[\tau^n]A m$ 直接换元，全留数分子为 $mA^n(AB'-A'B)$。原稿少计一个 $A$；负权极限仅给此前已证的一重根，撤回二重根及其额外同余。修正后的负整权角投影保留，526acab5 的中央值平方恒等独立。
+
+2026-12-07 19:35:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1271：登记原两高斯 Kato 单位的完整导子、旧卷积及非零二次单位边界；独立 AFE 及二下降给两曲线所需秩。同张量的 Beilinson–Flach 行列式给同一单位线；定向中央项在两侧相消。继续原二阶杯积的运动变量与严格类比较。

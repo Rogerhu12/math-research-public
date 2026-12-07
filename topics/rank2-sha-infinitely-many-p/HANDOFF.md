@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1270**。此前全部公式、完整审稿和执行史在[截至 R1269 交接](notes/2026-12-07-handoff-through-r1269.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1271**。此前全部公式、完整审稿和执行史在[截至 R1269 交接](notes/2026-12-07-handoff-through-r1269.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -50,3 +50,5 @@ lit正在原BKO全局二阶杯积、Gaussian rank1/rank2两原unit的有向边�
 新已证笔记：`notes/2026-12-07-the-two-original-signed-elliptic-units-and-a-fixed-quadratic-bockstein.md` 给E8/E37³两原系统C_n整相容（无1/p），[t²]inv C=b(1)L8(1)[t²]LE；bunit且L8(1)非零。根补E8严格Mellin证书L′>2/35。固定ε=43+5√74的cyc/ac Bockstein恰一非零，但原C2比例未证。18:55 native断连、18:58恢复，workspace保留/tmp清除；audit平方公式526acab已推；55df1原二重零结论因完整留数漏A而撤回，见该note显著勘误。
 
 **必须保留的更正（19:11 UTC）**：完整R_n=[τ^n]A m的留数是Res m A^n K/B^(n+1)，不是A^(n−1)。55df1双根及依赖它的P(−1)/P′(−1)推论撤回。修正极限只重证全local b(α)=0；526acab完整RVY/Fricke平方与此前R1269/1270不受影响。更正提交9743fcb1（随后更新同步记录再推）。
+
+**R1271（高斯两原单位）**：$C_5$ 解析秩一、$C_{34}$ 秩至少二。原导子 $5\lambda^3,17\lambda^4$ 的有向旧边界及同张量 Beilinson–Flach 行列式投影均给 $13+\sqrt{170}$ 的非零单位线；两侧配对的常数中央项相消。完整运动参数为 $W=[\alpha]Q-[\beta]P$，原二阶非零仍开。[证明](results/R1271-the-two-gaussian-elliptic-units-and-a-nonzero-fixed-boundary.md)。本次原生终端中断，已按根规矩用集成提交小文本。
