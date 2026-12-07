@@ -117,3 +117,5 @@
 - [完整构造/身份](notes/2026-11-28-R767-R768-preloaded-sphere-and-hard-endpoint-obstruction.md)
 - [证明/完整46输入](notes/2026-11-28-run46-compensated-bridge-and-released-whole-caps.md)
 - [完整证明/四支输入](notes/2026-11-28-R769-whole-meridian-and-four-complete-launches.md)
+
+- [R1364补充：单北极与四标的完整E(3)精确minimax](notes/2026-12-07-single-pole-five-mark-material-bound.md)：真同北片五标给更大材料预算，闭合与连续几何仍另付。

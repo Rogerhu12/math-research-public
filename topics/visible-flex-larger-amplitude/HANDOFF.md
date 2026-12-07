@@ -6,15 +6,17 @@
 
 ## 同步与完整历史
 
-两库已真实blob:none部分克隆；私库QUEUE普通CLI提交 `4b44e0c870ee12afb3033e6bdf1956871055b5c0` 已标本会话进行中。根、题与定义README已全读，blob依次 `b9484a599d60e395cafa7258690df32bca330fc2`、`ae89a2f979b9505f32f3c8fe44a30b97d63e249e`、`0fcd0958b4c11d310601a8add083087d6c038b90`；API检查到 `902373eb8e6b5404ce3fc2277f1b27e0a2e965fa` 仍同三blob，API不冒充pull。14:58最后实际原生pull/read后普通push `c16cd9dc37175537d6a478dde8f9067af8d9dcf2` 成功。15:06起宿主502离线，持续重试并用仍可用计算推进；根8/17准许小UTF8 API续存，15:21限流后退避，15:31接口已恢复。每次真实pull后立即读三规差异，至少每小时；非快进立即pull --rebase再推循环，不强推。
+两库已真实blob:none部分克隆；私库QUEUE普通CLI提交 `4b44e0c870ee12afb3033e6bdf1956871055b5c0` 已标本会话进行中。根、题与定义README已全读，blob依次 `b9484a599d60e395cafa7258690df32bca330fc2`、`ae89a2f979b9505f32f3c8fe44a30b97d63e249e`、`0fcd0958b4c11d310601a8add083087d6c038b90`；API检查到 `902373eb8e6b5404ce3fc2277f1b27e0a2e965fa` 仍同三blob，API不冒充pull。14:58最后实际原生pull/read后普通push `c16cd9dc37175537d6a478dde8f9067af8d9dcf2` 成功。15:06–16:20宿主502离线，期间退避并按根8/17小UTF8 API续存；16:20原生恢复但旧shm克隆消失，已从保留的持久helper/日志重建blob:none部分克隆。实际pull/read `b5f2741b27b830039b79c44043f16d96ae1a42e6`，自上次e2b10c37三规差为空；改回普通CLI提交推送。每次真实pull后立即读三规差异，至少每小时；非快进立即pull --rebase再推循环，不强推。
 
 [整理前完整H及全部更早读取链](https://github.com/Rogerhu12/math-research-public/blob/902373eb8e6b5404ce3fc2277f1b27e0a2e965fa/topics/visible-flex-larger-amplitude/HANDOFF.md)保留旧结论、实际输入、行政及未知尾责任。本页只作当前导航，完整证明/原源/参数仍在各正文；[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)的未解项继续，不重做已登记结论。
 
 ## 当前：非镜像两正帽的完整焊接
 
-oscillator以真实强北帽、signed负肩、独立正南帽作同一圈全n/m匹配；原两片采样材料.20424D/CD5.96但整n差+.63/−.50，且候选南迹绕数−2，不能接。真正改变北g后北字C=.06407633631167686、a=.15530364923230427、cut=1.4686704517346918、E=.6400649240635485越到必要绕数+2；四标.61249085，除2max|y|为.21313，尚无闭体D证。旧mirror强帽被其实际高度预算排，只排那些输入。
+oscillator保留真实强北帽、signed负肩和独立正南帽，求同一圈全n/m及一个空间姿态。强北原字C=.06407633631167686、a=.15530364923230427、cut=1.4686704517346918、E=.6400649240635485，必要南绕数+2；未焊全片有限D=2.8738583152仍只是连续D下界。[R1364的单极补充](notes/2026-12-07-single-pole-five-mark-material-bound.md)已完整证明任意反射/平移下五标精确商；实际北片标由.612488提升至.659743，给候选连续D预算3.298715，尚须实物包络。
 
-已重求同一北g的完整正帽spin，和已知analytic场差约2.5e−11，现释放真实北高角模，与南正帽在signed中段作两端分块。偏置同伦到λ=.241293时离散全行3.76e−10，但原物理接口差仍.77476、shape C约3.174；不是λ=1闭合。spatial独立做南m/n/Robin图、整帽world/一姿/真曲率，不把各自相合的单行冒全边匹配。global新增全圈极化能量诊断，仍按其实际g、全尾和曲率前提检验，不能据7模网排所有正帽。
+旧J4偏置同伦到λ=.351018的低阶残差2.70e−10不能代表闭合；真正整角尾44.93，直接collocated-world G26.49/C27.85/位置缝.35659，已登记失败，不重跑原预算。[新完整两帽源与诊断](notes/2026-12-07-two-cap-full-angular-tail-and-cartesian-audit.md)十二源已公开828add20，真实cap曲率改为每径站Cartesian审计，有限D采样补两轴。公共 `47865115063` 从零跑J6完整12try，带全角尾、正hoop及单姿行；λ<1仍保完整偏置，实际物理残差须另验。新五标与逐纬真实Gram/周期约束正在联立，不以轴端或投影代整个面。
+
+spatial独立degree18双峰完整南g在固定非mean n下J7→15真实G降至1.88e−8、C约2.36612，平均n差与位置/框.14767/.47335仍未闭。其完整解析密度/源将公开，原完整北数据由源生成；不是新闭体。global全圈能量诊断按真实g、全尾和曲率前提应用，R472允许直径与两端offset各用不同中心，但必须在同一真正焊合闭面验证。
 
 [R1392](results/R1392-embedded-umbilic-overhanging-caps-and-a-same-metric-twofold-family.md)已完整证明并公开：任偶k≥4、P>0、|p|<1、0<KP²<1−p²有整正极盘；当前4重盒全盘嵌入、C<1.31且共同中心支持>.96。真局部全正n图配cos2极差非零导数，给同一个g的D2破4重、脐极、真实像变光滑帽族。根独读R371局部逆及全部证明，冷源320/640独验。它是可调整的真实接收输入，仍须南北全圈n/m、一个共同姿态及整闭管。纯相位重标仍同像；完整全闭返回未解。
 
@@ -38,4 +40,6 @@ R1377同a072ec已证闭宏幅/像变/全时reach，Gram仍.003807。R1381精确�
 
 [派生数据retirement全文](notes/2026-12-07-generated-actions-retirement.md)保留全部原输入/源/重算/逐字恢复及旧未知责任；本轮未退Run100/136等未知尾数据，Run39仍科学输入。结果索引按根8改为每项一行，原109链接及所有证明/源保持，固定旧全文可追；没有删log。Run73等未知尾、p12缺源、R1353空号/R1362预留沿旧H/GAPS继续。
 
-最近实际原生read `e2b10c37b5fcb9adbf5aa2f316cce188e991a1f4`；本轮此前实际pull读 `48543ac9bb6c158f83c57cd318d532c8d0aec2d5`、`0a15dedccb64e2251e3f653d28538525c608ab6d`、`59aceacfa718a709b32fe270c4f4d181432f4517`，即时三规差均空。固定三阶CI实read `43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc`；脚图两格实read `15334995795d64adec57efce466e35dfeab70823`；宏J9实read `01448366af4afb8de9ec75ae526df643a6b7674c`，三规均空。其余全部实际读提交见上方固定H读取链。恢复原生后先pull并检查差异，随后补交仍未落main的完整双帽源/新证明，不能把API读冒实际pull。
+最近实际原生read `e2b10c37b5fcb9adbf5aa2f316cce188e991a1f4`；本轮此前实际pull读 `48543ac9bb6c158f83c57cd318d532c8d0aec2d5`、`0a15dedccb64e2251e3f653d28538525c608ab6d`、`59aceacfa718a709b32fe270c4f4d181432f4517`，即时三规差均空。固定三阶CI实read `43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc`；脚图两格实read `15334995795d64adec57efce466e35dfeab70823`；宏J9/J13首读 `01448366af4afb8de9ec75ae526df643a6b7674c`，J13于15:53实际再pull/read `2cb464974f087645aea2b87a100b01c420634e09`，已读完整日志即时三规差空。其余全部实际读提交见上方固定H读取链。双帽十二源已落main；继续全物理返回、同g精化与整闭几何，不把API读冒实际pull。
+
+恢复后实际pull/read（每次立即比较三规）：`82584220837816a02ab54ee3a03e1eb2d113c0a4`。
