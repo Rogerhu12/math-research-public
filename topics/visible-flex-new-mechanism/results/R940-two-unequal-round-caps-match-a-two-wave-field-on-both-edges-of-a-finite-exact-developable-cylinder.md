@@ -69,3 +69,20 @@ For the first law all angles, all widths and every $0\le a_*\le.016$ have $J>.39
 For the second law the continuous amplitude intervals $[0,.016]$, $[0,.030]$, $[0,.045]$, $[0,.060]$ have lower $J$ bounds $.74812,.62686,.57348,.55042$ and upper curvature bounds $1.71566,1.95399,2.27346,2.64096$. At $.06$ the local focal estimate permits radius $.37$, greater than $.1D_0$. This assertion concerns the central cylinder's curvature. Ordered nonlocal normal balls on a completed surface and a nonlinear solution for each attached cap require separate verification.
 
 [Exact interval source](../scripts/r940_certify_two_unequal_round_caps_two_mixed_shoulders_and_a_finite_isometric_cylinder.js)
+
+## Two full cap fits with both signs of the focal constraint
+
+The finite experiment attached both actual shoulders and positive caps to their respective moving cylinder edges. It fixed the measured material value and first two meridional derivatives at each seam with a quintic Hermite extension, and used regular polar Cartesian angular powers and quintic radial splines for the remaining variables. Each fit used all three material Gram components and the positive part of the largest eigenvalue of both signed second forms minus $(1/.35)I_F$. The position basis and fixed seam lifts define each complete field; the two sides are independent conditional on the same entire cylinder.
+
+| Cylinder height amplitude | Fine north Gram error | Fine south Gram error | Fine north maximum absolute curvature | Fine south maximum absolute curvature |
+|---:|---:|---:|---:|---:|
+| 0.0005 | 0.0004869150 | 0.00003047019 | 1.434126 | 1.428431 |
+| 0.002 | 0.002021430 | 0.0002681307 | 1.491468 | 1.468522 |
+| 0.008 | 0.01038400 | 0.007867406 | 1.674720 | 1.594498 |
+| 0.016 | 0.02719508 | 0.03859052 | 1.861106 | 2.990075 |
+| 0.035 | 0.07154794 | 0.1578189 | 2.378914 | 3.525092 |
+| 0.06 | 0.1124630 | 0.3002568 | 2.922870 | 4.365248 |
+
+Each error is the largest absolute relative Gram eigenvalue deviation on the independent grid. The stored numerical lift uses a periodic cubic interpolation and Fourier evaluation of the implicit material inverse. Its reported discarded-coefficient sum only accounts for the finite Fourier truncation; numerical interpolation has its own discretization error. The continuous cylinder definition and its interval proof above do not use this numerical lift.
+
+[Physical cap source](../scripts/r940_fit_both_complete_unequal_positive_caps_to_the_actual_edges_of_the_finite_developable_cylinder.py) · [Run 47730883166, job 146339731614, all 24 physical fields and both complete rim jets](https://github.com/Rogerhu12/math-research-public/actions/runs/47730883166/artifacts/16021787141). Archive size 20,028,637 bytes, SHA-256 `2796252f22d7b013033e60fe68c1ee7b1e13f1e4f7e1e6aadf0f18397131910e`.
