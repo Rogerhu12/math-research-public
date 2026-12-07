@@ -1,0 +1,71 @@
+name: Reproduce complete angular-Jacobi shoulder and positive-cap diagnostics
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-angular-jacobi.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_moment.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_audit.js'
+permissions:
+  contents: read
+jobs:
+  complete-angular-jacobi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_moment.js
+            /topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_audit.js
+            /topics/visible-flex-larger-amplitude/computations/r1304_round_port.js
+            /topics/visible-flex-larger-amplitude/computations/r1381_sphere_mixed.js
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/angular-jacobi"
+          git fetch --filter=blob:none --depth=1 origin 2cfb8891e71df41ff8c516a995278fd33977eaf0
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/angular-jacobi/read-commit.txt"
+          git diff 2cfb8891e71df41ff8c516a995278fd33977eaf0 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/angular-jacobi/rules.diff"
+          test ! -s "$RUNNER_TEMP/angular-jacobi/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/angular-jacobi/source-commit.txt"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Authenticate whole sources and audit actual-coordinate curvature
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          test "$(git hash-object larger_angular_jacobi_moment.js)" = 9e95a844580fab7ba9bb5ed39ac48153977f46f7
+          test "$(git hash-object larger_angular_jacobi_audit.js)" = f3f0a2566dc1b3e151095dbd43e4d78c292ca461
+          test "$(git hash-object r1304_round_port.js)" = d324442220f44329012845c3d7ea073c26303b58
+          test "$(git hash-object r1381_sphere_mixed.js)" = d430031dcdd1614f21db819d7e774a791b27ba7e
+          node --version | tee "$RUNNER_TEMP/angular-jacobi/node-version.txt"
+          sha256sum larger_angular_jacobi_moment.js larger_angular_jacobi_audit.js r1304_round_port.js r1381_sphere_mixed.js | tee "$RUNNER_TEMP/angular-jacobi/source-sha256.txt"
+          node larger_angular_jacobi_audit.js larger_angular_jacobi_moment.js | tee "$RUNNER_TEMP/angular-jacobi/elliptical-cylinder.json"
+      - name: Run literal cold diagnostics and a bounded full design search
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          node "$p/larger_angular_jacobi_moment.js" "$p/r1304_round_port.js" "$p/r1381_sphere_mixed.js" canonical_scaled 3 24 4 3 129 0 - 129 | tee "$RUNNER_TEMP/angular-jacobi/narrow-cold.json"
+          node "$p/larger_angular_jacobi_moment.js" "$p/r1304_round_port.js" "$p/r1381_sphere_mixed.js" wide_scaled 3 24 4 3 385 0 - 129 | tee "$RUNNER_TEMP/angular-jacobi/wide-cold.json"
+          node "$p/larger_angular_jacobi_moment.js" "$p/r1304_round_port.js" "$p/r1381_sphere_mixed.js" wide_scaled 3 36 5 5 385 20 - 129 | tee "$RUNNER_TEMP/angular-jacobi/wide-design.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-angular-jacobi-diagnostics
+          path: ${{ runner.temp }}/angular-jacobi/
+          if-no-files-found: warn
