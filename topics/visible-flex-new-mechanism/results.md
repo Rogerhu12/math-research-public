@@ -61,3 +61,5 @@
 - [Every actual nonreal hard-disk pair passes the full initial-sphere chord test throughout the prescribed motion](results/R940-the-entire-smooth-nonreal-initial-sphere-passes-the-necessary-intrinsic-length-test-for-every-hard-disk-material-pair-through-the-whole-motion.md)
 
 - [A whole Cartesian directional extension keeps the protected disk, initial embedding and a uniform intrinsic Lipschitz bound](results/R940-directional-mcshane-envelopes-on-the-fixed-nonreal-sphere-extend-the-entire-moving-hard-disk-and-preserve-the-complete-initial-embedding.md)
+
+- [固定仿射缩放与全闭等距族](results/R940-a-fixed-affine-rescaling-preserves-a-genuine-closed-isometric-motion-only-when-it-is-a-similarity.md)。原族和缩放后的族各自严格定度量且原运动非刚，则缩放必为相似。近期完整 1ppm 环面在任固定共转仿射像上另有真实材料幅上界 $.05075D_0$。
