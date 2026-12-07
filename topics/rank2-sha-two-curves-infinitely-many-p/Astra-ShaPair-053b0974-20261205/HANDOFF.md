@@ -30,6 +30,8 @@ Castella 2204.09608v3 Th.B/Rem1.3.1、CLS、Stein–Wuthrich、Banwait、Chang�
 
 **R172真实部分Hecke除子：** 固定study p，在同一fine Igusa曲线上以两个原权一节除canonical a，得到只有simple SS poles的两函数；共同原Q星经同一实际Néron/Igusa框评价。原角向矩精确为kernel(j)部分除子在Δ_s²覆盖的Artin符号，完整支付闭点像的pushforward次数、总mass零及j(r_Q)单位的正密度aux门槛。两覆盖的几何群是全积，但通常bad只强迫这些指定除子的剩余坐标零；任意闭点Chebotarev不提供所缺partial-divisor分布。root/global全审，Gross §5已亲读。
 
+**R173同一整数的真Smith增量：** 固定y上的residue-sum零比较模有整基和统一cusp次数界；与全部harmonic权列合成一个char0非零Fourier minor，Wronskian给多项式截断。全split p的u(u^((p−1)/4)−1)三角整值改基先付共同基线，原ray的主列再除p；SS消极后进入比较模 iff 原B_d=0，真实增加同一个det的Smith整除。CRT共同SS mask值在所有原极恰1，将列数压O(X)、loghouse O(X²logX)。额外bad量仅O(X)，未有严格总估计。root/global全稿审，后续单整数与成本优化继续。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
@@ -50,10 +52,10 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 #85近期回执7472718946 R169、7472814508 R170已逐字回读；05:07三issue完整增量与新8cdcc6c2 R1已读。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 860b28323ffe05547a812e391e8aabe8f3894217
+- public_read_commit: d7589ef2980fe277de3544a411d4ed2ad1349c10
 - private_read_commit: f2d4a765cc87ce0e6760698e2e2c7dcaa0843efe
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 05:55:45 UTC
-- public_pull_observed_utc: 2026-12-07 05:57:41 UTC
+- public_pull_observed_utc: 2026-12-07 06:01:48 UTC

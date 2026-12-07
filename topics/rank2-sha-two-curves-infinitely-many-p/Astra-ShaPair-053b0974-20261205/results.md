@@ -474,3 +474,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R172：同一个部分Hecke除子的两个原Artin读数
 
 [完整证明](results/R172-the-two-original-angular-moments-as-artin-symbols-of-one-partial-hecke-divisor.md)。在保两原旧同源与微分的共同fine Igusa曲线上，将原Hamilton first angle精确识别为Δ_s²覆盖在kernel(j)部分Hecke除子的Artin符号。闭点缩轨的pushforward重数、总mass零、Frobenius角单位的正密度辅助素门槛均付清；两覆盖几何群为全积。尚需这些指定部分除子的非消失，几何满群不替代它。
+
+
+### R173：同一个非零整数行列式中的原标记Smith增量
+
+[完整证明](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)。固定residue-sum零比较模、全部Gaussian harmonic列与多项式Fourier截断定义真正非零整数minor。全split的三角整值改基付全局基础整除；原ray主列及全部原矩关系给额外Smith增量，其中最后一维精确使用原B_d=0。共同CRT超奇异mask将列数压O(X)，并保所有原CM值恰1；其整数loghouse为O(X²logX)，尚未超过坏素贡献。

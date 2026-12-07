@@ -358,3 +358,8 @@ R171已用固定Legendre多项式及固定CM坐标环adjugate，使全部原极�
 ## 特定部分Hecke除子的原Artin坐标
 
 [R172](results/R172-the-two-original-angular-moments-as-artin-symbols-of-one-partial-hecke-divisor.md)的两覆盖在固定study p有全几何积群，且原通常bad蕴涵所有适用kernel(j)部分Hecke除子的两个剩余Artin坐标为零。它们的第一层投影由全星mass零恒消失。必须证明这些实际部分除子在剩余坐标的供给；任意闭点的Chebotarev、整个点集的Zariski密度和任意除子的满群都没有给出该结论。
+
+
+## 同一整数中的原零读数已经进入Smith关系
+
+[R173](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)给出真正共同非零det以及完整列关系；原B_d=0确实增加其整除，不能再仅视为各p无关的局部零块。全split基础整除与height都在同一leading量级，原bad额外量为O(X)。须控制基础整除后的真实剩余商或建立收益超过成本的共同标量，不能仅相减两个含未知常数的O界。

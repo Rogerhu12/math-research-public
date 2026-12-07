@@ -321,3 +321,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Built both original framed weight-one functions on one Igusa curve and identified the actual Hamilton moments with the two Artin symbols of the same partial divisor.
 - Proved the auxiliary Frobenius-angle unit gate and full geometric product monodromy, retaining all closed-label pushforward multiplicities; root/global audited the full proof and Gross's published geometry.
 - Both fresh native partial clones and pulls succeeded with unchanged rules. Continue the distribution of these specified divisors and genuine cross-prime integer bounds.
+
+
+### 2026-12-07 06:00:10 UTC — An actual common Smith relation from the original residue
+- Constructed the fixed integral comparison module, a nonzero mixed-weight Fourier minor and a polynomial row cutoff by an elementary modular Wronskian.
+- Proved universal split-prime column division and an additional same-matrix kernel vector exactly when the original residue vanishes; a simultaneous CRT mask reduces the matrix size while preserving every original mark.
+- Root/global audited the full canonical proof. The divisibility and height comparison still lacks a strict inequality; continue the common scalar and full precision costs.
