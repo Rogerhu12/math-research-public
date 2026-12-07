@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1300。此前原公式、执行史及完整交接逐字保存在[截至 R1299 的交接](notes/2026-12-07-handoff-through-r1299.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1301。此前原公式、执行史及完整交接逐字保存在[截至 R1300 的交接](notes/2026-12-07-handoff-through-r1300.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -15,18 +15,6 @@ R1276 的 $Q(s)$ 与倒数变换各给 248 非挠点且两组不交。R1277 由�
 ## 完整二阶类
 
 R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278 对两个秩二模型给真实惰性混合高度与 signed 二阶数门；R1279 保留 Weil 纤维的运动系数与逆圆分扭。R1280–R1285 的原立方杯积、固定域模单位及 Bianchi 读数见逐字归档；固定供体非零仍须转到原 signed 投影。
-
-## R1294 真正立方角导数在经典半斜率投影的读取
-
-原四元数角对数经两条真正权一分支及旧 Euler 因子进入近过收敛权二源。归一化的半斜率迫使其在零次滤过并由 Coleman 经典性给出原一阶矩在两根的独立读取。固定 CM 裂分下的无穷素数非零尚开。[完整证明](results/R1294-the-original-cubic-angular-logarithm-in-a-classical-half-slope-projection.md)。
-
-## R1295 第二准典范壳上的两个原 Heegner 系数
-
-源曲线的严格 tame 坐标和完整旧投影给首次野分支的两个积分系数。分子的一次系数模 $p$ 恒零，第二个系数等于原整导数、参考首项及弱分歧单位之积。参考首项由固定点 $P_0$ 的椭圆对数读取；第二个系数模 $p$ 非零足以得整个通常主部有限，尚待无穷素数非零。[完整证明](results/R1295-the-two-genuine-heegner-jets-in-the-second-quasi-canonical-shell.md)。
-
-## R1296 整 Heegner 比值在整个带标记形变圆盘上的正权和反向权读数
-
-原两组奇层整点的关系延至整个带标记形变圆盘。固定代数 Gauss–Manin 初值给两列正权系数，商精确读出 $F(b^{k(p+1)}-1)$。Ax–Schanuel 给每个所需同余类无穷多个非零参考系数，局部极限恢复 $F'(0)$ 与零点阶数。第一壳反向坐标在 $p+1$ 整除权时两原系数都为零。跨素数非消失仍开。[完整证明](results/R1296-the-canonical-and-opposite-weight-readings-of-the-original-integral-heegner-quotient.md)。
 
 ## R1297 原 dyadic 环上的一次固定权相对切向
 
@@ -44,14 +32,14 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 在 7 与 331 的完整非对角邻点迹上保留原旧角色和各自的 Hecke 特征值。331 处参考系数有单零点，修正后的增广商正比于原 $F'(0)$。两张原模参数映射的全部正权系数不能由有限指数多项式相互转换；单个导数的横向非消失仍开。[完整证明](results/R1300-two-fixed-split-heegner-traces-and-independence-of-all-exponential-polynomial-multipliers.md)。
 
+## R1301 一个最高 Hasse 极读取原立方导数
+
+完整 dyadic harmonic 的整提升与对偶化迹给单极的整估值。原导数的第一位等于全部超奇点的最高极系数有序和，保留 [p+1]、分歧和原 Néron 归一。[完整证明](results/R1301-the-original-cubic-derivative-in-a-single-supersingular-hasse-pole.md)。
+
 ## 最近实际同步
 
-此前完整状态及历次同步的回执逐字保存于[截至 R1299 的交接](notes/2026-12-07-handoff-through-r1299.md)。
-
-补充实际同步：2026-12-07 23:13:49 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
-
-补充实际同步：2026-12-07 23:15:59 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **9a062c13517f1725cf58b1ceee52d0348a20d7bd**，相对eda51b0c两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 23:19:13 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **4b93229acf4f1267512b7cec0ccc9fd602089a17**，相对9a062c13两README diff空。非快进时立即rebase重试。
+先前实际同步的完整逐次回执见页首归档。
 
 补充实际同步：2026-12-07 23:19:23 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d70a0b94e1f8dabf894a119d20359f3656ad1a71**，相对4b93229a两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:25:07 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **8e4a4862bd817ef901039f0af910271f655fa63e**，相对d70a0b94两README diff空。非快进时立即rebase重试。
