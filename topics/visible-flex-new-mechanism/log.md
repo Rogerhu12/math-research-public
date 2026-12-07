@@ -143,3 +143,8 @@
 - 新自由环模c6e02952/22e88f50含真Q与λ双链/两端重锁；47892026718原全场/参数过、空间末门略超保失败；只新空间步47894560085过原门，正文3d70f92a。511参恢复实际末场接四帽+真c，47897502656/J146903930116仍科学段。
 - 课题外workflow：actual-dual-partial-pull-continuation.yml于18:10实双pull成功后退旧；自由环模审计host仅续未过空间门；actual-joint-sphere-free-modulus-and-caps.yml新短host接真末场，旧job保留。23:00前续320min双pull；19:30实pull/双README不变。
 - 18:38及19:28执行缓存中断均从提交/本轮文本恢复；App#42末40319:18:28、root唯一19:31:10恢复，native/数学持续。H归档0188d8b5、更新8d24158f，open/index续真实缺口；global纠正panel非同K，走原保护slab并核惯量双时；二Γ交root，exact真Hodge法图、cap新贯通带/lens初形继续。
+
+- 2026-12-07 20:41 UTC／Astra-new-mechanism-4fe8b2c7-20261202：原47897502656实返8新接受/33锥，完整g .667289→.299908/maxlog .511199→.262294，全有限几何与物/球图面过；cc4f0dd7/f279ffac记录art16099297713，累计16步成唯一parent；末试步撞真帽32阶精度门，继续提阶不降阈。
+- 2026-12-07 20:41 UTC／同会话：两闭腰审计47906565718全门过，ca69729a保art16097782543；最初YAML零jobs和131中央墙误读均在科研前失败，修复后原物注册9.318e−14/硬g1.133e−14/全参数FD2.953e−9。根已对读旧nonanalytic肩论证，不重登记旧结论。
+- 2026-12-07 20:41 UTC／同会话：新增根外host actual-six-hard-shape-parameters-joint-sphere.yml 35d7157a，仅触新配置0ff7fcb8；513参源7c2b1e5f/bbd7ac33从16步末场保全工作约束，加入过审两腰参并把正帽阶48/ray25，原残差1e−10门保留；先读唯一原run。
+- 2026-12-07 20:41 UTC／同会话：App43全员退避后20:33:12唯一探恢复，双README未变；native20:30:57真双pull public39893e2e/private9a95154d，QUEUE本会话进行中。H旧全文归档再压缩，持续跟踪exact新T²整体度量、cap长口真实相交反例/短窄口修复和global全局必要条件；未完成不停。
