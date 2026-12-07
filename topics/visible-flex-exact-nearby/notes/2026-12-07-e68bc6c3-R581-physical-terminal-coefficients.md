@@ -106,3 +106,20 @@ and the new bank above 96. In the dual material norm the upper-frequency
 remainder of a cell with multiplier error $e$ has squared cost at most
 $|I|e^2/(1+9\cdot97^2)$. The lower-frequency component uses the individual
 quadratic coefficient radii on the original clock.
+
+### Local refinement of the frozen column
+
+Write σ=.002, let κ_σ be the mass-one density proportional to (1−(s/σ)^2)^8 on its support, and set S(x)=(κ_σ*x_+)(x). A nodal linear spline convolved with this density equals the original spline plus the sum of its slope jumps times S(−|t−t_i|). The added function vanishes when |t−t_i|≥σ. Inside its support put u=(1−|t−t_i|/σ)/2. Substitution in the integral of the positive part gives
+
+\[
+ S(-|t-t_i|)=437580\,\sigma u^{10}\sum_{j=0}^8
+ \frac{(-1)^j{8\choose j}u^j}{(9+j)(10+j)}.
+\]
+
+The source splits only rejected old eighth-column cells at the spline knots, their two σ-translates and the smooth cutoff endpoints. It evaluates this polynomial with cubic time models and directed remainders, retaining each unchanged accepted old row. At a rounded support endpoint the discarded or extended polynomial on a length below 1e-14 contributes below 1e-104 per unit jump. At real time the fourth derivative of tanh is (16T−24T^3)(1−T^2), T=tanh x, and has absolute value at most 16. The ordinary scalar Taylor remainder thus contributes (16/24)|ΔH|^4. Multiplication by the original radial cutoff and by the actual positive field factor yields four time coefficients for the Fourier calculation.
+
+Use the normalized 4096-point angular scalar product. The discrete Fourier transform preserves that norm before restriction to physical modes 97 through 354. Consequently each time row with angular pointwise error e costs at most e in the angular normalized L² norm, in addition to the transform error and the analytic alias bound already included in the reported row radius. If ℓ_i are the time lengths, the high part of the residual has material H¹ dual norm bounded by
+\[
+ (1+9\cdot97^2)^{-1/2}\sqrt{\sum_i \ell_i e_i^2}.
+\]
+The original signed quadratic stream still supplies modes 0 through 96. This construction changes only the frozen column. Its binary tape starts with `KWB09701` and stores the endpoints and Euclidean remainder followed by four Fourier arrays. All terminal computations with these centers still require separate spatial and radial error control.

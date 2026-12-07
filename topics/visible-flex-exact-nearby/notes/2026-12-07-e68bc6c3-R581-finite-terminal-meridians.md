@@ -44,3 +44,28 @@ For a direct implementation write \(y_+'=A y_++B y_-+f_+\), \(y_-'=C_1y_++D_1y_-
 For an accumulated gauge \(G y_++b\) propagate \(G'=-G(A+BS),\ b'=-G(Bd+f_+)\) between any direct gauge contributions. Include left and right wing Dirichlet and forced solutions when evaluating each gauge; equivalently evaluate both original linear functionals on the reconstructed global field. At the right let \(R=(K_R+iI)(K_R-iI)^{-1}\). The first 355 rows of the closing matrix are \((S(c)-R)y_+(c)\) plus the two *actual* parameter mismatch columns. Append both gauge rows and their two responses. Its unknowns are \(y_+(c),16\dot\eta,\dot\kappa\). Physical normalization of the right row uses the invertible factor \(I-R\) just estimated.
 
 For completeness, arbitrary weak loads admit the same elimination: extend the two wing traces, solve their coercive zero-trace problems, and represent a central bounded \(H^1\) functional by the integral against \(v,v'\) of two \(L^2\) vectors. Subtract its derivative-test coefficient from \(p\); the forced first-order system has \(L^2\) right side and well-defined conormals. Conversely any closed Cauchy trajectory reconstructs a solution of the original weak problem. All constituent maps are bounded at this finite angular index. Alternatively, the variational elimination above gives index zero, so equality of the two kernels in the homogeneous 357-dimensional construction also proves the invertibility criterion. This criterion gives a numerical target for the remaining material feedback. It does not provide an upper bound on the inverse of the closing matrix.
+### A posteriori radial Dirichlet error
+
+On an element $I=[a,b]$, write the exact local weak form with a test function vanishing at both ends as $B(U,z)=\int_I F_U^* z'+G_U^*z$. This permits a nonsymmetric parameter row. The field-field block used for harmonic extension is self-adjoint. If $Y_U(t)=F_U(t)-\int_a^tG_U(s)\,ds$, then for any constant vector $c_U$,
+\[
+ B(U,z)=\int_I(Y_U-c_U)^*z'.
+\]
+For a matrix of approximate harmonic extensions $U$, define $T=\int_I(Y_U-C)^*(Y_U-C)$. Use the convention in which $Y_U$ maps endpoint coefficients to angular vectors, so the matrix product here acts on endpoint coefficients. Suppose the exact field-field Dirichlet form has $B(z,z)\ge d_I\|z'\|_2^2$, $d_I>0$, on the whole zero-trace space. If $S_U$ is the weak form on these chosen extensions and $S$ the exact Dirichlet-to-Neumann form, then
+\[
+ 0\le S_U-S\le T/d_I .
+\]
+Indeed, the difference of approximate and true extensions has zero trace and solves the residual equation. Completing the square, or applying the Dirichlet inverse to this actual residual, gives the inequality. Distinct test and trial extensions have a bilinear error bounded by the product of the two residual norms divided by $d_I$. Border and source lifts use their own right-hand sides in the same identity.
+
+The time partition for this estimate can contain any number of field knots inside a meridian element. On a common subinterval of length $h$, form the primitive of $G$ with its incoming value from the preceding subinterval. For Bernstein coefficients $g_0,\ldots,g_n$ the primitive has coefficients $I_0, I_{i+1}=I_i+h g_i/(n+1)$. Degree-elevate the flux and primitive to the same degree $d$, subtract the chosen global constant, and call their difference $b_i$. Its center Gram is exactly
+\[
+ h\sum_{i,j=0}^d
+ \frac{\binom di\binom dj}{(2d+1)\binom{2d}{i+j}} b_i^*b_j.
+\]
+If the full flux and value coefficients have pointwise operator error radii $e_F,e_G$, augment the residual norm on that subinterval by $\sqrt{h}(e_F+E_{\rm prior}+h e_G)$, where $E_{\rm prior}$ is the sum of the preceding lengths times their local $e_G$. This handles jumps of the approximate flux at its own coefficient knots by the weak identity. The angular material basis is orthonormal and the angular norms above use its Euclidean coefficient norm. An approximate local bubble solve need only have the prescribed endpoint trace; its residual is present in this calculation.
+For a scalar unit segment with $B(u,z)=\int(u'z'-u z)$ and linear endpoint trials $1-x,x$, the centered flux-primitive Gram has diagonal $1/45$ and off-diagonal $7/360$. The exact even endpoint eigenvalue error is $\tan(1/2)-1/2$. The bound above gives $[24(1-1/\pi^2)]^{-1}$, which encloses it. This test uses the full zero-end Poincaré constant and charges the mass term with its physical sign.
+
+A coarse panel may have an indefinite finite Dirichlet bubble matrix $A_L$. Split its remaining zero-end space as $L\oplus H$ in the time-derivative norm, and write $C=B_{HL}$. If $A_L$ is invertible and $B_{HH}\ge d_H I$, its effective high block has the lower bound
+\[
+ B_{HH}-CA_L^{-1}C^*\ \ge\ \left[d_H-\|C (A_L^{-1})_+^{1/2}\|^2\right]I .
+\]
+Thus a positive value in brackets also certifies the endpoint error divided by this value for a trial whose exact low residual is zero. With a nonzero low residual $r_L$, the exact extra quadratic term is $r_L^*A_L^{-1}r_L$, and the high residual becomes $r_H-CA_L^{-1}r_L$. This preserves the sign of a finite radial resonance. The high-bubble derivative is orthogonal to degree $0,\ldots,p-1$. Integrating each normalized Legendre function gives two neighboring modes, and yields $\|z\|_2\le h(2p-1)^{-1}\|z'\|_2$. These are conditional tests on the actual local blocks.
