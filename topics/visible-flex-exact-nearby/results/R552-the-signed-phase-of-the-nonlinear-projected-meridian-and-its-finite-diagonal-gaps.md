@@ -30,3 +30,28 @@ The independent R549 foot comparison bounds its actual rotation \(\rho\) by \(|\
 The active lower bound occurs at \(j=355\). The first integer for which the independent rotation and phase boxes contain an exact half-turn is 8907. Up to 16384, 32768, 65536, 131072, and 262144 there are respectively 7, 30, 124, 501, and 2009 such integers. Every remaining integer in these ranges has weighted chord greater than .1. A possible half-turn in the enclosing rectangle does not decide the value of the chord at the actual solution.
 
 For the enumeration, form directed dyadic intervals for \(j\alpha+[.69840719677,.70130638860]/j\) and widen by \(j\,2.9259\,10^{-8}\). Measure the distance \(d\) of the resulting closed interval to the translated integer lattice \(\mathbb Z+1/2\). It suffices to check the three nearest translates since the interval width remains below one in this range. The lower polynomial \(2j[\pi d-(\pi d)^3/6]\) supplies the reported uniform bound for the chord. The integer square root, interval division and all trigonometric lower prices use 160-bit directed arithmetic. The table concerns the signed diagonal model made from the physical rotation and finite-part mean. The off-diagonal wave interactions, high-angular inverse, higher angular Gauss rows and simultaneous exact rotation at the nonlinear solution remain separate obligations. [Physical rotation comparison](../notes/2026-12-07-e68bc6c3-R549-projected-rotation-drift.md) · [Integer arithmetic](../notes/2026-12-07-e68bc6c3-R552-projected-finite-phase-postprocessor.mjs)
+
+
+## An exact signed-phase level on the nonlinear meridional family
+
+The nonlinear solution is continuous over the R549 rectangle by the uniform shooting inverse. Its signed coefficient is continuous there as well. Both roots are simple and stay inside their smooth material pieces. Aligning their inward times gives continuous zeroth and first counterterms, and the regularized integrals have a common integrable majorant by the estimates above. On the fixed middle interval ordinary dominated convergence applies.
+
+For each \(|y|\le2.5\,10^{-8}\) there exists \(|x|<6.317\,10^{-8}\) on this **true nonlinear solution family** with \(b_{\rm nl}(x,y)=b(c_*)\). Indeed the R540 starting trial obeys \(|b_0(0,0)-b(c_*)|<.00014134\), \(\partial_x b_0>10004.86008\), and \(0<\partial_y b_0<1021.53421\). At the two \(x\) faces the signed deviations of the nonlinear values have opposite signs, with margin
+\[
+ 10004.86008(6.317\,10^{-8})-.00014134-.000464926-1021.53421(2.5\,10^{-8})
+ >2.02655\,10^{-7}.
+\]
+Continuity gives a zero in every such section. In fact a compact connected subset of this level meets both \(y\) faces. To see this, take uniformly convergent piecewise linear interpolants on finer triangulations, perturb each level slightly to avoid vertex values, and keep the strict \(x\)-face signs. Intersections with the lower \(y\) face have odd total parity, so a polygonal level component must run from lower to upper face. A Hausdorff limit of a subsequence is compact and connected, meets both faces, and lies at the exact level. No derivative bound for \(b_{\rm nl}\) or single-valued parametrization of its level is needed.
+
+On the **whole** R549 rectangle the uniform upper derivative \(\partial_x b_0<23722.80136\) from R540 gives
+\[
+ |b_{\rm nl}(x,y)-b(c_*)|
+ <.000464926+.00014134+23722.80136(6.317\,10^{-8})+
+                 1021.53421(4.803\,10^{-7})<.002595479 .
+\]
+Thus \(.69627664452<b_{\rm nl}<.70343694085\) everywhere. At any member of this rectangle whose actual rotation equals \(\alpha_{1693}\), the complete signed **diagonal model** has
+\[
+ j\left|1+\exp[2\pi i(j\alpha_{1693}+b_{\rm nl}/j)]\right|>.5960862
+ \qquad(j\ge1).
+\]
+Indeed R515 gives lattice-distance lower bounds \(.10708\) for \(j<200\) and \(.09746558\) for \(j\ge200\), in the variable \(j(j\alpha-t/2)+b(c_*)\), \(t\) odd. Subtract the preceding variation and use the monotonicity of \(j\sin(\pi d/j)\) for \(0<d<1/2\). At \(j=1\) and \(j=200\), the seventh-degree lower sine polynomial gives respectively \(>.6447697\) and \(>.5960862\). This last implication requires only the exact rotation in the rectangle. Achieving that rotation, or transferring the corresponding optical basis and the remainder operator to the nonlinear solution, requires additional work. [Uniform nonlinear solution family](R549-a-full-radial-nonlinear-zero-through-physical-frequency-nine.md) · [Oriented parameter bounds and the two physical controls](R540-two-moderate-physical-shells-lock-the-rotation-and-signed-phase-of-the-full-traces.md) · [Directed arithmetic](../notes/2026-12-07-e68bc6c3-R552-projected-finite-phase-postprocessor.mjs)
