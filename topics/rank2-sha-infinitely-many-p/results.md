@@ -77,6 +77,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1230（原Heegner整标量与未平方regular高度，已证明）**：[完整证明](results/R1230-one-integral-heegner-scalar-and-the-unsquared-regular-height.md)。任一原二阶值转移至正密度Kolyvagin一次供体；所有深度、所有实际一次导数共享$\mu_p\in\mathbf Z_p$，并经完整Shapiro局部条件给regular $d$的原未平方高度式。普通大p上$\mu_p\ne0$ iff整个通常Sha主部有限，有限时阶为$p^{2v_p\mu_p}$。无穷p的标量非零仍未证。
+
 - **R1229（惰性原plus二次项的四系数判据，已证明）**：[完整证明](results/R1229-four-native-coefficients-for-the-inert-plus-quadratic-term.md)。固定未平滑原CM有理函数 $G_{\rm native}\in K(X)$、$q=p^2$，真LT系数 $g_i=\bar c_{(i+1)(q-1)}$ 满足 $[T^2]L_p^+$ 为单位 iff $g_{2p}+2g_{p+1}+g_2+2g_1\ne0$；同时 $g_0=g_p+g_1=0$。完整Gauss相位、野迹、不同理想和height-one根已付，原通常Sha主部随之为零。根独立通用p5/7/11及E39,p7的1152轨证书均通过；无穷p的四项非零仍未证。
 
 - **R1228（原源的无平移秩零卷积，已证明）**：[完整证明](results/R1228-the-original-source-as-two-unshifted-rank-zero-products.md)。实际 $H(2z)(H(\gamma z)-H(\bar\gamma z))=-336\delta S$，经原native普通变换给两项各自单unit掩码的完整卷积；固定广义Jacobian点 $T-O$ 的像满足 $R(T)=\omega^2\gamma/\bar\gamma$，其非零log恰是反演奇部。剩余反演偶差不可删除；无穷p上不抵消仍待证明。

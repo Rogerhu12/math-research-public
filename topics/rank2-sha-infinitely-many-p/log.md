@@ -318,3 +318,7 @@
 只读工作流run47750273695/job146401274655实际于04:35:02 UTC完成部分稀疏clone及pull --ff-only，读点c115bbd08a9ef36971acf1028f108b83a5f46d74；请求50057e2de4fd0055daf710b69aaa7c8b2a704001，从b34b8bc23309cb9e17e9ab7d24eccba8047f9423两README diff空，根按实际HEAD复核blob b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。工作树干净，.git66MB、本题77MB；下次实际pull≤05:35 UTC。04:55本地exec重试仍不可用，继续用已授权远端git和最新head CAS提交，没有使用或保存用户令牌。
 
 逐字归档旧HANDOFF，压缩新交接并加入R1229正式结论、待独立审核的特殊纤维primitive、37新有限族及Heegner完整Cartan/μ稿；同步open/GAPS的准确横向非零缺口。新增读数与等价量不作为主目标完成。
+
+### 2026-12-07 05:15:27 UTC — R1230：原Heegner系统的单一整标量和未平方高度
+
+根全文复核ecf3转移、75ad整标量、bd93 regular高度三稿，并直接读取魏张原文Thm1.1/1.2、§3.8及Remark18。正式登记真实局部opposite face、有限层J=2j−1、整个Selmer双对偶、层兼容及完整Ind杯积，保所有prime-to-p标签；ordinary只用于最后精确通常主部阶。一个研究p内的正密度辅助供体与跨p标量非零明确区分，主目标继续。新半阿贝尔实现留独立研究稿，不作为本定理前提。
