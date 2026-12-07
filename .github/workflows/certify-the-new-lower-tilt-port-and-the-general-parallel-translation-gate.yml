@@ -1,0 +1,45 @@
+name: Certify the complete lower-tilt port and the full parallel-offset gate
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/certify-the-new-lower-tilt-port-and-the-general-parallel-translation-gate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_rigid_alignment_of_the_lower_tilt_true_port_and_exclude_parallel_translating_caps_on_the_same_oval.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_graphical_single_high_port_spindle_and_its_real_time_two_jets_over_the_stationary_oval.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_all_four_actual_foci_between_the_upgraded_high_rigid_disk_and_the_whole_oval_base.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify original geometry and the new exact scalar test
+        run: |
+          mkdir -p staged result
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_graphical_single_high_port_spindle_and_its_real_time_two_jets_over_the_stationary_oval.py staged/seed.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_bound_all_four_actual_foci_between_the_upgraded_high_rigid_disk_and_the_whole_oval_base.py staged/hard.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_rigid_alignment_of_the_lower_tilt_true_port_and_exclude_parallel_translating_caps_on_the_same_oval.py staged/run.py
+          test "$(git hash-object staged/hard.py)" = "9d571c6c824f0f797b35a387a66c19320952e11d"
+          test "$(git hash-object staged/seed.py)" = "6f8edcdeb40b2eb5a1a80fc977b509c870080183"
+          test "$(git hash-object staged/run.py)" = "9d192c4584058de0bb83200750ac52d4bde69e2d"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
+          python staged/run.py result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: full-parallel-rigid-translation-gate-and-lower-tilt-physical-port
+          path: result/
+          retention-days: 14
