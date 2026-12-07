@@ -1,17 +1,5 @@
 # 第271批：528个握持控制与关键手力的局部核对
 
-会话：Mech-q151-4f20805d-20261202。
+原页 3092 B，全文 SHA-256 `cab13dcf0520f67958485f52b311e5d39141b2c66ceda73745ab0576e95437cf`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch271_actual_528_grip_controls_and_local_hand_load_comparison_4f20805d.md)
 
-0.2 mm固定指距、下极自由新增去85°实场；软指、下极自由新增去80°和85°。两案均已有18个连续接受节点，实际90°候选仍未完成。原档没有failure或incomplete文字，停止原因保持null，继续使用原两套不同的完整材料场和G5源。16种握法库存合为528；完整细圈仍为0.8 mm软指的两种下极条件。原16条粗完整圈与0.2 mm四条第二圈直接复用。[三点](../results/source_receipts/contact_H020_two_free_yaw_248_measured_loads_through_85_4f20805d.json) · [528表](../results/source_receipts/sixteen_grip_load_bounds_with_actual_528_controls_4f20805d.json)
-
-0.8 mm固定指距、下极自由50°的两个局部窗口共加六方向，已实际驻定。每指13.06288886 N、上极暨合矩0.407003443 N m，分别相邻差0.03249%和0.84493%；外、内表面应变峰相邻差0.110706%和0.035131%。中面峰由0.16768732%变到0.17339380%，仍差3.29105%，未标收敛。这项中膜残差与已过的手力/表面量分别列，不产生新整圈要求。[同场原比较](../results/contact_H080_fixed_free_out50_two_actual_membrane_windows_after_K36_4f20805d.json)
-
-D150、厚0.6 mm的30°/45°/60°/90°满幅场均为真实双源驻点，三能三面峰的源比较24/24通过2%，2985→3045空间22/24通过；仅30°、60°中面峰差5.28495%、2.68251%。已过场复用，下一独立批只求这两个原满幅的3009中间级。[四个实际满幅](../results/source_receipts/D150_four_measured_full_amplitude_material_fields_at_30_45_60_90_degrees_4f20805d.json)
-
-30°K81/M11折点厚度0.004209207349146068 mm，前级0.0040537828926264525 mm，相邻差3.69248753%，尚未过2%。折点幅值6.55275901283 mm，相邻差0.864269%已过。90°M13在厚0.0021146 mm已有同支实井C=8.02844559438 mm；鞍侧只保存了537/556个G5块，不给未形成的跨厚净能垒。两项各自实际源、幅反力、曲率与原分辨率见正式表。[折点与第二厚度](../results/source_receipts/a30_M11_measured_fold_and_a90_M13_second_thickness_minimum_and_saddle_source_4f20805d.json)
-
-本批执行五项：0.2 mm两案从实际90°候选继续；0.4 mm固定指距同步返105°只在两处真实压力峰各加三Cartesian方向，639/632变645/638，原七极控、罚参数256、指垫96×3072和48×512面网保持；读取60°M11鞍侧完成档并与原同支井配对；读取0.1 mm、30°满幅从原第19步继续的实际结果。后两项纯读不新增积分或平衡。幅值组的i8、第二厚度鞍、30°M13折点和D150两个中间层下一独立批启动，避免排在长握持作业之后。
-
-第67轮双仓实际pull于2026-12-06 11:39:08.693566、11:39:12.852463 UTC完成，两根README及公开课题README未变。REPORT前10节、11.7及22图保持；运行记录和复现说明补到当前来源。仍用原相邻2%门槛。
-
-[全部脚本、参数、原提交和运行身份](../results/source_receipts/public_batch_271_sources_4f20805d.json)
+[第 1–17 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch271_actual_528_grip_controls_and_local_hand_load_comparison_4f20805d.md#L1-L17) · 3092 B · SHA-256 `cab13dcf0520f67958485f52b311e5d39141b2c66ceda73745ab0576e95437cf`

@@ -1,32 +1,5 @@
 # 第54批前的手持和自由壳状态原文
 
-来源为工程 REPORT.md 的第53批源码 `34ec5f1756c44e5cf4f86eab14aec7967a56389a`。下列七行逐字保留，行号、相对链接均以该版 REPORT.md 为基准；各SHA含行末换行。
+原页 3755 B，全文 SHA-256 `7cbd74581a9ce6c0e25d0e61c8664d93472584180c14e51305015252c85f7f44`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_hand_and_phase_status_before_batch54_4f20805d.md)
 
-原行 546，SHA256 `d0659b9bf0bce78ac09b264c59cac573d99ca5cd727183448daab565a498c067`。
-
-| .4，固定／自由，去75° | K12/M8 | 5.04544517 | .1277628604 | .04701860832 | 1.30843962 |
-
-原行 549，SHA256 `878380739acae4118aa7736c54f41f709587b6d6ec6adbe7cd004e38090daa1f`。
-
-| .6，固定／自由，去80° | K24/M16 | 8.390884 | .129529858 | .146581736 | — |
-
-原行 552，SHA256 `366d964b218691d4aa1e91572ccb792dfdb2380e22872460ad044ad5a999e113`。
-
-H2固定去90°的K16完整825维最低谱+.00246558726、余力4.91379e−6，两源与独立峰网通过；K12→16的力29.65%、矩25.50%、总势8.53%、膜能62.10%及膜/两面峰均未过，继续K20。幅1.53%与弯能1.88%已过。H4固定去75°的621维余力1.11396e−8、最低谱+.00546897，必要K16仍在算。[H2实际K16逐量门](results/contact_H020_fixed_free_measured_90_K16_received_4f20805d.json) · [H4真实父](results/contact_H040_fixed_free_75_source_received_4f20805d.json)
-
-原行 558，SHA256 `b65c65f4253022280ea7fac82d0353d81b9c8fca47a8c800546021c091b9e41d`。
-
-H6去80°的M12→16力/矩差.4219%/.2771%已过，膜/外/内峰差15.86%/2.0139%/4.2366%未过，续M20。真实去返30°K24场在原精度不可分辨；两条历史的其他角度仍分别核对。[30°M20前级](results/contact_F15_30deg_K24_M20_received_4f20805d.json) · [80°M16](results/contact_F15_80deg_K24_M16_received_4f20805d.json)
-
-原行 570，SHA256 `afafff727860422cdabe188760c5c4119d923e1e0e08211c05600726534a0885`。
-
-保幅、靠近等距族、α=−θ三项分别验。原H6软指自由端5°/70°/90°的最佳α约−.01228°/−29.90382°/−90.00008°，不能预设严格跟随。重复性须核末材料形、手位姿、指行程、接触集与释放；本准静态线弹性模型不检验疲劳寿命。旧整圈峰、原代表点及全部逐量值原样见[本批前握持来源](notes/HAND_SOURCE_STATUS_before_batch52_4f20805d.md)。
-
-原行 640，SHA256 `afcf35f6dd39a3090cf088d57c76311f9d12f58da8d5380d9ddd156e976f5d02`。
-
-0.1 mm／5°的F1.875相位密度轴已实际通过，停止F加密；固定这一真实非零载体的K41→49已经返回。两源、半格驻点与读量均过，但膜能相邻差3.32513%、最大膜应变8.00434%仍未过。K49的G5总能8.005450843e−6 J、膜能4.785056512e−8 J、最大膜应变1.179714866e−5、矩.00018045721 N·m；下一必要项保真实注册变换与48个相位方向，只加K57。本次K57在载体变换/原环身份复核处停止，零个新平衡、未算K57梯度；原已接受K41/K49保留，恢复不能把K49非零新增系数当零嵌入。[实际接口失败](results/free_shell_H010_K57_actual_carrier_precheck_failure_4f20805d.json)[实际K49与源SHA](results/free_shell_H010_phase5_F1p875_actual_K49_received_4f20805d.json) · [已通过F1.875](results/free_shell_H010_actual_F1p875_extended_phase_density_received_4f20805d.json)
-
-原行 660，SHA256 `14fde1a927125d272c522a158058dd1b75987676486e48618d2588302f1e0b96`。
-
-最新实际M9三场两源、独立角峰均过。M7→9的能/力/C及两面仍过，仅最大膜应变分别为.00186254651/.00084246110/.00096158449，邻差4.588867%/3.086376%/2.384332%未过，继续M11而不重开已验轴。真q=0及控制环也已读；零幅至B的RMS为.0348266340 mm，不等于B。原完整M9天然6399²矩阵已归档，M11仅加1344列边框；变形谱与该膜峰轴独立验。[M9逐场全部源与峰](results/free_shell_H060_three_actual_M9_anchors_received_4f20805d.json)
-
+[第 1–32 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_hand_and_phase_status_before_batch54_4f20805d.md#L1-L32) · 3755 B · SHA-256 `7cbd74581a9ce6c0e25d0e61c8664d93472584180c14e51305015252c85f7f44`

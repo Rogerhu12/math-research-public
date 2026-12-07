@@ -1,50 +1,25 @@
 # 本会话源点及已完成计划的原段
 
-来源：REPORT.md，提交 152ca95e8f80c090891a6e89a318925450434867。下列旧段原样保存；当前验收状态见主报告第11节。
+原页 5274 B，全文 SHA-256 `b440cecfa5586d2d5929311b0765e9f7fb3d9b9493a85474907489e6b0145793`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_SOURCE_HISTORY_1117_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_SOURCE_HISTORY_1117_4f20805d.md#L1-L4) · 187 B · SHA-256 `24b41a5332613cc64e7441d595e4dcace1f81b93f6a210f899aca5690ee92c49`
 
 ## K12 source table and prior verification
 
-原段 SHA-256：1af75e41af86274eb6902a5a3b24a923285e33d7b75166a60b7ab0cc0de69b7f
-
-**实际源平衡点。** 下表均为0.6 mm、固定指距、自由下端、K12/M8/F15下的真实续算。Π含接触罚能，膜能、弯能单列；瓣幅用sqrt(C²+S²)/|C0|。它们不是重新求过的整圈极值。
-
-| 角度／方向 | Π / J | 膜能 / J | 弯能 / J | 力矩 / N·m | 每指力 / N | 二维瓣幅比 |
-|---|---:|---:|---:|---:|---:|---:|
-| 30°去程 | 0.0140527350 | 0.00751398747 | 0.00638544628 | 0.138462399 | 5.877461 | 1.272687 |
-| 80°去程 | 0.1557576716 | 0.00158701081 | 0.1538569896 | 0.150735404 | 9.488433 | 1.126186 |
-| 90°去程 | 0.1671910836 | 0.000946996678 | 0.1659594882 | 约0 | 8.989146 | 0.990924 |
-| 120°返程 | 0.09244254110 | 0.0075598550 | 0.0845138938 | −0.281317932 | 10.583726 | 1.332977 |
-| 30°返程 | 0.0131643706 | 0.00339551506 | 0.00970088996 | 0.0575911350 | 3.408490 | 1.150052 |
-
-30°两态的G3/G5、源256→512及独立两物理面读峰已过；完整621维切线本级为正，K12→K16正在核对。80°、90°、120°源余力分别约1.02e−11、2.76e−12、9.39e−11，独立G3×512/G5×256和物理面峰均过，完整621维切线最小值分别0.0047501、0.0026130、0.0087351，超过本次分辨量0.0002。120°跨运行的A/W字节不同，先按实际加载源码、完整物理梯度、六行控制和参考范数重放通过，再以保守L2门接受；没有把不同基的∞范数直接相等。[30°双支](results/contact_F15_source_30deg_received_4f20805d.json) · [80°](results/contact_F15_outgoing80_source_equilibrium_4f20805d.json) · [90°](results/contact_F15_outgoing90_source_equilibrium_4f20805d.json) · [120°](results/contact_F15_return120_source_equilibrium_4f20805d.json)
-
-三个控制候选的独立48×512最大表面绝对应变，80°为0.009952002、90°为0.009479739、120°为0.009816440。80°来自原145态细网逐一重选，手力候选120°、能量候选90°不能替代它。原90°场到新源平衡，总势能只改0.0005868%，膜能却改4.2510%，故只看总能或手力不足以验收。相邻位移K、周向M、接触积分、罚刚度及加载角步仍须各自核对；去/返30°矩差0.0808713 N·m还不能认作物理滞回。
-
+[第 5–23 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_SOURCE_HISTORY_1117_4f20805d.md#L5-L23) · 2309 B · SHA-256 `dc7616c106d8a5747f1c490a51d29aaedaddb4ac35000a529f48b1e9e2a20f17`
 
 ## 80 degree contact-grid prior paragraph
 
-原段 SHA-256：d54fcc176452de69d04dd5f3070e201004c437b564d8dc0bb03d73e77d39ebda
-
-80°去程又完成一项独立接触轴：48×1536→96×3072，原细规则余力0.00681117未过，实际重新平衡后为9.98386e−6；G3t512/G5t256余力也都过，621维细切线最小0.00471632。新矩0.15015533 N·m、每指张合力9.4893723 N，邻级差0.38632%与0.009896%；膜/弯及实际两面峰也过2%。实际接触面积3.05476 mm²/指，压力法向合量9.58177 N，不等同张合反力；相对最佳等距族内移1.14499 mm，数值罚穿入0.049155 mm也分开记录。该点接触积分轴通过，下一步同细网将kp128→256重新平衡，不能把同x的倍罚余力10.06860当作新平衡。[细接触实际场和逐量差](results/contact_F15_outgoing80_finger_grid_4f20805d.json)
-
+[第 24–30 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_SOURCE_HISTORY_1117_4f20805d.md#L24-L30) · 852 B · SHA-256 `efd56a39f9894f5978ea27dab8150959a5df1563dc42de29fa075bf44d51cb61`
 
 ## prior planned angle sources
 
-原段 SHA-256：00c5901c9fbcb8f7c28a9b33675db81e414f11d07628da9544e8ecd54ff5ac64
-
-α=0°的自然A以非负总能与零能按特殊点单列；非零角必须各自核实际截面和两侧根。30°原48环K21正继续同环K25；45°与60°现从各自原生K21实际中心首次补G3/G5，分别保持原参考厚度0.034/0.028 mm，不混用30°或90°的自然参考。[45°参数](parameters/fold_source_a45_K21_actual_native_4f20805d.json) · [60°参数](parameters/fold_source_a60_K21_actual_native_4f20805d.json)
-
+[第 31–37 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_SOURCE_HISTORY_1117_4f20805d.md#L31-L37) · 557 B · SHA-256 `82230319717e91d897f0a4960c39c5e0c7ddcbd8bce86019f3528263fc05e59d`
 
 ## L2 edge diagnosis pending paragraph
 
-原段 SHA-256：06fe192c7b1f8df7d46b92549645ec375258f2b7e7dd0dbf02c31ea0f56eeb3d
-
-满幅外面、另外两态内面的源采样峰都移到q=0.2170206831，距L2局部支撑外端0.2171704991仅0.000149816。下一步先读实际L1/L2全经线膜能变化与补充场的衰减，检查局部表示的边缘影响，再确定加密范围；不把紧支撑终点当成物理边界。原L1值完整保存在[局部L1原段](notes/LOCAL_L1_ANCHOR_HISTORY_1039_4f20805d.md)，原K49/K57定位在[更早原段](notes/SPATIAL_ANCHOR_HISTORY_0955_4f20805d.md)。
-
+[第 38–44 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_SOURCE_HISTORY_1117_4f20805d.md#L38-L44) · 598 B · SHA-256 `99213c205e8a13123ff7ea031263c02be51f0a50eba5f458d5d4fd91ba1b6fd0`
 
 ## superseded batch27 pending paragraph
 
-原段 SHA-256：1d9b3f3007a56662c64cae88c71998825133c351de79da8beca3468753f04027
-
-下一项相位空间核对只向真实H010/K41/F3.75、5°父场追加一个由原几何直接计算的固定F5材料方向：先核原格与半格的六jet、全旧空间消元后的正权重自然能量下界及原微小极标记的实际系数放大，再决定是否求新平衡。尚未运行的35列字典不作已完成结果。0.2 mm固定指距/另一端自由原145加载+10释放现已实际完成，独立全盘物量接收另附；0.4 mm同边界的原130态在预算结束时保存，本批仅续剩余15态及释放、读场。[本批请求与签名](results/extension_progress32_single_direction_and_actual_prefix_4f20805d.json)
-
+[第 45–50 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_SOURCE_HISTORY_1117_4f20805d.md#L45-L50) · 771 B · SHA-256 `c16537f6fd0a067263315640e6786277570f0378956ba8b999c80f42d500e75a`

@@ -1,17 +1,5 @@
 # 第273批：539个实际握持控制与原热点未完场
 
-会话：Mech-q151-4f20805d-20261202。
+原页 2618 B，全文 SHA-256 `f7dc05f4fff462b8a5e811064f9af19c01a462ed47119e79aa504762d4b50cc8`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch273_actual_539_grip_controls_and_original_local_strain_continuation_4f20805d.md)
 
-第270批对三个原档的纯读已完成。0.4 mm软指同步由17增至20个连续接受点、到去95°，原停止文件确为Timeout；0.6 mm软指下极自由由19增至23、到去110°，也有真实Timeout记录；0.8 mm固定指距同步由22增至26、到去125°，原档没有失败文字，停止原因仍为null。新增11点将528合至539。每个原候选的前驱、未完场和各自G5积分继续保留，不因作业退出而补造物理结论。[三个实际原档](../results/source_receipts/contact_H040_H060_H080_three_actual_249_chronological_extensions_4f20805d.json)
-
-0.8 mm固定同步的上、下、合矩绝对峰现在均在去120°，分别为−0.273831596、−0.244302320、−0.518133916 N m，略超原60°正峰。开口力峰仍在去105°，每指21.392423 N。0.4 mm软指同步的已测开口峰移到去90°，每指2.24736561 N；合矩峰仍在65°，为+0.05633767 N m。0.6 mm软指自由的已测开口及合矩峰仍分别在90°、70°。[逐场峰与原数组身份](../results/source_receipts/sixteen_grip_load_bounds_with_actual_539_controls_4f20805d.json)
-
-REPORT保留已收曲线、载荷范围、面峰及分项误差，将重复的逐级详细叙述移入既有专题表；原前10节、11.7和22图保持。[16种握法的逐工况核对矩阵](contact_sixteen_grip_cases_measured_peaks_and_engineering_convergence_4f20805d.md)明确记录截止528时的范围，新三案读数以539表为准。原16条F15完整首圈、0.2 mm四条第二圈和两条0.8 mm软指实际细圈继续复用。
-
-本批优先继续0.4 mm软指、下极自由去270°的局部空间核对。第251批已形成真实12个新增材料方向及其原自然矩阵，随后在完整G5/4096候选计算处实际Timeout；最新x、指位移和完整同x梯度均保存。本批使用原脚本、原12方向、原参数与已存框架从该真实未完场继续，不重算已完成的原块，不把迭代点应变记为驻态面峰。
-
-另一项只读取第246批60°M9、原固定弦薄1%墙的实际档，保留本厚度自身两翼与中场的G3/G5、3736固定方向和真实父链。只有实际完成的截面才列为已测值；不另增M11两墙验收要求。
-
-第272批的四项幅值局部核对与本批独立运行。下一步只接剩余必要竞争窗口，不把16种最高阶整圈或全部25点的新空间重算作为新增门槛。
-
-[脚本、参数、原提交、档案和真实工作范围](../results/source_receipts/public_batch_273_sources_4f20805d.json)
+[第 1–17 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch273_actual_539_grip_controls_and_original_local_strain_continuation_4f20805d.md#L1-L17) · 2618 B · SHA-256 `f7dc05f4fff462b8a5e811064f9af19c01a462ed47119e79aa504762d4b50cc8`

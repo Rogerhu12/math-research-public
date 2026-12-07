@@ -1,16 +1,9 @@
 # 批次209：当前实场与剩余验收
 
-本批四项计算均保持原Koiter模型、材料、物理控制、原自然几何和2%相邻验收门槛。
+原页 2648 B，全文 SHA-256 `eb7e2710b6e5c187fd4a08e42c329e653f111a530889a49e1353c0b7f89e0abd`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch209_4f20805d.md)
 
-1. H150/.8 mm固定握距、另一端自由，去50°的K28实场扩至K32：1455/1449个物理/允许坐标变为1659/1653，新增204径向列。保留原27相位列、96×3072双指网、罚参数256、六个极片整体控制与零退让。原完整K28参考块和实际G5梯度复用，只测新增列虚功、新块和必要校正，再独立积分、读峰和分类。
-2. H150/.2 mm固定握距、双极同步，从原193官方ZIP15937776688恢复；H150/.4 mm软指、另一端自由，从ZIP15937852806恢复。原求解在预算结束后上传成功，小件发布因目录容量失败。当前参数所登记的6/9个节点来自原日志，接收器将逐个验证原JSON/NPZ、实际控制和下一候选后才继续。不将未读取的后续角数值写成已验收结果。
-3. H150/.8 mm软指自由去270°的3011维、G5×4096实际驻场为x=1f49b43302d17af021c07ca4cc60d0f7d52cc62f84d3f12d4711a644af71d20c；G5/G3余力约5.1384/5.1272×10^-6 N·mm，每指开口9.649933 N、退让9.649933 mm、幅比.0893907。原G5与G3完整场及导数已接受，继续G5×8192、独立全域峰和本场谱。相邻空间同节点中面峰仍差3.868%，不称空间收敛。
-4. 90°近满支原有限M9+24空间中，h=1.01×.0022636133749746315=.002286249508724378 mm，局部幅反力最小处C=7.552466997561849 mm，两源余量区间[1.782707189704545e-8,1.9352735335771917e-8] N仍正。此项纯读原件，无重算；.99邻厚与相邻空间仍须独立闭合。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch209_4f20805d.md#L1-L9) · 1640 B · SHA-256 `912d75eccb3df3ef441c0804e765b32277f13f625367c2e19109ac42c698bcb6`
 
 ## 复现和来源
 
-两新增JS接收器分别读取参数所列原7953字节清单和5成员、90°三原件；逐个大小/SHA256核验，并对输出完整JSON作同一函数重放。手持、膜能、弯能、总势及幅比的正式JSON分别为`results/contact_H080_soft_free_out270_3011_measured_source_4096_4f20805d.json`、`results/source_receipts/a90_actual_positive_reaction_minimum_above_local_fold_4f20805d.json`。
-
-四job参数文件与公共`parameters/extension_jobs_4f20805d.json`逐字绑定；参数中列原脚本、原提交、官方artifact和NPZ原载荷哈希。大数组留原artifact，只提交生成、恢复脚本及有界数值。源码依赖52份均逐个整读并核哈希；正式回读9个原件和两个官方artifact清单独立核过。具体路径、大小和SHA见本批源收据。
-
-REPORT前十节、11.7和20幅既有图引用不变。新增结果均保留其已完成与未完成的验收轴，不把正的离散局部谱或已完成的单点冒称完整循环。
+[第 10–16 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch209_4f20805d.md#L10-L16) · 1008 B · SHA-256 `07a61fc1e85512276f8262c5e9c1e66fad446b9fed6cc7c4f0b8f0ca5e304c34`

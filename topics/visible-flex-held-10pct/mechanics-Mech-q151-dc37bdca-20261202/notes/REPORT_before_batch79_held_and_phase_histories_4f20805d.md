@@ -1,8 +1,5 @@
-0.2 mm软指去295°的K16/M8原F15场，827维G5余力6.14×10⁻⁷；加入12个相位方向后，同场余力达.272775。原F15细垫K20另在G3余力1.59858×10⁻⁴时用完预算。富集空间的K相邻比较仍须同一指垫。[新增相位方向](results/contact_H020_soft_out295_F7p5_first_actual_4f20805d.json) · [细垫K20断点](results/contact_H020_soft_out295_fine_pad_K20_G3_prefix_4f20805d.json)。
+# 第79批前的记录
 
-0.4 mm固定去75°提高罚参数，两级每指力差.237%，三面峰各差.536%、.098%、.223%，活动面积仍差42.62%。软指去270°在同K24、同96×3072指垫的M12场每指2.21163 N、行程2.21163 mm，二维幅比.7468105；M8→12力、总势及幅均相差小于.61%，膜能差4.26%，中／外／内峰差8.687%、1.300%、6.586%。1811维活动侧最低值+.00061054，扰动跨活动集，稳定性未决。[固定75°](results/contact_H040_fixed_out75_K24_fine_pad_kp256_actual_4f20805d.json) · [软指270°](results/contact_H040_soft_out270_K24_M12_fine_pad_received_4f20805d.json)。
+原页 2527 B，全文 SHA-256 `fc2e95e7a9f4eca584b44d2fc8b6294b15a647fd98d4f076092e9e13d0fc9812`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch79_held_and_phase_histories_4f20805d.md)
 
-0.8 mm软指去270°在同一96×3072指垫上，M12→16每指力由9.68797降至9.67588 N，差.125%；二维幅比由.0843314升至.0860686，差2.018%。真实M16的两指行程均约9.67588 mm，K24全2387维截面最低值+.00182773，G5余力4.49×10⁻⁶。共同48×512面网上，中／外／内绝对应变峰各差7.435%、7.824%、4.929%，距最近压力峰各.571、.490、1.335 mm。该位移空间轴的每指力相邻差已小于2%；载荷下的塌幅程度和压力区应变仍待加密。[M12与M16逐量比较](results/contact_H080_soft_out270_fine_pad_actual_K24_M16_4f20805d.json)。
-
-0.8 mm固定指距、上下极片同步时，310°的去返场在K12相差最大2.452 mm。K16按各自七条控制直接比较4541440个材料节点，世界位置RMS差1.8863×10⁻⁵ mm，峰差2.8833×10⁻⁵ mm；两路均约每指21.7142 N、活动集均为256个节点，总势差1.52×10⁻¹³ J。独立返程K24每指16.9791 N，K20→24仍差14.355%，总势差8.740%，中／外／内峰差16.131%、1.668%、4.917%。同K24从M8增到M12，每指力与总矩相邻差为24.45%和30.26%。M12上／下矩为−0.202548与−0.210517 N·m；原垫驻点在96×3072细垫上的余力为0.0155091，细垫校正待回。整圈迟滞要由同一空间的完整去返历史判断。[去返K16同场读数](results/contact_H080_fixed_sync_K16_same_310_actual_pair_4f20805d.json) · [返310°实测K24](results/contact_H080_fixed_sync_return310_K24_actual_4f20805d.json)。
-
+[第 1–8 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch79_held_and_phase_histories_4f20805d.md#L1-L8) · 2527 B · SHA-256 `fc2e95e7a9f4eca584b44d2fc8b6294b15a647fd98d4f076092e9e13d0fc9812`

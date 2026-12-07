@@ -1,33 +1,5 @@
-[第80批报告原文](https://github.com/Rogerhu12/math-research-public/blob/c20e2750b4680fd639f66c25c42c95d979553f14/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md)
+# 第81批前的记录
 
-第3节是**规定材料相位族的参考工况**。“握住两端”只限定两块极片的整体姿态，或可用软支撑；不会把片内所有材料点逐点钉死。第4.1节以及其后沿用该边界的旧数值对应**硬夹具或胶接固定**，不是一般手持。二者已有数值不变。
+原页 6843 B，全文 SHA-256 `bfae8fa3d95700c00b6ed5e749c5507b022195d7dc35ce9387ede02c4eab2f92`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch81_held_boundary_and_positive_paths_4f20805d.md)
 
-两只空间固定的球形指垫半径10 mm，初始与短轴两侧外表面相切、零预紧，接触材料区随单边接触变化，切向自由滑动。上极片按自然经向弧长取 $d\le0.1D$，只控平均姿态；下极片分别自由、同步轴转。所有片内形变保留。[完整几何、平均量和原参数](notes/HAND_BOUNDARY_STATUS_0615_4f20805d.md)
-
-主要手持工况保持上极片平均位置及倾角、只变轴角，片内不钉死；它表示捏端手的整体支承。在腰指固定的手坐标系里，这五项共轭反力是手腕所需的三向力与两向倾转矩，不是模型错误。仅轴角对照放开这五项；同一态须五反力为零且形变–位姿耦合稳定才能移作该对照的局部平衡。整体换坐标时壳与两手共同变换，不消除它们的相对位移。[控制及旧记录](notes/HAND_BOUNDARY_STATUS_0615_4f20805d.md) · [工程解释](notes/global_4f20805d/GAPS.md)
-
-零预紧、纯轴角条件下，自然A可先沿两指切向侧滑脱离，再刚转和逆行，给出16组合共同的零能容许循环；此时壳不在握腰手内，不能代表预期玩法。它只说明该控制不唯一选择手内历程；保持捏端手平均位置/倾角的载荷解另列。[构造、间隙与限制](notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md)
-
-固定指距时，两球心保持初始距离；弹性指距时，两指垫分别有独立的径向位移 $d_\pm$ 和弹簧
-$$
-U_f=\tfrac12 k_f(d_+^2+d_-^2),\qquad k_f=1\ {\rm N/mm}
-$$
-（每只手指）。对称张开时，若以总间距变化为坐标，相应刚度为 $k_f/2=0.5$ N/mm。取值是手指量级的工程假设，不是某位使用者的测量值。Pérez-González、Vergara 与 Sancho-Bru 在 *Stiffness map of the grasping contact areas of the human hand*（2013，*J. Biomech.* 46，2644–2650）中测量了 20 人、39 个手部位置及 1–6 N 载荷，局部增量刚度随位置与载荷变化，均值范围约 0.2–7.7 N/mm；这也说明线性 $1$ N/mm 模型在较大退让/载荷时只是理想化。[原文摘要与 DOI](https://pubmed.ncbi.nlm.nih.gov/24063886/)
-
-罚接触的数值参数 $k_p$ 与手指弹簧 $k_f$ 是两回事。总势能记
-$$
-\Pi=U_m+U_b+U_{\rm contact}+U_f,
-\qquad M=\frac{d\Pi_{\rm eq}}{d\theta}.
-$$
-分别报告壳的膜能 $U_m$、弯曲能 $U_b$、接触罚能和手指能；不能把手指储能叫成壳的拉伸能。同步工况另由约束反力分解上下极片力矩。下文每指张合方向的支承反力为 $-\partial U_{\rm contact}/\partial d_\pm$，弹性平衡时等于 $k_f d_\pm$。球面上压力的标量积分 $\int p\,dA$、接触合力的模和这一张合方向分量分别记录；球面法向各处不同，三者不应混称。把力矩除以某个假定力臂只得到该力臂下的切向等效力，不能代替手指接触反力。
-
-加载为 $0^\circ\to360^\circ\to0^\circ$，保留连续的前一平衡态作初值，并在负特征方向出现时沿双向扰动松弛。极值附近作步长细化，往返差必须区分跳变耗散、数值延拓误差和材料耗散；本模型是材料线弹性，没有另设 PA12 的粘弹性或塑性。跟踪量包括最佳配准 $F_{-\theta}$ 的误差、材料相位差、$C/C_0$、接触位置与面积、膜主应变，以及两物理表面上的最大绝对主应变。符号按实际外法线统一，肩与帽的参数方向不一致不能靠取绝对值掩盖。[独立逐面读场](scripts/contact_readback_4f20805d.py)
-
-手持表中的瓣幅取赤道南北最近两条材料环的二阶投影。令 $p=X\cdot(\cos u,\sin u,0)$，在壳的材料坐标下对两环和所有角等权平均，$c=2\langle p\cos 2u\rangle$、$s=2\langle p\sin 2u\rangle$。旧字段 `C_over_C0` 为 $c/c_0$，二维瓣幅比 `amplitude_ratio` 为 $\sqrt{c^2+s^2}/|c_0|$。0.2 mm固定指距去90°的两值分别为−.713291、1.337822，K12/F15返零后松极片、材料滑动前的两值为+.906387、.999146。按长短径差读可见瓣幅时，纯二阶且主轴对齐的轮廓可直接换算；一般形变还需按实际半径读出高阶成分和切向位移的影响。[材料环投影](scripts/free_shell_4f20805d.py) · [持住及释放字段](scripts/contact_cycle_4f20805d.py)
-
-“松开腰部”删除接触和手指弹簧，保留所握极片的平均姿态；“松开极片”删除该驱动及同步条件，壳的整体平移和转动重新进入容许变化，腰部接触仍保留。自然 A 在适当刚体姿态下具有零壳能，这只是一个容许终态，不能据此宣称每次局部静态释放都会到达它。两球心连线方向存在精确中性刚体转动；释放谱必须识别该零模，不能把漏检零模的特征值当成严格正定。已用完整差分 Hessian 和显式姿态导数核对修正后的谱计算。[释放谱核对](results/contact_release_spectrum_audit_4f20805d.json)
-
-图连接同一材料环、同角和同规则的旧中心。H150/0.1 mm在0°、30°的i13–23已有22态，其余45°、60°、90°新回33态全部通过源驻定、能量反力和逐面峰。五条正幅路径的i1–23共115点齐备，各自i23至同厚公共零的五条接缝待实算。[三条实际后段及五个末态](results/H150_h010_45_60_90_actual_i13_i23_received_4f20805d.json)。D150/.6在0°的i4/5/6三个峰的256→512角差均为零。[逐点来源](results/measured_90_M7_center_H010_paths_D_peaks_4f20805d.json) · [原图索引、各级数值和来源](notes/REPORT_before_batch69_local_fold_centers_4f20805d.md)。
-
-H150的.1、.2、.4、.6、.8 mm在原空间的零端与30°低幅端点能差为.00004741、.00037668、.00295072、.00975277、.0226769 J。对.1/.2 mm五角各i3–23的210个实场，原60场及余150场均完成128→256源角积分。后150场的驻点、三项能量、反力、矩、内外面及跨面峰全部过门。中面峰143/150过，余7个均属.1 mm、60°的i3–9，差2.199%至3.026%；只对这七个实场补512角峰读。每厚五条正幅路径的零端连接另按各自终点实测。D150/.6几何比.8268001397202，对应H150厚.7256892823 mm。[150场逐量计数及七个峰](results/H150_actual_150_h010_h020_G5_source_angles_received_4f20805d.json) · [先前60场与零端出处](notes/REPORT_before_batch74_angular_measurements_and_barrier_4f20805d.md)。
-
+[第 1–33 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch81_held_boundary_and_positive_paths_4f20805d.md#L1-L33) · 6843 B · SHA-256 `bfae8fa3d95700c00b6ed5e749c5507b022195d7dc35ce9387ede02c4eab2f92`

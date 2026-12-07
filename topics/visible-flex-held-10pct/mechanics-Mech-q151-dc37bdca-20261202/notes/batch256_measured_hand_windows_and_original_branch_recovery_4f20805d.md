@@ -1,21 +1,13 @@
 # 第256批：实测手持角窗、自由方位峰值与原支路恢复
 
-会话：Mech-q151-4f20805d-20261202。模型、材料、原相邻两级2%门槛及输出目录沿用本工程。既有数值不重算。
+原页 3262 B，全文 SHA-256 `829e1721395a49a4e1de0b5a23eb573c51682f237ef70602ad372dae4a752642`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch256_measured_hand_windows_and_original_branch_recovery_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch256_measured_hand_windows_and_original_branch_recovery_4f20805d.md#L1-L4) · 212 B · SHA-256 `4dee80325f119bbdfedaa92824663dd4664d97377225e0aab2d6bdfe43a40e3e`
 
 ## 本批收录的实际结果
 
-- 0.8 mm软指、同步转动的70°–90°原场已完成八个2.5°细步，逐点核对真实前驱。四个共同角度的手力、瓣幅和面应变量对照保留各自相对差；90°近零力矩只列绝对差。85°→87.5°幅比下降最多，87.5°原634维允许空间的实谱为正；写为当前2.5°分辨率下未发现跳变，不扩大到所有连续角度。八细步不计入5°首圈的256个已受节点。
-- 0.2 mm软指、自由极片去295°的原2048角源驻点，在独立G5×4096的真实余力为2.0588997147388704e-5，高于2e-5。旧场两轴读峰各11项通过不改变该余力判定。本场校正已由第255批的原4096梯度任务执行，不能把校正之前的结果当成4096驻点。
-- 0.4 mm自由瓣幅循环的实际出程160°、索引64（原父157.5°、索引63）完成3009→3045材料空间核对。原场无需校正，双积分9/9、相邻空间9/9均过2%。G5读数为C=6.695144387905852 mm，U=0.006064969600282332 J，Um=0.00015287739720047837 J，Ub=0.005912092203081853 J，力矩−0.02640734008087952 N·m。中／外／内峰分别为0.0442740195138249%、0.252006136625777%、0.235802124096314%。与已收的0.1、0.2、0.8 mm实峰合计36项双源及36项空间对照通过；原整圈的其它量保留原验收级别。
-- 60°、h=0.0019089911941051888 mm、原固定弦系数0.16821778205495375的M11真实高幅井已收。C=8.491879337786616 mm，G5径向刚度约+7.40332494e-7 N/mm。M9→M11的膜能、径向刚度与外面峰差仍分别为18.763%、19.536%、2.499%，不能写成这些量收敛。鞍的第一个截面已完成两种源；第二截面G3只完成108/328，尚没有M11真实净能垒。
-- 0.6 mm零瓣幅端沿用先前已过七项工程量的原场。第249批另一空间的新162步仍未驻定；不以它替代已收的原场，也不为近零相位反力重新启动已验收工程量。
-
-每个数的原文件、参数、求解提交、运行与大数组SHA见本批[来源表](../results/source_receipts/public_batch_256_sources_4f20805d.json)及各正式JSON。原文、CSV、当前物理记录保留；大数组不入Git。
+[第 5–14 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch256_measured_hand_windows_and_original_branch_recovery_4f20805d.md#L5-L14) · 2168 B · SHA-256 `538193b04699ad56341862aa1978e3e8f8449346f01969633820f196fbff3e68`
 
 ## 本批三个任务
 
-1. 只读恢复第255批已完成的0.8 mm握持历史短档，并读第238批0.6 mm实际4131物理／4125允许方向的原续行档。逐节点核验父场与源签名，只有真实145点及返零末点齐全才称完整首圈，不由计算步骤成功推断覆盖。
-2. 从第250批原ZIP读取30° K81薄侧上翼，保留原负反力中场、已收下翼和真实两源前驱；不重积分。
-3. 60° M11仅续鞍第二截面已存G3的108块之后；原M11高幅井直接复用。两真实根均符合原两源和支路条件后才计算净能垒。
-
-报告第1–10节60820 B、完整11.7尾4754 B及全部20个既有图引用逐字保留。报告正文仍小于100000 B。第60轮两仓库真实main pull均已完成，根README与上一轮一致。第256批发布使用新main父提交、目录实字节差和非强制CAS；并行写入保留。
+[第 15–21 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch256_measured_hand_windows_and_original_branch_recovery_4f20805d.md#L15-L21) · 882 B · SHA-256 `f1cb71a1482e2661c0eb5815de52ca513dd3e06eb7f72f6997f709ff088e3e1d`

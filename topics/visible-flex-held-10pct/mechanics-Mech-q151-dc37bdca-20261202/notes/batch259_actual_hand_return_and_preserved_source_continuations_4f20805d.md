@@ -1,25 +1,13 @@
 # 第259批：实际手持首返与原场续算
 
-会话：Mech-q151-4f20805d-20261202。
+原页 3123 B，全文 SHA-256 `8751008c8659c0458b9bd3fb6d10fb58b2d82377eff1b3c8d803e608175bc90c`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch259_actual_hand_return_and_preserved_source_continuations_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch259_actual_hand_return_and_preserved_source_continuations_4f20805d.md#L1-L4) · 90 B · SHA-256 `78d99953f2075577beeca838c6b7c5103804c61ad86aef60533f528d51725576`
 
 ## 已接收的实际工程量
 
-H150、0.8 mm、软指与同步极片的5°路径已实测145/145点，0→360→0首返完整。每指最大约9.98627944 N；上、下极矩绝对最大分别约0.140681666、0.141496958 N·m，两极合矩绝对最大约0.282178625 N·m。瓣幅最小为初始幅的0.11040806倍，因此该完整往返并不保持满瓣等距形。72组同角去返在已保存精度下没有可分辨的幅值差；合矩最大差5.95×10⁻¹⁴ N·m。半转/整转及首返有原场与自然形的实际比较，不能把有限精度吻合写成证明，亦不外推给其它握法。
-
-0.6 mm、固定指距、下极自由的当前原路径从14点增加至17点，实测到80°；该点两指8.36690751、8.36690305 N，路径暂存的总矩峰仍为60°的0.210955154 N·m。该路径因实际TimeoutError停止，首返尚未完成。本批从原85°未完成点的当前场、梯度及上次H继续；此前合格点不重算。独立更细的膜峰/表面应变核对与这条已保存路径的采样峰分别列明。
-
-正式库存为385个工况—控制点、1/16条完整精化首返。原256点库存中的13个去程60°控制另由纯接收器提取两指力及上/下/合矩CSV，仍以原历史库存标记，三个当时未到60°的格子不填推算值。三个接收器在根端读取16份完整原件、434589字节后重放，输出逐字及SHA-256一致。
-
-D150、0.6 mm只规定方位时的实际回程20°峰矩控制通过3009→3045空间与两种原积分源九项核对，均9/9；无需修正原驻点。C=5.528085835242126 mm，U=0.019703908091702783 J，膜能0.0007617632012346598 J，弯能0.018942144890468124 J，转矩+0.08599814800283138 N·m。与原四个H150峰合计两轴各45/45，均只声称相应实际控制点。
-
-60°M9原固定弦下，局部折点厚度的1.01倍h=0.0025629343980796706 mm、C=7.491821892871565 mm处，反力谷底区间为[1.9921706227,2.0875324774]×10⁻⁸ N，六项能量/应变两源核对均通过。它是固定C的截面平衡及局部反力谷底；M11厚度比较与薄侧另行收件。
+[第 5–16 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch259_actual_hand_return_and_preserved_source_continuations_4f20805d.md#L5-L16) · 2094 B · SHA-256 `908a75dba2512c8300db85796d90219e2ccd4d81e40276ef3ae435e5659afca9`
 
 ## 本批三个续算
 
-1. H150／0.6 mm固定指距、下极自由：由原第238批4131方向档案的实际85°未完场向首返续算。
-2. H150／0.1 mm、30°满幅：保留原2985→3045源库与已接受邻点，只从原第19步继续满幅；新增残差记录不改变驻点和相邻2%门。
-3. 60°M11仿射鞍点：原第256批在自然矩阵坐标重建身份核对处停止，没有新增材料积分；本次恢复原第236批4525维天然矩阵及坐标，经原三项物理HVP、八行约束及D/L核对后继续第02截面的108/328原累积块。
-
-第62轮两仓库实际main pull于09:07:32与09:07:34 UTC完成，README未变。报告前10节、整11.7和20个图引用保持原样。原0°/45°的0.1 mm档案也已读回，新增已完成与未完成点将在下一批分别正式收件，不在本批冒称已收敛整条曲线。
-
-[本批来源](../results/source_receipts/public_batch_259_sources_4f20805d.json)
+[第 17–25 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch259_actual_hand_return_and_preserved_source_continuations_4f20805d.md#L17-L25) · 939 B · SHA-256 `daa4ce6f5dd4734ab3392a11fdb213953dc2fccf3db04dfcbe03e21ea68d1fae`

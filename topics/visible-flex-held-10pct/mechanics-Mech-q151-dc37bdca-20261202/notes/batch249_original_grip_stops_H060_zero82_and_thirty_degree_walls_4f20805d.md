@@ -1,11 +1,5 @@
 # 第249批：真实手持停止记录、共同零幅第82步与30°邻厚
 
-本批从H150/.4 mm软指／同步、.6 mm软指／下极自由及.8 mm固定指距／同步的三份原档读取实际停止原因、每个受理场、前驱及新增载荷；各自与此前227点表中该工况的最后受理点相接。三个后继任务只恢复自己的签名档案，沿既有超时检查和物理条件接续。没有根据运行时长预填失败类型或新节点数。
+原页 2128 B，全文 SHA-256 `7216ec0d98c73169a0ce59d35ca9b37993ee13a55cc8a881944d1342590fcdee`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch249_original_grip_stops_H060_zero82_and_thirty_degree_walls_4f20805d.md)
 
-H150/.6 mm共同零幅在第238批保存至第82步，G3投影余力2.71889544446×10⁻⁴，仍高于原2×10⁻⁵门。该迭代的能量只作未驻诊断，REPORT中原先受理的零端值不变。实际原档已保存完整形状、梯度和3001×3001 BFGS逆。第247批纯读核实了这些数组及其所属源，回件为results/runs/47615756103/extension-1-read-H060-common-zero-and-a30-K81-two-actual-neighbor-walls/output/H060_zero/H060_common_zero_original_measured_state_and_source_progress.json。
-
-原第238批上传后的run.json未发布，旧续算入口依赖该文件。新增入口直接验证原ZIP与上述实际回件，复制原embedded_sources与fields目录，核曲线合同、实际第82步、状态、梯度、逆矩阵和停止记录；它不生成或冒充缺失的原run.json。几何、材料空间、源积分、BFGS更新、Armijo线搜索、80个新增步预算和原验收门保持原值。恢复过程已修正下载函数的实际模块接口，计算执行仍由本批运行验证。
-
-30° K81/M9折点两侧的原数已正式收回：增厚1%的局部最小反力为正，减薄1%的最小反力为负且低幅翼为正；高幅翼第022截面的G3只完成95/328块，故未写该翼的反力。三处完整截面的两源逐量对照直接保留；M11临界厚度由下一独立请求计算，当前并未宣称已通过空间2%比较。
-
-第56次两仓实际pull在原UTC时间06:10:55.312716和06:10:58.477623完成，README散列均与已读版本一致。REPORT新增节的重复源细节移入工程数表，原1–10节、11.7节和20张图未改。全部来源与字节散列列在本批小回执。
+[第 1–11 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch249_original_grip_stops_H060_zero82_and_thirty_degree_walls_4f20805d.md#L1-L11) · 2128 B · SHA-256 `7216ec0d98c73169a0ce59d35ca9b37993ee13a55cc8a881944d1342590fcdee`

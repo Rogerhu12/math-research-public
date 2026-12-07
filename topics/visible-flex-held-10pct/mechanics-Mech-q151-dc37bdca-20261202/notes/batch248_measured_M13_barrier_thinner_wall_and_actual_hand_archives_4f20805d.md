@@ -1,11 +1,5 @@
 # 第248批：原手持档案、90°实井鞍与第二正厚度
 
-本批先读取H150/.8 mm弹性握腰、两极同步工况在45°和90°的原松手档案。每一已完成松手均从自己的真实受载父场读出壳形、力、接触、两积分源、三面应变和完整释放切线谱，区分松腰与松极；没有完成的槽位保留原停止记录。只读原数，不新增平衡计算，不从作业成功或失败推断松手终点。
+原页 2204 B，全文 SHA-256 `391ec35702079c091e893fb91649e77af61a619c73d131e7bf9d9b996108f50b`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch248_measured_M13_barrier_thinner_wall_and_actual_hand_archives_4f20805d.md)
 
-同一短任务读取H150/.2 mm固定间距／弹性间距、下极自由的第233批两份真实原档，逐点接续已经公布的父链，并保存原failure类型、消息与跟踪。两条续算各自在原恢复流程中先检查自己的签名ZIP确有TimeoutError；如果原因为其他错误，续算在新的物理迭代前停止并保留原因。此前已验收的源和状态直接恢复，不重复求解。
-
-90°、h=.00218 mm的M13井、鞍已从第245批实际档案受理。正式小结果给出G3/G5各自的根、原父图、能量分项、逐量相邻M11比较和归一化能垒。G5净垒5.87552447544×10⁻¹¹ J，膜能差+9.4002043493×10⁻¹⁰ J，弯能差−8.8126519018×10⁻¹⁰ J；两空间净垒差7.60325866%，未过原2%门。既有临界厚度验收不因此重算。该结果与原回件来源均由results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json及其参数文件列明。
-
-第二正厚度任务保留同一M13材料空间和同一个原负反力中间场。目标减薄量由原两根各自实测的−(∂r/∂h)/k和到中间场的间距限定，最多减薄3%；这只产生初猜。新厚度的实际两源驻点、完整切线、井鞍连通与位置门均按原方法计算。固定形状的h和h³缩放只用于原场预测，不能替代新的松弛平衡结果。两根完成以后才计算跨厚能垒、分能、垒比及其有限差商。
-
-模型、几何、材料、载荷和相邻2%验收均沿用REPORT。本批不增加逐点位移约束，不改原1–10节、11.7节或原20张图。每个任务入口、参数哈希与原提交列在results/source_receipts/public_batch_248_sources_4f20805d.json。没有上传大数组或PDF。
+[第 1–11 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch248_measured_M13_barrier_thinner_wall_and_actual_hand_archives_4f20805d.md#L1-L11) · 2204 B · SHA-256 `391ec35702079c091e893fb91649e77af61a619c73d131e7bf9d9b996108f50b`

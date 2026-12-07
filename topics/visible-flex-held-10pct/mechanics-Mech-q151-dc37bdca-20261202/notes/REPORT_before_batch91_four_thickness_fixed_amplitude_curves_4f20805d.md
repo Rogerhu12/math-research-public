@@ -1,21 +1,5 @@
-[第90批报告](https://github.com/Rogerhu12/math-research-public/blob/f7e607c618f19c34403d8f1b367dff16febfb40e/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md)
+# 第91批前的记录
 
-**固定高度150 mm、厚0.1和0.2 mm的实测定幅路径。** 图中能量单位为mJ，空心点是独立零幅态。两图各含五个方位、每方位24个控制，从满幅至 $C/C_0=1/24$，每厚115条相邻父场连接均已核。两种厚度下，0°从自然A升至最后一个正幅点，升幅分别为.000199989、.00157904 J。30°从满幅下降，在半幅采得最低能.000168332、.00132678 J；相邻两点的径向反力由+.001058转至−.001060 N、由+.006447转至−.009770 N。45°、60°、90°随减幅逐点降能。独立零幅态为.000215648、.00170299 J，各条最后一段与该点的接缝另验。离散正幅线上尚未测得内部鞍垒。[两张逐场表、反力及零端来源](../results/H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json)。 两厚度各自的五支末段中，0.1 mm已完成0°、30°、45°的G3驻定，60°在第8步保存；0.2 mm的0°、30°各在第44、48步通过G3，45°在第13步保存。两厚度都还没有用独立G5终态接合各自的最后正幅点与零幅端。[0.1毫米实回](../results/H150_h010_actual_terminal_budget_4f20805d.json) · [0.2毫米实回](../results/H150_h020_actual_terminal_budget_received_4f20805d.json)。
+原页 5220 B，全文 SHA-256 `f3b6b95ee937eebf54b23ec562f2e3459d84b4a4e3b30181702279e48e4579a0`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch91_four_thickness_fixed_amplitude_curves_4f20805d.md)
 
-**固定高度150 mm、厚0.4 mm的五条定幅路径。** 五个方位各有24个正幅态、共115条实测相邻连接。0°从自然A升至.01232842 J。30°从.01449106 J降至半幅处.01035397 J，随后升能。45°、60°和90°沿减幅方向逐点降能。最后正幅点与独立零幅态仍分列。0.4、0.8 mm已读135场的256角源余力均过，能量、幅反力与两面峰均过2%门，余下7个中面峰的256→512差均为零，含赤道和两条材料环的读数也相同。[120态表](../results/H150_h040_L2_120_positive_fixed_amplitudes.csv) · [七峰与末段](../results/D150_actual_terminal_progress_and_seven_peaks_4f20805d.json)。
-
-![原48环H150、厚0.4毫米五条正幅路径的膜能、弯能和总能以及独立零幅参考](../figures/H150_h040_L2_120_positive_fixed_amplitudes.png)
-
-**H150、0.6 mm的五条实际定幅路径。** 125个控制包含自然A和124个双源驻点。图中横轴是相对满幅的瓣幅，曲线从右向左读。0°缩幅升能；30°在半幅处采得最低.03414315 J，相邻幅反力从+.17079变为−.24542 N。45°、60°、90°的正幅采样反力均为正，45°零端的符号仍未分辨。各支接入同一零幅参考（.04388293 J）。五个中段均从两边的实场走向共同中点，五个末段均从本支i23走到零幅，再比较材料位置与源读数。图连接这125个已测控制；点间鞍垒以及全曲线的位移空间收敛另评。[逐点能量和反力](../results/H060_L2_fixed_125_4f20805d.csv) · [实际中段](../results/amplitude_H060_L2_five_actual_interior_path_meetings_received_4f20805d.json) · [五个零端](../results/free_shell_H060_L2_five_actual_terminal_zero_connections_4f20805d.json)。
-
-![原48环H150、0.6 mm的五条定幅总能、膜能与弯能曲线，含十个实测接合处](../figures/H060_L2_five_fixed_paths_with_actual_connections_4f20805d.png)
-
-H150/.6在五个方位的半幅控制都已从实测L2场松弛到L3。三能项、幅反力、中面峰与内面峰五场的空间相邻差均小于2%。60°、90°的外面峰和跨面峰分别差5.833%和6.545%；0°、90°的对称方向约束反力及力矩另报绝对差。五个L3场的G3/G5同场物量与驻点均过门。[五个实场与逐量结果](../results/H060_five_actual_half_amplitudes_L2_L3_4f20805d.json)。
-
-**固定直径150 mm、厚0.6 mm的五条定幅路径。** 图中各实线包含从满幅至 $C/C_0=1/24$ 的24个同方位实测态，$C_0=7.422534$ mm。0°从自然A到末个正幅态升能.04012094 J。30°由满幅.04712176 J下降，在 $C/C_0=.5$ 采得最低.03368850 J，邻段反力由+.20935变为−.28803 N，随后升至.04175367 J。45°、60°和90°随减幅逐点降能，末个正幅态分别为.04337787、.04499370、.04660133 J。独立零幅态为.04330798 J，与30°自由低幅井相差.00963299 J。0°、30°、45°和60°的末步已在G3单独驻定，90°仍在校正；尚无一支完成两种积分的末段接合，故零幅以空心点表示；沿途鞍垒与相邻位移空间另验。[120个实场与反力](../results/D150_original48_120_positive_fixed_amplitudes_4f20805d.csv)。
-
-![D150、厚0.6毫米，120个正幅实态的总能、膜能和弯能；五个零幅端点均为独立参考](../results/runs/47265338412/extension-1-D150-original48-five-terminal-connections-from-actual-a45-step13/output/D150_120_positive_figure/D150_h060_L2_five_fixed_amplitude_energies.png)
-
-H150四厚与D150共十五个满幅、零幅和30°井均已从L2实场松弛至L3；各量的经向空间相邻差见11.4。
-
-固定指距／同步在次圈去5°–30°与首圈同角相差1.576–2.191 mm，去35°至返零小于1.79×10⁻⁴ mm。[该握法的双圈放大图](../figures/H020_fixed_sync_two_actual_turns_4f20805d.png)。
+[第 1–21 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch91_four_thickness_fixed_amplitude_curves_4f20805d.md#L1-L21) · 5220 B · SHA-256 `f3b6b95ee937eebf54b23ec562f2e3459d84b4a4e3b30181702279e48e4579a0`

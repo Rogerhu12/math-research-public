@@ -1,23 +1,13 @@
 # 本会话折点逐级记录（第38批前）
 
-此文件逐字保留本会话 REPORT 第11.3、11.4的两段历史，报告改用各自材料环的最新源中心表。既有数值、来源和限制不改；临界中心不同厚度的能量差不作为额外的 h_c 空间门。
+原页 2867 B，全文 SHA-256 `e30229c48a958d5eb507ec71845054b6e6181400c3c7cf49cad8408ebfabe7d8`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FOLD_CENTER_HISTORY_before_batch38_4f20805d.md)
 
-原报告提交：07e017c1746cf98e6b35e4b162ed9e604228ea2e
+[第 1–6 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FOLD_CENTER_HISTORY_before_batch38_4f20805d.md#L1-L6) · 341 B · SHA-256 `60d1e1b29e676ac7ada2c399e238683aeaeebe3a7b3fc1c88f8977f77c1962eb`
 
 ## 第11.3原段
 
-原文本 SHA256：007cd3a4ed77801e26335ee828c8618c423a594cd814b27d4f38b58cfc600535
-
-90°同64材料环的实际K49源中心已返回：h=0.01494168386 mm、C=8.358199209 mm；G3/G5同x、余力6.455e−9，完整1624维固定幅截面最小值0.004484212，本级源方程和两独立径向规则均过。K33→K49的h差6.061717%仍未过，继续真实K65。新K49角峰轴和上下厚度的实际两侧支路仍独立未验，旧K33已接受的512角峰不冒作K49证据。[K49实际源与逐量门](results/free_shell_fold_a90_source64_actual_K49_center_received_4f20805d.json)
-
-临界厚度的空间门比较同环、同折点支的h_c，仍为相邻2%；源方程、固定幅截面及本级实际上下侧另核。两个临界中心的h不同，其能量差含真实厚度效应，不能把它当作同h离散误差而额外加严h_c。临界中心能量/应变未单独验收时仅列中心读数，第1–4条固定h曲线、应变和能垒比仍各按原2%核对。
-
-30°原48环K21→K25的真实源后继已返回：h由0.03817293941降为0.03358470361 mm，邻差13.66168%，未过空间门；C=8.112756166 mm。K25自己的G3/G5六项物量最大差0.00063051%，余力1.76e−11、832维固定幅截面最小值0.07109711。其能量/各应变的空间差仍失败，只有C差1.19136%通过。此序列与原64环原生K25分别记录。[同环实际邻级与源身份](results/free_shell_fold_a30_actual_48ring_K21_to_K25_source_received_4f20805d.json)
-
+[第 7–17 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FOLD_CENTER_HISTORY_before_batch38_4f20805d.md#L7-L17) · 1491 B · SHA-256 `4a0af3c9bd0c200c7122342ba9532fe0fd39c48f4ca70ff09600c4f68f1da8da`
 
 ## 第11.4原段
 
-原文本 SHA256：8938da9456ec20ec758ad9f7578eec9b1e926f4803fcd177dee8742b402e0bb4
-
-α=0°的自然A以零能及非负总能单列。其余角各核自己的截面和两侧根。原48环K21的45°/60°已分别从自己的实际原生中心完成G3/G5，参考厚度仍为0.034/0.028 mm；得到h=0.02753900637/0.02339677210 mm、C=8.126781981/8.157702226 mm。两场完整700维固定幅截面本级为正，六项能量/应变的最大径向邻差仅0.0007585%/0.0049453%；空间和两侧实际根仍未关闭。随后60°同48环K25已实回h=0.02086656081 mm、C=8.221653684 mm，G3/G5同场、完整832维截面正，径向物量最大差0.00080730%；K21→K25厚度差12.12567%仍失败，续K33。45°K25仍按自己的48环父继续，不借原64环原生K25。[60°实际K25](results/free_shell_fold_a60_actual_48ring_K21_to_K25_source_received_4f20805d.json)[45°实收](results/fold_source_a45_K21_G3_G5_received_4f20805d.json) · [60°实收](results/fold_source_a60_K21_G3_G5_received_4f20805d.json)
-
+[第 18–23 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FOLD_CENTER_HISTORY_before_batch38_4f20805d.md#L18-L23) · 1035 B · SHA-256 `1c0fd87ebd02c1c05af14deb80cb393854c9386a5d44317348941a6cfd27735a`

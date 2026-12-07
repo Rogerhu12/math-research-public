@@ -1,12 +1,5 @@
 # F90固定路径与K33、30度K21源中心原段
 
-本会话历史段，原提交 0b55149785933d0821ca7a33c6225ed31fa69780。原段 SHA-256：8c25c9d2c8e676caeeedacb0b6cc4e0d45bc42ba4fbc3cc28bcd6aeb991a6837；原文 2170 字节。以下保留原文字节与当时的“已收/待算”状态；当前验收以 REPORT 第11节为准。原文的相对路径按本工程目录解释。[原提交](https://github.com/Rogerhu12/math-research-public/commit/0b55149785933d0821ca7a33c6225ed31fa69780)。
+原页 2667 B，全文 SHA-256 `b4aba15a46a6c9f85cd583aa91ce30edf678523ca20ef0434a9471034a4e07ac`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FOLD_SOURCE_HISTORY_before_batch34_4f20805d.md)
 
-0.6 mm、90°真F90到原满幅场及零幅端的固定路径已完成定向读回：G5×128原其余384个时间小段加上细化首段21个，共405/405通过非增导数包络；首段在256角向也21/21通过，其22个匹配点的六项能量/导数和零幅端三能量均过角向2%。256首段上界等于自身起点0.16874512124235558 J，比旧参考高1.26e−14 J，仍超原4.80e−15 J许可；起点膜能约1.63e−13 J仍不是已通过径向相对门。其余24段未做256；这些是固定容许路径结果，不能替代最小化E(C)、鞍点或连续体证明。本项定向疑点已读清，不为这点绝对差重扫整路径。[原425点](results/F90_source_span_returned_4f20805d.json) · [实际定向汇总](results/F90_targeted_received_4f20805d.json)
-
-90°原K25源G3/G5已通过，本级中心、完整截面与尚欠的双侧证据保留在[源积分原记录](notes/NATIVE_FOLD_SOURCE_HISTORY_1035_4f20805d.md)；其后采用同64材料环的K33继续。
-
-实际同一64环的90°K33源中心为hc=0.01584740646 mm、C=8.329933189 mm；G5余力6.78e−10、幅反力3.28e−9 N、约化曲率2.64e−10 N/mm，1096维固定截面最小值0.01325585。G3/G5同一x的中心检查通过，但K25→K33厚度差18.31414%，空间仍失败。实际临界方向已从保存的完整G5切线恢复；下一项保持x/h/C和所有原节点，只补128个奇角节点，组成真正256点的全谱与Schur，未重装已接受的偶节点H，也不提前声明新规则中心成立。[K33双规则](results/fold_source_a90_K33_G3_G5_received_4f20805d.json) · [同场θ256参数](parameters/fold_actual_K33_theta256_4f20805d.json)
-
-30°的原48环K21中心也已通过源G3/G5：hc=0.03817293941 mm、C/C0=0.8929182611，G5余力2.23821e−9、反力8.03559e−9 N、径向刚度2.86169e−9 N/mm，700维固定幅截面最小特征值0.1156322；两源规则的六项主要物量最大相对差0.00581836%。这是本级源中心，空间和真实两侧支路仍未核完。原30°K25使用64环，不能直接把它当作这个48环中心的纯K邻级。[30°源中心及哈希](results/fold_source_a30_K21_G3_G5_received_4f20805d.json)
-
+[第 1–12 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FOLD_SOURCE_HISTORY_before_batch34_4f20805d.md#L1-L12) · 2667 B · SHA-256 `b4aba15a46a6c9f85cd583aa91ce30edf678523ca20ef0434a9471034a4e07ac`

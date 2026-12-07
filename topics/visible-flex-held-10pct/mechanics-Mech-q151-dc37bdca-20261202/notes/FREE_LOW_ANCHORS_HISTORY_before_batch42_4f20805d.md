@@ -1,24 +1,9 @@
 # 第42批前的本会话第11.6节原文
 
-原提交：4086ad8612079f3f8a036ce14513082e6d33a5b0。以下原文逐字保留，SHA256 `7b80a06b82d0d727943e39b76eab620488ea3b24ef331b33a49c82827faf5cc9`；仅为历史记录，当前状态见 REPORT。
+原页 4062 B，全文 SHA-256 `1f739a7e9648af2b7050d19ac1bae2694a5ad691cc1a3e88890c751da3170273`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FREE_LOW_ANCHORS_HISTORY_before_batch42_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FREE_LOW_ANCHORS_HISTORY_before_batch42_4f20805d.md#L1-L4) · 249 B · SHA-256 `bf050bb3ade92966847b8f2c2c107dccbf5f2a68f30a2b16449dee1910098c5e`
 
 ### 11.6 新增结果的验收与来源
 
-驻点余力门为 $2\times10^{-5}$。位移空间、独立壳积分、加载角步、接触积分及罚参数分别核对，必要物理量按相邻2%验收；零分母保留绝对量。膜主应变、两物理面和全域张压包络分别列。已过轴停止，不增设谱端值2%或连续两次通过的要求。区域值只有支撑具体结论时才单独核对。[全局缺口](notes/global_4f20805d/GAPS.md)
-
-**真实满幅L4返回。** 0.6 mm、90°保留原L3的3447坐标，在两个已定位峰带增加264方向，完成51次真实更新；G3/G5完整余力均约1.195e−6，原L3容许子空间余力也过门。全部源积分物量、相邻经向空间的能量/幅反力/膜峰/两面峰，以及整场128→256角峰均通过。外面峰邻差0.222284%，内面及跨面峰0.044048%，膜峰0.016728%；不再加密这些已通过轴。此处M5未变，独立周向试形空间和变形态稳定性仍需自己的证据。
-
-| 状态（H150，0.6 mm） | 实际级 | 总能 / J | 膜能 / J | 弯能 / J | 最大膜应变 | 最大表面应变 |
-|---|---|---:|---:|---:|---:|---:|
-| 90°固定满幅 | L4 | 0.1565281876 | 0.004746826480 | 0.1517813611 | 0.001856141236 | 0.009553774472 |
-| 30°自由幅原谷分支 | L2 | 0.03413015651 | 0.001135617761 | 0.03299453875 | 0.0008318824707 | 0.004711986707 |
-| 90°固定零幅 | L2 | 0.04388293052 | 0.001432242999 | 0.04245068752 | 0.0009857779621 | 0.005223384525 |
-
-满幅L4的幅约束反力为17.33186053 N，不是手指力；到B的自然面积配准RMS为3.61482962 mm。两低幅场的L1→L2膜能差仍为2.5483%/2.6703%，分别接续相同宽肩L3，只沿自身真实父场求解，不用满幅的验收代替。[L4源、逐面及空间回执](results/free_shell_H060_full90_L3_L4_actual_received_4f20805d.json) · [原三个L2场](results/free_shell_H060_three_L1_to_L2_received_4f20805d.json) · [两锚参数](parameters/amplitude_H060_actual_L2_zero_well_to_L3_4f20805d.json)
-
-L2五条近满幅段的8个新态均已过本级双源驻点和物量门，0°有限减幅升能，另外四角有限减幅降能；不把端点反力当作点间无极值的证明。后续11个实际内段/方位点中10个双源驻定；从30°谷向35°、40°和反向25°、20°已返回，45°接近零幅却仍有4.768e−5余力，原失败场保留。固定幅连续段另接续，各段交接须核真实场与支路。[近满幅原表](results/free_shell_H060_original48_L2_high_amplitude_intervals_received_4f20805d.csv) · [11点、父链与失败状态](results/free_shell_H060_original48_L2_interiors_phase_received_4f20805d.json) · [双规则22行](results/free_shell_H060_original48_L2_interiors_phase_received_4f20805d.csv)
-
-**零幅的解释。** L2零幅到B的RMS为0.03473162 mm，接近而不等于B；两谐波反力为(−8.75732703,约2.66e−9) N。其双源固定双谐波投影二范数均小于7.531e−6，可界住旋转后各固定截面的余力。50°–130°的17个5°角同一零场，向正幅反力至少1.52069 N，因而可直接复用这个候选；只有实际历史到达该场、并验相应截面稳定性后，才能接入循环。45°一阶符号未分辨，零幅也不是完全自由壳驻点。[同场解析转换、原数与限制](results/free_shell_H060_L2_common_zero_arc_4f20805d.json)
-
-此前源25点路径、满幅L2/L3、薄折点同场角峰和K17完整谱全部沿用；原数、旧失败记录和来源逐字保存于[验收历史](notes/FREE_SOURCE_ACCEPTANCE_HISTORY_before_batch40_4f20805d.md)。全部脚本、参数、输出哈希见[SOURCE_MANIFEST.json](SOURCE_MANIFEST.json)及[复现步骤](REPRODUCE.md#1153-第四十计算批实际l4相位轴与原厚度后继4f20805d)。有限精度、有限试形空间的证据不写成证明。
-
+[第 5–24 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FREE_LOW_ANCHORS_HISTORY_before_batch42_4f20805d.md#L5-L24) · 3813 B · SHA-256 `7b80a06b82d0d727943e39b76eab620488ea3b24ef331b33a49c82827faf5cc9`

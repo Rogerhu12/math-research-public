@@ -1,13 +1,5 @@
 # 批次212a：已完成旧记录的原件归档
 
-本批不启动新计算。37份原件固定在提交14c228d3a0b60d645dbc00eba002be96ce3a7e04，共1198084字节；目录登记原路径、Git对象、SHA256和完整字节数，恢复器在原计算读取前逐字恢复。
+原页 2244 B，全文 SHA-256 `f8084afd035c7d26a7cfc1e80789ea70649fcb3d396ee8e76cfee2a96f502178`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch212a_capacity_4f20805d.md)
 
-9个较早手持完成记录包括8个已接收原生离散首圈的原运行和1个更早运行。它们均保留旧空间的资格范围，不替代当前细化首圈的验收。后者46978155586与46979218720仅共享87节点的输入前缀及四个original_outputs，其最终i144位形不同：前者e7b11877c33f78a4ad52a1ace1d824db2ada3045890ef642179a8a362a1802f7，后者2c018d423196da0f6043e1c4ab2ba23dfcb61b107ac0ecaae61c18ef4b7bb58f。目录分别登记，不能将共同输入说成最终结果相同。
-
-5份H.2软指自由295°旧径向细化详单均已完成。各自终场的全部28项量与保留正式JSON逐项相同；K28仍保原谱未定分类。18份旧相位绘图登记的475个节点逐一核对保留CSV的序号、方向、角度、结果路径和SHA；54张PNG保持原路径和图体Git对象，12个已有链接的原始字节另行核验，未读取超100000字节图体。5份已执行容量计划与保留执行回执的原计划SHA、数量和字节核对一致。
-
-根执行者整读80份原文共1744945字节，包括37原件、14个原producer清单、保留的首圈正式闭合表、5个径向正式结果、18条原CSV和5个执行回执；每份均少于100000字节。恢复器只增加本目录的受限路径分支和计数，原Git恢复、SHA及字节校验不变。
-
-目录56162字节，恢复器净增2017字节，扣去删除原件后净释放1139905字节；本说明、日志与发布收据另计。数值场、节点、载荷CSV、图体、现用矩阵和未完进度不移动。独立同伴核到212主头的299份Markdown和5529个符号链接，37目标均无Markdown或链接入边；推前再核最新树差异。
-
-复现：在本工程目录执行 `python scripts/restore_archived_run_manifests_4f20805d.py`。该命令按登记的不可变Git提交恢复原工作副本，不重新计算物理量。目录为 `results/source_receipts/archived_completed_grip_replays_and_phase_plot_records_4f20805d.json`。
+[第 1–13 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch212a_capacity_4f20805d.md#L1-L13) · 2244 B · SHA-256 `f8084afd035c7d26a7cfc1e80789ea70649fcb3d396ee8e76cfee2a96f502178`

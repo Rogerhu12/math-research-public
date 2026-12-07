@@ -1,15 +1,5 @@
-[第84批报告原文](https://github.com/Rogerhu12/math-research-public/blob/1cd1f10fa7ea509de9a85142a35969d44d1f4ea5/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPORT.md)
+# 第85批前的记录
 
-从真实第一次返零场接续第二圈，在原K12/M8/F15位移空间、5°控制步长下，以下三种握法都走完144个驻点。材料位置差按固定手框架计算。两圈功为总驱动矩沿实际角程的梯形积分，角步及位移空间对耗散量的影响仍待核实。
+原页 2752 B，全文 SHA-256 `4386caea0acd6f0e20a40f93c1a8ab79d765ade11218140076323e872b03fc34`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch85_completed_four_second_turns_4f20805d.md)
 
-| 握法 | 两次返零材料RMS差（mm） | 次圈返零每指力（N） | 二维瓣幅比 | 首／次圈驱动功（J） | 次圈谱未定态数 |
-|---|---:|---:|---:|---:|---:|
-| 固定／自由 | 4.019×10⁻⁶ | .13871 | 1.060678 | .111593／.107511 | 1 |
-| 固定／同步 | 3.389×10⁻⁶ | .13872 | 1.060684 | .111667／.107581 | 1 |
-| 软指／自由 | 3.038×10⁻⁶ | .12445 | 1.044672 | .093274／.087704 | 0 |
-
-三种握法的两次返零活动集各自相同。软指／同步的末态待回。第二圈第一个5°时，四种握法与第一圈同角的材料位置RMS差为1.542–1.593 mm；三种已完成工况的返零复现精度不能代表全角历程逐点一致。[固定／自由](../results/contact_H020_fixed_free_second_turn_received_4f20805d.json) · [固定／同步](../results/contact_H020_measured_phase_and_second_turn_received_4f20805d.json) · [软指／自由](../results/contact_H060_source2048_H080_sync_pad_H020_second_turn_4f20805d.json) · [四种前缀](../results/contact_H020_measured_second_turn_first_59_4f20805d.json)。
-
-**固定高度150 mm、厚0.1和0.2 mm的实测定幅路径。** 图中能量单位为mJ，空心点是独立零幅态。两图各含五个方位、每方位24个控制，从满幅至 $C/C_0=1/24$，每厚115条相邻父场连接均已核。两种厚度下，0°从自然A升至最后一个正幅点，升幅分别为.000199989、.00157904 J。30°从满幅下降，在半幅采得最低能.000168332、.00132678 J；相邻两点的径向反力由+.001058转至−.001060 N、由+.006447转至−.009770 N。45°、60°、90°随减幅逐点降能。独立零幅态为.000215648、.00170299 J，各条最后一段与该点的接缝另验。离散正幅线上尚未测得内部鞍垒。[两张逐场表、反力及零端来源](../results/H150_two_actual_positive_curves_and_seven_peaks_4f20805d.json)。
-
-0.2 mm软指／自由去295°，旧F15场增加12个相位方向后余力由6.14×10⁻⁷增到.272775。实际839维驻点的每指力由.31504增至.35608 N，总势由.00482004降至.00408588 J，二维幅比由.986773增至1.184127，中面峰相差88.43%。[相位空间与逐面数据](../results/contact_H020_measured_phase_and_second_turn_received_4f20805d.json)。
+[第 1–15 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch85_completed_four_second_turns_4f20805d.md#L1-L15) · 2752 B · SHA-256 `4386caea0acd6f0e20a40f93c1a8ab79d765ade11218140076323e872b03fc34`

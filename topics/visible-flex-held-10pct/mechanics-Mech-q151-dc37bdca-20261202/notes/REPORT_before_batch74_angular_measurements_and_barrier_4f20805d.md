@@ -1,19 +1,5 @@
 ### 11.4 厚度缩放、方位循环与薄壳极限的判据
 
-H150五厚的规定族弯垒从薄到厚依次为.0007812274132、.006249819305、.04999855444、.1687451212、.3999884355 J。固定形状的膜、弯能分别与h、h³成正比；松弛井和鞍的形状随厚度改变。
+原页 3073 B，全文 SHA-256 `21b627ee7baf5e6c37cc74a285358f5e236abf13900ac453164a50f9c189c0e8`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch74_angular_measurements_and_barrier_4f20805d.md)
 
-**0.005 mm的角向位移空间仍决定势垒大小。** 在H150、90°、原64环、K65下，每一级取同厚实鞍减实井。固定截面全部正定，释放径向后的鞍曲率负、井曲率正；M7每个固定截面有2932个方向。规定族弯垒 $B=9.76534266\times10^{-8}$ J。
-
-| 周向空间 | 鞍减井/J | 膜能差/J | 弯能差/J | 势垒/B |
-|---|---:|---:|---:|---:|
-| M5 | 8.30091237×10⁻⁸ | +1.00183809×10⁻⁷ | −1.71746853×10⁻⁸ | 85.00380% |
-| M7 | 2.63781223×10⁻⁸ | +4.00104128×10⁻⁸ | −1.36322905×10⁻⁸ | 27.01198% |
-
-M7鞍与井的瓣幅分别为7.61014和8.91777 mm。两径向源规则所得势垒仅相差5.34×10⁻¹⁷ J；M5→M7的垒差却达细值的214.689%。M7的角积分一阶量另由这两个真实场补测。[同厚M7谷鞍、曲率及分项](results/fold_a90_actual_K65_M7_common_h005_received_4f20805d.json)。
-
-固定M5、K81由.010减至.005 mm，实垒7.42847×10⁻⁸→8.15467×10⁻⁸ J，分母B缩至八分之一，比值9.50871%→83.50619%。两厚同一M5的K65→81垒差分别3.13680%和1.79342%；.005 mm的K81双场在128→256角均过驻点门，垒比83.50618682%，相对差3.20×10⁻¹¹。鞍中面和内面／跨面峰仍分别差5.781%和4.474%。沿同一光滑驻定支，$R=\Delta U/B$ 满足 $R'=-2\Delta U_m/(hB)$。这些实场中鞍的膜能较高，减薄提高局部比值；M7的实际空间差限制薄极限的定量判断。[K81同场角积分](results/fold_a90_actual_K81_M5_common_h005_angular_received_4f20805d.json) · [各厚K49、K65、K81及路径来源](notes/REPORT_before_batch72_same_wall_and_fullness_4f20805d.md)。
-
-四个非零角的M5临界厚度为.01474–.02516 mm、M7为.01006–.01693 mm，均低于.1及.6 mm。M5→M7的厚度差仍为46.53%–48.58%。90°下.010 mm比K65/M5中心薄32.17%，只比同环K65/M7中心薄.603%；前述.010 mm的9.50871%垒比来自K81/M5。[同环两中心](results/measured_90_M7_center_H010_paths_D_peaks_4f20805d.json)。
-
-H150的.1、.2、.4、.6、.8 mm在原空间的零幅与30°低幅端点能差依次为.00004741、.00037668、.00295072、.00975277、.0226769 J。.1和.2 mm各有五条i1–23及五个满端，末段需接各自同厚公共零。两厚i3–23共210场的源角积分已有60场，余150场待回。D150/.6对应H150厚.7256892823 mm，几何比.8268001397202；D的零端按自己的实际场比较。已实测的11个H场与.010 mm K81鞍的中面峰在256→512角均过2%。[五份原场与规则](parameters/amplitude_H150_two_thicknesses_remaining_150_source_angles_4f20805d.json) · [12峰逐场读回](results/H150_11_and_K81_saddle_actual_midsurface_peaks_4f20805d.json) · [较厚两支和完整历史](notes/REPORT_before_batch72_same_wall_and_fullness_4f20805d.md)。
-
+[第 1–19 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPORT_before_batch74_angular_measurements_and_barrier_4f20805d.md#L1-L19) · 3073 B · SHA-256 `21b627ee7baf5e6c37cc74a285358f5e236abf13900ac453164a50f9c189c0e8`

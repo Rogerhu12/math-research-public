@@ -1,22 +1,13 @@
 # 第260批：完整握持路径与实际未通过量的定点核对
 
-会话：Mech-q151-4f20805d-20261202。
+原页 2910 B，全文 SHA-256 `bba5b873486fa68fbb435da2ceb82b6de820131e149b7e6ae1eef4467f8cb0b6`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch260_actual_hand_archive_and_local_material_checks_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch260_actual_hand_archive_and_local_material_checks_4f20805d.md#L1-L4) · 111 B · SHA-256 `351d8f3bc0b4bc52419eebae849585d3a8b85d819b35db48478517b350921956`
 
 ## 本批正式接收
 
-H150、0.1 mm固定0°的原档案实际完成12个材料控制，45°原档案实际完成零瓣幅端点。本批读取各完整原件，按方位拆成两个小JSON并附CSV与纯接收器。13个控制的原两积分源六项主量共78/78通过；2985→3045材料空间六项共35/78通过。两个维度分别标记，不把源积分通过写成位移空间通过。0°零幅总能为0.00021564822291660735 J，膜能0.0000014565718677098486 J、弯能0.00021419165104889751 J；45°零幅为0.00021564822291249397 J，两个零幅六项空间核对均通过。相近能量本身不证明两个几何场相同。对称性接近零的辅助反力保留绝对值，不增设相对误差门槛。
-
-原0°尚未完成的11个控制不补填数值。45°满幅与第3、4、5个控制实际停在第80次已接受迭代，只有原G3当前源；本批诊断原残差及已接受线搜索，尚未称其驻点。原已接受的自然形、半幅和零幅直接沿用。
+[第 5–10 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch260_actual_hand_archive_and_local_material_checks_4f20805d.md#L5-L10) · 995 B · SHA-256 `8b0b9254c9ced6cde92f805cfaf5c580d38d4db99a17006c378bc8cc709e2a53`
 
 ## 六项实际工作
 
-1. 读取0.8 mm软指、另一端自由的原第244批档案。原数值步骤已结束、发布步骤失败，先核档案字节与SHA，按原节点顺序提取；点数、峰值和首返状态只由实际档案决定，不预报完整。
-2. 将0.8 mm软指、同步两端已收件145点画为0→360→0的真实时间顺序图。分列两指力、上/下/合矩、二次谐波瓣幅、壳总能/弯能/含指簧总势、膜能、三层应变。图和145行CSV均由原签名小档案生成，不重新积分或松弛。
-3. 0.6 mm固定指距、另一端自由的80°独立4197方向核对：恢复原G5×8192部分块及累积梯度，先报告原真实膜峰/面峰的位置，继续未完成的源块。原4096源与已收敛材料场不重算。之前膜峰相邻差2.04894%，仍未通过2%。
-4. 0.8 mm固定指距、另一端自由50°：原膜峰材料空间差2.51782%，其余主量已通过；只在实测膜峰及对侧指片处增加两组三方向窗口，沿用原27个函数、接触和刚体约束。
-5. 对0.1 mm、45°四个真实第80步，读取原当前场、梯度及328个源块，核原允许空间残差与320条实际接受步的能量/Armijo记录，不求新平衡。
-6. 对0.1 mm、0°十个已完成但材料空间至少一项未通过的控制，插入原3009方向中间层。以各自原2985物理场零延拓，必要时仅松弛该层，再与各自实际3045场比较。已通过的自然形、半幅及第23/24点不重算。
-
-相邻2%和原驻点门槛不变。本批不增设全路径最高阶重跑或全局极小证明要求。每一项脚本、参数和独立复核来源见本批收据。报告前10节、11.7尾部与原20个图引用保持原样。
-
-[本批来源](../results/source_receipts/public_batch_260_sources_4f20805d.json)
+[第 11–22 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch260_actual_hand_archive_and_local_material_checks_4f20805d.md#L11-L22) · 1804 B · SHA-256 `938cff1e8e434a0f02fbc118d9bb08433f8a79ad8b5176f7bdc565dbafd66216`

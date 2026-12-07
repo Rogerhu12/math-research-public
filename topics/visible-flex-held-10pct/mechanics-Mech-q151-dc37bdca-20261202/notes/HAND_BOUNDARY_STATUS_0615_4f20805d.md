@@ -1,9 +1,5 @@
 # 原手持边界说明归档
 
-Mech-q151-4f20805d-20261202。原文来自 bcc15473ee37fdda773a26aa1da3c9b73174ed45 的 REPORT 11.1 三个说明段，原 UTF-8 SHA256 `c96860dc886e9641256b67f191d9dab866ff432dc971505d5902b93f4eb1f6ad`。原数值和条件完整保留，只调整相对链接。正文压缩说明以满足 Markdown 小于100KB。
+原页 3011 B，全文 SHA-256 `63625f4be95e47855fafc02fa4d0ccce22b1fb0161f98edc4d110bea3e02b2c6`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_BOUNDARY_STATUS_0615_4f20805d.md)
 
-本节实际玩法采用空间固定的两只球形指垫，初始在短轴两侧与外表面相切。球面半径取 10 mm，起始没有额外压入或预紧；接触区域由单边接触自动形成，不把接触材料节点固定在手上。切向完全可滑动，材料穿过指垫，法向接触不能承受拉力。上极片沿参考中面的经向弧长从极点量取，范围为 $d\leq0.1D$；这里的 $d$ 是从极点起算的经向距离，并非接触片直径。通过参考面积加权质心与三个姿态矩约束施加整体转角 $\theta$，片内变形仍可松弛。另一极片分别完全自由，或只令其平均轴向转角同步，其他自由度保持自由。没有额外腰部瓣幅、方位或逐点位移约束。[接触势能与积分](../scripts/contact_waist_4f20805d.py) · [加载、反力矩、释放与稳定性](../scripts/contact_cycle_4f20805d.py)
-
-**已有加载结果的控制范围。** 下述 L1/L2 循环保持上极片的平均质心位置及倾角，只改变其平均轴向转角；在腰部指垫已经固定于实验室的条件下，这五项是物理支撑，不能再计作仅用于去除整体刚体运动的规范。它们对应捏端手保持位置与倾角的子工况。严格只给轴角、放开壳相对于指垫的三项平移与两项倾斜，还需要实际保存场的五项反力、耦合稳定性及必要的重新松弛。已有加载谱没有包含这五个方向，已做的松开极片检查也不代替它们；本节暂不把平均姿态受控的循环验收为该较自由的握持条件。[控制范围、可行方向与反力定义](../notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md) · [保存场五方向检查](../scripts/contact_yaw_pose_audit_4f20805d.py)
-
-**零预紧使控制不能唯一选定手内运动。** 完整自然A可沿两指切向离开接触，再刚转并逆行，构成16种厚度/腰/端组合共同的零能循环：膜、弯、接触与手指能，力矩、反力和表面应变均为零；瓣幅比1、材料相位0，无压痕、塌瓣或跳变，松任一手可停在任意当前自然位姿。法管和严格凸赤道的条件、110 mm侧移及8.886 mm全转角净隙均用原几何核对。这是全局零能可行分支，未确定局部延拓会选择它，也不对应材料穿过握腰手的玩法。保持捏端手平均位姿时，零预紧也不保证起步沿规定族；起始可行能量为更高阶。[完整构造、数值和起始比较](../notes/HAND_BOUNDARY_REPORT_DETAIL_4f20805d.md) · [16组合JSON](../results/contact_zero_yaw_4f20805d.json) · [CSV](../results/contact_zero_yaw_4f20805d.csv)。其Python重现不等于16次数值延拓。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/66e618690329f60e6e372c9cdf5a938ed32ec5a1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_BOUNDARY_STATUS_0615_4f20805d.md#L1-L9) · 3011 B · SHA-256 `63625f4be95e47855fafc02fa4d0ccce22b1fb0161f98edc4d110bea3e02b2c6`
