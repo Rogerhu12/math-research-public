@@ -396,3 +396,65 @@
 - [R534. R534-a-uniform-finite-angular-nonlinear-shooting-matrix-on-the-full-meridional-interval](results/R534-a-uniform-finite-angular-nonlinear-shooting-matrix-on-the-full-meridional-interval.md)：真实有限角非线性射击的最高径交叉Gram全段可逆，m3/m7逆<10.459032/10.502721；不代全频inverse。
 
 - [R535. R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail](results/R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail.md)：完整单足真角复带和Hankel全高尾，以及全一阶同向gauge的双半权费用；反向和完整高次另计。
+
+## R536–R564 的实际范围与接续
+
+首Newton符号统一按[中央修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)；旧R540试场、真R556四模点与真R562八模点分别对待。
+
+- [R536](results/R536-two-nonlinear-physically-locked-trials-with-complete-projected-weak-error-bounds.md)：两旧锁定试场的完整投影弱误；首Newton正号源按中央勘误更正。
+
+- [R537](results/R537-two-complete-radial-systems-with-both-physical-phase-rows-at-explicit-widths.md)：在明确宽度上保完整径向方程及两条实际物理相位行。
+
+- [R538](results/R538-finite-physical-control-of-both-phases-on-the-nonlinear-candidates.md)：两物理控制在非线性候选上的有限相位控制；全角零另付。
+
+- [R539](results/R539-nonlinear-elimination-of-every-radial-cell-at-the-two-physical-locks.md)：逐个径向单元的非线性消去、真实口与原始弱型；中心符号见中央勘误。
+
+- [R540](results/R540-two-moderate-physical-shells-lock-the-rotation-and-signed-phase-of-the-full-traces.md)：两温和物理壳在原固定试场上同时锁定旋数和有符号相位。
+
+- [R541](results/R541-the-smooth-physical-meridional-column-completes-the-actual-rotation-border-on-seven-harmonics.md)：完整物质经向列补足七谐波系统的实际旋数边框。
+
+- [R542](results/R542-complete-positive-cap-coercivity-at-both-physical-double-locks.md)：两旧物理双锁场的完整正帽强制性。
+
+- [R543](results/R543-a-certified-order-ten-material-wronskian-on-both-moderate-shell-candidates.md)：两旧温和壳场上真实10模的全物质Wronskian。
+
+- [R544](results/R544-the-complete-raw-polar-graphs-at-both-moderate-double-locks.md)：两旧双锁场的完整原始极帽图，包含全部帽中转。
+
+- [R545](results/R545-analytic-characteristic-coordinates-on-both-moderate-doubly-locked-media.md)：两旧双锁介质上的真实解析特征坐标。
+
+- [R546](results/R546-current-physical-root-and-positive-collar-coefficients.md)：当前物理根和正侧领圈的完整系数。
+
+- [R547](results/R547-whole-conormal-enclosures-for-seventeen-material-traces-at-both-positive-caps.md)：两个正帽处17个物质迹的完整共法向包络。
+
+- [R548](results/R548-the-same-direction-first-variation-on-both-moderate-doubly-locked-fields.md)：两旧双锁场上同向首阶变分；不代完整反行或高阶传播。
+
+- [R549](results/R549-a-full-radial-nonlinear-zero-through-physical-frequency-nine.md)：物理频率0/3/6/9的真全径向非线性零；实际中心采用负q。
+
+- [R550](results/R550-complete-current-raw-cap-reflections-in-the-true-locked-labels.md)：旧双锁场在真实锁定标签中的完整原始帽反射。
+
+- [R551](results/R551-current-inverse-label-jets-and-complete-conformal-impedance-remainder.md)：当前反标签jet及完整共形阻抗余项。
+
+- [R552](results/R552-the-signed-phase-of-the-nonlinear-projected-meridian-and-its-finite-diagonal-gaps.md)：投影非线性经线的有符号相位和有限对角隙。
+
+- [R553](results/R553-a-strictly-ordered-physical-foot-on-the-nonlinear-four-mode-solution-graph.md)：真四模解图上的严格物理特征脚排序。
+
+- [R554](results/R554-the-current-complete-angular-principal-frobenius-graph.md)：当前完整角主Frobenius图，保全势与归一化。
+
+- [R555](results/R555-the-second-and-all-later-interactions-on-a-complete-angular-central-strip.md)：完整角中央子带中的二阶及全部更高阶作用；根端另付。
+
+- [R556](results/R556-the-prescribed-physical-rotation-at-a-nonlinear-four-mode-radial-zero.md)：同一点的四物质模式真全径向零与指定旋数α；尚非全角零。
+
+- [R557](results/R557-complete-cap-forms-at-the-prescribed-nonlinear-rotation.md)：同一R556真点的完整双帽Frobenius图，设计握区、全部中转及大cut扩展均含。
+
+- [R558](results/R558-the-complete-material-10-and-13-polar-pair-on-both-double-locks.md)：旧R540两场的完整10/13物质极帽配对；扩充有限压缩见其后续短证。
+
+- [R559](results/R559-complete-positive-cap-coercivity-at-the-prescribed-nonlinear-rotation.md)：同一R556指定旋数真点的完整正帽强制性及原始帽比较。
+
+- [R560](results/R560-an-all-frequency-signed-half-turn-gap-at-a-nonlinear-meridional-zero.md)：同一R556点的全频有符号半转模型隙；完整波误另付。
+
+- [R561](results/R561-analytic-characteristic-coordinates-at-the-nonlinear-meridional-rotation-root.md)：同一R556旋数根处的真实解析特征坐标。
+
+- [R562](results/R562-eight-nonlinear-material-modes-on-the-complete-meridian-and-both-true-caps.md)：另一真实介质上八物质模式全径向零、两真帽和同一α联合锁。
+
+- [R563](results/R563-two-completely-matched-material-wave-modes-at-the-nonlinear-four-mode-rotation-lock.md)：同一R556点的完整10/13实际北伴随闭合块，det>.00650154、逆<44.0665；其余Schur反馈另付。
+
+- [R564](results/R564-all-repeated-wave-interactions-between-the-two-actual-turning-circles.md)：两实际转圈之间第二及所有更高阶波作用，保全部中间频；首阶与有限border另付.
