@@ -1,6 +1,10 @@
 name: Serre level 5292 newforms
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/serre-level-5292-newforms.yml
 permissions:
   contents: read
 
