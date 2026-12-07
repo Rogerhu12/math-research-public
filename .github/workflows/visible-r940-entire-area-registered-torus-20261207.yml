@@ -32,7 +32,7 @@ jobs:
       - run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
       - name: Fit the complete doubly periodic surface
         run: |
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_solve_two_intrinsic_metric_components_on_an_area_registered_complete_genus_one_movie_with_only_four_terminal_marks.py)" = 'a84536157d6a13c883739d42280358d3fd2b2179'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_solve_two_intrinsic_metric_components_on_an_area_registered_complete_genus_one_movie_with_only_four_terminal_marks.py)" = '3fd93bc4510f818aadc8833c0c059818ada15d5f'
           python topics/visible-flex-new-mechanism/scripts/r940_solve_two_intrinsic_metric_components_on_an_area_registered_complete_genus_one_movie_with_only_four_terminal_marks.py topics/visible-flex-new-mechanism/computations/20261207-area-registered-whole-torus-four-end-marks-and-two-logarithmic-metric-components.json result
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
