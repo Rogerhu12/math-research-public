@@ -252,3 +252,24 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1070_run
  --family normal-reserve --out /tmp/run134-normal-replay
 ~~~
 原有限回执器 `scripts/resume_20261129/r1070_run134_positive_mast_receipt.py` 与监督源仍按request完整保留。重算产生的场、mesh及逐步观察留临时目录/Actions，不再加入Git。旧时间戳和取消状态由固定历史负责，不能从一次新计算伪造。
+
+
+## Run158 已终止调度状态的派生快照
+
+本次只退出 `notes/run158-spindle-cores-46588052099.json`：28852B，Git blob `1b7df92e279e57509fb6720fbfe00ef8d9ca216d`，SHA256 `bbce67b64a99f08f35037dbe3d57a5ec0b387645310585a5cfaa52eea3b1c7aa`。它记录调度、source校验与artifact身份，不含新的独立场输入。全部原科学与失败范围仍由 [原细化失败和audit中断全文](2026-12-01-run158-original-refinement-failure-and-audit-stride-error.md) 及该文两份完整读取receipt保留。逐字恢复用 `git show 237aa91be29a0f702e823a825b3f506737990b45:topics/visible-flex-larger-amplitude/notes/run158-spindle-cores-46588052099.json`；其全部14任务/工件身份可从此固定原件恢复，原工件不删除。
+
+已实读原快照与完整失败全文：12个design和refine均实际完成，audit子进程真实RC1；A1三个33相位、A2的65相位已返，原17个normal-pair时点和5份全mesh未完成。此处没有声称audit原预算完成；Run160/162及其独立账本、原冻结F3输入、规则读取与继续责任全部保留。F1/F2/F3同g独立G为.5617630077607281/.5617615545927508/.5617568647688169，十二原分支均未过数值条件；原g SHA `08aab08f43f9546bff9186b1b2f0e383a2093de1dc26a57b737165bf855070d4` 不变。其科学失败不是整课题否证。
+
+从零重建依 [完整request](../computations/run158-spindle-core-request.json)（18140B，Git `492051b8d8fcb5a4c5f8d540abd8946cae70e0a9`，SHA256 `bf258e22d64c9df93ec03b053482ae39082e0b7ae8a0e709b4913ff52ea4f2db`）的原producer/execution逐次运行12个seed的D1/D2/D3、原排序freeze、原F1/F2/F3和完整audit；不得把一次worker返回当所有阶段完成。Python3.12.14、numpy1.26.4/scipy1.13.1/torch2.5.1+cpu/matplotlib3.9.2及完整预算均在request。原freeze record为21866B、SHA256 `a3aeec95726c4413c04fe7f81bf58acd5d43a2dafde8144e7ff8ccb00eccd022`，Git `773caa84d507501517af03b340d157ce8abfc2c3`；refine/audit完整工件与精确字节身份在保留全文中。
+
+删除前按当前main树逐项核存在、字节与Git blob，再完整读取以下五项并独立核SHA256，均与原request完全相同，未修改任何一项：
+
+|角色|原完整路径（相对课题）|Git blob|
+|---|---|---|
+|geometry|`scripts/run158_spindle_cores/run158_spindle_geometry.py`|`9d7d7bff8232d145894ab5a0aeab41b636b95a54`|
+|solver|`scripts/run158_spindle_cores/run158_spindle_solver.py`|`7a54ccdbe9ccae269e7a718439dcc8aea6daad9a`|
+|audit|`scripts/run158_spindle_cores/run158_spindle_audit.py`|`88613a4b24d9eb508d7486fa4ecc5be0bb129f74`|
+|contract|`computations/run158-spindle-core-joint-frozen-metric.md`|`bdf59a25380d52ac0a2a064012c078588f069542`|
+|parameters|`computations/run158-spindle-core-parameters.json`|`131cb75f05808bd4abc0db7a86d767e08e0dbbf1`|
+
+完整源字节及SHA256原表仍在request。原科学源、契约、参数、失败报告与全部后续未完成记录保留；不从旧工件挑换科学输入。
