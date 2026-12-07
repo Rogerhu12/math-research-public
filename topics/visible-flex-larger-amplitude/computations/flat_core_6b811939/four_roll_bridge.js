@@ -142,7 +142,8 @@ function liftWord(x,n1,j1,n2,j2){const off=1+n1*(j1+1),t=new Float64Array(1+n2*(
 function run(cap,opt={},emit=console.log){
  const {nrad=6,J=6,nr=20,nq=24,steps=15,roll=1,touch=true,initial=null,physical=null}=opt;
  const inp={...I.INPUT,span:physical?.span||I.INPUT.rho,a:physical?physical.cut:touch?Math.SQRT1_2:I.INPUT.a,kx:I.INPUT.kx*roll,ky:I.INPUT.ky*roll};
- const rows=rowFactory(cap,inp,nrad,J,nr,nq,false,physical),test=rowFactory(cap,inp,nrad,J,nr+5,nq+7,true,physical);
+ const makeRows=opt.makeRows||rowFactory;
+ const rows=makeRows(cap,inp,nrad,J,nr,nq,false,physical),test=makeRows(cap,inp,nrad,J,nr+5,nq+7,true,physical);
  const nf=features(.5,0,nrad,J).length;
  let x=initial||new Float64Array(rows[0].B.length),mu=1e-3,hist=[];if(!initial&&physical)x.fill(.04,nf);
  for(let it=0;it<=steps;it++){let R=evaluate(rows,x,true),s=evaluate(test,x,false),record={it,peak:R.peak,rms:R.rms,independentPeak:s.peak,independentRMS:s.rms,minNz2:s.minNz2,minK:s.minK,maxK:s.maxK,maxEChange:s.maxEChange,maxC:s.maxC,gram:s.gramMax};
@@ -158,3 +159,4 @@ if(typeof require!=='undefined'&&require.main===module){
  const [chart='m',roll='1',nr='6',j='6',steps='15']=process.argv.slice(2);
  const d=P.positiveCap(chart,7,16);run(d.cap,{roll:+roll,nrad:+nr,J:+j,steps:+steps});
 }
+
