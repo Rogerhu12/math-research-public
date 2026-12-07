@@ -72,3 +72,51 @@ This is a uniform continuum implication, not a conclusion from sampled density v
 The retained single carrier is original run **47814749864**, job **146613939784**, scientific source blob **4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6**. Artifact **16057786721**, **10,787,071 bytes**, SHA256 **fd4e8d06fec146247dee811c1d4afd2f64bb6f0affee51808115d31e543622b2**, contains the complete 116,994-vertex and 233,984-face sphere, its true two-jets, actual hard rows, pole jets and soft-only deformation mask. It is the input to a new whole-sphere coordinate and balanced-density diagnosis. Its original construction and shoulder integrations are not repeated.
 
 The six-dimensional two-image registration on the earlier entropy-Wells field is [already completed and recorded](2026-12-07-whole-sphere-uniformization-separates-physical-shape-from-material-registration.md). The present input, equation and purpose are different: produce a rotational intrinsic metric on one complete static carrier while preserving the actual broad rigid seat.
+
+
+## First actual complete spherical coordinates, 2026-12-07
+
+**Finite numerical evidence; no intrinsic circle action is established.** The first
+native calculation is run **47819206143**, job **146629050122**, triggered by
+**fe52d28680ec5c096aab6176cd95eff6c09b3d49**. The source blob is
+**60197ca56093190d6b109bb468a1cc30a71278aa** and configuration blob
+**bd4b6214821940a6418631d3354d675a514ed2d9**. It restored the original complete
+physical carrier, without reintegrating the shoulder or changing a physical point.
+
+All 233,984 triangles of the 116,994-vertex radial sphere were positively oriented
+and the degree was 1. The actual minimum world edge singular value was
+1.0609122949e−7, and the minimum triangle singular ratio was 5.2109885033e−7.
+The conformal-distortion diagnostic therefore uses an SVD directly, without
+forming a squared-condition Gram matrix. The radial map had maximum element
+Beltrami magnitude .776237787 and area weighted RMS .334136244.
+
+The first FLASH map also had degree 1 and no nonpositive spherical triangle.
+Its maximum/RMS Beltrami magnitudes were .867303091/.026821692. Eighty accepted
+orientation-preserving harmonic updates, with 37 rejected step sizes, reduced
+the energy 12.5937503142 to 12.5843543373 and the maximum/RMS distortion to
+.433984496/.018027512. These are measured finite coordinate errors, not exact
+conformal coordinates.
+
+Four actual Mobius updates balanced the physical vertex-area measure. Its mean
+norm fell from .3227541355 to **1.0576951051e−15**; the final three Hessian
+eigenvalues were .597166991, .634500760 and .768332249. The largest vertex mass
+was .000249171, below one half. The final balanced map still had degree 1 and
+no flipped face; its maximum/RMS element distortion was
+**.410874225/.016314964**. The small discrete barycenter residual does not
+remove the coordinate or quadrature errors.
+
+The subsequent first axis test stopped before any axis fit completed: a fixed
+192-nearest-face-center shortlist missed two query rays. It did not show a
+hole in the positive degree-one spherical mesh. The preserved chart is now
+used unchanged by a separate source which expands the shortlist and, if
+necessary, examines all actual triangles. A failed containment test cannot be
+replaced with a nearest-face sample. FLASH, the eighty harmonic steps and the
+completed barycenter calculation are not repeated.
+
+The original receipt records **270.118158060 seconds** including imports and
+the failed lookup. Its partial artifact is **16059858206**, **12,874,315 bytes**,
+SHA-256
+**7ca5c9401b11bda812c9fad40062920c086b76e3656cb2bbe05e04978d157977**.
+It contains the original physical mesh, all raw and corrected spherical
+coordinates, the entire harmonic history, the balanced chart and the actual
+barycenter history. The complete physical carrier itself remains unchanged.
