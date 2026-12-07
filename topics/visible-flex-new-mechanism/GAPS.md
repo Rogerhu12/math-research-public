@@ -1,10 +1,18 @@
 # 离完成还缺什么
 
-截至 2026-12-07 05:07 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
+截至 2026-12-07 06:34 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
 
 ## 真实偏心接收盘与非径共同度量出口
 
 新正口 $C=.20,d=.17,P=2.05$ 的整个圆盘和偏心弯接收盘 $b=.24$ 在所有相位已有同一组材料。半径 $.375$ 的普通与异号球全部通过，初硬内球凸包直径至多 $3.676183$，八标全刚体均方根位移至少 $1.261322811$。全部材料双点的跨相短弦门经过连续域检验。整圆出口已有共同非径正曲率过渡层，并在其后精确接出任长的正则可展浸入。完整闭面尚需确定一段同时满足直径、全法球与接收边界的实体，并实现两个真口之间的共同度量。非径过渡的严格宽度是 $5\,10^{-9}$；较大 $.012,.025$ 已有真实九相场与独立网格收据。 [整盘和全部异号球](results/R940-a-sideways-stationary-polar-cap-meets-a-large-positive-exit-disk-without-the-short-changing-orbit-of-the-earlier-disk.md) · [完整欧氏弯盖](results/R940-a-complete-bent-Euclidean-receiving-disk-retains-both-normal-balls-and-the-diameter-margin-at-the-eccentric-positive-outlet.md) · [同一非径度量及完整平带](results/R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)
+
+## 两个正曲率出口和可展带的真实长度
+
+上盘 $C=.20,d=.17,P_b=2.05$ 现在有两种经完整有向检验的接收件。新增的下盘为 $C=-1.05,d=0,c(0)=.35,s=.75$ 的非旋转 CMC 盘，它可用独立材料时钟。两完整硬件在半径 $.375$ 的全部自球和跨球已经通过，初始内球凸包直径 $<3.70$；上端保留非径过渡和 $.0005$ 平尾后仍可取半径 $.371$、直径 $<3.70195$。需要以同一个度量、完整两端二阶迹和全时法管接起这两片。 [双盘整证和全部物理二阶数据](results/R940-two-independently-clocked-positive-exits-have-a-strict-entire-rolling-ball-and-initial-diameter-window.md)
+
+较长的平尾虽然是精确等距浸入，两固定材料点在初末两相的欧氏弦长不相容。宽 $.08$ 配弯平盘或正 CMC 盘已严格排除；宽 $.12$ 单靠上盘即排任意接收件。禁止的是这些具体剪裁，短尾或较早离开可展材料的桥仍可用。 [同一对材料点和所需半径](results/R940-two-actual-material-points-limit-how-far-the-common-developable-shoulder-can-be-retained-in-any-thick-completion.md)
+
+闭面共同度量的 Herglotz 标量平衡在所有面上成立；用补偿区的符号判断时，须另查两态支撑函数之和。上盘每个非零相差的二形差行列式在全盘为负。相反，这张上盘本身不存在使所有支撑函数均正的空间中心，实际闭补须使用一致的全域法管判据。整盘的两对径口足严格排任世界中心，完整负荷必须改由不依赖支撑符号的法球估计。两态真实边界法向通量在竖直方向均大于 $5.64642$，所以精确闭补的新区域须有 $\int|\det(S_1-S_0)|\,dA>5.64642$。另有严格厚度 $.49$ 的显式平移双曲方片，初末行列式差的无权积分 $>9.23$。四件实际摆放已测17相；最接近的那组所有新增跨球有正余，初径却为 $3.99278>3.71$。这些组件还没有构成一个共同度量闭面。 [四足与全圈有向通量](results/R940-four-true-rim-feet-exclude-every-positive-support-center-for-the-eccentric-positive-outlet.md) · [全闭恒等式、精确方片及约束范围](results/R940-a-whole-exact-translation-saddle-can-supply-the-opposite-sign-in-the-closed-common-metric-herglotz-identity.md)
 
 ## 大幅圆盘的两次完整否证
 
