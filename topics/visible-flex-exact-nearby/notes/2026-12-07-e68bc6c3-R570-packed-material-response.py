@@ -79,6 +79,8 @@ def price():
         "abs((y[0,0,0]-y[-1,0,0])-150339791332564632726461/2**128)+2e-14*(abs(y[0,0,0])+abs(y[-1,0,0]))+1e-30")
     s=change(s,"abs(ga@y[anchor,:,0])+8.747e-17",
         "abs(ga@y[anchor,:,0]-29756493648893159442542/2**128)+2e-13*(abs(ga)@abs(y[anchor,:,0]))+2.24e-20")
+    s=change(s,"    aN=.143429934*(3*j*weights)*y[-1,:,0]-bn0[:,0]", "    aN=.143429934*(3*j*weights)*y[-1,:,0]-bn0[:,0]\\n    aS[0]-=.000035918233789*y[0,0,0]; aN[0]-=.000004099098897*y[-1,0,0]")
+    s=change(s,"extra+=1.000008*delta*norms(y[side,:,0]*sd)","extra+=1.000008*(delta*norms(y[side,1:,0]*sd[1:])+(8.147e-8 if side==0 else 1.235e-9)*abs(y[side,0,0]))")
     s=change(s,"[(0,.000948545),(-1,.000083153)]", "[(0,.000088312),(-1,.000016163)]")
     s=change(s,"    extra+=.000011165", "    print('ACTUAL_CAP_TRACE_NORMS',*[norms(y[i,:,0]*sd) for i in (0,-1)],eta,flush=True)\\n    extra+=.000011165")
     return install_split(s)''')
