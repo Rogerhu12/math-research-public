@@ -1,0 +1,33 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "absScalarShift": 8.9594e-11,
+  "angles": 1024,
+  "materialCells": 1363,
+  "commonProbabilityShiftCells": 32,
+  "relativePartition": 0.005,
+  "h": 0.00390625,
+  "a": 0.00390625,
+  "l": 0.21875,
+  "smoothingWidth": 0.0009765625,
+  "integralQprimeDerivative": [
+    10182857957.754484,
+    19074404166.70245
+  ],
+  "integralQDerivative": [
+    -9608100079.49065,
+    -5021016284.145104
+  ],
+  "slopeAndRadiusAssumptions": "common nonnegative smooth probability convolution; abs phi and abs phi-prime at most one",
+  "integralLogRadius": [
+    -3.0469166164203796,
+    3.0469166164203796
+  ],
+  "integralInwardSlope": [
+    -1015.9008893398161,
+    1015.9008893398161
+  ],
+  "signedDirectMeanDerivative": [
+    483649708.56716585,
+    1112231397.6439824
+  ]
+}
