@@ -123,3 +123,29 @@ The unchanged [complete request](../computations/run149-r1180-full-signed-tube-i
 | computations/run149-r1180-full-signed-tube-interval-parameters.json | 4136 | fcc409757771ec36df9e918d000b624056df2a16 | 31e750e9f25c43dd72408f244d75477160ad8faa62998fbdc213403e196c67c5 |
 
 After restoring the request's environment, reproduce with python -u scripts/resume_20261130/r1180_run149_signed_tube_interval.py --parameters computations/run149-r1180-full-signed-tube-interval-parameters.json --out RUNTIME. Exact retired JSON is recoverable by git show fd59c72cd96cdcc05c0c4460acac443597f3b261:topics/visible-flex-larger-amplitude/notes/run149-r1180-full-signed-tube-interval-46433859874-1.json into a runtime directory and checking the SHA above. The terminal certificate's separate original identity remains 5726 bytes / 7d2deb64d70f194922e05ab443a0b88eb834b227695936b9c29c8ad395883dd8. The final FIFO's 1,192,863 remaining records concern only .930 curvature, whose strict negative witness was already found; they do not represent an unpaid .917 tube domain. Full replay and the 62,028,876-byte FIFO identity remain in the request/proof/history.
+
+## Naturally completed Run54 and Run56 scientific returns
+
+The full scientific records and the complete mathematical reports for [Run54](2026-11-29-run54-three-complete-prebent-waist-terminals.md) and [Run56](2026-11-29-run56-three-original-half-transfer-flare-terminals.md) have been read. Both scientific children returned naturally with exit 0 after all 18 stages, all three 71-phase exports and 21 actual meshes. Run54's outer Actions job was cancelled only during post-checkout, after the scientific/export step succeeded; that administrative cancellation is not relabeled as whole-job success. Its completed child has no unknown scientific suffix.
+
+Only the following **36,478 bytes** of compact generated observations are retired. Both full mathematical reports, both full identity companions, every independent scientific source, every parameter file and both complete requests remain in current main. Root checked all 21 Run56 and all 16 Run54 scientific bindings against current main: their 25 distinct Git blobs agree exactly.
+
+| Retired path under notes/ | Bytes | Git blob | SHA-256 |
+|---|---:|---|---|
+| run56-half-transfer-flare-46188700000-1.json | 21583 | 2cfbe5cc126eb96fb4379ca418e110424933863a | 114ecd2b4c8a78da849d7c2d9320a80f01ff6230713379a4200c2146e685e635 |
+| run54-prebent-waist-46184263875-1.json | 14895 | 07ad51c5bad5dc9126a6c4e816da0a13bb0a2f0e | 29c237bba6a348b8e482062c9ea301d5b580c7a368cc9a707749ec8d16509b07 |
+
+Run56 is run 46188700000/job 141114328452, source e3267ada9a3fec4df947da7ff7dccb01fe270884, child 2890, returned 2026-11-29T01:16:45Z. Run54 is run 46184263875/job 141100511438, source 98df101c0538fa9d6e6a8efc035564c88a6cc8f8, child 3186, returned 2026-11-29T02:07:04Z; its completed scientific step ended at 02:07:08 UTC, before the outer cancellation at 02:07:25 UTC. All existing failure conclusions, including the large actual Gram defects, remain unchanged.
+
+The unchanged full requests are:
+
+| Complete retained request under computations/ | Bytes | Git blob | SHA-256 |
+|---|---:|---|---|
+| run56-half-transfer-flare-request.json | 32263 | 2e533c1a2799ea35d16a128cffde2a0672b5f4ca | d3f83c9134cb041e72b49879eeb5af36f06396ce16f25f6c3e73535d1e342152 |
+| run54-prebent-waist-request.json | 26959 | 9ea19201b3eb80bb84fca6f63cdaf7f6033da73d | a9dcf1952383786ad1c4aa7f1c642b28a7b95d86f68540b53ba61b777d0d1c8c |
+
+These bind the complete input words, environments, original stage budgets and every full scientific file. The retained original-and-retired-output-identities companions are Git 83ed6a6e113df3aa68e61942e0777f2f6f1114af (Run56) and c86d2d8f0753bc5b107b5bf84c4e1c167b7dbbb2 (Run54). They retain all original report/point/mesh identities and are not deleted. Historical identities of larger original serializations in those reports keep their original meaning.
+
+After restoring each full request's environment, Run56's entry is scripts/resume_20261128/bent_half_transfer_flare_phase.py, with --params computations/bent-half-transfer-flare-phase-design-v1.json, --geometry-source scripts/resume_20261126/r793_prebent_transfer_and_shared_heads.py and --export-source scripts/resume_20261128/closed_body_mesh_r772_terminal.py. Run54 uses scripts/resume_20261128/bent_prebent_waist_phase.py, --params computations/bent-prebent-waist-phase-design-v1.json, --geometry-source scripts/resume_20261126/r791_prebent_lever_waist_two_jets.py and the same export-source. Set --out to a runtime directory and keep each request's complete original protocol.
+
+For either exact compact observation, use git show 65d888d927689c276f8e579a575d2a5544cd219e:topics/visible-flex-larger-amplitude/notes/PATH into a runtime directory, and verify the table's SHA-256. The ordinary deletions preserve Git history. Inspected Run70/150/152 nonterminal records remain; none is called a complete return or retired here.
