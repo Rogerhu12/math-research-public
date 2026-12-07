@@ -57,3 +57,35 @@ $$
 The ordinary first-layer Tate condition suffices when $P=p$. With a deeper common endpoint power and only a first-layer exceptional image, one may apply (3) with $P=p$; the stronger depth in (3) requires its displayed congruence or the independent numerical inequality for $b$. The weighted equalities (1) do not require any Tate congruence.
 
 Thus the initial residues and their orders can be tested beyond the parity criterion, using one fixed rational point and only primes from the specified endpoint. For instance, if both endpoints are nontrivial square $P$th powers, the first layer is exceptional and each side has $a_q<p$ at all its poles, both classes are nontrivial and their product is nontrivial by R2095. The unramified and matched two-Selmer consequences in the previous note then apply with their stated local hypotheses. The argument does not require an infinitude or density theorem about primes satisfying an elliptic Wieferich condition. It leaves open the case in which poles meet the simultaneous divisibility requirements.
+
+## The order at the exceptional prime, and rank over the original cubic field
+
+Assume $u,v$ are square $P$th powers and the first-layer Tate congruence at all poles. Write $k=h+1$ for this hypothesis, or $k=2h$ if the Tate congruences hold modulo $P$. The first layer alone with $P=p$ gives $k=2$. Define
+$$
+  D_{p,k}=\operatorname{ord}_{E(\mathbf Z/p^k\mathbf Z)}(G)
+          =d_p\,p^{\max(0,k-a_p)} .
+$$
+For the same $N$ as in (1), the first small-prime type $j=0$ in (2) of the [three-form calculation](2026-12-08-the-three-quadratic-forms-at-an-original-half-point.md) requires $D_{p,k}\mid N-1$ or $D_{p,k}\mid N+1$. Its second type $j=1$ requires $D_{p,k}\mid N-3$ or $D_{p,k}\mid N+3$. Thus the least common multiple of the actual orders $\operatorname{ord}_{E(\mathbf Z/q^{v_q(v)/2}\mathbf Z)}G$ at $q\mid v$ has greatest common divisor with $D_{p,k}$ dividing $1$ or $3$ in the respective cases. For instance, if some $q\mid v$ has $p\mid d_q$, then necessarily $a_p\ge k$.
+
+To check the branch at $p$, write $u=a^{2P},v=b^{2P}$. The prime factors of $a,b$ are all $\pm1\bmod p$, so both endpoints are $1\bmod p^k$ under the corresponding Tate congruence. The sign in the parameter of this note gives $f(c/d)=v/u$, which is $1\bmod p$. In the $j=0$ alternative of the three-form calculation the root $c+d=0\bmod p$ would give $f=-1$. Hence $p^k\mid d$ and $p\nmid c$. Equation (2) gives $X(NG)\equiv1\bmod p^k$; on the smooth curve its ordinate is then congruent to $2$ or $-2$ modulo $p^k$. In the $j=1$ alternative the root $c=3d\bmod p$ would again give $f=-1$. Thus $c/d\equiv-3/2\bmod p^k$. At this parameter $F(-3/2)=9/16$, so the two ordinates of the quartic satisfy $y\equiv\pm3/4\bmod p^k$. The explicit line and $X$-coordinate formulas give $Q\equiv G$ or $-2G\bmod p^k$. This proves the assertions for $NG=2Q+G$ in both cases.
+
+If $v>1$ then $N\ne\pm1,\pm3$, since $NG$ is in the formal group at every prime dividing $v$, whereas $X(G)=1$ and $X(3G)=121/9$. Therefore $|N|\ge D_{p,k}-3$. If $a_p=1$, then $D_{p,k}\ge p d_p$. The denominator of $X(d_pG)$ is divisible by $p^2$, so the same height comparison as before gives
+$$
+ d_p^2\widehat h(G)\ge\log p-\tfrac16\log81,\qquad
+ \log v\ge N^2\widehat h(G)-4.33 .
+$$
+Consequently
+$$
+ \log v\ge p^2(1-3/(p d_p))^2(\log p-\tfrac16\log81)-4.33
+           >\tfrac12p^2\log p\qquad (p\ge41).                      \tag{4}
+$$
+Indeed $(1-3/p)^2>0.85$ and $(\log81)/6<0.2\log p$ throughout that range.
+
+For an actual non-CM exceptional curve in the negative-square family, the cubic field $F_C$ of a nonzero two-torsion point is an $S_3$ cubic field, with quadratic resolvent $k=M=\mathbf Q(\sqrt{-3})$, also the original Cartan field $K$. The reduced denominator is $n=(uv)^2$ since $J=-432(S/(uv))^2$ and $(uv,6S)=1$. Thus (4) gives $\log n>p^2\log p$ on the original first layer, already when the other endpoint is $1$. This exceeds the two explicit finite-place thresholds for missing augmentation components:
+$$
+ \frac{p(p-1)}4\log p,\qquad
+ \frac{p(p-1)}4\log\left(\frac{p(p+1)}{p-1}\right).
+$$
+The first applies to **every** even principal series $\{\alpha,\alpha^{-1}\}$ with $\operatorname{ord}\alpha>4$, and every corresponding weight-two new system of exact level $p^2$ and trivial character. The second applies to **both parities** of the depth-zero cuspidal types indexed by $\beta$ with $\operatorname{ord}\beta>4$ and the corresponding exact-level systems. The cubics may have negative discriminant in both finite-place arguments. In the cuspidal case the specified augmentation representation is $W\epsilon_K^e$, where $W$ is the standard representation of this same $S_3$ and $\epsilon_K$ is the quadratic sign. Here $k=K$, so $W\epsilon_K\simeq W$. All these systems consequently acquire new Mordell–Weil rank over the same $F_C$. [Principal-series denominator theorem](2026-12-07-the-entire-denominator-and-height-from-one-original-two-neighbor-packet.md) and [cuspidal denominator theorem, including imaginary quadratic resolvent, §§6, 8–9](2026-12-07-the-norm-circle-at-a-pole-and-the-entire-cuspidal-two-neighbor-packet.md).
+
+For example, when both endpoints exceed one and $a_p=1$, the failure of new rank in even one of the stated systems excludes each individual half. The two classes are then independent, and give the ordinary unramified and matched two-Selmer conclusions at their stated dyadic thresholds. This implication holds for arbitrarily large contact conductor. The proof places its alternative at the original prime and the original cubic field; a priori universal absence of such rank growth or of the case $a_p\ge2$ is open.
