@@ -1,0 +1,45 @@
+name: Develop the finite-amplitude entire reflected sphere on a fixed metric
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/run-the-full-round-cap-and-negative-belt-at-true-finite-heights-20261207.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual-closed-fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_the_second_and_third_order_whole_cap_obstruction_at_the_mixed_curvature_sphere_mode.py
+            /topics/visible-flex-new-mechanism/scripts/r940_tune_the_initial_mixed_curvature_bridge_for_simultaneous_first_and_third_order_full_cap_matching.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_a_finite_height_on_the_reflected_complete_mixed_curvature_sphere_at_one_fixed_intrinsic_metric.py
+      - name: Select a single initial bridge metric and solve twelve finite physical fields
+        run: |
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_compute_the_second_and_third_order_whole_cap_obstruction_at_the_mixed_curvature_sphere_mode.py)" = 4080fdca327b229d6e0d3ce6e403e23038eac34b
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_tune_the_initial_mixed_curvature_bridge_for_simultaneous_first_and_third_order_full_cap_matching.py)" = 04fc788d823818c14005574ec47106784e366563
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_continue_a_finite_height_on_the_reflected_complete_mixed_curvature_sphere_at_one_fixed_intrinsic_metric.py)" = 9afeee9450ebe0bc6200860f0872f1e24a23df4c
+          python3 -m venv "$RUNNER_TEMP/flex"
+          "$RUNNER_TEMP/flex/bin/pip" install --only-binary=:all: numpy==2.5.5 scipy==1.18.1
+          "$RUNNER_TEMP/flex/bin/python" topics/visible-flex-new-mechanism/scripts/r940_continue_a_finite_height_on_the_reflected_complete_mixed_curvature_sphere_at_one_fixed_intrinsic_metric.py --out fields
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-finite-amplitude-two-round-caps-and-their-whole-mixed-belt
+          path: fields/
+          if-no-files-found: error
+          retention-days: 45
