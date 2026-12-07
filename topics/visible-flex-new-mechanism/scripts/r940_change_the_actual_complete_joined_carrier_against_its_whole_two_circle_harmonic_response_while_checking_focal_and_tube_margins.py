@@ -49,7 +49,9 @@ def basis(W,centers,dirs):
                 a=w.v[:,:,None]*nn[None,None,:]
                 rid=ix[:,None]*18+np.arange(18)[None,:]
                 rids.append(rid.ravel());cids.append(np.full(rid.size,js*K+k));vals.append(a.ravel())
-    return coo_matrix((np.concatenate(vals),(np.concatenate(rids),np.concatenate(cids))),shape=(18*len(W),K*len(spacings))).tocsr()
+    dims=(18*len(W),K*len(spacings))
+    if not vals:return coo_matrix(dims).tocsr()
+    return coo_matrix((np.concatenate(vals),(np.concatenate(rids),np.concatenate(cids))),shape=dims).tocsr()
 B=basis(WW,sites,directions);dim=B.shape[1]
 def geom(W,reference_normal=actualN):
     a,b=W[:,1],W[:,2];N=np.cross(b,a);area=nrm(N);N/=area[:,None]
@@ -172,7 +174,7 @@ def try_steps():
         if delta is None:
             rec["accepted"]=False;res.append(rec);print("physical harmonic control",json.dumps(rec),flush=True);break
         coeff,newW,ng,E,fac=delta;rec.update(accepted=True,accepted_fraction=fac,shape=geometry_report(ng),harmonics=pair_report(E))
-        res.append(rec);print("physical harmonic control",json.dumps(rec),flush=True)
+        res.append(rec);np.savez(out/"accepted-rim-shape-checkpoint.npz",coefficients=coeff,source_centers=sites,source_normal=directions,history=json.dumps(res));print("physical harmonic control",json.dumps(rec),flush=True)
         if it+1<cfg["max_steps"]:E,J=measure(newW,True)
     return coeff,res
 def fine_test(Wquarter):
@@ -183,6 +185,12 @@ def fine_test(Wquarter):
     levels=level_density(x,f,1-u[:,0],-gr[:,0],ell2)
     return E,levels,dict(ell=ell2,max_log_density_range=float((levels[:,3]-levels[:,2]).max()),max_angular_rms=float(levels[:,5].max()),residual=float(res))
 co,history=try_steps()
+if "previous_measured_uniform_peaks" in cfg:
+    check=np.array([h["harmonics"]["uniform_cross_peak"] for h in history if h["accepted"]])
+    expected=np.asarray(cfg["previous_measured_uniform_peaks"])
+    if len(check)!=len(expected) or np.max(np.abs(check-expected))>5e-10:raise ValueError("original six physical steps did not replay")
+    print("retained six physical coefficients recovered with response difference",float(np.max(abs(check-expected))),flush=True)
+np.savez(out/"accepted-rim-shape-checkpoint.npz",coefficients=co,source_centers=sites,source_normal=directions,history=json.dumps(history))
 best=physical(co);Efin,lev,lf=fine_test(best)
 upper=world.copy()
 for start in range(0,len(upper),24):
