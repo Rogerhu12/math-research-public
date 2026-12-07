@@ -97,3 +97,9 @@ R2112首次CAS13:52:55 UNKNOWN，失败对象2f39a0d17b1972f40878951e926b1bf01d8
 R2112已成功ada5e212252e15036e96bf4db2d91fb5900d2087/blob503b73238761102c5d5d25a2be66508da4c6783a逐字回读。height新三核源初推13:56发生409，根收到后立即rerun实pull，完整日志如下；本次H压缩前逐字归档。
 
 2026-12-07 13:56:43 UTC公库实际git pull --rebase成功HEADcce28cbdffeebb869ba457e30620bc4772718ef1；14:01:42私库成功HEAD8b2a25e90a2b67809fc3ecc0830d20b4ba859a1d。run47758374113/job146687311130完整setup至cleaning日志root亲读；私pull网络延迟约5分钟但最终fast-forward。实际git对象给公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤14:56 UTC。
+
+## 2026-12-07 — R2112§5保持原两点的真有理三挠标记
+
+- **R2112应用补充：原两点保留的真有理三挠标记**：[同一R2112 §5](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。同一C的全层CM对照平方类仅1/−3，经Q上三同源取y²=x³+b²，保原两点与全部Selmer条件。2处tame三好模、p处固定基惯性选向全付；7·13·37|S，13/37新增相交迹全消。任预设p0十一模十二，两任大真惰极点皆3mod4、过原Tate同余且χ12正的原全族由13迹−5排全部p37；可使p本位两类零、接触幂筛不适用、D⁺>p0²。全部接触大且三标记约束相容的原输入仍留。
+
+源6ed6497c1bde01eac3d4de5503478c99af39b349/blobe41ed75e3004b15646af796192fbb1d289490719按SHA根全文核；二处完整tame模型、p处共同I₀上不同的niveau-two角与有理3同源保全部Kummer条件逐项核。root实际JS执行7/13/37完整点数，所有集合与源一致；r,s指定p0族逐CRT核且不宣称全local相容。R2052可改源扭、R2107本原假设的不同范围准确保留。R2108§6已成功04612f290c5ac0f847eafc218082879d042702be/blob310d32e2270eb0ee72110687a567e0959bf01814逐字回读。

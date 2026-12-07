@@ -16,6 +16,10 @@ R2112首次CAS13:52:55 UNKNOWN，失败2f39a0d17b1972f40878951e926b1bf01d8d7022�
 
 ## 最新正式结论
 
+- **R2112应用补充：原两点保留的真有理三挠标记**：[同一R2112 §5](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。同一C的全层CM对照平方类仅1/−3，经Q上三同源取y²=x³+b²，保原两点与全部Selmer条件。2处tame三好模、p处固定基惯性选向全付；7·13·37|S，13/37新增相交迹全消。任预设p0十一模十二，两任大真惰极点皆3mod4、过原Tate同余且χ12正的原全族由13迹−5排全部p37；可使p本位两类零、接触幂筛不适用、D⁺>p0²。全部接触大且三标记约束相容的原输入仍留。
+
+本次R2112§5完整源6ed6497c/blobe41ed75e根按SHA全文，2/p全惯性及固定三证书独核完成；原C未再二扭。R2108§6上次成功04612f290c5ac0f847eafc218082879d042702be/blob310d32e2270eb0ee72110687a567e0959bf01814逐字回读。
+
 - **R2108应用补充：十一模十二的整裂接触**：[同一R2108 §6](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。原J=−432S²/(uv)²，D=u²+v²的1mod12整素幂部分D⁺必有本原M范数β，(β/β̄)³=χ12(uv) modpʰ；D⁺>1给3p²ʰ/4或p²ʰ/4下界，所有p11最高层另整除一个固定非零整数。D⁺1且χ12负合旧p5号排全部p37；两任大Gaussian素构造无界原族，能避两接触旧幂条件及任意有限小极点。不同p可异选向，矩阵近标量不损深度；一般D⁺任大、正号及其他原参数继续。
 
 
@@ -32,11 +36,11 @@ R2110成功34d4416edce8daa988cc62b5e47c4b675b7d1703/bloba102c9da226ff9dd894cd50e
 
 ## 下一真实消费者与待根审源
 
-1. height三核完整源已成功6ed6497c1bde01eac3d4de5503478c99af39b349/blobe41ed75e3004b15646af796192fbb1d289490719，notes/2026-12-07-a-rational-point-of-order-three-on-the-full-depth-eisenstein-comparison.md。root已通过消息全文数学核并独自实际执行7/13/37固定迹证书，全表吻合，待按SHA直接读最后全文。具体C在2的tame三好化及p的完整惯性基型锁A_d平方类{1,−3}，3同源规范成Q三挠A_{b²}。13/37新增标记障碍；p0十一模十二、两真惰极点3mod4的CRT闭族避旧p5号和p本位检测。三次原分划的未分歧二角L/F与Minkowski单深度无log界正在完整独稿，未先登记。
+1. height三核已正式并R2112§5，不再重复登记。负号理想/固定b四处单位类全文a6f0159e8d93592c9cfcd187a1820d858fef2264/blobd4f322d951c98e620e5b6ecb71a6949e58cadecc，notes/2026-12-07-the-negative-ideal-class-of-the-original-pure-cubic-field-and-its-least-prime.md，root已按commit核准确路径、待全文。原F=Q(∛(2uv/S))、L=F(√(1+γ²))处处未歧且2/3/uvS全裂，Minkowski负素与三标记给单p无log界；不同p可能匹配三个不同CM迹，不可误合成一条迹的整积。该稿待全文/root证书。
 
-2. global两新层源71c3dbabc8c16c2030ce403d98a496f0f6580230/blobc82bfc015bb52924996a75602de6b4a2a5ccbe60，notes/2026-12-07-the-two-new-neighbor-packet-and-the-integral-real-quadratic-torus-test.md，root直接全文已读、数学初核。原真2-neighbors加dual μ2，2p² St₂的−11 period非零每型≳p^(1/5)/logp；真F必要中心零/双零，2裂k下同实环面mod3测试需要原本征单位。此不是已存在的单位。BSV两权一伴角6903字符源已消息送根，待主源与全refinement核；γ=1+8p√d给变奇ξ，p²/2p²原g所需全gcd squarefree与四奇线不能略过。
+2. global两新层源71c3dbabc8c16c2030ce403d98a496f0f6580230/blobc82bfc015bb52924996a75602de6b4a2a5ccbe60，notes/2026-12-07-the-two-new-neighbor-packet-and-the-integral-real-quadratic-torus-test.md，root直接全文已读、数学初核。原真2-neighbors加dual μ2，2p² St₂的−11 period非零每型≳p^(1/5)/logp；真F必要中心零/双零，2裂k下同实环面mod3测试需要原本征单位。此不是已存在的单位。BSV两权一伴角已推d620b9cec7632985469f44d8d5c1257b27e0501b/blob9d4b14befe9c66fcb596618f369280d9a7c94208，notes/2026-12-07-two-central-values-for-the-same-original-real-cubic-neighbor-and-an-integral-torus-period.md；消息全文数学初核，Münster Ass1.3/ThB主页根读，Ast§9.1(193)已根读，全部假设/四refinement待核；γ=1+8p√d给变奇ξ，p²/2p²原g所需全gcd squarefree与四奇线不能略过。
 
-3. kummer三下降/CM全BSD稿在/dev/shm/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md及V8缓存，待主源/完整wild下降根核。**单ℓ活跃支已由BVY Th8.1旧x^p±y^p=Cz³(C1/2)全排，不能登记BSD小ℓ窗为新覆盖。** 正在转两/多活跃素、真实A_b的3下降消费者。BF2206.09874 Cor2/Cor8、BT Annals2026 Th1.1待root直接读。
+3. kummer三下降/CM全BSD完整稿已推8f4ef917ce751d603f876ac90c2fb099d6979a1b/blobfd496608b1f3b8c7dbb6a88e5b00ad861aabde26，notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md，19580字符，root待全文/完整wild下降核。**单ℓ活跃支已由BVY Th8.1旧x^p±y^p=Cz³(C1/2)全排，不能登记BSD小ℓ窗为新覆盖。** 正在转两/多活跃素、真实A_b的3下降消费者。BF2206.09874v3 Cor2及‘所有Q-CM’说明root已直接读；BT Annals2026摘要已根读，Th1.1全文待读。
 
 4. 八线bf0e41d7/blob5ace0aa、单因子666bdc8a/blobe648aa2、七母dacd92cb/blob9624d7ff原全路径及已读原页在档。root已读两八线全文/有限型/同尖/矩，S₄ BSV桥仍待主源完整；七type/原period接口待核。已否定桥继续封口：同奇偶有向交数恒零；跨导子mod3本原性升导可失；逐Hilbert共轭另选CM图非同一全局图。
 
