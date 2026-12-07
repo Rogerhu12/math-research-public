@@ -93,3 +93,5 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
    read('./2026-12-07-e68bc6c3-R557-nonlinear-whole-first-receipt.json'));
  console.log(JSON.stringify({sha256:SHA(JSON.stringify(data)+'\n'),data}));
 }
+
+export {weightedLangerPieces,weightedAiryTail};
