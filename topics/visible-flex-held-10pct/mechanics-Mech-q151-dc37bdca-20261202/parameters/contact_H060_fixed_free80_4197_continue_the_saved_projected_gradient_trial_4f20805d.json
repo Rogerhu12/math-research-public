@@ -1,0 +1,26 @@
+{
+  "read_ref": "1703c2d318b629e24d0fa4cebfef7841e82f9960",
+  "measured": [
+    "results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/output/actual_H060_fixed_free80_4197_field_and_8192_trial_cursors.json",
+    "60f09a3e6bb282c62248faaf80f7a29a0f68c30a17f3b0fbcb2dbe5209d175fe"
+  ],
+  "read_manifest": [
+    "results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/run.json",
+    "5f273049ddac6511aab4b4ee35c84429551cc144713f5b8b6d42356899dbbd4c"
+  ],
+  "reader_run": 47751453902,
+  "reader_commit": "0d5b100bb756e75ee2ceba7781a59637b6a7fd8f",
+  "reader_plan": [
+    "parameters/read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.json",
+    "42675462e99e48ed2ce9e0a9a8e838dd27ad30c792b69fbcc89327377becca1e"
+  ],
+  "later_archive": {
+    "run_id": 47754978080,
+    "job_id": 146416209214,
+    "source_commit": "e18456954de259418289d8a5b3ab90c8ab1be022",
+    "archive_id": 16047447921,
+    "archive_name": "q151-extension-47754978080-1-H060-fixed-free80-4197-from-the-measured-half-step-and-its-8192-source",
+    "archive_bytes": 5936338,
+    "archive_sha256": "5536bccce6a6d0a4044c31111e796021a330040f543abe52cd07a69c030ee9d2"
+  }
+}

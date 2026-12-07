@@ -1,19 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "346: receive the measured 125-degree control and signed incoming torque window from its original archived run, without new integration or equilibrium controls.",
+  "purpose": "347: continue the actual H060 fixed-free 80-degree projected-gradient trial from its 1873 retained material tiles, preserving the two completed rejected trial sources and the original acceptance rules.",
   "jobs": [
     {
-      "name": "read-H060-fixed-free-125-and-the-signed-115-120-125-window",
-      "script": "read_H060_fixed_free_125_and_its_three_measured_predecessor_source_comparisons_4f20805d.py",
+      "name": "H060-fixed-free80-finish-the-saved-8192-projected-gradient-trial",
+      "script": "contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H060_fixed_free_125_and_its_three_measured_predecessor_source_comparisons_4f20805d.json",
-        "--plan-sha256",
-        "063efaa10572b82c8c5954fd806db2e2bc9ae2f8c33541236b754df363186331",
+        "--request",
+        "{task}/parameters/contact_H060_fixed_free80_4197_continue_the_saved_projected_gradient_trial_4f20805d.json",
+        "--request-sha",
+        "e323976e699def35320df8e7ff83a06b499c24d3a89f4d3057ac9204b1154ea8",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]
