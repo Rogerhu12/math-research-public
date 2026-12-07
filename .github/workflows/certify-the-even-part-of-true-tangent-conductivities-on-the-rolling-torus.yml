@@ -1,0 +1,39 @@
+name: Bound the complete paired physical conductivity on the rolling torus
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/certify-the-even-part-of-true-tangent-conductivities-on-the-rolling-torus.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bound:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_even_part_of_the_actual_rolling_torus_conductivity_on_every_tangent_plane.cpp
+      - name: Enclose the actual symmetric shear operator on the complete parameter boxes
+        run: |
+          test "$(git hash-object 'topics/visible-flex-new-mechanism/scripts/r940_bound_the_even_part_of_the_actual_rolling_torus_conductivity_on_every_tangent_plane.cpp')" = '0dbfed05e18b59fe266ef237fdcb52efb1d33584'
+          python - <<'PY'
+          from fractions import Fraction
+          from math import comb
+          amp=Fraction(2023*4**384,1000*comb(768,384))
+          assert (amp*(1<<36)).numerator//(amp*(1<<36)).denominator == 4830116958467
+          PY
+          g++ -O3 -std=c++17 -Wall -Wextra -ftrapv 'topics/visible-flex-new-mechanism/scripts/r940_bound_the_even_part_of_the_actual_rolling_torus_conductivity_on_every_tangent_plane.cpp' -o paired-bound
+          ./paired-bound
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: all-tangent-planes-paired-conductivity
+          path: paired-conductivity-integer-result.json
+          retention-days: 14
