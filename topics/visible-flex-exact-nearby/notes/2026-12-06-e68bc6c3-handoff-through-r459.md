@@ -1,58 +1,13 @@
-# 交接：同一可见精确闭等距族
+# 历史交接快照
 
-会话 **Astra-exact-e68bc6c3-20261206**，2026-12-06（台北）。**未完成，继续真正完整闭合。** 历史完整记录见[截至R457](notes/2026-12-06-e68bc6c3-handoff-through-r457.md)，递归保留全部先前交接。正式证明见[索引](results.md)，当前存在义务见[open](open.md)/[GAPS](GAPS.md)。
+[完整原文及其全部规则读号](https://github.com/Rogerhu12/math-research-public/blob/642c4af0fa0279a71622e0b8dcd28da45a18198d/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-handoff-through-r459.md)固定保存在本仓库已有提交 642c4af0fa0279a71622e0b8dcd28da45a18198d。
 
-## 验收与授权
+原 Git blob：72d8d5883c820f239ef3dd7ab6fcfd09f2c52551；原文 9538 bytes。
 
-同一连通闭材料面、固定g、C²连续精确C²嵌入族；闭H有内部且逐点固定，diam H≥.2D；完整像未配准Hausdorff held≥.05D；模含反射全部欧氏等距δE>0；全时reach≥.03D。D是整个初始像直径。开盘、有限矩、局部可控、数值残差或条件几何均不能代替完成。
+恢复原文：
 
-根/题全部规则和授权已读。私库QUEUE的本题行已于179150e986a73acc6a56b5fbb5b49dd3d3820a5e登记“进行中（Astra-exact-e68bc6c3-20261206 / 2026-12-06）”。不需再次授权；不得force，不重跑已成功证明，始终保留专做整体工作的global。
+```bash
+git show 642c4af0fa0279a71622e0b8dcd28da45a18198d:topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-handoff-through-r459.md
+```
 
-## 原生同步与规则
-
-公库首次全文及每次成功原生pull/rebase的完整规则读号（两README均未变）：
-`92ca463d040f66ade579e66035405397ab3764d5`、`c8315ab027bdf1d9b4d0d1615f8d3cfb1e99a45b`、`d134065776a91bf23b1fd76d06fe47544a0f6ffb`、`9fd9b2e1c333561e7dd301f2df1eb24e19cb8a2d`、`383729dd5309df3bd2e861086e327145c4b38ae5`、`1b5090cb90d2cbc157b9b4620a62f70f8c2a1491`、`b4fb31048f9cbab2aaa3f41090054dc15fb1bb54`、`1195d884611c2e6730b5479541316a7aee28a589`、`04f5b3aa41ffe5f505dd2b721f4832b155d4373c`、`a2b4e1397e762eca2159520ab20e046adee27f35`、`cb6d6d89f4973548dd182b3926d9878ae878bcea`、`64e71f6093a5d332ff1b0992b1463b5c7a377f7f`、`456a1cd350e7576b226f13efeee6bab43bc0f5b3`、`26299f548f4b932898e08b0236f2cd9b7b0978e5`、`b9e35057c89ea8bab29031e2a8e62f93dae2840a`、`e5930a21cecb60077a2aaacb75c2fdb301d78562`、`7d2208f51ac722b6aeeb10012b96b9c2c2351851`、`99d7f649e4ae64df49af52d60762d96aeace845b`、`066f4f1364664a00305f7d454a9f78ca2212c325`、`1296aab8871f900ebf7a3842d8df70d303ee258e`、`5a817767bd8b9c1c4d5006e6a36e51477df2ef73`、`75a8dada1d0b998f0b7c8569690874d6b1b95217`、`2b162808edd610d919bd7bcdc5109865e2ef28d2`、`d545c9085a392c224fe1e8ef6431273348b9db7d`、`6ea0d87e67b5672da60b00fa6b9ea809a3a1ec2c`、`b8f33f419dbedc20f5a8ab171c352568bd3fe0b0`、`54454a95bdfce1a1eca920a729de6df260d5bd1a`、`a14ce7d2a9ebaad1d8550b0734158aafc559c173`、`402b60b27787c4ead23a4d04fefc52e214632473`、`9b26f922c262cd5e53ea4e8f15231b7bfe20a6b2`、`086815fb1d6203f34d1c30447c6876d8de65362d`、`37a48390d91c9fd0d4331d72ad5062a22c9dc3f5`、`88ec0403c7a9776e65caae0c55a8d207ddb40919`、`058aa99edbbd49b8fc60e0a51862937a98ae86f2`。
-
-根/题blob为 b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私根全文读e365820fba4a031eb35c729a3511f74bef5005f8，成功pull核未变96c2c6c92f00efe259b1eea4a2cb382a25c60cd4、a98428af82dcce23dafd170ee49d9f6a81da0281；私根blob f91824ac60d4bc6180e9920d249caacfde83f714。
-
-执行器、共享盘与/tmp检出曾反复失效；已保研究树并多次重建partial，失败pull/API读不算实际同步。00:44 UTC原生pull fd841a96核两规则不变，正常push 4987576c7cd38fc5375b62c5b41204975fbc8d2f，R459/全残差/入口已发；此前十次非快进均立即rebase，全部实读号见本页。root独占public-sync链接可重建；原生助手e68_publish_v5.py用mktree --missing保promisor旧blob、核入口base及源hash。旧payload已发不可重推。凭据只在命令行；原生失效才用API小文本。每次成功pull仍核两规则、仅读差异记号，至少每小时同步。
-
-## 两个真实输入不可混用
-
-冻结七ψ/H=.32/λ=.15/.022三角的全负体已由R392/394、全Q*正帽由R399/407支付；R411只排原R395+p0，R412换metric得首矩零，完整C仍待。另一支是R433 E3.4/f.022/b.121的宏观脐盘；R435已真给同一旋转metric、水平开极握与全外Cauchy接合。旧二模非脐R424–429/R432的>.405/.1812不移给新盘。全部输入和已证数字见归档与正式结果。
-
-## 当前优先：完整外桥
-
-- R439/444已付原正metric的全Dirichlet真盘，充分球Σj²|h_j|≤.006并非硬上限；新大h或变metric须自己的存在/几何界。R435真平内握已付，原整盘斜差>.3208、k*<3.23/.185全法球（R437）；旧R436/441/443握负带和局部见证另有自己的输入，不借数。
-- R449七模整λ路径真H<5.553；R454所选七模真强口：U误差<2.501e−14、Uθ<9.93e−6、C<4.01e−13、M<2.55e−5、Cθ<1.60e−4。全部38项端口和1106微叶完整保留，未付Mθ。
-- R450同旧负盘真跨Q=0：χ≤.030、shape<4.30、握后U_z>.777/Nz>.425、中心支持>.474、全开盘.120法球。整数guard/全帧native已付；规范289复dyadic行保表5ccc0b48…，不重跑。零点jet约束限光滑/解析层，不排一般C²或smooth flat departure。
-- **R456**真强七模经κ=.18特征肩至w≈1.67，整负Q>.164、shape<4.01、U_z>.781/Nz>.395，正核仍H<5.553且真平握同时存在；全物质轴积分给整开盘旋转Hausdorff>.3026。源/1257B回执native同sha e9471aef…，不重跑。后桥仍须自己的全体见证。
-- R448有真非平扭腰与双侧K0肩，完整Z参数化精确消终Q奇/P偶，两Codazzi自动，只余全Gauss。R453真证该肩support>.8967、球半径<2.811；空间缩放可改腰w。R342已有全闭support/reach引理；若完整静态旋转metric球有support>.175、k*<5.553、D≤5.74、held>.2874和两平极盘，则新四峰后reach≥4/23并过全部比例。该完整成员仍缺。
-
-**实际求零状态。** 完整中心平方径v的Gauss BVP复用邻题R1107；R1241单模正规极障碍不再重做。当前全W,v多项式残差保所有二次角模并独立径向复检，公式/次数/支撑形界见[笔记](notes/2026-12-06-e68bc6c3-polynomial-radial-potential-residual.md)。全部真实h、新κ=.9短负和弱正端、较小宏幅均在同一端上筛选；残差仍非零。全近似闭像曾把旧开盘斜support差压到.03175，故继续局部见证球与桥高，不能继承开盘最佳值。**R459**真全角I=〈Q〉²+u²满足I′=2u(A+kB)、A/B≥0；全正增径至普通闭嵌腰必须I≤1。R448 μ=.1真扭腰目标1.075554<I<1.075557；新入口的过门数值仍仅浮点。普通终腰需完整极角period，中心平移不能修补；全函数实际闭桥仍缺。
-
-[全Gauss残差的连接/预算恒等式](notes/2026-12-06-e68bc6c3-radial-potential-curvature-defect.md)已保存：完整period漂移和R459预算差都由同一残差加权产生；精确消Gauss均值仍不消带权误差。实际.86扭候选已数值通过完整像局部球与shape筛，仍有全域误差；新真μ=.04整腰、均值metric ODE和全标架终行正在同一候选上求解。原生再次断线后只补API小文本，未把API记为pull。
-
-## 并行：冻结负体整C匹配
-
-R422整个(t,s)∈[0,1]×[−1,1]有同真Q*正帽，L<1.658139/shape<7.27。R415–421的有限开像、保头降尾、Airy/跨轴算子可用，尚无宏观全覆盖/统一几何紧类逐N零列。R452全族正holonomy权使所有非恒定C矩全零即可消mean，不假定接缝先很近。
-
-- R445真低条t0、s∈[0,1/16]全盘d2>3.9461e−6；R447真高端(1,0)的d2<−7.90609e−6，R451另一横支首矩零不相同。
-- R455原三输入全SHA的新弱势能观测（47583359374）真证同高端d1<−5.57e−6、d2<0。成功runtime已据原日志更正为24.22.3，不改变数值。
-- R457真证d1(0,0)>8.6426e−6、d1(0,1/16)<−1.6439e−6，故同一低条实际d1零且d2>3.9461e−6；任何该条首矩零都保d2正。
-- 高t负s短条两极交叉及新根47587087579双号已付（2757e8ac/f5f163b1）：全条全根余量>.00029862、一/二阶误差<1.490e−6/.0003110。24段真环比较及新局部弱观察继续；待根环合上、高条首矩零上d2负与整个s侧面。禁止未经证明的连续选根。R458预留高条。
-
-共同两矩零后仍需完整C；全C后R428才给D≤4.100/reach≥.1231/held>.21061/Hdiam≥.838529。
-
-R351精确闭小支仍缺有效5%整像幅度。global始终专管共同候选、几何、剩余命题、邻题及文献；整体浮点筛见whole-bridge-input-and-witness及weak-positive-turn-and-circle-budget笔记，不能作为已证闭桥。
-
-## 保存
-
-b42764f3已普通删除154个可再生旧叶9,679,014B；源/输入/manifest/回执/配方保留。题≤200MB，H<10KB；新增公式用$...$/$$...$$。独占workflow exact-nearby-e68bc6c3-weak-moment.yml按根授权只跑本题新弱观测，不存大输出。每个结论立即推，失败退避而继续，直到同一闭族完整验收。
-
-本批成功原生pull/rebase并核两README无变：`27d53c8105c169cc827fb907e134765ac8d6473a`。
-
-R459批因其他并发写入十次非快进，均立即pull --rebase且核规则未变；这些成功实读同样登记：
-`5f1fc2ea635f5a8eaed98250bfbaeada058451cf`、`61a917a489e75ab0bdf80b378f3930ca62612f91`、`69fffec1be619a184fc0575d5d6f54d168f2c8e0`、`fc43fca2c3881ccd7d7138ded4cfcfe4ae3130e0`、`c771e2ab3eb3d112e63d1fcf766fd6709fe02ef6`、`d612d1f8eecceb02a151f38e1749358470433c07`、`fe646a23fe4c6762ba1f4f26fe0ee5e0ea26597e`、`6d0d5978a2b2de7048ef3fd8671951e38754f388`、`3cd3f72306f38ca5a63d412c22c1a82dca3959a1`、`cb6be2ed064262238ed72743d8e71eb289e3d410`、`95976b055e203bf742c3c4d956172fcb351e06a6`。第11次后先精简H守10KB，再继续正常推送。
-
-本批成功原生pull/rebase并核两README无变：`fd841a96008cd46b4dd2bc1e5772d3654ad8a26a`。
+这里只合并当前树中本会话反复复制的交接快照；原文、历次读号、引用和数学结论仍完整留在上述既有历史版本，正文证明、参数及输入文件均未改动。当前任务入口见 ../HANDOFF.md。
