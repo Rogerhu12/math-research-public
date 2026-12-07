@@ -372,3 +372,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 08:03:07 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1238：根逐项复核原mixed方向的two-digit Faber全局化/整单项式唯一性、简单极修正、q以上primitive次数、原h1/h2/h(p+1)抵销及最终四项分母。附同一规范扭点源的二阶强迫方程，并修正研究稿求和的留数负号；主公式不受影响。主目标仍未完成，继续同一标记上两原方向的完整比较。
+
+### 2026-12-07 08:11:57 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1239：根全文独立复核任意固定代数数的bounded-depth横向引理；Frobenius固定所选素位、Matveev整基、Casoratian非零、全部maximal minors的同步整除、Norm与arch高度、参数d→S→Y及所有嵌入有限并均付。方法归属Jaswal2026-12-06预印本但本定性版本完整自证。R1228真实rho非扭且m非unit至多迹1零密度，故给强split ray上固定S；完整even误差尚未比较，主目标未完成。
