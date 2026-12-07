@@ -1,0 +1,24 @@
+{
+  "source_script": "scripts/r940_place_many_actual_free_nonreal_cap_points_together_with_every_fixed_hard_rim_station_by_a_single_spatial_cone_problem.py",
+  "source_git_blob": "851e90e57c21e7c5b8e264f18ee6abe342518190",
+  "dependency_blobs": {
+    "scripts/r940_price_real_material_routes_across_the_complete_continuous_donor_cap_with_integer_chord_costs_and_enclosed_surface_vertices.py": "dd750a2b35eb44b6e58ec7965e04906f3fdcf550"
+  },
+  "distances": [
+    63879941,
+    "bddbef743eabb385e837947b58ec26ed56163c78709ce15341910711ef6caaf8"
+  ],
+  "one": [
+    30344615,
+    "d687e21f4582cd084fab2bee68d8d5a7ccf8047da54b7cb7805b13231b24c9b3"
+  ],
+  "free_points": 176,
+  "phase_nodes": [
+    8,
+    6,
+    4
+  ],
+  "cuts": 8,
+  "new_cones": 1400,
+  "definition": "Place 176 separated actual free material points simultaneously relative to all 256 original rim stations and all 15400 mutual pairs, using original hard brackets and new certified direct BLW connections. Exact equilibrated duals or rigorous integer feasible placements delimit each finite outer/inner system."
+}
