@@ -1,0 +1,16 @@
+{
+  "carrier_source": "topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py",
+  "carrier_configuration": "topics/visible-flex-new-mechanism/computations/20261207-one-static-wide-circular-seat-carrier-for-a-rotational-metric.json",
+  "carrier_source_blob": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
+  "transport_source": "topics/visible-flex-new-mechanism/scripts/r940_transport_the_intrinsic_killing_equations_on_the_complete_static_circular_seat_sphere_and_compare_at_both_regular_poles.py",
+  "transport_blob": "3f484d92e521ee37b555fde4ec2b365adc822b08",
+  "refinements": [
+    1,
+    3,
+    6
+  ],
+  "whole_archive_id": 16057786721,
+  "whole_archive_sha256": "fd4e8d06fec146247dee811c1d4afd2f64bb6f0affee51808115d31e543622b2",
+  "whole_archive_bytes": 10787071,
+  "periodic_stations": 256
+}
