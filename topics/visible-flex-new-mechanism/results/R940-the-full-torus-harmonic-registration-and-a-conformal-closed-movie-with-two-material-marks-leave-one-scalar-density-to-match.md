@@ -1,0 +1,61 @@
+# Harmonic registration of the complete torus and a conformal movie with two material marks
+
+**Proved for the entire family.** A smooth closed embedded torus movie has $D_0=3$, reach $>.362$ throughout, $\delta_{\rm mat}>.9984$ and $\delta_{\rm E}>0$. It has one marked conformal structure and exactly constant total area. One scalar conformal density still has to be matched at the same harmonic material coordinates. This is a different condition and a different movie from the [complete torus with a fixed material area form](R940-a-complete-area-registered-genus-one-motion-has-a-third-diameter-material-displacement-and-two-free-intrinsic-metric-components.md).
+
+## A global registration condition
+
+On a marked smooth Riemannian two-torus use closed harmonic one-forms $\omega_1,\omega_2$ with periods $(2\pi,0),(0,2\pi)$ on the fixed positive $u,v$ cycles. The primitive pair modulo $2\pi$, based at one fixed point, defines $H:T^2\to T^2$. A nonzero real harmonic one-form has no zeros here: in isothermal charts an isolated zero of its holomorphic differential has strictly negative index for the dual vector field, whereas the total index on the torus is zero. The harmonic space is spanned by any such $\omega$ and $*\omega$, so the two normalized forms are everywhere independent. The period map is therefore a local diffeomorphism of degree one and a global chart. The star acts on these forms by a constant matrix. In harmonic coordinates the metric is a positive scalar density times one constant positive matrix of determinant one. Equivalently its dual constant matrix is the period-average conductivity
+$$
+ C=(2\pi)^{-2}\int_T
+ (\langle\omega_i,\omega_j\rangle_g)_{ij}\,dA_g .
+$$
+In these conventions $g=j_H C^{-1}$ in the $H$ chart. Multiplying a metric by a positive scalar function leaves its star and harmonic one-forms unchanged in dimension two. An orientation-preserving isometry in the identity marking class must carry each normalized form to its counterpart, by uniqueness in its cohomology class. Thus its material-coordinate expression between the two harmonic tori is a *single global translation*. Conversely equality of $C$ and of the translated density functions suffices for exact isometry. A continuously tracked re-registration beginning at the identity stays in this marking class.
+
+This gives an obstruction for the preceding four-material-mark ansatz. If the two raw embeddings have the reflection $J(u,v)=(u,-v)$ as an isometry, then $J^*\omega_2=-\omega_2$. Hence the second harmonic coordinate is constant on each of the two fixed circles $v=0,\pi$. Its two constants differ by $\pi$: reflecting the oriented half-meridian and reversing it completes the full period. Four initial points on $v=0$ cannot therefore be sent by an identity-class isometry to two points on $v=0$ and two on $v=\pi$. This conclusion permits arbitrary smooth shape changes within the indicated source and target symmetry class. A bound for a finite nonzero metric error would require an additional quantitative argument. The area-registered fit ran as **47791489353 / 146534553043**. Four accepted whole-shape steps reduced the maximum held nine-time relative Gram error from 13.47713 to 12.05271. Its artifact is **16047400499**, 3,416,523 bytes, SHA-256 **4c34309a43af5f83abc35c93a2a5c60ea30ad45220fc4dc1b0584976e4be39cf**.
+
+## A two-mark conformal movie on a nontight torus
+
+Let $S$ be the actual smooth torus $X(u,v)=e_r(u)+a(u)(\cos v\,e_r(u)+\sin v\,e_z)$ with $a(u)=.5+.005(\cos4u-1)$. Its reach is at least $.365$, $D_0=3$, $\int K_+>4\pi+.00015$, and $|X|\le1.5$ by the cited entire normal-tube proof. Its harmonic chart $H$ sends $v=0,\pi$ to fixed second-coordinate circles a half period apart. The analogous $u\mapsto-u$ reflection makes the first harmonic coordinate constant on each $u=0,\pi$. Thus the normalized translation $(0,\pi)$ takes each of the two material points $(u,0)$ for $u=0,\pi$ to $(u,\pi)$.
+
+For $0\le t\le1$ put $b=.001t$ and apply the following orientation-preserving conformal map of space:
+$$
+ T_b(x)=\frac{x-b e_x |x|^2}{d_b(x)},\qquad
+ d_b(x)=1-2b x_1+b^2|x|^2 .
+$$
+This is inversion, translation by $-be_x$ and inversion, with its removable value at the origin understood. Its differential has all singular values $d_b^{-1}$. Normalize total area by
+$$
+ \sigma_b=\left(\frac1{\operatorname{area}S}\int_S d_b^{-2}\,dA\right)^{-1/2}.
+$$
+The complete material family in fixed canonical coordinates is
+$$
+ F_t(\eta)=\sigma_b T_b\!\left(X\!\left(H^{-1}(\eta+(0,\pi t))\right)\right).
+$$
+Everything is smooth in space and time. The period forms before applying the material translation are exactly those of $S$. Hence the metric of this family is $\lambda_t(\eta)C^{-1}$ with the *same* constant matrix $C$ and
+$$
+ \lambda_t(\eta)=\sigma_b^2 j_H(\eta+(0,\pi t))\,
+ d_b\!\left(X(H^{-1}(\eta+(0,\pi t)))\right)^{-2}.
+$$
+Its integral in the fixed material chart is independent of $t$. Only the two positive $x$-axis and negative $x$-axis outer points are prescribed as material witnesses. Their initial distance is 3 and terminal distance $\sigma_{.001}/(1-.001^2/4)<1.00301$, because $\sigma_b\le(1+1.5 b)^2$. The arbitrary-orthogonal material lower bound follows by half the chord change.
+
+Every source normal ball of radius $r<.365$ has center $c$ with $|c|\le1.5+r$. The Möbius pole stays outside all these closed balls; their images are balls with radius
+$$
+ r/[1-2b c_1+b^2(|c|^2-r^2)]\ge r/(1+b(1.5+r))^2 .
+$$
+They remain tangent and empty on their two sides. The uniform subsequent scale satisfies $\sigma_b\ge(1-1.5b)^2$. Letting $r$ increase to $.365$ proves the stated all-time reach.
+
+## A strict volume difference on these very images
+
+Let $\Omega$ be the bounded solid, and use brackets for area or volume averages. Before uniform scaling the area and volume ratios are $A(b)=\langle d_b^{-2}\rangle_S$ and $V(b)=\langle d_b^{-3}\rangle_\Omega$. Both are even analytic functions by reflection in $x_1$. Write their quadratic coefficients as
+$$
+ a_2=-2\langle |x|^2\rangle_S+12\langle x_1^2\rangle_S,\qquad
+ v_2=-3\langle |x|^2\rangle_\Omega+24\langle x_1^2\rangle_\Omega .
+$$
+Integration in each meridian disk with volume element $\rho(1+\rho\cos v)\,d\rho\,dv\,du$ gives $\langle|x|^2\rangle_\Omega=1+m$ and $\langle x_1^2\rangle_\Omega=(1+3m/4)/2$, $m=\int a^4du/\int a^2du\ge.49^2$. Fourfold symmetry in $u$ justifies the horizontal factor one-half. Hence $v_2\ge 9+6(.49)^2>10.44$.
+
+For surface area put $H_0=1+a\cos v$ and $w=\sqrt{H_0^2+(a')^2}$. The true density $aw$ differs from $aH_0$ by a factor between 1 and 1.0008. Under weight $aH_0$ the two moments are $1+2m_s$ and $(1+3m_s/2)/2$, where $m_s=\int a^3du/\int a\,du\in[.49^2,.5^2]$. Therefore
+$$
+ a_2\le -2(1+2(.49)^2)/1.0008+6(1+1.5(.5)^2)\,1.0008<5.31 .
+$$
+In particular $2v_2-3a_2>4.9$. To cover the literal terminal parameter, on the complex circle $|b|=1/8$ factor $d_b(x)$ into the two linear factors with coefficients $x_1\pm i\sqrt{|x|^2-x_1^2}$. Each has modulus at least $1-1.5/8$. Thus $|V(b)^2-A(b)^3|\le 2(1-1.5/8)^{-12}<25$. Its constant and odd coefficients vanish, so the absolute Taylor tail after the quadratic term is at most $25(8b)^4/[1-(8b)^2]$ for real $|b|<1/8$. At $b=.001$ this is below $.11\cdot10^{-6}$, while the quadratic term exceeds $4.9\cdot10^{-6}$. Consequently after the actual area normalization the bounded volume is strictly larger than at time zero. Congruent closed embedded torus images, including reflected images, have equal bounded volume. Compactness of admissible alignments for bounded Hausdorff discrepancy gives $\delta_{\rm E}>0$.
+
+The proof preserves the conformal class and total area, the all-time tube, the material lower bound and the image change on this one closed motion. It does not establish equality of the scalar functions $\lambda_t$. The revised spatial search below allows the unparametrized initial and terminal shapes to change.
