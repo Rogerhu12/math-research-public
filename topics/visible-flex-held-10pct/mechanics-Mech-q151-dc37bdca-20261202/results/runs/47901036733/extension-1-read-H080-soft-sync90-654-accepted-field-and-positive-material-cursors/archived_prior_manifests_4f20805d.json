@@ -1,0 +1,8 @@
+{
+  "source_commit": "bf06572b2a488baffee484a7d78d3edd4d89cd31",
+  "retained_current_manifest": "results/runs/47901036733/extension-1-read-H080-soft-sync90-654-accepted-field-and-positive-material-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199940494,
+  "registry_sha256": "5eb199a60eb10c0630c020672f7afc347912f7028013e43a8504127c3d92f44c"
+}
