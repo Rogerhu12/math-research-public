@@ -334,3 +334,13 @@ python scripts/read_a30_K81_M15_common_negative_section_and_original_material_cu
 ```
 
 输出`actual_a30_K81_M15_common_negative_section_and_material_sources.json`。读取全部已存源状态、原H0/D/L和幅值导数身份；只有原G3/G5均完整、固定幅截面正定、反力区间全负且导数确属该终场时，才提供`ready_for_two_roles`。未通过则保留实际游标与停止记录，不能以计算步骤success替代这一字段。
+
+## 343. 同厚90° M17第三截面从108块恢复
+
+`fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.py`（7476 B，SHA-256 `b0a675d358c436561649badab6d3b7af4a70a31d83e4f83731700c0a59aa2e09`）以341实读参数（1096 B，`a67b31dfb870e41e77e20bfc61abb5f3843e600ab38610c1a1fea066c409e964`）接续。输入原run47751453902／job146405063747的官方档8412313019 B，整档SHA在参数。先核整档和原恢复标记，再按成员原摘要拷贝当前11个状态、索引及其材料块；临时ZIP按已读取成员的偏移逆序释放，原档及哈希保持引用。原共同负截面和井的字节另按先前实读件校验。
+
+```sh
+python scripts/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.py --cache /tmp/q151-cache-343 --grid-dir /tmp/q151-grid-343 --out /tmp/q151-out-343 --request parameters/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.json --request-sha a67b31dfb870e41e77e20bfc61abb5f3843e600ab38610c1a1fea066c409e964 --minutes 265
+```
+
+新的恢复标记为`restored_M17_saddle_from_the_third_measured_G3_source.json`；最终物理报告仍为`a90_M17_connected_equilibria_and_signed_barrier_at_00218.json`。实际鞍受理后才相减同厚同源的总、膜和弯能。超时保留本次真实末场与游标，不用入场108块代替新进展。

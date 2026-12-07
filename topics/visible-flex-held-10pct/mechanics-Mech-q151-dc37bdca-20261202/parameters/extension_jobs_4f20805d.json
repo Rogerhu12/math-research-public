@@ -1,19 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "342: read the actual a30 M15 common negative section, retained native frame and saved amplitude derivative from the completed original archive; do not infer readiness or recompute accepted sections.",
+  "purpose": "343: continue the measured third a90 M17 saddle section from its actual 108 G3 blocks, retaining the accepted well and the two completed fixed sections, with the original safeguarded root rule and all acceptance thresholds.",
   "jobs": [
     {
-      "name": "read-a30-M15-measured-common-negative-section-and-material-cursors",
-      "script": "read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.py",
+      "name": "a90-M17-saddle-from-108-G3-blocks-of-its-third-measured-section",
+      "script": "fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.py",
       "args": [
-        "--out",
-        "{out}",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
+        "--out",
+        "{out}",
         "--request",
-        "{task}/parameters/read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.json",
+        "parameters/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.json",
         "--request-sha",
-        "dc34662919fb1e6a8dc144fbcdea7b0970e6366a15fbf80e5cb0f8c836b5c6f4"
+        "a67b31dfb870e41e77e20bfc61abb5f3843e600ab38610c1a1fea066c409e964",
+        "--minutes",
+        "265"
       ]
     }
   ]
