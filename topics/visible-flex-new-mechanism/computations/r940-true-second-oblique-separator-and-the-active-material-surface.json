@@ -1,0 +1,15 @@
+{
+  "source_blobs": {
+    "mounted.py": "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d",
+    "separator.py": "fd128008551af8365c82aaca549c86af9f1e2b92",
+    "second.py": "fbdba507375e75476531b727c8efd494736cc4d5",
+    "world.py": "5f3b2d0ee88acde212c2fcaed90103c4afe19b86",
+    "surface.py": "feff239ee16c8120ac5cf5eace4014b8b41efd32",
+    "wells-original.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "active.py": "885c94279d1dbe0127ed5ac2f17a81897b091ead"
+  },
+  "original_solver_body": "16097612650",
+  "requested_true_lower_distance": 3.659,
+  "cross_diameter": 4.819,
+  "base_inside_radius": 0.49
+}
