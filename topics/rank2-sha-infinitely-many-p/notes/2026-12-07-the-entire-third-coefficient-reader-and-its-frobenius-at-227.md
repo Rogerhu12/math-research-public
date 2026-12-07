@@ -1,0 +1,44 @@
+# The entire third-coefficient reader and its Frobenius at 227
+
+Use the positive real radical $d^6=37$ and the three [exact ordered sextic parameters](2026-12-07-exact-radical-coordinates-for-the-original-ordered-real-thirty-seven-isogeny.md). Put $p=227$, the first good prime in the progression $5\bmod222$. With the following convention for the common integral reader, the increasing $d$-coordinates and their complete arithmetic Frobenius are respectively
+$$
+ W=(78,193,32,101,167,35),\qquad
+ \Phi W=(78,11,6,126,134,222)\quad\bmod227 .                        \tag{1}
+$$
+In particular at this prime both original rank-two readings, at $d$ and $d^3$, are nonzero. There is no scalar $a\in\mathbf F_{p^2}$ and Kummer rotation $g(d)=\epsilon d$, $\epsilon^6=1$, for which $(\Phi W)_{\rm odd}=a(gW)_{\rm odd}$. In fact the ratios at exponents one and three are $-7,-1$, so this identity would give $7=\epsilon^{-2}$, contrary to $7^3\not\equiv1\bmod227$.
+
+## The native normalization
+
+For orders $k=p,2p-1,3p-2$ let $R_1=P_p$, $R_2=\mathcal B_kP_k$ for the middle order and $R_3=\mathcal B_{k+2}\mathcal B_kP_k$ for the last order, exactly as in the [ordered relative recursion](2026-12-07-the-ordered-six-mark-laurent-recurrence-and-the-native-kummer-coordinates.md). Put $R^-=(R(\lambda,e)-R(-\lambda,-e))/2$. Our convention for the common element omits the common old-mark, orbit and factorial factors, all units at this prime:
+$$
+ W=\frac1{p^2}\left(2\kappa^2 m^p R_1^-
+   -\frac{4\kappa}{9\cdot37}m^{2p+1}R_2^-
+   +\frac{1}{(9\cdot37)^2}m^{3p+2}R_3^-\right)\bmod p .            \tag{2}
+$$
+Here $m=M/\lambda$, $e=E\lambda^3$ and $\kappa=6((p-1)/2)\binom{(p-3)/2}{(p-2)/3}$. The factor $6p^2/(3p-1)!$ converting the previous integral reader to $h_{3,j}^{1/p}/C_p^2$ is a $p$-unit since $v_p((3p-1)!)=2$. Likewise $K(0)C_p=-1$ with $K(0)$ a nonzero binomial modulo $p$. The numerical vector in (1) refers to (2), not directly to the two individual $h_{3,j}$.
+
+We compute in $(\mathbf Z/p^3)[\omega]$ with $\omega^2+\omega+1=0$. The marked Hensel root used for $d$ has residue $31+62\omega$. Its six rotations give the values of $W$. At each one take any lift of a sixth root $\lambda$ of $\tau$; the original expression (2) is invariant under the choices. The [standalone certificate](../scripts/check_original_sextic_frobenius_at_227.js) verifies each Hensel equation and checks divisibility by $p^2$ on every branch before dividing. It Fourier-inverts the six results, checks all rational coordinate residues, and verifies $\Phi W$ again by evaluating the $p$th powers on all six branches.
+
+For the horizontal derivatives on $Y^2=X^3+aX+b$, write $D^{2k}X=A_k(X)$, $A_0=X$. Since $D=2Y\partial_X+(3X^2+a)\partial_Y$, one has
+$$
+ A_{k+1}=4(X^3+aX+b)A_k''+(6X^2+2a)A_k',\qquad
+ D^{2k+1}X=2Y A_k'.
+$$
+Use the actual dimensionless model $u=(\lambda^3+\lambda^{-3}+2)/27$, $a=2u-1/3$, $b=u^2-2u/3+2/27$, and the three ordered points of the preceding recursion. The term at $-R'$ is independent of the dyadic label and its entire Fourier sum is zero. To evaluate $\dot P=\lambda\partial_\lambda P$ and $\ddot P$, substitute $\lambda(1+t+t^2/2)$ throughout the model and its three points modulo $t^3$. For $v=\lambda^3+\lambda^{-3}$, $w=\lambda^{-3}-\lambda^3$, $b_0=v-e$ and $K_e=e^2-2ve+4$, direct differentiation of the transported Serre operation gives
+$$
+ \begin{aligned}
+ \mathcal B_kP&=kb_0P+w\dot P,\\
+ \mathcal B_{k+2}\mathcal B_kP
+ &=k\big((k+2)b_0^2-3w^2-K_e\big)P
+   +w\big((2k+2)b_0-3v\big)\dot P+w^2\ddot P .
+ \end{aligned}
+$$
+This includes the derivative in $e$. It is essential that the full combination (2) be formed before the division by $p^2$. In the script the quadratic ring coefficients are reduced after each operation. Each elementary product and sum is an integer of absolute value below $2^{53}$; in particular the largest product of ring coordinates is below $(227^3)^2$ and a reduced quadratic multiplication has at most three such products. Larger exponents and the binomial factor use exact repeated squaring or integer arithmetic.
+
+## Frobenius on the original marked projector
+
+For $S=D_i+sR$ write the old factor of $e_T$ as $s\omega^{-i}$ times a fixed root of unity. Arithmetic Frobenius exchanges $D_i$ and $D_{-i}$ and raises the old finite coefficient to its $p$th power, so both old operations invert the cubic label. On 37-slopes it sends a Kummer index $k$ to $b-k$ for a base-line-dependent $b$, since it inverts $\mu_6$. For a table of native values $W_k=W(\zeta_6^k d)$, transport at a fixed residue place permutes $W_k$ to $W_{b-k}$. Raising the whole projected sum $\sum_k\zeta_6^{-jk}W_k$ to the $p$th power inverts the Fourier coefficients as well. Reindexing leaves the same $j$-projection up to its base root of unity. Thus the rationality of the original curve and the $p$th-root convention for $h_{3,j}$ each respect the complete character projection; they give no scalar equality of the two different native twists. The endomorphism $\Phi$ of the complete residue algebra instead sends $d$ to $-r/d$ for $r^3=37$ in $\mathbf F_p$. It exchanges components one and five and negates component three. The non-proportionality in (1) directly checks this distinction on the entire original third-coefficient expression.
+
+## Reproducibility
+
+The [Actions run](https://github.com/Rogerhu12/math-research-public/actions/runs/47797015765), job 146553207106, used Node.js v24.22.3 at workflow commit 365b8c7897eec3d0352addd60109762130edfe2e. It completed the calculation at 10:08:09 UTC on 2026-12-07, without arguments. Source SHA-256 is `8643c0893ead8646d1f11871326b23a537b1355446214f8dd4aeac74ac20cc8e`, stdout SHA-256 is `c4bf07c11bb8278ca3f93d7f54eace6bea6824781fe576dc3b0d3aeac5cc7356`. This calculation is at a single prime.
