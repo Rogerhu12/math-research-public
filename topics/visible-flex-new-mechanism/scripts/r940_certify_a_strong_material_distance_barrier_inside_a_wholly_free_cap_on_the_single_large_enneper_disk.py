@@ -111,7 +111,7 @@ def route_lower(stations,R,L):
     for p in upper:
         while len(hull)>=2:
             a,b=hull[-2:]
-            if (b[0]-a[0])*(p[1]-b[1])<(b[1]-a[1])*(p[0]-b[0]):hull.pop()
+            if (b[0]-a[0])*(p[1]-b[1])>=(b[1]-a[1])*(p[0]-b[0]):hull.pop()
             else:break
         hull.append(p)
     # Hitting these planes in increasing order is compulsory even for backtracking paths.
