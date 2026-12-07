@@ -1,0 +1,11 @@
+{
+  "source_script": "scripts/r940_reduce_the_saved_complete_physical_cap_by_orientation_preserving_link_collapses_with_the_entire_true_boundary_fixed.py",
+  "source_git_blob": "872c659e8e8152f0ac967613da4eabbcd5cd711a",
+  "dependency_blobs": {},
+  "archive": [
+    14189359,
+    "18930a08a35b2070beb359c9fda14829807d4846f68ce320f41d7a4dda5658be"
+  ],
+  "target": 26500,
+  "max_edge": 0.22
+}
