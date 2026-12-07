@@ -21,7 +21,6 @@ if __name__ == '__main__' and any(os.environ.get(k) != v for k,v in PROFILE.item
 import numpy as np
 import read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d as reader
 import contact_H060_fixed_free80_4197_from_its_complete_8192_gradient_and_4096_secants_4f20805d as physical
-from contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d import packed,unpack
 
 old,check = reader.old,reader.check
 raw,digest = old.raw,old.digest
@@ -43,6 +42,7 @@ def identity_file(path, record):
 
 
 def saved_direction(path, owner, vector):
+    from contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d import packed,unpack
     if path.exists():
         saved,_=unpack(path,owner)
         check(raw(saved['v']) == raw(vector),'Different actual 4197 search vector')
