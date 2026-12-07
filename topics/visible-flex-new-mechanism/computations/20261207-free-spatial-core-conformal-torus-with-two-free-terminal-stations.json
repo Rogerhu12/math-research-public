@@ -30,5 +30,10 @@
     "field_blob": "db86b322d9f1365de6604cb08e6f2770c43fabc7"
   },
   "one_static_carrier_source": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
-  "one_static_carrier_config": "topics/visible-flex-new-mechanism/computations/20261207-one-static-wide-circular-seat-carrier-for-a-rotational-metric.json"
+  "one_static_carrier_config": "topics/visible-flex-new-mechanism/computations/20261207-one-static-wide-circular-seat-carrier-for-a-rotational-metric.json",
+  "single_static_clock_transport": {
+    "configuration": "topics/visible-flex-new-mechanism/computations/20261207-anchored-killing-transport-on-the-one-circular-seat-sphere.json",
+    "source_blob": "3f484d92e521ee37b555fde4ec2b365adc822b08",
+    "source_data": 16057786721
+  }
 }
