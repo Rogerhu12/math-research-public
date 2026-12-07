@@ -1,0 +1,8 @@
+{
+  "source_commit": "009a6c349584be3ede3654c487a21ffda78e6480",
+  "retained_current_manifest": "results/runs/47845257523/extension-1-read-H060-fixed-free80-after-the-resumed-measured-8192-gradient-trial/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2253,
+  "tracked_directory_before_bytes": 199972810,
+  "registry_sha256": "d1cbbd27c5533bfbb2b235a01353d9e47836d8fa1b7fef05efdd3e45c6bad83f"
+}
