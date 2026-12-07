@@ -58,7 +58,7 @@ const norm=a=>sqrt(a.reduce((v,x)=>add(v,square(x)),num(0)))
 const scale=(a,c)=>a.map(x=>mul(x,c))
 const minus=(a,b)=>a.map((x,i)=>sub(x,b[i]))
 const plus=(a,b)=>a.map((x,i)=>add(x,b[i]))
-const r=num('.435'),time=num('.30'),co=sincos(time,false),si=sincos(time,true)
+const r=num('.434'),time=num('.30'),co=sincos(time,false),si=sincos(time,true)
 function node(i,j){
   const p=div(mul(num('1.075'),num(i)),num(12)),u=div(mul(pi,num(j)),num(64)),w=add(num(1),square(p))
   const c=sincos(u,false),s=sincos(u,true),h=div(mul(square(p),p),num(3))
@@ -96,5 +96,5 @@ function prove(row,epsilon){
 }
 for(const c of cases){
   const raw=prove(c,'0'),robust=prove(c,c.eta)
-  console.log(JSON.stringify({radius:.435,end_displacement_budget:c.eta,exact_point:raw,perturbed_points:robust}))
+  console.log(JSON.stringify({radius:.434,end_displacement_budget:c.eta,exact_point:raw,perturbed_points:robust}))
 }
