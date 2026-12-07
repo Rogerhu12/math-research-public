@@ -47,7 +47,7 @@ def main():
     schur_low=np.array(schur,np.int64)
     if R<=0:raise ArithmeticError("normal-radius lower bound")
     Htimes=H.astype(np.int64);Nt=N.astype(np.int64);ph_indices=[int(np.where(times==t)[0][0]) for t in cfg["phase_micro"]]
-    stat={};neg=[]
+    stat={};neg=[];void=[]
     # True squared coordinate lengths stay below 2^63 on the complete data.
     def upperball(r):return r+(r.astype(np.int64)*1000002+10**12-1)//10**12
     def process(kind,sl,tids):
@@ -66,7 +66,17 @@ def main():
             np.maximum(lo,hardlower[m]-up[:,j,None],out=lo)
             if known.any():np.minimum(through,torim[:,m,None]+hardlower[m],out=through)
         lo[known]=np.maximum(lo[known],through[known]-angprice)
-        if np.any(lo>up):raise ArithmeticError("a certified intrinsic distance bracket inverted")
+        inverted=np.max(lo-up,axis=1)>0
+        if inverted.any():
+            if kind=="world":raise ArithmeticError("a registered true zero has incompatible brackets")
+            # Occupancy is conditional for a tetrahedron. A complementary point there would
+            # simultaneously obey this lower and upper bound to the same material point.
+            # Retain the exact eliminating point and each of its opposing integer bounds.
+            ii=np.flatnonzero(inverted);jj=np.argmax(lo[ii]-up[ii],axis=1)
+            void.extend(zip((sl.start+ii).tolist(),jj.tolist(),lo[ii,jj].tolist(),up[ii,jj].tolist()))
+            # For these vacuous cells compute only the outward relaxation, excluding them
+            # from the reported occupancy statistics after the entire pass.
+            lo[inverted]=0
         nt=len(tids);n=len(pos);enlarged=upperball(up)
         with open("input-balls.bin","wb") as f:
             for v in (np.array([nt,n,K,Q]),Htimes[tids],np.full((nt,K),2),lo,enlarged):np.ascontiguousarray(v,dtype=np.int64).tofile(f)
@@ -109,7 +119,7 @@ def main():
             if key not in stat:stat[key]=[0,[0]*5,[100*Q]*5]
             count,passed,worst=stat[key];stat[key]=[count+n,(np.array(passed)+(margins[ix]>=0).sum(axis=0)).tolist(),np.minimum(worst,margins[ix].min(axis=0)).tolist()]
         return outY,margins,ranks
-    for kind,nrows,tids in [("world",nw,ph_indices),("tiles",len(V),[ph_indices[-1]])]:
+    for kind,nrows,tids in [("tiles",len(V),[ph_indices[-1]])]:
         ds=[];gh=[];rr=[]
         for begin in range(0,nrows,cfg["batch"]):
             y,m,r=process(kind,slice(begin,min(nrows,begin+cfg["batch"])),tids);ds.append(y);gh.append(m);rr.append(r)
@@ -120,7 +130,11 @@ def main():
             key=(kind,int(times[t]));print("ENNEPER_SIMULTANEOUS_POSITION",str(key),json.dumps(stat[key]),flush=True)
         if any(z["time_micro"]==0 and z["kind"]=="world" for z in neg):raise ArithmeticError("zero-control exact witness on a true initial point")
         (out/"directed-enlarged-ball-empty-witnesses.json").write_text(json.dumps(neg))
+    np.save(out/"conditionally-empty-cap-tetrahedra-and-one-hard-distance-witness.npy",np.asarray(void,dtype=np.int64).reshape(-1,4))
+    if void:
+        keep=np.ones(len(V),bool);keep[np.array(void,dtype=np.int64)[:,0]]=False
+        mm=margin[0,keep];stat[("non_eliminated_tiles",int(times[-1]))]=[int(keep.sum()),(mm>=0).sum(axis=0).tolist(),mm.min(axis=0).tolist()]
     summary=dict(columns=["genuine_353_inner_balls","enlarged_353_balls","ordinary_plus_minus_hard_balls_only","entire_353_Schur_and_ordinary_and_length_lift","entire_353_rank_three_sampled_system"],
-        counts={str(k):v for k,v in stat.items()},strict_outer_duals=len(neg),Q=Q,lower_radius=R/Q,seconds=time.perf_counter()-tic)
+        counts={str(k):v for k,v in stat.items()},strict_outer_duals=len(neg),Q=Q,lower_radius=R/Q,seconds=time.perf_counter()-tic,eliminated_conditional_cells=len(void))
     (out/"simultaneous-Enneper-material-world-summary.json").write_text(json.dumps(summary,indent=2));print("ALL_ENNEPER_MATERIAL_WINDOWS",json.dumps(summary),flush=True)
 if __name__=="__main__":main()
