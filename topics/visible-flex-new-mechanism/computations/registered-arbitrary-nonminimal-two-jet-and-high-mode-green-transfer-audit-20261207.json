@@ -1,0 +1,8 @@
+{
+  "source_script": "scripts/r940_check_clamped_physical_green_forces_on_a_nonminimal_trace_and_an_evanescent_mode_beyond_the_floating_hyperbolic_range.py",
+  "source_git_blob": "09e47b36070660fc2c7895825f51e9e82eefec8c",
+  "dependency_blobs": {
+    "scripts/r940_clamp_arbitrary_nonminimal_periodic_physical_receiver_two_jets_by_two_stable_harmonic_green_moments_per_mode.py": "2dbc8138e926a7394b175358ec595f3c9359e71e"
+  },
+  "restore": []
+}
