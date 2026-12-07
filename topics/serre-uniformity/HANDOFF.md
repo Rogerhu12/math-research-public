@@ -35,3 +35,5 @@ Heegner正式cf1a255697628954c770bec46ee90118abc2d0a2/8f2d5d215c5c2b49fb90a777f5
 指定原θ/八面体因子的反向非零、任变大支撑/导子和完全相容CM、孤立大异常素仍开放。必要秩、L零、类群/几何Sha非零及正密度局部族都不等于矛盾。首脱16不可照搬四/八层角；density-one素不覆盖全部原素。每条完整根核结论即推，继续下一个，不停在阶段性汇报。
 
 本次正式写入前原生实际pull：2026-12-07 19:17:44 UTC，HEAD1b20de1f9f594f631e56b4536a2ab99af8da04ce；根README b9484a599d60e395cafa7258690df32bca330fc2、题README ff744c6830a98acbdfad473790b5efdc39abf810均与已读版相同。此后若push非快进，立刻rebase并逐次复核两README。
+
+2026-12-07 19:23:44 UTC，根代推height已冻primitive原稿blob840c571316d407ca0c1c4199040775e60b31fe47；当前仅notes，5,541字符基础及7/13/37附式根已全文，未正式重编号。此前actual pull --rebase HEADef63cbd6d5c71244d3a427aa909ea67589b13e28，根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810；完整输出根核。
