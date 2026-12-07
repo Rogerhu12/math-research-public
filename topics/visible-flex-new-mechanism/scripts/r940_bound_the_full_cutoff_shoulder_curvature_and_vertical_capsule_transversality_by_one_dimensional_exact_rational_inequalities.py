@@ -4,7 +4,7 @@ import json
 q=lambda n:Q(str(n))
 W=q('.105');end=q('.28');length=end-W;kr=q('1.055');N=560
 w=lambda x:1-x**3*(10-15*x+6*x*x)
-worst=q(20);horizontal=q(2);gmin=q(1)
+worst=q(20);horizontal=q(2);gmin=q(1);axis_excess=q(0)
 for i in range(N):
     a=end*i/N; v=end*(i+1)/N
     x=max(q(0),min(q(1),(a-W)/length));z=max(q(0),min(q(1),(v-W)/length))
@@ -26,10 +26,12 @@ for i in range(N):
     # Full horizontal derivative of the level of actual height within this modified strip.
     horiz_drift=wh*theta+w1*D
     av_y=1-wh*theta*theta/2
+    axis_excess+=(end/N)*horiz_drift**2/(2*av_y)
     eff=wh*(J-1+J*A)+wh*J*q('.12')*q('1.45')*v**5/5*horiz_drift/av_y
     assert eff<q('.005')
     support=q('1.022')-q('4.43')*(2*eff/(1-eff))-D
     assert support>q('.943')
     worst=min(worst,det);horizontal=min(horizontal,support);gmin=min(gmin,e,f)
-print(json.dumps({'rational_cells':N,'curvature_upper':float(kr),'minimum_determinant':float(worst),
+assert axis_excess<q('.000005')
+print(json.dumps({'axis_length_excess':float(axis_excess),'rational_cells':N,'curvature_upper':float(kr),'minimum_determinant':float(worst),
                   'minimum_horizontal_support':float(horizontal),'lower_metric':float(gmin)}))
