@@ -1,35 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "326: continue only the measured H040 synchronous return-105 material search and the incomplete M17 saddle at h0.00218; separately read the H060 free-end 80-degree actual 8192-field archive. Reuse all accepted states and completed material blocks.",
+  "purpose": "327: read the actual stopped H040 return-105 continuation before changing it; continue the H060 free-end 80-degree measured 8192 half-step from tile2373, preserving the original physical space and acceptance quantities.",
   "jobs": [
     {
-      "name": "H040-fixed-sync-return105-continue-actual-650-material-trial-from-tile-1722",
-      "script": "contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.py",
+      "name": "read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722",
+      "script": "read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.json",
+        "{task}/parameters/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.json",
         "--plan-sha256",
-        "2f7f41bc11973b5985c243fd6de0804870bdfd134ddb6ee56a0399182b72156f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles",
-      "script": "read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.json",
-        "--plan-sha256",
-        "42675462e99e48ed2ce9e0a9a8e838dd27ad30c792b69fbcc89327377becca1e",
+        "322b25a8b72c67a4bbdb5968016365a8f9178b4026578396b60cb737dca55f8f",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -37,21 +17,21 @@
       ]
     },
     {
-      "name": "a90-M17-saddle-after-155-original-G3-blocks-and-the-accepted-well",
-      "script": "fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.py",
+      "name": "H060-fixed-free80-4197-from-the-measured-half-step-and-its-8192-source",
+      "script": "contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.py",
       "args": [
+        "--request",
+        "{task}/parameters/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.json",
+        "--request-sha",
+        "639d5c4dcc8bf164aad58cd637c5f277e2a10feb4292a88245c4320c9753a234",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.json",
-        "--request-sha",
-        "5376103d3e13a25d7909e1ef54951876ac851bfa57ccc68a7ea91835eab41b8f",
         "--minutes",
-        "265"
+        "270"
       ]
     }
   ]
