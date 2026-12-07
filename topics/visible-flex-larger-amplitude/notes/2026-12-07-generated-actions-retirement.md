@@ -388,7 +388,7 @@ Source/input and failure records are kept in the current tree; only the two gene
 
 ## Run145: two completed scientific observations with a complete independent source closure
 
-These two generated observations have been selected for ordinary retirement under root rule 15. This source and recovery record is published first; completion of both deletions is recorded below after the actual API returns. The original scientific result is a failed metric/thickness candidate, not a successful surface.
+Both generated observations were retired under root rule 15 after publishing their complete source and recovery record. The actual deletion commits are faf0a293dbba0b9f4b4fcd6c493f4a2cf2de5fea and 122901a8f64710b4fd84d92af4e9d93f9a4681d9. The original scientific result is a failed metric/thickness candidate, not a successful surface.
 
 The immutable verification and byte-for-byte recovery pin is 01358c6b6cd9d36e0ad4f7b875fa09a440b22541. The original numerical source pin is 4a6b902be0435d828ebd3b4034ddeda1a48f6693. Keep the cap-and-rim observation, all numerical and supervisory sources, the parameter JSON, request, workflow, independent qualification records, and [the Run145/146 scientific conclusions and fixed-input reconstitution](2026-12-01-run145-run146-derived-summaries-complete-recovery.md).
 
