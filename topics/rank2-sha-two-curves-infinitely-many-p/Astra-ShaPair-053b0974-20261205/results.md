@@ -434,3 +434,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R165 第六补充：每个原始尖点的不变Gaussian对数母
 
 [完整证明](results/R165-sixth-supplement-the-fixed-gaussian-logarithm-series-at-every-cusp.md)。用明确的有限Weil S/T矩阵构造固定U_γ∈F⊗(K×/μ₄)[[q^(1/M)]]；真实普通D在所有cusp、所有Fourier指数精确为ℓ_p((1−V_p)U_γ)。给全部精度的同一符号数组、首位A_p及其有限普通修正、inverse-Δ生成式和每个split prime坐标的奇次theta dilation。未知仍是变index的实际p进读数非零，未将它当固定unit。
+
+
+### R165 第七补充：两个原始权一字符空间与显式tame投影
+
+[完整证明](results/R165-seventh-supplement-the-two-character-spaces-and-their-exact-tame-projectors.md)。证明N292/548的primitive二次字符空间维1/3，给精确投影1和1−T₃²/2，并证明其在原ordinary底形式与广义切向量上恒等。类群、惯性conductor等号及有限SL₂分类逐项证明，icosahedral排除用BL已刊完整结果。固定h的极部现只需明确的diamond与全T₃²路径；原old functional保持全部因子，未推其配对非零。

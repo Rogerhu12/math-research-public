@@ -32,6 +32,8 @@ R164两middle jets在同一CM点，完整Eisenstein分解、绝对常数与真�
 
 **R165固定Euler-log母：** 对每个原cusp，有限Weil标签给不随研究p变化的Gaussian符号列U_γ；在共同全split ray，实际ordinary切向量严格为ℓ_p((1−V_p)U_γ)，保所有p-divisible index的两端及T_s归一。原全深值由共同数组B_(m,1)−B_(m,p)读取；首位为固定A_p减有限固定符号的变系数修正。每个r素坐标是实际theta的奇次dilation，仅(r|ℓ)=−1可存活。不是固定代数unit，尚缺跨p共同minor整除。root/global全审。
 
+**R165显式tame投影：** primitive χ_(−4ℓ)空间在N292/548维数恰1/3；由Artin conductor等号、K′=Q√−ℓ的C₄/C₈类群、唯一未分歧二次域的odd class part及有限SL₂分类证明，只用已刊BL的A₅最小level633。原线投影为P₂₁₉=1、P₁₃₇=1−T₃²/2，再加精确diamond投影；在实际ordinary G_α与D_δ上均恒等。原2/3 old functional不删，137的T₃²保全16条路径。root/global/original全审。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
@@ -41,6 +43,8 @@ R164两middle jets在同一CM点，完整Eisenstein分解、绝对常数与真�
 [cross/adjoint增量](notes/literature-increment-original-cross-theta-and-adjoint-derivatives-20261207.md)核Stubley、DLR、Betina–Dimitrov的准确前件。Root另亲读BDP已刊PJM260(2012)Th1/2：simple-zero或odd sign/odd discriminant前件不用于本rank2，不据此断言其conjugate Katz值。真实PURE、Hasse、固定h和固定尖点均已全审；继续原带符号总和、两源共同小Gaussian对数输入，以及逐cusp的固定Euler-log母序列。
 
 Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-small-gaussian-logs-and-average-depth-20261207.md)已读§4–5、§6.4，未用其未公认论证作前件；一般least Fermat quotient小基界已有Lenstra/Granville及BFKS2010工作，当前只自证带两原Gaussian字符的专门化。
+
+[权一空间与CM值来源增量](notes/literature-increment-theta-values-and-small-weight-one-spaces-20261207.md)已亲读BL2017完整性与A₅下界、Daas2025 Th1.1/1.2及Rem1.3；另核Wang2026 Th1.3/1.4和Rem1.5的non-CM前件，不适用于两原CM曲。未用其未审论证。
 
 ## 规则与同步
 
@@ -55,4 +59,4 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 04:29:39 UTC
 - public_pull_observed_utc: 2026-12-07 04:42:09 UTC
-- public_api_read_commit: ba696174512ba9e548250945dbd9215a73813824
+- public_api_read_commit: 179f0369f532fcb291c92707845367e0cfdddc6f
