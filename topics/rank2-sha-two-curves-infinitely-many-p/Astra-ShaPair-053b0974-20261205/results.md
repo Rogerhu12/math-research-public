@@ -499,3 +499,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R175：两原Mellin首导在同一个primitive CM切向量上
 
 [完整证明](results/R175-both-original-mellin-derivatives-on-one-primitive-cm-tangent.md)、[独立执行脚本](scripts/r175-common-137-tangent-reference.mjs)、[固定参考证书](results/r175-fixed-reference-certificate.json)。由原P219作137-Weyl升，给同一G137及两普通CM族的第二固定marked测试，整个weight disk上两行呈对角且非零分支交换。两首导分别严格读原M′137与−D(0)M′219，保同一Ω_p、全部2/3/73旧因子及最终index。D(0)的代数非零由固定2281证书付清；尚未证明这两个指定评价至少一个对无穷study p非零。
+
+
+### R176：原标记共同整数的有理下降与真实Gaussian输入半径
+
+[完整证明](results/R176-rational-descent-of-the-original-marked-scalar-and-the-fractional-gaussian-cusp-coordinates.md)。完整Tate/diamond几何Gal字符及代数pure-jet极限给共轭泛函的原值；等变Serre test使R174共同scalar可取真正有理整数，不再承担[field]的norm高度。直接j-mask及固定coset分解分别给真实分数/整数Gaussian半径，保旧坐标与两p-place CRT。以本地q-ordering自证Gaussian factorial渐近及原生评价的明确线性常数；所有其他CRT和cusp成本仍需完整比较。

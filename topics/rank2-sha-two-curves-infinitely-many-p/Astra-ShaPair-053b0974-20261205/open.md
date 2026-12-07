@@ -379,3 +379,8 @@ R174全深补篇把同一integer读取推至任意p^a，且直接归一化A_i*�
 ## 同一primitive切向量上的两个真实原测试
 
 [R175](results/R175-both-original-mellin-derivatives-on-one-primitive-cm-tangent.md)将两个原M′放入同一个G137的普通族差导D137，完整族的两个固定测试呈交换分支的对角式。参考D(0)非零已证且为几乎所有p的单位，但两测试在weight-one base form上均为零，不能由D137非零或两个测试不同直接推一个评价非零。继续研究其同一真实切向量上的联合原值约束。
+
+
+## 有理下降后的真正总预算
+
+[R176](results/R176-rational-descent-of-the-original-marked-scalar-and-the-fractional-gaussian-cusp-coordinates.md)已去掉额外系数域norm的次数损失，并严格区分fractional Gaussian半径与D₀整数缩放；coset构造保两Gaussian place后给更小整数输入。明确native polynomial常数只占总height一部分，不能省掉共同SS mask的CRT坐标、原谐波目标的CRT坐标或真实cusp principal parts。继续在同一Z整数上比较所有成本与bad-prime收益。

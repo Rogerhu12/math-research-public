@@ -351,3 +351,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Constructed a fixed 137-Weyl lift of the original 219 section and proved the full cross operator, all old local phases, and the diagonal two-family marked evaluation.
 - Root/global audited the whole proof; root matched every original A219 coefficient and executed all finite-field assertions in V8, while global independently recomputed the complete certificate.
 - The fixed reference is nonzero, with no new successful study prime asserted. GitHub recovered after the ten-minute backoff and the R174 comment was completed; preserve this proof through the authorized text path and continue the actual simultaneous evaluations.
+
+
+### 2026-12-07 06:35:23 UTC — Rational descent and the genuine Gaussian input radius
+- Proved the exact geometric character of every signed harmonic and the conjugate original functional by algebraic-weight identities before taking any p-adic limit.
+- Built an equivariant rational test and calibration, yielding true Z scalars at every precision; proved the fractional/coset norm bounds and Gaussian factorial asymptotic with its explicit native evaluation constant.
+- Root/global independently audited the complete proof. Continue the full Faber/principal-part and CRT budget on this same rational integer, with no field-degree or coordinate-scale loss suppressed.
