@@ -1,6 +1,6 @@
 {
-  "source_script": "scripts/r940_resume_whole_sphere_coordinates_from_the_completed_analytic_mesh_with_scale_invariant_chart_guards.py",
-  "source_git_blob": "59cc093aa21216abe635b88cc8e4a9ca40b6d6a3",
+  "source_script": "scripts/r940_improve_the_saved_spherical_coordinates_by_orientation_preserving_harmonic_descent_and_register_the_physical_endpoints.py",
+  "source_git_blob": "60171110f9bfe7678aff03e2d5fe8fcba44c0c2d",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -13,9 +13,9 @@
   },
   "restore": [
     {
-      "artifact_id": 16054821363,
-      "bytes": 8265471,
-      "sha256": "f884d76c46d5ec701cc93ff93128be2b99cc963bac37c9ecb3fff6d3ec4d6b92"
+      "artifact_id": 16055262727,
+      "bytes": 20288394,
+      "sha256": "01cce395d186c729063831e297c7e6db8666baba7b32ae8462e5612e1bd66687"
     },
     {
       "artifact_id": 16051458757,
@@ -63,22 +63,15 @@
   "rotation_starts": 32,
   "constrained_registration_starts": 3,
   "constrained_registration_iterations": 120,
-  "scope": "Restore the already completed whole 32210-point analytic reference from original partial run 47808381167. Do not repeat its 27210 projections, original reference, or physical optimization. Resume only spherical conformal coordinates using per-triangle determinant/roundoff checks and uniform positive planar chart normalization before the unchanged primary Beltrami routines; undo that scale on output, independently audit the original-chart Beltrami coefficient, and retain degree, flips and conformality checks. The known initial dense geometric failure is preserved, not repaired or hidden. Finite diagnosis only.",
-  "execution_route": "R940_SPHERE_UNIFORMIZATION through the proven reference workflow, old complete job explicitly skipped; resume only the uncompleted coordinate stage after 47808381167.",
-  "completed_reference_member": "actual-analytic-reference-on-the-entire-original-closed-mesh.npz",
+  "scope": "Restore the two completed actual physical endpoint six-jet arrays and the valid final sphere chart from run 47811957698. Use that positive degree-one chart for both endpoints, improve only the coordinates by finite element harmonic energy descent with three fixed separated vertices, and accept only strict energy decrease and positive orientation of every sphere face. Preserve completed checkpoints after every accepted step. Then perform the previously unperformed free and macro-constrained Mobius density registration. No analytic reference query, original FLASH call, geometry optimization or previous material flow is repeated. Actual chart errors and the known physical thickness failures remain explicit; this is not a full common-metric proof.",
+  "execution_route": "R940_SPHERE_UNIFORMIZATION through the proven existing reference workflow; obsolete original reference job skips the tag. Unique continuation after completed coordinate run 47811957698.",
   "original_partial_run": 47808381167,
-  "original_initial_dense_geometry": {
-    "max_abs_k": 2.457114912008498,
-    "minimum_actual_gram_eigenvalue": 0.8865662408184626,
-    "minimum_area": 0.9344536638523389,
-    "ordinary_-1": 0.000037233616273021324,
-    "ordinary_1": -2.314225280487415e-12,
-    "opposite_-1": 0.00004592418759740847,
-    "opposite_1": 0.00004592418759740847,
-    "point_D": 4.283993470308362,
-    "inside_ball_D": 4.284696630462591,
-    "maximum_raw_dimensionless_violation": 0.06393075689967964,
-    "raw_rows": 561263,
-    "scope": "True finite geometry and non-self near-contact constraints; not a continuous reach certificate."
-  }
+  "initial_harmonic_step": 0.05,
+  "minimum_harmonic_step": 1e-10,
+  "maximum_harmonic_step": 0.5,
+  "maximum_harmonic_steps": 120,
+  "maximum_harmonic_backtracks": 90,
+  "minimum_relative_spherical_face_area": 0.01,
+  "harmonic_energy_tolerance": 2e-11,
+  "original_coordinate_run": 47811957698
 }
