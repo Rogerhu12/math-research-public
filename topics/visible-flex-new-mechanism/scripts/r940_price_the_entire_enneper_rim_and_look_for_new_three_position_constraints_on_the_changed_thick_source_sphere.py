@@ -72,8 +72,12 @@ def main():
     out=Path("out");out.mkdir(exist_ok=True);tic=time.perf_counter()
     base.extract("paths.py",["query"])
     original=np.load(next(Path("original").rglob("whole-physical-world-and-short-route-refinements.npz")))
-    source=np.load(next(Path("accepted").rglob("actual-differentiated-complete-cap.npz")))
-    A=source["evaluated_sites"];D=calc_d(A,.5);R=D/10;T=phase(D)
+    entries=list(Path("accepted").rglob("complete-post-insertion-actual-cap.npz"))
+    if entries:
+        source=np.load(entries[0]);A=source["A"]
+    else:
+        source=np.load(next(Path("accepted").rglob("actual-differentiated-complete-cap.npz")));A=source["evaluated_sites"]
+    D=calc_d(A,.5);R=D/10;T=phase(D)
     q=1.075;nr=256;uv=[[q,2*np.pi*j/nr] for j in range(nr)]
     uv.extend([(a*q,2*np.pi*j/64) for a in (.30,.61,.83) for j in range(64)])
     uv=np.array(uv);n=len(uv)
