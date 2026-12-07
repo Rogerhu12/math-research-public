@@ -57,3 +57,37 @@ The independent physical reconstruction used the previous planar input and all 5
 The heights in the table are rounded for display. For the round cap the scan found no sign-changing height root and retained $b=0$. At the tested stations the point diameter was $9.41292814$, the diameter of the union of the inward radius-$.944$ balls was $9.41294959$, and the minimum inward capsule support was $.0784382$. The $h=.34$ taper exceeds the focal bound $1/.944$. The new sample measurements and the full analytic hard-cap identities have different scopes. The earlier continuous tube proof remains available for the reference and a sufficiently small parameter neighbourhood by its strict geometric margins and compactness. The metric on the rest of the closed sphere still has to agree with the prescribed rotational metric.
 
 The integer station order is all global rows flattened in their saved order, followed by the bottom and top Cartesian poles. The cache holds the latitude, longitude, taper and reflection sign at every active station. The function returns displacement from the original physical field and both Jacobian columns. The height argument is an increment from $.08434360739805678$. [Native scientific run and complete cache](https://github.com/Rogerhu12/math-research-public/actions/runs/47881940521/artifacts/16087856546) · [Physical parameter evaluator](../scripts/r940_released_spindle_cap_physical_six_jets_and_its_two_parameter_jacobian.py) · [Independent reconstruction and derivative checks](../scripts/r940_freeze_the_true_planar_material_cap_coordinates_and_verify_the_nonrigid_spindle_geometry_columns.py)
+
+## A continuous corridor for the whole tube and the moving panel
+
+There is a connected set of aspect and absolute pole-height pairs with projection $[.50,.86]$ onto the aspect axis. It contains eighteen closed rectangles with nonempty overlap of adjacent height intervals. Every point of every rectangle gives an entire carrier with reach at least $.944$ and diameter below $9.418$. With the original moving circular-seat panel, the radius is at least $.943$ throughout the clock and the two marked points still give more than $2.88757$. Here the scalar heights are absolute increments from the old flat polar plane, before subtracting the original cap shift. In units of $10^{-5}$ their lower and upper endpoints, for successive aspect intervals $[.50,.52],[.52,.54],\dots,[.84,.86]$, are
+$$
+\begin{array}{rrrrrr}
+(8212,8684)&(8041,8513)&(7869,8342)&(7729,8170)&(7621,8030)&(7513,7922)\\
+(7404,7814)&(7296,7705)&(7188,7597)&(7139,7488)&(7090,7440)&(7041,7391)\\
+(6992,7342)&(6944,7293)&(6895,7245)&(6846,7196)&(6797,7147)&(6748,7098).
+\end{array}
+$$
+Each pair retains the exact round cap metric on $\rho\le.64$. The complete free annular metric can vary across this set.
+
+Only the two polar disks and tapers differ from the previous continuous proof. On the hard disk both curvature magnitudes are below $.19$, and the radial arc from the centre has length at most $.64$. Thus $|N_h|<.122$, $N_y>.992$ and $|X_h|\le.64$. Along each radial arc the vertical tangent rate has absolute value at most $.19$, so $H+t-.039<X_y\le H+t$, using $4.391<H<4.394$ and the upper orientation. With $r=.944$ these imply $C_y>3.16$, $N\cdot(C-3.16e_y)>.20$, $|X|<4.709$, and $|C|+r<4.709$ for $C=X-rN$.
+
+On the remaining annulus recover the displacement from the true material plane before constructing the physical two-jets. Put $t_2=\rho^2/(4R^2)$, $d=1+t_2$. The two horizontal displacements of the upper spindle before tapering equal
+$$
+ R\cos\alpha\,[h\sin(\theta/h)-\sin\theta]-x\,t_2/d,\qquad
+ R\,[E(\alpha,h^2)-\sin\alpha]-z\,t_2/d
+$$
+where $E(\alpha,h^2)=\int_0^\alpha \sqrt{1-h^2\sin^2 v}\,dv$. The height relative to the old flat plane is
+$$
+ t+R\cos\alpha\,h[\cos(\theta/h)-\cos\theta]-2hR\,t_2/d .
+$$
+The first two angle differences were evaluated by Taylor expansion through powers $21$ and $20$, including their first and second derivatives. Here $|\theta|<.14$, $h\ge.50$. The value and the first two derivatives of every omitted tail have magnitude below $10^{-16}$ by Taylor's remainder bound. For the meridian integral write $c=\sqrt{1-h^2\sin^2\alpha}$. Its first and second derivatives after subtraction of $\sin\alpha$ are
+$$
+ \frac{(1-h^2)\sin^2\alpha}{c+\cos\alpha},
+ \qquad
+ \frac{\sin\alpha(1-h^2)(1+h^2\cos^2\alpha)}
+ {c(c+h^2\cos\alpha)} .
+$$
+For $|\alpha|\le A<.14$ the integral difference itself is $(1-h^2)\alpha^3$ times a number between $(1-A^2/6)^2/6$ and $1/[3(c_{\min}+\cos A)]$. These factorizations keep the enclosures of small displacements valid over positive-width aspect intervals.
+
+In the polar orthonormal reference frame every accepted box has both $G\pm rB$ positive definite, $C_y>3.160001$, $N\cdot(C-3.16e_y)>.001$, $|X|<4.7089$ and $|C|+r<4.7089$. Reflection covers both caps. The interval verifier used $324350$ accepted radius-angle leaves, with zero unresolved boxes and maximum sum of dyadic depths $15$. Together with the unchanged side and shoulder inequalities this supplies the complete convex-spine normal-tube proof. The hard cylinder, both panel margins and the traced material labels are the same as in the [continuous reference and panel theorem](R940-the-fixed-equal-meridian-sphere-with-two-entire-saddle-shoulders-and-two-spindle-caps-has-a-continuous-tube-through-the-whole-moving-panel-family.md). Equal lengths of the two whole mirror meridians are an additional scalar condition. The interval tube certificate itself does not impose that equality. [Reproducible interval cover of the parameter corridor](../scripts/r940_certify_a_connected_corridor_of_physical_spindle_aspects_and_heights_on_the_entire_joined_closed_sphere.mjs)
