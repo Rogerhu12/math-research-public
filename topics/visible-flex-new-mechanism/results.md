@@ -394,3 +394,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [Frozen nonradial skin on fourteen actual spatial and time layouts](results/R940-a-frozen-interior-fill-of-the-nonradial-shoulder-retains-positive-full-skin-thickness-under-spatial-and-phase-refinement.md). The fixed 610 fill sites give a positive 0.07444781 finite thickness margin on both finest endpoint meshes.
 
 - [Integer whole-space thickness proof for the selected nonradial skin](results/R940-an-exact-spatial-dual-certificate-bounds-the-thickness-of-the-entire-nonradial-skin-and-nearby-continuous-sources.md). All 742,329 spatial cubes finish with a proved radius of 0.83 for the rational sites and a separate conditional continuous-source budget.
+
+- [首个完整多时一般共同g求解的实际失败记录](notes/2026-12-07-the-first-complete-general-time-metric-family-with-moving-disks-fails-the-global-gates.md)（数值证据）：47754850563释放全桥和每时六刚姿，430新步后held谱峰1.03398、κ12.818、初D5.017及跨时弦缺.152678；不计完成、不重原求解。完整组合差分绝差约5e−10；原唯一全场与哈希保留。
