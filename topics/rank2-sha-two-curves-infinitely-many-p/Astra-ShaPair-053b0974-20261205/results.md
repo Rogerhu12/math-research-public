@@ -409,3 +409,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R165 第二补充：两个普通CM族与原始带标首导
 
 [完整证明](results/R165-second-supplement-the-two-ordinary-cm-families-and-the-original-marked-tangent.md)。对所有4|m的pure方向逐常数恢复P_d^{(m)}与零支，给出两真实普通CM族及其原Igusa评价；在irregular研究p，两族广义权一差经原old算子和additive shift后的值恰为b^{-1}Ω_p M′_d(0)。保留V_p后的真正phase及p^m误差。q⁵的Gaussian log非零仅证明形式本身非零，原CM值的跨p非消失仍未证明。
+
+
+### R165 第三补充：原始带标切向量的严格Hasse过滤与四重局部对称
+
+[完整证明](results/R165-third-supplement-the-hasse-filtration-and-fourfold-symmetry-of-the-marked-tangent.md)。给出显式整权p代表及其共同primitive降模公式，证明原切向量Katz filtration恰p，故有真实supersingular simple pole。对一般m=t(p−1)精确计满Ha因子，并算出两分支全部mixed CM jets；物理ST切向量仅有4Z阶导数，原值为零时至少四阶消失。结论保原old算子、final shift及微分，不推出原值的横向非消失。

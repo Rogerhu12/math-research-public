@@ -243,3 +243,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved both pure CM jet identities, the exact ordinary stabilizations and their bounded family evaluations at the original Igusa point.
 - Their irregular weight-one tangent recovers the original Mellin derivative with every old factor, additive phase and differential fixed; root/global/original/literature audited the proof and the defining published family difference.
 - The nonzero fifth Fourier coefficient proves the form nonzero only. Continue the actual marked value and its fixed supersingular residue functional.
+
+
+### 2026-12-07 04:30:02 UTC — Exact Hasse filtration and mixed CM jets
+- Proved the integral weight-p representative has exact Katz filtration p, using the common primitive reduction and the actual prime-to-p Hecke equation.
+- Computed every mixed CM jet with the physical differential; the marked tangent has only orders divisible by four in its formal logarithmic Serre–Tate expansion. Root/global/literature audited the proof and root read Katz's primary source.
+- Restored native partial clone/pull after reconnection and verified the preceding native commit through immutable API hashes. Continue the fixed residue functional and its original signed sum.

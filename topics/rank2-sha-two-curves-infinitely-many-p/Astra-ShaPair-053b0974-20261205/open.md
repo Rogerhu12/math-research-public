@@ -293,3 +293,8 @@ The [complete R165 finite toric projection](results/R165-supplement-the-full-fin
 ## 两CM族差的原始标记值
 
 R165第二补篇已将原M′_d(0)严格识别为两个普通CM族之差的广义权一切向量，经同一原old算子、最后additive shift后的实际CM取值。q⁵系数对所有允许p非零，不能以此推出该取值非零；当前继续控制此固定标记的配对或其真实supersingular留数总和。两曲同时irregular的共同AP不自动支付所需非消失。
+
+
+## 原始切向量的极与原标点的零
+
+R165第三补篇给原广义权一切向量精确filtration p、真实supersingular极以及原ordinary点的四重局部对称。前者排除形式为零，后者在原M′=0时给至少四阶零；两者目前相容。须控制固定原取值或相应带符号留数总和，不能仅用supersingular支持非空或单个higher jet非零。
