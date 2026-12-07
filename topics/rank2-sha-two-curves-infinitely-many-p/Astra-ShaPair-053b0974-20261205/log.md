@@ -297,3 +297,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Constructed fixed fine-label tests equal to one at every original simple CM pole, and proved their integral spreading and complete supersingular-fiber recovery.
 - Derived all moment recurrences and the exact block-Hankel rank difference detecting the original first digit; root/global audited every principal part and cusp width.
 - Read and independently checked the new inert residual-only common quotient in 7944f501, and restored native public synchronization. Continue the low-pole full-precision and fixed-mother arithmetic constraints.
+
+
+### 2026-12-07 05:26:14 UTC — Linear pole order at every original p-adic precision
+- Constructed an explicit two-disk polynomial approximation with all primitive theta endpoints retained, and proved a genuine integral representative with pole order linear in the precision.
+- Derived an integer supersingular projector of degree O(ap) and logarithmic coefficient norm O(a log p), preserving every original CM scalar and fine-label channel; all four agents independently checked the full proof.
+- The terminal is offline after the successful R169 push, which was immutably verified. Continue the fixed algebraic array and the actual common-matrix rank implication.

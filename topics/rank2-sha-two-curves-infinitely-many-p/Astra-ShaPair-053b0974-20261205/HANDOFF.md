@@ -8,17 +8,15 @@
 
 ## 首件工作：文献现状
 
-加入先接读旧会已核版本，再作增量。[文献索引](notes/literature-handoff-index-20261206.md)和[最初核查](notes/literature-status-20261205.md)保存全部来源。arXiv、已刊原文、Hexagon、Zenodo、作者 GitHub、openai/math、指定RH Lean同源树与公理均已核；旧三会HANDOFF/log/open、原六题462评论、公题交接、母题、私库19份BSD交接和路线REPORT（57da5ce4）已读，不重做登记结论。
+加入先复用旧会明确核查，再作增量；[最初核查](notes/literature-status-20261205.md)、[完整索引](notes/literature-handoff-index-20261206.md)和[截至R169交接](notes/handoff-through-R169-zero-node-20261207.md)保版本、原文前件及全部旧记录。arXiv、已刊本、Hexagon、Zenodo、作者GitHub、openai/math及指定RH Lean同源树/公理均已核。旧三会HANDOFF/log/open、原六题462评论、母题R1082/R1084、私库19份BSD交接和路线REPORT已接读，不重做登记结论。
 
-Castella 2204.09608v3（2026-02）Th.B/Rem.1.3.1为当前核对版；AJM列接受日2026-02-01。两个MW点不自动给广义Kato类非零。CLS、Stein–Wuthrich、Banwait、Chang–Xiao、Kim、Pollack–Rubin/control、p进高度均保原文前件；12月6日指定三新预印本及Burungale–Kezuka2612.05177 histories未变，未核到直接支付两原rank2源跨p非消失的外部定理。
+Castella 2204.09608v3 Th.B/Rem1.3.1、CLS、Stein–Wuthrich、Banwait、Chang–Xiao、Kim、Pollack–Rubin/control均保非零/ordinary等原前件；两个MW点不自动给广义Kato类非零。指定GRH仅按实际Lean主定理、公理核验范围使用，分别无穷不当共同split子列。已刊Leopoldt、单点Bertrand、BDP simple-zero/odd-sign均不填本rank2全Selmer横向界。Rubin1987及AWS、Oukhaba原式已读，R159原忠实tame指数直接引用。
 
-指定GRH只按实际Lean主定理使用；Bachmann f4299ce9主定理同提交CI公理仅propext、Classical.choice、Quot.sound。分别无穷未当共同split子列。[regulator核查](notes/literature-increment-integral-regulators-and-log-products-20261206.md)保Longo–Vigni Conj3.18前件；Hexagon抽象Ga/Gm不代原椭圆高度。
-
-Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控制指定W的p^h整除性，见[实际幂test核查](notes/literature-increment-leopoldt-and-the-actual-power-test-20261207.md)。AH、Kato Astérisque295 Prop1.3、Hsieh、Brunault–Neururer与Castella原文逐式读取范围见归档。Rubin原1987 Th1及AWS §§5–9、Oukhaba2007 (2.1)(2.5)(2.7)已亲读；忠实CM分量的全局单位指数已在R159核完，不由Leopoldt推出横向界。
+较新scope及已刊来源见下方增量。未核到直接支付两原rank2源跨研究p非消失的外部定理；未公认预印本不作未经本题完整证明的输入。
 
 ## 已证接口与归先
 
-完整接口及同步保于[截至R165显式投影的交接](notes/handoff-through-R165-tame-projectors-20261207.md)，递归链接全部旧档；[结果目录](results.md)保存证明和限制。R129/R137保通常whole-primary与全部辅助深度；R153–159保原Robert类、整MW/tame指数；R160统一两原full-old源。R161真实合同表示、R162全mask独立和特定Cauchy全分母费用、R163实际Hecke端点及反例、R43双Hankel反例均已登记，不重做。
+完整接口及同步保于[截至R169的交接](notes/handoff-through-R169-zero-node-20261207.md)，递归链接全部旧档；[结果目录](results.md)保存证明和限制。R129/R137保通常whole-primary与全部辅助深度；R153–159保原Robert类、整MW/tame指数；R160统一两原full-old源。R161真实合同表示、R162全mask独立和特定Cauchy全分母费用、R163实际Hecke端点及反例、R43双Hankel反例均已登记，不重做。
 
 **R165原首导与固定测试：** 原cross source为primitive level4ℓ权一CM Gδ，经完整old算子、final shift与C₄/C₁₂ toric投影。两普通CM族的pure值为b⁻¹Ω_p〈2〉^T M_d(T)与0；其广义切向量Dδ的原标记值恰b⁻¹Ω_pM′_d(0)。实际整权p代表filtration恰p，有SS simple pole；原formal标点仅4Z阶，值零时至少四阶零。形式本身非零不代标记值非零。
 
@@ -33,6 +31,8 @@ Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控�
 **R168完整ordinary Hecke星：** 在辅助Q的原CM lift上，Q个étale graph quotients以同一Igusa周期、各自代数微分规范化，真实G_d值的有限DFT等于原两unary unit-cell乘法卷积。群环保X=C[ρ]PR#、Y=Z[k]⁻¹P#R#及未除式；ZZ#=Q[−1]−Norm给Z的真逆。R87固定有限scalar集使C在固定排除外为study unit。参考mass为study-unit时两原array全部augmentation深度等价；无该前件保原first moment，所有4/Q因子付清。Q可不同于study p，不以unweighted trace替角向和。root/global全文审。
 
 **R169全部真矩与零节点：** y=P(j)固定且仅在ordinary CM极上为0；Y去cusps的有限F[y]自由基给固定Z₀=1、Z_t=1+yu_t，排固定有限p后每个SS fiber保全部fine labels。在每个m≥0，原cusp矩严格等于−B_d·0^m减真实SS留数矩，所有channel同一B_d=M′_d/b modp。真vector Hankel与其shift的秩恰相差1 iff B_d≠0；所有非零两行组合仍有≫p/log²p个非零SS节点。不把这些节点代零节点，跨p共同integer仍缺。root/global全文独审。
+
+**R170线性precision极阶：** 对每个p^a，显式截断X⁻ᵏlogX的polynomial同时逼近unit/nonunit两disk，原两个ordinary endpoint的logE项逐norm string严格抵消。真正weight1近似R_(p,a)满足E_(p−1)^N R integral cuspidal，N≤a+a/(p−1)+O(log_p(2a)+1)，在原CM点及每个cusp同模p^a。固定整数A_p记录SS y值，A_p(S)^(N+a−1)全杀SS jets，常数是unit、零节点精确原M′/b。其degree O(ap)、log coefficient norm O(a logp)。root/global/original/literature全审；尚缺跨p共同integer。
 
 ## 他会已登记输入
 
@@ -50,7 +50,7 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 ## 规则与同步
 
-历史actual pull及回执保交接归档。05:01:41公库actual pull后原生推R168 f8c8e7c成功，随后终端断开，五文件已按不可变提交逐hash回读。05:12:01新partial clone及公库pull至eb13795c，本会H=166f8139一致，三规则blob无变。私库新clone已成但后续pull超时，不计成功；保持04:56:52成功点并重试。API只读不冒计pull。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行。
+历史actual pull及回执保交接归档。05:01:41公库actual pull后原生推R168 f8c8e7c成功，随后终端断开，五文件已按不可变提交逐hash回读。05:12:01新partial clone及公库pull至eb13795c，本会H=166f8139一致，三规则blob无变。私库新clone已成但后续pull超时，不计成功；保持04:56:52成功点并重试。05:25执行器再次离线，本篇按根8/17 expected-head非force小文本保存；API只读不冒计pull。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行。
 
 #85回执：7472299515 R167，7472399802 R168，7472520855接新惰p R1，均逐字回读。05:07全部三issue增量已读（时间字段null，用完整评论序列核对），无漏新8cdcc6c2；既有两R1亦归先。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
@@ -61,3 +61,4 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 04:56:52 UTC
 - public_pull_observed_utc: 2026-12-07 05:20:11 UTC
+- public_api_read_commit: 814a82f023acccc3b8133d1d665a1f708d1cebd4

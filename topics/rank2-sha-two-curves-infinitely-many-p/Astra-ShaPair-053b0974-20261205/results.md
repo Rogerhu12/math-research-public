@@ -454,3 +454,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R169 两个原始切向量的全部尖点矩与零节点
 
 [完整证明](results/R169-all-cusp-moments-of-the-two-original-tangents-and-their-zero-node.md)。以固定y=P(j)和固定有限自由模基构造Z_t，所有原CM极的测试值都是1，而每个非零y-fiber的全部fine标记残数都被完整检测。每个非负矩恰为原M′/b的零节点加真实SS节点之和，给精确最小递推、周期和vector Hankel移位秩差；R166的所有非零两行组合保≫p/log²p非零节点。m≤Cp时ordinary correction仅用固定有限符号，所用log列仍与p有关；未证明跨p共同子式整除。
+
+
+### R170 原始切向量在全部精度的线性极阶界
+
+[完整证明](results/R170-a-linear-pole-order-bound-for-the-original-tangent-at-every-precision.md)。显式polynomial在unit与nonunit Gaussian disk上分别逼近规范log和0，两个primitive theta族的真实endpoint计数使logE全消。得到N≤a+a/(p−1)+O(log_p(2a)+1)的真正整weight1 meromorphic代表，原CM/所有cusp同模p^a。SS的固定整数polynomial升至N+a−1次即全杀jet并保原零节点，degree O(ap)、log系数范数O(a logp)。所有整性用同权q-exp原则支付，未将有限精度投影当横向非消失。
