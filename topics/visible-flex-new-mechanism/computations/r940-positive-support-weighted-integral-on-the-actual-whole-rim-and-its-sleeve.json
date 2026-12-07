@@ -1,0 +1,11 @@
+{
+  "source": "ddc0e204657f7364b6955113d37391c84add8a77",
+  "base": "f1a8f1a73033a48a5d52407f1754d12c4c254337",
+  "delta": ".0005",
+  "negative_curvature_magnitude": ".015+.060sin(2u)^2",
+  "physical_tail_modifications": [
+    "constant",
+    "slow toward .002+.07sin²(2u)"
+  ],
+  "strict_angular_witness": true
+}
