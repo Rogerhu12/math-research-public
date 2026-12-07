@@ -1,0 +1,29 @@
+# A verified 71-chord crossing excludes the original terminal placement on the new crown
+
+At $\lambda_*=261125/262144$ the actual initial smoothed crown admits a material path of length **less than $12.258795172$** between the two far material marks. At the earlier prescribed terminal parameter $\lambda=1/50$ these two points have Euclidean distance **greater than $12.6371031113$**. Even permitting the original and terminal first fundamental forms to differ from a common $g$ by one part per million, the largest transferred path bound is $12.258807466$. The contradiction exceeds $.3782956$. It excludes this initial metric and this terminal placement, including any intervening free surface or material parameterization that retains those two labels. It leaves the initial diameter and reach proofs intact, and it does not apply to different terminal parameters or different initial metrics.
+
+## Actual path
+
+The central material longitude has $E=2.35$, $\mathrm{END}=E+.024$, and the two chosen labels are $l=\mathrm{END}-E$ and its reflected label $L_H-l$, both at $y=0$. Their initial Euclidean distance is approximately $4.42999949$. The complete smoothed initial surface has certified reach above $.9979996$; the particular reference and its relation to the physical unsmoothed crown are important here. [Original closed initial crown](https://github.com/Rogerhu12/math-research-public/commit/09abca6a).
+
+For a closed embedded surface of reach at least $\rho$ and a Euclidean chord $c<2\rho$, its two feet can be joined within the surface with intrinsic distance at most $2\rho\arcsin(c/(2\rho))$. We used $\rho=.9979996$. Each intermediate raw point can be replaced by a point on the actual smoothed surface within $2\cdot 10^{-18}$, paid at both ends of every edge. Both extreme marks belong to the unchanged central open cylinder. The estimates only require existence of the intermediate points; they do not assume a native material grid path is short.
+
+A numerical graph suggested the route. Its three resolutions gave upper estimates $12.34775$, $12.28885$ and $12.25868$, with all six pairwise path estimates above their respective initial Euclidean chords. A separate directed computation selected a neighboring exact material point for each proposed node, using the stored approximate coordinates solely to select its piece and rational parameter. That computation reconstructed every position and the terminal pair from the defining integrals. It neither used the floating-point coordinate tolerance of the screen nor reran the graph.
+
+| Stations in the certified path | Count |
+|---|---:|
+| Fixed material endpoints | 2 |
+| Genuine vertical wall points | 25 |
+| True circular fan points | 16 |
+| Interior spherical roof points | 29 |
+| **Total** | **72** |
+
+The signed planar meridians on the native pieces use their analytic primitives on the large intervals and directed integration on the two short clipping intervals. The turning-arc middle intervals have constant angular speed; the two Cauchy ramps were integrated using interval enclosures. The wall height and active fan fraction were checked against the actual sphere of radius $3.991$ centered at $(0,0,3.1212)$. The outer physical radius is $3.991+.998$ over the spherical roof. Each fan station uses an exact rational fraction of its true normal-cone angle. The cap joins at the signed inward parallel of the longitude.
+
+To verify the 29 roof points, subdivide the complete inner boundary into 1121 arcs. Its speed with respect to the original arclength $l$ is at most $1+.998$, since the original unit-speed smooth longitude has $|k|\le1$ on all native, straight and turning pieces. Each true arc and its rational approximant chord lie in a directed ball around the true midpoint with radius $(1+.998)\Delta l/2+1/2000$. The additive term bounds each approximant vertex coordinate error in Euclidean norm, using a componentwise interval estimate. All 29 candidate base points are outside every such homotopy ball by more than $.08487583$. Exact rational horizontal-ray winding numbers on the resulting polygon have absolute value one throughout the selected list. The spherical expressions therefore evaluate on the real roof domain.
+
+The largest inflated chord was below $.401363697$. Summing the 71 directed arcsine costs gives the stated intrinsic upper bound. For two metrics separately within a fraction $\epsilon$ of $g$, an initial path of length $U$ has terminal length at most $\sqrt{(1+\epsilon)/(1-\epsilon)}U$. The actual terminal chord yields the contradiction with $\epsilon=10^{-6}$. The earlier $14.147$ upper estimate came from a different admissible route and did not control this crossing.
+
+## Reproduction
+
+[Candidate graph](../scripts/r940_price_every_pair_of_four_actual_crown_marks_with_reach_certified_short_chords_on_the_complete_new_initial_sphere.py), [directed verification](../scripts/r940_verify_the_saved_short_path_across_the_actual_new_crown_with_directed_world_points_and_an_inner_roof_winding_number.py), [directed input](../computations/r940-directed-proof-of-the-single-short-route-across-the-lambda-star-crown.json). The graph run 47731185853, job 146340687815, saved the 45146-point fine cloud and all six paths in artifact 16021652868, 1503262 bytes, SHA-256 ed36e64f0b3f9336553a4157a3ea0e0c2d768baa0ede024af32b4ae20436875f. The directed run 47732107890, job 146343620602, used source blob 0b812f462cda7662f28c60d691cd7428d10c83b1. Artifact 16022220854 contains 5710 bytes, SHA-256 e4c472060fae7bf87c2233f4794ba26f051fd07e2f4bd57ed9ae04d6ad49c015. The member directed-crown-actual-path.json gives all 72 exact material descriptions, interval coordinates and 71 interval costs. [Directed Actions receipt](https://github.com/Rogerhu12/math-research-public/actions/runs/47732107890).
