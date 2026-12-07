@@ -1,0 +1,45 @@
+name: Price a complete visible torus family from sheared convex meridian cores and true normal offsets
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/construct-an-entire-visible-thick-torus-family-by-rolling-a-ball-after-the-physical-core-deformation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Evaluate the registered jets in both ordinary and pole material charts
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py)" = "8e4e3933c2efb9c5d069b0d85c1352d6c24e4eb7"
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          mkdir -p staged
+          cp topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py staged/loops.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py staged/study.py
+          test "$(git hash-object staged/study.py)" = "f91a08631a8a045a9713d6ec22fda965c8a4560d"
+          python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-visible-rolling-torus-family-with-real-meridional-and-image-motion
+          path: result/*
+          retention-days: 14
