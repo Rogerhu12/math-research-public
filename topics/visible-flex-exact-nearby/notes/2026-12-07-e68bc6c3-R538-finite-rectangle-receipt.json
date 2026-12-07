@@ -1,0 +1,19 @@
+{
+  "status": "Q160 finite thin-control range, phase margin, and physical source bounds",
+  "directDb": [
+    0.000352660786169504,
+    0.009127292673986084
+  ],
+  "zetaExistenceBox": 40000000,
+  "bGainAtFacesLower": 14106.43144678016,
+  "worstBroadOffset": 13647,
+  "bFaceMarginLower": 459.43144678016216,
+  "zetaAtAnyRootAbs": 38697242.60593199,
+  "positiveFootShiftAbs": 1.7936620343357662e-33,
+  "originalPositiveFootBracketMarginLower": 1.73033e-9,
+  "physicalGaussChangeAbs": 8.425943506701821e-28,
+  "normalizedGaussChangeAbs": 1.775466667483598e-27,
+  "normalizedGaussL2ChangeAbs": 1.0582606002590668e-34,
+  "angularMeasure": "dtheta/(2pi); radial measure dtau",
+  "eulerReceiptSha256": "4f20a816d7525dbe67ab9f65bc4d6f2b67535803860f8a6e651ac63e0211744a"
+}
