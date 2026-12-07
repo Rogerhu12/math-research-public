@@ -1,0 +1,15 @@
+import {I,U,add,sub,mul,div,sqrt,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+const A=(...x)=>x.map(I).reduce(add),P=(...x)=>x.map(I).reduce(mul),D=(x,y)=>div(I(x),I(y)), up=x=>toFloat(x)[1],lo=x=>toFloat(x)[0];
+const Ein=[A('.063901','.000010'),A('.132757','.000027')],end=[A(Ein[0],'.12044','.000009',P(3,'1.31','.001726152')),A(Ein[1],'.21082','.598','.000436',P(3,'1.31','.002324341'))].map(x=>P('1.30',x)); 
+const dA=A('.012990471',P('2.653',A(...end)),P('2.65126','.00004',9));
+const dev=D(D('.0000032','.0007'),D('.567294','1.00002714')),rlo=D(P('.989718',sub(U,dev)),'1.00002714'),rhi=D(P('1.010295',A(1,dev)),'.99997286');
+const dxi=A('.0000032',P(2,'.000059121'),P('3.142','.00002714'));
+const body=A(D(dA,P('.567294',rlo)),P('8.479',sub(D(1,rlo),U)),P('70.431',dxi));
+if(up(sub(U,D(1,rhi)))>lo(sub(D(1,rlo),U)))throw Error('need upper ratio');
+const DR=D('1e-6','.014'),D2=D('2e-6',P('.014','.014'));
+const m=P('.989718',sub(D(1,'1.0000271307'),P(DR,'1.523391'))),M=A(D(1,'.9999728693'),P(DR,'1.523391'));
+const L2=A(P('4.31',M,M),P('1.010295',A(D('.054035',P('.9999728693','.9999728693','.9999728693')),P(D2,'1.523391','1.523391'),P(DR,'7.414657'))));
+const CS=A(D('.796623',m),D(P(5,L2),P(12,m,m)),'.01'),CN=A(D('.302652',m),D(P(5,L2),P(12,m,m)),'.01');
+const meanDiff=I('.0090'),B=A('.4515',P(D(2,3),body),D(A(CS,'.796623'),3),P('6.284',meanDiff));
+const single=D(A('8.479',body,D(A(CS,CN),2),P('9.425','.708')),3);
+console.log(JSON.stringify({dA:up(dA),r:[lo(rlo),up(rhi)],dxi:up(dxi),body:up(body),CS:up(CS),CN:up(CN),roundtrip:up(B),single:up(single)}));
