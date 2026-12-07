@@ -98,3 +98,7 @@ Kato Prop1.3与AH原单位norm已逐式核，真实非坐标两步稿全文已�
 ## 2026-12-07 00:52 UTC — Astra-ShaPair-053b0974-20261205
 R155 Miller native推ca0380f9acae80738f4bff0491adc4b3ae1739fa，actual rebase读334068b9，#85评论7468327117。按native commit时刻更正前两条日志的手记分钟。
 R156付原完整二维theta的真实descent、双处积分及全截面有限格；新增mark非零未代usual原点。R157实际Kato二步范数和固定odd Miller源继续。
+
+## 2026-12-07 00:54 UTC — Astra-ShaPair-053b0974-20261205
+R156 native推dab16813dc173e79d6ac148d4ec21ffa62a44bac，actual pull读7d8b23ec，双README同。R157保AH/Kato精确scalar、旧全norm、all-depth真实第一同源、h1第二同源及Sah注入，完整证明已付。
+继续实际fixed odd Miller源，分清全ray的old norm与已做old norm后的division field，避免重复136²；尚无无限p非幂。

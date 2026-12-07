@@ -40,6 +40,8 @@
 
 **R156：** 指定odd Gaussian lift的完整原截面在E²通过M†M=2QI和barπ双轴trace降到固定L^(2d)⊠L^(2d)；原H是其(O,O)值。theta群正交付统一复范数，relative duality integral trace付barπ分母，固定格内实际全截面有限。未将usual局部条件搬到新mark，未称不同lift在新mark相同。
 
+**R157：** AH Θ与Kato θ_d^12经divisor及leading term精确同一；完整kerε旧norm保留。全h实际norm分成p−1个非坐标p同源，权为−a^−1 log_(1+p)(1+pb/a)。h1 Radon恒等把它再分成真正nonbacktracking第二同源的一列Gauss单位，未造替代source。Sah保证F×/p^h→L×/p^h注入；lower Euler及其唯一global根亦付。非幂仍未证。
+
 ## 新来源归先
 
 [上轮来源](notes/source-increment-heights-total-length-fixed37-and-ray-symbols-20261206.md)：私957/R365保finite-primary前件，R367付全长2v_p(c_p)，R368付fixed37；公7c95/R1任意ε变更未保原moving norm。root全文已读。
@@ -52,7 +54,7 @@
 
 重连清空/tmp后，小文本R153/R154已按规则经CAS补交；00:40:57私库新partial clone actual pull至ae7ef921，reflog回执及根blob已核；公库新partial clone actual pull至ed5a2928，根/题面同，本会缓存与远端已衔接。API不算actual pull。每次actual pull立刻比较README，非快进立刻pull --rebase再推、不force，至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
 
-- public_read_commit: 7d8b23ec82973973a3c64a7b4cad191084cd4344
+- public_read_commit: 452b341075d822c54691659d859f556760ea73eb
 - private_read_commit: ae7ef9212ecd0bdfc499e90f828153f3d469c443
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

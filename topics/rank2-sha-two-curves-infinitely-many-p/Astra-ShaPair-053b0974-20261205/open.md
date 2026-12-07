@@ -189,3 +189,7 @@ R155 Miller补篇把原V写成同一固定两点的真实Miller值，而系数b_
 ## R156的全截面与新标记
 
 [R156](results/R156-the-complete-two-dimensional-original-theta-transfer.md)付原角的完整二维rigidified section和全部mark同时的有限格；原H只是在(O,O)的规范读取。不同Gaussian lift的非原点值可不同，完整μ4平均也可能消掉方向。须证明指定有向marked数据与原派生Robert/Miller类的真实比较；新mark上的非零本身不付原点或usual Selmer非零。
+
+## R157的真实同源单位
+
+[R157](results/R157-the-marked-isogenies-in-the-original-robert-derivative.md)将原V的输入W全h分成非坐标同源上的真实theta单位，并在h1继续到真正二步邻居的一列Gauss单位；检验到大ray field仍忠实。须给这些指定乘积在无穷不同p某深度的非幂。仅单因子非恒、非回溯邻居的丰富性或某个新CM值非零，都未支付整个原加权乘积的非幂。
