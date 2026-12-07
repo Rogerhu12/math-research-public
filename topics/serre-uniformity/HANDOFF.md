@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**尚未完成：全部
 
 ## 最新正式结论
 
+R2077已成功推送 **1da281b9ff82a775cbf228be3c989d572ef7b78f**，正文按提交逐字回读一致，blob **2b5473318f3cb8b10edaa2db5cecd14dbbefe170**。
+
+- **R2078：原正符号 Hecke 矩阵与五分之四界**：[R2078](results/R2078-hecke-moment-multiplicity-and-the-four-fifths-original-sign-discriminant-bound.md)。R1947两原正号表的任意适配行、全部有理J：去p实际导子D₀满足D₀D_K^{3/2}≫p²/log²⁰p，原去p二号判别式D₂′≫p^{4/5}/log⁸p；固定K的D₀几乎平方。移动m=rs,r²的真实第一矩及HS秩给同一确阶主系列型的多份中央非零系统，零模双Gauss、重复素gcd尾和原短整格均付。只覆盖真正号行，不给变化判别式上界。
+
 - **R2077：满三初旋转的深零物理线和统一窗**：[R2077](results/R2077-the-visible-cuspidal-lines-of-the-full-original-three-primary-rotation.md)。原K=k₂=M、满Ω=χ₂^aχ_J^bρ^{±1}，Ω₃野且同一标架测试β不等物理κ±时，任意二处与全部分母fΩ≤p^{1/3−ε}排；整J窗近线性。有限处全同时嵌入范数、复端Gram与首槽双计数约去增长φ(L)，真实2-old的a_{n/4}保留。低低θp平、9|p+1、3∤v_pJ由原R294惯性直接满足缺线条件；只限乘积实际导子，不以低低导子代替。
 
 R2076成功22e4a2c99de9de344db3cd93726ac6247958cd13，正文逐字核blob ca21f252dcf2b3c9037969c5e4aefb442096b22f。
@@ -39,7 +43,7 @@ R2074成功68ec2e209ed4a8f1228686994a3bf5dd5d23d4af，按提交逐字回读blob7
 1. 裸二角色161f1a753e31e54f2535f8aa88bdbaec44d72101及扩展0aec833d58b4b338a96097617c249edb60608a70，root全文主证明已核；两Linnik多项式消原六次域全部挠、原短格arch接口已付。前置去重冻结13edefa07d087fb6462627928c4262b906e43392（notes/2026-12-07-the-original-rational-points-excluded-by-the-bare-two-division-period.md）：真新是共域2惰且H₂未歧的S=√D f四分之三全有理排除；整后消费者R2042/R1837须根读原文。Gaussian/2歧/ram-p/原整数均旧覆盖，不重计。
 2. height完整三初旋转947f全稿已正式R2076，见上。明确其近线性窗只界arch；全有理排除来自原fΩ3/4整性与同一CM下界。
 3. c17f物理缺线已正式R2077；新增sign2源7bfa1f40082e3c2ce198bf166196e14e4b6bc2aa，notes/2026-12-07-the-dyadic-sign-and-the-full-relative-rotation-on-the-original-three-partition-curve.md待根全文。K=M、k在2未歧，真Ω₂及Ω₃非平，测试Θ=ΩχkNorm与真实导子F；j=0由R2040旧覆盖不重计。
-4. global两真立方torus新稿 **c5636802e64716eefaf01cebf6588ebe9521cf7d**（原K、3ram）及 **41a121fba262cf5e4367edd39e174ee70414bffa**（真三号K₃、3ram），root待全文；height/kummer已交叉核。另正符号矩阵3d2db1220bdbc732196280ccf146d48021a76a02、两3ram谱de3db4942ec325806048da58e5f5180b3069db17已冻结待根全文；global继续全题。
+4. global两真立方torus新稿 **c5636802e64716eefaf01cebf6588ebe9521cf7d**（原K、3ram）及 **41a121fba262cf5e4367edd39e174ee70414bffa**（真三号K₃、3ram），root待全文；height/kummer已交叉核。正符号矩阵已正式R2078；两3ram谱de3db4942ec325806048da58e5f5180b3069db17待根完整源并已收到分段数学正文；global继续全题。
 5. 原四旋转相对单位blob a89a7da5d819bb56f5b0186c2dbab6767bafedbe根全文核，待正式；K=i,p7mod8的四次域相对类数必要界不是绝对p界。双原三导子/野三分母3bdd5e21根核，需按R2070/71更新旧三平门。
 6. 原任分母行列式与旋转Baker源d2028398/0fb8bcb4、消费者8738f3ce、两色1728 cb70579a、奇d/Lehmer cb00934c仍待根全文；未审式不得删原支。重复Tate二层门已删。
 

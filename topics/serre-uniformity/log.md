@@ -139,3 +139,15 @@ R2076成功22e4a2c99de9de344db3cd93726ac6247958cd13，正文按提交逐字回�
 公最新实际git pull --rebase于06:32:21 UTC完成，HEAD **15b50127535916121f426c62ce009cf06a9c11c1**；私最新06:32:27 UTC，HEAD **8f9154ab88ece5cc6c9f6a03fd2efec65ade4edb**。既有只读run47758374113新attempt/job146446554300完整日志已root亲读，三README blobs均不变。R2077初建07cec0fc7f9a869f4c86b707f7b2907a87d38f4a的CAS返回GraphQL错误，随即核远端HANDOFF仍R2076并立即rerun实际双库pull；此未推提交不作成功。下次实pull公不晚于07:32、私不晚于07:32 UTC。之前06:10/06:14实际双pull收据与此前拒写恢复完整保留在log。
 
 私QUEUE在8f9154ab再读，blob eff862edee6a40a7f1cda2b0b07516b23ec0398e，本会话进行中未变。
+
+
+## 2026-12-07 — R2078：移动指标矩阵与原二号判别式
+
+- **R2078：原正符号 Hecke 矩阵与五分之四界**：[R2078](results/R2078-hecke-moment-multiplicity-and-the-four-fifths-original-sign-discriminant-bound.md)。R1947两原正号表的任意适配行、全部有理J：去p实际导子D₀满足D₀D_K^{3/2}≫p²/log²⁰p，原去p二号判别式D₂′≫p^{4/5}/log⁸p；固定K的D₀几乎平方。移动m=rs,r²的真实第一矩及HS秩给同一确阶主系列型的多份中央非零系统，零模双Gauss、重复素gcd尾和原短整格均付。只覆盖真正号行，不给变化判别式上界。
+
+冻结3d2db1220bdbc732196280ccf146d48021a76a02全文根审。主代理逐核非p求和的m一致性、v≥2的第二Gauss非零斜率、两零频实际pD₀周期与O(1)均值、Bessel全变差和m=r²的gcd尾。真实Hecke矩阵不借权重正性，HS秩直接给非零L系统；取R=√D_K log⁵后同原短整格与CM下界冲突。KMV(3.5)、Carmichael–Kimmel Lem2.5的主文献原页已直接读，后者平方自由角色导子的g=1明确核清。
+
+06:20 API403限流、CLI502，待提交六文件与已审证明完整保留于会话V8；失败未计实pull或成功提交，继续其余原输入证明后恢复补推。
+
+
+R2077已成功推送 **1da281b9ff82a775cbf228be3c989d572ef7b78f**，正文按提交逐字回读一致，blob **2b5473318f3cb8b10edaa2db5cecd14dbbefe170**。
