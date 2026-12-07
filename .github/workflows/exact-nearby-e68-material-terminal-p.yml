@@ -1,0 +1,69 @@
+name: Compare high-degree material meridian traces
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-material-terminal-p.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  material:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric*
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-physical-log-bump-time-jets.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-scalar-harmonic-coordinate-checkpoint.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-scalar-frozen-kw-time-jets.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-*
+      - name: Pull the public revision and check both readmes
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Verify both input archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/material"
+          cd "$RUNNER_TEMP/material"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16031686628/zip" > polar.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16083758247/zip" > reference.zip
+          unzip -q polar.zip jets.bin meta.json
+          unzip -q reference.zip ritz-clock.json ritz-coefficients.bin directional-head.json
+          echo '55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5  jets.bin' | sha256sum -c -
+          echo 'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b  meta.json' | sha256sum -c -
+          echo '5c5eed1ba6ffd4f89631dc4c887fec1b4eda06c6b4abc256cfad3ef4f84f5f29  ritz-coefficients.bin' | sha256sum -c -
+          echo 'f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d  ritz-clock.json' | sha256sum -c -
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate the new physical projections
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cp -a topics/visible-flex-exact-nearby/notes "$RUNNER_TEMP/science"
+          (while sleep 2400; do
+            git pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          done) &
+          refresh=$!
+          trap 'kill "$refresh" 2>/dev/null || true' EXIT
+          cd "$RUNNER_TEMP/science/r508_physical_material_integral"
+          python material_terminal_p.py "$RUNNER_TEMP/material" --model 4,.002,.018 --model 6,.002,.018 --model 6,.00125,.012
