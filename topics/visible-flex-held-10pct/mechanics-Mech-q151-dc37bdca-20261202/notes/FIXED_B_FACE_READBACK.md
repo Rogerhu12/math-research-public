@@ -2,7 +2,7 @@
 
 原页 5865 B，全文 SHA-256 `ed8fca0f450713fed575465446c0994d40ea2ec9bfbeb7bdd7d49ab629ab6118`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FIXED_B_FACE_READBACK.md)
 
-[第 1–37 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FIXED_B_FACE_READBACK.md#L1-L37) · 3421 B · SHA-256 `443071800ee50c16b07b12e2a2c42ba5b5baa116cc60c4d34b5cdbdaa3c9d670`
+原文第 1–37 行 · 3421 B · SHA-256 `443071800ee50c16b07b12e2a2c42ba5b5baa116cc60c4d34b5cdbdaa3c9d670`
 
 ```bash
 mkdir -p "$Q151_OUT/fixed-b-faces"
@@ -24,7 +24,7 @@ python scripts/fixed_b_face_readback.py --compare-root "$Q151_OUT/fixed-b-faces"
 
 ## 球谐基的等值批处理
 
-[第 38–54 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FIXED_B_FACE_READBACK.md#L38-L54) · 1192 B · SHA-256 `f7807951408e0e44018b0461c4715216633d80e2d8b23261ecae03b5c79584f2`
+原文第 38–54 行 · 1192 B · SHA-256 `f7807951408e0e44018b0461c4715216633d80e2d8b23261ecae03b5c79584f2`
 
 ```python
 import numpy as np
@@ -41,4 +41,4 @@ for a, b in zip(original, table):
 
 ## 逐面结果
 
-[第 55–71 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/FIXED_B_FACE_READBACK.md#L55-L71) · 1252 B · SHA-256 `b0338838219726d7f413a24e2e0ebb8c5a177247bdb781b5f8dbc64ad3ac4f5a`
+原文第 55–71 行 · 1252 B · SHA-256 `b0338838219726d7f413a24e2e0ebb8c5a177247bdb781b5f8dbc64ad3ac4f5a`

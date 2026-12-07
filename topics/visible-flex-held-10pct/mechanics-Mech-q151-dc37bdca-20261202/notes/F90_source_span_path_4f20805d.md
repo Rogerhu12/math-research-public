@@ -2,7 +2,7 @@
 
 原页 4922 B，全文 SHA-256 `6d6687d5684e305a00a8b8fa06c5a93033bccf4f02085b67816601a53509f400`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_source_span_path_4f20805d.md)
 
-[第 1–41 行](https://github.com/Rogerhu12/math-research-public/blob/92855493ed3fa8040504c20d900267cd6a7699ae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/F90_source_span_path_4f20805d.md#L1-L41) · 4922 B · SHA-256 `6d6687d5684e305a00a8b8fa06c5a93033bccf4f02085b67816601a53509f400`
+原文第 1–41 行 · 4922 B · SHA-256 `6d6687d5684e305a00a8b8fa06c5a93033bccf4f02085b67816601a53509f400`
 
 ```bash
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
