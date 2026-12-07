@@ -1,0 +1,42 @@
+name: Pull back the reference waves to both projected turning circles
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-projected-turn-alignment-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - name: Verify project rules and price the two changes of radial clock
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data="$RUNNER_TEMP/physical"
+          gh run download 47753928083 --repo "$GITHUB_REPOSITORY" --name "positive-input-0-47753928083" --dir "$data"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009714893/zip" > "$RUNNER_TEMP/clock.zip"
+          unzip -q "$RUNNER_TEMP/clock.zip" -d "$RUNNER_TEMP/clock"
+          clock=$(find "$RUNNER_TEMP/clock" -name metric.ndjson -type f -print -quit)
+          cp "$clock" "$data/metric.ndjson"
+          cp "$(dirname "$clock")/roots.json" "$data/roots.json"
+          python "$src/projected_wave_turn_alignment.py" "$data"
