@@ -19,7 +19,7 @@ def digest(p):
     with p.open('rb') as f:
         while chunk:=f.read(2**20): h.update(chunk)
     return h.hexdigest()
-if digest(path)!='5c5eed1ba6ffd4f89631dc4c887fec1b4eda06c6b4abc256cfad3ef4f84f5f29' or digest(area/'ritz-clock.json')!='f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d':
+if digest(area/'directional-head.json')!='afd5df505d668fcee82cd8b8f4f10b5874665de8eedec74068b58250d54a2c3e' or digest(path)!='5c5eed1ba6ffd4f89631dc4c887fec1b4eda06c6b4abc256cfad3ef4f84f5f29' or digest(area/'ritz-clock.json')!='f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d':
     raise ValueError('coefficient identity')
 N=512
 getcontext().prec=70
@@ -85,8 +85,22 @@ rates=np.sqrt((osc[:,0]+h*spectral*(amps[:,0]+sbase))**2+
               (osc[:,1]+h*spectral*amps[:,1])**2+(h*amps[:,2])**2)/dmin
 rates=rates*(1+3e-11)+1e-13
 if np.max(rates)>=.139959 or np.min(dmin)<=.10068480: raise ValueError('47-mode lift rate')
+weighted=[]
+diffD=np.zeros(ng);diffS=np.zeros(ng)
+for i in range(0,ng,128):
+    sl=slice(i,i+128)
+    diffD[sl]=extrema(anchor[sl,0]*(3*j),sin,'max')
+    diffS[sl]=extrema(anchor[sl,1]*(3*j),cos,'max')
+for p in (0,1,3,7,15,24,46):
+    freq=np.minimum(spectral,(3*p+diffD/dmin)*(1+2e-12)+1e-13)
+    rate=np.sqrt((osc[:,0]+h*((amps[:,0]+sbase)*freq+diffS))**2+
+                 (osc[:,1]+h*freq*amps[:,1])**2+(h*amps[:,2])**2)/dmin
+    weighted.append(np.minimum(rates,rate*(1+3e-11)+1e-13))
+print('MODAL_BUBBLE_LIFT',[(p,round(float(max(x)),9),round(float(np.mean(x)),9)) for p,x in zip((0,1,3,7,15,24,46),weighted)],flush=True)
 report=dict(e=47,cells=ng,mother=len(clock),maxRate=float(max(rates)),
     at=int(np.argmax(rates)),tau=grid[np.argmax(rates):np.argmax(rates)+2].tolist(),
     minimumD=float(min(dmin)),coeff=digest(path),clock=digest(area/'ritz-clock.json'))
 print('MATERIAL47_BUBBLE_LIFT',json.dumps(report,separators=(',',':')))
-if len(sys.argv)>2: np.save(sys.argv[2],np.column_stack((rates,1.000001/dmin)))
+if len(sys.argv)>2:
+    table = np.column_stack([1.000001/dmin,*weighted]) if '--modal' in sys.argv[3:] else np.column_stack((rates,1.000001/dmin))
+    np.save(sys.argv[2],table)
