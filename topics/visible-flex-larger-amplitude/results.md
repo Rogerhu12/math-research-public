@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1390](results/R1390-a-twofold-near-umbilic-polar-disk-with-a-genuine-flat-grip.md)：**已证充分近脐的两重极盘可精确换入平握口**。弃去正侧源与标距恢复真实二阶角模，浅化后整Cauchy响应及其导数收敛；统一C¹与严格曲率余量保持全闭reach。当前极点各向异性.1034未有定量覆盖，真正闭回归仍须支付。
+
 - [R1389](results/R1389-whole-angle-herglotz-spectra-and-shared-pose-conditions.md)：**已证全相移Herglotz边界谱与共同姿态条件**。真实肩的体积分等于整圈边界通量；两真正圈焊接须逐阶谱及共同原点平移斜率一致。当前两冻结输入的低两模/轴移不合仅是数值证据；完整两读器/字面已公开。
 
 - [R1388](results/R1388-the-far-negative-cut-exceeds-the-mirror-thickness-budget.md)：**已证指定远半负cut镜双路线的厚度障碍**。保留R1236两旧口和两单位纬圈，接单个负K带至平面测地腰时，各方向宽度与腰曲率迫$D\|S\|_\infty>10.57$，不能达到reach≥D/10；不排其他输入。
