@@ -232,6 +232,8 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_rules_publication_and_transport_50_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_rules_transport_18_to_38_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -241,6 +243,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_rules_transport_18_to_38_4f20805d.json": "77209bd910862994d93082d918f4d7709425e10d177c728e435a9e5165f9356f",
                 "archived_completed_rules_publication_and_transport_50_4f20805d.json": "bad773ab0b15fc94093ad6f97f7140dc988cdeddc31e6e3eec2ad0cac9ff0fa9",
                 "archived_completed_rules_publication_and_transport_45_47_48_4f20805d.json": "e03b094c71abddc51b60d52833f9cc0fda1e23e2bb798ddbd4900fe473c923d9",
                 "archived_completed_rules_publication_and_transport_49_4f20805d.json": "3e3d44b8e649abcb3cffcb61f6a920539af148864eef10d6c5ade48de5b277f4",
