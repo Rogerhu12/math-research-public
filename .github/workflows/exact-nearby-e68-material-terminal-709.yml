@@ -51,12 +51,15 @@ jobs:
           echo 'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b  meta.json' | sha256sum -c -
           echo '5c5eed1ba6ffd4f89631dc4c887fec1b4eda06c6b4abc256cfad3ef4f84f5f29  ritz-coefficients.bin' | sha256sum -c -
           echo 'f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d  ritz-clock.json' | sha256sum -c -
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Evaluate the new physical projections
         env:
           OPENBLAS_NUM_THREADS: '2'
           KERNEL: ${{ matrix.kernel }}
         run: |
-          python -m pip install numpy==2.2.6 scipy==1.15.3
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
           cd topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
           if [ "$KERNEL" = directed ]; then
             python material_terminal_directed.py "$RUNNER_TEMP/material"
