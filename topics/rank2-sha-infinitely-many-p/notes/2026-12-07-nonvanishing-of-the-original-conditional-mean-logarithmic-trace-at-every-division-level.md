@@ -71,3 +71,17 @@ $$
 after dropping the common period. This follows by successively differentiating $S[Q](\kappa^n z)\exp(-\kappa^n Z(Q)z)$ at zero. Each finite sum added to $L_n$ is algebraic, so it still gives a transcendental number. The omitted tail after $j=R\ge1$ has valuation at least $\min_{j>R}(nj-v_p(j))$, either by the cylinder support and the centered moment expansion or by integral higher logarithmic derivatives at the étale points. This assertion uses only the true higher jets of the original orbit.
 
 The estimate identifies the remaining local requirement as $v_p(L_n)<2n$ for at least one $n$ at infinitely many split primes. Qualitative transcendence in (1) allows $L_n$ to lie in $p^{2n}\widehat{\mathcal O}^{\,\mathrm{nr}}_\pi$ for every $n$.
+
+## Joint independence across conductors at a fixed logarithmic place
+
+There is a common global assertion before choosing the varying place $\pi$. At each pair $(b,n)$ retain the algebraic tensor
+$$
+ \mathcal L_{b,n}=b^{-n}\sum_{g\in G} gM(Q)\otimes g(Z(Q)^6)
+ \ \in\ \overline{\mathbf Q}\otimes_{\mathbf Q}
+                (\overline{\mathbf Q}^{\,\times}\otimes_{\mathbf Z}\mathbf Q).
+$$
+For a fixed rational prime $l$ and a fixed embedding into $\mathbf C_l$, replace each second factor by its $l$-adic logarithm with $\log_l l=0$. The resulting values, for all the study prime powers $b^n$ and together with $1$, are linearly independent over $\overline{\mathbf Q}$.
+
+Indeed take any finite selection and, at one chosen $b$, select its highest exponent $n$. The other prime-division fields are unramified at $b$: the curve has good reduction there and their torsion order is prime to the residue characteristic. If also including the conjugate CM prime over the same rational prime, its line is étale at $b$ and likewise unramified. Their compositum remains unramified. The field $K(E[b^n])$ is totally ramified at $b$ by the full inertia calculation above, hence has intersection $K$ with that compositum. In the joint Galois group one can thus act on this factor and trivially on the other prime-division fields. All earlier levels of the same factor are fixed by the order-$p$ subgroup if $n>1$.
+
+Apply the projector to the faithful summand of this cyclic group on the *multiplicative* tensor factor only. It kills all the other prime factors, all the lower levels at $b$, and the trivial class of $l$. Its image on $\mathcal L_{b,n}$ is nonzero by the faithful calculation above and equivariance of the map from the rational group ring before applying logarithms. Thus in the common multiplicative rational space modulo $l$, this tensor has a component absent from every other selected tensor. Removing successively the highest surviving conductor proves their linear independence after extending scalars to $\overline{\mathbf Q}$. The logarithms at the fixed embedding of a rational basis in this common quotient are rationally independent by the local logarithm kernel. Brumer's theorem gives their algebraic linear independence together with $1$, yielding the claim. The evaluation changes when $l$ is replaced by each individual study prime; the joint assertion gives no uniform bound for the corresponding valuations in (1).
