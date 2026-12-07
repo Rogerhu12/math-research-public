@@ -2,6 +2,12 @@
 
 Both completion targets remain open. The complete preceding list, with every earlier equation, qualifier and source, is retained verbatim in [the previous open file](notes/open-through-small-cross-localizations-20261207.md). [GAPS.md](GAPS.md) retains the detailed original formulations. The published auxiliary results below do not count as original success primes.
 
+## Current joint-prime result and the remaining original scalar
+
+The [sixteenth supplement](results/R57-sixteenth-supplement-joint-short-rank-one-admissible-primes.md) proves simultaneous short, genuinely rank-one local supplies for almost every split study prime: for fixed $1/3<a<1/2$, $P=X^a$, each of two signs has $\gg X/(p\log X)$ primes $q\in(X,2X]$ with $p\parallel\#E_1(\mathbf F_q)$, $q\not\equiv\pm1\bmod p$, and a nonzero localization of the fixed rational point space on the indicated original curve. The genus model itself is the previously registered c9c9d1e4 R17. All maps of one sign may still share a kernel.
+
+What remains is a nonzero value of at least one original compatible scalar, or a genuine signed reciprocity and nonvanishing theorem that implies it, for study primes outside every finite set. The prime count removes a local scarcity problem; it does not shorten that original global quantifier. Strict Howard primes and signed weak $q=-1$ modifications must be distinguished, and full ring-class transverse changes at $q=-1$ cost two local dimensions over the genus field. The existing R13/R14 one-support primitivity route is already attributed in the [source note](notes/source-sync-run18-and-new-admissible-primes-20261207.md); it does not by itself show the first Fitting ideal is nonzero.
+
 ## The original quantifier
 
 For every finite set of rational primes $S$, prove the existence of $p\notin S$ and $d\in\{137,219\}$ for which the **usual** $\operatorname{Sha}(E_d/\mathbf Q)[p^\infty]$ is finite. The compatible scalar constructions in R129 and R137 permit detection at any finite $p$-adic depth. Proving that an original $c_{d,p}$ is nonzero is sufficient; demanding that its first digit be a unit is stronger than the first target.

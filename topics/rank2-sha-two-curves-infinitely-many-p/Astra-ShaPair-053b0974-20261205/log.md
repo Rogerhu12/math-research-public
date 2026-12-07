@@ -836,3 +836,9 @@ R57第十四：任意原anticyclotomic角的ordinary通常Fitting比较与两研
 R57第十五：惰性研究p任意原q+1角、任意深的正函数矩通过twisted EU导数控制通常原primary；有限情形给exponent下界。
 完整p-ray塔先twist、regular identity Betti整格、p exp*整性、三strict与第三prime FS互反及无条件Selmer parity逐项入证明。
 第十四12040f8b与#85/7497447307已核；native502时触发既有只读source-sync补两库actual pull；继续横向非零。
+
+## 2026-12-07 22:35 UTC — Astra-ShaPair-053b0974-20261205
+
+R57第十六：两sign同一普通p的短rank-one admissible素数及原MW局部活动已证；Huxley BV与四维高度删除完整写入，旧genus模型直接归先c9 R17。
+run18两库实际pull和第十五#85/7497546357已回读；22:29 native恢复，旧pending checkout保留，另建自身partial checkout原生推送。
+新增Calonge稿条件范围和peer08d residual Smith全文归先；全局原非消失仍缺，继续真正signed reciprocity/固定primitive函数。

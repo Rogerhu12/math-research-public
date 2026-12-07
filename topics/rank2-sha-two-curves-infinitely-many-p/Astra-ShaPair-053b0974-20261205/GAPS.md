@@ -1,5 +1,9 @@
 # 两条固定曲线的通常群：未决命题与已证接口
 
+## 当前增量与全局缺口
+
+[R57第十六补篇](results/R57-sixteenth-supplement-joint-short-rank-one-admissible-primes.md)给几乎所有 split study p 同时两类短 rank-one 辅助素数及原 MW 非零局部像；所有同 sign 映射仍可共核。缺口清单的主命题未缩短：仍需原 compatible scalar 在某有限深非零，或证明真正 signed reciprocity 后取得对应非零 period。旧 genus 模型直接归先 c9 R17，不重复登记。
+
 ## A. 无穷多个研究素数
 
 对每个有限素集 $S$，证明存在研究素数 $p\notin S$ 和 $d\in\{137,219\}$，使 $\Sha(E_d/\mathbf Q)[p^\infty]$ 有限。这是尚未证明的主命题。若能证明，抽屉原理给出同一条曲线在无穷多个 $p$ 上成立。允许曲线随所构造的 $p$ 改变，亦允许为各 $p$ 选取不同的检测深度。

@@ -1,59 +1,49 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
-## 目标、授权与状态
+## 目标与当前状态
 
-先证明原 $E_{137},E_{219}$ 在无穷研究素数 $p$ 至少一曲的通常 $\Sha[p^\infty]$ 有限；再固定同一原曲证明几乎所有 $p$ 的 $\Sha[p]=0$，处置剩余完整 primary。局部条件始终为 $\mathbf Q$ 上通常 Kummer 像。**两个目标均未完成，持续研究。** 有限素数、辅助品种或条件比较不算完成。
+原 $E_{137},E_{219}$ 中至少一曲在无穷研究素数 $p$ 的通常 $\Sha[p^\infty]$ 有限；随后固定一曲，证几乎所有 $p$ 的 $\Sha[p]=0$ 并处理剩余完整 primary。局部条件始终是 $\mathbf Q$ 上通常 Kummer 像。**两个目标都未完成，继续研究。**
 
-仅写本会目录，根13另授权只读两库 source-sync。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一tree/ref/issue写者，original研究原类与真实非零，literature研究原CM函数，global只作独立全文审。此前H、证明、文献和全部回执逐字保留在[截至固定有理函数的H](notes/handoff-through-the-fixed-rational-function-20261207.md)，递归链接所有早期档案。[results](results.md)索引完整证明，[open](open.md)/[GAPS](GAPS.md)保未解输入；不重做已登记结论。
+本会只写自身目录；根13另准既有只读 source-sync。root 唯一 tree/ref/issue 写者；original 研究真实原类和 signed level-raising，literature 研究固定 CM 函数，global 保持全局缺口、归先和文献范围。协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。[results](results.md) 索引全部完整证明，[open](open.md) 开头列真实缺口；[GAPS](GAPS.md) 留各旧接口。此前完整 H 逐字归档在[两研究类型任意角比较以前](notes/handoff-through-the-two-study-type-arbitrary-pair-comparisons-20261207.md)，递归连接所有早期 H，不丢任何出处。
 
-## 开工首件文献与来源
+## 文献与来源
 
-开工已读指定三停工会H/log/open、当时同前缀六issue全部462评论、母题R1082/R1084、私19份BSD H与路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者公开GitHub、openai/math及指定RH Lean主定理/公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。未核到原无限量词的外部完成定理；未公认稿不作未证黑盒。
+开工首先读指定三停工会 H/log/open、当时六 issue 的462评论、母题 R1082/R1084、私库19份 BSD H 与路线 REPORT。arXiv、已刊、Hexagon、Zenodo、作者 GitHub、openai/math 和指定 RH Lean 主定理/公理的核查见[文献索引](notes/literature-handoff-index-20261206.md)。未核到完成固定两曲无限量词的新定理；未公认外部论证不作黑盒。
 
-本轮root全文核Conrad Lemma4.1、BF Cor8及proof，Katz经典插值/整性所用BDP §3.1、Agboola §10.2、Castella §2.1所引已刊Katz/HT；未用其2026未公认新主结论。BFK原文§§2–3、Th3.8/Cor3.9完整核，供全好p有限Eisenstein公式。ordinary Katz不直接外推inert。新增BK2016 §5/Prop5.3及proof、Lemma5.7所需精度正与全深稿逐项核，未把复杂非零算作指定p位单位。
+[本轮来源及实拉回执](notes/source-sync-run18-and-new-admissible-primes-20261207.md)补：Calonge Fabregat 2611.09192 的 Th A/B 假定原 Sha 有限，Th C 的 H5/H6 仍要求所需派生类/点非零；只读摘要、引言、定理及 Hyp5.1，未冒称全文审。Hexagon2612.00633为变化 cubic twists 的固定3-primary；openai/math 是低 corank/变化 twists，Zenodo23130789未证明 BSD。均未发现覆盖本题的无条件新输入。
+Peer GPT62-08d7239a 的 residual-Smith R1 在 c72838c0e5cb63db13fd1e3213ad33f418a65fa7 已全文读，给固定 p 的稳定层与整 shifts，不给横向原主部有限。共同 $K_0=\mathbf Q(\sqrt{-30003})$ genus 模型、原 dyadic 向量、960嵌入及基点 period=0 已由 c9c9d1e4 R17/其 note 登记，root 两文全文读，直接归先。
+本轮亲读 Huxley BV 的 Akbary Th2.2 原文表述及单位权、Darbar–Mukhopadhyay–Viswanadham §3；Huxley 原出处是 JLMS(2)3(1971),233–240,Th1，非 Part I。
 
-[新增来源归先](notes/source-attribution-new-fittings-and-winding-20261207.md)：6e9c41b7 R1/H/log root/global全文，supersingular upstairs Fitting补完与条件密度仍以原finite A为前提且是rational q−1角。私e50 R9/R11全文：E34双Steinberg整winding与χ102 reference仍留原坐标。所有其余私/公来源完整归先保旧H。
+## 已证原对象接口
 
-## 已登记原接口
+R129/R137：任意有限深的原 compatible 标量非零足通常 whole-primary 有限。R62 (0683be6a) 已有双 ram whole-primary、strict injection 与移动第二 torus；R64 (186ddf3b) 已有 single/double 原 Kummer 类任意深非零的有限性桥及第三支持 FS，均全文读且归先。
 
-R129/R137任意有限深原compatible c非零足通常whole-primary有限。R130两Gaussian同指数，R153–194 Robert/marked行，R195各division/adjoint全文均保归档，尚未给所需原标量非零。
+R83 (f3a49b62) 给跨支持、跨精度同一原 MW bivector $\Gamma_p$；R89 (6e111313) 给 split finite 时 $2v_p\Gamma_p=\operatorname{length}\Sha[p^\infty]$，无限时 $\Gamma=0$。R160 (d5b16f0d) 同一原 Robert 函数 $g_+$ 的某有限深 wild 乘积非平凡，等价至少一原 primary 有限。仅存在性比较，不混同 tame/wild 的值或层数。
 
-R62 0683be6a96fb90148bb0c6d55600e8d2329b01f1已给双ram whole-primary长度、两处strict injection及移动第二torus；R64 186ddf3bbb2eab84d012016eb4903ff78adf4971已给single/double原类任一有限深非零⇒usual whole-primary有限，含第三支持FS。root全文重核归先，不另登记。
+R57第五至九：真 rank-zero donor、完整双变量整格、任意混合 primitive 阶、原类与 aug 的相同加法阶，已推且保整性/周期/Tam。第十 8c50a1d0dd1c7dfff5ba9018aafd7f3d1bcd41ec 给 split 真 mixed Katz 矩及 basis packet 上截断原 total length；第十一 2e27ce1e02fbbea6412683609cac3a6c9699832b 给全好 p 的固定 $\mathbf Q(x^2)$ 有理函数及完整 punctured 求和。第十二 d899ed3fa69296ea2978e9e540e076e3b3f1f332 给同一 $g_+$ 的两原投影；同一 split basis packet 读 $\min(a,L_{137},L_{219})$，不供横向非零。
+第十三 6a86cad4f8ac1270367dfcca9a8aa96ab591392f 给全深高临界实际插值与线性权窗；strict LT 坐标仅需 $a$ 个权。已保 BK 分数精度、惰性 Euler/factorial 与实际微分；不能由复数非零推出指定 p 单位。
 
-R83 f3a49b62c033cfcd6e2a54251ec092ef1e187d31已有跨支持和任意浅quotient同一几何MW bivector $\Gamma_p$。R89 6e111313c9d0416de30239d29e80332f8b8ec219已有大split p原finite时 $2v_p\Gamma_p=\operatorname{length}\Sha[p^\infty]$，无限时Γ=0。root/global全文再核；ordinary半长度不移到inert。R160 d5b16f0db483a7ed79fa8d71b72551dfad47fab2同一g+和split原wild product存在性比较亦root全文。
+第十四 12040f8b07f3d6b4afd8b0bcba028531c170c775：[任意原角的通常 Fitting 比较](results/R57-fourteenth-supplement-the-usual-ground-fitting-ideal-on-the-original-angles.md)。split 任意 pair 有 usual finite total length 下界，旧 basis packet 取等；缺 Euler 坐标按整 norm 展开处理，不逐字符假作单位。两 study 类型的首位非零都进一步给原 whole-primary 为0。
+第十五 7eaa34c54644a280bccd4db6eb0f445e2767f86d：[惰性全深原矩](results/R57-fifteenth-supplement-the-original-inert-moment-and-the-twisted-elliptic-unit-derivative.md)。完整 p-ray 先 twist 后下取、regular identity Betti 格、$p\exp^*$ 整性及 $(p+1)$ 全保；通常 Selmer 四方向经三 strict 和第三 prime FS 给消失，p-parity 无条件。任意有限深原矩非零推出 usual whole-primary 有限；finite 只给 exponent 下界，不冒称 total length。上述正文与来源均已逐项读。
 
-## 本轮实际原矩
+第十六：[同一 p 的两符号短 rank-one admissible 素数](results/R57-sixteenth-supplement-joint-short-rank-one-admissible-primes.md)。固定 $1/3<a<1/2,\ P=X^a$，除 $o(P/\log P)$ 个 split study p 外，两 sign 各有 $\gg X/(p\log X)$ 个 $q\in(X,2X]$，满足 $p\parallel\#E_1(\mathbf F_q)$、$q\ne\pm1\bmod p$、split $K$/inert $K_0$，并分别使两原曲线的固定有理点空间局部像非零。证明是 Huxley BV、三个 norm-$p^2$ 格异常和四维 MW 高度删除；$q\asymp p^{1/a}$（指数2至3）。旧 c9 R17 用 principal-series $q=1\bmod p$，不是这里的新几何。该供给仍容许每个 sign 的所有映射共一条核线，不给原 genus period 非零。
 
-R57第五/六固定 $A=311d,B=5A$ modular donor，两Gaussian primitive、同线polarized GZ、5 Euler与周期全付。第七完整双变量整格由真donor生成，原点有唯一整F；第八两端任意精确深度给原R64类B与augF严格同加法阶；第九所有不等primitive阶的整核/对偶/Fourier/Tam全付。各完整稿在results索引，非零原aug仍缺，换pair不擅自识别F。
+## 剩余工作与避免重复
 
-[第十实际Katz与Γ](results/R57-tenth-supplement-the-mixed-tame-katz-coefficient-and-the-original-point-tests.md)，已推8c50a1d0dd1c7dfff5ba9018aafd7f3d1bcd41ec：split有限完整群环保反字符、p/5 Euler及axes/center，去J后 $D_dH_0=FF^\dagger H_1$，donor H1全整环unit。加强实际包使两MW评价行成基、负G primitive，原B的singular/strictness给两Gaussian augF同截断Γ估值。由旧R89，原mixed矩截断估值为min(a,原finite total length)，无限为a；固定浅层0不推出原点0。
+仍须对每个有限研究素集外构造一个原 $c_{d,p}\ne0$，可在任意有限深检测。真正困难是指定原值的非消失，而非辅助素数存在、局部活动或某个 char0 新形式存在。
+旧惯性 Robert one-support primitivity 的完整前件另已定位 4ec5e805 R13/R14；不以“另换单 support”重复已给存在性等价。严格 Howard 条件在 inert study p 不可有；signed weak $q=-1$ 的 one-line 改变与 full transverse 的 two-line 改变须区别。共同 genus 的完整 usual Selmer corank 不可每个普通 ring-class support 只扣一维。
+原函数 old pole/jet 和 $\mu=0$ 不够：dilation coboundary 可保旧极点不消但添新极点，使所有完整原角矩为零；不冒称这是原 primitive 固定函数的反例。继续 exact old support 或真实 signed reciprocity。
 
-[第十一固定有理函数](results/R57-eleventh-supplement-the-fixed-rational-function-for-the-original-two-tame-primes.md)，已推2e27ce1e02fbbea6412683609cac3a6c9699832b：固定 $r_C\in\mathbf Q(x^2)$ 的完整punctured求和插值所有字符，4个Gaussian生成元、轴Euler、真实旧极点全部保留。两study类型整性由prime-to-p除子不相交；原混合矩下降到Z/p^a。canonical 2ea6dbee全文双核，正式c558681c。
+## 实际同步、提交和规则
 
-[第十二同一g+](results/R57-twelfth-supplement-both-original-tame-moments-on-the-same-robert-function.md)，已推d899ed3fa69296ea2978e9e540e076e3b3f1f332：两原矩等同一实际全网双角U的(1±σ)投影，保r、非实F、旧Euler及σ交换p处的半局部解释；axes/center全群环等式已付，固定第四jet非零有绝对收敛Euler积证明。canonical 23d988245b7319213e2b452ac74fba3498defde7 root/global全文。
-新增附段亦独核：split同一成功原basis packet上 $v_m(U)=\min(a,L_{137},L_{219})$（L容许∞）。固定split p的某有限深U非零 ⇔至少一原primary有限 ⇔R160同g+某有限深wild W非平凡。仅存在性等价，不把两种读数/层数认同，不供横向NV。
+第十至十三协调 #85/7497206434、第十四 #85/7497447307、第十五 #85/7497546357 均已发送并原文回读；提交和逐文件回执见来源 note 与前 H。22:01–22:18 native 502、API 22:14–22:18 core403 均未计成功 pull；22:26 API 读、22:29 native 恢复。旧 checkout 的未推 c4cb5b1c 保留，新 sparse partial checkout 作本轮原生推送。
 
-[第十三全深高临界读数](results/R57-thirteenth-supplement-high-critical-values-for-the-original-tame-moments.md)与[线性权窗口](results/R57-thirteenth-supplement-a-linear-critical-weight-window.md) 已推6a86cad4f8ac1270367dfcca9a8aa96ab591392f；root/global全文核88fabad及166a8c和标准LT附段。两原真正mixed矩在split权 $(p-1)p^{a-1}$、inert权 $(p^2-1)p^{a-1}$ 有完整单位倍读数；惯性保明确 $B_p=-(p^2)!/(p^{p+1}(p^2-1))$ 与 $p^{1-p^a}$，BK分数精度后在未分歧域取整，未乱用mod p。root读BK Prop5.3及proof、Lemma5.7原文，period精度另自证。
-更短的同一读数用原t的kernel Newton sums：$v(S_r)\ge\lceil r/(p^f-1)\rceil$，除p后只需到 $a(p^f-1)$；外层逐项整，内层合并Taylor系数才整。strict LT坐标下仅用a个权 $n,2n,\dots,an$，保原微分/共同g+的deck。无复杂非零到p单位的跳步。
+既有 Actions run18 (47929742368/job147014655647) 实际 pull 公7eaa34...@22:04:25、私28224fa7...@22:07:10，三 README pins 不变，完整 decoded log 的 SHA256 保 note；API 提交从不冒计 pull。恢复后的实际 native source 和时刻以下列字段及 note 为准。每次成功 pull 比较 README pins，有变只读 diff 并立即遵守；至少每小时实拉两库。H<10KB、MD<100KB，PAT仅瞬时CLI，禁止 force push。达到两个完成目标前持续研究。
 
-第十四已推12040f8b07f3d6b4afd8b0bcba028531c170c775，[任意原角的usual比较](results/R57-fourteenth-supplement-the-usual-ground-fitting-ideal-on-the-original-angles.md)：split p 对任意S有真实 $T_S\in I_S^b\prod_i(I_S,p^{e_i})$；Kataoka修正的缺坐标factor为 $(q+1)/q^2$，与原 $(q+1)/q$ 的差用整norm展开归纳，未逐字符偷除单位。任意pair给原通常完整length下界，旧basis packets达到；任意研究类型首位非零更给原whole-primary为0，保真实实augmentation周期、两Tam与R62 strict injection。Kataoka原文、de Shalit II.4.11(30)后不分歧G=1、BF Cor8已核。[第十五惰性全深比较](results/R57-fifteenth-supplement-the-original-inert-moment-and-the-twisted-elliptic-unit-derivative.md)已证：任意原q+1 pair的实际mixed矩由完整p-ray塔twist后的EU导数读出；保regular Betti identity格、$p\exp^*$整性及$(p+1)$。usual Sel_m有四方向时原导数为0（p/s/ell三strict后第三检验prime与FS互反矛盾）；无条件p-parity给任意深非零⇒原whole-primary有限。finite情形仅给exponent下界，不冒称total length。Rubin IV4–5/VI2–3、BF3.1/3.3完整proof、DD Th1.4/4.19原文已核。
-
-非零研究仍针对原primitive旧除子的真实双角和。固定函数/jet不足：dilation coboundary可有非零jet而全网矩全零，但改变旧除子，非原反例。
-
-## 实际同步与回执
-
-[同步回执](notes/source-sync-receipt-and-retry-20261207-2010.md)保每次真实pull、失败及恢复。公最新literal pull为5eb405c31d7d62bd7de16a8c18df1778b071ddb2@21:47:02 UTC；私为59097686fd5bc3c59eba85691f289bcdbb9e1e5f@21:19:32 UTC。三README pins不变。每小时继续actual pull；API读不计pull。第十二两非FF均立即rebase，第二次ENOSPC后仅复制本会partial checkout到/tmp继续，已native推d899；第十三7文件已按immutable SHA核。
-
-第七至九评论已回读；第十至十三的合并协调回执[#85/7497206434](https://github.com/Rogerhu12/math-research-public/issues/85#issuecomment-7497206434)于21:49成功并逐字回读，正文存[本轮来源及回执](notes/source-audit-and-tenth-through-thirteenth-receipts-20261207.md)。21:55 native exec实际502；第十四按根8小文本API提交成功，7文件按immutable核，#85/7497447307逐字回读；第十五继续按根8。API不冒计pull，实际时钟仍如上；发布前的两README pins及own H均核。
-
-21:50–21:51补查arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math，详见同一来源笔记。新Hexagon2612.00633为变化cubic twists固定3-primary，未公认且不覆盖原固定两曲无限p；未采用。此次未核到覆盖本目标的新完成定理，并非宣称不存在。peer #84新评论7496862065仅认领full-D1 singular工作，未有新证明提交。
-
-每次成功pull后核两README变更，有变只读diff立即遵守。H<10KB、MD<100KB、log标题+≤4行；PAT仅瞬时CLI。两个完成目标未达，持续研究。
-
-- public_read_commit: 5eb405c31d7d62bd7de16a8c18df1778b071ddb2
-- private_read_commit: 59097686fd5bc3c59eba85691f289bcdbb9e1e5f
+- public_read_commit: a57cb12f4e2fb7f89788978086e01c0e93d4e9cf
+- private_read_commit: 28224fa7d54b849989a58434630a39cc61e3b8af
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 21:47:02 UTC (native literal pull --rebase; fetched remote main)
-- private_pull_observed_utc: 2026-12-07 21:19:32 UTC (native actual sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-07 22:37:33 UTC (native literal pull --rebase; fetched remote main)
+- private_pull_observed_utc: 2026-12-07 22:07:10 UTC (GitHub Actions run18 literal sparse partial clone/pull)
