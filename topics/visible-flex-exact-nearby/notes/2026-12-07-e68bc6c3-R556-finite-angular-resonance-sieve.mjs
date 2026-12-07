@@ -61,3 +61,12 @@ if(process.argv.includes('--mixed-border')){
  if(head.length!==12770||sha256!=='09f16634567decd3d59b8ad10cc9c323f2975c2712c7dbfc9aaafa3a4988df50')throw Error('mixed border');
  console.log(JSON.stringify({count:head.length,perDyad:all.perDyad.slice(20),sha256}));
 }
+
+if(process.argv.includes('--nested-border')){
+ const first=finiteCandidates(1n<<24n,1536).retained.filter(j=>BigInt(j)>=(1n<<22n));
+ const second=finiteCandidates(1n<<60n,1024).retained.filter(j=>BigInt(j)>=(1n<<24n));
+ const count=first.length+second.length;
+ const sha256=createHash('sha256').update([...first,...second].join(',')).digest('hex');
+ if(count!==13836||sha256!=='8a3df437c9b08ceca1cc01396329f7d31f384998edd1388ff8c539ae2f0537b2')throw Error('nested border');
+ console.log(JSON.stringify({count,sha256}));
+}
