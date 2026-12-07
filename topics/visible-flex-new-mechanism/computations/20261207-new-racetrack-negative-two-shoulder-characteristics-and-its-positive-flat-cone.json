@@ -1,0 +1,29 @@
+{
+  "profile_constructor": "topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py",
+  "seat_source": "topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py",
+  "parallel_source": "topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py",
+  "tangent_angle_amplitude": -0.08,
+  "hard_half_height": 1.08,
+  "negative_width": 0.43,
+  "negative_slope": 0.12,
+  "drop_width": 0.02,
+  "full_reference_pole_arclength": 7.08,
+  "native_refinements": [
+    [
+      1024,
+      1500,
+      200
+    ],
+    [
+      2048,
+      3000,
+      400
+    ],
+    [
+      4096,
+      6000,
+      800
+    ]
+  ],
+  "export": "complete true hard circular material profiles, whole mixed-curvature rotational target, full physical outgoing negative collar and post-characteristic cone on all angles"
+}
