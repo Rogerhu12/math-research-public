@@ -54,9 +54,10 @@ jobs:
           node "$source_dir/material_residual_polynomials_test.mjs"
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009714893/zip" > "$output_dir/metric.zip"
           unzip -q "$output_dir/metric.zip" -d "$output_dir/actual-metric"
-          radial_model=$(rg --files "$output_dir/actual-metric" | rg "metric[.]ndjson$")
+          radial_model=$(find "$output_dir/actual-metric" -type f -name metric.ndjson -print -quit)
           test -f "$radial_model"
           cp "$radial_model" "$output_dir/input/metric.ndjson"
+          cp "$(dirname "$radial_model")/roots.json" "$output_dir/input/roots.json"
           check_stamp=$(date +%s)
           for pair in '1536 268'; do
             read -r angles cap <<< "$pair"
@@ -72,6 +73,7 @@ jobs:
               sleep 15
             done
             wait "$calc_pid"
+            python "$source_dir/verified_material_wave_endpoint.py" "$output_dir/input" "$output_dir/trial/j10-cut$cap-side0.bin" "$output_dir/trial/j10-cut$cap-side1.bin" "$output_dir/results/endpoint.json" --cut "$cap" --nodes 2048
             for side in 0 1; do
               python "$source_dir/verified_material_wave_panels.py" "$output_dir/input" "$output_dir/trial/j10-cut$cap-side$side.bin" "$output_dir/results/continuous-$side.json" --cut "$cap" --nodes 2048 --times 4.7496668 4.974138 5.44979216 5.69392692 5.9885942 5.99996 6.23084
             done
