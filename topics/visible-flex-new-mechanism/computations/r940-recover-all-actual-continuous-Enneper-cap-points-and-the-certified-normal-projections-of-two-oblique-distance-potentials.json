@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "original-proof.cpp": "47ebd9e9a466baecc56c6bfe6c172555f64d3cf9",
+    "paired.cpp": "9ff6c4e089c091a21253200e83555abe6711de3f",
+    "analytic.cpp": "94f95216802658d3a770046ea054a67469beef57",
+    "prepare.py": "0a640cd7e1da48cadd42892fc82c549fc50e4e25",
+    "prepare_fine.py": "07c6572456c979f6a7fe35e20fc40c8e37888b06",
+    "prepare_oblique.py": "53471b3c06c4f535ff4de483ee39f01db87bb0af",
+    "certified_tangents.py": "b866fbce49a77dc18fbfaeb792c6eba5c50e8b21",
+    "r940_mesh_the_actual_closed_wells_body_and_evaluate_its_piecewise_quadratic_primal_and_dual.cpp": "1a6a98a9fd57ff82115a18551b316664d8202a32"
+  },
+  "archives": {
+    "physical": {
+      "id": 16040830713,
+      "sha256": "90900343ef76e90d54bca22721fc7dab70d0241c54523f3dabb0eda0c590e351"
+    },
+    "world": {
+      "id": 16040236707,
+      "sha256": "864600c51227e472d0f7bf029a13e1b81fc369685f7621538fd1290a9ea63d21"
+    },
+    "calibration": {
+      "id": 16041796238,
+      "sha256": "8533ebb59e8c2dddef7cafa2d447d73439d867bb5d0e39c3d6b28e02623c9c48"
+    }
+  },
+  "iterations": 550
+}
