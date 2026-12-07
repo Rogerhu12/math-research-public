@@ -100,10 +100,18 @@ function compare(input,ext,fees,fixed,olderCap,supplement) {
  }));
  return preconditionedRows(v,orders,ext.gram,B,g(0,'delta'),g(1,'delta'),g(0,'tested'),g(1,'tested'),dec('111.477129'));
 }
-export {preconditionedRows,compare};
+function extendLedger(base,next){
+ const key=r=>r[0]+':'+r[1];
+ const merged=(a,b)=>[...new Map([...a,...b].map(r=>[key(r),r])).values()];
+ return {...base,orders:[...base.orders,next.order].sort((a,b)=>a-b),cap:base.cap.map((r,s)=>[...r,...next.cap[s]]),
+    replacements:merged(base.replacements,next.replacements),half:merged(base.half.filter(r=>!next.dropHalf.includes(key(r))),next.half),upper:next.upper};
+}
+export {preconditionedRows,compare,extendLedger};
 if(process.argv[1]&&import.meta.url===new URL('file:'+process.argv[1]).href){
  const read=s=>JSON.parse(readFileSync(new URL('./2026-12-07-e68bc6c3-'+s+'.json',import.meta.url),'utf8'));
- const ledger=read('R563-physical-compression-receipt');
+ const base=read('R563-physical-compression-receipt');
+ let ledger=base;
+ for(const next of base.extensions??[])if(!process.argv.includes('--first-fifteen')) ledger=extendLedger(ledger,next);
  const result=compare(read('R558-matched-compression-input'),read('R558-fourteen-mode-physical-compression'),
     read('R556-weighted-hamiltonian-receipt').tables,read('R563-complete-physical-block-receipt'),read('R556-localized-raw-conormals-receipt').ends,ledger);
  if(!(result.radius<ledger.upper[0]&&result.inverseNorm>0&&result.inverseNorm<ledger.upper[1]))throw Error('comparison bound');
