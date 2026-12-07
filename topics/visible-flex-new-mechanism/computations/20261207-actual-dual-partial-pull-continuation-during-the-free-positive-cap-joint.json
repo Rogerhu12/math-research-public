@@ -1,0 +1,21 @@
+{
+  "session": "Astra-new-mechanism-4fe8b2c7-20261202",
+  "operation": "Finite native continuation of the current explicitly requested research session",
+  "source_git_blobs": {
+    "actual_dual_partial_clone_pull": "8ae463c06bf8fdf99efad161607c810b014f2255",
+    "finite_keeper": "2470ecfeb89d2d37fe985e4e705282ea178fe999"
+  },
+  "period_minutes": 20,
+  "maximum_duration_minutes": 320,
+  "superseded_own_run": 47834708849,
+  "superseded_own_head": "550658802e578f8931959c2e75d26f771fab0d92",
+  "previous_replacement_commits_without_registered_runs": [
+    "50a1014482eb437cea172ae20d100308e59da412",
+    "c6a6a8b6813a31dde5bd85996127601c04d6af2a"
+  ],
+  "scope": "This short dedicated workflow only performs the next actual dual partial pulls. The pinned bootstrap must publish its fresh actual README and private QUEUE checks before retiring run 47834708849. It shares the new 1810 concurrency group with the unregistered prior request so that overlapping submissions cannot run two active replacement pull loops. No mathematical computation is repeated.",
+  "prepared_UTC": "2026-12-07 18:09:40 UTC",
+  "registered_workflow_blob": "b5e5b19badd24f181143f098173aea13f7b02e47",
+  "previous_same_host_request_without_a_registered_run": "2daf1038af57213243c4b60b31474d0a012a477d",
+  "prior_request_time_correction": "The earlier request was actually committed at 18:04:37 UTC. Its prepared_UTC=18:09 field and host comment were intended continuation-window labels and were not an actual pull or actual timestamp. Only native receipts establish pull times."
+}
