@@ -87,3 +87,20 @@ Both terms tend to zero as $S\to\infty$. Dyadic summation, partial summation and
 ## Scope for the marked elliptic sources
 
 The fixed weights can be genuinely algebraic. To apply the result to $\sum_T e_Ta_T\log_p a_T$ one must establish the nonzero tensor after all multiplicative relations and verify the stated projective action on the effective coefficient vector at the desired primes. Galois permutation of the pairs $(c_i,\alpha_i)$ by itself need not make $\sigma(c_i)/c_i$ independent of $i$. Complete splitting in the coefficient field and an imposed inert condition in an imaginary quadratic field can also be incompatible. Finally the result supplies a fixed finite depth depending on the density of the chosen ray. A comparison with the complete original Selmer invariant to that depth, with a unit multiplier, is still required. A first-order Bockstein calculation and a bound on the depth of a separate logarithm do not establish it.
+
+
+## A fixed finite family on a ray with nonscalar Frobenius
+
+Let $\Lambda_j$ be finitely many fixed forms at the same place. Replace their arguments by a basis $\beta_1,\ldots,\beta_m$ of the free abelian group generated modulo torsion by all arguments and their $\langle\sigma\rangle$ conjugates. Let $c_j\in L^m$ be the resulting coefficient rows. Define $M\in\operatorname{GL}_m(\mathbf Z)$ by $\sigma(\beta_i)=\prod_b\beta_b^{M_{ib}}$ modulo roots of unity. If $t=(\log_p\beta_i)_i$, then $\sigma t=Mt$. Write $f=\operatorname{ord}(\sigma)$ and put
+$$
+T(c)=\sigma(c)M,\qquad
+W=\operatorname{span}_L\{T^ac_j:0\le a<f,\ \mathrm{all}\ j\},\qquad
+U=\bigcap_{a=0}^{f-1}\sigma^a W.
+$$
+In the intersection, $\sigma$ acts **only on coefficients**, whereas $T$ accounts for the action on the arguments as well.
+
+If $U\ne0$, the set of rational primes with an eligible place where **all** the original $\Lambda_j$ have depth at least $S$ has upper prime density tending to zero. Indeed $U$ is stable under coefficientwise $\sigma$. Its unique reduced row echelon basis is fixed coefficientwise, so choose a nonzero fixed row $w\in U\subset W$. The $\beta_i$ are multiplicatively independent; thus $\sum w_i\otimes[\beta_i]\ne0$. By definition of $W$, there are fixed algebraic $d_{ja}$ with $w=\sum d_{ja}T^a c_j$. At each eligible place this gives
+$$
+w t=\sum_{j,a} d_{ja}\,\sigma^a(\Lambda_j).
+$$
+The coefficients are integral away from finitely many primes, and the local Frobenius preserves the valuation. If all original forms are deep, so is $wt$. Apply the theorem with $\kappa=1$. This criterion requires only a finite linear algebra computation once the multiplicative relations on the fixed arguments have been proved. In particular one may use it when no single original coefficient vector is known to be projectively fixed. For the inert marked sources the nonzero intersection and the original finite-depth comparison still require proof.
