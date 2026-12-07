@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1299。此前原公式、执行史及完整交接逐字保存在[截至 R1298 的交接](notes/2026-12-07-handoff-through-r1298.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1300。此前原公式、执行史及完整交接逐字保存在[截至 R1299 的交接](notes/2026-12-07-handoff-through-r1299.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -40,10 +40,18 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 在同一代数 Gauss–Manin 标架上，对每个 $k\ge1$ 证明 $p^{k-1}h_{i,k(p+1)}$ 整，并给出它相对首系数的完整 Fuss–Catalan 余数。第二窗保留原 $F'(0)$ 与参考首系数的乘积。固定分母外 $m!h_{i,m}$ 整，完整基准分母及其余同余类亦有逐项估计。尚需控制原分子随研究素数的非消失。[完整证明](results/R1299-the-uniform-picard-fuchs-jet-lattice-of-the-two-original-heegner-maps.md)。
 
+## R1300 两个固定分裂素处的完整 Heegner 迹及全部正权的独立性
+
+在 7 与 331 的完整非对角邻点迹上保留原旧角色和各自的 Hecke 特征值。331 处参考系数有单零点，修正后的增广商正比于原 $F'(0)$。两张原模参数映射的全部正权系数不能由有限指数多项式相互转换；单个导数的横向非消失仍开。[完整证明](results/R1300-two-fixed-split-heegner-traces-and-independence-of-all-exponential-polynomial-multipliers.md)。
+
 ## 最近实际同步
 
-此前完整状态及历次同步的回执逐字保存于[截至 R1298 的交接](notes/2026-12-07-handoff-through-r1298.md)。
+此前完整状态及历次同步的回执逐字保存于[截至 R1299 的交接](notes/2026-12-07-handoff-through-r1299.md)。
 
 补充实际同步：2026-12-07 23:13:49 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
 
 补充实际同步：2026-12-07 23:15:59 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **9a062c13517f1725cf58b1ceee52d0348a20d7bd**，相对eda51b0c两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:19:13 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **4b93229acf4f1267512b7cec0ccc9fd602089a17**，相对9a062c13两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:19:23 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d70a0b94e1f8dabf894a119d20359f3656ad1a71**，相对4b93229a两README diff空。非快进时立即rebase重试。
