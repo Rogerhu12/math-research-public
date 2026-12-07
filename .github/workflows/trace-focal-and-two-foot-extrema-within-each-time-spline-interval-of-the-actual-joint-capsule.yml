@@ -1,0 +1,83 @@
+name: Trace actual focal and two-foot extrema inside every clock interval of the fitted capsule
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/trace-focal-and-two-foot-extrema-within-each-time-spline-interval-of-the-actual-joint-capsule.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_locate_the_true_focal_and_two_foot_time_extrema_of_the_complete_joint_capsule_between_control_knots_and_repair_only_the_responsible_phases.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_a_free_initial_and_whole_time_physical_surface_for_the_area_and_pole_distance_preserving_large_bending_capsule.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore pinned complete sphere, full real marked map and exact operators
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p staged result
+          cp topics/visible-flex-new-mechanism/scripts/r940_solve_a_free_initial_and_whole_time_physical_surface_for_the_area_and_pole_distance_preserving_large_bending_capsule.py staged/joint.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_locate_the_true_focal_and_two_foot_time_extrema_of_the_complete_joint_capsule_between_control_knots_and_repair_only_the_responsible_phases.py staged/study.py
+          test "$(git hash-object staged/study.py)" = "0a03561191c5a3afa682b556d296f222058fb641"
+          test "$(git hash-object staged/joint.py)" = "2e2f9ae8b93325ce45f515a341a3748045a5c1c6"
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py staged/capsule.py
+          test "$(git hash-object staged/capsule.py)" = "6b5205f091c44054eca359cf56870489ea3d6626"
+          gh api repos/${{ github.repository }}/git/blobs/5580cce5c3baac330f58dbab6028d3f77e778e9c --jq .content | base64 --decode > staged/ambient_basis.py
+          test "$(git hash-object staged/ambient_basis.py)" = "5580cce5c3baac330f58dbab6028d3f77e778e9c"
+          gh api repos/${{ github.repository }}/git/blobs/35bdf9c7828fa19cd4d90fcf167ff298e7a067cb --jq .content | base64 --decode > staged/metric_jacobian.py
+          test "$(git hash-object staged/metric_jacobian.py)" = "35bdf9c7828fa19cd4d90fcf167ff298e7a067cb"
+          gh api repos/${{ github.repository }}/git/blobs/a2c0d4a905e216f858ed8692c83b685561c6f075 --jq .content | base64 --decode > staged/geometry_jacobian.py
+          test "$(git hash-object staged/geometry_jacobian.py)" = "a2c0d4a905e216f858ed8692c83b685561c6f075"
+          gh api repos/${{ github.repository }}/git/blobs/170fda5df629a7e9116bd3c436cc5a06f7d480a1 --jq .content | base64 --decode > staged/physical.py
+          test "$(git hash-object staged/physical.py)" = "170fda5df629a7e9116bd3c436cc5a06f7d480a1"
+          gh api repos/${{ github.repository }}/git/blobs/e8ea392e03a5cf6f849df86e7fbccaab6c21d3b3 --jq .content | base64 --decode > staged/geometry_rows.py
+          test "$(git hash-object staged/geometry_rows.py)" = "e8ea392e03a5cf6f849df86e7fbccaab6c21d3b3"
+          gh api repos/${{ github.repository }}/git/blobs/711a5b6f678b8c4424eeeac0a4856c39dd074725 --jq .content | base64 --decode > staged/binary_full.py
+          test "$(git hash-object staged/binary_full.py)" = "711a5b6f678b8c4424eeeac0a4856c39dd074725"
+          gh api repos/${{ github.repository }}/git/blobs/de8b1632f4f28f8df7fb70f8b0c41e4c09ed9112 --jq .content | base64 --decode > staged/seed_full.py
+          test "$(git hash-object staged/seed_full.py)" = "de8b1632f4f28f8df7fb70f8b0c41e4c09ed9112"
+          python - <<'PY'
+          import ast
+          from pathlib import Path
+          for filename, symbol, target, imports in (
+              ('binary_full', 'BinaryLogMetric', 'metric_kernel', 'from metric_jacobian import symmetric_coordinates, symmetric_load'),
+              ('seed_full', 'shape', 'seed', ''),
+          ):
+              source=Path('staged',filename+'.py').read_text()
+              node=next(n for n in ast.parse(source).body if getattr(n,'name','')==symbol)
+              Path('staged',target+'.py').write_text('import numpy as np\n'+imports+'\n\n'+ast.get_source_segment(source,node)+'\n')
+          PY
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16074750846/zip" > prior.zip
+          echo "6d853da83348f1c7d46e744ce87d28d48ceefc7504830e375f04391bf5f5e410  prior.zip" | sha256sum -c -
+          mkdir -p prior
+          unzip -q prior.zip -d prior
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
+      - name: Follow genuine physical surface feet through time and reprice a local temporal repair
+        run: python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: physical-capsule-actual-focal-and-two-foot-temporal-extrema-and-repair
+          path: |
+            result/*.npz
+            result/*.json
+          retention-days: 14
