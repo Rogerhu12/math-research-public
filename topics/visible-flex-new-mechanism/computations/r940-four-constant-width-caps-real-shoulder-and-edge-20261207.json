@@ -1,0 +1,37 @@
+{
+  "lambda0": "261125/262144",
+  "support": "S+t*u+A*u^3+B*u^5+D*u^7",
+  "geometry": "all true edge normals and all actual high shoulder paths rebuilt separately",
+  "source": "8e4183adb9314e751ac556ebaf800ac45f3cdd39",
+  "parent_material_templates": "16024896099",
+  "models": [
+    [
+      3.988,
+      0.76,
+      -2.1,
+      1.5,
+      -0.3
+    ],
+    [
+      3.97,
+      0.76,
+      -2.1,
+      1.5,
+      -0.3
+    ],
+    [
+      3.94,
+      0.57,
+      -1.55,
+      1.05,
+      -0.25
+    ],
+    [
+      3.925,
+      0.32,
+      -0.8,
+      0.3,
+      0
+    ]
+  ]
+}
