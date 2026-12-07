@@ -1,0 +1,69 @@
+name: Certify the final continuous cap region with both active physical source fields
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-check-the-final-continuous-Enneper-cap-region-with-both-material-gradient-fields.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-free-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Restore actual disk surfaces and all frozen directed cells
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get -qq install -y libcgal-dev libeigen3-dev
+          python -m pip -q install numpy scipy numba python-flint scikit-image
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-check-the-final-continuous-Enneper-cap-region-with-both-material-gradient-fields.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          jq -r '.sources|to_entries[]|[.key,.value]|@tsv' input.json | while read -r file sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/${sha}" -o "${file}"
+            test "$(git hash-object "${file}")" = "${sha}"
+          done
+          jq -r '.archives|to_entries[]|[.key,.value.id,.value.sha256]|@tsv' input.json | while read -r dir id sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" -o "${dir}.zip"
+            echo "${sha}  ${dir}.zip" | sha256sum --check
+            mkdir -p "${dir}"
+            unzip -q "${dir}.zip" -d "${dir}"
+          done
+          python -m py_compile *.py
+          sed '/^int main(int argc/,$d' original-proof.cpp > global_skin_predicates.hpp
+          g++ -O2 -std=c++17 -DNDEBUG -I/usr/include/eigen3 paired.cpp -o paired-proof -lgmp -lmpfr
+      - name: Restore the true enclosed region and compare the two complete physical gradients
+        run: |
+          mkdir -p out
+          python - <<'PY'
+          from pathlib import Path
+          from fractions import Fraction
+          import json, subprocess
+          import numpy as np
+          from prepare_fine import makefine,Q
+          old=json.loads(next(Path('physical').rglob('full-hard-world-proof.json')).read_text())
+          prior=json.loads(next(Path('refinement').rglob('complete-hard-continuum-and-topology.json')).read_text())
+          z=np.load(next(Path('physical').rglob('rigorous-physical-site-integers-and-upper-surface-samples.npz')))
+          A,H=z['A'],z['hx'];assert len(H)==22529 and prior['fine_coverage'][-1]>0
+          with open('sites.txt','w') as f:
+              f.write(' '.join(map(str,[len(A),len(H),Q,Q//2,int(z['e']),int(z['v']),int(z['eta']),int(z['threshold'])]))+'\n')
+              np.savetxt(f,A,fmt='%d');np.savetxt(f,H,fmt='%d')
+          nf,e,v=makefine(Fraction(old['q']),int(z['eta']),352,1024)
+          assert prior['fine_coverage'][2:5]==[nf,e,v]
+          path=next(Path('refinement').rglob('remaining-refined-cubes.txt'))
+          subprocess.run(['./paired-proof','sites.txt','fine-reflected-hard.txt',str(path),'out/final-paired-coverage.txt','out/remaining-cubes.txt'],check=True)
+          row=list(map(int,Path('out/final-paired-coverage.txt').read_text().splitlines()[0].split()[1:]))
+          assert row[0]==prior['fine_coverage'][-1]
+          print('EXACT_POSITIVE_CAP_FINAL_TUBE',old['q'],old['continuous_diameter_upper'],old['target_radius'],row,prior['exact_finite_topology'],flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: final-paired-physical-gradient-proof-of-the-large-free-Enneper-cap
+          path: out
+          if-no-files-found: warn
