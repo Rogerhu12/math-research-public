@@ -397,3 +397,8 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Summed the full original logarithmic weights at both ordinary places: the reduced product is always a p^h-th power and is identically one for centered lifts.
 - Computed the distinct p-curvatures of the reduced product and fixed simple-divisor logarithmic connection; retained the exact bounded-support limitation on regular contractions.
 - Root and literature review read the complete proof; this does not test the mixed-characteristic original value. Issues #84/#86 have no new comments at the recovered read.
+
+### 2026-12-07 07:49 UTC — The two original auxiliary stars of one primitive form
+- Proved every zero-cell mass of the fixed common-source D with the exact Weyl phase, lower-degree eigenline and all three quadratic factors.
+- Compared the complete second Q-star with the original 219 Hamilton angle on χ137(Q)χ73(Q)=1 without division by an Euler factor; retained transported labels and the whole marked sum.
+- Native recovered; moved only this session's incomplete fresh clones to available temporary space after the workspace filled, and resumed actual public pull with unchanged rules. Continue the joint integral obstruction and actual partial-divisor supply.

@@ -527,3 +527,7 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R179：完整原 Robert mask 在两个 ordinary 特殊纤维的严格退化
 
 [完整证明](results/R179-the-complete-robert-product-on-both-ordinary-special-fibres.md)。逐组累加全部原 logarithmic exponents，完整 W 在两研究place的函数域均为 p^h 次幂；取centered整lift时两边约化都恒等于1。其约化 dlog connection 的 p-curvature 为0，而固定 g_+ 的简单除子给非零幂零 p-curvature；这些是不同的真实连接。固定开集上正则 contraction 只有有界奇点支持，不能等于 R166 极点数增长的原 tangent。该结论不判定混合特征原 W(O) 或原 M′。
+
+### R180：同一 primitive form 的两原辅助 first-angle 星
+
+[完整证明](results/R180-the-two-original-auxiliary-angular-stars-of-one-primitive-form.md)。由真实 Amice measure、全 Weyl phase 与 degree12 的小 eigenline，得 R175 的固定 D 的全部 Q^j 零格为 d₀(ε3ε73ε137/barπ)^j。完整第二 Q-star first angle 严格读其原219的 J(P)，在 χ137(Q)χ73(Q)=1 的ray上与原219 Hamilton角仅差明确非零old系数，无须除 Euler factor。137由R168同时归同一G137。保全部 labels、旧对应与微分；待解仍两个指定 partial-divisor pairings 的供给。

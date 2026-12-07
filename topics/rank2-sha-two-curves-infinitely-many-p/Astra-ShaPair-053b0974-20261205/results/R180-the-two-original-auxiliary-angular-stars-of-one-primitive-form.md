@@ -1,0 +1,57 @@
+# The two original auxiliary angular moments on ordinary Hecke stars of the same primitive weight-one form
+
+This extends the ordinary-star comparison of R168 to the common primitive form $G=\theta_{\eta_{\delta_1}}$ of R175. Put $\delta_1=11-4i,\ \delta_2=3-8i,\ d=30003,\ \gamma=\bar\delta_1\bar\delta_2$; thus $N\gamma=d/3=10001$. Let $D$ be R175's fixed degree-$d$ reference section and $d_0=D(0)\ne0$. Write $\epsilon_s=(Q\mid s)$ for odd $s$ prime to the sufficiently large auxiliary prime $Q=\pi\bar\pi\equiv1\bmod8$. Use the R87 study embedding with $\pi$ a uniformizer at $Q$; reserve $p\ne Q$ for a prime at which the final algebraic identities are reduced.
+
+## The genuine unary measure and all its zero cells
+
+In the fixed R43 Igusa parametrization $P_{219},P_3,U$ give bounded unary measures, with a Gaussian change of argument $\alpha z$ corresponding to pushforward under the image $\alpha_\pi\in\mathbf Z_Q$. The same is true for $D$ outside finitely many $Q$. In fact $B(z)=P_3(\delta_1z)U(\delta_1 z)^{216}$ has a bounded power series in the multiplicative parameter by additive convolution and dilation. The R175 elliptic function $D/B$ is algebraic over a fixed number field and regular at the origin, where $B(0)=1$. Spread its germ over the integral curve at the origin, excluding finitely many fixed primes. Its expansion after the integral Igusa formal isomorphism has integral coefficients. Multiplication by the expansion of $B$ now proves boundedness by the Amice correspondence. In particular the mass on the whole domain is $d_0$. The opposite arithmetic values of $D$ on $Q$-power torsion use this same elliptic ratio and the canonical arithmetic values of the two factors of $B$. Every zero of these factors maps to a nonzero two-torsion point under the fixed odd isogeny, so none is a point of the $Q$-power grid.
+
+We claim that, for every $j\ge1$,
+$
+       \mu_D(Q^j\mathbf Z_Q)
+        =d_0\,(\epsilon_3\epsilon_{73}\epsilon_{137}/\bar\pi)^j.   \tag{1}
+$
+The scalar can be determined at the origin. On the doubled lattice take the whole space of degree $H=4d$. Put $\alpha=\pi^j,\ q=Q^j$ and let $G_\alpha^H$ be R87's linear isometric rotation in this space. Include the common phase by putting $\mathcal R_\alpha^H=(\bar\alpha/|\alpha|)G_\alpha^H$. For the sections used here the zero-cell identity, before any eigenvector argument, is
+$
+              \bar\alpha\,\mu_F(q\mathbf Z_Q)
+                             =(\mathcal R_\alpha^H F)(0).          \tag{2}
+$
+Indeed write $\alpha=A+iB'$, $v=1/\alpha$ in the normalized doubled lattice and $4c\equiv HB'/A\bmod q$. Zero-frequency Amice evaluation averages the arithmetic values at $n v$ over all $n\bmod q$. The R85 house supplement computes them as $e_q(cn^2)(W_{nv}^H F)(0)$. Its normalized sum with coefficient $q^{-1/2}$ is precisely $(G_\alpha^H F)(0)$, since the final rotation fixes the origin. The chirp applies in particular to the calibrating section $C_0(z)=P_3(\gamma z)$. All its $Q$-power values are nonzero, since its zero divisor is supported above nonzero two-torsion. Pullback and the normalized Gaussian metric give the modulus-one phase at $v$; the integer multipliers followed by $1+\alpha$ in R85 give the displayed $4c$ in degree $H$. At $qv$ both arithmetic and magnetic values equal $C_0(0)=1$. For $F=D$ the quotient $D/C_0$ is an elliptic function on the doubled lattice over a fixed old field, regular at the origin. Its evaluation contributes the very same scalar to the arithmetic value and the magnetic value; hence (2) holds with the identical chirp, including where the numerator vanishes.
+
+We next check that $\mathcal R_\alpha^H C_0$ is a multiple of $C_0$ without inferring equality of complex sections from a bound on their absolute values. Write $H'=12$ and let $J_\gamma f(w)=f(\gamma w)$ between the two normalized doubled spaces; $H=H'N\gamma$. For $t\in\ker[\gamma]$ the magnetic operator $W^H_t$ fixes its image, since $W^H_tJ_\gamma=J_\gamma W^{H'}_{\gamma t}$ and the latter translation is by a lattice vector. This is a true splitting on $\ker[\gamma]$, also by the displayed identity and the Weyl law. Its fixed space is exactly $J_\gamma$ of the smaller theta space: descent along $[\gamma]$ gives the lower degree and the same automorphy (equivalently continue $f(\gamma w)=F(w)$ using the fixed-space condition). R87 (7) shows the fixed space is stable under $G_\alpha^H$, because $r=\alpha/\bar\alpha\bmod 2H$ preserves the kernel and its operators, with the lifts read modulo $2\Lambda$ as there. For $u\in\Lambda$, the translation lifting $W^{H'}_{u/H'}$ is $W^H_{u/(H'\gamma)}$; its numerator in the larger denominator is $\bar\gamma u$. Equation (7) on this operator induces exactly the smaller-space action $u\mapsto r u\bmod 2H'$. Thus the restriction of $G_\alpha^H$ is projectively $J_\gamma G_\alpha^{H'}J_\gamma^{-1}$, by the finite Heisenberg commutant calculation of R87.
+
+For completeness the small eigenline is determined without any opposite-point comparison. The degree-three reference has $W^{12}_{1/2}P_3=W^{12}_{i/2}P_3=-P_3$ in the doubled variable. R134's degree-three supplement proves that the even subspace with those two multipliers is one dimensional, by its three forced nonzero two-torsion zeros on the undoubled curve. For $Q\equiv1\bmod8$, the chosen primary $\pi$ is $1\bmod4$, hence $r=1\bmod4$. Equation (7) preserves those two individual translations: the displacement of a half-lattice representative is in $2\Lambda$. Finally $G_\alpha^{12}$ commutes with reflection, since its zero-frequency chirp is even in the summation variable and the subsequent rotation commutes with $-1$. This proves the small eigenline. Hence $C_0$ is an eigenvector in the larger space. Now $\gamma_\pi$ is a $Q$-adic unit, so $\mu_{C_0}(q\mathbf Z_Q)=\mu_3(q\mathbf Z_Q)=(\epsilon_3/\bar\pi)^j$, by (2) of the R134 supplement. Since $C_0(0)=1$, (2) here gives its larger-space eigenvalue for $\mathcal R_\alpha^H$ **exactly** as $\epsilon_3^j$.
+
+On the odd Weyl subgroups R139 followed by R175 gives $D=c\,\Theta_{137}\Theta_{73}C_0$, for a fixed nonzero scalar, where $\Theta_s=\sum_n(n\mid s)W_{nS_s}$ uses the geometrically marked $I_s=E[\delta_s]$ (with $s=137,73$ indexing $\delta_1,\delta_2$). Pulling the R139 sum back by $\bar\delta_1$ just permutes $I_{73}$ by a unit and its quadratic weights by a common sign. The pullback of each Weyl lift agrees with the symmetric odd lift: the two homomorphisms into the theta group over the same odd translation subgroup differ by a character, which must also be invariant under inversion. Passing to the doubled lattice is an isomorphism on these odd subgroups. Now R87 (7) intertwines $W_u$ with $W_{ru}$ for $r=\alpha/\bar\alpha\bmod 2H\mathcal O_K$. Hence the eigenvalue for $D$ is that for $C_0$ times $(r\bmod\delta_1\mid137)(r\bmod\delta_2\mid73)$. Each quadratic value equals $(Q^j\mid N\delta_i)$, since $r/(\alpha\bar\alpha)=\bar\alpha^{-2}$. Evaluating at the origin in (2) gives (1).
+
+## The first angular weights, with their Euler factors
+
+Let $A_*=K_* B_*(0)G$, the actual weight-one form of R175, evaluated at its marked base $x_*$. Write $F_v^*=A_*(E_v,\omega_v)$ for the full ordinary star of R168 based at $x_*$, transporting the differential and level by the prescribed étale quotient and labeling its Serre–Tate coordinate $\zeta^v$. Before the p-adic specialization, R175's cross expansion has the two actual holomorphic legs $D(Z_1)$ and $P_{219}(\delta_1 Z_2)$. The R165 radial heat identity applies to this pair as well: for each radial derivative order $k$, the two sides are $b_0^{-1}4^k\delta_1^k D^{(k)}(0)P_{219}^{(k)}(0)$ in the differential pulling back to $dz$; this is the same Gaussian product and weight-one raising calculation term by term. The ordinary Igusa moments therefore give exactly the pushforward of $b_0^{-1}\Omega_Q(\mu_D*_\times\mu_{219})$ by $4\delta_{1,\pi}$. Boundedness was proved above, so equality of all nonnegative moments determines the measure. This computation uses the weight-one form at the auxiliary $Q$, without differentiating its ordinary $Q$-stabilization.
+
+Use $U=\mathbf F_Q^\times/\mu_4$ and let $j:U\to\mathbf Z/m$ be an actual group logarithm, with $m$ prime to $Q$ and the fixed old denominators. Write $P=\sum_{a\ne0}\mu_{219}(a+Q\mathbf Z_Q)[a]$, $R_D=\sum_{a\ne0}\mu_D(a+Q\mathbf Z_Q)[a]$, $J(P)=\sum j(a)P(a)$, and similarly $R_3$. Here $\operatorname{aug}P=0$; also the total mass of the product is zero. The zero cell of the multiplicative convolution thus vanishes. After removing the single common differential period as in R168, the finite additive Fourier transform on the nonzero cells is the full star $b_0F^*_v$. R168's inversion with $Z=\sum_{t\ne0}\zeta^t[t]$ reads, with $\#$ denoting inversion of labels,
+$
+   \sum_{v\ne0} b_0 F_v^*[v]=Z[4\delta_{1,\pi}]^{-1}P^\#R_D^\#.
+$
+It follows integrally after reduction at the study place that
+$
+ \sum_{v\ne0} j(v)F_v^*
+   =\frac{Q}{b_0}\,d_0(1-\epsilon_3\epsilon_{73}\epsilon_{137}/\bar\pi)
+                                         J(P)\pmod m.              \tag{3}
+$
+The $4\delta_{1,\pi}$ shift contributes zero by $\operatorname{aug}P=0$. More precisely, applying the first group logarithm directly to the displayed forward group-ring identity gives $b_0^{-1}\operatorname{aug}(R_D)J(P)$. The inverse-DFT convention writes it with the factor $Q$, as in (3); these are identical modulo $m$, since $(Q-1)j(v)=0$ for every group homomorphism from $\mathbf F_Q^\times/\mu_4$, even if $m$ does not divide $Q-1$. No characteristic-zero multiplication by $Q$ is asserted. These are algebraic evaluations at the auxiliary prime with good models at the other study places, exactly as in R168.
+
+For comparison, (1) of R168 for the *original* $219$-Hamilton array is
+$
+ \sum_{x\in U}j(x)H_Q^{219}(x)
+   =\frac{\bar\pi}{2A e s\,c_{219}c_3}
+           (1-\epsilon_3/\bar\pi)J(P)\pmod m.                     \tag{4}
+$
+The factor $1/4$ in passing from all labels to $U$ has already been included. In (4) $A,e,s,c_{219},c_3$ retain their physical R134/R168 meanings and $c_3=\epsilon_3$. In particular, if $(Q\mid137)(Q\mid73)=1$, one obtains without any Euler-unit assumption
+$
+  \sum_{x\in U}j(x)H_Q^{219}(x)
+   =\frac{b_0\bar\pi}{2Q A e s\,c_{219}c_3d_0}
+                         \sum_{v\ne0}j(v)F_v^* \pmod m.          \tag{5}
+$
+Both sides were computed as multiples of the same $J(P)$; no cancellation of a potential zero divisor is involved. Exclude the finitely many study places where $d_0$ is not a unit. On general $Q$ retain the two Euler factors in (3)–(4).
+
+Together with R168 for $137$, this realizes both original auxiliary first angles using the **same primitive** $G$ at the two fixed marked tests, on the indicated split ray. To expand $F_v^*$ into the $3,73$ toric stars carry the labeled $Q$-isogeny, its generator and its differential through each fixed prime-to-$Q$ old correspondence. This retains the order of the old translates and their angular labels in (2) of the toric supplement. An arbitrary independent rescaling of the $Q$-labels on the individual primitive values can contribute $j(\text{scale})$ times their individual masses; the zero mass used above is that of the complete marked sum. The identities supply actual weighted ordinary stars. Nonvanishing of either of their two partial-divisor pairings for some $Q$ outside an arbitrary finite set of study primes remains open.
