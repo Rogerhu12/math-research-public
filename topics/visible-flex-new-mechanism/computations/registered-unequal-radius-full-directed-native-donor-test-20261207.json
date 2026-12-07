@@ -1,0 +1,11 @@
+{
+  "source_script": "scripts/r940_certify_the_two_unequal_tangent_radii_of_the_same_fully_continuous_nonreal_donor_without_reintegrating_its_frame.py",
+  "source_git_blob": "aac09a7b3e8646d61c898b49248d20d6cb75508a",
+  "dependency_blobs": {},
+  "bytes": 5739680,
+  "sha256": "44f86b9686c6b5c436cda11dd20b446a49190809d08dd4ddb5f0059ec9e9515f",
+  "definition": "One full native disk with unequal tangent radii; reuses previously certified world frames and genuine upper paths. No duplicate metric test.",
+  "costs_sha256": "9d4a8007f9a0b47c2221acded08555ded2ca9032bc74205fc1cd6e6911e2ffc3",
+  "interior_units": 93000,
+  "exterior_units": 99800
+}
