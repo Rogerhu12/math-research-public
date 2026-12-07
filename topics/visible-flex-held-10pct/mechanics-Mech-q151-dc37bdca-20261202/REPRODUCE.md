@@ -414,3 +414,7 @@ H2入口SHA-256 `ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f
 按 `parameters/contact_H040_soft_free270_use_the_measured_six_curvature_components_and_natural_frame_4f20805d_job.json`（SHA-256 `8aef348a5eed8bdf0d3ce618966963e893f96de8452c9fb945a2f734510c2461`）执行。沿用原e27ad274…物理参数，末加 `--resume parameters/contact_H040_soft_free270_use_the_measured_six_curvature_components_and_natural_frame_4f20805d.json --resume-sha256 907aa5c527c56236c7b674c79954ae064c59914af0f5573d052a8c15149f370f`。恢复登记匹配新入口SHA、原母场、原参数和官方ZIP，逐件列两identity及g/gram/source_map/cross/small/local/top的实际字节及SHA。
 
 `new_material_work/g5t4096` 和 `new_natural_frame` 的既成文件由原saved接口按同一owner及数组raw哈希读回，不重新进入这两项积分函数。仅修复fields与terminal父目录创建；初始整体源响应、后续受理步和各级应变差仍以新的实际输出为准。357失败原件见运行47811770188；该次没有新平衡点。
+
+### 361：正文去重后的出处
+
+第11节和GAPS中的省略过程可由原版本 `ddae40526c92bd3b86a59819c0988e901719b1df` 与 `fec57b25532fa0a65884ea10bb8fa9fdead692d4` 的同路径恢复；当前数值仍引用已刊原件和逐量对照。本次文字整理不改变脚本、参数、验收门或图像。360实际运行47817536355沿前节恢复登记使用已成六曲率材料功，未接受新场前仍保留2447→2453待比较状态。
