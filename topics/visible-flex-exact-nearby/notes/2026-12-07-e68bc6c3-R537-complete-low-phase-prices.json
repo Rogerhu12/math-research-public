@@ -1,0 +1,74 @@
+{
+  "classification": "Proved differential of the actual projected radial systems",
+  "scalarState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "scalarClock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "basis": "material cos(3j theta), 0<=j<=m",
+  "gridCells": 7594,
+  "gridSha256": "1d00a75586aacc966e2b68397de7844e396fc2ae42fffde61c4eb0488ab5d57f",
+  "directAmplitudeMiddleUpper": 42298747151.75412,
+  "rootMotion": [
+    [
+      -0.10813970508214919,
+      -0.10813970508214917
+    ],
+    [
+      -1.9647291658110566,
+      -1.9647291658110562
+    ]
+  ],
+  "directAmplitudeEndpointUpper": [
+    50259708.18710612,
+    2405529628.366661
+  ],
+  "wideFieldMiddleUpper": [
+    1630316.606029121,
+    1846768.0826014013
+  ],
+  "thinFieldMiddleUpper": [
+    2.757745094599948e-10,
+    2.6181489349940874e-10
+  ],
+  "thinRootPrice": {
+    "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "shell": 5.960464477539063e-8,
+    "strongFrozenGaussSource": 3.3657735540856114e-16,
+    "firstMaterialDerivative": 2.4433403313865573e-7,
+    "H1DualUpper": 2.838712679765167e-23,
+    "profiles": [
+      {
+        "m": 3,
+        "fieldH1Upper": 1.3315197566615492e-19,
+        "globalDiffuseRatio": 1.8452826316354703e-16,
+        "northRatio": 2.0733414984895533e-13,
+        "twoRootFieldMeanUpper": 4.420109092857288e-10
+      },
+      {
+        "m": 7,
+        "fieldH1Upper": 8.776203862748285e-20,
+        "globalDiffuseRatio": 1.58106356906951e-16,
+        "northRatio": 2.0733414984895533e-13,
+        "twoRootFieldMeanUpper": 1.0715216890354699e-9
+      }
+    ]
+  },
+  "originalWideRun": 47726634374,
+  "thinWidth": 5.960464477539063e-8,
+  "meanNormalization": "1/(3*pi)",
+  "roundedPrice": {
+    "wideBLower": [
+      479990000,
+      480230000
+    ],
+    "wideBUpper": 1116000000,
+    "thinBLower": 0.000214869,
+    "thinBUpper": 0.012556971,
+    "thinPhaseUpper": [
+      4.348e-19,
+      3.32e-19
+    ],
+    "phaseAfterThinEliminationLower": [
+      0.00982767,
+      0.01020551
+    ]
+  }
+}
