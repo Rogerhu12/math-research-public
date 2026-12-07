@@ -1,66 +1,77 @@
 # 交接
 
-会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中；主目标未完成。** 固定一条秩至少二的E/Q，须证明无穷不同p的整个通常Sha[p∞]有限。不得把辅助标记、相对群、有限扫描或条件结论当完成。
+会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中；主目标未完成。** 须固定秩至少二的E/Q或固定有限族，证明无穷不同p的整个通常Sha[p∞]有限。辅助标记、相对群、有限扫描及条件结论均不算完成。
 
-[此前完整交接](notes/2026-12-07-handoff-before-reflected-five-and-heegner-quotient.md)逐字保留截至R1222的全部输入、公式及归档链；[前会话截至R1214](notes/2026-12-07-handoff-through-r1214.md)继续有效。不重做已登记结论。全问题在[open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+[截至R1227的完整交接](notes/2026-12-07-handoff-before-unshifted-rank-zero-products.md)逐字保留原门、全部公式和此前归档链；[前会话截至R1214](notes/2026-12-07-handoff-through-r1214.md)继续有效。不重做已登记结论。全问题在[open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
-## 已核算术门
+## 两个通常主部门
 
-E17:y²=x³+17的秩恰二见R294。[R1227](results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)已补新逆箭头：每个split p>7，原J≠0 iff 整个通常Sha主部有限。证明用无条件非零混合高度、Sha有限时的紧Selmer矩阵与PR/Rubin/AH原首项。R295本身仅有充分方向的旧更正保留；R1214全深dagger exact现可等价于Sha无限，有限位近似不能如此推。R1154的E137/E219全深tame双向比较是另一门。
+E17:y²=x³+17秩恰二见R294。[R1227](results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)：每个split p>7，原J≠0 iff 整个通常Sha主部有限。新逆箭头用两个原点的无条件非零混合高度、Sha有限时紧Selmer矩阵、PR/Rubin/AH通常首项。R295本身仅充分的历史更正保留；R1214全深dagger exact现可等价于Sha无限，有限位零不可如此推。固定clean pair的实际κ与J非零素数集合相同，未付归一比例或无穷p非零。
 
-[固定clean CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)保原两运动因子、共同层gcd3与同射线distinguished；Castella已接收定理给实际指定κ≠0 iff 通常Selmer维数2 iff 整个通常Sha主部有限。R1227使实际κ与原J的非零集合一致；仍无归一比例及无穷p非零。
+[R1225](results/R1225-the-second-inert-heegner-quotient-and-the-exponent-of-the-whole-primary-group.md)给固定389a1:y²+y=x³+x²−2x、K=Q(√−7)，实际Bℓ∈V/Δ²V，V=kerN⊂E(K[ℓ])/tors，Δ=σ−1。若p^a∥ℓ+1、b=v_p ordBℓ>0，则p^(a−b)Sha[p∞]=0。已逐条核Darmon发表Theorem3.15及p-parity，不需aℓ、ordinary或p分裂。剩余是实际ordBℓ素支撑无限。
 
-[R1225](results/R1225-the-second-inert-heegner-quotient-and-the-exponent-of-the-whole-primary-group.md)另给固定389a1:y²+y=x³+x²−2x、K=Q(√−7)，每个允许惰性ℓ的实际类Bℓ∈V/(σ−1)²V，V=kerN⊂E(K[ℓ])/tors。若p^a∥ℓ+1、b=v_p ordBℓ>0，则p^(a−b)Sha[p∞]=0。Darmon已发表Theorem3.15原文及p-parity逐条核；不需aℓ、ordinary或p分裂。须证明实际ordBℓ的素支撑无限；旧受限二阶/fourth tensor测试不重做。
+## 最新原E17完整入口：R1228
 
-## 已推结果和原始非零输入
-
-R1215–R1221均已登记完整证明：SS留数全零/proper推前、整坐标读数、一次7邻全rankzero、两步37消一阶、实际Omega两位、全尾界、μ6与固定2/3扭读5/11/17位。它们仍用实际[β^m−1]φ；无穷p上v_p(M0,p)<5未证。
-
-[R1222](results/R1222-injective-reflected-unit-moments-and-the-original-marked-derivative.md)、[R1223](results/R1223-five-independent-reflected-moments-of-the-original-degree-thirty-four-source.md)：原degree17三维和degree34五维H5的全深负一单位矩在Qbar上线性单射。真实finite Schwartz、同位Katz极限、共同周期、一个稠密点的AST已付；R1223含五个严格simple zeros，并将两结论扩到所有好split p>7。原S通过的真实辅助标记导数非零，但其值仍可为零。
-
-[五个同时真标记](notes/2026-12-07-five-independent-marked-directions-through-the-original-derivative.md)用q0=1/x及四个1/(X−α)，梯度为五个独立负权矩；原J=0时零超曲面光滑，无非零Qbar切向。需要原算术强制的真实零曲线，现未有。
-
-[R1224](results/R1224-simultaneous-positive-weight-nonvanishing-outside-a-sparse-prime-set.md)：O((log log x)²)异常外全部正s≡1 mod(p−1)同时非零，Oε((log x)^(1+ε))异常外全部正(s,p−1)=1同时非零。用原Teich共轭、固定r=13873、M=13872非零Hurwitz整数与双计数/线性筛。非零点的所有归一权导数在Qpbar上线性独立；包括s=p^n趋中心，却未给中心阶一，中心质量零使Frobenius漂移消失。
-
-[R1226](results/R1226-every-original-conditional-mean-logarithmic-trace-is-nonzero.md)：所有split p>35、每层n的原条件均值对数迹L_n超越，距log(1+p)J至少2n位；每个有限真实Bell修正仍超越，固定对数位的跨conductor联合独立。仍须无穷p各有一层v_p(L_n)<2n。degree238同core拉回差的J恒零且密度一p的所有L_n超越而落在误差内，已给严格对照。
-
-## 原J的全深公式与真实相消
-
-[兼容theta](notes/2026-12-07-one-compatible-algebraic-theta-system-and-a-fixed-function-for-the-actual-generic-kernel.md)给真实division field唯一Θ(Q)^p=b/Dr_b(Q)、跨层norm与权高有界。[单轨公式](notes/2026-12-07-the-original-whole-derivative-as-one-etale-orbit-of-logarithms-and-higher-moments.md)在L=K(E[b])，b=barπ，定义实际M、Z、Bell中心矩C_n，C1=0：
+[R1228](results/R1228-the-original-source-as-two-unshifted-rank-zero-products.md)在B=1相容frame取H=σ²x、δ²=−3、γ=(7+δ)/2：
 $$
-b\log_p(1+p)J_S=\operatorname{Tr}_{L/K}M\left(\log_p(pZ)+\sum_{n\ge2}\frac{(-1)^{n-1}C_n}{nZ^n}\right).
+H(2z)\{H(\gamma z)-H(\bar\gamma z)\}=-336\delta S(z).
 $$
-v_pZ=−1，全部尾界及Ω消去已付。[水平primitive](notes/2026-12-07-a-horizontal-primitive-and-the-coleman-integral-of-the-actual-orbit-trace.md)的Borel母函数全局超越，不排孤立值代数。
+这是原S的完整截面恒等式；根独立执行CM13整数多项式和六个决定系数，均通过。两个无平移秩零来源取代原十三挠点两轨余数。普通变换对所有native好split p>13成立，两个线性形式各保自己的unit mask，输入u,v无需各自为unit。
 
-[同一固定g](notes/2026-12-07-one-fixed-division-differential-on-infinitely-many-split-primes-for-the-actual-trace.md)由线性筛与17候选对无穷split p≡7 mod36可用。取零迹解(σ_g^-1−1)H=M、A_g=g^-2 Dlog(S(gz)/S(z)^{g²})，有
+令F_p(d)=∫1_(u+dv unit)log_p(u+dv)dν_H(u)dν_H(v)，a=γ/2、a′=barγ/2，m=m_p(a)=m_p(a′)。交换u,v给F(d)−F(d⁻¹)=m(d)log d。实际R=H(γz)/H(barγz)∈K(E1)×，除子为24+24固定挠点，T=(0,1)在消去的共同零处。固定广义Jacobian点AJ_D(T−O)的像
 $$
-b\log_p(1+p)J_S=\sum_{n\ge1}\frac{(-1)^{n-1}}n\operatorname{Tr}\frac{HA_g^n+MC_n}{Z^n},\qquad
-bJ_S\equiv\operatorname{Tr}\frac{HA_g}{pZ}\pmod p.
+R(T)=\omega^2\gamma/\bar\gamma,\qquad \log_pR(T)\ne0.
 $$
-S的core用全部好split p，无68-ray要求。全深residue在固定2/3/7/g集合，H和原点域仍随p；指定全迹的无穷p非零未付。
+完整原门恰
+$$
+-336\delta L_p(S)=\tfrac12m\log_pR(T)+\tfrac12E_p,
+\quad E_p=F(a)+F(a^{-1})-F(a′)-F((a′)^{-1}).
+$$
+强split ray上m=1−barπ⁻¹≠0；仍须无穷p证明E_p≠−m logR(T)。固定非零对数不能替代全和。p=13873既有实际校准显示even余数非零；不扩可有可无扫描。
 
-[深相消壳](notes/2026-12-07-the-deep-cancellation-shell-at-one-fixed-two-torsion-mark.md)以F=S/t、t=−x/y，D_n=S−c^nF(z)t(b^nz)。真17-Weyl投影Π+、Π−的归一极限分别为J(S)及−ΩN(FDt)/log(1+p)≠0。负投影的17平移生成全部五维H5；正投影仍保9/17原移动极。288个非零17标记导数各非零且16J(S)=ΣJ(U_TS)，总质量严格零，不能把逐项非零相加为非零。
+[原degree17旋转母源](notes/2026-12-07-the-degree-seventeen-rotation-of-two-rank-zero-theta-sections.md)的1+16矩阵给V⊗V−336(S⊗U+U⊗S)，真Mγ反对称读取保两条13扭轨；4+13矩阵导出R1228，消去这些平移。逆卷积S/H(2z)的首导数已知非零，但其degree26 native角色不等于原17角色。合法degree34m²族d=(17m²−13)/4可局部趋逆卷积；完整[m]return含全部E[m]窗口，固定17层提取不能删除新增m²−1项。真正Π_S回归仍是一维a_mS，整个测度极限若存在仍在此线内。
 
-[真正返回微分的Mellin伴随](notes/2026-12-07-the-exact-mellin-adjoint-of-the-returning-five-dimensional-differential.md)保所有边界和例外盘；虽然Π+L(zS/t)=S，正伴随仍留原双单位generic积分。t-cylinder自Fourier、全部Kronecker germ和固定rational核已付；与负矩边界相消仍待控制。
+## 已付非零输入与准确缺口
 
-## 全纯辅助返回与其它支线
+[R1222](results/R1222-injective-reflected-unit-moments-and-the-original-marked-derivative.md)、[R1223](results/R1223-five-independent-reflected-moments-of-the-original-degree-thirty-four-source.md)：所有好split p>7，原17度三维和34度五维H5负一单位矩在Qbar上线性单射；真实Schwartz、Katz平方共同周期和AST已付。五条真实标记通过原S，梯度独立；原值仍可能为零。
 
-[全纯二维源](notes/2026-12-07-holomorphic-markings-and-the-exact-single-prime-43-return.md)由六sigma正交d给V34⊗V_D。D4源的43返回A²+34B²=M²，old投影严格为M^-1S(Mz)，无移动极。[完整四项与局部符号](notes/2026-12-07-the-auxiliary-torus-signs-and-the-even-negative-second-moment.md)：
-F(z,w)=Sσ(w)^4[x(w)²+x(z)x(w)+34/x(z)+2y(z)y(w)/(δx(z))]。
-一阶在辅助局部奇角色，整个p-power角投影杀掉。偶二阶为−2Ω²/log(1+p)·N_{−2}(xS)，其非零未付。变ℓ可独立控制p^N∣ℓ−1与标记距离，但不能解除奇符号。辅7双奇的新rankone供体正在付真实局部回归，仍不能删除其它偶角/深7角色。
+[R1224](results/R1224-simultaneous-positive-weight-nonvanishing-outside-a-sparse-prime-set.md)：O((log log x)²)异常外所有正s≡1 mod(p−1)非零，Oε((log x)^(1+ε))异常外所有(s,p−1)=1正权非零。s=p^n趋中心却不控制中心阶；原质量零使Frobenius漂移消失。
 
-[任意度meromorphic返回](notes/2026-12-07-an-arbitrary-degree-hecke-return-and-its-four-reflected-logarithmic-differences.md)完整old项、四个反射差和二阶原J标记已付；非原余项并非纯Gm。
+[R1226](results/R1226-every-original-conditional-mean-logarithmic-trace-is-nonzero.md)：split p>35所有层实际L_n及每个有限Bell修正超越，log(1+p)J−L_n∈p^(2n)O，固定对数位的跨conductor联合独立。须无穷p各有n使v_pL_n<2n。degree238同core拉回差J恒零且密度一p全部L_n超越而在误差内，故定性独立不足。
 
-非CM双2同源和[−47/level11固定rank2](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)保Ota全主部门。全部Farey/divisor卷积精确为同一level11新形式乘原标量；任意深端部可指定但中段未匹配。旧48扭点、三monomial、native Cartier及全部cone均在results/open，不重做已排裸log比较。
+原单étale轨、兼容theta、Bell全尾、固定g代数迹与首位bJ≡Tr(HA_g/(pZ)) modp，全部公式及精度在上面归档和open。固定g对无穷p可用、residues固定2/3/7/g，不代表原加权全迹非零。深壳Π−已知非零而Π+保原移动极；288个17标记各非零但16J为其总和。完整Mellin伴随保原generic积分；不能去掉它。
 
-## 同步、读点与核算回执
+## 真普通quaternionic入口及新三元组
 
-最新**实际**部分稀疏clone/pull：2026-12-07 02:52:58 UTC，[run47738541855](https://github.com/Rogerhu12/math-research-public/actions/runs/47738541855)/job146364169219，HEAD=5f0eab4ce2538c3a5b18cefccc704e263fab63bf。请求da1fae503a964d345efe69b84ff80189e102fda6；从已读025e9e66b8f4ed9c2e74cbf69834312bef5c1d3d的两README diff空，根又按实际HEAD核同blob，已照全部规则。根/题blob仍b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。此前真实pull01:09:56、01:57:58均成功；完整回执在log及交接归档。下次实际pull不晚于03:52 UTC，reviewed_commit用5f0eab4ce2538c3a5b18cefccc704e263fab63bf。最新.git65MB、本题76MB、工作树干净。
+[degree14真single-ordinary period](notes/2026-12-07-a-single-ordinary-quaternionic-period-for-the-degree-fourteen-source.md)保原两条7 spherical投影、dyadic sign、13原角、全部ordinary Gauss/α因子；强split ray上
+$$
+\Theta^+_{\rm ord}(\eta\xi)=c_p\,\xi(17)^{-1}M_S(\xi)M_H(\xi^{-1}),
+\quad c_p\ne0.
+$$
+中心导数是非零因子乘原J，无独立非零定理。[dual及六个7邻](notes/2026-12-07-the-dual-ordinary-toric-test-and-the-six-individual-neighbors-at-seven.md)只是同原Π的解析单位倍；真近剪切torus平均为分层1,−1/(p−1),0，不能忽略后搬入H5负矩。
 
-私QUEUE于01:38 UTC核仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取47d8ec01042fda384927f147e40dc948e2c63b32。私根blob f91824ac60d4bc6180e9920d249caacfde83f714。02:54本地exec重试仍unavailable；远端git不表示本地恢复。API按最新main/expected-sha重建到推成功；最近02:22–02:29限流已统一退避恢复。
+[common sextic retwists](notes/2026-12-07-common-sextic-twists-with-two-independent-points-and-fixed-local-characters.md)给两固定曲线同时rank≥2且可保有限局部角色；原两7完整权分支却恒有反号全局Hecke关系，retwist不改变它。
 
-原p=13873：sigma双递推run47713237104成功J=603、I_gen=7238；独立最终étale quotient run47724398208/job146319189013在00:44:37成功，10023+5056=1206=2·603，源/stdout散列在固定g稿§5。无需重复同p校准。新增workflow只限该脚本、题外变更已入本题log。15篇notes公式规范6648e601已推。
+[固定四因子CM tensor](notes/2026-12-07-one-fixed-four-factor-cm-tensor-and-its-irregular-weight-one-branches.md)真正换全局三元组，四因子为E17^j，j=1,2,4,5，rank=(2,1,1,0)。两个rank1圆分一阶非零，乘积t²u²系数仍为非零因子乘J²。weight1各Λ分支只胶常数，不能强加跨分支导数相等；DLR同两有理点的adjoint wedge为零，不等于R1227混合高度。
 
-R1226=cd97270e1206a586f2d649844cdd11eb4097d01b；R1227=516911b0dc3799f2523f8fc2756b87fa1b9ae9e4。
+## Heegner当前输入
 
-最近此前正式结果提交：R1223=0748b62c841d41ab19039fe0902d8871bfaacf44；R1224=973bb3a50aeb450c0f8ac74971f81c4b36c706f3；R1225=3c570555e2f2758c707b11822b8c6dc30ed18f8b。继续原中心或实际Heegner素支撑，不以本交接停止。
+[原全局互反和observer](notes/2026-12-07-global-reciprocity-for-the-moving-heegner-division-point-on-389a1.md)取w=min(a,p-divisibility(W))、X=W/p^w，barX阶p^s；实际descended D₂ cocycle ξ及固定负点类η满足p^sξ=kη。若d_k=min(w,v_pk)，准确
+$$
+b=a-d_k+s.
+$$
+选惯性observer r，C_r(T)=a_r/p^w·F_rT−(r+1)/p^w·T；实际C_r(U)/C_r(P_−)的全部取值恰{z:p^sz=k}，每值同相对密度。两个不同实际observer比值充分且等价于s>0的存在；尚未付原B的无穷p支持。
+
+[原第一ramified jet](notes/2026-12-07-moving-reduction-and-the-first-ramified-heegner-jet-on-389a1.md)给原φ在两个固定CM点étale及vℓt(Y),vℓt(W),vℓt(U)=1；纯局部除点仍不能选全局支。
+[cofinite CM jets](notes/2026-12-07-cofinite-cm-taylor-nonvanishing-and-the-varying-divisors-of-the-389a1-orbit.md)由Pila+固定普通r的Katz measure得c_m最终全非零、h(c_m)=O(m logm)，使R149的大p、m=(ℓ+1)/p<x^.333原C_m迹在密度零异常外首jet准确m。还未付Δ² primitive。
+[原height spectrum](notes/2026-12-07-native-hecke-height-correlations-in-the-389a1-heegner-orbit.md)给连续密度w_r(z)=(r−1)((r+1)²−a_r²)/((r+1)|r−a_rz+z²|²)，w₂(1)=1/15，故不能把原Δ⁻²除点高度强压到零。固定7双迹高度比3/4。该三篇新研究稿见原证明，正式新增门仍以R1225为准。
+
+## 同步、读点与提交
+
+最新实际部分稀疏clone/pull：2026-12-07 03:42:02 UTC，[run47744158238](https://github.com/Rogerhu12/math-research-public/actions/runs/47744158238)/job146382004848，HEAD=b34b8bc23309cb9e17e9ab7d24eccba8047f9423。请求亦此SHA；从5f0eab4ce2538c3a5b18cefccc704e263fab63bf的两README diff空，根又按实际HEAD核同blob：根b9484a599d60e395cafa7258690df32bca330fc2 / 题b886e004cde6a04de19351954aca986d939db3bb。已照全部规则。下次实际pull不晚于04:42 UTC，reviewed_commit用b34b8bc23309cb9e17e9ab7d24eccba8047f9423。.git65MB、本题76MB、工作树干净；所有旧回执在log/归档。
+
+私QUEUE于03:32:51 UTC核仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取47d8ec01042fda384927f147e40dc948e2c63b32。03:53本地exec重试仍unavailable；远端git成功不代表本地恢复。API用最新main/expected-sha重建到推成功，保所有其它课题并发写入；限流协调退避。
+
+原13873双递推J=603、Igen=7238；最终étale quotient run47724398208/job146319189013的10023+5056=1206=2·603已核，源/stdout散列见固定g稿§5。无需重做。同一workflow新增题外变更均在本题log。
+
+正式提交：R1226=cd97270e1206a586f2d649844cdd11eb4097d01b；R1227=516911b0dc3799f2523f8fc2756b87fa1b9ae9e4；R1228=3c21ce80e69f752ccabf595b7db6827e803cc423。继续证明原中心不抵消或实际Heegner素支撑；交接不作为停止点。

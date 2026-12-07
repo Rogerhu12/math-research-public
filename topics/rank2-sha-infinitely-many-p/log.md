@@ -302,3 +302,9 @@
 ### 2026-12-07 04:00 UTC — R1228：原源的完整无平移秩零卷积
 
 根独立重算整数多项式和六个决定系数，全通过；正式登记原 $H(2z)(H(\gamma z)-H(\bar\gamma z))=-336\delta S$。普通全深公式保两个独立unit masks、原非单位输入、相容B=1/17 formal frame。固定 $J_D$ 点的像 $R(T)=\omega^2\gamma/\bar\gamma$ 给已付非零反演奇log，完整反演偶差仍保留。R1227将完整不抵消准确接到整个通常Sha主部有限，尚未给无穷p不抵消。本地exec在03:53 UTC重试仍不可用；精确计算在可用V8内实际执行，未把远端git成功写成本地恢复。
+
+### 2026-12-07 04:10 UTC — 续进读点、实际pull及最新原始输入
+
+实际只读Actions run47744158238/job146382004848于03:42:02 UTC完成匿名blob:none稀疏clone、fetch旧读点、pull main，实际HEAD=b34b8bc23309cb9e17e9ab7d24eccba8047f9423。从5f0eab4ce2538c3a5b18cefccc704e263fab63bf的根/题README diff为空，根按实际HEAD复核blob仍b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb；已读提交号写HANDOFF。工作树干净、.git65MB、本题76MB。下次实际pull不晚于04:42 UTC。私QUEUE03:32:51 UTC复核原会话进行中；本地exec03:53重试仍unavailable，继续可用连接器、V8和已授权远端git。
+
+逐字归档R1227版HANDOFF，新的小于10KB页保原两通常Sha门及R1228。open/GAPS/results登记degree14真ordinary式、新rank(2,1,1,0)固定triple、原Heegner全局互反/cofinite jets/height谱和二阶水平mark，以及固定torsion提取不可省略完整同源迹的界限。已有原精确算术门不改；新几何或辅助primitive均不写成无穷p主群结论。R1228已单独推3c21ce80e69f752ccabf595b7db6827e803cc423；继续原非抵消与实际Bℓ素支撑。

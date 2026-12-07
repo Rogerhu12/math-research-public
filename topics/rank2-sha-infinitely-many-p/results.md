@@ -50,6 +50,19 @@
 
 - [原六sigma源的两个无平移秩零乘积](notes/2026-12-07-the-original-six-sigma-source-as-a-difference-of-two-unshifted-rank-zero-products.md)：R1228的原推导及固定广义Jacobian项；两独立精确证书已核。
 
+- [degree14的单ordinary真toric period及全部Gauss/α归一](notes/2026-12-07-a-single-ordinary-quaternionic-period-for-the-degree-fourteen-source.md)。
+- [dual原period和六个真实7-neighbor，均保原导数](notes/2026-12-07-the-dual-ordinary-toric-test-and-the-six-individual-neighbors-at-seven.md)。
+- [1+16完整rankzero母源和两条13扭轨；新4+13母源见R1228](notes/2026-12-07-the-degree-seventeen-rotation-of-two-rank-zero-theta-sections.md)。
+- [实际二阶Heegner类的全局互反、精确b和全部observer比值](notes/2026-12-07-global-reciprocity-for-the-moving-heegner-division-point-on-389a1.md)。
+- [原389a1两CM点étale及移动ramified第一jet](notes/2026-12-07-moving-reduction-and-the-first-ramified-heegner-jet-on-389a1.md)。
+- [cofinite CM Taylor非零及原C_m迹的变动除子](notes/2026-12-07-cofinite-cm-taylor-nonvanishing-and-the-varying-divisors-of-the-389a1-orbit.md)。
+- [原轨Hecke高度相关与连续谱](notes/2026-12-07-native-hecke-height-correlations-in-the-389a1-heegner-orbit.md)。
+- [原水平二阶mark在prime-to-p总迹前的primitive输入](notes/2026-12-07-the-fixed-horizontal-second-heegner-mark-before-the-prime-to-p-trace.md)。
+- [两固定sextic曲线同时rank至少二并保持指定有限局部角色](notes/2026-12-07-common-sextic-twists-with-two-independent-points-and-fixed-local-characters.md)。
+- [新固定rank(2,1,1,0)四因子tensor及真实weight1分支](notes/2026-12-07-one-fixed-four-factor-cm-tensor-and-its-irregular-weight-one-branches.md)。
+- [原degree34固定代数源在完整九个有限prime角上的质量](notes/2026-12-07-the-fixed-algebraic-sources-in-the-degree-34-invariant-space-detected-on-prime-rays.md)。
+- [固定17窗口Teich提取与不得省略的完整[m]回归](notes/2026-12-07-finite-torsion-window-interpolation-and-the-full-degree-return.md)。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）

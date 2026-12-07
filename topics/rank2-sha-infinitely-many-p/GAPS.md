@@ -4,6 +4,33 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 原源的无平移秩零卷积（R1228）及新输入
+
+[R1228](results/R1228-the-original-source-as-two-unshifted-rank-zero-products.md)已在原 $B=1$ 相容frame完整证明
+$
+H(2z)\{H(\gamma z)-H(\bar\gamma z)\}=-336\delta S(z),
+\qquad H=\sigma^2x,\quad\gamma=(7+\delta)/2.
+$
+两种独立精确证书已执行；这是原S，非同次数候选。普通变换保各自的两个unit mask，输入u,v不必各自为单位，对native好split p>13成立。令 $a=\gamma/2$、$a'=\bar\gamma/2$，$F_p(d)=\int 1_{u+dv\ {\rm unit}}\log_p(u+dv)d\nu_H^2$。原零质量使 $m_p(a)=m_p(a')=m$；交换u,v给反演公式。固定广义Jacobian点 $T-O$（$T=(0,1)$）的实际像为
+$
+R(T)=\omega^2\gamma/\bar\gamma,\qquad \log_p R(T)\ne0.
+$
+完整原门是
+$
+-336\delta L_p(S)=\tfrac12m\log_pR(T)+\tfrac12 E_p,\qquad
+E_p=F_p(a)+F_p(a^{-1})-F_p(a')-F_p((a')^{-1}).
+$
+强split ray上 $m=1-\bar\pi^{-1}\ne0$。**现在的充分且必要命题**仍是无穷p上 $E_p\ne-m\log_pR(T)$；这个完整不抵消才经R1227给整个通常Sha主部有限。已知固定奇log不能替代全和，even项实际非零也不排全抵消。
+
+[固定有限torsion窗口与全degree回归](notes/2026-12-07-finite-torsion-window-interpolation-and-the-full-degree-return.md)区分已成功的固定17层Teich线性提取和完整回归。$S/H(2z)$ 的已知非零首导数属于degree26；合法 $d=(17m^2-13)/4$ 族虽可在O趋逆卷积，真实 $[m]$ 回归还取全部 $E[m]$ 窗口，不能删新增 $m^2-1$ 项。原 $\Pi_S$ 回归恒在一维S线上，整个测度的极限若存在仍在此线内；须为指定中央导数单独控制完整余项。
+
+[degree14 single-ordinary period](notes/2026-12-07-a-single-ordinary-quaternionic-period-for-the-degree-fourteen-source.md)保两7 spherical算子、dyadic符号、原13角、Gauss与α因子，强ray上的真公式为 $\Theta^+_{\rm ord}(\eta\xi)=c_p\xi(17)^{-1}M_S(\xi)M_H(\xi^{-1})$。它的导数等于非零因子乘原J；[dual及六邻](notes/2026-12-07-the-dual-ordinary-toric-test-and-the-six-individual-neighbors-at-seven.md)仍是同原表示的单位倍，未带来独立非零。真实近剪切torus平均不能忽略。
+
+[固定四因子三元组](notes/2026-12-07-one-fixed-four-factor-cm-tensor-and-its-irregular-weight-one-branches.md)真正换全局输入，rank模式为(2,1,1,0)；两个rank1因子圆分一阶非零，但完整 $t^2u^2$ 仍读非零因子乘J²。各weight1分支只胶常数；[共同sextic扭](notes/2026-12-07-common-sextic-twists-with-two-independent-points-and-fixed-local-characters.md)可制造rank≥2并保有限局部角色，却不改变原两7完整分支的反号关系。
+
+Heegner支线的[全局互反与真实observer](notes/2026-12-07-global-reciprocity-for-the-moving-heegner-division-point-on-389a1.md)得到 $b=a-d_k+s$：$w=\min(a,v_p W)$、$\bar X$ 阶$p^s$、$p^s\xi=k\eta$、$d_k=\min(w,v_pk)$。全部真实observer比值恰为 $\{z:p^sz=k\}$。须使此原k或s在无穷p触发b>0；任意观察点可供非零不等于原比值不同。
+[cofinite CM jets](notes/2026-12-07-cofinite-cm-taylor-nonvanishing-and-the-varying-divisors-of-the-389a1-orbit.md)强化原 $C_m$ 总迹首jet和全大m非零，仍未证Δ² primitive；[原height spectrum](notes/2026-12-07-native-hecke-height-correlations-in-the-389a1-heegner-orbit.md)有 $w_2(1)=1/15>0$，不支持将原Δ逆点高度压到零。[原二阶水平mark](notes/2026-12-07-the-fixed-horizontal-second-heegner-mark-before-the-prime-to-p-trace.md)以完整退化Gram和Ihara给固定p、充分大ℓ的未平均D₂ primitive，真实 $C_m$ 平均和Lucas闭轨的尺寸条件仍需付出；这不是R1225中Bℓ的无穷p正性。
+
 ## 原条件均值与已补足的算术逆箭头（R1226–R1227）
 
 [R1227](results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)新证明：对每个 $p>7$、$p\equiv1\pmod3$，原 $J_p=G'_p(0)\ne0$ 当且仅当整个通常 $\Sha(E_{17}/\mathbf Q)[p^\infty]$ 有限。固定两独立点的混合反圆分高度经广义 Jacobian/AST 无条件非零；在 Sha 有限的假设下，Perrin–Riou 的通常 Selmer 首项与原 Katz 平方使 $\operatorname{ord}_0G_p=1$。这是真正新增的逆箭头；此前只从 R295 阶不等式不能推出逆命题的更正仍正确。在 R1214 原适用范围内，完整 $\Omega_p$ dagger exact 因而也等价于通常主部无限；有限位近似为零没有这个含义。clean pair 的实际 $\kappa$ 与原 J 的非零素数集合一致，尚无比例常数。
