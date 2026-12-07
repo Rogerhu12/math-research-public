@@ -1,0 +1,78 @@
+name: Whole positive pair with every density mode
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/visible-larger-6b811939-full-density.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  full-density:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 0
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/full-density"
+          git pull --rebase origin main
+          git diff 6ae2bd73d24f943fb2db1c40e2fa8aa367f84c47 HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/full-density/rules.diff"
+          git rev-parse HEAD | tee "$RUNNER_TEMP/full-density/actual-read-commit.txt"
+          test ! -s "$RUNNER_TEMP/full-density/rules.diff"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Authenticate every physical source
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          bindings={
+            "macro_positive_pair.py":"dea9ab39fbe9cc8d73afa68051eae3e4a6aa8fa8",
+            "r371_true_hard_shoulder.py":"ed14f0420e3361a5e22bacf6df8387ba9f8e3f37",
+            "r1386_inverse_ports.py":"34a93dca4d43f91c3fe59491443b8c627ba62995",
+            "r1385_positive_multi.py":"1ea045c6bd17945236d8d3c3805659dc5287ace3",
+            "r1386_new_gate.py":"02668cc6db416f9fd58865d0452847b481af2e94",
+            "r1386_cap_attach.py":"dff9554444de1035312b0cf81f13a55408f97500",
+            "angle_metric.py":"6dbf2d24464d5e4daa85dffb6a31907bdee0caba"}
+          for path,sha in bindings.items():
+              b=Path(path).read_bytes()
+              assert hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()==sha,path
+              print(path,len(b),hashlib.sha256(b).hexdigest())
+          b=Path("larger_macro_density_pair.py").read_bytes()
+          assert len(b)==3849 and hashlib.sha256(b).hexdigest()=="4ce765a59a7a7bba79c7c6b48ffa6efdb387158e1ebba93398efaf59a0c0114a"
+          PY
+      - name: Cold two-circle audit of the complete eighteen-input body
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations
+          python macro_positive_pair.py --word '[0.4929032899414582,0.498863249118227,0.9381417934734162,0.8493941225287083,0.4489537978273449,5.814440425270174,0.25564976420797814,0.02393834901413006,0.33138506568702414,0.05198342035014162,-1.0684703118961953,-0.3478123758339191,-0.7343621067579982,0.09385253497520178,0.10170964940773826,0.0142993907858792,-0.0029629430625899528,3.5453249314684996]' --nq 512 --steps 500 --j 9 --nr 13 --it 0 --audit | tee "$RUNNER_TEMP/full-density/parent-audit.jsonl"
+      - name: Continue all five positive density modes with the real common annulus
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations
+          python larger_macro_density_pair.py --word '[0.4944463013800409,0.5060001291305151,0.9362069149869611,0.8482605191653095,0.44892104815433576,5.808535521115247,0.25584959148129705,0.020321525102939594,0.33145656082944874,0.05106017883694392,-1.068325693932406,-0.3456720062174912,-0.7097375815663688,0.004685649727380015,0.005334476725658056,0.09418304280913148,0.10255707337169273,0.016079097183158753,-0.0019106948308403122,3.5463254098573063]' --nq 256 --steps 320 --j 7 --nr 9 --it 16 --out "$RUNNER_TEMP/full-density/final.npz" | tee "$RUNNER_TEMP/full-density/design.jsonl"
+          python larger_macro_density_pair.py --start "$RUNNER_TEMP/full-density/final.npz" --nq 512 --steps 640 --j 9 --nr 13 --it 0 --audit | tee "$RUNNER_TEMP/full-density/frozen-audit.jsonl"
+          sha256sum macro_positive_pair.py larger_macro_density_pair.py "$RUNNER_TEMP/full-density"/* > "$RUNNER_TEMP/full-density/identities.sha256"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-two-circle-full-density
+          path: ${{ runner.temp }}/full-density/
+          if-no-files-found: error
