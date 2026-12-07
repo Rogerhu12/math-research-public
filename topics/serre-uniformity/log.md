@@ -338,3 +338,12 @@ R2092已成功2a1eb1cdb974eee977f1f775fe19c05c9f99ea15，逐字核blob09a0b0c7e4
 root全文核R1934 Prop2(2)/§5，直接读Rouse–Zureick-Brown Th1.1/Remark1.5及两X441值、作者X441页。直接读Thorner–Zaman原Th1.1 pp1136–1137：A=〈g〉Gal(L/Z)为阿贝尔、固定域W在绝对有界次数Z内、最大单个角色导子一致多项式，精确694/521/232/367公式可合并任多真实K。此同一定理独立付两源的固定次数有效粗起步，不靠未核LMO原文。各K字符在真实兼容群上半数负，用对数平均，不假定全负同现。
 
 R2093已成功e236f4cd41a35842a52fd8ddab3acc2836156bfe，逐字核blob08dae5777a4db617b5aac2ae3bac5420279d2ade。原HANDOFF 9547字节本次逐字归档至R2093；全部旧规则、收据与候选链保留。e39b0f6无小DU线性导子稿已取blobf92d1fe9，尚待完整审；height继续一般K真二sign的小处/复端，不提前改覆盖。
+
+
+## 2026-12-07 — R2095：无小DU前提的首脱层线性导子
+
+- **R2095：首二进脱层的有效线性导子界**：[R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原K=k₂、D=|disc k₂|、U仅正三活动，R2094实际首脱层m给e=m−1。全部有理J且无DU小前提，P_k²≲DUV_e log⁵(3DUV_e)有效；高于该层的极点不付。真S₄的换位/三循环/双换位各使两四维导子指数2，保坏Euler因子，三重Stark留数与d₄ Tate估量付全最高层迹。结合全异商界得P_all²≲(6DU)^C V_e log⁵(3DUV_e)（共同商出现时）。大DU/V仍留；小DU的R2094四次界继续更强。
+
+e39b0f6/blobf92d1fe9全文根审，另全文重读R2040、R2041接口。实际换位惯性使两四维不变维2、无四循环Euler差；三循环同无差，余下未歧/双换位保持原一次陪集四循环。没有删所有坏素导致导子积损；实际Q≤H²、D_N≤H¹⁶、三重Stark有效留数与左右Gamma移线给log⁵。P小对数支用log⁵≤O(H)支付，P大支用d₄倍数和付Tate，再同一原Frob的全最高层非零迹。一般有理分母所选V_e不被R1837全极点或R2041三活动旧界包含。
+
+R2094已成功1f34df79198b083160ec5f35c6d8b7574504e8cf，blob064391cd467fb757f216618d74e985e519bafbd0，逐字核验。height新0caf03e/blobf8cc3c18完整27419字符已固定，global完整独审复端、kummer完整独审局部/去重均通过；root正在全文审，未提前登记其覆盖。

@@ -24,6 +24,10 @@ R2090首写b0bfb827于08:28:56 CAS/UNKNOWN失败，立即上述双pull；也覆�
 
 ## 最新正式结果
 
+- **R2095：首二进脱层的有效线性导子界**：[R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原K=k₂、D=|disc k₂|、U仅正三活动，R2094实际首脱层m给e=m−1。全部有理J且无DU小前提，P_k²≲DUV_e log⁵(3DUV_e)有效；高于该层的极点不付。真S₄的换位/三循环/双换位各使两四维导子指数2，保坏Euler因子，三重Stark留数与d₄ Tate估量付全最高层迹。结合全异商界得P_all²≲(6DU)^C V_e log⁵(3DUV_e)（共同商出现时）。大DU/V仍留；小DU的R2094四次界继续更强。
+
+e39b0f6/blobf92d1fe9全文根审，R2040/41全文接口复核；只删固定二三，保全部坏Euler。原首层、同一Frob及最高层量词如R2094。R2094成功1f34df79198b083160ec5f35c6d8b7574504e8cf，blob064391cd467fb757f216618d74e985e519bafbd0，逐字核验。
+
 - **R2094：原正分子四次尺度、首二进脱层及全异常深度乘积**：[R2094](results/R2094-positive-numerator-support-and-the-first-escaping-dyadic-stratum.md)。真二号k、D=|disc k|、U只计正三活动q≥5。K≠k且D≤Π_K^η时有效U≳Π_K^{4−ε}，任意分母不计入U。K=k的实际首脱层m∈{2,3,4}给真满S₄，DU≤Π_k^η时相应极点层V_(m−1)≳Π_k^{4−ε}；全部K联合亦有DU≤P_all^η⇒V16≳P_all^{4−ε}。无小前提时P_≠k≲(6DU)^C、P_all≲(6BUV16)^C均有效，V16仅保非16倍极点。小DU、变化大支撑与孤立p未全排；不得把必要增长界记成绝对完成。
 
 R2094两源1d388f10/blobbd9290f7、cae86bbe/blob404d62b全文根审；kummer独核首脱层实际S₄与精确迹。root全文核R1934，直接核RZ原Th1.1/Remark1.5及双值表/X441页。TZ原Th1.1的有界次数固定域W、最大单角色导子及694/521/232/367式亲读核对；它亦独立付固定次数粗起步，未声称亲读LMO原文。全部Tate污染及变化单位扇区均已付。
@@ -44,11 +48,9 @@ R2086：非cube K≠M全部rat Π_K²≲(D_K A)^(.5+ε)有效，A正负皆含；
 
 ## 正在审的真实输入
 
-1. global新e39b0f6bb35c713e0d51d8787f9f1ba0346c3213，
-notes/2026-12-07-the-effective-linear-conductor-at-the-first-escaping-two-adic-level.md，
-blobf92d1fe9bf05439053ffbc1fee02ce7093a59dc9，6920字符。root已取、待全文审。候选为无DU小前提的P_k²≲DUV_(m−1)log⁵，须核各坏Euler全因子与移线。尚未计覆盖。
+1. global的e39b0f6首脱层无小DU线性界已正式R2095，继续审可实际关闭原大支撑输入的新方向。
 
-2. height核一般原K的真二sign Θ=(ε_k∘Norm_K/Q)κλ。原e4惯性相消，候选实际f≈A_num^(p)P_odd，不计偶极点；二惰原三惯真sign入口及二分歧入口逐项审，与R1947去重。K=M积分后的真首槽/Gram定量尚须付。不可提前登记√D f窗。新二分歧p1mod4负号支已被R1940排，不另计。
+2. height核一般原K的真二sign Θ=(ε_k∘Norm_K/Q)κλ。原e4惯性相消，候选实际f≈A_num^(p)P_odd，不计偶极点；二惰原三惯真sign入口及二分歧入口逐项审，与R1947去重。K=M积分后的真首槽/Gram定量尚须付。完整0caf03e20f42f034db61f37fd493fd3ec98aed7e，blobf8cc3c187066817df2057198c49c76a8fea5390f，notes/2026-12-07-the-dyadic-sign-and-an-integral-numerator-bound-for-a-varying-cartan-field.md，27419字符；global/kummer已完整独审通过，root全文审进行中。不可提前登记√D f窗。新二分歧p1mod4负号支已被R1940排，不另计。
 
 3. kummer核共同K的二split与θ₂野λ₂无3。θp平时全部prime-to-p低标在p惯性平，阿贝尔标不能改缺权。Nns4/8内角色仍由三角与真det决定；不将无新增计算登记成排除。考察首脱层非阿贝尔标及真实分歧处变换，尚无正式新覆盖。
 
