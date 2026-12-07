@@ -146,3 +146,11 @@ Norm-one Galois旋转完整移槽并重排γ给 **B_m,k([λ]R)=λ B_m,k(R)**。D
 | R1102–12/R1154固定全辅射线 | 同adelic标量、交替形式、小高度单位跨p非幂 | 指定原角色与末端导数隔离后无穷非零 |
 
 已关闭且勿重做：一次七邻八曲线全rank0；两步37居中迹消原导数；任意Hecke回归仍须保old全和；双逆角改变零质量。所有新结论先完整证明并立即推送，完成前持续推进。
+
+## E. 固定秩二曲线的原立方杯积、定四元数矩及不定 Heegner 点格（R1280–R1290）
+
+取 $E=E_{-648}$，与有理秩至少二的 $E_{24}$ 有三同源。对充分大好惰素 $p$，$A=E_{-72}$、$B=E_{-8}$ 分别给固定的秩一与秩零参考。原 Rubin 商 $R=\mathscr L_E/\mathscr L_B$ 的二次项 $r_p=[t^2]R$ 能由固定纯三次域的两处 Brauer 类、任意精度有理迹以及定四元数原测试向量的未平方一阶矩读取。证明与所有归一化见 [R1284](results/R1284-the-real-cubic-cup-quotient-and-rational-character-traces-at-all-precisions.md)、[R1288](results/R1288-a-fixed-denominator-positive-integer-trace-of-the-original-first-layer.md)、[R1289](results/R1289-the-signed-quaternionic-first-moment-of-the-original-cubic-cup.md)。
+
+[R1290](results/R1290-odd-layer-heegner-derivatives-on-one-fixed-rank-one-curve.md) 把两个原有向 Heegner 点系运到同一 $A$。每个奇层 $n=2h+1$ 的真全局点格 $S_n$ 由参考 $y_{E,n}$ 生成，其迹为 $p^h S_0$。整商 $F_p$ 满足 $y_{B,n}=F_p(\gamma)y_{E,n}$、$F_p(0)=0$，且 $r_p$ 与 $F'_p(0)$ 的有向二次范数相差已知非零因子。首层参考曲线的整个通常主部为零。其余曲线的主部由各自的原类判断。
+
+**未解的横向命题。** 无穷个不同的惰素 $p$ 各有一个奇层 $n$，在 R1290 的实际群环导数读取中，$b_nP_0$ 模 $p^n$ 不为零。它等价于这些 $p$ 有 $F'_p(0)\ne0$，于是固定 $E$ 的整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。已证的参考点格自由、首层整迹为正和有限角色的几乎处处非零，都保留了这一横向一阶问题。

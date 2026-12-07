@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1289。此前原公式、执行史及完整交接逐字保存在[截至 R1288 的交接](notes/2026-12-07-handoff-through-r1288.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1290。此前原公式、执行史及完整交接逐字保存在[截至 R1289 的交接](notes/2026-12-07-handoff-through-r1289.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -38,10 +38,14 @@ R1280 给 $E_{24}$ 的三同源模型 $E_{-648}$ 与严格解析秩一曲线 $E_
 
 [完整证明](results/R1289-the-signed-quaternionic-first-moment-of-the-original-cubic-cup.md)。$A=E_{-72}$ 与 $B=E_{-8}$ 的指定 toric test 在同一个仅 $3,\infty$ 分歧的定四元数代数上。球面矩阵系数给全部局部因子，带符号范数递推给两个整幂级数 $Q_A,Q_B$、$Q_B(0)$ 是单位。取保旧角的实测试向量，$P=Q_A/Q_B=\sigma\iota P$ 且 $s^{-d}R=c_D P^2$，$c_D$ 是固定正有理数。每个研究素数若原一阶矩 $P^\prime(0)\ne0$，则原曲线的整个通常主部有限。固定有限环、正首层迹及非零 Iwasawa 函数尚未证明该一阶矩在无穷素数处非零。
 
+## R1290 同一条固定秩一曲线全部奇层的整 Heegner 点格与导数
+
+[完整证明](results/R1290-odd-layer-heegner-derivatives-on-one-fixed-rank-one-curve.md)。$B=E_{-8}$ 与 $E=E_{-648}$ 的带旧角色 Heegner 点都落在同一固定秩一曲线 $A=E_{-72}$。奇层 $n=2h+1$ 上，平凡或奇导子角色支撑的原全局饱和点格是 $\mathcal O[G_n]/J_n$ 的单生成模，由 $y_{E,n}$ 生成；首层整个 $A(K_1)$ 的 $p$ 主部 Sha 为零。兼容整商 $y_{B,n}=F(\gamma)y_{E,n}$ 满足 $F=\sigma\iota F$。实向量正规化后，$F$ 与 R1289 的 $P$ 相差固定有理比例和符号。原点格中某个整群环导数在其真模 $p^n$ 不为零，等价 $F^\prime(0)\ne0$，足以推出固定 $E$ 的整个通常主部有限。仍须无穷个不同的 $p$ 各有一个实际非零导数。
+
 ## 最近实际同步
 
-补充实际同步：2026-12-07 22:29:18 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **568d15eef68076f29f4d5c717dc249307780fe8d**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
-
-此前的逐次 pull、两个 README 的固定 blob、19:35 私 QUEUE 进行中状态及原留数勘误见[完整归档](notes/2026-12-07-handoff-through-r1288.md)。各次真实同步后至迟一小时再次实际 pull。
-
 补充实际同步：2026-12-07 22:33:45 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d082c10e62a71f8f382c321b17f86be9d04221c4**，相对568d15ee两README diff空。非快进时立即rebase重试。
+
+此前的逐次 pull、两个 README 的固定 blob、19:35 私 QUEUE 进行中状态及原留数勘误见[完整归档](notes/2026-12-07-handoff-through-r1289.md)。各次真实同步后至迟一小时再次实际 pull。
+
+补充实际同步：2026-12-07 22:36:07 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **f69fbdbaecba407c6797c00fb0b82356e0fc9482**，相对d082c10e两README diff空。非快进时立即rebase重试。
