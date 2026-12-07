@@ -1,10 +1,14 @@
 # 离完成还缺什么
 
-截至 2026-12-07 09:54 UTC，仍须构造一整个闭面在同一材料度量下的连续大幅弯曲，并在同一族上验证全管、标记位移与去标变化。新参考有完整、可复现的光滑初面和一阶必要量。现有计算尚未把这个初面推进到合格的非零相位。
+截至 2026-12-07 10:54 UTC，仍须构造一整个闭面在同一材料度量下的连续大幅弯曲，并在同一族上验证全管、标记位移与去标变化。新参考有完整、可复现的光滑初面和一阶必要量。现有计算尚未把这个初面推进到合格的非零相位。
 
 ## 闭环面上的一个标量度量条件
 
 现有一族完整光滑、同共形类、同总面积的闭环面，初径为 $3$，全时法半径 $>.362$，两标在全体刚体下的材料幅 $>.9984$。两端包围的体积不同，故去标签的像也发生了变化。把两条周期均规范成 $2\pi$，在同一等温坐标里，仍须使各时材料面积密度成为同一函数。允许初末的实际环面分别改形时，还须匹配两项共形模数；唯一剩余的坐标自由是一个全域材平移。此前强加上下镜面且四标在末态分到两条镜面纬圈的分支已由调和周期严格排除精确等距。新两标的同镜面端态仍需承担另一闭面约束：即使只有一个材料标跨到另一嵌套镜圈也迫整两纬交换，而平面法管和凸包周长严格禁止它；该结论不约束真正破镜的两个端形。三网实算的新共形基准末密度比范围 $[.113480,8.84741]$，五个自由形独立九时求解的全度量峰仍为 $3.69400$，且采样法球相穿。 [厚闭环面两镜圈定理](results/R940-a-thick-closed-torus-cannot-interchange-its-two-nested-plane-sections-even-if-only-the-endpoints-have-a-mirror.md)[完整面积保持基准](results/R940-a-complete-area-registered-genus-one-motion-has-a-third-diameter-material-displacement-and-two-free-intrinsic-metric-components.md) · [共形族的实际公式、几何预算与规范周期](results/R940-the-full-torus-harmonic-registration-and-a-conformal-closed-movie-with-two-material-marks-leave-one-scalar-density-to-match.md)
+
+另一个完整环面有宽 $.5$、绕一整个长子午圈的平材料条。每相从完整环面到这条带有长不增回缩，故带上任意两标的全闭面内距完全一致。九个完整实物有 $D_0<9.769$、全时法管 $>.98408$，两材标真实位移下界 $3.045$，体积严格改变。整闭初形与所有高阶迹都确定。弯曲的中心线四角仍有真实相位相关的横向系数 $[1+\kappa(u)y_t(s+tP/4)]^2$，两网的整度量峰约 $7.949$。[真实完整几何和回缩](results/R940-a-thick-closed-racetrack-torus-preserves-the-whole-distance-metric-on-a-wide-periodic-material-strip-through-a-macroscopic-chord-change.md) · [全时网格和六迹](https://github.com/Rogerhu12/math-research-public/actions/runs/47803937245)
+
+对一般两张闭环面，若归一期矩阵特征值在 $[.5,2]$，则 $1$ ppm 的任材料换标与一个规范平移的全域平坐标误差小于 $.000073$，并能独立约束实际面积密度的低阶傅里叶系数。上一组自由空间中心线的两标初短路 $2.00344$ 已低于其终弦 $2.83150$，且两组有限格所有规范平移均遇到某个两端路径违例。[近等距的全材规范](results/R940-every-nearly-isometric-marking-of-two-closed-tori-is-uniformly-close-to-one-canonical-period-translation.md) · [整组真实路径核](https://github.com/Rogerhu12/math-research-public/actions/runs/47802445260)
 
 ## 当前的完整初面与真实运动检验
 
@@ -12,7 +16,7 @@
 
 另一种设计把整盘释放，只固定八条真实标记轨道，同时让闭初形决定共同度量。解析熵参考的局部世界坐标基在 5008 个真实位置上能精确消去八标位置。原整时测试 47774994308 在相位 $.05$ 的独立度量误差为 $.1486$、曲率峰 $2.19$；到 $\pi/4$ 为 $2.7875$ 和 $2124$。当前分支改由已有厚几何出发，初形与等距首速联动后仍须检验完整非线性时间段。该八标问题与上一个严保上盘的参考有不同约束。
 
-Enneper 的两个较宽侧翼已有严格连续硬源。$q=1.075$ 的相对光滑完整初体有法管 $>.4299$、$D_0<4.28508$；$q=1.10$ 的独立物体有法管 $>.4449$、$D_0<4.426511$。对第一物的完整连续硬盘，现已证明任何一对硬标的真初内距至少为所有相位 $0\le t\le .60$ 的对应裸弦；终端全刚体材料幅 $>1.305029916$。这仍留下自由帽的共同度量。第二物的 541 标与实际缩短路径有限检验在 $.65$ 未发现违例，在 $.70$ 有违例。[连续硬盘长度证书](https://github.com/Rogerhu12/math-research-public/actions/runs/47792693965)另一个与之区分的 $q=1.075$、熵宽 $.0001$ 的完整解析初面有严格法管 $>.435189$、$D_0<4.28717$。八个真实初足的注册误差 $<2\cdot10^{-9}$，预设终标的全刚体材料幅 $>1.3047019$。放开初形取七次实步后 $.05$ 时的整面度量误差仍为 $.2471$；在原证明的解析初面上逐时改速，五次实步到 $.016301875$，5008 站度量误差 $.0873743$。没有获得同一闭面度量的达标运动。[连续硬初体](https://github.com/Rogerhu12/math-research-public/actions/runs/47778729500) · [宽熵初面、八个真足和两种完整延拓](results/R940-eight-true-material-stations-on-the-broadened-analytic-Enneper-reference-retain-the-full-motion-budget-at-entropy-width-one-ten-thousandth.md) · [非实盘的整初形一二阶消元](notes/2026-12-07-choosing-an-entire-initial-metric-after-eliminating-its-marked-material-velocity.md)
+Enneper 的两个较宽侧翼已有严格连续硬源。$q=1.075$ 的相对光滑完整初体有法管 $>.4299$、$D_0<4.28508$；$q=1.10$ 的独立物体有法管 $>.4449$、$D_0<4.426511$。对第一物的完整连续硬盘，现已证明任何一对硬标的真初内距至少为所有相位 $0\le t\le .60$ 的对应裸弦；终端全刚体材料幅 $>1.305029916$。随后，一个真实自由材标的两条内路上球与一条应用法管的下弦球已在原固定光滑初度量上排除指定整硬盘的 $.59$ 至 $.61$ 运动；仅锁八标的熵参考和改变初度量的分支应另行检验。第二物的 541 标与实际缩短路径有限检验在 $.65$ 未发现违例，在 $.70$ 有违例。[连续硬盘长度证书](https://github.com/Rogerhu12/math-research-public/actions/runs/47792693965)另一个与之区分的 $q=1.075$、熵宽 $.0001$ 的完整解析初面有严格法管 $>.435189$、$D_0<4.28717$。八个真实初足的注册误差 $<2\cdot10^{-9}$，预设终标的全刚体材料幅 $>1.3047019$。放开初形取七次实步后 $.05$ 时的整面度量误差仍为 $.2471$；在原证明的解析初面上逐时改速，五次实步到 $.016301875$，5008 站度量误差 $.0873743$。没有获得同一闭面度量的达标运动。[连续硬初体](https://github.com/Rogerhu12/math-research-public/actions/runs/47778729500) · [宽熵初面、八个真足和两种完整延拓](results/R940-eight-true-material-stations-on-the-broadened-analytic-Enneper-reference-retain-the-full-motion-budget-at-entropy-width-one-ten-thousandth.md) · [非实盘的整初形一二阶消元](notes/2026-12-07-choosing-an-entire-initial-metric-after-eliminating-its-marked-material-velocity.md)
 
 ## 已知完整族与缩放检验
 
