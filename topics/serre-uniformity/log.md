@@ -214,3 +214,12 @@ height1165e779新a=0及指定反向素积全文已读；root直接重读R2052 II
 
 2026-12-07 07:16:00 UTC公库实际git pull --rebase成功HEAD95324ef44aeec3d74ccf3c38da60f4fd5f919bb5，07:16:08私库成功HEAD5077be70aaee709208d71f16dcf42af1a7a7963e；既有只读run47758374113新job146465309557，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:16 UTC。
 R2083初建64aa0c1f26f69a3ee34df1cb751fd5eeab28d26c在07:15:33 CAS报GraphQL错误，立刻启动新真实双pull并读完整新日志。新main的HANDOFF须逐字核仍R2082后才重建树；不强推，不丢其它课题并发提交。
+
+
+## 2026-12-07 — R2084：全部二位校准与真反向素的可读条件
+
+- **R2084：二处未定因子全消与原反向分子的二次测试**：[R2084](results/R2084-the-exact-dyadic-character-and-directed-quadratic-numerator-tests.md)。任意原K=M、p11mod24、全部有理J，R2052 II的未定位a恒0，ξ平方类精确为3^c|X|且s_T=−(sgn(X)n/p)，不需三进条件。另若原J在Q₃为cube且三处几何惯性无3，则两个实际Ω±在3同时平；原反向活动分子积P_rev满足全有理P_pole P_rev≥p^{3/4−o}、整数P_rev≥p^{1−o}。p23反向素必(q/p)=+；p11整数按[X]₃=±3分别必(q/p)=(3/q)或+，全无未知bit或B=odd(J−1728)上界。v4/δ−平方分母旧Hilbert空支不重计。
+
+1165e779全文根审，kummer独审。R2052 II全节Hilbert(3,d)=1及s_T、III4参考A₁真tame3好化、IV普通反向标架、V同一p与惰素辛号、VI三进Frob/三cycle冲突均直接核读。root另直接核FK Th1(i)及此前已核的Prop6/Table5两C₄行；二处ξ分歧⇔v₂d奇⇔e₂4⇔v₂Δ奇⇔v₂X奇给a=0，未把单位二分歧忽略。两个满Ω的三处平包含均匀子值，一前一后真导子由同一个γ和j固定。p23/11的分裂q测试分别由z^{(p+1)/2}为1/ξ(q)，惰q与固定s_T共同给；原正负J、p|J和一般分母均保。δ−的v4平方分母旧Hilbert空支不登记。
+
+R2083已成功0f24fef2c932d22651f66a23c4d04da932900bb7，正文逐字核blob5f5a5e1fa172d43678f3d7ea4b60f30adfae13b3；初次CAS后即07:16双实pull恢复记录见上。仍在证明的偶4初消大B算术分量，以及双野2,p相关尖点型的量子递推，未作为已排窗口；global继续全部三号的Burgess乘积分离和原深度比较。

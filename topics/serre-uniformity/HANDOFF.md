@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**尚未完成：全部
 
 ## 最新正式结论
 
+- **R2084：二处未定因子全消与原反向分子的二次测试**：[R2084](results/R2084-the-exact-dyadic-character-and-directed-quadratic-numerator-tests.md)。任意原K=M、p11mod24、全部有理J，R2052 II的未定位a恒0，ξ平方类精确为3^c|X|且s_T=−(sgn(X)n/p)，不需三进条件。另若原J在Q₃为cube且三处几何惯性无3，则两个实际Ω±在3同时平；原反向活动分子积P_rev满足全有理P_pole P_rev≥p^{3/4−o}、整数P_rev≥p^{1−o}。p23反向素必(q/p)=+；p11整数按[X]₃=±3分别必(q/p)=(3/q)或+，全无未知bit或B=odd(J−1728)上界。v4/δ−平方分母旧Hilbert空支不重计。
+
+- **R2083已推**0f24fef2c932d22651f66a23c4d04da932900bb7，逐字核blob5f5a5e1fa172d43678f3d7ea4b60f30adfae13b3；初次CAS后07:16实际双pull恢复成功才重推。
+
 - **R2083：变化同商原分子的指定方向子积**：[R2083](results/R2083-a-directed-numerator-product-for-the-varying-common-two-division-field.md)。原K=k₂、2惰且θ₂与原p三旋转在2皆野，固定在2相消的Ω=θρ^j。设A*为正v_qJ非3倍中在此选定方向不相消的q≥5,q≠p之积，则fΩ=3^a A*且a有绝对界。已整D^{5/4}A*>p^{1−ε}；任分母A*>min(p^{3/4−ε}/√D,p^{1−ε}/D^{5/4})。另一方向的素积可任意大；同Ω的变化域Gram、联合Hecke/deck整格和反射消挠付复尖。补R2079实际fΩ只迫整的接口，不重复裸f₂窗口。
 
 - **R2082已推**17727b1afd20e6f0d6addeea1c1cc5a645c755ef，逐字核blob9873af1eb65ca02687d03838c4b9bf9c93b4ed21。统一模8表的若干原局部空行不重计；u23任分母输入的实际新排除保留。
@@ -37,10 +41,12 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**尚未完成：全部
 
 1. **R2082正式**：1d5a12e5与20fa6e2b合并完整原六级/双反/消费者。root全文独审且重读R1927/R1940/R15；真S近平方整性，p1mod4消分母与D_K四次界、任分母u23族；全p保r与p剥离。下一先登记6e32指定子积，再审height1165e779。
 2. **R2083正式**：6e32d041的同二处选向A*已根及height全文核。真fΩ=3^a A*，整点D^{5/4}A*近线性、任分母两阈值min；完整联合格、变化D预算、反射消挠与全源周期已付，不能换成裸f₂。
-3. **原反向素与二处全校准**：新1165e779e8434b21251a7b3108ebb562333a8f06，notes/2026-12-07-quadratic-characters-of-the-numerator-primes-that-reverse-the-original-cubic-marking.md，root已取并全文读14278字符，R2052 II、III4、IV、V与VI接口已根直接核，待正式整合。候选a=0适用于所有K=M,p11mod24原J/分母，不需三进条件；新局部三平窗给指定二次剩余分子子积近线性。FK Th1(i)已root直接读原页；R2052全文已取按§II/III4/IV/V/VI读接口。v4平方分母δ−空支已由旧Hilbert式推出，不另计新。
+3. **R2084正式**：1165e779全文根及kummer审。a=0用于全部原K=M,p11mod24，不加三进前提；两实际Ω三平则给指定反向分子积，p23/+和p11依δ测试完全明确。FK Th1(i)、Prop6/Table5原页及R2052 II/III4/IV/V/VI接口已核。height继续偶4初×低三角消掉大B，完整全算术两分量和Nek原域仍待冻结；不预报新窗。
 4. **双野2,p裸二角**：新35b89ff665f6a5bd1b312c0499e7e6043e226629（原edb），notes/2026-12-07-the-two-ramified-cubic-places-of-the-original-bare-two-division-field.md，root已取25820字符未全文。候选D^{5/6}f>p^{1/3−ε}；R2079已覆盖ρ₂含C3部分，真正新余型只θ₂、θp皆野而ρ₂平。kummer再推相关(β,κ)的Bp有限首槽，未完成不计窗。
 5. Gaussian全惯性a473d0c97993edf7637f97830066e2146dceaa33根待全文；0aec/0b0b只谱机制，旧Gaussian/二歧/整数覆盖不重计。原四旋转单位bloba89a7da5和双原三导子/野三分母3bdd5e21根已核但待去重；d2028398/0fb8bcb4 Baker、8738f3ce、cb70579a两色1728、cb00934c Lehmer待根读，详细路径在旧档。
 
 变化大K/D、大导子、一般分母、单枚孤立p、真2-new整格仍有未付量词。所有新结论先根完整审、推送，才改覆盖。global持续全题；Hexagon2612.00570固定41/43claim未独立复演，其一般Kummer输入R1062/69/70早覆盖，不能作全p完成。
 
 R2083初建64aa0c1f26f69a3ee34df1cb751fd5eeab28d26c于07:15:33 CAS报错，即时rerun上述实际双pull，完整日志核读后从新main重建，不回放失败旧树。R2080此前CAS完整记录见log与至R2080档。
+
+global新候选：三实际虚二号K,K₃,M两两异的Dirichlet四乘积对比，Burgess截断拟给最小真实四循环q≪H^{1/2+ε}及p1mod4异商全立方D_K≥Π_K^{4−ε}，待冻结/旧R13xx去重/根审；必须保删Euler成本、q≠原异常p的潜SS证据与同一degree-one好化Frob，不以候选改覆盖。

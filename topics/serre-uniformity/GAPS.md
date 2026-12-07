@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2084：二处未定因子全消与原反向分子的二次测试**：[R2084](results/R2084-the-exact-dyadic-character-and-directed-quadratic-numerator-tests.md)。任意原K=M、p11mod24、全部有理J，R2052 II的未定位a恒0，ξ平方类精确为3^c|X|且s_T=−(sgn(X)n/p)，不需三进条件。另若原J在Q₃为cube且三处几何惯性无3，则两个实际Ω±在3同时平；原反向活动分子积P_rev满足全有理P_pole P_rev≥p^{3/4−o}、整数P_rev≥p^{1−o}。p23反向素必(q/p)=+；p11整数按[X]₃=±3分别必(q/p)=(3/q)或+，全无未知bit或B=odd(J−1728)上界。v4/δ−平方分母旧Hilbert空支不重计。
+
 - **R2083：变化同商原分子的指定方向子积**：[R2083](results/R2083-a-directed-numerator-product-for-the-varying-common-two-division-field.md)。原K=k₂、2惰且θ₂与原p三旋转在2皆野，固定在2相消的Ω=θρ^j。设A*为正v_qJ非3倍中在此选定方向不相消的q≥5,q≠p之积，则fΩ=3^a A*且a有绝对界。已整D^{5/4}A*>p^{1−ε}；任分母A*>min(p^{3/4−ε}/√D,p^{1−ε}/D^{5/4})。另一方向的素积可任意大；同Ω的变化域Gram、联合Hecke/deck整格和反射消挠付复尖。补R2079实际fΩ只迫整的接口，不重复裸f₂窗口。
 
 - **R2082：双有向符号与原立方分子的四次支撑**：[R2082](results/R2082-directed-cartan-signs-and-fourth-power-support-in-the-original-cube-numerator.md)。原J=t³，六级实际χ_(t−12)ε^i在3平或相应二进正号，及双反实际χ_Bε在3平，各给S近平方迫整及S D_K^{3/2}近平方必要界。t=a/b既约、u=sf|a−12b|、v=sf(a²+12ab+144b²)：p1mod4时真实双反消分母，3∤u且u≤cp²/log⁴迫b=1；非整且v₃J0进一步D_K≫p⁴/log⁸。全p保sf(b)u^(p)v^(p)四次界。整后真二进表排任意分母u23及指定模8族的全部充分大p1mod4，K可任意变；其余大支持仍开。
