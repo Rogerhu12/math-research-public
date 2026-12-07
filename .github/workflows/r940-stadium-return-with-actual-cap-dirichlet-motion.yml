@@ -1,0 +1,43 @@
+name: Fit three true return velocity strains with independent cap Dirichlet motion
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-three-return-strains-between-the-moving-waist-and-physical-initial-cap-rim-response.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the initial surface, its genuine Cauchy fields, and the actual cap rim transfer
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9929f1f8c7c240ceb992137d388964678a4098a5" -o return_control.py
+          test "$(git hash-object return_control.py)" = '9929f1f8c7c240ceb992137d388964678a4098a5'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -p initial.zip '*d180-phase0-whole-upper.npz' > initial.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16018181562/zip" > waist.zip
+          echo 'c43872e6b082a47d3cf2a2445d38b1ae20e90439baca581c2f8638035ba96870  waist.zip' | sha256sum -c -
+          unzip -p waist.zip '*complete-hard-tangent-traces.npz' > hard.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16018929687/zip" > rim.zip
+          echo '829e78d98d0a46acd9a9f4986343be1f9cec035a4eb6197c2c3ff3830bd2f149  rim.zip' | sha256sum -c -
+          unzip -p rim.zip '*n64-true-cap-dirichlet-rim-map.npz' > rim.npz
+      - name: Fit and re-evaluate the genuine Cartesian return with both material ends
+        run: python return_control.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-three-strain-return-with-an-independently-moving-cap
+          path: out/
+          if-no-files-found: warn
