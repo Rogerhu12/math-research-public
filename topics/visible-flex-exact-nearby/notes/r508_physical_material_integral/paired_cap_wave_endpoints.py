@@ -7,6 +7,7 @@ from r508_material_scalar import Ball,Scalar,root_table,dot_matrix
 from r508_material_field import scalar_fields
 from verified_material_wave_panels import basis,ScalarAngular
 from verified_finite_cap_trial import metric
+from finite_cap_trace_error import trace_fee
 
 def trace_rows(z,root):
     dt=Ball(z['times'][1])-Ball(z['times'][0]);x=(root-Ball(z['times'][0]))/dt
@@ -31,6 +32,7 @@ def pair(cap,own,opp,side):
     (v,a,_,_),(p,_,_,_)=scalar_fields(A,i,low,high,'before' if not side else 'after')
     v,a,p=v.rng(),a.rng(),p.rng();W=2*v-(p*p+a*a)/J
     weight=A.weight/(J*W*W.sqrt());C=basis(268,N,cs,1)[0]
+    own_fee=trace_fee(own,64,side,cap/'cols.npz')
     own=np.load(own);opp=np.load(opp)
     if list(own['orders'])!=[10,13] or list(opp['orders'])!=[10,13]:raise ValueError('unexpected orders')
     selfrows=[dot_matrix(x,C) for x in trace_rows(own,root)]
@@ -50,7 +52,7 @@ def pair(cap,own,opp,side):
             # Additional term for the true cap replacement in the negative Wronskian.
             mom.append(price(-l.at(1)*r.at(0) if not side else r.at(1)*l.at(0)))
     return dict(side=side,matrixOrder='(10,10),(10,13),(13,10),(13,13)',
-                minusTrialW=signed,signedOwnMomentumTest=mom)
+                minusTrialW=signed,signedOwnMomentumTest=mom,ownExactCompactFee=own_fee)
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('cap',type=Path);p.add_argument('own',type=Path)
     p.add_argument('opp',type=Path);p.add_argument('out',type=Path);p.add_argument('--side',required=True,type=int)
