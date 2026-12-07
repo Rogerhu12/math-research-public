@@ -8,6 +8,9 @@
 
 ## 新增结论
 
+- [全曲面另八步：真帽与环带模量使相对Gram误从.6673降至.2999，累计十六步末场完整保留](notes/2026-12-07-eight-more-full-sphere-steps-release-the-positive-caps-and-annulus-modulus.md)。有限原物几何通过，仍未完成。
+- [两个闭合腰参数在原始完整材料面上的位置/一二阶导、全硬度量及空间导审计通过](notes/2026-12-07-two-closed-waist-parameters-pass-the-original-complete-material-and-spatial-audits.md)；审计field不替换16步parent。
+
 - [自由环带共形模保持两真实硬度量、正则极图和原刚性圆座（已证参数化，非完整解）](results/R940-a-free-annulus-modulus-preserves-both-hard-metrics-and-the-exact-moving-panel-seat.md)
 
 - [冻结同一球面度量时，全局平均曲率方程、弱紧性和精确 $C^2$ 升级的不同条件](results/R940-one-global-mean-curvature-equation-characterizes-the-frozen-metric-sphere-carrier.md)
