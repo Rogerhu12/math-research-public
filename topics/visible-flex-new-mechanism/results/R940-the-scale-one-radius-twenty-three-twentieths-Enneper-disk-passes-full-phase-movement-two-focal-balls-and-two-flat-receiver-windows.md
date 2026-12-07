@@ -84,3 +84,17 @@ $$
 This bound concerns the geodesic width of this radial-metric construction. A printed interpolation-parameter length is not itself a physical geodesic length.
 
 [Lower polar disk integer kernel](../scripts/r940_certify_the_larger_quarter_phase_enneper_disk_its_two_flat_receivers_and_all_opposite_focal_balls.cjs) · [Frozen third input and output](../computations/r940-larger-enneper-receivers-20261207.json). Native run **47740801555**, job **146371294531**, completed successfully. Artifact **16025058341**, 327 bytes, SHA-256 **4b12f8380c41fd1ef3bd315bff80db4d91cd659a54fe44367a3e7ebda42d1b33**.
+
+### A shorter hard window that cannot preserve one metric
+
+For comparison put the flat receiver at $H=-1.80$ with radius $.12$ and the same downward outward normal. The same integer kernel, with exact arguments $\mathrm{certifyReceiver}(\text{shorter},0,12/100,-180/100,30/1000,454/100,-1)$, accepted all 107 leaves in 213 visited boxes. Its six signed cross clearances are at least $.030021134436$, and the cross part of the inward hull diameter is at most $4.483198821217$. The donor alone has the stated $4.616341156574$ upper bound.
+
+Nevertheless **every closed completion with the stipulated motion, reach and one common metric fails**, including the stipulated one-part-per-million uniform metric tolerance. Put $r=D_0/10$. The center's principal curvatures have magnitude $2$, hence $r\le 1/2$. At opposite donor labels $u=\pi/4,5\pi/4$ write $b=q+q^3/3$. The horizontal positions have radius $b$ and their horizontal normal corrections are perpendicular to those positions. Thus the separation between the two inward $r$-ball centers is at least $2b$, independently of the global sign of the donor normal. Both balls lie in the bounded solid and its convex hull. Hence $10r\ge 2b+2r$, or $r\ge b/4>.414$.
+
+Choose the fixed labels $p=(q,\pi/2)$ on the donor and $y=(0,.12,-1.80)$ on the receiver. Their initial Euclidean separation is
+$$
+c=\sqrt{(q-q^3/3-.12)^2+(1.80-q^2)^2}<.71<2r.
+$$
+At $\tau=\pi/4$ the same donor label has height zero, whence the same pair's Euclidean separation is at least $1.80$. The initial closed surface of reach at least $r$ has intrinsic distance at most $2r\arcsin(c/(2r))<\pi r$ between these two material labels. The ratio between final and initial intrinsic lengths is at most $\sqrt{(1+10^{-6})/(1-10^{-6})}$ under the allowed two-sided comparison to one metric. Its product with $\pi r$ is less than $1.571$, a contradiction. This argument uses neither a radial-metric assumption nor symmetry of the free connector. For the certified lower pole at $H=-2.50$ all donor–receiver chords, with every $p,u$ and receiver point and at every phase, are at least $2.50-q^2=1.1775>.98$ by vertical separation alone. The complete lower-pole window therefore passes this particular short-chord test.
+
+The closed-set metric distortion estimate used here is Theorem 1 and Lemma 3 of Boissonnat, Lieutier and Wintraecken, *The reach, metric distortion, geodesic convexity and the variation of tangent spaces* (2019). [Primary source](https://doi.org/10.1007/s41468-019-00029-8).
