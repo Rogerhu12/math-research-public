@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "allroutes.py": "65a1d83aabb2b7e5ab00a1eb47f1d2aed9fe8642",
+    "close.py": "3e2141d279b946a6585e8e69dd823b2803bf882d",
+    "directed.py": "d52aaf25ae34a58402f98bb73a23b2589976987b",
+    "paths.py": "5476c418e7148e45f0e440efee66ffb3ed04f053",
+    "uv.py": "bc0a9fb1ed7688305691753c49ca26bdf69cd88d",
+    "oracle.cpp": "1a6a98a9fd57ff82115a18551b316664d8202a32"
+  },
+  "archives": {
+    "compact": {
+      "id": 16036554392,
+      "sha256": "2e1b41a5a78a9849b2ee75a91ec1a3d9ff32e6672d87136bdc8a4f453b64288f"
+    },
+    "barrier": {
+      "id": 16037825127,
+      "sha256": "3a4b5dd742d242ecfff0d7c9f3cd913624d33b9608938e7fef1c268bf3b2cac0"
+    }
+  },
+  "members": {
+    "compact": "free-reference-only-free-compact-backfill.npz",
+    "barrier": "free-reference-physical-barrier-refined-25-80-9.npz"
+  }
+}
