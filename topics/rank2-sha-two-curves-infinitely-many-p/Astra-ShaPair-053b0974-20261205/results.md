@@ -49,3 +49,7 @@
 ### R178 Cartier 补篇：自身p移位的真实低窗口伴随
 
 [完整证明](results/R178-supplement-the-first-digit-cartier-adjoint-of-the-shifted-primitive-cusp-row.md)。在full-old ray首位，真正SS消极的单cusp测试u有u♯=Cartier(u/Ha)，精确把cusp cap pl降到l；所有原CM charge同乘barπ⁻¹，Frobenius的点、frame与标量均保留。真实V_pD=D^p/Ha使Cartier(uV_pD)=u♯D。若p(degω−degL)+2g−2<0，借B¹短正合、Serre dual和RR，所有u♯恰满整个对应低窗仿射空间。该对应识别移位漏掉的实际SS residue，未证明其为零；原marked零仍可由此SS项取消所选低窗cusp读数。
+
+### R178 整精度补篇：自身p移位的完整低窗伴随
+
+[完整证明](results/R178-supplement-the-shifted-primitive-cusp-functional-to-bounded-integral-precision.md)。固定a、p>a+2、full-old ray上，以E^a消去真实SS极的primitive测试u有模p^a的整伴随u♯；负权dual-isogeny trace与1−(1−E/VpE)^a付SS整延拓，保规范T_p中的1/p。高cusp cap pl→l、原两CM charge同乘barπ⁻¹，且l=O_X(a+1)时RR/相对Cartier/Serre dual/Nakayama给整个对应低窗仿射满像。两低窗选择的差可检测固定Gaussian log，并在R187固定深ray得到至少一个非零自身p的SS correction；这个项仍可取消cusp读数，未付原M′非消失。

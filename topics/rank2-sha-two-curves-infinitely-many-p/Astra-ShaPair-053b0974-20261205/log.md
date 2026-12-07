@@ -511,3 +511,8 @@ runner47801425216两库actual pull于10:35:12/10:37:36成功，三rule pins不�
 
 root/global逐式核twisted Ωω⁻ᵖ的Cartier、实际barπ Hasse frame、cusp cap pl→l和B¹相对trace的精确满像。自身p-shift的漏项就是低窗u♯与D的SS residue，不能凭一阶mask删除。
 R175Node已推ec49a0dc、6文件核回并#7479558761；两原期望非零仍未由低窗满像推出，继续global原评价。
+
+## 2026-12-07 11:08 UTC — own-p伴随的有界整精度
+
+对固定a、p>a+2，以负权dual-isogeny整trace和二项式1−(1−E/VpE)^a付真实SS延拓，保T_p规范1/p；相对Cartier、Serre dual、RR及Nakayama给低窗全仿射满像。
+root/global全文核，两原CM charge同乘barπ⁻¹；固定Gaussian log只能强迫某SS correction非零，仍无额外原bad关系。另亲读peer6fa21c90共同CRT同一整数的quadratic全素数预算并归先。
