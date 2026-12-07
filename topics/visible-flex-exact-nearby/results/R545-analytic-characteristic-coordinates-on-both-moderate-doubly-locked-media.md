@@ -71,3 +71,28 @@ Both the odd and the even parts of the change in $H_0 f$ have the same two supre
 For the $C^0$ comparison each real value shift of either correction is at most its extra strip charge beyond the successive cohomological losses. This is immediate for the controlled finite steps from the charge $\sigma_j+E_j+\|\zeta_j\|$. The universal tail also bounds the value shifts by $\sigma_j/4$. Hence the sums of all real value shifts are bounded by $S_{\rm loss}-2\sigma_0$. In the new solve this is $<.00014661$, in the R516 solve $<.000003074$. In the south add the real odd-clock change $<3.392\,10^{-9}$.
 
 On the real axis $|e'|<.000101$ by Cauchy's inequality. For the northern derivatives divide the new $A'$ bounds by the old R516 $A'$ bounds, and in the south multiply the new $B'$ by $1+e'$ and divide by the old $B'$. The terminal curvature arguments change by an additional derivative ratio between $1/1.000000005$ and $1.000000005$, using the same bound for the normalized terminal $Q$ as in the real comparison at each root. This gives the displayed table. The new common correction strip gives, for example, normalized material widths $.000073$ in the north and $.0000114$ in the south. Indeed $|H_0'|<1.141$ and the old odd-clock derivative in the southern material coordinate is bounded by $2.886991(2.516368)$ on that small strip, with the new inverse-coordinate additive derivative covered on a smaller old input strip by Cauchy's inequality. These are label and principal-return estimates. The complete matrix of wave interactions and both positive-cap impedances still enter the boundary inverse.
+
+## Comparing the complete principal return on a finite band
+
+Work in the original **true** R516 input and output labels. There the original two feet are the translations by $\pm s$. Both new feet are analytic real degree-one maps. For either foot $F$ in these old coordinates, its difference $E$ from the corresponding translation satisfies
+\[
+ \|E\|_\infty<3.393\,10^{-9},\qquad \|E'\|_\infty<1.585\,10^{-5}.
+\]
+Indeed in the original odd input $u$ the change of $H_0 f$ has bounds $\epsilon=3.392\,10^{-9}$ on the real axis and $M=2.491\,10^{-7}$ at width $R=.00250$. Three-lines and Cauchy's formula on a circle of radius $R/\log(M/\epsilon)$ give real derivative bound $e\epsilon\log(M/\epsilon)/R$. To change to the true old labels write $g=H_0 f_o$ and $\Delta=H_0 f-H_0 f_o$. The change is $A_o(g+\Delta)-A_o(g)$ in argument $B_o(u)$. The identity $A_o(g)=B_o(u)+s$ gives $|g'|<1.000055$. Now use $\sup A_o'<1.00002714$, $\sup |A_o''|<.05404$, $\inf B_o'>.99997286$. Reflection gives the same bound for the other foot.
+
+Let $U_Fh=\sqrt{F'}\,h\circ F$ on $L^2$ of the normalized circle. Let $P_J$ project onto all Fourier indices $|j|\le J$ in the original exact label. Put $e_0=\|E\|_\infty$, $d=\|E'\|_\infty$. For one leg, integrating the composition along $\mathrm{Id}+tE$ and using its Jacobian lower bound gives
+\[
+ \|(U_F-U_R)P_J\|_{2\to2}\le
+ \frac{d/(1+\sqrt{1-d})+J e_0}{\sqrt{1-d}},
+\]
+where $R$ denotes the corresponding translation. Unitarity gives the same norm bound for the inverse difference since the inverse translation preserves $P_J$. Telescope the two-leg return as a difference on the right input and a difference after the original translation. The first term may return through **every** intermediate angular order; its left factor is a full unitary operator. Thus twice the single-leg price bounds the complete principal return from $P_J$ to all of $L^2$. For the compression between two halfweights $|D|^{1/2}P_J$, multiply by $J$.
+
+| $J$ | To all output orders | Compressed between halfweights |
+|---:|---:|---:|
+| 13 | $.000015936$ | $.00020717$ |
+| 1120 | $.000023446$ | $.026260$ |
+| 1575 | $.000026533$ | $.041789$ |
+| 4096 | $.000043636$ | $.178731$ |
+| 6144 | $.000057530$ | $.353462$ |
+
+These bounds use the actual principal canonical half-density maps. Lower-order wave interactions, the two cap graphs and the low-block correction contribute to the full Jacobi matching operator. [Directed arithmetic](../notes/2026-12-07-e68bc6c3-R545-moderate-principal-heads.mjs) · [Complete table](../notes/2026-12-07-e68bc6c3-R545-moderate-principal-heads-receipt.json)

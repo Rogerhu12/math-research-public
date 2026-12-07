@@ -1,0 +1,48 @@
+{
+  "positiveOrReflectedSingleFoot": {
+    "supremum": 3.3920920588800004e-9,
+    "firstDerivativeDifference": 0.00001584700263770784
+  },
+  "heads": [
+    {
+      "J": 13,
+      "fullOutput": 0.000015935386078162166,
+      "compressedHalfWeighted": 0.00020716001901610812
+    },
+    {
+      "J": 46,
+      "fullOutput": 0.00001615926592796756,
+      "compressedHalfWeighted": 0.0007433262326865076
+    },
+    {
+      "J": 1120,
+      "fullOutput": 0.00002344553740345217,
+      "compressedHalfWeighted": 0.02625900189186643
+    },
+    {
+      "J": 1575,
+      "fullOutput": 0.000026532365635617438,
+      "compressedHalfWeighted": 0.041788475876097464
+    },
+    {
+      "J": 4096,
+      "fullOutput": 0.00004363542931317489,
+      "compressedHalfWeighted": 0.17873071846676436
+    },
+    {
+      "J": 6144,
+      "fullOutput": 0.00005752954847685504,
+      "compressedHalfWeighted": 0.3534615458417974
+    },
+    {
+      "J": 8192,
+      "fullOutput": 0.0000714236676405352,
+      "compressedHalfWeighted": 0.5851026853112643
+    },
+    {
+      "J": 16384,
+      "fullOutput": 0.0001270001442952558,
+      "compressedHalfWeighted": 2.080770364133471
+    }
+  ]
+}
