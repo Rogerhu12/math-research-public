@@ -1,0 +1,9 @@
+{
+  "parent_actual_fields": 47765585596,
+  "source": "db240aa3db28b154c3c84fc5ae65ea3489a3cbce",
+  "workflow": "2c6b03b6f268aeb7b320b31a769315a6885041a7",
+  "origin_samples": "25 radii by 128 azimuths",
+  "future_joint_angle": "full circle upper from retained finite world samples and both angular speeds",
+  "flight_lengths": "all, via piecewise cosine maximum",
+  "required_radius": "each sign-specific inward-ball lower estimate plus .001, and the selected geometric work radius"
+}
