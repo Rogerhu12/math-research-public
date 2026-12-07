@@ -1,0 +1,45 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "radiusC": 8.96e-11,
+  "orders": [
+    10,
+    13
+  ],
+  "nodes": 2048,
+  "identities": {
+    "10-0": {
+      "hash": "461332b68a8f4a54e270d755a93f0ae21a27661353653348c5428dc9849ccc98",
+      "northTraceHash": "f3450214f3aaff86576ced19370664facede8f80903252574905b7dbb9a0c581"
+    },
+    "10-1": {
+      "hash": "3f280ea1474ab1146ea7c5c1903acdc7a5abf0ab67be7d0899b84704bedc6f10",
+      "northTraceHash": "113379166ff22f5d278c4779dcfd71506d8e7b8b62bb31127136e584e63fae2b"
+    },
+    "13-0": {
+      "hash": "1fa33310f8ba8d923cc235389831a0270bc2cd2ce6640f1f133a1df64d6c7bac",
+      "northTraceHash": "084d69783d60ffe580e5fdea8a08f9c2c0e8a1c3db605f491c1d655e787d6341"
+    },
+    "13-1": {
+      "hash": "2ac89e714e542b6d6298cf0f8a2cfe50e963f14cc5d4da918b461f8cf4499460",
+      "northTraceHash": "494ddaa199c632d85ce3707711364179dde54d29170d0e042904fdf0da92d443"
+    }
+  },
+  "entries": [
+    {
+      "left": 10,
+      "right": 13,
+      "minusTrialW": [
+        0.007830866631138089,
+        0.007948889014927584
+      ]
+    },
+    {
+      "left": 13,
+      "right": 10,
+      "minusTrialW": [
+        0.007683792684072843,
+        0.00772187433463798
+      ]
+    }
+  ]
+}
