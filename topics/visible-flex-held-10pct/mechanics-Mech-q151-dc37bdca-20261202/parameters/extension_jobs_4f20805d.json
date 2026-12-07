@@ -1,19 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "350: receive four official material-search archives without recomputing the shell fields; preserve actual accepted prefixes, saved directions, trial steps and incomplete source cursors.",
+  "purpose": "351: retain the source-checked 2447-direction H040 soft-free 270-degree field and add six curvature components only at its two measured surface extrema; compare the adjacent space with the existing stationarity and two-percent criteria.",
   "jobs": [
     {
-      "name": "read-four-held-material-fields-after-measured-material-searches",
-      "script": "read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+      "name": "H040-soft-free270-six-curvature-components-at-the-two-measured-2447-hotspots",
+      "script": "contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json",
         "--plan-sha256",
-        "bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1",
+        "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

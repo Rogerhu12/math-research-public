@@ -343,3 +343,16 @@ python scripts/read_five_held_material_fields_after_their_measured_search_direct
 ```
 
 输出四个 `actual_*_after_the_measured_searches.json`，按真实受理场、未完源、存储方向及实际势差分列。若某类记录较多，生成有独立语义的类别表并在总表列明摘要；不拆取原大文件来规避读取限制。
+
+### 351：两个实测表面峰的六分量曲率核对
+
+脚本 `contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py` 使用参数登记的338完整同场三源及原自然参考矩阵，不重算已接受的2447场。局部形函数的位置、宽度和主方向取原外压／内拉峰，不加逐点位移条件。
+
+```sh
+python scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py \
+  --plan parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json \
+  --plan-sha256 e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00 \
+  --cache /tmp/q151-cache --grid-dir /tmp/q151-351-grid --out /tmp/q151-351-out --minutes 270
+```
+
+输出 `actual_H040_soft_free270_surface_curvature_space_and_measured_material_sources.json`；试步、原始阵列和完整游标留在官方数值归档，仓库只发布小表及摘要。重启只恢复本场签名匹配的材料源与存储试步。

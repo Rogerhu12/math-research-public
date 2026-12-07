@@ -1,0 +1,109 @@
+{
+  "assembly": [
+    "parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.json",
+    "d9fc9698a246b98e733fe6cb101588aeebb6446a0f43a08621bd64b681f7124f"
+  ],
+  "measured_2447": [
+    "results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json",
+    "40d3a239e5b4d7d3e69148ea756b7a899c5880a23ff884418d46657d5d573d69"
+  ],
+  "endpoint": "aabd2f3af15f190d5b013d92ee17b124a8b6c68d449a1607bd1364b01cea2c58",
+  "x": "01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40",
+  "d": "9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187",
+  "operator": "df84dceb779d6bf0f3c14cb9e81f72b80997c499dea7805cc8ee29c364a971a4",
+  "sites": {
+    "exterior_min": {
+      "strain": -0.012630568998250824,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.004790525714338622,
+      "u_rad": 3.141592653589793,
+      "sample": "equator"
+    },
+    "interior_max": {
+      "strain": 0.012500637235105139,
+      "chart": "shoulder",
+      "side": 1,
+      "q": 0.007285591190556653,
+      "u_rad": 3.141592653589793,
+      "sample": "hotspot zoom 2"
+    }
+  },
+  "material_archive": {
+    "run_id": 47782928082,
+    "job_id": 146506093354,
+    "source_commit": "7e620c0c14494d7c7e6bb1f1cafb6cebdea65c87",
+    "archive_id": 16049779577,
+    "archive_name": "q151-extension-47782928082-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field",
+    "archive_bytes": 137871,
+    "archive_sha256": "b53ac53a2a1616f5c37b74fa78426064b71a13b3ddb5a509b0d67175709a8d5d"
+  },
+  "complete_members": {
+    "fields/01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/g3t4096/observed.json": {
+      "bytes": 1939,
+      "sha256": "e06b9c8b1d3dcb5216ab98394446a1f429cd52812a9c8145995e5409dbbe0234"
+    },
+    "fields/01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/g3t4096/original_uniform_tiles/current_source_partial.npz": {
+      "bytes": 37200,
+      "sha256": "5f24743ab75af085d66734c5e91eda81536a5805aaae7eca3aca62d9fad83dc6"
+    },
+    "fields/01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/g3t4096/reference_arrays/projected_total.npz": {
+      "bytes": 18442,
+      "sha256": "9f1a5db66a69bdd1328917b849d3983cdb3480b759e144785a0775b579aadc4b"
+    },
+    "fields/01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/g3t4096/reference_arrays/shell_gradient.npz": {
+      "bytes": 19279,
+      "sha256": "5275628a2aa8b9aab1f75813e572a4afb7b426cbe554f69de034227450de1e0e"
+    },
+    "fields/01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/g5t8192/observed.json": {
+      "bytes": 1938,
+      "sha256": "820e6af828fd62de684c02dd7f7ece7540a2632d7917fe493abec05d05f1e20d"
+    },
+    "fields/01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/g5t8192/original_uniform_tiles/current_source_partial.npz": {
+      "bytes": 37216,
+      "sha256": "88e59639134411de1f0c4478261a27abb09a2be7352f5a41439b63144abfbbdd"
+    },
+    "fields/01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/g5t8192/reference_arrays/projected_total.npz": {
+      "bytes": 18584,
+      "sha256": "843601ccd68d71fa0a54dd17689cb565d862468e7fa84dceac405e7e058475ac"
+    },
+    "fields/01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40_9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187/g5t8192/reference_arrays/shell_gradient.npz": {
+      "bytes": 19311,
+      "sha256": "353d84d29968a0a6663a591f2241b432abd426f1c1006680148326e8ebd23e8e"
+    }
+  },
+  "operators": [
+    [
+      "scripts/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.py",
+      "4f471905b9056a945a850db1068d1871c5663e1326fa0f1648d3f908261cc98c"
+    ],
+    [
+      "scripts/contact_H040_soft_free270_three_measured_peaks_next_displacement_space_4f20805d.py",
+      "343c58985ea2511c843e3e77e2fe8f77e38931a83f8726e261b44f8573de647d"
+    ],
+    [
+      "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+    ],
+    [
+      "scripts/contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py",
+      "800cce448e0590644166c9ee758ce953cb2e4b9105f409ce02b7cac0e4516a8f"
+    ],
+    [
+      "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+    ],
+    [
+      "scripts/contact_footprint_source_work_4f20805d.py",
+      "f0dc9343abc18cae11d3fabafc71473f196d2015bfd7fb58f3ea0516cbeba918"
+    ],
+    [
+      "scripts/contact_H040_strain_peak_material_windows_4f20805d.py",
+      "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b"
+    ],
+    [
+      "scripts/contact_H040_M16_pressure_footprint_correct_4f20805d.py",
+      "1e6ede2c1bca5444bf7cfeb6721dfc4bdcd65bc0234768690ec1e96f133df324"
+    ]
+  ]
+}
