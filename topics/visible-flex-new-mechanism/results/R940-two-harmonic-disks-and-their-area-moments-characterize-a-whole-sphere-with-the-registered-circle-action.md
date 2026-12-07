@@ -116,3 +116,49 @@ $$
  \|w\|_\infty\le \tfrac12\|k-\langle k\rangle_\theta\|_\infty .
 $$
 The radial metric $e^{\langle\log b\rangle_\theta}|dz|^2$ has actual logarithmic distortion $|w|$ at each point. One may instead bound the Poisson solution directly. This is an upper test in an already verified conformal chart. A small relative metric error, with no derivative control, does not imply small Gaussian curvature error.
+
+
+### The sharp quadratic energy bound and positive-frequency block
+
+The earlier inequality $E_h\le \pi K$ can be sharpened before doing any numerical work. Set $\delta=\log K$. Let $g$ be an admissible registered comparison metric as above, so that its solution $U_g$ is conformal. In a $g$-orthonormal frame, the coefficient matrix of the $h$ Dirichlet form relative to $g$ has determinant one and eigenvalues $e^\eta,e^{-\eta}$ for $|\eta|\le\delta$. The energy density of a conformal trial map is multiplied by $\cosh\eta$, the half trace of that matrix. Hence the minimum principle and the signed-area lower bound give
+$$
+ 1\le E_h/\pi \le \cosh\delta,\qquad
+ \delta\ge\operatorname{arcosh}(E_h/\pi).
+$$
+For $\epsilon=10^{-6}$ and $K=(1-\epsilon)^{-1}$ the maximum admissible relative excess is $\cosh(\log K)-1=(K-1)^2/(2K)<5.00001\cdot10^{-13}$. This is a continuum bound; an upper finite-element energy exceeding it does not by itself violate it.
+
+The same estimate applies simultaneously to every holomorphic polynomial boundary signal. For finitely many $m\ge1$ put $f=\sum a_m e^{im\sigma s}$; in the comparison disk the trial map $\sum a_m U_g^m$ is holomorphic, with energy equal to its signed image area $\pi\sum m|a_m|^2$. The latter is fixed by the boundary trace even when $f$ wraps more than once or its image boundary self-intersects. For the normalized Hermitian matrix
+$$
+ B_{mn}=\frac{\langle\Lambda_0 e^{im\sigma s},e^{in\sigma s}\rangle}
+                  {2\pi\sqrt{mn}},\qquad m,n\ge1 ,
+$$
+one obtains
+$$
+ I\preceq B\preceq \cosh(\delta)\,I .
+$$
+In particular $|B_{mn}|\le(\cosh\delta-1)/2$ for $m\ne n$, by subtracting the scalar midpoint before taking the operator norm. Complex modes of the same sign are essential here. General real boundary signals also combine holomorphic and anti-holomorphic parts and need not have quadratic cross-frequency errors. For arbitrary boundary-registered disk comparisons use the traces $U_0^m$ in place of $e^{im\sigma s}$.
+
+The gradient error also improves. The Dirichlet energy of the difference of the two mode-$p$ solutions equals the energy of the comparison trial minus the physical minimum, since their traces agree. The signed-area lower bound is $\pi p$, hence
+$$
+ \|d(u_{h,p}-u_{g,p})\|_{L^2(h)}\le\sqrt{2\pi p(\cosh\delta-1)}.
+$$
+For the mass-derivative bound above, its right side can accordingly be sharpened to $(K-1)+(\sqrt p+\sqrt q)\sqrt{2\pi(\cosh\delta-1)/(A\lambda_1)}$. The measure change itself can genuinely be of first order, even for conformal perturbations.
+
+In any certified conformal disk coordinate, let $\sum c_n e^{in\theta}$ be the actual boundary trace of the fundamental clock expressed in that coordinate. The disk Poisson series and the boundary degree respectively give $E=\pi\sum |n||c_n|^2$ and $1=\sum n|c_n|^2$. Therefore
+$$
+ E-\pi=2\pi\sum_{n<0}|n||c_n|^2 .
+$$
+A lower bound for one anti-holomorphic boundary Fourier coefficient is a lower bound for this true energy excess without subtracting two nearly equal numerical areas.
+
+### When the otherwise free interior registration locks onto the polar hard disk
+
+Suppose that a bare symmetric physical sphere has a half-turn $J$ in Euclidean space, acting on the fixed waist as $s\mapsto s+P/2$. If the *actual* induced metric admits the registered circle action then $I_{P/2}=J$ everywhere, since in conformal coordinates these orientation-preserving isometries are holomorphic and agree on an open set. Assume that each actual hemisphere has a single fixed point of $J$, denoted by $p$. The entire circle action commutes with $J$ and preserves that hemisphere, so $p$ is a fixed point of all its rotations. If the specified polar core is an entire round intrinsic disk centered at $p$, of model geodesic radius $a$ less than the distance to its antipode, then it is also the global open metric ball of radius $a$ about $p$. Indeed a curve leaving it must first reach its entire boundary and pay length at least $a$ within the model. The circle acts inside this disk by rotations of the polar tangent plane. The tangent-plane character is faithful, since any nontrivial kernel of a circle character contains a nonidentity finite-order time, and a finite-order holomorphic germ fixing its point and differential is the identity. Its weight is therefore $+1$ or $-1$, with the sign fixed by orientation conventions.
+
+In an oriented stereographic coordinate $\xi$ centered on this core, the full Riemann coordinate is exactly $U=c\,\xi$ for a constant complex $c\ne0$, or $c\,\bar\xi$ if the two coordinate conventions are opposite. Indeed its holomorphic local Taylor series must intertwine the two faithful rotations, and $U(p)=0$. Thus the modulus and phase can be read from the harmonic disk itself. This verifies the polar angular calibration when the stated symmetries and global identity of the core as that centered disk really hold. It is not imposed on every possible unsymmetric shape.
+
+There is a conditional quantitative core observation when the *comparison* metric is known a priori to have this same polar metric, orientation and centered action, as in a prescribed hard-core family. Restrict the fundamental gradient error bound to that core $C$ to get
+$$
+ \inf_{c\in\mathbb C}\int_C |d(U_h-c\xi)|_h^2\,dA_h
+ \ \le\ 2\pi(\cosh\delta-1).
+$$
+If the cap conventions are opposite, use $\bar\xi$. This test needs the actual massless fundamental harmonic solution on the whole hemisphere. It does not require the first Dirichlet eigenvalue or an approximation to the radius of the unknown polar image. For an arbitrary metric merely close to the physical metric, physical half-turn symmetry alone is not transferred to that comparison metric; the general disk tests earlier do not use this extra assumption.
