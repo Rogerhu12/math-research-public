@@ -161,159 +161,115 @@ node scripts/receive_a60_M11_released_signed_barrier_and_separated_checks_4f2080
 
 [原文第168–176行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L168-L176) · SHA-256 `94e33ded091104b5212229a62ca78f04f670f9087cb485242aa2bce3b71ba7d7`
 
+第316–340批下列各段保存在固定提交 `ba6cfb449977253cf64cb1c717752d39044234fc`；[完整原文](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md) 共50917字节，SHA-256 `8ba66cb129fa15fd917c69662e4e23843961e2d652e9c34aea737fca6d9ff968`。各原标题保留，链接给出原行号和段摘要。当前接续见第341批以后的记录。
+
 ### 第316批
 
-[原文第177–180行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L177-L180) · SHA-256 `31a8370f5063c4e818565710ece8d2518555cb7126e406339bc8397536234d32`
+[原文第164–167行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L164-L167) · 307字节 · SHA-256 `57bc87aa478d1e23a97ea36a9b1008484832163ad57c6cdb67db4cae63744dad`
 
 ### 第317批原件与单井对照
 
-[原文第181–190行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L181-L190) · SHA-256 `d97548a3087d666a83a95164875a094376e3a878753b2824c0d101af95734c4f`
+[原文第168–171行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L168-L171) · 328字节 · SHA-256 `445b6bda61a7a08c22c9e717f15cbc926a1dfea5c4bcd8d73cf7a346add92ddd`
 
 ### 第318批当前2447场
 
-[原文第191–194行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L191-L194) · SHA-256 `1ef47f583b5d0e060530f5720eab3a4f7b05c42193918d56f6d486f5762cafae`
+[原文第172–175行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L172-L175) · 320字节 · SHA-256 `3cb747fcacaa7d89ab884fa7d9cb4f5ea9cffdd1a747ec284917b207b38c2ea5`
 
 ### 第319批原任务修复
 
-0.4 mm软指自由270°沿用第318批同一[参数](parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.json)与[作业](parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d_job.json)。唯一入口修订为峰窗模块延后导入，使原冻结模型身份检查先执行；脚本17355字节、SHA `4f471905b9056a945a850db1068d1871c5663e1326fa0f1648d3f908261cc98c`。本轮不使用318的空数值输出作恢复状态，仍使用原305已完成2218块、实端和九个材料frame；各物理门、坐标、指簧、独立规则与面网不变。
-
-[原文第195–200行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L195-L200) · SHA-256 `1fa41afa63bdafe578250915696dc684c7959101e91e7557ce445f479548e038`
+[原文第176–181行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L176-L181) · 959字节 · SHA-256 `798806c9c28bc41746d0a74d95374e66a03d3158a1cede428ec5f4eab90ec867`
 
 ### 第320批
 
-[原文第201–204行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L201-L204) · SHA-256 `b1841d67c0d6d96af3212b0d24c6e9c0eb3da6ba90092c246abd49cd2797c7c0`
+[原文第182–185行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L182-L185) · 307字节 · SHA-256 `db38ee7a7e8c9fd220679cea3576733d8f73e10dba645f8f7aee86cc37551dbb`
 
 ### 第321批原模型身份修复
 
-[原文第205–208行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L205-L208) · SHA-256 `79a5bd3adb6888f7d025deccb0664316cb9bd68949d0e88aa2b3dd20a634521f`
+[原文第186–189行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L186-L189) · 328字节 · SHA-256 `f14fb948dd1dc761224f166740b5f4bffca95fa0b0f2637b316d11db6bf0704c`
 
 ### 第322批原270°停点
 
-[原文第209–212行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L209-L212) · SHA-256 `1b10625a4fd3f0c1afb7e97333aa1d121a5b9d0147a61091197d6bafc9570e9c`
+[原文第190–193行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L190-L193) · 321字节 · SHA-256 `008b94e1ebe7a02518cc755136ed541d6ec9e12448e614540a7f4e57d8bd651b`
 
 ### 600控制载荷库存
 
-[原文第213–216行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L213-L216) · SHA-256 `28631014d8e0a4999d9fd569bc873aa9486f6ff70203867117415a4f0e28a610`
+[原文第194–197行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L194-L197) · 319字节 · SHA-256 `395dad2f4a3e9167a28ea18ed8757d65c51ae12c6476dac5c1b8476695cdcca4`
 
 ### 第323批两邻角
 
-[原文第217–220行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L217-L220) · SHA-256 `60a176c150de006a42145a618a6d6665d32b076e534a08a7acd769d2e56cd9ad`
+[原文第198–201行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L198-L201) · 316字节 · SHA-256 `5c3690f9bde11dd9fd16307c0d8f2bf2264dd19036b4687b09cc343cc70f946b`
 
 ### 第324批当前2752游标
 
-[入口](scripts/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d.py)7865字节，SHA `4efd6daf8146277ca66e5a70198e81a8e9ecc4ffb209746997a992fdcafa3b16`；[参数](parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d.json)1946字节、SHA `888226c73136fb1a433d71f071edc30684696ec92a20b231a26dce7a1007d94d`。按照[原命令](parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d_job.json)启动，270分钟、每片2环及kernel-cache-mib 14000均沿原305。先由322原读者重放原ZIP中两组与当前指针，再直接调用原continue_material；不经过原305入口写死的旧场3744检查。当前x、d、端NPZ、raw梯度、W、五试场及六累计数组须各自一致。该组实际循环从2752开始至4436；已成旧组不增加材料遍历。
-
-[原文第221–224行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L221-L224) · SHA-256 `701f2f4c2c3fec2e498a41ec7fef4b52234a0503a65aae4f492253d1e9ae9c3c`
+[原文第202–207行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L202-L207) · 1229字节 · SHA-256 `ca6be66d8f7fadaf2fa6d26b7aeaa14f50cc6e90a27ae159b1ab1507144de4e5`
 
 ### 第325批两份原档
 
-[原文第225–230行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L225-L230) · SHA-256 `3247095d0e79d130ce7fa1474edcdf8743f49b1ae7ced8f39ad7a57dc66e9dc0`
+[原文第208–211行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L208-L211) · 319字节 · SHA-256 `88ec1cbf6a32a181c6c25fc96277a6bccdc080092a6bb03f83cd4db712736f41`
 
 ### 第326批最小续算与原档读取
 
-[fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d](scripts/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.py) 8334字节，SHA `1b063193cce525b679c7106206599fa072d1a0ab66e5261c5cd40dea3fbbe53a`；[固定参数](parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.json) 1606字节，SHA `5376103d3e13a25d7909e1ef54951876ac851bfa57ccc68a7ea91835eab41b8f`。按[单项原命令](parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d_job.json)运行。
-
-[原文第231–240行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L231-L240) · SHA-256 `e183a0f622fee611a3d118f08b7b37238a8ea27d0e1278d7012ccb4b950ee564`
+[原文第212–217行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L212-L217) · 928字节 · SHA-256 `da7723bf13ca3a1a93b55222492d9d08c7031526712278f14c79ef2be93e7f12`
 
 ### 0.2 mm固定同步三点确定性小表
 
-在工程目录执行`node scripts/receive_H020_fixed_sync_measured_270_and_its_loading_and_unloading_neighbors_4f20805d.mjs .`。[入口](scripts/receive_H020_fixed_sync_measured_270_and_its_loading_and_unloading_neighbors_4f20805d.mjs)10506字节，SHA `3377fe488e0db0a69e8726a34b045ef873e6bf5c859012c7ee84bdc52b31981e`；[参数](parameters/H020_fixed_sync_measured_270_and_its_loading_and_unloading_neighbors_4f20805d.json)868字节、SHA `d8e7dc2ef38cc55c8e6c0696e7a860a2dee3ed24d3fc1236750a40b36dd3dde7`。两个原件各自固定完整SHA、字节及提交；[结果](results/source_receipts/H020_fixed_sync_measured_270_and_its_loading_and_unloading_neighbors_4f20805d.json)16157字节、SHA `8b016041d6b093106fa6ad87a1ecea265dfea92c6559374aa9f130a51abaf465`，根与独立复核均逐字重放一致。同场材料源、面网、罚参数和混合粗细历程差分别列出。
-
-[原文第241–244行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L241-L244) · SHA-256 `93a200f87e9ea37c4d314abc666ac10aeaa708d067fb36e18911d15e4799e7c2`
+[原文第218–223行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L218-L223) · 1225字节 · SHA-256 `71f58b6516ca68bdef96f2ba6c7d2bee215710839a2573ecb9267bdef3bae5d7`
 
 ### 第327批
 
-[入口](scripts/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.py) 18220字节，SHA `f26afa420f2907f64202961562e88b11c1dcb1d7e9bbd9bc851decc721667ae8`；[参数](parameters/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.json) SHA `639d5c4dcc8bf164aad58cd637c5f277e2a10feb4292a88245c4320c9753a234`。按[登记命令](parameters/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d_job.json)执行。
-
-[原文第245–253行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L245-L253) · SHA-256 `a8d63267c94b8f1ddbbe8d3296bc8444bbcffa69f33efa70933978aeb0c69c64`
+[原文第224–229行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L224-L229) · 827字节 · SHA-256 `1eccfeab72f6f6029df5686cd8a188ca4b4475bcc2816b251d547b0b5f916df9`
 
 ### 延续328：五个实际停止档和同650空间的材料校正
 
-```sh
-python scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py --plan parameters/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.json --plan-sha256 9f6408046eead6a5b7e8640ba1bf04f24720d1089e3c82d7a3889892e5475dc6 --grid-dir work/328-read-grid --out work/328-read-output
-python scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py --plan parameters/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.json --plan-sha256 35addb44412309b264bc3ec4b7b438e8133a87b9e6b876ae056382fb216c1bdc --cache work/328-cache --grid-dir work/328-correct-grid --out work/328-correct-output --tile-rings 4 --minutes 270
-```
-
-[原文第254–265行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L254-L265) · SHA-256 `aaf6a516c75b4ce3069d2fb1ca20d544033992168fa817ec9f32b5ac405e0423`
+[原文第230–238行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L230-L238) · 1116字节 · SHA-256 `428981fa30ff02920839951352665597942be7dc14dc0f91bb48af40f7106ff2`
 
 ### 第329批：五个原材料搜索的续算
 
-三正权案共用[入口](scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py)，15498字节、SHA `aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b`；295°与返310°共用[入口](scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py)，24163字节、SHA `ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4`。从工程目录按下列五个登记job的`script`与`args`运行；`{task}`替换为工程目录，`{cache}`、`{grid}`、`{out}`分别替换为不同工作目录。
-
-- [0.4 mm固定自由75°](parameters/contact_H040_free75_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `5b98c415fa503d9aa32755323180b559dc41e738255713a4836a67fada494bda`。
-- [0.8 mm软指同步90°](parameters/contact_H080_soft90_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `171b3f0122d2af8e5956bb0ad60c9bf45385be0ac18df2bdc28a700d82bfb53c`。
-- [0.8 mm固定自由50°](parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `bad33e7d0761658da60d448db788672998f15975d1ee11f78240b4d587b82382`。
-- [0.2 mm软指自由295°](parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d_job.json)：参数648字节，SHA `ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46`。
-- [0.8 mm固定同步返310°](parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d_job.json)：参数648字节，SHA `0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957`。
-
-[原文第266–278行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L266-L278) · SHA-256 `063ac76323aaa9bc7d3fe190a9caee2a4d9a2611d23e3b035572ebbc90bb64c7`
+[原文第239–250行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L239-L250) · 2071字节 · SHA-256 `753e42960b7aa8af3ff394f5dd9d4810b384dc8adf2f9c82de929f15acceb76e`
 
 ### 第330批：30°M13同厚双根的接收
 
-[原文第279–283行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L279-L283) · SHA-256 `90c2ea84acadb390f81faac53105bfad4d5ba8dd4045d610aebf4e9794806a3d`
+[原文第251–254行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L251-L254) · 338字节 · SHA-256 `1265dfc2c67253c48f58ffc59e2f53876a9fa1599c6900b95aa5b7b7105c7021`
 
 ### 第331批原规则拉取
 
-继续使用`scripts/rules_pull_private_sparse_index_4f20805d.py`（5128字节，SHA `b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0`）。其单项原命令为`python scripts/rules_pull_private_sparse_index_4f20805d.py --work work/rules-checkout --out work/rules.json`；凭据仍只经现有工作流的进程环境与git命令传入。新独立运行不重派已启动的科学任务。
-
-[原文第284–288行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L284-L288) · SHA-256 `b013f28164849f4331e9d581dcfb36437352405dfecd430206b30e59ce6ed4d1`
+[原文第255–260行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L255-L260) · 731字节 · SHA-256 `cd40256f242ac8436686369b61f7073497e628a8a0f7fc3f30a2ee61e5fb8ea6`
 
 ### 第332批：30°原鞍支第三截面
 
-[入口](scripts/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.py)8483字节、SHA `34f7bd2fb4024df9907e00f0286999cb35712e28db984275e73194559e6b84f3`；[参数](parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.json)922字节、SHA `81a1bdbea5d5e3c5c39449d0951dc9a5517745ccac398f1309e791f71e2cbdd9`。按[登记job](parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d_job.json)运行。完整官方ZIP及330小进度均先验签；恢复共同负母、两已受截面的G3/G5六个来源，再恢复第三G3实际父态与39个原块。原归档核验恢复后释放ZIP。沿原292求根流程仅执行鞍支，已受井由316原件引用；完成后才按各源鞍减井给净、膜和弯差。`restored_third_M13_saddle_section.json`登记此次实际恢复成员集和第三点游标。大数组继续只归档、仓库保生成器与哈希。
-
-[原文第289–293行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L289-L293) · SHA-256 `7a5c1f125f3199a237b7d705bbbbd6f9b36e062d969a1ecd29804c58df5cfaa9`
+[原文第261–266行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L261-L266) · 1300字节 · SHA-256 `a2602c8be1036bafb2d0345207a1c30efc52e41b21a79f46a02ff46fb53f76d4`
 
 ### 第333批两项独立入口
 
-[M15框架](scripts/fold_a30_K81_M15_native_frame_and_embedded_material_border_4f20805d.py)5573字节、SHA `b8d32063f1f965c6fc65795a2259191cc29f5b294f2c730a4cc372397e36f3c8`；[共母入口](scripts/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.py)10996字节、SHA `ac7ec1c28249218bf4197965c283ac7de05818141c990a8aa6926e8a59439792`；[参数](parameters/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.json)2713字节、SHA `902037ceb5b91d810f6a1b1437f4b2459ee462861c6a49d0476d45167b6833e7`。按[登记命令](parameters/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d_job.json)运行。旧M13负母的实际328／556材料块、x、g、H、D/L各自绑定原SHA；新H0沿原30°参考厚度.05，求解物理厚度始终.00365。受理后`a30_K81_M15_measured_common_negative_section.json`登记共母、原天然框索引与已求幅值导数，`common_M15_relaxed_amplitude_derivative.npz`只进归档，后继两角色复用。未完成时按自身实际游标续算。
-
-[原文第294–300行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L294-L300) · SHA-256 `e48d5c53fa2f774fa9536fc5f65d95aef1c8bff07c9a20300146eed0d4b385a2`
+[原文第267–272行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L267-L272) · 1423字节 · SHA-256 `2902d148098a150e81c6b987b3615e6c9e4ebc03ba5c48789fa86d57cab3ac81`
 
 ### 第334批：603控制与同母125°
 
-在工程目录执行`node scripts/receive_sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.mjs .`。[入口](scripts/receive_sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.mjs)8784字节，SHA `5d4ae7614d10e31bbce5d05e790a407fc05b9a4b2e3891b79f4e724666f4ace2`；[参数](parameters/sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.json)1965字节，SHA `2b6c098188ab6a927762a66fdb60152c9178f0dc165f9a19d96405a73e0d4761`。五原件按提交、字节、SHA固定，重放[10484字节结果](results/source_receipts/sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.json)，SHA `4016c839334f7775711b0e702191b4ec297a6853ccee69c40634ee1ccedf84f4`。三源余力和逐量源／面网比较的原件身份分别列出。
-
-[125°入口](scripts/contact_H060_fixed_free_125_from_the_measured_4131_state_at_120_4f20805d.py)8346字节、SHA `d46e96a166f7177e3b0bffffe17f4ec6fc4bfadea2e86d3c669d86e679fd87f9`；[固定参数](parameters/contact_H060_fixed_free_125_from_the_measured_4131_state_at_120_4f20805d.json)5180字节、SHA `0305b898ac5223739b1edb00f4b0b7ea6e7bf4ac7ea2f41613bac43aaa9245aa`。按[原作业命令](parameters/contact_H060_fixed_free_125_from_the_measured_4131_state_at_120_4f20805d_job.json)运行。沿原25节点和4131／4125位移空间、六刚体条件、固定零指移，从实际120°只接至索引25；原G5末梯度和各前驱均验签。先保存`H060_110_115_120_original_material_and_surface_differences.json`，零新材料积分摘录三点原两源、两面网逐量差与异常。125°未受理时只保留其真实候选和游标，不增加正式库存。
-
-[原文第301–305行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L301-L305) · SHA-256 `cd09ff55324fddcbdab3dcdf5d745f6f06f3192ca9d630c6a229d4743c47df95`
-
+[原文第273–281行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L273-L281) · 1968字节 · SHA-256 `0406c88114a43e3ae4e911e4559ea53844ed55ed6e00673b616c59d38cec8e90`
 
 ### 第335批：只取三个已完成的源与面网原件
 
-[入口](scripts/read_H060_fixed_free_original_material_and_surface_differences_at_110_115_and_120_4f20805d.py)1932字节、SHA `5cb4528219913df641fff11d7a3fd770dcf6531018aec94b3b71f60c61a882a6`；[单项命令](parameters/read_H060_fixed_free_original_material_and_surface_differences_at_110_115_and_120_4f20805d_job.json)484字节、SHA `bac331c31e89bcf1815f327defb6b682f6c9ab0b3531ba78a22ab2417937d31c`。直接复用334的5180字节固定参数（SHA `0305b898ac5223739b1edb00f4b0b7ea6e7bf4ac7ea2f41613bac43aaa9245aa`）及其已签`pointer_120`、`publish_observations`。官方档仍16034482238、136468208字节、SHA `f22b2c9186c897de105754e38a3f72040b11ddca06a8cc02c6c13bb748388e4a`；核333实际25节点、38561字节原指针及三份原JSON，输出`H060_110_115_120_original_material_and_surface_differences.json`。不调用物理入口、不新增积分，只收原粗／细值、绝差、相对差、2%状态和零分母标记。
-
-
-335输出[三点逐量表](results/runs/47772134097/extension-1-read-H060-fixed-free-110-115-120-original-material-and-surface-differences/output/H060_110_115_120_original_material_and_surface_differences.json)23487字节、SHA `f9fc846fb5883f73d9c453d02004100c9b1b4e900505741b15243576bf4b4b7d`；运行清单2122字节、SHA `50520b8f1d1ddabef403d6d13ceb4ad923bced7ab36e9d29d96c02d481ab81a7`。同一field的二元组粗、细值可直接重算`abs(coarse-fine)/abs(fine)`；细分母为0时保留绝差，未代作相对通过。该读者输出中的`fine_envelope`仅为独立面网读数，正式膜／弯／总势沿用333所指G5材料场。
-
+[原文第282–289行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L282-L289) · 1659字节 · SHA-256 `bb44d8949bcdf913549430393186bac638ce5c1712cd206ab134ba52b84ef1b3`
 
 ### 第336批：原332同厚M13鞍点小表
 
-[入口](scripts/read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d.py)9408字节、SHA `a4c51191c4887cdf01a8e3c36ebfa01ec4374cf147d7e1dd0033a854c8056ac7`；[参数](parameters/read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d.json)1435字节、SHA `10ced8aec56191e13efdade932c9f54d0f032cddee872b31840414ee1e410dfe`；按[原命令](parameters/read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d_job.json)执行。新档16040461323按完整3183787551字节及SHA `9f90811f8a3162972dfde752cfe36ede73f9b07269be3a2a01c14af1e9af5742`校验。
-
-读者复用330的原状态／分块／父链接收器和已受井读取函数，校`restored_third_M13_saddle_section.json`、第三G3的39/328入场及原292合同。h=.00365 mm、K81/M13、6600坐标／6592允许方向固定；G3/G5各自完整源与原鞍受理条件齐全才出两套“鞍−井”的净／膜／弯差。输出`a30_K81_M13_actual_third_saddle_section_and_signed_pair_at_00365.json`；实际未受根保持空并列真实材料游标，原井不重算。
-
-336实际小表[见原输出](results/runs/47777281390/extension-1-read-a30-M13-third-saddle-section-and-signed-same-thickness-barrier/output/a30_K81_M13_actual_third_saddle_section_and_signed_pair_at_00365.json)30372字节、SHA `ca3f64dcfc8ee96c3547b43f76b498fc40d54824686c208f370d1145f2db2899`；run.json2123字节、SHA `28760e06d71c15ebe25ae029ac566b12ec7e39db4b49a68c3c9648f4255bb3bd`。源88915fec4768ec3cead5a2927eae2c669070b0d5，新增平衡和源积分均为0。用`accepted_saddle.by_rule`与`accepted_minimum.by_rule`各自同源的三能相减；再与同厚M11三差比较，以M13绝对值为分母。实际鞍k<0、固定截面正、反力区间含0；净垒的5.25262%空间差不得替换成.00002137%的材料源差。原`stage`保留历史入场字符串，当前根以已核`accepted_saddle`和`accepted_pair`为准。归一分母沿用原Fourier能量，未代成单一正弦平方。
+[原文第290–297行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L290-L297) · 2075字节 · SHA-256 `c8482ff98403f509cd3bd883b3e01aec46f959f2d23971026b69eb70ca854117`
 
 ### 第337批：2447允许方向下的原源与表面小表
 
-[读取脚本](scripts/read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.py)12103字节、SHA `6b148ae24b4a19110935b236272932e0bc440b57deac021bd689429abf9df452`；[参数](parameters/read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.json)1355字节、SHA `b5c40f943742261f38107a0a3c6cb2a6680e91ce122377539138e77d92d8cf7c`；[作业](parameters/read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d_job.json)519字节、SHA `420eb05a6c0e5d9f15ce1fe6372a0bd8504b98403f76fe12a8790dbe164e2803`。原producer源1de1aa0995687d7934b08e0a7c94a72175d72418；ZIP16041777620按96626字节和完整SHA校验。输出`actual_H040_soft_free270_2447_independent_sources_faces_and_cursors.json`；输出将分别记录初场与最后已受场，须同x/d及算子才能比较各源与面网。原2435→2447位移空间差与同场源／面网差分列；319仅有停因时，相应新源和面网留空。
-
-337实际输出[见原件](results/runs/47780609256/extension-1-read-H040-soft-free270-2447-actual-sources-faces-and-material-cursors/output/actual_H040_soft_free270_2447_independent_sources_faces_and_cursors.json)27718字节／SHA `1178278f8b6ab4f3d4307356c36cdaf85b09d4b6fe603bc78c847e815a786d7b`，物理来源为319档。核`actual_stops`、`initial_field.verified_sources`及`measured_material_cursors`：G3完整1308/1308，G5/8192原部分缓存1443/2218。按`face_grids`的同x/d六有号峰及三绝峰直接重算角向差，按原主源与G3的`actual`重算物理量源差；第三源不存在时`all_three_stationary`仍为空。源接收器与后续续算均不得把面网近似能量填进正式材料源列。
+[原文第298–303行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L298-L303) · 1834字节 · SHA-256 `ac5513386670161ddd054b53aff82178902acbeb83af895cf4d8d7d6e4931699`
 
 ### 第338批：从已签1443块接至完整G5/8192
 
-[入口](scripts/contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d.py)7506字节／SHA `72650fef258e40e2e1c915030996b9109020a36bc1d84397efa9574f839fa1f9`；[参数](parameters/contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d.json)719字节／SHA `3d1eefdec087ad9965c9bba54fdb8d721c5fdc61894ca9bd5f21146edaf6ac0f`；[作业](parameters/contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d_job.json)584字节／SHA `2b1e242a221e438b9ac2117be46918bb4d0b05a4ae1b5c20f1da70675a91c6f6`。作业按原319规则接775块，预算270分钟不改变数值验收。先复核337完整回执和真实TimeOut位置，保留同x/d的原G3全记录和8192部分累加状态；`received_2447_source_at_1443_tiles.json`记录实际接入签。初场两角网直接沿用；只有位移或指簧改变才为新场重新计算。输出仍是原`actual_soft_free270_independent_rules_faces_and_same_space_correction.json`和真实源缓存，大数组留归档及完整签名。
+[原文第304–307行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L304-L307) · 1082字节 · SHA-256 `cef723c6d5fc9551dbfc23691ba9a6bb2c08314764bfd0c38bcc4be382b907bb`
 
 ### 第339批：3023场原末点与独立源游标
 
-[入口](scripts/read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.py)10423字节／SHA `272f5f03032eb037eeb7a3b5e49c0ca4a34e557773cfe6679425d56909d10995`；[参数](parameters/read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.json)1229字节／SHA `4ebea64559f482c085ab4fdc3b292fd80dc2d36287aa8dc5332135bf3d00277d`；[作业](parameters/read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d_job.json)506字节／SHA `a984b18e785e16ca830d5a3bdfa5face0566996cc555fec0de3edd5946960cb8`。官方ZIP16044008190按881843字节及完整SHA校验；原运行清单11752字节／SHA `b0e9fd7d6508138ba858c5acad22820dc66ad7bf6feb962232345adfcd2f370c`登记所有成员。读取器区分旧4436全组、入场2752/4436组和其后的各实际候选组，不把试场当作受理场；原终态须核坐标、双指位移、五力与同源／同面网。输出`actual_H080_soft_free270_3023_field_and_material_sources_after_2752_tiles.json`。材料partial NPZ只在Actions原档读取，JSONL虽在原清单，若未发布也由归档读取；无新求解、积分或路径控制。
-
-339输出[原实际表](results/runs/47785237853/extension-1-read-H080-soft-free270-3023-current-material-sources-after-tile-2752/output/actual_H080_soft_free270_3023_field_and_material_sources_after_2752_tiles.json)36236字节／SHA `1f5e93ff8308894c44da130836d666ec58dc71c4840cadf6d83959de9def5c3a`，清单2153字节／SHA `178e8cdf90b03b977bb43868a5553dcd71b995bedb04da527b4667791524eed9`。先以`stationarity`和`last_current`识别主源终态，再看`independent_sources`、`complete_terminal_sources_and_faces`及`all_terminal_rules_stationary`：当前依次为true、有G3部分2455/2614、false、null。不能因主场已驻或两级空间差通过而略去独立源；当前主场与三组已完整五候选不重算，接续用原G3尾159块及原G5/2048规则。全部比较以细级绝对值为分母，近零矩列绝差。
+[原文第308–313行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L308-L313) · 2104字节 · SHA-256 `ec9f08c81a07b10c4bd56384645f1973232797a8e1a6361d181e111c533c1575`
 
 ### 第340批：受理终场的两个独立积分及两项面网比较
 
-[入口](scripts/contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.py)17485字节／SHA `d55faaed52770b57f85e432dea820a2a8d38046b9edef33f7f38b5e35735b392`；[参数](parameters/contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.json)890字节／SHA `df2a4d51232d6a2347502b1aeb24d5ba1f869bfc0e24bbd5f05e0fcbc9494498`；[作业](parameters/contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d_job.json)645字节／SHA `85effd7559fd409f121ffde909c2e53d4de9e3981aa0c0065fb9086f73b8d402`。先在原881843字节归档中重放339回执、恢复端点bab0898e…、五力和2455块G3缓存，并核原A/W/H0和两个实弹簧反力。主G5/4096读取前后记录遍历数，必须不增；接G3原159尾块并独立读G5/2048，每源保留完整积分、投影力数组及`stationary`。输出`actual_3023_soft_free270_terminal_material_rules_and_face_grids.json`，新增两套网各保留带场身份的小JSON。若独立源不驻定或读网差超2%，保持真实失败项，不在此读取入口改场。
+[原文第314–317行](https://github.com/Rogerhu12/math-research-public/blob/ba6cfb449977253cf64cb1c717752d39044234fc/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md#L314-L317) · 1228字节 · SHA-256 `107960cb808ebd7122287305d0af5909b96b482d013b9d90a38258a0ac112920`
 
 ## 341. 读取90° M17续鞍与同厚有符号能垒
 
