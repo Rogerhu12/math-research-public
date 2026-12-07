@@ -1,0 +1,59 @@
+name: Quadratic comparisons on the intermediate physical meridians
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68-r575-quadratic-meridians.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  count:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [31, 39, 46]
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MODE: ${{ matrix.mode }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Full signed Schur moments and shifted two-sided inertia
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          area="$RUNNER_TEMP/material"
+          mkdir -p "$area"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16083758247/zip" > "$area/original.zip"
+          echo "f29c545303369e2292a62a1becc1964923542e72d53e4ef2624d6a1b62a442f1  $area/original.zip" | sha256sum -c -
+          unzip -qo "$area/original.zip" -d "$area"
+          (cd "$area" && sha256sum -c coefficient-sha256)
+          python -m pip install --quiet numpy
+          case "$MODE" in
+            39) ref=16088650732; digest=99d946bfc8b21e599e1d14add4f48fe2441c5d1d1277b73c644c087bc19c7351 ;;
+            46) ref=16088191560; digest=292d446a7fc29a6587c5ad0b905895014468ebafbbe530b7986c0c383e63d7e3 ;;
+            31) ref=16086831036; digest=7be4af4f4f8d02eb497f714f824ee02b7bd3f26e290a1e5765e3034c4d1912ba ;;
+          esac
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ref/zip" > "$area/reference.zip"
+          echo "$digest  $area/reference.zip" | sha256sum -c -
+          unzip -jo "$area/reference.zip" matched-intermediate-counts.json -d "$area"
+          python topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R575-quadratic-meridians.py "$area" "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r575-quadratic-intermediate-counts-${{ matrix.mode }}
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/material/matched-intermediate-counts.json
+            ${{ runner.temp }}/material/comparison-lo.json
+            ${{ runner.temp }}/material/comparison-hi.json
