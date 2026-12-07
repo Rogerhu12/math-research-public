@@ -4,8 +4,8 @@
 
 ## 同步、授权与运行
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 01:47:44 UTC / 413ecb124bd9eddbeb4f47e91194c947c889cb1e**。
-私库最近实际终端 pull 为 **2026-12-07 01:47:44 UTC / 3342f03b47877816882cb3776e16b1dc6d6e33f1**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 02:07:47 UTC / dc920765daa293a1a17db31e7543994d7556fef3**。
+私库最近实际终端 pull 为 **2026-12-07 02:07:47 UTC / 4ee0b11dcef661cafaf33984ee9406879f285481**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每次实际pull/NFF查两README，变只读diff/立即执行/记SHA；无force。
 新native **47720248907/J146306001923** 每20min双partial clone/pull、QUEUE/双README/NFF；wf8b2a5884/0639c973、源8ae463c0/2470ecfe。00:07:50真双pull成功后已确认退旧47692002272；320min任务预计05:27止，05:10前接替。根00:24已读bootstrap/retire两个success。无电脑/attach，根§8小UTF8 GitHub＋Actions；PAT未用/存。403轮27首01:12:44，root01:24:03唯一读恢复；各节制读写，原run不重。H<10KB/open<30KB/MD<100KB，ownlog≤5行/批；global始终全局。
 本次前完整[H记录](notes/2026-12-07-handoff-before-separating-the-harmonic-space-and-the-bare-rolling-crown.md)；[23:51开放前史](notes/2026-12-06-open-before-the-joint-physical-waist-cap-jacobian-and-the-corrected-intrinsic-paths.md)，[完整旧log](log/2026-12-06-before-the-joint-physical-waist-cap-and-corrected-paths.md)。更旧前史见各归档链接。
