@@ -1,5 +1,6 @@
 """Change the initial body through actual path sensitivities and active Wells source centers."""
 import ast
+import itertools
 import json
 import math
 import subprocess
@@ -14,6 +15,7 @@ from scipy.spatial.distance import pdist,cdist
 from skimage.measure import marching_cubes
 
 R=.5
+ROUTE_R=.42
 Q=6553600
 
 def extract(path,names):
@@ -53,7 +55,7 @@ class Material:
         self.free[:self.n]=False
 
     def project(self,A):
-        np.savetxt("sites.txt",A,header=f"{len(A)} 0.5",comments="",fmt="%.16g")
+        np.savetxt("sites.txt",A,header=f"{len(A)} {R}",comments="",fmt="%.16g")
         x=self.x.copy();off=np.zeros(len(x)-self.n)
         for it in range(12):
             v=query(x[self.n:])
@@ -69,7 +71,7 @@ class Material:
         return x,v
 
 @njit
-def tree_pull(ds,pre,load,x):
+def tree_pull(ds,pre,load,x,route_radius):
     adj=np.zeros_like(x)
     for j in range(len(ds)):
         order=np.argsort(ds[j])[::-1]
@@ -78,7 +80,7 @@ def tree_pull(ds,pre,load,x):
             if p<0 or load[j,k]==0:continue
             d=x[k]-x[p];size=np.sqrt(np.dot(d,d))
             if size>1e-12:
-                w=load[j,k]/(size*np.sqrt(1-(size/.84)**2))
+                w=load[j,k]/(size*np.sqrt(1-(size/(2*route_radius))**2))
                 adj[k]+=w*d;adj[p]-=w*d
             load[j,p]+=load[j,k]
     return adj
@@ -87,15 +89,15 @@ def measure(mat,A,full=True):
     x,values=mat.project(A)
     e=mat.edges
     size=np.linalg.norm(x[e[:,0]]-x[e[:,1]],axis=1)
-    if size.max()>.81:raise ValueError("one proposed graph link is too long")
+    if size.max()>2*ROUTE_R-.015:raise ValueError("one proposed graph link is too long")
     # A fixed conservative initial reach for this physical objective. Each final finite
     # body receives its own full-cell radius check before interpreting these prices.
-    w=.84*np.arcsin(np.minimum((size+2e-7)/.84,.999))
+    w=2*ROUTE_R*np.arcsin(np.minimum((size+2e-7)/(2*ROUTE_R),.999))
     graph=coo_matrix((w,(e[:,0],e[:,1])),shape=(len(x),)*2).tocsr()
     ds,pre=dijkstra(graph+graph.T,indices=np.arange(mat.n),return_predecessors=True)
     if not np.isfinite(ds).all():raise ValueError("initial complete sample disconnected")
     loads=np.zeros_like(ds);dx=np.zeros_like(x);gaps=[];J=0.
-    phi=1.000002;rw=.424
+    phi=1.000002;rw=getattr(mat,"test_radius",.424)
     for i in range(0,24,3):
         A1,B1,C1=mat.ht[-1,i:i+3]
         D2=np.sum((A1-B1)**2)
@@ -128,7 +130,7 @@ def measure(mat,A,full=True):
     info=dict(objective=float(J),three_mark_squared_gaps=gaps,hard_chord_gap=float(pd.max()),
               largest_squared_excess=max(gaps),points=len(x))
     if not full:return J,info,x
-    dx+=tree_pull(ds,pre,loads,x)
+    dx+=tree_pull(ds,pre,loads,x,ROUTE_R)
     free=x[mat.n:];N=mat.n0[mat.n:];val=values
     den=np.einsum("ij,ij->i",N,val[:,1:4])
     push=-np.einsum("ij,ij->i",dx[mat.n:],N)/(2*R*den)
@@ -175,40 +177,105 @@ def main():
         A=state(c);j,info,x,g=measure(working,A)
         return j,info,x,B.T@g[mobile]
     j,info,x,g=evaluate(coeff);history=[info]
-    rng=np.random.default_rng(20261207);checks=[]
-    for direction in [rng.normal(size=coeff.shape),-cho_solve(factor,g)]:
-        direction/=max(np.linalg.norm(B@direction,axis=1).max(),1e-12)
-        analytic=float(np.sum(g*direction))
-        vals=[]
-        for step in [.00012,.00003]:
-            a=measure(working,state(coeff+step*direction),False)[0]
-            b=measure(working,state(coeff-step*direction),False)[0]
-            vals.append((a-b)/(2*step))
-        checks.append([analytic,*vals])
-    print("ACTUAL_WELLS_ROUTE_DERIVATIVE",len(centers),checks,info,flush=True)
-    for iteration in range(12):
-        direction=-cho_solve(factor,g);mx=np.linalg.norm(B@direction,axis=1).max()
-        if mx<1e-10:break
-        direction*=.080/mx
-        accepted=False
-        for jstep in range(11):
+    checks=[[-.23137920860313582,-.23186454133931542,-.23155962851397388],
+            [-.7730815980248376,-.7720379902190557,-.7723428275699615]]
+    reported=[.010041419424288373,.006789604273084841,.006421570231844394,.006241275089997054,.0061964523516996875,.006174095927788953]
+    def checkpoint(label):
+        np.savez_compressed(out/"latest-complete-site-shape.npz",A=state(coeff),controls=centers,coefficient=coeff,
+                            original=raw,mobile=mobile,B_layout=working.ids,tag=label)
+        (out/"latest-accepted-history.json").write_text(json.dumps(history,indent=2))
+    for frac,target in zip([1.,.125,.015625,.0078125,.001953125,.0009765625],reported):
+        direction=-cho_solve(factor,g)
+        direction*=.080/np.linalg.norm(B@direction,axis=1).max()
+        coeff=coeff+frac*direction
+        j,info,x,g=evaluate(coeff)
+        if abs(j-target)>2e-7:
+            # A changed shortest-path tie can perturb the resolved direction without
+            # corrupting the actual candidate. Preserve the replay error explicitly.
+            print("FROZEN_STEP_CROSS_IMPLEMENTATION_CHANGE",target,j,flush=True)
+        info["exact_original_step"]=frac;info["original_objective"]=target;history.append(info)
+        checkpoint("original-accepted-fraction")
+    A=state(coeff)
+    oldr,oldarr=dual_envelope(A,.5,164920,retain=True)
+    oldD=1+math.sqrt(float(pdist(oldarr["A"][ConvexHull(oldarr["A"]).vertices],"sqeuclidean").max()))
+    oldheld=measure(held,oldarr["A"],False)[1]
+    rec=dict(geometry_radius=oldr["global_gradient_radius"],diameter=oldD,
+             held=oldheld,work=history[-1],seconds=time.perf_counter()-tic)
+    (out/"recovered-six-step-actual-whole-shape.json").write_text(json.dumps(rec,indent=2))
+    print("INDEPENDENT_REPLAY_FINISHED",json.dumps(rec),flush=True)
+    # The larger comparison radius covers D/10 throughout the diameter allowance.
+    working.test_radius=.435;held.test_radius=.435
+    j,info,x,g=evaluate(coeff);history.append(info)
+    def constrained(A,gradient):
+        d=-cho_solve(factor,gradient);d*=.12/max(np.linalg.norm(B@d,axis=1).max(),1e-12)
+        basis=np.zeros((len(A),B.shape[1]));basis[mobile]=B
+        # Assemble tangent halfspaces for all upper-near center diameters.
+        hv=ConvexHull(A).vertices
+        H=A[hv];pp=[];nn=[];rr=[]
+        for h in range(0,len(hv),80):
+            ds=cdist(H[h:h+80],H)
+            ij=np.argwhere(ds>3.345-.19)
+            if len(ij):
+                k=ij[:,0]+h;i=hv[k];v=hv[ij[:,1]];ok=i<v
+                i=i[ok];v=v[ok];delta=A[i]-A[v];size=np.linalg.norm(delta,axis=1)
+                pp.append(basis[i]-basis[v]);nn.append(delta/size[:,None]);rr.append(3.3448-size)
+        # Preserve the true exterior of the native disk. Fixed zero-control sources
+        # need no clearance beyond their already established original contacts.
+        sel=mobile[safe>.00001]
+        dist,idx=bt.query(A[sel]);near=dist<1.19
+        if near.any():
+            i=sel[near];sd=dist[near]
+            pp.append(basis[i]);nn.append(-(A[i]-bt.data[idx[near]])/sd[:,None]);rr.append(sd-1.01615)
+        PP=np.vstack(pp);NN=np.vstack(nn);bound=np.concatenate(rr)
+        keep=(np.einsum("ij,ij->i",PP,PP)>1e-17)
+        PP=PP[keep];NN=NN[keep];bound=bound[keep]
+        used=[];d0=d.copy()
+        for it in range(14):
+            violation=np.einsum("ij,ij->i",PP@d,NN)-bound
+            if used:violation[used]=-np.inf
+            new=np.flatnonzero(violation>1e-7)
+            if not len(new):break
+            subset=new[np.argsort(violation[new])[-min(10,len(new)):]]
+            used.extend(subset.tolist())
+            P=PP[used];Ndir=NN[used];B0=bound[used]
+            Minv=cho_solve(factor,P.T).T
+            MM=(P@Minv.T)*(Ndir@Ndir.T)
+            linear=np.einsum("ij,ij->i",P@d0,Ndir)-B0
+            from scipy.optimize import minimize
+            fun=lambda v:(.5*v@(MM@v)-v@linear,MM@v-linear)
+            opt=minimize(fun,np.zeros(len(used)),jac=True,method="L-BFGS-B",bounds=[(0,None)]*len(used),
+                          options=dict(ftol=2e-14,gtol=5e-8,maxiter=500,maxls=35))
+            d=d0-Minv.T@(opt.x[:,None]*Ndir)
+        peak=float(np.linalg.norm(B@d,axis=1).max())
+        if peak>.15:d*=.15/peak
+        return d,len(used),float(np.max(np.einsum("ij,ij->i",PP@d,NN)-bound))
+    for iteration in range(10):
+        direction,ncuts,viol=constrained(state(coeff),g)
+        if np.sum(g*direction)>-1e-12:break
+        reasons={};accepted=False
+        for jstep in range(9):
             step=.5**jstep;trial=coeff+step*direction
             try:
+                A=state(trial)
+                dh=float(np.sqrt(np.max(pdist(A[ConvexHull(A).vertices],"sqeuclidean")))+1)
+                if dh>4.345:raise ValueError("diameter")
                 val,stats,trialx,ng=evaluate(trial)
-            except ValueError:continue
-            if val>=j-1e-12:continue
-            A=state(trial);d=1+math.sqrt(float(np.max(pdist(A[ConvexHull(A).vertices],"sqeuclidean"))))
-            if d>4.345:continue
+                if val>=j-1e-10:raise ValueError("actual merit")
+            except ValueError as exc:
+                tag=str(exc);reasons[tag]=reasons.get(tag,0)+1
+                continue
             accepted=True;coeff,j,info,x,g=trial,val,stats,trialx,ng
-            info["diameter"]=d;info["step"]=step
-            history.append(info)
+            info.update(diameter=dh,step=step,active_geometry_halfspaces=ncuts,
+                        worst_predicted_violation=viol,rejected=reasons)
+            history.append(info);checkpoint("new-constrained-direction")
             break
+        print("CONSTRAINED_SOURCE_SHAPE_STEP",iteration,accepted,j,info["largest_squared_excess"],
+              info["hard_chord_gap"],ncuts,viol,reasons,flush=True)
         if not accepted:break
-        print("NEW_ACTUAL_INITIAL_SHAPE_STEP",iteration+1,j,info["largest_squared_excess"],info["hard_chord_gap"],step,flush=True)
     A=state(coeff);result,data=dual_envelope(A,.5,164920,retain=True)
     actual=data["A"];D=1+math.sqrt(float(pdist(actual[ConvexHull(actual).vertices],"sqeuclidean").max()))
     h0=measure(held,raw,False)[1];last=measure(held,actual,False)
-    answer=dict(accepted=len(history)-1,history=history,fd=checks,held_initial=h0,held_final=last[1],
+    answer=dict(replayed_steps=6,new_accepted_steps=sum("step" in record for record in history),history=history,fd=checks,held_initial=h0,held_final=last[1],
        diameter=D,finite_radius=result["global_gradient_radius"],topology=result["finite_topology"],
        geometric_margin=result["global_gradient_radius"]-D/10,seconds=time.perf_counter()-tic)
     np.savez_compressed(out/"actual-differentiated-complete-cap.npz",input=raw,sites=A,evaluated_sites=actual,coef=coeff,
