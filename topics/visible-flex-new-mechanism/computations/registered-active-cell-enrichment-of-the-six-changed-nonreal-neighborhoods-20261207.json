@@ -1,0 +1,18 @@
+{
+  "source_script": "scripts/r940_fill_the_actual_active_center_variance_gaps_of_the_modified_nonreal_cap_while_retaining_the_five_protected_inside_balls.py",
+  "source_git_blob": "690436dbac931f5b9b512ed03477cd0acc9c8410",
+  "dependency_blobs": {
+    "scripts/r940_install_the_entire_continuous_nonreal_hard_disk_in_the_lengthened_initial_cap_and_quantify_its_smooth_collar.py": "4a8d3001ec6d009d54ecafbeb7464d018c9a69ac",
+    "scripts/r940_evaluate_the_actual_unequal_inside_and_outside_radius_envelope_and_its_regular_boundary.cpp": "f6fe0bb6a062a9f23f815a32ad125af53a9457e4",
+    "scripts/r940_bound_the_continuous_native_and_discrete_free_center_families_separately_in_every_asymmetric_level_cube.cpp": "f2040548b7e557305fa6bdcf56d13825532c6836",
+    "scripts/r940_stream_complete_query_packets_before_emitting_their_original_nonreal_primal_dual_projection_results.cpp": "619968d4dd1acfb12e5fd86d1ee218284ea6e4ee"
+  },
+  "bank": [
+    5739680,
+    "44f86b9686c6b5c436cda11dd20b446a49190809d08dd4ddb5f0059ec9e9515f"
+  ],
+  "changed": [
+    809581,
+    "b350799d845f5b4d3fc231c107b435a07fe9d614b2d0ba45546a30c0a3076c66"
+  ]
+}
