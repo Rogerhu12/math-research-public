@@ -1,0 +1,62 @@
+name: Solve the whole initial and moving tori with true geometric support witnesses
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-and-solve-the-joint-torus-with-true-world-support-points-independent-of-the-held-station-grid.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_same_area_density_at_every_material_point_and_all_continuous_times_on_a_complete_visible_thick_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_spine_curvature_before_transporting_the_entire_torus_area_and_fix_both_actual_marks_by_an_area_preserving_map.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enforce_the_terminal_diameter_with_two_true_support_points_independent_of_training_station_selection_in_the_whole_free_torus.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the true nine-phase two-jets and fit the free physical family and tensor
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py)" = "8e4e3933c2efb9c5d069b0d85c1352d6c24e4eb7"
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+          mkdir -p staged
+          cp topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py staged/loops.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py staged/rolled.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_restore_the_same_area_density_at_every_material_point_and_all_continuous_times_on_a_complete_visible_thick_torus.py staged/conserved.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_integrate_the_spine_curvature_before_transporting_the_entire_torus_area_and_fix_both_actual_marks_by_an_area_preserving_map.py staged/canonical.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_enforce_the_terminal_diameter_with_two_true_support_points_independent_of_training_station_selection_in_the_whole_free_torus.py staged/study.py
+          test "$(git hash-object staged/rolled.py)" = "f91a08631a8a045a9713d6ec22fda965c8a4560d"
+          test "$(git hash-object staged/conserved.py)" = "fac95711b76fe5e5019fda230399520fea6f26a8"
+          test "$(git hash-object staged/canonical.py)" = "0b29acd17ff2839fdf54988e0a1d37bac46fd087"
+          test "$(git hash-object staged/study.py)" = "b16c3badd3bf40c7e2b4915ee9005e0635bdd6b3"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16086502776/zip > previous.zip
+          echo "cedc9442174c9ee86ae1fdf5a9bdb5834811e6419ab78237c58513c05daa04d2  previous.zip" | sha256sum --check
+          unzip -p previous.zip canonical-registered-nine-time-complete-torus.npz > staged/previous.npz
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16087297692/zip > previous-joint.zip
+          echo "880bdfabd78031eac1efa70aac612a7405e7c110e705b86bb1753b45ba635d4c  previous-joint.zip" | sha256sum --check
+          unzip -p previous-joint.zip summary.json > staged/previous-joint.json
+          python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: genuine-three-knot-world-torus-with-a-free-tensor-and-fixed-physical-diameter-witnesses
+          path: result/*
+          retention-days: 14
