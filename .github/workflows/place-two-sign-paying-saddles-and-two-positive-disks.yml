@@ -1,0 +1,42 @@
+name: Four physical components with exact local metrics and signed weighted loads
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-place-two-complete-sign-paying-negative-squares-with-both-positive-disks-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  place:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [0, 1, 2, 3]
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy numba
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47750499099
+          artifact-ids: '16030097430'
+          github-token: ${{ github.token }}
+          path: old/upper
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47757582066
+          name: fully-positive-receiver-candidate-2
+          github-token: ${{ github.token }}
+          path: old/lower
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_place_two_actual_fixed_metric_translation_saddles_beside_both_positive_disks_and_compute_the_weighted_cancellation.py old output ${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-signed-components-${{ matrix.mode }}
+          path: output
