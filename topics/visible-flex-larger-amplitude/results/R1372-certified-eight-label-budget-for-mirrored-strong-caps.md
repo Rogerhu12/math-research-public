@@ -88,16 +88,16 @@ Push run [47734011951](https://github.com/Rogerhu12/math-research-public/actions
 Let a material surface have the half turn and the horizontal mirror in its world coordinates. Choose the origin at their axis-plane intersection. Write the horizontal quarter-turn matrix as $J(x,y)=(-y,x)$. At one meridional station and material angle, let the points at the angles $q$ and $q+\pi/2$ have coordinates $(P,h)$ and $(Q,h')$, respectively, where $P,Q\in\mathbb R^2$ and $h,h'$ are heights relative to the mirror. The next two angles have coordinates $(-P,h),(-Q,h')$. Reflection supplies the four points with negated heights. The material correspondence is the advance by one step in each four-cycle, including on the reflected copy. Coincident marked points may be counted with their multiplicities.
 
 For this eight-label correspondence the minimum over all Euclidean motions of the maximum material error equals
-$
+$$
  d_8(P,Q,h,h')=\sqrt{|P|^2+|Q|^2-2|\det(P,Q)|+(|h|-|h'|)^2}.
-$
+$$
 Indeed, the two marked lists both have centroid zero. Their target-times-source cross-covariance, with mass $1/8$ per correspondence, is block diagonal. Its planar block is $(QP^T-PQ^T)/2=\det(P,Q)J/2$, and its axial entry is $hh'$. Each source and target mean squared norm is $(|P|^2+|Q|^2+h^2+h'^2)/2$. Translation contributes its squared length to the mean squared error. Orthogonal Procrustes therefore bounds every uniform error from below by $d_8$, including when the ambient alignment reverses orientation. To attain the bound, use the orthogonal map $\operatorname{diag}(\sigma J,\eta)$, where $\sigma\det(P,Q)=|\det(P,Q)|$ and $\eta hh'=|hh'|$. Either sign can be used at a zero. The eight errors have the same length because $P$ maps towards $Q$, and $Q$ towards $-P$, with identical horizontal squared error, while the two possible vertical errors likewise have identical squares. In untranslated coordinates, conjugate this orthogonal map by translation to the chosen origin.
 
 For the complete material surface let $L=\sup_{s,q}d_8$. Every whole-surface alignment has uniform error at least $L$. If one sign $\sigma$ works at every material point for the planar determinant and one sign $\eta$ works everywhere for the height product, the single rigid motion above attains every orbit's optimum simultaneously. Thus the whole-surface material displacement at this quarter phase is exactly $L$. The height sign condition holds, in particular, when the entire chosen half lies on one side of its mirror. No reflection restriction on the aligning motion enters this statement.
 
 When signs vary, the same orbitwise supremum remains a lower bound. Evaluating each of the four global sign choices gives the upper bound
-$
+$$
  U=\min_{\sigma,\eta\in\{-1,1\}}\sup_{s,q}
  \sqrt{|P|^2+|Q|^2-2\sigma\det(P,Q)+h^2+h'^2-2\eta hh'}.
-$
+$$
 Equality then requires a further argument. All statements concern the selected quarter-phase comparison. A finite angular and meridional sample provides individual witnesses. A global upper bound or maximizer needs continuous control of the intervening domain.
