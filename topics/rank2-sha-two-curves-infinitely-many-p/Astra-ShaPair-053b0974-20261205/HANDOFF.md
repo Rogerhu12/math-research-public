@@ -28,6 +28,8 @@ R169以固定y=P(j)、有限fine-label Z_t在全部原CM点取1：所有矩的�
 
 **R174单个linear-height整数：** 全Gaussian四次幂的整值格有固定三角基P_r及log d_r=2rlogr+O(r)。全cusp整数值CRT与同一SS mask构造单个A_i(X)∈O_F，其loghouse O(X)，每个窗口内irregular split p的A_i/p精确读原首位；额外p iff B_i=0。固定Serre-residue校准和独立q₀保证A_i真的非零，q₀从study表剔除。全split/每曲irregular密度及有限相位原样保留；坏素下界与height均linear，尚无严格常数不等式。root/global全文独审。**R174全深补篇**把截断log及其除p都放入真整值格，给共同非零A_i/p或另选A_i*，模p^a精确读原首导、loghouse O(aX)且常数不随a改变。所有irregular split的全cusp unit indicators由单权高幂极限付清，log E与log D₀逐系数消去。有限Gaussian评价格按residue簇的Vandermonde给精确index，首位signed pair像满；加形式degree不能免费增加独立读数。继续原加权像的真实常数与两个marked读数的联合约束。
 
+**R175两原导数共用同一primitive tangent：** 用原P219的137-Weyl升D及完整旧3/73/2标，构造同一个G137的第二固定测试；与原137测试在两条完整ordinary族上呈对角，非零分支交换。第二首导精确为−b⁻¹Ω_p D(0)M′219。每个local phase、73² degeneracy及其73^m、最终index顺序和Néron框已付；无新square-root选择、无D的measure假设。固定D(0)在2281的全136项证书为−16，55个A219系数与原R135逐字一致；root用V8执行完整checker，global异实现重算且双方全文审。该place仅证参考常数，不是Sha成功p。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
@@ -38,15 +40,13 @@ R169以固定y=P(j)、有限fine-label Z_t在全部原CM点取1：所有矩的�
 
 ## 当前原文核查与推进
 
-[cross/adjoint增量](notes/literature-increment-original-cross-theta-and-adjoint-derivatives-20261207.md)核Stubley、DLR、Betina–Dimitrov的准确前件。Root另亲读BDP已刊PJM260(2012)Th1/2：simple-zero或odd sign/odd discriminant前件不用于本rank2，不据此断言其conjugate Katz值。真实PURE、Hasse、固定h和固定尖点均已全审；继续原带符号总和、两源共同小Gaussian对数输入，以及逐cusp的固定Euler-log母序列。
+全部cross/adjoint、small Gaussian log、BL2017/Daas/Wang scope增量及旧逐条核查留在[截至R174全精度交接](notes/handoff-through-R174-full-precision-20261207.md)，不重做已登记内容。[Igusa/Witt主来源增量](notes/literature-increment-igusa-geometry-and-canonical-witt-lifts-20261207.md)保Gross §5与Borger–Gurney的准确使用范围。未核到直接支付原两曲跨study p非消失的外部定理。
 
-Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-small-gaussian-logs-and-average-depth-20261207.md)已读§4–5、§6.4，未用其未公认论证作前件；一般least Fermat quotient小基界已有Lenstra/Granville及BFKS2010工作，当前只自证带两原Gaussian字符的专门化。
-
-[权一空间与CM值来源增量](notes/literature-increment-theta-values-and-small-weight-one-spaces-20261207.md)已亲读BL2017完整性与A₅下界、Daas2025 Th1.1/1.2及Rem1.3；另核Wang2026 Th1.3/1.4和Rem1.5的non-CM前件，不适用于两原CM曲。未用其未审论证。
+继续同一原CM切向量的两个指定marked evaluations、共同整数的真加权格与严格高度常数。新参考非零、满几何群和共同scalar均不替代原首导的无限量词。
 
 ## 规则与同步
 
-历史actual pull、断线小文本保存及回执见交接归档。05:55:26公库fresh partial clone/pull至c34c79d8，H=a1dfa0f2与R171不可变回读逐字一致；05:55:45私库fresh partial clone/pull至f2d4a765。三规则blob未变，两树干净。旧私库超时不计成功。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行，API不冒计pull。
+历史actual pull、断线小文本保存及回执见交接归档。05:55:26公库fresh partial clone/pull至c34c79d8，H=a1dfa0f2与R171不可变回读逐字一致；05:55:45私库fresh partial clone/pull至f2d4a765。三规则blob未变，两树干净。旧私库超时不计成功。终端06:18后离线；GitHub primary限流经10分钟退避后06:28恢复，R174全深评论7473851220已补并回读。新完整稿按根8/17顺推并逐文件不可变核验；API不计actual pull。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行，API不冒计pull。
 
 #85近期R171–173各提交回执已逐字回读；06:03复核全部9个题issue标题和三活跃串全评论（163/250/97），新增e612的R1已补读并双重审核。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
@@ -57,4 +57,4 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 05:55:45 UTC
 - public_pull_observed_utc: 2026-12-07 06:01:48 UTC
-- public_api_read_commit: 7ce1a3da76fd373c5fd9580d33604977bb322f9c
+- public_api_read_commit: f48358a71f9974dce6fd434da792e4c2045f254b

@@ -494,3 +494,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R174 补充：同一整数的全精度与真正有限评价格
 
 [完整证明](results/R174-supplement-a-single-full-precision-integer-and-its-finite-harmonic-evaluation-lattice.md)。截断log及其除p本身属于Gaussian整值格，无须附加p^floor(log_p n)；共同非零A_i(X,a)/p和另一直接整化A_i*在全部irregular split窗口精确读原M′/b modp^a，loghouse O(aX)常数统一。单权高幂极限证明全cusp indicators相等，完整取消log E及log D₀。有限Gaussian evaluation全像的局部index为同residue簇的Σ(v_p(x−x′)−1)，首位signed pair像满；逐pair约束与实际原加权和的格严格区分。
+
+
+### R175：两原Mellin首导在同一个primitive CM切向量上
+
+[完整证明](results/R175-both-original-mellin-derivatives-on-one-primitive-cm-tangent.md)、[独立执行脚本](scripts/r175-common-137-tangent-reference.mjs)、[固定参考证书](results/r175-fixed-reference-certificate.json)。由原P219作137-Weyl升，给同一G137及两普通CM族的第二固定marked测试，整个weight disk上两行呈对角且非零分支交换。两首导分别严格读原M′137与−D(0)M′219，保同一Ω_p、全部2/3/73旧因子及最终index。D(0)的代数非零由固定2281证书付清；尚未证明这两个指定评价至少一个对无穷study p非零。

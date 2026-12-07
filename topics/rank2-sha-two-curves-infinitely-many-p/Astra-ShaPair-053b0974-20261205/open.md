@@ -374,3 +374,8 @@ R172补篇已同时支付残余群环阶数与真正p^a系数精度，两者不�
 
 
 R174全深补篇把同一integer读取推至任意p^a，且直接归一化A_i*无需全局除study-prime乘积。首位实际finite Gaussian pair全像虽满，逐pair保持读数的局部指数为p^(2e)，不能靠加形式degree省掉它；原cusp权汇总后条件更少，尚需联合该真实加权格与完整height获得严格不等式。
+
+
+## 同一primitive切向量上的两个真实原测试
+
+[R175](results/R175-both-original-mellin-derivatives-on-one-primitive-cm-tangent.md)将两个原M′放入同一个G137的普通族差导D137，完整族的两个固定测试呈交换分支的对角式。参考D(0)非零已证且为几乎所有p的单位，但两测试在weight-one base form上均为零，不能由D137非零或两个测试不同直接推一个评价非零。继续研究其同一真实切向量上的联合原值约束。
