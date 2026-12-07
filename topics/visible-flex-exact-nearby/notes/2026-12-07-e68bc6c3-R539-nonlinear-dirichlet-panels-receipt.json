@@ -1,0 +1,37 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "cells": 19601,
+  "method": "fixed-endpoint Green on every original cell; physical theta and true W(v) normalization",
+  "rows": [
+    {
+      "m": 3,
+      "weightedLeadingError": "0.000000000679181062283479",
+      "strongProjectedInside": "0.000000017908139949377909",
+      "strongProjectedOutside": "0.000000040270000000000000",
+      "contraction": "0.339112629955491565151737",
+      "accelerationL2": "0.000000606300764055984041",
+      "radialHessian": "0.000001604827284369099606",
+      "mixedHessian": "0.000000004990048240934739",
+      "tangentialHessian": "0.000000000563209859762807",
+      "supPhysicalSlopeOverW": "0.000000000554353969027779",
+      "maxInteriorJumpOverW2": "0.000000001108707938055558",
+      "supFieldOverW2": "0.000000000000095644232062",
+      "supportChange": "0.000000002892381857350617"
+    },
+    {
+      "m": 7,
+      "weightedLeadingError": "0.000000001357804215322554",
+      "strongProjectedInside": "0.000000025305356728474833",
+      "strongProjectedOutside": "0.000000040270000000000000",
+      "contraction": "0.531167029268957928189710",
+      "accelerationL2": "0.000000854667957307134542",
+      "radialHessian": "0.000003312130060769960874",
+      "mixedHessian": "0.000000024030378556682254",
+      "tangentialHessian": "0.000000001233445701812406",
+      "supPhysicalSlopeOverW": "0.000000001144105950221219",
+      "maxInteriorJumpOverW2": "0.000000002288211900442437",
+      "supFieldOverW2": "0.000000000000197395781612",
+      "supportChange": "0.000000005973651037776904"
+    }
+  ]
+}
