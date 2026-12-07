@@ -36,8 +36,8 @@ for i in range(cells):
     ki=hull(k1,k0);k0=k1
     nt=th+ki*cell;box=hull(th,nt)
     nx=xx+cell*box.sin();nz=zz+cell*box.cos()
-    if i%128==0:ts=th;xs=xx;zs=zz;ks=ki.upper()
-    if i%128==127:pieces.append((hull(ts,nt),hull(xs,nx),hull(zs,nz),hull(ki.lower(),ks)))
+    if i%16==0:ts=th;xs=xx;zs=zz;ks=ki.upper()
+    if i%16==15:pieces.append((hull(ts,nt),hull(xs,nx),hull(zs,nz),hull(ki.lower(),ks)))
     xx=nx;zz=nz;th=nt
 A=1-first.cos()+xx+R*(l/(2*R)).sin()
 b=first.sin()+zz+R*(1-(l/(2*R)).cos())
@@ -62,7 +62,7 @@ def gap(t):
 assert gap(q(108495,100000))>q(4,10000) and gap(q(108527,100000))<-q(4,10000)
 # The retained meridian difference is below .00012. The two positive convolutions change their
 # length difference before the common last arc by less than 2e-5, from epsilon times total variation of slopes.
-assert 2*(rad+(v*v+yc*yc).sqrt())<q(94195,10000)*10
+assert 2*(rad+(v*v+yc*yc).sqrt())<q(942,100)
 strongD=2*(rad+((A-rad)**2+before**2).sqrt())
 assert strongD<q(9419,1000)
 print('directed profile A,b',A,b,'macro clock four',A-(b*b+((c+l+2*width)/2-4)**2).sqrt(),flush=True)
@@ -92,6 +92,7 @@ def axial(i,d):
 stats=[0,0,0];worst=None;unresolved=[]
 def check(kind,si,sd,yi,yd,level):
     global worst
+    if unresolved:return
     H,Ht,rc=angular(kind,si,sd);W,U,p,wyy=axial(yi,yd)
     eta=clip((H-b)/(A-b),zero,one)
     a=1-eta
@@ -108,7 +109,7 @@ def check(kind,si,sd,yi,yd,level):
         if worst is None or w<worst:worst=w
         stats[0]+=1;stats[2]=max(stats[2],level);return
     stats[1]+=1
-    if level>=31:
+    if level>=32 or (kind>=2 and yd>=21):
         if len(unresolved)<30:unresolved.append([kind,si,sd,yi,yd,str(gap)])
         return
     if kind>=2 or (yd<=sd+1):
