@@ -17,21 +17,21 @@ function bell(jets,N){
   for(let j=1;j<=n-k+1;j++)b[n][k]=add(b[n][k],mul(I(choose(n-1,j-1)),mul(jets[j],b[n-j][k-1])));
  return b;
 }
-function blockBound(c,lower,upper){
+function blockBound(c,lower,upper,radialTail){
  const ends=[0,16,32,64,128,256,512,1024,2048,4096,8192];let ans=Z;
  for(let i=0;i<c.bands.length;i++)if(upper[1]>=I(ends[i])[0]&&lower[0]<=I(ends[i+1])[1])ans=mx(ans,I(c.bands[i]));
- if(upper[1]>=I(8192)[0])ans=mx(ans,widerRadialTail(c,I(8192)));
+ if(upper[1]>=I(8192)[0])ans=mx(ans,radialTail(c,I(8192)));
  ans=mn(ans,I(c.r));
- if(lower[0]>0n){const t=widerRadialTail(c,lo(lower));if(t)ans=mn(ans,t);}
+ if(lower[0]>0n){const t=radialTail(c,lo(lower));if(t)ans=mn(ans,t);}
  return ans;
 }
-function moments(c,orders,N){
+function moments(c,orders,N,radialTail){
  const v=I(c.v),cut=new Set([0,1,2,...orders]);for(let j=3;j<=32;j++)cut.add(j);
  for(let p=5;2**p<orders.at(-1);p++)for(let t=1;t<=32;t++)cut.add(2**p+t*2**p/32);
  const grid=[...cut].filter(j=>j<=orders.at(-1)).sort((a,b)=>a-b),prefix={};let a=Array.from({length:N+1},()=>Z);
  for(let i=0;i+1<grid.length;i++){
   const l=grid[i],h=grid[i+1],ll=l<2?Z:scale(pw(I(l),2,3),2),
-   hh=pw(div(add(scale(sq(I(h)),9),v),sq(I(c.qmin))),1,3),R=blockBound(c,ll,hh),
+   hh=pw(div(add(scale(sq(I(h)),9),v),sq(I(c.qmin))),1,3),R=blockBound(c,ll,hh,radialTail),
    t=add(sq(I(h)),scale(v,1,9)),d=add(t,scale(v,1,9));
   let even=U;for(let p=0;p<=N;p+=2){a[p]=mx(a[p],mul(even,R));if(p+1<=N)a[p+1]=mx(a[p+1],mul(mul(even,d),R));even=mul(even,sq(t));}
   if(orders.includes(h))prefix[h]=a.slice();
@@ -56,7 +56,7 @@ function coefficientRows(c,N){
  }
  return rows;
 }
-export function priceHighDerivativeRadial(Js=[2**16,2**17,2**18,2**19,2**20],N=16){
+export function priceHighDerivativeRadial(Js=[2**16,2**17,2**18,2**19,2**20],N=16,{radialTail=widerRadialTail}={}){
  if(N<4||N>32)throw Error('fixed finite derivative range');
  const edge=I('.02'),r=I('.073'),aMin=sub(I('.58'),div(mul(I('1.62'),sq(div(edge,r))),sub(U,sq(div(edge,r)))));
  if(mul(edge,aMin)[0]<=I('.005139')[1]||div(U,mul(aMin,I('.96114')))[1]>=I('2.4')[0]||mul(I('.005139'),I('.96114'))[0]<=I('.0049')[1])throw Error('true analytic inverse strip');
@@ -67,12 +67,12 @@ export function priceHighDerivativeRadial(Js=[2**16,2**17,2**18,2**19,2**20],N=1
  if(pot[1]>=I('2e11')[0])throw Error('complex Liouville potential');
  const orders=[65536,81920,98304,114688,131072,163840,196608,229376,262144,393216,524288,1048576,2097152,4194304,16777216],rows=[],constants=[];
  for(const c of currentRadialParameters){
-  const v=I(c.v),V=[v,I(9)],cs=coefficientRows(c,N),data=moments(c,orders,N),
+  const v=I(c.v),V=[v,I(9)],cs=coefficientRows(c,N),data=moments(c,orders,N,radialTail),
    beta2=pw(add(U,scale(v,1,9)),1,3),Qe=div(pw(div(I(c.qmax),I(3)),2,3),I(c.d)),tails={},dcols={};
   let fact=1n;for(let n=1;n<=N-2;n++){fact*=BigInt(n);if(n>=2)V[n]=div(scale(I('2e11'),fact),pw(I('.001'),n));}
   for(const K of orders){
    const lam=lo(scale(pw(I(K),2,3),2));if(mul(lam,I(c.A))[0]<I(2)[1])throw Error('internal monotonicity');
-   tails[K]=mul(widerRadialTail(c,lam),pw(I(K),2,3));const memo=new Map(),mom=data.prefix[K];
+   tails[K]=mul(radialTail(c,lam),pw(I(K),2,3));const memo=new Map(),mom=data.prefix[K];
    const dn=(n,k)=>{
     const key=n+','+k;if(memo.has(key))return memo.get(key);
     let ans;if(n<2)ans=sqrt(mom[2*k+n]);else{
@@ -98,9 +98,9 @@ export function priceHighDerivativeRadial(Js=[2**16,2**17,2**18,2**19,2**20],N=1
  return {status:'Same actual R556 field: complete radial remainder with arbitrary finite derivative leakage and all Sturm modes',constants,rows};
 }
 
-export function highDerivativeCompleteCaps(whole,turns,{Js=[2**16,2**17,2**18,2**19,2**20],H=2**50,N=16}={}){
+export function highDerivativeCompleteCaps(whole,turns,{Js=[2**16,2**17,2**18,2**19,2**20],H=2**50,N=16,radialTail=widerRadialTail}={}){
  const all=[...new Set([...Js,H])],oldRadial=radialPrice(all,currentRadialParameters,widerRadialTail),
-  higherRadial=priceHighDerivativeRadial(all,N),oldWhole=priceWiderCurrentCaps(whole,turns,{Js:all}),
+  higherRadial=priceHighDerivativeRadial(all,N,{radialTail}),oldWhole=priceWiderCurrentCaps(whole,turns,{Js:all}),
   oldMixed=mixedCurrentCaps(whole,turns,{H,Ls:Js}),get=(a,s,j)=>a.find(x=>x.side===s&&x.J===j),
   exact=s=>s.map(BigInt),rows=[],mixedRows=[];
  const chosen=(s,j)=>mn(exact(get(oldRadial.rows,s,j).priceQ160),exact(get(higherRadial.rows,s,j).priceQ160));
