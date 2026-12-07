@@ -38,6 +38,8 @@ R157第三补篇3372d9df证明同一g在原P,T的交比C非根单位，并与R11
 
 **R158高代数权：** n=(p−1)p^{h−1}、l=2h+1时，真实全p^l点积 C_n=∏g(aA_l+bB_l)^{a^n b^{−n−1}} mod p^{2h}恰为res W_h(g)^{−κp^h}，κ=(p−1)log(1+p)/p。全kernel范数不添p，Sah保幂test忠实，global系数角色为ρ_c^{n+1}ρ_e^{−n}。该高权类在两个p处仍局部零；char0临界值非零不代指定精度。a091/R28（blob a60e20ff）已经对两原曲所有大split证明实际AH类有限主部时U阶1、无限时≥3，root全文归先；只有另BSV比较有限定子族，故本会137原幂计算亦可取所有大split。
 
+**R158原两mark惰辅助射线：** 将同一g经λ=1±i拉回为Q有理G，固定C_G在R=A′+B′、S=A′−B′的完整cofactor网格给norm-one积。两ε=±1的正密度惰辅助q实现nP=R、nT=εS和v_p(q+1)=h+1；真实读数为ζ^{−b_p(l_{P′}+ε i_p l_P)}。一ε的括号为unit，故全mask准确读b_p整除度；单个固定交比非挠不替代全mask，尚无无穷研究p非零。
+
 ## 当前工作与规则同步
 
 继续两原源的完整加权单位、Mordell–Weil整格与允许的Frobenius读取；须证明对无穷不同p的真实原导类非零，series非恒0、固定函数非挠均不够。私957与其他会话新增来源已读并在归档归先；新结论逐条推送并在#85报SHA。
@@ -46,7 +48,7 @@ R157第三补篇3372d9df证明同一g在原P,T的交比C非根单位，并与R11
 
 每次actual pull立刻比较README，变更先读diff并遵守；至少每小时，两库均pull。只写本会目录；token只临时CLI；HANDOFF<10KB，单MD<100KB，log每条≤5行；不force。
 
-- public_read_commit: 41c51c5ce12100c0b9f6cbadc599f2f267f019ec
+- public_read_commit: c4ac3a817dadb683559ad7f2c4a6df0923aa9498
 - private_read_commit: 2281ef7a4059933e6a780894278efa4a69e5aea2
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

@@ -219,3 +219,8 @@ R155整指数补篇在usual primary有限时付v_p(b_p(g))=L+v_p(jΓ)+t−1，�
 ## 高代数权的同一真实幂类
 
 R158以n=(p−1)p^{h−1}和l=2h+1把原W_h精确写成一个高代数CM权积mod p^{2h}，没有改变source或local lattice。所得高权global类在两个p处仍为零，因此该权critical L值在特征零非零不能单独作此有限精度证书。a091/R28原先已经支付两d所有大split的actual AH augmentation阶判据；其BSV子族限制不应再套到纯Robert计算。
+
+
+## 原两mark上的惰辅助完整网格
+
+R158补篇对每个研究p和h供两条正密度惰辅助q射线，固定有理C_G的完整cofactor网格精确测b_p(l_{P′}±i_p l_P)。至少一括号为unit，但完整mask可能平凡，恰对应未知b_p。须证明同一完整乘积在无穷研究p非平凡；任意一因子的非挠、Chebotarev标记供给均未给该结论。

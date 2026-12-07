@@ -137,3 +137,9 @@ R157两mark已推3372d9df，literal rebase后读0748b62c、双README同；全文
 
 R155整指数已推884cd9f3，actual pull读ab866450，双规则同。R158全文root/global核验：C_n=res W_h^{−κp^h}，保真实全kernel、角色、整精度与忠实下降；两p处仍零。
 a091/R28原稿完整归先其两d所有大split量词，未重做阶判据；executor再连后重新partial clone并actual pull，失效终端不计成功。
+
+
+### 2026-12-07 02:12 UTC — 真实两mark的惰辅助射线
+
+R158高CM权已推7f7c20ac，非快进即rebase核规则后成功。惰辅助补篇root/global全文核：全角权、Q有理G、norm-one商、两ε原点cofactor与真实b_p的all-depth deck式齐备。
+每个p有辅助q密度尚不供无穷p的非零mask；继续其算术。两库小时pull与所有限流待发正文持续记录。

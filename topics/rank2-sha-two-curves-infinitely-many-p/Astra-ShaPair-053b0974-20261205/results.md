@@ -325,3 +325,6 @@ R155 [the exact integral Mordell–Weil index](results/R155-second-supplement-th
 ## R158 — One algebraic CM moment at every integral depth
 
 [R158](results/R158-the-algebraic-cm-moment-of-the-derived-robert-unit-at-every-depth.md) expresses the complete original logarithmically weighted Robert derivative as a single genuine algebraic CM-weight product modulo p^{2h}. Its high-level fibers collapse by the exact norm law, the ordinary augmentation kills the weight-zero term, and the full coefficient character and injective power-quotient descent are retained. Both localizations at p remain zero at that precision. The all-large-split scope is credited to a091/R28; characteristic-zero critical-value nonvanishing alone does not supply this global nonpower.
+
+
+R158 [the two inert marked rays](results/R158-supplement-the-original-robert-derivative-on-two-inert-marked-rays.md) writes the genuine full angular norm as an explicit norm-one product of one rational two-mark function on the complete cofactor grid. Both oriented rays through the original Mordell–Weil points have positive auxiliary-prime density. One orientation detects exactly the valuation of the same original b_p at every depth. No individual cross-ratio value is substituted for the complete weighted product, and the horizontal nonvanishing remains open.
