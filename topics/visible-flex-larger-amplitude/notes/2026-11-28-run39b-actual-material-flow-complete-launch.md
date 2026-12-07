@@ -205,7 +205,7 @@ raw NPZ只在原runner，故新job先依原13 whole inputs中的parent原参数�
 
 末新合点 `0ab31f4881f9e2354670f7c2851dcd0427eb736063845f98a07e0eec825dc0f9`；全部源/重生差异/每条材料初位/完整two-tolerance费用、原始逐点轨线长度SHA与未付范围逐字保以下整个终态。没有空间连续证、全时reach或完整成功声明。
 
-[完整终态主件](run39b-bent-body-flow-46148134174-1.json)与[原始字节恢复表](2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json)第 Run39b 行给出原请求、两处来源和恢复指令。复原后 82958 B，Git 3ad6ca7b30d73a548b106dafb99189c88beaf287，SHA-256 27d755c34e5572873a783b65eac7e1a878dfcb9e13e7bc5880237c79907791d8。旧笔记的内嵌版本见[原始提交](https://github.com/Rogerhu12/math-research-public/blob/963034c966270fcac1d746f2fb2a1bd28c75743e/topics/visible-flex-larger-amplitude/notes/2026-11-28-run39b-actual-material-flow-complete-launch.md)。
+[完整终态主件](https://github.com/Rogerhu12/math-research-public/blob/6c439547bcf216e9c2f825ef41a31991f7377425/topics/visible-flex-larger-amplitude/notes/run39b-bent-body-flow-46148134174-1.json)与[原始字节恢复表](2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json)第 Run39b 行给出原请求、两处来源和恢复指令。复原后 82958 B，Git 3ad6ca7b30d73a548b106dafb99189c88beaf287，SHA-256 27d755c34e5572873a783b65eac7e1a878dfcb9e13e7bc5880237c79907791d8。旧笔记的内嵌版本见[原始提交](https://github.com/Rogerhu12/math-research-public/blob/963034c966270fcac1d746f2fb2a1bd28c75743e/topics/visible-flex-larger-amplitude/notes/2026-11-28-run39b-actual-material-flow-complete-launch.md)。
 
 
 原索引/分卷已逐字核取；以下 whole-file 固定身份保全部原字段与失败/未知，不复制科学raw，不把统计进度当完整报告。
@@ -222,3 +222,8 @@ raw NPZ只在原runner，故新job先依原13 whole inputs中的parent原参数�
   }
 ]
 ```
+
+
+## 2026-12-07：已完成生成终态的固定恢复入口
+
+仅当前72716B派生终态按根15退出现行树；13个独立科学源/参数/原Run39观察均逐项Git/SHA256复核仍在main，本完整数学/失败报告、原request、delivery及原始字节恢复表全部保留。特别保留Run39终态，因为本次完整重生把它作为实际输入。当前终态Git ffea3a6132ef501cf22b9572bca32aa6ea7ae224、SHA256 4edfafc1eb4d178f67760e2d2ceb4025e359101a54554d2af27a206a0218283a可从上述固定提交逐字取回；原82958B版本身份与恢复法仍见前文，二者不混。完整再执行方法与清退范围见[恢复记录](2026-12-07-generated-actions-retirement.md)。原39的未执行流、全域误差与reach等未知不因本次清退改变。
