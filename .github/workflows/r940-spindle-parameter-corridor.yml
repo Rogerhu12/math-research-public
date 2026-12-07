@@ -1,0 +1,34 @@
+name: Enclose the complete aspect and height corridor of both caps
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261207-continuous-cap-aspect-and-height-corridor-normal-tube.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enclose:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_a_connected_corridor_of_physical_spindle_aspects_and_heights_on_the_entire_joined_closed_sphere.mjs
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_full_spindle_cap_smoothing_and_capsule_support_for_every_height_in_the_meridian_root_bracket.mjs
+      - name: Enclose positions, normals and principal curvature on every polar transition
+        run: |
+          set -euo pipefail
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_a_connected_corridor_of_physical_spindle_aspects_and_heights_on_the_entire_joined_closed_sphere.mjs)" = "26703b9270107208a41c8cae7621d607cd6a5a31"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_the_full_spindle_cap_smoothing_and_capsule_support_for_every_height_in_the_meridian_root_bracket.mjs)" = "a6f2ca434af4a18d514dc1372107c289b8035771"
+          node topics/visible-flex-new-mechanism/scripts/r940_certify_a_connected_corridor_of_physical_spindle_aspects_and_heights_on_the_entire_joined_closed_sphere.mjs | tee aspect-height-polar-corridor.jsonl
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: directed-physical-spindle-aspect-and-height-corridor
+          path: aspect-height-polar-corridor.jsonl
+          if-no-files-found: error
