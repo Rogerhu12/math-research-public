@@ -195,3 +195,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Built an integral Wronskian cochain of the actual Hamilton source and a fixed old translate; accounted for the norm-one parity and all eight shells.
 - Proved that its unit residue is the sixteenth power of the whole original angular product. Independent original-table checks at Q=1801 give (312,0) and (42,0) modulo 450.
 - Root/global audited the argument. The global elliptic Hecke projection and the infinitely-many-study-prime nonvanishing remain open.
+
+
+### 2026-12-07 03:42:55 UTC — R163 two local elliptic types
+- Constructed exact dyadic/137/89 tensor tests and proved the finite remote-evaluation spanning lemma by weak approximation.
+- Both the characteristic-zero E1-sign class and the residual E137-sign class preserve the entire original angular row and its 16D-th-power period.
+- Root/global independently audited the proof; root read TYZ's full norm-two action. The global good-Hecke localization and usual marked map remain open.

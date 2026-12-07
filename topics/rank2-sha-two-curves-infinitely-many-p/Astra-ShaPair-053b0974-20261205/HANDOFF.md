@@ -36,6 +36,8 @@ R129/R137保两原曲、全旧标、split/inert研究p和全h的whole-primary；
 
 **R163整调和period补篇：** 原Hamilton Φ与固定137-translate的Wronskian在char0整调和；norm-one闭8-shell逐项保负central、dyadic及全angle。其unit residue精确为原两完整angular product的16次幂；Q1801的原表checker与root/global独审通过。尚无指定椭圆good-Hecke投影或跨研究p非消失。
 
+**R163局部types第二补篇：** 精确TYZ六character tensor、137两不同compact types及89符号，加有限remote translates的weak-approximation eval跨度，构造E1参考sign的char0 class与E137 sign的mod p^a class。两者8-shell收缩均恰原Φ，period为原product^{16D}（D固定整denominator）。原B₂×含norm2 action已亲核TYZ。good-Hecke全局局部化与usual标记映射仍缺。
+
 ## 文献与当前推进
 
 Root已重读Bachmann作者12月6日五页原稿：[原PDF](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。旧Lean同提交归先；该短区间整矩阵的local 27/2与arch13不能直接套到原椭圆全mask。真实p扭点平移通常不下降到y/x的P¹，原完整点积尚无同样rank缺口。继续原共同g_+的全mask和原theta同度迹算子的实际复合，不停在等价判据。
@@ -46,9 +48,9 @@ Root已重读Bachmann作者12月6日五页原稿：[原PDF](https://henrikbachma
 
 #85评论7469618728实际报R157交比/R155整指数/R158三项；旧字段漏掉的R156四lift/R157小smoothing已在7469694402补齐。7469785486报R158两ray、R159主稿及补篇；7469927025报R160/R161，7470279007报R162；R163/R164已native推送bc2ef465/7200f398，issue评论因API限流暂存，恢复后补交。持续逐结论commit/push/评论，只写本会目录。每次pull比较README、变则先读diff；两库至少每小时actual pull。token仅临时CLI，HANDOFF<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 1de1aa0995687d7934b08e0a7c94a72175d72418
+- public_read_commit: 46c109e22d1a855b50faf1b6f594f6d3e5ea37c0
 - private_read_commit: 36d4b17ea99cebecfee4975e91a2075162d13be5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 03:38:45 UTC
+- public_pull_observed_utc: 2026-12-07 03:44:23 UTC

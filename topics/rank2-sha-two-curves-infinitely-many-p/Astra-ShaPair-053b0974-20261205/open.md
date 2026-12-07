@@ -265,3 +265,6 @@ The [complete R164 Eisenstein decomposition](results/R164-supplement-the-full-di
 ### R163 harmonic period: preserve the global target
 
 The [integral harmonic-period construction](results/R163-supplement-an-integral-harmonic-period-for-the-complete-negative-angular-product.md) realizes the entire original negative angular product, to a fixed sixteenth power, at the same auxiliary curve. Harmonicity is integral in characteristic zero, with all eight old phases and axis masses accounted for. It does not identify this edge class with the simultaneous good-prime Hecke eigensystem of the original elliptic target. That localization and its usual marked Selmer interpretation are still required.
+
+
+The [second harmonic supplement](results/R163-second-supplement-the-two-elliptic-local-types-in-the-original-negative-edge-period.md) now pays all named local elliptic types and Q-new signs while preserving the full old row. The remaining comparison is at the simultaneous good-prime Hecke eigensystem, not a missing dyadic or 137 normalization. Fixed remote translates give an actual spanning evaluation map; they do not prescribe the global Hecke eigenvalues.

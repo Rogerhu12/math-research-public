@@ -369,3 +369,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R163 supplement — An integral harmonic period retaining the whole original negative packet
 
 [Proof](results/R163-supplement-an-integral-harmonic-period-for-the-complete-negative-angular-product.md) and [verifier](scripts/r163-original-negative-harmonic-period.mjs). A Wronskian of the original Hamilton eigenfunction and one fixed old translate is an integral harmonic cochain on the auxiliary norm-one graph. The exact eight-shell closed apartment retains the negative central sign and the original dyadic table. Its unit-period residue is the sixteenth power of the complete original real or imaginary angular product. The normalization at Q=1801 is checked from the original integer packet. A global elliptic Hecke projection and nonvanishing across study primes remain to be established.
+
+
+### R163 second supplement — Exact local elliptic types with the same full angular row
+
+[Proof](results/R163-second-supplement-the-two-elliptic-local-types-in-the-original-negative-edge-period.md) constructs two fixed tensor tests. One is a characteristic-zero harmonic edge class with the reference E1 Q-new sign; the other is harmonic modulo p^a with the original E137 sign. The complete dyadic representation, the two distinct 137 compact types, an auxiliary 89 character and fixed remote evaluations give the whole original angular row on every one of eight shells. The remote evaluations span by a proved weak-approximation argument, with only a fixed denominator. Both period residues are the same original product to power 16D. The simultaneous good-prime Hecke localization and the marked Selmer map remain open.

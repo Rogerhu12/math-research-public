@@ -73,3 +73,8 @@ R163 pays the complete Hecke frame relation and its nonzero 18^{16} forcing. Giv
 ## J. Exact binary theta forms still require their original CM values
 
 R164 identifies both whole original middle-jet sequences at one fixed CM point and the actual divided ordinary quadratic digit. The outstanding nonvanishing concerns that CM evaluation, not the q-expansion at a cusp. No infinitely-many-prime result follows solely from the integral Fermat-quotient coefficient formula or from the real-period and sequential-period literature reviewed with it.
+
+
+## K. Matching all named local types still leaves a global Hecke question
+
+The second R163 harmonic supplement constructs actual integral/residual edge classes with the E1 or E137 types at every named old and added place, and the correct Q-new sign. It retains the whole original angular row. No assertion identifies their localization at the simultaneous good-prime elliptic Hecke system or their arithmetic marked image. A compact representation type does not specify those unramified eigenvalues.
