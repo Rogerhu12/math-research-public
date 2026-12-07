@@ -32,7 +32,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install the pinned numerical runtime
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
       - name: Fetch and verify the exact new source and original saved physical field
         env:
           GH_TOKEN: ${{ github.token }}
