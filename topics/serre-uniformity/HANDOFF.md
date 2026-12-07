@@ -16,6 +16,12 @@ R2102正接触初次CAS11:05:20 UNKNOWN立即触发上面实际双pull；fresh�
 
 ## 最新正式结论
 
+- **R2105**：[原c₆立方的唯一层24与大分歧接触](results/R2105-the-level-24-system-and-ramified-contact-for-a-cubic-c6.md)。全分母/全K：p必2mod3，K在5/7/11/13全裂、3不惰，5理想阶≥6故hK≤5全排；必有q≥17原ram且落立方接触奇赋值。primitive(A,2v³)=1的全v、无支撑限制全p37；非primitive须共同q的奇vA<2vv。m立方再迫p11mod12及一真ram q≥p²/4（q2mod3则≥p²）。固定56个非CM次数≤2不变量给全该族异常素上密度0；大类数/大接触及单个大SS素仍留。
+
+R2105源85e1c719/blobed377f5e、41b098a0/blob83b49b4a根全文核；BS精确层及FK Th7/13原页直接读，root实际A24/H有限点数和五阶类群证书吻合。
+
+R2104成功51bc39e0da8b56b6468e2615e4c9cd4dde37eb3f/blob3e9c097bf88c52816ecf35c0c0beea45aa2832eb，已逐字回读。
+
 - **R2104**：[本原短式的实际商与任一系数](results/R2104-the-actual-cartan-field-and-either-coefficient-on-primitive-short-equations.md)。全互素整数A,B、全奇偶符号，若任一C∈{A,B}的每个q≥5估值被p整除则全p37满；尤其任一系数为带号2/3单位则另一系数任意互素，全p37。全部primitive原K只{i,M}精确二表，4∥B全空（公共奇因子1/3mod8亦空）。真实辅助核24/96/162、单位边和非有理81全付；一般24S Hecke determinant只无重复P₀，固定支撑M_T有效。非primitive一般支撑仍未全排。
 
 a40d9491/blob7a427999与27dad2a0/blob76b05d75两全文根读，global/height/kummer交叉独核。BS和BVY原接口全核；root实际固定点数54的5迹±3，96的7迹±4，162的7迹−4/2/2/−4；81二次新形a7=2直接读。亏格/旧空间递推亦实际核完备。单位边界独立整数证明。无原p扩扫。
@@ -30,15 +36,13 @@ R2102原完整二表成功818edbccc3390de2e81b14c98242b964c389950b：b1/2/5/7/10
 
 ## 已冻结与当前根核
 
-1. 拟R2105 c6cube母稿：85e1c719518cf5c1a318f033d07d8e899360cc3d/blobed377f5e72a406d75ee5d902e4fffac4fe96ef8d，notes/2026-12-07-the-level-twenty-four-frey-curve-at-the-original-cubic-c6-primes.md；合41b098a04e417dd2f8f6e913cf1cd56f9b0b140a/blob83b49b4a4ac0a136844d7a2e5bebd69506a73ee6，notes/2026-12-07-the-split-prime-at-three-and-supersingular-specializations-for-an-original-cube-c6.md。root两全文已读，BS精确层及FK作者arXiv1607.01218 Theorems7/13直接读。root实际h5有限整数证书及A24/H的5/7/11点数吻合，global/height/kummer独核。全部c6cube p1mod3空、K5/7/11/13裂，5理想阶≥6故hK≤5空，primitive(A,2v³)全v全p37；m立方时p11mod12且一真ram q≥p²/4，q2mod3则≥p²；全c6cube仅上密度0，非总绝对界。待写正式母稿。
+1. 拟R2106 正平方c4的972母稿e5eb499b260efb302146ef658ac8888d96036090/blob656c21fbb44de760514dd9bcd9a881ca51decb8a，notes/2026-12-07-the-level-972-certificate-for-square-c4-and-a-numerator-cube-away-from-six.md。root全文、GP源码均亲读并实际跑：35轨，非零gcd{3,6,9,12,15,18,72,81}，10零项全Sturm匹配9个j0，10单位余空；global独跑、kummer BVY原接口独核。原m在6外立方全p37，含全部primitive A−3w²（180e稿并入不另号）。height在补同一原E的m−1728n在6外立方互补条件；q t0/∞均须单独列，不假反射J′异常。最新稿须根全文核后才更改覆盖。精确GP当前/dev/shm/serre-fixed972/cert-full.gp已执行exit0，终端丢失可从稿复现。
 
-2. 拟R2106 正平方c4的972母稿e5eb499b260efb302146ef658ac8888d96036090/blob656c21fbb44de760514dd9bcd9a881ca51decb8a，notes/2026-12-07-the-level-972-certificate-for-square-c4-and-a-numerator-cube-away-from-six.md。root全文、GP源码均亲读并实际跑：35轨，非零gcd{3,6,9,12,15,18,72,81}，10零项全Sturm匹配9个j0，10单位余空；global独跑、kummer BVY原接口独核。原m在6外立方全p37，含全部primitive A−3w²（180e稿并入不另号）。height在补同一原E的m−1728n在6外立方互补条件；q t0/∞均须单独列，不假反射J′异常。最新稿须根全文核后才更改覆盖。精确GP当前/dev/shm/serre-fixed972/cert-full.gp已执行exit0，终端丢失可从稿复现。
+2. kummer同一CM全最高层稿f63bc6ab4356dedbb348fdc05a64777b4383d06f/blobe06ea94ee158fda82d8e20fe8620e1d824b63e2d，notes/2026-12-07-one-rational-cm-curve-at-every-exceptional-depth-of-a-primitive-short-equation.md，root待读。全部primitiveK仅i/M，同一个Q-CM同源类跨全部p再提全P。Gaussian A3x²且8|B输入早由R2101全空不计新；新Eisenstein A9x²两行P²相位、>.9906密度竖族和x=±5r^h任B素于3x全排，理论唯一47以固定j1296的四项Hasse付，不扫原p。有限迹不推原E同源，所有局部整格提升须根核。
 
-3. kummer同一CM全最高层稿f63bc6ab4356dedbb348fdc05a64777b4383d06f/blobe06ea94ee158fda82d8e20fe8620e1d824b63e2d，notes/2026-12-07-one-rational-cm-curve-at-every-exceptional-depth-of-a-primitive-short-equation.md，root待读。全部primitiveK仅i/M，同一个Q-CM同源类跨全部p再提全P。Gaussian A3x²且8|B输入早由R2101全空不计新；新Eisenstein A9x²两行P²相位、>.9906密度竖族和x=±5r^h任B素于3x全排，理论唯一47以固定j1296的四项Hasse付，不扫原p。有限迹不推原E同源，所有局部整格提升须根核。
+3. global原位六次/四次3c42b5be99e2f4c9b9d0c95f2901d8505d8ac02c/blob04130aaab5e755427cc71756cbbb099b61c83110，notes/2026-12-07-primitive-sextic-and-quartic-equations-at-the-same-positive-rational-invariant.md，待根全文与最终主源核。固定d阈不得用旧稿；d2/3原六次及d1/2/3原四次全p37，d5/6/7等有各自阈值，d变大仍留。
 
-4. global原位六次/四次3c42b5be99e2f4c9b9d0c95f2901d8505d8ac02c/blob04130aaab5e755427cc71756cbbb099b61c83110，notes/2026-12-07-primitive-sextic-and-quartic-equations-at-the-same-positive-rational-invariant.md，待根全文与最终主源核。固定d阈不得用旧稿；d2/3原六次及d1/2/3原四次全p37，d5/6/7等有各自阈值，d变大仍留。
-
-5. 八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c与单因子666bdc8a0f56a5b868adca656770731ae4ad15c9/blobe648aa2ba0deb1e650418ab6b71ed40d2fe826f1，路径见前档。root待全文，global/height独核。必须先非零一个因子；另一因子或S4四次域至少三阶中心零不是绝对矛盾。七母dacd92cbf8c817a604f56d70307d9c26b9dd9ef7/blob9624d7ff30eac5b11f62bb7ef2d57375be76ae34根全文/global独核；Furio–Lombardo Th1.5与ELMV Prop3.4原页已直接读，固定七type与原period接口待根核。
+4. 八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c与单因子666bdc8a0f56a5b868adca656770731ae4ad15c9/blobe648aa2ba0deb1e650418ab6b71ed40d2fe826f1，路径见前档。root待全文，global/height独核。必须先非零一个因子；另一因子或S4四次域至少三阶中心零不是绝对矛盾。七母dacd92cbf8c817a604f56d70307d9c26b9dd9ef7/blob9624d7ff30eac5b11f62bb7ef2d57375be76ae34根全文/global独核；Furio–Lombardo Th1.5与ELMV Prop3.4原页已直接读，固定七type与原period接口待根核。
 
 ## 持续剩余量词
 
