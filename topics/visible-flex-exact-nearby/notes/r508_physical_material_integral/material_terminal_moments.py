@@ -183,6 +183,40 @@ class MomentMeridian(PolynomialMeridian):
         return super().element(stream,l,r)
 
 
+def cone_test(paths,L,R,m,p):
+    mus=None;cells=[]
+    for path in paths:
+        with path.with_name('cones.ndjson').open() as source:
+            mu=json.loads(next(source))
+            if mus is None:mus=mu
+            if mu!=mus:raise ValueError('incompatible Dirichlet comparison parameters')
+            cells.extend(json.loads(row) for row in source)
+    cells.sort(key=lambda a:a[0]);starts=[row[0] for row in cells]
+    if any(a[1]!=b[0] for a,b in zip(cells,cells[1:])):raise ValueError('gap in Dirichlet cones')
+    points=np.r_[L,R[-2::-1]]
+    reports=[]
+    for pdiv in (3.14159265358979,2*p-1):
+        lower=[];failed=[]
+        for l,r in zip(points,points[1:]):
+            i=bisect.bisect_right(starts,l)-1;j=bisect.bisect_left(starts,r)
+            if i<0 or j<=i:raise ValueError('invalid cone domain')
+            a=cells[i:j];h=(r-l)*(1+1e-14);w=(h/pdiv)**2
+            v=max(row[2] for row in a)+1e-18
+            vals=[]
+            for k,mu in enumerate(mus):
+                if all(row[k+3] is not None for row in a):
+                    g=max(0.,-min(row[k+3] for row in a))+1e-18
+                    vals.append(mu-w*((3*m)**2*g+v))
+            if not vals:lower.append(None);failed.append(float(l));continue
+            val=max(vals)-4.5e-6*(1+w*(1+(3*m)**2))
+            val-=1e-11*(1+abs(val)+w*(1+(3*m)**2))
+            lower.append(val)
+            if val<=0:failed.append(float(l))
+        reports.append(dict(verifiedPositive=len(lower)-len(failed),panels=len(lower),
+            minimum=min(x for x in lower if x is not None),failedFirst=failed[:8]))
+    return reports
+
+
 def graded_grid(bank,spacing,outer):
     src=bank.head['grid'];mid=src[bank.head['anchor']]
     knots=[src[0],4.48,4.64,4.670,mid,6.233,6.263,6.423,src[-1]]
@@ -205,6 +239,7 @@ if __name__=='__main__':
     for spec in z.model:
         pieces=spec.split(',');p,h,outer=pieces[:3]
         L,R=grid(bank,float(h),float(outer)) if len(pieces)==3 else graded_grid(bank,float(h),float(outer))
+        print(json.dumps(dict(model=spec,lockedFullAndComplementCones=cone_test(z.bank,L,R,z.m,int(p)))),flush=True)
         m=MomentMeridian(z.m,int(p))
         result=m.close(m.half(bank,L,False),m.half(bank,R,True));mat=m.terminal
         if z.save:
