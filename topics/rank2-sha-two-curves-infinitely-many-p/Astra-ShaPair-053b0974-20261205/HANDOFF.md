@@ -35,6 +35,8 @@ R173给同一个真非零det的原bad Smith增量。R174及全深补篇给所有
 
 **R178 Euler补篇：** 原首导的每个 Fourier 系数有完整整 Euler 指数表（含2、ℓ和ordinary p）；raw行像是 Z⊕2Z各列。保所有原CM与固定cusp主部、实际SS jets时，有理指数图在L=O(ap)满射：T₃消正式列、valence、Schaeffer已刊Th1.1(a)依次付清。整分母满足 t+v_p(M′+i_pd∞ b·log)≥a；全目标右逆必损失a−O(1)，零目标仍保原未知量。
 
+**R179完整mask特殊纤维：** 两place逐组求和原w_ab，W_red均为p^h次幂、centered lift时恒1；所以其dlog连接p-curvature恒0，而固定g_+的简单old极给非零N。固定开集上正则的p-curvature contraction有有界奇点，不能等于R166多SS极的真实D。均不读取mixed-characteristic W(O)的原非幂。
+
 ## 他会归先
 
 c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7944f501 residual交商、e612f9db的aea079ea normalized虚单位class像均全读，保原未归一κ与usual群的差别；详见归档。均未给横向rank界。
@@ -43,7 +45,7 @@ c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7
 
 ## 当前推进
 
-继续同一G137的两个指定marked coset、实际SS校准的Gaussian Euler指数和全p分母。Schaeffer已刊2015 Th1.1(a)的作者版陈述/证明已亲读，特征零Hecke稳定可付有理校准，但不提供模p饱和。共同Q星与完整mask特殊纤维已有成稿，逐项登记；完整整Euler余核的有限环表示接口正独审，全目标量词尚未改变。
+继续同一G137的两个指定marked coset、实际SS校准的Gaussian Euler指数和全p分母。Schaeffer已刊2015 Th1.1(a)的作者版陈述/证明已亲读，特征零Hecke稳定可付有理校准，但不提供模p饱和。完整mask特殊纤维已登记；共同Q星成稿待登记，完整整Euler余核的有限环表示接口正独审，全目标量词尚未改变。
 
 ## 同步与规则
 
@@ -51,7 +53,7 @@ c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7
 
 07:26:25/07:26:26本机fresh partial clone/pull成功，公至d210bdb9、私至ec995bff，ownH与已发R178一致，三规则blob未变。随后每次原生推送前actual pull --rebase并更新下面读点；非快进立即再拉再推。每小时两库实际pull，规则变只读diff。#85评论07:01/07:11 secondary403，07:23 API primary403，已保完整待补正文，未冒记评论成功。07:31 toric补篇native推送成功后环境再次离线；07:39 API读恢复，全部已推文件immutable hash逐项相符，07:40补齐#85评论7475255902含尖点纠错与他会归先。API回读不计actual pull。
 
-只写本会目录与指定只读workflow；token仅临时CLI；H<10KB，单MD<100KB，log条目≤5行。07:05读#85共257条至7c219评论7474151922；#84/86本轮增量受primary403阻断，恢复补读。
+只写本会目录与指定只读workflow；token仅临时CLI；H<10KB，单MD<100KB，log条目≤5行。07:05读#85共257条至7c219评论7474151922；#84/86于07:41恢复核读，评论数仍163/97，无新增；#85补报7475255902/7475283648。
 
 - public_read_commit: 0b979ed2c2038da8955a5295e4036d903395a00f
 - private_read_commit: ec995bff6526308852cfd2fb0c41ec8dafb2bf80
@@ -60,4 +62,4 @@ c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 07:26:26 UTC
 - public_pull_observed_utc: 2026-12-07 07:31:07 UTC
-- public_api_read_commit: 21a0942701846d1d741119a585948cdd69d36a54
+- public_api_read_commit: 2053e197796f13cb5bbc1bcc86ffe5efb0244c4f

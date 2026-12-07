@@ -392,3 +392,8 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved the complete integral Euler table, including 2, old ℓ and the true ordinary endpoints, and the exact Z⊕2Z raw row image.
 - Used the actual T₃ correspondence, valence and Schaeffer's published characteristic-zero theorem to prescribe every exponent rationally while retaining all supersingular jets and original affine polar data; proved the precision-sized unavoidable loss for a uniform integral right inverse.
 - API reads recovered; comment 7475255902 registers R177/R178, the cusp correction, toric supplement and peer attribution. Native is offline again; continue the finite-ring integral obstruction and original nonvanishing.
+
+### 2026-12-07 07:44 UTC — The two special fibres of the complete Robert product
+- Summed the full original logarithmic weights at both ordinary places: the reduced product is always a p^h-th power and is identically one for centered lifts.
+- Computed the distinct p-curvatures of the reduced product and fixed simple-divisor logarithmic connection; retained the exact bounded-support limitation on regular contractions.
+- Root and literature review read the complete proof; this does not test the mixed-characteristic original value. Issues #84/#86 have no new comments at the recovered read.

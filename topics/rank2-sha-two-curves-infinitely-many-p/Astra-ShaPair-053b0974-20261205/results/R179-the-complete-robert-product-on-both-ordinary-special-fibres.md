@@ -1,0 +1,26 @@
+# Specialization of the complete Robert product at the two ordinary places
+
+Let $K=\mathbf Q(i)$, and keep the curve, fixed quadratic extension $K'$, normalized function $g_+$ and old packet of [R160](R160-one-fixed-miller-function-for-both-original-wild-derivatives.md). Fix a sufficiently large split study prime $p$, put $m=p^h$, $M=p^{h+1}$, $h\ge1$, and work over the actual division field $L=K'(E[M])$ of [R162](R162-gaussian-translates-of-the-original-two-curve-robert-product.md). Write $U=(\mathbf Z/M)^\times$. Use the two specified primitive CRT points $A,B$, with $A$ connected at the first ordinary place, $B$ connected at the opposite place, and the original exponents
+$
+ w_{a,b}\equiv-b^{-1}j(a/b)\pmod m,\qquad
+ j(t)=\log_{1+p}\langle t\rangle\bmod m .
+$
+As in R162 the moving function is
+$
+ W(Z)=\prod_{a,b\in U}g_+(Z+[a]A+[b]B)^{w_{a,b}} .
+$
+Its class modulo $m$-th powers and its arithmetic value at $Z=O$ use the whole original logarithmic weight.
+
+**Claim.** At every place of $L$ over either of the two study places, the reduction of $W$ is an $m$-th power in the function field of the good special fibre. If each exponent is represented by its unique integer in $[-(m-1)/2,(m-1)/2]$, the reduction is identically $1$ at both places.
+
+After excluding the fixed bad primes, the old torsion sections defining the simple divisor of $g_+$ are disjoint and have order prime to $p$. The equality $g_+(O)=1$ and the disjointness from $O$ give vertical order zero on the smooth model. All torsion sections extend by properness, and translation by a section is an automorphism of the abelian scheme. Reduction of every factor at the generic point of the special fibre is therefore its indicated translated rational function, with its original scalar. These facts remain valid after the ramified division-field base change.
+
+At the first place every $[a]A$ specializes to $O$. Thus the exponent of $\widetilde g_+(Z+[b]\widetilde B)$ after grouping by $b$ is $\sum_a w_{a,b}$. For fixed $b$, $j(a/b)$ runs through $\mathbf Z/m$ exactly $p-1$ times, and multiplication by $-b^{-1}$ permutes that ring. In particular the sum is zero modulo $m$; the centered representatives sum to zero as integers. At the opposite place every $[b]B$ specializes to $O$. Here $j(-1)=0$ and $w_{a,-b}\equiv-w_{a,b}\bmod m$, so the sums over $b$ have the same asserted divisibility, or literal vanishing for the centered representatives. This proves the claim over the residue field itself for every $h$. In the characteristic-zero function field, R162 instead exhibits an individual valuation equal to $-1\bmod m$. Its proof records collisions of connected torsion in the special fibre. The calculation above sums the exponents at those collisions. R68's Serre–Tate depletion and R69's tame Miller norm concern different functions.
+
+**Two logarithmic connections.** The preceding calculation gives $d\log\widetilde W=0$ on the special-fibre function field. Consequently its rank-two logarithmic connection $d-N\,d\log\widetilde W$, for a constant matrix $N\ne0$, $N^2=0$, has zero $p$-curvature. This holds independently of the mixed-characteristic power test $W(O)\in L^\times/L^{\times m}$ in R160.
+
+In contrast, the fixed logarithmic connection $d-N\,d\log g_+$ has nonzero $p$-curvature on the good reduction at each sufficiently large $p$. At any geometric simple zero or pole use the parameter $t=\widetilde g_+^{\,\pm1}$ on the completed curve. In characteristic $p$ the derivation $D=t\,d/dt$ has $D^{[p]}=D$. Thus $(D\mp N)^p-(D\mp N)=\pm N$ on the punctured formal disk. This calculation retains a simple old divisor point before the moving translates are summed. The fixed finite-image Artin local system, viewed as the descent of the trivial connection on its finite étale cover at the good places, also has zero $p$-curvature by étale descent.
+
+**Regular contractions on the fixed modular curve.** Restrict here to R166's simultaneous irregular split primes and its common smooth fine modular curve $X$. For each of its two actual meromorphic weight-one tangents on $X_p$, the number of distinct supersingular poles is $\gg p/(\log p)^2$. Indeed R166 proves this support bound for the actual simple residues against its fixed meromorphic test. Outside the bounded support of that test's divisor, nonzero residue implies a genuine simple pole of the tangent. See the [two-star calculation](R166-two-small-gaussian-primes-and-local-rank-two-at-supersingular-points.md).
+
+Suppose an algebraic connection on $X$ and a proposed algebraic contraction of its $p$-curvature extend regularly on the complement of a fixed divisor $S$, allowing Frobenius pullback of the tensor factors. After finitely many exceptional primes, the $p$-curvature and any such regular contraction are regular on $X_p\setminus S_p$. Pulling back $S_p$ by absolute Frobenius preserves its underlying geometric support, of bounded cardinality. Such a contraction cannot equal the meromorphic tangent on $X_p$ for all large primes in this family. A division by the moving Hasse invariant or a separate cohomological specialization has different regularity hypotheses. The statements here concern the two specified function reductions and contractions regular on this fixed open; they do not determine either of the two marked Mellin derivatives.

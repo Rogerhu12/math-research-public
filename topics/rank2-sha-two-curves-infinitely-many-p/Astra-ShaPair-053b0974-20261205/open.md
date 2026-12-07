@@ -24,7 +24,7 @@ R173确将原bad变成同一个非零det的额外Smith关系，R174及全深补�
 
 ## 5. 原尖点与超奇异条件的联动
 
-R165–171保同一个固定meromorphic test、所有fine节点和原CM residue；R166还给所有非零双行组合的许多SS极与小Gaussian log两星rank。须从两个指定CM读数为零推出一个真实的跨p约束。不能将固定点值零传给全部移位、全部SS节点或任意固定connection矩阵。
+R165–171保同一个固定meromorphic test、所有fine节点和原CM residue；R166还给所有非零双行组合的许多SS极与小Gaussian log两星rank。须从两个指定CM读数为零推出一个真实的跨p约束。不能将固定点值零传给全部移位、全部SS节点或任意固定connection矩阵。R179已算清完整原mask在两个ordinary特殊纤维均为p^h次幂（centered lift时恒1）；这种约化及其零p-curvature是无条件的，不检测混合特征原W(O)。
 
 R169全矩的零节点判据、R170线性精度极阶和R171有限数组都是已证接口。它们在每p选择不同数据；R178现已证明真实primitive∞ orbit的规范k_n只读单个Fourier系数，固定J全部不见原signed harmonics；积分Serre提升准确实现原SS校准。R178 Euler补篇进一步给所有prime指数的有理满射和 t+v_p(M′+i_pd∞ b·log)≥a 的整分母下界；同时处理所有目标的统一逆必损失 a−O(1)。现在要控制的是固定原CM数据的仿射整格，不能把可选weak test的非零或有理满射当原组合非零。
 

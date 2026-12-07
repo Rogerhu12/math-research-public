@@ -523,3 +523,7 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R178 补充：单素 Gaussian 对数与实际 SS 校准的有理满射
 
 [完整证明](results/R178-supplement-the-single-prime-logarithms-and-exact-rational-supersingular-calibration.md)。全部好、坏、ordinary Euler 因子给整向量 e_p(n)，逐项首导只含至多一个固定 Gaussian prime log，完整行像为旧 ℓ 的 Z 与其余 mismatch 的 2Z。用真实 T₃ 和 Schaeffer 已刊特征零 Hecke 稳定性证明：保全部原 CM、固定 cusp 主部和实际 lifted SS jets 时，O(ap) 截断内可有理指定所有 prime 指数。目标的整分母满足 t+v_p(M′+i_pd∞ b·log)≥a；对所有目标的统一逆必损失 a−O(1)，零目标在原 M′=0 时仍无下界，未推出非消失。
+
+### R179：完整原 Robert mask 在两个 ordinary 特殊纤维的严格退化
+
+[完整证明](results/R179-the-complete-robert-product-on-both-ordinary-special-fibres.md)。逐组累加全部原 logarithmic exponents，完整 W 在两研究place的函数域均为 p^h 次幂；取centered整lift时两边约化都恒等于1。其约化 dlog connection 的 p-curvature 为0，而固定 g_+ 的简单除子给非零幂零 p-curvature；这些是不同的真实连接。固定开集上正则 contraction 只有有界奇点支持，不能等于 R166 极点数增长的原 tangent。该结论不判定混合特征原 W(O) 或原 M′。
