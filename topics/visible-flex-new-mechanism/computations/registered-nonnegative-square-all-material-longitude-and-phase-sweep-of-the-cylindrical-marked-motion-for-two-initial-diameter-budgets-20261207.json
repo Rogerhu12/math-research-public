@@ -1,0 +1,9 @@
+{
+  "source_script": "scripts/r940_finish_the_nonnegative_norm_bound_on_the_entire_marked_cylindrical_collar_under_a_single_registration_across_later_terminal_phases_and_both_reference_diameter_budgets.py",
+  "source_git_blob": "b11c99d22c85fa4c22d884fea926b3c2adf04ff8",
+  "dependency_blobs": {
+    "scripts/r940_verify_the_saved_short_path_across_the_actual_new_crown_with_directed_world_points_and_an_inner_roof_winding_number.py": "0b812f462cda7662f28c60d691cd7428d10c83b1",
+    "scripts/r940_enclose_the_last_thirteen_time_boxes_of_the_return_witness_and_certify_one_jointly_short_vector_placement_on_every_frozen_edge.py": "ac3ae8c7e6b4b24ab21f31e729594e07c7334315"
+  },
+  "restore": []
+}
