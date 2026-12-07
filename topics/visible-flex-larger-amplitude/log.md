@@ -547,3 +547,8 @@ R1373后继run47737425084/job146360873526完整成功日志实读，实际pull/r
 ## 2026-12-07 / Astra-larger-6b811939 — R1330完整Cartesian公共实际返回
 
 run47746441226/job146389214998全冷输入、导数/伴随/正定门及三阶段20接受步实际完成；root全读科学日志并下载核ZIP4fe27d87、三新world态。收缩初径到2.5465853但最终Gram.0124777/CD10.26048仍失败；成功exit不冒数学成功。实际pull/readc3c0eeadd20642ed071ac7a2895daa7765d196ab三规则无差，完整数值和SHA详full-metric-projection note。继续真正峰值与几何协同的物面/双坐标修正。
+
+
+## 2026-12-07 / Astra-larger-6b811939 — 根第15条历史输出清理
+
+完整公共tree普查13870文件、200908183字节，已超200MB；普通提交清除19个可重算旧Actions数值capture/replay副本1142042字节，保留独立input-config、所有源码、运行参数/身份和三个continued-profile输入。新retirement note逐项列旧路径/字节/blob/SHA/run与仍在的重算文件，原字节全在384ec历史，可临时取回；不改旧提交和数学结论。继续新R1330同一宏幅厚闭世界的全材料图与等距方程。
