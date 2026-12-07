@@ -439,3 +439,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R165 第七补充：两个原始权一字符空间与显式tame投影
 
 [完整证明](results/R165-seventh-supplement-the-two-character-spaces-and-their-exact-tame-projectors.md)。证明N292/548的primitive二次字符空间维1/3，给精确投影1和1−T₃²/2，并证明其在原ordinary底形式与广义切向量上恒等。类群、惯性conductor等号及有限SL₂分类逐项证明，icosahedral排除用BL已刊完整结果。固定h的极部现只需明确的diamond与全T₃²路径；原old functional保持全部因子，未推其配对非零。
+
+
+### R167 原始尖点系数的共同整子式
+
+[完整证明](results/R167-the-integral-minors-of-the-fixed-original-cusp-coefficients.md)。将两个原h的所有CM极点用固定level-one常1因子清除，证明各cusp乘后系数有统一分母及全嵌入多项式界。用单位三角Toeplitz解恢复原系数，Schur complement给任意原s阶minor的整块行列式，log高度为O((X+s)log(2+X+s))，对所有split prime列一致。含完整ordinary endpoint修正；实际坏p只给本p研究行的变log配对为零，未据此断言共同minor被p整除。

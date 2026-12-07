@@ -279,3 +279,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Classified the two primitive quadratic character spaces from conductor equality, explicit class groups and finite SL₂ images, using only the published smallest icosahedral level for the final exclusion.
 - Obtained the identity projector at 292 and 1−T₃²/2 at 548, with the fine-curve diamond projector and every original old path retained; root/global/original audited the proof and primary source.
 - Recorded the exact scope of newly checked CM-theta and rank-two claims. Continue the prescribed CM polar parts and a common arithmetic determinant, without treating a different genus or non-CM theorem as an input.
+
+
+### 2026-12-07 04:57:58 UTC — Integral minors of the fixed original cusp coefficients
+- Cleared only the coefficient denominator by fixed CM j-factors, retaining the actual original meromorphic test and every ordinary endpoint correction.
+- Proved one integral Toeplitz/Schur matrix bounds every selected original minor by O((X+s)log(2+X+s)) at all embeddings, uniformly in all Gaussian prime columns; root/global independently audited the full proof.
+- Restored both native partial clones and actual pulls, with unchanged rules and matching session handoff. Continue the arithmetic implication from both original zero readings to a common integer's divisibility.

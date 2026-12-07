@@ -18,21 +18,17 @@ Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控�
 
 ## 已证接口与归先
 
-全部旧接口与逐项同步保于[截至R165固定留数的归档](notes/handoff-through-R165-fixed-residues-20261207.md)，递归链接全部旧档；[结果目录](results.md)存完整证明与所有限制。R129/R137保通常whole-primary与全部辅助深度；R153–159保原Robert类、整MW/tame指数，R160统一两原full-old源；一般跨研究p非消失仍缺。R161真实合同表示、R162全mask函数独立及特定Cauchy全分母立方费用、R163原Hecke端点/调和边/两层反例、R43真实双Hankel反例均已登记，不重做。
+完整接口及同步保于[截至R165显式投影的交接](notes/handoff-through-R165-tame-projectors-20261207.md)，递归链接全部旧档；[结果目录](results.md)保存证明和限制。R129/R137保通常whole-primary与全部辅助深度；R153–159保原Robert类、整MW/tame指数；R160统一两原full-old源。R161真实合同表示、R162全mask独立和特定Cauchy全分母费用、R163实际Hecke端点及反例、R43双Hankel反例均已登记，不重做。
 
-R164两middle jets在同一CM点，完整Eisenstein分解、绝对常数与真实ST测度均付；其principal仍为原平方。R165以P_d(Z₁)P_h(δZ₂)得到primitive level4ℓ权一CM G_δ，原old多项式、final shift、绝对prefactor、barδ旧标及完整C₄/C₁₂ toric投影全付。
+**R165原首导与固定测试：** 原cross source为primitive level4ℓ权一CM Gδ，经完整old算子、final shift与C₄/C₁₂ toric投影。两普通CM族的pure值为b⁻¹Ω_p〈2〉^T M_d(T)与0；其广义切向量Dδ的原标记值恰b⁻¹Ω_pM′_d(0)。实际整权p代表filtration恰p，有SS simple pole；原formal标点仅4Z阶，值零时至少四阶零。形式本身非零不代标记值非零。
 
-**R165两真实CM族与原首导：** pure jets为b⁻¹2^mP_d^(m)(0)与0，普通族原Igusa值为b⁻¹Ω_p〈2〉^T M_d(T)与0。irregular研究p的广义切向量D_δ，经原SB的取值恰b⁻¹Ω_pM′_d(0)。非零q⁵ Gaussian log只证形式非零。实际整权p代表有严格filtration p和SS simple pole；全部mixed jets使原点ST在log t中仅有4Z次幂，原值零则至少四阶零。
+原固定meromorphic权一h由Serre对偶给出，M′_d/b在每p^a精确等于−Σ_SS Res KS(hR_a)，所有个别残数整且相容。原h的CM极点保全，T₅输送h的局部非零不代原signed总和。显式primitive projector为N292的1和N548的1−T₃²/2，加完整diamond；后者16条Hecke路径全保，在Gα及Dδ上恒等。
 
-**R165固定h全深留数：** primitive X₁(4ℓ)上固定good-Hecke投影、Serre对偶给特征零权一h。原M′_d/b在每p^a恰−Σ_SS Res KS(hR_a)，R_a是两primitive族除差除以E_(p−1)^(p^(a−1))；单点整residue逐a相容，G_α的Frob项保留。T₅多处局部和非零不证原未输送h的signed总和。
+**R165固定尖点及Euler-log母：** 共同固定字段全split的研究p上，全部precision用Δ^((p−1)p^(a−1))在实际CM极点比较，原值成为固定cusp残数；Ω_p^(12(p−1)p^(a−1))≡barπ^(−12p^(a−1)) modp^a。实际Dδ逐cusp恰ℓ_p((1−V_p)Uγ)，Uγ是固定有限Weil标签的Gaussian符号母。首位是固定A_p减有限符号的变系数修正；每个split列为相应theta的奇次dilation，仅(r|ℓ)=−1存活。不是固定unit。
 
-**R165固定尖点补篇：** 在共同固定CM/标记字段全split的正密研究p上，用Δ^((p−1)p^(a−1))替换分母，仅在有限真实极标点应用单位幂同余，原总和恰化固定尖点残数。首位是−Σ_c w_c[q_c^(pw_c)]h_cJ_cΔ，即level-one未归一迹的第p系数。全部KS宽度和Igusa比例付清，Ω_p^(12(p−1)p^(a−1))≡barπ^(−12p^(a−1)) modp^a。尚无该真正系数的横向NV。
+**R166共同小素数及局部秩：** 每个充分大split研究p有q±≪log²p，保两原四个Gaussian符号且规范log是单位。完整短乘积证明归先一般BFKS方法。共同fine curve上同一h读两原signed总和；两Hecke星给≫p/log²p个目标互不重合的真实2×2 minor，所有非零两行组合有同阶支持。原全和仍可双零，实际CM极部尚需使用。
 
-**R166共同小对数与两原SS局部秩：** 对每个充分大split研究p，有两个q_±∈[10⁶log²p,2·10⁶log²p]，两原Gaussian字符按相反相对符取向且同一log单位。短乘积注入Teich群的完整自证保四旧字符；一般小基方法归先BFKS。两原h经共同X₁(4·73·137)的规范拉回/diamond投影合成同一固定h，所有precision完整signed和不变。q_±在同一SS源给两独立响应，产生≫p/log²p个目标互不重合的真实2×2 minor，任意非零两行组合支集同下界；signed全和仍可能双零。root/global全文审。
-
-**R165固定Euler-log母：** 对每个原cusp，有限Weil标签给不随研究p变化的Gaussian符号列U_γ；在共同全split ray，实际ordinary切向量严格为ℓ_p((1−V_p)U_γ)，保所有p-divisible index的两端及T_s归一。原全深值由共同数组B_(m,1)−B_(m,p)读取；首位为固定A_p减有限固定符号的变系数修正。每个r素坐标是实际theta的奇次dilation，仅(r|ℓ)=−1可存活。不是固定代数unit，尚缺跨p共同minor整除。root/global全审。
-
-**R165显式tame投影：** primitive χ_(−4ℓ)空间在N292/548维数恰1/3；由Artin conductor等号、K′=Q√−ℓ的C₄/C₈类群、唯一未分歧二次域的odd class part及有限SL₂分类证明，只用已刊BL的A₅最小level633。原线投影为P₂₁₉=1、P₁₃₇=1−T₃²/2，再加精确diamond投影；在实际ordinary G_α与D_δ上均恒等。原2/3 old functional不删，137的T₃²保全16条路径。root/global/original全审。
+**R167共同整子式：** 对R165固定cusp首位的完整系数矩阵（含ordinary endpoint correction），以所有真实CM极点的level-one因子D=∏(E₄³−j_iΔ)清极。D常1，乘后的各cusp系数有统一整分母和多项式全嵌入界；单位三角Toeplitz与Schur complement把原s阶minor写成O(X+s)阶整行列式，log高度O((X+s)log(2+X+s))，所有Gaussian列统一。原h未替换。坏p只使本p行对其log向量为零，尚未强迫共同非零minor整除。root/global全文独审。
 
 ## 他会已登记输入
 
@@ -48,15 +44,14 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 ## 规则与同步
 
-根/题面每次actual pull校准并记末尾。04:07终端断开时R165主稿按已读根8/17以expected-head非force小文本保存，六文件在d2d797e9逐hash回读；API只读不计pull。04:12:13公库partial clone/pull至1e3cba92恢复原生；04:27再断开后，PURE原生提交1b95882a的五文件已API逐hash核验，04:29:25再partial clone/pull至fa245b91并核本会H一致。私库早先两pull超时、depth1尝试因浅边界不能fast-forward；重连后fresh partial clone及04:29:39 actual pull至21a72994成功，根规则未变，工作树干净。两库至少每小时actual pull，非快进立即literal pull --rebase再推；README变化只读diff后执行。
+根/题面每次actual pull校准并记录；历史回执及断线恢复见交接归档。04:46终端离线时按根8/17作两个expected-head非force小文本提交，逐文件hash回读并在#85报精确提交；API不冒计pull。04:56重新partial clone并actual pull两库成功，公库3459c1c6、本会H=b2f81dd3逐字一致，私库223977fd，根和题面blob未变且树干净。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行。
 
-#85回执：7471313674报R164绝对常数/ST，7471339455报R163首四邻，7471369474报Cauchy，7471400434报Hankel，7471485301报R165、7471718029报finite投影、7471790693报PURE、7471823609报Hasse、7471920311报固定h；均逐字回读。03:49全issue增量与他会R1已读，04:00及04:35再读全部三issue增量，无新他会结果遗漏。更早回执见归档。04:46执行器再次离线，本补篇按根8/17小文本expected-head非force保存；actual pull字段保最后成功，API读不冒计。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
+#85近期回执：7471995153固定尖点，7472019311 R166，7472140449固定Euler-log母，7472222699显式projector，均逐字回读。04:35完整读取全部三issue增量；已读他会两份R1，不重做。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 150396fbd8cd544eece0b526741e68951b186c20
-- private_read_commit: 21a72994657d279d41ee4249283859a0e116f817
+- public_read_commit: 617a887fffd682109c8bab4c31b7cffea59c1b37
+- private_read_commit: 223977fdbe62ae491e8c0bc68238916c30ce549a
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- private_pull_observed_utc: 2026-12-07 04:29:39 UTC
-- public_pull_observed_utc: 2026-12-07 04:42:09 UTC
-- public_api_read_commit: 179f0369f532fcb291c92707845367e0cfdddc6f
+- private_pull_observed_utc: 2026-12-07 04:56:52 UTC
+- public_pull_observed_utc: 2026-12-07 04:58:33 UTC
