@@ -261,3 +261,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Moved the full-precision residue formula to a fixed cusp set on a common split ray, using only unit congruences at the actual CM poles.
 - Proved the exact first-digit coefficient, every cusp width and the algebraic Gaussian replacement of the Igusa period; root/global independently audited the complete proof.
 - Read the new average-depth preprint without using it as an unproved input, and attributed the existing small-base method. Continue the two actual signed sums and their common Gaussian Hecke responses.
+
+
+### 2026-12-07 04:41:31 UTC — Shared small Gaussian primes and actual local rank two
+- Proved two oriented Gaussian prime tests of size O(log² p), each with a unit normalized logarithm and all four original old-character signs, by an explicit short-product injection.
+- Combined both original residue functionals under one fixed meromorphic test on the common fine curve; their true Hecke stars give disjoint nonzero two-by-two minors at every large simultaneous-irregular study prime. Root/global audited every count and scalar.
+- The signed sums remain the target. Continue their fixed CM polar parts and the p-independent cusp logarithm source; local support is not substituted for nonvanishing.

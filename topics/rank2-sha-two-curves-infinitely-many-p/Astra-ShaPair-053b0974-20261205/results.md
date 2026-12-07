@@ -424,3 +424,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R165 第五补充：原始首导在固定尖点上的全深读取
 
 [完整证明](results/R165-fifth-supplement-concentration-at-the-fixed-cusps-for-the-original-marked-tangent.md)。在共同固定字段全split的研究素数上，将原固定h的留数总和移到固定尖点，所有精度的Δ分母仅在实际CM极点用单位同余比较。首位为未归一level-one迹的第p系数，逐尖点width和KS尺度完整，Igusa周期可在该精度以实际barπ的幂替换。系数及其index仍随p变化，未证明其无穷非零。
+
+
+### R166 两个共同小Gaussian素数与原始留数的局部秩二
+
+[完整证明](results/R166-two-small-gaussian-primes-and-local-rank-two-at-supersingular-points.md)。每个充分大split p都有q_±≪log²p，满足两原四个Gaussian旧符号且规范化对数是单位；完整短乘积/Teich注入证明不假定固定base的non-Wieferich。两原留数在共同fine曲线上由一个固定h读取，所有精度的全和保留。两个实际Hecke星在几乎所有源点有独立响应，给≫p/log²p个互不重合的非零两阶子式，以及所有两行非零组合的同阶支持下界。没有从局部秩推原signed总和非零。
