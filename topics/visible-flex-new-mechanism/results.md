@@ -49,3 +49,6 @@
 - [Nested angular subdivision leaves 128 original rectangles with unsettled children](results/R940-nested-angular-subdivision-resolves-113-additional-free-cap-rim-rectangles-through-the-complete-motion.md)
 
 - [Joint integer tangential potentials localize the outstanding test to a pair of material rim arcs](results/R940-joint-tangential-calibrations-localize-the-outstanding-free-cap-distance-test-to-one-pair-of-rim-arcs.md)
+
+- 2026-12-07：[有限真最近投影给整个厚初球的精确材料同胚](results/R940-finite-registered-translations-and-true-nearest-projections-give-a-complete-geometrically-feasible-material-isotopy.md)，严格小步条件、空间C²连续、真KKT导数；固定像seed仍δE=0。
+- 2026-12-07：[新q1.075实际完整解析参考](notes/2026-12-07-the-actual-broadened-Enneper-analytic-whole-reference-and-its-certified-positive-slab.md)，原47778994622/5008点，另整slab认证使ε1e−5 reach>.45728/D<4.285290；全族仍待解。
