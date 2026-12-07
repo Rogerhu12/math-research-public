@@ -223,3 +223,5 @@
 - [另一个完整环面在整个连续运动中逐点精确保原面积形式；全时reach≥.994，末δmat>3.08425、δE>.12753，首配准的局部剪切仍大](results/R940-a-complete-visible-thick-torus-preserves-one-material-area-form-and-both-opposite-marks-throughout-its-motion.md)。
 - [用脊曲率原函数建立整环面等面积坐标，Hamiltonian送回两个真标；九时任SPD实际最优误仍.892706](results/R940-integrating-spine-curvature-before-area-transport-removes-the-large-transition-shear-and-fixes-both-marks-on-the-whole-torus.md)。
 - [固定经线测地度量使任意倾斜平面中的全等卵形经线环面只能刚动](results/R940-a-common-geodesic-meridian-metric-locks-a-torus-swept-by-congruent-material-ovals-in-arbitrarily-oriented-planes.md)。
+
+- [同一正帽芯精确释放梭形与两帽间距；九组全二阶实测](results/R940-the-joined-sphere-can-vary-both-positive-cap-shapes-and-their-separation-without-changing-either-prescribed-cap-metric.md) · [同一整帽再释独立四、六模；五组非线性达布解和完整空间发展](results/R940-the-positive-cap-of-the-joined-sphere-admits-independent-even-physical-Dirichlet-modes-with-its-entire-round-material-metric-fixed.md)。
