@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2088：满二初消原二号导子与无三进前提的反向分子窗**：[R2088](results/R2088-the-full-two-primary-cancellation-and-original-reversed-numerator-window.md)。原K=M,p11mod12、平方分母、k₃=M₃且所选Ω₂非平，真Θ=χkΩρ_(2^t)=ΩρCM消全部大二号导子；实际去3p f全有理>p^{3/4−ε}、整数>p^{1−ε}，三处可野。p11mod24且v₂J8自动满足k₃条件及同一forward消向Ω₂非平，得P_pole Q_residue四分之三、整数Q_residue近线性，无三进条件。满偶源两分量/联合格保留；p23须保Ω₂条件。旧t₂20、v₃J≥6、平方分母Hilbert空支更正不计新排除。
+
 - **R2087：任意二处的同二号近线性导子窗**：[R2087](results/R2087-the-near-linear-two-division-conductor-window-with-every-dyadic-type.md)。原K=k₂且H₂/k在p三歧，则全部有理J满足√D f₂>p^{1−ε}，f₂含二三；不设2惰/好扭条件，也不设两个三域不同。真球形二处在物理2-old标准型读同一尖，环类孤点及支持剔norm线、t=1/3下降、偶源两分量和额外CM实二次B(c)完整支付。相关β=τ^{±1}κ^B仅用同一q频率，有限Weil三权与短递推排极点，再以R2086/2040消费整数。Siegel阈值未有效化；θp平、大导子或不同K仍留。
 
 - **R2086：全部原非立方与异商立方的四次导子尺度**：[R2086](results/R2086-fourth-power-conductor-scales-from-the-original-cubic-and-four-cycle-detectors.md)。非cube且K≠M的全部有理原点、同K最高深度积Π_K满足Π_K²≲(D_K A)^{1/2+ε}，A计全部正负三活动素，常数有效；p|A时D_K(A/p)≥p^{3−o}。真cube、K≠K₃,M则Π_K²≲H^{1/2+ε}，H为D_K,D_K₃联合素积；同K有p1mod4时H≤D_K，得D_K≥Π_K^{4−ε}，无三进/分母限制，Siegel常数未有效化。固定Eisenstein短盘矩及Dirichlet四卷积逐项付边界、删素和全层真迹；大导子仍留。

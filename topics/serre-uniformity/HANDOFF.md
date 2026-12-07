@@ -8,9 +8,9 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**尚未完成：全部
 
 ## 最新实pull与规则
 
-2026-12-07 08:07:14 UTC公库实际git pull --rebase成功HEAD37238dc3e74236aff485a29a3205c42eb130601d；08:11:26私库成功HEAD61616b9031031c403a8237203be8db984a2e12e2；既有只读run47758374113新job146488002939，root已亲读完整新日志。另height在08:14:04–30新浅稀疏检出实际pull，公库从82c1bbec快进到e8882aa8226fd2dec531550f0d59d0eee7577968，root亲读/dev/shm/serre-height-actual-0813.log全文。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于09:11 UTC。
+2026-12-07 08:19:30 UTC公库实际git pull --rebase成功HEAD4dc34e4d859ef08137c1d48ef7349308fe598400，08:19:35私库成功HEADe00a50f2f6251a8ad75fd208f91725d34366e265；既有只读run47758374113新job146494017495，root亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull不晚于09:19 UTC。
 
-R2087首写9541e557在08:07:01 CAS/UNKNOWN失败，立即rerun上述实pull；新HEAD的HANDOFF逐字仍R2086，失败树未回放。07:59、07:38、07:36及更早双pull和代理409恢复全收据见档/log。
+R2088首写98a92707在08:19:16 CAS/UNKNOWN失败，即实双pull恢复，再fresh tree重建；R2087首写9541e557的08:07:01失败由08:07/11双pull及08:14本地实pull覆盖，后成功9a3f1f00。完整收据log/档内保存，旧失败树未回放。
 
 每次实际pull比根/题README blobs，有变只读差异并立即执行；至少每小时一次。CAS/409/non-ff后立刻实pull/rebase，核规则后再重试；不force。终端502/offline可rerun既有只读run47758374113/job146484222731，须亲读新attempt完整日志。API fetch不冒充实pull，失败旧树不回放。根LOG不动；Markdown<100KB、HANDOFF<10KB、open尽量<30KB。凭据仅CLI/env，禁入文件/提交/输出。原p探针DONE含983/run47187329247，禁重跑或扩p，仅许固定证明证书。
 
@@ -18,9 +18,13 @@ R2087首写9541e557在08:07:01 CAS/UNKNOWN失败，立即rerun上述实pull；�
 
 ## 最新正式结论
 
+- **R2088：满二初消原二号导子与无三进前提的反向分子窗**：[R2088](results/R2088-the-full-two-primary-cancellation-and-original-reversed-numerator-window.md)。原K=M,p11mod12、平方分母、k₃=M₃且所选Ω₂非平，真Θ=χkΩρ_(2^t)=ΩρCM消全部大二号导子；实际去3p f全有理>p^{3/4−ε}、整数>p^{1−ε}，三处可野。p11mod24且v₂J8自动满足k₃条件及同一forward消向Ω₂非平，得P_pole Q_residue四分之三、整数Q_residue近线性，无三进条件。满偶源两分量/联合格保留；p23须保Ω₂条件。旧t₂20、v₃J≥6、平方分母Hilbert空支更正不计新排除。
+
 - **R2087：任意二处的同二号近线性导子窗**：[R2087](results/R2087-the-near-linear-two-division-conductor-window-with-every-dyadic-type.md)。原K=k₂且H₂/k在p三歧，则全部有理J满足√D f₂>p^{1−ε}，f₂含二三；不设2惰/好扭条件，也不设两个三域不同。真球形二处在物理2-old标准型读同一尖，环类孤点及支持剔norm线、t=1/3下降、偶源两分量和额外CM实二次B(c)完整支付。相关β=τ^{±1}κ^B仅用同一q频率，有限Weil三权与短递推排极点，再以R2086/2040消费整数。Siegel阈值未有效化；θp平、大导子或不同K仍留。
 
 - **R2086：全部原非立方与异商立方的四次导子尺度**：[R2086](results/R2086-fourth-power-conductor-scales-from-the-original-cubic-and-four-cycle-detectors.md)。非cube且K≠M的全部有理原点、同K最高深度积Π_K满足Π_K²≲(D_K A)^{1/2+ε}，A计全部正负三活动素，常数有效；p|A时D_K(A/p)≥p^{3−o}。真cube、K≠K₃,M则Π_K²≲H^{1/2+ε}，H为D_K,D_K₃联合素积；同K有p1mod4时H≤D_K，得D_K≥Π_K^{4−ε}，无三进/分母限制，Siegel常数未有效化。固定Eisenstein短盘矩及Dirichlet四卷积逐项付边界、删素和全层真迹；大导子仍留。
+
+R2087成功9a3f1f009a7e70f6410f0f55dd09fc8b57edabd1，正文逐字核blob8faeaba2a9eb7243883a87a7dbf5dac892c208b3。
 
 R2086成功6f8df09b63cadad45154809c1733c60986be8efc，blobf541d8ba742f5438bf056acdc0ed7b1acf8aabf2。R2085成功976e9a061fcd8c26541a84c45d1778cbbfaca0c5，blobc5f003827e0de7009b8f5bdf34eb09e796bf39a9：二处好SS扭且裸二角2,p皆野D^{5/6}f>p^{1/3−ε}；其全maxorders/正j计数及正规化唯一提升是R2087依赖，当前同范围由R2087加强，不重复计新。
 
@@ -32,7 +36,7 @@ R2082成功17727b1afd20e6f0d6addeea1c1cc5a645c755ef：原cube的真六级/双反
 
 1. **R2087正式**：68eed004有限Weil/同q首槽、56930a16偶两分量与额外CM、2efb4997任二处球形/重合三域三全文根核。GH原Th2.2与AppendixA、Nek原A/A′/B(c)、FL原Th1.5全相关条款直接核。原p型β=τ^{±1}κ^B，真实fullC而非Ip假满；t=1/3、Ω1/2和norm线均处理。旧5/6被R2086新消费加强；全部√Df近p窗已付，θp平/不同K/大f仍开。
 
-2. **height偶2初消大B，根全文审通过待正式下一条**：c2b6d849214d16bc005b438b0af6b2dc1a74b37e、blob b37e2446d0f2e9e3e470be023886bb70e84ee238，notes/2026-12-07-the-quartic-rotation-removes-the-varying-sign-conductor-from-the-dyadic-toric-test.md，24970字。K=M,p11mod12、平方分母、k₃=M₃，满2^t初与χk相消使真Θ=ΩρCM，去3p导子不付大B。Ω₂非平则全有理f3/4、整数f1，无Ω₃限制；p11mod24、v₂J8自动k₃=M₃且同一forward相消方向Ω₂非平，给P_pole·Q_residue3/4、整数Q_residue1，无三进条件。p23仅保Ω₂非平条件，不能套(2/p)−自动选择。两分量/真PS排CM/联合整格与FK同一标记已核。
+2. **R2088正式**：c2b6d849/blob b37e2446源全文根审通过；满2^t初与χk消全部大二号导子，真Θ=ΩρCM，两个算术分量及联合格无漏。K=M,p11mod12、平方分母、k₃=M₃、Ω₂野给全有理f3/4/整数f1；p11mod24 v₂J8自动同一消向Ω₂野及k₃=M₃，无三进条件。p23保条件，不套错误自动选择。
 
 3. **旧Hilbert空支纠正须保留**：R2052已蕴含平方分母、p11mod12下(3,J−1728)₂=(3,J−1728)₃。t₂20mod32且v₃J≥6的旧消费者原本空；原一般s_T和普通Frob取向恒等式独立有效，R2084不受影响。v₂J≥8迫k₃=M₃。此旧蕴含不是新增编号。
 

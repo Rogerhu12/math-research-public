@@ -263,3 +263,16 @@ R2086已成功6f8df09b63cadad45154809c1733c60986be8efc，正文逐字核blobf541
 
 2026-12-07 08:07:14 UTC公库实际git pull --rebase成功HEAD37238dc3e74236aff485a29a3205c42eb130601d；08:11:26私库成功HEAD61616b9031031c403a8237203be8db984a2e12e2；既有只读run47758374113新job146488002939，root已亲读完整新日志。另height在08:14:04–30新浅稀疏检出实际pull，公库从82c1bbec快进到e8882aa8226fd2dec531550f0d59d0eee7577968，root亲读/dev/shm/serre-height-actual-0813.log全文。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于09:11 UTC。
 R2087首次CAS/UNKNOWN拒绝于08:07:01，旧commit9541e55777d04d79b5baf7b6a18f266dad70100d未应用。立即触发实际双pull，私pull跨4分钟仍完成；root逐字读日志及08:14本地另一收据。fresh HEAD pinned HANDOFF逐字仍R2086，之后重建整树，只写本课题本条及五元。未force，未回放失败树。
+
+
+## 2026-12-07 — R2088：满二初消原二号大导子与反向分子窗
+
+- **R2088：满二初消原二号导子与无三进前提的反向分子窗**：[R2088](results/R2088-the-full-two-primary-cancellation-and-original-reversed-numerator-window.md)。原K=M,p11mod12、平方分母、k₃=M₃且所选Ω₂非平，真Θ=χkΩρ_(2^t)=ΩρCM消全部大二号导子；实际去3p f全有理>p^{3/4−ε}、整数>p^{1−ε}，三处可野。p11mod24且v₂J8自动满足k₃条件及同一forward消向Ω₂非平，得P_pole Q_residue四分之三、整数Q_residue近线性，无三进条件。满偶源两分量/联合格保留；p23须保Ω₂条件。旧t₂20、v₃J≥6、平方分母Hilbert空支更正不计新排除。
+
+c2b6d849/blob b37e2446全文根审，kummer独审。原同标记ξ|GM=χk使Θ=ΩρCM；p23保留整个2^t坐标并另核ν⁶在p的原惯性，不用四阶商消对合。满偶源两个算术分量、真2-sign/3-SC/p-PS及所有可能CM排除、联合Hecke/deck格与两个反射消挠均核。R2052完整II范数/Hilbert节、III4真tame3 CM模型、IV普通Frob标架、V同p乘子、VI三进冲突已直接重读；FK原Th1(i)与Prop6/Table5对应C4行已核。满Ω三处可野，v₂J8同一forward消向的Ω₂非平来自实际(2/p)−(3/p)+，不能挪用到p23。
+
+原平方分母Hilbert关系使旧t₂20mod32且v₃J≥6窗口为空。本条保留原一般s_T和普通Frob独立恒等式，R2084无须撤回，空消费者不重计新结论。R2087已成功9a3f1f009a7e70f6410f0f55dd09fc8b57edabd1，root冻结逐字核正文blob8faeaba2a9eb7243883a87a7dbf5dac892c208b3；首写失败与实pull恢复见上一段。
+
+
+2026-12-07 08:19:30 UTC公库实际git pull --rebase成功HEAD4dc34e4d859ef08137c1d48ef7349308fe598400，08:19:35私库成功HEADe00a50f2f6251a8ad75fd208f91725d34366e265；既有只读run47758374113新job146494017495，root亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull不晚于09:19 UTC。
+本次立即覆盖R2088首写98a92707bf8cf52bd7f16d6c534ca0438767aa29的08:19:16 CAS/UNKNOWN；该失败树不重推，在fresh main上重建并保留其他课题变更。
