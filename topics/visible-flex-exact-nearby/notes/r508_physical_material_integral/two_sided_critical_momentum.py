@@ -36,7 +36,7 @@ def q_at(AF,i,l,r,reg):
         z=centered(l,r,Ball(5.05))/(Ball(6.)-Ball(5.05));b=z*z*z*(1-z)*(1-z)*(1-z)
         for k in range(2):q[k]=q[k]+b*((2*z-1)*AF.bubbles[k].at(1)+AF.bubbles[k].at(0))
     return q
-def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
+def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse,local_width=.05):
     eps=1-2*side;u,k,kp,w=m;J=w*w
     reg='before' if r<=5.05 else 'after' if l>=6. else 'inside'
     (v,a,aa,aaa),(p,pa,paa,_)=scalar_fields(AF,i,l,r,reg)
@@ -73,7 +73,7 @@ def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
         kaMax=Ball(max(0.,hi(mu*t))+1e-13)
     else:kaMax=upp(kn);mu=kn/Ball(max(tlim,1e-25));invint=None
     local={}
-    if lo(t)<.05:
+    if lo(t)<local_width:
         # Actual normalized third angular jets on the pulse change by less than .002.
         # Indeed all added trigonometric terms have degree <=21 and the pure
         # radial scaling contributes <2.1e-10 of the base angle derivative.
@@ -119,7 +119,7 @@ def half(data,side,nt=512,physical=False,collect=False):
             if hi((Ball.endpoints(l,r)-root)*eps)<=.000019:
                 kg=True;m=germ_values(gr[side],side,l,r)
             else:m=radial_fields(rows[j],l,r)
-        z=coef(AF,i,m,gr[side],l,r,root,side,kg,l<nhi and r>nlo)
+        z=coef(AF,i,m,gr[side],l,r,root,side,kg,l<nhi and r>nlo,.26 if collect else .05)
         z['logInt']=z['dt']*z['lk']
         if physical and not kg and lo(z['slope'])>=0:
             # Integrate -(log kappa)' exactly on a sign-definite cell in inward time.
