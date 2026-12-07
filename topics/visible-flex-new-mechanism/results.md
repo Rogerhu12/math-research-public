@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [累计20步的真实完整球](notes/2026-12-07-four-further-complete-sphere-steps-release-the-two-closed-waist-angles.md)：原513参run47914830454实际4新步/17锥，完整Gram峰.299908→.284351，全有限几何/硬座/两网面保持；真实父态已接极盘新运行。数值证据，未冒连续管或共同g完成。
+
 - [真极盘的三类自由度与极点曲率锁](results/R940-a-true-free-polar-disk-preserves-the-original-pole-two-jet-when-its-radial-density-starts-at-fourth-order.md)：原未饱和材料半径、F/q新增极点二阶迹为零，径密度从ρ⁴起并含真模数双链；有限核不冒完整变分空间或全局完成。
 
 - [整个两参数矩形的精确闭合与统一紧支肩](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md)：|α|≤.05、|β|≤.06全部有唯一平滑修正；64参块/96512有向角盒、统一Cauchy支撑和原弱座/宏标保护，整球软区共同g仍开放。
