@@ -12,12 +12,14 @@ h_1=h_2=h_{p+1}=0,\qquad h_3=h_{2p+1}.
 $$
 若整个通常 Sha[p∞] 无限，则 h₃=h_(p+2)=0。因此任一原 h₃ 或 h_(p+2) 非零均充分。**当前充分命题：对每个有限素数集 S，存在 p∉S 与 j∈{1,3} 使上述一个原系数非零。** 固定有限族即可抽出一条曲线有无穷成功素数。圆分 plus、反圆分 Rubin、同导子 j=5 rank-zero Λ 单位、原有限正规基与混合 FE 都已给完整证明，不再列为待接算术箭头。
 
-[全 Hasse/Faber 核](notes/2026-12-07-hasse-derivatives-and-a-fixed-inert-faber-summand.md)的单 h₃ Cartier 根只有3p+2及3p+1极阶。[完整低次数 Kronecker 公式](notes/2026-12-07-three-low-index-kronecker-coefficients-for-the-native-inert-third-coefficient.md)给
+[全 Hasse/Faber 核](notes/2026-12-07-hasse-derivatives-and-a-fixed-inert-faber-summand.md)的单 h₃ Cartier 根只有3p+2及3p+1极阶。[R1232 完整低次数 Kronecker 公式](results/R1232-three-complete-low-index-terms-for-the-native-inert-coefficient.md)给
 $$
 h_3^{1/p}/C_p^2
 =\overline{2[z^{3p-1}]E_3-2b_p[z^{2p-1}]E_2+b_p^2[z^{p-1}]E_1},
 $$
 其中 E_k=Σ_Te_TF_(−T,k)、e_T=−w_j(b)^−1、b_p=[z^p]ζ，v_p(b_p)=−1。根已核完整 Fay、原 Cartier 与唯一 p 项规范。**仅整个组合可取模**，三个经典值均属原 ψ_j 的同一 p 变临界族，非秩零参考；单项非零或固定 CM 完整分点迹只是原值的标量变换，均不付横向非零。下一步保持截断 log 与全 Witt 补偿，或另换原输入。
+
+[R1233](results/R1233-one-rational-two-torsion-window-for-the-native-inert-coefficient.md)另给完整三个二扭平移后的一个固定有理窗口：h₃,₁^(1/p)=(3/(2u₀²))[Y^(2p²+p−3)]G₅(D₀+P(Y))，D₀=(-1,0)。同窗前两指定系数零；三个经典值是同一全纯Hecke族的非零Euler积，但必须保LT对数给出的p⁻¹/p⁻²修正后再约化。当前首p层真实完整代数迹虽可证明非零，usual失败只迫它有正p阶，仍需新的整除控制。[固定纯CM及有界极比较判据](notes/2026-12-07-nonvanishing-from-one-low-weight-complete-frobenius-trace.md)明确什么样的全值Frobenius比较能付无穷量词；原graph reader并不消灭所有exact cochains，固定canonical对数子空间的完整比较尚缺。
 
 ## 原惰性四系数（R1229）及 Heegner 标量（R1230）
 

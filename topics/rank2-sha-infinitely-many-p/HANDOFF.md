@@ -14,12 +14,15 @@ $$
 
 [完整 Faber/Hasse](notes/2026-12-07-hasse-derivatives-and-a-fixed-inert-faber-summand.md)给 L=∂S^[p]−C_p x^pD=∂Y^[p]+Y^{q−p}D、L^p=−D。单 h₃ 的全局核 F_(3q−2) 经一次 Cartier 后两根极阶仅3p+2和3p+1。−S²y^q 是实际一个分项，但其正密度非零不能代替完整和。
 
-[三项完整 Fay 公式](notes/2026-12-07-three-low-index-kronecker-coefficients-for-the-native-inert-third-coefficient.md)已由根逐式核：e_T=−w_j(b)^−1、a_T=E₁*(T)、E_k(z)=Σe_T F_(−T,k)(z)、b_p=[z^p]ζ(z)，
+[R1232 完整三项 Fay 公式](results/R1232-three-complete-low-index-terms-for-the-native-inert-coefficient.md)已正式登记、根逐式核：e_T=−w_j(b)^−1、a_T=E₁*(T)、E_k(z)=Σe_T F_(−T,k)(z)、b_p=[z^p]ζ(z)，
 $$
 h_3^{1/p}/C_p^2=
 \overline{2[z^{3p-1}]E_3-2b_p[z^{2p-1}]E_2+b_p^2[z^{p-1}]E_1}.
 $$
 只准对**整个组合**取模；v_p(b_p)=−1。原 h₁=h₂=0 允许 Y→Y+bY^q 并清唯一自由 p 项；Z=(S−Y)^(1/p)/C_p 对应 ζ−b_p z^p。三经典值属同一本原 ψ_j 的 p 变临界族 barψ_j^−1 Θ_p^k，Θ_p((u))=bar u^p/u；k=0 是原零中央值，非 j=5 参考。单项复非零与全组合 mod p 非零不同。当前继续全补偿、固定分点算术及横向非零；截断 log H 项不可删，局部 Witt/Fermat 商推导尚未登记完成门。
+
+
+[R1233](results/R1233-one-rational-two-torsion-window-for-the-native-inert-coefficient.md)已证明真三个二扭平移卷积 QθL_(6−j)=2u₀² C L_j。故 h_(kp+1),j^(1/p)=3/(2u₀²)[Y^(p−1+kM)](G_(6−j)+c_(6−j))(D₀+P(Y))，D₀=(-1,0)。j=1,k=2与R1231的FE给原h₃；前两窗严格零。原h₃现在是**固定rank-zero G₅的一个有理二扭窗口**，不是其原中央单位。完整三项经典值属同一全纯ψ_j^−m族、间隔M，全LT对数修正已保。首p层三低权完整代数迹、真正ST单位log²读数研究稿正在根核；整体代数非零和全部复共轭小仍不排原p处被p整除。
 
 ## R1229 与原普通门
 
@@ -48,8 +51,10 @@ v_d=a_d μ_p(h_d(P₁,P₋)P₂−h_d(P₂,P₋)P₁)。
 
 ## 同步、环境与下一项
 
-最近实际部分稀疏 clone/pull：2026-12-07 **05:31:05 UTC**，[run47756858894](https://github.com/Rogerhu12/math-research-public/actions/runs/47756858894)/job146422073138；请求及实际 HEAD=de269e4e2b7245f520e8642122a55913a063e5f8。从 c115bbd08a9ef36971acf1028f108b83a5f46d74 的两 README diff 空；根按实际 HEAD 再核同 blob：根 b9484a599d60e395cafa7258690df32bca330fc2 / 题 b886e004cde6a04de19351954aca986d939db3bb。下次实际 pull 不晚于06:31 UTC，reviewed_commit 用 de269e4e2b7245f520e8642122a55913a063e5f8。.git65MB、本题77MB、工作树干净。
+最近实际部分稀疏 clone/pull：2026-12-07 **06:29:27 UTC**，[run47764125091](https://github.com/Rogerhu12/math-research-public/actions/runs/47764125091)/job146445251029；请求及实际 HEAD=c07e26d0179467fcbf6a4b41b7a760a6870140e9。从上次读点 de269e4e2b7245f520e8642122a55913a063e5f8 的两 README diff 空；实际 git ls-tree 为同 blob：根 b9484a599d60e395cafa7258690df32bca330fc2 / 题 b886e004cde6a04de19351954aca986d939db3bb。下次实际 pull 不晚于07:29 UTC，reviewed_commit 用 c07e26d0179467fcbf6a4b41b7a760a6870140e9。.git66MB、本题77MB、工作树干净。
 
-私 QUEUE 最后05:30 UTC核“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取47d8ec01042fda384927f147e40dc948e2c63b32。06:04前本地 exec 重试仍 unavailable；授权远端 git 与小文本 CAS 继续，每次最新 main/expected-sha 重建并保留并发改动。05:18限流协调退避后05:29恢复；全局代理专责缺口、量词、邻题/外部现状，局部代理继续全 Fay/Witt 推导。
+私 QUEUE 最后06:28 UTC核“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，blob eff862edee6a40a7f1cda2b0b07516b23ec0398e，领取47d8ec01042fda384927f147e40dc948e2c63b32。06:04前本地 exec 重试仍 unavailable；授权远端 git 与小文本 CAS 继续，每次最新 main/expected-sha 重建并保留并发改动。06:20共享REST403，全队统一退避后06:28:28恢复，实际pull未超过小时；初次source-sync CAS冲突已从新head重建成功。全局代理专责缺口、量词、邻题/外部现状，局部代理继续全补偿与固定有限维比较。
+
+正式新提交 R1232=3dd0069ee5b414da3973f10a892478cd06a6216a，R1233=b7a432f9dc69b64a6c0807b35d9089b7ba5d40ac。R1230后固定半阿贝尔全d/Miller两个研究稿根已通读，未付μ_p无穷非零，尚未另登记。
 
 下一项仍是原 h₃、h_(p+2)、原 J 或原 μ_p 的无穷 p 非零，或换一个固定有限族并付同一量词。交接与新等价公式均不是停止点。
