@@ -1,0 +1,163 @@
+"""Whole material L2-to-L2 momentum-to-height propagation through both critical collars."""
+import argparse,json,hashlib
+from pathlib import Path
+import numpy as np
+from r508_material_scalar import Ball,Scalar
+from r508_material_taylor import Taylor,poly
+from r508_material_field import centered,radial_fields,scalar_fields
+from whole_material_wronskian import germ_values
+from material_positive_poisson import FullAngular,hi,lo,exp,intersect
+
+def mag(v):return Ball(hi(Ball(v.mag())))
+def upp(x):return Ball(hi(x))
+def maxb(*vals):return Ball(max(hi(v) for v in vals))
+def pos(v):return Ball(max(0.,hi(v)))
+def sym(b):return Ball(0.,hi(b))
+def sqrt(v):return v.sqrt()
+def row(s):return Ball.endpoints(s[0],s[1])
+def q_at(AF,i,l,r,reg):
+    x=centered(l,r,Ball(AF.Z.times[i]))/(Ball(AF.Z.times[i+1])-Ball(AF.Z.times[i]))
+    q=[poly([mat.at(j+2) for j in range(6)],x) for mat in AF.base(i)[:2]]
+    if reg=='inside':
+        z=centered(l,r,Ball(5.05))/(Ball(6.)-Ball(5.05));b=z*z*z*(1-z)*(1-z)*(1-z)
+        for k in range(2):q[k]=q[k]+b*(AF.bubbles[k].at(0)+(2*z-1)*AF.bubbles[k].at(1))
+    return q
+def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
+    eps=1-2*side;u,k,kp,w=m;J=w*w
+    reg='before' if r<=5.05 else 'after' if l>=6. else 'inside'
+    (v,a,aa,aaa),(p,pa,paa,_)=scalar_fields(AF,i,l,r,reg)
+    q,qa=q_at(AF,i,l,r,reg)
+    C=(aa+u*p)/J-1;S=(q-u*p)/J-1;M=(pa-u*a)/J
+    W=2*v-(p*p+a*a)/J
+    delta=(1.121e-7,.000019363,3.813e-8,1.990e-7,.00020518) if pulse else (1.007e-9,1.007e-9,1.007e-9,7.203e-11,2.08e-8)
+    C=intersect(C.rng()+Ball(0.,delta[0]),-7.54,-.387)
+    S=intersect(S.rng()+Ball(0.,delta[1]),-8.153,8.153)
+    M=intersect(M.rng()+Ball(0.,delta[2]),-1.143,1.143)
+    W=intersect(W.rng()+Ball(0.,delta[3]),.63,7.01)
+    P=p.rng()+Ball(0.,4e-7 if pulse else 4e-11);A=a.rng()+Ball(0.,4e-8 if pulse else 7e-12)
+    F=Ball(0.,delta[4]);Deltak=8.216e-6 if pulse else 0.
+    kap=(-k).rng();kn=kap+Ball(0.,Deltak);us=u.rng()+Ball(0.,3e-8 if pulse else 0.)
+    jt=J.rng()*(1+Ball(0.,2.1e-10 if pulse else 0.));wt=w.rng()*(1+Ball(0.,1.1e-10 if pulse else 0.))
+    h=eps*(us*S/C+P*F/(C*W))
+    dw=-2*eps*P*(-kn/jt+F/W)/C
+    ga=h-eps*us-dw;gd=-h-eps*us-dw
+    if isgerm:logloss=Ball(0.)
+    else:
+        if lo(kap)<=0 or lo(kn)<=0:raise ValueError('nonpositive interior curvature')
+        logloss=pos(eps*kp.rng()/kap)
+    a0=W*W.sqrt()/(-C);d0=1/(jt*(-C)*W.sqrt());Q=wt*(-C)/W.sqrt()
+    A0=1/a0
+    t=(Ball.endpoints(l,r)-root)*eps;tlim=hi(t)
+    if isgerm:
+        mu=row(rowroot['kap'][0]);invint=None
+        kaMax=Ball(max(0.,hi(mu*t))+1e-13)
+    else:kaMax=upp(kn);mu=kn/Ball(max(tlim,1e-25));invint=None
+    local={}
+    if lo(t)<.05:
+        # Actual normalized third angular jets on the pulse change by less than .002.
+        # Indeed all added trigonometric terms have degree <=21 and the pure
+        # radial scaling contributes <2.1e-10 of the base angle derivative.
+        ce=.002 if pulse else 5e-8
+        Ca=((aaa+u*pa)/J).rng()+Ball(0.,ce)
+        Sa=((qa-u*pa)/J).rng()+Ball(0.,ce)
+        Ma=((paa-u*aa)/J).rng()+Ball(0.,ce)
+        Wa=-2*(P*M+A*C)
+        Fa=Sa*C+S*Ca-2*M*Ma+kn*Wa/jt
+        Pa=pa.rng()+Ball(0.,1e-6 if pulse else 2e-9)
+        Ha=eps*(us*(Sa/C-S*Ca/(C*C))+(Pa*F+P*Fa)/(C*W)
+                -P*F*(Ca/C+Wa/W)/(C*W))
+        local=dict(lwa=mag(Wa/W),ha=mag(Ha),mu=Ball(lo(mu)))
+    return dict(H=h,ga=ga,gd=gd,lk=logloss,a=a0,d=d0,q=Q,w=wt,j=jt,W=W,F=F,k=kaMax,
+                t=t,dt=Ball(r)-Ball(l),mu=mu,local=local,isgerm=isgerm,
+                km=Ball(lo(kn)) if not isgerm else None)
+
+def half(data,side,nt=512):
+    Z=Scalar(data/'meta.json',data/'jets.bin');AF=FullAngular(Z,nt)
+    rows=[json.loads(v) for v in (data/'metric.ndjson').read_text().splitlines()]
+    if any(a['r']!=b['l'] for a,b in zip(rows,rows[1:])):raise ValueError('metric gap')
+    rl=np.array([v['l'] for v in rows]);rr=np.array([v['r'] for v in rows]);gr=json.loads((data/'roots.json').read_text())
+    rt=[row(gr[j]['root']) for j in range(2)];root=rt[side];eps=1-2*side
+    start=lo(root) if not side else hi(root);mid=5.45176731631273
+    # This one dyadic time is deliberately common to both inward estimates.
+    l0,l1=sorted((start,mid));lv=[.001,.003,.006,.010,.015,.025,.04]
+    cuts=[l0,l1,5.05,6.,rl[0],rr[-1]]
+    for d in lv:cuts.extend([(root+eps*d).hull()[0],(root+eps*d).hull()[1]])
+    nlo=lo(rt[1]-Ball(.0183));nhi=hi(rt[1]-Ball(.00097))
+    cuts.extend([nlo,nhi])
+    if side:cuts.extend([hi(rt[1]-Ball(.0183)),lo(rt[1]-Ball(.00097))])
+    xs=np.unique(np.r_[cuts,rl,Z.times]);xs=xs[(xs>=l0)&(xs<=l1)]
+    cells=[];qstart=None
+    for ii in (range(len(xs)-1) if not side else range(len(xs)-2,-1,-1)):
+        l,r=xs[ii:ii+2];i=Z.times.searchsorted(l,'right')-1
+        if i<0 or r>Z.times[i+1]:raise ValueError('scalar splitting')
+        kg=(r<=rl[0] if not side else l>=rr[-1])
+        if kg:m=germ_values(gr[side],side,l,r)
+        else:
+            j=rl.searchsorted(l,'right')-1
+            if j<0 or r>rows[j]['r']:raise ValueError('metric splitting')
+            m=radial_fields(rows[j],l,r)
+        z=coef(AF,i,m,gr[side],l,r,root,side,kg,l<nhi and r>nlo)
+        if qstart is None:qstart=z['q']
+        cells.append(z)
+    htop=Ball(0.);hlow=Ball(0.);ex1=Ball(0.);ex0=Ball(0.);haInt=Ball(0.)
+    local=[dict(dhi=0.,dlo=1e20,ahi=0.,ax=0.,mu=1e20) for _ in lv]
+    omega=Ball(1.);mean=Ball(1.)
+    for z in cells:
+        width=z['dt'];htop+=width*pos(z['H']);hlow-=width*pos(-z['H'])
+        jac=Ball.endpoints(lo(qstart)*lo(exp(hlow))/hi(z['q'])*(1-1e-14),
+                           hi(qstart)*hi(exp(htop))/lo(z['q'])*(1+1e-14))
+        aa=z['a']/jac;dd=z['d']/jac
+        # Rates without either singular square root; singular defect is integrated separately.
+        k=z['k'];sk=k.sqrt();ivW=1/(z['W']*z['W'].sqrt())
+        V0=2*ivW;Vf=3*z['j']*mag(z['F'])*ivW/z['W']
+        if z['isgerm']:
+            # Integral across a subinterval of t^-1/2 is at most 2 sqrt(width).
+            invwidth=2*(width/Ball(lo(z['mu']))).sqrt()
+        else:invwidth=width/z['km'].sqrt()
+        # Coercive energy at order +1 on (y,p).
+        e1diag=maxb(z['gd'],-z['ga']+z['lk'],z['ga'],Ball(0.))
+        e1couple=sk*(omega+z['a']*V0)/omega.sqrt()
+        e1sing=z['a']*Vf/omega.sqrt()
+        # Conjugate energy on (y, I(p-pmean),pmean) at order zero.
+        e0diag=maxb(z['ga'],-z['gd']+z['lk'],z['lk'],Ball(0.))
+        e0mean=(aa/mean).sqrt()
+        # The inverse derivative is nonlocal; separate its two multiplication norms.
+        invd=1/(Ball(lo(dd)).sqrt()*3)
+        e0c=sk*(upp(e0mean*(1+V0*jac*mean))+upp(V0*jac*aa.sqrt())*invd)
+        e0s=upp(Vf*jac*mean*e0mean)+upp(Vf*jac*aa.sqrt())*invd
+        ex1+=(width*(e1diag+upp(e1couple))+invwidth*upp(e1sing))/2
+        ex0+=(width*(e0diag+upp(e0c))+invwidth*upp(e0s))/2
+        if z['local']:
+            haInt+=width*z['local']['ha']*jac
+            logax=z['local']['lwa']*jac+Ball([3.66,.673][side])+haInt
+            for d,a in zip(lv,local):
+                if lo(z['t'])<=d:
+                    a['ahi']=max(a['ahi'],hi(aa));a['dhi']=max(a['dhi'],hi(dd))
+                    a['dlo']=min(a['dlo'],lo(dd));a['ax']=max(a['ax'],hi(aa*logax))
+                    a['mu']=min(a['mu'],lo(z['local']['mu']))
+    # Perturbed curvature's signed log variation, charged only on the northern pulse.
+    extra=Ball(.035347 if side else 0.)/2
+    G1=exp(ex1+extra);G0=exp(ex0+extra)
+    strong=maxb(z['a']/omega,1/z['d'],z['k']/z['a']).sqrt()
+    weak=maxb(z['a'],z['k']*z['d'],z['k']/(mean*jac)).sqrt()
+    costs=[]
+    for t0,la in zip(lv,local):
+        A,D,Dlo,Ax,m=[Ball(la[name]) for name in ('ahi','dhi','dlo','ax','mu')]
+        if lo(m)<=0:continue
+        # The dyadic band [n,2n) begins at physical n=3; ell=t0*(3/n)^(2/3).
+        ell=Ball(t0);shape=Ball(1.172);n=Ball(3.)
+        h1=ell*(D.sqrt()*(Ax+2*n*A)+(omega*A).sqrt())+shape*(A/(m*ell)).sqrt()
+        h0=ell*A.sqrt()+shape/(n*(Dlo*m*ell).sqrt())
+        c1=h1*G1*strong;c0=h0*G0*weak
+        hmean=ell*(D.sqrt()*Ax+(omega*A).sqrt())+shape*(A/(m*ell)).sqrt()
+        lmean=ell*A.sqrt()+shape*(mean/(m*ell)).sqrt()
+        # The interpolation costs are for band [3*2^j, 6*2^j) and include 2^(-j/6).
+        band=(c0*c1).sqrt();dc=(hmean*lmean*G0*G1*weak*strong).sqrt()
+        total=(dc*dc+band*band*Ball(4.848)).sqrt() # 1/(1-2^(-1/3))<4.848
+        costs.append(dict(layer=t0,band=hi(band),mean=hi(dc),total=hi(total)))
+    return dict(side=side,cells=len(cells),mid=mid,logE1=hi(ex1+extra),logE0=hi(ex0+extra),
+                gain1=hi(G1),gain0=hi(G0),rootJMid=[lo(jac),hi(jac)],local=local,fees=costs)
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('data',type=Path);p.add_argument('out',type=Path)
+    p.add_argument('--side',type=int,required=True);p.add_argument('--nodes',type=int,default=512)
+    a=p.parse_args();v=half(a.data,a.side,a.nodes);a.out.write_text(json.dumps(v,indent=2)+'\n');print(json.dumps(v),flush=True)
