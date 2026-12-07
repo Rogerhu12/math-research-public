@@ -78,8 +78,8 @@ jobs:
           gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16019374093/zip" > corrected-joint.zip
           echo '1550e65209218f66016cbc3951dea662c00e940147a203e34d185df8d6e1e31b  corrected-joint.zip' | sha256sum -c -
           unzip -oq corrected-joint.zip 'actual-focal-cap-current.npz' 'actual-joint-waist-cap-state.npz' -d corrected_previous
-          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cd68dfe35d57ffc4556794104de47d00b4ea71ee" -o separated.py
-          test "$(git hash-object separated.py)" = 'cd68dfe35d57ffc4556794104de47d00b4ea71ee'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9d4bc803e796293a2cc46095f1db111b191dba74" -o separated.py
+          test "$(git hash-object separated.py)" = '9d4bc803e796293a2cc46095f1db111b191dba74'
           python -m pip -q install numpy==2.5.5 scipy==1.18.1
       - name: Move the real waist and radius through the separate full harmonic response
         run: |
