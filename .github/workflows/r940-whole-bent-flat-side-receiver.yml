@@ -1,0 +1,46 @@
+name: Bent Euclidean receiving cap on the actual eccentric positive disk
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-complete-bent-euclidean-side-receiver-20261207.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [actual, certify]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy numba python-flint
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 'certify'
+        with:
+          run-id: 47750499099
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pattern: new-side-enclosed-world-*
+          merge-multiple: true
+          path: pools
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 'certify'
+        with:
+          run-id: 47750499099
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          name: new-side-disk-radial
+          path: pools/base
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_a_wider_exactly_flat_bent_disk_against_the_entire_eccentric_positive_donor.py pools out ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-bent-euclidean-disk-${{ matrix.part }}
+          path: out/
+          if-no-files-found: warn
