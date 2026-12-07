@@ -1,0 +1,11 @@
+{
+  "source_script": "scripts/r940_audit_the_new_covariant_finite_focal_reserve_algebra.py",
+  "source_git_blob": "2227da0ce11c315a30b6903d9c935ef6f4584d68",
+  "dependency_blobs": {
+    "scripts/finite_focal_reserve.py": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+    "scripts/affine_driver_syntax.py": "b4540310eec4c0c722fea77ef8219e58ffdb2f75"
+  },
+  "finite_focal_kernel_blob": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+  "affine_driver_blob": "b4540310eec4c0c722fea77ef8219e58ffdb2f75",
+  "scope": "One new original native algebra audit of 127 nonorthogonal actual spatial jets, exact finite normals, covariant second forms, both focal matrix inequalities and adapted positive quadratic weights. Compile the new affine continuation source. No original physical or joint step and no harmonic solve is repeated. This small audit does not certify a surface or the integration on the actual retained sphere."
+}
