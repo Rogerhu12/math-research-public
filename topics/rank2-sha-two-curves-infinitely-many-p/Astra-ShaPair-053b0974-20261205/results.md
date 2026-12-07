@@ -33,3 +33,7 @@
 ### R186 补篇：所有极阶和精度上的完整Frobenius张成与两个原标记
 
 [完整证明](results/R186-supplement-both-original-markings-on-the-full-integral-frobenius-span.md)。不要求M+a−1<p，真原投影在每个Z/p^a仍为有限Σs_jV_p^jD；逐p次根把SS极阶缩至floor((P−1)/p)，所有实际good-Hecke关系、两sign与旧槽保留。canonical V以dual differential定义，无p除法。在固定full-old Gaussian ray，实际π同源逐一固定两行全部CM曲/旧标/diamond，故两原泛函共读s=Σs_j barπ^−j乘各M′。不控制V-degree，不将一般ray的点假作固定，不付wild或标记非消失。
+
+### R190：实际超奇异 T₃ 全核的对数维数界
+
+[完整证明](results/R190-a-logarithmic-bound-for-the-entire-supersingular-kernel-of-the-inert-hecke-operator.md)。在固定 fine level，整个 H⁰(SS,ω^p) 上的真实 ker T₃ 维数为 O_N(p/log p)，包括 wild 系统。以四维整 Hom 格经 p 次微分映到真实 residual weight；对偶同源给整 adjoint，短环计数与树球 Bessel 界付 char0 零空间，再用有界谱和所有满秩 minors 控 modp 秩损。相同界适用于真 simple-SS-pole weight-one 候选。未界 generalized 零空间；线性窗原 Euler prime columns 已同为 O(p/log p)，故此界尚非原行列式的严格节省，也不决定两个指定 CM 值。

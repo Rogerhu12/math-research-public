@@ -491,3 +491,8 @@ root/global全文通过；两原marked共一个scalar，不将一般ray或raw mi
 
 在已经证明的d/S+(1+logd)/d中取d=ceil√(S(1+logS))，得高深坏素上密度O(√((1+logS)/S))；常数独立于d,S且各极限先固定参数。未主张任意S(Y)的有限窗估计。
 原固定点Kummer格与derived scalar的区别保持，继续两原通常Sha目标。
+
+## 2026-12-07 10:28 UTC — R190真实T₃超奇异全核
+
+Hom整格的p次微分给真实ω^p quotient，dual同源保整adjoint；树球Bessel与模p的整minor范数给全ker O(p/logp)，不只原rho分量。根/global全文核，根亲读Kohel Ch7 Cor77/78，原Euler线性窗列数已同阶，未冒计saving。
+公库10:26:42 fresh partial clone和actual pull成功，三规则中公库两pins未变；私库独立原生重试进行，保留最后真实成功回执，恢复native逐结果推送。
