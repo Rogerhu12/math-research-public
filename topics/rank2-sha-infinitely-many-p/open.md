@@ -4,7 +4,9 @@
 
 [本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)逐字保留旧问题、原公式及全部归档链；本页压缩不撤销其中任何未解决分支。读数、局部实现和非零供体都须接到原算术充分条件，不能用新增等价读数代替横向非零。
 
-**原完整源已正式至R1248、全局全深度原单位门R1249，横向点对数工具R1247。** R1245/46的全部74标记、真实两L与完整有限平方/I/J及固定log差均保持。R1248正式证明H=(Ecol21(P−R₃)−Ecol21(P+R₃))/2、Ωp=(H∘[−p]+p³H)/p²在全good affinoid整，ιD^(p−1)(u²/x)=−2K²redΩp。原两门严格成为同一B_p,j=Σc_X^pΩp(P+X)的4[Y^(2q)]与2[Y^(p(q+2p−1))]系数（后式固定ray）；全Faber、ST周期、两L规范、低位消项及mixed高余项均付，跨p高系数不同时零仍开。37商准确M/τ/E六次根式已核；supersingular有限部50e648把真SΓ接到固定模单位log，但完整D_a/J_a抵消仍须处理。R1249全深global原Robert单位已正式；十二全单位商方向新增纯tame p³比较，及耦合局部log格额外p⁵条件，正根核，不能以辅助ℓ或任意高T系数非零代研究p量词。R1247仅适用fixed CM point的split集合。详见HANDOFF/正式结果，不重做已核结论。actual pull11:00:56 HEADce3ad648e2ac861c71ba28f0ef5f881c2531059a，两README相对bb647c0b空diff，下次≤12:00 UTC。
+**最新正式R1250/51：同一原tame单位与单列第三位。** R1250证明finite Gras+DMM⇒usual坏迫同一5-smoothed u0原ξ/ξ^p在全单位格为p³；两当地log的真整格x−(1+p)y∈p²，所以坏迫x,y∈p³及耦合p⁵。1296真全局norm、CRT双权与全部8个分母项已付，覆盖所有好惰ray。R1251在p≡5 mod222严格化为π_j(T_p^−)自动p²、坏迫p³，j1或3第三位非零充分；h_(p+1)的一次Cartier精确消全部高修正。任意k≥2的≤6p+4、p∤n真q行modp^k决定两原投影；不能反向由有限CM值零推出q行零。跨p至少一第三位非零仍是明确未解决命题。
+
+原R1245–48全74标记、两L、完整I/J平方与Coleman Ω=(H∘[−p]+p³H)/p²原两wild门保持；R1249原global unit全深度也保持。37商M/τ/E、有限部固定单位log及完整D_a/J_a均保留；R1247只给fixed CM点split有限深度。lit/global正核原unit低AH坐标v≥Sel_p维数、高轴v≥维数−1及真实BK break1，高rank坏若全证将另迫x,y∈p⁴；audit正核Euler/PF短窗的全量CM读数，均不把新表达或rankzero primitive代无穷p。详见HANDOFF/正式结果，不重做已证结论。actual pull11:53:27 HEAD53f7d681ecb2902b507e72a223a0e6d4845ba666，两README相对ce3ad648空diff，下次≤12:50 UTC。
 
 ## 最新：固定除法单位、四张量与完整相对原门（R1240–R1242）
 

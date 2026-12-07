@@ -468,3 +468,7 @@ HANDOFF/open同步正式R1248（两个原门同一固定H/Ω完整系数）及�
 ### 2026-12-07 11:47:36 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 正式登记R1251：原单列T_p^-第三位充分判据与任意k整精度q-window恢复。根与global两线逐式独核59de4fa：真实ray5完整weighted [-p]-trace、BigWitt跨系数Frob、自动p²及h_(p+1)的一次Cartier精确消项；all-depth两个modular identity和真实SS目标迫c=0，最终p^(k−1)M^p在χ1/χ3同杀。没有从有限target零反推全q-series零，没有把第二位当非零门；主infinitely-many量词未完成。
+
+### 2026-12-07 11:56:29 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+HANDOFF压至8785B并逐字归档R1249旧页，open同步R1250/51及尚待核的新AH/BK线。真partial clone/pull于11:53:27完成run47814500820/job146613098335，actual HEAD53f7d681ecb2902b507e72a223a0e6d4845ba666；相对ce3ad648两README空diff，已读提交号与下次≤12:50记录。另修R1251一个R1231引用路径（正文无数学变更）；exec11:52重试仍unavailable，继续已授权路径。
