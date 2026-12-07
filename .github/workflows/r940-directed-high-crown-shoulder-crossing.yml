@@ -1,0 +1,39 @@
+name: Certify the new high shoulder paths and the finite one-ppm terminal cone
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-continuum-four-fifths-crown-short-path-with-one-ppm-hinge-uncertainty.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the directed meridian evaluator from the verified crown crossing
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy python-flint
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0b812f462cda7662f28c60d691cd7428d10c83b1" -o directed.py
+          test "$(git hash-object directed.py)" = '0b812f462cda7662f28c60d691cd7428d10c83b1'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cb746cacf504356d1b3fc1d495cafc441d792ce9" -o rangegate.py
+          test "$(git hash-object rangegate.py)" = 'cb746cacf504356d1b3fc1d495cafc441d792ce9'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/1fc4fcf8df5b60672e5bdb222767bd1ef91fe179" -o eval.py
+          test "$(git hash-object eval.py)" = '1fc4fcf8df5b60672e5bdb222767bd1ef91fe179'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16024376677/zip" > archive.zip
+          echo '1465cf5dcdc708b9ca5e75972419fe7254dfa4e8eff31ef6ef882e3b32a18f90  archive.zip' | sha256sum -c -
+          unzip -p archive.zip '*high-crown-stations-and-all-comparisons.npz' > high.npz
+      - name: Enclose each marked chord and both crossings of the complete original wall
+        run: python eval.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-real-crown-shoulder-paths-against-the-finite-ppm-hinge
+          path: out/
+          if-no-files-found: warn
