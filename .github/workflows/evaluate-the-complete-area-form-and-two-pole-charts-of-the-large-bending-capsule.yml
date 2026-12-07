@@ -1,0 +1,45 @@
+name: Evaluate actual common-area coordinates of the complete bending capsule and both pole charts
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/evaluate-the-complete-area-form-and-two-pole-charts-of-the-large-bending-capsule.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_give_the_complete_large_bending_capsule_a_common_material_area_form_and_compute_all_true_first_and_second_derivatives_at_the_poles_and_between_them.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Evaluate the registered jets in both ordinary and pole material charts
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py)" = "6b5205f091c44054eca359cf56870489ea3d6626"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_give_the_complete_large_bending_capsule_a_common_material_area_form_and_compute_all_true_first_and_second_derivatives_at_the_poles_and_between_them.py)" = "fc2b980bf771063981a8af41a02410735d66d673"
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          mkdir -p staged
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py staged/capsule.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_give_the_complete_large_bending_capsule_a_common_material_area_form_and_compute_all_true_first_and_second_derivatives_at_the_poles_and_between_them.py staged/study.py
+          python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-large-capsule-in-registered-equal-area-material-coordinates
+          path: result/*
+          retention-days: 14
