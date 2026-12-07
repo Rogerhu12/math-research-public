@@ -1,0 +1,46 @@
+name: Recover the two actual rim velocities on all charts of the initial smooth stadium cap
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-complete-smooth-stadium-vertical-rim-dirichlet-responses-at-the-two-actual-new-loads.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the actual original smooth cap and independently measured moving boundary
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/339a2ec908ce84f008481b058213d446e4012121" -o smooth.py
+          test "$(git hash-object smooth.py)" = '339a2ec908ce84f008481b058213d446e4012121'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9929f1f8c7c240ceb992137d388964678a4098a5" -o return_control.py
+          test "$(git hash-object return_control.py)" = '9929f1f8c7c240ceb992137d388964678a4098a5'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16006328926/zip" > cap.zip
+          echo 'f4121dfde193d07f8b7a8968ea63a148ec8083c1cf410d085402f28c5a37b5a7  cap.zip' | sha256sum -c -
+          unzip -oq cap.zip 'cut-cap-0-*.npz' -d cap
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16018929687/zip" > rim.zip
+          echo '829e78d98d0a46acd9a9f4986343be1f9cec035a4eb6197c2c3ff3830bd2f149  rim.zip' | sha256sum -c -
+          unzip -p rim.zip '*n64-true-cap-dirichlet-rim-map.npz' > rim.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16020140496/zip" > result.zip
+          echo '6a9c5b59fc01a0f1d962eba5d0c283da89e664ce0f5a62621eec7c9f7201e180  result.zip' | sha256sum -c -
+          unzip -p result.zip '*full-moving-return-0-0.npz' > stage-0-0.npz
+          unzip -p result.zip '*full-moving-return-2-1.npz' > stage-2-1.npz
+      - name: Re-evaluate complete Cartesian velocities, shape and the whole planar cut
+        run: python smooth.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-measured-vertical-traces-on-the-complete-smooth-cap
+          path: out/
+          if-no-files-found: warn
