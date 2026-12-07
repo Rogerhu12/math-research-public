@@ -4,6 +4,7 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1287（完整相对 Jacobi 商的两对碰撞及指定 Honda 矩）**。在原物理变形上 Hensel 分出两对二挠碰撞零极；其第一法向系数非零，原两 tame 角均不保留该阶。完整 étale 和、碰撞和及运动椭圆单位在同一切向端点恢复每个原矩。范数极限保留两个真实单位，指定低矩的无穷非零未证。[完整证明](results/R1287-the-two-relative-jacobi-collision-pairs-and-the-actual-honda-moment-identity.md)。
 - **R1286（全部原始除点上的精确范数差及两个原 tame 角）**。每个充分大惰素、每一正深层的原始点均给实际范数差的非零值及精确估值；正规化后任意奇 Teich 投影非零。真正 tame 范数极限的一阶变分由原非挠椭圆对数和原标记单位给出，指定 Honda 低矩仍待证。[完整证明](results/R1286-the-complete-norm-tower-at-every-primitive-division-point-and-both-native-angles.md)。
 - **R1285（固定域 Heegner 除子、原 Siegel 单位及最后两条循环同源）**。每个精度的原二阶杯积化为同一模曲线上的广义 Jacobian Kummer 配对；尖点盖给 proper 尖点类的全局精确阶 $p^m$。完整相对范数与两个移动商曲线保留，指定素位的非零深度尚待证明。[完整证明](results/R1285-one-fixed-field-heegner-divisor-and-the-native-siegel-unit-regulator.md)。
 
