@@ -1,0 +1,8 @@
+'use strict';
+function tailAudit(w,o={}){
+ const j=w.j,ridx=2*j+1,N=o.q||512,kmax=Math.min(o.kmax||2*j+20,N/4-1),co=Array.from({length:kmax+1},(_,k)=>Float64Array.from({length:N},(_,i)=>Math.cos(4*Math.PI*i*k/N))),si=co.map((_,k)=>Float64Array.from({length:N},(_,i)=>Math.sin(4*Math.PI*i*k/N)));let md=0,arg=0,qq=Infinity,maxQM=0,maxPM=0,curv=0;
+ const rows=w.rows.map(({s,K,y})=>{const r=y[ridx],p=y[ridx+1],Q=Float64Array.from({length:N},()=>y[0]),P=new Float64Array(N),l=new Float64Array(N);for(let i=0;i<N;i++){for(let k=1;k<=j;k++){Q[i]+=y[k]*co[k][i];P[i]+=y[j+k]*si[k][i];}qq=Math.min(qq,Q[i]);l[i]=(K*r*r+P[i]*P[i])/Q[i];curv=Math.max(curv,(Math.abs(l[i]+Q[i])/2+Math.hypot((l[i]-Q[i])/2,P[i]))/r);}
+ let un=0,m=0,g=0,analytic=0;const low=Array.from({length:j+1},(_,k)=>l.reduce((v,a,i)=>v+(k?2:1)*a*co[k][i]/N,0)),omitted=[];for(let k=j+1;k<=kmax;k++){let c=0;for(let i=0;i<N;i++)c+=2*l[i]*co[k][i]/N;omitted.push(c);un+=2*k*Math.abs(c)/(r*r);g+=Math.abs(p*c)/(r*r);}for(let i=0;i<N;i++){let qp=0,pp=0,lp=0;for(let k=1;k<=j;k++){qp-=2*k*y[k]*si[k][i];pp+=2*k*y[j+k]*co[k][i];lp-=2*k*low[k]*si[k][i];}analytic=Math.max(analytic,Math.abs((2*P[i]*pp-l[i]*qp)/Q[i]-lp)/(r*r));let v=0;for(let k=j+1;k<=kmax;k++)v+=2*k*omitted[k-j-1]*si[k][i];m=Math.max(m,Math.abs(v)/(r*r));}
+ maxQM=Math.max(maxQM,Math.abs(y[j])/r);maxPM=Math.max(maxPM,Math.abs(y[2*j])/r);if(analytic>md){md=analytic;arg=s;}return [s,analytic,un,g,m];});
+ return {j,N,kmax,minQ:qq,trueFormC:curv,elapsedAtPeak:arg,highestN:maxQM,highestM:maxPM,tailQder:md,ellPrimeL1:Math.max(...rows.map(a=>a[2])),omittedMeanFactor:Math.max(...rows.map(a=>a[3])),rows};}
+module.exports={tailAudit};
