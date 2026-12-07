@@ -1,0 +1,50 @@
+name: Build two smaller Enneper free caps with two material path barriers
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-two-smaller-unaccompanied-enneper-donors-with-physical-obstacles-of-both-signs.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-free-cap:
+    strategy:
+      fail-fast: false
+      matrix:
+        q: ['11/10', '43/40']
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Restore actual disk surfaces and all frozen directed cells
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy numba python-flint
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-two-smaller-unaccompanied-enneper-donors-with-physical-obstacles-of-both-signs.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          jq -r '.sources|to_entries[]|[.key,.value]|@tsv' input.json | while read -r file sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/${sha}" -o "${file}"
+            test "$(git hash-object "${file}")" = "${sha}"
+          done
+          jq -r '.archives|to_entries[]|[.key,.value.id,.value.sha256]|@tsv' input.json | while read -r dir id sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" -o "${dir}.zip"
+            echo "${sha}  ${dir}.zip" | sha256sum --check
+            mkdir -p "${dir}"
+            unzip -q "${dir}.zip" -d "${dir}"
+          done
+          python -m py_compile *.py
+      - name: Measure actual upper-only and barrier-enforcing whole surfaces with this working radius
+        run: |
+          jq --arg q "${{ matrix.q }}" '.q = $q' input.json > case.json
+          mv case.json input.json
+          python -u smaller.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-obstacle-free-caps-${{ strategy.job-index }}
+          path: out
+          if-no-files-found: warn
