@@ -12,5 +12,8 @@
   "actual_source_sha256": "f147446c8f40c6c6897e86df5a445538d9dc44199f9d2f2bd2e48a003dee0f81",
   "new_work": "Restore the final actual R301/H1617 field without solving it again. Enrich only the harmonic coordinates by fixed C4 functions of initial actual physical positions; same radius, hard waist and initial metric. Independent polynomial two-jet check at actual material points. Prepare a stable representation for the independently certified barely-star-shaped crown.",
   "old_optimization_steps_repeated": 0,
-  "old_belt_pde_calls": 0
+  "old_belt_pde_calls": 0,
+  "implementation_revision": "Evaluate derivatives of the true zero polynomial without indexing missing coefficients.",
+  "preceding_failed_run": 47730229369,
+  "prior_completed_new_harmonic_solves": 0
 }
