@@ -400,3 +400,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 09:13:49 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 归档截至R1239交接并更新HANDOFF/open至R1242，保全当前Ξ整族原W与mixed两读数接口、四有效tensor及同inert有限深度投影的适用边界。补记08:48:27实际partial clone/pull HEAD82024a3及两README空diff；09:08:12私QUEUE仍本会话进行中，本地exec再试仍不可用。根亲读证书并09:06:57重跑全1296轨BigInt区间。前两条登记时间依Git对象时间更正为09:01:38/09:02:31。继续完整signed比较与其它跨p输入。
+
+### 2026-12-07 09:18:13 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1243：根独立核整族移动3扭分母、D/S/V交换、原两Kronecker行逐系数符号、带−1赋值的低项及单位两行变换；六固定权的三窗逆、非零mean二扭anchor、W/F竖直二次展开和R0/aR1分别恢复全部保留。真固定family及同精度读数现全明确；高varying Taylor指标与原whole-Sha非消失仍需新算术约束，继续Frobenius全精度比较。
