@@ -1,0 +1,11 @@
+{
+  "H": "1/16",
+  "fixed_disk_radius": "27/500",
+  "lambda": "16^(2t-1)",
+  "initial_midplane": "-477/250",
+  "terminal_midplane_change": "-3/10",
+  "required_test_radius": "121/250",
+  "target_diameter": 4.83,
+  "source_blob": "64b04bf4f2f5552acf9f73bfecb0c526763293dd",
+  "source_path": "topics/visible-flex-new-mechanism/scripts/r940_build_two_genuinely_isometric_positive_Enneper_disks_from_the_separated_Gauss_angle_and_price_the_moving_pair.py"
+}
