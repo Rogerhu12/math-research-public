@@ -3,5 +3,6 @@
   "donor_member": "ramp-131072.npz",
   "generations": 28,
   "r": 0.944,
-  "D_bound": 9.418
+  "D_bound": 9.418,
+  "following_complete_geometry": "topics/visible-flex-new-mechanism/computations/20261207-area-and-circumference-coordinates-on-the-height-matched-closed-racetrack-with-two-true-saddles-and-two-positive-caps.json"
 }
