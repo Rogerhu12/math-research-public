@@ -1,0 +1,97 @@
+name: Solve the actual full Gram coupling in the frozen metric coarse directions
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-frozen-coarse.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole-frozen-coarse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p topics/visible-flex-larger-amplitude/work
+          git fetch --filter=blob:none --depth=1 origin fe2dd75c639b97190fe9eb5c13ee985233bc0590
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee topics/visible-flex-larger-amplitude/work/read-commit.txt
+          git diff fe2dd75c639b97190fe9eb5c13ee985233bc0590 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee topics/visible-flex-larger-amplitude/work/rules.diff
+          test ! -s topics/visible-flex-larger-amplitude/work/rules.diff
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee topics/visible-flex-larger-amplitude/work/source-commit.txt
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: larger-whole-frozen-block-refinement
+          run-id: 47755190516
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: topics/visible-flex-larger-amplitude/work/prior
+      - name: Authenticate the completed whole-metric successor
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, sys, numpy as np
+          sys.path.insert(0,'computations')
+          from larger_clock_frozen_metric import validate_metric
+          expected={'block-second.npz':'cecc52ebc5123f07cae7d0f8f2a4736b5c84003c30a920b7240f67633a60a678','parent/canonical.npz':'9ece4b3a46aab2af4c5550c34d7d217fbb74041518a7ef7fc7c358fee3323129'}
+          for name,digest in expected.items():
+              p=Path('work/prior')/name
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==digest,name
+          with np.load('work/prior/block-second.npz') as a,np.load('work/prior/parent/canonical.npz') as b:
+              assert np.array_equal(a['pin_frequency'],b['frequency'])
+              assert np.array_equal(a['pin_coefficient'],b['coefficient'])
+              digest=validate_metric(a['pin_frequency'],a['pin_coefficient'])[2]
+              assert digest=='3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474'
+              print('Authenticated cecc52 and all 1925 frozen frequencies:',digest)
+          PY
+          test "$(git hash-object computations/larger_clock_frozen_coarse.py)" = e328f438cfcd2aead5e5856daca72c4ddbb19e5b
+          python - <<'PY'
+          import hashlib
+          name='computations/larger_clock_frozen_coarse.py'
+          assert hashlib.sha256(open(name,'rb').read()).hexdigest()=='978a19cf1394277017b72676c8bd9cac570110873b8d1d0a9c6a9848baadaa95'
+          PY
+      - name: Use the actual complete Gram Jacobian and original strict geometry
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v python -u computations/larger_clock_frozen_coarse.py work/prior/block-second.npz --out work/coarse.npz --ns 192 --nq 10 --nt 4 --passes 3 --angular 4 --per-block 2 --relative-floor .0000001 2> work/coarse-resources.log | tee work/coarse.log
+          python computations/larger_clock_residual_spectrum.py work/coarse.npz | tee work/coarse-spectrum.json
+          python computations/clock_full_gram_bound.py work/coarse.npz work/prior/parent/canonical.npz --radial 16384 --epsilon .000001 | tee work/coarse-continuous-gram.log
+          python - <<'PY'
+          import numpy as np
+          with np.load('work/prior/block-second.npz') as a,np.load('work/coarse.npz') as b:
+              for key in ('pin_frequency','pin_coefficient'):
+                  assert np.array_equal(a[key],b[key]),key
+          print('The complete target metric is byte-for-byte unchanged')
+          PY
+          sha256sum computations/larger_clock_frozen_coarse.py computations/larger_clock_frozen_blocks.py computations/larger_clock_residual_spectrum.py work/*.npz work/*.json work/*.log > work/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-whole-frozen-coarse
+          path: topics/visible-flex-larger-amplitude/work/
+          retention-days: 30
+          if-no-files-found: error
