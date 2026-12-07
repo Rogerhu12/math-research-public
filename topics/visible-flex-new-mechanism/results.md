@@ -146,3 +146,7 @@
 - [The entire first shoulder crosses the weak characteristic domain and admits a flat conical exit](results/R940-the-first-saddle-shoulder-of-a-thick-circular-seat-has-a-quantitative-characteristic-range-and-the-full-changed-arc-develops-through-the-weak-wavefront.md).
 
 - [原生 Enneper 初帽的全笛卡尔首速与八个完整物形](results/R940-the-entire-certified-native-Enneper-cap-has-a-real-Cartesian-first-velocity-and-eight-physical-extensions-but-the-complete-metric-fails.md)。独立站中的初速三应变峰为 10.39618，末态共同度量误差峰为 6.0632；此固定初形拟合已退役。
+
+- [完整非凸载体首轮三次真实物理更新及其尚未消除的度量误差](notes/2026-12-07-three-joint-updates-on-the-complete-nonconvex-carrier-do-not-yet-give-a-rotational-metric.md)。47824637171；保存三步C后续，不重原步，不以受界目标下降冒共同g。
+- [真实帽角产生完整正向球图，但不是低应变解](notes/2026-12-07-the-actual-cap-angle-produces-a-positive-whole-sphere-chart-but-not-a-low-strain-metric.md)。47829646317全580096面正；真实H误19592.90，后继只把它作为新自由坐标初值。
+- [非饱和SPD对数度量残差的精确物理／球图／径密度微分和伴随](results/R940-an-unsaturated-log-metric-residual-has-an-exact-joint-physical-coordinate-and-radial-adjoint.md)。包括目标逆平方根、矩阵log重根与全部自由变量；代数核不替存在性。
