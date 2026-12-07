@@ -91,13 +91,14 @@ class Model:
         target,X,N,curv,C,CN,k1,k2,co,beta=self.physical(z)
         R,a,H,ang,L=z[:5]
         plus=lambda x:np.maximum(0,x).ravel()
-        terms=[400*(X[-1]-target[:,:2]).ravel(),14*plus(np.abs(curv)-1/.954),
-               17*plus(np.linalg.norm(X,axis=-1)-4.700),
-               17*plus(np.linalg.norm(X-r*N,axis=-1)+r-4.700),
-               16*plus(np.linalg.norm(C,axis=-1)-4.700),
-               16*plus(np.linalg.norm(C-r*CN,axis=-1)+r-4.700),
-               12*plus(np.maximum(k1,k2)-1/.954),
+        terms=[400*(X[-1]-target[:,:2]).ravel(),14*plus(np.abs(curv)-1/.946),
+               17*plus(np.linalg.norm(X,axis=-1)-4.708),
+               17*plus(np.linalg.norm(X-r*N,axis=-1)+r-4.708),
+               16*plus(np.linalg.norm(C,axis=-1)-4.708),
+               16*plus(np.linalg.norm(C-r*CN,axis=-1)+r-4.708),
+               12*plus(np.maximum(k1,k2)-1/.946),
                14*plus([a/R*np.sin(ang)-.98,ang*R/a-1.53]),
+               100*plus([.52-R*ang,.105-np.log(a/R)**2]),
                11*plus(.15-X[:,:,0]),8*plus(-.01-X[:,:,1]),reg*np.diff(co,n=2).ravel()]
         if stage:
             # Both signed-center orders along each mirrored meridian and between the two planes.
@@ -119,7 +120,7 @@ class Model:
 
 NATIVE_NORMAL=N.copy()
 lo=np.r_[[.96,.96,3.55,.005,2.7],np.full(16,-3.0)]
-hi=np.r_[[75.,70.,4.700,1.48,7.2],np.full(16,2.6)]
+hi=np.r_[[18.,35.,4.708,1.48,7.2],np.full(16,2.6)]
 def initial(choice):
     R,a,H,ang,L,sg,sw=choice
     z=np.r_[R,a,H,ang,L,np.zeros(16)]
@@ -147,8 +148,8 @@ for i,case in enumerate(cases):
     fit=least_squares(lambda x:coarse.residual(x,False,.045),z,bounds=(lo,hi),x_scale='jac',
                       max_nfev=cfg['first_iterations'],ftol=2.e-10,xtol=1.e-10)
     rec=diagnose(check,fit.x)
-    score=(8*rec['endpoint']+max(0,rec['meridian_max_curvature']-1/.95)
-           +max(0,rec['max_inner_diameter']-9.41)+max(0,rec['max_point_diameter']-9.41))
+    score=(8*rec['endpoint']+max(0,rec['meridian_max_curvature']-1/.946)
+           +max(0,rec['max_inner_diameter']-9.416)+max(0,rec['max_point_diameter']-9.416))
     scores.append((score,i,fit.x))
     print('complete spindle and both axis seed',i,round(score,7),rec['endpoint'],
           rec['meridian_max_curvature'],rec['max_inner_diameter'],fit.x[:5].tolist(),flush=True)
