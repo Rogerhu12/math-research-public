@@ -126,3 +126,22 @@ With the final fixed metric joins, the actual full residual consistency is 1.12e
 An earlier enlarged native calculation on the original, free-waist target fit completed its full derivative checks but accepted no step under the stated geometry and independent-peak guards. Its initial least-squares target had independent peak error .006013914525, worse than the old radial-target diagnostic near .003813. Least-squares elimination does not itself minimize the peak operator norm. A relaxed follow-up produced actual rejected curvatures 8.6235 and 5.3907, and then returned exit137. The later compact-shoulder native process also returned exit137 before an accepted step. No improvement is inferred from those interrupted runs.
 
 The public workflow now restores all authenticated inputs, reconstructs both physical grids, repeats the complete checks, and continues the compact-shoulder design. It enlarges the physical angular basis by exact zero extension and increases the spatial/time test grids. The whole target remains free during those stages. They are not the README's fixed-whole-g refinement. The returned logs and actual states must be read before recording any improvement; all final continuous geometry, macroscopic displacement and fixed-input convergence obligations remain.
+
+
+## Actual public full-world design return
+
+[Run 47746441226](https://github.com/Rogerhu12/math-research-public/actions/runs/47746441226), job 146389214998, completed all three design stages on 2026-12-07 at 04:13 UTC. Its source commit is e53ba9a72ee650bd1b9aee3431e7a9dc9f5fdd4a and actual pull/read commit is c3c0eeadd20642ed071ac7a2895daa7765d196ab. The three immediate README differences were empty. The root read the complete scientific return and downloaded and verified the actual 9675215-byte artifact 16027909528, ZIP SHA-256 4fe27d8713b1a0223d64f38f017a21949664f084ce32b3be7334cfe52be065b5.
+
+All authenticated parent ZIPs and individual members passed their full SHA-256 checks. The independently rebuilt native six-jet grids gave the original errors .0038101479458603205 and .003813209778814828. This public floating-point replay has grid file identities 6dfeca00952af2e1ff580df4570e68508464684580733e3e26ce42a1a5607285 and 9ba1de96062adc81c56b355a3c723f8b38e6bc3874767b110871d677b24b1e18; these are recorded separately from the native grid words.
+
+The full matrix-free forward, transpose and diagonal comparisons were $3.24\,10^{-16}$, $8.17\,10^{-16}$ and $2.34\,10^{-15}$. With protected metric joins, the profiled directional errors were $6.32\,10^{-11}$, $2.12\,10^{-10}$ and $6.52\,10^{-10}$; the adjoint error was $3.34\,10^{-16}$. The exact full-domain initial target lower bound exceeded .99526646389372. The independent curvature-change directional errors were at most $2.63\,10^{-9}$, with adjoint error $8.89\,10^{-16}$. The protected waist and cap rational proofs returned the same exact values as above.
+
+| Completed stage | Accepted steps | Sampled peak relative Gram | Initial centered diameter | Maximum sampled curvature | Sampled $CD_0$ |
+|---|---:|---:|---:|---:|---:|
+| Compact, $J=4$, 7 phases | 8 | .006097358203997831 | 2.565054503795177 | 4.499999993421024 | 11.542745250202866 |
+| Expanded, $J=6$, 11 phases | 6 | .010876171326139838 | 2.548748268917178 | 4.237437436087432 | 10.800161329872687 |
+| Geometry return, same enlarged basis | 6 | .012477674174219612 | 2.546585267237053 | 4.02911466750868 | 10.260484052286321 |
+
+The last-stage objective decreased from .8787488828507789 to .3589990069380349. The larger metric peak and still excessive curvature product show that this least-squares/compactness objective did not produce a qualifying candidate. The temporary design guards permit these infeasible iterates and are not final completion gates. A successful process exit certifies that the replay and its checks ran; it does not certify macroscopic isometry or thickness.
+
+The three actual checkpoint SHA-256 values, in table order, are 1eca1734a0bba181eb2edd6404d3dfea7be879f4818c5908f7305e7cc36b5dec, 133171014fc15d932cad497b7867a7770d384c9e6e77fadcd8d9dcaff1524b51 and 49e308b22a6b03a648978f1768438be403e1070484e554b90e78ca5768199c1d. These are free designs of the world and whole target metric, not frozen-$g$ refinement. The complete checkpoint and diagnostics remain runtime artifacts. Subsequent work must control the actual peak and geometry together.
