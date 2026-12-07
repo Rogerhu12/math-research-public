@@ -123,3 +123,52 @@ The preserved early five-material-point value is approximately .63008, and must 
 
 Current construction work changes the smooth terminal transition or uses an earlier negative-curvature interface and a genuine signed south sleeve. Such changes define a different entire metric before it is frozen. The whole goal still requires one actual closed body, a strongly C² continuous family, one fixed metric, the material and image changes, all-time reach, and whole-space/time refinement to the original solver tolerance.
 
+
+
+## Distinct improved input B: L=.015 with a complete finite .035 certificate
+
+This is a new whole metric input, (E,L,K)=(.675,.015,.28), with the same entire producer and early material marks. It is not a refinement of input A above. Use the exact same J43 settings:
+
+    node computations/reverse_6b811939/north_grafted_port.js \
+      '{"E":0.675,"L":0.015,"K":0.28}' \
+      '{"j":43,"capJ":19,"nr":23,"q":256,"gcq":344,"steps":400,"capSteps":400}' > /tmp/north015.json
+    node -e 'const f=require("fs"),c=require("./computations/reverse_6b811939/all_shift_certificate"); const w=JSON.parse(f.readFileSync("/tmp/north015.json","utf8")); console.log(JSON.stringify(c.certificate({n:w.n,mout:w.m},.035,17)))'
+    node computations/reverse_6b811939/north_grafted_ball_grid.js \
+      '{"E":0.675,"L":0.015,"K":0.28}' \
+      '{"j":43,"capJ":19,"nr":23,"Q":256,"gcq":344,"steps":400}'
+
+These full commands actually returned after the source was rebuilt. The physical-word values are
+$$
+(R,p,K)=(1.1755532601533492,-.5280290066050725,.28),\qquad
+G=3.681095287256268\cdot10^{-7},\quad C=3.2983697906580662.
+$$
+Its positive north-disk part has sampled Gram 2.6604586119438764e-9. The remaining C maximum occurs in the old shoulder interior, at s=.469125 and angular index 128 in this 256-grid; it is not a new endpoint maximum. The formal-II maximum 3.298499035094594 is a different audit and is not substituted for the Cartesian value.
+
+The independent interval kernel proved the literal finite normalized all-shift modulus at least .035 and q winding +2, including the closed h endpoint limits. It visited 1,508,431 boxes and accepted 754,216 leaves; N=131072, minimum theta/h widths 8/32, maximum depth 24. It used
+$$
+L_\theta=61.065311932461164,\quad L_h=29.91343437330671,\quad
+\epsilon_{\rm comp}=1.0589200613965783\cdot10^{-10}
+$$
+and polygon homotopy allowance .0014636410760127507. The trigonometric enclosure is the same rigorous kernel as in section 3. The sufficient infinite-boundary transfer budget is now the weighted total coefficient error strictly less than .035, including every omitted mode. No such infinite remainder bound is asserted.
+
+The independent 52,001-point inward-center audit was actually rerun to completion and returned
+$$
+C_N=3.2983697906580636,\quad G=3.681094972524199\cdot10^{-7},\quad
+\operatorname{diam}_{\rm sample}(C_NF+N)=7.852241288469703.
+$$
+The tree visited 63 box pairs and explicitly tested 169 remaining pairs; the extremum again is the opposed y-axis interface pair, index 52000. It has
+$$
+Y=1.4453747707149833,\quad N_y=-.841259835670775,\quad
+z=1.3925103578402764.
+$$
+The finite price is therefore 9.852241288469703. The direct axis lower estimate for any closed completion's D is 2.98553438519621, while the same sampled north curvature alone would require D at most approximately 10/3.29837. These are necessary finite diagnostics, not a proof of a continuous normal tube or of a viable completion.
+
+| Actual runtime output | Bytes | SHA-256 |
+|---|---:|---|
+| B J43 full physical word | 6427 | 3fd468644a1403ef617fb655994573d59e244481995fe0dfd87047c42222e5bc |
+| B finite .035 certificate | 590 | 60cf056e2bd8ee84aa7f9522abf47352fdd608bcb72aa15c58f2d151abb2fb37 |
+| B independent complete finite cloud | 525 | eb43f676f7ffb48c0e43636424c02367b955f51744fde24c43ca0fc263eb8190 |
+
+The words were also preserved during execution as Git blobs 162295257c4a122f7da87814c2140581e3c87a05, fde9ea840b72a954394932cc4b16713af75a4e7c, and 91bee9a7d5bdfde2698fa02c667f1c6a1b86411d. They are runtime observations, not current tracked inputs; the published parameterized source is the independent reproducible input.
+
+The three earlier root L=.015 terminal attempts had no readable completed output before the workspace reset. They remain unknown, and are not counted as these later successful returns. Subsequent positive-south matching has exposed diagonal north/south pairs missed by an axial diameter screen. The full shared pose, true whole-body diameter, complete boundary matching and fixed-metric high-order convergence must therefore still be solved together.

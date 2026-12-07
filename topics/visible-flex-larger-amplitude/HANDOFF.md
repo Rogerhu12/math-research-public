@@ -6,7 +6,7 @@
 
 ## 同步与完整历史
 
-两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。16:25实际read82584220837816a02ab54ee3a03e1eb2d113c0a4后原生又离线；18:17恢复实际read91bf818854ff7d7a144ad6b86a58c23cccd8f6a8；18:28再恢复实际read68cffcf2f7d68fd039f170fb7643419053e97991；18:30旧workspace/shm均被重置，18:34从公开源重建稀疏克隆并实际pull/read9746eac3fd3f3653ab1ea59c5ba461c00f8b416d。四次均即时比较三规、差空。原生失效期间按根8/17小UTF8补交；API新note一次409未成功，不冒push。旧ad655 bundle本地副本这次已失效，原哈希/恢复责任仍见固定H；未取回的L=.015三任务零字节，均不报科学返回。18:55原生再次502/offline，刚发的CLI推送状态不可回收，API确认新note未到main后按根8/17逐件补发11小源及完整note；恢复后已保留并合并自己的未推commit；18:54未回收CLI实际read ba216ce167e0be6758c1fb2bc30084c8a4491baf已从原生journal取回，三规差空。继续每小时及每次实际pull后立即读差，NFF直接rebase再推，不强推。
+两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。此前逐次实际读取链、18:30workspace/shm失效与旧bundle本地副本丢失责任，均保留于[本次完整恢复H](https://github.com/Rogerhu12/math-research-public/blob/01358c6b6cd9d36e0ad4f7b875fa09a440b22541/topics/visible-flex-larger-amplitude/HANDOFF.md)。18:55原生502时按根8/17已补发11小源和完整note；恢复后合并自身未推commit，无强推。原生journal确认实际read ba216ce167e0be6758c1fb2bc30084c8a4491baf；后续实际read b0f249bea685fdde30ab8e2c82a3012fb49f14c0时磁盘满，仍即时比较三规为空；仅将本任务克隆移到tmpfs释放空间，恢复rebase并在01358c6b成功CLI推送。下面列最新pull/read，全部三规差空。继续至少每小时一次和每次pull立即检查；API快照不冒pull。
 
 [整理前完整H及全部更早读取链](https://github.com/Rogerhu12/math-research-public/blob/902373eb8e6b5404ce3fc2277f1b27e0a2e965fa/topics/visible-flex-larger-amplitude/HANDOFF.md)保留旧结论、实际输入、行政及未知尾责任。本页只作当前导航，完整证明/原源/参数仍在各正文；[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)的未解项继续，不重做已登记结论。
 
@@ -14,7 +14,7 @@
 
 完整n/m与一个空间姿态仍未闭。原强北C=.06407633631167686、a=.15530364923230427、cut=1.4686704517346918；[R1364单极五标](notes/2026-12-07-single-pole-five-mark-material-bound.md)已付全E(3)精确商.659743，给连续D预算3.298715；有限D=2.8738583152只是下界，不转给改后北体。
 
-[全角移区间证](notes/2026-12-07-all-shift-finite-north-word-certificate.md)纯源已公开：独立重生J19字在全部闭角移域归一差≥.003、绕数+2，1650687箱覆盖；原开发字另获证，两字未混。旧J35北片厚度必要价>10已弃。新同g北输入E=.675、正尾L=.012/K=.28，保真五标；J27/35/43实际G4.16e−5/8.31e−7/3.68e−7，J43 C3.31495、R940有限必要价9.90085，52001点的diam(CX+N)=7.90085<8；[全源/真实冷返](notes/2026-12-08-grafted-north-all-shift-and-inward-ball-tests.md)已付；更强全h证1529175箱给下界.04，native原字与全点pair树实际全返。无穷角尾与连续几何仍欠；对应独立正南J9的X/框缝.15047/.29694。spatial继续两真正帽全口；osc另释放北整内盘g和南有号袖，避免重复。Q过零独立旧基准G9.91e−12不借作新闭接。
+[全角移区间证](notes/2026-12-07-all-shift-finite-north-word-certificate.md)纯源已公开：独立重生J19字在全部闭角移域归一差≥.003、绕数+2，1650687箱覆盖；原开发字另获证，两字未混。旧J35北片厚度必要价>10已弃。新北A=E.675/L.012/K.28同g J27/35/43真G4.16e−5/8.31e−7/3.68e−7，J43 C3.31495/必要价9.90085，全h有限证≥.04。另B只改L=.015是不同g；J43实际C3.29837/G3.68e−7，完整1508431箱证≥.035、绕数+2，52001点全pair必要价9.85224。两输入[完整源/实际字/全返](notes/2026-12-08-grafted-north-all-shift-and-inward-ball-tests.md)及SHA均已付；早前三个未读根任务不算这些后续成功。无穷角尾与连续几何仍欠；对应独立正南J9的X/框缝.15047/.29694。spatial继续两真正帽全口；osc另释放北整内盘g和南有号袖，避免重复。Q过零独立旧基准G9.91e−12不借作新闭接。
 
 [旧两帽完整预算](notes/2026-12-07-two-cap-full-angular-tail-and-cartesian-audit.md)十二源公开828add20，run47865115063已完整12尝试/9接受/8world/1末审异常。λ=.11338361的真物理范数.791279、全角尾.438136；末高阶帽Newton失败，进程exit0不冒末world。原J4实际G26.49/C27.85/缝.35659也已失败；两预算不重跑。
 
@@ -46,4 +46,4 @@ R1377同a072ec已证闭宏幅/像变/全时reach，Gram仍.003807。R1381精确�
 
 此前全部原生/CI实际读取链及逐次三规空差，见[本次恢复前固定H](https://github.com/Rogerhu12/math-research-public/blob/dbeffc89113af82aa29c1f8c4063f072df5627af/topics/visible-flex-larger-amplitude/HANDOFF.md)。API不冒实际pull。
 
-恢复后实际pull/read（每次立即比较三规）：`e6f4a3372868368fb084d1bdf6a1338580e06a42`、`0c1885fb5adcc3f28ff38454426f8e4837613d2b`、`151b0417299083af21a227dd488d0297cc0ef8b0`、`2198ac8761cc8784de6660a20091a496806652d7`、`82584220837816a02ab54ee3a03e1eb2d113c0a4`。
+恢复后实际pull/read（每次立即比较三规）：`a7a731e2112277ab99b2a944a0f058c66ae3cb6b`、`7c91bb971eb6d17691eea380e93976217a2eed82`、`d8838968f7722a4c8ba9d4b6473eb617b6234e9b`、`23444f90d83f9472b19b863621e7f03ec4ca2c53`、`e6f4a3372868368fb084d1bdf6a1338580e06a42`、`0c1885fb5adcc3f28ff38454426f8e4837613d2b`、`151b0417299083af21a227dd488d0297cc0ef8b0`、`2198ac8761cc8784de6660a20091a496806652d7`、`82584220837816a02ab54ee3a03e1eb2d113c0a4`。
