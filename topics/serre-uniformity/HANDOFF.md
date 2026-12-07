@@ -2,47 +2,44 @@
 
 ## 会话、授权、完成量词
 
-Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成，持续原任务。** 完成仅指全部非CM E/Q的绝对异常素数界，或完整无界反例族。根README18条与题README全文已读；root独写正式结果和五元，global/height/kummer写notes互核。私QUEUE在最新实际私HEAD全文回读，blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c仍本会话/2026-12-07进行中。
+Astra-serre-272e3495-20261206；2026-12-07（既有会话登记）。**未完成，持续原任务。** 完成只指全部非CM E/Q的绝对异常素数界，或完整无界反例族。根README18条与题README全文已读；root独写正式结果及五元，global/height/kummer写notes互核。私QUEUE最新核blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c仍本会话/2026-12-07进行中。
 
-本次压缩前全文逐字在[至R2114二分域交接档](HANDOFF-archive-2026-12-07-through-R2114-two-division.md)，内链更早完整档案。所有旧结论、撤回/纠错、实际pull失败收据和待审路径保留，不以压缩重新登记。
+本次压缩前逐字全文在[至R2114两因子交接档](HANDOFF-archive-2026-12-07-through-R2114-linear-factors.md)，内链全部早档；所有旧结果、纠错、失败pull/CAS收据与待审路径保留，不重新登记。
 
 ## 实际pull、规则与环境
 
-2026-12-07 15:49:43 UTC公库实际git pull --rebase成功HEAD0fffe4734e3746e7cd138634e6ab33cd3f2fdfc8；15:49:51私库成功HEAD4094f2fe98808fe3a32cb5668e6aa5a1419bc3ed。run47758374113/job146766978896完整setup至cleaning日志root亲读，私库实际fast-forward。实际git对象根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤16:49 UTC。
+2026-12-07 16:07:25 UTC公库实际git pull --rebase成功HEADe2bbdb1bed1fd787d90bd97608b89ecb97c2570e；16:07:33私库成功HEAD07ebffb14a785dfbb990f6af92d97d5057adfa5a。run47758374113/job146779843642完整setup至cleaning日志root亲读，私库实际fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤17:07 UTC。
 
-每次实际pull后比根/题README，有变只读diff立即执行，至少每小时。CAS/non-ff/409/UNKNOWN即时实pull，读全日志/规则后fresh主线重建；不force、不重放旧失败树。令牌仅CLI/env、不入输出/文件/提交。根LOG不动；md<100KB、H<10KB、open尽量<30KB。原p探针DONE含983/run47187329247，不扩扫重跑，固定证明证书可。
+每次实际pull后比较公根/题和私根README；有变只读差异立即执行，至少每小时。CAS/non-ff/409/UNKNOWN立刻实pull，读全日志/规则后fresh主线重建，不force、不重放旧失败树。令牌只CLI/env，不入文件/输出/提交。根LOG不动；每md<100KB、H<10KB、open尽量<30KB。原p探针DONE含983/run47187329247，不扩扫重跑，固定证明证书可。
 
-此前R2112首CAS及height409已即时pull成功处理，收据见本次档。14:56终端pwd恢复；此前离线时API/推导/完整稿持续。工作目录/workspace/scratch/b147cc10ef34/serre-recovery-20261207；不删他题文件，不把超时当pull成功。
+15:49终端exec-server502；可用API与远程workflow实际双pull持续，不把失败当成功。工作目录/workspace/scratch/b147cc10ef34/serre-recovery-20261207，不删他题文件。此前403限流已恢复，全部失败待交树都在新pull后fresh重建。15:41:50线性因子UNKNOWN及15:49代理409的实际恢复收据全文在本档，已无未处理失败更新。
 
-2026-12-07 15:21:29 UTC，R2114辛型fresh-tree提交对象feed7ebf033c8fbfc69e7135dc722e4737ac957a已创建，但update_ref返回账号API403 rate limit，未发布。紧接同调用实际pull rerun亦403；15:22 CLI git pull --rebase尝试因exec-server502未执行。完整待交文件保存在V8 r2114_symplectic_atomic_files，恢复后必须先真正pull、核规则、fresh基树重建，不重放失败tree。该限流现已于15:30恢复并完成上述双库实pull/规则核查，本次从最新主线重新建树提交，不重用失败tree。
+16:07:09 UTC本条Tate补充首次CAS返回UNKNOWN（提交对象4d2ccfa60ce931ebb56d205209e3ad0431caa487），同调用立即触发本次双库实pull并亲读全日志；本次fresh主线重建，不重放失败树。
 
-15:32:45 UTC第二次fresh-tree提交2959532c90fb7a6fbcc587679b145e69aaea160c的CAS返回UNKNOWN；同调用立即触发双库实pull，15:33成功且三规则未变，根完整读日志。本次再次从最新head/旧文件guard重建，不重放前树。
+## 最新正式结果
 
-15:41:50 UTC两因子首提交24f87ffbaae5071c98ea697ec77d6964b6933437的CAS UNKNOWN，同调用立即实pull rerun。job146761469754公15:42:08成功HEAD2305dcec53a0f7d8a273c9b91f6ae77fa20473f4，私网络延迟后15:47:07成功HEAD5c8b221a146f1d9d281a7abe06fcef4fba118626；root全日志亲读，三规则不变。15:49代理两笔409各即刻CLI pull遇exec502，kummer随即触发本次双库实pull。所有待交稿保全后fresh主线重建，不重放旧树。
+- **R2109应用补充：真 Tate 单位与超出CM射线的原全排族**：[同一R2109 §10](results/R2109-positive-density-pole-certificates-for-finitely-many-original-Cartan-fields.md)。每个真裂极点必使432成为模q的pʰ次幂；完整Φₘₚᵃ(432)支撑迫h<vₚ(432^(p−1)−1)，不偷换分母幂深度为实际表示深度。对每个p>37、p2mod3（含Wieferich），全局Hilbert积构造单一范数多项式，所有极点可过任意有限M/i射线及A₁[pᵃ]真实Frob条件，仍有一极点的432非p次。简单因子把唯一候选锁p，原全族全p>37满射；任两坐标增长及任有限位/有限N同一CM辛比较可同时指定。仅排实际满足证书/构造的原族，不覆盖任意输入。
 
-## 最新正式结论
+R2114两因子补充已成功b19618e4959028d65837a0e824d215b2529c4d2a/blob0113d6e963af6ac6718d94d33bb8eb7c9e1a4893，全文相同。u±v各有不同三活动q；任一6外立方/总活动≤1全排。p5/11mod24全w二处正向；源02cbe19a/blobff6ca89f根全文、固定5/11/17证书与旧972及BVY原刊独核。旧w1且3|s3单ℓC1/2不重计。
 
-- **R2114应用补充：两个线性因子各有真实活动素**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。负平方原参数的u+v、u−v各自必有q≥5且估值非三倍，二素不同；任一因子在6外立方或总活动素至多一枚即全p>37满射，含任意2/3估值和任多极点。真5/11/17迹与已执行972全新空间证书接合；匹配两二分域时正反方向都非空。另对p5/11mod24，全w≥5锁二处正向，单一reverse乘积的3及全部小裂素单位条件同时成立。仍留两个以上任大活动素及相容匹配分支。
+R2114正辛号补充2ebb724ae9c670bc7d6b36b8eb11e0bbace89bef/blob15ce03e4104d4dec138b69773f5f2d230d1ebb3b：同一全局正辛号，reverse q必QR、split≥3P²/4；等二域固定F=u±v，2/3/p和原x±y NR三倍估值必要条件。主体1f45daa571e512b2cc478d7d47336bb020d1f9e5：C[2]≠A_b[2]给有效R≳P^(4−ε)，不付uv极点。任大R/相容匹配仍留。
 
-- **R2114应用补充：同一CM比较的全局辛号**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。原3处真好纤维与非标量Frob锁全部同构为辛正；每个reverse三活动q必(q/p)=+，split还q≥3p²ʰ/4。等二域的单一F=u±v必v₂F1mod3、3|v₃F和vₚF；w非2mod3定唯一因子，并在准确活跃条件下补p11的χ12号。若去2/3/p的B_F是NR，原x±y（u=xᵖʰ,v=yᵖʰ）必有同枚NR素恰3mod6估值；真实cube-free奇部排匹配、不限两接触大小或极点数。非匹配R⁴与大R余支仍留。
+R2112§6成功3fa4a4210d86a1eb8c8f475de0ca0a94c7bbb54f：F₃=Q∛(2uv/S)的L₃=F₃√(1+γ²)全未歧，6uvS全裂，负理想给P²≤16q、Minkowski显式无log；F₃不同于二挠点域F₂，类数不得转移。R2113成功5f38d639485ede76fcc7853a8747b53848259ef7：固定实k闭轨复张成，全部活动两parity PS、同g指定Wε^e中央零；p²双零及F/H三/六零，2p²St₂保准确符号。辅助角不是原θ，反向指定因子仍缺。
+R2112真三挠标记/两原点Selmer、R2108 p11整裂接触、R2111全content高度及其余旧条的成功SHA/源/撤回在本档链和results，不重做。
 
-R2114主体成功1f45daa571e512b2cc478d7d47336bb020d1f9e5/blobf6cac1ebf840ae20c78bee48a9504e2dc43e6fcb，全文相同。42f0afc2/blobd2b55801与R2086原c89a64f9/blob12d5668d根全文/完整解析核；TZ Th3.1及R251有效非实留数亲读。真实C[2]与A_b[2]不等线给R≳(pʰ)^(4−ε)，不付uv；等域[b/S]=[u±v]，3/所有小split完整单位及单一reverse集合同步保留。32e辛型补充已成功2ebb724ae9c670bc7d6b36b8eb11e0bbace89bef/blob15ce03e4104d4dec138b69773f5f2d230d1ebb3b，根完整回读同文；含原根NR三倍因子消费者。
+## 根审已过、准备逐条正式推送
 
-R2112§6成功3fa4a4210d86a1eb8c8f475de0ca0a94c7bbb54f/blob58d8c19b759d3afdc29a1b50cdf5c6b38863b35b：原三分划F₃=Q∛(2uv/S)，L₃=F₃√(1+γ²)未歧、6uvS全裂，每负𝔮|q给p²ʰ≤16q，Minkowski显式128/(9π)√disc，无log单层。该F₃通常异于C[2]点域F₂，类数不可转移。a6f源根全文独核；不同p可有不同CM迹。
-R2113成功5f38d639485ede76fcc7853a8747b53848259ef7/blob0e11bc6ffbeef03af43489fc3a7596ea49d51734：固定实k任同余群闭轨复张成，原J>1728非整S₃全部活动两parity PS、每个同g指定Wε^e中央零；p²全双零、F/H三/六零，2p²St₂保同g零。3d854/c96e/71c3/d620四完整源与Wald/DR/BSV/AST主文根核；不声称整指数，指定原W的反向非零仍缺。
+1. 模四/正平方c4全参数：4ba23f06772a4276d3d8c039f539013c5ae00a46/blobf8b8a29e5bee2495accf27a3b0924b1ba0800fd4，notes/2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md §§5–8，root全文及R2095/R2098/R2102/R2108真实接口已核。Psum不二除、GL2(Z4)/N′=S4给m=2，L=F√(z4+z²+1)范数判别式sf(uv)²（原uv素6,w≥5）。R2095从而全部最高层积P²≲Rsfuv log⁵；平方uv消费者此前m3/4未付，sfuv>1旧R2094已付不重计。全正平方c4的R+W4界用唯一实际K、共I局部矛盾、共M显式点；t=3特例J−3072由5迹−4排。计划接R2095应用，不另立母题。
 
-R2112§5真Q三挠标记、7·13·37|S与无界两惰极点家族；R2108§6 p11的D⁺整范数/非零整数整积；R2112两原点完整Selmer各位阶/纯根域保独立/极点质量；R2111 content/高度二择；R2110固定d等全部旧结论、成功SHA、源与撤回在本档链及results，不重复登记。
+2. SC整包最终d9b342d32f2e0b04ab7d31de978f4240655ee8a6/blob7998ec1fff138045738e1d01315fcf1935d839e9，notes/2026-12-07-the-norm-circle-at-a-pole-and-the-entire-cuspidal-two-neighbor-packet.md，22053字。root已核旧§§1–8和新§9图论p^(1/8)的精确分数2301530953/9559080960<1/4；待读最终§10积分格/高度及直接NekovarA′。新阈值应为log分母p(p−1)/4·log[p(p+1)/(p−1)]。实/虚k、p|D_k根号须逐项保留；不可把自动负号当排点。撤回的Δ=D_kf²<p^(1−ε)实域窗已被R2098更强旧界包含，绝不新计。
 
-## 正在根审的真实消费者
+## 继续核验与真正剩余门
 
-1. 全w两线性因子02cbe19ac158d1162899297a3d8303fe39972c8a/blobff6ca89f035c80faf26ba11ea85fb7c072eac2c8已完整根审并入R2114。固定5/11/17、旧972及BVY原刊全付；原w1且3|s3旧单ℓC1/2支不重计。
+3. 个别二Selmer源b7b32caca74110eda2bf0d7f0ac242a6defd8ea2/blob71a5813cb90b9cbbd30f3c8a3dc4857cef17db87，notes/2026-12-07-the-two-individual-descent-classes-in-the-matched-pure-cubic-field.md，10443字已取待全文。平方uv，ξ±=z²±z+1，w6/7真2局部；w≥8普通类群两号。Sha用analyticrank0/1和有限性，不可只用MWrank。
 
-2. CM三下降/大小ce930c6197c3f5cff1f92f43d840be5c5c6431d6/blob76e46b5aa51e6983f25290d8fccc949224634e26，notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md，root已取37249字但待全文。多split/inert真3下降、Nelson固定arch、classno odd二下降、已刊rank0与预印本rank1须分开。BF2206.09874v3 Cor2已根主文；BT Annals2026完整Th1.1待。单ℓ旧BVY空支不当BSD新覆盖。F₂≠F₃，不由负分划类直接宣匹配F₂类数偶。
+4. CM三下降/大小ce930c6197c3f5cff1f92f43d840be5c5c6431d6/blob76e46b5aa51e6983f25290d8fccc949224634e26，notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md，37249字待全文。BF2206.09874v3 Cor2已主文根核；BT2506.03465v2 Th1.1（已刊Annals2026）root已直接全文读，Sel∞corank0⇒Lrank0全p可用。Nelson固定arch和混合3下降仍逐项审，WanXiangXu2611.29641rank1预印本未核，不登记无条件。
 
-3. 深零SC真实二邻源d291f8866ae399032f6e98805b85079a718da3fc/blob713b06c87761c042a8c158c4cca8421339ae12f2，notes/2026-12-07-the-norm-circle-at-a-pole-and-the-entire-cuspidal-two-neighbor-packet.md，9868字，root待全文。主张两parity同q支撑≫p^1/48、全部原g真Wε^e及局部指定实环面+BSV中央零，待独核有限迹/稳定子及反向period。**新的Δ=D_k f²<p^(1−ε)实域Shintani原窗已被R2098更强旧界涵盖，global/kummer均撤回新排点计数，不能再登记。** θ的6外conductor恰原U，旧p²≲(3D_k U)^(1+ε)已更强。
+5. height/kummer正查匹配二域的实际CM有理点逆向pʰ-Selmer；W=U时负扭点为Qi反部，不能与原两点直接同号杯积（其值扭χ_i，取迹抵消）。一般平方uv且w非2mod3只W=U，W=V正秩支不得消费为虚假的新覆盖。新B两点、共同p除点域及真局部条件待冻结根审。global继续指定原θ且判别式可超p²的反向非消失；Pi/Martin稳定域不合ram-p输入，不能套用。
+八线bf0e41/666bdc与七母dacd92的未付S4 BSV/真实period等继续，完整路径见档链。
 
-4. 八线bf0e41d7/单因子666bdc8a/七母dacd92cb全路径在旧档；未付S₄ BSV、七type物理period仍保留。已否定桥：同奇偶有向交数恒零、跨导子mod3本原性可失、逐Hilbert共轭另选CM图非同一全局图。原F₂模4源已冻结c7d6d4f78af7267f39b57dbff94972c3c97d902b/blob117f634f89f45ad7698afae89eaa2456576fd1a4，同辛型号note §§5–7 root全文；Psum不二除、S4矩阵及精确sf导子独核通过，R2095原式最后核。sf(uv)>1时m2旧R2094已迫，新层排除消费者在uv平方行，不能重计。
-
-## 未完成总量词
-
-任大D、变化支撑/原导子、任分母、未适配二型与θp平/低低、孤立大异常素仍未全排。必要增长、密度1、非零Selmer、原秩/中央零下界都不是完成。Jaswal有附加条件、Hexagon未独立复演，不据此收尾。持续open下一个真实输入，每条根审完整立即证明与五元同步推。
+任大D、任变支撑和导子、相容CM比较及孤立大异常素未全排。密度、必要增长、非零Selmer、原秩/中央零下界都不是完成。持续open下一个真实原输入，每条根审完整立即证明与五元同步推。

@@ -496,3 +496,87 @@ $$
 Distinct $p$ give independent choices for each prime conditional on the fixed class, since their ray fields intersect the other blocks in the Hilbert class field. Hence the relative natural density of the pairs ruling out every exceptional prime with this $K$ by (2) is $\prod(1-e_p)>.999$. The bound follows by dropping inertness and summing each complete progression modulo 12 as in the single-pole estimate; explicitly $\sum e_p\le\sum_{(a,g)=(49,2),(41,6),(43,4),(47,12)} g[(a-1)^{-3}+(24(a-1)^2)^{-1}]<.001$. This density counts the stated certificate, with both primes used, in ideal-pair space. For pairs required individually to have norm one modulo a fixed integer supported on inert primes $>37$, the factors at its prime divisors instead become $1-\gcd(12,p+1)/(p+1)$ and are all positive. The Hilbert class constraint remains compatible with all those norm conditions since at each prescribed prime local inertia surjects onto its rational cyclotomic factor through the norm, independently of the other factors. There is no class-order loss even in this conditioned count.
 
 For the tail one only needs the two congruences on the rational norms. For $Y<p\le X^{1/4}$ the ordinary Brun–Titchmarsh bound gives $O(X/(p\log X))$ choices per prime before the class condition, with at most two ideals above each. For $X^{1/4}<p\le X$ the trivial bound is $O(X/p)$ per prime. Relative to the square of the count in a fixed class these contribute $O_{K,C}(\sum_{n>Y}n^{-2})+o(1)$. Fixed cyclotomic conditions likewise affect only the constant in this tail bound, and local norm-one Teichmüller units together with the principal local units give the conditioned counts at every prescribed prime power. No sample exceptional primes enter the proof.
+
+## 10. 真 Tate 单位与任意有限 CM 射线之外的原全排族
+
+本节补充同一原负平方参数 \(J=-432(u^2-v^2)^2/(uv)^2\)，\(u,v>0\) 互素且素于 \(6\)。若原曲线确有深度 \(P=p^h\)，每枚裂于 \(M=\mathbf Q(\sqrt{-3})\) 的真极点 \(q\) 除了 \(q\equiv1\bmod P\)，还必满足 \(432\in\mathbf F_q^{\times P}\)。这是原 Tate 扩张类的条件；仅检查 CM 范数单位或射线条件不能替代它。
+
+令 \(d_p=v_p(432^{p-1}-1)\)，在 \(m=3,6\) 中选 \(p\nmid864+\epsilon\) 的 \(m\)，其中 \(\Phi_m(X)=X^2+\epsilon X+1\)。每个 \(a\ge h\) 都有
+\[
+ \operatorname{rad}\Phi_{mp^a}(432)\mid uv\quad\Longrightarrow\quad h<d_p.
+\]
+特别 \(d_p=1\) 时排除第一层。若 \(d_p>1\)，此式只给实际表示深度的必要上界，不能从人为选择的分母幂指数推出相同表示深度，也不据此宣称已经排掉 Wieferich 素数。
+
+对每个 \(p>37,\ p\equiv2\bmod3\)，包括 \(d_p>1\)，下面的全局范数构造另给**第一层**排除。可先指定任大 \(B\)、任意有限 Galois 扩张 \(H/\mathbf Q\) 含 \(M,\mu_{p^a}\)，只须二处歧化指数素于 \(p\)。构造一个整本原元的范数多项式 \(f\) 及一条算术级数，使其正值的所有素因子 \(>B\) 并在 \(H\) 全裂，至少一枚使 \(432\) 非 \(p\) 次剩余，还能固定一枚 \(q_0\) 的估值恰一。取 \(u=f(n)^{p^b},v=1\)，或用第二个互素范数值使两坐标皆任大，原分母在 \(q_0\) 的估值恰 \(2p^b\)，所以全部异常候选只可能是这个 \(p\)，继而被实际 Tate 单位排除。负的非整 \(J\) 保证非CM。
+
+\(H\) 可包含任意固定 \(M/i\) 的 \(6^c p^a\) 射线域，以及 \(\mathbf Q(A_1[p^a])\)，\(A_1:y^2=x^3+1\)。因此每个极点的 CM 射线、单位及同一比较曲线的实际有限层 Frobenius 都可预先过关。还可在任何预先固定的有限有理素数集合、任意固定 \(N\)，同时要求原 \(C[N]\) 与同一 \(A_1[N]\) 的局部辛同构。此结论展示原极点上的独立阻碍，并不声称任意原输入都含这样的范数值。
+
+固定源为提交 d40e8b56517c203d6e636cb6cfc01e8c11356979、blob 5efdfbf8d908ec439b9b40578d8569442a690541，[完整原稿](../notes/2026-12-07-the-tate-unit-at-negative-square-poles-and-an-obstruction-beyond-the-cm-rays.md)。root全文审阅并逐项核对标量 Tate 线、圆分估值、单一全局 Hilbert 积、全部多项式因子在同一 \(H\) 全裂、简单因子及有限层辛比较。Hilbert 非退化/范数判据取 [Milne III.4.4–4.5](https://www.jmilne.org/math/CourseNotes/CFTc.pdf#page=122)，局部公式与积公式取 [Milne VIII.5.8、5.10](https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=257)，两处主文均由root直接读取。无原 \(p\) 扫描。
+
+### 完整 Tate 单位及全局范数证明
+
+
+Let \(u,v\) be distinct coprime positive integers prime to \(6\). Put \(S=u^2-v^2\) and \(J=-432S^2/(uv)^2\). For an original rational non-CM curve of this invariant, every attained exceptional nonsplit-normalizer depth \(P=p^h\), \(p>37\), has quadratic field \(M=\mathbf Q(\sqrt{-3})\), with \(p\equiv2\bmod3\). All pole valuations give \(P\mid v_q(uv)\). Thus \(u,v\) are positive \(P\)-th powers. We use the [full-depth source](../notes/2026-12-07-a-rational-point-of-order-three-on-the-full-depth-eisenstein-comparison.md) for this field and [R2](../results.md) for the multiplicative local representation. The proofs below use the original curve through its own Tate parameter.
+
+### The fixed unit and the exact cyclotomic bound
+
+If \(q\mid uv\) splits in \(M\), then
+\[
+                   q\equiv1\bmod P,\qquad 432\in\mathbf F_q^{\times P}.       \tag{1}
+\]
+Indeed the projective rotation at this pole belongs to the nonsplit Cartan. The local linear representation preserves the Tate line, after a quadratic twist if necessary. A multiplication in the unramified quadratic algebra modulo \(P\) preserving a primitive rank-one direct summand is scalar: a generator of that summand is a unit in the quadratic algebra. Thus the whole local action is scalar. After untwisting, the Tate representation has trivial action on the quotient, so is itself trivial. In particular \(\mu_P\subset\mathbf Q_q\) and its extension class \(t_{\rm Tate}\) vanishes in \(\mathbf Q_q^\times/\mathbf Q_q^{\times P}\). The local Tate parameter is \(J^{-1}\) times a principal unit, a \(P\)-th power since \(q\ne p\). Also \(uv\) is a \(P\)-th power and \(S\) reduces to the signed square of the other, unit coordinate. These are \(P\)-th power units modulo \(q\), including the sign since \(p\) is odd. The formula for \(J^{-1}\) proves (1). At an inert pole \(q\equiv-1\bmod P\); every \(\mathbf F_q\)-unit is then a \(P\)-th power. No choice of a CM Frobenius unit was made here.
+
+Let \(A=432\), \(d_p=v_p(A^{p-1}-1)\) and choose \(m=3\) or \(6\), writing \(f_m(X)=X^2+\epsilon X+1\) with \(\epsilon=1\) or \(-1\), such that \(p\nmid2A+\epsilon\). The choice always exists. For each integer \(a\ge h\) define \(T_a=\Phi_{mp^a}(A)\). Then
+\[
+               \operatorname{rad}(T_a)\mid uv
+                 \quad\Longrightarrow\quad h<d_p.                            \tag{2}
+\]
+Every prime \(q\mid T_a\) has \(\operatorname{ord}_q(A)=mp^a\). The only possible imprimitive divisors are among \(2,3,p\); the first two divide \(A\), while \(p\equiv2\bmod3\) precludes a root of \(f_m\) modulo \(p\). Equivalently \(T_a=f_m(A^{p^a})/f_m(A^{p^{a-1}})\equiv1\bmod p\). All these primes split in \(M\) and exceed \(mp^a\). If they divide \(uv\), (1) and their exact orders force \(mp^{a+h}\mid q-1\). Their product with multiplicity gives \(p^{a+h}\mid T_a-1\). On the other hand, with \(x=A^{p^{a-1}}\),
+\[
+ T_a-1=\frac{(x^p-x)(x^p+x+\epsilon)}{f_m(x)},\qquad
+ v_p(T_a-1)=a-1+d_p .
+\]
+The second factor in the numerator and the denominator are units by construction. This proves (2). The integer \(a\) can grow independently of \(h\). When \(d_p=1\) the same divisor condition forbids \(p\) already at depth one. When \(d_p>1\), (2) bounds attained depth: a prescribed common multiple of the pole valuations does not by itself give a lift of an exceptional representation to that depth.
+
+### A norm polynomial for every \(p\), including base-\(432\) Wieferich primes
+
+Fix any \(p>37\), \(p\equiv2\bmod3\), any \(a\ge1\) and any bound \(B\). Let \(H/\mathbf Q\) be a finite Galois extension containing \(M,\mu_{p^a}\), with \(p\nmid e_{\mathfrak l}(H/\mathbf Q)\) at \(2\). There is an effectively constructible monic irreducible integer polynomial \(f\) of degree \([H:\mathbf Q]\), and an arithmetic progression of positive integers \(n\), with the following properties for every sufficiently large \(n\) in that progression.
+
+* Every rational \(q\mid f(n)\) exceeds \(B\) and splits completely in \(H\).
+* At least one of the actual prime divisors \(q\mid f(n)\) has \(432\notin\mathbf F_q^{\times p}\). In particular \(\operatorname{rad}(f(n))\mid uv\) excludes \(p\) at its first layer, regardless of \(d_p\).
+* The progression may be chosen so that a fixed prime \(q_0>B\) divides \(f(n)\) to order exactly one. Taking \(u=|f(n)|^{p^b}\), \(v=1\) for any \(b\ge1\) then gives an infinite family with **no exceptional prime \(r>37\)**. Indeed the valuation of the reduced \(J\)-denominator at \(q_0\) is \(2p^b\), forcing any such \(r\) to equal \(p\), and the preceding obstruction excludes \(p\) already modulo \(p\). These \(J\) are genuinely nonintegral and hence non-CM.
+
+Here \(H\) may include the ray fields of both \(M\) and \(\mathbf Q(i)\) modulo \(6^c p^a\), for any fixed \(c\ge1\), as well as \(\mathbf Q(\mu_{p^a})\). Their compositum is Galois over \(\mathbf Q\). At \(2\), local ramification in each quadratic ray field has order dividing a power of \(2\) times \(3\), by the unit filtration, also accounting for the initial quadratic extension. The compositum has inertia group injecting into the product of those inertia groups. Thus \(p\nmid e_{\mathfrak l}\). Each of the resulting pole primes splits in both CM fields and in the cyclotomic field. In each CM field it has a principal prime generator congruent to \(1\) modulo \(6^c p^a\). In particular this construction may impose the principal identity class, a stronger requirement than the allowed residual-unit alternatives in the [two-field CM-ray test](../notes/2026-12-07-a-single-pole-excluding-all-exceptional-primes-of-a-primitive-short-equation.md). All the detecting pole primes can have arbitrarily large norm. The proof forces a failure without a search over individual \(q\) or original exceptional primes.
+
+#### Construction and proof
+
+At a selected \(\mathfrak l\mid2\) of \(H\), choose a residue unit \(t\) which is not a \(p\)-th power, and take its Teichmüller lift. Such units exist since \(\mu_p\) injects into the residue field. As \(v_{\mathfrak l}(432)=4e_{\mathfrak l}\) is prime to \(p\), the tame Hilbert symbol \((432,t)_{\mathfrak l,p}\ne1\). Prescribe the unit \(1\) at every other place over \(2\) and at every place over \(3\). At each place over \(p\) prescribe the class \(1\bmod p^2\mathcal O_H\); this entire ball consists of \(p\)-th powers, by the local logarithm and exponential (absolute depth \(2-1>1/(p-1)\)). Fix also \(-\gamma\equiv1\) at every rational prime at most \(\max(B,[H:\mathbf Q])\) outside \(6p\). The Chinese remainder theorem chooses an integral \(\gamma\) with \(-\gamma\) in these neighborhoods. Choose it primitive for \(H/\mathbf Q\): a nonzero ideal coset spans the full rational vector space affinely and cannot lie in the finite union of proper intermediate fields. More explicitly, translating an initial solution by integer multiples of a fixed primitive integral element times a rational integer in the modulus avoids every proper subfield with at most one excluded multiple for each. Let \(f(X)=N_{H/\mathbf Q}(X-\gamma)\).
+
+Take \(n\equiv0\) modulo a sufficiently high rational integer consisting of these prescribed prime powers. Then \(\alpha=n-\gamma\) retains the chosen Hilbert symbols, and \(f(n)\) is prime to all of the prescribed rational primes. Every additional \(q\mid\operatorname{disc}(f)\) exceeds \([H:\mathbf Q]\); exclude the at most \(\deg f\) roots of \(f\bmod q\) by one further CRT choice. Any remaining \(q\mid f(n)\) is unramified and coprime to the index of \(\mathbf Z[\gamma]\). Its root \(n\bmod q\) gives a residue-degree-one prime of \(H\), so \(q\) splits completely because \(H/\mathbf Q\) is Galois.
+
+The global \(p\)-Hilbert product for \((432,\alpha)\) now proves the assertion. All archimedean places are complex. All places over \(6p\) give \(1\) except the specified dyadic place. Away from \(6p\alpha\), both arguments are units at residue characteristic prime to \(p\), so their symbol is \(1\). Consequently some place dividing \(\alpha\) has nontrivial symbol. Its rational residue field is \(\mathbf F_q\); the tame formula forces \(432\notin\mathbf F_q^{\times p}\). This uses the actual local factors of a single global algebraic integer. The local norm criterion, tame formula and product law are in [Milne, Class Field Theory, Chapters III and VIII](https://www.jmilne.org/math/CourseNotes/CFT.pdf).
+
+For the last assertion choose any positive \(n_0\) in the progression with \(f(n_0)>1\). For every \(q_0\mid f(n_0)\) its root is simple. Among \(n\equiv n_0\bmod q_0\) exactly one lift modulo \(q_0^2\) makes \(f(n)\equiv0\bmod q_0^2\); avoid that lift. This extra condition is compatible with the preceding progression because \(q_0\) does not divide its modulus. It is also possible to arrange \(|f(n)|\equiv1\bmod L\) for any prescribed fixed finite product of prime powers \(L\): at extra prime powers prescribe \(-\gamma\equiv1\) and \(n\equiv0\); at \(2,3,p\) use the same local neighborhoods to sufficiently high precision. In the selected dyadic component the norm of the Teichmüller lift is \(1\) in \(\mathbf Q_2\), since it has odd order and the only roots of unity in \(\mathbf Q_2\) are \(\pm1\). The other local components have norm \(1\) at the prescribed centers. On taking \(n\) large the polynomial is positive, so these norm congruences have the stated sign. This last choice concerns the parameter congruences only.
+
+If both pole coordinates are wanted nontrivial, first construct \(f\) and a first \(n_1\) with value \(D_1=f(n_1)>1\) having the simple divisor \(q_0\). Before repeating the construction add every prime of \(D_1\) to the finite list of prescribed units for a second polynomial, and use any of its sufficiently large values \(D_2\). The relatively prime coordinates \(u=D_1^{p^b}, v=D_2^{p^b}\) retain the valuation \(p^b\) at \(q_0\). Every pole on both sides still satisfies all the splitting requirements. This step allows arbitrary growth of both coordinates and supplies the same absolute conclusion.
+
+#### Preserving any prescribed finite local comparison
+
+There is a stronger option for the one-coordinate family \(u=f(n)^{p^b},v=1\). Before choosing \(\gamma\), fix any finite set of finite rational places \(\mathcal S\), any finite torsion level \(N\ge1\), and the one CM curve \(A_1:Y^2=X^3+1\). At every \(\ell\in\mathcal S\) all constructed original curves may be required to satisfy
+\[
+        C[N]\big|_{G_{\mathbf Q_\ell}}\ \simeq\
+             A_1[N]\big|_{G_{\mathbf Q_\ell}}
+\]
+with the Weil pairings preserved. The set can include \(2,3,p\). This is a statement at any fixed finite level, independent of the first-layer failure at a large prime of the varying denominator.
+
+Indeed for a sufficiently small nonzero \(t\in\mathbf Q_\ell\), let \(x_\ell=(1+4t^3)^{1/(2p^b)}\) with value near \(1\). With \(u=x_\ell^{p^b}\) we have \(S=4t^3\). On the actual model \(C:y^2=x^3-3S^2x+2(u^2+1)S^2\), the change \(x=(2t)^2X,\ y=(2t)^3Y\) gives
+\[
+                        Y^2=X^3-3t^2X+1+2t^3.
+\]
+This is a smooth elliptic family at \(t=0\) over \(\mathbf Q_\ell\). Its finite étale scheme of symplectic isomorphisms at level \(N\) to the constant \(A_1[N]\) has the rational identity over \(t=0\), hence has a section on a sufficiently small \(\ell\)-adic neighborhood, by the étale inverse function theorem. Fix such a nonzero \(t\); with this one change of coordinates the same conclusion persists when \(f(n)\) is sufficiently close to \(x_\ell\). The argument works also when \(\ell\mid N\) since the base field has characteristic zero.
+
+Write \(d=[H:\mathbf Q]\). By making \(t\) smaller, take the \(d\)-th root \(s_\ell=x_\ell^{1/d}\in\mathbf Q_\ell\) arbitrarily close to \(1\), using the logarithm. At all components of \(H\otimes\mathbf Q_\ell\) prescribe \(s_\ell\) as the center for \(n-\gamma\); when \(\ell=2\) multiply its selected component by the former Teichmüller lift. The resulting algebra norm is exactly \(x_\ell\), and the tame symbols and the required \(p\)-adic \(p\)-power condition are unchanged. The simultaneous CRT may use neighborhoods as small as required. All these primes give unit \(f(n)\) and are excluded from its support. This proves the finite local comparison for the same parameter and the same fixed CM curve. One may include \(\mathbf Q(A_1[p^a])\) in \(H\): its dyadic inertia has order prime to \(p\) by potentially good reduction there. Complete splitting of each pole prime then also makes the comparison curve's actual Frobenius the identity at level \(p^a\). An \(\ell\)-adic isomorphism on the whole Tate module for the specified local places is not needed.
+
+#### 实位的同一有限层比较
+
+若指定集合还含实位，原模型也满足同一结论。它的 \(A=-3S^2<0\)、\(B=2(u^2+v^2)S^2>0\)，且 \(4A^3+27B^2>0\)。先保持 \(B\) 而把 \(A\) 沿实线段增至零，再在 \(A=0\) 把 \(B\) 沿正实数移至一，整条路径的判别式都非零，终点为 \(A_1\)。沿此实光滑椭圆曲线路径传递有限 \(N\) 挠群，得到保 Weil 配对且与复共轭相容的同构。故上述有限素数处的构造可同时附加实位；没有声称无限 Tate 模层的局部同构。

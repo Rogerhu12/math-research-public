@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2109应用补充：真 Tate 单位与超出CM射线的原全排族**：[同一R2109 §10](results/R2109-positive-density-pole-certificates-for-finitely-many-original-Cartan-fields.md)。每个真裂极点必使432成为模q的pʰ次幂；完整Φₘₚᵃ(432)支撑迫h<vₚ(432^(p−1)−1)，不偷换分母幂深度为实际表示深度。对每个p>37、p2mod3（含Wieferich），全局Hilbert积构造单一范数多项式，所有极点可过任意有限M/i射线及A₁[pᵃ]真实Frob条件，仍有一极点的432非p次。简单因子把唯一候选锁p，原全族全p>37满射；任两坐标增长及任有限位/有限N同一CM辛比较可同时指定。仅排实际满足证书/构造的原族，不覆盖任意输入。
+
 - **R2114应用补充：两个线性因子各有真实活动素**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。负平方原参数的u+v、u−v各自必有q≥5且估值非三倍，二素不同；任一因子在6外立方或总活动素至多一枚即全p>37满射，含任意2/3估值和任多极点。真5/11/17迹与已执行972全新空间证书接合；匹配两二分域时正反方向都非空。另对p5/11mod24，全w≥5锁二处正向，单一reverse乘积的3及全部小裂素单位条件同时成立。仍留两个以上任大活动素及相容匹配分支。
 
 - **R2114应用补充：同一CM比较的全局辛号**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。原3处真好纤维与非标量Frob锁全部同构为辛正；每个reverse三活动q必(q/p)=+，split还q≥3p²ʰ/4。等二域的单一F=u±v必v₂F1mod3、3|v₃F和vₚF；w非2mod3定唯一因子，并在准确活跃条件下补p11的χ12号。若去2/3/p的B_F是NR，原x±y（u=xᵖʰ,v=yᵖʰ）必有同枚NR素恰3mod6估值；真实cube-free奇部排匹配、不限两接触大小或极点数。非匹配R⁴与大R余支仍留。
