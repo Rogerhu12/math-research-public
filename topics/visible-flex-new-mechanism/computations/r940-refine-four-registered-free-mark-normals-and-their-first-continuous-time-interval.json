@@ -1,0 +1,23 @@
+{
+  "sources": {
+    "original.cpp": "47ebd9e9a466baecc56c6bfe6c172555f64d3cf9",
+    "verify.py": "a5552245fc760905274d2cb9d35611d36b36cdb5",
+    "r940_mesh_the_actual_closed_wells_body_and_evaluate_its_piecewise_quadratic_primal_and_dual.cpp": "1a6a98a9fd57ff82115a18551b316664d8202a32",
+    "base.py": "311a537c4c7348ebe57743000f00a075f390d8c8",
+    "sharp.cpp": "db808d7d6a6b14f872306f128dde0ce2038f2aa5"
+  },
+  "archives": {
+    "physical": {
+      "id": 16057607650,
+      "sha256": "04ebdc1f6aa7192fcf756aeb26b082ec2cedff96b88c7e3a4b9b282bad52f5c4"
+    },
+    "marks": {
+      "id": 16061312332,
+      "sha256": "25b8a5e175d0e2fc81d7667568aa62f430e52705a33fb99a28ab69adad888b99"
+    },
+    "previous": {
+      "id": 16062533000,
+      "sha256": "21acce00841a02e2874f4c33b04383cdaa74335cba844ef90d13457413a2f5e8"
+    }
+  }
+}
