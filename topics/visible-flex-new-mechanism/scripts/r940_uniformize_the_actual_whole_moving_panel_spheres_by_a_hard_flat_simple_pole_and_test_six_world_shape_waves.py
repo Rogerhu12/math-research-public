@@ -101,7 +101,8 @@ def chi_parts(r):
 class Surface:
     def __init__(self,w,pole,s,period,t,rs,angs):
         self.nr,self.na=len(rs),len(angs)
-        self.v=np.concatenate([w[rs][:,angs,0].reshape(-1,3),pole[:,0]])
+        closest=int(np.argmin(np.linalg.norm(pole[:,0]-w[rs[0],:,0].mean(axis=0),axis=1)))
+        self.v=np.concatenate([w[rs][:,angs,0].reshape(-1,3),pole[[closest,1-closest],0]])
         self.f=triangles(self.nr,self.na)
         self.ss=np.tile(s[angs],len(rs)); self.period=period
         self.ww=w
@@ -234,10 +235,23 @@ def wave(w,pole,c,R,n0,axis,k,sine):
     return ids,scal[:,:,None]*n0
 
 
+def faces_check(w,pole,nn,faces):
+    X=np.concatenate([w[:,:,0].reshape(-1,3),pole[:,0]])
+    N=np.concatenate([nn.reshape(-1,3),unit(np.cross(pole[:,1],pole[:,2]))])
+    for i in [-2,-1]:
+        if N[i,1]*X[i,1]<0:N[i]*=-1
+    val=[]
+    for first in range(0,len(faces),50000):
+        f=faces[first:first+50000];e=X[f[:,1]]-X[f[:,0]];g=X[f[:,2]]-X[f[:,0]]
+        val.append(np.sum(np.cross(e,g)*np.sum(N[f],axis=1),axis=1))
+    val=np.concatenate(val);direction=np.sign(np.sum(val))
+    return dict(orientation=int(direction),nonpositive=int(np.sum(val*direction<=0)),min_actual_area_dot=float(np.min(val*direction)))
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[3]);out.mkdir(exist_ok=True)
     with np.load(sys.argv[2]) as d:
-        base=d['world_six_global_rows'];pole=d['pole_six'];nn=d['world_normal'];s=d['material_s'].reshape(-1);period=float(np.ravel(d['period'])[0])
+        base=d['world_six_global_rows'];pole=d['pole_six'];nn=d['world_normal'];s=d['material_s'].reshape(-1);period=float(np.ravel(d['period'])[0]);allfaces=d['F'].astype(np.int32)
     nr,na=base.shape[:2];ts=cfg['times'];order=cfg['order'];diam=cfg['diameter'];r=.1*diam+.001
     print('RESTORED_RAW_PARENT',base.shape,pole.shape,nn.shape,s.shape,period,flush=True)
     assert len(s)==na and nr%2==1
@@ -250,6 +264,10 @@ def main():
             w,pan=moving_panel(base,nn,s,period,t)
             m,H,q,surf,j=evaluate(w,pole,s,period,t,rs,angles,order)
             j.update(pan);diagnostics.append(j);ms.append(m)
+            if ir==0:
+                active=np.linalg.norm(w[:,:,0]-base[:,:,0],axis=2)>0
+                j['all_physical_faces']=faces_check(w,pole,nn,allfaces)
+                j['full_decorated_geometry']=geometry(w,pole,nn,diam,r,active)
             np.savez_compressed(out/f'sphere-gauge-grid{ir}-time{ti}.npz',Q=q,moments=m,rows=rs,angles=angles,phase=t,faces=surf.f,world=surf.v)
             log('ACTUAL_WHOLE_SPHERE_PHASE',dict(grid=ir,time=t,**j))
         ms=np.array(ms);res=ms-ms.mean(axis=0);J=.5*np.mean((res**2*weight).sum(axis=1));log('WHOLE_SPHERICAL_AREA_VARIANCE',dict(grid=ir,J=J,orders=order,area=ms[:,0].tolist()))
@@ -277,7 +295,8 @@ def main():
                     b=np.concatenate([base.reshape(-1,6,3),pole]);b[ids]+=eps*D
                     geo=geometry(b[:-2].reshape(base.shape),b[-2:],nn,diam,r)
                     ok=(geo['minimum_relative_focal']>=-2e-9 and geo['max_point_diameter_bound']<=diam+2e-9 and geo['max_inner_diameter_bound']<=diam+2e-9 and geo['minimum_support_on_bare_part']>=-2e-9 and geo['minimum_det_g']>0)
-                    entry=dict(axis=axis,sine=sine,step=eps,J=newJ,change=newJ-J,feasible_mesh=bool(ok),map=j,geometry=geo)
+                    face_guard=faces_check(wp,pp,nn,allfaces);ok=ok and face_guard['nonpositive']==0
+                    entry=dict(axis=axis,sine=sine,step=eps,full_actual_face_guard=face_guard,J=newJ,change=newJ-J,feasible_mesh=bool(ok),map=j,geometry=geo)
                     trials.append(entry);log('TRUE_WORLD_SPHERE_WAVE',entry)
                     if ok and j['nonpositive_faces']==0 and (best is None or newJ<best[0]):
                         best=(newJ,axis,sine,eps)
