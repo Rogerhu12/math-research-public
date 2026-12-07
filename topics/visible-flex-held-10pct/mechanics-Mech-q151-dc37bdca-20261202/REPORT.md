@@ -553,13 +553,14 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。平衡总势对转角�
 
 | 控制 | 已有实测与尚未闭合项 |
 |---|---|
-| .4 mm固定／自由75° | 原内面拉峰.615231%的空间／面网差已过；正权源初始余力约.00124237未过。已受一次校正步，当前余力.013664仍未驻，暂无新面峰。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点) |
+| .2 mm软指／自由295° | 355同1931总方向累计受理两步，余力2.06761555×10⁻⁵未驻；每指.300970990 N、上／合矩−.00786272222 N·m。第2方向下一对短步1120/2218，余1098；旧128块属于前一父场。[实际场及游标][q151-9] |
+| .4 mm固定／自由75° | 原内面拉峰.615231%的空间／面网差保留。355同1824方向已受13次校正，当前余力5.09820232×10⁻⁴未驻；方向13整步背景342/2218，余1876，暂无新面峰。[实际场及游标][q151-9] |
 | .4 mm固定／同步返105° | 650方向正权源已受两次降能校正，当前每指2.84544／2.84552 N、合矩−.04723006 N·m，余力.08485294仍未驻。第三方向整步拒绝，实际缩步已积397/2218背景块，接原尾部；暂无新面峰。[实际场、方向与游标](results/runs/47799456614/extension-3-read-H040-sync-return105-actual-saved-directions-and-material-progress/output/actual_H040_return105_650_material_fields_and_directions_after_the_measured_restart.json) |
 | .4 mm软指／自由270° | 2447方向G5/4096、G3/4096、G5/8192余力1.508×10⁻⁶、1.499×10⁻⁵、1.471×10⁻⁵均过，三源主量最大差.00374052%。场未变，每指2.20108 N；48×512→48×1024三绝峰不变，外压／内拉1.26306%／1.25006%。2435→2447两表面空间差17.749%／17.485%未过，按实际峰位作局部空间核对。[完整原源与分项差](results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json) |
 | .6 mm固定／自由80° | 4197方向最后接受场的G5/8192余力2.0013935×10⁻⁵略超门；每指8.33378 N、上矩+.1290033 N·m。续算尚未接受新驻点，原表面读数的空间差仍按各面保留。[实场与未完试步](results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/output/actual_H060_fixed_free80_4197_field_and_8192_trial_cursors.json) |
-| .8 mm固定／自由50° | 同1869方向1024源每指约13.0630 N、合矩+.40693619 N·m；正权8阶实际余力.00178377未过，当前场未变，试步剩158背景块。原512／1024互代不驻的记录保留。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点) |
+| .8 mm固定／自由50° | 原512／1024互代不驻记录保留。355同1869方向已受3步，当前每指约13.0630 N、合矩+.406939744 N·m，正权8阶余力4.02615248×10⁻⁴未驻；方向3背景已全，矩形27/51，余24。[实际场及游标][q151-9] |
 | .8 mm软指／自由270° | 同一3023场G5/4096、G3/4096余力2.499×10⁻⁶／2.363×10⁻⁶过，G5/2048的3.932×10⁻⁵未过。每指9.64950／9.64944 N、幅比.089433；主量源差最大.004093%，经／角面网均过。先补同场8192角源，再核邻角；3017→3023两面空间差仍过。[完整源与三面网](results/runs/47806577248/extension-1-read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks/output/actual_3023_soft_free270_terminal_material_rules_and_face_grids.json) |
-| .8 mm软指／同步90° | 原手力与幅比空间差已过、外／内面峰差未过。正权源校正接受三步，当前每指9.981344 N、幅比.110764126、余力.00170066仍未驻；新试步尚余19矩形块。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点) |
+| .8 mm软指／同步90° | 原手力与幅比空间差过，两表面差未过。355已受14步，当前每指9.98132231／9.98132219 N、幅比.110764895，余力4.45578419×10⁻⁵未驻；方向14背景329/2218，余1889，无新面峰。[实际场及游标][q151-9] |
 | .8 mm固定／同步返310° | 3596→3599三面空间差过；同3599场4096源余力2.79013×10⁻⁴未过，原完整梯度用于同空间校正。 |
 
 .4 mm软指同步去110°、115°合矩−.054292818／−.056337644 N·m，每指2.217572／2.156104 N。115°幅比1.142001，最佳等距相位偏离31.0979°。120°合矩回落至−.055406032 N·m，限定115°局部负峰。去65°的正矩+.056337667 N·m仍为已测绝对峰。 [实际路径、两源与配准](results/runs/47707167941/extension-1-read-H040-soft-sync-actual-110-and-115-after-measured-105/output/H040_soft_sync_signed_path.json)
@@ -572,7 +573,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。平衡总势对转角�
 
 ![四厚度壳能与表面应变，L1未收敛](figures/q151_contact_shell_L1_4f20805d.png)
 
-.6 mm固定／自由已至120°。110°／115°／120°上矩为−.196634098／−.209652391／−.210954962 N·m，每指8.10605／7.80634／7.36537 N；三套材料源均驻定，源与面网最大差.5588%／.3449%均过2%。三点细面绝峰1.06236%／.971967%／.875511%。[源与读峰网](results/runs/47772134097/extension-1-read-H060-fixed-free-110-115-120-original-material-and-surface-differences/output/H060_110_115_120_original_material_and_surface_differences.json)。120°绝矩与60°正峰相差1.93×10⁻⁷ N·m（.0000913%），仍待125°下降侧。原开力／上矩峰在85°／60°不变。[三新点及来源](results/runs/47765862921/extension-1-read-H060-fixed-free-4131-measured-controls-from-105-toward-120/output/actual_H060_fixed_free_controls_after_105_toward_120.json)。.4 mm同握法至105°的两峰在70°／60°。 [各案力矩、峰角及松手场][q151-4]
+.6 mm固定／自由已至125°。110／115／120°上矩−.196634098／−.209652391／−.210954962 N·m，每指8.10605／7.80634／7.36537 N；三套源与面网最大差.5588%／.3449%均过2%，三点细面绝峰1.06236%／.971967%／.875511%。125°每指6.76503050 N，上／合矩−.200135846 N·m，较120°绝值下降5.12864%，负峰窗已跨过。125°主余力9.218×10⁻⁸，两独立源及两面网均过；60°正峰比120°绝值高1.93×10⁻⁷ N·m，仍控采样绝对峰。[125°实场及115–125°窗口](results/runs/47798504521/extension-1-read-H060-fixed-free-125-and-the-signed-115-120-125-window/output/actual_H060_fixed_free_125_after_the_measured_120.json)。.4 mm同握法至105°的两峰仍在70／60°。[各案峰角及松手场][q151-4]
 
 ### 11.3 自由瓣幅路径、极值和“临界厚度”的定义
 
@@ -696,6 +697,7 @@ H150五厚及D150/.6均从各自自然A完成0°→180°→0°，每组5°步73�
 [q151-6]: notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦
 [q151-7]: results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json
 [q151-8]: results/source_receipts/two_fixed_amplitude_controls_after_304_original_readback_4f20805d.json
+[q151-9]: notes/held_and_free_shell_final_comparisons_4f20805d.md#四个材料校正场在355回收后的实际进度
 
 **H150/.6方位去返。** 原F15、5°步两程的同角幅与矩最大差1.10×10⁻⁶ mm、4.56×10⁻⁷ N·m，圈功−4.3551×10⁻⁸ J。
 

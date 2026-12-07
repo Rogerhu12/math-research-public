@@ -23,6 +23,9 @@ def digest(data):
 def dump(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
+def encode_registry(document):
+    return (json.dumps(document, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+
 def tree(root, revision, task_relative):
     records = {}
     raw = git(root, "ls-tree", "-r", "-l", "-z", "--full-tree", revision, "--", task_relative)
@@ -74,7 +77,7 @@ def select(task, root, out):
         trial = selected + [item]
         next_records = dict(recovery_records)
         next_records.setdefault(item["path"], item)
-        if len(dump(dict(files=trial))) > 90000 or len(dump(registry_document(next_records))) >= 1000000:
+        if len(dump(dict(files=trial))) > 90000 or len(encode_registry(registry_document(next_records))) >= 1000000:
             break
         selected = trial
         recovery_records = next_records
@@ -103,7 +106,7 @@ def store_recovery_registry(task, root, records, remove):
     relative = task.relative_to(root).as_posix()
     registry_path = task/REGISTRY
     registry = registry_document(records)
-    encoded = dump(registry)
+    encoded = encode_registry(registry)
     if len(encoded) >= 1000000:
         raise ValueError("Recovery index exceeded one megabyte")
     source_path = task/"SOURCE_MANIFEST.json"
@@ -251,7 +254,7 @@ def compact_publication(task, root, source, receipts):
         if existing and any(existing[k] != new[k] for k in ("bytes", "sha256", "git_blob")):
             raise ValueError("Conflicting original recovery record for " + path)
         records.setdefault(path, new)
-        next_bytes = len(dump(registry_document(records)))
+        next_bytes = len(encode_registry(registry_document(records)))
         if next_bytes >= 1000000:
             if not existing:
                 del records[path]
