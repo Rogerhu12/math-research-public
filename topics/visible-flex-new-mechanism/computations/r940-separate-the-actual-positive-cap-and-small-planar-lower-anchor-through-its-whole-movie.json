@@ -1,0 +1,33 @@
+{
+  "lambda_initial": "1/14",
+  "lambda_final": "16",
+  "depth_start": "33/10",
+  "depth_end": "43/20",
+  "physical_disk_r": "27/500",
+  "anchor_disk_r": "1/250",
+  "rolling": "89/200",
+  "upper_mark_weights": [
+    "23/100",
+    "23/100",
+    "23/100",
+    "23/100"
+  ],
+  "lower_mark_weight": "2/25",
+  "previous_run": 47856106295,
+  "saved_old_caps": [
+    {
+      "artifact": 16076211446,
+      "boxes": 8
+    },
+    {
+      "artifact": 16074139411,
+      "boxes": 18
+    }
+  ],
+  "approved_new_sources": [
+    "1c50ff63f4f9f91e32f99ea8586d5e917b9dcc04",
+    "3781ceeb28f6814875643962a16db10c0fb7320b",
+    "d6ec02930bfe1b75234fe4c938263e1870164713"
+  ],
+  "note": "Fixed disk input throughout. Numerical inscribed convex hull only used for mesh diagnostics and paths."
+}
