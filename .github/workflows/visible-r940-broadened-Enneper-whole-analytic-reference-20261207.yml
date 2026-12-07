@@ -16,6 +16,7 @@ on:
       - 'topics/visible-flex-new-mechanism/computations/20261207-full-anisotropic-spindle-polar-cap-and-two-equal-length-physical-mirror-meridians.json'
       - 'topics/visible-flex-new-mechanism/computations/20261207-actual-equal-length-closed-carrier-meridians-continued-to-an-anisotropic-polar-cap.json'
       - 'topics/visible-flex-new-mechanism/computations/20261207-physical-curvature-limited-turns-and-straight-paths-to-a-complete-genuine-spindle.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json'
       - 'topics/visible-flex-new-mechanism/computations/20261207-actual-full-physical-and-coordinate-joint-with-two-log-matrix-cones-on-the-new-carrier.json'
   workflow_dispatch:
 permissions:
@@ -264,8 +265,11 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_construct_two_globally_curvature_bounded_mirror_meridians_to_a_real_anisotropic_cap_by_positive_dwell_times.py
-            /topics/visible-flex-new-mechanism/computations/20261207-physical-curvature-limited-turns-and-straight-paths-to-a-complete-genuine-spindle.json
+            /topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py
+            /topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -273,20 +277,20 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16072900562/zip > donor.zip
-          echo '188ae6b7fab2a566566209d6ab069ab218071d19fbcf0bf39f989e8181a50881  donor.zip' | sha256sum -c -
-          unzip -q donor.zip 'ramp-131072.npz' -d donor
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16067485333/zip > donor.zip
+          echo '414133ccc6f363c8b035dafc6ba48e5db6f2efbbcdade76cbb3628e5309a1dff  donor.zip' | sha256sum -c -
+          unzip -q donor.zip 'full/complete-nonconstant-strong-arc-carrier-with-unchanged-large-circular-seat.npz' -d donor
       - name: Install and verify the independent global cap and meridian evaluator
         run: |
           python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_construct_two_globally_curvature_bounded_mirror_meridians_to_a_real_anisotropic_cap_by_positive_dwell_times.py)" = '02981ef115069c3bb75dda5a29431d417ec096b5'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py)" = 'aef389a1727f0b148d224d7363468975b647e1a7'
       - name: Fit the entire off-axis positive disk and both full radial mirror meridians at a common length
         run: |
-          python topics/visible-flex-new-mechanism/scripts/r940_construct_two_globally_curvature_bounded_mirror_meridians_to_a_real_anisotropic_cap_by_positive_dwell_times.py topics/visible-flex-new-mechanism/computations/20261207-physical-curvature-limited-turns-and-straight-paths-to-a-complete-genuine-spindle.json output donor
+          python topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json output donor
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: physical-curvature-bounded-literal-two-axis-reachability-and-complete-cap-${{ github.run_id }}-${{ github.run_attempt }}
+          name: whole-closed-racetrack-two-saddle-shoulders-and-two-off-axis-positive-caps-${{ github.run_id }}-${{ github.run_attempt }}
           path: output/
           retention-days: 60
 
