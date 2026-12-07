@@ -48,6 +48,10 @@ R188 将 R1239 的固定5、13对数界用于 R166 的两个原 primitive 行及
 
 R189 已对两原曲线的任意有限组固定非挠点证明真正的横向输入：在任预指定正密普通分裂射线上，两处所有 Néron 对数的深度可同时统一有界。原固定 rational 点及其 $[i]$ 像在实际两处 local Kummer 格的余格长为 $2(t_p-1)$，故也有界，且不假设 Sha 有限。R155 的公式仍有派生类系数、primary 长度及高度因子；该局部指数界没有给原 Robert 导类或两个原 CM 标记非零。[固定原椭圆点与实际Kummer格](results/R189-bounded-local-logarithmic-depth-for-fixed-points-on-the-square-cm-curves.md)
 
+R192已将两原首导分别归到同一个固定权二普通投影的两个固定伴形式输入。真正平方比较、old标记、重复minor roots和参考非零已付；所缺为这两个实际Gaussian对数theta输入投影的水平非消失。经典输出的有限Sturm表只能读取普通投影后的值，不能删除输入的U_p无穷尾。[固定权二比较](results/R192-the-two-original-first-derivatives-on-one-fixed-ordinary-weight-two-form.md)
+
+R181共同Smith的统一有效截止已由a234565f R1补齐，精度j为O_N((a+j+1)^4X^9)，全指数为O_N((a+1)^8X^17)，不再列作未解；短窗/高度收益仍缺，且未自动给R191不同矩阵的行截止。[归先](notes/source-attribution-effective-common-smith-cutoff-20261207.md)
+
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。

@@ -69,3 +69,7 @@
 ### R175 全球边界补篇：两个原标记周期的真实三重积
 
 [完整证明](results/R175-supplement-the-two-original-marked-periods-on-a-triple-product-boundary.md)。在同一split torus保两原CM嵌入、所有旧local operators及实际微分归一；Cai–Fan–Jiang Prop2.8/Th3.2给finite Shimizu preimage的全球Ichino和，精确等于b0⁻²d0(4δ)^m P137^(m)P219^(m)，两个Haar体积已付。ordinary trivial-Teich支上原bounded product是b0⁻²Ωp²d0(1+T)^ℓp(4δ)M137M219；其T²仍需两原M′的非零。m=8非零校准、arch因子2/(m+1)及dominant adjoint line-one非零均已证明；未由finite classical preimages推出一个analytic family，未由其他权分支非零替代原中心系数。
+
+### R192：两个原首导的同一固定权二普通投影
+
+[完整证明](results/R192-the-two-original-first-derivatives-on-one-fixed-ordinary-weight-two-form.md)。t=2473单侧quadratic ray使两列各只保一个原rank2 factor；w=4129再给同dominant的四rank0 reference。两变量实际toric periods保全部2/3/73/137 old operators、73^{s+2r}及p-unit轴；bilinear sharp把Waldspurger/Ichino作真正平方比较，逐地常数在固定face均非零。自足near-hol分解处理weight1 companion，Euler式保重复minor根。设u=s+2r=0，两原M′各自零等价于同L0 e_ord作用h_A D/h_B D为零，D是原Gaussian log ratio theta输入；投影不求导。多det/cusp Sturm只给U_p极限，D为nonclassical generalized Hecke向量，未将有限经典输出误当有限输入。八个Tunnell参考的独立exact证书附脚本；水平非消失仍开放。

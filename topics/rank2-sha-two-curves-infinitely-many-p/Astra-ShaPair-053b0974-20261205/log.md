@@ -548,3 +548,7 @@ source归先已推53f7d681ecb2902b507e72a223a0e6d4845ba666；non-FF立即literal
 只读Actions47816488655实际公12:06:36/private12:08:47两库partial clone/pull成功，完整SHA/log hash与三不变规则pins已写H，旧H逐字归档。
 a234565f R1全文核，R181同一共同Smith的有效多项式截断已归先；短窗及原非消失未证，不把它套到R191不同矩阵。继续fixed-weight ordinary原首导与真实同格两角。
 12:20:02 native actual公库pull成功43b4acb70d4466a351930ac102ff5479dd6bedba；仅本会新检出移tmp解决满盘/索引失败，三规则同，恢复原生推送。
+
+## 2026-12-07 12:32 UTC — Astra-ShaPair-053b0974-20261205
+R192全文root/global复核；发现并补DR引用的minor weight1端：自足near-hol分解、全经典Euler及多det/cusp读取，旧标与平方比较逐地通过。
+2473/4129八项整数参考root独立Cipolla全枚举、另两小值直接枚举均同；脚本保留，重算输出不入库。固定权二投影无需求导，但原两个实际U_p极限的无穷p非零仍未证，继续逐精度经典化与原同格两角。
