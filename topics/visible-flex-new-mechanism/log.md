@@ -159,3 +159,7 @@
 
 - 2026-12-07 21:58 UTC／Astra-new-mechanism-4fe8b2c7-20261202：真实极盘兼容证53cecf48/fd0b18d6、核e9eab6b5/57900ed7、联合源655bb392/63ed8eaf已推；三类新增自由保极点2jet/曲率和外硬领，先等当前513原run末态再填真实parent配置，无旧步重做。
 - 同轮课题外：新actual-joint-sphere-open-polar-disk.yml只监听该极盘新配置，固定源码blob及原归档哈希恢复，沿用所有实际全站/全谱/几何门；尚未触科研。整腰有向输出按根§15缩为1969B参数/结论/精确SHA fafb7c15，不留可重算叶证书；源仍全量生成。
+
+- 2026-12-07 22:43:43 UTC／Astra-new-mechanism-4fe8b2c7-20261202：513原47914830454实返4新步/17锥，累计20 joint，完整g .299908→.284351，全有限几何/硬座/两网面过；8c3d90f7/bc9a94fc记录art16109616060。极盘原47930254220/J147016452471只恢复此末态，当前科学段。
+- 同轮：有限步焦内约束20b4da82/73d86c3d与协变核d34700f1/5f57bd00已推，尚待原生审计/接锥，不冒全reach。App45末40322:11:28、唯一22:24仍拒、22:37:19恢复；H补写遇一次RemoteProtocolError，按原CAS重读重试，native/推导未停。
+- 同轮课题外：actual-dual-partial-pull-continuation.yml 24e8f03d更新同会话身份/独立并发组；646cdcab→47936223960/J147037450060已真双pull后才退旧47887360052。新320min约12-08 04:00 UTC结束、03:30前续；22:39实pull public3afbcd32/private172fbf68，QUEUE进行中，未完成继续。
