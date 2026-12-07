@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2116：两个真实极点的同一三次特征**（已证明）：[完整证明](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)。每个$p>37$、$p\equiv2\bmod3$及任有限预检集，有无限非CM原$J$，恰两pole且各价$-4p$、两个实际Tate参数均为$p$次幂，并在预检集及$p$处与$A_1[p]$同模；所有$p'>37$却全满射。真实$\chi_b=(\lambda/\psi_1)^4$在两pole须满足相反CM取值，循环三次域的tracezero范数把全部正活动支撑送入共同字符核，给全局矛盾。可加任多任大估值一接触，单行仍各有全部相位。全局有理三次类及旧无界分母族不重计；一般相容支撑、无指定极点的原$J$仍留。
+
 - **R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。明确使用Wan–Xiang–Xu的rank1全BSD后，$1+t<c_1p^{h/2}$与$R\le p^{2-\epsilon}$合前述二下降排原点。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
 
 - **R2114应用补充：共同三次标记与首p同槽两取向**（已证明）：[完整证明](results/R2114-common-marked-cubic-characters-and-two-labels-at-the-first-prime.md)。各真实$2^j3^ip^t$阶有准确导子的独立有理三次字符，原pole值同由$(\chi_{-3}(r)r-1)/3$决定；两个原三次域在$2,3,p,ab(a^4-b^4)$全标记后仍有共同秩至少$N-3$的商。无需共同立方根的首$p$，指定$u=1,v=r^p$及真实剩余条件强迫同一四因子槽含两非cube活动素、取向相反；候选全失败即排原唯一$p$。极点Cheb相容不声称其全部参数缺两素；一般相容输入仍留。

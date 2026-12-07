@@ -4,11 +4,13 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
-改写前全文见[最新开放档](open-archive-2026-12-07-through-R2114-common-marked.md)及其旧档链；所有未付量词保留。
+改写前全文见[最新开放档](open-archive-2026-12-07-through-R2112-CM-size.md)及其旧档链；所有未付量词保留。
 
 ## 当前必须保留的输入
 
-**R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。明确使用Wan–Xiang–Xu的rank1全BSD后，$1+t<c_1p^{h/2}$与$R\le p^{2-\epsilon}$合前述二下降排原点。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
+[R2116两个真实极点](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)已排两实际Tate参数皆$p$次、全部正支撑受同一循环三次范数控制而两CM角色不相容的原族，允许任有限局部预检及任多活动接触。一般原$J$可没有这两个pole，或实际支撑列没有共同消去字符；列满秩也不等于全部二元/辛型/仿射测试相容。仍须覆盖这些输入，不能以可选择的Chebotarev素代替给定分母。
+
+[R2112同一CM靶的大小与二三下降](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付固定角Weyl界、明确多素三下降、奇类数二下降及解析rank1反向界。全部$R,R_2,t$大小、剩余、类群及解析秩条件保留；未满足条件的实际靶仍留，单素旧BVY不重计。
 
 原$b$的仿射行和二元约束须共同满足；条件性反向排除已付，相容输入和无绝对上界的整GCD仍留。共同marked三次商及首p同槽双取向已付；极点Cheb相容不证明其全部参数缺双素，marked类群仍须真Selmer局部条件。
 
@@ -24,7 +26,7 @@ R2114两个线性因子补充已根核：u±v各有互异三活动q，任一6外
 
 R2114正辛号、reverse q必QR及等二域同步类均已付。匹配相容及非匹配任大R仍留，不能另择局部反向集合。
 
-R2114已付原C[2]与实际A_b[2]不相等时R≳(pʰ)^(4−ε)，R只计S的正三活动，不付uv。剩余是等域[b/S]=[u±v]的固定全局选择，或任大R；p/3/每小裂接触的同步局部类已付，不能另择局部反向集合。辛型与两个线性因子已通过完整证明并入本条。
+R2114非匹配两二域的四次接触界已付。仍留匹配[b/S]=[u±v]的固定全局选择及任大R；不得另择局部反向集合，R仍只计S的正三活动。
 
 R2112§6的原三分划F₃负理想与显式单层界已付。F₃任大且通常不同于原二挠F₂；不得把F₃类数偶性用于匹配F₂。
 

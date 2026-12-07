@@ -12,6 +12,10 @@ Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，持续全部原
 
 ## 最新完整证明
 
+**R2116：两个真实极点的同一三次特征**（已证明）：[完整证明](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)。每个$p>37$、$p\equiv2\bmod3$及任有限预检集，有无限非CM原$J$，恰两pole且各价$-4p$、两个实际Tate参数均为$p$次幂，并在预检集及$p$处与$A_1[p]$同模；所有$p'>37$却全满射。真实$\chi_b=(\lambda/\psi_1)^4$在两pole须满足相反CM取值，循环三次域的tracezero范数把全部正活动支撑送入共同字符核，给全局矛盾。可加任多任大估值一接触，单行仍各有全部相位。全局有理三次类及旧无界分母族不重计；一般相容支撑、无指定极点的原$J$仍留。
+
+root全文核84ff79eb/c2c39eca；同一χ、完整norm支撑、全部p的好SS构造、2处唯一K与两真实Tate单位逐式已付。R2052 VI–VII原文核3处[3]与本条[-3]不同，旧global cubic class不重计。22:41 native再502/重置；缓存未失，重建部分checkout /dev/shm/serre-root-2244，公库22:42:59 actual pull读e8c6f31947cf8323334d5e41a1ed4fb9e268f29d，两README原blob无变。私库重建pull45秒超时，按原22:30:06回执继续退避重试；未虚报完成。open改写前逐字存[open-archive-2026-12-07-through-R2112-CM-size.md](open-archive-2026-12-07-through-R2112-CM-size.md)。
+
 **R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。明确使用Wan–Xiang–Xu的rank1全BSD后，$1+t<c_1p^{h/2}$与$R\le p^{2-\epsilon}$合前述二下降排原点。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
 
 root全文核ce930c6197c3f5cff1f92f43d840be5c5c6431d6 / 76e46b5aa51e6983f25290d8fccc949224634e26的37249字符；§1–5局部3方向、实际rational3靶、两/多prime真φ下降逐式核，dual φ与φ在M用单位识别。§6重新给Nelson1911.06310v3 Lem2.1/2.9、Th2.10/3.1、Prop3.3、(4.3)–(4.6)、Th14.1、Prop15.5/Lem15.6/§15.5的完整固定角推广；M主理想格点直接付四次矩，Taylor有限维范数从六次矩同时付导数。BF2206 Cor2、BT2506.03465v2 Th1.1含2、BS CorA.2与RemA.5含2及有限Sha、DD Annals2010 Th1.4全Q全素数parity、WXX2611.29641v1 Th1.1及(1.1)均root直接读。rank1要求解析rank1，Reg≥c log(2R)；大小/极点数/类群条件全部显写，未生绝对界。
@@ -24,7 +28,7 @@ R2115自扭Brauer/权重、Runge/统一缺层/极点三深/一cube首层、R35�
 
 ## 正在推进的具体原输入
 
-1. kummer全J的两真pole字符范数族源已推84ff79eba8e9bf1883629c8d5567857daababa4c，blobc2c39ecad40201ab36899f98bdc4d2493355c8ef，17920字符：root全文已读，真实χ=(λ/ψ₁)^4、tracezero范数全部支撑、dyadic唯一K及任p2mod3的好SS同模块均逐式核。需完成与R2040/R2052旧覆盖比对后正式；该新族是无界满像族，绝非无界异常反例或全题完成。
+1. R2116两真实pole原族现已正式；kummer全t/任分母及无界k=Q√−3D的强化稿待root读完整新证明，特别双CM ray独立性与Gaussian两枝，未核不消费。一般原支撑全部相容的全称门继续。
 2. height原P±有理半点的全局大小门，完整源初稿8363B已root读，任多pole的主导prime-power测试、普通/marked二类及真匹配CM检测正在最终冻结。其u=1全支撑Schinzel–Tijdeman扩充待primary原文及精确条件，未付不消费。
 3. global专职原theta/CM指定等型类群/孤立p的真正反向输入；一般截面入口已闭。反圆分塔的惰pole完全分裂本地项可随层增长、同χ分歧活动素class本来自动零，不能伪造按R扣维数。
 4. c7d6d4f7模四首脱/精确sf导子待旧覆盖核对；R2113指定真实Wε_K^e的反向非零、八线/单因子/七母原未付接口继续。
