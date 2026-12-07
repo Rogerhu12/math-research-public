@@ -1,0 +1,22 @@
+{
+  "name": "H080-fixed-sync-return310-complete-403-tiles-and-correct-the-measured-field",
+  "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d.json",
+    "--plan-sha256",
+    "0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "case": "H080_sync310",
+  "measurement": [
+    "results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/output/actual_H080_sync310_material_state.json",
+    "06f7f6c94e6b601739e969b6c03cf3c09dda48c6c599b0d978566ec32bad9489"
+  ],
+  "reader": [
+    "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+    "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+  ],
+  "reader_plan": [
+    "parameters/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.json",
+    "9f6408046eead6a5b7e8640ba1bf04f24720d1089e3c82d7a3889892e5475dc6"
+  ]
+}
