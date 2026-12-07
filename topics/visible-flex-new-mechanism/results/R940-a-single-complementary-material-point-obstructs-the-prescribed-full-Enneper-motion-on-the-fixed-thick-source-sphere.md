@@ -105,3 +105,12 @@ $$
  d_H(z,w)\le2r\arcsin(d_t/(2r))\qquad(d_t\le2r,\ r\le .5).
 $$
 Thus the short-chord upper bounds forced by any complete continuation between two *hard* marks already hold on the native disk alone. Taking sums or shortest paths through other hard vertices preserves that conclusion. For a proposed station at fraction $\lambda$ along an unspecified shortest $A,B$ route, the known native minimizing geodesic supplies a station that obeys the resulting upper budgets. Hard-chord lower comparisons also hold at that station in every phase. This explains precisely which datum the fixed-reference obstruction uses: the short route to an actual point of the complementary material. To force that obstruction in all completions one would additionally have to force such a point or a shortcut through the complement by other information.
+
+### Sharp reach of the complete disk, including the rim
+
+Let $q_c$ be the unique solution in $(1,\sqrt3)$ of $q_c-q_c^3/3=1/2$. The reach in $\mathbb R^3$ of the entire closed native disk $D_q$ is
+$$
+ \operatorname{reach}(D_q)=
+ \begin{cases}1/2&0<q\le q_c,\\ q-q^3/3&q_c<q<\sqrt3.\end{cases}
+$$
+The chord bound above gives injectivity when $q<\sqrt3$. Write $r$ for the displayed value. If $2q<1.12$, then $h<1.12$ immediately. Otherwise the minimum of $x-x^3/12$ on $[1.12,2q]$ is at one of its endpoints; both are at least $2r$. Thus $d_t<2r$ implies $h<1.12$ throughout the larger parameter range. The native minimizing geodesic argument gives $d_H\le2r\arcsin(d_t/(2r))$ for *every pair* in the disk. The characterization of reach by intrinsic distance distortion applies to arbitrary closed subsets of Euclidean space, so this proves the lower bound including boundary points. The two principal curvatures at the interior pole have magnitude $2$, giving the upper bound $1/2$. On the second branch choose the weak pair on the opposite ends of one diameter in the rigid image of the disk. Their chord is $2(q-q^3/3)$ and their unique geodesic goes through the center, with length $2(q+q^3/3)>\pi/2$. Any larger test radius up to $1/2$ fails the same intrinsic-distance characterization. [Boissonnat, Lieutier and Wintraecken, Theorem 1](https://doi.org/10.1007/s41468-019-00029-8)
