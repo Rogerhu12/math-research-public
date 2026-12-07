@@ -280,3 +280,8 @@ For the specific Gaussian Cauchy matrix in the [R162 denominator supplement](res
 
 
 The [two-layer Hankel supplement](results/R43-supplement-two-integral-hankel-layers-of-the-original-middle-coefficients.md) gives a second concrete constraint on a determinant strategy: at p=233 both original quadratic digits vanish while both normalized two-layer matrices remain invertible. A new pivot cannot be inferred merely from that digit and the stated moment congruences. Any stronger rank implication must use an additional proved consequence of the actual whole-primary hypothesis.
+
+
+### R165: the actual unsquared cross source
+
+[R165](results/R165-the-original-single-root-on-a-marked-weight-one-cm-newform.md) identifies the first-order original Mellin quantity on a primitive CM cusp form at its full marked CM point. The rank-zero reference factor is a unit at all sufficiently large allowed split primes. The remaining issue concerns this original first derivative, after retaining its finite toric orbit and its p-adic frame. The finite Artin inducing representation of the cusp form does not turn its elliptic toric twist, of infinity type (1,0) at the base point, into a finite-order character. Continue the actual pure-jet family comparison and arithmetic nonvanishing.

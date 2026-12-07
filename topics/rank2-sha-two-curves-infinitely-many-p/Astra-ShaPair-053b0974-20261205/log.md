@@ -225,3 +225,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Derived the frequency and two-layer divisibilities directly from the original Jacobi measures, retaining the actual signed-square coefficients.
 - At 233 both original digits vanish but normalized determinants are 72 and 61; the raw Smith profile is 58 units plus 58 factors of valuation two for each curve. Root/global reran the exact original-polynomial certificate.
 - This excludes an extra pivot from those finite digit conditions alone; continue a stronger true usual-primary implication or the original CM first derivative.
+
+
+### 2026-12-07 04:07:29 UTC — The original single root on a marked CM cusp form
+- Proved the absolute cross-section Fourier identity, primitive level-4ℓ CM representation, every old factor and the original barδ level direction.
+- The physical Serre–Tate measure is the original μ_d convolved with μ_h; its reference constant is a unit, so its first derivative retains exactly the original vanishing. Root/global independently audited all constants and CM conductors.
+- Read the exact classical theta and weight-one derivative sources. The executor disconnected before patching; preserve this checked small-text result through a nonforce expected-head update and continue the full toric projection and actual first derivative.

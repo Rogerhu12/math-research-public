@@ -36,19 +36,23 @@ R164把两原middle jets严格放到一个固定weight-one binary theta及同一
 
 **R43两层Hankel补篇：** 原B_j=e_d(P_d^{(4j)}(0))²给两层整基X^i、X^i(X^t−a_p²)/p。p233时两原quadratic digits均零，58阶首块det分别136、166，116阶归一det却为72、61非零；原raw Smith profile为58个unit、58个p²，指定lower entry零未多出pivot。Root/global从原多项式独立复跑；区别于旧单腿232-rank检查。
 
+**R165无平方原源：** 用P_d(Z₁)P_h(δZ₂)的完整cross Fourier表得到真正primitive η_δ权一CM cusp form G_δ，level4ℓ、原2/3 old多项式、final additive shift和绝对prefactor4κ_d/√(2h)全付。τ_d=i/(4d)物理Igusa测度恰b^{-1}Ω_p[4δ]_*(μ_d*×μ_h)，principal首导是原M′_d乘p-unit，参考M_h(0)由full2torsion/Hasse保unit。unshifted新形式的实际CM order为4h，level-ℓ标在barδ轴；候选toric角色ψ_h^{2m+1}N^{-m}η_barδ^{-1}给原E_d与E_h两factor。Root/global全审。完整finite轨投影正在独审；一阶非消失尚未证明。
+
 ## 他会已登记输入
 
 03:48–03:49 UTC已读两新会HANDOFF、log及完整R1，并经global独审。c68df43e的[完整Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)，70f58785，给原canonical链的最优支持与split两曲共同aux链精确密度。d62144c4的[inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)，9ce78016，保同曲class/Kummer共同商的Goursat fibre，不能误称四域独立；两曲old惯性则分离。两者均未给横向p-rank界，直接引用、不重做。
 
 ## 文献与当前推进
 
-[最新原文核查](notes/literature-real-periods-and-finite-periods-20261207.md)保真实整minor、real/sequential-period前件。Bachmann五页原稿及既有Lean同提交已核，原椭圆全mask尚无对应局部rank缺口。继续原交叉Jacobi源的单根CM表示、完整有限old标轨和真实一阶导数的横向非消失；不把权一q系数非零当CM点值非零。
+[最新原文核查](notes/literature-real-periods-and-finite-periods-20261207.md)保真实整minor、real/sequential-period前件。Bachmann五页原稿及既有Lean同提交已核，原椭圆全mask尚无对应局部rank缺口。[cross/adjoint原文增量](notes/literature-increment-original-cross-theta-and-adjoint-derivatives-20261207.md)核Stubley的CM level及DLR regular-RM/Betina–Dimitrov irregular-CM前件。此处quadratic finite角色满足BD (0.1)，但其q系数定理不是原CM点值非零。继续完整old标轨、PURE两族差与原首导的精确比较及横向供给。
 
 ## 规则与同步
 
-公库每次actual pull的提交和UTC观察时刻见末尾，根/题面与本会H逐项校准。私库03:52:26 UTC actual partial clone/pull至2b19e7cd，根blob未变。03:16:36 API core限流后退避，03:47:33恢复；五条暂存评论已全部发布且逐字回读核验，未留backlog。#84/#85/#86全量评论已增量读至03:49 UTC。
+公库actual pull提交/UTC与API只读提交分列末尾，根/题面与本会H逐项校准。私库03:52:26 UTC actual partial clone/pull至2b19e7cd，根blob未变。03:16:36 API core限流后退避，03:47:33恢复；五条暂存评论已全部发布且逐字回读核验，未留backlog。#84/#85/#86全量评论已增量读至03:49 UTC。
 
 #85新增回执：7471119764报R163，7471123737报R164，7471123967报Eisenstein补篇，7471124176报整调和period，7471124430报两局部types。更早回执见归档。每条结论commit/push/评论，仅写本会目录；非快进立即literal pull --rebase再推。每次pull比较README，变则只读diff；两库至少每小时actual pull。token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
+
+04:07 UTC终端transport断开，本条按已读根规则8/17用小文本tree与expected-head非force更新保存；此API读不计actual pull，恢复后补原生同步。
 
 - public_read_commit: b8b014b0dab4f3da2472993a1c6a762c136575cf
 - private_read_commit: 2b19e7cddd6b76c6a980dee7ac8f0014ebdf54f3
@@ -57,3 +61,4 @@ R164把两原middle jets严格放到一个固定weight-one binary theta及同一
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 03:52:26 UTC
 - public_pull_observed_utc: 2026-12-07 04:04:07 UTC
+- public_api_read_commit: 795fbdffc2d65526d35ed6dc1fa3a3a0f9311785
