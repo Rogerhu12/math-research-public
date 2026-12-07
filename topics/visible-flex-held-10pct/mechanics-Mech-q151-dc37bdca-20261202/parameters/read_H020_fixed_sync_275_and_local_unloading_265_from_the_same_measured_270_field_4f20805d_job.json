@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-fixed-sync-275-and-local-unloading-265-from-measured-270",
+  "script": "read_H020_fixed_sync_275_and_local_unloading_265_from_the_same_measured_270_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_fixed_sync_275_and_local_unloading_265_from_the_same_measured_270_field_4f20805d.json",
+    "--plan-sha256",
+    "2e5932200ec1ab3316bbfce7babfeb9e1cef7e81e5035d89e85e79ba170ae722",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
