@@ -765,3 +765,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核6dbe：完整分点域Weil对偶、usual局部线性系统、Fr²负号与短幂、两Cartan精确height常数均付；未给small pair或原c_p非零。
 - 旧open逐字归档，三层原gap置顶。18:40 runtime重置后由2198ac...精确恢复meta；新公actual pull18:43成功，私后续pull失败不计成功，根13 runner请求续发。
 - R57第三2198ac8761cc8784de6660a20091a496806652d7七文件exact、#85 7492194281；native18:58路径再不可用，按根8/17推小文本，继续原目标。
+
+## 2026-12-07 19:24 UTC — a fixed Ribet section and the actual horizontal Gaussian norms
+- root/global全文独核6f8909，root亲读BE3.1/3.3全proof；完整norm-one符号、cusp/2-primary、固定CM mark避碰、两水平单位及Gaussian reciprocity逐式付清。
+- 保实际B_ell和全部重数；moving函数pole degree O_M(ell)，无原c_p/Poincaré指定值比较或水平NV。完整旧H逐字归档，新增fixed-prime文献scope记录。
+- native两库actual pull19:20:05/19:20:13成功，三README同；私短暂超时如实记，API403不算pull。R57第四0f910d8e51e30419042e2b3e7b1a3433a12e762e八文件exact、#85 7493049071。

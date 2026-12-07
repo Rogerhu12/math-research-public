@@ -1,0 +1,17 @@
+# Scope checks for the current arithmetic inputs
+
+The initial literature audit, including the requested archives, author repositories, Hexagon, Zenodo and openai/math, is retained in the literature handoff index. This note records later checks; it does not repeat already registered proofs.
+
+## Fixed-prime Dirichlet families
+
+Root read Theorems 1.1–1.5, Corollaries 1.6/1.8 and the proof of Proposition 2.15 of Bui–Florea–Ngo, *Simultaneous nonvanishing of Dirichlet L-functions in Galois orbits*, [arXiv:2507.06609v1](https://arxiv.org/html/2507.06609v1). The [author's institutional publication record](https://research.manchester.ac.uk/en/publications/simultaneous-nonvanishing-of-dirichlet-l-functions-in-galois-orbi/) lists JLMS 114 (2026), e70611, DOI 10.1112/jlms.70611. The prime underlying the power modulus is fixed. The positive-proportion result has its stated GRH hypothesis; the unconditional moment and weaker nonvanishing statements retain their actual scope. The Roth–Ridout step uses a fixed finite collection of roots and thresholds depending on them. It has not been made uniform for our varying Gaussian auxiliary primes and varying order, or for a product involving a derivative.
+
+Root also read the setup and Theorems A/B of [arXiv:2607.27131v1](https://arxiv.org/html/2607.27131v1). The character order and the field containing its roots of unity are fixed in its ideal averages. Substituting the varying study prime changes these data and their constants. No marked two-prime or central-derivative conclusion is adopted from it. These papers supply no completed original quantifier here.
+
+## A fixed Ribet section with an exact torsion value
+
+Root and the literature and global-review agents checked Bertrand–Edixhoven, *Pink's conjecture on unlikely intersections and families of semi-abelian varieties*, J. Éc. polytech. Math. 7 (2020), 711–742, [DOI 10.5802/jep.126](https://doi.org/10.5802/jep.126). Root read Propositions 3.1/3.3 and their complete proofs in the [author's published PDF](https://pub.math.leidenuniv.nl/~edixhovensj/publications/2020/JEP_pink_conjecture_semi-abelian.pdf), pp. 718–720. The normalized section for an antisymmetric homomorphism exists over an arbitrary base, and its multiple at a torsion point is the stated Weil pairing. The tenth R195 supplement applies this theorem to the actual branch cycle and gives its additional specialization and reciprocity proofs inside this topic. The family is fixed; the horizontal input cycle and the rational comparison functions still vary. No original-primary nonvanishing follows merely from this section.
+
+## The fixed rank-zero curve
+
+The whole-Sha input for the fixed curve $E_1$ in the recent R57 supplements is the already registered R121 statement, which root reread. Root checked the primary bibliographic record for Rubin, Invent. Math. 89 (1987), 527–559, DOI 10.1007/BF01388984, but did not claim to have reread its Theorem A. No new theorem is inferred from metadata.

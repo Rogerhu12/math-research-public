@@ -2,57 +2,50 @@
 
 ## 目标、授权与当前状态
 
-先证明原E137/E219在无穷研究素数p至少一曲通常Sha[p∞]有限，再固定同一曲证明几乎所有p的Sha[p]=0并处置剩余完整primary。局部条件始终为Q上的通常Kummer像。**两目标均未完成，持续研究。** 不改题面README、私QUEUE或只读来源；仅写本会目录，另依根13请求只读两库source-sync。
+先证明原 $E_{137},E_{219}$ 在无穷研究素数 $p$ 至少一曲的通常 $\Sha[p^\infty]$ 有限，再固定同一曲证明几乎所有 $p$ 的 $\Sha[p]=0$ 并处置剩余完整 primary。局部条件始终是 $\mathbf Q$ 上通常 Kummer 像。**两目标均未完成，持续研究。** 仅写本会目录，不改题面 README、私 QUEUE 或只读来源；根13另授权只读两库 source-sync。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。root唯一tree/ref/issue写者；original研究原CM/Poincaré、literature研究真实Flach/Hecke几何、global专职独审。完整证明见[results](results.md)，缺口见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至fixed Miller坐标](notes/handoff-through-fixed-miller-coordinate-20261207.md)，递归保存全部前件、来源、提交和issue回执，不重做已登记结论。
+协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。root 唯一 tree/ref/issue 写者；original 研究真实 CM 点与原标比较，literature 研究 Flach/Hecke 几何，global 专职独审。完整证明见 [results](results.md)，缺口见 [open](open.md)/[GAPS](GAPS.md)。[截至 norm-one crossloc 的完整旧H](notes/handoff-through-norm-one-cross-localizations-20261207.md)逐字保留所有来源、提交、回执并递归连到更早归档；不重做已登记结论。
 
 ## 开工首件文献核对与来源
 
-开工已读题指定原三会H/log/open、同前缀六issue全部462评论、母R1082/R1084、私19份BSD H与路线REPORT。arXiv、已刊文献、Hexagon、Zenodo、作者公开GitHub、openai/math及指定RH Lean主定理/公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。尚未核到完成原无限量词的外部证明；未经公认外稿不作未证黑盒。
+已读指定三个停工会的 H/log/open、当时同前缀六 issue 全部462评论、母题 R1082/R1084、私19份 BSD H 及路线 REPORT。arXiv、已刊文献、Hexagon、Zenodo、作者公开 GitHub、openai/math、指定 RH Lean 主定理/公理核查见[文献索引](notes/literature-handoff-index-20261206.md)。尚未核到原无限量词的外部完成证明；未公认外稿不作未证黑盒。
 
-此前全部immutable来源归先递归保旧H。私957 R393全split两补篇root全文读过，保所有old signs/真实reference，未消M′；R389原137 whole233-primary、R390固定29/233深度、R392 fixedY/marked log均按原范围使用。私最新H149d4ab8d5a7d86a0854a1bbe1f1cb285f146a99已root全文读，R394/395深层与R396有限原读数仍未解central/Div，新增原proof尚未作输入。母题新E24、±506等不同源不抵原137/219。
+[本轮文献范围](notes/literature-scope-update-fixed-prime-twists-and-ribet-section-20261207.md)：Bui–Florea–Ngo 的固定 prime-power Dirichlet 家族及 Roth–Ridout 门槛不自动适用于本题变动参数；2607.27131 的 fixed-order/field 均值不供原 mixed derivative。BE 2020 Props3.1/3.3 及完整proof root亲读，精确用于下列 R195，不扩大其结论。E1 whole-Sha 直接用已登记 R121，root重读了该输入。
 
-bb0b0c24全shell和4dc7b6e1两个精确格proof/H/log root全文核并归先，见[all-split/全shell](notes/source-attribution-all-split-original-projections-and-all-shell-capacity-20261207.md)、[同壳格](notes/source-attribution-the-exact-physical-shell-lattice-20261207.md)。[b631fa28混合壳归先](notes/source-attribution-the-mixed-shell-horizontal-defect-20261207.md)新增root全文读proof/H/log：实际δ_p(k)精确、k=jp<p²有真正mixed额外一位，其原共同weight窗口总额外log仅O(s^(1/3)log s)。不付完整CRT mask/linear height常数或原NV。
+私957 R389–396、bb0b0c24/4dc7b6e1/b631fa28/0297677b 各真实格及同壳/mixed-shell结论，均按旧H的全文核验与归先使用；尤其 b631 的额外总长度 $O(s^{1/3}\log s)$ 不付完整共同 mask。新4a68f1ce 0189455 草稿 global已全文核，root尚待全文读，不作新增输入。
 
-[0297677b线性degree归先](notes/source-attribution-linear-degree-node-interpolation-and-new-private-handoff-20261207.md)：root/global全文读其R1，任意Gaussian圆盘节点在Int_deg≤16Y精确满射，去native evaluation项，fixed-mask真scalar像gZ；仍无mask费严格节省/原NV。R177旧任意度结果不重报。
+## 已付原接口与量词
 
-## 已付原对象与当前接口
+R129/R137 在完整旧条件与任意有限深度保原通常 whole-primary：证明原 compatible $c_{d,p}\ne0$ 已足第一目标，首位单位更强。R153–194 的原 Robert、两 marked 值、同 ordinary weight-two row、gcd/primitive trace/mark norm 已识别，但原 $M'$ 与 $c_p$ 未知。R130三至六补篇付真实 calibration 与两 Gaussian 位指数同 $d$；共同 split/inert 测试族无穷，$d=0$ 仍未知。不得把测试族当成功族。
 
-原R129/137分别保两原通常whole-primary：任一原angular p-primary非零即该曲usual primary有限；compatible c_p非零已足第一目标，modp单位是更强结论。R153–194把原Robert、两marked值、同ordinary weight-two row、全gcd/primitive trace/mark norm逐一识别，但原M′与c_p仍未知。所有真实旧条件留在各proof，不以一个相似辅助值替代。
+R63 canonical norm/genus 保实际共同 class coinvariant 与指定 Poincaré ideals；抽象其他 generator 非零不代两个原值。第二补篇真 mixed norms 有许多非挠斜轨道及负辅助 primary 零，正辅助残余 Sha 维仍为原维。第三补篇：固定阶 $p^b$ 的 norm-zero 因素使任何实际可下降点 Kummer 类被 $p^b$ 杀；只加深另一端不增加原 $c_p$ 读数。29/233 的有限深度已登记，不堆数字作无限结论。
 
-R130第三至第六补篇已把完整old period与真实calibration两位付清，原P/y每个Gaussian位有同指数d；split/inert共同测试族无穷，但d=0仍未知。R126惰study的一枚第二Frobenius给条件density(1−1/p)²，前件仍d=0。各完整提交/issue与原文核验归上列旧H，不能把无穷测试族当无穷成功族。
+R195一至六篇保固定 quartic $E:y^2=x^3-137x$ 的完整 actual adjoint 类：全 SS 平方和非零恰有限坐标 $b_\ell\ne0$、恰 full signed 新 Hecke DVR 分歧度1。向量非零或 Gorenstein 不迫 self-pairing 非零。第七 fixed-p trace 有 $\ell<p^2/4$ 限制；第八真双分点对应保全部节点，special/generic trace 为 $p^2N_t,(1+\ell)p^2N_t$，表示仍随 $\ell$ 变。原 Kummer 母比较未付。
 
-R195第一至第六篇把实际divided graph类、完整relaxed/strict群、ordinary整极化和Flach有限坐标识别：固定quartic E:y²=x³−137x，full SS平方和Σu²非零恰actual adjoint b_ell非零，亦恰full signed新Hecke DVR分歧度e=1。向量非零及Gorenstein不迫self-pairing/e=1；原Kummer母比较仍缺。两norm、Stange、DP已刊§11–12、Ribet5.2b/6.4、KW2.1均root/global核过。
+## 当前已核进展与下一实际接口
 
-R63 canonical norm/genus补篇77cb8f48541a248d3b163ef5734210fee1f80b79：compatible W_q的Norm=q，真共同Cl coinvariant为Fp，指定两Poincaré ideal坐标恰2Γ_d,p乘原两行det；抽象中心或其他generator非零不付这两个值。原R63(1)–(6)、GW vertical correction、Milne BW原文已核，所有旧bad因子保留。
+R57 [双小素包](results/R57-supplement-two-small-auxiliary-primes-and-four-separate-mixed-moments.md)保六 fixed marks、四个分离 mixed 均值及真双星高度 $o(p^2)$；正负可落不同轨道。保正比例的组大小 $\gg H_p/\log H_p$，至少半相邻 cofactor 差 $O(\log X)$。有理小差不代椭圆有限读数。
 
-有限校准只增旧p精度：29第三位d41291b43249b487359df9b4f9852e01d38d0b06、233第二位833f766ec638c1fdde9446ffa53f15d946419f3d皆原1/4；fixed-depth完整前件root/global读核，不宣全深，不继续堆数字。
+R57 [joint对角](results/R57-second-supplement-the-true-diagonal-and-signed-remainder-of-the-joint-moment.md)的 angular 条件为真实同 label 比值，主项正且 $\asymp\log(s\ell)$；厚环非对角绝对质量 $\gg s\ell/p^2$，仍需 signed cancellation 或真实同轨算术。第三补篇[全零crossloc包](results/R57-third-supplement-arbitrarily-large-zero-cross-localization-packets.md)在每个充分大固定 $p$ 可任意长且保六 mark，modified Sel维恰包长，但无共同短界。不能只用维数矛盾。
 
-## 继续研究与实际同步
+R57 [第四真norm-one读数](results/R57-fourth-supplement-the-actual-cross-localizations-as-norm-one-residues.md)root/global全文核：完整分点域中实际 usual/transverse 线给唯一 virtual-unit 系统，$\bar\beta_\ell^{(s+1)/p}=e_p(\operatorname{pr}_+\kappa_\ell(\mathrm{Fr}_s),T_-)^{-1}$；split/inert 皆付，每个非零支持乘积代表有精确 $\asymp p\sum\log\ell$ 高度下界。仍须证明 small pair 非零、geometric source 等于该内禀线、再进原有限深度。非挠及 $o(p^2)$ 不把 $\lambda^2$ 整除变为 $p$ 整除。
 
-17:14两处行分隔已还原。17:43另精确修复64篇result共764个独占行单$为成对$（早期JS replacement字面值问题），只改显示定界符，逐文件旧/新Git blob核对；新转换用callback并保双反斜杠。2611.09192增查仍Nov6 v1，既有finite-primary/regulator前件不变，不重记为新结果。
+R195 [第九真分歧cycle](results/R195-ninth-supplement-the-horizontal-branch-divisor-and-its-miller-reading.md)：实际 $H=\varphi\pi_1+\varphi\pi_2$ 的 $B_\ell$ 扣两倍 old cycle 恰两倍全SS像；真实 differential-ratio norm、Hasse首单位和 Miller 的 $8\sum u_s^2$ 全保节点/cusps。fixed degree-$2p$ 坐标须先扣 old 或proper push，仍未付 moving cycle 的 NV。
 
-优先原c_p非零/共同d=0，whole-primary有限弱于残余unit。R195第七fixed-p trace需ell<p²/4；第八真实双腿wF以special p²N_t、generic (1+ell)p²N_t精确读全部ell平方和，但节点gluing表示随ell动。DR6.9全proof、Illusie triangle/branch负号root/global已核，所有细节与SHAs保上列逐字旧H。
+R195 [第十固定Ribet/水平division norms](results/R195-tenth-supplement-a-fixed-ribet-section-and-horizontal-gaussian-division-norms.md) root/global全文核 author blob 6f890928a79ee77621c646ef9af01d2d69fd3841：同一 $r_i$ 给完整 norm-one 恒等 $C^{\ell-1}=\mathcal R_\ell^{-3}$，全部 cusp/2-primary correction已消。一个固定 split-CM torsion mark 同时避所有实际新/旧点，水平 numerator/denominator 各自为单位；其特征零比在固定数域中约化为 $\mathcal R_\ell$。canonical divisor 加 Weil reciprocity 给四个 Gaussian division norms，保全部水平分歧点，真函数 pole degree $O_M(\ell)$。cycle 与比较函数仍变，没有原 $c_p$ 非零或两个指定 Poincaré ideal 比较。
 
-R63第二真实mixed norms在两原曲各有≥p−1−b_d条非挠斜orbit，交集≫logX，negative辅助primary零；positive辅助残余Sha维数恰原维数，ell无短界。第三在任意单端深a仅有≤b137+b219条缺失orbit，但固定阶p的另一norm-zero因素使任何可下降point Kummer类都被p杀：N[Z]=p[Z]=0再restriction注入。原c_p未添位。R57双小素包已真保六mark、四分离mixed均值及双星高度o(p²)，但正负均值可占不同r。全proof root/global独核，单端深度未套高层Selmer结论。
+正在审 fixed negative $E^-_d$ 改配 rank-zero $E_{5\cdot311d}$ 的真 split modular donor 与点同余。局部 split test 的 exact $\lambda^2$ 与 physical norm恒等已审；完整新稿仍待 root/global逐项冻结。首位 primitive 不自动给短高度，不称原成功素。
 
-R195第九[真分歧cycle/Miller读数](results/R195-ninth-supplement-the-horizontal-branch-divisor-and-its-miller-reading.md)root/global全文核：actual H=φπ1+φπ2的B_ell减2倍old correction恰2倍全SS像；实函数Nm_H(1+r)的ell^(d(ell+1))首单位为Hasse²/f^(ell−1)的真norm。Miller多项式读8Σu²，完整cusps与节点重数保留。cycle仍随ell变，不以CH0/degree代二次读数，未付水平NV/原mother比较。新增root/global核fixed shift2b：g_b=m(−Z)/m(Z)是固定degree2p函数，actual rational节点值在μ_(ell+1)，取短幂h=(ell+1)/p仍读8Σu²。先扣old cycle或proper push保0/∞，不能分别强套fixed shift；B_ell仍变。
+## 实际同步与规则
 
-R57第二[真实joint对角/余项](results/R57-second-supplement-the-true-diagonal-and-signed-remainder-of-the-joint-moment.md)root/global全文核：angular条件是z/w同label，rational对角含实际ψ²ε Hecke值，主项正且~log(sell)。厚annulus上非对角绝对质量≥c sell/p²≫log(sell)，故逐项绝对值法不够；未给signed余项或same-orbit NV。继续保相位与fixed E1 crossloc条件。R57分组另用有界Σ1/p保正比例且每组≫H_p/logH_p；至少半相邻cofactor差O(logX)，不把有理小差当椭圆Kummer读数。
+[19:20 native actual回执](notes/source-sync-receipt-20261207-1920.md)：公/私新 sparse blob:none clone 后 literal pull 均成功且clean；三README哈希同。私19:18:54截止因终端失联、clone超时及API限流被超过，未伪记成功；其真实恢复为19:20:13。根13 runner的既发请求尚无可读回执，不计pull。下一截止公20:20:05、私20:20:13 UTC。终端 Git 认证现可用，依根8必须使用 native git push。
 
-R57第三[实际全零crossloc包](results/R57-third-supplement-arbitrarily-large-zero-cross-localization-packets.md)root全文独核global稿：固定E1 usual Sel_p=0给唯一单素transverse线κ_s；真reciprocity使crossloc双向零等价。固定充分大p任意N能Cheb依次保六mark、v_p=1且全cross零，modified Sel维恰N，下一素条件density p^(−N)(1−1/p)^7。两study型均可，但不供应共同short interval；只用N增长不能矛盾。几何KS代表仍须另核其usual/transverse与sing unit。
+每小时实际pull并核README，有变只读diff立即照做；非FF立即literal pull --rebase再非force推。每结论单推、issue全SHA、immutable内容/hash逐个核。H<10KB、MD<100KB、log标题+≤4行；PAT仅瞬时CLI，不写文件/提交。
 
-R57第四[真norm-one crossloc](results/R57-fourth-supplement-the-actual-cross-localizations-as-norm-one-residues.md)root/global全文核6dbe：完整F=K(E1[p])含μp，两Weil对偶保原usual条件；β_ell^c=β_ell^(−1)，实际βbar_ell^((s+1)/p)=e_p(pr_+κ_ell(Fr_s),T_−)^(−1)。split/inert都付，任何非零支持乘积代表height至少精确常数~p/8乘Σlogell。尚未给small pair非零；更未把λ²、非挠和o(p²)冒充原c_p有限深非零。完整旧open逐字归档，当前三层缺口置顶。
-
-[最新actual回执](notes/source-sync-receipt-20261207-1843.md)：18:40 runtime重置，全部完成proof已immutable保存，meta由2198ac...逐hash恢复。fresh native公actual pull53624f22f4d0411e090f642401d339949c01f754@18:43:06 UTC成功，公两README同/clean；私clone后的pull180s超时、重试timeout/9/9，最后成功仍6db611...@18:18:54。18:58 native路径又失，续根13 Actions两库只读sync。公/私下一截止19:43:06/19:18:54。API从不计pull。
-
-每小时两库actual pull并核三README，有变只读diff并从新；非FF立即literal pull --rebase再非force；每结论单推及issue全SHA。H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI，不落文件/提交。
-
-- public_read_commit: 53624f22f4d0411e090f642401d339949c01f754
-- private_read_commit: 6db611c56a5e586d7343a6c519dbd7dab48302c0
+- public_read_commit: 1142de3698efe5aa47b10f59f21386f854338ed2
+- private_read_commit: 0331265e3990c968115c95b6a749caeef7fd7a3b
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 18:43:06 UTC (native actual partial clone/pull)
-- private_pull_observed_utc: 2026-12-07 18:18:54 UTC (native actual partial clone/pull)
-- public_api_read_commit: 0c1885fb5adcc3f28ff38454426f8e4837613d2b
+- public_pull_observed_utc: 2026-12-07 19:26:05 UTC (native actual pull --rebase after non-fast-forward)
+- private_pull_observed_utc: 2026-12-07 19:20:13 UTC (native actual sparse partial clone/pull)

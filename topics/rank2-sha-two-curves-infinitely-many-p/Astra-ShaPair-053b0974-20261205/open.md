@@ -30,6 +30,8 @@ R195 identifies the auxiliary adjoint coordinate with the full supersingular squ
 
 The actual branch divisor still varies with $\ell$. Its quadratic reading is not determined by its degree or Abel–Jacobi class. Neither an arithmetic supply of nonzero square sums nor the required comparison with the original Kummer scalar is supplied by this formula. A nonzero reduction vector need not have nonzero self-pairing.
 
+The [tenth supplement](results/R195-tenth-supplement-a-fixed-ribet-section-and-horizontal-gaussian-division-norms.md) now gives a fixed Ribet section with the exact whole norm-one reading, a single fixed torsion mark permitting separate characteristic-zero old and new evaluations, and reciprocal Gaussian division norms of a function with pole degree $O_M(\ell)$. Its reduction is the original adjoint scalar. Both the horizontal branch input and the comparison function still vary with $\ell$. No equality with the two prescribed R63 Poincaré ideals or with the original compatible scalar has been proved.
+
 ## Other original interfaces remain available
 
 The earlier original marked evaluations, common Fourier and Smith quotients, ordinary projections, canonical Poincaré ideal classes, full-precision angular criteria and local logarithm bounds retain exactly their published hypotheses. Their complete list is in the archived open file and GAPS. The two specified original marked values and the compatible original scalars remain undetermined; rank or nonzero values elsewhere in an ambient space do not evaluate them.
