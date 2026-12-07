@@ -84,3 +84,35 @@ where $f_a$ are the prescribed boundary components and $E_{\rm tr}$ is the energ
 The test concerns already consistent whole physical surfaces. If one starts from separate world pieces, their positions, normals and second jets still have to agree in a single pose across each physical seam. For an interval of times take the hard boundary registrations and the actual disk metrics smooth enough in space and continuous with uniform ellipticity and boundary regularity in a common atlas. For instance continuous dependence in $C^{1,\alpha}$ for metrics and in $C^{2,\alpha}$ for boundary values gives continuous $C^{2,\beta}$ Dirichlet solutions for $\beta<\alpha$ by elliptic estimates. With nondegenerate derivatives up to the boundary, the inverse maps then depend continuously in $C^2$. These hypotheses, the all-time identities and the prior geometry would supply a family for **one** initial metric. A finite set of independently chosen shapes cannot substitute for them.
 
 The older two-boundary response test compares the Dirichlet form on a physical annulus and yields a sharp necessary inequality for distinct angular frequencies under arbitrary interior relabeling. Its massless form is conformally invariant. Here the data include the full physical interior on each side: first the energy needed to realize a *given* boundary registration in a conformal gauge, then its whole pushed-forward area, or all four measures in a nonconformal harmonic gauge. The data that make a change of numerical route informative are a complete physical disk at each compared time, uniformly controlled intrinsic metric and area quadrature, matching orientated boundary labels, explicit interior hard registrations if present, and independent control of the continuum harmonic error. Once one nonzero excess or moment difference is certified, its bound can direct changes to the physical surface. Exact existence needs the full time and refinement statements above. [The earlier full-annulus harmonic flux inequality](R940-the-two-hard-boundary-circles-of-a-complete-soft-annulus-impose-a-one-ppm-harmonic-flux-test-under-arbitrary-interior-registration.md)
+
+### The additional boundary observation that sees the interior area
+
+There is an exact boundary formulation of the area moments. For a real parameter $a$ near zero let $\Lambda_a$ be the full Dirichlet-to-Neumann operator for $(-\Delta_h+a)u=0$. Use the complex sesquilinear pairing and the physical boundary measure. Differentiating its quadratic energy pairing at zero gives
+$$
+ \left.\partial_a\langle\Lambda_a f,g\rangle\right|_{a=0}
+ =\int_D u_f^0\overline{u_g^0}\,dA_h .
+$$
+Indeed the two terms containing derivatives of the Dirichlet solutions vanish by harmonic orthogonality because those derivatives have zero boundary values. Differentiability at zero follows directly by inverting the positive Dirichlet Laplacian on zero-boundary functions. The resulting expression needs just the usual harmonic solutions and their mass pairing over the actual interior.
+
+Write $f_p=e^{ip\sigma s}$. Once $E=\pi$, one has $u^0_{f_p}=U^p$ for $p\ge0$ by conformality and harmonic uniqueness, so the displayed derivative equals $A M_{pq}$ at $(f_p,f_q)$. Thus the energy of the fundamental boundary data and the off-diagonal entries of this mass derivative characterize the entire registered circle action when tested on the two disks. For two arbitrary known boundary-equivalent disks in their common conformal registration, equality of the full mass derivative gives equality of their unnormalized interior measures. In a common conformal annulus one can in the same way prescribe traces of the complex coordinate powers on **both** boundary circles. Polynomials in $z,\bar z$ still determine its area measure. Establishing that common conformal registration of the annulus is a separate condition.
+
+Even before conformality of the physical candidate is known, the raw mass matrix gives a necessary finite-tolerance test. In a registered comparison metric $g$ its $p$th mode has energy $\pi p$ and modulus at most one. As in the energy estimate above, the gradient error of its harmonic representative between the two metrics is at most $(K-1)\sqrt{2\pi p K}$ in the physical energy norm. Change each factor in the product and then its area measure. For $p,q\ge0$, $p\ne q$, this gives
+$$
+ \frac1A\left|\int_D u^0_{f_p}\overline{u^0_{f_q}}\,dA_h\right|
+ \le (K-1)\left[1+(\sqrt p+\sqrt q)
+                   \sqrt{\frac{2\pi K}{A\lambda_1}}\right].
+$$
+A nonradial factor equal to one near the boundary continues to leave $\Lambda_0$ unchanged. It changes this mass derivative through the physical area form. No inverse theorem for a nonzero spectral parameter is used.
+
+### A curvature-measure check after exact conformal registration
+
+When $E=\pi$, write $h=b(z)|dz|^2$ and denote by $k(z)\,dx\,dy$ the pushforward of the signed Gaussian curvature measure $K_h dA_h$. The conformal curvature identity is $-\Delta\log b=2k$ in distributions. The registered flat collar makes $\log b$ constant along the boundary circle. Subtracting the angular mean gives the zero-boundary Poisson equation
+$$
+ -\Delta w=2(k-\langle k\rangle_\theta),\qquad
+ w=\log b-\langle\log b\rangle_\theta .
+$$
+Consequently radiality of the **curvature measure** in this fixed conformal disk coordinate is an alternative sufficient and necessary interior condition. When the density difference is bounded, comparison with $(1-|z|^2)/4$ gives
+$$
+ \|w\|_\infty\le \tfrac12\|k-\langle k\rangle_\theta\|_\infty .
+$$
+The radial metric $e^{\langle\log b\rangle_\theta}|dz|^2$ has actual logarithmic distortion $|w|$ at each point. One may instead bound the Poisson solution directly. This is an upper test in an already verified conformal chart. A small relative metric error, with no derivative control, does not imply small Gaussian curvature error.
