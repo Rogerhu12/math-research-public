@@ -1,0 +1,20 @@
+{
+  "source": "topics/visible-flex-new-mechanism/scripts/r940_develop_the_complete_wide_racetrack_strip_into_two_half_unit_common_saddle_shoulders.py",
+  "source_blob": "53c66885d0669964461fe8cc0ac285b86da44d4e",
+  "geometry_source": "topics/visible-flex-new-mechanism/scripts/r940_generate_the_true_periodic_racetrack_strip_and_entire_thick_torus_with_all_world_six_jets.py",
+  "geometry_config": "topics/visible-flex-new-mechanism/computations/20261207-true-racetrack-ring-torus-with-a-wide-retracting-periodic-strip.json",
+  "slope": 0.055,
+  "width": 0.5,
+  "levels": [
+    [
+      768,
+      850
+    ],
+    [
+      1536,
+      1700
+    ]
+  ],
+  "phases": 9,
+  "convention": "physical coordinates (s,v) where outward v grows from either straight strip endpoint. Right three-frame E=Ys/P,V=Yv,N inward, k>0. Both left and right six use their own outward v; exported normals are outward physical."
+}
