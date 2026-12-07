@@ -1,0 +1,43 @@
+{
+  "source_script": "scripts/r940_audit_two_new_closed_waist_parameters_on_the_original_complete_material_sphere.py",
+  "source_git_blob": "b4444303412513c1bc5d92ffb3d7a10fbb5809f6",
+  "dependency_blobs": {
+    "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f"
+  },
+  "restore": [
+    {
+      "artifact_id": 16079922324,
+      "bytes": 59285354,
+      "sha256": "d110ddd42bf3f36b540633acd9215ae122b9ad351309052becad405092547ebd"
+    }
+  ],
+  "original_physical_member": "complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz",
+  "new_parameters": [
+    0.015,
+    -0.02
+  ],
+  "angular_nodes": 768,
+  "maximum_radial_step": 0.0035,
+  "parameter_audit_direction": [
+    0.37,
+    -0.61
+  ],
+  "parameter_difference_steps": [
+    0.00002,
+    0.000006
+  ],
+  "spatial_difference_steps": [
+    0.0001,
+    0.00003
+  ],
+  "hard_registration_tolerance": 3e-8,
+  "hard_metric_tolerance": 3e-8,
+  "parameter_difference_tolerance": 2e-7,
+  "adjoint_tolerance": 2e-12,
+  "spatial_first_jet_tolerance": 0.000005,
+  "spatial_second_jet_tolerance": 0.00005,
+  "normal_radius": 0.943,
+  "capsule_half_length": 3.16,
+  "diameter_epigraph": 9.42,
+  "scope": "Build only the original material adapter and audit the two new closed-angle parameters, including true C2 angular and radial zero collars. Restore the actual full original field without rebuilding it or repeating its old scientific Cauchy/cap solves. Register the new local absolute hard field, verify complete parameter and independent spatial differences, check both hard metrics and full finite geometry. Preserve actual outputs even if an audit fails. This original-carrier audit field is not a replacement for the actual eighth joint parent of run 47879359037 or its currently running 511-parameter continuation. No continuous Cauchy-existence, changed tube or common-metric completion is asserted."
+}
