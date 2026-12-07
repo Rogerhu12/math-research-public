@@ -1,0 +1,35 @@
+{
+  "archive": {
+    "run_id": 47714984157,
+    "job_id": 146289076964,
+    "source_commit": "38978f632d3f3aea9152fd4a1dc0b4b10e97012d",
+    "archive_id": 16033207174,
+    "archive_bytes": 3921982786,
+    "archive_name": "q151-extension-47714984157-1-a30-K81-M13-saddle-from-original-negative-M13-section-at-00365",
+    "archive_sha256": "79e6bba862597b1d53e6891d08823c3140c9e1b2e30fc60bb56edc832b2424c1"
+  },
+  "producer_request": [
+    "parameters/fold_a30_K81_M13_saddle_at_00365_from_the_actual_connected_source_4f20805d.json",
+    "9e5728e3de2959a5b31fe4465b08e2e8266f558a693a0243b713fae4d3f9d25b"
+  ],
+  "producer_job": [
+    "parameters/fold_a30_K81_M13_saddle_at_00365_from_the_actual_connected_source_4f20805d_job.json",
+    "ae5d37d8f98d67d3645beec1c537578816c16f00552819c89949ea5b999af7c7"
+  ],
+  "producer_entry": [
+    "scripts/fold_a30_K81_M13_connected_role_from_its_measured_negative_section_and_archived_material_sources_4f20805d.py",
+    "4ca33fa5b0aacdf2f5475cfdc74c138fd9a090e3a40804215093e0b14ed01d30"
+  ],
+  "minimum": [
+    "results/runs/47737042654/extension-1-read-measured-a30-M13-well-and-check-completed-publication-references/output/a30_M13_minimum_at_00365.json",
+    "2480c2ca68d183d0a3df10650a2f9b7e6f7bfd3e5db336e3f5f3e2dbcb52cd79"
+  ],
+  "receiver": [
+    "scripts/read_a30_K81_M13_minimum_after_resuming_its_second_material_section_4f20805d.py",
+    "f4e8f0aa33d6a0eba68240b3a68f835f15af0e86ac291100a3fe14ca237da72e"
+  ],
+  "section_receiver": [
+    "scripts/read_a30_K81_M13_actual_connected_sections_at_the_measured_M11_pair_thickness_4f20805d.py",
+    "cd5b2511dfa090f11d7062f98f2de782382ba3590d88eff40b152cc33cd98ea9"
+  ]
+}
