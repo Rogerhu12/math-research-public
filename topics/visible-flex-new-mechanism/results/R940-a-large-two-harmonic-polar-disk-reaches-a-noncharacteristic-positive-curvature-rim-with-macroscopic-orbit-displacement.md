@@ -15,6 +15,8 @@ $$
 =(F,T,PE,nN,P'E+PmN,-PP'T+P^2kN).
 $$
 
+**Closed-completion status.** The complete motion of this disk has since been excluded at the diameter-scaled radius, independently of the receiver. Two diametrically opposite material labels begin less than $.616$ apart and end more than $2.84$ apart. Two real inward balls force $r>.32$, while the central curvature forces $r\le4/9$. The positive-reach short-chord bound therefore contradicts one common metric. The higher-resolution world enclosures of all sixteen radial-transport sectors remain available under run **47746445254**. The downstream price report stopped during its Arb-to-integer output conversion. The exclusion uses the successfully saved directed world enclosures and requires no further full-pair run. [Directed two-point certificate](https://github.com/Rogerhu12/math-research-public/commit/7a84045e)
+
 ## Directed meridional bounds
 
 The radius is frozen at the exact $P=2.23$. The first interval is $0\le P\le .001$. In it $z=(Z-1)/t$ is the average of $c^2-C^2/(1-dt)^2$. The change of $c$ per unit $t$ is
