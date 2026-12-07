@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-07 08:35 UTC。** 仅README全部门通过才收尾；每结论即推，已登记科学不重跑。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-07 08:54 UTC。** 仅README全部门通过才收尾；每结论即推，已登记科学不重跑。
 
 ## 同步、授权、规则
 
@@ -23,13 +23,8 @@ H<10KB/open<30KB/其他MD<100KB；ownlog≤5行/批。旧results完整分卷入�
 **47778994622/J146493086843** 唯一实际9.1485s成功：
 5008真点/六迹，根误2.665e−15/mean2.989e−10/0未收敛；样点κ2.08920，r=.433内球D4.28369447/两序球roundoff。
 600局部中心＋4仿射＋背景=605标量基；support.5769328426，linear_scale2；work_ids1608含末8标；标消元condition679.7。
-源 **3d6cb959/586cc0e6e30039574f1859f2c1f259a5cf06cb08**：
-scripts/r940_build_the_actual_broadened_Enneper_whole_analytic_reference_for_the_short_material_motion.py。
-cfg6f361a99/44d120d5；wf3aed0eff/580b4c58。
-art **16041547252/3260158B/SHA8000e70fb2f67bcd5df8683f98e98a2af20e1e0631eda595c94a0eac3567db8f**，
-成员actual-analytic-broadened-Enneper-whole-reference.npz，reference_points/six/normal、field_mean/gradient/hessian、centers/R/U/epsilon、basis_*、coefficient_scales、enneper_q/phase_end/material_marker_angles。无P4 original_ring。
-记录 **347c37f4/9f33c3ca**：
-notes/2026-12-07-the-actual-broadened-Enneper-analytic-whole-reference-and-its-certified-positive-slab.md；machinef3fcc50e/057f4d21。
+源3d6cb959/586cc0e6、cfg6f361a99/44d120d5；art **16041547252/3260158B/SHA8000e70fb2f67bcd5df8683f98e98a2af20e1e0631eda595c94a0eac3567db8f**。
+actual-analytic-broadened-Enneper-whole-reference.npz完整6迹/mean/基/8角，未假设有P4 ring字段。所有精确源/成员/记录 **347c37f4/9f33c3ca**：notes/2026-12-07-the-actual-broadened-Enneper-analytic-whole-reference-and-its-certified-positive-slab.md。
 
 **同一A全slab已严格认证9bd46076/fae2ed42**：
 results/R940-the-entire-positive-entropy-slab-of-the-broadened-Enneper-reference-has-a-directed-gradient-lower-bound.md。
@@ -43,8 +38,9 @@ global ε1e−4同A另一参考 **reach>.435189、D<4.28717**。不是只采样�
 results/R940-finite-registered-translations-and-true-nearest-projections-give-a-complete-geometrically-feasible-material-isotopy.md。
 每步8高斯cardinal位移u，δ=Σ||C_i||、e=e^−.5 δ/σ；若δ<ρ/2且e<sqrt(1−(2δ/ρ)^2)，T_s=π_S(x+s u(x))全局微分同胚。
 必须解y+λgradΦ(y)=z、Φ(y)=0的真4×4KKT，非只level投影；Dπ来自真KKT逆，传一阶材料切向。有限步组成Ψ_t，端点合并保空间C²连续。中间标轨明确为投影弦；端宏另付两端投影误。
-全族F_t=B_t∘Ψ_t；共同g在移动材料点算DB_t DΨ_t，曲率/法球在固定整个Eulerian面算B_t(S)，同一系数；B_t在移动8标值为恒等，零lift、全初形自由。
-**实现正在写，尚未有全映射运行回执**。seed像不变、δE=0，不算完成；后续须真不同像＋同g。求解改几何可行约束，禁止原罚项放行折叠。
+全族F_t=B_t∘Ψ_t；共同g在移动点算DB_t DΨ_t，几何在固定整个Eulerian面算B_t(S)，同一系数。**仅初/末8标固定，中途轨迹自由**；时间多项式仅两端控制值过标nullspace，零lift/全初形自由。
+真投影源aadad93c/aa478f8b：scripts/r940_construct_the_entire_geometry_preserving_material_isotopy_by_exact_nearest_projection_and_carry_its_true_first_differential.py。首47782275693在第一个标投影遇NumPy2 RHS维度错，0材料步；修后 **47782703347/J146505278849** 正科学运行，未返勿冒完成。
+全约束整族源 **fe2f4a45/e8ea392e**：scripts/r940_solve_the_complete_material_family_with_only_endpoint_markers_and_actual_geometric_feasibility_constraints.py；负/正几何行、非self法球、ADMM线性约束及work/full实际几何门，待原映射启动。seed固定像/δE=0，仍须真不同像＋同g。
 
 ## root既成工具与停止重复的失败
 
@@ -61,10 +57,10 @@ P4非实κ=.10+.04i，原硬盘κ≤1.00010042/8标严宏≥2.452416319。
 新真整网47773015867：29436V/58868F、free24335V/825rim，art16039138631；坐标严误.00032486，名义shape不冒C²证。
 旧错误1024/256角键认证f06c4218已撤回93878e10；全原域正确重建 **47773176651**，整rim和disk均0余，替换a056899c/de0a5748，旧错盒0继承。
 
-真自由帽d_free已整数证长对≥6.557840621>全时裸弦5.157779236，正式c6ccb703/40bf5dc4；不能当整个d_M。
-全连续角核 **47778551446**：近角Δ≤.6955766645，114688角块自动；两整数势加26036远块。
-新12独立势 **47779061440/J146493299944**，408847/409088远角块过，余241；art16042058660/12244451B/SHA40a9b546933d605cf9e0826628de4785e0689c54c3f6b24dd8a07e6f1efedb2b。正式219c6ec0/e6526346。
-原余区实际二级细分 **47780764682** 后剩128原块/25071小块，最坏−.05703；现用12已存场联合对偶，不重原ADMM/网/路。尚未全边圈完证。
+**全硬盘/连续全τ长度必要门已严格全过2b56582c/c292b762**：results/R940-the-entire-smooth-nonreal-initial-sphere-passes-the-necessary-intrinsic-length-test-for-every-hard-disk-material-pair-through-the-whole-motion.md。
+47781321444末两真实载荷使409088远角块206→24→0；114688近角及1024同格亦付。独立 **47782335079/J146504070227** 消根整数核41×56447=2314327个tet梯/524800角矩形0余，最小远余203052/6553600>.03098。
+art **16042857057/7701790B/SHA7826dd5692e3697f37211eaa02e387ff56db28a3a010883c4fdf1fa63ef4277b**。rim分段严格给whole d0≥末弦，未把某free距离直接当d0。
+exact继续同一真g的13方向McShane全XYZ。47783459855原PL坏缝已由47784372523真近rim标签修：末缝差.09887→.001303、PL Gram峰30107→25.79/RMS.724，真两jet夹层仍272.6/2.444，不算可行族；art16044192554/32213453B/SHA20e82f0e9e402a840717c2c19d4991cdba7f961bbe3fb1ff2ad04983ea7c7703，解析证明96e06eaf/860c0cc8。
 
 ## cap：真Enneper初体及全角门
 
@@ -79,7 +75,8 @@ q1.10 **47778729500** reach≥.445/D≤4.426510315；
 
 ## global与退休量词
 
-global P4真5008点初形＋精确消元全部速度/加速两实新run47778062125/47779109266仍不相容，停止该参考600基重复；接 **q1.075 ε1e−4** 真参考47780029470/J146496477991/art16041623150/3345504B/SHA08eff1094150d139a3e0d71d3f61715cb69f9ee54de73a12ad95039fe02ccd81，初样κ2.08893/内D4.2836124/mean根过。保真零集初8标、原轨加各自固定小平移，端宏付2η；续初形自由的精确内消元。
+global P4初形/速度加速消元47778062125/47779109266失败退休；q ε1e−4新消元47781742068仍不相容。保真g/全8轨的实际约束流 **47782395802** 5接受7拒仅到t=.016301875，g峰.087374/κ2.328002，停止同全轨。真8初足有向5cbb19ec给轨端宏>1.3047019独立有效。
+root仅端标全时更自由；global转完整自由端/可积机制，读邻题新增R1381/R1383双动作窗（未闭），不重Taylor/同速度核。
 原真C4 hard固定g必需弯曲向量变化率>15.16883，且有限t下界已严付；仅该g的成本，不排自由初g。
 C.20/d.17/P2.05两法向任闭补均排2e481a1f；C.25/d.13/P2.23同。旧P4 17507厚g短路、旧指定Enneper下轨/.90带/径joint/compact/force等保历史量词退役。
 真正完整候选可行后才固定g/参数/时段精化、全时reach/嵌入和δE；完成前持续。
