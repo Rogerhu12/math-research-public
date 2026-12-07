@@ -552,3 +552,10 @@ root全文独核0a92c7a、3a9b52cd及ab866450；直接重读David定理2.1、Bos
 - **R2062：全部原混合六分点分支的绝对素数界**：[R2062](results/R2062-an-absolute-prime-bound-for-the-original-mixed-six-division-plane.md)。原K=k(E[2])=M=Q√−3、H₂≠H_J且H_R为平面中另两条真S₃线时，全部原异常p绝对有效有界，含任意分母、两种3深度及R2058的全部三族。同一−11 toric Riesz向量的短惰素Hecke平移，以完整轴Gram给每个非二次α至少p^{1/5}/logp份真正秩零系统；固定型内m≪p与全Q整迹格给log||T||≪p^{4/5}log²p。满尖域六倍等式、源Jac主极化周期与同尖通用首槽推出h(J)≪p^{9/5}log²p，接R2061原p²下界封口。未用2-new格饱和，也未将该平面外的原点移出缺口。
 
 冻结源2127539a全文25327字节已根审。root独核完整GL分量Q对应、固定型扭到level36p的O(p)计数（含2-old）、所有不同Hurwitz短轴及commutator正范数484X⁴<p、同一Riesz的真实中央非零支撑、md维Q整迹的坏谱全共轭范数间距、同尖对全部好g通用首槽与源完整周期。global、kummer分别独核轴/period与真实模/短格；并亲读Javanpeykar、Autissier、Mascot与GR准确公式。绝对上界通过h≪p^{9/5}log²p与p²≪1+h直接冲突，不依2-new整性。R2061已推7de1cdd0；本次同步回写R2058后续状态和全部当前缺口。继续HR平面外、二号不等M、其它K和全部分母，未将总课题标完成。
+
+
+## 2026-12-07 — R2063：用原 E 的第二个周期支付全有理高度
+
+- **R2063：任意有理分母的原三维周期下界**：[R2063](results/R2063-two-independent-original-periods-and-arbitrary-rational-height.md)。所有类数一原Cartan域、任意有理J统一满足1+h(J)≳p^{4/3}。在同一≤24次域上，把原E的两个独立周期及固定CM短周期同时放进E²×A的真p图，互补同源次数p⁴，可变乘积极化消去全部无穷位尺度。若denJ=B₀^p且logB₀≤c p^{1/3}，联合R2061得log⁺|J|∞≳p²；再接R2049使该同一原六邻轨逐素余维≤p^{1/2+o(1)}，允许任意ω(p+1)及非整J。未给所有分母的反向高度或原同轨秩上界。
+
+源513ccae597d11f639480a06614865c0708c01830已全文根审；E²投影不存在非零有理线性周期关系，A与E非同源，使Bω为整个三维图。degφ=p²、degΨ=p⁴，n₁=ceil y²、n₂=1、n₃=ceil y给(degL B)^{1/3}/||ω||²≳p^{4/3}；场次数和稳定高度不随J变化。R2049宽窗再全文核，先付den分量被arch支配才作近满谱消费。R2062已成功原子推送823c7d5c8d358f648dcc1eeaf0876e7ca74e20d3；此前CAS后真实pull及02:43双库CI日志已全读并记录HANDOFF。继续变化K、真相对导子和全分母，未停止在必要条件。

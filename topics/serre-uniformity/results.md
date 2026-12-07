@@ -6,6 +6,8 @@
 
 **去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
 
+- **R2063：任意有理分母的原三维周期下界**：[R2063](results/R2063-two-independent-original-periods-and-arbitrary-rational-height.md)。所有类数一原Cartan域、任意有理J统一满足1+h(J)≳p^{4/3}。在同一≤24次域上，把原E的两个独立周期及固定CM短周期同时放进E²×A的真p图，互补同源次数p⁴，可变乘积极化消去全部无穷位尺度。若denJ=B₀^p且logB₀≤c p^{1/3}，联合R2061得log⁺|J|∞≳p²；再接R2049使该同一原六邻轨逐素余维≤p^{1/2+o(1)}，允许任意ω(p+1)及非整J。未给所有分母的反向高度或原同轨秩上界。
+
 - **R2062：全部原混合六分点分支的绝对素数界**：[R2062](results/R2062-an-absolute-prime-bound-for-the-original-mixed-six-division-plane.md)。原K=k(E[2])=M=Q√−3、H₂≠H_J且H_R为平面中另两条真S₃线时，全部原异常p绝对有效有界，含任意分母、两种3深度及R2058的全部三族。同一−11 toric Riesz向量的短惰素Hecke平移，以完整轴Gram给每个非二次α至少p^{1/5}/logp份真正秩零系统；固定型内m≪p与全Q整迹格给log||T||≪p^{4/5}log²p。满尖域六倍等式、源Jac主极化周期与同尖通用首槽推出h(J)≪p^{9/5}log²p，接R2061原p²下界封口。未用2-new格饱和，也未将该平面外的原点移出缺口。
 
 - **R2061：原 CM 图的平方级高度与固定三次匹配排除**：[R2061](results/R2061-mixed-period-lower-bounds-and-exclusion-of-the-fixed-cubic-matching-field.md)。所有类数一原Cartan域的整J异常点统一满足p²≪1+h(J)；一般有理J保留p√(1+log⁺|J|∞)≪1+h(J)+logp。同一≤24次域的真实E×A图、原始短周期与ψ*(nL_E⊠L_A)支付Gaudron–Rémond单周期界。原二挠与旋转S₃域不同且共用虚K时，实际匹配复三次域给h(J)≪p(1+R)log(2p(1+R))，故类数一原点必须1+R≫p/logp。R2058系数2行的匹配域真为Q∛2，已得到绝对p界，含此前剩p11；变化匹配域尚不能只凭此式全排。

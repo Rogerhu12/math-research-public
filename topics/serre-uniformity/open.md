@@ -8,13 +8,15 @@
 
 **去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
 
+- **R2063：任意有理分母的原三维周期下界**：[R2063](results/R2063-two-independent-original-periods-and-arbitrary-rational-height.md)。所有类数一原Cartan域、任意有理J统一满足1+h(J)≳p^{4/3}。在同一≤24次域上，把原E的两个独立周期及固定CM短周期同时放进E²×A的真p图，互补同源次数p⁴，可变乘积极化消去全部无穷位尺度。若denJ=B₀^p且logB₀≤c p^{1/3}，联合R2061得log⁺|J|∞≳p²；再接R2049使该同一原六邻轨逐素余维≤p^{1/2+o(1)}，允许任意ω(p+1)及非整J。未给所有分母的反向高度或原同轨秩上界。
+
 - **R2062：全部原混合六分点分支的绝对素数界**：[R2062](results/R2062-an-absolute-prime-bound-for-the-original-mixed-six-division-plane.md)。原K=k(E[2])=M=Q√−3、H₂≠H_J且H_R为平面中另两条真S₃线时，全部原异常p绝对有效有界，含任意分母、两种3深度及R2058的全部三族。同一−11 toric Riesz向量的短惰素Hecke平移，以完整轴Gram给每个非二次α至少p^{1/5}/logp份真正秩零系统；固定型内m≪p与全Q整迹格给log||T||≪p^{4/5}log²p。满尖域六倍等式、源Jac主极化周期与同尖通用首槽推出h(J)≪p^{9/5}log²p，接R2061原p²下界封口。未用2-new格饱和，也未将该平面外的原点移出缺口。
 
 - **R2061：原 CM 图的平方级高度与固定三次匹配排除**：[R2061](results/R2061-mixed-period-lower-bounds-and-exclusion-of-the-fixed-cubic-matching-field.md)。所有类数一原Cartan域的整J异常点统一满足p²≪1+h(J)；一般有理J保留p√(1+log⁺|J|∞)≪1+h(J)+logp。同一≤24次域的真实E×A图、原始短周期与ψ*(nL_E⊠L_A)支付Gaudron–Rémond单周期界。原二挠与旋转S₃域不同且共用虚K时，实际匹配复三次域给h(J)≪p(1+R)log(2p(1+R))，故类数一原点必须1+R≫p/logp。R2058系数2行的匹配域真为Q∛2，已得到绝对p界，含此前剩p11；变化匹配域尚不能只凭此式全排。
 
-- **R2060：原六级指定点的统一本原性与原曲线严格 Selmer 类**：[R2060](results/R2060-uniform-primitivity-and-the-original-bounded-degree-strict-selmer-class.md)。任意整J的有理六次扭指定点若非扭，均不能被超过绝对常数的大整数整除；解扭后固定E₁、分母12、全部复嵌入同模和David下界支付统一性。对全部原K=Q√−3、整J和充分大异常p，在保留给定E的次数d₀|gcd(12,p+1)域F上得到指定非零p-Selmer类；d₀>1时trace零。若v_pJ≥4或v_p(J−1728)≥3，该类在全部p位严格零，原F(E[p])的普通S类群有真实E[p]商。四个可能扭值已全算，非CM两值由5处直接排除。尚未证明该指定类必须消失，故不是全部异常p的排除。
+- **R2060**：[统一本原性与原严格Selmer类](results/R2060-uniform-primitivity-and-the-original-bounded-degree-strict-selmer-class.md)。原K=−3整J的指定非零p-Selmer及深盘strict、原F(E[p])类群商均已付；指定类仍未消失。完整量词见正文及至R2060开放问题档案。
 
-- **R2059：全部原旋转三商的统一独立与两座完整除法塔**：[R2059](results/R2059-uniform-independence-of-original-rotation-fields-and-intersections-of-division-towers.md)。任意同一非CM E/Q、固定原Cartan域K，任何实际旋转三角的非零F₃关系，其支撑素数积有绝对上界，常数与支撑个数无关；不同K在全部二次商合成后亦分解为独立三角。任意p≠r>37且pr超过绝对常数时，Q(E[p∞])∩Q(E[r∞])为阿贝尔；同一E在R2058混合平面至多有一枚充分大的异常p。全主系Petersson误差2^k/√N、同一尖多变量Fourier、同一个原始N阶Siegel单位的Bernoulli主项和R1838单次同E周期判据依次支付；无随k指数损失。未排首枚孤立异常，也未将阿贝尔交当成异常不存在。
+- **R2059**：[同E旋转三商独立与完整塔交](results/R2059-uniform-independence-of-original-rotation-fields-and-intersections-of-division-towers.md)。实际F₃关系支撑积绝对有界、不同K各自独立、大pr时完整p∞/r∞塔阿贝尔交；这些条件仍允许单枚孤立异常p。
 
 - **R2058**：原混合平面的整性、参数归约及真秩零商见[完整正文](results/R2058-integrality-and-four-residual-families-on-the-original-mixed-six-division-plane.md)。其三个剩余族现已全部由R2062得到绝对界；原证明及全部cubefree补证保留。
 
