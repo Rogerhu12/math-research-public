@@ -1,0 +1,63 @@
+name: Recover the certified material wave cubics by their endpoint and body hashes
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-recover-validated-wave-traces-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r487-recover-validated-wave-traces-e68-20261207
+  cancel-in-progress: false
+jobs:
+  proof:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        side: [0]
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Recover numerical trial identities without rerunning their residual proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data="$RUNNER_TEMP/positive"; prices="$RUNNER_TEMP/prices"; known="$RUNNER_TEMP/known"
+          mkdir -p "$data" "$prices" "$known"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          gh run download 47777777305 --pattern "complement-wave-$CAP-*" --repo "$GITHUB_REPOSITORY" --dir "$prices"
+          gh run download 47792202077 --name "new-physical-traces-$CAP" --repo "$GITHUB_REPOSITORY" --dir "$known"
+          node "$src/directional_clock.mjs" "$data/meta.json" "$data/metric6.json" 6
+          python -c 'import numpy,scipy' || python -m pip install numpy scipy
+          python "$src/recover_material_wave_turns.py" recover "$data" "$prices" "$known" "$RUNNER_TEMP/port" --side "$CAP"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-physical-traces-${{ matrix.side }}
+          path: ${{ runner.temp }}/port
+          retention-days: 1
