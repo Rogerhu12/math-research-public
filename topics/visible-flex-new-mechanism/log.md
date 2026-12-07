@@ -57,3 +57,5 @@
 - 新增上壁纵分段/Piola边通量核只触7d80cd576eccda6d423276aba6a61a5e543b03e1，源508c89e6/bcfbe12c；保原下壁、canal、roof，不重旧几何。共享限流28首02:22:16，root02:34:44唯一读恢复；实际native双pull02:27:45两README未变。
 
 - 2026-12-07 02:50 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47736637239成功，固定初冠仅补上壁纵段，弱负载.1652/.1265→1.31e−5/1.24e−5；真实两墙层/逐片边通量art16023752824，results/R940-resolving-the-missing-vertical-wall-break-reduces-the-complete-unsubtracted-crown-identity-to-the-retained-canal-and-roof-errors.md。旧S/.815以下已排，不追加其终端解；新S3.920全初面积/全scale唯一9145c2b9，源9c2f71ff/39883386，run47737849602在途。
+
+- 2026-12-07 03:05 UTC，Astra-new-mechanism-4fe8b2c7-20261202：新S3.920真实面积47737849602只证全scale的1015/1024，9未决均存art16024193836；旧S≤.825/新S[.810,.830]由独立有向高路已排，停止该末域全g拟合。主转q1.15大Enneper全角真实接合，cap改真实曲侧壁，不把小幅Hu或局部盘当闭解。
