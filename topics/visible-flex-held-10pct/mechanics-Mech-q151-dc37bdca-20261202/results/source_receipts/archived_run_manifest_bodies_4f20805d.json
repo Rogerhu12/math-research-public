@@ -9499,6 +9499,14 @@
       "git_blob": "83578d9cb07058d56b6170bfd6cee903c74079c7",
       "source_commit": "900d88e2f356ec451c0499da0ade93bf7d0575be",
       "producer_script": "read_H060_fixed_free_125_and_its_three_measured_predecessor_source_comparisons_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47799456614/extension-3-read-H040-sync-return105-actual-saved-directions-and-material-progress/run.json",
+      "bytes": 2339,
+      "sha256": "1883f3ba43ca8c9d5bfa3709cc4f627791fc2778f9652d6416d8087fd96d0040",
+      "git_blob": "015f774252f806011d08ced9a9312403df5b75b7",
+      "source_commit": "fff56afd61cda5c9b4dbf2ff808253bbebeba068",
+      "producer_script": "read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "source_commit": "fff56afd61cda5c9b4dbf2ff808253bbebeba068",
+  "retained_current_manifest": "results/runs/47806577248/extension-1-read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2339,
+  "tracked_directory_before_bytes": 199872199,
+  "registry_sha256": "2d67e6b4fcf5d94ec881d1fb0d622da24698f5e24c0a7d772907931760e76b82"
+}
