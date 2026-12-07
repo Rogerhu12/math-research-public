@@ -9029,6 +9029,14 @@
       "producer_script": "publish_completed_M15_and_a60_saddle_original_numerical_documents_4f20805d.py"
     },
     {
+      "path": "results/runs/47717105722/extension-1-H040-fixed-free75-actual-material-4-8-comparisons/run.json",
+      "bytes": 2139,
+      "sha256": "354a7576b89e83c36c79338ee3a87fe13c47d8a21eeed55f5fda60a3dbf19fcd",
+      "git_blob": "92f0af431802aeecb48c87c49a547842e414c6aa",
+      "source_commit": "6aec1d513e029a6e8a38fff79d8724627bf0b9f6",
+      "producer_script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py"
+    },
+    {
       "path": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/run.json",
       "bytes": 2714,
       "sha256": "9f792648d5c7beb02a698933914f5f07122829968969c098339f61ffb388b9f6",

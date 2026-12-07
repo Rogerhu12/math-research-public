@@ -1,0 +1,8 @@
+{
+  "source_commit": "6aec1d513e029a6e8a38fff79d8724627bf0b9f6",
+  "retained_current_manifest": "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2139,
+  "tracked_directory_before_bytes": 199036256,
+  "registry_sha256": "a3bd19766dded174253db659c19cab0acd466d11fa6a359c61eedeba89e43a25"
+}
