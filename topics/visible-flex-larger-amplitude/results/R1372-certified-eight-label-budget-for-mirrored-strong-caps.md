@@ -76,3 +76,8 @@ node computations/larger_strong_cap_height.js
 ~~~
 
 The dedicated public workflow visible-larger-6b811939-strong-cap-height.yml also runs the original complete cap continuation and this added height checker. Its actual returned result is recorded after the entire log has been read. Derived cell intervals and numerical outputs remain runtime artifacts.
+
+
+### Returned public replay
+
+Push run [47734011951](https://github.com/Rogerhu12/math-research-public/actions/runs/47734011951), job146349697522, completed successfully from source commit `1f08a5cc60233706c36ada315b01c2071a5d010b`. The actual workflow pull reached `2aeb52337f5e925395b5bf7dcf0f8dc28be1bb87`; all three README differences were empty. The returned original50000-cell cap check and added directed height integration agree with the independent root run, including final lower cell49395 and eight-label integer lower bound .797304623463301059854849662512. The claimed strict bound remains the rounded-down .79730462346330. Artifact16022609577 is1540 bytes with ZIP SHA-256 `9576214faf5cdddd83634116510796490876664b5ab726a336dd2d92343f7f91`. Its metadata and returned numerical log were read; the archive itself has not been locally downloaded.

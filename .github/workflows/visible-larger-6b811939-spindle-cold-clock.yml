@@ -1,0 +1,53 @@
+name: Larger complete cold spindle clock comparison movie
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-spindle-cold-clock.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/generate_spindle_clock_movie.py'
+permissions:
+  contents: read
+jobs:
+  cold-spindle-clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p topics/visible-flex-larger-amplitude/runtime
+          git fetch --filter=blob:none --depth=1 origin 7f7c20ac5bf709f56a056dece84f3d1d637f837e
+          git pull --rebase origin main
+          git rev-parse HEAD | tee topics/visible-flex-larger-amplitude/runtime/read-commit.log
+          git diff 7f7c20ac5bf709f56a056dece84f3d1d637f837e HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee topics/visible-flex-larger-amplitude/runtime/rules.diff
+          test ! -s topics/visible-flex-larger-amplitude/runtime/rules.diff
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Runtime
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Cold axis, unit rings, full Cartesian shoulders and whole movie
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v python computations/generate_spindle_clock_movie.py --output runtime/cold 2> runtime/cold-resources.log | tee runtime/cold.log
+          python computations/generate_spindle_clock_movie.py --rows runtime/cold/rows.json --output runtime/fine --nt 80 --nq 120 --around 32 --steps 8 --phase .25 --rings 40 | tee runtime/fine.log
+          find runtime -type f ! -name hashes.sha256 -print0 | sort -z | xargs -0 sha256sum > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-spindle-cold-clock
+          path: topics/visible-flex-larger-amplitude/runtime/
+          retention-days: 30
+          if-no-files-found: error

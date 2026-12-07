@@ -8,7 +8,7 @@
 
 已实际 blob:none 部分克隆两仓库并多次 pull --rebase。私库QUEUE由普通CLI push **4b44e0c870ee12afb3033e6bdf1956871055b5c0** 登记本会话进行中。根/课题/定义 README 已读，blob分别 b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次pull立即比规则，至少每小时；变化只读差异并执行。非快进立即rebase/push重试，未强推。
 
-初读、历次宿主/磁盘恢复、离线API写入与普通CLI重新同步的完整历史见[aa22原H](https://github.com/Rogerhu12/math-research-public/blob/aa22a3a6e4579a80c5915cd94934e4be1df3e189/topics/visible-flex-larger-amplitude/HANDOFF.md)，更早历史链接原位保留。2026-12-07 01:02 UTC宿主再次离线，有限钟全源由允许的小文本接口保存ea1819445f15fd1d569b0a73b7474164336b83dd。恢复后重新实际blob:none部分克隆；六次pull/read无规则差，NFF逐次立即重试，普通CLI **aa22a3a6e4579a80c5915cd94934e4be1df3e189**成功。旧盘不完整rebase、完整未推补丁和所有实际断点均保留，未丢弃或强推。原生有限钟10次后真实137已收回。源/独立输入/实际身份入Git，派生数组、证书和mesh只运行工件。
+初读、历次宿主/磁盘恢复、离线小文本API与普通CLI恢复、旧盘未完成rebase和所有未推补丁身份，见[1f08原H](https://github.com/Rogerhu12/math-research-public/blob/1f08a5cc60233706c36ada315b01c2071a5d010b/topics/visible-flex-larger-amplitude/HANDOFF.md)及其历史链接。当前以重新实际blob:none部分克隆为准；网络/宿主中断后仍继续，从不丢弃或强推。只提交完整源、独立短输入、身份与论证；派生数组/证书/mesh只作运行工件。
 
 ## 已有结论与不可重复的排除
 
@@ -42,6 +42,11 @@ R1371对该normal初始目标严格付清全域λmin≥.061224701及一点曲率
 ## R1372与宏观闭合的新预算
 
 R1368两真实主射线高度已新增有向核并由root全50000格独立实跑：直接竖差>.50090554457090，横差>.62031306451990。两真实同帽c≥.806平镜副本的全E3八标>.79730462346330，所以完整D≤3.555即可>.2242D，腰椭圆可以释放。仍须真正同g肩、闭合、全reach及像变；镜面对顶点法弦还要求c≥sup(z+.1D|ν_z|)。R1372给全证与完整新源，宏体输入正按此重做。
+## 新返回的完整公共计算
+
+原有限钟run47726879463/job146327095814已完成并读取全部物理记录：96×4×1→96×5×2，细格Gram1.15295e−6→8.64377e−7，材料比.00576908、CD9.86043、样点法弦.278855；仍自由g、小幅、预算结束。artifact16021618542已下载验ZIP及两NPZ字面哈希，见complete-three-variable note。R1372公有run47734011951/job146349697522有向核同根实跑，pull/read2aeb52337f5e规则无差。
+
+完整双spindle时钟冷源、连续C²定义和实际17相位审计入complete-spindle-clock-cold-chain note；源e0b2374…不含派生ROWS，原真冷拟合+修正源同word重审明确分开。实际全Gram.111103、CD0=11.4233，仍不合格；新公共冷重跑已配置。新真实coscos/sinsin jet初word ce3b6533…全物理check通过，原幅与Gram不冒宏幅；正作精确目标与短全物理校正。
 ## 后续每次实际 pull 的规则读取
 
-最近读取完整提交 `7f7c20ac5bf709f56a056dece84f3d1d637f837e`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`, `a7da3b47f06c`, `6bb232d9a278`, `fcda976ecf8e`, `2e9a54a3c73d`, `89edf9e221b7`, `22314085f036`, `58984b8970a5`, `687cbc957a12`, `00001d801cb7`, `088f33098e1c`, `e7a0ec3922ec`, `28353777e1dd`, `4d949cbfb9f8`, `0058f7dfd3e6`, `8a89cac1a1f7`, `216d1a9b3ccb`, `32a115dcb882`, `def2dc8d928d`, `598c69905c9c`, `d03f0db09e64`, `ad7e090bb6be`, `5e47432c35db`, `4d4add9cd195`, `0ee1deb833c9`, `5eba124b60f7`, `ebd06f916c23`, `89301d37ce7c`, `db5d4670a3b7`, `3d1c8055f3d1`, `7e8354153fa0`, `1f0e552644b3`, `3824b0517b36`, `1b2a7260ea94`, `8faff53adfcf`, `72f74c981f8f`, `025e9e66b8f4`, `28e62d7e92d2`, `52c6c90f9859`, `56918b3bb25b`, `907a66b1a652`, `0def576f8240`, `41c51c5ce121`, `7f7c20ac5bf7`。每次 push 前均重新 pull --rebase；非快进即重复。
+最近读取完整提交 `6ecf3e53e314f33d732ec703b9cc576866479d5b`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`, `a7da3b47f06c`, `6bb232d9a278`, `fcda976ecf8e`, `2e9a54a3c73d`, `89edf9e221b7`, `22314085f036`, `58984b8970a5`, `687cbc957a12`, `00001d801cb7`, `088f33098e1c`, `e7a0ec3922ec`, `28353777e1dd`, `4d949cbfb9f8`, `0058f7dfd3e6`, `8a89cac1a1f7`, `216d1a9b3ccb`, `32a115dcb882`, `def2dc8d928d`, `598c69905c9c`, `d03f0db09e64`, `ad7e090bb6be`, `5e47432c35db`, `4d4add9cd195`, `0ee1deb833c9`, `5eba124b60f7`, `ebd06f916c23`, `89301d37ce7c`, `db5d4670a3b7`, `3d1c8055f3d1`, `7e8354153fa0`, `1f0e552644b3`, `3824b0517b36`, `1b2a7260ea94`, `8faff53adfcf`, `72f74c981f8f`, `025e9e66b8f4`, `28e62d7e92d2`, `52c6c90f9859`, `56918b3bb25b`, `907a66b1a652`, `0def576f8240`, `41c51c5ce121`, `7f7c20ac5bf7`, `b2ab1105446b`, `6ecf3e53e314`。每次 push 前均重新 pull --rebase；非快进即重复。
