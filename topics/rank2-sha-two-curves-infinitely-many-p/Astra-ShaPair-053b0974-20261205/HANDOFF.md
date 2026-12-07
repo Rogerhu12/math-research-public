@@ -33,6 +33,8 @@ R173给同一个真非零det的原bad Smith增量。R174及全深补篇给所有
 **R178单∞测试：** 全weight1含Eis的good-prime minor可取ε=+，固定J校正对原signed harmonics和ordinary D恒零；真实∞ diamond orbit的k_n逐个读a_n。积分Serre校准消实际lifted SS jets且保原CM charges，极阶O(ap)。
 原稿对原h的尖点sheaf描述有误，已在0672839a纠正：h属ω=W(C_cusps)，可有固定simple W-cusp poles；原族/所有proxy cuspidal，故这些常数无残数。新k_n才用W与全H⁰ω。后续仿射格保留固定这些cusp主部，homogeneous W(C_L−S)不变。原公式和校准仍成立。
 
+**R178 Euler补篇：** 原首导的每个 Fourier 系数有完整整 Euler 指数表（含2、ℓ和ordinary p）；raw行像是 Z⊕2Z各列。保所有原CM与固定cusp主部、实际SS jets时，有理指数图在L=O(ap)满射：T₃消正式列、valence、Schaeffer已刊Th1.1(a)依次付清。整分母满足 t+v_p(M′+i_pd∞ b·log)≥a；全目标右逆必损失a−O(1)，零目标仍保原未知量。
+
 ## 他会归先
 
 c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7944f501 residual交商、e612f9db的aea079ea normalized虚单位class像均全读，保原未归一κ与usual群的差别；详见归档。均未给横向rank界。
@@ -41,13 +43,13 @@ c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7
 
 ## 当前推进
 
-继续同一G137的两个指定marked coset、实际SS校准的Gaussian Euler指数和全p分母。Schaeffer已刊2015 Th1.1(a)的作者版陈述/证明已亲读，特征零Hecke稳定可付有理校准，但不提供模p饱和。共同Q星与完整mask特殊纤维已有成稿，逐项登记；全目标量词尚未改变。
+继续同一G137的两个指定marked coset、实际SS校准的Gaussian Euler指数和全p分母。Schaeffer已刊2015 Th1.1(a)的作者版陈述/证明已亲读，特征零Hecke稳定可付有理校准，但不提供模p饱和。共同Q星与完整mask特殊纤维已有成稿，逐项登记；完整整Euler余核的有限环表示接口正独审，全目标量词尚未改变。
 
 ## 同步与规则
 
 历史actual pull及中断见归档。只读Actions run47767626782在06:56:01/06:57:32拉两库，run47768365164在07:01:49/07:04:12再次完成；均为远程runner实际pull，非API。第二run decoded log SHA-256 5a86586a1e69420fae12641d4a28d42c40d79eb34da6c1fd9ad1702f5b89dc45。无可重算输出入库。
 
-07:26:25/07:26:26本机fresh partial clone/pull成功，公至d210bdb9、私至ec995bff，ownH与已发R178一致，三规则blob未变。随后每次原生推送前actual pull --rebase并更新下面读点；非快进立即再拉再推。每小时两库实际pull，规则变只读diff。#85评论07:01/07:11 secondary403，07:23 API primary403，已保完整待补正文，未冒记评论成功。API回读不计actual pull。
+07:26:25/07:26:26本机fresh partial clone/pull成功，公至d210bdb9、私至ec995bff，ownH与已发R178一致，三规则blob未变。随后每次原生推送前actual pull --rebase并更新下面读点；非快进立即再拉再推。每小时两库实际pull，规则变只读diff。#85评论07:01/07:11 secondary403，07:23 API primary403，已保完整待补正文，未冒记评论成功。07:31 toric补篇native推送成功后环境再次离线；07:39 API读恢复，全部已推文件immutable hash逐项相符，07:40补齐#85评论7475255902含尖点纠错与他会归先。API回读不计actual pull。
 
 只写本会目录与指定只读workflow；token仅临时CLI；H<10KB，单MD<100KB，log条目≤5行。07:05读#85共257条至7c219评论7474151922；#84/86本轮增量受primary403阻断，恢复补读。
 
@@ -58,3 +60,4 @@ c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 07:26:26 UTC
 - public_pull_observed_utc: 2026-12-07 07:31:07 UTC
+- public_api_read_commit: 21a0942701846d1d741119a585948cdd69d36a54

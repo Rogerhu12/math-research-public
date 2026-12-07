@@ -519,3 +519,7 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R175 补充：共同primitive form上两原测试的精确环类槽
 
 [完整证明](results/R175-supplement-the-two-exact-toric-sectors-on-the-common-primitive-form.md)。原第二算子严格为−K*/288·M_a E73 E3，保全部有限/∞项、最终137标及微分。在3、73处两测试分别为(1,1)与两个norm-quadratic槽；dyadic表包括m≡4 mod8的两个变号相消，选出唯一τ=(χ−3χ73)∘N。三条quadratic selftwist均保持这两局部type，不能互换。完整ordinary族与原两M′系数不变，未得同时非消失。
+
+### R178 补充：单素 Gaussian 对数与实际 SS 校准的有理满射
+
+[完整证明](results/R178-supplement-the-single-prime-logarithms-and-exact-rational-supersingular-calibration.md)。全部好、坏、ordinary Euler 因子给整向量 e_p(n)，逐项首导只含至多一个固定 Gaussian prime log，完整行像为旧 ℓ 的 Z 与其余 mismatch 的 2Z。用真实 T₃ 和 Schaeffer 已刊特征零 Hecke 稳定性证明：保全部原 CM、固定 cusp 主部和实际 lifted SS jets 时，O(ap) 截断内可有理指定所有 prime 指数。目标的整分母满足 t+v_p(M′+i_pd∞ b·log)≥a；对所有目标的统一逆必损失 a−O(1)，零目标在原 M′=0 时仍无下界，未推出非消失。

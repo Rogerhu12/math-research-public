@@ -387,3 +387,8 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved the full −K*/288·M_a E73 E3 operator, including both infinity cells, transported marks and the single dyadic genus selection; paid the m≡4 mod8 sign cancellation explicitly.
 - Identified the two original tests as distinct local toric sectors fixed by every quadratic self-twist of G137; the original diagonal-family constants remain unchanged.
 - Read and checked 7c219f3a R1 at 69d42a84, including its full signed-factorial scope, and directly attribute it. Continue the actual two marked cosets and common auxiliary stars; API comments remain queued after rate limits.
+
+### 2026-12-07 07:41 UTC — Exact prime logarithms and the rational supersingular calibration
+- Proved the complete integral Euler table, including 2, old ℓ and the true ordinary endpoints, and the exact Z⊕2Z raw row image.
+- Used the actual T₃ correspondence, valence and Schaeffer's published characteristic-zero theorem to prescribe every exponent rationally while retaining all supersingular jets and original affine polar data; proved the precision-sized unavoidable loss for a uniform integral right inverse.
+- API reads recovered; comment 7475255902 registers R177/R178, the cusp correction, toric supplement and peer attribution. Native is offline again; continue the finite-ring integral obstruction and original nonvanishing.
