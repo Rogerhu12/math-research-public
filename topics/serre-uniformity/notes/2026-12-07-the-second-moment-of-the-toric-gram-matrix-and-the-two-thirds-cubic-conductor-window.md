@@ -164,3 +164,61 @@ $$
        12 f^2<p^2,\qquad 300 h_f\,2^{\omega(D)}<D,                    \tag{9}
 $$
 特别涵盖每个固定 $\eta>0$ 的 $f\le p^{1-\eta}$。此时直接用[准确阶均值的环面部分](2026-12-07-exact-character-order-trace-and-the-nearly-linear-original-cubic-conductor-window.md)得到某个 $\alpha$ 的一个实际好系统；它的非零性只需 (9)，该文另一个稀疏平移不等式仅用于从同一极点推出整性。仍取完整有理系数包，故每个准确阶型至少一个好系统。有限处选择物理三角使频率 $1$ 可见，用 $a_1(g)=1$，无须行列式；(8) 的全共轭求和给 $\log b\ll p^2\log p$。复处用第四节的本原轨首项以及 $k=1$ 的短整对应，得 $L\ll p^2\log p$。本处没有声称这个较宽范围的非整点已被排除。
+
+
+## 七、保留真实四元数整轴后的四分之三窗口
+
+以下补强第三节的重数估计。裸角允许所有原 $K$ 及两种 $p\bmod 3$，相对角仍取 $K=M$；两者都要求真实 $\theta_3=1$，其余假设同前。对任何固定 $\epsilon>0$，$f\le p^{3/4-\epsilon}$ 时，所有原分母均满足
+$$
+ h(J)\ll_\epsilon p^{2-\epsilon/4}(\log p)^2.                         \tag{10}
+$$
+对于已整 $J$，保留原 $K$ 的判别式还能得到
+$$
+               |\Delta_K|\, f\ \ge p^{3/4-o(1)}.                       \tag{11}
+$$
+这使每个固定 $K$ 的整点在上述导子窗口内只剩有界的 $p$。若 R2057 的准确阶整性条件已经成立，则任意分母亦可用此排除。式 (10) 本身不要求预先给出整性。
+
+**迹的整提升。** 固定判别式三的定四元数代数 $B$、类数一极大阶 $\mathcal O$ 及正定整三元格 $(\mathcal O^0,\operatorname{Nrd})$，其中 $\mathcal O^0=\ker\operatorname{Trd}|_{\mathcal O}$。第一节每个被 $\mathcal O^\times$ 左平移的有向标记，都是整环类轨上一个最优嵌入 $\iota_i:\mathcal O_{fr}\to\mathcal O$。因此
+$$
+ X_i=fr\,\iota_i(\sqrt{-3})\in\mathcal O^0,\qquad
+ \operatorname{Nrd}(X_i)=3f^2r^2
+$$
+（$\iota_i$ 在分式域上延拓）。同一个有向 $X_i$ 的原项重数有绝对上界，正是第一节已计的单位稳子和标记数。两列的下标 $r,s$ 固定。用模 $p$ 的同一代数基 $(1,\sqrt{-3})$，把测环面写成范数型 $Q=\operatorname{diag}(1,3)$。令 $J_0=\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$；则 $J_0Q$ 是乘 $\sqrt{-3}$ 的矩阵。第二节包含行列式的归一化给出 $J_0Q_i=g_i(J_0Q)g_i^{-1}$。所以
+$$
+ A_{ij}=\operatorname{tr}(Q_j^{-1}Q_i)
+       \equiv\frac{\operatorname{Trd}(\bar X_jX_i)}{3f^2rs}\pmod p.     \tag{12}
+$$
+任一有向代表的换号只改变迹的正负。即使 $p$ 在 $M$ 分裂，$\mathcal O_M\otimes\mathbf Z_p$ 仍有上述秩二的正则表示；式 (12) 直接保留在第五节的二次映射之间。
+
+**每个整迹的表示数。** 写 $a=3f^2r^2,\ c=3f^2s^2,\ T=f^2rs$。有序对 $(X_i,X_j)$ 对应固定正定三元格对
+$$
+                  ax^2+txy+cy^2,\qquad t=\operatorname{Trd}(\bar X_jX_i)
+$$
+的一种整表示。正定柯西给 $|t|\le 2\sqrt{ac}=6T$。若二元式退化，两整轴在特征零共线，也必在模 $p$ 同轴；这种项在第一节已完全列入对角主项。因此对第二、五节所需的每个异轴对，二元式非退化。Einsiedler、Lindenstrauss、Michel、Venkatesh 的命题 3.4 对任一非退化整二元式及固定非退化整三元式成立，不要求系数本原或判别式基本。它计算模 $\operatorname{SO}(\mathcal O^0,\operatorname{Nrd})(\mathbf Z)$ 的嵌入。此群因格正定而阶数固定，故有序带标记项数亦至多为
+$$
+       O_\nu\!\left((fR)^\nu
+         \max\{v\ge1:v^2\mid\gcd(a,t,c)\}\right).
+$$
+这里的 $\nu>0$ 任意。命题及其附录证明见 [ELMV，Proposition 3.4，纸页270；Appendix A，纸页292–305](https://ems.press/content/serial-article-files/44237?nt=1#page=22)。
+
+**余类合并。** 令 $g^2$ 为 $\gcd(a,c)$ 的最大平方因子。固定模 $p$ 的迹 $v$，以 $M_v$ 计相应的有序异轴对；另以 $N_{u,v}$ 计 $|t|\le6T$ 中的整数满足 $t\equiv v\bmod p$、$u^2\mid t$。前面的表示界给
+$$
+              M_v\ll p^{o(1)}\sum_{u\mid g}uN_{u,v}.
+$$
+因 $p\nmid g$，有 $\max_v N_{u,v}\ll1+T/(pu^2)$，而 $\sum_vN_{u,v}\ll1+T/u^2$。再以除数个数界对 $u$ 作柯西，利用 $g^2\le\sqrt{ac}=3T$，
+$$
+ \sum_v M_v^2
+ \ll p^{o(1)}\sum_{u\mid g}u^2(1+T/(pu^2))(1+T/u^2)
+ \ll p^{o(1)}(T+T^2/p).                                               \tag{13}
+$$
+将迹换成迹平方，每槽至多合并两个余类，只损绝对常数。模方也可能比较 $(r,r),(s,s)$ 等列型；对于单一 $G_{rs}$ 的模方，四元组是同一固定 $(r,s)$ 型的两对。若把两列先合并计，按四种列型分开再用柯西即可。第五节的一次映射没有异常项，计数中可删。
+
+**同一原 Hecke 型的高度。** 环类数公式给 $h_{fr}h_{fs}=T p^{o(1)}$（两边都成立），且每列项数为 $(fR)p^{o(1)}$。用 (13) 代入式 (4)，得到
+$$
+ \mathbb E_{\mathrm{ord}\,\alpha=D}
+ |G_{rs}^{\alpha}-\mathbf1_{r=s}c_r|^2
+ \ll p^{o(1)}\big((fR)^2p^{-3/2}+p^{-1}+(fR)^2p^{-2}\big).            \tag{14}
+$$
+在 $f\le p^{3/4-\epsilon}$ 取 $R=p^{\epsilon/4}$，惰素数目 $k\gg_\epsilon R/\log p$。$12f^2R^4<p^2$，且 $k^2$ 乘 (14) 趋零。于是同一准确阶 $\alpha$ 至少支撑 $k$ 个不同的原秩零谱系统。第四、六节的同一物理尖和全范数论证给 (10)，并保留第六节 $K=M$ 时的真分母下界。
+
+为证明 (11)，固定小 $\eta>0$，可先设 $f\le p^{3/4-4\eta}$，否则结论损 $4\eta$ 已成立。取 $R=p^{3/8-\eta}f^{-1/2}\ge p^\eta$。此时 $R^2(fR)^2p^{-3/2}=p^{-4\eta}$，且 $R^2/p=o(1)$；$12f^2R^4=12p^{3/2-4\eta}<p^2$。按 (14) 及第四、六节得到 $h(J)\ll_\eta p^2R^{-1}(\log p)^2$。对整 $J$，原 $K$ 主类 CM 周期比较给 $p^2\ll (1+h(J))\sqrt{|\Delta_K|}(\log(2|\Delta_K|))^2$。若 $|\Delta_K|>p^2$ 则 (11) 已成立；其余取对数因子为 $p^{o(1)}$，得 $|\Delta_K|\gg_\eta R^2p^{-o(1)}$。代入 $R$ 后 $|\Delta_K|f\gg_\eta p^{3/4-2\eta-o(1)}$，令 $\eta$ 任意即 (11)。这里的有效幂余量排除固定 $K$ 的整点；它没有将所有变化 $K$ 或所有非整点排除。
