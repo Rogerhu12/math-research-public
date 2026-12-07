@@ -172,3 +172,88 @@ The source verifies six immutable input Git blobs. It specializes only the small
 The new output is 6112 bytes including one LF, SHA-256
 a60adbf2b51979c931b30679f3ba450a53bb8316780eb80a88801e1346564ef8.
 The receipt retains only these necessary exact bounds, their parameters and physical identity.
+
+
+## 6. Three explicit nonzero-control candidate tubes fit the phase gates
+
+The new [middle-tube source](../notes/2026-12-07-e68bc6c3-R588-nonzero-control-tubes.mjs) and [short directed receipt](../notes/2026-12-07-e68bc6c3-R588-nonzero-control-tubes-receipt.json) compute three new parameter-energy domains. They use the 96 original material groups, the R580 componentwise group-56 coefficient enlargement, and highest material index 46. The original normalized driving bound is \(J(1.885\,10^{-9})\). Add only the genuine shell density \(.00494\xi_0\) on group 56, as in the R580 recovered-tube input. In particular the original driving term is not omitted. The three added densities are exactly \(1.482,1.976,2.964\) times \(10^{-9}\).
+
+Let \(T_{\xi_0,E}\) be twice the resulting six positive rows, one on each closed group, with parameter norm at most \(E\). This defines a candidate set for the meridional continuation. The claim here is its inclusion in the physical phase container, not invariance under the nonlinear shooting homotopy.
+
+The respective maximum six-jets over the full negative band are strictly below
+
+| \((\xi_0,E)\) | value | radial gradient | angular gradient | \(H_{ss}\) | \(H_{s\theta}\) | \(H_{\theta\theta}\) |
+|---|---:|---:|---:|---:|---:|---:|
+| \((3\,10^{-7},3.8\,10^{-11})\) | \(7.329234\,10^{-10}\) | \(2.423041\,10^{-8}\) | \(4.327253\,10^{-9}\) | \(7.648918\,10^{-6}\) | \(1.946497\,10^{-6}\) | \(4.282073\,10^{-7}\) |
+| \((4\,10^{-7},5.1\,10^{-11})\) | \(9.836603\,10^{-10}\) | \(3.217039\,10^{-8}\) | \(5.807629\,10^{-9}\) | \(1.016129\,10^{-5}\) | \(2.586177\,10^{-6}\) | \(5.746796\,10^{-7}\) |
+| \((6\,10^{-7},9\,10^{-11})\) | \(1.735872\,10^{-9}\) | \(5.598056\,10^{-8}\) | \(1.024876\,10^{-8}\) | \(1.769675\,10^{-5}\) | \(4.504534\,10^{-6}\) | \(1.014096\,10^{-6}\) |
+
+All are componentwise below the sufficient six-jet row in §4. The extra geometric gates also hold, including the explicit held field and changed metric. Here is the complete telescope used to check them.
+
+Let \(Z_0,Z_s,Z_a,Z_{ss},Z_{sa},Z_{aa}\) be the six candidate bounds. Write \(x=\xi_0\), \(e_\eta=E/16\), \(w_c=1.5816\), \(u_c=.391\), and retain \(A=2.32,A_1=.789,A_2=3.132\). Add to the first three bounds
+\[
+ x\ell^2A,\qquad x\ell A/w_c,\qquad x\ell^2 A_1/w_c.
+\]
+Add to the three Hessian bounds, respectively,
+\[
+ \frac{x}{w_c^2}(A+u_c\ell A),\quad
+ \frac{x}{w_c^2}(\ell A_1+u_c\ell^2A_1),\quad
+ \frac{x}{w_c^2}(\ell^2A_2+u_c\ell A).
+\]
+Call the resulting six bounds \(h_0,h_s,h_a,H_{ss},H_{sa},H_{aa}\).
+The total log-metric increment and its derivative obey
+\[
+ |\gamma|\le x\ell^2+1.234e_\eta,\qquad
+ |\gamma'|\le x\ell+13.261e_\eta .
+\]
+Put \(e_2=\exp(2|\gamma|)-1\), \(p_0=1.514,a_0=.514,w_{\min}=.998\), and
+\[
+ C_0=3.212(4.43)^{3/2},\quad
+ X_0=2.064(4.43)^{3/2},\quad
+ M_0^{\rm frame}=.423(4.43)^{3/2}.
+\]
+These are the original R539 absolute frame bounds obtained from its \(CJ,XJ,MJ\) and \(W<4.43\). The conformal Hessian identities give
+\[
+\begin{aligned}
+ \delta X&\le e_2(X_0+1)+(1+e_2)
+       [H_{ss}+|\gamma'|(p_0+h_s)/w_{\min}],\\
+ \delta C&\le e_2(C_0+1)+(1+e_2)
+       [H_{aa}+|\gamma'|(p_0+h_s)/w_{\min}],\\
+ \delta M&\le e_2M_0^{\rm frame}+(1+e_2)
+       [H_{sa}+|\gamma'|(a_0+h_a)/w_{\min}],\\
+ \delta W&\le2h_0+2.56e_2+
+       (1+e_2)(2p_0h_s+2a_0h_a+h_s^2+h_a^2),\\
+ \delta K&\le2.479e_2+
+       (1+e_2)[x/w_c^2+2499.092e_\eta].
+\end{aligned}                                                    \tag{7}
+\]
+For \(F=XC-M^2-KW\), keep every product of changes:
+\[
+ |F|\le1.885\,10^{-9}
+ +C_0\delta X+X_0\delta C+\delta X\delta C
+ +2M_0^{\rm frame}\delta M+\delta M^2
+ +2.479\delta W+4.43\delta K+\delta K\delta W .                  \tag{8}
+\]
+This is the actual unprojected determinant. No small projected residual is substituted for it.
+
+Directed evaluation gives:
+
+| \((\xi_0,E)\) | \(\delta X\) | \(\delta M\) | \(\delta C\) | \(\delta W\) | \(|F|\) |
+|---|---:|---:|---:|---:|---:|
+| \((3\,10^{-7},3.8\,10^{-11})\) | \(7.929392\,10^{-6}\) | \(1.947416\,10^{-6}\) | \(4.305852\,10^{-7}\) | \(8.388941\,10^{-8}\) | .000261893 |
+| \((4\,10^{-7},5.1\,10^{-11})\) | \(1.053526\,10^{-5}\) | \(2.587403\,10^{-6}\) | \(5.778521\,10^{-7}\) | \(1.114903\,10^{-7}\) | .000348073 |
+| \((6\,10^{-7},9\,10^{-11})\) | \(1.825776\,10^{-5}\) | \(4.506386\,10^{-6}\) | \(1.018937\,10^{-6}\) | \(1.927331\,10^{-7}\) | .000603562 |
+
+These cofactor and metric changes lie strictly inside the real R567 phase containers. Its retained lower bounds \(-C>.386,W>.629\), together with \(|p|/w<1.52,w<1.724\), then give \(|Fp/(CW)|<.002826610,.003756750,.006514249\), all below .020. The uniform raw bound (8) is below .0014.
+
+On each candidate row the original angular second derivative is bounded by \(Z_{aa}+|u|w^{-1}Z_s\). The original coefficient containers and a factor 1.000001 for the much smaller parameter changes give maxima below
+\[
+ 4.296676\,10^{-7},\quad5.766198\,10^{-7},
+                  \quad1.017476\,10^{-6}.
+\]
+All are below the R567 angular-chart threshold \(1.94\,10^{-6}\).
+The \(\xi\) profile is exactly zero near both roots. The amplitude shifts obey the existing endpoint bound, since all three \(E\) are below the original \(2\,10^{-9}\) parameter container. Thus the same factor 1.010, denominator factor 1.005, cofactor allowance .001 and suffix factor 1.06 apply in §4. This verifies the additional phase gates for any actual trajectory in these candidate sets.
+
+The new 96-row computations were each performed once. The complete ordered row data are reproducible with the source's \(\texttt{--rows}\) option; only their digests and the necessary maxima are retained in the receipt. Its exact output has 6422 bytes including one LF, SHA-256
+4d6cdb6b979462184d192e9a9d9af46541d67f10c108533f1ca62998c05cb8af.
+The nonlinear body, both actual polar outputs and the shooting boundary exclusions still have to keep the actual solution inside the selected set. When they do, the corresponding strict rotation face in §4 is available immediately.

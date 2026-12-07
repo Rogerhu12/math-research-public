@@ -136,3 +136,20 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 | 23:02:34.994840165 | global实际pull及双README，均同 | 243505bb36007b27308de60e33c912373d254c8e |
 
 | 2026-12-07T23:07:22.613650+00:00 | root R588拒推后立刻真实pull --rebase；双规同；HEAD 8425ad182222ee034f314102b6a22111ad030503 | 049d888ec26766e97eaa86803952b1886033805e |
+
+## 2026-12-07 23:02–23:24 实际读号续记
+
+均为实际git pull --rebase并查双README，根与课题blob均未变。特别注明本地rebase HEAD的两行不假设其远端号。
+
+| UTC | 执行者 | 实际HEAD或明确远端 |
+|---|---|---|
+| 23:02:04.030 | amplitude科学CI真实pull，双规同 | 8c4f5637b62b29b90e26c696bb73608d30412f06 |
+| 23:14:19.370598817 | global真实pull，双规同 | eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b |
+| 23:15:17.143448763 | amplitude真实pull，双规同 | 9a062c13517f1725cf58b1ceee52d0348a20d7bd |
+| 23:16:09.802493877 | matching真实pull，双规同 | ebfd0ff619f760198039cbbdc6ce04cf02c3cb07 |
+| 23:17:12.494355835 | amplitude拒推后真实rebase，双规同；remote8c267631dd5ecb94d5c53dfaef72a263ab396468；rebase HEAD | 088290ec1c8910279cec85c6e6383d389eb1bbc5 |
+| 23:17:41.189545 | matching真实pull，双规同 | f55318e3c4632a56bed67363223c6b6467fd797e |
+| 23:18:25.389543485 | amplitude拒推后真实pull，双规同；rebase后4b93229acf4f1267512b7cec0ccc9fd602089a17 | be3cb64dc71693e4a5ee15ac22ec583ff0912462 |
+| 23:22:38.790534611 | amplitude拒推后真实rebase，双规同；remotee83606d0b170e54cc8c023778439e8ca010c5a25；rebase HEAD | 19fa92eb155e2572f5400edb551feb2e7bf12139 |
+| 23:23:24.826063275 | global真实pull，双规同 | 19fa92eb155e2572f5400edb551feb2e7bf12139 |
+| 23:24:29.579887 | root原生真实pull --rebase，双规同 | 6694515be86c97c843a973d7958f19dbc4e32f37 |

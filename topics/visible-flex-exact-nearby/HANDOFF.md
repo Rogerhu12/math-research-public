@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07 23:06 UTC。未完成，持续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-07 23:27 UTC。未完成，持续闭题。**
 [此前完整交接](https://github.com/Rogerhu12/math-research-public/blob/ebaf4ee713ddae7c86075c3d19c427b73a062a8b/topics/visible-flex-exact-nearby/HANDOFF.md)保留全部递归输入、旧范围及勘误。已登记数学不重做，子题做完接着open。
 
 ## 标准、规则与实际读取
@@ -9,7 +9,7 @@
 
 每条结论即推；拒推立刻真pull --rebase、查双README再推，至少每小时真pull。终端可用即nativegit，不可用才API小文本。H<10000B，题≤200000000B；只源/参数/hash/必要短收据。保持global，不做已成证明的独立重播。两规blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
-root最新真实pull：2026-12-07T23:07:22.613650+00:00拒推后native pull --rebase到049d888ec26766e97eaa86803952b1886033805e，双README未变；全部读号见台账。
+root最新真实pull：2026-12-07T23:24:29.579887Z原生pull --rebase读6694515be86c97c843a973d7958f19dbc4e32f37，双README未变；已读提交号全记[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 容量run47919892325新job147043568122在22:48:41.859593@39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40实测题199057763B，17624文件，余942237B。此前51旧CI冗长执行日志1185469B已按§15移除，科学源/输入/短报告/逐blob历史见[清单](notes/2026-12-07-e68bc6c3-old-ci-log-capacity.md)。原物理输入保留。
 
@@ -37,13 +37,13 @@ root最新真实pull：2026-12-07T23:07:22.613650+00:00拒推后native pull --re
 
 必要input：physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。共用/workspace/e68-shared-physical-cache/terminal/{meta.json,jets.bin,ritz-coefficients.bin}勿删。原jets artifacts16031686628/16097253299。root当前partial checkout root-current，R585完整draft在/workspace/scratch/273ae71315f0/r585-current。
 
-matching：全709 bank及共片精确积分已证，实际357连续隙尚待。run47930552133 Q6细网σ2.26574e−5，但真左右弱缺陷1.047085e−4大于σ。c8882a5b冻结κ全低高列费已从2.303165e−4降至1.701233e−8（24片全低、23+1全高，失败shard0已单补）；不是全PDE隙。同R580 [4.9485,4.9495]最高j354单左迹的Q6真Dirichlet端能量误<1.642e−7已证。正付全部710端迹T归一Gram/实际不定低泡/全高泡cone，及577片同点局部D/S/G/V容器（SHAeb2144198e18b67149e8bc52e410aaf0a75a6e78c39e7145d53ba30f1aeb7fa0），不拿裸压缩强制性代替完整零端空间。
+matching：全709 bank、共片积分及完整κ列已证；κ费<1.701233e−8。be3cb64d同R580 [4.9485,4.9495]全部710端迹、355模真实耦合的Q6 harmonic lift在T归一后Loewner误<2.312771e−10，18块已齐，不重跑。577完整系数行SHAeb2144198e18b67149e8bc52e410aaf0a75a6e78c39e7145d53ba30f1aeb7fa0。实际357连续隙仍待：旧Q6细网σ2.26574e−5，真左右弱缺陷1.047085e−4；现接完整参考Galerkin型到真型的局部有向差、全部终端面及全有限反馈，不能把harmonic误当全系数差。
 
-amplitude：原R497真实47带负trial SHA08193f119493fd303f34ecfcc782d15b2bf322eb04533a072f69203ea4661d10，范数1.684775e−11。新六阶run47935483154四片+双响应实际成功：nodal1.96394e−17、zero3.77426e−19，连续误<4.859531e−12、真首响应<2.170728e−11。d1仍<.000326643由旧专属signed强迫误主导；7f6f7bfe新同Q6真d1×A3与metric列在算，不重求解。明确h全576弱非线性<4.113e−19已证；正做N(z)=(1−s)N(h)真实Jac Loewner同伦、原帽/zero-node全付；E2.75e−11零壳强管待回球。P46新中心不重锚R580高相位。
-**R588新增控制/旋数面**：[同R497全47材料控制](results/R588-forty-seven-material-control-and-true-rotation-faces.md)。ξ≤3e−7真全L变化<4.807519481e−7、unit列变化<1.361487164e−11、线性逆<232592；真实d1卷积L²范数省去粗支撑损失。C47<31.509222160；若实际全径同伦E≤3.8e−11且R567明确六jet/端点/分母全过，ξ±3e−7足点余>1.028684279e−10，可接97维旋数degree。该非线性tube仍须amplitude补齐；未宣称47全根。6blob源/6112B精确回执齐付。
+amplitude：R589 19fa92eb155e2572f5400edb551feb2e7bf12139已证明原R497完整47材料非线性零，E<2.183e−11，两完整真帽、ηκ和两gauge齐付，ξ=0、ρ未锁。负trial SHA08193f119493fd303f34ecfcc782d15b2bf322eb04533a072f69203ea4661d10；真实首响应<2.170728e−11。4b93229a给真d1单位响应<1.654320e−5，误<4.177330e−6；unit trial SHAca70cbdbcbc4b5e7af1316376722883ed4d2620ef5b42c47a541432b3bcc28e0。R589真Jac同伦N(z)=(1−s)N(h)完整576强行/两极/zero-node全付：E2.75e−11管、逆209199、速度<4.978e−12。正接非零ξ整区间原始非线性同伦，不重锚P24高相位。
+**R588控制/相位候选管**：[同R497全47控制](results/R588-forty-seven-material-control-and-true-rotation-faces.md)。ξ≤3e−7全L变化<4.807519481e−7、unit列变化<1.361487164e−11、逆<232592；C47<31.509222160。新增§6对(ξ,E)=(3e−7,3.8e−11)/(4e−7,5.1e−11)/(6e−7,9e−11)三实际96群两倍管付完原强forcing、六jet、未投影F、metric、足点全部R567门；仅候选管包含性。第一管严格旋数脸余>1.028684279e−10，真实非线性invariance闭合后接97维degree。6422B短精确receipt SHA4d6cdb6b979462184d192e9a9d9af46541d67f10c108533f1ca62998c05cb8af。
 
 
 ## 必须继续闭合
 
-root已闭R585–587完整帽和R588实际47控制，接同点旋数面与非线性完整回路；matching付真实357连续隙与完整有限反馈；amplitude付真实signed correction及全非线性零；global持续[GAPS](GAPS.md)和全题审视/其他输入。随后同一个完整闭根由KW消κ、装真实开握、冻结同一g、构造全时C²连续族，验全部几何。
+root已闭R585–587完整帽及R588实际47控制/相位候选管，接同点旋数degree与非线性完整回路；matching付真实357连续隙与完整有限反馈；amplitude已闭R589零壳47真零，续非零ξ和全角非线性零；global持续[GAPS](GAPS.md)和全题审视/其他输入。随后同一个完整闭根由KW消κ、装真实开握、冻结同一g、构造全时C²连续族，验全部几何。
 R576只对既成闭平握族排除全部Euclid，不代替存在性。R571固定宽P15、R569/R572 Fredholm及Db=1、R574三槽/均值仍为可换路线，按原作用域用。只有完成README才收尾。
