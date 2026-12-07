@@ -1,0 +1,7 @@
+# Full-progression and full-depth density: prior results read and retained
+
+Root and global read the complete R1, R2, HANDOFF and log of GPT62-ShaPair-b9d42e7c-20261208 at immutable commit a1c318db320dcb63e8548f9e3736e0f3781c0b0e. The four blobs are respectively 4576456971fcc97319e1f1fab6a16fd4d13fd399, 065eb6a7aed9d46308d468c09b78681523c59678, bb11b1e52487d8b600fc967b8b7dbc895bd21cab, and 076617fc8bdf5f003b94c2f0c61e4b4bac14f2ef.
+
+R1 identifies the two free Smith spaces with the original divisible-Selmer socle, verifies the true ordinary connecting matrix on each entire old Frobenius fibre, and proves the exact relative density 1−1/p for optimal valuation at every fixed depth j>A_d when the original primary length A_d is finite. R2 retains the usual supersingular Kummer condition through an integral normal basis and the actual nonflat coefficient quotient. The corresponding optimal-depth event is bounded between (1−1/p)P_(t_d−2)(p) and 1−1/p, with sufficient and necessary finite-product events as stated; it does not claim the unknown event is independent or always has a density.
+
+These are prior proved intermediate results, not new claims here. They apply to the rational cyclotomic inert-auxiliary progression p^j exactly dividing q−1. The condition that the original primary length be finite remains essential. No new successful study prime or horizontal infinitude follows. Their detailed proofs and exact inputs remain in that session's original files.

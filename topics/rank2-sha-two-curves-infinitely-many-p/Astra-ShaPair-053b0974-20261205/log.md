@@ -786,3 +786,9 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核ecd7；5处Euler单位条件、真Q范数、旧局部adjoint、双处Tam及period比均保，BF Cor8原文全statement/proof亲读并映到两实际augmentation。
 - 原E_d正因子已进入同线等式，但nonalignment是假设，μ/k0整性未付，不把新donor unit移作原c_p非零；两目标继续open。
 - R57第五eef5240a9ee297f5fc2719b755ceb46a83da9c1a十文件immutable/native exact，#85 7494185115逐字回读；只读回执的展示截断由immutable H/source全文逐hash恢复，无仓库内容损失。
+
+## 2026-12-07 20:10 UTC — one integral coordinate for all actual mixed directions
+- root/global全文核d0b6409：真实donor两重导数、共同Cheb、p-saturated norm kernels、Gorenstein socle与各GZ/KL轨道给M=RV1及唯一整F；所有斜是其真实specializations。
+- R62 whole-order、R64任意深whole-primary桥皆找到完整旧proof并明确归先，不新登记；未知F的原aug，仍无原成功p，继续双端同时高深实际格。
+- b9d42e7c R1/R2/H/log完整归先；R57第六03e66057247926cdb1b5ebf1ec85c56fb63c6e12八文件exact/#85 7494406353逐字回读。API20:05限流退避，私pull timeout/signal9均未计成功，待恢复补实。
+- 20:25:19/20:25:20两库actual sparse partial clone/pull恢复、三README同且clean；私小时超5分7秒如实记。已补实故未发送待准备runner请求。
