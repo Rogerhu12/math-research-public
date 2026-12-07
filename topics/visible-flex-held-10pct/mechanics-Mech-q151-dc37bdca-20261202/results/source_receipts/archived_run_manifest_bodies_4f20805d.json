@@ -9437,6 +9437,14 @@
       "producer_script": "read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.py"
     },
     {
+      "path": "results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/run.json",
+      "bytes": 5795,
+      "sha256": "8014c8f3501a38c00e68d800618971a1d40163cc1bcd26ec6dd07bb8626d54d7",
+      "git_blob": "3eef46ce5db75943e8c9b35b702f75f29ae993b6",
+      "source_commit": "69f54e780ecb49f9a7e81bb855002f51dddb27cb",
+      "producer_script": "contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d.py"
+    },
+    {
       "path": "results/runs/47785237853/extension-1-read-H080-soft-free270-3023-current-material-sources-after-tile-2752/run.json",
       "bytes": 2153,
       "sha256": "178e8cdf90b03b977bb43868a5553dcd71b995bedb04da527b4667791524eed9",
