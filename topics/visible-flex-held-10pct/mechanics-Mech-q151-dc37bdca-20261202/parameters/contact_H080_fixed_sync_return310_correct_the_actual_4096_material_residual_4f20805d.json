@@ -1,0 +1,30 @@
+{
+  "plan_path": "parameters/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.json",
+  "original_plan": [
+    "parameters/contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.json",
+    "38132d5c21c22d4757d064a5302fa8a081922ae955d2330f2ed39513e78b4517"
+  ],
+  "operators": [
+    [
+      "scripts/contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.py",
+      "3ad1f7d7c222769200ee09b6029d4ea2b36a50ff677a89aa17c27e457879b08b"
+    ],
+    [
+      "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+    ]
+  ],
+  "archive": {
+    "run_id": 47704104686,
+    "job_id": 146254628403,
+    "source_commit": "eda957b463aaff3155c62493f1f2705788ab1ff6",
+    "archive_id": 16017208690,
+    "archive_name": "q151-extension-47704104686-1-contact-H080-sync-return310-two-sources-at-actual-3599-field",
+    "archive_bytes": 96027,
+    "archive_sha256": "37b7daf60c4818520165e598da62826e84762447d7466e8b18c705333b336e0e"
+  },
+  "report_sha256": "eb4e1e81b1529e7c51c043ac55d4e128073febb6ab78764cfeb77f0568cc5d58",
+  "endpoint": "25c9d34dfbe27b702871f0abce1b62aafcc749b7dbdf1c082bcee959f5218d15",
+  "operator": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+  "x": "e8f02862fcae450032435d687302888d224ef31071c7a3260081944619c43410"
+}

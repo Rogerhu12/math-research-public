@@ -1,0 +1,22 @@
+{
+  "name": "H080-fixed-sync-return310-correct-actual-4096-force-and-compare-final-sources",
+  "script": "contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.json",
+    "--plan-sha256",
+    "e75361470f647cd504ac65fd9d3933f32aab92191897481ebb23fcf6f925bad3",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
