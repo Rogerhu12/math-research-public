@@ -144,3 +144,5 @@
 - [Two short-phase material-pair windows, their complete-surface geodesic obstructions, and a released pair with continuous rolling contact](results/R940-two-independent-cap-marks-open-a-macroscopic-short-phase-window-on-the-certified-Enneper-sphere.md)
 
 - [The entire first shoulder crosses the weak characteristic domain and admits a flat conical exit](results/R940-the-first-saddle-shoulder-of-a-thick-circular-seat-has-a-quantitative-characteristic-range-and-the-full-changed-arc-develops-through-the-weak-wavefront.md).
+
+- [原生 Enneper 初帽的全笛卡尔首速与八个完整物形](results/R940-the-entire-certified-native-Enneper-cap-has-a-real-Cartesian-first-velocity-and-eight-physical-extensions-but-the-complete-metric-fails.md)。独立站中的初速三应变峰为 10.39618，末态共同度量误差峰为 6.0632；此固定初形拟合已退役。
