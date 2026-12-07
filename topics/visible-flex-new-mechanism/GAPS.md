@@ -8,7 +8,11 @@
 
 保持该平柱、直径和 reach 时，上下半帽各自都需正的总负曲率，且对误差趋零的注册弧移有统一正下界。取极限后把单帽镜倍合，若其负曲率消失，凸双帽刚性会迫非对称的真腰弧移成为空间刚动。下界目前未数值化；胡氏闭例给一般光滑、混合曲率、非空间旋转的内禀圆作用，但未给本腰线和厚度。[每侧半帽的负曲率与文献适用范围](results/R940-each-half-of-a-thick-sphere-carrying-the-registered-racetrack-shift-must-pay-positive-total-negative-curvature.md)。固定的非相似空间 Möbius 变换也不能放大一个精确闭弯曲而同时保留前后各自的共同度量；这项限制不涉及球材料的共形坐标。[保径闭面刚性](results/R940-a-fixed-nonsimilarity-Mobius-transformation-cannot-preserve-common-metrics-on-a-nonrigid-closed-bending.md)
 
-16 步末物已独立完成上下两整盘的全局物形下降。两个实调和量与合并面积伴随产生一个完整法载荷。新的四次真实形变将联合离散缺陷 $.00334708058$ 降到 $.00334212826$，540930 个站的几何铅笔与全部 1081856 面均过。若某极小形的每个半盘都包含可自由双向变化的外在全脐正曲率开区和非等温曲率线开区，则同一应力的平衡已迫全部缺陷为零。当前硬梭帽不满足这个自由开区前提，有限元的有限下降也未证明全域真误差趋零。[全局法载荷、驻点判据与真实四步](results/R940-two-global-adjoint-potentials-give-the-full-physical-shape-pressure-and-a-zero-defect-stationarity-criterion.md)
+16 步末物的两整盘谐和解与全域面积伴随已经给出四次经过全部几何站检查的真实下降，联合离散值由 $.00334708058$ 降到 $.00334212826$。512 边界自由度属于两套 256 点多边形圆迹，能量实算以面积 $3.14127725093$ 归一。真实圆迹与连续六迹仍须独立验证。[四个全物步及压力公式](results/R940-two-global-adjoint-potentials-give-the-full-physical-shape-pressure-and-a-zero-defect-stationarity-criterion.md)
+
+新的全局充分条件只需保护两个极点的物理二阶迹。若其胶囊管及直径铅笔有严格余量并允许极邻域真实双向改形，每半球的半转固定极点使其谐和像为零。若达到真实 $C^2$ 局部极小，紧支高频二变分迫自由区的内应力半正定，势的零角均值与解析延拓遂同时消去全部面积矩和 Hopf 差。穿孔极盘已提供所需整圈。这个结论也能在非集中的近极小列取极限；辅助曲率预算的活跃性和极邻域余量能否一致仍是实际缺口。对于一般全时补盘/整环面，共享的一个可动开片与时均零势即可推出相应的共同度量。现有有限控制与原固定梭帽尚不具备全部局部试变。[全域二变分、极点与时间族的精确量词](results/R940-second-variation-on-one-free-concentric-annulus-forces-zero-entire-disk-defect-at-a-genuine-local-minimum.md)
+
+有向全域误差也有可执行的判据。在统一正则性下，完整圆盘面积密度与其圆平均的相对熵控制全谱一致误差；硬肩 Fourier 展开以真实能量超额把面片座上的注册精确修回。通量—原变量能隙能核验一次连续物形功的符号，须支付真实曲面/圆迹/通量误差。[全部频率、真实面片座和极坐标正则性](results/R940-the-entire-disk-entropy-controls-the-uniform-metric-and-the-harmonic-registration-can-be-made-exact-on-the-moving-seat.md) · [完整物理盘的通量误差界](results/R940-a-physical-Dirichlet-flux-gap-can-validate-one-signed-complete-disk-shape-step.md)
 
 固定旋转密度的另一坐标消元已有 [R930 的全局 Killing 势](results/R930-a-global-scalar-Killing-potential-and-an-exactly-periodic-material-action.md)：在实际诱导度量上解无迹 Hessian 为零，真开柱归一生成元及周期，物理形导后内层对势线性，Lie 导数的上确界控制全时畸变。该定理与算法能移到新球的整自由区；R925 旧输入的误差及厚度不迁移。[邻题的实际势函数与流复核程序](../visible-flex-larger-amplitude/computations/c9e73f4a_hamiltonian_world.py)
 
