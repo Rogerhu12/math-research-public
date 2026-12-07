@@ -396,3 +396,7 @@ H8软同步90°的`contact_H080_soft_sync90_correct_two_springs_from_complete_po
 两握持作业复用原 `contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py` 和 `contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d.py`。新登记分别绑定第300档的16、22个受理控制和原80°、110°未完场；实际材料梯度、原矩阵及身份逐项校验。原窗口末索引分别16、24。所有参数及SHA见[314登记](results/source_receipts/public_batch_314_launch_sources_4f20805d.json)。
 
 `node scripts/receive_sixteen_grip_load_bounds_with_actual_599_controls_4f20805d.mjs .` 从596表和第313批三案原文逐字复现599表，仅H8固定自由的两开力峰提高；三矩全表峰不变。
+
+### 第315批原件回读
+
+按[315来源](results/source_receipts/public_batch_315_launch_sources_4f20805d.json)的两个作业调用脚本；30°读者验证原档及各截面/积分块，只输出实际井端或原停止游标，同厚井鞍净垒保持空值。R94读者原样保存rules.json，再隔离执行已完成普通票的全文引用审计；任何未核路径均阻止认定可删。两作业不新增物理计算。

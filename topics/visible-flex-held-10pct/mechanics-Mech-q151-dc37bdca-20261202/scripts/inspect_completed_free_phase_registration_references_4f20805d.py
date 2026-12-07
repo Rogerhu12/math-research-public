@@ -11,7 +11,7 @@ STEM = 'inspect_completed_free_phase_registration_references_4f20805d'
 PARAMETER_SHA = 'c811fb44ff877c088411897bc854df535ccc20cc57ec75dc816c113403a56fb8'
 
 
-def check(out):
+def check(out, stem=STEM, expected_sha=PARAMETER_SHA, publication=False):
     task = Path(__file__).resolve().parent.parent
     root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
     prefix = task.relative_to(root).as_posix() + "/"
@@ -42,27 +42,54 @@ def check(out):
                 raise ValueError("Incomplete Git object: " + name)
             return raw
 
-        registered = prefix + "parameters/" + STEM + ".json"
+        registered = prefix + "parameters/" + stem + ".json"
         settings = read(registered, "100644")
-        if sha(settings) != PARAMETER_SHA:
+        if sha(settings) != expected_sha:
             raise ValueError("Different completed registration audit plan")
         plan = json.loads(settings)
-        if plan['schema'] != 'q151-completed-free-phase-reference-check-v1' or len(plan['candidates']) != 12:
-            raise ValueError('Different set of completed registrations')
-        records = plan['candidates']
-        candidates, bad = {}, {}
-        for item in records:
-            rel = item['path']
-            name = prefix + rel
-            expected = ('100644', item['git_blob'], item['bytes'])
-            if (Path(rel).name not in ('source.json', 'original_fixed_curve_fields.json') or
-                    not rel.startswith('results/runs/') or not 0 < item['bytes'] < LIMIT or
-                    Path(rel).is_absolute() or '..' in Path(rel).parts or name in candidates):
-                raise ValueError('Different or duplicate input path ' + rel)
-            if files.get(name) != expected or sha(read(name, '100644')) != item['sha256']:
-                bad[rel] = 'Different original working-tree object'
-                continue
-            candidates[name] = item['git_blob']
+        if publication:
+            if plan['schema'] != 'q151-completed-synchronized-publication-reference-check-v1':
+                raise ValueError('Different completed publication request')
+            selected = set(plan['prefixes'])
+            if len(selected) != plan['completed_job_count'] or any(len(v) != 12 for v in selected):
+                raise ValueError('Different publication identities')
+            records, candidates, bad, identities = [], {}, {}, []
+            for path, (mode, oid, size) in files.items():
+                if (not path.startswith(prefix+'results/runs/') or not path.endswith('/source_manifest_merge_4f20805d.json')
+                        or oid[:12] not in selected):
+                    continue
+                if mode != '100644' or size != 717:
+                    raise ValueError('Changed completed transaction')
+                rel = path[len(prefix):]
+                body = read(path, '100644')
+                transaction = json.loads(body)
+                if (transaction['publication'] != 'synchronized' or transaction['added_keys'] or
+                        transaction['retained_different_keys'] or transaction['deferred_receipts'] or
+                        transaction['original_manifest_sha256'] != transaction['result_manifest_sha256']):
+                    raise ValueError('Changed publication result')
+                candidates[path] = oid
+                records.append({'path':rel, 'git_blob':oid})
+                identities.append(rel+' '+oid+' '+sha(body))
+            if (len(records) != len(selected) or
+                    sha(('\n'.join(sorted(identities))+'\n').encode()) != plan['identities_sha256']):
+                raise ValueError('Different completed transaction membership')
+        else:
+            if plan['schema'] != 'q151-completed-free-phase-reference-check-v1' or len(plan['candidates']) != 12:
+                raise ValueError('Different set of completed registrations')
+            records = plan['candidates']
+            candidates, bad = {}, {}
+            for item in records:
+                rel = item['path']
+                name = prefix + rel
+                expected = ('100644', item['git_blob'], item['bytes'])
+                if (Path(rel).name not in ('source.json', 'original_fixed_curve_fields.json') or
+                        not rel.startswith('results/runs/') or not 0 < item['bytes'] < LIMIT or
+                        Path(rel).is_absolute() or '..' in Path(rel).parts or name in candidates):
+                    raise ValueError('Different or duplicate input path ' + rel)
+                if files.get(name) != expected or sha(read(name, '100644')) != item['sha256']:
+                    bad[rel] = 'Different original working-tree object'
+                    continue
+                candidates[name] = item['git_blob']
 
         unread = []
         links = {}
@@ -141,16 +168,25 @@ def check(out):
             rel = candidate['path']
             rows.append({'path': rel, 'git_blob': candidate['git_blob'], 'identity_verified': rel not in bad,
                          'reference_paths': sorted(hits.get(prefix + rel, ()))})
-        report = dict(git_head=head, project_tree=tree_hash, parameter_sha256=PARAMETER_SHA,
+        report = dict(git_head=head, project_tree=tree_hash, parameter_sha256=expected_sha,
                       checked_scope=[prefix, 'README.md', topic], inspected_markdown=documents,
                       inspected_relative_git_links=len(links), candidates=rows, changed_or_unverified=bad,
                       unread_paths=sorted(set(unread)), complete=not unread and not bad,
                       new_equilibria=0, new_integrations=0)
+        output_name = 'free_phase_registration_reference_check.json'
+        if publication:
+            output_name = 'completed_publication_reference_check.json'
+            report.pop('candidates')
+            report['checked_count'] = len(rows)
+            report['reference_hits'] = {rel[len(prefix):]: sorted(refs) for rel, refs in hits.items()}
+            verified = [r['git_blob'] for r in rows if not r['reference_paths'] and r['identity_verified']]
+            report['unlinked_count'] = len(verified)
+            report['unlinked_oids_sha256'] = sha(('\n'.join(sorted(verified))+'\n').encode())
         payload = (json.dumps(report, separators=(',', ':'), allow_nan=False) + '\n').encode()
         if len(payload) >= LIMIT:
             raise ValueError('Reference report exceeds small document limit')
         Path(out).mkdir(exist_ok=True, parents=True)
-        (Path(out) / 'free_phase_registration_reference_check.json').write_bytes(payload)
+        (Path(out) / output_name).write_bytes(payload)
     finally:
         proc.stdin.close()
         proc.stdout.close()

@@ -29,6 +29,15 @@ def main(args):
                      'Different original rules record')
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / 'rules.json').write_bytes(body)
+    if plan.get('round') == 94:
+        try:
+            from inspect_completed_free_phase_registration_references_4f20805d import check
+            check(args.out, 'inspect_completed_unchanged_publication_receipts_4f20805d',
+                  '4db4623752b85c665372d8a6562cd4de41fa47e8cd3215792cf3ca089ae91bd2', publication=True)
+        except Exception as exc:
+            failure = {'complete': False, 'error_type': type(exc).__name__, 'reason': str(exc)[:1000]}
+            (args.out / 'completed_publication_reference_check.json').write_text(json.dumps(failure)+'\n')
+
 
 
 if __name__ == '__main__':

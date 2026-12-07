@@ -1,0 +1,93 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 315,
+  "sources": [
+    {
+      "path": "scripts/read_a30_K81_M13_minimum_after_resuming_its_second_material_section_4f20805d.py",
+      "bytes": 8327,
+      "sha256": "f4e8f0aa33d6a0eba68240b3a68f835f15af0e86ac291100a3fe14ca237da72e",
+      "git_blob": "71c3f37c965f58151d0635265877796436fb95e7",
+      "ref": "e60f4a1d1290692c5b35bd2e12b9731fb4535b5e"
+    },
+    {
+      "path": "parameters/read_a30_K81_M13_minimum_after_resuming_its_second_material_section_4f20805d.json",
+      "bytes": 1025,
+      "sha256": "0500590282420ce10d977dd2c1784870d51efaedaaa850a6ff0ffddcbd93335f",
+      "git_blob": "2438dbd621a21320403e432356213bc03ebadce9",
+      "ref": "e60f4a1d1290692c5b35bd2e12b9731fb4535b5e"
+    },
+    {
+      "path": "parameters/read_a30_K81_M13_minimum_after_resuming_its_second_material_section_4f20805d_job.json",
+      "bytes": 465,
+      "sha256": "76aa13e05c429a1f524e0b4ec472cc08245f5934e98f638fc662e5eb990cd614",
+      "git_blob": "52a809e7ca2354b4b505b03e15b18c5867ebddfa",
+      "ref": "e60f4a1d1290692c5b35bd2e12b9731fb4535b5e"
+    },
+    {
+      "path": "parameters/read_original_round94_rules_pull_record_from_completed_archive_4f20805d.json",
+      "bytes": 389,
+      "sha256": "ddc199fe51119ec2def40237f1d4f3a7fb4b9f2ef3a7ed7889085dc6f8e81d37",
+      "git_blob": "b086e5425ca0f729274a8c5f2865f3700a18eea5",
+      "ref": "9b4b2da0f94a6ca39bf24039a234e396b8604b32"
+    },
+    {
+      "path": "parameters/read_original_round94_rules_pull_record_from_completed_archive_4f20805d_job.json",
+      "bytes": 430,
+      "sha256": "9599754002511024369436786205dd98ab4877a8ab4be6b9c702878e1b286938",
+      "git_blob": "4db7db27a03cd12f6f7be3f976828a7ac775d47a",
+      "ref": "9b4b2da0f94a6ca39bf24039a234e396b8604b32"
+    },
+    {
+      "path": "scripts/inspect_completed_free_phase_registration_references_4f20805d.py",
+      "bytes": 10484,
+      "sha256": "20e4989b3934f42384cee52037f3f8f6e4ef5366c39dc913f64599d2f9cdac9b",
+      "git_blob": "7ef195df7e5bccd7ef758509397e3713fc73bf00",
+      "ref": "4706a56350c898ed9a39dba15579a21daf0f4cc4"
+    },
+    {
+      "path": "scripts/read_original_rules_pull_record_from_completed_archive_4f20805d.py",
+      "bytes": 2492,
+      "sha256": "89b1f697c2df01b704904d6567a5d83958107151c66e673553bbe0cb5ca7211c",
+      "git_blob": "2bb6eb0d017f0ea0fb117c88cc8d25a4b8e388e5",
+      "ref": "4706a56350c898ed9a39dba15579a21daf0f4cc4"
+    },
+    {
+      "path": "parameters/inspect_completed_unchanged_publication_receipts_4f20805d.json",
+      "bytes": 1877,
+      "sha256": "4db4623752b85c665372d8a6562cd4de41fa47e8cd3215792cf3ca089ae91bd2",
+      "git_blob": "6e73ff9e588577a8872bc3b13bce2e0c032aa5e1",
+      "ref": "4706a56350c898ed9a39dba15579a21daf0f4cc4"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "sha256": "dec3cca9a358a0880db08c3c32085b029c3ef70d919af7da6f0f3b6484bd57d2"
+  },
+  "actual_completed_archives": [
+    {
+      "run_id": 47714984157,
+      "job_id": 146289077005,
+      "source_commit": "38978f632d3f3aea9152fd4a1dc0b4b10e97012d",
+      "archive_id": 16022197298,
+      "archive_bytes": 2562204615,
+      "archive_sha256": "40ceda040b27ef3970eaf39abc0cfab8cb85ecc429fafaff987100979fb17765",
+      "archive_name": "q151-extension-47714984157-1-a30-K81-M13-minimum-from-224-G3-blocks-at-second-section"
+    },
+    {
+      "run_id": 47601112973,
+      "job_id": 146346691688,
+      "source_commit": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+      "archive_id": 16023130750,
+      "archive_name": "q151-extension-47601112973-43-rules-refresh",
+      "archive_bytes": 3223,
+      "archive_sha256": "0128eb09c2908c89bb506f19199b5bbce0af24187aab7adc71ba6bd3f175b1f8"
+    }
+  ],
+  "acceptance": {
+    "new_integrations": 0,
+    "new_equilibria": 0,
+    "minimum": "Receive the original measured status; leave accepted_minimum null if no independently accepted minimum is present.",
+    "pair": "No saddle is received by this reader; accepted_pair remains null.",
+    "references": "Audit only. Retain every changed, referenced, unread, or otherwise unverified candidate. No deletion is performed by the worker."
+  }
+}

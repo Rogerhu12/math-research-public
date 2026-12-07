@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "314: read the completed finite released 60-degree saddle; resume only the actual H080 fixed/free 80-degree candidate and H060 fixed/free 110-120-degree window from the measured 75- and 105-degree predecessors.",
+  "purpose": "315: read the completed 30-degree M13 minimum and its measured material sources; recover the original round94 two-repository pull record and audit references to 108 completed unchanged publication receipts. No new equilibria or integrations.",
   "jobs": [
     {
-      "name": "read-a60-M11-finite-free-chord-saddle-and-compare-its-measured-well",
-      "script": "read_a60_M11_actual_finite_free_chord_saddle_and_same_thickness_pair_4f20805d.py",
+      "name": "read-a30-K81-M13-measured-minimum-and-its-two-material-sources",
+      "script": "read_a30_K81_M13_minimum_after_resuming_its_second_material_section_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_a60_M11_actual_finite_free_chord_saddle_and_same_thickness_pair_4f20805d.json",
-        "--plan-sha256",
-        "b4874f8c9fdf494f3b5b756328b86743819bc811e01a0e3ba658e9ceab346e1a",
+        "--request",
+        "{task}/parameters/read_a30_K81_M13_minimum_after_resuming_its_second_material_section_4f20805d.json",
+        "--request-sha",
+        "0500590282420ce10d977dd2c1784870d51efaedaaa850a6ff0ffddcbd93335f",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,62 +17,18 @@
       ]
     },
     {
-      "name": "contact-H080-fixed-free-actual-80-after-the-measured-75",
-      "script": "contact_H080_fixed_free_actual_75_candidate_and_80_degree_window_4f20805d.py",
-      "args": [
-        "--registration",
-        "{task}/parameters/contact_H080_fixed_free_natural_A_phase633_4f20805d.json",
-        "--registration-sha256",
-        "8414f8dc490ee3c7989962b4d8ec180ab3e7d2dbe2efc78cc4ac45bf9529085f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--through-index",
-        "144",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H080_fixed_free_80_from_its_measured_75_and_current_80_field_4f20805d.json",
-        "--resume-sha256",
-        "605e2c1612b5d56e1982b0881a4da48870ebe0b9b7dfdd331deb15c9c75f634e"
-      ]
-    },
-    {
+      "name": "read-original-round94-two-repository-pull-record",
+      "script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
+        "{task}/parameters/read_original_round94_rules_pull_record_from_completed_archive_4f20805d.json",
         "--plan-sha256",
-        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
-        "--cache",
-        "{cache}",
+        "ddc199fe51119ec2def40237f1d4f3a7fb4b9f2ef3a7ed7889085dc6f8e81d37",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--through-index",
-        "24",
-        "--release-action",
-        "register",
-        "--kernel-cache-mib",
-        "-1",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--resume",
-        "{task}/parameters/contact_H060_fixed_free_4131_from_actual_105_and_pending_110_to_120_4f20805d.json",
-        "--resume-sha256",
-        "1cc69416a692edbdcafe49684da7b8c1cf9e102dc14f70901fec9d31c651d2af"
-      ],
-      "name": "contact-H060-fixed-free-measured-105-continue-110-through-120",
-      "script": "contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d.py"
+        "{out}"
+      ]
     }
   ]
 }
