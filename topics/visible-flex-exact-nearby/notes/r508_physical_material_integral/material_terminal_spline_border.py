@@ -82,13 +82,13 @@ def row_stream(path):
             yield data[0],data[1],data[-1],coef
 
 
-def coefficients(b,f):
+def coefficients(b,f,first_mode=97,last_mode=355):
     out=[];transform=0.
     for z in f.a:
         c=Ball(np.broadcast_to(z.c,(b.n,)),0.)
-        values=b.fft(c,354,0)
+        values=b.fft(c,last_mode-1,0)
         out.append(values.c.astype('<f8',copy=False))
-        radii=np.broadcast_to(values.r,values.c.shape)[97:355]
+        radii=np.broadcast_to(values.r,values.c.shape)[first_mode:last_mode]
         transform+=(2*len(radii))**.5*float(np.max(radii))
     point=float(np.max(f.e+sum(x.r for x in f.a)))*(1+32*EPS)
     # Parseval for the pointwise time-model error. The directed FFT radius
@@ -105,7 +105,9 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('input',type=Path);p.add_argument('previous',type=Path)
     p.add_argument('out',type=Path);p.add_argument('--goal',type=float,default=3e-7)
+    p.add_argument('--part',choices=('low','high'),default='high')
     args=p.parse_args(); area=args.input;basis=Basis(4096)
+    first_mode,last_mode=(0,97) if args.part=='low' else (97,355)
     field=PhysicalField(Scalar(area/'meta.json',area/'jets.bin'),basis)
     frozen=SplineBorder(basis,Path(__file__).parent.parent/'2026-12-06-e68bc6c3-R487-scalar-harmonic-coordinate-checkpoint.json')
     clock=[json.loads(x) for x in (area/'all-clock.ndjson').read_text().splitlines()]
@@ -117,17 +119,17 @@ if __name__=='__main__':
         last=r;peak=max(peak,e);square+=(r-l)*e*e;width+=r-l
         F.write(struct.pack('<3d',l,r,e))
         for x in C:
-            c=x[97:355];F.write(struct.pack('<H',len(c)));F.write(c.tobytes())
+            c=x[first_mode:last_mode];F.write(struct.pack('<H',len(c)));F.write(c.tobytes())
     def visit(row,l,r,k):
         global new,splits
-        e,c=coefficients(basis,geometry(field,row,l,r)*frozen.model(l,r))
+        e,c=coefficients(basis,geometry(field,row,l,r)*frozen.model(l,r),first_mode,last_mode)
         if e>args.goal and k<10:
             x=(l+r)/2
             if l<x<r:
                 splits+=1;visit(row,l,x,k+1);visit(row,x,r,k+1);return
         write(l,r,e,c);new+=1
     with args.out.open('wb') as F:
-        F.write(b'KWB09701')
+        F.write(b'KWB09701' if first_mode else b'KWB00001')
         for l,r,e,c in row_stream(args.previous):
             if e<=args.goal:
                 write(l,r,e,c);kept+=1;continue
@@ -137,4 +139,5 @@ if __name__=='__main__':
             edges=np.r_[l,cuts,r]
             for a,b in zip(edges,edges[1:]):visit(row,a,b,0)
     print(json.dumps(dict(unchanged=kept,refined=new,splits=splits,upper=peak,
-        start=first,end=last,duration=width,highDualSquare=square*(1+1e-7)/(1+9*97**2))))
+        start=first,end=last,duration=width,firstMode=first_mode,lastMode=last_mode-1,
+        highDualSquare=square*(1+1e-7)/(1+9*first_mode**2))))

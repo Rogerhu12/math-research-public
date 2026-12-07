@@ -1,4 +1,4 @@
-name: Sharpen the frozen border above physical mode 96
+name: Sharpen the frozen border in physical modes 0 through 96
 on:
   push:
     paths: ['.github/workflows/exact-nearby-e68-frozen-border-cubics.yml']
@@ -62,12 +62,12 @@ jobs:
           echo 'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b  meta.json' | sha256sum -c -
           (cd "$RUNNER_TEMP/original" && sha256sum -c hashes.txt)
           mkdir "$RUNNER_TEMP/derived"
-          python "$RUNNER_TEMP/science/r508_physical_material_integral/material_terminal_spline_border.py" . "$RUNNER_TEMP/original/rows.bin" "$RUNNER_TEMP/derived/border.bin" | tee "$RUNNER_TEMP/derived/summary.json"
+          python "$RUNNER_TEMP/science/r508_physical_material_integral/material_terminal_spline_border.py" . "$RUNNER_TEMP/original/rows.bin" "$RUNNER_TEMP/derived/border.bin" --part low --goal 3e-8 | tee "$RUNNER_TEMP/derived/summary.json"
           cd "$RUNNER_TEMP/derived"
           sha256sum border.bin summary.json > hashes.txt
           cat hashes.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spline-border-${{ matrix.shard }}-${{ github.run_id }}
+          name: spline-low-border-${{ matrix.shard }}-${{ github.run_id }}
           path: ${{ runner.temp }}/derived
           retention-days: 1
