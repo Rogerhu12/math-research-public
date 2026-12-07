@@ -1,0 +1,12 @@
+{
+  "source_script": "scripts/r940_certify_all_possible_zero_points_of_the_frozen_physical_skin_by_exact_integer_dual_bounds.py",
+  "source_git_blob": "cddbf411a3e6c066488d64febf17c13bd3176682",
+  "dependency_blobs": {
+    "scripts/r940_certify_all_wells_level_cubes_using_exact_integer_nearest_sites_and_feasible_probability_vectors.cpp": "b0e54db631de9e7105d837f7f17cfc64f366f34b",
+    "scripts/r940_mesh_the_actual_closed_wells_body_and_evaluate_its_piecewise_quadratic_primal_and_dual.cpp": "1a6a98a9fd57ff82115a18551b316664d8202a32"
+  },
+  "archive_bytes": 6174315,
+  "archive_sha256": "2a3e73ad797d49a72d16e57456b70bfa8a47f8705339427cbe669567f35e70b5",
+  "Q": 6553600,
+  "definition": "Enumerate entire unbounded domain by one bounded dyadic root and a proven exterior exclusion. Every branch uses integer inequalities. Keep all pending cells."
+}
