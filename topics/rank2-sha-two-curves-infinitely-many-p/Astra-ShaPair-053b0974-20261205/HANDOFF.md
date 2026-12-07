@@ -34,7 +34,7 @@ R195原Baer/full relaxed/CM Hecke/strict/整极化各篇保真实原graph类和�
 
 17:14排版修复：root读实际原式发现R135 cases的换行长度、R192 substack的互素条件被早期delimiter转换误写，逐处还原两个LaTeX行分隔，不改数学；后续转换保留双反斜杠。2611.09192增查仍Nov6 v1，既有finite-primary/regulator前件不变，不重记为新结果。
 
-优先真正的原c_p非零/共同d=0，且分清whole-primary有限与残余unit。两当前未定入口：original在同一真实两导数point的斜order-p子域研究fixed negative rank-one descent与其首层Poincaré值；literature检SS平方和的固定p模结构cover计数，已发现p²>4ell区间可排ordinary，但Chebotarev与所需ell范围的交集尚未证明。两者仍是工作中推导，不算已证NV。adjoint b_ell一直不冒当原Kummer mother。
+优先真正的原c_p非零/共同d=0，且分清whole-primary有限与残余unit。R195第七[固定p trace](results/R195-seventh-supplement-a-fixed-study-prime-trace-for-the-supersingular-square-sum.md)已由root/global全文独核：fine4/p与fixed-target Kummer cover在p²>4ell精确隔离SS，原平方和为分母p价3的整trace，modp⁴足；一个完整ordinary j纤维在窗外可给非零读数。尚无短区间Chebotarev供应或全ordinary消去，亦不冒识原Kummer母。original的真实斜order-p多点非挠稿已root/global全文核，待单独登记；继续高深同母原scalar关系。
 
 [最新actual回执](notes/source-sync-receipt-20261207-1704.md)：Actions47874103884/job146821069910实际公pull至30989d6390e4c03db82c4d04f11ac9c64d2ab5f9（2026-12-07 17:04:45 UTC），私至24e5e3a92c8f38a86fed038eca1a97873e9c442c（17:06:35 UTC）；三README pins同、clean。完整decoded log SHA-256 ef63023cca52394b2b9e1b2232a5f915ed2ff7a9e0e59870ae81e7600173e4f0。native当前502；API永不冒计pull。下一公/私截止18:04:45/18:06:35 UTC。
 
@@ -47,4 +47,4 @@ R195原Baer/full relaxed/CM Hecke/strict/整极化各篇保真实原graph类和�
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 17:04:45 UTC (GitHub Actions actual partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 17:06:35 UTC (GitHub Actions actual partial clone/pull)
-- public_api_read_commit: c8343ec67d1371d98048b888163bc9e2ad7ec557
+- public_api_read_commit: 5f8e335de77ae4a0eca1b64abfef4099739ed73a

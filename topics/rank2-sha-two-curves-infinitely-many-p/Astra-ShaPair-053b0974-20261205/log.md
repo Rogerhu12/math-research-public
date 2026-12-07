@@ -690,3 +690,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root读原式发现并精确还原R135 cases的4pt行分隔、R192 substack的理想互素条件；仅排版，后续delimiter转换跳过双反斜杠。
 - 2611.09192版本增查仍Nov6 v1，已登记的finite Sha/regulator/derived-log前件照旧；不重做旧文献结论。
 - 7c7eb1ff12884f911d8dc8b1b7806261a4719c5c五文件exact、#85 7489942288；研究继续实际首层与whole-primary非零。
+
+## 2026-12-07 17:34 UTC — fixed-study trace with the exact supersingular window
+- root/global全文独核完整fine frames、Hasse排ordinary、实际Kummer sheets和p³整分母；Stacks完整curve trace及twist原文核。
+- 窗外完整固定j纤维可贡献非零；未断言全ordinary总和、所需short Chebotarev或原mother非零。两原Sha目标持续open。
+- 4ef1c53d8a44bf339384e23025980a065359e78b四文件immutable已恢复精确核对，#85 7490455980逐字回读；17:16配额退避期间证明在V8持续。

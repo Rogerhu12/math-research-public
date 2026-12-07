@@ -145,3 +145,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The single signed level-raised branch
 
 [The sixth R195 supplement](results/R195-sixth-supplement-the-ramification-of-the-single-signed-level-raised-system.md) proves that the actual completed new block is a single totally ramified DVR. The square sum of the preceding supplement is nonzero exactly when this block has ramification degree one. The required new arithmetic is a supply of degree-one branches under the actual full-old restrictions and a justified link to the original Kummer mother. Neither uniqueness of the branch nor the Gorenstein fiber-product calculation forces degree one.
+
+## The fixed study-prime trace and its size window
+
+[The seventh R195 supplement](results/R195-seventh-supplement-a-fixed-study-prime-trace-for-the-supersingular-square-sum.md) places the exact adjoint square sum in one finite Galois representation for each fixed study prime, using full modular frames and the actual fixed-target Kummer cover. The Hasse bound eliminates ordinary points only in the required range $\ell<p^2/4$. The proof also gives a complete ordinary fibre with a nonzero quadratic contribution beyond that range. To obtain an arithmetic supply one still needs either suitable Frobenius classes in the required short interval or a valid treatment of all ordinary contributions. A fixed-$p$ Chebotarev theorem supplies neither; the original Kummer comparison remains distinct.

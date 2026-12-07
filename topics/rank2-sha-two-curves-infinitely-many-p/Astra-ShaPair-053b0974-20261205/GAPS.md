@@ -65,3 +65,5 @@ R193把原B及两原辅助角J置入一张真实Q²退化Fourier矩阵，mixed m
 - Original genus class: R63's supplement constructs the actual common quotient and both specified Poincaré ideals, with exact factor-two coordinates. The unresolved input is nonvanishing of one of those ideals in the first quotient, not existence or cyclicity of the ambient class group.
 
 - R195 signed new branch: the full local ring and its unique totally ramified DVR quotient are proved, but no infinite degree-one supply is known here. This is still an adjoint coordinate; its relation to the original Kummer index is not supplied by the Hecke-ring argument.
+
+- R195 fixed-p trace: the seventh supplement proves an exact cohomological reading only after the size-bound isolation of supersingular points. No short-interval Frobenius supply, cancellation of the entire ordinary locus, or original-mother nonvanishing has been proved.
