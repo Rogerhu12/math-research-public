@@ -36,6 +36,8 @@ R129/R137付两原通常primary的所有角、旧标和任意深度；R153–160
 
 **两CM branch与真实period ideal（R175新补篇）：** Λ=O[[T]]上实际两族Hecke像B={(x,y):x−y∈TΛ}，conductor=TΛ²；整q格为ΛH+⊕Λ(H−−H+)/T。两个原marked元素恰(M137,0),(0,−M219)，Λ-Fitt0=M137M219/T，Λ-Fitt1=(M137/T,M219/T)。conductor/J的两项就是Λ/(M137/T)、Λ/(M219/T)，specialization两行同在nilpotent线。两族同余阶(T)没有支付这些特定period的额外指数。
 
+**固定J的Frobenius深（notes）：** R112的J（extension class2T）在O/p^h上唯一lift特殊纤维Frobenius恰当h≤v_p log_E(T)；relative Barsotti–Weil与[2barπ(1−π)]T给完整证明。R189界此深，但未把原双bad推出更深lift，R116比较仍未证。
+
 **惰性/复合（R182/R99补篇）：** 固定Lang tower全deck行只共一个scalar。正密辅助族可同时给所有奇p|Q−1两原Euler单位；cofinite双bad迫全部完整四correlations满足32Xα∈I⁴。inert平方free同p^a辅助族有原两角有理二次读数valuation=min(a,2vJ137,2vJ219)，排相消仍无非零供应。
 
 ## 正在继续的主缺口
@@ -44,7 +46,7 @@ R129/R137付两原通常primary的所有角、旧标和任意深度；R153–160
 
 ## 实际同步与规则读点
 
-native公库10:33:47 pull 534420ea317680fdf71a6b9efc6ad53d62c601fb后推R178补篇8777ae10be8515611c61377c13a8f94879c51337。临时检出随后消失，已按不可变提交6文件精确核回。私库native150秒超时及fetch signal9均记失败；用已授权只读runner继续。
+native与runner全部旧回执在归档H/log。11:08 fresh公库partial clone/pull恢复；R178整伴随87efbbc6、四CM审计b0c14662均native pull/rebase/push并逐文件哈希核回。私库本轮150秒与90秒pull超时均未计成功；11:16终端再次断联，守head/root/topic/own-H门API保全并再触发既有只读runner。
 
 最新Actions47801425216/job146568200840实际partial clone/pull：公库10:35:12读818edbccc3390de2e81b14c98242b964c389950b；私库10:37:36读2e41aa04618ad4ee9f23dcfc71024f5e1ec3ddb8；三pins未变且clean。decoded log SHA256 171b70b5a0e35254f7eee94951b74a67af8785dedd6cc8f6c9f4a866e789b7a9。API不计actual pull。11:08:06 native fresh partial clone/pull公库2a0c2462098fba03a812ee3e81253031c85946e8成功，两pins不变；私库native pull再次150秒超时，未计成功，继续独立重试。
 
@@ -56,5 +58,5 @@ native公库10:33:47 pull 534420ea317680fdf71a6b9efc6ad53d62c601fb后推R178补�
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 10:37:36 UTC (GitHub Actions run47801425216)
-- public_api_read_commit: b2f6f88363cd834c374113a194a33048ca5f98b4
 - public_pull_observed_utc: 2026-12-07 11:12:07 UTC
+- public_api_read_commit: 765ae38dabc0be6711e6b1388e682b64467ef09d

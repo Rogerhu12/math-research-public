@@ -57,3 +57,5 @@ R189已对原E137/E219固定非挠MW点给正密split ray上的双place log深�
 ## 8. 实际四CM三重积的全局比较
 
 新审计已把两原曲线嵌入同一四constituents并付2处共同非零局部测试，但generic compact类在另一E1方向；在(W₂)处MC长度正是e137+e219，容许两者各4。欲使用三重积须给真实两marked toric periods的同一全局等式及其中心阶数；同表示、局部非零或非零高权校准不足以替代这一步。
+
+固定R112广义Jacobian的Frobenius lift深度现精确为v_p log_E(T)，可用R189界定；要从这个真实几何目标得到原结论，仍须证明原两marked首导同时零迫使提升超过此深，或R116的非零central response。现有原theta/one-motive对照尚不含这个命题。

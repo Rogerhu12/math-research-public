@@ -1,6 +1,6 @@
 session=Astra-ShaPair-053b0974-20261205
-request_utc=2026-12-07 10:33:00 UTC
-reason=Hourly source synchronization; native public pull succeeded, native private pull timed out then fetch died of signal 9. Read-only partial clones and actual pull of both repositories; compare all three pinned rules and return full receipts.
+request_utc=2026-12-07 11:16:44 UTC
+reason=Native public actual partial clone/pull and result pushes succeeded. Native private actual pull timed out after 150 seconds and again after 90 seconds. Repeat read-only partial clone and actual pull of both repositories, compare the three pinned rules, and return full receipts before the hourly private synchronization deadline.
 public_root_pin=b9484a599d60e395cafa7258690df32bca330fc2
 topic_pin=4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 private_root_pin=f91824ac60d4bc6180e9920d249caacfde83f714

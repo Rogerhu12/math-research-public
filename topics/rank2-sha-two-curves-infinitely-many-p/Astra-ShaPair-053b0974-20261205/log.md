@@ -521,3 +521,8 @@ root/global全文核，两原CM charge同乘barπ⁻¹；固定Gaussian log只�
 
 明确η₂及四实际constituents、全部local signs、两原中心零和两个非零参考；root重算Tunnell整数，亲读Castella4.1.3/4.3及Hsieh§6.5。generic Kato类/MC平方仍容许两原e=4，ThB三伴值前件失败。
 原2处bare companions的零由conductor直接核；同一V₂h companion的非零local integral已root/global复核，原global reciprocity另待证明。nasqret的域与存在射流量词不符本题。native公库R178已推87efbbc6并#7480153207，私库150秒超时后继续重试。
+
+## 2026-12-07 11:16 UTC — 固定广义Jacobian的Frobenius深度
+
+以relative Barsotti–Weil、rigidity和原Néron log等距精确识别R112 J的全部O/p^h Frobenius lift及其唯一性；root/global全文核，保R116原central-response比较为未证。
+私库本轮native150秒及90秒超时后再次触发既有只读source-sync；最新真实成功读点仍保持10:37:36，API不计pull。继续实际同步与两原global值。
