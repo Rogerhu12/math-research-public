@@ -1,0 +1,45 @@
+name: Signed real part on the compact angular type cutoff
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68-r575-wide-cutoff-coefficient.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  coefficients:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Certify complete closed meridians on wider angular strips
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          area="$RUNNER_TEMP/material"
+          mkdir -p "$area"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16005690625/zip" > "$area/state.zip"
+          echo "f3523b99cb15964e2d150a9e437a8e806d939f5d1342bab3b7054c079d4edfa0  $area/state.zip" | sha256sum -c -
+          unzip -qo "$area/state.zip" -d "$area"
+          echo "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb  $area/physical-input.v8" | sha256sum -c -
+          notes=topics/visible-flex-exact-nearby/notes
+          node "$notes/r508_physical_material_integral/physical-time-input.mjs" "$area/physical-input.v8" "$area" --jets-only
+          node "$notes/2026-12-07-e68bc6c3-R575-cutoff-metric.mjs" "$area"
+          python -m pip install --quiet numpy
+          python "$notes/2026-12-07-e68bc6c3-R575-wide-cutoff-coefficient.py" "$area" "$notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json" "$notes/2026-12-07-e68bc6c3-R539-outer-polar-coefficient-receipt.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r575-wide-cutoff-coefficient
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/material/cutoff-negative-c.json
+            ${{ runner.temp }}/material/positive-plateau-curvature.json
