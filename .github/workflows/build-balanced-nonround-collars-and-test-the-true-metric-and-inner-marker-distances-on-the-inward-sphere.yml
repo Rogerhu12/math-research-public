@@ -1,0 +1,48 @@
+name: Build three balanced noncircular collars and compare their true world and material geometry
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-balanced-nonround-collars-and-test-the-true-metric-and-inner-marker-distances-on-the-inward-sphere.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_three_complete_nonround_support_collars_on_the_inward_forearms_and_balance_their_actual_area_and_negative_gaussian_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_initially_open_inward_turning_two_elbow_sphere_and_bound_every_time_and_every_material_tangent.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Evaluate the registered jets in both ordinary and pole material charts
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py)" = "6b5205f091c44054eca359cf56870489ea3d6626"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_the_initially_open_inward_turning_two_elbow_sphere_and_bound_every_time_and_every_material_tangent.py)" = "09e285af8362b910b5fed5d38031a6798397c226"
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          mkdir -p staged
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_whole_smooth_closed_bending_capsule_with_constant_area_and_true_pole_distance_through_a_large_visible_and_material_motion.py staged/capsule.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_the_initially_open_inward_turning_two_elbow_sphere_and_bound_every_time_and_every_material_tangent.py staged/forearms.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_three_complete_nonround_support_collars_on_the_inward_forearms_and_balance_their_actual_area_and_negative_gaussian_curvature.py staged/study.py
+          test "$(git hash-object staged/study.py)" = "ad785b75109602bf690b68d190a22c1c0df96359"
+          python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: three-changed-nonround-collars-and-all-their-physical-two-jets
+          path: result/*
+          retention-days: 14
