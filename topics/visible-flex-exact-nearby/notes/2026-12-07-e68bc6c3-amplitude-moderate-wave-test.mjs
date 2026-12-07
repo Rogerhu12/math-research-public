@@ -69,6 +69,11 @@ function moderateMaterialTransfer(geom,arrow){
     const [L,R]=waves;
     const signed=prod(da,L.p,R.p)+mul(dc,mul(L.ht,R.p)+mul(L.p,R.ht))+prod(dd,L.ht,R.ht)+prod(dV,L.h,R.h);
     const obj={da,daT,dc,dct,dd,ddt,dV,dWt,bc,yc,signed,sl:L.charge,sr:R.charge,HsL:L.ssnorm,HsR:R.ssnorm,HrL:L.rr0,HrR:R.rr0,HrKL:L.rrK,HrKR:R.rrK};
+    // After integrating the new right-source divergence by parts, only first spatial wave derivatives enter.
+    obj.Rgrad=mul(dc,R.p)+mul(dd,R.ht);
+    obj.Rheight=mul(dV,R.h);
+    obj.Rmomentum=mul(dc,R.ht)+mul(da,R.p);
+    obj.reciprocalSqrtD=rt(prod(wm2,C,rt(Wm)));
     res.push(Object.fromEntries(Object.entries(obj).map(([k,v])=>[k,lnPrice(v)])));
   }
   const [O,I]=res, t=O.signed, p=I.signed;
@@ -96,8 +101,15 @@ function moderateMaterialTransfer(geom,arrow){
       if(viaDisplacement<originalProduct)originalProduct=viaDisplacement;
     }
     const signed=mul(improve('plainL',src(a,'1.561')),dy(testPrice))+src(dy(t),'1.561')+src(dy(p),'.018');
-    const product=src(mul(ES,south)+mul(EN,northAdded),'1.241')+originalProduct;
-    return {ES:lnPrice(ES),EN:lnPrice(EN),signedFee:lnPrice(signed),dualFee:lnPrice(product),total:lnPrice(signed+product)};
+    const strongProduct=src(mul(ES,south)+mul(EN,northAdded),'1.241')+originalProduct;
+    const angleAndHeight=zone=>mul(dy(zone.Rgrad),dy(zone.reciprocalSqrtD))+src(dy(zone.Rheight),'1.241');
+    const weakSouth=src(mul(one,improve('southR',src(b,'1.245'))),'4.8275')
+      +src(angleAndHeight(O),'.781')+prod(dec('.464'),dec('3.89'),dy(O.Rmomentum));
+    const weakNorth=src(angleAndHeight(O),'3.67')+prod(dec('.780'),dec('3.89'),dy(O.Rmomentum))
+      +src(angleAndHeight(I),'.176')+prod(dec('.018'),dec('.945'),dy(I.Rmomentum));
+    const weakProduct=mul(ES,weakSouth)+mul(EN,weakNorth)+originalProduct;
+    const product=weakProduct<strongProduct?weakProduct:strongProduct;
+    return {ES:lnPrice(ES),EN:lnPrice(EN),signedFee:lnPrice(signed),dualFee:lnPrice(product),strongProduct:lnPrice(strongProduct),weakProduct:lnPrice(weakProduct),total:lnPrice(signed+product)};
   }
   return {outside:O,pulses:I,atPeak1e4:finalGate(.0001,.0001),atPeak5e4:finalGate(.0005,.0005),finalGate};
 }
