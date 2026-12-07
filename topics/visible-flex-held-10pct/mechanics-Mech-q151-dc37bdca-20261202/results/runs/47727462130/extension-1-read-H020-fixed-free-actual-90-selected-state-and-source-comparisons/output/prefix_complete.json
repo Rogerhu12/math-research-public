@@ -1,0 +1,151 @@
+{
+  "through": 18,
+  "accepted_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "origin": "natural A at zero and both finger travels initially zero",
+  "actual_end": {
+    "actual": {
+      "C_over_C0": -0.9988043751193901,
+      "amplitude_ratio": 0.9988043751234109,
+      "bending_J": 0.006236900209802055,
+      "constraint_residual": 1.5858378478599586e-16,
+      "contact_J": 1.4926983575589943e-06,
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "drive_torque_Nm": -2.3230158978586323e-08,
+      "finger_J": 0.0,
+      "finger_N": [
+        0.33625288092872235,
+        0.3362528809285418
+      ],
+      "finger_area_mm2": [
+        0.42242861572128865,
+        0.42242861572128865
+      ],
+      "finger_travel_mm": [
+        0.0,
+        0.0
+      ],
+      "lower_drive_torque_Nm": 0.0,
+      "lower_yaw_correlation": 1.000002596397949,
+      "membrane_J": 4.220896861061033e-06,
+      "min_area_ratio": 0.9999559669529023,
+      "operator_identity": "124cd173efe38af099b3e820a35e3a5439258206ebd99f9a77261e355c2cd8d5",
+      "projected_C_mm": -8.96654756897157,
+      "projected_S_mm": 2.544241025804516e-05,
+      "projected_inf": 1.3991333785767496e-05,
+      "projected_l2": 1.527510219770848e-05,
+      "proper_pose": true,
+      "quadrature_strain_extrema": {
+        "exterior_max": 0.0031429839460842654,
+        "exterior_min": -0.00315739742480858,
+        "interior_max": 0.0031332442354962764,
+        "interior_min": -0.0031420657300350657,
+        "middle_max": 6.517120350637485e-05,
+        "middle_min": -6.144008144129663e-05
+      },
+      "shell_J": 0.006241121106663116,
+      "source_rule": "g5t512",
+      "total_potential_J": 0.006242613805020675,
+      "upper_drive_torque_Nm": -2.3230158978586323e-08,
+      "upper_pose_min_correlation": 0.9993224004305571,
+      "x_sha256": "c4525f1ec15c069cd420994b43468232d99e17469943eeafbb67b64f38d40ff3"
+    },
+    "actual_same_control_comparison": {
+      "both_stationary": true,
+      "coefficient_distance_l2": 0.00019804686055774432,
+      "delta_C_over_C0": 9.454921290341645e-10,
+      "delta_M_Nm": 5.5115856327558886e-08,
+      "delta_amplitude_ratio": -9.41937527976222e-10,
+      "delta_total_J": 4.394054564649252e-15,
+      "original_finger_travel_distance_mm": 0.0,
+      "same_exact_field_and_travel": false
+    },
+    "candidate_states": {
+      "same_control_native": {
+        "identical_seed_and_operator": null,
+        "resumed_iterate": {
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "stage": "g5t512",
+          "x_sha256": "a907af1b4a4fc6bdb88898dba9f2d66f33aa491e11487339b8bd1b2d53ad75f5"
+        },
+        "seed_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "seed_x": "a4114d62d52b2f7c87c69f9432de909cfc6374bc9bbc855f7fe90ed2c748fd4b",
+        "status": null
+      },
+      "source_predecessor": {
+        "identical_seed_and_operator": null,
+        "resumed_iterate": {
+          "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "stage": "g5t512",
+          "x_sha256": "764dfa9bc348f669d47928041e5ffcadf45a775fff82b5aa07291ff1b873dcc0"
+        },
+        "seed_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "seed_x": "cc9920a87d0477716320dd670fe34f1e22debcda9e41f0256cec557946d442ac",
+        "status": null
+      }
+    },
+    "continuity": "Numerical continuation from the previous actual G5 equilibrium.",
+    "detailed_sha256": "301e14a4dbfd6c9fe598c6e5e4cd4d0201ae4b4b81003481ed80a51016bef280",
+    "dual_seed_reasons": [
+      "continuation spectrum unresolved or nonpositive"
+    ],
+    "endpoint": "path_objects/446fada9464c6e5e99a7215c39cc6894d26bf4fccd8523087320087525c0c4d7.npz",
+    "index": 18,
+    "native_origin": {
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "index": 18,
+      "kind": "native same-control candidate",
+      "source": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162",
+      "x_sha256": "19c65721971ab540c2c463785df4ae83af5658eca361a3e78a72e7ddaf916994"
+    },
+    "operator_identity": "124cd173efe38af099b3e820a35e3a5439258206ebd99f9a77261e355c2cd8d5",
+    "sampled_positive_chain_from_declared_anchor": false,
+    "sampled_stationary_chain_from_declared_anchor": true,
+    "selected_seed": "source_predecessor",
+    "selected_spectrum_classification": "unresolved",
+    "selected_work": {
+      "absolute_work_defect_J": 3.834274329841698e-06,
+      "delta_potential_J": 0.00011011027697232275,
+      "finite_step_defect_above_diagnostic_scale": true,
+      "magnitude_for_branch_diagnostic_J": 0.00011011027697232275,
+      "role": "Finite-step work comparison on the selected chronology, separately from stationarity and stability.",
+      "roundoff_scale_J": 1.774257556525264e-16,
+      "trapezoidal_control_work_J": 0.00010627600264248105
+    },
+    "source_predecessor": "path_objects/6904ca6a775e905895a25a92f72cc7b60e572b28d03ed0f0c195e08b4fc1e114.npz",
+    "stable_on_fine_rule": false,
+    "stationary_on_fine_rule": true,
+    "theta_deg": 90.0,
+    "work_check": {
+      "absolute_work_defect_J": 3.834274329841698e-06,
+      "delta_potential_J": 0.00011011027697232275,
+      "finite_step_defect_above_diagnostic_scale": true,
+      "magnitude_for_branch_diagnostic_J": 0.00011011027697232275,
+      "native_seed_required_by_work": false,
+      "role": "Finite angle-step work diagnostic on the measured path. A trapezoidal discrepancy is not a stability or stationarity test.",
+      "roundoff_scale_J": 1.774257556525264e-16,
+      "trapezoidal_control_work_J": 0.00010627600264248105
+    }
+  },
+  "phase_work_scope": "F15 plus twelve normalized intermediate angular directions; adjacent space, loading-angle increment and releases are separate.",
+  "native_scope": "Original fields supply same-control candidates through the chronological selector. The first return is registered separately for each hand release."
+}
