@@ -4,11 +4,15 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## R1232、R1231 与 R1230 的当前缺口
+## R1234、R1233、R1232 与 R1231 的惰性命题及 R1230 的普通命题
 
 [R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md) 固定两条有严格独立点的曲线 $E_j:y^2=x^3+37^j$，$j=1,3$。对充分大的惰性素数 $p\equiv5\bmod6$，令 $h_{\ell,j}(p)=[Y^{\ell(p^2-1)}]G_j(P(Y))\bmod p$，其中 $G_j$ 是固定导子 $2\sqrt{-3}\,37$ 的原生有理函数，$Y$ 是原严格 Lubin–Tate 坐标。圆分 plus 与反圆分 Rubin 两条通常 Selmer 界给 $h_{1,j}=h_{2,j}=h_{p+1,j}=0$。同导子全部第一层有限角色的函数方程给 $h_{3,j}=h_{2p+1,j}$。单独 $h_{3,j}\ne0$ 或单独 $h_{p+2,j}\ne0$ 均足以推出整个通常 $\Sha(E_j/\mathbb Q)[p^\infty]$ 有限。全局根数为 $+1$ 及已发表的 $p$-奇偶定理还给出充分条件 $h_{4,j}-3h_{p+3,j}\ne0$。[三次条件的证明](notes/2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md)
 
 **惰性方向的一条最短剩余命题**是有无穷多个不同的 $p\equiv5\bmod6$ 满足 $(h_{3,1}(p),h_{3,3}(p))\ne(0,0)$。固定有限族的抽屉原理即给同一条曲线。也可在上述任一已证充分条件之间取并集。单个充分条件在某个 $p$ 取零，不能判定该通常主部无限。固定曲线、导子和同导子秩零伙伴都已确定。[R1232](results/R1232-three-complete-low-index-terms-for-the-native-inert-coefficient.md) 已把同一 $h_{3,j}$ 化为固定标记 Kronecker 函数在 $p-1,2p-1,3p-1$ 次的完整组合。$b_p=[z^p]\zeta$ 有 $p$ 分母，须先合并三项再约化。单极 primitive、七个低阶 Faber 函数及其固定分点值均已有证明；它们降低了读取次数。无穷多个研究素数上的完整组合非零仍缺。
+
+[R1233](results/R1233-one-rational-two-torsion-window-for-the-native-inert-coefficient.md) 在 $j=1$ 把同一原系数化为固定秩零函数 $H(P)=(G_5+c_5)((-1,0)+P)$ 的指定系数。若 $q=p^2$、$M=q-1$、$r=p-1$，则 $h_{3,1}^{1/p}=3[Y^{r+2M}]H(P(Y))/(2u_0^2)\bmod p$；次数 $r,r+M$ 的读数已知为零。[R1234](results/R1234-the-nonzero-first-tame-division-trace-and-the-actual-logarithmic-second-moment.md) 把指定系数读成第一层 $E[p]$ 上完整的代数迹 $Z_p$ 的剩余类，并保留 Schneider–Teitelbaum 单位分布的完整对数二阶矩。对每个所述 $p$，已证明 $Z_p$ 是非零代数数且在选定的 $p$ 处整。**本支剩余命题是无穷多个这样的 $p$ 满足 $v_p(Z_p)=0$**。特征零非零仍允许 $v_p(Z_p)>0$；同一固定秩零函数在原点的单位值也不决定指定窗口。第一层分点、根 $s^{p^2-1}=p$ 的配对和赋值都随 $p$ 变化。
+
+[固定 CM 张量的二次 Frobenius 与完整留数](notes/2026-12-07-nonvanishing-from-one-low-weight-complete-frobenius-trace.md) 给出一个可能处理这一量词的机制。若完整读数可比为固定纯张量、固定代数标记上的正规化二次 Frobenius，则 $E_0$ 在惰性 $p$ 上的 $\Phi_p^2=-p$ 使读数由有限 Galois 类决定。原 Kronecker 全留数在非平凡平移分量有唯一有界极代表，但当前图上的读数会在某些联络恰微分上非零。尚未得到所需的固定标记比较。随 $p$ 变化的整算子或低阶导数表达可以化简计算，仍须证明同一原值对无穷多个 $p$ 非零。
 
 [R1230](results/R1230-one-integral-heegner-scalar-and-the-unsquared-regular-height.md) 给出另一条精确命题。固定 $E=389\mathrm a1$、$K=\mathbb Q(\sqrt{-7})$。对充分大的普通研究素数 $p$，原 Heegner 系统的全部一次导数共享 $\mu_p\in\mathbb Z_p$，且 $\mu_p\ne0$ 当且仅当整个通常 $\Sha(E/\mathbb Q)[p^\infty]$ 有限；有限时其阶为 $p^{2v_p(\mu_p)}$。尚须证明无穷多个这样的研究素数满足 $\mu_p\ne0$。在固定研究素数下，原二阶非零导数可转移到正密度的辅助素数，未平方的 regular 高度也已归一；辅助素数的密度不改变研究素数的量词。
 
