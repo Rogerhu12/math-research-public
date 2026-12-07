@@ -1,17 +1,29 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "312: receive the completed H020 fixed-gap/free-pole 90-degree branch selection and original source/face comparisons; no new equilibria or integrations.",
+  "purpose": "313: recover three completed held-control archives, preserve actual stop states, and plot the four accepted critical thicknesses including the measured finite chord release at 60 degrees. No new physical states or integrations.",
   "jobs": [
     {
-      "name": "read-H020-fixed-free-actual-90-selected-state-and-source-comparisons",
-      "script": "read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.py",
+      "name": "read-H060-H080-fixed-free-and-H040-soft-synchronous-actual-windows",
+      "script": "read_two_fixed_free_windows_and_the_soft_synchronous_120_degree_control_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.json",
+        "{task}/parameters/read_two_fixed_free_windows_and_the_soft_synchronous_120_degree_control_4f20805d.json",
         "--plan-sha256",
-        "47ffd9bbc67250f99c561dd0ee2eb3f6d0b370c608b69434840a8f7f5200b3fc",
+        "70f8a6ebf0e52399c65d5870ac59de8077d47281254a5dc9562c2b7871e3ebd5",
         "--grid-dir",
         "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release",
+      "script": "plot_measured_critical_thicknesses_with_the_released_60_degree_chord_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/plot_measured_critical_thicknesses_with_the_released_60_degree_chord_4f20805d.json",
+        "--plan-sha256",
+        "bbccf45d74a17f0ebeaabc8966dca0be6591f6871f3d6ff7106a896566a7e5c3",
         "--out",
         "{out}"
       ]

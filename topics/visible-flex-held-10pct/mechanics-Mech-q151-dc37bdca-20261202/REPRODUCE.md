@@ -376,3 +376,9 @@ H8软同步90°的`contact_H080_soft_sync90_correct_two_springs_from_complete_po
 ### 第312批：已完成90°选支的原件回读
 
 入口为`scripts/read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.py`，参数和作业位于`parameters/`下同名`.json`与`_job.json`。原归档16019511814，3772692字节，SHA-256 `990ffc6b84fa67261f50dd595aa471ab7f2d87c82a7223fc695d9b710a55db64`；原控制空间639／633、两腰指固定、下极自由不变。入口检查原85°前驱、两候选及90°真实源与力学读数，输出逐字小原件和`actual_H020_fixed_free_90_selection_and_field_sources.json`。随后的可选`inspect_completed_free_phase_registration_references_4f20805d.py`只读Git对象，不进行壳计算或修改文件。全部入口、参数和原归档身份见[第312批来源](results/source_receipts/public_batch_312_launch_sources_4f20805d.json)。
+
+### 第313批：实际控制档与有限放弦临界图
+
+`read_two_fixed_free_windows_and_the_soft_synchronous_120_degree_control_4f20805d.py`逐签名读第300和305批的三份官方ZIP，沿原完整639或4131场身份、材料源和前驱记录复核；不重新求解。三案的`actual_held_window.json`保留真实接受点与未完候选，各自原停止文件及逐点小JSON一并导出。仅原三案读取无错后，`audit_completed_runtime_location_files_4f20805d.py`只读五组已登记运维目录，例外写入独立错误记录。
+
+`plot_measured_critical_thicknesses_with_the_released_60_degree_chord_4f20805d.py`复用原四角读图器，按固定字节与SHA读已接受折点；60°使用实放弦G5中心，固定弦空间差、同级放弦变化、源差和局部根分辨分别标注。输出新PNG和`measured_fold_thickness_with_released_chord_sources.json`，不改旧301图。两个入口各有同名参数及`_job.json`，完整SHA见[313来源](results/source_receipts/public_batch_313_launch_sources_4f20805d.json)。

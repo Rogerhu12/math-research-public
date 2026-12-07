@@ -1,0 +1,39 @@
+{
+  "original_plot_operator": {
+    "path": "scripts/plot_measured_local_fold_thickness_at_four_nonzero_angles_after_K81_M13_4f20805d.py",
+    "bytes": 5809,
+    "sha256": "8637cdde11b188071a4f4b0b9c9086052ce1868082d8d74298e700ba2f8185b7"
+  },
+  "four_fixed_source_records": {
+    "0": {
+      "path": "results/amplitude_c813950b/official_h010_alpha0_both_native_levels.csv",
+      "bytes": 44255,
+      "sha256": "4f55cd04c617cba692761cdef8795108752327fd00c19eeff075104abdc864dd"
+    },
+    "30": {
+      "path": "results/runs/47698475120/extension-1-read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source/output/actual_K81_M13_fold_after_G5_continuation.json",
+      "bytes": 21394,
+      "sha256": "75f09f30ea01833b107f87a0b6f08cb6298ba3e4f825638309c903d18e7eb06a"
+    },
+    "45": {
+      "path": "results/source_receipts/a45_M11_both_measured_neighbor_walls_and_three_thin_sections_4f20805d.json",
+      "bytes": 25036,
+      "sha256": "e99f99f50d0f3c826c6188cd09ee3f6213d2b8581f353dc18b68cbb90f8b841f"
+    },
+    "60": {
+      "path": "results/source_receipts/a60_M11_measured_affine_fold_and_a30_M11_two_saddle_sections_4f20805d.json",
+      "bytes": 27375,
+      "sha256": "b94f2dfd4c7c7d0f6fee10c4111856e9b7e93bd146271f14ee40f7b6f03fc9c5"
+    },
+    "90": {
+      "path": "results/source_receipts/a90_M11_measured_two_neighbor_walls_and_local_fold_4f20805d.json",
+      "bytes": 15460,
+      "sha256": "0473b374bc0c41e0e689fc487baeca1db131040650bf147fac9f4f5a75254e02"
+    }
+  },
+  "finite_fold_60": {
+    "path": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field/output/finite_M11_free_chord_local_branch.json",
+    "bytes": 41722,
+    "sha256": "7fdf203b4aab2a0a39338eb24229fd192bd14b0deb4d728a7cb4b9c367438995"
+  }
+}

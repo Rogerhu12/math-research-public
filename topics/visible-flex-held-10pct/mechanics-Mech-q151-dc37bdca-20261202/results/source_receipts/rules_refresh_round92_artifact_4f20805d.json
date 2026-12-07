@@ -1,0 +1,73 @@
+{
+  "round": 92,
+  "run_id": 47601112973,
+  "workflow_attempt": 41,
+  "workflow_head": "8c3bb56f5640536142b9b7def636ff35e03fa6af",
+  "case": "rules-refresh",
+  "previous_round": {
+    "source_commit": "2ed5e916798a3c2d80b2778df22632598c466e47",
+    "original_result_path": "results/source_receipts/rules_refresh_round91_original_4f20805d.json",
+    "original_result_sha256": "22ff470959d56a67b295c213a507e40f31afc01d4998da79e1939759ddaf2415",
+    "artifact_path": "results/source_receipts/rules_refresh_round91_artifact_4f20805d.json",
+    "artifact_sha256": "9d0ab22b30da8afc1162c654b0e2bee582477f7ca2145b802a2ad7899a7d1aed"
+  },
+  "completed_job_id": 146326004690,
+  "job": {
+    "name": "rules-refresh",
+    "started_utc": "2026-12-07T01:04:11Z",
+    "completed_utc": "2026-12-07T01:13:10Z",
+    "conclusion": "success",
+    "pull_step": "success",
+    "archive_step": "success",
+    "publication_step": "success"
+  },
+  "all_pulls_completed": true,
+  "completed_utc": {
+    "Rogerhu12/math-research-public": "2026-12-07T01:11:25.293618+00:00",
+    "Rogerhu12/math-research": "2026-12-07T01:12:52.638651+00:00"
+  },
+  "interval_since_previous_actual_pull_seconds": {
+    "Rogerhu12/math-research-public": 2008.348846,
+    "Rogerhu12/math-research": 2092.922821
+  },
+  "root_readmes_match_previous": true,
+  "public_topic_readme": "97184886944bc839ebc52d95162523125f9608c8",
+  "request": {
+    "mode": "single_job_rerun_on_independent_rules_anchor",
+    "requested_utc": "2026-12-07 01:04:00 UTC",
+    "previous_job_id": 146315583615,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "success": true
+      },
+      "isError": false
+    }
+  },
+  "artifact": {
+    "id": 16019179652,
+    "name": "q151-extension-47601112973-41-rules-refresh",
+    "bytes": 3133,
+    "sha256": "0438b3bbfa4bf954d5252bfc3748e6663aa7eb484b1a8a36ce035b9cdd8d0cef",
+    "member": "rules.json"
+  },
+  "verbatim_result": {
+    "path": "results/source_receipts/rules_refresh_round92_original_4f20805d.json",
+    "bytes": 1548,
+    "sha256": "42a4460e4b9faf6fdca7c7dacf10cfddfa28d78c26fab9e03a4ecbb923eecc8e"
+  },
+  "publication": {
+    "commit": "256eaf1ca7a7995a506fa08d9701799a211cf3af",
+    "manifest": {
+      "path": "results/runs/47601112973/extension-41-rules-refresh/run.json",
+      "bytes": 1562,
+      "sha256": "960bc86fe6aa260776732fdc388ca80ac0629858213e3d45c3c88f87ad3b5f20"
+    },
+    "actual_rules_path": "results/runs/47601112973/extension-41-rules-refresh/output/rules.json"
+  }
+}
