@@ -1,0 +1,24 @@
+# Signed compact weak response at the two R540 phase locks
+
+Fix each smooth R540 point on the original radial grid, with its true occupied northern support, two exterior nonlinear polar graphs and physical material modes $\cos(3j\theta)$, $0\le j\le m$, $m=3,7$. The projected sign-sensitive radial body and the exterior caps and gauges are the R536 equations. With $x,y$ the two moderate controls and $\Gamma=xd_1+yd_2$, before eliminating the nonlinear cell interiors the full weak residual has norm below $1.861641\,10^{-11}$ and $2.837715\,10^{-11}$. After nonlinear interior elimination the complete primitive nodal residual is below $2.025110\,10^{-11}$ and $3.048442\,10^{-11}$. Its full radial linear Newton correction in the material product $H^1\times\mathbb R^2$ has norm below $1.720693\,10^{-7}$ and $2.164254\,10^{-7}$.
+
+## A signed estimate uniform in both control parameters
+
+Use the exact coefficient identities of the [angular-moment calculation](2026-12-07-e68bc6c3-R540-angular-moment-residual.md), at every level of the homotopy from the shell-free $v_b+q_m$ to the selected point. Denote the coefficient of $\Gamma''$ by $A$, that of $\Gamma'$ by $\beta$, and that of $\Gamma$ by $G$. For $B=\beta-A_\tau$ and any continuous piecewise affine vector $Q(\tau)$ of material cosine moments, two integrations by parts give the weak load
+$$
+\int-\langle A\Gamma'+Q\Gamma,\varphi'\rangle
++\langle(B-Q)\Gamma'+(G-Q')\Gamma,\varphi\rangle\,d\tau.
+$$
+There are no boundary terms since $\Gamma=\Gamma'=0$ at the outer endpoints and $Q$ is continuous. The scalar knot jets used in $A$ are continuous at the necessary orders. The moment vector of $f$ is $(\langle f\cos(3j\theta)\rangle)_j$, with its $L^2$ norm $\sqrt{f_0^2+2\sum_{j=1}^m f_j^2}$. Capture $Q$ as the exact binary64 centers of $B$ at the patch endpoints. The code outwardly encloses its derivative and range on each true closed cell. The angle quadrature divides by the Möbius Jacobian, includes the factor $\cos(3j\theta)$ and pays $10^{-15}$ per moment. Indeed the angular-moment proof supplies its full integrand bounds on the $.045$ Möbius strip. A single moment adds at most $1.13^7$ there. Both signs of the infinite alias tail start at 2048. The control parameters vary independently through the entire reported R540 rectangle; no frozen midpoint state is substituted for that enclosure.
+
+Take four equal affine patches plus the true scalar knots, with 813 closed radial intervals altogether. The four respective norm bounds $(A,Q,B-Q,G-Q')$ are below $(.008806,.893907,.001715,1.29117)$ and $(.008808,.893911,.002378,1.29197)$. Let $H=1/64$ and $l=7/32$. The original three-sign shape satisfies $\|d'\|_2\le\sqrt{4H^3 l^3/3}$, $\|d\|_2\le\sqrt{2H^5 l^5}$, $\|d'\|_1\le2H^2 l^2$ and $\|d\|_1\le2H^3 l^3$ from its unsmoothed primitives and the unit-mass positive convolution. Test the first term with $\|\varphi'\|_{L^2}\le1$ and the second with $\sup_\tau\|\varphi(\tau)\|_2<1.000008$ on the unit material $H^1$ ball. The unit costs are $<3.038437\,10^{-6},3.054433\,10^{-6}$. Multiplication by the respective $|x|+|y|$ gives $1.516241\,10^{-11},2.508514\,10^{-11}$. The shell-free signed body, both true caps and gauge allowance already cost $3.454\,10^{-12},3.292\,10^{-12}$ in the older node budget. The source works on the ordinary normalized Gauss density $w^2F/W^{3/2}$ and includes all time levels of the finite metric deformation.
+
+In the [original complete node transfer](2026-12-07-e68bc6c3-R539-moderate-shell-node-transfer.md) replace only its variable weakBase with $1.861641\,10^{-11},2.837715\,10^{-11}$. Retain its zero-trace lifting error, interpolation norms and true primitive node derivative unchanged. The new node and correction prices above follow from its last two lines. This controls the linear step at the actual broken Dirichlet field. A zero of all nonlinear nodes and both phase rows at once remains open.
+
+[Signed source](r508_physical_material_integral/moderate_signed_primitive.py) · [Directed receipt](2026-12-07-e68bc6c3-R540-signed-primitive-receipt.json)
+
+## Approximate selected responses
+
+Separately, four new true-source floating-point shots used the original 19601-panel R512 selector and its two cap and gauge columns. Each shell used 192 material angles and a three-point Gaussian rule split at the material control breakpoints. The small response sizes in the [selection receipt](2026-12-07-e68bc6c3-R540-selected-radial-response-receipt.json) are numerical measurements of the dyadic candidate. The certified weak estimates above do not assume their accuracy. The run records every selected-vector SHA256 and the actual pull. The full directed residual for these four particular solutions remains to be bounded.
+
+[Assembly](2026-12-07-e68bc6c3-R540-select-response-columns.mjs) · [Selector](2026-12-07-e68bc6c3-R540-select-response-columns.py)
