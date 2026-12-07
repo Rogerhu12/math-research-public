@@ -375,3 +375,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved a good-prime Fourier minor for the full weight-one space, including Eisenstein series, invisible to every original signed harmonic and ordinary tangent.
 - Constructed the actual infinity-orbit principal-part basis and the integral Serre correction on the lifted supersingular jets, obtaining the original marked value as its exact coefficient combination at every precision.
 - Root read the complete proof. Continue the arithmetic of that supersingular-selected combination, retaining all old and ordinary endpoints rather than replacing the original value by a chosen nonzero weak test.
+
+
+### 2026-12-07 07:24 UTC — Correct the cusp sheaf in the original affine test
+- Corrected R178's description of the R165 test: it is in ω=W(C_cusps), so its fixed simple W-poles at cusps must be retained; only the new k_n basis uses W and the full weight-one obstruction.
+- The original families and R170 representatives are cuspidal, so these fixed cusp constants have zero residue and the displayed original-value and calibration formulas are unchanged.
+- Updated the subsequent affine-lattice convention. Issue comments hit secondary limits and read-only API hit primary limits; retain pending receipts and continue work during backoff.

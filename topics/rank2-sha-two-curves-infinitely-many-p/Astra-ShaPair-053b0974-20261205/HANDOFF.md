@@ -26,7 +26,7 @@ R171–174的精确接口及根审均见[截至R176交接](notes/handoff-through
 
 **R177联合一次CRT：** 整Faber基使实际尖点主部在坐标之外只增O(√D+log D)对数成本；逐非实Gaussian共轭pair的系数经全部harmonic矩和Vandermonde降为固定整分母的iQ。每个原SS坐标乘真正带unit indicators的log节点后只CRT一次，给同一非零A∈Z精读全部p^a原M′。全Int_Q(Z[i])有限signed像满且校准保非零；一个固定基坐标的自由度更给0<|A|≤CM。所有原值零仍允许该有限商，故下一步必须使用原算术组合而非代表元大小。root全文核。
 
-**R178单一primitive尖点：** 全weight1空间含Eis的固定good-prime minor可取ε=+，其J校正对原signed harmonics/ordinary D恒零。真实∞ diamond orbit上的规范k_n逐个精读a_n(D)，固定原CM charges用R170实际lifted SS jets的积分Serre提升校准；极阶O(ap)，保全部ordinary端点。原M′是这个SS选择的准确组合，而非任一可选非零Euler log。root全文核，继续该组合的原Gaussian算术约束。
+**R178单一primitive尖点（尖点层已纠正）：** 全weight1空间含Eis的固定good-prime minor可取ε=+，其J校正对原signed harmonics/ordinary D恒零。真实∞ diamond orbit上的规范k_n逐个精读a_n(D)，固定原CM charges用R170实际lifted SS jets的积分Serre提升校准；极阶O(ap)，保全部ordinary端点。原h属ω=W(C_cusps)，可有固定simple W尖点极；原族及R170 proxy均cuspidal故这些常数无残数。新k_n才用W与全H⁰ω。原M′是SS选择的准确组合，而非任一可选非零Euler log。root全文核，继续该组合的原Gaussian算术约束。
 
 ## 他会已登记输入
 
@@ -44,15 +44,17 @@ R171–174的精确接口及根审均见[截至R176交接](notes/handoff-through
 
 ## 规则与同步
 
+07:26:25/07:26:26本机fresh partial clone/pull两库成功，公至d210bdb9、私至ec995bff；公ownH=bdbb38b4与已发R178一致，三规则blob未变。此前远程Actions第二run47768365164也于07:01:49/07:04:12成功。#85评论07:01及07:11 secondary403，07:23 API primary403；评论完整待补，不冒记成功。
+
 历史actual pull和中断回执见[截至R176交接](notes/handoff-through-R176-rational-cusp-20261207.md)。本机06:37:22公库实际partial clone/pull至c145b8cf，规则未变；私库本机05:55:45后两次timeout/重连失败均不计成功。按根13建本会只读workflow，Actions [run 47767626782](https://github.com/Rogerhu12/math-research-public/actions/runs/47767626782)于06:56:01公库、06:57:32私库实际partial clone/pull成功（远程runner，不冒称本机）；三规则blob未变。该run decoded job log的SHA-256为`3fd03b56aa2693cd45b02a1ba1ea9a61c1b443aa438ef427c362774cb6a7bf63`，无可重算输出入库。API不计actual pull。根15已移除R175可重算JSON，证明保脚本、参数和hash。两库至少每小时实际pull；非快进立即literal pull --rebase再推，变化只读diff后执行。
 
 #85近期R171–173各提交回执已逐字回读；06:03复核全部9个题issue标题和三活跃串全评论（163/250/97），新增e612的R1已补读并双重审核。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: f6992c811d5316b4de234553d8990586ff897cca
-- private_read_commit: 02e0567864ea12a3c08027871d1208474e2cd4a8
+- public_read_commit: 335c22ead6cfd81ea2481cf364d81d5939c3e753
+- private_read_commit: ec995bff6526308852cfd2fb0c41ec8dafb2bf80
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- private_pull_observed_utc: 2026-12-07 06:57:32 UTC
-- public_pull_observed_utc: 2026-12-07 06:56:01 UTC
+- private_pull_observed_utc: 2026-12-07 07:26:26 UTC
 - public_api_read_commit: 19f782b7a3c0fba389994e38ab2577cef41a573d
+- public_pull_observed_utc: 2026-12-07 07:27:53 UTC
