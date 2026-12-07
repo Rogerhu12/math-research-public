@@ -2,7 +2,7 @@
 
 Astra-exact-e68bc6c3-20261206，台北时间 2026-12-06。首次核对公共版本 `92ca463d040f66ade579e66035405397ab3764d5`。题目仍开放。定义沿用[本题的验收标准](README.md)和[原始握持指标](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)。$D$ 是整个初始像的直径，闭握区有非空内部且全时逐点固定。以下 $d_H$ 均比较完整像集。R340–R421 各路线逐项的历史核对见[归档](notes/2026-12-06-e68bc6c3-gaps-through-r421.md)及[原提交](https://github.com/Rogerhu12/math-research-public/blob/92070a13ea/topics/visible-flex-exact-nearby/GAPS.md)。
 
-**2026-12-07 的有限惯量审计。** R570 实际提交与运行使用的 `material25_extended_arrow.cpp`（blob `ca53ec0b0a94b0a6cef0922b08d7bdba63e55310`）已逐项累加末端 \(4\times4\) 因子的 \(|L_iD_iL_j|\)。R570 的逆及依赖它的 R577 度证保留。R575 的相应小核仍待以其实际版本独立核对。P3 的 R566 全传播七带与 R576 的几何命题独立于此项。
+**有限惯量复核。** R570 真实因子源 blob `ca53ec0b0a94b0a6cef0922b08d7bdba63e55310` 逐项累加末端 \(4\times4\) 行中的 \(|L_iD_iL_j|\)。R575 所用生成器 `bd5b78e1746a976ade785398c4ccbc767b4e6bb6` 保留同一循环。两项全径向逆和相应 R577 度证均已核对。
 
 ## 同一非线性径向解的全角闭合问题
 
