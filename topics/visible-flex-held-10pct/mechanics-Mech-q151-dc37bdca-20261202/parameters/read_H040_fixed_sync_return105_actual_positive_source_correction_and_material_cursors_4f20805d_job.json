@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-fixed-sync-return105-650-positive-source-correction-and-cursors",
+  "script": "read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d.json",
+    "--plan-sha256",
+    "6282b96de3a339157abe682285d30472efdd62f39a1b1fb336fa8989a6051d90",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

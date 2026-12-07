@@ -139,3 +139,11 @@ R97原作业146379182217（47601112973、attempt46）计算及归档成功，发
 322从原305档确认真实Timeout及一次场更新。旧c1fc…组完整4436块，新90f660…场余力.000307056823仍高于2×10⁻⁵；新组2752/4436，剩1684。324恢复原17件科学文件、真实新位移与两指行程、G5 raw梯度、两组五候选及六项累计数组，从当前2752游标接续。原3027壳坐标、3021壳方向与2簧、各驻定和独立源门不变，已满旧组不重算；不生成邻角。[原停点](results/runs/47745916090/extension-1-read-H080-soft-free270-actual-material-progress-after-the-five-field-trial/output/actual_H080_soft_free_270_after_the_five_fields_at_tile_3744.json) · [续算作业](parameters/contact_H080_soft_free270_from_the_changed_field_and_2752_complete_material_tiles_4f20805d_job.json)。
 
 第11节历史逐量记录以固定原文提交`27398df2202ee722f802f2ffcf6bbb94e663281d`保存：97924字节、SHA `35bee35be333330835883e467e3b18e82e513e3b17ac3170b6758a94bcd037ee`。[25节索引](notes/section11_measured_comparisons_4f20805d.md)的标题、1–494行连续范围及每段含换行SHA已逐字核验；当前结论仍以报告及后续实际逐量表为准。
+
+第98次实际双仓pull于2026-12-07 04:11:18.880045／04:11:26.027161 UTC完成，根及课题README均未变。[原1548字节记录](results/runs/47601112973/extension-47-rules-refresh/output/rules.json) SHA `f04f033bc1f8aa507e177862b166a0e61723ec57bf971b3c6fdd2806f6dbe026`。截至227批的两份历史日志和复现说明以原提交`d16e0a3e97b0cae0e7da33890d7ef7452227db31`完整保存；两索引的119／91个标题、666／947行和各段SHA已逐字重拼核验。
+
+### 第325批：正权105°实停点与同厚M17井鞍
+
+H4固定同步返105°原作业146295903277计算失败、归档成功；纯读官方488383字节档16028394031，SHA `0c3a4f1755c9aeacb842f5c56b9c3a5711acf76a5e763f2e496d30390cfd37d0`，分开最后已存场、Armijo试场和各自游标，原停止原因以实际成员为准。[105°回读作业](parameters/read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d_job.json)。
+
+90°M17原作业146297246772于04:08:56完成计算，04:11:34完成归档、04:12:12发布失败。纯读官方5492198180字节档16028841574，全SHA `389b172938918e513f8d6cd34a899da14663f9eba403bcc8c58612f2fb183729`；沿真实source `3dc1f12235c0ad425eefe6f3b6f9c92d0f75112d`，同h=.00218 mm的两角色各按G3/G5取鞍减井，并与原M15同源对比。双根未受理则净垒留空，未从步骤成功标志推断数值。[M17回读作业](parameters/read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d_job.json)。两项均不新增平衡或材料积分。

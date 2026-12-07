@@ -1,0 +1,14 @@
+{
+  "name": "read-a90-M17-measured-connected-roots-and-signed-barrier-at-h00218",
+  "script": "read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--request",
+    "{task}/parameters/read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d.json",
+    "--request-sha",
+    "ce6f16adaf0acd69e9b3d07dd4bccdee180c9fdc5a0fb13e64272ce370e7bd95"
+  ]
+}

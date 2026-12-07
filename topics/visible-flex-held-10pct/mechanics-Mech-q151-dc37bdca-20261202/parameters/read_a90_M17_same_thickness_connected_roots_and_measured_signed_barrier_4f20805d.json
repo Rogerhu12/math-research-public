@@ -1,0 +1,27 @@
+{
+  "archive": {
+    "run_id": 47717520831,
+    "job_id": 146297246772,
+    "source_commit": "3dc1f12235c0ad425eefe6f3b6f9c92d0f75112d",
+    "archive_id": 16028841574,
+    "archive_name": "q151-extension-47717520831-1-a90-K65-M17-connected-endpoints-from-the-measured-M15-pair-at-h00218",
+    "archive_bytes": 5492198180,
+    "archive_sha256": "389b172938918e513f8d6cd34a899da14663f9eba403bcc8c58612f2fb183729"
+  },
+  "producer_entry": [
+    "scripts/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.py",
+    "a7945d5a7d4f670be43a6293f63fb6f35172800ca802e20ac8dd5bd67511edb9"
+  ],
+  "producer_request": [
+    "parameters/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.json",
+    "aac0fd2db21a53cf6a3527b0022596fd73b8e1f9edac9ccc18b935f677fc9941"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d_job.json",
+    "2d236d4046c510ab8309d92e8fbed7b5289655c9db96ae441091894a7c6c2191"
+  ],
+  "original_reader": [
+    "scripts/read_a90_original_M13_connected_pair_and_source_cursors_4f20805d.py",
+    "906ef128d9495501d4bfa20ffe83ff9ecb7f222a2e8a543b7704970f7ffe5857"
+  ]
+}
