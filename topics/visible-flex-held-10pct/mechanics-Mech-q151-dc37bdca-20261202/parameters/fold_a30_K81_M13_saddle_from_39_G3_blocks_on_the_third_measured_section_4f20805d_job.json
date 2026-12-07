@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-M13-saddle-third-section-after-the-original-39-G3-blocks",
+  "script": "fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.json",
+    "--request-sha",
+    "81a1bdbea5d5e3c5c39449d0951dc9a5517745ccac398f1309e791f71e2cbdd9",
+    "--minutes",
+    "265"
+  ]
+}

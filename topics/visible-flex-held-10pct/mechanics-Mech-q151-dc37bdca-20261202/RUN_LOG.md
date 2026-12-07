@@ -205,3 +205,10 @@ R101实际双仓main拉取于公开05:37:30.312960、私有05:37:32.951053 UTC�
 ### 第331批：启动失败后的原双仓拉取
 
 R102于06:04 UTC请求重跑原已完成规则job，原运行47601112973随后为startup_failure且仍标attempt50，未生成本轮双pull记录。331在独立新运行执行同一原`rules-refresh`任务；入口和命令与原239批逐字相同。此次只拉取两库main、核README对象与差异，实际完成时间和状态以新`rules.json`为准。R101上一实际双pull仍为05:37:30.312960／05:37:32.951053 UTC。科学作业329、330按各自固定提交继续。
+
+
+### 第332批：30°原第三鞍截面的实际续算
+
+330确认原#305因时间预算停止。已受两个固定截面C=5.64311996805／5.41868441290 mm的力区间负／正；第三点C=5.62948837703 mm的G3仅39/328块。332校验原3.922GB档和六个完整来源，恢复第三点的原状态、原父、39块索引及成员，接剩289块、该点G5及后续必要求根。原6600坐标／6592允许方向、h=.00365 mm和已受井保持原值。[续算作业](parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d_job.json) · [实际进度](results/runs/47761349616/extension-1-read-a30-M13-saddle-and-same-wall-signed-barrier-against-the-accepted-well/output/a30_K81_M13_same_thickness_saddle_and_signed_pair_at_00365.json)。M15的后续必要精度比较依据见[双源条件下界](results/source_receipts/a30_M13_connected_arc_energy_bound_from_the_measured_fixed_sections_4f20805d.json)，未据此填入正式M13净垒。
+
+R102实际公开／私有main拉取于06:15:20.022561／06:15:25.394616 UTC完成，三README对象未变。根已整读[原1548字节记录](results/runs/47761635857/extension-1-rules-refresh/output/rules.json)，SHA `62c8da7739a334352a1c49588f665bb042effbaea041495a4c0e2d8fa8c4939e`；原运行47761635857／1、job146437299920。18份已完成历史复现日志以固定57abb729原文和连续分段SHA保存，主线09605cf8c37a4a66eeae2b3aec0c00b2a994a6c0释放138499字节；全部127标题／1430原行经逐字重构核验。

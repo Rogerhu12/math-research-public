@@ -284,3 +284,8 @@ python scripts/contact_H040_return105_positive_material_search_after_the_measure
 ### 第331批原规则拉取
 
 继续使用`scripts/rules_pull_private_sparse_index_4f20805d.py`（5128字节，SHA `b815923d1b64a96b2d15e56ee15005c1ae2629fed1610de4f973d5d34cbd52f0`）。其单项原命令为`python scripts/rules_pull_private_sparse_index_4f20805d.py --work work/rules-checkout --out work/rules.json`；凭据仍只经现有工作流的进程环境与git命令传入。新独立运行不重派已启动的科学任务。
+
+
+### 第332批：30°原鞍支第三截面
+
+[入口](scripts/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.py)8483字节、SHA `34f7bd2fb4024df9907e00f0286999cb35712e28db984275e73194559e6b84f3`；[参数](parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.json)922字节、SHA `81a1bdbea5d5e3c5c39449d0951dc9a5517745ccac398f1309e791f71e2cbdd9`。按[登记job](parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d_job.json)运行。完整官方ZIP及330小进度均先验签；恢复共同负母、两已受截面的G3/G5六个来源，再恢复第三G3实际父态与39个原块。原归档核验恢复后释放ZIP。沿原292求根流程仅执行鞍支，已受井由316原件引用；完成后才按各源鞍减井给净、膜和弯差。`restored_third_M13_saddle_section.json`登记此次实际恢复成员集和第三点游标。大数组继续只归档、仓库保生成器与哈希。

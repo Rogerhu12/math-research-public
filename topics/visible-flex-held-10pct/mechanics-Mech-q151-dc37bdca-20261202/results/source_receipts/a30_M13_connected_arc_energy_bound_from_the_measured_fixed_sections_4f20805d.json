@@ -1,0 +1,80 @@
+{
+  "schema": "q151-measured-connected-arc-energy-comparison-v1",
+  "angle_deg": 30,
+  "h_mm": 0.00365,
+  "K": 81,
+  "contract": "5ffe9e370f455cd57d8533494b9fb6bca4a2c7137658ce0d168e6cb4fc20e086",
+  "common_negative_state": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652",
+  "M13_saddle_status_at_source": "Both bracket endpoints are accepted fixed sections. The M13 saddle is still pending.",
+  "left": {
+    "C_mm": 5.418684412899014,
+    "F_interval_N": [
+      6.922912604803701e-8,
+      6.982291328177417e-8
+    ],
+    "slope_interval_N_per_mm": [
+      -3.344203760050439e-7,
+      -3.344201723745239e-7
+    ],
+    "state": "9b7693e485357e58b5e852b9ff186543cd2e81bb47cb16eaa4e21d64825e9121",
+    "parent_state": "6b8de6ac1b1e4970295da2b7a7310f2697a597b30c472f77bad6df4f5eb0d574"
+  },
+  "right": {
+    "C_mm": 5.643119968047737,
+    "F_interval_N": [
+      -4.67816125737226e-9,
+      -4.097245411194273e-9
+    ],
+    "slope_interval_N_per_mm": [
+      -3.218802725866473e-7,
+      -3.218801794127233e-7
+    ],
+    "state": "6b8de6ac1b1e4970295da2b7a7310f2697a597b30c472f77bad6df4f5eb0d574",
+    "parent_state": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652"
+  },
+  "condition": "Both measured sections and the accepted well remain on the specified connected continuation. Along the smooth bracketed radial arc, the signed force has the sign of dU/dC. The saddle sought is the intervening maximum on that arc. Its energy is then at least the energy at the left fixed section.",
+  "calculation": "Let b = U_M13(left) - U_M13(well), and m = B_M11 for the same integration rule. For a higher barrier B, (B-m)/B <= 0.02 requires B <= m/0.98. On the stated arc B >= b. The relative difference is therefore at least (b-m)/b. A measured M13 barrier requires its accepted saddle and well.",
+  "by_rule": {
+    "G3": {
+      "M13_fixed_section_U_J": 1.1095874512189723e-8,
+      "M13_accepted_well_U_J": 1.0778317708005218e-8,
+      "M11_accepted_net_barrier_J": 3.077808342645951e-10,
+      "section_minus_well_J": 3.1755680418450416e-10,
+      "largest_higher_barrier_with_2pct_fine_denominator_J": 3.140620757801991e-10,
+      "conditional_excess_over_limit_J": 3.4947284043050436e-12,
+      "conditional_lower_bound_on_fine_denominator_relative_difference_percent": 3.078494868032836
+    },
+    "G5": {
+      "M13_fixed_section_U_J": 1.1095874409365946e-8,
+      "M13_accepted_well_U_J": 1.0778317682698839e-8,
+      "M11_accepted_net_barrier_J": 3.077807655561809e-10,
+      "section_minus_well_J": 3.1755672666710775e-10,
+      "largest_higher_barrier_with_2pct_fine_denominator_J": 3.1406200566957235e-10,
+      "conditional_excess_over_limit_J": 3.4947209975353997e-12,
+      "conditional_lower_bound_on_fine_denominator_relative_difference_percent": 3.0784928455239204
+    }
+  },
+  "sources": {
+    "fixed_sections": {
+      "commit": "18485e8e07fbd1a447f2d690856106e857330592",
+      "path": "results/runs/47761349616/extension-1-read-a30-M13-saddle-and-same-wall-signed-barrier-against-the-accepted-well/output/a30_K81_M13_same_thickness_saddle_and_signed_pair_at_00365.json",
+      "bytes": 8334,
+      "sha256": "55cf45443f11d33bf6446e51f9431f21e24188005d436eb0572755745c93af71",
+      "quantity": "latest_measured_fixed_section.by_rule.{rule}.source_observables.energy_J"
+    },
+    "well": {
+      "commit": "18485e8e07fbd1a447f2d690856106e857330592",
+      "path": "results/runs/47737042654/extension-1-read-measured-a30-M13-well-and-check-completed-publication-references/output/a30_M13_minimum_at_00365.json",
+      "bytes": 3303,
+      "sha256": "2480c2ca68d183d0a3df10650a2f9b7e6f7bfd3e5db336e3f5f3e2dbcb52cd79",
+      "quantity": "accepted_minimum.by_rule.{rule}.source_observables.energy_J"
+    },
+    "m11_pair": {
+      "commit": "18485e8e07fbd1a447f2d690856106e857330592",
+      "path": "results/source_receipts/a30_K81_M11_connected_well_saddle_and_signed_barrier_4f20805d.json",
+      "bytes": 29459,
+      "sha256": "b9a78b6d319a5687d6d89c232fa8150b855033ba639479b4eb5bc962c8d5dbeb",
+      "quantity": "by_rule.{rule}.M11_saddle_minus_minimum.energy_J"
+    }
+  }
+}
