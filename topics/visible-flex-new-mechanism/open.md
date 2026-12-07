@@ -36,13 +36,11 @@ run **47897502656/J146903930116**，触b0f249bea685fdde30ab8e2c82a3012fb49f14c0�
 
 有限g误.667不能推出任意小残差；弱C¹,¹精确极限＋C²卷积也不等于精确C²解。global另核固定g单H的Gauss–Codazzi约化及真正C²升级条件，详见GAPS。继续构造全域趋零残差及其几何/正则控制。
 
-## B global：同一厚闭球上的两个硬肩、两顶梭面帽与自由环
+## B global：固定材料球的全局存在命题
 
-固定 $W=.105$ 的上下非恒曲率肩、$R=11$ 的两张梭面正帽及所有软过渡已组成同一闭球。统一帽高 $t\in(.08,.09)$ 严格使两条完整镜经线等长。全物有 $540{,}930$ 站、$1{,}081{,}856$ 面及正则极点六迹。有向证给裸 reach $\ge.944$、$D_0<9.418$。直径 $2.08$、深 $.055$ 的凹片随真的长圆弧座走 $4.00$，整族 reach $\ge.943$，两材标幅 $>2.88757$。两肩与两极帽各有精确的旋转内蕴度量。剩余任务是让两个完整自由环也具有同一个材料圆作用。 [完整闭体、管与物形工件](results/R940-the-fixed-equal-meridian-sphere-with-two-entire-saddle-shoulders-and-two-spindle-caps-has-a-continuous-tube-through-the-whole-moving-panel-family.md)
+构造一个含原完整圆座、与选定正旋转度量 $g=\lambda(z)g_{\rm round}$ 精确等距的 $C^2$ 厚闭球。若成立，固定材料坐标上的圆作用与真实刚动内凹在开领精确拼接，即给时间在 $C^2$ 拓扑下连续的族。两时 $3.95,4.00$ 的两标幅均 $>2.83757$，切除体积 $>.037$ 使其中至少一时的全体刚动不变惯量差 $>.0033$。新裸载体的连续管若能证明，保持原全柱宽即可把管半径经保护带转给所有时刻，凹片本身须用随相水平中心而非裸载体的固定轴段。[装片转移与两幅同相](results/R940-the-moving-panel-retains-its-normal-tube-at-smaller-radii-and-its-removed-volume-detects-unmarked-change.md)
 
-现已用实际物形的调和电势选自由纬线，使两条真硬边的材料角均固定。整球调和焊合的最细网全正，细网两边角差 $<6.7\cdot10^{-16}$；用 64 个纬度区间分别拟合标量密度，软区最大绝对对数误差仍为 $.689648$。零模与二模的物理通量相关在三网分别为 $-.07571,-.07260,-.07136$。对任意内区换标，若实际度量达到 $1$ ppm，连续相关绝对值必须 $\le10^{-6}$。 [两边界通量门、实际形导与整球注册](results/R940-the-two-hard-boundary-circles-of-a-complete-soft-annulus-impose-a-one-ppm-harmonic-flux-test-under-arbitrary-interior-registration.md)
-
-恢复同一物形的真实 $C^2$ 坐标导数后，三种世界分片支撑半径的全部 $540{,}930$ 站和 $1{,}081{,}856$ 个三角形都保持正向。所留半径 $.24$ 直接给整球六迹，两个硬芯误差 $<3\cdot10^{-14}$；两端固定到二阶的真实径向样条使最大绝对对数 Gram 误差为 $.617185$。保持负肩和腰的全部位置场时，正帽可以改变梭面轴比、高度和独立的四、六模边界高度，并逐点保留其材料度量。原全物上九种轴比与五组新非线性帽均已实价，真正两软环仍须求解。[实际帽与材料六迹](results/R940-the-positive-cap-of-the-joined-sphere-admits-independent-even-physical-Dirichlet-modes-with-its-entire-round-material-metric-fixed.md) 在真实非脐镜经线的一小段外侧，可以用完整空间改形独立调节任意有限组镜偶边界通量和模量；已证明的局部邻域大小还不足以判定能否把全部通量调至目标。 [完整六迹和径向样条](https://github.com/Rogerhu12/math-research-public/actions/runs/47873922007/artifacts/16085160428) · [实际软环的局部形状自由](results/R940-the-complete-physical-soft-annulus-can-adjust-any-finite-set-of-even-boundary-flux-modes-by-smooth-changes-in-one-real-meridian-neighbourhood.md)
+固定 $g$ 后，也可求一个全局平均曲率 $H$，在全部共形 Killing 矩条件下用唯一 $T$ 满足 $\operatorname{div}T=dH$，再解 $H^2-|T|^2/2=K_g$。有界二形的弱极限只给 $C^{1,1}$；固定材料上的统一 Hölder 控制等额外正则性可升到真正 $C^2$。原 $540{,}930$ 站的 506 参数计算已实返八个联步，最大绝对对数误差 $.63224\to.51120$，仍缺固定度量、几何参数与时间范围后的全域细化。完整历史、邻题量词及独立活动支路见 [GAPS](GAPS.md)。[冻结度量的精确实现与正则性](results/R940-one-global-mean-curvature-equation-characterizes-the-frozen-metric-sphere-carrier.md)
 
 ## C exact：双肘球的全像障碍与全时具厚度和双幅的闭环面
 
