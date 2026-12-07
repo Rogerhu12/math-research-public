@@ -57,3 +57,46 @@ In the complex Tate chart of the original point use the short Abel path from \(-
 For the actual archimedean \(a\), the product \(\prod_u S_{\alpha^u}(a)\) is a nonzero algebraic integer in \(\mathbf Q(\zeta_p)^+\). Its norm is a nonzero integer, and each of its other conjugates has absolute value at most \(p^{\varphi(d)}\). There is therefore a coefficient embedding \(u\) of the surviving packet with \(|S_{\alpha^u}(a)|\ge p^{-(p-3)/2}\), on this very cusp. The selected differential has first coefficient of that size divided by at most \(p^{O(1)}\). Its uniform Cauchy bound on the circle of radius \(1/2\) makes its linear integral on \([-t,t]\) strictly larger in absolute value than the remaining terms when \(|t|<\exp(-C''p\log p)\). This contradicts vanishing of the path integral. As \(J=t^{-2p}+O(1)\), (1) follows. In particular the fixed-\(p\) possible rational invariants under (1) can be enumerated effectively without specifying a denominator set or a cubic field.
 
 For the final claims, if a pole occurs at true depth two then \(v_q(n)\ge p^2\); with a second larger exceptional prime \(r\), \(pr\mid v_q(n)\). In either case \(\log n\ge p^2\log(2p-1)\). Over a totally real \(F\) apply the cubic base change and the derivative moment of the two-neighbor reference to each type that now has new rank in every system. R1928 uses a quadratic sign difference; [R1932](../results/R1932-original-four-isogeny-monomial-full-height.md) uses the three-dimensional representation from the four-kernels. The present bound applies to the augmentation representation of the three actual *two*-kernels. Uniform nonvanishing of the two required central data for an arbitrary varying \(F,p\) is still open.
+
+
+## How many systems can lose the original cubic rank
+
+Write \(L_\infty=1+\log^+|J|\). For an unordered even type \(\{\alpha,\alpha^{-1}\}\), let \(b_\alpha\) count the complex systems for which all three actual neighbor differences have torsion image. This includes every system with no new rank over \(F\). With \(d=\operatorname{ord}\alpha>4\), whenever
+\[
+                  d\ge 8\sqrt p\,2^{\omega(d)}
+\]
+one has, with an absolute constant,
+\[
+                    b_\alpha L_\infty\ll p^2\log(2p).                 \tag{3}
+\]
+In particular the bound varies with the number of systems that fail to detect these particular two-kernels. It applies for all rational \(J\), and makes no assumption on \(k=\mathbf Q(\sqrt{J-1728})\).
+
+The physical cusp fixes a single complex additive frequency \(a\ne0\). Put \(e_p(x)=e^{2\pi i x/p}\) and average \(|S_{\alpha^u}(a)|^2\) over the invertible exponents \(u\bmod d\), keeping \(a\) fixed. If \(b=(x^2-d_0)/(y^2-d_0)\) has order \(e\) modulo the common kernel of the characters, its normalized weight is \(\mu(e)/\varphi(e)\). The total absolute weight summed over \(b\in\mathbf F_p^\times\) is \((p-1)2^{\omega(d)}/d\), by counting the \(\varphi(e)\) elements of each order in the quotient. At \(b=1\) the sum along \(x=y\) and \(x=-y\), with their common origin counted once, is \(p-1\).
+
+For \(b\ne1\), write \(s=x-y\). The number of pairs over \(s\) is \(1+\eta(bs^2+c)\), where \(\eta\) is the Legendre symbol and \(c=d_0(1-b)^2\ne0\). The constant contributes zero. Expanding \(\eta\) with its quadratic Gauss sum and completing the square gives the remaining sum exactly as
+\[
+                 \eta(b)\sum_{z\ne0} e_p(cz-a^2/(4bz)).
+\]
+Both coefficients are nonzero, hence its absolute value is at most \(2\sqrt p\). Thus, at this same \(a\),
+\[
+ \left|\frac1{\varphi(d)}\sum_u|S_{\alpha^u}(a)|^2-(p-1)\right|
+             \le 2\sqrt p\,(p-1)\frac{2^{\omega(d)}}d .              \tag{4}
+\]
+In the stated range some embedding of every surviving rational packet has \(|S_{\alpha^u}(a)|\ge\sqrt{p/2}\). This use of (4) is archimedean. [Weil, *On some exponential sums*, PNAS 34 (1948), 204–207](https://doi.org/10.1073/pnas.34.5.204).
+
+When \(b_\alpha>0\), the union of the torsion packets occupies exactly the fraction \(b_\alpha/s_0\) of the entire type orbit. Indeed scalar conjugacy bijects the systems above any two conjugate unordered types and preserves the condition on the rational quotients. The pigeonhole construction above therefore produces the integral correspondence with
+\[
+             \log(2+\|T\|)\ll (s_0/b_\alpha)\log(2p).
+\]
+Its image of each difference is zero. As \(b_\alpha\le s_0\ll p\), a Tate path of length \(\exp[-C(s_0/b_\alpha)\log(2p)]\) beats both the period lower bound and the polynomial Cauchy constants. Equation (4) supplies the first coefficient on the very same surviving system orbit and cusp. Comparison with \(J=t^{-2p}+O(1)\) proves (3). For bounded \(|J|\), (3) follows from \(b_\alpha\ll p\).
+
+Across all even types of order \(>4\), the number of complex systems for which the two-neighbor augmentation is zero over \(\mathbf Q\) is consequently at most
+\[
+              p^{3/2+o(1)}+O\!\left(\frac{p^3\log(2p)}{L_\infty}\right).       \tag{5}
+\]
+Indeed the orders omitted by (3) have \(d\le p^{1/2+o(1)}\), and their types number at most \(\sum_{d\mid p-1,\ d\le p^{1/2+o(1)}}\varphi(d)\le p^{1/2+o(1)}\). Each has \(O(p)\) systems. There are \(\asymp p^2\) systems in total. For integral \(J\), write \(D=|\operatorname{disc}K|\). The [principal CM period bound, (2)](2026-12-07-mixed-periods-at-the-principal-cm-lattice-for-a-varying-original-cartan-field.md) substitutes into (3) to give
+\[
+ b_\alpha \ll \sqrt D\,\log^2(2D)\log(2p),\qquad
+ b_\alpha\ll h_K^2\log(2p)/\sqrt D\quad(D\le p^2).                   \tag{6}
+\]
+The same holds if \(L_\infty\) is a fixed positive proportion of \(1+h(J)\), with the corresponding dependence in the constant. Thus for \(D\le p^{2-\delta}\) and any fixed \(\delta>0\), all but \(o_\delta(p^2)\) systems have actual new rank over \(F\) in this archimedean range. For \(J>1728\) each of these has analytic order at least three over the same totally real cubic field, by the two-neighbor base change theorem. For \(D\le p^{2/3-\delta}\), (6) also gives \(b_\alpha=o_\delta(p^{1/3}/\log p)\) separately in every type satisfying (3). Subtracting from the \(\gg p^{1/3}/\log p\) systems with \(L'(g,1)\ne0\) in that type leaves \(\gg p^{4/3}/\log p\) systems in total with a zero of order at least two in the individual factor \(L(g\otimes{\rm Std}_H,s)\). The denominators covered independently by (1) still have their explicit integer obstruction even when \(L_\infty\) is small.
