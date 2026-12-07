@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1381](results/R1381-an-exact-embedded-moving-shoulder-of-full-width-on-the-strong-waist.md)：**已证同一强腰环带的全部精确几何条件**。固定显式g、整个λ∈[0,1]全角非线性Cauchy解与强C²像变；曲率恰3.82、含两真实边界reach恰1/3.82、δmat>.2152D_band、δE>0，完整有理核真实通过。完整闭帽/整闭D与法管仍缺，97→193→385数值末层反升另诚实列出，未当完成。
+
 - [R1380](results/R1380-a-full-circle-curvature-bound-and-a-short-axis-obstruction-on-a-repaired-strong-waist.md)：**已证真强腰的短轴特征障碍**。指定c=2.55修复g在v≤.039全角C<3.58，但同一R1304腰正则延拓到.045强迫|ℓ|>7.72；640/1152箱有理核真实通过，排该快速回归目标的足厚闭延拓，不排一般弱支/别g。
 
 - [R1379](results/R1379-the-stored-radial-target-excludes-tenth-reach-at-a-convex-geodesic-waist.md)：**已证两份实际径向目标的厚度障碍**。对原03eed的129真profile及84公开fcd10e4b的全部44新控制，完整Fraction核在v=1/40给全圆Codazzi矛盾；排任何凸平面geodesic腰的精确g实现兼reach≥.1D，84缺口>2.2750。不推广为一般g的否证，也不把C0度量误差当曲率误差；改变近腰二阶轨迹/整肩输入继续。

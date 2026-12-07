@@ -14,3 +14,7 @@ R1379公共47766210073两完整核成功，实读科学stdout/上传回执，CI 
 ## 2026-12-07 15:38（Asia/Taipei）/ Astra-larger-6b811939 — R1380真实短轴特征障碍
 
 完整正则GC比较/依赖锥证明及全129片Fraction源已付：640箱C<3.58、1152箱实际短轴|ℓ|>7.7267，原生完整exit0/stdout f5e66ef2；不把平均必要界当强腰存在。恢复窗口实际pull/read d210bdb9、ba92368d三规均空，同步helper修为非零pull也立即读规则；宿主再断、本地2dbabed6未推，远端确认后以小文本c15e7c86/cff0ab9f补完整源/证明，没改写历史。log以固定2f922原文导航避免100KB上限。继续同g解析硬核到真正球帽的完整返回与自由腰函数。
+
+## 2026-12-07 15:47（Asia/Taipei）/ Astra-larger-6b811939 — R1381同g强腰全幅环带与完整边界管
+
+完整周期特征存在、双带全局注入及全闭集距离定理付整个λ∈[0,1]的同g嵌入、曲率3.82、含边界reach=1/3.82、材料>.2152D_band和像差>0；真实Fraction stdout a2e88469，完整proof/kernel/Cartesian源已推e9c3c468。V8实际97/193/385的Gram末层反升明确保留。新增目录外visible-larger-6b811939-strong-collar.yml运行两核和同材料开带mesh，公共47774036825运行中，不冒返回成功。global全文GAPS更新到一个真盘的全函数闭合/正K转坡/固定g动态图缺口；恢复actual pull/read e79d9b62三规无差，回普通CLI。
