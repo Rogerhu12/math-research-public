@@ -1,0 +1,22 @@
+{
+  "previous_world": 47750499099,
+  "source": {
+    "commit_sha": "48cd98940221cec9f5dad5071e964e55e1933097",
+    "content_sha": "8281ed2d5dde39950f6da9b24690113954677663"
+  },
+  "radius": 0.24,
+  "material_metric": "Euclidean",
+  "stationary_material_subdisk": 0.12,
+  "center": [
+    0,
+    1.8,
+    -0.2
+  ],
+  "test_normal_radius": 0.375,
+  "curvature_plateau": -2,
+  "ramp": [
+    0.12,
+    0.17
+  ],
+  "phases": 9
+}
