@@ -1,0 +1,35 @@
+name: Enclose every stored short chord on the actual new crown
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-directed-proof-of-the-single-short-route-across-the-lambda-star-crown.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore only the previously saved true short path
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy python-flint
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9837bb7de3a4451ddef3d48413d1f0c9ff025cd6" -o eval.py
+          test "$(git hash-object eval.py)" = '9837bb7de3a4451ddef3d48413d1f0c9ff025cd6'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16021652868/zip" > retained.zip
+          echo 'ed36e64f0b3f9336553a4157a3ea0e0c2d768baa0ede024af32b4ae20436875f  retained.zip' | sha256sum -c -
+          unzip -p retained.zip '*actual-crown-four-mark-paths-652.npz' > retained.npz
+      - name: Check each true point and enclosing material path with directed arithmetic
+        run: python eval.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-complete-single-short-crown-route
+          path: out/
+          if-no-files-found: warn
