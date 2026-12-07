@@ -15,7 +15,7 @@ $$
                    f_\Omega\le p^{3/4-\epsilon}
                    \quad\Longrightarrow\quad J\in\mathbf Z.          \tag{1}
 $$
-阈值独立于 $L$ 和所有三个原角。这里的 $p$ 角与两个小层一起出现在原有向模曲线及同一个点上；导子是**乘积角本身**的导子。允许裸立方分拆域、二挠域、旋转域各自有大导子。证明不使用仍待进一步匀整化的高 $L$ 复高度估计。
+阈值独立于 $L$ 和所有三个原角。这里的 $p$ 角与两个小层一起出现在原有向模曲线及同一个点上；导子是**乘积角本身**的导子。允许裸立方分拆域、二挠域、旋转域各自有大导子。前三节独立证明整性，第五节另付完整联合系数域上的复高度。
 
 ## 1. 真有向源
 
@@ -81,3 +81,59 @@ $$
 对原低低角 $\theta=\chi_2^a\chi_J^b$，若 $\theta_2,\theta_3\ne1$ 且 $\theta_p=1$，原低低源的所有可见相对因子确实具有全局根数 $-1$。二处球形或 Steinberg 的除代数侧无法给非平 $\theta_2$，三处深零 cuspidal 的除代数侧在分歧 $M_3$ 单位上平凡；$p$ 处原 Cartan 平线直接给 split toric Hom。其它位球形可选 split，实位权二须 division。由 Tunnell–Saito 的逐处判别及互反得到负号，[Cai–Shu–Tian，§3A Lemma 3.1](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf#page=35)。这本身未给实际秩一。若 $9\mid p+1$，三阶商 $\Gamma$ 对所有非 $p$ 处实际三阶惯性平凡，不会清掉这两个野因子；若改用满 $\rho$，其在任一出现的真实三阶旋转惯性上非平。
 
 具体在 $2$ 处，$M_2/\mathbf Q_2$ 未歧，反圆分奇阶且惯性阶至多三的角均由 $\mathbf F_4^\times/\mathbf F_2^\times$ 的三角给出，均匀子 $2\in\mathbf Q_2^\times$ 取一。若 $3\nmid v_2J$ 且 $v_2J>0$，潜在好约化所需真惯性含三阶（$12\mid e\,v_2\Delta$ 及 $3v_2 c_4=v_2J+v_2\Delta$）。原 $p$-挠忠实见到它，故 $\rho_2$ 是该线生成元。若 $\theta_2\ne1$，某一 $j=\pm1$ 因此使 $\Omega_2=1$，无须限制 $v_3(p+1)$。在 $3$ 处若 $\theta_3$ 与所观测的 $\rho_3$ 属同一非平线，可同样用选择 $j$ 清掉它；此处的假设须由实际局部角验证，不能仅凭两个角的阶都为三。尚未从一个已知 $\theta$ 的导子小推出某个 $f_\Omega$ 自动小，亦没有把同一点的 deck 共轭计作第二个独立的秩一参考周期。
+
+## 5. 联合 Hecke 与 deck 的整对应
+
+除去有限个 $p$，同一原点其实满足
+$$
+    f_\Omega\le p^{1-\epsilon}\ \Longrightarrow\
+          \log^+|J|\ll_\epsilon p^{2-\epsilon/4}(\log p)^2 .          \tag{3}
+$$
+特别是每个已整原点有 $f_\Omega\ge p^{1-o(1)}$，而对**任意分母**有 $f_\Omega\ge p^{3/4-o(1)}$。以下证明不在 $F_g$ 固定之后独立移动 $\Omega$，也不需要 $d_\Omega=[\mathbf Q(\zeta_L)^+:\mathbf Q]$ 有界。
+
+**同一对角的秩零系统。** 令 $R=p^{\epsilon/4}$，在 $(R/2,R)$ 取素于 $6pf_\Omega$ 且在 $M$ 惰的 $k\gg_\epsilon R/\log p$ 个素数。Hecke $T_r$ 把同一 $\Omega$ 的环面列变为乘子阶在 $r$ 下降一级的列的非零倍数：$M_r^\times$ 传递于全部 $r+1$ 条边，局部未歧角在有理均匀子上平凡。固定任一大准确阶 $D=p-1$ 或 $(p-1)/2$，在 $\operatorname{ord}\alpha=D$ 上用第二节的同轴正下界及 R2070 §八相同估计，得
+$$
+ \mathbb E_\alpha|G_{rs}^\alpha-c_r\mathbf1_{r=s}|^2
+     \ll p^{o(1)}\bigl(p^{-1}+f_\Omega^2R^2p^{-2}\bigr).
+$$
+分母是两列真实环类数的乘积；无界的 $\upsilon$ 只改变 $e_\upsilon$ 的单位根系数，Hurwitz 三标记内积也不依赖 $\alpha$。另 $12(3f_\Omega)^2R^2<p^2$ 排除模 $p$ 偶然同轴。求和 $k^2$ 个矩阵元给 $o(k)$，遂有同一个 $\alpha$ 使至少 $k/2$ 个列独立。每个 $T_r$ 在单一本原系统的全部重数上为同一标量，故这个 $\alpha$ 型在**所指定 $\Omega$** 上支撑至少 $k/2$ 个不同的相对秩零系统。其它 $\alpha$ 只能通过保持联合特征对的 Galois 共轭使用。
+
+**联合整格。** 令 $Y$ 为第一节真源的有理下降，$\mathscr J$ 为其 Jacobian；在 $M$ 上按已定标架辨认其几何分量。记
+$$
+   F_D=\mathbf Q(\zeta_D)^+,\quad F_L=\mathbf Q(\zeta_L)^+,\quad F=F_D F_L.
+$$
+因为 $p\equiv2\bmod3$，$(D,L)=1$，故两个实型域线性无交。对满标至原源的商映 $\pi$，用 R2062 §五的整 $p$ 型中心和
+$$
+  E_\alpha=\pi_*\sum_{g\in\operatorname{GL}_2(\mathbf F_p)}
+                 \operatorname{tr}V_\alpha(g^{-1})[g]\,\pi^* .
+$$
+它在 $V_\alpha$ 上为非零公用标量，其余型上为零；系数在 $\mathcal O_{F_D}$。在有向源上另取
+$$
+       B_\kappa=\sum_{t\bmod L}(\zeta_L^t+\zeta_L^{-t})u^t.
+$$
+因 $u^c=u^{-1}$，每个 $u^t+u^{-t}$ 是有理整对应。$B_\kappa$ 在 $u=\zeta_L,\zeta_L^{-1}$ 两槽上皆等于 $L$，其余全为零；$u$ 的取向依第一节随物理 $\kappa$ 定标。满 Weil 分量上的远 Hecke 与标记变换可交换；若在一个几何分量上行列式返回时需经过反射，$u$ 与 $u^{-1}$ 互换，所以对称的 $B_\kappa$ 仍与全部远 Hecke 交换。中心 $E_\alpha$ 亦与这两个作用交换。两个整和及其全部共轭在 Hodge 范数下的算子范数为 $p^{O(1)}$，分别由拉回取迹度、有限群阶和 $2L$ 控制。
+
+在指定的 $(V_\alpha,\{\kappa,\kappa^{-1}\})$ 对中，出现的不同远 Hecke 系统至多 $m\ll p$：逐一扭 $\alpha^{-1}$，在 $p$ 惯性变为 $1,\alpha^{-2}$，精确导指数一，皆来自固定 nebentype 的 $S_2(\Gamma_0(36p),\alpha^{-2})$。保留源上所有实际重数，合计时每个不同系统只占一个评价槽。如 R2062 §七，先逐坏素去 Euler 系数，用整重 Sturm 界和好 Hecke 代数的谱分离，选 $m$ 个素于 $6p$、大小 $\le p^{O(1)}$ 的 $t_i$，使 $a_{t_i}(g)$ 的评价矩阵可逆。这项在真 $(\alpha,\kappa)$ 槽内做，不遍历所有的 $\kappa^b$ 后再声称只有 $O(p)$ 个系统。
+
+将上述至少 $k/2$ 份好系统及其在**两个标签同时固定**的 Galois 作用下的全闭包列为好。它们的全部同时共轭在固定的对应嵌入上仍为空的 Mordell–Weil 槽，因为这个零维结论是有理 Hecke 模与有理 Galois 模在联合分解后的结论。固定嵌入的坏槽至多 $m-k/2$。令 $d=[F:\mathbf Q]$，取两个实圆分域各自的基 $\zeta^i+\zeta^{-i}$（从 $i=0$ 到次数减一）再两两相乘得 $\beta_s$, $1\le s\le d$；所有嵌入绝对值至多四。构造 $md$ 个整对应
+$$
+        Z_{si}=\operatorname{Tr}_{F/\mathbf Q}
+                       (\beta_s E_\alpha B_\kappa T_{t_i}).
+$$
+逐项的系数迹是有理整数，且 $\|Z_{si}\|\le p^{O(1)}$。每个 $(\alpha,\{\kappa,\kappa^{-1}\})$ 共轭槽上，迹中只有相应的一个域嵌入有贡献。可逆 Hecke 评价与基的独立性给这 $md$ 个对应的有理线性独立。任何整组合在坏槽上的全部 $d(m-k/2)$ 个共轭评价均为实代数整数；两组不同评价的最大距离至少一（取一非零差的全部共轭用范数）。令组合系数从 $0$ 到 $B$，把这些评价各分为长 $1/2$ 的区间。选择 $\log(2+B)\ll (m/k)\log p$，可使
+$$
+           (1+B)^{md}>(1+C p^C md B)^{d(m-k/2)} .
+$$
+得到一个非零整差 $T$，杀全部坏对且 $\log(2+\|T\|)\ll (p/k)\log p$。成倍的域次数 $d$ 在此被计算到变量和约束两侧，且 $\log d=O(\log p)$。这一步并无一个固定 $g$ 的全部本原 $\Omega^b$ 都好的前提。
+
+**原点及尖挠。** $TZ$ 为挠。事实上对任一选定的 $g$-嵌入及 $H/M$ 角 $\lambda$，先在有理点上写 $\sigma^tZ=u^tZ$，再取 $\lambda$ 投影。$T$ 与 $H/M$ 的 Galois 作用交换，$B_\kappa$ 的每个共轭只保相应的一对 $\lambda,\lambda^{-1}$；另一方面 $T$ 在该联合槽若非零，该 $g$ 就是上述与这对 $\lambda$ 相容的好系统。把 $T Z$ 送到所有对应的简单因子及其重数上的 $M$-同态，第三节的 Nekovář 结论逐个使它的有理点模分量消失。因此 $T[P-c]$ 亦挠，其中 $c$ 是在该复尖所选的一个几何尖：$dT[P-c]=TZ-T[dc-D]$，后项由 Manin–Drinfeld 为挠；毋须逆转 $d$ 的二初部。点 $T[P-c]$ 定义于 $H\,\mathbf Q(\zeta_{6p})$。
+
+可用两枚有控制大小的真实 Hecke 对应杀这个挠点，不损失 $L$ 的幂。令 $N=6p$，由 Linnik 在模 $2N$ 的两个互素剩余类 $N-1,2N-1$ 中各取一枚素数 $r_1,r_2\ll p^C$。二者互异且皆 $\equiv-1\bmod N$。在 $M$ 惰，故每个算术 Frobenius 提升在二面体 $\operatorname{Gal}(H/\mathbf Q)$ 均为反射，平方一；即使 $H/\mathbf Q$ 在 $r$ 分歧，剩余次数仍至多二。在 $\mathbf Q(\zeta_N)$ 中亦为平方一。原模曲线和其 Jacobian 在两处都有好约化。令
+$$
+                       U_r=T_r^2-(r+1)^2 .
+$$
+在保全部 Weil 配对分量的真 Jacobian 上 Eichler–Shimura 给 $T_r=\mathrm{Fr}_r+r\langle r\rangle\mathrm{Fr}_r^{-1}$；$\langle r\rangle=\langle-1\rangle=1$ 由标量作用。若第一次 $T_r$ 交换两个 $M$ 分量，二次已返回原几何分量，恒等式即 $T_r^2=\mathrm{Fr}_r^2+2r+r^2\mathrm{Fr}_r^{-2}$。原点和尖差在原剩余域上均被 $\mathrm{Fr}_r^2$ 固定，故 $U_r$ 杀其于 $r$ 以外的挠部分；此处用好约化的素于 $r$ 挠专化单射。两枚 $U_r$ 乘积杀整点的全部挠。对任一规范系统 Deligne 给 $|a_r|\le 2\sqrt r$，故 $|a_r^2-(r+1)^2|\ge(r-1)^2>0$，所有共轭算子范数均 $p^{O(1)}$。替换 $T$ 为 $U_{r_1}U_{r_2}T$ 后仍保同一好槽，且 $T[P-c]=0$。这里不将包含 $L$ 次环类扩张的挠指数直接取为 $2L$，无需预设全源在三处纯环面约化。
+
+**复尖首项和完整周期。** 因 $(D,L)=1$，$F_D$ 的任意嵌入可在固定 $\kappa$ 的同时延至系数域；固定实际 $\zeta_p$ 和原尖不变。R2070 §四的准确阶二阶矩给某个共轭 $\alpha'$ 使 $|S_{\alpha'}|\gg\sqrt p$：对 $z\ne1$ 的圆锥 $x^2-d=z(y^2-d)$，$t(x-y)$ 在无穷处有简单极，非平 Artin–Schreier 层乘至多固定个点处驯分歧的 $\kappa$-Kummer 层，导子界不依赖 $\kappa$ 的阶。$z=1$ 同样给 $p+O(\sqrt p)$。$T$ 在每一个成对共轭槽非零，故在这个 $\alpha'$、同一个 $\kappa$ 中有一个真正存活的好系统。按 R2062 §四的满标首一向量与有限矩阵系数比较，其在原尖的首项模 $\gg p^{-C}$ 且整条微分的 Petersson 范数 $\ll p^C$。变大的 $\kappa$ 的模型坐标仍全是单位模，$2,3$ 端的有限型固定。若为二旧型，首项两个 étale 系数的差及 $\mu_2$ 起于四阶的事实同第三节；$3$ 端恰选定一个相反方向。Cauchy 估计于是使相应原积分在 $0<|t_\infty|<p^{-C'}$ 内非零。
+
+另一方面令 $v=\int_c^P$ 为完整源 Jacobian 的路径对数。其 Hodge 对偶范数 $\ll |t_\infty|$，而 $Tv$ 为源上的真实整周期。源 Belyi 度 $\mu\le C|\operatorname{PGL}_2(\mathbf F_p)|\ll p^3$，分支在固定三个 $j$ 值。R1928 §五的穿三点球面图提升及嵌入管闭形式给任一非零整周期范数 $\ge c/\mu$，常数与原 $Y$ 无关。这支付了随 $L$ 增大的源，未给单独一个等源因子的周期套相同界。若 $-\log|t_\infty|>C(1+p/k)\log p$，得 $Tv=0$，与同一真尖的存活微分积分非零矛盾。宽 $6p$ 给 (3)。最后由 R2061 主类 CM 比较，整 $J$ 有 $1+\log^+|J|\gg p^2$。结合 (1) 即得所述两个排除范围。
