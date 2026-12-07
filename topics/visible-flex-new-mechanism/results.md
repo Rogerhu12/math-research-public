@@ -208,3 +208,13 @@
 - [An entire thick initial torus, exact meridian distances, and nine periodic binormal continuations through their measured width](results/R940-a-complete-thick-torus-on-a-nonconvex-spine-has-exact-meridian-distances-and-a-periodic-binormal-continuation-of-nine-moving-marked-ovals.md)
 
 - [Local physical control of any finite set of mirror-even flux modes on the two prescribed boundary circles](results/R940-the-complete-physical-soft-annulus-can-adjust-any-finite-set-of-even-boundary-flux-modes-by-smooth-changes-in-one-real-meridian-neighbourhood.md)
+
+- [被多余单侧接受门拒绝的两完整log方向](notes/2026-12-07-two-full-log-cone-directions-reveal-an-extra-monotonicity-gate-and-the-actual-weak-axis-coordinate-layer.md) — 805a2452；0接受，不等于几何失败。
+
+- [世界flat-collar球图的完整有向pencil和双端径minimax](results/R940-a-world-defined-flat-collar-sphere-map-has-one-complete-signed-orientation-pencil-and-an-exact-two-sided-radial-minimax-problem.md) — c3cfd0d5。
+
+- [实际全正世界球图与仍未闭合的径度量](notes/2026-12-07-the-full-orientation-selected-world-chart-is-positive-but-its-balanced-radial-metric-is-still-far-from-common.md) — 34358244；全正且log5.398425，非共同g。
+
+- [完整材料环的两标量物理误差和精确伴随](results/R940-complete-material-rings-reduce-a-rotational-comparison-metric-to-two-scalar-physical-errors-with-an-exact-adjoint.md) — 79de2737；真实全环积分与相位均微分。
+
+- [十次完整材料环物形更新及全部实际拒步](notes/2026-12-07-ten-canonical-full-ring-physical-steps-preserve-finite-geometry-but-the-two-ended-metric-error-remains-large.md) — 78c75d10；47873004246全log10.13495→10.08730，art16083623718，不达共同g。
