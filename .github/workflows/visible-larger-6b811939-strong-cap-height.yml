@@ -1,0 +1,51 @@
+name: Larger exact strong-cap eight-label certificate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-strong-cap-height.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_strong_cap_height.js'
+permissions:
+  contents: read
+jobs:
+  eight-label-certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p topics/visible-flex-larger-amplitude/runtime
+          git fetch --filter=blob:none --depth=1 origin 0def576f8240863358265b08976bf3a93a479137
+          git pull --rebase origin main
+          git rev-parse HEAD | tee topics/visible-flex-larger-amplitude/runtime/read-commit.log
+          git diff 0def576f8240863358265b08976bf3a93a479137 HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee topics/visible-flex-larger-amplitude/runtime/rules.diff
+          test ! -s topics/visible-flex-larger-amplitude/runtime/rules.diff
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Whole original cap and additional directed height integration
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          node computations/larger_strong_cap_enclosure.js 50000 | tee runtime/original-cap.log
+          node computations/larger_strong_cap_height.js | tee runtime/eight-label.log
+          sha256sum runtime/*.log > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-strong-cap-height
+          path: topics/visible-flex-larger-amplitude/runtime/
+          retention-days: 30
+          if-no-files-found: error

@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1372](results/R1372-certified-eight-label-budget-for-mirrored-strong-caps.md)：**已证同强帽八标预算**：精确R1368帽及其c≥.806平镜副本在四分材料相移下，全E3八标minimax>.79730462346330；真闭延拓若D≤3.555即可得>.2242D，无需腰椭圆承担宏幅。两真实射线高度用原有向核新积分，根独立实跑；共同g闭肩、全体reach/像变仍未付。
+
 - [R1371](results/R1371-a-positive-clock-target-with-finite-intrinsic-isometry.md)：**已证指定目标度量**：真实normal初态的完整共振加复钉参考g全域λmin≥.061224701；在(π/6,π/8)的曲率标量Jacobian严格落于(.71856631706610,.71856631706611)，故完整Isom(g)有限。全冷源及有理核，未证明闭体等距实现、宏幅或reach。
 
 - [R1370](results/R1370-a-finite-intrinsic-clock-step-on-a-thick-closed-sphere.md)：**已证明有限步原型**：任意4整除N，同一厚闭球存在真N阶非环境材料等距和连接该一步的共同g强C²闭族；完整内禀等距群有限，中途正像差，reach>.80、D<5.36。重复步的材料下界仍仅原小幅弦差，未达到20%；三方向全肩方程另列待解。
