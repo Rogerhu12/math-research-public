@@ -1,0 +1,35 @@
+{
+  "archive": {
+    "run_id": 47717105722,
+    "job_id": 146295903384,
+    "source_commit": "4f10b2a19efdf7b305a74f2693211977883e549d",
+    "archive_id": 16022175141,
+    "archive_name": "q151-extension-47717105722-1-a60-M11-actual-finite-free-chord-saddle-from-its-measured-eight-row-field",
+    "archive_bytes": 16192761,
+    "archive_sha256": "b3926f639b2f517f2f1ab93d5b9af4b5c15a6ca0f12373b378829083d6e43986"
+  },
+  "producer_entry": [
+    "scripts/fold_a60_M11_equilibrium_after_a_finite_release_of_the_original_chord_4f20805d.py",
+    "3370ed817d6d95a980fa3f3b072f8ee5995833d395a9f44b25943b39fbdde609"
+  ],
+  "producer_request": [
+    "parameters/fold_a60_M11_actual_finite_free_chord_saddle_4f20805d.json",
+    "07064e01c150fd3604ac627740526c77d58ec7acea9ad4031eced32d19353ad4"
+  ],
+  "producer_job": [
+    "parameters/fold_a60_M11_actual_finite_free_chord_saddle_4f20805d_job.json",
+    "f6e047893c9227d7709df0e1008813450724245e35aade88c7f412ab526995db"
+  ],
+  "released_minimum": [
+    "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-minimum-from-its-measured-eight-row-field/output/finite_M11_free_chord_local_branch.json",
+    "d6367dc0e20a001d49d7d5b006fbc90a91373129b63183b3e5c3b16808410ace"
+  ],
+  "fixed_minimum": [
+    "results/runs/47712100813/extension-1-read-completed-302-303-contact-and-a60-original-numerical-documents/output/a60_minimum/measured_original_chord_at_M11_affine_field.json",
+    "c4842877e1f7b67361e55e0004d2184b7ccce3f2074d4f6a3a41c8d8f485f05a"
+  ],
+  "fixed_saddle": [
+    "results/runs/47714984157/extension-1-read-completed-M15-pair-and-a60-saddle-original-numerical-documents/output/a60_saddle/measured_original_chord_at_M11_affine_field.json",
+    "f0716e7c5e36128f4e70a5ea517bcb8a1279300a54f8717435fd1b73ede22eb3"
+  ]
+}

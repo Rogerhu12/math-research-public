@@ -1,0 +1,14 @@
+{
+  "name": "read-a60-M11-finite-free-chord-saddle-and-compare-its-measured-well",
+  "script": "read_a60_M11_actual_finite_free_chord_saddle_and_same_thickness_pair_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_a60_M11_actual_finite_free_chord_saddle_and_same_thickness_pair_4f20805d.json",
+    "--plan-sha256",
+    "b4874f8c9fdf494f3b5b756328b86743819bc811e01a0e3ba658e9ceab346e1a",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
