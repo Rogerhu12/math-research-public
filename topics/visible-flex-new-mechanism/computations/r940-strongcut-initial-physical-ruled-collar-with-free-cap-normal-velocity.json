@@ -1,0 +1,15 @@
+{
+  "body": ".18 original asymmetric strongcut and controlled return",
+  "source": "21bf55ab9e887eca08e040d304e5cd9a2ae15c80",
+  "phase": 0,
+  "hard_labels": "Four marked waist points, same registered phase derivative and nine independent smooth perturbations",
+  "new_2304_hard_generator_grid": 2304,
+  "stepsize": "<=.00048; compared to retained different 1536 grid",
+  "full_velocity": "Cauchy directrix and varying vertical conormal through j=0 open cylindrical seam, then flat C2 full receiving cap lift; tangential three-component fields, exact caps' rigid generators and smooth C4 Cartesian directions approximate the true normal",
+  "normal_relaxation": "Each free label can choose W independently in -2 W b. Its value and jets do not define a surface. Report physical field and relaxed residual separately.",
+  "physical_spacings": [
+    0.145,
+    0.095,
+    0.071
+  ]
+}
