@@ -1,23 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "378: correct the same H060 fixed-free80 4197-dimensional material field using its three measured gradients and paired Koiter/contact potential differences at the original 8192 source points.",
+  "purpose": "380: receive the actual H080 fixed-sync return310 accepted material step and current trial source cursors from the signed completed physical archive.",
   "jobs": [
     {
-      "name": "H060-fixed-free80-measure-small-8192-work-from-three-complete-trials",
-      "script": "contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+      "name": "read-H080-sync-return310-after-one-measured-material-step-and-next-trial",
+      "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
       "args": [
-        "--request",
-        "{task}/parameters/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.json",
-        "--request-sha",
-        "448e45e68f2b0f92ffad04658d68d2c0f8b42f480858c7b61949715934d44afd",
-        "--cache",
-        "{cache}",
+        "--plan",
+        "{task}/parameters/read_H080_fixed_sync_return310_after_the_first_measured_4096_step_and_next_trial_4f20805d.json",
+        "--plan-sha256",
+        "05d0949acbfd13aa55f1216f51c7cf907f3084a41fd7cd08dfd858af35ef2dae",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     }
   ]
