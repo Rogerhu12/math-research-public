@@ -15,7 +15,6 @@ jobs:
       matrix:
         step: [300000,200000]
     steps:
-    steps:
       - name: Restore immutable geometry sources and the new certified center family
         env:
           GH_TOKEN: ${{ github.token }}
