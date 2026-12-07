@@ -8,7 +8,7 @@ $C=.20,d=.17,P_b=2.05$ 的上盘、弯平下盖和第二正曲率 CMC 下盘都�
 
 全闭共同度量给出两条三维法向通量与一条标量 Herglotz 恒等式。原 $P_b=2.05$ 的真实边界通量两相均 $>5.64642$；四个边点和极点同时排任何内外选择下的全正支撑中心。另有完整严格等距的负曲率平移方片，原尺度法半径 $.49$、两态无权二形差行列式积分 $>9.23$。已实际试的四个空间组件中，跨球均正的摆放初径却为 $3.99278$，未取得闭面。 [四足和真实全圈通量](results/R940-four-true-rim-feet-exclude-every-positive-support-center-for-the-eccentric-positive-outlet.md) · [闭面恒等式与显式有限方片](results/R940-a-whole-exact-translation-saddle-can-supply-the-opposite-sign-in-the-closed-common-metric-herglotz-identity.md)
 
-新母盘先检查裸上盘的自洽初径、全刚体标幅、两侧法球与不指定补面形状的双端测地飞行。256 组预设径向参数中，3204 个有正出口且进入相应初筛的截面/法向组合，16 行、9 个不同参数与朝向通过首个有限网。保留的四张实际整盘都有独立的 $97\times256$ 六迹和真实曲率；例如 $C=.26,d=.23,P_b\simeq1.71124$ 的飞行检验有 $.07468$ 的有限余量，工作半径 $.31030$，32 标 RMS $1.03376$。四个新物的原圈 2692608 个点对与两种半径，在全飞行长度估计中长弦区均无未决，短弦区仍有 34.5–37.9 万项单向充分估计未决；全部有限的真实飞行矛盾数为零。完整闭面仍需构造。 [新真正自由飞行筛选与物理场](scripts/r940_search_new_positive_exit_donors_with_both_unconstrained_tangent_flights_before_selecting_any_lower_cap.py)
+新母盘先检查裸上盘的自洽初径、全刚体标幅、两侧法球与不指定补面形状的双端测地飞行。256 组预设径向参数中，3204 个有正出口且进入相应初筛的截面/法向组合，16 行、9 个不同参数与朝向通过首个有限网。保留的四张实际整盘都有独立的 $97\times256$ 六迹和真实曲率；例如 $C=.26,d=.23,P_b\simeq1.71124$ 的飞行检验有 $.07468$ 的有限余量，工作半径 $.31030$，32 标 RMS $1.03376$。四个新物的原圈 2692608 个点对与两种半径，在全飞行长度估计中长弦区均无未决，短弦区仍有 34.5–37.9 万项单向充分估计未决；全部有限的真实飞行矛盾数为零。完整闭面仍需构造。对于 $C=.31,d=.27$ 的新整补帽，三相联合空间图与整初形/一二时间导的独立尝试均失败；最佳几何阶段只在训练网上接近曲率门，未获连续的共同度量。 [整帽真实时空场和独立核](notes/2026-12-07-three-complete-free-caps-on-the-new-positive-outlet-before-the-temporal-jet-solve.md) · [新真正自由飞行筛选与物理场](scripts/r940_search_new_positive_exit_donors_with_both_unconstrained_tangent_flights_before_selecting_any_lower_cap.py)
 
 ## 大幅圆盘的两次完整否证
 
