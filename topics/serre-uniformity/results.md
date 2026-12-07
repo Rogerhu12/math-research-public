@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2081：真二号与满相对三初旋转的剩余窗**：[R2081](results/R2081-the-true-dyadic-sign-and-full-relative-three-primary-rotation.md)。原K=M，Ω=χJ^bρ^{±1}满且非平。两小处野、原二号k在2未歧时，真2-sign测试Θ=ΩχkNorm给实际F三分之四全分母排、整数近线性；二未歧精确等价v₂J≠4。另去二标的真实3p源允许任意k：Ω₃平给f三分之四，Ω₃野且β避κ±给f三分之一，整窗均近线性。后一新增限L≥9，L=3和j=0旧窗不重计；各处只用所选Ω的实际导子。
+
 - **R2080：原有理立方的两个三歧号近平方整性窗**：[R2080](results/R2080-near-square-integrality-and-hecke-multiplicity-for-the-two-ramified-three-signs.md)。原J=t³，3|D_K取S=D_K；原三号L=Q√−3(t²+12t+144)在3歧则取S=|disc L|^(p)。两行各自给S≤c p²/log⁴p迫整、S D_K^{3/2}≫p²/log²⁰p；第一行D_K≫p^{4/5}/log⁸p。真实p/3定向源、有限三型、W3/9交尖核与旧中央零均逐项支付；第二行全程保去p，任意二号及原分母。此前两toric较小窗被本条包含，不重计；大导子仍开。
 
 - **R2079：变化同商的二分点全窗与原旋转消惯性**：[R2079](results/R2079-the-full-two-division-conductor-window-with-original-rotation-cancellation.md)。原K=k₂、2惰，若H₂/k在2未歧或原p射影惯性在2含C₃，则任意有理J均有√D f₂>p^{3/4−ε}；特别3∤v₂J时适用。两个二处角都野时用完整ρ选Ω=θ₂ρ^{±1}消野，真实fΩ≤C f₂、√D fΩ小先迫整，再接旧R2042/R1837全排原裸f₂窗。任意增长L、两p型奇偶、同q物理首槽与全原分母均付；原整数/Gaussian/2歧旧窗不重计。
