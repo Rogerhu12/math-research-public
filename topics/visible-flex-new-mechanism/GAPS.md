@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-截至 2026-12-06 23:20 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
+截至 2026-12-07 00:58 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
 
 ## 当前固定对象
 
@@ -19,5 +19,12 @@
 新的联合场以同一离散上帽的 58 个实际空间点和单位方向同时满足两弦（6.77540、3.07979）、平板宽 $.368514$、全部正材料星符号和所有异号球。相对三角形 Gram 误 $4.44\cdot10^{-15}$。方向与实际入射面法的最大偏差为 $1.57508$ 弧度。不能从该场推出一张光滑可接帽。源把相邻多边形弦定为真材料弧长；保住所有这种弦而完全不移动这些顶点无法光滑实现。同一物体已在17个离散源之间连续校正，末源由真实测量的初物标点建立。该源的全部子面Gram误差 $6.67\cdot10^{-15}$；保留原方向时有向球超额 $+.03113$、相邻材料真局部支持超额 $+.58024$。全16条硬接收脚的共同姿态搜索仍有 $+.71703$ 的超额。进一步工作须同时改变空间场、可积分的rim框和整帽法向。[三个真实精化、修正后的全帽与所有价格](results/R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md)
 
 一阶全局时间谐波只能给闭面刚体运动；这个严格排除不限制当前非谐波实物。已作的空间双盘、螺旋通道、固定平口和其他机制有不同适用范围，不能把某个旧物的否证挪用到新物。[时间一谐波排除](results/R940-a-single-temporal-fourier-mode-on-a-closed-isometrically-moving-surface-can-only-give-a-rigid-motion.md)
+
+
+## 新闭球与原上帽的整圈检验
+
+原强腰的完整上帽重新按原采样代码加回 $1.34e_y$，独立腰线与 16/32 个材标误差小于 $5\cdot10^{-14}$。两个初网的整圈四道真实测地脚价格均通过。在保持初始内蕴三角边长、只准四边形真正展平后换对角线的连续求解中，末态仍有 $+.98686/ +1.81476$ 的超额。因此现有这两条空间上帽路径还不能接回原负腰。另已证真闭体所有非凸部分以上的各个连通截部均凸，只有已核为同一分支的点才能据此共用支撑平面。[测量初物、换边与整圈接收](results/R940-sliding-a-convex-auxiliary-disk-gives-the-entire-asymmetric-stadium-cap-a-macroscopic-material-chord-change-at-one-fixed-metric.md) · [闭体截部凸性](results/R940-every-component-above-the-whole-soft-stadium-return-is-convex-in-the-closed-solid.md)
+
+单位圆半球给出另一张完整正帽。在固定整半球度量和正宽圆领上，任有限个 $m\ge2$ 傅里叶边界高度都有光滑真实非线性族，完整边界的位置与外法线首导由同一高度的圆周 Hilbert 变换和 $|D_\theta|$ 决定。用于产生这些嵌入的辅助南半球度量随参数改变。把两个整圆帽接在混合曲率旋转环带两头，已找到严格的 $m=3$ 全闭非刚性首速，初面 reach 至少 $.60$、直径至多 $3.6$；原 $L=0.6108744883$ 的二阶零/六模两口匹配，但三网三阶共振余量收敛到 $10.592705$。仍要在**同一个选定度量**上得到有限幅闭族。该输入与体育场腰的实际初面、指标和宏标数据分开。[整圆帽边界控制及非平测地边](results/R940-a-thick-smooth-positive-disk-with-a-nonplanar-closed-geodesic-boundary-can-bend-at-one-fixed-metric.md) · [两整帽和混合曲率带的全闭匹配](results/R940-two-complete-round-hemispheres-have-a-transversely-matched-three-wave-infinitesimal-bending-through-a-regular-mixed-curvature-belt.md)
 
 此前所有数学命题、邻题检查、文献和旧对象的明确限制均保存在[完整前一版缺口清单](notes/GAPS-2026-12-06-2320-before-the-complete-cap-normal-and-rim-test.md)。完整已有结论可在[索引](results.md)定位。
