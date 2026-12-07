@@ -41,3 +41,7 @@
 ### R178 补篇：原单尖点 Euler 行的完整 Hecke 转置与唯一自身移位块
 
 [完整证明](results/R178-supplement-complete-hecke-transposes-of-the-two-original-euler-rows.md)。对真正 corrected h+v 的 primitive∞·diamond 高极支撑，所有好 T_n 的完整 Euler 输出精确为 a_n 倍原行，含 r|n 的 Euler 导数项；[u,G]由两原 CM 恒等式和完整 residue theorem 为零。几何不同 conductor 极点不因此给独立原 Euler 行。匹配 study t 的自身 V_t block 有真 (1−2α_tV_t+V_t²) 例外，其余块零；保 ordinary p-shell，不以 D 的一阶SS mask消 V_pD 的 p+1 阶极。一般多cusp mask 不在单轨道退秩断言内。
+
+### R175 补篇：两条实际 CM 分支的同余序与原 period 理想
+
+[完整证明](results/R175-supplement-the-cm-branch-congruence-order-and-the-original-marked-period-ideal.md)。实际两 normalized CM family 的好Hecke像为B={(x,y):x−y∈TΛ}，conductor=TΛ²，完整整q格由H+、W=(H−−H+)/T生成且与B完配。按原Ωp、d0、2δ相位规范，两marked元素为(M137,0)、(0,−M219)。故Λ-Fitt0(B/J)=M137M219/T，Λ-Fitt1=(M137/T,M219/T)，并有conductor余商的两精确因子；T-DVR的Smith指数是min(r1,r2)−1及max(r1,r2)。同余阶(T)不迫两原元素生成conductor，原非消失正是未付的first-Fitting特化。

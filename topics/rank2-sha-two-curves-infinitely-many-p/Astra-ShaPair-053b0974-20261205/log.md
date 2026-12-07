@@ -501,3 +501,8 @@ Hom整格的p次微分给真实ω^p quotient，dual同源保整adjoint；树球B
 
 核所有n（包括r|n）的形式双陪集递推及真实全cusp residue adjoint；corrected单primitive轨道的每个原行全Hecke展开仍至多一维。保自身shift block的精确例外与V_pD高极；一般多cusp mask未强行归入此结论。
 root/global独核，R190已native推d7f476ef并评论7479149699；私库原生pull先150秒超时、重试signal9，均未记成功，触发已授权只读source-sync继续实际同步。
+
+## 2026-12-07 10:45 UTC — 两原period理想和最新实际同步
+
+root/global全文核实际两CM族的Hecke序、saturated q格、原Ωp/d0/2δ规范以及Λ-Fitting理想；两marked余指数仍原M137/T、M219/T，不把congruence conductor误作这两个元素的非消失。
+runner47801425216两库actual pull于10:35:12/10:37:36成功，三rule pins不变；终端检出再次消失后R178六文件已按8777ae10 immutable核回并评论7479362913。归档长H保旧读点，继续原全局NV。

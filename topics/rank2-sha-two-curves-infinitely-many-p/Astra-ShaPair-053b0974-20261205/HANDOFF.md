@@ -1,64 +1,58 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
-## 目标、授权和当前状态
+## 目标、权限和当前状态
 
-固定 E137、E219，证明无穷多个研究p上至少一条通常Sha[p∞]有限；继而固定同一曲线证明几乎所有p的Sha[p]=0并处理全部剩余primary。**两目标均未完成，持续研究。** 基域Q、通常Kummer条件、两原标记不变。题面与私库QUEUE已存在，未改；来源只读。仅写本会子目录，另有根13授权的只读source-sync workflow。
+固定E137、E219，证明无穷多个研究p中至少一条通常Sha[p∞]有限；再固定同一条证明几乎所有p的Sha[p]=0及有限剩余primary有限。**两个目标均未完成，持续研究。** 基域Q、通常Kummer条件和原两个marked值不变。题面及私库QUEUE已存在且未改；来源只读。只写本会子目录，另有根13授权的只读source-sync workflow。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，并跟进#84/#86。root唯一ref/树/issue写入者；original做原Euler整算术，literature做实际marked与文献，global专做全局缺口和归先独立审查。全部证明见[results](results.md)，准确未决命题见[GAPS](GAPS.md)和[open](open.md)。本版精简前全文为[截至R188固定星交接](notes/handoff-through-R188-fixed-stars-20261207.md)，递归保留所有旧读点和故障回执。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。root唯一ref/树/issue写入者；original研究原Euler整算术与真marked对应；literature核文献及全局输入；global专门全局缺口审计。完整证明索引[results](results.md)，未决式见[GAPS](GAPS.md)/[open](open.md)。本次精简前全文[截至R190交接](notes/handoff-through-R190-full-kernel-20261207.md)递归保留全部旧读点、故障和归先。
 
-## 开工首件与文献现状
+## 开工首件、文献和归先
 
-先读原三会HANDOFF/log/open、原六issue全部462评论、母题R1082/R1084、私库19份BSD交接及路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean同源树及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)与交接档案。已登记结论直接归先；未核到直接解决本题无限量词的已证外部输入。
+已先读原三会HANDOFF/log/open、六issue全部462评论、母R1082/R1084、私库19份BSD交接及路线REPORT。arXiv/已刊/Hexagon/Zenodo/作者GitHub/openai/math/指定RH Lean同源树与公理核查在[文献索引](notes/literature-handoff-index-20261206.md)及旧H。已登记的结论直接归先，未核到直接解决原无限量词的新外部证明。
 
-Schaeffer Math.Z.281(2015) Th1.1(a),(b)已亲读：char0排全部Hecke-stable meromorphic极，charp只限SS。Carayol RIMS884 pp24–26已亲读，R181另付trace-Gram整构造。Wiersema JTNB33(2021) §3.2/Th6.2、Calegari–Geraghty Invent Th1.4及无vexing前件、Katz LNM601(1977)的theta filtration原定理均root/global核；R183残余谱补稿保wild ordinary例外。
+已亲读Schaeffer Math.Z.281 Th1.1的char0/charp区别；Carayol RIMS884；Wiersema §3.2/Th6.2的两inertia方向；Calegari–Geraghty Th1.4含scalar Frob；Katz theta filtration；Kohel thesis Ch7 Cor77/78。BMP2502.00876为Qbar_p几何，LR1原Stark比较仍未证。母R1239 proof blob f5b9ea25a3292f14c8c2a30a55dfc6533d1da88f已root/global完整插值审，fixed multiplicative log坏深上密度趋零可用。母R1240–44不含本会R189固定椭圆非挠点定理。2611.09192仍Nov6 v1，原审中A/B finite Sha、C的c2非消失、D derived log前件均保留。
 
-BMP2502.00876的V4特例仍是Q̄p[[X]]几何；LR1原elliptic Stark比较仍为猜想，不给finite-ring整格或指定CM非消失。母题新R1239（证明blob f5b9ea25a3292f14c8c2a30a55dfc6533d1da88f）完整插值证明已root/global逐式核过：固定有限非挠代数数的任一embedding之log深≥S的坏素数上密度随S趋0。可在预指定正密度ray同时有界深，既非首位unit也非原CM值非零。正在把该已登输入接入实际整障碍。
+本轮root重新读Castella作者2026-02-13版ThA/B/C、(1.4)/(1.5)；literature/global把两原曲线匹配同一四CM constituent三重积，但两个rank2中心零仍阻断ThB。原2处old vectors还不直接落Hsieh的minimal principal-series指数≤1前件；不把same representation作原period恒等式。完整审稿在准备登记。新nasqret CM theta jets读回笔记正在核适用域/Lean原陈述，尚未作为输入。
 
-## 已证接口与最新结果
+c68df43e/d62144c4/8cdcc6c2/e612f9db、7c219f3a、f4d98c13/540b7ae3的原结论均已归先。root另完整读b3a27e91 R1，commit bd7e541d62e3b513f21a2dac44435a419c999abb/proof fa56012a624e002bf7146a42432d9f48afb9c7f7，并#7479362913确认：单S=B·div(E)的b(S)≪k²log k/log p（fixed B为O(p²)），不是共同S_X的短窗或affine height。global10:18新issue聚合无别的主目标解决。
 
-R129/R137付通常primary的全部原角、旧标和任意深度；R153–160保原Robert导类、整MW/tame指数及固定Miller两完整mask。R165–172保两pure族、fine节点、原marked首导与指定partial-Hecke divisor的Artin读数。完整历史接口、归先和证明均在交接档案。
+## 当前已证接口
 
-**同一原源（R175/R180/R181）：** 两原M′是同一G137/D137的两个固定CM测试，完整两族取相反branch；参考d₀非零有2281证书。两个toric槽不可由quadratic selftwist交换。第二charge经−b₀/(d₀δ^m)规范，和第一charge同χ137有理下降、同i_p·136定标，无χ73(p)=1要求。两whole辅助Q-star也由同G137读。
+R129/R137付两原通常primary的所有角、旧标和任意深度；R153–160保原Robert导类、MW/tame实际指数和两个完整移动mask。全部旧接口按档案引用。
 
-**几何校准（R176–179）：** 真有理尺度、factorial/Faber与一次CRT已付，0<|A|≤CM仍容许全bad下非零A/M。原h属于ω=W(cusps)，fixed simple cusp poles须保留（纠错0672839a）；新增k_n属W，完整M1 matched minor J不见signed harmonics。共同Euler图m_p=m−α_pmS_p。R179的双ordinary特殊纤维原mask均pth-power，centered恒1，不检测mixed-characteristic值。
+**同一primitive源，两个原读数（R175/180/181）：** M′137、M′219是同一个G137/D137的两个固定CM测试；整两族选相反branch。d0非零有2281证书，仅是固定old参考。两toric type不可由quadratic selftwist交换。经−b0/(d0δ^m)规范和Galois下降，两charge在同一χ137有理齐次格、同i_p136定标；不要求χ73(p)=1。两whole辅助Q-star也在此源。
 
-**唯一整障碍（R181两补篇）：** 固定p,S、充分大截止，完整余核为p^{b(S)}循环，b≥a；唯一坐标(w₀−α_pw_p)·Λ，原仿射最小分母=max(0,b−v_p(M′+i_p136w·Λ))。trace-Gram、自扭、anti类域论及全部旧/remote槽已付；高j先扩极集再除p。有限集原M′全零仍容许joint零目标同一有理整校准；统一height与实际saving未付。
+**共同整障碍（R176–181）：** 原h在W(cusps)，保固定simple cusp对数极；修正k_n在W。factorial/Faber及一次CRT给0<|A|≤CM，仍容许A/M非零整数。充分大但未控截止的每p完整余核为p^{b(S)}循环，唯一坐标(w0−α_pw_p)·Λ，原仿射分母=max(0,b−v(M′+i_p136w·Λ))。有限批原值全零仍容许同时整校准；统一height/saving未付。
 
-**惰性与复合（R182、R99新补篇）：** 固定λ Lang塔全deck数组只有两个特征根，增层不加独立测试。正密Gaussian ray可同时付所有奇p|Q−1两原Euler单位；cofinite双bad迫任意共享p/正幂原四correlations满足32Xα∈I⁴。平方free且全Qi≡1 modp^a时，惰性原J的Frobenius线给真有理二次矩valuation=min(a,2vJ137,2vJ219)，排相消但无J非零供应。
+**实际极界与全部残余谱（R183/184/190）：** X0(4)用真实E_{p−1} lift，CM值1且fine SS极阶精确B_p，degree O((a+1)X)，首位B_p=1。线性窗的简单系统只留原rho_G与wild ordinary；首位extra权p、unipotent inertia。R190以整Hom格的p次微分映到真实ω^p，dual同源保整adjoint，短环/tree Bessel和整minor范数给全部实际ker T3维数O_N(p/logp)，含wild。非generalized kernel；原Euler列数已同阶，无严格saving。
 
-**短窗与原分量（R183–186）：** 共同X₀(4) mask沿实际E_{p−1} lift精确极阶M=B_p，CM值恰1、degree O_N((a+1)X)，首位M=1。线性窗内p′系数决定第一层候选；simple谱只剩原rho_G与wild ordinary，首位extra为unipotent inertia、权p。三二次域short-product真unit probes与central Frob二阶fixed determinant给原广义分量F_m=sD于O_N((M+1)X log²X)。R186在M+a−1<p把它升至Z/p^a：总同源只加a−1极阶，真实free CM二平面与B/p≤2给B≅R_a[t]/t²。仍未付互补wild的marked值或Fourier投影的整成本。
+**原完整分量（R185/186及补篇）：** 三二次域short-product单位probe和central Frob二阶fixed determinant在O_N((a+M+1)X log²X)窗付原local algebra R_a[t]/t²。M+a−1<p时F_m=sD；去此限制后有限Σs_jV_p^jD，V-degree不统一。canonical quotient用dual differential，无p除法。固定full-old Gaussian ray上原全部CM曲/旧标/diamond逐一归位，两mark共读s=Σs_j barπ^−j乘各M′。未付Fourier投影成本或wild marked贡献。
 
-**R186全极界标记补篇：** 去掉M+a−1<p后，原投影全精度属于有限Σs_jV_p^jD，degree不统一。canonical quotient的微分由dual pullback定义，不除p；在固定full-old ray π≡1 modm₀，各实际CM点/旧标逐一归位，两个原泛函均读同s=Σs_j barπ^−j乘各M′。未宣一般ray或完整F_m=sD，未消wild，也无非零标量保证。
+**固定深与真实局部检测（R187–189）：** 母R1239给任正密ray上的固定三轴probe/real unit深统一C，原两tests的max(t_i(0),t_i(e_r))≥a−C；未造严格saving。Zp余格长C不界Fp群环长。R188原G137/G73及h的固定5/13星给Ω(p)不交SS组、完整jets两列有界Smith损失；完整signed Hecke总和恒零。R189自足Ga×E双site插值和surface交数证明固定原非挠点双place log高深坏素上密度O(√((1+logS)/S))；实际通常local Kummer余格恰2(t_p−1)，正密ray统一有界，**不假设Sha有限**。未界derived Robert标量。
 
-**固定坐标（R187）：** 母R1239在任正密study ray保统一fixed三轴probe/real unit深C，对所有a同一C。原两tests满足max(t_i(0),t_i(e_r))=max(0,b−min(vM′_i,vΛ_r))≥a−C。未构造严格saving。加法ray长C不界residual群环长：深1已可长p。
+**原Euler转置（R178新补篇）：** 对corrected h+v仅primitive∞·diamond有高极时，完整good T_n的原Euler行=a_n倍，含r|n。matched自身V_t block保1−2αV_t+V_t²例外；一般multi-cusp mask不在退秩断言，保V_pD的p+1阶极。不同conductor极点不自动加独立原Euler行。
 
-**真实局部行（R188）：** 两原G137/G73与R166的h保全部标记，固定5/13角log深界给正密ray上的Ω(p)不交SS星、有界两列Smith损失；每primitive方向支撑≥(|SS|−O(1))/6。读的是a+1个完整jets；原h(T₅D)、h(T₁₃D)的完整signed总和仍无条件零。
+**两CM branch与真实period ideal（R175新补篇）：** Λ=O[[T]]上实际两族Hecke像B={(x,y):x−y∈TΛ}，conductor=TΛ²；整q格为ΛH+⊕Λ(H−−H+)/T。两个原marked元素恰(M137,0),(0,−M219)，Λ-Fitt0=M137M219/T，Λ-Fitt1=(M137/T,M219/T)。conductor/J的两项就是Λ/(M137/T)、Λ/(M219/T)，specialization两行同在nilpotent线。两族同余阶(T)没有支付这些特定period的额外指数。
 
-**实际MW点（R189）：** 新自足CM/Ga×E插值证明：任有限组固定非挠E137(K)、E219(K)点，在任正密split ray上去任小上密度后，两place的所有Néron log深同时有统一界。Gaussian双site、surface交数2Ad、整值多项式及同一minor范数全付；高深坏素的上密度尾界为O(√((1+logS)/S))，先固定S再取素数极限。对固定rational P_j及iP_j，真两处local Kummer余格长恰2(t_p−1)，单CM轴t_p−1，因而横向有界，无Sha有限前件。未控制派生Robert类系数或两原M′。
+**惰性/复合（R182/R99补篇）：** 固定Lang tower全deck行只共一个scalar。正密辅助族可同时给所有奇p|Q−1两原Euler单位；cofinite双bad迫全部完整四correlations满足32Xα∈I⁴。inert平方free同p^a辅助族有原两角有理二次读数valuation=min(a,2vJ137,2vJ219)，排相消仍无非零供应。
 
-**R190全残余真核：** 固定fine level上H⁰(SS,ω^p)的实际ker T₃为O_N(p/logp)，wild也含。整Hom格以p次微分给真实weight-p quotient，dual同源保整adjoint；短环/tree Bessel、谱范数和整满秩minor付modp秩损。根亲读Kohel Ch7 Cor77/78。只界actual kernel，非generalized；原Euler列数已同阶，无额外saving或CM非消失。
+## 正在继续的主缺口
 
-**R178完整转置：** 真corrected h+v仅primitive∞·diamond有高极时，所有good T_n的完整Euler行=a_n原行，含r|n；真实[u,G]=0由全CM residue付。自身matched V_t块保1−2αV_t+V_t²例外。一般multi-cusp mask无此全行断言，保V_pD的p+1阶极。
-
-## 他会、当前工作与真实缺口
-
-c68df43e/d62144c4/8cdcc6c2/e612f9db的Smith/normalized class及7c219f3a的signed factorial已归先。f4d98c13/540b7ae3的自由cusp联合quotient未施SS/marked，已归先。global09:52另读b3a27e91/bd7e541d R1及H/log：单Hasse极S=BΣ的b(S)≪(1+B(p−1))²log(2+Bp)/logp，fixed B为O(p²)；不是共同mask，尚无成功p。母R1240–44为fixed multiplicative-log forms与E37固定扭点门，未含本会新椭圆非挠点深度定理。
-
-继续两原CM charge的横向非消失；X₀(4)实际除子及M+a−1<p时原m全精度分量已付，继续Fourier投影与wild的真正整成本，以及fixed-log bounded-depth对共同整代价的作用。固定有限批p同时可解不代无限原值非零；两个different affine类亦可同零。
+需要对任意有限S以外的某原p证明两指定M′至少一非零，或原角阶素因子并集无限。原共同广义分量、局部非零jets、fixed log/MW index、node conductor、generic Kato class均没有证明这个量词。继续原两CM period的全局关系、实际共同整校准的严格saving及原惰性聚合；不以额外未证非消失作为结论。
 
 ## 实际同步与规则读点
 
-最新已核Actions47794498388/job146544734436：公库09:54:13 actual pull 6c42ac44c8a73c27d4b71f67a689b7b48b50371d，私库09:56:10 actual pull 328a9f61278f23dec0cf9001138f39a14b20ae86，三pins同且clean；decoded log SHA256 5c7a3ac0ff27990bb33c150197ac31acec06a04d6b1c732454bf099a9e4112ad。随后公库10:26:42 fresh partial clone及10:28:48 native pull fbb12321253d7f0cc54f642c587b1e62dc3e2241，两公库pins同；R190 native推d7f476efd57f5cb1f4ac92b12e70222555b5c29f并5文件hash核回。私库新clone后pull150秒超时、再pull fetch signal9，不冒记成功；再触发已授权只读runner，继续研究。API不计actual pull。
+native公库10:33:47 pull 534420ea317680fdf71a6b9efc6ad53d62c601fb后推R178补篇8777ae10be8515611c61377c13a8f94879c51337。临时检出随后消失，已按不可变提交6文件精确核回。私库native150秒超时及fetch signal9均记失败；用已授权只读runner继续。
 
-R182/R183/两R99评论退避补齐；R183Wild #7478083828、R184 #7478237279、R185 #7478257745、R186 #7478416504、R187 #7478447010均精确回读。每次actual pull比pins，变更先读diff并遵从；至少每小时两库实际pull，终端不稳时用已授权runner继续。非快进立即pull --rebase循环，不force。
+最新Actions47801425216/job146568200840实际partial clone/pull：公库10:35:12读818edbccc3390de2e81b14c98242b964c389950b；私库10:37:36读2e41aa04618ad4ee9f23dcfc71024f5e1ec3ddb8；三pins未变且clean。decoded log SHA256 171b70b5a0e35254f7eee94951b74a67af8785dedd6cc8f6c9f4a866e789b7a9。API不计actual pull。
 
-token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；不提交可重算输出。自己的研究文件均在本会子目录。
+每次actual pull比较pins，有差先只读差异并遵从；至少每小时两库实际pull。非快进立即literal pull --rebase再非force重试。终端消失时守当前head/root/topic/own-H门以API保全，恢复续native。每条结论提交并#85附SHA，所有近期评论已精确回读。token仅临时CLI；H<10KB、MD<100KB；log每条标题+≤4行；不存可重算输出。
 
-- public_read_commit: 534420ea317680fdf71a6b9efc6ad53d62c601fb
-- private_read_commit: 328a9f61278f23dec0cf9001138f39a14b20ae86
+- public_read_commit: 818edbccc3390de2e81b14c98242b964c389950b
+- private_read_commit: 2e41aa04618ad4ee9f23dcfc71024f5e1ec3ddb8
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- private_pull_observed_utc: 2026-12-07 09:56:10 UTC (GitHub Actions run47794498388)
-- public_api_read_commit: 3dfa57df2fd44038a0a53b3e5dd48a6f7b00d4d4
-- public_pull_observed_utc: 2026-12-07 10:33:47 UTC
+- public_pull_observed_utc: 2026-12-07 10:35:12 UTC (GitHub Actions run47801425216)
+- private_pull_observed_utc: 2026-12-07 10:37:36 UTC (GitHub Actions run47801425216)
+- public_api_read_commit: 0cb70b4623ad1e8553dbd8baf98c5aafd8714449
