@@ -4,11 +4,11 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
-## R1231 与 R1230 的当前缺口
+## R1232、R1231 与 R1230 的当前缺口
 
-[R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md) 固定两条有严格独立点的曲线 $E_j:y^2=x^3+37^j$，$j=1,3$。对充分大的惰性素数 $p\equiv5\bmod6$，令 $h_{\ell,j}(p)=[Y^{\ell(p^2-1)}]G_j(P(Y))\bmod p$，其中 $G_j$ 是固定导子 $2\sqrt{-3}\,37$ 的原生有理函数，$Y$ 是原严格 Lubin–Tate 坐标。圆分 plus 与反圆分 Rubin 两条通常 Selmer 界给 $h_{1,j}=h_{2,j}=h_{p+1,j}=0$。同导子全部第一层有限角色的函数方程给 $h_{3,j}=h_{2p+1,j}$。单独 $h_{3,j}\ne0$ 或单独 $h_{p+2,j}\ne0$ 均足以推出整个通常 $\Sha(E_j/\mathbb Q)[p^\infty]$ 有限。根号为正及已发表的 $p$-奇偶定理还给出充分条件 $h_{4,j}-3h_{p+3,j}\ne0$。[三次条件的证明](notes/2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md)
+[R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md) 固定两条有严格独立点的曲线 $E_j:y^2=x^3+37^j$，$j=1,3$。对充分大的惰性素数 $p\equiv5\bmod6$，令 $h_{\ell,j}(p)=[Y^{\ell(p^2-1)}]G_j(P(Y))\bmod p$，其中 $G_j$ 是固定导子 $2\sqrt{-3}\,37$ 的原生有理函数，$Y$ 是原严格 Lubin–Tate 坐标。圆分 plus 与反圆分 Rubin 两条通常 Selmer 界给 $h_{1,j}=h_{2,j}=h_{p+1,j}=0$。同导子全部第一层有限角色的函数方程给 $h_{3,j}=h_{2p+1,j}$。单独 $h_{3,j}\ne0$ 或单独 $h_{p+2,j}\ne0$ 均足以推出整个通常 $\Sha(E_j/\mathbb Q)[p^\infty]$ 有限。全局根数为 $+1$ 及已发表的 $p$-奇偶定理还给出充分条件 $h_{4,j}-3h_{p+3,j}\ne0$。[三次条件的证明](notes/2026-12-07-two-independent-first-layer-characters-and-the-middle-inert-coefficient.md)
 
-**惰性方向的一条最短剩余命题**是有无穷多个不同的 $p\equiv5\bmod6$ 满足 $(h_{3,1}(p),h_{3,3}(p))\ne(0,0)$。固定有限族的抽屉原理即给同一条曲线。也可在上述任一已证充分条件之间取并集。单个充分条件在某个 $p$ 取零，不能判定该通常主部无限。固定曲线、导子、极点和同导子秩零伙伴都已确定。Faber、Fay 和 Frobenius 展开须控制原标记加权的完整系数；目前正密度的非零子项、有限样本和各因子的单独非零均未证明这个无穷性。
+**惰性方向的一条最短剩余命题**是有无穷多个不同的 $p\equiv5\bmod6$ 满足 $(h_{3,1}(p),h_{3,3}(p))\ne(0,0)$。固定有限族的抽屉原理即给同一条曲线。也可在上述任一已证充分条件之间取并集。单个充分条件在某个 $p$ 取零，不能判定该通常主部无限。固定曲线、导子和同导子秩零伙伴都已确定。[R1232](results/R1232-three-complete-low-index-terms-for-the-native-inert-coefficient.md) 已把同一 $h_{3,j}$ 化为固定标记 Kronecker 函数在 $p-1,2p-1,3p-1$ 次的完整组合。$b_p=[z^p]\zeta$ 有 $p$ 分母，须先合并三项再约化。单极 primitive、七个低阶 Faber 函数及其固定分点值均已有证明；它们降低了读取次数。无穷多个研究素数上的完整组合非零仍缺。
 
 [R1230](results/R1230-one-integral-heegner-scalar-and-the-unsquared-regular-height.md) 给出另一条精确命题。固定 $E=389\mathrm a1$、$K=\mathbb Q(\sqrt{-7})$。对充分大的普通研究素数 $p$，原 Heegner 系统的全部一次导数共享 $\mu_p\in\mathbb Z_p$，且 $\mu_p\ne0$ 当且仅当整个通常 $\Sha(E/\mathbb Q)[p^\infty]$ 有限；有限时其阶为 $p^{2v_p(\mu_p)}$。尚须证明无穷多个这样的研究素数满足 $\mu_p\ne0$。在固定研究素数下，原二阶非零导数可转移到正密度的辅助素数，未平方的 regular 高度也已归一；辅助素数的密度不改变研究素数的量词。
 
