@@ -1,0 +1,23 @@
+{
+  "objective": "True material-edge and vertex shadow cones and both directed diameters of the actual initial maximal visible body",
+  "edge_source": "9bd3c8e7162311c795f4dae66db1a6475bbe5359",
+  "solver": "a3084139e6f8bc2b13aec0dddb08fc81734a6938",
+  "body_run": 47939846357,
+  "body_artifact": 16114161956,
+  "body_sha256": "0e9480214892989b738f8a4d0f19c916fedae97d2fca1a5a962fe6ae5d64d747",
+  "radius": 0.49,
+  "thresholds": [
+    0.482,
+    0.47,
+    0.45,
+    0.42,
+    0.35,
+    0.25,
+    0.12,
+    0
+  ],
+  "edge_rule": "Zero derivative on relative interior, one-sided nonnegative derivative into the true hard patch, full fan at endpoints",
+  "depth": 10,
+  "grid_step": 0.02,
+  "retained": "Every failing terminal cell is written with its verified lower threshold and all candidate true-edge identifiers"
+}
