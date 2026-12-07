@@ -30,3 +30,10 @@ root09:27/48/53及10:09 CAS均经随后实际pull才重推。继续。
 - 13f62330b7d74052ba2b31f49f6ccef19014aa40（10:32:17.802865498 UTC，matching 原生；两规同）
 - 23ea4d0075b2e16fbf22a723d4671dcda0d473eb（10:36:24.337195890 / 10:36:35.978155251 UTC，global 原生 / amplitude 新CI；两规同）
 - 9cb63b593dce09bd98a1c37af9bb8d071c41fbd9（10:44:13.946985267 UTC，global 原生；两规同）
+
+后续实际pull（同两规则）：
+- 0da869c7162652d666e408e4286c67f2ba959fca（10:48:11.147054311 UTC，global）
+- c6ba3a5bf4195cd966826a455b170fdf73f0770e（10:50:01.226351082 / 10:50:09.124930913 / 10:50:31.040031368 UTC，amplitude CI / root新浅clone / global）
+- 8719f219461153c3e6b2a1e4e4fda77e1d6843f8（10:51:10.745394271 UTC，global）
+- f9497070dc7ea41ccf6a4214222239724baf3128（10:52:58.687050615 UTC，global）
+root本轮H CAS拒推经10:50:09实际pull后重推5c5cd523成功，open dcd3c216、log 7fcbae5b同步。新浅clone以前的普通partial clone磁盘失败不算pull。
