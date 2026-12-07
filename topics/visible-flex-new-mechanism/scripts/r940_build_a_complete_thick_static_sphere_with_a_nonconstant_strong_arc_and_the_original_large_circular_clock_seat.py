@@ -63,7 +63,7 @@ two = np.concatenate((wall[:0:-1]*[1.,-1.,1.],wall))
 two[:len(wall)-1,:,[2,4]] *= -1
 reference = dict(upper_wall_y=heights,world_six_global_rows=two,world_normal=np.concatenate((norm[:0:-1],norm)),
                  material_s=s,period=period)
-env = dict(config=config, out=output_dir, A=g['A'], b=g['b'], P=period, ref=reference, g=g,
+env = dict(config=config, out=output_dir, y0=1.526, A=g['A'], b=g['b'], P=period, ref=reference, g=g,
            np=np, quad=quad, brentq=brentq, leggauss=leggauss, json=json)
 # Import the existing physical cap constructors and their arclength root and world-mesh exporter.
 exec(compile(carrier_source[carrier_source.index('r=config['):carrier_source.rindex('save()')],
