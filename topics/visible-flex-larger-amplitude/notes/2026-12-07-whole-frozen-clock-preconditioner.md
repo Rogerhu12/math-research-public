@@ -53,3 +53,30 @@ The source larger_clock_frozen_blocks.py includes the full block construction, r
 The parameter domains, all time coordinates and the complete target tensor remain identical. Every new physical coefficient starts at zero; all old coefficients are retained. The continuous checker includes the entire angle/time spectrum. Geometric samples from a successor do not inherit the old world's global geometry proof.
 
 The local $160\times8\times3$ pilot and the $128\times6\times3$ transformed-operator check were both killed with exit 137 before returning a successful result. The host then went offline. No accepted preconditioned step or completed operator check is claimed here. The complete source and public run continue the calculation under the repository's normal Actions resources. The already completed residual diagnostic above is separate from those interrupted runs.
+
+## Completed whole-metric refinement
+
+Public run [47755190516](https://github.com/Rogerhu12/math-research-public/actions/runs/47755190516), job 146416812441, completed successfully at 08:11:08 UTC on 2026-12-07. Its actual pull read 953d48034539f1676815f1d8e8e4247d030f8d0f with empty differences in all three README files. The original full parent hashes were checked, and the transformed operator returned adjoint relative error 5.234701561107613e-14 and central-difference relative error 7.0541268298727375e-9.
+
+The actual completed successors are:
+
+| World resolution | Final sampled relative Gram | Continuous all-s/all-angle/all-time bound | Complete state SHA-256 |
+|---|---:|---:|---|
+| 160 x 8 x 3 | 2.5433300614400975e-10 | 332 / 10^12 | 1f1dd20992ca7cd33b11c20e3963291a952339b799b46b2dd296a2eec8cb3a5b |
+| 192 x 10 x 4 | 2.2804221754446078e-10 | 275 / 10^12 | cecc52ebc5123f07cae7d0f8f2a4736b5c84003c30a920b7240f67633a60a678 |
+
+The exact rational continuous checker used 8192 and 16384 radial cells respectively. Both saved targets retained every frequency and every complex coefficient byte for byte, including content digest 3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474. These bounds improve the completed parent bound 2.674e-9, but remain above the requested approximately 1e-11. Each nonlinear pass reached its specified evaluation limit, with optimizer status zero; normal process completion is not convergence to the target.
+
+For the last world, the returned weighted coefficient L1 defect was 1.209869690226762e-9. Its temporal-zero sector was 1.1272071303397658e-9, angular absolute frequency two contributed 8.850797039428168e-10, and the largest individual rows remained at radial indices 2, 3, 4 and angular frequencies +/-2. The 129--192 radial sector contributed 1.1368470800239879e-10. These retain the numerical normalization of the diagnostic above and are not a substitute for the continuous geometric bound.
+
+The final sampled C D was 9.864146397695556 and the sampled four-orbit ratio .005771109375683331. The new world does not automatically inherit the old full reach or embedding certificate. The previously proved small material amplitude still cannot be replaced by a macroscopic claim.
+
+Artifact 16041571835 contains 37 runtime files, 954631 bytes. Its complete ZIP SHA-256 is d3a152a91626eabdbdca64f4837cbf79c82e4ff211c8f4f231d2a5e25e7a830a. The actual operator records, nonlinear returns, both complete continuous-checker conclusions, whole-metric equality assertions and uploader receipt were read. No generated states or certificate arrays are committed to Git.
+
+## Continuation resolving the actual low singular direction
+
+The completed 192-resolution block report exposes a concrete remaining conditioning issue. In angular index one (physical harmonic two), the smallest squared eigenvalue is about .0015448120709554206, whereas the chosen singular-value floor is 3.1904427412171588. The actual smallest positive singular value is about .0393, so that direction's inverse scaling has been clipped by roughly a factor of 81. The direction was never removed from the equations, but the finite iterative solve may resolve it slowly.
+
+The next complete run retains the cecc52 state, the entire target tensor, all domains and the same 192 x 10 x 4 world basis. It changes only the invertible coordinate preconditioner floor to eta=1e-7. For this block the new floor is about .0319, below the measured positive singular value. Positivity and invertibility still follow from the same formula for every eta>0; this change does not refit or reweight the physical metric.
+
+The standalone workflow visible-larger-6b811939-frozen-soft-block.yml authenticates the cecc52 state and original canonical tensor, performs the changed operator's actual adjoint and directional checks, then runs three passes of at most 12 evaluations with LSMR limit 500. It repeats the complete 16384-cell continuous checker and byte-for-byte target check on its actual return. No improvement from this continuation is claimed before those results return.

@@ -1,0 +1,92 @@
+name: Continue the entire frozen metric with the resolved soft meridian block
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-frozen-soft-block.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole-frozen-soft-block:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p topics/visible-flex-larger-amplitude/work
+          git fetch --filter=blob:none --depth=1 origin e8882aa8226fd2dec531550f0d59d0eee7577968
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee topics/visible-flex-larger-amplitude/work/read-commit.txt
+          git diff e8882aa8226fd2dec531550f0d59d0eee7577968 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee topics/visible-flex-larger-amplitude/work/rules.diff
+          test ! -s topics/visible-flex-larger-amplitude/work/rules.diff
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee topics/visible-flex-larger-amplitude/work/source-commit.txt
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: larger-whole-frozen-block-refinement
+          run-id: 47755190516
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: topics/visible-flex-larger-amplitude/work/prior
+      - name: Authenticate the completed whole-metric successor
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, sys, numpy as np
+          sys.path.insert(0,'computations')
+          from larger_clock_frozen_metric import validate_metric
+          expected={'block-second.npz':'cecc52ebc5123f07cae7d0f8f2a4736b5c84003c30a920b7240f67633a60a678','parent/canonical.npz':'9ece4b3a46aab2af4c5550c34d7d217fbb74041518a7ef7fc7c358fee3323129'}
+          for name,digest in expected.items():
+              p=Path('work/prior')/name
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==digest,name
+          with np.load('work/prior/block-second.npz') as a,np.load('work/prior/parent/canonical.npz') as b:
+              assert np.array_equal(a['pin_frequency'],b['frequency'])
+              assert np.array_equal(a['pin_coefficient'],b['coefficient'])
+              digest=validate_metric(a['pin_frequency'],a['pin_coefficient'])[2]
+              assert digest=='3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474'
+              print('Authenticated cecc52 and all 1925 frozen frequencies:',digest)
+          PY
+          python computations/larger_clock_frozen_blocks.py work/prior/block-second.npz --out work/unused.npz --ns 192 --nq 10 --nt 4 --relative-floor .0000001 --operator-check-only | tee work/soft-operator.log
+      - name: Refine the identical metric with the retained soft direction
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v python -u computations/larger_clock_frozen_blocks.py work/prior/block-second.npz --out work/soft-block.npz --ns 192 --nq 10 --nt 4 --passes 3 --max 12 --lsmr-max 500 --relative-floor .0000001 --fine-over 2 2> work/soft-resources.log | tee work/soft.log
+          python computations/larger_clock_residual_spectrum.py work/soft-block.npz | tee work/soft-spectrum.json
+          python computations/clock_full_gram_bound.py work/soft-block.npz work/prior/parent/canonical.npz --radial 16384 --epsilon .000001 | tee work/soft-continuous-gram.log
+          python - <<'PY'
+          import numpy as np
+          with np.load('work/prior/block-second.npz') as a,np.load('work/soft-block.npz') as b:
+              for key in ('pin_frequency','pin_coefficient'):
+                  assert np.array_equal(a[key],b[key]),key
+          print('The complete target metric is byte-for-byte unchanged')
+          PY
+          sha256sum computations/larger_clock_frozen_blocks.py computations/larger_clock_residual_spectrum.py work/*.npz work/*.json work/*.log > work/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-whole-frozen-soft-block
+          path: topics/visible-flex-larger-amplitude/work/
+          retention-days: 30
+          if-no-files-found: error

@@ -22,7 +22,7 @@
 
 [R1378](results/R1378-a-regular-elliptic-polar-core-with-a-sign-changing-outer-ring.md)给新的精确有理极盘输入：0≤b≤.11不动rim半径/斜率，b*约.07844405后外圈负K而固定v≤.917内核K>.013，整盘0<r_s≤1。可把真正Dirichlet帽切在内核并让剩余原λ进入GC；一个电影必须选定一个b并固定整个g。实际高支数值已穿负K口，但J12整世界Gram.00685/CD11.5784、材料仅.1470D，仍须继续改全肩/帽和同g精化，不能当已构造闭等距族。
 
-[R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md) 的同一完整ce3环面对canonical e75已严格全域ppm；[R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md) 进一步付全时嵌入和正像差，[R1376](results/R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md)再付同体全部时间reach≥.275，但全相位材料上界<.01015D，不能达宏幅。真正保全部e75系数不变的一步后继8ce4已严格Gram<6.15537e−7，仍欠到原容差的持续精化。宏幅路线继续从R1365已证闭球改变整个Cartesian物面与完整腰谱，或从S4双spindle解全时共同g；两路各自核全闭体和厚度，不拼证。
+[R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md) 的同一完整ce3环面对canonical e75已严格全域ppm；[R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md) 进一步付全时嵌入和正像差，[R1376](results/R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md)再付同体全部时间reach≥.275，但全相位材料上界<.01015D，不能达宏幅。完整e75后继cecc52已公共全16384盒Gram<2.75e−10，所有1925频率/复系数逐字不变，仍欠原约1e−11；按实际m2软块谱改善可逆预条件继续。宏幅路线继续从R1365已证闭球改变整个Cartesian物面与完整腰谱，或从S4双spindle解全时共同g；两路各自核全闭体和厚度，不拼证。
 
 单位切向闭镜肩新增完整物理样条冷链：[完整源与真实结果](notes/2026-12-07-physical-spline-gram-correction.md)。五模新g实测材料比.2030522、CD9.95265、Gram.0107756253；单纯允许h(s)也只能降至.0101333，旧帽本身4.735e−5，均非ppm。继续实际改变角向肩及真解析帽，不能靠度量均值、有限collocation或别体证书填补。
 
