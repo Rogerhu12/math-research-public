@@ -198,3 +198,7 @@
 - [Intrinsic ball areas and forced distances exclude every two-ppm material registration of the two fixed inward elbow images](results/R940-intrinsic-small-ball-area-and-two-elbow-separation-rule-out-every-two-ppm-registration-of-the-two-fixed-inward-forearm-images.md)
 
 - [Whole ambient jets and exchanged material eigendirections on the complete inward sphere](results/R940-world-ambient-two-jets-and-full-endpoint-exchange-decrease-the-held-inward-forearm-metric-error-while-a-material-coordinate-position-field-fails-at-the-curvature-ramp.md)
+
+- [Three complete noncircular collars, their area and negative-curvature integrals, and two central passage lengths](results/R940-three-noncircular-support-collars-preserve-two-total-curvature-and-area-constraints-while-changing-the-material-length-of-the-central-passage.md)
+
+- [Fixed-metric reconstruction of convex material hoops in parallel planes, including free plane heights](results/R940-a-common-metric-reconstructs-the-heights-and-registered-pose-of-every-strictly-convex-material-hoop-in-parallel-planes.md)
