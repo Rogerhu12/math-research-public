@@ -8,7 +8,7 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成：全部非
 
 ## 实际pull、已读提交与规则
 
-既有只读工作流run47748038687/job146394242352完整日志已根审。**公库04:16:02 UTC** 实际git pull --rebase origin main成功，HEAD **5676de9b0345c9cd869f68a337b19237b827d501**；**私库04:16:07 UTC** 同命令成功，HEAD **1f18d8bb157821454670d83f996fd98752ce13e3**。两段先partial sparse clone再实pull。下次双库不晚于05:16 UTC。global另04:12:51实际公pull至d16e0a3e97b0cae0e7da33890d7ef7452227db31并核规则。
+global约04:46的Contents409后，旧CLI实pull返回HTTP502未计成功；立即触发既有只读双库工作流run47751749063/job146405938768。完整日志已根审：公04:47:51 UTC实git pull --rebase成功至5e7773ac26665d52f9f16097aed080514ff8116c；私04:52:35 UTC实pull成功至728a725394725ef86530fc809cb6f38c8c96e296；两根/题README blobs全部不变。global收到实际回执后才重试低低角新稿。 下次公库不晚于05:47 UTC、私库不晚于05:52 UTC。此前04:16双库及global04:31:13公5f50276b成功pull记录在log和旧段，height另一次公pull到1993d7e6dfd4d9c8f42a4187f375f465493bbd86并核两README不变。
 
 已读blob：公根 **b9484a599d60e395cafa7258690df32bca330fc2**；题 **ff744c6830a98acbdfad473790b5efdc39abf810**；私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每次pull核blob，变化只读差异立即执行。此前root03:56:33公dd38a0ea、03:46:44公7d911537（CAS拒后立即pull）、03:38:41私4fac2314等完整账见前档。失败fetch退出247/offline均未算成功。非ff/409/CAS拒绝立即实际pull/rebase核规则，再基于新头推到成功，不force。
 
@@ -16,9 +16,13 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成：全部非
 
 04:30:40 UTC首CAS（候选7bdcd973cf06faa4dcc077905f48aa22bdf8c4c9）因主线并发/UNKNOWN未落地；global04:31:13立即实际git pull --rebase origin main成功至5f50276b7b0beaf3153a55f84a780b480d75749e，两README blob不变，root据新头重建原子提交。
 
+R2072首CAS04:54:10 UTC（候选0a21285bfabbdd587039c6aacaf65912267d4e8f）未落地；height04:55:37 UTC独立稀疏本实际git pull --rebase --depth 1 origin main成功至36c1d6319c14c39f9b907b6cd30203f16ec30da6，git status空、两README unchanged；global另04:55:46实pull同头，随后根据新main重试。
+
 ## 最新正式结论
 
-- **R2071：K=M三平真三次导子的全p四分之三窗**：[R2071](results/R2071-all-prime-integrality-and-exclusion-in-the-eisenstein-cubic-conductor-window.md)。任意原分母，非平裸或固定取向相对θ、θ₃平、f≤p^{3/4−ε}时，全部充分大原p排除。真有向Xns(p)标记在原M上，两个PS奇偶均投同H的非平rankzero部分；全α坏谱≤p^{o}(1+f²/p)。固定同一分母q的两个仿射标架给A∘B=κ([τ])²I、Fourier支撑≥√((p−3)/4)，与坏谱矛盾先迫整，再接R2070亚二次/R2061平方下界。无p mod4/8或p−1大素因子限制；θ₃野、超窗和变化K不据此全排。
+- **R2072：整个Brau–Jones六级有理族的绝对界**：[R2072](results/R2072-an-absolute-exceptional-prime-bound-on-the-brau-jones-level-six-family.md)。所有t∈Q、非CM原j=2¹⁰3³t³(1−4t³)、所有二次扭及有理分母，大p均满GL₂。新支K=k₂=M且H₂=H_J，原p旋转自由；实际小S₃对角群的两PS奇偶真线、原6p尖全α消槽先迫整，每型k≳p^{1/5}/logp份−11秩零谱的短整算子给h≪p^{9/5}log²p，接原CM p²下界。其它K由二号M的原符号估计排。并得大p若k₂=M则K=M，且H₂,H_J,H_R在M上三线独立，合域degree54；此必要结构不排图外首p。
+
+- **R2071** e01e699eb0dc9297188eacb3b526205cda9bf09f，K=M三平真三次导子的全p四分之三窗**：[R2071](results/R2071-all-prime-integrality-and-exclusion-in-the-eisenstein-cubic-conductor-window.md)。任意原分母，非平裸或固定取向相对θ、θ₃平、f≤p^{3/4−ε}时，全部充分大原p排除。真有向Xns(p)标记在原M上，两个PS奇偶均投同H的非平rankzero部分；全α坏谱≤p^{o}(1+f²/p)。固定同一分母q的两个仿射标架给A∘B=κ([τ])²I、Fourier支撑≥√((p−3)/4)，与坏谱矛盾先迫整，再接R2070亚二次/R2061平方下界。无p mod4/8或p−1大素因子限制；θ₃野、超窗和变化K不据此全排。
 
 - **R2070** 23dfb98b28c89db703f6c599b545733286096e9d，三平原三次导子的近线性窗与全有理高度**：[R2070](results/R2070-nearly-linear-original-cubic-conductor-window-and-full-rational-height.md)。真实θ₃平、f≤p^{1−ε}时，全部p及所有原分母h(J)≪εp^{2−ε/4}log²p；裸角任意变化K和两类p，相对角K=M。真实整轴的ELMV表示数配同一群代数元Plancherel给多份同α秩零谱；有限处型域Gram行列式与物理首槽全嵌入范数支付完整分母。原整点D_K^{3/4}f≥p^{1−o}，每个固定K的该整数窗全排；任意分母仍仅在已有整性条件下排。全分母的真p深度为一且无另一ℓ≥p异常。K=M未排的非整点须logden≳p^{4/3}、h∼logden，孤立首层仍开。
 
@@ -39,6 +43,6 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成：全部非
 
 ## 主线、剩余与去重
 
-height/kummer全p仿射谱源已在R2071正式；任意K的奇型须实际θ·(ε_K∘Norm)及其真导子，kummer正付该新支，未据未审稿删支。global的Brau–Jones全族稿7aa66ae4ac8a14ac0d9458837554ed2b06c8cc17（notes/2026-12-07-an-absolute-exceptional-prime-bound-on-the-brau-jones-level-six-curve.md）root已全文，待亲核一手j图及正式R2072；其新支K=k₂=M、H₂=H_J、原p旋转自由。global继续变化K、大导子、任意分母first-p。HR逃混合平面、k₂≠M、大D/大导子、一般分母与孤立首p仍开；真2-new整格未付。
+height/kummer全p仿射谱源已在R2071正式；任意K的奇型须实际θ·(ε_K∘Norm)及其真导子，源bb72e37bd4c3cb571f27ba721f5b2aec2568f91c（同名two-cartan-orientations-at-a-pole-for-every-original-quadratic-field.md）root全文和新增Dickson十次恒等均已核，待正式；保真实f′三/p的uniformizer和split p的CM例外。Brau–Jones全族源7aa66ae4已R2072正式，k₂=M的大p余支只留K=M且H₂,H_J,H_R独立。global正推低低相对θ₂θ_J的真有向源及2-old槽，不是原旋转相对角，尚未根全文。global继续变化K、大导子、任意分母first-p。HR逃混合平面、k₂≠M、大D/大导子、一般分母与孤立首p仍开；真2-new整格未付。
 
 R2030§3 k1早全有理；R2034 K=M,v₃J0早R1318排空，7cfa8f7e更正；R1980撤号，FK4/5误读已撤。所有原p探针DONE含983/run47187329247，禁重跑/扩样/新p扫描，仅固定证明证书。单Markdown<100KB，HANDOFF<10KB，open尽量<30KB；根LOG不动。

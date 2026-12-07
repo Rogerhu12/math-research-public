@@ -4,6 +4,10 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2072：整个Brau–Jones六级有理族的绝对界**：[R2072](results/R2072-an-absolute-exceptional-prime-bound-on-the-brau-jones-level-six-family.md)。所有t∈Q、非CM原j=2¹⁰3³t³(1−4t³)、所有二次扭及有理分母，大p均满GL₂。新支K=k₂=M且H₂=H_J，原p旋转自由；实际小S₃对角群的两PS奇偶真线、原6p尖全α消槽先迫整，每型k≳p^{1/5}/logp份−11秩零谱的短整算子给h≪p^{9/5}log²p，接原CM p²下界。其它K由二号M的原符号估计排。并得大p若k₂=M则K=M，且H₂,H_J,H_R在M上三线独立，合域degree54；此必要结构不排图外首p。
+
+下列历史H₂=H_J、两小S₃真图或X′(6)的原族均已R2072全排，允许原p旋转独立；不能继续将它们留为开放。k₂=M的真大p余支现在必K=M且三个小三角在M上独立。
+
 - **R2071：K=M三平真三次导子的全p四分之三窗**：[R2071](results/R2071-all-prime-integrality-and-exclusion-in-the-eisenstein-cubic-conductor-window.md)。任意原分母，非平裸或固定取向相对θ、θ₃平、f≤p^{3/4−ε}时，全部充分大原p排除。真有向Xns(p)标记在原M上，两个PS奇偶均投同H的非平rankzero部分；全α坏谱≤p^{o}(1+f²/p)。固定同一分母q的两个仿射标架给A∘B=κ([τ])²I、Fourier支撑≥√((p−3)/4)，与坏谱矛盾先迫整，再接R2070亚二次/R2061平方下界。无p mod4/8或p−1大素因子限制；θ₃野、超窗和变化K不据此全排。
 
 下列历史三平原K=M开放行须先剔除R2071的全部p、全部分母四分之三窗；此处是真首枚原异常排除，非深度限制。其它K的奇型真实域及野三角色仍各须另付。

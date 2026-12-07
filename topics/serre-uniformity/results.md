@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2072：整个Brau–Jones六级有理族的绝对界**：[R2072](results/R2072-an-absolute-exceptional-prime-bound-on-the-brau-jones-level-six-family.md)。所有t∈Q、非CM原j=2¹⁰3³t³(1−4t³)、所有二次扭及有理分母，大p均满GL₂。新支K=k₂=M且H₂=H_J，原p旋转自由；实际小S₃对角群的两PS奇偶真线、原6p尖全α消槽先迫整，每型k≳p^{1/5}/logp份−11秩零谱的短整算子给h≪p^{9/5}log²p，接原CM p²下界。其它K由二号M的原符号估计排。并得大p若k₂=M则K=M，且H₂,H_J,H_R在M上三线独立，合域degree54；此必要结构不排图外首p。
+
 - **R2071：K=M三平真三次导子的全p四分之三窗**：[R2071](results/R2071-all-prime-integrality-and-exclusion-in-the-eisenstein-cubic-conductor-window.md)。任意原分母，非平裸或固定取向相对θ、θ₃平、f≤p^{3/4−ε}时，全部充分大原p排除。真有向Xns(p)标记在原M上，两个PS奇偶均投同H的非平rankzero部分；全α坏谱≤p^{o}(1+f²/p)。固定同一分母q的两个仿射标架给A∘B=κ([τ])²I、Fourier支撑≥√((p−3)/4)，与坏谱矛盾先迫整，再接R2070亚二次/R2061平方下界。无p mod4/8或p−1大素因子限制；θ₃野、超窗和变化K不据此全排。
 
 - **R2070：三平原三次导子的近线性窗与全有理高度**：[R2070](results/R2070-nearly-linear-original-cubic-conductor-window-and-full-rational-height.md)。真实θ₃平、f≤p^{1−ε}时，全部p及所有原分母h(J)≪εp^{2−ε/4}log²p；裸角任意变化K和两类p，相对角K=M。真实整轴的ELMV表示数配同一群代数元Plancherel给多份同α秩零谱；有限处型域Gram行列式与物理首槽全嵌入范数支付完整分母。原整点D_K^{3/4}f≥p^{1−o}，每个固定K的该整数窗全排；任意分母仍仅在已有整性条件下排。全分母的真p深度为一且无另一ℓ≥p异常。K=M未排的非整点须logden≳p^{4/3}、h∼logden，孤立首层仍开。

@@ -67,3 +67,14 @@ root公库在终端重置后03:56:33 UTC实际pull到dd38a0ea5fa2ac48835f4890439
 - **R2071：K=M三平真三次导子的全p四分之三窗**：[R2071](results/R2071-all-prime-integrality-and-exclusion-in-the-eisenstein-cubic-conductor-window.md)。任意原分母，非平裸或固定取向相对θ、θ₃平、f≤p^{3/4−ε}时，全部充分大原p排除。真有向Xns(p)标记在原M上，两个PS奇偶均投同H的非平rankzero部分；全α坏谱≤p^{o}(1+f²/p)。固定同一分母q的两个仿射标架给A∘B=κ([τ])²I、Fourier支撑≥√((p−3)/4)，与坏谱矛盾先迫整，再接R2070亚二次/R2061平方下界。无p mod4/8或p−1大素因子限制；θ₃野、超窗和变化K不据此全排。
 
 先核6cc78029的p11互逆纤维，再全文核f5d94db2bcbdd23461bc0baad4031de917063c95全p稿（blob ed4f3f38eaaa391d80c31701e6dc18e7b78813f2）。root独算4|U|=p−2+η(−1)、两判别参数比λv/T(v)、Hadamard秩≤s²；同q所有α角色按q∤p−1一一约化，未用复范数或换位点。原有向高标记在M，两个奇偶的Hom由满Weil分量的有序循环线对应及图群迹在M上给出，真正消的是原H/M三次等型部分；低频a1=1的首项整性均逐项保留。R2070正式提交23dfb98b28c89db703f6c599b545733286096e9d已逐字回读（body blob957c31d473bf64f91dad8a1869667a47126efe84）。
+
+
+## 2026-12-07 — R2072：真低层图整个有理族
+
+- **R2072：整个Brau–Jones六级有理族的绝对界**：[R2072](results/R2072-an-absolute-exceptional-prime-bound-on-the-brau-jones-level-six-family.md)。所有t∈Q、非CM原j=2¹⁰3³t³(1−4t³)、所有二次扭及有理分母，大p均满GL₂。新支K=k₂=M且H₂=H_J，原p旋转自由；实际小S₃对角群的两PS奇偶真线、原6p尖全α消槽先迫整，每型k≳p^{1/5}/logp份−11秩零谱的短整算子给h≪p^{9/5}log²p，接原CM p²下界。其它K由二号M的原符号估计排。并得大p若k₂=M则K=M，且H₂,H_J,H_R在M上三线独立，合域degree54；此必要结构不排图外首p。
+
+冻结7aa66ae4ac8a14ac0d9458837554ed2b06c8cc17、blob3b2b08228c1408096cba7d1398cc6199f5f3f97e全文根审。Brau–Jones arXiv1406.1262第3–4页(8)–(12)、Th1.4及其j公式已直接读，Furio–Lombardo2305.17780v2 Th1.5全p>37满正规化子化约亦直接核。新G只匹配s₂=s₃和原二号，不施HR方程；两个小角对消、高处κ1，两奇偶各有唯一可见三频。全部q先同余域Fourier迫整，真宽6p与源Jac周期短格才给原h上界。54次合域推论只由本条新H₂≠H_J、R2054/56同商排除及R2062混合平面合成，未当成另一个素数排除。
+
+global约04:46的Contents409后，旧CLI实pull返回HTTP502未计成功；立即触发既有只读双库工作流run47751749063/job146405938768。完整日志已根审：公04:47:51 UTC实git pull --rebase成功至5e7773ac26665d52f9f16097aed080514ff8116c；私04:52:35 UTC实pull成功至728a725394725ef86530fc809cb6f38c8c96e296；两根/题README blobs全部不变。global收到实际回执后才重试低低角新稿。
+
+R2072首CAS04:54:10 UTC（候选0a21285bfabbdd587039c6aacaf65912267d4e8f）未落地；height04:55:37 UTC独立稀疏本实际git pull --rebase --depth 1 origin main成功至36c1d6319c14c39f9b907b6cd30203f16ec30da6，git status空、两README unchanged；global另04:55:46实pull同头，随后根据新main重试。
