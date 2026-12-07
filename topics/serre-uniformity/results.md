@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2109**：[有限原商的正密度极点证书与同类双极点](results/R2109-positive-density-pole-certificates-for-finitely-many-original-Cartan-fields.md)。任有限虚二次原K表都有正自然密度的单真极点集，一极点排尽全部p>37；每个普通理想类、任有限Frobenius条件和指定P₀ᵃ同余均有精确接口。primitive/I-M/正平方c₄三表各相对密度>.94；正平方参数无证书者≪X²/(log X)^(0.47−η)，固定同余类亦然。另无界负d、任指定惰M奇支撑及任a给同一阶3非主类两极点：两点各自到Pᵃ可有签名，合起来排全部p；同类理想对证书相对密度>.999。旧R21/R2009原理不重记，所有无限尾/共同局地群已付。密度与构造原族不覆盖无认证极点的任意原曲线。
+
 - **R2106应用补充：任一四次接触全排**：[同一R2106 §6](results/R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4-locus.md)。正平方c₄的既约m或m−1728n任一侧在6外的估值全4倍，则原全部p>37满，二三处与分母任意。若(ab,6)=1，更容任一a±b的正平方自由核1/2/3/5/6/10/11/13/17。BS五个精确水平96/128/384/768/1152全部付清：42有理系统，768余八维的T₅、T₇各为(X²−8)²(X²−12)²，原K逐项排除；root实际执行完整JS、核全部42原模型及总新维数。两接触都非三次/四次及未列核者继续保留。
 
 - **R2099应用补充：全部原有理点的有效有限性**：[同一R2099附录](results/R2099-two-effective-support-bounds-with-no-denominator-primes.md)。D=min{rad(6m)R₂(T),R₃(m)rad(6T)}固定时，全部可能异常的有理J可有效有限枚举，分母任意；实际p给h(J)≤3(18s)^(378p³s)D^(459p²)1728^(18p²)+log(3456D²)。只固定任一整c₄或c₆的素支撑即可，primitive短式亦只有有效有限对(A,B)。无Galois前提时n任e≥3次幂有h(J)≪D^(Ce³)；n平方只能用V=R₃(m)rad(6T)，Pell例禁止擅换min。两支撑同时变大仍未给绝对p界。

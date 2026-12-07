@@ -25,3 +25,11 @@ R2106四次首次CAS12:29:23 UNKNOWN，commit93ae5b4a90b7aeffa2bf5239579125c8633
 2026-12-07 12:32:51 UTC公库实际git pull --rebase成功HEAD924e8f1bb56163d03161f679c38b9d22646abe3b；12:32:58私库成功HEAD3417b95eb019926decad3de9d849c7aafea8ecbf。run47758374113/job146635807224完整setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤13:32 UTC。
 
 根阅读全文及规则，fresh H和原证明仍旧，下一提交从新main重建，不重放失败树。
+
+## 2026-12-07 — R2109有限原商的正密度证书与共同双极点
+
+- **R2109**：[有限原商的正密度极点证书与同类双极点](results/R2109-positive-density-pole-certificates-for-finitely-many-original-Cartan-fields.md)。任有限虚二次原K表都有正自然密度的单真极点集，一极点排尽全部p>37；每个普通理想类、任有限Frobenius条件和指定P₀ᵃ同余均有精确接口。primitive/I-M/正平方c₄三表各相对密度>.94；正平方参数无证书者≪X²/(log X)^(0.47−η)，固定同余类亦然。另无界负d、任指定惰M奇支撑及任a给同一阶3非主类两极点：两点各自到Pᵃ可有签名，合起来排全部p；同类理想对证书相对密度>.999。旧R21/R2009原理不重记，所有无限尾/共同局地群已付。密度与构造原族不覆盖无认证极点的任意原曲线。
+
+四稿完整冻结源与root审计全入正式页。一般类任h的m_{p,C}纤维、principal>.94、预置有限Galois条件、指定P₀ᵃ的norm-one群并集界全部保留。原Tate/主理想用R21，两个真同类理想相除沿R2009不重记；新为在原全部分母的密度/构造消费者。DGRS Th3、Wong p769直接根读；一般类大p用resultant而非虚假的全局单位提升。root实际核有限和5005730、.058816176上界和pair .0008123047；height完整独核每个s和固定同余类的Selberg误项。global全文独核双极点共同F₀局地群、pair投影满射、union界，以及用于挑P的大根式域不加入q/r条件，故后续cyclotomic互不歧。类字符分别延拓至Pᵃ并保范数/共轭，不能同时杀两点；只陈述签名及明列Tate两条件，不伪造异常曲线。
+
+R2106四次补充已成功54b4f3af57ed69ab6abe2876c0d1e8849f2d303d/blob8ab1cb1865fb73b66065559de0af3a52fb13ea43，正文逐字回读。最新实际双pull12:32:51/12:32:58，三README不变，下一≤13:32。五元保留无认证极点、任变二挠分歧和所有旧未排量词，正密度/参数密度1均非总完成。H压缩前全文逐字存HANDOFF-archive-2026-12-07-through-R2106-fourth-contact.md。
