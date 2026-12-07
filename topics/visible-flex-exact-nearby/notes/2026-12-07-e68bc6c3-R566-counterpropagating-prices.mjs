@@ -59,3 +59,30 @@ function price(power,t0=1e-9){const J=2**power,d=.0008,mins=.00175;const mu=2, q
  const antiRaw=(2/3)*2*ibp;
  return {power,t0,totalDerivative,ibp,root,rootRaw,extRaw,antiRaw,raw:extRaw+antiRaw+rootRaw};}
 console.log(JSON.stringify(price(108,1e-9)));
+
+function current(power,t0){const J=2**power,d=.0008,m=.6395,B=42,C=50000,iro=3.573;
+ const w=12,wp=270,e=1600,k=1.02,d2=4/35*k*(wp+w*(w+e*d**1.5))+.4*k*e*Math.sqrt(d),d1=.4*w+d*d2,inv=1/(1-d*d1);
+ const T=1.001,td=.4*e*1.001,dp=1.5*d2+d1*w+(1+d*d1)*e*Math.sqrt(d);
+ const P2=2*d2+3*d1*d1*inv**4+td*Math.sqrt(d)*inv**2;
+ const Pp=T*e*Math.sqrt(d)*inv**2+2*T*dp*inv**3+.8*w*(td*d**1.5*inv**3+3*d1*inv**4)+.8*wp;
+ const zc=Pp+2*P2,rootP=1100,fac=16;
+ const ds=2*((4/3)*C/m**3+12*B**2/m**4)*1.52*5/36;
+ const log=Math.log(d/t0),bint=1.13e14*Math.log(.000019/t0)+3.75e16*Math.log(d/.000019);
+ const id=iro/2*((2e4+rootP*80060)*log+bint+(5*zc/16+11*rootP)/t0)+ds*log+2000*d;
+ const q=.00175,qs=22,qss=36000,h=24,hp=4.1e6,bb=2.04e8,bp=1.13e14,rl=80060,ir=3.573;
+ const P=[0,bb,qss/4+h*qs/4,5*qs*qs/16],P1=[0,bp,(hp*qs+h*qss)/4+bb*qs,qs*qss*(.5+10/16)+h*qs*qs/2,15*qs**3/16],pr=(v,q)=>v.reduce((m,a,k)=>m+a/q**k,0);
+ const pole=5/18*(3.142/2)**3,ed=ir*(2.73e15/4+1.56*(pr(P1,q)+rl*pr(P,q)))+1.56*pole*2/(.49*d**1.5)**3;
+ const refinedExterior=Math.min(ed,ir*(4.121e9*rl+2.282e15+.680e15)+1.56*pole*2/(.49*d**1.5)**3); const boundary=2*7000/t0;const derivative=boundary+2*id+refinedExterior;
+ const ibp=derivative/(6*Math.sqrt(.31)*J);
+ const root=(2.389211+10.643272)*Math.sqrt(t0/d)+(6.084563+.387734)*(t0/d)**1.5;
+ const rootRaw=2/3*(1.89001**2+1.452**2)*root;
+ // Compare the directed graph evaluation using the action accumulated in each collar,
+ // keeping its t^-1/2 and t^1/2 mass envelopes separate.
+ const M=3.344,cc=1.453*1.00001*(5/54)/.49;
+ const c1=(2.389211+10.643272)/(2*Math.sqrt(d)),c2=1.5*(6.084563+.387734)/d**1.5;
+ const tc=(cc/(J*M))**(2/3);
+ const waveInt=3*c1*M**(2/3)*(cc/J)**(1/3)+c2*cc/J*(2/3+Math.log(d/tc))+1847.842*(10/J**2+cc/(J*d**1.5));
+ const nonPlane=2/3*(1.89001+1.452)*waveInt;
+ const raw=rootRaw+nonPlane+(2/3)*.5*ibp;
+ return {power,t0,d2,d1,P2,Pp,zc,id,ed,derivative,ibp,rootRaw,nonPlane,raw};}
+for(const n of [59,60,64])console.log(JSON.stringify(current(n,3e-12)));
