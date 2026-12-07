@@ -1,0 +1,33 @@
+name: Fit the entire unprescribed cap to the positive outlet at three actual phases
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-complete-free-cap-new-positive-outlet-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47765585596
+          name: donor-new-unconstrained-flight-search-1
+          github-token: ${{ github.token }}
+          path: actual
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_fit_a_whole_free_polar_cap_to_the_new_positive_disk_with_its_marked_rim_and_a_regular_material_pole.py actual out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-new-positive-upper-and-unprescribed-complement
+          path: out
