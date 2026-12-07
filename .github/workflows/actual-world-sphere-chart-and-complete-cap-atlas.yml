@@ -1,0 +1,247 @@
+name: Build the actual world sphere chart and the complete joined cap atlas
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261207-true-world-defined-flat-collar-sphere-chart-with-a-full-spectral-minimax-radial-density.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  world_coordinates:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 120
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261207-true-world-defined-flat-collar-sphere-chart-with-a-full-spectral-minimax-radial-density.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: dcfd18e3ea2a7d63c2238b1d7953916a2400756c
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the directed arithmetic and array runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+      - name: Read the triggering configuration and every pinned scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$PROJECT/scripts" "$PROJECT/computations"
+          gh api "repos/$GITHUB_REPOSITORY/contents/$PROJECT/$CFG?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > "$PROJECT/$CFG"
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
+          assert cfg['source_git_blob']=='7a3224834b6ffb14930a041cc86908628d37ea79'
+          for path,sha in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              dest=project/path;dest.parent.mkdir(parents=True,exist_ok=True)
+              for delay in (0,2,5,11,23):
+                  time.sleep(delay)
+                  p=subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha,'-H','Accept: application/vnd.github.raw+json'],capture_output=True)
+                  if p.returncode==0:break
+              assert p.returncode==0,(path,p.stderr.decode()[:400])
+              data=p.stdout
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
+              if path.endswith('.py'):compile(data,path,'exec')
+              dest.write_bytes(data)
+          PY
+      - name: Restore the precisely pinned completed physical sphere inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path,PurePosixPath
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
+          root=Path('retained');root.mkdir()
+          for item in cfg['restore']:
+              dest=Path('artifact-'+str(item['artifact_id'])+'.zip')
+              for delay in (0,2,5,11,23):
+                  time.sleep(delay)
+                  with dest.open('wb') as sink:
+                      p=subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(item['artifact_id'])+'/zip'],stdout=sink,stderr=subprocess.PIPE)
+                  if p.returncode==0:break
+              assert p.returncode==0,p.stderr.decode()[:400]
+              raw=dest.read_bytes()
+              assert len(raw)==item['bytes'],(len(raw),item['bytes'])
+              digest=hashlib.sha256(raw).hexdigest();assert digest==item['sha256'],digest
+              with zipfile.ZipFile(dest) as z:
+                  for member in z.infolist():
+                      pp=PurePosixPath(member.filename)
+                      assert not pp.is_absolute() and '..' not in pp.parts
+                  z.extractall(root)
+              print('RESTORED_ORIGINAL_ACTUAL_FIELD_OR_POSE',json.dumps(dict(**item,verified_sha256=digest)),flush=True)
+          PY
+      - name: Restore any previous completed world chart or compute this genuinely new field once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback,subprocess,zipfile,shutil
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=(project/os.environ['CFG']).read_bytes();cfg=json.loads(raw)
+          src=project/cfg['source_script'];out=Path('result');out.mkdir()
+          sys.path.insert(0,str(src.parent));sys.argv=[str(src),str(project/os.environ['CFG']),'retained',str(out)]
+          start=time.perf_counter_ns();rec=dict(trigger=os.environ['GITHUB_SHA'],source_blob=cfg['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'])
+          def api(suffix):
+              p=subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/'+suffix],capture_output=True)
+              if p.returncode:raise RuntimeError(p.stderr.decode()[:400])
+              return json.loads(p.stdout)
+          def recover():
+              for oldhead in cfg.get('execution_recovery',{}).get('prior_trigger_commits',[]):
+                  runs=api('actions/runs?head_sha='+oldhead+'&event=push')['workflow_runs']
+                  for old in runs:
+                      if str(old['id'])==os.environ['GITHUB_RUN_ID']:continue
+                      while old['status']!='completed':
+                          time.sleep(15);old=api('actions/runs/'+str(old['id']))
+                      for ar in api('actions/runs/'+str(old['id'])+'/artifacts')['artifacts']:
+                          if ar['expired'] or not ar['name'].startswith('actual-whole-sphere-conformal-registration-'):continue
+                          archive=Path('prior-world-chart-'+str(ar['id'])+'.zip')
+                          with archive.open('wb') as sink:
+                              p=subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(ar['id'])+'/zip'],stdout=sink,stderr=subprocess.PIPE)
+                          if p.returncode:raise RuntimeError(p.stderr.decode()[:400])
+                          place=Path('recovered-world-'+str(ar['id']));place.mkdir()
+                          with zipfile.ZipFile(archive) as z:
+                              from pathlib import PurePosixPath
+                              for name in z.namelist():
+                                  pp=PurePosixPath(name)
+                                  assert not pp.is_absolute() and '..' not in pp.parts
+                              z.extractall(place)
+                          receipts=list(place.rglob('receipt.json'))
+                          for receipt in receipts:
+                              prior=json.loads(receipt.read_text())
+                              if prior.get('source_blob')!=cfg['source_git_blob'] or prior.get('status') not in ('completed','recovered_completed_stage'):continue
+                              if not (receipt.parent/'summary.json').is_file():continue
+                              shutil.copytree(receipt.parent,out,dirs_exist_ok=True)
+                              got=dict(previous_run=old['id'],artifact_id=ar['id'],bytes=archive.stat().st_size,sha256=hashlib.sha256(archive.read_bytes()).hexdigest())
+                              print('ACTUAL_RECOVERED_COMPLETED_WORLD_CHART',json.dumps(got),flush=True)
+                              return got
+              return None
+          try:
+              recovered=recover()
+              if recovered is None:
+                  runpy.run_path(str(src),run_name='__main__');rec['status']='completed'
+              else:rec.update(status='recovered_completed_stage',recovered_from=recovered)
+          except BaseException as err:
+              rec.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-start
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('ACTUAL_WHOLE_SPHERE_UNIFORMIZATION_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-whole-sphere-conformal-registration-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 45
+          if-no-files-found: warn
+
+  nonconstant_racetrack:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py
+            /topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json
+            /topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_full_cutoff_shoulder_curvature_and_vertical_capsule_transversality_by_one_dimensional_exact_rational_inequalities.py
+            /topics/visible-flex-new-mechanism/computations/20261207-area-and-circumference-coordinates-on-the-height-matched-closed-racetrack-with-two-true-saddles-and-two-positive-caps.json
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the completed independent material-ray Cauchy fields without repeating them
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16067485333/zip > donor.zip
+          echo '414133ccc6f363c8b035dafc6ba48e5db6f2efbbcdade76cbb3628e5309a1dff  donor.zip' | sha256sum -c -
+          unzip -q donor.zip 'full/complete-nonconstant-strong-arc-carrier-with-unchanged-large-circular-seat.npz' -d donor
+      - name: Install and verify the independent global cap and meridian evaluator
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py)" = 'aef389a1727f0b148d224d7363468975b647e1a7'
+      - name: Construct the entire new closed fields and register both precise open cores
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p previous output
+          for prior_head in 690224390c5241270e2a90be4dd089b2f91541ab 65cb3ce88303399fc3a6d464ba95f4718304d464; do
+            shared="$(gh api "repos/Rogerhu12/math-research-public/actions/runs?head_sha=$prior_head&event=push" --jq '.workflow_runs[] | select(.id != '"$GITHUB_RUN_ID"') | .id' | head -n 1)"
+          if test -n "$shared"; then
+            gh run watch "$shared" --exit-status || true
+            same="$(gh api "repos/Rogerhu12/math-research-public/actions/runs/$shared/artifacts" --jq '.artifacts[] | select(.expired==false and (.name | startswith("complete-true-hard-shoulders-"))) | .id' | head -n 1)"
+            if test -n "$same"; then
+              gh api "repos/Rogerhu12/math-research-public/actions/artifacts/$same/zip" > atlas.zip
+              unzip -qo atlas.zip -d restored
+              if find restored -name 'area-and-circumference-coordinates-with-exact-regular-poles-and-whole-soft-mask.npz' | grep -q .; then
+                cp -r restored/output/. output/
+                cp -r restored/previous/. previous/
+                exit 0
+              fi
+              if test -d restored/previous; then cp -r restored/previous/. previous/; fi
+            fi
+          fi
+          done
+          python topics/visible-flex-new-mechanism/scripts/r940_bound_the_full_cutoff_shoulder_curvature_and_vertical_capsule_transversality_by_one_dimensional_exact_rational_inequalities.py | tee output/entire-shoulder-curvature-and-support.json
+          prior="$(gh api 'repos/Rogerhu12/math-research-public/actions/runs?head_sha=4ebfcbed1d6d5cd84d206d2dbfe4c2bab1272965&event=push' --jq '.workflow_runs[] | select(.name=="Compute the actual whole reference and complete physical sphere coordinates") | .id' | head -n 1)"
+          if test -n "$prior"; then
+            gh run watch "$prior" --exit-status || true
+            ar="$(gh api "repos/Rogerhu12/math-research-public/actions/runs/$prior/artifacts" --jq '.artifacts[] | select(.expired==false) | .id' | head -n 1)"
+            if test -n "$ar"; then gh api "repos/Rogerhu12/math-research-public/actions/artifacts/$ar/zip" > prev.zip && unzip -qo prev.zip -d previous; fi
+          fi
+          if ! find previous -name 'complete-two-negative-shoulders-and-two-anisotropic-positive-caps.npz' | grep -q .; then
+            python - "topics/visible-flex-new-mechanism/scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py" "topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json" previous donor <<'PY'
+          import runpy,sys,numpy as np
+          sys.argv=sys.argv[1:]
+          try:
+              runpy.run_path(sys.argv[0],run_name='__main__')
+          except BaseException as exc:
+              tr=exc.__traceback__
+              while tr:
+                  d=tr.tb_frame.f_locals
+                  if isinstance(d.get('layers'),np.ndarray):
+                      np.savez_compressed('output/retained-actual-subwidth-shoulder-checkpoint.npz',**{k:d[k] for k in ('sample','layers','checks','wall','newwall','small') if k in d})
+                  tr=tr.tb_next
+              raise
+          PY
+          fi
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py)" = '3b142c5cc5b87ea6d789e848b0134da5a5f08db9'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py)" = 'bd4f38ed73493bb43bc7fb85fe6cd76b56d3fade'
+          python topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py topics/visible-flex-new-mechanism/computations/20261207-area-and-circumference-coordinates-on-the-height-matched-closed-racetrack-with-two-true-saddles-and-two-positive-caps.json output .
+          python topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py topics/visible-flex-new-mechanism/computations/20261207-area-and-circumference-coordinates-on-the-height-matched-closed-racetrack-with-two-true-saddles-and-two-positive-caps.json output .
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-true-hard-shoulders-and-positive-spindle-atlas-on-one-closed-racetrack-carrier-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            output/
+            previous/
+          retention-days: 60
+
