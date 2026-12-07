@@ -188,15 +188,30 @@ function accumulateMoments() {
   }
   assert(orbit.length===1152, "conductor orbit count");
   // Batch inversion converts all projective points to affine coordinates.
-  const prefix=[one];
-  for(const [P] of orbit) prefix.push(times(prefix.at(-1),P[2]));
-  let back=inverse(prefix.at(-1));
+  const prefix=[one], yPrefix=[one];
+  for(const [P] of orbit) {
+    prefix.push(times(prefix.at(-1),P[2]));
+    yPrefix.push(times(yPrefix.at(-1),P[1]));
+  }
+  let back=inverse(prefix.at(-1)), backY=inverse(yPrefix.at(-1));
+  let fixedFaber=zero;
+  const trialFaber=[zero,zero,zero,zero];
   const g=Array.from({length:181},()=>zero);
   for(let j=orbit.length-1;j>=0;j--) {
     const [P,k]=orbit[j], iz=times(back,prefix[j]);
     back=times(back,P[2]);
     const z2=times(iz,iz), x=times(P[0],z2), y=times(P[1],times(z2,iz));
-    const X=times(x,x);
+    const jacobianYInverse=times(backY,yPrefix[j]);
+    backY=times(backY,P[1]);
+    const iy=times(jacobianYInverse,times(P[2],times(P[2],P[2])));
+    const X=times(x,x), x4=times(X,X), x6=times(x4,X), x8=times(x4,x4), x10=times(x8,X);
+    // At p=7, C_p=1, R=(6x^10+6x^8+4x^6+x^4)/y^7 and S=R+(-x^2/y)^7.
+    const R=times(plus(plus(scale(x10,6),scale(x8,6)),plus(scale(x6,4),x4)),power(iy,7));
+    const W=scale(times(X,iy),6), S=plus(R,power(W,7)), weight=mul[4][smallPower(7,k)];
+    fixedFaber=plus(fixedFaber,scale(times(times(S,S),power(y,49)),neg[weight]));
+    [15,9,3,2].forEach((l,h)=>{
+      trialFaber[h]=plus(trialFaber[h],scale(times(power(R,l-1),power(S,7*l)),weight));
+    });
     let coeff=scale(times(y,x),mul[3][smallPower(7,k)]); // -4=3
     for(let n=1;n<=180;n++) {
       g[n]=plus(g[n],coeff);
@@ -204,6 +219,9 @@ function accumulateMoments() {
     }
   }
   assert(g.every(a=>a[0]<7 && a.slice(1).every(x=>x===0)), "descent to F_7");
+  assert(equal(fixedFaber,scale(one,5)),"nonzero fixed term of the original Faber kernel");
+  assert(trialFaber.every((t,k)=>equal(t,scale(one,[5,4,3,4][k]))),"four candidate kernels");
+  console.log("fixed quadratic Faber summand",fixedFaber[0],"and four candidate kernels",trialFaber.map(t=>t[0]));
   return g.map(a=>a[0]);
 }
 
