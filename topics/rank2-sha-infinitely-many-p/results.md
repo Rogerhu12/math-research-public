@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1304（原第一壳参考系数在固定代数周期标架中的实际余数）**。原 Picard–Fuchs 周期的两个异常系数有相同非零余数。完整准典范壳判定给第二壳参数的范数与迹，从而 $h_{E,p+1}\equiv\lambda_p\alpha_{\rm old}\log_A(P_0)/p\pmod p$；无需假设固定点具有非 Wieferich 性质。原分子非消失仍开。[完整证明](results/R1304-the-original-first-heegner-reference-residue-in-the-fixed-period-frame.md)。
+
 - **R1303（两次 Cartier 返回固定权二空间）**。全原有理分量的超奇留数在二次有限域上定义。两步 Cartier 消除所有简单极，所得固定 tame 权二形式的原 Gram 行给原导数第一位。其 Sturm 检验使用真两列格系数。[完整证明](results/R1303-two-cartier-steps-return-the-original-cubic-derivative-to-weight-two.md)。
 
 - **R1302（Cartier 与一级尖点的超奇配对）**。一次带权 Cartier 将原超奇和入权二倍惰素的真形式。Baker 的 Hasse 导数恒等式与全局留数将其化为一级模曲线单一尖点的有限系数。[完整证明](results/R1302-cartier-and-a-single-level-one-cusp-for-the-supersingular-pairing.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1303。此前原公式、执行史及完整交接逐字保存在[截至 R1302 的交接](notes/2026-12-07-handoff-through-r1302.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1304。此前原公式、执行史及完整交接逐字保存在[截至 R1303 的交接](notes/2026-12-07-handoff-through-r1303.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -36,10 +36,20 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 全原有理分量的超奇留数在二次有限域上定义。两步 Cartier 消除所有简单极，所得固定 tame 权二形式的原 Gram 行给原导数第一位。其 Sturm 检验使用真两列格系数。[完整证明](results/R1303-two-cartier-steps-return-the-original-cubic-derivative-to-weight-two.md)。
 
+## R1304 原第一壳参考系数在固定代数周期标架中的实际余数
+
+原 Picard–Fuchs 周期的两个异常系数有相同非零余数。完整准典范壳判定给第二壳参数的范数与迹，从而 $h_{E,p+1}\equiv\lambda_p\alpha_{\rm old}\log_A(P_0)/p\pmod p$；无需假设固定点具有非 Wieferich 性质。原分子非消失仍开。[完整证明](results/R1304-the-original-first-heegner-reference-residue-in-the-fixed-period-frame.md)。
+
 ## 最近实际同步
 
-先前实际同步的完整逐次回执见页首归档。
-
-补充实际同步：2026-12-07 23:32:14 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a**，相对e71a6cf1两README diff空。非快进时立即rebase重试。
+此前完整交接、全部真实 pull 与 API 回执、两份 README 的规则校验、19:35 私 QUEUE 状态及原留数勘误已逐字存入[截至 R1303 的交接](notes/2026-12-07-handoff-through-r1303.md)。
 
 补充实际同步：2026-12-07 23:33:51 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **571cecc13ea0f86b4e64930579ba12e27a49419e**，相对e71a6cf1两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:37:14 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **e29bf0187c5e377c9e928cc24ba83655a70d4d59**，相对571cecc1两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:39:54 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **41357e919b787b07cfd362a267729fc18103da64**，相对e29bf018两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:40:03 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **25272e9430c7502aa673a778239c384dbcbf8f34**，相对41357e91两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:40:15 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **ac4154c900999084a367e3e8b50ad2d6bc515824**，相对25272e94两README diff空。非快进时立即rebase重试。
