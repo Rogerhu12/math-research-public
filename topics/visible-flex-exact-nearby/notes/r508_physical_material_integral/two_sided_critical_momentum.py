@@ -20,7 +20,7 @@ def q_at(AF,i,l,r,reg):
     q=[poly([mat.at(j+2) for j in range(6)],x) for mat in AF.base(i)[:2]]
     if reg=='inside':
         z=centered(l,r,Ball(5.05))/(Ball(6.)-Ball(5.05));b=z*z*z*(1-z)*(1-z)*(1-z)
-        for k in range(2):q[k]=q[k]+b*(AF.bubbles[k].at(0)+(2*z-1)*AF.bubbles[k].at(1))
+        for k in range(2):q[k]=q[k]+b*((2*z-1)*AF.bubbles[k].at(1)+AF.bubbles[k].at(0))
     return q
 def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
     eps=1-2*side;u,k,kp,w=m;J=w*w
@@ -36,7 +36,11 @@ def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
     W=intersect(W.rng()+Ball(0.,delta[3]),.63,7.01)
     P=p.rng()+Ball(0.,4e-7 if pulse else 4e-11);A=a.rng()+Ball(0.,4e-8 if pulse else 7e-12)
     F=Ball(0.,delta[4]);Deltak=8.216e-6 if pulse else 0.
-    kap=(-k).rng();kn=kap+Ball(0.,Deltak);us=u.rng()+Ball(0.,3e-8 if pulse else 0.)
+    kap=(-k).rng()
+    if not isgerm:
+        if lo((Ball.endpoints(l,r)-root)*eps)<=.000001:raise ValueError('uncovered trimmed root')
+        kap=intersect(kap,.0021 if pulse else .00000227345,.03 if pulse else .9124725)
+    kn=kap+Ball(0.,Deltak);us=u.rng()+Ball(0.,3e-8 if pulse else 0.)
     jt=J.rng()*(1+Ball(0.,2.1e-10 if pulse else 0.));wt=w.rng()*(1+Ball(0.,1.1e-10 if pulse else 0.))
     h=eps*(us*S/C+P*F/(C*W))
     dw=-2*eps*P*(-kn/jt+F/W)/C
@@ -80,7 +84,7 @@ def half(data,side,nt=512):
     # This one dyadic time is deliberately common to both inward estimates.
     l0,l1=sorted((start,mid));lv=[.001,.003,.006,.010,.015,.025,.04]
     cuts=[l0,l1,5.05,6.,rl[0],rr[-1]]
-    for d in lv:cuts.extend([(root+eps*d).hull()[0],(root+eps*d).hull()[1]])
+    for d in lv+[.000018]:cuts.extend([(root+eps*d).hull()[0],(root+eps*d).hull()[1]])
     nlo=lo(rt[1]-Ball(.0183));nhi=hi(rt[1]-Ball(.00097))
     cuts.extend([nlo,nhi])
     if side:cuts.extend([hi(rt[1]-Ball(.0183)),lo(rt[1]-Ball(.00097))])
@@ -94,7 +98,9 @@ def half(data,side,nt=512):
         else:
             j=rl.searchsorted(l,'right')-1
             if j<0 or r>rows[j]['r']:raise ValueError('metric splitting')
-            m=radial_fields(rows[j],l,r)
+            if hi((Ball.endpoints(l,r)-root)*eps)<=.000019:
+                kg=True;m=germ_values(gr[side],side,l,r)
+            else:m=radial_fields(rows[j],l,r)
         z=coef(AF,i,m,gr[side],l,r,root,side,kg,l<nhi and r>nlo)
         if l<=hi(root) and r>=lo(root):
             rootmin=min(rootmin,lo(z['q']));rootmax=max(rootmax,hi(z['q']))
