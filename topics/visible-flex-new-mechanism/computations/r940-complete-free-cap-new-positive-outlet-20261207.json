@@ -1,0 +1,20 @@
+{
+  "source": "11ae6557f8c4145cf786ba0bad4ca14c37ece234",
+  "workflow": "95c7a25c8c4c78b35f0c5cc4c54fddd260b814e1",
+  "inputRun": 47765585596,
+  "group": 1,
+  "completeCap": "unrestricted whole polar disk; upper meridian and six material traces imposed; no receiver",
+  "C": 0.31,
+  "d": 0.27,
+  "P": 1.5794045777437096,
+  "radius": 0.2913704626261291,
+  "clocks": [
+    0,
+    0.39269908169872414,
+    0.7853981633974483
+  ],
+  "cap_coefficients_per_phase": 81,
+  "initial_diameter_cap": 2.913704626261291,
+  "gram": "current mean of real physical Gram over times; not a frozen metric certificate",
+  "status": "candidate construction"
+}
