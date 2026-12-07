@@ -1,0 +1,88 @@
+{
+ "run": 47807234269,
+ "job": 146588211686,
+ "sourceCommit": "9397fea8f2a2661ef3998ce54c377a7c4f65bd64",
+ "actualPull": "a0dcc21f056bdec7e477707ae46dbc9977927a2e",
+ "originalState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+ "physicalTime": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+ "coefficientCells": 11906,
+ "combinedCells": 31503,
+ "enclosure": {
+  "m": 15,
+  "cells": 19601,
+  "columnsPerElement": 896,
+  "completeSourceError": [
+   0.0006955563536287083,
+   0.00007242720983091283
+  ],
+  "direct": [
+   0.00002887916781811646,
+   0.00005465799063603372
+  ],
+  "zero": [
+   0.00338852156542893,
+   0.00009031564859906289
+  ],
+  "bubble": 0.003718176268588966,
+  "pointBounds": [
+   0.0014027494678809124,
+   0.003718176268588966,
+   0.000058922927559660444
+  ]
+ },
+ "source": {
+  "forces": [
+   {
+    "total": 0.0006955564408608132,
+    "round": 8.723210490229473e-11
+   },
+   {
+    "total": 0.00007242720983810279,
+    "round": 7.189959659852445e-15
+   }
+  ],
+  "massLower": 0.000032032955713964376,
+  "exteriorCaps": "two actual R512 raw graphs"
+ },
+ "inertia": {
+  "shift": 0.00056,
+  "young": 0.000006,
+  "goal": 313634,
+  "negative": 313634,
+  "excess": 0,
+  "posterior": 0.000032681878072964166,
+  "certifiedPhysicalH1Gap": 0.0005273181219270358,
+  "coreNegatives": [
+   97,
+   313537
+  ],
+  "auditedRows": [
+   546,
+   610
+  ],
+  "minPivots": [
+   0.007673985247495679,
+   0.005782700038365321
+  ],
+  "borderPivots": [
+   587.2629946129135,
+   190.5265865974309,
+   0.004562572906053432,
+   57.76142521412991
+  ],
+  "normalizedColumnError": [
+   0.00004417009015380524,
+   0.00007242720993811003
+  ]
+ },
+ "reconstruction": {
+  "nodalGapLower": 0.0005272752919270356,
+  "alpha": 0.19674574028069372,
+  "beta": 0.0023973719207475686,
+  "fullOriginalInverse": 1987.7629686233772,
+  "P3LockSixteenInverse": 2377.4818733356187,
+  "P7LockSixteenInverse": 5164.6732517098735,
+  "P3PhysicalGap": 0.00042061309119341265,
+  "P7PhysicalGap": 0.00019362309119341266
+ }
+}
