@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "phase.py": "cf712ede13b678edc41c609f336ba6f1c2db12c2"
+  },
+  "archives": {
+    "small1075": {
+      "id": 16037801098,
+      "sha256": "d00cabc583559b5f433ba0e81485406a65f207f534a44849295d0acbc09f8f40"
+    },
+    "small1100": {
+      "id": 16036639509,
+      "sha256": "9b529759443b7cf5ec8637acf648a694f58d18529f1e43e6708dc4e3bcae1e22"
+    },
+    "world-small1075": {
+      "id": 16036729850,
+      "sha256": "8ffe32eae9fd99e287c1fc506733d33e3ac933d86319c11be1535b2a050cf7b7"
+    },
+    "world-small1100": {
+      "id": 16037618206,
+      "sha256": "958260ab8ed7fcf338b5497cd9e9835f9068a30015936cd06048cbca2151c7fd"
+    }
+  },
+  "members": {
+    "small1075": "complete-two-signs-independent-hard-refinement.npz",
+    "small1100": "complete-two-signs-independent-hard-refinement.npz"
+  },
+  "coarse_reference_chart": true
+}
