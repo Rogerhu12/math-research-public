@@ -154,3 +154,16 @@ Norm-one Galois旋转完整移槽并重排γ给 **B_m,k([λ]R)=λ B_m,k(R)**。D
 [R1290](results/R1290-odd-layer-heegner-derivatives-on-one-fixed-rank-one-curve.md) 把两个原有向 Heegner 点系运到同一 $A$。每个奇层 $n=2h+1$ 的真全局点格 $S_n$ 由参考 $y_{E,n}$ 生成，其迹为 $p^h S_0$。整商 $F_p$ 满足 $y_{B,n}=F_p(\gamma)y_{E,n}$、$F_p(0)=0$，且 $r_p$ 与 $F'_p(0)$ 的有向二次范数相差已知非零因子。首层参考曲线的整个通常主部为零。其余曲线的主部由各自的原类判断。
 
 **未解的横向命题。** 无穷个不同的惰素 $p$ 各有一个奇层 $n$，在 R1290 的实际群环导数读取中，$b_nP_0$ 模 $p^n$ 不为零。它等价于这些 $p$ 有 $F'_p(0)\ne0$，于是固定 $E$ 的整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。已证的参考点格自由、首层整迹为正和有限角色的几乎处处非零，都保留了这一横向一阶问题。
+
+
+## F. 原定四元数有向两邻与全深非消失（R1292、R1298、R1306）
+
+取上一节的 $E=E_{-648}$、$A=E_{-72}$ 及原旧向量 $f$。对充分大的好素数 $p\equiv5,23\bmod24$，原环类 theta 分支的一阶导数 $Q'_A(1)$ 非零足以推出整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。任一这样的 $p$，若有 $r\ge1$ 满足
+$$
+ S_{2r}\not\equiv0\pmod {p^{2r-1}},
+$$
+则 $Q'_A(1)\ne0$；每个非零 $Q'_A(1)$ 也有如此的 $r$。这里 $S_{2r}$ 是范数 $p^{2r}$ 的原有向球和，归一化满足 $S_{2r}\equiv(-p)^{r-1}Q'_A(1)\pmod{p^{2r-1}}$。[R1292](results/R1292-the-two-toric-packets-and-one-algebraic-logarithm-on-all-native-quaternion-spheres.md)
+
+首位可用 [R1306](results/R1306-the-oriented-two-neighbor-cauchy-formula-for-the-original-cubic-first-digit.md) 的实际两邻 Cauchy 核 $J(s)=(s+1)/(s-1)$、$J(1)=0$ 读取。两条边的顺序、原 tame 角色、$\Gamma$ 等价类及各 $1/N(a_y)$ 均进入系数。固定曲线 $A$ 上的单留数给同一全深一阶值的另一个表达。[R1298](results/R1298-the-original-cubic-derivative-as-one-residue-on-a-fixed-elliptic-curve.md)
+
+**待证命题。** 对无穷个不同的上述 $p$，存在可随 $p$ 变化的 $r$ 使原有向球和通过全深判据。首位非零是充分条件；首位为零的素数仍可由较深球和判断。当前欠缺的是对这个固定旧向量的横向非消失。
