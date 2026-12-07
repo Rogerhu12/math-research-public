@@ -1,0 +1,39 @@
+name: Check every candidate boundary normal cone of the complete maximal allowed center body
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-all-proximal-normal-cones-on-the-complete-initial-maximal-star-body.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  true-cones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - name: Restore the previously certified fine whole spatial enclosure
+        uses: actions/download-artifact@v4
+        with:
+          name: whole-maximal-visible-star-integer-body-200000
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          path: old
+      - name: Restore the immutable spatial kernel and this distinct global cone test
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/1354fdcaf40671fc912581aa1a6ba8492526aa48 --jq .content | base64 -d > voxel.cpp
+          test "$(git hash-object voxel.cpp)" = 1354fdcaf40671fc912581aa1a6ba8492526aa48
+          gh api repos/${{ github.repository }}/git/blobs/86dd1a930f7ffcb573a8f5d9cae81aeb2c38a12c --jq .content | base64 -d > cone.cpp
+          test "$(git hash-object cone.cpp)" = 86dd1a930f7ffcb573a8f5d9cae81aeb2c38a12c
+      - name: Evaluate any simultaneously active configuration over all true spatial cells
+        run: |
+          g++ -std=c++20 -O3 -march=native cone.cpp -o cones
+          mkdir result
+          ./cones old/hard-outer.txt old/cell.bin 200000 result/unresolved.txt | tee result/counts.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-maximal-star-normal-cones
+          path: result/
