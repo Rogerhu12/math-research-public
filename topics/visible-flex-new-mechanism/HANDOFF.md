@@ -45,7 +45,7 @@ g可非径，M可非球面，整个补帽/初g自由。所有旧否证保其量�
 results/R940-the-asymmetric-long-cap-has-whole-space-reach-at-least-084-and-its-registered-free-disk-has-no-detected-terminal-shortcut.md。
 原证工件 **16036468308/297423B/SHA773deef47b55434e8ae7ac102ed7f5fb1f7c50ddd3772f9022dfc7fbe59fccb6**。这是原finite sites隐式边界全空间，不是网格，也尚非连续真hard插值。
 
-全闭双足追逐在实际r≈.813324：47766386569无有限反例，47768498666 **全rim连续严过**、内部仍3182634盒；正式 **f06c4218/0fc4b2b7**。辅助解析GC向P∞曲率不增给内部路径降维，未完不冒全盘。
+**撤回47768498666/f06c4218的全rim零余证**：1024 world角列覆盖256路径角键，错模数可低估初路上界。两引理仍独立；exact以两个分明角键从全域修正。原盘BLW及59a9e64c厚体不涉该错。
 **47767509814** 真整网84920节点/3762384边，200危险源全路径无正缺口；art16037052629/SHAe2ee3aae0bc991e9a68ea5311614ab8eac2934e8b78d007702771d2ec1ed0810。有限搜索不是普遍证；root不重路径。
 
 完整网/真硬字段已交：
