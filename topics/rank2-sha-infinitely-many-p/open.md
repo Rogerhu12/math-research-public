@@ -63,7 +63,21 @@ H由fixed Kronecker coefficients及保持U=A−ζ_c的导数构造；δ真CM恒�
 (ΔD)^k h_(k+1)=k![z^((k+1)p−1)v^k]exp(hatb z^p v)σK(z,−2v)；
 (ΔD)^l h′_l=l![z^(lp)v^l]同式，均在原integral combination形成后modp。
 heat精确 **[z^n v^b]σK=m! GM^b f_m^σ/(n!b!)，n=m+b**。第一reader的ratio为punit，第二恰1p分母、b0质量零；所有项对应原GM^{l−1}或GM^l，界分别s−k/s−l。因此h4+/h5−等没有偷偷留下另一motive的fixed critical unit；要控制的是同一原GM leading combination。没有援用ordinary-only theta整性。
-当前下一真实输入：nilpotent normal disk中的relative Faber逐jet，以及p+1倍大阶Ramanujan原行的精确次位。A节全prime f_low非p⁴/p⁵无穷次仍是最短充分命题。
+### R1269：跨第p阶的两条真正原normal门
+
+完整证明见[R1269](results/R1269-integral-high-gauss-manin-rows-full-local-cartier-hecke-and-native-normal-coefficients.md)。增强symplectic frame上R整，Tsuji每local unit mass为整holweight1；SS受限幂R^p=−uF、sl2给R^(h(p+1))M≡u^h(h!)²M，fullΓ权回原ω。故 **v R^(h(p+1))M≥s**。
+
+在原整U和Hodge帧m(U)=Σm_n U^n中，horizontal e=A E0+B F0，τ=B/A、K=A²τ′。A,τ/U仅(p+1)倍阶，整connection给degree i(p+1)至多i个p分母；inverse/composition同界。全divided operators在所有local units的系数三角：
+R^n f/n!=K0^-n f_n+Σ_i γ_(n,i)f_(n−i(p+1))，vγ≥−i。
+原native两行及归纳得 **v m_(j(p+1))≥s−j，v m_(j(p+1)−1)≥s−j+1**（固定j/alllargep，亦1≤j<p−1）。
+
+后一条的增强来自真正全local Cartier–Hecke，而非仅原global Φ的Hecke eigenvalue。physical F=Qp²，原完整weighted divisor/rigidifiedΦ降在F，Norm[-p]Φ=Φ；个别oldmarks仍可在未分歧H。全local canonical lift同样norm固定，任意complete subgroup基的唯一性由finitefree trace modmaximalideal纯不可分给出。全degreep quotient norm与真正quotient lift一致，p+1 subgroups完整计数使T_p M_(φv)=0。relative Cartier formula由两个Tate q-exp terms及RR/finiteflat trace÷p连续延到所有local germs，aux fine N=p+1仅分开Frob点。e_ωp下j<p derivatives exact0，故Cartier读取m_p；相对Frob和diamond位置x=d_p^-1F(y)配准得 **m_p≡0modp在整个local模**。
+
+因此λ=R^pM/(p p!)为原conjugate角色整行；pλ残零，appended原usual determinant给 **v m_p≥s、v R^pM≥s+1**。不得再把λ残余自动当finite-killer。高conjugate行只须乘p^(j−1)，残余唯一可能项是m_p，故归纳提升一位；第一class仍需p^j。
+
+完整central root号为(-1)^n w_E；n=j(p+1)为偶、另一class为奇。当前新的最短normal充分门为：
+**无穷惯p使正m_(p+1)非p³，或负m_p非p⁵（负raw R^pM非p⁶）**。
+正J=p、负J=p+1是sign强制exact0，不能当测试。上述真实sign+值的估值频率尚未证明。global正在付fixed holweight k的R^(p−k+1)↔T_p Z完整读取如何进入原two digits；仅另一个tame角色unit不够。相对nilpotent Faber及跨Frob高U项同时继续。A节allprime f_low门仍有效。
 
 R1265全cyclic/Igusa/Drinfeld原式见正式全文及归档：cyclic leading raw角非native；Selmer迫两normal residue classes而未杀m_2/m_3；Igusa Cartier高unit仍在r0类；非normalizer Drinfeld unit不等原CM evaluation。所有全标记、1p cyclic cofactor和canonical双零轴已确定，不重复以函数独立或某邻居非零替代原点。
 

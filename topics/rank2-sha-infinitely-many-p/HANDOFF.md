@@ -2,7 +2,7 @@
 
 **主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。阶段报告、有限校准、辅助素数密度均不算完成。
 
-最新正式 **R1268**。此前全部公式与执行史逐字保存在[截至R1267交接](notes/2026-12-07-handoff-through-r1267.md)、[截至R1267 open](notes/2026-12-07-open-through-r1267.md)及其归档链。[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效；不重做已登记结论。
+最新正式 **R1269**。此前全部公式与执行史逐字保存在[截至R1267交接](notes/2026-12-07-handoff-through-r1267.md)、[截至R1267 open](notes/2026-12-07-open-through-r1267.md)及其归档链。[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效；不重做已登记结论。
 
 ## 原算术门和两个固定 −7 源
 
@@ -40,7 +40,20 @@ Q_j=j![v^j]exp(Zv)K(z,−2v)，**(ΔD)^j w^(1−j)W_j=σQ_j** 全函数，含常
 (ΔD)^l h′_l=l![z^(lp)v^l]同式。
 必须先形成原整组合再modp。heat [z^n v^b]σK=m!GM^bf_m^σ/(n!b!)，n=m+b。第一ratio punit、第二恰损1p；h4+/h5−归回原native GM组合，无异motive fixed unit遗留。未用ordinary-only theta整性于惯p。
 
-当前新稿：global a450e7（大阶Ramanujan原行）根已全文审；audit 7571357（两native高阶divided-period整行）待根全文审。全local Cartier–Hecke增强与相对nilpotent Faber仍在逐式核，未先承认非零。
+## R1269：高阶原native整行与全local Cartier–Hecke
+
+根全文审a450e7、7571357、39eb73be。增强deRham帧的R满足∇Rω=η、∇Rη=0，是整derivation；每local norm unit的Tsuji mass都整，任意R^J不先除J!。Bianchini受限幂SS上R^p=−uF、u=(E_(p+1)/12)²unit，sl2给R^(hp+h)M≡u^h(h!)²M，因此 **v(R^(h(p+1))M)≥s，1≤h<p**。
+
+horizontal e=A E0+B F0，τ=B/A，KS K=A²τ′，A及τ/U只含(p+1)倍阶；整connection的n!分母经乘/逆/复合给degree i(p+1) valuation≥−i(i<p−1)。完整divided row
+R^n f/n!=K0^-n f_n+Σγ_(n,i)f_(n−i(p+1))，vγ≥−i。
+全local加原det及三角归纳现给
+**v m_(j(p+1))≥s−j，v m_(j(p+1)−1)≥s−j+1**（固定j，或1≤j<p−1）。
+
+加强关键：原physical F=Qp²，完整Φ/平坦weighted divisor降在F，个别marks不必F有理。全local Norm[-p]lift在任意complete subgroup基唯一：m^n quotient的norm trace因special pure inseparable而进m^(n+1)。每degreep subgroup norm=真正quotient lift，p+1全计数给 **T_p M_(φv)=0**。
+relative Cartier恒等 T_pV=d_p^*C(V)+F_X^*V/Ha，在global Tate expansions证后由RR/finiteflat trace÷p连续延到每local germ；辅助fine N=p+1分开两Fq点，未改变原问题。e_ωp的j<p derivatives精确零，x=d_p^-1F(y)保证target同一，故 **m_p=0 modp在整个local e_ωp模**。
+λ=R^pM/(p p!)真整，pλ残零杀usual finite，det给 **v m_p≥s，v R^pM≥s+1**；未证明λ残行也finite-killer。
+
+central root号=(-1)^n w_E。真正入口：正m_(p+1)非p³或负m_p非p⁵（等价负raw R^p非p⁶）足够wholeSha0；无穷成功p尚未证。下一实输入是固定weight k形式R^(p−k+1)的全Hecke读数如何归原native高位；相对Faber/高U Frobenius项继续，不拿别的motive unit代原值。
 
 ## R1268：E24原全配对到固定三扭点的global K₂
 
@@ -66,5 +79,5 @@ m≥3,k3下无穷p非零足够完成；此primitive命题仍未证。lit继续E3
 
 ## 同步与执行
 
-最近真partial clone/pull **2026-12-07 17:29:07 UTC**，run47879277721/job146839305655，request3c9c5141cd6d65b5eb162d7ba735c8d5b19d98c8，actual HEAD **7bd30f703872fdb4f7b39a8186b464daf7610614**。相对已读5121bc3f0f31226b5e63c98c7decdc39dcc16665两README diff空。根blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；.git67MB/topic80MB/clean。下次实际pull **≤18:10 UTC**；actual HEAD才算reviewed commit。
+最近真partial clone/pull **2026-12-07 18:03:47 UTC**，run47886130038/job146863585331，requestf57271e612282589dd616d0d5f90a5b7766917b8，actual HEAD **d58d917895bcadf8a8c4fe73bf9c9f3f4671eff6**。相对已读7bd30f703872fdb4f7b39a8186b464daf7610614两README diff空，根全文读job log。根blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；.git67MB/topic80MB/clean。下次实际pull **≤18:45 UTC**；actual HEAD才算reviewed commit。
 私QUEUE **17:56:03 UTC**复核仍本会话“进行中”；原claim47d8ec01。native exec同刻重试仍unavailable。GH17:17–17:24 core限流、17:28恢复，待稿全补推。根README授权只读Actions真git+CAS；串行写者，每结论即推；拒则freshhead重建不force；令牌未入文件/提交。log/results在R1268按大小完整归档，旧相对链接保留。持续研究。
