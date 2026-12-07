@@ -1,0 +1,99 @@
+{
+  "run_id": 47761076997,
+  "source_commit": "161821ab016716c0d39bf07c9e90d2866c8c5e53",
+  "reader": [
+    "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+    "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+  ],
+  "reader_plan": [
+    "parameters/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.json",
+    "9f6408046eead6a5b7e8640ba1bf04f24720d1089e3c82d7a3889892e5475dc6"
+  ],
+  "cases": [
+    {
+      "key": "H020_free295",
+      "job_id": 146435472204,
+      "job": [
+        "parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d_job.json",
+        "92fcdd4757811cf77558d40f6301303ec3b3c46a23e5303174645696810ba45d"
+      ],
+      "request": [
+        "parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+        "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46"
+      ],
+      "worker": [
+        "scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+        "ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4"
+      ],
+      "archive": null
+    },
+    {
+      "key": "H040_free75",
+      "job_id": 146435472249,
+      "job": [
+        "parameters/contact_H040_free75_continue_its_measured_positive_material_trial_4f20805d_job.json",
+        "6b3ee4858de1ac62c687b1b379205740af30b3ada82615de95b6148fdf83c6fb"
+      ],
+      "request": [
+        "parameters/contact_H040_free75_continue_its_measured_positive_material_trial_4f20805d.json",
+        "5b98c415fa503d9aa32755323180b559dc41e738255713a4836a67fada494bda"
+      ],
+      "worker": [
+        "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+        "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+      ],
+      "archive": null
+    },
+    {
+      "key": "H080_sync310",
+      "job_id": 146435472140,
+      "job": [
+        "parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d_job.json",
+        "7e29b07bb340467360f8e4722fb5eadfc6c7cf9272c082f60753d2b79f91a693"
+      ],
+      "request": [
+        "parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d.json",
+        "0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957"
+      ],
+      "worker": [
+        "scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+        "ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4"
+      ],
+      "archive": null
+    },
+    {
+      "key": "H080_free50",
+      "job_id": 146435472262,
+      "job": [
+        "parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d_job.json",
+        "c395906eff7d347262ce7adff7bab7d9c39d4a63d11b4b388d5df3b37087edef"
+      ],
+      "request": [
+        "parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d.json",
+        "bad33e7d0761658da60d448db788672998f15975d1ee11f78240b4d587b82382"
+      ],
+      "worker": [
+        "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+        "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+      ],
+      "archive": null
+    },
+    {
+      "key": "H080_soft90",
+      "job_id": 146435472214,
+      "job": [
+        "parameters/contact_H080_soft90_continue_its_measured_positive_material_trial_4f20805d_job.json",
+        "273aa679b3f834aaf7a0038b16be73a6481d2f51c4b321b5c85b23097066b40d"
+      ],
+      "request": [
+        "parameters/contact_H080_soft90_continue_its_measured_positive_material_trial_4f20805d.json",
+        "171b3f0122d2af8e5956bb0ad60c9bf45385be0ac18df2bdc28a700d82bfb53c"
+      ],
+      "worker": [
+        "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+        "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+      ],
+      "archive": null
+    }
+  ]
+}
