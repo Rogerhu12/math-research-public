@@ -9,8 +9,9 @@ from zipfile import ZipFile
 import inspect
 import json
 import traceback
-import numpy as np
 import contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d as previous
+
+np = previous.np
 
 BASE, check, raw, digest, save = previous.BASE, previous.check, previous.raw, previous.digest, previous.save
 common = previous.common

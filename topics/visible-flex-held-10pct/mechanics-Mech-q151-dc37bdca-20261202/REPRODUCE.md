@@ -385,3 +385,7 @@ python scripts/contact_H040_return105_positive_material_search_after_the_measure
 
 - `parameters/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d_job.json`：恢复原受理场，复用340的完整G3、原2048失败观测与三面网，逐块写入独立 `g5t8192` 路径。恢复登记必须绑定同一脚本、计划、x/d和算子；输出 `actual_H080_soft_free270_G5_8192_at_the_accepted_3023_field.json`。
 - `parameters/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d_job.json`：完整验证350 pure ZIP及源类别表，再生成 `current_<case>_material_state_and_search.json` 和 `original_four_measured_held_material_documents.json`。按四表与目录的实际总字节数执行90000 B发布预算；超限先刊来源和实测小表大小，不删源归档或改变数值。
+
+### 357：恢复原数值库顺序后执行351原命令
+
+沿用351的参数和完整命令，脚本改用提交中SHA-256 `9c17032a03c7b100796205c9ddd9fef92f9156fd1e6f75c448fbe32946e21ba8` 的同名版本。先导入原物理模块，让其设置数值库native profile，再使用该父模块的NumPy实例。351原失败在六列积分之前，故此次无新六列积分块可续；338已经通过的位移场、三套完整材料积分和面网仍直接读取。原失败见运行47806390854及其 `failure_2453_surface_curvature_field.json`。
