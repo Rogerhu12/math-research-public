@@ -28,5 +28,7 @@
   "closed_saddle_resume": {
     "retained_certificate": 16056242737,
     "field_blob": "db86b322d9f1365de6604cb08e6f2770c43fabc7"
-  }
+  },
+  "one_static_carrier_source": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
+  "one_static_carrier_config": "topics/visible-flex-new-mechanism/computations/20261207-one-static-wide-circular-seat-carrier-for-a-rotational-metric.json"
 }
