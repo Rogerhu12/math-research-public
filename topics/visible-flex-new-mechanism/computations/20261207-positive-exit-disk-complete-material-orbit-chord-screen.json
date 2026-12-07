@@ -1,0 +1,31 @@
+{
+  "source_script": "scripts/r940_check_and_differentiate_the_full_material_orbit_chord_constraint_on_the_new_positive_exit_disk.py",
+  "source_git_blob": "27b325f19e02a084f4b12bdafaa507c211b312dc",
+  "dependency_blobs": {
+    "scripts/tensor.py": "9e91009af970367a7765d3eb4c374f6eef01d11a"
+  },
+  "restore": [
+    {
+      "artifact_id": 16027235643,
+      "run_id": 47743566618,
+      "bytes": 8386917,
+      "sha256": "6b1f6480a344f08d13c365781b77e0f98ec27e252b1c0df7ec93e46e6a570e37"
+    }
+  ],
+  "receiver_radius": 0.35,
+  "receiver_height": -2,
+  "receiver_rings": 9,
+  "reach_radius": 0.43,
+  "metric_tolerance": 0.000001,
+  "levels": [
+    {
+      "radial_stride": 2,
+      "angle_stride": 8
+    },
+    {
+      "radial_stride": 1,
+      "angle_stride": 4
+    }
+  ],
+  "scope": "Finite whole-orbit necessary compatibility and a genuine active-branch derivative check on the retained new positive-exit donor. The whole closed unmarked target must have a global angle-invariant common metric. No physical source integration is repeated."
+}
