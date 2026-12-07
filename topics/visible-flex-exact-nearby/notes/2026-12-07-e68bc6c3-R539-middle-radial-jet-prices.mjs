@@ -23,7 +23,7 @@ function rate(row,m,supportsShell){
  return {n,E,wi,wa,abU,diff,j,d,s,xj,raw,ep,kp,
    az:add(baseA,mul(n,x)),ap:add(baseP,mul(n,mc)),av:mult(width,V),x,baseA};
 }
-function prices(data,m){
+function prices(data,m,expose=false){
  const {upper,groups}=data,N=upper.length;
  const rows=upper.map((r,i)=>rate(r,m,groups[i]<=6.230920331077982-.00097656249&&groups[i+1]>=6.230920331077975-.01806640626));
  const w=q('1e-13'),lo=(a,b)=>q(groups[b]-groups[a])-w,hi=(a,b)=>q(groups[b]-groups[a])+w;
@@ -62,6 +62,7 @@ function prices(data,m){
   return [supV,mul(basis,wi,p),mult(wi,supA),mul(basis,w2,add(accel,mult(abU,p))),
      mul(w2,add(mult(theta,p),mult(abU,supA))),mul(w2,add(supAA,mul(abU,basis,p)))];
  });
+ if(expose)return cells.map(x=>x.map(show));
  const hiJets=cells[0].map((_,k)=>show(cells.map(v=>v[k]).reduce(mx)));
  const worst=cells[0].map((_,k)=>cells.findIndex(v=>v[k]===cells.map(a=>a[k]).reduce(mx)));
  const normalized=show(rows.reduce((s,r,i)=>mx(s,mul(r.wi,r.wi,root(q(2*m+1)),pbound[i])),0n));
@@ -69,6 +70,7 @@ function prices(data,m){
   largestAt:worst.map(i=>[groups[i],groups[i+1]]),slopeWindows:worst.map(i=>origin[i]),supAbsZtOverW2:normalized,
   metricJet:show(div(mul(q('2499.092'),E),q(16)))};
 }
+export function middleDirectionalRows(data,m){return prices(data,m,true);}
 export function middleRadialJets(data){return [3,7].map(m=>prices(data,m));}
 if(process.argv[1]?.endsWith('R539-middle-radial-jet-prices.mjs')){
  const d=JSON.parse(readFileSync(new URL('./2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json',import.meta.url)));
