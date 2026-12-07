@@ -1,0 +1,8 @@
+{
+  "source_commit": "e035d3a7c937fdf819cc1d3c393191ac9649224d",
+  "retained_current_manifest": "results/runs/47704104686/extension-1-contact-H080-sync-return310-two-sources-at-actual-3599-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 7921,
+  "tracked_directory_before_bytes": 199121332,
+  "registry_sha256": "9393e7e4e427d3dc21777601434cfd6338b932d5e77def173405bea5175f3c40"
+}

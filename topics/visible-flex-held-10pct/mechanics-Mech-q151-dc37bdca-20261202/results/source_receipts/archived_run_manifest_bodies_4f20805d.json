@@ -9045,6 +9045,14 @@
       "producer_script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py"
     },
     {
+      "path": "results/runs/47717105722/extension-1-H080-soft-sync-out90-actual-material-4-8-comparisons/run.json",
+      "bytes": 7921,
+      "sha256": "c10008cbfd425b24689c156e523f2598d162f0367e2fced6d3b13ea14a983554",
+      "git_blob": "04b66152dfd9c9dc66d353d4e82f000e81a71d3d",
+      "source_commit": "e035d3a7c937fdf819cc1d3c393191ac9649224d",
+      "producer_script": "contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py"
+    },
+    {
       "path": "results/runs/47717105722/extension-1-read-completed-H010-free30-3999-and-H080-fixed-free50-originals/run.json",
       "bytes": 2714,
       "sha256": "9f792648d5c7beb02a698933914f5f07122829968969c098339f61ffb388b9f6",
