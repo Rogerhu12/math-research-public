@@ -1,0 +1,1 @@
+Run sources 222320de and faf9507f. Reproduce the new true antipodal strip and project on W at odd degree, U at even degree, including the complete three-wave pole field.
