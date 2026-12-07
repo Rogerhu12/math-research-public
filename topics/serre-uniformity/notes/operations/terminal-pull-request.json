@@ -1,5 +1,5 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-07 05:43:04 UTC",
-  "reason": "Immediate recovery after R2074 CLI push was rejected twice during concurrent main updates. Actual public rebase at 05:39:44 UTC succeeded but the next push was rejected and the execution environment went offline. The private pull died by signal 9 and is not counted. Execute the existing read-only actual partial-clone git pull --rebase origin main for both repositories, compare the three README blobs and print only differences. No mathematical probes and no queue changes."
+  "requested_at_utc": "2026-12-07 23:53:00 UTC",
+  "reason": "The native execution environment is offline. Re-run attempt 50 of the previous actual-pull workflow ended in startup_failure before any job was created. Start the existing read-only partial-clone and actual git pull --rebase origin main for both repositories, compare the three README blobs and print only changed rules. The private last confirmed actual pull was 23:02:02 UTC. This request preserves the original hourly-pull requirement during recovery; it is not a mathematical scan or a claim that a pull has already succeeded."
 }
