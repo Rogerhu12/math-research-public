@@ -1,0 +1,35 @@
+{
+  "source": "339a2ec908ce84f008481b058213d446e4012121",
+  "full_3_chart_accurate_reference": 16006328926,
+  "physical_rim_map": 16018929687,
+  "actual_return": 16020140496,
+  "stages": [
+    "0-0",
+    "2-1"
+  ],
+  "whole_upper_domain": "All retained points of the original unrotated strongcut cap above y=1.34, in the standard chart, its true physical transition strips, and regular Cartesian polar graph.",
+  "inputs": "The two actual independently moving nonaffine B(s) traces from the solved return. New spaces compare its same smooth horizontal rim against independent freely solved Fourier A(s).",
+  "half_width": 0.055,
+  "trial_spaces": [
+    [
+      0.145,
+      8,
+      0.002
+    ],
+    [
+      0.1,
+      14,
+      0.002
+    ],
+    [
+      0.072,
+      20,
+      0.002
+    ],
+    [
+      0.072,
+      20,
+      0.009
+    ]
+  ]
+}
