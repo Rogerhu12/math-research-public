@@ -46,6 +46,11 @@ def price():
         # Weighted momentum integrated in time; no sup kappa is necessary.
         pInt = (east*q('.464')+west*q('.780'))*Aroot
         signed = q('1.561')*Aroot*displ + (pInt*up_sqrt(1/q('.65')) if extra else 0)
+        if extra:
+            assert q('3.89')*q('.780')**2*up_sqrt(1/q('.65'))<q('2.94')
+            assert q('.780')*up_sqrt(1/q('.65'))<1
+            signed+=q('2.94')
+            displ+=1
         res[name] = dict(southNorm=ceiling_decimal(east),northNorm=ceiling_decimal(west),
                          maxDisplacement=ceiling_decimal(displ),signedProduct=ceiling_decimal(signed))
     assert q(res['secondOrder']['signedProduct'])<815000
