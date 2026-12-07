@@ -1,0 +1,43 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "metric": {
+    "distanceToEitherPhysicalRoot": "1/1000000",
+    "parents": 3745,
+    "leaves": 3745,
+    "kLower": -0.91247249922,
+    "kUpper": -0.00000227346,
+    "absKPrime": 20.53716503213,
+    "absU": 0.38955091643,
+    "metricSha256": "ae8823bc76ff19d9a6b483fbdc94400c6a004cf5779ce0cf24422e81c9635ab2",
+    "rootSha256": "09e60b969e3f7256ca72ca705ec467454b2f1e505b09bf0ab162a7c58700f418"
+  },
+  "phase": {
+    "firstPhaseResidualDerivative": 9846.10147935706,
+    "singleLegResidualDerivative": 17220.55482280216,
+    "highHalfSobolevPhaseResidual": {
+      "11700": 0.229263395343,
+      "32768": 0.144777864381,
+      "65536": 0.110389705226,
+      "262144": 0.074865411064
+    },
+    "outerNormalizedLabelStrip": 0.0008,
+    "innerNormalizedLabelStrip": 0.00075,
+    "trueNorthDerivativeLower": 0.825262911616,
+    "intermediateImaginaryMobiusUpper": 0.002456385781,
+    "intermediateImaginaryPhysicalUpper": 0.006263783741,
+    "physicalJacobianLower": 0.131475463562,
+    "physicalJacobianUpper": 7.829729744031,
+    "maxInteriorMaterialDensity": 1087664726588227500,
+    "integratedInterior": 13582757105633784000,
+    "finitePartPerEndpoint": 103701157843,
+    "angularEndpointPrimitive": 773691,
+    "completeQBound": 13582757313036874000,
+    "HankelHalfNorm": {
+      "32768": 0.0070848373372168595,
+      "49152": 1.8053197292828046e-13,
+      "65536": 4.9457198271507636e-24,
+      "262144": 1e-100
+    }
+  }
+}

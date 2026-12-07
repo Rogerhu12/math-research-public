@@ -1,0 +1,45 @@
+{
+  "K": 120000,
+  "split": 65500,
+  "highGauge": {
+    "11700": {
+      "generator": 0.128408,
+      "completeSameDirectionPrice": 1.923983
+    },
+    "32768": {
+      "generator": 0.045849,
+      "completeSameDirectionPrice": 0.212831
+    },
+    "49152": {
+      "generator": 0.030566,
+      "completeSameDirectionPrice": 0.093387
+    },
+    "65536": {
+      "generator": 0.022925,
+      "completeSameDirectionPrice": 0.052644
+    },
+    "262144": {
+      "generator": 0.005732,
+      "completeSameDirectionPrice": 0.003839
+    }
+  },
+  "weightedParsevalUpper": 0.058772,
+  "degreeStrip": 0.00075,
+  "complexResidualUpper": 10000000000000000000,
+  "realResidualUpper": 0.058405,
+  "squaredDivisorMomentsSqrtUpper": [
+    25559.493692,
+    774849438.156402,
+    40769614698143.125
+  ],
+  "highTailUpper": [
+    0.000001,
+    0.000001,
+    0.101956
+  ],
+  "cohomologicalResidualDerivativeOrders": [
+    1502.162952,
+    45538856.626382,
+    2396080511936.637
+  ]
+}
