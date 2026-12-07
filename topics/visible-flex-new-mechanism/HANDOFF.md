@@ -4,8 +4,8 @@
 
 ## 同步、授权与运行
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 02:27:45 UTC / 3c44c5f4687b5b202f87f9c8e7d287517aa28fd1**。
-私库最近实际终端 pull 为 **2026-12-07 02:27:45 UTC / c5f4656998c75b6be3099991152755dc6fb6ed9a**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 02:47:47 UTC / d3ce8288cd25bf1b232cd10c3d6a8c18df5506ef**。
+私库最近实际终端 pull 为 **2026-12-07 02:47:46 UTC / 8164c033845dc7416d9950a0a8a045735f46d509**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每次实际pull/NFF查两README，变只读diff/立即执行/记SHA；无force。
 新native **47720248907/J146306001923** 每20min双partial clone/pull、QUEUE/双README/NFF；wf8b2a5884/0639c973、源8ae463c0/2470ecfe。00:07:50真双pull成功后已确认退旧47692002272；320min任务预计05:27止，05:10前接替。根00:24已读bootstrap/retire两个success。无电脑/attach，根§8小UTF8 GitHub＋Actions；PAT未用/存。403轮27已恢复；轮28首02:22:16，root02:34:44唯一读恢复；三分支节制读写，不重原run。H<10KB/open<30KB/MD<100KB，ownlog≤5行/批；global始终全局。
 
