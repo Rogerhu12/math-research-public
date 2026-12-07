@@ -192,3 +192,5 @@
 
 - [Complete physical sphere with exact periodic saddle bands, finite positive anisotropic caps and equal mirror meridians](results/R940-one-whole-racetrack-sphere-can-retain-two-exact-rotational-saddle-shoulders-two-anisotropic-positive-caps-and-equal-mirror-meridians.md).
 - [Full normal tube from convex-spine support on the inward parallel](results/R940-positive-support-from-a-convex-spine-on-the-inward-parallel-controls-the-normal-tube-of-a-non-star-shaped-closed-surface.md).
+
+- [固定双负肩与双正帽的等长闭球，整凹片全时法半径至少 $.943$](results/R940-the-fixed-equal-meridian-sphere-with-two-entire-saddle-shoulders-and-two-spindle-caps-has-a-continuous-tube-through-the-whole-moving-panel-family.md)。全裸球直径小于 $9.418$，完整极区间 $171228$ 叶。共同圆作用指标仍须覆盖两过渡环。
