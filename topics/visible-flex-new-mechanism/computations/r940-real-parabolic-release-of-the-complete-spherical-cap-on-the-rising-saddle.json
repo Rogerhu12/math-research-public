@@ -1,0 +1,20 @@
+{
+  "source": "7291e52a33a36b49dffa609719a72efba8de50b9",
+  "old_fields_run": 47884799845,
+  "old_source": "18ffc3ab36c3b593c339da718ac9f2b4efc0d71b",
+  "new_n0_z": 0.22,
+  "support_cut": 0.003,
+  "angular_time": ".01t+.08t^512",
+  "terminal_max": 0.09,
+  "material_face": [
+    -0.025,
+    0.025,
+    -0.025,
+    0.06
+  ],
+  "wedge_z": [
+    0.19,
+    0.285
+  ],
+  "wedge_azimuth": 0.034
+}
