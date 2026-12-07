@@ -1,0 +1,46 @@
+[
+  {
+    "m": 3,
+    "side": "south",
+    "curvatureDifference": 6.807769702714879e-7,
+    "developedSupportDifference": 2.5415900334190207e-8,
+    "coefficientDifference": 1.6599955625946176e-7,
+    "potentialDifferenceOverK": 8.468136846766511e-9,
+    "naturalToNaturalHOneHalf": 1.8832614104895207e-7,
+    "originalRawMinusNatural": 0.000003131400402582141,
+    "completeFieldCutTransfer15": 0.00000338669368578836
+  },
+  {
+    "m": 3,
+    "side": "north",
+    "curvatureDifference": 0.0000011547419289251143,
+    "developedSupportDifference": 1.62864594742248e-8,
+    "coefficientDifference": 1.7519616766307182e-7,
+    "potentialDifferenceOverK": 5.426365612219686e-9,
+    "naturalToNaturalHOneHalf": 1.9894159152165682e-7,
+    "originalRawMinusNatural": 9.955164940761503e-7,
+    "completeFieldCutTransfer15": 0.0000012243497444550328
+  },
+  {
+    "m": 7,
+    "side": "south",
+    "curvatureDifference": 0.0000023085103599840545,
+    "developedSupportDifference": 8.431370326710742e-8,
+    "coefficientDifference": 5.624692939124666e-7,
+    "potentialDifferenceOverK": 2.8091862492986867e-8,
+    "naturalToNaturalHOneHalf": 6.381200775347319e-7,
+    "originalRawMinusNatural": 0.000003131400402582141,
+    "completeFieldCutTransfer15": 0.000003844385617434653
+  },
+  {
+    "m": 7,
+    "side": "north",
+    "curvatureDifference": 0.000004378067162788794,
+    "developedSupportDifference": 5.794941120779261e-8,
+    "coefficientDifference": 6.636747947924848e-7,
+    "potentialDifferenceOverK": 1.9307737984673997e-8,
+    "naturalToNaturalHOneHalf": 7.533051789072641e-7,
+    "originalRawMinusNatural": 9.955164940761503e-7,
+    "completeFieldCutTransfer15": 0.0000017896726562132004
+  }
+]

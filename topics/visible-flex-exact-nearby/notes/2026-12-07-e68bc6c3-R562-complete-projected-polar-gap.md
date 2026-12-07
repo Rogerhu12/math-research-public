@@ -46,3 +46,37 @@ $$
 Differentiating the low part costs at most $3m\epsilon\|\hat H\|_{\mathcal A_s}$. Returning to the physical metric scales the normalized primitive by $e^{-G}$; the source allows $e^{2|G|}$. This proves all table entries.
 
 For arbitrary fields through angular index 15, the two exterior seam terms in the derivative of the primitive have a joint material $H^1$ form norm below $6.692\,10^{-8}$ at R556 and $7.481\,10^{-8}$ at R562. Indeed the two coefficients, in absolute value, are bounded by $J_{\max}|H|/w^2$ on $z_\theta\phi_\theta$ and $3|C|_{\max}(W^{-5/2})_{\max}|H|$ on $z\phi$. On both slope segments $W>4.40$, $J<.11$, $|C|<3.860$ and $W^{-5/2}<.027$. The real bounds follow also from the cut formulas above, $|d_0|>2.1031$, $\|D\|<.0000012$ and the preliminary gap. The tangential test costs $45$ in squared $H^{1/2}$ trace norm, and the two-cut trace pair costs $1.0000161$ in squared material norm. One takes the maximum over the respective cuts. This finite-input estimate treats the two seam terms in addition to the natural cap response. Their tangential order requires a frequency-dependent price. [Exact boundary derivative](2026-12-07-e68bc6c3-R539-primitive-node-jacobian.md) · [160-bit calculation](2026-12-07-e68bc6c3-R562-complete-projected-polar-gap.mjs) · [Directed receipt](2026-12-07-e68bc6c3-R562-complete-projected-polar-gap-receipt.json)
+
+## Natural small-cap derivative on all angles
+
+At the physical cut use the natural conormal of the genuine cap in the original material angle, with its outward normal and normalized angular measure. Its Dirichlet-to-Neumann operator changes from R497 by less than $1.884\,10^{-7}$ south and $1.990\,10^{-7}$ north at R556, or $6.382\,10^{-7}$ south and $7.534\,10^{-7}$ north at R562. These are operator norms $H^{1/2}\to H^{-1/2}$ on the whole cut. The geometry here runs from the pole to the original cut.
+
+First normalize the northern homothety as above. With $\Delta A$ the change of its angular curvature input at the cut, the R478 contraction bounds $\|\delta a\|+\|\delta b\|\le 2\|\Delta A\|e^{t/2}/.909$ on the entire half-cylinder $t\le0$. R484 gives $\|\Delta A\|\le U_h/.989153+.003000411|\Delta\log|d_0||$. The radial curvature coordinate is $s=(c+b^2)/(1+a)$, with $|c|\le1$, $|a|+|b|<.007$. Differentiation shows that each row sum in the difference of the curvature matrix $\left(\begin{smallmatrix}s&b\\b&1+a\end{smallmatrix}\right)$ is at most $L e^{t/2}$, $L=1.016(2/.909)\|\Delta A\|$.
+
+Express the position relative to the axis center in its own moving frame as $(Y_U,Y_V,Y_N)$. Its meridional ODE has common inhomogeneous term $(w,0,0)$ and skew-symmetric coefficient with entries from $\rho s,\rho b$. The difference of those two coefficients has norm at most $\rho L e^{t/2}$. At the cut the three components are $P_b(v)/w$, $v_\theta/w$, $d_0(1+D)$. Their respective variations are bounded by
+$$
+ d_U=d_V+2.12\rho\bigl[(1.001t_h+.0141U_h)/.9997+
+                        (.0431U_h+.00027t_h)/3\bigr],\quad
+ d_V=\rho\,2.09 U_h/4,\quad
+ d_N=1.0000012|\Delta d_0|+2.104(.000343201\|\Delta A\|+
+                           4.128\,10^{-7}|\Delta\log|d_0||).
+$$
+The factor $1/4$ uses $\|h_{\theta\theta}\|\ge3\|h_\theta\|$ and the definition of $U_h$. The length of an inward meridian is below $.0184$. R484's cut reconstruction yields $|Y|<2.14$ throughout. Since $\rho(t)\le\rho(0)e^{.999t}$, variation of constants gives the full cap bound
+$$ |\delta Y_N|\le E_Y=d_U+d_V+d_N+2.14\,\rho(0)L/1.499. $$
+The same real frame ODE in each cap gives $|Y_N/d_0-1|<.02$: the cut deviation is at most $.0000012$, and $|\partial_tY_N|\le1.016\rho\,2.14$. Thus $|Y_N|>2.06$ throughout. The variation of the orthonormal second form is at most $(\rho/w)L$. These estimates use real solutions and the entire R478 Volterra histories.
+
+At a genuine cap the Gauss density vanishes pointwise, $B=Y_N\,II$ and $W=Y_N^2$. Write the positive gradient matrix of the natural form as $A=\operatorname{cof}(II)/|Y_N|^2$ with the positive-curvature normal convention. Its potential has absolute value $2k/|Y_N|^3$. We have
+$$
+ \|\Delta A\|_\infty\le(\rho/w)_{\max}[L/2.06^2+2.032E_Y/2.06^3],
+ \qquad |\Delta V|\le6k E_Y/2.06^4.
+$$
+Moreover $\|A/a_*-I\|_\infty<.061$ for the constant $a_*=(\rho/w)_{\rm cut}/d_0^2$ of each individual cap. Indeed the normalized curvature matrix is within $.016$ of the identity by R478, $|Y_N/d_0-1|<.02$, and the ratio of $\rho/w$ to its cut value lies in $(.999,1.001)$ by the explicit R478 radius. In particular $a_*\ge(\rho/w)_{\min}/2.104^2$.
+
+For any Dirichlet input of unit $H^{1/2}$ norm let $E h$ be the flat harmonic extension, including its constant mode. It has gradient norm at most one and slice $L^2$ norm at most one. For a zero-boundary field $z$, Cauchy–Schwarz along each meridian gives $\int k |z|^2\le k_0\|\nabla z\|^2/\alpha^2$, where $k_0=.0004$, $\alpha=1.998$ and $k(t)\le k_0e^{\alpha t}$. The true solution is $Eh+z$. Test its weak equation on $z$ and subtract the constant-coefficient flat harmonic identity. With $v_0=2/2.06^3$ this gives
+$$
+ \|\nabla z\|\le Z=
+ \frac{.061+v_0k_0/(a_*\alpha^{3/2})}{.939-v_0k_0/(a_*\alpha^2)} .
+$$
+Thus the true gradient and $\sqrt k$-weighted value norms are bounded by $g=1+Z$ and $b=\sqrt{k_0/\alpha}+Z\sqrt{k_0}/\alpha$. The same coercivity gives uniqueness at zero trace. The analytic-cap derivative for smooth finite data is the finite-energy solution. Density gives the full trace-space map. Applying Green's identity once to each of the two true solutions bounds the natural conormal difference by $g^2\|\Delta A\|_\infty+6b^2 E_Y/2.06^4$. For the northern physical problem the entire canonical form scales by $e^{-3G}$. Its unscaled norm is below $.30$ by the same energy bounds.
+
+The R512 baseline raw cut derivative also has a complete difference from its own natural one. Let $d_b=E_b/w_-^2$. Its slope mismatch costs $d_b$ in $\mathcal A_s$, and its angular derivative costs $224d_b$ in $\mathcal A_{.005}$. In the R519 identity $T_b-\Lambda_b=m_b\Lambda_b+n_b\partial_\theta$, the same relative $C,W$ calculations as above give $\|m_b\|<d_b$ and $\|n_b\|<.112(224+.02)d_b$ in the smaller weight. Here $|Y_N|>2.1030$ at the cut and the mixed curvature ratio is below $.02$. Multiplication on $H^{\pm1/2}$ costs at most $11$ times that Wiener norm, since $\sup_{j\ge0}(1+3j)^{1/2}e^{-.005j}<11$. The baseline raw errors are consequently below $3.132\,10^{-6}$ and $9.956\,10^{-7}$. Combining the baseline change, the true natural difference, and the two seam terms yields a total cut field-derivative difference on angular indices $0,\ldots,15$ of $3.387\,10^{-6}$ at R556 and $3.845\,10^{-6}$ at R562. Adding the annular body change, including $10^{-8}$ for the original angular correction, gives $7.230\,10^{-5}$ and $2.805\,10^{-4}$, respectively. The two parameter columns and the remaining nodal spectral question are separate. [Cap comparison source](2026-12-07-e68bc6c3-R562-natural-polar-transfer.mjs) · [Short receipt](2026-12-07-e68bc6c3-R562-natural-polar-transfer-receipt.json) · [Annular form transfer](2026-12-07-e68bc6c3-R562-whole-material-body-transfer.md)
