@@ -1,33 +1,13 @@
 # 第56、57批复现原文（4f20805d）
 
-以下第58批连续原文共6066 B，SHA256 `f45b474614c532bab4146faeaadc974052c03a9d860c4f6c2553df93ed16b08f`。其中相对链接以[原始REPRODUCE.md](https://github.com/Rogerhu12/math-research-public/blob/29fe8ed38bf795609a172567dbac99fec786c40c/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)为基准。
+[固定提交全文及原行号](https://github.com/Rogerhu12/math-research-public/blob/a73cecf65eb299e018063fcea391afb6913b0eae/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/REPRODUCE_batches56_to57_history_4f20805d.md?plain=1) · 6457 B · SHA-256 `9d4e05bbea01b73caedf75afd4e1eef60d00250571fe12be00075c5ca52145b1`。下列区段保留原换行。
+
+L1–4 · `d54f7be9dff37453255ac64fb6feda8b152d182604b4dec5917c867676bbd2e1`
 
 ### 11.69 第五十六计算批的手力、真实折点与固定相位几何（4f20805d）
 
-本批11项请求共7683字节，SHA256为 `46a8505a98afc714a49db8594d4af77060eb45881c26efc432c24ce894fcd551`。[正式请求](parameters/extension_jobs_4f20805d_batch56.json)逐项给出脚本、参数文件及其SHA256、来源工件与时间预算。复现时沿第11节采用相同的四份材料几何数据，先核每项签名参数，再按该项的 `args` 运行。输出按工况分别保存。
-
-| 输入与控制 | 实际后继及复核范围 |
-|---|---|
-| H150/.4，固定指距／自由下端，去75° | 从第60次运行中K20/M8的真实1029维允许截面进入K24，保原六项姿态控制、两零行程；核新增204个自由度的实际响应、同网峰及1233维当前截面。[真实K20](results/contact_H040_fixed_75_K20_actual_neighbor_4f20805d.json) |
-| H150/.6，固定／自由，去30°与去80° | 去30°在K24/M28作48×1536→96×3072同场指垫积分，先用已签壳梯度与新双指梯度重组4113维余力，超门才校。去80°保原96×3072指网、罚刚度256及K24，M24→28增加576个允许方向；原、细场同96×512比较三层与跨面峰。[真实30°](results/contact_H060_fixed_free_out30_M28_received_4f20805d.json) · [真实80°](results/contact_H060_fixed_free_out80_M24_received_4f20805d.json) |
-| H150/.8，固定指距、下端同步的返80° | 从实际i128的G5梯度和两零行程进入源校正，保七项均姿控制。此前同角去返310°各有620维完整截面、逐极片控制矩及活动接触集，保留原两场。[310°两支与返80°初值](results/contact_H080_fixed_sync_310_source_received_4f20805d.json) |
-| H150/.1，实际5°、K57/F1.875 | 从保存的1980维真场加入29个独立经向位置函数，每个配33个既有自由方向；保旧48个相位系数及其材料表示，目标2937维。宽肩和近赤道的选点依据K49/K57实场分布；新场分别重投完整与保留空间，并核源能量及应变。[K57物量](results/free_shell_H010_phase5_F1875_K57_actual_received_4f20805d.json) |
-| 60°／K65、45°／K65、30°／K81的折叠支 | 三者采用原48环、固定经向K，分别作M5→7。60°恢复第57次运行在外迭代预算终点的真实G3系数。45°与30°采用各自的实际G3/G5父和参考厚度；共用的464块天然膜、弯材料分量已完成，K81扩展部分另算。中心反力、曲率、完整定幅截面及两侧按实际收件分别登记。[60°未完成中心及分量身份](results/fold_a60_original48_K65_M7_actual_first_budget_received_4f20805d.json) |
-| H150/.1的45°、60°、90°与H150/.2的60° | 四条实际i1和i2均过源门。以各自相继两场作为预测输入，各接i3…i12，共40个新正幅点。单场用原允许空间及保留空间核余力，再读独立G5。另16条已派历史保持原路线。[40个首段点](results/free_shell_H150_actual_four_all_i1_to2_corrected_received_4f20805d.json) |
-| H150/.6，实际5°场至固定全相位材料字典 | 从第55次运行的单真5°实际2986系数与登记归一化量出发。2970个原本体列保留，15个原附加列按真实材料几何重建，另24个真相位方向单独辨秩。每列在两源、两半球、肩与帽的主角及半格分别用六组位置及导数独立读回；旧场与候选还在标记极帽实读。通过仅意味着当前几何表示合格，新驻点与自然、变形切线均待实算。[旧5°实场](results/free_shell_true_F5_five_pilots_received_4f20805d.json) · [固定相位参数](parameters/amplitude_H060_actual_canonical_F5_geometry_4f20805d.json) |
+L5–18 · `9b39f8d68c7eb8653f04d4a66ca9928592e1ea82ba90d418b5cc66ec0214c23c`
 
 ### 11.70 第五十七计算批的细指垫、同步历史与自由壳源角（4f20805d）
 
-[冻结的九项入口](parameters/extension_jobs_4f20805d_batch57.json) SHA256 `d8a8dd6d89b3642296bcc5452c4a142b4feb4e842fcb2563e7c1a0f747aaad39`，每项列出程序、完整命令参数、父计划SHA与独立输出目录。保留原模型、归档、源场及代码身份；重启时从对应任务已保存的分块继续。
-
-| 工况 | 实际输入和本次计算 |
-|---|---|
-| H150/.4弹性指距、自由下端，去270° | 从已校正的96×3072细指垫K16终态（825个壳方向、两指独立行程）接至同规则K20。 |
-| H150/.8固定指距、同步下端，去、返310° | 分别读取实际i62、i82，不交换历史。共同七行约束与两零行程，620个容许方向扩到824；两任务各自核上、下极片反力矩和当前完整谱。 |
-| H150/.2弹性指距、自由下端，去、返295° | 逐一读真实i59及i85的两指行程、完整源梯度与原细指垫读回。固定K16/M8，各自将细指网真余力校正，不移用另一同角场。 |
-| 原48环L2定幅曲线的新角积分 | D150/.6的0°、30°、45°各20场；H150/.1的45°、60°、90°和H150/.2的60°各两个首点。复用各场G5/128已有偶角完整梯度，按公共几何只积奇128，先平均完整梯度再投影。H150首40场中真正已读的32个按场和旧梯度身份排除。 |
-| H150/.6自由壳M13，90°满幅 | 读取签名M13实际场、原G5梯度及天然度量；验证全空间与保留M11方向的128/256一阶源余力。只需奇角，不新求平衡、天然或变形切线。 |
-| H150/.1，实际0°和30° | 20个i3至i12父态来自各自历史。从各支真实i11、i12各自续i13至i23，新增22处固定幅控制。 |
-
-[手持细垫档](results/contact_H040_soft_270_K16_finer_pad_received_4f20805d.json)保留五项读回复核、两指实测分量及827维谱。[H010已收20态](results/free_shell_H150_h010_actual_a0_a30_i3_to12_received_4f20805d.json)与[逐点CSV](results/free_shell_H150_h010_actual_a0_a30_i3_to12_received_4f20805d.csv)给出两支实际父SHA。复核M13与.010 mm谷鞍的小记录用[接收器](scripts/receive_actual_M13_and_escape_angular_4f20805d.py)与[登记参数](parameters/receive_actual_M13_and_escape_angular_4f20805d.json)。该接收器核官方小文件及已登记的NPZ来源，物理二进制数组由原生产程序核验。
-
+L19–33 · `9ab4b4afac9d11de07d136f320e27c239239d7b2c322b86ba2be76d221645b2c`
