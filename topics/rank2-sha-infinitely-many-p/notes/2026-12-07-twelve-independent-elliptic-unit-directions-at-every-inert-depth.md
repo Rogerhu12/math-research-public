@@ -19,7 +19,9 @@ Choose any integral lifts of the exponents. The following statements hold.
 
 **Proof.** For each $v\mid\mathfrak f$, choose an element $s_v$ in the inertia summand at $v$ whose image under each of the two local CM characters is nontrivial. The tame residue groups at $2,\sqrt{-3}$ and the two primes over $37$ are cyclic. A generator works since both conductors are $\mathfrak f$. At $p$ take $s_p$ in the order-three part of the Lubin–Tate inertia. These elements have trivial image in the anticyclotomic $p$-group. Set $A=\prod_{v\mid p\mathfrak f}(1-s_v)\in\mathbf Z[G]$. For any complex character $\chi$ with $\chi(A)\ne0$, $\chi$ is ramified at every prime of $\mathfrak m$. Even if its conductor has a smaller power of $p$, the imprimitive Euler product with all primes of $\mathfrak m$ omitted therefore equals the primitive one. The Kronecker limit formula, Kato (15.5.1), gives
 $$
- \sum_g\chi(g)\log|g(u)|=(25-\chi((5))^{-1})L'(0,\chi)\ne0.
+ \sum_g\chi(g)\log|g(u)|\ \in\
+ \mathbf R^\times (25-\chi((5))^{-1})L'(0,\chi),\qquad
+ \sum_g\chi(g)\log|g(u)|\ne0.
 $$
 Indeed the completed functional equation and Hecke's nonvanishing at $1$ imply $L'(0,\chi)\ne0$. By finite complex Fourier inversion, the annihilator of $u$ modulo roots of unity in $\mathbf Z[G]$ is killed by $A$, and the logarithmic convolution by $u$ is injective on $A\mathbf Q[G]$.
 
@@ -87,3 +89,71 @@ $$
  \ll_K m_Gh(U)^2 .
 $$
 Now (4) gives (2). The grading by exact conductor used in this height estimate is distinct from the tame projection that preserved all $p^n$ digits in (1).
+
+
+## What descends through the wild ray tower
+
+Write $F_n=K(\mathfrak f p^{n+1})$ for $n\ge0$, $\Delta=\operatorname{Gal}(F_0/K)$ and $\mathcal O=\mathbf Z_{p^2}$. The order of $\Delta$ is prime to $p$: the Chinese remainder theorem and the ray exact sequence express it as a divisor of $|(\mathcal O_K/\mathfrak f)^\times|(p^2-1)$, with the first factor supported on $2,3$. The tame factor $\Delta$ lifts uniquely to the prime-to-$p$ factor of $\operatorname{Gal}(F_n/K)$. Its complement $H_n$ is the image of $1+p\mathcal O$ modulo $1+p^{n+1}\mathcal O$ under reciprocity, with trivial tame components. Logarithm splits this complement as the product of cyclotomic and anticyclotomic cyclic groups of order $p^n$. Write $\xi_j$ for the Teichmüller lift of $\bar\psi_j\bmod p$ on $\Delta$, and write $M^{\xi_j}=e_{\xi_j}(M\otimes_{\mathbf Z}\mathcal O)$ for an integral $\Delta$-module $M$. These two characters are separated at $37$. The other embedding of $\mathcal O$ gives the conjugate constituent of the same irreducible $\mathbf Z_p$-character.
+
+With $u_n={}_{(5)}z_{\mathfrak f p^{n+1}}$ and $V_n=\mathcal O_{F_n}^\times/\mu(F_n)$, the preceding proof gives the integral equality and isomorphism
+$$
+ C_n^{\xi_j}=\mathcal O[H_n]e_{\xi_j}u_n
+             \simeq\mathcal O[H_n].
+ \tag{5}
+$$
+Indeed the factors of $A$ may be chosen in $\Delta$, and each is a unit on this constituent. The residual augmentation of $B$ in the local ring $\mathcal O[H_n]$ is $30\bmod p$, so $B$ is a unit as well. The smoothing and lower-modulus argument in (1) now proves the displayed generation. Equation (1)'s rational Fourier injection gives freeness: on the rational tame orbit all its complex characters are ramified at every prime in the modulus, even after any wild twist. This argument includes $n=0$.
+
+For $H\subset H_n$, put $M=F_n^H$, $u_M=N_{F_n/M}u_n$, and define
+$$
+ D_M^{\xi_j}=(\mathcal O_M^\times/\mu(M))^{\xi_j}\big/
+      \mathcal O[H_n/H]e_{\xi_j}u_M.
+$$
+This definition specifies the actual norm lattice used at intermediate fields. For the full ray layers it equals the quotient already used above, by norm compatibility. Restriction gives the exact fixed-point formula
+$$
+ D_M^{\xi_j}=(V_n^{\xi_j}/C_n^{\xi_j})^H. \tag{6}
+$$
+In fact there is an inertia element of tame order three at $p$ on which $\xi_j$ is nontrivial and the cyclotomic character is trivial. Thus $\mu(F_n)^{\xi_j}=0$ and taking $H$-fixed vectors in $V_n^{\xi_j}$ recovers the units of $M$ in this constituent. Here $\mathcal O$ is flat and taking invariants of the underlying units is the kernel of a finite list of difference maps. By (5) the elliptic-unit summand is a free $\mathcal O[H]$-module, so its first $H$-cohomology vanishes and its invariants are generated over $\mathcal O[H_n/H]$ by the displayed norm. This proves (6).
+
+Assume the usual $p$-primary group for $E_j$ is infinite. In one chosen constituent its three divided units generate a copy of $(\mathcal O/p^n)^3$ in $V_n^{\xi_j}/C_n^{\xi_j}$. In (1) they are the rows $\rho_j(g)P(i(g))$ with $P(i)=a+b i+c\binom i2$, followed by the equivariant injection into the unit quotient. For $h\in H_n$ the resulting action on polynomials is
+$$ hP(i)=\bar\psi_j(h)P(i-i(h))\pmod {p^n}. $$
+Choose generators $h_c,h_a$ of the cyclotomic and anticyclotomic summands with $i(h_a)=1$. The valuations of $\bar\psi_j(h_c)-1$ and $\bar\psi_j(h_a)-1$ are both one, by the local CM character on principal units and the logarithm description of the two direct summands of $p\mathcal O$. The same assertions for their $p^m$-th powers have valuations $m+1$. If $0\le m<n$, invariance under $h_c^{p^m}$ first cuts all coordinates to exponent $p^{m+1}$. At that precision $h_a^{p^m}$ fixes precisely the polynomials whose linear and quadratic coefficients are divisible by $p$: use $\binom{i-p^m}2-\binom i2=-p^mi+\binom{-p^m}2$. Hence the part forced in $D_{F_m}^{\xi_j}$ by taking invariants of these three directions is
+$$ \mathcal O/p^{m+1}\ \oplus\ (\mathcal O/p^m)^2. \tag{7} $$
+In particular this descent by itself brings one copy of $\mathcal O/p$ to $F_0$.
+
+There is a smaller wild extension retaining three digits. For $n\ge3$ let $M$ be the compositum of $F_0$ and the cyclic degree-$p^2$ cyclotomic layer over $K$. It is fixed by $h_a$ and $h_c^{p^2}$. Put $\lambda=\bar\psi_j(h_a)$ and $\alpha=\lambda-1$. The polynomial
+$$
+ p^{n-3}\left(1+\alpha i+\alpha^2\binom i2\right)
+$$
+has order $p^3$ in the polynomial module and is fixed by both generators of the subgroup. Indeed the parenthesis equals $\lambda^i\bmod p^3$, including for negative integers $i$ by the binomial expansion; the cyclotomic scalar is one modulo $p^3$. Formula (6) gives a copy of $\mathcal O/p^3$ in $D_M^{\xi_j}$. The result below gives those three digits in the smaller tame field itself by an independent arithmetic argument.
+
+
+## Three digits at the tame layer from the ordinary ideal class group
+
+The field $F_0=K(\mathfrak f p)$ is common to the two curves. It varies with $p$ and includes no wild layer. Put $k=\mathbf F_{p^2}$. For $j=1,3$ let
+$$
+ b_{j,p}=\operatorname{length}_{\mathcal O}
+ \left(e_{\xi_j}(\operatorname{Cl}(F_0)\otimes_{\mathbf Z}\mathcal O)\right).
+$$
+For each $j$ the full tame elliptic-unit quotient and the ordinary ideal class group satisfy
+$$
+ V_0^{\xi_j}/\mathcal O e_{\xi_j}u_0\simeq\mathcal O/p^{b_{j,p}},
+ \qquad
+ b_{j,p}\ \ge\ \dim_{\mathbf F_p}\operatorname{Sel}_p(E_j/\mathbf Q)-1.
+ \tag{8}
+$$
+In particular if the whole usual $\Sha(E_j/\mathbf Q)[p^\infty]$ is infinite then the actual smoothing has
+$$
+ e_{\xi_j}u_0\in p^3V_0^{\xi_j}. \tag{9}
+$$
+For either curve, a failure of (9) even after mapping to the product of the completed local units is sufficient for finiteness of its whole usual primary group. Each of the two raw projections uses the same single unit at modulus $\mathfrak f p$.
+
+Here are the integral comparisons. By CM reciprocity $L_j=K(E_j[p])$ lies in $F_0$: on principal ideals generated by an element congruent to $1\bmod\mathfrak f p$ the fixed Hecke character is congruent to $1\bmod p$. The extension $F_0/L_j$ has degree prime to $p$, so extension of ideals on the $p$-primary class group is injective, by composition with its norm. The inert-prime theorem of De–Majumdar–Mondal gives
+$$
+ \dim_{\mathbf F_p}\operatorname{Sel}_p(E_j/\mathbf Q)-1
+ \ \le\ \dim_k\operatorname{Cl}(L_j/L_j^{\mu_6})[p](\chi_{E_j}),
+$$
+where $\chi_{E_j}$ acts on $E_j[p]$. The relative class group here is a subgroup of the ordinary ideal class group of $L_j$ since the relative degree is six and $p>223$. Its specified constituent maps into the same constituent of $\operatorname{Cl}(F_0)[p]$ by the preceding injection. The two embeddings on the coefficient ring interchange $\chi_{E_j}=\psi_j\bmod p$ and $\xi_j\bmod p=(\psi_j\bmod p)^p$. They have equal lengths after extending scalars, since the unextended class group is a $\mathbf Z_p[\Delta]$-module. This proves the inequality in (8). [De–Majumdar–Mondal, published Theorem B](https://doi.org/10.1016/j.jpaa.2026.108222) [Authors' statement for $p\equiv5\bmod6$, Theorem 3.2](https://arxiv.org/pdf/2412.13022#page=9)
+
+Apply Rubin's finite Gras theorem to the irreducible $\mathbf Z_p[\Delta]$-character with these two embeddings. The Hilbert class field of $K$ is $K$, it has six roots of unity, and $p\nmid6|\Delta|$. Thus its hypotheses apply at this tame layer. The coefficient ring of the irreducible character is $\mathcal O$ by the order-three inertia above, and extending scalars to either displayed constituent preserves its length. The theorem gives equality of the cardinalities of the class group and of full units modulo Rubin elliptic units in this irreducible character. To compare the lattices, Robert's normalized elliptic function at the marked point is Kato's normalized theta (inverted in the convention for $z$). Their common characteristic-zero divisor and prime-to-degree norm normalization identify the functions. Norms of Robert values at all moduli generate the group in Oukhaba–Viguié, §4 before Corollary 4.2. The extra augmentation factors used by Rubin leave this constituent unchanged: its inertia has an element with $\xi_j(\sigma)-1$ a unit, or one may use their Remark 4.3 after inverting $|\Delta|$. The norm relation in the same section reduces any external modulus to its gcd with $\mathfrak f p$, with the root indices dividing six. If a prime of $\mathfrak f p$ is lost, the $\xi_j$-projection is zero. At the full support the smoothing comparison and (5) give exactly $\mathcal O e_{\xi_j}u_0$. In this nontrivial constituent the free part of all the global units has rank one over $\mathcal O$ by Dirichlet's unit theorem: the complex places above the single complex place of $K$ form the regular $\Delta$-set. The roots of unity have zero constituent as above. Consequently its finite quotient is cyclic over $\mathcal O$, and equality of cardinalities proves the isomorphism in (8). [Rubin, Theorem 3.3](https://doi.org/10.1007/BF01239508) [Oukhaba–Viguié, introduction and §4](https://doi.org/10.4153/CMB-2011-173-1) [Kato–Robert theta comparison, Lemma 8.1](https://www.kurims.kyoto-u.ac.jp/~kenkyubu/bessatsu/open/B4/pdf/B04_014.pdf)
+
+Both curves have root number $+1$ and rank at least two. If the usual primary group of one of them is infinite, the corresponding usual $p^\infty$-Selmer corank is even by the $p$-parity theorem, and at least four by the Kummer sequence. Its $p$-torsion dimension is at least four and is bounded above by $\dim_{\mathbf F_p}\operatorname{Sel}_p(E_j/\mathbf Q)$ (here there is also no rational $p$-torsion). Thus (8) implies (9). For reference, the same bound under rank at least two, without infinite primary group, only forces $b_{j,p}\ge1$. Formula (8) compares orders, not elementary divisors, of the two different groups. The cubic divisibility in (9) is a necessary condition. An upper bound on $b_{j,p}$ or a failure of (9) for infinitely many $p$ has not been obtained here.
