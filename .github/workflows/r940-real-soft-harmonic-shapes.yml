@@ -1,0 +1,61 @@
+name: Move the complete physical soft annulus against the prescribed two-circle harmonic response
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261207-real-soft-shape-control-by-the-complete-two-hard-rim-dirichlet-response.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  welded_chart:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261207-real-soft-shape-control-by-the-complete-two-hard-rim-dirichlet-response.json
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_complete_joined_carrier_against_its_whole_two_circle_harmonic_response_while_checking_focal_and_tube_margins.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12.14"
+      - name: Restore the registered whole body, hard angular atlas and previous voltages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p data out
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16079922324/zip > F.zip
+          echo "d110ddd42bf3f36b540633acd9215ae122b9ad351309052becad405092547ebd  F.zip" | sha256sum -c -
+          unzip -q F.zip 'complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz' -d data
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16080628115/zip > DN.zip
+          echo "f99b6544486309a1c2f20b7c139e106006dbe701a187e7f0488fe4207ad45177  DN.zip" | sha256sum -c -
+          unzip -q DN.zip 'whole-harmonic-soft-annulus-dtn-and-shape-action-*.npz' -d data
+      - name: Adjust the actual physical body under its reach and diameter inequalities
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_complete_joined_carrier_against_its_whole_two_circle_harmonic_response_while_checking_focal_and_tube_margins.py)" = "ed05d03b4f0372eb06e7e157a684bfd0ae246d45"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py)" = "a320e2d44df55c3c7214a4112ea25b7fc6c8cda8"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py)" = "8cf3fb37295d94835d5383b4b3fcd2e67a58feca"
+          python topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_complete_joined_carrier_against_its_whole_two_circle_harmonic_response_while_checking_focal_and_tube_margins.py topics/visible-flex-new-mechanism/computations/20261207-real-soft-shape-control-by-the-complete-two-hard-rim-dirichlet-response.json out data | tee out/harmonic-welding.txt
+          test -s out/new-physical-soft-shape-and-two-hard-rim-responses.npz
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: new-physical-soft-rim-control-spindle-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          if-no-files-found: error
+          compression-level: 1
