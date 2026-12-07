@@ -105,3 +105,62 @@ R294 的实际原惯性结论 (294.8) 给 $v_pJ>0\Longrightarrow p\equiv2\bmod3$
 第三节的射影有界相交数只需要用于 $d\ne4$。若两个不同无向中心 $A,C$ 的两独立平面截交线完全在 $\det Q=\delta$ 上，写此线为 $Q_0+tB$，则 $B=a vv^{\rm t}$，$v^{\rm t}Q_0^{-1}v=0$。因 $\operatorname{tr}(A^{-1}(Q_0+tB))$ 与 $\operatorname{tr}(C^{-1}(Q_0+tB))$ 在直线上恒定，又有 $v^{\rm t}A^{-1}v=v^{\rm t}C^{-1}v=0$。所以 $v^\perp$ 是每个 $Q$ 和中心 $A,C$ 的公共根，其内积平方为四，矛盾。由此 $d\ne4$ 的共同截点数仍至多八个，(4) 仅对这部分须取第二项，(5)、(6) 的预算不变。
 
 复尖首槽使用的是原几何层 $X_{\rm ns}^+(p)$ 的**非裂** Cartan，和本节测环面 $M_p^\times$ 的裂性是两个不同的数据；裸物理角一直为 $\kappa=1$。R2057 裸情形已支付 $p$ 裂且母 $g$ 可能 CM 于 $M$ 的情形：其基变与 $\theta$ 的两个权二 CM 因子同时非零，以原 Nekovář 定理 B(a) 得 $\theta,\theta^{-1}$ 两相对部分秩零。因而第四节的整对应及物理首槽给同一个 (1)。对类数非一的 $K$，原高度上界仍成立，绝对排除需另付下界。
+
+## 六、有限处以相对迹 Gram 行列式计全部共轭
+
+在同样 $f\le p^{2/3-\epsilon}$ 的范围，(1) 还能改成**对任意原有理 $J$ 的绝对对数高度**
+$$
+                 h(J)\ll_\epsilon p^{2-\epsilon/8}(\log p)^2 .        \tag{7}
+$$
+不要求 $p$ 在 R2057 的密度一集中。该集合仍用于无条件先给整性后排除大 $p$ 的命题。现证明 (7) 的分母部分。
+
+固定上节的准确阶轨，取一代表 $\alpha$，$F=\mathbf Q(\alpha+\alpha^{-1})$ 表示该有限主系列的实型域，即 $\mathbf Q(\zeta_D+\zeta_D^{-1})$。以 $\mathcal G_\alpha$ 表示该型中由第一至三节 $k$ 个秩零系统的有理系数闭包所给的全部好系统；可取更大的全好集。各 $g$ 是其平凡中央特征的规范新形式，在每个复嵌入的系数为实代数整数，$\#\mathcal G_\alpha\ll p$。固定 $F$ 的 Galois 作用保留这组系统。对另一型嵌入使用其整组共轭；真实相对有理秩零在同一简单包上保持。取 $n\le R$ 中 $n\equiv2\bmod3$ 的行 $v_n=(a_n(g))_{g\in\mathcal G_\alpha}$。第三节的 $k$ 个 $T_r w_f^\alpha$ 独立给这些行的秩至少 $k$，因为 $r\equiv2\bmod3$，且 $T_r$ 在每个系统的全部份数上只作标量。依自然顺序取头 $k$ 个新增独立行，指标记为 $n_1<\cdots<n_k$。换一个型域嵌入使所有非零子式同时被共轭，故指标可以对整个准确阶轨固定。
+
+以通常实内积写
+$$
+        \Delta_j=\det\big(\langle v_{n_u},v_{n_v}\rangle\big)_
+                          {1\le u,v\le j}\in\mathcal O_F,\qquad \Delta_0=1 .
+$$
+每个条目是完整 $\mathcal G_\alpha$ 上的迹，故确在所述域且整。每个 $\Delta_j$ 非零，全部复共轭由 Deligne 及 Hadamard 界至多 $\exp(CR\log p)$。用前 $j-1$ 行的 Gram 阵伴随矩阵，作出向量
+$$
+    d_j=\Delta_{j-1}v_{n_j}-
+         \sum_{u,v<j}\langle v_{n_j},v_{n_u}\rangle
+        \operatorname {adj}(G_{j-1})_{uv}v_{n_v}.
+$$
+$j=1$ 取第一项。于是 $\langle d_j,v_n\rangle=0$ 对所有可见的 $n<n_j$ 成立，且 $\langle d_j,v_{n_j}\rangle=\Delta_j$。这些线性组合的系数逐个是代数整数，规范级数 $\sum_g d_{j,g} g$ 的所有系数均整。构造没有取 Hecke 幂等元的分母，也不需界定各 $g$ 的系数域合成的次数。
+
+取任一分母素 $q$。由原 Tate 条件 $q>p+1$，且 $3p\mid v_q b$ 如第四节所述。统一用真尖参数 $t_q$，$s_q=v_q(t_q)=v_q(b)/(3p)\ge1$。在该极点和该 $\alpha$ 型上取三频使 $n\equiv2\bmod3$ 可见。所有其它三频系数或被投出或本为零。原源上的纯角微分从 $g(z/(3p))$ 的满标标准向量经有限群代数得到；投影用 $1-u,1-u^2$ 的有界组合。需说明其对 $\sum d_{j,g}g$ 的整性及真 $p$ 首槽。有限 $p$ 主系列的分裂环面标准线在开轨坐标为 $\alpha(x)^{\pm1}$，两端为零。在每个非平幺幂频率 $n$ 上，其系数等于一枚根单位乘同一个经典 Gauss 和；该和与其复共轭的积是 $p$。移到真实原非裂 Cartan 的 $\kappa$ 权线后，相应系数即第四节的 $S_\alpha(n)$。因而两物理向量的同一频率之比只将 $S_\alpha(n)$ 乘一个 $q$ 单位，此比对该型的所有 $g$ 共用。这里 $1\le n\le R<p$；三处的比较也只乘固定 $q$ 单位。在其它频率上所需的是整性：标准满标平移保持所有好 $q$ 处整性（全标记固定配对分量的几何特纤维不可约并用尖展开原则）。Schur 群代数可用参考向量的矩阵系数，并仅除以局部有限群阶及参考向量的平方范数 $p-1$ 和固定三型常数。有效投影的目标坐标为单位根。故转换后整个微分在 $q$ 整。这是 [原单 Steinberg 稿 §§三、四](2026-12-07-multiple-frequencies-of-the-single-steinberg-type-in-the-wild-cubic-relative-window.md) 的同一全标记论证；本处参考 Gauss 和与秩一向量来自实际主系列。
+
+所有这些 $g$ 的局部纯角积分皆为零：$x$ 与 $ux$ 的差在好商上为挠，消去几何尖的常数项后对该差取阿贝尔对数，如 R2064 §二。上述积分的第一项位于 $n_j$，系数为 $\Delta_j S_\alpha(n_j)$ 乘 $q$ 单位（若后者局部为零仍视作代数整数）。对任意 $l>n_j$，整系数项除以 $l$ 只损失 $v_q(l)$；因 $s_q\ge1,\ q>p+1>n_j+1$，有 $(l-n_j)s_q-v_q(l)\ge s_q$。而 $n_j$ 是 $q$ 单位。于是
+$$
+     s_q\le v_q\big(\Delta_j\big)+v_q\big(S_\alpha(n_j)\big).          \tag{8}
+$$
+本式也适用于所有准确阶 $\alpha'$ 的共轭轨；所取 $d_j$ 对应其自己的整组系数共轭。
+
+固定一个非平方 $d_*$、其平方根 $\tau$、三次角 $\kappa$ 和 $p$ 次本原根 $\zeta$，令
+$$
+      S=\sum_{x\in\mathbf F_p}\alpha^{-1}(x^2-d_*)\,
+                        \kappa([x+\tau])\,\zeta^x
+          \in\mathbf Z[\zeta_{3D},\zeta_p].
+$$
+此整数非零，因为 $\Phi_p$ 在 $\mathbf Q(\zeta_{3D})$ 上不可约，而系数不恒定。若 $\kappa=1$，$x^2-d_*$ 的值至少 $(p+1)/2$ 个，准确阶 $\alpha$ 的核至多二个元素；若 $\kappa\ne1$，比较 $x$ 和 $-x$，其三次角互逆，且必有非平角（射影坐标遍历非裂环面）。各共轭模至多 $p$。对每个 $q$，在原 Cartan 有限标架中将二次式平移至零中心，再调整 $x\mapsto l_q x$ 使其非平方常数为 $d_*$ 的同一平方类。所有频率统一乘某个 $a_q\in\mathbf F_p^\times$，平移与归一只乘单位根，三次角取逆时可统一选定 $\zeta_3$ 嵌入或改 $x\mapsto-x$。这些都是**有限局部标架**与代数整数的嵌入；整个论证不对 Tate 参数作非连续自同构。
+
+固定该 $q$ 与选定的三次角，取至少 $\varphi(D)/2$ 个不同的 $\zeta_D$ 嵌入，同时令 $\zeta_p\mapsto\zeta_p^{a_q n_j}$。$p\nmid3D$，故与 $\zeta_p$ 的选择线性无交；若 $3\mid D$，固定 $\zeta_3$ 至多损失因子二。$n_j$ 两两不同且小于 $p$。这些 $(\alpha',j)$ 给 $S$ 两两不同的嵌入标签；其值即 (8) 的 $S_{\alpha'}(n_j)$ 乘单位根。对于固定 $j$，在这些 $\alpha'$ 中只看 $F$，单个 $F$ 嵌入至多重现常数次（$\alpha,\alpha^{-1}$ 代表同一实型）。$q$ 在各圆分域未歧；按全部嵌入求和时，同一素理想的重复正是剩余度。于是 (8) 经取对数、对所有 $q,j,\alpha'$ 求和后给
+$$
+ \frac{\varphi(D)}2\, k\sum_{q\mid b}s_q\log q
+ \le \log |N_{\mathbf Q(\zeta_{3D},\zeta_p)/\mathbf Q} S|
+       + 2\sum_{j=1}^k \log|N_{F/\mathbf Q}\Delta_j|
+ \ll p\varphi(D)\log p+k\varphi(D)R\log p .
+$$
+特别是 $\Delta_j$ 按其**不含 $\zeta_p$ 的域**计范数，而非在复合域重复 $p-1$ 次。由此
+$$
+     \log b\ll p^2\log p/k+pR\log p\ll_\epsilon
+                    p^{2-\epsilon/8}(\log p)^2 .
+$$
+配第四节的 (1) 即得 (7)。R1838 还给该原 $p$ 的最高实际正规化子深度为一，同一原曲线没有第二枚 $\ell\ge p$ 的此类异常素数（只取这两层，商域合成次数至多四）。这是全 $p$、全分母的深度结论；单枚充分大的异常素数仍需前述整性或其它原输入才能排除。
+
+最后，若只求 $h(J)\ll p^2\log(2p)$，则对任意原分母和所有 $p$ 还可放宽到
+$$
+       12 f^2<p^2,\qquad 300 h_f\,2^{\omega(D)}<D,                    \tag{9}
+$$
+特别涵盖每个固定 $\eta>0$ 的 $f\le p^{1-\eta}$。此时直接用[准确阶均值的环面部分](2026-12-07-exact-character-order-trace-and-the-nearly-linear-original-cubic-conductor-window.md)得到某个 $\alpha$ 的一个实际好系统；它的非零性只需 (9)，该文另一个稀疏平移不等式仅用于从同一极点推出整性。仍取完整有理系数包，故每个准确阶型至少一个好系统。有限处选择物理三角使频率 $1$ 可见，用 $a_1(g)=1$，无须行列式；(8) 的全共轭求和给 $\log b\ll p^2\log p$。复处用第四节的本原轨首项以及 $k=1$ 的短整对应，得 $L\ll p^2\log p$。本处没有声称这个较宽范围的非整点已被排除。
