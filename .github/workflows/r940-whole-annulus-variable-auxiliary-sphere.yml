@@ -1,0 +1,43 @@
+name: Vary entire free annuli with fixed opposite-curvature hard trajectories
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-free-sphere-area-and-capacity-while-both-hard-trajectories-stay-fixed.json'
+permissions:
+  contents: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ['0.25','0.5','0.75','1']
+    steps:
+      - name: Restore the fixed scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/93a7fc1aa05c4f58f30d01d183ab6d07aadba32c --jq .content | base64 -d > base.py
+          test "$(git hash-object base.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
+          gh api repos/${{ github.repository }}/git/blobs/c6520751b5d2260bd7bdaaf90bc696c10420717e --jq .content | base64 -d > deep.py
+          test "$(git hash-object deep.py)" = "c6520751b5d2260bd7bdaaf90bc696c10420717e"
+          gh api repos/${{ github.repository }}/git/blobs/342c7dcb84d7ef3ae5165f31459074a95580b35f --jq .content | base64 -d > chart.py
+          test "$(git hash-object chart.py)" = "342c7dcb84d7ef3ae5165f31459074a95580b35f"
+          gh api repos/${{ github.repository }}/git/blobs/49d87d6d241d9c272129921ca9b4eea4cdc544a6 --jq .content | base64 -d > dn.py
+          test "$(git hash-object dn.py)" = "49d87d6d241d9c272129921ca9b4eea4cdc544a6"
+          gh api repos/${{ github.repository }}/git/blobs/a320e2d44df55c3c7214a4112ea25b7fc6c8cda8 --jq .content | base64 -d > original_dn.py
+          test "$(git hash-object original_dn.py)" = "a320e2d44df55c3c7214a4112ea25b7fc6c8cda8"
+          gh api repos/${{ github.repository }}/git/blobs/ec4e83c431a5f9fadf62ba655e796112ac5686bd --jq .content | base64 -d > fit.py
+          test "$(git hash-object fit.py)" = "ec4e83c431a5f9fadf62ba655e796112ac5686bd"
+      - name: Install numerical dependencies
+        run: python -m pip install numpy scipy python-flint
+      - name: Compute the complete signed core and outward surface
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python fit.py '${{ matrix.mode }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: entire-actually-varied-complement-${{ matrix.mode }}
+          path: fitted/
