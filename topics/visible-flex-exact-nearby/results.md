@@ -368,3 +368,17 @@
 - [R520. 同物理锁点的完整原始与真握端帽反射](results/R520-complete-raw-and-gripped-cap-reflections-at-the-physical-lock.md)：新参数盒全collar/首修正及所有中间低阶已付，真握非对称Cayley在实际label半权J262144南/北<.105290/.077448；仍须将共同径向阻抗统一到Frobenius形式。
 
 - [R521. 两个三重对称真开握极帽的完整弱外响应](results/R521-the-full-weak-outer-response-of-two-threefold-caps-with-genuine-open-grips.md)：全scalar Dirichlet含均值的H½→H−½设计响应趋近原帽；只在全静态Cauchy接合后冻结单个g并同时固定两开盘，不宣称已有完整闭族。
+
+- [R522. R522-the-physical-log-metric-column-can-replace-the-amplitude-column-in-two-complete-radial-borders](results/R522-the-physical-log-metric-column-can-replace-the-amplitude-column-in-two-complete-radial-borders.md)：同锁点完整物理metric列与特定Newton输运；真phase Riesz降到2.254315，径/混强jet继续。
+
+- [R523. R523-finite-reference-waves-and-the-first-interaction-on-the-locked-negative-band](results/R523-finite-reference-waves-and-the-first-interaction-on-the-locked-negative-band.md)：真实cosecant全频参考波与全中间阶Green；两侧共同物理势的matched Airy项另有完整角价，定宽高余继续。
+
+- [R524. R524-the-same-direction-first-born-coefficient-on-the-complete-locked-negative-band](results/R524-the-same-direction-first-born-coefficient-on-the-complete-locked-negative-band.md)：整个真实两半负带首Born有限体经全部连续块、双根和中圈验证，e0<.023729338185；反向与高次另付。
+
+- [R526. R526-radial-metric-controls-detect-the-complete-even-polar-adjoint-modulo-axial-translation](results/R526-radial-metric-controls-detect-the-complete-even-polar-adjoint-modulo-axial-translation.md)：真实两极三次非零；反射偶D3不可见径metric列的伴随仅轴平移，完整域余维压缩不等于定量闭逆。
+
+- [R527. R527-radial-controls-separate-the-physical-phase-and-the-last-regular-axial-obstruction](results/R527-radial-controls-separate-the-physical-phase-and-the-last-regular-axial-obstruction.md)：真实径metric列分离物理phase与最后轴障碍，regular伴随消失和Fredholm后有限选列；图域/非线性半径各按正文范围。
+
+- [R528. R528-two-full-radial-borders-with-the-actual-physical-rotation-row](results/R528-two-full-radial-borders-with-the-actual-physical-rotation-row.md)：两个真全径低边框已含物理phase行，逆<805966/452440；新增metric参数的非线性实际窗仍未过。
+
+- [R525. R525-the-whole-radial-impedance-to-airy-comparison](results/R525-the-whole-radial-impedance-to-airy-comparison.md)：实际共同径向D0到Airy主项及κ2/(5κ1)的全频定量余，J524288两帽j/D0半权<.002702/.164399；包含整个远端Robin。

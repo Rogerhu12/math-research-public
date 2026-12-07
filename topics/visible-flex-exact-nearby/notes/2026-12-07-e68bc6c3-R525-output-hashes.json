@@ -1,0 +1,7 @@
+{
+  "execution": "Q160 exported functions actually run in V8; syntax checked in native Node",
+  "outputs": {
+    "notes/2026-12-07-e68bc6c3-R525-langer-germs-receipt.json": "8ba133e08b702e28874dfd286a9a7b2de08b69275835061d5f597061ebc21a00",
+    "notes/2026-12-07-e68bc6c3-R525-radial-airy-price-receipt.json": "61e69f42e1c515a9b73631ad701e1680ca4e8f3eac22bf4f44ad5c5e78f552db"
+  }
+}
