@@ -1,0 +1,12 @@
+{
+  "source": "6255c4d1c58971e2184747f5afe2cab70e5be6b0",
+  "fixed_material_radius": "27/500",
+  "h0": "-477/250",
+  "H": "1/16",
+  "working_radius": "121/250",
+  "initial_diameter_upper": "483/100",
+  "lambda_infimum": "1/16",
+  "lambda_supremum": 16,
+  "quantifiers": "All independent material positions in both disks, all continuous parameter values, with the cheapest lower separation attained at h0",
+  "geometry": "Cross-radius, four independent sign foci and the initial inner-ball hull only"
+}
