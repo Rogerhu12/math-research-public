@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2114应用补充：共同三次标记与首p同槽两取向**（已证明）：[完整证明](results/R2114-common-marked-cubic-characters-and-two-labels-at-the-first-prime.md)。各真实$2^j3^ip^t$阶有准确导子的独立有理三次字符，原pole值同由$(\chi_{-3}(r)r-1)/3$决定；两个原三次域在$2,3,p,ab(a^4-b^4)$全标记后仍有共同秩至少$N-3$的商。无需共同立方根的首$p$，指定$u=1,v=r^p$及真实剩余条件强迫同一四因子槽含两非cube活动素、取向相反；候选全失败即排原唯一$p$。极点Cheb相容不声称其全部参数缺两素；一般相容输入仍留。
+
 - **R2114应用补充：整接触坐标与同一CM仿射系统**（已证明）：[完整证明](results/R2114-the-integer-contact-coordinates-and-the-one-CM-affine-system.md)。等二域的同一整因子上，每个split非立方单位接触均迫$p^h\mid B_q$、$q=A_q^2+3B_q^2\ge3p^{2h}+4$，并有确切$p/2^e$立方测试。任意两二分域下，同一个$b$的全部接触、3处及split极点给共同F₃仿射行；系统不相容即排原深度。指定三进条件迫实际反向$q$，其整数$H_q=B_q(A_q^2-B_q^2)$须被$p^h$整除，$p8\bmod9$另须$p$模$q$立方；全候选失败即排原p，无支撑大小门。相容余支仍留。
 
 - **R2112应用补充：共同幂与原分点塔上的完整截面群**（已证明）：[完整证明](results/R2112-common-power-sections-over-the-original-division-towers.md)。任$(P,6)=1$，原两点曲面在$z=t^P$基变后仍恰为$\mathbf ZQ_+\oplus\mathbf ZQ_-$；允许所有三处分歧指数素于$P$的代数常数域，含$\mathbf Q^{ab}$及$P=p^h$时原$C/A_b$两完整分点塔的合成。四个ramified Prym分量在三处的惯性排尽新同变Hom，两点高度格行列式付整基和全部分点。具体原参数的专化跳秩仍未受约束，绝对$p$界未付。

@@ -4,11 +4,15 @@
 
 Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，持续全部原任务。** 完成仅为全部非CM E/Q的绝对异常素界，或完整无界异常反例族。根README18条、题README和接手全部源已读；root独写正式证明及五元，agents只写notes，global始终专职全局。上一H与本轮之前日志逐字存[完整交接档](HANDOFF-archive-2026-12-07-through-R2112-common-power.md)、[完整日志档](log-archive-2026-12-07-through-R2112-common-power.md)，内链全部旧档。所有旧证明不撤、不重做；完整索引见results及其through-R2115逐字索引档。open此次只压缩已证导航，原文逐字存[开放档](open-archive-2026-12-07-through-R2112-common-power.md)，全部未付量词仍保留。
 
-最新root公库actual pull为2026-12-07 21:47:25 UTC，已读HEAD19729891ce5938e8593fd2dc2ddd57b4af7e691f；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，diff空。最新root私库actual pull21:37:21 UTC，已读HEAD8db4f21d9bf8700145830da395b64ec9d566a1a6，根仍f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21仍本会话进行中。公库恢复pull21:37:09读5435356d，亦无规则差异；完整stdout均已读。下一双库actual pull≤22:30 UTC。
+最新root公库actual pull为2026-12-07 22:29:55 UTC，已读HEAD568d15eef68076f29f4d5c717dc249307780fe8d；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，diff空。最新root私库actual pull22:30:06 UTC，已读HEAD0cc50a375cfcf0835b55b6f118a3f541720e61df，根仍f91824ac60d4bc6180e9920d249caacfde83f714，QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21仍本会话进行中。两份原生部分克隆与完整actual pull stdout已读；下一双库actual pull≤23:20 UTC。
 
-每次pull比较两README，有变只读diff并立即执行；mutation error/nonff立即actual pull --rebase再推，不force，不重放失败树。token只CLI/env，不写文件/提交。公/私checkout为/dev/shm/serre-root-2138、/dev/shm/serre-private-root-2138；native或缓存清空从不可变commit恢复并继续数学。21:45此次仅V8缓存重置、native仍在，已恢复最新五元/源文。每条完整证明立即五元推送；不在阶段报告停。单md<100KB、H<10KB、open尽量<30KB；数学美元分隔。根LOG不动，每轮本题log≤五非空行。原p扫描DONE含983/run47187329247，不重跑扩样；固定证明证书可。根README15只保存程序/参数/run/hash，不存可重算原始输出。
+每次pull比较两README，有变只读diff并立即执行；mutation error/nonff立即actual pull --rebase再推，不force，不重放失败树。token只CLI/env，不写文件/提交。公/私checkout为/dev/shm/serre-root-2230、/dev/shm/serre-private-root-2230；native或缓存清空从不可变commit恢复并继续数学。21:45此次仅V8缓存重置、native仍在，已恢复最新五元/源文。每条完整证明立即五元推送；不在阶段报告停。单md<100KB、H<10KB、open尽量<30KB；数学美元分隔。根LOG不动，每轮本题log≤五非空行。原p扫描DONE含983/run47187329247，不重跑扩样；固定证明证书可。根README15只保存程序/参数/run/hash，不存可重算原始输出。
 
 ## 最新正式证明
+
+**R2114应用补充：共同三次标记与首p同槽两取向**（已证明）：[完整证明](results/R2114-common-marked-cubic-characters-and-two-labels-at-the-first-prime.md)。各真实$2^j3^ip^t$阶有准确导子的独立有理三次字符，原pole值同由$(\chi_{-3}(r)r-1)/3$决定；两个原三次域在$2,3,p,ab(a^4-b^4)$全标记后仍有共同秩至少$N-3$的商。无需共同立方根的首$p$，指定$u=1,v=r^p$及真实剩余条件强迫同一四因子槽含两非cube活动素、取向相反；候选全失败即排原唯一$p$。极点Cheb相容不声称其全部参数缺两素；一般相容输入仍留。
+
+两源56d95132/8be84c2d的9426字符与f1dc79cd/446ee951的9940字符已根全文核；Φ₃p各j阶与顶层准确估值、3处U₃的AS未歧边界、全部pole共同一行、a⁴−b⁴最多一行和两个实际原域均核。首p四槽去2/3/p后的0,0,−[p],0与真实+[p]冲突，给同槽异取向，未偷用3|共同指数。R2109定向全文核交域：两p位坐标转换明确；432的p(p−1)度与3素，规定order3元素在交域平，高p圆分用交塔稳定；只证明极点读数相容。
 
 **R2114应用补充：整接触坐标与同一CM仿射系统**（已证明）：[完整证明](results/R2114-the-integer-contact-coordinates-and-the-one-CM-affine-system.md)。等二域的同一整因子上，每个split非立方单位接触均迫$p^h\mid B_q$、$q=A_q^2+3B_q^2\ge3p^{2h}+4$，并有确切$p/2^e$立方测试。任意两二分域下，同一个$b$的全部接触、3处及split极点给共同F₃仿射行；系统不相容即排原深度。指定三进条件迫实际反向$q$，其整数$H_q=B_q(A_q^2-B_q^2)$须被$p^h$整除，$p8\bmod9$另须$p$模$q$立方；全候选失败即排原p，无支撑大小门。相容余支仍留。
 
@@ -24,10 +28,11 @@ Runge、统一缺层、实际三深、单立方根四篇正式当前blob4d69dc86
 
 ## 冻结待根整合及持续研究
 
-1. height marked genus56d951326ad694d56ab79dccbc1dc388b544ce69 / 8be84c2da7ce4d70c3eedf5157d6efedd5c9f9f5（9426字符）已根全文逐论证通过：全部原pole同一相位、3处边界未歧、a⁴−b⁴至多一公共行均核。普通genus不重记；待与下一真首p标签一页正式。
-2. height首p同槽两实际标签f1dc79cd121ce2d129ba719fcdade4d76c0c4a09 / 446ee9516f97d61af7e89de1dad5706867dd8a8b（9940字符）已取全文，主两标签论证已根核；最后Cheb兼容段正在核原射线来源。只称必须同槽两非cube异标签，不声称构造的全部r会缺这两素。
+1. height共同marked genus与首p同槽实际两标签已在本条全文正式，见上。继续真实首p/多pole相位消费者，普通genus及局部同义矩阵不重记。
+2. 整坐标/同一CM仿射系统已推2bc57c595bcc7de242146e10c608a3632da76ab4，正文0dd8545d，blob595325d6b89dd6c2f71b6c9e03933d28b8b18a27；21:52:26实际pull完整回执已读，两README无变。
 3. global继续实际专化、原自扭Brauer或原指定χ类群反向消费者；一般截面入口已闭，不继续拆同义编号。kummer继续原CM取向消费者，不用局部等式或有限候选构造冒充绝对界。
-4. CM大小与三下降ce930c61/76e46b5a、37249字符仍待根全文；BF2206 Cor2、BT2506.03465v2 Th1.1已核，Nelson/Wan未全审不消费。
+4. CM大小与二三下降ce930c61/76e46b5a的37249字符已root全文逐式核，完整正式稿43527字节已备。Nelson固定角的准确编号、主理想格点四次矩、六次矩到Taylor导数已付；BF rank0、BT全素数含2、BS CorA.2/RemA.5及DD Annals2010 Th1.4已直接核；WXX2611.29641v1 Th1.1全rank1 BSD亦已亲读，全部条件保留。该稿将在本条后独立五元提交。
+5. 22:28断线恢复前Actions run47758374113/job147030948305已actual双仓pull：公22:28:13读568d15eef68076f29f4d5c717dc249307780fe8d，私22:28:22读6be50e49b88da4d1cb57f47b8b655f0b2c847628，三README原blob无变，root完整stdout已读。22:28:36原生终端恢复但/dev/shm旧checkout丢失；从本缓存与不可变提交22:29:55/22:30:06两库部分克隆及actual pull均已恢复，读HEAD见上，立即补推。kummer全J双极点范数族与height全局半点/真2类消费者继续完整核对，未将新无限满像族冒充绝对一致性。
 
 ## 全称缺口与校准
 
