@@ -248,3 +248,8 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 ### Runge 与全部实际立方相位后的输入
 
 [完整证明](results/R2114-runge-estimates-and-all-original-cubic-residue-labels.md)已付同一原塔的实逼近、惰质量和每个split相位对的大小门；匹配对角任两层皆不活动会迫原x−ey具有H₀^(2/3±ε)的非平相位部分。仍须处理这些必要相位全部相容的原整数，并把首p的Oε(p logp)有效门与真正可用的高度常数比较。相位个数下界和任大P下的支撑增长不构成绝对p界。
+
+
+### 统一缺层与平方端惰根后的首层
+
+[完整证明](results/R2114-uniform-gaps-and-inert-mass-at-square-endpoints.md)已给绝对统一的缺层数，且平方根任一侧仅惰素时每个t≥2有准确阶活动；混合侧保完整B(a),B(b)。继续处理首p阈值内和两侧split质量均大的原输入，并寻找任大活动支撑的真实反向界；层数多本身不排异常p。
