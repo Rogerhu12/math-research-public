@@ -1,0 +1,83 @@
+﻿2026-12-07T19:01:01.1612552Z Current runner version: '2.338.2'
+2026-12-07T19:01:01.1631012Z ##[group]Runner Image Provisioner
+2026-12-07T19:01:01.1631686Z Hosted Compute Agent
+2026-12-07T19:01:01.1632044Z Version: 20261111.635
+2026-12-07T19:01:01.1632421Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-07T19:01:01.1632931Z Build Date: 2026-11-11T01:49:01Z
+2026-12-07T19:01:01.1633354Z Worker ID: {bbce69b6-30e0-4cac-8bc3-8fe265ce06d1}
+2026-12-07T19:01:01.1633844Z Region: centralus
+2026-12-07T19:01:01.1634182Z Cloud: Azure
+2026-12-07T19:01:01.1634502Z ##[endgroup]
+2026-12-07T19:01:01.1635598Z ##[group]Operating System
+2026-12-07T19:01:01.1635995Z Ubuntu
+2026-12-07T19:01:01.1636686Z 26.04.1
+2026-12-07T19:01:01.1637076Z LTS
+2026-12-07T19:01:01.1637387Z ##[endgroup]
+2026-12-07T19:01:01.1637768Z ##[group]Runner Image
+2026-12-07T19:01:01.1638140Z Image: ubuntu-26.04
+2026-12-07T19:01:01.1638573Z Version: 20261129.15.1
+2026-12-07T19:01:01.1639351Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-07T19:01:01.1640251Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-07T19:01:01.1640804Z ##[endgroup]
+2026-12-07T19:01:01.1641533Z ##[group]GITHUB_TOKEN Permissions
+2026-12-07T19:01:01.1642801Z Contents: read
+2026-12-07T19:01:01.1643554Z Metadata: read
+2026-12-07T19:01:01.1643899Z ##[endgroup]
+2026-12-07T19:01:01.1645472Z Secret source: Actions
+2026-12-07T19:01:01.1646029Z Cache mode: write
+2026-12-07T19:01:01.1646839Z Prepare workflow directory
+2026-12-07T19:01:01.2018069Z Prepare all required actions
+2026-12-07T19:01:01.2067287Z Complete job name: read-source-heads
+2026-12-07T19:01:01.2819948Z ##[group]Run python - <<'PY'
+2026-12-07T19:01:01.2820819Z [36;1mpython - <<'PY'[0m
+2026-12-07T19:01:01.2821492Z [36;1mimport os, subprocess, base64, json, tempfile, time[0m
+2026-12-07T19:01:01.2822488Z [36;1mfrom pathlib import Path[0m
+2026-12-07T19:01:01.2823117Z [36;1mfrom datetime import datetime, timezone[0m
+2026-12-07T19:01:01.2823913Z [36;1mtoken = os.environ.get('SOURCE_TOKEN', '')[0m
+2026-12-07T19:01:01.2824577Z [36;1mif not token:[0m
+2026-12-07T19:01:01.2825288Z [36;1m    raise RuntimeError('Required MR_TOKEN source-read secret is unavailable')[0m
+2026-12-07T19:01:01.2826182Z [36;1menv = dict(os.environ)[0m
+2026-12-07T19:01:01.2827062Z [36;1menv.update(GIT_TERMINAL_PROMPT='0', GIT_CONFIG_COUNT='3',[0m
+2026-12-07T19:01:01.2827965Z [36;1m           GIT_CONFIG_KEY_0='http.https://github.com/.extraheader',[0m
+2026-12-07T19:01:01.2829159Z [36;1m           GIT_CONFIG_VALUE_0='AUTHORIZATION: basic '+base64.b64encode(('x-access-token:'+token).encode()).decode(),[0m
+2026-12-07T19:01:01.2830335Z [36;1m           GIT_CONFIG_KEY_1='gc.auto', GIT_CONFIG_VALUE_1='0',[0m
+2026-12-07T19:01:01.2831185Z [36;1m           GIT_CONFIG_KEY_2='pack.threads', GIT_CONFIG_VALUE_2='1')[0m
+2026-12-07T19:01:01.2832027Z [36;1mtopic = 'topics/rank2-sha-two-curves-infinitely-many-p'[0m
+2026-12-07T19:01:01.2832721Z [36;1mpins = {[0m
+2026-12-07T19:01:01.2833542Z [36;1m    'math-research-public': {'README.md': 'b9484a599d60e395cafa7258690df32bca330fc2',[0m
+2026-12-07T19:01:01.2834651Z [36;1m                            topic+'/README.md': '4efd0d91f756df1546b584bfcb5a0b57dd2a821b'},[0m
+2026-12-07T19:01:01.2835674Z [36;1m    'math-research': {'README.md': 'f91824ac60d4bc6180e9920d249caacfde83f714'}[0m
+2026-12-07T19:01:01.2836684Z [36;1m}[0m
+2026-12-07T19:01:01.2837397Z [36;1mwith tempfile.TemporaryDirectory(prefix='sha-pair-source-') as work:[0m
+2026-12-07T19:01:01.2838331Z [36;1m    for repo in ('math-research-public', 'math-research'):[0m
+2026-12-07T19:01:01.2839113Z [36;1m        path = Path(work)/repo[0m
+2026-12-07T19:01:01.2840631Z [36;1m        subprocess.run(['git', 'clone', '--quiet', '--filter=blob:none', '--sparse', '--single-branch', '--branch', 'main', '--no-tags', 'https://github.com/Rogerhu12/'+repo+'.git', str(path)], env=env, check=True, timeout=300)[0m
+2026-12-07T19:01:01.2842154Z [36;1m        for attempt in range(3):[0m
+2026-12-07T19:01:01.2843096Z [36;1m            try:[0m
+2026-12-07T19:01:01.2844116Z [36;1m                subprocess.run(['git', 'pull', '--ff-only', '--no-stat', '--no-tags', '--quiet', 'origin', 'main'], cwd=path, env=env, check=True, timeout=180)[0m
+2026-12-07T19:01:01.2845332Z [36;1m                break[0m
+2026-12-07T19:01:01.2845948Z [36;1m            except (subprocess.SubprocessError, OSError):[0m
+2026-12-07T19:01:01.2846827Z [36;1m                if attempt == 2:[0m
+2026-12-07T19:01:01.2847381Z [36;1m                    raise[0m
+2026-12-07T19:01:01.2847974Z [36;1m                time.sleep(10*(attempt+1))[0m
+2026-12-07T19:01:01.2848686Z [36;1m        def out(args):[0m
+2026-12-07T19:01:01.2849549Z [36;1m            return subprocess.check_output(['git', *args], cwd=path, env=env, text=True, timeout=60).strip()[0m
+2026-12-07T19:01:01.2850569Z [36;1m        observed = {}[0m
+2026-12-07T19:01:01.2851163Z [36;1m        for file, expected in pins[repo].items():[0m
+2026-12-07T19:01:01.2852109Z [36;1m            subprocess.check_output(['git', 'show', 'HEAD:'+file], cwd=path, env=env, timeout=60)[0m
+2026-12-07T19:01:01.2853197Z [36;1m            observed[file] = out(['rev-parse', 'HEAD:'+file])[0m
+2026-12-07T19:01:01.2854157Z [36;1m        receipt = {'repo': repo, 'actual_pull': True, 'actual_pull_read': out(['rev-parse', 'HEAD']),[0m
+2026-12-07T19:01:01.2855390Z [36;1m                   'observed_utc': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC'),[0m
+2026-12-07T19:01:01.2856425Z [36;1m                   'rule_blobs': observed, 'rules_unchanged': observed == pins[repo],[0m
+2026-12-07T19:01:01.2857830Z [36;1m                   'status': out(['status', '--porcelain']), 'executor': 'GitHub Actions'}[0m
+2026-12-07T19:01:01.2858881Z [36;1m        print('SOURCE_SYNC_RECEIPT '+json.dumps(receipt, sort_keys=True), flush=True)[0m
+2026-12-07T19:01:01.2859826Z [36;1m        if observed != pins[repo]:[0m
+2026-12-07T19:01:01.2860694Z [36;1m            raise RuntimeError('Source rules changed: root must read only the corresponding diff')[0m
+2026-12-07T19:01:01.2861415Z [36;1mPY[0m
+2026-12-07T19:01:01.3163713Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-07T19:01:01.3164405Z env:
+2026-12-07T19:01:01.3165415Z   SOURCE_TOKEN: ***
+2026-12-07T19:01:01.3165753Z ##[endgroup]
+2026-12-07T19:01:43.1358766Z SOURCE_SYNC_RECEIPT {"actual_pull": true, "actual_pull_read": "b0f249bea685fdde30ab8e2c82a3012fb49f14c0", "executor": "GitHub Actions", "observed_utc": "2026-12-07 19:01:43 UTC", "repo": "math-research-public", "rule_blobs": {"README.md": "b9484a599d60e395cafa7258690df32bca330fc2", "topics/rank2-sha-two-curves-infinitely-many-p/README.md": "4efd0d91f756df1546b584bfcb5a0b57dd2a821b"}, "rules_unchanged": true, "status": ""}
+2026-12-07T19:03:13.6976310Z SOURCE_SYNC_RECEIPT {"actual_pull": true, "actual_pull_read": "767bfe65e409d1d6f09fd2addffc3ab9fd73eb00", "executor": "GitHub Actions", "observed_utc": "2026-12-07 19:03:13 UTC", "repo": "math-research", "rule_blobs": {"README.md": "f91824ac60d4bc6180e9920d249caacfde83f714"}, "rules_unchanged": true, "status": ""}
+2026-12-07T19:03:13.7630835Z Cleaning up orphan processes

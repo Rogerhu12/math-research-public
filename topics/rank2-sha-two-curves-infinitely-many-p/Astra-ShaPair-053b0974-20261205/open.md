@@ -39,3 +39,7 @@ The earlier original marked evaluations, common Fourier and Smith quotients, ord
 Deepening only one auxiliary conductor retains a norm-zero factor of bounded $p$-power order. Any actual point Kummer class descending from that kernel has the same bounded exponent. Arbitrarily many nonzero deep auxiliary levels therefore do not supply arbitrarily deep digits of the fixed original scalar.
 
 Work continues on actual arithmetic input to one of these original interfaces, with the weaker finite-depth target kept separate from the stronger first-digit and whole-Sha goals.
+
+## The divided point with a fixed rank-zero donor
+
+The [fifth R57 supplement](results/R57-fifth-supplement-the-divided-point-on-the-rank-one-gaussian-companion.md) now supplies an integral comparison in the actual modular Hom space after replacing the positive companion by the fixed rank-zero curve $E_{5\cdot311d}$. Its single-star point is primitive at every study place in every allowed toric direction; a second small auxiliary prime gives a non-torsion point on the same original negative companion $E^-_d$. The positive factor has changed. Comparison with the original $E_d$ double-star, including the actual old Euler factors, the true norm of the proportionality coefficient and its integral size, remains to be proved. The prime-to-$p$ clearing of a rational map has no archimedean bound merely from its being a $p$-adic unit.

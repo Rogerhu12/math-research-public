@@ -775,3 +775,9 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - R195十已native推成70e7628e860154e1b81b8f2932f0380a30e6e6ee，八文件immutable逐字/hash核，#85 7493687945逐字回读；非FF后立即literal pull --rebase成功于19:26:05。
 - 实际所拉远端main是ccef56209b97b0da324eb47e4bf8f366da99bdb5；1142de仅临时本地rebased结果，现将H的source字段规范为前者，不改数学结论。
 - native19:27再断、runtime19:30重置；已由第十immutable逐hash恢复meta，API19:28恢复后仅补小文本。继续真实donor与原有限层比较。
+
+## 2026-12-07 19:47 UTC — the actual divided point and fixed split modular donor
+- root/global全文独核dd9912：两fixed rank0 counts、Conrad全lemma、真实Hom整格、相邻端点full-level平移、无p分母telescoping及两Gaussian primitive逐项付。
+- double-small点保原negative E_A，positive改为E_5A；不把p-unit清分母当arch小height或原E_d双星NV。完整old Euler/域范数的两GZ比较继续。
+- 4a68 R1/H/log root全文核并归先；run17完整log今可读，证两库19:01/19:03已actual pull，纠正仅据native回执推测的deadline gap。新公actual19:46 pull、两README同。
+- R195十70e7628e860154e1b81b8f2932f0380a30e6e6ee八文件exact/#85 7493687945；其来源SHA澄清8480a3fa0cb72a500b2416c1493ddae7193d5b77三文件exact，数学无改。

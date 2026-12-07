@@ -12,7 +12,7 @@
 
 [本轮文献范围](notes/literature-scope-update-fixed-prime-twists-and-ribet-section-20261207.md)：Bui–Florea–Ngo 的固定 prime-power Dirichlet 家族及 Roth–Ridout 门槛不自动适用于本题变动参数；2607.27131 的 fixed-order/field 均值不供原 mixed derivative。BE 2020 Props3.1/3.3 及完整proof root亲读，精确用于下列 R195，不扩大其结论。E1 whole-Sha 直接用已登记 R121，root重读了该输入。
 
-私957 R389–396、bb0b0c24/4dc7b6e1/b631fa28/0297677b 各真实格及同壳/mixed-shell结论，均按旧H的全文核验与归先使用；尤其 b631 的额外总长度 $O(s^{1/3}\log s)$ 不付完整共同 mask。新4a68f1ce 0189455 草稿 global已全文核，root尚待全文读，不作新增输入。
+私957 R389–396、bb0b0c24/4dc7b6e1/b631fa28/0297677b 各真实格及同壳/mixed-shell结论，均按旧H的全文核验与归先使用；尤其 b631 的额外总长度 $O(s^{1/3}\log s)$ 不付完整共同 mask。[4a68f1ce精确节点/termwise格](notes/source-attribution-exact-digit-degree-and-termwise-affine-traces-20261207.md)的0189455、H/log已root/global全文核并归先；两行比较仍须真实共同输入，未增原NV。
 
 ## 已付原接口与量词
 
@@ -34,19 +34,18 @@ R195 [第九真分歧cycle](results/R195-ninth-supplement-the-horizontal-branch-
 
 R195 [第十固定Ribet/水平division norms](results/R195-tenth-supplement-a-fixed-ribet-section-and-horizontal-gaussian-division-norms.md) root/global全文核 author blob 6f890928a79ee77621c646ef9af01d2d69fd3841：同一 $r_i$ 给完整 norm-one 恒等 $C^{\ell-1}=\mathcal R_\ell^{-3}$，全部 cusp/2-primary correction已消。一个固定 split-CM torsion mark 同时避所有实际新/旧点，水平 numerator/denominator 各自为单位；其特征零比在固定数域中约化为 $\mathcal R_\ell$。canonical divisor 加 Weil reciprocity 给四个 Gaussian division norms，保全部水平分歧点，真函数 pole degree $O_M(\ell)$。cycle 与比较函数仍变，没有原 $c_p$ 非零或两个指定 Poincaré ideal 比较。
 
-正在审 fixed negative $E^-_d$ 改配 rank-zero $E_{5\cdot311d}$ 的真 split modular donor 与点同余。局部 split test 的 exact $\lambda^2$ 与 physical norm恒等已审；完整新稿仍待 root/global逐项冻结。首位 primitive 不自动给短高度，不称原成功素。
+R57 [第五真split donor积分点](results/R57-fifth-supplement-the-divided-point-on-the-rank-one-gaussian-companion.md) root/global全文独核 author dd9912acc5d68c8d34b334b3eca332600236c503：固定负伙伴 $E_A,A=311d$ 改配 $E_B,B=5A$，两B的Tunnell计数root独算一致且analytic rank0。真实共同Hom的 $a_1$ 整格由unramified finite-flat exactness付清；用实际full-level平移把两旧端点置相邻胞，norm恒等在同一个 $E_B(H_s)$ 给 $D_{\sigma^e}Q\equiv D_\sigma Y\pmod p$。每个所许toric方向在两Gaussian位均为cyclotomic primitive。双小素时得到同一真实 $E_A$ 的moving非挠点；正伙伴已变，未得原 $E_d$ 双星或usual Sha。首位unit不供arch高度。继续用两套实际GZ比较原正 $E_d$ 与新B的同轨比例，保完整旧Euler与真正域范数，尚未付比例整性/原有限深度。
 
 ## 实际同步与规则
 
-[19:20 native actual回执](notes/source-sync-receipt-20261207-1920.md)：公/私新 sparse blob:none clone 后 literal pull 均成功且clean；三README哈希同。私19:18:54截止因终端失联、clone超时及API限流被超过，未伪记成功；其真实恢复为19:20:13。根13 runner的既发请求尚无可读回执，不计pull。19:26:05非FF后已立即literal pull --rebase，实际拉入main ccef56209b97b0da324eb47e4bf8f366da99bdb5并重核公两README；下一截止公20:26:05、私20:20:13 UTC。第十R195已native推送，19:27终端再失联时按根8/17保留小文本回退。19:30 transient runtime又重置，已从第十不可变提交逐hash恢复meta。
+[完整回执](notes/source-sync-receipt-run17-and-native-1946-20261207.md)：run17/job146903502049实际公/私pull19:01:43/19:03:13成功，完整log已读并双hash保存；API限流曾使其回执迟到，现确证私hourly截止未误。后续native两库19:20及公19:26的真实记录保留。新公native sparse partial clone/pull于19:46:17读a49bab4b1f8e6c36a583da936d386f340bffc941，公两README同、clean；私最新仍0331265...@19:20:13。下一截止公20:49:22、私20:20:13 UTC。native已恢复，本次依根8用terminal git push。19:30 runtime重置后全部meta由第十immutable逐hash恢复，无已发表数学遗失。
 
 每小时实际pull并核README，有变只读diff立即照做；非FF立即literal pull --rebase再非force推。每结论单推、issue全SHA、immutable内容/hash逐个核。H<10KB、MD<100KB、log标题+≤4行；PAT仅瞬时CLI，不写文件/提交。
 
-- public_read_commit: ccef56209b97b0da324eb47e4bf8f366da99bdb5
+- public_read_commit: d7f499ca4601880b5563ebdbbc6bb5166a9b1105
 - private_read_commit: 0331265e3990c968115c95b6a749caeef7fd7a3b
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 19:26:05 UTC (native actual pull --rebase after non-fast-forward)
+- public_pull_observed_utc: 2026-12-07 19:49:22 UTC (native actual pull --rebase after non-fast-forward)
 - private_pull_observed_utc: 2026-12-07 19:20:13 UTC (native actual sparse partial clone/pull)
-- public_api_read_commit: ddab844ca34eab79f1e74c1ed846c26e4565dd22

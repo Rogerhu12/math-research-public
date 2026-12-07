@@ -15,3 +15,9 @@ Root and the literature and global-review agents checked Bertrand–Edixhoven, *
 ## The fixed rank-zero curve
 
 The whole-Sha input for the fixed curve $E_1$ in the recent R57 supplements is the already registered R121 statement, which root reread. Root checked the primary bibliographic record for Rubin, Invent. Math. 89 (1987), 527–559, DOI 10.1007/BF01388984, but did not claim to have reread its Theorem A. No new theorem is inferred from metadata.
+
+## Integral maps in the split-donor comparison
+
+Root read the full statement and proof of Conrad's Lemma 4.1 in *Finite group schemes over bases with low ramification*, Compositio Math. 119 (1999), 239–320, [DOI 10.1023/A:1001788509055](https://doi.org/10.1023/A:1001788509055), pp. 288–289. The use here has absolute ramification index one and $p>3$. The passage to the optimal quotient and its primitive differential is proved inside the new R57 supplement; it is not an unproved integral Hecke projector.
+
+For the fixed donor counts root independently enumerated $n=1,213035,340545$, obtaining $(a,b)=(2,2),(832,1728),(992,1920)$. Tunnell's odd squarefree central-value formula is used in the normalization fixed by $n=1$, [Invent. Math. 72 (1983), 323–334](https://doi.org/10.1007/BF01389327). Root checked the explicit normalization in the authors' research text [Hart–Tornaria–Watkins, §1.3.1](https://wrap.warwick.ac.uk/id/eprint/41654/1/WRAP_Hart_0584144-ma-270913-congruent.pdf), printed p. 5; the institutional record identifies its published version in ANTS 2010, LNCS 6197, 186–200. No converse conditional on BSD is used. The counts certify only the two fixed new rank-zero companions.
