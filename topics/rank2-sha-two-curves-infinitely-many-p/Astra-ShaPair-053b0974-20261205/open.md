@@ -257,3 +257,6 @@ The full-star equation (4) in [R163](results/R163-two-labelled-ends-and-the-heck
 ### R164: evaluate the exact theta row at its CM mark
 
 The two original rows are now fixed weight-one binary theta forms at the same CM point, with explicit old Gauss coefficients and algebraic differential. For the p-depletion G, R=Θ^{p−1}−1 gives an integral R²G/p², and its actual CM value recovers the original quadratic digit. All-zero constant and first analytic Mahler coefficients follow from the registered original divisibilities. A nonzero Fourier coefficient or a whole family independent at a cusp does not establish this CM value. Continue the exact Eisenstein decomposition and its CM evaluation, preserving the old level and common point. See [R164](results/R164-the-two-original-middle-coefficients-at-one-cm-theta-point.md).
+
+
+The [complete R164 Eisenstein decomposition](results/R164-supplement-the-full-dirichlet-eisenstein-decomposition-of-the-original-middle-jets.md) now pays every fixed coefficient and old Euler factor. All 68/36 even character columns are present. Their distinct cusp eigencharacters do not separate the one original CM evaluation: a Galois action also moves its level mark. Work must keep that joint action, or give another genuine CM nonvanishing argument.

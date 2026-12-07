@@ -32,17 +32,19 @@ R129/R137保两原曲、全旧标、split/inert研究p和全h的whole-primary；
 
 **R164共同CM theta点：** 显式Gauss有限和构造两fixed weight-one binary theta series，在τ₀=i/(16·137·219)保两原middle jets全部常数、d归一及Maass三角式。代数微分与ordinary CM/unit-root逐项比较，R=Θ^{p−1}−1在p-depleted G上满足R^rG∈p^r；原all-k整除迫Mahler f(0)=f′(0)=0，故原二次digit恰为(R²G/p²)(x₀)/2乘已明单位。非零q系数不代CM点值。Root/global独审完成。[文献增量](notes/literature-real-periods-and-finite-periods-20261207.md)核Litsey/Chudnovsky整minor输入、Rosen/有限period，外部未公认endpoint未作前提。
 
+**R164完整Eisenstein补篇：** 原period-one二元theta的全部q系数由norm-weight计算，完整分成Dirichlet Eisenstein及显式2/3/ℓ旧Euler多项式；原mean和dyadic half-characteristic均保留，137/73的68/36个偶字符全非零。除mean后系数域恰Q(ζℓ)^+；等价最小CM点i/(4·137·219)。各字符非零不将同一CM点的一条零值拆成独立多条；继续实际CM取值。
+
 ## 文献与当前推进
 
 Root已重读Bachmann作者12月6日五页原稿：[原PDF](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。旧Lean同提交归先；该短区间整矩阵的local 27/2与arch13不能直接套到原椭圆全mask。真实p扭点平移通常不下降到y/x的P¹，原完整点积尚无同样rank缺口。继续原共同g_+的全mask和原theta同度迹算子的实际复合，不停在等价判据。
 
 ## 规则与同步
 
-公库2026-12-07 03:18:35 UTC–03:22:19 UTC在重连后partial clone/actual pull至958dbf00，根/题面及本会H逐项校准；私库2026-12-07 03:06:51 UTC–03:08:11 UTC actual partial clone/pull至36d4b17e，根blob未变。03:16:36 UTC API core限流后退避，R163改用原生Git提交和pull/rebase同步。每次结论前核README，非快进立即rebase再推。02:18 UTC已重读#84/#85/#86全评论。
+公库2026-12-07 03:32 UTC–03:34 UTC在重连后partial clone/actual pull至01861b6e，根/题面及本会H逐项校准；私库2026-12-07 03:06:51 UTC–03:08:11 UTC actual partial clone/pull至36d4b17e，根blob未变。03:16:36 UTC API core限流后退避，R163改用原生Git提交和pull/rebase同步。每次结论前核README，非快进立即rebase再推。02:18 UTC已重读#84/#85/#86全评论。
 
-#85评论7469618728实际报R157交比/R155整指数/R158三项；旧字段漏掉的R156四lift/R157小smoothing已在7469694402补齐。7469785486报R158两ray、R159主稿及补篇；7469927025报R160/R161，7470279007报R162；R163已native推送bc2ef465，issue评论因API限流暂存，恢复后补交。持续逐结论commit/push/评论，只写本会目录。每次pull比较README、变则先读diff；两库至少每小时actual pull。token仅临时CLI，HANDOFF<10KB、单MD<100KB、log每条≤5行。
+#85评论7469618728实际报R157交比/R155整指数/R158三项；旧字段漏掉的R156四lift/R157小smoothing已在7469694402补齐。7469785486报R158两ray、R159主稿及补篇；7469927025报R160/R161，7470279007报R162；R163/R164已native推送bc2ef465/7200f398，issue评论因API限流暂存，恢复后补交。持续逐结论commit/push/评论，只写本会目录。每次pull比较README、变则先读diff；两库至少每小时actual pull。token仅临时CLI，HANDOFF<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: bc2ef465e191508baf021d3eeb20f2a9d14f7262
+- public_read_commit: 8d3c509386daa4b7488a659c96a4fa6f6578725a
 - private_read_commit: 36d4b17ea99cebecfee4975e91a2075162d13be5
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
