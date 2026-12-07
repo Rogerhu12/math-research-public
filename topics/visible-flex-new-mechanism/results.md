@@ -116,3 +116,7 @@
 - [All centered reflected ports and the rigid marked displacement threshold](results/R940-the-rigid-marks-of-two-centered-reflected-circular-ports-cannot-attain-the-thick-macroscopic-clamp-stroke.md)
 - [Five protected replacement balls and six former obstructions](results/R940-five-new-protected-inner-balls-remove-all-six-obstructed-world-neighborhoods-from-the-new-nonreal-initial-surface.md)
 - [Five subsequent center enrichments and remaining reach boxes](results/R940-five-enrichments-of-the-modified-nonreal-cap-add-24216-protected-centers-and-leave-the-required-reach-open.md)
+
+## 2026-12-07：整球材料坐标与真实全网失败
+
+- [全球共形坐标、Möbius材料配准和原实算回执](notes/2026-12-07-whole-sphere-uniformization-separates-physical-shape-from-material-registration.md)：原47808381167完成27210新参考；续47811957698初图1翻面/末图0翻面，密度配准未执行，两端全网真实曲率均超原r=.433门。原物理场与全参考不重，续正图方向见HANDOFF。
