@@ -50,3 +50,9 @@ Both extended complete verifiers were independently executed by root, with nativ
 Current complete computations/6b811939_wide_waist.py: 3335 bytes, Git 4ff179f4ea255fe3e0cc4301c90524a488aa3c76, SHA-256 38256a974c2495209e7b656082475712578b15cf82a4659d01ae7178e7a67758.
 
 Current complete computations/6b811939_wide_waist_independent.js: 3701 bytes, Git 05de1df4a5c3f61542e9f80a0afe988b7dff5196, SHA-256 7a1ee8abe2b803b55bf57114f58f58d6ae0b6380273c514c5902f4db57ec226e.
+
+## Actual public returns
+
+The first two wide-waist programs completed public run 47795106556/job 146546778639 on 2026-12-07 at 09:56 UTC. Its actual pull/read commit was 42429e6ef318db9578c428ffdd29163e35b47f3f; all three README differences were empty. Root inspected the returned source checks and all three Python/JavaScript result rows. The 99f7/da871 source pair reproduced the numbers above. Artifact 16048444596 contains 10 files, 2,860 ZIP bytes, with uploader SHA-256 e12257e8e7d17c9af5805919d69acb782f8f916c58dca9964fdd3e5ab27793d6.
+
+The full waist-variable extensions then completed public run 47795547671/job 146548282632 at 09:59 UTC. Actual pull/read f43b8a709e448e36b18aae952f00df389ceaa844 again gave three empty README differences. The 4ff179/05de1 source identities were authenticated; Python 3.14.4 and Node 22.23.5 reproduced both the unchanged base rows and all additional perturbation barriers, chord, loss and gap bounds. Artifact 16048693832 contains 10 files, 3,044 ZIP bytes, uploader SHA-256 ed3de4c564cdee74c90365febf6ce96905d21d2d46aeb92df0307ad51e474ab8. Both receipts use actual job stdout and artifact metadata; no separate local ZIP download is claimed.
