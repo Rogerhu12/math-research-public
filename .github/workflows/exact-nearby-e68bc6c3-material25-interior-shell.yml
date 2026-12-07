@@ -1,0 +1,59 @@
+name: Enclose the interior metric response of twenty-five material modes
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68bc6c3-material25-interior-shell.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  response:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Enclose the new whole meridional response
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          d="$RUNNER_TEMP/signed25"
+          mkdir -p "$d"
+          for id in 16062984065 16076361589; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$d/$id.zip"
+          done
+          echo "a316727d9a0eee22a0cbd693f3d7dbdd250921fc40d81f8e0487336e714d612b  $d/16062984065.zip" | sha256sum -c -
+          echo "b8ccd8d0dfa008d231934c0aa7c6c16706d744709d7aaa9e6360039872a60f8d  $d/16076361589.zip" | sha256sum -c -
+          unzip -q "$d/16062984065.zip" certified-moments.bin moment-inertia.json -d "$d"
+          unzip -q "$d/16076361589.zip" ritz-clock.json ritz-coefficients.bin specific-load-head.json -d "$d"
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$d"
+          python -m pip install --only-binary=:all: --quiet 'numpy==2.2.6' 'scipy==1.15.3'
+          notes=topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3
+          node "$notes-R562-signed-schur-moments.mjs" "$d" --grid
+          python "$notes-R570-selected-three-responses.py" "$d" ports
+          for op in prepare select price; do
+            python "$notes-R577-interior-shell-response.py" "$d" "$op" | tee "$d/$op.log"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: material25-interior-shell-unit-response
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/signed25/negative-newton-nodes.bin
+            ${{ runner.temp }}/signed25/select.log
+            ${{ runner.temp }}/signed25/price.log
