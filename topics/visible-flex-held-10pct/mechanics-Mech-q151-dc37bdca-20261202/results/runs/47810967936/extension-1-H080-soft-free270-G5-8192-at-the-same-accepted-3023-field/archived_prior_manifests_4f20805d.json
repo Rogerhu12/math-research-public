@@ -1,0 +1,8 @@
+{
+  "source_commit": "af94d66dd1f1dc54e2000864714e4cd1ca2e403c",
+  "retained_current_manifest": "results/runs/47810967936/extension-1-H080-soft-free270-G5-8192-at-the-same-accepted-3023-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199949094,
+  "registry_sha256": "495a6361259bf54b0fa1d221dd71cbc20b11b0581276655a568f851b8f498e32"
+}
