@@ -18,6 +18,10 @@
 新 **47930254220** 从该末态继续，唯一821337be触，源63ed8eaf、核57900ed7。新增真实ρ<.60极区F/q自由、三项ρ⁴起的旋转λ模式及实际极区轨道；[极点兼容性正式](results/R940-a-true-free-polar-disk-preserves-the-original-pole-two-jet-when-its-radial-density-starts-at-fourth-order.md)只付新增方向极点2jet与外硬领，不冒整个实现。
 配置 [open-a-true-polar-disk](computations/20261207-open-a-true-polar-disk-in-the-retained-six-hard-parameter-sphere.json)固定真实父哈希/全部旧门；不重复或取消原科研，只读取实际末态。有限列不足全高频变分，L∞峰目标也不是global的E+全矩目标。
 
+### 新有限步曲率守卫
+
+[原拒步与首次原生审计](notes/2026-12-07-the-real-curvature-backtracks-and-the-new-finite-focal-inner-cone.md)：47939907447/J147050404896的127非正交真jet已过。接入源6c6ae33a固定当前帽4/腰2，F/q/λ/模数/D仍自由，使用当前连接扣除的真实仿射增量二次余量。须继续唯一47930254220的完整真实末态，先过新球面链审计，再全场同基交换与实际非线性接受；不重复已成旧步。
+
 ### 已完成的两腰局部部分
 
 [原过审实现](notes/2026-12-07-two-closed-waist-parameters-pass-the-original-complete-material-and-spatial-audits.md)保全部hard/参数/真空间门，独立原物F不替换上述parent。
@@ -26,7 +30,7 @@
 ### 剩余实际命题
 
 1. 在原全谱/全几何接受门下真正改变完整F/q/λ，达到全域ppm；有限空间停滞就改自由空间、完整输入或实际全盘目标。要把极区开放接到有效全局下降，不能仅靠加几列后宣称变分达成。
-2. 在同一选定物形上取得C²、全域q微分同胚、裸体连续管以及装片全时管和同相双宏。当前末d<9.42，但本轮D上界继承9.62；需按真实panel管与2.83757材料下界核定下一轮最大d/r，不能让量规逃出宏幅可证窗。
+2. 在同一选定物形上取得C²、全域q微分同胚、裸体连续管以及装片全时管和同相双宏。[保原对称弱座的面板半径.965证明](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)已允许本轮D上界9.62；宏门改用近4相δmat>2.88657与δE>0。必须实际保完整凸腰、两对映弱座及真裸管，不套旧两固定相的定量δE下界。
 3. 冻结全部参数、共同g与时段，做完整独立空间/时间精化到solver/机器，生成可复现<5MB真网格。当前峰.28435仍远未达标。
 4. 全局等价/达成路线由B专责；C¹,¹弱极限、有限P1能量或单个参考厚体都不能替代完整C²解。
 
