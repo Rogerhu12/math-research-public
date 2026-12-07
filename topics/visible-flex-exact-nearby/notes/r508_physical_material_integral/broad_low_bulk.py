@@ -31,12 +31,18 @@ def base(AF,i,ab,regime):
     vv[0]=vv[0]+Ball(0.,CSTAR)
     return vv,pp,qq
 
+def signed_box(x,lower_bound,upper_bound):
+    l=np.maximum(np.nextafter(x.c-x.r,-np.inf),lower_bound)
+    r=np.minimum(np.nextafter(x.c+x.r,np.inf),upper_bound)
+    if np.any(l>r):raise ValueError('disjoint field identities')
+    return Ball.endpoints(l,r)
+
 def block(AF,i,row,lo,hi,roots,modeList):
     ab=Ball.endpoints(lo,hi)
     (v,a,aa),(p,pa,paa),(pp,ppa,_)=base(AF,i,ab,'before' if hi<=5.05 else 'after' if lo>=6 else 'middle')
-    u,k,kp,w=estimate_metric(row,ab);w2=w*w;W=2*v-(p*p+a*a)/w2
-    rt=W.sqrt();C=(aa+u*p)/w2-1;S=(pp-u*p)/w2-1;M=(pa-u*a)/w2
-    Q=-w*C/rt;q=-k;qr=q.sqrt();G=2*p*(S-M*M/C)/W-u;h=-2*(p*M+a*C)/W;B=-kp/(2*q)+G
+    u,k,kp,w=[Ball.endpoints(*row[key]) for key in ("u","k","kp","w")];w2=w*w;W=signed_box(2*v-(p*p+a*a)/w2,.631,7.01)
+    rt=W.sqrt();C=signed_box((aa+u*p)/w2-1,-7.55,-.388);S=(pp-u*p)/w2-1;M=(pa-u*a)/w2
+    Q=signed_box(-w*C/rt,.14,16.5);q=-k;qr=q.sqrt();G=2*p*(S-M*M/C)/W-u;h=-2*(p*M+a*C)/W;B=-kp/(2*q)+G
     # Any of the sharper R497/R520 pointwise F bounds implies this common enclosure.
     F=Ball(0.,2.34e-9);det=F+k*W/w2
     def df(z,za,zaa,zp,zpa,zpp):
@@ -66,7 +72,8 @@ def block(AF,i,row,lo,hi,roots,modeList):
     BM=size(be2);BL=size(be1);BV=size(be0)
     # c1=(u_plus-u_minus)/(2/32768) times a unit cutoff. |u_minus|,|u_plus|<1;
     # 32768 safely bounds c1. |c1'|/w^2<1833.044332 on the real annulus.
-    eta=BM*1833.045*size(w2)+BL*32768+BV*1.235
+    du,ddu,_=[Ball.endpoints(*v) for v in row['eta']]
+    eta=BM*size(ddu)+BL*size(du)+BV*1.235
     kw=size(w2*rt/(2*v*v))*1.00001 # R517 |Z|<2 and l_b=l_* in the negative band.
     left=roots[1].c-H*(A+4*L+E)-2e-14;right=roots[1].c-H*A+2e-14
     active=bool(hi>left and lo<right)
@@ -89,7 +96,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('physical',type=Path);p.add_argument('optical',type=Path)
     p.add_argument('--angles',type=int,default=512);p.add_argument('--part',type=int,default=0);p.add_argument('--parts',type=int,default=1)
     a=p.parse_args()
-    if digest(a.optical/'metric.ndjson')!='ae8823bc76ff19d9a6b483fbdc94400c6a004cf5779ce0cf24422e81c9635ab2':raise ValueError('metric')
+    if not (a.optical/'broad-amp.ndjson').is_file():raise ValueError('physical amplitude and metric grid required')
     if digest(a.optical/'roots.json')!='09e60b969e3f7256ca72ca705ec467454b2f1e505b09bf0ab162a7c58700f418':raise ValueError('roots')
     R=[Ball.endpoints(*x['root']) for x in json.loads((a.optical/'roots.json').read_text())]
     Z=Scalar(a.physical/'meta.json',a.physical/'jets.bin'); AF=AngleField(Z,a.angles,arcs=True);modes=(3,7)
@@ -105,18 +112,18 @@ def main():
         nonlocal cells
         try:res=block(AF,i,row,ll,rr,R,modes)
         except ArithmeticError:
-            if depth>=8:raise
+            if depth>=8:raise ArithmeticError(f'unresolved material cell {ll} {rr} {i}')
             md=(ll+rr)/2;piece(row,ll,md,i,depth+1);piece(row,md,rr,i,depth+1);return
         for j in range(2):
             for k in range(5):acc[j][k]=acc[j][k]+res[j][k]
         cells+=1
-    for nr,line in enumerate((a.optical/'metric.ndjson').open()):
+    for nr,line in enumerate((a.optical/'broad-amp.ndjson').open()):
         row=json.loads(line);l=max(left,row['l']);r=min(right,row['r'])
         if l>=r:continue
         if l!=end:raise ArithmeticError('gap')
         end=r
         if nr%a.parts!=a.part:continue
-        cuts=sorted(set([l,r]+[t for t in extra if l<t<r]+[t for t in Z.times if l<t<r]))
+        cuts=[l,r]
         for ll,rr in zip(cuts[:-1],cuts[1:]):
             i=int(np.searchsorted(Z.times,(ll+rr)/2)-1)
             if not Z.times[i]<=ll<=rr<=Z.times[i+1]:raise ArithmeticError('panel')

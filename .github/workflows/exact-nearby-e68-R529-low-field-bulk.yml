@@ -42,16 +42,19 @@ jobs:
           test "$(git rev-parse HEAD:$TOPIC/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           mkdir -p "$RUNNER_TEMP/physical" "$RUNNER_TEMP/proof"
           git rev-parse HEAD > "$RUNNER_TEMP/proof/read-${{matrix.block}}.txt"
-          for id in 16005690625 16009714893; do
+          for id in 16005690625; do
             gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$id.zip"
           done
           unzip -qj "$RUNNER_TEMP/16005690625.zip" 'physical-input.v8' -d "$RUNNER_TEMP/physical"
-          unzip -qj "$RUNNER_TEMP/16009714893.zip" '*roots.json' '*metric.ndjson' -d "$RUNNER_TEMP/physical"
           node "$TOPIC/notes/r508_physical_material_integral/physical-time-input.mjs" "$RUNNER_TEMP/physical/physical-input.v8" "$RUNNER_TEMP/physical" --jets-only
       - name: Integrate the full-angular coefficient bounds
         shell: bash
         run: |
           python -m pip install numpy
+          P="$RUNNER_TEMP/physical"
+          D="$TOPIC/notes/r508_physical_material_integral"
+          node "$D/broad_root_metric.mjs" "$P/meta.json" "$P"
+          python "$D/broad_amplitude_grid.py" "$P/meta.json" "$TOPIC/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json" "$P/roots.json" "$P/broad-amp.ndjson" > "$RUNNER_TEMP/proof/grid-${{matrix.block}}.json"
           python "$TOPIC/notes/r508_physical_material_integral/broad_low_bulk.py" "$RUNNER_TEMP/physical" "$RUNNER_TEMP/physical" --part ${{matrix.block}} --parts 8 --angles 512 > "$RUNNER_TEMP/proof/price-${{matrix.block}}.json" &
           observer=$!
           last=$(date +%s)
@@ -67,6 +70,8 @@ jobs:
           done
           wait "$observer"
           cat "$RUNNER_TEMP/proof/price-${{matrix.block}}.json"
+          python "$D/broad_amplitude_mean.py" "$P" "$P" --part ${{matrix.block}} --parts 8 --angles 512 > "$RUNNER_TEMP/proof/eta-${{matrix.block}}.json"
+          cat "$RUNNER_TEMP/proof/eta-${{matrix.block}}.json"
       - uses: actions/upload-artifact@v4
         with:
           name: R529-low-field-bulk-${{matrix.block}}-${{github.run_id}}
