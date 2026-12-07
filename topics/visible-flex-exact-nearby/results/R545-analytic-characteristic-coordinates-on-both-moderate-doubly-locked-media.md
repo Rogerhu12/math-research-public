@@ -4,7 +4,7 @@ Use either of the two actual selected media of R540, with its own quintic and it
 \[
  H_N(f_+(x))=H_S(x)+s,\qquad H_N(f_-(x))=H_S(x)-s .
 \]
-The input and output coordinate corrections of R509 are holomorphic on a common normalized strip of half-width greater than $.0000840417$. Both coordinate changes have real derivative between $.89173$ and $1.11251$. The two new labels differ from their respective R516 labels by less than $.000150$ in supremum at the same normalized material angle. Their real first derivatives satisfy the following bounds.
+The simultaneous-boundary calculation at the end gives a common half-width $>.0006031934$, real derivative factors in $(.9764570,1.0236910)$, and a comparison with the original labels of $<.00003894$. The following initial bounds also follow from the one-strip calculation. The input and output coordinate corrections of R509 are holomorphic on a common normalized strip of half-width greater than $.0000840417$. Both coordinate changes have real derivative between $.89173$ and $1.11251$. The two new labels differ from their respective R516 labels by less than $.000150$ in supremum at the same normalized material angle. Their real first derivatives satisfy the following bounds.
 
 | Argument of the true label | Southern | Northern |
 |---|---:|---:|
@@ -96,3 +96,41 @@ where $R$ denotes the corresponding translation. Unitarity gives the same norm b
 | 6144 | $.000057530$ | $.353462$ |
 
 These bounds use the actual principal canonical half-density maps. Lower-order wave interactions, the two cap graphs and the low-block correction contribute to the full Jacobi matching operator. [Directed arithmetic](../notes/2026-12-07-e68bc6c3-R545-moderate-principal-heads.mjs) · [Complete table](../notes/2026-12-07-e68bc6c3-R545-moderate-principal-heads-receipt.json)
+
+## A larger verified strip using both boundary norms at once
+
+The same two locked fields admit the following stronger estimates. Their incoming and outgoing corrections $A,B$ are analytic on normalized half-width $>.0006031934$. Both satisfy
+\[
+ .9764570<F'<1.0236910,\qquad |F''|<53.332,\qquad |F'''|<142792
+\]
+on the real axis. Their individual real value shifts are $<.000035862$, so the entire true material labels differ from their R516 counterparts by $<.00003894$ in the normalized angle. The updated physical and curvature derivatives are
+\[
+\begin{array}{c|cc}
+& S&N\\\hline
+H'&(.3739694,3.385578)&(.8687045,1.113868)\\
+(H\circ\Phi_m^{-1})'&(.6408939,1.258560)&(.8601663,1.131263).
+\end{array}
+\]
+
+Use the complete R545 bounds $E_r=3.392\,10^{-9}$ and $E_c=2.491\,10^{-7}$ at $R=.00247$ in the **actual new** initial odd coordinate. Put $\eta=1/150$. For $d=d_0+\sum_{n\ge1}d_n\cos(nu)$, Parseval on the real axis and on the two horizontal boundaries gives
+\[
+ \sum_{n\ge1}\bigl(1+\eta^2\cosh(2nR)\bigr)|d_n|^2
+ \le 2(E_r^2+\eta^2E_c^2).
+\]
+The nonconstant R509 correction is $\zeta=-\sum d_n\sin(nu)/\sin(n\pi\alpha_{1693})$. Cauchy--Schwarz bounds its derivative of order $j$ at height $t$ by the square root of the last right side times
+\[
+ \left[\sum_{n\ge1}
+ \frac{n^{2j}\cosh^2(nt)}
+ {\sin^2(n\pi\alpha_{1693})\{1+\eta^2\cosh(2nR)\}}\right]^{1/2}.
+\]
+At $t=0$, the four bounds for orders $0,1,2,3$ are $.000013880,.01997113,30.84262,53486.76$. At $T=.00113$, the first two are $.000040641,.074982$. To verify the sums, enclose the exact quadratic irrational with Q160 arithmetic and reduce each of the first 40000 integer multiples to its nearest integer. For the resulting angle $s\in[0,\pi/2]$ use $\sin s\ge s-s^3/6+s^5/120-s^7/5040$. For $n>N$, use $|\sin(n\pi\alpha)|\ge .1923/n$ and sum the decreasing geometric majorant of $2n^{2j+2}e^{-2(R-t)n}/(\eta^2\cdot.1923^2)$. The source divides the finite cosh ratio by $e^{2nR}$ first, so its terms use only decaying exponentials.
+
+At $T$ three-lines bounds the full defect by $E_T<2.422\,10^{-8}$. The complex input shift $K$ in R509 has derivative at most $.074982(1+E_c/(R-T))<.074996$. Reserve $E_T$ for the arguments and $\|\zeta\|_T$ for the inverse of $\mathrm{Id}+K$. Its new radius exceeds $.00108933$. On this smaller strip the new nonconstant part is bounded by $\|\zeta'\|_T E_T<1.816\,10^{-9}$ after subtracting its real constant. Its real nonconstant bound is $\|\zeta'\|_{\mathbb R} E_r<6.775\,10^{-11}$. The real rotation constraint of R540 absorbs that constant into the same real bound. Thus the new full bound is $<1.884\,10^{-9}$. Applying the established R509 checker with exactly these rounded inputs gives a common strip $>.00064843$ and real correction factors in $(.99635742,1.003645)$ for the remaining iteration.
+
+For the first step in the input use
+\[
+ \|K'\|\le b_1 f,\quad \|K''\|\le b_2 f^2+b_1d_2,\quad
+ \|K'''\|\le b_3 f^3+3b_2fd_2+b_1d_3,\qquad
+ f=1+E_c/R,\quad d_j=j!E_c/R^j,
+\]
+where $b_j$ bounds $\zeta^{(j)}$ on the real circle. The continuation bounds its own real second and third derivatives by $21.501,82040$. The ordinary chain rule then yields the displayed complete bounds. The complex launch width is divided by $1.074996$ for the first input/output maps. The real accumulated displacement costs the first real $\|\zeta\|$ plus the continuation's strip loss less twice its first cohomological loss, as above. [Six complete squared sums and continuation](../notes/2026-12-07-e68bc6c3-R545-moderate-weighted-label-startup.mjs) · [Directed receipt](../notes/2026-12-07-e68bc6c3-R545-moderate-weighted-label-startup-receipt.json)
