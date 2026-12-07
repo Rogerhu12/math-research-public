@@ -76,3 +76,36 @@ In particular, whenever the original three-kernel map detects every system in an
 * [Prasad, Trilinear forms for representations of GL(2) and local epsilon factors, Theorems 1.1, 1.2 and 5.5](https://www.numdam.org/article/CM_1990__75_1_1_0.pdf).
 * [Ichino, Trilinear forms and the central values of triple product L-functions](https://doi.org/10.1215/00127094-2008-052).
 * [The true four 3-kernels and the original product zero](2026-12-08-all-three-fourier-classes-on-the-original-four-cyclic-three-kernels.md).
+
+## A tame choice independent of every spherical parameter
+
+One can choose the common tame tensor using only the two spin representations and local data. In particular, it is unnecessary to know which of the global products (1) are nonzero in order to choose a test. Here is a place-by-place proof, including the uniformity in the unramified character of the target.
+
+Fix a finite prime \(r\ne p\). Write \(K_r=\mathrm{GL}_2(\mathbf Z_r)\), \(A(y)=\operatorname{diag}(y,1)\), and \(\mu_z(y)=z^{v_r(y)}\). For \(|z|=1\), let \(I_z\) be the normalized induction of \((\mu_z,\mu_z^{-1})\), with spherical section \(f_z^0(1)=1\). It is irreducible and generic throughout this circle: the ratio of the two inducing characters is unitary and cannot equal \(|\,\cdot\,|^{\pm1}\). Every tempered spherical target used above is among these representations. On a tame tensor \(a=\sum_i v_i\otimes w_i\) define
+\[
+ \mathcal I_a(z)=
+ \int_{K_r}\int_{\mathbf Q_r^\times}
+       \sum_i W_{v_i}(A(y)k)\,W_{w_i}(A(-y)k)\,
+       |y|^{-1/2} z^{v_r(y)}\,d^\times y\,dk .
+\]
+This is the same local trilinear functional evaluated at the spherical section. We use the same additive character and the two opposite Whittaker arguments as in (4).
+
+For fixed smooth vectors and their \(K_r\)-translates the Whittaker functions vanish when \(v_r(y)\) is sufficiently negative. At \(v_r(y)=n\ge0\) their absolute values are \(O((n+1)r^{-n/2})\). Indeed there are finitely many translates modulo the stabilizers. In a supercuspidal Kirillov model the restriction has compact support in \(\mathbf Q_r^\times\). In a unitary principal series its asymptotic expansion near zero consists of the two unitary exponents times \(|y|^{1/2}\), allowing one linear factor in \(n\) at a repeated exponent. The two spin parameters have finite image, hence are tempered with zero monodromy. Thus the integral is a finite Laurent polynomial in negative powers plus a series whose \(n\)-th term is \(O((n+1)^2r^{-n/2}|z|^n)\). In particular \(\mathcal I_a\) is holomorphic on \(0<|z|<\sqrt r\), and its restriction to the unit circle is real analytic.
+
+For each \(z\) on the circle the underlying trilinear functional is nonzero. This can be seen without varying a global representation. In each spin Kirillov model choose a vector with restriction \(\mathbf 1_{\mathbf Z_r^\times}\). Both full vectors are fixed by a sufficiently deep principal congruence subgroup \(K_t\). In \(I_z\) choose a section with restriction to \(K_r\) the indicator of \(B(\mathbf Z_r)K_t\), where \(B\) is the upper triangular Borel. In the integral before specializing to \(f_z^0\), multiplication by \(K_t\) fixes the two Whittaker inputs. Multiplication by \(B(\mathbf Z_r)\) rescales \(y\) by a unit, the two additive characters cancel and the two central characters on scalar units have product \(1\). What remains is the indicator of \(y\in\mathbf Z_r^\times\) on the indicated positive-measure support in \(k\). The integral is nonzero. Since \(f_z^0\) generates \(I_z\), moving group translates across this invariant functional produces a pair which is nonzero with \(f_z^0\) itself. Averaging their tensor over diagonal \(K_r\) preserves that value. In the identical-spin case it can also be symmetrized: changing \(y\) to \(-y\) interchanges the two inputs while \(\mu_z(-1)=1\). In this way, for every \(z\) there is an allowed, \(z\)-independent vector \(a_z\) with \(\mathcal I_{a_z}(z)\ne0\).
+
+The sets where these fixed-vector integrals are nonzero cover the compact unit circle. Choose a finite subcover with tensors \(a_1,\ldots,a_m\), and write \(I_j(z)=\mathcal I_{a_j}(z)\). We claim that one linear combination has no zero anywhere on the circle. Cover the circle by finitely many closed arcs on each of which some fixed \(I_j\) is bounded away from zero. This is possible after shrinking an open cover, by compactness. On such an arc a bad coefficient vector \((c_1,\ldots,c_m)\), at a point \(z\) with \(\sum c_i I_i(z)=0\), must satisfy
+\[
+                 c_j=-\sum_{i\ne j} c_i I_i(z)/I_j(z).
+\]
+This describes the bad vectors there as the image of the arc times \(\mathbf C^{m-1}\). On bounded boxes this map is Lipschitz by the holomorphy already proved. Its real domain has dimension \(2m-1\), so its image has \(2m\)-dimensional Lebesgue measure zero. Taking countably many bounded boxes and finitely many arcs proves the claim. For any good vector, compactness gives \(\min_{|z|=1}|\sum c_i I_i(z)|>0\). Small coefficient perturbations preserve positivity of this minimum. The coefficients may therefore be chosen in the dense subfield \(\mathbf Q(i)\) relative to the selected witnesses. This last assertion concerns the coefficients of the combination and imposes no separate field-of-definition condition on its summands.
+
+At a place where both spins are spherical, the two spherical Whittaker vectors normalized at \(1\) already work for every \(z\). For unitary Satake parameters \(a,b\) and \(c,d\), put \(T=z r^{-1/2}\); here \(abcd=1\). The spherical Whittaker formula and the degree-two Cauchy identity give
+\[
+          \mathcal I_{a_r^0}(z)=
+           \frac{1-abcd\,T^2}
+            {(1-acT)(1-adT)(1-bcT)(1-bdT)}
+\]
+with the measures normalized to give \(K_r\) and the multiplicative units mass \(1\). Every factor is nonzero for \(|z|=1\). This also holds at repeated Satake parameters, by the same power-series identity.
+
+Take the tensor product of the chosen local combinations at the finitely many bad places and the normalized spherical vectors elsewhere away from \(p\). The resulting single tame tensor works at every tempered spherical local parameter simultaneously, independently of \(g\), of \(\alpha\) of the fixed parity, and of global central values. The local vectors at \(p\) remain precisely (2). The same equivalence with (1) and the same Hecke-orbit dimension follow. The argument provides no positive lower bound for that global dimension, and makes no bound for the complexity of the tame tensor as the original three-division representation varies.
