@@ -1,0 +1,24 @@
+{
+  "source": "82a331f7529c43b1520b80ee40b6607c9b9d6043",
+  "spherical_cap_minimum_unit_z": 0.285,
+  "lower_initial_separating_latitude": -0.59,
+  "ball_radius": 1.85,
+  "offset_radius": 0.465,
+  "sphere_center_z": -1.12,
+  "depth": [
+    3.23,
+    1.18
+  ],
+  "spin_difference": 2,
+  "material_rim": [
+    512,
+    768
+  ],
+  "phases": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ]
+}
