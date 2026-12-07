@@ -66,7 +66,7 @@
 
 - 2026-12-07：[实际完整保形材料映射及仅端标整族](notes/2026-12-07-the-complete-geometry-preserving-material-map-and-the-endpoint-only-constrained-family.md)，47782703347/64步/5008点/17时，真一导审计通过；共同g峰1.934975，固定像δE=0；新完整受约束物理求解另行运行。
 - [Two true one-sided boundary tangent constraints give a cap path-length lower bound](results/R940-the-outward-unit-tangent-half-planes-at-both-rim-marks-give-a-lower-bound-for-any-path-confined-to-the-closing-cap.md)
-- [Continuous rim-cell certificates, actual transverse obstacles and value-layer distance calibrations on the broadened Enneper closing cap](results/R940-continuous-rim-cell-distance-certificates-for-the-complete-broadened-Enneper-cap.md)
+- [The complete Enneper sphere passes every hard-point path test through a macroscopic endpoint $t=.593719$, with $\delta_{\rm mat}>1.293022888$](results/R940-continuous-rim-cell-distance-certificates-for-the-complete-broadened-Enneper-cap.md)
 
 - [Two complete Cartesian extensions measure the nonreal cap metric and moving-boundary residuals](results/R940-two-complete-cartesian-mcshane-starts-on-the-actual-nonreal-sphere-measure-the-moving-seam-and-the-free-metric-defect.md)
 - [Relative smooth approximation of the full directional nonreal initializer](results/R940-the-projected-nonreal-cap-initializers-admit-relative-C2-smoothing-with-explicit-control-of-their-one-sided-metric-bound.md)
