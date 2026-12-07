@@ -1,0 +1,87 @@
+name: Eccentric positive disk and stationary polar receiver
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-positive-eccentric-focal-and-orbit-20261207.json'
+permissions:
+  contents: read
+jobs:
+  independent:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [actual, radial]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy python-flint
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_develop_the_positive_exit_with_a_sideways_stationary_receiver_and_price_every_orbit_pair.py ${{ matrix.part }} out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: new-side-disk-${{ matrix.part }}
+          path: out/
+          if-no-files-found: warn
+  world:
+    needs: independent
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      max-parallel: 8
+      fail-fast: false
+      matrix:
+        slab: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-side-disk-radial
+          path: radial
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_develop_the_positive_exit_with_a_sideways_stationary_receiver_and_price_every_orbit_pair.py world out radial/directed-radial-cells.npz ${{ matrix.slab }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: new-side-enclosed-world-${{ matrix.slab }}
+          path: out/
+          if-no-files-found: warn
+  certify:
+    needs: world
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [hard, position, opposite, orbit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy numba python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-side-enclosed-world-*
+          path: pools
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-side-disk-radial
+          path: pools/base
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_the_eccentric_positive_exit_disk_its_orbit_short_chords_and_both_rolling_balls.py pools out ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: positive-side-complete-${{ matrix.part }}
+          path: out/
+          if-no-files-found: warn
