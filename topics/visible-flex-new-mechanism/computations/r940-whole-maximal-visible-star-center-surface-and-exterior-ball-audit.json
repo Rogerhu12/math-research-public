@@ -1,0 +1,10 @@
+{
+  "new_geometry": "O2=(.08,-1.965,.525), full initial allowed center visibility body inside the radius-1.92 diameter budget sphere",
+  "condition": "All distances to each complete true hard outer-center sheet enclose every real segment [O,a]. Both grid bounds enter the free exterior rolling-ball price.",
+  "old_model": "The retired 340-center Wells body is not used",
+  "immutable_sources": {
+    "outer.py": "be59015f3204a9c6098b67472a306a56b6f77f4a",
+    "voxel.cpp": "1354fdcaf40671fc912581aa1a6ba8492526aa48",
+    "price.py": "182126417a0804dffea900f4073fa9c121557110"
+  }
+}
