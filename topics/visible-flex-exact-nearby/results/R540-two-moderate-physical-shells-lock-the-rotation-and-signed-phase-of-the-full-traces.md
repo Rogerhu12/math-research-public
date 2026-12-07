@@ -1,11 +1,11 @@
 # Two moderate physical shells fix both phases of the complete threefold traces
 
-For each of the two certified scalar quintics $q_m$ of R536, $m=3,7$, there is a metric and trial scalar for which the physical return has rotation number $\alpha_{1693}$ **and** the signed finite-part coefficient has exactly its R515 value $b_*$. Both statements refer to the complete physical angular traces. The following bounds enclose the two separately selected points.
+For each of the two certified scalar quintics $q_m$ of R536, $m=3,7$, there is a metric and trial scalar for which the physical return has rotation number $\alpha_{1693}$ **and** the signed finite-part coefficient has exactly its R515 value $b_*$. Both statements refer to the complete physical angular traces. A first-order complete-foot comparison sharpens the enclosures of the two separately selected points.
 
 | Scalar trial | First shell $|x|$ | Second shell $|y|$ |
 |---|---:|---:|
-| $m=3$ | $4.752\,10^{-7}$ | $4.515\,10^{-6}$ |
-| $m=7$ | $7.737\,10^{-7}$ | $7.439\,10^{-6}$ |
+| $m=3$ | $6.316261\,10^{-8}$ | $4.802485\,10^{-7}$ |
+| $m=7$ | $6.179434\,10^{-8}$ | $4.668478\,10^{-7}$ |
 
 The nonconstant angular coefficient, the remaining wave operator, and the full nonlinear Gauss residual of each new trial require their own estimates. The shell transitions have conformal-time width $1/2048$. This width alone gives no cutoff for a bound on the complete wave operator.
 
@@ -71,3 +71,5 @@ Thus the positive foot at opposite endpoints strictly brackets the genuinely loc
 [Order and true two-foot comparison](R505-a-uniform-one-foot-twist-and-robust-physical-phase-shooting.md) · [The original exact irrational lock](R516-two-analytic-angular-labels-and-the-differential-at-the-actual-physical-lock.md)
 
 [Complete all-angle strong and weak error with both genuine caps](../notes/2026-12-07-e68bc6c3-R540-complete-material-residual.md)
+
+[Sharper true-lock enclosures and projected residuals from the first variation of the physical foot](../notes/2026-12-07-e68bc6c3-R540-first-order-physical-foot.md)
