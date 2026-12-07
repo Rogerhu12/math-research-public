@@ -10,7 +10,7 @@ permissions:
   actions: read
 jobs:
   full:
-    if: ${{ !contains(github.event.head_commit.message, '[torus path audit]') }}
+    if: ${{ !contains(github.event.head_commit.message, '[torus path audit]') && !contains(github.event.head_commit.message, '[full saddle geometry]') }}
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 45
     env:
@@ -91,3 +91,64 @@ jobs:
           name: two-way-intrinsic-paths-and-all-canonical-torus-translations-${{ github.run_id }}-${{ github.run_attempt }}
           path: result/
           retention-days: 45
+
+  roof:
+    if: contains(github.event.head_commit.message, '[full saddle geometry]')
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    permissions:
+      contents: read
+      actions: read
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_export_all_nine_closed_racetrack_spheres_with_the_true_two_saddle_shoulders_and_material_roof_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_initial_distance_routes_between_the_registered_racetrack_shoulder_material_on_the_new_closed_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_rounded_racetrack_caps_with_the_two_preserved_half_unit_saddles.py
+            /topics/visible-flex-new-mechanism/scripts/r940_generate_the_true_periodic_racetrack_strip_and_entire_thick_torus_with_all_world_six_jets.py
+            /topics/visible-flex-new-mechanism/computations/20261207-true-racetrack-ring-torus-with-a-wide-retracting-periodic-strip.json
+            /topics/visible-flex-new-mechanism/computations/20261207-complete-racetrack-double-saddle-and-rounded-roof.json
+            /topics/visible-flex-new-mechanism/computations/20261207-full-sphere-shoulder-roof-nine-material-fields.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Recover the exact nine retained material developments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16053505893/zip > retained.zip
+          echo 'b023ae95f03832926468ba6d24aa5bff0626834ca3f1a1c60e9f18494e2c3f4d  retained.zip' | sha256sum -c -
+          mkdir bank
+          unzip -q retained.zip -d bank
+          test -f bank/genuine-two-full-meridional-shoulders-at-phase-8.npz
+      - name: Reproduce the whole-sphere analytic geometry and both continuous returns
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_rounded_racetrack_caps_with_the_two_preserved_half_unit_saddles.py)" = '1b46e6a4cc11fbc890497d20ac8be465355b0314'
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_rounded_racetrack_caps_with_the_two_preserved_half_unit_saddles.py topics/visible-flex-new-mechanism/computations/20261207-complete-racetrack-double-saddle-and-rounded-roof.json result
+      - name: Export both complete cap charts and the fixed material soft roof
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_export_all_nine_closed_racetrack_spheres_with_the_true_two_saddle_shoulders_and_material_roof_two_jets.py)" = '95545b58c1f5b5fcd8dca506768ac9657dd6e439'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_generate_the_true_periodic_racetrack_strip_and_entire_thick_torus_with_all_world_six_jets.py)" = 'd719d1d70bc94402df8eadabd6aff4a9cee9e256'
+          python topics/visible-flex-new-mechanism/scripts/r940_export_all_nine_closed_racetrack_spheres_with_the_true_two_saddle_shoulders_and_material_roof_two_jets.py topics/visible-flex-new-mechanism/computations/20261207-full-sphere-shoulder-roof-nine-material-fields.json bank result
+      - name: Price all registered hard pairs through the entire closed reference
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_price_the_full_initial_distance_routes_between_the_registered_racetrack_shoulder_material_on_the_new_closed_sphere.py)" = 'acc32dd0b89f594a74e5ef9c1fe100aae67fff56'
+          python topics/visible-flex-new-mechanism/scripts/r940_price_the_full_initial_distance_routes_between_the_registered_racetrack_shoulder_material_on_the_new_closed_sphere.py topics/visible-flex-new-mechanism/computations/20261207-full-sphere-shoulder-roof-nine-material-fields.json result result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: closed-racetrack-sphere-with-exact-hard-shoulders-and-all-path-prices-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 60
