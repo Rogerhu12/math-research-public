@@ -39,4 +39,4 @@ $$
  \bar e_S\int_{I_S}(.65^{-1/2}+.65^{-1/2}\sqrt\kappa)b_R+
  \bar e_N\int_{I_N}(27.334+.65^{-1/2})b_R\right].
 $$
-The bound follows from the two R500 energy definitions with $\sqrt A<3.89$. For independent scalar residuals the unnecessary position-equation terms drop out. Thus a localized high residual can be charged on its actual interval. A uniform bound remains available when a single product suffices.
+Add $3.89\, .65^{-1/2}(\int_{I_N}b_L)(\int_{I_N}b_R)$ to the displayed product for the direct northern source $s_L$ in $y_\tau=p/A-c_0y_\theta+s_L$. The bound follows from the two R500 energy definitions with $\sqrt A<3.89$. For independent scalar residuals the unnecessary position-equation terms drop out. Thus a localized high residual can be charged on its actual interval. A uniform bound remains available when a single product suffices.
