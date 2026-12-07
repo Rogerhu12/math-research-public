@@ -46,3 +46,5 @@ Heegner严格固定靶、p类与加权接触、Gaussian固定点、R1931全三�
 2509.18275v1 §3已根直接审：Lemma6的D∩H′=1不能推出投影平，p41/q3/r2给中间群推理反例；理想交的max估值与全称用法亦不合。此反例不声称原整数方程有解，也不消费其强Fermat–Catalan主张。所有新完整根核结论立即同证明/五元推送，随后继续原open；不在阶段报告结束。
 
 2026-12-07 20:46:21 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD5ff8c61a5ffb5670b89ac4ae19bbfd76cce96c43；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+2026-12-07 20:59:51 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADd1f12b4bba1e17b3d1694aec3bec16b70cfb7da0；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
