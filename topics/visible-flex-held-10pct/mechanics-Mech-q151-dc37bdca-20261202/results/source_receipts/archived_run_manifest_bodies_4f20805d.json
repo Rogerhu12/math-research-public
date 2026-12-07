@@ -9163,6 +9163,14 @@
       "git_blob": "cead68fd559c2bf3af1ad776949da5482b2f1a12",
       "source_commit": "ade1619e4c410488e2686dc0b5fc346c23d91527",
       "producer_script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47737042654/extension-1-read-measured-a30-M13-well-and-check-completed-publication-references/run.json",
+      "bytes": 2206,
+      "sha256": "36507b714a1cd3b0267700256c5c8946e87d88c571eeba583a078290ff178d13",
+      "git_blob": "728b684c4e904cbc9230c026e050ad0d9fb4f025",
+      "source_commit": "7e3761a97e488423e045ce032a56d701d28834bc",
+      "producer_script": "receive_a30_K81_M13_measured_minimum_and_signed_material_fields_4f20805d.py"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "source_commit": "7e3761a97e488423e045ce032a56d701d28834bc",
+  "retained_current_manifest": "results/runs/47738526522/extension-1-read-H040-soft-free-270-actual-2447-field-and-4096-trial/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2206,
+  "tracked_directory_before_bytes": 199955227,
+  "registry_sha256": "181b527175ec07816e709dbeda27891e1ff5df5abe16ec02d4f22ea2960fa568"
+}
