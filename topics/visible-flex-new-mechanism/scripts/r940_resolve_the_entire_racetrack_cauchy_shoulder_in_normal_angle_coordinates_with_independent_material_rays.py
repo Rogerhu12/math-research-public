@@ -47,33 +47,22 @@ def interpolate(field, points):
 
 # The two narrow Gauss-angle transition zones, together with their translated characteristics,
 # receive extra stations by one fixed periodic change of independent coordinate.
-GAIN = 65.0
-left = np.pi/2-.12
-width = .04
-mean_weight = 1+GAIN*(.12-width/2)/(np.pi/2)
+ANGLE_RATIO = .065
 def angle_map(angle,derivative=False):
-    whole = np.floor(angle/(np.pi/2)).astype(np.int64)
-    u = angle-whole*(np.pi/2)
-    u = np.where(whole%2==0,u,np.pi/2-u)
-    z = np.clip((u-left)/width,0.,1.)
-    rise = z**3*(10-15*z+6*z*z)
     if derivative:
-        return (1+GAIN*rise)/mean_weight
-    integral = width*z**4*(2.5-3*z+z*z)+np.maximum(0.,u-left-width)
-    r = (u+GAIN*integral)/mean_weight
-    return whole*(np.pi/2)+np.where(whole%2==0,r,np.pi/2-r)
+        return ANGLE_RATIO/(np.cos(angle)**2+ANGLE_RATIO**2*np.sin(angle)**2)
+    turns = np.floor((angle+np.pi)/(2*np.pi))
+    principal = angle-turns*2*np.pi
+    return turns*2*np.pi+np.arctan2(ANGLE_RATIO*np.sin(principal),np.cos(principal))
 
 def maxnorm(x):
     return float(np.linalg.norm(x,axis=-1).max())
 
 def solve(n):
     xi = np.arange(n)*2*np.pi/n
-    probe = np.linspace(0,2*np.pi,100001)
-    x = np.interp(xi,angle_map(probe),probe)
-    for _ in range(3):
-        x -= (angle_map(x)-xi)/angle_map(x,True)
+    x = np.mod(np.arctan2(np.sin(xi),ANGLE_RATIO*np.cos(xi)),2*np.pi)
     dx_dxi = 1/angle_map(x,True)
-    assert abs(dx_dxi.mean()-1)<2e-8
+    assert abs(dx_dxi.mean()-1)<1.e-12
     spectral_filter = np.exp(-20*np.maximum(0.,(np.arange(n//2+1)/(n//2)-.70)/.30)**8)
     modes = np.arange(n//2+1)
     wave = (1j*modes).astype(complex)
