@@ -1,0 +1,39 @@
+name: Verify full-surface prescribed velocity work on the genuine smoothed reference
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-verified-global-first-bending-work-on-the-new-continuous-source-closed-cap-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  work:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47773015867
+          name: enclosed-whole-physical-mesh-and-genuine-hard-rim-of-the-continuous-donor-47773015867-1
+          github-token: ${{ github.token }}
+          path: actual/mesh
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47759615833
+          name: directed-entire-native-world-signed-centers-47759615833-1
+          github-token: ${{ github.token }}
+          path: actual/hard
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_bound_the_actual_smooth_first_velocity_on_the_continuous_source_twisted_cap_by_complete_graph_work.py actual out twisted
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-continuum-first-velocity-work-and-complete-cap-displacements
+          path: out
