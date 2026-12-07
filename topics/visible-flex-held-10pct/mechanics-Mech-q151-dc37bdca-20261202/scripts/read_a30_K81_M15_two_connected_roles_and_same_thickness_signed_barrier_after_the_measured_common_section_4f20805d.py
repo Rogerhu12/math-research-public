@@ -209,6 +209,7 @@ def same_wall(roots,old):
             decomposition_residual_J=delta['energy_J']-(delta['membrane_J']+delta['bending_J']),
             local_energy_correction_J=scales,combined_local_scale_J=sum(v['fixed_face_residual_J']+v['radial_residual_J'] for v in scales.values()),
             same_angle_R=delta['energy_J']/norm['same_angle_reference_J'],whole_family_R=delta['energy_J']/norm['whole_family_reference_J'],
+            local_dR_angle_dlnh=-2*delta['membrane_J']/norm['same_angle_reference_J'],
             local_dR_family_dlnh=-2*delta['membrane_J']/norm['whole_family_reference_J'])
     return dict(h_mm=.00365,sign='saddle minus minimum at the same integration rule',by_rule=out,
                 signed_differences_G3_to_G5={k:compare(out['G3']['saddle_minus_minimum_J'][k],
