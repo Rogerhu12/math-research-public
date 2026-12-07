@@ -1,0 +1,12 @@
+{
+  "mother_artifact": 16025724217,
+  "mother_sha256": "a44c70c5296cf975a49dc110b168df71e66a52fbc26ea3c628993badf4b54007",
+  "mother_run": 47742882742,
+  "source": "170fda5df629a7e9116bd3c436cc5a06f7d480a1",
+  "tensor": "9e91009af970367a7765d3eb4c374f6eef01d11a",
+  "L": 6.2,
+  "independent_meridians": "clockwise-clockwise high, alternating opposite signed low, clockwise-clockwise diagonal",
+  "complete_geometry": "whole two-jet PSD/focal, two ordered signs and both mixed rolling balls, point and inside-ball diameters, true independent intersections",
+  "fixed_hard_six": true,
+  "common_g_solve": false
+}
