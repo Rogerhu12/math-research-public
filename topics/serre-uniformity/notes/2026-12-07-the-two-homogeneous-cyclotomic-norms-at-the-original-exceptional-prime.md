@@ -138,3 +138,29 @@ Here is the descent. At an inactive primitive factor put \(w=\bar A/A\), as befo
 At \(p\), \(w\) is a unit, since \(A\) and \(\bar A\) are both units. It is a cube already over \(K_p\), as cubing is invertible on both its residue-field units and its principal units. At a pole prime \(\ell\mid xy\) the reduction of \(r\) is 0 or \(\infty\). At \(\ell\mid X^2-Y^2\) it is \(1\) or \(-1\); this includes 2. In all cases outside \(3p\), the reduction of \(w\) is again that of a root in \(\mu_{2p}\), because \(\zeta\) retains exact order \(p\) in the residue field. The prime therefore splits in the cubic extension, by Hensel lifting.
 
 Complex conjugation acts by \(c(\mu)=\mu^{-1}\), since every conjugate of \(w\) has absolute value 1. It commutes with the cubic rotation, because \(c\) inverts both \(\mu\) and \(\zeta_3\). Its fixed field \(E^+\) is totally real: for each embedding the equality \(\overline{\sigma(\mu)}=\sigma(\mu^{-1})\) holds, and the same commutation holds on the cyclotomic base. The extension \(E^+/F\) is cyclic of degree 3. In \(E/F\), inertia of order divisible by 3 would remain nontrivial after passing to \(L\), because \([L:F]=2\); this also applies to the decomposition groups at primes where \(E/L\) splits completely. Thus \(E^+/F\) is everywhere unramified, and every listed prime of \(F\) splits completely in it. The involution of \(L/K\) extends fixing \(\mu\), since \([K(\mu):K]=3\); this extension commutes with \(c\), and inverts the cubic Galois group. By ordinary class field theory the nonzero character of \(E^+/F\) gives precisely an anti-invariant quotient of the kind excluded by the stated hypothesis. This proves the replacement. Conversely a failed norm test with an inactive factor produces this particular unramified cyclic cubic extension and prescribes its splitting at the original pole ideals.
+
+
+## A primitive active prime at the first layer and at each attained layer
+
+Use either class-group hypothesis above. If one of \(x,y\) is a prime power, every \(1\le t\le h\), including \(t=1\), has at least one active prime of exact order \(p^t\) or \(2p^t\) for \(x/y\). The same conclusion holds with arbitrarily many pole primes if, at either endpoint, the minimum in \(d\) occurs once and all the other depths are at least two greater. In particular a proposed original \(p\) is excluded if no active divisor of \(S\) outside \(6p\) is \(1\bmod 2p\) and either of these conditions on the endpoints holds. The size of the product of active divisors is unrestricted.
+
+For \(m=p^{t-1}\), put \(X=x^m,Y=y^m\). The two positive normalized factors at the two original signs satisfy
+\[
+ \frac{\Phi_p(X^2,Y^2)}p=
+ \frac{\Phi_p(X,Y)}{p^{[X\equiv Y\pmod p]}}\,
+ \frac{\Phi_p(X,-Y)}{p^{[X\equiv-Y\pmod p]}}.                  \tag{15}
+\]
+Indeed \(X\equiv\pm Y\bmod p\), \(p\nmid 2XY\), and the polynomial identity follows by multiplying the two difference quotients. If both original factors are cubes, one is on the branch \(r_0=1\) at exponent \(m\), and the left side is a cube on that same branch at \(2m\). Here \(2m\) is used only to evaluate (15) and the norm. The hypotheses for the class-group argument at the auxiliary pair follow from those at the original pair. In particular inactivity of either original factor already gives \(x,y\equiv\pm1\bmod9\) by the primitive-layer theorem, and \(X^2-Y^2\) divides \(X^4-Y^4\) if the larger set of splitting primes is used. Formula (14) and injectivity (13) forbid these two different arguments on the same branch when one endpoint is a prime power. Endpoints equal to 1 already satisfy the stronger conclusion (8).
+
+For the second assertion suppose \(y\) has the unique shallow prime \(\ell_0\) and put \(L=\log_p(x/(ey))\). If both factors are inactive then \(v_p(L)=d(y)\) by the unique-minimum calculation after (12). For each of \(m,2m\) we have
+\[
+ H_+(mL)=\sum_{\ell\mid y}(3k_{\ell,m}-p+1)\,
+                        v_\ell(y)\log_p(\ell)/L .
+\]
+The coefficient \(k_{\ell_0,m}\) is fixed modulo \(p\) by reducing this identity, since \(H_+(mL)\equiv H_+(0)\bmod p\). It lies in \([0,p-1]\), so \(k_{\ell_0,2m}=k_{\ell_0,m}\). All remaining summands have valuation at least two, and hence the difference of the two values of \(H_+\) has valuation at least two. By (13) its valuation is exactly \(v_p(mL)=s\). This rules out \(s=1\); for \(s\ge2\) the two original norms in (12) already rule out joint inactivity. If the shallow endpoint is \(x\), interchange the endpoints in the homogeneous factors. Their positive norms and the two possible exact orders are unchanged.
+
+More generally retain the dyadic endpoints and write \(s_0=\min(\omega(a),\omega(b))\ge1\). If none of the \((k+2)h\) orders in the preceding count occurs at an active prime, at each \(t\) both factors for \(j=0\) and the physical minus factors for \(1\le j\le k\) are cubes. Start with the matched factor at exponent \(p^{t-1}\). Applying (15) successively gives matched cubes also at \(2^j p^{t-1}\) for **every** \(1\le j\le k+1\). At the auxiliary exponent, any common splitting places used in the class test remain valid by divisibility. All \((k+2)h\) exponents are distinct. The count on the single matched branch therefore forces
+\[
+             (k+2)h\le ((p+1)/2)^{s_0-1}.
+\]
+This tests the absence of all the indicated orders. The earlier two-branch count gives the number of individual orders present.
