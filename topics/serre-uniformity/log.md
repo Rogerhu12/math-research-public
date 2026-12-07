@@ -123,3 +123,19 @@ R2074正式成功68ec2e209ed4a8f1228686994a3bf5dd5d23d4af，已按提交逐字�
 R2075已成功860b28323ffe05547a812e391e8aabe8f3894217；裸二候选继续查重，Gaussian和2歧旧窗不重复计新增。后续高L物理缺线、两原cube torus待根全文，不据未审稿改开放量词。
 
 R2075正文已按860b2832逐字回读一致，blob ca51f94ccac3e81fa97e19d0c43e8a209ea3a3a9。
+
+
+## 2026-12-07 — R2077：深零缺线、同时范数和原惯性
+
+- **R2077：满三初旋转的深零物理线和统一窗**：[R2077](results/R2077-the-visible-cuspidal-lines-of-the-full-original-three-primary-rotation.md)。原K=k₂=M、满Ω=χ₂^aχ_J^bρ^{±1}，Ω₃野且同一标架测试β不等物理κ±时，任意二处与全部分母fΩ≤p^{1/3−ε}排；整J窗近线性。有限处全同时嵌入范数、复端Gram与首槽双计数约去增长φ(L)，真实2-old的a_{n/4}保留。低低θp平、9|p+1、3∤v_pJ由原R294惯性直接满足缺线条件；只限乘积实际导子，不以低低导子代替。
+
+冻结c17f8e8c4584e7196fd81f6ba6877680ca333254全文根审；非零Whittaker首槽的全范数、有限处有效嵌入数、复端同时Gram与首槽双计数逐项核清。完整β/κ同时共轭和原2-old项不可省。CM by M时另按Nekovář B′/B(a)（根直接读p4）因子化处理。root和height核R294同物理标架Bδ=1−δ(p²−1)/12，e≥2时v₃(Bδ−1)=e−1且Bδ+1非三倍，给明确真实惯性例子，不需全局CM同构。
+
+公开实际git pull --rebase于06:10:03 UTC完成至 **7f9e7fe6230315065b9066bbd6eff87181c42dac**；私库于06:14:40 UTC完成至 **d643bddcc192052af78c43dee4ad3627641ee909**。两库稀疏克隆后的实际命令由既有只读run47758374113新attempt/job146437251181执行，root已全文日志亲读，三README blobs均不变。此收据覆盖global06:06及root06:08 Contents409后的CLI502恢复；未执行的CLI不计pull。下一实pull公不晚于07:10、私不晚于07:14 UTC。既有成功只读job可直接rerun，避免另写trigger带来的CAS冲突。
+
+R2076成功22e4a2c99de9de344db3cd93726ac6247958cd13，正文按提交逐字回读一致，blob ca21f252dcf2b3c9037969c5e4aefb442096b22f。私QUEUE在d643bddc再读，blob eff862edee6a40a7f1cda2b0b07516b23ec0398e，仍为本会话进行中。裸二前置去重已冻结13edefa0；真正新增全有理窗仅同域2惰且H₂在2未歧的非整剩余，旧整数/Gaussian/2歧/ram-p不重计。新正符号矩阵、3ram两谱及sign2全文待根核。
+
+
+公最新实际git pull --rebase于06:32:21 UTC完成，HEAD **15b50127535916121f426c62ce009cf06a9c11c1**；私最新06:32:27 UTC，HEAD **8f9154ab88ece5cc6c9f6a03fd2efec65ade4edb**。既有只读run47758374113新attempt/job146446554300完整日志已root亲读，三README blobs均不变。R2077初建07cec0fc7f9a869f4c86b707f7b2907a87d38f4a的CAS返回GraphQL错误，随即核远端HANDOFF仍R2076并立即rerun实际双库pull；此未推提交不作成功。下次实pull公不晚于07:32、私不晚于07:32 UTC。之前06:10/06:14实际双pull收据与此前拒写恢复完整保留在log。
+
+私QUEUE在8f9154ab再读，blob eff862edee6a40a7f1cda2b0b07516b23ec0398e，本会话进行中未变。

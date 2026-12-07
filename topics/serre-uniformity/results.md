@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2077：满三初旋转的深零物理线和统一窗**：[R2077](results/R2077-the-visible-cuspidal-lines-of-the-full-original-three-primary-rotation.md)。原K=k₂=M、满Ω=χ₂^aχ_J^bρ^{±1}，Ω₃野且同一标架测试β不等物理κ±时，任意二处与全部分母fΩ≤p^{1/3−ε}排；整J窗近线性。有限处全同时嵌入范数、复端Gram与首槽双计数约去增长φ(L)，真实2-old的a_{n/4}保留。低低θp平、9|p+1、3∤v_pJ由原R294惯性直接满足缺线条件；只限乘积实际导子，不以低低导子代替。
+
 - **R2076：完整三初旋转的两低标记一致窗**：[R2076](results/R2076-uniform-conductor-windows-for-the-full-three-primary-rotation-and-two-low-marks.md)。原K=k₂=M，L=3^{v₃(p+1)}、实际满ρ，Ω=χ₂^aχ_J^bρ^{±1}满且Ω₂或Ω₃平：所有L统一，任意分母fΩ≤p^{3/4−ε}全排；fΩ≤p^{1−ε}给arch≤p^{2−ε/4}log²p，整数窗近线性。联合Hecke/deck整数格同时付系数域次数，两反射Linnik的T_r²−(r+1)²消真挠且不损L；全部源周期按Belyi度≤Cp³支付。没有从低低f小推fΩ小，也未全排两个小处均野的Ω。
 
 - **R2075：两个原低阶三次比较的导子窗**：[R2075](results/R2075-first-prime-exclusions-for-the-two-original-low-division-comparisons.md)。原K=k₂=M，θ=χ₂χ_J^{±1}两真实非平比较（即M∛U、M∛V，U+V=16）：θ₂或θ₃有一处平时，任意分母f≤p^{3/4−ε}全排；θp非平时即使2、3均野，任意分母f≤p^{1/3−ε}全排。全部适配型的整J窗均为f≤p^{1−ε}。Hamilton–Hurwitz真野三c≤2、54倍挠及原2-old额外a_{n/4}逐项支付；两处均野且θp平和超大导子仍开。
