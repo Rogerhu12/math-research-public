@@ -1,0 +1,64 @@
+name: Extended-precision twenty-five-mode meridional arrow
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68bc6c3-material25-extended-arrow.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  posterior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Audit the stored complete physical signed moments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          forms="$RUNNER_TEMP/meridional"
+          mkdir -p "$forms"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16062984065/zip" > "$forms/element.zip"
+          echo "a316727d9a0eee22a0cbd693f3d7dbdd250921fc40d81f8e0487336e714d612b  $forms/element.zip" | sha256sum -c -
+          unzip -q "$forms/element.zip" -d "$forms"
+          notes=topics/visible-flex-exact-nearby/notes
+          python - "$notes" "$forms" <<'PY'
+          import hashlib, pathlib, sys, subprocess, tempfile
+          here, data = map(pathlib.Path,sys.argv[1:])
+          source = (here/'2026-12-07-e68bc6c3-R562-signed-schur-moments.mjs').read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(source)).encode()+b'\0'+source).hexdigest()=='9937084d213230d779891ec61f21492bbc2ba40b'
+          text=source.decode().split('const scales=')[0].replace('m!==15','m!==24')
+          text+='''
+          const output=(name,v)=>writeFileSync(join(area,name),Buffer.from(v.buffer,v.byteOffset,v.byteLength));
+          for(const [k,b] of [['lo',lo],['hi',hi],['mass',mass]]){
+              output(k,b.a);output(k+'e',b.error);
+          }
+          for(let i=0;i<4;i++)output('col'+i,[...gauges,...num][i]);
+          output('massfloor',Float64Array.from([m0]));
+          output('columnprice',Float64Array.from(forces.price.map((v,k)=>(v.total+(k===0?.000011165:0))*(k===0?1/16:1)*(1+1e-13)+1e-13)));
+          '''
+          with tempfile.NamedTemporaryFile(suffix='.mjs',dir=here,mode='w') as tmp:
+              tmp.write(text);tmp.flush()
+              subprocess.run(['node','--max-old-space-size=3250',tmp.name,data],check=True)
+          PY
+          g++ -std=c++17 -O2 -fno-fast-math -ffp-contract=off "$notes/r508_physical_material_integral/material25_extended_arrow.cpp" -o "$RUNNER_TEMP/arrow"
+          for numerator in 220 208 236 196 190 180 160; do
+            "$RUNNER_TEMP/arrow" "$forms" "$numerator" | tee -a "$forms/extended.log"
+            if awk '$1=="EXTENDED_ARROW" && $8>0.000049 {passed=1} END {exit !passed}' "$forms/extended.log"; then break; fi
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-material25-extended-rows
+          retention-days: 1
+          path: ${{ runner.temp }}/meridional/extended.log
