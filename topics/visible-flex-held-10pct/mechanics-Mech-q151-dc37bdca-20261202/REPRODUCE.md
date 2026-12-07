@@ -404,3 +404,7 @@ H8软同步90°的`contact_H080_soft_sync90_correct_two_springs_from_complete_po
 ### 60°放弦净垒重放
 
 在本目录执行`node scripts/receive_a60_M11_released_signed_barrier_and_separated_checks_4f20805d.mjs .`，脚本读取[注册参数](parameters/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json)，并逐SHA核验本地井、鞍和旧固定弦原件；各输入的固定提交记录在参数内。输出[8702字节结果](results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json)，SHA256 `45495147b6435571fd7862f3459a7ed0123ade64c53f766f9e2888f0a364eba7`。各积分源先独立相减，再比较空间、释放和积分源，不重算任何物理场。
+
+### 第316批
+
+按[固定作业](parameters/receive_a30_K81_M13_measured_minimum_and_signed_material_fields_4f20805d_job.json)运行；参数绑定315档及原读者SHA。工程摘要保留已受根的全部两源量，未成根保留实测截面和游标；完整原文以档、成员、字节与SHA定位。引用审计独立落件，无新积分。
