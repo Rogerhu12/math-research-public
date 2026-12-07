@@ -176,3 +176,5 @@
 - [恢复三步后新增十七个全物理对数更新](notes/2026-12-07-seventeen-unsaturated-log-metric-updates-preserve-finite-geometry-but-do-not-produce-a-common-metric.md) — 11368ed5 / 5c8490f4；有限全几何过，平均log下降但真实最大g增大；art16070901010。
 
 - [Both visible motion witnesses after changing the whole capsule, with an interval cover of both entire images](results/R940-the-entire-physically-fitted-capsule-and-all-uniform-coefficient-reductions-have-both-motion-witnesses-on-the-same-terminal-image.md)
+
+- [Full eigenvalue cones and true entire-longitude registration on the repaired capsule](results/R940-full-matrix-cones-and-actual-longitude-arclength-give-two-tested-material-registrations-of-the-complete-repaired-capsule.md)
