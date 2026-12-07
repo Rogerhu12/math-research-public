@@ -102,3 +102,47 @@ $$
  =\tfrac12\bigl(A_j\pm c(\lambda_j)B_j\bigr).
 $$
 They use the fixed argument products $c(\xi_T)\xi_T$ and quotients $c(\xi_T)/\xi_T$ respectively. All four projected tensors are independent by the proposition. Also $c_{\rm coeff}A_j^\pm=\pm\lambda_j A_j^\pm$. In any fixed multiplicative basis of the group of arguments, this is precisely the coefficientwise projective invariance in [R1240](2026-12-07-bounded-depth-for-fixed-algebraic-linear-forms-in-logarithms.md). Consequently on every prescribed positive-density subray with this marked inert Frobenius there is a positive-lower-density subset and a single integer $S$ such that all four projected logarithmic values have valuation $<S$. Thus the individual projections admit a simultaneous horizontal estimate on the same inert ray as the original division-slope identities. The calculation of $U=0$ concerns the two unprojected sums. A comparison from an actual full Selmer invariant isolating either projection would be additional arithmetic information.
+
+## The division-slope identity on every inert ray
+
+The following extension keeps the same fixed curve, $d=222$, and primitive marks. For every rational prime $p\nmid d$ the identity
+$$
+ \psi_p(T)^{d^2}=\frac{\gamma_T^{p^2}}{\gamma_{[p]T}}
+ \tag{6}
+$$
+holds in characteristic zero. Use the division polynomials normalized by $\psi_n(z)=nz^{1-n^2}(1+O(z))$. In
+$\psi_{dp}=(\psi_d\circ[p])\psi_p^{d^2}=(\psi_p\circ[d])\psi_d^{p^2}$, the coefficients of $z$ at $T+z$ are respectively $pd\,\gamma_{[p]T}\psi_p(T)^{d^2}$ and $p\,d^{1-p^2}(d\gamma_T)^{p^2}$. Their equality gives (6).
+
+Suppose now $p>3$ is inert, away from the finite bad set for all the fixed algebraic coordinates. Put $q=p^2$, and let $\sigma$ be its arithmetic Frobenius at a chosen place of the marking field. On the special elliptic curve $\operatorname{Fr}_q=[-p]$, since the inert trace is zero. Reduction is injective on $E_0[d]$, hence $\sigma^2T=[-p]T$ even in characteristic zero. Both $\gamma_T$ and $x_T$ are even in $T$ ($d$ is even). Thus $\gamma_{[p]T}=\sigma^2\gamma_T$ and $x_{[p]T}=\sigma^2x_T$.
+
+Use the integral polynomials of [the division-slope computation](https://github.com/Rogerhu12/math-research-public/commit/f4601144), with $\lambda=\pm1$ the lift of the constant reduction of $\psi_p$:
+$$
+ \widetilde H=(\psi_p/\lambda-1)/p,\qquad
+ \widetilde E_x=(\phi_p/\lambda^2-x^q)/p,\qquad \phi_p=([p]^*x)\psi_p^2 .
+$$
+The unit $\phi_p(T)/(\lambda^2 x_T^q)$ is principal: both $x_{[p]T}/x_T^q$ and $\psi_p(T)/\lambda$ reduce to one. Its logarithm by (6) is $d^{-2}(q-\sigma^2)\log_p\xi_T$. This proves the **exact** formula
+$$
+ \widetilde E_x(T)=\frac{x_T^q}{p}
+ \left(\exp\!\left(\frac{(q-\sigma^2)\log_p\xi_T}{d^2}\right)-1\right),
+ \qquad
+ H(T)\equiv\frac{(q-\sigma^2)\log_p\gamma_T}{p d^2}\pmod p .
+\tag{7}
+$$
+Here $H$ means reduction and all the displayed quotients are integral at the chosen place. Exponentiation in (7) is in $1+p\mathcal O$.
+
+For the original first marked descent keep the reduced graph $F_q=B_0^p$ and the map $\iota(\sum h_k u^k)=\sum h_k^p B_0^k$ with inverse $\tau$. The fixed algebraic torsion lift of $T$ to the vector extension is $(T,a_T)$. The graph of $[-p]$ is $(\mathrm{Fr}_q,F_q)$ as in [the comparison of the two wild readings](2026-12-07-the-two-actual-wild-readouts-in-the-same-conjugate-marked-space.md): both lifts have the same elliptic component, and their difference factors through a map from the proper elliptic curve to $\mathbf G_a$. On the torsion lifts this gives $F_q(T)=\bar a_{\sigma^2T}=\bar a_T^q$, hence $B_0(T)=\bar a_T^p$. Consequently $\tau(h)(T,\bar a_T)=h(T)^{1/p}$ for every regular scalar $h$ under consideration. No fixed-point assumption $\sigma^2T=T$ enters this equality.
+
+The scalar calculations of the division-slope computation give $DE_x=-2(y^q+F_qx^q)$, $\partial_u\tau(E_x)=-2F_{2p-1}$, and $[u^2](W-2Q)=-F_{2p-1}/(3C_p)$ for good inert $p$. They use $x([-p]P)\equiv x^q$, the vector-extension graph and the equianharmonic local equation, none of which requires a congruence at $37$. The degree-two comparison $W-2Q=u\tau(E_x)/(6C_p)+R_0+uR_1$ thus continues to hold. Taking its indicated complete fixed-mark contribution, using (7) and applying inverse Frobenius to the reduction, gives
+$$
+\begin{aligned}
+ \sum_T\frac{e_{j,T}\bar a_T}{6C_p}\tau(E_x)(T,\bar a_T)
+ &\equiv\frac{1}{6C_p p d^2}
+ \sum_Te_{j,T}a_T\,\sigma(x_T)
+ \left(q\log_p\sigma^{-1}(\xi_T)-\log_p\sigma(\xi_T)\right)\\
+ &\equiv-\frac{\Gamma_{j,\sigma,p}}{6C_p p d^2}\pmod p .
+\end{aligned}
+\tag{8}
+$$
+Indeed reducing $\sigma^{-1}(x_T^q)$ gives $\sigma(x_T)$; each fixed logarithm is in $p\mathcal O$. The first term inside the parentheses contributes zero to the second congruence. Coefficients of this integral residue may be replaced by congruent lifts. This pays the same complete quadratic-coefficient reading on every sufficiently large inert prime, with its actual marked Frobenius $\sigma$. It retains $Q,R_0,R_1$.
+
+The subsequent second descent of a mixed polynomial $H=\sum h_i u^i$ would need $\bar a_T^{1/p}$ in place of $\bar a_T^p$ in its outside powers. In general the former equals $B_0(\sigma^{-2}T)$. For example, if $p\equiv1\bmod37$ is inert, on the normalized representatives write $T=T_0+T_{37}$ with fixed $T_0\in E[2\delta]$. Then $[-p]$ is the identity on the first term and minus one on the second. Thus $\sigma^{-2}T=-T+2T_0$ on these representatives; the needed coordinate can be read at that fixed translate. On the other unit orbits the same formula uses the corresponding $\nu T_0$. This is an identity at the marks. Its use in a global pole-bound or cancellation argument would require that further comparison.
