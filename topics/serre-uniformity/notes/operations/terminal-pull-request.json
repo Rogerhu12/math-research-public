@@ -1,5 +1,5 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-06 23:32:18 UTC",
-  "reason": "After an R2055 metadata Contents CAS conflict, immediately attempted actual local git pull --rebase; exec-server returned 502 before process creation. Run the existing read-only actual partial-clone pull --rebase in both authorized repositories, compare all three README blobs, and preserve the actual execution timestamps for the hourly ledger."
+  "requested_at_utc": "2026-12-07 00:10:07 UTC",
+  "reason": "Hourly actual partial-clone pull --rebase and README difference checks for both authorized repositories. Public local pull succeeded 2026-12-06 23:56:09 UTC; private latest actual pull 23:32:59 UTC. Preserve exact actual timestamps; local private sparse-index conversion was killed and must not be counted as a pull."
 }
