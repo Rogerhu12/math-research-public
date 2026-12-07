@@ -1,0 +1,78 @@
+name: Carry near-diametral materials on the actual thick analytic sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/carry-the-true-diametral-pair-by-small-projected-maps-on-the-34355-sphere.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_carry_two_genuine_nearly_diametral_materials_across_the_analytic_34355_sphere_by_certified_small_projected_maps_with_complete_material_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_small_entropy_on_the_true_finite_Wells_normal_graph_using_the_sharp_active_simplex_and_centered_dual_Gibbs_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_entire_certified_analytic_34355_site_initial_sphere_through_a_shortening_of_two_free_material_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_an_explicit_relative_34355_center_closed_reference_and_its_true_Enneper_material_address.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the true selected initial shape and the full normal-projection solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p result staged
+          gh api repos/${{ github.repository }}/actions/artifacts/16066320006/zip > analytic.zip
+          gh api repos/${{ github.repository }}/git/blobs/4f246b20cf123c7ea3ee1e9af0c832cd70eba225 --jq .content | base64 --decode > staged/entropy_field.py
+          test "$(git hash-object staged/entropy_field.py)" = "4f246b20cf123c7ea3ee1e9af0c832cd70eba225"
+          gh api repos/${{ github.repository }}/git/blobs/5580cce5c3baac330f58dbab6028d3f77e778e9c --jq .content | base64 --decode > staged/ambient_basis.py
+          test "$(git hash-object staged/ambient_basis.py)" = "5580cce5c3baac330f58dbab6028d3f77e778e9c"
+          gh api repos/${{ github.repository }}/git/blobs/35bdf9c7828fa19cd4d90fcf167ff298e7a067cb --jq .content | base64 --decode > staged/metric_jacobian.py
+          test "$(git hash-object staged/metric_jacobian.py)" = "35bdf9c7828fa19cd4d90fcf167ff298e7a067cb"
+          gh api repos/${{ github.repository }}/git/blobs/aa478f8b5f8269e56d2837ec831bff911631895a --jq .content | base64 --decode > staged/original_projection.py
+          test "$(git hash-object staged/original_projection.py)" = "aa478f8b5f8269e56d2837ec831bff911631895a"
+          cp staged/entropy_field.py staged/entropy.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_carry_two_genuine_nearly_diametral_materials_across_the_analytic_34355_sphere_by_certified_small_projected_maps_with_complete_material_two_jets.py staged/study.py
+          test "$(git hash-object staged/study.py)" = "a7ccc7dfc1219860057355f8e3acadb37dd7a7c4"
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_small_entropy_on_the_true_finite_Wells_normal_graph_using_the_sharp_active_simplex_and_centered_dual_Gibbs_coordinates.py staged/stable_graph.py
+          test "$(git hash-object staged/stable_graph.py)" = "01359f0a59f277a97101ab2250a3b1eee38ee35a"
+          cp topics/visible-flex-new-mechanism/scripts/r940_bend_the_entire_certified_analytic_34355_site_initial_sphere_through_a_shortening_of_two_free_material_marks.py staged/seed.py
+          test "$(git hash-object staged/seed.py)" = "de8b1632f4f28f8df7fb70f8b0c41e4c09ed9112"
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_an_explicit_relative_34355_center_closed_reference_and_its_true_Enneper_material_address.py staged/address.py
+          test "$(git hash-object staged/address.py)" = "ae3b653154b3fcdfff190b3e5a6c6cacafd9b659"
+          gh api repos/${{ github.repository }}/git/blobs/f6fe0bb6a062a9f23f815a32ad125af53a9457e4 --jq .content | base64 --decode > staged/oracle-source.cpp
+          test "$(git hash-object staged/oracle-source.cpp)" = "f6fe0bb6a062a9f23f815a32ad125af53a9457e4"
+          if ! test -f /usr/include/eigen3/Eigen/Dense; then sudo apt-get update -qq && sudo apt-get install -y libeigen3-dev; fi
+          python - <<'PY'
+          from pathlib import Path
+          src=Path('staged/oracle-source.cpp').read_text()
+          src='\n'.join(l for l in src.splitlines() if 'include <CGAL/' not in l and 'using Kernel = CGAL' not in l)
+          src=src[:src.index('if(cmd!="mesh")')]+'return 2;\n}\n'
+          Path('staged/oracle.cpp').write_text(src)
+          PY
+          g++ -O3 -std=c++17 -I/usr/include/eigen3 staged/oracle.cpp -o staged/oracle
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Compute all material second derivatives through the new near-diameter transport
+        run: python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: near-diameter-two-material-motion-on-the-true-complete-34355-sphere
+          path: |
+            result/*.npz
+            result/*.json
+          retention-days: 14
