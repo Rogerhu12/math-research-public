@@ -750,3 +750,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root精确重建并全文核76ec；global独核同一Σ1/p扣除论证。保真实包正比例，每组≫H_p/logH_p，至少半相邻cofactor差O(logX)。
 - 小有理差不代elliptic finite-singular读数；原same-orbit NV与两Sha目标仍open。
 - native18:23再失联，保留18:18两次actual成功及精确新稿，API退避期间研究继续。
+
+## 2026-12-07 18:31 UTC — a fixed Miller coordinate and the actual short cofactor
+- root/global完整核div m、F(m)=m∘[-1]、norm-one值与短h幂，signed old cycle先扣或proper P1推后逐项消。
+- 保真实8Σu²；g固定于p但branch cycle仍随ell动，无新fixed rep/NV。Fell单scalar的p-power class恒平凡不作替代。
+- dense bins与native实际回执f41c074d44e3ae6691d72000268668eb454a0e8c五文件exact、#85 7492017357；继续同一原目标。

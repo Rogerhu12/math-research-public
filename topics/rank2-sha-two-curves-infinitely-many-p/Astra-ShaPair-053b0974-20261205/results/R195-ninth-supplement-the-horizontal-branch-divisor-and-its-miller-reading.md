@@ -77,3 +77,58 @@ This calculation only uses the group structure on actual rational points after s
 ## Registered inputs and review
 
 The actual square-sum convention and its adjoint criterion are the [fifth R195 supplement](R195-fifth-supplement-the-supersingular-square-sum-for-the-quartic-flach-class.md); the exact two-component model and the two degeneracy maps are the [eighth supplement](R195-eighth-supplement-the-two-division-coordinates-on-the-semistable-hecke-correspondence.md), published in commit `64c06cef6d63b5f82e2ac1a59546eef0c8d2ea67`. The source model is Deligne–Rapoport, Chap. VI, Theorem 6.9 and its proof ([primary text](https://www.math.uni-bonn.de/people/rapoport/myalggeom/preprints/Lesschemas.pdf)); root previously read that complete theorem and proof. The local differential length, the norm normalization and the Miller evaluation used here are proved above, rather than inferred from cycle degree or an Abel–Jacobi class. Author canonical blob `47c7b20059e7bcf7fe8cfc78c4113a13c4ec3dd1` was independently read in full by root and global review. This is a new exact reading of the actual auxiliary adjoint coordinate; neither the required horizontal nonvanishing nor its identification with the original usual Kummer mother has been proved.
+
+## A fixed Miller coordinate on the norm-one torus
+
+Fix the nonzero anti-Frobenius direction $b=e_-$ and a characteristic-zero lift in $E[p]$ over $L=\mathbf Q(E[p])$. Work at good primes and a Frobenius class sending $b$ to $-b$. Define the fixed functions
+$$
+ m(Z)=\frac{f_{p,b}(Z+2b)}{f_{p,b}(2b)},\qquad
+ g_b(Z)=\frac{m(-Z)}{m(Z)}.
+$$
+Their divisors are
+$$
+ \operatorname{div}m=p[-b]-p[-2b],\qquad
+ \operatorname{div}g_b=p([b]+[-2b]-[2b]-[-b]).
+$$
+All four marked points are distinct for $p>3$. Thus $g_b:E\longrightarrow\mathbf P^1$ is a fixed degree-$2p$ morphism, and $m(O)=1$. At good primes away from $p$ the marked sections remain disjoint. A possible vertical scalar in the rational function is removed by its value at $O$, so the reductions have exactly these divisors; the zero and pole sections are disjoint, and the maps extend to the smooth model.
+
+Let $c$ denote coefficient Frobenius. The two functions $c(m)$ and $m\circ[-1]$ have the same divisor and the same value $1$ at $O$. Their quotient is therefore the constant $1$:
+$$
+                         c(m)=m\circ[-1].
+$$
+Every actual $Z_s=(1+F)P_s$ belongs to $E(\mathbf F_\ell)$ and is distinct from the four nonzero anti-rational marks. Consequently all the following values are defined and nonzero:
+$$
+ g_b(Z_s)=m(Z_s)^{\ell-1},\qquad
+ g_b(Z_s)^\ell=g_b(Z_s)^{-1}.
+$$
+For $h=(\ell+1)/p$ this gives the actual reduced Tate reading
+$$
+              g_b(Z_s)^h=m(Z_s)^{(\ell^2-1)/p}
+                         =\zeta^{\pm2u_s}.
+$$
+The sign is the same global pairing convention as before.
+
+Old correction points must be handled before evaluating at this fixed shift. One may first form the effective cycle
+$$
+ D_{\mathrm{red}}=\operatorname{sp}B_\ell-
+                  2(1+F)_*\operatorname{sp}D_0
+                =2\sum_s[Z_s],
+$$
+and then apply $g_b$. Alternatively, on a normal characteristic-zero field containing all marks of $D_0$, choose the actual Frobenius $\sigma$ and put
+$$
+ D_{0,\sigma}=\sum_Pm_P[P+\sigma P],
+ \qquad D_0=\sum_Pm_P[P].
+$$
+Push the signed cycle $B_\ell-2D_{0,\sigma}$ through the proper morphism $g_b:E\to\mathbf P^1$. Its specialization is exactly $2\sum_s[g_b(Z_s)]$, supported on $\mu_{\ell+1}$. Possible zeros or poles of individual old marks are legitimate points $0,\infty$ of $\mathbf P^1$ and cancel in the signed cycle. The two separate effective-cycle norms from the earlier formula need not individually admit the fixed shift $2b$.
+
+After applying the proper power map $[h]:w\mapsto w^h$, the resulting cycle is supported on $\mu_p$ and satisfies
+$$
+ \sum_{j=0}^{p-1}j^2\,\operatorname{mult}_{\zeta^j}
+       [h]_*g_{b,*}D_{\mathrm{red}}
+       \equiv8\sum_su_s^2\pmod p.
+$$
+On the R57 large-factor packet, $h\ll X^{.333}$. This is a fixed-$p$ multiplicative coordinate with a short cofactor exponent. The input branch divisor still varies with $\ell$. In particular it does not yet give a fixed Galois representation or a nonvanishing estimate.
+
+There is also a simple limitation on a single scalar evaluation of the previous norm function. At a rational point $T\in E(\mathbf F_\ell)$ where the normalized $\ell^{d(\ell+1)}G_\ell$ is defined and nonzero, its value lies in $\mathbf F_\ell^\times$. Since $p\mid\ell+1$ and $p>2$, this group has order prime to $p$, and that scalar is a $p$th power. Such an evaluation alone cannot replace the actual branch-cycle reading.
+
+Root and global review independently checked the complete fixed-shift argument, including specialization of the signed cycle before any finite Miller evaluation. No original-mother identification is added.
