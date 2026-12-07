@@ -48,7 +48,7 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py)" = "ec45fc26b60c95cb8fbab644ba2fa8762417e609"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py)" = "8cf3fb37295d94835d5383b4b3fcd2e67a58feca"
           python topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py topics/visible-flex-new-mechanism/computations/20261207-smooth-physical-harmonic-registration-with-exact-shoulder-and-spindle-cores.json out data | tee out/smooth-reconstruction.txt
           test -s out/smooth-ambient-physical-harmonic-sphere-map-with-hard-two-jets.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
