@@ -44,7 +44,7 @@ jobs:
           import hashlib,json,os,subprocess,time
           from pathlib import Path
           project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
-          assert cfg['source_git_blob']=='bbd7ac33f584d1785fe7d284a6d4ff5848f6229c'
+          assert cfg['source_git_blob']=='055dffb6622bfbac3ef5d22d5cb4455e21c1d9fb'
           for path,sha in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
               dest=project/path;dest.parent.mkdir(parents=True,exist_ok=True)
               for delay in (0,2,5,11,23):
