@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2074：任意原K的裸三次角色整性窗**：[R2074](results/R2074-integrality-windows-for-the-bare-cubic-character-over-every-original-cartan-field.md)。非立方且三进立方的原J、真实裸θ：两取向θ与θ(ε_K∘Norm)的F=max(f,f′)≤p^{3/4−ε}迫整；仅偶型即给全部p、任意K且无D限制的f≤p^{2/3−ε}迫整。奇型在HK真实下降为A_g^{ε_K}(H)的θ部分；同q八个Möbius交换子迫单parity支撑≥c p^{1/3}。接R2070整数D_K^{3/4}f≥p^{1−o}，全有理fD_K≥p^{3/4−o}；未全排大D或大导子。
+
 - **R2073：圆分底上完整六塔不交及大塔联合独立**：[R2073](results/R2073-cyclotomic-disjointness-of-small-and-large-towers-and-joint-large-prime-independence.md)。全部非CM E、全部足够大p、任意原分母，A=Qab上A(E[6∞])∩A(E[p∞])=A；对任意有限大素集合T，大素完整塔在A上给全直积，阈值不依|T|。实际2进最大阿贝尔域与C₃固定行列式纤维消余配对，R1947/R1318/R1332/R2055关末二次；大塔的≥5纯惯性、任意支撑三角、互反律二部分逐项付，pro-Sylow再付深核。不是仅两两不交，亦不排单个孤立异常p。
 
 - **R2072：整个Brau–Jones六级有理族的绝对界**：[R2072](results/R2072-an-absolute-exceptional-prime-bound-on-the-brau-jones-level-six-family.md)。所有t∈Q、非CM原j=2¹⁰3³t³(1−4t³)、所有二次扭及有理分母，大p均满GL₂。新支K=k₂=M且H₂=H_J，原p旋转自由；实际小S₃对角群的两PS奇偶真线、原6p尖全α消槽先迫整，每型k≳p^{1/5}/logp份−11秩零谱的短整算子给h≪p^{9/5}log²p，接原CM p²下界。其它K由二号M的原符号估计排。并得大p若k₂=M则K=M，且H₂,H_J,H_R在M上三线独立，合域degree54；此必要结构不排图外首p。

@@ -89,3 +89,16 @@ R2072首CAS04:54:10 UTC（候选0a21285bfabbdd587039c6aacaf65912267d4e8f）未�
 R2072最终77b6cc38323369ed3f0147b29da10124164e8a42已逐字回读（blob b8417db237ce2622b4e4b3fb0190aa78614b2b6b）。私QUEUE于04:52:35实际pull头728a725394725ef86530fc809cb6f38c8c96e296再读保持本会话进行中。为守HANDOFF限额逐字归档至R2072。
 
 R2073首CAS05:04:47 UTC（候选13c9bf690d4e664bb0c57db0895c6f7117cfb804）未落；global立即实pull尝试HTTP502未运行，随后既有只读双库run47753790846/job146412436691实pull已成功且完整日志根审：公05:06:06 UTC HEAD efeeaf284ec2a5769863d15c402d1c02fb68e9ee，私05:06:11 UTC HEAD 9747f220db70f769673b9126c4779e2ce57be4fa。三README blobs不变。
+
+
+## 2026-12-07 — R2074：实际二次下降和同一剩余域的单奇偶秩
+
+- **R2074：任意原K的裸三次角色整性窗**：[R2074](results/R2074-integrality-windows-for-the-bare-cubic-character-over-every-original-cartan-field.md)。非立方且三进立方的原J、真实裸θ：两取向θ与θ(ε_K∘Norm)的F=max(f,f′)≤p^{3/4−ε}迫整；仅偶型即给全部p、任意K且无D限制的f≤p^{2/3−ε}迫整。奇型在HK真实下降为A_g^{ε_K}(H)的θ部分；同q八个Möbius交换子迫单parity支撑≥c p^{1/3}。接R2070整数D_K^{3/4}f≥p^{1−o}，全有理fD_K≥p^{3/4−o}；未全排大D或大导子。
+
+冻结c96e58499b83be1259a23240ac4dc19070359db3、blob5d1841c06b99108948f68bba20928ecf024c3445已全文根审，height独核。root逐式核Gauss恒等式含平凡α、反射两特征空间、Φ与J₁ΦJ_d的秩差、八个L_vU_u/U_uL_v在±轨道上互异及稀疏行的秩下界；两个三次乘积的同相位严格相消。全部q>p+1在同一个代数闭剩余域，未以复谱范数代模q论证。奇型真实χ_-保3均匀子号及split p类权，CM母的Nek B(a)使用扭后CM角色。旧DH同余拆分不再独立计覆盖。
+
+R2073成功推送373d055da89a84b4e595b47400159cde5b5cf714（update_ref success=true）；05:19按该提交回读遇API403限流，转实际git核验，不将失败回读写成已验证。global05:20:15 UTC实际pull至bff1b7937db17f8fc83c776900257ca3195370a9，两README不变；root正恢复独立稀疏本并实际双库pull。
+
+
+R2074的CLI初提交f406f79c及重放68fd257286117bb9d063e8c77fd63ee0b77276f6均因主线并发被拒，未发表。root实际公pull于05:35:41 UTC读ac5fdefc51360542c89a56f10421ab08e3caf478，05:39:44再次实际rebase成功至本地68fd2572，两README不变；第二次push后环境offline。私pull退出137（merge signal9），未计成功。随即恢复既有只读双库run47758374113/job146426842829，完整logs根审：公05:43:20 UTC实际pull HEAD67ec1c576494f68765cab98aa591cecf11073104；私05:48:46 UTC实际pull HEAD9480db08bd0ce6f0de8cea29583da4094f8cef95，三README blobs均不变。下一实pull公不晚于06:43、私不晚于06:48 UTC。
+R2073正文于05:35通过实际git show逐字核验，blob f17c4304be35c763e86b6f17ff4c14bca9caf951；API限流后的失败回读现已补齐。
