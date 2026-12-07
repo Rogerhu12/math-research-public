@@ -1,0 +1,8 @@
+{
+  "source_commit": "ad40fa3dedf2da5f365c1d2bf50f000074d6b688",
+  "retained_current_manifest": "results/runs/47730851445/extension-1-read-H060-H080-fixed-free-and-H040-soft-synchronous-actual-windows/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199946298,
+  "registry_sha256": "2c3fc308c6b53ac25a301a27c0294492e101a2cf2f802dfe4a9edfd1ce6855dc"
+}
