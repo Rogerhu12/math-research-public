@@ -1,0 +1,14 @@
+{
+  "parent_run": 47750499099,
+  "pair_query": {
+    "commit_sha": "0ea4d89751c238203d430c6168c1b3ef95340718",
+    "content_sha": "d52aaf25ae34a58402f98bb73a23b2589976987b"
+  },
+  "sector_source": {
+    "commit_sha": "a798ece3934ae88c664ad4446be4f0e879d3c01b",
+    "content_sha": "3167f7d7a79deea4ee3effcad7e2642ed56b749e"
+  },
+  "sectors": 8,
+  "radial_integration": false,
+  "angular_integration": false
+}
