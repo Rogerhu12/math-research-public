@@ -9,3 +9,5 @@
 2026-12-07 18:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1270：登记97bb两完整证明，保原E37³第二槽、完整74数组/平滑及不等输入joint transfer；阿贝尔二次下降与精确Weil形式因子均已证，无穷非零仍开。18:43:01 UTC本地真partial clone/pull至53624f22，两README相对d58d9178差异空；.git67MB/topic80MB，私QUEUE仍本会话进行中。归档H至R1269并记录环境恢复，接续原BKO杯积与Honda全周期。
 
 2026-12-07 19:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜两原global elliptic-unit系统的整group-ring cup及fixed quadratic Bockstein全文保存；原二阶非零 iff此global C2非零，原比例仍开。根补E8严格Tate/Mellin证书L′>2/35，原usual控制链接R1231/R1249。18:55 native再断、18:58恢复，workspace保留/tmp丢失，待稿均补存workspace与store；继续原Massey及全窗口。
+
+2026-12-07 19:08 UTC 更正 55df1bac。由 $R_n=[\tau^n]A m$ 直接换元，全留数分子为 $mA^n(AB'-A'B)$。原稿少计一个 $A$；负权极限仅给此前已证的一重根，撤回二重根及其额外同余。修正后的负整权角投影保留，526acab5 的中央值平方恒等独立。

@@ -45,6 +45,8 @@ lit正在原BKO全局二阶杯积、Gaussian rank1/rank2两原unit的有向边�
 
 **2026-12-07 18:43:01 UTC** 本地终端恢复后的真partial clone/sparse checkout/pull完成，actual HEAD **53624f22f4d0411e090f642401d339949c01f754**。与已读d58d917895bcadf8a8c4fe73bf9c9f3f4671eff6相比根/topic README diff均空，blob仍b9484a59/b886e004；blob:none，.git67MB/topic80MB，clean。下次实际pull≤19:30 UTC（硬上限19:43）。私QUEUE18:41–18:42 UTC复核仍本会话“进行中”。18:35环境重建使临时store丢失，已发表证明安全，待稿从对话保全到本地；现在优先终端git，令牌只在命令行且不入文件/提交。每结论即推；非快进立即pull --rebase并核两README差异再推，不force。
 
-补充实际同步：2026-12-07 19:06:24 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **01358c6b6cd9d36e0ad4f7b875fa09a440b22541**，相对e6f4a337两README diff空。非快进时立即rebase重试。
+补充实际同步：2026-12-07 19:11:20 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **7c91bb971eb6d17691eea380e93976217a2eed82**，相对d8838968两README diff空。非快进时立即rebase重试。
 
-新已证笔记：`notes/2026-12-07-the-two-original-signed-elliptic-units-and-a-fixed-quadratic-bockstein.md` 给E8/E37³两原系统C_n整相容（无1/p），[t²]inv C=b(1)L8(1)[t²]LE；bunit且L8(1)非零。根补E8严格Mellin证书L′>2/35。固定ε=43+5√74的cyc/ac Bockstein恰一非零，但原C2比例未证。18:55 native断连、18:58恢复，workspace保留/tmp清除；audit两新稿已CAS推526acab/55df1bac。
+新已证笔记：`notes/2026-12-07-the-two-original-signed-elliptic-units-and-a-fixed-quadratic-bockstein.md` 给E8/E37³两原系统C_n整相容（无1/p），[t²]inv C=b(1)L8(1)[t²]LE；bunit且L8(1)非零。根补E8严格Mellin证书L′>2/35。固定ε=43+5√74的cyc/ac Bockstein恰一非零，但原C2比例未证。18:55 native断连、18:58恢复，workspace保留/tmp清除；audit平方公式526acab已推；55df1原二重零结论因完整留数漏A而撤回，见该note显著勘误。
+
+**必须保留的更正（19:11 UTC）**：完整R_n=[τ^n]A m的留数是Res m A^n K/B^(n+1)，不是A^(n−1)。55df1双根及依赖它的P(−1)/P′(−1)推论撤回。修正极限只重证全local b(α)=0；526acab完整RVY/Fricke平方与此前R1269/1270不受影响。更正提交9743fcb1（随后更新同步记录再推）。

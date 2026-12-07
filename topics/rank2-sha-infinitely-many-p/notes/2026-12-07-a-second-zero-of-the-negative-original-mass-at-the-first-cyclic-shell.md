@@ -1,14 +1,10 @@
-# A second zero of the negative original mass at the first cyclic shell
+# The corrected full negative-weight residue and its reciprocal angular trace
 
 Use the [full Honda periods and first-shell root](2026-12-07-the-honda-period-rows-and-an-exact-first-shell-root-of-the-original-normal-mass.md) and the [single unary theta coefficient of each central row](2026-12-07-the-two-original-minus-seven-central-period-rows-as-single-unary-theta-coefficients.md). Take any sufficiently large good inert prime $p$. At every place of the fixed auxiliary field, the Fricke identity in the latter note gives the exact parity used below. Put $\varpi=-p$, $d=p+1$ and use the genuine complete mass of $E_{-506}$ in its Honda frame. Set
 $$
  b(X)=\sum_{j\ge0}m_{(j+1)d-1}X^j.
 $$
-Write $\alpha$ for the common $d$th power of the first-shell target parameter. Then
-$$
-                  b\in(X-\alpha)^2\mathcal O[[X]].                  \tag{1}
-$$
-The first factor is true for every local Coleman unit over the physical unramified quadratic field. The second uses the negative twist's *global* characteristic-zero special value identity, including arbitrarily high odd weights. There is no assumption on its primary group in (1).
+Write $\alpha$ for the common $d$th power of the first-shell target parameter. The exact local shell identity gives $b(\alpha)=0$. This note proves a global angular trace identity in (6). The former claim of a second root in revision 55df1bac was erroneous: the Jacobian gives $A^n$ in the full residue, and the extra factor is essential. No second root is proved here. The filename is retained so that links to the correction remain valid.
 
 ## An exact residue at unrestricted positive weights
 
@@ -22,16 +18,16 @@ All four functions $\mathcal A,\mathcal B,\mathcal K,L$ converge on a disk of ra
 
 For integer $a\ge1$, put $n=ad-1$. The full period identity, before any finite-degree truncation, is
 $$
- \mathcal R_n=\operatorname{Res}_{u=0}m(u)A(u)^{n-1}
+ \mathcal R_n=\operatorname{Res}_{u=0}m(u)A(u)^n
                    K(u)B(u)^{-n-1}\,du.
 $$
-Apply the exponent support modulo $d$. Only the terms $u^{d-1}b(u^d)$ of the original mass occur. Ordinary power-series coefficient extraction, with no residue Jacobian after selecting that class, gives
+Indeed $d\tau=K\,du/A^2$ and the numerator $A m$ supplies the other factor of $A$. Apply the exponent support modulo $d$. Only the terms $u^{d-1}b(u^d)$ of the original mass occur. Ordinary power-series coefficient extraction, with no residue Jacobian after selecting that class, gives
 $$
  \varpi^{a-1}\mathcal R_n=[X^{a-1}](1-X/\beta)^n H_a(X),\qquad
- H_a(X)=\frac{b(\varpi X)}{\mathcal A(X)}\mathcal K(X)
+ H_a(X)=b(\varpi X)\mathcal K(X)
                        L(X)^n\mathcal B(X)^{-n-1}.                   \tag{2}
 $$
-The apparent pole of $b(\varpi X)/\mathcal A(X)$ at $\beta$ is removable by the actual full local first-shell trace. Since $b$ is bounded, $b(\varpi X)$ is also overconvergent. The quotient is overconvergent after shrinking the same radius: divide by $1-X/\beta$ using the convergent-tail formula and then multiply by $L^{-1}$.
+Since $b$ is integral, the rescaled $b(\varpi X)$ converges on every disk of radius less than $p$ in $X$; choose the common radius smaller than $p$.
 
 ## Even valuations and a limit of actual central rows
 
@@ -43,7 +39,7 @@ $$
 $$
 For $a=p^h$ the numerator and denominator have identical valuations, since $v(a-i)=v(pa+i)=v(i)$ for $1\le i<a$. For each fixed $j$ the quotient tends to $(-1)^j$ as $h\to\infty$. On a disk of radius $R>1$ as chosen above, $H_a$ is uniformly bounded and converges to
 $$
- H_0(X)=\frac{b(\varpi X)}{\mathcal A(X)}\mathcal K(X)L(X)^{-1}.
+ H_0(X)=b(\varpi X)\mathcal K(X)L(X)^{-1}.
 $$
 Indeed $n=dp^h-1\to-1$ in $\mathbf Z_p$, and $L,\mathcal B$ are $1$ plus strictly smaller terms in this disk's Gauss norm. The coefficients in (3) are bounded by a constant times $R^{-j}$. Termwise convergence with this uniform tail proves
 $$
@@ -59,10 +55,7 @@ Consequently
 $$
           v_p(n!\mathcal R_n)\equiv v_p(S_a)+1+v_p(a)\pmod2          \tag{5}
 $$
-whenever the row is nonzero. If $H_0(\beta)\ne0$, (4) implies that all sufficiently late $S_{p^h}$ are nonzero with the same valuation. Formula (5) then has alternating parity, a contradiction. Hence $H_0(\beta)=0$. The factors $\mathcal K,L$ are nonzero at $\beta$, and $\mathcal A$ has a simple zero there. Thus $b'(\alpha)=0$. Applying bounded integral division by $X-\alpha$ a second time proves (1).
-
-For example, put $\widetilde b(X)=b(X)/(X-\alpha)$. On the global negative source its constant coefficient $-m_p/\alpha$ equals $-\alpha [X^0](b/(X-\alpha)^2)$, so $m_p$ is divisible by $p^2$. Formula (1) is an identity for the complete coefficients, not a second local finite-Kummer annihilation statement for arbitrary units. It does not yield an infinite supply of small nonzero native rows.
-
+whenever the row is nonzero. If $H_0(\beta)\ne0$, (4) implies that all sufficiently late $S_{p^h}$ are nonzero with the same valuation. Formula (5) then has alternating parity, a contradiction. Hence $H_0(\beta)=0$. Now $H_0(\beta)=b(\alpha)\mathcal K(\beta)L(\beta)^{-1}$, so this recovers the known first root. The residue contains no division of $b$ by the vanishing linear factor.
 
 ## Limits at negative integral weights and their exact scope
 
@@ -93,4 +86,4 @@ $$
  [\eta^N]H_0(\beta+t(\eta))
                   \frac{\eta\,t'(\eta)}{t(\eta)}.
 $$
-The right-hand coefficient vanishes for $N=0,d,2d,\ldots$. The assertion for $N=0$ is the double root and those for $N=md>0$ follow from (6). This says that the average of this analytic germ under $\eta\mapsto\zeta\eta$, $\zeta\in\mu_d$, is identically zero. A nonconstant term of degree prime to $d$ is invisible to this average. In particular this argument does not imply that $b$ vanishes identically or that the root at $\alpha$ has order greater than two.
+The right-hand coefficient vanishes for $N=0,d,2d,\ldots$. The assertion for $N=0$ is the known first root and those for $N=md>0$ follow from (6). This says that the average of this analytic germ under $\eta\mapsto\zeta\eta$, $\zeta\in\mu_d$, is identically zero. A nonconstant term of degree prime to $d$ is invisible to this average. In particular this argument does not imply that $b$ vanishes identically or that the root at $\alpha$ has order greater than one.
