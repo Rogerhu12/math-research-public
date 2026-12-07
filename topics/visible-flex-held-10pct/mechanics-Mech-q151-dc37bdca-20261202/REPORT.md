@@ -569,7 +569,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 | .6 mm固定/自由80° | 4197 | G5/8192为2.0013935×10⁻⁵，略超门 | 每指8.33378 N，上矩+.1290033 N·m。各面空间差见原表。 [试步游标](results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/output/actual_H060_fixed_free80_4197_field_and_8192_trial_cursors.json) |
 | .8 mm固定/自由50° | 1869 | 正权8阶4.02615248×10⁻⁴未驻 | 512/1024互代未驻。已受3步，每指约13.0630 N、合矩+.406939744 N·m。 [场与游标][q151-9] |
 | .8 mm软/自由270° | 3023 | G5/4096、G3/4096过（2.499×10⁻⁶、2.363×10⁻⁶），G5/2048未过（3.932×10⁻⁵） | 每指9.64950/9.64944 N、幅比.089433，主量源差≤.004093%。经/角面网、3017→3023两面空间差过。同场8192角源与邻角待核。 [源与面网](results/runs/47806577248/extension-1-read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks/output/actual_3023_soft_free270_terminal_material_rules_and_face_grids.json) |
-| .8 mm软/同步90° | — | 4.45578419×10⁻⁵未驻 | 已受14步，每指9.98132231/9.98132219 N，幅比.110764895。手力/幅比空间差过，两表面未过，暂无新面峰。 [场与游标][q151-9] |
+| .8 mm软/同步90° | 646（644壳＋两簧） | 四材料规则均过，最大1.50102132×10⁻⁵ | 16步末场每指9.98132206/9.98132233 N，幅比.110764885；外压/内拉1.250979%/1.167613%。44源量、34面网量均过2%，近零矩按绝差。旧639→651中/外/内峰空间超差仍在，待新空间实比。[同场四源与三面网](results/source_receipts/H080_soft_sync90_four_material_rules_and_three_face_grids_after_16_corrections_4f20805d.json) |
 | .8 mm固定/同步返310° | 3599 | 4096源2.79013×10⁻⁴未驻 | 3596→3599三面空间差过，沿原完整梯度校正。 |
 
 .4 mm软指同步去110/115°的合矩为−.054292818/−.056337644 N·m，每指2.217572/2.156104 N。115°幅比1.142001、偏相31.0979°。120°矩回落至−.055406032 N·m，确认115°局部负峰。65°正峰+.056337667 N·m控制已测绝对峰。 [实场配准](results/runs/47707167941/extension-1-read-H040-soft-sync-actual-110-and-115-after-measured-105/output/H040_soft_sync_signed_path.json)

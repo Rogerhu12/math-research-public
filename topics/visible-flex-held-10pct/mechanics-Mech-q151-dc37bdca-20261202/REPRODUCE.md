@@ -273,23 +273,13 @@ node scripts/receive_a60_M11_released_signed_barrier_and_separated_checks_4f2080
 
 ## 341. 读取90° M17续鞍与同厚有符号能垒
 
-执行入口及不可变请求：`scripts/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.py`（12303 B，SHA-256 `9feb03c417ad1fa3699fe859f790f02fc6e859a8ca172ce640e4c83bb7993764`）与 `parameters/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.json`（1470 B，SHA-256 `d19e402bcecca8bd29d53b00f575b07a942b7bd82396c069fae943d07fd63022`）。官方原计算run47751453902、job146405063747，源提交`0d5b100bb756e75ee2ceba7781a59637b6a7fd8f`；归档七字段见参数。读取器校验原入场155/328块身份，报告末场实际完成数；不以入场数充当进展。
+固定原文 44602 B，SHA-256 `c38f14fcb06bf50c42d7df8846c059389e5558a0a04fc02e3af9112e308dc3cb`。[完整原文](https://github.com/Rogerhu12/math-research-public/blob/352a2e3a7cccc236d611d800009634bd5ae25dbd/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)
 
-```sh
-python scripts/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.py --request parameters/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.json --request-sha d19e402bcecca8bd29d53b00f575b07a942b7bd82396c069fae943d07fd63022 --grid-dir /tmp/q151-grid-341 --out /tmp/q151-read-341
-```
-
-输出`a90_M17_actual_resumed_saddle_and_same_thickness_signed_barrier.json`。仅当原两端受理时列各源的鞍减井三能和相邻空间差；否则输出真实停止记录与游标。中间数组不提交。
+原文 L274–283 · `77b79e477fcf8003c4ec252fa0e2979992ca43cc4a8264c1679cafa50585257f`
 
 ## 342. 读取30° M15共母及已存幅值导数
 
-脚本`read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.py`为15943 B／SHA-256 `e33ed9410ddc0fc6d9a599ed5b9ee0b71dfe33d977cbf89c6580cdd2e3e5b9b4`，参数为1226 B／`dc34662919fb1e6a8dc144fbcdea7b0970e6366a15fbf80e5cb0f8c836b5c6f4`。原运行47765862921／job146450828055，源提交`08db5b6bd8442938f697085074155318714608de`，官方归档七字段在参数中。
-
-```sh
-python scripts/read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.py --request parameters/read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.json --request-sha dc34662919fb1e6a8dc144fbcdea7b0970e6366a15fbf80e5cb0f8c836b5c6f4 --grid-dir /tmp/q151-grid-342 --out /tmp/q151-read-342
-```
-
-输出`actual_a30_K81_M15_common_negative_section_and_material_sources.json`。读取全部已存源状态、原H0/D/L和幅值导数身份；只有原G3/G5均完整、固定幅截面正定、反力区间全负且导数确属该终场时，才提供`ready_for_two_roles`。未通过则保留实际游标与停止记录，不能以计算步骤success替代这一字段。
+原文 L284–293 · `750136e44a2c297d9a65a89d06a8a552240b08683545be7842490af2d51ae16a`
 
 ## 343. 同厚90° M17第三截面从108块恢复
 
@@ -303,13 +293,7 @@ python scripts/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_bl
 
 ## 344. 读取0.6 mm固定指距／下极自由80°的实际材料搜索
 
-脚本`read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py`（13954 B，SHA-256 `9cd009878143b31244bba3f6a7d145132a39302d73be41d0210156ec590ba650`），参数1362 B／`9fff3ed97a73d45abb83aa4e4cdc365c2af5243b6876ef749387330131f1e9e4`。原327源提交`e18456954de259418289d8a5b3ab90c8ab1be022`，正式档ID16047447921；run、job、字节和整档签名在参数。
-
-```sh
-python scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py --plan parameters/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.json --plan-sha256 9fff3ed97a73d45abb83aa4e4cdc365c2af5243b6876ef749387330131f1e9e4 --grid-dir /tmp/q151-grid-344 --out /tmp/q151-read-344
-```
-
-输出`actual_H060_fixed_free80_8192_searches_and_material_cursors_after_the_half_step.json`。原保留组与新方向各自核实x、d、4203坐标／4197允许方向及完整源；每个父场的实差能决策另存小JSON。通过一条Armijo候选不等于已写入接受指针，两者分别核查。缺失末场时保留原停止记录，不代填收敛读数。
+原文 L304–313 · `6c9cd71be4cf8c92d16f5c0dc6c1af539104afdc2e90e82bfb3852f6e2d85dbe`
 
 ## 345：30°同厚M15井、鞍两支
 
@@ -317,7 +301,7 @@ python scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_
 
 ## 346：125°实际归档读取
 
-脚本 `scripts/read_H060_fixed_free_125_and_its_three_measured_predecessor_source_comparisons_4f20805d.py`（10532字节；SHA-256 `bee209416d2f4718e3373f2e37c5efb053f96e44d28e7ba728047b907d1e3703`），参数 `parameters/read_H060_fixed_free_125_and_its_three_measured_predecessor_source_comparisons_4f20805d.json`（SHA-256 `063efaa10572b82c8c5954fd806db2e2bc9ae2f8c33541236b754df363186331`），作业登记保存完整命令行。绑定334原run47768057529、job146457800114、源码0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25与官方归档16049265720；核对原120°父场及完整记录后，输出 `actual_H060_fixed_free_125_after_the_measured_120.json`。其中 `actual_125`、`accepted_count`、三项有符号 `torque_window` 和每套材料／面网比较取归档原值；未受理或未完成的部分保持空值与实际游标。此读取新增积分、平衡数均为零。
+原文 L318–321 · `cc49b3a09ee4e6c4fd7a8fc3712ab7a0c33d648f6f149bb817f16bd15a29d42a`
 
 ## 347：复用原8192校正入口与实际部分积分
 
@@ -325,48 +309,23 @@ python scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_
 
 ## 348：返105°方向与材料实场读取
 
-脚本 `scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py`（11945字节；SHA-256 `07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6`），参数 `parameters/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.json`（SHA-256 `63b99fc744932e173145f73d0aeba3672f471baeb04ed0cf85b80ce392e8e712`）及对应job保留命令行。原物理run47758404375／job146426988315、源67ec1c576494f68765cab98aa591cecf11073104、归档16050431000。读取原 `return105_material_restart.json` 与 `return105_direction_history/`，逐核x/d、650向量、算子A/W/H0及同场材料梯度和能量；未复现的旧方向不挪用旧试场积分。输出 `actual_H040_return105_650_material_fields_and_directions_after_the_measured_restart.json`；方向表过30000字节时按实迭代另存小JSON，汇总保留名称与SHA。读取不新增计算。
+原文 L326–329 · `3db9dd14739a6d18a612ba1e26ebe5419d2aacafe185c61c99090e1021b1f0c8`
 
 ## 349：由固定原件生成604控制表
 
-纯接收脚本 `scripts/receive_sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.mjs`（10596字节；SHA-256 `24d889ddf59bab3c7046d244399f70cbd51c89c8e64fac9a7f8147f0352a6c4f`）；参数 `parameters/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json`（2548字节；SHA-256 `681f3d7114efb005221c986688bf5265ddf40a6ba7dca49198ae64b3882a2f2f`）。在本工程目录运行 `node scripts/receive_sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.mjs .`。参数逐件登记599、600、603底表和346原件的提交、字节及SHA；当前路径不存在或正文不同，则从指定提交的 `git show <commit>:./<path>` 恢复，已归档run.json也可复现。输出 `results/source_receipts/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json`（9343字节；SHA-256 `f1344bd5481d78b5f11e750df8db3a9af61ee5d415b1cb9ecfa7520e71da7295`），不作新积分或平衡；逐量重算新增控制、五项载荷并列、源／面差与三个有符号力矩。原件索引与旧失败记录继续保留。
+原文 L330–333 · `1fafb7f7b8d86b0b6c54b134789dd43a40f17e82b8514511bcb982a1f5412279`
 
 ### 350：四个材料校正归档的纯读取
 
-原归档来自 `47761076997`，生产提交 `161821ab016716c0d39bf07c9e90d2866c8c5e53`。参数逐个登记官方 ZIP 的 id、字节数和摘要；完整下载验签后读取已存数值。该入口不建立新平衡点或积分。重现：
-
-```sh
-python scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py \
-  --plan parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json \
-  --plan-sha256 bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1 \
-  --grid-dir /tmp/q151-350-grid --out /tmp/q151-350-out
-```
-
-输出四个 `actual_*_after_the_measured_searches.json`，按真实受理场、未完源、存储方向及实际势差分列。若某类记录较多，生成有独立语义的类别表并在总表列明摘要；不拆取原大文件来规避读取限制。
+原文 L334–346 · `d1afe6db2daa346b1861ddbc74297072c14a260554ebd4785ace0bcbd76ca53b`
 
 ### 351：两个实测表面峰的六分量曲率核对
 
-脚本 `contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py` 使用参数登记的338完整同场三源及原自然参考矩阵，不重算已接受的2447场。局部形函数的位置、宽度和主方向取原外压／内拉峰，不加逐点位移条件。
-
-```sh
-python scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py \
-  --plan parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json \
-  --plan-sha256 e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00 \
-  --cache /tmp/q151-cache --grid-dir /tmp/q151-351-grid --out /tmp/q151-351-out --minutes 270
-```
-
-输出 `actual_H040_soft_free270_surface_curvature_space_and_measured_material_sources.json`；试步、原始阵列和完整游标留在官方数值归档，仓库只发布小表及摘要。重启只恢复本场签名匹配的材料源与存储试步。
+原文 L347–359 · `e90cd04637a01fb5c1f305f753eb4896548dc76dd2f2f6ddcf8baff37854bb6f`
 
 ### 352：已完成270°材料源的原件恢复
 
-```sh
-python scripts/read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.py \
-  --plan parameters/read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.json \
-  --plan-sha256 5b5e3af2630cd685832082d1dbad861040065d87c89c2570223fcb26fd91ae56 \
-  --grid-dir /tmp/q151-352-grid --out /tmp/q151-352-out
-```
-
-入口验签340原ZIP及脚本／参数／作业，原件 `actual_3023_soft_free270_terminal_material_rules_and_face_grids.json` 小于100000 B时完整复制；原大小、SHA-256、归属及输出摘要另存 `original_340_terminal_material_document_source.json`。若原件超过普通读取上限，按完整材料源、面网、终场比较生成语义摘要。不计算新平衡点。
+原文 L360–370 · `9738510c906d6950e3a1fd71f0f61155178a78bfd0406022f4c3e404cc091f55`
 
 ### 353：返105°第三方向的真实材料尾部
 
@@ -388,7 +347,7 @@ python scripts/contact_H040_return105_positive_material_search_after_the_measure
 
 ### 357：恢复原数值库顺序后执行351原命令
 
-沿用351的参数和完整命令，脚本改用提交中SHA-256 `9c17032a03c7b100796205c9ddd9fef92f9156fd1e6f75c448fbe32946e21ba8` 的同名版本。先导入原物理模块，让其设置数值库native profile，再使用该父模块的NumPy实例。351原失败在六列积分之前，故此次无新六列积分块可续；338已经通过的位移场、三套完整材料积分和面网仍直接读取。原失败见运行47806390854及其 `failure_2453_surface_curvature_field.json`。
+原文 L389–392 · `dc13d05951725ef7e3efa12e742bcdd59db42ebc371a3faf42d94b7353d4ca44`
 
 ### 358：四个保存场按实际游标继续
 
@@ -403,11 +362,7 @@ H2入口SHA-256 `ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f
 
 ### 359：一次接收各物理档案的当前场
 
-`read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py`，SHA-256 `3d5c53893fc6f9c57c7641a77c7d687ef31261594c2e80997875e3ed3133831e`，先按各自实际run/job/source验证原ZIP，再沿350读者与355接收器生成小表和原生成文档的字节／SHA目录。参数模板SHA-256 `ccc2f1b2bfbc98c403ab70614e581be4f3deda2c4ebd0b8c1e2b0769018eb1f2` 已绑定五个实际job，`archive:null` 的案例跳过；填入真实官方归档后另存参数并按其SHA执行。当前没有为模板登记新作业。
-
-完整中间读件在临时目录生成，科学数据可由固定读者和所列物理ZIP重现；目录不会声称这些读件已存在于旧物理ZIP。后续场有可读受理链时逐项核355原前缀，缺步或分歧标读取不完整，无场则明确未核实。四／五表与目录的实际总量限90000 B；超出时保留来源与大小供逐案接收。原物理不重复求解。
-
-`archive_old_owned_run_manifests_4f20805d.py` 的索引编码更新为 `69f0c4436c12887948739471c80758170607169a4c55a87154fced4d8c3d7308`，仅取消专用恢复索引的JSON缩进。由原正常发布入口同时更新索引和源清单中本键的索引SHA，其余条目不变；1 MB索引和200 MB目录边界照旧。旧的逐字恢复记录继续按原commit/成员SHA读取。
+原文 L404–411 · `9f7cf22e46f410cb5f1834b96f37aaeedc2f809961b71319e7cea2e3f1cfcf80`
 
 ### 360：续用已完成的六曲率材料功与自然矩阵
 
@@ -422,3 +377,13 @@ H2入口SHA-256 `ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f
 ### 362：0.8 mm软指同步90°的原档小表
 
 按 `parameters/read_H080_soft_sync90_actual_material_field_and_comparisons_after_the_completed_search_4f20805d_job.json`（SHA-256 `96b2a4e1cfc850a7e125e9fae39296ffaa04d0aba9a50ded4e92c2513ae8bf56`）执行359直接读者，入口SHA-256 `3d5c53893fc6f9c57c7641a77c7d687ef31261594c2e80997875e3ed3133831e`。单案参数SHA-256 `44095ecf30983d0c710c7945c1638fffb7bc29b29c78741b64b2430cf124670a`，只含官方归档16061721463和已签355基准，固定实际run/job/source。输出 `current_H080_soft90_material_state_and_search.json` 与来源目录，原物理求解和积分均不再执行。
+
+## 第363批：重放90°软指同步末场的材料与面网比较
+
+从本目录运行：
+
+```sh
+python scripts/summarize_H080_soft_sync90_four_material_rules_and_three_face_grids_at_the_16th_correction_4f20805d.py --check
+```
+
+脚本7271 B／SHA-256 `acff0a3d4ade01e1cb6ad69ed48db6afc7125bd75bf682d314a809a3900b3d6d`，结果[results/source_receipts/H080_soft_sync90_four_material_rules_and_three_face_grids_after_16_corrections_4f20805d.json](results/source_receipts/H080_soft_sync90_four_material_rules_and_three_face_grids_after_16_corrections_4f20805d.json)为8219 B／`cbaf0d5e940a7866f6b08b25182ad463a4ff9947a7c8f17091bb3017a5961cd0`。三个固定输入为362实场与目录（提交22d54fd036653196b944a63032d234ddcefb5d3e）和355前14步（9d892ea6a7f5208911317c72b7e4d3195972a68c）；入口先核本地原SHA，不符则用git show读取指定提交，逐件字节／SHA见结果inputs。结果分材料、近零矩绝差和经／角面网；spatial_comparison为空、new_path_controls为0。根已从原JSON独立重放这些公式，终端未执行此命令。原358物理不重跑，362只读官方ZIP16061721463；原科学数组仍以官方档案与SHA保存。
