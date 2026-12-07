@@ -1,0 +1,20 @@
+{
+  "previous_runs": [
+    47750499099,
+    47752017576,
+    47753676127
+  ],
+  "new_geometry_source": {
+    "commit_sha": "d4d3114373c0162e9fe4aecde2e016831eaa9d70",
+    "content_sha": "3013f29cac2ea190994bfca1701f5bab453059f9"
+  },
+  "deltas": [
+    5e-9,
+    0.025
+  ],
+  "composite_time_phases": 9,
+  "flat_radial_max": 0.75,
+  "r": 0.375,
+  "reach_diameter_ceiling": 3.75,
+  "nonuniform_interpolation": "8192-site Fourier resampling with independent orthonormal frame audit"
+}
