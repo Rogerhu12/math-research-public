@@ -9075,6 +9075,14 @@
       "git_blob": "adeaef1344a858947a7fa06892f682ef7d3c94e3",
       "source_commit": "4d886f0885030320d6947b88edfdbd18015998a6",
       "producer_script": "contact_H040_fixed_free75_positive_material_sources_on_the_registered_numerical_dispatch_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47718558560/extension-1-H080-fixed-free50-positive-shoulder-sources-at-measured-1869-field/run.json",
+      "bytes": 2193,
+      "sha256": "799f3b07efa417ca174f6994a4770b69e13afa829cfaf52b07a9ce5540f4afe9",
+      "git_blob": "89f21762799e801018d61c266fa84db6fdac0de9",
+      "source_commit": "b40cb8035bd0b24882213a36e732bdf7f157c6ef",
+      "producer_script": "contact_H080_fixed_free50_positive_shoulder_sources_at_its_measured_1024_field_4f20805d.py"
     }
   ]
 }
