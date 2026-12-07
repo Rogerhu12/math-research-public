@@ -12,7 +12,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Evaluate both full-domain receiver certificates
-        run: node topics/visible-flex-new-mechanism/scripts/r940_certify_the_larger_quarter_phase_enneper_disk_its_two_flat_receivers_and_all_opposite_focal_balls.cjs > larger-receivers.json
+        run: |
+          if jq -e '.selected=="lower-polar-disk"' topics/visible-flex-new-mechanism/computations/r940-larger-enneper-receivers-20261207.json >/dev/null; then
+            node topics/visible-flex-new-mechanism/scripts/r940_certify_the_larger_quarter_phase_enneper_disk_its_two_flat_receivers_and_all_opposite_focal_balls.cjs --lower-pole > larger-receivers.json
+          else
+            node topics/visible-flex-new-mechanism/scripts/r940_certify_the_larger_quarter_phase_enneper_disk_its_two_flat_receivers_and_all_opposite_focal_balls.cjs > larger-receivers.json
+          fi
       - name: Record exact bounds
         run: cat larger-receivers.json
       - uses: actions/upload-artifact@v4
