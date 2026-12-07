@@ -24,5 +24,18 @@ function finiteChords(){
  }
  return {radius:'.000000029259',beta:['.69840719677','.70130638860'],minimumBeforeFirst:minBefore,first16:first,lessThanPointOneThrough4096:sparse,cumulative:result};
 }
-export {completeBound,finiteChords};
-if(process.argv[1]?.endsWith('R552-projected-finite-phase-postprocessor.mjs'))console.log(JSON.stringify({phase:completeBound(),chords:finiteChords()},null,2));
+function rectanglePhaseBounds() {
+ const xMax=I('6.317e-8'), yMax=I('4.803e-7'), yStrip=I('2.5e-8');
+ const common=add(I('.00014134'),I('.000464926'));
+ const variation=add(common,add(mul(I('23722.80136'),xMax),mul(I('1021.53421'),yMax)));
+ const edge=sub(sub(mul(I('10004.86008'),xMax),common),mul(I('1021.53421'),yStrip));
+ const pi=[I('3.14159265358979323846264338327950288')[0],I('3.14159265358979323846264338327950289')[1]];
+ function chordAt(j,initialDistance){
+  const a=div(mul(pi,sub(I(initialDistance),variation)),I(j));
+  const a3=mul(a,sq(a)),a5=mul(a3,sq(a)),a7=mul(a5,sq(a));
+  return scale(sub(add(sub(a,scale(a3,1,6)),scale(a5,1,120)),scale(a7,1,5040)),2*j);
+ }
+ return {variation:toFloat(variation)[1],trueB:[toFloat(sub(I('.69887212277'),variation))[0],toFloat(add(I('.70084146260'),variation))[1]],oppositeFaceMargin:toFloat(edge)[0],conditionalChordLow:toFloat(chordAt(1,'.10708'))[0],conditionalChordHigh:toFloat(chordAt(200,'.09746558'))[0]};
+}
+export {completeBound,finiteChords,rectanglePhaseBounds};
+if(process.argv[1]?.endsWith('R552-projected-finite-phase-postprocessor.mjs'))console.log(JSON.stringify({phase:completeBound(),chords:finiteChords(),rectangle:rectanglePhaseBounds()},null,2));
