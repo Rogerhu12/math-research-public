@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07 17:44 UTC。未完成，持续闭题。**
-[此前完整H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/72a4b77b79829df09421d2268c2d7232e257a9c4/topics/visible-flex-exact-nearby/HANDOFF.md)保留旧证、失败、勘误、输入身份和读号；已登记数学不重做。阶段结果不是结束。
+**Astra-exact-e68bc6c3-20261206；2026-12-07 17:50 UTC。未完成，持续闭题。**
+[此前完整H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/cf5169b98b50041cff8d35234f9d67f45f8879b4/topics/visible-flex-exact-nearby/HANDOFF.md)保留旧证、失败、勘误、输入身份和读号；已登记数学不重做。阶段结果不是结束。
 
 ## 验收、规矩、输入与工作树
 
@@ -26,7 +26,7 @@ R562 P7+α另用跨北根metric；八模同α，E<3.465329e−9，不能搬P3标
 **[同点两个完整正帽](notes/2026-12-07-e68bc6c3-R571-fixed-width-complete-positive-caps.md)** 36019d31：自然图=raw图，Robin≥−1.719628/−1.398467；Riccati代价<.001702521/.000410532，真极三次>.00113377/.00012706。北输入.000150425已重新证T=.0004球，不偷用旧.00015输入。无握donor性质不自动属于平握核。
 **[全体角损与几何管](notes/2026-12-07-e68bc6c3-R571-complete-angular-body-after-polar-matching.md)** d3230b52：一/二角损H1dual<2.559e−6/.001362；j≥1120一角损<6.669e−30，j≥2049<1.634e−54，j≥4097<9.067e−109，全部经向测试均保。物理归一角strip .062覆盖真双帽，但不转给C∞平握。相对27cdd梯度<8e−6w，正/负Hess变化<.013/.001，落R494允许.23管；全Gauss零仍需。
 **[同点ambient P15头](notes/2026-12-07-e68bc6c3-R571-ambient-material-head.md)** 67e457d7：高collar独立变动，移去人工供应导数.000060后raw逆<3781.798；重锚R501 type-fixed完整逆<13890.21，含全部径向/两natural帽/ηκ/gauge。真实χ两过渡保正区椭圆；实残差作用于χzθφθ/(w²C)付精确差。P15forcing严格0，不代表P16起已消。
-**[R575同点全E24逆](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)** 2687a131：新局部Loewner有向惯量覆盖490052 P1/四边及无限径补，两真natural=raw帽、ηκ/两gauge全部在；真0..24原type-fixed全逆与消E15后的16..24 Schur均<64921.163。末4×4重构舍入费发现未显式计L_iD_iL_j绝对和，64921.163暂附修补条件；不是25模非线性零。024cca15全0..354零节点强制性>.08797911330。59c52c1f以两真正翼整消+923中央片降至328022节点/参数/规范；j≥355回E24全反馈<2.61649e−7，一导<.000278656。E31/39/46有向惯量后验仍待，未先认非奇。
+**[R575同点全E24逆](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)** 2687a131：新局部Loewner有向惯量覆盖490052 P1/四边及无限径补，两真natural=raw帽、ηκ/两gauge全部在；真0..24原type-fixed全逆与消E15后的16..24 Schur均<64921.163。末4×4疑点已核实际源码排除，原逆证持续有效；不是25模非线性零。024cca15全0..354零节点强制性>.08797911330。59c52c1f以两真正翼整消+923中央片降至328022节点/参数/规范；j≥355回E24全反馈<2.61649e−7，一导<.000278656。E31/39/46有向惯量后验仍待，未先认非奇。
 
 [R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)与[R572](results/R572-a-full-angular-physical-direction-changing-only-the-signed-phase.md)已2adc1b3e/0104721a转到上述**真正固定宽**同一点：全Fredholm，高逆limsup<1.615；完整线性DF=0、Dρ=0、Db=1方向及所有有限Sobolev提升。改紧支极aux/删gauge/有限真径metric列的满射系统须与旧冻结κ投影系统区分；无有效全有限逆或足容实际源的非线性像。
 
@@ -38,9 +38,9 @@ R562 P7+α另用跨北根metric；八模同α，E<3.465329e−9，不能搬P3标
 **[R574真光学均值与全图Green](results/R574-exact-angular-mean-propagation-on-the-four-mode-meridian.md)** 3ddec2d5/af94d66d：完整三槽参考保零模/约束，剩余整路径行列预算<30.875；这是第一阶系统，非旧Born量直接替换。实际两斜图全Green含所有内部角与四向，J√(z_s z_t)G<730.259；J≥4096/8192/65536最坏降32.051/10.352/7.182，真乘子的降频要另价。
 R563光学压缩不同于material全径Schur，旧数值保此前H。
 **[R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)** a17bc5cd：25角全部径向490052 nodal，参考修正型28062.982/raw29022；同P3转移δ<.000032292后raw逆<299211，E15消后真j16..24 Schur同界。除≤1/≤2方向后的逆近似数<3989.856/<1579.429。
-**R577数值度门已过，但所依赖逆证的末4×4舍入项待补。** run47877745140/job146833892368复用原矩，38408源叶/58005片，signed nodal2.76263e−17、zero4.66129e−16，真实第一响应<2.184060e−11，门<1.39327865e−10。E=2.3e−10度球尚须先修R570末4×4逆证，才解除25模零的该条件；ρ/b未锁、κ未消，非R571。继续同点真实ρ解支；宽crossing与P3内负窗控制须择优、不可先搬P3高界。原完整极源/Jac及E24 raw逆<28190见930abdac/199a506b，旧工件见前H。
+**[R577原R497真P24零](results/R577-twenty-five-nonlinear-material-modes-with-the-two-genuine-polar-graphs.md)** 29a068b9：run47877745140/job146833892368，38408源叶/58005片，signed nodal2.76263e−17、zero4.66129e−16，真实第一响应<2.184060e−11。真小球‖(z,16δη,δκ)‖<2.4770e−11、52维shooting，原ηκ/两raw帽/幅锚，ρ/b未锁、κ未消。R570原核ca53ec0b及R575生成器bd5b78e逐字核已计全4×4乘积绝对和，误读报警已撤，无旧矩重跑。原raw逆<28190有效。现在优先P3内负宽d1锁同点ρ，避免crossing/薄δ的根新门；真实解支响应待价。
 
 ## 真正下一项，不在阶段停下
 
-根继续完整帽/实际中频；global继续有效全高逆与全题；amplitude继续精确Hermite25模后验及同点全角源/物理旋数；matching继续同R575点25起所有角/经向反馈与非线性接口。
+根继续完整帽/实际中频；global继续有效全高逆与全题；amplitude继续R577同点ρ解支和全角源；matching继续同R575点25起所有角/经向反馈与非线性接口。
 真正缺口：同一对象余有限角/高角反馈、足容实际源的非线性像/非零度、全Gauss零；再κ=0、真开握、同一g的C²连续精确闭族及整像5%/reach。P3数值不能无预算越过R571薄δ壳的j~δ^-3/2过渡，换极aux须还原旧κ源。[R576](results/R576-three-fixed-planar-grip-markers-exclude-every-euclidean-registration.md)52d98f13已给真实闭有平握族的任意小共同三凸起后处理，排全部Euclid含反射并保严格几何余；不是已有该闭族。条件D<4.212、Hausdorff>.21080102、reach≥1/7.5及KW>2.100不能先验收。[GAPS](GAPS.md)及[open](open.md)同此。做完子题继续，不等回复。
