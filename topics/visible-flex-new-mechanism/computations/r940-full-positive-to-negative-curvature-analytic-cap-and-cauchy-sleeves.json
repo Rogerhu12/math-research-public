@@ -1,0 +1,24 @@
+{
+  "source": "f1a8f1a73033a48a5d52407f1754d12c4c254337",
+  "hard_H": "1/16",
+  "hard_q": "27/500",
+  "width": ".006",
+  "profiles": [
+    "radial",
+    "axes",
+    "focused"
+  ],
+  "grids": [
+    96,
+    192,
+    384
+  ],
+  "phases": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "preserve": "complete actual physical six-jets and two principal forms on each successful prefix"
+}
