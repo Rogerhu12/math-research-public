@@ -91,8 +91,10 @@ def main(cfg,root,out):
     radial=FlatCollarRadialDensity(float(data["period"]),1.08,cfg["radial_coefficients"])
     G=W[:,1:3]@W[:,1:3].swapaxes(1,2);logG=np.linalg.slogdet(G)[1]
     sw=np.sqrt(weights/weights.sum());hard=hardmask[:,0,0]==0
-    original_straight=np.abs(np.asarray(data["world_six_global_rows"])[:,:,0,1]).ravel()<=cfg["transition_start"]-1e-10
-    straight=np.r_[original_straight,[False,False]]
+    rows,angles=np.asarray(data["world_six_global_rows"]).shape[:2]
+    middle=(rows-1)//2
+    straight_rows=abs(np.arange(rows)-middle)<len(data["upper_wall_y"])
+    straight=np.r_[np.repeat(straight_rows,angles),[False,False]]
     records=[];best=None
     for width in cfg["transition_widths"]:
         Q=cap_coordinate_six(data,L,cfg["transition_start"],float(width))
