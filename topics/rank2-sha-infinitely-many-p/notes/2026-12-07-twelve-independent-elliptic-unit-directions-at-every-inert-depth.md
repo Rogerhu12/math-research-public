@@ -36,3 +36,54 @@ Modulo $p$, after these invertible within-block factors, the assertion of indepe
 Under the infinite-primary hypothesis, equation (6) of the preceding note gives the global vanishing modulo $p^n$ for $k=1,2$. The case $k=0$ follows from $z_\infty\in t\mathscr S$ and $t\sum\gamma^i=0$. The formulas above are exactly the two Kummer coordinates for each derivative. Hence for the affected curve all six elements are $p^n$-th powers in $F$. If $V=\mathcal O_F^\times/\mu(F)$, the kernel of $C/p^n C\to V/p^n V$ injects into $(V/C)[p^n]$ by $p^n v\mapsto v\bmod C$, since $V$ is torsion-free. This proves the two remaining assertions. $\square$
 
 The group in assertion 2 is the stated quotient of units by elliptic units. Oukhaba's prime-to-$6$ ray class number formula, Theorem B, assumes a modulus coprime to $6$; $\mathfrak f$ contains primes over both $2$ and $3$. For a separate result in the $p$-tame first division field, De–Majumdar–Mondal determine $\dim\operatorname{Sel}_{p}(E_j/\mathbf Q)$ from the appropriate relative class-group character and the root number. Their result applies one $p$ at a time. [Oukhaba, Theorems A and B](https://doi.org/10.1023/A:1023667807218) [De–Majumdar–Mondal, Theorem B](https://doi.org/10.1016/j.jpaa.2026.108222)
+
+
+## Height of representatives in the same elliptic-unit lattice
+
+Let $k=2$ and fix one of the two coordinate rows $l$ on either curve. There is a number $c>0$, depending only on the fixed data and independent of $p,n$, such that
+$$
+              h(U_{j,2,l}\,\epsilon^{p^n})\ \ge\ c p^n
+              \qquad (\epsilon\in C).                               \tag{2}
+$$
+Heights are unchanged by the choice of roots of unity. The estimate also holds for the product of the two curves' rows with coefficients prime to $p$ on at least one, after applying the bounded $37$-inertia projection from the proof above to isolate such a row. In particular, within this fixed-field elliptic-unit lattice no power-saving upper bound in (2) is available from changes of representatives. Arbitrary powers of full units in $F$ or its abelian extensions remain admissible in the original Kummer criterion.
+
+Here is a proof with uniformity in the layer. Replace just the $p$-factor of $A$ by $1-s$ where $s$ belongs to the last $p$-adic inertia subgroup $1+p^n\mathcal O$ and has anticyclotomic index $p^{n-1}\bmod p^n$; the logarithm decomposition used for (9) in the preceding note supplies such an element. Write $A_1$ for the resulting product, whose sum of absolute coefficients is at most $32$. Every character surviving $A_1$ is now primitive of conductor exactly $\mathfrak m$: its restriction to that last subgroup is nontrivial, and its tame part at every prime of $\mathfrak f$ is ramified. It is nonreal as its order is divisible by $p$. Thus all smaller conducting fields are killed, including the smaller $p$-levels. Write $w$ for the true weight of $U_{j,2,l}$. For any $\epsilon\in C$ and $U=U_{j,2,l}\epsilon^{p^n}$ the proof with $B=25-\sigma_{(5)}$ gives
+$$
+   U^{A_1 B}=u^x\bmod\mu(F),\qquad
+   x\in A_1\mathbf Z[G],\qquad x\equiv A_1Bw \bmod p^n\mathbf Z[G].
+                                                                    \tag{3}
+$$
+
+Put $m_G=|G|$ and give coefficient vectors their unnormalized Euclidean norm. The right side in (3), as a function on $g\in G$ modulo $p^n$, is
+$$
+ p^{n-1}\lambda(\rho_j(g)\bmod p)(\pm i(g)+c_0)
+$$
+with $c_0\in\mathbf F_p$ and a nonzero $\mathbf F_p$-linear form $\lambda$ on $\mathbf F_{p^2}$. Indeed $\rho_j(s)=1\bmod p^n$, and shifting $i$ by $p^{n-1}$ in $\binom i2$ gives the stated linear polynomial after dividing the difference by $p^{n-1}$, also for $n=1$. All other factors act by units on the two tame coordinates. The pair $(i(g)\bmod p,\rho_j(g)\bmod p)$ ranges uniformly and independently over $\mathbf F_p\times\mathbf F_{p^2}^\times$ by wild surjectivity and tame Lubin–Tate inertia. For a proportion bounded below absolutely, the least absolute representative of the product modulo $p$ is at least $p/4$. Consequently
+$$
+                              \|x\|_2\gg p^n\sqrt{m_G}.               \tag{4}
+$$
+
+For completeness put $M=N\mathfrak m$. For the primitive nonreal ray characters surviving $A_1$ one has
+$$
+          \sum_{\chi} |L(1,\chi)|^{-2} \ll_K m_G.                    \tag{5}
+$$
+To prove this, put $d=(\log M)^{-2}$. For primitive nonreal ray characters the zero-free disk $|s-1|\le c_K/\log M$ follows, for instance, from the zero-free region for primitive Hecke characters of order at least three. On the smaller segment $[1,1+d]$ this gives $|\log|L(1+d,\chi)|-\log|L(1,\chi)||\ll_K1$ as follows. In the disk $|L(s,\chi)|\ll_K M^{O(1)}$. An elementary proof groups ideals by their principal generators over the Eisenstein lattice; each residue class modulo $\mathfrak m$ has its common area term in a disk of squared radius $X$, and discrepancy $O_K(1+\sqrt{X/M})$ by boundary squares. The common term cancels for a nontrivial character. Partial summation thus bounds the Dirichlet series throughout $\Re(s)\ge3/4$ near $1$ by $O_K(M)$. At the real point $1+c_K/(4\log M)$ the absolutely convergent inverse Euler product gives $|1/L|\le\zeta_K(1+c_K/(4\log M))\ll_K\log M$. Applying the interior gradient bound for positive harmonic functions to $C\log M-\log|L|$ in the zero-free disk now bounds the gradient on the smaller central disk by $O_K((\log M)^2)$. This proves the asserted comparison. [Zero-free region for Hecke characters of order at least three](https://www.sciencedirect.com/science/article/pii/S0022314X14002133)
+
+At $1+d$, orthogonality in the inverse Euler series and omission of the signs of the ideal Möbius function bound the mean of $|1/L|^2$ over all characters by the sum of the squares of the residue-class sums of $|\alpha|^{-2-2d}$ over nonzero coprime generators $\alpha$. Grouping unit-related classes introduces at most the fixed factor $6$. For a least absolute representative $\alpha_r$ in a class of the Eisenstein lattice modulo $\mathfrak m$, its sum is
+$$
+          \ll_K |\alpha_r|^{-2-2d}+(M d)^{-1}.
+$$
+The modulus lattice is a similar copy of the original one, scaled by $\sqrt M$. Grouping all remaining points by annuli of that width proves the bound (the bounded number in the first annulus is absorbed by the first term). Summing squares gives $O_K(1+(M d^2)^{-1})$, since $\sum_{\alpha\ne0}|\alpha|^{-4}$ converges. On the subset in (5) the ray and primitive Euler products coincide. Combining these arguments proves (5).
+
+Write $a(g)=\log|g(u)|$. On the support of $A_1$ the completed functional equation for an imaginary quadratic finite-order Hecke character gives $|L'(0,\chi)|=(\sqrt{|D_K|M}/(2\pi))|L(1,\bar\chi)|$. With Kato's factor of absolute value at least $24$ this gives
+$$
+              \sum_{\chi(A_1)\ne0}|\widehat a(\chi)|^{-2}\ll_K1,
+$$
+because $m_G\asymp_K M$ for these fixed prime supports. Let $b_U(g)=\log|g(U)|$. For this unit, $\|b_U\|_1=2m_Gh(U)$, by the product formula and the two conjugate choices over the unique complex place of $K$. By (3), Fourier inversion on the support of $A_1$, with the inverse-character convention on one factor if necessary, gives
+$$
+ \|x\|_2^2\le
+  \frac{\|A_1B\|_1^2\|b_U\|_1^2}{m_G}
+   \sum_{\chi(A_1)\ne0}|\widehat a(\chi)|^{-2}
+ \ll_K m_Gh(U)^2 .
+$$
+Now (4) gives (2). The grading by exact conductor used in this height estimate is distinct from the tame projection that preserved all $p^n$ digits in (1).
