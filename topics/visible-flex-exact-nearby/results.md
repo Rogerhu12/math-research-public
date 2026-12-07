@@ -82,3 +82,5 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 - R584后续65cffc2e：真实任意内点Green、两帽及北伴随使L65536/H2^42全高压缩逆<19.456、剩174928角幅；备选较小逆<4.119、剩363343。实际有限Schur仍待。
 
 - **R586 已证明**：[两不同Fourier截口的完整混帽](results/R586-complete-mixed-cap-blocks-with-two-different-fourier-cuts.md)。同一R580原两帽、真握及全部中转；正form/纯径全因式分解、moment和principal在√(HL)定价、angular两交叉项保留。双向H2^42↔L2^15/16/18全帽和<.906302767/.580850851/.346542854。22:44修正原§5漏计高阶：R578可至16阶，撤11/3逆向外推，直接取已存低截止证书并仅正向1/3；已知Q160径项原位替换，R585不受影响。
+
+- **R587 已证明**：[七个较低实际Fourier截口的完整物理两帽](results/R587-complete-physical-caps-at-seven-lower-fourier-cuts.md)。同R580原点、全部中转与真握；R578真实已存径向容器仅正向1/3，J32768/57344/65536双帽和<66.762839378/51.373845142/21.169163086。七点含四非dyadic，源核12blob及5182B精确短回执。
