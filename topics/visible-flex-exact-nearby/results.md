@@ -397,7 +397,7 @@
 
 - [R535. R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail](results/R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail.md)：完整单足真角复带和Hankel全高尾，以及全一阶同向gauge的双半权费用；反向和完整高次另计。
 
-## R536–R573 的实际范围与接续
+## R536–R575 的实际范围与接续
 
 首Newton符号统一按[中央修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)；旧R540试场、真R556四模点、真R562八模点与真R567/R568十六模点分别对待。
 
@@ -443,7 +443,7 @@
 
 - [R556](results/R556-the-prescribed-physical-rotation-at-a-nonlinear-four-mode-radial-zero.md)：同一点的四物质模式真全径向零与指定旋数α；尚非全角零。
 
-- [R557](results/R557-complete-cap-forms-at-the-prescribed-nonlinear-rotation.md)：同一R556真点的完整双帽Frobenius图，含全正form、全部有限Sturm及无限尾、真实变角与北adjoint。新[高导泄漏](notes/2026-12-07-e68bc6c3-R557-high-derivative-finite-leakage.md)给J2^18全南/北<.533650334/1.196102324，H2^50,L2^18两向全块<.008161631961/.019013219764；不转不同P15场。
+- [R557](results/R557-complete-cap-forms-at-the-prescribed-nonlinear-rotation.md)：同R556真P3的完整双帽图、全部内部角与Sturm尾。新[加权Langer及谱环](notes/2026-12-07-e68bc6c3-R557-weighted-langer-continuation.md)保全真势与未知远Robin，J65536全南/北<1.985426887/13.400462204；J131072<.951511501/2.090074901。H2^50,L65536双向全块<.015324260263/.074965654590；不移P15。
 
 - [R558](results/R558-the-complete-material-10-and-13-polar-pair-on-both-double-locks.md)：旧R540两场的完整10/13物质极帽配对；扩充有限压缩见其后续短证。
 
@@ -461,7 +461,7 @@
 
 - [R565](results/R565-sixteen-material-modes-at-both-projected-rotation-locks.md)：十六材料角的全部径向H¹、两真raw帽、参数与gauge的完整逆；两实际P3/P7锁点分别<2377.482/<5164.674，P15非线性零另付。
 
-- [R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)：同R556真场完整高角匹配逆，保所有内部频率/零模/双真帽/北adjoint。新[六带](notes/2026-12-07-e68bc6c3-R566-six-current-angular-bands.md)联合逆<13，留下j<65536及59839上段可能角阶；全部有限回接仍须。五带j<131072+30155为另一有效划分。
+- [R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)：同R556真P3完整高角匹配逆，保零模/所有中转/双真帽/北adjoint及真乘子低频漏。[七带](notes/2026-12-07-e68bc6c3-R566-seven-current-angular-bands.md)完整逆<12，留下j<32768与48142个上段可能角阶（总≤80910）；完整有限Schur仍待。
 
 - [R567](results/R567-sixteen-nonlinear-material-modes-and-the-prescribed-physical-rotation.md)：真十六材料角的所有径向方程、两完整原raw帽、双规范与指定α同点为零，E<1.681389e−9；原raw逆<2420.841，余全角方程另付。
 
@@ -470,10 +470,14 @@
 - [R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)：同P15双相位点完整Fredholm，高匹配逆limsup<1.615；已2adc1b3e用真正R571固定宽两帽/极三次/根germ重新核假设。无握donor控制分离有限余核，尚无有效全有限逆或足容实际残差的非线性像。
 
 
-- [R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)：同R556真P3的25角每角全部径向/双帽/参数/gauge原raw逆<299211；消E15后j16..24完整径向Schur同界。除≤1/≤2方向逆近似数<3989.856/<1579.429。新真实负Newton特定raw响应<1.7809342e−8，单位南/北mean raw<403.29375/556.13213；原场j>7真极弱源<9.304e−18/4.331e−21。尚非25模非线性零。
+- [R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)：同P3的25角全径向/帽/参数/gauge raw逆<299211，E15消后真9角径向Schur同界。原R497真负forcing特定raw响应<1.7809342e−8；新[完整极图](notes/2026-12-07-e68bc6c3-R570-verified-polar-meridian.md)给原场全Wiener weak源南/北<2.58916e−17/1.00116e−19、原raw逆<28190，并给完整raw极Jac距固定a*|D|<.000088310/.000016162。原场与P3/P15分别对待；非25模非线性零。
 
-- [R571](results/R571-sixteen-nonlinear-radial-equations-with-complete-polar-cauchy-matching.md)：明确正领e=2^-15上真P15全径向/α/b=.7共同零及两真帽全角Dirichlet、p、q匹配，位移<9.462e−13，含供应Jac逆<4900；两完整raw口源严格0，整余体H1dual<4.448e−9。同点完整正帽、极三次、全体角损/解析尾及R494几何管已付；[ambient头](notes/2026-12-07-e68bc6c3-R571-ambient-material-head.md) raw/R501 type-fixed逆<3781.798/<13890.21，j16起全部余角与非线性全零仍须。
+- [R571](results/R571-sixteen-nonlinear-radial-equations-with-complete-polar-cauchy-matching.md)：固定e=2^-15真P15全径向/α/b=.7及全角双帽C²共同匹配，含供应Jac逆<4900；两raw口源严格0，全余体H1dual<4.448e−9。同点完整正帽/极三次/角损尾/几何管已成，ambient P15 raw/R501逆<3781.798/<13890.21；同一点全E24逆现由R575完成，非线性j16起仍须。
 
 - [R572](results/R572-a-full-angular-physical-direction-changing-only-the-signed-phase.md)：未植握P3/P15完整线性物理系统有DF=0、Dρ=0、Db=1方向，真材料时全Sobolev提升及全部反馈已付；0104721a已转真正R571固定宽双锁同点，不等于全非线性相位叶。
 
 - [R573](results/R573-exponential-frequency-separation-for-the-complete-two-ended-wave.md)：同P3两真根间完整二向2×2中央波含slow/fast、零模和所有中转；j≥262144与k≤25/4096/8192/16384的整块<1.4e−53/8.4e−38/1.2e−27/3.1e−8。任意三速度切换共享实际QJ密度，只各付一次真实路径积分；双极帽另计。
+
+- [R574](results/R574-exact-angular-mean-propagation-on-the-four-mode-meridian.md)：同P3按真固定光学时角均定义完整三槽参考，保零模/约束，剩余整路径行列预算<30.875；真正则η clock全长<23.484。全四向真实光学斜图Green的J√(z_s z_t)最坏界730.259，J≥4096/8192/65536时32.051/10.352/7.182；实际乘子低漏另付，非旧Born量直接替换。
+
+- [R575](results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md)：同R571真正固定宽P15双锁/C²双帽点的全0..24材料角、每角全部经向、两真实natural=raw帽/参数/规范type-fixed逆<64921.163；新局部Loewner有向全节点惯量与无限径补排除了唯一标量例外。消E15后16..24真径向Schur逆同界；该点仍仅P15非线性零，25起反馈及全非线性另付。
