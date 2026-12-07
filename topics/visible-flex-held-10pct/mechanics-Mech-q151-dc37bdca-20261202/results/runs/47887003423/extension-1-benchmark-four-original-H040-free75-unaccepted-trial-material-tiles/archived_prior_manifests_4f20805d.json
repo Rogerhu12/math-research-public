@@ -1,0 +1,8 @@
+{
+  "source_commit": "817ff1532ef18677d98fa31f2712938d63b97d98",
+  "retained_current_manifest": "results/runs/47887003423/extension-1-benchmark-four-original-H040-free75-unaccepted-trial-material-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199971545,
+  "registry_sha256": "9ba33518f6fa234eb69a875bff6b9293a1fb76675882ca8ff5483db05e48dcb4"
+}
