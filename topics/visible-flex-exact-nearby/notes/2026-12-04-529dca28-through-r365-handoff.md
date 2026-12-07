@@ -1,34 +1,11 @@
-# 交接：可见振幅的精确闭等距族
+# Historical status archive
 
-会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 21:18 UTC（台北 2026-12-04）。
-**未达完成标准，正在研究。** 精确目标不变：连通闭材料面、一个固定度量、C² 连续的精确 C² 嵌入族；有内部的全时逐点固定握区 H、diam H≥.2D、未配准像集 held≥.05D、含反射 δE>0、全时 reach≥.03D。
+[Complete original archive](https://github.com/Rogerhu12/math-research-public/blob/a58bfeeb9d7aa80f7af28f4f80219e79fe9a5120/topics/visible-flex-exact-nearby/notes/2026-12-04-529dca28-through-r365-handoff.md)
 
-## 同步与规则
+This exact status snapshot remains available at the same path in the immutable commit above, including every original conclusion, failure and source reference. This file replaces only its duplicate contents; no proof source, mathematical result, unique input or pushed commit is removed.
 
-- 公开仓库部分克隆并实际 pull；根与本题 README 已读提交：`09163b34cf12f52ef78f13159939f6ed1c30c172`。根 blob b9484a599d60e395cafa7258690df32bca330fc2，本题 blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
-- 私库初次无深度限制的 blob:none 部分克隆 90 秒未完成；改为 depth64/blob:none、只检出 README/QUEUE 后实际 pull 成功。根 README blob f91824ac60d4bc6180e9920d249caacfde83f714，20:40 UTC 再次实际pull、差异为空，已核至 `bcabcfb36d95846ac926b2c4876f59b3b1a1e092`；QUEUE 认领仍在，原成功提交 `a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed`。
-- 每次 pull 检查规则差异，至少每小时同步。令牌只在临时 CLI 环境内存，不入文件。19:01–19:25私库同步遇signal9/陈旧锁与执行器502；中断中用只读接口核README未变、QUEUE认领在，继续证明。改tree:0、depth1、cone+sparse-index（索引1133B），导入上一README检查点并修promisor/陈旧锁后实际pull恢复；原工作无丢失。
-- 根新增全局子代理规则已执行；global_route、full_operator、existence_route 均 gpt-6.2-astra/ultra。全局精确缺口见 [GAPS.md](GAPS.md)。本题明确标准优先；母题 12-01 改为材料位移并不取消本题 H/.03D。旧握持定义见 GAPS 的不可变历史链接。
+Original Git blob: 226b8283d05f564feb67856816bd05bdb7710f48. Original bytes: 9105.
 
-## 接续的已成工作与同一对象
+Restore the exact bytes with:
 
-前会话完整 H 原样保存：[接手前 H](notes/2026-12-04-529dca28-takeover-previous-handoff.md)。其所有原球、范围、域/值域、独立均值、未付项、失败/lost/unknown 及递归引用继续有效；open.md §1–10 未删。已读最新 log、open 全节、相关 notes/源码索引与关键证明，不重做已登记科学目标。
-
-原 flat17 候选 ac1d5b98fbe77294c363e0a766c4322e8dd8c2024ef839d548f930c70330a413；连续 repair 440866a368f68b472bc904c90fbe9862f2ff13e9f884ffced6a4819c04866a47；Zdef 6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
-α=6890507429876859/9007199254740992，ν₀=−2572625729470897/72057594037927936，η₀=−7789843107295549/4611686018427387904；真实 δ* 不能置零或用中点替代。
-
-- R321 完整 141 个径向作业；R325 真低→高；R330/334 真反向低观察。
-- R338 原物理低头逆<1.547638、M<.143895、各 mean 校正<.523466，原坐标+free 消低<.504864。该数不是完整正负体与所有有限反馈的误差范数。
-- R332 已付真实两标签 Langer 全负区的角导和一次物质导；二次物质源及完整物理接合仍待。
-- R276/R282 提供一侧正帽的存在及有限 readout 连续体；没有冻结全部无限 Γ，也没有直接给整闭面。若先取得一张真非轴对称、端部旋转对称的盘，可利用圆作用构族，无须逐时重新求解，但静态全闭匹配仍须完成。
-- 旧 GPR 恢复前缀不合格；已读 notes/astra-fa7bea82-physical-stopped-carrier-recovery.md，不用其 .217843 diagnostic。
-
-## 当前实际研究
-
-1. R341 已同时消去真实物理低96头和 Θ 的低96约束；完整原正负物理体、额外CG及约束回返的稀疏补逆<1.038，所留原实频<2^773。尚无该有符号有限 Schur 方块及其余独立行的逆，更无非线性零。继续实际静态存在；不把巨型截断当可执行完成。
-2. R347 已彻底消去R345的斜率7门：每个零根偏移的真实R276正半解无条件连续到全负周期腰，根壳H<.000695、余部<.0174；两ordinary mean、外端空间quarter/位置周期与真实选定metric保持。首原生格的精确角核分解、实际共漂移上的t^(3/2)磨光和释放已全部计费，无未知导数替代。缩小R282的H8根球后，其每张紧参数对应图均连续到腰并有真实m最小值≥−a(0)。R349已证明每个非平真腰均有保持正侧/根不动、严格负区紧支的实际径向metric下降；两个腰端应力jet给完整角导平方，避免全正图selector。仍须构造有受控C2代价的真实收敛过程或内部可达的紧极小类，才能到m=−a(0)；旧固定metric紧图的最小值不能直接消费该变metric方向。R352又证同一零偏移真解的根迹和完整腰具有正角解析带宽，顶端真实角钟及零模全保；尚无带宽下界或付得起的矩逆。R353已给每个严格正cut的实际宽域正帽局部Cauchy图，完整远split/两metric/Robin/mean全保，定高图光滑、所选有限正体与height图Lip；与R150真平腰左体两迹交点仍待。R354已付宏平腰短领圈任意预给有限独立观测的真实满秩准备，精确全角矩唯一性和参数解析性均付；R355又将其经真实解析带往返/过根推进至严格正缝，保物质两迹与全部空间周期；c可比b_*更近根，R356再以严格负窗快metric的真实平均/有限N纠正，精确保原Ω15并保所有预给有限物理读数满秩；仍无完整左图/像半径或左右接合。R357已付真短正Jacobi两端逆、全mean/源及根回负侧有限损失，作为完整左BVP输入；R358又在原phase/有限值恰固定下，使真实strict有限部连续覆盖上半线；root两减项全保。R359已用真两端/负接收校正全Airy双行，根finite=0、腰shear=0，完整β避四根格，4/3余项使准确graph域上腰—正Dirichlet返回Fredholm。R360再付同一正metric的定高右帽全物理拼接Fredholm，两根—缝交叉项紧，另一迹主符号严格椭圆。R361再以早严格负窗有限高阶粗metric和全Lie字/辅助光学矩，证明同一phase固定member的完整物理微分稠密；有限实际列消其移动余核，约化匹配有有界线性右逆。全off-shell非线性适用性、实际差额半径/受控继续仍待。R332二阶物质源与完整Schur为备线。
-3. 独立候选：R342 已证明足够的宽静态靶（C0≤.06、|κ|<8、正支撑>.11、真旋转拉回度量/平极），可独立重新标记后完全满足几何要求；允许整个肩帽与度量自由改动，静态真解仍待。R340 已将 held10 的 bf5e / R298–300 严格原几何证书转为本题 H/held 指标：held/D>.10060355、diamH/D>.79、reach/D>.1022。其 ~6×10⁻¹² 度量误差仍是近似，不授精确解。R343 已以真多项式第四模严格排除 bf5e 现有对数帽公式的全相位共同度量，必须换空间公式；仅换参考tensor或求值精度无效。q120 旧平化有独立解析缺陷，不能由网格加密消去；该路线已有相关阻碍，不再重跑。
-
-4. R344 给出有固定真平极盘、真旋转度量、任意固定外半径非轴非特征完整rim的精确整盘。R346再用任意预定解析角带贯穿固定.4肩宽，真测地终圈二模高度恰零且水平support二模非零；全半盘diam<4.2、|κ|<6.1、双侧法球.14的有序点对式均付。剩余全部高模仍O(q²)而未为零，真闭腰与可见幅度尚未解决；R348已构造全模真平、闭凸非圆腰的独立精确外肩；反射成带内边界的双肩，尚未缝到极盘。其与真极盘只余一条奇混合二形函数δm=0，另一个标量由holonomy自动消；二阶仅为非零传递因子乘q² f4 sin4、其余O(q³)，全函数仍待。R350另以固定有限幂环和.4R厚肩同时真消高度二/四模，余高模O(q³)于C2；全半盘D<3R、曲率<5/R、法球.14R。R351现已用被舍弃正锥完整函数源及归一接缝的固定Sobolev收缩，真正消尽全部奇接缝并由holonomy消独立标量；固定非零q缝合反射成真闭C2球。四固定峰6.2–6.5后同一精确metric族D<4.7、Hdiam>1.5、全时reach≥.143、含反射δE>0，held仅严格正。该新对象全闭合已完成，只余有效.05振幅；不得与原宏幅半面混用。R362另得κ=.30/w=.70的真有限恒弧负带，闭固定H直径>1.978、whole-set held≥.55、crop±10/3全材料对面法球.40；已审全部签层/裁rim点。它尚未闭合，非解析腰须混合BVP转肩与普通帽，全cap相关tube/D待。R363已将同一有限带恰化为物质θ的sine–Gordon，给全部真实二形接口和同标Duhamel估计；一般混合势仅在A≠0图中使用。R364把同带提高为H>2.74、held≥.58，显式去除多余恒弧；实际闭肩帽若L<11.4、主曲率及|K/k_h|≤2.80且高度单调，则完整全点对reach≥.35。R365已给任意过半球普通正帽的有限正边谱真解、无零支唯一及全边相位严格序；真变K肩/帽与完整两迹匹配仍待。
-
-原候选仍须同解满足 ν/height/phase/normalizer/Robin、腰、两 mean、位置周期/标架以及两正则帽，再一次冻结 metric，消费原几何证书；R351新对象已闭合，尚须其自己的.05宏幅。研究继续；未用中间结论代替完成。
+    git show a58bfeeb9d7aa80f7af28f4f80219e79fe9a5120:topics/visible-flex-exact-nearby/notes/2026-12-04-529dca28-through-r365-handoff.md
