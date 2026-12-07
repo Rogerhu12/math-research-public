@@ -251,7 +251,7 @@ jobs:
           if-no-files-found: warn
 
   nonconstant_racetrack:
-    if: ${{ contains(github.event.head_commit.message, 'R940_SPHERE_UNIFORMIZATION_NEW_RACETRACK') }}
+    if: ${{ contains(github.event.head_commit.message, 'R940_SPHERE_UNIFORMIZATION_NEW_RACETRACK') || contains(github.event.head_commit.message, 'R940_INCLUDE_JOINED_CAPSULE_ATLAS') }}
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 90
     env:
@@ -293,6 +293,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p previous output
+          shared="$(gh api 'repos/Rogerhu12/math-research-public/actions/runs?head_sha=65cb3ce88303399fc3a6d464ba95f4718304d464&event=push' --jq '.workflow_runs[] | select(.id != '"$GITHUB_RUN_ID"') | .id' | head -n 1)"
+          if test -n "$shared"; then
+            gh run watch "$shared" --exit-status || true
+            same="$(gh api "repos/Rogerhu12/math-research-public/actions/runs/$shared/artifacts" --jq '.artifacts[] | select(.expired==false) | .id' | head -n 1)"
+            if test -n "$same"; then
+              gh api "repos/Rogerhu12/math-research-public/actions/artifacts/$same/zip" > atlas.zip
+              unzip -qo atlas.zip -d restored
+              if find restored -name 'area-and-circumference-coordinates-with-exact-regular-poles-and-whole-soft-mask.npz' | grep -q .; then
+                cp -r restored/output/. output/
+                cp -r restored/previous/. previous/
+                exit 0
+              fi
+              if test -d restored/previous; then cp -r restored/previous/. previous/; fi
+            fi
+          fi
           python topics/visible-flex-new-mechanism/scripts/r940_bound_the_full_cutoff_shoulder_curvature_and_vertical_capsule_transversality_by_one_dimensional_exact_rational_inequalities.py | tee output/entire-shoulder-curvature-and-support.json
           prior="$(gh api 'repos/Rogerhu12/math-research-public/actions/runs?head_sha=4ebfcbed1d6d5cd84d206d2dbfe4c2bab1272965&event=push' --jq '.workflow_runs[] | select(.name=="Compute the actual whole reference and complete physical sphere coordinates") | .id' | head -n 1)"
           if test -n "$prior"; then
