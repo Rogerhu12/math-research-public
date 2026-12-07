@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1386](results/R1386-a-complete-positive-polar-metric-and-whole-disk-curvature-chart.md)：**已证首正口的完整正盘度量**。同r/p/K的整个闭盒有光滑圆极、K>.013、旋转参考曲率≤20/7、半径<1.049/轴深<.621，可接同germ；非转帽预算仍须本体验证。完整spin全盘源与正/过腹独立实际检验已付，R371返回另一全边函数与两低标量，闭肩/法管继续。
+
 - [R1384宽窗补充](notes/2026-12-07-wide-waist-and-shorter-material-phase.md)：**已证独立新腰的较短相移预算**。同硬g、截止区[.72,1.02]与h=π/2−.49保reach=5/18；固定反点材料下界>.58155410974，若有strict厚度静态闭体则双标电影>.20935D且像变。完整512/独立1024有向源均真实通过，静态闭合继续。
 
 - [R1385](results/R1385-two-nested-mirror-circles-cannot-close-the-strong-waist.md)：**已证原R1384腰的共面嵌套双镜圈排除**。完整整数核给a>1.151、b<.440、5b<2a；最短圈间弦给reach≤d/2。强腰在外时d≤b，在内时D>3.836而腰焦距强迫D<2.778，均违十分之一reach。只排指定嵌套/对称闭接，正帽及别输入仍开。

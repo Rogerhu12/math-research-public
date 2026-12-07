@@ -1,0 +1,83 @@
+name: Reproduce complete positive polar metric and whole-disk curvature chart
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-positive-disk.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/6b811939_wide_positive_polar_metric.py'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_positive_spin.py'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_positive_spin_linear_audit.py'
+permissions:
+  contents: read
+jobs:
+  complete-positive-disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/6b811939_wide_positive_polar_metric.py
+            /topics/visible-flex-larger-amplitude/computations/larger_positive_spin.py
+            /topics/visible-flex-larger-amplitude/computations/larger_positive_spin_linear_audit.py
+            /topics/visible-flex-larger-amplitude/computations/r1381_sphere_mixed.js
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/positive-disk"
+          git fetch --filter=blob:none --depth=1 origin 5b78a5e178b1bc91aa3479b7f2ebb2945c3ab2ff
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/positive-disk/read-commit.txt"
+          git diff 5b78a5e178b1bc91aa3479b7f2ebb2945c3ab2ff "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/positive-disk/rules.diff"
+          test ! -s "$RUNNER_TEMP/positive-disk/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/positive-disk/source-commit.txt"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Authenticate the whole scientific sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          test "$(git hash-object 6b811939_wide_positive_polar_metric.py)" = 3d62c0507c0b7f733b08778c6bb824baa473d5a9
+          test "$(git hash-object larger_positive_spin.py)" = ceaa3ac38e805fb92f91ef2d0aa2ac036a8423d3
+          test "$(git hash-object larger_positive_spin_linear_audit.py)" = 33250b0446021182ba256b57d8266c545ed414fa
+          test "$(git hash-object r1381_sphere_mixed.js)" = d430031dcdd1614f21db819d7e774a791b27ba7e
+          sha256sum 6b811939_wide_positive_polar_metric.py larger_positive_spin.py larger_positive_spin_linear_audit.py r1381_sphere_mixed.js | tee "$RUNNER_TEMP/positive-disk/source-sha256.txt"
+          python --version | tee "$RUNNER_TEMP/positive-disk/python-version.txt"
+          node --version | tee "$RUNNER_TEMP/positive-disk/node-version.txt"
+      - name: Run complete metric and fixed-input disk comparisons
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          python -B "$p/6b811939_wide_positive_polar_metric.py" | tee "$RUNNER_TEMP/positive-disk/compact-metric.json"
+          python -B "$p/larger_positive_spin.py" --case reference --ref "$p/r1381_sphere_mixed.js" --j 5 --nr 12 | tee "$RUNNER_TEMP/positive-disk/reference-j5.json"
+          python -B "$p/larger_positive_spin.py" --case reference --ref "$p/r1381_sphere_mixed.js" --j 8 --nr 18 | tee "$RUNNER_TEMP/positive-disk/reference-j8.json"
+          python -B "$p/larger_positive_spin.py" --case reference --ref "$p/r1381_sphere_mixed.js" --j 11 --nr 22 | tee "$RUNNER_TEMP/positive-disk/reference-j11.json"
+          python -B "$p/larger_positive_spin.py" --case sphere --j 4 --nr 11 | tee "$RUNNER_TEMP/positive-disk/overhang-round.json"
+          python -B "$p/larger_positive_spin.py" --case sphere --j 9 --nr 18 --f .2 -.04 .01 | tee "$RUNNER_TEMP/positive-disk/overhang-nonround.json"
+          python -B "$p/larger_positive_spin_linear_audit.py" "$p/larger_positive_spin.py" | tee "$RUNNER_TEMP/positive-disk/analytic-linearization.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-positive-disk
+          path: ${{ runner.temp }}/positive-disk/
+          if-no-files-found: warn
