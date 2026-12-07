@@ -28,7 +28,7 @@ Here $a_X$ is the canonical extension coordinate, $T_X=(y_X-1)/(y_X+1)$, and $T_
 
 ## Proof on the degree-three quotient
 
-Let $\Delta$ denote the left side of (1), $\partial=T\,d/dT$. Since the quotient by the subgroup of order three has coordinate $T$ and $\Phi$ commutes with it, $\Delta$ is rational in $T$. Its only possible special-fibre poles are at $0,\infty$: the simple zero/pole support of the flex unit is $\{\pm(0,1)\}$, and supersingular $\Phi$ fixes them and has no nonidentity geometric kernel. Inversion on the elliptic curve sends $T$ to $1/T$ and $\Delta$ to $-\Delta$. From $DT=6T/x$, one obtains
+Let $\Delta$ denote the left side of (1), $\partial=T\,d/dT$. Since the quotient by the cubic CM automorphism group $\mu_3$ has coordinate $T$ (it fixes $y$ and permutes the three choices of $x$), and $\Phi$ commutes with these automorphisms, $\Delta$ is rational in $T$. Its only possible special-fibre poles are at $0,\infty$: the simple zero/pole support of the flex unit is $\{\pm(0,1)\}$, and supersingular $\Phi$ fixes them and has no nonidentity geometric kernel. Inversion on the elliptic curve sends $T$ to $1/T$ and $\Delta$ to $-\Delta$. From $DT=6T/x$, one obtains
 $$
              \partial\Delta=-x^{1-q}=-P_N^p P_b .
 $$
