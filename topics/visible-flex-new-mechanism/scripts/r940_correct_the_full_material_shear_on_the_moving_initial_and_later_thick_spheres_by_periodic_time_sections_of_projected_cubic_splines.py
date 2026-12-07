@@ -183,7 +183,7 @@ def main():
             amp=1.
             while amp>1/4096:
                 dmax,lip,tr=spl.bounds(amp*d)
-                if dmax<R*.4 and tr>.23:break
+                if dmax<R*.22 and lip<.65 and tr>.23:break
                 amp*=.75
             ok=False;trials=[]
             for f in (1.,.67,.4,.22,.10,.04,.01):
