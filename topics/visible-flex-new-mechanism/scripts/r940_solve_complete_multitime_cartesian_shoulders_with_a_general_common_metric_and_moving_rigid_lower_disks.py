@@ -12,6 +12,7 @@ import time
 
 import numpy as np
 from scipy.optimize import minimize
+from scipy.spatial.transform import Rotation
 from tensor import TensorBasis
 import template
 import physical
@@ -269,15 +270,54 @@ def derivative_audit(fun,size,seed):
 
 def main(cfg,root,out):
     began=time.perf_counter();out.mkdir(parents=True,exist_ok=True)
+    # Independent directed arithmetic for the actual material phase used here.
+    # Eight uniformly spaced rim labels have zero means and the same exact
+    # covariance as the full Fourier circle (all frequencies are at most six).
+    from flint import arb,ctx
+    ctx.prec=160
+    q=arb(23)/20;tend=arb(str(cfg["phase_end"]))
+    radicand=q**4+q**12/81+2*q**8*(4*tend).cos()/9
+    square=2*(q*q+q**6/9+q**4/2)-2*radicand.sqrt()-q**4*abs((2*tend).cos())
+    rms=square.sqrt()
+    margin=rms-arb(3)*arb(str(cfg["initial_diameter_limit"]))/10
+    if not margin>0:raise ArithmeticError("The shortened actual phase does not meet the material amplitude target")
+    macro=dict(q="23/20",actual_phase=str(cfg["phase_end"]),all_O3_eight_label_RMS=str(rms),
+               squared_RMS=str(square),margin_over_three_tenths_initial_D_limit=str(margin),
+               formula="2(q^2+q^6/9+q^4/2)-2sqrt(q^4+q^12/81+2q^8 cos(4tau)/9)-q^4 abs(cos(2tau))")
+    save_json(out/"actual-shorter-phase-directed-material-amplitude.json",macro)
+    print("ACTUAL_SHORTER_PHASE_DIRECTED_MATERIAL_AMPLITUDE",json.dumps(macro),flush=True)
     factory=RetainedFactory(root,cfg)
+    warm=None
+    if cfg.get("receiver_warm_member"):
+        w=np.load(named(root,cfg["receiver_warm_member"]))
+        phase=np.r_[0.,w["phases"]]
+        mats=np.asarray(w["R"])
+        if np.max(abs(mats@mats.swapaxes(-1,-2)-np.eye(3)))>2e-10 or np.min(np.linalg.det(mats))<.999999999:
+            raise ArithmeticError("Retained receiver rotation is not a proper rigid pose")
+        parameters=np.column_stack([np.asarray(w["center"])-factory.center,Rotation.from_matrix(mats).as_rotvec()])
+        warm=(phase,np.vstack([np.zeros(6),parameters]))
+
     print("RETAINED_COMPLETE_FREE_FIELD_VERIFIED",factory.retained_error,flush=True)
     C=None;P=None;oldB=None;oldnodes=None;history=[]
     for index,stage in enumerate(cfg["stages"]):
-        nodes=np.linspace(0,np.pi/4,int(stage["phases"]))
+        nodes=np.linspace(0,float(cfg["phase_end"]),int(stage["phases"]))
         scene=Scene(factory,nodes,nodes,stage["radial"],stage["angular"],stage["spans"],stage["modes"],
                     cfg["radius"],cfg["initial_diameter_limit"],stage.get("chord_stride",4))
         if C is None:
             C=np.zeros((len(nodes),)+scene.B.shape);P=np.zeros((len(nodes),6))
+            if warm is not None:
+                candidates=[]
+                wp=np.column_stack([np.interp(nodes,warm[0],warm[1][:,j]) for j in range(6)])
+                for fraction in cfg.get("receiver_warm_fractions",[0.,.5,1.]):
+                    pp=float(fraction)*wp
+                    test=scene.objective(C,pp,stage["geometry_weights"],stage["metric_weight"],stage["chord_weight"],diagnostics=True,triangles=True)
+                    rec=test[3];rec["retained_pose_fraction"]=float(fraction)
+                    save_json(out/("actual-world-pose-warm-start-"+str(fraction)+".json"),rec)
+                    print("ACTUAL_WORLD_POSE_WARM_START",json.dumps(rec),flush=True)
+                    intersects=max(x["nonadjacent_intersections"] for x in rec["triangles"])
+                    candidates.append(((intersects>0,rec["total"]),pp))
+                _,P=min(candidates,key=lambda item:item[0])
+
         else:
             if oldB.spans!=scene.B.spans or oldB.modes!=scene.B.modes:
                 C=np.stack([prolong_space(c,oldB,scene.B) for c in C])
@@ -311,7 +351,7 @@ def main(cfg,root,out):
              coeff=C,poses=P,tau=nodes,v=scene.v,u=scene.theta,L=L,spans=scene.B.spans,modes=scene.B.modes,
              six=train[4],hardX=train[5],hardN=train[6],initial_pose=factory.pose,
              alpha=factory.alpha,switch=factory.switch,retained_reference_coeff=factory.c)
-        testtau=np.linspace(0,np.pi/4,2*len(nodes)-1)
+        testtau=np.linspace(0,float(cfg["phase_end"]),2*len(nodes)-1)
         held=Scene(factory,nodes,testtau,2*int(stage["radial"])-1,2*int(stage["angular"]),
             scene.B.spans,scene.B.modes,cfg["radius"],cfg["initial_diameter_limit"],
             2*stage.get("chord_stride",4))
@@ -329,7 +369,7 @@ def main(cfg,root,out):
     report=dict(stages=history,retained_six_error=factory.retained_error,seconds=time.perf_counter()-began,
         original_geometry_solves_repeated=0,entire_outer_bridge_released=True,
         receiver_motion="Six rigid degrees at every temporal node, including the initial node.",
-        radius=cfg["radius"],initial_diameter_limit=cfg["initial_diameter_limit"],
+        radius=cfg["radius"],initial_diameter_limit=cfg["initial_diameter_limit"],directed_material_amplitude=macro,
         fixed_metric_selected=False,whole_closed_completion_claimed=False)
     save_json(out/"summary.json",report)
     print("WHOLE_TIME_GENERAL_METRIC_FINAL",json.dumps(report),flush=True)
