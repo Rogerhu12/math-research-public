@@ -1,0 +1,61 @@
+{
+  "active": null,
+  "completed": [
+    {
+      "checkpoint_seconds": 1.7000192179996247,
+      "contract_sha256": "007988a7c1e7f460f3380c5a8f572c8d91641e6d63047ec4bbdad6cf3f737d42",
+      "elapsed_wall_seconds": 385.95326522500005,
+      "field_sha256": "38c31b976bf0d6a70ad62ffec8f985182b8905170435e633c3253a058af27dc7",
+      "new_block_geometry_seconds": 348.86852590200056,
+      "new_block_operator_seconds": 35.22417804600008,
+      "new_completed_blocks": 328,
+      "phase": "release_00",
+      "restore_and_setup_seconds": 0.0005885410000132651,
+      "restored_blocks": 0,
+      "status": "complete",
+      "total_blocks": 328
+    },
+    {
+      "checkpoint_seconds": 0.2096953879998864,
+      "contract_sha256": "ddc570841193d4a7c77ac23534d0eab487ef549a3c91da9dbbb4700fdf48afe1",
+      "elapsed_wall_seconds": 35.486467110000035,
+      "field_sha256": "ec78d15eedc66361195f4ea368f07a511ec7a23f3fdb180e91b3fd790a05f810",
+      "new_block_geometry_seconds": 0.31429572000081407,
+      "new_block_operator_seconds": 34.95184274399912,
+      "new_completed_blocks": 328,
+      "phase": "release_01",
+      "restore_and_setup_seconds": 0.00045412200006467174,
+      "restored_blocks": 0,
+      "status": "complete",
+      "total_blocks": 328
+    },
+    {
+      "checkpoint_seconds": 0.3100335700002006,
+      "contract_sha256": "4873e8e2dc6944a0111196337f4834f02c5430699f613fc1fecc351561c41f7a",
+      "elapsed_wall_seconds": 35.456904200000054,
+      "field_sha256": "f41155deb567a0f016bf84a0a22fa085875a03fc43889c08cb8d5c5c0ce26c13",
+      "new_block_geometry_seconds": 0.3188546449990781,
+      "new_block_operator_seconds": 34.81695987799844,
+      "new_completed_blocks": 328,
+      "phase": "release_02",
+      "restore_and_setup_seconds": 0.00047663500004091475,
+      "restored_blocks": 0,
+      "status": "complete",
+      "total_blocks": 328
+    },
+    {
+      "checkpoint_seconds": 0.3429355270001224,
+      "contract_sha256": "ee93d8a40e5e0224367de11c3085dafb8a535dcbb066354abe051d321e0447f4",
+      "elapsed_wall_seconds": 35.514262777,
+      "field_sha256": "10f8b9467300b8d59633d87d8075b5e2f846db547bde02de6d71762a9ba2d012",
+      "new_block_geometry_seconds": 0.32296191000068575,
+      "new_block_operator_seconds": 34.83607125800131,
+      "new_completed_blocks": 328,
+      "phase": "release_03",
+      "restore_and_setup_seconds": 0.00045220899994546926,
+      "restored_blocks": 0,
+      "status": "complete",
+      "total_blocks": 328
+    }
+  ]
+}
