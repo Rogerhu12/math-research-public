@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "original-proof.cpp": "47ebd9e9a466baecc56c6bfe6c172555f64d3cf9",
+    "r940_mesh_the_actual_closed_wells_body_and_evaluate_its_piecewise_quadratic_primal_and_dual.cpp": "1a6a98a9fd57ff82115a18551b316664d8202a32",
+    "entropy.cpp": "0866cdc2c4be100849e2ccdf9bf6d3e749841bd3"
+  },
+  "archives": {
+    "physical": {
+      "id": 16040830713,
+      "sha256": "90900343ef76e90d54bca22721fc7dab70d0241c54523f3dabb0eda0c590e351"
+    }
+  },
+  "slab": [
+    "0",
+    "1044/1000000"
+  ],
+  "required_gradient": "935/1000"
+}
