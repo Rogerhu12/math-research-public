@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('node:fs');
+const modules=['r389_receiver_core','r389_cap_tangent','r389_safe_lobatto','r389_conformal_overhang_cap','r389_north_direction_disk','r389_general_angular_shoulder','r389_tail_two_cap_bvp','r389_paired_world','r389_independent_south_world','r389_collocated_world','r389_full_angular_tail'];
+const A=Object.assign({},...modules.map(k=>require('./'+k)));
+A.rayWorld=((f)=>(c,q,s)=>f(c,q,s,A.FFT))(A.rayWorld);
+const seed={a0:.15530364923230427,C:.06407633631167686,cut:1.4686704517346918,b:{E:.6400649240635485,bound:2.6031415592019043,ramp:.02813622292589813,endK:.4382246102502985,endFraction:.08064769560369578,ctrl:[-.7570111590061339,.3582901752284665,-.19075526600639553,-.04771182125328526,-.1609444867600817]}};
+
+const n=[-.18829188418,-.24156414650,.09653963509,-.04110417705,.00519530332,.00471154276,-.00349704109],s=[-.72489120972701,.27955214197506556,.037698520472017945,-.13577111274509623,.13195543897406922,-.056714462707350685,.01960266407757085];
+const defaults={j:6,jn:6,js:6,nr:12,q:112,steps:30,iters:10,tol:2e-6,damp:.0003,ratio:.205,poseWeight:.06,rays:24,protect:3.15,floor:.21,extra:6,gapEvery:5,Cmax:4.05,tail:.65,tailWeight:.13,weights:[.01,.01,.01,2.7891900972,2.7891900972,2.7891900972,2.7891900972],southStart:s.map((v,i)=>.45*v+.55*n[i])};
+function run(o={}){const cfg={...defaults,...o};let w=o.prior?JSON.parse(fs.readFileSync(o.prior)):null,step=o.step||.01,lambda=w?Math.min(1,w.lambda+step):0;
+ for(let i=0;i<(o.tries||12);i++){try{const h=A.jointCollocation(A,seed,{...cfg,lambda},w),tail=A.tailAudit(h,{q:512});delete tail.rows;const accepted=h.peak<3e-5;
+ console.log(JSON.stringify({lambda,accepted,transformedDefect:h.peak,purePhysicalReturn:h.pureRows,unoffset:h.offset,meridian:h.actualAxes,tail,shape:h.controls,north:h.northF,south:h.southF,wholeWord:h.word}));
+ if(accepted){w=h;if(o.out)fs.writeFileSync(o.out,JSON.stringify(h));if(o.world){const actual=A.collocatedWorld(A,h,{q:o.world,steps:o.worldSteps||160,nr:o.capNr||16,jn:o.capJ||Math.max(7,h.j),js:o.capJ||Math.max(7,h.j)});console.log(JSON.stringify({actual}));}if(lambda>=(o.maxLambda||1))break;step=Math.min(.06,step*1.3);lambda=Math.min(1,lambda+step);}else if(w){step*=.5;lambda=w.lambda+step;if(step<.003)break;}else break;}catch(e){console.log(JSON.stringify({lambda,error:e.message}));if(!w)break;step*=.5;lambda=w.lambda+step;if(step<.003)break;}}return w;}
+if(require.main===module){const o={};for(let i=2;i<process.argv.length;i+=2){const k=process.argv[i].replace(/^--/,'');o[k]=['out','prior'].includes(k)?process.argv[i+1]:Number(process.argv[i+1]);}run(o);}module.exports={seed,defaults,A,run};
