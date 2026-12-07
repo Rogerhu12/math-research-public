@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2092：同一原尖的全部PS近线性窗与三处无限制的正向积**：[R2092](results/R2092-simultaneous-physical-characters-and-the-original-eisenstein-conductor-directions.md)。K=M的原三平分划/两低标适配/真二sign各PS源，真实去3p导子f一律全有理>p^{1−ε}；保留各原小处前提。固定κ|C[6]不改导子，大阶α全Galois轨迫每κ好，同一极点两次Fourier及十二支持不确定性迫整。和μ6/μ12 Weyl相关SC源接合后，3∤vpJ时同一Q_poleQ_forward>p^{1−ε}，无二三条件，反向及B可任大。p11mod24、v₂J8、平方分母的Q_residue窗也提升近p；同一v₂8平方分母且p三活动时两向给P_pole²A_num^(p)>p^{2−ε}，整数A>p^{3−ε}；大导子仍留。
+
 - **R2091：原p可见方向的四分之五判别式指数**：[R2091](results/R2091-the-original-visible-inertia-direction-and-the-five-fourths-discriminant-bound.md)。原K=k₂、θp三歧，c=−δ(p−1)/4mod3，A_c只计原旋转与二挠角在惯性上同为c方向的正活动q≠p。全有理√D A_c≤p^{1−ε}迫整，且D^{5/4}A_c>p^{1−ε}；无二处条件，另一方向可任大。六Weyl格递降付所有余特征，GHS自相关在同一复尖选真κ多项式幅，固定κ的纯下降Hecke列配对/Gram有效秩付复端。旧3/2被同稿5/4包含，R2083二消向不同，不混选。
 
 - **R2090：原二号四次尺度与全部异商深度乘积**：[R2090](results/R2090-the-fourth-power-two-division-discriminant-and-all-eligible-cartan-depths.md)。k非平且非Q(i)、T=k(i)、D=|disc k|；任原K不含于T有Π_K²≲D^{1/2+ε}，所有有理J。更强同一相容符号s的P_s²同界，全部eligible最高层总积P_elig²≲D^{1+ε}。真T分裂偶二挠Frob迹非零；四Burgess卷积和保留同一Siegel留数的短块Tate筛支付所有q+1污染，常数无效。D的≥5根基精确B·sf(den J)，不含三活动积；K⊂k(i)及大D仍留。
