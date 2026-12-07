@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1241（原二次系数的固定除法斜率）**：[完整比较](results/R1241-fixed-division-slopes-in-the-complete-native-quadratic-coefficient.md)。ψ_p(T)^(222²)=γ_T^(p²−1)与固定ξ_T的全指数值，实际[-p]图给τ(E_x)一次及W−2Q=uτ(E_x)/(6C)+R0+uR1，原Γ=Σe·a·σ(x)logσ(ξ)首位正确出现；Q/R0/R1及完整混合源规范变换全部保留。
+
 - **R1240（固定代数系数log线性型及有限族统一有限深度）**：[完整证明](results/R1240-bounded-depth-of-fixed-algebraic-logarithmic-forms-and-finite-families.md)。有效非零tensor且Frobenius保持系数直线时，深度≥S的素数上密度随S→∞为0；小格/活跃子集/多列Casoratian/近满minor全证。有限族可用真实Galois轨行空间W与U=∩σ^aW非零判据。当前惰性原标记的tensor、U及全精度比较尚未验证。
 
 - **R1239（真正跨p的固定对数统一有限深度）**：[完整证明](results/R1239-bounded-depth-of-fixed-algebraic-logarithms-on-prescribed-primes.md)。任意有限个固定非扭代数数、全部嵌入与任意ε，存在固定S使对数深度≥S的素数上密度<ε；故任意正密度Chebotarev类可保留统一深度界。全代数数Frobenius双半区插值、同一非零子式Norm整除/高度已独立证明。适用R1228实际odd项，仍需全even项的同精度比较。

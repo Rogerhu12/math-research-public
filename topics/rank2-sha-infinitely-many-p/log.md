@@ -388,3 +388,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 09:04:08 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 修正R1240的应用示例：bare Σe·a·log(a) 在完整μ6轨恒零；替换为原division-slopes实际 Γ=Σe·a·σ(x)logσ(ξ)，逐项写相位。定理与证明不变，仍须有效Frob/有限族交空间条件及原Sha判据的全精度比较。
+
+### 2026-12-07 09:06:08 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1241：根复核固定division slopes全ψ_dp恒等式、ψ_p常数/φ_p最高项、Teichmüller与原[-p]向量图，完整二次系数接到真实Γ首位，保留Q/R0/R1及mixed源的全部规范变化。另亲读2663整数Fourier脚本与08:55:26成功Actions日志（run47784849537/job146512398074）；该证书给Γ全深非零，不能替代首位非零或完整Sha比较。继续全germ/真Serre桥。
