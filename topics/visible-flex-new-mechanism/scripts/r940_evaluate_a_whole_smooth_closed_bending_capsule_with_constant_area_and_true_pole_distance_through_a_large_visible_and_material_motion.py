@@ -170,6 +170,7 @@ def main():
         discrepancy=float(np.max(abs(W[::9,::8]-high)))
         steps.append(W);Ns.append(N);records.append(dict(t=float(t),radius=radius(t),pole_distance=DIST,
             peak_relative_gram=float(np.max(abs(e-1))),minimum_relative=float(e.min()),
+            negative_gaussian_mass=2*data(t)[2],
             principal_curvatures=[float(K.min()),float(K.max())],quadrature_order_18_vs_32=discrepancy))
     xy=np.array([[0.,0.],[.003,.007],[-.08,.12],[.11,-.14]])
     Wp=np.stack([[poles(t,s,xy)[0] for s in (-1,1)] for t in ts])
