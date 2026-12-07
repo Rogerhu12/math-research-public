@@ -13,5 +13,6 @@
     0.5,
     0.75,
     1
-  ]
+  ],
+  "workflow_path_registration": "block-list"
 }
