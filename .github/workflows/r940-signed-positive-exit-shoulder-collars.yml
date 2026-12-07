@@ -1,0 +1,48 @@
+name: Evaluate signed unit-speed Darboux collars at the positive exit
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-six-signed-darboux-shoulder-collars-against-the-positive-exit-upper-and-the-full-lower-disk.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [0, 1, 2, 3, 4, 5]
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the exact mother, Cartesian tensor and complete geometry objective
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-six-signed-darboux-shoulder-collars-against-the-positive-exit-upper-and-the-full-lower-disk.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          artifact_id="$(jq -r .mother_artifact input.json)"
+          archive_sha="$(jq -r .mother_sha256 input.json)"
+          mkdir -p retained out
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${artifact_id}/zip" > mother.zip
+          echo "${archive_sha}  mother.zip" | sha256sum -c -
+          unzip -q mother.zip -d retained
+          test -n "$(find retained -name actual-positive-exit-complete-disk.npz -print -quit)"
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/8f93be0c73c299d1caa629660f9b3e99420277c7" -o solve.py
+          test "$(git hash-object solve.py)" = '8f93be0c73c299d1caa629660f9b3e99420277c7'
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/170fda5df629a7e9116bd3c436cc5a06f7d480a1" -o physical.py
+          test "$(git hash-object physical.py)" = '170fda5df629a7e9116bd3c436cc5a06f7d480a1'
+          python -m py_compile solve.py physical.py
+      - name: Compute the two-end directional minimax over the entire lower disk
+        run: python -u solve.py ${{ matrix.case }}
+      - name: Store all work and independent complete surfaces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: six-jets-of-signed-unit-speed-positive-exit-collar-${{ matrix.case }}
+          path: out/
+          if-no-files-found: warn
