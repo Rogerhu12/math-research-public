@@ -128,7 +128,7 @@ function priceCompressed(input, geometry, arrow, materialTransfer, data, blockIn
  return {through:upperOrder,groups:zones,fullFieldCount:fields.size,comparisonRadius:lnPrice(radius),regular:radius<S,inverseNorm,weight:weight.map(lnPrice),entryFee:area.map(r=>r.map(lnPrice)),inverseBlocks:inv.upper.map(r=>r.map(x=>x/inv.scale))};
 }
 
-export {priceCompressed,blockInverseCost,dy,dec,mul,src,lnPrice};
+export {priceCompressed,blockInverseCost,dy,dec,mul,src,lnPrice,S,ceil,div,rt,sq};
 if(process.argv[1]&&import.meta.url===new URL('file:'+process.argv[1]).href){
  const read=name=>JSON.parse(readFileSync(new URL(name,import.meta.url),'utf8'));
  const input=read('./2026-12-07-e68bc6c3-R558-matched-compression-input.json');
