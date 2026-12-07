@@ -1,0 +1,19 @@
+{
+  "reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "read_plan": [
+    "parameters/read_H040_fixed_sync_return105_measured_fields_and_directions_after_397_tiles_4f20805d.json",
+    "d043474e5f2eeadf74efa6000eb3d349dea499469011b818eac53aa00fab6133"
+  ],
+  "archive": {
+    "run_id": 47860418015,
+    "job_id": 146772812552,
+    "source_commit": "cb9454b1569f3f2beb322a9ab3878e73754e0723",
+    "archive_id": 16078437578,
+    "archive_name": "q151-extension-47860418015-1-read-H040-sync-return105-actual-field-after-the-saved-third-material-direction",
+    "archive_bytes": 29529,
+    "archive_sha256": "04427522571e7238d9b19b25a1b2d165eb01d71bffc0b3544360262a0eb3bbbe"
+  }
+}

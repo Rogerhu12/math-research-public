@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "384: receive the actual 8192-angle material cursor at the unchanged accepted H080 soft-free 270-degree field.",
+  "purpose": "386: receive the actual return105 current field, committed decisions and remaining source cursor from the completed pure-reader archive, without another shell integration.",
   "jobs": [
     {
-      "name": "read-H080-soft-free270-actual-8192-material-cursor-and-saved-work",
-      "script": "read_H080_soft_free270_8192_material_cursor_at_the_accepted_3023_field_4f20805d.py",
+      "name": "receive-H040-return105-measured-current-field-and-material-search",
+      "script": "receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_free270_8192_material_cursor_at_the_accepted_3023_field_4f20805d.json",
+        "{task}/parameters/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.json",
         "--plan-sha256",
-        "19e658c547753d2d506f88cec8cfbc7836a2ab6e03a352cc83761036254a73f9",
+        "b1f94018f9c85e6c7eb630d7ab58e89465f006d5e6fe79f884b95f38f6a106be",
         "--grid-dir",
         "{grid}",
         "--out",

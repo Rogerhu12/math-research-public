@@ -1,0 +1,14 @@
+{
+  "name": "receive-H040-return105-measured-current-field-and-material-search",
+  "script": "receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.json",
+    "--plan-sha256",
+    "b1f94018f9c85e6c7eb630d7ab58e89465f006d5e6fe79f884b95f38f6a106be",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
