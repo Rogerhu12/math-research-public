@@ -7,12 +7,13 @@ import {weightedLangerPieces,weightedAiryTail} from './2026-12-07-e68bc6c3-R557-
 import {widerRadialTail} from './2026-12-07-e68bc6c3-R557-wider-complete-cap-prices.mjs';
 import {currentRadialParameters} from './2026-12-07-e68bc6c3-R557-nonlinear-radial-in-label-fourier.mjs';
 
-function splitFiniteRadial(c,Js,tail,N=16){
+function splitFiniteRadial(c,Js,tail,N=16,{potentialJets=null}={}){
  const pw=(x,n,d=1)=>exp(scale(log(x),n,d)),up=x=>[x[1],x[1]],mx=(x,y)=>x[1]>=y[1]?up(x):up(y),lo=x=>[x[0],x[0]],
   choose=(n,k)=>{let a=1n;for(let j=1;j<=k;j++)a=a*BigInt(n-j+1)/BigInt(j);return a;},
   edges=[0,4096,8192,12288,16384,20480,24576,28672,32768,36864,40960,49152,57344,65536,81920,98304,114688,131072,163840,196608,229376,262144,393216,524288,1048576,2097152,4194304,16777216],
   v=I(c.v),V=[v,I(9)],cs=coefficientRows(c,N),Qe=div(pw(div(I(c.qmax),I(3)),2,3),I(c.d)),beta2=pw(add(U,scale(v,1,9)),1,3);
  let fact=1n;for(let r=1;r<=N-2;r++){fact*=BigInt(r);if(r>=2)V[r]=div(scale(I('2e11'),fact),pw(I('.001'),r));}
+ if(potentialJets){const fresh=potentialJets(c,N);for(let n=0;n<=N-2;n++)if(fresh[n]&&fresh[n][1]<V[n][1])V[n]=fresh[n];}
  const gridSet=new Set([0,1,2,...edges]);for(let j=3;j<=32;j++)gridSet.add(j);
  for(let p=5;2**p<edges.at(-1);p++)for(let t=1;t<=32;t++)gridSet.add(2**p+t*2**p/32);
  const grid=[...gridSet].filter(j=>j<=edges.at(-1)).sort((a,b)=>a-b),segments=edges.slice(1).map(()=>({m:Array(N+1).fill(Z),frac:Z}));
@@ -74,3 +75,5 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
     read('./2026-12-07-e68bc6c3-R556-current-two-turns-receipt.json'));
  console.log(JSON.stringify({sha256:createHash('sha256').update(JSON.stringify(data)+'\n').digest('hex'),data}));
 }
+
+export {splitFiniteRadial};
