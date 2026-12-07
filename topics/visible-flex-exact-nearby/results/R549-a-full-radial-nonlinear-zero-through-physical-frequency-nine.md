@@ -64,3 +64,9 @@ Any zero of (1) now solves the **original linear** strong system with prescribed
 ## The exact local control graph
 
 At the true zero the full material inverse costs less than $28621$. The proof holds uniformly on the entire shooting tube and proves uniqueness there. Both moderate shell parameters may therefore vary locally with the actual augmented radial equations still solved. [Complete derivative and both genuine cap differences](../notes/2026-12-07-e68bc6c3-R549-regular-shooting-graph.md)
+
+## A common rectangular domain for the solved radial equations
+
+The same solution graph and prices hold on the entire closed rectangle
+$$ |x|\le6.317\,10^{-8},\qquad |y|\le4.803\,10^{-7}. $$
+Indeed its sum of absolute coordinates is at most $5.4347\,10^{-7}<5.435\,10^{-7}$. The [actual compact-load model](../notes/2026-12-07-e68bc6c3-R540-four-certified-material-responses.md) bounds each averaged column over the larger moderate rectangle and adds $|x|$ and $|y|$ times the directed residuals of the corresponding selected trial; the shell-free piece and both cap traces are independent of the two controls. The [particular strong source](../notes/2026-12-07-e68bc6c3-R540-first-order-physical-foot.md) uses the same sum in its displayed unconditioned estimates. Only the argument selecting the tighter bounds on the two coordinates used the phase conditions. The coefficient cover underlying R549 takes the whole sign-symmetric sum of $5.435\,10^{-7}$ in all 12345 middle leaves, with both polar collars unchanged. Thus the proof and its strict margins apply on every fiber in the rectangle. The unique local solutions from the ordinary shooting implicit function theorem agree on overlapping neighborhoods by tube uniqueness. This establishes a single continuously differentiable graph of genuine augmented radial solutions on a neighborhood of this rectangle. It does not give the two required phase values on that solved graph.
