@@ -38,14 +38,15 @@ R195 [第十固定Ribet/水平division norms](results/R195-tenth-supplement-a-fi
 
 ## 实际同步与规则
 
-[19:20 native actual回执](notes/source-sync-receipt-20261207-1920.md)：公/私新 sparse blob:none clone 后 literal pull 均成功且clean；三README哈希同。私19:18:54截止因终端失联、clone超时及API限流被超过，未伪记成功；其真实恢复为19:20:13。根13 runner的既发请求尚无可读回执，不计pull。下一截止公20:20:05、私20:20:13 UTC。终端 Git 认证现可用，依根8必须使用 native git push。
+[19:20 native actual回执](notes/source-sync-receipt-20261207-1920.md)：公/私新 sparse blob:none clone 后 literal pull 均成功且clean；三README哈希同。私19:18:54截止因终端失联、clone超时及API限流被超过，未伪记成功；其真实恢复为19:20:13。根13 runner的既发请求尚无可读回执，不计pull。19:26:05非FF后已立即literal pull --rebase，实际拉入main ccef56209b97b0da324eb47e4bf8f366da99bdb5并重核公两README；下一截止公20:26:05、私20:20:13 UTC。第十R195已native推送，19:27终端再失联时按根8/17保留小文本回退。19:30 transient runtime又重置，已从第十不可变提交逐hash恢复meta。
 
 每小时实际pull并核README，有变只读diff立即照做；非FF立即literal pull --rebase再非force推。每结论单推、issue全SHA、immutable内容/hash逐个核。H<10KB、MD<100KB、log标题+≤4行；PAT仅瞬时CLI，不写文件/提交。
 
-- public_read_commit: 1142de3698efe5aa47b10f59f21386f854338ed2
+- public_read_commit: ccef56209b97b0da324eb47e4bf8f366da99bdb5
 - private_read_commit: 0331265e3990c968115c95b6a749caeef7fd7a3b
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 19:26:05 UTC (native actual pull --rebase after non-fast-forward)
 - private_pull_observed_utc: 2026-12-07 19:20:13 UTC (native actual sparse partial clone/pull)
+- public_api_read_commit: ddab844ca34eab79f1e74c1ed846c26e4565dd22

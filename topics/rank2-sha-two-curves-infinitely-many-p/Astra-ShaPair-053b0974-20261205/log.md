@@ -770,3 +770,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核6f8909，root亲读BE3.1/3.3全proof；完整norm-one符号、cusp/2-primary、固定CM mark避碰、两水平单位及Gaussian reciprocity逐式付清。
 - 保实际B_ell和全部重数；moving函数pole degree O_M(ell)，无原c_p/Poincaré指定值比较或水平NV。完整旧H逐字归档，新增fixed-prime文献scope记录。
 - native两库actual pull19:20:05/19:20:13成功，三README同；私短暂超时如实记，API403不算pull。R57第四0f910d8e51e30419042e2b3e7b1a3433a12e762e八文件exact、#85 7493049071。
+
+## 2026-12-07 19:36 UTC — canonical fetched-source receipt after native rebase
+- R195十已native推成70e7628e860154e1b81b8f2932f0380a30e6e6ee，八文件immutable逐字/hash核，#85 7493687945逐字回读；非FF后立即literal pull --rebase成功于19:26:05。
+- 实际所拉远端main是ccef56209b97b0da324eb47e4bf8f366da99bdb5；1142de仅临时本地rebased结果，现将H的source字段规范为前者，不改数学结论。
+- native19:27再断、runtime19:30重置；已由第十immutable逐hash恢复meta，API19:28恢复后仅补小文本。继续真实donor与原有限层比较。
