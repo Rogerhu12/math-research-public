@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1290。此前原公式、执行史及完整交接逐字保存在[截至 R1289 的交接](notes/2026-12-07-handoff-through-r1289.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1291。此前原公式、执行史及完整交接逐字保存在[截至 R1290 的交接](notes/2026-12-07-handoff-through-r1290.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -14,19 +14,11 @@ R1276 的 $Q(s)$ 与倒数变换各给 248 非挠点且两组不交。R1277 由�
 
 ## 完整二阶类
 
-R1268–72 给 $E_{24},E_{37^3}$ 的全 $K_2$ 类及固定域下降。R1271 两高斯原单位的非零有向边界亦是固定张量的 BF 行列式单位；两有向中央项在互易差中抵消。R1274 对 $E_8,E_{37^3}$ 给 $C_2=-[\widehat A_1\smile B_0+A_0\smile B_1]$，原 $B_0=du$ 后严格保留 $B'_1(g)=B_1(g)-\ell(g)gu$。固定 $43+5\sqrt{74}$ 的非零 Bockstein 仍待比对原 $c_p(\log P\,Q-\log Q\,P)$ 的系数。
-
-[R1278](results/R1278-the-inert-mixed-height-and-exact-signed-order-two-for-two-cm-curves.md) 经二同源下降证明 $C_{34},E_{37^3}$ 的有理秩恰二。惰性混合高度由广义 Jacobian 与解析子群定理证非零，原 signed 模无条件含两个一次初等因子；$[t^2]\mathscr L_E\ne0$ 等价整个通常主部有限。R1279 的完整 Weil 纤维保留 $s\tau^{-1}\binom{i_n(\tau/s)}2$、独立单位平均与逆圆分扭，尚需无穷惰素原余限制非零。
-
-R1280 给 $E_{24}$ 的三同源模型 $E_{-648}$ 与严格解析秩一曲线 $E_{-72}$ 的两原 signed 单位。在 $F=\mathbf Q(\sqrt[3]{3})$ 的一次、二次两个 $p$ 处得相反不变量；某层原 Brauer 类非零等价二阶系数非零。R1282 两原始导子 72 行的全旧有序边界是 $2592(r_1^2-1)(r_2^2-1)u_6e_\eta(\sqrt[3]{9}-2)$；该固定单位的两个局部对数均非零，实际 DLR 权一切向将其抵消，须保两个运动平滑算子。
-
-**R1283。** 全部 $340N$ 扭标记上的三箭头闭合给绝对开 Bianchi 类，其 Eisenstein 特化是 $(3/4)[t^2]\mathcal C^{7,7}$。全环路的跨研究素数非零仍开。
+R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278 对两个秩二模型给真实惰性混合高度与 signed 二阶数门；R1279 保留 Weil 纤维的运动系数与逆圆分扭。R1280–R1285 的原立方杯积、固定域模单位及 Bianchi 读数见逐字归档；固定供体非零仍须转到原 signed 投影。
 
 ## R1284 的实商及有理迹
 
 [完整证明](results/R1284-the-real-cubic-cup-quotient-and-rational-character-traces-at-all-precisions.md)。$A=E_{-72}$ 解析秩一，$B=E_{-8}$ 解析秩零。在固定三次框与相反 signed 单位上，两个真实杯积给 $R=\mathscr L_{-648}/\mathscr L_{-8}$，$\sigma R=\iota R$，故 $r_p=[t^2]R\in\mathbf Z_p$。首个非负有理迹模 $p$ 等于 $s^{-d}r_p$；对任意 $h$，(6) 的有符号有理迹模 $p^h$ 等于 $-s^{-d}r_p$。若无穷个惰素各有某精度非零，即得原目标；固定秩零分母在这些素数为单位。首层迹正仍须排 $p$ 整除。
-
-**正在核查。** 两组真实不定 Heegner 点经原立方角色扭到同一秩一 $A$；重点是原全局点格的第一次群环导数与 $r_p$ 的有向范数。BKO 第一层 $v_p(\delta_\chi(v_+))=-1$。
 
 **R1285–R1287。** 固定域 Heegner 除子的 Siegel 单位配对保留两个运动纤维及固定域余限制。原范数差在每个原始除点的估值与奇 tame 角已付；相对 Jacobi 变形的两处二挠碰撞在同一 Honda 端点给原矩 $8J_{\pm,k}$。固定 $11^C$ 投影后仍须原零阶整轨的低矩非零。全公式与执行记录见本页首段的逐字归档。
 
@@ -42,10 +34,12 @@ R1280 给 $E_{24}$ 的三同源模型 $E_{-648}$ 与严格解析秩一曲线 $E_
 
 [完整证明](results/R1290-odd-layer-heegner-derivatives-on-one-fixed-rank-one-curve.md)。$B=E_{-8}$ 与 $E=E_{-648}$ 的带旧角色 Heegner 点都落在同一固定秩一曲线 $A=E_{-72}$。奇层 $n=2h+1$ 上，平凡或奇导子角色支撑的原全局饱和点格是 $\mathcal O[G_n]/J_n$ 的单生成模，由 $y_{E,n}$ 生成；首层整个 $A(K_1)$ 的 $p$ 主部 Sha 为零。兼容整商 $y_{B,n}=F(\gamma)y_{E,n}$ 满足 $F=\sigma\iota F$。实向量正规化后，$F$ 与 R1289 的 $P$ 相差固定有理比例和符号。原点格中某个整群环导数在其真模 $p^n$ 不为零，等价 $F^\prime(0)\ne0$，足以推出固定 $E$ 的整个通常主部有限。仍须无穷个不同的 $p$ 各有一个实际非零导数。
 
+## R1291 两个原 Honda 系统的固定旧导子循环范数
+
+固定分裂素理想 $\lambda\mid11$ 和指数 $C$，在一个正密度惰素集合上，同一个 $11^C$ 项相对 Galois 范数在全部 992 个原标记上消去位移后的椭圆单位。指定 Honda 矩正好等于剩余相对 Jacobi 商在此循环轨道上的归一化完整迹。原始除点处的非零范数差在此投影中全消，低矩的跨素数非零仍待证。[完整证明](results/R1291-a-fixed-length-old-conductor-norm-for-both-original-honda-moment-systems.md)。
+
 ## 最近实际同步
 
-补充实际同步：2026-12-07 22:33:45 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d082c10e62a71f8f382c321b17f86be9d04221c4**，相对568d15ee两README diff空。非快进时立即rebase重试。
+2026-12-07 22:36:07 UTC 已实际 git pull --rebase --autostash 至 origin/main **f69fbdbaecba407c6797c00fb0b82356e0fc9482**，相对 d082c10e 两 README diff 空。此前全部 pull、固定 README blob、19:35 私 QUEUE 状态和原留数勘误逐字保存在[截至 R1290 的交接](notes/2026-12-07-handoff-through-r1290.md)。上次实际同步后至迟一小时再次实际 pull。
 
-此前的逐次 pull、两个 README 的固定 blob、19:35 私 QUEUE 进行中状态及原留数勘误见[完整归档](notes/2026-12-07-handoff-through-r1289.md)。各次真实同步后至迟一小时再次实际 pull。
-
-补充实际同步：2026-12-07 22:36:07 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **f69fbdbaecba407c6797c00fb0b82356e0fc9482**，相对d082c10e两README diff空。非快进时立即rebase重试。
+2026-12-07 22:43:49 UTC，原发布会话中断后以 GitHub Contents API 逐件核验并补齐 R1291。已在提交 4d76caf8ac9bf32dc5b26a3e831d7cfc2d34bb36 读取根及题 README 的 blob，分别为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb，均与已核规则一致。上段的 22:36:07 UTC 保留为最近一次有回执的实际 pull。
