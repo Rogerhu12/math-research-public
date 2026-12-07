@@ -34,3 +34,20 @@ For **all** $0\le H\le.028$ the directed boxes in angle and amplitude give $J>.9
 Thus the whole nonlinear cylinder is an embedding with a single ordinary normal strip for every $|t|<.385$ throughout this amplitude interval. A smooth nonlinear extension across its one inequivalent entire edge into a fixed-metric positive cap and shoulder, including all cross-collisions with that cap, remains open.
 
 [Exact dyadic interval source](../scripts/r940_certify_the_complete_antipodally_centered_three_wave_cylinder_and_its_normal_strip.js)
+
+## Fixed-metric polar projection
+
+For an antipodal family with the specified three-wave first derivative, a degree $j$ horizontal field at the middle circle has antipodal sign $\left(-1\right)^{j+1}$, and its vertical component has sign $\left(-1\right)^j$. The quadratic degrees zero and six must therefore have zero vertical middle displacement, which is the condition $U_{\rm mid}=0$ there. Their tangential horizontal component is free. The six-wave homogeneous $U$ return is $-19.11403277$. Both actual quadratic returns were matched to within $1.4\,10^{-8}$ on the finest calculation. The remaining three-wave cubic return must have $W_{\rm mid}=0$. The squared angular strain source for a radial component at this odd order also vanishes at the middle: the first angular derivative is vertical there, and the second-order one is horizontal.
+
+Propagating the admissible polar data through the entire positive cap, mixed shoulder, and half-cylinder gives the following numerical residuals in $W$, in the normalization of the unit hemisphere tangent:
+
+| Cells per shoulder | Pole cutoff in radians | Forced cubic $W$ |
+|---:|---:|---:|
+| 256 | 0.004 | -7908.8138786 |
+| 512 | 0.002 | -7908.8107228 |
+| 1024 | 0.001 | -7908.8107356 |
+| 1536 | 0.0006 | -7908.8107612 |
+
+The computed homogeneous contribution is below $1.2\,10^{-16}$ in absolute value. On the finest grid the quadratic order join positions differ by less than $1.8\,10^{-14}$ and the largest checked quadratic strain coefficient is $1.41\,10^{-5}$. This supplies a numerical third-order obstruction for the specified $C^3$-in-time antipodal tangent and fixed initial metric. It does not exclude a less regular path or a new reference. The interval geometry and the exactly isometric central cylinder in the first two sections hold unchanged.
+
+[Physical polar source](../scripts/r940_project_the_nonlinear_center_residual_on_the_antipodal_three_wave_sphere_without_a_midplane.py) · [Run 47734022858, job 146349731898, all four actual complete half-sphere coefficient fields](https://github.com/Rogerhu12/math-research-public/actions/runs/47734022858/artifacts/16022678483), 8,178,298 bytes, SHA-256 `4b60ed947081b43db5da6de618d36d62208352453b0846aa4b6d3c50ed0d090e`.
