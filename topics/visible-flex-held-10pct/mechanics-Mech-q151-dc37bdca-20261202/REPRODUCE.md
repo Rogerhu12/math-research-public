@@ -354,3 +354,7 @@ python scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_
 ```
 
 输出`actual_H060_fixed_free80_8192_searches_and_material_cursors_after_the_half_step.json`。原保留组与新方向各自核实x、d、4203坐标／4197允许方向及完整源；每个父场的实差能决策另存小JSON。通过一条Armijo候选不等于已写入接受指针，两者分别核查。缺失末场时保留原停止记录，不代填收敛读数。
+
+## 345：30°同厚M15井、鞍两支
+
+脚本 `scripts/fold_a30_K81_M15_connected_role_from_one_measured_common_negative_section_4f20805d.py`（15403字节；SHA-256 `0c8f2d4ad982bbe85c1d3a6ef93190a07a44a272afd09be6705f6362b43895e8`）。井、鞍分别使用 `parameters/fold_a30_K81_M15_connected_minimum_from_one_measured_common_negative_section_4f20805d.json`（SHA-256 `057bbe54a255e2ece7c51bdbfe2f8549defdec9066a826e456702cf256c93ba5`）与相应 `saddle` 参数（SHA-256 `cc033925b293440a51fd07448645d606a836ed75e8453fff3e7033682a9fc035`）；各自作业登记保存全部命令行。共同源为333归档16047725919，原共同报告SHA-256 `c4ab90bc63f3fecd23e25f30896d9064838065baf1eec628ed8f9d0f0ea43542`；342小原件确认完整G3/G5与已存导数。分别用316井、336鞍的实根作引导；每支新截面仍执行原积分、驻场、反力和径向符号判据。输出 `a30_K81_M15_measured_connected_minimum.json`、`a30_K81_M15_measured_connected_saddle.json`；只在两端受理后以同源鞍减井计算净、膜、弯能。

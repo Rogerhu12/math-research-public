@@ -1,19 +1,41 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "344: receive the actual H060 fixed-finger free-pole 80-degree field, material searches and retained independent-source cursors after its measured half-step continuation, without new integration or equilibria.",
+  "purpose": "345: continue the 30-degree h=.00365 mm M15 minimum and saddle separately from the same accepted measured common negative section, reusing its native frame and radial derivative and the accepted M13 guide for each role.",
   "jobs": [
     {
-      "name": "read-H060-fixed-free80-actual-8192-field-and-searches-after-the-half-step",
-      "script": "read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py",
+      "name": "a30-K81-M15-minimum-from-the-measured-common-negative-section",
+      "script": "fold_a30_K81_M15_connected_role_from_one_measured_common_negative_section_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.json",
-        "--plan-sha256",
-        "9fff3ed97a73d45abb83aa4e4cdc365c2af5243b6876ef749387330131f1e9e4",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--request",
+        "parameters/fold_a30_K81_M15_connected_minimum_from_one_measured_common_negative_section_4f20805d.json",
+        "--request-sha",
+        "057bbe54a255e2ece7c51bdbfe2f8549defdec9066a826e456702cf256c93ba5",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "a30-K81-M15-saddle-from-the-measured-common-negative-section",
+      "script": "fold_a30_K81_M15_connected_role_from_one_measured_common_negative_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a30_K81_M15_connected_saddle_from_one_measured_common_negative_section_4f20805d.json",
+        "--request-sha",
+        "cc033925b293440a51fd07448645d606a836ed75e8453fff3e7033682a9fc035",
+        "--minutes",
+        "265"
       ]
     }
   ]
