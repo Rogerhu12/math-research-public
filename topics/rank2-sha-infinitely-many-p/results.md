@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1240（固定代数系数log线性型及有限族统一有限深度）**：[完整证明](results/R1240-bounded-depth-of-fixed-algebraic-logarithmic-forms-and-finite-families.md)。有效非零tensor且Frobenius保持系数直线时，深度≥S的素数上密度随S→∞为0；小格/活跃子集/多列Casoratian/近满minor全证。有限族可用真实Galois轨行空间W与U=∩σ^aW非零判据。当前惰性原标记的tensor、U及全精度比较尚未验证。
+
 - **R1239（真正跨p的固定对数统一有限深度）**：[完整证明](results/R1239-bounded-depth-of-fixed-algebraic-logarithms-on-prescribed-primes.md)。任意有限个固定非扭代数数、全部嵌入与任意ε，存在固定S使对数深度≥S的素数上密度<ε；故任意正密度Chebotarev类可保留统一深度界。全代数数Frobenius双半区插值、同一非零子式Norm整除/高度已独立证明。适用R1228实际odd项，仍需全even项的同精度比较。
 
 - **R1238（第二原惰性方向的完整四项公式）**：[证明](results/R1238-the-complete-mixed-inert-readout-and-two-digit-faber-reciprocity.md)。两位整Faber互反补齐严格primitive至q+2p−6；原h_(p+2)给两个高Eisenstein–Kronecker系数及一个含两低系数的LT修正，所有除p已付。真标记扩张源J满足D̂²J=F_(q+p+1)，加权读数为−h_(p+2)^(1/p)。仍缺无穷p全值非零。

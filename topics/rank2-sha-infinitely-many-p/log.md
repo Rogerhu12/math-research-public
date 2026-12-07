@@ -380,3 +380,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 08:19:17 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 归档截至R1236交接并同步R1237–R1239和两真实方向的新同mark比较。实际partial sparse clone/pull于08:00:30 UTC成功，run47776451009/job146484771844，真HEAD ce7268a03d7e6d4a2b37f15894b2daedcf3dfe95；从35b89ff6两README差异为空、blob不变，66MB/77MB clean。下一实际pull≤09:00 UTC。08:00本地终端重试仍unavailable，授权替代继续；07:22–07:29共享REST403已退避恢复。08:12:55复核私QUEUE本会话进行中、blob5c57919c53d2b3569e9f75af4e0e443bdc52446a。原完整Sha目标仍未完成；继续原marked值及有限精度even余项。
+
+### 2026-12-07 08:49:06 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1240：根独立核任意秩代数权log形式的small-grid与active-subset rank、同一Casoratian多列总重数、近满minor缺行代价、双Taylor指数全尾、Frobenius系数同倍及有限族U判据。亲读Roy/Philippon Theorem5.1原加性群陈述，不套用未付切向零估计。该定理只对合资格Frob；当前原惰性标记的有效tensor/U和whole finite-depth比较均仍开放。继续固定division-slopes与原一次余项。
