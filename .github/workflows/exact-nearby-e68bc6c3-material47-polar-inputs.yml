@@ -1,0 +1,44 @@
+name: Signed outer polar inputs for forty-seven material modes
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68bc6c3-material47-polar-inputs.yml
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Read current rules and verify the published physical input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          d="$RUNNER_TEMP/material47"
+          mkdir -p "$d"
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$d"
+          echo "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb  $d/physical-input.v8" | sha256sum -c -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-material47-input
+          path: ${{ runner.temp }}/material47/physical-input.v8
+          retention-days: 1
+      - name: Enclose the additional trace moments and prepare the full port columns
+        run: python topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R580-material47-polar-inputs.py "$RUNNER_TEMP/material47"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material47-polar-inputs
+          path: ${{ runner.temp }}/material47/material47-*.json
+          retention-days: 1
