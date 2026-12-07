@@ -1,7 +1,8 @@
 name: Certify a common material strip through the entire mounted sphere and its lower saddle
 on:
   push:
-    paths: ['topics/visible-flex-new-mechanism/computations/r940-complete-rigid-quadrant-belt-and-mounted-sphere.json']
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-complete-rigid-quadrant-belt-and-mounted-sphere.json'
 permissions:
   contents: read
 jobs:
