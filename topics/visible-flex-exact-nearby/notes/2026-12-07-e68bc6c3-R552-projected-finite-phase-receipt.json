@@ -208,5 +208,15 @@
         "activeMinimum": 8907
       }
     ]
+  },
+  "plateau": {
+    "variation": 0.0025954782429742002,
+    "trueB": [
+      0.6962766445270256,
+      0.7034369408429743
+    ],
+    "oppositeFaceMargin": 2.0265600359999997e-7,
+    "conditionalChordLow": 0.6447697638701093,
+    "conditionalChordHigh": 0.5960862088245129
   }
 }
