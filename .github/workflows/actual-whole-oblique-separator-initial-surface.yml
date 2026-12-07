@@ -1,0 +1,34 @@
+name: Build the complete initial surface around the new oblique material separator
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-wells-initial-surface-around-the-oblique-mounted-material-separator.json'
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        density: ['direct','0.12','0.08']
+    steps:
+      - name: Restore the world fields and whole-surface solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/5f3b2d0ee88acde212c2fcaed90103c4afe19b86 --jq .content | base64 -d > world.py
+          test "$(git hash-object world.py)" = "5f3b2d0ee88acde212c2fcaed90103c4afe19b86"
+          gh api repos/${{ github.repository }}/git/blobs/54f0fe0b0765adc42489885ddc1ba1dd0b252914 --jq .content | base64 -d > wells-original.py
+          test "$(git hash-object wells-original.py)" = "54f0fe0b0765adc42489885ddc1ba1dd0b252914"
+          gh api repos/${{ github.repository }}/git/blobs/feff239ee16c8120ac5cf5eace4014b8b41efd32 --jq .content | base64 -d > surface.py
+          test "$(git hash-object surface.py)" = "feff239ee16c8120ac5cf5eace4014b8b41efd32"
+          python -c "from pathlib import Path; p=Path('wells-original.py'); Path('wells.py').write_text(''.join(line for line in p.open() if not line.startswith('from r940_restore_')))"
+      - run: python -m pip install numpy scipy
+      - run: OPENBLAS_NUM_THREADS=1 python surface.py '${{ matrix.density }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole-physical-oblique-separator-surface-${{ matrix.density }}
+          path: skin/
