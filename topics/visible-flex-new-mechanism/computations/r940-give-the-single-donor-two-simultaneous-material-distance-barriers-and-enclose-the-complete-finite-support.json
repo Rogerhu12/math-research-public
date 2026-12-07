@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "verify.py": "72c5baac872089fbe90f4007527ccb8b149a8c06",
+    "price.py": "2bb118051945a028757dc0b4be13d12bee63f99d"
+  },
+  "archives": {
+    "obstacle": {
+      "id": 16035549400,
+      "sha256": "557b61986abf608257488da6a80e49116e65bd7b5ec640ab250d6ec3aaec8a6a"
+    }
+  }
+}
