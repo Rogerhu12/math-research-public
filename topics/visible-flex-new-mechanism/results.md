@@ -153,3 +153,5 @@
 
 - [34355 站解析初球的三阶场导和 220 步固定初度量实算](results/R940-the-selected-analytic-34355-site-sphere-has-resolved-material-jets-but-a-220-step-fixed-initial-metric-whole-surface-optimization-misses-the-required-bounds.md)。47833116011 二十五时完整场回存，真实受限几何与共同度量均未过。
 - [真实近直径材料点的 30 步投影同胚及完整二阶导](results/R940-thirty-small-projected-maps-carry-two-nearly-diametral-materials-on-the-complete-34355-site-analytic-sphere-with-independent-second-jet-checks.md)。47834533362 保初厚度和整像，两标真弦由 4.344826 降至 1.719659；相对度量实峰 122.991，去标像差为零。
+
+- [初态与后时共同变形的非饱和对数度量拟合和中间时刻复核](results/R940-the-initial-and-later-shapes-of-the-near-diameter-sphere-move-together-in-the-unsaturated-metric-fit-and-an-intermediate-time-violates-a-geometric-bound.md)。47836033591 同时松开初形和全部正时世界坐标，六步后 37 时复核仍见几何违反，实峰相对度量 122.358。
