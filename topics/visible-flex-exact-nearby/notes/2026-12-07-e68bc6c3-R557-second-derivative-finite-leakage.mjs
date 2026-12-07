@@ -83,20 +83,20 @@ const radialPrice=(()=>{
 
 const rp=(x,n,d=1)=>exp(scale(log(x),n,d));
 const rup=x=>[x[1],x[1]],rlo=x=>[x[0],x[0]],rmax=(x,y)=>x[1]>=y[1]?rup(x):rup(y),rmin=(x,y)=>x[1]<=y[1]?rup(x):rup(y);
-function bandBound(c,lower,upper){
+function bandBound(c,lower,upper,tail){
  const ends=[0,16,32,64,128,256,512,1024,2048,4096,8192];let ans=Z;
  for(let i=0;i<c.bands.length;i++)if(upper[1]>=I(ends[i])[0]&&lower[0]<=I(ends[i+1])[1])ans=rmax(ans,I(c.bands[i]));
- if(upper[1]>=I(8192)[0])ans=rmax(ans,actualRadialTail(c,I(8192)));
+ if(upper[1]>=I(8192)[0])ans=rmax(ans,tail(c,I(8192)));
  ans=rmin(ans,I(c.r));
- if(lower[0]>0n){const tail=actualRadialTail(c,rlo(lower));if(tail)ans=rmin(ans,tail);}
+ if(lower[0]>0n){const candidate=tail(c,rlo(lower));if(candidate)ans=rmin(ans,candidate);}
  return ans;
 }
-function radialLowPrefixes(c,orders){
+function radialLowPrefixes(c,orders,tail){
  const v=I(c.v),qmin=I(c.qmin),cut=new Set([0,1,2,...orders]);for(let j=3;j<=32;j++)cut.add(j);
  for(let p=5;2**p<orders.at(-1);p++)for(let t=1;t<=32;t++)cut.add(2**p+t*2**p/32);
  const grid=[...cut].filter(j=>j<=orders.at(-1)).sort((a,b)=>a-b),prefix={},blocks=[];let ans=Z,ans2=Z,worst=null;
  for(let i=0;i<grid.length-1;i++){
-  const lo=grid[i],hi=grid[i+1],lower=lo<2?Z:scale(rp(I(lo),2,3),2),upper=rp(div(add(scale(sq(I(hi)),9),v),sq(qmin)),1,3),R=bandBound(c,lower,upper),
+  const lo=grid[i],hi=grid[i+1],lower=lo<2?Z:scale(rp(I(lo),2,3),2),upper=rp(div(add(scale(sq(I(hi)),9),v),sq(qmin)),1,3),R=bandBound(c,lower,upper,tail),
    price=mul(add(sq(I(hi)),scale(v,2,9)),R);
   if(price[1]>ans[1]){ans=rup(price);worst={lo,hi,rawUpper:toFloat(R)[1],lambdaLower:toFloat(lower)[0],lambdaUpper:toFloat(upper)[1]};}
   ans2=rmax(ans2,mul(sq(add(sq(I(hi)),scale(v,1,9))),R));
@@ -104,17 +104,17 @@ function radialLowPrefixes(c,orders){
  }
  return {prefix,blocks:grid.length-1};
 }
-function priceActualRadialInLabelFourier(Js){
+function priceActualRadialInLabelFourier(Js,parameters,tail){
  const orders=[65536,131072,262144,524288,1048576,2097152,4194304,16777216],rows=[],constants=[];
- for(const c of currentRadialParameters){
+ for(const c of parameters){
   const v=I(c.v),a=div(scale(I(c.B),5,6),rp(I(c.m),2,3)),l1=rp(I(c.M),4,3),
    C=I(c.side==='south'?'7224.063':'4010.974'),
    a2=add(div(scale(C,5,6),rp(I(c.m),2,3)),div(scale(sq(I(c.B)),5,36),rp(I(c.m),5,3))),
    b2=mul(scale(I(c.B),8,3),rp(I(c.M),1,3)),c2=rp(I(c.M),7,3),beta2=rp(add(U,scale(v,1,9)),1,3),
-   Qe=div(rp(div(I(c.qmax),I(3)),2,3),I(c.d)),low=radialLowPrefixes(c,orders),coeffs={};
+   Qe=div(rp(div(I(c.qmax),I(3)),2,3),I(c.d)),low=radialLowPrefixes(c,orders,tail),coeffs={};
   for(const K of orders){
    const lambda=rlo(scale(rp(I(K),2,3),2));if(mul(lambda,I(c.A))[0]<I(2)[1])throw Error('lambda B monotonicity gate');
-   coeffs[K]=mul(actualRadialTail(c,lambda),rp(I(K),2,3));
+   coeffs[K]=mul(tail(c,lambda),rp(I(K),2,3));
   }
   constants.push({side:c.side,blocks:low.blocks,tailCoefficients:orders.map(K=>({K,Q160:coeffs[K].map(String),upper:toFloat(coeffs[K])[1],lowDerivativeSquaredQ160:low.prefix[K].moment.map(String),secondDerivativeMomentQ160:low.prefix[K].secondMoment.map(String),worst:low.prefix[K].worst}))});
   for(const J of Js){
@@ -157,10 +157,10 @@ function currentPrincipalFull(Js){
  }return {caps,constants,rows};
 }
 return currentPrincipalFull;})();
-export function priceSmallCurrentCaps(whole,turns){
+export function priceSmallCurrentCaps(whole,turns,{radialParameters=currentRadialParameters,radialTail=actualRadialTail}={}){
  const Js=[2**18,2**19,2**20,2**21,2**22,2**23];
  const principal={baseState:turns.baseState,sides:turns.roots.map(r=>({rootDerivativesPhiQ128:r.principalQ128}))};
- const form=formPrice(whole,principal,Js),radial=radialPrice(Js),angular=principalPrice(Js),from=a=>a.map(BigInt);
+ const form=formPrice(whole,principal,Js),radial=radialPrice(Js,radialParameters,radialTail),angular=principalPrice(Js),from=a=>a.map(BigInt);
  const rows=form.rows.map(f=>{const r=radial.rows.find(x=>x.side===f.side&&x.J===f.J),a=angular.rows.find(x=>x.side===f.side&&x.J===f.J);
   const value=add(add(from(f.combinedQ160),from(r.priceQ160)),from(a.priceQ160));
   return {side:f.side,J:f.J,K:[f.positiveForm.K,f.exactMoment.K,f.angularRemainder.K,r.K],radialDerivativeOrder:r.derivativeOrder,
