@@ -1,0 +1,43 @@
+name: Shorten actual crown paths on all three pieces and vary the two shoulder heights
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-shorten-macro-station-paths-at-separately-free-actual-heights-on-the-initial-crown.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the three source files for the true material longitude
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bba29c86ff629e1d27c5da8dccbbabf52ba80118" -o basecloud.py
+          test "$(git hash-object basecloud.py)" = 'bba29c86ff629e1d27c5da8dccbbabf52ba80118'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/375e12f95e6e855c0f88c718134b04c0fcf30fb0" -o r940_recover_the_whole_shortened_common_metric_cylinder_and_both_smooth_boundary_circles_at_arbitrary_fixed_material_coordinates.py
+          test "$(git hash-object r940_recover_the_whole_shortened_common_metric_cylinder_and_both_smooth_boundary_circles_at_arbitrary_fixed_material_coordinates.py)" = '375e12f95e6e855c0f88c718134b04c0fcf30fb0'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/fa64a11cfafbe21595629aba2e873913350bcd46" -o r940_close_every_central_longitude_of_the_shortened_oblique_disk_pair_by_a_smooth_nonconvex_fixed_length_return_and_test_the_full_two_sided_tube.py
+          test "$(git hash-object r940_close_every_central_longitude_of_the_shortened_oblique_disk_pair_by_a_smooth_nonconvex_fixed_length_return_and_test_the_full_two_sided_tube.py)" = 'fa64a11cfafbe21595629aba2e873913350bcd46'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e" -o r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py
+          test "$(git hash-object r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py)" = 'c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9d2932b66be1bfbc5c95c65b5b4199cbcf4f0942" -o eval.py
+          test "$(git hash-object eval.py)" = '9d2932b66be1bfbc5c95c65b5b4199cbcf4f0942'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16024376677/zip" > archive.zip
+          echo '1465cf5dcdc708b9ca5e75972419fe7254dfa4e8eff31ef6ef882e3b32a18f90  archive.zip' | sha256sum -c -
+          unzip -p archive.zip '*high-crown-stations-and-all-comparisons.npz' > high.npz
+      - name: Evaluate the complete initial crown and retain each physical short-chord path
+        run: python eval.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-independent-higher-crown-stations-and-optimized-initial-paths
+          path: out/
+          if-no-files-found: warn
