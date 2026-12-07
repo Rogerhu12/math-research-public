@@ -56,3 +56,38 @@ Here $d$ is the one physical nonsquare and $\zeta$ is the same primitive $p$-th 
 In fact $s^2\ge (p-3)/4$. Write $\eta$ for the Legendre symbol, take $\lambda$ nonsquare and $T_0(x)=1+\lambda x$. The set $U$ of simultaneous nonzero squares $x,T_0(x)$ has $4|U|=p-2+\eta(-1)$ by the quadratic Jacobi sum. On $U\times U$ set $A_{uv}=F_0(-du/v)$ and $B_{uv}=F_0(-dT_0(u)/T_0(v))$. Both matrices have rank at most $s$ over the very same residue field, since each multiplicative character contributes an outer product of two vectors. For $u\ne v$ the two radicands have opposite quadratic symbols: their ratio is $\lambda v/T_0(v)$ or its inverse. On the diagonal $F_0(-d)=1$. Their entrywise product is the identity. Expressing the entrywise product of sums of rank-one matrices as a sum of pairwise products proves $|U|\le s^2$ in this residue characteristic as well.
 
 For $F\le p^{3/4-\delta}$ the two bounds contradict each other for all sufficiently large $p$, proving integrality. For an integral point apply (17) of the integral-trace and Gram estimate with the original **cubic** $\theta$ (hence $f$), together with the principal CM-period bound, to get $D^{3/4}f\ge p^{1-o(1)}$ when $f\le p^{1-\delta'}$ for a fixed power margin; the complementary range gives the same exponent statement by letting $\delta'$ decrease. Equivalently this is its stated unconditional integral consequence. Since $F\le fD$, having $fD\le p^{3/4-\delta}$ would first force integrality and then contradict $D^{3/4}f\le fD$. This proves the theorem.
+
+## A single physical parity gives a conductor window independent of the Cartan discriminant
+
+For the bare cubic character above there is a second implication, valid for every original $K$ without measuring its conductor:
+$$
+                    f\le p^{11/20-\delta}
+           \quad\Longrightarrow\quad J\in\mathbf Z.                \tag{4}
+$$
+Only the even principal types on $X_{\rm ns}^+(p)$ are used. This gives a deterministic window at every sufficiently large $p$, including primes for which the divisor conditions in the exact-order estimate of R2057 Part III need not hold. It complements the larger two-orientation window (1).
+
+The finite coefficient in (3) in fact needs many Mellin characters of **each** parity separately. Work in the fixed algebraic residue field of characteristic $q>p+1$. Write $\psi(x)=\zeta^x$, and, allowing an arbitrary common nonzero additive frequency $a_0$, put
+$$
+ F_0(v)=\sum_{x^2=d+v}\psi(a_0x),\qquad 
+ C=-d,\quad B=-a_0^2/4,\quad P(t)=Ct+B/t.
+$$
+Let $\eta$ be the quadratic character of $\mathbf F_p^\times$. For a multiplicative character $\alpha$ put $G(\alpha)=\sum_{t\ne0}\alpha(t)\psi(t)$. The quadratic Gauss sum and completion of the square give the exact identity
+$$
+ \sum_{v\ne0}\alpha^{-1}(v)F_0(v)
+       =\frac{G(\eta)}{G(\alpha)}
+           \sum_{t\ne0}(\alpha\eta)(t)\psi(P(t)).                   \tag{5}
+$$
+Indeed $x^2-d$ is nonzero for every $x$, so insert $G(\alpha)\alpha^{-1}(x^2-d)=\sum_{t\ne0}\alpha(t)\psi(t(x^2-d))$ before summing over $x$. This holds also at $\alpha=1$ with $G(1)=-1$. All Gauss factors are nonzero in the given residue field by $G(\alpha)G(\alpha^{-1})=\alpha(-1)p$ for nontrivial $\alpha$.
+
+For a chosen physical parity $\alpha(-1)=\sigma$ put $e=\sigma\eta(-1)$, $X(t)=\psi(P(t))$, and $H_e(t)=X(t)+eX(t)^{-1}$. Since $P(-t)=-P(t)$, Fourier projection in (5) identifies the number $s_\sigma$ of nonzero coefficients of $F_0$ in that parity with the entire multiplicative Fourier support size of $H_e$ (the multiplier $2$ is a unit). For the integer polynomials $D_0(Z,e)=2$, $D_1(Z,e)=Z$, $D_{n+1}=ZD_n-eD_{n-1}$ one has $D_n(X+eX^{-1},e)=X^n+e^nX^{-n}$. On the original $\mathbf F_p^\times$ the two identities
+$$
+       P(t)+7P(7t)=10P(5t),\qquad P(t)-7P(7t)=-48Ct
+$$
+are exact. Hence in the same residue field
+$$
+ H_e(t)D_7(H_e(7t),e)-D_{10}(H_e(5t),e)
+       =e\big(\psi(48Ct)+\psi(-48Ct)\big).                          \tag{6}
+$$
+This single identity works for both signs. Multiplicative dilation of $t$ preserves Fourier support, and a pointwise product multiplies its support bound. Thus the number of Mellin characters on the left is at most $O((1+s_\sigma)^{10})$ with an absolute constant. The right has all $(p-1)/2$ even characters in its support: each coefficient is twice a nonzero Gauss sum times a unit. Here $p>37$ ensures $48C,5,7$ are nonzero. This proves $s_\sigma\gg p^{1/10}$ separately for each sign.
+
+At an original pole, (2) for $\chi_+=\theta$ alone gives $s_+\ll p^{o(1)}(1+f^2/p)$. All the selected even $g$ descend already to the rational normalizer quotient and the calculation takes place at the single original pole, independent of $K$ and the conductor of $\epsilon$. This contradicts the just-proved lower bound when $f\le p^{11/20-\delta}$. This proves (4). The character used in (5) is the bare physical Cartan line with coefficient one. The separate-parity bound here has not been asserted for a general cubic weight inside the square-root fiber.
