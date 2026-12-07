@@ -382,3 +382,5 @@
 - [R528. R528-two-full-radial-borders-with-the-actual-physical-rotation-row](results/R528-two-full-radial-borders-with-the-actual-physical-rotation-row.md)：两个真全径低边框已含物理phase行，逆<805966/452440；新增metric参数的非线性实际窗仍未过。
 
 - [R525. R525-the-whole-radial-impedance-to-airy-comparison](results/R525-the-whole-radial-impedance-to-airy-comparison.md)：实际共同径向D0到Airy主项及κ2/(5κ1)的全频定量余，J524288两帽j/D0半权<.002702/.164399；包含整个远端Robin。
+
+- [R530. The complete physical cap graphs in the locked Frobenius variables](results/R530-the-complete-physical-cap-graphs-in-the-locked-frobenius-variables.md)：同锁两真raw/设计握帽在实际Wronskian系数下均有双半权紧误差；径向/精确矩/两侧shift/变角/完整低余均付，补R518实际Fredholm前提，未给有效截断或非线性零。
