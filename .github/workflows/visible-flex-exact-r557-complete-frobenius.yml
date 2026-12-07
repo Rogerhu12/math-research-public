@@ -1,0 +1,54 @@
+name: visible-flex R557 complete same-point Frobenius
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-flex-exact-r557-complete-frobenius.yml'
+permissions:
+  contents: read
+jobs:
+  directed-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R551-current-conformal-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-full-form-in-label-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-radial-in-label-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-principal-in-label-fourier.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-whole-first-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R556-current-two-turns-receipt.json
+      - name: Actual pull and unchanged-rule checks
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u '+%Y-%m-%d %H:%M:%S.%N UTC'
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Full directed cap assembly and exact short receipt
+        run: |
+          node topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius.mjs > /tmp/r557-complete.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, json
+          raw=Path('/tmp/r557-complete.txt').read_bytes()
+          expected=Path('topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius-receipt.json').read_bytes()
+          actual=raw[:raw.rfind(b'BYTES ')-1]
+          assert actual==expected, (len(actual),len(expected))
+          receipt=json.loads(actual)
+          assert len(receipt['rows'])==10
+          print('EXACT REPLAY',len(actual),'bytes SHA256',hashlib.sha256(actual).hexdigest())
+          for row in receipt['rows']:
+              print(row['side'],row['J'],row['completeUpper'])
+          PY
