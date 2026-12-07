@@ -10,7 +10,7 @@
 
 [整理前完整H及全部更早读取链](https://github.com/Rogerhu12/math-research-public/blob/902373eb8e6b5404ce3fc2277f1b27e0a2e965fa/topics/visible-flex-larger-amplitude/HANDOFF.md)保留旧结论、实际输入、行政及未知尾责任。本页只作当前导航，完整证明/原源/参数仍在各正文；[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)的未解项继续，不重做已登记结论。
 
-[R1395](results/R1395-explicit-flat-polar-cores-and-regular-angular-modes.md)已给两条全显式平端旋转g，每个固定j≥2都有非零强平Jacobi线；对数间距型完整Cauchy传输≤exp(Cj)，单指定外线可用六throat谱调节及独立η横截精确命中。全参考曲率<2.45，纯有理四盒核十进制及binary64各exit0。只付线性输入/参考几何，不是任意北全口、非线性逆或完整闭面。14阶环带完整结论已原生推639054b1，新增两冷源和所有实际失败均付。
+[R1395](results/R1395-explicit-flat-polar-cores-and-regular-angular-modes.md)已给两条全显式平端旋转g，每个固定j≥2都有非零强平Jacobi线；对数间距型完整Cauchy传输≤exp(Cj)，单指定外线可用六throat谱调节及独立η横截精确命中。全参考曲率<2.45，纯有理四盒核十进制及binary64各exit0。只付线性输入/参考几何，不是任意北全口、非线性逆或完整闭面。 [完整三源/固定word数值](notes/2026-12-08-explicit-flat-tail-fixed-linear-response.md)已冷复验：j4 literal线同t经9档加密det从3.72e−4到1.89e−13；primitive核16/32panels，原4panel误差及旧三block失败完整留。未付按真实北幅归一的内场/曲率。14阶环带完整结论已原生推639054b1，新增两冷源和所有实际失败均付。
 
 ## 当前：三重对称北盘与完整有号南域
 
@@ -24,9 +24,7 @@
 
 δE仍须真实握口，裸相移始终同像。[R1393](results/R1393-signed-phase-height-barrier-on-a-convex-flat-core-disk.md)完整有号最大原理/四冷字整数核已推，排指定强双轴roll正桥，并给真Euclidean自由平核。公开旧核心只在r≤ρ使用，辅助外延C³不够；新非负C³单轴核/全二jet负K桥继续，完整canonical E*须冻结。[完整11源/冷字/真XYZ及端矩](notes/2026-12-08-single-roll-physical-collar-and-endpoint-moment.md)已公开fdbbca92/a216d1ce：最密Q160×64真实Gram3.48673ppm，整canonical参考亦失败。e3=−.047174与旧t4平窗trial不相容，不外推所有C²。普通正盘同g J17/19/21真G3.91e−10/5.60e−11/5.53e−12已至原容差，不能替旧J7桥。新C∞门保持r≤.0681严格Euclidean g，另近脐口；[完整新输入/七源/真实微分](notes/2026-12-08-gated-flat-disk-and-analytic-cartesian-refinement.md)已公开bec0dde7：同E★8→11阶实际G9.13984e−11→4.70458e−11，仍未原容差。14阶拆分后完整返真G4.59078e−11；原两次137仍留。近脐整帽J15真G9.55e−9，仍未原精度；指数平端相容及全角尾未付，不能用很小roll藏固定缺陷。宏厚全闭仍开。
 
-[R1392](results/R1392-embedded-umbilic-overhanging-caps-and-a-same-metric-twofold-family.md)已付同rim三数据的任偶k≥4正帽与同g、脐极、真实像变D2小族；当前盒C<1.31/支持>.96。完整范围及原独核见证明，局部帽不替全闭返回。
-
-[R1394](results/R1394-signed-smyth-caps-at-prescribed-negative-rims.md)已完整证明并公开0771c108：任偶k≥4、P>0、−1<p*<0及(k−p*)²−(k+1)²<KP²<0有真脐极解析有号浸入盘，完整冷源99be1402。纯k负圈spin绕−k，不能保全负K直接连续到n>0的绕0北口；嵌入、厚度和全口匹配未付。osc改旋转支及宽浅新g，完整Codazzi/全n,m,ℓ/脐极可积分消元；真实Gauss/物面仍失败。现直接真开平握南盘连大负北口，避免把正K脐锁当必须中间关；首轮实材料.20450D但南G.2811、C11.69、单姿X.24098，不报闭合。spatial两整正盘加浅南并重解whole g，原折支实际绕过折点仍幅不足/CD超18，继续新输入。
+R1392已付同rim三数据的正脐帽与局部D2同g小族；R1394付指定负rim区间的有号Smyth脐盘及纯k负圈spin限制。全部证明、原完整输入和旧D2南失败见[01aabffd固定H](https://github.com/Rogerhu12/math-research-public/blob/01aabffd865223bafba8c6e08537964ccb205561/topics/visible-flex-larger-amplitude/HANDOFF.md)及原结果，不转借新C3全闭。
 
 ## 已登记分支与完整失败账
 
@@ -40,4 +38,4 @@ R1383/1384宽窗及R1390近脐D2平握只在各自合格静态receiver上适用�
 
 此前全部原生/CI实际读取链及逐次三规空差，见[本次恢复前固定H](https://github.com/Rogerhu12/math-research-public/blob/dbeffc89113af82aa29c1f8c4063f072df5627af/topics/visible-flex-larger-amplitude/HANDOFF.md)。API不冒实际pull。
 
-恢复后实际pull/read（每次立即比较三规）：`06f3da1360fc191bdbd7d61a777f730a53069154`、`73733ca2fc2f2c2203ca4e7d920133c7ac84d82d`、`446a21fb1f4dff50a0e34e0a112cfc1507e82922`、`a2caf26de5dd4e67caa7485952ba17c0eb8d8420`、`5bbe14d01590b7102e2b42501a519523ad7527f0`、`1ad5ed0d3478d4be0abf384e11e13c2a0471dbb0`、`1b91883f38568600dc69242891af1eb46b784835`、`869c7c330273da5abae29a97e0335a54293388b8`。20:26起全部实际读取与NFF重试链已逐次记入[639054b1固定H](https://github.com/Rogerhu12/math-research-public/blob/639054b106d644741e39d6a33edd0063f6a71574/topics/visible-flex-larger-amplitude/HANDOFF.md)；三规均空差。该次及更早完整读取链见[固定60bec H](https://github.com/Rogerhu12/math-research-public/blob/60bec1d635668014a35031f2b4b4133be10f26ce/topics/visible-flex-larger-amplitude/HANDOFF.md)。
+恢复后实际pull/read（每次立即比较三规）：`a6c21d43483cd4b6f082cc79fba68d0156abeca1`、`06f3da1360fc191bdbd7d61a777f730a53069154`、`73733ca2fc2f2c2203ca4e7d920133c7ac84d82d`、`446a21fb1f4dff50a0e34e0a112cfc1507e82922`、`a2caf26de5dd4e67caa7485952ba17c0eb8d8420`、`5bbe14d01590b7102e2b42501a519523ad7527f0`、`1ad5ed0d3478d4be0abf384e11e13c2a0471dbb0`、`1b91883f38568600dc69242891af1eb46b784835`、`869c7c330273da5abae29a97e0335a54293388b8`。20:26起全部实际读取与NFF重试链已逐次记入[639054b1固定H](https://github.com/Rogerhu12/math-research-public/blob/639054b106d644741e39d6a33edd0063f6a71574/topics/visible-flex-larger-amplitude/HANDOFF.md)；三规均空差。该次及更早完整读取链见[固定60bec H](https://github.com/Rogerhu12/math-research-public/blob/60bec1d635668014a35031f2b4b4133be10f26ce/topics/visible-flex-larger-amplitude/HANDOFF.md)。

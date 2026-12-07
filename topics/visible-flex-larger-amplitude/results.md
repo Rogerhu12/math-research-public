@@ -109,6 +109,8 @@
 
 ## 分卷、补充与固定历史
 
+- [R1395固定word实际数值](notes/2026-12-08-explicit-flat-tail-fixed-linear-response.md)：三独立冷源与同参数的真实Jacobi线加密，非线性/整闭未付。
+
 - [续索引](results/INDEX-after-R770.md)
 - [后续结论索引](results/INDEX-after-R874.md)
 - [原索引全文](https://github.com/Rogerhu12/math-research-public/blob/56663882b101566dc1d85aacf8f388a33b3f6d5a/topics/visible-flex-larger-amplitude/results.md)
