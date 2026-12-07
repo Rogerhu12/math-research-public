@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "prepare_oblique.py": "53471b3c06c4f535ff4de483ee39f01db87bb0af",
+    "measure.py": "8f24bee65278647f7f565bce83f6fa8d70f4e7c9",
+    "sections.cpp": "bbd7b7b9fc3aa460d26236cf887069bf83b52e2a"
+  },
+  "archives": {
+    "angular": {
+      "id": 16044266757,
+      "sha256": "87583ca809f8fe86e6536886a40ce5b0cfbd115975903ded50238c7c54080634"
+    },
+    "fine": {
+      "id": 16043748176,
+      "sha256": "d6b48e073f059fcf8a3f7e9eacb646b89645f13e7e0f9eb2992db17908b56b11"
+    }
+  }
+}
