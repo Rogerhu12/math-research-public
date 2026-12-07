@@ -1,0 +1,8 @@
+{
+  "source_commit": "ed9f104b473e1875e2fb314a9e834cc76b0c9bff",
+  "retained_current_manifest": "results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199953293,
+  "registry_sha256": "35aea9b9137c7cea0c9ad3cb516df080b1abe34a3759441b8c1f0d7e86f788f7"
+}

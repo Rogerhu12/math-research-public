@@ -7797,6 +7797,14 @@
       "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     },
     {
+      "path": "results/runs/47601112973/extension-50-rules-refresh/run.json",
+      "bytes": 1562,
+      "sha256": "88d1d90e5af72049c7db475fe6ac0f04bad5dd3314d1f1f8de7e329e6968d911",
+      "git_blob": "92e912c640227e810e9dc318d3be8f9384b4b56d",
+      "source_commit": "ed9f104b473e1875e2fb314a9e834cc76b0c9bff",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
+    },
+    {
       "path": "results/runs/47601112973/extension-6-rules-refresh/run.json",
       "bytes": 1561,
       "sha256": "c9cd3b27a5323f6380f2a647d5c885da0203e6a7e04d8bbe1f06a05c48c38df0",
