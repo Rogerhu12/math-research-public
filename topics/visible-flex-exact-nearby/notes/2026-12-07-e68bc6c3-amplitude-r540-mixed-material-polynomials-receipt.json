@@ -1,0 +1,34 @@
+{
+  "fractionBits": 1024,
+  "amplitudes": [
+    7.76e-7,
+    0.000007439
+  ],
+  "jointUpper": 0.000008215,
+  "logRadius": 9.597182273864755e-11,
+  "logSlope": 2.8078613281250026e-8,
+  "mobiusToPhysicalExpStrip": 1.1196272775574867,
+  "angularDegrees": [
+    3,
+    7
+  ],
+  "maxDtW": 0.00003924582553678405,
+  "maxDtPhysicalBtt": 0.000003777526280002884,
+  "rows": [
+    {
+      "degree": 373,
+      "denominator": 7,
+      "relative8192": 5.163040774235711e-113
+    },
+    {
+      "degree": 791,
+      "denominator": 35,
+      "relative8192": 9.058655654045309e-50
+    },
+    {
+      "degree": 479,
+      "denominator": 14,
+      "relative8192": 4.048042983258295e-97
+    }
+  ]
+}
