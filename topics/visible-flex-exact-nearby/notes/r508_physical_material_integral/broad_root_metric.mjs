@@ -28,6 +28,13 @@ for(let side=0;side<2;side++){
  const z0=M0.evaluate(dom,U,dom),z1=M1.evaluate(dom,U,dom);
  if([z0,z1].some(z=>abs(z.uError)||abs(z.kError)))throw Error('derivative has flat remainder');
  drows.push({du:z0.u.slice(0,3).map((a,j)=>toFloat(scale(sub(z1.u[j],a),j===2?2:1))),dk:z0.k.slice(0,3).map((a,j)=>toFloat(scale(sub(z1.k[j],a),j===2?2:1)))});
+ const exact=sub(root,M.southJoin),rm=M.evaluate(exact,U,exact),r0=M0.evaluate(exact,U,exact),r1=M1.evaluate(exact,U,exact);
+ if([rm,r0,r1].some(z=>abs(z.uError)||abs(z.kError)))throw Error('moving-root derivative has a flat remainder');
+ const shift=scale(div(sub(r1.k[0],r0.k[0]),rm.k[1]),-1),dc=drows[drows.length-1];
+ const total=(field,j)=>add(sub(z1[field][j],z0[field][j]),scale(mul(shift,mm[field][j+1]),j+1));
+ dc.rootMotion=toFloat(shift);
+ dc.alignedU=[0,1,2].map(j=>toFloat(scale(total('u',j),e**j)));
+ dc.alignedKap=[0,1,2,3].map(j=>toFloat(scale(total('k',j+1),-(e**(j+1)))));
  const ub=mm.u[0],wi=mul(radiusTmp(side),exp(sym(I('.0000201'))));
  const uk=[ub,scale(mm.u[1],e),mm.u[2]],wk=[wi,scale(mul(wi,ub),e),scale(mul(wi,add(mul(ub,ub),mm.u[1])),1,2)];
  const kap=Array(4);
