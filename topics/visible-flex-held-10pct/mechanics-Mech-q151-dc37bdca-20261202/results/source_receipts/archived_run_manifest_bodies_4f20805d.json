@@ -9531,6 +9531,14 @@
       "git_blob": "7ff90c50170c386c5e80a2331fd32fde215007b7",
       "source_commit": "32e062b670db391aba3977576465b3b1eb02f345",
       "producer_script": "read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/run.json",
+      "bytes": 2752,
+      "sha256": "78c7ac0d949d0680e5fc25aed036195d7519d9f06d446c42a377aa90a03c9403",
+      "git_blob": "5363b1fe7cd34fd3a268f340b824b33b79bbed98",
+      "source_commit": "451cf13775b762cd02e49c5de3c3a1047996e722",
+      "producer_script": "receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py"
     }
   ]
 }
