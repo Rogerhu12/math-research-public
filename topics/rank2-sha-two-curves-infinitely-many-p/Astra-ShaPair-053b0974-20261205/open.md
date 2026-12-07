@@ -179,3 +179,7 @@ R151已把每个真实137原最高角系数保frame/全部34分支搬到同一�
 ## Compact控制不能免去原点障碍
 
 [R154](results/R154-compact-control-at-the-anticyclotomic-augmentation.md)给真实rank≥4 CM反例及正确单射/余核公式：高层rank1并不限制全finite reversed Selmer为rank1。Castella主ThB的κ非零判据仍由discrete控制和char支撑等价成立。不能引用该Prop6.2.1印出的compact isomorphism来完成本题；R153只专门化自己的两个实际类，完全不依赖此满射。
+
+## R155后的真实有限层非幂
+
+[R155](results/R155-the-one-axis-power-test-for-the-original-robert-derivative.md)将同一original派生Robert类完全落到单侧division field内的V_{p,h}，保full old norm、wild twist、Hilbert90根和角权。现在一个足够的待证命题是：对每个有限素集S，存在允许split p∉S及h≥1，使V_{p,h}不是F0中的p^h次幂。此处h可以随p增长；无需首层unit。这个命题仍未证明；该类处处unramified并在p split的性质不自动给其非平凡。

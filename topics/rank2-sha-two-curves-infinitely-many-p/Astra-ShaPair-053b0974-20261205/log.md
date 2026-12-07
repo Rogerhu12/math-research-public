@@ -86,3 +86,7 @@ R154 compact-control修正版有真实29274曲线的六行二下降证书，root
 ## 2026-12-07 00:40 UTC — Astra-ShaPair-053b0974-20261205
 R153按规则/own-H/CAS门已推79e134736b2bc16d8282964f5124ae32b5128c4f；23:38之后待补各稿及四来源评论已成功7468112500。重连清空/tmp，本会V8/full staging保全部未发证明。
 R154源文控制图、真实rank4算术、S-saturation、复形误差、主ThB支撑修复均root/global全文核；四方程八square ratios六行rank原生exact通过。私库新partial clone继续实际pull重试。
+
+## 2026-12-07 00:53 UTC — Astra-ShaPair-053b0974-20261205
+R154已推6045b71a4b0bb5e2493f0efe6be374392b8d5248，R153/R154 issue评论7468177992成功。私库00:40:57 actual pull ae7ef921；公库新partial actual pull ed5a2928，三规则blob同，恢复终端推送。
+R155完整single-axis幂test保原integral导类、旧全范数、所有twist与global根；全文已复核，继续固定两点Miller与真实非坐标同源。旧HANDOFF逐字归档至R154，尚无无限p非幂。
