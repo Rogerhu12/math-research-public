@@ -1,0 +1,47 @@
+name: Transfer the vertical tangent through the whole genuine upper flat cylinder
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-common-flat-annulus-above-the-actual-crown-mixed-smoothing-layer-at-three-new-stations.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the three source files for the true material longitude
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy python-flint
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bba29c86ff629e1d27c5da8dccbbabf52ba80118" -o basecloud.py
+          test "$(git hash-object basecloud.py)" = 'bba29c86ff629e1d27c5da8dccbbabf52ba80118'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/375e12f95e6e855c0f88c718134b04c0fcf30fb0" -o r940_recover_the_whole_shortened_common_metric_cylinder_and_both_smooth_boundary_circles_at_arbitrary_fixed_material_coordinates.py
+          test "$(git hash-object r940_recover_the_whole_shortened_common_metric_cylinder_and_both_smooth_boundary_circles_at_arbitrary_fixed_material_coordinates.py)" = '375e12f95e6e855c0f88c718134b04c0fcf30fb0'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/fa64a11cfafbe21595629aba2e873913350bcd46" -o r940_close_every_central_longitude_of_the_shortened_oblique_disk_pair_by_a_smooth_nonconvex_fixed_length_return_and_test_the_full_two_sided_tube.py
+          test "$(git hash-object r940_close_every_central_longitude_of_the_shortened_oblique_disk_pair_by_a_smooth_nonconvex_fixed_length_return_and_test_the_full_two_sided_tube.py)" = 'fa64a11cfafbe21595629aba2e873913350bcd46'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e" -o r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py
+          test "$(git hash-object r940_evaluate_a_whole_flat_outer_annulus_and_four_planar_open_seats_on_a_finitely_bending_mixed_curvature_translation_disk.py)" = 'c1d3c65ae3e90fc90ce3397b6c5b7790841fdb9e'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0b812f462cda7662f28c60d691cd7428d10c83b1" -o directed.py
+          test "$(git hash-object directed.py)" = '0b812f462cda7662f28c60d691cd7428d10c83b1'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cb746cacf504356d1b3fc1d495cafc441d792ce9" -o rangegate.py
+          test "$(git hash-object rangegate.py)" = 'cb746cacf504356d1b3fc1d495cafc441d792ce9'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/888e86ccc37cbe9ea448a1867fefad13959efde0" -o eval.py
+          test "$(git hash-object eval.py)" = '888e86ccc37cbe9ea448a1867fefad13959efde0'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16021652868/zip" > archive.zip
+          echo 'ed36e64f0b3f9336553a4157a3ea0e0c2d768baa0ede024af32b4ae20436875f  archive.zip' | sha256sum -c -
+          unzip -p archive.zip '*actual-crown-four-mark-paths-652.npz' > cloud.npz
+      - name: Evaluate the complete initial crown and retain each physical short-chord path
+        run: python eval.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-high-crown-cone-and-certified-complete-uniform-flat-cylinder
+          path: out/
+          if-no-files-found: warn
