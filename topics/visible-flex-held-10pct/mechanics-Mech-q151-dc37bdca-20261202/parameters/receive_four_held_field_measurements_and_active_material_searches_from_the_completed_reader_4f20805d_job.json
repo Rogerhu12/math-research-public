@@ -1,0 +1,14 @@
+{
+  "name": "receive-four-measured-held-fields-and-their-active-material-searches",
+  "script": "receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.json",
+    "--plan-sha256",
+    "7fda253b9222a515b747846e1025b13ca9e171018342743c64bbf10d9aae006a",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
