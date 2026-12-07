@@ -91,8 +91,8 @@ def main(inp,out,index):
     raw=physical(rad,256,49)
     low=physical(rad,128,25)
     comparison=np.max(abs(raw['six'][::2,::2]-low['six']))
-    U,N=view(upper,16,16);X,M=view(raw['six'][:,:,0],raw['outward'],12,16)
-    sU,sN=view(upper,8,8);sX,sM=view(raw['six'][:,:,0],raw['outward'],8,8)
+    U,N=view(upper,normal,16,16);X,M=view(raw['six'][:,:,0],raw['outward'],12,16)
+    sU,sN=view(upper,normal,8,8);sX,sM=view(raw['six'][:,:,0],raw['outward'],8,8)
     def objective(v):return -min(price(U,N,X,M,v))
     bounds=[(-math.pi,math.pi)]*3+[(0.,2.2),(0.,2.3),(-1.8,1.8)]
     opts=[]
@@ -111,7 +111,7 @@ def main(inp,out,index):
         fine.append((ans.x,float(ans.fun)))
     v=min(fine,key=lambda a:a[1])[0]
     # A much finer true pair mesh than the fit; same pose for every pair.
-    cU,cN=view(upper,2,4);cX,cM=view(raw['six'][:,:,0],raw['outward'],2,4)
+    cU,cN=view(upper,normal,2,4);cX,cM=view(raw['six'][:,:,0],raw['outward'],2,4)
     final=chunks_price(cU,cN,cX,cM,v)
     Q=Rotation.from_rotvec(v[:3]).as_matrix()
     q=raw['six']@Q.T;q[:,:,0]+=v[3:]
