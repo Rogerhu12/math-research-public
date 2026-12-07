@@ -47,6 +47,8 @@ def mesh(archive,t,n,m):
     vu=np.interp(ph.ravel(),pa,ta,period=2*np.pi).reshape(ph.shape)
     vl=np.interp(ph.ravel(),pb,tb,period=2*np.pi).reshape(ph.shape)
     th=(1-row)*vu+row*vl
+    # Keep exact material colatitudes even when the FEM angular grid does not divide 4096.
+    th=th+(v0-th[0])*(1-row)**12+(v1-th[-1])*row**12
     assert np.min(vl-vu)>.3
     di=np.stack([np.sin(th)*np.cos(ph),np.sin(th)*np.sin(ph),np.cos(th)],axis=-1)
     raw=radius(ph,th);e0=r0-raw[0];e1=r1-raw[-1]
