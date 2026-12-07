@@ -1,0 +1,8 @@
+{
+  "source_commit": "642441c9aa7874fe949aff023a320090f172818a",
+  "retained_current_manifest": "results/runs/47829089007/extension-1-read-a90-M17-third-saddle-section-and-measured-same-thickness-barrier/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2409,
+  "tracked_directory_before_bytes": 199999040,
+  "registry_sha256": "8d3d448a3bd2e6af96e8e9c3d0909dc7275ed3cf6ef983e51ea531253a0ee085"
+}
