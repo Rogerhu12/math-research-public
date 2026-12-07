@@ -77,3 +77,7 @@
 ### R193：同一Fourier格中的两原普通首导与两原辅助角
 
 [完整证明](results/R193-the-two-actual-angles-and-the-ordinary-derivatives-in-one-fourier-lattice.md)。真正Q²两步同源保每个旧标与dual微分，直接读R168/R180两原star而无需full-old Q。只加CV、CGΣ两列；所有非Q Fourier频率的DFT给两纯格不变和真实mixed商O/p^k⊕O/p^a。两个原charge后的像精确为〈B/p^k,J/p^a〉，其长由两列与真实B1J2−B2J1的2×2 Smith给出。普通与角条件不得独立累加。p61/Q74177实物例在同一框架给两原B=(49,34)、物理角(30i,0)及两个d0单位，实际mixed minor为unit；完整可重算证书已独跑。仅排普遍成比例关系，无无限素数结论。
+
+### R192 补篇：固定权二投影的逐精度有限公式
+
+[完整证明](results/R192-supplement-the-finite-precision-tail-of-the-fixed-ordinary-weight-two-projections.md)。D_[a]为经典weight1 theta，固定tame、p层≤p^{2a+2}且p-central平凡，在各原multiplicative det-cusp图与D模p^a相同。真实U双陪集逐层降，2a+1步至K0(p)；固定tame covector配三次R_p(U)杀p-new及目标nonordinary root，DR2.19付原Petersson的精确归一。每图至多4B0个原输入系数、index≤B0p^{2a+4}，无随p变的Sturm输出或未知p单位。未求原M′与该row的积分比较标量，亦未证明任一row非零。有限Euler-prime分解的每项真trilinear为零，变层无限和不可逐项投影。

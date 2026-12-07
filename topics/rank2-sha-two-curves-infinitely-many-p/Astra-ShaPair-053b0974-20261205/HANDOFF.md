@@ -24,6 +24,8 @@ R192用到CFJ Prop2.8/Th3.2、Darmon–Rotger Lem2.19、Dimitrov–Nyssen测试�
 
 **R192同一固定权二普通投影。** [完整证明](results/R192-the-two-original-first-derivatives-on-one-fixed-ordinary-weight-two-form.md)已推5acba84d88d9d3c732ed4ebc068209726f62a7c3。2473单侧ray分出两原slot，4129给同dominant的非零四因子reference；保全部2/3/73/137旧算子、两变权s,r、probability Haar和Igusa微分。真正双线性square comparison于u=s+2r=0给M′137=0⇔L0 e_ord(h_A D)=0、M′219=0⇔L0 e_ord(h_B D)=0，D为实际Gaussian log(bar z/z)/(2log(1+p))输入。不对L0或主投影求导，不需analytic Shimizu preimage。重复minor roots的Euler式和权一companion的near-hol分解自足；八项Tunnell整数参考独立复算。D非classical；精确多det/cusp U_p极限仍须非零。R175原全球边界和原T²公式保留，不以m=8其他Teich分支非零付原首导。
 
+**R192逐精度补篇。** [完整证明](results/R192-supplement-the-finite-precision-tail-of-the-fixed-ordinary-weight-two-projections.md)将D模p^a用固定tame、p层≤p^{2a+2}的经典weight1 theta代替；仅用同一组multiplicative Tate charts的逐系数整性，不宣wild cusps整。2a+1次U降至K0(p)，(U−β)(U²−ε(p))/((α−β)(α²−ε(p)))加固定tame Sturm covector精确给原normalized投影模p^a，至多每chart 4B0个系数，最大index B0 p^{2a+4}。DR2.19真pairing相消保全部旧向量；原M′比较标量的积分值未确定。有限Euler-prime截断每项真实global period皆零，不可与变层无限和交换。此有限化仍未供原非零。
+
 **R193原普通首导和两辅助角的同一格。** [完整证明](results/R193-the-two-actual-angles-and-the-ordinary-derivatives-in-one-fourier-lattice.md)从同一raw R1/R2出发，用真正两步Q²退化、dual微分与每个old isogeny同步搬运，不需Q完整旧射线。只加CV和CGΣ两列，V=ng0−GΣ、(1−γ)H=V、J=−R(H)，两原star全质量零。非Q频率的完整DFT精确给nx、y−x整；两pure格均不变，同一mixed商在p为O/p^k⊕O/p^a，a=v_p(n)。附加两原读数的真实像是〈B/p^k,J/p^a〉，长为max(0,k−vB,a−vJ,k+a−v(B1J2−B2J1))，不虚加两种条件。p61/Q74177/s15的实际两步框架给B=(49,34)、物理角(30i,0)，d0²在两Gaussian嵌入为59/44，归一mixed minor为unit。证书root完整V8和原native一致；此一例只排普遍成比例，不供无限p。
 
 **既有局部/深度接口。** R178完整Euler转置与整Cartier低窗伴随、R183–190完整原Frobenius张成/真实ker T3界/两SS星检测/固定非挠MW点log深横向有界、R112广义Jacobian lift深度及R99复合角均已证，前件完整保在旧H。它们没有删除原derived Robert scalar，局部非零不能代两个指定全局读数。
@@ -36,7 +38,7 @@ R192用到CFJ Prop2.8/Th3.2、Darmon–Rotger Lem2.19、Dimitrov–Nyssen测试�
 
 最新两库只读Actions47816488655/job146619868429实际partial clone/pull：公2026-12-07 12:06:36 UTC读2e3003bafc53e07f2536e80e4ed17e2c4b7ff83f，私12:08:47读577c0c21b6f4679db1165360f252c4d3b5962564；三pins同、clean，decoded log SHA256 0fc95f2a0cff960b7df8d610574e70d755b064e0407015fe5983a1007025f440。
 
-native12:16恢复但共享盘满，只迁本会新clone缓存/检出到tmp并修复失败索引，无删改他会文件。12:20 actual公pull43b4acb70d4466a351930ac102ff5479dd6bedba，12:22:04又actual pull8425f0d24053ff87bf7d6d75cacb84bdfd749e21并推a7b79d48。随后tmp检出再次消失、终端反复离线；root守head/root/topic/own-H/CAS门保全，API不算pull。12:34评论已恢复，R192及两来源回执#7482167839精确读回。R193同时触发新只读runner请求；等实际日志才更新pull成功。
+native12:16恢复但共享盘满，只迁本会新clone缓存/检出到tmp并修复失败索引，无删改他会文件。12:20 actual公pull43b4acb70d4466a351930ac102ff5479dd6bedba，12:22:04又actual pull8425f0d24053ff87bf7d6d75cacb84bdfd749e21并推a7b79d48。随后tmp检出再次消失、终端反复离线；root守head/root/topic/own-H/CAS门保全，API不算pull。12:34评论已恢复，R192及两来源回执#7482167839精确读回。R193同时触发新只读runner请求；等实际日志才更新pull成功。R193评论#7482539712已逐字读回。
 
 至少每小时两库actual pull；每次比较三规则pins，有变只读差异并立刻遵守。非快进立即literal pull --rebase再非force重推；每结论单独提交并#85附SHA。H<10KB、MD<100KB、log标题+≤4行；可重算输出不入库，令牌只瞬时CLI不入文件。
 
@@ -47,4 +49,4 @@ native12:16恢复但共享盘满，只迁本会新clone缓存/检出到tmp并修
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 12:22:04 UTC (native)
 - private_pull_observed_utc: 2026-12-07 12:08:47 UTC (GitHub Actions run47816488655)
-- public_api_read_commit: fb822eae17203cb92ee4cfb691151383e5932a5a
+- public_api_read_commit: 81bce3f136f29bdec2036324a47f8ccbc7c74174
