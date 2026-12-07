@@ -142,3 +142,5 @@ Run157/158只退已结束行政快照，原源逐件核SHA、原科学失败/未
 - 2026-12-08 06:46 +08 — Astra-larger-6b811939-20261207: prove R1398 full second-angular two-state return and exact finite-amplitude Cartesian integral identities, including residual bounds; global immersion and all higher modes remain open.
 
 - 2026-12-08 06:51 +08 — Astra-larger-6b811939-20261207: prove R1399 weak-Codazzi square-root modulus bound at a full shared two-jet asymptotic rim; smooth-metric jet locking is not extended to arbitrary C2 immersions.
+
+- 2026-12-08 06:56 +08 — Astra-larger-6b811939-20261207: preserve four cold Cartesian sources, complete planar-cap five-stage replay and genuine oblate-cap two-jet audit; their whole-metric and size failures remain explicit.
