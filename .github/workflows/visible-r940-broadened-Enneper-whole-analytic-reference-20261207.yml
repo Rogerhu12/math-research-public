@@ -10,6 +10,7 @@ on:
       - 'topics/visible-flex-new-mechanism/computations/20261207-actual-log-metric-continuation-of-the-saved-complete-nonconvex-carrier.json'
       - 'topics/visible-flex-new-mechanism/computations/20261207-new-racetrack-negative-two-shoulder-characteristics-and-its-positive-flat-cone.json'
       - 'topics/visible-flex-new-mechanism/computations/20261207-native-dual-pull-renewal-during-the-complete-log-metric-and-free-initial-shape-solves.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261207-reciprocal-angle-and-complete-physical-tube-of-the-long-negative-racetrack-shoulder.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -245,7 +246,7 @@ jobs:
   nonconstant_racetrack:
     if: ${{ contains(github.event.head_commit.message, 'R940_SPHERE_UNIFORMIZATION_NEW_RACETRACK') }}
     runs-on: ubuntu-24.04-arm
-    timeout-minutes: 60
+    timeout-minutes: 100
     env:
       OPENBLAS_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
@@ -257,61 +258,35 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_long_rotational_saddle_annulus_by_its_convex_section_and_true_normal_turn.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py
-            /topics/visible-flex-new-mechanism/scripts/r940_bound_every_normal_offset_of_the_new_complete_carrier_after_removing_the_constant_strong_arc.py
-            /topics/visible-flex-new-mechanism/computations/20261207-complete-nonconstant-strong-arc-sphere-and-its-entire-moving-circular-seat.json
-            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_complete_nonconstant_strong_racetrack_beyond_its_weak_circular_characteristics_and_into_a_flat_cone.py
-            /topics/visible-flex-new-mechanism/computations/20261207-new-racetrack-negative-two-shoulder-characteristics-and-its-positive-flat-cone.json
             /topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py
             /topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py
-            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_continuous_focal_margin_of_the_full_nonconvex_parallel_racetrack_cap_with_every_intermediate_support_direction.py
+            /topics/visible-flex-new-mechanism/computations/20261207-reciprocal-angle-and-complete-physical-tube-of-the-long-negative-racetrack-shoulder.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
-      - name: Resolve the previous complete world trigger before considering any recovery
-        id: original
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          n=$(gh api 'repos/Rogerhu12/math-research-public/actions/runs?head_sha=3294f7c75b7178c1808f7844199048df529bc600&event=push&per_page=100' --jq '[.workflow_runs[]|select(.name=="Test a complete two-mark torus with a movable spatial centerline")]|length')
-          echo "count=$n" >> "$GITHUB_OUTPUT"
-          echo "Original changed strong-arc world trigger returned $n matching registered runs"
-      - name: Install the pinned numerical and interval runtimes
+      - name: Install the pinned numerical and directed arithmetic libraries
         run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_develop_the_complete_nonconstant_strong_racetrack_beyond_its_weak_circular_characteristics_and_into_a_flat_cone.py)" = '726cd4a6502065aab3a46221aaa5a892872fdfef'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py)" = '81267beabe477a68663ea58147f88415b042ac91'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_long_rotational_saddle_annulus_by_its_convex_section_and_true_normal_turn.py)" = '5f566ee8f58db09cd167cf49fdba377e4b3764e5'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py)" = '06513a039116f13dcff0027d2ffaf6d962056120'
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_bound_every_normal_offset_of_the_new_complete_carrier_after_removing_the_constant_strong_arc.py)" = '2d5aff89ad9be361c2da7318797977e8ccf9fee2'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py)" = '4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py)" = '1bc2c35c623f278fd1055934b14702d8051dc199'
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_the_continuous_focal_margin_of_the_full_nonconvex_parallel_racetrack_cap_with_every_intermediate_support_direction.py)" = '002d9b0cbeb54a35c516d34075cd391d02f1bcaf'
-      - name: Recover the already computed spherical densities, pole caps and 256 true angular curvature derivatives
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Certify length 1, 1.05 and 1.10 on each side of the entire unchanged moving seat
         run: |
-          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16065672371/zip > previous.zip
-          echo '0a30e908fb4b2e92d8cd79a148ddaf270d85b7b4df13c8f5688234ab8569edf7  previous.zip' | sha256sum -c -
-          unzip -q previous.zip -d previous
-      - name: Recover the original complete nonconstant-arc sphere only if its original push never registered
-        if: steps.original.outputs.count == '0'
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_long_rotational_saddle_annulus_by_its_convex_section_and_true_normal_turn.py result
+      - name: Integrate the reciprocal angular Cauchy system and its independent material-ray world frame
+        if: always() && !cancelled()
         run: |
-          python topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py topics/visible-flex-new-mechanism/computations/20261207-complete-nonconstant-strong-arc-sphere-and-its-entire-moving-circular-seat.json full
-      - name: Verify all physical offsets and the initial diameter of that recovered reference
-        if: steps.original.outputs.count == '0'
-        continue-on-error: true
-        run: |
-          python topics/visible-flex-new-mechanism/scripts/r940_bound_every_normal_offset_of_the_new_complete_carrier_after_removing_the_constant_strong_arc.py topics/visible-flex-new-mechanism/computations/20261207-complete-nonconstant-strong-arc-sphere-and-its-entire-moving-circular-seat.json full
-      - name: Develop the new entire collar, positive caps, both regular-pole densities and first two hard angular derivatives
-        if: always() && steps.original.outcome == 'success'
-        run: |
-          python topics/visible-flex-new-mechanism/scripts/r940_develop_the_complete_nonconstant_strong_racetrack_beyond_its_weak_circular_characteristics_and_into_a_flat_cone.py topics/visible-flex-new-mechanism/computations/20261207-new-racetrack-negative-two-shoulder-characteristics-and-its-positive-flat-cone.json collars previous
+          python topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py topics/visible-flex-new-mechanism/computations/20261207-reciprocal-angle-and-complete-physical-tube-of-the-long-negative-racetrack-shoulder.json result
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: new-strong-arc-complete-cauchy-data-real-cone-and-two-positive-caps-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            collars/
-            full/
+          name: reciprocal-racetrack-cauchy-fields-and-directed-long-collar-radius-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
           retention-days: 60
 
   native_dual_pulls:
