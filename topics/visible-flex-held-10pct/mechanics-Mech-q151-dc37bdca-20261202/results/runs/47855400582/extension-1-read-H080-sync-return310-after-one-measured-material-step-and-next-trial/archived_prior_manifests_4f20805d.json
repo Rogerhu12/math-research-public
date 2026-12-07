@@ -1,0 +1,8 @@
+{
+  "source_commit": "18492ba9abec31624a3c899f6ce871aedf84b493",
+  "retained_current_manifest": "results/runs/47855400582/extension-1-read-H080-sync-return310-after-one-measured-material-step-and-next-trial/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199892760,
+  "registry_sha256": "edd16a2cd317852a9f1605de74d1d422af94103a84b056541a824f704005b278"
+}
