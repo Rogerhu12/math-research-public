@@ -11,7 +11,7 @@ const sc=(t,k)=>t.map(x=>P(x,k)),iv=(f,c)=>{
  return [m,P(v,f[1]),P(v,f[2]),P(m,A(P(f[3],m),P(v,b,A(b,P(d,f[3])))))];};
 const r=[10,'1e7','2e8','1.2e14'].map(I),z=[6,50,0,2000].map(I),q=[22,36000,0,19].map(I);
 const a=prod(z,r).map((t,i)=>P(t,[D(2,3),D(2,5),D(1,3),D(2,7)][i]));
-const reflected=process.argv.includes('--reflected-feet'),floorA=reflected?'.24':'.40',floorR=reflected?'.08':'.13',rv=reflected?13:7;
+const reflected=process.argv.includes('--reflected-feet'),floorA=reflected?'.24':'.40',floorR=reflected?'.08':'.13',rv=reflected?13:8;
 const rz=iv(z,S(2)),ar=iv(a,floorA),rt=iv(r,floorR);
 const q2=prod(q,q),q3=prod(rz,prod(rz,rz)),q5=prod(prod(rz,rz),q3);
 const H=[I('1e6'),I('5.2e12'),Z,Z],hq=prod(H,q);
@@ -22,10 +22,10 @@ const remainder=A(main[3],pst[3]);
 const e=(...x)=>exp(P(...x)),w=I('1.724'),uu=I('.40'),ww=sq(w),sh=I('.00342'),sz=sq(sh),amp='2.483e-7',zz=['3.266e-10',P(w,'8.844e-9'),P(w,'1.4e-9'),A(P(ww,'1.37955e-6'),P(uu,w,'8.844e-9')),A(P(ww,'3.42514e-7'),P(uu,w,'1.4e-9')),A(P(ww,'7.3185e-8'),P(uu,w,'8.844e-9'))],pp=[P(sz,'2.32'),P(sh,'2.32'),P(sz,'.789'),I('2.32'),P(sh,'.789'),P(sz,'3.14')],ray=['1.34e-8',P(w,'3.46e-7'),P(w,'2.15e-8'),P(ww,'.00002018'),P(ww,'.00000190'),P(ww,'.000000224')];
 for(let i=0;i<6;i++)if(A(P(zz[i],e(24,'2.57','.020')),P(amp,pp[i],e(3,'2.57','.020')),i?0:'9e-11')[1]>=P(ray[i],e(3,'2.57','.060'))[0])throw Error('ray disk');
 const qr=P('.00235','.630'),qf=P('.00235','1.385'),theta=P('.00235','1.385');
-const c0=D(7,1),c1=A(P(D(5,16),22,22,rv),P(2,rv,sq(D('3.142',2)),D(D(5,36),sq(floorA)))),c2=P(rv,D(A(36000,P('1e6',22)),4)),c3=P(7,'5.83e12');
+const c1=A(D(P(D(5,16),22,22,rv),P(4,S(2))),P(60,sq(D('3.142',2)),D(D(5,36),sq(floorA)))),c2=D(P(rv,A(36000,P('1e6',22))),P(8,S(2))),c3=D(P(rv,'5.83e12'),S(2));
 const inner=A(P(4,S(d),remainder),P(2,A(D(P(D(2,3),c1),P(d,S(d))),D(P(2,c2),S(d)),P(2,c3,S('.0008')))));
-const direct=P(7,A(D(P(D(5,16),22,22),P('.00175','.00175',S('.00175'))),D(A(36000,P('1e6',22)),P(4,'.00175',S('.00175'))),D('5.83e12',S('.00175'))));
-const outer=P('1.561',A(direct,D(P(3,D(5,36),sq(D('3.142',2))),P(sq(floorA),'.0007979','.0007979','.0007979'))));
+const direct=P(rv,A(D(P(D(5,16),22,22),P('.00175','.00175',S('.00175'))),D(A(36000,P('1e6',22)),P(4,'.00175',S('.00175'))),D('5.83e12',S('.00175'))));
+const outer=P('1.561',A(direct,D(P(10,D(5,36),sq(D('3.142',2))),P(sq(floorA),'.0007979','.0007979','.0007979'))));
 const integral=P(reflected?7:2,A(inner,outer)),constant=D(P(2,3.2,3.2,integral),S(P(sub(U,exp(P(-2,qr))),sub(U,exp(P(-2,qf))))));
 
 if(reflected){
