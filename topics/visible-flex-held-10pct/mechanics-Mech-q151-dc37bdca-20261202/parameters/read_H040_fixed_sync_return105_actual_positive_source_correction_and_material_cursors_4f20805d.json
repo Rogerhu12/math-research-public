@@ -1,0 +1,23 @@
+{
+  "archive": {
+    "archive_id": 16028394031,
+    "archive_name": "q151-extension-47717105722-1-H040-fixed-sync-return105-actual-material-4-8-correction",
+    "archive_bytes": 488383,
+    "archive_sha256": "0c3a4f1755c9aeacb842f5c56b9c3a5711acf76a5e763f2e496d30390cfd37d0",
+    "run_id": 47717105722,
+    "job_id": 146295903277,
+    "source_commit": "4f10b2a19efdf7b305a74f2693211977883e549d"
+  },
+  "worker": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "physical_plan": [
+    "parameters/H040_fixed_sync_return105_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "53c38d45c3220c0c1606a21b10e2e65da9d6addb755a0414d886618e04164f33"
+  ],
+  "job": [
+    "parameters/H040_fixed_sync_return105_positive_material_subdomains_at_the_measured_field_4f20805d_job.json",
+    "a5bd09bde8331cd49697a6955760efb8a3b848d2d0a71df5a56eae20b61cdd86"
+  ]
+}
