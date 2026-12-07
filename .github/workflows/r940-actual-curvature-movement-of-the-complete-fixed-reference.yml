@@ -1,0 +1,39 @@
+name: Measure curvature movement of the actual full smooth twisted reference
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-fixed-reference-full-curvature-motion-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47774405506
+          name: exact-continuum-first-velocity-work-and-complete-cap-displacements
+          github-token: ${{ github.token }}
+          path: actual/work
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47759615833
+          name: directed-entire-native-world-signed-centers-47759615833-1
+          github-token: ${{ github.token }}
+          path: actual/frames
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_verify_finite_time_curvature_change_on_the_continuous_closed_reference_without_any_time_differentiability.py actual out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: finite-curvature-variation-over-the-genuine-continuous-reference
+          path: out
