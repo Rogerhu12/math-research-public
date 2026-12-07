@@ -16,5 +16,10 @@
     ]
   ],
   "phases": 9,
-  "convention": "physical coordinates (s,v) where outward v grows from either straight strip endpoint. Right three-frame E=Ys/P,V=Yv,N inward, k>0. Both left and right six use their own outward v; exported normals are outward physical."
+  "convention": "physical coordinates (s,v) where outward v grows from either straight strip endpoint. Right three-frame E=Ys/P,V=Yv,N inward, k>0. Both left and right six use their own outward v; exported normals are outward physical.",
+  "closed_roof_registration": {
+    "config": "topics/visible-flex-new-mechanism/computations/20261207-full-sphere-shoulder-roof-nine-material-fields.json",
+    "source_trigger": "47ced0f455667d3db2d7fc460b8f00802f5b32d5",
+    "retained_original_run": 47805289041
+  }
 }
