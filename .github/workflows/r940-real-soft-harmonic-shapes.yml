@@ -47,7 +47,7 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_complete_joined_carrier_against_its_whole_two_circle_harmonic_response_while_checking_focal_and_tube_margins.py)" = "ed05d03b4f0372eb06e7e157a684bfd0ae246d45"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_complete_joined_carrier_against_its_whole_two_circle_harmonic_response_while_checking_focal_and_tube_margins.py)" = "b206e641f09bb51ade26b4d1b0842a1d722fed70"
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py)" = "a320e2d44df55c3c7214a4112ea25b7fc6c8cda8"
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py)" = "8cf3fb37295d94835d5383b4b3fcd2e67a58feca"
           python topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_complete_joined_carrier_against_its_whole_two_circle_harmonic_response_while_checking_focal_and_tube_margins.py topics/visible-flex-new-mechanism/computations/20261207-real-soft-shape-control-by-the-complete-two-hard-rim-dirichlet-response.json out data | tee out/harmonic-welding.txt
