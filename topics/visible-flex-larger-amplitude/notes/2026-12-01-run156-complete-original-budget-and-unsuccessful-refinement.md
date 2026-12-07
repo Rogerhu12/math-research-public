@@ -8,7 +8,7 @@
 
 完整原 [request](../computations/run156-static-ellipse-request.json)、[参数](../computations/run156-static-ellipse-parameters.json) 和 [delivery](../computations/run156-static-ellipse-complete-delivery.json) 继续原位。实际驱动为 scripts/resume_20261130/r1221_run156_static_ellipse.py；完整模型、原几何读出与依赖闭包见 delivery。全程并未把剩余阶段变成较小试跑。
 
-本记录所读 [原完整生产者 note](run156-static-ellipse-46519269848.json) 为69185B、Git 50dd09fdd83520929015142c7622c71cf633403d，SHA256 c6948842fd965114f6d6e5c6d6bb72681abff494563254dbf5442909b7da0373。该版 observed_utc=2026-12-01T02:21:18.956480+00:00，已原样记录完整12阶段小结、真输入字和最后科学状态。
+本记录所读 [原完整生产者 note（固定历史逐字恢复）](https://github.com/Rogerhu12/math-research-public/blob/2f9e831fb56d35fdec15271148cb271d80c9064f/topics/visible-flex-larger-amplitude/notes/run156-static-ellipse-46519269848.json) 为69185B、Git 50dd09fdd83520929015142c7622c71cf633403d，SHA256 c6948842fd965114f6d6e5c6d6bb72681abff494563254dbf5442909b7da0373。该版 observed_utc=2026-12-01T02:21:18.956480+00:00，已原样记录完整12阶段小结、真输入字和最后科学状态。
 
 ## 原固定度量上的完整细化
 
@@ -40,3 +40,8 @@
 原 complete-original-final.json 为91372B，SHA256 c1672278b63bf8bd3fa6417295ed09a6ff305d173f28f605bd611a9020391623；原 raw-object-inventory.json 为146174B，SHA256 dc7e7ded28bcae743591efeb74c9572e71ec9e400dfea79214c49cfcf5649ac2。此处这两项采用生产者完整身份，不声称已读取其正文或自行逐网格核验。整个原阶段报告、字与网格留在实际完整artifact；不把大原件分块传进对话，也不为它们另建仓库存储。
 
 生产者真实pull于2026-12-01T02:21:22.271214+00:00至3eaf1139e8c5df50287c505b52982f13fc8841dc，随即核根README99c5ad8d06e939e6cfbbab1afdeffa5463f15f18与本题READMEae89a2f979b9505f32f3c8fe44a30b97d63e249e均未变。root继续以现完成标准推进真正共同metric闭帽：Run157原12个设计种子、唯一冻结和全部F1–F3预算，以及实际无限函数边界匹配，不把本次失败当课题结束。
+
+
+## 2026-12-07：完成派生记录移出当前树
+
+按根README第15条，仅移出上列已自然exit0、全部12阶段/256原迭代完成的69185B生产者JSON。此完整数学报告、全部十项原源码/参数、完整request和16910B delivery继续原位；已逐一核当前Git blob、字节数及SHA256与原完整输入绑定相同。没有移除独立科学输入、尚未完成原件或改变任何失败结论。固定历史逐字恢复、原完整科学重算命令和全身份表见[退库记录](2026-12-07-generated-actions-retirement.md#run156-complete-derived-observation)。

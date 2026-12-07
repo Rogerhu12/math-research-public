@@ -172,3 +172,42 @@ python -u ../scripts/resume_20261128/bent_body_flow_actual.py \
 The full program first repeats all eleven original parent stages with the entire original budget, keeps their identities separate, and then runs every prescribed point and both full-time integrators. The actual 39b replay changed the original physical word; its report correctly treats the resulting fields as new input and leaves the original 39 finite flow unknown. A new replay must do the same comparison, never assume bitwise identity from floating-point repetition. Original raw bytes are recovered by the fixed history above; generated runtime fields and logs stay outside Git. The retained 13 inputs and original full report are sufficient to reproduce the scientific task without an artifact service.
 
 Inspected Run77 and Run81 records still have terminal=false and no returned child code; they are retained. No completion of those experiments is inferred from their partial scientific tables.
+
+## Run156 complete derived observation
+
+Only notes/run156-static-ellipse-46519269848.json (69185B, Git50dd09fdd83520929015142c7622c71cf633403d, SHA256 c6948842fd965114f6d6e5c6d6bb72681abff494563254dbf5442909b7da0373) is removed from the current tree. Fixed recovery commit: 2f9e831fb56d35fdec15271148cb271d80c9064f. Run46519269848/1's actual child108982 naturally returned0 at2026-12-01T02:21:18.901873+00:00, with all12 stages,256 physical iterations and21 material meshes completed. This was unsuccessful scientific refinement: all nine frozen/refit stages had zero accepted steps and the final doubled Gram was .08233166046527529. The complete mathematical failure report is retained at notes/2026-12-01-run156-complete-original-budget-and-unsuccessful-refinement.md. Root read it in full and checked every declared source/parameter against current main; current default-branch filename search found only this report's link, with no downstream scientific input use returned. No running or unknown record is retired.
+
+All ten distinct source/parameter bindings remain complete, with these actual current identities:
+
+| Retained path | Bytes | Git blob | SHA256 |
+|---|---:|---|---|
+| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_tall_ellipse_static_seed.py | 9513 | ed226f478dc1b59fec4077a64844c86cae913b6c | be302a070c7363498552eebc9676060fcb1b558b4a01a2d6be4f9ebfef584f01 |
+| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_equal_perimeter_round_tail_seed.py | 5985 | 0d850d7432734e2536ad223c0c04d4aabe1c7607 | 59ee1d0cefc79efc0266be7a88b10d9c15bb9d0f4f50bf93877cc6b7b0a17114 |
+| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_seed.py | 1199 | c416320439a0596c23f7e4f965066678c75e632d | 8bb229b00d5cef8e4f29f8d0227c9864bb00804d59d38daf32a9f61f2a26b982 |
+| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_static_gram_model.py | 18407 | a92fb8115cc4db0acfb9b9931d2252e8a0bc5ecd | ce0418137e43ea4104d91285632e666a905534a17b1bc8daa3110a9e076d4a3a |
+| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_static_geometry_reports.py | 17306 | 198d91bf384484eb06523890245190e0a9c45ef8 | ef6f4458ceec4c52b4792d888566ceb752ed090d8e62ccf19eab67ed3a56b53a |
+| topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_static_ellipse.py | 12429 | 927fb7569cd5ed4a410935b157b6d9e9454b149a | 854597c6035b4902046f70075dd9811696d1dd9bb9ce16ae7562cba4c0e321e7 |
+| topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run156_static_ellipse.py | 18230 | 7a468c20c5b59634fbdfcef13e890d8ca4c0650b | fc3775f11a7bc4eba0bb9bd040d0b5b9b632aaefea6ccaeb960a1ddc626b531b |
+| topics/visible-flex-larger-amplitude/scripts/resume_20261130/run156_after_upload.py | 4279 | dfd061090fa0079106aabe0ddc4d3bd6071fcd23 | f7eca0c7af87f8aa27e46f4ea6b9f6f563dadaf71679e3342b4155d8ab7b5fc3 |
+| .github/workflows/visible-larger-run156-static-ellipse.yml | 5995 | b903d6ffc4cadda9c7680edaaa65a0896176ffda | d15b4521bc5c75cca3b3054e33229321f81d84223c099272aa859a4c3064562b |
+| topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-parameters.json | 7938 | 0b9c6ea256fea5f1937635f46ec126edfc1b9a25 | 9330ea6184cc010d6b7c4d8cc1d19849c984831be3316d286d35048400125f8c |
+
+The full original request also remains at computations/run156-static-ellipse-request.json,8414B,Git47d903dabfac74701d2228a07555c4e8d8e0968b,SHA256 fa31f64dc0c9d6aa218e88c162609ad673de6b9545d0c3de94980ae981c515e3. Full dependency closure and all parameter literals remain in computations/run156-static-ellipse-complete-delivery.json,16910B,Git85f67a92441111204a888815f3389416a4d7750b,SHA256 977d199954d6ae3bffb2a0b9e0459de193155569aace5b23ff015fd4155fee06. The source dependency graph terminates at the retained r1220 base; no omitted generated state supplies the initial geometry.
+
+To recover the exact original observation bytes from a clone containing the fixed commit:
+~~~sh
+LARGER_RESTORE="${TMPDIR:-/tmp}/larger-retired-run156"
+mkdir -p "$LARGER_RESTORE"
+git show 2f9e831fb56d35fdec15271148cb271d80c9064f:topics/visible-flex-larger-amplitude/notes/run156-static-ellipse-46519269848.json > "$LARGER_RESTORE/run156-original.json"
+sha256sum "$LARGER_RESTORE/run156-original.json"
+~~~
+The expected hash is c6948842fd965114f6d6e5c6d6bb72681abff494563254dbf5442909b7da0373. A full mathematical recomputation uses the original Python3.12.14/NumPy2.2.6/SciPy1.15.3 and unchanged source/parameters, from the repository root:
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_static_ellipse.py \
+  --parameters topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-parameters.json \
+  --output "$LARGER_RESTORE/full-scientific-replay" \
+  --source-commit c8679fd6782edf31091678283fa924faa130f31a \
+  --root-run manual-run156
+~~~
+If the original driver returns75 at its complete-iteration handoff, rerun this same command and the same output directory; it restores its entire continuation state and remaining original suffix. Do not replace the original256-iteration/12-stage budget by a short test. Mathematical reruns can differ in floating roundoff and execution identifiers, and are separate from exact byte recovery above. Official complete artifact15444643626, run156-full-46519269848-1,10184747B, SHA2564cb4b1d37b4cf5356ee5bde90ec73dcd1a44fad0ca902d2a677283d37f2daba0 was reported in the retained mathematical report. This retirement does not claim a fresh artifact download or new scientific computation.
+
