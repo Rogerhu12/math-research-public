@@ -1,0 +1,14 @@
+{
+  "name": "read-three-held-fields-after-their-current-material-searches",
+  "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_three_held_material_fields_from_their_next_measured_searches_4f20805d.json",
+    "--plan-sha256",
+    "e5a8eec1fc9aba61f42cce5bb3db46ce4f749ca61bfeb9234608f0c80f1d8422",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

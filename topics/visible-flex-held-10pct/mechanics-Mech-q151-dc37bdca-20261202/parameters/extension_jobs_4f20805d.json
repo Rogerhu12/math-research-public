@@ -1,25 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "389: continue the actual six accepted return105 material steps and the current sixth direction after 954 measured uniform tiles, retaining the original solver and constraints.",
+  "purpose": "391: receive the three actual held-field material searches and remaining source cursors from their completed 358 physical archives; preserve accepted fields and independent responses without recomputation.",
   "jobs": [
     {
-      "name": "H040-fixed-sync-return105-continue-the-signed-field-and-material-search",
-      "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "name": "read-three-held-fields-after-their-current-material-searches",
+      "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_continue_the_measured_field_and_material_search_from_353_4f20805d.json",
+        "{task}/parameters/read_three_held_material_fields_from_their_next_measured_searches_4f20805d.json",
         "--plan-sha256",
-        "54b1bc5a9cd9a92cb2c718fbacfd06cfa4e8a5451dce5a37b66b8f0346e62a77",
-        "--cache",
-        "{cache}",
+        "e5a8eec1fc9aba61f42cce5bb3db46ce4f749ca61bfeb9234608f0c80f1d8422",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     }
   ]
