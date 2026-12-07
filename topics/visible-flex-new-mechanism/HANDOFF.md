@@ -4,8 +4,8 @@
 
 ## 同步、规则、验收
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 15:09:47 UTC / eddc955da81b4d52d73ef03262617ecc0672ec4a**。
-私库最近实际终端 pull 为 **2026-12-07 15:09:46 UTC / 60e922d558666616d6b1c4af1655e35700edac5c**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 15:30:01 UTC / 1ca2e79af441fe048e315864a2b8863292558550**。
+私库最近实际终端 pull 为 **2026-12-07 15:30:00 UTC / edf31d9fe72abf878f98e1ccb7edd0a318ce6327**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查双README，仅读新diff、立即执行并记SHA；禁force。
 native **47834708849/J146682426254** 每20min真双partial pull，bootstrap私13:49:54/公13:49:58成功才退旧47788029494。触 **550658802e578f8931959c2e75d26f771fab0d92**，源8ae463c0/2470ecfe；有限320min约19:10到期，**18:45前续，成功新pull才退旧**。可靠host .github/workflows/visible-r940-broadened-Enneper-whole-analytic-reference-20261207.yml；共享仅fresh小edit，保他人job。
 无电脑/attach，根§8小UTF8 connector＋native。PAT未用/存。App#37首40313:23:27，全员退避后root唯一13:35:56恢复；再403全员停App≥12min，root唯一探，native/数学继续。
