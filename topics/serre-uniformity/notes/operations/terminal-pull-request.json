@@ -1,5 +1,5 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-07 01:00:54 UTC",
-  "reason": "Hourly actual partial-clone pull --rebase and README-difference checks for both authorized repositories. Last verified private actual pull was 2026-12-07 00:15:10 UTC in run 47720592036; do not count failed local fetches or trigger commits as successful pulls."
+  "requested_at_utc": "2026-12-07 02:43:33 UTC",
+  "reason": "Actual partial-clone git pull --rebase for both authorized repositories, with README blob comparison and differences. Refresh the 02:10 public and 02:12 private successful pulls; do not count API reads, triggers, or failed fetches as successful pulls. A public atomic-ref retry encountered concurrent main movement at 02:42 UTC."
 }
