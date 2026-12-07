@@ -24,15 +24,9 @@
 
 R1353空号、R1362旧预留不复用。旧p12/H=.19/K14→16无可定位全源，不冒称恢复。前完整责任见30c6原H、open.md及GAPS-Astra-larger-199e704e-20261206.md。[R1367](results/R1367-a-thick-analytic-torus-with-a-validated-two-sided-infinitesimal-isometry.md)已完成严格厚闭环面及双侧无穷小模；[R1368](results/R1368-an-exact-embedded-strong-polar-cap-with-a-certified-material-witness.md)已给同一强非CMC极帽的精确g、全盘嵌入、全角曲率<2.812814与全E3材料位移>.620313；两组完整整数核公有通过，仍未闭。
 
-## 已公开工具和实际计算
+## 可复现的早期计算入口
 
-分块Lobatto/真实双模帽肩源及 run47705523543 见 notes/2026-12-07-lobatto-and-outward-profile-pilots.md。有限幅紧凑肩CD≈13.36、帽均值/真缝未闭。
-
-完整S4全帽边值、独立Cauchy、改良肩与run47707783638三成功日志见 notes/2026-12-07-actual-s4-cap-boundaries-and-fixed-metric-refinement.md。固定输入J11/J20物Gram分别3.527e−8/7.654e−8，仍未显式焊缝、全域认证或宏幅。S4两端迹准则早有R1231/邻题R938，不重登记。
-
-强精确非CMC帽、两/三模真实出口、proper单侧倍化及run47711677283五成功日志见 notes/2026-12-07-exact-strong-caps-and-proper-return.md。C=.25,a₀=.55帽实际半对径弦差.62114878，仍开放；低J出口保留行小而真缝/Gram大。proper冻结g J26在公有nq160下肩Gram8.344e−6、位置缝1.116e−8、材料比≈.1333，未达1ppm或宏幅。
-
-旧wavy圆管初值的四组非圆Cartesian设计run47710245315真实高阶Gram仍.205–.243，详 notes/2026-12-07-protected-cartesian-s4-torus-design.md；没有等距解。旧静态管证不能移到新体。
+完整源、冻结输入、已失败物理末态及公有运行身份均在notes：`2026-12-07-lobatto-and-outward-profile-pilots.md`、`2026-12-07-actual-s4-cap-boundaries-and-fixed-metric-refinement.md`、`2026-12-07-exact-strong-caps-and-proper-return.md`、`2026-12-07-protected-cartesian-s4-torus-design.md`。低模帽出口真缝未闭，proper末Gram8.344e−6/材料比.1333，旧wavy环面Gram.205–.243，均已真实登记失败，不重做成新结论。
 
 ## 当前主攻
 
@@ -46,7 +40,7 @@ R1368公有run47717286273/job146296430580/artifact16015327635实际通过，完�
 
 最新 larger_torus_exact_step.py 先做全角Haar投影、再按准确S4平方重数无损压缩七物理行，保奇交叉项/全部法弦；12×4原生范数/梯度/Jv核对通过。宿主再次重置，48×5未取回末态；torus-exact工作流承接完整SVD子步。双spindle完整几何接收体与强帽单位切向闭圈BVP继续，尚无共同g闭合。
 
-R1369新完整平面反射双spindle比较族：全参数D<2.484、reach≥.28、八标材料比>.21147和δE>0，保两整个指定盘及开扩大；C++全1024²×12原生通过。当前肩仍有准确测地K失配，正继续改真实连接区。certify_spindle_double.cpp、spindle_double.py及公有double-spindle回放已加入，不能冒作共同g成品。精确压缩环面run47719166017进行中。
+R1369新完整平面反射双spindle比较族：全参数D<2.484、reach≥.28、八标材料比>.21147和δE>0，保两整个指定盘及开扩大；C++全1024²×12原生及公有run47719620240/job146303965636完全一致通过，artifact16016093978/ZIP SHA705ebae7f8e06ef4699a14787ca26c5499fde316d87c280c271223fe9cc533d4。当前肩仍有准确测地K失配，正继续改真实连接区。certify_spindle_double.cpp、spindle_double.py及公有double-spindle回放已加入，不能冒作共同g成品。精确压缩环面run47719166017已整读，末Gram1.139e−6/7.389e−5仍失败，详三阶note。
 ## 后续每次实际 pull 的规则读取
 
-最近读取完整提交 `216d1a9b3ccb7a12bc01cd1a71a94bccd63df20a`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`, `a7da3b47f06c`, `6bb232d9a278`, `fcda976ecf8e`, `2e9a54a3c73d`, `89edf9e221b7`, `22314085f036`, `58984b8970a5`, `687cbc957a12`, `00001d801cb7`, `088f33098e1c`, `e7a0ec3922ec`, `28353777e1dd`, `4d949cbfb9f8`, `0058f7dfd3e6`, `8a89cac1a1f7`, `216d1a9b3ccb`。每次 push 前均重新 pull --rebase；非快进即重复。
+最近读取完整提交 `def2dc8d928d45e94ffcf8264f70c698d1313e28`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`, `a7da3b47f06c`, `6bb232d9a278`, `fcda976ecf8e`, `2e9a54a3c73d`, `89edf9e221b7`, `22314085f036`, `58984b8970a5`, `687cbc957a12`, `00001d801cb7`, `088f33098e1c`, `e7a0ec3922ec`, `28353777e1dd`, `4d949cbfb9f8`, `0058f7dfd3e6`, `8a89cac1a1f7`, `216d1a9b3ccb`, `32a115dcb882`, `def2dc8d928d`。每次 push 前均重新 pull --rebase；非快进即重复。
