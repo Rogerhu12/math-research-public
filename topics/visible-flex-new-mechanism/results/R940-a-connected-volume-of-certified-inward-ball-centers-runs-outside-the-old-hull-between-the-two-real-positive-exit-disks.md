@@ -1,0 +1,31 @@
+# A connected volume of inward-ball centers between the two positive-exit disks
+
+The two prescribed disks admit a positive-width passage for inward-ball centers outside the convex hull of the hard centers. This is a condition on a prospective initial body. The complete finite surfaces measured below have insufficient certified thickness.
+
+Use the two complete disks, relative rigid motion and material clocks of [the directed two-disk result](R940-two-independently-clocked-positive-exits-have-a-strict-entire-rolling-ball-and-initial-diameter-window.md). The upper disk has $C=.20,d=.17,P_{\rm end}=2.05$ with outward normal $-N$. The lower disk has $C=-1.05,c_0=.35,d=0,s_{\rm end}=.75$, outward normal $QN$, normalized quaternion $(5363966,-8437649,-113545,-145128)$ and translation $(7601,2170633,-1171403)/10^6$. Their full images have cross-disk bare distance greater than $1.18$ at all phases. Thus no pair from different disks has a world chord below $2R=.75$ under any choice of the two relative material clocks. The remaining issue includes paths through the future connecting part.
+
+## The spatial condition
+
+Write $A_i=P_i-RN_i$ and $B_i=P_i+RN_i$ on the full prescribed pieces with $R=.375$. Let $D=3.70$. A new center $c$ may be added if $|c-B_i|\ge2R$ and $|c-A_i|\le D-2R$ at all prescribed labels, provided the new centers also have mutual diameter at most $D-2R$. The signs in these inequalities refer to the actual outward normals on the two disks.
+
+For a bounded solid of reach at least $r$ and connected interior, its closed inner offset $K_d=\{x\in\Omega:d(x,\partial\Omega)\ge d\}$ is connected when $0<d<r$. Retraction along the inward normal over the boundary collar proves the assertion. Every $a=P-dN$ belongs to this set. Its points $c$ satisfy $|c-(Q+dN_Q)|\ge2d$ and $|c-(Q-dN_Q)|\le D-2d$ for all hard points $Q$. This gives a necessary three-dimensional path test without choosing a shoulder parameterization. A connected component of a voxel cover alone gives only a possibility of a passage.
+
+The first four finite Wells bodies used added centers inside the original convex hull of the inward hard centers. Exact integer box comparisons accepted 14,417 sites against both entire prescribed disks. Four complete Delaunay calculations had respectively 6,505, 12,522, 16,993 and 28,101 centers. Every boundary had two components. The best finite gradient-radius estimate was $.331447$ at diameter $3.619854$. The construction and all sites are in run 47761241788, artifact 16035035143, SHA-256 `c20e540608f01e1029adaf958d76224f4f14495d6c60dd033c240e134a934741`.
+
+## A path outside the old hull
+
+In the full center lens the three-dimensional lattice of spacing $.03$ supplied 118,555 sites. Every site passed integer comparisons against the two entire directed exterior-center fields and the entire hard diameter field. The 26-neighbor graph was connected. The distances from the initial sampled components to this graph were $.009303$ and $.012072$ or less. Run 47761927674, artifact 16034825775, SHA-256 `52bbc5f11d857ed82cfa96f187471387dc9e8e9834ff5cbced67cfd6ebbfe425`, retains this entire lattice.
+
+Here is how the straight segments and their endpoint cones can be certified. If $c_0,c_1$ have distance at least $2R+\delta$ from each exterior center $B$, then
+$$
+|(1-t)c_0+tc_1-B|^2\ge (2R+\delta)^2-t(1-t)|c_0-c_1|^2.
+$$
+Thus the exact segment with a solid cross-section of radius $w$ is feasible if $|c_0-c_1|^2\le4((2R+\delta)^2-(2R+w)^2)$. At a hard center $a$, its distance to any $B$ is already at least $2R$. For a certified endpoint $c$, the whole convex hull of $a$ and the $w$-ball at $c$ stays feasible if $(|a-c|+w)^2\le4R(\delta-w)+(\delta-w)^2$. Indeed the same squared-distance identity with endpoint distances $2R$ and $2R+\delta-w$ gives the claim for all $t$. Diameter between every two points of the path with these cross-sections follows by convexity from the finite center-pair upper bounds, the hard-centered distance inequalities and the two hard sphere estimates.
+
+The integer certificate gives four whole corridors at $(\delta,w)=(.004,.001),(.010,.0025),(.025,.0065),(.050,.012)$. Their center lines contain 57, 56, 56 and 60 vertices. The last tube starts at a true upper rim point $(P,u)=(2.05,2\pi\cdot16/1024)$ and ends at the true lower rim point $(s,v)=(.75,2\pi\cdot104/512)$. The endpoint distances including the $.012$ cross-section and all field errors are bounded by $1916175/8000000$ and $1899263/8000000$. Both squares are below $4R(.050-.012)+(.050-.012)^2$. Every center-line edge has squared length at most $172800000000/8000000^2=.0027$. The thickened polyline has diameter at most $13196369/8000000<1.650$. Its centers stay within $2.95$ of all hard inward centers, and the whole corridor stays at least $.75$ from all hard exterior centers. Convexity and the endpoint cone formula include its two hard junctions, so adding this continuous center set respects the full hard diameter bound $3.70$. The connecting set is a three-dimensional region of potential inward centers. Its radius $.012$ measures its guaranteed cross-section in center space. Run 47762612924, artifact 16034617695, SHA-256 `f7a0c20d9ade88ba16493e195b1a4c90cadeeea6140fbd75f0858b33956d1b19`, saves all exact integer vertices, the two actual labels and endpoint error budgets.
+
+## Complete initial surface measurements
+
+Seven directed paths were used to choose mutually diameter-compatible subsets of the full center lens. Each resulting finite initial body had a connected boundary. Three had $(b_0,b_1,b_2)=(1,0,0)$ and four had $(1,1,0)$. The best spherical body had $D=3.69962710$ and a whole-cell gradient-radius bound of $.14071290$, well below $.1D$. An active free edge of length about $.98316$ accounts for its limiting value. This calculation is for the generically perturbed finite input and its Delaunay cells. The obstacle and diameter comparisons for the added centers used the continuous hard disks. Run 47762306142, artifact 16034643523, SHA-256 `fddccd4eaff42a64525c49639e92cef0a1f349aa6d19dd977c40ef79be57a636`, contains all seven results and the full best finite source.
+
+These computations establish where the initial body can connect. A complete initial surface with the required reach, and a common metric throughout the deformation, remain open.
