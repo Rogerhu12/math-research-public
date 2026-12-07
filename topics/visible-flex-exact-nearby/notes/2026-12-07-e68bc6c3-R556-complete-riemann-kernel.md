@@ -60,3 +60,81 @@ Sum the squares of the two geometric tails in \(j\) and in \(K-|k|\) to obtain a
  2000\|L(\tau,\cdot)\|_\eta\,\exp\{- .0008(.31J-3.12K)\}.
 \]
 Indeed \(2(1.145)^2/\sqrt{(1-e^{-2\eta(.31)})(1-e^{-2\eta(3.12)})}<2000\). Each matrix entry is the integral of rank-one pairs, for which the same bound holds in Hilbert–Schmidt norm. The real self-adjoint insertion gives the reverse block as well. This applies at every material time where the displayed analytic density norm is finite; integrating it requires the meridional size of that density, with the two turning singularities removed. No smoothness across a meridional knot is required for the contour shift. At \(J=2^{26}\), \(K=\lfloor J/16\rfloor\), the exponential factor is below \(10^{-2680}\).
+
+
+### The radial potential on the phase-locked \(P_3\) solution
+
+Put \(t\) equal to inward material distance from each true turning circle, \(q=-k=t\mu\), \(z=\sqrt q\) and \(A(t)=\int_0^t z\). The complete radial term \(V_r=-z''/(2z^3)+3(z')^2/(4z^4)\) satisfies
+\[
+ \int_0^{.780} z\,\left|V_r-\frac5{36 A(t)^2}\right|dt
+ <\begin{cases}113.535&\text{south},\\1082.939&\text{north}.\end{cases}
+\]
+Both bounds hold for the R556 parameter box \(|x|\le3.25001\,10^{-6}\), \(|\delta\eta|\le1.3351\,10^{-10}\) and the actual moving roots. The northern subtotal on the radius group ending at \(t=.040\) is below \(362.045\). The density factors \(r_\pm\), the change from \(A\) to the true optical distance and the field-dependent lower-order terms enter separately.
+
+For \(0\le t\le t_0=.0008\), write \(y=\sqrt\mu,\ l=y'/y,\ T=A/(t^{3/2}y)\) and \(C_2=\sup|y''|/\inf y\). Taylor expansion about the upper integration endpoint gives
+\[
+ \left|\frac32T-1+\frac25tl\right|\le \frac4{35}t^2 C_2 .
+\]
+With \(d=\tfrac25\sup|l|+\tfrac4{35}t_0 C_2\), expansion of \((3T/2)^{-2}\) cancels both negative powers in
+\[
+ -\frac{q''}{4q}+\frac5{16}\Big(\frac{q'}q\Big)^2
+ =\frac5{16t^2}+\frac{l}{4t}-\frac{l'}2+\frac{l^2}4 .
+\]
+The remaining integral is at most
+\[
+ \frac{2\sqrt{t_0}}{\inf y}
+ \left[\frac{\sup|l'|}{2}+\frac{\sup l^2}{4}
+ +\frac5{16}\left(\frac{8C_2}{35}+\frac{3d^2}{(1-t_0d)^4}\right)\right].
+\]
+The directed aligned metric gives values below .165071 and 7.350847. Outside this interval the checker propagates a two-sided enclosure for \(A\) and integrates the absolute difference on 41068 and 60102 closed leaves. It differentiates the real spline charts through the cubic coefficient of \(u\), including the smoothed northern control. For the logistic step with \(0<y\le1/64\), use \(s=1/y\ge64\), \(p\le e^{64/63-s}\) and the monotonicity of \(s^m e^{-s}\) for \(m\le6\) to bound \(|p'''|/6<10^{-15}\). Reflection covers the other edge. At the exponential bump edge \(|t|\ge.995\), the fourth derivative is bounded by differentiating \(e^{1-h},\,h=(1-t^2)^{-1}\), and using the same monotonicity with \(h\ge100\) through degree eight. The normalized bump derivative jet used for \(u\) is below \(10^{-17}\) there. The compact amplitude repair at material offset .02732 lies outside the negative band. The standalone checker [radial optical potential](2026-12-07-e68bc6c3-R556-radial-optical-potential.mjs) uses the frozen metric and the directed physical-root receipt.
+
+
+### The full real potential on both moving endpoint collars
+
+For the same \(P_3\) solution,
+\[
+ \int_0^{.0008}\sup_x |\ell U|\,dt<8.474\quad(S),\qquad
+ \int_0^{.0008}\sup_x |\ell U|\,dt<11.032\quad(N).
+\]
+Here \(\ell=2z r_+r_-/(r_++r_-)\) is the true label volume on a material slice. These estimates include all material angles, the actual change of label and the cosecant comparison.
+
+Use inward time, \(D_0=\partial_t+\varepsilon c_0\partial_\theta\), \(h=\varepsilon H,\ g=\varepsilon(2p\det B/(CW)-u)\). Put \(P=\tfrac12\log(z/(wW))\), \(L=(P_{\theta\theta}+P_\theta^2-P_\theta Q_\theta/Q)/Q^2\), \(V=w^3W V_f/Q\). In arbitrary compatible labels, the full potential \(\mathscr V=V_0+U\) satisfies
+\[
+ z^2 r_+r_-\,\mathscr V
+ =-\tfrac12\Gamma'+\tfrac14\Gamma^2-\tfrac12h\Gamma
+   -\tfrac12 D_0g-\tfrac14g^2-\tfrac12hg+z^2L+V,\qquad
+ \Gamma=\tfrac1{2t}+l .
+\]
+Indeed conjugation by \(e^P\) differentiates \(D_0P=(\Gamma+g)/2\), with first-derivative coefficient \(h-\Gamma\) in material time. The angular divergence supplies \(z^2L\). This expression accounts for the complete scalar and metric at the moving collars.
+
+First transport the same physical curvature label at each end along both feet. In these temporary coordinates \(r_\pm(0)=1/\bar Q\), \(R=(r_++r_-)/2,\ B=(r_+-r_-)/2\) and \(D_0 s=zR\). The conservation equations give \(D_0 R=-hR\pm(z/Q) B_\theta\) and the corresponding equation for \(B\) with \(R_\theta\). Write \(H_0=\sup |h|,\ H_1=\sup|h_\theta|\). Along either foot, the intermediate Jacobian bounded by \((Q_{\max}/Q_{\min})e^{2H_0t_0}\) gives
+\[
+ |D_0\log(R\sqrt\mu)-(l-h)|\le e\,t^{3/2},\qquad
+ |B/R|\le d_B t^{5/2},\quad
+ e=\frac{\sqrt{\mu_{\max}}H_1Q_{\max}e^{2H_0t_0}}{Q_{\min}^2},\
+ d_B=\tfrac25 e\,e^{3H_0t_0}.
+\]
+For \(Y=R\sqrt\mu\) one has \(Y_{\max}/Y_{\min}\le K=(\sqrt{\mu_{\max}/\mu_{\min}})e^{2H_0t_0}\). Put \(b_1=\sup|l|+H_0\) and \(b_2=\sup|l'|+\sup|D_0 h|+b_1(b_1+et_0^{3/2})\). Integrate \(D_0 Y=(l-h)Y+O(Y e t^{3/2})\), differentiating only the displayed first term. The resulting moment satisfies
+\[
+ d=\frac{3s}{2t^{3/2}Y}-1,\qquad
+ |d+\tfrac25 t(l-h)|\le d_2t^2,\quad
+ d_2=\tfrac4{35}K b_2+\tfrac25K e\sqrt{t_0}.
+\]
+Thus the \(5/(16t^2)+(l-h)/(4t)\) from the real physical potential cancels the first two Taylor terms of \(5(1-B^2/R^2)(1+d)^{-2}/(16t^2)\). With \(d_1=2b_1/5+t_0d_2\), the residual in this subtraction is at most
+\[
+ \tfrac5{16}
+ \left(2d_2+\frac{3d_1^2}{(1-t_0d_1)^4}
+       +\frac{d_B^2t_0^3}{(1-t_0d_1)^2}\right).
+\]
+The remaining bounded terms are \( -l'/2+l^2/4-hl/2-(D_0g)/2-g^2/4-hg/2+z^2L+V\).
+
+Let \(a\) be the true endpoint label in physical curvature coordinates, \(m\le a'\le M,\ |a''|\le B_2,\ |a'''|\le B_3\). Both radial null labels undergo this same change. Since \(|[a(x+s)-a(x-s)]/(2s)-a'(x)|\le B_3s^2/6\), the pole remaining from this change costs at most \(5(4MB_3/3+B_2^2)/(36m^4)\). The regular difference between the pole and the full cosecant costs at most \(5(3/|\alpha|)^2/36\) on this short collar. Multiply these two costs by \(\int_0^{t_0} z M R_{\max}\,dt\). Multiply the previous finite material numerator by \(\int_0^{t_0}M R_{\max}/(z m^2R_{\min}^2)\,dt\). Derivatives two and three from the R561 table in normalized angle receive physical factors \(3,9\).
+
+The [actual field observer](r508_physical_material_integral/nonlinear_optical_root_mass.py) uses the verified physical meta/jets and the aligned metric of the preceding calculation. It covers each closed angle cell on each original polynomial piece. Differentiating the actual four projected scalar equations solves for the third material derivative of the total low scalar increment using the positive mass \(-C/W^{3/2}\); the physical \(L^\infty/L^2\) cost in \(E_3\) is \(\sqrt 7\). This is valid on either side of every material knot. Smooth terms of the fixed auxiliary column use the actual \(+q_3\) anchoring. Its raw profile has \(|Z|\le2,\ |Z_\tau|<10^4\): the two root clocks have both cutoffs equal to one, the positive harmonic time convolution preserves the full-grid affine slope bound \(1.118255\), and its normalization is below 2. The program tests the entire normalized frozen column derivative against \(10^6\).
+
+| Direction | \(\sup|H|\) | \(\sup|H_\theta|\) | \(\sup|D_0 H|\) | \(\sup|g|\) | \(\sup|D_0 g|\) | Curvature term | Label and cosecant |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| South | .009282 | .188752 | 5.505 | .119864 | 95.124 | 2.389210 | 6.084562 |
+| North | .024094 | .084521 | 1.769 | .394009 | 7.745 | 10.643271 | .387733 |
+
+These two real collar integrals and the radial-only full-band integrals above are separate contributions with overlapping domains. An estimate for the entire material band must use a single partition.
