@@ -1,0 +1,41 @@
+name: Continue the true return-loaded original cap and construct a nonplanar isometric local cylinder
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-nonlinear-original-cap-and-flat-collars-driven-by-the-measured-moving-return.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore both computed return loads and the actual initial receiving cap
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c196e75f3d742b924bdffdb6a207a199903ff457" -o collar.py
+          test "$(git hash-object collar.py)" = 'c196e75f3d742b924bdffdb6a207a199903ff457'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16018929687/zip" > rim.zip
+          echo '829e78d98d0a46acd9a9f4986343be1f9cec035a4eb6197c2c3ff3830bd2f149  rim.zip' | sha256sum -c -
+          unzip -p rim.zip '*n64-true-cap-dirichlet-rim-map.npz' > rim.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16020140496/zip" > result.zip
+          echo '6a9c5b59fc01a0f1d962eba5d0c283da89e664ce0f5a62621eec7c9f7201e180  result.zip' | sha256sum -c -
+          unzip -p result.zip '*full-moving-return-0-0.npz' > load-0-0.npz
+          unzip -p result.zip '*full-moving-return-2-1.npz' > load-2-1.npz
+      - name: Test every physical cap edge and the actual smooth rectifying collar
+        run: python collar.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-true-return-loads-original-cap-and-nonlinear-rectifying-collars
+          path: out/
+          if-no-files-found: warn
