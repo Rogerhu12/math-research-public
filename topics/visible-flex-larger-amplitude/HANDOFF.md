@@ -8,9 +8,9 @@
 
 两仓库已实际blob:none部分克隆；私库QUEUE普通CLI push4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。根/课题/定义README已全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次pull立即比三规、至少每小时；NFF立即rebase/push到成，不强推。
 
-完整历次读取、旧数值/来源、恢复记录见[953d4803旧H](https://github.com/Rogerhu12/math-research-public/blob/953d48034539f1676815f1d8e8e4247d030f8d0f/topics/visible-flex-larger-amplitude/HANDOFF.md)及log。原无ref API c4699167没挂main，不重放。完整源/独立输入/证明入Git，派生数组、证书、mesh仅运行工件。已按根15清退19份旧派生记录；路径、SHA、历史和保留输入见retirement note。
+完整历次读取、旧数值/来源、恢复记录见[953d4803旧H](https://github.com/Rogerhu12/math-research-public/blob/953d48034539f1676815f1d8e8e4247d030f8d0f/topics/visible-flex-larger-amplitude/HANDOFF.md)及log。原无ref API c4699167没挂main，不重放。完整源/独立输入/证明入Git，派生数组、证书、mesh仅运行工件。已按根15清退19份旧派生记录；另仅退Run75/76两份自然完成JSON共98947B，完整数学报告、独立参数和源码均保留，详retirement note。
 
-05:41–50 UTC的失联/恢复和ed9f104b、953d4803完整源保存已见log。06:37 UTC宿主恢复，真正blob:none checkout实际pull/read3544ff351b2f921d3a48519a0ee0826e907ca879，三规无差；现回普通CLI。API读头未冒actual pull。
+05:41–50 UTC的失联/恢复和ed9f104b、953d4803完整源保存已见log。06:37 UTC宿主恢复后actual pull/read3544ff35，06:44再actual pull/readb6f6b8bd，三规无差并普通CLI推174ef4。06:46后再offline/502，07:16 UTC仍失败；按根8/17用小UTF8后备，API read 0e5b9e8b72dabbc0aab6dbb6a3545e07fadc9a00三规则身份不变，不冒actual pull。恢复立即原生拉取。
 
 ## 已登记，不重做
 
@@ -29,13 +29,13 @@ R1330宏幅厚闭像变但Gram约.0038，R1332/33只排旧物面/旧g纯重图�
 
 ## R1379：两份径向目标的严格厚度障碍
 
-复用既有R1112/相邻R938的全圆Codazzi。真实03eed在v=1/40的r>.85、K>10、TV<.05，与任意凸平面geodesic腰及reach≥.1D矛盾；实际129片Fraction核通过。84实际新g另读全部44控制，rK−C(1+C TV)>2.2750（C≤5/r0），也严格排除。两完整核、父ZIP/状态身份及原生stdout全在R1379。只排这两固定径向g，不给C0误差下界；必须改目标二阶轮廓/一般g/整肩输入，不能靠改腰或图把它们精确实现。
+复用既有R1112/相邻R938的全圆Codazzi。真实03eed在v=1/40的r>.85、K>10、TV<.05，与任意凸平面geodesic腰及reach≥.1D矛盾；实际129片Fraction核通过。84实际新g另读全部44控制，rK−C(1+C TV)>2.2750（C≤5/r0），也严格排除。两完整核、父ZIP/状态身份及原生stdout全在R1379。公共47766210073/job146451864544两核完整通过；CI actual read249dee3852a8aee2e1f99e796bfba9d131044e36三规空，artifact16034999553/ZIPe2501568，完整回执已入正文。只排这两固定径向g，不给C0误差下界；必须改目标二阶轮廓/一般g/整肩输入，不能靠改腰或图把它们精确实现。
 
 ## 正在求解的宏幅共同g
 
 spatial：完整三packet源已推91177d77；公共47759903911独立Gram .00378923→.00382125反升、CD9.99974仅采样，失败字不机械续迭代；完整回执见packet-material-movie note。84全圆χ公开47762484991/job146439961962已冷返同fcd10e4b payload，137475原native点.00379965445；detχ>.99586567、两径向因子全正，保原宏体几何，但新g现由R1379严排精确厚实现。state2c26c870、artifact16034676663/ZIPb623809e；CI实际read3d2db1220bdbc732196280ccf146d48021a76a02三规空。近腰新二阶轮廓与R1304真强腰的全三Cartesian物面继续，样本通过曲率预算仍不冒全管或共g。
 
-oscillator：R1378 m3负环真闭BVP已数值至b=.50。b=.198/.294/.50实际八标比约.1575/.1596/.1641但CD11.24/12.22/14.55，正桥先超曲率，.50负帽缘亦超；不冒厚度。旧自由W支继续增腰自身也会超预算，转复用R1304第二真强腰并设计全肩。按r0=.85901254参考腰gap>.53295367、κΓ<3.54603，D≤2.6647683时参考腰足20%，实际后继须重付。另把真core从.70向已证大正核移动以缩短椭圆Cauchy段，保完整同g取实际Dirichlet热启动。m3 .102完整g固定J12→28数值Gram.0065603→8.12394e−6，仍未ppm且几何不合格；非最终精化。
+oscillator：R1378旧负环闭BVP的材料/CD失败、完整参数与真帽移动记录保存在[174ef4旧H](https://github.com/Rogerhu12/math-research-public/blob/174ef4cf76d44e4524883f2b1283014207b53f03/topics/visible-flex-larger-amplitude/HANDOFF.md)。新分层整肩给真实闭物面；默认五层在整个g固定后J8/10/12没有收敛，不能冒精化或厚度。继续较低增益分支，实际物面/真接缝/固定g高角模逐项付。
 
 global专职全局证明/新输入，不分配局部ODE优化。R1378负K环精确Gauss账本与局域新帽整体正则性继续；R908/R459/R938直接复用。三条线不中断。
 
@@ -51,7 +51,7 @@ R1373/74/76同ce3/e75全4096连续盒Gram<7.56243e−7、g全域正且有限Isom
 
 全部1925签名频率/三复系数固定，g内容3980db34/canonical9ece。公共47737425084/job146360873526实际96×4×1→128×6×3，三个checkpoint完整g逐字不变；17a6对原g全4096连续盒Gram<2.674e−9，未到原约1e−11，详R1373/0427a2d6。其CI实际读512bbc3e9cf969e315777736efce666cb3413961三规空，不移旧world几何。953d4803的完整meridian块换元只预条件，原R/J/几何都不改。公共47755190516/job146416812441已通过新算子检查，160×8×3求解仍运行，必要时192×10×4，8192/16384连续盒直接判原容差。没有未收到的收敛或新几何宣称。
 
-3544ff35的整课题树1022f72ee7dc5ac91240d3621301868c36b4a96f经18个改变blob精确尺寸差得199947886字节；本次完整两核/证明/回执与导航逐文件计差保持≤200MB。H<10KB、log<100KB；全部历史通过固定提交/log恢复。
+3544ff35的整课题树1022f72ee7dc5ac91240d3621301868c36b4a96f经18个改变blob精确尺寸差得199947886字节；两核/证明/回执后约199968KB；再清退98947B为新完整源留量，按逐文件真实UTF8尺寸计差保持≤200MB。H<10KB、log<100KB；全部历史通过固定提交/log恢复。
 ## 后续每次实际 pull 的规则读取
 
 最近读取完整提交 `b6f6b8bd8c1cf27e99685c4233ffbb4926f903b0`；与上次读取相比，根、课题及定义 README 均无变化。当前会话逐次读取序列（提交前缀唯一）：`c895e967ff0d`, `54dbcbb773b6`, `38b4a28d92de`, `2a32ad748d31`, `9eecf417fe34`, `77ca6b799508`, `0ac6610d61fc`, `82df7715f174`, `1019b970601b`, `a066a2c63130`, `6092a3addebd`, `672ea54057dd`, `6efcf1f2e38d`, `727369d3b134`, `3fc51ff49fc7`, `8e0318d38da8`, `ab85af8c0b97`, `b9da120ce740`, `e8e481236b9b`, `b601af8593bd`, `52fd797b52f1`, `a7da3b47f06c`, `6bb232d9a278`, `fcda976ecf8e`, `2e9a54a3c73d`, `89edf9e221b7`, `22314085f036`, `58984b8970a5`, `687cbc957a12`, `00001d801cb7`, `088f33098e1c`, `e7a0ec3922ec`, `28353777e1dd`, `4d949cbfb9f8`, `0058f7dfd3e6`, `8a89cac1a1f7`, `216d1a9b3ccb`, `32a115dcb882`, `def2dc8d928d`, `598c69905c9c`, `d03f0db09e64`, `ad7e090bb6be`, `5e47432c35db`, `4d4add9cd195`, `0ee1deb833c9`, `5eba124b60f7`, `ebd06f916c23`, `89301d37ce7c`, `db5d4670a3b7`, `3d1c8055f3d1`, `7e8354153fa0`, `1f0e552644b3`, `3824b0517b36`, `1b2a7260ea94`, `8faff53adfcf`, `72f74c981f8f`, `025e9e66b8f4`, `28e62d7e92d2`, `52c6c90f9859`, `56918b3bb25b`, `907a66b1a652`, `0def576f8240`, `41c51c5ce121`, `7f7c20ac5bf7`, `b2ab1105446b`, `6ecf3e53e314`, `475974adf0bd`, `0b107999452d`, `ea4966700eeb`, `5e6bbe85705f`, `e4d3b44a1fae`, `6390b7491a4d`, `5b7f14315e56`, `3d4ce915aad0`, `071e7f25d14d`, `8eb98a9fc2dc`, `1da57e81795e`, `958dbf00e6e0`, `9ce78016b023`, `0734521ac4b4`, `88fb02bc891a`, `cd45a99e5f6b`, `3ac13020a790`, `8bbcc0a091bb`, `3bae65df6351`, `9860a28ab74f`, `2a1f678bb3e1`, `5676de9b0345`, `9fb7239a7863`, `8086bd4f00de`, `fa245b910096`, `a431aed00b13`, `f8d0ca0aa949`, `aec4c1c2df04`, `2eb0bf9b81fa`, `6edb0841bb1a`, `9abb49704346`, `cbbd5ac2c767`, `859a6286dfa6`, `dc375e4c8e23`, `ca7370ad79a1`, `e18456954de2`, `0d4b6f51f49c`, `c34c79d8b501`, `799ab643726e`, `3544ff351b2f`, `b6f6b8bd8c1c`。每次 push 前均重新 pull --rebase；非快进即重复。
