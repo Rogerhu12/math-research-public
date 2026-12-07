@@ -80,3 +80,17 @@ For degree six the extension has E<53.74813. The reference solution's endpoint e
 
 
 [Directed panel evaluation](r508_physical_material_integral/material_terminal_lift_residual.py) · [Degree-four and degree-six receipts](2026-12-07-e68bc6c3-R581-locked-radial-polynomial-receipt.json)
+
+### All endpoint heights on a locked material panel
+
+At the actual R580 field use the certified meridional solution and compact metric ranges $E<4.505093\,10^{-11}$ and $|\xi|<2.482509\,10^{-7}$. The local-coefficient source reuses the original physical differentiation formulas. It inserts the recovered six jets on each of the 480 polar and 96 middle intervals, splitting off the compact metric support. In the potential it keeps both residual terms. The sample-cell comparisons use the raw radial, mixed and angular differences from the signed bank. The original bank potential contains only the geometric term, so retaining the original residual on the error side costs a further nonnegative bound already included in that formula. The six columns of the local tape bound the four field differences and the flux and value differences of the scaled metric column. Enlarge endpoint intervals before testing overlap, take the largest of all intersecting rows and check the complete clock has no gap. The 577 rows have SHA-256 `eb2144198e18b67149e8bc52e410aaf0a75a6e78c39e7145d53ba30f1aeb7fa0`.
+
+On the same three signed cells in [4.9485,4.9495], add the four local field differences to the respective multiplication-operator radii. Write $h$ for panel length, $w=1062h/\pi$ and $t=h/\pi$. Subtract $\delta D+2w\delta S+w^2\delta G+t^2\delta V$ from the full zero-end cone bound. This gives $d>0.42878242$. The unscaled degree-six left trace of the previous section now has actual endpoint energy excess below $1.146606\,10^{-8}$.
+
+For the full map take both endpoint copies of the 355 physical cosine coefficients. In raw cosine coordinates use diagonal $T_j=34\langle\cos^2(3j\theta)\rangle\sqrt{144+9j^2}$ and prescribe $T^{-1/2}$ at both ends. Group all 710 columns in disjoint consecutive blocks of at most 40. Each block uses a fully coupled seven-control-point polynomial lift. Integrate the signed Bernstein flux and value polynomials and use the Frobenius norm in the residual calculation. If the two bounds for block $i$ are $a_i,b_i$, Cauchy–Schwarz on the block decomposition gives the operator bound $\sum_i(a_i+b_i)^2/d$ on the scaled form excess. The source pads the final sum for rounding the endpoint diagonal and accumulating the blocks. The full local Loewner inequality at this actual field is
+\[
+0\le T^{-1/2}(S_U-S)T^{-1/2} < 2.312771\,10^{-10} I.
+\]
+Here $S_U$ is the true physical form evaluated on the frozen polynomial lifts. The estimate concerns all coupled endpoint heights on this panel. Replacing $S_U$ by a computed comparison-coefficient matrix, the two border loads, the remaining panels and the end-cap propagation each require their own bounds.
+
+[Locked local coefficient evaluator](2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs) · [Trace and coefficient receipts](2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients-receipt.json)

@@ -73,7 +73,7 @@ class Energy(Meridian):
         X=(row(x,self.diff)-row(x,self.add))*(4.5*self.i*self.j)+mass(v)
         return mass(d),S,X
 
-def design(cells,E,p,left,right):
+def design(cells,E,p,left,right,all_traces=False):
     L,R=cells[0][0],cells[-1][1];n=E.m+1
     k=np.zeros(((p+1)*n,(p+1)*n))
     nodes,weights=leggauss(p+3)
@@ -85,12 +85,16 @@ def design(cells,E,p,left,right):
             for i in range(p+1):
                 for j in range(p+1):
                     k[n*i:n*(i+1),n*j:n*(j+1)]+=w*(r-l)*.5*(D.c*d[i]*d[j]+S.c*d[i]*v[j]+S.c.T*v[i]*d[j]+X.c*v[i]*v[j])
-    z=np.zeros((p+1,n));z[0,left]=1 if left==0 else np.sqrt(2.)
-    if right>=0:z[-1,right]=1 if right==0 else np.sqrt(2.)
-    z[1:-1]=solve(k[n:-n,n:-n],-k[n:-n,:n]@z[0]-k[n:-n,-n:]@z[-1],assume_a='sym').reshape(p-1,n)
+    if all_traces:
+        z=np.zeros((p+1,n,2*n))
+        z[0,:,:n]=np.diag(1/E.sqrtT);z[-1,:,n:]=np.diag(1/E.sqrtT)
+    else:
+        z=np.zeros((p+1,n));z[0,left]=1 if left==0 else np.sqrt(2.)
+        if right>=0:z[-1,right]=1 if right==0 else np.sqrt(2.)
+    z[1:-1]=solve(k[n:-n,n:-n],-k[n:-n,:n]@z[0]-k[n:-n,-n:]@z[-1],assume_a='sym').reshape(z[1:-1].shape)
     return [Ball(y.copy()) for y in z]
 
-def norm(a):return float(np.sqrt(np.sum(a.mag()**2))*(1+(len(a.c)+10)*EPS)+1e-185)
+def norm(a):return float(np.sqrt(np.sum(a.mag()**2))*(1+(np.size(a.c)+10)*EPS)+1e-185)
 def extension(cells,U):
     p=len(U)-1;m=len(U[0].c)-1
     h=(Ball(cells[-1][1])-cells[0][0]).mag()
@@ -106,12 +110,14 @@ def extension(cells,U):
     return ((interior+outside)*(1+60*EPS))**.5*(1+8*EPS)
 
 
-def measured(cells,E,U):
+def measured(cells,E,U,local=None):
     p=len(U)-1;n=E.m+1
     L,R=cells[0][0],cells[-1][1];T=Ball(R)-L
-    du=[(U[j+1]-U[j])*p/T for j in range(p)];carry=Ball(np.zeros(n));prior=0.
-    records=[];mean=Ball(np.zeros(n));freq=3*np.arange(n)
+    du=[(U[j+1]-U[j])*p/T for j in range(p)];carry=Ball(np.zeros_like(U[0].c));prior=0.
+    records=[];mean=Ball(np.zeros_like(U[0].c));freq=3*np.arange(n)
+    if U[0].c.ndim==2:freq=freq[:,None]
     for l,r,e,s in cells:
+        if local is not None:e=[(x+y)*(1+10*EPS) for x,y in zip(e,local(l,r))]
         h=Ball(r)-l;v=restrict(U,l,r,L,R);d=restrict(du,l,r,L,R)
         matrices=[]
         for i in range(4):
@@ -162,7 +168,41 @@ if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('bank',type=Path);a.add_argument('cones',type=Path)
     a.add_argument('--degree',type=int,default=4);a.add_argument('--m',type=int,default=354)
     a.add_argument('--left',type=int,default=354);a.add_argument('--right',type=int,default=-1)
+    a.add_argument('--local',type=Path);a.add_argument('--all-traces',action='store_true')
+    a.add_argument('--batch',type=int,default=24)
+    a.add_argument('--from-trace',type=int,default=0);a.add_argument('--until-trace',type=int)
+    a.add_argument('--checkpoint',type=Path)
     z=a.parse_args();cells=read(z.bank);E=Energy(z.m)
+    if z.all_traces and not z.local:raise ValueError('all-trace evaluation expects the locked coefficient table')
+    if z.local:
+        import hashlib
+        stream=z.local.read_bytes()
+        if hashlib.sha256(stream).hexdigest()!='eb2144198e18b67149e8bc52e410aaf0a75a6e78c39e7145d53ba30f1aeb7fa0':raise ValueError('incorrect locked local coefficients')
+        table=[json.loads(x) for x in stream.splitlines()]
+        def local(l,r):
+            rr=[row for row in table if row[1]>l and row[0]<r]
+            return [max(row[2+j] for row in rr) for j in range(4)]
+        L,R=cells[0][0],cells[-1][1];h=(Ball(R)-L).mag();t=h/3.14159265358979
+        DD,DS,DG,DV=local(L,R);omega=3*z.m*t
+        d=coercivity(z.cones,z.m)-(DD+2*DS*omega+DG*omega**2+DV*t**2)*(1+100*EPS)-1e-13
+        if d<=0:raise ValueError('locked local zero-end coercivity lost')
+        U=design(cells,E,z.degree,z.left,z.right,z.all_traces)
+        if z.all_traces:
+            sqerr=0.;sqa=0.;sqb=0.
+            end=2*(z.m+1) if z.until_trace is None else z.until_trace
+            if not 0<=z.from_trace<end<=2*(z.m+1) or z.batch<=0:raise ValueError('invalid trace interval')
+            for i in range(z.from_trace,end,z.batch):
+                stop=min(i+z.batch,end)
+                block=[Ball(u.c[:,i:stop]) for u in U]
+                a0,b0=measured(cells,E,block,local);sqerr+=(a0+b0)**2;sqa+=a0*a0;sqb+=b0*b0
+                if z.checkpoint:
+                    with z.checkpoint.open('a') as f:print(json.dumps([i,stop,a0,b0,d]),file=f,flush=True)
+            print(json.dumps(dict(m=z.m,degree=z.degree,left=L,right=R,traceInterval=[z.from_trace,end],traceCount=end-z.from_trace,
+                residualCenterFrobenius=sqa**.5*(1+1e-11),residualRadiiFrobenius=sqb**.5*(1+1e-11),
+                lockedDirichletCoercivity=d,scaledEndpointFormExcess=sqerr/d*(1+1e-10))));raise SystemExit(0)
+        a0,b0=measured(cells,E,U,local)
+        print(json.dumps(dict(m=z.m,degree=z.degree,left=L,right=R,angularTrace=z.left,opposite=z.right,
+            residualCenter=a0,residualRadii=b0,lockedDirichletCoercivity=d,lockedEndpointFormExcess=(a0+b0)**2/d*(1+1e-11))));raise SystemExit(0)
     U=design(cells,E,z.degree,z.left,z.right);a,b=measured(cells,E,U)
     d=coercivity(z.cones,z.m)
     if not d>0:raise ValueError('zero-end gap not established')
