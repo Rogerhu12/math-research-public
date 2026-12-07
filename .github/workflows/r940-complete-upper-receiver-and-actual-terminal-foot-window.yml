@@ -1,0 +1,37 @@
+name: Build nonplanar smooth upper receivers at the real terminal stadium feet
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-true-nonplanar-arc-registered-receivers-at-the-current-stadium-hard-foot-window.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the actual initial foot graph and the original stadium clock
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/baa4bdde19904cd78e7de5bc46d1522e2fd564d8" -o receiver.py
+          test "$(git hash-object receiver.py)" = 'baa4bdde19904cd78e7de5bc46d1522e2fd564d8'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16011193323/zip" > original.zip
+          echo 'ab8eca674647861e1eba5e100b0598dac30532304b409dc72adc43a53517e0e1  original.zip' | sha256sum -c -
+          unzip -p original.zip '*entire-initial-cap-normal-foot-map-and-terminal-rays.npz' > feet.npz
+      - name: Construct the whole receiver and measure every material ray gate
+        run: python receiver.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smooth-macro-receivers-and-the-original-true-return-feet
+          path: out/
+          if-no-files-found: warn
