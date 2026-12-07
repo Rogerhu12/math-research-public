@@ -85,7 +85,7 @@ class Initial:
         return C,T,U,k,Q,b,m,w,a,mp,P,t,v,phi
     def canal_shape(self,F,n,h):
         C,T,U,k,Q,b,m,w,a,mp,P,t,v,phi=F
-        kn=(k*dot(n,U)+mp/a*n[:,1])/(w*w)
+        kn=(k*dot(n,U)+mp*n[:,1])/(a*w*w)
         if np.min(1-h*kn)<=0:raise ArithmeticError('edge focal factor')
         et=normalize(np.cross(t,n))
         return outer(et,et)/h[:,None,None]-(kn/(1-h*kn))[:,None,None]*outer(t,t)
@@ -118,7 +118,7 @@ class Initial:
         angle=phi*y
         n=-U*np.cos(angle)[:,None]+v*np.sin(angle)[:,None]
         h=np.full_like(y,r)
-        kn=(k*dot(n,U)+mp/a*n[:,1])/(w*w)
+        kn=(k*dot(n,U)+mp*n[:,1])/(a*w*w)
         mode=np.where(angle<5.e-5,1,np.where(phi-angle<5.e-5,2,4))
         return P+r*n,n,self.canal_shape(F,n,h),r*phi*a*w*(1-r*kn),l,mode
     def wall_normal(self,X,l):
