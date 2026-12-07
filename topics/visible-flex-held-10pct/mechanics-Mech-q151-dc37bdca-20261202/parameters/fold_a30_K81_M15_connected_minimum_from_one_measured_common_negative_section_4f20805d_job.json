@@ -1,0 +1,18 @@
+{
+  "name": "a30-K81-M15-minimum-from-the-measured-common-negative-section",
+  "script": "fold_a30_K81_M15_connected_role_from_one_measured_common_negative_section_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a30_K81_M15_connected_minimum_from_one_measured_common_negative_section_4f20805d.json",
+    "--request-sha",
+    "057bbe54a255e2ece7c51bdbfe2f8549defdec9066a826e456702cf256c93ba5",
+    "--minutes",
+    "265"
+  ]
+}
