@@ -35,3 +35,15 @@ $$
  \delta\Lambda_g(f,h)=\int_A\delta(\sqrt{\det g}\,g^{ij})\ \partial_i u_f\partial_j u_h\,d^2x .
 $$
 For a compactly supported normal shape velocity $wN$ with $II_{ij}=N\cdot X_{ij}$, one has $\delta g=-2wII$, so the same derivative reduces to $2\int_A w\,II^0(\nabla u_f,\nabla u_h)\,dA_g$ with $II^0=II-(\operatorname{tr}_g II)g/2$. A compactly supported tangential reparameterization has zero pairing derivative. On an actual spatial triangle let $a,b$ denote the two constant physical gradients and $\eta$ a local nodal hat. Its vector contribution to the gradient of the pairing is $|T|[(a\cdot b)\nabla\eta-(a\cdot\nabla\eta)b-(b\cdot\nabla\eta)a]$. This formula gives a nonlocal physical shape load after a single harmonic factorization. The [whole physical implementation](../scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py) uses the [fixed matched spindle and saddle reference](R940-the-fixed-equal-meridian-sphere-with-two-entire-saddle-shoulders-and-two-spindle-caps-has-a-continuous-tube-through-the-whole-moving-panel-family.md), reflects the two mirror meridians, and prices even cosine modes of both full hard boundary circles.
+
+## The registered soft annulus on three meshes
+
+The lower voltage constant and the lower hard Fourier mode $\cos(2\sigma s)$ had the largest normalized off-frequency pairing on all three physical meshes. Upper and lower here denote the polar and saddle ends of one upper-hemisphere soft annulus. The last column measures the spread of $-2\log|\nabla t|$ on 39 physical isopotentials.
+
+| Quarter vertices | Quarter triangles | Full conductance | Cylinder length | Normalized pairing | Largest sampled level range |
+|---:|---:|---:|---:|---:|---:|
+| 4,097 | 7,680 | 2.47284624 | 2.54087181 | $-.07571426$ | 2.64233 |
+| 15,840 | 30,656 | 2.45704451 | 2.55721265 | $-.07260407$ | 1.72619 |
+| 62,270 | 122,496 | 2.44666751 | 2.56805850 | $-.07136288$ | 1.23246 |
+
+The finest normalized boundary flux per unit of hard material angle ranged from $.6953797$ to $1.1516349$. The maximum length-weighted within-level logarithmic density standard deviation was $.372865$. The shape gradient of the stated correlation has force and torque sums below $1.6\cdot10^{-15}$. On the intermediate grid its contraction with the specified normal deformation was $.0372165560864$, compared with $.0372165560149$ from two independently re-solved shape perturbations of amplitude $8\cdot10^{-6}$. The material row and angular indices, complete potentials, boundary reactions, per-level measures and physical gradient are stored for each mesh. These are finite physical responses; the one-ppm inequality above has not been converted into a continuum exclusion using these estimates. [All three complete harmonic fields and physical shape gradient](https://github.com/Rogerhu12/math-research-public/actions/runs/47868531696/artifacts/16080628115)
