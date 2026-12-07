@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1295。此前原公式、执行史及完整交接逐字保存在[截至 R1294 的交接](notes/2026-12-07-handoff-through-r1294.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1296。此前原公式、执行史及完整交接逐字保存在[截至 R1295 的交接](notes/2026-12-07-handoff-through-r1295.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -20,13 +20,9 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 固定曲线 $E_{-648}$ 的原 Rubin 商二次项由任意精度的有理迹读取。首野层通过整个参考形式点格得到真实单位及带固定分母的正整数，仍须排除它在无穷素数处的整除。固定域 Heegner、双原始除点、两条 CM Jacobi 碰撞与更早完整公式见本页首段归档。
 
-## R1289 固定四元数代数上的原未平方一阶矩
+## R1289–R1290 的两个未平方比较
 
-[完整证明](results/R1289-the-signed-quaternionic-first-moment-of-the-original-cubic-cup.md)。$A=E_{-72}$ 与 $B=E_{-8}$ 的指定 toric test 在同一个仅 $3,\infty$ 分歧的定四元数代数上。球面矩阵系数给全部局部因子，带符号范数递推给两个整幂级数 $Q_A,Q_B$、$Q_B(0)$ 是单位。取保旧角的实测试向量，$P=Q_A/Q_B=\sigma\iota P$ 且 $s^{-d}R=c_D P^2$，$c_D$ 是固定正有理数。每个研究素数若原一阶矩 $P^\prime(0)\ne0$，则原曲线的整个通常主部有限。固定有限环、正首层迹及非零 Iwasawa 函数尚未证明该一阶矩在无穷素数处非零。
-
-## R1290 的原整点格
-
-两个不定 Heegner 系统同落在秩一曲线 $A$。奇层饱和点格由参考点生成，整比例的导数检验原曲线的通常主部。逐式证明与历史在页首归档。
+固定四元数代数上的原整比值与同一秩一曲线的原 Heegner 点格，给原二阶数和整一阶导数的固定倍数范数。全部原归一化及局部门见逐字归档。
 
 ## R1291 两个原 Honda 系统的固定旧导子循环范数
 
@@ -48,16 +44,14 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 源曲线的严格 tame 坐标和完整旧投影给首次野分支的两个积分系数。分子的一次系数模 $p$ 恒零，第二个系数等于原整导数、参考首项及弱分歧单位之积。参考首项由固定点 $P_0$ 的椭圆对数读取；第二个系数模 $p$ 非零足以得整个通常主部有限，尚待无穷素数非零。[完整证明](results/R1295-the-two-genuine-heegner-jets-in-the-second-quasi-canonical-shell.md)。
 
+## R1296 整 Heegner 比值在整个带标记形变圆盘上的正权和反向权读数
+
+原两组奇层整点的关系延至整个带标记形变圆盘。固定代数 Gauss–Manin 初值给两列正权系数，商精确读出 $F(b^{k(p+1)}-1)$。Ax–Schanuel 给每个所需同余类无穷多个非零参考系数，局部极限恢复 $F'(0)$ 与零点阶数。第一壳反向坐标在 $p+1$ 整除权时两原系数都为零。跨素数非消失仍开。[完整证明](results/R1296-the-canonical-and-opposite-weight-readings-of-the-original-integral-heegner-quotient.md)。
+
 ## 最近实际同步
 
-此前完整交接、全部真实 pull 与 API 回执、两份 README 的规则校验、19:35 私 QUEUE 状态及原留数勘误已逐字存入[截至 R1294 的交接](notes/2026-12-07-handoff-through-r1294.md)。
-
-补充实际同步：2026-12-07 23:01:46 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **72ac6e715bb3a14677dd505760ba49ae542ce916**，相对ce13a08e两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 23:05:33 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **b8a24c3287a00a753e35cad7e65f37606f8f535f**，相对72ac6e71两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 23:05:41 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **cd3af6755582e200a3f1859c6ac35fa43d35f5c6**，相对b8a24c32两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 23:05:49 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **3d08298fd5f34ed553c31d95598b3b0e47a22353**，相对cd3af675两README diff空。非快进时立即rebase重试。
+此前完整交接、全部真实 pull 与 API 回执、两份 README 的规则校验、19:35 私 QUEUE 状态及原留数勘误已逐字存入[截至 R1295 的交接](notes/2026-12-07-handoff-through-r1295.md)。
 
 补充实际同步：2026-12-07 23:05:57 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d6921c7ec212af138c27f408fce89fb114159031**，相对3d08298f两README diff空。非快进时立即rebase重试。
+
+R1296 逐文件恢复采用 GitHub Contents API。已按固定 R1295 提交 fb0f25a9340afcf26ba7b714304415c85e3455e7 回读索引、日志及交接，并逐字归档含 23:05:33、23:05:41、23:05:49、23:05:57 UTC 四次实际 pull 的状态。
