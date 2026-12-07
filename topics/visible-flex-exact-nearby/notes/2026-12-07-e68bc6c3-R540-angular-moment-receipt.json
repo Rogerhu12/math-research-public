@@ -1,0 +1,42 @@
+{
+  "angularSize": 2048,
+  "radialIntervals": 813,
+  "arcValues": [
+    {
+      "m": 3,
+      "Dmin": 0.38682848421918553,
+      "projectionAlpha": 0.03059638591706559,
+      "allAngleAlpha": 0.047939812401385715
+    },
+    {
+      "m": 7,
+      "Dmin": 0.38682848421918553,
+      "projectionAlpha": 0.03783804297684409,
+      "allAngleAlpha": 0.04724534400093484
+    }
+  ],
+  "completeMoments": [
+    {
+      "projectionAlpha": 0.00880578014494289,
+      "alphaL2": 0.008767150521398094,
+      "betaL2": 1.0255007845883586,
+      "GL2": 2.2081133856598467,
+      "betaMinusAlphaTauL2": 0.8945772264774275,
+      "m": 3,
+      "leaves": 813,
+      "shellWeak": 1.1527902574461963e-10,
+      "shellStrongWeighted": 6.136986116958235e-8
+    },
+    {
+      "projectionAlpha": 0.008807643815128014,
+      "alphaL2": 0.008755147749186582,
+      "betaL2": 1.0255128464717271,
+      "GL2": 2.208063094165088,
+      "betaMinusAlphaTauL2": 0.894569640993516,
+      "m": 7,
+      "leaves": 813,
+      "shellWeak": 1.896980328650207e-10,
+      "shellStrongWeighted": 1.0090217116771042e-7
+    }
+  ]
+}

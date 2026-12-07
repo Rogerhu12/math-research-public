@@ -1,9 +1,15 @@
 """Budget the complete physical nonlinear load for both simultaneous locks."""
-import math,json
+import math,json,os
 import moderate_shell_lock as g
 from moderate_shell_lock import Ball,E,PI,AF,Z,R,H,L,EW,N
 from r508_material_scalar import root_table
 import numpy as np
+from r508_material_scalar import AngleField
+moments=os.environ.get("R540_MOMENTS")=="1"
+if moments:
+    AF=AngleField(Z,N,arcs=False)
+    # The strip proof is for the selected complete rectangle.
+    g.controls=(7.76e-7,7.439e-6)
 c,s=root_table(N)
 a=Ball(.43)
 den=1+a*a+2*a*c
@@ -18,11 +24,23 @@ def angular_shape(cf):
     for j,h in enumerate(cf[1:],1):
         co,si=co*cx-si*sx,si*cx+co*sx
         # x=3theta and dx/dy=1/jac. Each sample prices its whole closed cell.
-        rad=(PI*j/(N*AF.jac)).hull()[1]
+        rad=0.0 if moments else (PI*j/(N*AF.jac)).hull()[1]
         C=co+Ball(0.,rad); S=si+Ball(0.,rad)
         A+=h*C;Ad-=3*j*h*S;Add-=9*j*j*h*C
     return A,Ad,Add
 shapes=[angular_shape(c) for c in sets]
+assert not moments or N>=2048
+def l2(z):
+    # Both squared analytic continuations have trapezoidal alias below 1e-15.
+    return np.sqrt(max(0.,g.upper((z*z/AF.jac).sum()/N))+1e-15)*(1+1e-13)
+# Actual material cosine coefficients, in the unweighted physical circle norm.
+basis=[angular_shape([0.]*j+[1.])[0] for j in range(1,8)]
+def projection_norm(alpha,m):
+    d=alpha/AF.jac
+    cs=[(d*c).sum()/N for c in basis[:m]]
+    a0=d.sum()/N
+    return Ball(np.sqrt(((g.mag(a0)+1e-15)**2+sum(2*(g.mag(v)+1e-15)**2 for v in cs))*(1+1e-12))+1e-30)
+
 left=g.lower(R)-H*(max(g.design)+4*L+EW)-2e-14
 right=g.upper(R)-H*min(g.design)+2e-14
 edges=sorted(set([left,right,*[t for t in Z.times if left<t<right],
@@ -48,12 +66,22 @@ for l,r in zip(edges,edges[1:]):
         G=(S*Add+2*M*u*Ad+w2*(-2*C*(S+1)-2*S*(C+1)+4*M*M+2*K*W-K*WG+F*(2-1.5*WG/W)))*weight
         at=(A*Ct-(.5+1.5*A*C/W)*Wt)*weight
         di['wmin']=min(di.get('wmin',10.),g.lower(w))
+        di['Dmin']=min(di.get('Dmin',10.),g.lower(-C*weight))
+        di['directionalWmin']=min(di.get('directionalWmin',10.),g.lower(W))
+        mx=3 if di is results[0] else 7
+        di['projectionAlpha']=max(di.get('projectionAlpha',0.),g.upper(projection_norm(alpha,mx)))
         di['Wmin']=min(di.get('Wmin',10.),g.lower(W))
+        if moments:
+            for key,z in [('alphaL2',alpha),('betaL2',beta),('GL2',G),('betaMinusAlphaTauL2',beta-at)]:
+                di[key]=max(di.get(key,0.),l2(z))
         for key,z in [('S',S),('C',C),('M',M),('v',v),('p',p),('a',a),('alpha',alpha),('beta',beta),('G',G),('betaMinusAlphaTau',beta-at)]:
             maximum(di,key,z)
 for m,di,x,y in zip((3,7),results,(4.752e-7,7.737e-7),(4.515e-6,7.439e-6)):
-    amp=(x+y)*(1+1e-12); A=di['alpha']; G=di['G']; B=di['beta']
+    amp=(x+y)*(1+1e-12); suffix='L2' if moments else ''
+    A=di['alpha'+suffix]; G=di['G'+suffix]; B=di['beta'+suffix]
     di.update(m=m,leaves=len(edges)-1,supportLength=right-left,
-        shellWeak=(1+1e-12)*amp*(A*math.sqrt(4*H**3*L**3/3)+1.000000001*(di['betaMinusAlphaTau']*2*H**2*L**2+G*2*H**3*L**3)),
+        shellWeak=(1+1e-12)*amp*(A*math.sqrt(4*H**3*L**3/3)+1.000000001*(di['betaMinusAlphaTau'+suffix]*2*H**2*L**2+G*2*H**3*L**3)),
         shellStrongWeighted=(1+1e-12)*amp*(A+B*H*L+G*H**2*L**2))
+    if moments:
+        di={k:v for k,v in di.items() if k.endswith('L2') or k in ('m','leaves','projectionAlpha','shellWeak','shellStrongWeighted')}
     print(json.dumps(di),flush=True)

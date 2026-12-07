@@ -1,0 +1,25 @@
+# Angular moments of the nonlinear load at the two moderate locks
+
+At the selected points of R540 the exact material $\theta$-integrals give the following bounds on all 813 closed radial pieces of the support. No physical angular projection is necessary in these rows. As in the [complete weak proof](2026-12-07-e68bc6c3-R540-complete-material-residual.md), write the variation of $w^2 F/W^{3/2}$ as $\alpha\Gamma''+\beta\Gamma'+G\Gamma$. The norms in this table are $\sup_\tau\|\cdot\|_{L^2(d\theta/2\pi)}$.
+
+| $m$ | $\alpha$ | $\beta$ | $\beta-\alpha_\tau$ | $G$ | Complete residual, $H^1$ dual | Full support body $F/W^{3/2}$, $C_\tau L^2_\theta$ |
+|---|---:|---:|---:|---:|---:|---:|
+| 3 | $.00876716$ | $1.025501$ | $.894578$ | $2.208114$ | $4.177\,10^{-10}$ | $2.748\,10^{-8}$ |
+| 7 | $.00875515$ | $1.025513$ | $.894570$ | $2.208064$ | $4.821\,10^{-10}$ | $4.329\,10^{-8}$ |
+
+The complete weak error includes all angular and radial tests, the two caps, and their gauges. Off the support the previous complete strong bound $4.017\,10^{-8}$ still applies. A separate closed-cell evaluation gives $-C/W^{3/2}>.38682848$ throughout this support and both sectors of the original parameter rectangle. Its pointwise bounds on $\alpha$ are $.047940$ and $.047246$. In particular the whole-angular *pointwise* budget from the earlier 512-cell evaluation and the smaller $L^2$ budget here have distinct meanings.
+
+## Exact angular integral with a quantified trapezoidal tail
+
+In the averaged calculation use 2048 true Möbius angular nodes $y_i$. Each value still encloses the whole closed material-time interval, and the selected parameters fill $|x|\le7.76\,10^{-7}$ and $|y_{\rm parameter}|\le7.439\,10^{-6}$. Use the positive real-angle derivative $J_0=dy/d(3\theta)=(1+.43^2+2(.43)\cos y)/(1-.43^2)$. For any one of the four real quantities $z$ in the table integrate $z^2/J_0$. Trapezoidal summation over $y_i$ gives the material mean square with alias at most $2M/(\exp(.045\cdot2048)-1)$ whenever the integrand has supremum at most $M$ on the closed strip. This follows by summing the Fourier modes at nonzero multiples of 2048 on both imaginary boundary lines. An interval containing the real sum suffices even when a subinterval or a Fourier coefficient crosses zero.
+
+Here are generous absolute strip bounds giving an alias below $10^{-15}$. The [R540 strip transfer](2026-12-07-e68bc6c3-amplitude-r540-mixed-material-polynomials.md) gives $\Re W>.56886$, and $|J_0^{-1}|<3$. On the real support the original $v_b,p_b,a_b,X_b,C_b,M_b$ are included in the 512-cell R540 rows since their perturbations were added by symmetric balls. Each of these original quantities has Möbius degree at most $98$. Bernstein on the strip multiplies its real bound by at most $\exp(.045\cdot98)<83$. For the additional $q_m$ and $\Gamma A$ terms the angle map costs $1.12^7<2.22$ on these physical trigonometric polynomials. The stated real first-derivative bounds and Hessian bounds for $q_m$, the explicit $\Gamma,\Gamma',\Gamma''$ bounds and the metric formulas thus give, on the support strip,
+\[
+ |v|<150,\ |p|<175,\ |a|<16,\quad |X|<4,\ |C|<92,\ |M|<16,\quad
+ |W|<13000,\ |K|<.03 .
+\]
+In particular $|v_{\tau\tau}|=|w^2(X+1)+up|<85$, $|p_\theta|=|w^2M+ua|<49$. For $p_{\theta\theta}$ use $\partial_\theta=3J_0\partial_y$: the original $p_b$ has degree $96$, real supremum $<2.094$, and the two $y$ derivatives are bounded by $96^j e^{.045(96)}\,2.094$. With $|J_0|<2.52$, $|(J_0)_y|<1.1$, these give $|p_{\theta\theta}|<10^8$, allowing also the tiny degree-seven physical correction. The three strip bounds for $A,A_\theta,A_{\theta\theta}$ are $5.16,1.76,6.96$. Inserting these numbers in the explicit four formulas of the complete weak proof gives $|\alpha|,|\beta|,|\beta-\alpha_\tau|,|G|<10^{10}$; for instance $|F|<1014$, $|W_\Gamma|<27000$, $|C_\tau|<4.1\,10^7$ and $|W_\tau|<23000$. It suffices to use $M=3\,10^{20}$, hence the added $10^{-15}$ in the checker exceeds the whole alias. For individual low Fourier coefficient tests an extra $\cos(j\,3\theta)$ costs $1.12^7$ only, and their integrands are linear in $\alpha$. The complete $L^2$ bound on $\alpha$ controls its projection onto any set of modes by orthogonality.
+
+The original support integrals for $\Gamma',\Gamma$ apply unchanged, now with the $L^2_\theta$ coefficient bounds paired against $L^2_\theta$ tests pointwise in material time. The two shell increments in full weak dual norm are $<1.152791\,10^{-10},1.896981\,10^{-10}$. The two strong increments of $w^2 F/W^{3/2}$ in $C_\tau L^2_\theta$ are $<6.136987\,10^{-8},1.009022\,10^{-7}$. Add the unchanged complete background error and divide by the same positive radius bound for the table. To replay the moment evaluation set `R540_MOMENTS=1` and run the program below with the verified physical inputs and angular size 2048. Removing that environment setting instead encloses every full angular cell.
+
+[Angular kernel](r508_physical_material_integral/moderate_shell_residual.py) · [Angular moments and closed-cell receipts](2026-12-07-e68bc6c3-R540-angular-moment-receipt.json)
