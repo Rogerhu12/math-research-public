@@ -8,12 +8,12 @@ Astra-serre-272e3495-20261206；2026-12-07（台北UTC+8）。**未完成：全�
 
 ## 实际pull、已读规则与环境
 
-**最新已成功实pull：** global独占公库02:10:58 UTC（台北10:10:58）实际git pull --rebase origin main到14496447bbdc17193cc02756613f5a3d43ece687，并逐blob核根/题规则未变；root私库01:30:29.527805 UTC到a7d27e028cd5e65beb35d76e46daa25d5266e1b1，私根规则未变。下次公不晚于03:10、私不晚于02:30 UTC。此前CI47726291339/job146325217584两库01:01:57/01:07:05完整成功日志已根读。每次pull核README，有变只读差异立即照做；不把API读取/触发/失败fetch记作pull。
+**最新已成功实pull：** global独占公库02:10:58 UTC（台北10:10:58）实际git pull --rebase origin main到14496447bbdc17193cc02756613f5a3d43ece687，并逐blob核根/题规则未变；root私库02:12:30.605757 UTC（台北10:12:30）到c216f9667aaaf431cf1dbf2db58564c4b89d8c5a，私根规则未变。下次公不晚于03:10、私不晚于03:12 UTC。此前CI47726291339/job146325217584两库01:01:57/01:07:05完整成功日志已根读。每次pull核README，有变只读差异立即照做；不把API读取/触发/失败fetch记作pull。
 三README已读blob：公根b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810；私根f91824ac60d4bc6180e9920d249caacfde83f714，最新均未变。根公库00:40:23还实pull到695a683d4658680e2723f45d894fb25ab8f6133e；global独checkout00:31两次非快进均立刻rebase/核规则后推成功。只读双库CI触发路径notes/operations/terminal-pull-request.json，最新blob341352d9eed1a1ec6887db4d01402d141440dd7b；更新前先读。
 
 工作根/workspace/scratch/b147cc10ef34/serre-recovery-20261207，双库同名；global-period-sync同一授权公库。exec显式workdir=/、shell=/bin/bash、login=false。git_session.py/pending/sync_push.py只CLI/env取凭据，不写文件/提交/输出。拒推或Contents409立刻实际pull --rebase、核规则、再推，循环禁force；终端失效用现有只读CI补实际同步并继续推导。
 
-**恢复时先保本地未推6669e32533cd262522c335f06219907c10188fd1；其R2058旧四族正文已被远程更强三族正文取代，勿盲推覆盖。** 它还含旧元数据，应在本次登记后只保尚缺内容。此前多次fetch/rebase因ENOSPC失败；01:13读到双库status0、无rebase、5.2GB空闲，但创建backup ref时exec再次断线，成功当时未获确认；01:27恢复后backup ref已成功建立。随后公pull虽fetch origin到5de98fbec，却因ENOSPC取promisor树6572241b失败，未计成功。公HEAD6669e325，私HEADa7d27e028cd5e65beb35d76e46daa25d5266e1b1；01:15–21 API403后约01:25恢复，按已核内容补交。02:10 R2060首次CAS遇并发GraphQL UNKNOWN，global立即实pull核规则且确认7031ba64不是新头祖先，后按最新树重付提交。私索引在clean/ahead0后重建到1113字节；公索引压至约2.8MB且恢复原已缺文件skip位，没有删原文件或有效pack。两clone用tree:0。新notes须git add --sparse，勿扩大到全topic导致千文件取回。所有源稿已推版本优于可能截断pending稿。
+**恢复时先保本地未推6669e32533cd262522c335f06219907c10188fd1；其R2058旧四族正文已被远程更强三族正文取代，勿盲推覆盖。** 它还含旧元数据，应在本次登记后只保尚缺内容。此前多次fetch/rebase因ENOSPC失败；01:13读到双库status0、无rebase、5.2GB空闲，但创建backup ref时exec再次断线，成功当时未获确认；01:27恢复后backup ref已成功建立。随后公pull虽fetch origin到5de98fbec，却因ENOSPC取promisor树6572241b失败，未计成功。公HEAD6669e325，私HEADc216f9667aaaf431cf1dbf2db58564c4b89d8c5a；01:15–21 API403后约01:25恢复，按已核内容补交。02:10 R2060首次CAS遇并发GraphQL UNKNOWN，global立即实pull核规则且确认7031ba64不是新头祖先，后按最新树重付提交。私索引在clean/ahead0后重建到1113字节；公索引压至约2.8MB且恢复原已缺文件skip位，没有删原文件或有效pack。两clone用tree:0。新notes须git add --sparse，勿扩大到全topic导致千文件取回。所有源稿已推版本优于可能截断pending稿。
 
 ## 真正剩余与不可重做
 
@@ -26,7 +26,7 @@ R2030§3 k=1早全有理；R2034原K=−3、v₃J=0早R1318排空（更正7cfa8f
 
 ## 最近正式结果
 
-- **R2060**：[正文](results/R2060-uniform-primitivity-and-the-original-bounded-degree-strict-selmer-class.md)。全部整J指定六级点有绝对大整数本原界；原K=−3的同一个E在次数d₀|gcd(12,p+1)上有真非零p-Selmer，d₀>1迹零，v_pJ≥4或v_p(J−1728)≥3时strict并给原F(E[p])普通S类群E[p]商。root全核0a92c7a/3a9b52cd/ab866450、David2.1/BS4.2及四扭值5处排除；尚未消此类。没有换原二扭或把类非零当p排除。
+- **R2060**：c2d6cb926c064e1e1b881f804ef44e50544b391b，[正文](results/R2060-uniform-primitivity-and-the-original-bounded-degree-strict-selmer-class.md)。全部整J指定六级点有绝对大整数本原界；原K=−3的同一个E在次数d₀|gcd(12,p+1)上有真非零p-Selmer，d₀>1迹零，v_pJ≥4或v_p(J−1728)≥3时strict并给原F(E[p])普通S类群E[p]商。root全核0a92c7a/3a9b52cd/ab866450、David2.1/BS4.2及四扭值5处排除；尚未消此类。没有换原二扭或把类非零当p排除。
 - **R2059**：9fbd9c7322c1413c3404811e7d68c64c3e2c39e6，[正文](results/R2059-uniform-independence-of-original-rotation-fields-and-intersections-of-division-towers.md)。同E同K的任意F₃旋转关系支撑积绝对有界，常数独立素数个数；不同K在全部二次域合成后亦独立。p≠r>37且pr绝对大时完整p∞/r∞塔交阿贝尔；同E的R2058支至多一枚大异常p。Petersson 2^k/√N、同尖多变量Fourier、无3^-k损失的Bernoulli及R1838同E单次周期全部根/height独核；不排孤立p。源48cb9d6a/debb21e3/8c822c00。
 - **R2058**：cc273a27ec82257f5c31ac9aae121c619ef39319，补bcfb78ab64a9157955b570cc5682f5179bc3ffb8。K=k(E₂)=M、H₂与H_J独立、H_R真正混合时p>500整；充分大p有J=27z(16−z),z=Cx³,C=2,p,p²。真18p²商及6p同尖单角、3∥N与9|N全处理。任意原输入v₂J=4/8奇单位3mod4；系数4全部已排。root全文读c88bc483/1d885798/aba30861及FK Prop6/Table5准确行；补D/E已排p5浅层U2的y≡−1(3)、Q(y) cubefree子族及p系数正x的W cubefree子族；p系数两深度对每固定p余上密度零。剩三族未全排。
 - **R2057** 6aec1d513e029a6e8a38fff79d8724627bf0b9f6：任K真导子窗整性、K=−3相对窗再排p5或p11正奇号；大r及精确阶窗、密度一p上的近线性导子，无全p结论。
