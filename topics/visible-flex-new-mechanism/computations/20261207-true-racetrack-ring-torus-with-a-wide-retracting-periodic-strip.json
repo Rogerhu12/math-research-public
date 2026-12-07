@@ -1,0 +1,25 @@
+{
+  "source": "topics/visible-flex-new-mechanism/scripts/r940_generate_the_true_periodic_racetrack_strip_and_entire_thick_torus_with_all_world_six_jets.py",
+  "source_blob": "d719d1d70bc94402df8eadabd6aff4a9cee9e256",
+  "long_ellipse": 3.1,
+  "initial_short_ellipse": 0.03,
+  "final_short_ellipse": 0.055,
+  "initial_offset": 1,
+  "guide_radius": 2.05,
+  "half_long": 0.25,
+  "half_short": 0.005,
+  "rounding_size": 0.01,
+  "strip_u": 9,
+  "grids": [
+    [
+      64,
+      96
+    ],
+    [
+      96,
+      192
+    ]
+  ],
+  "phases": 9,
+  "periodic_coordinates": "u real centerline arclength from first top straight; s real meridian arclength from outer positive x endpoint, before +tP/4. Six=(X,Xs,Xu,Xss,Xsu,Xuu)."
+}
