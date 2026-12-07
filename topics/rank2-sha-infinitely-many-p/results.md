@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1256（已证明）**：[完整原第三位的线性log与两短primitive](results/R1256-the-complete-linear-logarithm-formula-and-two-short-primitives.md)。全权dyadic mass恒零使原第三位的(log H)²严格消去，留下带全boundary的线性log公式；整个H_k与A均有固定标记赋值，在(2,−3)共端，真实dyadic积分唯一p分母的分子额外整除p²。特征零∇Σ=1、∇Φ=γΣ保全短多项式。根八p316完整系数/共端/四次式独立检查通过，原加权余项及无穷非消失未付。
+
 - **R1255（已证明）**：[原辅助导数的最小阶与两条完整局部判据](results/R1255-minimal-auxiliary-order-and-two-complete-tame-tests.md)。固定 $E_{37},E_{37^3}$ 与充分大好惰素 $p$，$s_p=2$ 当且仅当某一次原辅助导数的 $\beta$ 或某两次原辅助导数的 $x$ 模 $p$ 非零；可全取有理惰素 $\ell\equiv-1\pmod p$。一次低位恒零，二次低位是完整挠点和。类群维数 $r=1,2$ 且 $s_p=2$ 时，相应证书的条件相对密度分别为 $1-1/p$ 与 $(1-1/p)(1-1/p^2)$。尚未证明无穷多个 $p$ 提供证书。
 
 - **R1254（已证明）**：[原tame第四位及完整双二项块](results/R1254-the-full-fourth-tame-digit-and-its-two-short-binomial-blocks.md)。p≡5 mod222 上 usual坏迫 g⁻_(p−1)−p²g⁻_(q+p−2)≡0 modp⁴；严格坐标删唯一非整系数后保正号 pK_k(logH)，全模p²双块与非线性指数式均证明。另有整个短prefix的固定A值恒等式；根独立六惰素973行和全截断检查通过。原完整余项与无穷p非消失仍未付。
