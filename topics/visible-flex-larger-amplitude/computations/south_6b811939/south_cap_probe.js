@@ -36,6 +36,7 @@ function solveCase(w,logw,J=7,nr=15,chart='m',guesses=null) {
 }
 
 function auditCase(cap,ref,Q=128,steps=144){
+ if(!Number.isInteger(Q)||Q<4||(Q&(Q-1)))throw Error('physical angle count must be a power of two');
  const W=rayWorld(cap,Q,steps),fft=new FFT(Q),M=ref.length,sep=Q/(4*(M-1));
  if(!Number.isInteger(sep))throw Error('northern sample registration');
  const heights=ref.map((x,j)=>x[2]+W.rim[j*sep][2]),z=heights.reduce((a,x,j)=>a+(j===0||j===M-1?.5:1)*x,0)/(M-1);
