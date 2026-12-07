@@ -25,11 +25,14 @@ def streams(first):
 def shell():
     # The held angular direction and its normalized radial kernel are unchanged.
     src=(notes/(prefix+'R577-interior-shell-response.py')).read_text().split('def apply(kind):')[0]
-    for a,b in [('np.zeros(25)','np.zeros(47)'),('8,49,5','8,97,4'),('range(4)],dt,v[:,:,:,4]','range(3)],dt,v[:,:,:,3]'),
+    for a,b in [('np.zeros(25)','np.zeros(47)'),('    for a in out:a[:]=0','    # New w+ files already contain zero outside the active support.'),
+        ('range(0,len(active),48)','range(0,len(active),8)'),('active[j:j+48]','active[j:j+8]'),('8,49,5','8,97,4'),('range(4)],dt,v[:,:,:,4]','range(3)],dt,v[:,:,:,3]'),
         ('core.cball(c,k),24,k','core.cball(c,k),46,k'),('slice(25)','slice(47)'),('(len(ix),25,1)','(len(ix),47,1)'),
         ('(len(L),25,10)','(len(L),47,10)'),('np.r_[cm[:,0],cm[-1,1],np.linspace','np.r_[cm[:,0],cm[-1,1],old[:,0],np.linspace')]:
         src=replace(src,a,b)
-    c,_=streams(0)
+    c=np.concatenate([np.asarray(read(f'packed-{i}.json')) for i in range(4)])
+    c=c[np.argsort(c[:,0])]
+    if c[0,0]!=0 or np.any(c[1:,0]!=c[:-1,1]):raise ValueError('incomplete scalar clock')
     (area/'specific-load-head.json').write_text(json.dumps(c.tolist(),separators=(',',':')))
     scope={'__file__':str(notes/(prefix+'R577-interior-shell-response.py'))}
     exec(compile(src,scope['__file__'],'exec'),scope);scope['prepare']()
@@ -95,3 +98,4 @@ if __name__=='__main__':
     if stage=='shell':shell()
     elif stage=='select':select()
     else:raise ValueError(stage)
+
