@@ -14,7 +14,7 @@ Castella 2204.09608v3（2026-02）Th.B/Rem.1.3.1为当前核对版；AJM列接�
 
 指定GRH只按实际Lean主定理使用；Bachmann f4299ce9主定理同提交CI公理仅propext、Classical.choice、Quot.sound。分别无穷未当共同split子列。[regulator核查](notes/literature-increment-integral-regulators-and-log-products-20261206.md)保Longo–Vigni Conj3.18前件；Hexagon抽象Ga/Gm不代原椭圆高度。
 
-Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控制指定W的p^h整除性，见[实际幂test核查](notes/literature-increment-leopoldt-and-the-actual-power-test-20261207.md)。AH、Kato Astérisque295 Prop1.3、Hsieh、Brunault–Neururer与Castella原文逐式读取范围见归档。Rubin原1987 Th1及AWS §§5–9、Oukhaba2007 (2.1)(2.5)(2.7)已亲读；忠实CM分量的全局单位指数正在核对，不由Leopoldt推出横向界。
+Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控制指定W的p^h整除性，见[实际幂test核查](notes/literature-increment-leopoldt-and-the-actual-power-test-20261207.md)。AH、Kato Astérisque295 Prop1.3、Hsieh、Brunault–Neururer与Castella原文逐式读取范围见归档。Rubin原1987 Th1及AWS §§5–9、Oukhaba2007 (2.1)(2.5)(2.7)已亲读；忠实CM分量的全局单位指数已在R159核完，不由Leopoldt推出横向界。
 
 ## 已证接口与归先
 
@@ -38,17 +38,19 @@ R159主稿328d3226对两d及所有大good split/inert p，原tame忠实分量R e
 
 **R161真有限合同表示：** normQ的同度Hamilton迹算子在固定V_m整格上为unitary automorphism，包含同向重复素的严格乘法律。R42全section恒等式逐Q锁degree1相位ε_H；全Heisenberg intertwining及固定C*F真空再除higher scalar，T_{H,λ}恰只依H/λ mod4m。m=274,438，两个原norm2Q输入分别是两个固定Nη*种子的真实该群作用；共同旧modulus为lcm(8·137,8·219)。原Q-star各angle的类别排列仍随Q变，此表示未给其完整乘积固定Frobenius公式或无穷p非零。
 
+**R162原mask的Gaussian平移：** W(Z)在各私有simple old-pole的valuation为p-unit，故任意有限不同非挠平移在函数域模p^h全独立。对固定p,h，以分歧Kummer覆盖和Faltings、再用L含μ_{p^{h+1}}从mod p提升，除有限Gaussian标外取值同时模p^h独立。O(n)格点的between-coset碰撞理想log norm为O(n²)；不把它当完整det分母。例外集依p,h、未控O；原usual条件不能仅靠两周期/partial fractions推广到所有平移。
+
 ## 文献与当前推进
 
 Root已重读Bachmann作者12月6日五页原稿：[原PDF](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。旧Lean同提交归先；该短区间整矩阵的local 27/2与arch13不能直接套到原椭圆全mask。真实p扭点平移通常不下降到y/x的P¹，原完整点积尚无同样rank缺口。继续原共同g_+的全mask和原theta同度迹算子的实际复合，不停在等价判据。
 
 ## 规则与同步
 
-私库在02:21:20–02:23:10 UTC重新partial clone后actual pull至b850b9bf，根blob未变；公库每次结论前literal pull --rebase并核根/题面，最后读号见下。之前超时不记成功；非快进立刻rebase再推，不force。共享盘/重连时仅搬移本会缓存并校验，已推内容及V8保稿。02:18 UTC重读#84/#85/#86全评论，新增均已登记。
+私库在02:21:20–02:23:10 UTC重新partial clone后actual pull至b850b9bf，根blob未变；公库02:42:56–02:43:33 UTC重新partial clone/actual pull至9ef67b97，两个README blob与本会H均逐项校准。随后executor再次offline，R162以同一own-subtree内容和expected-head非force Git提交保稿，恢复后继续native pull；公库每次结论前literal pull --rebase并核根/题面，最后读号见下。之前超时不记成功；非快进立刻rebase再推，不force。共享盘/重连时仅搬移本会缓存并校验，已推内容及V8保稿。02:18 UTC重读#84/#85/#86全评论，新增均已登记。
 
-#85评论7469618728实际报R157交比/R155整指数/R158三项；旧字段漏掉的R156四lift/R157小smoothing已在7469694402补齐。7469785486报R158两ray、R159主稿及补篇。持续逐结论commit/push/评论，只写本会目录。每次pull比较README、变则先读diff；两库至少每小时actual pull。token仅临时CLI，HANDOFF<10KB、单MD<100KB、log每条≤5行。
+#85评论7469618728实际报R157交比/R155整指数/R158三项；旧字段漏掉的R156四lift/R157小smoothing已在7469694402补齐。7469785486报R158两ray、R159主稿及补篇；7469927025报R160/R161。持续逐结论commit/push/评论，只写本会目录。每次pull比较README、变则先读diff；两库至少每小时actual pull。token仅临时CLI，HANDOFF<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: d72f6635d7f18c2f55989a8fdf575f8e83bfc4e9
+- public_read_commit: 5f0eab4ce2538c3a5b18cefccc704e263fab63bf
 - private_read_commit: b850b9bff01de51803637b3b2e024dc73d6d51ed
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

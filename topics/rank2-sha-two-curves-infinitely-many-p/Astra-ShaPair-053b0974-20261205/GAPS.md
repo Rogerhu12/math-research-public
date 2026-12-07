@@ -58,3 +58,8 @@ R160统一两个ordinary原test为K′上同一个固定g_+的同一个complete 
 ## G. 固定有限群尚不固定原角乘积
 
 R161已付真实有限合同群、完整相位及原种子。所缺在每个变化的Q上，全部angle到合同类的具体排列和相应原乘法矩；有限operator alphabet不等于该乘法矩的固定Galois读数。
+
+
+## H. A moving-centre rank statement must retain the identity value
+
+R162 proves actual full-mask Kummer independence, at every fixed p,h, for any finite family of distinct Gaussian non-torsion translates and all but finitely many Gaussian specializations. These exceptional sets depend on p,h and may contain the prescribed identity reading. Its O(n²) collision divisor bound is not a determinant denominator estimate. The needed high-nullity congruence for one common matrix still has to follow from the two usual conditions at the actual original mark.

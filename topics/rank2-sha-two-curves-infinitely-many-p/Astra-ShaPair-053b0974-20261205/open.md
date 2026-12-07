@@ -244,3 +244,7 @@ R160的固定g_+在K′=Q(i,√30003)上的E137定义；同一全网格原权给
 ## 真有限theta群与仍变化的全角排列
 
 R161逐式构造同度Hamilton迹的有限合同表示，保全部相位和重复素乘法；原两完整截面各为固定两种子的像。对固定Q，各angle u取得哪一合同矩阵仍由真实norm-Q quaternion lift和模barπ斜率共同决定。未证明整张排列或其multiplicative angular moment由某固定数域的Frobenius决定，也未把额外marked读取变为通常Selmer行。
+
+### R162: the exact scope of moving Gaussian centres
+
+The actual W(Z) has private simple-divisor valuations, so every finite non-torsion translate family is independent modulo p^h in the function field; Faltings gives the same at all but finitely many Gaussian specializations, for fixed p,h. This proves that a proposed rank-defect argument must retain the original Z=O evaluation as an explicit hypothesis. A fixed de Rham period quotient or partial-fraction decomposition does not transmit that value to all centres. The O(n²) collision ideal only excludes support coincidences, and does not clear a determinant with repeated pole factors. Continue the actual old projection and its multiple-shell/local relations. See [R162](results/R162-gaussian-translates-of-the-original-two-curve-robert-product.md).
