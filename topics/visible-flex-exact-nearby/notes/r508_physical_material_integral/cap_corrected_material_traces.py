@@ -36,7 +36,7 @@ def layout(block, reverse):
     if reverse:b=b[::-1]
     return b[:,1:].reshape(4,2,269).copy(),b[:,0].copy()
 
-def waves(data,cap,output,side,keep):
+def waves(data,cap,output,side,keep,orders=(10,13)):
     source=cap/'cols.npz'
     expected=['fc9ddf424ac3595ae5c288961a04537752f5db7fdaf7b96d0d54acb736e71010',
               '4b4547da8772837d676b114546c3fb1c408cbdcb020e851c0ba4967e0f182a7b'][side]
@@ -45,7 +45,7 @@ def waves(data,cap,output,side,keep):
     z=np.load(source);field=PolynomialWave(data,data/'metric6.json',1536,0.)
     output.mkdir(parents=True,exist_ok=True)
     modes=np.arange(145)[:,None];co=np.cos(modes*field.y)
-    orders=[10,13];by_end={'own':[],'opposite':[]};times={}
+    orders=list(orders);by_end={'own':[],'opposite':[]};times={}
     specs=[]
     for j in orders:
         k=list(z['orders']).index(j)
@@ -80,6 +80,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();sub=p.add_subparsers(dest='action',required=True)
     w=sub.add_parser('wave');w.add_argument('data',type=Path);w.add_argument('cap',type=Path)
     w.add_argument('out',type=Path);w.add_argument('--side',required=True,type=int,choices=[0,1]);w.add_argument('--keep-waves',action='store_true')
+    w.add_argument('--orders',type=int,nargs='+',default=[10,13])
     m=sub.add_parser('mix');m.add_argument('cap',type=Path);m.add_argument('new',type=Path);m.add_argument('out',type=Path)
-    a=p.parse_args();result=waves(a.data,a.cap,a.out,a.side,a.keep_waves) if a.action=='wave' else mix(a.cap,a.new,a.out)
+    a=p.parse_args();result=waves(a.data,a.cap,a.out,a.side,a.keep_waves,a.orders) if a.action=='wave' else mix(a.cap,a.new,a.out)
     print(json.dumps(result),flush=True)
