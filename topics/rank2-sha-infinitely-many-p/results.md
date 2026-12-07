@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1261（已证明）**：[固定reciprocal两源的精确正常阶与原三/四阶导数单位](results/R1261-exact-normal-orders-and-the-original-third-and-fourth-transverse-units.md)。−506的ψ³中心由168列/rank166的Q模符号关系精确为零，−8对照不零；+ψ⁵与−ψ⁷中心用原全Hecke系数和定向BigInt区间证明非零。Maass三角化给完整weight-one源正常阶恰2/3，因f=M^p−HM，原f_(p−1)的三/四阶正常导数全大惯p为unit；两native g1全零。根完整证明及脚本独立重跑。坏Sha的真实deep x/β尚未推出这些高jet消，横向完成门仍开。
+
 - **R1260（已证明）**：[两条固定reciprocal CM源与原局部第三位的完整正常导数](results/R1260-two-fixed-reciprocal-cm-units-and-the-entire-normal-local-digit.md)。d=±506的五有理点严格给rank≥2/≥3；全2024δ/4646400marks、原norm与通常Selmer门，dyadic4平移精确互换φ±，保全部微分。完整high f_(p²+p−2)=D^-1σ(∂af_(p−1)/p)，由四pole primitive、period derivative及全marked残数证明。原y/p²=σ(f/p²)−∂af/(pD)；正确两Frob号给联合必要∂a(f+f−)/p³=0 modp。全family f_(p−1)=J0^p−𝓗J0 modp也已付。根五点exact、448项真torsion等式独立通过。无穷p的原联合p⁴/p⁵与p⁵/p⁶条件排除仍未证。
 
 - **R1259（固定−7/11二次CM原单位、完整p⁵门和全high O(p)）**：[全文](results/R1259-a-fixed-rank-two-quadratic-cm-unit-and-its-complete-local-gate.md)。两点2下降rank≥2；真f=44δ全部2400 marks/1200 norm、Φ=A(τ)/A(−τ)固定degree300；finiteGras/strictSel反射给s≤min(vpy,1+vpβ)，七项local坐标保全。所有大惯p baseline Σα0、f_low∈p²；完整high保exception降O(p)。native g1=−f_(2p−2)由固定L(barψ³,2)的负root全消，去最后dividedHasse；根读BKT最终2.7/2.9并独立复算p307全部2400原marks。完整第三/四/五位无穷非零仍开。

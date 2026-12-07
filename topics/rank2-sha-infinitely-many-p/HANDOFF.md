@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中，未完成。** 完成标准仍为固定E/Q秩≥2或固定有限族、无穷不同p的整个通常Sha[p∞]有限。不得以阶段结论、逐p辅密度或有限校准收尾。
 
-最新正式 **R1260**。[截至R1259交接](notes/2026-12-07-handoff-through-r1259.md)与[open归档](notes/2026-12-07-open-through-r1259.md)逐字保留旧页、所有公式及全部归档链；当前[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。禁止重做已登记结论。
+最新正式 **R1261**。[截至R1259交接](notes/2026-12-07-handoff-through-r1259.md)与[open归档](notes/2026-12-07-open-through-r1259.md)逐字保留旧页、所有公式及全部归档链；当前[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。禁止重做已登记结论。
 
 ## 通用原算术（R1252）
 
@@ -37,7 +37,8 @@ y+/p²=−A+−B+/D，y−/p²=A−−B−/D。
 负rank≥3普遍给B−=D A−；正坏给B+=−D A+；两坏必要 **∂a(f+f−)/p³=B+A−+A+B−=0 modp**。
 全族另有f_(p−1)(a)=J0(a)^p−𝓗(a)J0(a) modp，严保B_(p−1)的1/p。固定高正常jet非零不自动给同一点值/首导数非零。两源共同坏全门仍为正p⁴/p⁵、负p⁵/p⁶，**无穷p排除尚未证**。
 
-global新−506的ψ³中心精确Manin零、两weight-one正常阶2/3及原low三/四阶unit稿正在准备，尚未根审登记；要从真实x/β完整深层推出足够正常约束，不能以donor非零替代。
+**R1261**已根审2305d全文/脚本并登记：−506的ψ³中心由weight4 level49真Manin整关系严格零（168列rank166，−2024全向量归零，−8对照非零）。+ψ⁵中心在(1.02,1.03)，−ψ⁷在(.90,.92)，BigInt定向10^34/100000项加严格尾<10^-4；root逐端重跑一致。Maass raising在全torsion EK和的三角式证明原J0±正常阶恰2/3，非数值猜测。
+全family f=M^p−HM给全部大惯p：正∂a^k f=0(k≤2)、∂a³f=−3D M+″ unit；负∂a^k f=0(k≤3)、∂a⁴f=−4D M−‴ unit。两源g1均严格0。原门只直接读value/首导数，尚须完整x/β或真AH/PR/两变量读数迫这些高jet消。global核完整h3的两轮Cartier与所有normal端部，audit独立核−7真AH/PR及全二变量determinant原单位门；不能移植37常数或删p分母尾。
 
 ## E24与正在核的新全函数
 
@@ -47,11 +48,11 @@ R1257–58：E24与E′:y′²=x′³−648同rank2三同源类，真72/2592mark
 四挠交换71e6985已根审：S_aG24±=2χa G−24±，primitive4处all-large-p真unit但O仍rank2。根n≤700两定向Horner重算逐端点同。e7a5最小cofactor二阶极/两primitive和Pelllog余项仍待根全审，不得称亏两p位。
 audit 738c42/2cf4b2已给固定R的EDS每深原72交点、惯ℓ和p^k|ℓ+1；需全原Γ非零，奇交数不等于p³非幂。1ca2e79已根全文核：若global e_tU非p³，则原reflection Cheb类内≥(1−1/p)²同时使R最大p-primary且完整Γ非零；反之全零。restriction在t/t^p注入、两个failure subgroup保交相关已付。这仍是固定p条件密度，非横向结果。Baker–Brumer桥限ordinaryunits或先杀唯一p-place平凡角。
 
-lit 541e871全正返回待根审：primitive18母B* degree108，真𝒯B*=U^-3；radial degree12 h=8W−17+9/W，真𝒯h=U^-2，原有符号[h]=U12。4edb038 rank1 Steinberg纤待根审：c1有1−h=−(4W−3)(2W−3)/W，W3/2是E108 rank1点(6,18)，[1−h]=U5 U_R；Streng CM ideal primitive divisor给true e1/ep U_R(S)非p²，靠ν≤O(p²/logp)，未转移给原globalunitU。
+lit 541e871全正返回已根全文及脚本核：primitive18母B* degree108，真𝒯B*=U^-3；radial degree12 h=8W−17+9/W，真𝒯h=U^-2，原有符号[h]=U12。4edb038 rank1 Steinberg纤已根全文/首源/脚本核：c1有1−h=−(4W−3)(2W−3)/W，W3/2是E108 rank1点(6,18)，[1−h]=U5 U_R；Streng CM ideal primitive divisor给true e1/ep U_R(S)非p²，靠ν≤O(p²/logp)，未转移给原globalunitU。root Streng MainThm/Weber Th2.8/Cremona432b首源已读；全positive18返回、27次整因子、118次gcd及原/扩展minor3/2独立通过。
 最新Steinberg同T全式ΣmT{z(P−T),g(P−T)}=−3{2,U(P)}（z=2W/3,g=(1−2z)/(1−z)）稿待审；p位determinant角杀Hilbert，dyadiclocal指数p也不足原第三/四位。原全trace线性式exact比例，不可忽略cross terms。
 37/Ota/Heegner与旧门均在open归档；不得以正Q étale矩E(1)当central表示，Kings H²不能倒用，固定circulant额外zero未由usual坏推出。
 
 ## 同步与执行
 
 最近实际partial clone/pull **2026-12-07 15:29:16 UTC**，run47854619280/job146752132323，actual HEAD **c17943f2550339c7bedfe685d861bbbe111df60f**。相对已读3d8540dd4c603adeb700edeb3e38740adbfb6dfc两README diff空；root blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；blob:none/topic sparse，.git67MB/topic79MB，clean；根全文读实际日志。下次实际pull **≤16:15 UTC**，reviewed_commit用该actual HEAD；有变只读diff立即执行。
-私QUEUE15:29复核仍本会话进行中，领取47d8ec01/现blob199fb68c；exec14:45再试仍unavailable，根README授权remote真git/只读Actions+CAS。15:23–28 GitHub限流，已退避后恢复，写者串行每结论即推；CAS拒freshhead重建不force。R1259日志误标15:10已更正实际15:07。持续研究。
+私QUEUE15:29复核仍本会话进行中，领取47d8ec01/现blob199fb68c；exec本轮重试仍unavailable，根README授权remote真git/只读Actions+CAS。15:23–28 GitHub限流，已退避后恢复，写者串行每结论即推；CAS拒freshhead重建不force。R1259日志误标15:10已更正实际15:07。持续研究。

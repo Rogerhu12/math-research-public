@@ -33,7 +33,14 @@ p惯且1mod4的实际Frob：正反σ，负（传回Q(i)）固定；严格LT缩�
 负x−,y−∈p⁵及x−−(1+p)y−∈p⁶。
 成功会使一条固定曲线整个usual Sha[p∞]=0；固定两元族再用抽屉原理。**未证这一无穷性**。global在核两weight-one原source的精确正常消失阶2/3，以及实际x/β深层能否迫三/四阶同源低jet消；不能将一个非零高权中心值直接当此门。
 
-E24新输入已推：541e871小母B*的全positive trace𝒯B*=U^-3与degree12 h的𝒯h=U^-2；4edb038的rank1非挠Steinberg纤[1−h]=U5U_R，true e1/ep U_R(S)由CM ideal primitive divisor非p²。它们待根全文审核。audit的1ca2e79全Γ条件密度已根核：固定p时，若原e_tU非p³，则惯reflection类内≥(1−1/p)²同时R最大p-primary且原Γ非零；若p³整除则全零。无穷observer与条件密度均不供study p。旧E24原全五Faber与全部尾项仍保。
+E24新输入已推：541e871小母B*的全positive trace𝒯B*=U^-3与degree12 h的𝒯h=U^-2；4edb038的rank1非挠Steinberg纤[1−h]=U5U_R，true e1/ep U_R(S)由CM ideal primitive divisor非p²。这两稿已根全文/首源及三份exact脚本核；正式整合与同T Steinberg新稿审核继续。audit的1ca2e79全Γ条件密度已根核：固定p时，若原e_tU非p³，则惯reflection类内≥(1−1/p)²同时R最大p-primary且原Γ非零；若p³整除则全零。无穷observer与条件密度均不供study p。旧E24原全五Faber与全部尾项仍保。
+
+## 固定全source的正常阶和真正高jet单位（R1261）
+
+R1261完整证明原J0,+、J0,−在同一a0的正常消失阶恰2与3。−506的L(ψ³,2)=0用weight4 level49的168个Manin坐标及真T2+5关系：Q-rank166、−2024实际twist向量精确归零；−8对照非零。正L(ψ⁵,3)与负L(ψ⁷,4)的严格区间分别(1.02,1.03)、(.90,.92)，原全Hecke系数、100000项BigInt定向及tail<10^-4皆根独算。全tame EK和的Maass三角式接到实际a导数，非孤立中央值。
+
+由原full-family f=M^p−HM，所有充分大惯p有正∂a³ f=−3D M+″为unit、负∂a⁴ f=−4D M−‴为unit，各自更低导数modp全零。两源原high的g1也全零。
+**新具体缺口**：从原坏条件正p⁴/p⁵、负p⁵/p⁶，经真实deep x/β或者合法的AH/PR/wild全读数，迫这两个同源高jet消。首位formula只含f(a0)/p²和f′(a0)/p，不能凭其零推出三/四阶零。global的两轮Cartier保h3中f_(q−1)/p²全分母尾；audit另核−7的不同conductor FE group-like及二变量原单位determinant，未审不得当已得门。
 
 ## 最新主门与已付算术
 
