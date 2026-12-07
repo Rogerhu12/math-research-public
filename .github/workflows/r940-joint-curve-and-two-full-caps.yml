@@ -1,0 +1,27 @@
+name: Joint central curve and both whole positive caps
+on:
+  push:
+    paths: ['topics/visible-flex-new-mechanism/computations/run-joint-curve-and-two-positive-caps-20261207.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  joint-caps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Joint coupled boundary and full material metric solve
+        run: python topics/visible-flex-new-mechanism/scripts/r940_match_the_cylinder_shape_and_the_two_complete_positive_caps_together_from_the_actual_analytic_linear_field.py --out artifacts
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: joint-physical-curve-and-both-caps
+          path: artifacts/
