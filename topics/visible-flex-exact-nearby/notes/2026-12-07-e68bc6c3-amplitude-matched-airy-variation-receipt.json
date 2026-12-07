@@ -1,0 +1,21 @@
+{
+  "normalization": "R518 2/3 after both j halfweights",
+  "constantsMultiply": "J^-2",
+  "commonPotentialOnly": true,
+  "numerators": {
+    "16": "76.4695814001",
+    "32": "332.4380621168",
+    "64": "1468.1435214325",
+    "128": "6536.8633849304"
+  },
+  "Ai0StrictUpper": "0.3550847533",
+  "relativeToLeftRawCosineRow": {
+    "J200_B16": "0.0228549490",
+    "J200_B32": "0.0284291343",
+    "J200_B64": "0.0370438859",
+    "J200_B128": "0.0514450840",
+    "J1000_B64": "0.0041204462",
+    "J11700_B64": "0.0001535597"
+  },
+  "AiPrimeAtZeroAbsoluteUpper": "0.2588358353"
+}
