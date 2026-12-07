@@ -6,7 +6,7 @@
 
 ## 同步与完整历史
 
-两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。此前逐次实际读取链、18:30workspace/shm失效与旧bundle本地副本丢失责任，均保留于[本次完整恢复H](https://github.com/Rogerhu12/math-research-public/blob/01358c6b6cd9d36e0ad4f7b875fa09a440b22541/topics/visible-flex-larger-amplitude/HANDOFF.md)。18:55原生502时按根8/17已补发11小源和完整note；恢复后合并自身未推commit，无强推。原生journal确认实际read ba216ce167e0be6758c1fb2bc30084c8a4491baf；后续实际read b0f249bea685fdde30ab8e2c82a3012fb49f14c0时磁盘满，仍即时比较三规为空；仅将本任务克隆移到tmpfs释放空间，恢复rebase并在01358c6b成功CLI推送。19:14/19:27环境再次重置tmpfs；19:18新partialclone实际read08b8048c36afb23c5d059378121085d3075a166f，19:21实际read52b1600f4a0177159c166e1f8e4209b3cab02c39，均三规差空；native成功60bec1d6。Run145退休尝试未获成功回执，API核两文件尚在，不冒已删。下面列最新pull/read，全部三规差空。继续至少每小时一次和每次pull立即检查；API快照不冒pull。
+两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。此前逐次实际读取链、18:30workspace/shm失效与旧bundle本地副本丢失责任，均保留于[本次完整恢复H](https://github.com/Rogerhu12/math-research-public/blob/01358c6b6cd9d36e0ad4f7b875fa09a440b22541/topics/visible-flex-larger-amplitude/HANDOFF.md)。18:55原生502时按根8/17已补发11小源和完整note；恢复后合并自身未推commit，无强推。原生journal确认实际read ba216ce167e0be6758c1fb2bc30084c8a4491baf；后续实际read b0f249bea685fdde30ab8e2c82a3012fb49f14c0时磁盘满，仍即时比较三规为空；仅将本任务克隆移到tmpfs释放空间，恢复rebase并在01358c6b成功CLI推送。19:14/19:27环境再次重置tmpfs；19:18新partialclone实际read08b8048c36afb23c5d059378121085d3075a166f，19:21实际read52b1600f4a0177159c166e1f8e4209b3cab02c39，均三规差空；native成功60bec1d6。Run145两份已经全11源/真实预算核对后普通退库faf0a293/122901a8，b31e21c3保完整恢复；未知项目不动。下面列最新pull/read，全部三规差空。继续至少每小时一次和每次pull立即检查；API快照不冒pull。
 
 [整理前完整H及全部更早读取链](https://github.com/Rogerhu12/math-research-public/blob/902373eb8e6b5404ce3fc2277f1b27e0a2e965fa/topics/visible-flex-larger-amplitude/HANDOFF.md)保留旧结论、实际输入、行政及未知尾责任。本页只作当前导航，完整证明/原源/参数仍在各正文；[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)的未解项继续，不重做已登记结论。
 
@@ -44,7 +44,7 @@ R1377同a072ec已证闭宏幅/像变/全时reach，Gram仍.003807。R1381精确�
 
 ## 数据、保全与读取提交
 
-[派生数据retirement全文](notes/2026-12-07-generated-actions-retirement.md)保留全部原输入/源/重算/逐字恢复及旧未知责任；额外只退完备Run157行政快照及Run143三份派生观察；Run143两种优化各9调用均在首迭代前重复optimization键失败，不能冒预算优化执行；其全部原源/字面、69条有限审计、恢复字均留。Run100/136/164等未知尾不退，Run39仍科学输入。结果索引按根8改为每项一行，原109链接及所有证明/源保持，固定旧全文可追；没有删log。Run73等未知尾、p12缺源、R1353空号/R1362预留沿旧H/GAPS继续。
+[派生数据retirement全文](notes/2026-12-07-generated-actions-retirement.md)保留全部原输入/源/重算/逐字恢复及旧未知责任；另退完备Run157行政快照、Run143三份和Run145两份派生观察；Run143两种优化各9调用均在首迭代前重复optimization键失败，不能冒预算优化执行；其全部原源/字面、69条有限审计、恢复字均留。Run100/136/164等未知尾不退，Run39仍科学输入。结果索引按根8改为每项一行，原109链接及所有证明/源保持，固定旧全文可追；没有删log。Run73等未知尾、p12缺源、R1353空号/R1362预留沿旧H/GAPS继续。
 
 此前全部原生/CI实际读取链及逐次三规空差，见[本次恢复前固定H](https://github.com/Rogerhu12/math-research-public/blob/dbeffc89113af82aa29c1f8c4063f072df5627af/topics/visible-flex-larger-amplitude/HANDOFF.md)。API不冒实际pull。
 
