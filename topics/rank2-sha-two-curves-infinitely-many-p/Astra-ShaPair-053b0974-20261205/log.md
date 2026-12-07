@@ -461,3 +461,8 @@ root亲读van Ekeren–Möller–Scheithauer §3 n=4坐标，root/global全稿�
 
 三二次域short-product真unit探针、fixed determinant在central Frob的二阶项、两quadratic符号、p倍Frobenius和primitive 2/137消项共同给F_m=sD；一次作用把log⁴截止降为log²。保原两个不同mark，未对wild互补宣零。
 root/global全文独核；两篇是同一原分量结论的主证与截止改进，一并native提交并逐文件回读。原CM非消失与全深整代价继续。
+
+## 2026-12-07 09:52 UTC — R186原积分分量与source-sync续接
+
+实际E-lift、统一总同源pole bound、高权free CM二平面、B/p≤2和flat line逐p除法给全精度F_m=sD；M+a−1<p与window限制保留。root/global全文审计，不把它说成原affine分母saving。
+R185已推7df1993a并原提交hash核回；终端09:37断连后09:41重建公库并actual pull。私库两次原生失败未冒记成功，触发已授权只读runner续接actual pull，继续两原非消失。

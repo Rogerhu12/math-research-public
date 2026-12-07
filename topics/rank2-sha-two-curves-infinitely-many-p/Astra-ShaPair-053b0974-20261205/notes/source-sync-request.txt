@@ -3,3 +3,4 @@ Request: actual partial clone and pull of both authorized source repositories du
 Requested UTC: 2026-12-07 06:55
 2026-12-07 08:02:33 UTC — repeat authorized read-only public/private sparse pull after private native timeouts; report actual receipts and unchanged rule blobs only.
 2026-12-07 09:00 UTC — repeat authorized read-only actual partial clone and pull of both source repositories during persistent native executor outage; report actual receipts and rule-blob identities only.
+2026-12-07 09:52 UTC — Refresh both actual main pulls and all three README pins after native private-pull signal9; read-only source sync under root README rule13.

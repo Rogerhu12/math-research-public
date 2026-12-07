@@ -13,3 +13,7 @@
 ### R185：原 Hecke 分量的完整识别与每个探针一次作用的截止
 
 [完整分量证明](results/R185-the-full-original-hecke-component-in-a-polylogarithmically-enlarged-fourier-window.md)；[一次作用改进](results/R185-supplement-one-hecke-action-per-quadratic-probe.md)。在O_N((M+1)X log²X)真窗口，候选投影到原rho_G的整个广义分量严格为sD，包括2、137与p的全部系数。三固定二次域的short-product类域论给≤C log²p的真正unit探针。两个inert探针压掉非Gaussian cotangent轴，matched central探针借fixed determinant的二阶项迫最大理想平方零；两符号、p倍Frobenius及primitive tame depletion再恢复完整D。base proof的log⁴截止由一次作用补篇改善。原互补wild系统及其指定marked读数仍未排。
+
+### R186：短共同窗口中的原分量全精度整识别
+
+[完整证明](results/R186-the-integral-original-component-in-the-short-common-window.md)。以R184真实lift作SS管，M+a−1<p时，在O_N((a+M+1)X log²X)窗对Z/p^a的joint候选仍有F_m=sD。先T₃排所有普通极部；任意Hecke word视为一次总同源，使真E-lift极阶只增a−1。高权≡1 modφ(p^a)的原Gα,D二平面给B→R_a[t]/t²满射，B/p≤2及Nakayama迫整个B整同构。完整p-shell在同一relative pole line逐次真除p，保所有旧与marked数据。未给投影的Fourier整成本、未减少原指定affine denominator，也未消互补wild。

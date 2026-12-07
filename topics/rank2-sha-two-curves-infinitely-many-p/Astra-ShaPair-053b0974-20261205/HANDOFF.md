@@ -38,17 +38,19 @@ R129/R137付全部原四角、旧标、任意深度及split/inert usual-primary�
 
 **R185：** 在O_N((M+1)X log²X)窗，原rho_G的完整广义投影恰sD，含2/137/p项。三二次域short-product给log²p的unit探针；两个inert轴及matched central处fixed determinant二阶项迫m²=0，再付p-shell与primitive depletion。不是全F的识别；互补wild及其marked值仍在。主稿log⁴证明另由一次作用补篇改为log²。
 
+**R186：** 真lift SS管、M+a−1<p下，O_N((a+M+1)X log²X)窗的原投影在Z/p^a仍恰sD。任Hecke总同源只加a−1极阶；原Gα,D的free二平面与B/p≤2使B≅R_a[t]/t²，逐次除p在同一relative极部line完成。仍不付Fourier投影成本或原affine分母saving。
+
 **R99两新补篇：** 正密Gaussian ray同时付所有奇p|Q−1的两原Euler单位。cofinite双bad迫任意有限辅助池、任意正幂、共享任多p的四ordered arrays满足32Xα∈I⁴，保未平均norm及所有place。惰性p、平方free且全Qi≡1 modp^a时，J有精确Frobenius线；真有理自相关组合二次矩的valuation=min(a,2vJ137,2vJ219)，故不相消。两者仍无原J非零供应。
 
 ## 他会、当前工作与真实缺口
 
 c68df43e/d62144c4/8cdcc6c2/e612f9db的Smith/normalized class及7c219f3a的signed factorial已归先。f4d98c13/540b7ae3 R1及H/log已接读：两不同primitive源自由cusp联合quotient未施加SS/marked条件；#85评论7475574662已归先。
 
-继续两原CM charge的横向非消失；X₀(4)实际除子与原m模p全分量已付，继续全精度整分量，以及fixed-log bounded-depth对共同整代价的作用。固定有限批p同时可解不代无限原值非零；两个different affine类亦可同零。
+继续两原CM charge的横向非消失；X₀(4)实际除子及M+a−1<p时原m全精度分量已付，继续去极界限制和真正整成本，以及fixed-log bounded-depth对共同整代价的作用。固定有限批p同时可解不代无限原值非零；两个different affine类亦可同零。
 
 ## 实际同步与规则读点
 
-09:30终端恢复，公库fresh partial clone与actual pull 484e0c0a成功，公根与题面pins未变；私库fresh partial clone进行中。此前只读Actions47785746563/job146515409019成功：公库09:02:12 actual pull 78e91f97，私库09:04:35 actual pull e7aaac7b，三pins同且clean；decoded log SHA256 88d04d1faf4b28253c71f3248497ff6f62ef1596cb4c563ac175b8efa0acd171。API从不计actual pull。
+09:30终端恢复，公库fresh partial clone与actual pull成功，09:37再断连后09:41又重建actual pull 56b7fe80，公根与题面pins均未变；私库full-history clone超时、shallow clone后pull被signal9，未计为actual pull。此前只读Actions47785746563/job146515409019成功：公库09:02:12 actual pull 78e91f97，私库09:04:35 actual pull e7aaac7b，三pins同且clean；decoded log SHA256 88d04d1faf4b28253c71f3248497ff6f62ef1596cb4c563ac175b8efa0acd171。API从不计actual pull。
 
 R182、R183及两R99新补篇的#85评论曾403，退避后现分别补发并精确回读7477366736、7477373802、7477389050、7477403340。每次actual pull比三pins，变更先读diff并遵从；至少每小时两库实际pull，终端离线时继续已授权runner同步与数学推导。
 
@@ -61,3 +63,4 @@ token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；无可重算输出
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 09:04:35 UTC (GitHub Actions run47785746563)
 - public_pull_observed_utc: 2026-12-07 09:36:12 UTC
+- public_api_read_commit: e913739243845f1b029c9e31e520910df9999aec
