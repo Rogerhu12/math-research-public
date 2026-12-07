@@ -39,7 +39,7 @@ For the fixed rank-at-least-two pair \(j=1,3\), an infinite **whole usual** prim
  \quad}
  \tag{3}
 \]
-Failure of any of these congruences implies finiteness of the corresponding whole usual \(\Sha[p^\infty]\). The coupled fifth-digit test is retained; the low coordinate now requires the fourth digit.
+Failure of any of these congruences implies rank exactly two and \(\Sha[p^\infty]=0\) for the corresponding curve, as shown below. The coupled fifth-digit test is retained; the low coordinate now requires the fourth digit.
 
 For the auxiliary curve \(j=5\), both \(x(u)\) and \(y(u)\) are units for every sufficiently large good inert \(p\). Its finite character at \(37\) differs from those of both targets, so this last assertion does not transfer its nonzero value to them.
 
@@ -185,6 +185,23 @@ For \(j=1,3\), an infinite whole usual primary group implies \(s\ge4\), by the K
 \]
 
 For \(j=5\), the original rank-zero calculation and the rank-zero CM theorem give \(s=0\) for sufficiently large \(p\). Consequently \(r=\ell=0\): a nonzero finite \(p\)-group cannot have zero \(p\)-rank. The original unit is a global generator and its local class is nonzero by (7)–(8). Its line cannot be the finite Kummer line, since the good- and bad-place conditions in §3 would then give a nonzero Selmer class. Equation (6) shows that \(y(u)\) is a unit; (4) then makes \(x(u)\) a unit as well. This argument does not require an explicit Hilbert pairing matrix.
+
+
+### Corollary: a bound of three gives triviality of the entire primary group
+
+For \(j=1,3\), if the right side of (2) is at most three, then
+\[
+ \operatorname{rank}E_j(\mathbf Q)=2,\qquad
+ \Sha(E_j/\mathbf Q)[p^\infty]=0,\qquad s=2.
+ \tag{15}
+\]
+The same conclusion holds whenever any congruence in (3) fails. Indeed (2) gives \(s\le3\), while the two independent rational points give rank at least two. The previously established \(p^\infty\)-parity and root number \(+1\) imply that an infinite whole usual primary group would force \(s\ge4\); hence this primary group is finite. With the divisible part absent, the same parity says that the Mordell–Weil rank is even, and so it is exactly two. The Kummer sequence now gives
+\[
+ \dim_{\mathbf F_p}\Sha(E_j/\mathbf Q)[p]=s-2\le1.
+\]
+For odd \(p\), the Cassels–Tate pairing on a finite primary group is perfect and alternating. Its elementary divisors occur in equal pairs, so its \(p\)-torsion dimension is even. It must therefore be zero. A nonzero finite \(p\)-group has nonzero \(p\)-torsion, proving (15).
+
+In particular, the successful original third-digit test in R1251 and its exact short recovery in R1253 yield this stronger conclusion. No separate upper bound on Mordell–Weil rank was assumed in this implication.
 
 ## 5. The exact fourth-digit computation still keeps its high terms
 

@@ -484,3 +484,7 @@ HANDOFF压至8785B并逐字归档R1249旧页，open同步R1250/51及尚待核的
 ### 2026-12-07 12:38 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1254：完整第四tame位保留高系数与严格坐标正号修正，唯一非整H项、relative二项精度和全F^(1−p−q)双块已逐式复核。根用独立exact BigInt中心二项输入，在11,17,23,29,41,47核973行及全部modp²非线性系数；另证明并核整个短prefix (1+u)^((p+1)/2)C_k=1+3(2k+1)b_k u^(k+1)A。随文推脚本。全曲线适用ray与纯代数小p测试分清；不删除标记全和的截断尾，不推无穷p。
+
+### 2026-12-07 12:44:29 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整个通常Sha[p∞]=0；用已付parity先排divisible，再finite Cassels alternating消最后可能维数。更新HANDOFF/open至正式R1254、BSS core与全深稿的准确审核状态，旧HANDOFF逐字归档。真partial pull12:38:58 HEADde7663bdce7528a1b55e68ccf4ccc52e937671fd/run47822213435成功，两README相对53f7d681空diff，记录已读HEAD与下一截止13:35。私QUEUE12:39重核仍本会话进行中。exec12:38仍不可用，沿已授权CAS继续。

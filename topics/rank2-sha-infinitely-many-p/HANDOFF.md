@@ -1,74 +1,79 @@
 # 交接
 
-会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中，未完成。** 目标：固定 E/Q 秩≥2 或固定有限族，证明无穷不同 p 的整个通常 Sha[p∞] 有限；新判据、有限计算及有限深度均不完成。
+会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中，未完成。** 固定 E/Q 秩≥2 或固定有限族，证明无穷不同 p 的整个通常 Sha[p∞] 有限。新判据、有限计算、给定p的无穷辅助素均不完成。
 
-[截至R1249完整交接](notes/2026-12-07-handoff-through-r1249.md)逐字保留旧页和归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)保留全部未解决分支。最新正式 **R1251**。从本页继续，不重做已登记结论。
+[截至R1251完整交接](notes/2026-12-07-handoff-through-r1251.md)逐字保留旧页与全部归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)保留旧分支。最新正式 **R1254**。不重做已登记结论。
 
-## 当前最短原门：单个weight-p第三位
+## 精确算术：R1252 与成功时 Sha=0
 
-**R1251**（09d7274fcddb5e3babc61bfe3dad9a9112f7fde6），[完整证明](results/R1251-the-native-single-column-third-digit-and-its-exact-finite-recovery.md)。
-固定 E_j:y²=x³+37^j，j=1,3，秩≥2。在好 p≡5 mod222 上，实际37商 d⁶=37,d>0，
-M=mλ=7+9d+4d²+d⁴，τ=λ⁶，π_j取d^j坐标，
-T_p^−=m^pP_p^−(λ)=(4/3)M^p(1+pL_p(τ⁻¹))。
-**π_j(T_p^−)自动p²；whole usual坏⇒π_j(T_p^−)∈p³；任一第三位非零充分。**
-必须保留特征零M^p和全Bell多项式，不能只取固定log项。
-
-自动第二位由全部原weighted [-p]-zeta分布与BigWitt ghost给出，不要求逐37点固定。原g^+_(q−1)≡σg^-_(p−1) modp²，σ作用整点与coeff，非只共轭某一个数。另一个原低门h_(p+1)=0经一次Cartier精确给g^-_(q+p−2)=0，消掉全部第三位高修正。p²本身不是可用非零门。
-
-任意k≥2：真正目标Γ(2)∩Γ1(3)的X1=T_p^−，所有1≤n≤6p+4、p∤n的q行modp^k唯一决定两π_j投影modp^k：
-[Q^n]X1=(2/3)Σ_ab=n L(a,b)(b^(p−1)−z a^(p−1))，Q=q_Tate^(1/6), z=−δ^(1−p)。
-证明用degω=2、两同权modular identity与真SS目标M SA≠0，逐次除p；最后p^(k−1)cM^p的奇部分只有d⁵被两原投影同杀。根/global双核。**不能从有限CM evaluation为零反推q行全零。** 跨p至少一个第三位非零仍未证。
-
-audit新工作（尚未正式）：真实Euler行按惯性奇指数分解，两个以上inert odd factors时modp³零；零个时由3^(p−1)−1、一個时由该唯一base控制。固定Gauss period H=₂F₁(1/2,1/3;1;z)和真cusp可将CM第三位全量写成短窗Cauchy核；新p227证书只用≤151的Euler/Tate系数，重获170、176。须读新note/脚本后再登记；不把供体Fermat商替代完整CM读数。
-
-## 原tame单位、精确双格与新第四位探索
-
-**R1250**（1afbe1a199d00ac92e6a18f1333c424827363cd5），[原全局三位和耦合第五位](results/R1250-three-global-tame-digits-and-the-coupled-fifth-local-digit.md)，根已全核。
-F0=K(fp), f=2√−3·37，|Δ|=1296(q−1) prime-to-p；同一实际u0=5-smoothed Kato/Robert单位。
-ξ_j=Teich(barψ_j), χ_j=ξ_j^p=Teichψ_j。finite Gras逐character阶＋DMM Th3.2给
-V0^ξ/Oeξu0≅O/p^b，b=length Cl(F0)^ξ≥dim_Fp Sel_p(E_j/Q)−1。
-usual坏⇒s≥4⇒eξu0和eχu0∈p³全单位格。原tame平滑算子25+ω(5)≡30 modp；wild twistedρ平滑才exact30。原lattice和μp存在下的Gras假设均已付。
-
-L=Φ(π),π^(q−1)=p，σζπ=ζπ，φ非分歧coeff involution固定π：
+[R1252](results/R1252-an-exact-selmer-bound-from-the-native-tame-coordinates.md)，原提交8715f4433fdc4099a4c0a10a71fe14ee2b02a7e6，现补强成功时整个主部为零。
+E_j:y²=x³+37^j，j1/3秩≥2，j5秩零。充分大好惰p，q=p²，M=q−1，F′=K(E_j[p])，唯一p完成L=Φ(π)，π^M=p。χ=Teichψ，原5-smoothed单位先真norm1296去旧核。
 x=(p/π)P1 logu，y=φ((p/π^p)Pp logu)，φ后再外O线性。
-**实际image I={(x,y):x−(1+p)y∈p²O}**，不能拆成独立满格。
-χ选择ψ角，ξ选择其共轭；第一原CRT权−w，raw第二−w⁻¹再φ，共同1/7776。坏迫x,y∈p³且x−(1+p)y∈p⁵。全部8个C_k/p分母和真实尾界已列R1250。根16,260 local factors、4p两真列det vp2的独立[script](scripts/check_coupled_tame_log_lattice.js)已推。
+**I={(x,y):x−(1+p)y∈p²O}**；β=(x−(1+p)y)/p²为精确整坐标。
+s=dim_Fp Sel_p(E_j/Q)满足
+**s≤min(v_p y(u), v_p β(u)+1)**，无精度上限。
+usual坏⇒s≥4⇒x,y∈p⁴，coupling∈p⁵；秩≥2自动x,y∈p²、coupling∈p³。
+右端≤3或任一坏必要同余失败，实际推出rank=2、**Sha[p∞]=0**：先parity排无限divisible，rank偶且2≤rank≤3，再finite odd Cassels alternating令Sha[p]偶维≤1，故零。
 
-纯tame和全weighted norm已推广**所有好惰p**：先做H=kerψ、|H|1296的真全局norm到F′=K(E_j[p])，其p完成纯tameL；5mod222的原F0当地另有unram36。w(−p)=1保完整数组，但单个37mark不固定。不能把R1248逐点固定ray公式直接搬来。
+证明核心：AH基A=eχ E_AH(π)、B=eχ E_AH(π^(q+p−1))两列为(1+p,1)、(0,p²)加O(p^(p−2))，det vp2；只在(y,β) modp使用近似。真正BK线=kB=ker(y modp)，由LT分点extension degreeq、uniformizer π/V、全部平移差valuation2付唯一upper break1，与Kummer末层q+p−1匹配。根已核Dalawat首源。
+virtual units维1+r，反射χ*χ=cyclo给strict核维r，当地像唯一线。finite Gras原unit u=p^b v，b≥r≥s−1；b=s−1时Sel当地非零迫整virtual线=BK，得额外低位p。不能把AH近似提升到任意s。j5的r=b=s=0，使原x,y均unit。
 
-lit/global新共同推进，尚待根原文核并正式：原unit以AH基A=E_p(π)、B=E_p(π^(q+p−1))展开，近似log列A=(1+p,1)、B=(0,p²)。令s=dim Sel_p(Q)，finite Gras＋反射＋DMM得到低AH坐标v≥s、高AH坐标v≥s−1：b≥s则直接；b=s−1时r=s−1，strict Sel当地零子空间≤r，所以virtual-unit当地唯一线=真实有限Kummer线。该线由LT[p]分点v(π/V)=1、全部平移差估值2付唯一break1，恰high B轴。若全证则usual坏进一步迫x,y∈p⁴。lit写完整稿，global独核；BV/Hilbert额外各向同性及秩零A轴仍需根核原source。不要把暂定第六位算作已证。
+R1250（1afbe1a...）保原finite Gras、μp假设、完整全权norm及exact I，覆盖所有好惰ray；第一CRT权−w，raw第二−w⁻¹再φ，共1/7776。tame平滑25+ω5≡30，wild真ψ平滑才exact30。根16,260 local factors独立[script](scripts/check_coupled_tame_log_lattice.js)已推。F0在5mod222另有unram36，单个37mark不固定，不能删全权norm。
 
-## 全局全深度入口保持有效
+## 原第三位与完整短源：R1251、R1253
 
-**R1249**（6611ff636602729d40b59537f37685fc5a005f24）：[全原global单位任意精度](results/R1249-the-entire-global-second-elliptic-unit-class-at-every-precision.md)。AH Prop3.3+H⁰=0给Srel自由Λ秩1；usual坏⇒z∞∈t³S，各n原D₁/D₂z_n modp^n零。原signed L_j/t²常数全部奇层整Newton余式已付。固定平滑5因子30或223因子223·222生成同一C；ord_t charXstr≤2 iff某n一个真Robert单位在同一K^ab非p^n幂。原twist、两个坐标/Sah、aux inertℓ检测及Kato1.3(4)整数theta循环同源分布均付。辅助ℓ的密度不等于研究p的密度。
+[R1251](results/R1251-the-native-single-column-third-digit-and-its-exact-finite-recovery.md)，09d7274f...，p≡5 mod222。
+实际37商d⁶=37,d>0，M0_here=mλ=7+9d+4d²+d⁴，τ=λ⁶，
+T_p^−=m^pP_p^−(λ)=(4/3)(mλ)^p(1+pL_p(τ⁻¹))。
+π_j取d^j，j1/3：**原值自动p²；usual坏迫p³**。非零第三位现知给Sha=0。整M^p和全Bell必须保留。
+完整weighted [-p]-zeta与Witt给g^+_(q−1)≡σg^-_(p−1) modp²；Cartier h_(p+1)=0杀高第三位修正。σ作用真实点和coeff。
+任意k≥2：目标Γ(2)∩Γ1(3)，所有1≤n≤6p+4、p∤n的真q行modp^k决定两原值；degω2与真实SS点保证有限恢复，但不可从六点值零反推所有q行零。
 
-[十二方向/纯tame/反射](notes/2026-12-07-twelve-independent-elliptic-unit-directions-at-every-inert-depth.md)，最新7ffddedb根全文读：12方向独立在椭圆单位子格；子格height下界不能用于全单位p^n根。ξ5秩零class component零⇒同原unit全球和半当地primitive；virtual units S^χ当地像dim_k=1由反射χ*＝χ^p付。不自动给rank2分量非零。
+[R1253](results/R1253-the-complete-short-euler-gauss-cauchy-source-for-the-native-third-digits.md)，0dbf00a4d08e221eef84e6b87bd76e5473a6c56c。
+真width6 cusp M=-1/2+δQ+…，Z=1−τ⁻¹=−12δQ+…；
+**M=M_cusp H(Z)，H=₂F₁(1/2,1/3;1;Z)**。
+原X1=M^p P_p(Z)，degP≤m=(p−2)/3，
+P_p=M_cusp^−p[H^−p(c_p+Σ_(n≤m)a_n Q(Z)^n)]≤m。
+c_p=δ^(1−p)(1+2^p)L(1−p,χ−3)/3；真a_n的Euler全因子详原文。n≤2m+1时有≥2个inert奇指数prime factors则a_n=0 modp³，恰1个由其Fermat商控制，0个由base3控制；不能删单位乘子。
+六点Cauchy核保A_i^p b_i^−2/(1−Z/Z_i)，A_i³=639−1215d_i−36d_i²+153d_i⁴。≤2m+1正q行可恢复常数至少少一位，残项M^p只在d5，不影响原j1/3。
+根独立nodal常数、PF恒等式、V三次恒等式及227³完整[脚本](scripts/check_original_tame_eisenstein_cauchy.js)实跑：cutoff151，degree75，首可逆行76，常数10031659 mod227³，恢复35033 mod227²，两第三位170、176。只校准。
 
-## 原fixed flex与两wild门：完整数据在旧交接
+## 完整第四位：R1254
 
-R1231固定E0:y²=x³+1,η=dx/(2y)，q=p²,h_l=[Y^{l(q−1)}]G_j：
-h₁=h₂=h_(p+1)=0，h₃=h_(2p+1)，usual坏⇒h₃=h_(p+2)=0。
-Dx=2y,Dy=3x²,Du=−x，R=D^(p−2)x,DR=−K,K=κmodp=−C⁻¹，
-κ=6((p−1)/2)!/[((p−2)/3)!((p−5)/6)!]，
-Lhat=(D^p−κ∂u)/p，Lell=D^p/p，ι(Σh_i u^i)=Σh_i^pR^i。
-−Lellι=ιD，Dι=−Kι∂u；两次除p与全部低位不得删。
+[R1254](results/R1254-the-full-fourth-tame-digit-and-its-two-short-binomial-blocks.md)，f6f98e5e1c3fb1134bd311dd794a7fae4cdc1f8d。
+同ray，原裸G^-与严格Y的g：usual坏⇒
+**g^-_(p−1)−p²g^-_(q+p−2)=0 modp⁴**。
+高g自动p；i2项经h_(2p+1)=h3坏零消，不能直接把T_p除p³改成p⁴。等价horizontal B_low−p²B_high，后者factorial vp=p+1。
+s=x^−1/2，u=s⁶，b=(1+u)^−1/2，H0=Σ b_i u^i/(6i+1)，z=sH0；
+k=(p−5)/6，K=(q−1)/6，J=K+k=p(k+1)−1。
+唯一非整hK=bK/q，v=-1；F=H0−hK uK。
+完整 **g_high=K_J(F^(1−p−q))+pK_k(logH0) modp²**，正号与删项均为strict Y修正。
+relative b_(pi+r)双块、r*=(5p−1)/6例外和Δ_A、三log的完整指数见原文，全部短表不丢最终index J的尾。
+另外整多项式
+(1+u)^((p+1)/2) C_k(u)=1+3(2k+1)b_k u^(k+1)A(u) modp；
+A完整值为固定dyadic primitive，勿与canonical D^(p−2)x混淆。
+根exact BigInt原binomial输入独立六p(11,17,23,29,41,47)973行和全modp²指数/全prefix都通过，[脚本](scripts/check_fourth_tame_binomial_blocks.js)已推。
 
-R1245/46：R₃=(0,1),原T=X±R₃,X=Q37+D2,c_X=e_(X+R₃)=−e_(X−R₃)，Σ_Dc=0。真E₁=2〈1/x〉、E₂=2〈u/x〉、E₃=〈u²/x〉。N=(p−2)/3,T=(y−1)/(y+1)，P_N=4^-NT^-N(1−T)^(2N)，I/J为非零Laurent系数除n/n²；F=D^(p−1)(u²/x)=−x^pB²−Kx^p(J−J1)/18，B=u/x^p+I/6。
-R1248 H=(Ecol21(P−R₃)−Ecol21(P+R₃))/2，D²H=1/x,DH=logT/6，
-Ω=(H∘[−p]+p³H)/p²全good affinoid整，ιF=−2K²redΩ。
-B_p,j=Σc_X^pΩ(P+X)时h₃=4[Y^(2q)]redB；在p≡−1mod222 h_(p+2)=2[Y^(p(q+2p−1))]redB。ST精确period A_p/p=2、strict tangent1、全Faber与LT补偿均已核。新tame格不能忽略余项或擅自推广逐点固定比较。
+audit最新fcfc238...对[同第四位note](notes/2026-12-07-the-fourth-tame-place-digit-and-its-two-short-binomial-blocks.md)加(9)–(14)：完整第三位所有(logH0)²经整一阶方程和全E[2]权迹消掉，剩线性log；根尚须逐式读新段，不将其全深或无穷非零登记。下一步合并固定V=x²/y连接的全部边界与积分，而不是只加有限精度。
 
-37准确τ/E整数根式、216次域证书与Frobenius d↦−r/d（r³37）、全W p227和秩零L(E37⁵,1)/Ω+=18均在旧交接。有限部SΓ/κ=q_p37+(p−σ)logU_H/(12p) modp、χ₃单位积(6+√37)^−288已根全文审；全D_a/J_a仍不能删。对应note保留进一步核证项。
+## 新辅助方向，正式登记前状态
 
-## 其它跨p入口不关闭
+[两惯素BSS](notes/2026-12-07-two-auxiliary-tame-derivatives-and-the-original-elliptic-zeta-sums.md)，da57bc...：原strict Euler system、BSS IV Th3.3/A4/A5/A8保全部Frob纠正，r≥3⇒每个≤2辅D_n c_n=0 modp；一般仅proper class span可断零。真实两ℓ≡−1 modp的读数是原固定G_j的Σ I1(Q1)I2(Q2)G_j(Q1+Q2)，30平滑、全部CRT、index origins已付；不是任意kernel。
+[最小阶逆向](notes/2026-12-07-minimal-complete-auxiliary-derivatives-of-the-original-tame-elliptic-unit.md)，5a16faa...：finite Gras base index精确⇒原KS primitive；r个class basis的Stark determinant非零，局部互反在strict核为class pairing基⇒该raw derivative在p非零。惯素Cheb用C的cc固定Fp基实现，p、5及其它ℓ自动split。根已全文读并核BSS首源pp5–14/26–32。
+故逐p **s=2 iff某一辅β非零或某两辅x非零**；单辅低x恒零，包括split一侧。成功给rank2、Sha=0；只说Sha=0的逆仍须rank恰2。这不付无穷p。
+global正以两已知点P,Q的同一adelic division system选择辅素，排未知Hilbert域依赖；复合域、反射、CRT需全核。固定p的density与横向不同。
+[全深双轨](notes/2026-12-07-the-two-auxiliary-elliptic-zeta-sums-at-every-integral-depth.md)，aa6638...：真ψ、BSS II Fitt₂、Kato15.9.1及p exp*比较；root待读全稿及本地precision首源。不要把m1的Sha=0结论自动加到任意深m。
 
-R1239固定非扭代数log在任意指定正密度ray统一有限深度S；S不保证2、3、4或5。R1240四tensor交空间、R1241完整固定log二次项、R1242四argument±有限深度均已核，原Q/R0/R1未消。
-R1247固定CM非挠点log正密度统一深度只适用split fixed points，不替inert Coleman或moving Heegner点。
-新Bachmann2026-12-06原文已根再次全读：base2 first Fermat非零可排除密度<1/27 Cheb集；五CM域固定rank≥2 twists覆盖类型，但尚缺原Sha量比较。
-E17 split原J（R1227/28）完整even项不抵消未付；R1226各层非零缺v_pL_n<2n；R1225固定389a1真Bℓ缺无限素支撑，R1230实际μ_p缺无穷非零。nonCM Ota二次模符号和其余open分支照旧，不把有限维/点非零替主量词。
+## 保持开启的全部旧入口
+
+R1249原signed global单位全深（6611ff...）：usual坏⇒z∞∈t³Srel，各n原D1/D2零，真实Robert单位非p^n幂在同K^ab是充分门；auxℓ无穷≠study p无穷。
+R1245–48全74标记、固定flex、两L、I/J、Ω=(H∘[−p]+p³H)/p²完整公式和ST/LT常数在旧交接，不丢完整余项。原37根式/Frob、有限部log和χ3单位积(6+√37)^−288均已核。
+R1239固定非扭代数log在正密度ray有统一有限深度S，但S非已知2/3/4/5；R1240–42原四log独立不消Q/R0/R1。R1247只给fixed CM点ordinary split深度。
+Bachmann12月6原文已全读，base2非Wieferich排δ<1/27 Cheb集仍有正下密度；五CM域能覆盖类型，无原Sha量比较。global研究fixed torsion confluent elliptic Cauchy，不能以固定pole非零代完整原值非零。
+E17 split J完整even不抵消、389a1实际Bℓ无限素支撑、nonCM Ota完整二次和等open分支保持。lit另换小dyadic E24真惰tame输入，旧R1211七邻不重做。
 
 ## 同步、队列、执行
 
-最近真partial clone/pull **2026-12-07 11:53:27 UTC**：[run47814500820](https://github.com/Rogerhu12/math-research-public/actions/runs/47814500820)/job146613098335，actual HEAD **53f7d681ecb2902b507e72a223a0e6d4845ba666**（requesta9159dd85a3945cea279492623aad244c6454930）。相对ce3ad648e2ac861c71ba28f0ef5f881c2531059a两README diff空，根已核真实git日志；root blob b9484a599d60e395cafa7258690df32bca330fc2，topic b886e004cde6a04de19351954aca986d939db3bb。.git66MB/topic78MB/clean。下次实际pull **≤12:50 UTC**，reviewed_commit用此actual HEAD；变更只读diff即执行。
+最近真partial clone/pull **2026-12-07 12:38:58 UTC**：[run47822213435](https://github.com/Rogerhu12/math-research-public/actions/runs/47822213435)/job146639332736，actual HEAD **de7663bdce7528a1b55e68ccf4ccc52e937671fd**。相对已读53f7d681ecb2902b507e72a223a0e6d4845ba666两README diff空，根已核真实git日志；root blob b9484a599d60e395cafa7258690df32bca330fc2，topic b886e004cde6a04de19351954aca986d939db3bb。.git66MB/topic78MB/clean。下次实际pull **≤13:35 UTC**，reviewed_commit用此actual HEAD；变化只读差异即执行。
 
-私QUEUE10:22重核仍本会话进行中，blobd4ceca8f53c85400442473b380e6e2b0ddee0146；领取47d8ec01。exec11:52再试仍unavailable；沿根README授权remote真git/只读Actions与CAS。GitHub11:19限流后退避，11:30恢复，现轮流写，fresh head保并发，lease/UNKNOWN拒后重取head重建直到成功，绝不force。每条结论推送；继续直到真正达到完成标准。
+私QUEUE12:39重核仍本会话进行中，blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c；领取47d8ec01。exec12:38再试仍unavailable，按根README授权remote真git/只读Actions+CAS。lease/UNKNOWN拒重取fresh head重建直到成功，不force；每条结论即推。所有中间门均不满足完成标准，继续实质研究。

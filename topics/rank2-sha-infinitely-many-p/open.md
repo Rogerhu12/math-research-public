@@ -1,12 +1,18 @@
 # 未解决问题与当前原始输入
 
-会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 须固定一条秩至少二的曲线或固定有限族，证明无穷不同p的整个通常Sha主部有限。有限扫描、相对群或未证高度假设不完成。
+会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 固定秩≥2曲线或固定有限族，证明无穷不同p的整个通常Sha主部有限。
 
-[本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)逐字保留旧问题、原公式及全部归档链；本页压缩不撤销其中任何未解决分支。读数、局部实现和非零供体都须接到原算术充分条件，不能用新增等价读数代替横向非零。
+[本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)与HANDOFF归档保留所有旧公式和分支。本页不撤销其中任何问题。
 
-**最新正式R1250/51：同一原tame单位与单列第三位。** R1250证明finite Gras+DMM⇒usual坏迫同一5-smoothed u0原ξ/ξ^p在全单位格为p³；两当地log的真整格x−(1+p)y∈p²，所以坏迫x,y∈p³及耦合p⁵。1296真全局norm、CRT双权与全部8个分母项已付，覆盖所有好惰ray。R1251在p≡5 mod222严格化为π_j(T_p^−)自动p²、坏迫p³，j1或3第三位非零充分；h_(p+1)的一次Cartier精确消全部高修正。任意k≥2的≤6p+4、p∤n真q行modp^k决定两原投影；不能反向由有限CM值零推出q行零。跨p至少一第三位非零仍是明确未解决命题。
+**最新正式R1254；准确算术已由R1252补强。** 原tame unit exact格I的β=(x−(1+p)y)/p²满足s≤min(v_p y,v_pβ+1)。usual坏迫x,y∈p⁴、coupling∈p⁵；成功将s压到≤3时，parity及finite Cassels pairing给rank2、整个Sha[p∞]=0。AH真实BK=高轴、virtual line反射、finite Gras同一原unit已全证；不再列待接算术。
 
-原R1245–48全74标记、两L、完整I/J平方与Coleman Ω=(H∘[−p]+p³H)/p²原两wild门保持；R1249原global unit全深度也保持。37商M/τ/E、有限部固定单位log及完整D_a/J_a均保留；R1247只给fixed CM点split有限深度。lit/global正核原unit低AH坐标v≥Sel_p维数、高轴v≥维数−1及真实BK break1，高rank坏若全证将另迫x,y∈p⁴；audit正核Euler/PF短窗的全量CM读数，均不把新表达或rankzero primitive代无穷p。详见HANDOFF/正式结果，不重做已证结论。actual pull11:53:27 HEAD53f7d681ecb2902b507e72a223a0e6d4845ba666，两README相对ce3ad648空diff，下次≤12:50 UTC。
+R1251原p≡5 mod222的T_p第三位，R1253完整Euler/Gauss/六点Cauchy短源已付：保真实constant、M^p、所有Fermat乘子和原kernel。正q窗≤(2p−1)/3恢复任意深原两π投影；不能由六点零反推q系数零。227³独立校准重得170/176，未付跨p。
+
+R1254真第四位为g_low−p²g_high modp⁴；删唯一非整H0项后，g_high=K_J(F^(1−p−q))+pK_k(logH0) modp²。全部双binomial块、strict修正及短prefix完整值已付，根六p973行检查通过。audit新线性log整合仍须根核；不能丢原取系数尾。**充分且未证：任意有限素集外，这些原第三/第四位在j1或3有非零。**
+
+新的原BSS辅助门已核首源：r≥3使每个≤2辅完整D原unit零；primitive及core class-basis反向给s=2 iff某一辅高β或两辅低x非零。单辅低x恒零。真实两惯ℓ的全ΣI1I2G与同一splitℓ两角仍是逐p表达，给定p的辅助Cheb密度不付study p。global正去未知Hilbert域、改用固定两有理点兼容分点系统；lit全深双轨稿保Kato/dual-exp精度，root待读全文。全部具体式与审核状态见HANDOFF及结果页。
+
+R1245–49旧原flex/Ω/全深global单位、固定log余项、其它曲线路线保持。最近actual pull12:38:58 HEADde7663bdce7528a1b55e68ccf4ccc52e937671fd，两README diff空；下次≤13:35 UTC。
 
 ## 最新：固定除法单位、四张量与完整相对原门（R1240–R1242）
 
