@@ -46,7 +46,7 @@ jobs:
           cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_graphical_single_high_port_spindle_and_its_real_time_two_jets_over_the_stationary_oval.py staged/seed.py
           cp topics/visible-flex-new-mechanism/scripts/r940_close_every_actual_single_port_material_meridian_at_the_same_true_length_with_an_implicit_world_tangent_field.py staged/study.py
           test "$(git hash-object staged/seed.py)" = "6f8edcdeb40b2eb5a1a80fc977b509c870080183"
-          test "$(git hash-object staged/study.py)" = "cb3d487571a1682556c17256374b92d21c8d9193"
+          test "$(git hash-object staged/study.py)" = "45591fe3704fffba6e9efce011c2a848fc0e9e6d"
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
       - name: Close the true unit tangent fields and measure both complete hard interfaces
         run: python staged/study.py result
