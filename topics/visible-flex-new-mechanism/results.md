@@ -125,3 +125,5 @@
 
 - [One high rigid port and the full oval-base hard geometry](results/R940-a-high-single-circular-port-pays-the-hard-macroscopic-motion-against-an-oval-base-and-passes-the-ordered-hard-ball-tests.md)
 - [Whole single-port movie, both actual displacements, and the complete initial diameter](results/R940-one-complete-moving-tilted-port-over-an-oval-base-pays-both-congruence-amplitudes-and-the-actual-initial-diameter.md)
+
+- [R940：完整静载体的物形／球坐标／径向密度精确联合微分](results/R940-the-complete-static-carrier-metric-has-an-exact-joint-physical-coordinate-and-radial-density-differential.md)：全球目标λ(q_y)g_round含真平柱开领，真实normalize六迹、当前均值Gram与可变λ全链式Jacobian/伴随；已证代数归约，不宣称当前球已满足共同g。
