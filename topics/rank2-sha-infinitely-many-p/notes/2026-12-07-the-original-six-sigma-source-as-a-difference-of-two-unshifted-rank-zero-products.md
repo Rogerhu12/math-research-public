@@ -66,3 +66,29 @@ $$
  =m_p(a)\log_p a+F_p((4/13)a')-F_p(a').
 $$
 The last difference is the change of the same integral when its slope is multiplied by the fixed rational $4/13$. On the strong split ray of the degree-$34$ scalar Hecke action the common mass is $1-\bar\pi^{-1}$, using the unscaled section $H(2z)H(\gamma z)$ of value one at zero. The nonzero fixed logarithm on that ray does not determine the full difference. The two slopes have product $13/4$, so swapping the two identical input measures does not identify them. This argument supplies (2) at native ordinary primes, and still leaves nonvanishing at infinitely many primes open.
+
+## An algebraic point accounts exactly for the part antisymmetric under inversion of the slope
+
+Put $a=\gamma/2$, $a'=\bar\gamma/2$ as before and let
+$$
+ R=\frac{H(\gamma z)}{H(\bar\gamma z)}\in K(E_1)^\times.
+$$
+The theta multipliers of numerator and denominator agree, so this is an elliptic rational function. Its value at $O$ is $1$. The zeros of $H$ are the two nonzero points of $E_1[\delta]$, each simple. The preimages of these two points under $[\gamma]$ and $[\bar\gamma]$ have exactly these same two points in common: a point in the intersection is killed by both $\delta\gamma$ and $\delta\bar\gamma$, whose ideal greatest common divisor is $(\delta)$. Consequently the reduced support $D$ of the divisor of $R$ consists of 24 zeros and 24 poles. For $T=(0,1)$ the common simple factors cancel. In the notation of the direct polynomial proof the coefficients of $x$ in $H(\gamma z)/\sigma^{26}$ and $H(\bar\gamma z)/\sigma^{26}$ are $640-384\delta$ and $640+384\delta$, respectively. Thus
+$$
+ R(T)=\frac{5-3\delta}{5+3\delta}
+ =\frac{1-\delta}{1+\delta}\frac{\gamma}{\bar\gamma}.
+$$
+The first factor on the far right is a root of unity. The second has nonzero valuations at the primes over $13$. The map $R:E_1-D\to\mathbf G_m$ induces a character of the generalized Jacobian $J_D$ based at $O$. Concretely it evaluates a divisor $\sum n_i[P_i]$ on $R$ by $\prod_i R(P_i)^{n_i}$; Weil reciprocity makes this trivial for divisors of functions congruent to one along $D$. Hence the fixed point $[T-O]\in J_D(K)$ has toric image $R(T)$ of infinite order, and its $p$-adic logarithm in this quotient is $\log_p(\gamma/\bar\gamma)\ne0$ at every good split $p>13$.
+
+Set $F_p^+(d)=(F_p(d)+F_p(d^{-1}))/2$. The swap formula and the equality of the two masses give the full decomposition
+$$
+ -336\delta L_p(S)=\tfrac12m_p(a)\log_p R(T)
+                         +F_p^+(a)-F_p^+(a').
+$$
+This identifies an exact summand of the original logarithmic integral with the logarithm of a fixed generalized-Jacobian point. To identify the whole integral with an algebraic point, the two inversion-invariant values on the right still require a comparison.
+
+A small direct check can be made without choosing a CM period. Let $s_{p-1}=[z^{p-1}]S$ and $f_{\gamma,p-1}=[z^{p-1}]H(2z)H(\gamma z)$. Put $\ell(x)=\log_p(x)/\log_p(1+p)$. On units $\ell(x)\equiv(1-x^{p-1})/p\bmod p$. The zero unit mass of $S$ lets one replace its log moment by minus its full $(p-1)$st moment divided by $p$ modulo $p$. The complement contributes $0\bmod p^2$ to this full moment. Also $m_p(a)$ modulo $p$ is the full $(p-1)$st moment of $H(2z)H(\gamma z)$, since $2^{p-1}\equiv1\bmod p$. Thus whenever the denominators are units the ratio of $-336\delta L_p(S)$ to $\frac12m_p(a)\log_p R(T)$ reduces to
+$$
+ \frac{672\delta (s_{p-1}/p)}{f_{\gamma,p-1}\ell(\gamma/\bar\gamma)} \pmod p.
+$$
+The common factor $(p-1)!\Omega^{p-1}$ from the two moments cancels. The six-coefficient recurrence in this note gives $(\delta,s_{p-1}\bmod p^2,f_{\gamma,p-1}\bmod p,\ell(\gamma/\bar\gamma)\bmod p)=(4,57,12,4)$ at $p=19$, and $(11,806,3,1)$ at $p=31$. The ratios are respectively $16\bmod19$ and $18\bmod31$. In particular the inversion-invariant remainder cannot simply be discarded.
