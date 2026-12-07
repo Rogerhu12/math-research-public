@@ -1,0 +1,36 @@
+name: Build one complete concave shoulder crown with exact core rolling radius
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-curved-shoulder-obstacle-crown-and-actual-disk-paths-20261207.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the directed meridian evaluator from the verified crown crossing
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy python-flint
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0b812f462cda7662f28c60d691cd7428d10c83b1" -o directed.py
+          test "$(git hash-object directed.py)" = '0b812f462cda7662f28c60d691cd7428d10c83b1'
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cb746cacf504356d1b3fc1d495cafc441d792ce9" -o rangegate.py
+          test "$(git hash-object rangegate.py)" = 'cb746cacf504356d1b3fc1d495cafc441d792ce9'
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafcc920ee53936cecafcb9347007d2e8cd563bd" -o eval.py
+          test "$(git hash-object eval.py)" = 'eafcc920ee53936cecafcb9347007d2e8cd563bd'
+      - name: Check the entire obstacle and sample the physical side, ceiling, cap and spherical contact fans
+        run: python eval.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-concave-shoulder-crown-and-intrinsic-paths
+          path: out/
+          if-no-files-found: warn
