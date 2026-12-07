@@ -1,0 +1,37 @@
+# Two entire saddle collars and two anisotropic positive caps on a single closed reference
+
+Start with the complete centrally symmetric [nonconstant-arc racetrack reference](R940-the-first-saddle-shoulder-of-a-thick-circular-seat-has-a-quantitative-characteristic-range-and-the-full-changed-arc-develops-through-the-weak-wavefront.md). Its actual horizontal stadium has material circumference $P$ and $\sigma=2\pi/P$. The closed surface has a straight vertical cylinder through $|y|=1.525$, a flat polar disk of radius greater than $1.13$ on each side, two equal-length mirror meridians, $D_0<9.414$ and normal radius at least $.944$. Its complete family of images with a finite inward panel of diameter $2.08$ and depth $.055$ moving along the genuine circular seat over arclength $4.00$ keeps normal radius at least $.943$. The two marked positions give displacement above $2.88757$. The exposed free regions have sufficient open room to perform the changes below.
+
+There exist fixed $W>0$ and $R<\infty$ such that a single complete embedded sphere contains its original hard flat cylinder, the entire exact periodic saddle collars of metric $dv^2+J(v)^2ds^2$ through $v=W$ on both sides, and two full nonumbilic polar caps of constant curvature $R^{-2}$. The two mirror meridians of the sphere have equal intrinsic lengths. The new sphere with its original moving physical panel has normal radius greater than $.942$ and diameter below $9.42$. These statements concern the geometry of complete spheres and the metrics of specified open subsets. The common rotational metric on the two intervening annuli is a separate condition.
+
+## Spatial gluing on the intact reference
+
+On the upper side put $v=y-1.08$ and let $C(s,v)=(\Gamma(s),1.08+v)$ with the vertical coordinate in its usual middle slot. Let $Y$ be the [actual periodic saddle development](R940-two-long-periodic-common-metric-saddle-shoulders-have-reach-0944-and-a-sharp-necessary-diameter-test-for-the-closed-carrier.md) for $d=.12v,\ J''=d^2J,\ J(0)=1,\ J'(0)=0$. Put $Z=Y-C$. Its zero, first and second derivatives vanish at $v=0$. For instance $J'(0)=0$, the mixed and transverse second fundamental coefficients are zero, and the angular second derivative is the original planar cylinder derivative. For $0<W<.15$ keep $Y$ through $W$, use $C+\chi(v/W)Z$ through $2W$, and use $C$ thereafter. Here $\chi$ is any fixed smooth step equal to one up to $1$ and zero from $2$ onward. Reflect on the lower side. Uniform continuity of the second derivatives on the full periodic strip gives $\|D^2Z\|=o(1)$, $\|DZ\|=o(W)$ and $\|Z\|=o(W^2)$ on $0\le v\le2W$. Thus the entire change tends to zero in $C^2$, including the derivatives of the cutoff. One may use an independently prescribed outer cutoff width larger than $W$ in a particular realization.
+
+On the true upper flat polar disk write $\xi=(x,z)$ and $p=|\xi|$. Put
+$$
+ U=\frac{x/R}{1+p^2/(4R^2)},\qquad
+ S=\frac{z/R}{1+p^2/(4R^2)},\qquad
+ C_0=\frac{1-p^2/(4R^2)}{1+p^2/(4R^2)} .
+$$
+These are intrinsic unit-sphere coordinates in the moving tangent plane gauge. Fix $h>0$, $h\ne1$, and $a=hR$. For $\lambda=\arcsin S$, $\phi=h^{-1}\arctan(U/C_0)$ and $c(\lambda)=\sqrt{1-h^2\sin^2\lambda}$ take the [off-axis spindle patch](R940-an-off-axis-constant-positive-curvature-cap-has-two-independently-shaped-mirror-ends-and-a-complete-planar-meridian-reachability-test.md)
+$$
+Y_R(\xi)=\left(a\cos\lambda\sin\phi,\ H+a(\cos\lambda\cos\phi-1),\
+ R\int_0^\lambda c(t)\,dt\right).
+$$
+On any fixed disk $p\le1.13$, for all sufficiently large $R$ this is a regular single-valued patch and tends to $(x,H,z)$ in $C^2$. This follows directly from the regular Taylor series in $\xi/R$. Its exact metric is $(1+p^2/(4R^2))^{-2}|d\xi|^2$. Its two central principal curvature magnitudes are $1/(hR)$ and $h/R$. Preserve the entire patch through $p=.64$ and multiply its displacement from the plane by a smooth radial cutoff which equals zero at $1.13$. The entire inner positive cap has fixed stereographic radius $.64$ in physical length units. Reflect the construction below the waist.
+
+The only scalar length equation is the difference between the two actual mirror meridian lengths. To repair it, add $b\eta(y)\cos^2(\sigma s)e_y$ in a free positive-height band disjoint from both prescribed regions, and its lower reflected copy. Choose $\eta\ge0$ supported where the original strong meridian bends in the vertical plane and $dT_y/dl<0$ on a positive-length subset, with $l$ its arclength. The original strong axis turns from vertical towards its rising slanted segment immediately above the old straight cylinder. Its vertical tangent component decreases strictly on the interior of this turn. The first length derivative on this axis equals $-\int\eta(y)\,dT_y/dl\,dl>0$. The weak meridian is fixed. The full original length difference vanishes, and the two local replacements make an arbitrarily small change to that difference. Continuity in $(W,R^{-1})$ and the nonzero signed derivative in $b$ give a compensating $b\to0$. Both mirror curves remain geodesics because their two reflection symmetries are preserved. The exact common width of the middle metric between the specified pieces is still an unknown of the full closing problem.
+
+For completeness the global normal-radius assertion follows by compact stability. Fix $.942<r'<.943$. On the original compact family the offset maps $(p,t)\mapsto F_\tau(p)+tN_\tau(p)$ on $|t|\le r'$ are injective immersions, up to the endpoints. Their differentials have a positive minimum singular value in each of finitely many regular material charts. Uniform continuity gives a common positive chart size on which nearby $C^1$ maps still separate nearby parameter pairs, by comparison with one invertible differential on that chart. For all remaining parameter pairs compactness and injectivity give a positive separation uniform in $\tau$. The modified embeddings converge uniformly in $C^2$ over that family because every modification is away from the moving panel. Their offsets therefore converge in $C^1$ and stay injective and regular at $|t|\le r'$ for all sufficiently small changes. Every closest point of a closed smooth surface is a normal foot, so this controls its reach. The original strict diameter margin persists by uniform convergence. This is an existence argument for fixed positive width and finite cap curvature; it assigns no verified quantitative radius to a chosen computation.
+
+## Hard coordinates for a single fixed-metric solve
+
+In the upper saddle collar put $t=\sigma(1.08+\int_0^v J(w)^{-1}dw)$, angular coordinate $\sigma s$ and $z_{\rm sph}=\tanh t$. The exact density over the unit round sphere is $J^2/[\sigma^2(1-z_{\rm sph}^2)]$. On the polar cap use $t=\log(c_*/p)$ with $c_*>0$ and the actual polar material angle. The upper density equals
+$$
+ \lambda_{\rm polar}(z_{\rm sph})=
+ \frac{c_*^2}{[1+z_{\rm sph}+c_*^2(1-z_{\rm sph})/(4R^2)]^2}.
+$$
+Use $|z_{\rm sph}|$ for the reflected cap. The parameter $c_*$ measures the remaining conformal separation between the two ends. The free annulus must yield these two boundary coordinate systems in one complete registration. All angular metric equations there remain to be imposed, and the eventual density must be frozen during refinement on the material sphere.
+
+[Source for the complete new spatial field, both true collars and the positive-cap charts](../scripts/r940_embed_two_entire_negative_shoulders_and_two_anisotropic_polar_disks_in_one_closed_racetrack_carrier_with_equal_mirror_lengths.py)
