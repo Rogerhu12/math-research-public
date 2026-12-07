@@ -635,3 +635,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文核实际residual同一C_off线、两old Frobenius号的Gaussian norm排异常、p-short lifting及ell处精确一位；strict非零等价原Fr坐标零，未选择哪支。
 - 6872472/9cf9c48/cd03e33三结论已合并#85 7487309822逐字回读；233² 833f766ec638c1fdde9446ffa53f15d946419f3d六文件exact及#85 7487345927均完成。
 - 最新私957 H仍无更高233位，母H更新R1259属−7/11及E24原系数，不冒作本两曲NV；实际同步15:17/15:19回执保H，继续同Hom实际点指数。
+
+## 2026-12-07 15:52:44 UTC — same-Hom complete period cancellation
+- root/global全文独核实际两old toric tests、同一Hermitian腿、137/311完整local factors、原R59 period²和负BSD；相对norm指数恰两真calibration k指数。
+- root核原R57脚本db8822ef并独跑311：lower330913796/10⁸、tail622/2³²；没有新增study p，也未断言k单位或packet交集无限。
+- 严格adjoint补篇1eb833f1861fc864579b64b071bccd921a564563五文件exact及#85 7487505080回读；其CAS非FF即literal pull --rebase尝试后新head正常重推，native仍offline。

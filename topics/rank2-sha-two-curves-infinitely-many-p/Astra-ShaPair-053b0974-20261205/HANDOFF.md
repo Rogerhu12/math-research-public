@@ -34,7 +34,9 @@ R191原相对gcd只读min(k_p,vM′137,vM′219)，全bad仍可占满Katz预算�
 
 ## 当前工作、同步与待补评论
 
-**严格adjoint的实际二分。** [R195第三补篇](results/R195-third-supplement-the-classical-strict-adjoint-localization.md)全文root/global核：每个z的classical Gr λ-tors恰原C_off线；其ell严格子群非零当且仅当原C_off(Fr_Kell)=0。若该坐标非零，整个Gr群恰一位；任一z长度≥2则所有z严格非零。p处τ137(p)的±号由Gaussian-unit norm一并排异常，保真正short lift。未选择哪一支，也未推原mother非零。
+**同Hom的两GZ比较。** [R130第三补篇](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md)：换真实old角色η→η^cβ0并保同r，137 Weyl与311单邻星给fixed E311点B_jR，k_j=B_j/(ζ^j−1)整。两height公式消同极化、volume及moving adjoint；再与R59原y比较并用真实负augmentation BSD，得到v_p N(P/y)=v_𝔓(k)+v_𝔓c(k)。[i]整交换Betti±付单独period²；k两指数和原R57/split交集无限性尚未证明。root/global全文核，311原R57函数root独跑正下界。
+
+**严格adjoint的实际二分。** [R195第三补篇](results/R195-third-supplement-the-classical-strict-adjoint-localization.md)全文root/global核：每个z的classical Gr λ-tors恰原C_off线；其ell严格子群非零当且仅当原C_off(Fr_Kell)=0。若该坐标非零，整个Gr群恰一位；任一z长度≥2则所有z严格非零。p处τ137(p)的±号由Gaussian-unit norm一并排异常，保真正short lift。提交1eb833f1861fc864579b64b071bccd921a564563，#85 7487505080 exact。未选择哪一支，也未推原mother非零。
 
 继续同一个原Hom的两种真实toric测试与R59点的积分比例，目标是保全部old角色消去真实共同period因素，再控制原母类系数；辅助Gr或某非零角不计完成。latest #85增量已读至14:40评论，新增bb0b0c24来源已归先。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
 
@@ -49,4 +51,4 @@ Actions47844805689/job146717645451于14:42:11/14:44:36 actual partial clone/pull
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 15:17:16 UTC (GitHub Actions run47851994325)
 - private_pull_observed_utc: 2026-12-07 15:19:06 UTC (GitHub Actions run47851994325)
-- public_api_read_commit: 02547730142f88d62d780378d6f623991d515c18
+- public_api_read_commit: d9b342d32f2e0b04ab7d31de978f4240655ee8a6

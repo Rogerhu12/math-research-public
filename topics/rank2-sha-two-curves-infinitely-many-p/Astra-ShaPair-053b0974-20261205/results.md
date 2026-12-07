@@ -125,3 +125,7 @@
 ### R195 第三补篇：原Frobenius坐标与所有classical strict adjoint群
 
 [完整证明](results/R195-third-supplement-the-classical-strict-adjoint-localization.md)。真实moving Gr群λ-tors在原residual系数下恰R195 C_off线，p处短晶体检验保τ137(p)两号。其ell严格子群非零⇔原Fr_Kell坐标零；坐标非零时整个Gr群精确一位。任一z额外长度迫所有z的strict群非零；尚未确定实际哪支。sharp trace模型已归第二补篇，不再报新。
+
+### R130 第三补篇：同一实际Hom的两GZ测试与原点相对指数
+
+[完整证明](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md)。真实η^cβ0角色及137 Weyl/311邻星把同一r的第二toric点送到固定rank1 E311(K)，系数B_j/(ζ^j−1)为真正整数k_j。保持同一Hermitian腿，两完整GZ消共同polarization、volume和moving adjoint；原R59负variety及[i]整Betti互换给v_p N(P/y)=v_𝔓(k_j)+v_𝔓c(k_j)。这消去此前未定period因子，保原实际点；未计算k_j首位或证明交集无穷。root/global全文独核，root另跑unchanged R57 rankOneCertificate(311)通过。

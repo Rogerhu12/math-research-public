@@ -117,3 +117,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The remaining actual Frobenius digit
 
 [The strict-classical comparison](results/R195-third-supplement-the-classical-strict-adjoint-localization.md) shows that all moving characters share the same one-dimensional original residual line. A nonzero original auxiliary Frobenius digit means that each entire classical Greenberg group is just the permitted local residue line; a zero digit means that every strict subgroup is nonzero. The arithmetic still has to select and use an alternative. This dichotomy alone neither evaluates the original c_p nor gives infinitely many usual finite primary groups.
+
+## The remaining index after the same-map period comparison
+
+[Two actual Gross–Zagier tests](results/R130-third-supplement-two-gross-zagier-tests-of-the-same-integral-homomorphism.md) now eliminate the common division-level polarization, area and adjoint period. The relative norm index of the true original point P and R59's y is the sum of the two indices of the prescribed integral calibration coefficient k on fixed E311. The complete old Weyl and 311 data remain in k. Its characteristic-zero nonvanishing does not make its first digit a unit. The common index of P and y, and infinitude in the opening packet intersection, still require separate proofs.
