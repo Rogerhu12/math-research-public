@@ -1,0 +1,43 @@
+name: R940 whole three-wave normal atlas on its nonzero static branch
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/r940-continue-the-nonzero-three-wave-normal-atlas.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  arclength:
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '1'
+      RESULTS_DIR: gauss-arclength
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover the exact completed fine input and the verified source revisions
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/c3400be8b2d9aaaf9ad1f7fa372e6b841ab004b3 --jq .content | base64 -d > core.py
+          gh api repos/${{ github.repository }}/git/blobs/b8e21bfbfadf6890129bb860c899e3e86b2c697e --jq .content | base64 -d > arc.py
+          test "$(git hash-object core.py)" = c3400be8b2d9aaaf9ad1f7fa372e6b841ab004b3
+          test "$(git hash-object arc.py)" = b8e21bfbfadf6890129bb860c899e3e86b2c697e
+          gh api repos/${{ github.repository }}/actions/artifacts/16069055685/zip > original.zip
+          echo "0f1d74b6394c4a143d20b82cdbd588cf5435036d5359f6328afeb279605e18ab  original.zip" | sha256sum -c
+          unzip -q original.zip atlas040-fine.npz
+          python -m pip install numpy scipy
+      - name: Refine the fixed first metric, then allow shape and length to follow the same branch
+        env:
+          INITIAL_FIELD: atlas040-fine.npz
+        run: python -u arc.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-accepted-and-rejected-normal-arclength-states-${{ github.run_id }}
+          path: gauss-arclength/
+          if-no-files-found: warn
