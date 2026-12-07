@@ -1,0 +1,8 @@
+{
+  "source_commit": "51e16b1b818e0a7e819fdb51fd2895e713218c34",
+  "retained_current_manifest": "results/runs/47761349616/extension-1-read-a30-M13-saddle-and-same-wall-signed-barrier-against-the-accepted-well/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2625,
+  "tracked_directory_before_bytes": 199931818,
+  "registry_sha256": "ebf429995d109c36342fcef36e04db70e24bcbe04666e78391f467750d6002b4"
+}

@@ -9299,6 +9299,14 @@
       "git_blob": "26e6b926a1fd01192922169467200024aa493184",
       "source_commit": "a9c95027d4337689fd98567d4fd137250e7e704b",
       "producer_script": "read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/run.json",
+      "bytes": 2625,
+      "sha256": "24746b65d6ebf035d3b47e53a280b00f68f2fdec91924a9217592aecbf4c18c5",
+      "git_blob": "d21d0db3ce4ee774ba2bea29f71065434cd20d1e",
+      "source_commit": "51e16b1b818e0a7e819fdb51fd2895e713218c34",
+      "producer_script": "read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py"
     }
   ]
 }
