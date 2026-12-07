@@ -89,3 +89,43 @@ Factor the diagonal on \(G\) by \(|d_G|^{1/2}\) on **both** sides. The central p
 At \(J=2^{26},T=8\), the two denominator bounds are \(5442.35\) and \(50.265\); for \(c=.128\) the expression is below .146195. The other rows follow from the same calculation. Every row is strictly below \(g\). The proof uses an operator-norm geometric series on \(G\) and works for the nonselfadjoint row.
 
 [Sparse half-turn decomposition](2026-12-07-e68bc6c3-R560-sparse-half-turn-schur.md) · [Exact fractional normalization](2026-12-07-e68bc6c3-amplitude-locked-halfweight-cayley.md) · [Actual R556 model](../results/R560-an-all-frequency-signed-half-turn-gap-at-a-nonlinear-meridional-zero.md)
+
+## Closing the genuine cap graphs on the high block
+
+Retain the slow and fast Frobenius coefficients of **both** endpoints as independent unknowns. Put every component of angular order below \(J\) in the finite border before eliminating anything. Write \(P=P_{\ge J}\). The high cap equations then read \(f_e=(I+PE_eP)s_e\). The high crossing equation uses \(P M_{\rm phys} P\), the compression *after* the full physical propagation, including all its intermediate positive, negative and zero angular modes. Eliminating fast coordinates and the northern slow coordinate in this high block is exact. The full-system reconstruction still needs its finite border. Compressing a product of three full operators after first eliminating all the cap variables is a different Schur decomposition.
+
+Let \(M\) be the two-by-two cosecant reference transfer. Set \(\theta=|n|S\), \(p(\theta)=\cos\theta+\sin\theta/\sqrt3\), and \(B_e=PE_eP\), with the physical northern left test paired by its correct adjoint. Up to the exterior unit-modulus Fourier phases, substitution gives the high row
+\[
+ [(I+B_N^*),-I]M[I,I+B_S]^{\mathsf T}/\sqrt3
+ =2\cos\theta+B_N^*p+pB_S+
+ B_N^*\,[2\sin(\theta+\pi/6)/3]\,B_S .
+\]
+The right-hand side also equals
+\[
+ (I+\gamma B_N^*)e^{i\theta}(I+\gamma B_S)
+ +(I+\bar\gamma B_N^*)e^{-i\theta}(I+\bar\gamma B_S),
+ \qquad\gamma=(1-i/\sqrt3)/2 .
+\]
+Both identities follow entry by entry from the R515 reference connection and retain the order of the factors. In particular, no inverse of a physical full-cap graph is needed. In the exceptional block \(|p|<1/\sqrt3+\pi(T+.775)/J\), whereas on all high indices \(|p|\le2/\sqrt3\).
+
+Suppose the two cap bounds in \(D^{1/2}(\cdot)D^{1/2}\) are \(e_N,e_S\). Besides the pure reference cap terms, allow a raw bound \(c\) for the remaining wave error, including its products with the two cap errors. The pure reference double product costs \((2/3)e_Ne_S/J\) and is also included in \(c\). For example if \(V=\|D^{1/2}P(M_{\rm phys}-M)PD^{1/2}\|\) is available for the whole two-component crossing, all the mixed terms in \(c\) are bounded by
+\[
+ {\sqrt{2/3}(e_S+e_N)V\over J}+{e_Se_N V\over\sqrt3 J^2}.
+\]
+The comparison-polar wave error in \(c\) has its already counted directional first variation removed. This mixed estimate uses the whole first variation as part of \(V\). The displayed powers come from the actual intermediate \(P D^{-1}P\).
+
+For the exceptional diagonal use \(c_E=c+(1/\sqrt3+\pi(T+.775)/J)(e_S+e_N)\); for all other blocks use \(c_F=c+(2/\sqrt3)(e_S+e_N)\). In the normalization formula add the common error
+\[
+ \eta=[10c_F+(10+2.435)7.8+20(2.435)]/(J-10)+2(2.435)^3/(3J^2)+10^{-12}.
+\]
+This charges even a normalization factor that moves a vector out of the exceptional subspace. The last Schur test above now uses \(c_E+\eta\) in its direct term and \(c_F+\eta\) in both cross and complementary factors. With the current two-cap Frobenius bounds, the sufficient prices for the remaining \(c\) become
+
+| \(J,T\) | Southern \(e_S\) | Northern \(e_N\) | Sufficient remaining \(c\) | Upper Schur cost |
+|---|---:|---:|---:|---:|
+| \(2^{26},42\) | .049163102 | .119037334 | .0340 | .146453166 |
+| \(2^{27},84\) | .037441384 | .086227207 | .0676 | .146418500 |
+| \(2^{28},166\) | .029142910 | .065767121 | .0880 | .146431539 |
+
+All three rows use the actual R556 meridian and its true R561 labels. The table gives a test for the remaining negative-band wave interactions and their mixed terms. The actual finite border is also required.
+
+[Exact whole-cylinder connection](2026-12-07-e68bc6c3-R515-complete-optical-cosecant-reference.md) · [Physical cap graph and Frobenius normalization](../results/R530-the-complete-physical-cap-graphs-in-the-locked-frobenius-variables.md)
