@@ -1,60 +1,57 @@
 # 交接
 
-会话：Astra-rank2-Sha-405cb21f-20261207。2026-12-07（Asia/Taipei）。**进行中，未完成。** 固定E/Q秩≥2或固定有限族，证明无穷不同p的整个通常Sha[p∞]有限。不要停在有限校准、逐p辅密度、阶段结果或建议。
+会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中，未完成。** 完成标准仍为固定E/Q秩≥2或固定有限族、无穷不同p的整个通常Sha[p∞]有限。不得以阶段结论、逐p辅密度或有限校准收尾。
 
-最新正式 **R1259**。[截至R1258完整交接](notes/2026-12-07-handoff-through-r1258.md)逐字保留旧页及全部归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)保未闭门。禁止重做已登记结论。
+最新正式 **R1260**。[截至R1259交接](notes/2026-12-07-handoff-through-r1259.md)与[open归档](notes/2026-12-07-open-through-r1259.md)逐字保留旧页、所有公式及全部归档链；当前[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。禁止重做已登记结论。
 
-## 原算术与E24（R1252–58）
+## 通用原算术（R1252）
 
-R1252：原5-smoothed globalunit真norm后，x=(p/π)P1logu，y=φ((p/π^p)Pplogu)，φ先作用local field再外O线性。π^(p²−1)=p，β=(x−(1+p)y)/p²。exact local格及true BK高轴给 **s≤min(vpy,1+vpβ)**。usual坏⇒s≥4⇒x,y∈p⁴、coupling∈p⁵。rank≥2自动x,y∈p²/couplingp³；上界≤3实际给rank2、整个Sha[p∞]=0。finiteGras、virtual reflection、LT break1已付。
+同一个真实5-smoothed globalunit经真norm后，x=(p/π)P1logu，y=φ((p/π^p)Pplogu)，φ先作用local field再外O线性。π^(p²−1)=p，β=(x−(1+p)y)/p²。exact local格及true BK高轴给 **s≤min(vpy,1+vpβ)**。strict Sel→Cl、finiteGras、virtual反射单BK line及LT break1已付。
+rank2/root+源的坏usual⇒s≥4⇒x,yp⁴、couplingp⁵；s≤3⇒rank2、整个Sha[p∞]=0。rank≥3/root−源坏⇒s≥5⇒x,yp⁵、couplingp⁶；s≤4⇒rank3、整个Sha[p∞]=0。不得只控Sha可除商。
 
-R1250–56固定E37/E37³全细节在旧页：p≡5mod222原第三位自动p²，非p³成功；原norm1296、全部CRT和高尾保留。R1254第四位g_low−p²g_high modp⁴，高自动p；R1256全ODE/E2迹把log²降线性，仍保Rsum/p、D0 modp²、I(C1−2D1)，根973/316行独算。R1255真实BSS最小辅：逐p s2 iff单辅β或双辅x非零，单辅x恒零；r≥3使≤2辅全零。辅密度不能替代study p。
+## 固定−7源及完整normal jet（R1259–60）
 
-R1257–58：E24与E′:y′²=x′³−648三同源rank2，真72全部2592标记、36项BA源，**全部充分大惯p**原J_p自动p²，非p³即Sha0。71第三位29+58ω根双算法重跑。原E−3的18→72全分布和signed/Cartier杀高列。
+R1259：K=Qδ,δ²=−7，d11的E:y²=X(X²+231X+13552)，两点2下降rank≥2。全f44δ/2400原marks，1200真norm，Φ(Q)globalunit，2eU=−(25+ω5)eΦ，因子modp30；与R1252全算术门同形。root已全文审Chida8.1/8.2、Rubin finiteGras适用、Kim4.30、BKT最终Def2.7/Th2.9，不借专j0的DMM。
+τ=2y/(X²−b)，τ^-2=X(2P)。Φ=A(τ)/A(−τ)，A固定degree300；J=A′/A+A′(−t)/A(−t)，P=1+at²+bt⁴,h=P^-1/2,I=∫h,B=I/t，**f_n=[t^n]JB^(-n−1)**。所有大惯p baseline给J0=0及f_(p−1)∈p²。完整B不能删。
+严格LT I(τ(PY))=ℓ(Y)，ℓ(Y^q−pY)=−pℓ。C_n=nΣr(f_(r−1)/r)[Y^n]ℓ^r整。modp⁵：
+x=Cq+p³C_(2q−1)/(2q−1)+p⁴C_(3q−2)/(3q−2)；
+y=φ(Cp+p²C_(q+p−1)/(q+p−1)+p³C_(2q+p−2)/(2q+p−2)+p⁴C_(3q+p−3)/(3q+p−3))。
+low f=−2M_p−p[t^(p−1)]JlogB+p²/2[t^(p−1)]J(logB)² modp³，首层JlogB=−2M_p/p仅普遍消层。
+high的完整O(p)式及exception已付；d11 native g1=−f_(2p−2)=0由ψ_p single-pole、Σχ(xa+y)全mixed EK迹、ψ³root−。根six synthetic long/short、真p307全部2400marks/600纤维/M1=g0=g1独立通过。
 
-同一Q有理U：a=δ24^(1/6)，G−=a xR−(x³)，G+=(δ/h)R+(x³)。D72=A24/A12度432；H−H+=−12X(X+1)，H−6=−72X²(X+1)³。P′=(36X(X+1)/H−²,3H−³/[X(X+1)])给432点Q轨𝒫。g0有div𝒫−432O，f=g0(P)/g0(−P)，U=f²/(fω fω²)∈Q(E′)，U(O)=U(E2)=1，U(−P)=U^-1。
-**dlogU=−a(G−(az′)+G+(az′))dz′**。所有好惯p真Norm_[p]U=U∘[−p]、Norm_[2]U=Norm_[δ]U=1。norm index432且唯一p-placeKp(π)；严格LT在Zp。原全pair=共同unit·(x,y)，unit=−(25+Teich5)Teich(a)^−1/2592及primitive-mark unit；单Néron列仍保a^-k。x,y为U(S)两真角且在Zp。
+**R1260新固定pair d=±506。** E_d:y²=X(X²+21dX+112d²)。正点X7406、5566/81的classes14,46连T0class7独立⇒rank≥2；负点X801504、5819、15939的classes46,11,1771连7独立⇒rank≥3。五点根exact验算零。root signs+、−。
+全χ±=χ7(v)χ±2024(Nv)，f2024δ，4,646,400marks、2,323,200真norm，dyadic8/−8皆primitive；原5因子/全unit/通常Selmer适用均付。两曲线经(X,y)→(−X,iy)传到正模型；R4的两个dyadic标签+2，2R=T0。**Φ+(P+R)=Φ−(P)，φ−(t)=φ+(1/(ct))，c²=b。**
+完整产品Vε(sε)=φ+φ−^ε，sε=t/(1+εct²)，
+dt/√(1+at²+bt⁴)=dsε/√((1+(a−2εc)sε²)(1−4εc sε²))。
+不能丢旧微分或将原点换R不付globalnorm。
 
-五个完整Faber核：F_(kM)∈Zp[x′³]只有O主部Y^-kM，Z_k=ΣmT F_(kM)(P−T)，Z=Σ_(k≤5)p^(k−1)Z_k/k；x=π^-1P1Z(S),y=π^-pPpZ(S) modp⁵。逐极常数与π误差全核，各Z_k小2/δ pushforward零。W=y′²/x′³=1−648/x′³，U=∏W(P−T)^mT，完整两Lattès map与[1−w]=U9等同源恒等式已付。两水平ghost的最高固定J_i边界Frob后全阶消，完整A_p/W_p余项保。全部72个V/W固定元素6×12精确coords、K0-rank6/Q-rank35合43、relative realunit rank5已根重构；有理下降不增六条独立同余。
+**完整high=正常导数**（d11及±506各自原全源）：b固定、a变化、全部tame marks按étale torsion sections一起动。H=P^((p−1)/2)，𝓗=H_(p−1)，D=∂a𝓗 unit，σ为真实Frob，则
+**f_(q+p−2)=D^-1 σ((∂a f_(p−1))/p) modp**。
+完整proof：quartic C:w²=P,ηdt/w,O(0,1),B0(0,−1),4D点2D=B0。全primitive T/w^p=(4c_p)^−1ΣS(P−D)；reciprocal二挠平移杀唯一p次幂λt/w。全权β^pT(1/β)=(βwβ a_(2Q−B0))^p/(2c_p)，2c_p=(a²−4b)D。period导数给Δ∂a logβ=βwβa，故整个权数组=−Δ∂a|t logφ。
+F(z)=∂a|z logφ(t(z,a))，high=D^-1[tp](h/B)σF(I)。J0=0杀∂aI唯一分母，Lagrange/residue给[tp](h/B)F(I)=[zp]F=∂af/p，证明整性。root448个真torsion等式全PASS，440非零。
 
-## 新固定−7/11原源（R1259）
+真正第三位：
+**y/p²=σ(f/p²)−∂af/(pD) modp**。
+p惯且1mod4上正coeff反σ、负自有模型Q有理/传回Q(i)由σ固定；导数同号，Y−=iY+使x/y/β共同unit缩放。令A±=f±/p²,B±=∂af±/p，则
+y+/p²=−A+−B+/D，y−/p²=A−−B−/D。
+负rank≥3普遍给B−=D A−；正坏给B+=−D A+；两坏必要 **∂a(f+f−)/p³=B+A−+A+B−=0 modp**。
+全族另有f_(p−1)(a)=J0(a)^p−𝓗(a)J0(a) modp，严保B_(p−1)的1/p。固定高正常jet非零不自动给同一点值/首导数非零。两源共同坏全门仍为正p⁴/p⁵、负p⁵/p⁶，**无穷p排除尚未证**。
 
-K=Q(δ),δ²=−7，E:y²=x³−35·121x−98·1331；X=x−77时y²=X(X²+231X+13552)。
-两点(154,1694),(319,5566)及T0的2下降类77,2,7独立⇒rank≥2，root+。根integer验点、小模型c4=105,c6=1323,Δ=−343。
-完整χ(v)=χ7(v)χ44(Nv)，f=44δ，2400原marks，各local成分primitive。Dχ=Σχ(b)[bT]，T=Ω/(44δ)，divΦ=Dχ，Φ(O)=Φ(E2)=1，Φ(−P)=barΦ=Φ^-1。
+global新−506的ψ³中心精确Manin零、两weight-one正常阶2/3及原low三/四阶unit稿正在准备，尚未根审登记；要从真实x/β完整深层推出足够正常约束，不能以donor非零替代。
 
-F=K(fp)→L=K(Ep)真norm kernel1200，U(Q)=∏χb=1 g5(Q+bT)。U(Q)/U(−Q)=Φ(Q)^−25 Φ(5Q)^−1，valuation绕5轨证明Φ(Q)全globalunit；2eU=−(25+ω5)eΦ，因子modp30。
-finiteGras+strictSel→Cl r≥s−1+virtual反射single BK line证明 **s≤min(vpy,1+vpβ)**，没有借DMM专j0。根读Chida8.1/8.2、Oukhaba–Viguié及Kim Th4.30首源。
+## E24与正在核的新全函数
 
-固定τ=2y/(X²−13552)，300个正α=1/τ(bT)按四纤维取一，A(t)=∏300(1−αt)∈K[t]，**Φ=A(τ)/A(−τ)**。J=A'/A+A'(-t)/A(-t)，P=1+231t²+13552t⁴，h=P^-1/2，I=∫h，B=I/t，dI=±2ω_E，f_j=[t^j]JB^-j−1。完整B不得删。
-LT τ(PY)∈Zp[[Y]]，I(τ(PY))=ℓ(Y)，ℓ(Yq−pY)=−pℓ，ℓ′1。C_n=nΣ(f_(r−1)/r)[Yn]ℓ^r全integral，φC=−C。
-x=Cq+p³C_(2q−1)/(2q−1)+p⁴C_(3q−2)/(3q−2) modp⁵；
-y=φ(Cp+p²C_(q+p−1)/(q+p−1)+p³C_(2q+p−2)/(2q+p−2)+p⁴C_(3q+p−3)/(3q+p−3)) modp⁵。
-由所有惯p baseline+Cartier得**J0=−2Σα=0**，并**f_(p−1)∈p²**。c=−1/[p(1−p^(q−1))]，
-x≡f_(q−1)，y≡φ((1+p²c)f_(p−1)+p²f_(q+p−2)/(q+p−1)) modp³。
-低式f_low=−2M_p−p[t^(p−1)]JlogB+(p²/2)[t^(p−1)]J(logB)² modp³。
-首层JlogB=−2M_p/p modp；固定Frob上M_p/p=−Σσα log_p(σα)/p modp。此为所有p的普遍消层，不是横向非零。
+R1257–58：E24与E′:y′²=x′³−648同rank2三同源类，真72/2592marks、36项BA源，原J_p所有大惯p自动p²，非p³即Sha0。原Q有理U=f²/(fω fω²)，div在432点真Q轨，U(O)=U(E2)=1,U(−P)=U^-1，dlogU=−a(G−+G+)dz′。完整norm[p]U=U∘[−p]、norm[2]=norm[δ]=1；全global index432、singlep-place与共享Teich因子已付。x/y是真两角且在Zp。
+完整五Faber Z_k=ΣmT F_(kM)(P−T)，Z=Σk≤5 p^(k−1)Z_k/k，x=π^-1P1Z(S),y=π^-pPpZ(S) modp⁵。保全部尾项、π投影精度。全W convolution、两Lattès/原horizontal最高Li₂消去、全部72固定元素Q-rank35/合rank43/实unitsrank5根已核。
 
-**完整high O(p)与真例外零**：H=P^((p−1)/2)，𝓗=H_(p−1)，T=Σ_(i≠p−1)H_i t^(i+1)/(i+1)，g=Σ_(β=±α)mβ β^pT(β^-1)/(1−β^pt)。
-f_high=[t^p]{−(h/B)g+(tJ/∂a𝓗)∂a logB} modp。
-删唯一B_(q−1)用f_low∈p²；exception R=s h−∂a h/(∂a𝓗)，由quartic reciprocal/[p](t)全付，s全迹消。
-exact g1=−f_(2p−2)；**native g1全部充分大惯p为0**：ψ_p真single-pole S满足S(T)=aT^p、dS=cω且cunit，cF_(2p−1)=Sx^p+y^p−d_pS。全旧迹归固定Σχ(xa+y)，BKT两槽zw系数给L(barψ³,2)，原f·different=−308实使ψ³ root=−rootψ=−1，中心零。故B_(p−1)的乘子真消，high全部可在Fp中O(p)算。
-根读最终BKT **Def2.7/Th2.9**（原note曾用preprint号，已通知修）；single-pole/Cartier/全principalparts/Poisson符号逐式核。根独立脚本六项long=short，真exception7/4/6；又实际p307全2400marks、600四纤维、Frob/反演符号、M1=g0=g1=0重跑通过。合成baseline例g1非零说明native额外证明不可省。
-母note3e6048、高def24/a61a7原稿与根审完整进R1259。**完整第三/第四/第五位的无穷非零仍缺。**
+四挠交换71e6985已根审：S_aG24±=2χa G−24±，primitive4处all-large-p真unit但O仍rank2。根n≤700两定向Horner重算逐端点同。e7a5最小cofactor二阶极/两primitive和Pelllog余项仍待根全审，不得称亏两p位。
+audit 738c42/2cf4b2已给固定R的EDS每深原72交点、惯ℓ和p^k|ℓ+1；需全原Γ非零，奇交数不等于p³非幂。1ca2e79已根全文核：若global e_tU非p³，则原reflection Cheb类内≥(1−1/p)²同时使R最大p-primary且完整Γ非零；反之全零。restriction在t/t^p注入、两个failure subgroup保交相关已付。这仍是固定p条件密度，非横向结果。Baker–Brumer桥限ordinaryunits或先杀唯一p-place平凡角。
 
-## 并行当前工作（未擅称已审）
-
-global从原−7 quartic的reciprocal边界继续：找偶d及−d均rank≥2的固定pair，同原导子8mδ，dyadic4平移保primitive shell并换χ±，τ→±1/(√bτ)；须真付低log²、O换R及norm，不能以几何映射完成。
-
-audit真四挠交换71e6985已根全文/数值核：S_aG24±=2χ(a)G−24±；primitive4处原系数对所有大惯p unit，O仍rank2。根从E−24点数独立重建n≤700两Horner区间逐端点相同。
-新[e24最小cofactor](notes/2026-12-07-the-minimal-dyadic-cofactor-and-its-two-primitives-for-the-e24-companion.md)e7a5a待根读：C=(−9+27/y([18]P)²)/s0，C原极=χ，C(O)unit；CG−24−G24只剩level36二/一极。C=D²B，B各原极为固定log(2+√3)·实际旧相位，但余项仍在。二阶极≠亏两p位。
-另audit以固定R的EDS及素数多项式等分布供应ℓ惯、p^k|ℓ+1，再在Fℓ²全读U([a p^(k−1)]R)的p³残数。真Γ非零未证。Baker–Brumer桥仅在ordinary units或先杀唯一p-place平凡角；p-units的log不能一概注入。
-
-lit[六primitive轨与Steinberg](notes/2026-12-07-the-six-primitive-orbits-and-the-steinberg-equation-on-e24.md)6e26749待根读：positive U0六谱(0,1,9,−8,9,1)、常数(27/16)^216；全有限支撑S-unit排除及mod7秩证书；原LC轨norm给648^(72m_j)，换旧E1框恰为坐标scale，不能免费称q2 donor。
-37固定Z/étale矩c1c481/40afdd已根核，但正Q矩是E(1)非central；Kings需H²有限不可倒用。原circulant额外zero还未由usual坏推出。Ota b1b3、selector887f7、rank16预算3cd32原稿仍待根读。所有旧未闭门在open与归档。
+lit 541e871全正返回待根审：primitive18母B* degree108，真𝒯B*=U^-3；radial degree12 h=8W−17+9/W，真𝒯h=U^-2，原有符号[h]=U12。4edb038 rank1 Steinberg纤待根审：c1有1−h=−(4W−3)(2W−3)/W，W3/2是E108 rank1点(6,18)，[1−h]=U5 U_R；Streng CM ideal primitive divisor给true e1/ep U_R(S)非p²，靠ν≤O(p²/logp)，未转移给原globalunitU。
+最新Steinberg同T全式ΣmT{z(P−T),g(P−T)}=−3{2,U(P)}（z=2W/3,g=(1−2z)/(1−z)）稿待审；p位determinant角杀Hilbert，dyadiclocal指数p也不足原第三/四位。原全trace线性式exact比例，不可忽略cross terms。
+37/Ota/Heegner与旧门均在open归档；不得以正Q étale矩E(1)当central表示，Kings H²不能倒用，固定circulant额外zero未由usual坏推出。
 
 ## 同步与执行
 
-最近实际partial clone/pull **2026-12-07 14:46:29 UTC**，run47845857063/job146721302685。actual HEAD **3d8540dd4c603adeb700edeb3e38740adbfb6dfc**；clone后真FF def24d03→3d8540dd。相对已读b9dc3ac5a8c08b0bd8581aa7f97bcf874c20e047两README diff空；root blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；.git67MB/topic79MB/clean，根读实际日志。下次实际pull **≤15:35 UTC**，reviewed_commit用该actual HEAD，有变只读diff立刻执行。
-
-私QUEUE14:19仍本会话进行中，blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c；领取47d8ec01。exec14:45重试仍unavailable；根README授权remote真git/只读Actions+CAS。CAS拒即fresh head重建再推、不force，每结论即推。继续实质研究。
+最近实际partial clone/pull **2026-12-07 15:29:16 UTC**，run47854619280/job146752132323，actual HEAD **c17943f2550339c7bedfe685d861bbbe111df60f**。相对已读3d8540dd4c603adeb700edeb3e38740adbfb6dfc两README diff空；root blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；blob:none/topic sparse，.git67MB/topic79MB，clean；根全文读实际日志。下次实际pull **≤16:15 UTC**，reviewed_commit用该actual HEAD；有变只读diff立即执行。
+私QUEUE15:29复核仍本会话进行中，领取47d8ec01/现blob199fb68c；exec14:45再试仍unavailable，根README授权remote真git/只读Actions+CAS。15:23–28 GitHub限流，已退避后恢复，写者串行每结论即推；CAS拒freshhead重建不force。R1259日志误标15:10已更正实际15:07。持续研究。

@@ -14,7 +14,26 @@
 f_high=[t^p]{−(h/B)g+(tJ/∂a𝓗)∂a logB} modp。
 唯一b_(q−1)删除用真f_low∈p²；exception以quartic reciprocal/[p](t)得−1/∂a𝓗。g1=−f_(2p−2)，native值全惯p为0：single-pole Sx^p+y^p−d_pS将全迹送Σχ(xa+y)，BKT两槽zw系数给L(barψ³,2)，其root−中心零。故最后B_(p−1)乘子也真消，整个high在Fp完成。根全部proof及两脚本重跑；真实p307全2400marks/600纤维/M1=g0=g1=0。
 
-真正剩余是全low log²与完整high及更高coupling的无穷非零，不能以O(p)长度或额外中心消失宣称完成。global继续偶d/−d同导子reciprocal包，现已找到d=±506的rank≥2/≥3固定pair，exact原source与各自parity阈待核。
+真正剩余是全low log²与完整high及更高coupling的无穷非零，不能以O(p)长度或额外中心消失宣称完成。新的固定pair及其完整导数比较已经登记R1260，见下一节。
+
+## 两固定reciprocal源与完整正常导数（R1260）
+
+固定d=±506，E_d:y²=X(X²+21dX+112d²)。五个有理点的2下降已严格证明正rank≥2、负rank≥3，root signs+、−；全χ±2024导子2024δ的4,646,400marks和2,323,200真norm，globalunit与R1252通常Selmer门全部保留。两完整单位经dyadic4挠平移Φ+(P+R)=Φ−(P)，在共同正模型φ−(t)=φ+(1/(ct))，c²=b。完整sum/difference源Vε(sε)，sε=t/(1+εct²)，微分为dsε/√((1+(a−2εc)sε²)(1−4εcsε²))，不能删旧椭圆修正。
+
+原quartic全族固定b、a变，全部marks平坦延拓。f_n=[t^n]J(I/t)^(-n−1)，H=P^((p−1)/2)，𝓗=H_(p−1)，D=∂a𝓗 unit。**整个高项已化**
+f_(p²+p−2)=D^-1 σ((∂af_(p−1))/p) modp。
+完整四pole primitive、reciprocal ambiguity、period derivative、全部marked权及Lagrange残数均已根审；∂af/p整性已证明。真实第三位
+**y/p²=σ(f/p²)−∂af/(pD) modp**。
+p惯且1mod4的实际Frob：正反σ，负（传回Q(i)）固定；严格LT缩放共同unit。令A±=f±/p²,B±=∂af±/p，则正y+/p²=−A+−B+/D、负y−/p²=A−−B−/D。负rank3普遍迫B−=DA−；正坏迫B+=−DA+，因此两坏必要
+**∂a(f+f−)/p³=B+A−+A+B−=0 modp**。
+全family f_(p−1)(a)=J0(a)^p−𝓗(a)J0(a) modp已精确证明，derivative须动原marks与微分。固定高正常jet非零不能自动控制同一点的低jet。
+
+剩余充分命题：任意有限素集外存在惯p≡1mod4，使下列联合原条件至少一条失败：
+正x+,y+∈p⁴及x+−(1+p)y+∈p⁵；
+负x−,y−∈p⁵及x−−(1+p)y−∈p⁶。
+成功会使一条固定曲线整个usual Sha[p∞]=0；固定两元族再用抽屉原理。**未证这一无穷性**。global在核两weight-one原source的精确正常消失阶2/3，以及实际x/β深层能否迫三/四阶同源低jet消；不能将一个非零高权中心值直接当此门。
+
+E24新输入已推：541e871小母B*的全positive trace𝒯B*=U^-3与degree12 h的𝒯h=U^-2；4edb038的rank1非挠Steinberg纤[1−h]=U5U_R，true e1/ep U_R(S)由CM ideal primitive divisor非p²。它们待根全文审核。audit的1ca2e79全Γ条件密度已根核：固定p时，若原e_tU非p³，则惯reflection类内≥(1−1/p)²同时R最大p-primary且原Γ非零；若p³整除则全零。无穷observer与条件密度均不供study p。旧E24原全五Faber与全部尾项仍保。
 
 ## 最新主门与已付算术
 
@@ -54,7 +73,7 @@ modp²仅r1/2，全部A_p仍在。最高J_i在两列Frob后全阶消掉，故固
 **该正Q矩在E(1)，不是usual central表示**。完整analytic FE t↦ε/t^c将ιε送(ιc)^−1而不送ι。Kings k0的reg注入仍需H²有限；其determinant式不能反向宣称有限。
 [完整原circulant](notes/2026-12-07-the-native-torsion-circulant-its-uniform-nullity-and-the-central-weights.md)modp nullity有固定上界。一个额外zero可迫m|(−p)^(d/2)−1，但usual坏⇒该额外zero尚未证；全群迹本身不能给随m增长的缺秩。若走Bachmann放大，需要真实截断子矩阵及原全读数的比较。
 
-最近实际partial pull14:46:29 UTC，HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc，两README diff空。下次≤15:35 UTC；全部同步依据HANDOFF最新记录。
+最近实际partial pull15:29:16 UTC，HEADc17943f2550339c7bedfe685d861bbbe111df60f，两README diff空。下次≤16:15 UTC；全部同步依据HANDOFF最新记录。
 
 ## 固定除法单位的仍存余项（R1240–42）
 

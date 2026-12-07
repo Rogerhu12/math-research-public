@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1260（已证明）**：[两条固定reciprocal CM源与原局部第三位的完整正常导数](results/R1260-two-fixed-reciprocal-cm-units-and-the-entire-normal-local-digit.md)。d=±506的五有理点严格给rank≥2/≥3；全2024δ/4646400marks、原norm与通常Selmer门，dyadic4平移精确互换φ±，保全部微分。完整high f_(p²+p−2)=D^-1σ(∂af_(p−1)/p)，由四pole primitive、period derivative及全marked残数证明。原y/p²=σ(f/p²)−∂af/(pD)；正确两Frob号给联合必要∂a(f+f−)/p³=0 modp。全family f_(p−1)=J0^p−𝓗J0 modp也已付。根五点exact、448项真torsion等式独立通过。无穷p的原联合p⁴/p⁵与p⁵/p⁶条件排除仍未证。
+
 - **R1259（固定−7/11二次CM原单位、完整p⁵门和全high O(p)）**：[全文](results/R1259-a-fixed-rank-two-quadratic-cm-unit-and-its-complete-local-gate.md)。两点2下降rank≥2；真f=44δ全部2400 marks/1200 norm、Φ=A(τ)/A(−τ)固定degree300；finiteGras/strictSel反射给s≤min(vpy,1+vpβ)，七项local坐标保全。所有大惯p baseline Σα0、f_low∈p²；完整high保exception降O(p)。native g1=−f_(2p−2)由固定L(barψ³,2)的负root全消，去最后dividedHasse；根读BKT最终2.7/2.9并独立复算p307全部2400原marks。完整第三/四/五位无穷非零仍开。
 
 - **R1258（已证明）**：[同一Q有理E24单位、全部惯素的完整双轴及耦合第五位](results/R1258-one-rational-e24-distribution-and-all-inert-coupled-digits.md)。原两72角色精确下降到rank2三同源E−648的同一U∈Q(E)，真norm[p]、norm2/δ与有限指数432均付；所有大惯p同共享Teich单位接R1252的s≤min(vpy,vpβ+1)。完整五个严格Faber函数保x,y modp⁵及坏必要x,y∈p⁴/coupling∈p⁵，逐极整性、constant和除π精度已核。U又是W=y²/x³的全原divisor卷积，两Lattès及五个全乘积恒等式精确。双horizontal最高Li₂全阶消，留下完整A_p/W_p纠正。两谱全部72个固定元素的6×12精确表根独立重构通过，12个relative norm为ordinary units且71矩rank5；多嵌入不增加原有理同余。仍须证明原完整门在无穷不同p成功。

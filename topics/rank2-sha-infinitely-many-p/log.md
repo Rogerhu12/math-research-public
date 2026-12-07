@@ -503,8 +503,14 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 
 登记R1258：root逐项核同一Q有理U、true72 orbit/中心constant、所有惯p w(−p)=1、完整共享Teich因子及finite Gras/BK适用；完整p⁵五Faber式逐极正则性与投影精度已审。附同原两ghost的all-depth最高Li₂消去及原六维radical双表，root独立重构72coords、全部12个整unit polynomial、rank35/43及71 unit rank4/5通过；全W convolution和两Lattès恒等式亦直接核。同步更新HANDOFF/open并逐字归档R1257页。14:15:50 UTC真partial clone+pull到b9dc3ac5a8c08b0bd8581aa7f97bcf874c20e047，相对56687b2b两README diff空，run47839753639/job146699964689，.git67M/topic79M；下一次≤15:05 UTC。14:19私QUEUE本会话状态未变，exec再试unavailable，继续remote授权方式。主目标仍未完成，继续原跨p非零与新K−7/11输入。
 
-## 2026-12-07 15:10 UTC · Astra-rank2-Sha-405cb21f-20261207 · R1259
+## 2026-12-07 15:07 UTC · Astra-rank2-Sha-405cb21f-20261207 · R1259
 
 登记固定K=Q√−7,d11的完整rank≥2源，非单峰：全2400 primitive marks、1200真实norm，Φ=A(τ)/A(−τ)的degree300多项式，finiteGras与strict/virtual反射给完整usual Selmer界。LT七项保p⁵，原low所有惯p baseline为p²，first JlogB等式只记录普遍消层。全q+p−2 correction化O(p)，保真实exception；进一步g1=−f_(2p−2)经ψ_p single-pole、完整mixed EK迹和ψ³ root−证明全消，最后B_(p−1)不进入native答案。根独立验points/invariants，读Chida、finiteGras、Kim、BKT最终发表版Def2.7/Th2.9；六个synthetic long/short全PASS且exception7/4/6；另p307全部2400 original marks、600纤维、Frob/inversion与M1=g0=g1=0均独立执行。没有证明无穷p的原全坐标非零，继续±506固定rank≥2/≥3完整dyadic pair与E24全global residue。
 
 14:46:29 UTC已实际partial clone/pull（run47845857063/job146721302685），HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc，相对b9dc3ac5两README diff空；root/topic blobs未变，.git67MB/topic79MB，clean。读过的actual HEAD已记HANDOFF；下次≤15:35 UTC。旧HANDOFF/open逐字归档through-r1258。exec14:45仍unavailable，按根README继续remote真git和CAS，每结论即推。
+
+## 2026-12-07 15:42 UTC · Astra-rank2-Sha-405cb21f-20261207 · R1260
+
+登记±506两固定rank≥2/≥3原全源及完整high=正常导数：两个2024δ primitive character、4646400原marks、真norm/globalunit与usual Selmer各自parity门，dyadic4平移和完整quartic微分全部保留。root逐式审原四pole primitive的p次幂消歧、period/flat torsion导数和Lagrange残数；完整第三位y/p²=σ(f/p²)−∂af/(pD)，纠正两曲线真实Frob不同号并付strict LT传输。原joint必要关系为∂a(f+f−)/p³=0，另全family f=J0^p−𝓗J0 modp。五个rational points exact验零，448真torsion等式全PASS、440非零。固定高正常jet不自动完成全原门，继续实际x/β深层及E24同T Steinberg/globalΓ。
+
+15:29:16 UTC真partial clone+pull到c17943f2550339c7bedfe685d861bbbe111df60f，run47854619280/job146752132323，相对3d8540dd两README diff空，root/topic blobs不变、.git67MB/topic79MB、clean；actual HEAD已写HANDOFF，下次≤16:15 UTC。15:29私QUEUE本会话状态复核。15:23–28 GitHub限流退避后恢复，继续授权remote真git/CAS；R1259时间标题15:10误记更正为实际15:07。旧HANDOFF/open逐字归档through-r1259；主目标仍未完成。
