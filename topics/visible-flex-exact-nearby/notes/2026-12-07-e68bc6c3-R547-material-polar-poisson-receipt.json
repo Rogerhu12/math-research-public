@@ -1,0 +1,27 @@
+{
+  "run": 47762091991,
+  "source": "46cd46e707dbe0b769e1699c9002d0316df11a0e",
+  "actualState": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "south": {
+    "side": 0,
+    "angularCells": 512,
+    "closedRadial": 660,
+    "rootMass": 1.5501160754331895,
+    "positiveLog": 0.0002997823116556796,
+    "naturalPoissonL2": 6.160097579119455,
+    "naturalMass": 9.613756281427085,
+    "cutoffEnergy": 1.9463751763183967,
+    "zeroTraceRawL2Lift": 0.0977006943923648
+  },
+  "north": {
+    "side": 1,
+    "angularCells": 512,
+    "closedRadial": 4005,
+    "rootMass": 0.4854690829100334,
+    "positiveLog": 0.32257144797947257,
+    "naturalPoissonL2": 9.51072802421716,
+    "naturalMass": 12.39337206935285,
+    "cutoffEnergy": 1.60881818533925,
+    "zeroTraceRawL2Lift": 0.060419735793315936
+  }
+}
