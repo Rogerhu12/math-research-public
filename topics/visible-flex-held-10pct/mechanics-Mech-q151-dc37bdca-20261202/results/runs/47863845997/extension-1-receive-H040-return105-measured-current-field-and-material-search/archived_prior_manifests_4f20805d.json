@@ -1,0 +1,8 @@
+{
+  "source_commit": "2aa13b3f9c0e0354c4fba3a616ec4c1494f16d87",
+  "retained_current_manifest": "results/runs/47863845997/extension-1-receive-H040-return105-measured-current-field-and-material-search/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2114,
+  "tracked_directory_before_bytes": 199940943,
+  "registry_sha256": "1b44930532b6d0ffcbe7b92b7228376c3126c81bbbe2f2cd88ecef36113fdf68"
+}
