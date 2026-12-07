@@ -1,4 +1,4 @@
-name: Integrate the complete meridian bank against polynomial traces
+name: Compare higher radial degrees on the complete signed frozen column
 on:
   push:
     paths: ['.github/workflows/exact-nearby-e68-meridian-moments.yml']
@@ -29,10 +29,23 @@ jobs:
           github-token: ${{ github.token }}
           pattern: material-eight-shard-*-47927124421
           path: ${{ runner.temp }}/banks
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47935367082
+          github-token: ${{ github.token }}
+          pattern: spline-border-*-47935367082
+          path: ${{ runner.temp }}/high
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47937527657
+          github-token: ${{ github.token }}
+          pattern: spline-*-border-*-47937527657
+          path: ${{ runner.temp }}/spline
       - env:
           GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '2'
         run: |
+          set -euo pipefail
           sync_rules() {
             git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
             date -u +%FT%T.%NZ
@@ -55,5 +68,17 @@ jobs:
             dir="material-eight-shard-$i-47927124421"
             (cd "$dir" && sha256sum -c hashes.txt)
             inputs+=(--bank "$dir/rows.bin")
+            high="$RUNNER_TEMP/high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then high="$RUNNER_TEMP/spline/spline-high-border-0-47937527657"; fi
+            low="$RUNNER_TEMP/spline/spline-low-border-$i-47937527657"
+            (cd "$high" && sha256sum -c hashes.txt && test -s summary.json)
+            (cd "$low" && sha256sum -c hashes.txt && test -s summary.json)
+            inputs+=(--high-border "$high/border.bin" --low-border "$low/border.bin")
           done
-          python "$RUNNER_TEMP/science/material_terminal_moments.py" --clock ritz-clock.json --head directional-head.json --reference ritz-coefficients.bin "${inputs[@]}" --model 4,.002,.018 --model 6,.002,.018 --model 6,.00125,.012
+          python "$RUNNER_TEMP/science/material_terminal_moments.py" --clock ritz-clock.json --head directional-head.json --reference ritz-coefficients.bin "${inputs[@]}" --save "$RUNNER_TEMP/terminals" --model 6,.00125,.012 --model 6,.000875,.012,graded --model 8,.00125,.012,graded
+          (cd "$RUNNER_TEMP/terminals" && sha256sum *.npy > hashes.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meridian-terminal-matrices-${{ github.run_id }}
+          path: ${{ runner.temp }}/terminals
+          retention-days: 1

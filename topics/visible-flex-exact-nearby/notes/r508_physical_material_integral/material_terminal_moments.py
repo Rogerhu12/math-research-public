@@ -13,8 +13,53 @@ from material_terminal_p import PolynomialMeridian
 from material_terminal_design import grid
 
 
+class Border:
+    def __init__(self,paths,first,last):
+        self.first=first;self.last=last;self.rows=[];self.maps=[];self.index=None
+        unique={}
+        for path in paths:
+            with open(path,'rb') as f:mm=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
+            self.maps.append(mm);k=len(self.maps)-1
+            expected=b'KWB00001' if first==0 else b'KWB09701'
+            if mm[:8]!=expected:raise ValueError('invalid border tape')
+            pos=8
+            while pos<len(mm):
+                l,r,e=struct.unpack_from('<3d',mm,pos);pos+=24;parts=[]
+                if not(l<r and np.isfinite(e) and e>=0) or l in unique:raise ValueError('overlap or invalid border')
+                for _ in range(4):
+                    n=struct.unpack_from('<H',mm,pos)[0];pos+=2
+                    if n>last-first:raise ValueError('invalid Fourier order in border tape')
+                    parts.append((pos,n));pos+=8*n
+                unique[l]=(l,r,e,k,parts)
+            if len(mm)!=pos:raise ValueError('incomplete border row')
+        self.rows=sorted(unique.values());self.starts=[r[0] for r in self.rows]
+        if not self.rows or any(a[1]!=b[0] for a,b in zip(self.rows,self.rows[1:])):raise ValueError('gap in border tape')
+
+    def data(self,j):
+        if j!=self.index:
+            l,r,e,k,parts=self.rows[j]
+            self.center=np.zeros((4,self.last-self.first))
+            for i,(p,n) in enumerate(parts):self.center[i,:n]=np.frombuffer(self.maps[k],'<f8',count=n,offset=p)
+            self.index=j
+        return self.center
+
+    def moments(self,l,r,p,x,w):
+        # Field/border centers are independent tapes, so their time moments
+        # can be integrated independently even when the knots interlace.
+        out=np.zeros((2*p+1,self.last-self.first));j=bisect.bisect_right(self.starts,l)-1;lo=l
+        while lo<r:
+            a,b,*_=self.rows[j];hi=min(r,b)
+            if hi<=lo:raise ValueError('invalid border edge')
+            t=((lo-l)+(hi-r))/(r-l)+(hi-lo)/(r-l)*x
+            z=((lo-a)+(hi-b))/(b-a)+(hi-lo)/(b-a)*x
+            q=legvander(t,2*p).T*(w*(hi-lo)/(2*(r-l)))
+            out+=(q@np.column_stack((np.ones(len(x)),z,z*z,z*z*z)))@self.data(j)
+            lo=hi;j+=1
+        return out
+
+
 class Bank:
-    def __init__(self, paths, clock, head, reference=None):
+    def __init__(self, paths, clock, head, reference=None, low=None, high=None):
         self.clock=np.asarray(json.loads(Path(clock).read_text()))
         self.head=json.loads(Path(head).read_text())
         self.rows=[];self.maps=[]
@@ -38,6 +83,10 @@ class Bank:
         if any(a[0][1]!=b[0][0] for a,b in zip(self.rows,self.rows[1:])):raise ValueError('row gap')
         self.current=None
         self.ref=None
+        self.borders=[]
+        if low:self.borders.append(Border(low,0,97))
+        if high:self.borders.append(Border(high,97,355))
+        if any(v.rows[0][0]!=self.rows[0][0][0] or v.rows[-1][1]!=self.rows[-1][0][1] for v in self.borders):raise ValueError("incomplete border domain")
         if reference:
             import hashlib
             with open(reference,'rb') as f:
@@ -89,9 +138,13 @@ class Bank:
             left=right
             if right==v[1]:i+=1
             if right==c[1]:k+=1
+        for v in self.borders:acc[:,7,v.first:v.last]=v.moments(l,r,p,q,w)
         return acc*(2*np.arange(2*p+1)+1)[:,None,None]
 
     def border_error(self):
+        if len(self.borders)==2:
+            ez=[sum((r-l)*e**2 for l,r,e,_,_ in b.rows)/(1+9*b.first**2) for b in self.borders]
+            return [np.sqrt(v)*(1+1e-8) for v in ez+[sum(ez)]]
         if self.ref is None:return None
         low=0.;high=0.
         for c in self.clock:
@@ -130,20 +183,34 @@ class MomentMeridian(PolynomialMeridian):
         return super().element(stream,l,r)
 
 
+def graded_grid(bank,spacing,outer):
+    src=bank.head['grid'];mid=src[bank.head['anchor']]
+    knots=[src[0],4.48,4.64,4.670,mid,6.233,6.263,6.423,src[-1]]
+    steps=[outer,.003,.001,spacing,spacing,.001,.003,outer]
+    g=[np.linspace(l,r,1+int(np.ceil((r-l)/h))) for l,r,h in zip(knots,knots[1:],steps)]
+    return np.concatenate([x[:-1] for x in g[:3]]+[g[3]]),np.concatenate([x[:-1] for x in g[4:7]]+[g[7]])[::-1]
+
+
 if __name__=='__main__':
     a=argparse.ArgumentParser()
     a.add_argument('--clock',type=Path,required=True);a.add_argument('--head',type=Path,required=True)
     a.add_argument('--bank',type=Path,action='append',required=True);a.add_argument('--m',type=int,default=354)
-    a.add_argument('--reference',type=Path)
+    a.add_argument('--reference',type=Path);a.add_argument('--low-border',type=Path,action='append');a.add_argument('--high-border',type=Path,action='append')
+    a.add_argument('--save',type=Path)
     a.add_argument('--model',action='append',required=True)
-    z=a.parse_args();bank=Bank(z.bank,z.clock,z.head,z.reference)
+    z=a.parse_args();bank=Bank(z.bank,z.clock,z.head,z.reference,z.low_border,z.high_border)
     if bank.starts[0]!=bank.head['grid'][0] or bank.rows[-1][0][1]!=bank.head['grid'][-1]:raise ValueError('incomplete annulus')
     print(json.dumps(dict(rows=len(bank.rows),hybridBorderH1Dual=bank.border_error())),flush=True)
     previous=None
     for spec in z.model:
-        p,h,outer=spec.split(',');L,R=grid(bank,float(h),float(outer));m=MomentMeridian(z.m,int(p))
+        pieces=spec.split(',');p,h,outer=pieces[:3]
+        L,R=grid(bank,float(h),float(outer)) if len(pieces)==3 else graded_grid(bank,float(h),float(outer))
+        m=MomentMeridian(z.m,int(p))
         result=m.close(m.half(bank,L,False),m.half(bank,R,True));mat=m.terminal
-        row=dict(model=spec,m=z.m,minimum=result['minimum'],fieldMinimum=result['fieldMinimum'],lastFive=result['lastFive'])
+        if z.save:
+            z.save.mkdir(parents=True,exist_ok=True)
+            np.save(z.save/('terminal-'+spec+'.npy'),mat)
+        row=dict(active=result['active'],model=spec,m=z.m,minimum=result['minimum'],fieldMinimum=result['fieldMinimum'],lastFive=result['lastFive'])
         if previous is not None:
             v,_,w=svd(mat,check_finite=False);d=mat-previous
             row.update(difference=float(svdvals(d,check_finite=False)[0]),rightResidual=float(np.linalg.norm(d@w[-1].conj())),leftResidual=float(np.linalg.norm(v[:,-1].conj()@d)))

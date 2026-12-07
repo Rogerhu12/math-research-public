@@ -1,0 +1,36 @@
+{
+ "bankSha256": "1b48c1236239477c8ea1d624264756f8028c3af30054d023b9ee93960eb9e937",
+ "conesSha256": "6e8961e5e1e696cd41db1d77bdb2fceae46ec4dd34524d0340fd080bb647d1e9",
+ "directedPanels": [
+  {
+   "degree": 4,
+   "l": 4.9485,
+   "r": 4.9495,
+   "m": 354,
+   "left": 354,
+   "right": -1,
+   "frozenCenterResidual": 0.0037810037789955367,
+   "coefficientResidual": 3.7602900174633586e-09,
+   "zeroEndCoercivity": 0.42878280381061085,
+   "endpointEnergyExcess": 3.334093131790544e-05,
+   "comparisonExtensionH1": 53.992420096682295,
+   "lockedDerivativeLower": 0.42877778957487805,
+   "lockedEndpointEnergyExcess": 3.801793936952784e-05
+  },
+  {
+   "degree": 6,
+   "l": 4.9485,
+   "r": 4.9495,
+   "m": 354,
+   "left": 354,
+   "right": -1,
+   "frozenCenterResidual": 9.993754556158191e-06,
+   "coefficientResidual": 3.760130090473389e-09,
+   "zeroEndCoercivity": 0.42878280381061085,
+   "endpointEnergyExcess": 2.331023982622324e-10,
+   "comparisonExtensionH1": 53.748127317502075,
+   "lockedDerivativeLower": 0.42877778957487805,
+   "lockedEndpointEnergyExcess": 1.641628138216118e-07
+  }
+ ]
+}
