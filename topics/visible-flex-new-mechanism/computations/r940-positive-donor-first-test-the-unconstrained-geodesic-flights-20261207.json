@@ -1,0 +1,11 @@
+{
+  "source": "6e4fd02a295697a2a598b246988251131242b3f1",
+  "workflow": "b6a99115c4d46d90954d13a5fa278dfa1566e146",
+  "positive_only": true,
+  "pass_donor_before_receiver": true,
+  "amplitude": "eight world labels modulo O3",
+  "test_flights": "two arbitrary unit-speed geodesics required by completeness, common initial radius computed separately for either outward orientation",
+  "radial_inputs": 256,
+  "half_widths": "105 arclength-uniform-P cuts per new profile",
+  "old_failed_parameter_pairs_included": false
+}
