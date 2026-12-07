@@ -158,9 +158,9 @@ def cannot(a,b,tag):
     return 0
 
 @njit
-def query(a,src,tar,err,trees,ids,tag,nrad):
+def query(a,src,tar,err,trees,ids,tag,nrad,i0=0,i1=257):
     counts=np.zeros(6,np.int64);bad=np.zeros((48,2),np.int64);nbad=0
-    for i in range(257*nrad):
+    for i in range(i0*nrad,i1*nrad):
         stack=np.empty(96,np.int64);stack[0]=0;sp=1
         rr=err[i]+(2*R if tag else 0)
         while sp:
