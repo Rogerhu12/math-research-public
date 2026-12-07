@@ -1,0 +1,8 @@
+{
+  "source_commit": "39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40",
+  "retained_current_manifest": "results/runs/47937256271/extension-1-receive-four-original-438-held-field-json-members/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199980718,
+  "registry_sha256": "840f4b3286c2a658677062fe46633a6e289f6ad0cb1c71963d1538aa79a4d9dd"
+}
