@@ -1,0 +1,15 @@
+{
+  "lambda0": "261125/262144",
+  "S": "98/25",
+  "h": ".32",
+  "outside_obstacle_radius": "1.997",
+  "outer_parallel": ".998",
+  "physical_radius_strict": ".98885",
+  "precision": "140 bits, all raw core joins",
+  "new_reference": true,
+  "finite_graphs": [
+    384,
+    648
+  ],
+  "script_blob": "eafcc920ee53936cecafcb9347007d2e8cd563bd"
+}
