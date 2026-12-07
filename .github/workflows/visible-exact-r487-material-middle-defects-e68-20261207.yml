@@ -1,0 +1,76 @@
+name: Visible exact physical material Hamilton defects at order ten
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-material-middle-defects-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r487-material-middle-defects-e68-20261207
+  cancel-in-progress: false
+jobs:
+  scalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Evaluate complete angular Hamilton defects for two continuous trial resolutions
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        shell: bash
+        run: |
+          set -euo pipefail
+          notes=topics/visible-flex-exact-nearby/notes
+          source_dir="$notes/r508_physical_material_integral"
+          output_dir="$RUNNER_TEMP/material-dual"
+          mkdir -p "$output_dir"/{input,clock,results}
+          gh run download 47685692130 --name r487-final-27cddce-86e3bde-47685692130 --dir "$output_dir/input" --repo "$GITHUB_REPOSITORY"
+          gh run download 47712306600 --name r487-actual-material-sections-47712306600 --dir "$output_dir/clock" --repo "$GITHUB_REPOSITORY"
+          node --max-old-space-size=4500 "$source_dir/physical-time-input.mjs" "$output_dir/input/physical-input.v8" "$output_dir/input" --jets-only
+          node "$source_dir/directional_clock.mjs" "$output_dir/input/meta.json" "$output_dir/input/metric6.json" 6
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          check_stamp=$(date +%s)
+          for pair in '768 244' '1280 404'; do
+            read -r angles cap <<< "$pair"
+            python "$source_dir/material_dual_design.py" "$output_dir/input" "$notes" "$output_dir/input/metric6.json" "$output_dir/results/defects-$cap.json" --sections "$output_dir/clock" --order 10 --angles "$angles" --cut "$cap" --every 1 &
+            calc_pid=$!
+            while kill -0 "$calc_pid" 2>/dev/null; do
+              if (( $(date +%s) - check_stamp > 2400 )); then
+                git pull --rebase --no-stat origin main
+                test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+                test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+                check_stamp=$(date +%s)
+              fi
+              sleep 15
+            done
+            wait "$calc_pid"
+          done
+      - name: Retain the two short numerical observations
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: material-dual-wave-defects-${{ github.run_id }}
+          path: ${{ runner.temp }}/material-dual/results/*.json
+          retention-days: 2
