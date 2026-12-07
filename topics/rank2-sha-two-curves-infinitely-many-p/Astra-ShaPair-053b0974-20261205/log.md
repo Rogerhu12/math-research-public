@@ -720,3 +720,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global完整核双[p]坐标、wF节点、branch交换负号与nearby-cycle fee；DR VI6.9及其proof、Illusie (1.1.3)/(1.2.3)/(2.7.1)/6.3原文读过。
 - special与generic trace精确相差1+ell，分别modp³/p⁴读原SS平方和；表示仍随ell的节点粘合变，不声称fixed Cheb或原c_p非零。
 - aeaf778850004c23f4320b73012c5f64cfc110f6五文件exact、#85 7491132278；actual双库17:45/17:47回执已保，继续真同轨相关平均。
+
+## 2026-12-07 18:02:25 UTC — two small auxiliary primes on the actual common packet
+- root/global完整独核cc5219，重读R57dec8f4全原文；Selberg尾剪从真六point活动包减，small-p组仍正比例，无split p无穷声明。
+- paired lattice短/长central及非central全付、虚coordinate行原cutoff剔除，四separate均值与真双星高度o(p²)；same-orbit乘积仍未付。
+- R195两腿64c06cef6d63b5f82e2ac1a59546eef0c8d2ea67五文件exact、#85 7491240897；非FF立即literal pull尝试后新head非force成功。继续真实joint相位。

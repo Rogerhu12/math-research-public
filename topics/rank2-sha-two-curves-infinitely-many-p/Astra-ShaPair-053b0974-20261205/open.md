@@ -161,3 +161,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The moving correspondence removes ordinary points exactly
 
 [The eighth R195 supplement](results/R195-eighth-supplement-the-two-division-coordinates-on-the-semistable-hecke-correspondence.md) gives an exact trace on the actual two-legged level-$M\ell$ Kummer cover for every allowed auxiliary prime. Atkin–Lehner interchanges the two smooth components and leaves only the supersingular nodes in the fixed-point count. Nearby cycles add the exact factor $1+\ell$ when using the generic fibre. The node gluing records the individual Kummer values themselves; this is a representation varying with the auxiliary prime. The fixed-cover short-prime supply and the original common-index arithmetic remain unresolved.
+
+## Two small auxiliary primes: the missing correlated moment
+
+[The new R57 supplement](results/R57-supplement-two-small-auxiliary-primes-and-four-separate-mixed-moments.md) supplies two simultaneously small auxiliary primes on the same actual large-factor packet and proves four individual mixed-character means, with genuine double-star height $o(p^2)$. It does not yet give positive and negative nonvanishing in the same rational character orbit, so it does not establish non-torsion of that double-star or its original first coefficient. The next analytic calculation must retain the joint angular condition and the actual phases. Choosing unrelated nonzero directions from the separate means would not resolve this gap.
