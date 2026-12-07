@@ -174,3 +174,5 @@
 - [平柱纬角图不可消剪切](results/R940-a-latitudinal-angular-twist-on-a-true-flat-cylinder-has-an-unavoidable-metric-error.md) — 5628433e / d1ca6603；仅限受限纬角图，不能推全坐标no-go。
 - [新完整非恒强弧体的六个延迟图](notes/2026-12-07-six-delayed-charts-on-the-new-complete-nonconstant-carrier-still-have-large-metric-error.md) — 287b6e3f / 9ddf9f2a；全正度数图仍g9385，实际源/工件保存。
 - [恢复三步后新增十七个全物理对数更新](notes/2026-12-07-seventeen-unsaturated-log-metric-updates-preserve-finite-geometry-but-do-not-produce-a-common-metric.md) — 11368ed5 / 5c8490f4；有限全几何过，平均log下降但真实最大g增大；art16070901010。
+
+- [Both visible motion witnesses after changing the whole capsule, with an interval cover of both entire images](results/R940-the-entire-physically-fitted-capsule-and-all-uniform-coefficient-reductions-have-both-motion-witnesses-on-the-same-terminal-image.md)
