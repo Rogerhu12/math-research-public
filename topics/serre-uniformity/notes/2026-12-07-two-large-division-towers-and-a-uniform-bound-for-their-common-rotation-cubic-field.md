@@ -51,3 +51,25 @@ $$\sum_a B_2(\{a_1\})=\frac{(p^2-1)(r^2-1)}{6pr}\,(\delta-1/3).$$
 记 $B$ 为 $N_p$ 中线性 Cartan 的循环像，外生成元阶二，作用为 $x\mapsto x^p$。$B$ 的所有 $\ell\ge5$ 部均由原 $p$ 惯性给出（指数一或三），而 $T_r(E)$ 在 $p$ 惯性阶至多六，故无此部；整个二部也必由惯性给出，阶至多四。如果导群含三部，外元必在其三部非平凡，去掉 $B$ 中的素于三部分及三次幂，得到 $S_3$ 商。这在两端都杀中心，正是第二、三节已界定的同一真实旋转三商。
 
 若导群无三部而仍非平凡，则 $B$ 的二部阶四且外元反演；去掉三部后得 $D_8$ 商。这个商在 $r$ 侧也必须由其 Cartan 映到唯一循环四旋转群：像为指数至多二的循环群，在 $D_8$ 中只有该选择。因此 $p,r\equiv3\bmod4$，两端的整个标量群都在此商中消失，因为标量是各自 Cartan 中的 $(s+1)$ 次幂且 $4\mid s+1$。在 $p$ 端，该商的阶四旋转来自 $p$ 惯性；在 $r$ 端，$p$ 处的势好有限惯性至多阶六，射影后其中心对合 $[-1]$ 平凡，阶只可能为 $1,2,3$。矛盾。由此，绝对乘积界以外，所有有限共同商阿贝尔，证明完整塔的结论。
+## 5. 同一单位在每个原尖的对数高度
+
+上面的 $h(J)\ll\sqrt N$ 还可加强到 $h(J)\ll1+\log N$。这一步保留原来的颜色匹配，不假设 $p,r$ 可比。下文用复 Tate 参数 $q=e^{2\pi i\tau}$，$L=-\log|q|\ge\pi\sqrt3$。去掉共同 $12N$ 幂，在 Siegel 乘积中展开 $\log|1-z|=-\sum_{m\ge1}\Re(z^m)/m$。标记集在取负下不变，首坐标非零的两条串可只算正串，再乘二。
+
+两处首坐标都非零时固定斜率 $z_p,z_r$。用 CRT 得 $z\bmod N$，标记写成 $(x/N,zx/N)$ 且 $x$ 遍历全部模 $N$ 单位；颜色仅取决于斜率。令 $R_z=q^{m/N}\zeta_N^{mz}$。此斜率对正串第 $m$ 项的未除 $m$ 的和精确为
+$$\sum_{\substack{0\le x<N\\(x,N)=1}}\frac{R_z^x}{1-q^m}
+=\sum_{d\mid N}\frac{\mu(d)}{1-R_z^d}.$$
+以 $P(w)=(1-|w|^2)/|1-w|^2$ 为圆上的 Poisson 核。因 $\sum_{d\mid N}\mu(d)=0$，右方实部为 $\tfrac12\sum_{d\mid N}\mu(d)P(R_z^d)$。每个 $d\mid N$ 都有
+$$\sum_{z\bmod N}P(R_z^d)=N P\big(q^{md/(N,md)}\big)\le N\,\frac{1+e^{-L}}{1-e^{-L}}.$$
+求和只需实际匹配斜率；以核为正，逐项取上界可用全部斜率。故每个 $m$ 的实和绝对值 $\ll N$，与 $(m,N)$ 无关。当 $mL>N$ 时不用 Poisson 式，按每个斜率直接估正串，得 $\ll N e^{-mL/N}$。
+
+若只有 $p$ 处竖直，固定 $r$ 斜率后，首坐标为 $x/r$、次坐标为 $y/p+z_rx/r$，$x\in\mathbf F_r^\times,\ y\in\mathbf F_p^\times$ 分别全取。先求 $y$ 给实 Ramanujan 和 $c_p(m)$，$|c_p(m)|\le p$。对 $r$ 端的两个除数作同一 Poisson 求和，所得实部 $\ll pr$；当 $mL>N$ 则直接 $\ll pr e^{-mL/r}$。$r$ 竖直对称。两者竖直仍由第三节的 $\Phi_N(1)=1$ 支付首单位，尾从 $|q|$ 起。总尾以 $m\le N/L$ 上 $\sum1/m$、大 $m$ 上 $\sum e^{-mL/N}/m\ll1$ 给出绝对界 $O(N(1+\log^+(N/L)))$。与第三节至少常数倍 $N$ 的原 Bernoulli 系数比较即得 $L\ll1+\log^+(N/L)$，从而得到所称高度界。它对原积分点是有效的。这里使用了 [二素标记与固定二层情况下的 Poisson 求和](2026-12-07-the-poisson-kernel-on-the-original-two-p-graph-and-logarithmic-integral-height.md) 的实部恒等式。
+
+## 6. 同一原曲线的两条真正混合三商
+
+设 $M=\mathbf Q(\sqrt{-3})$，$H_2=\mathbf Q(E[2])$、$H_J=M(\sqrt[3]{J})$ 为相异的 $S_3$ 域，二次子域均为 $M$。对这一条 $E$，存在**至多一枚超过绝对常数的素数** $p$ 满足如下全部条件：其 Cartan 商为 $M$，其原旋转 $S_3$ 域 $H_{R,p}$ 是 $H_2H_J$ 内异于 $H_2,H_J$ 的两条线之一。这一推论同时包括 $3\parallel p+1$ 与 $9\mid p+1$。
+
+确实，由[两混合线整性](2026-12-07-integrality-for-the-two-genuinely-mixed-cubic-lines-in-the-original-six-division-field.md)及[同一原混合平面的两项算术分类](2026-12-07-only-two-residual-cubic-fields-on-the-original-mixed-six-division-plane.md)，有 $J=27UV$，整数 $U+V=16$；无序对 $\{U,V\}$ 由 $E$ 唯一决定。写 $L_x=M(\sqrt[3]x)$。两条混合线恰是 $L_U,L_V$。在 $3\parallel p+1$ 的第一、二行，余线为 $L_2$，而 $H_{R,p}$ 在 $p$ 分歧。第三行的一条线是 $L_p$。在 $9\mid p+1$ 的更深情形，$H_{R,p}$ 本身为 $L_p$，此时并未限制余线。
+
+两条固定线不能同时在 $2$ 未歧。否则 $v_2U,v_2V$ 都是三的倍数；由于 $U+V=16$，两者只能同时为 $0$ 或同时为 $3$。于是 $v_2J=0$ 或 $6$，$J$ 有一个 $\mathbf Q_2$ 中的立方根 $t_2$（每个奇二进单位都是立方）。前一项与 [R2029 原二处条件](../results/R2029-varying-cubic-twists-square-denominators-and-uniform-three-slot-exclusion.md) $t_2\equiv0,20\bmod32$ 不合；后一项 $v_2(t_2)=2$ 只容 $t_2\equiv20\bmod32$，给 $v_2(J-1728)=7$，而 $J-1728$ 属平方类 $-3$，其赋值必须为偶数。
+
+现在若 $p,r$ 两者都要求一条线分别为 $L_p,L_r$，这两个不同域都在 $2$ 未歧，与刚证相矛盾。若 $p$ 要求 $L_p$ 而 $r$ 要求余线 $L_2$ 及真旋转在 $r$ 分歧，则 $L_p\ne L_2$ 只能是另一条线，但它在 $r\ne3,p$ 也未歧。最后，两者若均以 $L_2$ 为余线，则它们的真 $H_R$ 必为同一条另一侧线。本文主定理给 $pr\le C$。这证明了所断言的同曲线限制；未排除该曲线在这一混合平面上的第一枚大异常素数。
