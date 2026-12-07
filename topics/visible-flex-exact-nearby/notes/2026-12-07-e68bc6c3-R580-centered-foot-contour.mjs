@@ -11,7 +11,8 @@ const sc=(t,k)=>t.map(x=>P(x,k)),iv=(f,c)=>{
  return [m,P(v,f[1]),P(v,f[2]),P(m,A(P(f[3],m),P(v,b,A(b,P(d,f[3])))))];};
 const r=[10,'1e7','2e8','1.2e14'].map(I),z=[6,50,0,2000].map(I),q=[22,36000,0,19].map(I);
 const a=prod(z,r).map((t,i)=>P(t,[D(2,3),D(2,5),D(1,3),D(2,7)][i]));
-const rz=iv(z,S(2)),ar=iv(a,'.40'),rt=iv(r,'.13');
+const reflected=process.argv.includes('--reflected-feet'),floorA=reflected?'.24':'.40',floorR=reflected?'.08':'.13',rv=reflected?13:7;
+const rz=iv(z,S(2)),ar=iv(a,floorA),rt=iv(r,floorR);
 const q2=prod(q,q),q3=prod(rz,prod(rz,rz)),q5=prod(prod(rz,rz),q3);
 const H=[I('1e6'),I('5.2e12'),Z,Z],hq=prod(H,q);
 const tterm=[Z,A(36000,hq[0]),Z,A(38,hq[1],P(s,hq[2]),P(d,hq[3]))];
@@ -21,12 +22,35 @@ const remainder=A(main[3],pst[3]);
 const e=(...x)=>exp(P(...x)),w=I('1.724'),uu=I('.40'),ww=sq(w),sh=I('.00342'),sz=sq(sh),amp='2.483e-7',zz=['3.266e-10',P(w,'8.844e-9'),P(w,'1.4e-9'),A(P(ww,'1.37955e-6'),P(uu,w,'8.844e-9')),A(P(ww,'3.42514e-7'),P(uu,w,'1.4e-9')),A(P(ww,'7.3185e-8'),P(uu,w,'8.844e-9'))],pp=[P(sz,'2.32'),P(sh,'2.32'),P(sz,'.789'),I('2.32'),P(sh,'.789'),P(sz,'3.14')],ray=['1.34e-8',P(w,'3.46e-7'),P(w,'2.15e-8'),P(ww,'.00002018'),P(ww,'.00000190'),P(ww,'.000000224')];
 for(let i=0;i<6;i++)if(A(P(zz[i],e(24,'2.57','.020')),P(amp,pp[i],e(3,'2.57','.020')),i?0:'9e-11')[1]>=P(ray[i],e(3,'2.57','.060'))[0])throw Error('ray disk');
 const qr=P('.00235','.630'),qf=P('.00235','1.385'),theta=P('.00235','1.385');
-const c0=D(7,1),c1=A(P(D(5,16),22,22,7),P(14,sq(D('3.142',2)),D(D(5,36),sq('.40')))),c2=P(7,D(A(36000,P('1e6',22)),4)),c3=P(7,'5.83e12');
+const c0=D(7,1),c1=A(P(D(5,16),22,22,rv),P(2,rv,sq(D('3.142',2)),D(D(5,36),sq(floorA)))),c2=P(rv,D(A(36000,P('1e6',22)),4)),c3=P(7,'5.83e12');
 const inner=A(P(4,S(d),remainder),P(2,A(D(P(D(2,3),c1),P(d,S(d))),D(P(2,c2),S(d)),P(2,c3,S('.0008')))));
 const direct=P(7,A(D(P(D(5,16),22,22),P('.00175','.00175',S('.00175'))),D(A(36000,P('1e6',22)),P(4,'.00175',S('.00175'))),D('5.83e12',S('.00175'))));
-const outer=P('1.561',A(direct,D(P(3,D(5,36),sq(D('3.142',2))),P(sq('.40'),'.0007979','.0007979','.0007979'))));
-const integral=P(2,A(inner,outer)),constant=D(P(2,3.2,3.2,integral),S(P(sub(U,exp(P(-2,qr))),sub(U,exp(P(-2,qf))))));
+const outer=P('1.561',A(direct,D(P(3,D(5,36),sq(D('3.142',2))),P(sq(floorA),'.0007979','.0007979','.0007979'))));
+const integral=P(reflected?7:2,A(inner,outer)),constant=D(P(2,3.2,3.2,integral),S(P(sub(U,exp(P(-2,qr))),sub(U,exp(P(-2,qf))))));
 
+if(reflected){
+const check=(a,b)=>{if(I(a)[1]>=I(b)[0])throw Error('gate '+up(a)+' vs '+lo(b));};
+const rad=I('.00380'),tube=I('.010'),h=I('.045531'),gm=I('.587'),gM=I('1.703'),gn=I('2.883'),bn=I('2.168');
+const tr=.0050,wide=A(tr,D('.00003',sub(U,h))),x=D(P('3.1416',wide),P(4,tube)),x2=sq(x),tri=D(P(x,A(1,P('-0.1666666',x2),D(sq(x2),120))),A(1,P('-.5',x2),D(sq(x2),24),P(D(-1,720),x2,x2,x2))),rr=sq(tri);
+const lower=(m,M)=>D(sub(I(m),P(M,rr)),sub(U,P(D(m,M),rr)));
+check('.04',lower(gm,gn));
+const bm=D(1,P('1.3637143','1.010295')),br=sub(lower(bm,bn),P(h,bn)),bi=P(bn,A(tri,h));
+check('.24',br);check(bi,'1.04');check('.24',P(br,D(P(2,S(2)),3)));
+const mm=A(gM,D(P(gn,sq(D(rad,tube))),P(3,sub(U,sq(D(rad,tube))))));
+check(mm,'1.867');const hiw=D(P(2,mm),A(1,mm)),low=D(2,A(1,mm));
+check(P(rad,hiw),tr);check('.666',P(sub(U,h),low));check(P(A(1,h),hiw),'1.362');
+const rg=P(gn,D(A(1,h),sub(U,h)));check(D(br,rg),10);check('.08',D(br,rg));check(P(bn,A(1,h),rg),10);
+check(P(A(1,h),wide),P(sub(U,h),'.00553'));check(A('.00553',P(6,'2.168',6,'1e-9',S('1e-9'))),'.0055455');
+check(P('3.765903',D(A(rad,P(gn,D('.00003',sub(U,h))),'.00000001'),'.862')),'.020');
+const du=D(P(2,A(1,h)),A(1,lower(gm,gn)));check(du,7);
+const son=exp(P(D(P(S(5),'3.142'),12),D(bi,br)));check(son,14);
+check(remainder,'1.09e19');check(integral,'6.56e17');
+const mass=A(P(150,integral),D(P(4,2,7,'1.09e19',S(S(d))),S(S(2))));
+const rho='.00362',ap='.636';check(rho,P(rad,sub(U,h)));check(ap,D('.666',A(1,h)));
+const pref=D(P(2,14,mass),S(P(sub(U,exp(P(-2,rho,ap))),sub(U,exp(P(-2,rho))))));
+check(pref,'7e23');
+console.log(JSON.stringify({Re:lo(lower(gm,gn)),br:lo(br),bi:up(bi),ratio:up(mm),r:up(remainder),l1:up(integral),edge:up(pref),son:up(son)}));
+}else{
 const check=(a,b)=>{if(I(a)[1]>=I(b)[0])throw Error('gate '+up(a)+' '+lo(b));};
 const u=I('.0033'),q0=D(u,'.010'),q02=sq(q0),den=sub(U,q02);
 const gm=I('.587'),gM=I('1.703'),gn=I('2.883'),hd=I('.015669');
@@ -50,3 +74,5 @@ check(exp(P(D(P(S(5),'3.142'),12),D(bi,br))),'3.2');check(D(P(2,A(1,hd)),A(1,gd)
 check(P('3.765903',D(dd,'.862')),'.020');check(P('.00235','1.385'),'.003255');check('.0032547',P('.00235','1.385'));check(P('.45','1.385'),'.630');
 check(remainder,'2.1e18');check(integral,'1e17');check(constant,'5e20');
 console.log(JSON.stringify({slope:lo(glo),heights:[up(ub),up(vb)],br:lo(br),bi:up(bi),remainder:up(remainder),integral:up(integral),prefactor:up(constant)}));
+
+}
