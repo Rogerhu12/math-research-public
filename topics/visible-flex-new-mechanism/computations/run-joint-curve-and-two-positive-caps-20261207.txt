@@ -1,0 +1,1 @@
+Run 1c9c96ca on six physical amplitudes. Vary the same seven upper curve controls in both cap equations, propagate the whole true lower rim, and preserve both complete reference metrics.
