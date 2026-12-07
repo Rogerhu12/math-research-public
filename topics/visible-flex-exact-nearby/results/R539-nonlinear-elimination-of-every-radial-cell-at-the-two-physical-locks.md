@@ -145,3 +145,7 @@ For the other two coefficients apply the same $L^2$ bound on $m_0$ and the full 
 ## The full current node Jacobian
 
 On the original grid at every $|x|\le10^{-6}$ the derivative of the signed primitive interior and cut matches, including the two material gauges and the physical amplitude and auxiliary columns, has inverse below $8432.06$ for $m=3$ and $6949.94$ for $m=7$ in the linear-interpolant material product norm. These are the current, nonlinearly eliminated cell maps. The corresponding full tangent corrections for the actual signed loads have norms below $3.800\,10^{-8}$ and $3.126\,10^{-8}$; imposing an additional linear rotation constraint and controlling the finite displacement remain open. [Proof, physical cut normalization and complete node price](../notes/2026-12-07-e68bc6c3-R539-primitive-node-jacobian.md)
+
+## Both simultaneous moderate-shell phase candidates
+
+For the two R540 smooth inputs, on their original 19601-cell grids the complete primitive node Jacobians cost $8513.70$ and $7132.35$. The smooth inputs have both actual phase values fixed. The respective signed node-and-cut loads after exact nonlinear interior elimination are below $1.206\,10^{-10}$ and $1.959\,10^{-10}$. On the grid with the two support endpoint subdivisions the new radial Hessian charge inside the shell is below $2.063\,10^{-7}$ and $5.032\,10^{-7}$. [Full proof with the original strip, true exterior graphs and remaining nonlinear rows](../notes/2026-12-07-e68bc6c3-R539-moderate-shell-node-transfer.md)
