@@ -10,7 +10,7 @@
 
 - [R1384宽窗补充](notes/2026-12-07-wide-waist-and-shorter-material-phase.md)：**已证独立新腰的较短相移预算**。同硬g、截止区[.72,1.02]与h=π/2−.49保reach=5/18；固定反点材料下界>.58155410974，若有strict厚度静态闭体则双标电影>.20935D且像变。完整512/独立1024有向源均真实通过，静态闭合继续。
 
-- [R1385](results/R1385-two-nested-mirror-circles-cannot-close-the-strong-waist.md)：**已证原R1384腰的共面嵌套双镜圈排除**。完整整数核给a>1.151、b<.440、5b<2a；最短圈间弦给reach≤d/2。强腰在外时d≤b，在内时D>3.836而腰焦距强迫D<2.778，均违十分之一reach。只排指定嵌套/对称闭接，正帽及别输入仍开。
+- [R1385](results/R1385-two-nested-mirror-circles-cannot-close-the-strong-waist.md)：**已证原R1384腰的共面嵌套双镜圈排除**。完整整数核给a>1.151、b<.440、5b<2a；最短圈间弦给reach≤d/2。强腰在外时d≤b，在内时D>3.836而腰焦距强迫D<2.778，均违十分之一reach。进一步完整证明腰中心外置即不可能，故排所有自由材料半转对应轴向环境半转的此腰闭体；正帽及别输入仍开。
 
 - [R1384](results/R1384-a-sixth-power-waist-with-a-certified-material-gap-and-two-moving-sectors.md)：**已证更大四标预算的新真腰与短带**。ω=1/5、六次余弦和同一光滑截断给材料绝对下界>.71189498；c=3.60/L=.02的新g有完整嵌入、含边界reach=5/18及两真quarter旋窗。完整512格整数核和根独立1024格核均给有向界。任何同全域H圆作用、strict reach>D/10的静态闭receiver，经双微标就有同g闭电影δmat/D>.2562、δE>0；这样的闭体尚未构造。
 
