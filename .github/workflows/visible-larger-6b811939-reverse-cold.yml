@@ -1,0 +1,77 @@
+name: Reverse positive cap to whole mirror waist
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/visible-larger-6b811939-reverse-cold.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reverse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        order: [5, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 0
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/reverse_6b811939/
+          sparse-checkout-cone-mode: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/reverse-cold"
+          git -c merge.stat=false pull --rebase origin main
+          git diff 94bbe8b6392c835c120454af594989764e253e8f HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/reverse-cold/rules.diff"
+          git rev-parse HEAD | tee "$RUNNER_TEMP/reverse-cold/actual-read-commit.txt"
+          test ! -s "$RUNNER_TEMP/reverse-cold/rules.diff"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify all original scalar and source inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations/reverse_6b811939
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          identities={
+           "r389_receiver_core.js":(2742,"d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523"),
+           "r389_receiver_cold.js":(1923,"79c99a08ac6851be6ad3e7fe369c0b19a26db990ab5537306483f8630f756dee"),
+           "r389_inner_m_disk.js":(7613,"106ef8eaf9167d4173ec3ae31c107cdc6590d9c27ccf071db5f218411eae7842"),
+           "r389_free_waist_metric.js":(10099,"d4aa33e42b44d6c0c5100a923a4c0a3a05c6eedf73569b8d72cdb98d6559cdad")}
+          for p,(n,h) in identities.items():
+              b=Path(p).read_bytes()
+              assert len(b)==n and hashlib.sha256(b).hexdigest()==h,p
+              print(p,n,h)
+          PY
+      - name: Cold solve all four amplitudes and actual whole-world derivative audit
+        shell: bash
+        env:
+          REVERSE_ORDER: ${{ matrix.order }}
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations/reverse_6b811939
+          if test "$REVERSE_ORDER" = 5; then
+            node r389_receiver_cold.js --j 5 --n 128 --nr 11 --steps 120 --amp 0.03,0.20,0.38,0.54 --worldQ 256 --worldSteps 400 --worldNr 15 --capSteps 100 | tee "$RUNNER_TEMP/reverse-cold/complete.jsonl"
+          else
+            node r389_receiver_cold.js --j 9 --n 256 --nr 17 --steps 240 --amp 0.03,0.20,0.38,0.54 --worldQ 512 --worldSteps 800 --worldNr 21 --capSteps 300 | tee "$RUNNER_TEMP/reverse-cold/complete.jsonl"
+          fi
+          sha256sum *.js "$RUNNER_TEMP/reverse-cold"/* > "$RUNNER_TEMP/reverse-cold/identities.sha256"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reverse-cap-mirror-complete-${{ matrix.order }}
+          path: ${{ runner.temp }}/reverse-cold/
+          if-no-files-found: error
