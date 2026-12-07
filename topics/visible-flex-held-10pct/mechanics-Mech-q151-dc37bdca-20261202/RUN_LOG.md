@@ -97,3 +97,9 @@
 ### 第317批：两个原档回读及30°实井对照
 
 只读0.4 mm软指自由270°完成531块接续后的官方档，核当前2447场、五力向量、两弹簧和原三面比较；若原比较未成，只记录实际停止和游标。另一纯读恢复第95次双仓pull原记录。[270°作业](parameters/read_H040_soft_free_270_actual_field_after_the_531_tile_continuation_4f20805d_job.json) · [R95作业](parameters/read_original_round95_rules_pull_record_from_completed_archive_4f20805d_job.json)。30° M13井的[纯接收比较](results/source_receipts/a30_M13_measured_minimum_and_adjacent_M11_observables_4f20805d.json)已从两份原件逐字重放：六主量源比较全过，相邻空间4/6过，膜能、中面和另列刚度仍超门；鞍及净垒留空。
+
+### 第318批：当前2447握持场的独立源与面网
+
+317原档回读确认0.4 mm软指自由去270°的G5/4096驻定和完整2218块。每指2.20107558 N；两表面1.263057%／1.250064%，相邻空间17.749057%／17.484709%未过。318仅在该x、两实际指簧及原六行约束下新增G3/4096、G5/8192和48×1024；必要时才在同空间校正。已受G5/4096、48×512及旧2435源不重算。[单项作业](parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d_job.json) · [实场数值与SHA](notes/held_and_free_shell_final_comparisons_4f20805d.md#04-mm软指自由270的2447场)。原表35个标题与515行原文已逐段哈希核对，固定提交索引继续保留全部历史数据。
+
+第96次真实双仓pull分别完成于2026-12-07 03:09:05.309188／03:09:09.508736 UTC，根及课题README均未变。[原记录](results/runs/47601112973/extension-45-rules-refresh/output/rules.json)为1548字节，SHA `213b7383805debaea208ba83f6722d005e8cb66c7f089d1a64d3f6aed103f71e`，原作业146368096546的计算、归档、发布全部成功。

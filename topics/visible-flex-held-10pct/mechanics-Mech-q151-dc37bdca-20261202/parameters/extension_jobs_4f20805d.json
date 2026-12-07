@@ -1,33 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "317: read the actual H040 soft/free 270-degree field after its retained 531-tile source continuation; recover the original round95 two-repository pull record. No new equilibria or integrations.",
+  "purpose": "318: reuse the actual H040 soft/free 270-degree 2447 field and complete independent G3/4096, G5/8192 and 48x1024 face checks; correct only this retained space if a new source is not stationary.",
   "jobs": [
     {
-      "name": "read-H040-soft-free-270-actual-2447-field-and-4096-trial",
-      "script": "read_H040_soft_free_270_actual_field_after_the_531_tile_continuation_4f20805d.py",
+      "name": "H040-soft-free270-2447-two-material-sources-and-angular-face-grid",
+      "script": "contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_soft_free_270_actual_field_after_the_531_tile_continuation_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.json",
         "--plan-sha256",
-        "a5964729bb167f665a2217acb605e0bd6b1501b529ff637aa6903e457a508b63",
+        "d9fc9698a246b98e733fe6cb101588aeebb6446a0f43a08621bd64b681f7124f",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-original-round95-two-repository-pull-record",
-      "script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_original_round95_rules_pull_record_from_completed_archive_4f20805d.json",
-        "--plan-sha256",
-        "7e836a8ddfe19fa01f70b17573d5d560fea6d247600364e438c458fe2bcd95dd",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]
