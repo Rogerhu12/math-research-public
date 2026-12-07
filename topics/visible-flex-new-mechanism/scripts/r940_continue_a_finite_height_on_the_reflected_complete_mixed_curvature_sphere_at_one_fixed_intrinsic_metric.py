@@ -126,10 +126,20 @@ def run(model,degree,sections,amplitudes,out):
     a=ss[~is_cap]-np.pi/2;u0,v0=sphere.homogeneous(3,field.base,0.,field.L)(a)
     VV[~is_cap]=sphere.positions(a,t,field.base,3,u0,v0,np.zeros_like(a))
     BB=bj[0].reshape(-1,nb);linear=lstsq(BB@Z,VV.ravel()-BB@fixed,cond=1.e-10)[0]
+    path=next(out.glob('fixed-model-expansion/matched-sphere-n640.npz'))
+    with np.load(path) as coeff:
+        WW=np.empty_like(VV)
+        for mask,xk,yk,offset in [(is_cap,'north_s','north_second',0.),(~is_cap,'belt_s','belt_second',np.pi/2)]:
+            grid=coeff[xk];sample=np.clip(ss[mask]-offset,grid[0],grid[-1])
+            values=CubicSpline(grid,coeff[yk],axis=0)(sample)
+            fourier=np.fft.fft(values,axis=1)/values.shape[1]
+            modes=np.fft.fftfreq(values.shape[1],d=1/values.shape[1])
+            WW[mask]=np.einsum('rmc,mu->ruc',fourier,np.exp(1j*modes[:,None]*t)).real
+    quadratic=lstsq(BB@Z,WW.ravel(),cond=1.e-10)[0]
     previous=None;history=[]
     for amp in amplitudes:
-        if previous is None:init=linear*amp
-        else:init=previous+(amp-last)*linear
+        if previous is None:init=linear*amp+quadratic*amp**2
+        else:init=previous+(amp-last)*linear+(amp**2-last**2)*quadratic
         rr=least_squares(lambda v:data(v,amp,False),init,jac=lambda v:data(v,amp,True),method='trf',
                          max_nfev=65,ftol=3.e-12,gtol=2.e-11,xtol=3.e-12)
         previous=rr.x;last=amp;c=fixed*amp+Z@previous
@@ -149,6 +159,9 @@ def run(model,degree,sections,amplitudes,out):
         (out/f'whole-m{degree}-s{sections}-history.json').write_text(json.dumps(history,indent=2))
 def main(out):
     out.mkdir(parents=True,exist_ok=True);choice=model(out)
+    expansion=out/'fixed-model-expansion';expansion.mkdir(exist_ok=True)
+    sphere.belt_base=prof.builder(choice['a'],choice['b'])
+    sphere.calculation(640,choice['L'],expansion,.002)
     for d,n in [(3,3),(5,4)]:
         run(choice,d,n,[.005,.02,.05,.10,.16,.24],out)
 if __name__=='__main__':
