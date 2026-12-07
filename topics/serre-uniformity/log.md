@@ -466,3 +466,13 @@ root全文核85e1c719/blobed377f5e和41b098a0/blob83b49b4a；两个源保任意m
 固定源a053bb1c811dfba34895d4827b25874e2e9514a1/blob4b5f51d354b1cbafd388860dea3a5a3fb3958ca1，root远端15701字符与本地全文逐字一致。两个BVY母系统分别G_t及G_1/t，均用同一原E_t与K，t0/∞物理边界全核。root直接读BVY刊本4.3及PARI全新空间/共轭轨/Sturm接口，实际跑第一cert-full exit0，第二session11402 finalchunk3c289b exit0：35轨；两非零gcd集合只有2/3/5因子；10或18零项逐级匹配9个j0的全Sturm；第二含无cube筛全部62原整参数无剩余。任一6外立方接触与全整J全p37正式，primitive正平方180e包含不另号；从R2097真二表另排K−2，原一般正c4只i/M，但未把剩余两接触都非立方的非整支删除。R2105已成功6b975a5f128e8e938f31e4927470b92b17abefd0/blob8251c833e91169e926eaa5b0db43550f7ed6b982回读。
 
 11:22:55 API单次读403，退避后恢复，无失败写对象；两CLI pull尝试public session24861 finalc5d50c及private23390 finalf7ba6d各45秒exit124无输出，均未当作成功。最新有效双pull和规则仍11:05:35/11:10:49 run47758374113/job146585909114，下一≤12:05。终端之后再次offline，数学和API工作继续。
+
+### 2026-12-07 11:55 UTC — R2107同一有理CM的全部原层及真实新族
+
+- **R2107**：[本原短式全部最高层的同一有理CM曲线](results/R2107-one-rational-CM-curve-at-all-primitive-Cartan-depths.md)。全互素整数A,B的原异常乘积P=∏pⁿ有同一C_E/Q使E[P]≅C_E[P]，原K=i/M且C_E只取2/3单位扭的一个有理同源类；真裂极点的同一π_q≡(6B/q) modP，故P²|q+1−(6B/q)a_q(C_E)。A=9x²时B奇行P²|x³、B≡±1；B=2v奇行3x³≡±1、v≡±1，均为全P单一符号。由此x=±5rʰ、任素r及h≥0、任B素于3x全p37；另一完整竖族的充分常数集相对密度>.9906。twice-odd全族的所有异常p还属固定j1296非CM曲线的SS素集，只有上密度0；Gaussian已空坐标不重复计数，其他primitive及一般输入未全排。
+
+root全文核最终30a23c1972a9c7c35baf1f410a5d1b94f6331410/blob75d7f41d82f50b7ef1b1f7acaaf9e1fe589ebbc4，并直接重读R1737§1–2至(5)–(7)。好SS晶体过滤线、绝对不可约整格同伦、主单位全局未歧和同一Ψ的真Tate秩论逐项通过；固定两个普通锚核的32/72参数核、E0在5/7/47点数、四项47 Hasse和密度尾均root实际独立执行。最后全r定理已改成任B素于3x，twice-odd只在x奇时出现，避免r2/h>0错误。原Gaussian A3x²/8|B全空不重复计新增。
+
+11:44:18公实际pull至4354c19e86c795ad4c46563bb6d25d712fe7d8fe，11:44:25私至274c438e426634bffba311bcb76def8559115037；run47758374113/job146608033700。kummer附节11:48 CAS409后立即本地实pull失败502，继而11:48:52触发同run重试；11:49:21公实际pull至6e792b49100ded22d6cdba84e915a5f52475a7c4，11:49:28私至6bc4d43029ea6b234c1e4114cef0e8245363cdbb，job146610870069。这两份setup至cleaning完整日志root均亲读；每次公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均相同，无新增规则diff。当前私HEAD的QUEUE已回读本会话/2026-12-07进行中（blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c）。下一实际pull≤12:49 UTC。
+
+R2106已成功2a10e58c911f1b55c9aac35abc28df2f25a7b9e7/blob8ce7116eee4d64b9e85366b9dcc07fb3d003c34f并逐字回读；原H全文逐字归档至R2106，全部此前量词和待核输入保留。

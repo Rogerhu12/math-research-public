@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2107**：[本原短式全部最高层的同一有理CM曲线](results/R2107-one-rational-CM-curve-at-all-primitive-Cartan-depths.md)。全互素整数A,B的原异常乘积P=∏pⁿ有同一C_E/Q使E[P]≅C_E[P]，原K=i/M且C_E只取2/3单位扭的一个有理同源类；真裂极点的同一π_q≡(6B/q) modP，故P²|q+1−(6B/q)a_q(C_E)。A=9x²时B奇行P²|x³、B≡±1；B=2v奇行3x³≡±1、v≡±1，均为全P单一符号。由此x=±5rʰ、任素r及h≥0、任B素于3x全p37；另一完整竖族的充分常数集相对密度>.9906。twice-odd全族的所有异常p还属固定j1296非CM曲线的SS素集，只有上密度0；Gaussian已空坐标不重复计数，其他primitive及一般输入未全排。
+
 - **R2106**：[正平方c₄的任一接触与全部整J](results/R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4-locus.md)。全J=m/n，若c₄正平方且m或m−1728n任一侧在6外全估值3倍，则全p37满；不限制2/3指数或分母。该类全部整J也全排，无接触条件；含全primitive A=−3w²、B任意互素。两真BVY母曲线在同一原E上，972全部35轨、非有理范数、9CM零系及62整参数均精确付；原全K进一步仅i/M。余支须p2mod3、非整且两接触均非6外cube，不能把本条件删掉。
 
 - **R2105**：[原c₆立方的唯一层24与大分歧接触](results/R2105-the-level-24-system-and-ramified-contact-for-a-cubic-c6.md)。全分母/全K：p必2mod3，K在5/7/11/13全裂、3不惰，5理想阶≥6故hK≤5全排；必有q≥17原ram且落立方接触奇赋值。primitive(A,2v³)=1的全v、无支撑限制全p37；非primitive须共同q的奇vA<2vv。m立方再迫p11mod12及一真ram q≥p²/4（q2mod3则≥p²）。固定56个非CM次数≤2不变量给全该族异常素上密度0；大类数/大接触及单个大SS素仍留。
