@@ -1,0 +1,6 @@
+{
+  "step": "Commit the small numerical receipts",
+  "conclusion": "failure",
+  "reason": null,
+  "diagnostic_status": "HTTPError"
+}
