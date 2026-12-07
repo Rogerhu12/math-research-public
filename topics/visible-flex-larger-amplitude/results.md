@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1388](results/R1388-the-far-negative-cut-exceeds-the-mirror-thickness-budget.md)：**已证指定远半负cut镜双路线的厚度障碍**。保留R1236两旧口和两单位纬圈，接单个负K带至平面测地腰时，各方向宽度与腰曲率迫$D\|S\|_\infty>10.57$，不能达到reach≥D/10；不排其他输入。
+
 - [R1387](results/R1387-a-whole-mixed-row-gives-a-convex-planar-mirror-waist.md)：**已证完整极盘的全混合行闭腰定理**。$r_s=0$、$K<0$、整圈$m=0$与$\mathrm{TV}(r_s)<3$使腰共面、单绕且严格凸；反射匹配全部二阶导数得C²浸入。全体嵌入、reach、宏幅与像差仍须本体支付。
 
 - [R1386](results/R1386-a-complete-positive-polar-metric-and-whole-disk-curvature-chart.md)：**已证首正口的完整正盘度量**。同r/p/K的整个闭盒有光滑圆极、K>.013、旋转参考曲率≤20/7、半径<1.049/轴深<.621，可接同germ；非转帽预算仍须本体验证。完整spin全盘源与正/过腹独立实际检验已付，R371返回另一全边函数与两低标量，闭肩/法管继续。
