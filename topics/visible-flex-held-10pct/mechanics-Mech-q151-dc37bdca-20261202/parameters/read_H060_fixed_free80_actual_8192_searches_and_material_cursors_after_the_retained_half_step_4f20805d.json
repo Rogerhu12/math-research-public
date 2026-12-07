@@ -1,0 +1,30 @@
+{
+  "producer": [
+    "scripts/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.py",
+    "f26afa420f2907f64202961562e88b11c1dcb1d7e9bbd9bc851decc721667ae8"
+  ],
+  "producer_request": [
+    "parameters/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.json",
+    "639d5c4dcc8bf164aad58cd637c5f277e2a10feb4292a88245c4320c9753a234"
+  ],
+  "producer_job": [
+    "parameters/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d_job.json",
+    "a4daa2c5bb90b7d2db0329b0ad93abc5468abefa70ff515cbf5069b056881902"
+  ],
+  "previous_reader": [
+    "scripts/read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.py",
+    "4b829a0eb3570dd8859a8a81a70374b19995757779a8fb0f2a7d02fdd5dd726b"
+  ],
+  "run_id": 47754978080,
+  "job_id": 146416209214,
+  "source_commit": "e18456954de259418289d8a5b3ab90c8ab1be022",
+  "archive": {
+    "run_id": 47754978080,
+    "job_id": 146416209214,
+    "source_commit": "e18456954de259418289d8a5b3ab90c8ab1be022",
+    "archive_id": 16047447921,
+    "archive_name": "q151-extension-47754978080-1-H060-fixed-free80-4197-from-the-measured-half-step-and-its-8192-source",
+    "archive_bytes": 5936338,
+    "archive_sha256": "5536bccce6a6d0a4044c31111e796021a330040f543abe52cd07a69c030ee9d2"
+  }
+}

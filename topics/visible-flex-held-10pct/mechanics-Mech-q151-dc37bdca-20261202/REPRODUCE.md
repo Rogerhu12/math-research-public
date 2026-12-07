@@ -344,3 +344,13 @@ python scripts/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_bl
 ```
 
 新的恢复标记为`restored_M17_saddle_from_the_third_measured_G3_source.json`；最终物理报告仍为`a90_M17_connected_equilibria_and_signed_barrier_at_00218.json`。实际鞍受理后才相减同厚同源的总、膜和弯能。超时保留本次真实末场与游标，不用入场108块代替新进展。
+
+## 344. 读取0.6 mm固定指距／下极自由80°的实际材料搜索
+
+脚本`read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py`（13954 B，SHA-256 `9cd009878143b31244bba3f6a7d145132a39302d73be41d0210156ec590ba650`），参数1362 B／`9fff3ed97a73d45abb83aa4e4cdc365c2af5243b6876ef749387330131f1e9e4`。原327源提交`e18456954de259418289d8a5b3ab90c8ab1be022`，正式档ID16047447921；run、job、字节和整档签名在参数。
+
+```sh
+python scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py --plan parameters/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.json --plan-sha256 9fff3ed97a73d45abb83aa4e4cdc365c2af5243b6876ef749387330131f1e9e4 --grid-dir /tmp/q151-grid-344 --out /tmp/q151-read-344
+```
+
+输出`actual_H060_fixed_free80_8192_searches_and_material_cursors_after_the_half_step.json`。原保留组与新方向各自核实x、d、4203坐标／4197允许方向及完整源；每个父场的实差能决策另存小JSON。通过一条Armijo候选不等于已写入接受指针，两者分别核查。缺失末场时保留原停止记录，不代填收敛读数。

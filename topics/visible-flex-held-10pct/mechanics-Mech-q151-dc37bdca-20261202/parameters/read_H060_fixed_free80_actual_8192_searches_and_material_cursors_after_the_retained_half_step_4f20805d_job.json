@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-free80-actual-8192-field-and-searches-after-the-half-step",
+  "script": "read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.json",
+    "--plan-sha256",
+    "9fff3ed97a73d45abb83aa4e4cdc365c2af5243b6876ef749387330131f1e9e4",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
