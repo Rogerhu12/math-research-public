@@ -138,3 +138,269 @@ The verification actually pulled main at 2026-12-07 08:43:38.735082278 UTC to
 6d9981a5ba40762d3e995d5aa2c5f8bed63884a0, and checked both unchanged README blobs. Root subsequently verified the actual 08:47:55 pull
 f9ce5aa9ecdd58198ae929ce571cb3c2a0f8ccce and fetched both rule files at that ref.
 The task continues through all finite/high feedback, the auxiliary obstruction, all-angle nonlinear Gauss zero and the complete fixed-metric closed family.
+
+
+## 6. Complete same-point physical Frobenius graph in the true Fourier labels
+
+The change of space is now completed at the **same R556 nonlinear radial zero with its prescribed rotation**. In the exact R530 convention, define
+\[
+ E_e=R_*^{-1/2}(R_{{\rm phys},e}-R_*)R_*^{-1/2},\qquad
+ {\cal C}_e(J)=\|\Pi_JD^{1/2}E_eD^{1/2}\Pi_J\|,
+ \quad D=|D_x|,
+\]
+where \(x\) is the actual R561 normalized label and
+\(\Pi_J=1_{\{|j|\ge J\}}\). The complete raw and genuinely gripped designed
+cap graphs satisfy the following bounds. No internal Sturm or Fourier
+mode has been removed.
+
+| \(J\) | Complete southern graph | Complete northern graph |
+|---:|---:|---:|
+|16777216|.102332317|.331902383|
+|33554432|.067551696|.182473612|
+|67108864|.049163102|.119037334|
+|134217728|.037441384|.086227207|
+|268435456|.029142910|.065767121|
+
+The last two-cap sum is below .094910031. These are the full graph prices,
+before insertion into the negative-band matching row. They are not a
+claim about the eventual finite Schur inverse.
+
+### 6.1 Current spaces and every complete component
+
+The exact R561 comparison, inverted **factor by factor**, gives
+\[
+\begin{array}{c|rrrr|r}
+ &m&M&B&C&L_{1/3}\\ \hline
+ S&.79296&1.56354&20.365&7224.063&2.948621\\
+ N&.88214&1.16503&9.846&4010.974&1.669122
+\end{array}
+\]
+for the actual inverse curvature label \(\psi\):
+\(m<\psi'<M,\ |\psi''|<B,\ |\psi'''|<C\), and
+\[
+ \|C_x^{1/3}T_{5/6}(\psi)C_x^{-1/3}\|<L_{1/3},
+ \qquad C_x=(1+D_x^2)^{1/2}.
+\]
+This is a bound on the entire space, including the constant channel.
+The exact factorization uses the current conjugacy, the old true inverse
+label and the current-to-old curvature map, whose analytic derivative
+error is bounded in the **new** curvature coordinate. The old label is
+never substituted for the new one.
+
+[Current full inverse and fractional proof](../notes/2026-12-07-e68bc6c3-R557-nonlinear-inverse-and-fractional.md)
+
+For a raw Liouville remainder \(F\), the physical normalization costs at most
+\[
+ Q_e\|\Pi_JD^{1/6}T_{5/6}FT_{5/6}^*D^{1/6}\Pi_J\|,\qquad
+ Q_e\le(q_{\max}/3)^{2/3}/d_e,
+\]
+with \((q_{\max},d_e)=(1.008,1.94),(.921,.939)\). In particular
+\(Q_S<.249129098,Q_N<.484648261\).
+Use the **current** \(v=2.520,1.297\), all-order raw form majorants
+\(99.541943,81.044709\), and designed-cap factors
+\(\gamma=.05095,.05120\). Sections 1–4 above supply the full angular
+column estimates and the current retained/moment coefficients.
+
+Apply the previously proved whole-space Fourier-column argument with these
+new parameters. Its exact spectral split has two orthogonal **input**
+spaces, so the complete squared column price is the sum of the two squared
+prices. The finite column includes the true low-to-high leakage of the
+current weighted pullback. The full positive-form factor between the
+columns has norm at most \(1+\gamma\). It is not compressed or inverted.
+For the moment anticommutator, take the retained and limiting coefficients
+from the same retained row and divide their difference by the exact Q128
+multiplier norm used in that row. For the complete angular remainder,
+retain the low block, both cross blocks, and every dyadic high block.
+The maximum Schur row constant remains below 4.5.
+
+Thus the sum of the complete positive form, exact moment and angular
+kernel remainder has the following current bounds:
+\[
+\begin{array}{c|rr}
+J&S&N\\ \hline
+2^{26}&.041315728&.015706383\\
+2^{27}&.032563702&.012234623\\
+2^{28}&.025716594&.009574917 .
+\end{array}
+\]
+The source supplies all five rows and exact Q160 certificate-price
+intervals. This application reuses the general proof, not the old R540
+numerical field.
+
+[Whole column argument and normalization](../notes/2026-12-07-e68bc6c3-R557-full-form-in-label-fourier.md) ·
+[Current form source](../notes/2026-12-07-e68bc6c3-R557-nonlinear-full-form-in-label-fourier.mjs)
+
+### 6.2 The entire current radial impedance-to-Airy remainder
+
+Write \(\lambda=\nu^{2/3}\) and
+\[
+ R_0(\nu)=D_0(\nu^2)-r_A\kappa_1^{1/3}\lambda
+                              -\kappa_2/(5\kappa_1).
+\]
+The current whole radial proof gives \(|R_0|<17.199,82.779\) at every
+frequency, and continuous bounds on each of the ten finite
+\(\lambda\)-intervals through 8192. Its full far continuation is included.
+The current Langer constants can be enlarged to
+\[
+\begin{array}{c|rrrr}
+ &A&p&V&R\\ \hline
+S&.0013692494643700&2.738515&1.097297&.411811\\
+N&.0006574583502205&1.314920&67.316871&3.224214 .
+\end{array}
+\]
+Here \(x(.0005)>A,\ p(0)<p,\ |Q|<V\), and \(R\) is the adverse
+transformed Robin allowance.
+
+There is a useful stronger decay statement for the same variational
+tail. Put \(X=\lambda A\), and let \(S(X)\), \(S'(X)\) in the following
+formula be the positive Airy initial solution. They can both be bounded
+below by its positive polynomial through term 32:
+\[
+ S_{32}(X)=\sum_{n=0}^{32}
+ \frac{X^{3n+1}}{\prod_{i=1}^n(3i)(3i+1)},\qquad D_{32}=S_{32}'.
+\]
+Set
+\[
+ \alpha_\lambda=1-2R/\lambda-V/\lambda^2,\quad
+ b_\lambda=\lambda/S_{32}(\lambda A)+R/D_{32}(\lambda A),
+\]
+\[
+ B(\lambda)=\frac{9V}{16\lambda}+
+ \frac{b_\lambda}{D_{32}(\lambda A)}
+ +\frac{[3V/(4\lambda^{3/2})+
+                 b_\lambda\sqrt{2/\lambda}]^2}{\alpha_\lambda}.
+\]
+Whenever \(X\ge1,\alpha_\lambda>0\), the existing complete variational
+argument gives \(|R_0|\le pB(\lambda)\). This uses positive polynomial
+**lower bounds**, not a truncated Airy solution in place of the real one.
+
+For \(X\ge2\), \(\lambda B(\lambda)\) is nonincreasing. Indeed all
+monomials of \(S_{32}\) have degree at least one, so \(\lambda/S_{32}\)
+decreases. Also
+\(D_{32}\ge1+X^3/3\) and
+\(XD_{32}'\ge3(D_{32}-1)\), whence \(XD_{32}'/D_{32}\ge1\).
+Consequently \(\lambda/D_{32}\), \(1/D_{32}\) and \(b_\lambda\) are
+nonincreasing, whereas \(\alpha_\lambda\) increases. Now use the exact
+identity
+\[
+ \lambda B(\lambda)=9V/16+
+  (\lambda/D_{32})b_\lambda+
+  [3V/(4\lambda)+\sqrt2\,b_\lambda]^2/\alpha_\lambda .
+\]
+Every positive summand is nonincreasing.
+
+For Sturm order \(j\ge2\), min-max and the actual \(q_0,v\) enclosures
+give \(\nu_j^2\ge8j^2\), hence \(\lambda_j\ge2j^{2/3}\).
+For \(K\ge65536\), put \(\lambda_K=2K^{2/3}\).
+The preceding monotonicity gives the **raw**, all-higher-order bound
+\[
+ |R_{0,j}|\le c_Kj^{-2/3},\qquad
+ c_K=pB(\lambda_K)K^{2/3}\quad(j\ge K).
+\]
+The directed implementation evaluates \(B\) at a lower enclosure for
+\(\lambda_K\) and the outside power at its upper enclosure. At
+\(K=16777216\), the coefficients are below .845146208 and 24.895209477.
+
+To bound all lower modes, cover integer orders through \(2^{24}\) by
+640 closed blocks: individual integers through 32, and 32 equal
+subintervals in each succeeding dyadic octave. For a block \([l,h]\),
+use
+\[
+ \lambda_{\rm low}=2l^{2/3}\ (l\ge2),\quad
+ \lambda_{\rm low}=0\ (l<2),\quad
+ \lambda_{\rm high}=[(9h^2+v)/q_{\min}^2]^{1/3},
+\]
+where \(q_{\min}=1.0070,.9195\). Take the maximum of every certified
+finite \(\lambda\)-band that this interval meets, including the
+infinite tail, and then the better of that maximum, the whole raw bound,
+and \(pB(\lambda_{\rm low})\) when applicable. Multiplication by
+\(h^2+2v/9\) bounds the entire block in the derivative square norm.
+This is interval coverage, not interpolation of sampled impedances.
+
+Finally factor \(R_0=W\,\operatorname{sgn}(R_0)\,W\),
+\(W=|R_0|^{1/2}\). With
+\[
+ a=(5/6)Bm^{-2/3},\quad l_1=M^{4/3},\quad
+ \beta_2=(1+v/9)^{1/3},
+\]
+the finite column is
+\[
+ \ell=J^{-5/6}(a\sqrt r+l_1d_K),\quad
+ d_K^2\ge\sup_{j<K}(j^2+2v/9)|R_{0,j}|,
+\]
+and the high column squared is at most
+\[
+ f_J^2h_K^2,\qquad f_J=J^{-1/6}L_{1/3},\quad
+ h_K^2=\beta_2 c_K[1+(1+v/9)/K^2]^{1/3}.
+\]
+Thus the whole radial contribution is bounded by
+\(Q_e(\ell^2+f_J^2h_K^2)\), with all middle modes retained. It gives
+\[
+\begin{array}{c|rr}
+J&S&N\\ \hline
+2^{26}&.007477108&.103167339\\
+2^{27}&.004696598&.073911203\\
+2^{28}&.003337751&.056152096 .
+\end{array}
+\]
+No lower impedance estimate has been used to manufacture an upper raw
+remainder.
+
+[Current full radial proof](../notes/2026-12-07-e68bc6c3-R556-raw-radial-airy.md) ·
+[Current radial Fourier source](../notes/2026-12-07-e68bc6c3-R557-nonlinear-radial-in-label-fourier.mjs)
+
+### 6.3 Complete angular principal and assembly
+
+Use the exact R554 decomposition of the full
+\(T_{5/6}H^{1/3}T_{5/6}^*\), including its actual bounded potential,
+the entire conformal kernel, and both gamma-ratio differences.
+Substitute the new four inverse jets in the table above.
+
+The full kernel source includes every dyadic annulus and its infinite
+smaller-radius tail. The potential price is
+\[
+ \frac{7v}{27J}L_{2/3,v}^2,\quad
+ L_{2/3,v}^2=L_0^{2/3}
+   [L_0^2+L_1^2+(5B/(2\sqrt v\,m^{2/3}))^2]^{2/3},
+\quad L_0=M^{1/3},\ L_1=M^{4/3}.
+\]
+The entire transformed gamma multiplier, including zero, contributes
+\(\widetilde L_{2/3}^2/(4J)\); the exact reference-ratio difference
+contributes \(5/(324\alpha^2J)\). The directed current coefficients of
+\(1/J\) are below 90.562246/23.487243 for the potential and
+14.951473/4.924843 for both gamma terms. The complete angular-principal
+prices are
+\[
+\begin{array}{c|rr}
+J&S&N\\ \hline
+2^{26}&.000370267&.000163613\\
+2^{27}&.000181085&.000081383\\
+2^{28}&.000088566&.000040110 .
+\end{array}
+\]
+The potential and gamma estimates are whole-space weighted inequalities.
+In particular none of the constant intermediate channels has been
+silently deleted.
+
+[Full general principal proof](R554-the-current-complete-angular-principal-frobenius-graph.md) ·
+[New principal source](../notes/2026-12-07-e68bc6c3-R557-nonlinear-principal-in-label-fourier.mjs)
+
+The R530 exact physical face identities cancel the complete order-zero
+terms \(C_1+\kappa_2/(5\kappa_1)\) on each side. What remains is exactly
+the three components of §6.1, the radial component of §6.2, and the
+principal component of §6.3. Adding their **unrounded directed**
+certificate-price intervals proves the complete table at the beginning
+of §6. The displayed separately rounded decimal rows are not the inputs
+to that addition.
+
+[One-command complete replay](../notes/2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius.mjs) ·
+[Compact complete receipt](../notes/2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius-receipt.json)
+
+This finishes the same-point cap change of space. In the full matching
+problem one can keep both slow and fast endpoint variables and move
+**all** their orders below \(J\) into the finite border before any high
+elimination. That legitimate augmented block decomposition avoids
+discarding a low intermediate response in a pre-multiplied return.
+The complete negative-band propagator, its high errors, the actual
+finite Schur inverse, the all-angle nonlinear zero and the auxiliary
+obstruction are still separate obligations.
