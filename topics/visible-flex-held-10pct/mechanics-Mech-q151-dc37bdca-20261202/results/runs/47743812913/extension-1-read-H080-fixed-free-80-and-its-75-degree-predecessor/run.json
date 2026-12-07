@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "read-H080-fixed-free-80-and-its-75-degree-predecessor",
+  "job": {
+    "args": [
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}",
+      "--plan",
+      "{task}/parameters/read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.json",
+      "--plan-sha256",
+      "58e0a30ae41350c02d58fa8d8a0743d10e086cbf60cc4b6af61a2c70a541a8d9"
+    ],
+    "name": "read-H080-fixed-free-80-and-its-75-degree-predecessor",
+    "script": "read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1759, "sha256": "474fcedbfe9814d1334b95247e0a6880a8a214d9a936e3c75aec300a01735935"},
+    "failure_H080_fixed_free_80_read.json": {"bytes": 79, "sha256": "65908b8df80d00668817dd02227d76d66d43a636b0a1fceac13fb8838939b9c5"},
+    "registered_blob_prefetch.json": {"bytes": 24207, "sha256": "d2dac7b2f079a9155b1e58554e44f856369aef990d78be4ae97f6f41132aed35"},
+    "registered_blob_prefetch_summary.json": {"bytes": 795, "sha256": "7b002ff1ebe58ff8433997810955dc378b38d80d1a2e4f7f49bc119f23ff74e2"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "97c59dc691da694c94085827b36ae227b4fae60aab89409d53a8b8aeeb7f53ee",
+  "run_id": "47743812913",
+  "script_sha256": "6b990ab3b3d3a181897b607ca4530f0a50c54d846884e51b8472505e6f9ae2f5",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "1de1aa0995687d7934b08e0a7c94a72175d72418"
+}
