@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1301。此前原公式、执行史及完整交接逐字保存在[截至 R1300 的交接](notes/2026-12-07-handoff-through-r1300.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1302。此前原公式、执行史及完整交接逐字保存在[截至 R1301 的交接](notes/2026-12-07-handoff-through-r1301.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -15,10 +15,6 @@ R1276 的 $Q(s)$ 与倒数变换各给 248 非挠点且两组不交。R1277 由�
 ## 完整二阶类
 
 R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278 对两个秩二模型给真实惰性混合高度与 signed 二阶数门；R1279 保留 Weil 纤维的运动系数与逆圆分扭。R1280–R1285 的原立方杯积、固定域模单位及 Bianchi 读数见逐字归档；固定供体非零仍须转到原 signed 投影。
-
-## R1297 原 dyadic 环上的一次固定权相对切向
-
-两条权一 CM 分支的右旧环向量在二进邻接树上有确切非零系数。左归一 Gram 常数与右原 toric 标记一并给出原立方导数的固定权二、半斜率读取。需证明该具体投影在无穷惰素上非零。[完整证明](results/R1297-one-constant-weight-ordinary-tangent-on-the-native-dyadic-annulus.md)。
 
 ## R1298 原立方导数等于固定椭圆曲线的一个留数
 
@@ -36,10 +32,16 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 完整 dyadic harmonic 的整提升与对偶化迹给单极的整估值。原导数的第一位等于全部超奇点的最高极系数有序和，保留 [p+1]、分歧和原 Néron 归一。[完整证明](results/R1301-the-original-cubic-derivative-in-a-single-supersingular-hasse-pole.md)。
 
+## R1302 Cartier 与一级尖点的超奇配对
+
+一次带权 Cartier 将原超奇和入权二倍惰素的真形式。Baker 的 Hasse 导数恒等式与全局留数将其化为一级模曲线单一尖点的有限系数。[完整证明](results/R1302-cartier-and-a-single-level-one-cusp-for-the-supersingular-pairing.md)。
+
 ## 最近实际同步
 
 先前实际同步的完整逐次回执见页首归档。
 
-补充实际同步：2026-12-07 23:19:23 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d70a0b94e1f8dabf894a119d20359f3656ad1a71**，相对4b93229a两README diff空。非快进时立即rebase重试。
-
 补充实际同步：2026-12-07 23:25:07 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **8e4a4862bd817ef901039f0af910271f655fa63e**，相对d70a0b94两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:31:22 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
+
+补充实际同步：2026-12-07 23:32:14 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a**，相对e71a6cf1两README diff空。非快进时立即rebase重试。
