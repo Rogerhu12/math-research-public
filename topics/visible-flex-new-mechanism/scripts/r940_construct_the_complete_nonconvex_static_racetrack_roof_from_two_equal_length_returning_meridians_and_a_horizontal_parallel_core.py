@@ -69,29 +69,40 @@ class Top:
         return a
 top=Top()
 def smoother(rec,t):
-    # Local C3 transitions preserve each original analytic piece outside the narrow joining intervals.
-    t=np.atleast_1d(t);a=rec.raw(t)
-    for knot,jump in rec.jumps():
-        near=np.flatnonzero(abs(t-knot)<3*e)
+    # The same positive axial convolution across both side profiles preserves curvature bounds.
+    # Return to the analytic shared upper circle on a fixed-width open arc, well past every join.
+    t=np.atleast_1d(t);raw=rec.raw(t)
+    if isinstance(rec,Top):
+        g0=v+.14*rp;g1=v+.30*rp
+    else:
+        g0=strong.y2+.18*(yc0-strong.y2);g1=strong.y2+.81*(yc0-strong.y2)
+    fade=np.clip((g1-t)/(g1-g0),0.,1.)
+    active=np.flatnonzero(fade>0.)
+    if not len(active):return raw
+    base=t[active,None]-e*sample[0]
+    conv=np.einsum('ijk,j->ik',rec.raw(base.ravel()).reshape(len(active),len(sample[0]),4),sample[1]*kernel(sample[0]))
+    for k,delta in rec.jumps():
+        near=np.flatnonzero(abs(t[active]-k)<e)
         for i in near:
-            x=t[i];a0=a[i].copy()
-            nodes=np.array(sorted(set([-1.,1.,*[(x-k)/e for k in rec.knots if abs(x-k)<e]])))
+            x=t[active[i]]
+            interior=[(x-knot)/e for knot in rec.knots if abs(x-knot)<e]
+            nodes=np.array(sorted(set([-1.,1.,*interior])))
             z=((nodes[:-1]+nodes[1:])[:,None]/2+(nodes[1:]-nodes[:-1])[:,None]/2*sample[0]).ravel()
             w=((nodes[1:]-nodes[:-1])[:,None]/2*sample[1]).ravel()*kernel(z)
-            conv=w@rec.raw(x-e*z)
-            for k,j in rec.jumps():
-                if abs(x-k)<e:conv[3]+=j*kernel((x-k)/e)/e
-            h=np.clip(3-abs(x-knot)/e,0,1)
-            # Seventh degree smootherstep gives a third-order joint to exact source pieces.
-            sp=poly([0,0,0,0,35,-84,70,-20]);dcoef=[sp(h),0.,0.,0.]
-            if 0<h<1:
-                slope=-np.sign(x-knot)/e
-                for k in range(1,4):dcoef[k]=sp.deriv(k)(h)*slope**k
-            da=conv-a0
-            a[i]=a0+np.array([dcoef[0]*da[0],dcoef[0]*da[1]+dcoef[1]*da[0],
-                dcoef[0]*da[2]+2*dcoef[1]*da[1]+dcoef[2]*da[0],
-                dcoef[0]*da[3]+3*dcoef[1]*da[2]+3*dcoef[2]*da[1]+dcoef[3]*da[0]])
-    return a
+            conv[i]=w@rec.raw(x-e*z)
+            for knot,jump in rec.jumps():
+                if abs(x-knot)<e:conv[i,3]+=jump*kernel((x-knot)/e)/e
+    u=fade[active]
+    sp=poly([0,0,0,0,35,-84,70,-20])
+    d0=sp(u);ds=[]
+    for k0 in range(1,4):
+        ds.append(np.where((u>0)&(u<1),sp.deriv(k0)(u)*(-1/(g1-g0))**k0,0.))
+    d1,d2,d3=ds;dc=conv-raw[active]
+    raw=raw.copy()
+    raw[active]+=np.column_stack([d0*dc[:,0],d0*dc[:,1]+d1*dc[:,0],
+              d0*dc[:,2]+2*d1*dc[:,1]+d2*dc[:,0],
+              d0*dc[:,3]+3*d1*dc[:,2]+3*d2*dc[:,1]+d3*dc[:,0]])
+    return raw
 Jet=g['Jet'];steps=g['smoothstep']
 def jcurve(data):
     return Jet(data[:,0,None],0,data[:,1,None],0,0,data[:,2,None])
@@ -158,7 +169,7 @@ def stations(n):
     knots=np.unique([y0-4*e,y0,yc0,*weak.knots,*strong.knots])
     extra=[]
     for t in np.unique([*weak.knots,*strong.knots]):
-        extra.extend(t+e*np.array([-3.,-2.,-1.,-.5,0.,.5,1.,2.,3.]))
+        extra.extend(t+e*np.linspace(-3,3,33))
     nodes=np.unique(np.r_[knots,extra]);nodes=nodes[(nodes>=y0-4*e)&(nodes<=yc0)]
     lists=[]
     for a,b1 in zip(nodes[:-1],nodes[1:]):
