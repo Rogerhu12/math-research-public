@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07 13:13 UTC。未完成，持续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-07 13:21 UTC。未完成，持续闭题。**
 [此前完整H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/387fd139ac2f602cf99ff88173337f4054ab87ea/topics/visible-flex-exact-nearby/HANDOFF.md)保留全部旧证、失败、勘误、输入身份和规则读号。已登记数学不重做；阶段结果不是结束。
 
 ## 验收、规矩与输入
@@ -10,7 +10,7 @@
 H<10000 UTF8B，题≤200000000B，md/API文本<100KB；仅源、必要参数/hash/短记录，可重生输出不存。根§12不要求独立重播/整快照副本。规则blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 642c4af0原题199934491B；445f1bcf仅将本会话37重复整H改成准确不可变历史指针，净减322711B，调整后199611780B，后续新增另计。不删数学/独有输入，不再复制整H。
 physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。原artifact47685692130在12-07 19:23:49Z过期，既有cache勿重生大输入。
-root-live浅partial sparse树12:45实际pull成功且当时干净；12:47错误宽R487通配导致取额外blob磁盘满，未作数学。恢复先把sparse改回两README及精确源路径，勿动代理树。13:08/13:12执行器502，API文本继续。/dev/shm随host重置会丢。
+root-live12:45真pull后干净，12:47宽R487通配多取blob磁盘满；13:16缩sparse仍index空间不足，未pull。新/dev/shm/e68-root-live-1318仅精确路径partial于13:19真pull成功。host重置时tmpfs会丢，稿另有Git/V8。勿动代理树。
 
 ## 中央符号与四个真实物理点
 
@@ -39,11 +39,11 @@ amplitude新490052维、25角/49系数moments全径向run47824753787首惯性已
 ## 直接接下一项
 
 6e98c07e已证P15两全自然正帽及真raw：原R495逐片绝对Riccati余修复旧粗相对失败，raw Poisson余<.053727/.050000；R521两个真平握的设计外响应与同P15双锁也已转移。植握后平核不继承非握donor极三次。
-global在写**R569**：同固定R568点完整Fredholm及非有效高压缩逆limsup≤1/.61948073。原冻结κ/双规范的投影零与删规范、改紧支极辅助列后的R527定性满射须明确分开。P3的8fb63ce4/3e394ef0已证明后者，仍无有效非线性半径/当前全零。
+**[R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)** 140fd9cf：同固定R568点完整Fredholm及非有效高压缩逆limsup≤1/.61948073<1.615已证。原冻结κ/双规范的投影零与删规范、改紧支极辅助列后的R527定性满射须明确分开。P3的8fb63ce4/3e394ef0已证明后者，仍无有效非线性半径/当前全零。
 root继续新flat-switch全8阶jet的分侧加宽正Langer领：南.0035、北.00065可行；北.0007进入真实陡blend，不能配宽A和旧小V。新模块尚待发布/合完整帽价。已证translated奇label正权相位恒等式2e296994和单伴随design20.479174，仅数值设计，无连续伴随残差转移。
 
 **真正缺口**：同一对象所有有限与高角双向Schur、足容全源的非线性解法、全Gauss角同时零；再κ=0、两真实开握后冻结同一g、C²连续精确闭嵌入族、全像5%/reach/Euclid非同余。条件几何D<4.212、Hausdorff>.21080102、reach≥1/7.5及KW>2.100不能先验收。全题入口[GAPS](GAPS.md)。做完子题继续open，不等用户。
 
 ## 实际pull与规则读号
 
-[逐次完整ledger](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)及递归前H保全部SHA/失败。root最近真pull12:45:34.191484268Z至4041ff9adfe0f67ebbbdd0d1acf35a256322a195；global12:59:37.654839276Z至cd7cbc4aa9114966c440538983400ef5c4ed3535。两README blob仍同；13:12仅API比对不是pull。所有失败保持待重试。
+[逐次完整ledger](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)及递归前H保全部SHA/失败。root最近真pull13:19:31.850897029Z至bd4430f3c0a62d422701e6e480ca98af0d4eaf37；matching13:18:29.918503239Z至3294f7c75b7178c1808f7844199048df529bc600。两README blob仍同。全部先前失败保留，不能冒作成功。
