@@ -1,0 +1,8 @@
+{
+  "source_commit": "4a1f8b55f566e81ab6460a491fc1012282152722",
+  "retained_current_manifest": "results/runs/47740856602/extension-1-H040-soft-free270-2447-two-material-sources-and-angular-face-grid/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199953833,
+  "registry_sha256": "51a403690ceb44df62c7d11b8f01d4782651cb60857db15a790587712cdecaff"
+}
