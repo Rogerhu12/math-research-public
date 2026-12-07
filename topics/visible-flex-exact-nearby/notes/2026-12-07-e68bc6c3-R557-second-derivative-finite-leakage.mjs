@@ -157,6 +157,7 @@ function currentPrincipalFull(Js){
  }return {caps,constants,rows};
 }
 return currentPrincipalFull;})();
+export {formPrice,radialPrice};
 export function priceSmallCurrentCaps(whole,turns,{radialParameters=currentRadialParameters,radialTail=actualRadialTail}={}){
  const Js=[2**18,2**19,2**20,2**21,2**22,2**23];
  const principal={baseState:turns.baseState,sides:turns.roots.map(r=>({rootDerivativesPhiQ128:r.principalQ128}))};
