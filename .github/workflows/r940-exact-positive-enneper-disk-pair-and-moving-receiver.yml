@@ -1,0 +1,34 @@
+name: R940 complete analytic positive disks and true double-ended gate
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/r940-the-separated-gauss-angle-positive-disk-pair-with-a-moving-lower-half.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  real-pair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      RESULTS_DIR: actual-positive-disk-pair
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Load the exact parameterization and numerical enclosure arithmetic
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/64b04bf4f2f5552acf9f73bfecb0c526763293dd --jq .content | base64 -d > pair.py
+          test "$(git hash-object pair.py)" = 64b04bf4f2f5552acf9f73bfecb0c526763293dd
+          python -m pip install scipy numpy python-flint
+      - name: Evaluate the fixed disks, their diameter hull and all coupled hard distances
+        run: python -u pair.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: positive-disk-pair-fixed-rim-and-world-two-jets-${{ github.run_id }}
+          path: actual-positive-disk-pair/
+          if-no-files-found: warn
