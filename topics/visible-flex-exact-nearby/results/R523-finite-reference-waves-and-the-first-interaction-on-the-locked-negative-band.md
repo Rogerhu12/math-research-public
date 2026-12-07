@@ -90,3 +90,7 @@ $$
  \frac{\|C(l)\|+\|C(r)\|+\mathrm{Var}(C)}{2N}\right\}.
 $$
 The inverse of $D_x Z+ZD_x=C$ is $\int_0^\infty e^{-tD_x}Ce^{-tD_x}\,dt$, of norm at most $\|C\|/(2N)$. Differentiate $EZE$ in the weak sense and integrate against the variation measure to obtain the estimate. For finite comparison fields one can retain the explicit signed Fourier integrals rather than their total variation. The remaining work includes the physical multiplier and opposite-direction integrals, interactions beyond first order with actual high-to-low returns, and the finite complementary Schur block. The reference estimates do not establish a full matching zero or a numerical high cutoff by themselves.
+
+## Physical end data and the complete central propagation
+
+The optical comparison lines also have explicit physical displacement and material momentum at either true turn. For time-dependent approximate left and right solutions, Green's identity prices the unobserved complete propagation by a product of their two residual norms, after one signed physical integral. The two constants on the locked band are $794903$ for a scalar residual and $1239753$ for two independent Hamilton residuals. The note also records a finite two-grid observation including material orders through 184. [End data, full dual estimate and design](../notes/2026-12-07-e68bc6c3-amplitude-material-dual-wronskian.md)
