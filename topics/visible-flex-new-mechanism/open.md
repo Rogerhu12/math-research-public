@@ -56,13 +56,13 @@ run **47897502656/J146903930116**，触b0f249bea685fdde30ab8e2c82a3012fb49f14c0�
 
 [新双圆柱滚动环面](results/R940-a-nonconvex-rolling-torus-has-one-exact-marked-conformal-class-one-total-area-and-simultaneous-strict-thickness-and-two-displacement-bounds.md)在全部实相位严格共用一个带标共形类、总面积。初径小于9.94942736，全时管半径超过初径十分之一加.00134555，同一末态的材料幅超过3.07685060、像幅超过.01229198。172527个区间盒全部核清。本物的平筒周长、宽度又严格排除仅靠插长实现精确同g。[改变两段真正弯曲侧边](results/R940-a-real-change-of-the-curved-spine-side-preserves-both-flat-cylinder-dimensions-and-total-area-throughout-the-visible-thick-torus-motion.md)可在所有相位同时修复两平片尺寸及总面积，每侧实际伸长小于.0056；该新物的周期另由物理转弯半径定价。[任材料重标的周期与面积Fourier门](results/R940-a-common-metric-at-finite-tolerance-constrains-the-area-fourier-coefficients-of-a-marked-torus-under-every-isotopic-registration.md)允许异周期、异总积和任给同调作用，给出了独立于面积密度上确界的材料坐标误差界。同一固定g的全域精化仍欠。
 
-## D cap　固定球帽、移动鞍片与有限弯曲的材料边界
+## D cap　移动鞍片穿过完整圆角的共度量材料带
 
-[固定球帽与深鞍片](results/R940-a-fixed-spherical-cap-and-one-moving-saddle-on-a-thick-sphere-pass-the-full-hard-material-test-through-two-separating-latitudes.md)给出一族完整闭球。相对光顺后全时 reach $>.464$，初径 $<4.631$；同一末态四个标记的全刚体商位移 $>1.43$，两态不全等。初闭球上任意两硬材料点之间的内距均不小于各时刻的相应空间弦。
+[整个正宽材料带](results/R940-a-plane-quadrant-carries-an-entire-positive-width-material-band-from-a-bending-saddle-across-a-rounding-and-onto-a-spherical-cap.md)从弯曲鞍片跨过平面接头与完整圆角，抵达固定球帽。带内各时刻逐材等距。原完整闭初形有一条长度小于 $1.66$ 的路径，终态同一对材料点的弦长超过 $4.04$，因此该初度量不能用于这段运动。
 
-[新的有限曲面扇区](results/R940-a-parabolic-sector-moves-the-receiving-boundary-of-the-whole-spherical-cap-through-a-finite-angle-with-the-hard-metric-fixed.md)在上帽外增加完整静圆领和真实运动的圆柱扇区，保留整个上盘的同一内禀度量。末端真实法线转过 $.0614304$ 弧度。运行 47891706924 的 220205 个有向盒给出全时几何分离，原 393216 个混合距离格保有 $>.0235$ 余量，新增 92160 个目标格保有 $>.181883$。五份全闭物形含真实边界二阶迹。初末三角网面积为 $66.5878$ 和 $54.8996$；补环还须改变物形以实现同一完整材料度量。
+[新的斜截面与第一块内球隔板](results/R940-an-entire-oblique-interior-disk-forces-a-four-unit-initial-intrinsic-distance-between-the-material-marks-of-a-mounted-saddle-and-spherical-cap.md)把同一对标记的所有初始表面路径约束在 $4.055$ 以上。全初硬外球心距隔板中心盘均超过 $.9801$，规定内球凸包直径小于 $4.79$。有限壳的计算厚度从 $.313225$ 升至 $.418187$，仍低于所需的 $.476710$。原宽条伸至 $s=.84$ 时进入圆角的一个普通切球，正在全时验证改成 $s\le.755$ 的宽主条和 $s=.73$ 至 $.806$ 的窄接头。第二个球弧标的最大弦位于中间时相，新的完整截面按 $3.666$ 计价。两个窗口的全部交叉切球、完整柔性补盘及其固定度量仍需逐项落实。
 
-此前的[深鞍片和正盘](results/R940-a-deep-initial-saddle-and-a-positive-disk-on-one-thick-sphere-pass-every-hard-material-pair-distance-at-every-time.md)也有完整硬距离证。[五片补环的物理边界响应](results/R940-the-whole-registered-complement-of-the-deep-saddle-sphere-has-measurable-boundary-response-and-density-defects.md)已测出该初态配准的密度与容量差。[同一度量的三块续接](results/R940-three-entire-exactly-isometric-pieces-of-the-outer-mixed-annulus-are-incompatible-with-the-remaining-two-roundings.md)在剩余两个圆角遭遇一条过短的真实初路径。不同圆帽、不同时间律的几何和距离证书仍分别计价。
+[最短测地在截面处的连续切向](results/R940-the-continuous-tangent-of-a-shortest-geodesic-improves-an-interior-path-separator-on-the-mounted-saddle.md)同时给出两端和折点的转角代价。保留的鞍片中心是高斯曲率的严格局部极小点，其无向平均曲率随末段时间严格变化，因此任意固定闭初像仅有至多可数个全等时刻。此前[完整圆柱扇区](results/R940-a-parabolic-sector-moves-the-receiving-boundary-of-the-whole-spherical-cap-through-a-finite-angle-with-the-hard-metric-fixed.md)是独立的完整几何结果。
 
 ## 共同完成门
 
