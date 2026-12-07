@@ -117,3 +117,19 @@ $$
  (4\cdot664+1)\frac{2\cdot10^{18}e^{-.044(4096-1328)}}{1-e^{-.044\cdot4096}}\,\|A\|_{L^2(dy/2\pi)}^2 <10^{-25}\|A\|_2^2 .
 $$
 This follows by summing the aliased weight coefficients and using $|(\widehat{|A|^2})_j|\le\|A\|_2^2$. For a single signed numerator replace $\|A\|_2^2$ by $\|A\|_2$. The unweighted squared norm has exact trapezoidal quadrature. The time enclosure treats each material, metric and trial seam explicitly. A single common cubic Taylor variable retains cancellation between the terms of a residual on a closed radial cell. At the tiny seams whose position uses the exact turn, both adjacent polynomial extensions are enclosed. The compact first and last trace are also included. Only the actual computed continuous receipts determine how close each column is to its full-cap conormal.
+
+## A change in turn Dirichlet data
+
+For any two turn traces $e,g$ choose extensions vanishing at the old cut, with energies $G(e),G(g)$ as above. One has
+$$
+ |\langle(\Lambda_{\rm raw}-B_f)e,g\rangle|\le G(e)G(g).
+$$
+Indeed the natural positive excess of energy has norm $\sqrt{\langle(\Lambda_{\rm nat}-B_f)e,e\rangle}$. The complementary energy of the trace-zero correction equals the difference between $G(e)^2$ and the square of this norm. The difference of the raw and natural forms has the product bound $\delta/(1-\delta)$ on these complementary norms, by elimination in the complete zero-turn space. Apply Cauchy–Schwarz to the two complementary energies and use $\delta/(1-\delta)<1$. R542 also gives $\|B_f\|_\infty<1.72$.
+
+Use $P_g=(1-t/\ell)_+g$ for $0<\ell\le1.25$. On the active collars $2A<30.1$ and $(2Ac^2+kD)/3<7.19$ since $b<7.526,\ |M|<1.142,\ |K|<2.477,\ W>.63156,\ b>.38822$. The unfavorable part of $-V$ is at most $3w^2|F|/W^{5/2}$ there, since $k\ge0$. The turning radii, $|u|\le1$, and $|F|<2.013\,10^{-8}$ imply that this is below $.001$ on the active collars. Consequently
+$$
+ G(g)^2\le (30.1/\ell+10.1\ell+1.72)\|g\|_2^2+7.19\ell\|g_\theta\|_2^2 .
+$$
+This intentionally loose bound suffices for the finite Fourier tails. If $b_j$ are physical-scalar cosine coefficients in the Möbius coordinate $y$, then $\|g\|_2^2\le2.51\,(\sum b_j^2+b_0^2)/2$ and $\|g_\theta\|_2^2\le22.59\sum j^2b_j^2/2$. The latter estimates follow by changing variables before integration, including the factor three in the physical derivative. The [trace checker](r508_physical_material_integral/finite_cap_trace_error.py) includes the shift to the exact turning time by evaluating the full two-row cubic Hermite polynomial there, and adds the entire finite tail through degree $268$ to the first-row truncation error.
+
+For the physical-wave designs the signed energy and the two residual numerators have maximum degrees $518$, $162$, $552$, respectively, since $h$ has degree $64$ and $L$ degree $144$. For the $2048$-point rule use $|\Im y|\le .044$, where the coordinate weight has modulus $<2.6$. The complex weights multiplying $E^2$ are bounded by $26J^{-2}$ and the one multiplying $R^2$ by $13000J^{-8}$, using $-\Re(C/J)>.243$ and $\Re(T/J)>.568$. For example the latter bound follows from $2.6/(.243^4\, .568^5)<13000$. The signed energy weight is bounded by $2.6/(.243\, .568^{5/2}\, .27^6)$. Summing the aliased Fourier coefficients by the preceding geometric series at degrees $162,552,518$ gives the respective costs $10^{-24}J^{-2}$, $6.4\,10^{-11}J^{-8}$ times the flat squared numerator norms, and $10^{-17}$ times the flat unsigned $L^2$ norm of the signed numerator. These are the smaller-grid bounds used in the complete-column computation.
