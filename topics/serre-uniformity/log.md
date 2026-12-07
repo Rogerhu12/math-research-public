@@ -223,3 +223,16 @@ R2083初建64aa0c1f26f69a3ee34df1cb751fd5eeab28d26c在07:15:33 CAS报GraphQL错�
 1165e779全文根审，kummer独审。R2052 II全节Hilbert(3,d)=1及s_T、III4参考A₁真tame3好化、IV普通反向标架、V同一p与惰素辛号、VI三进Frob/三cycle冲突均直接核读。root另直接核FK Th1(i)及此前已核的Prop6/Table5两C₄行；二处ξ分歧⇔v₂d奇⇔e₂4⇔v₂Δ奇⇔v₂X奇给a=0，未把单位二分歧忽略。两个满Ω的三处平包含均匀子值，一前一后真导子由同一个γ和j固定。p23/11的分裂q测试分别由z^{(p+1)/2}为1/ξ(q)，惰q与固定s_T共同给；原正负J、p|J和一般分母均保。δ−的v4平方分母旧Hilbert空支不登记。
 
 R2083已成功0f24fef2c932d22651f66a23c4d04da932900bb7，正文逐字核blob5f5a5e1fa172d43678f3d7ea4b60f30adfae13b3；初次CAS后即07:16双实pull恢复记录见上。仍在证明的偶4初消大B算术分量，以及双野2,p相关尖点型的量子递推，未作为已排窗口；global继续全部三号的Burgess乘积分离和原深度比较。
+
+
+## 2026-12-07 — R2085：原二处好扭余型的双歧导子窗
+
+- **R2085：二处好扭余型的双歧二分点导子窗**：[R2085](results/R2085-the-remaining-dyadic-good-twist-and-ramified-two-division-conductor-window.md)。原K=k₂、2惰，裸H₂/k在2和p均三歧，则全部有理J满足D^{5/6}f₂>p^{1/3−ε}。真正未被R2079覆盖的是原E在Q₂可二扭为好SS、v₂J≥12且3|v₂J的余型；整数及非Eisenstein全极点三倍赋值旧窗不重计。Bp中所有maximal orders的BT球计数不付h_K额外因子，正标签无+1计数给clean行；同一二旧/新奇首槽、全q范数和变化D的复尖完成一般分母窗。Siegel使阈值未有效化。
+
+冻结347077ccb81ed9dee5407799fd708cd1e8f90d0c/blobba6d271dc8e1259f259fbc34d80332c26a05f2c2全文根审。Bp全部极大序的BT根干/球计数、二处三直线整性、正j无+1以及全局类型纤维至多二逐项核；Elkies–Ono–Yang §3原页7–8的正规化最优嵌入唯一Deuring提升直接核读。真二处Std而非sign，两旧/新同一奇首槽、非底CM补项、联合短Hecke与全共轭首槽范数均保。原35b89ff末段R≤p^{3/8}经根审改为p^{5/12}，余尾所需5/12<3/4<4/5不变；最终冻结逐字核该唯一修改。明确R2079、整数R1837/2042及K≠M全三倍极点去重，不把较小旧窗再数新结论。
+
+R2084已成功10ab94cda8ae955abb2394b205f4f548bc80db0d，正文逐字核blobedecbbd3024c1b6096385306fda77f31e4a77d25。至R2084 HANDOFF本次逐字归档。height发现旧R2052的t₂20mod32、v₃J≥6、平方分母消费者本来Hilbert矛盾；其一般s_T/普通取向恒等式独立有效，R2084不受影响，空分支不重计为新结果。
+
+2026-12-07 07:36:03 UTC公库实际git pull --rebase成功HEAD0e7770fea16a182cd75bcbdbb1544538859cd818，07:36:08私库成功HEAD452f29400c131e2e1db980cc4419fc393771fcee；既有只读run47758374113新job146473960720，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:36 UTC。
+该双pull覆盖global在07:34:51的CAS拒绝。2026-12-07 07:38:15 UTC公库实际git pull --rebase成功HEADd8407dcbe3803476a39b8dc3f6ae3095a68ed848，07:38:20私库成功HEAD85c71ad3b352dde1435dac1e99c9a6c0c426b5a7；既有只读run47758374113新job146474924926，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:38 UTC。
+该双pull覆盖height在07:37:03的CAS拒绝；必须各自读取新head后重建，不回放旧树。两代理新证明保存于永久Git对象及本地pending；根审尚未完成者不改正式覆盖。原p探针未重跑。
