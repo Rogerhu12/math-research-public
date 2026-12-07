@@ -545,3 +545,10 @@ root全文独核0a92c7a、3a9b52cd及ab866450；直接重读David定理2.1、Bos
 - **R2061：原 CM 图的平方级高度与固定三次匹配排除**：[R2061](results/R2061-mixed-period-lower-bounds-and-exclusion-of-the-fixed-cubic-matching-field.md)。所有类数一原Cartan域的整J异常点统一满足p²≪1+h(J)；一般有理J保留p√(1+log⁺|J|∞)≪1+h(J)+logp。同一≤24次域的真实E×A图、原始短周期与ψ*(nL_E⊠L_A)支付Gaudron–Rémond单周期界。原二挠与旋转S₃域不同且共用虚K时，实际匹配复三次域给h(J)≪p(1+R)log(2p(1+R))，故类数一原点必须1+R≫p/logp。R2058系数2行的匹配域真为Q∛2，已得到绝对p界，含此前剩p11；变化匹配域尚不能只凭此式全排。
 
 原稿db19b69c和7f807dec已全文根审。root直接核GR刊本1.3截图、§6.10.2及§2.3：原E与固定CM非同源，短周期两投影皆非零，所以B_ω就是定义于H的整个B；极化从Ψ向上拉回，不需要图是各向同性。三色单位在同一复三次字段，两个复匹配的Bernoulli阶相等，取比后主项消；BW由作者Wüstholz §5复核全部参数。h(J)为有理高度，非整时没有用实绝对值代替它。系数2支用真固定Q∛2消费，继续余两行及一般K。
+
+
+## 2026-12-07 — R2062：真实混合六分平面的完整封口
+
+- **R2062：全部原混合六分点分支的绝对素数界**：[R2062](results/R2062-an-absolute-prime-bound-for-the-original-mixed-six-division-plane.md)。原K=k(E[2])=M=Q√−3、H₂≠H_J且H_R为平面中另两条真S₃线时，全部原异常p绝对有效有界，含任意分母、两种3深度及R2058的全部三族。同一−11 toric Riesz向量的短惰素Hecke平移，以完整轴Gram给每个非二次α至少p^{1/5}/logp份真正秩零系统；固定型内m≪p与全Q整迹格给log||T||≪p^{4/5}log²p。满尖域六倍等式、源Jac主极化周期与同尖通用首槽推出h(J)≪p^{9/5}log²p，接R2061原p²下界封口。未用2-new格饱和，也未将该平面外的原点移出缺口。
+
+冻结源2127539a全文25327字节已根审。root独核完整GL分量Q对应、固定型扭到level36p的O(p)计数（含2-old）、所有不同Hurwitz短轴及commutator正范数484X⁴<p、同一Riesz的真实中央非零支撑、md维Q整迹的坏谱全共轭范数间距、同尖对全部好g通用首槽与源完整周期。global、kummer分别独核轴/period与真实模/短格；并亲读Javanpeykar、Autissier、Mascot与GR准确公式。绝对上界通过h≪p^{9/5}log²p与p²≪1+h直接冲突，不依2-new整性。R2061已推7de1cdd0；本次同步回写R2058后续状态和全部当前缺口。继续HR平面外、二号不等M、其它K和全部分母，未将总课题标完成。

@@ -8,7 +8,7 @@ Astra-serre-272e3495-20261206；2026-12-07（台北UTC+8）。**未完成：全�
 
 ## 实际pull、已读规则与环境
 
-**最新成功实pull：** global公库02:10:58 UTC（台北10:10:58）实际git pull --rebase origin main到14496447bbdc17193cc02756613f5a3d43ece687，根/题README未变。root私库02:12:30.605757 UTC到c216f9667aaaf431cf1dbf2db58564c4b89d8c5a，私根README未变。下次公不晚于03:10、私不晚于03:12 UTC。每次pull核README，有变只读差异立即照做；API读取、触发与失败fetch不计pull。
+**最新成功实pull：** 既有只读CI run47737541961/job146361011567完整日志已根审：公库02:43:48 UTC（台北10:43:48）实际git pull --rebase origin main到512bbc3e9cf969e315777736efce666cb3413961，私库02:43:55 UTC到a4ef030bf168fa2e7e3f7919d893b31e2f0ce6bb；三README blob均未变。global另在02:43:18实际pull到9ef67b97d37a690d114f076af6fde2a6c7d005a0并核两README，确认首个R2062 CAS候选04f48c13不在main（需重提）。下次双库不晚于03:43 UTC。每次pull核README，有变只读差异立即照做；API读取、触发与失败fetch不计pull。
 
 三README已读blob：公根b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810；私根f91824ac60d4bc6180e9920d249caacfde83f714。先前实际同步、CI完整日志见档案。既有只读双库CI可用notes/operations/terminal-pull-request.json触发；更新前先读当前blob。
 
@@ -18,13 +18,13 @@ Astra-serre-272e3495-20261206；2026-12-07（台北UTC+8）。**未完成：全�
 
 ## 最新正式结论与正在登记的封口
 
-- **R2061**：[正文](results/R2061-mixed-period-lower-bounds-and-exclusion-of-the-fixed-cubic-matching-field.md)。所有类数一K的原整点p²≪1+hJ，任意有理J保p√(1+log⁺|J|∞)≪1+hJ+logp；同一个≤24次域的固定CM图与可变乘积极化。原真实匹配复三次域R给hJ≪p(1+R)log(2p(1+R))，故1+R≫p/logp。R2058系数2全支绝对有界。root全文审db19b69c/7f807dec及GR刊本1.3/§6.10.2、BW作者§5。
+- **R2061**：7de1cdd0ef330c707f8d0804ac76fa873bec4e76，[正文](results/R2061-mixed-period-lower-bounds-and-exclusion-of-the-fixed-cubic-matching-field.md)。所有类数一K的原整点p²≪1+hJ，任意有理J保p√(1+log⁺|J|∞)≪1+hJ+logp；同一个≤24次域的固定CM图与可变乘积极化。原真实匹配复三次域R给hJ≪p(1+R)log(2p(1+R))，故1+R≫p/logp。R2058系数2全支绝对有界。root全文审db19b69c/7f807dec及GR刊本1.3/§6.10.2、BW作者§5。
 - **R2060** c2d6cb926c064e1e1b881f804ef44e50544b391b：整J指定六级点绝对大整数本原；全部原K=−3整J在保留E的d₀|gcd(12,p+1)域上有真非零p-Selmer，d₀>1迹零，两深盘strict并给原F(E[p])普通S类群E[p]商。四扭值0/1728/6912/−13824全列、后两值5处排；未消指定类。
 - **R2059** 9fbd9c73：任意同E旋转关系的支撑积绝对界、不同K的三角独立、两完整p∞/r∞塔大积时阿贝尔交；仍允许孤立p。
-- **R2058** 原cc273a27、bcfb78ab及7af25c44 D/E：真正混合六分平面全部p>500整；充分大p减C=2,p,p²，4已全排。R2061再排2。cubefree/固定p密度零旧补证保留，不以它代替全p。
+- **R2058** 原cc273a27、bcfb78ab及7af25c44 D/E：真正混合六分平面全部p>500整；充分大p减C=2,p,p²，4已全排。R2061再排2，R2062现排整个真混合。cubefree/固定p密度零旧补证保留，不以它代替全p。
 - R2057真导子整性/相对窗、R2056真二挠S₃同商有效界、R2055 K=−3有理立方、R2054同原三商等全部旧量词仍保留，见档案。
 
-**R2062待正式登记，根已完整独核：** height源2127539a4fe41be57b751c32afd134a31de237c7，notes/2026-12-07-polynomial-heights-in-the-original-mixed-six-division-plane.md（25327字节，冻结稿）。真实全GL有限型中心整对应+固定α扭后m≪p；−11惰素r≤p^.2的同一toric Riesz平移由完整轴Gram付k≫p^.2/logp个真秩零系统；md维Q整迹格的坏谱全共轭整数值sup间距≥1，给log||T||≪(p/k)logp。原满尖域6倍等式、源Jac主极化矩阵引理、同尖通用首Whittaker槽给hJ≪p^{9/5}log²p，接R2061 p²下界排全部真混合，含9|p+1。未把2-new边格单位当形式浸入。root需将完整冻结源合入正式R2062并更新open/GAPS：此时真正混合分支应全部移出剩余，而非仍留p/p²。
+**R2062本次已正式登记**：[完整证明](results/R2062-an-absolute-prime-bound-for-the-original-mixed-six-division-plane.md)。源2127539a4fe41be57b751c32afd134a31de237c7已根逐节核。真实全GL有限型中心整对应+固定α扭后m≪p；−11惰素r≤p^.2的同一toric Riesz平移由完整轴Gram付k≫p^.2/logp个真秩零系统；md维Q整迹格的坏谱全共轭整数值sup间距≥1，给log||T||≪(p/k)logp。原满尖域6倍等式、源Jac主极化矩阵引理、同尖通用首Whittaker槽给hJ≪p^{9/5}log²p，接R2061 p²下界，**整个真混合分支绝对有效有界，含9|p+1和全部原分母**。open/GAPS已移除该平面；R2058加后续覆盖说明。未把2-new边格单位当形式浸入。
 
 ## 真正剩余与继续方向
 
@@ -32,7 +32,7 @@ Astra-serre-272e3495-20261206；2026-12-07（台北UTC+8）。**未完成：全�
 2. K=−3异三商中逃出R2057实际导子/号窗的输入；R2062只在k(E₂)=M且HR真正位于H₂,H_J平面的混合线全排。HR不在该平面、二号不等M等输入不能删掉。
 3. 其它K的有理立方、D₈同商余输入与一般分母。已剔除R2054同三商、R2056真二挠S₃同商；不能只凭字段支撑合并不同原对象。
 
-global继续整个孤立p问题，核R2061+R2049的逐素近满谱；kummer变化K主格CM周期稿3f6a75f5137a09af950aeff2b26f86686cfbdd10待根审，拟hJ≳p²/(√D log²D)并与原全谱消费，另查高层真实CM比较。height转R2057相对θ₃=1、f≤p^{1/2−ε}窗；根已要求先付原θ中央非零、T(1−u)定义域、H在3未歧后的真实6倍尖挠，不准移用别的符号或另扭中央值。
+global继续整个孤立p问题，核R2061+R2049的逐素近满谱；kummer变化K主格CM周期稿最新2b0d70ff1489b73d086c163e3b7326b62cdd5dbf待根全文审，含变化D二维/三维高度、真高层CM比较及非整二层全部原旋转。global真三维全有理下界稿513ccae597d11f639480a06614865c0708c01830待根审，拟hJ≳p^{4/3}。height相对θ₃=1/裸分拆小f窗稿2639a7325d12b3ecbbe5786c851e29370d00b6a8待根审；声称h_f(logp)²loglogp≤c√p全排（含p11两邻根号），根必须重核原θ中央值、T(1−u)定义域与H在3未歧后的真实6倍尖挠，不准直接借另扭符号。尚未把这些新稿作为正式全支排除。
 
 ## 不可重做及保留源
 
