@@ -43,7 +43,6 @@ def receive(a):
             req['accepted_count']==16 and req['requested_window']==dict(first_index=15,last_index=16,angles_deg=[75,80]) and
             args[args.index('--registration-sha256')+1]==req['source_registration_sha256'] and
             args[args.index('--through-index')+1]=='144','Different registered fixed-gap history')
-    owner = sha256(json.dumps(model, sort_keys=True).encode()).hexdigest()
     checkrow = prior.compact.full_schedule_reader()
     with TemporaryDirectory(dir=a.grid_dir) as tmp:
         before, after = (Path(tmp)/name for name in ('received.zip','measured.zip'))
@@ -57,6 +56,9 @@ def receive(a):
                     parent['request_sha256']==req['source_registration_sha256'] and
                     sorted(map(int,parent['nodes']))==list(range(16)) and
                     all(parent['nodes'][k]==v for k,v in req['previous_nodes'].items()), 'Changed incoming pointer')
+            # The material writer hashes its native model, including float-valued pad entries.
+            owner=sha256(json.dumps(parent['physical_model'],sort_keys=True).encode()).hexdigest()
+            require(owner=='1dc7950abe962b35f1a9372f0fa89c58e0970e03bc3f2dcc97b16a75e39286a4','Changed archived material owner')
             last=None
             for i in range(16):
                 last=checkrow(old,parent,i,last,owner)
@@ -77,11 +79,13 @@ def receive(a):
                     h['request_sha256']==parent['request_sha256'] and n in (16,17) and
                     sorted(map(int,h['nodes']))==list(range(n)) and all(h['nodes'][k]==v for k,v in parent['nodes'].items()),
                     'Changed incoming accepted nodes or control schedule')
+            current_owner=sha256(json.dumps(h['physical_model'],sort_keys=True).encode()).hexdigest()
+            require(current_owner==owner,'Changed material owner in the continued archive')
             rows=[]
             for i in range(n):
-                rows.append(checkrow(z,h,i,rows[-1] if rows else None,owner))
+                rows.append(checkrow(z,h,i,rows[-1] if rows else None,current_owner))
             require(rows[15]==last,'Changed actual 75-degree field or source')
-            doc.update(current_pointer=ref,accepted_count=n,pending=prior.unfinished(z,h,owner,n),
+            doc.update(current_pointer=ref,accepted_count=n,pending=prior.unfinished(z,h,current_owner,n),
                        stage='80 degrees accepted' if n==17 else '80 degrees pending')
             if n==17:
                 doc['accepted_80']=field(z,rows[16])

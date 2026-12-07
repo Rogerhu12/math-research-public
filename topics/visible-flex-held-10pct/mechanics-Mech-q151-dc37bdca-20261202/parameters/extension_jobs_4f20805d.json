@@ -1,19 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "320: read the original round97 two-repository main-pull record from its completed official archive; retain historical engineering source sections by verified immutable links.",
+  "purpose": "321: read the original H080 fixed/free 80-degree control using the material owner computed from each archived native model, preserving original JSON number types.",
   "jobs": [
     {
-      "name": "read-original-round97-two-repository-pull-record",
-      "script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py",
+      "name": "read-H080-fixed-free-80-and-its-75-degree-predecessor",
+      "script": "read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_original_round97_rules_pull_record_from_completed_archive_4f20805d.json",
-        "--plan-sha256",
-        "78d9e2a8e442aa48e8e1b38f21a6fba0ba2c9db21ba73c5d4e734805664d0532",
+        "--out",
+        "{out}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}"
+        "--plan",
+        "{task}/parameters/read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.json",
+        "--plan-sha256",
+        "58e0a30ae41350c02d58fa8d8a0743d10e086cbf60cc4b6af61a2c70a541a8d9"
       ]
     }
   ]

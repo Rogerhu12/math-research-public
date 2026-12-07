@@ -115,3 +115,7 @@
 ### 第320批：第97次原pull记录与历史来源索引
 
 R97原作业146379182217（47601112973、attempt46）计算及归档成功，发布失败。该批只从其官方3202字节档16027206167复制原`rules.json`，ZIP SHA `2eb9a74890861f5cfb8e0a78b8584b9e57e8e39ce307ca5ac3e64bf6ff55fbe4`；两库实际完成时间和规则差异取该原件。[固定回读任务](parameters/read_original_round97_rules_pull_record_from_completed_archive_4f20805d_job.json)。第11节历史来源文档的原99326字节以固定提交保存；50个标题与1–593行的连续分段已逐字哈希复核，当前精度仍由GAPS与后续实测表给出。
+
+### 第321批：保留原材料模型的数值类型
+
+319的80°纯读停于材料梯度身份校验，[错误原件](results/runs/47743812913/extension-1-read-H080-fixed-free-80-and-its-75-degree-predecessor/output/failure_H080_fixed_free_80_read.json)为79字节，SHA `65908b8df80d00668817dd02227d76d66d43a636b0a1fceac13fb8838939b9c5`。原指针的指垫数以256.0、1.0存储，登记副本为256、1；数值相等而重编码的JSON哈希不同。321从两个官方档各自的原指针模型计算身份，仍核每一实际场和梯度，并绑定已受[313原件](results/runs/47730851445/extension-1-read-H060-H080-fixed-free-and-H040-soft-synchronous-actual-windows/output/H080_fixed_free/actual_held_window.json)的材料owner `1dc7950abe962b35f1a9372f0fa89c58e0970e03bc3f2dcc97b16a75e39286a4`。该原件12120字节，SHA `c4b40df532e6a0f82e16d1fd45ebd318af5918de0854bfcbcba096056a56d7e9`。不新增80°求解。

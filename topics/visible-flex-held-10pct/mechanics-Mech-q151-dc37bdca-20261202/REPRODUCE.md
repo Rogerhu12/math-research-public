@@ -201,3 +201,7 @@ node scripts/receive_a30_M13_measured_minimum_and_adjacent_M11_observables_4f208
 ### 第320批
 
 [规则原档回读任务](parameters/read_original_round97_rules_pull_record_from_completed_archive_4f20805d_job.json)只复制原第97次双仓pull记录，没有新clone或力学积分。历史[第11节原数据入口](notes/section11_sources_4f20805d.md)的每节指向提交`5db3f084c5a83e0425fc153b7729ba7e2796c297`中的原文，完整SHA `99e76ce3c41f418d37ad84bc96b70e6221e4ca4e37f52aca0dd772810ca74be1`，各分段包含原换行。
+
+### 第321批原模型身份修复
+
+80°纯读沿用319的计划SHA `58e0a30ae41350c02d58fa8d8a0743d10e086cbf60cc4b6af61a2c70a541a8d9`与同一job。修订脚本9504字节，SHA `93d45b40e27baf48bbaee4d70aea5d6f8e17addfe2c8a4a928e4a3c3767302ad`；按原ZIP中的模型数字类型生成材料owner，并要求前后owner一致及每个原NPZ的owner、x、raw梯度和尺寸正确。登记副本仍逐值比较，不用其重编码字节代替原模型身份。
