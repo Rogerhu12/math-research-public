@@ -146,3 +146,44 @@ need the genuine rigid-seat insertion, the whole-time geometric tube,
 both congruence amplitude checks and the fixed-target refinement. These
 obligations are not removed by reducing the many-time metric problem to
 one complete static sphere.
+
+
+## Fixing the material metric during refinement
+
+There are two different spheres in the computational notation. The saved
+physical reference is an auxiliary parameter domain $M_{\rm ref}$. The final
+material domain for the rotational carrier can and will be the **fixed
+standard sphere** $M_*=\mathbb S^2$. Once a coefficient vector $a_*$ has been
+chosen, fix
+$$
+g_*=e^{h_{a_*}(z)}g_{\mathbb S^2}.
+$$
+For every candidate pair $(F,q)$ with a genuine global diffeomorphism $q$,
+the physical embedding on this same material surface is
+$$
+\widetilde F=F\circ q^{-1}:M_*\longrightarrow\mathbb R^3.
+$$
+Equation (1) is exactly $\widetilde F^*e=g_*$. If its quadratic-form error
+relative to $q^*g_*$ is at most $\varepsilon$ everywhere, pullback by $q^{-1}$
+gives the same relative bound for $\widetilde F^*e$ against the one fixed
+$g_*$. This is invariance of a quadratic-form inequality under an invertible
+linear change of tangent coordinates.
+
+Consequently the numerical coefficients of $q$ may continue to change when
+the physical and coordinate approximation spaces are refined, while the
+material metric $g_*$ remains fixed. The radial coefficients $a_*$, their
+cutoffs, period, hard collar, inserted component and motion interval must
+remain fixed in that refinement experiment. Continuing to refit $a$ and
+calling the resulting smaller residual a fixed-metric convergence sequence
+would not establish the required claim.
+
+The hard map $q_0(s,v)$ is identical for every candidate. Thus hard material
+marks, the component's material domain and the $4.00$ arclength clock
+correspond to exactly the same points and rotations of $M_*$. The moving
+carrier is $\widetilde F\circ R_\theta$ with
+$\theta=\sigma t\,4.00$. Replacing the one fixed material subdomain by the
+actual inward panel defines its metric from the one initial panel; on its
+open boundary collar this agrees exactly with $g_*$. That produces a fixed
+metric on the complete decorated material sphere whenever the carrier
+equation is solved. The physical tube and noncongruence obligations remain
+as stated above.
