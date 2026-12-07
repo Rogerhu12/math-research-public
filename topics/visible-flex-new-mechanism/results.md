@@ -263,3 +263,7 @@
 
 - [A uniform positive total of negative curvature on each half of the registered racetrack sphere](results/R940-each-half-of-a-thick-sphere-carrying-the-registered-racetrack-shift-must-pay-positive-total-negative-curvature.md)
 - [Radial rigidity of compact surface bendings and fixed ambient Möbius transforms](results/R940-a-fixed-nonsimilarity-Mobius-transformation-cannot-preserve-common-metrics-on-a-nonrigid-closed-bending.md)
+
+- [正宽共度量材料带跨越鞍片、平面接头、整个圆角与球帽](results/R940-a-plane-quadrant-carries-an-entire-positive-width-material-band-from-a-bending-saddle-across-a-rounding-and-onto-a-spherical-cap.md)。
+- [第一斜截面强制两材料标记的全初内距至少为 4.055](results/R940-an-entire-oblique-interior-disk-forces-a-four-unit-initial-intrinsic-distance-between-the-material-marks-of-a-mounted-saddle-and-spherical-cap.md)。
+- [最短测地穿截面时的连续切向提高距离下界，并给出鞍点无标见证](results/R940-the-continuous-tangent-of-a-shortest-geodesic-improves-an-interior-path-separator-on-the-mounted-saddle.md)。
