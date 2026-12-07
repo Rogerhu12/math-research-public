@@ -48,3 +48,29 @@ With comparison weights \(50,70,90,120,200,450,1000\), the seven strict real-par
  \over .1464809701-.0526-(.0001+\sqrt{.00530})^2}<12.
 \]
 From lowest to highest range the [exhaustive integer sieve of R560](2026-12-07-e68bc6c3-R556-finite-angular-resonance-sieve.mjs) retains \(8339,8313,4158,3049,1800,1735,20748\) possible positive magnitudes. Run its exported \(\mathrm{finiteCandidates}(2^{p+1},4T)\), retain \(j\ge2^p\), and take upper exponent 60 for the last range. The SHA256 of the sorted comma-separated decimal magnitudes is **f2c7fc87c0b6c22c9344788d8ea92da67be3065c3f780fee669d299d41e123d6**. There remain up to 80,910 finite angular magnitudes, counting the whole interval below the first cut. Their coupled Schur complement and a full nonlinear solution remain open.
+
+## Nonuniform lower cutoffs and the finite border
+
+At the same R556 field we can place the lowest band at any of the four cutoffs below. Its upper endpoint is always 65536. The other six lower endpoints in descending order are \(2^{21},\ldots,2^{16}\). All four projected inverses have norm **below 12** including the full retarded propagation and both actual cap graphs. Each row gives one independent compression. The last column counts the entire complementary list of possible unsigned angular magnitudes including zero, over the full R560 interval for \(b\).
+
+| Lower cutoff | Distance thresholds from highest to lowest band | Finite magnitudes |
+|---:|---|---:|
+| 24576 | 210, 1630, 1990, 3930, 4190, 4650, 10560 | 79351 |
+| 26624 | 200, 1610, 1960, 2330, 2550, 2880, 5790 | 63540 |
+| 28672 | 200, 1610, 1960, 2080, 2300, 2610, 4930 | 62225 |
+| 32768 | 200, 1600, 1950, 1780, 1990, 2280, 3880 | 62229 |
+
+Above \(2^{60}\) keep the previous partition into \(E_{384}\) and its full complement. The top threshold in this table applies below \(2^{60}\). This preserves the exceptional square and the large-diagonal estimate for its finite directional head. The larger complementary diagonal above \(2^{60}\) exceeds the new top lower bound.
+
+**Weighted full mass.** In the [R556 radial oracle](2026-12-07-e68bc6c3-R556-radial-optical-potential.mjs) use \(\texttt{--graph-weight}\). Integrating the absolute radial numerator divided by \(z\), with the extra factor \(q^{-1/4}\) on each actual closed leaf, gives bounds \(156.434544,2823.354881\) on 41068 and 60102 leaves. Multiply each by the true footprint density \(1.38518\). For the three other interior masses in the seven-band proof use \(q^{-1/4}<2.801,4.890\) respectively. In the root layer let \(d=.0008,\ q\ge\mu t\), with \(\mu=20.35,2.1964\). The two pointwise powers with unweighted integrals \(C_{-},C_{+}\) cost at most \((\mu d)^{-1/4}(2C_-+6C_+/5)\) after weighting. Add the same southern midpoint-overlap charge as above. This proves \(\int_S H<1434,\ \int_N H<4427\). Put \(Y_e=1.21582\int_e H,\ Y=7127>Y_S+Y_N\) and \(I=Y_S^2/2+.329Y_SY_N+.104Y_N^2/2\).
+
+**Second projection on both exterior factors.** Write \(K(J,m)=\lfloor.701J\rfloor-m\) and \(e_m=\min(Y,2\,10^{21}e^{-.00360m})\). For \(J_i\ge J_j\), use \(k=K(J_i,m), l=K(J_j,p)\) and \(a=700\). The complete ordered interaction before the exterior normalization costs at most
+\[
+ g(k) I+g(l)e_mY+g(k-a)e_me_p
+       +g(l-a)e_{m+a}e_p+103e_{m+a}e_{p+a}.
+\]
+First project the \(i\) factor to \(\ge k\); within its discarded part project the \(j\) factor to \(\ge l\). In the joint low remainder project first to \(k-a\le|n|<k\), then on the other side to \(l-a\le|n|<l\). These projections partition only the two external factors. Each projected-high term uses the full one-sided impulse bound at its smaller edge. The last term uses unrestricted propagation. Multiply by \((2/3)1.000003\) for the physical row. The calculator minimizes over a finite list of \(m,p\), using certified one-sided constants even for \(k<8192\). Very separated wave pairs use their actual upper low endpoint when applying R573.
+
+**Rectangular polar prices and final inverse.** The [current cap decomposition](2026-12-07-e68bc6c3-R557-three-lines-complete-caps.md) gives the signed radial graph in factored form. Its cost between bands \(i,j\) is at most \(\sqrt{r_i r_j}\), using the bounds for the absolute radial diagonal on each exterior column. The other whole-form terms cost at most their combined price at the smaller cutoff by compression. Take the minimum with the earlier full estimate there. The northern adjoint has the same prices. This specific factorization is used only for the radial term. Both cap products still sum over all retained intermediate bands.
+
+In the [comparison calculator](2026-12-07-e68bc6c3-R566-seven-current-angular-bands.mjs) use \(\texttt{--lower=24576}\), \(\texttt{26624}\), \(\texttt{28672}\) or \(\texttt{32768}\) with the same option name. The weights are \(50,70,90,120,200,450,950\); the minimum of the seven directed real-part pivots exceeds \(250,262,322,322\), respectively. In every case the exceptional square is below .0526 and the sum of squared exceptional cross bounds divided by those weights is below .0069. The above reconstruction formula with .0069 in place of .00530 gives less than 11.792. For the 28672 cut the exhaustive integer sieve retains, in ascending bands, \(8140,3616,3185,2884,2718,2233,10777\) possible positive magnitudes. The SHA256 of their increasing comma-separated decimal list is \(\texttt{770f06bd83cd9e2a809b9924fc136e61b61b39e2e0a692dd06b53082e1e7e58a}\). The coupled finite equations on the complementary list remain to be solved.
