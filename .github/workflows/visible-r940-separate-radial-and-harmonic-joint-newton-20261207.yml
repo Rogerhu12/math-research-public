@@ -1,0 +1,94 @@
+name: Solve the true waist and radius with a separate richer harmonic coordinate space
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261207-separate-radial-and-harmonic-joint-newton.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {phase: .025, hard: 16009271909, sum: 'e570c15667845c039a670a7f5dfc395cc3001436568c8f3d17cda91a006c0c7c', file: '3-combined-low-eps0p02-complete-real-negative-belt.npz'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CONFIG_PATH: 'topics/visible-flex-new-mechanism/computations/20261207-separate-radial-and-harmonic-joint-newton.json'
+    steps:
+      - name: Recover the unchanged actual whole-cap field and the new discrete radial adjoint
+        run: |
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
+          test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/dfa4405b97782476fce340cc33dfc51b200d7281" -o squared.py
+          test "$(git hash-object squared.py)" = 'dfa4405b97782476fce340cc33dfc51b200d7281'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16005963481/zip" > initial.zip
+          echo '375ef4fad14dd9a66f86f5a0e4abb25ed7896f2ba434f9ccce0ef03645c093a4  initial.zip' | sha256sum -c -
+          unzip -oq initial.zip 'd180-phase0-whole-upper.npz' -d reference
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16006328926/zip" > cap.zip
+          echo 'f4121dfde193d07f8b7a8968ea63a148ec8083c1cf410d085402f28c5a37b5a7  cap.zip' | sha256sum -c -
+          unzip -oq cap.zip 'cut-cap-0-*.npz' -d cap
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${{ matrix.hard }}/zip" > belt.zip
+          echo '${{ matrix.sum }}  belt.zip' | sha256sum -c -
+          unzip -p belt.zip '${{ matrix.file }}' > actual-hard.npz
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/6a76b5f4cb92e476e34a61dd226cdbf99791d5c3" -o harmonic.py
+          test "$(git hash-object harmonic.py)" = '6a76b5f4cb92e476e34a61dd226cdbf99791d5c3'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16010672907/zip" > retained.zip
+          echo '56e1bd8f09a8f8f7b99cc6f1f1a3592d19e38bab17d084cb4fed112d9973bca6  retained.zip' | sha256sum -c -
+          unzip -oq retained.zip 'full-developed-sphere-*.npz' -d stored
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16012331518/zip" > previous-actual.zip
+          echo '14a6f0e1e72f5d597fdb029673cc663568bb349fbf740b934b593177cfb4509f  previous-actual.zip' | sha256sum -c -
+          unzip -oq previous-actual.zip 'actual-global-radial-adjoint-final.npz' -d previous
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/ad4462e49d4c99439ef54f29bb4e64c9bb53a957" -o old_adjoint.py
+          test "$(git hash-object old_adjoint.py)" = 'ad4462e49d4c99439ef54f29bb4e64c9bb53a957'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/462b783903571599891ef0397c00717434417248" -o focal.py
+          test "$(git hash-object focal.py)" = '462b783903571599891ef0397c00717434417248'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16017080908/zip" > retained-joint.zip
+          echo '5cebe1edcb4c473d6139717a10cedbceaf16afeb367fc0b2ae1645843aa843a9  retained-joint.zip' | sha256sum -c -
+          unzip -oq retained-joint.zip 'actual-joint-waist-cap-state.npz' 'actual-focal-cap-current.npz' -d joint_previous
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16017930058/zip" > fixed-refinement.zip
+          echo 'b9bfc5e9c1c6db6526ca657e356bd4fabe4d75056de9bfb94fe194d885c7b2e2  fixed-refinement.zip' | sha256sum -c -
+          unzip -oq fixed-refinement.zip 'actual-retained-joint-waist-4096.npz' -d refined
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cf0650b91c5915d3b656e6309aedc98aaf615b8f" -o convex_newton.py
+          test "$(git hash-object convex_newton.py)" = 'cf0650b91c5915d3b656e6309aedc98aaf615b8f'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${CONFIG_PATH}?ref=${GITHUB_SHA}" -o params.json
+          git hash-object params.json
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/f8ab85926ce1375cc08e4fe6632350745f0ec4a6" -o boundary.py
+          test "$(git hash-object boundary.py)" = 'f8ab85926ce1375cc08e4fe6632350745f0ec4a6'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9200877cd5d98b6ef010043d4e805c58c9a316d9" -o waist.py
+          test "$(git hash-object waist.py)" = '9200877cd5d98b6ef010043d4e805c58c9a316d9'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/e5e13cbe5a2428eb62bb638c11411fc2f0ee15d6" -o joint.py
+          test "$(git hash-object joint.py)" = 'e5e13cbe5a2428eb62bb638c11411fc2f0ee15d6'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/6d6ce8c7c900e1c6f142b7eaa53913673ceeebc3" -o exact_lift.py
+          test "$(git hash-object exact_lift.py)" = '6d6ce8c7c900e1c6f142b7eaa53913673ceeebc3'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/538e9f8a7aa9a9df9e3d7989900fa3b7495f7d71" -o fixed_refine.py
+          test "$(git hash-object fixed_refine.py)" = '538e9f8a7aa9a9df9e3d7989900fa3b7495f7d71'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/d1d0795032dd77459830bb8ef10c871bc2566501" -o refined_joint.py
+          test "$(git hash-object refined_joint.py)" = 'd1d0795032dd77459830bb8ef10c871bc2566501'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/a5d6c4163823914958baa444959790976be3c9da" -o harmonic_study.py
+          test "$(git hash-object harmonic_study.py)" = 'a5d6c4163823914958baa444959790976be3c9da'
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16019374093/zip" > corrected-joint.zip
+          echo '1550e65209218f66016cbc3951dea662c00e940147a203e34d185df8d6e1e31b  corrected-joint.zip' | sha256sum -c -
+          unzip -oq corrected-joint.zip 'actual-focal-cap-current.npz' 'actual-joint-waist-cap-state.npz' -d corrected_previous
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cd68dfe35d57ffc4556794104de47d00b4ea71ee" -o separated.py
+          test "$(git hash-object separated.py)" = 'cd68dfe35d57ffc4556794104de47d00b4ea71ee'
+          python -m pip -q install numpy==2.5.5 scipy==1.18.1
+      - name: Move the real waist and radius through the separate full harmonic response
+        run: |
+          python -m py_compile separated.py harmonic_study.py refined_joint.py exact_lift.py fixed_refine.py joint.py boundary.py waist.py belt.py convex_newton.py focal.py old_adjoint.py harmonic.py squared.py
+          python separated.py --config params.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-separated-radial-harmonic-joint-${{ matrix.phase }}
+          path: out/
+          if-no-files-found: warn
+          retention-days: 45
