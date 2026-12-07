@@ -6,9 +6,9 @@
 
 ## 同步、授权与恢复
 
-两仓库已实际blob:none部分克隆；私库QUEUE普通CLI推4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。三README全读，blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次实际pull后立即读三规差异、至少每小时；NFF立即重拉重推，不强推。最近原生actual pull/read8f07d8ba7433458db220ed2b64ff8656e8e8628d，三规空，普通CLI成功推74834aab166e5c8a334164f1aa2018dbfd54a942。10:54宿主离线，按根8/17小UTF8回退；API取main三规则blob仍相同，不冒actual pull。
+两仓库已实际blob:none部分克隆；私库QUEUE普通CLI推4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。三README全读，blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次实际pull后立即读三规差异、至少每小时；NFF立即重拉重推，不强推。原生已恢复；最近actual pull/read8a7e7aafbba0be0a8bbafb7caab46e98d8127533三规空，普通CLI成功推fd59c72cd96cdcc05c0c4460acac443597f3b261。完整每次读取表见末节；API读取不冒actual pull。
 
-[前完整H](https://github.com/Rogerhu12/math-research-public/blob/8a58a3f9a0f4638624fe099190388216a26c55e0/topics/visible-flex-larger-amplitude/HANDOFF.md)保存所有此前结果、科学/公共回执及412d0489/174ef4/eeedf历史导航；全部未知原件责任沿GAPS/open保留。根15已退19份可重算记录与自然完成Run65/67/71/74/75/76生成JSON，完整数学报告、独立输入/参数/源码与逐项恢复方法留retirement note。Run73未知尾段保留。退Run65/67仅48551B派生JSON；21个绑定源/参数全部仍在，完整证明与恢复方法留存。
+[前完整H](https://github.com/Rogerhu12/math-research-public/blob/8a58a3f9a0f4638624fe099190388216a26c55e0/topics/visible-flex-larger-amplitude/HANDOFF.md)保存所有此前结果、科学/公共回执及412d0489/174ef4/eeedf历史导航；全部未知原件责任沿GAPS/open保留。根15已退19份可重算记录与自然完成Run65/67/71/74/75/76生成JSON，完整数学报告、独立输入/参数/源码与逐项恢复方法留retirement note。Run73未知尾段保留。退Run65/67仅48551B派生JSON；21个绑定源/参数全留。另自然exit0 Run149仅退27718B派生JSON，五独立科学源/参数、完整request/delivery及R1185全证明全留；固定历史/逐项身份/完整恢复均入retirement note。
 
 ## 当前主线：真实闭体
 
@@ -18,7 +18,7 @@ spatial的[全角Jacobi完整源](notes/2026-12-07-complete-angular-jacobi-match
 
 新方向复用相邻完整R371：每个固定光滑正K旋转盘且向外a′>−1，P≥4的方向曲率全幅图返回真正整盘、两个低阶标量与另一完整边界函数。根已全文审读cc97ff50。wide实际首次严格正K口s≈.635968/r≈.990182/a′out≈−.450053/K≈.063919；把全正肩并入端帽，避免椭圆区正向Cauchy推进。spatial负责极正则spin2全盘算子，oscillator负责真实负肩/低0和2/另全行/位姿匹配，global检查整体存在路线与完整缺口。R371不付耦合存在、任意谱曲率预算或闭体法管；R1386完整正盘metric与spin源码已根原生复核：独立旧帽J8/18实际G2.824e−11、Gauss2.291e−11；过腹真圆/非圆帽也实返。R1386公共47802341193已实际返回：同参考J5/8/11全角Gauss1.21e−7→2.29e−11→2.44e−15，实际G约2.82e−11；CI读2235f12524160415f5d23e0f4cba29d0c40c940d三规空。新compact高幅帽实际C约7.82，正重设计同g与真全边行。旧warm负肩的全角框架不闭；从强腰纯Cauchy全q重建发现旧切口曲率过高，改保.02硬核的短肩，仍未与真帽闭合。
 
-[全冷强肩—正帽完整源](notes/2026-12-07-true-hard-shoulder-and-whole-cap-matching.md)已刊六个自足文件及全部输入公式：从同一硬腰纯Cauchy全q出发，真XYZ曲率与处方II分列，多片全正帽/隐式返回/单姿二jet和同g双圈完整驱动均给出。公共47806487317/job146585640149正在真实运行，未借代理未返输出作证。
+[全冷强肩—正帽完整源](notes/2026-12-07-true-hard-shoulder-and-whole-cap-matching.md)已刊六个自足文件及全部输入公式：从同一硬腰纯Cauchy全q出发，真XYZ曲率与处方II分列，多片全正帽/隐式返回/单姿二jet和同g双圈完整驱动均给出。公共47806487317/job146585640149已完整实际返回：同短A的512/1024/1536全q实际G1.23e−5→3.11e−7→1.56e−8，max实际C→3.600000002；旧长肩实际C9.636。固定angle帽J11/15的低C2差−.738/−.760、位置缝约.132、帽C4.78/4.84；同g双圈内n差.8598，仍未闭。完整量/身份与CI actual read5065517f1c1a88509f0c3b1e7f1c86a77787f476三规空已入note。
 
 oscillator完整signed/full_mean源及公共47783870162已付：J9真材料n均差−1.36e−11，固定径向word J12/16/20又回约−5.64e−7/−7.68e−7/−4.42e−7，末G3.52e−5/CD10.399/材料.1570D/二jet缝.00865。refine仍省C端行且腰gap未知，非完整闭问题精化。当前全角新BVP保留全C端行、真原材料均值与自由腰e；不能借旧物体证书。
 
@@ -36,7 +36,7 @@ R1365真闭球ppm/足厚但材料.132099–.155239D且同像；R1366/68/72各强
 ## 小闭环面整个同g精化
 
 R1373/74/76同ce3/e75闭环面严格全时Gram<7.56243e−7、D<2.749994、reach≥.275、δE>0，但材料全相<.01015D。全部1925签名频率/三复系数固定（g内容3980db34/canonical9ece）；公共47737425084末17a6全4096盒G<2.674e−9。
-公共47755190516完整后续160×8×3和192×10×4，整个g逐字不变，1f1dd209全8192盒G<3.32e−10、cecc52eb全16384盒G<2.75e−10；artifact16041571835/ZIPd3a152a9。全部pass达评价上限，原容差及宏幅仍欠。新soft-block公共47780439532/job146497828534从同cecc52、同g/域/基仅降可逆坐标floor到1e−7，10:41仍运行，未冒未返结果。
+公共47755190516完整后续160×8×3和192×10×4，整个g逐字不变，1f1dd209全8192盒G<3.32e−10、cecc52eb全16384盒G<2.75e−10；artifact16041571835/ZIPd3a152a9。全部pass达评价上限，原容差及宏幅仍欠。新soft-block公共47780439532/job146497828534从同cecc52、同g/域/基仅降可逆坐标floor到1e−7，已实际完整返回：末state2afb82b2全16384盒G<2.80e−10，略差于原2.75e−10；三个pass均到12评价上限。全g逐字相同，角2/时0残差仍主导，继续解真实耦合低模。CI actual reada43df6b4e8c226e62fb3b8a7ed1df0b1c4717559三规空；完整回执在whole-frozen note。
 ## 后续每次实际 pull 的规则读取
 
-最近读取完整提交 `87efbbc6c14d3658219ef2f993e91adbb7ff8539`；与上次读取相比，根、课题及定义 README 均无变化。此前读取全表见[固定历史H](https://github.com/Rogerhu12/math-research-public/blob/74834aab166e5c8a334164f1aa2018dbfd54a942/topics/visible-flex-larger-amplitude/HANDOFF.md)；此后已记录的实际读取提交（前缀唯一）：`8f07d8ba7433`, `a044bb23b436`, `709e8fe7c54e`, `9397fea8f2a2`, `a0dcc21f056b`, `87efbbc6c14d`。每次 push 前均重新 pull --rebase；非快进即重复。
+最近读取完整提交 `8a7e7aafbba0be0a8bbafb7caab46e98d8127533`；与上次读取相比，根、课题及定义 README 均无变化。此前读取全表见[固定历史H](https://github.com/Rogerhu12/math-research-public/blob/74834aab166e5c8a334164f1aa2018dbfd54a942/topics/visible-flex-larger-amplitude/HANDOFF.md)；此后已记录的实际读取提交（前缀唯一）：`8f07d8ba7433`, `a044bb23b436`, `709e8fe7c54e`, `9397fea8f2a2`, `a0dcc21f056b`, `87efbbc6c14d`, `8a7e7aafbba0`。每次 push 前均重新 pull --rebase；非快进即重复。

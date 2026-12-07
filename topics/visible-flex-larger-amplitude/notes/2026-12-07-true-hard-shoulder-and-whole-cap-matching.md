@@ -62,3 +62,30 @@ python -B r371_positive_two_circles.py --width .15 --k .25 --tail .012 --d .006 
 The cap metric also uses its explicit default de=.001. Each NPZ is a generated runtime output, not an independent mathematical input and not stored in Git. Recompute it from the stated full cold producer. Refining the discretization keeps the complete physical formulas and all their independent parameters fixed. A comparison of A, B, the longer shoulder or a different cap profile changes the mathematical object.
 
 The last command uses a distinct full piecewise design: at s_a=.17 it joins the true shoulder to the explicit polynomial positive metric, then continues both constructions over the same positive collar to s_a+.006. From pole outward the latter circle is the inner one. The outer high directional profile and full inner n discrepancy are both measured. [R372](../../visible-flex-exact-nearby/results/R372-global-positive-overlap-comparison-and-one-actual-scalar-mean.md), fully read at blob 92a8a929c53c6409d777eda0469d681ffef4bb40, proves equality if two actual positive solutions on one entire positive annulus satisfy these two true scalar profiles. It does not turn finite residuals into equality or supply the coupled fixed point. The whole closed body still needs common physical jets, full spatial closure, actual geometry and the prescribed same-input refinement.
+
+## Complete public return of the literal cold chain
+
+Public [run 47806487317](https://github.com/Rogerhu12/math-research-public/actions/runs/47806487317), job 146585640149, completed successfully at 11:05:52 UTC on 2026-12-07. It actually pulled/read 5065517f1c1a88509f0c3b1e7f1c86a77787f476; all three README differences were empty. Python 3.13.18, NumPy 2.3.5 and SciPy 1.17.0 ran the six entire files with every Git/SHA identity checked. The independent elliptical-cylinder audit returned actual maxima 7.499999999999473, 7.499999999996262 and 7.50000000000468 at 64/128/256 angles while its supplied form curvature remained .05. The implicit cap response had projection error 3.0215728908832386e-16 and central-difference relative errors 2.1864118780121656e-11 (boundary) and 2.301130709118982e-11 (cut radius).
+
+For the same complete short-A formulas, q/maximum-step refinement gives:
+
+| q / maximum step | Maximum actual Gram defect | Actual terminal C | Maximum actual C over the sampled shoulder |
+|---|---:|---:|---:|
+| 512 / .0003 | 1.2285232515146116e-5 | 3.212590964782202 | 3.6000239357026778 |
+| 1024 / .00015 | 3.110869831818959e-7 | 3.2106126971790863 | 3.600000517396167 |
+| 1536 / .000075 | 1.5602171365572738e-8 | 3.2108069048442704 | 3.6000000020707006 |
+
+All three end at s=.17 with r=.8675194730326967, outward-cap slope -.084944131563514 and K=.25. The finest frame gap is 1.3294001282e-7 and r times the n mean is .9931563423446719. These remain open, sampled shoulders. The separate short-B design ended at s=.37 with Gram 4.108256848258169e-6 and terminal actual C=3.0323625832614542. The original long design ended at s=.6359680873261179 with actual C=9.636017414905126 and Gram 2.8888622273017425e-5. Its old warm trace is not a substitute for this true full-q Cauchy result.
+
+The two complete angle-metric caps used exactly the literal parameters above:
+
+| Cap J / local radial degree | Actual sampled Gram | Full-angle Gauss error | Actual sampled C | Returned low directional differences (0,2) | Actual mean rn difference |
+|---|---:|---:|---:|---|---:|
+| 11 / 10 | .00018207398466185687 | .004867004781943518 | 4.784827858672346 | -.08140516340190307, -.737735943428122 | .06174371296980867 |
+| 15 / 12 | .00004261413002171199 | .0044236375017353 | 4.836606562923909 | -.0655049962178933, -.7602869020245281 | .06139433395832496 |
+
+For J=15, the actual full position discrepancy is .13219003545571398; the three frame discrepancies are .6893533794714543, .3424200696936754, .6884865451682476, and the ss/sq/qq discrepancies are 2.0636150593, 1.4654184515, 1.1420649267. Its omitted prescribed high directional coefficient L1 is .05382824598765964. Thus the retained-input solve and the actual spatial seam remain distinct and this cap is not a closed solution.
+
+The separate explicit polynomial common-collar run reached inner s=.176, normalized cap radius .9931095969502578, r=.8680248775630535, outward slope -.08346530337077929 and K=.3175292632739696. Its true-shoulder inner Gram was 3.3329098381528695e-7. The cap's outer low differences were -.09329542499336174 and -.6477696872383691; outer full n discrepancy .8462538140489211, inner full n discrepancy .8597870661119819, and inner mixed-row discrepancy 1.3651239001187963. The inner n mean/cos2/cos4/cos6 differences were approximately .05321978, -.11400774, -.54006246, -.24633599. This is a measured failure of matching, not the equality hypothesis of R372.
+
+Artifact 16054291283 contains 22 runtime files in 7,493,657 ZIP bytes, SHA-256 a942de6ac2445932d14b42f05b5464be640e1299b1f21e7d3723bcafde99a337. Root read the full scientific stdout, source checks and uploader identity. No separate ZIP download is claimed. All generated states remain runtime outputs; the complete mathematical formulas and all six sources above remain the inputs. Neither this refinement nor either cap gives the missing closed body, its global tube, or the complete fixed-input movie refinement.
