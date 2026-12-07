@@ -6,6 +6,8 @@
 
 ## 当前实际接续
 
+[全packet材料电影](notes/2026-12-07-r1330-packet-material-movie.md)现公开完整三源和零控制入口。两真网训练一个一般材料g与全部XYZ，完整时间函数/闭C²延拓已定义；四网49相位仍只是数值审核。已完成的小run独立误差从.00380430升至.00380738，不冒改进或新reach；下一实际公有全规模解正接续。
+
 [R1378](results/R1378-a-regular-elliptic-polar-core-with-a-sign-changing-outer-ring.md)给新的精确有理极盘输入：0≤b≤.11不动rim半径/斜率，b*约.07844405后外圈负K而固定v≤.917内核K>.013，整盘0<r_s≤1。可把真正Dirichlet帽切在内核并让剩余原λ进入GC；一个电影必须选定一个b并固定整个g。实际高支数值已穿负K口，但J12整世界Gram.00685/CD11.5784、材料仅.1470D，仍须继续改全肩/帽和同g精化，不能当已构造闭等距族。
 
 [R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md) 的同一完整ce3环面对canonical e75已严格全域ppm；[R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md) 进一步付全时嵌入和正像差，[R1376](results/R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md)再付同体全部时间reach≥.275，但全相位材料上界<.01015D，不能达宏幅。真正保全部e75系数不变的一步后继8ce4已严格Gram<6.15537e−7，仍欠到原容差的持续精化。宏幅路线继续从R1365已证闭球改变整个Cartesian物面与完整腰谱，或从S4双spindle解全时共同g；两路各自核全闭体和厚度，不拼证。
