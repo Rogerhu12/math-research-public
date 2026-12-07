@@ -1,0 +1,80 @@
+{
+  "angleBoxes": 1024,
+  "distances": [
+    0.001,
+    0.003,
+    0.006
+  ],
+  "sides": [
+    [
+      {
+        "cells": 101,
+        "massLower": 0.82701661361471,
+        "thirdUpper": 4.6900657338222285,
+        "baseFtauUpper": 2.628946828466138,
+        "auxiliaryPrimeUpper": 2.1144927333594237,
+        "absArate": 0.10007303333202712,
+        "absAsecondOverA": 125.79061636634418,
+        "absDrate": 0.11581924240550326,
+        "absDsecondOverD": 122.07473720644047
+      },
+      {
+        "cells": 302,
+        "massLower": 0.82701661361471,
+        "thirdUpper": 4.771325506216674,
+        "baseFtauUpper": 2.6910939139584613,
+        "auxiliaryPrimeUpper": 2.1144927333594237,
+        "absArate": 0.26138929997285176,
+        "absAsecondOverA": 128.41505220368234,
+        "absDrate": 0.25009903061049177,
+        "absDsecondOverD": 124.62211187788107
+      },
+      {
+        "cells": 623,
+        "massLower": 0.82701661361471,
+        "thirdUpper": 4.853608957093358,
+        "baseFtauUpper": 2.7547811227957597,
+        "auxiliaryPrimeUpper": 2.1144927333594237,
+        "absArate": 0.5559153303966026,
+        "absAsecondOverA": 130.46190148738356,
+        "absDrate": 0.5333684255727809,
+        "absDsecondOverD": 126.59252436542499
+      }
+    ],
+    [
+      {
+        "cells": 114,
+        "massLower": 0.3694016323050034,
+        "thirdUpper": 5.051744267361627,
+        "baseFtauUpper": 0.6336284220785785,
+        "auxiliaryPrimeUpper": 3.117807423142101,
+        "absArate": 0.3996471586397635,
+        "absAsecondOverA": 26.58285054410838,
+        "absDrate": 0.42945145143278096,
+        "absDsecondOverD": 33.26011293095144
+      },
+      {
+        "cells": 354,
+        "massLower": 0.36866773391740354,
+        "thirdUpper": 28.45843687970879,
+        "baseFtauUpper": 3.4210378012528984,
+        "auxiliaryPrimeUpper": 3.117807423142101,
+        "absArate": 0.4525144327991141,
+        "absAsecondOverA": 109.2966179702439,
+        "absDrate": 0.49037786598402405,
+        "absDsecondOverD": 125.78500062528754
+      },
+      {
+        "cells": 663,
+        "massLower": 0.3674420872099163,
+        "thirdUpper": 28.45843687970879,
+        "baseFtauUpper": 3.4210378012528984,
+        "auxiliaryPrimeUpper": 3.117807423142101,
+        "absArate": 0.4794520222882064,
+        "absAsecondOverA": 109.2966179702439,
+        "absDrate": 0.5263572562541432,
+        "absDsecondOverD": 125.78500062528754
+      }
+    ]
+  ]
+}
