@@ -68,3 +68,8 @@ R162 proves actual full-mask Kummer independence, at every fixed p,h, for any fi
 ## I. The actual Hecke averages retain arithmetic identification as a gap
 
 R163 pays the complete Hecke frame relation and its nonzero 18^{16} forcing. Giving each translated omitted-end table the original usual-primary implication would discard its nonzero mass. The Artin–Schreier dimension lower bound and the inhomogeneous equation are proved, but no bounded-dimensional arithmetic space containing their whole orbit has been obtained.
+
+
+## J. Exact binary theta forms still require their original CM values
+
+R164 identifies both whole original middle-jet sequences at one fixed CM point and the actual divided ordinary quadratic digit. The outstanding nonvanishing concerns that CM evaluation, not the q-expansion at a cusp. No infinitely-many-prime result follows solely from the integral Fermat-quotient coefficient formula or from the real-period and sequential-period literature reviewed with it.

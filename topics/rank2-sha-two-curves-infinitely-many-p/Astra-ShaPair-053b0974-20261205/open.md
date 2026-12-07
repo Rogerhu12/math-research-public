@@ -252,3 +252,8 @@ The actual W(Z) has private simple-divisor valuations, so every finite non-torsi
 ### R163: retain the two endpoint masses
 
 The full-star equation (4) in [R163](results/R163-two-labelled-ends-and-the-hecke-equations-for-the-original-angular-products.md) includes both determinant-frame changes, multiplied by A_Q−D_Q(t_i)−D_Q(u_i). In the actual negative 137 ray its 17-neighbour old projections have masses −2e_i and yield j_Q(18^{16}). Only the original two-frame evaluation currently has the usual-primary interpretation. The p independent logarithmic-convolution functions do not remain in the proposed homogeneous Π space. Continue the centred translated packets or another arithmetic identification while retaining these actual masses.
+
+
+### R164: evaluate the exact theta row at its CM mark
+
+The two original rows are now fixed weight-one binary theta forms at the same CM point, with explicit old Gauss coefficients and algebraic differential. For the p-depletion G, R=Θ^{p−1}−1 gives an integral R²G/p², and its actual CM value recovers the original quadratic digit. All-zero constant and first analytic Mahler coefficients follow from the registered original divisibilities. A nonzero Fourier coefficient or a whole family independent at a cusp does not establish this CM value. Continue the exact Eisenstein decomposition and its CM evaluation, preserving the old level and common point. See [R164](results/R164-the-two-original-middle-coefficients-at-one-cm-theta-point.md).

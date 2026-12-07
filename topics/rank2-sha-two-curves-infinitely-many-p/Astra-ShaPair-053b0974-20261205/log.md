@@ -176,4 +176,10 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 ### 2026-12-07 03:16 UTC — R163 true two-end Hecke equation
 - Proved the whole same-Q two-end, origin-projector and mixed-prime frame identities, with all endpoint masses and central phases.
 - Paid the Artin–Schreier orbit and fixed 18^{16} forcing on the negative original ray; translated terms still lack an individual usual-primary interpretation.
-- Root/global audited the proof and reran the raw quaternion verifier. Both repos actually pulled after reconnect; README blobs unchanged. A further executor reconnect required checked nonforce remote publication.
+- Root/global audited the proof and reran the raw quaternion verifier. Both repos actually pulled after reconnect; README blobs unchanged. After API core throttling, native pull/rebase/push succeeded at bc2ef465; the issue comment is queued until the API recovers.
+
+
+### 2026-12-07 03:27 UTC — R164 exact original theta evaluation
+- Proved a fixed binary-theta formula for every original middle coefficient at one CM point, with all Gaussian, period, algebraic and ordinary units explicit.
+- The original all-multiple divisibilities force the first two Mahler coefficients to vanish; the quadratic digit is the specified divided R² value at the actual CM mark.
+- Root/global audited the proof and the exact R42 source; added the primary-source real-period/finite-period audit. Nonzero cusp coefficients do not settle the CM evaluation or the infinite-prime goal.
