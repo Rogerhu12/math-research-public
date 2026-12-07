@@ -1,0 +1,41 @@
+name: Larger tangent mirror coarse physical replay
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-tangent-mirror.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_tangent_mirror_candidate.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_tangent_mirror_c2.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_planar_mirror_cap.js'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Cold reconstruction and physical diagnostics
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p runtime
+          node computations/larger_tangent_mirror_candidate.js | tee runtime/original.log
+          node computations/larger_tangent_mirror_c2.js 64 6 | tee runtime/c2-64.log
+          node computations/larger_tangent_mirror_c2.js 96 12 | tee runtime/c2-96.log
+          sha256sum computations/larger_tangent_mirror_candidate.js computations/larger_tangent_mirror_c2.js computations/larger_planar_mirror_cap.js computations/larger_s4_cap_lobatto.js runtime/*.log > runtime/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-tangent-mirror-coarse-replay
+          path: topics/visible-flex-larger-amplitude/runtime/
+          retention-days: 30
+          if-no-files-found: error
