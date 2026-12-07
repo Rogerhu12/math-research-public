@@ -18,7 +18,7 @@
 
 - [R556](results/R556-the-prescribed-physical-rotation-at-a-nonlinear-four-mode-radial-zero.md)：同一点的四物质模式真全径向零与指定旋数α；尚非全角零。
 
-- [R557](results/R557-complete-cap-forms-at-the-prescribed-nonlinear-rotation.md)：同R556真P3的完整两帽、全内部角/Sturm尾。[三线＋有限Riccati全帽](notes/2026-12-07-e68bc6c3-R557-three-lines-complete-caps.md)在J32768全南/北<4.731663850/216.418614549，J65536<1.985422750/12.441099441；三非dyadic切口、H2^50双向块与各径/非径正项均完整列明。不自动移到P15/P24。
+- [R557](results/R557-complete-cap-forms-at-the-prescribed-nonlinear-rotation.md)：同R556真P3的完整两帽、全内部角/Sturm尾。[三线＋有限Riccati全帽](notes/2026-12-07-e68bc6c3-R557-three-lines-complete-caps.md)在J32768全南/北<4.731663850/216.418614549，J65536<1.985422750/12.441099441；三非dyadic切口、H2^50双向块与各径/非径正项均完整列明。同点新完整帽界见R578；不自动移到P15/P24。
 
 - [R558](results/R558-the-complete-material-10-and-13-polar-pair-on-both-double-locks.md)：旧R540两场的完整10/13物质极帽配对；扩充有限压缩见其后续短证。
 
@@ -60,3 +60,9 @@
 - [R576](results/R576-three-fixed-planar-grip-markers-exclude-every-euclidean-registration.md)：任意真实闭、有固定平握且留严格几何余量的精确共同g族，可在同一平握放三个任意小固定同侧凸起。不同且避开原曲率支撑分支面积的三个圆盘强迫任何欧氏配准固定三圆心，并排平面反射；全时reach/C²嵌入/几何严格余保持。条件后处理，不代闭族存在。
 
 - [R577](results/R577-twenty-five-nonlinear-material-modes-with-the-two-genuine-polar-graphs.md)：原R497无额外壳上25材料Gauss行的全部径向、两真正极帽投影primitive与R512规范同点为零，‖(z,16δη,δκ)‖<2.4770e−11。完整raw第一响应<2.184060e−11，52维shooting所有脸严格。ρ/b未锁、κ未消、高角体/帽残仍在；继续同点物理ρ控制和完整Gauss。R570/R575实际4×4源均已计每个乘积绝对和，误读警报撤回，不重跑旧矩。
+
+- [R578](results/R578-cell-averaged-complete-radial-impedance-and-parameter-boxes.md)：北正领8192子格的平均势以一次O(h²)误差付全λ，128闭箱[1024,3072]加全部无限尾；R0在λ≥2048<.708976016、λ≥3072<.084942716。插入完整Sturm环与其余全部帽项后，同R556 J32768全S/N<4.731663850/39.379324282、J65536<1.985422750/7.619451357；所有非dyadic切口/H2^50不等块均保。R580纯径root/η/q0已在R579证明可移，其余实际label/symbol另价。
+
+- [R579](results/R579-the-signed-physical-phase-at-the-unshelled-twenty-five-mode-zero.md)：原R577全物理signed b∈(.69862440140,.70108918397)，移动根/finite-part/全中间径格完整。真正R580同P24+ρ=α点b∈(.69235791178,.70735567359)，全整数有符号主模型j乘弦>.5714555；真root/q0/V/V′已付，完整波耦合与标签不能由主模型gap省掉。
+
+- [R580](results/R580-the-prescribed-physical-rotation-at-a-twenty-five-mode-meridional-zero.md)：原R497加负带内部宽d1，原25材料Gauss行的全部经向、两真polar投影primitive/两规范与实际ρ=α1693同点为零。53维degree；|ξ*|<3.594e−7、E*<7.017e−11，整ξ±1e−6管有全raw逆<29263及真实脚两面余>2.4347e−9。后续逐槽同根收窄在R579使用|ξ*|<2.482509e−7、E*<4.505093e−11；κ及未投影角仍未消。
