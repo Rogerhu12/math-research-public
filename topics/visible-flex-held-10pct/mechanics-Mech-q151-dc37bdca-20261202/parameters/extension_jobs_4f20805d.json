@@ -1,41 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "319: restore the original frozen model before H040 held-source checks, and read the archived H080 fixed/free 80-degree control with its measured 75-degree predecessor.",
+  "purpose": "320: read the original round97 two-repository main-pull record from its completed official archive; retain historical engineering source sections by verified immutable links.",
   "jobs": [
     {
-      "name": "H040-soft-free270-2447-two-material-sources-and-angular-face-grid",
-      "script": "contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.py",
+      "name": "read-original-round97-two-repository-pull-record",
+      "script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d.json",
+        "{task}/parameters/read_original_round97_rules_pull_record_from_completed_archive_4f20805d.json",
         "--plan-sha256",
-        "d9fc9698a246b98e733fe6cb101588aeebb6446a0f43a08621bd64b681f7124f",
-        "--cache",
-        "{cache}",
+        "78d9e2a8e442aa48e8e1b38f21a6fba0ba2c9db21ba73c5d4e734805664d0532",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "read-H080-fixed-free-80-and-its-75-degree-predecessor",
-      "script": "read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}",
-        "--plan",
-        "{task}/parameters/read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.json",
-        "--plan-sha256",
-        "58e0a30ae41350c02d58fa8d8a0743d10e086cbf60cc4b6af61a2c70a541a8d9"
+        "{out}"
       ]
     }
   ]

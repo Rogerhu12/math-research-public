@@ -111,3 +111,7 @@
 314的0.8 mm固定／自由80°原作业146345960532于03:19:33 UTC完成计算，03:19:35完成归档，发布失败。319只读取其真实官方档，80°是否受理、载荷是否回落均以档内原场为准；不从步骤成功标志推定驻定或峰位。
 
 [80°原档纯读任务](parameters/read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d_job.json)固定原501125字节ZIP及全SHA；本批不新增80°求解，75°是否已夹峰取70/75/80实值。两项任务的原输出和停止范围分开保存。
+
+### 第320批：第97次原pull记录与历史来源索引
+
+R97原作业146379182217（47601112973、attempt46）计算及归档成功，发布失败。该批只从其官方3202字节档16027206167复制原`rules.json`，ZIP SHA `2eb9a74890861f5cfb8e0a78b8584b9e57e8e39ce307ca5ac3e64bf6ff55fbe4`；两库实际完成时间和规则差异取该原件。[固定回读任务](parameters/read_original_round97_rules_pull_record_from_completed_archive_4f20805d_job.json)。第11节历史来源文档的原99326字节以固定提交保存；50个标题与1–593行的连续分段已逐字哈希复核，当前精度仍由GAPS与后续实测表给出。
