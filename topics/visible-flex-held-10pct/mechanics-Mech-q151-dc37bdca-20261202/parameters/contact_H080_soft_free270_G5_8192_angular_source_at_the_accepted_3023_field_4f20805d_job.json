@@ -1,0 +1,22 @@
+{
+  "name": "H080-soft-free270-G5-8192-at-the-same-accepted-3023-field",
+  "script": "contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d.json",
+    "--plan-sha256",
+    "b282443be8f719e9416a7ee6ca8fbb9b0c9c053eedba87edf5979be494ea81f6",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000"
+  ]
+}

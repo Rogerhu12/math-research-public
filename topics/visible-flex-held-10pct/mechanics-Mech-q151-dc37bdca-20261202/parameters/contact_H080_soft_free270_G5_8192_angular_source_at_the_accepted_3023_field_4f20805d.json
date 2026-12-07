@@ -1,0 +1,23 @@
+{
+  "original_worker": [
+    "scripts/contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.py",
+    "d55faaed52770b57f85e432dea820a2a8d38046b9edef33f7f38b5e35735b392"
+  ],
+  "original_request": [
+    "parameters/contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.json",
+    "df2a4d51232d6a2347502b1aeb24d5ba1f869bfc0e24bbd5f05e0fcbc9494498"
+  ],
+  "measured_terminal": [
+    "results/runs/47806577248/extension-1-read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks/output/actual_3023_soft_free270_terminal_material_rules_and_face_grids.json",
+    "57bc6f15a721e9364b29882b70c7264b5b674fa8641112c1330467fee885a882"
+  ],
+  "terminal_archive": {
+    "run_id": 47787613389,
+    "job_id": 146521733953,
+    "source_commit": "96bc282b09a3573f27221f22b1ed77cf0e6a715b",
+    "archive_id": 16051033614,
+    "archive_name": "q151-extension-47787613389-1-H080-soft-free270-finish-two-terminal-sources-and-check-both-face-grids",
+    "archive_bytes": 266539,
+    "archive_sha256": "502583e7d62548953805a49717ee7a997eedf048d00a025757c020815f3a8235"
+  }
+}

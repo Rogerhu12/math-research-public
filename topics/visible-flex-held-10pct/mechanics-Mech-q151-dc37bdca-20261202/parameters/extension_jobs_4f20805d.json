@@ -1,25 +1,41 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "353: continue the actual third material-search direction of H040 fixed-sync return105 from its saved 397/2218 background cursor, preserving both accepted updates and all completed trial integrals.",
+  "purpose": "354–355: measure only the G5/8192 angular source on the accepted H080 soft-free 270-degree field; independently receive four already-computed material searches from their signed reader archive.",
   "jobs": [
     {
-      "name": "H040-fixed-sync-return105-finish-the-measured-third-direction-from-tile-397",
-      "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "name": "H080-soft-free270-G5-8192-at-the-same-accepted-3023-field",
+      "script": "contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_continue_the_saved_third_direction_at_397_tiles_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d.json",
         "--plan-sha256",
-        "3766275bb8ebbd44e18dddc2cc51b4d98a7ed1550031092748125029ffff8d4b",
+        "b282443be8f719e9416a7ee6ca8fbb9b0c9c053eedba87edf5979be494ea81f6",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
-        "270"
+        "270",
+        "--tile-rings",
+        "2",
+        "--kernel-cache-mib",
+        "14000"
+      ]
+    },
+    {
+      "name": "receive-four-measured-held-fields-and-their-active-material-searches",
+      "script": "receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.json",
+        "--plan-sha256",
+        "7fda253b9222a515b747846e1025b13ca9e171018342743c64bbf10d9aae006a",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

@@ -378,3 +378,10 @@ python scripts/contact_H040_return105_positive_material_search_after_the_measure
 ```
 
 复用原脚本SHA-256 `43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132`，参数链及运行清单核签不变。新参数仅加入官方ZIP16050431000（901156 B，SHA-256 `d0fe9ba8cb25219e46703ab5269c8ae6ddad3542a65ff7ea7f6dcdd78dee980c`）。恢复须核实际父场、方向δ、α和试场x/d；确认07285122…游标从397增长，才能记为续接该尾部。
+
+### 354–355：独立角源及已生成四案回执
+
+各项可用对应 `_job.json` 中的完整命令参数复现：
+
+- `parameters/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d_job.json`：恢复原受理场，复用340的完整G3、原2048失败观测与三面网，逐块写入独立 `g5t8192` 路径。恢复登记必须绑定同一脚本、计划、x/d和算子；输出 `actual_H080_soft_free270_G5_8192_at_the_accepted_3023_field.json`。
+- `parameters/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d_job.json`：完整验证350 pure ZIP及源类别表，再生成 `current_<case>_material_state_and_search.json` 和 `original_four_measured_held_material_documents.json`。按四表与目录的实际总字节数执行90000 B发布预算；超限先刊来源和实测小表大小，不删源归档或改变数值。
