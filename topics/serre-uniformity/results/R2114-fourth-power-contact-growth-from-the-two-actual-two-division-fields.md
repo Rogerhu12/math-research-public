@@ -340,3 +340,176 @@ Use \(A_{4^2}:y^2=x^3+16\) as good dyadic reference. It scales to \(Y^2+Y=X^3\) 
 
 Let \(R^-=\prod_{q\ge5,\ v_q b=-v_q S\not\equiv0\ (3)}q^{v_q S}\). The fixed orientation at \(p\), and the triadic and split-prime comparisons in the fourth-power bound, now give \([b/S]=[2R^-]\) for both congruence classes of \(p\) **at every \(w\ge5\)**. Therefore \([R^-]_q=[v]_q\) at each split \(q\mid S\) with \(q<3p^{2h}/4\), including \(7,13,37\). At 3 one has \([2R^-]_3=[\sqrt{2D}]_3\), and \([R^-]_3=[v]_3\) if \(v_3S\ge2\). In particular when \(p,\ell\) are the only active primes and the fields match, the unique nonempty reversed product is \(\ell^{v_\ell S}\), so it must meet all of these cube-class constraints simultaneously. The other inert prime progressions retain the unrestricted two-orientation table when the dyadic character is nontrivial.
 
+
+
+## 应用补充三：匹配曲线的两个真二 Selmer 类与同号配对
+
+2026-12-07，Astra-serre-272e3495-20261206。**已证明。** 原曲线的两个具体点在同一个纯三次二分域给 \(\xi_\pm=z^2\pm z+1\)。以下支付每个类的真实局部 Kummer 条件：平方端点且 \(w\ge6\) 时两种匹配方向均成立，\(W=U\) 时还包括 \(w=5\)。这不从二挠表示同构直接推出 Selmer 条件；二处列出了曲线上的实际局部点。
+
+若这些类被逐个检测且独立，在 \(w\ge8\) 时还有同一普通三次类群的两个独立二次号。平方端点的有效检测例子是 \(u,v\) 两边各有一处 \((3/q)=-1\) 的极点。一般参数下 \(D\) 的 \(5\bmod8\) 素因子检测仍正确，但在平方端点时 \(D=a^4+b^4\) 的奇因子全为 \(1\bmod8\)，故那个旧例在此为空，已撤，不作新覆盖。
+
+在同一个正 Mordell 比较曲线上，两类的 Cassels–Tate 配对恒为零。于是秩零且有限 \(\Sha\) 时，这个独立平面迫 \(16\mid\#\Sha[2^\infty]\)；若同时已有实际 \(p\)-主类阶 \(p^e\)，则 \(16p^{2e}\mid\#\Sha\)。当整个二 Selmer 群维数为二时，两类都提升到四 Selmer；维数为三时至少一个独立类提升。本结论没有把非零 Selmer 类改称有理点，没有从同号配对零声称矛盾。
+
+实际上平方端点的 \(W=V\) 正曲线上有下文的点 \((-1,2\sqrt{uv}/V)\)，其二下降类是已证非平的 \(\xi_+\xi_-\)。该曲线没有有理二挠，故任何有理挠点都可被二整除；这个点因此非挠。故秩零的实际正比较若匹配，必在 \(W=U\) 方向，以上全 \(w\ge5\) 的二 Selmer/配对结论可用。要消去此方向仍须实际秩或 \(\Sha\) 阶的额外输入；这里不限制 \(R\) 或支撑大小来伪造全称。
+
+完整源一 [两个个别下降类](../notes/2026-12-07-the-two-individual-descent-classes-in-the-matched-pure-cubic-field.md)，commit `3e7042fb178ecb888e6f4d3fe9bdd68c6ec43b23`，blob `160c54653a7f23655c9920c5fe35dc9f7672b6c6`；源二 [同号 Cassels–Tate 配对](../notes/2026-12-07-the-cassels-tate-pairing-of-the-two-matched-cubic-field-classes.md)，commit `dbccb2f4eaffeaed24c791b7679a8e9b28a0646f`，blob `9649261e7f43d43a86529e71e438ea90706756fb`。root 全文核两源、二处 \(w=5,6,7,8\) 的真点及平方类、四次协变式的每个系数和七处小素残值。Fisher Theorem 3.1 / Remark 3.2(v) 及 Cremona–Fisher Theorem 11 / 13 原文直接核，尤其 \(I=0\) 的真等价没有略过。以下保留完整证明。
+
+### 完整证明
+
+Let \(u,v\) be distinct coprime positive integers prime to \(6\); put \(S=u^2-v^2,D=u^2+v^2,U=u+v,V=u-v\). In the original exceptional setting \(J=-432S^2/(uv)^2,\ w=v_2 S\ge5\), and \(t=U/V\) is not a rational cube. Write \(z^3=t,\ F=\mathbf Q(z)\) and \(C:y^2=x^3-3S^2x+2DS^2\). Its points \(P_+=(S,2vS)\) and \(P_-=(-S,2uS)\) have full two-descent classes
+\[
+         \xi_+=z^2+z+1,\qquad \xi_-=z^2-z+1
+                       \quad\text{in }F^\times/F^{\times2}.                 \tag{1}
+\]
+Indeed the abscissa of a two-point is \(e=-S(z+z^{-1})\), and \(S/z=V^2z^2\). The odd-degree polynomial descent \(P\mapsto x(P)-e\) has kernel \(2C(\mathbf Q)\), also after any extension using the full étale cubic algebra. The global sign of the square root is irrelevant. See [Schaefer, *2-Descent on the Jacobians of Hyperelliptic Curves*](https://www.sciencedirect.com/science/article/pii/S0022314X8571044X).
+
+The [sum-of-points calculation, §§5–7](../notes/2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md) proves that \(\xi_+\xi_-\ne1\) **for all the stated parameters**. It also identifies its quadratic extension with the block-interchange extension in the first escaping dyadic \(S_4\), whose relative discriminant has norm \(\operatorname{sf}(uv)^2\). Here \(\operatorname{sf}\) denotes positive square-free part. We use that result for the sum, and distinguish what each of the two individual points supplies.
+
+### Detecting the individual classes
+
+Any of the following certifies \(\xi_+\ne1\). Interchange \(u,v\) for the assertion about \(\xi_-\).
+
+* A prime occurring in \(v\) to odd exponent.
+* A prime \(q\mid v\) with \((3/q)=-1\).
+* A prime \(q\mid u\) congruent to \(7\) or \(13\bmod24\).
+* A prime \(q\mid D\) congruent to \(5\bmod8\). This same prime certifies **both** individual classes.
+
+The first assertion follows directly from the odd valuations computed below. For the second, at \(q\mid v\) the equation is minimal multiplicative with double root \(S\bmod q\), and the tangent cone has splitting character \((3/q)\). Its geometric component group is cyclic of order \(2v_q(v)\), with Frobenius acting as \(-1\) in the nonsplit case. The rational component group has order two; since \(P_+\) specializes to the node, its nonzero component cannot be twice another rational component.
+
+For the third assertion write \(T=u/v\). If \(P_+\) has a half over \(\mathbf Q_q\), the tangent at that half meets \(-P_+\); its finite slope \(m\), with \(k=m/v\), satisfies
+\[
+         (k^2-3(T^2-1))^2=16k(T^2-1).
+\]
+Put \(s=(k^2-3(T^2-1))/(4k)\), permissible since \(k=0\) would give \(S=0\). Then \(k=3s^2+4s\) and \(T^2=(s+1)^2(3s^2-2s+1)\). As \(q\ge5\) and \(q\mid T\), the leading term forces \(s\in\mathbf Z_q\). If \(s\equiv-1\bmod q\), the square \( (T/(s+1))^2\) has residue \(6\); the rational value \(s=-1\) gives \(T=0\) and is excluded. Otherwise \(3s^2-2s+1\) vanishes modulo \(q\), forcing \(-8\) to be a square. Both alternatives fail in the two stated congruence classes. This argument also detects a class at certain split multiplicative poles.
+
+Finally for \(q\mid D,\ q\equiv5\bmod8\), \(t^2\equiv-1\bmod q\); \(-t\) is a simple root of \(X^3-t\) modulo \(q\). Use this one degree-one place of \(F\). The two residues of (1) are \(z\) and \(-z\), both nonsquares since \(z\) has order four and \(q\equiv5\bmod8\). Whenever both classes are individually detected, they are independent: their product was proved nontrivial over \(F\). This last step does not assert that the two local characters at a single witness are independent.
+
+### Relative discriminants and ordinary class groups
+
+For every \(q\mid v\), the place with \(z\equiv1\) has \(\xi_+\) a unit. On the remaining places, of total residue degree two, \(v_{\mathfrak q}(\xi_+)=v_q(v)\), by \((z-1)\xi_+=2v/V\). The cubic algebra is unramified at \(q\) and \(\xi_-\) is a unit throughout. For \(q\mid u\) interchange the roles and use \(z=-1\). At places over \(S\), including all places above three, \(z\) or \(z^{-1}\) is in the maximal ideal; after dividing by a square each \(\xi_\pm\) is congruent to one and hence is a local square at odd characteristic. At all other odd places the classes are units. At infinity both quadratics in (1) are positive.
+
+At two the change \(z\mapsto z^{-1}\) preserves each square class. Take \(v_2(z)=(w-2)/3>0\) with \(v_2(2)=1\) on every completion. When \(w\ge8\), the individual units lie in \(1+4\mathcal O\). Such a square root yields at most an unramified quadratic extension, by the étale equation \(Y^2+Y=(\xi_\pm-1)/4\). Thus, for each nontrivial individual class at \(w\ge8\),
+\[
+ N\mathfrak d_{F(\sqrt{\xi_+})/F}=\operatorname{sf}(v)^2,\qquad
+ N\mathfrak d_{F(\sqrt{\xi_-})/F}=\operatorname{sf}(u)^2.                 \tag{2}
+\]
+In particular if both coordinates are squares and both individual classes are detected, then the ordinary class group of \(F\) has two independent quadratic characters. For example, a nonsplit multiplicative pole on each side, one dividing \(u\) and another dividing \(v\), detects the two classes by the component calculations above. For the displayed representative these are poles with \((3/q)=-1\). The separate test using a \(5\bmod8\) divisor of \(D\) applies to general parameters only. Indeed when \(u=a^2,v=b^2\), every odd \(q\mid D=a^4+b^4\) has \((a/b)^4=-1\bmod q\), whence \(8\mid q-1\). The field here is the cubic field of a nonzero two-point, not the separate cubic resolvent of the three-division partition. Formula (2) is an arithmetic property of the parameters when its stated hypotheses hold; by itself it is not a new exceptional-prime exclusion.
+
+### Transfer to the actual CM two-Selmer group
+
+Suppose an original full-depth comparison \(C[p^h]\simeq A[p^h]\) is attained on \(A:y^2=x^3+b^2\), \(b>0\) cube-free, as in the [marked comparison](../notes/2026-12-07-a-rational-point-of-order-three-on-the-full-depth-eisenstein-comparison.md). In this section assume its actual two-division field equals that of \(C\). Then \([b]=[t]^{\pm1}\) in rational cube classes. Identify the étale cubic algebra of \(A\) with \(F\) using its real root and hence identify their norm-square cohomology groups. For every \(w\ge6\), if \(v\) is a square then \(\xi_+\in\operatorname{Sel}_2(A/\mathbf Q)\); if \(u\) is a square then \(\xi_-\in\operatorname{Sel}_2(A/\mathbf Q)\). At every \(w\ge5\) both coordinates square suffice for their nontrivial product to belong to \(\operatorname{Sel}_2(A/\mathbf Q)\).
+
+At odd primes dividing \(6b\) each indicated class is already a local square: the odd divisors of \(b\) divide \(3S\). At every other odd prime \(A\) has good reduction and the Kummer image for 2 is the unramified subgroup. The above valuations are even under the claimed square-coordinate assumptions. Here one may use the split injection \(A[2]\to\operatorname{Res}_{F/\mathbf Q}\mu_2\) and the same split norm at each local place. Every real condition is trivial by positivity. It remains to check the true dyadic Kummer image; the residue characteristic is two.
+
+For \(w>5\), \(\xi_+\xi_-\in1+z^2\mathcal O\) at normalized positive \(z\), and \(v_2(z^2)>2\). The product is a local square. For \(w\ge9\) each individual class is a square for the same reason. For \(w=5,8\), \(3\mid w-2\); rational dyadic units are cubes, so the matched \(b\) is a dyadic cube and \(F\otimes\mathbf Q_2=\mathbf Q_2\times\mathbf Q_4\), where \(\mathbf Q_4\) denotes the unramified quadratic completion. On the identified curve \(A_1:y^2=x^3+1\), the genuine point \(x=4,\ y=\sqrt{65}\) gives \(5\) and \(4+\zeta_3\). The latter is a square times \(1+4\zeta_3^2\) and generates the unramified quadratic extension of \(\mathbf Q_4\), since \(\mathrm{Tr}_{\mathbf F_4/\mathbf F_2}(\bar\zeta_3^2)=1\). The former gives the unramified quadratic extension of \(\mathbf Q_2\). These are the sole possible simultaneous nontrivial unramified components of a norm-square class: norm of the unramified unit class of \(\mathbf Q_4\) is the nontrivial unramified unit class of \(\mathbf Q_2\), as can also be checked on these representatives. The product at \(w=5\) and the individual classes at \(w=8\) lie in this image.
+
+For \(w=6,7\) let \(\pi^3=2\) and \(L=\mathbf Q_2(\pi)=F\otimes\mathbf Q_2\). The normalized positive \(z\) is \(\pi^{w-2}a\) for \(a\in\mathbf Z_2^\times\). Write \(U_i=1+\pi^i\mathcal O_L\). At \(w=7\) each \(\xi_\pm\) is in \(U_5\) with nonzero image in \(U_5/U_6\). At \(w=6\), dividing each by \((1+\pi^2)^2=1+\pi^4+\pi^5\) gives the same assertion. Their norms are squares. There is at most one nontrivial norm-square square class of this form: \(U_7\) consists of squares, \(U_5/U_6\) has order two, and the sole nontrivial class from \(U_6\) is the unramified unit class of \(5=1+\pi^6\), whose norm \(5^3\) is not a square. The nonzero grade-five elements cannot be squares, since a unit congruent to \(1\) modulo \(\pi\) with initial increment of valuation \(1\) or \(2\) has square of initial increment valuation \(2\) or \(4\), and an increment of valuation at least \(3\) squares into \(U_6\).
+
+Here the matching condition gives \(v_2 b\equiv\pm(w-2)\bmod3\), and the original marked local comparison gives \(v_2b+1\equiv\pm(w+2)\bmod3\). Their intersection forces \(v_2b=1\) at \(w=6\) and \(v_2b=2\) at \(w=7\). At \(w=6\) use the dyadically isomorphic \(y^2=x^3+4\) and its point \(x=5,\ y=\sqrt{129}\); its square class \(5+\pi^2\) divided by \((1+\pi+\pi^2)^2=5+\pi^2+\pi^5+\pi^7\) has nonzero grade five. At \(w=7\) the corresponding point on \(y^2=x^3+16\) has \(x=1,\ y=\sqrt{17}\); its class \(1+\pi^4\) divided by \((1+\pi^2)^2\) again has nonzero grade five. These true points supply the required norm-square class in both completions. This completes the local transfer rather than inferring it merely from isomorphic two-torsion.
+
+Consequently, when \(u,v\) are squares, \(w\ge6\), and the tests above detect both points, every matched comparison has \(\dim_{\mathbf F_2}\operatorname{Sel}_2(A/\mathbf Q)\ge2\). If this Selmer dimension is at most one for a genuine candidate \(A\) with the marked local data, that candidate cannot have matched two-division; for an attained comparison the [fourth-power bound](../notes/2026-12-07-a-fourth-power-positive-contact-bound-from-the-two-actual-two-division-fields.md) then applies. In analytic rank zero or one, the matching condition and the two independent classes force \(4\mid\#\Sha(A/\mathbf Q)[2^\infty]\): finiteness and equality of algebraic and analytic rank in these two cases, trivial \(A[2](\mathbf Q)\), and the alternating Cassels pairing give the assertion. Selmer dimension alone does not produce points on the comparison curve.
+
+### 同一正曲线上的配对完整计算
+
+### 完整证明
+
+Let \(u=A^2,\ v=B^2\) be distinct coprime positive squares prime to \(6\). Write \(U=u+v,\ V=u-v,\ S=UV,\ w=v_2(S)\). Assume \(w\ge5\) and \(z^3=U/V\) defines the cubic field \(F=\mathbf Q(z)\). The original negative-square-pole curve \(C:y^2=x^3-3S^2x+2(u^2+v^2)S^2\) has two descent classes
+\[
+ \xi_+=z^2+z+1,\qquad \xi_-=z^2-z+1
+ \quad\text{in }F^\times/F^{\times2}.
+\]
+Suppose the positive Mordell comparison has the same two-division field. The marked alternatives \(W=U,V\) give respectively the actual \(\mathbf Q\)-isomorphism classes
+\[
+ E_U:y^2=x^3+(V/U)^2,\qquad E_V:y^2=x^3+(U/V)^2.
+\]
+Cube-class representatives give these isomorphisms by rational changes of variables. For whichever \(W\) occurs, suppose both \(\xi_\pm\) lie in \(\operatorname{Sel}_2(E_W/\mathbf Q)\) under the real-root identification of the two cubic algebras. The original comparison supplies this hypothesis for both targets when \(w\ge6\). On the positive target \(E_U\) it also holds for **every** original square-coordinate case with \(w=5\), by the explicit dyadic calculation below.
+
+**The pairing of \(\xi_+\) and \(\xi_-\) on \(E_W\) vanishes for either marked alternative.** In particular, when their span is two-dimensional and \(\operatorname{rank}E_U(\mathbf Q)=0\) with finite Tate–Shafarevich group, \(16\mid\#\Sha(E_U/\mathbf Q)\). If \(\dim\operatorname{Sel}_2(E_U/\mathbf Q)=2\), both classes lift to \(\operatorname{Sel}_4(E_U/\mathbf Q)\). The latter assertion requires that the indicated two classes span the entire 2-Selmer group. The positive target in the \(U\) case and its negative quadratic twist have separate groups of rational points throughout the calculation.
+
+For the local transfer, the independence tests, and the marking, see [the two individual classes](../notes/2026-12-07-the-two-individual-descent-classes-in-the-matched-pure-cubic-field.md) and [the original symplectic comparison](../notes/2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md).
+
+### The individual classes on the positive target at depth five
+
+The two-individual-classes result cited above proves all the local conditions away from two at \(w=5\). The remaining condition on \(E_U\) depends on the identified two-torsion point. Put \(r=1/z\). Since \(A,B\) are odd, \(v_2U=1\), \(v_2V=4\), and \(V/U=r_0^3\) for \(r_0=2a\in2\mathbf Z_2^\times\). The cube root of its unit part exists in \(\mathbf Q_2\). Let \(\omega^2+\omega+1=0\) in the unramified quadratic completion \(\mathbf Q_4\). In \(F\otimes\mathbf Q_2=\mathbf Q_2\times\mathbf Q_4\) take the two embeddings \(r\mapsto r_0,\omega r_0\). The two-torsion abscissa on \(E_U\) is \(-r^2\). After the rational scaling \((x,y)\mapsto (x/r_0^2,y/r_0^3)\) to \(A_1:y^2=x^3+1\), the two abscissae are \(-1,-\omega^2\). The true points \(T=(-1,0)\) and \(Q=(4,\sqrt{65})\) on \(A_1(\mathbf Q_2)\) have Kummer values
+\[
+   (3,\omega^2-1),\qquad (5,4+\omega^2).
+\]
+
+Multiplication by \(r^2\) replaces \(\xi_+\) by \(1+r+r^2\) in its square class. If \(a\equiv1\bmod4\), its two residues modulo \(8\) are \(7,\ 5+6\omega\). The first is the product of the two first Kummer values modulo squares. In the second component
+\[
+ 5+6\omega\equiv(1+2\omega)^2(\omega^2-1)(4+\omega^2)\pmod8 .
+\]
+If \(a\equiv3\bmod4\) the residues are \(3,\ 5+2\omega\), and
+\[
+ 5+2\omega\equiv(2+\omega)^2(\omega^2-1)\pmod8 .
+\]
+Every element of \(1+8\mathcal O\) is a square over these unramified dyadic fields by Hensel's lemma. Thus \(\xi_+\) is represented by \(T+Q\) in the first case and by \(T\) in the second. Replacing \(a\) by \(-a\) gives \(\xi_-\). This establishes the required two individual local conditions at \(w=5\) on \(E_U\). The choice of the second abscissa in this argument uses its specific cubic twist.
+
+### The two positive targets
+
+For \(W=V\), the point \((-1,2AB/V)\) belongs to \(E_V(\mathbf Q)\). At the two-torsion abscissa \(-z^2\) its Kummer class is \(z^2-1\). Since
+\[
+  (z^2-1)\xi_+\xi_-=z^6-1=4uv/V^2,
+\]
+the sum of the two Selmer classes comes from \(E_V(\mathbf Q)\). Alternation and the vanishing on global points give the assertion.
+
+For \(W=U\) put \(L=V/U,\ r=1/z\), so \(r^3=L\). On \(E_U^{(-1)}:y^2=x^3-L^2\) there is a rational point \(Q_0=(1,2AB/U)\). On the distinct twist \(E_U^{(d)}:y^2=x^3+d^3L^2\) for \(d=2U\) there are rational points
+\[
+ Q_+=(-2V,4VB),\qquad Q_-=(2V,4VA).
+\]
+These three points give rational binary quartics for the classes on \(E_U\). For \(Q=(x_Q,y_Q)\) on the \(d\)-twist write
+\[
+ g_{d,Q}(X,Y)=\frac{X^4-6x_QX^2Y^2-8y_QXY^3-3x_Q^2Y^4}{d}.
+ \tag{1}
+\]
+Use \(g_+,g_-\) for \(d=2U\) and \(g_0\) for \(d=-1\). Direct substitution gives \(I=0\), \(J=1728(x_Q^3-y_Q^2)/d^3=-1728L^2\). Thus their Jacobian in Fisher's normalization has coefficient \(-27J=6^6 L^2\) and is isomorphic to the positive \(E_U\) via the scale \(6\). The three-points construction also follows from [the two Mordell sections](../notes/2026-12-07-two-independent-mordell-sections-and-the-fixed-pole-division-point.md).
+
+Take \(\varphi=12r^2\), so that \(\varphi^3+J=0\). The cubic invariant of (1) is \(16(x_Q/d^2+r^2/d)\). Its three values are
+\[
+ Z_+=8V(z-1)/U^2,\qquad Z_-=8V(z+1)/U^2,\qquad
+ Z_0=16(z^2-1)/z^2.
+\]
+In particular \(2V(z-1)\xi_+=4v\) and \(2V(z+1)\xi_-=4u\). These equalities identify the two invariants with the required classes and \(Z_0\) with their product. They also verify all three local-solubility hypotheses for (1). Indeed the 2-Selmer classes already have everywhere soluble quartic representatives with the same invariants. The cubic-invariant criterion gives proper equivalence over \(\mathbf Q\), including the case \(I=0\). The point-to-cubic map is compatible with \(x-e\) under the same scale \(6\). See [Fisher, Lemma 2.1 and §2](https://antsmath.org/ANTSXV/papers/ANTS-XV_fisher.pdf#page=2) and [Cremona–Fisher, Theorem 11 and the descent map in §4](https://johncremona.github.io/papers/quartequiv.pdf#page=7).
+
+### The explicit Hilbert symbol
+
+Use \(g_1=g_+,\ g_2=g_-,\ g_3=g_0\) in Fisher's Theorem 3.1. A square root of the product of their cubic invariants is \(m=32V(z^2-1)/(U^2z)\), so \(Z_-Z_0/m=4(1+r)\). With \(x=x_{Q_+}, y=y_{Q_+}\), the coefficients of \(X^2,XY,Y^2\) in Fisher's quadratic form \(H_1\), in that order, are
+\[
+ 16(x/d^2+r^2/d),\quad 32y/d^2,\quad
+ 16x^2/d^2-16xr^2/d-32r^4 .
+\]
+They result by applying \(\frac1{12}\partial_X^2\) to \((4\varphi g_1+\operatorname{Hess}(g_1))/3\) and adding \(-2\varphi^2Y^2/9\), with the Hessian convention of that theorem. Since \(\varphi^2=144 Lr\), the coefficient of \(\varphi^2\) in \(4(1+r)H_1\) is
+\[
+ \gamma_1=-\frac{2}{9U}\Gamma,\qquad
+ \Gamma(X,Y)=(X-2BY)^2+2U Y^2.                  \tag{2}
+\]
+More explicitly, the three coefficients of \(r\) in \((1+r)H_1\) are \(16/d^2\) times \(x,\ 2y,\ x^2-2Ld^2\). Substituting \(x=-2V,\ y=4VB,\ d=2U\) gives (2).
+
+We may use \(g_3(1,0)=-1\) in the first slot of Fisher's formula. The factor \(-2/(9U)\) has globally trivial product of Hilbert symbols by reciprocity. In multiplicative notation the required pairing consequently equals
+\[
+ \prod_{\nu}(-1,\Gamma(X_\nu,Y_\nu))_\nu,
+ \qquad g_+(X_\nu,Y_\nu)\in\mathbf Q_\nu^{\,2},\
+ \Gamma(X_\nu,Y_\nu)\ne0.                        \tag{3}
+\]
+The local points can be chosen independently. At every place where a norm identity applies, any soluble local point away from the two zeroes of \(\Gamma\) suffices. See [Fisher, Theorem 3.1 and Remark 3.2(v)](https://antsmath.org/ANTSXV/papers/ANTS-XV_fisher.pdf#page=3).
+
+* At the real place \(\Gamma>0\). At an odd split prime \(q\equiv1\bmod4\), \(-1\) is a square.
+* Since \(v_2(U)=1,\ w\ge5\) gives \(A^2\equiv B^2\bmod16\). Thus \(U/2\equiv1\bmod8\), and \(2U\) is a square in \(\mathbf Q_2\). Formula (2) is a sum of two squares.
+* Let \(q\equiv3\bmod4\) be odd and divide \(6UV\). A prime dividing \(U=A^2+B^2\) would force \(q\mid A,B\). Also \(3\mid V\) since \(A,B\) are prime to \(3\). Thus \(q\mid V\) and \(2U\equiv(2B)^2\bmod q\) is a nonzero square. Hensel's lemma again makes (2) a quadratic norm.
+* For \(q\equiv3\bmod4,\ q\nmid6UV,\ q\ge11\), the reduction of the double cover for \(g_+\) is smooth because the coefficients are integral and the discriminant is a unit. At most four points over the residue field lie above the roots of \(\Gamma\) on the projective line. The Hasse bound gives more than four points, so we can lift one for which \(\Gamma\) is a unit. Units are norms from the unramified quadratic extension.
+* For \(q=7\) outside \(6UV\), first let \(7\nmid B\). Put \(k=A^2/B^2\bmod7\) and set \((X,Y)=(BT,1)\). For \(k=2,4\) choose \(T=6,5\), respectively. Direct substitution in (1) gives \(g_+(BT,1)/B^2=2\bmod7\) in both cases, and \(\Gamma(BT,1)/B^2=1,5\bmod7\), respectively. The case \(k=1\) has \(7\mid V\). For \(k=0\), take \(T=0\), giving \(g_+/B^2=1,\ \Gamma/B^2=6\bmod7\). If \(7\mid B\), take \(X=0,\ Y=1\) and divide both values by the square unit \(A^2\). The respective residues are \(1,2\). Each asserted square value lifts in \(\mathbf Q_7\).
+
+This gives \(+1\) at every place in (3). It proves the vanishing on the positive curve even when the rational point \(Q_0\) used to manufacture the third quartic belongs to the negative twist.
+
+### Rank zero and four-descent
+
+Write \(H=\langle\xi_+,\xi_-\rangle\). When the two classes are independent, \(H\) is a totally isotropic plane. For instance the original component computation proves independence if \(u\) and \(v\) each have a prime divisor \(q\) with \((3/q)=-1\). There the two distinct original classes are individually nontrivial and the sum-of-points descent already shows their product is globally nontrivial. The criterion allows arbitrarily large pole primes.
+
+If \(E=E_U\) has rank zero and finite \(\Sha\), its rational two-torsion vanishes since \(F\) is cubic, and \(H\) injects into \(\Sha(E)[2]\). The perfect pairing on the finite 2-primary subgroup gives \(|\Sha(E)[2^\infty]|=|H|\,|H^\perp|\). As \(H\subset H^\perp\), this proves divisibility by \(16\). More generally, if an independently computed 2-Selmer group has dimension \(d=2\) or \(3\), at least \(4-d\) independent members of \(H\) lift to the 4-Selmer group. Indeed the restriction of the pairing \(H\to\operatorname{Sel}_2(E)^\vee\) factors through the dual of \(\operatorname{Sel}_2(E)/H\). The kernel of the full 2-Selmer pairing is the image of the 4-Selmer group. If \(d=2\) and \(E\) has rank zero and finite \(\Sha\), the two lifts yield a subgroup \((\mathbf Z/4)^2\) in \(\Sha(E)\).
+
+In the positive target's analytic-rank-zero case where the marked independent classes and the genuine local Kummer element of order \(p^e\) from the horizontal points are both available, the BSD order obeys
+\[
+             16p^{2e}\mid\#\Sha(E/\mathbf Q).
+\]
+Thus a computed order with smaller 2-part already excludes this matched case for the original curve, even if it passes the earlier odd-primary tests. Here \(e\) is the order exponent of the genuine \(p\)-primary class, and is taken to be zero when that class vanishes. The exponent \(2e\) comes from the alternating perfect \(p\)-primary pairing in rank zero. The CM rank-zero theorem and the marked local conditions for that calculation are those of [the positive 3-descent and BSD comparison](../notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md). The square-coordinate hypothesis, the independence test, and the rank or Selmer dimension assumptions in these conclusions are all retained.
+

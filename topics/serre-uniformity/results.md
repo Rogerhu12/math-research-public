@@ -276,3 +276,6 @@
 
 
 **R1933应用补充：原四/八层任意Cartan号与p处分歧的同系统中央零**：[同一R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)。原单极点两parity各≳p^(1/3)活动PS型，每型每g承载真实四线块或同g两八线块；两值乘积零且各正号。偶型内≳p^(1/3)/logp个g的固定η−4/η−8标量非零，指定原三维单因子至少双零，原四次域扭后增秩，δ奇时至少三零。J>1728真S3二域时四线每个活动g均单因子双零。R1936两块及首槽是旧输入，不重计；主系互逆扭使共导平方自由，p未歧与ε=δ限制已去掉。指定反向非零、二/四活动交集和首脱16仍缺。
+
+
+**R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。平方uv在w≥6两方向、W=U在全部w≥5，原ξ±各满足真实二Selmer局部条件；独立检测用两边(3/q)=−1极点，平方支D中5mod8旧例为空已撤。w≥8有两个普通类群二号。两类同号Cassels–Tate配对恒零；rank0有限Sha下匹配必W=U且独立时16|Sha₂，若已有p^e类则16p^(2e)|Sha；Sel₂维2时两类升Sel₄。秩/Sha阶输入仍须付，未排任意匹配。

@@ -210,3 +210,12 @@ R2095模四补充已成功c87c33ede2460d24ad656139addac7874a900cbd/blob3d5165dce
 16:34 height单点note409后执行器pull502，立即触发真实双库pull；2026-12-07 16:35:25 UTC公库实际git pull --rebase成功HEAD575e3ef776a6d2c35aaf7fcd9d4cc26874338479；16:40:36私库成功HEADecd39e46a556445228f876e2f3a26a2ba3500052。run47758374113/job146800508637完整setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤17:35 UTC。
 
 R2113尖型补充已成功2c2b0167a0258ceeaebee0511307be95b4f01a69/blobbc5fec25c5f69f61137918ef00089034b9c4356d，完整回读同文。单点逆Selmerroot全文及全p s≥2h/W=V局部恒零补充已核，individualSelmer全文含w6/7真实Kummer点已核。CMray早期T=2^n、6^n族均撤回：最底Φ3(A^{3^k})由q≡1(P)迫P|A^{3^k}+1，p≡2(3)立方自同构迫p|A+1，原大p不可能，不能重计。新的三阶射线相位族仍待root全文核，未当作全排。旧HANDOFF逐字归档如下。
+
+
+## 2026-12-07 — R2114匹配二Selmer、w5正方向与同号零配对
+
+**R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。平方uv在w≥6两方向、W=U在全部w≥5，原ξ±各满足真实二Selmer局部条件；独立检测用两边(3/q)=−1极点，平方支D中5mod8旧例为空已撤。w≥8有两个普通类群二号。两类同号Cassels–Tate配对恒零；rank0有限Sha下匹配必W=U且独立时16|Sha₂，若已有p^e类则16p^(2e)|Sha；Sel₂维2时两类升Sel₄。秩/Sha阶输入仍须付，未排任意匹配。
+
+源一3e7042fb178ecb888e6f4d3fe9bdd68c6ec43b23/blob160c54653a7f23655c9920c5fe35dc9f7672b6c6，源二dbccb2f4eaffeaed24c791b7679a8e9b28a0646f/blob9649261e7f43d43a86529e71e438ea90706756fb均root全文。root独算w5两个F4单位平方、w6/7 U5 norm-square唯类、四次Hessian全部系数及q7的三行小证书。Fisher原文Th3.1/Remark3.2(v)，Cremona–Fisher Th11/13直接读。发现D5mod8在平方uv消费者为空后即时通知agent修源，正式证明保一般检测、平方改真极点检测。正E_V非挠点迫rank0匹配只能E_U；全w≤8局部具体点均保，配对结果是零，不作矛盾。
+
+R1933四/八补充已成功142b3f4985fe8fba4d5b27deaf538abae5dde40f/blob784503dae2bab5e8b33d64fc0bb0c8c07b6deba0，正文/五元/旧H同推并不可变回读。17:00执行器仍502，API与原推导继续。下次双实际pull仍不晚于17:35UTC。
