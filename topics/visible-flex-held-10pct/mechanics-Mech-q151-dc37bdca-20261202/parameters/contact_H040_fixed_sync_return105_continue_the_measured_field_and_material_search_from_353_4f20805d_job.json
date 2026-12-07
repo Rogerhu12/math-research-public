@@ -1,0 +1,20 @@
+{
+  "name": "H040-fixed-sync-return105-continue-the-signed-field-and-material-search",
+  "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_sync_return105_continue_the_measured_field_and_material_search_from_353_4f20805d.json",
+    "--plan-sha256",
+    "54b1bc5a9cd9a92cb2c718fbacfd06cfa4e8a5451dce5a37b66b8f0346e62a77",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

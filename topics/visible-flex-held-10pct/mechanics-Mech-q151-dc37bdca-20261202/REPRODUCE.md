@@ -388,3 +388,9 @@ L391–400
 384的[读取器](scripts/read_H080_soft_free270_8192_material_cursor_at_the_accepted_3023_field_4f20805d.py)8678 B／26325614…与[参数](parameters/read_H080_soft_free270_8192_material_cursor_at_the_accepted_3023_field_4f20805d.json)1310 B／19e658c5…整验354物理档：当前3023允许方向场x/d、算子、原终场均不变，8192部分源的sums／gradient／peaks逐数组核原签，完成时另核两真力数组、响应与驻定条件。只有实际存在的五个原允许成员列入恢复登记，可直接供原354的--resume使用。原G5/2048未驻记录保留。
 
 [50份空capture索引](results/source_receipts/empty_completed_native_grid_capture_locations_4f20805d.json)以固定source_commit和公共路径前后缀还原每份原文，包含完整bytes／SHA-256／Git blob；不代替任何材料场或科学响应。
+
+## 第388–389批：从3630块与六受理步直接接续
+
+388[具体作业](parameters/contact_H080_soft_free270_complete_the_remaining_806_angular_source_tiles_4f20805d_job.json)920 B／0832ac2d…保原354脚本47b6e1c9…、参数b282443b…、270分钟、每块两环和14000 MiB缓存，新增--resume指向384实收13246 B／b446456d…。只恢复原五叶白名单内实际存在的36716 B部分源，继续余806块，原G3及三面网复用。
+
+389[参数](parameters/contact_H040_fixed_sync_return105_continue_the_measured_field_and_material_search_from_353_4f20805d.json)943 B／SHA `54b1bc5a9cd9a92cb2c718fbacfd06cfa4e8a5451dce5a37b66b8f0346e62a77`及[具体作业](parameters/contact_H040_fixed_sync_return105_continue_the_measured_field_and_material_search_from_353_4f20805d_job.json)599 B／dfe2e56f…保原650允许方向与43df6036…求解器。唯一数值输入改变是later_archive指向353真实物理ZIP；按原marker恢复accepted_material_field、return105_direction_history、material_fields。386的[语义摘要](results/runs/47863845997/extension-1-receive-H040-return105-measured-current-field-and-material-search/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json)记录当前六步及各决策，纯读原完整60188 B主件eba66b3b…和七张方向记录留官方小档及逐件SHA，不再重算旧试点。
