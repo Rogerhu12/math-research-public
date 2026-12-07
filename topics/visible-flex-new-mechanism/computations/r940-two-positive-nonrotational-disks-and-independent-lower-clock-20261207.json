@@ -14,8 +14,10 @@
   "orientation": "lower proper Q; physical outward +Q N; global F_s points into lower pole",
   "phase": "whole set Rz(-tau) about eccentric upper rotation axis; independent lower material angle gamma*tau",
   "source": {
-    "commit_sha": "7d82c12d6a0dd93e046bfa0f40204576ae52e73d"
+    "commit_sha": "d2968191225798984470d73802b2c8e4c5a7f12b",
+    "content_sha": "16f8281087510b90beecd8e865013c5a5815f347"
   },
   "normal_radius": 0.375,
-  "diameter_ceiling": 3.75
+  "diameter_ceiling": 3.75,
+  "failed_before_placement": 47756714374
 }
