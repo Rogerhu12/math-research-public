@@ -17,8 +17,10 @@ def rate3(d0,d1,d2,b01,b02,b12):
     return maxb(Ball(d[0])+Ball(B[0])*q[1]/q[0]+Ball(B[1])*q[2]/q[0],
                 Ball(d[1])+Ball(B[0])*q[0]/q[1]+Ball(B[2])*q[2]/q[1],
                 Ball(d[2])+Ball(B[1])*q[0]/q[2]+Ball(B[2])*q[1]/q[2])
-def geometry(cells,side):
-    rootlo=Ball([.7053,.7416][side]);roothi=Ball([2.2191,1.1147][side])
+def geometry(cells,side,density=None):
+    if density is None:
+        density=([.7053,.7416][side],[2.2191,1.1147][side],[3.66,.673][side])
+    rootlo,roothi,rootlog=map(Ball,density)
     hplus=Ball(0.);hminus=Ball(0.);ha=Ball(0.);drift=Ball(0.)
     for z in cells:
         dt=z['dt'];hplus+=dt*maxb(Ball(0.),z['H']);hminus+=dt*maxb(Ball(0.),-z['H'])
@@ -31,7 +33,7 @@ def geometry(cells,side):
         z['moment']=al;z['weakmin']=dl;z['driftTravel']=drift
         if z['local']:
             ha+=dt*z['local']['ha']*J
-            g=Ball([3.66,.673][side])+z['local']['lwa']*J+ha
+            g=rootlog+z['local']['lwa']*J+ha
             z['dalpha']=da;z['dalphax']=da*g
         if z['isgerm']:
             # -kappa'/kappa <= -1/(2t) inside the protected original 2e-5 germ.
@@ -41,7 +43,7 @@ def geometry(cells,side):
         z['iw']=(2*(dt/Ball(lo(z['mu']))).sqrt() if z['isgerm'] else dt/z['km'].sqrt())
         z['vv']=2*(z['W']*z['W'].sqrt()).recip()
         z['vf']=3*z['j']*mag(z['F'])*(z['W']*z['W']*z['W'].sqrt()).recip()
-def one_weight(cells,side,kind,weight):
+def one_weight(cells,side,kind,weight,log_budget=None):
     w=Ball(weight);rtw=w.sqrt();inc=[];rt0=Ball(0.)
     for z in cells:
         k=z['k'].sqrt();ap=z['a'];vv=z['vv'];vf=z['vf'];dp=z['dpos'];ng=z['nneg']
@@ -64,7 +66,7 @@ def one_weight(cells,side,kind,weight):
         b=(z['logInt']+z['dt']*maxb(Ball(0.),eig)+z['iw']*extra)/2
         inc.append(hi(b))
     # Complete positive log-variation change from the compact perturbation, for any suffix.
-    tail=Ball(.035347/2 if side else 0.);suffix=[]
+    tail=Ball((.035347 if side else 0.) if log_budget is None else log_budget)/2;suffix=[]
     for value in reversed(inc):
         # Conservatism here also covers starting midway through the impulse cell.
         tail+=Ball(max(0.,value));suffix.append(hi(exp(tail)))
