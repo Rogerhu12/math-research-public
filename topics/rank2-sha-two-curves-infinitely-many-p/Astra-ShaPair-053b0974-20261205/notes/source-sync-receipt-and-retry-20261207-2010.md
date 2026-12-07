@@ -17,3 +17,13 @@ The native execution environment lost its transient clone after the seventh publ
 Public literal pull --rebase completed at 2026-12-07 20:39:20 UTC; fetched remote main 0ff7fcb8983ea1867ed30aa2879e5d69a085e984. Both public README pins were unchanged.
 
 Public literal pull --rebase completed at 2026-12-07 20:44:18 UTC; fetched remote main 47ca505a2a715c8c3b3178d004dc61cf6df11aad. Both public README pins were unchanged.
+
+Another native reset removed the transient checkout before the tenth publication. Fresh public sparse partial clone and literal pull completed at 2026-12-07 20:52:34 UTC, reading ab69661962fc38706b380d90a6a00c2e55d8e2b8, both README pins unchanged and checkout clean. The parallel private literal pull timed out and is not counted as a success; its last actual completion remains 20:25:20 UTC. Native private retries continue before its 21:25:20 deadline.
+
+Public literal pull --rebase completed at 2026-12-07 20:57:43 UTC; fetched remote main 89247e1487a5d2e3eac651ccd775bf706770e960. Both public README pins were unchanged.
+
+Public literal pull --rebase completed at 2026-12-07 20:58:22 UTC; fetched remote main 803be259ef022bbe4814471fbe402e5b60ee3d63. Both public README pins were unchanged.
+
+Public literal pull --rebase completed at 2026-12-07 20:58:36 UTC; fetched remote main e8797a40c291d5a1f21af99b9ec30637a53aa44a. Both public README pins were unchanged.
+
+Public literal pull --rebase completed at 2026-12-07 20:59:24 UTC; fetched remote main f904fc167a50d892357b84d2d25eb1b3585020b7. Both public README pins were unchanged.
