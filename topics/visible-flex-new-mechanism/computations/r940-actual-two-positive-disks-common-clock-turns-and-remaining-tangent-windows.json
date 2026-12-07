@@ -1,0 +1,12 @@
+{
+  "geometry_source": "topics/visible-flex-new-mechanism/scripts/r940_construct_curvature_matched_turns_and_a_middle_chord_over_the_whole_crossed_positive_cap_pair.py",
+  "analytic_source": "topics/visible-flex-new-mechanism/scripts/r940_build_two_genuinely_isometric_positive_Enneper_disks_from_the_separated_Gauss_angle_and_price_the_moving_pair.py",
+  "self_support_source": "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_inward_parallel_support_on_every_radial_chord_of_the_two_exact_positive_polar_disks.cpp",
+  "clock_focus_source": "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_remaining_angular_chase_windows_of_the_crossed_disks_with_a_cubic_material_clock.cpp",
+  "initial_height": "-477/250",
+  "focus_clock": "16^(2 t^3 - 1)",
+  "radius": "121/250",
+  "guard_directed_extended_cap": false,
+  "fixed_first_and_second_hard_jets": true,
+  "reason": "Price actual joined curvature-controlled arcs on all material angles and close the remaining tangent windows of the cubic clock."
+}
