@@ -1,0 +1,21 @@
+{
+  "sources": {
+    "skin.py": "4c2648e92143b76c5928d217e4d0bc5a7f064b42",
+    "shared.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "joins.py": "d656eae5f417d9d17c4b4d11cf00ff385b4886c0",
+    "hulls.py": "2be200f1603e4b6ce844a72c701044d9496bf34e"
+  },
+  "pose_artifacts": [
+    {
+      "name": "complete-wells-skin-on-the-deeper-Enneper-receivers-1",
+      "id": 16033036022,
+      "sha256": "fae858e257b95f275989fe052984fc1ca3b3f56bae72da4def18af991de21637"
+    },
+    {
+      "name": "complete-wells-skin-on-the-deeper-Enneper-receivers-0",
+      "id": 16032496974,
+      "sha256": "2975e022b91ced8a52e7463808d229e90277401f3d151b83bc589d1f1f661fcf"
+    }
+  ],
+  "description": "Resume the last actual skeleton. Add complete convex hull faces, a trimmed physical rim obstacle shell and a finer interior grid. Rank more active regions in the same shared Delaunay calculation."
+}
