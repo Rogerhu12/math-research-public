@@ -1,0 +1,40 @@
+name: Complete the fixed sphere cap geometry with its correct interior center
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-finish-the-new-fixed-cap-interior-center-and-four-marks.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ['geometry']
+    steps:
+      - name: Restore the fixed scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/93a7fc1aa05c4f58f30d01d183ab6d07aadba32c --jq .content | base64 -d > base.py
+          test "$(git hash-object base.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
+          gh api repos/${{ github.repository }}/git/blobs/c6520751b5d2260bd7bdaaf90bc696c10420717e --jq .content | base64 -d > deep.py
+          test "$(git hash-object deep.py)" = "c6520751b5d2260bd7bdaaf90bc696c10420717e"
+          gh api repos/${{ github.repository }}/git/blobs/342c7dcb84d7ef3ae5165f31459074a95580b35f --jq .content | base64 -d > chart.py
+          test "$(git hash-object chart.py)" = "342c7dcb84d7ef3ae5165f31459074a95580b35f"
+          gh api repos/${{ github.repository }}/git/blobs/18ffc3ab36c3b593c339da718ac9f2b4efc0d71b --jq .content | base64 -d > current.py
+          test "$(git hash-object current.py)" = "18ffc3ab36c3b593c339da718ac9f2b4efc0d71b"
+      - name: Install numerical dependencies
+        run: python -m pip install numpy scipy python-flint
+      - name: Construct the complete fixed cap and price its physical moving boundary
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python current.py '${{ matrix.mode }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-spherical-cap-and-rising-saddle-${{ matrix.mode }}
+          path: latitude/
