@@ -6,8 +6,8 @@ const D=(x,y)=>di(x,lo(y)), M=(x,y)=>up(x,q(y)),sq=(x)=>up(x,x);
 const out=x=>x===0n?0:Number((x>>98n)+1n)/2**112*(1+4*Number.EPSILON);
 function rt(x){let n=x*S,u=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let v=(u+n/u)>>1n;if(v>=u)return u+1n;u=v}}
 function exp(x){let t=S,y=S;for(let i=1n;i<=80n;i++){t=ceil(up(t,x),i);y+=t}return y+2n*t;}
-function price(){
- const sum=q('.000008215'),h=S/64n,l=q('.21875'),L=lo('.995'),W=lo('.63'),b=lo('.387');
+function price(sumBound='.000008215'){
+ const sum=q(sumBound),h=S/64n,l=q('.21875'),L=lo('.995'),W=lo('.63'),b=lo('.387');
  const J=dn(L,L),pi=q('3.64'),uu=q('1.011'),Y=q('1.143'),X=q('8.153'),maxb=q('7.54'),wm=q('1.723'),Wm=q('7.01'),F0=q('.000000001885');
  function area(shell){
   const g=shell?up(sum,sq(up(h,l))):0n, g1=shell?up(sum,up(h,l)):0n,g2=shell?sum:0n;
