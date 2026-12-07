@@ -1,0 +1,23 @@
+{
+  "schema": "q151-exact-git-manifest-recovery-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "scope": "Exact Git recovery of the completed 372 output-member manifest. The accepted fields, measured source reports, trial histories and numerical observations remain at their original paths.",
+  "files": [
+    {
+      "path": "results/runs/47841377866/extension-1-H080-soft-sync90-continue-the-signed-three-column-curvature-basis/run.json",
+      "bytes": 68109,
+      "sha256": "4a7f7561469d60e83f1dffb8e104503a0aac121c21f252d84545756a3d2de6e3",
+      "git_blob": "d40bb3b0377d8dd6702a3e2c17fe405c38354fd3",
+      "git_mode": "100644",
+      "source_commit": "ccef56209b97b0da324eb47e4bf8f366da99bdb5",
+      "producer_script": "contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+      "completed_job_id": 146705763014,
+      "completed_utc": "2026-12-07T19:01:04Z",
+      "pointer": {
+        "bytes": 785,
+        "sha256": "56e987e4cbb70eeb67a2b5883dfa3ae337f30be69a4c4eb160be794a60b9dd20",
+        "git_blob": "765dce503a9448f29eec968d8c55673f2d376895"
+      }
+    }
+  ]
+}

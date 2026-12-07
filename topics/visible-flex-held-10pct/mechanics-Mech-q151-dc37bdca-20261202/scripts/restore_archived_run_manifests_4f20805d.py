@@ -118,6 +118,7 @@ def main():
     receipts = task / "results" / "source_receipts"
     catalogs = (
         ("archived_run_manifest_bodies_4f20805d.json", "q151-exact-git-manifest-recovery-v1", "run.json"),
+        ("archived_completed_held_material_search_manifests_428_4f20805d.json", "q151-exact-git-manifest-recovery-v1", "run.json"),
         ("archived_completed_progress_bodies_4f20805d.json", "q151-exact-git-progress-recovery-v1", "progress.json"),
         ("archived_completed_fold_block_indexes_4f20805d.json", "q151-exact-git-fold-block-index-v1", "index.json"),
         ("archived_old_held_ritz_summaries_4f20805d.json", "q151-exact-git-held-ritz-summary-v1", "ritz_summary.json"),
@@ -851,7 +852,7 @@ def main():
             raw = path.read_bytes()
         blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
         if (member in ("completed_k17_free_export", "early_family_probe_export", "grip_refinement_detail_export")
-                or (member == "completed_publication_transaction" and "pointer" in item)):
+                or (member in ("completed_publication_transaction", "run.json") and "pointer" in item)):
             pointer = item["pointer"]
             if len(raw) == pointer["bytes"] and blob == pointer["git_blob"] and hashlib.sha256(raw).hexdigest() == pointer["sha256"]:
                 return False
