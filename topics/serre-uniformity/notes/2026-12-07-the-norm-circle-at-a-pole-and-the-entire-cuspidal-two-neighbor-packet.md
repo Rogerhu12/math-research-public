@@ -168,3 +168,71 @@ $$
  N_0\le\left(\frac{p(p+1)}{p-1}\right)^{b_\beta(p-1)/2}.
 $$
 这给 (2)，不收费 $b_\beta$，也不要求不同极点的 $a_q$ 或所选 $q$ 位固定。
+
+## 九、每一种奇偶性的八次秩界
+
+在第二节记号下，同一实际 $q$ 的每种奇偶性有 $s\gg p^{1/8}$。以下是代数闭剩余域中的线性秩估计；用到的 Weil 计数只数标记的 $\mathbb F_p$ 坐标，不对原曲线或异常素数作计算筛选。
+
+取 $\mathbb F_p^\times$ 的非零平方作左顶点，非平方作右顶点。令 $x=A^2$、$y=d B^2$，各顶点分别只记 $A,B$ 至符号。对 $1\le j\le4$，若 $x-y=4cj^2$，即连一条标号 $j$ 的边。置 $A_t=P_t+\sigma P_{-t}$ 如前；对任意 $j\ge1$，$P_{jt}+\sigma^j P_{-jt}$ 为 $A_t$ 的 $j$ 次多项式，由初值 $2,X$ 与递推 $Q_j=XQ_{j-1}-\sigma Q_{j-2}$ 可见。对于一条上述边，$t=(A+B\tau)/(2j)$ 与 $\bar t$ 均属 $S$。将两条行的 $j$ 次多项式相乘，得到
+$$
+ D_A+\sigma^jD_{B\tau},\qquad D_v(z)=P_v(z)+P_{-v}(z).
+$$
+所以全部边像的秩至多 $\binom{s+8}{8}$。
+
+从图的自由顶点空间映到 $C$ 上的函数，分别送左顶点到 $D_A$、右顶点到 $D_{B\tau}$。仅左顶点的像就有至少 $p/4-O(1)$ 维：在 $X=\operatorname{Tr}(z)$ 上，$D_A=\psi(AX)+\psi(-AX)$，这些行与常数构成 $\mathbb F_p$ 偶函数空间的一组基，限制到 $\operatorname{Tr}(C)$ 上仍张成全部偶函数，而该集合包含 $p/4+O(1)$ 个模符号的坐标。去掉常数至多损一维。全顶点空间中，带号边 $[x]+\sigma^j[y]$ 的张成空间之余维至多为图的连通分支数：在其正交补中，一个点的系数决定同分支上所有系数。
+
+下面证明连通分支数至多 $0.241p+O(\sqrt p)$。以 $4c$ 作坐标缩放，四个步长为 $a_i\in\{1,4,9,16\}$。固定一个左根顶点，给定其二次号，第一层的四个新坐标是根减 $a_i$，第二层十二个候选是根加 $a_j-a_i$、$i\ne j$。这些偏移在足够大的 $p$ 下互异，也都非零：六个正差为 $3,5,7,8,12,15$，与四步长无交。右根同理，把全部偏移取负。逐项展开至多十七个互异一次式的 Legendre 号并用 Weil 界，给每个指定号型的根数为其独立公平符号概率乘 $p$ 加 $O(\sqrt p)$；包含零值的有限多个根另计。因此给定根所属一侧时，半径二邻域的大小按如下有限分布计数，误差为 $O(\sqrt p)$：
+$$
+ 1+D+X,\qquad
+ D\sim\operatorname{Bin}(4,1/2),\qquad
+ X\mid D\sim\operatorname{Bin}(3D,1/2).
+$$
+的确先要四个邻点中号合者，再对这些点各自的三个互异新点取相应的号。这一步只估半径二的大小，不假定更远的路径独立。每个连通分支的所有顶点贡献的 $1/|\mathrm{ball}_2|$ 之和至少一；故总分支数至多
+$$
+ p\sum_{d=0}^{4}\frac{\binom4d}{16}
+ \sum_{x=0}^{3d}\frac{\binom{3d}{x}}{2^{3d}(1+d+x)}
+ +O(\sqrt p) < 0.241p+O(\sqrt p).
+$$
+此有限有理和恰为 $2301530953/9559080960<1/4$。于是带号边的函数像至少有 $(1/4-0.241)p-O(\sqrt p)$ 的秩，得 $s\gg p^{1/8}$。去掉小阶和共轭倒数照第二节，故原两邻的所有中央零与实际秩结论都可以用此改进的数目。
+
+## 十、本原环面线、两个复端高度及虚域的 Artin 零阶
+
+式 (2) 可加强为
+$$
+ \log\operatorname{den}(J)\le
+ \frac{p(p-1)}4\log\!\left(\frac{p(p+1)}{p-1}\right).
+ \tag{3}
+$$
+取一个有限扩张的 $q$ 进整数环 $\mathcal O$，含本地型、系数和所需单位根。固定第七节 $w_b=e_b f$，真满尖首系 $\ell(w_b)=1$，记 $G=\operatorname{PGL}_2(\mathbb F_p)$、$\Lambda=\mathcal O[G]w_b$。所有向量在此尖积分，且 $\Lambda$ 张成原 $\pi_\beta$。$q\nmid |G|$，其绝对不可约表示在足够大的分裂整环上有绝对不可约剩余：通常的整中心幂等元将分裂的半单剩余群环分块，各剩余块维数等于特征零的平方维数（特征不整除群阶时普通特征标与模特征标逐一相同）。因此 $\Lambda$ 作为 $G$ 格可以配一份 $G$ 不变的完美双线性形式。具体先取自对偶性的有理配对，整体缩放使之整且有一项单位，剩余根基由不可约性为零。$e_T$ 关于此配对自伴，$e_b$ 对偶于 $e_{-b}$；在一维 $e_T\Lambda$ 上限制必完美，因此配对为对称型。$e_{\pm b}\Lambda$ 之间也完美对偶。$w_b$ 为 $e_b\Lambda$ 的本原基（$\ell(w_b)=1$ 且 $\ell(\Lambda)\subset\mathcal O$）。
+
+令 $v$ 为 $e_T\Lambda$ 的任一基。$r=\operatorname{diag}(-1,1)$ 正规化同一显式环面，交换 $b,-b$；$rv=(-1)^e v$。于是 $e_bv=\ell(v)w_b$，$e_{-b}v=(-1)^e\ell(v)r w_b$。对实际格上的两条本原对偶线取迹即得
+$$
+ \operatorname{tr}(e_Te_b)
+ =\frac{\langle e_bv,e_{-b}v\rangle}{\langle v,v\rangle}
+ =\ell(v)^2\cdot u,\qquad u\in\mathcal O^\times .
+$$
+若本包缺失，则全部 $T$ 固定物理微分在 $t_0,-t_0$ 的积分差为零；特别适用于本原 $v$，因为它在 $\mathcal O[G]w_b$ 中，且 $e_T v=v$，所有系数的任何一份 $q$ 进线性组合仍积分且仍是同一精确系统。第八节的奇次尾给 $v_q(\ell(v))\ge v_q(n)/p$。故 $p v_q(T_{\beta^\sigma}(a_q))\ge 2 v_q(n)$，对全部 $\sigma$ 共用同一原尖。代入同节的 $N_0$ 得 (3)。
+
+对于整 $J$ 或实无穷端占主导的有理 $J$，尚能独立控制每个型遗失了多少实际原邻点分量。设 $L_\infty=1+\log^+|J|$，$s_\beta$ 为固定非序型的系统数，$b_\beta'$ 为其中原两邻差在 $(-1)^e$ 有向商上为挠的系统数。$s_\beta=(p-1)/12+O(1)$。有
+$$
+ b_\beta' L_\infty\ll p^2\log(2p)
+ \quad\text{若}\quad d=\operatorname{ord}\beta\ge8\sqrt p\,2^{\omega(d)}.
+ \tag{4}
+$$
+任意 $d>4$ 只要 $b_\beta'>0$，亦有 $L_\infty\ll p^2\log(2p)$。此处不假设有限极点存在。证明沿 [R1928 §§3–5](../results/R1928-one-torsion-projection-full-j-height.md)、[R1947 §3](../results/R1947-short-integral-hecke-operators-and-near-linear-original-height.md) 及 [主系列两邻的短格证明](2026-12-07-the-entire-denominator-and-height-from-one-original-two-neighbor-packet.md)；说明变化的原曲线和首系如下。
+
+用有向 $Y=X_{\rm ns}(p)$，三条 $2$ 核所运的 $P_i\in Y(HK)$；算术正规化子对合 $w$ 与所有远 Hecke 对应交换。先取整 $1+(-1)^e w$，再用满标记群的有限中心型投影乘 $|G|$，推拉到 $Y$；这在所取型保留唯一 $T$ 线。清分母后的型轨迹算子是有理整对应，其 Hodge 范数 $\ll p^{O(1)}$。该型每份精确系统的 $p$ Euler 因子为一，因此好 $T_m,m\le Cp^2$ 的系数由标准权二 Sturm 界分开全部系统，且 $k$、$K$ 不影响其积分 Hecke 格。固定型全部有理共轭中，挠系统所占比例是 $b_\beta'/s_\beta$，因为该性质对有理 Hecke/Galois 轨不变。按 R1947 的整格抽屉法：把 Hecke 整格基在遗留的系统上看作代数整数向量，任两不同向量在全部共轭的 sup 距离至少一；取盒中整系数使其投影相同，但在全谱中为不同向量，所得整对应 $V$ 只支撑在挠包、并在至少一整个有理包非零，$\log(2+\|V\|)\ll(s_\beta/b_\beta')\log(2p)$。$5,7$ 处 $Y$ 有好约化，$HK/\mathbb Q$ 的 Galois 群指数整除六（此处指每个元素阶整除六）。用两处 Eichler–Shimura 多项式 $D_6(T_\ell;\ell)-1-\ell^6$（$D_6(z+\ell/z;\ell)=z^6+(\ell/z)^6$）杀光所有挠；Deligne 界保证在幸存系统上同源。得到同量级的整 $V'$。
+
+无穷处三条实际 $2$ 邻点中也有同一有向满标架的两点，其参数 $t_0,-t_0$ 满足 $t_0^{2p}=q_E$，$J=q_E^{-1}+O(1)$。R1928 §4 的 Cauchy/均值界给短 Abel 路径 Hodge 对偶范数 $O(|t_0|)$。$V'$ 把它送入 $H_1(Y,\mathbb Z)$ 的整周期格；$Y\to X(1)$ 的次数 $p(p-1)$，最短非零周期由 R1928 §5 至少是 $p^{-O(1)}$。因此 $|t_0|<\exp[-C(s_\beta/b_\beta')\log(2p)]$ 令该像为零，幸存包的每一嵌入、每一物理微分的同一路径积分都应为零。在半径 $1/2$ 的尖圆上，R1928 §6 直接对每一满群平移取整数代表，矩阵项大小 $p^{O(1)}$；斜线变换仍在虚部至少 $p^{-O(1)}$ 处计算规范化新式，用 $|a_n|\le 2n$ 即给多项式 Cauchy 常数。$e_Te_b$ 是至多 $p^{O(1)}$ 个这类平移之和，归一首槽的参考向量正是 $e_b$ 作用于首系一的原满水平微分，不需要除任何小的有限矩阵系数。
+
+对任意固定物理 $a\ne0$，在本型的 $d$ 阶共轭上平均式 (1)。记 $\mu$ 为 Möbius 函数，$\varphi$ 为 Euler 函数。$\beta^u(z)$ 对 $(u,d)=1$ 的均值为 $\mu(e')/\varphi(e')$，其中 $e'$ 是 $z$ 在模 $\ker\beta$ 商内的阶。各 $z$ 的绝对均值之和为 $(p+1)2^{\omega(d)}/d$。除 $z=1$ 的主项 $p+1$ 外，第一节的每个核项均为 $\eta_C(z)$ 乘非零自变量的 Kloosterman 和，其复绝对值至多 $2\sqrt p$。故 (4) 的阶门内，至少一个幸存包共轭在同一物理 $a$ 有 $T_{\beta^u}(a)\ge p/2$。其首系与奇次尾比较，在上述小路径上严格主导，矛盾。这给 (4)。对任意 $d>4$，第八节表明 $C_\beta(a)$ 非零、整数范数至少一；每个其它共轭绝对值至多 $(p+1)^{2[F_\beta:\mathbb Q]}$，故在这个同一物理 $a$ 有某个 $u$ 使 $T_{\beta^u}(a)\ge\exp(-C p\log(2p))$。以 $|t_0|<\exp(-C'p\log(2p))$ 比较即可给不带 $b_\beta'$ 的断言。合并 (3)，只要任一所取包缺失原邻点，就有 $h(J)\ll p^2\log(2p)$。
+
+(4) 对两奇偶均成立。各类 $d$ 小于其门槛时 $d\le p^{1/2+o(1)}$，故全部漏掉的型至多 $p^{1/2+o(1)}$ 个。总遗失系统数于是至多
+$$
+ p^{3/2+o(1)}+O\!\left(\frac{p^3\log(2p)}{L_\infty}\right).
+$$
+在整 $J$ 时，代入已证的 [变化 $K$ 的主 CM 周期高度界](2026-12-07-mixed-periods-at-the-principal-cm-lattice-for-a-varying-original-cartan-field.md) 得：若 $|\mathrm{disc}\,K|\le p^{2-\delta}$ 且 $\delta>0$ 固定，就有除 $o_\delta(p^2)$ 以外的全部深零系统承载原邻点。对 $D>p^2$ 不由此得近满。对实 $k$、$p\nmid D_k$ 及虚 $k$、$p\mid D_k$ 两种正号情形，所有承载者的指定单因子均有至少二阶中央零。
+
+最后在虚 $k$、$p\mid D_k$ 的正号支，还同时有 $\operatorname{ord}_1L(G/F)\ge3$ 与 $\operatorname{ord}_1L(G/H)\ge6$。确实 $w(G)=-1$；二次 $\delta$ 扭在 $p$ 的局部根号比为 $-\delta_p(-1)$，在其它有限处之积为 $\prod_{v<\infty,v\ne p}\delta_v(-1)=-\delta_p(-1)$（$G$ 在 $p$ 外的二次标量扭若与 $\delta$ 同处歧，可用先对 $g$ 分别作单一全局二次扭 $\epsilon^e$、$\epsilon^e\delta$ 计算）。所以 $w(G\delta)=-1$。用 $L(G/F)=L(G)L(GW)$ 及 $L(G/H)=L(G)L(G\delta)L(GW)^2$ 即得。
+
+特别地，若同一非整原曲线在此 $p$ 的真实正规化子深度至少二，或另有一枚比 $p$ 大的异常素数，则 R1838 的极点指数律使每个 $q\mid n$ 有 $v_q(n)\ge p^2$，且 $q\ge2p-1$。这直接超过 (3)；两种奇偶性的每一个高深零系统因而在同一原 $F$ 上有新秩。这不排除一条曲线只有孤立的一枚大异常素数。
