@@ -1,0 +1,52 @@
+name: Visible flex R557 current nonlinear cap columns
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-flex-exact-r557-nonlinear-columns.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-angular-columns.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-angular-columns-receipt.json'
+permissions:
+  contents: read
+jobs:
+  directed-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-angular-columns.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-angular-columns-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-whole-first-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R556-current-two-turns-receipt.json
+      - name: Pull main and check both current rule files
+        shell: bash
+        run: |
+          git checkout main
+          git pull --rebase --no-stat origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD
+          git ls-tree HEAD README.md topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Independently replay new all-mode column gates and current full resolvents
+        shell: bash
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import {createHash} from 'node:crypto';
+          import {pricePrescribedNonlinearAngularColumns as price} from './topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-angular-columns.mjs';
+          const p='topics/visible-flex-exact-nearby/notes/';
+          const read=n=>JSON.parse(fs.readFileSync(p+n,'utf8'));
+          const out=price(read('2026-12-07-e68bc6c3-R556-current-two-turns-receipt.json'),read('2026-12-07-e68bc6c3-R557-nonlinear-whole-first-receipt.json'));
+          const actual=JSON.stringify(out,null,2)+'\n';
+          const expected=fs.readFileSync(p+'2026-12-07-e68bc6c3-R557-nonlinear-angular-columns-receipt.json','utf8');
+          if(actual!==expected)throw Error('Current nonlinear cap receipt mismatch');
+          console.log(JSON.stringify({status:'byte-for-byte independent nonlinear column replay match',rows:out.rows.length,bytes:Buffer.byteLength(actual),sha256:createHash('sha256').update(actual).digest('hex')}));
+          NODE
