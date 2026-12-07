@@ -4,8 +4,8 @@
 
 ## 同步、授权与运行
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 00:07:50 UTC / f8f41beb7b3c897bb062d043ca69e6af44dabfdd**。
-私库最近实际终端 pull 为 **2026-12-07 00:07:50 UTC / ed7fa48854520dc172047341f79558cbbebe3591**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 00:27:48 UTC / f03638d190fce2847d763b4012e2614e54318c5a**。
+私库最近实际终端 pull 为 **2026-12-07 00:27:47 UTC / 3e208593afdf20932d5c7d2b52c1c86aec8cdcaa**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每次实际pull/NFF查两README，变只读diff/立刻执行/记SHA；无force。
 native **47692002272/J146216380956** 每20min双partial clone/pull、QUEUE/README/NFF；wf16cb8a66/90fe010b、源8ae463c0/2470ecfe，预计12-07 00:52止，**00:35前接替，真双pull成功才退旧**。无电脑/attach，根§8小UTF8 GitHub＋Actions；PAT未用/存。403轮25为23:36 secondary写限制，root23:47真实科研写恢复。H<10KB/open<30KB/MD<100KB，ownlog≤5行/批；log旧约93KB已完整归档。global始终全局。
 完整前史：[22:32](notes/2026-12-06-handoff-before-the-exact-physical-cap-jacobian-and-the-macroscopic-solid-angle-roots.md)，[21:33](notes/2026-12-06-handoff-before-the-global-sphere-chart-and-the-retirement-of-the-original-double-helix.md)，更早见其链接。
