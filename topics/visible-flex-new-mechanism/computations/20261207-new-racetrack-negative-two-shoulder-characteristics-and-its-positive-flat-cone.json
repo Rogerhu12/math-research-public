@@ -26,12 +26,14 @@
     ]
   ],
   "export": "complete true hard circular material profiles, whole mixed-curvature rotational target, full physical outgoing negative collar and post-characteristic cone on all angles",
-  "complete_spatial_source_sha": "983ab365e0bb14718c32f00c9b644b2ec03af0db",
-  "changed_waist_source_sha": "e26eed9360550d758da2c7b8e8624742df7c62a9",
+  "complete_spatial_source_sha": "726cd4a6502065aab3a46221aaa5a892872fdfef",
+  "changed_waist_source_sha": "06513a039116f13dcff0027d2ffaf6d962056120",
   "original_full_carrier_commit": "3294f7c75b7178c1808f7844199048df529bc600",
   "spherical_cap": {
     "radius": 2,
     "pole_height": 4.394,
     "starts_at_arclength": 5.66
-  }
+  },
+  "characteristic_transport": "Periodic monotone characteristic foot interpolation and exact orthonormal frame rotation, followed by the true full conical continuation",
+  "reuse_proved_density_and_cap_artifact": 16065672371
 }
