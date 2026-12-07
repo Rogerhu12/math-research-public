@@ -48,3 +48,42 @@ In $\overline{\mathbf Q}[G]$ an element is invertible exactly when all its chara
 Outside finitely many primes all the fixed numbers $\sigma(\xi_T)$ are local units. For these units a rational relation among their $p$-adic logarithms is precisely a rational multiplicative relation modulo roots of unity. [Brumer's $p$-adic logarithm theorem](https://doi.org/10.1112/S0025579300003703) says that a rationally independent basis of these logarithms is also independent over $\overline{\mathbf Q}$ in the chosen $p$-adic embedding. Applying this to the nonzero tensor proves (1).
 
 For separate fixed-character comparisons the same certificate computes four further determinants. Parametrize the two local sextic factors by exponents $(a,b)=(\pm6,\pm6)$ against the chosen generators. The four columns are $(1,2),(1,6),(1,8),(1,12)$. The rows are the arrays $-A_{ij}\zeta^{j'(ai+bj)}$ for $j'=1,3$, and then their entrywise $\ell$-th powers, all transformed using the same positive Fourier exponent. In lexicographic sign order $(+,+),(+,-),(-,+),(-,-)$ the four determinants are respectively $5015051,265900,4445748,5442527$. This additional finite calculation does not enter the nonvanishing proof of (1).
+
+
+## Original logarithmic germ and the remaining universal term
+
+For the fixed rational function $f_d=\psi_d^2/x^{d^2}$ put
+$$
+  \Xi_T(Z)=\frac{f_d(T+Z)}{f_d(Z)},\qquad
+  G(P,u)=(u+y/x)^2-1/x^2=(v^2-1)/x^2 .
+$$
+The local variable $Z$ here is a point of the vector extension near its identity, and elliptic scalars mean its projection. Each $\Xi_T$ is a rational unit at $O$ with value $\xi_T$: $f_d(Z)=d^2 z^2(1+O(z))$, $f_d(T+Z)=d^2\gamma_T^2 z^2/x_T^{d^2}(1+O(z))$ in the elliptic logarithm $z$. Its divisor is
+$$
+ d^2\big((R)+(-R)-(R-T)-(-R-T)\big),\qquad R=(0,1).
+$$
+Indeed the common divisor $2\sum_{A\in E[d]}(A)$ cancels under translation by $T$ in the two occurrences of $f_d$. Its full $p$-adic logarithm also has a [fixed expression by translated three-torsion Coleman functions](2026-12-07-the-complete-division-function-quotient-on-the-original-thirty-seven-marks.md) when those primitives are normalized as in the corresponding Coleman calculation.
+
+For the Serre field $\mathscr S$ of [R1236 (14)](../results/R1236-the-relative-primitive-and-the-complete-fixed-vector-extension-source.md) on the actual moving marked family, at its central fibre one has the equality of full rational germs
+$$
+       \mathscr S\log\Xi_T(Z)=-d^2\big(G(T+Z)-G(Z)\big).             \tag{2}
+$$
+To prove it retain $H=u^2-x$ on the relative curve. The zeta division identity gives $D\log\psi_d=d[d]^*u-d^2u$. Using $\mathscr S u=-xu-y$, $DH=-2(xu+y)$ and $[\mathscr S,D]=-a\partial_u/3$ on a relative short model with coefficient $a$, obtain
+$$
+ D\,\mathscr S\log\psi_d =
+       D\left(\tfrac12([d]^*H-d^2H)\right).
+$$
+Both functions inside the derivative also have the same $\partial_u$-derivative, namely $D\log\psi_d$, by $[\partial_u,\mathscr S]=D$. Their difference is therefore a function of the base. This function cancels when taking the translate at $T+Z$ minus the one at $Z$. The $[d]$ terms cancel as well because the **canonical** lift satisfies $[d]T=0$ on the relative vector extension and $\mathscr S$ respects the group law. Finally at $a=0,b=1$, $\mathscr S\log x=2x+2yu/x$. Combining with $H$ proves (2). Equivalently the complete fixed source for the native operator is
+$$
+        v(T+Z)^2=1+x(T+Z)^2G(Z)
+                         -\frac{x(T+Z)^2}{d^2}\mathscr S\log\Xi_T(Z).
+                                                                         \tag{3}
+$$
+In particular the comparison is an identity *before* the high invariant derivatives, with its universal term included. The vertical derivative of $\mathscr S\log\Xi_T$ is $D\log\Xi_T$.
+
+There is an explicit fixed CM formula for that universal term:
+$$
+              G(P)=-\frac{H(P)+H([\delta]P)}{2}.                     \tag{4}
+$$
+Indeed $x_\delta=-(x^3+4)/(3x^2)$ and $u_\delta=(3u+2y/x)/\delta$. The former follows from the degree-three quotient by $(0,\pm1)$ on this short curve, normalized by differential $\delta$. For the latter, the vertical coefficient is $\bar\delta=3/\delta$ and $D(3u+2y/x)=3x_\delta$. This gives $D u_\delta=-\delta x_\delta$, with the additive constant fixed by oddness. Direct substitution proves (4). In (3), multiplication by $x(T+Z)^2$ precedes $\widehat L^2\widehat D^{p-4}$. Consequently the nonzero fixed sum (1) at $Z=O$ is not yet an evaluation of that entire differentiated product.
+
+The [public calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/47784849537/job/146512398074) passed on 2026-12-07 at 08:55:26 UTC with Python 3.14.4, workflow commit `73ce69b697ee0f48020a729b1b37a911c168d6f1`. The source SHA-256 was `dd3474ee0d294570e7073a63a2916556cb94aaed314a4af99aa8c2f5c257f18e` and standard-output SHA-256 was `55a35d36e491df0e9c8acfbc18ee6ae198888d4327ebb2945af10e14b5afad28`.
