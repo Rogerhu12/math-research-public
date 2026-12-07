@@ -7,7 +7,7 @@
 ## 同步与完整历史
 
 两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
-[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/12b9f7ef8391dcdc155fc3b92304491e953635d4/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部原源、旧结论、失败/未知尾、历次pull/read与NFF/盘满/tmpfs失效责任。最近活动部分克隆active/native/public-2330，helper为active/retry_push_2330.py；持久原副本及active/native/git-before-tmp-2302备份保留。23:14实际pull/read eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b，后续最新在页末，三规空差；每次pull立即检查、至少每小时一次。R1400盘满空版cc76已38ad完整修复9702B。API保全不冒pull，不删他人内容。
+[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/a781c0891a08b7808e2c7ab8bc6483833d4dd113/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部原源、旧结论、失败/未知尾、历次pull/read与NFF/盘满/tmpfs失效责任。最近活动部分克隆active/native/public-2330，helper为active/retry_push_2330.py；持久原副本及active/native/git-before-tmp-2302备份保留。23:14实际pull/read eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b，后续最新在页末，三规空差；每次pull立即检查、至少每小时一次。R1400盘满空版cc76已38ad完整修复9702B。API保全不冒pull，不删他人内容。
 [当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)及上述固定H共同保全历史导航。
 
 ## 已付的新数学输入
@@ -32,6 +32,8 @@
 [真正两极帽的完整stage1–4](notes/2026-12-08-c3-cartesian-whole-design-through-genuine-poles.md)及六冷源已付：22/27/20/22接受步，forced k6与真极帽全2jet，最密同体G=.07209360、七标.20768236D、CD9.68324。
 [延拓stage5/6及三冷源](notes/2026-12-08-c3-prolonged-cartesian-design-and-actual-gauss-rows.md)已全公开：631控、6/6/6再4步，零冷重算逐字复现。独立N640/Q128同一真闭XYZ的stage6 G=.04717315、C2.69858194、D样本3.58931919、七标.20785809D、CD9.68607、普通支持>.54697；真K残差峰3.97916。真极盘近machine只属各自开盘。连续几何证、ppm、固定g原精度和像变仍欠，不移借别体；裸phase同像。
 [三/四阶完整返回与四冷源](notes/2026-12-08-c3-third-fourth-return-full-worlds.md)已公开：三阶小幅Gram按ε⁴、四阶按ε⁵下降，强幅ε=.15实CD272401/20928784且支持为负。旧三阶价−123.80775要求单bump系数109.6069，正常核给更一般紧支撑mean的物理必要价；两端返回消失未控制内场，改造完整母线继续，不原样叠更高阶。
+
+[新完整母线双返回零设计](notes/2026-12-08-c3-zero-cubic-new-reference.md)同时重新求南cut/scale和b1，N48/128/256的离散一阶/三阶同时近零、mean=0；每档是新g，不冒整个g冻结精化。强幅.23实际G4.72333、CD约538万、材料.110314D，内部放大未解，改用真实全世界几何筛母线。
 
 完整II/Gauss与真XYZ两组继续联立：冻结北界退正纬、原负袖全部释放为内部物面；whole-S²标量H消Codazzi和两极正则，完整Gauss及新世界几何仍未解。单Gauss拟合可掉宏幅，必须同时约束同一闭XYZ的材料标、C/D/支持。
 
