@@ -98,12 +98,20 @@ def actual(out):
             p=abs(y)
             t=np.clip((p-.12)/.05,0.,1.)
             return -np.sign(y)*(.1*(t**3-.5*t**4)+2*np.maximum(0.,p-.17))
-        def physical(p):
-            intervals=[0.]+[t for t in [.12,.17] if t<p]+[p]
-            zz=[sum(quad(lambda t:f(av(t)),v,w,epsabs=5e-15)[0] for v,w in zip(intervals,intervals[1:])) for f in [np.cos,np.sin]]
-            return zz
-        vals,inv=np.unique(np.round(abs(Y).ravel(),14),return_inverse=True)
-        yy,zz=np.asarray([physical(v) for v in vals])[inv].reshape(*Y.shape,2).transpose(2,0,1)
+        def integrate_profile(p,count):
+            nodes,weights=np.polynomial.legendre.leggauss(count)
+            yy,zz=np.minimum(p,.12),np.zeros_like(p)
+            for lower,upper in [(.12,.17),(.17,B/S)]:
+                width=np.clip(p-lower,0.,upper-lower)
+                pp=lower+width[...,None]*(nodes+1)/2
+                alpha=av(pp)
+                yy=yy+width*(np.cos(alpha)@weights)/2
+                zz=zz+width*(np.sin(alpha)@weights)/2
+            return yy,zz
+        yy,zz=integrate_profile(abs(Y),24)
+        y2,z2=integrate_profile(abs(Y),12)
+        if max(np.max(abs(yy-y2)),np.max(abs(zz-z2)))>1e-12:
+            raise ArithmeticError("unresolved receiving-curve quadrature")
         yy=yy*np.sign(Y)
         ps=av(Y);t=np.clip((abs(Y)-.12)/.05,0.,1.);k=-2*t**2*(3-2*t)
         T=np.stack((np.zeros_like(Y),np.cos(ps),np.sin(ps)),axis=-1)
