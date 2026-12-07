@@ -270,7 +270,7 @@ jobs:
       - name: Install the pinned numerical and directed arithmetic libraries
         run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py)" = '87ba7ead893d5dd71925248faff7728739dbf4cd'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py)" = 'fd2599ed176342a6bf95fff2e5232e0ce859cc6f'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_long_rotational_saddle_annulus_by_its_convex_section_and_true_normal_turn.py)" = '5f566ee8f58db09cd167cf49fdba377e4b3764e5'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py)" = '06513a039116f13dcff0027d2ffaf6d962056120'
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py)" = '4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6'
