@@ -189,3 +189,6 @@
 - [A complete two-elbow sphere with simultaneous geometric and material motion and uniform common tensor error below .217](results/R940-a-closed-two-elbow-opening-sphere-has-uniform-reach-and-simultaneous-large-image-and-material-motion-with-an-explicit-common-tensor-below-twenty-two-percent.md)
 
 - [A complete inward-facing sphere with a single tensor below .099234 throughout the motion](results/R940-an-initially-open-inward-facing-two-elbow-sphere-has-global-reach-two-terminal-motion-witnesses-and-a-single-tensor-with-uniform-error-below-one-tenth.md)
+
+- [Complete physical sphere with exact periodic saddle bands, finite positive anisotropic caps and equal mirror meridians](results/R940-one-whole-racetrack-sphere-can-retain-two-exact-rotational-saddle-shoulders-two-anisotropic-positive-caps-and-equal-mirror-meridians.md).
+- [Full normal tube from convex-spine support on the inward parallel](results/R940-positive-support-from-a-convex-spine-on-the-inward-parallel-controls-the-normal-tube-of-a-non-star-shaped-closed-surface.md).
