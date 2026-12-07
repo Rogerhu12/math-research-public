@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2103：原c₆立方的六坐标全层本原素**：[R2103](results/R2103-six-eisenstein-coordinates-at-every-original-exceptional-depth.md)。J=1728U³/(U³+V³)、原全最高层积P的每e>1因子，在U/V/U−V/2U−V/U−2V/U+V分别迫6e|r−χ−3(r)，全部6(τ(P)−1)枚互异；同一固定Eisenstein环三旋转两符号。整边界864/1536/192以固定23迹−4/−6/8全付。全部整数A的x³+Ax+2及二次扭每p>37满射；2v³常数项若v支撑不容大p的r−χ亦同样全排。无m立方、K或分母限制；一般c₆与六线皆可见证者仍留。
+
 - **R2102：完整二处反向表与全深度四次界**：[R2102](results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md)。任原p>37的v₂J不能为1/2/5/7/10/11；全局部表区分真e3/6、e4、e8及好二扭的迹±2/0。k为二挠号、D=|disc k|，b8、b12、b6u1，以及b6u5且J<1728或n非平方时，全部实际商的最高层积P²≲εD^(1/2+ε)，一次同一群元素全负；正J平方分母的b6u5只遗漏K₂=−k₂局部镜像类。K=k在2裂当且仅当b0，且原E[2]整局部群平凡。负平方c₄的U,V同奇子支全p37排，无m立方前提。常数无效、D可变大，未成绝对界。
 
 - **R2101：立方原分子上的正负平方c₄全排**：[R2101](results/R2101-signed-square-c4-and-a-cubic-original-numerator.md)。原既约J=m/n若m有符号立方且c₄∈±Q×²，则全部p>37满射，任意K/分母/支撑；因此任c₄∈±平方的非CM曲线对全部p>37、p1mod3满射（R15自动立方）。正平方参数J=432(a+b)²/(ab)的全系数行由BVY付，最后真原三惯给Q₃根和2+b−3z=0mod9降18；三歧K仅−3/−6，−6由R2097，−3以原二迹/三挠域排，故p2mod3同样有效。负平方归一无2/3余因子的V²+X⁶=B^p，Bennett–Chen全解排；整边界−216/1728由完整因子证书和a₂₃=−6付。一般c₄类及p2mod3非立方m仍留。

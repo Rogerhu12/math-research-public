@@ -422,3 +422,11 @@ R2101已成功58120fd3ab1dcb4562a6e4d935725a6c511867fd并逐字核blobf88447d5df
 10:23 API读取rate limit403，无R2102写入；height同期单note写也返回403。10:28退避读取恢复；两本地实际pull各40s无输出exit124，明确不算成功。立即rerun只读实际pull任务，2026-12-07 10:29:21 UTC公库实git pull --rebase成功HEADd7f476efd57f5cb1f4ac92b12e70222555b5c29f；10:29:26私库成功HEAD8149a612eb04e8312147c66be8cd8bf5023a9102。run47758374113/job146565455332完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714全未变。下一双库实pull≤11:29 UTC。 新日志从setup到cleaning全文根读后再从fresh主线重建写入。
 
 R2102首次CAS10:31:08返回UNKNOWN，提交357f7bdf20a9804742b244819dfbe5cc08370917未落地：后续fresh534420ea的H逐字仍R2101，R2102页不存在。立即触发并全文根读新双pull：2026-12-07 10:31:23 UTC公库实git pull --rebase成功HEADbdb6243ff9f9ec4ac3f2fe15a1960a9a2ecd050a；10:31:31私库成功HEAD0bb68776ed316371411e9ab4406034a872f22176。run47758374113/job146566637707完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714全未变。下一双库实pull≤11:31 UTC。 从新的main基树重新建commit，不复用失败树。
+
+## 2026-12-07 — R2103：同一Eisenstein环的六条原坐标
+
+- **R2103：原c₆立方的六坐标全层本原素**：[R2103](results/R2103-six-eisenstein-coordinates-at-every-original-exceptional-depth.md)。J=1728U³/(U³+V³)、原全最高层积P的每e>1因子，在U/V/U−V/2U−V/U−2V/U+V分别迫6e|r−χ−3(r)，全部6(τ(P)−1)枚互异；同一固定Eisenstein环三旋转两符号。整边界864/1536/192以固定23迹−4/−6/8全付。全部整数A的x³+Ax+2及二次扭每p>37满射；2v³常数项若v支撑不容大p的r−χ亦同样全排。无m立方、K或分母限制；一般c₆与六线皆可见证者仍留。
+
+c5ce3b2807fc849a1b342d679546dfd23d58ac38/blob4521215aac97ac98e19c16a64f0e3db99d215053全文根读，height/global独核；root核六单位P幂吸收、两个带号Lehmer对的非零互素定义、每个本原素的真阶e/2e，以及三个旋转相差ω使跨列不重合。6e的新模数由所有r>3的−3符号直接付。根实际JS完整23计数(3,2),(6,2),(6,16)给零/平方/非方(1,13,9),(1,14,8),(1,7,15)，迹−4/−6/8；四个可能K的23符号全−1。固定边界证书，不扩扫原p。
+
+R2102恢复后成功818edbccc3390de2e81b14c98242b964c389950b，逐字核blobd73ae454587a4e95edf35eb20c3bcf9595dabf23。10:31:23/31最新实际双pull完整日志及不变规则已读，job146566637707；此前UNKNOWN的失败357f7bdf没有重用。

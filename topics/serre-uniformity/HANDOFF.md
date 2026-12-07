@@ -16,6 +16,10 @@ R2102首次CAS10:31:08 UNKNOWN未落地：fresh534420ea仍旧H且新页不存在
 
 ## 最新正式结论
 
+- **R2103：原c₆立方的六坐标全层本原素**：[R2103](results/R2103-six-eisenstein-coordinates-at-every-original-exceptional-depth.md)。J=1728U³/(U³+V³)、原全最高层积P的每e>1因子，在U/V/U−V/2U−V/U−2V/U+V分别迫6e|r−χ−3(r)，全部6(τ(P)−1)枚互异；同一固定Eisenstein环三旋转两符号。整边界864/1536/192以固定23迹−4/−6/8全付。全部整数A的x³+Ax+2及二次扭每p>37满射；2v³常数项若v支撑不容大p的r−χ亦同样全排。无m立方、K或分母限制；一般c₆与六线皆可见证者仍留。
+
+源c5ce3b28/blob4521215a全文根核，height/global独核，Patel原Lehmer定义已直接核；root实际23三边界计数全付。R2102成功818edbccc3390de2e81b14c98242b964c389950b/blobd73ae454587a4e95edf35eb20c3bcf9595dabf23。
+
 - **R2102：完整二处反向表与全深度四次界**：[R2102](results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md)。任原p>37的v₂J不能为1/2/5/7/10/11；全局部表区分真e3/6、e4、e8及好二扭的迹±2/0。k为二挠号、D=|disc k|，b8、b12、b6u1，以及b6u5且J<1728或n非平方时，全部实际商的最高层积P²≲εD^(1/2+ε)，一次同一群元素全负；正J平方分母的b6u5只遗漏K₂=−k₂局部镜像类。K=k在2裂当且仅当b0，且原E[2]整局部群平凡。负平方c₄的U,V同奇子支全p37排，无m立方前提。常数无效、D可变大，未成绝对界。
 
 冻结0857305f3ed8d39fff3eaa24ce9ff39aa92e4db2/blob2f7e12ca9b981431d32fb444e733e02e72d8a244全稿root核，kummer独核前身局部表，最终共同符号root核。FK准确Prop8/Prop6直接读。
@@ -34,11 +38,11 @@ R2095同商首脱e1/2/3给P_k²≲DUV_e log⁵有效；R2094小DU四次仍用。
 
 ## 已冻结待核与继续方向
 
-1. 六Eisenstein源更新c5ce3b2807fc849a1b342d679546dfd23d58ac38/blob4521215aac97ac98e19c16a64f0e3db99d215053，notes/2026-12-07-six-eisenstein-primitive-divisors-for-a-rational-cube-c6.md。root全文读旧0dd及新稿，height/global独核；c₆立方、原n=B^P给每e六线性原坐标各一真本原素，实际6e|r−χ−3(r)。全部A的x³+Ax+2预期全p37，整864/1536/192模型(3,2),(6,2),(6,16)，最后两固定23证待root执行。
+1. 六Eisenstein母稿已正式R2103，继续一般c₆类及六线均有见证的真实剩余。
 
-2. primitive短系数母稿a40d9491fd66be31cf0a6d36b44f47e85514acea/blob7a427999115ab76bd5f6691abd7951e3c3c327d6，notes/2026-12-07-primitive-short-equations-with-an-odd-perfect-power-constant-term.md。奇B=b^p、全primitive二处K仅{i,M}、4∥B全空及偶B去6部分pthpower三段，root待读；末单位有完整2下降待核。height另推进primitive A去6部分pthpower的BS母稿。
+2. primitive短系数母稿a40d9491fd66be31cf0a6d36b44f47e85514acea/blob7a427999115ab76bd5f6691abd7951e3c3c327d6，notes/2026-12-07-primitive-short-equations-with-an-odd-perfect-power-constant-term.md。奇B=b^p、全primitive二处K仅{i,M}、4∥B全空及偶B去6部分pthpower三段，root全文已读（含API冻结原文），height亦完整独核；BVY原Cor3.3及单位2下降根直接核。height另推进primitive A去6部分pthpower的BS母稿。
 
-3. height Gaussian对角源8d9c78e346f2d09e3fc7d4b319bfc3ad7b8b0232/blob00878e19cc30fa571a6cf5379d47c06290755fad，notes/2026-12-07-the-two-diagonal-gaussian-coordinates-at-negative-square-c4.md，kummer独核，root待读。R2100同一原理t′=4UV/2^a的应用，拟并R2100附录，不拆新原则；新增x³+3A²x+(2A³+1)全A。C±1/2,3-smooth轴族早被R2100覆盖，不重计。
+3. height Gaussian对角源8d9c78e346f2d09e3fc7d4b319bfc3ad7b8b0232/blob00878e19cc30fa571a6cf5379d47c06290755fad，notes/2026-12-07-the-two-diagonal-gaussian-coordinates-at-negative-square-c4.md，kummer独核、root已全文读。R2100同一原理t′=4UV/2^a的应用，拟并R2100附录，不拆新原则；新增x³+3A²x+(2A³+1)全A。C±1/2,3-smooth轴族早被R2100覆盖，不重计。
 
 4. global c₆立方源41b098a04e417dd2f8f6e913cf1cd56f9b0b140a/blob83b49b4a4ac0a136844d7a2e5bebd69506a73ee6，notes/2026-12-07-the-split-prime-at-three-and-supersingular-specializations-for-an-original-cube-c6.md，height独核root待读。任m迫3不惰，m cube迫3裂；BS全j0/原3惯性j2/普通j3；全p密度零不能冒绝对界，仍有aux24孤立p。
 
