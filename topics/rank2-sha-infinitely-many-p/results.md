@@ -32,9 +32,13 @@
 
 - [原34度五个反射对数及真标记导数](notes/2026-12-07-five-reflected-logarithms-and-a-marked-derivative-of-the-original-source.md)：完整证明登记R1223，适用于每个好分裂p>7；同时移除R1222单射结论的强射线限制。
 
+- [稀疏例外外全部正主权的同时非零](notes/2026-12-07-simultaneous-nonvanishing-at-positive-principal-weights-for-almost-every-split-prime.md)：完整证明登记R1224；包括趋向中心的s=p^n，原中心的一阶非零仍未付。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1224（已证明，中间结果）**　[稀疏例外外全部可逆正权点的同时非零](results/R1224-simultaneous-positive-weight-nonvanishing-outside-a-sparse-prime-set.md)。原Teich全局共轭、固定Hurwitz整数和双计数给s≡1 mod(p−1)的O((log log x)²)异常；线性筛给所有(s,p−1)=1同时的Oε((log x)^(1+ε))异常。Frobenius给非零点全部归一权导数线性独立；未界定中心零阶。
 
 - **R1223（已证明，中间结果）**　[原34度反射空间的五个全深负权矩](results/R1223-five-independent-reflected-moments-of-the-original-degree-thirty-four-source.md)。五个完整有限角色、五个严格simple central zeros和共同周期的一个稠密点给原H5五维单射；真实标记导数经过原S，非零不排原中心值为零。
 
