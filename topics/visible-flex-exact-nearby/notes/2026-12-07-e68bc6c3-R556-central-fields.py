@@ -72,7 +72,7 @@ def actual_jet(vv,pp,qq,jr,r):
     vt=V.a+V.b;aux=wt*wt*Wt.sqrt()/(4*vt*vt)
     # The frozen factor uses the explicit base, covered by the same
     # boxes with the six increments set to zero. Extend l_b/l_* if needed.
-    bkw=2*ab(aux.a[1])+2.238*ab(aux.a[0])
+    bkw=(1+3.e-9)*(2*ab(aux.a[1])+2.238*ab(aux.a[0]))+.0112*ab(aux.a[0])
     forcing=jac.a[0]*(z0(Ft)+f.b.a[1])+jac.a[1]*(z0(Fmax)+f.b.a[0])
     third=up(math.sqrt(7)*(ab(forcing)+3.5931e-9*bkw)/ml)
     max3=max(max3,third);minmass=min(minmass,ml)
