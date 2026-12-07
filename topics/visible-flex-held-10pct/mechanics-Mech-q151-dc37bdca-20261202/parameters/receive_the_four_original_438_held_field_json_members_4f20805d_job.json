@@ -1,0 +1,14 @@
+{
+  "name": "receive-four-original-438-held-field-json-members",
+  "script": "receive_the_four_original_438_held_field_json_members_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/receive_the_four_original_438_held_field_json_members_4f20805d.json",
+    "--plan-sha256",
+    "a4498244c8107bc704cec9a4072313da414c5936c0079c2d004d0f79603814be",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

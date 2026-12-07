@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-finish-the-original-759-tile-trial-and-use-the-saved-fine-Gram",
+  "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/H040_soft_free270_curvature_direction_model_after_the_original_material_search_4f20805d.json",
+    "--request-sha256",
+    "312d14728a120ed6818eac5ab7ab3277dc05d423b0c0cb771919118a4f9e6455",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

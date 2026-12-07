@@ -1,15 +1,29 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "439: resume the exact H040 return105 accepted field and1135-tile current trial; independently read the completed399 H040 soft-free270 archive through the frozen reader.",
+  "purpose": "440: receive the four original438 JSON members without reintegration; resume the actual399 H040 soft-free270 field and759-tile trial, then use the registered fine Gram for new directions.",
   "jobs": [
     {
-      "name": "H040-fixed-sync-return105-from-13-accepted-steps-and-1135-tiles",
-      "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "name": "receive-four-original-438-held-field-json-members",
+      "script": "receive_the_four_original_438_held_field_json_members_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_sync_return105_resume_13_accepted_material_steps_and_1135_uniform_tiles_4f20805d.json",
+        "{task}/parameters/receive_the_four_original_438_held_field_json_members_4f20805d.json",
         "--plan-sha256",
-        "97bff06a0316e58e62d19abbee956a60dea4f64538e699a01cb9d48e6a883960",
+        "a4498244c8107bc704cec9a4072313da414c5936c0079c2d004d0f79603814be",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H040-soft-free270-finish-the-original-759-tile-trial-and-use-the-saved-fine-Gram",
+      "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+      "args": [
+        "--request",
+        "{task}/parameters/H040_soft_free270_curvature_direction_model_after_the_original_material_search_4f20805d.json",
+        "--request-sha256",
+        "312d14728a120ed6818eac5ab7ab3277dc05d423b0c0cb771919118a4f9e6455",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -19,21 +33,9 @@
         "--tile-rings",
         "4",
         "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "read-H040-soft-free270-399-field-and-current-material-trials",
-      "script": "read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_soft_free270_actual_399_curvature_field_and_saved_material_search_4f20805d.json",
-        "--plan-sha256",
-        "d20e396264027e92e0d9b6642fcb7726375ed8be5979e89cf5524f6d3053dade",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

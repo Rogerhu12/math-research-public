@@ -1,6 +1,6 @@
 # q151 力学计算记录
 
-399沿0.4 mm软指／下极自由270°的2453方向场继续首个试点。395纯读从360原档恢复的场余力.0140658256，零新接受步；全步积分已齐，缩步试场已积1826/2218块，尚余392块。尚无新增驻定、面峰或空间比较。[395实际量](results/runs/47872223732/extension-1-read-H040-soft-free270-last-accepted-curvature-field-and-material-progress/output/actual_H040_soft_free270_2453_accepted_field_and_material_tile_cursors.json) · [399具体作业](parameters/contact_H040_soft_free270_resume_the_current_2453_curvature_trial_after_1826_tiles_4f20805d_job.json)
+439纯读399物理档确认0.4 mm软指／下极自由270°的2453方向场已受1个极短步，余力.01406582397458084仍未驻。当前i1缩步已积759/2218，尚余1459块；440从原场和搜索继续，随后为新方向使用登记的细自然Gram。暂无新增独立源、面峰或空间比较。[439实际量](results/runs/47929301429/extension-1-read-H040-soft-free270-399-field-and-current-material-trials/output/actual_H040_soft_free270_2453_accepted_field_and_material_tile_cursors.json) · [440具体作业](parameters/H040_soft_free270_curvature_direction_model_after_the_original_material_search_4f20805d_job.json)
 
 395运行47872223732的三项物理续算分别接0.2 mm软指／下极自由295°、0.4 mm固定指距／下极自由75°、0.8 mm固定指距／下极自由50°。391原档显示累计接受3／20／9步，余力2.07281×10⁻⁵／4.46369×10⁻⁴／6.77917×10⁻⁴，均未驻；395从各自672／813／360材料块继续。604主控库存不变。30°M15、90°M17同厚净垒已分别完成三项比较，表面峰、材料源和辅助量依各自实测门报告。[当前缺口](notes/global_4f20805d/GAPS.md) · [物量和来源](notes/held_and_free_shell_final_comparisons_4f20805d.md)
 
@@ -341,3 +341,9 @@ R129实pull：公开20:33:29.750930 UTC，私库20:33:36.233228 UTC，根README�
 i13方向bdec60d3…的原α1试点ca2187a5…已有1135/2218均匀块，尚无判决。439沿用43df6036…程序，参数仅把later_archive换为已核389物理档16103019566，复用13步、割线、半径与同一试点，续1083块及原矩形。七个新增整步的半径增128倍、势差与线性预测之比.998959–.999974符合原小半径逐步扩张；此比值不代表完整二次模型质量，不改变驻定门或材料模型。
 
 399实际归档16107627253为723465 B／e4a3d7741c9b65d8804cfdf43e98cd1d979ba95867f6eb78c0d3a3b51b2dc02f，run47874286992／job146821844078／source30989d6390e4c03db82c4d04f11ac9c64d2ab5f9。439另用冻结394读取器接收该档的实际2453场、搜索和恢复成员；未读前不改该案零受理步的旧状态。R131本地公开／私有pull于21:47:37／21:47:53 UTC完成，三份README哈希均未变。
+
+## 440：接回成功438原件及续399实际曲率场
+
+438运行47925598148／job147000061501的三案纯读成功，出版阶段容量检查为200011260→200009974 B，超过200000000 B，原JSON已封入25340 B归档16105928985（SHA-256 `29076abf9929996f00e03dc086db851083911e9576642ce7799a9117632ce688`）。本批只搬运三份原表及原索引，并逐字节核对，不积分或求新平衡。七份300–306批已完成启动来源登记转为固定提交1256228ff0ef0bd5dffff5566b4d5afb287d76b3的校验指针；新增精确恢复登记和恢复器范围，净释放107892 B。两名代理分别核过原件指纹、实际运行和恢复接口；终端不可用，未声称本地执行测试。
+
+399实场/恢复登记分别20252 B／`12c45422ff94d4256d65537f10944a472ed38fbbc32c1c6e6f0be4557af1a88e`、8396 B／`6cef63c6861270a421e75dc39c42522dcbcc63a4682e0906a3e9118334a0ee0b`。已受场与报告、力梯度指纹一致。原i1方向两个已完候选均2218块，当前半步759块；物理续算保留原控制、空间、材料源与Armijo判据，接完原搜索后才换新提议的自然Gram。R132在run47761635857／attempt29／job147033876588实际完成两仓pull：公开22:38:27.970736 UTC、私库22:38:36.399208 UTC，HEAD分别646cdcabf7cce9b4df7e2d6fb66ea26301bd401c／641b93235756b6db19393c9a2f8c489ce9ef2b5b；公开根、课题和私库根README均与R131相同。规则原件1548 B／`9b036cd096568d3b202df54a2b42b562afae5d3ef7db5cb105ebe2fff0b115fa`，下次23:38 UTC前实际拉取。 [实际规则回执](results/runs/47761635857/extension-29-rules-refresh/output/rules.json)

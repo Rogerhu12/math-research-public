@@ -237,6 +237,8 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_publication_sources_271_to_293_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_launch_sources_300_to_306_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -246,6 +248,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_launch_sources_300_to_306_4f20805d.json": "ea0050a1fe66d2054443ae71be9326109597b1f7ea41af5fdf9af9af2cf28566",
                 "archived_completed_publication_sources_271_to_293_4f20805d.json": "b6b46732e1434f0305b2db880ae2f8c8de5351c8e05b3e12877e7a7d56b81738",
                 "archived_completed_rules_transport_18_to_38_4f20805d.json": "77209bd910862994d93082d918f4d7709425e10d177c728e435a9e5165f9356f",
                 "archived_completed_rules_publication_and_transport_50_4f20805d.json": "bad773ab0b15fc94093ad6f97f7140dc988cdeddc31e6e3eec2ad0cac9ff0fa9",
@@ -403,6 +406,9 @@ def main():
             if item.get("record_type") == "completed_publication_source":
                 original_sources = (isinstance(batch, str) and batch.isdecimal() and 246 <= int(batch) <= 293
                                     and name.name == "public_batch_" + batch + "_sources_4f20805d.json")
+            if item.get("record_type") == "completed_launch_source":
+                original_sources = (isinstance(batch, str) and batch in {"300", "301", "302", "303", "304", "305", "306"}
+                                    and name.name == "public_batch_" + batch + "_launch_sources_4f20805d.json")
             workflow_census = (item.get("record_type") == "workflow_census" and name.parent == Path("results")
                                and name.name in ("extension_workflow_census_0133_4f20805d.json",
                                                  "extension_workflow_census_4f20805d.json",
