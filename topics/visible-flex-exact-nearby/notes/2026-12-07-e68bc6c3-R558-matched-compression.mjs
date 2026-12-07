@@ -141,5 +141,12 @@ if(process.argv[1]&&import.meta.url===new URL('file:'+process.argv[1]).href){
  for(const w of ext.waves){if(!/^[0-9a-f]{64}$/.test(w[8]))throw Error('missing quartic digest');rows.set(w[0]+':'+w[1],w);}
  const larger=priceCompressed({...input,waves:Array.from(rows.values())},geometry,price('.0000005435'),moderateMaterialTransfer,data,blockInverseCost,ext.groups,ext.gram);
  if(!larger.regular || larger.comparisonRadius>=ext.upper[0] || larger.inverseNorm>=ext.upper[1])throw Error('quartic comparison failed');
- console.log(JSON.stringify({completeCubic:result,completeQuartic:larger}));
+ const next=ext.fifteen;
+ for(const w of next.rows){
+   if(!/^[0-9a-f]{64}$/.test(w[2])||(w[0]===1&&!/^[0-9a-f]{64}$/.test(w[8])))throw Error('new wave digest');
+   rows.set(w[0]+':'+w[1],w);
+ }
+ const fifteen=priceCompressed({...input,waves:Array.from(rows.values())},geometry,price('.0000005435'),moderateMaterialTransfer,data,blockInverseCost,next.groups,ext.gram);
+ if(!fifteen.regular||fifteen.comparisonRadius>=next.upper[0]||fifteen.inverseNorm>=next.upper[1])throw Error('fifteen-mode comparison failed');
+ console.log(JSON.stringify({completeCubic:result,completeQuartic:larger,fifteen}));
 }
