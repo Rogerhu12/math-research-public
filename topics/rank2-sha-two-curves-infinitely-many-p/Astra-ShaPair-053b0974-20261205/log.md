@@ -735,3 +735,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核47c：真H分歧cycle、节点length两项、完整old/cusp correction与函数norm首单位均逐式核。
 - actual Miller多项式读取8Σu²，非CH0或degree不变量；仍无水平NV及原Kummer比较，两目标持续open。
 - R63一般norm界269ba0072134bc4c4fe8b725972ed943c84100cb四文件exact、#85 7491459660；继续原类与真相关平均。
+
+## 2026-12-07 18:17 UTC — the exact joint diagonal and the absolute complementary mass
+- root/global全文独核6bdf，true angular label、primitive rational分解、double Mellin residues及正Hecke系数全保。
+- 厚annulus给非对角绝对质量≳sell/p²；不声称余项符号或same-orbit NV，必须保实际复相位或补算术输入。
+- R195分歧cycle 8bedb03f4b8561bc0c34d1be4376d94d046f7332五文件exact、#85 7491696612；两原通常Sha目标继续open。

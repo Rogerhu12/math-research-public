@@ -171,3 +171,7 @@ The third R63 supplement now proves this restriction for every actual point Kumm
 ## The actual horizontal branch cycle
 
 [The ninth R195 supplement](results/R195-ninth-supplement-the-horizontal-branch-divisor-and-its-miller-reading.md) identifies the supersingular square sum with a finite Miller reading of the complete horizontal branch divisor of the actual map $\varphi\pi_1+\varphi\pi_2$. Its characteristic-zero norm function and its exact leading reduction are constructed, including the fixed old and cusp corrections. The quadratic reading does not factor through the degree or Abel–Jacobi class of that cycle. An arithmetic estimate retaining its individual branch values, or another valid relation with the original compatible scalar, is still needed.
+
+## The joint moment requires its actual phases
+
+[The second R57 supplement](results/R57-second-supplement-the-true-diagonal-and-signed-remainder-of-the-joint-moment.md) computes the rational diagonal of the actual two-prime product moment, including its positive angular Hecke factor. It also proves that the absolute complementary mass is at least a constant times $s\ell/p^2$, which grows faster than the logarithmic diagonal on the chosen packet. This is a restriction on absolute-value estimates, not a sign statement about the remainder. The remaining question is to control that signed remainder or to force a common nonzero rational character orbit by an independent argument.

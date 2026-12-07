@@ -36,6 +36,8 @@ R63 canonical norm/genus补篇77cb8f48541a248d3b163ef5734210fee1f80b79：compati
 
 R195第九[真分歧cycle/Miller读数](results/R195-ninth-supplement-the-horizontal-branch-divisor-and-its-miller-reading.md)root/global全文核：actual H=φπ1+φπ2的B_ell减2倍old correction恰2倍全SS像；实函数Nm_H(1+r)的ell^(d(ell+1))首单位为Hasse²/f^(ell−1)的真norm。Miller多项式读8Σu²，完整cusps与节点重数保留。cycle仍随ell变，不以CH0/degree代二次读数，未付水平NV/原mother比较。
 
+R57第二[真实joint对角/余项](results/R57-second-supplement-the-true-diagonal-and-signed-remainder-of-the-joint-moment.md)root/global全文核：angular条件是z/w同label，rational对角含实际ψ²ε Hecke值，主项正且~log(sell)。厚annulus上非对角绝对质量≥c sell/p²≫log(sell)，故逐项绝对值法不够；未给signed余项或same-orbit NV。继续保相位与fixed E1 crossloc条件。
+
 [最新actual回执](notes/source-sync-receipt-20261207-1745.md)：Actions47882286405/job146849958744实际公pull至03d68ca40c8be3f889263463c55f476a48e12e78（2026-12-07 17:45:12 UTC），私至381dafe440c981bbeb425d67d6001bacbe1954d8（2026-12-07 17:47:44 UTC）；三README pins同、clean。完整decoded log SHA-256 b5ec153b7751985e6b5766e9b3ab306766302c4077062d68d4e115d04209540a。native17:39仍502；API永不计pull。下一公/私截止18:45:12/18:47:44 UTC。
 
 每小时两库actual pull并核三README，有变只读diff并从新；非FF立即literal pull --rebase再非force；每结论单推及issue全SHA。H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI，不落文件/提交。
@@ -47,4 +49,4 @@ R195第九[真分歧cycle/Miller读数](results/R195-ninth-supplement-the-horizo
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 17:45:12 UTC (GitHub Actions actual partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 17:47:44 UTC (GitHub Actions actual partial clone/pull)
-- public_api_read_commit: 2a97da757ffd83b2b2d2e91ca628663e31d7d38f
+- public_api_read_commit: 383291e7777fcbf2c7cf11a825b84e623dc87218
