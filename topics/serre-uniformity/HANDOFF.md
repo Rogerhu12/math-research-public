@@ -7,7 +7,7 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。
 根18条及题README全文已读。root独写正式结果和五元，global/height/kummer各写notes并互核。
 私QUEUE更新66cd830c598479a7409a848007bfc29fb8971664；root再核08:19实HEAD e00a50f2，仍本会话/2026-12-07进行中。
 
-[至R2093逐字交接](HANDOFF-archive-2026-12-07-through-R2093.md)内链全部旧档，保全原结论、全部pull/CAS收据与候选路径。压缩不撤回旧量词。
+[至R2095逐字交接](HANDOFF-archive-2026-12-07-through-R2095.md)内链全部旧档，保全原结论、全部pull/CAS收据与候选路径。压缩不撤回旧量词。
 
 ## 最新实际pull与规则
 
@@ -24,41 +24,45 @@ R2090首写b0bfb827于08:28:56 CAS/UNKNOWN失败，立即上述双pull；也覆�
 
 ## 最新正式结果
 
+- **R2096：一般原Cartan域的真二sign与正分子导子窗**：[R2096](results/R2096-the-true-dyadic-sign-and-positive-numerator-conductors-for-varying-cartan-fields.md)。D=|disc K|，F=A_+^(p)P_odd；A只计正三活动q≠p，P_odd仅奇赋值极点，k₂任意。2惰于K、原射影I₂含三且k₂在2未歧时，全部rat√D F>p^{1−ε}；v₂J≥8且非三倍给实际入口，平方分母时完全不付偶极点。2歧于K且e₂=4、ε_kε_K在I₂平时，√D F近p迫整，D^{5/4}F>p^{1−ε}；非cube再升√D F近p，p1mod3有A_+=1。真实二号消全部e4导子、同尖双反演及同κ原始α二阶矩/下降Gram付复端。阈值Siegel无效；p1mod4平方分母的歧二入口旧R1940已空，不另计。
+
+0caf03e20/blobf8cc3c18全文根审；global独审复端、kummer独审两入口/去重。root直接核FK原Prop6/Table5 C4行9/15、全文重读R1947。同一κ及原尖的conic二阶矩保持真实Hecke秩；有理扭移号避免D_k谱数损；二歧均匀子±本征线保正对角、额外CM/偶分量/反射消挠均付。
+
 - **R2095：首二进脱层的有效线性导子界**：[R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原K=k₂、D=|disc k₂|、U仅正三活动，R2094实际首脱层m给e=m−1。全部有理J且无DU小前提，P_k²≲DUV_e log⁵(3DUV_e)有效；高于该层的极点不付。真S₄的换位/三循环/双换位各使两四维导子指数2，保坏Euler因子，三重Stark留数与d₄ Tate估量付全最高层迹。结合全异商界得P_all²≲(6DU)^C V_e log⁵(3DUV_e)（共同商出现时）。大DU/V仍留；小DU的R2094四次界继续更强。
 
-e39b0f6/blobf92d1fe9全文根审，R2040/41全文接口复核；只删固定二三，保全部坏Euler。原首层、同一Frob及最高层量词如R2094。R2094成功1f34df79198b083160ec5f35c6d8b7574504e8cf，blob064391cd467fb757f216618d74e985e519bafbd0，逐字核验。
+R2095成功78e91f97d643e2620a6720a36118992a8e3a21ba，blobf711a8b026cd2dc304c85fc1f3785d2321742807，逐字核。其源e39b0f6/blobf92d1fe9全文根审，R2040/41完整接口重读。
 
 - **R2094：原正分子四次尺度、首二进脱层及全异常深度乘积**：[R2094](results/R2094-positive-numerator-support-and-the-first-escaping-dyadic-stratum.md)。真二号k、D=|disc k|、U只计正三活动q≥5。K≠k且D≤Π_K^η时有效U≳Π_K^{4−ε}，任意分母不计入U。K=k的实际首脱层m∈{2,3,4}给真满S₄，DU≤Π_k^η时相应极点层V_(m−1)≳Π_k^{4−ε}；全部K联合亦有DU≤P_all^η⇒V16≳P_all^{4−ε}。无小前提时P_≠k≲(6DU)^C、P_all≲(6BUV16)^C均有效，V16仅保非16倍极点。小DU、变化大支撑与孤立p未全排；不得把必要增长界记成绝对完成。
 
-R2094两源1d388f10/blobbd9290f7、cae86bbe/blob404d62b全文根审；kummer独核首脱层实际S₄与精确迹。root全文核R1934，直接核RZ原Th1.1/Remark1.5及双值表/X441页。TZ原Th1.1的有界次数固定域W、最大单角色导子及694/521/232/367式亲读核对；它亦独立付固定次数粗起步，未声称亲读LMO原文。全部Tate污染及变化单位扇区均已付。
+R2094成功1f34df79198b083160ec5f35c6d8b7574504e8cf，blob064391cd467fb757f216618d74e985e519bafbd0，逐字核。1d388f10/cae86bbe两源全文核；RZ原双值表及X441、TZ原Th1.1实际最大单角色导子与固定域次数直接核。
 
-- **R2093**：[原p平二挠角双反演](results/R2093-two-physical-fourier-inversions-for-the-original-unramified-two-division-character.md)。原K=k₂、θp平，2惰且θ₂平或两三惯皆野，全部rat√D f₂>p^(1−ε)。C[12]固定所有κ局部型，大α全轨逐κ好，同一完整2p尖两反演及≤24点支撑迫整；整数原R1837消费完整裸f₂。相消a小只迫整。二ram旧窗不重计，二split/θ₂野λ₂无3仍留。成功e236f4cd41a35842a52fd8ddab3acc2836156bfe，blob08dae5777a4db617b5aac2ae3bac5420279d2ade，正文逐字核。
+R2093：原K=k₂、θp平、二惰θ₂平或双三野，全rat√D f₂近p；固定C[12]两反演和R1837消费完整裸f。相消a小只迫整，二split/仅θ₂野仍留。e236f4cd41a35842a52fd8ddab3acc2836156bfe，blob08dae5777a4db617b5aac2ae3bac5420279d2ade。
+R2092：K=M已付PS源实际f全rat近p；3∤vpJ同一forward无二三前提；p11mod24v₂8平方分母且p活动两向给P_pole²A_num^(p)近p²、整数A近p³。2a1eb1cdb974eee977f1f775fe19c05c9f99ea15。
+R2091：K=k₂θp野，原p可见c方向全ratD^(5/4)A_c近p；无二条件，互补向不限，不能任选c。40e2d6bf8d6a0554f0de7fd490adffa4ae7e71b0。
+R2090：K不含于k₂(i)，同商Π²≲D₂^(.5+ε)，全部eligible积平方≲D₂^(1+ε)；无A/分母限制，Siegel无效。2099abb060dc15def593de72692b2c604bb13e12。
+R2089：K=M非cube，全部正负三活动A缓变迫有效B四次，任意分母。60bb695a33ebe9b08876e1832afcf732b1dde3e9。
+R2088：满2^t真消χk导子，K=M,p11mod12、n²、k₃=M₃且Ω₂野；相关PS范围已被R2092提近p。p11mod24v₂8自动入口，p23保Ω₂野。6e514cfab78eee20d9185e02e4a1a0d5527817b6。
+R2087：K=k₂且θp野，全部二处/allrat√D f₂近p，含二三、三域可重合。9a3f1f009a7e70f6410f0f55dd09fc8b57edabd1。
+R2086：非cube K≠M全部ratΠ²≲(D_K A)^(.5+ε)有效；cube异商保联合H，同K有p1mod4才H≤D_K，无效常数。6f8df09b63cadad45154809c1733c60986be8efc。
+更早全部准确前提、提交、依赖见逐字交接及results/open/GAPS。R2052旧Hilbert空支已更正，不计新排除。
 
-- **R2092**：[同尖全部PS及正向积](results/R2092-simultaneous-physical-characters-and-the-original-eisenstein-conductor-directions.md)。K=M已有全部正PS源的实际f均全rat近p，保原小处条件。C[6]固定、逐κ全Galois轨及同尖双反演；三野用μ6/12全嵌入Weyl格，非复行列式约化。3∤vpJ时同一forward近p无二三条件。p11mod24v₂8平方分母且p三活动，两互补向给P_pole²A_num^(p)>p^(2−ε)，整数A>p^(3−ε)。成功2a1eb1cdb974eee977f1f775fe19c05c9f99ea15，blob09a0b0c7e46ffedf25f369e6b40aad282811b51b。
+## 当前已取待正式与继续证明
 
-- **R2091**：[原p可见方向](results/R2091-the-original-visible-inertia-direction-and-the-five-fourths-discriminant-bound.md)。原K=k₂、θp三歧，c固定原p惯性；全部rat D^(5/4)A_c>p^(1−ε)，二处无限制、互补方向不限。√D A_c近p仅迫整，固定κ真GHS幅/纯下降列Gram/实际BT双边计数付复端。不能任意反转c。成功40e2d6bf8d6a0554f0de7fd490adffa4ae7e71b0，blob1b548a27aa8d6e8b4d7f0233d1618d5bf48d34a4。
+1. height **74bbdbc1fc21994e5f6bffc0f7e4eaa12f37e4d7**，
+notes/2026-12-07-the-trace-zero-element-at-two-and-an-excluded-class-of-original-cartan-fields.md，
+blobbe061820d10878198e11e50287b5d346ac702bd3。root已核当地诱导核心，待完整取文核对。原K=Q√−d二歧，φ(t)^(p−1)=φ(−1)=ε_K(−1)；d偶t均匀子，scalar由同F₂迹平方8排，d6mod8全排，d2mod8/e4/p5或7mod8；d奇1mod4为e8、p3mod4。需保与R15/1940旧行去重：真正新增d6mod8在p7mod8全原支，e型结论亦新。未经正式登记不改覆盖。
 
-- **R2090**：[二号四次尺度](results/R2090-the-fourth-power-two-division-discriminant-and-all-eligible-cartan-depths.md)。k≠Q,Q(i)，K不含于k(i)，全部rat Π_K²≲D₂^(.5+ε)；相容多商同界，全eligible总积平方≲D₂^(1+ε)。保同一Siegel留数的短块Tate筛；无A/分母限制，阈值无效。D₂奇根基B·sf(denJ)，平方分母即B四次；K⊂k(i)不套。成功2099abb060dc15def593de72692b2c604bb13e12，blobfb76be4f28c9dc151652ce32d630c9d24d51f124。
+2. global **1f7e15b50f9eb4fbaa0ab9f7a8eafb891e767ca3**，
+notes/2026-12-07-simultaneous-noncommon-cartan-quotients-from-the-two-division-permutation-and-the-gaussian-sign.md，
+blobe0f081aa1af911265c9f4c58e632d8a43519dc75，11855字符，root已取待全文核。W=1+δ+χ_−4 Std₂；原Tate全部层q²≡1，倒数和P^(−.5+o)支付所有污染。候选相容P_s²≲(DU)^(1+ε)、k实时全部商同界，虚k平均给P_≠k²≲(DU)^(2+ε)。Siegel无效；未正式不算覆盖。
 
-R2089：K=M非cube，A为全部正负三活动；A≤Π_M^η迫有效B四次，任意分母。真正b₀、单位扇区与三重Stark留数；5mod12旧支不重计。60bb695a33ebe9b08876e1832afcf732b1dde3e9。
-R2088：满2^t实际消χk导子，K=M,p11mod12、n²、k₃=M₃且Ω₂野；去3p实际f的allrat3/4由R2092相应PS范围提近p。p11mod24v₂8自动同条件，p23必须保Ω₂野。6e514cfab78eee20d9185e02e4a1a0d5527817b6。
-R2087：K=k₂且θp三歧，所有二处/有理J √D f₂>p^(1−ε)，含二三、原三域可重合；fullC/指数三/额外CM/偶两分量都付，Siegel无效。9a3f1f009a7e70f6410f0f55dd09fc8b57edabd1。
-R2086：非cube K≠M全部rat Π_K²≲(D_K A)^(.5+ε)有效，A正负皆含；cube异商给联合H，有同K p1mod4才H≤D_K，Siegel无效。6f8df09b63cadad45154809c1733c60986be8efc。
-更早R2085–R2080及全部旧结果的准确前提、提交和依赖均见逐字交接及results/open/GAPS。R2052旧Hilbert空支已更正，不计新排除。
+3. kummer核首脱m=3的真实模8顶层R=Std(S₄)χ₂及物理primitive首槽；全正根号本身不证明非零，仍需中心值消费。原K=k₂剩余二split/θ₂野λ₂无3继续；Nns4/8内阿贝尔角色无新排除不重复记。辅助5S₄且5|D_K已由R119全空，撤；7处Nns7/7|D_K候选先与旧小级别去重。
 
-## 正在审的真实输入
-
-1. global的e39b0f6首脱层无小DU线性界已正式R2095，继续审可实际关闭原大支撑输入的新方向。
-
-2. height核一般原K的真二sign Θ=(ε_k∘Norm_K/Q)κλ。原e4惯性相消，候选实际f≈A_num^(p)P_odd，不计偶极点；二惰原三惯真sign入口及二分歧入口逐项审，与R1947去重。K=M积分后的真首槽/Gram定量尚须付。完整0caf03e20f42f034db61f37fd493fd3ec98aed7e，blobf8cc3c187066817df2057198c49c76a8fea5390f，notes/2026-12-07-the-dyadic-sign-and-an-integral-numerator-bound-for-a-varying-cartan-field.md，27419字符；global/kummer已完整独审通过，root全文审进行中。不可提前登记√D f窗。新二分歧p1mod4负号支已被R1940排，不另计。
-
-3. kummer核共同K的二split与θ₂野λ₂无3。θp平时全部prime-to-p低标在p惯性平，阿贝尔标不能改缺权。Nns4/8内角色仍由三角与真det决定；不将无新增计算登记成排除。考察首脱层非阿贝尔标及真实分歧处变换，尚无正式新覆盖。
-
-4. 原四旋转单位、双原三导子、Baker d202/0fb8、8738、cb705、cb00934c与Gaussian a473d0c等旧候选的全文/审查状态见逐字旧档；已付窗口不重做，未核不算覆盖。
+4. Gaussian a473d0c、四旋转单位、双原三导子、Baker d202/0fb8、8738、cb705、cb00934c等旧候选状态在逐字档；未核不算覆盖，已付窗口不重做。
 
 ## 持续剩余量词
 
-变化大D、大正负或定向导子、一般分母、θp平/低低与一个孤立大异常素数仍未全部排。
-R2065高度下界、R2073完整塔独立性和本条支撑增长都不是绝对p界。
-Jaswal2611.25183仍有额外CM/局部MW条件；Hexagon2612.00570的41/43claim未独立复演，不能据此收尾。
-open至R2092逐字档保留全部旧未排量词。继续open的下一个真实输入，五元随每个已证结论更新并立即推送。
+变化大D、大正负/定向导子、一般分母、未适配二型、θp平/低低和一个孤立大异常素数仍未全部排。
+R2065高度、R2073完整塔独立性及支撑增长都不是绝对p界。
+Jaswal2611.25183尚有额外CM/局部MW条件；Hexagon2612.00570的41/43claim未独立复演，不能据此收尾。
+open至R2092逐字档保留全部旧未排量词。继续open的下一真实输入，每条完整证明根审后连五元立即推。

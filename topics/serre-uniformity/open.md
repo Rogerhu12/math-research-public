@@ -6,6 +6,8 @@
 
 ## 当前必须保留的输入
 
+R2096使一般K的实际二sign消掉所有四阶惯性导子，适配二惰三惯时√D A_+^(p)P_odd近p全有理排；二歧e4同惯性号另给D^(5/4)F近p，非cube升√D F。平方分母无需支付任何偶极点，但大D/A及二分裂、其它二型仍留。p1mod4平方分母歧二入口旧已空，不能新增计数。
+
 R2095在共同K=k₂去掉DU小前提，实际首层给P_k²≲DUV_e log⁵；高层极点无贡献，但DUV_e仍可任大，故不是新全排。小DU时继续用R2094的V_e四次界。
 
 R2094的纯正三活动U与首二进脱层V_m均只给必要增长：不同K小D时U四次，同K小DU时实际V_m四次；全商小DU可归到同一真实层。无前提全最高层积受BUV16多项式控制，但这些支撑仍可任大。其U不含任何极点，V16不含16倍极点，不能偷换成全三活动A或删掉小DU前提。
@@ -55,6 +57,8 @@ R2074新增变化K裸三平的两种整性窗：F≤p^{3/4−ε}或f≤p^{2/3−
 
 ## 最新正式工具与已完成分支
 
+- **R2096：一般原Cartan域的真二sign与正分子导子窗**：[R2096](results/R2096-the-true-dyadic-sign-and-positive-numerator-conductors-for-varying-cartan-fields.md)。D=|disc K|，F=A_+^(p)P_odd；A只计正三活动q≠p，P_odd仅奇赋值极点，k₂任意。2惰于K、原射影I₂含三且k₂在2未歧时，全部rat√D F>p^{1−ε}；v₂J≥8且非三倍给实际入口，平方分母时完全不付偶极点。2歧于K且e₂=4、ε_kε_K在I₂平时，√D F近p迫整，D^{5/4}F>p^{1−ε}；非cube再升√D F近p，p1mod3有A_+=1。真实二号消全部e4导子、同尖双反演及同κ原始α二阶矩/下降Gram付复端。阈值Siegel无效；p1mod4平方分母的歧二入口旧R1940已空，不另计。
+
 - **R2095：首二进脱层的有效线性导子界**：[R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原K=k₂、D=|disc k₂|、U仅正三活动，R2094实际首脱层m给e=m−1。全部有理J且无DU小前提，P_k²≲DUV_e log⁵(3DUV_e)有效；高于该层的极点不付。真S₄的换位/三循环/双换位各使两四维导子指数2，保坏Euler因子，三重Stark留数与d₄ Tate估量付全最高层迹。结合全异商界得P_all²≲(6DU)^C V_e log⁵(3DUV_e)（共同商出现时）。大DU/V仍留；小DU的R2094四次界继续更强。
 
 - **R2094：原正分子四次尺度、首二进脱层及全异常深度乘积**：[R2094](results/R2094-positive-numerator-support-and-the-first-escaping-dyadic-stratum.md)。真二号k、D=|disc k|、U只计正三活动q≥5。K≠k且D≤Π_K^η时有效U≳Π_K^{4−ε}，任意分母不计入U。K=k的实际首脱层m∈{2,3,4}给真满S₄，DU≤Π_k^η时相应极点层V_(m−1)≳Π_k^{4−ε}；全部K联合亦有DU≤P_all^η⇒V16≳P_all^{4−ε}。无小前提时P_≠k≲(6DU)^C、P_all≲(6BUV16)^C均有效，V16仅保非16倍极点。小DU、变化大支撑与孤立p未全排；不得把必要增长界记成绝对完成。
@@ -91,7 +95,7 @@ R2074新增变化K裸三平的两种整性窗：F≤p^{3/4−ε}或f≤p^{2/3−
 
 ## 继续中的具体证明输入
 
-global的1d388纯正分子及cae86bbe首脱层/全商稿已正式R2094。e39b0f6无小DU线性导子稿已全文根审登记R2095。height在核一般原K的真二sign消四阶惯性，目标为平方分母下只计正三活动素；实际局部导子/CM/复端均须支付。kummer核共同K剩余二处型，单纯换prime-to-p阿贝尔标记不能改θp平的p处缺权，四/八层Cartan内标记尚无新排除。
+global的1d388纯正分子及cae86bbe首脱层/全商稿已正式R2094。e39b0f6无小DU线性导子稿已全文根审登记R2095。height的0caf两真实入口及复端已正式R2096；新74bbdbc1当地诱导/迹零稿正在根全文审，未登记不改覆盖。global的1f7e15b5同时非同商W检测器及Tate平方同余稿亦待根审。kummer核共同K剩余二处型，单纯换prime-to-p阿贝尔标记不能改θp平的p处缺权，四/八层Cartan内标记尚无新排除。
 
 原四旋转单位、双原三导子与Baker/两色1728候选按HANDOFF及逐字档继续审，旧窗口不重做。root独写正式五元，代理只提交独立notes并互核；孤立大p和任意大D/导子仍是全题余缺。
 

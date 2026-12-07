@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2096：一般原Cartan域的真二sign与正分子导子窗**：[R2096](results/R2096-the-true-dyadic-sign-and-positive-numerator-conductors-for-varying-cartan-fields.md)。D=|disc K|，F=A_+^(p)P_odd；A只计正三活动q≠p，P_odd仅奇赋值极点，k₂任意。2惰于K、原射影I₂含三且k₂在2未歧时，全部rat√D F>p^{1−ε}；v₂J≥8且非三倍给实际入口，平方分母时完全不付偶极点。2歧于K且e₂=4、ε_kε_K在I₂平时，√D F近p迫整，D^{5/4}F>p^{1−ε}；非cube再升√D F近p，p1mod3有A_+=1。真实二号消全部e4导子、同尖双反演及同κ原始α二阶矩/下降Gram付复端。阈值Siegel无效；p1mod4平方分母的歧二入口旧R1940已空，不另计。
+
 - **R2095：首二进脱层的有效线性导子界**：[R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原K=k₂、D=|disc k₂|、U仅正三活动，R2094实际首脱层m给e=m−1。全部有理J且无DU小前提，P_k²≲DUV_e log⁵(3DUV_e)有效；高于该层的极点不付。真S₄的换位/三循环/双换位各使两四维导子指数2，保坏Euler因子，三重Stark留数与d₄ Tate估量付全最高层迹。结合全异商界得P_all²≲(6DU)^C V_e log⁵(3DUV_e)（共同商出现时）。大DU/V仍留；小DU的R2094四次界继续更强。
 
 - **R2094：原正分子四次尺度、首二进脱层及全异常深度乘积**：[R2094](results/R2094-positive-numerator-support-and-the-first-escaping-dyadic-stratum.md)。真二号k、D=|disc k|、U只计正三活动q≥5。K≠k且D≤Π_K^η时有效U≳Π_K^{4−ε}，任意分母不计入U。K=k的实际首脱层m∈{2,3,4}给真满S₄，DU≤Π_k^η时相应极点层V_(m−1)≳Π_k^{4−ε}；全部K联合亦有DU≤P_all^η⇒V16≳P_all^{4−ε}。无小前提时P_≠k≲(6DU)^C、P_all≲(6BUV16)^C均有效，V16仅保非16倍极点。小DU、变化大支撑与孤立p未全排；不得把必要增长界记成绝对完成。

@@ -347,3 +347,14 @@ R2093已成功e236f4cd41a35842a52fd8ddab3acc2836156bfe，逐字核blob08dae5777a
 e39b0f6/blobf92d1fe9全文根审，另全文重读R2040、R2041接口。实际换位惯性使两四维不变维2、无四循环Euler差；三循环同无差，余下未歧/双换位保持原一次陪集四循环。没有删所有坏素导致导子积损；实际Q≤H²、D_N≤H¹⁶、三重Stark有效留数与左右Gamma移线给log⁵。P小对数支用log⁵≤O(H)支付，P大支用d₄倍数和付Tate，再同一原Frob的全最高层非零迹。一般有理分母所选V_e不被R1837全极点或R2041三活动旧界包含。
 
 R2094已成功1f34df79198b083160ec5f35c6d8b7574504e8cf，blob064391cd467fb757f216618d74e985e519bafbd0，逐字核验。height新0caf03e/blobf8cc3c18完整27419字符已固定，global完整独审复端、kummer完整独审局部/去重均通过；root正在全文审，未提前登记其覆盖。
+
+
+## 2026-12-07 — R2096：变化Cartan域的原二sign正分子窗
+
+- **R2096：一般原Cartan域的真二sign与正分子导子窗**：[R2096](results/R2096-the-true-dyadic-sign-and-positive-numerator-conductors-for-varying-cartan-fields.md)。D=|disc K|，F=A_+^(p)P_odd；A只计正三活动q≠p，P_odd仅奇赋值极点，k₂任意。2惰于K、原射影I₂含三且k₂在2未歧时，全部rat√D F>p^{1−ε}；v₂J≥8且非三倍给实际入口，平方分母时完全不付偶极点。2歧于K且e₂=4、ε_kε_K在I₂平时，√D F近p迫整，D^{5/4}F>p^{1−ε}；非cube再升√D F近p，p1mod3有A_+=1。真实二号消全部e4导子、同尖双反演及同κ原始α二阶矩/下降Gram付复端。阈值Siegel无效；p1mod4平方分母的歧二入口旧R1940已空，不另计。
+
+0caf03e20/blobf8cc3c18全文根审；global全文独审同κ原始α二阶矩、固定尖及D^(5/4)Gram，kummer全文独审二惰/二歧两入口与e8真交换子。root直接读FK原Prop6/Table5 C4行9/15，全文重读R1947。实际Θ=ε_k κλ，远e4两真角同杀/同负抵消，全部奇Tate指数留下，偶极点无论是否三倍均不付。固定C[6]或C[2]使小处惯性相同；β非自对偶和同向idele权保证二歧均匀子±线没有负对角。
+
+同一完整2p尖及已占Weil分量上的双反演迫整。额外有理号移到gε_k，CM条件仅在真实H内，不加D_k谱数代价。非cube整后用DA四次；K=M及一般ram复端用真实固定κ的conic Weil矩，非恒简单极保证AS不被任阶tameKummer消。固定ζp及κ的原始α轨维持Hecke秩，两个反射Frob以物理好约化消挠，不要求点域不歧。R=p^(ε/4)√D时S²R³/p²≤p^(−5ε/4)，联合整格及原高度完成消费。旧p1mod4平方分母ram交集已由R1940空，不另计。
+
+R2095已成功78e91f97d643e2620a6720a36118992a8e3a21ba，逐字核blobf711a8b026cd2dc304c85fc1f3785d2321742807。原HANDOFF 8971字节本次逐字归档至R2095。新74bbdbc1/blobbe061820的绝对dyadic排除与1f7e15b5/blobe0f081aa的全非同商检测器待根全文核，不能提前写覆盖。
