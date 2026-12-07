@@ -1,0 +1,104 @@
+name: R1330 full-circle Fourier material chart
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-r1330-fourier-gauge.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/r1330_fourier_gauge.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1330_packet_movie.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1330_packet_points.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1330_packet_points.cpp'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  fourier-gauge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/fourier-gauge"
+          git fetch --filter=blob:none --depth=1 origin 5ee88ffc267ddec43b97988bf4dcf5c3b0eaa7cb
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/fourier-gauge/read-commit.txt"
+          git diff 5ee88ffc267ddec43b97988bf4dcf5c3b0eaa7cb "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/fourier-gauge/rules.diff"
+          test ! -s "$RUNNER_TEMP/fourier-gauge/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/fourier-gauge/source-commit.txt"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install numpy==2.3.5 scipy==1.16.3
+      - name: Restore the two authenticated geometry packets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api /repos/Rogerhu12/math-research-public/actions/artifacts/16030906875/zip > parent.zip
+          echo '01c470f825dd43a9bd8afaa94fc602c2ca8495553efcb56c80a16d92f15ac12a  parent.zip' | sha256sum -c -
+          python - <<'PY'
+          import gzip, hashlib, pathlib, zipfile
+          required = {
+              'd84ba30358da84240c11ca7b5afc31a6d7479325e881fde3dbe5f46a7e8747a1': 'body.packet',
+              '03eed60fe7cdffa2c74337872e568d25c65c1749c585430724dadceba470c07e': 'material.packet',
+          }
+          with zipfile.ZipFile('parent.zip') as archive:
+              for member in archive.infolist():
+                  if member.is_dir():
+                      continue
+                  body = archive.read(member)
+                  if member.filename.endswith('.gz'):
+                      body = gzip.decompress(body)
+                  key = hashlib.sha256(body).hexdigest()
+                  if key in required:
+                      name = required.pop(key)
+                      pathlib.Path(name).write_bytes(body)
+                      print(name, len(body), key)
+          if required:
+              raise SystemExit('parent artifact is missing geometry packets: ' + str(required))
+          PY
+          sha256sum body.packet material.packet > fourier-gauge/packet-sha256.txt
+      - name: Build the actual signed packet evaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          sha256sum "$C/r1330_fourier_gauge.py" "$C/r1330_packet_movie.py" "$C/r1330_packet_points.py" "$C/r1330_packet_points.cpp" > "$RUNNER_TEMP/fourier-gauge/source-sha256.txt"
+          python "$C/r1330_packet_points.py" "$C" "$RUNNER_TEMP/pointbuild" --fast
+      - name: Fit the full-circle chart and prove its global coordinate bounds
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          python "$C/r1330_fourier_gauge.py" "$RUNNER_TEMP/pointbuild/points_fast.so" "$RUNNER_TEMP/body.packet" "$RUNNER_TEMP/material.packet" "$RUNNER_TEMP/fourier-gauge" | tee "$RUNNER_TEMP/fourier-gauge/replay.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r1330-fourier-material-chart
+          path: |
+            ${{ runner.temp }}/fourier-gauge/state.npz
+            ${{ runner.temp }}/fourier-gauge/replay.log
+            ${{ runner.temp }}/fourier-gauge/*-sha256.txt
+            ${{ runner.temp }}/fourier-gauge/read-commit.txt
+            ${{ runner.temp }}/fourier-gauge/source-commit.txt
+            ${{ runner.temp }}/fourier-gauge/rules.diff
+          if-no-files-found: warn
