@@ -1,0 +1,26 @@
+{
+  "name": "H020-soft-free295-from-three-measured-steps-and-672-current-short-step-tiles",
+  "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+    "--plan-sha256",
+    "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0",
+    "--later",
+    "{task}/results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/current_H020_free295_material_state_and_search.json",
+    "--later-sha256",
+    "fc27278474ac446490ef2e7bb9c89bfd650bbd35d0cbbf5b64b1e2cdff745a3c"
+  ]
+}

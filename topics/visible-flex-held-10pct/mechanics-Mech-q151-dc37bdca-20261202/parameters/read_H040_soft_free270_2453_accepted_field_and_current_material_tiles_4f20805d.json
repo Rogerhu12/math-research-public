@@ -1,0 +1,28 @@
+{
+  "original_entry": [
+    "scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
+    "97b83d6d0a7a65a78de6d43850209c1ed84b30b88836e4d0290c38214d5d8114"
+  ],
+  "original_plan": [
+    "parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json",
+    "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00"
+  ],
+  "original_job": [
+    "parameters/contact_H040_soft_free270_use_the_measured_six_curvature_components_and_natural_frame_4f20805d_job.json",
+    "8aef348a5eed8bdf0d3ce618966963e893f96de8452c9fb945a2f734510c2461"
+  ],
+  "expected_execution": [
+    47817536355,
+    146623474019,
+    "fec57b25532fa0a65884ea10bb8fa9fdead692d4"
+  ],
+  "archive": {
+    "run_id": 47817536355,
+    "job_id": 146623474019,
+    "source_commit": "fec57b25532fa0a65884ea10bb8fa9fdead692d4",
+    "archive_id": 16083121659,
+    "archive_name": "q151-extension-47817536355-1-H040-soft-free270-reuse-the-six-measured-curvature-works-and-natural-frame",
+    "archive_bytes": 352238,
+    "archive_sha256": "7ac996456784748f4053f46cc6d58f34185327dd30bc5ba9a550cd6bc37d1c7f"
+  }
+}

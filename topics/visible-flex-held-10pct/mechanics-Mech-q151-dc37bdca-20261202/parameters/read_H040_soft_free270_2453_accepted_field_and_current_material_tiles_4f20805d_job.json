@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-last-accepted-curvature-field-and-material-progress",
+  "script": "read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.json",
+    "--plan-sha256",
+    "517d996576a4ddf62a78348019d25b20996297a6b42207cd22f422fb9386708b",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,19 +1,85 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "391: receive the three actual held-field material searches and remaining source cursors from their completed 358 physical archives; preserve accepted fields and independent responses without recomputation.",
+  "purpose": "395: continue the three measured held-field material searches at their actual saved cursors, and receive the completed six-curvature calculation without new integrations.",
   "jobs": [
     {
-      "name": "read-three-held-fields-after-their-current-material-searches",
-      "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
+      "name": "read-H040-soft-free270-last-accepted-curvature-field-and-material-progress",
+      "script": "read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_three_held_material_fields_from_their_next_measured_searches_4f20805d.json",
+        "{task}/parameters/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.json",
         "--plan-sha256",
-        "e5a8eec1fc9aba61f42cce5bb3db46ce4f749ca61bfeb9234608f0c80f1d8422",
+        "517d996576a4ddf62a78348019d25b20996297a6b42207cd22f422fb9386708b",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}"
+      ]
+    },
+    {
+      "name": "H020-soft-free295-from-three-measured-steps-and-672-current-short-step-tiles",
+      "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+        "--plan-sha256",
+        "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0",
+        "--later",
+        "{task}/results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/current_H020_free295_material_state_and_search.json",
+        "--later-sha256",
+        "fc27278474ac446490ef2e7bb9c89bfd650bbd35d0cbbf5b64b1e2cdff745a3c"
+      ]
+    },
+    {
+      "name": "H040-fixed-free75-from-20-accepted-steps-and-813-uniform-tiles",
+      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_free75_after_20_accepted_material_steps_and_813_uniform_tiles_4f20805d.json",
+        "--plan-sha256",
+        "231a6c869ddb007852ea794db39a874c87eada64f9a50c89ab5d746c7f12b479",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-fixed-free50-from-9-accepted-steps-and-360-uniform-tiles",
+      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_free50_after_9_accepted_material_steps_and_360_uniform_tiles_4f20805d.json",
+        "--plan-sha256",
+        "c4aa566cf0847fbdf16a5b1071e4e0c643a85d7688a2cd983536e2b4da300d00",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
       ]
     }
   ]
