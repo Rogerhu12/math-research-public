@@ -1,47 +1,21 @@
 # 第224批：同场材料核对、真实细角步与折点原档
 
-会话：Mech-q151-4f20805d-20261202。上次发布为 `7292920f73fff8b9999dbd0751e2939a747d70af`。本批只改本工程目录。原已接受场、材料参数、Koiter 壳及相邻两级2%门槛沿用；新增请求的结果以实际回件为准。
+[固定提交全文及原行号](https://github.com/Rogerhu12/math-research-public/blob/73ce69b697ee0f48020a729b1b37a911c168d6f1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch224_4f20805d.md?plain=1) · 5959 B · SHA-256 `98c4b24fee9cebb137d736b60e7b126a14fd9e1ebd2be8b704c62ea540784a87`。下列区段保留原换行。
+
+L1–4 · `534be405edc0883f906ca9dc3d30dd7b9077253bbbce27183f43bd821a11fa16`
 
 ## 本批收到的数值
 
-H150、0.2 mm、30°／45°／60°／90°固定半幅的四个原场加入36个材料方向。物理坐标3009→3045，固定幅及方位后的允许空间3037维。四场无需非线性校正；G5余力无穷范数依次为9.639287962819993e-6、1.9478684747393566e-6、5.788002833023155e-6、5.479420696358965e-6。两种源积分48/48响应、G5相邻材料空间48/48响应均通过2%。原0°半幅另有自己的已收结果，90°受控近零正交幅的绝差为1.5397108168774367e-16 mm。本批不据四个控制点判整条曲线空间收敛，也没有新增变形场全谱。
-
-[接收结果](../results/source_receipts/H020_four_fixed_half_fields_actual_36_material_midpoint_directions_4f20805d.json)为27478字节，SHA256 `62d01e312d54efd3703efa69150f3022e057daaf39231404ee2b3e21873520fe`。接收器从7份完整原JSON实重放，输出逐字一致；原正文总130952字节，每份小于100000字节。未读或传输102073字节的完整汇总正文。原计算run 47553641714、job 145778759422；官方ZIP 15950743664，215984304字节，SHA256 `43c508b8ab5fddadf1efad18f5230e835b4eb852098f64d7fdbac4a74a05fa2e`。
-
-在本工程目录恢复原件后重放：
-
-```sh
-python scripts/restore_archived_run_manifests_4f20805d.py
-node scripts/receive_H020_four_fixed_half_fields_actual_36_material_midpoint_directions_4f20805d.mjs
-```
-
-接收器读取其同名固定参数文件并写入正式结果路径；接收不重新求平衡或积分。
+L5–19 · `d26886448b5eb5c167afefc79608f722cbd94d130dae2255aea4c0658655176c`
 
 ## 六项实际请求
 
-[本批来源收据](../results/source_receipts/public_batch_224_sources_4f20805d.json)逐项登记完整脚本、参数、提交和摘要。以下每个 `_job.json` 保存准确的脚本名及参数数组；`{task}`、`{cache}`、`{grid}`、`{out}` 由既有Actions执行器绑定到本工程、缓存、临时网格和该作业输出目录。
-
-|任务|参数中的准确入口|
-|---|---|
-|H080软指／下极自由270°实际3011方向场，补独立8192角源|[作业参数](../parameters/contact_H080_soft_free_3011_actual_4096_upper_source_cursor_4f20805d_job.json)|
-|读取30° K81/M9和45° K65/M11的原折点数值|[作业参数](../parameters/read_a30_K81_M9_and_a45_M11_measured_fold_sources_4f20805d_job.json)|
-|H150、0.2 mm从A出发的2.5°去返|[作业参数](../parameters/H020_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json)|
-|H150、0.4 mm从A出发的2.5°去返|[作业参数](../parameters/H040_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json)|
-|D150、0.6 mm从A出发的2.5°去返|[作业参数](../parameters/D150_fine_step2p5_from_own_complete_coarse_fields_4f20805d_job.json)|
-|60°仿射支第七实际G3截面的剩余源块及耦合折点|[作业参数](../parameters/fold_a60_actual_six_G3_centers_and_seventh_192_source_continuation_4f20805d_job.json)|
-
-三条细角步分别恢复自己已完成的73点粗步历程、72个非零场及两套实际梯度、自身天然矩阵。新145控制的前驱只来自本次细步；旧同角场仅按当前父场真实下降及原验收条件决定是否复用。D150使用自己的0.8268001397202比例、原物理参数与天然矩阵，D合同、旧H祖先合同和新细步合同分别保留。D原库存来源 `3ce7416fa131facf6d77cd252d140296d3283c45`；库存官方ZIP 15952625647，40286字节，SHA256 `12ed031ae6a727a1786b6f5666f13fbcde647545f59afd6513fb3453e8ba88cb`。这些是Q3自由方位循环，不能当作Q0腰部接触的角步核对。
-
-60°续算保留六个已完成G3截面，从第七截面192/328块继续；原物理场和五类源累积量复用。若坐标列因实际恢复有变化，仅补相应有限差分见证，不能把旧坐标的验证冒充新坐标。该分支仍固定原弦系数，G5中心尚未测到；本批不报告新的临界厚度。30°和45°任务顺序读取自己的原ZIP，核真实母场、梯度、矩阵、父场链及实际中心或剩余游标，不增加积分。
-
-H080的原4096角场已经驻定，原8192角遍历超时而未保存部分累积。本次在原同场上使用逐块原子检查点，完成剩余独立源、三面峰和全允许谱。历史源ZIP 15950027817，1366985字节，SHA256 `02191824fad77195fd17e05f0f85f022fe5ad52c67b177adb8dd7381ccf7b7f2`。未保存的原工作不计作已恢复。
+L20–38 · `c89fce35408f62b4c4fe18cb70fa0d748f29a698f16e746f8a282086c059f7fb`
 
 ## 两仓规则刷新
 
-R39的实际公开／私有 `pull` 完成于2026-12-05T20:54:43.597330+00:00／20:56:04.489673+00:00（UTC运行记录），距R38为1802.213131／1806.666968秒。两根及公开课题README对象均未变。原job 145824315442、run 47435091859 attempt39；ZIP 15953301386、1745字节、SHA256 `db318df29279be924b41c0a2ccd7d8965a1e70d336862a60fd287330b218ab1a`。本批仅保存公开规则回执，私库正文未导出。
+L39–42 · `9024a3b637e8c6f9e56dfd945967f50ce22f818fd2b9724ff7bcdba9c8f08297`
 
 ## 可恢复旧诊断与容量
 
-普通删除41份已被后续实际计算取代的缓存计数／计时诊断，共626397字节；完整原件在 `df212cbdfc335bbb103ce53fcfc1b2e6dd9853ed` 可恢复。目录原211项逐字保留，新增41项各记原路径、大小、Git对象、SHA256。原场、梯度、矩阵、物理响应、现行CSV与图保留。恢复器按每项原Git取回，不重新计算。
-
-既有发布清理器还登记三份旧部分方位汇总和八份纯哈希恢复账本。它们仅在执行端核当前与父提交对象、原producer、完整正文／CSV摘要、无现行Markdown引用及相对链接后才移出main；八份账本还必须满足固定八键及逐成员64位哈希，包含未知数据则保留。本批没有把其条件性空间计为已释放。具体实际删除及目录前后字节以本批来源收据和后续真实发布记录为准。
+L43–47 · `a6de176c3c145bb05089fc106bb13ea5579dc0ca1d28fd49b94a1e996fbfb7f9`
