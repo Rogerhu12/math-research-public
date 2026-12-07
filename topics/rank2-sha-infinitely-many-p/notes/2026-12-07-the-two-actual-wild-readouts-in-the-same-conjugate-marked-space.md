@@ -74,3 +74,30 @@ $$
  L(Y^r)=-\binom rpY^{r-p}-rY^{r-p+q-1}\pmod p.                     \tag{6}
 $$
 For negative integers use the usual generalized binomial coefficient. The strict logarithm gives $(\ell')^{-1}\equiv1+p\sum_{h\ge0}Y^{(q-1)q^h}\bmod p^2$. In the first-order expansion of $((\ell')^{-1}\partial_Y)^p$ the sum of the terms differentiating this correction $i$ times has multiplier $\binom p{i+1}$, so only $i=p-1$ survives after division by $p$ and reduction. Only the term $Y^{q-1}$ has nonzero $(p-1)$st derivative, equal to $-Y^{q-p}$; the direct $\partial_Y^p/p$ gives $-\binom rpY^{r-p}$. This proves (6). Equations (5) and (6) show that $L^2R$ has a nonzero term $(4/5)Y^{-2q+p}$, and $L^4R$ has a nonzero term $(24/(21C))Y^{-2q+1}$ after the first term in (5) is killed by four such operations. Thus the two pole cancellations in (3)–(4) do not make the entire normalized scalar connection source vanish. This conclusion concerns the rational-function comparison, and leaves open cancellation in the complete fixed weighted evaluations.
+
+
+## The division function cutting out the actual rational marks
+
+The graph in (1) has a group-theoretic interpretation. The addition identity for the pole-$p$ primitive is
+$$
+ B_0(P+Q)=B_0(P)+B_0(Q)+m(P,Q)^p,
+ \qquad m(P,Q)=\frac{y(P)-y(Q)}{x(P)-x(Q)} .
+$$
+See the [rational primitive and its fixed torsion marks](2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md). Thus $P\mapsto(\operatorname{Fr}_p P,B_0(P))$ is a rational group map into the vector extension and extends across $O$. Composing with the $p$-power Frobenius gives a group lift of $\operatorname{Fr}_q$ with second coordinate $F_q$. Multiplication by $-p$ on the vector extension kills its additive subgroup, so likewise factors through $E$ and gives a lift of $\operatorname{Fr}_q$. Their difference factors through a group map from the proper elliptic curve to $\mathbf G_a$, hence is zero. It follows that the canonical points used in (1) belong to the kernel of $[p+1]$ on the vector extension.
+
+There is a corresponding exact division identity. Normalize the division function $\psi_n$ by $\psi_n(z)=n z^{1-n^2}(1+O(z))$. For $p\nmid n$ the standard zeta division law gives
+$$
+       [n]^*u=n u+n^{-1}D\log\psi_n .
+$$
+For $n=p+1$, subtract the above lift of $\operatorname{Fr}_q$ from $(P,u)$ using the vector extension addition law. This proves on the special fibre
+$$
+                 D\log\psi_{p+1}
+                  =-F_q+\frac{y+y^q}{x-x^q}.                        \tag{7}
+$$
+At every primitive mark the slope and logarithmic derivative have the same simple pole. Formula (7) includes their finite difference; replacing that difference by either individual pole gives a different evaluation.
+
+Even in characteristic zero the unit slopes on these particular marked branches are fixed powers. Put $d=222$, $n=p+1$ and $m=n/d$. For every original primitive $T\in E[d]$ put $\gamma_T=D\psi_d(T)/d$, which is nonzero. The exact composition $\psi_n=(\psi_m\circ[d])\psi_d^{m^2}$ near $T$ gives
+$$
+       \frac{D\psi_n(T)}{n}=\gamma_T^{m^2}.                           \tag{8}
+$$
+Indeed $\psi_d(T+z)=D\psi_d(T)z+O(z^2)$ and $[d](T+z)$ has logarithm $dz$ in the formal disc; the leading factor of $\psi_m(dz)$ is $m(dz)^{1-m^2}$. In particular the full $p$-adic logarithm of the left side in (8) is $m^2\log_p\gamma_T$ outside the fixed bad primes. One can adjoin fixed choices $\xi_T^{d^2}=\gamma_T$ and restrict to a Frobenius of order two, for example a complex-conjugation class in the Galois closure also containing $\mu_{222}$. At a marking with this Frobenius $\sigma$, the reduction of (8) is $(\xi_T\sigma(\xi_T))^2$ since $(p+1)^2=(q-1)+2(p+1)$. The exponent identity is used only after reduction. Finally $\gamma_{\nu T}=\nu^{-d^2}\gamma_T=\gamma_T$ for $\nu\in\mu_6$. Thus their bare logarithms have zero sum with the original nontrivial unit character. The positive Taylor coefficients of $D\log\psi_n$ also discard the multiplicative constant in (8); recovering the native residual sum requires its original weights and the remaining marked germs.
