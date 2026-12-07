@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2083：变化同商原分子的指定方向子积**：[R2083](results/R2083-a-directed-numerator-product-for-the-varying-common-two-division-field.md)。原K=k₂、2惰且θ₂与原p三旋转在2皆野，固定在2相消的Ω=θρ^j。设A*为正v_qJ非3倍中在此选定方向不相消的q≥5,q≠p之积，则fΩ=3^a A*且a有绝对界。已整D^{5/4}A*>p^{1−ε}；任分母A*>min(p^{3/4−ε}/√D,p^{1−ε}/D^{5/4})。另一方向的素积可任意大；同Ω的变化域Gram、联合Hecke/deck整格和反射消挠付复尖。补R2079实际fΩ只迫整的接口，不重复裸f₂窗口。
+
 - **R2082：双有向符号与原立方分子的四次支撑**：[R2082](results/R2082-directed-cartan-signs-and-fourth-power-support-in-the-original-cube-numerator.md)。原J=t³，六级实际χ_(t−12)ε^i在3平或相应二进正号，及双反实际χ_Bε在3平，各给S近平方迫整及S D_K^{3/2}近平方必要界。t=a/b既约、u=sf|a−12b|、v=sf(a²+12ab+144b²)：p1mod4时真实双反消分母，3∤u且u≤cp²/log⁴迫b=1；非整且v₃J0进一步D_K≫p⁴/log⁸。全p保sf(b)u^(p)v^(p)四次界。整后真二进表排任意分母u23及指定模8族的全部充分大p1mod4，K可任意变；其余大支持仍开。
 
 - **R2081：真二号与满相对三初旋转的剩余窗**：[R2081](results/R2081-the-true-dyadic-sign-and-full-relative-three-primary-rotation.md)。原K=M，Ω=χJ^bρ^{±1}满且非平。两小处野、原二号k在2未歧时，真2-sign测试Θ=ΩχkNorm给实际F四分之三全分母排、整数近线性；二未歧精确等价v₂J≠4。另去二标的真实3p源允许任意k：Ω₃平给f四分之三，Ω₃野且β避κ±给f三分之一，整窗均近线性。后一新增限L≥9，L=3和j=0旧窗不重计；各处只用所选Ω的实际导子。

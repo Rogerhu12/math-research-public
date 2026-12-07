@@ -8,13 +8,17 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**尚未完成：全部
 
 ## 最新实pull与规则
 
-2026-12-07 07:04:39 UTC公库实际git pull --rebase成功HEAD11ae6557f8c4145cf786ba0bad4ca14c37ece234，07:04:45私库成功HEAD2012ea4dd626ba66f66b65789a64cf9f4635224a；既有只读run47758374113新job146460309666，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:04 UTC。
+2026-12-07 07:16:00 UTC公库实际git pull --rebase成功HEAD95324ef44aeec3d74ccf3c38da60f4fd5f919bb5，07:16:08私库成功HEAD5077be70aaee709208d71f16dcf42af1a7a7963e；既有只读run47758374113新job146465309557，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:16 UTC。
 
-每次实际pull比根/题README blobs，有变只读差异并立即执行；至少每小时一次。CAS/409/non-ff后立即实pull/rebase，核规则后再重试；API读取不充实际pull，不force。终端502/offline时既有只读run47758374113/job146460309666可rerun，须亲读新attempt完整真实日志。R2080前两次bb64a3e6/08202ecd的CAS报错均即时用真实双pull恢复，第三次070746c0已成功且正文逐字核；旧失败提交不回放。
+每次实际pull比根/题README blobs，有变只读差异并立即执行；至少每小时一次。CAS/409/non-ff后立即实pull/rebase，核规则后再重试；API读取不充实际pull，不force。终端502/offline时既有只读run47758374113/job146465309557可rerun，须亲读新attempt完整真实日志。R2080前两次bb64a3e6/08202ecd的CAS报错均即时用真实双pull恢复，第三次070746c0已成功且正文逐字核；旧失败提交不回放。
 
 本地辅助/workspace/scratch/b147cc10ef34/serre-recovery-20261207/pending/root_git_apply_0639.py，新本/dev/shm/serre-root-current-20261207-0639可被重置。凭据仅CLI/env，禁入文件/提交/输出。根LOG不动；Markdown<100KB、HANDOFF<10KB、open尽量<30KB。原p探针DONE含983/run47187329247，禁重跑或扩p，仅许固定证明证书。
 
 ## 最新正式结论
+
+- **R2083：变化同商原分子的指定方向子积**：[R2083](results/R2083-a-directed-numerator-product-for-the-varying-common-two-division-field.md)。原K=k₂、2惰且θ₂与原p三旋转在2皆野，固定在2相消的Ω=θρ^j。设A*为正v_qJ非3倍中在此选定方向不相消的q≥5,q≠p之积，则fΩ=3^a A*且a有绝对界。已整D^{5/4}A*>p^{1−ε}；任分母A*>min(p^{3/4−ε}/√D,p^{1−ε}/D^{5/4})。另一方向的素积可任意大；同Ω的变化域Gram、联合Hecke/deck整格和反射消挠付复尖。补R2079实际fΩ只迫整的接口，不重复裸f₂窗口。
+
+- **R2082已推**17727b1afd20e6f0d6addeea1c1cc5a645c755ef，逐字核blob9873af1eb65ca02687d03838c4b9bf9c93b4ed21。统一模8表的若干原局部空行不重计；u23任分母输入的实际新排除保留。
 
 - **R2082：双有向符号与原立方分子的四次支撑**：[R2082](results/R2082-directed-cartan-signs-and-fourth-power-support-in-the-original-cube-numerator.md)。原J=t³，六级实际χ_(t−12)ε^i在3平或相应二进正号，及双反实际χ_Bε在3平，各给S近平方迫整及S D_K^{3/2}近平方必要界。t=a/b既约、u=sf|a−12b|、v=sf(a²+12ab+144b²)：p1mod4时真实双反消分母，3∤u且u≤cp²/log⁴迫b=1；非整且v₃J0进一步D_K≫p⁴/log⁸。全p保sf(b)u^(p)v^(p)四次界。整后真二进表排任意分母u23及指定模8族的全部充分大p1mod4，K可任意变；其余大支持仍开。
 
@@ -32,9 +36,11 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**尚未完成：全部
 ## 当前原输入与冻结源
 
 1. **R2082正式**：1d5a12e5与20fa6e2b合并完整原六级/双反/消费者。root全文独审且重读R1927/R1940/R15；真S近平方整性，p1mod4消分母与D_K四次界、任分母u23族；全p保r与p剥离。下一先登记6e32指定子积，再审height1165e779。
-2. **指定原分子方向**：6e32d041c491fadefadc66c1d82ef0cae24ddfb1，notes/2026-12-07-the-directed-numerator-product-in-the-varying-two-division-rotation-comparison.md，root全文审且height独审。K=k、2惰、θ₂及ρ₂皆野，取在2相消的Ω；其fΩ=3^a A*，A*为正vqJ非3倍中的未相消指定子积。整点D^{5/4}A*>p^{1−ε}，任意分母A*>min(p^{3/4−ε}/√D,p^{1−ε}/D^{5/4})；真同Ω整格/反射Linnik/全源周期均付，原另一方向可无限大。
-3. **原反向素与二处全校准**：新1165e779e8434b21251a7b3108ebb562333a8f06，notes/2026-12-07-quadratic-characters-of-the-numerator-primes-that-reverse-the-original-cubic-marking.md，root已取并全文读14278字符，待R2052原接口再审。候选a=0适用于所有K=M,p11mod24原J/分母，不需三进条件；新局部三平窗给指定二次剩余分子子积近线性。FK Th1(i)已root直接读原页；R2052全文已取按§II/III4/IV/V/VI读接口。代理后续v4平方分母全排仍待去重，不提前删。
-4. **双野2,p裸二角**：edb0bc146b9e70e43cc187a6092cf2201f266829，notes/2026-12-07-the-two-ramified-cubic-places-of-the-original-bare-two-division-field.md，root已取25820字符未全文。候选D^{5/6}f>p^{1/3−ε}；R2079已覆盖ρ₂含C3部分，真正新余型只θ₂、θp皆野而ρ₂平。kummer再推相关(β,κ)的Bp有限首槽，未完成不计窗。
+2. **R2083正式**：6e32d041的同二处选向A*已根及height全文核。真fΩ=3^a A*，整点D^{5/4}A*近线性、任分母两阈值min；完整联合格、变化D预算、反射消挠与全源周期已付，不能换成裸f₂。
+3. **原反向素与二处全校准**：新1165e779e8434b21251a7b3108ebb562333a8f06，notes/2026-12-07-quadratic-characters-of-the-numerator-primes-that-reverse-the-original-cubic-marking.md，root已取并全文读14278字符，R2052 II、III4、IV、V与VI接口已根直接核，待正式整合。候选a=0适用于所有K=M,p11mod24原J/分母，不需三进条件；新局部三平窗给指定二次剩余分子子积近线性。FK Th1(i)已root直接读原页；R2052全文已取按§II/III4/IV/V/VI读接口。v4平方分母δ−空支已由旧Hilbert式推出，不另计新。
+4. **双野2,p裸二角**：新35b89ff665f6a5bd1b312c0499e7e6043e226629（原edb），notes/2026-12-07-the-two-ramified-cubic-places-of-the-original-bare-two-division-field.md，root已取25820字符未全文。候选D^{5/6}f>p^{1/3−ε}；R2079已覆盖ρ₂含C3部分，真正新余型只θ₂、θp皆野而ρ₂平。kummer再推相关(β,κ)的Bp有限首槽，未完成不计窗。
 5. Gaussian全惯性a473d0c97993edf7637f97830066e2146dceaa33根待全文；0aec/0b0b只谱机制，旧Gaussian/二歧/整数覆盖不重计。原四旋转单位bloba89a7da5和双原三导子/野三分母3bdd5e21根已核但待去重；d2028398/0fb8bcb4 Baker、8738f3ce、cb70579a两色1728、cb00934c Lehmer待根读，详细路径在旧档。
 
 变化大K/D、大导子、一般分母、单枚孤立p、真2-new整格仍有未付量词。所有新结论先根完整审、推送，才改覆盖。global持续全题；Hexagon2612.00570固定41/43claim未独立复演，其一般Kummer输入R1062/69/70早覆盖，不能作全p完成。
+
+R2083初建64aa0c1f26f69a3ee34df1cb751fd5eeab28d26c于07:15:33 CAS报错，即时rerun上述实际双pull，完整日志核读后从新main重建，不回放失败旧树。R2080此前CAS完整记录见log与至R2080档。
