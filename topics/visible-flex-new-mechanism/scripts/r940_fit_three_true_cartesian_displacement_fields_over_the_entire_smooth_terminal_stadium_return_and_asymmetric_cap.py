@@ -56,6 +56,8 @@ def complete_rim(ref,base,initial):
     return F,dict(before=norm(delta).max(axis=0).tolist(),after=norm(new-actual).max(axis=0).tolist(),
                   initial_control=norm(jets_to_native(initial[:ns],ref.raw[0])-ref.raw[0]).max(axis=0).tolist())
 
+def signed_area(F):
+    cr=np.cross(F[:,1],F[:,2]);return dot(F[:,0],cr),norm(cr)
 def vals(F):
     X=F[:,0];T=F[:,1:3];G=T@T.transpose(0,2,1)
     cr=np.cross(T[:,0],T[:,1]);ar=norm(cr);N=cr/np.maximum(ar[:,None],1.e-12)
@@ -107,6 +109,11 @@ class Stage:
         row=np.sum([np.array(M.power(2).T@self.w).ravel()*w for M,w in zip(self.B.op,[.05,1,1,.07,.14,.07])],axis=0)
         self.pr=1/np.sqrt(np.maximum(row,np.quantile(row[row>0],.12)*.3))
         self.base+=old[ids]
+        initial_E=ref.table[ids,3:9].reshape(-1,2,3)
+        self.g0=initial_E@initial_E.transpose(0,2,1)
+        self.wh=np.linalg.inv(np.linalg.cholesky(self.g0))
+        D,A=signed_area(base[ids])
+        self.minimum_D=np.minimum(.10,.20*D);self.minimum_A=np.minimum(.07,.20*A)
         self.hard=ref.hard.j[::max(1,len(ref.hard.j)//128)]
         self.H=np.vstack((self.hard[:,0],-self.hard[:,0]))
         hn=surf.unpack(self.hard);self.HN=np.vstack((hn,-hn))
@@ -122,10 +129,31 @@ class Stage:
         self.pairs=ball_pairs(Y,n)
         self.pairs=self.pairs[self.pairs[:,0]<2*len(sample)]
     def objective(self,v,return_data=False):
-        F=self.field(v);X,T,G,N,ar,B=vals(F);K=G-np.eye(2)
+        F=self.field(v);X,T,G,N,ar,B=vals(F)
+        K=self.wh@(G-self.g0)@self.wh.transpose(0,2,1)
+        signed=dot(X,np.cross(T[:,0],T[:,1]))
+        if not return_data and (np.min(signed-self.minimum_D)<=0 or np.min(ar-self.minimum_A)<=0):
+            # Keep every accepted physical trial in the positive area and orientation component.
+            # A decrease from a feasible start can never accept this exterior value.
+            d=np.minimum(signed-self.minimum_D,0.);b=np.minimum(ar-self.minimum_A,0.)
+            vv=1.e7+np.sum(d*d+b*b);gg=np.zeros_like(F)
+            gg[:,0]=2*d[:,None]*np.cross(T[:,0],T[:,1])
+            gcr=2*(d[:,None]*X+b[:,None]*N)
+            gg[:,1]=np.cross(T[:,1],gcr);gg[:,2]=np.cross(gcr,T[:,0])
+            grad=np.sum([M.T@gg[:,k] for k,M in enumerate(self.B.op)],axis=0)*self.pr[:,None]
+            return vv,grad.ravel()
         dest=np.zeros_like(F);gN=np.zeros_like(N);gG=np.zeros_like(G);gB=np.zeros_like(B);w=self.w
         value=.5*np.einsum('n,nij,nij->',w,K,K)
-        gG+=w[:,None,None]*K
+        gG+=self.wh.transpose(0,2,1)@(w[:,None,None]*K)@self.wh
+        # The convex log barrier lies above its zero extension at the threshold.
+        ratio=np.maximum((signed-self.minimum_D)/.40,1.e-9)
+        yes=ratio<1
+        value+=.26*np.sum(w[yes]*(-np.log(ratio[yes])+ratio[yes]-1))
+        mult=.26*w*np.where(yes,1-1/ratio,0)/.40
+        crossT=np.cross(T[:,0],T[:,1])
+        dest[:,0]+=mult[:,None]*crossT
+        dest[:,1]+=mult[:,None]*np.cross(T[:,1],X)
+        dest[:,2]+=mult[:,None]*np.cross(X,T[:,0])
         # Negative eigenvalues of the two actual focal matrices, and positive
         # outward second form on the convex cap, contribute through actual Y.
         def cone(A,weight):
@@ -175,9 +203,9 @@ class Stage:
             active_squared_ball_excess=gaps,minimum_area=float(ar.min()))
         return value,grad.ravel()
 
-def full_summary(F,labels):
+def full_summary(F,labels,g0):
     X,T,G,N,ar,B=vals(F)
-    W=np.linalg.inv(np.linalg.cholesky(G));k=np.linalg.eigvalsh(W@B@W.transpose(0,2,1));g=np.max(abs(np.linalg.eigvalsh(G-np.eye(2))),axis=1)
+    W=np.linalg.inv(np.linalg.cholesky(G));k=np.linalg.eigvalsh(W@B@W.transpose(0,2,1));W0=np.linalg.inv(np.linalg.cholesky(g0));g=np.max(abs(np.linalg.eigvalsh(W0@(G-g0)@W0.transpose(0,2,1))),axis=1)
     sup=dot(X,N);caperr=np.linalg.eigvalsh(B)[:,-1]
     out={}
     for i in range(4):
@@ -194,11 +222,16 @@ def main():
     belt=np.load('actual-hard.npz')['jets'];om=2j*np.pi*np.fft.fftfreq(belt.shape[1],d=cap.PERIOD/belt.shape[1])
     hard=np.fft.ifft(np.fft.fft(belt[::max(1,len(belt)//8)],axis=1)*np.exp(.32*om)[None,:,None,None],axis=1).real[:,::16]
     sample=np.r_[np.flatnonzero(ref.labels==0)[::10],np.flatnonzero(ref.labels==1)[::3],np.flatnonzero(ref.labels==2)[::2],np.flatnonzero(ref.labels==3)]
-    info=dict(initial=full_summary(original,ref.labels),old_world=full_summary(parent['six'],ref.labels),
-            repaired_base=full_summary(base,ref.labels),true_native_rim=edge)
+    E=original[:,1:3];g0=E@E.transpose(0,2,1);d0,a0=signed_area(base)
+    dlo=np.minimum(.10,.20*d0);alo=np.minimum(.07,.20*a0)
+    if min(dlo)<=0 or min(alo)<=0:raise ValueError('initial reference embedding leaves radial chart')
+    info=dict(initial=full_summary(original,ref.labels,g0),old_world=full_summary(parent['six'],ref.labels,g0),
+            repaired_base=full_summary(base,ref.labels,g0),true_native_rim=edge)
+    (out/'physical-complete-vector-fit.json').write_text(json.dumps(info,indent=2))
     print('EXACT_BASE_AND_HARD_SIX_JET_CONTROL',json.dumps(info),flush=True)
     for spc in (.18,.115):
         st=Stage(ref,xi,arc,base,spc,path,L,old);v=np.zeros(st.size);hist=[]
+        previous_update=np.zeros_like(base)
         for sub in range(3):
             st.pairset(v)
             val,g=st.objective(v)
@@ -206,18 +239,32 @@ def main():
             fd=(st.objective(v+eps*d)[0]-st.objective(v-eps*d)[0])/(2*eps)
             if abs(fd-g@d)>2.e-5*(1+abs(fd)):raise ValueError(('true world differential',fd,g@d))
             opt=minimize(st.objective,v,jac=True,method='L-BFGS-B',options=dict(maxiter=60,maxcor=16,maxls=28,ftol=2.e-12,gtol=1.e-8))
-            v=opt.x;st.pairset(v);row=st.objective(v,True);row.update(iterations=int(opt.nit),gradient_error=float(abs(fd-g@d)))
+            candidate=np.empty_like(base)
+            for ids in np.array_split(np.arange(len(ref.labels)),36):
+                bs=h.Basis(xi[ids],ref.table[ids,21:27],spc,arc)
+                candidate[ids]=bs.apply(st.coeff(opt.x))
+            step=1.
+            for attempt in range(30):
+                trial=previous_update+step*(candidate-previous_update)
+                Dtrial,Atrial=signed_area(base+old+trial)
+                if min(Dtrial-dlo)>0 and min(Atrial-alo)>0:break
+                step/=2
+            else:step=0.;trial=previous_update
+            v=v+step*(opt.x-v);previous_update=trial.copy();st.pairset(v)
+            row=st.objective(v,True);row.update(iterations=int(opt.nit),gradient_error=float(abs(fd-g@d)),
+                all_label_acceptance=step,minimum_all_signed=float(np.min(Dtrial)),minimum_all_area=float(np.min(Atrial)))
+            np.savez_compressed(out/('accepted-substep-'+str(spc)+'-'+str(sub)+'.npz'),
+                coefficients=st.coeff(v),centers=st.B.cen,held_signed_min=row['minimum_all_signed'])
             hist.append(row);print('TRUE_SMOOTH_XYZ_DESCENT',spc,sub,json.dumps(row),flush=True)
         coeff=st.coeff(v)
         np.savez_compressed(out/('accepted-vector-coefficients-'+str(spc)+'.npz'),coefficients=coeff,centers=st.B.cen,
             spacing=spc,material_indices=st.ids,active_position_pairs=st.path,path_upper=st.upper)
-        for ids in np.array_split(np.arange(len(ref.labels)),36):
-            b=h.Basis(xi[ids],ref.table[ids,21:27],spc,arc);old[ids]+=b.apply(coeff)
+        old+=previous_update
         F=base+old;X,_,_,N,_,_=vals(F)
         pick=np.r_[X[sample],hard[:,:,0].reshape(-1,3)]
         nr=np.r_[N[sample],surf.unpack(hard.reshape(-1,6,3))]
         balls=surf.pair_gates(pick,nr,R)
-        full=full_summary(F,ref.labels)
+        full=full_summary(F,ref.labels,g0)
         hard_final=norm(jets_to_native(F[:len(ref.s)],ref.raw[0])-actual_at_labels(ref.hard.j,len(ref.s))).max(axis=0)
         summary=dict(work=hist,all=full,balls=balls,rim=hard_final.tolist(),controls=int(st.size),training=int(len(st.ids)))
         print('WHOLE_SMOOTH_XYZ_TRUE_GEOMETRY',spc,json.dumps(summary),flush=True)
