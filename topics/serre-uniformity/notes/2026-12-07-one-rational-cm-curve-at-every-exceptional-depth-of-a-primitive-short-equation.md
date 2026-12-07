@@ -124,3 +124,38 @@ $$
 The first assertion is (4). For the Eisenstein row the second is the primitive prime above. For the Gaussian rows use the same proof with $(w,\bar w)$ if $Z=v$, and with $(w,-\bar w)$ if $Z=x$. In the latter case the numerator of the odd Lehmer term is the sum of the two conjugate $P$-th powers and so divides $2x^3$ in the sense that its primitive divisor divides that coordinate. The Lehmer parameters remain relatively prime. The finite quotient at $s$ is $-w/\bar w$ of norm one in the inert case and in $\mathbf F_s^\times$ in the split case. At $2$ or the Gaussian ramified prime its residue cannot have order $P$. The norm-one boundary $x=\pm1$ and $v\ne0$ also gives $N\alpha>1$. This proves (6).
 
 In particular $s\ge2P-1$, since $P$ is odd and greater than $37$ and $P\pm1$ is even. It is distinct from every $p\mid P$. If the prime factors of $Z$ exceeding $37$ all belong to one interval $[X,2X-2]$ with $X>37$, all the original representations at primes $p>37$ are surjective. This allows arbitrary exponents and arbitrarily many large prime divisors of either splitting type in that interval. It includes the case of only one such prime. In the last Gaussian row every exceptional prime in fact satisfies $p\equiv11\bmod12$: it divides $x$, so the original good special fiber has $j=0$ and must be supersingular, forcing $p\equiv2\bmod3$; it is also inert in $I$.
+
+
+## A set of constant coefficients of natural density exceeding 99 percent
+
+Let $b$ run over positive integers prime to $6$ (the same statement holds with both signs). Define $\mathcal B$ by the condition
+$$
+       \ell^2\nmid b^2-1
+       \quad\hbox{for every prime }\ell>37,\quad \ell\equiv2\pmod3.
+$$
+For **each** $b\in\mathcal B$, the following two entire families have full image at every $p>37$:
+
+* $E:y^2=X^3+9x^2 X+b$, for every nonzero integer $x$ with $(x,b)=1$.
+* $E:y^2=X^3+9x^2 X+2b$, for every odd integer $x\ne0$ with $(x,b)=1$.
+
+As throughout take nonsingular non-CM curves. The parity and coprimality conditions give primitive short equations. Every exceptional $p$ would be inert in $M$. Equation (4) in either row would give $b\equiv1$ or $-1\bmod p^2$, contrary to the definition. The same statement holds on replacing $b$ by $-b$.
+
+The relative natural density of this specific set of $b$ among integers prime to $6$ is
+$$
+             \prod_{\substack{\ell>37\ {\rm prime}\\
+                              \ell\equiv2\ (3)}}
+                     \left(1-\frac2{\ell^2}\right)>0.9906 .
+$$
+Indeed the finite product through $Y$ is the exact natural density relative to $(b,6)=1$, by the Chinese remainder theorem. An omitted square divides one of the two integers $b-1,b+1$. For $2\le b\le X$ this requires $\ell\le\sqrt{X+1}$. Hence the exceptional tail among all integers is at most $2X\sum_{n>Y}n^{-2}+2\sqrt{X+1}$. Divide by the count $X/3+O(1)$ and then let $Y$ increase. For the displayed lower bound use $\prod(1-u_i)\ge1-\sum u_i$ and
+$$
+       \sum_{\ell>37,\ \ell\equiv2\ (3)}\frac2{\ell^2}
+       \le\sum_{k\ge0}\frac2{(41+6k)^2}
+       \le\frac2{41^2}+\frac1{123}<0.0094.
+$$
+This is a uniform statement in the other coefficient. It computes the density of the sufficient set $\mathcal B$, without asserting an exact density for all the families with full image.
+
+There is a separate fixed-curve constraint in the second row, valid for every $b$ even when $b\notin\mathcal B$. If $P>1$, the same finite CM character calculation in (4) gives $3x^3\equiv\pm1$ and $b\equiv\pm1\bmod P^2$, with each residue a single sign over the product modulus. In particular $x$ is a unit modulo $P$. Put $E_0:y^2=X^3+9X+6$. There is one $d=x$ or $-x$ for which $6d^3\equiv2b\bmod P^2$. Thus the displayed primitive equation and the quadratic twist $E_0^{(d)}:y^2=X^3+9d^2X+6d^3$ have the same coefficients modulo $P^2$. Their discriminants are units at every $p\mid P$, and
+$$
+                       j(E)\equiv j(E_0)=1296 \pmod{P^2}.
+$$
+Consequently each $p\mid P$ is a supersingular prime for the **single fixed** curve $E_0$. This curve is non-CM. Its traces at $5$ and $7$ are respectively $-2$ and $-3$, by counting points in the displayed equation. Both reductions are ordinary and their Frobenius discriminants $-16$ and $-19$ give different quadratic endomorphism algebras. A CM field would embed into both. The supersingular primes of $E_0$ have natural density zero among primes. Indeed its open $\ell$-adic image for any fixed auxiliary prime $\ell$ contains a principal congruence subgroup. The fraction of this image with trace zero modulo $\ell^m$ is $O_{E_0,\ell}(\ell^{-m})$, by counting matrices, and finite Chebotarev followed by $m\to\infty$ proves the assertion. This last conclusion concerns the primes occurring anywhere in the second row, irrespective of $x$ and $b$.
