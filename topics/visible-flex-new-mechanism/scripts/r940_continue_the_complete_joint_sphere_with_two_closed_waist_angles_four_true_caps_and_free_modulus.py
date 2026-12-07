@@ -77,7 +77,7 @@ class Model(C.RingModel):
         self.waist_scales=np.asarray(cfg["released_waist_parameter_scales"],float)
         if self.waist_base.shape!=(2,) or self.waist_scales.shape!=(2,):raise ValueError("Two closed-waist parameters are required")
         self.waist_reference=self.waist.evaluate(*self.waist_base,stations=self.waist.active)[0]
-        self.waist_full_key=None;self.waist_full_value=None;self.actual_waist_report=None
+        self.waist_full_key=None;self.waist_full_value=None;self.waist_full_report=None;self.actual_waist_report=None
         self.size=2*self.nf+self.nafree+self.nw+self.nc+1
         self.qbase=sphere_six(self.Y)[0]
         orient=dot(self.qbase[:,0],np.cross(self.qbase[:,1],self.qbase[:,2]))
@@ -115,6 +115,7 @@ class Model(C.RingModel):
     def waist_data(self,z,ids=None):
         parameters=self.waist_parameters(z);key=tuple(parameters)
         if ids is None and self.waist_full_key==key:
+            self.actual_waist_report=self.waist_full_report
             return self.waist_full_value
         stations=np.arange(self.n) if ids is None else np.asarray(ids,int)
         change,*columns=self.waist.evaluate(*parameters,stations=stations)
@@ -123,7 +124,7 @@ class Model(C.RingModel):
         value=tuple(S.transform_six(v,self.L[stations]) for v in (change,*columns))
         self.actual_waist_report=dict(self.waist.last_report)
         if ids is None:
-            self.waist_full_key=key;self.waist_full_value=value
+            self.waist_full_key=key;self.waist_full_value=value;self.waist_full_report=dict(self.actual_waist_report)
         return value
     def split(self,z):
         z=np.asarray(z)
