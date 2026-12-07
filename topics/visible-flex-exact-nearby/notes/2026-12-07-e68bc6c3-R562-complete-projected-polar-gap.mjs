@@ -3,15 +3,15 @@ import {polarDirectionalRows} from './2026-12-07-e68bc6c3-R539-outer-polar-green
 import {readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 const sum=(...v)=>v.reduce(add,Z),prod=(...v)=>v.reduce(mul,U),top=q=>toFloat(q)[1];
-export function projectedCapGap(m,north,cut){
- const energy=I(m===3?'2.135727e-9':'3.465329e-9'),n=I(3*m),N=I(3*(m+1));
+export function projectedCapGap(m,north,cut,options=null){
+ const energy=I(options?.energy??(m===3?'2.135727e-9':'3.465329e-9')),n=I(3*m),N=I(3*(m+1));
  let weight=U;for(let j=0;j<m;j++)weight=mul(weight,I('1.01'));
  const l2=mul(weight,sqrt(I(2*m+1))),nz=mul(weight,sqrt(I(2*m)));
  const wl=I(north?'.009733273':'.01831563'),wh=I(north?'.009733305':'.01831565'),rlo=I(north?'.63429':'.998'),rhi=I(north?'.63470':'.998');
  const w2lo=sq(wl),w2hi=sq(wh),wrlo=mul(w2lo,rlo),wrhi=mul(w2hi,rhi);
  const G=north?div(mul(I('1.235'),energy),I(16)):Z,hom=exp(scale(G,2)),dh=sub(hom,U);
  const astar=I(north?'.143':'.225'),baselineFlux=I(north?'4.828840e-14':'8.46263e-13'),baseGap=div(baselineFlux,astar);
- const wtr=prod(I('.00297'),wrhi,I('2.12')),qp=I('2.048e-11'),qa=I('2.437e-12'),qv=I('2.85e-12');
+ const wtr=prod(I('.00297'),wrhi,I('2.12')),qp=options?.zeroQuintic?Z:I('2.048e-11'),qa=options?.zeroQuintic?Z:I('2.437e-12'),qv=options?.zeroQuintic?Z:I('2.85e-12');
  const [p,a,y]=cut.map(I),d1=add(mul(hom,mul(nz,add(mul(wh,qa),scale(mul(w2hi,a),2)))),prod(dh,I('.5'),wtr));
  const d2=add(mul(hom,mul(nz,add(prod(wh,qa,n),scale(mul(w2hi,y),2)))),prod(dh,I('1.5'),wtr));
  const dp=add(mul(hom,mul(l2,add(mul(wh,qp),scale(mul(w2hi,p),2)))),mul(dh,add(mul(I('.08'),wh),baseGap)));

@@ -109,3 +109,11 @@ export function crossingBudget(r,xiNum) {
 
 const fieldRaw=I('.000000616947'),cost=I('1987.763'),delta=sum(fieldRaw,sqrt(sum(sq(op),sq(opeta)))),Mraw=div(cost,sub(U,mul(cost,delta)));return {field:top(op),eta:top(opeta),delta:top(delta),inverse:top(Mraw),strong:top(fStrong),locus,originalPart:top(baseF),dw:top(dw),dC:top(dC),dX:top(dX),dM:top(dM),beta:top(beta),G:top(G)};}
 
+
+export function directionalRowsForLockedField(mid,outer){
+ const mapped={...mid,upper:mid.upper.map(row=>row.slice())};
+ mapped.upper[56]=mapped.upper[56].map((x,j)=>Math.max(x,crossingEnvelope.locus[j]));
+ const E='2.0e-9',f=Array(96).fill('0');f[56]=crossingEnvelope.strong;
+ const p={energy:E,strong:Array(240).fill('0'),cut:'3.50e-10'},s=polar(outer,15,false,p),n=polar(outer,15,true,p);
+ return {jets:middle(mapped,15,{energy:E,strong:f}),s:s.jets,n:n.jets,cut:[s.cut,n.cut]};
+}
