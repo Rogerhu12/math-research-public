@@ -24,6 +24,8 @@ R181 的共同补篇进一步在同一 $S_X$ 和同一 primitive/ordinary-shift 
 
 R173 确立同一整数行列式上的真实 Smith 整除增量。R174、R176–R177 在各自已证的普通分裂与 irregular 前件下，给定有限的测试素数集 $\mathcal P$ 和精度 $a$，构成非零有理整数 $A_d$，对每个所选 $p$ 精确读取原首导模 $p^a$，至规定单位。令 $M=\prod_{p\in\mathcal P}p^a$。R177 的自由坐标允许选择 $0<|A_d|\le C_d M$。若这些 $p$ 全部失败，仍有 $A_d=k_dM$ 的有限个整数候选，且校准余数可以非零。该构造需要额外算术输入才能排除这些候选；改变有限集或精度会改变所构造的整数。[原行列式](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)；[全精度整数](results/R174-supplement-a-single-full-precision-integer-and-its-finite-harmonic-evaluation-lattice.md)；[后续构造](results.md)
 
+R182 对惰性研究素数构造了固定辅助 $\lambda$ 的扭曲 Lang 塔。R99 完整 trace 使每层两个原角各自都是原 $J_{\lambda,d}$ 乘单位；固定旧符号进程的整个 deck 数组只有两个已知特征根。因此这批扩张层没有增加独立的非消失测试。实际规范 theta 向量在任一非零 deck 类仍稠密于线丛去零空间，排除固定有限覆盖的逐点替代，却不排除聚合后的上同调描述。[完整证明](results/R182-the-original-angular-sums-on-a-fixed-twisted-lang-tower.md)
+
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。

@@ -16,6 +16,8 @@ R175在同一个G137和同一个D137上精确保留两个原首导，固定测�
 
 R172及Witt补篇给同一扭曲Igusa塔的Δ²覆盖、全几何积群、固定基域及全p^a原first angle的Artin等式。原bad只强迫真正kernel(j)部分Hecke除子的相应两个读数零；必须证明这些指定除子的供给。任意闭点Chebotarev、满Jacobian Artin像或augmentation其他层不替代。
 
+R182现在给每个大惰性p、任意深度的固定λ Lang torsor，原乘法角权是其deck group上的固定class function。完整weighted sum及每个deck行在旧符号固定AP都只改变同一个共同scalar；改变扩张层数不能增加原测试。每个非零deck类上的实际theta向量仍在非平凡线丛去零空间中稠密，固定有限cover的逐点模型被排，但真正聚合cohomology仍开放。
+
 ## 4. 共同整数的实际算术选择
 
 R173确将原bad变成同一个非零det的额外Smith关系，R174及全深补篇再压为loghouse O(aX)的共同非零整数。R176付有理下降、真实cusp半径及Gaussian factorial。R177将SS和harmonic坐标的CRT合并一次，主部成本用Faber基压到O(√D+log D)，并证明完整signed有限Int像；自由调整一个固定坐标可得0<|A|≤CM。

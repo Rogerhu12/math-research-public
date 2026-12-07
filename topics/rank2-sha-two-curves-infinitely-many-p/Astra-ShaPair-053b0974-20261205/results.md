@@ -547,3 +547,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R181 第二补篇：同一有理 primitive 整格中的两原仿射类
 
 [完整证明](results/R181-second-supplement-both-original-marked-affine-classes-in-the-same-rational-primitive-euler-lattice.md)。对R175第二whole algebraic family逐weight严格乘−b₀/(d₀δ^m)，两行pure值同为有理；Galois/diamond字符均χ137。所有共轭取同一趋零weight列，保primitive→ordinary误差除T仍零、两个branch weight0全曲相等、Ω只消一次，得两个固定测试分别读原M′137、M′219。两完整CM charges下降到同一几何齐次格，尖点定标同i_p·136，χ73(p)可为−1。它们仍是两个不同仿射类，未证不同零。
+
+
+### R182：固定扭曲 Lang 塔上的完整原角与全 deck 数组
+
+[完整证明](results/R182-the-original-angular-sums-on-a-fixed-twisted-lang-tower.md)。在每个充分大惰性研究 p、任意精度 a，Gaussian ray 与 Kummer 扩张同时给 jλ(−p) 单位及两个原 opposite-axis Euler 因子单位。固定 λ-isogeny 的 Lang torsor 精确携带原 multiplicative angular weight；复合 R99 完整未平均 trace 说明每个层的原角只是同一 Jλ,d 乘单位。更强地，固定旧符号进程上的整个 deck-value 数组在特征零只有 1 与 (−p)^{n₀L₀} 两个特征根。实际规范 theta 向量即使限制单个非零 deck 类仍在非平凡线丛去零空间中稠密，排除固定有限覆盖的逐点代换；不排聚合 cohomology，未得原角非消失。
