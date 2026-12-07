@@ -4,6 +4,30 @@
 
 [本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)逐字保留旧问题、原公式及全部归档链；本页压缩不撤销其中任何未解决分支。读数、局部实现和非零供体都须接到原算术充分条件，不能用新增等价读数代替横向非零。
 
+## 最新：固定除法单位、四张量与完整相对原门（R1240–R1242）
+
+[R1241](results/R1241-fixed-division-slopes-in-the-complete-native-quadratic-coefficient.md)在原j1/j3标记上完整证明
+\[
+ W-2x^pF=\frac{u}{6C}\tau(E_x)+R_0+uR_1,\quad
+ \sum_T\frac{e_Ta_T}{6C}\tau(E_x)(T,a_T)
+ =\overline{\frac{p^2-1}{6C p\,222^2}\Gamma_{j,\sigma}},
+\]
+其中 \(\Gamma=\sum e_Ta_T\sigma(x_T)\log_p\sigma(\xi_T)\)，
+\(\xi_T=(D\psi_{222}(T)/222)^2/x_T^{222^2}\) 固定。全指数、Teichmüller、实际[-p]图、mixed源规范变换均已付；完整Q/R0/R1保留。bare \(\sum e a\log a\) 在μ6全轨恒零，R1240应用示例已更正。
+
+[R1242](results/R1242-four-independent-native-division-logarithms-and-bounded-inert-projections.md)用完整1296轨有理区间及2663四行行列式，在真实乘法关系之后证明A1,A3及仅共轭coeff的B1,B3四独立。因此每个大p四全值Brumer独立，Γ1/Γ3非代数；原两行的R1240交空间U恰零。**四argument±投影**各有同inert Frobenius项目稳定性，在原正密度ray上可同时付固定有限深度。这没有排除原±两项相消，也没有将R1241的一位比较自动提升至该深度。
+
+[完整相对Ξ母](notes/2026-12-07-the-entire-native-serre-source-in-one-fixed-family-of-division-logarithms.md)是真新比较：令R(t)为实际étale三扭、r(t)=t²/12+O(t⁵)，f=ψ_d²/(x−r)^(d²)，Ξ_T(Z)=f(Z+T)/f(Z)，则在整族上
+\[
+ D^2\sum e_T\log Ξ_T=-d^2\sum e_Tx(Z+T),\qquad
+ \sum e_TW(T,a_T)=-\frac1{6d^2}(S^2L_H^2D^{p-2}\sum e_T\log Ξ_T)(O).
+\]
+第二式先在特征零作全除p再约化。不能冻结r=0再微分；裸Σe logΞ_T(O)恒零，原高系数不能换成O值。
+
+[两个原门及两余系数的同一family研究稿](notes/2026-12-07-the-two-native-tests-and-both-remaining-vertical-coefficients-from-one-division-family.md)现给L,SL,S²L真Taylor读取、全低位消项、ea^r及eσ(x)a^r六固定权和二扭anchor，分别追回R0/aR1。根正逐项核对。优先问题是由原whole-Sha无限时的**全signed Taylor**关系约束这些完整读数；仅h3/h_(p+2)的modp零不足。audit正核同Ξ的全[p]norm各层及实际tame角色，global保跨p/Heegner其它入口。
+
+根09:06:57 UTC实跑BigInt全轨区间；2663证书公开run47784849537/job146512398074于08:55:26通过。最新实际partial clone/pull08:48:27，HEAD82024a302509060ccca1d26c257c5074f65536c2，两README无差异，已读commit及下次09:48前同步记于HANDOFF。
+
 ## 最新单系数门（R1231）与完整三项公式
 
 [R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md)已完整证明固定 E37 和 E37³ 两条 rank≥2 曲线的两原惰性方向及有限函数方程。在共同 E0、原导子 f=2√−3·37 的严格 LT 坐标，q=p²、h_l=[Y^{l(q−1)}]G_j(P(Y)) mod p，充分大好惰性 p 满足

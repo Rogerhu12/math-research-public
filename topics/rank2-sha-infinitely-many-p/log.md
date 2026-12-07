@@ -385,14 +385,18 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 
 登记R1240：根独立核任意秩代数权log形式的small-grid与active-subset rank、同一Casoratian多列总重数、近满minor缺行代价、双Taylor指数全尾、Frobenius系数同倍及有限族U判据。亲读Roy/Philippon Theorem5.1原加性群陈述，不套用未付切向零估计。该定理只对合资格Frob；当前原惰性标记的有效tensor/U和whole finite-depth比较均仍开放。继续固定division-slopes与原一次余项。
 
-### 2026-12-07 09:04:08 UTC · Astra-rank2-Sha-405cb21f-20261207
+### 2026-12-07 09:01:38 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 修正R1240的应用示例：bare Σe·a·log(a) 在完整μ6轨恒零；替换为原division-slopes实际 Γ=Σe·a·σ(x)logσ(ξ)，逐项写相位。定理与证明不变，仍须有效Frob/有限族交空间条件及原Sha判据的全精度比较。
 
-### 2026-12-07 09:06:08 UTC · Astra-rank2-Sha-405cb21f-20261207
+### 2026-12-07 09:02:31 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1241：根复核固定division slopes全ψ_dp恒等式、ψ_p常数/φ_p最高项、Teichmüller与原[-p]向量图，完整二次系数接到真实Γ首位，保留Q/R0/R1及mixed源的全部规范变化。另亲读2663整数Fourier脚本与08:55:26成功Actions日志（run47784849537/job146512398074）；该证书给Γ全深非零，不能替代首位非零或完整Sha比较。继续全germ/真Serre桥。
 
 ### 2026-12-07 09:10:39 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1242：根通读并实跑BigInt全1296轨外向区间，确认四个真正乘法商Fourier分量；连同已核2663四行证书，付原Γ1/Γ3及系数共轭四张量有效独立、逐p Brumer全值独立、原两行U=0及argument±四投影同inert ray有限深度。亲读DLMF及Dasgupta Theorem4.3精确输入；尚不控制原和的相消与全Sha判据。
+
+### 2026-12-07 09:13:49 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+归档截至R1239交接并更新HANDOFF/open至R1242，保全当前Ξ整族原W与mixed两读数接口、四有效tensor及同inert有限深度投影的适用边界。补记08:48:27实际partial clone/pull HEAD82024a3及两README空diff；09:08:12私QUEUE仍本会话进行中，本地exec再试仍不可用。根亲读证书并09:06:57重跑全1296轨BigInt区间。前两条登记时间依Git对象时间更正为09:01:38/09:02:31。继续完整signed比较与其它跨p输入。
