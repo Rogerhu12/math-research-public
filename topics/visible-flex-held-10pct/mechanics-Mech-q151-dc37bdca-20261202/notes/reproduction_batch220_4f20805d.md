@@ -1,74 +1,33 @@
 # 第220批：实际手持续算、同支井鞍与90°相邻空间折点
 
-会话 Mech-q151-4f20805d-20261202；承接第219批 e6f52f97893d07fe4aebe1b16edda18532cdedea。所有改动限于本工程目录。原已受理场和完整源直接复用，源积分、位移空间、加载角步和变形稳定性分别判定。
+[完整原文][original-full] · 9484 bytes · 74 行 · SHA-256 `163cee5433cd29a780667c59230b2c5a1185dae24c9d2526c388ff8e302f96a2`.
+
+[原文第 1–4 行][original-full] · SHA-256 `f293139c9633bf28cc9e3e116207594946e3d5ce8680f37d4b6f60c443f91888`.
 
 ## 0.2 mm软指同步：真实九点与下一实际候选
 
-原run47527596385、job145697528905给出从自然A去0°至40°的九个受理点。40°的每指开口力为.286460349913 N、退让.286460350016 mm，上／下端力矩为+.003728224641／+.001752045989 N·m，合矩+.005480270629 N·m。膜能.000197706520307 J、弯能.000975193083837 J，总势.001256622537675 J；总势还含接触和两根手指弹簧。原刚度仍为每指1 N/mm。
-
-40°原G5投影余力1.788518473e−5；九点均有各自独立读数。末点48×512表面采样的中、外、内面最大绝对应变分别.0509533%、.160593%、.161877%。本普通末点未测变形谱，不因此称为已验证稳定极小。幅比1.16584716，最佳等距族拟合角约−17.4854°、RMS .726153 mm；规定−40°的RMS为3.100595 mm。下一45°是未受理候选，不计作完成。
-
-原ZIP15947191424，291201字节，SHA256 859d0b411feee0488a945c724a1e457b18ef8b4f1fd95aaa10316269327be04b。接收器以31件完整原文逐字重放42505字节正式JSON，SHA256 4a3325a58ce4566043744fcd0d77cadfa9ef26b8cc0cdebb096e13a20ec5ad3d。恢复参数登记的原件后执行：
-
-```sh
-node scripts/receive_contact_remaining_639_chronological_prefix_4f20805d.mjs . parameters/contact_H020_soft_sync_205_accepted_first_return_prefix_4f20805d.json /tmp/q151_H020_soft_sync_205.json
-cmp /tmp/q151_H020_soft_sync_205.json results/contact_H020_soft_sync_205_accepted_first_return_prefix_4f20805d.json
-```
+[原文第 5–17 行][original-full] · SHA-256 `45b99f28e813559cc34069cc32e229b3cf4b2ac4f5564e3dda83f51fd80fc113`.
 
 ## 0.8 mm软指自由：只从自己的原档恢复
 
-原同run、job145697528942的ZIP15947108355为456528字节，SHA256 b024739722d0f278ca20af89329ea7eefc2c47f74ab1154b7ff46eedef569730。原发布步骤被容量门槛拦截，完整工件仍已上传。原日志登记十六个source_step；本批先验证其中十一项旧节点的登记，再要求恢复器从整档逐一核对全部节点、所选状态、相邻前驱、639维壳场、两个指程、自己的完整G5梯度和未受理候选，实际通过才接续。新增75°力矩、手力、余力与谱在读回前不报数值。
-
-两条续算共用 scripts/contact_H020_soft_sync_H080_soft_free_actual_639_search_first_return_4f20805d.py，4281字节，SHA256 cbbb7a0a91d206731a68a995d844fc59fcf37d1992449bc5dc5e095788e9792b。各自的 contact_H020_soft_sync_205_actual_first_return_4f20805d 与 contact_H080_soft_free_205_actual_first_return_4f20805d 参数和_job.json保存准确CLI。
-
-执行层只复用已测材料矩阵作搜索、在同壳场松弛两根弹簧并记录实际耗时；每个候选仍以自己的真实G5能量、梯度、接触、整体极片姿态和原门槛验收。原A/W/H0、接触权和各自材料来源不互换。首次实际交叉tile须与原核逐位相同，否则退回原核。不预报加速比例，另拟的接触能下界短路未启用。
+[原文第 18–25 行][original-full] · SHA-256 `f6ad94746e223ab0d3504c0abf27705ee6d3d8fd68cdb4ba7bfc21f24bda768c`.
 
 ## 30°同支井鞍与90°M9两侧
 
-原218运行47550075227的两个只读接收已发布。30°、h=.00365 mm、K81/M9增广空间，从同一中间场接到鞍C=5.7704671901 mm和井C=7.7505382906 mm；原G5径向刚度分别−2.674250009e−7、+4.000949760e−7 N/mm。鞍减井总能2.141873477e−10 J，分能差为膜+1.636587210e−9 J、弯−1.422399863e−9 J。G3/G5势差相对差3.00339e−7，通过2%的源比较；相邻位移空间还未通过验收。
-
-同厚势垒占整条规定等距族弯垒的.56381645%，其对ln(h)的局部导数−.08616147；以本方位规定族弯能归一时分别为1.85106254%、−.28287621。这里只是有限正厚度的本支局部信息。
-
-90°M9中心的.99倍厚度.002240977241 mm，原实际低幅、中央和高幅截面的反力区间依次为正、负、正；高幅C=7.8285438899 mm的双源区间为[2.61089685e−10,1.31706154e−9] N。与原1.01倍厚侧正的局部最小值共同支持这一有限空间的局部折点，不能代替M11自己的两侧检查。
-
-```sh
-node scripts/receive_a30_connected_pair_and_a90_both_neighbor_walls_4f20805d.mjs . > /tmp/q151_a30_a90.json
-cmp /tmp/q151_a30_a90.json results/source_receipts/a30_connected_pair_and_a90_both_neighbor_walls_4f20805d.json
-```
-
-九件完整原文重放12680字节结果，SHA256 aa63e8500b12380352b4330e66eea647c989b828e863f3ba660dca7650a7ad8a。对应218的原只读工件15945804493／15945797879均经官方大小与摘要核对。各自原物理大数组仍只在Actions完整工件。
+[原文第 26–40 行][original-full] · SHA-256 `aa994c8a44d75f9e7368c72d01d273db14e123f21dae7a5b3e876c96c6b65ff1`.
 
 ## 90°M11实际折点：逐量报告2%判定
 
-原run47536379766、job145724694830，在4524物理系数、4516固定C/S方向的同一支得到h=.002279990444964 mm、C=7.386437435992 mm。G3与G5在同一个候选处读回，不能称为两次独立厚度搜索。线性源分辨包络为[.0022793381405,.0022806427494] mm。G5完整固定截面最低特征值为+6.9412766e−5，幅反力约4.71749e−12 N，径向刚度约9.46865e−13 N/mm；方向导数与二维折点秩也由原完整块支持。
-
-以M11各自折点数值为分母，M9→M11的厚度变化.718296%通过2%；C位置2.293482%未过。总能1.055749%和弯能.155106%通过，膜能7.543534%、中面峰6.031719%、外面峰4.550134%未过，内面峰.241756%通过。同厚h=.00218 mm的原井鞍能垒相邻变化18.0548%仍未过。原side_validation_complete=false、converged_critical_h_mm=null保持；M11自身厚度两侧尚待实际测量。
-
-原ZIP15947415259，1624343388字节，SHA256 ee50be776fae1913a08c0c8dc30556e616de9e54f52bd1edd772a4e366b86638。原523356字节run.json只核Git元数据，没有读取正文或分段。九个独立完整小原件各自小于100000字节，含两源全切线块索引、方向索引、实场和父状态。
-
-```sh
-node scripts/receive_a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.mjs . > /tmp/q151_a90_M11.json
-cmp /tmp/q151_a90_M11.json results/source_receipts/a90_two_source_M11_coupled_fold_and_M9_comparison_4f20805d.json
-```
-
-重放结果16718字节，SHA256 179f398a4c0af5616254fc7a1cb7aef7c6acf1bfa0e57afe186a8f3e55e76661。
+[原文第 41–55 行][original-full] · SHA-256 `57ab2c5c77c35fbd726e11ac254f16ba03ea298a0ad7574b4d5dc6a41f478bde`.
 
 ## 三项幅值计算
 
-H010低幅30°使用原run47527596385、job145697528920第160次实场，x=d144e9d6a014aa1eaf3b5057e1e6f1765f07acc220a871d16a4631c49219e0dd。入口 amplitude_H010_actual_positive_low30_3735_fixed_phase_tangent_4f20805d.py只补3735物理系数、3728固定S且C自由方向的完整当前切线。自己的两源完整梯度及天然726×24边块直接复用；必须完成各源全谱和实际HVP误差检查后才能分类稳定性，没有新平衡或天然积分。
-
-H010五固定半幅的 read_H010_five_fixed_half_fields_from_original_completed_G5_source_checkpoints_4f20805d.py只读原run47529887235、job145704516258完整ZIP15938442366，215628768字节，SHA256 e9ff93de57ea124c407193325be74d5bccf3ec496156afdefdaa62cece4e9aeb。原进入G5的五个游标25/95/161/291/457均绑定自己的原场和完整G3。读取最终实况后才分类，未完成的保留实际游标，新增积分为零。
-
-H060半幅0°原218尝试在几何行哈希检查处停止，尚未产生新增36方向源。新入口 amplitude_H060_half0_actual_equator_rows_and_material_phase_midpoints_4f20805d.py从原两个赤道材料环独立构造完整2×3009相位行。53个原材料数组和37个原实种子保持，原种子的C/S最大差3.552713679e−15 mm、六个规范行无差。旧完整行未保存，不虚报其全行误差；新行的实际误差先落盘，再用已有1e−8几何门槛验收。天然矩阵、规则、8×36控制、六jet及3045空间实际HVP和源驻定门槛全保留。该修复不表示外面峰的2%比较已经通过。
-
-以上三项的准确参数、参数SHA和CLI逐项保存在相应_job.json，本批请求仅五个作业。
+[原文第 56–65 行][original-full] · SHA-256 `959b1cad9960158771290ee12e67bf83ca024a7b023ba4bf56ecd31cd97f9da3`.
 
 ## 精确结果复用、原图与规则
 
-98份保留的完整JSON均已按正文、字节数、SHA256和Git对象核对，153份逐字相同副本原位改为指向保留对象的相对链接。所有保留目标仍是普通文件，目标与被替换集合不相交，251个当前对象逐项核对。另五张已经被完整125行E(C)图或73点往返图替代的旧PNG从工作树移出，原Git对象、字节数、SHA和恢复入口均登记在 archived_positive_amplitude_plots_and_first_33_controls_after_complete_curves_4f20805d.json。两个120行旧CSV的表头和全部数据行原样包含于对应125行新CSV，所有CSV及绘图来源仍保留。
+[原文第 66–74 行][original-full] · SHA-256 `c3575708bfd47d92c69b0a977ac98399acca1f48a4e57b2f7dbd8b2faf4c3069`.
 
-PNG正文未通过对话读取，仅核元数据及原绘图登记。根端已核容量计划和精确恢复门；同伴还检查了5926个现有相对链接及308份Markdown中的3359个链接，没有指向本次替换副本或移出的五图。精确容量和来源见本批收据，不以压缩、截取原文或删除数值来满足文件大小门槛。
+[本批完整来源和请求](../results/source_receipts/public_batch_220_sources_4f20805d.json)
 
-R35两仓实际pull的UTC完成时刻：公开 2026-12-05T18:34:39.073318+00:00；私库 2026-12-05T18:34:45.073850+00:00。两根与公开课题README对象均未变，沿用已读规矩。原规则文件、作业清单与官方工件已分别核对，私库正文不导出。
-
-[本批完整来源和请求](../results/source_receipts/public_batch_220_sources_4f20805d.json)。REPORT原第1–10节、完整11.7和20个嵌图逐字保持。本批未宣称完成任何手持首圈、全部临界厚度或薄极限。
+[original-full]: https://github.com/Rogerhu12/math-research-public/blob/57abb7297134331758aec5e20b113e4bc6f617f7/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch220_4f20805d.md
