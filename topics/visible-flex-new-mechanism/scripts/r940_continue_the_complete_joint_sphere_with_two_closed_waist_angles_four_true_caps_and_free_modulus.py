@@ -26,6 +26,12 @@ def largest_ids(score,count):
     if count==0:return np.zeros(0,int)
     return np.argsort(score)[-count:]
 
+def restored_material_ids(values):
+    raw=np.asarray(values)
+    ids=raw.astype(np.int64)
+    if np.any(raw!=ids):raise ValueError("A retained station index is not an integer")
+    return ids
+
 def material_cut_groups(nr,na):
     # These labels diversify the finite cone working set. They are not used
     # to remove any station from the full linear or nonlinear acceptance test.
@@ -486,12 +492,14 @@ def main(cfg,root,out):
         raise ArithmeticError(("The retained true C2 map has an invalid differential",baseline))
     if baseline["hard_relative_metric_error"]>cfg["hard_metric_tolerance"]:
         raise ArithmeticError(("The two exact hard metrics did not restore",baseline))
+    S.save(out/"restored-parent-baseline-before-new-cones.json",baseline)
+    S.emit("ACTUAL_SIX_HARD_SHAPE_RESTORED_BASELINE",baseline)
     grid=np.arange(M.ring_count).reshape(M.nr,M.na)
     axes=np.unique(np.r_[0,1,M.na//4-1,M.na//4,M.na//2,3*M.na//4])
-    mi=np.unique(np.r_[parent["metric_sites"],grid[::cfg["metric_row_stride"],::cfg["metric_angle_stride"]].ravel(),
+    mi=np.unique(np.r_[restored_material_ids(parent["metric_sites"]),grid[::cfg["metric_row_stride"],::cfg["metric_angle_stride"]].ravel(),
             grid[::cfg["axis_row_stride"]][:,axes].ravel(),M.n-2,M.n-1,
             largest_ids(full["error"],cfg["initial_hot_metric_sites"])])
-    gi=np.unique(np.r_[parent["geometry_sites"],grid[::cfg["geometry_row_stride"],::cfg["geometry_angle_stride"]].ravel(),
+    gi=np.unique(np.r_[restored_material_ids(parent["geometry_sites"]),grid[::cfg["geometry_row_stride"],::cfg["geometry_angle_stride"]].ravel(),
             grid[::cfg["axis_row_stride"]][:,axes].ravel(),M.n-2,M.n-1])
     parent_seed_sizes=dict(metric=int(len(mi)),geometry=int(len(gi)))
     if not cfg.get("retain_parent_working_set",False):
@@ -552,7 +560,7 @@ def main(cfg,root,out):
                       new_metric_sites=newm.tolist(),new_geometry_sites=newg.tolist())
             exchanges.append(item)
             S.emit("ACTUAL_SMOOTH_COORDINATE_SAME_BASE_EXCHANGE",dict(outer=outer,**item))
-            mi=np.unique(np.r_[mi,newm]);gi=np.unique(np.r_[gi,newg])
+            mi=np.unique(np.r_[mi,newm]).astype(np.int64);gi=np.unique(np.r_[gi,newg]).astype(np.int64)
             S.save(out/("actual-joint-exchanges-%03d.json"%outer),exchanges)
             if not len(newm) and not len(newg):break
         if direction is None:
@@ -588,8 +596,8 @@ def main(cfg,root,out):
         rec=dict(outer=outer,new_joint_steps_accepted=accepted,accepted_factor=chosen,
                  same_base_exchanges=exchanges,trials=trials,full=full["report"])
         history.append(rec)
-        newm=np.setdiff1d(extra_m,mi);newg=np.setdiff1d(extra_g,gi)
-        mi=np.unique(np.r_[mi,newm]);gi=np.unique(np.r_[gi,newg])
+        newm=np.setdiff1d(np.asarray(extra_m,dtype=np.int64),mi);newg=np.setdiff1d(np.asarray(extra_g,dtype=np.int64),gi)
+        mi=np.unique(np.r_[mi,newm]).astype(np.int64);gi=np.unique(np.r_[gi,newg]).astype(np.int64)
         checkpoint("accepted complete physical-coordinate-radial update" if chosen is not None else "no nonlinear acceptance")
         S.emit("ACTUAL_SMOOTH_COORDINATE_JOINT_UPDATE",rec)
         if full["report"]["metric"]["maximum_relative_gram_error"]<cfg["construction_metric_goal"]:
