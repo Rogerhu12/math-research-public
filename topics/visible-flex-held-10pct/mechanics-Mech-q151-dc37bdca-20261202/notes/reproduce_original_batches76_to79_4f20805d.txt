@@ -1,60 +1,25 @@
+第76–79批原始复现命令（4f20805d）
+
+原文 8884 字节，SHA-256 `e4022024e5f7ce85863fb0bf69179031519ee5244a77bcd37d654e6b315dc767`。[固定提交的完整命令与参数](https://github.com/Rogerhu12/math-research-public/blob/0a15dedccb64e2251e3f653d28538525c608ab6d/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduce_original_batches76_to79_4f20805d.txt)
+
 ### 11.89 第七十六批，压区平衡的源角积分、五个半幅场和一项固定控制的相位虚功（4f20805d）
 
-[三项作业及完整参数](parameters/extension_jobs_4f20805d_batch76.json)。0.6 mm固定去80°的真实压区解沿用4155个壳坐标、六个上片均值约束和两固定球心。读回G5/1024实际终点与G5/2048同场全梯度，再核接触作用量；这两项初读直接取存档。改变位形后的每个接受步取2048角。1024在新场的余力若仍越门才读4096；继续越门时保存该场全梯度。[压区输入](parameters/contact_H060_fixed_out80_pressure36_actual_2048_4f20805d.json)。
-
-H150/.6的0°、30°、45°、60°和90°各取本身从满幅下降的第12点。保留K57、M5、F15和原48材料环，2985个L2坐标完整嵌入3447个L3坐标。载入实存天然矩阵，在原G3做三项全场HVP；只松弛新增子空间余力使原嵌入场失门的点，最终在G5读同场能量、双反力和三面峰。G3/G5与L2/L3的相邻量分别记录。[五点登记](parameters/amplitude_H060_five_half_amplitude_L2_to_L3_4f20805d.json)。
-
-60°使用原48环K65/M9已解的G3折点。取真实标记族的$(F_{55°}+F_{65°})/2-F_{60°}$，消去六个刚体约束和两个材料环控制，再以原3712维定幅截面的天然度量正交化。方向可分辨时，以原328个G3块核虚功及两组正负实际试步，能量以J记录。独立G5折点续算仍归第75批。[G3签名场与试步](parameters/fold_a60_actual_M9_G3_single_phase_virtual_work_4f20805d.json)。
-
-```sh
-node scripts/contact_H060_pressure36_angular1024_received_4f20805d.mjs parameters/contact_H060_pressure36_angular1024_received_4f20805d.json /tmp/q151-76-H6.json
-cmp /tmp/q151-76-H6.json results/contact_H060_pressure36_angular1024_received_4f20805d.json
-node scripts/receive_H040_three_positive_tails_4f20805d.mjs . parameters/receive_H040_three_positive_tails_4f20805d.json /tmp/q151-76-H4.json
-cmp /tmp/q151-76-H4.json results/free_shell_H040_actual_a0_30_45_i9_to23_received_4f20805d.json
-```
+原提交中的操作、源码、冻结参数和逐项数值对照：
+https://github.com/Rogerhu12/math-research-public/blob/0a15dedccb64e2251e3f653d28538525c608ab6d/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduce_original_batches76_to79_4f20805d.txt#L1-L15
 
 ### 11.90 第七十七批，同步返310°细指垫与十五个自由壳代表态（4f20805d）
 
-[三项冻结请求](parameters/extension_jobs_4f20805d_batch77.json)。H150/.8固定指距、上下极片同步的返程i82在K24/M12保留1815个壳坐标、七个平均控制及原1808维允许空间。以同一G5/512壳梯度分别在48×1536和96×3072指垫上复核两端矩、总余力和两零行程。细垫校正后以共同96×512面网比原场，并分别核面峰的经向、周向采样以及完整谱。H150/.2软指返295°K20的G3预算断点余力0.00065160，尚无本级G5驻点。[细指垫与端矩登记](parameters/contact_H080_fixed_sync_return310_K24_M12_on_finer_pads_4f20805d.json)。
-
-H150/.1、.2、.4、.8 mm及独立D150/.6 mm，每个厚度取原48材料环、K57、M5、F15的满幅90°、零幅90°及30°井。旧2985列保留，新增462个肩部经向位移列。H组使用原G3单位膜与弯曲分量组成各自厚度的天然度量；D组用独立缩尺模型原.6 mm矩阵。每个父场先验完整空间及旧子空间的一阶余力，实际需要松弛时走本场校正，在G5复核能量、幅、反力及面峰。G3/G5源积分与L2/L3位移空间分别记录。[H150十二场](parameters/amplitude_H150_original48_actual_three_anchors_L2_to_L3_4f20805d.json) · [D150三场](parameters/amplitude_D150_original48_actual_three_anchors_L2_to_L3_4f20805d.json)。
-
-```sh
-node scripts/contact_H080_return310_and_H020_return295_progress_4f20805d.mjs parameters/contact_H080_return310_and_H020_return295_progress_4f20805d.json /tmp/q151-77-returns.json
-cmp /tmp/q151-77-returns.json results/contact_H080_return310_and_H020_return295_progress_4f20805d.json
-```
+原提交中的操作、源码、冻结参数和逐项数值对照：
+https://github.com/Rogerhu12/math-research-public/blob/0a15dedccb64e2251e3f653d28538525c608ab6d/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduce_original_batches76_to79_4f20805d.txt#L16-L26
 
 ### 11.91 第七十八批，0.2 mm松极返零、五个半幅内点和折点相位虚功（4f20805d）
 
-0.2 mm固定腰指松开极片，读取#81的原run、832自由度终点、17个实际降势节点、状态指针及末尾错误，核三套壳积分、双球、两指力、位姿及三面应变。原候选乘零和保存的全正零数值相同，材料相移后处理的字节身份不同。可向第一条命令另传原30637字节ZIP，单独校验两份原始NPZ的符号位。两份NPZ经原ZIP实读，末点形状与位姿相对全正零的数值差均为0。[原工件与五件身份](parameters/contact_H020_released_natural_received_4f20805d.json) · [NPZ逐项复核](results/contact_H020_released_natural_original_NPZ_audit_4f20805d.json)。
-
-60°原48环/K65/M9折点只测一个真正材料方向，沿正负两种步长在原控制下直接求G3势能变化。H150/.6五个半幅控制从签名G3/G5文档接收实际L3场，逐项给出同场规则差及两个空间的差。[单方向反应](results/fold_actual_a60_M9_single_phase_descent_4f20805d.json) · [五点L2/L3与G3/G5](results/H060_five_actual_half_amplitudes_L2_L3_4f20805d.json)。
-
-```sh
-node scripts/contact_H020_released_natural_received_4f20805d.mjs parameters/contact_H020_released_natural_received_4f20805d.json /tmp/q151-78-H2.json
-cmp /tmp/q151-78-H2.json results/contact_H020_released_natural_received_4f20805d.json
-node scripts/receive_fold_a60_actual_M9_single_phase_descent_4f20805d.mjs /tmp/q151-78-fold.json
-cmp /tmp/q151-78-fold.json results/fold_actual_a60_M9_single_phase_descent_4f20805d.json
-node scripts/receive_H060_five_actual_half_amplitudes_L3_4f20805d.mjs /tmp/q151-78-half.json
-cmp /tmp/q151-78-half.json results/H060_five_actual_half_amplitudes_L2_L3_4f20805d.json
-```
-
-0.4 mm软指的去295°力峰与返275°面峰各用自己的原G5末位形、两指行程与623维谱。两支先在同一位形上比较原48×1536与细96×3072的双指作用；初始壳梯度直接重用。必要的细垫校正和终点谱按分支留存。去295°在原、细指垫的各自终场分别给48→96径向面峰差，两场之间同96×512另比；返275°同48×512。[两工况登记](parameters/contact_H040_two_signed_G5_states_to_finer_pads_4f20805d.json)。
-
-0.1 mm真实相位5°的W1肩部经向空间，恢复原654个G3块组成的2937阶天然矩阵及92份上三角分片。以三个独立算子作用再核对矩阵，在原六行规范下保留全部2931个方向。白化使用全秩三角修正，仍须Gram无穷范数误差小于10⁻⁵且规范残差小于10⁻⁸。只有通过后才沿原物理场继续G3/G5校正与读数。[W1恢复登记](parameters/amplitude_H010_W1_actual_source_metric_full_rank_correction_4f20805d.json) · [两项冻结请求](parameters/extension_jobs_4f20805d_batch78.json)。
+原提交中的操作、源码、冻结参数和逐项数值对照：
+https://github.com/Rogerhu12/math-research-public/blob/0a15dedccb64e2251e3f653d28538525c608ab6d/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduce_original_batches76_to79_4f20805d.txt#L27-L45
 
 ### 11.92 第七十九批，第二圈返零、真实相位驻点与五个厚度或尺寸的独立历程（4f20805d）
 
-0.2 mm固定／同步的第二圈来源含144份实际控制转换。按原手框、最佳正刚体对齐、两端投影余力与活动集合分别比较第一次及第二次返零。0.2 mm软指去295°的相位比较另取原K16和两根指簧的839维实际驻点，核五类导数、双指独立行程与完整谱，再由原48×1536升至96×3072；同场若已满足余力门即可保留。两项物理边界分别见[第二圈回执](results/contact_H020_measured_phase_and_second_turn_received_4f20805d.json)及[F7.5回执](results/contact_H020_measured_phase_and_second_turn_received_4f20805d.json)。
+原提交中的操作、源码、冻结参数和逐项数值对照：
+https://github.com/Rogerhu12/math-research-public/blob/0a15dedccb64e2251e3f653d28538525c608ab6d/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduce_original_batches76_to79_4f20805d.txt#L46-L60
 
-原H150四个厚度的准备阶段有八份官方小件。以下命令重建停止原因和已恢复的参考来源。
-
-```sh
-python scripts/receive_canonical_four_history_preparations_4f20805d.py --base . --inputs parameters/receive_canonical_four_history_preparations_4f20805d.json --out /tmp/q151-four-preparations.json
-cmp /tmp/q151-four-preparations.json results/canonical_four_history_preparation_stops_4f20805d.json
-```
-
-四厚各自从自然A出发。恢复时先逐字核原生13个材料数组、冻结坐标、完整新增列与规范，再在同一数值运行时将天然单位膜、弯矩阵按本厚度组合。恢复检查点须同时匹配参数、入口、源参考和实际历程。厚度探针读取生产积分壳块的h、膜及弯系数。[四厚入口](notes/canonical_four_thickness_runtime_recovery_4f20805d.md)。
-
-D150壁厚0.6 mm的缩尺系数为0.8268001397202，H150几何对应壁厚0.7256892823 mm。采用同一位移基，以毫米为单位的位移系数乘缩尺系数；D150自身的两套规范化参考经全维Gram及刚体规范核过后，才从D150的A取第一个真实5°控制。另用D150原单F5场作同控数值对照。三锚L2→L3读回走独立D150原矩阵与实际材料环，G3无量纲积分轴和实现恢复核列在参数中。[独立D150历程](notes/D150_canonical_F5_actual_history_request_4f20805d.md) · [三锚的D150矩阵与源轴](parameters/amplitude_D150_original48_G3_direct_metric_axis_registration_4f20805d.json) · [冻结请求](parameters/extension_jobs_4f20805d_batch79.json)。
-
+当前工程的单任务执行和归档恢复说明见 ../REPRODUCE.md。

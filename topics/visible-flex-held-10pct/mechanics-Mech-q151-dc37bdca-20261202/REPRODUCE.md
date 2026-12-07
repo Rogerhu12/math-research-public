@@ -352,3 +352,7 @@ L391–400
 ## 第372批：使用已登记的三列曲率基
 
 [续参](parameters/contact_H080_soft_sync90_resume_the_signed_three_column_basis_and_its_two_initial_material_rules_4f20805d.json)3266 B／SHA `3d4c4b10cd31f5d7a023b6b2416a38107f8437616cf651021e7ed2773005ae2a`，[具体作业](parameters/contact_H080_soft_sync90_resume_the_signed_three_column_basis_and_its_two_initial_material_rules_4f20805d_job.json)843 B／`bd96bd04f181508af5c994dd00e696aefa47bdfa01b2133f227003eff629996a`。同名入口35097 B／`bee0a6fa856b6272e9814ba774e2d5bf23f79cb04574217b5833a6eaeb302ef0`；原plan6253 B／fe2500dd…、270分钟、七极控两指簧不变。读取原364归档57131 B／8053ff…，使用其中实际三列系数、两identity七数组及G5的两阶源，完整95跨另核18062 B／`57a57e37ad4ba57c73b02bd9190e1e50a1b742202bc38ea8299e37e66adfd5f9`。当前张量须先验证旧本征对及材料jets；数学owner和重建frame／operator仍全SHA匹配。源、面网和空间2%比较照旧，新校正实际结果另收。
+
+## 第373批：M15实际配对的分项复核
+
+第371批读取器与参数原样复用，输出[同厚配对](results/runs/47840257641/extension-1-read-a30-K81-M15-measured-saddle-and-signed-barrier-with-the-received-well/output/actual_a30_M15_connected_roles_and_same_thickness_signed_barrier.json)及[鞍原追踪](results/runs/47840257641/extension-1-read-a30-K81-M15-measured-saddle-and-signed-barrier-with-the-received-well/output/saddle_M15_source_and_trace.json)。两规则各自对accepted_saddle、accepted_minimum的source_observables作差，空间分母取M15同量绝值；源比较分母取G5同量绝值。井的旧固定提交／路径／字节／SHA原引用保留，无重复井文件。根复算与独立复核相同；逐项数据、原档签名及局部根误差说明见[最新对照](notes/held_and_free_shell_final_comparisons_4f20805d.md#30m15同厚井鞍的净垒与分能通过)。
