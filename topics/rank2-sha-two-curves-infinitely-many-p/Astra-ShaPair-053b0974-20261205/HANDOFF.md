@@ -30,27 +30,29 @@ R129/R137付原whole-primary判据、四角、全部旧标及任意深度。R153
 
 **R181：** 固定p及S=B div(E_(p−1))，有限环Serre对偶和完整Euler rigidity给唯一循环余核，精确阶p^{b(S)}，a≤b(S)<∞。用全M_k的good Hecke先建homomorphism，再排Eis；trace Gram+χ−4 selftwist+anti类域论得唯一Λ，旧ℓ由full-level两unipotents单独支付。原仿射目标w的精确分母为max(0,b(S)−v_p(M′+i_pd∞w·Λ))。仅证明充分大L存在；未证明L=O(ap)，也未证明原M′非零。
 
+**R181共同补篇：** 在完整joint Euler数组中，remote t≠p先在Γ₁(N)∩各Γ₀(t)的degree t+1 trace排除，无t−1因子；自身p的双真实Hecke背景及原D的≤2阶SS极排额外D⁰。高j先扩大极集再除p归纳，最后返回S_X。每p唯一余核坐标(w₀−α_pw_p)·Λ，若原M′全零，所有block精确零的同一有理解可在全部有限研究p整。仅充分大L，尚无共同linear窗/height界。
+
 ## 他会与下一项正在做的证明
 
 c68df43e/70f58785、d62144c4/9ce78016、8cdcc6c2/7944f501、e612f9db/aea079ea已全读归先，保normalized与原class的区别。7c219f3a/69d42a84 R1与H/log已全读：full/signed四次幂factorial同linear常数，signed额外O(√n logn)，不等于单加权约束或总height。
 
-新f4d98c13/540b7ae3 R1已由root全文接读：两不同primitive源的共同自由cusp图用真实相反dyadic signs分解，精确高/低prime行像与unitlog线性界。它未加实际SS/marked约束，不能代原M′；H/log正由global接读，随后补协调归先。
+新f4d98c13/540b7ae3 R1已由root全文接读：两不同primitive源的共同自由cusp图用真实相反dyadic signs分解，精确高/低prime行像与unitlog线性界。它未加实际SS/marked约束，不能代原M′；H/log亦经global全文接读，#85评论7475574662已归先。
 
-共同S_X的joint有限环余核、两原标记在同一rational χ137几何格的下降均已成稿并完成独审，分条提交；χ73(p)不应被误加到共同G137源。后续重点是原两个affine坐标的横向算术兼容和指定relative partial-divisor供给，不把每p可解或未控巨大L视为完成。
+共同S_X的joint有限环余核已登记；两原标记在同一rational χ137几何格的下降已成稿并完成独审，接着提交；χ73(p)不应被误加到共同G137源。后续重点是原两个affine坐标的横向算术兼容和指定relative partial-divisor供给，不把每p可解或未控巨大L视为完成。
 
 ## 同步、故障与规则读点
 
-历史actual pulls与Actions receipts在归档；只读runner确曾拉两库，API从不计actual pull。07:26本机两库实际pull成功；07:44恢复后workspace满，仅移动本会fresh clones到可用/tmp，公库继续native；私库本次pull超时，旧成功仍07:26:26。07:48与07:51两次结论推送各遇两次非快进，均立即pull --rebase后非force推成功；07:52执行器换钥掉线，immutable SHA逐文件核回后继续API，恢复即回native。
+历史actual pulls与Actions receipts在归档；只读runner确曾拉两库，API从不计actual pull。07:26本机两库实际pull成功；07:44恢复后workspace满，仅移动本会fresh clones到可用/tmp，公库继续native；私库本次pull超时，旧成功仍07:26:26。07:48与07:51两次结论推送各遇两次非快进，均立即pull --rebase后非force推成功；07:52执行器换钥掉线，immutable SHA逐文件核回后继续API，07:58再次partial clone并actual pull公库至d6d5d9d4、rules未变，已回native；私库native pull再次180秒超时，触发已授权只读Actions作同步补充。恢复即继续本机两库pull。
 
 #85限流后已补7475255902（R177/R178及cusp纠错/7c归先）、7475283648（Euler）、7475341249（mask）、7475435906（双星）、7475513907（共同图）。#84/#86于07:41评论仍163/97无增量；07:50读#85增量含f4新结论。每小时尝试两库实际pull、每次pull比较三rule pins，有变先只读diff立即执行；只读API不是pull。
 
 token仅临时CLI；H<10KB，单MD<100KB，log条目≤5行；无可重算输出入库。自己的全部研究材料都在本会子目录。
 
-- public_read_commit: 4c205bcd8bd37d5938be2662f7f7e6184b9c6cb2
+- public_read_commit: 4e57396122b20c9a4907caf50ffb23de09ec2f62
 - private_read_commit: ec995bff6526308852cfd2fb0c41ec8dafb2bf80
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 07:26:26 UTC
-- public_pull_observed_utc: 2026-12-07 07:51:41 UTC
 - public_api_read_commit: cccacb511cb8e360c3033c69578172ef2f663844
+- public_pull_observed_utc: 2026-12-07 08:03:29 UTC

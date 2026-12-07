@@ -539,3 +539,7 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R181：原 Euler 指数的唯一循环整障碍与精确仿射分母
 
 [完整证明](results/R181-the-cyclic-integral-obstruction-for-the-original-marked-euler-exponents.md)。有限环Serre对偶把完整整余核化为真正全Fourier Euler式；清Hasse后在全M_k构造完整good Hecke作用，以残余绝不可约、trace-algebra、χ−4自扭和Gaussian类域论强制唯一log方向，旧ℓ项另用full-level上下unipotents消去。对固定实际S，所有充分大截断的p余核恰为Z/p^{b(S)}，b(S)≥a且有限，坐标是w·Λ。原完整CM与固定cusp主部的最小分母精确为max(0,b(S)−v_p(M′+i_pd∞w·Λ))。未控制充分大截断，未给原M′非零。
+
+### R181 补充：同一共同 Euler 图在每个研究 p 的唯一整障碍
+
+[完整证明](results/R181-supplement-one-obstruction-at-each-prime-for-the-common-primitive-euler-problem.md)。对共同primitive与所有ordinary shifts的真实全系数候选，先在标循环子群的 Γ₀(t) 层用 degree t+1 trace 逐个排 t≠p，未除t±1或level-raising因子；在自身p用两个真正高权Hecke背景及SS pole pd+1>2排额外primitive方向。高精度先扩大极除子再逐位归纳，避开假设D已属原S_X的循环。共同S_X下每p唯一余核坐标为(w₀−α_pw_p)·Λ modp^{b_p}。若这些p原M′全零，存在同一个有理校准在全部p整且所有joint Euler指数严格零；充分大截断及height仍未控。

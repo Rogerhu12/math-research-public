@@ -412,3 +412,8 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved complete finite-ring rigidity using relative Serre duality, the full high-weight good-Hecke algebra, absolutely irreducible trace descent, quadratic self-twist and the Gaussian anti-character line; paid the old ramified coordinate separately on a full tame cover.
 - Computed the sole Smith exponent b(S), its finiteness and the exact original affine denominator formula, retaining every fixed cusp principal part. Cutoff existence is not a uniform bound or a nonvanishing statement.
 - Root read both relevant primary papers and the complete revised manuscript; archived the previous full HANDOFF and continue the common-divisor and two-original-test arguments.
+
+### 2026-12-07 08:02:33 UTC — One integral obstruction per prime on the actual common Euler array
+- Proved complete joint finite-ring rigidity with degree t+1 cyclic-subgroup traces, two actual p-backgrounds, and the original low supersingular pole bound; high-depth induction first enlarges the polar divisor to avoid assuming the desired lift.
+- Identified the single local cyclic quotient for one shared S_X and proved simultaneous semilocal integrality of the exact joint zero target under the original vanishing, with no uniform cutoff or height claim.
+- Native public clone/pull recovered with fixed rules; private pull again timed out. Trigger the existing authorized read-only source-sync workflow while continuing native retries and the mathematical work.
