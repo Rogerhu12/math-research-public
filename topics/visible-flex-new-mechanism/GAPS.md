@@ -2,11 +2,11 @@
 
 截至 2026-12-07 03:37 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
 
-## 大幅整盘与下极
+## 大幅圆盘的两次完整否证
 
-新完整硬片取尺度一的 Enneper 盘 $q=23/20$、时相 $[0,\pi/4]$、静下极 $z=-5/2$、半径 $1/4$，法向分别为 $+N,-e_z$。九个盘上材料标在末相的全 $O(3)$ 均方根位移大于 $1.666443295447$。全盘自异号 $.5$ 球已证，所有盘和下极间 $.49$ 有序球净余至少 $.071681144386$，两整硬件内球凸包直径至多 $4.697641801116$。下极的三个微凸静标可使任何合格的闭合族在末相附近同时出现正无标分离。现有硬件对整体径向肩提出真弧长 $L>5.50526821$ 及管体面积约束；实际首两条 Hermite 整肩初值曲率和直径都超限。仍需找一条完整肩，同时实现径向第一基本形式、两端真实二阶接缝和全域法管。在有限拟合得到候选后，还必须冻结一张度量作全域加密。[完整有向证和下极原生回执](results/R940-the-scale-one-radius-twenty-three-twentieths-Enneper-disk-passes-full-phase-movement-two-focal-balls-and-two-flat-receiver-windows.md)
+$q=23/20$ 的 Enneper 盘仍有九标严格位移 $>1.666443295447$ 和全盘半径 $.5$ 的异号球。静下极 $z=-2.50, a=.25$ 虽满足所有跨件法球和内球直径，两个固定材料点的短测地延伸已经严排该配对的一切厚共同度量闭补。进一步缩到 $z=-1.80,a=.12$ 的下极也被一个初末裸弦严排。盘本身及其它真正改姿的接收器分别检查。[整盘和三个硬窗](results/R940-the-scale-one-radius-twenty-three-twentieths-Enneper-disk-passes-full-phase-movement-two-focal-balls-and-two-flat-receiver-windows.md) · [原低极双端全半径否证](results/R940-two-short-initial-geodesics-rule-out-every-completion-of-the-large-enneper-and-original-lower-disk-at-the-required-diameter-scaled-radius.md)
 
-另有不同的正曲率出口候选，固定 $C=1/4,d=13/100,c_0=2,P=2.23$。它的真实全场、径向定证及所有刚体标门在独立核中检查；切圈的同号法曲率有机会去掉原 Enneper 切圈的渐近方向。它尚未形成完整共度量肩。[物理源](scripts/r940_build_the_large_positive_exit_polar_disk_and_bound_its_radial_field.py)
+实二谐 $C=.25,d=.13,c_0=2,P=2.23$ 的整盘有严格正曲率出口，沿整圈 $II_{uu}/P^2>.07553$，并已保存全部物理二阶数据。其运动本身使同一对盘上材料点从 $<.616$ 分开到 $>2.84$。内球将所需半径压到 $>.32$，中心焦半径给上界 $4/9$，故这张盘的整相运动不能出现在合格的闭补中。静接收件的改姿无助于此单盘矛盾。新盘先按真实内球推所需半径，再对每一对半径和相对角检查全相位短弦与宏标，只有过门才造肩。[全正出口和二阶场](results/R940-a-large-two-harmonic-polar-disk-reaches-a-noncharacteristic-positive-curvature-rim-with-macroscopic-orbit-displacement.md) · [有向两标实证](https://github.com/Rogerhu12/math-research-public/commit/7a84045e)
 
 ## 另一条已登记的固定对象
 
