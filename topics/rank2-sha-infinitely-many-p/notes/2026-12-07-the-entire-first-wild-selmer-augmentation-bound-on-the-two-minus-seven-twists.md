@@ -70,3 +70,59 @@ $$
 because $\varepsilon(-1)=\varepsilon(5)=-1$. Its constant at $P=O$ is one by pairing the opposite old marks and the evenness of theta. Using the inverse theta or the opposite old-mark convention reverses both signs. The original unsmoothed units themselves are norm compatible: $\prod_{S\in E[p]}\Phi(P+S)=\Phi([-p]P)$ by equality of the divisors using $\varepsilon(-p)=1$, and equality at $O$ by $\Phi(-S)=\Phi(S)^{-1}$. All these identities are identities of functions. They therefore identify the local Coleman series in the determinant as well as their torsion values. In the twisted local row, $D\log(\Phi([5]P))=5(D\log\Phi)([5]P)$. Thus the smoothing acts on the normalized $R$ output by $\pm(25+5[\langle5\rangle])/2$, up to the fixed generator translation and a unit basis factor. Its residue is $\pm15$, nonzero. The combined equality proves (1) for precisely $A$ defined above. Replacing this $g$ by a completed-zeta divisor sum changes at most a common sign and an additive constant; the latter is removed in $H$.
 
 Finally the $(i+j)$-degree polynomial $d\mapsto d^i(d^p)^j$ on the two-dimensional additive group has zero mixed finite differences of every larger total order; this proves (2). Write $h_\ell=[Y^{\ell M}]g(Y)\bmod p$. For $\ell\le p$, the local law gives $[d]z=z/(1-dz)\bmod z^{p+1}$, as in [the full normal-basis expansion](../results/R1231-two-native-inert-directions-and-one-low-coefficient.md). Thus $h_\ell=0$ for $1\le\ell\le\min(s,p)$. For instance $h_{4,+}\ne0$ or $h_{5,-}\ne0$ suffices separately for finiteness of the corresponding entire usual primary group. The two-variable minors are over $(p,I)$; the pure inclusion in $I^s$ stated in (1) is after reduction modulo $p$. A comparison of these original wild moments with the nonzero third and fourth derivatives *in the curve parameter* from [the fixed contact computation](2026-12-07-the-two-fixed-contact-orders-and-the-original-transverse-units.md) remains to be proved. No infinitude claim follows here.
+
+
+## Pure two-variable augmentation at the actual infinite Selmer corank
+
+Let $\mathfrak a=\ker(\Lambda\to\mathcal O)$ and let $r=\operatorname{corank}_{\mathbf Z_p}\operatorname{Sel}_{p^\infty}(E/\mathbf Q)$. This $r$ counts the divisible part of the usual $\Sha$ together with the rational rank. Localize the complete free complex at $\mathfrak a$; its residue field is $K_p$. Derived specialization gives the usual global $V=T[1/p]$ cohomology, with the stated tame conditions. The same restriction and isogeny splitting identifies the $K_p$ dimension of its usual finite Selmer group with $r$. At $p$ the local finite subspace has $K_p$ dimension one, by the local point logarithm and the lattice identification above. Thus the kernel of localization of the finite Selmer group at $p$ has dimension at least $r-1$. Poitou–Tate gives the same lower bound for $\dim_{K_p} H^2(C\otimes_\Lambda^{\mathbf L}K_p)$: use the strict Selmer subspace for $V^\vee(1)$, whose usual rank is again $r$ by coefficient conjugation. Its classes vanish also at the bad places by the local vanishing already checked. Global duality identifies the kernel of localization on $H^2$ with the dual of the strict kernel on $H^1$ for this dual representation (over the chosen set of places). In the matrix $B$, the same lower bound applies to the residual cokernel at $\mathfrak a$. The signed minors and hence the localized elliptic unit vector have coefficients in $\mathfrak a^{r-1}\Lambda_{\mathfrak a}$ if $r\ge1$. In fact
+$$
+  \mathfrak a^j\Lambda_{\mathfrak a}\cap\Lambda=\mathfrak a^j.
+$$
+Indeed write the two power-series variables as $X,Y$. Multiplication modulo $(X,Y)^j$ by any element with nonzero augmentation is injective, by its nonzero diagonal in the total-degree filtration of the finite free $\mathcal O$-module. Applying this entrywise and then localizing the cochain at $p$ gives the integral two-variable inclusion
+$$
+ \mathrm{loc}_p(\mathbf z)\in\mathfrak a^{r-1}H^1_{\rm Iw}(K_p,T).
+ \tag{4}
+$$
+Here the local module is free over $\Lambda$. This proof does not divide an elliptic unit in global $H^1$ by an augmentation generator.
+
+There is an exact refinement of (3), at all $p$-adic precisions. The sum of $g_u$ over all primitive $p^2$-points is $(p^2+p)g_u(0)$, by subtracting the once-differentiated $[-p]$-norm from the twice-iterated one. There are $q$ wild conjugates of the tame average, and $\mathrm{Tr}(z)=Mp$. Hence
+$$
+ \operatorname{aug}\Theta(u)
+   =\frac{(p^2+p)/M-q}{Mp}\,g_u(0)
+   =\frac{1+2p-p^3}{(p^2-1)^2}\,g_u(0).                              \tag{5}
+$$
+In particular this is an exact unit multiple of $g_u(0)$, including its sign for the stated trace convention.
+
+Lift the row $\Theta$ from $R$ to a row $\widetilde\Theta$ over $\Lambda$, by lifting its two entries in any local basis. Every such lift specializes at augmentation to exactly (5), because the augmentation of $\Lambda$ factors through $R$. At the residue field of $\Lambda_{\mathfrak a}$ the kernel of the augmented square matrix therefore contains the entire finite Selmer group of dimension $r$, by the characteristic-zero dual exponential. Pivot removal as above, followed by contraction of $\mathfrak a^r\Lambda_{\mathfrak a}$, proves
+$$
+ \widetilde\Theta(\mathrm{loc}_p\mathbf z)\in\mathfrak a^r,\qquad
+ A\in(\ker(R\to\mathcal O))^r.                                          \tag{6}
+$$
+More generally the first inclusion holds for every integral $\Lambda$-linear functional on the local module whose exact augmentation kills $H^1_f(K_p,V)$. This yields vanishing of the full characteristic-zero Taylor jets below $r$ in both variables for these bounded functions. One must use $r$ in this assertion; finite residual Sha can increase $s$ without increasing $r$. At the *first finite wild layer* one even has $A\in I_R^s$ for every $s$, where $I_R=\ker(R\to\mathcal O)$. Here $\operatorname{aug}A=0$ exactly by (5) and the original characteristic-zero zero $g(0)=0$. For any generator $T=[d]-1$ the order-$p$ binomial relation is $pT\cdot v=-T^p$ with $v\equiv1\bmod I_R$ a unit of $R$. Hence $pI_R\subset I_R^p$, and $p^aI_R^b\subset I_R^{b+a(p-1)}$ for $b\ge1$. Expand (1) by binomial ideals. All terms with $b\ge1$ belong to $I_R^s$; the term $p^s c$ with $b=0$ must have $\operatorname{aug}c=0$ and belongs there too. This finite quotient argument does not replace $r$ by $s$ in the characteristic-zero two-variable statements before taking the quotient.
+
+
+## A specified analytic character and its original local function
+
+There is a canonical analytic row, over $\mathbf C_p$ after choosing the Lubin–Tate Fourier period $\Omega_p$. It does not require choosing $\widetilde\Theta$. Use [Schneider–Teitelbaum, $p$-adic Fourier theory, Theorems 2.3 and 3.6](https://ems.press/content/serial-article-files/25890). To the rigid function $g_u(Y)$ on the open unit disk attach its locally $K_p$-analytic distribution $\nu_{g_u}$ on $\mathcal O$. For one variable $s'$ in the closed unit disk put
+$$
+ \mathcal M(u;s')=\int_{\mathcal O^\times}
+        \langle x\rangle^{s'}\,d\nu_{g_u}(x),\qquad
+ \langle x\rangle=x/\omega(x).
+$$
+The expression is analytic on a neighborhood of that disk. On each of the finitely many unit residue disks the logarithm is divisible by $p$ in the unit disk analytic norm. The exponential series therefore converges as a series of locally analytic test functions for $|s'|<p^{1-1/(p-1)}$, on every strictly smaller closed disk. Applying the distribution gives the claimed analytic function. Coleman interpolation is continuous in the inverse-limit topology: evaluation of integral norm-fixed series is continuous from the compact coefficient space to the Hausdorff inverse limit of units, and the Coleman bijection gives a homeomorphism (one may take principal units before the scalar extension). Coefficient convergence of integral series gives uniform convergence on every closed subdisk of the open source disk; the Fourier isomorphism identifies this with the distribution topology. In particular the group action and the following calculation extend continuously from finite group-ring combinations. Equivalently use the universal Kummer pairing and the two local free generators.
+
+Dilation $Y\mapsto[\rho(b)]Y$ corresponds to pushing the distribution forward by $x\mapsto\rho(b)x$. After cancellation of the derivative scalar by the Tate twist, $\mathcal M$ is a row over the map $\gamma\mapsto\langle\rho(\gamma)\rangle^{s'}$ on $\Lambda$. In a rational basis of principal-unit logarithms with one real and one trace-zero direction this map has nonzero derivative on both basis vectors; it is the $K_p$-linear logarithm of $\rho$, as opposed to its trace or its trace-zero projection alone. The two groups $\operatorname{Gal}(K_\infty/K)$ and $\operatorname{Gal}(K_{p,\infty}/K_p)$ were identified above.
+
+The Fourier average of the $q$ characters parameterized by $E[p]$ is $\mathbf 1_{p\mathcal O}$. Thus
+$$
+ \mathcal M(u;0)=g_u(0)-q^{-1}\sum_{S\in E[p]}g_u(S)
+                =(1+1/p)g_u(0).
+$$
+Append this explicit analytic row to $B$ after the indicated map to $\mathbf C_p[[s']]$. At $s'=0$ the residual kernel contains the finite Selmer group with characteristic-zero coefficients, by the same exact reciprocity law. The signed-minors formula and elimination give $\operatorname{ord}_{s'=0}\mathcal M(\mathrm{loc}\,\mathbf z;s')\ge r$. The $5$-smoothing has factor $\pm(25+5\langle5\rangle^{s'})/2$ up to an invertible generator change, hence the same order holds for the *original* distribution associated to $g=D\log\Phi$. Its tame average gives exactly the same function, since the test functions are invariant under $\mu_M$. In particular the original integrals of $\mathbf 1_{\mathcal O^\times}\log(\langle x\rangle)^j$ vanish in characteristic zero for $0\le j<r$.
+
+This function is nonzero for each of the primes in the theorem. In fact, for every positive multiple $m$ of $M$, differentiation of the Fourier character at zero gives the exact value
+$$
+ \mathcal M(g;m)=
+ \left(1-\frac{(-p)^{m+1}}q\right)\Omega_p^{-m}(D^m g)(0).
+$$
+Here $\mathcal M(g;m)$ denotes the integral defined from the original $g$. On units its test function is $x^m$; for the omitted residue disk use the finite Fourier average above with the same moment inserted, and differentiate the once-iterated Coleman norm identity $m$ times. In the complex uniformization $g$ is, up to sign and a constant, the signed sum of completed Weierstrass zeta functions at the original conductor shifts. Its $m$-th derivative at zero for $m\ge2$ is up to fixed nonzero period and factorial factors the absolutely convergent lattice sum of $\varepsilon(v)/v^{m+1}$ over primitive residue classes. Since the finite character is quadratic, $m$ is even, and the ideal character is the original one, this is a nonzero scalar times $L(\bar\psi^{m+1},m+1)$. Its Euler product converges absolutely and is nonzero for $(m+1)/2>1$ in unitary normalization. Thus the analytic order is finite at every such $p$. No uniform upper bound separating it from $4$ or $5$ follows from these positive-weight values.
