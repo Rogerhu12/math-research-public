@@ -38,3 +38,29 @@ The cells cover the exterior, overlapping each true end collar. The clock and po
 +2\,10^{23}e^{-.00362(m+.304a)} .
 \]
 The second term also uses the weaker .636 ratio for its geometric prefactor. Both signs and the constant output are counted. The computation accepts the closed exterior time table from the P24 material-variation proof and verifies its complete SHA before use. [Directed exterior calculation](2026-12-07-e68bc6c3-R580-separated-foot-prices.mjs).
+
+**Weighted physical Fourier jets and the extended root subtraction.** The following estimates lower the two leakage prefactors to \(1.705\,10^{11}\) on the exterior and \(8.522\,10^{18}\) on the two collars, preserving the respective slope ratios .636 and .94.
+
+On the 2,948 original scalar elements intersecting the two true roots and the interval between them, keep separate majorants for every Fourier coefficient in the material Möbius variable \(y\). Integrate the original quintic accelerations together with both compact polynomial corrections. Bound the angular derivative by the tridiagonal absolute coefficient action of \(3(A+B\cos y)\partial_y\); multiply coefficient \(j\) by \(e^{.080j}\) only after differentiation. For the background, the outward upper bounds on \(\partial_\tau^i\partial_\theta^j v_b,\ i+j\le3\), in order of increasing \(j\), are
+\[
+ (1.708,2.184,37.431,1101.443),\quad
+ (2.175,2.765,52.404),\quad (3.970,9.906),\quad(37.095).
+\]
+The [coefficient observer](r508_physical_material_integral/p24_exterior_complex_jets.py) checks the two full scalar input hashes, the exterior time table and the aligned root germs. The upper bounds use all radial points of each element.
+
+The .080 [original tube](2026-12-07-e68bc6c3-R556-supremum-labels.md) has \(\Re W>.64451,-\Re C>.45466\) also for the unperturbed field, with the current metric inputs inside its closed metric boxes. The actual R580 increment \(v-v_b\), including the explicit pulse, has angular degree at most 24. Its continuation factor is \(e^{24(2.57)(.080)}<140\). The six R580 real angular and meridional bounds, with \(|w|<1.724,\ w>.99,\ |u|<.40\), give complex increment bounds \(2\,10^{-6},\,3\,10^{-6},\,5\,10^{-7},\,4\,10^{-5}\) for \(v,p,v_\theta,v_{\theta\theta}\), respectively. In the first two cases the listed numbers include the pulse. With the actual background first derivatives above, the changes in \(W\) and \(C\) have magnitude below .00010 each. Thus the positive lower bounds .64 and .45 hold on the full .080 strip. Use the physical degree-24 third-time radius 107 from the material variation proof. Substitution in the [physical coefficient calculation](2026-12-07-e68bc6c3-R580-counterpropagating-wave.mjs) with <code>--weighted-p24</code> gives
+\[
+ |B|<1.33\,10^8,\qquad |H|<2700,\qquad |D_\pm H|<1.6\,10^8 .
+\]
+The zeroth values of \(B,H\) and the derivative of \(H\) use only the first three field jets.
+
+For the exterior interpolate the *physical function* \(q^{1/4}P(\tau,y)\) on each fixed material-time circle from the real line to the .080 strip. The graph points have \(|\Im y|<.017\). The time-integrated real supremum is below 146672 by the [actual material variation](2026-12-07-e68bc6c3-R580-material-variation-prices.md) and \(q<1\). The integrated .080 supremum, times the reciprocal density bound 13, is below \(1.663\,10^{10}\), by the separate \(q',q'',H,B\) terms in the displayed physical formula above. Apply Hölder in the real time variable to the two powers \(1-.017/.080,\ .017/.080\) from the three-lines inequality. This gives an integrated bound for the reciprocal-density clock term on the graph. Add the previously priced pole integral and the actual Jacobian. The weighted exterior price is below \(5.6380\,10^7\) and its angular prefactor is below \(1.705\,10^{11}\). The option <code>--interpolated</code> of the exterior checker computes the bound. This argument makes every angular continuation before integrating in material time, including at the original joins.
+
+For the ends choose \(d=3\,10^{-7}\). The first aligned cell at each true root contains \(0\le t\le d\) and gives \(\mu>2,\ |\mu'|<116,\ |\mu''/2|<3.3,\ |\mu'''/6|<495\), with \(\mu=q/t<21\). Thus the earlier tuples for \(\sqrt\mu\) and \(q'\) apply throughout this enlarged cell. The same .00003 disk in the true input and two .000015 Cauchy losses remain available. The opposite finite-root foot drifts at most \(6(2.168)(6)d^{3/2}\), leaving its argument smaller than .0055455. On the enlarged pure input disk use .00555 for the largest finite ordinate: the Schwarz–Pick divisor estimate above gives \(\Re b_->.1763\), hence \(|r_+|>.05\) and \(\Re(s_e/t^{3/2})>.15\). These weaker bounds cover both orientations. The graph itself keeps the sharper preceding Jacobian and value-wave constants.
+
+For \(\partial_t r=\pm Hr+\sqrt{t}\,A\), write \(a_0=6(6)(10)(10/.000015)\), \(v_0=10(2700)+\sqrt d\,a_0\). The four density tuple bounds are
+\[
+ 10,\quad 27000,\quad 2a_0/3,\quad
+ [10(1.6\,10^8)+2700v_0]/2+(2/5)\sqrt d\,a_1 ,
+\]
+where \(a_1=6[50(10)(10/.000015)+6v_0(10/.000015)+6(10)v_0/.000015]\) bounds \(|A_t|\) after the second Cauchy loss. This uses \(A=0\) or \(\pm6\sqrt\mu\,r_{\rm own} r_u\) and \(|(\sqrt\mu)'|<50\). In the root numerator the coefficients below order \(t^2\) still vanish identically by the real root cancellation. The remaining coefficient costs less than \(6.937\,10^{15}\). Integrate the resulting \(t^{-1/2}(2t)^{-1/4}\) to \(d\). From \(d\) to .00080001 apply the direct physical formula with divisor 21 and the three powers \(t^{-11/4},t^{-7/4},t^{-3/4}\) after the weight. Both ends including the Jacobian cost below \(2.820\,10^{15}\); the two-sign geometric sum gives the asserted end prefactor. The [contour check](2026-12-07-e68bc6c3-R580-centered-foot-contour.mjs) takes <code>--long-shoulder</code>.

@@ -10,14 +10,16 @@ function pw(x,lo,s){const z=sc(x,D(1,lo));z[0][0]=Z;let q=C(1),sum=q,k=U;
  for(let j=1;j<=4;j++){q=times(q,z);k=P(k,D(Math.abs(s+1-j),j));sum=plus(sum,sc(q,k));}
  let base=s<0?D(1,lo):x[0][0];if(Math.abs(s*2)%2)base=sqrt(base);
  return sc(sum,power(base,Math.abs(s*2)%2?Math.abs(2*s):Math.abs(s)));}
-const centered=typeof process!=='undefined'&&process.argv.includes('--centered-p24');
+const weighted=typeof process!=='undefined'&&process.argv.includes('--weighted-p24');
+const centered=weighted||typeof process!=='undefined'&&process.argv.includes('--centered-p24');
 const cap=(x,k)=>{if(!centered&&x[0][0][1]>I(k)[1])x[0][0]=I(k);return x;},metric=a=>mk((t,j)=>j?Z:D(a[t],F[t]));
 const bg=[['1.621','1.890','45.55','1693','88546'],['2.136','2.003','49.51','1822'],['3.368','5.063','164.1'],['95.89','273.8'],['3.190e6']];
+const wideBg=[['1.708','2.184','37.431','1101.443','2.66e8'],['2.175','2.765','52.404','5.47e6'],['3.970','9.906','4.93e5'],['37.095','8.23e5'],['9.58e9']];
 const w=metric(['1.724','1.90',4,50,70000]),u=metric(['1.1','.93',22,36000,0]),k=metric(['.93',22,36000,0,0]);
 const w2=times(w,w),w3=times(w2,w),iw2=pw(w,'.99',-2);
 function field(d3,d4){
  const low=['1.36e-8','6.7e-7','.0001',d3,d4];
- const v=mk((t,a)=>D(A(P(centered?'7.4':1,bg[t][a]),P(centered?'3.44':1,low[t],72n**BigInt(a))),F[t]*F[a]));
+ const v=mk((t,a)=>D(A(P(weighted?1:centered?'7.4':1,(weighted?wideBg:bg)[t][a]),P(weighted?140:centered?'3.44':1,low[t],72n**BigInt(a))),F[t]*F[a]));
  const p=der(v,1,0),a=der(v,0,1),W=cap(plus(sc(v,2),times(iw2,plus(times(p,p),times(a,a)))),'7.04');
  const b=cap(plus(C(1),times(iw2,plus(der(a,0,1),times(u,p)))),51);
  const ss=cap(plus(C(1),times(iw2,plus(der(p,1,0),times(u,p)))),8),m=cap(times(iw2,plus(der(a,1,0),times(u,a))),'4.3');
@@ -33,6 +35,8 @@ function field(d3,d4){
  const B=plus(sc(plus(der(g,1,0),times(c,der(g,0,1))),'.5'),sc(times(g,g),'.25'),sc(times(h,g),'.5'),times(k,lap),pot);
  const cp=A(centered?c[0][0]:12,iq[0][0]),along=y=>A(y[1][0],P(cp,y[0][1]));
  return {three:P(350,forcing[1][0]),four:P(700,forcing[2][0]),B:B[0][0],DB:along(B),H:h[0][0],DH:along(h)};}
+if(weighted){const z=field(107,652002);for(const [key,bound] of [['B','1.33e8'],['H',2700],['DH','1.6e8']])check(z[key],bound);
+ console.log(JSON.stringify({B:up(z.B),H:up(z.H),DH:up(z.DH)}));process.exit(0);}
 if(centered){const z=field(107,652002);check(z.B,'5.83e12');check(z.H,'1e6');check(z.DH,'5.2e12');console.log(JSON.stringify({B:up(z.B),H:up(z.H),DH:up(z.DH)}));process.exit(0);}
 const z=field(0,0);check(z.three,'1.761e7');
 const f=field('1.761e7',0);check(f.four,'5.94e14');const glob=field('1.761e7','5.94e14');

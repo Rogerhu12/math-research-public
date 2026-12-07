@@ -1,6 +1,7 @@
 import {I,U,Z,add,sub,mul,div,sqrt,exp,log,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 const A=(...x)=>x.map(I).reduce(add),P=(...x)=>x.map(I).reduce(mul),D=(x,y)=>div(I(x),I(y)),S=x=>sqrt(I(x)),up=x=>toFloat(I(x))[1],lo=x=>toFloat(I(x))[0];
-const d=I('1e-9'),s=S(d),sq=x=>P(x,x);
+const long=process.argv.includes('--long-shoulder');
+const d=I(long?'3e-7':'1e-9'),s=S(d),sq=x=>P(x,x);
 const dates=[0,2,3,4];function prod(x,y){
  const z=[Z,Z,Z,Z];for(let i=0;i<4;i++)for(let j=0;j<4;j++){
   const k=dates[i]+dates[j],n=k===0?0:k===2?1:k===3?2:3;
@@ -9,16 +10,32 @@ const sum=(...t)=>dates.map((_,i)=>A(...t.map(x=>x[i])));
 const sc=(t,k)=>t.map(x=>P(x,k)),iv=(f,c)=>{
  const m=D(1,c),v=P(m,m),b=A(f[1],P(s,f[2]));
  return [m,P(v,f[1]),P(v,f[2]),P(m,A(P(f[3],m),P(v,b,A(b,P(d,f[3])))))];};
-const r=[10,'1e7','2e8','1.2e14'].map(I),z=[6,50,0,2000].map(I),q=[22,36000,0,19].map(I);
+const hu=I(2700),dh=I('1.6e8'),ru=D(10,'.000015'),a0=P(6,6,10,ru),rt0=A(P(10,hu),P(s,a0));
+const atu=P(6,A(P(50,10,ru),P(6,rt0,ru),P(6,10,D(rt0,'.000015'))));
+const r=long?[I(10),P(10,hu),P(D(2,3),a0),A(D(A(P(10,dh),P(hu,rt0)),2),P(D(2,5),s,atu))]:[10,'1e7','2e8','1.2e14'].map(I),z=[6,50,0,2000].map(I),q=[22,36000,0,19].map(I);
 const a=prod(z,r).map((t,i)=>P(t,[D(2,3),D(2,5),D(1,3),D(2,7)][i]));
-const reflected=process.argv.includes('--reflected-feet'),floorA=reflected?'.24':'.40',floorR=reflected?'.08':'.13',rv=reflected?13:8;
+const reflected=process.argv.includes('--reflected-feet'),floorA=long?'.15':reflected?'.24':'.40',floorR=long?'.05':reflected?'.08':'.13',rv=reflected?13:8;
 const rz=iv(z,S(2)),ar=iv(a,floorA),rt=iv(r,floorR);
 const q2=prod(q,q),q3=prod(rz,prod(rz,rz)),q5=prod(prod(rz,rz),q3);
-const H=[I('1e6'),I('5.2e12'),Z,Z],hq=prod(H,q);
+const H=[long?hu:I('1e6'),long?dh:I('5.2e12'),Z,Z],hq=prod(H,q);
 const tterm=[Z,A(36000,hq[0]),Z,A(38,hq[1],P(s,hq[2]),P(d,hq[3]))];
-const main=prod(rt,sum(sc(prod(q2,q5),D(5,16)),sc(prod(tterm,q3),D(1,4)),[Z,Z,Z,P('5.83e12',rz[0])]));
+const main=prod(rt,sum(sc(prod(q2,q5),D(5,16)),sc(prod(tterm,q3),D(1,4)),[Z,Z,Z,P(long?'1.33e8':'5.83e12',rz[0])]));
 const pst=prod(prod(r,z),sum(sc(prod(ar,ar),D(5,36)),[Z,Z,Z,P(100,d)]));
 const remainder=A(main[3],pst[3]);
+if(long){
+ const lt=(a,b)=>{if(I(a)[1]>=I(b)[0])throw Error('extended collar '+up(a)+' versus '+lo(b));};
+ // tan(pi*.00555/.04)<.466 follows from the alternating sine/cosine bounds.
+ const x=D(P('3.14160','.00555'),'.04'),x2=P(x,x),tan=D(P(x,A(1,P('-0.1666666',x2),D(P(x2,x2),120))),A(1,P('-.5',x2),D(P(x2,x2),24),P(D(-1,720),x2,x2,x2)));
+ lt(tan,'.466');const b=D(1,P('1.3637143','1.010295')),r2=P('.466','.466'),br=sub(D(sub(b,P('2.168',r2)),sub(U,P(D(b,'2.168'),r2))),P('.045531','2.168'));
+ lt('.15',P(br,D(P(2,S(2)),3)));lt('.05',D(br,D(P('2.883','1.045531'),'.954469')));
+ lt(A('.00553',P(6,'2.168',6,d,s)),'.0055455');
+ const c1=A(D(P(21,D(5,16),22,22),P(4,S(2))),P(60,sq(D('3.142',2)),D(D(5,36),sq(floorA))));
+ const c2=D(P(21,A(36000,P(hu,22))),P(8,S(2))),c3=D(P(21,'1.33e8'),S(2)),t=S(s);
+ const mass=D(P('1.93',2,A(P(4,remainder,t),D(P(D(4,7),c1),P(d,s,t)),D(P(D(4,3),c2),P(s,t)),P(4,c3,S(S('.0008001'))))),S(S(2)));
+ const rho=I('.00362'),geom=D(P(2,'8.70'),S(P(sub(U,exp(P(-2,rho,'.636'))),sub(U,exp(P(-2,rho))))));
+ const end=P(mass,geom);lt(end,'8.522e18');
+ console.log(JSON.stringify({r:up(remainder),mass:up(mass),end:up(end),domain:lo(br)}));process.exit(0);
+}
 const e=(...x)=>exp(P(...x)),w=I('1.724'),uu=I('.40'),ww=sq(w),sh=I('.00342'),sz=sq(sh),amp='2.483e-7',zz=['3.266e-10',P(w,'8.844e-9'),P(w,'1.4e-9'),A(P(ww,'1.37955e-6'),P(uu,w,'8.844e-9')),A(P(ww,'3.42514e-7'),P(uu,w,'1.4e-9')),A(P(ww,'7.3185e-8'),P(uu,w,'8.844e-9'))],pp=[P(sz,'2.32'),P(sh,'2.32'),P(sz,'.789'),I('2.32'),P(sh,'.789'),P(sz,'3.14')],ray=['1.34e-8',P(w,'3.46e-7'),P(w,'2.15e-8'),P(ww,'.00002018'),P(ww,'.00000190'),P(ww,'.000000224')];
 for(let i=0;i<6;i++)if(A(P(zz[i],e(24,'2.57','.020')),P(amp,pp[i],e(3,'2.57','.020')),i?0:'9e-11')[1]>=P(ray[i],e(3,'2.57','.060'))[0])throw Error('ray disk');
 const qr=P('.00235','.630'),qf=P('.00235','1.385'),theta=P('.00235','1.385');
