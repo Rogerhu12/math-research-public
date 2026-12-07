@@ -170,7 +170,7 @@ jobs:
           import hashlib,json,os,subprocess,time
           from pathlib import Path
           project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
-          assert cfg['source_git_blob']=='530e80bd61a4fd533cf3e4d956da668ed67f63b0'
+          assert cfg['source_git_blob']=='59cc093aa21216abe635b88cc8e4a9ca40b6d6a3'
           for path,sha in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
               dest=project/path;dest.parent.mkdir(parents=True,exist_ok=True)
               for delay in (0,2,5,11,23):
@@ -183,7 +183,7 @@ jobs:
               if path.endswith('.py'):compile(data,path,'exec')
               dest.write_bytes(data)
           PY
-      - name: Restore the complete original mesh and the actual saved physical endpoint fields
+      - name: Restore only the already completed analytic mesh and saved physical field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -210,25 +210,7 @@ jobs:
                   z.extractall(root)
               print('RESTORED_ORIGINAL_ACTUAL_FIELD_OR_POSE',json.dumps(dict(**item,verified_sha256=digest)),flush=True)
           PY
-      - name: Compile only the retained original sharp query evaluator
-        run: |
-          if [ ! -f /usr/include/eigen3/Eigen/Dense ]; then
-            sudo apt-get update -qq
-            sudo apt-get install -y --no-install-recommends libeigen3-dev
-          fi
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          p=Path(os.environ['PROJECT'])/'scripts/original_unequal_envelope.cpp'
-          s=p.read_text()
-          s='\n'.join(line for line in s.splitlines() if not line.startswith('#include <CGAL/') and not line.startswith('using Kernel ='))
-          marker='    std::vector<Kernel::Weighted_point_3> wp;'
-          assert s.count(marker)==1
-          s=s[:s.index(marker)]+'    throw std::runtime_error("Only the retained query mode is used");\n}\n'
-          Path('retained-sharp-evaluator.cpp').write_text(s)
-          PY
-          g++ -O3 -std=c++17 -I/usr/include/eigen3 retained-sharp-evaluator.cpp -o retained-sharp-evaluator
-      - name: Uniformize the actual entire endpoint spheres and measure their independent material registration
+      - name: Resume only the unfinished spherical coordinates and independent material registration
         run: |
           python - <<'PY'
           import hashlib,json,os,runpy,sys,time,traceback
