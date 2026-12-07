@@ -4,8 +4,8 @@
 
 ## 同步、规则、验收
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 23:19:17 UTC / 4b93229acf4f1267512b7cec0ccc9fd602089a17**。
-私库最近实际终端 pull 为 **2026-12-07 23:19:17 UTC / 44454c85d6fa5396b1c612432442d4154812bf60**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 23:39:10 UTC / 5541a041cdb0075cf988ecd7cea11be14a753050**。
+私库最近实际终端 pull 为 **2026-12-07 23:39:09 UTC / fc9b83f9ac93f036bd0294c55a021e01f9ed286b**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；22:37及新推前双README同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **47936223960/J147037450060** 每20min真双partial pull；触 **646cdcabf7cce9b4df7e2d6fb66ea26301bd401c**，host24e8f03d/82b2e812，源8ae463c0/2470ecfe。新真bootstrap及退旧47887360052均成功；320min约12-08 04:00 UTC结束，**03:30前续，新双pull成功才退旧**。
 无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App45末40322:11:28，唯一22:24仍拒、22:37:19恢复；再403全员停App≥12min后根唯一探，native/数学继续。H<10KB/open<30KB；log每批≤5行。global专责全局。
