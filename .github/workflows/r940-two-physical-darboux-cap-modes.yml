@@ -46,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_develop_two_independent_even_Dirichlet_modes_of_the_joined_round_material_caps_in_true_spatial_coordinates.py)" = "be6b98a1bb3bb78afa2ac7c07759329a5a7a7690"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_develop_two_independent_even_Dirichlet_modes_of_the_joined_round_material_caps_in_true_spatial_coordinates.py)" = "3592388a7b8aeddf0ac2ac92ea270252da69b140"
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_released_spindle_cap_physical_six_jets_and_its_two_parameter_jacobian.py)" = "89466d5dc8ea03274e9964cd2e014cf0484a2ace"
           python topics/visible-flex-new-mechanism/scripts/r940_develop_two_independent_even_Dirichlet_modes_of_the_joined_round_material_caps_in_true_spatial_coordinates.py topics/visible-flex-new-mechanism/computations/20261207-physical-Dirichlet-modes-on-the-complete-stereographic-spindle-disks.json out data | tee out/physical-cap-development.txt
           test -s out/true-free-positive-cap-Darboux-Dirichlet-and-world-development.json
