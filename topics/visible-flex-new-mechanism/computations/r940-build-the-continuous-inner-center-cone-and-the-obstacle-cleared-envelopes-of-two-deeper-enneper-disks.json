@@ -1,0 +1,15 @@
+{
+  "source_blob": "d656eae5f417d9d17c4b4d11cf00ff385b4886c0",
+  "upper_core_radius": 0.45,
+  "hard_center_radius": 0.5,
+  "lower_disk_radius": 0.12,
+  "grid_spacing": [
+    0.17,
+    0.115
+  ],
+  "physical_poses": [
+    "coaxial",
+    "slightly tilted"
+  ],
+  "description": "All chords between the full inward-centered upper donor p≤.45 and the full lower inward-centered disk. Direct hard hull fill under an independently bounded exterior-center clearance. Continuous geometry and finite skin center inputs are separately retained."
+}
