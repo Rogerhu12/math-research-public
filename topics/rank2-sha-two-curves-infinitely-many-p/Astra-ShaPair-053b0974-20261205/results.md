@@ -65,3 +65,7 @@
 ### R191：两原marked residue在同一整Fourier矩阵上的精确相对gcd
 
 [完整证明](results/R191-the-exact-global-divided-congruence-ideal-for-the-two-original-marked-residues.md)。一个primitive源、每r一个二坐标列，固定ξ消测试共同零；共同非monic CRT mask在任意target p>3√s+7、p≡1mod4、(p/137)=1消SS至k_p=floor(4s/(p−1))位，所有其余p≤4s+1取1。全∞行最大子式ideal除同一pure physical/comparison饱和，恰为∏target∏𝔭|p 𝔭^{min(k_p,vM′137,vM′219)}，无需χ73(p)或full-old条件。Katz整权作用给一般净上界3slog s+O(s)，真实prime-power shell与truncated log付唯一cyclic方向，双ratio粘合及fixed J排所有非target。无residue版指数恰k_p，原双bad只是占满同一个cycle；未给统一有限行截止，尚须独立证明两ideal商的素因子并集无限。
+
+### R175 全球边界补篇：两个原标记周期的真实三重积
+
+[完整证明](results/R175-supplement-the-two-original-marked-periods-on-a-triple-product-boundary.md)。在同一split torus保两原CM嵌入、所有旧local operators及实际微分归一；Cai–Fan–Jiang Prop2.8/Th3.2给finite Shimizu preimage的全球Ichino和，精确等于b0⁻²d0(4δ)^m P137^(m)P219^(m)，两个Haar体积已付。ordinary trivial-Teich支上原bounded product是b0⁻²Ωp²d0(1+T)^ℓp(4δ)M137M219；其T²仍需两原M′的非零。m=8非零校准、arch因子2/(m+1)及dominant adjoint line-one非零均已证明；未由finite classical preimages推出一个analytic family，未由其他权分支非零替代原中心系数。

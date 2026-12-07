@@ -56,7 +56,7 @@ R189已对原E137/E219固定非挠MW点给正密split ray上的双place log深�
 
 ## 8. 实际四CM三重积的全局比较
 
-新审计已把两原曲线嵌入同一四constituents并付2处共同非零局部测试，但generic compact类在另一E1方向；在(W₂)处MC长度正是e137+e219，容许两者各4。欲使用三重积须给真实两marked toric periods的同一全局等式及其中心阶数；同表示、局部非零或非零高权校准不足以替代这一步。
+新审计已把两原曲线嵌入同一四constituents并付2处共同非零局部测试，但generic compact类在另一E1方向；在(W₂)处MC长度正是e137+e219，容许两者各4。R175全球边界补篇现已给真实两marked toric periods的同一全局seesaw：保两Haar体积的finite Shimizu preimage产生有限Ichino和，普通原支精确为固定解析单位乘M137M219。剩下单一analytic Shimizu preimage/ordinary projector归一，以及原T²系数非零；非零m=8通常在另一Teich分支，不能付此中心阶数。固定2473 twist使四reference central values非零且原2/3/73/137局部型不变，其uniform比较正在继续。
 
 固定R112广义Jacobian的Frobenius lift深度现精确为v_p log_E(T)，可用R189界定；要从这个真实几何目标得到原结论，仍须证明原两marked首导同时零迫使提升超过此深，或R116的非零central response。现有原theta/one-motive对照尚不含这个命题。
 

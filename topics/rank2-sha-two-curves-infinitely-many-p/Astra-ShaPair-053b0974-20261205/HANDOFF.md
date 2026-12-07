@@ -14,7 +14,7 @@ root亲读Schaeffer Math.Z.281 Th1.1、Carayol RIMS884、Wiersema§3.2/Th6.2、C
 
 [四CM审计](notes/castella-four-cm-constituents-at-the-two-original-central-zeros.md)已推b0c1466232b511899d1cdaf6c3810b7fc860b903、#7480224649。Castella作者2026-02-13版ThA/B/C、4.1.3/4.3及Hsieh§6.5已root读；四因子E30003/E1/E137/E219的两个rank2中心零仍在，double regular上的big compact类只在E1方向，双e=4兼容MC。2处bare companions零，改同一V₂h已直接算出两原g测试共用非零local factor；未由此付原global首导。root独立重算Tunnell整数。Calonge Fabregat2611.09192仍v1且前件保留；nasqret CM theta-jets的域及存在某射流量词不符Q(i)这两指定首导，未采用其未回放Lean。
 
-新读Cai–Fan–Jiang2310.02801/2025刊本，真实toric×toric全球seesaw正在匹配两原legs及普通参数；高权校准不是原T²首项。Kadlec Hexagon2611.01190v2仅作复周期插值文献线索，其核心满射仍prose，未作本题输入。
+Cai–Fan–Jiang2310.02801/2025刊本Prop2.8/Th3.2已root亲读，R175全球边界补篇已完成两原legs的真实toric×toric seesaw及精确ordinary参数；高权校准不是原T²首项。Kadlec Hexagon2611.01190v2仅作复周期插值文献线索，其核心满射仍prose，未作本题输入。
 
 c68df43e/d62144c4/8cdcc6c2/e612f9db、7c219f3a、f4d98c13/540b7ae3归先见旧H。另亲读b3a27e91 R1 bd7e541d62e3b513f21a2dac44435a419c999abb/proof fa56012a624e002bf7146a42432d9f48afb9c7f7（单Hasse除子b≪k²logk/logp），及6fa21c90 R1 22872aaa0431dfce35809be310ddb730d30bb46d/proof467537d35c16c5f7af4cde4c943665fc501a3459（实际共同CRT C的Σb_p logp≪(d+1)(d+1+logH)）。已#7479362913/#7480153207确认，不重做。
 
@@ -33,6 +33,8 @@ I_s=∏target∏𝔭|p 𝔭^{min(k_p,v𝔭M′137,v𝔭M′219)}。
 **局部原分量与深度（R183–190）：** R184真E_{p−1} mask在X0(4)首位B=1；R185/186完整原Hecke分量为有限Σs_jV_p^jD，full-old两标共读同Σs_jbarπ⁻j，wild/Fourier投影成本未付。R190全部实际ker T3维数O_N(p/logp)，含wild，非generalized；列数同阶，无自动saving。R187三固定Gaussian/real probe深统一C，原affine损失仍a−C。R188 Ω(p)局部SS星可检测两列，而全signed Hecke和恒零。R189自足Ga×E插值给固定原非挠点双place log高深尾O(√((1+logS)/S))，实际Kummer余格长2(t_p−1)，没有界derived Robert scalar。
 
 **固定几何及复合角：** notes中R112 J的extension class2T在O/p^h唯一Frobenius lift恰h≤v_p log_E(T)，阻碍[2barπ(1−π)]T；R189界此深，但双bad→更深lift/R116 central response仍未证。R182 fixed Lang全deck仅同一scalar；R99共享p/惰性补篇给cofinite双bad的完整32Xα∈I⁴，以及原J的有理平方矩valuation=min(a,2vJ137,2vJ219)，不相消仍无非零供应。
+
+**R175全球边界周期补篇：** [完整证明](results/R175-supplement-the-two-original-marked-periods-on-a-triple-product-boundary.md)保原两CM标记、所有2/3/73/137测试及probability Haar，CFJ Shimizu有限preimage给与两原P^(m)乘积相等的有限全球Ichino和，weights(m+1,1,m+2)。原ordinary支上I_p=b0⁻²Ωp²d0(1+T)^ℓp(4δ)M137M219，T²系数是同固定单位乘两M′；m=8两值27780426240/45328066560均非零但通常不在该Teich分支。arch因子2/(m+1)、dominant adjoint在m=0非零；尚未付单一analytic Shimizu preimage及指定T²非零。固定2473参考保持旧局部数据且四central Tunnell值非零，uniform归一仍在继续。
 
 ## 正在继续的实质缺口
 
@@ -53,4 +55,4 @@ native11:08 fresh公库克隆后两次推送成功，随后/tmp检出消失；�
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 11:18:43 UTC (GitHub Actions run47808601664)
 - private_pull_observed_utc: 2026-12-07 11:21:06 UTC (GitHub Actions run47808601664)
-- public_api_read_commit: 47ced0f455667d3db2d7fc460b8f00802f5b32d5
+- public_api_read_commit: 52c30ebe1abac0f8d0d4559af95fd3a4123a37ec
