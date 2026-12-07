@@ -1,0 +1,123 @@
+name: Entire fixed metric reverse cap return
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/visible-larger-6b811939-fixed-reverse.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fixed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {j: 17, n: 512, nr: 25, steps: 800, wq: 1024, ws: 1800, wr: 31, cs: 500}
+          - {j: 21, n: 1024, nr: 31, steps: 1600, wq: 2048, ws: 2600, wr: 37, cs: 700}
+          - {j: 25, n: 2048, nr: 35, steps: 2400, wq: 2048, ws: 3600, wr: 41, cs: 900}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/reverse_6b811939/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Frozen inputs and actual rule synchronization
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/fixed-reverse/source"
+          git fetch --no-tags --filter=blob:none --depth=1 origin 7912b5122d8de074821d049f553b447e5eeac5bc
+          printf '%s\n' 7912b5122d8de074821d049f553b447e5eeac5bc > "$RUNNER_TEMP/fixed-reverse/last-read.txt"
+          cat > "$RUNNER_TEMP/fixed-reverse/pull-rules.sh" <<'SH'
+          check_rules() {
+            local previous rc now
+            previous=$(cat "$RUNNER_TEMP/fixed-reverse/last-read.txt")
+            set +e
+            git -c merge.stat=false pull --rebase origin main
+            rc=$?
+            set -e
+            git diff "$previous" HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/fixed-reverse/rules.diff"
+            now=$(git rev-parse HEAD)
+            printf '%s\n' "$now" | tee "$RUNNER_TEMP/fixed-reverse/last-read.txt"
+            printf '%s %s %s\n' "$(date -u +%FT%TZ)" "$now" "$rc" >> "$RUNNER_TEMP/fixed-reverse/actual-reads.txt"
+            test "$rc" = 0 && test ! -s "$RUNNER_TEMP/fixed-reverse/rules.diff"
+          }
+          SH
+          source "$RUNNER_TEMP/fixed-reverse/pull-rules.sh"
+          check_rules
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, os, shutil
+          root=Path("topics/visible-flex-larger-amplitude/computations/reverse_6b811939")
+          dest=Path(os.environ["RUNNER_TEMP"])/"fixed-reverse/source"
+          identities={
+           "r389_receiver_core.js":(2742,"d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523"),
+           "r389_receiver_cold.js":(1923,"79c99a08ac6851be6ad3e7fe369c0b19a26db990ab5537306483f8630f756dee"),
+           "r389_inner_m_disk.js":(7613,"106ef8eaf9167d4173ec3ae31c107cdc6590d9c27ccf071db5f218411eae7842"),
+           "r389_free_waist_metric.js":(10099,"d4aa33e42b44d6c0c5100a923a4c0a3a05c6eedf73569b8d72cdb98d6559cdad"),
+           "r389_reverse_hooks.js":(1880,"29bf895b1e1d45fa63af3422acc30028e473761a5ab4317b6e6ab66f053eed6c"),
+           "r389_fixed_metric_inverse.js":(8930,"92d7469b69a9e8169982182b1c979aa70ebe170fb4d7acb6afc8edaae2868e24")}
+          for name,(n,h) in identities.items():
+              b=(root/name).read_bytes()
+              assert len(b)==n and hashlib.sha256(b).hexdigest()==h,name
+              shutil.copyfile(root/name,dest/name)
+              print(name,n,h)
+          PY
+      - name: Complete frozen metric solve and finer Cartesian world
+        shell: bash
+        env:
+          F_J: ${{ matrix.j }}
+          F_N: ${{ matrix.n }}
+          F_NR: ${{ matrix.nr }}
+          F_STEPS: ${{ matrix.steps }}
+          F_WQ: ${{ matrix.wq }}
+          F_WS: ${{ matrix.ws }}
+          F_WR: ${{ matrix.wr }}
+          F_CS: ${{ matrix.cs }}
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/fixed-reverse/pull-rules.sh"
+          node "$RUNNER_TEMP/fixed-reverse/source/r389_fixed_metric_inverse.js" --j "$F_J" --n "$F_N" --nr "$F_NR" --steps "$F_STEPS" --its 8 --out "$RUNNER_TEMP/fixed-reverse/final.json" --world --worldQ "$F_WQ" --worldSteps "$F_WS" --worldNr "$F_WR" --capSteps "$F_CS" > "$RUNNER_TEMP/fixed-reverse/complete.jsonl" 2>&1 &
+          solver=$!
+          tail --pid="$solver" -n +1 -f "$RUNNER_TEMP/fixed-reverse/complete.jsonl" &
+          streamer=$!
+          (
+            while kill -0 "$solver" 2>/dev/null; do
+              sleep 2700
+              kill -0 "$solver" 2>/dev/null || break
+              if ! check_rules; then
+                printf '%s\n' 'Rule synchronization changed or failed; solver interrupted for current-rule handling.'
+                kill -TERM "$solver"
+                break
+              fi
+            done
+          ) &
+          watcher=$!
+          trap 'kill "$watcher" "$streamer" 2>/dev/null || true' EXIT
+          set +e
+          wait "$solver"
+          status=$?
+          set -e
+          printf '%s\n' "$status" > "$RUNNER_TEMP/fixed-reverse/solver-exit.txt"
+          kill "$watcher" 2>/dev/null || true
+          wait "$streamer" || true
+          sha256sum "$RUNNER_TEMP/fixed-reverse/source"/*.js "$RUNNER_TEMP/fixed-reverse/"*.json* > "$RUNNER_TEMP/fixed-reverse/identities.sha256"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: entire-fixed-metric-reverse-${{ matrix.j }}
+          path: ${{ runner.temp }}/fixed-reverse/
+          if-no-files-found: error
