@@ -162,4 +162,6 @@ record.update(V=V,F=F,world_six_global_rows=full,world_normal=normal,upper_wall_
               whole_positive_intrinsic_geodesic_radius=2*R*np.arctan(center/(2*R)),spindle_R=R,spindle_a=a,
               strong_length_correction_amplitude=amp,original_axis_length_shifts=delta,negative_full_width=Wc,
               gc_refinement_max=checks.max(axis=0),new_whole_geometry=json.dumps(body))
+record['horizontal_core_curvature']=env['g']['profile'](s)[3]
+record['horizontal_core_curvature_s']=env['g']['profile'](s)[4]
 np.savez_compressed(out/'complete-two-negative-shoulders-and-two-anisotropic-positive-caps.npz',**record)
