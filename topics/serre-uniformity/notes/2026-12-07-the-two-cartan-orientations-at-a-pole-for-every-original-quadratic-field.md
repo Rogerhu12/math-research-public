@@ -61,10 +61,7 @@ For $F\le p^{3/4-\delta}$ the two bounds contradict each other for all sufficien
 
 For the bare cubic character above and every fixed $\delta>0$, there is a second implication
 $$
- \begin{split}
- f\le p^{\beta-\delta}&\quad\Longrightarrow\quad J\in\mathbf Z,\\
- \beta&=\begin{cases}2/3,&p\equiv1,5,7\pmod {12},\\5/8,&p\equiv11\pmod {12}.\end{cases}              \tag{4}
- \end{split}
+ f\le p^{2/3-\delta}\quad\Longrightarrow\quad J\in\mathbf Z.          \tag{4}
 $$
 This uses only even principal types on the rational normalizer quotient. It holds uniformly in the original $K$ and does not bound $D$, $f'$ or the denominator. It includes primes outside the existing density-one exact-order window of R2057 Part III.
 
@@ -81,40 +78,40 @@ $$
 $$
 This holds even for $\alpha=1$. Put $e=\eta(-1)$, $X(t)=\psi(P(t))$, $H_e(t)=X(t)+eX(t)^{-1}$. Since $P(-t)=-P(t)$, the number $s$ of nonzero coefficients on the left at **even** $\alpha$ is the full size of the multiplicative Fourier support of $H_e$ by (5). A Mellin coefficient throughout this section is $\sum_t\mu(t)h(t)$. Denote this support by $S$, and by $S_{\le k}$ the union of all products of up to $k$ elements of $S$, including the identity. Its cardinality is $O_k((1+s)^k)$. Dilation of the argument does not change Fourier support.
 
-Use the integer polynomials $D_0(Z,e)=2$, $D_1(Z,e)=Z$, $D_{n+1}=ZD_n-eD_{n-1}$. Thus $D_n(H_e(t),e)=X(t)^n+e^nX(t)^{-n}$. Choose distinct positive integers $m,n$ with $mn(m^2+n^2)$ invertible modulo $p$, and let $L=(m^2+n^2)/(2m^2)$. Form the difference of
-$$
- D_m(H_e(t),e)D_n(H_e(nt/m),e)
- \quad\hbox{and}\quad
- D_m(H_e(Lt),e)D_n(H_e(mLt/n),e).
-$$
-The two sums of phases $mP(t)+nP(nt/m)$ and $mP(Lt)+nP(mLt/n)$ coincide. The differences of phases are $a t$ and $b/t$, where
-$$
- a=C(m^2-n^2)/m,\qquad b=2mB(m^2-n^2)/(m^2+n^2).
-$$
-Therefore the displayed difference equals $e^n(T_h(at)-T_h(b/t))$ for $h=e^{m+n}$ and $T_h(x)=\psi(x)+h\psi(-x)$. It has support in $S_{\le m+n}$. Taking the Mellin coefficient for $\mu(-1)=h$ gives
-$$
- \mu\notin S_{\le m+n}\quad\Longrightarrow\quad
- R(\mu)=\mu(k_{mn}),\qquad
- k_{mn}=ab=2CB\,\frac{(m^2-n^2)^2}{m^2+n^2}.                      \tag{6}
-$$
-Indeed the two coefficients are $2\mu(a)^{-1}G(\mu)$ and $2\mu(b)G(\mu^{-1})$. In particular $k_{12}=18CB/5$ and $k_{13}=64CB/5$.
+The following finite-rank argument works for either sign. An essential feature is that it uses the reduction field of the original geometric cusp.
 
-For a character $\omega$ of order $d_0$ the Davenport–Hasse product formula applied to $\mu$ and $\mu^{-1}$ and then divided gives
+**Difference of the additive and inverse-additive kernels.** For arbitrary $a,b\in\mathbf F_p^\times$ and $h=\pm1$ write $T_h(z)=\psi(z)+h\psi(-z)$, and put
 $$
- \prod_{j=0}^{d_0-1}R(\mu\omega^j)
-       =\mu(d_0)^{-2d_0}R(\mu^{d_0}).                               \tag{7}
+                D(t)=T_h(at)-T_h(b/t),\quad t\in\mathbf F_p^\times.
 $$
-This is an identity of cyclotomic algebraic numbers with only Gauss sums in denominators; it reduces in our given residue field with the prescribed roots. In the quadratic case one can also see it directly: $J(\mu,\mu)=\mu(4)^{-1}J(\mu,\eta)$ by counting preimages of $4x(1-x)$. Substitute the Gauss expressions for both Jacobi sums (the finitely many trivial products can be discarded). For $d_0=2,3$ together, the stated form of the product formula with $G(1)=-1$ is in [Fuselier–Long–Ramakrishna–Swisher–Tu, Theorem 2.7, p. 14](https://par.nsf.gov/servlets/purl/10533162#page=14).
+Then its multiplicative Fourier support has cardinality $\gg p$ with an absolute constant, for all sufficiently large $p$ and every residue characteristic $q>p+1$.
 
-If $p\equiv1\pmod4$, take even $\mu$ and $d_0=2$, $\omega=\eta$. The three characters $\mu,\mu\eta,\mu^2$ are even. If all three avoid $S_{\le3}$, (6) with $(1,2)$ and (7) imply $\eta(k_{12})\mu(16)=1$. A positive absolute fraction of even characters fail this condition: the evaluation at $16$ on the even-character group has order $\operatorname{ord}_{p}(16\bmod\{\pm1\})>1$ for $p>37$. The two translations of the character group are bijective, and squaring has kernel of size two. Hence $|S_{\le3}|\gg p$ and $s\gg p^{1/3}$.
+Here are the details. Work over $k=\overline{\mathbf F}_q$ on $V=k^{\mathbf P^1(\mathbf F_p)}$, with the permutation convention $\delta_x\mapsto\delta_{\gamma x}$. Extend the additive Fourier operator $\Phi\delta_y=\sum_{x\in\mathbf F_p}\psi(axy)\delta_x$ for $y\in\mathbf F_p$ by $\Phi\delta_\infty=\delta_\infty$. This is invertible since $q\ne p$. Let $J_z$ be inversion $x\mapsto z/x$ on the projective line, and $T_c'$ the translation $x\mapsto x+c$. Set $d_1=b/a$ and $S_c=T_c'+T_{-c}'$. On the finite coordinates $\Phi S_c\Phi^{-1}=C_c$ is diagonal with entries $\psi(acx)+\psi(-acx)$; it is $2$ at infinity. The reflection $x\mapsto-x$ commutes with $\Phi,J_z,S_c,C_c$. Restrict all subsequent operators to its $h$-eigenspace.
 
-If $p\equiv3\pmod4$, take odd $\mu$. The character $\mu$ has the parity $e$ selected by $(1,2)$, while $\mu\eta,\mu^2$ are even, the parity selected by $(1,3)$. If all three avoid $S_{\le4}$, (6) and (7) imply
+Put $r=\operatorname{rank}(\Phi-J_1\Phi J_{d_1})$ on this eigenspace. On nonzero finite coordinates, in columns $\delta_y+h\delta_{-y}$, the matrix entries at $x$ are $D(xy)$. The full product matrix $D(xy)$ on $\mathbf F_p^\times$ has rank equal to the multiplicative Fourier support of $D$ by cyclic diagonalization after inverting its column indices. Retaining one representative per pair can only decrease rank. The deleted row and column coordinates over $0,\infty$ add at most four, so $r\le|\operatorname{supp}\widehat D|+4$.
+
+For invertible $A,B$ and any endomorphism $S$, the difference $A^{-1}SA-B^{-1}SB$ has rank at most $2\,\operatorname{rank}(A-B)$. Apply this with $A=\Phi$, $B=J_1\Phi J_{d_1}$ and $S=J_1 C_1J_1$. It follows that $J_{d_1}S_1J_{d_1}$ differs from $\Phi^{-1}J_1 C_1 J_1\Phi$ by rank at most $2r$. The latter operator commutes with $S_{3d_1}$ since $J_1C_1J_1$ and $C_{3d_1}$ are diagonal. The additive commutator therefore satisfies
 $$
-               \eta(k_{13})\,\mu(16 k_{12}/k_{13})
-                    =\eta(k_{13})\,\mu(9/2)=1 .
+                 \operatorname{rank}
+ [\,J_{d_1}S_1J_{d_1}, S_{3d_1}\,]\le4r.                           \tag{6}
 $$
-Again $9/2\not\equiv\pm1\pmod p$ for $p>37$, so a positive absolute fraction of this coset of characters fail the condition. Thus $|S_{\le4}|\gg p$ and $s\gg p^{1/4}$.
 
-For $p\equiv7\pmod {12}$ strengthen this last bound using $d_0=3$ and either primitive cubic $\omega$. All $\mu,\mu\omega,\mu\omega^2,\mu^3$ are odd. If they all avoid $S_{\le3}$, applying (6) with $(1,2)$ to all four makes (7) imply $\mu(3^6)=1$. On the even-character subgroup evaluation at $3^6$ is nontrivial unless $3^6=\pm1\bmod p$; the finitely many exceptions can be absorbed in the absolute threshold. The same positive-fraction and bounded-preimage argument proves $s\gg p^{1/3}$ here as well.
+Its eight terms are signed projective permutations. For $v=\pm1/d_1$, $u=\pm3d_1$ their matrices are
+$$
+  \begin{pmatrix}1&u\\v&1+uv\end{pmatrix},
+       \qquad \begin{pmatrix}1+uv&u\\v&1\end{pmatrix}.
+$$
+They remain distinct after identifying a map with its postcomposition by $x\mapsto-x$. Indeed in any claimed equality the two off-diagonal entries force the projective scaling to be $\pm1$. In a cross-family equality the upper left corner then forces $1+uv=\pm1$, impossible since $uv=\pm3$. Within either family, comparison of the two off-diagonal entries and the fixed corner gives either the identical signs and no reflection, or a remaining corner giving $1=-1$. Hence outside $O(1)$ projective points $x$ the eight images of $x$ are distinct modulo sign: each of the at most twice $\binom82$ pair equations of different fractional linear maps has at most two solutions. Discard also the boundedly many preimages of $0,\infty$. On $\delta_x+h\delta_{-x}$ the eight resulting entries at the unsigned pairs are distinct and nonzero because the eight-map sum commutes with the reflection. Thus $\gg p$ columns are nonzero in each parity block. Each row has at most eight nonzero entries: each of the eight permutations has at most two signed preimages of a pair, and the global reflection pairs the sixteen preimages. Equivalently the transpose also has at most eight entries per column by the same permutation argument. A basis of the row space must have support meeting every nonzero column, so its size is $\gg p$. By (6), $r\gg p$, proving the support bound.
 
-At any pole in (4), (2) with $\chi_+=\theta$ alone gives $s\ll p^{o(1)}(1+f^2/p)$. Comparing with the lower bounds in the three cases proves (4). Therefore every original point also satisfies the alternative $f>p^{\beta-\delta}$ or $J$ integral and $D^{3/4}f\ge p^{1-o(1)}$. The one-parity argument uses the unweighted square-root fiber of the genuine bare marking.
+**Apply the kernel to a single physical parity.** The two products
+$$
+ H_e(t)\big(H_e(2t)^2-2e\big),\qquad
+ H_e(5t/2)\big(H_e(5t/4)^2-2e\big)
+$$
+have the same sum of phases because
+$$
+ P(t)+2P(2t)=P(5t/2)+2P(5t/4)=5Ct+2B/t .
+$$
+Their phase differences are $-3Ct$ and $-6B/(5t)$, respectively. Subtracting cancels the common phases and gives precisely $T_e(-3Ct)-T_e(-6B/(5t))$. This function has $\gg p$ Mellin frequencies by the previous argument, while the two products together have support contained in $S_{\le3}$. Thus $s\gg p^{1/3}$. The same proof works for the opposite physical parity if $e$ is changed accordingly.
+
+At an original pole in (4), the bad-character bound (2) for $\chi_+=\theta$ alone gives $s\ll p^{o(1)}(1+f^2/p)$, contradicting $s\gg p^{1/3}$. All the good even systems descend already to the rational normalizer curve. Thus (4) and the alternative $f>p^{2/3-\delta}$ or $J$ integral and $D^{3/4}f\ge p^{1-o(1)}$ are valid independently of the Cartan discriminant and the denominator. This separate-parity argument uses the unweighted square-root fiber of the actual bare marking.
