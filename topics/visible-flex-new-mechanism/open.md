@@ -36,13 +36,13 @@
 
 [换初脊和物理偏移后的整环面](results/R940-a-complete-visible-thick-torus-preserves-one-material-area-form-and-both-opposite-marks-throughout-its-motion.md)在全时间逐点精确保面积形式，初径<9.903370、全时reach≥.994、同末δmat>3.08425438、δE>.12753667。[新积分材料图](results/R940-integrating-spine-curvature-before-area-transport-removes-the-large-transition-shear-and-fixes-both-marks-on-the-whole-torus.md)给出九时全空间二阶迹及两固定标，面积实误≤3.068e−9，六迹跨阶≤6.84e−9。九时逐点任SPD共同张量的最优相对误仍达到.89270626。[全等平面经线刚性](results/R940-a-common-geodesic-meridian-metric-locks-a-torus-swept-by-congruent-material-ovals-in-arbitrarily-oriented-planes.md)允许经线所在平面任意倾斜，说明精确g支须放开经线形或平面性。[两真终径支撑的九步整体形与共同张量联解](results/R940-a-diameter-support-correction-allows-nine-whole-torus-metric-and-shape-steps-but-the-independent-time-and-material-layout-worsens.md)在训练布局降低谱峰，33个独立时相的对数谱峰从1.50824升至1.59516，主曲率达1.51736、法球越界。[水平圆的精确有限位移恒等式](results/R940-a-finite-displacement-identity-on-a-horizontal-circle-tests-nonzero-secants-without-a-second-time-derivative-or-a-finite-angular-cutoff.md)进一步排除R1367已验证的整环面Sturm首弯作为固定g的C²归一割线极限，无需二次时间可微或有限角谱。单纯调谐旋转初面的两支根已停。新实物线对滚动环面的[两归一调和周期](results/R940-two-normalized-periods-reduce-the-marked-metric-on-the-symmetric-rolling-torus-to-one-physical-modulus-and-one-scalar-density.md)直接调整物理径移，再做总面积配平，全共同g只余同一平坦环面上的密度与真实平移；47891573009正核三个空间布局。几何证明适用于已证等面积母族。全表面全时固定g的1 ppm与继续精化仍欠。
 
-## D cap：同一厚闭球上的正曲率盘、深鞍片和完整补环
+## D cap　固定球帽、移动鞍片与有限弯曲的材料边界
 
-[深鞍片和正曲率盘的完整球面](results/R940-a-deep-initial-saddle-and-a-positive-disk-on-one-thick-sphere-pass-every-hard-material-pair-distance-at-every-time.md)取固定滚动半径 $.465$ 和骨架球半径 $1.85$。两张硬片各自保持同一度量；相对光顺可保 reach $>.464$、初径 $<4.631$。五对材料标给全刚体商位移 $>1.4720$，末段与初态不全等。初闭面上**任意两硬材料点**的最短距离均不小于各时刻的对应空间弦。证书包含同片、跨片以及任意经过软区的路径。
+[固定球帽与深鞍片](results/R940-a-fixed-spherical-cap-and-one-moving-saddle-on-a-thick-sphere-pass-the-full-hard-material-test-through-two-separating-latitudes.md)给出一族完整闭球。相对光顺后全时 reach $>.464$，初径 $<4.631$；同一末态四个标记的全刚体商位移 $>1.43$，两态不全等。初闭球上任意两硬材料点之间的内距均不小于各时刻的相应空间弦。
 
-两条材料边之间的真实补环由上展面、上圆角、固定半径球面带、下圆角、下平移鞍面五部分构成。[完整补环的边界通量与面积诊断](results/R940-the-whole-registered-complement-of-the-deep-saddle-sphere-has-measurable-boundary-response-and-density-defects.md)在三个独立网格和四个质量参数上计算两条已注册边的反应。最细网初末调和容量为 $2.85276$ 与 $3.43002$；加入全环形导后的实际二十步仍有广义能量比 $.59667$ 至 $1.68400$。现已用七张实际坐标图重新还原五个物理部分的全位置、一阶和二阶导数；后续须同时改变补环形状并控制完整共同度量和光顺接缝。 [七图复现源码](scripts/r940_develop_all_seven_actual_two_jet_charts_of_the_whole_mixed_curvature_annulus_between_the_analytic_disk_and_translation_saddle.py)
+[新的有限曲面扇区](results/R940-a-parabolic-sector-moves-the-receiving-boundary-of-the-whole-spherical-cap-through-a-finite-angle-with-the-hard-metric-fixed.md)在上帽外增加完整静圆领和真实运动的圆柱扇区，保留整个上盘的同一内禀度量。末端真实法线转过 $.0614304$ 弧度。运行 47891706924 的 220205 个有向盒给出全时几何分离，原 393216 个混合距离格保有 $>.0235$ 余量，新增 92160 个目标格保有 $>.181883$。五份全闭物形含真实边界二阶迹。初末三角网面积为 $66.5878$ 和 $54.8996$；补环还须改变物形以实现同一完整材料度量。
 
-此前双模 Gauss 静态分支在达到宏幅前遇焦门，其计算及原双盘接收器已归档。 [生成函数与实际分支](results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md)
+此前的[深鞍片和正盘](results/R940-a-deep-initial-saddle-and-a-positive-disk-on-one-thick-sphere-pass-every-hard-material-pair-distance-at-every-time.md)也有完整硬距离证。[五片补环的物理边界响应](results/R940-the-whole-registered-complement-of-the-deep-saddle-sphere-has-measurable-boundary-response-and-density-defects.md)已测出该初态配准的密度与容量差。[同一度量的三块续接](results/R940-three-entire-exactly-isometric-pieces-of-the-outer-mixed-annulus-are-incompatible-with-the-remaining-two-roundings.md)在剩余两个圆角遭遇一条过短的真实初路径。不同圆帽、不同时间律的几何和距离证书仍分别计价。
 
 ## 共同完成门
 
