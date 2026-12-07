@@ -1,0 +1,14 @@
+{
+  "name": "read-measured-a30-M13-well-and-check-completed-publication-references",
+  "script": "receive_a30_K81_M13_measured_minimum_and_signed_material_fields_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/receive_a30_K81_M13_measured_minimum_and_signed_material_fields_4f20805d.json",
+    "--request-sha",
+    "43175cbaa70f1dacf8e34bfb39fda3f033e66c7f857141f3ba7d5f081bc7c38d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

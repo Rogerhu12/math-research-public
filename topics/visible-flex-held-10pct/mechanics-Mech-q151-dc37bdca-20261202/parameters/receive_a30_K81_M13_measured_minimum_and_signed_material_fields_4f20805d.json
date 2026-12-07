@@ -1,0 +1,20 @@
+{
+  "archive": {
+    "run_id": 47734544951,
+    "job_id": 146351454364,
+    "source_commit": "3d5efccce09f1443e35892e8df9fc30f3b39053d",
+    "archive_id": 16023527081,
+    "archive_bytes": 7188,
+    "archive_sha256": "55ffa13f8861a19df5af8222a7dffdb3d0c2274c0173808dfd041dc70a5014e7",
+    "archive_name": "q151-extension-47734544951-1-read-a30-K81-M13-measured-minimum-and-its-two-material-sources"
+  },
+  "member": "actual_a30_K81_M13_minimum_and_source_observables_at_00365.json",
+  "reader": [
+    "scripts/read_a30_K81_M13_minimum_after_resuming_its_second_material_section_4f20805d.py",
+    "f4e8f0aa33d6a0eba68240b3a68f835f15af0e86ac291100a3fe14ca237da72e"
+  ],
+  "reader_plan": [
+    "parameters/read_a30_K81_M13_minimum_after_resuming_its_second_material_section_4f20805d.json",
+    "0500590282420ce10d977dd2c1784870d51efaedaaa850a6ff0ffddcbd93335f"
+  ]
+}
