@@ -72,3 +72,7 @@
 - [Relative smooth approximation of the full directional nonreal initializer](results/R940-the-projected-nonreal-cap-initializers-admit-relative-C2-smoothing-with-explicit-control-of-their-one-sided-metric-bound.md)
 - [A full-disk Hamiltonian preserving area on the actual smooth sphere and its measured initial shear](results/R940-a-cubic-compatible-hamiltonian-extends-the-actual-nonreal-disk-material-flow-across-its-fixed-complete-sphere-and-reduces-measured-shear.md)
 - [True C4 tangent and shape bounds on 1,002 open spherical patches and an enclosed Hamiltonian strain](results/R940-open-free-sphere-patches-of-the-actual-smoothed-nonreal-initial-surface-certify-a-large-hamiltonian-metric-derivative.md)
+
+- [完整材料映射的520真足及64高斯步全部定向认证](results/R940-every-marker-foot-and-cardinal-step-of-the-complete-geometry-preserving-material-isotopy-is-directedly-certified.md)：5e185e9d，δmat>1.304658944，像固定δE0，不是共同g。
+- [固定材料接点所需的独立连续物理时间控制](notes/2026-12-07-the-fixed-material-junctions-require-independent-continuous-physical-time-controls.md)：fb64df4f，说明时间表示额外条件，未排除实际旧类。
+- [原仅端标整族的真实停滞及仅48新增节点的完成回执](notes/2026-12-07-the-endpoint-only-family-stalls-before-linear-feasibility-and-all-fixed-material-time-knots-are-now-available.md)：a9c3c575，g峰1.76106；方向尚有线性几何违反，非不可能证。
