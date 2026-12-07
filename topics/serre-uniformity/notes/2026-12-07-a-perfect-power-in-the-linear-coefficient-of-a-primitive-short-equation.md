@@ -1,8 +1,8 @@
-# A perfect power in the linear coefficient of a primitive short equation
+# A perfect power in either coefficient of a primitive short equation
 
-For any coprime nonzero integers $A,B$ let $E_{A,B}:\ Y^2=X^3+AX+B$ be nonsingular and non-CM. Let $p>37$ be prime. If $p\mid v_q(A)$ for every $q\ge5$, then $\bar\rho_{E_{A,B},p}$ is surjective. Both coefficients may have either sign and the constant term may be even or odd. In particular every non-CM member with $A=\pm2^h3^t$ and arbitrary $B$ coprime to $A$ has surjective mod-$p$ representation simultaneously for every $p>37$. This includes the two families $Y^2=X^3\pm X+B$ with unrestricted integral $B$ subject to nonsingularity and the non-CM hypothesis.
+For any coprime nonzero integers $A,B$ let $E_{A,B}:\ Y^2=X^3+AX+B$ be nonsingular and non-CM. Let $p>37$ be prime. If some single $C\in\{A,B\}$ satisfies $p\mid v_q(C)$ at every $q\ge5$, then $\bar\rho_{E_{A,B},p}$ is surjective. Both coefficients may have either sign and the constant term may be even or odd. In particular every non-CM member with $A=\pm2^h3^t$ and arbitrary $B$ coprime to $A$ has surjective mod-$p$ representation simultaneously for every $p>37$. This includes the two families $Y^2=X^3\pm X+B$ with unrestricted integral $B$ subject to nonsingularity and the non-CM hypothesis.
 
-We first prove the odd-constant case, including a determinant for partially unrestricted valuations. The last section proves the even-constant case.
+We prove the linear-coefficient assertion for odd and even constant terms, including a determinant for partially unrestricted valuations. The final section treats the constant-coefficient alternative.
 
 Let $p>37$ be prime. Take nonzero signed integers $u,B$ with $\gcd(3u,B)=1$ and $B$ odd, and assume that
 $$
@@ -100,3 +100,37 @@ If three occurs in the $p$-power-free coefficients and $|YZ|>1$, the exact newfo
 Finally $|YZ|=1$ in these last rows gives $|u|=3^t$, $Z=\pm1$. If $t=0$, (5) requires $v^2=\pm2^i3^j\pm1$ with $0\le j\le3$. Since $7\mid v$ and $v^2\le217$, its square would be $49$ or $196$. Neither is among these integers for $i=0,3$. If $t>0$, then $j=0$ and the positive sign for $u$ gives $v^2\le8$, again impossible. For $u<0$ we have $v^2=3^{3t}\pm2^i$. For $i=0$ the integer $v$ is divisible by four, and reduction modulo eight forces the minus sign and even $t$. Two positive squares would differ by one. For $i=3$ the integer $v$ is odd, and reduction modulo eight forces even $t$. The only positive odd squares differing by eight are $1,9$, whereas $7\mid v$. This completes all rows of the primitive classification.
 
 The effective fixed-support construction using R2099 now applies to $A$ itself for every parity of $B$. With the same definitions of $F_T$ and $M_T$ using a bound for $\operatorname{rad}(6c_4)=\operatorname{rad}(6A)$, every original primitive model with $A=\pm 2^h3^t\prod_{q\in T}q^{M_T e_q}$ has full image at all primes $p>37$, simultaneously.
+
+## A perfect power in the constant coefficient outside six
+
+For the same primitive original curve and every prime $p>37$, it suffices instead that $p\mid v_q(B)$ for every $q\ge5$. The two conditions on $A$ and $B$ are independent alternatives. For odd $B$, any exception gives $3\mid A$ by the original local calculation above. Thus $(B,6)=1$ and $B$ is an actual signed $p$-th power. The [primitive short-equation theorem](2026-12-07-primitive-short-equations-with-an-odd-perfect-power-constant-term.md) excludes it. Its later even-constant result already includes the case $4\mid B,\ 3\nmid A$. We give the other even cases together, preserving the actual powers of two and three in the coefficients.
+
+Suppose $B=2v$, put $h=v_2(B)$, and write $v=2^{h-1}3^s b^p$ with $b$ signed, $(b,6)=1$. Let $i=v_2(A^3+27v^2)$ as above. At five and seven the original primitive short model is good. When $K=\mathbf Q(i_{\rm G})$, $i_{\rm G}^2=-1$, it has trace zero at seven and $7\mid b$ by (7), which used only the Hasse invariant of the original curve. There are two primitive equations of signature $(p,p,3)$, according to whether three divides $A$:
+$$
+\begin{array}{ll}
+  2^i Z^p-2^{2h-2}3^{3+2s}(b^2)^p=A^3, & 3\nmid A,\\
+  2^i3^j Z^p-2^{2h-2}(b^2)^p=u^3,\quad A=3u,\ \ 0\le j\le3,
+                                                    & 3\mid A .
+\end{array}                                                        \tag{8}
+$$
+The first follows from $A^3+27v^2=2^iZ^p$, the second from (5), where $3\mid A$ forces $s=0$. The signed integer $Z$ is prime to six. Each power term is coprime to the other and to the cube variable. In particular $h=1$ if $i>0$, and $i=0$ if $h\ge3$. Move every integral $p$-th power in the coefficients into its power variable. The resulting coefficients are prime to $p$ and have support in $\{2,3\}$. The variable containing $b^2$ is still divisible by seven.
+
+Use the Frey curve of Bennett, Vatsal and Yazdani for $A_0a^p+B_0b_0^p=c^3$, with their choice of the second summand and simultaneous signs at three. Its model is $y^2+3cxy+B_0b_0^p y=x^3$. Corollary 3.3 gives a single possible factor of two in the level and at most $3^4$, since the cube coefficient is $1$. Lemma 3.4 gives a weight-two newform of trivial character at the resulting divisor of $162$; its exceptional primes $5,7$ are absent and $|ab_0|>1$. The Frey curve is multiplicative at seven, and the coefficient-times-power term divisible by seven has valuation divisible by $p$. Its residual semisimple trace at seven is therefore $\pm8$. [Bennett–Vatsal–Yazdani, Lemmas 2.1 and 3.4, Corollary 3.3 and Proposition 4.2](https://doi.org/10.1112/S0010437X04000983)
+
+The newforms of weight two and trivial character at divisors of $162$ have rational $T_7$ eigenvalues. To verify this finite assertion, the nonempty new levels are $27,54,81,162$, of dimensions $1,2,2,4$. Levels $27,54,162$ consist of rational newforms. At level $81$ the single quadratic orbit has $a_7=2$. The dimensions also follow from the genus formula and oldform multiplicities. Thus each $T_7$ eigenvalue is an integer of absolute value at most $2\sqrt7$, and none is congruent to $\pm8$ modulo $p>37$. This excludes both Gaussian rows in (8). [Level 81, Fourier expansion](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/81/2/a/a/) · [Bugeaud–Mignotte–Siksek, §6, the four rational forms of level 162](https://doi.org/10.4153/CJM-2008-024-9)
+
+The remaining even row is $K=\mathbf Q(\sqrt{-3})$, $i=2$, $h=1$. The original model being good at three if $3\nmid A$ would contradict ramification of $K$ there. Write $A=3u$, hence $v=b^p$ and $3\nmid b$. The sign of the original two-division polynomial ramifies at three by R1318, so $3+j=v_3(\Delta)$ is odd and (5) gives $j=0$ or $2$. The good original Frobenius at five forces $5\mid u$, by the same Hasse invariant as before. Consequently $5\nmid Zb$. The actual equation is now
+$$
+                      4\cdot3^j Z^p+(-b^2)^p=u^3.                     \tag{9}
+$$
+For $|Zb|=1$ this gives $|u|^3\le37$, impossible since $5\mid u$. Otherwise the same BVY result applies. Its radical away from three is exactly two. For $j=0$ the factor at three is $3^2$ or $3^3$, and for $j=2$ order two on the divisible summand gives $3^3$. Thus the new level is $18$ or $54$. The first has no weight-two cuspform. The two trivial-character forms at $54$ have $a_5=3,-3$. On the given Frey model $5\mid c$ and $5\nmid B_0b_0$, so its reduction is good with $j=0$ and hence trace zero at five. This excludes (9). [Level 54, the two trivial-character newforms](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/54/)
+
+In particular a primitive short model having **either** coefficient equal to a signed $\{2,3\}$-unit has full mod-$p$ image for every $p>37$. More generally the preceding effective fixed-support construction applies separately to $B$ using R2099 and $\operatorname{rad}(6c_6)=\operatorname{rad}(6B)$. The same conclusion holds for every rational quadratic twist by invariance of the exceptional projective image and of the determinant.
+
+### An intrinsic test on the rational invariant
+
+For any rational non-CM $J$, reduce the signed rational number
+$$
+                  -\frac{27J}{4(J-1728)}=\frac{m}{n},\qquad n>0,\quad(m,n)=1 .
+$$
+The twist class admits a primitive integral short model exactly when $m=a^3$ and $n=b^2$ for integers $a,b$. Indeed the left hand side is $A^3/B^2$ on every short model, and the two powers are coprime on a primitive one. Conversely these conditions give the actual primitive curve $y^2=x^3+ax+b$ with invariant $J$. All rational curves with this $J$ are quadratic twists. It follows that every such curve is surjective modulo $p>37$ whenever either all prime-to-six exponents of $m$ are divisible by $3p$, or all prime-to-six exponents of $n$ are divisible by $2p$. The global cube and square requirements on $m,n$ remain present in both alternatives. This gives a test using $J$ alone, including cases where the original equation has nonprimitive coefficients at arbitrarily many places.
