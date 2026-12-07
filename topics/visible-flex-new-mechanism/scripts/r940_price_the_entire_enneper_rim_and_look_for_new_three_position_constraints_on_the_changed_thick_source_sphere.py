@@ -57,7 +57,7 @@ def search_lenses(x,matids,U,h0,ht,nt,uv,R):
                     b,c=ji[a],ki[a];isnormal=c==5
                     cs=int(cn[a,b]%len(ht) if isnormal else ci[a,b,c])
                     cases.append((float(values[a]),int(matids[start+a]),int(i[a]),int(js[a,b]),cs,
-                                     float(m),int(1+(cn[a,b]>=len(ht)) if isnormal else 0,
+                                     float(m),(1+int(cn[a,b]>=len(ht))) if isnormal else 0,
                                      float(uu[a,i[a]]),float(uu[a,js[a,b]]),float(np.linalg.norm(xx[a]-h0[cs]))))
                 most[start:start+nn]=np.maximum(most[start:start+nn],values)
                 total_checked+=comb.size
