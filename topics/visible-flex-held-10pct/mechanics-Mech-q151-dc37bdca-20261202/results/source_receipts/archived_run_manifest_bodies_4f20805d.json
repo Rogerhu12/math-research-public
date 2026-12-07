@@ -9043,6 +9043,14 @@
       "git_blob": "3514f2fb6fd97bcdee34a0b6350c2c89df4cc6bf",
       "source_commit": "988657cba220d58058a7b30e6b0b3ec42ae0a84b",
       "producer_script": "publish_completed_3999_and_out50_original_material_documents_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/run.json",
+      "bytes": 7470,
+      "sha256": "168a3783790b621cf9795f7272f6c461a086d9058628ee7c5e8ae2938b87581c",
+      "git_blob": "adeaef1344a858947a7fa06892f682ef7d3c94e3",
+      "source_commit": "4d886f0885030320d6947b88edfdbd18015998a6",
+      "producer_script": "contact_H040_fixed_free75_positive_material_sources_on_the_registered_numerical_dispatch_4f20805d.py"
     }
   ]
 }
