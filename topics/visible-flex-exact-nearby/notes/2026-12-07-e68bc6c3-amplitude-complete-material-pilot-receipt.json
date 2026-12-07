@@ -1,0 +1,222 @@
+{
+  "run": 47743033584,
+  "head": "65a0d0de6631de1ca9a6651cdd0f6eecd9c4a5a4",
+  "observations": [
+    {
+      "side": 0,
+      "order": 10,
+      "materialMobiusModes": 268,
+      "angles": 1536,
+      "steps": 18113,
+      "fractions": [
+        0.21132486540518713,
+        0.5,
+        0.7886751345948129
+      ],
+      "peaks": [
+        0.0000045113858402875355,
+        1.2702513769189334e-7,
+        0.000004461633499882443
+      ],
+      "peak": 0.0000045113858402875355,
+      "peakTime": 5.988594206124898,
+      "midpointsMaxL1": 0.0000012762634412266393,
+      "projectionAtStart": 5.403677505455562e-12,
+      "floating": true
+    },
+    {
+      "side": 1,
+      "order": 10,
+      "materialMobiusModes": 268,
+      "angles": 1536,
+      "steps": 18113,
+      "fractions": [
+        0.21132486540518713,
+        0.5,
+        0.7886751345948129
+      ],
+      "peaks": [
+        0.000006302191824884611,
+        1.7999879318416726e-7,
+        0.0000063618346556116694
+      ],
+      "peak": 0.0000063618346556116694,
+      "peakTime": 5.988594206124898,
+      "midpointsMaxL1": 0.000001863502989245675,
+      "projectionAtStart": 6.902922677909373e-12,
+      "floating": true
+    },
+    {
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "cWindow": 8.96e-11,
+      "minusTerminalWronskian": [
+        0.612259854640961,
+        0.612393205973182
+      ],
+      "northTrialH": 1.2572143246227103,
+      "northTrialScaledP": 34.876867210761716,
+      "boundOnTestOfDisplacementAndMomentumResidual": 87.08887934646476,
+      "endpointConvention": "exact at the true roots on the dyadic polynomial traces; close finite clocks are separately identified"
+    },
+    {
+      "wave": "j10-cut268-side0.bin",
+      "sha256": "55976ccf83537382e1166ad74fcf78e721bcb8c18cc2ad20f6cb6a55ee8fa4f5",
+      "materialMetricHash": "ae8823bc76ff19d9a6b483fbdc94400c6a004cf5779ce0cf24422e81c9635ab2",
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "realC": 8.96e-11,
+      "scope": "complete time and angular bounds on exactly the listed material panels",
+      "rows": [
+        {
+          "target": 4.7496668,
+          "interval": [
+            4.749531534797245,
+            4.749802114571622
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.00003865179389411385
+        },
+        {
+          "target": 4.974138,
+          "interval": [
+            4.973922975704627,
+            4.97435359257295
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.000008979441194248632
+        },
+        {
+          "target": 5.44979216,
+          "interval": [
+            5.449152353031263,
+            5.44979216741113
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.000022899365573371646
+        },
+        {
+          "target": 5.69392692,
+          "interval": [
+            5.693589522430052,
+            5.694387824500305
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.000014515439446488012
+        },
+        {
+          "target": 5.9885942,
+          "interval": [
+            5.988277937989843,
+            5.989774534873735
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.00002752959357845682
+        },
+        {
+          "target": 5.99996,
+          "interval": [
+            5.998754116177091,
+            6.000250713060983
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 2,
+          "upper": 0.000024848726359945966
+        },
+        {
+          "target": 6.23084,
+          "interval": [
+            6.230820331077978,
+            6.23086833354771
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 3.719140963651662e-8
+        }
+      ]
+    },
+    {
+      "wave": "j10-cut268-side1.bin",
+      "sha256": "01c511981a0a5ddc3f8a6cadfe29439a0fe8f18a4ad7a8c5169cdcde791a2959",
+      "materialMetricHash": "ae8823bc76ff19d9a6b483fbdc94400c6a004cf5779ce0cf24422e81c9635ab2",
+      "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+      "realC": 8.96e-11,
+      "scope": "complete time and angular bounds on exactly the listed material panels",
+      "rows": [
+        {
+          "target": 4.7496668,
+          "interval": [
+            4.749531534797245,
+            4.749802114571622
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.0000682163229926123
+        },
+        {
+          "target": 4.974138,
+          "interval": [
+            4.973922975704627,
+            4.97435359257295
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.000027978041330371395
+        },
+        {
+          "target": 5.44979216,
+          "interval": [
+            5.449152353031263,
+            5.44979216741113
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.000036796649946384925
+        },
+        {
+          "target": 5.69392692,
+          "interval": [
+            5.693589522430052,
+            5.694387824500305
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.000022560934745686582
+        },
+        {
+          "target": 5.9885942,
+          "interval": [
+            5.988277937989843,
+            5.989774534873735
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 0.00003965999642492836
+        },
+        {
+          "target": 5.99996,
+          "interval": [
+            5.998754116177091,
+            6.000250713060983
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 2,
+          "upper": 0.000035763803701896176
+        },
+        {
+          "target": 6.23084,
+          "interval": [
+            6.230820331077978,
+            6.23086833354771
+          ],
+          "fullAngularNodes": 2048,
+          "subcells": 1,
+          "upper": 5.753201658881503e-8
+        }
+      ]
+    }
+  ]
+}
