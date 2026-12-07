@@ -16,9 +16,12 @@ const turn=side?6.230920331077978:4.671418214845624, near=turn+(side?-1:1)*2e-14
 const exact=[BigInt(roots[side].lowerQ160),BigInt(roots[side].upperQ160)];
 if(abs(sub(I(String(near)),exact))>I('3e-14')[0])throw Error('root anchor outside the charged fee');
 const r=radial[side].physicalW,radius=[I(r[0])[0],I(r[1])[1]];
-const start=side?near:turn-1.30, end=side?turn+1.30:near, grid=[start,...meta.times.filter(x=>start<x&&x<end),end];
+const extension=process.argv.includes('--turn-extension'),extra=turn+(side?-1:1)*1e-9;
+const start=extension?(side?extra:near):(side?near:turn-1.30);
+const end=extension?(side?near:extra):(side?turn+1.30:near);
+const grid=[start,...meta.times.filter(x=>start<x&&x<end),end];
 const m=directedR487Metric(data,{eta:meta.eta,lambda:meta.lambdaMetric,order:N}),size=24;
-const path=out+'.checkpoint',anchor=add(log(radius),sym(I('3.1e-14'))),batch=8;
+const path=out+'.checkpoint',anchor=add(log(radius),sym(I(extension?'2e-9':'3.1e-14'))),batch=8;
 let cursor=0,rows=0,lw=anchor;
 if(fs.existsSync(path)){
  const c=JSON.parse(fs.readFileSync(path));cursor=c.cursor;rows=c.rows;lw=c.lw.map(BigInt);
