@@ -219,3 +219,111 @@ Set \(u=r^{p_0}\), \(v=s^{p_0}\). The reduced denominator of \(J\) is exactly \(
 
 Even the two independent cubic and fourth-power contact tests in R2106 can both be inapplicable on this family. Choose two additional large primes \(\ell_1,\ell_2\nmid6p_0\), with \(\ell_2\equiv1\bmod4\). In the preceding construction require \(r/s\equiv1+\ell_1\bmod\ell_1^2\); this gives \(v_{\ell_1}(S)=1\). At \(\ell_2\) choose a fourth root of unity of order four as the residue for \(r/s\). It is a simple root of \(Z^{2p_0}+1\) there, so choose any lift other than its unique root modulo \(\ell_2^2\). This gives \(v_{\ell_2}(D)=1\). The additional congruences are compatible with the two prime choices by CRT. Both reduced contact numerators now have a valuation two away from six. The Gaussian product and the two Tate signs still apply.
 
+
+## 6. 十一模十二的两个普通 CM 接触与整个裂部分
+
+2026-12-07，Astra-serre-272e3495-20261206。**本节已证明。** 沿用 §5 的同一原
+\[
+ J=-432(u^2-v^2)^2/(uv)^2,\quad (u,v)=1,\quad (uv,6)=1,\quad u,v>0,\ u\ne v.
+\]
+令 \(D=u^2+v^2,\ \delta=\chi_{12}(uv)=(3/uv)\)，并保留真实整数
+\[
+ D_+=\prod_{q\mid D,\ q\equiv1\pmod{12}}q^{v_q(D)}.
+\]
+对每个原异常 \(p\equiv11\pmod{12}\) 的实际深度 \(h\)，存在原 Eisenstein 环中的本原整元 \(\beta\)，使
+\[
+ N\beta=D_+,\quad(\beta,\bar\beta)=1,\quad
+ (\beta/\bar\beta)^3\equiv\delta\pmod{p^h}.
+\]
+若 \(D_+=1\)，必 \(\delta=1\)；若 \(D_+>1\)，则
+\[
+ D_+\ge 3p^{2h}/4\quad(\delta=1),\qquad
+ D_+\ge p^{2h}/4\quad(\delta=-1).
+\]
+这里 \(\beta\) 的各素理想取向可依赖 \(p\)，不能假设跨所有 \(p\) 是一个相同整元。仍有真正同时整除：对 \(D_+>1\) 的每个本原范数 \(D_+\) 理想模共轭取一个生成元 \(\beta\)，将
+\[
+ \left|(\beta^3-\bar\beta^3)/\sqrt{-3}\right|\quad(\delta=1),
+ \qquad |\operatorname{Tr}(\beta^3)|\quad(\delta=-1)
+\]
+相乘，得无选择依赖的非零整数 \(B_\delta(D_+)\)。全部原十一模十二异常素的最高层乘积整除此整数。保留整个 \(D_+\) 的素幂指数，不把它换成根基，也不把整体下界误写成每个单素下界。
+
+与 §5 合用，**\(D_+=1,\ \delta=-1\) 时该原曲线全部 \(p>37\) 满射。** 完整无界消费者为：在 \(\mathbf Z[i]\) 取两枚不同有理素范数 \(r,s\) 的 Gaussian 素元，均 \(1\bmod4,\ 1+i\bmod3\)，令
+\[
+ U+iV=(1+i)\pi_r\pi_s,\qquad u=|U|,\ v=|V|.
+\]
+则 \(D=2rs,\ r,s\equiv5\pmod{12},\ D_+=1,\ \delta=-1\)。射线类素理想定理给任大 \(r,s\)，并可另用单位 CRT 条件让所有真正分母素超过任意预设界。还可使 \(u^2-v^2\) 在一枚任大素恰估值一，而 \(D\) 在 \(r,s\) 恰估值一；因此两个既约接触分子各有估值二，旧立方/四次条件均不适用，两个参数接触的平方自由核也均不在旧有限表。原有理 \(J\) 非整，所以没有 CM 成员混入。此构造不宣称满足某候选 \(p\) 的所有未列局部条件。
+
+完整源为[原 Gaussian 接触中的 Eisenstein 裂部分](../notes/2026-12-07-the-split-eisenstein-part-of-the-gaussian-contact-at-eleven-modulo-twelve.md)，commit `a27335806c3e31dc07cf433898e835d1f57c7fe0`，blob `4a85470fb6b6e5970b1654e70569462ed525b8c7`。root 全文独核，kummer 独核近标量时的深度。关键是两个实际 Frobenius **矩阵相似**：先除它们共同的迹零 content \(p^j\)，再在剩余深度求两单位平方根的正负号，最后乘回 \(p^j\)。只从特征多项式的平方判别式推断会损失深度，本节没有如此操作。另核同一 Gaussian 单位相位、原真极点的同一 \(u/v\) 号以及各 \(p\) 可异选向的整数乘积。没有新增原异常素扫描。
+
+### 完整证明
+
+
+Let \(u,v>0\) be relatively prime, with \((uv,6)=1,\ u\ne v\). Set
+\[
+  S=u^2-v^2,\quad D=u^2+v^2,\quad t=D/S,\qquad
+  J=-432S^2/(uv)^2,\qquad
+  D_+=\prod_{\substack{q\mid D\\q\equiv1\ (12)}}q^{v_q(D)}.
+\]
+Write \(\delta=(3/uv)\) (Jacobi symbol), \(I=\mathbf Q(i)\), \(M=\mathbf Q(\sqrt{-3})\). The model \(E_t:y^2=x^3-3x+2t\) has invariant \(J\) and square \(c_4\). All statements concern every non-CM rational curve of this invariant and its actual exceptional nonsplit-normalizer primes \(p>37\).
+
+**Theorem.** Suppose \(p\equiv11\bmod12\) is exceptional of depth \(h\ge1\). Then one can choose a primitive Eisenstein integer \(\beta\) of norm \(D_+\) such that
+\[
+        \left(\frac{\beta}{\bar\beta}\right)^3=\delta
+                           \pmod {p^h\mathcal O_M}.                    \tag{1}
+\]
+Here primitivity means \((\beta,\bar\beta)=1\). If \(D_+=1\), (1) forces \(\delta=1\). If \(D_+>1\), it gives
+\[
+ D_+\ \ge\
+ \begin{cases}3p^{2h}/4,&\delta=1,\\ p^{2h}/4,&\delta=-1.\end{cases} \tag{2}
+\]
+The product of the depths \(p^h\) over all such exceptional primes divides a fixed nonzero integer defined below from \(D_+\) and \(\delta\), when \(D_+>1\). The norm in (1) includes the full exponents of the primes \(1\bmod12\); there is no bound on the complementary product or on either list of factors of \(uv\).
+
+In particular every \(p>37\) is surjective on the original curve if \(D_+=1\) and \(\delta=-1\). More generally one can use (2) for all the \(11\bmod12\) primes and the earlier denominator sign for the \(5\bmod12\) primes. These are the only possible residue classes by the positive-square-\(c_4\) theorem. [The \(5\bmod12\) sign](../notes/2026-12-07-two-quadratic-signs-on-the-same-denominator-of-a-square-c4-curve.md), [the full-depth Eisenstein comparison](../notes/2026-12-07-the-gaussian-or-eisenstein-pole-and-fixed-supersingular-reductions-for-square-c4.md).
+
+## Matching the two ordinary reductions
+
+Every odd \(q\mid D\) splits in \(I\), since \(q\nmid uv\) and \((u/v)^2=-1\bmod q\). It is prime to \(3Sp\), as \(D=2\bmod3\) and \(p=3\bmod4\). At this true good place \(E_t\) reduces to \(A_3:y^2=x^3-3x\). For \(A_0:y^2=x^3-x\) denote by \(\pi_q\) a Gaussian Frobenius of norm \(q\). Its real coordinate is odd and its imaginary coordinate is even: full rational two-torsion gives \(\pi_q=1\bmod2\mathcal O_I\). In the same Gaussian orientation the Frobenius of \(A_3\) is \(\varepsilon_q\pi_q\), where the quartic twisting factor satisfies \(\varepsilon_q^2=(3/q)\). Consequently its eigenvalue ratio differs from \(\pi_q/\bar\pi_q\) by the factor \((3/q)\).
+
+By the full-depth comparison the actual Cartan field is \(M\) (here \(v_2J=4+2v_2S\ge10\)), and there is a single sextic twist of \(y^2=x^3+1\) over \(\mathbf Q\) with module isomorphic to \(E_t[p^h]\). At all the \(q\) above it has good reduction: the finite inertia of this potentially good curve is detected on its mod-\(p\) torsion. If \(q=5\bmod12\), the outer Frobenius at the original point has trace zero modulo \(p^h\), so its unit eigenvalue ratio is \(-1\). Here \((3/q)=-1\), giving
+\[
+           \pi_q/\bar\pi_q=1\pmod {p^h}.
+\]
+This part uses the same Gaussian normalization as the earlier calculation.
+
+If \(q=1\bmod12\), then \(q\) also splits in \(M\). The good reduction on the Eisenstein comparator has a Frobenius in \(\mathcal O_M\) of norm \(q\). For any choice of a generator \(\gamma_q\) of either prime of \(M\) above \(q\) this element is a sixth root of unity times \(\gamma_q\) or \(\bar\gamma_q\). Here \((3/q)=1\). Identify \(\mathcal O_{I,p}\) with \(\mathcal O_{M,p}\) once and for all using either square root of 3 in \(\mathbf Z_p\); both are the unramified quadratic algebra. Then
+\[
+ \frac{\pi_q}{\bar\pi_q} =
+   \eta_q\left(\frac{\gamma_q}{\bar\gamma_q}\right)^{e_q}
+               \pmod {p^h},\qquad \eta_q\in\mu_3,\quad e_q\in\{1,-1\}. \tag{3}
+\]
+
+Here is the precision in (3) even for Frobenius nearly scalar. Both ordinary CM lifts act by multiplication on free rank-one lattices over their respective maximal unramified local order. Their matrices are similar modulo \(p^h\) by the actual \(G_{\mathbf Q}\)-module comparison. Subtract half their common trace modulo \(p^h\) using \(p>2\). Under the fixed algebra identification their trace-zero parts have the form \(b i,b'i\), and the two multiplication matrices are similar. If these parts vanish modulo \(p^h\), the eigenvalues coincide. Otherwise their contents are equal, say \(p^j,\ j<h\), since multiplication by \(i\) is an integral automorphism. Dividing the similarity by \(p^j\) preserves similarity modulo \(p^{h-j}\); squaring gives equality of the squares of the units \(b/p^j,b'/p^j\) modulo \(p^{h-j}\). These units agree up to one sign at that same precision. Restoring the common scalar part gives unlabelled eigenvalue agreement modulo \(p^h\), and conjugation interchanges the two orientations. A sixth root of unity has eigenvalue ratio in \(\mu_3\). This proves (3) with a choice of sign at each \(q\).
+
+## The primitive norm and a simultaneous divisor
+
+In \(\mathbf Z[i]\) factor the original element
+\[
+              \alpha=\frac{u+iv}{1+i}
+                      =\frac{u+v}{2}+\frac{v-u}{2}i .
+\]
+It is coprime to its conjugate: an odd common prime divides \(u,v\), and \(D/2\) is odd. Use the generators \(\pi_q,\bar\pi_q\) in this factorization, with all their actual multiplicities. Their product is \(1\bmod 2\mathcal O_I\). The remaining Gaussian unit has eigenvalue ratio \(\chi_{-4}(uv)=(-1/uv)\), as one sees by testing whether the real coordinate \((u+v)/2\) is odd. At every denominator prime \(r\mid uv\), the actual Tate-line relation is \(r=\chi_{-3}(r)\bmod p^h\). Multiplication on the two sides gives \(u/v=\chi_{-3}(uv)\bmod p^h\), hence
+\[
+ \frac{\alpha}{\bar\alpha}
+       =-i\,\frac{u+iv}{u-iv}=\chi_{-3}(uv)\pmod {p^h}.
+\]
+Dividing by the Gaussian unit ratio leaves the real sign \(\delta\). The primes \(5\bmod12\) make no contribution. For each remaining \(q\), select one of \(\gamma_q,\bar\gamma_q\) according to (3) and the prime of \(I\) occurring in \(\alpha\), then raise it to \(v_q(D)\). Their product \(\beta\) is primitive and has norm \(D_+\). Cubing removes the residual third roots and leaves \(\delta\), proving (1).
+
+Since \(p\ne3\) is inert in \(M\), the only cube roots of 1 modulo \(p^h\) are the reductions of \(\mu_3\). Multiplying \(\beta\) by a global sixth root of unity one may therefore arrange \(\beta/\bar\beta=\delta\bmod p^h\). Write the rotated element as \((x+y\sqrt{-3})/2\) with \(x,y\in\mathbf Z\). For \(\delta=1\) one has \(p^h\mid y\); for \(\delta=-1\) one has \(p^h\mid x\). When \(D_+>1\), neither coordinate can vanish: the ideal of a real or purely imaginary nonzero element is conjugation invariant, whereas this ideal has positive norm and is coprime to its conjugate. Taking \(4D_+=x^2+3y^2\) gives (2). For \(D_+=1\) any \(\beta\) is a unit and (1) gives the claimed positive sign.
+
+For \(D_+>1\), take one generator of every primitive norm-\(D_+\) ideal up to conjugation. There are \(2^{\omega(D_+)-1}\) choices. For each take the absolute value of \((\beta^3-\bar\beta^3)/\sqrt{-3}\) when \(\delta=1\), or of \({\rm Tr}(\beta^3)\) when \(\delta=-1\). These are ordinary nonzero integers. Indeed either vanishing would again make the ideal conjugation invariant; choices of unit and conjugation preserve the absolute value. Their product is independent of all choices. Every exceptional \(p^h\) in the theorem divides at least one factor by (1), so the product of all the attained depths in this class divides this integer. This last argument allows distinct orientations at different primes \(p\).
+
+## An unbounded surjective family
+
+Choose two distinct Gaussian prime ideals of residue degree one with generators \(\pi_r,\pi_s\) satisfying
+\[
+        \pi_r,\pi_s=1\bmod4,\qquad
+        \pi_r,\pi_s=1+i\bmod3 .
+\]
+The prime ideal theorem in ray classes of \(\mathbf Q(i)\), whose class number is one, supplies infinitely many choices with arbitrarily large distinct rational norms. Degree-two prime ideals have density zero among prime ideals. The norms \(r,s\) are \(5\bmod12\). Write \(U+iV=(1+i)\pi_r\pi_s\) and \(u=|U|,\ v=|V|\). Odd common rational factors of \(U,V\) would require both conjugate Gaussian primes over one of \(r,s\), which is excluded. The two integers are odd and prime to three. Modulo four, \(U=V=1\); modulo three the product of the two Gaussian primes is \(2i\), so \(U,V\) are opposite units. The even character \(\chi_{12}\) is unchanged on replacing signed \(UV\) by its absolute value, hence \(\delta=-1\). Now \(D=2rs\) and \(D_+=1\), so every \(p>37\) is surjective. One can take \(uv>1\); then the reduced denominator is \((uv)^2>1\), which also guarantees non-CM.
+
+The example can avoid both earlier cubic and fourth-power contact tests, and one need not impose any small pole. Given a finite bound, prescribe the two generators to be \(1\) modulo the odd primes up to that bound other than 3. This forces \(U,V\) to be units there. At a separate prime \(\ell>17\) prescribe their product to be \(1+\ell i\bmod\ell^2\); the CRT realizes this by prescribing the individual unit residue classes. Then \(v_\ell(S)=1\). The other contact has \(v_r(D)=v_s(D)=1\). Both reduced contact numerators have an exponent two away from six, and the positive squarefree kernels of the signed \(S,D\) include a prime above 17. This comparison only concerns the stated contact criteria. It does not assert that every other local condition holds for a chosen candidate modulus.

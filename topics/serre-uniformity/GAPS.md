@@ -4,6 +4,9 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2108应用补充：十一模十二的整裂接触**：[同一R2108 §6](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。原J=−432S²/(uv)²，D=u²+v²的1mod12整素幂部分D⁺必有本原M范数β，(β/β̄)³=χ12(uv) modpʰ；D⁺>1给3p²ʰ/4或p²ʰ/4下界，所有p11最高层另整除一个固定非零整数。D⁺1且χ12负合旧p5号排全部p37；两任大Gaussian素构造无界原族，能避两接触旧幂条件及任意有限小极点。不同p可异选向，矩阵近标量不损深度；一般D⁺任大、正号及其他原参数继续。
+
+
 - **R2112**：[两个原点与同一CM Selmer的极点质量界](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。J=−432(u²−v²)²/(uv)²、uv素6，两个显示点的类在每个真实pʰ转入同一M扭Selmer；u,v>1时原点独立，准确p位/每极点阶全付。任原秩r有dim Selₚ≥r−t，纯根域Q(R¹/ᵖʰ)上保(Z/pʰ)ʳ。两指定类的阶m≳p²ʰ((G+W)/H)²≳p²ʰ/(1+t)²有效；若全零则t≳pʰ、log uv≳p²ʰlog(pʰ)且非裂/接触/最大极点质量≲H/pʰ。t≤1直接给有理Selmer非零；仍未把非零Selmer误作异常素排除。
 
 

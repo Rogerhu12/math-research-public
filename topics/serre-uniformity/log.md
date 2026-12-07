@@ -87,3 +87,13 @@ R2111主体重推已成功7834b062309192d2713a5348bd3de5de00730e01/blob31b0483f5
 R2112首次CAS13:52:55 UNKNOWN，失败对象2f39a0d17b1972f40878951e926b1bf01d8d7022；同调用即刻重跑真实双库pull，全稿/五元保留。
 
 2026-12-07 13:53:10 UTC公库实际git pull --rebase成功HEAD712eb30f229e7d04c35fee05e889e3dd44d94bf1；13:53:18私库成功HEADb1bb88dbbbbd3fcaa1faae930746c8f9bc3db70a。run47758374113/job146685012618完整setup至cleaning日志root亲读。实际git对象给公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤14:53 UTC。
+
+## 2026-12-07 — R2108§6十一模十二的整裂接触
+
+- **R2108应用补充：十一模十二的整裂接触**：[同一R2108 §6](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。原J=−432S²/(uv)²，D=u²+v²的1mod12整素幂部分D⁺必有本原M范数β，(β/β̄)³=χ12(uv) modpʰ；D⁺>1给3p²ʰ/4或p²ʰ/4下界，所有p11最高层另整除一个固定非零整数。D⁺1且χ12负合旧p5号排全部p37；两任大Gaussian素构造无界原族，能避两接触旧幂条件及任意有限小极点。不同p可异选向，矩阵近标量不损深度；一般D⁺任大、正号及其他原参数继续。
+
+冻结源a27335806c3e31dc07cf433898e835d1f57c7fe0/blob4a85470fb6b6e5970b1654e70569462ed525b8c7 root全文逐段独核，kummer另核近标量精度。同一Frobenius矩阵相似先除content再复原，Gaussian全局单位相位、真极点原号、M本原理想及按所有选向的整数乘积均已支付。两素射线类族完整CRT能令两接触各有大素估值二、分母无任意有限小素；不声称所有未列local tests兼容。
+
+R2112已成功ada5e212252e15036e96bf4db2d91fb5900d2087/blob503b73238761102c5d5d25a2be66508da4c6783a逐字回读。height新三核源初推13:56发生409，根收到后立即rerun实pull，完整日志如下；本次H压缩前逐字归档。
+
+2026-12-07 13:56:43 UTC公库实际git pull --rebase成功HEADcce28cbdffeebb869ba457e30620bc4772718ef1；14:01:42私库成功HEAD8b2a25e90a2b67809fc3ecc0830d20b4ba859a1d。run47758374113/job146687311130完整setup至cleaning日志root亲读；私pull网络延迟约5分钟但最终fast-forward。实际git对象给公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤14:56 UTC。
