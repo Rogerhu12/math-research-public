@@ -1,0 +1,12 @@
+{
+  "source": "94604dafbcae061e753971d9df23c213637ffd21",
+  "true_initial_geometry": "c6520751b5d2260bd7bdaaf90bc696c10420717e",
+  "modes": [
+    "sections",
+    "upper",
+    "lower"
+  ],
+  "all_time": true,
+  "number_upper": 2048,
+  "number_lower": 1024
+}
