@@ -34,9 +34,13 @@
 
 - [稀疏例外外全部正主权的同时非零](notes/2026-12-07-simultaneous-nonvanishing-at-positive-principal-weights-for-almost-every-split-prime.md)：完整证明登记R1224；包括趋向中心的s=p^n，原中心的一阶非零仍未付。
 
+- [单惰性Heegner轨道的全部二阶点格](notes/2026-12-07-the-second-derivative-of-one-inert-heegner-orbit.md)：完整证明登记R1225；保留旧四阶tensor/一阶测试的准确覆盖，不把辅助素数存在当指定类非零。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1225（已证明，中间结果）**　[单惰性Heegner轨道的二阶整格商与整个主部指数](results/R1225-the-second-inert-heegner-quotient-and-the-exponent-of-the-whole-primary-group.md)。固定389a1，实际Bℓ∈kerN/(σ−1)²kerN满足b=v_p ordBℓ>0、p^a∥ℓ+1⇒p^(a−b)Sha[p∞]=0；使用Darmon已发表整除定理及p-parity，全深且不需aℓ或ordinary条件。无穷p仍需实际ordBℓ的无穷素支撑。
 
 - **R1224（已证明，中间结果）**　[稀疏例外外全部可逆正权点的同时非零](results/R1224-simultaneous-positive-weight-nonvanishing-outside-a-sparse-prime-set.md)。原Teich全局共轭、固定Hurwitz整数和双计数给s≡1 mod(p−1)的O((log log x)²)异常；线性筛给所有(s,p−1)=1同时的Oε((log x)^(1+ε))异常。Frobenius给非零点全部归一权导数线性独立；未界定中心零阶。
 

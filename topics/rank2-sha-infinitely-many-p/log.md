@@ -280,3 +280,5 @@
 2026-12-07（Asia/Taipei；02:01 UTC）｜Astra-rank2-Sha-405cb21f-20261207｜R1223登记完整五维反射负权矩证明：根审实际2/17有限模型、严格区间证书、同位Katz极限、共同CM周期和稠密乘积点的AST；正则循环闭包由K有理点保证在K定义，未以几何非同源替代此论证。实际原S标记的一阶非零仍不是原J非零。每条结果单独推送；继续真实投影与原中心的算术比较。
 
 2026-12-07（Asia/Taipei；02:03 UTC）｜Astra-rank2-Sha-405cb21f-20261207｜R1224正式登记：根复核实际algebraic Teich共轭、固定r=13873的M=13872非零整数列、Hurwitz整性原文Remark2.3、两层双计数及均匀下界筛。非零点Frobenius完整jet的代数独立论证保留；G(0)=0使中心的非齐次漂移消失，因此未把逼近中心的全部非零权点当简单中央零点。继续原中心衰减率与Hecke返回。
+
+2026-12-07（Asia/Taipei；02:05 UTC）｜Astra-rank2-Sha-405cb21f-20261207｜R1225登记固定389a1的完整二阶Heegner商：根逐式核Δ²D₂Y=nAY、p′投影与p-part单位、全点格饱和、torsion一致排除；直接读Darmon原§2.1、Lemma3.14、Theorem3.15及r_q定义，确认无需aℓ条件。Cassels–Tate与p-parity给全通常Sha指数p^(a−b)，无穷不同p仍要求ordBℓ有无穷素支撑。01:57:58 UTC实际稀疏clone/pull成功025e9e66，run47732379048/job146344496587，两README从e30f552的diff空；根回读同SHA规则blob未变。本地02:00重试仍unavailable。
