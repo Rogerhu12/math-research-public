@@ -385,3 +385,36 @@ git show a332de87b3cbed8cfcc8c20fe1ea5422e3800cc9:topics/visible-flex-larger-amp
 git show a332de87b3cbed8cfcc8c20fe1ea5422e3800cc9:topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json > topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json
 ```
 Source/input and failure records are kept in the current tree; only the two generated observations above are retired. The full earlier recovery recipe and the small factual derived-summary record remain. All unrelated unfinished runs and their unknown tails remain untouched.
+
+## Run145: two completed scientific observations with a complete independent source closure
+
+These two generated observations have been selected for ordinary retirement under root rule 15. This source and recovery record is published first; completion of both deletions is recorded below after the actual API returns. The original scientific result is a failed metric/thickness candidate, not a successful surface.
+
+The immutable verification and byte-for-byte recovery pin is 01358c6b6cd9d36e0ad4f7b875fa09a440b22541. The original numerical source pin is 4a6b902be0435d828ebd3b4034ddeda1a48f6693. Keep the cap-and-rim observation, all numerical and supervisory sources, the parameter JSON, request, workflow, independent qualification records, and [the Run145/146 scientific conclusions and fixed-input reconstitution](2026-12-01-run145-run146-derived-summaries-complete-recovery.md).
+
+| Topic-relative generated observation | Bytes | Git blob | SHA-256 |
+|---|---:|---|---|
+| notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json | 61016 | 56f62176b0a3fa6e92bba3d9998731bbe2f2dfae | b55128d28d9826b24ee9cac6cc86cf2d02fca6f23e7a5468364747ab056fa895 |
+| notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json | 59248 | c19d0d85fa2e5db19d0245968eaa9f1373525a90 | 69aeeca2f1071aa4d41df280fcdb579f27b859b89a7ed9945d7098a2ef51d078 |
+
+Public run 46402887409, attempt 1, used joint-cartesian job 141793635164 and signed-sheets job 141793635476. Each original scientific child exited zero and returned 274 scalar lines. Each full six-stage table records accepted/attempted iterations 5/5, 5/5, 5/5, 6/6, 8/8, 10/10; each returned complete frozen-word checks at 17/33/65 phases with empty errors. The three fixed-metric refits accepted 6/8/10 steps. Each terminal index has all 69 phases, all 69 detailed entries, no phase errors, and seven meshes matching its index. No stage or terminal audit remains unread or pending in either of these two observations. This repaired Run145 really executed the scientific optimization; it is different from Run143's callback failure before its first iteration.
+
+| Family | Final family-return bytes / SHA-256 | Doubled maximum Gram | Sampled maximum curvature | Inverse normal-chord maximum | Held-ratio lower maximum | Maximum .865-ball shortfall |
+|---|---|---:|---:|---:|---:|---:|
+| joint-cartesian | 23178 / 3cfa3b1fef1e670e68d6551d3e92f89b542b97e2ecd648af9a78d570f52bfba2 | .43578750024610224 | 18.899661492001798 | 6.229235876278731 | .22858603426749274 | .24733214850003704 |
+| signed-sheets | 23155 / e82aac24cf95d87b0c1a4ad912cf03d3544c1acd024d9bab2d24fef4677419bf | .4899819608053032 | 5.829598962966984 | 3.6505652406962 | .23087070832034573 | .0665115678339474 |
+
+The initial sampled diameter was 8.610517091852683. Both inputs failed the metric target and sampled curvature/thickness requirements.
+
+The complete independent [numerical request](../computations/run145-r1152-moving-parallel-callback-repair-request.json) is 21123 bytes, SHA-256 7ec937e436e4a46bed91f9febee3ee7eefb305e0be65a136096cdcb0a5bfb402. Its scientific_inputs binds all ten Python files and the independent parameter JSON, 113207 bytes total. Every complete scientific file was read at the verification pin and matched its declared length, Git blob and SHA-256. The entry reads that one parameter JSON and its local imports; all later optimization states are deterministic outputs of earlier stages in the same invocation. Neither observation is an input. The ten control_only Git identities also matched the request, including supervisor 5ea23b95e1c3, finite receipt fe37e2e3df3, terminal collector 3f057c2a3f14 and workflow 035485d4464b. This control-tree check is distinguished from the complete byte/SHA verification of the scientific closure.
+
+The original runtime was Python 3.12.14, NumPy 2.2.6, SciPy 1.15.3, with single-threaded numerical libraries. From the repository root, each original family can be regenerated independently:
+
+    p=topics/visible-flex-larger-amplitude
+    export PYTHONPATH="$p/scripts/resume_20261130:$p/scripts/resume_20261129:$p/scripts/resume_20261128"
+    export PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+    for fam in joint-cartesian signed-sheets; do
+      python -u "$p/scripts/resume_20261130/r1152_run145_moving_parallel.py" --parameters "$p/computations/run145-r1152-moving-parallel-callback-repair-parameters.json" --family "$fam" --out "/tmp/run145-replay-$fam"
+    done
+
+For original wallclock/PID bytes, use git show 01358c6b6cd9d36e0ad4f7b875fa09a440b22541:topics/visible-flex-larger-amplitude/PATH for either listed path. The existing reconstitution also binds the exact observations at cc4d8851b3651e8abdbebd80bd87cf81fe53103a. The retained recover_completed_family_terminal_summaries.mjs --run 145 explicitly selects a fixed historical commit/path and checks each hash, independently of whether these two files remain at current HEAD. Restore the old paths first for any historical caller using a working-tree path. This does not assert a global consumer census.
