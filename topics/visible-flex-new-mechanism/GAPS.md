@@ -1,9 +1,8 @@
 # 离完成还缺什么
 
-新跑道现有一个实际完整闭球电影。在原宽 $.5$ 周期平带两侧各保 $.50$ 宽的真实共同负曲率肩，取 $K(v)=-(.055v)^2$、$P''=-KP$。这整宽 # 离完成还缺什么
-.50$ 的有边实体已证全时精确同 $g$、reach 至少 $.978$，九相两网实返细格全体 Gram 偏差 $<3.911\,10^{-11}$。把这两肩接到同一完整圆帽和实体返回后，整球有 $D_0<9.101$、全时 reach 至少 $.925$、$\delta_{\rm mat}>3.045$、$\delta_E>.00008$，初两弱材料线间所有路径长 $>8.55$ 而全时裸弦 $<8.35$。两自由帽和实际返回还须满足同一全闭 $g$。[双肩完整证明及实际全部六迹](results/R940-the-wide-racetrack-strip-continues-through-two-half-unit-common-saddle-shoulders-with-an-entire-normal-tube.md) · [真闭球、严格直径与两弱线全路径](results/R940-an-entire-thick-racetrack-sphere-carries-both-half-unit-isometric-saddles-and-the-macroscopic-closed-strip.md)
+在一张材料球面上寻找一个完整的有效等距圆作用，可以把一类达标闭族降为一次静态几何方程。新真初体有全周期的宽 $2.20$ 直柱，腰线的同一半径 $300$ 圆弧长 $6.20$。在其上的 $2.20\times2.20$ 材料座移动 $3.90$ 而始终由同一个空间刚姿传送；直径 $2.08$、深 $.055$ 的物理凹片随座移动。整参考 $D_0<9.062$、全时 reach $\ge.920$、$\delta_{\rm mat}>2.81$。若有整个球同一连续内蕴圆作用，负曲率肩迫它在整柱上恰为所需的弧移；在三轴宽不同且保坐标镜面的载体上，凸包的有限对称群使除有限相外 $\delta_E>0$。实际静态起点有 $116{,}994$ 个世界点和完整六迹；真正 $S^1$ 内蕴等距仍须通过改变软区取得。[完整单态几何、实刚座和静态方程](results/R940-a-single-rotational-metric-sphere-with-a-wide-moving-rigid-circular-seat-reduces-the-closed-isometry-problem-to-one-static-embedding.md)
 
-截至 2026-12-07 10:54 UTC，仍须构造一整个闭面在同一材料度量下的连续大幅弯曲，并在同一族上验证全管、标记位移与去标变化。新参考有完整、可复现的光滑初面和一阶必要量。现有计算尚未把这个初面推进到合格的非零相位。
+另一张跑道闭球电影在原宽 $.50$ 的周期平带两侧各保 $.50$ 宽的真实共同负曲率肩，$K(v)=-(.055v)^2$。这整个宽 $1.50$ 的有边实体已证全时精确同 $g$、reach 至少 $.978$。九相两网的细格 Gram 偏差 $<3.911\cdot10^{-11}$。接入完整高帽与空间返回后，整球有 $D_0<9.101$、全时 reach $\ge.925$、$\delta_{\rm mat}>3.045$、$\delta_E>.00008$，两弱材料线的真初内距 $>8.55$ 而全时裸弦 $<8.35$。$1{,}248$ 个真实硬标的 $778{,}128$ 对闭面路径定价未检出未来裸弦超出已知初路。自然材注册下整返回区和软帽的实际度量峰分别为 $.00322951$ 与 $4.891\cdot10^7$，补全同一度量仍是实质任务。[双肩的完整证明及全部六迹](results/R940-the-wide-racetrack-strip-continues-through-two-half-unit-common-saddle-shoulders-with-an-entire-normal-tube.md) · [整个闭球、严格几何与全部材料路径](results/R940-an-entire-thick-racetrack-sphere-carries-both-half-unit-isometric-saddles-and-the-macroscopic-closed-strip.md)
 
 ## 闭环面上的一个标量度量条件
 
