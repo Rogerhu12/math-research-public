@@ -1,0 +1,8 @@
+{
+  "source_commit": "f126d1833068da0c9d4d8e0a2fdde64f24bb4850",
+  "retained_current_manifest": "results/runs/47601112973/extension-47-rules-refresh/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2130,
+  "tracked_directory_before_bytes": 199963456,
+  "registry_sha256": "df7f183804d4f5f1a5b106f95bdc3c3d3e98b274452f614784abac994f3f9269"
+}
