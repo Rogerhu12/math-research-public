@@ -89,3 +89,17 @@ a_{-2}=-\epsilon\left(\frac{1+A x^2}{1+A}\right)^2,\qquad
 for f4=epsilon. This follows by integrating \(x a_{-2}'+(-2+2p(x))a_{-2}=0\) and imposing the boundary datum; all other first-order modes vanish. The [independent audit](../computations/larger_positive_spin_linear_audit.py) compares this expression to central differences of complete nonlinear solutions. As epsilon decreases .004,.002,.001, root's maximum errors were 6.997223e-6,1.749308e-6,4.373262e-7 at p=.17139786, and 1.443116e-5,3.607753e-6,9.019360e-7 at p=-.45005292169285915. The factor near four is the expected second-order central-difference error; both low directional first variations tend to zero.
 
 This result supplies an entire admissible positive metric, a genuine positive-disk equation, and actual independently reproduced disk diagnostics. The negative shoulder, full complementary boundary function, both low outputs, common Euclidean pose and the closed body's geometry remain to be solved together.
+
+## Actual public reproduction of all four whole sources
+
+[Public run 47802341193](https://github.com/Rogerhu12/math-research-public/actions/runs/47802341193), job 146571353718, completed successfully on 2026-12-07 at 10:40:02 UTC. Its actual pull/read 2235f12524160415f5d23e0f4cba29d0c40c940d produced empty differences for the root, topic and definition README files. Root read the full scientific stdout, all four source checks and artifact metadata. The actual environment was Python 3.13.18, Node 22.23.5, NumPy 2.3.5 and SciPy 1.17.0.
+
+| Reference disk order J / nr | Actual-coordinate Gram | Full-angle Gauss | Full reference-II difference |
+|---|---:|---:|---:|
+| 5 / 12 | 6.001463871491034e-10 | 1.2118861647536505e-7 | 1.11046728479e-7 |
+| 8 / 18 | 2.8232312057921364e-11 | 2.2909008023930255e-11 | 1.06241548892e-9 |
+| 11 / 22 | 2.8207655462575873e-11 | 2.4424906541753444e-15 | 1.04568864678e-9 |
+
+The unchanged reference input is fixed throughout these three discretizations. The final actual maximum and minimum principal curvatures were 1.4082460981276497 and .90712955350186. The reference comparison levels off near its independent older solver's error. The separate fixed nonround overhanging input returned Gram 3.6111669091684905e-11 and full-angle Gauss 1.8292192205393576e-9. Metric evaluation, the round overhang and both analytic linearization cases reproduced the independently executed findings above.
+
+Artifact 16052046237 contains 13 complete runtime files, 4,485 ZIP bytes, uploader SHA-256 2eb0aabce374330a77c59579116e417074a5769f8a505b9a22e5d0ee18691e23. This receipt uses the actual job outputs and provider metadata; no separate local ZIP download is claimed. These computations establish numerical checks for the stated complete disk sources and their separate literal inputs. They do not match a positive cap to the strong negative shoulder.

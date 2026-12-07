@@ -117,3 +117,20 @@ Root independently executed both literal cold inputs and the analytic-cylinder a
 | Cap/shoulder qq | 35.75622700945204 | 2.304336994723378 |
 
 The actual-coordinate Gram maxima remained 4.371280737390008 and 3.344860648347394 respectively. The cylinder test again approached 7.5 through 7.500005330915908, 7.500000083778827, 7.500000001310388 and 7.500000000019969. These cold inputs fail physical C² closure as well as the metric condition. Retained Fourier endpoint coefficients alone do not settle either requirement. The earlier 47796188747 receipt is specifically for the historical 9e95 source; public execution of this successor must have its own receipt.
+
+## Actual public return of the complete two-jet successor
+
+[Run 47799429469](https://github.com/Rogerhu12/math-research-public/actions/runs/47799429469), job 146561368385, completed successfully on 2026-12-07 at 10:22:35 UTC. The job's actual pull/read 2534aeb693036c43d48190cd749a63d69dc2210a gave empty root, topic and definition README differences. Node 22.23.5 authenticated all four complete source identities and reproduced both cold inputs and the analytic-cylinder test. Root read all scientific records and uploader metadata.
+
+The same literal 20-step wide design returned actual-coordinate Gram .4282013403112229, curvature 3.678759833564569 and twice center extent 3.2532132071652806, with product 11.967790076541405. Position/frame discrepancies remained .1054592187855222/.11190251739065217. The complete physical derivative discrepancies were:
+
+| Physical derivative gap | Actual 20-step return |
+|---|---:|
+| Hard/shoulder ss | .3510255350637474 |
+| Cap/shoulder s | .09102670106577886 |
+| Cap/shoulder q | .19386303425916046 |
+| Cap/shoulder ss | .07836163105382361 |
+| Cap/shoulder sq | .2363507748476004 |
+| Cap/shoulder qq | 2.384565203121796 |
+
+The complete cap alone had sampled Gram 8.416156416525273e-10 and Gauss 8.267285028784599e-8. The shoulder and weld still fail; the cap's small residual does not repair their actual metric and second-jet gaps. Artifact 16050815834 contains nine complete runtime files, 5,138 ZIP bytes, with uploader SHA-256 5445fe67e1f78fd0cae8f966481c1a83b794a1a47b3a0b320d71360663d239d5. The full generated 30-parameter return remains in this runtime artifact. This receipt is for source 291379 and relies on actual logs/metadata, without claiming a separate local ZIP download.
