@@ -476,3 +476,11 @@ root全文核最终30a23c1972a9c7c35baf1f410a5d1b94f6331410/blob75d7f41d82f50b7e
 11:44:18公实际pull至4354c19e86c795ad4c46563bb6d25d712fe7d8fe，11:44:25私至274c438e426634bffba311bcb76def8559115037；run47758374113/job146608033700。kummer附节11:48 CAS409后立即本地实pull失败502，继而11:48:52触发同run重试；11:49:21公实际pull至6e792b49100ded22d6cdba84e915a5f52475a7c4，11:49:28私至6bc4d43029ea6b234c1e4114cef0e8245363cdbb，job146610870069。这两份setup至cleaning完整日志root均亲读；每次公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均相同，无新增规则diff。当前私HEAD的QUEUE已回读本会话/2026-12-07进行中（blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c）。下一实际pull≤12:49 UTC。
 
 R2106已成功2a10e58c911f1b55c9aac35abc28df2f25a7b9e7/blob8ce7116eee4d64b9e85366b9dcc07fb3d003c34f并逐字回读；原H全文逐字归档至R2106，全部此前量词和待核输入保留。
+
+### 2026-12-07 11:59 UTC — R2108正平方c₄全层桥与62固定SS约化
+
+- **R2108**：[正平方c₄的全层极点与固定超奇异约化](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。原同一K由二处固定：v₂J3/6为i，8或≥14为M；任真裂极点q给每个实际pⁿ≤2√q+1，M支≤√q+1，故709极点全p37排。一般正c4全层λₙ=ψₙν̃，M中ν⁶=1；近模型log桥与R294.8付清p处，非仅残层推断。若2或3|ab，原全部异常素数落62固定非CM不变量SS素，计数O(X³ᐟ⁴)、倒数和有限；ab素6时只得同一J或J−1728的全P⁴接触（I选后者，M由mod3选），两个CM种子不能计入非CM上界。
+
+冻结源2bef7ba4a36c208866a6c32b9d442fb23a610957/blob0fefef5da0d4b6f775977c13c7d39787494f28cf全文root核，global/kummer独核形式群双向构造。root重新全文读R294/blob7c61522e67d84568afe1be9cce0581397af99a49，核(294.8)非约化Hasse保证s≥2h；近模型u=2s/3、u−h无挠球中的唯一log修正给群同态/逆/等变。残比和高层比的精确对齐、不同K_p同为未歧二扩的换轴、处处未歧主单位消去均已付。root BigInt实际枚举62整数，和BBM原十三CM表交空；Elkies原p131 TheoremB与BBM p2原页均亲读。709只固定Tate唯一59与2√709+1的理论核验，无原p扩扫。P⁴可同号是固定K的各pole χK(q)，未误把可变ν变成同一全P CM扭。
+
+R2107已成功206dace0cdce9683240a7233059eb1482b736a66/blob64026ecb706ebd29dd1eb5faa95fb8c5a3fb9e70并逐字回读。最新双实pull仍11:49:21/11:49:28，三规则blob未变，下一≤12:49 UTC。height继续原两stacky支的BS(p,p,2)输入，generalK与单极点/双极点继续，不因此计数结论结束。

@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2108**：[正平方c₄的全层极点与固定超奇异约化](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。原同一K由二处固定：v₂J3/6为i，8或≥14为M；任真裂极点q给每个实际pⁿ≤2√q+1，M支≤√q+1，故709极点全p37排。一般正c4全层λₙ=ψₙν̃，M中ν⁶=1；近模型log桥与R294.8付清p处，非仅残层推断。若2或3|ab，原全部异常素数落62固定非CM不变量SS素，计数O(X³ᐟ⁴)、倒数和有限；ab素6时只得同一J或J−1728的全P⁴接触（I选后者，M由mod3选），两个CM种子不能计入非CM上界。
+
 - **R2107**：[本原短式全部最高层的同一有理CM曲线](results/R2107-one-rational-CM-curve-at-all-primitive-Cartan-depths.md)。全互素整数A,B的原异常乘积P=∏pⁿ有同一C_E/Q使E[P]≅C_E[P]，原K=i/M且C_E只取2/3单位扭的一个有理同源类；真裂极点的同一π_q≡(6B/q) modP，故P²|q+1−(6B/q)a_q(C_E)。A=9x²时B奇行P²|x³、B≡±1；B=2v奇行3x³≡±1、v≡±1，均为全P单一符号。由此x=±5rʰ、任素r及h≥0、任B素于3x全p37；另一完整竖族的充分常数集相对密度>.9906。twice-odd全族的所有异常p还属固定j1296非CM曲线的SS素集，只有上密度0；Gaussian已空坐标不重复计数，其他primitive及一般输入未全排。
 
 - **R2106**：[正平方c₄的任一接触与全部整J](results/R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4-locus.md)。全J=m/n，若c₄正平方且m或m−1728n任一侧在6外全估值3倍，则全p37满；不限制2/3指数或分母。该类全部整J也全排，无接触条件；含全primitive A=−3w²、B任意互素。两真BVY母曲线在同一原E上，972全部35轨、非有理范数、9CM零系及62整参数均精确付；原全K进一步仅i/M。余支须p2mod3、非整且两接触均非6外cube，不能把本条件删掉。
