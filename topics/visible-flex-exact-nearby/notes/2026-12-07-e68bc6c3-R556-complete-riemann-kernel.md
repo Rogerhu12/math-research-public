@@ -138,3 +138,35 @@ The [actual field observer](r508_physical_material_integral/nonlinear_optical_ro
 | North | .024094 | .084521 | 1.769 | .394009 | 7.745 | 10.643271 | .387733 |
 
 These two real collar integrals and the radial-only full-band integrals above are separate contributions with overlapping domains. An estimate for the entire material band must use a single partition.
+
+
+### Integrable full potential on real slices and on complex angular strips
+
+At this same nonlinear four-mode rotation root write \(A=\int\sup_x|\ell U|\,d\tau\). The two complete halves give \(A_S<582.415,\ A_N<1265.427,\ A<1847.842\). In the fixed characteristic coordinate \(u=3(x+s)\), put \(\mathcal L=z r_- U\). The estimate on the complex strip is
+\[
+ \int\sup_{|\Im u|\le .00016}|\mathcal L|\,d\tau < 10^{41}.
+\]
+Both statements include the material time seams. The background poles of the full cosecant potential have been subtracted at both turning circles.
+
+For the exterior put \(R=(r_++r_-)/2,\ A_e(t)=\int_0^t z\), and use the material numerator in the preceding section. The pure radial difference on each of its nine groups is multiplied by the maximum of \(1/R\) over the intersecting exterior elements. In the signed material clock the remaining field numerator is
+\[
+ -Hq_\tau/(4q)-(D_0g)/2-g^2/4-Hg/2+qL+V,\qquad q=-k .
+\]
+Its per-element contribution is the absolute supremum times \(d\tau/(zR)\). The curvature labels propagated from the chosen end have \(e^{-d}/\bar Q\le r_{\Phi,\pm},s_\Phi/A_e\le e^d/\bar Q\), with the same bounds on both sides of each quantity. Here \(d\) bounds each partial log-density along either leg. The observer uses the smaller of the accumulated integral of \(\sup|H|\) and the directed R561 rate .256966. For a true endpoint label \(a\) in the curvature coordinate, with the real physical derivative bounds \(m,M,B,C\), put
+\[
+ e_a=\min\{(M/m)^2-1,\ (4MC/3+B^2)s_\Phi^2/m^2,\ 4MBs_\Phi/m^2\}.
+\]
+Writing the secant slope as the average of \(a'\) gives \(|a'_+a'_- /\operatorname{sec}(a)^2-1|\le e_a\) by the mean value and Taylor bounds. Thus the geometric numerator contributes at most \(5z(e^{4d}(1+e_a)-1)/(36RA_e^2)\). The opposite-end optical distance is at least .098 on the south half and .23 on the north, using both material action lower bounds and \(r_\pm>1/1.89\). This bounds the remaining one-pole versus cosecant difference. When the inward optical distance is at most \(S/2\), the latter difference is bounded by \(5(3/|\alpha|)^2/36\). The switching latitude is 5.45117 in the physical clock.
+
+| Half | Exterior closed elements | Inner full | Exterior weighted radial | Field | Geometric | Regular |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| South | 2750 | 8.473771 | 199.392019 | 24.786253 | 335.923091 | 13.839406 |
+| North | 3042 | 11.031004 | 1171.352359 | 4.101002 | 78.210935 | .731171 |
+
+The [exterior metric generator](2026-12-07-e68bc6c3-R556-exterior-metric-slices.mjs) verifies the signed physical metric input and retains the perturbed \(q_\tau\). The [field observer](r508_physical_material_integral/nonlinear_optical_exterior_mass.py) covers 512 closed angular cells on each element. It integrates the balanced central polynomial with both actual bubble powers. The third time derivative of the low increment costs below 24.425 south and 10.496 north by the four projected equations. The raw signed physical \(q_\tau\) in the displayed numerator is distinct from the error bound for the scalar velocity. The domain of the two root estimates overlaps the outer partition at every admissible moving root. Summing before decimal rounding gives the combined bound above.
+
+For the analytic estimate it suffices to use very coarse complex bounds. The .0008 characteristic strip above maps into \(|\Im y|<.004\) by the .060 estimate of R561. In particular \(|W|>.64,\ |B_{\theta\theta}|>.45\). Each original cosine coefficient of all six acceleration powers, the left value and velocity, and the two bubble coefficients has modulus below 3.254 in every panel intersecting \([4.66,6.24]\). The minimum panel length there exceeds .00000104. The observer checks these against the verified physical input. For time derivatives through three the formulas in its field evaluation therefore cost at most \(10^9\) per mode (the derivative of the quintic uses one inverse panel length). On the material strip of width .02, summing the 97 cosines costs at most \(97e^{96(.02)}\). A physical-angle disk of radius .001 maps inside the .02 material strip because \(|\partial_\theta y|<8\) there. Cauchy bounds up to three angular derivatives by \(3!/.001^3\) together. The low increment has physical degree nine and its third time derivative costs less than 25 on the real line, also on the root collars. Consequently \(K=10^{24}\) bounds all the field derivatives used here.
+
+The formula for the field numerator now gives \( |\mathcal L|<10^{175}t^{-5/2}\) on width .0008, where \(t\) is the distance to the nearer material turn. In detail \(1/w<1.02,\ |u_{\rm metric}|<1.1\), the Hessian entries and their first derivatives have size at most \(100K\), and \(W\) and its derivatives through the needed angular second order have size at most \(100K^2\). Thus \(|H|,|g|<10^8 K^3,\ |D_0 g|<10^{13}K^6,\ |qL|+|V|<10^{11}K^6\). The aligned root data and the exterior metric give \(q>.0017t,\ z<6\sqrt t,\ |q'|<22,\ |q''|<36000\). The root inequalities for \(\Re r_-\) and \(g_\tau'=r_-/r_+\) give \(|r_+|>.17,\ |r_-|<3\) and \(\min(\Re s,S-\Re s)>.014t^{3/2}\). Substitution in the two radial derivative terms and the full cosecant gives the asserted bound including the pole.
+
+On the real axis the two positive summands in the preceding inner proof have pointwise envelopes proportional to \(t^{-1/2}\) and \(t^{1/2}\). Their integral prices give \(|\mathcal L|\le5000t^{-1/2}\) there, since \(|\mathcal L/(\ell U)|=(1+r_-/r_+)/2<2.11\). Apply three lines on each half-strip with interpolation fraction \(1/5\). The root exponent becomes \(9/10\), giving a finite integral through the two genuine turns. On the exterior use Hölder on the two boundary norms, with real integral below \(2.11A\) and complex boundary price \(10^{175}(.00079999)^{-5/2}\) over length less than 1.56. This yields the claimed \(10^{41}\). The matrix-entry contour estimate above therefore applies after time integration with prefactor \(10000\cdot 10^{41}\) and exponent \(-.00016(.31J-3.12K_0)\) for any frequency thresholds \(J>K_0\).

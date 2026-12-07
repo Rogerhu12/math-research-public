@@ -6,11 +6,63 @@ from r508_material_scalar import Ball, Scalar, root_table
 from r508_material_inner import J, pol
 from r518_pointwise_root_body import angular_matrix
 from root_density_derivatives import diff
+from material_positive_poisson import intersect
 
 def mag(b): return float(np.max(b.mag()))
 def low(b): return float(np.min(b.c-b.r))-1e-14
 def hi(b): return float(np.max(b.c+b.r))+1e-14
 def bp(a): return Ball.endpoints(*a)
+def physical_fields(V,w,u,k,ex,whole=False):
+    # Bandwidth nine. Scalar, meridional and mixed angular differences
+    # on the full negative band relative to v_b from R556/R558.
+    # Undo Hessian normalization using w<1.724 and |u|<1.1.
+    qv,qp,qa=1.36e-8,6.7e-7,4.2e-8
+    qpp,qpa,qaa=.00010,.00010,.00010
+    e=[[qv,qa,qaa,9*qaa],[qp,qpa,9*qpa,81*qpa],[qpp,9*qpp,81*qpp,729*qpp]]
+    def plus(f,v,d):return J(f.a[0]+Ball(0.,v),f.a[1]+Ball(0.,d))
+    def pde(third):
+        v,p,q=(plus(V[0][a],e[a][0],(qp,qpp,third)[a]) for a in range(3))
+        a,pa,qa=(plus(V[1][j],e[j][1],(qpa,9*qpp,9*third)[j]) for j in range(3))
+        aa,paa=(plus(V[2][j],e[j][2],(9*qpa,81*qpp)[j]) for j in range(2))
+        aaa=plus(V[3][0],9*qaa,81*qpa)
+        W=2*v-(p*p+a*a)/(w*w)
+        if whole: W.a[0]=intersect(W.a[0],.630,4.426)
+        S=(q-u*p)/(w*w)-1;M=(pa-u*a)/(w*w);C=(aa+u*p)/(w*w)-1
+        if whole: C.a[0]=intersect(C.a[0],-7.61,-.386)
+        st=(qa-u*pa)/(w*w);mt=(paa-u*aa)/(w*w);ct=(aaa+u*pa)/(w*w)
+        Wt=-2*(p*M+a*C);Wtt=-2*(pa*M+p*mt+aa*C+a*ct)
+        det=S*C-M*M;F=det-k*W/(w*w);fw=w*w/(W*W.sqrt())
+        return locals()
+    x=pde(0.); m=low((-x['C']/(x['W']*x['W'].sqrt())).a[0])
+    if m<=.01:raise ValueError('mass')
+    # w²F/W^1.5 frozen projected equation; an independent uniform
+    # derivative price for the complete frozen column is supplied below.
+    b0=w*w*x['W'].sqrt()/(4*x['v']*x['v'])
+    cc=x['C']; frac=cc/cc
+    # Independent copies of the enclosed positive-quintic, original
+    # and varied backgrounds suffice for each fixed coefficient.
+    frozen=b0*frac
+    kwprime=2*mag(frozen.a[1])+10000*mag(frozen.a[0])
+    if kwprime>=1.e6:raise ValueError('frozen profile derivative')
+    ex['frozenPrime']=max(ex.get('frozenPrime',0.),kwprime)
+    fprime=mag((x['fw']*x['F']).a[1]);third=(fprime+2.136e-9*1e6)*2.646/m
+    ex['lowThird']=max(ex.get('lowThird',0.),third)
+    x=pde(third);W,S,M,C,det,F,ct,st,mt,Wa,Waa,p,a,pa=(x[i] for i in ('W','S','M','C','det','F','ct','st','mt','Wt','Wtt','p','a','pa'))
+    speed=-M/C
+    F.a[0]=Ball(0.,.00061)
+    det.a[0]=(k*W/(w*w)).a[0]+F.a[0]
+    da=st*C+S*ct-2*M*mt;Fa=da-k*Wa/(w*w)
+    H=u*S/C+p*F/(C*W);g=2*p*det/(C*W)-u
+    denSlope=ct/C+Wa/W
+    Ha=u*(st/C-S*ct/(C*C))+(pa*F+p*Fa)/(C*W)-p*F/(C*W)*denSlope
+    ga=2*((pa*det+p*da)/(C*W)-p*det/(C*W)*denSlope)
+    Q=-w*C/W.sqrt();Qlog=ct/C-Wa/(2*W)
+    la=-Wa/(2*W);laa=-Waa/(2*W)+Wa*Wa/(2*W*W)
+    L=(laa+la*la-Qlog*la)/(Q*Q)
+    wv=w*w*w*(2*k/(w*w*W.sqrt())+3*F/(W*W.sqrt()))/Q
+
+    return W,S,M,C,H,g,Ha,ga,L,wv,speed,Q
+
 def cuts(Z,caps,side,n):
     eps=1-2*side
     root=bp(caps[0]['root'])+Ball(0.,caps[0]['rootShift']+1e-14)
@@ -54,51 +106,7 @@ def cuts(Z,caps,side,n):
         for i in np.flatnonzero((Z.times[1:]>=left)&(Z.times[:-1]<=right)):
             lr=Ball.endpoints(max(left,Z.times[i]),min(right,Z.times[i+1])); rows+=1
             V=fields(i,lr)
-            # Bandwidth nine. Scalar, meridional and mixed angular differences
-            # on the full negative band relative to v_b from R556/R558.
-            # Undo Hessian normalization using w<1.724 and |u|<1.1.
-            qv,qp,qa=1.36e-8,6.7e-7,4.2e-8
-            qpp,qpa,qaa=.00010,.00010,.00010
-            e=[[qv,qa,qaa,9*qaa],[qp,qpa,9*qpa,81*qpa],[qpp,9*qpp,81*qpp,729*qpp]]
-            def plus(f,v,d):return J(f.a[0]+Ball(0.,v),f.a[1]+Ball(0.,d))
-            def pde(third):
-                v,p,q=(plus(V[0][a],e[a][0],(qp,qpp,third)[a]) for a in range(3))
-                a,pa,qa=(plus(V[1][j],e[j][1],(qpa,9*qpp,9*third)[j]) for j in range(3))
-                aa,paa=(plus(V[2][j],e[j][2],(9*qpa,81*qpp)[j]) for j in range(2))
-                aaa=plus(V[3][0],9*qaa,81*qpa)
-                W=2*v-(p*p+a*a)/(w*w)
-                S=(q-u*p)/(w*w)-1;M=(pa-u*a)/(w*w);C=(aa+u*p)/(w*w)-1
-                st=(qa-u*pa)/(w*w);mt=(paa-u*aa)/(w*w);ct=(aaa+u*pa)/(w*w)
-                Wt=-2*(p*M+a*C);Wtt=-2*(pa*M+p*mt+aa*C+a*ct)
-                det=S*C-M*M;F=det-k*W/(w*w);fw=w*w/(W*W.sqrt())
-                return locals()
-            x=pde(0.); m=low((-x['C']/(x['W']*x['W'].sqrt())).a[0])
-            if m<=.01:raise ValueError('mass')
-            # w²F/W^1.5 frozen projected equation; an independent uniform
-            # derivative price for the complete frozen column is supplied below.
-            b0=w*w*x['W'].sqrt()/(4*x['v']*x['v'])
-            cc=x['C']; frac=cc/cc
-            # Independent copies of the enclosed positive-quintic, original
-            # and varied backgrounds suffice for each fixed coefficient.
-            frozen=b0*frac
-            kwprime=2*mag(frozen.a[1])+10000*mag(frozen.a[0])
-            if kwprime>=1.e6:raise ValueError('frozen profile derivative')
-            ex['frozenPrime']=max(ex.get('frozenPrime',0.),kwprime)
-            fprime=mag((x['fw']*x['F']).a[1]);third=(fprime+2.136e-9*1e6)*2.646/m
-            ex['lowThird']=max(ex.get('lowThird',0.),third)
-            x=pde(third);W,S,M,C,det,F,ct,st,mt,Wa,Waa,p,a,pa=(x[i] for i in ('W','S','M','C','det','F','ct','st','mt','Wt','Wtt','p','a','pa'))
-            speed=-M/C
-            F.a[0]=Ball(0.,.00061)
-            det.a[0]=(k*W/(w*w)).a[0]+F.a[0]
-            da=st*C+S*ct-2*M*mt;Fa=da-k*Wa/(w*w)
-            H=u*S/C+p*F/(C*W);g=2*p*det/(C*W)-u
-            denSlope=ct/C+Wa/W
-            Ha=u*(st/C-S*ct/(C*C))+(pa*F+p*Fa)/(C*W)-p*F/(C*W)*denSlope
-            ga=2*((pa*det+p*da)/(C*W)-p*det/(C*W)*denSlope)
-            Q=-w*C/W.sqrt();Qlog=ct/C-Wa/(2*W)
-            la=-Wa/(2*W);laa=-Waa/(2*W)+Wa*Wa/(2*W*W)
-            L=(laa+la*la-Qlog*la)/(Q*Q)
-            wv=w*w*w*(2*k/(w*w*W.sqrt())+3*F/(W*W.sqrt()))/Q
+            W,S,M,C,H,g,Ha,ga,L,wv,speed,Q=physical_fields(V,w,u,k,ex)
             for name,b in [('H',H.a[0]),('g',g.a[0]),('Ht',H.a[1]+speed.a[0]*Ha.a[0]),
                            ('gt',g.a[1]+speed.a[0]*ga.a[0]),('Htheta',Ha.a[0]),
                            ('L',L.a[0]),('WV',wv.a[0]),('Qupper',Q.a[0])]:enclose(name,b)
