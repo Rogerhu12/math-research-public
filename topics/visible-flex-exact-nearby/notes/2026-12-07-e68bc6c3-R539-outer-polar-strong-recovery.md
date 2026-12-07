@@ -1,6 +1,6 @@
 # Weighted second derivatives of the actual radial Newton field on both polar collars
 
-Use either of the two R540 data $v_b+q_m+\Gamma a_m,w_b e^\Gamma$ with their simultaneous physical locks, and the selected intervals of [the physical shooting proof](2026-12-07-e68bc6c3-R540-first-order-physical-foot.md). The linear operator is the smooth-state derivative of the projected physical density $w^2F/W^{3/2}$, the original R539 slope-primitive cuts, the two scalar gauges and the two columns with coordinates $(16\,\delta\eta,\delta\kappa)$. Both moderate controls stay fixed. Write $z$ for the field component of the solution. The angular space contains $\cos(3j\theta)$ through $j=m$. Radial time and the two R484 nonlinear cap responses are continuous. The metric defines the orthonormal meridional and circular frame.
+Use $v_b-q_m+\Gamma a_m,w_b e^\Gamma$ at the two R540 control values, with the exterior auxiliary column frozen at the corresponding positive-quintic field. The phase conclusion of R540 applies to its positive-quintic input. See the [physical source sign and shooting coordinates](2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md) and the selected intervals of [the physical shooting proof](2026-12-07-e68bc6c3-R540-first-order-physical-foot.md). The linear operator is the smooth-state derivative of the projected physical density $w^2F/W^{3/2}$, the original R539 slope-primitive cuts, the two scalar gauges and the two columns with coordinates $(16\,\delta\eta,\delta\kappa)$. Both moderate controls stay fixed. Write $z$ for the field component of the solution. The angular space contains $\cos(3j\theta)$ through $j=m$. Radial time and the two R484 nonlinear cap responses are continuous. The metric defines the orthonormal meridional and circular frame.
 
 Put $t=0$ at either cutoff, increasing into the annulus. The southern collar extends to $T=2.3999999999$, the northern one to $T=3.0599999999$. The following upper bounds apply to **each** of $|(\nabla^2 z)_{ss}|,|(\nabla^2 z)_{s\theta}|,|(\nabla^2 z)_{\theta\theta}|$, for every physical angle and all points on both indicated collars. The compact source is the actual change of the physical Gauss row on adding the two moderate shells, with the physical R540 tangent operator still used. The whole source includes the original Gauss load, both polar discrepancies and both gauge rows.
 
@@ -11,7 +11,7 @@ Put $t=0$ at either cutoff, increasing into the annulus. The southern collar ext
 |7|Whole|$.000447375$|$.000357828$|$.000062915$|$.000077124$|
 |7|Compact|$.000008779$|$.000006997$|$.000001164$|$.000001373$|
 
-The receipt gives the function and the two gradient bounds separately. These are estimates for the actual first **linear** correction at the smooth R540 lock. The middle interval, the increase of the nonlinear residual, and simultaneous maintenance of the two phases under node correction need their own estimates.
+The receipt gives the function and the two gradient bounds separately. These are estimates for the actual first **linear** correction at the negative-quintic comparison field. The middle interval, the increase of the nonlinear residual, and simultaneous maintenance of the two phases under node correction need their own estimates.
 
 ## Projected equation and full boundary operator
 
@@ -52,7 +52,7 @@ $$
 $$
 In particular $\||D|g^\circ\|_2\le.15Y(0)+.09\|h\|_2+7.25 e_1+.62e_0$ and $|g_0|\le.060Y(0)+.50\|h\|_2+7.4e_0$. These use $n\le21$ only on the **projected remainder**.
 
-For the whole physical source take the actual signed polar moments individually from the R506 low-source receipt, converting to the squared norm with $2\sum_{j=1}^m$. Add the change in the primitive on moving from $v_b$ to $v_b+q_m$. The R536 bounds for $\|q\|_\infty,\|q_\tau/w\|_\infty,\|q_\theta/w\|_\infty$ are respectively $2.849424\,10^{-12},2.047814\,10^{-11},2.437\,10^{-12}$. The full mean and nonmean estimates for $g^*$ above show that the normalized change costs at most
+For the whole physical source take the actual signed polar moments individually from the R506 low-source receipt, converting to the squared norm with $2\sum_{j=1}^m$. Add the change in the primitive on moving from $v_b$ to $v_b-q_m$. The R536 bounds for $\|q\|_\infty,\|q_\tau/w\|_\infty,\|q_\theta/w\|_\infty$ are respectively $2.849424\,10^{-12},2.047814\,10^{-11},2.437\,10^{-12}$. The full mean and nonmean estimates for $g^*$ above show that the normalized change costs at most
 $$
  .23\big[2.2918\,10^{-11}/w_c+.098(3m)(2.437\,10^{-12})/w_c+.482(2.849424\,10^{-12})\big]+2\,10^{-11}.
 $$

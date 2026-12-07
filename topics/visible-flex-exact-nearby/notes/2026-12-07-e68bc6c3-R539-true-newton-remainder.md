@@ -1,13 +1,13 @@
 # The actual complete radial Newton step has a smaller nonlinear residual
 
-Fix the two inputs of [R540](2026-12-07-e68bc6c3-R540-first-order-physical-foot.md), each at its own two simultaneously locked physical phases. Use the smooth $X_0=(v_b+q_m+\Gamma a_m,\eta,\kappa)$ with the R540 metric, and additional $\eta=\kappa=0$. Let $\mathcal N$ be the actual annular density, the two exterior slope primitives of [R539](2026-12-07-e68bc6c3-R539-primitive-node-jacobian.md), and the linear material gauges. The genuine R484 caps take the whole Dirichlet trace. Retain physical cosine harmonics $0,3,\ldots,3m$ in the tests and scalar directions and freeze the complete exterior auxiliary profile at $X_0$. Let $L=D\mathcal N(X_0)$ and $h=(z,\delta\eta,\delta\kappa)=-L^{-1}\mathcal N(X_0)$, including the two parameters. In the material $H^1(d\tau\,d\theta/(2\pi))$ product with parameter norm $|(16\delta\eta,\delta\kappa)|$, one has
+Fix the two pairs of control parameters from [R540](2026-12-07-e68bc6c3-R540-first-order-physical-foot.md). Use the smooth comparison field $X_0=(v_b-q_m+\Gamma a_m,\eta,\kappa)$ with the R540 metric, and additional $\eta=\kappa=0$. Let $\mathcal N$ be the actual annular density, the two exterior slope primitives of [R539](2026-12-07-e68bc6c3-R539-primitive-node-jacobian.md), and the linear material gauges. The genuine R484 caps take the whole Dirichlet trace. Retain physical cosine harmonics $0,3,\ldots,3m$ in the tests and scalar directions and freeze the complete exterior auxiliary profile at the original positive-quintic R540 input. See the [physical source sign and shooting coordinates](2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md). Let $L=D\mathcal N(X_0)$ and $h=(z,\delta\eta,\delta\kappa)=-L^{-1}\mathcal N(X_0)$, including the two parameters. In the material $H^1(d\tau\,d\theta/(2\pi))$ product with parameter norm $|(16\delta\eta,\delta\kappa)|$, one has
 
 | $m$ | $\|h\|$ | $\|\mathcal N(X_0+h)\|_{*}$ |
 |---:|---:|---:|
 |3|$2.259053\,10^{-9}$|$3.2370\,10^{-14}$|
 |7|$4.439324\,10^{-9}$|$1.9748\,10^{-13}$|
 
-All entries are strict upper bounds. The first column of prices is the [actual signed linear recovery](2026-12-07-e68bc6c3-R539-signed-first-projection.md). Each second entry concerns one new scalar and metric, with its new true cap traces and outward slopes. The original values of the two physical phases concern $X_0$. The remaining weak projections, a nonlinear zero, and retention of the phases after the step require further work.
+All entries are strict upper bounds. The first column of prices is the [actual signed linear recovery](2026-12-07-e68bc6c3-R539-signed-first-projection.md). Each second entry concerns one new scalar and metric, with its new true cap traces and outward slopes. The original values of the two physical phases concern the positive-quintic R540 input. The remaining weak projections, a nonlinear zero, and retention of the phases after the step require further work.
 
 ## Field and metric terms
 
