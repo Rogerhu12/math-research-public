@@ -159,3 +159,5 @@
 - [闭球与闭环面的有限材料角 Fourier 展开刚性](results/R940-a-closed-surface-with-a-rotational-metric-and-finite-angular-Fourier-coordinates-is-a-surface-of-revolution.md)。旋转型度量下，径均曲率联立全局 Hopf 微分迫使完整嵌入为旋转面。
 
 - [材料分支 Gauss 生成函数与整球唯一法向闭合方程](results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md)。五个完整实形已保存，最小真度量误差峰为 2.263×10⁻⁷，相应材料 RMS 下界为 .03827。大幅候选仍失败。
+
+- [新非恒强弧的整周共同度量可达 $4.36$ 宽、reach 至少 $.944$；两强轴内球给未知闭补的直径停止线](results/R940-two-long-periodic-common-metric-saddle-shoulders-have-reach-0944-and-a-sharp-necessary-diameter-test-for-the-closed-carrier.md)。
