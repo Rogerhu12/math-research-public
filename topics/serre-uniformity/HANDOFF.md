@@ -10,6 +10,10 @@ Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，继续全部原
 
 ## 最新完整证明
 
+**R2112应用补充：共同幂与原分点塔上的完整截面群**（已证明）：[完整证明](results/R2112-common-power-sections-over-the-original-division-towers.md)。任$(P,6)=1$，原两点曲面在$z=t^P$基变后仍恰为$\mathbf ZQ_+\oplus\mathbf ZQ_-$；允许所有三处分歧指数素于$P$的代数常数域，含$\mathbf Q^{ab}$及$P=p^h$时原$C/A_b$两完整分点塔的合成。四个ramified Prym分量在三处的惯性排尽新同变Hom，两点高度格行列式付整基和全部分点。具体原参数的专化跳秩仍未受约束，绝对$p$界未付。
+
+源7712363b5c92df3dc0d3e8a645b40122d20ff030 / 4e9bcf5cef48fe04c81f29c465e23968d1e3551e全文15128字符已根核。三处四簇的五个genus P−1分量、完整C_P惯性、degree3商、单重τ角色中央化子、图全为t-vertical、双纤维解消和IV挠下降均核；两点1/6正交高度及index·tors=1逐算。Bouw–Wewers3.4/4.5/4.6与Shioda8.6/8.7主源已根直接读。常数域每有限层需在固定三处e素P；原两曲线在3潜好，分点惯性仅2/3，允许非固定原完整塔，仍不宣专化rank界。
+
 **R2114应用补充：分裂辅助指数与同一有理三下降**（已证明）：[完整证明](results/R2114-split-auxiliary-orders-and-the-actual-rational-three-descent.md)。原共同指数含满足条件的split辅助素$\ell$时，每个指定准确阶给非立方估值，顶层LTE抵消逐素扣除；$\ell=31$可含首个$3\cdot31p$阶。同一$C_3^N/\mathbf Q$在两个原纯三次域上均未分歧、全部指定标记处分裂，并在实际$A_B$上给$t\times N$的有理$\varphi$-Selmer矩阵，秩$\le t-1$。$t\ge N$，粗核下界至多一；任大相容支撑及绝对$p$界仍留。
 
 源901f36f5457b3f80b5640a925dae3b411aecc8fa / eefaab8639602e7d5156da43b5d7900df5d75f72共19118字符/19122B，根全文核。旧core9d2faf48/22244af5确为全文前缀，未默改。Chevalley两个/一个分歧处、整定向范数唯一素、两标签的全三幂根、一般d的真实LTE、两个原三次域的同一marked quotient均核；Lemmermeyer2013 Th1原证明已直接读。真有理下降明确s=√−3、iφ=[s]、dual i⁻¹=[−s]；y−B原为对偶下降，经过M上确切同构才给同一局部line。Hilbert矩阵两split行等号、全局一关系及restriction/corestriction均核。由于t≥N，未宣称下界随N增长；rank0时只到真Sha[φ]，无有限Sha假设。
@@ -24,7 +28,7 @@ R2114单立方根首p相位、实际三深、统一缺层及Runge四篇均已完
 
 1. height marked genus源56d951326ad694d56ab79dccbc1dc388b544ce69 / 8be84c2da7ce4d70c3eedf5157d6efedd5c9f9f5，9426B已根全文取到，仍须根逐论证。普通genus下界不重记；其新增为所有原pole同一相位及2/3/p/a⁴−b⁴同时标记，不以实际S自身的同义conductor测试宣称排点。
 2. kummer继续实际CM反向接触的整坐标/三次互反及同一b约束；只合既知单q条件不单计全局进展。新的确切原排族必须给全部假设和同一inverse消费者。
-3. global专责全局：共同幂曲面的generic同态/截面精确性在核，height独核产品商。任何generic rank结果不代替实际专化的一致rank上界；固定有限Frobenius条件的CRT相容也不构造异常例。原自扭Brauer全族变p门仍开放。
+3. global共同幂/原分点塔的完整一般截面群已正式，见上；继续原专化或原自扭Brauer的全族反向门。固定有限Frobenius条件的CRT相容不构造异常例。
 4. CM大小与三下降ce930c61/76e46b5a、37249字符仍待根全文；BF2206 Cor2、BT2506.03465v2 Th1.1已核，Nelson/Wan未全审不消费。
 
 ## 剩余全称门与校准

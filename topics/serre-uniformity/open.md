@@ -8,7 +8,9 @@
 
 ## 当前必须保留的输入
 
-R2114分裂辅助指数已接到两个原标记类群和实际有理三下降矩阵，见[完整证明](results/R2114-split-auxiliary-orders-and-the-actual-rational-three-descent.md)。$t\ge N$，粗核下界至多一；仍缺这个指定矩阵的逆约束，非零Selmer/Sha不排异常p。一般指数、浅层及任大相容支撑继续。
+共同幂曲面在原C/A_b分点常数塔上也已严格只有两条原截面（见results的R2112完整证明）。具体参数的跳秩不必延拓为截面；仍须专化的反向输入或真秩上界。
+
+分裂辅助指数、两个原标记类群和有理三下降矩阵已付（见results）。$t\ge N$，粗核下界至多一；仍缺指定矩阵的逆约束，非零Selmer/Sha不排异常p。一般指数、浅层及任大相容支撑继续。
 
 R2115已付原自扭Kummer的NS可除性、低亏格检测障碍和单高权tautological零。仍须同一原对象的高亏格/非tautological消费者或全族变p Brauer界；固定p/K界不足，见[完整证明](results/R2115-self-twist-brauer-detection-and-the-weight-of-the-original-point.md)。
 

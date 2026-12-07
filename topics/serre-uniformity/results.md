@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2112应用补充：共同幂与原分点塔上的完整截面群**（已证明）：[完整证明](results/R2112-common-power-sections-over-the-original-division-towers.md)。任$(P,6)=1$，原两点曲面在$z=t^P$基变后仍恰为$\mathbf ZQ_+\oplus\mathbf ZQ_-$；允许所有三处分歧指数素于$P$的代数常数域，含$\mathbf Q^{ab}$及$P=p^h$时原$C/A_b$两完整分点塔的合成。四个ramified Prym分量在三处的惯性排尽新同变Hom，两点高度格行列式付整基和全部分点。具体原参数的专化跳秩仍未受约束，绝对$p$界未付。
+
 - **R2114应用补充：分裂辅助指数与同一有理三下降**（已证明）：[完整证明](results/R2114-split-auxiliary-orders-and-the-actual-rational-three-descent.md)。原共同指数含满足条件的split辅助素$\ell$时，每个指定准确阶给非立方估值，顶层LTE抵消逐素扣除；$\ell=31$可含首个$3\cdot31p$阶。同一$C_3^N/\mathbf Q$在两个原纯三次域上均未分歧、全部指定标记处分裂，并在实际$A_B$上给$t\times N$的有理$\varphi$-Selmer矩阵，秩$\le t-1$。$t\ge N$，粗核下界至多一；任大相容支撑及绝对$p$界仍留。
 
 - **R2115：原二次自扭Kummer的检测次数与原点权重**（已证明）：[完整证明](results/R2115-self-twist-brauer-detection-and-the-weight-of-the-original-point.md)。任非CM E/Q和原异常p>37，其自扭Kummer有真p主算术Brauer类、NS秩19及判别式16。若有理曲线上的正规化评价非零，则几何像D∈pNS、p_a(D)≡1(modp²)，逆双覆盖满足p|g+1且每个分支点度数被p整除；光滑有理曲线和所有低亏格覆盖均评价零。原非CM点的单个高权Sym^rH¹⊗有限Artin无不变量，直接标记的tautological Chow投影也零；同权两份只留标量，不能借任意高权非消失反消原权二零。全族变p界仍缺。
