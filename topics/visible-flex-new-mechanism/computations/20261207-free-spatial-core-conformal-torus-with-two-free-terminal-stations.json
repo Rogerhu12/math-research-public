@@ -1,0 +1,26 @@
+{
+  "source": "topics/visible-flex-new-mechanism/scripts/r940_test_registered_thick_torus_deformation_with_a_free_space_centerline_and_unprescribed_terminal_stations.py",
+  "source_blob": "2e9f5447cba8bdd145e79729e45395a9823451e2",
+  "harmonic_source": "topics/visible-flex-new-mechanism/scripts/r940_solve_the_registered_conformal_density_and_period_matrix_of_an_entire_marked_torus_movie.py",
+  "harmonic_source_blob": "0ab87e27e26cc1f9e37934dce57a7a8c8b6a3b60",
+  "initial_harmonic_translation": [
+    0.18,
+    2.89
+  ],
+  "fit_times": [
+    0,
+    0.5,
+    1
+  ],
+  "work_harmonic": 18,
+  "work_material": 16,
+  "work_geometry": 16,
+  "guard_geometry": 28,
+  "held_harmonic": 64,
+  "held_material": 64,
+  "held_geometry": 48,
+  "normal_radius": 0.316,
+  "iterations": 10,
+  "damping": 0.003,
+  "material_marks": "Fixed canonical (0,pi) and (pi,pi); all terminal world positions free. Enforce a positive increase of the actual chord in the joint residual."
+}
