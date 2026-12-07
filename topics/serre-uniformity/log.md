@@ -77,3 +77,13 @@ R2111首次CAS13:23:24 UNKNOWN，失败对象4225bf0acc1865547b15986e235af706ab1
 初版99fce0524b1a6e911600cb9b7e30322712fef1b2/blob5c21699a5ce63ec71501e0b5619482138ee95ae3，最终ff7fb6be21544261244f1cc6cbbf9687a34598b8/blob52436c56ab541f37888cfb7315f799f3d256a723均根全文直接读。root独核t/−t消偶后v_qS≥v_qn/p、所有u同时取同q位、norm/content整n、Parseval Jacobi精确p、原实际a的共轭地板及全类型均值。R1928与R1947全文再核，六次H处改用D₆(T₅/₇)真消子，原CM高度(2)直接核，未把整J窗挪给任有理J。height全链独核，global独核真两核/完整局地深度。原谱维数和旧短格不另编号；新消费者为同一三核W及整n精确常数。
 
 R2111主体重推已成功7834b062309192d2713a5348bd3de5de00730e01/blob31b0483f5a909859ddca3fb182f1dcc842191118逐字回读；初次4225bf0acc1865547b15986e235af706ab1ad033未落地，fresh H仍逐字R2110版后才重建。H本次压缩前逐字归档。
+
+## 2026-12-07 13:52 UTC — R2112同一原有理点的Selmer转移与质量下界
+
+- **R2112**：[两个原点与同一CM Selmer的极点质量界](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。J=−432(u²−v²)²/(uv)²、uv素6，两个显示点的类在每个真实pʰ转入同一M扭Selmer；u,v>1时原点独立，准确p位/每极点阶全付。任原秩r有dim Selₚ≥r−t，纯根域Q(R¹/ᵖʰ)上保(Z/pʰ)ʳ。两指定类的阶m≳p²ʰ((G+W)/H)²≳p²ʰ/(1+t)²有效；若全零则t≳pʰ、log uv≳p²ʰlog(pʰ)且非裂/接触/最大极点质量≲H/pʰ。t≤1直接给有理Selmer非零；仍未把非零Selmer误作异常素排除。
+
+源80148b31a42d5c2430762ec74c1f249ae25a395f/blobdc787c85892a9561de256d5dec7026928050b120及6455e7902aab11cc95248edcebea53213c509d43/blobd0bdd40a94a0d1a1a300f853b5949e3d357d91f5根全文独核，kummer另核。root直接读Petsche Th2 p259、Vasiu–Zink Cor1/2低e情形与Baker–Petsche Prop4 p8。局部Q_T真pʰ次、p位先低e下降再限制纯根域、仿射除点群非超可解及先除点后选分量区间均完整支付。没有把高维Selmer或Szpiro假设变成p绝对界。R2111§4上次成功7ae79cfd4483d3e418dabbd52b4241834699acde/blob3be43946875f7f87f832b8e47dddadf45c39df90逐字回读；本次仅修其一个段落三处行内数学定界符。
+
+R2112首次CAS13:52:55 UNKNOWN，失败对象2f39a0d17b1972f40878951e926b1bf01d8d7022；同调用即刻重跑真实双库pull，全稿/五元保留。
+
+2026-12-07 13:53:10 UTC公库实际git pull --rebase成功HEAD712eb30f229e7d04c35fee05e889e3dd44d94bf1；13:53:18私库成功HEADb1bb88dbbbbd3fcaa1faae930746c8f9bc3db70a。run47758374113/job146685012618完整setup至cleaning日志root亲读。实际git对象给公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤14:53 UTC。

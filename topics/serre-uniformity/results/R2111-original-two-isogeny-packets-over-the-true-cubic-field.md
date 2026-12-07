@@ -168,7 +168,7 @@ Finally the regular representation of $S_3$ is $1\oplus\delta\oplus W^{\oplus2}$
 
 复处 root 直接重读并核对 [R1928](R1928-one-torsion-projection-full-j-height.md)（blob bdc9e05c3f3a55f1d9c1d401b31de243c8479f68）和 [R1947 §3](R1947-short-integral-hecke-operators-and-near-linear-original-height.md)（blob a270ccd8c2acbbded80f0fb6da1834583db72e45）的整对应/全 Jacobian 周期论证。这里只将原有限表示换为三二核的增广表示 \(W\)。挠点在 \(H\) 上，不能沿用只对二次域的平方 Frobenius 消子：此处实用 \(D_6(T_\ell;\ell)-1-\ell^6\)，取 \(\ell=5,7\) 的乘积同时杀全部挠，再在**整个** Jacobian 周期格中用同一短路径。这不为单个全纯微分假设离散周期群。
 
-R1947 式(2)已对原始最大阶型证明同一固定频率的 conic/Kloosterman 二阶矩；本节不重复登记该计算。新增的是每个大阶 (d) 的归一 Ramanujan 误差、真实三核的 (b_\alpha) 计数以及原 (D_K) 的消费者。末节均值补充固定实际复频率 \(a\)，精确化二次 Gauss 展开为两个参数皆非零的 Kloosterman 和。若 \(d\ge8\sqrt p\,2^{\omega(d)}\)，令 \(b_\alpha\) 为该型中原三邻差全挠的复系统数，则
+R1947 式(2)已对原始最大阶型证明同一固定频率的 conic/Kloosterman 二阶矩；本节不重复登记该计算。新增的是每个大阶 \(d\) 的归一 Ramanujan 误差、真实三核的 \(b_\alpha\) 计数以及原 \(D_K\) 的消费者。末节均值补充固定实际复频率 \(a\)，精确化二次 Gauss 展开为两个参数皆非零的 Kloosterman 和。若 \(d\ge8\sqrt p\,2^{\omega(d)}\)，令 \(b_\alpha\) 为该型中原三邻差全挠的复系统数，则
 \[
  b_\alpha(1+\log^+|J|)\ll p^2\log(2p).
 \]

@@ -4,6 +4,9 @@
 
 ## 新增结论
 
+- **R2112**：[两个原点与同一CM Selmer的极点质量界](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。J=−432(u²−v²)²/(uv)²、uv素6，两个显示点的类在每个真实pʰ转入同一M扭Selmer；u,v>1时原点独立，准确p位/每极点阶全付。任原秩r有dim Selₚ≥r−t，纯根域Q(R¹/ᵖʰ)上保(Z/pʰ)ʳ。两指定类的阶m≳p²ʰ((G+W)/H)²≳p²ʰ/(1+t)²有效；若全零则t≳pʰ、log uv≳p²ʰlog(pʰ)且非裂/接触/最大极点质量≲H/pʰ。t≤1直接给有理Selmer非零；仍未把非零Selmer误作异常素排除。
+
+
 - **R2111应用补充：整分母与全型反向二择**：[同一R2111 §4](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。原S₃二挠、任J符号/分母，若某偶PS真g的三邻差全挠，则n^(1/p)|C_{p,d}≤p^((p−1)/4)、h(J)≪p²logp，C为明定Bessel范数的整数content。超过界或非整真深度2/另有更大异常素，全部偶高阶PS在同一F增秩。固定复频的均值另给bα(1+log⁺|J|)≪p²logp；整J及D_K≤p^(2−δ)仅o(p²)失原秩，正J小D_K更给单W双零多数。整个n与同一g/频率均保留；全增秩一侧、任变D仍未绝对排。
 
 
