@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1280**。此前全部公式、完整审稿和执行史在[截至 R1279 的逐字交接](notes/2026-12-07-handoff-through-r1279.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1281**。此前全部公式、完整审稿和执行史在[截至 R1280 的逐字交接](notes/2026-12-07-handoff-through-r1280.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -16,17 +16,15 @@ R1264 全部充分大研究素数均有 $v f_{p-1}\ge s$。固定级数 $F_R$ �
 
 R1265–69 的 cyclic/Igusa/Drinfeld、全 Kronecker strip、Tsuji 提升及 Cartier–Hecke 已核。三角界给 $v m_{j(p+1)}\ge s-j$、$v m_{j(p+1)-1}\ge s-j+1$。无穷惰 $p$ 有正 $m_{p+1}\notin p^3$ 或负 $m_p\notin p^5$ 足够。完整窗口见逐字归档。
 
-R1268：同秩二 $E_{24}$ 的三层 $K_2$ 类由真正 72/2592 标记、Weil fibre、六阶 flex 及全部 $p$ 端确定。二次互易和所有非 $p$ 端消去已付，须证原全局类非零。R1270 在 $E_{37^3}$ 把原 class 降至 $\mathbf Q(\sqrt{37},\mu_N)$ 或 $\mathbf Q(\sqrt{-111},\mu_N)$；两个指定 $p$ 端互负。原阶与完整 74 点数组保留；互补因子在旧标记上的贡献仍须计入。
+R1268–72 保存 $E_{24}$ 与 $E_{37^3}$ 的阿贝尔 $K_2$ 类、全部旧标记及固定六次域或二次域下降，以及高斯两单位的非零有向边界。原三位全局类与本处亏量的无穷非零待证。
 
 ## R1271–73 与已撤回的重数
-
-R1271 的两高斯原单位给 $13+\sqrt{170}$ 的非零有向边界；原二阶杯积与此线的全局比较仍开。R1272 将秩二 $E_{24}$ 的完整六处 Brauer 类降到 $\mathbf Q((2/3)^{1/6})$，三层即保原阶；须证无穷研究素数上该类非零。
 
 [R1273 的完整证明](results/R1273-the-exact-honda-first-shell-and-true-selmer-corank-in-both-native-rows.md)。对 $E_{\pm506}$ 置 $\pi=-p,d=p+1$。整水平标架为 $A,B$，$\tau_{\rm per}=B/A$。全部首层 cyclic 商给 $\alpha=u_C^{d}$；在完整物理共轭 local 模上 $b_v(X)=\sum_{a\ge1}m_{ad-1,v}X^{a-1}$ 被 $X-\alpha$ 整除。深层只有平均式。
 
 **勘误必须保留。** 完整原留数为 $\operatorname{Res}m A^n(AB'-A'B)/B^{n+1}\,du$。55df1bac 少一个 $A$；已在 a7a731e2 撤回共同二重根及 $P(-1),P'(-1)$ 的额外推论。修正负整权角投影仍成立。完整留数在下述两行及其估值中已使用。
 
-令 $r$ 为整个通常 $p^\infty$-Selmer 的 corank，$s$ 为模 $p$ Selmer 维数。对 $a=p^t$，实际正、负两条正规化 Honda 行均满足 $v_p(T_\pm(a))\ge r(t+1)$，在零的渐近 Taylor 系数至 $r-1$ 阶全为零。全局正行的 augmentation 是原 finite Kummer 杀子；负行使用原物理单位的外系数共轭复形，两行在 wild 群的权同为 $(\rho/\bar\rho)^{ad}$。坏通常主部结合 Selmer corank parity 分别给 $r\ge4,5$。短窗多项式分别为 $\bar\mu_h a^h/h!$，$h=4,5$，尚无横向上界控制首系数；这不恢复已撤回的二重根。
+$r$ 是整个通常 $p^\infty$-Selmer 的 corank。$a=p^t$ 的两实际 Honda 行满足 $vT_\pm(a)\ge r(t+1)$；渐近 Taylor 至 $r-1$ 阶全消。正/负坏分别有 $r\ge4,5$，短窗为 $\bar\mu_h a^h/h!$（$h=4,5$）。两行保持真实 $\rho/\bar\rho$ 权。
 
 ## R1274 与实际同步
 
@@ -50,8 +48,10 @@ R1275 的两原中央值在同一正密度剩余类上特征零同时非零，�
 
 未刊的同角色比较以 $E_{-8}$ 给一个增广值非零的第二个原杯积。目标二阶与参考零阶之比和固定四元数 $D_{3,\infty}$ 的首角矩仍在审核。保留全部旧 $2,3$ 处权。
 
-**实际同步。** 2026-12-07 21:01:40 UTC 实际 git pull --rebase --autostash，读 origin/main **213b3ff80941efe29d94b1ef7e2d4ac4215fe3c5**，相对 20:58:54 UTC 的 888ae12a 两 README 差异空，blob b9484a59/b886e004。此前同步账目在逐字归档；19:35 核私 QUEUE 仍进行中。R1279 已推 d8448a128b01715e1cd22364fee3a8aa9a93ddc6。下次实际 pull 不迟于 22:01:40 UTC。
+## R1281 的两整扭标记及固定 CM 纤维的范数差
 
-补充实际同步：2026-12-07 21:06:26 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **10ddce16c1191c02ff49da57ed50973afd5949da**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
+[完整证明](results/R1281-the-original-jacobi-quotient-its-ordered-tame-boundaries-and-the-exact-norm-defect.md)及[独立证书](scripts/check_original_jacobi_old_translation_separation.py)。原 $E_1$ 与其 2 同源商给 $r=R_J^2/c$，在全部 4646400 个原旧标记上 $r(P)\notin\mathbf Q^{\rm ab}$，同范数 $557$ 的两实际读值之商非根单位。各有序 tame 边界完整确定，$\pm P$ 的无权对数总和仍消。运动 Weil 互易将扭点除子严格保为 $-8\,\mathrm{div}\Phi$；原 $[14168]$ 的 124 维行列式模 $512579$ 为 $470995$，证明不同非挠点的旧扭平移只在指定 $E[2]$ 轨相交。因此对每个充分大惰 $p$，固定 CM 纤维上的完整范数商减一在特殊纤维泛点的估值恰为 $\min_T v_p\log_E T$。原点值仍为一。相对变形中另有两对趋向 $O,U$ 的碰撞零极，须保留；R1277 指定原矩尚待比较。
 
-补充实际同步：2026-12-07 21:06:48 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **10ddce16c1191c02ff49da57ed50973afd5949da**，相对10ddce16两README diff空。非快进时立即rebase重试。
+**实际同步。** 2026-12-07 21:06:26 UTC 新 blob:none 部分克隆并实际 pull；21:06:48 UTC 再次实际 git pull --rebase --autostash。两次读取 origin/main **10ddce16c1191c02ff49da57ed50973afd5949da**，根及本题 README 与固定 blob b9484a59/b886e004 均无差异。21:01:40 及更早各次实拉记录均在逐字归档。19:35 核私 QUEUE 仍在进行。R1280 已推 73733ca2fc2f2c2203ca4e7d920133c7ac84d82d。下次实际 pull 不迟于 22:06:48 UTC。
+
+补充实际同步：2026-12-07 21:09:50 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **01aabffd865223bafba8c6e08537964ccb205561**，相对10ddce16两README diff空。非快进时立即rebase重试。
