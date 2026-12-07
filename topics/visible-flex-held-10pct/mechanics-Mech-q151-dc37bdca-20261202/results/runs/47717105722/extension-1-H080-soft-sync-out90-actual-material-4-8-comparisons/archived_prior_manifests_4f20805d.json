@@ -1,0 +1,8 @@
+{
+  "source_commit": "a0b7296e7a2c8744ea5e0a5d6f31c7cf8e6b1624",
+  "retained_current_manifest": "results/runs/47717105722/extension-1-H080-soft-sync-out90-actual-material-4-8-comparisons/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199105059,
+  "registry_sha256": "71120def36befe7adc0276723ca4f901b07fd0ac82b7092e60771e992b768d15"
+}
