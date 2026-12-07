@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2075：两个原低阶三次比较的导子窗**：[R2075](results/R2075-first-prime-exclusions-for-the-two-original-low-division-comparisons.md)。原K=k₂=M，θ=χ₂χ_J^{±1}两真实非平比较（即M∛U、M∛V，U+V=16）：θ₂或θ₃有一处平时，任意分母f≤p^{3/4−ε}全排；θp非平时即使2、3均野，任意分母f≤p^{1/3−ε}全排。全部适配型的整J窗均为f≤p^{1−ε}。Hamilton–Hurwitz真野三c≤2、54倍挠及原2-old额外a_{n/4}逐项支付；两处均野且θp平和超大导子仍开。
+
 - **R2074：任意原K的裸三次角色整性窗**：[R2074](results/R2074-integrality-windows-for-the-bare-cubic-character-over-every-original-cartan-field.md)。非立方且三进立方的原J、真实裸θ：两取向θ与θ(ε_K∘Norm)的F=max(f,f′)≤p^{3/4−ε}迫整；仅偶型即给全部p、任意K且无D限制的f≤p^{2/3−ε}迫整。奇型在HK真实下降为A_g^{ε_K}(H)的θ部分；同q八个Möbius交换子迫单parity支撑≥c p^{1/3}。接R2070整数D_K^{3/4}f≥p^{1−o}，全有理fD_K≥p^{3/4−o}；未全排大D或大导子。
 
 - **R2073：圆分底上完整六塔不交及大塔联合独立**：[R2073](results/R2073-cyclotomic-disjointness-of-small-and-large-towers-and-joint-large-prime-independence.md)。全部非CM E、全部足够大p、任意原分母，A=Qab上A(E[6∞])∩A(E[p∞])=A；对任意有限大素集合T，大素完整塔在A上给全直积，阈值不依|T|。实际2进最大阿贝尔域与C₃固定行列式纤维消余配对，R1947/R1318/R1332/R2055关末二次；大塔的≥5纯惯性、任意支撑三角、互反律二部分逐项付，pro-Sylow再付深核。不是仅两两不交，亦不排单个孤立异常p。

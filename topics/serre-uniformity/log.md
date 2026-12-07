@@ -102,3 +102,13 @@ R2073成功推送373d055da89a84b4e595b47400159cde5b5cf714（update_ref success=t
 
 R2074的CLI初提交f406f79c及重放68fd257286117bb9d063e8c77fd63ee0b77276f6均因主线并发被拒，未发表。root实际公pull于05:35:41 UTC读ac5fdefc51360542c89a56f10421ab08e3caf478，05:39:44再次实际rebase成功至本地68fd2572，两README不变；第二次push后环境offline。私pull退出137（merge signal9），未计成功。随即恢复既有只读双库run47758374113/job146426842829，完整logs根审：公05:43:20 UTC实际pull HEAD67ec1c576494f68765cab98aa591cecf11073104；私05:48:46 UTC实际pull HEAD9480db08bd0ce6f0de8cea29583da4094f8cef95，三README blobs均不变。下一实pull公不晚于06:43、私不晚于06:48 UTC。
 R2073正文于05:35通过实际git show逐字核验，blob f17c4304be35c763e86b6f17ff4c14bca9caf951；API限流后的失败回读现已补齐。
+
+
+## 2026-12-07 — R2075：两个真实低阶比较和原二处老形式
+
+- **R2075：两个原低阶三次比较的导子窗**：[R2075](results/R2075-first-prime-exclusions-for-the-two-original-low-division-comparisons.md)。原K=k₂=M，θ=χ₂χ_J^{±1}两真实非平比较（即M∛U、M∛V，U+V=16）：θ₂或θ₃有一处平时，任意分母f≤p^{3/4−ε}全排；θp非平时即使2、3均野，任意分母f≤p^{1/3−ε}全排。全部适配型的整J窗均为f≤p^{1−ε}。Hamilton–Hurwitz真野三c≤2、54倍挠及原2-old额外a_{n/4}逐项支付；两处均野且θp平和超大导子仍开。
+
+三份冻结源45de1dd7593af593ed7fed927005bb03c4879fca、cbbd5ac2c767becdb385d211453e5962b29d8ea2、76b97dc4aa284191b3d10c8cc95d7f7db6041697全文根审。三平使用真实有向6p源的两个PS奇偶；野三/二平由Hurwitz单位的F4取向阻逆轴并在c≤2的真顶点选Std₃线，完整3均匀子权保留。原2-old高频额外a_{n/4}不能省：有限处净列n/4<r，无穷处逐行先前频率为零，分别真实消去。54挠的二惯性与三形式群轨道均核。全有理p非平窗口先付den=o(p^{4/3})再用两种原周期，不从该den界直接迫整。两野且p平尚无适配秩零周期，原全量词继续。
+
+
+R2074正式成功68ec2e209ed4a8f1228686994a3bf5dd5d23d4af，已按提交逐字核正文（blob7973b3dd4542f5431db01cc0affcaa0a4626ffe2）。kummer05:52:05 UTC实际独立稀疏本pull --rebase fast-forward至该头，两README blobs不变，覆盖其05:47 Contents409后未完成的CLI恢复。私QUEUE在05:48实际pull头9480db08bd0ce6f0de8cea29583da4094f8cef95再读，blob eff862edee6a40a7f1cda2b0b07516b23ec0398e，仍为本会话进行中。
