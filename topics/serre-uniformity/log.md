@@ -408,3 +408,17 @@ R2099已成功adfd93759acbd2ca336736d271cdae353627959a/blob5dd2704ed8250e144bd87
 dc62c12b/blobfc71f77e与6b09f9f3/blob159ce49f两完整源根核，kummer独审两者通过。root亲读BVY刊本§2全归一化、Th1.5、Cor3.3、Lem3.4/Prop4.1：C2和左3指数0/3无α1例外；p∤ABC、真原始互素及层2/18的5/7例外逐项付。原三处root复核循环几何惯性的忠实性与二挠C2，三歧支实际K−3/−6全排；原2迹零的全部提升与模3真旋转二号比较无pmod4限制。R20全文blob809851d4、R5全文blob70ac11ba再次核；R1940已全文直接核。正平方整边界root另以原432有限互素因子JS完整枚举得[−216,1728]，先前真实PythonF23计数−6；不扩扫原p。负平方Bennett–Chen刊本页709Th1完整直接读，a,b正互素、n≥3与真实分母指数严格匹配。
 
 R2100成功5eca18bf148572b5f7823777adfa9d5313e929e4，逐字核blobad2d88ec2a6d221bd6d2b71c99685a427f95657d。height二型最终源0857305f/blob2f7e12ca含b6u5真Tate同一负号补，root待全文；八线单因子666bdc源global独审通过，尚不提前当全排。
+
+## 2026-12-07 — R2102：全部二型与同一原曲线的同时符号
+
+- **R2102：完整二处反向表与全深度四次界**：[R2102](results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md)。任原p>37的v₂J不能为1/2/5/7/10/11；全局部表区分真e3/6、e4、e8及好二扭的迹±2/0。k为二挠号、D=|disc k|，b8、b12、b6u1，以及b6u5且J<1728或n非平方时，全部实际商的最高层积P²≲εD^(1/2+ε)，一次同一群元素全负；正J平方分母的b6u5只遗漏K₂=−k₂局部镜像类。K=k在2裂当且仅当b0，且原E[2]整局部群平凡。负平方c₄的U,V同奇子支全p37排，无m立方前提。常数无效、D可变大，未成绝对界。
+
+root完整读0857305f/blob2f7e12ca，逐核几何A₄的四种真惯性、模3投射忠实性、C₃的2处价约束、好二扭F₂逐点迹，以及e4的Q(i)中心化子/非交换Klein四元表。FK原Prop8和Prop6直接读；三处奇极点的所有原K惯性平与同一τ独立核，正J平方分母保留的两个歧类没有混同。kummer先前独核局部分类。全层界严格用R2090单一共同负号式，不拿平均界当四次界。
+
+2026-12-07 10:09:19 UTC公库实际git pull --rebase成功HEAD1e3b20c96092c2d42ea0e0be052183b670ebb0ce；10:09:25私库成功HEAD2fa7b0b8636f83d81d787e9838b026d5e737443e。run47758374113/job146553915752的完整实际日志root10:14读，10:21恢复上下文又核；公根blob b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。私QUEUE在该实HEAD再次直接读，仍本会话2026-12-07进行中。下一双pull≤11:09 UTC。当前执行终端offline，持续用可用接口推进。
+
+R2101已成功58120fd3ab1dcb4562a6e4d935725a6c511867fd并逐字核blobf88447d5df88edd22a67a6ccd6d2b5020289963c。逐字归档此前HANDOFF至R2101，不撤回既有结论。
+
+10:23 API读取rate limit403，无R2102写入；height同期单note写也返回403。10:28退避读取恢复；两本地实际pull各40s无输出exit124，明确不算成功。立即rerun只读实际pull任务，2026-12-07 10:29:21 UTC公库实git pull --rebase成功HEADd7f476efd57f5cb1f4ac92b12e70222555b5c29f；10:29:26私库成功HEAD8149a612eb04e8312147c66be8cd8bf5023a9102。run47758374113/job146565455332完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714全未变。下一双库实pull≤11:29 UTC。 新日志从setup到cleaning全文根读后再从fresh主线重建写入。
+
+R2102首次CAS10:31:08返回UNKNOWN，提交357f7bdf20a9804742b244819dfbe5cc08370917未落地：后续fresh534420ea的H逐字仍R2101，R2102页不存在。立即触发并全文根读新双pull：2026-12-07 10:31:23 UTC公库实git pull --rebase成功HEADbdb6243ff9f9ec4ac3f2fe15a1960a9a2ecd050a；10:31:31私库成功HEAD0bb68776ed316371411e9ab4406034a872f22176。run47758374113/job146566637707完整日志root已亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714全未变。下一双库实pull≤11:31 UTC。 从新的main基树重新建commit，不复用失败树。

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2102：完整二处反向表与全深度四次界**：[R2102](results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md)。任原p>37的v₂J不能为1/2/5/7/10/11；全局部表区分真e3/6、e4、e8及好二扭的迹±2/0。k为二挠号、D=|disc k|，b8、b12、b6u1，以及b6u5且J<1728或n非平方时，全部实际商的最高层积P²≲εD^(1/2+ε)，一次同一群元素全负；正J平方分母的b6u5只遗漏K₂=−k₂局部镜像类。K=k在2裂当且仅当b0，且原E[2]整局部群平凡。负平方c₄的U,V同奇子支全p37排，无m立方前提。常数无效、D可变大，未成绝对界。
+
 - **R2101：立方原分子上的正负平方c₄全排**：[R2101](results/R2101-signed-square-c4-and-a-cubic-original-numerator.md)。原既约J=m/n若m有符号立方且c₄∈±Q×²，则全部p>37满射，任意K/分母/支撑；因此任c₄∈±平方的非CM曲线对全部p>37、p1mod3满射（R15自动立方）。正平方参数J=432(a+b)²/(ab)的全系数行由BVY付，最后真原三惯给Q₃根和2+b−3z=0mod9降18；三歧K仅−3/−6，−6由R2097，−3以原二迹/三挠域排，故p2mod3同样有效。负平方归一无2/3余因子的V²+X⁶=B^p，Bennett–Chen全解排；整边界−216/1728由完整因子证书和a₂₃=−6付。一般c₄类及p2mod3非立方m仍留。
 
 - **R2100：同一原理想类、双边本原素与六个完整短式族**：[R2100](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。非整n=B^P及任|t|<2n、(t,n)=1给虚F中精确类阶g|P；每e|P/g,e>1迫两端2n±t各有不同r_e²，且2e|r_e−χ_F(r_e)，跨e/两端全异。432|m且0<J<1728时F=[c₄]，逐最高层或由见证或由同一类阶支付；任非整J可作四域八邻数。所有y²=x³+x+C、x³+3x+C，以及x³+3d s²x+C（d19/43/67/163，supp s⊂6d）的非CM成员全排p>37，全部整边界864/432/1296以同一F23迹−4/−6/8付清；另x³−3x+C、C3mod6由差4的真Tate两幂全排。变化类群/双侧支撑仍开。
