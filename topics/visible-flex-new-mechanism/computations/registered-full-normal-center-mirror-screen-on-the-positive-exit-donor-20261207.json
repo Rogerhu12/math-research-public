@@ -1,0 +1,21 @@
+{
+  "source_script": "scripts/r940_price_the_complete_sphere_of_mirror_orientations_for_the_entire_saved_positive_exit_donor_and_its_normal_centers.py",
+  "source_git_blob": "718a95fb1bdf658af844fceee49ca194f0e0dea8",
+  "dependency_blobs": {},
+  "input_artifact": 16027235643,
+  "input_size": 8386917,
+  "input_sha": "6b1f6480a344f08d13c365781b77e0f98ec27e252b1c0df7ec93e46e6a570e37",
+  "member": "actual-positive-exit-complete-disk.npz",
+  "geometry_definition": "47743566618 without rerunning transport",
+  "radii": [
+    [
+      43,
+      100
+    ],
+    [
+      4,
+      9
+    ]
+  ],
+  "subdivisions": 5
+}
