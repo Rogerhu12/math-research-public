@@ -1,0 +1,105 @@
+name: Visible exact finite two-phase Euler control
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r538-finite-euler-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-exact-r538-finite-euler-e68
+  cancel-in-progress: false
+jobs:
+  finite-euler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Partial clone, actual pull, and compare both rules
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config credential.helper '!gh auth git-credential'
+          mkdir -p "$RUNNER_TEMP/r538/cache"
+          previous=$(git rev-parse HEAD)
+          git pull --rebase origin main
+          if ! test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2 ||
+             ! test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12; then
+            git diff "$previous" HEAD -- README.md topics/visible-flex-exact-nearby/README.md
+            exit 78
+          fi
+          git rev-parse HEAD | tee "$RUNNER_TEMP/r538/pulls.txt"
+          gh run download 47685692130 -R "$GITHUB_REPOSITORY" -n r487-final-27cddce-86e3bde-47685692130 -D "$RUNNER_TEMP/r538/cache"
+          python -m pip install --quiet numpy
+      - name: Evaluate every closed real germ cell at all finite amplitudes
+        run: |
+          set -euo pipefail
+          task_dir="$RUNNER_TEMP/r538"
+          notes=topics/visible-flex-exact-nearby/notes
+          task_src="$notes/r508_physical_material_integral"
+          check_rules() {
+            previous=$(git rev-parse HEAD)
+            git pull --rebase origin main
+            if ! test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2 ||
+               ! test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12; then
+              git diff "$previous" HEAD -- README.md topics/visible-flex-exact-nearby/README.md
+              exit 78
+            fi
+            git rev-parse HEAD | tee -a "$task_dir/pulls.txt"
+          }
+          c=$(find "$task_dir/cache" -name physical-input.v8 -type f -print -quit)
+          test -n "$c"
+          node --max-old-space-size=2048 "$task_src/physical-time-input.mjs" "$c" "$task_dir" --jets-only
+          metric=$(git ls-tree -r HEAD "$notes" | awk '$3=="b844742506799542ecd964a445608022326d098d" {print $4; exit}')
+          test -n "$metric"
+          node "$notes/2026-12-07-e68bc6c3-R538-bump-six-derivatives.mjs" "$task_dir/bump.json"
+          PYTHONPATH="$task_src" python -u "$task_src/finite_thin_euler.py" "$task_dir" \
+            "$notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json" \
+            "$notes/2026-12-07-e68bc6c3-R498-narrow-physical-turning-means-receipt.json" \
+            "$metric" "$task_dir/euler.json" --power 48 --amplitude 100000000 --angles 512 --cells 32 \
+            > "$task_dir/euler.log" 2>&1 &
+          worker=$!
+          previous_time=$(date +%s)
+          while kill -0 "$worker" 2>/dev/null; do
+            if [ $(( $(date +%s) - previous_time )) -ge 2600 ]; then check_rules; previous_time=$(date +%s); fi
+            sleep 35
+          done
+          passed=0
+          wait "$worker" || passed=$?
+          tail -15 "$task_dir/euler.log"
+          test "$passed" = 0
+          check_rules
+          result="$notes/2026-12-07-e68bc6c3-R538-finite-thin-euler-receipt.json"
+          sync="$notes/2026-12-07-e68bc6c3-R538-finite-thin-rule-sync.txt"
+          cp "$task_dir/euler.json" "$result"
+          cp "$task_dir/pulls.txt" "$sync"
+          git add "$result" "$sync"
+          git commit -m "Certify the actual R536 thin phase control over its finite amplitude box"
+          until git push origin main; do
+            check_rules
+            cp "$task_dir/pulls.txt" "$sync"
+            git add "$sync"
+            git commit --amend --no-edit
+          done
+      - name: Retain only the new evaluator diagnostics temporarily
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r538-finite-euler-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r538/euler.log
+            ${{ runner.temp }}/r538/euler.json
+            ${{ runner.temp }}/r538/bump.json
+            ${{ runner.temp }}/r538/pulls.txt
+          retention-days: 1
