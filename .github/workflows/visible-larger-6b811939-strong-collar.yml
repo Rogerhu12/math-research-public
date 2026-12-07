@@ -1,0 +1,117 @@
+name: Strong-waist exact collar and true characteristic cones
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-strong-collar.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/r1330_waist_characteristics.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1330_strong_circular_collar.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1304_round_port.js'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  exact-collar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/r1330_radial_codazzi_budget.py
+            /topics/visible-flex-larger-amplitude/computations/r1330_waist_characteristics.py
+            /topics/visible-flex-larger-amplitude/computations/r1330_strong_circular_collar.py
+            /topics/visible-flex-larger-amplitude/computations/r1304_round_port.js
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/strong-collar"
+          git fetch --filter=blob:none --depth=1 origin ba92368d979bba77bc70a1d1f6d38f7bf7ab8f00
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/strong-collar/read-commit.txt"
+          git diff ba92368d979bba77bc70a1d1f6d38f7bf7ab8f00 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/strong-collar/rules.diff"
+          test ! -s "$RUNNER_TEMP/strong-collar/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/strong-collar/source-commit.txt"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Restore the authenticated waist scalar input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api /repos/Rogerhu12/math-research-public/actions/artifacts/16030906875/zip > parent.zip
+          echo '01c470f825dd43a9bd8afaa94fc602c2ca8495553efcb56c80a16d92f15ac12a  parent.zip' | sha256sum -c -
+          python - <<'PY'
+          import gzip, hashlib, pathlib, zipfile
+          wanted = '03eed60fe7cdffa2c74337872e568d25c65c1749c585430724dadceba470c07e'
+          found = False
+          with zipfile.ZipFile('parent.zip') as archive:
+              for member in archive.infolist():
+                  if member.is_dir():
+                      continue
+                  body = archive.read(member)
+                  if member.filename.endswith('.gz'):
+                      body = gzip.decompress(body)
+                  if hashlib.sha256(body).hexdigest() == wanted:
+                      pathlib.Path('material.packet').write_bytes(body)
+                      print('material.packet', len(body), wanted)
+                      found = True
+                      break
+          assert found, 'missing authenticated 03eed packet'
+          PY
+          sha256sum material.packet > strong-collar/input-sha256.txt
+      - name: Run both complete rational kernels
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          sha256sum "$C/r1330_radial_codazzi_budget.py" "$C/r1330_waist_characteristics.py" "$C/r1330_strong_circular_collar.py" "$C/r1304_round_port.js" > "$RUNNER_TEMP/strong-collar/source-sha256.txt"
+          python "$C/r1330_waist_characteristics.py" "$RUNNER_TEMP/material.packet" | tee "$RUNNER_TEMP/strong-collar/cones.log"
+          python "$C/r1330_strong_circular_collar.py" "$RUNNER_TEMP/material.packet" | tee "$RUNNER_TEMP/strong-collar/whole-collar.log"
+      - name: Reconstruct the identical radial metric at increasing resolution
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          node --version | tee "$RUNNER_TEMP/strong-collar/node-version.txt"
+          for n in 97 193 385; do
+            node "$C/r1304_round_port.js" "$n" 0 48 | tee "$RUNNER_TEMP/strong-collar/refinement-$n.log"
+          done
+          node "$C/r1304_round_port.js" 193 1 48 | tee "$RUNNER_TEMP/strong-collar/midpoint-fine.log"
+          node "$C/r1304_round_port.js" 97 0 48 "$RUNNER_TEMP/strong-collar/annulus-t0.obj" 0 | tee "$RUNNER_TEMP/strong-collar/t0.log"
+          node "$C/r1304_round_port.js" 97 1 48 "$RUNNER_TEMP/strong-collar/annulus-tmid.obj" 0.7853981633974483 | tee "$RUNNER_TEMP/strong-collar/tmid.log"
+          node "$C/r1304_round_port.js" 97 0 48 "$RUNNER_TEMP/strong-collar/annulus-t1.obj" 1.5707963267948966 | tee "$RUNNER_TEMP/strong-collar/t1.log"
+          python - <<'PY'
+          import hashlib, os, pathlib
+          root = pathlib.Path(os.environ['RUNNER_TEMP']) / 'strong-collar'
+          lines = []
+          for f in sorted(root.glob('annulus-*.obj')):
+              data = f.read_bytes()
+              assert len(data) < 5_000_000, f.name
+              lines.append(f'{hashlib.sha256(data).hexdigest()}  {f.name}  {len(data)}')
+          text = '\n'.join(lines) + '\n'
+          (root / 'mesh-sha256.txt').write_text(text)
+          print(text, end='')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-exact-strong-collar
+          path: ${{ runner.temp }}/strong-collar/
+          if-no-files-found: warn
