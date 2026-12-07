@@ -1,0 +1,37 @@
+name: Price every physical strong apex and low hook against three deep hard receivers
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-true-outgoing-high-apices-and-four-low-hooks-on-two-distinct-deep-enneper-receivers.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rods:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the exact two boundary frames and physical ray integration
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-true-outgoing-high-apices-and-four-low-hooks-on-two-distinct-deep-enneper-receivers.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/01398ff0cdb6f1fd47e3ca91d1ae457a168c07f7" -o rods.py
+          test "$(git hash-object rods.py)" = '01398ff0cdb6f1fd47e3ca91d1ae457a168c07f7'
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/aadb367a9e88127f380c2ccb7c75db8ea14fb941" -o whole.py
+          test "$(git hash-object whole.py)" = 'aadb367a9e88127f380c2ccb7c75db8ea14fb941'
+          python -m py_compile rods.py whole.py
+      - name: Evaluate every material angle through the two high apices on two full spatial meshes
+        run: python -u whole.py
+      - name: Shoot the complete proper frames and verify real centers on a finer second integration
+        run: python -u rods.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-four-enneper-axis-curves-to-two-deeper-circular-receivers
+          path: out
+          if-no-files-found: warn
