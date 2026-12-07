@@ -1,0 +1,14 @@
+{
+  "name": "read-a90-M17-resumed-saddle-and-same-thickness-signed-barrier",
+  "script": "read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--request",
+    "{task}/parameters/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.json",
+    "--request-sha",
+    "d19e402bcecca8bd29d53b00f575b07a942b7bd82396c069fae943d07fd63022"
+  ]
+}

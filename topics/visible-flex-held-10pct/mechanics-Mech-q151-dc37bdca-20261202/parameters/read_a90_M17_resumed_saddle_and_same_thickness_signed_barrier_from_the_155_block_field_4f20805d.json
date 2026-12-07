@@ -1,0 +1,33 @@
+{
+  "run_id": 47751453902,
+  "job_id": 146405063747,
+  "archive": {
+    "run_id": 47751453902,
+    "job_id": 146405063747,
+    "source_commit": "0d5b100bb756e75ee2ceba7781a59637b6a7fd8f",
+    "archive_id": 16044743943,
+    "archive_bytes": 8412313019,
+    "archive_sha256": "53ba57872b34ac39c59845115be8f11e1c167f39b20090284c06608b6a3d603c",
+    "archive_name": "q151-extension-47751453902-1-a90-M17-saddle-after-155-original-G3-blocks-and-the-accepted-well"
+  },
+  "producer_entry": [
+    "scripts/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.py",
+    "1b063193cce525b679c7106206599fa072d1a0ab66e5261c5cd40dea3fbbe53a"
+  ],
+  "producer_request": [
+    "parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.json",
+    "5376103d3e13a25d7909e1ef54951876ac851bfa57ccc68a7ea91835eab41b8f"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d_job.json",
+    "58ce610ad3cd916635eb5f857b9068ae8b302d3a5ba87cda5737c6924baf0555"
+  ],
+  "reader": [
+    "scripts/read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d.py",
+    "6f4d92b453d37b06e6e57f757ee63cb5c6067f88d06ac5a32f562cf84fa536f4"
+  ],
+  "original_reader_request": [
+    "parameters/read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d.json",
+    "ce6f16adaf0acd69e9b3d07dd4bccdee180c9fdc5a0fb13e64272ce370e7bd95"
+  ]
+}

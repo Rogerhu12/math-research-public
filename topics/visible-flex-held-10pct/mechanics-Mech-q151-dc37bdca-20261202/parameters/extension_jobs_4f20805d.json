@@ -1,28 +1,20 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "340: finish the remaining 159 G3/4096 tiles and independent G5/2048 source of the accepted 270-degree spring-held field. Reuse its signed primary gradient and surface extrema; measure radial and angular face-grid changes at the same field.",
+  "purpose": "341: receive the actual a90 M17 saddle continuation from its completed archive, and compare the signed same-thickness total, membrane and bending differences against the retained M15 pair without recomputing accepted fields.",
   "jobs": [
     {
+      "name": "read-a90-M17-resumed-saddle-and-same-thickness-signed-barrier",
+      "script": "read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.json",
-        "--plan-sha256",
-        "df2a4d51232d6a2347502b1aeb24d5ba1f869bfc0e24bbd5f05e0fcbc9494498",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "2",
-        "--kernel-cache-mib",
-        "14000"
-      ],
-      "name": "H080-soft-free270-finish-two-terminal-sources-and-check-both-face-grids",
-      "script": "contact_H080_soft_free270_3023_complete_independent_sources_and_face_grids_after_2455_tiles_4f20805d.py"
+        "--grid-dir",
+        "{grid}",
+        "--request",
+        "{task}/parameters/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.json",
+        "--request-sha",
+        "d19e402bcecca8bd29d53b00f575b07a942b7bd82396c069fae943d07fd63022"
+      ]
     }
   ]
 }
