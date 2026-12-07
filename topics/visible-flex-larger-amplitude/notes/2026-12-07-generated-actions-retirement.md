@@ -149,3 +149,26 @@ These bind the complete input words, environments, original stage budgets and ev
 After restoring each full request's environment, Run56's entry is scripts/resume_20261128/bent_half_transfer_flare_phase.py, with --params computations/bent-half-transfer-flare-phase-design-v1.json, --geometry-source scripts/resume_20261126/r793_prebent_transfer_and_shared_heads.py and --export-source scripts/resume_20261128/closed_body_mesh_r772_terminal.py. Run54 uses scripts/resume_20261128/bent_prebent_waist_phase.py, --params computations/bent-prebent-waist-phase-design-v1.json, --geometry-source scripts/resume_20261126/r791_prebent_lever_waist_two_jets.py and the same export-source. Set --out to a runtime directory and keep each request's complete original protocol.
 
 For either exact compact observation, use git show 65d888d927689c276f8e579a575d2a5544cd219e:topics/visible-flex-larger-amplitude/notes/PATH into a runtime directory, and verify the table's SHA-256. The ordinary deletions preserve Git history. Inspected Run70/150/152 nonterminal records remain; none is called a complete return or retired here.
+
+## Run39b: retire only its fully returned generated observation
+
+On 2026-12-07, root read the complete Run39b mathematical/failed-flow report, its full terminal observation, the original request and delivery, and the original-byte identity table. Run 46148134174/1, job 140988582395, source a38135aea53800ecf8dd1a31119cc08c02b683f1, scientific PID 2768 returned naturally with code 0 at 2026-11-28T13:18:38Z. All 148 prescribed material-path/tangent-map integrations returned, with no failed path and 52 actual chart crossings. This completed numerical experiment fails the metric requirement; its sampled maxima 2150.246171967102, 336.21278829858846 and 1245.8329312709147 and all interpretation limits remain in the unchanged full report.
+
+Only notes/run39b-bent-body-flow-46148134174-1.json (72716 bytes, Git ffea3a6132ef501cf22b9572bca32aa6ea7ae224, SHA-256 4edfafc1eb4d178f67760e2d2ceb4025e359101a54554d2af27a206a0218283a) is retired from the current tree. Its exact bytes remain at fixed commit 6c439547bcf216e9c2f825ef41a31991f7377425. Restore with git show 6c439547bcf216e9c2f825ef41a31991f7377425:topics/visible-flex-larger-amplitude/notes/run39b-bent-body-flow-46148134174-1.json and verify the identity before consuming it. This is not the earlier 82958-byte layout: the complete original-byte table still gives that version at Git 3ad6ca7b30d73a548b106dafb99189c88beaf287, SHA-256 27d755c34e5572873a783b65eac7e1a878dfcb9e13e7bc5880237c79907791d8 and fixed 49e5b216aed4a3da04ad8cf66e20458d8c03c12a.
+
+The full notes/2026-11-28-run39b-actual-material-flow-complete-launch.md remains, with only a fixed-history link and restoration addendum. The complete request remains at computations/run39b-bent-body-flow-request.json, 16496 bytes, Git 6664330da403ec275f9f9ae1e2896cfd1e126650, SHA-256 17b9d3493d0cdbcc87e0ea3d4c1769367c3c8e205c259d8fe7aa3099d395a975. The complete delivery remains 23131 bytes at Git 7293b8113cd94c8d788d776201826d8e0fac4231. The original-byte recovery table notes/2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json remains 11794 bytes at Git f70d6cab366cace22e2f4a4db9fd10718d541e99.
+
+All thirteen science inputs were fetched from current main and individually matched in byte count, Git blob and SHA-256 against that whole request: the three actual-flow sources, full original Killing solver, both independent parameter files, actual atlas and ambient source, all four R740/R742/R744/R745 geometric sources, AND the entire original Run39 terminal observation. Run39's 75633-byte observation is specifically retained as a genuine scientific input to Run39b. No request, source, parameter, full mathematical conclusion or unknown original-run responsibility is deleted.
+
+Reproduce the complete experiment with the original request's Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and single BLAS threads, from the computations directory:
+~~~bash
+python -u ../scripts/resume_20261128/bent_body_flow_actual.py \
+  --params bent-body-actual-flow-design-v1.json \
+  --parent-params bent-body-killing-design-v1.json \
+  --geometry-source ../scripts/resume_20261126/r745_equal_meridian_jacobi_two_jets.py \
+  --parent-observation ../notes/run39-bent-body-killing-46146451800-1.json \
+  --out "$RUNTIME/run39b/field"
+~~~
+The full program first repeats all eleven original parent stages with the entire original budget, keeps their identities separate, and then runs every prescribed point and both full-time integrators. The actual 39b replay changed the original physical word; its report correctly treats the resulting fields as new input and leaves the original 39 finite flow unknown. A new replay must do the same comparison, never assume bitwise identity from floating-point repetition. Original raw bytes are recovered by the fixed history above; generated runtime fields and logs stay outside Git. The retained 13 inputs and original full report are sufficient to reproduce the scientific task without an artifact service.
+
+Inspected Run77 and Run81 records still have terminal=false and no returned child code; they are retained. No completion of those experiments is inferred from their partial scientific tables.
