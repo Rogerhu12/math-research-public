@@ -1,6 +1,6 @@
 {
   "phase": 0.95,
-  "source": "955b80ad7e55a9885b2dd63d648b2254c2bc4340",
+  "source": "0247a282a18a4b8ac8a602fe4e1699ace4f0636d",
   "material": "original fixed asymmetric strongcut and return",
   "saved_world": 16011977451,
   "validated_angular_chain_inputs": 16016492383,
@@ -9,5 +9,8 @@
     0.115
   ],
   "target": "all three real physical Gram coefficients, both signed focal matrices, convex positive cap, hard and reflected ordered balls, actual hard endpoint and polar requirements",
-  "hard": "Retain all lower material jets. The native quintic Hermite repair of the six measured hard quantities uses LCM(2048,384) evaluation; free C4 Cartesian functions are multiplied by the native C2 mask with zero full two-jet at the seam."
+  "hard": "Retain all lower material jets. The native quintic Hermite repair of the six measured hard quantities uses LCM(2048,384) evaluation; free C4 Cartesian functions are multiplied by the native C2 mask with zero full two-jet at the seam.",
+  "stronger_domain": "Reject nonpositive signed areas on the working sites, then independently backtrack on all 139699 true material sites before accepting the step.",
+  "reference": "Exact undeformed reference G0=E E^T retained when forming the relative Gram spectrum.",
+  "prior": "Two exploratory steps gave a 7.66e-7 local area and a negative radial support; their near-singular next gradient failed verification. This run changes the admissible domain and saves each accepted coefficient array."
 }
