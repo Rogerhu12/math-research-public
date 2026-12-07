@@ -161,3 +161,8 @@
 - [材料分支 Gauss 生成函数与整球唯一法向闭合方程](results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md)。五个完整实形已保存，最小真度量误差峰为 2.263×10⁻⁷，相应材料 RMS 下界为 .03827。大幅候选仍失败。
 
 - [新非恒强弧的整周共同度量可达 $4.36$ 宽、reach 至少 $.944$；两强轴内球给未知闭补的直径停止线](results/R940-two-long-periodic-common-metric-saddle-shoulders-have-reach-0944-and-a-sharp-necessary-diameter-test-for-the-closed-carrier.md)。
+
+- [34355站解析球的严格直径和真连续双材轨](results/R940-the-exact-diameter-and-two-complete-trajectories-of-the-34355-site-analytic-sphere-give-a-directed-material-displacement-bound.md)。所有中心对整数证，真材下界1.31188668502，图像固定。
+- [当前自由初形上的96步独立真材料修正与390个未训练材料](results/R940-independent-projected-material-corrections-reduce-the-true-log-strain-on-the-floating-initial-34355-sphere-at-new-held-materials.md)。真正分开物形与材料牵引，训练/留出峰31.49/22.41。
+- [整个34355解析球及小物变形上的所有连续两标收缩界](results/R940-the-complete-selected-34355-sphere-and-its-small-world-deformations-cannot-carry-the-required-two-mark-chord-contraction-even-with-all-material-labels-free.md)。25134真夹站全空间0余，1.5%全域小位移导内任何两标不足。
+- [真闭胶囊全时守面积、两极完整内距及厚度，材料和图像同末大幅](results/R940-a-smooth-closed-bending-capsule-preserves-area-and-its-complete-intrinsic-pole-distance-and-exceeds-both-visible-motion-thresholds-with-global-reach.md)。全时reach≥.98，δmat>3.31179、δE>1.00723；真Gram与Gauss分布仍变。
