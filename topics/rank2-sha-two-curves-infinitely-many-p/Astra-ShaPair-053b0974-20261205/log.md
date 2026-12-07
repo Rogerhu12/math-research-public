@@ -309,3 +309,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved the actual integral supersingular jet formula and a single shift killing every nonzero node at the specified precision.
 - The starting-index difference is precisely the original derivative modulo p^a in every fixed fine channel; root/global independently audited the full proof, including compatibility at all depths.
 - Both native partial clones and actual pulls recovered with unchanged rules. Continue the fixed Legendre algebraic array and the common determinant's arithmetic rank increment.
+
+
+### 2026-12-07 05:38:13 UTC — A fixed integral Legendre projector and a finite algebraic array
+- Constructed an integral hypergeometric mother and a fixed-size adjugate giving exactly one scalar at every original CM pole, with the true degree-two pullback normalization.
+- Absorbed the entire moving Gaussian log and ordinary correction into fixed finite harmonic arrays, proving every precision, integral clearing and archimedean bound; root/global audited the complete canonical text.
+- Continue actual column relations in one common matrix. Different primes selecting different array entries is explicitly not treated as simultaneous divisibility of one integer.

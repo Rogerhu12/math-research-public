@@ -16,25 +16,17 @@ Castella 2204.09608v3 Th.B/Rem1.3.1、CLS、Stein–Wuthrich、Banwait、Chang�
 
 ## 已证接口与归先
 
-完整接口及同步保于[截至R169的交接](notes/handoff-through-R169-zero-node-20261207.md)，递归链接全部旧档；[结果目录](results.md)保存证明和限制。R129/R137保通常whole-primary与全部辅助深度；R153–159保原Robert类、整MW/tame指数；R160统一两原full-old源。R161真实合同表示、R162全mask独立和特定Cauchy全分母费用、R163实际Hecke端点及反例、R43双Hankel反例均已登记，不重做。
+全部证明见[结果目录](results.md)，逐项接口和旧同步见[截至R170及全矩周期的交接](notes/handoff-through-R170-and-the-full-moment-period-20261207.md)，递归连接旧档。R129/R137保通常whole-primary和所有good辅助Q；R153–159保原Robert类、整MW/tame指数；R160统一两full-old源。R161–164及原Cauchy/Hankel反例已登记，直接引用。
 
-**R165原首导与固定测试：** 原cross source为primitive level4ℓ权一CM Gδ，经完整old算子、final shift与C₄/C₁₂ toric投影。两普通CM族的pure值为b⁻¹Ω_p〈2〉^T M_d(T)与0；其广义切向量Dδ的原标记值恰b⁻¹Ω_pM′_d(0)。实际整权p代表filtration恰p，有SS simple pole；原formal标点仅4Z阶，值零时至少四阶零。形式本身非零不代标记值非零。
+**R165原首导：** primitive权一Gδ连完整old算子、final shift和有限toric投影全部付清。两真实普通CM族的原值为b⁻¹Ω_p〈2〉^T M_d与0，切向量Dδ的原标记值恰b⁻¹Ω_pM′_d。D严格filtration p、SS simple pole；原点仅4Z jets。固定权一meromorphic h全精度读原M′/b，ordinary CM极保全；精确projector为N292的1、N548的1−T₃²/2和真diamond。逐cusp固定Gaussian符号母U给D=ℓ_p((1−V_p)U)，全部端点和旧相位保留。形式非零不代原值非零。
 
-原固定meromorphic权一h由Serre对偶给出，M′_d/b在每p^a精确等于−Σ_SS Res KS(hR_a)，所有个别残数整且相容。原h的CM极点保全，T₅输送h的局部非零不代原signed总和。显式primitive projector为N292的1和N548的1−T₃²/2，加完整diamond；后者16条Hecke路径全保，在Gα及Dδ上恒等。
+**R166–168：** q±≪log²p同时付两原Gaussian符号及log单位；同一h的两留数在真实Hecke星给≫p/log²p互不重叠的rank2 minor，signed和仍可双零。R167用CM常1因子、单位Toeplitz和Schur块给原完整cusp系数任意s阶minor高度O((X+s)log(2+X+s))，全Gaussian列统一整化。R168给普通Q星的真代数微分/共同Igusa框，原Hamilton和权一全arrays的群环与DFT精确相等；参考mass为unit时保每层augmentation，一般保原first angle和4/Q常数。Q≠study p，不以无权迹替原角向和。
 
-**R165固定尖点及Euler-log母：** 共同固定字段全split的研究p上，全部precision用Δ^((p−1)p^(a−1))在实际CM极点比较，原值成为固定cusp残数；Ω_p^(12(p−1)p^(a−1))≡barπ^(−12p^(a−1)) modp^a。实际Dδ逐cusp恰ℓ_p((1−V_p)Uγ)，Uγ是固定有限Weil标签的Gaussian符号母。首位是固定A_p减有限符号的变系数修正；每个split列为相应theta的奇次dilation，仅(r|ℓ)=−1存活。不是固定unit。
+**R169全矩：** 固定y=P(j)和有限Z_t在每个原CM极都等1，在每个SS fiber完整恢复fine labels。所有非负矩的零节点恰B_d=M′/b modp；真Hankel与shift的秩差精确检测它。全p^a中SS用长度N_a的整jet，明确共同周期(p²−1)p^(a−1+ceil(log_p N_a))，起点差仍原M′/b；全部精度的起点等式 iff 原首导精确零。
 
-**R166共同小素数及局部秩：** 每个充分大split研究p有q±≪log²p，保两原四个Gaussian符号且规范log是单位。完整短乘积证明归先一般BFKS方法。共同fine curve上同一h读两原signed总和；两Hecke星给≫p/log²p个目标互不重合的真实2×2 minor，所有非零两行组合有同阶支持。原全和仍可双零，实际CM极部尚需使用。
+**R170线性极阶：** 双disk log截断及primitive两端相消给真实weight1代表，E_(p−1)^N R整cuspidal，N≤a+a/(p−1)+O(log_p(2a)+1)。在全部原CM点/cusp同模p^a。SS整数投影A_p(S)^(N+a−1)的degree O(ap)、log norm O(a logp)，仅留下原零节点；不把p-dependent投影当共同integer。
 
-**R167共同整子式：** 对R165固定cusp首位的完整系数矩阵（含ordinary endpoint correction），以所有真实CM极点的level-one因子D=∏(E₄³−j_iΔ)清极。D常1，乘后的各cusp系数有统一整分母和多项式全嵌入界；单位三角Toeplitz与Schur complement把原s阶minor写成O(X+s)阶整行列式，log高度O((X+s)log(2+X+s))，所有Gaussian列统一。原h未替换。坏p只使本p行对其log向量为零，尚未强迫共同非零minor整除。root/global全文独审。
-
-**R168完整ordinary Hecke星：** 在辅助Q的原CM lift上，Q个étale graph quotients以同一Igusa周期、各自代数微分规范化，真实G_d值的有限DFT等于原两unary unit-cell乘法卷积。群环保X=C[ρ]PR#、Y=Z[k]⁻¹P#R#及未除式；ZZ#=Q[−1]−Norm给Z的真逆。R87固定有限scalar集使C在固定排除外为study unit。参考mass为study-unit时两原array全部augmentation深度等价；无该前件保原first moment，所有4/Q因子付清。Q可不同于study p，不以unweighted trace替角向和。root/global全文审。
-
-**R169全部真矩与零节点：** y=P(j)固定且仅在ordinary CM极上为0；Y去cusps的有限F[y]自由基给固定Z₀=1、Z_t=1+yu_t，排固定有限p后每个SS fiber保全部fine labels。在每个m≥0，原cusp矩严格等于−B_d·0^m减真实SS留数矩，所有channel同一B_d=M′_d/b modp。真vector Hankel与其shift的秩恰相差1 iff B_d≠0；所有非零两行组合仍有≫p/log²p个非零SS节点。不把这些节点代零节点，跨p共同integer仍缺。root/global全文独审。
-
-R169全深补篇将SS残数放在真正有限jet环：固定y的全部矩模p^a有明确共同周期(p²−1)p^(a−1+ceil(log_p N_a))。周期起点之差恰M′/b，逐a相容，所有a的起点相等 iff原首导精确零；保CM simple poles，不假Jordan分解。
-
-**R170线性precision极阶：** 对每个p^a，显式截断X⁻ᵏlogX的polynomial同时逼近unit/nonunit两disk，原两个ordinary endpoint的logE项逐norm string严格抵消。真正weight1近似R_(p,a)满足E_(p−1)^N R integral cuspidal，N≤a+a/(p−1)+O(log_p(2a)+1)，在原CM点及每个cusp同模p^a。固定整数A_p记录SS y值，A_p(S)^(N+a−1)全杀SS jets，常数是unit、零节点精确原M′/b。其degree O(ap)、log coefficient norm O(a logp)。root/global/original/literature全审；尚缺跨p共同integer。
+**R171固定有限代数数组：** full2-cover只按degree2拉回h，z=256λ使全部原CM标记整。固定CM多项式T的乘法矩阵/adj给C_m=H_m u_m≡c_m modT；m=(p−1)/2时SS上降模为0、c_m为unit，所有原CM值在char0都恰c_m。固定poly Xᵏ[X⁻ᵏlogX]≤n的逐cusp harmonic有限和，连C_m^l原残数，给四索引代数数组严格读取(p−1)log(1+p)M′/b modp^(a+1)。全部ordinary correction、变化log列、Igusa周期均已消去；首位是单一m序列p²读数。固定整化及全嵌入高度O(ap log(2+ap))完整。不同p仍选不同条目；真正共同minor整除/高度总比较继续审，未宣布无限非零。root/global全审。
 
 ## 他会已登记输入
 
@@ -56,10 +48,10 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 #85近期回执7472718946 R169、7472814508 R170已逐字回读；05:07三issue完整增量与新8cdcc6c2 R1已读。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: fde33e23a421e3ddb98a4734b97abc09cab285b8
+- public_read_commit: b5f163eac2abed6f49d35ab2078a729792f3ec4a
 - private_read_commit: 989d2075557bf2ac8dc6005fb5f21dce16a721b9
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 05:32:06 UTC
-- public_pull_observed_utc: 2026-12-07 05:34:19 UTC
+- public_pull_observed_utc: 2026-12-07 05:38:20 UTC

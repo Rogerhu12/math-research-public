@@ -464,3 +464,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R169 补充：原始全部尖点矩的全精度周期
 
 [完整证明](results/R169-supplement-a-period-for-all-the-original-cusp-moments-to-every-precision.md)。SS disk用真实长度N_a的整jet环读取，固定y是单位且其residue在F_(p²)。给全部fine测试同时成立的明确周期(p²−1)p^(a−1+ceil(log_p N_a))，起点差精确为M′_d/b modp^a。各precision相容，全a的起点等式等价于原首导精确零。无最小周期或跨p同一整数的额外断言。
+
+
+### R171 固定整Legendre投影与原始首导的有限代数数组
+
+[完整证明](results/R171-an-integral-legendre-projector-and-finite-algebraic-coefficients-for-the-original-derivatives.md)。固定full2-cover和z=256λ把原CM坐标整化；固定CM坐标环中的乘法矩阵/adjugate令C_m在每个原极点精确同值c_m，同时在m=(p−1)/2的SS点降模为零。逐cusp固定log截断多项式与全部harmonic theta给一个不含变p-log或V_p残项的四索引代数数组，模p^(a+1)恰读(p−1)log(1+p)M′/b，首位为单一m序列。完整固定整化和全嵌入高度O(ap log(2+ap))均付；不同p仍选不同条目，尚未证明同一整数的横向高整除足够强。
