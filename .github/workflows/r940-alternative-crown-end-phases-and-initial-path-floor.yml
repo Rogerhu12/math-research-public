@@ -1,0 +1,34 @@
+name: Prove true four-mark windows for alternative terminal material phases of the same crown
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-certified-marked-amplitude-at-three-shorter-terminal-phases-of-the-same-crown.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the directed meridian evaluator from the verified crown crossing
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy python-flint
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0b812f462cda7662f28c60d691cd7428d10c83b1" -o directed.py
+          test "$(git hash-object directed.py)" = '0b812f462cda7662f28c60d691cd7428d10c83b1'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cb746cacf504356d1b3fc1d495cafc441d792ce9" -o eval.py
+          test "$(git hash-object eval.py)" = 'cb746cacf504356d1b3fc1d495cafc441d792ce9'
+      - name: Enclose each marked chord and both crossings of the complete original wall
+        run: python eval.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-true-marked-crown-phases-and-wall-exit-lower-distance
+          path: out/
+          if-no-files-found: warn
