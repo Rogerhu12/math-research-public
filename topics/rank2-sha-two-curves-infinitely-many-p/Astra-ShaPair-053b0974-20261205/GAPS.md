@@ -1,8 +1,12 @@
 # 两条固定曲线的通常群：未决命题与已证接口
 
+## Exact original readings on supersingular quotients
+
+The [nineteenth supplement](results/R57-nineteenth-supplement-original-two-angle-readings-on-supersingular-cyclic-quotients.md) identifies the actual original $V_j(O)$, with both complete old weights and actual two line angles, as a finite sum over the marked supersingular quotients $E/(L+L')$. Its inert first-digit formula is the $p$-th power of $c_{137}s\ell\sum J_sJ_\ell B_j$. The source primitive is the existing R102 primitive, and the single-cyclic norm is the existing 421b40 R29 comparison. The new double marked evaluation supplies the precise scalar to study. Neither nonzero summands nor zero unweighted traces establish nonvanishing of this sum.
+
 ## Short primes in each prescribed genus ray
 
-The [eighteenth supplement](results/R57-eighteenth-supplement-large-factors-in-the-two-fixed-genus-rays.md) proves a positive proportion of short auxiliary primes in either fixed sign separately: \(q\asymp X\), \(p>X^\theta\), \(q<p^{1/\theta}<p^2\), for \(1/2<\theta<1-e^{-1/4}/2\). On the visible original rational point span no nonzero coefficient vector of size at most \(X^\delta\) is locally zero, for \(4\delta<2\theta-1\). Each resulting study prime still has both longer-sign supplies of supplement sixteen. The short signs are not asserted to share a study prime. The associated signed level-32 newform has global coefficient field degree at least four; local ramification degree four is not asserted. Neither these bounds nor absence of short kernel vectors proves nonvanishing of the original marked period.
+The [eighteenth supplement](results/R57-eighteenth-supplement-large-factors-in-the-two-fixed-genus-rays.md) proves a positive proportion of short auxiliary primes in either fixed sign separately: $q\asymp X$, $p>X^\theta$, $q<p^{1/\theta}<p^2$, for $1/2<\theta<1-e^{-1/4}/2$. On the visible original rational point span no nonzero coefficient vector of size at most $X^\delta$ is locally zero, for $4\delta<2\theta-1$. Each resulting study prime still has both longer-sign supplies of supplement sixteen. The short signs are not asserted to share a study prime. The associated signed level-32 newform has global coefficient field degree at least four; local ramification degree four is not asserted. Neither these bounds nor absence of short kernel vectors proves nonvanishing of the original marked period.
 
 ## 当前增量与全局缺口
 

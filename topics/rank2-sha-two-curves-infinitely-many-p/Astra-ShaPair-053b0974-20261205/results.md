@@ -218,3 +218,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第十八补篇：两个固定 genus ray 的大素因子
 
 [完整证明](results/R57-eighteenth-supplement-large-factors-in-the-two-fixed-genus-rays.md)。对 $1/2<\theta<1-e^{-1/4}/2$，两种符号分别有正比例 $q\asymp X$，附 $p>X^\theta$、精确一次 $p$-整除和真实 rank-one 条件；固定射线的 log mass 分割使用 Huxley BV 与 Hinz–Lodemann BT，全部高素数幂和大 inert ideal 都为 $o(X)$。排除大小 $X^\delta$ 的所有非零 rational MW 核向量，$4\delta<2\theta-1$。通过任意对数精度的异常集界与 Gaussian 格计数，同一 p 保留两种较长 sign 供给。该短范围的 signed Hecke 全局系数域次数至少4；Sturm 比较包括 ordinary $a_p$ 同余。短符号分别计数，不声称共 p；未证原周期非零。
+
+
+### R57 第十九补篇：原双角在超奇异循环商上的读数
+
+[完整证明](results/R57-nineteenth-supplement-original-two-angle-readings-on-supersingular-cyclic-quotients.md)。完整旧 Robert 除子逐个推过真实 $s,\ell$ 循环线商，centered 角权的零边缘给 char0 原 $V_j(O)=\sum J_sJ_\ell G_j$。惰性研究 p 时，保留残数公式的 $1+p$、R102 真源原函数与 $c_d=-d^{(p+1)/2}C_n$，以及 trace 除 $s\ell$ 的目标微分归一，得 $V_j(O)=(c_ds\ell\sum J_sJ_\ell B_j)^p$。各目标旧标、Weil pairing 组件和两行不同有限权不变。规范源原函数与单 cyclic norm 直接归先；未加权零迹不供所需 weighted sum 非零。
