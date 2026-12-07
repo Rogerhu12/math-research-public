@@ -4,7 +4,7 @@
 
 [本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)逐字保留旧问题、原公式及全部归档链；本页压缩不撤销其中任何未解决分支。读数、局部实现和非零供体都须接到原算术充分条件，不能用新增等价读数代替横向非零。
 
-**原完整源已正式至R1246，横向点对数工具至R1247。** R1245给全部74标记的2〈1/x〉、2〈u/x〉、〈u²/x〉、真实Ψ两L传输和完整有限平方/I/J；R1246将原平方核B的整个函数、actual mark与germ精确接到原flex单位T=(y−1)/(y+1)的固定log差Δ，λ=C和LT归一均核，独立modp²证书已付。完整第二J的固定Coleman H/Ω关系0e615177以及两L的新系数表达正在根核，不作无穷非零。37商的τ,M,E六次根式已精确全域/实嵌入验证，M=7+9d+4d²+d⁴；两个原投影仍须跨p不同时零。R1247只给fixed CM point在指定split集合统一有限深度，须接全源。详见最新HANDOFF与正式结果，不重新打开已核计算。最新actual pull10:18:41 HEADbb647c0b05c84ffd000e1110f8061f9b8c68c4de，两README相对9b28e81f空diff，根已核日志，下次≤11:18 UTC。
+**原完整源已正式至R1248，横向点对数工具R1247。** R1245/46的全部74标记、真实两L与完整有限平方/I/J及固定log差均保持。R1248正式证明H=(Ecol21(P−R₃)−Ecol21(P+R₃))/2、Ωp=(H∘[−p]+p³H)/p²在全good affinoid整，ιD^(p−1)(u²/x)=−2K²redΩp。原两门严格成为同一B_p,j=Σc_X^pΩp(P+X)的4[Y^(2q)]与2[Y^(p(q+2p−1))]系数（后式固定ray）；全Faber、ST周期、两L规范、低位消项及mixed高余项均付，跨p高系数不同时零仍开。37商准确M/τ/E六次根式已核；supersingular有限部50e648把真SΓ接到固定模单位log，但完整D_a/J_a抵消仍须处理。全深global Robert单位、十二全单位商方向与全wild谱正在根核，不能以辅助ℓ或任意高T系数非零代研究p量词。R1247仅适用fixed CM point的split集合。详见HANDOFF/正式结果，不重做已核结论。actual pull10:18:41 HEADbb647c0b05c84ffd000e1110f8061f9b8c68c4de，两README相对9b28e81f空diff，下次≤11:18 UTC。
 
 ## 最新：固定除法单位、四张量与完整相对原门（R1240–R1242）
 

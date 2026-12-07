@@ -448,3 +448,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 10:34:13 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1248：根核整个第二有限积分及Faber单极、ST moment精度与周期因子、两flex trace的rigid exact和全affinoid整性；两次真实L、竖gauge、原h₁/h₂低项及mixed至p³指标整界全付。h₃/h_(p+2)严格来自同一固定H的Ω两个系数，未删任何原项。独立4p六扭Faber有理数证书已推。继续同一原full-depth signed/单位输入的横向非零。
+
+### 2026-12-07 10:59:18 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+HANDOFF/open同步正式R1248（两个原门同一固定H/Ω完整系数）及当前未编号全深global/37有限部；原R1247交接逐字归档，未宣称主目标完成。Kato原文15.4.4/15.5已亲核。
