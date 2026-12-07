@@ -1,17 +1,17 @@
 # 待解：同一可见精确闭等距族的实际存在
 
-## 2026-12-07 13:21 UTC 当前真正缺口
+## 2026-12-07 14:21 UTC 当前真正缺口
 
-**已有同一P15非线性径向零及两个物理相位同时锁定；尚无全部角向Gauss零。** 中央[R549负Newton修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)持续有效。不同P3、P7、P15物理点各有自己的metric、真根、帽及相位，不能混价。
+**已有同一P15非线性径向零、两个物理相位及完整极帽Cauchy匹配；尚无全部角向Gauss零。** 中央[R549负Newton修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)持续有效。不同P3/P7/P15、薄壳双锁和新正侧匹配物理点的metric、根、帽及相位须分别核验。
 
-1. **有效全有限回接与全角非线性闭零。** 同R556真P3的[R566完整混合角逆](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)已降至2^20起、逆<55，留下低头j<2^20及18091个上段可能角阶。它们和已消空间的全部双向Schur反馈仍须支付。新[R557二阶泄漏](notes/2026-12-07-e68bc6c3-R557-second-derivative-finite-leakage.md)给J2^20整帽南/北<.246108198/.878800402；[R563完整17极波压缩](notes/2026-12-07-e68bc6c3-R563-correlated-material-compression.md)逆<172.491598，均非全有限Schur。25角所有径向首惯性run47824753787已给原场逆314815，尚不够搬P3；同P3转移8011eee6已<.000032292，继续既有有向元素的高精度offset。继续使实际剩余源落在真正全逆的非线性像内。
-2. **利用新的同P15双锁对象继续全题。** [R567](results/R567-sixteen-nonlinear-material-modes-and-the-prescribed-physical-rotation.md)已成十六角所有径向、两完整raw帽及规范的真零，并锁α；[R568](results/R568-sixteen-radial-equations-with-both-physical-phases-prescribed.md)重新求同一真径向系统并以薄壳同时锁b=.7，全整数模型隙>.61948073/j。δ只定性存在，不继承P3高cut/标签数值。P15全|ξ|≤2.5e−6真C¹图及raw逆<2420.841、全H¹dual剩余源<1.354e−8已付；其余角仍须精确为零。6e98c07e已合真全帽/设计双握，[R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)已成同点完整Fredholm、非有效高逆limsup<1.615及有限控制分离；仍无有效全闭零半径。
-3. **非有效存在性与实际小源之间的最后一步。** 有限控制分离、非有效高逆或Fredholm只保证某个局部像，不保证这个非零残差在像里。须给有效半径、连续消残差的全程论证，或换为真正产生全零的构造。保原冻结κ/双规范的投影系统与删规范改极辅助后的满射系统应明确区分。
-4. **同一闭族验收。** 全零后消κ、安装两真实开握、冻结单个g，构造整个C²连续精确C²闭嵌入族；对同族同时证明整像未配准5%、握径20%、全时reach3%和模含反射Euclid非同余。条件几何管已有余，不可在全零前当作已完成。
+1. **有效全有限回接与全角非线性零。** 同R556真P3的[R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)第四带已ea1da263/558b4557：完整混合逆<13，留下j<2^18及80362个上段可能角阶。保所有内角/两真帽/北adjoint/各带反馈，不代表剩余有限Schur已可逆。[R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)已得同P3的25角每角全部径向/参数/gauge原raw逆<299211，消E15后的j16..24真径向Schur同界；除至多一个/两个方向后逆近似数<3989.856/<1579.429。继续其真实特定负Newton及mean响应，再付所有其余有限方向及已消空间的双向反馈。
+2. **固定正领宽度上的全角极帽拼接与P15真零。** [R571](results/R571-sixteen-nonlinear-radial-equations-with-complete-polar-cauchy-matching.md)已证明某个足够小正领可同时使P15/α/b及两真cap全部Cauchy迹相合，设计握可接；强Hess不随领宽一致有界。固定ε=2^-15比较场另有全角C²拼接、Hess增加<.002435、弱源增加<6.816e−15，负带两相位不变。未知cap迹供应已计入真P15 Jac逆2817.175；新16行源<1.933e−16、首步<5.446e−13。仍须证明这个明确宽度的真非线性零在足小强tube，并联合α,b；重价全未投影体余和已归零的全部边界源。
+3. **同P15双锁的完整全角解法。** [R568](results/R568-sixteen-radial-equations-with-both-physical-phases-prescribed.md)真P15+α+b=.7给全j模型隙>.61948073/j。[R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)在该固定点给完整Fredholm与非有效高逆limsup<1.615；[R572](results/R572-a-full-angular-physical-direction-changing-only-the-signed-phase.md)在未握P3/P15给完整线性DF=0、Dρ=0、Db=1方向和所有有限角Sobolev提升。以上仍不提供足容实际残差的非线性像。原冻结κ/双gauge投影系统，与删gauge改紧支极aux加有限径metric列的满射系统必须分清。
+4. **同一闭族验收。** 全零后消κ、安装两个真实开握、冻结同一g，构造整个C²连续精确C²闭嵌入族；同时证明整像未配准5%、握径20%、全时reach3%和模含反射全部Euclid非同余。已有条件几何管不能替代全零及同族检验。
 
-当前同范全剩余源P3/P7/P15分别<3.725e−8/3.984e−8/1.354e−8，是真完整体+双raw primitive/gauge，非只高角尾。全部波反复、已成帽图和旧完整径向逆直接引用，不重做。root正在扩大真实正Langer领以改善有限帽泄漏，并保新flat-switch全部jet；单加宽坐标而沿用旧势界无效。加权相位伴随design20.479174尚未成为连续逆界。
+root完整帽新价已发表：[宽正Langer领](notes/2026-12-07-e68bc6c3-R557-wider-positive-langer.md)保flat-switch全部8阶jet，J2^19南/北<.339801652/1.623057367；[异频全帽](notes/2026-12-07-e68bc6c3-R557-mixed-actual-cap-blocks.md)H2^50,L2^18南/北<.008173335176/.069433716643，两向/全部内部频率均保。全wave及真帽直接引用，不重做。已知同范完整未投影源P3/P7/P15<3.725e−8/3.984e−8/1.354e−8；它不等于极口坡差除w²，也不能把模型小分母或单个有限压缩当完整逆。
 
-以下保留历史入口；遇“待付/当前”以本节、最新HANDOFF和正式结果为准。[此前完整当前段](https://github.com/Rogerhu12/math-research-public/blob/387fd139ac2f602cf99ff88173337f4054ab87ea/topics/visible-flex-exact-nearby/open.md)可准确恢复。
+以下保留历史入口；遇“待付/当前”以本节、最新HANDOFF和正式结果为准。[前一当前段](https://github.com/Rogerhu12/math-research-public/blob/4a23c05a54c283cad52c097e56d2cf1c642e5e7b/topics/visible-flex-exact-nearby/open.md)可准确恢复。
 
 ## 2026-12-07 08:01 UTC 先前缺口记录
 
