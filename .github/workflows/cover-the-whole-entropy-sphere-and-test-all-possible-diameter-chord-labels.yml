@@ -1,0 +1,76 @@
+name: Cover the entire analytic sphere and price every material chord witness
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cover-the-whole-entropy-sphere-and-test-all-possible-diameter-chord-labels.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_selected_analytic_34355_sphere_and_check_every_possible_two_material_chord_using_exact_source_brackets_and_integer_intrinsic_paths.cpp
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the exact initial integer sites and all actual projected controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p result staged
+          gh api repos/${{ github.repository }}/actions/artifacts/16057607650/zip > original.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16066289121/zip > maps.zip
+          cp topics/visible-flex-new-mechanism/scripts/r940_cover_the_selected_analytic_34355_sphere_and_check_every_possible_two_material_chord_using_exact_source_brackets_and_integer_intrinsic_paths.cpp staged/cover.cpp
+          test "$(git hash-object staged/cover.cpp)" = "95f4ca54de7f5c2e4035ffcdb4d1dc73504d212f"
+          gh api repos/${{ github.repository }}/git/blobs/f6fe0bb6a062a9f23f815a32ad125af53a9457e4 --jq .content | base64 --decode > staged/oracle-source.cpp
+          test "$(git hash-object staged/oracle-source.cpp)" = "f6fe0bb6a062a9f23f815a32ad125af53a9457e4"
+          if ! test -f /usr/include/eigen3/Eigen/Dense; then sudo apt-get update -qq && sudo apt-get install -y libeigen3-dev; fi
+          python - <<'PY'
+          from pathlib import Path
+          src=Path('staged/oracle-source.cpp').read_text()
+          src='\n'.join(l for l in src.splitlines() if 'include <CGAL/' not in l and 'using Kernel = CGAL' not in l)
+          src=src[:src.index('if(cmd!="mesh")')]+'return 2;\n}\n'
+          Path('staged/oracle.cpp').write_text(src)
+          PY
+          g++ -O3 -std=c++17 -I/usr/include/eigen3 staged/cover.cpp -o staged/cover
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 
+      - name: Prepare exact centers and suggested starting stations, then prove all coverage and upper paths
+        run: |
+          python - <<'PY'
+          import hashlib,zipfile,io
+          import numpy as np
+          def member(path,digest,suffix):
+              raw=open(path,'rb').read()
+              assert hashlib.sha256(raw).hexdigest()==digest
+              arc=zipfile.ZipFile(io.BytesIO(raw))
+              return np.load(io.BytesIO(arc.read(next(n for n in arc.namelist() if n.endswith(suffix)))),allow_pickle=False)
+          d=member('original.zip','04ebdc1f6aa7192fcf756aeb26b082ec2cedff96b88c7e3a4b9b282bad52f5c4','true-new-physical-source-integers.npz')
+          v=member('maps.zip','74bf1f62fe59d04251405a8915708cd32ef35f90a8c7764a7443a0e62c0e0e17','all-projected-map-controls.npz')
+          assert int(d['Q'])==6553600
+          A=d['A'].astype('<i8')*64
+          points=np.rint(v['reference_six'][:,0]*419430400).astype('<i8')
+          with open('input.bin','wb') as f:
+              np.array([len(A),len(points)],dtype='<i8').tofile(f);A.tofile(f);points.tofile(f)
+          PY
+          staged/cover
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: all-continuous-material-chord-prices-on-the-complete-34355-sphere
+          path: result/*
+          retention-days: 14
