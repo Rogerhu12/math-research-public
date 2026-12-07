@@ -206,3 +206,5 @@
 - [Tilted noncircular hoops match their exact latitude lengths and retain a measured curvature and metric failure](results/R940-exact-material-latitude-lengths-on-moving-tilted-ovals-leave-longitudinal-strain-and-a-real-two-ball-intrusion-on-the-whole-elbow-sphere.md)
 
 - [An entire thick initial torus, exact meridian distances, and nine periodic binormal continuations through their measured width](results/R940-a-complete-thick-torus-on-a-nonconvex-spine-has-exact-meridian-distances-and-a-periodic-binormal-continuation-of-nine-moving-marked-ovals.md)
+
+- [Local physical control of any finite set of mirror-even flux modes on the two prescribed boundary circles](results/R940-the-complete-physical-soft-annulus-can-adjust-any-finite-set-of-even-boundary-flux-modes-by-smooth-changes-in-one-real-meridian-neighbourhood.md)
