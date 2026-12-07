@@ -740,3 +740,13 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核6bdf，true angular label、primitive rational分解、double Mellin residues及正Hecke系数全保。
 - 厚annulus给非对角绝对质量≳sell/p²；不声称余项符号或same-orbit NV，必须保实际复相位或补算术输入。
 - R195分歧cycle 8bedb03f4b8561bc0c34d1be4376d94d046f7332五文件exact、#85 7491696612；两原通常Sha目标继续open。
+
+## 2026-12-07 18:23 UTC — native recovery and both actual source pulls
+- native18:17恢复但旧/tmp checkouts丢失；fresh blob:none sparse clone加literal pull两库18:18:53/18:18:54成功，三README同、clean，完整SHA入H与receipt。
+- 私957H仍149d4ab...；API18:17:57显式限流403，退避18:28，actual Git与证明继续。凭据仅瞬时CLI。
+- R57 joint cedfbc86f1f16ba5e98f34a95e57888c84dceca4五文件exact、#85 7491726315；数学目标均未完成。
+
+## 2026-12-07 18:25 UTC — dense marked groups with close consecutive cofactors
+- root精确重建并全文核76ec；global独核同一Σ1/p扣除论证。保真实包正比例，每组≫H_p/logH_p，至少半相邻cofactor差O(logX)。
+- 小有理差不代elliptic finite-singular读数；原same-orbit NV与两Sha目标仍open。
+- native18:23再失联，保留18:18两次actual成功及精确新稿，API退避期间研究继续。

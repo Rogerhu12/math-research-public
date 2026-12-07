@@ -45,3 +45,20 @@ First take full $p^2$-character orthogonality in this fixed mixed-conductor sum.
 The frozen proof has Git blob SHA `cc5219a6bf1736a0e9467c8f59f3eb9dfd2d6f37`. The coordinator and the independent global reviewer read it completely and independently reread the actual R57 simultaneous-packet proof, blob `dec8f468111827111bcc1ff55af2aa431a4b76b2`, in particular its positive-proportion supply and absolute short-central-line estimate. The sieve deletes a bound from that actual packet, after all six fixed-point tests; it does not replace the packet by unrestricted primes. Its standard quadratic upper-sieve setup and error bound can also be checked in Kedlaya's [Theorem 13.1](https://kskedlaya.org/ant/chap-selberg.html) and [§§14.2–14.3](https://kskedlaya.org/ant/chap-selberg2.html). The displayed local densities and the $h$-sum retain the dependence on the growing linear coefficient.
 
 Both reviews checked the single-line row estimate, the primitive-vector multiplicity, the mixed cutoff used before subtracting the virtual coordinate families, and the complete old rational-axis factors. The exponent margins are strict: $h_sh_\ell/Y\ll X^{-0.0005}$, $h_sY/s\ll X^{-0.0005}$, and $h_s^2h_\ell^2/p^2\ll X^{-0.002}$, up to fixed logarithmic factors. These are bounds for the actual point and the four separate moments. A nonzero product on the same orbit, a nonzero first Kummer coefficient, and either original usual Sha conclusion have not been proved.
+
+
+## Dense groups and close consecutive cofactors
+
+In the R57 two-small-primes supplement there are constants $c_0,\eta,\epsilon>0$ such that, for all sufficiently large $X$, at least $c_0X/\log X$ of the original marked auxiliary primes $s\in[\eta X,X]$ remain after the old activity, individual angular estimates and the cutoff
+$$
+                 X^{.667}<p=p(s)\le X^{1-\epsilon}.
+$$
+Use the same primes and the same $\epsilon$. Put $H_p=(X+1)/p$ and let $\mathcal Q_p$ be their subset with large factor $p$. There is an absolute constant $C$ (depending only on the fixed exponent range) with
+$$
+ \sum_{X^{.667}<p\le X^{1-\epsilon}}\frac1p\le C
+$$
+for large $X$, by Mertens' theorem for primes. Consequently all groups with $|\mathcal Q_p|<cH_p/\log X$ account for at most $c(X+1)C/\log X$ of the marked primes. Choose $0<c<c_0/(4C)$. The remaining groups still contain at least $c_0X/(2\log X)$ marked primes in all. Each of these groups has $\gg_{\rm old}H_p/\log X$ members. Since $H_p\ge X^\epsilon$ and $\log H_p\asymp_\epsilon\log X$, the same lower bound can be written $\gg_{\rm old}H_p/\log H_p$.
+
+The cofactors $h_s=(s+1)/p$ in such a group are distinct integers in $[\eta H_p,H_p]$. Writing the $N$ cofactors in increasing order, their $N-1$ consecutive gaps sum to at most $H_p$, so at least half of these gaps are at most $2H_p/(N-1)\ll_{\rm old}\log X$. Each such pair retains every original single-prime condition and the four separate two-prime means. No distribution of the study prime modulo four is required for the count.
+
+The bounded reciprocal-prime sum can also be obtained directly from the Chebyshev upper bound $\pi(t)\ll t/\log t$ by partial summation over the fixed exponent interval; no prime distribution in a new progression is needed. Author canonical blob `76ec4ff1bdef0d566a63864f3a19460dcfaac786` was reconstructed byte-for-byte, including its missing terminal newline, and fully checked by root; global review independently supplied the same bounded-reciprocal-sum argument. A small difference between these rational cofactors is not a proved nonzero elliptic Kummer cross-localization.
