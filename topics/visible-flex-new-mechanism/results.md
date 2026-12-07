@@ -84,3 +84,4 @@
 - [The full numerical Hamiltonian flow and its late-time material stretch](results/R940-the-complete-nine-time-nonreal-hamiltonian-flow-preserves-area-and-develops-large-material-stretch-on-the-closed-surface.md)
 - [A closed non-tight torus with fixed material area, thick normal tube and macroscopic endpoint marks](results/R940-a-complete-area-registered-genus-one-motion-has-a-third-diameter-material-displacement-and-two-free-intrinsic-metric-components.md)
 - [Harmonic period registration, the reflection obstruction and a closed conformal movie with two marked points](results/R940-the-full-torus-harmonic-registration-and-a-conformal-closed-movie-with-two-material-marks-leave-one-scalar-density-to-match.md)
+- [Two nested plane sections cannot exchange on an exactly isometric thick torus even when only the endpoints admit reflection](results/R940-a-thick-closed-torus-cannot-interchange-its-two-nested-plane-sections-even-if-only-the-endpoints-have-a-mirror.md)
