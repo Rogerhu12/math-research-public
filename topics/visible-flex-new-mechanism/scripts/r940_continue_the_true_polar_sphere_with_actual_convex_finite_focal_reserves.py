@@ -313,9 +313,9 @@ def full_linear_check(M,full,direction,bound,cfg):
     eta=np.sum(v["convex_quadratic_coordinates"]**2,axis=1)
     delta=C.triplet(v["linear_pencil_increment"]);base=C.triplet(reserve.base)
     tangent=np.linalg.norm(v["A"].reshape(M.n,-1),axis=1)
+    identity_triplet=C.triplet(np.eye(2)[None])[0]
     def inner_score(a):
-        q=base+a*delta
-        q=q.copy();q[...,0]-=a*a*eta[:,None]
+        q=base+a*delta-a*a*eta[:,None,None]*identity_triplet[None,None,:]
         return np.max(np.linalg.norm(q[...,1:],axis=-1)-q[...,0],axis=1)
     inner=inner_score(1.)
     exact_point=2*np.linalg.norm(full["F"][:,0]+dF[:,0],axis=1)-full["geometry"].d-dd
