@@ -51,6 +51,9 @@ jobs:
           base.write_text(s.replace('n=48;I=rat(0)','n=384;I=rat(0)'))
           p=Path('admission.py')
           s=p.read_text()
+          old='n2(v(c0,c1,-1)).sqrt()'
+          assert s.count(old)==1
+          s=s.replace(old,'n2(v(c0,c1,-1)).upper().sqrt()')
           assert s.count('assert outer-rr>rat(4,10000)')==1
           p.write_text(s.replace('assert outer-rr>rat(4,10000)',"print('ring_coverage_margin',outer-rr,flush=True);assert outer-rr>rat(4,10000)"))
           PY
