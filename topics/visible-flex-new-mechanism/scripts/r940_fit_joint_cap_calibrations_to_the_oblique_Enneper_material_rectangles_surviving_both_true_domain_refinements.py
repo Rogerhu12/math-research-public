@@ -1,0 +1,140 @@
+"""Find joint combinations of already feasible true free-cap fields, then recheck the combined integer field."""
+from pathlib import Path
+from fractions import Fraction
+import numpy as np
+from scipy.optimize import linprog
+import sys,math,ast,itertools,json
+from flint import arb
+from prepare_oblique import Q,grid_endpoint
+PERMS=list(itertools.permutations(range(3)))
+def tools():
+    tree=ast.parse(Path("tangent.certificate.py").read_text())
+    names=("make_shell","tangent_certificate","isup")
+    fs=[a for a in tree.body if isinstance(a,ast.FunctionDef) and a.name in names]
+    exec(compile(ast.Module(fs,[]),"primitive-verified-norm.py","exec"),globals())
+def main():
+    tools();out=Path("out");out.mkdir(exist_ok=True)
+    cfg=json.loads(Path("input.json").read_text());nang=4096
+    fine=np.load(next(Path("fine").rglob("full-physical-depth-nine-cap-cones.npz")));d=int(fine["depth"]);h=16*Q//(1<<d)
+    allc=fine["cube_indices"];alln=fine["cone"].reshape(-1,6,5)
+    active_cube=np.any(alln[:,:,0]!=0,axis=1)
+    finefiles=sorted(Path("newloads").rglob("calibration-*.npz"))
+    fine_nodes=np.load(finefiles[0])["nodes"]
+    # Recover exactly the whole space on which the targeted new fields are affine.
+    parent512=np.arange(512);cells={tuple(c):i for i,c in enumerate(allc)}
+    for i in parent512:
+        from prepare_oblique import integer_point
+        v,e=integer_point(88,arb(128)*(2*int(i)+1)/512,False);v+=8*Q
+        for key in itertools.product(*[range((int(a)-e)//h,(int(a)+e)//h+1) for a in v]):active_cube[cells[key]]=True
+    cube=allc[active_cube];cones=alln[active_cube].reshape(-1,5)
+    xyz,tet,codes=make_shell(cube,d);box=set(map(tuple,cube))
+    if not np.array_equal(fine_nodes,xyz):raise ArithmeticError("new field material atlas mismatch")
+    live=cones[:,0]!=0;sl=cones[live,1:].astype(float);nn=np.linalg.norm(sl[:,:3],axis=1)
+    unit=sl[:,:3]/np.maximum(nn,1)[:,None];unit[nn==0]=[1.,0.,0.];sine=np.minimum(1.,sl[:,3]/np.maximum(nn,1));cos=np.sqrt(np.maximum(0.,1-sine*sine))
+    co=np.load(next(Path("world").rglob("entire-true-free-cap-tangent-cones-over-all-tetrahedra.npz")))
+    xy0,t0,idx0=make_shell(co["cube_indices"],d-1);stride=(1<<(d-1))+1
+    # Exact prolongation at a half-grid point is the average of its two enclosing
+    # vertices along the appropriate Freudenthal diagonal.
+    bottom=xyz//2;top=bottom+xyz%2
+    def ids(cloud):
+        ii=np.searchsorted(idx0,(cloud[:,0]*stride+cloud[:,1])*stride+cloud[:,2])
+        if not np.array_equal(xy0[ii],cloud):raise ArithmeticError("missing coarse subdivision vertex")
+        return ii
+    vlo,vhi=ids(bottom),ids(top)
+    cn={z[0]:z[-1] for z in json.loads(next(Path("fine").rglob("38-repriced-certified-potential-norms.json")).read_text())}
+    cf0=sorted(Path("oldloads").rglob("*-375.npz"))+sorted(Path("world").rglob("verified-Enneper-free-tangent-potential-*.npz"))
+    ff=sorted(Path("newloads").rglob("*-360.npz"))
+    if not ff:raise ArithmeticError("no fine physical fields")
+    basis=[]
+    for f in cf0:
+        p=np.load(f)
+        if not np.array_equal(p["nodes"],xy0):raise ArithmeticError("prior material chart mismatch")
+        val=p["integer_potential"].astype(float);val=(val[vlo]+val[vhi])*h/(Q*cn[f.name]);basis.append(val-val[0])
+    for f in ff:
+        p=np.load(f)
+        if not np.array_equal(p["nodes"],xyz):raise ArithmeticError("fine material chart mismatch")
+        v=p["integer_potential"].astype(float)*h/(Q*int(p["edge_norm_ceil"]));basis.append(v-v[0])
+    basis=np.stack(basis,axis=1)
+    IArr=[];JArr=[];req=[];prev=[]
+    for t in ("3-5","31-50"):
+        pp=np.load(next(Path("angles").rglob("continuous-residual-angle-rectangles-"+t+"-4096.npz")))
+        ii,jj=pp["i"],pp["j"];target=(pp["upper_center_chord"]+int(pp["endpoint_cover_cost"]))*Q
+        ss=int(pp["scale"]);target=(target+ss-1)//ss;lower=pp["lower_center_cap"]*Q//ss
+        hp=next(Path("half").rglob("half-plane-and-axial-"+t+".npz"),None)
+        keep=np.ones(len(ii),bool)
+        if hp is not None:keep=np.load(hp)["proof_type"][ii//8,jj//8]==0
+        rp=next(Path("sections").rglob("every-oblique-Enneper-section-witness.npz"),None)
+        if rp is not None:
+            ww=np.load(rp)["witness"];sect={(int(i),int(j)):int(l) for i,j,_,l,_,_,_ in ww}
+            lower=np.maximum(lower,[sect.get((int(i),int(j)),0) for i,j in zip(ii,jj)])
+        # An entire old 512-cell may already have been paid by the new fine spatial fields.
+        if t=="3-5":
+            new=np.load(next(Path("newloads").rglob("updated-complete-rim-pair-ledger.npz")))
+            keep&=new["certified_continuum_margin"][ii//8,jj//8]<0
+        IArr.append(ii[keep]);JArr.append(jj[keep]);req.append(target[keep]);prev.append(lower[keep])
+    # Interpolate rim potentials, allowing for the full spatial endpoint error.
+    rim=[];weight=[];E=[]
+    for i in range(nang):
+        v,w,e,_=grid_endpoint(None,88,arb(128)*(2*i+1)/nang,0,box,d,codes,xyz);rim.append(v);weight.append(w);E.append(e)
+    rim=np.array(rim);weight=np.array(weight);E=np.array(E);B=np.einsum("ij,ijk->ik",weight,basis[rim])/h
+    fst=tet[:,:-1];lst=tet[:,1:]
+    # Verify all new individual fields against every surviving child.
+    for f in finefiles:
+        p=np.load(f);pot=p["integer_potential"];norm=int(p["edge_norm_ceil"]);sp=int(p["global_spatial_norm_ceil"]);pay=(pot[rim]*weight).sum(axis=1)
+        for t,(ii,jj) in enumerate(zip(IArr,JArr)):
+            est=(abs(pay[ii]-pay[jj])-sp*(E[ii]+E[jj]))//norm
+            prev[t]=np.maximum(prev[t],est)
+    # The LP uses a dispersed training subset only. The per-candidate integer
+    # certificate below always uses every single actually possible tetrahedron.
+    train=np.arange(0,len(unit),cfg["work_stride"])
+    dd=((basis[lst[live]]-basis[fst[live]])*(Q/h))[train]
+    N=unit[train];ss=sine[train];cc=cos[train];nvar=B.shape[1]
+    cuts=[np.eye(nvar),-np.eye(nvar)];rhs=[np.full(nvar,7.),np.full(nvar,7.)]
+    def separation(v):
+        g=np.einsum("ijk,k->ij",dd,v,optimize=True)
+        z=np.einsum("ij,ij->i",g,N);ht=g-z[:,None]*N;hn=np.linalg.norm(ht,axis=1)
+        same=abs(z)*cc<=hn*ss
+        ray=np.where(same[:,None],g/np.maximum(1e-13,np.linalg.norm(g,axis=1))[:,None],cc[:,None]*ht/np.maximum(1e-13,hn)[:,None]+(np.sign(z)*ss)[:,None]*N)
+        return np.einsum("ij,ij->i",g,ray),ray
+    visited=[];history=[]
+    for step in range(cfg["targets"]):
+        scope=0 if np.any(req[0]>prev[0]) else 1
+        ii,jj=IArr[scope],JArr[scope];gap=(req[scope]-prev[scope])/Q
+        score=gap.copy()
+        for p,q in visited:
+            wrap=lambda x:np.minimum(abs(x),nang-abs(x))
+            dz=np.minimum(np.maximum(wrap(ii-p),wrap(jj-q)),np.maximum(wrap(ii-q),wrap(jj-p)))
+            score-=.055*np.maximum(0,1-dz/70)
+        score[gap<=0]=-np.inf
+        if not np.isfinite(score).any():break
+        ix=int(np.argmax(score));p,q=int(ii[ix]),int(jj[ix]);visited.append((p,q))
+        ob=B[q]-B[p];best=None;val=-math.inf
+        for it in range(cfg["cut_rounds"]):
+            ans=linprog(-ob,A_ub=np.vstack(cuts),b_ub=np.concatenate(rhs),bounds=[(None,None)]*nvar,method="highs")
+            if not ans.success:raise ArithmeticError("failed stationary dual allocation")
+            a,ray=separation(ans.x);L=a.max()
+            if L<=1e-13:break
+            size=ob@ans.x/L
+            if size>val:best=ans.x/L;val=size
+            if L<1.0001:break
+            pick=np.argpartition(a,-32)[-32:];pick=pick[a[pick]>1+1e-5]
+            rows=np.einsum("ij,ijk->ik",ray[pick],dd[pick]);cuts.extend([rows,-rows]);rhs.extend([np.ones(len(rows))]*2)
+        if best is None:continue
+        pot=np.rint((basis@best)*1e7).astype(np.int64)
+        if abs(pot).max()>1500000000:raise ArithmeticError("potential overflow")
+        df=pot[lst]-pot[fst];sp=isup(int(np.sum(df*df,axis=1).max()));norm=tangent_certificate(df[live],cones[live])
+        if norm<=0:continue
+        pay=(pot[rim]*weight).sum(axis=1);before=[int(np.sum(a>b)) for a,b in zip(req,prev)]
+        for t,(ii,jj) in enumerate(zip(IArr,JArr)):
+            prev[t]=np.maximum(prev[t],(abs(pay[ii]-pay[jj])-sp*(E[ii]+E[jj]))//norm)
+        after=[int(np.sum(a>b)) for a,b in zip(req,prev)]
+        np.savez_compressed(out/f"certified-two-mesh-combination-{step}.npz",nodes=xyz,integer_potential=pot,h=h,depth=d,Q=Q,edge_norm_ceil=norm,
+          global_spatial_norm_ceil=sp,selected_pair=[p,q],coefficients=best,physical_source_blobs=[f.name for f in cf0+ff])
+        rec=dict(step=step,target=[p,q],previous=before,remaining=after,field_dimension=nvar,objective=val)
+        print("TRUE_TWO_MESH_COMBINED_CAP_CALIBRATION",json.dumps(rec),flush=True);history.append(rec)
+    for t,name in enumerate(["3-5","31-50"]):
+        left=prev[t]<req[t];np.savez_compressed(out/f"complete-residual-at-4096-{name}.npz",
+          i=IArr[t][left],j=JArr[t][left],target=req[t][left],cap_lower=prev[t][left],Q=Q,n=nang)
+        print("COMPLETE_RESIDUAL_ENNEPER_MATERIALS",name,int(left.sum()),float((req[t]-prev[t])[left].max(initial=0)/Q),flush=True)
+    (out/"two-physical-spatial-domains-and-final-angular-pairs.json").write_text(json.dumps(history,indent=2))
+if __name__=="__main__":main()
