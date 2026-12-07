@@ -1,0 +1,16 @@
+{
+  "source_script": "scripts/r940_independently_audit_the_actual_nine_time_nonradial_collar_and_the_current_mean_metric_variation.py",
+  "source_git_blob": "898a8d0f1a1d789cad8c5e3b98b53636e73a1e5e",
+  "dependency_blobs": {
+    "scripts/r940_measure_and_differentiate_the_actual_current_mean_common_metric_across_angle_or_time.py": "9c746f847f9609ce0f6557aaa91a7c459cb7cfd7"
+  },
+  "common_module_name": "r940_measure_and_differentiate_the_actual_current_mean_common_metric_across_angle_or_time.py",
+  "restore": [
+    {
+      "artifact_id": 16030031694,
+      "bytes": 16916015,
+      "sha256": "9acad8ad09f1a1801408bf00bbdd11a20814586a207e5eb8f8913ed027f8bfaa"
+    }
+  ],
+  "scientific_scope": "Restore only; independent actual coordinate differentiation against the supplied fixed nonradial metric and full derivative of the time-averaged common-Gram operator. No original collar solve repeated."
+}
