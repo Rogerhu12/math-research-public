@@ -9133,6 +9133,14 @@
       "producer_script": "read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.py"
     },
     {
+      "path": "results/runs/47730851445/extension-1-plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release/run.json",
+      "bytes": 2229,
+      "sha256": "9bca1da07f36c53feebb3cedfd50bc522430a3f8d048164b6faec35bd499feab",
+      "git_blob": "e6b4fda73ef45b8bc522601581a508fe7e3ca6c1",
+      "source_commit": "b81b7b9b61e88fa53da395798360d6ca717632ca",
+      "producer_script": "plot_measured_critical_thicknesses_with_the_released_60_degree_chord_4f20805d.py"
+    },
+    {
       "path": "results/runs/47730851445/extension-1-read-H060-H080-fixed-free-and-H040-soft-synchronous-actual-windows/run.json",
       "bytes": 4490,
       "sha256": "0c1f520be10d4476982ade873eec9dc44f980a692fd7eda6ac3e4a45db48ed91",

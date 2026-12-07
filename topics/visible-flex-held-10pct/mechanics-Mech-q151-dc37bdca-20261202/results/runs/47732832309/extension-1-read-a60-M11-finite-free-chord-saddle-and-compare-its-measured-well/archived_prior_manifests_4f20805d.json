@@ -1,0 +1,8 @@
+{
+  "source_commit": "b81b7b9b61e88fa53da395798360d6ca717632ca",
+  "retained_current_manifest": "results/runs/47732832309/extension-1-read-a60-M11-finite-free-chord-saddle-and-compare-its-measured-well/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2229,
+  "tracked_directory_before_bytes": 199966124,
+  "registry_sha256": "dc541a483fd11ef7b68014ff713485f6346049de125dbce73f0bd6ed150217e6"
+}
