@@ -4,7 +4,7 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
-改写前全文见[最新开放档](open-archive-2026-12-07-through-R2116-two-poles.md)及其旧档链；所有未付量词保留。
+改写前全文见[最新开放档](open-archive-2026-12-07-through-R2117-half-points.md)及其旧档链；所有未付量词保留。
 
 ## 当前必须保留的输入
 
@@ -12,7 +12,7 @@
 
 [R2116](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)已排指定两pole的全支撑字符不相容原族；无指定pole、无共同消去字符或全部真实标签/辛型相容的原$J$仍留，列满秩本身不判总相容。
 
-[R2112同一CM靶的大小与二三下降](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付固定角Weyl界、明确多素三下降、奇类数二下降及解析rank1反向界。全部$R,R_2,t$大小、剩余、类群及解析秩条件保留；未满足条件的实际靶仍留，单素旧BVY不重计。
+[R2112同一CM靶的大小与二三下降](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付Weyl、rank0大小、二三下降及解析rank1判定。**rank1大小排除撤回**：[缺口](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX无库内完整证明，须付真Sha上界及分母；原条件和相容输入保留。
 
 原$b$的仿射行和二元约束须共同满足；条件性反向排除已付，相容输入和无绝对上界的整GCD仍留。共同marked三次商及首p同槽双取向已付；极点Cheb相容不证明其全部参数缺双素，marked类群仍须真Selmer局部条件。
 
@@ -38,7 +38,7 @@ R2112§5三挠标记、13/37真迹及本条二三下降已付；7·13·37|S、�
 
 R2108§6付同一原Gaussian接触在p11的整Eisenstein裂部分及跨p非零整数整除，D⁺1负号全排；仍须保留D⁺任大及正号。完整构造可避两接触旧幂筛，但未宣称所有其他局地筛同时相容。三挠标记已见R2112§5；继续原三次域小素消费者，不能把D⁺的依参数界写成绝对p界。
 
-R2112同一原两点、各处准确阶与极点质量已付。本条CM大小/下降进一步给条件性反向界；相容大R/t、变化CM扭、高秩及其他正平方参数/一般c₄支仍缺绝对排除。
+R2112原两点、准确阶与极点质量已付；大小排除只保rank0。rank1上界、相容大R/t、变化CM扭及一般c₄仍待排。
 
 R2111§4把一个指定二邻全挠因子精确反推整n^(1/p)的content整除和全高度≲p²logp。大分母/大高度只能转成全部偶PS的原F秩增长，不能自动排点；仍须付真实共同非零或秩上界。整J/复高占比的D_K窗口计数不得移至任意小复高的大分母原点。
 

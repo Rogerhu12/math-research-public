@@ -4,6 +4,10 @@
 
 本次压缩前逐字全文见[至R2112三挠标记缺口档案](GAPS-archive-2026-12-07-through-R2112-marked.md)；旧§1的全部已登记覆盖、准确量词与撤回说明均保存。以下保留原§§2–6的实际缺口，较新正式结论以本节和results为准。
 
+## 秩一实数大小上界尚未支付
+
+**秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。须付真rank1上界及分母，单$p$部分整除不能自动变为实数大小。
+
 ## R2117后的全称缺口
 
 **R2117：原个别半点界与真实二类**（已证明）：[完整证明](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)。若$P_-$可二除，必$u$平方且每个$\ell^e\Vert v$满足$\ell^e\le15\sqrt u+63v/\ell^e$；另一点交换端点。失败时指定$\xi_\pm=z^2\pm z+1$给非零二类，平方端点且$w\ge8$时普通未歧，$w\ge9$及明确极点分裂条件给标记，双类独立且在真实匹配靶上进$\mathrm{Sel}_2$。$u=1$任支撑完美幂的可半点$v$属于绝对有效有限集，由固定二次多项式的Schinzel–Tijdeman Cor1，未枚举且不宣阈值小于37。相应类群/Selmer小条件排匹配，接R2114四次界；任大非匹配R及测试相容仍留。
@@ -18,7 +22,7 @@
 
 ## 1. 唯一完成量词与当前接口
 
-- **R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。明确使用Wan–Xiang–Xu的rank1全BSD后，$1+t<c_1p^{h/2}$与$R\le p^{2-\epsilon}$合前述二下降排原点。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
+- **R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。负号解析rank1仍成立；未支付WXX全BSD所给的rank1数值排除已撤回open，真Sha上界待付。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
 
 Weyl估计作用于同一真实CM靶且保固定∞型；已逐项付退化项、六次矩、直接Taylor导数及小素全BSD。两/任多素的3下降与实际二域的2下降可用，但它们的剩余、类群、R和t条件不自动来自异常性。任大相容R/t、非平2类群及更高解析秩仍须原反向输入；单素BVY旧支不计新覆盖。
 

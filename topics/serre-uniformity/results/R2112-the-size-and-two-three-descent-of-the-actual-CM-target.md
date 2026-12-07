@@ -1,6 +1,6 @@
 # R2112 应用补充：同一 CM 靶的大小、二三下降与有条件的原曲线排除
 
-**状态：已证明。** 本页从原曲线的同一 $p^h$ 比较靶出发；所有支撑大小、极点数、剩余和类群条件均属于结论的假设。§3 单活动素的原曲线覆盖已由既有 R2114/Bennett–Vatsal–Yazdani 排除，此处保留其局部计算和显式常数作后续下降的组成部分，不另计新覆盖。§7 的秩一全 BSD 步骤明确使用 2026 年 11 月的 Wan–Xiang–Xu 预印本，其余结论独立于该输入。
+**状态：已证明。** 本页从原曲线的同一 $p^h$ 比较靶出发；所有支撑大小、极点数、剩余和类群条件均属于结论的假设。§3 单活动素的原曲线覆盖已由既有 R2114/Bennett–Vatsal–Yazdani 排除，此处保留其局部计算和显式常数作后续下降的组成部分，不另计新覆盖。§7保留独立的解析秩判定及Reg/Sha下界；原先依赖未支付Wan–Xiang–Xu预印本的rank1实数大小排除已移回open，不计已证明覆盖。
 
 来源全文：ce930c6197c3f5cff1f92f43d840be5c5c6431d6 / blob 76e46b5aa51e6983f25290d8fccc949224634e26；37249 字符已由 root 全读、逐式核。§6 重新给出固定 CM 角度的完整权重、六次矩及 Taylor 导数证明，并改正源稿的 Nelson 引用编号。接续 [R2112](../results.md) 的同一原两点与真实 Selmer 转运。
 
@@ -264,22 +264,22 @@ Indeed the square ideal defines a 2-class, and its kernel is contained in the un
 
 When the class number is odd, the unconditional parity theorem of Dokchitser--Dokchitser, *On the Birch--Swinnerton-Dyer quotients modulo squares*, Theorem 1.4, and $A(\mathbf Q)[2]=0$ give Selmer dimension zero for root number $+1$, and one for root number $-1$. The former case gives the first assertion by Burungale--Tian, Theorem 1.1, which allows every prime, including 2. The equality of finite-Selmer parity and Selmer-corank parity uses the alternating Cassels pairing on the finite quotient; no finiteness of the entire Tate--Shafarevich group is assumed at this step. In the latter case the nonzero Selmer class is a totally positive unit modulo squares. If its localization at 2 vanished, this unit would be square in every completion over 2. Its square root would give a nontrivial quadratic extension of $F$ split at the dyadic and real places and unramified at all odd places. This contradicts the odd class number. Consequently the class has nonzero localization at 2. If $b=4b_1$ with $b_1$ odd, the rational model $Y^2+b_1Y=X^3$ has good supersingular reduction at 2. Burungale and Skinner, Corollary A.2 in the appendix to Alpöge--Bhargava--Shnidman, now gives the second assertion with genuine analytic rank one. Both local hypotheses of their corollary have been used. Remark A.5(i) explicitly allows the prime 2, and Remark A.5(ii) supplies finiteness of the Tate--Shafarevich group. Supersingularity here can also be checked from the good model: over $\mathbf F_2$, $Y^2+Y=X^3$ has three points, so its trace is zero.
 
-### A consequence using the rank-one BSD preprint
+### Rank-one lower bounds independent of a BSD formula
 
-The following addition uses Theorem 1.1 and formula (1.1) of Wan, Xiang and Xu, arXiv:2611.29641v1, submitted 22 November 2026, on the **full** rank-one BSD formula for rational CM curves. The stated theorem assumes CM over $\mathbf Q$ and analytic rank one; it imposes no ordinary-reduction or omitted-small-prime restriction. Its period is the integral of the absolute Néron differential over the real locus. Thus it applies to every actual $A_b$ here, including additive reduction at $2,3$ or $p$. Equations (6)--(7) and the two sign assertions above are independent of this preprint.
+Assume that $A$ has analytic rank one. Gross--Zagier--Kolyvagin, or the preceding converse in its stated hypotheses, gives Mordell--Weil rank one and finite Tate--Shafarevich group. No rank-one BSD formula is used in the next two lower bounds.
 
-Assume only that $A$ has analytic rank one. The cited formula gives
-$$
- \#\Sha(A/\mathbf Q)\operatorname{Reg}(A/\mathbf Q)
-                \ll b^{1/3}|L'(A,1)| .
-$$
 The regulator is bounded below by an absolute positive constant. Indeed a generator maps under the cubic-twist isomorphism to a nontorsion point of $y^2=x^3+1$ of degree at most three, with unchanged canonical height. Northcott finiteness gives the positive lower bound on this fixed curve. A stronger lower bound of order $\log(2R)$ follows directly: its new $x$-coordinate is $x_0/b^{2/3}$ with $x_0\in\mathbf Q^\times$. For every $q\mid R$, the valuation of $x_0^3/b^2$ is nonzero. Half the sum of the absolute logarithmic valuations is the rational logarithmic height, so $h(x_0^3/b^2)\ge(\log R)/2$. The bounded difference between the fixed curve's canonical height and half its $x$-height gives the assertion for large $R$.
+
+
+More explicitly the fixed-curve height comparison gives $\widehat h\ge(\log R)/12-O(1)$, which together with the Northcott lower bound yields $\operatorname{Reg}(A/\mathbf Q)\gg\log(2R)$ for all $R$.
 
 The rank-one rational Mordell--Weil quotient modulo $p^h$ has size $p^h$. Therefore
 $$
         \#\Sha(A/\mathbf Q)[p^h]\ge c\, p^h/(1+t)^2 .
 $$
-When $1+t<c_1p^{h/2}$, this group is nonzero and the alternating Cassels pairing forces $p^2\mid\#\Sha(A/\mathbf Q)$. The rank-one BSD formula and (6) then give the same power-saving exclusions as (7). Thus with this additional preprint input, $1+t<c_1p^{h/2}$ and $R\le p^{2-\epsilon}$ imply analytic rank at least two for large $p$, and at least three if the sign is negative. If $b\notin\mathbf Q_3^{\times3}$, $h_F$ is odd and $v_2b=2$, the preceding two sign assertions instead force rank zero or one. Under these same size conditions the original point is therefore excluded for either sign. The original restriction on $t$ is required on the rank-one side.
+When $1+t<c_1p^{h/2}$, this group is nonzero and the alternating Cassels pairing forces $p^2\mid\#\Sha(A/\mathbf Q)$.
+
+These are lower bounds. A rank-one analogue of the real-valued upper bound (7) is **not proved here**. The former use of the full rank-one BSD preprint is isolated in [the exact unpaid input](../notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md), including the conditional calculation. The odd-class-number and dyadic hypotheses still force analytic rank zero or one according to the sign. They do not, on the negative-sign side, exclude the original point merely from $R\le p^{2-\epsilon}$ and $1+t<c_1p^{h/2}$.
 
 ## References
 
@@ -288,7 +288,6 @@ When $1+t<c_1p^{h/2}$, this group is nonzero and the alternating Cassels pairing
 * L. Yang, *Relative trace formula and twisted L-functions: the Burgess bound*, Corollary 1.2. https://arxiv.org/pdf/2305.10719#page=3
 * D. Barrera Salazar, A. Pacetti and G. Tornaría, *On 2-Selmer groups and quadratic twists of elliptic curves*, §2. https://arxiv.org/abs/2001.02263
 * A. Burungale and C. Skinner, Appendix A, especially Corollary A.2 and Remark A.5, in L. Alpöge, M. Bhargava and A. Shnidman, *Integers expressible as the sum of two rational cubes*. https://people.math.harvard.edu/~alpoge/papers/integers%20expressible%20as%20the%20sum%20of%20two%20rational%20cubes.pdf#page=48
-* X. Wan, Z. Xiang and R. Xu, *The Birch and Swinnerton-Dyer formula for CM elliptic curves of analytic rank one*, preprint, Theorem 1.1. https://arxiv.org/abs/2611.29641
 
 * C. Friesen, B. K. Spearman and K. S. Williams, *Another proof of Eisenstein’s law of cubic reciprocity and its supplement*, Rocky Mountain Journal of Mathematics 16 (1986), equation (1.1). https://people.math.carleton.ca/~williams/papers/pdf/141.pdf
 
