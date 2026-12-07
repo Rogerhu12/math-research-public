@@ -1,0 +1,16 @@
+{
+  "source": "c6520751b5d2260bd7bdaaf90bc696c10420717e",
+  "base": "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c",
+  "R": "93/200",
+  "b": "37/20",
+  "upper": [
+    6,
+    "1/3"
+  ],
+  "saddle": [
+    10,
+    ".1"
+  ],
+  "turn": "pi/8+9*t/4",
+  "verified_material_pairs": "256x256 low-to-high rectangle and circle, all t"
+}
