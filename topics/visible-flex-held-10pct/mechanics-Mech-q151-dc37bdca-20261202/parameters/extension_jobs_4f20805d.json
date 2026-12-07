@@ -1,19 +1,29 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "371: receive the completed a30 K81 M15 saddle archive, reuse the already verified minimum, and compare signed same-thickness barriers without new equilibria.",
+  "purpose": "372: retain the signed original three-column curvature basis after checking both measured principal strain directions, and reuse its completed positive material forces and natural frame.",
   "jobs": [
     {
-      "name": "read-a30-K81-M15-measured-saddle-and-signed-barrier-with-the-received-well",
-      "script": "read_a30_K81_M15_saddle_and_signed_pair_with_the_received_minimum_4f20805d.py",
+      "name": "H080-soft-sync90-continue-the-signed-three-column-curvature-basis",
+      "script": "contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
       "args": [
-        "--out",
-        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.json",
+        "--plan-sha256",
+        "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
-        "--request",
-        "{task}/parameters/read_a30_K81_M15_saddle_and_signed_pair_with_the_received_minimum_4f20805d.json",
-        "--request-sha",
-        "1a17e27c34740f91be627e162c04f4b455705c156f7f6bc8407a738cbf94342f"
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H080_soft_sync90_resume_the_signed_three_column_basis_and_its_two_initial_material_rules_4f20805d.json",
+        "--resume-sha256",
+        "3d4c4b10cd31f5d7a023b6b2416a38107f8437616cf651021e7ed2773005ae2a"
       ]
     }
   ]

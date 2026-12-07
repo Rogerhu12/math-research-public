@@ -95,7 +95,7 @@ def parent(a, p, doc, ctrl, contract):
     return x,d,states
 
 
-def one_curvature(shell,x,sites,faces):
+def one_curvature(shell,x,sites,faces,frozen=None):
     from contact_readback_4f20805d import Sample
     from contact_material_footprint_ritz_4f20805d import Footprints
     from contact_H040_strain_peak_material_windows_4f20805d import PeakWindows
@@ -115,7 +115,20 @@ def one_curvature(shell,x,sites,faces):
         p,c,t=(e+sign*s.offset*k).reshape(3)
         vals,V=np.linalg.eigh([[p,c],[c,t]])
         check(np.isclose(vals[i],hit[i]['strain'],atol=2e-11,rtol=2e-8),'Different signed principal face strain')
-        v=V[:,i];directions.append(v)
+        v=V[:,i]
+        if frozen is not None:
+            original=frozen['principal'][i]
+            old_v=np.asarray(original['unit_tangent'])
+            old_values=np.asarray(original['principal_strains'])
+            tensor=np.array([[p,c],[c,t]])
+            check(frozen['site']==ref and original['peak']==hit[i] and
+                  np.allclose(vals,old_values,atol=2e-11,rtol=2e-8) and
+                  np.isclose(old_v@old_v,1.,atol=2e-11,rtol=0.) and
+                  np.allclose(tensor@old_v,old_values[i]*old_v,atol=2e-11,rtol=2e-8) and
+                  np.allclose(np.outer(v,v),np.outer(old_v,old_v),atol=2e-11,rtol=2e-8),
+                  'Saved curvature direction is not the signed principal axis at this material point')
+            v=old_v
+        directions.append(v)
         witness.append(dict(peak=hit[i],principal_strains=vals.tolist(),unit_tangent=v.tolist()))
     # The first direction controls the absolute surface peak. Record precisely how much
     # of the inner peak's directional quadratic curvature this same column represents.
@@ -127,6 +140,12 @@ def one_curvature(shell,x,sites,faces):
     check(abs(float(n@n)-1.)<1e-8,'Different reference material direction')
     nx,ny=n/np.linalg.norm(n)
     coeff=np.array([nx*nx,2*nx*ny,ny*ny])
+    if frozen is not None:
+        saved_coeff=np.asarray(frozen['quadratic_coefficients'])
+        check(np.isclose(alignment,frozen['squared_principal_direction_overlap'],atol=2e-11,rtol=0.) and
+              bool(1.-alignment<=.02)==frozen['common_direction_within_two_percent'] and
+              np.allclose(coeff,saved_coeff,atol=2e-11,rtol=2e-8),'Different registered quadratic direction')
+        coeff=saved_coeff
     class Curvature(PeakWindows):
         def scalar_jets(self,chart,q,u,side):
             vals=Footprints.scalar_jets(self,chart,q,u,side)
@@ -134,6 +153,10 @@ def one_curvature(shell,x,sites,faces):
     foot=Curvature([ref])
     jets=foot.scalar_jets('shoulder',np.array([q]),np.array([u]),sg).reshape(6)
     check(foot.size==3 and np.max(abs(jets[:3]))<1e-9 and np.max(abs(jets[3:]))>0,'Missing curvature at the actual site')
+    if frozen is not None:
+        check(np.allclose(jets,frozen['material_jets_at_site'],atol=2e-11,rtol=2e-8),
+              'Different curvature jets for the registered coefficients')
+        return foot,frozen
     return foot,dict(site=ref,principal=witness,squared_principal_direction_overlap=alignment,
                      common_direction_within_two_percent=bool(1.-alignment<=.02),
                      quadratic_coefficients=coeff.tolist(),material_jets_at_site=jets.tolist())
@@ -251,7 +274,9 @@ def next_space(a,p,doc,req,ctrl,make,origin,contract,guard):
         bulk=original.old
         oldfoot=original.foot
         check((bulk.size,oldfoot.size)==(639,12) and oldfoot.patches==sites,'Different retained four compact displacements')
-        foot,proof=one_curvature(ctrl.shell,x,sites,doc['face_grids']['48x512'])
+        registered=getattr(a,'embedded_source',None)
+        foot,proof=one_curvature(ctrl.shell,x,sites,doc['face_grids']['48x512'],
+                                 None if registered is None else registered['measured_curvature'])
         result=dict(origin=origin,source=p['received'],parent_field=p['endpoint'],old_operator=ctrl.operator_identity,
                     old_x=raw(x),old_d=raw(d),old_dimensions=[651,644,2],new_dimensions=[654,647,2],
                     measured_curvature=proof,new_path_controls=0,accepted_updates=[],source_results={},face_grids={})
@@ -322,6 +347,9 @@ def next_space(a,p,doc,req,ctrl,make,origin,contract,guard):
         ex.W=W;ex.Wrel=None;ex.constraint_rows=A;ex.contact=cp
         new_model=dict(parent=owner,A=raw(A),W=raw(W),H0=raw(H),source='g5t512_rect8')
         fresh=type(ctrl)(shell,ex,cp,W,ctrl.p,ctrl.theta,sha256(json.dumps(new_model,sort_keys=True).encode()).hexdigest())
+        if registered is not None:
+            check({k:new_model[k] for k in ('A','W','H0')}==registered['frame'] and
+                  fresh.operator_identity==registered['operator'],'Different registered enlarged material frame')
         fresh.refine_contact_switch=True
         z=np.r_[x,np.zeros(3)]
         cc,contact_work=contact_terms(ctrl.cp,x,ctrl.theta,d,ctrl.p,foot)
@@ -469,6 +497,12 @@ def restore_embedded_source(a,p,reg,z):
                   (folder/ref['path']).relative_to(a.out).as_posix() in members,
                   'Missing registered embedded force')
             physical.array(folder,ref,size)
+    cursor=prefix+'g5t512/material_rectangles.npz'
+    check(members[cursor]==reg['embedded_rectangles'] and
+          all(json.loads((a.out/name).read_bytes())['owner']['windows']==result['measured_curvature']
+              for name in ('new_material_work/g5t512/identity.json','new_natural_frame/identity.json')),
+          'Different registered curvature window or embedded positive material cursor')
+    a.embedded_source=result
     save(a.out/'restored_H080_soft_sync90_embedded_material_source.json',
          dict(original_archive=reg['archive'],original_report=pair,x=x,d=d,operator=result['operator'],
               members=members))
