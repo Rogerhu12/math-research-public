@@ -1,0 +1,13 @@
+{
+  "objective": "Simultaneously impose independent two- and four-wave waist normal densities and correct both shape angles of the static meridian",
+  "source": "cef78f3e6aebfc6c7f8700a13b26cf3ef58914ea",
+  "two_shapes": [
+    "wide low focal product",
+    "short large permitted polar anisotropy"
+  ],
+  "root_constraints": [
+    "h2(S)=0",
+    "h4(S)=0"
+  ],
+  "true_world_acceptance": "complete relative three-Gram, focal radius, supporting chart and rigid-motion invariant marked bound on the actual reflected surface"
+}
