@@ -184,3 +184,19 @@ The initial tagged upper parent triangles retain both the auxiliary-model spatia
 | 1 | $6.67\cdot10^{-15}$ | .01594 | +.031132 | .717032 |
 
 At the final measured reference the two one-sided near-rim support signs have worst excesses $+.580238$ and $+.534693$. The best reflected placement found had excess $+.792845$. All 16 true rim labels share the same tested rigid placement and the same radius. The orientation-dependent data in this audit use the saved directors. These numeric optima do not exclude all poses. The fields include the endpoint curve, director data, each actual subface with its whitening matrix, and complete results of the one-ppm turning tests. Fixing the measured *polygonal* metric at a finite resolution remains a restriction: the chord joining two smooth material points can change as a true material arc bends.
+
+## Complete initially convex cap under the measured whole-rim load
+
+The material sampling generator stores its measured initial positions relative to the upper seam plane, subtracting $1.34e_y$ from the genuine world position at **every** vertex. A first continuation used that shifted origin directly as a world coordinate. Its phase-zero forward ray price was $+1.142457$; its spatial phase results are withdrawn. The intrinsic edge-length construction is invariant under a common translation.
+
+The corrected source adds exactly $1.34e_y$, checks each retained material arclength, and compares the entire upper rim against the independently saved original stadium waist plus $1.34e_y$. It fits no coordinate change. On both the 16- and 32-station grids the maximum position error is below $5\,10^{-14}$, and all four initial receiver inequalities pass with signed maximum $-1.81927\,10^{-5}$. The independently computed final hard-rim registration has errors below $7.1\,10^{-7}$. There are 51 or 117 retained upper vertices. At a flat internal edge the alternative diagonal is computed by unfolding its two original triangles into their shared plane, retaining all material labels and the entire quadrilateral metric. Each accepted flip has an intrinsically convex quadrilateral and continuity of the actual vertex positions to the recorded tolerance.
+
+| Rim stations | Allowed diagonal changes | Largest positive ray residual at phases $.25,.50,.75,.95$ |
+| --- | --- | --- |
+| 16 | none | $.40701,\ .89299,\ 1.60077,\ 2.14562$ |
+| 16 | $9,11,12,11$ accepted changes | $.02682,\ .28060,\ .66406,\ .98686$ |
+| 32 | $26,25,0,0$ accepted changes | $.04842,\ .55507,\ 1.26125,\ 1.81475$ |
+
+The new triangulations follow marked isometric material lengths more freely than the unchanged coarsest triangulation. Neither measured grid met the complete terminal receiver. The 32-station continuation stopped accepting steps after the second phase. The terminal maximum relative triangle metric error was $4.05\,10^{-9}$ on the changing 16-station branch and $1.06\,10^{-7}$ on the 32-station branch. These are material polyhedral surfaces. Their interpolation supplies no continuous smooth cap, curvature bound, or proof of impossibility for the smooth reference metric. [Corrected world positions, material labels, edges and flip history](https://github.com/Rogerhu12/math-research-public/actions/runs/47722514783/artifacts/16018103165) · [Physical registration and continuation source](../scripts/r940_continue_a_true_initial_convex_stadium_cap_over_the_actual_negative_belt_phases_with_flat_intrinsic_diagonal_changes.py).
+
+The separate four branches starting from the previously reconstructed terminal cap, with one shared pose, rim directions and all its real measured subedges, also remained outside the combined necessary inequalities. Their best recorded maximum excess was about $.5931$. That result only concerns those four numerical branches. [Material branches and common frame data](https://github.com/Rogerhu12/math-research-public/actions/runs/47717143179/artifacts/16015723660).
