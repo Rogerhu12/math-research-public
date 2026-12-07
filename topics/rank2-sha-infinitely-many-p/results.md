@@ -46,9 +46,13 @@
 
 - [原条件均值逐层对数迹及同 core 零导数对照](notes/2026-12-07-nonvanishing-of-the-original-conditional-mean-logarithmic-trace-at-every-division-level.md)：R1226 的工作证明与完整门槛审计。
 
+- [原反圆分 sigma 导数的新逆箭头](notes/2026-12-07-the-converse-for-the-original-anticyclotomic-sigma-derivative.md)及[两个固定有理点的真实混合高度](notes/2026-12-07-the-eisenstein-mixed-height-on-the-two-marked-rational-points.md)：R1227 的完整来源；实际 clean κ 的非零集合也因而与原 J 一致，但比例常数尚未识别。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1227（原导数与整个通常 Sha 主部有限的双向门）**：[完整证明](results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)。对每个 $p>7$、$p\equiv1\pmod3$，$G'_p(0)\ne0\iff\#\Sha(E_{17}/\mathbf Q)[p^\infty]<\infty$。先将 $h^-([\sqrt{-3}]P,Q)$ 写成同一广义 Jacobian 上非零代数线性对数式，用稠密代数点及 AST 证明其非零；在 Sha 有限假设下得到非退化的二乘二紧 Selmer 高度矩阵，再以 Perrin–Riou 的通常 Selmer 首项与 Rubin/AH 原分支使 Katz 阶恰二、原 G 阶恰一。全部 split p 的 Leopoldt、Euler 和有限分支条件已核。补上逆箭头，不断言无穷 p。
 
 - **R1226（原条件均值的每层对数迹严格非零）**：[完整证明](results/R1226-every-original-conditional-mean-logarithmic-trace-is-nonzero.md)。每个分裂 $p>35$、每个 $n\ge1$，原六 sigma 轨道给出的 $L_n=\sum m_a\log_p d_a$ 超越且 $\log_p(1+p)J_S-L_n\in p^{2n}\widehat{\mathcal O}^{\mathrm{nr}}$；所有有限真实 Bell 修正仍超越。证明在共轭素位抽取质量与对数的 faithful Galois 分量，再用对数独立性；并得固定对数素位下的跨 conductor 联合独立。固定 degree-238 的同 core 零导数源却在密度一素数上每层都有上述超越值且全部落在 $p^{2n}$ 内，故没有把逐层非零误当原导数非零。
 

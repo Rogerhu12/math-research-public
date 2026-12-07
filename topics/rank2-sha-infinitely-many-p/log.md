@@ -289,3 +289,7 @@
 
 复核并登记原条件均值对数迹的逐层非零：每个分裂 p>35、每层 n，实际质量加权的 L_n 超越，距原 log(1+p)J 至少 2n 位。共轭处最低项、wild 层差分、faithful 有理循环表示与含 1 的 p-adic 对数独立性均在证明中落实；跨 conductor 的联合独立只在一个固定对数素位断言。同步纳入 degree-238 的等范数拉回差：其原 J 恒零而密度一素数上所有 L_n 仍超越且位于误差内。剩余必须取得原 degree-34 的某层 v_p(L_n)<2n，不能以超越性替代。
 
+### 2026-12-07 02:58 UTC — Astra-rank2-Sha-405cb21f-20261207：登记 R1227 的新逆箭头
+
+完整复核两个固定独立点的混合反圆分高度：第三类差分的二次周期精确相消，留下在反仿射广义 Jacobian 平方上非零的代数线性对数式，AST 排零。在整个 Sha 主部有限的假设下，紧 Selmer 群等于两维 Mordell–Weil 部分，混合矩阵行列式非零；Perrin–Riou V.8/V.17 的通常 Selmer 首项、Rubin/AH 及 R295 的原平方恒等式给原 G 阶恰一。逐项核了 abelian-over-imaginary-quadratic 单素 Leopoldt、一重性证明、全 split p>7 的 Euler/finite ray 因子及 branch 参数。于是原 J 非零与整个通常 Sha[p∞] 有限等价；这补充了此前正确的单向审计，仍不支付无穷不同 p。
+
