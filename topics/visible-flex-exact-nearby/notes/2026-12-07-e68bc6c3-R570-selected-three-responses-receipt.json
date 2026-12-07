@@ -1,0 +1,91 @@
+{
+  "run": 47841057838,
+  "job": 146704515731,
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "source": "0a1619d1e63a9d3b5200827b88308be4f9b335b2",
+  "inputElementsArtifact": 16062984065,
+  "trials": [
+    [
+      "negative-newton-nodes.bin",
+      "cb351715abe958576d5ba1e0d491ce95bcc7722ebbf6717507fb20d6d6aa9911"
+    ],
+    [
+      "unit-polar-0.bin",
+      "d76d6da51651bccaca55de1a0ca53293c0746007bad23303fd0d25b7e06be516"
+    ],
+    [
+      "unit-polar-1.bin",
+      "2c26ca45208d1f3df0d05df182a1bc9e6b78f98830be7e5c830a24f43d5c3dc9"
+    ]
+  ],
+  "transientOutput": {
+    "id": 16071243224,
+    "bytes": 9184274,
+    "zipSha256": "a6cf9bf1a93a875775e00e8f570568986a1ad4db00f2234e48e6bb472ba96487"
+  },
+  "continuous": {
+    "trialProductIntegrated": 1.6912750260583756e-11,
+    "rawMean": [
+      6.853891080438086e-13,
+      2.5758399874463228e-14
+    ],
+    "m": 24,
+    "cells": 31503,
+    "physicalPrimalTrial": "C2 quintics on all original elements with common anchor derivatives",
+    "trialMaterialHessianAndSlopeSup": [
+      2.5590884163107553e-12,
+      1.7790019313961893e-11,
+      2.4367187316836967e-12,
+      1.033043067688607e-9,
+      1.0017452563222528e-9,
+      1.0028329024819162e-9
+    ],
+    "weightedBulkError": 5.329511843632313e-13,
+    "endpointUncertainty": 6.44225984764257e-14,
+    "trueCapAndMetricVariation": 2.347708530970747e-15,
+    "gaugeError": 9.00847795158239e-16,
+    "fullWeakResidualUpper": 1.28892662038887e-12,
+    "physicalAuxiliaryCoordinates": [
+      -1.1623820257415268e-11,
+      4.406909086213104e-15
+    ],
+    "unitPolarMean": [
+      {
+        "port": "south",
+        "trial": 31.453544694251686,
+        "fullWeakError": 0.012775756561399173,
+        "wholeResponse": 389.97937112097816
+      },
+      {
+        "port": "north",
+        "trial": 95.38911505952639,
+        "fullWeakError": 0.01576392781978254,
+        "wholeResponse": 537.7719377261385
+      }
+    ],
+    "reducedPositiveResidualUpper": 6.030481680590007e-13,
+    "meanResolvedTrueError": 1.720446964365867e-8,
+    "trueMaterialError": 1.720446964365867e-8,
+    "trueTrialProductNorm": 1.6912750260583756e-11,
+    "trueResponseProductNorm": 1.7221382394091464e-8
+  },
+  "raw": {
+    "baseTrial": "0.00000000001691276",
+    "baseCorrection": "0.000000017204470",
+    "baseWhole": "0.000000017221383",
+    "rawCorrection": "0.000000017792429",
+    "rawWhole": "0.000000017809342",
+    "units": [
+      {
+        "typed": "389.97938",
+        "raw": "403.29375"
+      },
+      {
+        "typed": "537.77194",
+        "raw": "556.13213"
+      }
+    ],
+    "rawGrowth": "1.0341412187"
+  }
+}
