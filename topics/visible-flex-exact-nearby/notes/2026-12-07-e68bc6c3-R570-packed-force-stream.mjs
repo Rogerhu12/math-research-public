@@ -12,14 +12,21 @@ import {timeBallAlgebra,upper} from './2026-12-06-e68bc6c3-R487-green-time-ball.
 import {sampleAngularTimeModel} from './2026-12-06-e68bc6c3-R487-green-cubic-trial.mjs';
 import {readVerifiedPhysicalCache} from './2026-12-06-e68bc6c3-R487-verified-physical-artifact.mjs';
 import {cosine,physicalFields,output} from './2026-12-07-e68bc6c3-R570-packed-signed-forcing.mjs';
-const [cache,dir,sh,co,oldDir]=process.argv.slice(2),shard=Number(sh),count=Number(co);
+const [cache,dir,sh,co,oldDir,mode]=process.argv.slice(2),shard=Number(sh),count=Number(co);
 if(!Number.isInteger(shard)||!Number.isInteger(count)||shard<0||shard>=count)throw Error('invalid shard');
+const high=mode==='25..46';
+if(mode&&!high||high&&!oldDir)throw Error('unknown material coefficient range or missing parent clock');
+const start=high?25:0,tag=high?'tail-':'packed-';
 const packet=readVerifiedPhysicalCache(cache,'089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb');
-const runtime=packet.makeRuntime(),{state,times}=runtime,O=8,half=512,E=25,B=timeBallAlgebra(O);
+const runtime=packet.makeRuntime(),{state,times}=runtime,O=8,half=512,E=high?22:25,B=timeBallAlgebra(O);
 const metric=directedR487Metric(packet.metricData,{eta:state.gamma,lambda:state.lambda_metric,order:9});
 const partition=Array.from(times);partition.push(5.05,6);
 let blocks=null,oldData,accepted=0,computed=0;
-if(oldDir){
+if(high){
+ const rows=JSON.parse(readFileSync(join(oldDir,'packed-'+shard+'.json'),'utf8'));
+ blocks=rows.map(a=>{partition.push(a[0],a[1]);return {a,depth:1,seen:false};}).sort((a,b)=>a.a[0]-b.a[0]);
+ for(let i=1;i<blocks.length;i++)if(blocks[i-1].a[1]!==blocks[i].a[0])throw Error('parent cells are not contiguous');
+}else if(oldDir){
  const read=n=>readFileSync(join(oldDir,'packed-'+shard+n)),rows=JSON.parse(read('.json').toString()),raw=read('.bin');
  if(raw.length!==rows.length*E*(O+2)*8)throw Error('incomplete parent data');
  oldData=new Float64Array(raw.buffer,raw.byteOffset,raw.length/8);const target=1.5e-17;
@@ -32,14 +39,14 @@ const mt=prepareDirectedMetricClock(metric,[...new Set(partition)].sort((a,b)=>a
 if(!oldDir&&mt.pieces.length!==11906)throw Error('original material time partition');
 const geo=certifiedPhysicalBasis({size:half*2,degree:195,warp:0}),N=half+1,cut=v=>v.map(a=>a.subarray(0,N));
 const basis={...geo,size:N,C:cut(geo.C),S:cut(geo.S)},pr=physicalGalerkinWeights(48,half,'.045'),weights=[],qt=1n<<128n;
-for(let i=0;i<N;i++){const node=Array.from({length:N},(_,k)=>k===i?[qt,qt]:[0n,0n]);weights.push(pr.project(node,0n,false).slice(0,E).map(z=>{
+for(let i=0;i<N;i++){const node=Array.from({length:N},(_,k)=>k===i?[qt,qt]:[0n,0n]);weights.push(pr.project(node,0n,false).slice(start,start+E).map(z=>{
  const l=Number(z[0])/2**128,h=Number(z[1])/2**128,m=(l+h)/2;
  return [m,upper(Math.max(m-l,h-m)+3e-16*(Math.abs(m)+Math.abs(l)+Math.abs(h))+1e-36)];
 }));}
-const alias=pr.tailQ128.map(v=>upper(Number(v)/2**128*(1+1e-15)+1e-35)),a=fromFloat(state.warp),a2=mul(a,a),den=sub(U,a2);
+const alias=pr.tailQ128.slice(start,start+E).map(v=>upper(Number(v)/2**128*(1+1e-15)+1e-35)),a=fromFloat(state.warp),a2=mul(a,a),den=sub(U,a2);
 const J=cosine([[scale(div(add(U,a2),den),3)],[scale(div(a,den),6)]]);
 const Y=v=>cosine(v.map(bernsteinTimePowers));
-const pt=(s,i)=>B.make(s.powers.map(v=>v[i]),s.error),fd=openSync(join(dir,'packed-'+shard+'.bin'),'w'),head=[];
+const pt=(s,i)=>B.make(s.powers.map(v=>v[i]),s.error),fd=openSync(join(dir,tag+shard+'.bin'),'w'),head=[];
 const packetJets=packBalancedJets(runtime);
 const A=pairedFieldPrimitives(), ratio=(x,n)=>A.div(x,A.I(n));
 packetJets.originalControls=i=>{
@@ -87,5 +94,5 @@ function emit(out){const bytes=Buffer.from(out.buffer,out.byteOffset,out.byteLen
  for(let w=0;w<bytes.length;){const n=writeSync(fd,bytes,w,bytes.length-w);if(n<=0)throw Error('incomplete projection stream');w+=n;}}
 function ww(q){return B.norm(q)}
 if(ordinal!==mt.pieces.length||(oldDir?blocks.some(b=>!b.seen):head.length!==hi-lo))throw Error('incomplete meridian');
-writeFileSync(join(dir,'packed-'+shard+'.json'),JSON.stringify(head));
-console.log('PACKED_SIGNED_FORCE',JSON.stringify({state:packet.stateSha256,clock:packet.timesSha256,shard,lo,hi,pre,peak,accepted,computed,meanL2:Math.sqrt(low),worst}));
+writeFileSync(join(dir,tag+shard+'.json'),JSON.stringify(head));
+console.log('PACKED_SIGNED_FORCE',JSON.stringify({state:packet.stateSha256,clock:packet.timesSha256,firstMode:start,lastMode:start+E-1,shard,lo,hi,pre,peak,accepted,computed,meanL2:Math.sqrt(low),worst}));
