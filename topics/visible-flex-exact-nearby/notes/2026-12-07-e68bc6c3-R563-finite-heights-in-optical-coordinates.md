@@ -48,3 +48,25 @@ to these data gives the following lower bounds. Here \(d\) is the least singular
 Both true turns lie at least one material time unit from either cut. Take the two adjacent unit intervals around the applicable turn. For a scalar coefficient with central value \(b\), the minimum of \(\int_0^1(|z'|^2+\lambda^2 |z|^2)\) with free outer endpoint is \(\lambda\tanh(\lambda)|b|^2\), by completing the energy about \(b\cosh(\lambda(1-t))/\cosh\lambda\). In the orthogonal complement of the first sixteen even modes, \(\lambda\ge\sqrt{1+48^2}>48\). The two intervals therefore give a squared energy of at least \(95.99\) times the squared high material trace norm. Every low trial has zero such trace. The estimate applies to any material \(H^1\) continuation of the prescribed turn heights, including the two actual weak-closure launches. It also bounds distance in a larger product norm which includes the scalar border coordinates. Coupling to the low inverse still requires the distributed residuals, polar responses and border rows.
 
 The additional `--incident` mode of the directed source uses the two `cols.npz` inputs already authenticated by R547 and performs the full congruence with interval roundoff on the nine-column and five-column subsets.
+
+## Reusing the seventeen polar responses for low material test directions
+
+Let \(E_{15}\) now carry the angular \(H^1(d\theta/(2\pi))\) norm, including the physical derivative. At each true turn write \(Zc=\sum_{j=8}^{24}c_j h_j\) for the prescribed incident Dirichlet height. There are subspaces \(V\subset E_{15}\) of the indicated dimensions and linear choices \(c(f)\) satisfying
+\(\|f-Zc(f)\|_{H^1}\le e\|f\|_{H^1}\), \(\|c(f)\|_2\le L\|f\|_{H^1}\).
+The following are outward bounds.
+
+| Side | Dimension | \(e\) | \(L\) |
+|---|---:|---:|---:|
+| South | 5 | .000002558 | .720 |
+| South | 6 | .000084061 | .760 |
+| North | 7 | .000001031 | .320 |
+| North | 8 | .000039855 | .333 |
+
+Consequently a physical conormal jump \(J\) on that turn obeys
+\[
+ \left|\langle J,f\rangle-\sum_{j=8}^{24}c_j(f)\langle J,h_j\rangle\right|
+ \le e\,\|J\|_{H^{-1}}\|f\|_{H^1}\qquad(f\in V).
+\]
+For a true polar wave the seventeen pairings are its genuine R563 weak matching row or adjoint column in the stated orientation. This gives selected low tests directly in the same coordinates as the seventeen-mode calculation. The other low directions, the norm of the true jump and their feedback through the radial inverse remain separate inputs.
+
+For the [directed reconstruction](r508_physical_material_integral/material_low_test_recovery.py), express the sixteen normalized material cosines in the inverse Möbius angle \(y\). Form the first 193 Taylor coefficients by exact rational recurrence at parameter \(-43/100\). On \(|z|=1.4\), the inverse disk automorphism has magnitude bounded by \((1.4-.43)/(1-.43\cdot1.4)<2.44\). The physical \(H^1\) cost beyond index 192 of each column is therefore below \(\sqrt2\,2.44^{15}\sum_{k>192}(1+7.53k)1.4^{-k}<2\,10^{-17}\). The possible binary parameter discrepancy costs less than \(10^{-12}\) per column, by differentiating the inverse angle: \(|\partial_a\phi|<2.46\), \(|\partial_y\partial_a\phi|<6.16\), \(|\partial_y\phi|,|\partial_\phi y|<2.51\), where \(\phi=3\theta\). Normalized material coordinates have Euclidean norm equal to their physical \(H^1\) norm. In the \(y\) coordinate use squared Fourier weights \(1,(1+9k^2)/2\). Conversion to the material squared norm costs at most 2.51 in both the function and the derivative integrals. A least-squares matrix and singular vectors choose the coefficient map and subspaces. Interval products then bound the full residual and coefficient Frobenius norms separately and enclose the least eigenvalue of the proposed coordinate Gram by row sums. Only these enclosures enter the table.
