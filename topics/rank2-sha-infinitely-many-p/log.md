@@ -332,3 +332,7 @@
 ### 2026-12-07 05:48:24 UTC — R1231：两原惰性方向把通常Sha门降到单个h3
 
 根全文核共37导子、两曲线独立点、rankzero伙伴c5非零的原source及twochars+全mixed FE稿；亲取AH II §§2/4、BKO2021与BKO2024 Lem3.14/Cor4.11(i)原文。积分正规基m_T=O[G]z保住原Coates–Wiles含量，圆/反两真实角付h2=hp+1=0；同复杂格的完整FE付h3=h2p+1。正式登记单h3或单hp+2非零即整个通常主部有限。未推无穷p非零，亦未以单项零推Sha无限。后续全Faber核的降阶与Fay式继续审核。
+
+### 2026-12-07 06:13 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原方向、单h₃门和R1230整μ_p现状。根核完整Fay三项、原Cartier、唯一p项及BKT Cor2.7归一；全组合的横向非零仍缺，继续全Witt补偿。06:05本地exec重试仍unavailable，授权小文本CAS与实际远端git持续；下一次实际pull不晚于06:31 UTC。

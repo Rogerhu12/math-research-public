@@ -4,19 +4,32 @@
 
 [本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)逐字保留旧问题、原公式及全部归档链；本页压缩不撤销其中任何未解决分支。读数、局部实现和非零供体都须接到原算术充分条件，不能用新增等价读数代替横向非零。
 
-## 原惰性plus四系数与完整特殊纤维（R1229）
+## 最新单系数门（R1231）与完整三项公式
 
-[R1229](results/R1229-four-native-coefficients-for-the-inert-plus-quadratic-term.md)已为K=Q(i)/Q(√−3)的原rank≥2 CM曲线付原Gauss相位、plus插值和整个通常Selmer控制。固定原生有理函数G在真严格LT坐标Y的系数给q=p²、g_i=bar c_((i+1)(q−1))：
-$
-g_0=0,\quad g_p+g_1=0,\qquad
+[R1231](results/R1231-two-native-inert-directions-and-one-low-coefficient.md)已完整证明固定 E37 和 E37³ 两条 rank≥2 曲线的两原惰性方向及有限函数方程。在共同 E0、原导子 f=2√−3·37 的严格 LT 坐标，q=p²、h_l=[Y^{l(q−1)}]G_j(P(Y)) mod p，充分大好惰性 p 满足
+$$
+h_1=h_2=h_{p+1}=0,\qquad h_3=h_{2p+1}.
+$$
+若整个通常 Sha[p∞] 无限，则 h₃=h_(p+2)=0。因此任一原 h₃ 或 h_(p+2) 非零均充分。**当前充分命题：对每个有限素数集 S，存在 p∉S 与 j∈{1,3} 使上述一个原系数非零。** 固定有限族即可抽出一条曲线有无穷成功素数。圆分 plus、反圆分 Rubin、同导子 j=5 rank-zero Λ 单位、原有限正规基与混合 FE 都已给完整证明，不再列为待接算术箭头。
+
+[全 Hasse/Faber 核](notes/2026-12-07-hasse-derivatives-and-a-fixed-inert-faber-summand.md)的单 h₃ Cartier 根只有3p+2及3p+1极阶。[完整低次数 Kronecker 公式](notes/2026-12-07-three-low-index-kronecker-coefficients-for-the-native-inert-third-coefficient.md)给
+$$
+h_3^{1/p}/C_p^2
+=\overline{2[z^{3p-1}]E_3-2b_p[z^{2p-1}]E_2+b_p^2[z^{p-1}]E_1},
+$$
+其中 E_k=Σ_Te_TF_(−T,k)、e_T=−w_j(b)^−1、b_p=[z^p]ζ，v_p(b_p)=−1。根已核完整 Fay、原 Cartier 与唯一 p 项规范。**仅整个组合可取模**，三个经典值均属原 ψ_j 的同一 p 变临界族，非秩零参考；单项非零或固定 CM 完整分点迹只是原值的标量变换，均不付横向非零。下一步保持截断 log 与全 Witt 补偿，或另换原输入。
+
+## 原惰性四系数（R1229）及 Heegner 标量（R1230）
+
+[R1229](results/R1229-four-native-coefficients-for-the-inert-plus-quadratic-term.md)为 K=Q(i)/Q(√−3) 的原 rank≥2 CM 曲线付原 Gauss 相位、plus 插值和整个通常 Selmer 控制。q=p²、g_i=bar c_((i+1)(q−1))：
+$$
+g_0=0,\quad g_p+g_1=0,\quad
 B_p=g_{2p}+2g_{p+1}+g_2+2g_1\ne0
 \iff[T^2]L_p^+\text{为单位}.
-$
-此时整个通常Sha[p∞]=0。通用p=5/7/11多项式及E39,p=7的1152轨证书均由根独立实际运行；它们不提供无穷p的量词。**当前充分命题是固定E39或固定有限CM族的实际B_p在无穷不同惰性p非零。**
+$$
+此时整个通常 Sha[p∞]=0。通用 p=5/7/11 及 E39,p7 全1152轨证书已根实际执行；不供无穷 p 的量词。[固定极点 primitive](notes/2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md)已给全 Cartier 和固定分点 Frobenius；若用 R 读原四系数，仍保 E[p²] 真 Teich 投影。完整迹返回 h₃ 本身不算新非零关系。
 
-[三固定极点primitive](notes/2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md)研究稿把同一B_p改成E[p²]上原Teich群概形投影eΔG在明确有理primitive R的四系数；严格μ4/μ6等变及原两低位消掉换坐标误差，eΔ仍须完整保留。根正复核；固定极点不使p变投影或下标自动消失。
-
-[37新有限族](notes/2026-12-07-two-rank-two-lines-at-thirty-seven-and-their-common-theta-factor.md)与[两原Katz平方门](notes/2026-12-07-the-ordinary-katz-square-and-full-selmer-bound-for-both-rank-two-lines-at-thirty-seven.md)已另换固定rank≥2输入；其无穷p原中心非零仍缺，局部全稿待根审核。Heegner的[完整Cartan trace](notes/2026-12-07-the-full-nonsplit-cartan-trace-morphism-for-the-original-second-heegner-derivative.md)已保原C_m平均，但原CM frame没有从任意frame本原性中付出。[同一μ_p研究稿](notes/2026-12-07-one-integral-alternating-scalar-for-all-original-first-heegner-derivatives.md)明确所有原一阶Heegner供体共享一个整交替标量；还须证明它在无穷p非零，当前根核全Selmer及层兼容。
+[R1230](results/R1230-one-integral-heegner-scalar-and-the-unsquared-regular-height.md)已证明389a1原二阶源到一次供体的正密度传递、所有原一阶 Heegner 导数的共同整交替标量 μ_p，以及 regular a_d 单位时的原未平方高度式。ordinary 大 p 的 μ_p 非零恰等价于整个通常 Sha 主部有限；有限时阶 p^(2v_pμ_p)。**剩余命题是无穷 p 的实际 μ_p≠0**。固定 p 内任意供体和高度读数均不替代此命题；新固定半阿贝尔、全 d 及 Miller 研究稿待根完整核后使用。
 
 ## 原源的无平移秩零卷积（R1228）及新输入
 
