@@ -432,3 +432,13 @@ root全文审ab63eef9/c232e570共22,974字符；独核不同分圆零点的Kumme
 Runge正式已推06f3da1360fc191bdbd7d61a777f730a53069154，正文a2df4a7a，blobd5ed36086c7b6376053aac51982cfb2ec80ae7a8；H/open逐字档blob分别与旧文件d5d456c8/56d4df23相同。21:09:06原生pull成功，两README仍旧blob，完整回执已读。
 
 2026-12-07 21:12:12 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADe1771cb04500daeb19d21adea0a2475d9966e150；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+
+## 2026-12-07 UTC — 原极点三深与全部对应的split本原阶
+
+**R2114应用补充：实际极点三深与全部对应分裂阶**：[完整证明](results/R2114-three-adic-depth-at-every-original-split-order.md)。原u=a^D,v=b^D、3p|D，记j*=min_{r|ab}v₃(r^ord₃r−1)，s=v₃D,h=v_pD。若2D除3外仅惰M素，则每个n=3^i p^t c（c|D₋）均有准确阶Q且3^(1+max(0,j*−i))不整除v_QS；i≥j*给τ(D₋)h(s−j*+1)₊枚真split活动素、明确原符号及支撑积。一般D只按可能抵消顶层估值的实际split素收费，每素至多损一阶；浅三层另有有效二维缺层界。无需未知类数条件，全部相容R仍留。
+root全文审421ddbe4/810f5b07及引用单改2d02159f/af2061d4（11084字符/11085B）；原定向范数的多项式整性、唯一原素估值、纯3幂域3类群及2剩余全3主群均逐核。特别验证b>i时的单位根商单射，不将局部幂类直接冒充全局幂。原pole给j*，一般D的顶层LTE抵消逐素收费。root另付两个原符号分布和显式支撑积，浅层二维矩形及常数9600亦独核。
+Sharifi现版讲义已根直接读Cor1.3.12/Lemma1.3.13及证明；原源的旧编号仅定位修订，不影响数学。H9208B/open29891B改写前逐字存through-R2114-uniform-gaps两档；open只删8行已证导航，全部未付段保留。
+统一缺层正式已推d76228775f9ee6795f76a418e4cc50dc5359de41，正文e1771cb04500daeb19d21adea0a2475d9966e150，blobea93927ecc485a080364a48cf105864cc79e8649；21:12:12原生actual pull与README完整回执已读。绝对异常p界和任大相容R未付，继续原open。
+
+2026-12-07 21:17:40 UTC，root新partialclone后原生actual pull --rebase成功，公库已读HEADf51eb0f5c0c705978bc6a557d0ff8d5b26571785，两README仍原b9484a59/ff744c68，完整stdout已读。21:17执行器再清空，pending正文从会话内保全恢复；当前公/私目录/dev/shm/serre-root-2117和/dev/shm/serre-private-root-2117。私库该次pull仍待完成，最后成功仍21:06:32；不将等待算成功。
