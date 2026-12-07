@@ -35,3 +35,16 @@ For blocks with southern incident set \(I_i\) and northern incident set \(I_j\),
 | \(I\) | 26 | .842784 | 113.299 |
 
 The [receipt](2026-12-07-e68bc6c3-R558-matched-compression-receipt.json) records both partitions, their verified weights and the source runs.
+
+
+## Fourteen modes including \(j=24\)
+
+On both R540 media the additional \(j=24\) incident channel gives
+\[
+ \|(M_{I\cup\{24\},I\cup\{24\}})^{-1}\|_2<100.386.
+\]
+All constants here refer to the same genuine polar graphs at these two explicit media. The checker replaces the southern trial waves \(16,24\) and the northern trial wave \(11\) by radial quartics and adds \(24\) as a separate matrix group. Run 47801836381, job 146569588795, computes both complete physical height Gram matrices and the certified subgroup norms used in the comparison. These input subsets can be enclosed by the corresponding full interval of complementary indices. Both endpoints were evaluated against the original material recordings. The [numerical ledger](2026-12-07-e68bc6c3-R558-fourteen-mode-physical-compression.json) includes all 153 independent Gram coefficients at each root, their common error radii, the subgroup norm bounds, the three complete quartic body digests and all wave norm increments.
+
+The northern \(j=11\) quartic used one job for its full cubic digest, quartic digest, 18,113-panel validation, five geometry norms and comparison at both moving-polynomial endpoints. For the two southern quartics the cubic digest matches the previous independently authenticated endpoint recording. The quartic addition on each time interval is \(u_j(\theta)x^2(1-x)^2\). At either actual root the relevant panel boundary is the stored time \(4.671418214845624\) or \(6.230920331077978\) and the boundary panel has width exceeding \(0.999\,10^{-7}\). The true root enclosures give distance \(<4\,10^{-8}\) in the normalized panel coordinate from its appropriate boundary. Consequently \(x^2(1-x)^2<1.61\,10^{-15}\). The five angular derivatives/values appearing in the repair have degree at most 271 in the Möbius angle and satisfy \(\|f\|_\infty\le24\|f\|_{L^2(dy/(2\pi))}\). Each published geometry increment exceeds \(.0625\) times that unscaled \(L^2\) norm. Every new endpoint fee is therefore bounded by \(6.19\,10^{-13}\) times its geometry increment. Their largest components are \(3.38\,10^{-9},2.84\,10^{-7},3.65\,10^{-5},1.19\,10^{-7},2.76\,10^{-5}\), respectively. One extra original linear repair unit covers all five at both ends. The entire radial geometry and dual test prices include the quartic increment before propagation.
+
+Run the same directed matrix calculator on these inputs. It yields \(r<.820366\) and the stated inverse norm. The unmatched northern cubic fingerprints at \(j=9,19,23\) do not occur in this fourteen-dimensional square compression.
