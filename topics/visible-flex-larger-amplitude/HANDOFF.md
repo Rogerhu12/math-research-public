@@ -6,7 +6,7 @@
 
 ## 同步与完整历史
 
-两仓库已实际blob:none部分克隆；私库QUEUE普通CLI推4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。三README已全读，blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次实际pull后立即读三规差异，至少每小时；非快进立即pull --rebase再推循环，不强推。12:45宿主恢复，actual read6ae2bd73d24f943fb2db1c40e2fa8aa367f84c47三规空；回普通CLI。离线按根8/17小UTF8回退，API读不冒actual pull。
+两仓库已实际blob:none部分克隆；私库QUEUE普通CLI推4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。三README已全读，blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次实际pull后立即读三规差异，至少每小时；非快进立即pull --rebase再推循环，不强推。13:00宿主再离线；此前普通CLI推ff4bc1bde6e9202914c9a04d52f29bdc1f892197，最后actual read8bb866d3ff15a59fa942de959139cb9f05241fc2三规空。离线按根8/17小UTF8回退，API读不冒actual pull。
 
 [本次压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/7d8817443f3cc734140627847158273d725efbb4/topics/visible-flex-larger-amplitude/HANDOFF.md)及其固定历史链接保留全部此前结果与导航。完整数学证明/原输入/源/回执仍在各note/results，没有用H替代。根15只退已完成的派生JSON，全部独立输入及逐字恢复/重算留[retirement记录](notes/2026-12-07-generated-actions-retirement.md)；Run54科学exit0/外job取消区别保留，Run39为39b真实输入仍留。Run156自然RC0全12阶段/256步的69185B派生观察已按根15退，十项原源/参数及完整request/delivery/失败报告全留，固定恢复2f9e831f。Run73等未知尾段、p12缺源、R1353空号/R1362预留等责任沿GAPS/open与旧H保留。
 
@@ -16,7 +16,7 @@
 
 新角腰13控源8ecdc761已改变omega/c/截止/角密度，不借旧腰证。公共47819272139六步/三阶完整返：512肩G5.074e−6、J9/q128帽G8.883e−7，位置/框.077918/.223526仍开。公共47820818456再256/J7做24步，末512/J9独验；Kedge卡.08，cost .02036而位置/框.079724/.219776未降，肩C4.002507/帽2R2.480079/样本gap.511170均属未接两片。参数改变不冒固定g精化。CI actual readc3f4b20d、02f3909d三规空；全部实际JSON/源/字面/artifact身份在note，不重复此受限13控继续。
 
-真正双正圈18控完整父源dea9ab39/15190B，保同一g贯穿outer/inner和后方正袖。独立512肩/J9帽实际G6.53e−6/1.48e−6，单姿位置.06422、Fqq1.155、全m尾.00841、n差1.332，未闭。原圈s=.2749841/.2753835，V约1.017/1.0168，sample绕数1；有限比较条件不付完整存在。root新全5正密度20控源69791269/3849B只添完整Bernstein logit自由；保所有原方程/真实袖/单姿。原生12步请求exit137，仅读至第4步，位置.06316/框.17261；公开full-density workflow从这20个独立字面继续256/J7并冻结512/J9独验，待真实全返。每次完整evaluate后清理继承atpoint缓存，释放旧profile、不改方程。spatial另开真实负K/正平台控制，基源冻结不改。
+真正双正圈18控完整父源dea9ab39/15190B，保同一g贯穿outer/inner和后方正袖。独立512肩/J9帽实际G6.53e−6/1.48e−6，单姿位置.06422、Fqq1.155、全m尾.00841、n差1.332，未闭。原圈s=.2749841/.2753835，V约1.017/1.0168，sample绕数1；有限比较条件不付完整存在。root新全5正密度20控源69791269/3849B只添完整Bernstein logit自由；保所有原方程/真实袖/单姿。原生12步请求exit137，仅读至第4步，位置.06316/框.17261；公共47824516051完整16步/512独验已返：cost仅.05037→.04882，单姿位置.062518/Fqq1.12865，inner全m .008418/n差1.30070，肩G7.94e−6/帽G1.82e−6；真实仍开。CI actual read89037f6883cf6d7ce6cf9e35596d7782188b3167三规空，完整19JSON/最终字面/7文件artifact16061837625入note。每次完整evaluate后清理继承atpoint缓存，释放旧profile、不改方程。spatial另开真实负K/正平台；新广平台(.33,.41,.85,.04,.02,pow.6,c2.95,W.222)已实际见肩C3.017/2R2.275、gap.5624/合法光程.7401，但一姿缝.1417，继续从这个有余量的新完整输入做5密度，基源不改。
 
 反向整m=0完整定理已推9d211b05：真极盘至r_s=0且K<0，F_sq=r_sT+rmN使腰共面；Gauss图相对度d+−d−=turn、d++d−=1，TV(r_s)<3迫单绕严格凸。反射匹配全部2jet得C²浸入，无需r'''/ℓ_s。全体嵌入/reach、宏腰及真旋窗仍须支付。oscillator正从真正正帽反推全m=0镜腰，开放腰K0和负肩，不能继承旧R1384数字或旋窗。global继续全局闭接与从静体到δE>0的真实机制，未把纯q重标的同像族算完成。
 
@@ -35,7 +35,7 @@ R1365真闭球ppm足厚但材料.132099–.155239D且同像；R1366/68/72带边�
 
 ## 小闭环面：整个同g精化，仍无宏幅
 
-R1373/74/76同ce3/e75严格全时G<7.56243e−7、D<2.749994/reach≥.275/δE>0，但材料全相<.01015D。全1925签名频率和三复系数固定（g内容3980db34/canonical9ece）。公共47755190516的192×10×4末cecc52eb全16384盒G<2.75e−10；原求解容差仍欠。公共47780439532把可逆soft-block floor降1e−7，末2afb82b2全域G<2.80e−10略退，全g逐字相同，角2/时0仍主导，勿重跑。完整8物理软方向实际全Gram/原几何coarse源e328f438公开，公共47815944627仍在运行，未冒改善。全部返回/输入/身份/连续核见[whole-frozen记录](notes/2026-12-07-whole-frozen-clock-preconditioner.md)；任何新world几何都不可直接继承旧ce3证。
+R1373/74/76同ce3/e75严格全时G<7.56243e−7、D<2.749994/reach≥.275/δE>0，但材料全相<.01015D。全1925签名频率和三复系数固定（g内容3980db34/canonical9ece）。公共47755190516的192×10×4末cecc52eb全16384盒G<2.75e−10；原求解容差仍欠。公共47780439532把可逆soft-block floor降1e−7，末2afb82b2全域G<2.80e−10略退，全g逐字相同，角2/时0仍主导，勿重跑。完整8物理软方向实际全Gram/原几何coarse源e328f438公开，公共47815944627已完整三pass，8方向全3326400行Jacobian核过；步仅6.63e−14/1.53e−15，末第三pass不接受，state3e316b5c全16384盒仍G<2.75e−10，全g逐字不变。CI actual read17caaadddc2fde47b8b398f7cbae2383a6cde12b三规空；不重跑这8方向，不把微小舍入差冒持续收敛。全部返回/输入/身份/连续核见[whole-frozen记录](notes/2026-12-07-whole-frozen-clock-preconditioner.md)；任何新world几何都不可直接继承旧ce3证。
 ## 后续每次实际 pull 的规则读取
 
 最近读取完整提交 `8bb866d3ff15a59fa942de959139cb9f05241fc2`；与上次读取相比，根、课题及定义 README 均无变化。此前读取全表见[固定历史H](https://github.com/Rogerhu12/math-research-public/blob/74834aab166e5c8a334164f1aa2018dbfd54a942/topics/visible-flex-larger-amplitude/HANDOFF.md)；此后已记录的实际读取提交（前缀唯一）：`8f07d8ba7433`, `a044bb23b436`, `709e8fe7c54e`, `9397fea8f2a2`, `a0dcc21f056b`, `87efbbc6c14d`, `8a7e7aafbba0`, `fe2dd75c639b`, `3402243a0c81`, `fe52d28680ec`, `7d562dccc1e5`, `f6f98e5e1c3f`, `6ae2bd73d24f`, `81bce3f136f2`, `b61f8076597c`, `5afd8dae20f8`, `5566c5dc23a4`, `f71bae5efa11`, `a587ca25f0d7`, `fe70a85e8b18`, `047eecb8a918`, `d926b9183eed`, `cd7cbc4aa911`, `8bb866d3ff15`。每次 push 前均重新 pull --rebase；非快进即重复。
