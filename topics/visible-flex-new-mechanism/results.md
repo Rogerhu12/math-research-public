@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [两真闭合强腰参数的精确等距肩部支撑：有向闭合、整辅助曲率和退化GC连续存在](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md)，扰动支撑≤1.2056056而整刚性圆座不动；不是完整软区共同度量。
+
 - [全曲面另八步：真帽与环带模量使相对Gram误从.6673降至.2999，累计十六步末场完整保留](notes/2026-12-07-eight-more-full-sphere-steps-release-the-positive-caps-and-annulus-modulus.md)。有限原物几何通过，仍未完成。
 - [两个闭合腰参数在原始完整材料面上的位置/一二阶导、全硬度量及空间导审计通过](notes/2026-12-07-two-closed-waist-parameters-pass-the-original-complete-material-and-spatial-audits.md)；审计field不替换16步parent。
 
