@@ -1,0 +1,56 @@
+# 有向原 Cartan 标记与平方子群上互逆两纤维的单素整性
+
+设 $E/\mathbf Q$ 非 CM，$p>37$ 为原非裂 Cartan 正规化子异常素数，$J=j(E)$，原 Cartan 二次域 $K=M=\mathbf Q(\sqrt{-3})$，并设 $p\equiv11\bmod12$。取以下一项实际非平三次角色 $\theta$：裸角色来自 $H=M(\sqrt[3]J)$；相对角色是 R2057 中原旋转三角和裸三角的一个固定有向商，$H/M$ 为它切出的扩张。假设 $\theta_3=1$，令 $f$ 为去 $3p$ 的实际环类导子。对每个固定 $\epsilon>0$，对所有充分大 $p$ 有
+$$
+                        f\le p^{3/4-\epsilon}\quad\Longrightarrow\quad J\in\mathbf Z.  \tag{1}
+$$
+再用原整点的高度下界和同一角的近线性导子窗，(1) 中的原例全被排除。这项整性对单个 $p$ 成立，不要求 $p-1$ 有某一尺寸的素因子，也不要求 $p$ 属于密度一的素数集。$f\le p^{1/2-\epsilon}$ 的原整性已经在 R2057。$\theta$ 平凡的相对分支及 $K=M$ 的有理立方分支分别见 R2054、R2055，本证明不使用平凡 $\theta$ 的相对秩零。全文中 $q$ 表任一假设的实际分母素数。
+
+## 一、只数完全消失的真实环面周期
+
+在[原 Hecke 环类整轴及其有限群 Plancherel 证明](2026-12-07-the-second-moment-of-the-toric-gram-matrix-and-the-two-thirds-cubic-conductor-window.md)第七、八节，取未作 Hecke 放大的母列 $w_f^\alpha$。即令两列导子均为 $f$，取 $r=s=1$。若 $f\le p^{1/2-\epsilon'}$ 可直接用 R2057，故为证明 (1) 可假设 $f>1$，且 $12 f^2<p^2$。真整环类有向单位模中心平凡。同轴项在每个固定奇偶上合并后，对于单位长度归一的母列 $W^\alpha$，贡献一个有绝对正常数下界的 $c_{\rm par}$。若 $\theta_p$ 的单位角非平，反向两线正交。若该角平凡，$\theta$ 在 $\operatorname{Pic}(\mathcal O_f)$ 上非平，至少三分之二的类使 $\theta(b)^2/\theta(b_0)$ 为非实三次根；再乘原三处四次根及 $\alpha(-1)$ 仍给前文的统一下界。
+
+对每种奇偶，平均范围现在取该奇偶的**全部** $\alpha:\mathbf F_p^\times\to\mathbf C^\times$ 且 $\alpha^2\ne1$。该范围有 $\asymp p$ 个元素。异轴的群代数元和局部单位角幂等仍是同一个 $eXe$，Plancherel 不要求所平均的表示属于同一共轭轨。因此前文 (13)、(16) 给
+$$
+ \#\{\alpha:\alpha^2\ne1,\ w_f^\alpha=0\}
+                \ll p^{o(1)}(1+f^2/p).                                \tag{2}
+$$
+这里将两种奇偶所得的界相加。这个集合按特征零的真实环面周期定义。任一 $w_f^\alpha\ne0$ 的类型均有一个实际权二系统 $g$，其 $H/M$ 的非平有理三次部分在 $A_g(H)$ 中秩零；这是引用文第一、四节及 [R2057](../results/R2057-integrality-windows-for-the-original-cubic-conductor-and-relative-exclusion.md) 的 Waldspurger 及 Nekovář 步。$p$ 在 $M$ 惰，原主系列和三处真实超尖类型不受改变。这里不要求一个 $g$ 同时承载不同的 $\alpha$。
+
+## 二、两种奇偶在同一 $H$ 上及同一分母尖可见
+
+原 $p$ 投影正规化子的 Cartan 定向定义在 $K=M$。在原裸图中用 $X_{\rm ns}(p)$ 替换 $X_{\rm ns}^+(p)$，仍以真实三标记 $t^3=J$ 作纤维积；提升点 $P$ 定义在原 $H$。在相对图中，同样取旋转图群，即低处三循环同高处 Cartan 的三阶商作规定的同号或反号匹配，去掉同时反射。在 $G_H$ 上原两角严格匹配，高处 Cartan 和低处有向三标记的比值给同一个 $H$ 点。取 $\sigma\in\operatorname{Gal}(H/M)$ 为生成元，标定低处 deck $u$ 使 $\sigma P=uP$。$u$ 在 $M$ 上定义，为三阶。所用有向曲线可由全 $3p$ 层作对应商，若几何连通分量须选一个，取含 $P$ 的 $M$ 分量；固定行列式在 $3$ 的值后，$G_M$ 在 $p$ 的 Weil 行列式仍满。其 Galois 描述不要求 $\sigma$ 改变 $p$ 定向。
+
+取 $M$ 上、在 $u$ 下不变的尖因子 $D$，例如 $j$ 的极因子。则
+$$
+   (1-u)[\deg(D)P-D]=(1-\sigma)[\deg(D)P-D].
+$$
+把左边映至上一节任一好系统，得到挠点。同一断言适用于原全层的有序循环线对应给出的所有 $M$ 上同态：一对横截的循环 $3p$ 核给由对偶和复合构成的循环 $(3p)^2$ 同源，继之以 $X_0((3p)^2)$ 的新商。在包括全部 Weil 配对分量的全层上使用这些对应和换标记，取图群迹后给所需表示中的同态。限制至有向分量仍为 $M$ 上同态；因而使用在 $H$ 上的真实三次等型部分。尖差的像亦为挠。原 Tate 分母素数有 $q\equiv\pm1\pmod p$，故 $q>p+1$。这里 $q>f$，故 $H/M$ 在 $q$ 未歧；真实 $p$ 及三标记给 $3p\mid v_q(\operatorname{den}J)$。在这样的实际 Tate 尖，所有这些 $q$ 进积分在 $P$ 与其同约化尖之间为零。可在特征零同态空间张量系数域后取局部类型，不需挠数为 $q$ 单位。
+
+固定该 $q$ 的一个延拓及这个真实尖的一个全标架。与 R2057 的有限处证明完全相同，在三处选正一个首频，$1-u$ 在它上给因子 $1-\zeta_3^{\pm1}$。裸图在 $p$ 取 Cartan 平角，相对图取由这个三处 mark 和原图关系唯一确定的 Cartan 三次角 $\kappa$，二者有相同的物理公式。完整 Cartan 在 $\mathbf P^1(\mathbf F_p)$ 自由传递，所以每个主系列 $\pi_\alpha$ 在此固定 $\kappa$ 上有一条线，**两种** $\alpha(-1)$ 均有。保留取向便无需在两条反射线间再施不变投影。有限群标量分母仅含 $|{\rm GL}_2(\mathbf F_3)|,|{\rm GL}_2(\mathbf F_p)|$ 的素因子，都是 $q$ 单位；从标准 split-fixed 新向量换到 Whittaker 线所用的本原 Gauss 和在 $q\ne p$ 亦是单位。首一规范的 $a_1(g)=1$ 适用于每个好系统。
+
+于是对所有 $w_f^\alpha\ne0$ 的 $\alpha$，在刚才固定的**同一剩余域**都有
+$$
+  \widehat F(\bar\alpha)=\sum_{v\in\mathbf F_p^\times}\bar\alpha(v)^{-1}F(v)=0,\qquad
+  F(v)=\sum_{x^2=d+v}\kappa([x+\tau])\,\zeta_p^{a x}.                \tag{3}
+$$
+记号 $\bar\alpha$ 是固定嵌入经模 $q$ 约化；$d=\tau^2$ 是非平方，$a\in\mathbf F_p^\times$ 固定。某个统一的取逆及常数根单位不影响结论。式 (3) 用 $a_1=1$：若首槽为 $q$ 单位，真实尖参数的正赋值使该项严格领先积分余项（$q>p+1$，$v_q(n)$ 的损失按 R2057 计），与零积分矛盾。没有对 $\zeta_p$ 作不保持该 $q$ 位点的自同构。$q>p+1$ 保证特征约化把 $\mathbf F_p^\times$ 的全部复乘法角色一一送至剩余代数闭包内的全部乘法角色。由 (2) 与至多两个删去的低阶角色，
+$$
+              |\operatorname{supp}\widehat F|
+                   \ll p^{o(1)}(1+f^2/p).                            \tag{4}
+$$
+
+## 三、互逆二纤维
+
+在乘法群的平方子群 $C_0=(\mathbf F_p^\times)^2$ 上定义 $A(z)=F(-dz)$。当 $z\ne1$ 时，$d(1-z)$ 与 $d(1-z^{-1})$ 都非零，二者的比为 $-z$。因为 $p\equiv3\bmod4$ 且 $z$ 是平方，此比非平方，故两个求和纤维中恰有一个是空的。在 $z=1$ 两者各只含 $x=0$，给 $A(1)=\kappa([\tau])\ne0$。从而在同一剩余域严格有
+$$
+                       A(z)A(z^{-1})=A(1)^2\,\mathbf1_{z=1}.          \tag{5}
+$$
+不需要知道非空的双点纤维在模 $q$ 是否抵消。右边在 $C_0$ 的每一个乘法角色都有非零 Fourier 系数。左边的 Fourier 支撑包含在 $\operatorname{supp}\widehat A\cdot(\operatorname{supp}\widehat A)^{-1}$，因为 $q\nmid |C_0|$。乘 $-d$ 只改变 Fourier 系数的相位，限制至子群只会合并角色，由此
+$$
+          |\operatorname{supp}\widehat F|
+                   \ \ge\ |\operatorname{supp}\widehat A|
+                   \ \ge\ \sqrt{|C_0|}
+                   \ =\ \sqrt{(p-1)/2}.                               \tag{6}
+$$
+当 $f\le p^{3/4-\epsilon}$，(4) 与 (6) 对充分大 $p$ 不相容。因此原 $J$ 没有任何分母素数。既已整，$K=M$ 的主类混合周期给 $h(J)\gg p^2$，而所引近线性窗在本范围给 $h(J)=o(p^2)$。此即 (1) 中的完整排除。单用 (5) 尚不能把 $3/4$ 推到 $1$，而在 $p\equiv1\bmod4$ 上，平方子群的该互逆恒等式不成立。
