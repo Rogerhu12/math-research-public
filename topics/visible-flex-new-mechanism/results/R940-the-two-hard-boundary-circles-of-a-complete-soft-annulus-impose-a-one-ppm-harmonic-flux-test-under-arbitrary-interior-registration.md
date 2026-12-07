@@ -47,3 +47,23 @@ The lower voltage constant and the lower hard Fourier mode $\cos(2\sigma s)$ had
 | 62,270 | 122,496 | 2.44666751 | 2.56805850 | $-.07136288$ | 1.23246 |
 
 The finest normalized boundary flux per unit of hard material angle ranged from $.6953797$ to $1.1516349$. The maximum length-weighted within-level logarithmic density standard deviation was $.372865$. The shape gradient of the stated correlation has force and torque sums below $1.6\cdot10^{-15}$. On the intermediate grid its contraction with the specified normal deformation was $.0372165560864$, compared with $.0372165560149$ from two independently re-solved shape perturbations of amplitude $8\cdot10^{-6}$. The material row and angular indices, complete potentials, boundary reactions, per-level measures and physical gradient are stored for each mesh. These are finite physical responses; the one-ppm inequality above has not been converted into a continuum exclusion using these estimates. [All three complete harmonic fields and physical shape gradient](https://github.com/Rogerhu12/math-research-public/actions/runs/47868531696/artifacts/16080628115)
+
+## An orientation-preserving weld of both complete prescribed two-jets
+
+Use the exact soft-annulus isothermal coordinates $(t,\phi)$ above with $t=0,\ell$ at its two rim circles. For this smooth welding statement assume the boundary angular changes are $C^4$ increasing lifts $B_i(\phi)=\phi+\text{periodic part}$. Add a constant to the final latitude as needed. In a smooth mirror quarter, $\phi$ is obtained by a second linear harmonic solve: prescribe $0,\pi/2$ on the two mirror meridians and homogeneous Neumann data on both hard circles. Reflection and the flux normalization identify it with the conjugate of $t$.
+
+At a rim put $\Delta=t-t_i$. To match the prescribed hard spatial two-jets of the isothermal coordinates it suffices to give the soft chart change $(T,\Phi)$ the boundary derivatives of
+$$
+T=T_i+B_i'(\phi)\Delta+O(\Delta^3),\qquad
+\Phi=B_i(\phi)-\tfrac12B_i''(\phi)\Delta^2+O(\Delta^3).
+$$
+The conformality of the two coordinate frames on the common tangent plane gives the required first jet from the boundary tangential derivative. Tangential derivatives of the common first jet then give the tangential and mixed covariant Hessian components; the physical Levi-Civita connection agrees on both sides. The traces of both remaining Hessians agree because each hard coordinate is harmonic and the displayed second jets have flat-cylinder Laplacian zero on the boundary. This gives equality of the normal-normal second derivatives in the physical chart as well.
+
+Here is a global construction with these exact endpoint jets. Let $S$ be an increasing smooth step, zero and one at the ends with its first two derivatives zero. Form the increasing angular lift $(1-S(t/\ell))B_0+S(t/\ell)B_1$. Add to it $-\frac12(t-t_i)^2\beta_i(t)B_i''(\phi)$ at each end, where $\beta_i=1$ at its rim and vanishes outside a narrow end collar. Their supports can be chosen disjoint and satisfy $\frac12\|\beta_i(t)(t-t_i)^2\|_\infty\,\|B_i'''\|_\infty<\frac12\min_{j,\phi}B_j'$. The resulting $\Phi$ remains strictly increasing in $\phi$ and has the stated angular two-jets.
+
+In independent coordinates $(t,\Phi)$ set $b_i=B_i'\circ B_i^{-1}$. Choose disjoint nonnegative end weights $w_i(t)$ at most one and equal to one at each respective endpoint with vanishing first derivative there. Write $I_i(t)=\int_0^t w_i(s)\,ds$ and $a_i=I_i(\ell)$. For any chosen positive total latitude span $L_*$ choose the supports small enough that $a_0\max b_0+a_1\max b_1<L_*$. Put
+$$
+c(\Phi)=\frac{L_*-a_0b_0(\Phi)-a_1b_1(\Phi)}{\ell-a_0-a_1},\qquad
+T=T_0+c(\Phi)(t-I_0-I_1)+b_0(\Phi)I_0+b_1(\Phi)I_1 .
+$$
+Then $\partial_t T$ at fixed $\Phi$ is a positive convex combination of $c,b_0,b_1$. The boundary values are $T_0,T_0+L_*$ and its first and second derivatives are exactly those above. The composition of the two cylinder coordinate changes is a global diffeomorphism, and the two actual hard isothermal charts now extend it to a $C^2$ chart over the whole joined sphere using the usual regular Cartesian pole coordinates. Its distortion in the interior is a separate physical quantity, to be measured by both eigenvalues. [Complete physical voltage, conjugate-angle and weld evaluation](../scripts/r940_register_the_complete_physical_soft_annulus_by_conjugate_harmonic_coordinates_and_weld_the_two_hard_circle_labels.py)
