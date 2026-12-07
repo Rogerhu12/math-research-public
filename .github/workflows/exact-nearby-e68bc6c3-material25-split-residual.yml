@@ -1,0 +1,61 @@
+name: Signed nodal and elementwise material residuals
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68bc6c3-material25-split-residual.yml
+      - topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-selected-split-residual.py
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  responses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 160
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Resolve the three signed weak residuals on nodal and zero-node tests
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          d="$RUNNER_TEMP/material25-responses"
+          mkdir -p "$d"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16071243224/zip" > "$d/trials.zip"
+          echo "a6cf9bf1a93a875775e00e8f570568986a1ad4db00f2234e48e6bb472ba96487  $d/trials.zip" | sha256sum -c -
+          unzip -q "$d/trials.zip" -d "$d"
+          echo "cb351715abe958576d5ba1e0d491ce95bcc7722ebbf6717507fb20d6d6aa9911  $d/negative-newton-nodes.bin" | sha256sum -c -
+          echo "d76d6da51651bccaca55de1a0ca53293c0746007bad23303fd0d25b7e06be516  $d/unit-polar-0.bin" | sha256sum -c -
+          echo "2c26ca45208d1f3df0d05df182a1bc9e6b78f98830be7e5c830a24f43d5c3dc9  $d/unit-polar-1.bin" | sha256sum -c -
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$d"
+          python -m pip install --only-binary=:all: --quiet 'numpy==2.2.6' 'scipy==1.15.3'
+          src=topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-selected-split-residual.py
+          node topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-signed-schur-moments.mjs "$d" --grid
+          for stage in stream validate; do
+            python "$src" "$d" "$stage" | tee "$d/$stage.log"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: material25-cubic-operator-octic-forcing
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/material25-responses/ritz-clock.json
+            ${{ runner.temp }}/material25-responses/ritz-coefficients.bin
+            ${{ runner.temp }}/material25-responses/specific-load-head.json
+            ${{ runner.temp }}/material25-responses/specific-load.bin
+            ${{ runner.temp }}/material25-responses/stream.log
+            ${{ runner.temp }}/material25-responses/validate.log
