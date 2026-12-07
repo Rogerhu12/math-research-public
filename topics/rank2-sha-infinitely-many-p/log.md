@@ -328,3 +328,7 @@
 请求de269e4e2b7245f520e8642122a55913a063e5f8触发run47756858894/job146422073138，实际05:31:05 UTC部分稀疏clone和pull --ff-only成功，HEAD同请求；从c115bbd08a9ef36971acf1028f108b83a5f46d74两README diff空，按实际HEAD复核原两blob不变。git65MB、本题77MB、工作树干净。私QUEUE05:30仍本会话进行中；05:18共享限流后协调暂停API，05:29:45探测恢复，CAS一次head冲突重建成功。下次pull≤06:31 UTC。
 
 根已独立核R1230全证明；特殊纤维primitive与全部六轮证书通过，另审双inert原usual控制、normal basis、全mixed角色函数方程与完整Faber二阶核。新的单系数门尚在独立审核，所有横向非零仍严格保留全核，不以正密度子项非零替整个目标。
+
+### 2026-12-07 05:48:24 UTC — R1231：两原惰性方向把通常Sha门降到单个h3
+
+根全文核共37导子、两曲线独立点、rankzero伙伴c5非零的原source及twochars+全mixed FE稿；亲取AH II §§2/4、BKO2021与BKO2024 Lem3.14/Cor4.11(i)原文。积分正规基m_T=O[G]z保住原Coates–Wiles含量，圆/反两真实角付h2=hp+1=0；同复杂格的完整FE付h3=h2p+1。正式登记单h3或单hp+2非零即整个通常主部有限。未推无穷p非零，亦未以单项零推Sha无限。后续全Faber核的降阶与Fay式继续审核。
