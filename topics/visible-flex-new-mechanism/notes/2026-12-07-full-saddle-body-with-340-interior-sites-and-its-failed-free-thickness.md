@@ -1,0 +1,9 @@
+# The complete 340-site starting body remains too thin after seven active-cell additions
+
+Run 47925199724, job 146998552612, restored the corrected mounted ribbon and completed the original radius-1.92 placement and full-body construction. The 37-ring coverage margin was $[.00111\pm.00000244]$ against the required $.0004$. The previous two attempts stopped at this precondition. A 384-panel enclosure of the same focal point and an outward upper square root of the nonnegative squared difference between the two nearly coincident section centers resolved it. The complete signed hard-pair bank was already finished and was not reintegrated.
+
+All 340 prescribed initial sites and the true hard center sheets passed the strict radius 1.9199 admission cap. The integer interval counts for the broad strip, narrow strip, plane, rounding, first cap and spherical arc were respectively 193, 3, 1, 337, 1 and 69. The full ambient diameter upper bound was 4.820, and the primary material displacement exceeds 1.446.
+
+The seven independently reevaluated finite Wells bodies contained 65,542 through 66,861 inward centers. All seven had one regular boundary component and Betti numbers $(1,0,0)$ for the solid. Each whole-cell numerical evaluation gave inward-ball diameter 4.81949999661 and minimum rolling radius 0.12659462867, far below the required 0.48194999966. These numerical diagnostics concern the actual finite input and do not certify a smooth realization. It has been retired as an initial thickness candidate. The 91-site visible-sweep construction uses a different physical body.
+
+The placement proof artifact is 16105599920, 1,147 bytes, SHA256 `fe7eead564dd0a3d0f92a6a7472ccbde30dc6e304b85d79425bd549bc48a1b3a`. The seven records and saved full initial inputs are in artifact 16108026075, 1,517,173 bytes, SHA256 `f6df009d861ff4297d8423c917d11bfc18428908ce4eabee41e439cdbd836439`.
