@@ -1,0 +1,32 @@
+name: Certify the whole oblique separating disk beside both mounted positive and negative material regions
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-oblique-separator-in-the-new-mounted-sphere-envelope.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: ['old_point','constants','lower','plane','rounding','first','arc']
+    steps:
+      - name: Restore the immutable shape and separator
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = "fd128008551af8365c82aaca549c86af9f1e2b92"
+      - run: python -m pip install python-flint
+      - run: python separator.py '${{ matrix.kind }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-oblique-material-separator-${{ matrix.kind }}
+          path: separator/
