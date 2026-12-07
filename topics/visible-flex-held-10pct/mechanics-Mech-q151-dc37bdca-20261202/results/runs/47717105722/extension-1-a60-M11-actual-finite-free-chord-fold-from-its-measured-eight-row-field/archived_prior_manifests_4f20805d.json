@@ -1,0 +1,8 @@
+{
+  "source_commit": "a16a27a887ac4454ccf864560bd033e80aad9a77",
+  "retained_current_manifest": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-fold-from-its-measured-eight-row-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1562,
+  "tracked_directory_before_bytes": 199521091,
+  "registry_sha256": "cbe2dcc0ea6010e683647a8f0ffe43ce7fbc6290179bfccc2d45f060151b85e5"
+}
