@@ -35,7 +35,7 @@ def insert(src):
         # Any chosen matrix gives a valid lift. Its dyadic entries are frozen.
         trial=-np.linalg.solve(bc,gc)
         if not np.all(np.isfinite(trial)):raise ValueError("non-finite bubble trial")
-        tm=b.plain(trial)
+        tm=b.Ball([trial],np.zeros_like(trial))
         cm=b.Ball([gc],ge);bm=b.Ball([bc],be)
         update=b.plus(b.mm(b.transpose(cm),tm),b.mm(b.transpose(tm),b.plus(cm,b.mm(bm,tm))))
         for k,aa,bb in [(0,slice(0,e),slice(0,e)),(1,slice(0,e),slice(e,2*e)),(2,slice(e,2*e),slice(e,2*e))]:
