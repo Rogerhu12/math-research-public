@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1267（所有固定原窗口的完整Jacobi/GM表达）**：[全文](results/R1267-all-fixed-native-cartier-windows-as-complete-kronecker-expressions.md)。全W_j=σQ_j包括poly/branch/常数；strictY真降Zp，δ endomorphism付Lp范围唯一b_p/d1而无独立3p/5p。两个原reader精确为exp(hatb z^p v)Σ全Θ的系数；heat比例m!/(n!b!)保首窗unit/次窗恰1p。h4+/h5−完整归原两组GM行，未孤立另一motive固定值。真正原组合的无穷高精度非零仍待证。
+
 - **R1266（真整GM行、两native正常对角、完整二次端补偿）**：[全文](results/R1266-integral-gauss-manin-rows-native-normal-jets-and-the-complete-second-square-compensation.md)。Tsuji全Coleman lift与CEGM真有限核付m!GM^{l−1,l}f_l(p−1)∈p^s、∂af_low∈p^s；fixed cubic motives给±系数p/p²，p-typical帧分出单normal jets。完整PF除2p及全部两sheet Faber证D²A=A0、D²B=B0，二次两端无额外横向门；任固定Ap−b strip有全fixed-Frobenius式，立方ends已算。惯p的真实高精度非零仍待证。
 
 - **R1265（完整cyclic／normal残余类／两native semistable symbols）**：[全文](results/R1265-complete-cyclic-traces-normal-residue-classes-and-both-native-semistable-symbols.md)。全部cyclic p^n trace精确估值与首角；真实CM isogeny固定全旧marks，Selmer迫两normal residue classes。完整Igusa Cartier式、两native component矩阵及cyclic cofactor恰损1p；Drinfeld leading pair显式，非normalizer可非pth power而canonical CM在双零轴。五篇全证明与主源已根审，未把modular函数非零代原CM值。

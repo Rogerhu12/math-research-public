@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 固定秩≥2曲线或固定有限族，证明无穷不同p的整个通常Sha主部有限。
 
-[截至R1265的完整open](notes/2026-12-07-open-through-r1265.md)逐字保留全部旧公式、研究笔记和归档链；[交接归档](notes/2026-12-07-handoff-through-r1265.md)保留执行与审稿历史。本页突出当前经过完整证明的强门，不撤销旧门，也不把有限校准、辅助素数密度或一个新的等价式当完成标准。
+[截至R1266的完整open](notes/2026-12-07-open-through-r1266.md)逐字保留全部旧公式、研究笔记和归档链；[交接归档](notes/2026-12-07-handoff-through-r1266.md)保留执行与审稿历史。本页突出当前经过完整证明的强门，不撤销旧门，也不把有限校准、辅助素数密度或一个新的等价式当完成标准。
 
 ## A. 两条固定二次CM源的两个整窗口（R1260–62）
 
@@ -57,7 +57,13 @@ R1261原mass J0正常阶为2/3，正ψ⁵和负ψ⁷非零均严格证明。R126
 任固定d0≥1,b0≥0有完整fixed-strip公式
 **k^b0 f_(d0p−b0−1)=−b0!Σm_PH_(d0,b0)(P,a_P)^p modp**。
 H由fixed Kronecker coefficients及保持U=A−ζ_c的导数构造；δ真CM恒等式付所有bounded Frobenius coefficients。只覆盖固定负offset和modp，不能当p⁴/p⁵信息。立方W3的全部poly ends已由(d0,b0)=(2,3),(1,2)固定描述；Z在固定范围所有i≥2的[z^(ip)]均p整，单z^p需正规化。
-全k proper moment PF递推也已证，新增branch数据有限。audit的全部W_k与fixed Jacobi packet/唯一b_p剩项正在正式登记并逐字根审；heat变换须保Tsuji factorial的全部p因子，不援引ordinary-only双theta整性于inert。真正剩题仍是原native低窗的controlled leading combination或A节全prime f_low非p⁴/p⁵无穷次。
+**R1267全两窗口已正式齐全。** K(z,v)=Σ全部m_TΘ_−T（每旧t的两sheet均计），Q_j=j![v^j]exp(Zv)K(z,−2v)固定椭圆函数；
+**(ΔD)^j w^(1−j)W_j=σQ_j** 全函数modp，含每个poly/branch/常数。Faber与generic Cartier在一个fixed足量tame集比较，pole bound不依p。strictY在Zp由LT tangent1唯一性降下。
+任何fixed Lp范围原 **ΔDg0=−(Z−b_pz^p)+d1z^p**，没有独立3p/5p等项；δ真endomorphism与全LT导数modp²控制，v b_p≥−1。取真实d1整lift，hatb=b_p+lift d1，两个完整readers：
+(ΔD)^k h_(k+1)=k![z^((k+1)p−1)v^k]exp(hatb z^p v)σK(z,−2v)；
+(ΔD)^l h′_l=l![z^(lp)v^l]同式，均在原integral combination形成后modp。
+heat精确 **[z^n v^b]σK=m! GM^b f_m^σ/(n!b!)，n=m+b**。第一reader的ratio为punit，第二恰1p分母、b0质量零；所有项对应原GM^{l−1}或GM^l，界分别s−k/s−l。因此h4+/h5−等没有偷偷留下另一motive的fixed critical unit；要控制的是同一原GM leading combination。没有援用ordinary-only theta整性。
+当前下一真实输入：nilpotent normal disk中的relative Faber逐jet，以及p+1倍大阶Ramanujan原行的精确次位。A节全prime f_low非p⁴/p⁵无穷次仍是最短充分命题。
 
 R1265全cyclic/Igusa/Drinfeld原式见正式全文及归档：cyclic leading raw角非native；Selmer迫两normal residue classes而未杀m_2/m_3；Igusa Cartier高unit仍在r0类；非normalizer Drinfeld unit不等原CM evaluation。所有全标记、1p cyclic cofactor和canonical双零轴已确定，不重复以函数独立或某邻居非零替代原点。
 

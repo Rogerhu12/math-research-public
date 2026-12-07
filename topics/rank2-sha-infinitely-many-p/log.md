@@ -542,3 +542,9 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 根全文审c1dd、27e0c8a8、c51f8b0e；Tsuji PD/全local lift、CEGM3.3–3.5和JN parity亲读。独核PF differential、κ′、三branch residues、完整2p除法；固定S=F_p的全ζ加法、Legendre k=ΔD/2及原两sheet cubic准确给全部端补偿，不再把f_(p−3)单项当门。整p-typical shear/relativeCartier/KS character和两triangular arrays均逐项审；没有用普通素双theta整性代替惯素证明。H/open截至R1265逐字归档并更新。
 
 同步：17:17–17:24 GitHub core403退避，17:28:44恢复并提交3c9c514请求；**17:29:07实际partial clone/pull** run47879277721/job146839305655，真fast-forward到7bd30f703872fdb4f7b39a8186b464daf7610614。相对reviewed5121bc3两README diff空，根/topic blobs仍b9484a59/b886e004；.git67MB/topic80MB/clean。下次actual pull≤18:10。exec17:20仍unavailable，继续授权只读Actions+CAS，全部待稿恢复后补推。d1bee39c全k Jacobi新稿已收到待根审，E24固定Miller继续，主目标未完成。
+
+## 2026-12-07 17:47:03 UTC — R1267 两类全部固定native窗口完整登记
+
+根全文审d1bee39c及1ba16dee追加的Zp strict descent/第二窗口。亲读BK1.17的translated theta相位和Tsuji§1，逐核heat符号、factorials及直接residue→Cartier的第二denominator Y^(1+lp)。LT ℓ′迭代modp²的下一度q(q−1)>Lp²根独核；固定tame测试集与p-independent pole bound保全部常数。整性来自fixed rational Q_j和真实CM截断，未用ordinary-only theta整性于惯p。两窗得到原GM的完整组合，不宣称别的fixed critical unit进入原读数。H/open截至R1266逐字归档并更新。
+
+实际partial pull仍17:29:07/7bd30f70，两README差异空；下次≤18:10。E24 b213b43固定六阶endpoint及完整K3/globally-unit normalization已根全文审，71脚本实跑Dlog h(T)=60；正在正式整理并继续指定p端非零。新相对nilpotent Faber及高阶Ramanujan行继续研究，目标未完成。
