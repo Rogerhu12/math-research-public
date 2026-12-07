@@ -494,8 +494,9 @@ def main(cfg,root,out):
     gi=np.unique(np.r_[parent["geometry_sites"],grid[::cfg["geometry_row_stride"],::cfg["geometry_angle_stride"]].ravel(),
             grid[::cfg["axis_row_stride"]][:,axes].ravel(),M.n-2,M.n-1])
     parent_seed_sizes=dict(metric=int(len(mi)),geometry=int(len(gi)))
-    mi=representative_sites(mi,full["error"],M.cut_groups)
-    gi=representative_sites(gi,full["gscore"],M.cut_groups)
+    if not cfg.get("retain_parent_working_set",False):
+        mi=representative_sites(mi,full["error"],M.cut_groups)
+        gi=representative_sites(gi,full["gscore"],M.cut_groups)
     pool=gi[abs(abs(full["geometry"].C[gi,1])-cfg["capsule_half_length"])>1e-4]
     audit_g=pool[np.linspace(0,len(pool)-1,min(127,len(pool)),dtype=int)]
     audit_m=mi[np.linspace(0,len(mi)-1,min(127,len(mi)),dtype=int)]
@@ -503,7 +504,8 @@ def main(cfg,root,out):
     initial=dict(vertices=M.n,faces=len(M.faces),physical_parameters=M.nf,coordinate_parameters=M.nf,
         free_internal_radial_parameters=M.radial.internal_count,free_conformal_modulus_parameters=1,free_diameter_parameters=1,
         metric_sites=len(mi),geometry_sites=len(gi),parent_seed_sizes=parent_seed_sizes,
-        finite_working_set_diversified_by_material_reflection_labels=True,
+        finite_working_set_diversified_by_material_reflection_labels=not cfg.get("retain_parent_working_set",False),
+        entire_parent_working_set_retained=cfg.get("retain_parent_working_set",False),
         all_original_actual_stations_checked_before_any_acceptance=True,
         restored_prior_physical_steps=cfg["restored_physical_steps"],
         prior_physical_steps_repeated=0,prior_harmonic_or_PU_solves_repeated=0,
