@@ -1,0 +1,63 @@
+name: Measure source-specific Green norms at every radial node
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68bc6c3-selected-node-green.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-selected-local-green.*'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-select-directions.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-selected-local-green.*
+      - name: Synchronize the active rules before the new column calculation
+        run: |
+          prev=$(git rev-parse HEAD)
+          git switch -c research-sync
+          git pull --no-stat --rebase origin main
+          git diff --exit-code "$prev" HEAD -- README.md topics/visible-flex-exact-nearby/README.md
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          git switch --detach "$prev"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: r487-final-27cddce-86e3bde-47685692130
+          run-id: 47685692130
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-cache
+      - name: Measure local weak and body Green covariances
+        run: |
+          python -m pip install --disable-pip-version-check --quiet numpy scipy
+          data="$RUNNER_TEMP/r540-responses"
+          mkdir -p "$data"
+          n=topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-selected-local-green
+          node --max-old-space-size=5600 "$n.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" 089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb "$data"
+          python "$n.py" "$data"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selected-node-green-short-receipt
+          path: ${{ runner.temp }}/r540-responses/selected-local-green.json
+          retention-days: 1
+          if-no-files-found: error
