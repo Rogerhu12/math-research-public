@@ -4,6 +4,18 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## 原中心与无穷素数的当前缺口（R1223–R1225后）
+
+[R1223](results/R1223-five-independent-reflected-moments-of-the-original-degree-thirty-four-source.md)已给每个好分裂p>7的原34度H5全部五个负一单位矩代数线性独立，并移除17度单射的强射线限制。[五个真标记](notes/2026-12-07-five-independent-marked-directions-through-the-original-derivative.md)通过同一原S，梯度五坐标独立；原J若为零，标记零集合仍可为光滑超曲面。需要原算术零关系产生真实代数切向，不能以梯度非零替代原值非零。
+
+[全纯二维源](notes/2026-12-07-holomorphic-markings-and-the-exact-single-prime-43-return.md)在V34⊗V4给不含移动极的真43返回，old投影恰M^-1 S(Mz)。[局部符号和二阶闭式](notes/2026-12-07-the-auxiliary-torus-signs-and-the-even-negative-second-moment.md)证明一阶严格在辅助局部奇角色块，p-power角色投影全消；偶二阶为−2Ω²/log(1+p)·N_{−2}(xS)，其非零尚未证明。变辅助素数可独立指定p^N∣ℓ−1和标记距离p^k，不能解除原一阶符号。真正任意度[meromorphic Hecke返回](notes/2026-12-07-an-arbitrary-degree-hecke-return-and-its-four-reflected-logarithmic-differences.md)也只支付全部old项，非原角余项不能免费删除。
+
+[真深壳](notes/2026-12-07-the-deep-cancellation-shell-at-one-fixed-two-torsion-mark.md)的17-Weyl正/负投影分别读原J和已证非零的负一矩；负投影经17平移生成完整五维反射空间，正投影保留实际移动极。另有16J(S)=Σ_{T≠O}J(U_TS)，288项各非零、总质量为零。[完整Mellin伴随](notes/2026-12-07-the-exact-mellin-adjoint-of-the-returning-five-dimensional-differential.md)把负源送回S时，保留原双单位generic积分；它可与显式非零边界抵消。真实t-cylinder质量自Fourier及单Kronecker全germ给固定输入，仍须控制原总和。
+
+[R1224](results/R1224-simultaneous-positive-weight-nonvanishing-outside-a-sparse-prime-set.md)在O((log log x)²)异常外同时排s≡1 mod(p−1)所有正权零，在Oε((log x)^(1+ε))异常外同时排全部(s,p−1)=1正权零。非零点全部归一权导数代数线性独立。s=p^n趋中心仍可二阶或更快衰减；中心原质量为零使Frobenius漂移消失，此处须新输入。
+
+[R1225](results/R1225-the-second-inert-heegner-quotient-and-the-exponent-of-the-whole-primary-group.md)给固定389a1、K=Q(√−7)的实际Bℓ∈V/(σ−1)²V，V=kerN⊂E(K[ℓ])/tors。若p^a∥ℓ+1、b=v_p ordBℓ>0，则p^(a−b)Sha(E/Q)[p∞]=0。无需p普通、分裂或aℓ条件。新的全深点格门已经闭合；剩余无穷p目标是这些实际ordBℓ含无穷素因子，不能以无穷辅助ℓ、阶无界或固定素支撑的增大代替。
+
 ## 原始输入的最新状态
 
 **原E17全深门已成为单一真实轨道。** [全深single-orbit](notes/2026-12-07-the-original-whole-derivative-as-one-etale-orbit-of-logarithms-and-higher-moments.md)把 $b\log_p(1+p)J_S$ 写为真实 $E[\bar\pi]$ 上 $M\{\log_p(pZ)+\sum_{n\ge2}(-1)^{n-1}C_n/(nZ^n)\}$ 的完整迹，Omega严格消去；各高阶项和尾界已付。[兼容theta](notes/2026-12-07-one-compatible-algebraic-theta-system-and-a-fixed-function-for-the-actual-generic-kernel.md)付跨层原权、统一高度及norm。[原Coleman积分](notes/2026-12-07-a-horizontal-primitive-and-the-coleman-integral-of-the-actual-orbit-trace.md)付水平导数和Borel源；其formal母函数全局不代数，不能免费将全尾并为代数log。

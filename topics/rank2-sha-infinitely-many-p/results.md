@@ -36,6 +36,14 @@
 
 - [单惰性Heegner轨道的全部二阶点格](notes/2026-12-07-the-second-derivative-of-one-inert-heegner-orbit.md)：完整证明登记R1225；保留旧四阶tensor/一阶测试的准确覆盖，不把辅助素数存在当指定类非零。
 
+- [全Teich展开的固定分母与实际Galois匹配](notes/2026-12-07-denominator-bounds-and-exact-galois-matching-for-the-whole-teichmuller-expansion.md)：全部B_r、v_p≥r及真分解群；不把单嵌入高整除传播到全norm。
+- [原S五个同时真实标记](notes/2026-12-07-five-independent-marked-directions-through-the-original-derivative.md)：全梯度五维独立；原零集合仍可光滑。
+- [任意度真Hecke返回与四个反射差](notes/2026-12-07-an-arbitrary-degree-hecke-return-and-its-four-reflected-logarithmic-differences.md)：所有old项及残余一次项归一，不能删除非原角。
+- [单二扭点的真实深相消壳](notes/2026-12-07-the-deep-cancellation-shell-at-one-fixed-two-torsion-mark.md)：17-Weyl正投影读原J、负投影生成五个非零矩；288个真实正标记各非零，总迹仍未证非零。
+- [全纯二维标记与准确43返回](notes/2026-12-07-holomorphic-markings-and-the-exact-single-prime-43-return.md)：固定V34⊗V4源与M^-1原old投影，无移动极。
+- [辅助局部符号与完整偶二阶](notes/2026-12-07-the-auxiliary-torus-signs-and-the-even-negative-second-moment.md)：全四项sigma式，一阶被p-power角全杀；二阶原N−2(xS)明确但未证非零。
+- [原返回微分的完整Mellin伴随](notes/2026-12-07-the-exact-mellin-adjoint-of-the-returning-five-dimensional-differential.md)：所有两端边界和unit例外盘；真实t-cylinder自Fourier与单Kronecker核，generic相消仍在。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
