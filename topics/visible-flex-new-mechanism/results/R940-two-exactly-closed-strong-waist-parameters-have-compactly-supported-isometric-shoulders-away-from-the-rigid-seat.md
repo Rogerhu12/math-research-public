@@ -43,7 +43,7 @@ the directed certificate below proves a unique exact correction in the box of ra
 $$
  (c_0,d_0)=(-.0020427146268996916,\ .000852570489868923).
 $$
-The full two-variable Jacobian is nonsingular there, so the implicit-function theorem supplies a differentiable two-parameter closure branch in an open neighborhood. No assertion that the entire numerical trust rectangle has been certified is needed or made.
+The full two-variable Jacobian is nonsingular there, so the implicit-function theorem supplies a differentiable two-parameter closure branch in an open neighborhood. The complete numerical trust rectangle is also certified in Section 5.
 
 ## 2. What the directed scalar certificate proves
 
@@ -177,8 +177,49 @@ The independent radial cutoff equals one through $v=.105$ and returns to zero by
 
 The auxiliary absolute curve need not close as a standalone spatial curve; its compact difference does close by the two endpoint equations. The actual physical $P$-periodic waist and the assembled physical shoulder are the objects to which closure is required and proved.
 
-## 5. Remaining whole-surface obligations
+## 5. The whole numerical parameter rectangle lies on one exact closure branch
 
-This proves genuine new local shape coordinates on the original whole material carrier, including an exact nonlinear closure point and its open parameter branch. It justifies the hard-metric-preserving parameter columns used in the new whole-sphere continuation. A final selected parameter outside the certified neighborhood requires its own continuous closure/curvature enclosure. Neither the finite trust bounds nor a sampled curvature check supply that automatically.
+The same directed method now certifies the entire closed rectangle
+$
+ |\alpha|\le1/20,\qquad |\beta|\le3/50 .
+$
+First use the fixed inverse matrix at $(\alpha,\beta,c,d)=0$ and the correction box $|c|,|d|\le.018$. The sine and cosine closures are handled together before bounding the parameter contribution: for a parameter center $p_0$ and fixed correction center $x_0$,
+$
+ F(p,x_0)=F(p_0,x_0)+
+ \left[\int_0^1D_pF(p_0+t(p-p_0),x_0)\,dt\right](p-p_0).
+$
+This keeps the common parameter increment outside the spatial integration and avoids destroying its cancellation between the two equations. The complete outward computation gives
+$
+ \sup\|I-RD_xF\|_\infty<.070986 .
+$
+For every parameter in the rectangle the map $x\mapsto x-RF(p,x)$ sends the entire correction box into
+$
+ |c|<.007888627,\qquad |d|<.004091924 .
+$
+It is a strict contraction. Hence every parameter has a unique correction in this one box, and the implicit branch is smooth throughout a neighborhood of the closed rectangle. This global uniqueness also identifies all subsequent local enclosures with the same branch; overlapping local boxes are not assumed to agree without that argument.
+
+For tighter curvature bounds split the parameter rectangle into $8$ by $8$ closed cells. Each cell has its own center preconditioner and a parameter-dependent interval mean-value bound as above. All 64 smaller correction contractions pass. Their largest contraction bound is below $.006011$, and every enclosed root lies in the already unique global correction box. Each cell uses a complete 1,508-cell real angular subdivision, for a total of **96,512 angle/parameter boxes**, with no undecided boxes and no sampled substitution.
+
+The resulting uniform auxiliary bounds are
+$
+ .8699999<\kappa<1.087629,\qquad |\kappa_s|<2.284492 .
+$
+They satisfy all the quantitative hypotheses in Section 3. Thus the exact closed waist and its compact isometric shoulder depend continuously in $C^2$ on both parameters over the entire numerical trust rectangle. The support bound $1.2056056$, exact weak seat, and hard negative metric hold uniformly over that rectangle.
+
+The complex-disk quadrature bound was also checked on the *whole* global parameter/correction box, not just at its center: $|\theta|<1.716489<2$, and every sine/cosine or Jacobian integrand remains bounded by $100$. The same included quadrature error $2\,10^{-14}$ is therefore valid for every interval calculation used here.
+
+The [whole-rectangle standalone source](../scripts/r940_certify_the_whole_two_parameter_closed_waist_rectangle_with_uniform_curvature.js) and [all 64 interval witnesses](../computations/20261207-the-whole-two-parameter-closed-waist-rectangle-and-uniform-curvature.json) retain the global map, every parameter box, correction box, constant inverse, determinant, and curvature enclosure. The script's interval arithmetic and its functional components were executed directly in V8. No Cauchy finite-difference audit or completed native sphere computation was rerun.
+
+These are existence and smoothness bounds for the hard-metric parameter family. Some parameter values can violate the later whole-surface radius bound; the original geometry acceptance tests remain necessary.
+
+## 6. The two macroscopic marked chords are exactly unchanged by these parameters
+
+For every point on this closed branch, the central position $\Gamma(0)$ is fixed by its definition and the opposite central position is fixed by the original reflection. Both entire weak circular seats, including their world positions, are fixed by the two closure equations. Consequently the marked points at $s=0,P/2$ have exactly the same initial positions as before, and their shifted positions at any clock in $[3.95,4]$ also have exactly the same values: those labels lie in the unchanged weak seats.
+
+The original two-point chord argument is therefore unchanged throughout this whole parameter rectangle. In particular the [same moving-panel proof](R940-the-moving-panel-retains-its-normal-tube-at-smaller-radii-and-its-removed-volume-detects-unmarked-change.md) still supplies the marked lower bound $2.83757$ at both candidate phases $3.95,4$, when its actual completed carrier hypotheses hold. This exceeds $.3D_0$ for $D_0<9.42$. Its separate removed-volume argument selects at least one of those two phases with positive unmarked displacement. That latter argument still needs the actual completed bare carrier and its full normal tube; the scalar parameter certificate does not provide them.
+
+## 7. Remaining whole-surface obligations
+
+This proves genuine new local shape coordinates on the original whole material carrier, including an exact nonlinear closure point and its open parameter branch. It justifies the hard-metric-preserving parameter columns used in the new whole-sphere continuation. A final selected parameter outside the certified rectangle requires a new continuous closure/curvature enclosure. Within the stated rectangle the uniform certificate supplies it, independently of sampled curvature checks.
 
 The complete soft metric, continuous normal tube of the later optimized carrier, global coordinate map, one frozen common metric for the closed movie, and its full refinement remain open. The successful native audit is an implementation check of this construction; its finite geometry measurements do not replace these obligations.
