@@ -45,6 +45,8 @@ The sphere map has minimum relative oriented area $.8748545719204744$ and minimu
 
 The combined parameter-chain adjoint check gives relative error $7.249756350802272\cdot10^{-14}$. Its best reported centered derivative error is $7.877921619349992\cdot10^{-6}$ at step $2\cdot10^{-5}$. The exact metric inverse-root and log derivatives, the hard endpoint density derivatives and the actual geometric derivatives are all included.
 
+All forty conic statuses are `AlmostSolved`; the maximum original unscaled cone violation is $5.2510371051\cdot10^{-11}$, and the maximum independent column/JVP discrepancy is $2.6184922286\cdot10^{-12}$. These are finite numerical checks, not an exact optimizer or stationarity claim.
+
 ## Continued construction
 
 The saved complete $F,Q,\lambda$ is the new parent. The [free annulus modulus](../results/R940-a-free-annulus-modulus-preserves-both-hard-metrics-and-the-exact-moving-panel-seat.md) and four actual nonlinear cap parameters release additional initial metric and physical freedom. They are varied together with the full soft fields. The unchanged hard circular seat still supplies the rigid traveling-panel interface.
