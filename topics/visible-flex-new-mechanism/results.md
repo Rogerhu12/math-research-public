@@ -63,3 +63,5 @@
 - [A whole Cartesian directional extension keeps the protected disk, initial embedding and a uniform intrinsic Lipschitz bound](results/R940-directional-mcshane-envelopes-on-the-fixed-nonreal-sphere-extend-the-entire-moving-hard-disk-and-preserve-the-complete-initial-embedding.md)
 
 - [固定仿射缩放与全闭等距族](results/R940-a-fixed-affine-rescaling-preserves-a-genuine-closed-isometric-motion-only-when-it-is-a-similarity.md)。原族和缩放后的族各自严格定度量且原运动非刚，则缩放必为相似。近期完整 1ppm 环面在任固定共转仿射像上另有真实材料幅上界 $.05075D_0$。
+
+- 2026-12-07：[实际完整保形材料映射及仅端标整族](notes/2026-12-07-the-complete-geometry-preserving-material-map-and-the-endpoint-only-constrained-family.md)，47782703347/64步/5008点/17时，真一导审计通过；共同g峰1.934975，固定像δE=0；新完整受约束物理求解另行运行。
