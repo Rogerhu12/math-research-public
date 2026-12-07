@@ -1,0 +1,17 @@
+{
+  "source_commit": "a1244661e8e81d5f30a997da777a6ed7d4ca2d46",
+  "retained_current_manifest": "results/runs/47746826409/extension-1-read-H020-fixed-sync-275-and-local-unloading-265-from-measured-270/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2160,
+  "tracked_directory_before_bytes": 199962513,
+  "registry_sha256": "12bca4c08006882334875a478b98f704a2c0399ebbba8c3f214116b419e346e4",
+  "prior_phase_summaries": {
+    "removed_count": 1,
+    "original_bytes": 41427,
+    "registry": "results/source_receipts/archived_prior_phase_summaries_4f20805d.json",
+    "registry_bytes": 25603,
+    "registry_sha256": "8baaaaee8a15cc064dc9a19d346d9399d4c3db19252e7a3b8b27085b89178daf",
+    "original_source": "a1244661e8e81d5f30a997da777a6ed7d4ca2d46",
+    "all_curve_bytes_retained": true
+  }
+}
