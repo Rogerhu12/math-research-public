@@ -1,0 +1,43 @@
+name: Price all closed completions of the single upper disk with two real geodesics
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-test-all-closed-completions-of-the-original-side-positive-exit-upper-disk-with-two-free-geodesics.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-free-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Restore the one relevant frozen slab from the certified physical upper disk
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-test-all-closed-completions-of-the-original-side-positive-exit-upper-disk-with-two-free-geodesics.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          jq -r '.sources|to_entries[]|[.key,.value]|@tsv' input.json | while read -r file sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/${sha}" -o "${file}"
+            test "$(git hash-object "${file}")" = "${sha}"
+          done
+          jq -r '.archives|to_entries[]|[.key,.value.id,.value.sha256]|@tsv' input.json | while read -r dir id sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" -o "${dir}.zip"
+            echo "${sha}  ${dir}.zip" | sha256sum --check
+            mkdir -p "${dir}"
+            unzip -q "${dir}.zip" -d "${dir}"
+          done
+          python -m py_compile *.py
+      - name: Price both free geodesic endpoints with strict rational inequalities
+        run: python -u price.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: strict-upper-hard-only-two-free-geodesic-obstruction
+          path: out
+          if-no-files-found: warn
