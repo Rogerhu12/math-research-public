@@ -1,0 +1,14 @@
+{
+  "radii": [
+    0.385,
+    0.39
+  ],
+  "hard_upper_run": 47750499099,
+  "hard_lower_run": 47759105717,
+  "small_radius_certificate": "ddb8eb8737afac5d8939b6a62e94b9ffddba51a0",
+  "new_source": "3a9b355a0ebc2f51479bbef297c371e380ee6328",
+  "workflow": "e2d48aa69cfcbb48b1edfca7108547db1b53203b",
+  "repeat_polar_equations": false,
+  "rectangular_cutoffs": "true,one-sided rim parameter boxes",
+  "shared_metric_preserved": true
+}
