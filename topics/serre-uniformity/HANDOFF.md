@@ -8,7 +8,7 @@ Astra-serre-272e3495-20261206；2026-12-07（台北UTC+8）。**未完成：全�
 
 ## 实际pull、已读规则与环境
 
-**最新成功实pull：** 既有只读CI run47737541961/job146361011567完整日志已根审：公库02:43:48 UTC（台北10:43:48）实际git pull --rebase origin main到512bbc3e9cf969e315777736efce666cb3413961，私库02:43:55 UTC到a4ef030bf168fa2e7e3f7919d893b31e2f0ce6bb；三README blob均未变。global另在02:43:18实际pull到9ef67b97d37a690d114f076af6fde2a6c7d005a0并核两README，确认首个R2062 CAS候选04f48c13不在main（需重提）。下次双库不晚于03:43 UTC。每次pull核README，有变只读差异立即照做；API读取、触发与失败fetch不计pull。
+**最新成功实pull：** global公库03:00:52 UTC实际git pull --rebase --quiet origin main到6390b7491a4d4407c21266de0897a2041a751e43，两README未变；确认并发失败的首R2064候选604752c8非main祖先。公库下次不晚于04:00，私库不晚于03:43 UTC。 既有只读CI run47737541961/job146361011567完整日志已根审：公库02:43:48 UTC（台北10:43:48）实际git pull --rebase origin main到512bbc3e9cf969e315777736efce666cb3413961，私库02:43:55 UTC到a4ef030bf168fa2e7e3f7919d893b31e2f0ce6bb；三README blob均未变。global另在02:43:18实际pull到9ef67b97d37a690d114f076af6fde2a6c7d005a0并核两README，确认首个R2062 CAS候选04f48c13不在main（需重提）。此前双库实际同步证据保留。每次pull核README，有变只读差异立即照做；API读取、触发与失败fetch不计pull。
 
 三README已读blob：公根b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810；私根f91824ac60d4bc6180e9920d249caacfde83f714。先前实际同步、CI完整日志见档案。既有只读双库CI可用notes/operations/terminal-pull-request.json触发；更新前先读当前blob。
 
@@ -28,13 +28,15 @@ Astra-serre-272e3495-20261206；2026-12-07（台北UTC+8）。**未完成：全�
 
 - **R2063：任意有理分母的原三维周期下界**：[R2063](results/R2063-two-independent-original-periods-and-arbitrary-rational-height.md)。所有类数一原Cartan域、任意有理J统一满足1+h(J)≳p^{4/3}。在同一≤24次域上，把原E的两个独立周期及固定CM短周期同时放进E²×A的真p图，互补同源次数p⁴，可变乘积极化消去全部无穷位尺度。若denJ=B₀^p且logB₀≤c p^{1/3}，联合R2061得log⁺|J|∞≳p²；再接R2049使该同一原六邻轨逐素余维≤p^{1/2+o(1)}，允许任意ω(p+1)及非整J。未给所有分母的反向高度或原同轨秩上界。
 
+- **R2064：原相对及裸三次小导子窗的全根号排除**：[R2064](results/R2064-all-root-numbers-in-the-original-relative-and-bare-cubic-conductor-windows.md)。相对θ≠1、θ₃=1、K=M，及任意K的非立方但三进立方J，其真去3p导子f≤p^{1/2−ε}时J整且h(J)≪εp^{2−ε/4}log²p。固定原θ的惰素Hecke平移给多份真实L(g_M⊗θ,1)非零；在H·Qζ3p上6T(1−u)[x−c]=0并以短整算子付高度。故全部h_K=1原输入绝对排除，裸分拆含九域；也覆盖h_f log²p loglogp≤c√p。相对p11两六邻根号都已覆盖，θ₃野或过大导子仍开。
+
 ## 真正剩余与继续方向
 
 1. K≠−3非立方原点、任意大|D_K|A及一般分母；类数一整点下界仍非全部p界。
-2. K=−3异三商中逃出R2057实际导子/号窗的输入；R2062只在k(E₂)=M且HR真正位于H₂,H_J平面的混合线全排。HR不在该平面、二号不等M等输入不能删掉。
+2. K=−3异三商中θ₃野或逃出R2064实际导子窗的输入；R2062只在k(E₂)=M且HR真正位于H₂,H_J平面的混合线全排。HR不在该平面、二号不等M等输入不能删掉。
 3. 其它K的有理立方、D₈同商余输入与一般分母。已剔除R2054同三商、R2056真二挠S₃同商；不能只凭字段支撑合并不同原对象。
 
-global继续整个孤立p问题，核R2061+R2049的逐素近满谱；kummer变化K主格CM周期稿最新2b0d70ff1489b73d086c163e3b7326b62cdd5dbf待根全文审，含变化D二维/三维高度、真高层CM比较及非整二层全部原旋转。global真三维全有理稿513ccae597d11f639480a06614865c0708c01830已根全文审并正式R2063，hJ≳p^{4/3}及小分母根的同轨近满谱均已付。height相对θ₃=1/裸分拆小f窗稿2639a7325d12b3ecbbe5786c851e29370d00b6a8待根审；声称h_f(logp)²loglogp≤c√p全排（含p11两邻根号），根必须重核原θ中央值、T(1−u)定义域与H在3未歧后的真实6倍尖挠，不准直接借另扭符号。尚未把这些新稿作为正式全支排除。
+global继续整个孤立p问题，核R2061+R2049的逐素近满谱；kummer变化K主格CM周期稿最新2b0d70ff1489b73d086c163e3b7326b62cdd5dbf待根全文审，含变化D二维/三维高度、真高层CM比较及非整二层全部原旋转。global真三维全有理稿513ccae597d11f639480a06614865c0708c01830已根全文审并正式R2063，hJ≳p^{4/3}及小分母根的同轨近满谱均已付。height相对θ₃=1/裸分拆小f窗2639a732已根全文审并正式R2064，全p两根号已付，裸分拆扩到九个h_K1。height野3且θp=1单St多频全分母稿82a3512f1467a960ce3d349c0a53aff28d451a9f待根全文审；global/kummer已独核，根尚未把这篇新稿作为正式全支排除。global原p线三次调节子9e0b83be3d5075e9cd171a4bcca9bb6871a23734已根读，待Raynaud原文最后核查。R2063正式提交df8fd53ba4f09da8c40a5eaaa67634ea74c5ec9d。
 
 ## 不可重做及保留源
 
