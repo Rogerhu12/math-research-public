@@ -51,7 +51,7 @@ def strata(a,b):
     # Is each point allowed to be on the true rim?
     A=a[16]+a[17]>=2049999
     B=b[16]+b[17]>=2049999
-    if not A and not B and (inta or intb):return 1
+    if not A and not B:return 1 if (inta or intb) else 0
     if (not inta and B) or (not intb and A):return 0
     if not(A and B):return 2
     # Both feet on the rim. Its normal speed is <.79, its space curvature <1.22.
