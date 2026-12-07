@@ -24,5 +24,16 @@ export function physicalGalerkinWeights(maxMode,halfNodes=512,strip='.045'){
   for(let j=odd?1:0;j<=maxMode;j++){const err=cd(complexSup*tail[j],ONE);out[j]=[out[j][0]-err,out[j][1]+err];}
   return out;
  }
- return {halfNodes,fullNodes:nodeCount,maxMode,strip,tailQ128:tail,physicalCosine:(node,j)=>div(cosRows[node][j],cosRows[node][0]),project};
+ // For true point centers on a fixed Q128 grid, sum the weighted Q256
+ // products first. This also pays the individual weight intervals exactly.
+ function projectPoints(samples,complexSup,odd=false){
+  if(samples.length!==halfNodes+1||complexSup<0n||samples.some(v=>v[0]!==v[1]))throw Error('point projection requires exact Q128 centers');
+  const w=odd?sinRows:cosRows,lo=Array(maxMode+1).fill(0n),hi=Array(maxMode+1).fill(0n),start=odd?1:0;
+  for(let l=0;l<samples.length;l++){
+   const v=samples[l][0],a=v>=0n?0:1,b=1-a,row=w[l];
+   for(let j=start;j<=maxMode;j++){lo[j]+=v*row[j][a];hi[j]+=v*row[j][b];}
+  }
+  return lo.map((v,j)=>{if(j<start)return zero;const e=cd(complexSup*tail[j],ONE);return [fd(v,ONE)-e,cd(hi[j],ONE)+e];});
+ }
+ return {projectPoints,halfNodes,fullNodes:nodeCount,maxMode,strip,tailQ128:tail,physicalCosine:(node,j)=>div(cosRows[node][j],cosRows[node][0]),project};
 }

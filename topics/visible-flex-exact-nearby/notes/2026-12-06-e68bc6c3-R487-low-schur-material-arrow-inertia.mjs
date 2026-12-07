@@ -1,3 +1,4 @@
+import {accurateCoreRow} from './2026-12-07-e68bc6c3-R562-audit-banded-residual.mjs';
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
 const {I,as,ONE,one,two,zero,add,sub,mul,div,sq,upper}=pairedFieldPrimitives();
 function root(n){if(!n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){const y=(x+n/x)>>1n;if(y>=x)return x;x=y;}}
@@ -20,7 +21,8 @@ function pairDot(n,fn){
  while(at>1){let d=0;for(let i=0;i<at;i+=2){sums[d]=sums[i]+(i+1<at?sums[i+1]:0);magnitudes[d++]=magnitudes[i]+(i+1<at?magnitudes[i+1]:0);}at=d;}
  return [sums[0]??0,(magnitudes[0]??0)*(1+1e-10)+1e-270];
 }
-function oneCore(band,mass,coupling,sg,shift,m0){
+
+function oneCore(band,mass,coupling,sg,shift,m0,auditRows=false){
  const {a,n,w}=band,t=w+1,M=mass.a,L=new Float64Array(a.length),D=new Float64Array(n),p=coupling.length,
    rows=Array.from({length:p},()=>new Float64Array(n)),err=new Float64Array(n),bottomError=new Float64Array(p);
  let negative=0,minPivot=Infinity,bad=-1;
@@ -46,10 +48,14 @@ function oneCore(band,mass,coupling,sg,shift,m0){
    const d=(abs(r)+(w+12)*4e-16*sum+1e-270)/scale;err[i]+=d;bottomError[q]+=d;
   }
  }
- for(let i=0;i<n;i++)normalizedCoreRow=Math.max(normalizedCoreRow,err[i]+(band.error[i]+abs(shift)*mass.error[i])/m0);
+ let auditedRows=0;
+ for(let i=0;i<n;i++){
+  let upper=err[i];if(auditRows&&upper>.000025){upper=Math.min(upper,accurateCoreRow(i,band,mass,coupling,L,D,rows,sg,shift,m0));auditedRows++;}
+  normalizedCoreRow=Math.max(normalizedCoreRow,upper+(band.error[i]+abs(shift)*mass.error[i])/m0);
+ }
  const lower=Array.from({length:p},()=>new Float64Array(p)),size=Array.from({length:p},()=>new Float64Array(p));
  for(let q=0;q<p;q++)for(let r=0;r<=q;r++){const [x,a]=pairDot(n,i=>rows[q][i]*D[i]*rows[r][i]);lower[q][r]=lower[r][q]=x;size[q][r]=size[r][q]=a;}
- return {negative,minPivot,bottomError,normalizedCoreRow,lower,size};
+ return {negative,minPivot,bottomError,normalizedCoreRow,lower,size,auditedRows};
 }
 function smallLDL(a){
  const n=a.length,L=Array.from({length:n},()=>new Float64Array(n)),D=new Float64Array(n);let negative=0;
@@ -62,7 +68,7 @@ export function priceMaterialBorderedInertia(sys,forcing,gauges,scales,shift,you
   params=forcing.price.slice(0,2).map((v,k)=>(v.total+(k===0?.000011165:0))*scales.params[k]*(1+1e-13)+1e-13),
   fixedField=2e-8,gaugeRound=1e-12,
   make=(sg)=>[...gauges.map((v,k)=>Float64Array.from(v,x=>sg*scales.gauges[k]*cs*x)),...forcing.num.slice(0,2).map((v,k)=>Float64Array.from(v,x=>scales.params[k]*cs*x))],
-  plus=oneCore(lo,mass,make(1),1,shift+young+fixedField,m0),minus=oneCore(hi,mass,make(-1),-1,shift+young+fixedField,m0);
+  plus=oneCore(lo,mass,make(1),1,shift+young+fixedField,m0,scales.auditRows),minus=oneCore(hi,mass,make(-1),-1,shift+young+fixedField,m0,scales.auditRows);
  if(plus.bad!==undefined||minus.bad!==undefined)return {shift,young,unfactored:[plus.bad??null,minus.bad??null]};
  const tail=Array.from({length:r},()=>new Float64Array(r)),diag=Array.from({length:r},(_,k)=>-shift-(k>=2?2*params[k-2]**2*(1+1e-12)/young:0));
  for(let i=0;i<r;i++)for(let j=0;j<r;j++)tail[i][j]=(i===j?diag[i]:0)-plus.lower[i][j]-minus.lower[i][j];
@@ -79,7 +85,7 @@ export function priceMaterialBorderedInertia(sys,forcing,gauges,scales,shift,you
  posterior=posterior*(1+1e-9)+gaugeRound*(1+Math.max(...scales.params,...scales.gauges));
  const negative=plus.negative+minus.negative+f.negative;
  return {shift,young,goal,negative,excess:negative-goal,posterior,certifiedPhysicalH1Gap:negative===goal?Math.max(0,shift-posterior):0,
-  coreNegatives:[plus.negative,minus.negative],minPivots:[plus.minPivot,minus.minPivot],borderPivots:[...f.D],normalizedColumnError:params};
+  coreNegatives:[plus.negative,minus.negative],...(scales.auditRows?{auditedRows:[plus.auditedRows,minus.auditedRows]}:{}),minPivots:[plus.minPivot,minus.minPivot],borderPivots:[...f.D],normalizedColumnError:params};
 }
 
 export function finiteH1DualUpper(sys,forces){

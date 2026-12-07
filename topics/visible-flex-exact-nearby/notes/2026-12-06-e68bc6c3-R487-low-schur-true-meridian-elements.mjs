@@ -10,14 +10,18 @@ function bandMatrix(n,w){
  return {n,w,a,error,put};
 }
 export function centralElementAssembly(grid,m,projector,complexBounds=[25,5,200,3000],options={}){
+ const commonGrid=options.paidCorrelatedGrid===true;
+ const lowerTable=[[3,'.09978614'],[7,'.09877054'],[15,'.09605485'],[31,'.08788556'],[46,'.07691139'],[64,'.05950716'],[80,'.04015801'],[96,'.01715829'],[100,'.01083796'],[106,'.00092966']];
+ const lower=commonGrid?lowerTable.find(row=>m<=row[0])?.[1]:'.01348';
+ if(!lower)throw Error('unpriced angular range for the common physical grid');
  const ne=grid.length-1,e=m+1,free=options.freeBoundary===true,n=(free?ne+1:ne-1)*e,band=2*e-1,lo=bandMatrix(n,band),hi=bandMatrix(n,band),mass=bandMatrix(n,band),seen=new Uint8Array(ne),
-  tail=projector.tailQ128[2*m],eg=BigInt(2*e)*tail,gram=ONE+eg,nu=[3,3,3,3],c0=I('.01348')[0],maxima={d:0n,st:0n,tt:0n,V:0n,bd:0n,bt:0n,bv:0n},integrated={d:0n,st:0n,tt:0n,V:0n};
+  tail=projector.tailQ128[2*m],eg=BigInt(2*e)*tail,gram=ONE+eg,nu=[3,3,3,3],c0=I(lower)[0],maxima={d:0n,st:0n,tt:0n,V:0n,bd:0n,bt:0n,bv:0n},integrated={d:0n,st:0n,tt:0n,V:0n};
  let minH=1,hmax=0;
  function element(idx,samples){
   if(seen[idx]++)throw Error('duplicate closed finite element '+idx);
   const h=sub(as(grid[idx+1]),as(grid[idx])),hU=h[1],h2=sq(h),invh=div(one,h),ints=[],eps=[],sz=[];
   minH=Math.min(minH,Number(h[0])/2**128);hmax=Math.max(hmax,Number(h[1])/2**128);
-  if(hU*(500n+100n*BigInt(m))>ONE)throw Error('not a coercive radial subdivision');
+  if(commonGrid?hU*1449n>=ONE:hU*(500n+100n*BigInt(m))>ONE)throw Error('not a coercive radial subdivision');
   for(let k=0;k<4;k++){
    let err=0n,mag=0n;const row=samples[k].map(x=>{const y=(x[0]+x[1])>>1n;err=max(err,y-x[0],x[1]-y);mag=max(mag,absTop(x));return point(y);});
    ints.push(projector.project(row,0n,k===1));const ae=mx(eg,as(complexBounds[k])[1]);eps.push(mx(gram,err)+ae);sz.push(mx(gram,mag)+ae);
