@@ -183,3 +183,5 @@ R151已把每个真实137原最高角系数保frame/全部34分支搬到同一�
 ## R155后的真实有限层非幂
 
 [R155](results/R155-the-one-axis-power-test-for-the-original-robert-derivative.md)将同一original派生Robert类完全落到单侧division field内的V_{p,h}，保full old norm、wild twist、Hilbert90根和角权。现在一个足够的待证命题是：对每个有限素集S，存在允许split p∉S及h≥1，使V_{p,h}不是F0中的p^h次幂。此处h可以随p增长；无需首层unit。这个命题仍未证明；该类处处unramified并在p split的性质不自动给其非平凡。
+
+R155 Miller补篇把原V写成同一固定两点的真实Miller值，而系数b_p仍随研究p，已证b_p≠0 iff c_p≠0。完整second-difference判据要求r/U∉(γ−1)²F×；inert辅助Q的有限域检测要比较U^J和唯一global根r的残余，不能把其中一根擅换成另一根。下一项转到真实Robert单位的非坐标同源分解，寻找独立非幂输入。

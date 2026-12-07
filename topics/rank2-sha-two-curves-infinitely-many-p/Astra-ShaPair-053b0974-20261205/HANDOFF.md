@@ -36,6 +36,8 @@
 
 **R155：** 原integral导类z的mod p^h全Mackey权为W=∏(γ^iU)^−i，U保旧全范数及ρ*逆twist。唯一r满足NormU=r^m，Hilbert90 γd/d=r/U下降V=W/d^m到单侧F0=K(E[bar𝔭^h])；全层幂检验存在h非平凡 iff 原usual primary有限。F0度≤φ(p^h)，未称输入高度有界。V在p局部为幂、外p为virtual unit，扩μ_m给unramified split-p Kummer类，可能平凡。
 
+**R155 Miller补篇：** 在原固定P、P′及primitive局部log核上，z=b_p(l_{P′}P−l_P P′)，全h的V精确等于两真实Miller值相应幂。b_p非零 iff c_p非零，未把比值当固定数。Hilbert90二次差分检验及inert辅助处两指定p次根的差异式已付，原global根r不可丢。
+
 ## 新来源归先
 
 [上轮来源](notes/source-increment-heights-total-length-fixed37-and-ray-symbols-20261206.md)：私957/R365保finite-primary前件，R367付全长2v_p(c_p)，R368付fixed37；公7c95/R1任意ε变更未保原moving norm。root全文已读。
@@ -48,7 +50,7 @@
 
 重连清空/tmp后，小文本R153/R154已按规则经CAS补交；00:40:57私库新partial clone actual pull至ae7ef921，reflog回执及根blob已核；00:50公库新partial clone actual pull至ed5a2928，根/题面同，本会缓存与远端已衔接。API不算actual pull。每次actual pull立刻比较README，非快进立刻pull --rebase再推、不force，至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
 
-- public_read_commit: 3607570736bb2f120bbdeeee7e2439021a72dbd1
+- public_read_commit: 334068b97f33b1373d816c09baeda8435e669874
 - private_read_commit: ae7ef9212ecd0bdfc499e90f828153f3d469c443
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
