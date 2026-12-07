@@ -480,3 +480,5 @@ H/index/open改写前逐字存through-R2115三档，只压缩已证导航；同�
 **R2112应用补充：共同幂与原分点塔上的完整截面群**（已证明）：[完整证明](results/R2112-common-power-sections-over-the-original-division-towers.md)。任$(P,6)=1$，原两点曲面在$z=t^P$基变后仍恰为$\mathbf ZQ_+\oplus\mathbf ZQ_-$；允许所有三处分歧指数素于$P$的代数常数域，含$\mathbf Q^{ab}$及$P=p^h$时原$C/A_b$两完整分点塔的合成。四个ramified Prym分量在三处的惯性排尽新同变Hom，两点高度格行列式付整基和全部分点。具体原参数的专化跳秩仍未受约束，绝对$p$界未付。
 root全文核7712363b/4e9bcf5c的15128字符；Bouw–Wewers3.4/4.5/4.6与Shioda8.6/8.7直接读，五分量惯性、Prym因子、全部同变图为vertical、解消余项及整基/分点下降均付。允许随原输入变化的实际完整塔，未将generic结论替换具体专化秩。
 分裂辅助指数/真实Q三下降已推0121b48b742e8cd44382925c2ce1dbf4fe7aa1e3（正文ddd3a8c9，blob2446d682）；21:40:09 actual pull读HEADddd3a8c92e763ef33b82837d55bbb2fd310eebbd，两README无变。21:45会话缓存重置但原生文件仍在，已从不可变提交恢复，不丢源稿与回执。
+
+2026-12-07 21:47:25 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD19729891ce5938e8593fd2dc2ddd57b4af7e691f；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
