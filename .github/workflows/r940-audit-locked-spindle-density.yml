@@ -1,0 +1,50 @@
+name: Audit the physical hard-locked radial spindle density
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261207-audit-the-actual-locked-radial-spindle-density.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  registered_density:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_hard_locked_radial_density_for_the_joined_shoulder_and_stereographic_spindle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_check_the_physical_hard_locked_radial_density_and_both_one_sided_boundary_jets.py
+            /topics/visible-flex-new-mechanism/computations/20261207-audit-the-actual-locked-radial-spindle-density.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12.14"
+      - name: Restore the physical density and verify its analytic differential
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p data out
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16085160428/zip > data.zip
+          echo "84d1baa4277c91e26f92c34af227a97346e01785344faad5b29e5559a395f65d  data.zip" | sha256sum -c -
+          unzip -q data.zip 'smooth-ambient-physical-harmonic-sphere-map-with-hard-two-jets.npz' -d data
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_hard_locked_radial_density_for_the_joined_shoulder_and_stereographic_spindle.py)" = "117546fe7e947d62c8be76385a6db609c8bee423"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_check_the_physical_hard_locked_radial_density_and_both_one_sided_boundary_jets.py)" = "6e0d50b942b30bf7956496f969940afde96e89b0"
+          python topics/visible-flex-new-mechanism/scripts/r940_check_the_physical_hard_locked_radial_density_and_both_one_sided_boundary_jets.py topics/visible-flex-new-mechanism/computations/20261207-audit-the-actual-locked-radial-spindle-density.json out data | tee out/actual-hard-density-audit.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: physical-locked-radial-density-audit-${{ github.run_id }}-${{ github.run_attempt }}
+          path: out/
+          if-no-files-found: error
