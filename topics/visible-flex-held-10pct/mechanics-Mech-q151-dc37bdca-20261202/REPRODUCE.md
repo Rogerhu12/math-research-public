@@ -285,3 +285,10 @@ python scripts/contact_H040_return105_positive_material_search_after_the_measure
 
 
 335输出[三点逐量表](results/runs/47772134097/extension-1-read-H060-fixed-free-110-115-120-original-material-and-surface-differences/output/H060_110_115_120_original_material_and_surface_differences.json)23487字节、SHA `f9fc846fb5883f73d9c453d02004100c9b1b4e900505741b15243576bf4b4b7d`；运行清单2122字节、SHA `50520b8f1d1ddabef403d6d13ceb4ad923bced7ab36e9d29d96c02d481ab81a7`。同一field的二元组粗、细值可直接重算`abs(coarse-fine)/abs(fine)`；细分母为0时保留绝差，未代作相对通过。该读者输出中的`fine_envelope`仅为独立面网读数，正式膜／弯／总势沿用333所指G5材料场。
+
+
+### 第336批：原332同厚M13鞍点小表
+
+[入口](scripts/read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d.py)9408字节、SHA `a4c51191c4887cdf01a8e3c36ebfa01ec4374cf147d7e1dd0033a854c8056ac7`；[参数](parameters/read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d.json)1435字节、SHA `10ced8aec56191e13efdade932c9f54d0f032cddee872b31840414ee1e410dfe`；按[原命令](parameters/read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d_job.json)执行。新档16040461323按完整3183787551字节及SHA `9f90811f8a3162972dfde752cfe36ede73f9b07269be3a2a01c14af1e9af5742`校验。
+
+读者复用330的原状态／分块／父链接收器和已受井读取函数，校`restored_third_M13_saddle_section.json`、第三G3的39/328入场及原292合同。h=.00365 mm、K81/M13、6600坐标／6592允许方向固定；G3/G5各自完整源与原鞍受理条件齐全才出两套“鞍−井”的净／膜／弯差。输出`a30_K81_M13_actual_third_saddle_section_and_signed_pair_at_00365.json`；实际未受根保持空并列真实材料游标，原井不重算。

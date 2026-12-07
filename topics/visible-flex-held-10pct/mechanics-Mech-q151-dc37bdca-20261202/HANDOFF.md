@@ -1,6 +1,6 @@
 # 工程交接
 
-Mech-q151-4f20805d-20261202，2026-12-07 07:19 UTC。当前目录为 q151 壳体力学工程。[REPORT 第11节](REPORT.md#11-瓣幅路径与厚度依赖)给出玩法与手力、临界厚度及逃逸垒。[GAPS](notes/global_4f20805d/GAPS.md)逐量区分已通过、有限精度和正在接收的实场。[运行记录](RUN_LOG.md)与[复现入口](REPRODUCE.md)保留各自的源、参数和判据。
+Mech-q151-4f20805d-20261202，2026-12-07 07:48 UTC。当前目录为 q151 壳体力学工程。[REPORT 第11节](REPORT.md#11-瓣幅路径与厚度依赖)给出玩法与手力、临界厚度及逃逸垒。[GAPS](notes/global_4f20805d/GAPS.md)逐量区分已通过、有限精度和正在接收的实场。[运行记录](RUN_LOG.md)与[复现入口](REPRODUCE.md)保留各自的源、参数和判据。
 
 ## 当前工程答案
 
@@ -15,4 +15,4 @@ Mech-q151-4f20805d-20261202，2026-12-07 07:19 UTC。当前目录为 q151 壳体
 
 ## 规则与历史
 
-R104实际双仓拉取于07:19:39.730318／07:19:46.221955 UTC完成（公开／私有），距R103分别1809.522913／1812.887912秒。两仓根README的Git对象依次为 `b9484a599d60e395cafa7258690df32bca330fc2`、`f91824ac60d4bc6180e9920d249caacfde83f714`，公开课题README为 `97184886944bc839ebc52d95162523125f9608c8`，均与上次相同。原运行47761635857／3、job146464511673已完成实际双pull，两原件完整SHA均已核。[双仓原记录](https://github.com/Rogerhu12/math-research-public/blob/6f749f8fb50d4f2e6927d0708dbac4885a2711af/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47761635857/extension-3-rules-refresh/output/rules.json) · [前版交接原文](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md)
+R105实际双仓拉取于07:48:04.068486／07:48:06.708456 UTC完成（公开／私有），距R104分别1704.338168／1700.486501秒。两仓根README的Git对象依次为 `b9484a599d60e395cafa7258690df32bca330fc2`、`f91824ac60d4bc6180e9920d249caacfde83f714`，公开课题README为 `97184886944bc839ebc52d95162523125f9608c8`，均与上次相同。原运行47761635857／4、job146477593151已完成实际双pull，根已整读两份原件并核SHA。[双仓原记录](https://github.com/Rogerhu12/math-research-public/blob/7c5be1c132d7bf53edf9d00a9699594e97cd39bd/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47761635857/extension-4-rules-refresh/output/rules.json) · [前版交接原文](https://github.com/Rogerhu12/math-research-public/blob/2c806e5439a22461104c150f8487df5789df5d4e/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md)

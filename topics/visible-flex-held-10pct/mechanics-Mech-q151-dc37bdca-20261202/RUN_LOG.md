@@ -163,3 +163,10 @@ R104实际公开／私有main拉取完成于07:19:39.730318／07:19:46.221955 UT
 
 
 335实际纯读取于07:34:34–07:34:39 UTC完成，原三表23487字节、SHA `f9fc846fb5883f73d9c453d02004100c9b1b4e900505741b15243576bf4b4b7d`，运行47772134097／1、job146470882927、源2c806e5439a22461104c150f8487df5789df5d4e；发布于07:35:27完成。根与独立复核重算186个原比较元组的绝差与非零相对差：源96项通过，24项零分母绝差为0；面网66项通过。源／面网最大差.55877384%／.34493260%。[完整原件](results/runs/47772134097/extension-1-read-H060-fixed-free-110-115-120-original-material-and-surface-differences/output/H060_110_115_120_original_material_and_surface_differences.json) · [能量、三面峰与适用精度](notes/held_and_free_shell_final_comparisons_4f20805d.md)。125°仍在原334求解，未计为第604点。另明确Q3原轨迹在初段0–2.5°内没有已读的更细加载序列，未以四非零角的hc外推该区间。
+
+
+### 第336批：30°M13第三鞍截面的实际归档接收
+
+原332运行47765298998／job146449022312的物理步骤于07:53:47 UTC完成，归档于07:55:10成功，小件发布于07:55:38失败；源为8b0efd85c9f1556df843274687509c5759023e0c。官方ZIP16040461323为3183787551字节，SHA `9f90811f8a3162972dfde752cfe36ede73f9b07269be3a2a01c14af1e9af5742`。08:02主线原run.json与分支报告均不存在，336从实际档核第三G3的原39块、两已受截面、原父与已受井；只有原G3/G5都受理鞍根，才计算同源鞍减井及同厚M11差。[纯读作业](parameters/read_a30_K81_M13_saddle_after_the_third_material_section_and_same_wall_pair_4f20805d_job.json)。未受理则保留实际截面和游标，新增求解与材料积分均为0。
+
+R105实际公开／私有pull在07:48:04.068486／07:48:06.708456 UTC完成，三README对象未变。原1548字节记录SHA `2df52da80021ff6c4c3c74e2f27d1c8a7e03d1ced78bf6e579852f0cc5c4a9d1`、1700字节清单SHA `55353f7ee139208a9e3949932bfc1c8cd144b61e9d73133793ff9a2c0c6ce266`，均已整读核验。[原pull记录](results/runs/47761635857/extension-4-rules-refresh/output/rules.json)。
