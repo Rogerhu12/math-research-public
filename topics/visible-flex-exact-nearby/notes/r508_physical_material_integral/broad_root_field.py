@@ -23,7 +23,7 @@ def kw_derivative(checkpoint):
     # |chi|=1, chi'=0 at both turning neighborhoods.
     return 2.001*out
 
-def observe(AF,i,side,row,t0,t1):
+def observe(AF,i,side,row,t0,t1,with_forcing=False):
     eps=1-2*side;root=Ball.endpoints(*row['root'])
     get=lambda k:[Ball.endpoints(*a) for a in row[k]]
     K=get('kap');kap=J(*K[:3]);kp=J(K[1],2*K[2],3*K[3]);zk=kap.sqrt()
@@ -61,15 +61,17 @@ def observe(AF,i,side,row,t0,t1):
     f0=(w2*F*(-4)-w2*(S+C)*2-k*v*4+w2*F*(2-(p*p+a*a)*3/(w2*W)+(C+1)*2/C))/(W*rt)
     kw=w2*rt/(v*v*4)
     if lo(D.a[0])<=0:raise ArithmeticError('time mass')
-    return np.array([coeff(x) for x in [*entries,j6,D,Sx,Gx,V,f2,f1,f0,kw]]),lo(D.a[0])
+    fields=[*entries,j6,D,Sx,Gx,V,f2,f1,f0,kw]
+    if with_forcing: fields.append(w2*F/(W*rt))
+    return np.array([coeff(x) for x in fields]),lo(D.a[0])
 
-def half(AF,side,rr,eta_data,dt,kwd):
+def half(AF,side,rr,eta_data,dt,kwd,particular=False):
     root=Ball.endpoints(*rr['root']);endpoint=root.c+(1-2*side)*dt
     length=(Ball(endpoint)-root)*(1-2*side);l=lo(length);h=hi(length)
     i=int(np.searchsorted(AF.Z.times,root.c)-1)
     vals=[];Dmin=1000.
     for j in range(16):
-        v,d=observe(AF,i,side,rr,max(0.,np.nextafter(j*2.e-5/16,-np.inf)),np.nextafter((j+1)*2.e-5/16,np.inf))
+        v,d=observe(AF,i,side,rr,max(0.,np.nextafter(j*2.e-5/16,-np.inf)),np.nextafter((j+1)*2.e-5/16,np.inf),with_forcing=particular)
         vals.append(v);Dmin=min(Dmin,d)
     a=np.max(vals,axis=0)
     aroot,_=observe(AF,i,side,rr,0.,0.)
@@ -80,43 +82,51 @@ def half(AF,side,rr,eta_data,dt,kwd):
     for m,E0,Res in [(3,.000781874,1.538362e-7),(7,.000615376,1.795445e-7)]:
         n=m*3;weight=lambda b,j: b[0,j]+n*b[1,j]+n*n*b[2,j]
         bw=lambda b,j:b[3,j]+n*b[4,j]
-        d,s,g,v,f2,f1,f0,kw=a[6:]
+        d,s,g,v,f2,f1,f0,kw=a[6:14]
+        if particular:
+            E0,eta,xi=((1.48270e-8,8.489715e-10,2.896101e-6) if m==3 else (1.01614e-8,5.624951e-10,1.984776e-6))
+            ka=E0+5.020e-14
+            # Exact baseline -w^2 F/W^(3/2); R520 gives the better zeroth-order bound.
+            base0=min(a[14,0],1.40e-8)
+            base1=a[14,1]
+        else:
+            correction=min(E0,Res*(4690.576 if m==3 else 3091.614))
+            eta,xi,ka,base0,base1=correction/16,1.,correction,0.,0.
         t0=(n*s[1]+n*n*g[0]+v[0])/Dmin;t1=(d[1]+2*n*s[0])/Dmin
         z=1.415*E0
         # eta and kappa occur only in the residual of the explicit field trial.
-        correction=min(E0,Res*(4690.576 if m==3 else 3091.614));eta=correction/16;ka=correction
         # Only the first jump of d'' can intersect the north root cell.
         active=bool(side)
         b0=(H*H*L*L if active else 0);b1=(H*L if active else 0);b2=float(active)
         fwide=f0[0]*b0+f1[0]*b1+f2[0]*b2
         ee=lambda j:et[j]
         fe=f0[0]*ee(0)+f1[0]*ee(1)+f2[0]*ee(2)
-        fk=2*kw[0];f=fwide+eta*fe+ka*fk
+        fk=2*kw[0];f=xi*fwide+eta*fe+ka*fk+base0
         # Poincare averaging at an adjacent interval of length l.
         zp=E0/math.sqrt(l)+t0*z*h+t1*E0*math.sqrt(h)+f*h/Dmin
         zpp=t0*z+t1*zp+f/Dmin
         fw1=f0[1]*b0+(f1[1]+f0[0])*b1+(f2[1]+f1[0])*b2
         fe1=f0[1]*ee(0)+(f1[1]+f0[0])*ee(1)+(f2[1]+f1[0])*ee(2)+f2[0]*ee(3)
         fk1=2*kw[1]+kw[0]*kwd
-        f1w=fw1+eta*fe1+ka*fk1
+        f1w=xi*fw1+eta*fe1+ka*fk1+base1
         zpp2w=((2*d[1]+2*n*s[0])*zpp+(d[2]+3*n*s[1]+n*n*g[0]+v[0])*zp+(n*s[2]+n*n*g[1]+v[1])*z+f1w)/Dmin
         zppp_weight=2*math.sqrt(h)*zpp2w
-        if active:zppp_weight+=f2[0]/(math.sqrt(H*A)*Dmin)
+        if active:zppp_weight+=xi*f2[0]/(math.sqrt(H*A)*Dmin)
         # Zero jet of fwide vanishes at the center of both turning circles.
-        zpp0=t0*z+t1*zp+(eta*fe+ka*fk)/Dmin
+        zpp0=t0*z+t1*zp+(eta*fe+ka*fk+base0)/Dmin
         b0face=weight(aroot,0)*z+bw(aroot,0)*zp
         b1face=weight(aroot,1)*z+weight(aroot,0)*zp+bw(aroot,1)*zp+bw(aroot,0)*zpp0
         int2=2*math.sqrt(h)*(weight(a,2)*z+2*weight(a,1)*zp+weight(a,0)*zpp+bw(a,2)*zp+2*bw(a,1)*zpp)+bw(a,0)*zppp_weight
         int1=2*math.sqrt(h)*a[5,1]*zpp+a[5,0]*zppp_weight
         ans=(2*b0face/(3*l**1.5)+2*(b1face+aroot[5,0]*zpp0)/math.sqrt(l)+4*int2/3+2*int1)/(3*math.pi)
-        out.append({'m':m,'fieldH1':E0,'dMin':Dmin,'vTauNorm':zp,'vTauTauNorm':zpp,'weightedThird':zppp_weight,'meanUpper':float(ans*scale+1e-6)})
+        out.append({'m':m,'fieldH1':E0,'dMin':Dmin,'baselineForcing':base0,'baselineForcingDerivative':base1,'vTauNorm':zp,'vTauTauNorm':zpp,'weightedThird':zppp_weight,'meanUpper':float(ans*scale+1e-6)})
     return out
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('physical',type=Path);p.add_argument('optical',type=Path);p.add_argument('harmonic',type=Path);p.add_argument('--angles',default=512,type=int);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('physical',type=Path);p.add_argument('optical',type=Path);p.add_argument('harmonic',type=Path);p.add_argument('--angles',default=512,type=int);p.add_argument('--particular',action='store_true');a=p.parse_args()
     if digest(a.optical/'roots.json')!='09e60b969e3f7256ca72ca705ec467454b2f1e505b09bf0ab162a7c58700f418':raise ValueError('root data')
     rows=json.loads((a.optical/'roots.json').read_text());eta=json.loads((a.optical/'eta-root-jets.json').read_text())
     z=Scalar(a.physical/'meta.json',a.physical/'jets.bin');af=AngleField(z,a.angles,arcs=True)
     kwd=kw_derivative(json.loads(a.harmonic.read_text()))
-    print(json.dumps({'angles':a.angles,'kwDerivative':kwd,'caps':[half(af,i,r,eta[i],1.99e-5,kwd) for i,r in enumerate(rows)]},indent=2))
+    print(json.dumps({'angles':a.angles,'kwDerivative':kwd,'caps':[half(af,i,r,eta[i],1.99e-5,kwd,a.particular) for i,r in enumerate(rows)]},indent=2))
 if __name__=='__main__':main()

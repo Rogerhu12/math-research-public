@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206，台北时间 2026-12-06。首次核对公共版�
 
 ## 已锁定的三重候选与四个剩余命题
 
+R536 分别构造了两个非线性试场，真实旋数均为 $\alpha_{1693}$，低角 $m=3,7$ 的全径弱残差分别小于 $3.359\,10^{-12},3.239\,10^{-12}$。R537 在原 R517 锁点则证出同一低系统对旋数和完整次主均值 $b$ 的两行均可逆，并已包含真实双帽和所有径向自由度。两项描述的对象不同。全角非线性零点、全物理闭合与同时保持几何和双握的有效解半径仍待支付。[R536](results/R536-two-nonlinear-physically-locked-trials-with-complete-projected-weak-error-bounds.md) · [R537](results/R537-two-complete-radial-systems-with-both-physical-phase-rows-at-explicit-widths.md)
+
 同一物理标量的 SHA256 以 `27cddce` 开头。R513 同时锁定实际无理返回和两个真实弱投影，R516 在同一常数 $|c_*|<8.959390\cdot10^{-11}$ 上构造两端解析角标签。R517 冻结辅助列，在保持两个投影和值的这个点，使完整环体的真实场导数等于已研究的自伴算子。R518 已把整个实际负带连同全部角侧频和经过任意低频的反复作用，化为有符号半转对角加紧算子。此处紧性是在恰好对应一阶损失的两侧半阶权中证明的。[R513](results/R513-the-physical-irrational-rotation-and-two-complete-weak-projections-at-one-parameter.md) · [R516](results/R516-two-analytic-angular-labels-and-the-differential-at-the-actual-physical-lock.md) · [R517](results/R517-one-frozen-auxiliary-profile-gives-the-exact-annular-operator-at-the-physical-phase-root.md) · [R518](results/R518-the-complete-negative-band-return-at-angular-order-minus-one.md)
 
 1. **将两只真平握极帽的共同径向端口换成负带的 Frobenius 端口。** R519 已将原切口的真实非自伴法向差经过完整正帽传至转圈。R521 对两块真正平开握的整个弱 Dirichlet-to-Neumann 算子给出收敛，R520 在同一 $(c_*,\nu_*)$、同一真实角标签中保留下全部中间低频后，两只平握帽在 $J=262144$ 的半权误差分别小于 $.105290$、$.077448$。该价以共同径向算子 $D_0$ 及 $C_1+K_\Delta$ 作参考。其与负带 Frobenius 阻抗的全频、同规范差仍须控制。R523 的显式双转点波核给出全角阶比较工具。[R519](results/R519-the-raw-polar-interface-as-a-relative-perturbation-of-the-complete-positive-cap.md) · [R520](results/R520-complete-raw-and-gripped-cap-reflections-at-the-physical-lock.md) · [R521](results/R521-the-full-weak-outer-response-of-two-threefold-caps-with-genuine-open-grips.md)

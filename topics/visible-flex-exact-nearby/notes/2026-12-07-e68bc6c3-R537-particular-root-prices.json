@@ -1,0 +1,32 @@
+{
+  "basis": [
+    3,
+    7
+  ],
+  "angularCells": 512,
+  "tauPiecesPerRoot": 16,
+  "length": 0.0000199,
+  "kwDerivativeUpper": 2.237628,
+  "south": {
+    "signedDensityAbsoluteUpper": 1.4e-8,
+    "signedDensityDerivativeUpper": 2.991595,
+    "fieldFinitePartUpper": [
+      0.040605,
+      0.067525
+    ]
+  },
+  "north": {
+    "signedDensityAbsoluteUpper": 1.4e-8,
+    "signedDensityDerivativeUpper": 0.298418,
+    "fieldFinitePartUpper": [
+      0.040308,
+      0.085233
+    ]
+  },
+  "pairedFinitePartUpper": [
+    0.080912,
+    0.152759
+  ],
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8"
+}
