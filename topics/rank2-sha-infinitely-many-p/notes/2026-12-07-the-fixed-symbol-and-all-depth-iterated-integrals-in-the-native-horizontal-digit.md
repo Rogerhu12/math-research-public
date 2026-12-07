@@ -91,3 +91,40 @@ $$
              \sigma{\cal Z}_j=[\vartheta(\sigma)^{-j}]^*{\cal Z}_j .
 $$
 It follows that $(i_j^{-1})^*{\cal Z}_j$ is invariant over $K$. Restriction and transfer in any finite Galois mark field show that it is the pullback of a rational-coefficient class on $E_{37^j}/K$. Denote that class by $Z_j$. Its transfer from $K$ to $\mathbf Q$ is nonzero: after restriction the transfer is $Z_j+cZ_j$, where geometric conjugation $c$ acts with the tensor coefficient field held fixed. The two summands have different $[\omega]^*$ eigenvalues, $\omega^{-1}$ and $\omega$, since $c[\omega]c^{-1}=[\bar\omega]$ and $i_j$ respects CM. The first is nonzero by (3) and its complex regulator calculation. Taking the $\omega^{-1}$ projection of the restriction of this rational-curve class returns precisely $Z_j$. This establishes the ownership of the fixed symbol in (1) on each actual rank-two rational curve.
+
+## The actual five-smoothing and a classical dilogarithm reduction
+
+Write $F_n(P)=F([n]P)$ and $J_{1,n}=\int_O^P F_n\,d\log s$ for positive $n$ prime to $6f$. The divisor $D_n=[n]^*D_e$ is supported on the complete inverse image. Construct $Z_n$ as in (2) on its support. At each point $A$ with coefficient $v_A$, use a function with divisor $d_n[A]-d_n[O]$, leading coefficient one, and second entry $x/x(A)$. Take $d_n$ divisible by every order involved and sum with coefficients $v_A/d_n$. The same odd and $\mu_3$ symmetries kill the tame symbols at $O,\pm R$. The first logarithm normalized at $O$ is $F_n$ by its divisor and constant. Its second primitive is $-2J_{1,n}$.
+
+In rational $K_2$ of the elliptic curve,
+$$
+                               Z_n=\frac1n\mathcal Z_j.                \tag{4}
+$$
+The translation identity at $\pm R$ still holds for $D_n$, since $nR=\pm R$, giving $\beta(Z_n)=-3D_n$. Directly from its definition on pairs of divisors, $\beta([n]^*\mathcal Z_j)=n^2[n]^*\beta(\mathcal Z_j)$. Each difference in a full fibre occurs for exactly $n^2$ pairs. The class $\mathcal Z_j$ is odd under $[-1]$. The odd Chow projector of an elliptic curve is its $h^1$ projector, on which $[n]^*$ acts by $n$, so $[n]^*\mathcal Z_j=n\mathcal Z_j$. Applying the divisor map to this equality gives $\beta(n^2 Z_n)=\beta(n\mathcal Z_j)$ in the elliptic Bloch group. The map on rational $K_2$ over a number field is injective by Goncharov–Levin, in the divisor formulation of [Theorem 8.5 in the appendix by Brunault to Asakura and Chida](https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/91491/1/Perrin-Riou-conj-v1.pdf). Extending coefficients gives (4).
+
+For $n=5$, a theta unit with divisor $25[O]-\sum_{U\in E[5]}[U]$ yields the original five-smoothed first logarithm
+$$
+ \sum_T e_T\log\frac{\theta_5(P+T)}{\theta_5(T)}=25F(P)+F(5P).
+$$
+The second divisor is the inverse image of the native row multiplied by $e(5)^{-1}=-1$, and both sides have zero constant. Thus its class paired with the same $x$ and the preceding tame normalizations is $(25+1/5)\mathcal Z_j$. The factor on the coefficient of degree $p$ of the normalized first logarithm is $25+5^p$.
+
+Write $K_n=\operatorname{res}_O s^{-p}dF_n$. Apply (1) separately to $F_5$ and to $F$:
+$$
+ \begin{split}
+ (5^p-1/5)B\equiv{}&K_5-K/5+
+ p[z^{p-1}](F_5-F/5)L'\\
+ &+p^2[z^{p-1}](J_{1,5}-J_1/5)L'\pmod {p^3}.                     \tag{5}
+ \end{split}
+$$
+The scalar is a unit for every $p>5$ since it reduces to $24/5$. By (4) the signed sum of the two explicit unramified Milnor symbols in its last coefficient is zero in the function field. In the exterior presentation of Milnor $K_2$ with rational coefficients their wedge is therefore a finite sum of Steinberg wedges $r\wedge(1-r)$ of fixed rational functions over a fixed number field. For compatible branches on a common disk the antisymmetric integral for such a wedge is
+$$
+  \int\bigl(\log r\,d\log(1-r)-\log(1-r)\,d\log r\bigr)
+       =2\operatorname{Li}_2(r)+\log r\log(1-r)+\text{constant}.
+$$
+The symmetric integrals are products of logarithms. Multiplicative constants in second entries contribute only such products when the integrals are antisymmetrized. Linearity expresses $J_{1,5}-J_1/5$ in fixed classical dilogarithms of algebraic functions on $E_0$ and products of logarithms, with the total germ normalized at $O$. One may first integrate off all zero and pole sections and then continue the combined expression to the original disk. This proves existence of a finite list independent of $p$ without providing a list of its arguments. The coefficient in (5) is evaluated at degree $p-1$ and the higher column in the fourth tame-place digit is still present.
+
+The weight-one local analytic comparison also has an exact trace. For $n$ prime to $6f$,
+$$
+                 \sum_{U\in E[n]}J_{1,n}(P+U)=J_1(nP).
+$$
+Indeed $\prod_{U\in E[n]} x(P+U)$ is a constant times $x(nP)$ by the divisors and $nR=\pm R$. On differentiating, $F(n(P+U))=F(nP)$ is independent of $U$. These identities give equality of differentials; the integration constant vanishes since the sum over $U$ has the nontrivial $\mu_3$ character of $J_{1,n}$. The equality can be read as an identity of compatible Coleman functions or of their germs at $O$ after fixing that constant by the indicated symmetry.
