@@ -103,3 +103,30 @@ python computations/larger_clock_frozen_coarse.py work/prior/block-second.npz --
 python computations/clock_full_gram_bound.py work/coarse.npz work/prior/parent/canonical.npz --radial 16384 --epsilon .000001
 ~~~
 The complete workflow also returns the full spectrum, all identities and actual rule-read commit. No gain is claimed before its actual return, and the small body's macro material limitation is unchanged.
+
+## Actual complete eight-direction coarse return, 2026-12-07
+
+Public [47815944627](https://github.com/Rogerhu12/math-research-public/actions/runs/47815944627)/job146618022289 completed all three passes, original full-pair exchanges, residual spectrum and16384-cell continuous check. CI actual pull/read17caaadddc2fde47b8b398f7cbae2383a6cde12b compared all three READMEs with no difference. Complete source e328f438 was authenticated and the input was the entire cecc52eb state with the entire3980db34 metric, not a mean/pullback replacement.
+
+There were3326400 actual metric rows and8 actual physical columns; the central-difference relative check was1.6418814234484314e−9. All three scaled linear systems had rank8; the first normalized singular values were [1.375047842440947,1.357376796441791,1.0929349226044087,1.005597981769426,0.9495552365578155,0.7545912137406017,0.5876494725594514,0.49461365505269916]. Every trial preserved the original strict geometry maximum−2.0000420202781477e−5.
+
+| Pass | Accepted | Physical coefficient step norm | Starting full cost | Final sampled relative Gram |
+|---|---|---:|---:|---:|
+| 0 | true | 6.634816692513344e-14 | 4.821167440927395e-16 | 2.2803772154644096e-10 |
+| 1 | true | 1.5279004871350114e-15 | 4.821157637451738e-16 | 2.2803772153324926e-10 |
+| 2 | false | 1.4880923915645928e-15 | 4.821157581718373e-16 | 2.2803772153324926e-10 |
+
+Pass0 accepted alpha1; pass1 accepted only alpha1/256; pass2 accepted none of12 trials. The full cost changed from4.821167440927395e−16 to4.821157581718373e−16. These are extremely small corrections, not substantive further convergence. Final state SHA2563e316b5c6c73bb7f13870eb03dbdc8d195bba8ca24fc96bc2600388a27c21f7b retained every signed frequency and all three metric arrays byte for byte: SHA2563980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474. Final Fourier coefficient diagnostics still have angular2 L1=8.850886304080008e−10 and temporal0 L1=1.1271925644415992e−9. The original full geometry screen exchanged294052 pairs and had sampled normal-chord radius.27880454852027126, but that sample is not a fresh continuous reach proof.
+
+The independent exact16384-cell metric certificate returned the same whole-domain bound:
+~~~text
+all s, angle and time relative Gram < 275/1000000000000
+determinant margin =
+1162587464309525957278972952210522655535848306317615257189075569698 /
+26959946667150639794667015087019630673637144422540572481103610249216000000000000
+lowest cell10710 of16384
+~~~
+Thus the entire-g bound remains2.75e−10; original tolerance near1e−11 is not reached. This numerical result tests only the specified eight directions and proves no general infeasibility. The same family remains far below the macro material threshold; do not transfer its certificates to a different body.
+
+Artifact16061177436, larger-whole-frozen-coarse, has46 files and1388143ZIPB, SHA256f9712aa3caa99014185b92d61392ab29fd8d32e2eac0e31ccd2f40bcb72b011a. Root read the complete scientific JSON and exact certificate stdout plus artifact metadata; no new ZIP download is claimed. The full source, literal arguments, input artifact and original continuous-checker identity above remain sufficient to reproduce this return. Repeat of these eight already-tested directions is not the next correction.
+
