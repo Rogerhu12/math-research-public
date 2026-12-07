@@ -1,0 +1,78 @@
+name: New negative-Newton scalar and paired physical phase design
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-flex-exact-r556-negative-newton-design.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  new-design:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-select-directions.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-final-radius-cap-source-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-continuous-green-and-signed-forcing-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R556-negative-newton-shooting-design.*
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Form and observe only the new signed trial
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          pull_rules() {
+            local old
+            old=$(git rev-parse HEAD)
+            git -c credential.helper= -c credential.helper='!gh auth git-credential' pull --rebase --no-stat origin main
+            date -u +%Y-%m-%dT%H:%M:%S.%NZ
+            git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            git diff --exit-code "$old" HEAD -- README.md topics/visible-flex-exact-nearby/README.md
+            test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          pull_rules
+          taskout="$RUNNER_TEMP/e68-negative-newton-design"
+          mkdir -p "$taskout"
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$taskout"
+          test "$(sha256sum "$taskout/physical-input.v8" | cut -d' ' -f1)" = 089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb
+          python -m pip install --quiet --only-binary=:all: 'numpy==2.2.6' 'scipy==1.15.3'
+          notes=topics/visible-flex-exact-nearby/notes
+          source="$notes/2026-12-07-e68bc6c3-R556-negative-newton-shooting-design"
+          python -m py_compile "$source.py"
+          node --check "$source.mjs"
+          calculate() {
+            node --max-old-space-size=4800 "$source.mjs" sample "$taskout/physical-input.v8" "$taskout"
+            python "$source.py" "$taskout"
+            node --max-old-space-size=4800 "$source.mjs" rays "$taskout/physical-input.v8" "$taskout"
+          }
+          calculate &
+          calculation=$!
+          (while sleep 2400; do if ! pull_rules; then kill "$calculation" 2>/dev/null || true; exit 1; fi; done) &
+          watcher=$!
+          status=0
+          wait "$calculation" || status=$?
+          kill "$watcher" 2>/dev/null || true
+          pull_rules
+          exit "$status"
