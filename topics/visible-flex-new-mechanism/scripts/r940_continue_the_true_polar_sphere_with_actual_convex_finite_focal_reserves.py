@@ -372,9 +372,13 @@ def save(path,data):
 def run(cfg,root,out):
     global RUN_OUT
     RUN_OUT=out;out.mkdir(parents=True,exist_ok=True)
-    algebra=audit_finite_focal_algebra()
-    old_save(out/"new-finite-focal-independent-algebra-audit.json",algebra)
-    old_emit("ACTUAL_FINITE_FOCAL_ALGEBRA_AUDIT",algebra)
+    algebra=json.loads((root/cfg["retained_focal_algebra_audit_path"]).read_text())
+    if algebra.get("passed") is not True or algebra.get("kernel_source_blob")!=cfg["finite_focal_kernel_source_blob"]:
+        raise ArithmeticError("The original independent finite focal audit did not restore")
+    old_save(out/"retained-finite-focal-independent-algebra-audit.json",algebra)
+    old_emit("ACTUAL_RETAINED_FINITE_FOCAL_ALGEBRA_AUDIT",dict(
+        original_native_run=cfg["retained_focal_algebra_native_run"],
+        previous_algebra_audit_repeated=False,kernel_source_blob=cfg["finite_focal_kernel_source_blob"]))
     prior_path=root/cfg["retained_polar_kernel_audit_path"]
     prior=json.loads(prior_path.read_text())
     if not isinstance(prior,dict) or not prior:
