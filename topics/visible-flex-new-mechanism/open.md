@@ -26,17 +26,13 @@
 
 已将真实世界空间的紧支二次分片统一接到两张硬图。新核从同一物形计算整张 $C^2$ 球面映射的一、二导，极点沿用正则材料坐标；纬向对数密度的样条在两个接口固定到二阶。运行只复用已存的调和节点，独立检查真实导数的定向、全部三角形与整软区 Gram。目前尚待该次完整输出，求解中的自由度仍是软区物形及一个共同材料度量。 [复现源码](scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py)
 
-## C exact：真正大幅可见闭胶囊，释放初态与全材料层
+## C exact：双肘球的全像障碍、非凸脊环面的完整初态与公共度量延拓
 
-旧34355解析厚球及30次纯材映射已完成，严格全材标两点追逐界排除了离刚体Lip≤.015的旧小形分支：弦收缩≤2.588861<.6D0。它不排多标或真实大改形；旧全物6步/材16步不续。
+[双肘球](results/R940-a-closed-two-elbow-opening-sphere-has-uniform-reach-and-simultaneous-large-image-and-material-motion-with-an-explicit-common-tensor-below-twenty-two-percent.md)的后继[内向双肘](results/R940-an-initially-open-inward-facing-two-elbow-sphere-has-global-reach-two-terminal-motion-witnesses-and-a-single-tensor-with-uniform-error-below-one-tenth.md)有全时 reach>.993639、初径<9.902329，同一末态的材料幅>3.004266、像幅>.266742；一个显式张量在全域全时的误差<.099234。对这两个**固定端像**，[内蕴小球面积与双肘距离证书](results/R940-intrinsic-small-ball-area-and-two-elbow-separation-rule-out-every-two-ppm-registration-of-the-two-fixed-inward-forearm-images.md)已严格排除任意材料重标达到2 ppm。真环境双射改变两个物像后，独立17时峰降至.097814；该新输入的连续 reach 仍欠。
 
-[新的完整光顺胶囊](results/R940-a-smooth-closed-bending-capsule-preserves-area-and-its-complete-intrinsic-pole-distance-and-exceeds-both-visible-motion-thresholds-with-global-reach.md)有固定面积和真正两极内距、全时reach≥.98、初D≤9.600765、同末δmat>3.3117954与δE>1.0072309。两端柱帽接及极点是实际C²。原圆管窄族g误3.477570，负K总量2K改变，故该原族本身非等距；自由全XYZ是不同问题。
+[三个非圆真袖](results/R940-three-noncircular-support-collars-preserve-two-total-curvature-and-area-constraints-while-changing-the-material-length-of-the-central-passage.md)在17时保持总面积与总负曲率至求积精度，但转移幅度的共同度量峰.520248，单袖转动为.255728。[凸圈平行平面重建定理](results/R940-a-common-metric-reconstructs-the-heights-and-registered-pose-of-every-strictly-convex-material-hoop-in-parallel-planes.md)还允许轴高自由，固定度量和首个注册圆即定整带。[倾斜圈实物](results/R940-exact-material-latitude-lengths-on-moving-tilted-ovals-leave-longitudinal-strain-and-a-real-two-ball-intrusion-on-the-whole-elbow-sphere.md)已将每条纬线弧长误降至1.78e−15；完整误差.444294、主曲率达到1.515294，停止同一组控制。
 
-[实际全物与等面积材层](results/R940-the-complete-capsule-has-a-common-material-area-form-in-both-pole-charts-and-free-physical-fitting-reveals-an-intermediate-thickness-failure.md)已分别执行：自由t0的24真物理步得到held logRMS.302573/g3.39628/宏3.35726，独立49时几何仍违8.56e−4；art16072010546。原严格种子的全两极等面积坐标精确面积误2.14e−14，但g3.190982；art16071626364。等面积或共形都不等于共同g。
-
-[改变整物后的双宏严证](results/R940-the-entire-physically-fitted-capsule-and-all-uniform-coefficient-reductions-have-both-motion-witnesses-on-the-same-terminal-image.md)已经支付：将24步系数乘.8，在49时半径.96408的有限几何全过，真初D0<9.632128；完整初末像及两极的Arb证给同末δE>1.03625、材料门余>.43256。连续reach仍欠。
-
-两层完整Loewner材校正只略降峰，随后47849220251采用真正整经线反解并保极开领Id，使49时g峰3.667→2.814922。在这实际父层上自由五组初/后物形及三个真材参数，47850193402又有10个新联合步，33时held峰2.634→2.083807；独立65时几何违.0027832，不能称新物厚。当前从保存的真实变形和接触足分类，逐时间样条段找实际1D最危险时刻，并重修全域，不简单重复加倍网格。原.8严宏不自动搬给这个新物。
+当前[非凸脊闭环面与九相真空间曲圈](results/R940-a-complete-thick-torus-on-a-nonconvex-spine-has-exact-meridian-distances-and-a-periodic-binormal-continuation-of-nine-moving-marked-ovals.md)首次直接构成整闭初态。初径<9.903370，reach≥.994；同一经线上任两点的**整个环面内距**恰等于较短经线弧长。若指定末经线能接成整面，两标给材料幅>3.02887489，余>.05786414。整全角弧长和公共速度给定的binormal方程自动保留这两项真实Gram及正交性。47872734681/J146816252890，art16083118682，初物与9相位置/空间两喷流已存；8个正相在首宽.03的独立位置角导共同度量峰≤7.23e−7。更宽的单向推进在.033375–.05625触数值守门，二阶径向迹跨网误仍到.03987。当前改作**全经度与脊向周期的二维边值问题**。剩余是同一族的周期回收、完整固定g的空间时间精化、全时reach以及同末真实像变。初物证与单个经线窗不支付这些门。
 
 ## D cap：完整Gauss生成函数的非线性闭合与大幅形状
 
