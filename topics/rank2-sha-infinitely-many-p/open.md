@@ -115,8 +115,17 @@ Norm-one Galois旋转完整移槽并重排γ给 **B_m,k([λ]R)=λ B_m,k(R)**。D
 
 剩余充分命题现可准确写为：**无穷不同study p，在m≥3,k=3时，上述完整B_m,k(R)不为零。** 由R1252/58即s≤3、整个usual Sha主部为零。rankzero first test、正密度Frob类、global两unit表达、所有p端等变，均未单独证明这个primitive命题。
 
-接续输入：lit在E37³原rank2源上使用E1的fixed quadratic first test，把原两槽共同corestriction落实至阿贝尔域；必须证明实际cup comparison，不能仅匹配Artin角色，也不能分别Norm两槽后再cup。该新稿尚未正式登记。
+接续输入：lit在E37³原rank2源上使用E1的fixed quadratic first test，把原两槽共同corestriction落实至阿贝尔域；必须证明实际cup comparison，不能仅匹配Artin角色，也不能分别Norm两槽后再cup。该路线现已正式登记为R1270，具体原primitive命题仍开。
 
+
+
+### R1270：E37³ 的实际阿贝尔下降与精确 Weil 形式因子
+
+完整证明见 [R1270](results/R1270-an-abelian-quadratic-descent-the-complete-e37-pencil-and-the-exact-weil-fibre.md)。原u不变，第一槽来自K√37上固定E1六阶函数V或r_-1，Cor{v_m,u}两p端反号、非p端零；进一步实际下降到Q(√37,μN)或Q(√−111,μN)，选择由(37/p)决定。指定原p端非零 iff 这个全局K₂/pᵏ类非零。k≤3的无穷非零是足够门，尚未证明。
+
+全order74数组严格等于固定r_a pencil全和，并保原(25+ω5)/3、1/7776及physical Frobenius；joint quadratic transfer允许P1、P2两个不同点，不能分别norm两腿或只保对角。
+
+原Weil函数C_N=ω²Ψ_(N−barω)/Ψ_(N−ω)在O的约化阶恰d_m=(p+1)p^(m−1)；唯一形式Weierstrass因子精确识别原norm-one fibre。其他局部因子仍贡献tame标记处的全值。待证是实际p³精度的圆单位/原杯积比较或无穷primitive，不是识别一个形式因子。
 
 ## D. 其它原输入继续开启
 

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1270（阿贝尔二次下降、全 E37³ pencil 与精确 Weil 形式因子）**：原第二槽完整保留的全局 K₂/pᵏ 类实际降至 Q(√37,μN) 或 Q(√−111,μN)，指定p端非零 iff 全局非零；全order74数组及两不等输入的共同quadratic transfer写成显式pencil。任固定j0模型的原Weil函数在O的约化阶恰(p+1)p^(m−1)，唯一形式因子即原norm-one fibre；互补因子不删。无穷p非零仍开。[完整证明](results/R1270-an-abelian-quadratic-descent-the-complete-e37-pencil-and-the-exact-weil-fibre.md)。
+
 - **R1269（高阶原native整行与全local Cartier–Hecke）**：增强帧R任意阶整、SS受限幂给v(R^(h(p+1))M)≥s。原horizontal period支持及n!分母付两条divided rows；全local Norm[-p]唯一性、Γ0完整计数、relative Cartier及RR连续严格得m_p≡0在整个conjugate模，因此v(m_p)≥s、v(R^pM)≥s+1。完整三角归纳给v m_(j(p+1))≥s−j、v m_(j(p+1)−1)≥s−j+1；正m_(p+1)非p³/负m_p非p⁵足够wholeSha0，尚未证无穷成功p。[完整证明](results/R1269-integral-high-gauss-manin-rows-full-local-cartier-hecke-and-native-normal-coefficients.md)。
 
 - **R1268（E24全配对、固定三阶flex及单一global K₂ class）**：完整half-orbit/Jacobi只回原unit；全cyclotomic norm fibres、mixed固定units及单Q division ratio均付。固定六阶T再取R=4T，D0=K(⁶√(2/3))的六个共轭恰μ6旋转；proper K3把整个原配对写成两global units，所有非p端零、六个p端unit等变，故指定p端非零 iff 一个明确global K₂/p³ class非零。第一槽精确送rankzero E_-432的有理flex(12,36)，第二槽仍原U。无穷p primitive未证。[完整证明](results/R1268-complete-e24-pairings-a-fixed-cubic-flex-and-one-global-k2-class.md)。
