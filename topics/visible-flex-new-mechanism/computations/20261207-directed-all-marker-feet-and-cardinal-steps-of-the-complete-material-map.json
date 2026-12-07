@@ -1,0 +1,19 @@
+{
+  "source_script": "scripts/r940_certify_all_true_marker_feet_and_gaussian_cardinal_steps_of_the_complete_geometry_preserving_material_map.py",
+  "source_git_blob": "afcae5ed161fb5679ba56a49700037e6e046e413",
+  "dependency_blobs": {
+    "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225"
+  },
+  "restore": [
+    {
+      "artifact_id": 16042329837,
+      "bytes": 9370248,
+      "sha256": "613fb53a3241eb03b2479a8395585053c288346a39c00957d3d09bd1cec34d4b"
+    }
+  ],
+  "material_map_member": "complete-geometry-preserving-material-map.npz",
+  "exact_epsilon": "1/100000",
+  "exact_gaussian_sigma": "13/20",
+  "reference_reach_lower": "45728/100000",
+  "scope": "Directed arithmetic certification of 520 true marker feet and all 64 exact Gaussian cardinal matrices in the already computed whole-sphere material isotopy. Full 34000-site entropy probabilities, no omitted sites. This does not recompute the full material map or solve the common metric. It certifies a fixed-image seed, whose delta_E is zero."
+}
