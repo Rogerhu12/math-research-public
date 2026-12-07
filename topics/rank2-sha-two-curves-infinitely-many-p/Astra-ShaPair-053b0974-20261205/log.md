@@ -526,3 +526,8 @@ root/global全文核，两原CM charge同乘barπ⁻¹；固定Gaussian log只�
 
 以relative Barsotti–Weil、rigidity和原Néron log等距精确识别R112 J的全部O/p^h Frobenius lift及其唯一性；root/global全文核，保R116原central-response比较为未证。
 私库本轮native150秒及90秒超时后再次触发既有只读source-sync；最新真实成功读点仍保持10:37:36，API不计pull。继续实际同步与两原global值。
+
+## 2026-12-07 11:33 UTC — R191同一全局整格的精确原双标记指数
+
+root/global全文审18100B canonical0d34a559，Katz完整q整→权作用、原unit/nonunit p次幂壳、相对gcd方向、双ratio粘合均核；任target无需χ73或full-old，指数恰min(k_p,vB137,vB219)，不重复算双bad收益。
+最新runner47808601664于11:18:43/11:21:06两库actual pull成功，三pins不变；native检出消失、终端断联及11:18限流均以已授权API/runner和退避继续。几何note评论已补7480629663，仍未证明gcd商素因子无限。

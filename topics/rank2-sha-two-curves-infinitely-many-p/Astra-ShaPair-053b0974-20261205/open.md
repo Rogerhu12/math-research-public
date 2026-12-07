@@ -59,3 +59,7 @@ R189已对原E137/E219固定非挠MW点给正密split ray上的双place log深�
 新审计已把两原曲线嵌入同一四constituents并付2处共同非零局部测试，但generic compact类在另一E1方向；在(W₂)处MC长度正是e137+e219，容许两者各4。欲使用三重积须给真实两marked toric periods的同一全局等式及其中心阶数；同表示、局部非零或非零高权校准不足以替代这一步。
 
 固定R112广义Jacobian的Frobenius lift深度现精确为v_p log_E(T)，可用R189界定；要从这个真实几何目标得到原结论，仍须证明原两marked首导同时零迫使提升超过此深，或R116的非零central response。现有原theta/one-motive对照尚不含这个命题。
+
+## 9. R191精确全局相对gcd之后
+
+同一矩阵的pure物理与pure比较饱和现已精确除掉，并用双测试cover及C≡1排所有非目标素数。原两个residue约束的index是∏p^{min(k_p,vB137,vB219)}，无约束版是∏p^{k_p}；这里target p>3√s+7、p≡1mod4、(p/137)=1，无χ73/full-old条件。故此前仅有O((aX)²)某minor范数不能当该净index的新上界；新的净上界来自Katz权作用。全bad占满预算而不矛盾，下一输入必须证明两理想商有任有限S外的素因子，或给等价原period非消失。全部Fourier行gcd无已付统一有限cutoff。

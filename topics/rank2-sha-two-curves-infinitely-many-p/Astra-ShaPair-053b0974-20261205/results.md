@@ -61,3 +61,7 @@
 ### 几何比较记录：固定广义Jacobian的Frobenius提升深度
 
 [证明及范围](notes/the-lifting-depth-of-frobenius-on-the-original-generalized-jacobian.md)。R112固定J在O/p^h上的特殊纤维Frobenius提升唯一且恰存在于h≤v_p log_E(T)；扩张类2T的精确阻碍是[2barπ(1−π)]T。R189因此界定真实几何目标的深度。原两个marked首导同零尚未被证明迫使这个Frobenius再提升一层，未据此声称完成R116比较。
+
+### R191：两原marked residue在同一整Fourier矩阵上的精确相对gcd
+
+[完整证明](results/R191-the-exact-global-divided-congruence-ideal-for-the-two-original-marked-residues.md)。一个primitive源、每r一个二坐标列，固定ξ消测试共同零；共同非monic CRT mask在任意target p>3√s+7、p≡1mod4、(p/137)=1消SS至k_p=floor(4s/(p−1))位，所有其余p≤4s+1取1。全∞行最大子式ideal除同一pure physical/comparison饱和，恰为∏target∏𝔭|p 𝔭^{min(k_p,vM′137,vM′219)}，无需χ73(p)或full-old条件。Katz整权作用给一般净上界3slog s+O(s)，真实prime-power shell与truncated log付唯一cyclic方向，双ratio粘合及fixed J排所有非target。无residue版指数恰k_p，原双bad只是占满同一个cycle；未给统一有限行截止，尚须独立证明两ideal商的素因子并集无限。
