@@ -1,11 +1,13 @@
 # Two nonlinear physical candidates with their actual irrational rotation and a small two-ended weak residual
 
+The table includes the corrected weak-load sign for the fixed positive-quintic trials. The extra full body, cap and gauge cost is $4.503275\,10^{-11}$. [Source sign and corrected shooting coordinates](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+
 For each $m=3,7$ there is a genuine conformal metric $g_m$, a scalar on its full meridional annulus, and two nonlinear Dirichlet-filled caps with the following properties. The physical return has **exactly the R516 irrational rotation** $\alpha_{1693}$. The auxiliary multiplier is zero. The complete physical weak error on material cosines $0\le j\le m$ is bounded as follows.
 
 | Highest material $j$ | Absolute shell parameter | Complete projected weak error |
 |---:|---:|---:|
-| 3 | $4.346666\,10^{-7}$ | $3.358717\,10^{-12}$ |
-| 7 | $7.301401\,10^{-7}$ | $3.238740\,10^{-12}$ |
+| 3 | $4.346666\,10^{-7}$ | $4.839147\,10^{-11}$ |
+| 7 | $7.301401\,10^{-7}$ | $4.827149\,10^{-11}$ |
 
 The error includes arbitrary radial $H^1$ tests, the two true cap conormal mismatches and both material gauges. Its body is $w_m^2 F(v_m,g_m)/W(v_m,g_m)^{3/2}$, tested in $d\tau\,d\theta/(2\pi)$. Its boundary uses the fixed R512 positive bridge normalizations on the actual slope differences, with their original outward signs. The norm is the dual of the R512 material $H^1$ product with the two Euclidean gauge rows. The two candidates differ by their finite correction and the shell parameter. The reported weak residuals are upper bounds. Neither their vanishing, the unprojected Gauss equation, preservation of the older individually zero weak rows, a value of the subprincipal coefficient $b$, nor nonlinear matching on all angles has been deduced.
 

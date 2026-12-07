@@ -1,8 +1,10 @@
 # The prescribed irrational rotation at a nonlinear radial zero through frequency nine
 
+Here $z$ denotes displacement from the negative-quintic comparison field; the external auxiliary column is frozen at the historical positive-quintic input. The correction gives both coordinate radii and verifies the unchanged shooting and rotation estimates. [Source sign and corrected shooting coordinates](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+
 There exists $|x|<6\cdot10^{-6}$ for which the R549 nonlinear material equations in $E_3=\operatorname{span}\{1,\cos3\theta,\cos6\theta,\cos9\theta\}$, both projected genuine polar-cap slope primitives, both gauges and the exact physical rotation equation $\rho=\alpha_{1693}$ hold simultaneously. The second shell coefficient is zero. In the physical field and metric
 $$
- v=v_b+q_3+xd_1 A+z,\qquad w=w_b\exp(xd_1+g\,\delta\eta)
+ v=v_b-q_3+xd_1 A+z,\qquad w=w_b\exp(xd_1+g\,\delta\eta)
 $$
 the solution obeys $\|(z,16\delta\eta,\delta\kappa)\|<3.592606\cdot10^{-9}$, using $H^1(d\tau\,d\theta/(2\pi))$ on the whole material annulus. The metric and turning circles used for the rotation are those of this same solution. The four annular angular equations are exact on the continuous meridian. [R560](R560-an-all-frequency-signed-half-turn-gap-at-a-nonlinear-meridional-zero.md) gives the second phase and a uniform weighted principal gap at the narrowed solution below. [R559](R559-complete-positive-cap-coercivity-at-the-prescribed-nonlinear-rotation.md) controls both full raw cap graphs there. The auxiliary coefficient and the remaining angular matching equations are still open.
 

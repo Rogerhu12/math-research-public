@@ -1,12 +1,14 @@
 # A strictly ordered physical foot on the nonlinear four-mode solution graph
 
+Here $z$ denotes displacement from the negative-quintic comparison field; the external auxiliary column is frozen at the historical positive-quintic input. The correction gives both coordinate radii and verifies the unchanged shooting and rotation estimates. [Source sign and corrected shooting coordinates](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+
 On the whole closed R549 rectangle
 $$
  |x|\le6.317\cdot10^{-8},\qquad |y|\le4.803\cdot10^{-7},
 $$
 fix $y$ and vary $x$. There are odd, orientation-preserving charts on the two moving turning circles in which the **actual positive physical foot of the nonlinear solution** strictly increases at every angle. In physical radians, its infinitesimal displacement after removing the two chart velocities, multiplied by its true outgoing $Q_N$, exceeds $.0007062$ per unit $x$. The complete return is therefore strictly ordered in these charts. Its rotation number is continuous and nondecreasing, and two distinct parameter values cannot have the same irrational rotation number. Bracketing $\alpha_{1693}$ or excluding a rational plateau on the entire interval requires additional estimates.
 
-The solution field is $v=v_b+q_3+(xd_1+yd_2)A+z(x,y)$, with the solved physical amplitude $\eta_b+\delta\eta(x,y)$ and auxiliary $\delta\kappa(x,y)$. The radial variable is continuous, the field and tests have physical frequencies $0,3,6,9$, and both ends use their original genuine nonlinear caps and projected slope primitives. The graph includes the center and material amplitude gauges. [R549 equation and domain](R549-a-full-radial-nonlinear-zero-through-physical-frequency-nine.md) · [Current raw derivative and its inverse](../notes/2026-12-07-e68bc6c3-R549-regular-shooting-graph.md)
+The solution field is $v=v_b-q_3+(xd_1+yd_2)A+z(x,y)$, with the solved physical amplitude $\eta_b+\delta\eta(x,y)$ and auxiliary $\delta\kappa(x,y)$. The radial variable is continuous, the field and tests have physical frequencies $0,3,6,9$, and both ends use their original genuine nonlinear caps and projected slope primitives. The graph includes the center and material amplitude gauges. [R549 equation and domain](R549-a-full-radial-nonlinear-zero-through-physical-frequency-nine.md) · [Current raw derivative and its inverse](../notes/2026-12-07-e68bc6c3-R549-regular-shooting-graph.md)
 
 ## The signed response on the entire meridian
 

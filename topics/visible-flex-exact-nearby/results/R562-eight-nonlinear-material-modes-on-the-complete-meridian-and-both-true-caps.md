@@ -1,8 +1,10 @@
 # Eight nonlinear material modes on the complete meridian and both true caps
 
+Here $z$ denotes displacement from the negative-quintic comparison field; the external auxiliary column is frozen at the historical positive-quintic input. The correction gives both coordinate radii and verifies the unchanged shooting and rotation estimates. [Source sign and corrected shooting coordinates](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+
 For every $|x|\le6\cdot10^{-6}$ there is a real solution of the meridional boundary-value problem with material tests and field increments in
 $$ E_7=\operatorname{span}\{\cos(3j\theta):0\le j\le7\}. $$
-Its scalar is $v_b+q_7+x d_1 A_7+z$ and its metric radius is $w_b\exp(xd_1+g\delta\eta)$. The second moderate control is zero. Both complete R484 nonlinear Dirichlet fillings exist. Their outgoing primitives match eight angular moments at each cut, and both physical gauges hold. In the R512 $H^1(d\tau\,d\theta/(2\pi))$ product,
+Its scalar is $v_b-q_7+x d_1 A_7+z$ and its metric radius is $w_b\exp(xd_1+g\delta\eta)$. The second moderate control is zero. Both complete R484 nonlinear Dirichlet fillings exist. Their outgoing primitives match eight angular moments at each cut, and both physical gauges hold. In the R512 $H^1(d\tau\,d\theta/(2\pi))$ product,
 $$ \|(z,16\delta\eta,\delta\kappa)\|<6.47610\cdot10^{-9}. $$
 On $|x|\le3.25\cdot10^{-6}$ the bound improves to $5.48307\cdot10^{-9}$. The complete physical state and material clock are the R497 pair 27cddce…e203 / 86e3bde…b8b8. The functions $q_7,A_7$ are the order-seven particular quintic and angular control of R536. The fixed R540 profile $d_1$ has $h=1/64$, $a=1/16$, $e=1/32$, $\ell=7/32$, and the specified unit-mass smooth kernel. As in R539, the external auxiliary profile is frozen at the original physical center and the Gauss row is normalized at the present smooth input. Its starting auxiliary amplitude is zero. This eight-mode solution has its own rotation, auxiliary multiplier and higher angular residuals. The R556 rotation value belongs to the four-mode solution.
 

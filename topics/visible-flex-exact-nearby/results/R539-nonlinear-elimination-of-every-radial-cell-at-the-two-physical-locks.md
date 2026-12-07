@@ -1,5 +1,7 @@
 # Nonlinear Dirichlet elimination on every original radial cell at the two physical locks
 
+The fixed positive-quintic nodal trials have corrected locked windows $|x_3|<6.008215\,10^{-7}$ and $|x_7|<9.883278\,10^{-7}$ and interface bounds $5.065621\,10^{-11}$ and $5.098829\,10^{-11}$. The older signed interface values below use the earlier residual orientation. [Source sign and corrected shooting coordinates](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+
 Fix the two distinct actual irrational-rotation candidates of [R536](R536-two-nonlinear-physically-locked-trials-with-complete-projected-weak-error-bounds.md), one for $m=3$ and the other for $m=7$. Write $(v_x,g_x)$ for the chosen scalar and metric, $g_x=w^2(d\tau^2+d\theta^2)$. Use its actual shell parameter $x_m$, both original physical parameters, $\nu=\kappa=0$, and material test space $E_m=\operatorname{span}\{\cos(3j\theta):0\le j\le m\}$ with the normalized $L^2_\theta$ norm. Denote its orthogonal projector by $P_m$. On **each of the 19601 original material cells** $I$ there is a correction $y_I\in C^2(I;E_m)$, vanishing at both endpoints, such that pointwise on the closed cell
 $$
  P_m\left[\frac{F(v_x+y_I,g_x)}{W(v_x+y_I,g_x)^{3/2}}\right]=0 .

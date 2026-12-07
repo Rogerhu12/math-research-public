@@ -1,13 +1,15 @@
 # A zero of the full radial nonlinear system through physical frequency nine
 
+Here $z$ denotes displacement from the negative-quintic comparison field; the external auxiliary column is frozen at the historical positive-quintic input. The correction gives both coordinate radii and verifies the unchanged shooting and rotation estimates. [Source sign and corrected shooting coordinates](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+
 There is a real solution of the augmented nonlinear annular equations, with the complete normalized meridional interval between the original material cuts and angular test space
 $$E_3=\operatorname{span}\{1,\cos(3\theta),\cos(6\theta),\cos(9\theta)\}.$$
-The two boundary equations are the projections onto this space of the two actual slope primitives of the genuine R484 nonlinear caps. The new scalar satisfies the original physical center and material angular-amplitude constraints. Starting at the $m=3$ smooth R540 field $v_0=v_b+q_3+\Gamma a_3$, write the solution as $(v_0+z,\eta_0+\delta\eta,\delta\kappa)$, retaining its two chosen moderate shell coefficients in the physical metric. The auxiliary profile is completely frozen at this smooth base. Then
+The two boundary equations are the projections onto this space of the two actual slope primitives of the genuine R484 nonlinear caps. The new scalar satisfies the original physical center and material angular-amplitude constraints. Using the $m=3$ comparison field $v_0=v_b-q_3+\Gamma a_3$, write the solution as $(v_0+z,\eta_0+\delta\eta,\delta\kappa)$, retaining its two chosen moderate shell coefficients in the physical metric. The auxiliary profile is frozen at the historical positive-quintic smooth input. Then
 $$
  \|(z,16\delta\eta,\delta\kappa)\|_{H^1(d\tau\,d\theta/(2\pi))\oplus\mathbb R^2}
  <3.005667\,10^{-9}.
 $$
-All three scalar frame-Hessian increments, in the starting metric, are $<1.448\,10^{-5}$ on the entire annulus. In particular the solution has a genuine complete Dirichlet fill on both caps. The four projected primitive matches leave the outgoing higher angular harmonics untested. The starting point has the R540 values of the rotation and subprincipal phase. Both moderate controls stay fixed in this argument; the two phase equations at the new solution, vanishing of the auxiliary variable, and the equations in the remaining angles are open. The zero is unique inside the tube described below; the uniform derivative estimate and its control graph are proved in the supplement.
+All three scalar frame-Hessian increments, in the starting metric, are $<1.448\,10^{-5}$ on the entire annulus. In particular the solution has a genuine complete Dirichlet fill on both caps. The four projected primitive matches leave the outgoing higher angular harmonics untested. The original positive-quintic reference has the R540 values of the rotation and subprincipal phase. Both moderate controls stay fixed in this argument; the two phase equations at the new solution, vanishing of the auxiliary variable, and the equations in the remaining angles are open. The zero is unique inside the tube described below; the uniform derivative estimate and its control graph are proved in the supplement.
 
 [Starting point and two physical controls](../notes/2026-12-07-e68bc6c3-R540-first-order-physical-foot.md) · [Full raw slope primitive](../notes/2026-12-07-e68bc6c3-R539-primitive-node-jacobian.md) · [Complete cap chart](R484-a-full-scalar-dirichlet-chart-on-both-threefold-positive-polar-caps.md)
 

@@ -1,5 +1,7 @@
 # Eight material modes and the prescribed irrational rotation at a common physical field
 
+The small shooting displacement is measured from the negative-quintic comparison field. [Source sign and corrected shooting coordinates](2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+
 Let $L=1/2048$, $N=6.230920331077978$, $\epsilon=L/64$. On the material clock $\tau$ place three consecutive intervals of lengths $L,2L,L$ starting at $N-7L/8$. Convolve their signed indicator, with values $+1,-1,+1$, with the unit-mass rescaling to $[0,\epsilon]$ of $e^{4-1/[s(1-s)]}$ on $0<s<1$. Call the result $d''$ and take the compact second primitive $d$. The two zero moment conditions give compact support and
 $$
  \|d'\|_\infty\le L,\quad \|d\|_\infty\le L^2,\quad
@@ -8,7 +10,7 @@ $$
 $$
 These follow first for the unconvolved tent derivatives by integration, then by unit positive convolution. Use the exact binary64 coefficients of $A_7$ and its fixed projected flux from the R528 selected row. For real $\xi$ use the scalar and radial metric
 $$
- v=v_b+q_7+\xi d A_7+z,\qquad w=w_b\exp(\xi d+g\delta\eta),\qquad z\in E_7.
+ v=v_b-q_7+\xi d A_7+z,\qquad w=w_b\exp(\xi d+g\delta\eta),\qquad z\in E_7.
 $$
 Here $E_7=\operatorname{span}\{\cos(3j\theta):0\le j\le7\}$, with completely free meridional coefficients. The northern turning circle moves across the constant part of $d''$. Both original Dirichlet caps, the two material gauges and the frozen auxiliary profile are retained. The shell and all its derivatives vanish at the exterior cuts.
 

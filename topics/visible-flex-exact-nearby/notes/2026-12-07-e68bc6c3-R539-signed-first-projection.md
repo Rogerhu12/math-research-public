@@ -1,5 +1,7 @@
 # A signed first singular projection of the actual quintic residual
 
+The complete signed linear estimate in this note applies at the negative-quintic shooting center. The positive-quintic fixed trial requires the extra source in the correction. [Source sign and corrected shooting coordinates](2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+
 At either R540 smooth lock leave the metric, field, both moderate controls and the original two physical phase values fixed. Let $L$ be its smooth-state complete radial derivative of the R539 raw slope-primitive weak system with $m=3$ or $7$. The full Newton correction for the actual remaining weak equation and both gauges satisfies
 $$
  \|L^{-1}r_{\rm whole}\|_{H^1_{\rm mat}\oplus\mathbb R^2}<
