@@ -9,7 +9,7 @@ Keep each trial's displacement and *physical momentum* fixed across the two mode
 | Each at most $.0001$ | $.013792$ | $.153393$ | $.167184$ |
 | Each at most $.0005$ | $.068171$ | $.306612$ | $.374782$ |
 
-With other certified $B_L,B_R$, the rational calculator returns the corresponding bound. The table specifies a test on the complete physical propagation operator at these two fixed material traces. The true incoming Frobenius clock lines and the full polar boundary Schur complement have additional trace comparison terms.
+With other certified $B_L,B_R$, the rational calculator returns the corresponding bound. Its optional integral data are, in order, $\int_S (1+\kappa_b^{-1/2})B_L$, $\int_N (1+\sqrt{\kappa_b})B_L$, $\int_S (1+\sqrt{\kappa_b})B_R$, $\int_N (1+\kappa_b^{-1/2})B_R$ and $\int B_L$. The argument keys are `southL,northL,southR,northR,plainL`. A northern old-metric integral is first multiplied by $1.002$, since on the pulse $|\Delta\kappa|/\kappa_b<.000008215/.0021$ and outside it $\Delta\kappa=0$. One takes the smaller of this price and the already certified new-metric supremum estimate. The optional fourth argument is the complete opposite-trial testing bound. For other wave polynomials, their own complete norm certificate and endpoint are required. The table specifies a test on the complete physical propagation operator at these two fixed material traces. The true incoming Frobenius clock lines and the full polar boundary Schur complement have additional trace comparison terms.
 
 ## Angular derivative costs
 
