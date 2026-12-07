@@ -1,0 +1,96 @@
+name: Relax every point on the analytic Enneper-reference sphere through a true material chord bound
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/relax-the-entire-analytic-34355-sphere-and-book-the-two-free-material-marks.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_relax_every_part_of_the_certified_34355_site_sphere_while_constraining_only_the_actual_terminal_chord_of_two_free_material_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bend_the_entire_certified_analytic_34355_site_initial_sphere_through_a_shortening_of_two_free_material_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_an_explicit_relative_34355_center_closed_reference_and_its_true_Enneper_material_address.py
+            /topics/visible-flex-new-mechanism/scripts/r940_locate_two_original_free_marks_on_the_selected_34355_analytic_component_with_exact_rational_Wells_signs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_the_exact_third_derivative_and_the_material_two_jet_of_nearest_projection_on_a_finite_entropy_level.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_small_entropy_on_the_true_finite_Wells_normal_graph_using_the_sharp_active_simplex_and_centered_dual_Gibbs_coordinates.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the selected contact component and exact differentiable residual kernels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p staged result
+          gh api repos/${{ github.repository }}/actions/artifacts/16066320006/zip > analytic.zip
+          gh api repos/${{ github.repository }}/git/blobs/4f246b20cf123c7ea3ee1e9af0c832cd70eba225 --jq .content | base64 --decode > staged/entropy.py
+          test "$(git hash-object staged/entropy.py)" = "4f246b20cf123c7ea3ee1e9af0c832cd70eba225"
+          gh api repos/${{ github.repository }}/git/blobs/5580cce5c3baac330f58dbab6028d3f77e778e9c --jq .content | base64 --decode > staged/ambient_basis.py
+          test "$(git hash-object staged/ambient_basis.py)" = "5580cce5c3baac330f58dbab6028d3f77e778e9c"
+          gh api repos/${{ github.repository }}/git/blobs/35bdf9c7828fa19cd4d90fcf167ff298e7a067cb --jq .content | base64 --decode > staged/metric_jacobian.py
+          test "$(git hash-object staged/metric_jacobian.py)" = "35bdf9c7828fa19cd4d90fcf167ff298e7a067cb"
+          gh api repos/${{ github.repository }}/git/blobs/a2c0d4a905e216f858ed8692c83b685561c6f075 --jq .content | base64 --decode > staged/geometry_jacobian.py
+          test "$(git hash-object staged/geometry_jacobian.py)" = "a2c0d4a905e216f858ed8692c83b685561c6f075"
+          gh api repos/${{ github.repository }}/git/blobs/170fda5df629a7e9116bd3c436cc5a06f7d480a1 --jq .content | base64 --decode > staged/physical.py
+          test "$(git hash-object staged/physical.py)" = "170fda5df629a7e9116bd3c436cc5a06f7d480a1"
+          cp topics/visible-flex-new-mechanism/scripts/r940_relax_every_part_of_the_certified_34355_site_sphere_while_constraining_only_the_actual_terminal_chord_of_two_free_material_marks.py staged/study.py
+          test "$(git hash-object staged/study.py)" = "617987bb79110dd2cb891c0e3af31db9c6e37e3c"
+          cp topics/visible-flex-new-mechanism/scripts/r940_bend_the_entire_certified_analytic_34355_site_initial_sphere_through_a_shortening_of_two_free_material_marks.py staged/seed.py
+          test "$(git hash-object staged/seed.py)" = "de8b1632f4f28f8df7fb70f8b0c41e4c09ed9112"
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_an_explicit_relative_34355_center_closed_reference_and_its_true_Enneper_material_address.py staged/address.py
+          test "$(git hash-object staged/address.py)" = "ae3b653154b3fcdfff190b3e5a6c6cacafd9b659"
+          cp topics/visible-flex-new-mechanism/scripts/r940_locate_two_original_free_marks_on_the_selected_34355_analytic_component_with_exact_rational_Wells_signs.py staged/exact_marks.py
+          test "$(git hash-object staged/exact_marks.py)" = "6516b7228ac04682556800b5eb12dafdcce94273"
+          cp topics/visible-flex-new-mechanism/scripts/r940_recover_the_exact_third_derivative_and_the_material_two_jet_of_nearest_projection_on_a_finite_entropy_level.py staged/entropy_third.py
+          test "$(git hash-object staged/entropy_third.py)" = "88b8942912814b809e01bc1f68d5c79693d5adad"
+          cp topics/visible-flex-new-mechanism/scripts/r940_evaluate_small_entropy_on_the_true_finite_Wells_normal_graph_using_the_sharp_active_simplex_and_centered_dual_Gibbs_coordinates.py staged/stable_graph.py
+          test "$(git hash-object staged/stable_graph.py)" = "01359f0a59f277a97101ab2250a3b1eee38ee35a"
+          echo '{"archive_sha256":"fb795fffb93d99c1a5b3d63129dc4a68a833b3b1ade4eacbba8a37eb637063fa"}' > settings.json
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Optimize all actual ambient displacements through independent true physical checks
+        run: python staged/study.py
+      - name: Price the two free witnesses on the analytic component and audit the third derivative
+        if: always()
+        run: |
+          PYTHONPATH=staged python - <<'PY'
+          import hashlib,io,json,zipfile
+          import numpy as np
+          from pathlib import Path
+          from entropy import EntropyWells
+          from exact_marks import certify
+          from entropy_third import test_actual_dual_curve
+          raw=Path('analytic.zip').read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='fb795fffb93d99c1a5b3d63129dc4a68a833b3b1ade4eacbba8a37eb637063fa'
+          arc=zipfile.ZipFile(io.BytesIO(raw))
+          data=np.load(io.BytesIO(arc.read(next(f for f in arc.namelist() if f.endswith('selected-analytic-34355-body-and-unconstrained-seven-time-world-field.npz')))))
+          certify(data)
+          E=EntropyWells(data['centers'],.5,.5,2**-27)
+          ids=np.unique(np.r_[data['marks'],np.linspace(0,len(data['reference_mean'])-1,48).astype(int)])
+          fd=test_actual_dual_curve(E,data['all_reference_six'][ids,0],data['reference_mean'][ids])
+          Path('result/selected-analytic-34355-third-derivative-audit.json').write_text(json.dumps(fd,indent=2)+'\n')
+          print('FULL_FINITE_ENTROPY_THIRD_DERIVATIVE',len(fd),max(min(r[1] for r in z['errors']) for z in fd),np.median([min(r[1] for r in z['errors']) for z in fd]),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: whole-selected-analytic-34355-relaxation-two-material-witnesses-and-true-spatial-jets
+          path: |
+            result/*.npz
+            result/*.json
+          retention-days: 14
