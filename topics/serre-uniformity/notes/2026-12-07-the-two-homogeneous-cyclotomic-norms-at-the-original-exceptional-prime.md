@@ -86,3 +86,55 @@ If both factors at this level were inactive, (10) would give the product in (12)
  0<|C_\ell|\le8(p-1)<p^2 .
 \]
 Indeed \(C_\ell\not\equiv0\bmod3\). Raising the product to \(p-1\) preserves its depth, also when it equals 1. The uniquely shallowest factor then has depth at most \(t-1+d(y)+1\); all other factors have greater depth. Hence the depth of the product is at most \(t-1+d(y)+1\). By (9) and its unique-minimum version, \(d(y)=d_0\). Equation (12) gives \(2s\le s+1\), contradicting \(s\ge2\). All conclusions count distinct primitive primes from distinct layers.
+
+
+## Distinct missing layers and the same global norm
+
+Retain the hypotheses above. Suppose more generally that \(u=a^{2^kP}\), \(v=b^{2^kP}\) for coprime distinct positive \(a,b\), with \(k\ge0\). Assume that at least one of \(a,b\) is a prime power. Of the \((k+2)h\) distinct orders
+\[
+ 2^i p^t,\qquad 0\le i\le k+1,\quad 1\le t\le h ,
+\]
+at least \((k+2)h-2\) occur as the exact order of \(a/b\bmod q\) at an active prime \(q\mid S\) outside \(6p\). In particular if \(k=h=1\), some active \(q\) satisfies \(q\equiv1\bmod p\). This last criterion can rule out a specified original prime even when the product of the active primes is arbitrarily large.
+
+Here is the local injectivity needed for the count. For each \(r_0=1,-1\), let
+\[
+ g(T)=\log N\big(f(r_0\exp T)/f(r_0)\big),\qquad H(T)=g(T)/T .
+\]
+The zero value in the quotient is filled by the derivative. For \(T,U\in p\mathbf Z_p\),
+\[
+ v_p(H(T)-H(U))=v_p(T-U).                                    \tag{13}
+\]
+For the branch \(r_0=-1\), the integral power series before substitution \(r=-\exp(T)\) may be reduced modulo \(\lambda\) through degree two. The ratio in each conjugate reduces to \(((1+\exp T)/2)^{-2}\); this follows directly from the expression with \(1+\mu+\mu^2\), since \(\mu\) reduces to the constant 1 as a formal function of \(r+1\). Taking the \(p-1\) conjugates gives \(g''(0)\equiv1/2\bmod p\).
+
+For \(r_0=1\), write \(A_1=1/\lambda,\ B_1=1/\bar\lambda=1-A_1,\ W=\zeta^j/(1+\zeta^j),\ t=\exp(T)-1\). The logarithm of one conjugate factor is
+\[
+ 3\log\big(W(1+A_1 t)^{1/3}+(1-W)(1+B_1 t)^{1/3}\big).
+\]
+With \(C=WA_1+(1-W)B_1=\chi_j\), its second \(T\)-derivative at zero is \((C-C^2+2A_1B_1)/3\). Indeed \(WA_1^2+(1-W)B_1^2=C-A_1B_1\), since \(A_1+B_1=1\). Now \(C\) is integral and \(C\bmod\lambda=(1-j)/2=1/3\bmod p\). Furthermore \(\operatorname{Tr}(A_1B_1)=(p^2-1)/12\), by Dupuy, Proposition 2.3, or by twice differentiating the geometric sum. Thus \(g''(0)\equiv-7/54\bmod p\). On either branch the linear coefficient \(g''(0)/2\) of \(H\) is a unit for \(p>37\).
+
+For convergence and uniform injectivity, the coefficient of \(t^i\) in \(f(r_0(1+t))/f(r_0)\) lies in \(\lambda^{-i}\mathcal O_{K_p}\), by the binomial series on the first branch and the integral series on the second. Substitution \(t=\exp(T)-1\) gives valuation at least \(-n/(p-1)\) in degree \(n\): a term arising from \(i\) factorials with total index \(n\) loses at most \((n-i)/(p-1)\) from those factorials. The logarithm loses at most another \(\lfloor\log_p n\rfloor\). Summing the conjugates preserves the resulting bound. For \(n\ge3\),
+\[
+ -n/(p-1)-\lfloor\log_p n\rfloor>2-n .
+\]
+Consequently after dividing each higher term of \(H(T)-H(U)\) by \(T-U\) its valuation is positive on \(p\mathbf Z_p\). Together with the unit linear coefficient this proves (13).
+
+Without loss of generality let \(b=\ell^v\). Put \(L=\log(a/(\chi_{-3}(ab)b))\in p\mathbf Z_p\); it is nonzero by the distinctness of the endpoints. Evaluate at exponents \(m=2^j p^{t-1}\) with \(0\le j\le k\), \(1\le t\le h\). For either local branch choose the actual sign so \(r=r_0\exp(mL)\). Whenever this sign's factor is inactive its argument is in \(K\), and (10) gives
+\[
+ H(mL)=(3k_\ell-(p-1))\,v\,\log_p(\ell)/L.                  \tag{14}
+\]
+Here the \(p\)-adic logarithm on rational units kills their Teichmüller parts. The valuation of \(v\log_p(\ell)\) equals \(d(b)\); one inactive level already gives \(v_p(L)=d(b)\) by (9), with the common factor \(v_p(m)\) cancelling on both sides. Thus \(v\log_p(\ell)/L\) is a unit. Because \(H(mL)\equiv H(0)\bmod p\), (14) fixes \(k_\ell\bmod p\) independently of \(m\), and \(0\le k_\ell<p\) fixes it as an integer. If two exponents on this branch were inactive, the right side of (14) would be identical for both, contradicting (13). In applying these norm identities with dyadic powers, the pure-power description (10) uses \(v_\ell(|Y|)=m v_\ell(b)\). No additional sign or coefficient comes from the degree of the layer.
+
+For \(j=0\) retain both signs. Outside \(6p\) they give the two distinct exact orders \(p^t,2p^t\). For \(j\ge1\) retain only \(\sigma=-1\). Since \(2^j\) is even this always uses \(r_0=-1\), and the exact order is \(2^{j+1}p^t\). The elementary order calculation also shows that such a prime has \(v_q(S)=v_q(\Phi_p(a^m,-b^m))\): passage to the endpoint exponent only multiplies by powers of 2 and \(p\), which are units at \(q\). Each branch can lose at most one of its retained exponents. This proves the count. If either endpoint equals 1, (8) already gives every one of the orders.
+
+For endpoints with more primes one may replace the allowance of one missing exponent per branch by \(((p+1)/2)^{s-1}\), where \(s=\min(\omega(a),\omega(b))\ge1\). Use the endpoint with \(s\) primes. For each fixed set of all \(k_\ell\) except the coefficient of a prime attaining its minimum \(d\), reduce the equality \(L H(mL)=\sum_\ell(3k_\ell-p+1)v_\ell(b)\log_p\ell\) modulo \(p^{d+1}\). The left side is independent of \(m\) modulo \(p^{d+1}\), since (8) implies \(v_p(L)\ge d\) for an inactive exponent. This fixes the remaining coefficient modulo \(p\) and hence as an integer. Injectivity (13) permits at most one exponent for this whole coefficient vector. The other coefficients are even and have \((p+1)/2\) possible values each. The bound counts permitted missing levels, and is informative when the number of retained exponents exceeds it.
+
+
+## An original ideal-class criterion in a fixed totally real field
+
+The sufficient condition \(3\nmid h_p^-\) can be replaced by a test on an ordinary class group and the original pole ideals. Set \(K=\mathbf Q(\zeta_p)\), \(L=K(\zeta_3)\), \(F=L^+\). Let \(\iota\) be the involution of \(F/\mathbf Q(\zeta_p)^+\) induced from the automorphism of \(L/K\) inverting \(\zeta_3\). Form the subgroup of \(\mathrm{Cl}(F)\) generated by all primes above \(2,3,p\) and all primes dividing the original endpoints. If the quotient has no nontrivial homomorphism to \(\mathbf F_3\) on which \(\iota\) acts by \(-1\), every conclusion in this note holds, including (13) and the count over the whole tower. To test inactivity at a particular factor one may also divide by the classes of every prime above \(X^2-Y^2\) for that factor. The test with only the common pole set is enough throughout the tower. If finitely many different exponents are being compared, one may also add any prime satisfying that latter congruence at every exponent in the comparison. No numerical hypothesis on \(h_p^-\) is made in this version.
+
+Here is the descent. At an inactive primitive factor put \(w=\bar A/A\), as before. If \(w\) is already a cube in \(K\), its unique root is exactly the \(\mu\) used above. Otherwise \(w\) is still a noncube after the quadratic extension \(L/K\). Adjoin a root \(\mu^3=w\) to \(L\), obtaining \(E/L\) cyclic of degree 3. At any finite prime away from 3, the valuation of \(w\) is a multiple of 3, so this extension is unramified there. At the primes over 3, the companion primitive-layer theorem (its unconditioned Stickelberger calculation) implies that \(x\) and \(y\) are units congruent to \(1\) or \(-1\bmod9\). For dyadic roots use the same result applied at that pair; their power relative to \(a,b\) is prime to 3. Thus \(r\equiv1\) or \(-1\bmod9\). The specialization of \(w\) there is a root of unity of order dividing \(2p\): one substitutes \(r=1\) or \(-1\) before reducing, and \(1\pm\zeta\) are both 3-adic units. The correction in \(1+9\mathcal O_{K,3}\) is a cube, by the logarithm in this unramified extension of \(\mathbf Q_3\). Hence the primes above 3 actually split in \(E/L\).
+
+At \(p\), \(w\) is a unit, since \(A\) and \(\bar A\) are both units. It is a cube already over \(K_p\), as cubing is invertible on both its residue-field units and its principal units. At a pole prime \(\ell\mid xy\) the reduction of \(r\) is 0 or \(\infty\). At \(\ell\mid X^2-Y^2\) it is \(1\) or \(-1\); this includes 2. In all cases outside \(3p\), the reduction of \(w\) is again that of a root in \(\mu_{2p}\), because \(\zeta\) retains exact order \(p\) in the residue field. The prime therefore splits in the cubic extension, by Hensel lifting.
+
+Complex conjugation acts by \(c(\mu)=\mu^{-1}\), since every conjugate of \(w\) has absolute value 1. It commutes with the cubic rotation, because \(c\) inverts both \(\mu\) and \(\zeta_3\). Its fixed field \(E^+\) is totally real: for each embedding the equality \(\overline{\sigma(\mu)}=\sigma(\mu^{-1})\) holds, and the same commutation holds on the cyclotomic base. The extension \(E^+/F\) is cyclic of degree 3. In \(E/F\), inertia of order divisible by 3 would remain nontrivial after passing to \(L\), because \([L:F]=2\); this also applies to the decomposition groups at primes where \(E/L\) splits completely. Thus \(E^+/F\) is everywhere unramified, and every listed prime of \(F\) splits completely in it. The involution of \(L/K\) extends fixing \(\mu\), since \([K(\mu):K]=3\); this extension commutes with \(c\), and inverts the cubic Galois group. By ordinary class field theory the nonzero character of \(E^+/F\) gives precisely an anti-invariant quotient of the kind excluded by the stated hypothesis. This proves the replacement. Conversely a failed norm test with an inactive factor produces this particular unramified cyclic cubic extension and prescribes its splitting at the original pole ideals.
