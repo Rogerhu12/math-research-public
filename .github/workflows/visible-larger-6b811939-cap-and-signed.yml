@@ -1,0 +1,128 @@
+name: Complete signed shoulder and true mixed spherical cap
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-cap-and-signed.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_*.js'
+      - 'topics/visible-flex-larger-amplitude/computations/r1381_sphere_mixed.js'
+permissions:
+  contents: read
+jobs:
+  complete-cold-sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/larger_block_lobatto.js
+            /topics/visible-flex-larger-amplitude/computations/larger_signed_*.js
+            /topics/visible-flex-larger-amplitude/computations/r1381_sphere_mixed.js
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/cap-and-signed"
+          git fetch --filter=blob:none --depth=1 origin d6d5d9d4b39f4ec3379ed8f4ef16a1081451fbb5
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/cap-and-signed/read-commit.txt"
+          git diff d6d5d9d4b39f4ec3379ed8f4ef16a1081451fbb5 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/cap-and-signed/rules.diff"
+          test ! -s "$RUNNER_TEMP/cap-and-signed/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/cap-and-signed/source-commit.txt"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check every complete source identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          cd "$C"
+          node --version | tee "$RUNNER_TEMP/cap-and-signed/node-version.txt"
+          test "$(git hash-object larger_block_lobatto.js)" = 710c354b01026d712772930d88588ce726ceb6e6
+          cat > "$RUNNER_TEMP/cap-and-signed/expected-sha256.txt" <<'EOF'
+          8907469e16bbf20c9e5cebb281108c1f239bcec05abe7dc474263a5677e1c2d6  larger_signed_layers.js
+          144660bd240ea608ff8de68a057215fa9a1454b90030eab7d4335b0394245398  larger_signed_layer_branches.js
+          0c96932946666aaf477be3d269b4c0bf776b063900f5b8736f9768ff4782b008  larger_signed_layer_refine.js
+          86cf7193b7a95e08bd7391027e1566efdf057ff55e16f86be6e609da33a6b6f1  larger_signed_layer_reciprocal.js
+          90b78e47f30f0b2b3ac8ee825707e7786122578f52a6942a37124f4ca9c2b68c  larger_signed_metric.js
+          d99b271d9c1160768c05210d1b6e1ff68d3b5e7af25c5eb96660466453b5b964  r1381_sphere_mixed.js
+          6d1f39ca8382488d9da2668ee2bf63a7db0c56dbbadbf1830449f3941573ac89  larger_signed_layer_primitive.js
+          c53a8e724defeb6633abe034c884cd9dc5fe4872956e2f700b42f9cef246e1e5  larger_signed_layer_mass.js
+          EOF
+          sha256sum -c "$RUNNER_TEMP/cap-and-signed/expected-sha256.txt"
+      - name: One literal spherical mixed word at three resolutions
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          node "$C/r1381_sphere_mixed.js" series .8716683960546954 .17139786264515475 -.20477403426685983 -.06285069611258032 --mesh "$RUNNER_TEMP/cap-and-signed/cap-mesh" | tee "$RUNNER_TEMP/cap-and-signed/cap.log"
+          python - <<'PY'
+          import hashlib, os, pathlib
+          root = pathlib.Path(os.environ['RUNNER_TEMP']) / 'cap-and-signed'
+          first = None
+          lines = []
+          for f in sorted((root / 'cap-mesh').glob('*.obj')):
+              data = f.read_bytes()
+              assert len(data) < 5_000_000
+              rows = data.decode().splitlines()
+              material = [x for x in rows if x.startswith(('vt ', 'f '))]
+              if first is None:
+                  first = material
+              else:
+                  assert material == first
+              assert sum(x.startswith('v ') for x in rows) == 2049
+              assert sum(x.startswith('f ') for x in rows) == 4032
+              lines.append(f'{hashlib.sha256(data).hexdigest()}  {f.name}  {len(data)}')
+          assert len(lines) == 3
+          text = '\n'.join(lines) + '\n'
+          (root / 'cap-mesh-sha256.txt').write_text(text)
+          print(text, end='')
+          PY
+      - name: Analytic radial metric consistency
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          node - <<'JS' | tee "$RUNNER_TEMP/cap-and-signed/metric.log"
+          const {integralMetric}=require('./larger_signed_metric.js');
+          const {layerMetric}=require('./larger_signed_layers.js');
+          const {word}=require('./larger_signed_layer_refine.js');
+          const a=integralMetric(word,.072),b=integralMetric(word,.035),old=layerMetric(word);
+          const delta=[0,0,0],legacy=[0,0,0];let identity=0;
+          for(let i=0;i<202;i++){
+            const x=i/201,A=a.at(x),B=b.at(x),O=old.at(x);
+            for(let k=0;k<3;k++){
+              delta[k]=Math.max(delta[k],Math.abs(A.val[k]-B.val[k]));
+              legacy[k]=Math.max(legacy[k],Math.abs(O.val[k]-B.val[k]));
+            }
+            identity=Math.max(identity,Math.abs(B.K+B.r_ss/B.r));
+          }
+          const sphere=integralMetric({waist_perimeter_radius:.8590125446526646,layers:[.8],signs:[1],ramp:.035,polar_profile:[0,0,0,0]});
+          let exact=0;
+          for(let i=0;i<202;i++)exact=Math.max(exact,Math.abs(sphere.at(i/201).K-1/.8590125446526646**2));
+          console.log(JSON.stringify({fixedLiteralWord:word,comparisonCells:[.072,.035],r_p_K_difference:delta,legacyDifference:legacy,gaussIdentity:identity,sphericalCurvatureDifference:exact}));
+          if(Math.max(...delta)>1e-10||identity>1e-13||exact>1e-12)process.exitCode=1;
+          JS
+      - name: Complete curvature-mass cold chain on the unchanged analytic metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          node "$C/larger_signed_layer_mass.js" --levels 9:8,12:9,16:10 --state "$RUNNER_TEMP/cap-and-signed/mass-state" | tee "$RUNNER_TEMP/cap-and-signed/mass.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-signed-and-spherical-cap
+          path: ${{ runner.temp }}/cap-and-signed/
+          if-no-files-found: warn
