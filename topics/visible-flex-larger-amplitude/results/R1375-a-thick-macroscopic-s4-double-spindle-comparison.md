@@ -94,3 +94,13 @@ A separate global auditor read all generators and the interval proof, and indepe
 The complete cold chain was regenerated twice from empty runtime directories and produced identical fitted words. Replacing its dependency with the already published e0b2374b source leaves the imported field functions unchanged and reproduces all 17 phases and three material meshes literally. The public workflow also repeats the entire cold chain before its continuous certificate; no precomputed fit or mesh is an input.
 
 This single family pays the closed-family regularity, full-time embedding, actual reach, macroscopic material motion and positive image-change conditions. Its actual common-metric discrepancy is still about .5147 on the reported test, and it has no fixed-metric convergence sequence. Its geometry cannot be added to the ppm estimate of the different R1373 torus. Subsequent shoulder or time-field corrections must be checked on their own actual world.
+
+## Completed public cold replay
+
+The complete returned log of public run [47741844041](https://github.com/Rogerhu12/math-research-public/actions/runs/47741844041), job 146374582614, has been read. It completed successfully from source commit 4a1f8b55f566e81ab6460a491fc1012282152722. The job actually pulled that same main commit and immediately compared the root, topic and definition README files with its recorded base; all three differences were empty.
+
+This cold runner generated a different binary64 fit, with control file SHA-256 a0a148891d246b97e3c49af1df34edc0a34a0d702e1cf1508b25fd7baa88de00 and complete shoulder JSON 2335c9c34dabe9fd826d57b398f2017657515e42e72b4766370e317373cdd1da. The interval verifier ran on that actual new fit. It accepted 1,258,167 boxes after 1,675,636 nodes, with zero unresolved boxes. Its shoulder diameter bound is 2.7289503857737, support lower bound .32961564022131, rank lower bound .55024770945755, material lower bound .61951099700362 and volume derivative lower bound 4.8350318014074. Thus the published geometric argument is independently certified for this actual public word as well.
+
+The whole 17-phase diagnostic still returns relative Gram .5147169968568062, centered initial diameter 2.727107406517699 and material ratio .22715450701656945. All three same-material meshes have 12,194 vertices and 24,384 faces; their actual files are about 1.16 MB each. The successful geometry job does not change the common-metric failure.
+
+Artifact 16026007499 contains the full generated fields, three meshes and logs. The root downloaded it, verified the complete ZIP SHA-256 36d82435d4a8ee2eec907cca5b87602dccc611b388e2c6f72de0f230bee2bd53, and independently hashed the runtime fit and meshes. Generated arrays remain runtime artifacts.

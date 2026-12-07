@@ -75,3 +75,29 @@ At an actual96-order inactive state, the new and original full Jv and transposed
 The public normal-clock workflow starts from this full cold chain, performs the same checks, then solves96×4×1 and continues to128×5×2 with exact zero extension and the same complete pinned Fourier tensor, labels and floors. It still freely designs the remaining common metric. Only after a successful design is the entire $g$ to be frozen for the README’s actual refinement requirement. Actual terminal results are recorded after their complete returned logs are read.
 
 The native nonlinear process returned actual exit137 after the complete initial checks and before the first fifth-step checkpoint. Its saved file contains only the initial state; no accepted-step improvement or terminal success is inferred. The complete public cold continuation takes over the same problem.
+
+## Actual completed public continuation
+
+The entire returned numerical log of public run [47730935390](https://github.com/Rogerhu12/math-research-public/actions/runs/47730935390), job 146339903444, has now been read. It completed successfully from source commit 42c2c4b15e7f538a68e3592ecbd722eddf22a5ea. Its actual pull read commit 275f2e9e6f2129f25a0f5aa198fcaa4e0c0d90b1; immediate root, topic and definition README differences were all empty.
+
+The full 96×4×1 world used two 35-evaluation stages. Its independent fine test gave relative Gram 3.257596647945059e-7, maximum curvature 3.584909057512381, initial centered diameter proxy 2.7499456510310587 and their product 9.858305072048024. The four-label lower bound was .01586818718200608, or .005770363925576673 times the initial proxy. Its final cost was 2.487227842985938e-10 and reported optimality 9.15600002955e-6.
+
+The actual zero-extended 128×5×2 world then used two more 35-evaluation stages with a 650-iteration LSMR cap. Its independent fine test gave:
+
+| Complete physical quantity | Actual returned value |
+|---|---:|
+| Relative Gram | 1.6497166653859426e-8 |
+| Maximum principal curvature magnitude | 3.5850916909921375 |
+| Initial centered diameter proxy | 2.749945437454844 |
+| Curvature times initial proxy | 9.858806538501101 |
+| Four-label material lower bound | .015867914900526556 |
+| Material lower bound / initial proxy | .005770265360323942 |
+| Sampled normal-chord radius | .2789181180208775 |
+| Final least-squares cost | 1.7146467789765871e-12 |
+| Reported first-order optimality | 2.3204389183616006e-8 |
+
+The nonlinear solves ended at their stated evaluation budgets. Both complete physical directional and adjoint checks passed, and the actual material differential has nonzero higher time indices through 16. These are finite returned sample diagnostics, not all-time geometry certificates.
+
+Artifact 16025041296 has complete ZIP SHA-256 e465b5fea980c6f4f3aa30b850739218540501a826305f72ae64bb2711298627. The root downloaded it and checked that identity. The generated 3,087-control first word has SHA-256 fb3f30a6ac5f16e15e7976d92aa39d063a77bc7f0bde4c4231a416582f3ed23c; the 8,739-control second word has SHA-256 d2f0ddc7c8b86965eb6a135518c5599920b19c6bca05b9fd5e2a879e28309f4e.
+
+Throughout this run the complete transported m4 pair remained pinned; the other common-metric coefficients were freely designed. The two final words therefore are not a fixed-whole-g refinement sequence. Their displacement is also insufficient. The separate whole-metric-frozen calculation in R1373 is the relevant refinement test.

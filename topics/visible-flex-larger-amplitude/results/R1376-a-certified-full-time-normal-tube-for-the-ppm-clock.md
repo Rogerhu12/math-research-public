@@ -38,3 +38,20 @@ The root read the complete point-to-cell Taylor construction, all outward arithm
 The full cache is only runtime output; both complete generators are published. The source code is [clock_torus_cells.py](../computations/clock_torus_cells.py) and [clock_short_normal_chords.cpp](../computations/clock_short_normal_chords.cpp), with the previously published directed integer roots and Fourier transform as their only geometry-certificate dependency.
 
 Combining R1373, R1374 and this result is legitimate for the original ce3 world and its original e75 metric: they are the same literal objects. They give a closed analytic full-time embedded family, true continuous metric error below one ppm, positive image displacement and reach at least one tenth of the initial diameter. The same world's proved all-time material upper bound is nevertheless below 0.01015 times that diameter, so it fails the macroscopic condition. The 8ce4 fixed-metric correction is a different world; this tube certificate has not been transferred to it. Fixed-metric convergence to the original solver tolerance also remains open.
+
+## Completed public whole-word geometry
+
+Public run [47740782134](https://github.com/Rogerhu12/math-research-public/actions/runs/47740782134), job 146371233397, completed successfully. Its entire scientific log has been read. After starting from 2ae230383d91c1b9c94bd78b558eb2e955c26323 it actually pulled main commit 65c43773a6d31a55316a99ac7e273f3ea43ab977; the immediate comparisons of all three README rules with the recorded base were empty.
+
+The new cold literal world has SHA-256 126a7b79ccc4156ee436dad41a298d484222566c1573c69135177b178baa0157 and its full canonical metric has SHA-256 f7af6f8964cfca6669b8d5f1b12f6484ea0ea3d7934db944ecd2d3ec56e3c4be. They differ from the native ce3/e75 pair. All the following certificates were run on this actual public pair: full continuous relative Gram below 8.32110e-7, all-time embedding with all 8,192 degree cells accepted, exact nonzero enclosed-volume change, and the strict all-time material upper bound 203/20000.
+
+For this same public world the 8,192 by 128 local boxes give diameter below 2.749993738579, curvature below 3.62, radius above .28003914971882 and azimuthal normal component below .017814445876. The complete pair process again returned 208,842 nodes, with 54,648 short-arc exclusions, 148,406 distance exclusions, 4,327 tangent exclusions and zero unresolved pairs. Its full-time reach is therefore at least .275 by the proof above.
+
+The exact signed flux difference, divided by $4\pi^2$, is
+$
+-\frac{3980769653114461973085950920661065466294387588635626161409796123753424625098589571}
+{260740604970814219042361048116400404614587954389239840081425977517360806369707098391474864128}.
+$
+Both endpoint fluxes are strictly negative, so their absolute values differ. This public certificate still excludes the requested macroscopic displacement for this word.
+
+The root downloaded artifact 16025728148, verified complete ZIP SHA-256 2ae7f7c99b55d7b37e11f8bfae8bc05f0d076be002800dbfc67b8a89cd0b1864, and independently verified both NPZ identities. All generated arrays and logs remain runtime outputs.
