@@ -1,0 +1,42 @@
+name: Fixed-point signed material forcing
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68bc6c3-material25-packed-force.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  forcing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Project one contiguous range of material panels
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          d="$RUNNER_TEMP/material25-packed"
+          mkdir -p "$d"
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$d"
+          node --max-old-space-size=8000 topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-packed-force-stream.mjs "$d/physical-input.v8" "$d" "$SHARD" 4 | tee "$d/packed-$SHARD.log"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material25-q136-${{ matrix.shard }}
+          retention-days: 1
+          path: ${{ runner.temp }}/material25-packed/packed-*
