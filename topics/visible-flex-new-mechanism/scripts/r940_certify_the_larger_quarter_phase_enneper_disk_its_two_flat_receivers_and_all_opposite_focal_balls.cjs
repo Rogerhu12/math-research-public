@@ -39,7 +39,8 @@ function sq(a){const n=(a[0]<=0n&&a[1]>=0n)?0n:min(a[0]*a[0],a[1]*a[1]);return[f
 function isqrt(a){if(a<=1n)return a;let x=1n<<BigInt(Math.ceil(a.toString(2).length/2));for(;;){const y=(x+a/x)/2n;if(y>=x)return x;x=y;}}
 function sqrt(a){if(a[1]<0n)throw Error('negative radicand');const x=max(0n,a[0])*unit,y=a[1]*unit,r=isqrt(y);return[isqrt(x),r*r===y?r:r+1n];}
 const one=point(1n),zero=point(0n),three=point(3n),r=point(49n,100n),q=point(23n,20n);
-function certifyReceiver(name,inner,outer,height,requiredClearance,diameterBound){
+function certifyReceiver(name,inner,outer,height,requiredClearance,diameterBound,receiverSense=1){
+ const orientedR=mul(point(BigInt(receiverSense)),r);
  const stack=[[[0n,q[1]],[-unit,unit],0]], radius=2n*r[1];
  let nodes=0,leaves=0,maxDepth=0,minClearance=null,maxCrossD=0n;
  while(stack.length){
@@ -54,10 +55,10 @@ function certifyReceiver(name,inner,outer,height,requiredClearance,diameterBound
    const distanceToInterval=max(0n,inner[0]-rho[1],rho[0]-outer[1]);
    for(const c of [-1,0,1]){
     if(b===c&&b!==0)continue;
-    const dz=sub(z,add(height,mul(point(BigInt(c)),r))),value=sqrt(add(sq([distanceToInterval,distanceToInterval]),sq(dz)))[0]-BigInt(Math.abs(b)+Math.abs(c))*r[1];
+    const dz=sub(z,add(height,mul(point(BigInt(c)),orientedR))),value=sqrt(add(sq([distanceToInterval,distanceToInterval]),sq(dz)))[0]-BigInt(Math.abs(b)+Math.abs(c))*r[1];
     slack=slack===null?value:min(slack,value);
    }
-   if(b===-1)diam=sqrt(add(sq(add(rho,outer)),sq(sub(z,sub(height,r)))))[1]+radius;
+   if(b===-1)diam=sqrt(add(sq(add(rho,outer)),sq(sub(z,sub(height,orientedR)))))[1]+radius;
   }
   if(slack>requiredClearance[1]&&diam<diameterBound[0]){leaves++;minClearance=minClearance===null?slack:min(minClearance,slack);maxCrossD=max(maxCrossD,diam);continue;}
   if(depth>=48)throw Error('Unresolved box '+[p,v,slack,diam].toString());
@@ -80,4 +81,5 @@ function evaluate(){
  return {opposite:opposite.map(a=>({count:a.coefficients.length,degree:a.degree,denominator:a.denominator,negative:a.negative,zero:a.zero,zeroIndices:a.coefficients.filter(r=>r[4]==='0').map(r=>r.slice(0,4)),positiveMinimum:a.minimumPositive})),diskDiameterUpper:diskDiameter.toString(),materialRmsLower:sqrt(macro2)[0].toString(),intervalDenominator:unit.toString(),receivers};
 }
 
-console.log(JSON.stringify(evaluate(),null,2));
+function lowerPole(){return certifyReceiver('positively wound complete lower polar disk',zero,point(1n,4n),point(-5n,2n),point(7n,100n),point(47n,10n),-1);}
+console.log(JSON.stringify(process.argv.includes('--lower-pole')?lowerPole():evaluate(),null,2));
