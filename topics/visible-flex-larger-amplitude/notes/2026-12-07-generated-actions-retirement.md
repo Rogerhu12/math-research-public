@@ -273,3 +273,26 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1070_run
 |parameters|`computations/run158-spindle-core-parameters.json`|`131cb75f05808bd4abc0db7a86d767e08e0dbbf1`|
 
 完整源字节及SHA256原表仍在request。原科学源、契约、参数、失败报告与全部后续未完成记录保留；不从旧工件挑换科学输入。
+
+## 2026-12-07：Run157 已结束的行政观察快照
+
+本次只移除 `notes/run157-curved-caps-46570754223.json`（42388 B，Git blob `c5d8b672406b8052855acedfd079b355176f8858`，SHA256 `8fe59befec3570bd284be8265cf5fc9aeba7d0bffe8b984f8da5362a1d9bf762`）。该文件记载任务状态、取件身份和行政拉取历史；全部十二 design、唯一原输入的 F1–F3、17 相位全点对审计及五张材料网格已实际结束。此处不重新执行已结束的科学预算，也不删除科学输入或失败结论。
+
+完整原命令、环境和执行预算仍在 [原 request](../computations/run157-curved-cap-request.json)（4535 B，Git `26744c83ed870f9f23e2740790f594342bf3ae0c`，SHA256 `c7a75cc86e56700b0dddaabec604339af349c3aa689e43362532f9492929dae8`）；[完整真实失败报告](2026-12-01-run157-original-full-audit-failure-and-independent-inputs.md)、[原件 receipt](run157-original-reports-46591744290/original-retrieval-receipt.json) 和 [唯一冻结度量](run157-original-reports-46591744290/scientific/frozen/frozen_metric.json) 全部保留。冻结度量文件 23325 B，Git `c442b3104e1ec76f9436ad7dc7b45db9951f3d98`；整个科学输入标识 `e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11` 不变。
+
+2026-12-07 实际整读并逐件重新计算以下五份源的 SHA256，当前树的路径、长度和 Git blob 均与原 request 一致：
+
+| 保留文件 | B | SHA256 |
+|---|---:|---|
+| `scripts/run157_curved_caps/r1233_world_geometry.py` | 30838 | `ed30dbd6023d08a8efc55ccfe487aea2824590c961bb3dbe8ca1b12ccef86206` |
+| `scripts/run157_curved_caps/r1233_joint_solver.py` | 28088 | `6e572d1a53455b6b0230085d305da9d6f1a64ee021f85204bf808febed2e7521` |
+| `scripts/run157_curved_caps/r1233_world_audit.py` | 44842 | `6c2df517ce1f6f0925ca4e691cdb43fc718ad6edba2b67c8c7fa387f4f904212` |
+| `computations/run157-curved-cap-joint-frozen-metric.md` | 28838 | `aa02c57e5144e5769630e9f2709b60894dd735f799ee0d9cd0b6b33e2eb81c38` |
+| `computations/run157-curved-cap-parameters.json` | 10819 | `497bb5f8c1fb338b515682e91d4d06762d929fc96d9861ee113feacdce773c33` |
+
+原科学提交 `7255a38d9031b52be2c1971e4ce256a00c78c9ec`；design run `46570754223/1`；完整 refine run `46583103916/1`、artifact `15460240170`（36296838 B，ZIP SHA256 `a2e0311bc4f891bce52d617889a0c76c03c9ab2ed0c0155b2bd911e0d6be06a2`）；完整 audit run `46591744290/1`、artifact `15460400173`（43974183 B，1700 members，ZIP SHA256 `b5d22702adff071c30457f06530d3a78c28aeb74e98460069a61f4c8623f57f2`）。原科学失败保持：共同 A1 上 F1/F2/F3 Gram 最大分量约 1.12750/1.12652/1.12595；有限法向弦商也失败。数值预算完成不等于本课题完成。
+
+逐字恢复此行政快照的唯一命令：
+```sh
+git show d258a2f88e06dc5613fde02780756b2c9720e7ee:topics/visible-flex-larger-amplitude/notes/run157-curved-caps-46570754223.json
+```
