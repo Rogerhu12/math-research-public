@@ -76,3 +76,9 @@
 - [完整材料映射的520真足及64高斯步全部定向认证](results/R940-every-marker-foot-and-cardinal-step-of-the-complete-geometry-preserving-material-isotopy-is-directedly-certified.md)：5e185e9d，δmat>1.304658944，像固定δE0，不是共同g。
 - [固定材料接点所需的独立连续物理时间控制](notes/2026-12-07-the-fixed-material-junctions-require-independent-continuous-physical-time-controls.md)：fb64df4f，说明时间表示额外条件，未排除实际旧类。
 - [原仅端标整族的真实停滞及仅48新增节点的完成回执](notes/2026-12-07-the-endpoint-only-family-stalls-before-linear-feasibility-and-all-fixed-material-time-knots-are-now-available.md)：a9c3c575，g峰1.76106；方向尚有线性几何违反，非不可能证。
+
+- [Two true Hamiltonian times rule out every one-ppm reference tensor for that flow](results/R940-a-genuine-positive-time-hamiltonian-on-the-fixed-smooth-nonreal-sphere-forces-every-common-metric-past-one-ppm.md)
+- [Full Cartesian first velocity with the native nonreal disk prescribed](results/R940-a-complete-cartesian-first-velocity-with-the-whole-native-disk-prescribed-reduces-the-nonreal-cap-strain-and-tests-independent-smooth-points.md)
+- [Local velocity enrichment improves spherical tests and worsens the independent peak](results/R940-local-world-first-velocity-enrichment-improves-spherical-witnesses-but-increases-the-held-nonreal-cap-strain.md)
+- [Simultaneous vector rim balls for 24,335 free nonreal material points](results/R940-every-sampled-free-nonreal-material-point-admits-a-simultaneous-world-position-in-all-256-necessary-moving-rim-balls.md)
+- [The full numerical Hamiltonian flow and its late-time material stretch](results/R940-the-complete-nine-time-nonreal-hamiltonian-flow-preserves-area-and-develops-large-material-stretch-on-the-closed-surface.md)
