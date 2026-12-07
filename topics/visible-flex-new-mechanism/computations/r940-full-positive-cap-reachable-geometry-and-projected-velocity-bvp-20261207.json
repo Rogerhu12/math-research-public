@@ -1,0 +1,26 @@
+{
+  "source": "3be75f1fcf1b10e59b30f67b74359325167aaa4c",
+  "workflow": "aa20175b7436a0d3604d2e9995ed9acecd2f00b0",
+  "inputs": [
+    47765585596,
+    47768960556
+  ],
+  "start": 0.39269908169872414,
+  "r": 0.3,
+  "shape": "6 azimuths each sign, five radial basis functions, adapted signed-ball/curvature/diameter sites",
+  "motion_spaces": [
+    [
+      5,
+      3
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      13,
+      5
+    ]
+  ],
+  "initial_metric": "computed on the selected physical initial state, then held fixed during velocity/acceleration elimination"
+}
