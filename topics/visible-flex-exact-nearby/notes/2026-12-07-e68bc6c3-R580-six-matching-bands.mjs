@@ -1,13 +1,13 @@
 import {I,U,Z,ONE,add,sub,mul,div,log,exp,sqrt,scale,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 const A=(...z)=>z.map(I).reduce(add),P=(...z)=>z.map(I).reduce(mul),D=(a,b)=>div(I(a),I(b)),S=x=>sqrt(I(x)),up=x=>toFloat(I(x))[1],lo=x=>toFloat(I(x))[0];
 const max=(a,b)=>I(a)[1]>I(b)[1]?I(a):I(b),min=(a,b)=>I(a)[1]<I(b)[1]?I(a):I(b);
-import {graphTable,reflectedTable,weightedMass} from './2026-12-07-e68bc6c3-R580-interior-graph-impulse.mjs';
-const sharp=process.argv.includes('--short-border'),wide=sharp||process.argv.includes('--reflected-green'),full=wide||process.argv.includes('--full-green');
-const powers=sharp?[15,16,19,42]:wide?[15,16,18,20,23,26,42]:full?[16,18,20,23,26,42]:[18,19,20,22,26,42],J=sharp?[32768,57344,524288,2**42]:powers.map(n=>2**n),n=J.length-1,L=J[0],H=J[n];
+import {graphTable,reflectedTable,weightedMass,primitivePrice} from './2026-12-07-e68bc6c3-R580-interior-graph-impulse.mjs';
+const split=process.argv.includes('--two-primitives'),sharp=split||process.argv.includes('--short-border'),wide=sharp||process.argv.includes('--reflected-green'),full=wide||process.argv.includes('--full-green');
+const powers=split?[14,15,19,26,42]:sharp?[15,16,19,42]:wide?[15,16,18,20,23,26,42]:full?[16,18,20,23,26,42]:[18,19,20,22,26,42],J=split?[24576,57344,524288,67108864,2**42]:sharp?[32768,57344,524288,2**42]:powers.map(n=>2**n),n=J.length-1,L=J[0],H=J[n];
 const cutoff=a=>Number(45n*BigInt(a)/100n)-29000,c=a=>D(1,3*a), X=P('1.21582','1.21582',1918),Y=P('1.21582',9810),E=P('5e20',exp(P('-.0032547',29000)));
 const h1=a=>P(X,c(cutoff(a))),h2=a=>P(h1(a),X,c(cutoff(cutoff(a))));
-const s='8.286',B='6.517',beta='2.23',caps=(sharp?[66.76284,51.37385,5.95542,.019607]:wide?[146.21153,53.00817,7.92335,4.59544,2.11598,.81460,.019607]:full?[53.00817,20.42626,12.99781,7.94525,5.42701,.0812991]:[20.42626,16.14620,12.99781,9.38301,5.42701,.0812991]).map(I);
-const Ts=sharp?[4091,1843,449]:wide?[6900,2950,2255,1920,2070,770]:full?[12800,6180,4330,3400,1110]:[14000,9000,5400,3400,1600],ds=Ts.map((t,i)=>sharp?Number(P('6.28318',t,sub(U,D(P('3.14160','3.14160',t,t),P(6,J[i],J[i]))))[0]/U[0]):4*t);
+const s='8.286',B='6.517',beta='2.23',caps=(split?[140.82467,51.37385,5.95542,.81460,.019607]:sharp?[66.76284,51.37385,5.95542,.019607]:wide?[146.21153,53.00817,7.92335,4.59544,2.11598,.81460,.019607]:full?[53.00817,20.42626,12.99781,7.94525,5.42701,.0812991]:[20.42626,16.14620,12.99781,9.38301,5.42701,.0812991]).map(I);
+const Ts=split?[2939,1489,642,68]:sharp?[4091,1843,449]:wide?[6900,2950,2255,1920,2070,770]:full?[12800,6180,4330,3400,1110]:[14000,9000,5400,3400,1600],ds=Ts.map((t,i)=>sharp?Number(P('6.28318',t,sub(U,D(P('3.14160','3.14160',t,t),P(6,J[i],J[i]))))[0]/U[0]):4*t);
 function chain(a,b){
  const u=h2(a),v=h2(b),eps=P(2,X,E);
  return P(D(2,3),'1.000003',A(D(P(X,h1(a)),2),D(P(X,min(u,P(h1(a),h1(b)))),6),D(P(X,u,h1(b)),24),D(P(X,u,v),120),
@@ -16,22 +16,31 @@ function chain(a,b){
 // The full retarded operator after the first and before the last insertions.
 const [ys,yn]=weightedMass.map(v=>P('1.21582',v)),sy=A(ys,yn);
 const im=A(D(P(ys,ys),2),P('.329',ys,yn),P('.052',yn,yn));
-const g=k=>D((wide?reflectedTable:graphTable).filter(([j])=>j<=k).at(-1)[1],k);
-const edges=wide?[12500,13000,13500,13800,14000,14300,14600,14900,15200,15500,15800,16100,16500,17000,17500]:[20000,20400,20800,21200,21600,22000,22400,22800,23200,23600,24000,24500,25000];
+const greenCache=new Map();
+function g(k){
+ if(greenCache.has(k))return greenCache.get(k);
+ const table=wide?reflectedTable:graphTable,v=table.filter(([j])=>j<=k).at(-1)[1];
+ const value=D(split?min(v,primitivePrice(k)):v,k);greenCache.set(k,value);return value;
+}
+const edges=split?Array.from({length:41},(_,i)=>7800+150*i):wide?[12500,13000,13500,13800,14000,14300,14600,14900,15200,15500,15800,16100,16500,17000,17500]:[20000,20400,20800,21200,21600,22000,22400,22800,23200,23600,24000,24500,25000];
 const k0=(a,m)=>Number((wide?636n:620n)*BigInt(a)/1000n)-m,delta=m=>min(sy,P(wide?'7e23':'3e22',exp(P(wide?'-.00362':'-.00231',m))));
-const cs=new Map(),loss=m=>{if(!cs.has(m))cs.set(m,delta(m));return cs.get(m);};
+const cs=new Map();function loss(a,m){
+ const key=split?a+','+m:m;if(cs.has(key))return cs.get(key);
+ const z=split?min(sy,A(P('4.25e18',exp(P('-.00362',m))),P('2e23',exp(P('-.00362',A(m,P('.304',a))))))):delta(m);
+ cs.set(key,z);return z;
+}
 const memo=new Map();
 function R(a,b){
  if(a<b)return R(b,a);if(!full)return chain(a,b);
  const id=a+','+b;if(memo.has(id))return memo.get(id);
  let ans=b>=262144?chain(a,b):null;
  for(const m of edges)for(const p of edges){const k=k0(a,m),l=k0(b,p),step=650;if(Math.min(k,l)<=step)continue;
-  const r=A(P(g(k),im),P(g(l),loss(m),sy),P(g(k-step),loss(m),loss(p)),P(g(l-step),loss(m+step),loss(p)),P(130,loss(m+step),loss(p+step)));
+  const r=A(P(g(k),im),P(g(l),loss(a,m),sy),P(g(k-step),loss(a,m),loss(b,p)),P(g(l-step),loss(a,m+step),loss(b,p)),P(130,loss(a,m+step),loss(b,p+step)));
   const bound=P(D(2,3),'1.000003',r); ans=ans?min(ans,bound):bound;}
  if(!ans)throw Error('empty outer projection'); memo.set(id,ans);return ans;
 }
 const far=(i,j)=>{const k=Math.min(i,j),m=Math.max(i,j);return k<n-1&&.00155*J[m]-.0052*J[k+1]>500;};
-const cross=(sharp?[.906303,.906303,.300474,.019607]:[.927791,.603601,.369442,.282789,.196605,.126136,.019607]).map(I);
+const cross=(split?[1.611208,.906303,.300474,.126136,.019607]:sharp?[.906303,.906303,.300474,.019607]:[.927791,.603601,.369442,.282789,.196605,.126136,.019607]).map(I);
 const er=(i,j)=>wide&&Math.max(i,j)===n?cross[Math.min(i,j)]:caps[Math.min(i,j)],wave=(i,j)=>{
  const k=Math.min(i,j),m=Math.max(i,j);
  if(full&&far(i,j))return I('1e-10');
@@ -39,7 +48,7 @@ const er=(i,j)=>wide&&Math.max(i,j)===n?cross[Math.min(i,j)]:caps[Math.min(i,j)]
    if(.00155*J[m]-.0052*J[k+1]<2000)throw Error('far graph gap');return I('1e-10');}
  return A(10000,P(3,R(J[i],J[j])));};
 function raw(i,j){
- let c=i===n&&j===n?A('.136356',P('.578',caps[n])):A(i===n||j===n?'.279943':full&&far(i,j)?30:1920,P('1.155',er(i,j)));
+ let c=i===n&&j===n?A('.136356',P('.578',caps[n])):A(i===n||j===n?'.279943':full&&far(i,j)?30:split&&Math.min(i,j)===n-1?'57.915':split&&Math.max(i,j)===n-1?'248.332':1920,P('1.155',er(i,j)));
  for(let p=0;p<=n;p++){
   c=A(c,D(P('.409',A(P(er(i,p),wave(p,j)),P(wave(i,p),er(p,j)))),J[p]),D(P(er(i,p),er(p,j)),J[p]));
   for(let q=0;q<=n;q++)c=A(c,D(P(er(i,p),wave(p,q),er(q,j)),P(J[p],J[q])));
@@ -59,7 +68,7 @@ for(let i=0;i<n;i++){
  for(let p=0;p<n;p++){I0[i][p]=D(I0[i][p],di);M[i][p]=D(M[i][p],di);} }
 const sum=(u,v)=>A(...ds.flatMap((_,i)=>ds.map((_,j)=>P(u[i],I0[i][j],v[j])))),ones=ds.map(()=>U);
 const m=sub(sub(I('.5714555'),col(n,n)),sum(lhs,rhs)),inverseNorm=A(sum(ones,ones),D(P(A(1,sum(ones,rhs)),A(1,sum(lhs,ones))),m));
-if(lo(m)<(sharp?.23780443:wide?.25432520:full?.015:.128)||up(inverseNorm)>(sharp?4.911788:wide?4.717935:full?70:8))throw Error('reconstruction');
+if(lo(m)<(split?.28182545:sharp?.23780443:wide?.25432520:full?.015:.128)||up(inverseNorm)>(split?4.086425:sharp?4.911788:wide?4.717935:full?70:8))throw Error('reconstruction');
 const abs=x=>x<0n?-x:x,ceil=(a,b)=>(a+b-1n)/b,mod=(a,q)=>(a%q+q)%q;
 const a=add(U,div(add(I(-1114),scale(sqrt(I(3)),3)),I(1693)));
 function convergent(M){let b=(a[0]+a[1])/2n,c=ONE,p0=0n,q0=1n,p1=1n,q1=0n;
@@ -76,7 +85,7 @@ function count(M,N,T){const [p,q]=convergent(M),inv=inverse(p,q),B=I('.708')[1],
  return n;}
 
 const dyads=Array.from({length:powers[n]-powers[0]+1},(_,k)=>2**(k+powers[0]));
-const knots=[...new Set([...dyads,...J])].sort((a,b)=>a-b);
+const knots=[...new Set([...dyads,...J])].filter(x=>x>=L).sort((a,b)=>a-b);
 const counts=sharp?knots.slice(0,-1).map((a,k)=>{let i=0;while(i+1<n&&J[i+1]<=a)i++;return count(BigInt(a),BigInt(knots[k+1]),Ts[i]);}):Array.from({length:42-powers[0]},(_,k)=>{const p=k+powers[0];let i=0;while(i+1<n&&powers[i+1]<=p)i++;return count(1n<<BigInt(p),1n<<BigInt(p+1),Ts[i]);});
-const total=counts.reduce((z,k)=>z+k,L);if(total!==(sharp?59840:wide?90436:full?174928:363343))throw Error('count');
+const total=counts.reduce((z,k)=>z+k,L);if(total!==(split?43864:sharp?59840:wide?90436:full?174928:363343))throw Error('count');
 console.log(JSON.stringify({piv,margin:lo(m),inverse:up(inverseNorm),counts,total,R:J.map(j=>up(R(j,j)))}));
