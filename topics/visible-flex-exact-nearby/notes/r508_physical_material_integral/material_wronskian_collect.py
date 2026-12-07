@@ -28,7 +28,8 @@ def collect(directory,pilot):
     ES=D('58.236')*L['southReciprocal']
     EN=D('138.726')*(D('.395')*ES+L['northSqrt'])
     product=D('3.89')*(ES*R['southSqrt']*D('1.241')+EN*R['northSqrt']*D('28.575'))
-    uniform=D(1239753)*L['peak']*R['peak']
+    product+=D('3.89')*D('1.241')*L['northSqrt']*R['northSqrt']
+    uniform=D(1239756)*L['peak']*R['peak']
     linear=D.from_float(endpoint['boundOnTestOfDisplacementAndMomentumResidual'])*L['integral']
     fee=linear+min(product,uniform)
     lo,hi=map(D.from_float,endpoint['minusTerminalWronskian'])
