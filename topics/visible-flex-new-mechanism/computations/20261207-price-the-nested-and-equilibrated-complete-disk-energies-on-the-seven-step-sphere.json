@@ -1,0 +1,14 @@
+{
+  "input_mode": "completed_disk_loads",
+  "source_script": "scripts/r940_enclose_the_harmonic_energy_on_both_entire_retained_polyhedral_disks_by_nested_world_elements_and_equilibrated_streams.py",
+  "source_git_blob": "c4e306ef90cb81e47e5fabf9ab46e10c6cd1844f",
+  "dependency_blobs": {},
+  "restore": [
+    {
+      "artifact_id": 16107791759,
+      "bytes": 223721538,
+      "sha256": "281a1544c82863474c14d90ca8418289abd37f25cebafbf0b6c1c0aea54b8276"
+    }
+  ],
+  "parent_member": "current-exact-field-and-all-physical-two-jets.npz"
+}
