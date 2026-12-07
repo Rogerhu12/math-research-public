@@ -520,3 +520,7 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 登记±506完整weight-one原源精确正常阶2/3。root读2305d全文并核Hecke adjugate/weight4规范化、exactQ Manin rank166、−2024 zero与−8 nonzero；两100000项10^34定向区间逐端独算一致，严格尾<10^-4仍证明+ψ⁵及−ψ⁷非零。全tame EK Maass raising与a导数三角式给原J0正常阶，并以原全family congruence证明∂a³f+=−3D M+″、∂a⁴f−=−4D M−‴在所有大惯p为unit；两源g1全消。还未从原坏Selmer深层推出这些同源高jet为零，继续完整Cartier、AH/PR和原二变量单位。
 
 并行root已全文审E24小母与rank1 fibre，读Streng MainThm/Weber/Cremona首源，独立重跑三个脚本：全18正返回、81=27+54整因子、118次gcd、minor3/2均通过。终端本轮再试仍unavailable；remote实际pull15:29:16已完成、两README差异空，下一次≤16:15。新结论立即推送，HANDOFF/open随本提交更新，主目标仍未完成。
+
+## 2026-12-07 16:33:00 UTC — R1262：整个Selmer的全两变量与两个原整窗口
+
+根全文复核fbefb9d、eb146f83及4810b1b；audit独立核外σ/physical坐标次序、真实Kummer核和同一全norm。登记A∈I_R^s、全l第一/第二整窗口、原f_(p−1)单值门、exact analytic row及p^k斜率；JLK5.1/SV8.7/ST首源已根读。第二窗口迫两源∂af_low∈p²，原高normal三/四阶unit到真实深层窗口仍未接成无穷非零。HANDOFF/open逐字归档截至R1261并压缩更新。补记实际16:01:34 partial-clone/pull run47861201711/job146775446652，actual38a57f50b9931f5a35ec8921009eabb583826a34，相对c17943f2两README diff空；已读actual记入HANDOFF，下次≤16:50 UTC。私QUEUE16:13复核本会话进行中。501f816 E24 same72/singlep-place原稿根全文审、432/2592旧点script重跑PASS（48ms），完整nonp总和仍未证。主目标持续未完成。
