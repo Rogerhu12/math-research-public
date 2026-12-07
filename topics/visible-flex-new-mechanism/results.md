@@ -225,3 +225,4 @@
 - [固定经线测地度量使任意倾斜平面中的全等卵形经线环面只能刚动](results/R940-a-common-geodesic-meridian-metric-locks-a-torus-swept-by-congruent-material-ovals-in-arbitrarily-oriented-planes.md)。
 
 - [同一正帽芯精确释放梭形与两帽间距；九组全二阶实测](results/R940-the-joined-sphere-can-vary-both-positive-cap-shapes-and-their-separation-without-changing-either-prescribed-cap-metric.md) · [同一整帽再释独立四、六模；五组非线性达布解和完整空间发展](results/R940-the-positive-cap-of-the-joined-sphere-admits-independent-even-physical-Dirichlet-modes-with-its-entire-round-material-metric-fixed.md)。
+- [整环面真实直径支撑矫正后九步联解，独立33时对数谱峰1.50824升至1.59516、焦曲率与法球仍越界](results/R940-a-diameter-support-correction-allows-nine-whole-torus-metric-and-shape-steps-but-the-independent-time-and-material-layout-worsens.md)。
