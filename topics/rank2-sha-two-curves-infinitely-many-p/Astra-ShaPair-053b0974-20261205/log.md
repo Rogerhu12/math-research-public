@@ -680,3 +680,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global完整独核full bad-prime Hecke、Fricke duality、Ribet5.2(b)/6.4、KW2.1及fiber-product type-one证明；新R为唯一completed全分歧DVR，e=1等价原adjoint square sum非零。
 - 未证明e=1供应，未将local orbit当global newform，也未识原Kummer母类；R63 77cb8f48541a248d3b163ef5734210fee1f80b79六文件exact及#85 7489669737完成。
 - native仍502，更新根13只读两库partial-clone/pull请求；16:24实际成功回执与17:24截止保留，API从不计pull。
+
+## 2026-12-07 17:09 UTC — exact mixed-shell attribution and actual source receipts
+- b631fa28 R1/H/log全文root核，δ与Mahler endpoint cancellation及O(s^(1/3)log s)真horizontal correction归先，不冒全局height/NV。
+- Actions47874103884/job146821069910两库actual pull17:04:45/17:06:35成功，完整SHA/log hash及三README同入H；全部旧H逐字归档。
+- R195第六83a15b9ef15f3c699ebf62d6a3df68d6db09af96已七文件exact及#85 7489730057；继续原指定class与有范围限制的SS cover入口。
