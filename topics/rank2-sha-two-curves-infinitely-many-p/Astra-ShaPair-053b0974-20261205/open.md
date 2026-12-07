@@ -46,6 +46,8 @@ R99惰性全深补篇另给两原J的精确Frobenius线及Y的有理二次矩，
 
 R188现把母fixed-log输入用于真实两原G137/G73与h：固定5/13两星、固定精度a、正密ray给Ω(p)不交组的完整jet两列检测及每primitive方向的线性SS支撑。原完整h(T_qD_i)总和却恒零；继续未平移的两个specified signed sums，不能用这些局部非零替代。
 
+R189已对原E137/E219固定非挠MW点给正密split ray上的双place log深统一界，并付真local Kummer余格长2(t_p−1)。这控制R155真实公式的t项；无限Sha时derived Robert类仍可能零，不能从固定点非挠或有界局部index越过原derived coefficient。
+
 ## 7. 后续整个通常群
 
 首目标后须固定同一曲线，证明几乎所有p的Sha[p]=0，并证明有限个剩余p的完整通常primary有限。仅有限个例外、仅成功若干p和辅助数域或修改局部条件上的群均不满足。

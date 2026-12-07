@@ -476,3 +476,8 @@ R185已推7df1993a并原提交hash核回；终端09:37断连后09:41重建公库
 
 完整核R170在p>2a+2时N=a+1、5/13符号表和p^t主部注入；两原row有正密集合上的Ω(p)有界深local检测，完整Hecke signed总和仍零。
 root/global全文核，归档R187交接；runner47794498388两库actual pull于09:54:13/09:56:10成功，三rule pins未变，私库失败原生操作未混记。
+
+## 2026-12-07 10:06 UTC — R189固定原椭圆点的横向有限深
+
+CM connected Frobenius的Gaussian双site、Ga×E surface交数、Gaussian integer-valued格和同一minor范数给所有固定非挠点/两place的高深坏素上密度趋零；三方及root全文独核，母R1244前无同结果。
+补原usual local Kummer指数的精确2(t−1)读法，无finite Sha前件。仍未付derived Robert scalar或marked非消失，继续；归档R188交接保完整旧接口。

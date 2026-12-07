@@ -4,7 +4,7 @@
 
 固定 E137、E219，证明无穷多个研究p上至少一条通常Sha[p∞]有限；继而固定同一曲线证明几乎所有p的Sha[p]=0并处理全部剩余primary。**两目标均未完成，持续研究。** 基域Q、通常Kummer条件、两原标记不变。题面与私库QUEUE已存在，未改；来源只读。仅写本会子目录，另有根13授权的只读source-sync workflow。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，并跟进#84/#86。root唯一ref/树/issue写入者；original做原Euler整算术，literature做实际marked与文献，global专做全局缺口和归先独立审查。全部证明见[results](results.md)，准确未决命题见[GAPS](GAPS.md)和[open](open.md)。本版精简前全文为[截至R187固定深度交接](notes/handoff-through-R187-fixed-depth-20261207.md)，递归保留所有旧读点和故障回执。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，并跟进#84/#86。root唯一ref/树/issue写入者；original做原Euler整算术，literature做实际marked与文献，global专做全局缺口和归先独立审查。全部证明见[results](results.md)，准确未决命题见[GAPS](GAPS.md)和[open](open.md)。本版精简前全文为[截至R188固定星交接](notes/handoff-through-R188-fixed-stars-20261207.md)，递归保留所有旧读点和故障回执。
 
 ## 开工首件与文献现状
 
@@ -16,33 +16,23 @@ BMP2502.00876的V4特例仍是Q̄p[[X]]几何；LR1原elliptic Stark比较仍为
 
 ## 已证接口与最新结果
 
-R129/R137付全部原四角、旧标、任意深度及split/inert usual-primary判据；R153–160保原Robert导类、整MW/tame指数与固定Miller两完整mask。R165–171保两pure族、fine节点和原marked首导；R172及Witt补篇给指定partial-Hecke divisor全精度Artin读数。完整旧接口及出处见交接档案。
+R129/R137付通常primary的全部原角、旧标和任意深度；R153–160保原Robert导类、整MW/tame指数及固定Miller两完整mask。R165–172保两pure族、fine节点、原marked首导与指定partial-Hecke divisor的Artin读数。完整历史接口、归先和证明均在交接档案。
 
-**R175/R180：** 两原M′在同一G137/D137的两个固定测试上，完整CM族取相反branch；参考d₀非零有2281脚本。第二算子−K*/288·M_aE73E3的3/73 toric槽不可由quadratic selftwist交换。两原whole辅助Q-star也归同一G137，特定ray下不除Euler因子，仍无指定partial pairings的非零供给。
+**同一原源（R175/R180/R181）：** 两原M′是同一G137/D137的两个固定CM测试，完整两族取相反branch；参考d₀非零有2281证书。两个toric槽不可由quadratic selftwist交换。第二charge经−b₀/(d₀δ^m)规范，和第一charge同χ137有理下降、同i_p·136定标，无χ73(p)=1要求。两whole辅助Q-star也由同G137读。
 
-**R176–178：** 真有理下降、factorial/Faber/一次CRT已付，但0<|A|≤CM仍容许全bad的非零A/M。原h属ω=W(cusps)，fixed simple cusp poles保留；纠错0672839a已公开。新增k_n属W，完整M1 matched minor J不见signed harmonics。共同Euler图m_p=m−α_pmS_p；Q满射不代整满射，原目标整逆必损a−O(1)。
+**几何校准（R176–179）：** 真有理尺度、factorial/Faber与一次CRT已付，0<|A|≤CM仍容许全bad下非零A/M。原h属于ω=W(cusps)，fixed simple cusp poles须保留（纠错0672839a）；新增k_n属W，完整M1 matched minor J不见signed harmonics。共同Euler图m_p=m−α_pmS_p。R179的双ordinary特殊纤维原mask均pth-power，centered恒1，不检测mixed-characteristic值。
 
-**R179：** 原Robert mask在两ordinary特殊纤维均为p^h次幂，centered lift恒1，零p-curvature不检测mixed-characteristic原W(O)。
+**唯一整障碍（R181两补篇）：** 固定p,S、充分大截止，完整余核为p^{b(S)}循环，b≥a；唯一坐标(w₀−α_pw_p)·Λ，原仿射最小分母=max(0,b−v_p(M′+i_p136w·Λ))。trace-Gram、自扭、anti类域论及全部旧/remote槽已付；高j先扩极集再除p。有限集原M′全零仍容许joint零目标同一有理整校准；统一height与实际saving未付。
 
-**R181及两补篇：** 固定p,S、截断充分大时完整Euler余核为循环p^{b(S)}，b≥a，唯一坐标(w₀−α_pw_p)·Λ。原仿射最小分母=max(0,b−v_p(M′+i_p136w·Λ))。good Hecke、trace-Gram、自扭、anti类域论与旧槽、remote t全付；高j先扩极集再除p。两原CM charges经−b₀/(d₀δ^m)规范及χ137下降，共用定标且不需χ73(p)=1。有限集M′全零仍容许joint零目标同一有理整校准；统一截止与height未控。
+**惰性与复合（R182、R99新补篇）：** 固定λ Lang塔全deck数组只有两个特征根，增层不加独立测试。正密Gaussian ray可同时付所有奇p|Q−1两原Euler单位；cofinite双bad迫任意共享p/正幂原四correlations满足32Xα∈I⁴。平方free且全Qi≡1 modp^a时，惰性原J的Frobenius线给真有理二次矩valuation=min(a,2vJ137,2vJ219)，排相消但无J非零供应。
 
-**R182：** 固定λ Lang塔准确携原角，完整deck数组在旧符号AP只有两个特征根；增层不加独立测试。theta向量在每个非零deck类仍稠密，排逐点有限cover，不排聚合cohomology。
+**短窗与原分量（R183–186）：** 共同X₀(4) mask沿实际E_{p−1} lift精确极阶M=B_p，CM值恰1、degree O_N((a+1)X)，首位M=1。线性窗内p′系数决定第一层候选；simple谱只剩原rho_G与wild ordinary，首位extra为unipotent inertia、权p。三二次域short-product真unit probes与central Frob二阶fixed determinant给原广义分量F_m=sD于O_N((M+1)X log²X)。R186在M+a−1<p把它升至Z/p^a：总同源只加a−1极阶，真实free CM二平面与B/p≤2给B≅R_a[t]/t²。仍未付互补wild的marked值或Fourier投影的整成本。
 
-**R183：** 共同CRT将SS极阶控至M=3(N_{p,a}+a−1)，保原p^a jets与CM值。p>M时O_old((a+1)X)窗的p′系数唯一确定joint候选；T₃先限SS，dy=0与固定M1 minor排p倍支持。两depleted character及固定有限Hecke测试同窗成立。附录固定p,j的平方Sturm截止不是共同linear整界。
+**固定坐标（R187）：** 母R1239在任正密study ray保统一fixed三轴probe/real unit深C，对所有a同一C。原两tests满足max(t_i(0),t_i(e_r))=max(0,b−min(vM′_i,vΛ_r))≥a−C。未构造严格saving。加法ray长C不界residual群环长：深1已可长p。
 
-**R183残余谱补篇：** 固定a、O_a(X)窗，全部简单系统只剩原rho_G和wild absirr ordinary；后者sub omega^(−h)、quotient omega^h，0≤h≤M−1，扭后权p−2h、conductor548。固定小权、unramified weight1含scalar Frob、reducible均由固定Hecke测试排。未误用companion；原m非半单部分待独立处理。
+**真实局部行（R188）：** 两原G137/G73与R166的h保全部标记，固定5/13角log深界给正密ray上的Ω(p)不交SS星、有界两列Smith损失；每primitive方向支撑≥(|SS|−O(1))/6。读的是a+1个完整jets；原h(T₅D)、h(T₁₃D)的完整signed总和仍无条件零。
 
-**R184：** 共同mask改在X₀(4)的真E_{p−1} lifted divisor上，fine内点etale故SS极阶精确B_p，不加j的3倍或lift的a−1。全部CM值仍恰1，degree O_N((a+1)X)。首位两实际weight-p族给B_p=1，故extra simple只剩wild unipotent、ordinary权p。原m非半单与marked值另付。
-
-**R185：** 在O_N((M+1)X log²X)窗，原rho_G的完整广义投影恰sD，含2/137/p项。三二次域short-product给log²p的unit探针；两个inert轴及matched central处fixed determinant二阶项迫m²=0，再付p-shell与primitive depletion。不是全F的识别；互补wild及其marked值仍在。主稿log⁴证明另由一次作用补篇改为log²。
-
-**R186：** 真lift SS管、M+a−1<p下，O_N((a+M+1)X log²X)窗的原投影在Z/p^a仍恰sD。任Hecke总同源只加a−1极阶；原Gα,D的free二平面与B/p≤2使B≅R_a[t]/t²，逐次除p在同一relative极部line完成。仍不付Fourier投影成本或原affine分母saving。
-
-**R187：** 母R1239给任正密study ray内同时fixed三轴probe、real unit有界深C（对所有a同一C）。原单列Λ_r≤C；两affine最小分母max(t_i(0),t_i(e_r))=max(0,b−min(vM′_i,vΛ_r))≥a−C。尚无严格更小的原校准。加法格长C不代residual群环长constant：深1可给Fp[T]/T^p。
-
-**R188：** 回到两个原primitive G137/G73及R166真实h，母R1239将固定5、13角log深同时界住。在同一正密ray与固定精度a，任primitive两行组合的真实SS完整主部至少支撑(|SS|−O(1))/6点；两固定星在Ω(p)个不交组上有界Smith损失。保a+1个真实jets，不把高jet非零当residue非零；原h(T₅D)、h(T₁₃D)的完整signed总和仍无条件为零。
-
-**R99两新补篇：** 正密Gaussian ray同时付所有奇p|Q−1的两原Euler单位。cofinite双bad迫任意有限辅助池、任意正幂、共享任多p的四ordered arrays满足32Xα∈I⁴，保未平均norm及所有place。惰性p、平方free且全Qi≡1 modp^a时，J有精确Frobenius线；真有理自相关组合二次矩的valuation=min(a,2vJ137,2vJ219)，故不相消。两者仍无原J非零供应。
+**实际MW点（R189）：** 新自足CM/Ga×E插值证明：任有限组固定非挠E137(K)、E219(K)点，在任正密split ray上去任小上密度后，两place的所有Néron log深同时有统一界。Gaussian双site、surface交数2Ad、整值多项式及同一minor范数全付。对固定rational P_j及iP_j，真两处local Kummer余格长恰2(t_p−1)，单CM轴t_p−1，因而横向有界，无Sha有限前件。未控制派生Robert类系数或两原M′。
 
 ## 他会、当前工作与真实缺口
 
@@ -65,4 +55,4 @@ token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；不提交可重算
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 09:56:10 UTC (GitHub Actions run47794498388)
 - public_pull_observed_utc: 2026-12-07 09:54:13 UTC (GitHub Actions run47794498388)
-- public_api_read_commit: 5eca18bf148572b5f7823777adfa9d5313e929e4
+- public_api_read_commit: 12463ffa2c7249445808c8375ea2e29136376ddf

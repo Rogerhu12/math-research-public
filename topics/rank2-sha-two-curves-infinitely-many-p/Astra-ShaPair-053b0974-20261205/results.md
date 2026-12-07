@@ -25,3 +25,7 @@
 ### R188：固定5、13星上的两原完整超奇异主部有界深检测
 
 [完整证明](results/R188-bounded-depth-detection-of-the-two-original-supersingular-principal-parts-on-fixed-stars.md)。原G137/G73、R166共同h及R170真代表保全部物理标记。母R1239给同一正密研究子集和固定精度a，任primitive两行组合在至少(|SS|−O(1))/6个真实点有非零完整主部；5、13固定相反符号的两星在Ω(p)个不交组上同时检测两列，两个Smith指数≤a−1。完整jets阶≤a+1，高jet非零不代residue。原完整h(T₅D)、h(T₁₃D)总和均为零；原两个未作用Hecke的signed总和仍未解。
+
+### R189：两原CM曲线上固定非挠点的局部对数深度与实际Kummer指数
+
+[完整证明](results/R189-bounded-local-logarithmic-depth-for-fixed-points-on-the-square-cm-curves.md)。任有限组固定E137(K)、E219(K)非挠点，任ε>0有常数S，使任一split place的Néron log深≥S的坏素数上密度<ε；因而在预指定正密ray同时有界深。证明以Gaussian Frobenius两site矩阵、Ga×E的2Ad交数zero estimate、Gaussian Int格及同一最大minor的全素数范数完成，不用未证外部非消失。对原rational P_j与iP_j，两处通常local Kummer余格长度精确2(t_p−1)，在同一集合有界。未界R155余下height/derived-class因子，未证明原marked总和非零。

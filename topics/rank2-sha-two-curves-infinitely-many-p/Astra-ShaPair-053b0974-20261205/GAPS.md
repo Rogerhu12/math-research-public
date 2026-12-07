@@ -44,6 +44,8 @@ R99 的同时 Euler 单位补篇现在允许任意多辅助因子共享同一研
 
 R188 将 R1239 的固定5、13对数界用于 R166 的两个原 primitive 行及真实测试 $h$，得到正密研究子集上 $\Omega(p)$ 个实际 supersingular 主部和有界两列 Smith 损失。此为完整 jets 的局部结论；原完整 $h(T_qD_i)$ 的 signed 总和在这两颗星上无条件为零。因此不能以局部检测或完整 Hecke 平移替代原两个未平移标记读数。[固定星上的原主部](results/R188-bounded-depth-detection-of-the-two-original-supersingular-principal-parts-on-fixed-stars.md)
 
+R189 已对两原曲线的任意有限组固定非挠点证明真正的横向输入：在任预指定正密普通分裂射线上，两处所有 Néron 对数的深度可同时统一有界。原固定 rational 点及其 $[i]$ 像在实际两处 local Kummer 格的余格长为 $2(t_p-1)$，故也有界，且不假设 Sha 有限。R155 的公式仍有派生类系数、primary 长度及高度因子；该局部指数界没有给原 Robert 导类或两个原 CM 标记非零。[固定原椭圆点与实际Kummer格](results/R189-bounded-local-logarithmic-depth-for-fixed-points-on-the-square-cm-curves.md)
+
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。
