@@ -1,0 +1,37 @@
+{
+  "source_script": "scripts/r940_descend_the_complete_two_disk_registration_energy_and_pushforward_area_on_the_sixteen_step_closed_shape.py",
+  "source_git_blob": "35eb65755a369d2230bb0b0c3283a95cb44ff17c",
+  "dependency_blobs": {
+    "scripts/capsule_geometry.py": "a679f066320af8b4a4ce50a5f086a75be5790fdb"
+  },
+  "parent_run": 47897502656,
+  "restore": [
+    {
+      "artifact_id": 16099297713,
+      "bytes": 235616405,
+      "sha256": "40be6258621bdad9d35f7b70299235ba1eca4555dc3dbd2cbb69c8a735c34b3a"
+    }
+  ],
+  "parent_member": "complete-actual-joint-sphere-with-four-isometric-caps-and-free-hard-annulus-modulus.npz",
+  "degree": 8,
+  "moment_weight": 32,
+  "station_buffer": 0.00002,
+  "rank_floor": 0.04,
+  "support_floor": 0.00001,
+  "candidate_stride": 6,
+  "pressure_candidates": 240,
+  "uniform_candidates": 180,
+  "candidates_per_scale": 70,
+  "kept_directions": 24,
+  "radii": [
+    0.24,
+    0.44,
+    0.7
+  ],
+  "minimum_radius": 0.06,
+  "field_peak": 0.03,
+  "fd_step": 0.0005,
+  "fd_absolute": 3e-7,
+  "fd_relative": 0.015,
+  "backtracks": 18
+}
