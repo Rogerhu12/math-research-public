@@ -36,11 +36,16 @@ def profile(z):
 
 def cut(u,center,slope,height):
     d=u-center
-    a=slope*np.sin(2*d)/(2*height)
-    t=np.tanh(a); h=1-t*t
-    Su=slope*np.cos(2*d)*h
-    Suu=-2*slope*np.sin(2*d)*h-2*t*h*(slope*np.cos(2*d))**2/height
-    return height+.001+height*t,Su,Suu
+    z=np.sin(2*d)/2
+    zv=np.cos(2*d);zvv=-2*np.sin(2*d)
+    scale=height/abs(slope);a=.80*scale;w=.40*scale
+    t=np.clip((abs(z)-a)/w,0.,1.)
+    blend=10*t**3-15*t**4+6*t**5
+    slope1=1.-blend
+    slope2=-np.sign(z)*30*t*t*(1-t)**2/w
+    integral=t-2.5*t**4+3*t**5-t**6
+    B=np.where(abs(z)<a,z,np.sign(z)*(a+w*integral))
+    return height+.001+slope*B,slope*slope1*zv,slope*(slope2*zv*zv+slope1*zvv)
 
 
 def exact_phase_abs(coefficient,center_arg):
@@ -53,26 +58,28 @@ def exact_phase_abs(coefficient,center_arg):
 def select_cut(rad,cfg):
     center=cfg["center"]
     d=np.linspace(-.215,.215,345);u=center+d
-    records=[]
-    for h in (.075,.105,.140,.180):
-        for q in np.r_[np.arange(-12.,-.49,.25),np.arange(.5,12.01,.25)]:
+    records=[];best=(0.,0.,0.,0.)
+    for h in (.035,.065,.095,.135,.18,.23):
+        for q in np.r_[np.arange(-32.,-12.,1.),np.arange(-12.,-.49,.15),np.arange(.5,12.01,.15),np.arange(13.,33.,1.)]:
             S,Su,_=cut(u,center,q,h)
             kmin=np.full(len(u),np.inf);speed=np.zeros(len(u))
-            for v in (0.,.04,.08,.12):
+            for v in (0.,.01,.025,.04):
                 P,ps,b,w,K=rad(S+v)
                 B=b*(-Su*w-1j*P)
                 C=b*(-Su*Su*w-2j*Su*P+P*P/w)
                 cm=exact_phase_abs(C,2*u)
                 kmin=np.minimum(kmin,cm/(Su**2+P**2))
                 speed=np.maximum(speed,(abs(B)+P*np.sqrt(-K))/np.maximum(cm,1e-14))
-            for half in (.045,.060,.080,.100,.125,.145,.175,.20):
+            for half in (.0125,.020,.030,.040,.050,.060,.080,.100,.125,.145,.175,.20):
                 ix=abs(d)<=half
                 safe=kmin[ix].min()
-                if safe<.022: continue
+                best=max(best,(safe,q,h,half))
+                if safe<.004: continue
                 spd=speed[ix].max()
                 # Prefer time for finite propagation before the buffer is reached.
                 score=half/(spd+.12)*min(1.,safe/.055)
                 records.append((score,q,h,half,safe,spd))
+    print("OBLIQUE_SEARCH_ENVELOPE",best,"accepted",len(records),flush=True)
     if not records:raise ArithmeticError("no noncharacteristic slope covering both true feet")
     return max(records)
 
@@ -116,7 +123,7 @@ def propagate(z,rad,cfg,plan,nang,nphase,amplitude,out=None):
     value=window**7
     wu=-14*d/core**2*window**6
     mask=gate_poly((guard-abs(d))/(guard-edge));live=mask>0
-    length=min(.10,.36*guard/(speed+.12))
+    length=min(.04,.36*guard/(speed+.12))
     frame=start_frame(z,rad,u,tau,S);var=np.zeros((2,nphase,nang))
     def params(v):
         P,ps,b,w,K0=rad(S+v)
@@ -139,7 +146,7 @@ def propagate(z,rad,cfg,plan,nang,nphase,amplitude,out=None):
         P,ps,K0,J,Jv,Ju,K,A0,B0,C0,h,h0,cu,cv,cu0,cv0=p
         dB,dC=var
         C=C0+dC
-        if np.min(abs(C[:,live])/(Su[live]**2+J[live]**2))<.008:
+        if np.min(abs(C[:,live])/(Su[live]**2+J[live]**2))<.0015:
             raise ArithmeticError("slanted normal curvature loses its common sign")
         dA=np.zeros_like(dB)
         dA[:,live]=((K*J**2-K0*P**2)[live]+2*B0[:,live]*dB[:,live]+dB[:,live]**2
@@ -217,7 +224,7 @@ def main(cfg,out):
     rad=profile(z);plan=select_cut(rad,cfg)
     print("OBLIQUE_CUT_PLAN",json.dumps(list(plan)),flush=True)
     records=[];coarse_W=[]
-    for amplitude in (0.,-.025,.14):
+    for amplitude in (0.,-.018,.050):
         W,info=propagate(z,rad,cfg,plan,*cfg["coarse"],amplitude)
         records.append(info);coarse_W.append(W)
         print("OBLIQUE_TRIAL",json.dumps(info["rows"][-1]),flush=True)
