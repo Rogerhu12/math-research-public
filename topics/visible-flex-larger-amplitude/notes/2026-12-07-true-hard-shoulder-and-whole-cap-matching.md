@@ -473,3 +473,25 @@ The public workflow .github/workflows/visible-larger-6b811939-full-density.yml f
 |outer方向高频C完整L1|0.22412919854163682|0.2359607243926105|
 
 实际artifact 16062099526，7文件，ZIP 23878 B，SHA256 `87bb12bd1c1accbe8d8df29f66ec61cb996c54fc0154f4c6ddf40c4856f3aeec`，收录逐步JSONL、冷/细审计、最终场、实际规则读取和源身份。临时场与详细过程留Actions，完整数学/独立字/全源绑定留Git。上述是未接开的两片，没有闭C²物面、全时reach或固定g电影；不能与旧腰/旧帽的证合并。接下来的不同输入保留原宽腰余量，并在全部径向g固定时放开腰角函数；不再重复这13步。
+
+## 固定整个g，仅改变真实腰线的角函数（2026-12-07）
+
+完整新增源 [larger_fixed_metric_waist.py](../computations/larger_fixed_metric_waist.py)，4894B，SHA256 `7b085f3b8085cefa18fc61983da10976d575c92b574b85b8301cc13599efe4e1`，源提交56687b2b6810475e2ed566bcd27fba39f21628b9。父源仍为dea9ab39及其七项已登记绑定。唯一BASE为上一节**原始宽腰18字**，按已说明的索引规则一次展开为20字，之后不改。其全部径向肩、同一正袖、极帽Bernstein密度、原R0/L等常数都固定；并非只冻结有限几个g频率。
+
+设原腰速度为ν0，额外有限角函数B_e(q)=Σe_j cos(2jq)。真正的初始腰速度为
+$$
+ \nu_e(q)=\omega+A_e(\nu_0(q)-\omega)e^{B_e(q)},\qquad
+ A_e=\frac{(1-\omega)\pi/2}{\int_0^b(\nu_0(q)-\omega)e^{B_e(q)}\,dq}.
+$$
+原截止外ν_e=ω，四分转角仍恰π/2。重建θ_q=ν_e、Γ_q=R0(−sinθ,cosθ,0)及Γ的零平均反导数，F_s=e_z、N=e_z×Γ_q/R0；初始n=ν_e/R0、m=0、ℓ=K/n。半转对称确保Γ闭合。这些是真正物理Cauchy腰数据，再由整个固定g的同一肩方程输运到两真实正圈；帽的inner mixed输入来自这个真实肩，不是另加一个尚未支付的帽边界函数。
+
+对任意角方向b(q)=Σd_j cos(2jq)，精确归一化导数为
+$$
+ \delta\nu=(\nu_e-\omega)\left(b-
+ \frac{\int_0^b(\nu_e-\omega)b\,dq}{\int_0^b(\nu_e-\omega)\,dq}\right).
+$$
+分子中的b(q)为方向函数，积分上限b为固定截止位置。它保留四分转角及真正圆窗，径向度量完全不读e。现有源用中央差分计算残差导数；这个解析恒等式说明未知量的实际含义，不将有限差分当严格Jacobi包络。
+
+全部原双圈mixed/normal/固定方向C、period相关量和单一真实位姿的行都保留。所有接受候选仍检查实际材料gap、真实坐标曲率预算及真实光程。粗角网格会影响实际导数，故最终用独立加密坐标作诊断；有限几何守卫不冒全域证。每次完整evaluate返回后释放旧径向缓存，避免旧metric实例导致失去进程。
+
+公开 [47830995607](https://github.com/Rogerhu12/math-research-public/actions/runs/47830995607)，工作流源8a7d10fac3671c5b4f09d310a159aee63ffac3c0，请求8角/J7→12角/J9，再冻结最终角字作1024/J11独立全接口与真帽审计，并检查不同e下全部选定径向采样逐字相同。此处只登记完整求解入口；尚未读到完整返回。最初原生调用先因重复导入同一monkeypatch而抛TypeError；修正调用后宿主离线，未获得可引用的原生科学返回，不列任何该运行数值。全参数/角阶扩展不能免除连续极限、真正闭合、全时像变及法管要求。
