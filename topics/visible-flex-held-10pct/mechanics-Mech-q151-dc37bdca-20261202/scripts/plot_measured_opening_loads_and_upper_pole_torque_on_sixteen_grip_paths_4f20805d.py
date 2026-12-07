@@ -6,8 +6,12 @@ import io
 import json
 from pathlib import Path
 
-from matplotlib import get_data_path
-from PIL import Image, ImageDraw, ImageFont
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.patches import Rectangle
+from PIL import Image
 
 from plot_measured_fold_spaces_and_grip_prefix_bounds_4f20805d import load_source
 
@@ -78,53 +82,71 @@ def measured_rows(cases, complete, radius):
 
 
 def figure(rows, count, nfull, radius, target):
-    image = Image.new("RGB", (1192, 577), "white")
-    draw = ImageDraw.Draw(image)
-    fontdir = Path(get_data_path()) / "fonts" / "ttf"
-    def font(size, bold=False):
-        return ImageFont.truetype(str(fontdir / ("DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf")), size)
-    ink, soft = "#132d43", "#405669"
-    def put(x, y, value, face, color=ink, anchor="lm"):
-        draw.text((x, y), value, fill=color, font=face, anchor=anchor)
-    title, small, body, heading, value = font(27, True), font(14), font(16), font(18, True), font(17, True)
-    put(30, 38, "Grip loads along the first rotation and return", title)
-    put(30, 75, f"{count} accepted controls   |   {nfull} complete sampled paths   |   {len(rows)-nfull} path prefixes", body, soft)
-    maxima = (max(max(r["plus_open_N_absolute_load"], r["minus_open_N_absolute_load"]) for r in rows),
-              max(r["upper_torque_Nm_absolute_load"] for r in rows))
-    for panel, left in enumerate((30, 617)):
-        put(left, 125, ("Opening force per finger (N)", "Upper-pole torque magnitude (N·m)")[panel], heading)
-        put(left, 153, ("Top: plus finger     Bottom: minus finger", "Second line: equivalent tangential force per finger (N)")[panel], small, soft)
-        put(left, 198, "mm", small)
-        for col, label in enumerate(LABELS):
-            put(left + 52 + 125 * col + 61, 198, label, small, anchor="mm")
-        for i, row in enumerate(rows):
-            ri, ci = divmod(i, 4)
-            x, y = left + 52 + 125 * ci, 221 + 65 * ri
-            if ci == 0:
-                put(left, y + 30, f"{row['thickness_mm']:.1f}", body)
-            fplus, fminus = (row[k + "_absolute_load"] for k in LOADS[:2])
-            torque = row["upper_torque_Nm_absolute_load"]
-            mag = (max(fplus, fminus), torque)[panel]
-            frac = mag / maxima[panel] if maxima[panel] else 0
-            color = ((57, 120, 166), (53, 131, 126))[panel]
-            # Each panel uses its own scale from zero to its measured maximum.
-            fill = tuple(round(250 - (250 - c) * (0.12 + .50 * frac)) for c in color)
-            draw.rectangle((x, y, x + 121, y + 60), fill=fill)
-            if row["complete_first_return"]:
-                draw.rectangle((x, y, x + 121, y + 60), outline=ink, width=3)
-            a, b = ((f"{fplus:.5g}", f"{fminus:.5g}") if panel == 0 else
-                    (f"{torque:.5g}", f"{row['upper_tangential_per_finger_N']:.4g} N"))
-            put(x + 61, y + 18, a, value, anchor="mm")
-            put(x + 61, y + 42, b, body, anchor="mm")
-    put(30, 509, "Outlined cells: complete 0° → 360° → 0° sampled path. Other cells: largest accepted values through the last recorded control.", small, soft)
-    put(30, 538, f"Tangential force assumes equal sharing by two fingers at {1000*radius:g} mm radius: |upper torque| / {2*radius:g} m.", small, soft)
-    best = None
+    dpi = 100
+    ink, secondary = "#172f41", "#415969"
+    panels = (
+        ("Opening force per finger (N)", "First line: plus finger     Second: minus finger", "#86b5d2"),
+        ("Upper-pole torque magnitude (N·m)", "Second line: tangential force per finger (N)", "#84bcb5"),
+    )
+    raw = io.BytesIO()
+    with plt.rc_context({"font.family": "DejaVu Sans", "font.size": 10,
+                         "figure.facecolor": "white", "savefig.facecolor": "white"}):
+        fig, axs = plt.subplots(1, 2, figsize=(11.92, 5.77), dpi=dpi)
+        fig.subplots_adjust(left=.075, right=.982, bottom=.211, top=.678, wspace=.19)
+        fig.text(.033, .955, "Grip loads along the first natural-A rotation and return",
+                 size=19, weight="bold", color=ink, va="top")
+        fig.text(.033, .864, f"{count} accepted controls    ·    {nfull} complete sampled paths    ·    "
+                 f"{len(rows)-nfull} path prefixes", size=11, color=secondary)
+        for panel, (ax, (title, note, endcolor)) in enumerate(zip(axs, panels)):
+            if panel == 0:
+                values = [max(r["plus_open_N_absolute_load"], r["minus_open_N_absolute_load"]) for r in rows]
+            else:
+                values = [r["upper_torque_Nm_absolute_load"] for r in rows]
+            grid = [values[i:i + 4] for i in range(0, len(rows), 4)]
+            cmap = LinearSegmentedColormap.from_list("measured", ["#f1f5f6", endcolor])
+            ax.imshow(grid, cmap=cmap, vmin=0, vmax=max(values) or 1, interpolation="nearest", aspect="auto")
+            ax.text(0, 1.214, title, transform=ax.transAxes, size=13, weight="bold", color=ink)
+            ax.text(0, 1.125, note, transform=ax.transAxes, size=9, color=secondary)
+            ax.set_xticks(range(4), labels=LABELS)
+            ax.set_yticks(range(4), labels=[f"{h:.1f}" for h in THICKNESSES])
+            ax.xaxis.tick_top()
+            ax.tick_params(axis="both", length=0, labelsize=9, colors=ink, pad=5)
+            ax.set_ylabel("Thickness (mm)", color=ink)
+            for spine in ax.spines.values():
+                spine.set_visible(False)
+            for j in range(5):
+                ax.axhline(j - .5, color="white", linewidth=2)
+                ax.axvline(j - .5, color="white", linewidth=2)
+            for i, row in enumerate(rows):
+                y, x = divmod(i, 4)
+                if row["complete_first_return"]:
+                    ax.add_patch(Rectangle((x - .475, y - .475), .95, .95,
+                                           facecolor="none", edgecolor=ink, linewidth=1.5))
+                if panel == 0:
+                    top = f"{row['plus_open_N_absolute_load']:.5g}"
+                    bottom = f"{row['minus_open_N_absolute_load']:.5g}"
+                else:
+                    top = f"{row['upper_torque_Nm_absolute_load']:.5g}"
+                    bottom = f"{row['upper_tangential_per_finger_N']:.4g} N"
+                ax.text(x, y - .16, top, ha="center", va="center", size=11, weight="bold", color=ink)
+                ax.text(x, y + .18, bottom, ha="center", va="center", size=10, color=ink)
+        fig.text(.033, .130, "Outlined cells cover a sampled 0° → 360° → 0° cycle. For an unfinished path, "
+                 "its sampled peak bounds the maximum over that same numerical path from below.", size=8.7, color=secondary)
+        fig.text(.033, .077, f"Tangential force assumes equal sharing by two fingers at {1000*radius:g} mm radius: "
+                 f"|upper-pole torque| / {2*radius:g} m.", size=9, color=secondary)
+        fig.savefig(raw, format="png", dpi=dpi)
+        plt.close(fig)
+
+    # Keep the scientific drawing at full pixel dimensions during palette compression.
+    raw.seek(0)
+    with Image.open(raw) as source:
+        rgb = source.convert("RGB")
+    best = raw.getvalue()
     for colors in (64, 32, 16):
-        buffer = io.BytesIO()
-        image.quantize(colors, dither=Image.Dither.NONE).save(buffer, format="PNG", optimize=True)
-        data = buffer.getvalue()
-        if best is None or len(data) < len(best):
-            best = data
+        encoded = io.BytesIO()
+        rgb.quantize(colors, dither=Image.Dither.NONE).save(encoded, format="PNG", optimize=True)
+        if encoded.tell() < len(best):
+            best = encoded.getvalue()
         if len(best) <= 50000:
             break
     if len(best) >= 5000000:
