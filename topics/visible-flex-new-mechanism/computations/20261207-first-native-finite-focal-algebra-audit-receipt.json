@@ -1,0 +1,23 @@
+{
+  "status": "original_native_algebra_audit_passed",
+  "run": 47939907447,
+  "job": 147050404896,
+  "trigger": "ce13a08ed6861e1fdc104dfeb9fc574c5281f71c",
+  "source_blob": "2227da0ce11c315a30b6903d9c935ef6f4584d68",
+  "kernel_blob": "5f57bd001a7e48c93b8e8bdd01e01dc5e2a97bc1",
+  "config_sha256": "ec65df4521a6c2a8657c5b6f7b268cfa50443eede9680bb3db5276e57455301d",
+  "artifact": {
+    "id": 16114665565,
+    "bytes": 1176,
+    "sha256": "a2f1e43995f5bb3935b9f958ad3accc655f2aaa0f057bc46570ff8f1af9103c0"
+  },
+  "cases": 127,
+  "normal_formula_max_error": 3.3306690738754696e-16,
+  "second_form_formula_max_error": 3.191891195797325e-15,
+  "minimum_actual_minus_inner_eigenvalue_fixed_weights": 0.0043742897629258405,
+  "minimum_actual_minus_inner_eigenvalue_adapted_weights": 0.0009833315936091525,
+  "inner_pass_actual_failures": 0,
+  "actual_sphere_integration_audit_still_required": true,
+  "whole_surface_reach_claimed": false,
+  "completion_claimed": false
+}
