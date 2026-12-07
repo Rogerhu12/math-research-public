@@ -1,0 +1,33 @@
+name: Price the genuine prescribed Enneper velocity over the complete free cap
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-full-real-smaller-enneper-cap-physical-first-velocity-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47769332293
+          name: whole-smaller-free-enneper-disk-world-material-routes-small1075
+          github-token: ${{ github.token }}
+          path: actual
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_project_the_analytic_waist_velocity_on_two_entire_free_caps_and_measure_the_work_of_the_unbalanced_edge_stress.py actual out enneper
+      - uses: actions/upload-artifact@v4
+        with:
+          name: registered-full-physical-enneper-velocity-and-work
+          path: out
