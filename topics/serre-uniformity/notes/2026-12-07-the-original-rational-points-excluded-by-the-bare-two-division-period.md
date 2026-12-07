@@ -6,7 +6,7 @@ Let $E/\mathbf Q$ be non-CM, and let $p>37$ be an original nonsplit-normalizer e
 $$
                          \sqrt D f>p^{3/4-\epsilon}.
 $$
-This applies to every rational $J$ and imposes no numerator, denominator or archimedean height bound. Locally the hypotheses require $p\equiv2\bmod3$ and either $v_2J=4$ or $v_2J\ge14,\ v_2J\equiv2\bmod3$.
+This applies to every rational $J$ and imposes no numerator, denominator or archimedean height bound. Locally the hypotheses require $p\equiv2\bmod3$ and $v_2J\ge14$, $v_2J\equiv2\bmod3$.
 
 | Original branch | Input already available | Scope of the two-division period |
 |---|---|---|
@@ -46,4 +46,4 @@ gives $v(J)=4,8,\text{ or }\ge12$ according as $v(a_1)=1/3,2/3,\text{ or }\ge1$.
 $$
  J=2^8\frac{(1-\lambda+\lambda^2)^3}{\lambda^2(1-\lambda)^2}.
 $$
-If $\lambda$ and $1-\lambda$ are units, their residues are the nontrivial elements of $\mathbf F_4^\times$, giving $v_2J=8+3t$ with $t\ge1$. Otherwise the six cross-ratio transforms give one with positive integral valuation $s$, and $v_2J=8-2s$. Intersecting with the preceding possibilities gives exactly the asserted necessary numerical alternatives. In particular there is no rational cube in this local case, irrespective of the size criterion.
+If $\lambda$ and $1-\lambda$ are units, their residues are the nontrivial elements of $\mathbf F_4^\times$, giving $v_2J=8+3t$ with $t\ge1$. Otherwise the six cross-ratio transforms give one with positive integral valuation $s$, and $v_2J=8-2s$. Intersecting these possibilities leaves $4$ or a valuation at least $14$ congruent to $2\bmod3$. The former is excluded by the unit condition in Freitas–Kraus, Proposition 6, Table 5. In the $e=3$ row the only case giving $v_2J=4$ has $(v_2 c_4,v_2c_6,v_2\Delta_{\min})=(4,6,8)$ and $\widetilde\Delta_{\min}\equiv-1\bmod4$, where the tilde removes the power of $2$. The two-division sign would then be ramified at $2$. This contradicts the unramified quadratic $k_2$ and proves the assertion. The same table is applied to the quadratic twist with $e=3$; a quadratic twist preserves the discriminant square class. In particular there is no rational cube in this local case, irrespective of the size criterion. For each $s\ge2$ the short equation $y^2=x^3+2^s x+1$ locally has the unramified quadratic two-division field (the two-division polynomial reduces to the separable $x^3+1$) and $v_2J=8+3s$. These equations illustrate the local valuation condition only. [Freitas–Kraus, Table 5, $e=3$](https://arxiv.org/pdf/1607.01218#page=31).
