@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "close.py": "3e2141d279b946a6585e8e69dd823b2803bf882d",
+    "directed.py": "d52aaf25ae34a58402f98bb73a23b2589976987b",
+    "shared.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "fill.py": "2c036a2287b3154eda9a6d18983a355b6531a93c",
+    "routes.py": "3639d86031c66d7f20db57ba250859207ad56146"
+  },
+  "archives": {
+    "upper": {
+      "id": 16030097430,
+      "sha256": "f941ea1f48cfc06b224f4533b526f05d31a4a6e954d443fde904fd7602d3fb2f"
+    },
+    "lower": {
+      "id": 16032992323,
+      "sha256": "7225c73e22da07167b6270d49f615e3c07d6020ba832d7ebb8715ecfbbe9ad5c"
+    },
+    "base": {
+      "id": 16035035143,
+      "sha256": "c20e540608f01e1029adaf958d76224f4f14495d6c60dd033c240e134a934741"
+    },
+    "lens": {
+      "id": 16034825775,
+      "sha256": "52bbc5f11d857ed82cfa96f187471387dc9e8e9834ff5cbced67cfd6ebbfe425"
+    }
+  },
+  "hard_cross_all_times_bare_bound": 1.18,
+  "working_radius": 0.375,
+  "hard_and_mixed_diameter_upper": 3.7
+}
