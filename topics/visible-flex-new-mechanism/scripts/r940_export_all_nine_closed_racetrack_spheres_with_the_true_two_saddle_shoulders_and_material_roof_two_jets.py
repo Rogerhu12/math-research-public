@@ -23,7 +23,7 @@ Psol=solve_ivp(lambda v,y:[y[1],(.055*v)**2*y[0]],(0,J+1e-6),[1.,0.],method='DOP
 class Jet:
     """Values, (s,psi), and (ss,s psi,psi psi) partials, evaluated without differencing."""
     def __init__(self,v,s=0.,p=0.,ss=0.,sp=0.,pp=0.):
-        self.c=(np.asarray(v),np.asarray(s),np.asarray(p),np.asarray(ss),np.asarray(sp),np.asarray(pp))
+        self.c=tuple(np.asarray(value,dtype=float) for value in (v,s,p,ss,sp,pp))
     @property
     def v(self): return self.c[0]
     def __neg__(self): return Jet(*(-x for x in self.c))
