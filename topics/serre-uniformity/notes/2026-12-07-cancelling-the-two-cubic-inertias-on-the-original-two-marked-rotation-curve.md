@@ -8,7 +8,7 @@ $$
 $$
 holds if **either** $H_2/k$ is unramified above $2$ **or** the projective inertia of $E[p]$ at $2$ contains an element of order three. In particular it holds whenever $3\nmid v_2J$. There is no bound on the denominator of $J$, and no condition on the actual three-division representation, its cubic partition character, the class number, or the power of three dividing $p+1$. The new case has simultaneous cubic ramification at $2$ in $H_2/k$ and in the original $p$-rotation.
 
-We prove a stronger **integrality** assertion for the product character itself in the latter case. Put $L=3^{v_3(p+1)}$ and let $\rho$ be a faithful character on the full three-primary quotient of the projective Cartan rotation, pulled back to $G_k$. There is a choice $j=\pm1$ with $\Omega=\theta\rho^j$ trivial at $2$. If $\Omega=1$, R2056 already bounds $p$ absolutely. Otherwise $\Omega$ has order $L$. Write $f_\Omega$ for its true prime-to-$p$ ring-class conductor, including $3$. Then
+We prove a stronger **integrality** assertion for the product character itself when **both** $H_2/k$ and the three-primary projective $p$-rotation ramify at $2$. When $H_2/k$ is unramified at $2$, the bare two-division period gives (1) directly. Put $L=3^{v_3(p+1)}$ and let $\rho$ be a faithful character on the full three-primary quotient of the projective Cartan rotation, pulled back to $G_k$. There is a choice $j=\pm1$ with $\Omega=\theta\rho^j$ trivial at $2$. If $\Omega=1$, R2056 already bounds $p$ absolutely. Otherwise $\Omega$ has order $L$. Write $f_\Omega$ for its true prime-to-$p$ ring-class conductor, including $3$. Then
 $$
  \sqrt D\,f_\Omega\le p^{3/4-\epsilon}\quad\Longrightarrow\quad J\in\mathbf Z,
  \qquad f_\Omega\le C f                                                \tag{2}
