@@ -1,0 +1,10 @@
+{
+  "observed_stop": [
+    "results/runs/47754978080/extension-1-read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722/output/actual_return105_650_stop_and_changed_material_trials_after_1722.json",
+    "ead4f27a07ffc3d6ef4c3d0fb73c0564c173d1e8237f98382e471b3bbbea5d0c"
+  ],
+  "previous_worker": [
+    "scripts/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.py",
+    "49293d2b7330d73ad6076d4d8cfe0f47f5e9b97c268ff5dcaa46ccb0e80b3fb4"
+  ]
+}

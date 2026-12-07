@@ -1,6 +1,6 @@
 # 工程交接
 
-Mech-q151-4f20805d-20261202，2026-12-07 05:08 UTC。当前目录为 q151 壳体力学工程。[REPORT 第11节](REPORT.md#11-瓣幅路径与厚度依赖)给出玩法与手力、临界厚度及逃逸垒。[GAPS](notes/global_4f20805d/GAPS.md)逐量区分已通过、有限精度和正在接收的实场。[运行记录](RUN_LOG.md)与[复现入口](REPRODUCE.md)保留各自的源、参数和判据。
+Mech-q151-4f20805d-20261202，2026-12-07 05:37 UTC。当前目录为 q151 壳体力学工程。[REPORT 第11节](REPORT.md#11-瓣幅路径与厚度依赖)给出玩法与手力、临界厚度及逃逸垒。[GAPS](notes/global_4f20805d/GAPS.md)逐量区分已通过、有限精度和正在接收的实场。[运行记录](RUN_LOG.md)与[复现入口](REPRODUCE.md)保留各自的源、参数和判据。
 
 ## 当前工程答案
 
@@ -15,4 +15,4 @@ Mech-q151-4f20805d-20261202，2026-12-07 05:08 UTC。当前目录为 q151 壳体
 
 ## 规则与历史
 
-R100实际双仓拉取于05:08:07.119405／05:08:09.937393 UTC完成（公开／私有）。两仓根README的Git对象依次为 `b9484a599d60e395cafa7258690df32bca330fc2`、`f91824ac60d4bc6180e9920d249caacfde83f714`，公开课题README为 `97184886944bc839ebc52d95162523125f9608c8`，均与上次相同。[双仓原记录](https://github.com/Rogerhu12/math-research-public/blob/14940c317893ac1710271626c80eff8fb5221396/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47601112973/extension-49-rules-refresh/output/rules.json) · [前版交接原文](https://github.com/Rogerhu12/math-research-public/blob/05f34be679165b41487a82f047f8ceeb04662372/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md)
+R101实际双仓拉取于05:37:30.312960／05:37:32.951053 UTC完成（公开／私有）。两仓根README的Git对象依次为 `b9484a599d60e395cafa7258690df32bca330fc2`、`f91824ac60d4bc6180e9920d249caacfde83f714`，公开课题README为 `97184886944bc839ebc52d95162523125f9608c8`，均与上次相同。[双仓原记录](https://github.com/Rogerhu12/math-research-public/blob/82d64260e2c01f5f6043932df7b051c29a7a8f51/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47601112973/extension-50-rules-refresh/output/rules.json) · [前版交接原文](https://github.com/Rogerhu12/math-research-public/blob/05f34be679165b41487a82f047f8ceeb04662372/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/HANDOFF.md)

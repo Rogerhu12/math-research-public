@@ -1,37 +1,39 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "327: read the actual stopped H040 return-105 continuation before changing it; continue the H060 free-end 80-degree measured 8192 half-step from tile2373, preserving the original physical space and acceptance quantities.",
+  "purpose": "328: correct the same held return-105 field with preserved actual trial coordinates, and read five completed local numerical archives without new integration.",
   "jobs": [
     {
-      "name": "read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722",
-      "script": "read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+      "name": "H040-sync-return105-correct-same-650-field-after-direction-replay",
+      "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.json",
+        "{task}/parameters/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.json",
         "--plan-sha256",
-        "322b25a8b72c67a4bbdb5968016365a8f9178b4026578396b60cb737dca55f8f",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H060-fixed-free80-4197-from-the-measured-half-step-and-its-8192-source",
-      "script": "contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.py",
-      "args": [
-        "--request",
-        "{task}/parameters/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.json",
-        "--request-sha",
-        "639d5c4dcc8bf164aad58cd637c5f277e2a10feb4292a88245c4320c9753a234",
+        "35addb44412309b264bc3ec4b7b438e8133a87b9e6b876ae056382fb216c1bdc",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--tile-rings",
+        "4",
         "--minutes",
         "270"
+      ]
+    },
+    {
+      "name": "read-five-measured-held-fields-and-their-material-source-cursors",
+      "script": "read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.json",
+        "--plan-sha256",
+        "9f6408046eead6a5b7e8640ba1bf04f24720d1089e3c82d7a3889892e5475dc6",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

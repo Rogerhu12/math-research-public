@@ -1,0 +1,20 @@
+{
+  "name": "H040-sync-return105-correct-same-650-field-after-direction-replay",
+  "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.json",
+    "--plan-sha256",
+    "35addb44412309b264bc3ec4b7b438e8133a87b9e6b876ae056382fb216c1bdc",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

@@ -249,3 +249,15 @@ H4只恢复原签名material_fields，前8完整试步加载原能／梯度，�
 [入口](scripts/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.py) 18220字节，SHA `f26afa420f2907f64202961562e88b11c1dcb1d7e9bbd9bc851decc721667ae8`；[参数](parameters/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.json) SHA `639d5c4dcc8bf164aad58cd637c5f277e2a10feb4292a88245c4320c9753a234`。按[登记命令](parameters/contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d_job.json)执行。
 
 H4先保存真实stop，即使后续字段核验失败也保留已读结果。H6先核326原运行清单、7个原成员、当前场和两试步；完整全步只读，半步从2373接续。新方向与旧方向使用各自的x/d、父场、方向与材料缓存身份；能量和梯度均按N·mm判步。壳模型冻结后才导入存取器，原模型、指距、物理维数和2×10⁻⁵门不变。
+
+
+### 延续328：五个实际停止档和同650空间的材料校正
+
+当前派发参数为`parameters/extension_jobs_4f20805d.json`。下列两个job沿用原工作流的缓存、源恢复、数组归档和小结果发布。纯读只下载参数登记的五个官方ZIP，核完整ZIP及原成员身份，输出`actual_H040_free75_material_state.json`、`actual_H020_free295_material_state.json`、`actual_H080_free50_material_state.json`、`actual_H080_soft90_material_state.json`、`actual_H080_sync310_material_state.json`；每案的已接受场和未完试步分开记录。
+
+```sh
+python scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py --plan parameters/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.json --plan-sha256 9f6408046eead6a5b7e8640ba1bf04f24720d1089e3c82d7a3889892e5475dc6 --grid-dir work/328-read-grid --out work/328-read-output
+python scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py --plan parameters/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.json --plan-sha256 35addb44412309b264bc3ec4b7b438e8133a87b9e6b876ae056382fb216c1bdc --cache work/328-cache --grid-dir work/328-correct-grid --out work/328-correct-output --tile-rings 4 --minutes 270
+```
+
+物理入口首先核327真实停止记录和326入口签名，恢复306原63件材料积分。九个旧试步若逐字匹配，继续原未完成试步；若不匹配，保留旧件，从原已接受坐标、完整正权8阶梯度和能量生成新的同空间下降方向。新方向与试步在`return105_direction_history/`写入完整坐标、亲本、payload和实际势差，之后的恢复不能仅凭试步编号替代这些身份。原7行、657壳坐标／650允许方向、固定零指移、2×10⁻⁵驻定门及2%相邻门均未改变。大数组留官方存档，重放脚本与哈希留仓库。
