@@ -25,3 +25,5 @@
 
 - [整张解析非实硬盘已有同初径厚度余量的闭初面](results/R940-the-complete-analytic-nonreal-donor-has-a-smooth-closed-initial-cap-with-reach-above-one-tenth-of-its-own-diameter.md)。新固定连续内心集的真正零面 reach>.817、D≤8.11093017578125，P≤3.999 保开领。
 - [指定盒样条相对光顺的同一确定全闭初度量](results/R940-a-fixed-relative-box-spline-regularization-defines-the-complete-smooth-nonreal-initial-metric-with-explicit-geometric-error.md)。零面的世界位移<4×10⁻²³、法差<2×10⁻¹¹、reach≥.814；全时共同 g 仍待求。
+
+- [实际解析整闭参考、八真材料标消元与完整物理链](notes/2026-12-07-an-actual-analytic-whole-closed-reference-and-an-exact-material-marker-parameter-space.md)（数值证据）：47774072370原生9.486s，新参考held κ1.15745/内球D8.13121，组合Jac绝差3.9e−12/伴随5.53e−15；整族另求，不宣硬片或全时reach已保。
