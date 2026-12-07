@@ -408,3 +408,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 09:29:33 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1244：根独立核dyadic/δ全角色权、K₂六次开方、整族除子与原点常数，原完整函数V严格归于单一log y；duplication全分子、固定x二jet、两次p整除归一及真实S²a项核清。补逐点F₂=F₁G₁而不拆对角和。继续全Frobenius/Witt约束；原无穷p门仍开。另09:27:37实际partial clone/pull成功，HEAD9b28e81fa8c413c5cfdca3541a3ce7a1462cde14，两README相对82024a3 diff空，根已读。
+
+### 2026-12-07 09:49:24 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+根09:46:03 UTC以独立Laurent函数环微分实算p=11,17,23,29,41,47,59：D^(p−1)(u²/x)全平方＋有限二log公式、D^(p−2)(1/x)真Cartier原函数、(1+aX)^−1D之完整三jet及a²=0均逐系数成立。保存可复现整数脚本check_native_flex_laurent_identities.js；有限校准不代替一般证明或无穷p目标。
