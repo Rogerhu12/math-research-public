@@ -10,7 +10,7 @@ permissions:
   actions: read
 jobs:
   full:
-    if: ${{ !contains(github.event.head_commit.message, '[torus path audit]') && !contains(github.event.head_commit.message, '[full saddle geometry]') && !contains(github.event.head_commit.message, '[circular seat]') && !contains(github.event.head_commit.message, '[metric clock transport]') }}
+    if: ${{ !contains(github.event.head_commit.message, '[torus path audit]') && !contains(github.event.head_commit.message, '[full saddle geometry]') && !contains(github.event.head_commit.message, '[circular seat]') && !contains(github.event.head_commit.message, '[metric clock transport]') && !contains(github.event.head_commit.message, '[complete returning roof]') }}
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 45
     env:
@@ -233,5 +233,49 @@ jobs:
         if: always()
         with:
           name: normalized-intrinsic-clock-transport-on-the-entire-static-circular-seat-sphere-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 60
+
+  nonconvex-static-carrier:
+    if: contains(github.event.head_commit.message, '[complete returning roof]')
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py
+            /topics/visible-flex-new-mechanism/computations/20261207-one-complete-reversing-nonconvex-carrier-with-equal-mirror-geodesics.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py
+            /topics/visible-flex-new-mechanism/computations/20261207-one-static-wide-circular-seat-carrier-for-a-rotational-metric.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Recover the complete physical hard cauchy rows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16057786721/zip > physical.zip
+          echo 'fd4e8d06fec146247dee811c1d4afd2f64bb6f0affee51808115d31e543622b2  physical.zip' | sha256sum -c -
+          unzip -q physical.zip -d bank
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve the first complete equal-length nonconvex carrier and price its actual parallel geometry
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py)" = '4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py)" = '322fcef3fd7873198483249baebec4792acfe974'
+          python topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py topics/visible-flex-new-mechanism/computations/20261207-one-complete-reversing-nonconvex-carrier-with-equal-mirror-geodesics.json bank result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: whole-reversing-racetrack-carrier-with-equal-mirror-geodesics-${{ github.run_id }}-${{ github.run_attempt }}
           path: result/
           retention-days: 60
