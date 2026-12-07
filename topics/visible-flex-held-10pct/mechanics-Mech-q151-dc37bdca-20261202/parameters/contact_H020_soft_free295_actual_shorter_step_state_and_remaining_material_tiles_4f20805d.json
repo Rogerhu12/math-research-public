@@ -1,0 +1,19 @@
+{
+  "producer": [
+    "scripts/contact_H020_soft_free295_shorter_steps_from_both_measured_4096_trials_4f20805d.py",
+    "849ec61786478ee8affb9a80a836eed0868b27481a6db38d84769cc2989a8d38"
+  ],
+  "producer_job": [
+    "parameters/contact_H020_soft_free295_shorter_steps_from_both_measured_4096_trials_4f20805d_job.json",
+    "64ca31341cf8d488f4315f86c0f4bca8a461e15ef18f267f26c49b1215bc3058"
+  ],
+  "archive": {
+    "run_id": 47692785762,
+    "job_id": 146218903593,
+    "source_commit": "aba3b701357c741c4a7971230ce1223379cbe109",
+    "archive_id": 16017598424,
+    "archive_name": "q151-extension-47692785762-1-contact-H020-soft-free295-shorter-Armijo-from-two-complete-4096-trials",
+    "archive_bytes": 316018,
+    "archive_sha256": "97f7a2f4c487a2783ca27b837efe3a879c2ad387b660fdd6c016c5d8e09cc15d"
+  }
+}

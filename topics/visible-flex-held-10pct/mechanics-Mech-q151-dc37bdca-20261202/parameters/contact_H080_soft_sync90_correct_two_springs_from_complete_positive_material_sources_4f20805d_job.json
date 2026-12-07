@@ -1,0 +1,20 @@
+{
+  "name": "H080-soft-sync90-correct-two-springs-and-measured-positive-material-force",
+  "script": "contact_H080_soft_sync90_correct_two_springs_from_complete_positive_material_sources_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/contact_H080_soft_sync90_correct_two_springs_from_complete_positive_material_sources_4f20805d.json",
+    "--request-sha",
+    "bbb90ed8b747b7ad36c916ef106253558e502cc4d5a6aa6525aa4bdf086e440c",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

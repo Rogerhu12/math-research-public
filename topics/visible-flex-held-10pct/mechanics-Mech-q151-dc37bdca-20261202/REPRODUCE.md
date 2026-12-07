@@ -358,3 +358,12 @@ H6入口`contact_H060_fixed_free80_actual_8192_correction_and_remaining_material
 ### 第309批：复用完整正权起始梯度
 
 `contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.py`在首次NumPy导入前沿第308批已成功的数值设置启动。参数逐SHA绑定原数学入口、原材料请求、完整测量结果及另存的原manifest；官方ZIP逐文件、逐raw数组核身份后恢复12个初始材料成员。相同原x的G3／G5正权4／8积分直接读已完成记录。只有后续实际新试形才积分，并在原1830×1824空间按总势下降校正；通过的终态才读取原两张面网。原历史manifest路径、首发提交和稳定副本在[309来源](results/source_receipts/public_batch_309_launch_sources_4f20805d.json)中并列，三者使用同一原始SHA。
+
+
+### 第310批：原积分游标、完整窗定义及两簧校正
+
+H2软自由295°的`contact_H020_soft_free295_actual_shorter_step_state_and_remaining_material_tiles_4f20805d.py`先把真实当前场、原已完成两试形、短步历史和每一完整／部分材料组写成小JSON；仅在档案确有相符Timeout及当前余块时，调用原297入口的`--checkpoint`，使用原申请哈希与2218块顺序。
+
+H8固定自由50°的`contact_H080_fixed_free50_positive_sources_with_the_two_signed_K36_windows_4f20805d.py`从同一原档的工作矩阵、自然矩阵与受理场互核两宽窗定义。原位置、两垫、六方向、原owner等式及后续半／四分之一半径窗均保留；末级1875×1869控制不变，并输出实际重建值与存值的差。
+
+H8软同步90°的`contact_H080_soft_sync90_correct_two_springs_from_complete_positive_material_sources_4f20805d.py`逐SHA恢复13个原材料成员，651物理坐标、644壳方向和两条行程共同组成646维投影。原x不重复积分；新试步按原真势与13个Armijo步长判断，终态核四源和原面网。三件均保留2×10⁻⁵驻定与2%相邻门。[参数、源文件和官方档](results/source_receipts/public_batch_310_launch_sources_4f20805d.json)

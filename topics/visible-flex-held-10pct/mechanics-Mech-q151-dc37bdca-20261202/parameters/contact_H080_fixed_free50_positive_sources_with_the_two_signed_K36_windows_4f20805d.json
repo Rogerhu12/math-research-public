@@ -1,0 +1,31 @@
+{
+  "positive_request": [
+    "parameters/contact_H080_fixed_free50_positive_shoulder_sources_at_its_measured_1024_field_4f20805d.json",
+    "58f90b6953273d74da50f29a519c49d09ade0a5659dfbc81036ae287850d0851"
+  ],
+  "positive_entry": [
+    "scripts/contact_H080_fixed_free50_positive_shoulder_sources_at_its_measured_1024_field_4f20805d.py",
+    "4dbecced3e76b462ac0c98b189aa71f7084be7c5e4ebeeacc060c5da221d7a03"
+  ],
+  "previous_stop": {
+    "source": "1ab8bebf3dd596e495bc50930743b29b01b30cd5",
+    "member": "results/runs/47718558560/extension-1-H080-fixed-free50-positive-shoulder-sources-at-measured-1869-field/output/stop_1869_positive_shoulder_sources.json",
+    "sha256": "b6344d747ce0692c2f9cf08d40c3c5ce0198e650d9ce23b93faf44b4395f3687"
+  },
+  "original_archive": {
+    "run_id": 47638598702,
+    "job_id": 146047556773,
+    "source_commit": "706ec2d8d022daa48318eee110c58008cb04d1f0",
+    "archive_id": 15984747002,
+    "archive_name": "q151-extension-47638598702-1-contact-H080-fixed-free50-two-windows-with-registered-K36-equator",
+    "archive_sha256": "a2c4bc6d3aeca23b5a5cc447510f2ddcd780ffe49276d0bcb082e3a410d2d568",
+    "archive_bytes": 247296
+  },
+  "original_member_hashes": {
+    "new_material_work/identity.json": "ba8d3fab3ac972371b347d431b39dd895136762b66235494d9373ae77f9cfb10",
+    "new_natural_frame/identity.json": "dc4e8e190e86cce94e06ce9d8e007e2526d2ac48c88ebb928637d2f12daabb7a",
+    "peak_field/progress.json": "802a4b4f01839f1085298d95ea612692eb034282c95076b46e3807ca3b022abe",
+    "actual_50_membrane_displacement_comparison.json": "8ccfb4dde1a9d0ce6f808aeed3874eca6b545824826b93f8cdf9450d33ee6b79"
+  },
+  "original_parent_plan": "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07"
+}

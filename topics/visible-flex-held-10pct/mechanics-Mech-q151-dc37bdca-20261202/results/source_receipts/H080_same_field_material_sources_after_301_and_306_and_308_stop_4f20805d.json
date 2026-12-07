@@ -1,0 +1,262 @@
+{
+  "schema": "q151-measured-material-source-comparison-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "scope": "Completed ordinary numerical originals and source-by-source acceptance; no new equilibria inferred.",
+  "sources": {
+    "sync310": {
+      "path": "results/runs/47704104686/extension-1-contact-H080-sync-return310-two-sources-at-actual-3599-field/output/actual_return310_same_3599_field_independent_material_rules.json",
+      "bytes": 10458,
+      "sha256": "eb4e1e81b1529e7c51c043ac55d4e128073febb6ab78764cfeb77f0568cc5d58",
+      "git_blob": "45b441494904486f829f2bb301dad878018ba3fc",
+      "source_commit": "1ab8bebf3dd596e495bc50930743b29b01b30cd5"
+    },
+    "softsync90": {
+      "path": "results/runs/47717105722/extension-1-H080-soft-sync-out90-actual-material-4-8-comparisons/output/positive_material_rules_and_measured_held_field.json",
+      "bytes": 15534,
+      "sha256": "2ab532e793687fa7833a4d72cb4571185a3e5fea4f0aba3f67ad3d7e56a04413",
+      "git_blob": "5f286c47e2c48fe10ae4e8397685788be8fed912",
+      "source_commit": "1ab8bebf3dd596e495bc50930743b29b01b30cd5"
+    },
+    "free50_stop": {
+      "path": "results/runs/47718558560/extension-1-H080-fixed-free50-positive-shoulder-sources-at-measured-1869-field/output/stop_1869_positive_shoulder_sources.json",
+      "bytes": 4641,
+      "sha256": "b6344d747ce0692c2f9cf08d40c3c5ce0198e650d9ce23b93faf44b4395f3687",
+      "git_blob": "70048accf9aa2dc6f418493a33699a8f6ad4d707",
+      "source_commit": "1ab8bebf3dd596e495bc50930743b29b01b30cd5"
+    },
+    "sync310_script": {
+      "path": "scripts/contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.py",
+      "bytes": 14458,
+      "sha256": "3ad1f7d7c222769200ee09b6029d4ea2b36a50ff677a89aa17c27e457879b08b",
+      "git_blob": "1a7f61e76c38ea876e6c38ebc14045900cfbcdbd",
+      "source_commit": "ec6a392e56790da071b4bf8cb15d94b58659cebe"
+    }
+  },
+  "limits": {
+    "stationarity": 0.00002,
+    "adjacent_relative": 0.02
+  },
+  "H080_fixed_sync_return310": {
+    "run_id": 47704104686,
+    "job_id": 146254628403,
+    "source_commit": "eda957b463aaff3155c62493f1f2705788ab1ff6",
+    "artifact": {
+      "id": 16017208690,
+      "bytes": 96027,
+      "sha256": "37b7daf60c4818520165e598da62826e84762447d7466e8b18c705333b336e0e"
+    },
+    "x": "e8f02862fcae450032435d687302888d224ef31071c7a3260081944619c43410",
+    "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "operator": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+    "physical_coordinates": 3606,
+    "allowed_directions": 3599,
+    "old_G5_2048_projected_inf": 4.4417819334006644e-8,
+    "new_G5_4096_projected_inf": 0.0002790127595686846,
+    "stationary": false,
+    "six_observable_comparisons": {
+      "membrane_J": {
+        "parent": 0.009940260290730507,
+        "current": 0.009940260292481821,
+        "absolute_difference": 1.7513143713010493e-12,
+        "relative_to_current": 1.7618395492375907e-10,
+        "within_two_percent": true
+      },
+      "bending_J": {
+        "parent": 0.09246684672480347,
+        "current": 0.0924668585270206,
+        "absolute_difference": 1.1802217134149195e-8,
+        "relative_to_current": 1.2763726725614193e-7,
+        "within_two_percent": true
+      },
+      "shell_J": {
+        "parent": 0.10240710701553399,
+        "current": 0.10240711881950243,
+        "absolute_difference": 1.1803968441581603e-8,
+        "relative_to_current": 1.1526511611352602e-7,
+        "within_two_percent": true
+      },
+      "middle_max_abs_strain": {
+        "parent": 0.0026579470413417064,
+        "current": 0.0026579470413417064,
+        "absolute_difference": 0,
+        "relative_to_current": 0,
+        "within_two_percent": true
+      },
+      "exterior_max_abs_strain": {
+        "parent": 0.014671287894800985,
+        "current": 0.014671287894800985,
+        "absolute_difference": 0,
+        "relative_to_current": 0,
+        "within_two_percent": true
+      },
+      "interior_max_abs_strain": {
+        "parent": 0.019290086302058113,
+        "current": 0.019290086302058113,
+        "absolute_difference": 0,
+        "relative_to_current": 0,
+        "within_two_percent": true
+      }
+    },
+    "reaction_comparisons": {
+      "drive_torque_Nm": {
+        "parent": -0.40436441669656403,
+        "current": -0.40436441669656403,
+        "absolute_difference": 0,
+        "relative_to_current": 0,
+        "within_two_percent": true
+      },
+      "upper_drive_torque_Nm": {
+        "parent": -0.19891951587493747,
+        "current": -0.1989195159386061,
+        "absolute_difference": 6.366862592699363e-11,
+        "relative_to_current": 3.200722946995513e-10,
+        "within_two_percent": true
+      },
+      "lower_drive_torque_Nm": {
+        "parent": -0.20544490082162656,
+        "current": -0.20544490075795793,
+        "absolute_difference": 6.366862592699363e-11,
+        "relative_to_current": 3.0990609011028186e-10,
+        "within_two_percent": true
+      }
+    },
+    "per_finger_N": [
+      13.270741039741251,
+      13.26559213178124
+    ],
+    "upper_torque_Nm": -0.1989195159386061,
+    "lower_torque_Nm": -0.20544490075795793,
+    "total_torque_Nm": -0.40436441669656403,
+    "amplitude_ratio": 1.3959242416093622,
+    "new_stationary_points": 0,
+    "G3_2048_measured_at_this_field": false,
+    "reason": "The original loop saves G5/4096 then stops because that source is not stationary; its subsequent G3/2048 branch has not run. Do not substitute old 3584-field gradients."
+  },
+  "H080_soft_sync90": {
+    "run_id": 47717105722,
+    "job_id": 146295903339,
+    "source_commit": "4f10b2a19efdf7b305a74f2693211977883e549d",
+    "artifact": {
+      "id": 16018040253,
+      "bytes": 102564,
+      "sha256": "cf036cbe2bb99dabfd712cf7f6e1d84899ab2b650cc51c6ee2e1ec34cdb0ce96"
+    },
+    "x": "64f71f8ebe546c4e29a03abcc3830ea86144f82e48afc248023d9532aad5a2a0",
+    "d": "887fbdf258e1c3d93fa009a2078ec2db22b34600bf3661394cdc6d92acf8f83f",
+    "physical_coordinates": 651,
+    "allowed_shell_directions": 644,
+    "spring_travels": 2,
+    "projected_force_size": 646,
+    "accepted_updates": 0,
+    "measurements": {
+      "G34": {
+        "source_rule": "g3t512_rect4",
+        "x": "64f71f8ebe546c4e29a03abcc3830ea86144f82e48afc248023d9532aad5a2a0",
+        "d": "887fbdf258e1c3d93fa009a2078ec2db22b34600bf3661394cdc6d92acf8f83f",
+        "projected_inf": 0.0033061133772241836,
+        "stationary": false,
+        "energies_J": {
+          "membrane_J": 0.0010436700559528108,
+          "bending_J": 0.08972250527637415,
+          "shell_J": 0.09076617533232696,
+          "total_potential_J": 0.19070875071124604
+        }
+      },
+      "G38": {
+        "source_rule": "g3t512_rect8",
+        "x": "64f71f8ebe546c4e29a03abcc3830ea86144f82e48afc248023d9532aad5a2a0",
+        "d": "887fbdf258e1c3d93fa009a2078ec2db22b34600bf3661394cdc6d92acf8f83f",
+        "projected_inf": 0.0033056937096347903,
+        "stationary": false,
+        "energies_J": {
+          "membrane_J": 0.0010436700565016406,
+          "bending_J": 0.08972250541634813,
+          "shell_J": 0.09076617547284976,
+          "total_potential_J": 0.19070875085176886
+        }
+      },
+      "G54": {
+        "source_rule": "g5t512_rect4",
+        "x": "64f71f8ebe546c4e29a03abcc3830ea86144f82e48afc248023d9532aad5a2a0",
+        "d": "887fbdf258e1c3d93fa009a2078ec2db22b34600bf3661394cdc6d92acf8f83f",
+        "projected_inf": 0.003306113616687707,
+        "stationary": false,
+        "energies_J": {
+          "membrane_J": 0.0010436700559434038,
+          "bending_J": 0.08972250536012105,
+          "shell_J": 0.09076617541606445,
+          "total_potential_J": 0.19070875079498353
+        }
+      },
+      "G58": {
+        "source_rule": "g5t512_rect8",
+        "x": "64f71f8ebe546c4e29a03abcc3830ea86144f82e48afc248023d9532aad5a2a0",
+        "d": "887fbdf258e1c3d93fa009a2078ec2db22b34600bf3661394cdc6d92acf8f83f",
+        "projected_inf": 0.003305693949098312,
+        "stationary": false,
+        "energies_J": {
+          "membrane_J": 0.0010436700564922336,
+          "bending_J": 0.08972250550009503,
+          "shell_J": 0.09076617555658725,
+          "total_potential_J": 0.19070875093550632
+        }
+      }
+    },
+    "projected_4_to_8_differences": {
+      "G5_4_to_8": 4.196675893640726e-7,
+      "G3_4_to_8": 4.196675893640726e-7
+    },
+    "independent_radial_comparisons": {
+      "membrane_J": {
+        "parent": 0.0010436700565016406,
+        "current": 0.0010436700564922336,
+        "absolute": 9.40697172935323e-15,
+        "relative": 9.013357881484101e-12,
+        "within_2pct": true
+      },
+      "bending_J": {
+        "parent": 0.08972250541634813,
+        "current": 0.08972250550009503,
+        "absolute": 8.374689830503712e-11,
+        "relative": 9.333990155340503e-10,
+        "within_2pct": true
+      },
+      "shell_J": {
+        "parent": 0.09076617547284976,
+        "current": 0.09076617555658725,
+        "absolute": 8.373748916490342e-11,
+        "relative": 9.225627129425337e-10,
+        "within_2pct": true
+      },
+      "total_potential_J": {
+        "parent": 0.19070875085176886,
+        "current": 0.19070875093550632,
+        "absolute": 8.373746140932781e-11,
+        "relative": 4.390855741991937e-10,
+        "within_2pct": true
+      }
+    },
+    "per_finger_N": [
+      9.981416143423274,
+      9.981416143422326
+    ],
+    "finger_travel_mm": [
+      9.981416143478308,
+      9.981416143478315
+    ],
+    "spring_J": 0.09962866822928945,
+    "contact_J": 0.0003139071496296293,
+    "amplitude_ratio": 0.11076527872136085,
+    "all_positive_rules_stationary": false,
+    "interpretation": "Same original field measured only; four positive rules agree closely with each other but all fail the original stationarity gate. Existing old-face spatial errors remain open until actual source correction and same-field face readback."
+  },
+  "H080_fixed_free50_stop": {
+    "actual_type": "ValueError",
+    "actual_error": "Changed mathematical field or rule",
+    "new_positive_material_integral_started": false,
+    "stage": "Original K36 six-direction material-work owner restoration",
+    "next": "Replay the two original signed K36 window dictionaries while preserving exact registered owner and array checks; then continue the unchanged 1875 by 1869 positive-source task."
+  },
+  "new_held_path_controls": 0,
+  "already_accepted_spatial_comparisons_retained": true
+}

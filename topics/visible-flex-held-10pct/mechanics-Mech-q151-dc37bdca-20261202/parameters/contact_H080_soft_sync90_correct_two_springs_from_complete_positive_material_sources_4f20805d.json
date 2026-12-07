@@ -1,0 +1,28 @@
+{
+  "producer": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "physical_plan": [
+    "parameters/H080_soft_sync_out90_positive_material_subdomains_at_the_measured_field_4f20805d.json",
+    "ee3e43d05e596284395d42a6461b7a1d8f04d229e8d05c968db87dd7ee109171"
+  ],
+  "original_manifest": [
+    "results/source_receipts/contact_H080_soft_sync_out90_complete_306_positive_material_source_manifest_4f20805d.json",
+    "c10008cbfd425b24689c156e523f2598d162f0367e2fced6d3b13ea14a983554"
+  ],
+  "measured_document": [
+    "results/runs/47717105722/extension-1-H080-soft-sync-out90-actual-material-4-8-comparisons/output/positive_material_rules_and_measured_held_field.json",
+    "2ab532e793687fa7833a4d72cb4571185a3e5fea4f0aba3f67ad3d7e56a04413"
+  ],
+  "run_request_sha256": "afa77778cdce291696cf2c4a3ecdef06ceecde10eb7e14366f9f3a0ed3756efd",
+  "original_archive": {
+    "run_id": 47717105722,
+    "job_id": 146295903339,
+    "source_commit": "4f10b2a19efdf7b305a74f2693211977883e549d",
+    "archive_id": 16018040253,
+    "archive_name": "q151-extension-47717105722-1-H080-soft-sync-out90-actual-material-4-8-comparisons",
+    "archive_bytes": 102564,
+    "archive_sha256": "cf036cbe2bb99dabfd712cf7f6e1d84899ab2b650cc51c6ee2e1ec34cdb0ce96"
+  }
+}
