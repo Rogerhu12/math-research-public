@@ -1,0 +1,68 @@
+name: sha-pair-053b0974-source-sync
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sha-pair-053b0974-source-sync.yml'
+      - 'topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/notes/source-sync-request.txt'
+permissions:
+  contents: read
+concurrency:
+  group: sha-pair-053b0974-source-sync
+  cancel-in-progress: false
+jobs:
+  read-source-heads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SOURCE_TOKEN: ${{ secrets.MR_TOKEN }}
+    steps:
+      - name: Actual sparse source clones and pulls
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, subprocess, base64, json, tempfile, time
+          from pathlib import Path
+          from datetime import datetime, timezone
+          token = os.environ.get('SOURCE_TOKEN', '')
+          if not token:
+              raise RuntimeError('Required MR_TOKEN source-read secret is unavailable')
+          env = dict(os.environ)
+          env.update(GIT_TERMINAL_PROMPT='0', GIT_CONFIG_COUNT='3',
+                     GIT_CONFIG_KEY_0='http.https://github.com/.extraheader',
+                     GIT_CONFIG_VALUE_0='AUTHORIZATION: basic '+base64.b64encode(('x-access-token:'+token).encode()).decode(),
+                     GIT_CONFIG_KEY_1='gc.auto', GIT_CONFIG_VALUE_1='0',
+                     GIT_CONFIG_KEY_2='pack.threads', GIT_CONFIG_VALUE_2='1')
+          topic = 'topics/rank2-sha-two-curves-infinitely-many-p'
+          pins = {
+              'math-research-public': {'README.md': 'b9484a599d60e395cafa7258690df32bca330fc2',
+                                      topic+'/README.md': '4efd0d91f756df1546b584bfcb5a0b57dd2a821b'},
+              'math-research': {'README.md': 'f91824ac60d4bc6180e9920d249caacfde83f714'}
+          }
+          with tempfile.TemporaryDirectory(prefix='sha-pair-source-') as work:
+              for repo in ('math-research-public', 'math-research'):
+                  path = Path(work)/repo
+                  subprocess.run(['git', 'clone', '--quiet', '--filter=blob:none', '--sparse', '--single-branch', '--branch', 'main', '--no-tags', 'https://github.com/Rogerhu12/'+repo+'.git', str(path)], env=env, check=True, timeout=300)
+                  for attempt in range(3):
+                      try:
+                          subprocess.run(['git', 'pull', '--ff-only', '--no-stat', '--no-tags', '--quiet', 'origin', 'main'], cwd=path, env=env, check=True, timeout=180)
+                          break
+                      except (subprocess.SubprocessError, OSError):
+                          if attempt == 2:
+                              raise
+                          time.sleep(10*(attempt+1))
+                  def out(args):
+                      return subprocess.check_output(['git', *args], cwd=path, env=env, text=True, timeout=60).strip()
+                  observed = {}
+                  for file, expected in pins[repo].items():
+                      subprocess.check_output(['git', 'show', 'HEAD:'+file], cwd=path, env=env, timeout=60)
+                      observed[file] = out(['rev-parse', 'HEAD:'+file])
+                  receipt = {'repo': repo, 'actual_pull': True, 'actual_pull_read': out(['rev-parse', 'HEAD']),
+                             'observed_utc': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC'),
+                             'rule_blobs': observed, 'rules_unchanged': observed == pins[repo],
+                             'status': out(['status', '--porcelain']), 'executor': 'GitHub Actions'}
+                  print('SOURCE_SYNC_RECEIPT '+json.dumps(receipt, sort_keys=True), flush=True)
+                  if observed != pins[repo]:
+                      raise RuntimeError('Source rules changed: root must read only the corresponding diff')
+          PY

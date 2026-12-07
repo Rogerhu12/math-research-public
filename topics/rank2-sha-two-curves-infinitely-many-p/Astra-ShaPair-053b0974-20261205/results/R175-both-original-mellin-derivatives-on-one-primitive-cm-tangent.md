@@ -83,3 +83,8 @@ For the infinitely many candidate split primes with \(\chi_{137}(p)=1\), the two
  \end{aligned}                                                     \tag{4}
 \]
 In fact (3) and R165 give a diagonal pair of evaluations on the **whole** two normalized families, with the nonzero branch exchanged in the two rows. The scalar \(d_0\) is fixed and algebraic with the preceding finite-field certificate. Thus the two true tests can be compared inside one primitive weight-one eigenspace and one ordinary tangent. The place 2281 certifies the characteristic-zero constant and makes no assertion about the usual group at that study prime. The formulas do not establish nonzero first derivative on either fixed test for infinitely many study primes. Neither a generalized eigenform with a nonzero Fourier coefficient nor the nonzero reference constant alone decides those evaluations.
+
+
+## Reproducible reference computation
+
+Run `node scripts/r175-common-137-tangent-reference.mjs` with no arguments. Its source blob is `5efe8dd00a25ddbf7a1000bbe4d22c178a5e061c`. Root executed the complete assertion body in V8 and independently matched all 55 original A219 coefficients against commit `d3156efc79538ee52bac7ebd6e41f9219f26e5ff`; the global reviewer independently recomputed the field calculation. The fixed field, point, seven-value prefix and final nonzero sum are given in the proof above. The removed reproducible receipt had SHA-256 `5726699037ddb547636d5ab85b5a3a92049814fff5b679c880092c7b557360ce`; no generated certificate is retained, in accordance with repository rule 15.

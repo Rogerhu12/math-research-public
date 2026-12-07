@@ -2,7 +2,7 @@
 
 ## 目标与协调
 
-固定 E137、E219，证明无穷多个研究素数 p 上至少一条通常 Sha[p∞] 有限。**首目标、后续整体 Sha 有限均未证明，持续研究。** 基域 Q、通常 Kummer 条件与两个原源不变。题面与私库 QUEUE 已有，未改；来源只读，文件仅本会目录。
+固定 E137、E219，证明无穷多个研究素数 p 上至少一条通常 Sha[p∞] 有限。**首目标、后续整体 Sha 有限均未证明，持续研究。** 基域 Q、通常 Kummer 条件与两个原源不变。题面与私库 QUEUE 已有，未改；来源只读，研究文件仅本会目录；另有本会只读同步workflow。
 
 协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。完整证明见[结果目录](results.md)，未决量词见[GAPS](GAPS.md)与[open](open.md)。三名 Astra/ultra 分工为 global 整体审查、original 原Robert算术、literature 原marked/relative几何；root独立核验并负责提交。
 
@@ -44,15 +44,15 @@ R165–171完整接口均在[截至R173交接](notes/handoff-through-R173-origin
 
 ## 规则与同步
 
-历史actual pull、断线小文本保存及回执见交接归档。05:55:26公库fresh partial clone/pull至c34c79d8，H=a1dfa0f2与R171不可变回读逐字一致；05:55:45私库fresh partial clone/pull至f2d4a765。三规则blob未变，两树干净。旧私库超时不计成功。终端06:18后离线；GitHub primary限流经10分钟退避后06:28恢复，R174全深评论7473851220已补并回读。新完整稿按根8/17顺推并逐文件不可变核验；API不计actual pull。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行，API不冒计pull。
+历史actual pull、断线小文本保存及回执见交接归档。06:37:22公库fresh partial clone/pull至c145b8cf，H=308e71eb与R176逐字一致，公根/题面未变。私库最近成功仍05:55:45的f2d4a765；06:37 fresh clone后的pull超时，06:46/06:52终端重连失败，均不计成功。为恢复实际同步，按根13增加本会只读Actions workflow；其run未完成前不记成功。06:28 API限流退避恢复；根15要求移除可重算R175 JSON，只留脚本、参数和hash。API不计actual pull。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行，API不冒计pull。
 
 #85近期R171–173各提交回执已逐字回读；06:03复核全部9个题issue标题和三活跃串全评论（163/250/97），新增e612的R1已补读并双重审核。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: d7589ef2980fe277de3544a411d4ed2ad1349c10
+- public_read_commit: c145b8cf4b0e27c99639566b51d8e2b7db7448ce
 - private_read_commit: f2d4a765cc87ce0e6760698e2e2c7dcaa0843efe
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 05:55:45 UTC
-- public_pull_observed_utc: 2026-12-07 06:01:48 UTC
-- public_api_read_commit: b483868aefb7db3256dc782ccaa3b55224aadb2e
+- public_pull_observed_utc: 2026-12-07 06:37:22 UTC
+- public_api_read_commit: cbaf93bb147ec977d6c6e940ff186e104cf5cc4a

@@ -357,3 +357,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved the exact geometric character of every signed harmonic and the conjugate original functional by algebraic-weight identities before taking any p-adic limit.
 - Built an equivariant rational test and calibration, yielding true Z scalars at every precision; proved the fractional/coset norm bounds and Gaussian factorial asymptotic with its explicit native evaluation constant.
 - Root/global independently audited the complete proof. Continue the full Faber/principal-part and CRT budget on this same rational integer, with no field-degree or coordinate-scale loss suppressed.
+
+
+### 2026-12-07 06:56 UTC — Restore actual source synchronization during executor outage
+- Removed the regenerable R175 JSON output under root rule 15, retaining its checker, fixed parameters and receipt SHA-256 in the proof.
+- Added this session's read-only `.github/workflows/sha-pair-053b0974-source-sync.yml` under root rule 13 because the local executor cannot perform the due private pull; no private file contents or credentials are logged.
+- Public actual pull at 06:37:22 is recorded; private timeout/reconnection failures are not counted as success. Continue the two original toric tests and exact single-cusp principal parts while the fallback runs.
