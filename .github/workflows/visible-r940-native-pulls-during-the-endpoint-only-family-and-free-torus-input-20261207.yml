@@ -1,4 +1,4 @@
-name: Continue actual dual pulls through the endpoint only family and free torus input
+name: Continue actual dual pulls during the complete nonconvex and analytic cap solves
 on:
   push:
     branches: [main]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: write
 concurrency:
-  group: visible-r940-native-pulls-astra-4fe8b2c7-20261207-0915
+  group: visible-r940-native-pulls-astra-4fe8b2c7-20261207-1350
   cancel-in-progress: false
 jobs:
   session-native-pulls:
@@ -64,13 +64,13 @@ jobs:
         run: |
           python3 - <<'PY'
           import json,os,urllib.request
-          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47751626644'
+          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47788029494'
           headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
           with urllib.request.urlopen(urllib.request.Request(base,headers=headers),timeout=60) as response:
               old=json.load(response)
-          if old['head_sha']!='965cc545b0668474a3997947b298389ee798404d':
+          if old['head_sha']!='e8a17a4d7c6add8c1e9c1ff2cfd033ae7b2ba367':
               raise ValueError('Superseded native session identity changed')
-          if old['path']!='.github/workflows/visible-r940-native-pulls-through-the-three-new-whole-surface-inputs-20261207.yml':
+          if old['path']!='.github/workflows/visible-r940-native-pulls-during-the-endpoint-only-family-and-free-torus-input-20261207.yml':
               raise ValueError('Superseded run is not the authorized own native maintainer')
           if old['status']!='completed':
               with urllib.request.urlopen(urllib.request.Request(base+'/cancel',data=b'',headers=headers,method='POST'),timeout=60) as response:
@@ -89,7 +89,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: native-session-pulls-through-endpoint-only-family-and-free-torus-input
+          name: native-session-pulls-through-complete-nonconvex-and-analytic-cap-solves
           path: |
             native-session-pull-receipts/
             native-bootstrap-pull-receipt/
@@ -98,4 +98,4 @@ jobs:
 
 # Finite 320-minute replacement. The previous session maintainer stays active until the new actual dual pull succeeds.
 
-# Replacement prepared at 2026-12-07 09:15 UTC; only retire run 47751626644 after the new real dual-pull receipt.
+# Existing registered host replacement prepared at 2026-12-07 13:46 UTC; only retire run 47788029494 after the new real dual-pull receipt.
