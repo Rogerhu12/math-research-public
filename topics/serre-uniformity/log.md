@@ -421,3 +421,5 @@ primitive PS已推ae5247b312af7b9e9b827df2cdf3fe888531fada，正文5ff8c61a5ffb5
 root全文审ab63eef9/c232e570共22,974字符；独核不同分圆零点的Kummer独立、两个整数指数行、有理零的完整范数、所有惰处及3/p分母、各split处同一真实相位和首p系数界。证明不需Padé行列式指定非零，初等线性代数完整写出。符号对角大小统一使用绝对值；负对角直接落大|V|分支。首p的Oε(p logp)门与旧上界同量级，尚未比较可用常数，绝不记作消去原输入。
 改写前H9413B/open29600B逐字归档于through-R2114-split-residues两档；open只缩已证四节导航，全部未付段保留。split-residue正式已推eb9706485314c37e175fb8fc8cc97a10b8d53321，完整七文件blob已确认。21:04执行器再断线、21:05 app API403时继续全文推导，恢复后新clone接续。
 2026-12-07 21:06:26/32 UTC，root恢复后两个新partialclone分别actual git pull --rebase成功；公库已读HEAD10ddce16c1191c02ff49da57ed50973afd5949da，私库已读HEAD22e9d6f7f17eb54cb3a66a0741d6c74b0938e3bc，完整stdout均已读。公根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，私根仍f91824ac60d4bc6180e9920d249caacfde83f714，差异全空；QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本题仍本会话进行中。21:04旧私库session在exec断线后失败，未冒充成功；21:05 Actions回退因API403未启动，21:06改走实际native成功。下一双库pull≤21:55 UTC。
+
+2026-12-07 21:09:06 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADa2df4a7a981e1011faaa5490cf553e3b38fa1972；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
