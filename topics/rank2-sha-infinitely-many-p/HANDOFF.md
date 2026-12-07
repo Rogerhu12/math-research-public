@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中，未完成。** 完成标准：固定E/Q秩≥2或固定有限族、无穷不同p的整个通常Sha[p∞]有限。不得以阶段结论、逐p辅助密度、有限校准或环境故障收尾。
 
-最新正式 **R1263**。[截至R1261交接](notes/2026-12-07-handoff-through-r1261.md)与[完整open归档](notes/2026-12-07-open-through-r1261.md)逐字保留旧页和全部归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)均有效。禁止重做已登记结论。
+最新正式 **R1264**。[截至R1261交接](notes/2026-12-07-handoff-through-r1261.md)与[完整open归档](notes/2026-12-07-open-through-r1261.md)逐字保留旧页和全部归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)均有效。禁止重做已登记结论。
 
 ## 已付的整个原算术门
 
@@ -40,7 +40,10 @@ q=p²,M=q−1；第一p²野层z=y^M，R=O[(Fq,+)]，m_T=Rz自由，z(z−p)^M=p
 因此普遍f_low,+∈p²、f_low,−∈p³，f_high,+∈p、f_high,−∈p²，**两源∂af_low∈p²**。原第三位的normal项现在单独消。坏usual迫正第二窗口p⁴,p³,p²,p，负p⁵,p⁴,p³,p²,p；第一窗口同递减。特别 **正f_(p−1)非p⁴或负非p⁵即可成功**。无穷p尚未付。
 
 r为通常p∞ Selmer真实corank。loc z∈I_Γ^(r−1)（在augmentation prime证明再contract），整row若exact aug杀finite则值∈I_Γ^r。指定ST Fourier原矩𝓜(g;s)中心ord e_p≥r且有限；正权m∈MZ的真值=(1−(−p)^(m+1)/q)Ω_p^−m m!f_m，Euler product非零。v(p^(p^k−1)f_(p^kM))最终=k e_p+c_p。无跨p统一上界，不能当结论。
-17dd1d34全split稿已根全文审：T在𝔭是étale，非异常finite Kummer=0；全部另一原轴primitive norm恰Φ(Y)/Φ([b^-1]Y)，Euler1−b^-p为unit。有理2扭使a_p偶，排全部大异常。因此同一 **v_p(f_(p−1))≥s 对所有充分大素p、每个系数位成立**，不限惯素。global继续完整第二轮Cartier与m=p−1+2M的normal比较。c4a759 complementary稿根全文/脚本核：quartic CM阶−28，A_C=9d/4，κ=5/(14d)，sD=κ，Hδ=δ⁻¹Dlog(u³+63u²+1211u+7357)。h3全公式及另一原源f_(p−3)端部保留；坏假设下f_M/p²与f2M/p才真消。18ea1b cyclic全层估值与leading raw角已根全文审；原三/四阶unit的首角始终非native。a66b9 ST两normal residue稿已根读，α_k≡1 modold N的真实CM isogeny补证正固定framing/全部旧marks；待补后登记，不能先当高normal→native矛盾。
+**R1264**完整登记17dd/31dd：T在𝔭是étale，finite Kummer=0；drop另一整轴的primitive norm恰Φ(Y)/Φ([b^-1]Y)，Euler1−b^-p为unit。有理2扭令a_p偶，Hasse排全部大异常。因此 **v_p(f_(p−1))≥s 对所有充分大素p和每个系数位成立**。
+split整局部向量∈(p,X)^s∩X^r；m>0且p−1|m时v(m!f_m)≥max{s,r(1+v_p m)}；所有l≥1还有v(p^(l−1)f_l(p−1))≥max{s,r(1+v_p l)}。两行分别整，Euler/5因子仍unit。
+**固定无p的母级数** F_R=Σ_(j<R)(−1)^j(θ+1)^j[J(logB)^j]/j!，θ=t∂t；原f_(p−1)≡[t^(p−1)]F_R modp^R。J偶且J0=0，最大所需B阶p−3，所有分母p-unit；θ保单项次数。最短跨p目标是原F4+非p⁴或F5−非p⁵无穷次，未证。
+global继续完整第二轮Cartier与m=p−1+2M的normal比较。c4a759 complementary稿根全文/脚本核：quartic CM阶−28，A_C=9d/4，κ=5/(14d)，sD=κ，Hδ=δ⁻¹Dlog(u³+63u²+1211u+7357)。h3全公式及另一原源f_(p−3)端部保留；坏假设下f_M/p²与f2M/p才真消。18ea1b cyclic全层估值与leading raw角已根全文审；原三/四阶unit的首角始终非native。a66b9 ST两normal residue稿已根读，α_k≡1 modold N的真实CM isogeny补证正固定framing/全部旧marks；待补后登记，不能先当高normal→native矛盾。
 
 ## E24当前可用输入
 
@@ -55,4 +58,4 @@ R1257–58：E24↔E′−648同rank2三同源，全72/2592marks、432 Q轨、�
 
 最近实际partial clone/pull **2026-12-07 16:41:43 UTC**，run47869578623/job146805079396；request5bdff322ce9027839d8247b3c0323738d78d280a，actual HEAD **5121bc3f0f31226b5e63c98c7decdc39dcc16665**。相对已读38a57f50b9931f5a35ec8921009eabb583826a34，两README diff空；根blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb。blob:none/topic sparse，.git67MB/topic79MB，clean；根全文读实际日志。下次实际pull **≤17:25 UTC**；reviewed_commit用上述actual HEAD，变化只读diff立即执行。
 
-私QUEUE16:13 UTC复核仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”；原领取47d8ec01。native exec最近16:49:24重试仍unavailable；根README已授权remote真git/只读Actions+CAS。写者串行，每结论即推，CAS拒则freshhead重建不force。令牌不写文件或提交。持续研究。
+私QUEUE17:01 UTC复核仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”；原领取47d8ec01。native exec最近16:49:24重试仍unavailable；根README已授权remote真git/只读Actions+CAS。写者串行，每结论即推，CAS拒则freshhead重建不force。令牌不写文件或提交。持续研究。

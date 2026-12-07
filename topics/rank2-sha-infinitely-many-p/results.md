@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1264（2026-12-07）**：[所有大素数的同一原系数与两个固定精度母级数](results/R1264-one-original-coefficient-at-all-large-primes-and-two-fixed-precision-series.md)。补split全norm与étale finite=0，原Euler恰1−b^-p；有理2扭排全部大异常，联合R1262得每个足够大p、每个系数位v(f_(p−1))≥整个Sel_p维数s。split全Hurwitz和缩放CW行从(p,X)^s∩X^r给精确估值。固定无p级数F_R=Σ_(j<R)(−1)^j(θ+1)^j[J(logB)^j]/j!的p−1系数恢复原f modp^R；J0=0与θ保degree严付p−3分母界。F4+非p⁴或F5−非p⁵无穷次足够完成，尚未证此横向命题。
+
 - **R1263（2026-12-07）**：[原E24的全Steinberg回归、同一单p位深输入与六条固定EDS](results/R1263-complete-steinberg-returns-and-six-fixed-sequences-for-the-native-e24-residue.md)。全部原72/2592marks，真𝒯h=U^-2、𝒯B*=U^-3；同T两变量把第一槽变为rank1 U_R、第二槽保持原U。same72算子在原support整可逆；DlogU_R0的432/2592 exact证书根复跑，真实高层norm/Hilbert读原BK深位。所有nonp项恰化为fixed F=K(72)中六A_j=R+ε^jT0的全primitive-EDS加权和，含ν和相邻CM除法函数的精确Weil取向。m≥3,k3全和非零即整个Sha[p∞]=0；无穷study p全和非零仍未证。
 
 - **R1262（2026-12-07）**：[整个Selmer的两变量determinant与同一原单位的两个整系数窗口](results/R1262-the-entire-selmer-determinant-and-both-integral-native-coefficient-windows.md)。对固定E±506、q=p²,M=q−1，原第一野层A∈I_R^s integrally且所有混合矩保留；全l≥1有v(p^(l−1)f_lM)≥max{s,(r−1)(1+v_p l)}，全l≥0有v(p^l f_(p−1+lM))≥s。外共轭只动系数，physical单位/坐标/全old norm不变，derived残余保H² Tor，s为整个Sel_p。原正f_(p−1)非p⁴或负非p⁵即usual全主部0；真实high普遍消并迫∂af_low∈p²。指定原解析矩ord e_p≥r且有限，p^k整序列最终斜率e_p。跨p非零仍待证明。

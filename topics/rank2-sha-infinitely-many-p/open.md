@@ -22,6 +22,13 @@ rank2/root+坏usual⇒s≥4；rank3/root−坏⇒s≥5。所以同时坏要求
 17dd1d34全split稿已根全文审，给v_p(f_(p−1))≥s对每个充分大split p和每个系数位：在𝔭取étale T，finite Kummer=0；drop另一整轴的primitive norm恰Φ(Y)/Φ([b^-1]Y)，CW行真Euler1−b^-p。两曲都有有理2扭，a_p偶且Hasse界排全部大异常，Euler皆unit。故与R1262惯素界联合，单系数门覆盖所有足够大素数。
 成功时相应s≤3/4，R1252/parity给rank恰2/3及整个Sha[p∞]=0；两元固定族抽屉给一条固定曲线无穷p。这个横向非零未证。
 
+
+**R1264：所有素数与固定形式输入。** split全部Hurwitz行还有v_p(m!f_m)≥max{s,r(1+v_p m)}（p−1|m）；缩放CW行v_p(p^(l−1)f_l(p−1))≥max{s,r(1+v_p l)}。同一个local vector在(p,X)^s∩X^r，均保完整norm Euler。
+对固定R，令θ=t∂t，
+**F_R=Σ_(j=0到R−1)(−1)^j(θ+1)^j[J(log(I/t))^j]/j!**。
+这是完全不含p的固定代数系数级数；每个充分大p有 **f_(p−1)≡[t^(p−1)]F_R modp^R**。J偶、J0=0使最大需要的B阶为p−3，(θ+1)^j只乘原系数(n+1)^j不移动degree，故不漏B_(p−1)的p分母。
+原充分命题等价地可用F4,+与F5,−的相应prime-index系数测试。固定母级数仍含完整椭圆积分I与log(I/t)，不自动是有理函数；其无穷prime-index非零尚未证明。
+
 第一野p²层另有更强向量门：
 z=y^M，R=O[(Fq,+)]，H(z)=M⁻¹Σ_tg([t]y)−g0=A z，m_T=Rz，g=DlogΦ。
 **A∈I_R^s integrally**，故所有Σbar a_d d^(i+pj)=0(i+j<s)，及h_l=[Y^(lM)]g=0(l≤min(s,p))。

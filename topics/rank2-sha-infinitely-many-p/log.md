@@ -528,3 +528,7 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 ## 2026-12-07 16:51:23 UTC — R1263：完整E24回归、单p位探针与六固定EDS
 
 完整登记541e871、4edb038、1ed141、501f816、5a0f545；根全文审五稿及原首源，母多项式/全orbit/minor与singleplace 432/2592导数均独立复跑通过。根逐项核六EDS的field/orbit下降、Teich权的Norm补偿、ν重数和C_N相邻CM除法函数的Weil取向。整个和仍无跨p非零证明。另17dd1d34 split全axis Euler稿已根全文核，同一f_(p−1)单列现覆盖每个足够大素p；未把强整界当跨p解。实际16:41:43 partial clone/pull run47869578623/job146805079396，actual5121bc3f0f31226b5e63c98c7decdc39dcc16665，相对38a57f50两README diff空、clean；HANDOFF记已读actual，下次≤17:25。16:49 native exec重试仍不可用，继续授权CAS/只读Actions和对话推导。
+
+## 2026-12-07 17:01:44 UTC — R1264：同一原系数覆盖全部大素数，固定F4/F5输入
+
+根全文审17dd/31dd并独立核split primitive-axis norm、实际Euler1−b^-p、étale有限Kummer零和整个derived Selmer；rational2扭排所有大异常。登记v(f_(p−1))≥s于全部大p、split全部Hurwitz/缩放CW估值、无p固定F_R的完整p^R同余。根严格核J0=0使B只用至p−3，θ逐单项不引回被排分母。F4+/F5−素数索引无穷非零仍待证明。另c1dd完整二次normal square及8aa Igusa/Drinfeld三稿已根全文读、主恒等式独审；根读Buzzard3.3、Gross5.2和Edixhoven–Parent真实exotic Igusa/semistable equations首源，待正式归档。17:01 UTC私QUEUE复核仍本会话进行中；最近actual pull仍16:41:43/5121bc3f，17:25前继续。
