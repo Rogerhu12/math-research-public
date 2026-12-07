@@ -1,0 +1,183 @@
+# The complete raw polar graphs at both moderate double locks
+
+Fix either of the two actual R540 media, with its own scalar \(v_b+q_m+\Gamma a_m\) and its two exact physical locks. The added controls vanish identically on the complete positive regions, where the field and metric are \(v_b+q_m,g_b\). Let \(\mathcal E_m\) be the current natural, symmetric complete-cap form certified in [R542](R542-complete-positive-cap-coercivity-at-both-physical-double-locks.md). Let \(\Lambda_m\) and \(\Lambda_{{\rm raw},m}\) be its natural and actual raw slope-matching responses at the turn, respectively. The latter uses the **current genuine polar graph** and the **current annular coefficients** at the old polar cut.
+
+For any admissible extension \(P\) of turning data whose trace at the old cut is zero, put \(\Lambda_{P,m}=P^*\mathcal E_mP\). For all complex turning data \(h,k\) in the energy trace space,
+$$
+ |\langle(\Lambda_{{\rm raw},m}-\Lambda_m)h,k\rangle|
+ \le e\,\langle(\Lambda_{P,m}-\Lambda_m)h,h\rangle^{1/2}
+         \langle(\Lambda_{P,m}-\Lambda_m)k,k\rangle^{1/2},
+ \tag{1}
+$$
+with
+$$
+ e_S<.050196,\qquad e_N<.037556.
+$$
+The underlying complete zero-turn relative perturbations satisfy
+$$
+ \delta_S<.047797,\qquad \delta_N<.036196.
+ \tag{2}
+$$
+Both statements retain the constant, every angular output of the genuine small cap, and all intermediate angular and radial modes. They hold for both \(q_3,q_7\), without using a finite-input polar estimate as a full operator estimate. In particular the current raw realization is well defined by a Neumann inverse on the complete natural zero-turn space.
+
+[Directed Q160 source](../notes/2026-12-07-e68bc6c3-R544-current-raw-polar-graphs.mjs) · [Short receipt](../notes/2026-12-07-e68bc6c3-R544-current-raw-polar-graphs-receipt.json).
+
+## A full analytic price for the changed actual cap
+
+Use the physical analytic coefficient norm \(\mathcal A=\ell^1(1.01^{|j|})\), at frequencies \(3j\). The current difference \(q_m\) is a physical cosine polynomial of degree at most seven in \(j\). If such a polynomial is known only by a pointwise bound, Parseval and Cauchy–Schwarz give
+$$
+ \|f\|_{\mathcal A}\le c_0\|f\|_\infty,\qquad
+ \|f^\circ\|_{\mathcal A}\le c_1\|f^\circ\|_{L^2}
+ \quad\hbox{when the constant is absent},
+$$
+where
+$$
+ c_0=1.01^7\sqrt{15}<4.152363,\qquad
+ c_1=1.01^7\sqrt{14}<4.011564.
+$$
+For the sine polynomial \((q_m)_\theta\) the second bound directly gives \(\|(q_m)_\theta\|_{\mathcal A}\le c_1\|(q_m)_\theta\|_\infty\).
+Using the already certified continuous two-jet bounds of R536, set
+$$
+ q=2.849424\,10^{-12},\quad
+ p=2.047814\,10^{-11},\quad a=2.436718\,10^{-12}.
+$$
+On a cut with \(w_-\le w\le w_+\),
+$$
+ \|(q_m)_\tau\|_{\mathcal A}\le c_0w_+p=:P_a,\qquad
+ \|(q_m)_\theta\|_{\mathcal A}\le c_1w_+a=:Q_a.
+ \tag{3}
+$$
+One extra angular derivative costs at most 21. The values in (3) are upper bounds for the actual unprojected finite input, not a truncation of the cap output.
+
+Interpolate the entire real scalar trace from \(v_b\) to \(v_b+q_m\), and choose the true negative R484 center at each trace. The full polar input differential \(U\), using the exact factor \(n(n-u)\), is bounded by
+$$
+ U_*=\frac{21Q_a}{w_-\rho_-(2.09)},\qquad
+ t_*=\frac{q}{2.09^2}.
+$$
+R484's mean inverse and full chart give
+$$
+ |\delta\xi|\le\frac{t_*+.000426U_*}{1-.00080284},\qquad
+ |\delta d_0|\le2.12|\delta\xi|,\qquad
+ \|\delta A\|\le\frac{U_*}{1-.010847}+.003000411|\delta\xi|.
+ \tag{4}
+$$
+The original complete final-state trace norms and centers are those in the [true final cap certificate](../notes/2026-12-06-e68bc6c3-R487-low-schur-final-cap-energy.md). Equations (3)–(4) give
+
+| Quantity | South | North |
+| --- | ---: | ---: |
+| \(U_*\) | \(<5.373287\,10^{-9}\) | \(<1.590888\,10^{-8}\) |
+| Change of the true center | \(<6.240664\,10^{-12}\) | \(<1.576322\,10^{-11}\) |
+| Current complete curvature input \(\|A\|\) | \(<.001194133<.00120\) | \(<.000141056<.000142\) |
+| Current \(\|p_c/w\|_{\mathcal A}\) | \(<.056824\) | \(<.022743\) |
+
+Throughout the segment \(2.1031<|d_0|<2.104\). The strict chart and center margins justify continuation of the whole segment by the first-exit argument. The \(.08\) cap slope bound and the analytic coefficient budgets used below therefore hold at the actual new traces.
+
+Let \(P_c(v)\) be the complete genuine outward normal-time graph. The **all-frequency nonlinear differential inequalities** in [R484](R484-a-full-scalar-dirichlet-chart-on-both-threefold-positive-polar-caps.md), integrated along the preceding real segment, imply
+$$
+\begin{split}
+ P_0&=\frac{w_+\rho_+(2.12)}{.9997}
+       (1.001t_*+.0141U_*),\\
+ R_1&=w_+\rho_+(2.12)(.0431U_*+.00027t_*),\\
+ \|\Delta P_c\|_{\mathcal A}&\le P_0+Q_a+R_1/3,\\
+ \|\partial_\theta\Delta P_c\|_{\mathcal A}&\le21Q_a+R_1.
+ \tag{5}
+\end{split}
+$$
+The first term in (5) explicitly pays the changed mean. The principal term \(|D_\theta|q_m^\circ\) is also retained. All further angular modes generated by the true polar solution are bounded by the remainders in (5).
+
+## Actual cut mismatch, with the constant column retained
+
+The original unshifted final-state discrepancies, before adding \(q_m\), are
+$$
+\begin{array}{c|cc}
+ &\|(p_b-p_c)/w^2\|_{\mathcal A}
+ &\|\partial_\theta(p_b-p_c)/w^2\|_{\mathcal A}\\ \hline
+ S&.000068764247&.000106352377\\
+ N&.000007193740&.000007973326 .
+\end{array}
+$$
+Their source is the full [true cap interface receipt](../notes/2026-12-06-e68bc6c3-R487-true-green-and-cap-interface-receipt.json). Add respectively
+$$
+ \frac{P_a+P_0+Q_a+R_1/3}{w_-^2},\qquad
+ \frac{21P_a+21Q_a+R_1}{w_-^2}.
+$$
+At the new trace the complete discrepancies are thus
+$$
+ \Delta_{0,S}<.000068769749,\quad \Delta_{1,S}<.000106461570,
+ \qquad
+ \Delta_{0,N}<.000007204091,\quad \Delta_{1,N}<.000008178802.
+ \tag{6}
+$$
+This compares directly to the unshifted physical base. The old R516 mean shift and positive-only metric control are not inserted into the new candidate.
+
+Use the exact cut identity of [R519](R519-the-raw-polar-interface-as-a-relative-perturbation-of-the-complete-positive-cap.md):
+$$
+ T g=m\Lambda_cg+n\partial_\theta g,\qquad
+ m=D_b/D_c-1,\quad D=-C/W^{3/2}.
+ \tag{7}
+$$
+Up to its consistent outward orientation,
+$$
+ n=W_b^{-3/2}\{-\delta M+(M_c/C_c)\delta C\}.
+$$
+The common Dirichlet trace makes \(\delta C=u(p_b-p_c)/w^2\) and \(\delta M=\partial_\theta(p_b-p_c)/w^2\). Thus (6), the full R484 identities
+\(W_c=d_0^2(1+D_0)^2\), \(Q_c=\rho(1+a)\), and their convergent analytic reciprocal estimates give bounds for the complete multipliers \(m,n\). The calculation keeps these reciprocals, rather than replacing (7) with a finite angular matrix.
+
+At the current center the full natural small-cap norm is at most \(1.024a_*\), by R542, with \(a_*<.2257,.1436\). Multiplication on \(H^{\pm1/2}\) costs at most eight times the \(\mathcal A\) norm. For a constant input the second term of (7) vanishes exactly. The complete R484 constant derivative at the current trace has
+$$
+ |\langle DP_c\,1\rangle|
+ \le \frac{1.001w_+\rho_+}{.9997(2.1031)},\qquad
+ \||D|(DP_c\,1)^\circ\|_{\mathcal A}
+ \le\frac{.00027w_+\rho_+}{2.1031}.
+$$
+No factor of eight is needed to bound \(m\Lambda_c1\) in \(L^2\). These formulas give the following outward bounds.
+
+| Current old cut | \(\|m\|_{\mathcal A}\) | \(\|n\|_{\mathcal A}\) | \(\|T\|_{H^{1/2}\to H^{-1/2}}\) | \(\|T1\|_2\) |
+| --- | ---: | ---: | ---: | ---: |
+| South | \(3.287300\,10^{-5}\) | \(1.145411\,10^{-5}\) | \(.000152645132\) | \(1.183851\,10^{-9}\) |
+| North | \(5.404965\,10^{-6}\) | \(8.793586\,10^{-7}\) | \(.000013434347\) | \(2.220862\,10^{-11}\) |
+
+## Whole-cap traces and the full inverse
+
+R542 supplies the current positive ground states, with \(f>.402,.232\), normalized to one at the old cuts. The genuine small-cap principal tensor still exceeds \(.13I\). Hence for a zero-turn field \(z\), with cut trace \(g\),
+$$
+ \|g^\circ\|_{H^{1/2}}^2\le V\mathcal E_m(z,z),\qquad
+ V=\frac{\sqrt{10}}{3(.13)}<8.108405 .
+$$
+For the full \(L^2\) trace use the actual drift characteristics. The exact identity
+$$
+ QJ=Q_{\rm cut}\exp\int H,\qquad
+ H=u_oS/C+Fp_o/(CW)
+$$
+holds at the current \(C^2\) field. The new common bounds
+$$
+ |F|<2.012546\,10^{-8},\quad
+ .6315<W<4.426,\quad -C>.388,\quad |M|<1.142,\quad |p|/w<1.512
+$$
+and the unchanged metric give a southern logarithmic loss below
+\(.000002000\), and a northern loss below \(1.913367853\), by the same geometric integrals used in R519. They use the actual north turning radius \(>1.54\). The current bridge cut quantities obey
+$$
+ Q_{{\rm cut},S}>.01825617946,\qquad
+ Q_{{\rm cut},N}>.00617289433 .
+$$
+Integrating the one-dimensional Cauchy–Schwarz estimate along every drift ray, including the current ground-state factor, gives
+$$
+ \|g\|_2^2\le U\mathcal E_m(z,z),\qquad
+ U_S<12076.425,\quad U_N<894262.088 .
+$$
+These are estimates on the entire zero-turn energy space, not just on low input modes.
+
+Split the first cut trace into its mean and mean-free parts. Equations (6)–(7) now give
+$$
+ |\langle Tg_1,g_2\rangle|
+ \le\delta\|z_1\|_0\|z_2\|_0,\qquad
+ \delta=(\|T\|\sqrt V+\|T1\|_2\sqrt U)\sqrt{U+V}.
+$$
+Directed substitution before rounding the table gives (2). The form is not assumed symmetric. Applying the Riesz representation and the Neumann inverse in the **full** zero-turn space proves (1), with \(e=\delta/(1-\delta)\).
+
+In particular, any same-point natural Poisson excess factor \(V_0\) gives
+$$
+ T_0^{-1/2}(\Lambda_{{\rm raw},m}-\Lambda_m)T_0^{-1/2}
+   =V_0 K V_0,\qquad \|K\|\le e.
+$$
+This retains both boundary weights and all interior angular orders. A numerical natural-cap tail or finite trial must still use the current coefficients and the correct turning normalization; this result does not by itself supply those remaining prices or the global mixed-type inverse.
