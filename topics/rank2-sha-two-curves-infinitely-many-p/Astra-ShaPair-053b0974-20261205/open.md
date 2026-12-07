@@ -8,6 +8,9 @@ The [sixteenth supplement](results/R57-sixteenth-supplement-joint-short-rank-one
 
 What remains is a nonzero value of at least one original compatible scalar, or a genuine signed reciprocity and nonvanishing theorem that implies it, for study primes outside every finite set. The prime count removes a local scarcity problem; it does not shorten that original global quantifier. Strict Howard primes and signed weak $q=-1$ modifications must be distinguished, and full ring-class transverse changes at $q=-1$ cost two local dimensions over the genus field. The existing R13/R14 one-support primitivity route is already attributed in the [source note](notes/source-sync-run18-and-new-admissible-primes-20261207.md); it does not by itself show the first Fitting ideal is nonzero.
 
+
+The [level32 signed-branch theorem](results/R195-eleventh-supplement-even-ramification-in-the-split-level-thirty-two-packet.md) now excludes a degree-one branch on every one of these split auxiliary primes: the unique new coefficient field is totally ramified of even degree. Its negative cotangent and second-order split-Hecke congruences concern the Hecke ring. Quadratic twisting changes the genus toric character, so they do not determine the original period or its valuation. Exact preservation of the old dyadic representation is proved and is no longer an unverified local input.
+
 ## The original quantifier
 
 For every finite set of rational primes $S$, prove the existence of $p\notin S$ and $d\in\{137,219\}$ for which the **usual** $\operatorname{Sha}(E_d/\mathbf Q)[p^\infty]$ is finite. The compatible scalar constructions in R129 and R137 permit detection at any finite $p$-adic depth. Proving that an original $c_{d,p}$ is nonzero is sufficient; demanding that its first digit be a unit is stronger than the first target.

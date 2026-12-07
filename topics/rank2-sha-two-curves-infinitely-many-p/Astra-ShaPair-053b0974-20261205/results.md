@@ -205,3 +205,7 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第十六补篇：共同 genus 两符号的短 rank-one admissible 素数
 
 [完整证明](results/R57-sixteenth-supplement-joint-short-rank-one-admissible-primes.md)。共同 $K_0$、genus character 与原 dyadic 模型直接归先 c9c9d1e4 R17。固定 $1/3<a<1/2$，除 $o(X^a/\log X)$ 个普通研究 $p\in(X^a,2X^a]$ 外，两符号各有 $\gg X/(p\log X)$ 个 $q\in(X,2X]$，满足 $p\parallel\#E_1(\mathbf F_q)$、$q\ne\pm1\bmod p$，分别检测一条原曲线的固定有理点空间。Huxley BV、三个 norm-$p^2$ 格与四生成元高度删除给完整证明。仍容许同一 sign 的所有局部映射共核，未给原全局 genus period 或 usual-primary 非消失。
+
+### R195 第十一补篇：split level32 的真实 signed 新分支必为偶分歧
+
+[完整证明](results/R195-eleventh-supplement-even-ramification-in-the-split-level-thirty-two-packet.md)。对 R57第十六的每个 q，重新核 level32 下 full Hecke 的 Gorenstein 与 old root 深度1，得 $T=\mathbf Z_p\times_{\mathbf F_p}\mathcal O_L$，$L/\mathbf Q_p$ 唯一全分歧。实际 $\chi_{-4}$ 内扭保 q-new 正符号而非恒等，故次数偶、余切纯负，split good Hecke 差在最大理想平方。完整2处 lift 刚性另证；原 genus 周期随扭改变 character，未推出原非消失。

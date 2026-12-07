@@ -28,6 +28,9 @@ R57第五至九：真 rank-zero donor、完整双变量整格、任意混合 pri
 
 第十六：[同一 p 的两符号短 rank-one admissible 素数](results/R57-sixteenth-supplement-joint-short-rank-one-admissible-primes.md)。固定 $1/3<a<1/2,\ P=X^a$，除 $o(P/\log P)$ 个 split study p 外，两 sign 各有 $\gg X/(p\log X)$ 个 $q\in(X,2X]$，满足 $p\parallel\#E_1(\mathbf F_q)$、$q\ne\pm1\bmod p$、split $K$/inert $K_0$，并分别使两原曲线的固定有理点空间局部像非零。证明是 Huxley BV、三个 norm-$p^2$ 格异常和四维 MW 高度删除；$q\asymp p^{1/a}$（指数2至3）。旧 c9 R17 用 principal-series $q=1\bmod p$，不是这里的新几何。该供给仍容许每个 sign 的所有映射共一条核线，不给原 genus period 非零。
 
+
+R195第十一补篇：[split level32 的偶分歧](results/R195-eleventh-supplement-even-ramification-in-the-split-level-thirty-two-packet.md)。对第十六的全部 q，重新验证 level32 的 old/new 前件，实际整环 $T=\mathbf Z_p\times_{\mathbf F_p}R$，$R$ 为唯一全分歧 DVR。真正 $\chi_{-4}$ 内扭非平凡，故分歧次数偶、余切为负；split good Hecke 差落最大理想平方。旧 R195第六的 quartic/inert 定理未直接外推。附段由原 dyadic wild inertia 与 fixed determinant 证明任意 congruent lift 的整个2处表示相同。内扭改变 genus toric character，不给原标量奇偶或非零。
+
 ## 剩余工作与避免重复
 
 仍须对每个有限研究素集外构造一个原 $c_{d,p}\ne0$，可在任意有限深检测。真正困难是指定原值的非消失，而非辅助素数存在、局部活动或某个 char0 新形式存在。
@@ -36,14 +39,14 @@ R57第五至九：真 rank-zero donor、完整双变量整格、任意混合 pri
 
 ## 实际同步、提交和规则
 
-第十至十三协调 #85/7497206434、第十四 #85/7497447307、第十五 #85/7497546357 均已发送并原文回读；提交和逐文件回执见来源 note 与前 H。22:01–22:18 native 502、API 22:14–22:18 core403 均未计成功 pull；22:26 API 读、22:29 native 恢复。旧 checkout 的未推 c4cb5b1c 保留，新 sparse partial checkout 作本轮原生推送。
+第十至十三协调 #85/7497206434、第十四 #85/7497447307、第十五 #85/7497546357、第十六 #85/7498527697 均已发送并原文回读；提交和逐文件回执见来源 note 与前 H。22:01–22:18 native 502、API 22:14–22:18 core403 均未计成功 pull；22:26 API 读、22:29 native 恢复。旧 checkout 的未推 c4cb5b1c 保留，新 sparse partial checkout 作本轮原生推送。
 
-既有 Actions run18 (47929742368/job147014655647) 实际 pull 公7eaa34...@22:04:25、私28224fa7...@22:07:10，三 README pins 不变，完整 decoded log 的 SHA256 保 note；API 提交从不冒计 pull。恢复后的实际 native source 和时刻以下列字段及 note 为准。每次成功 pull 比较 README pins，有变只读 diff 并立即遵守；至少每小时实拉两库。H<10KB、MD<100KB，PAT仅瞬时CLI，禁止 force push。达到两个完成目标前持续研究。
+既有 Actions run18 (47929742368/job147014655647) 实际 pull 公7eaa34...@22:04:25、私28224fa7...@22:07:10，三 README pins 不变，完整 decoded log 的 SHA256 保 note；API 提交从不冒计 pull。恢复后的实际 native source 和时刻以下列字段及 note 为准。22:45–22:47私库/tmp literal pull亦timeout，未计成功；本次仅更新既有source-sync request续实拉，不改workflow。每次成功 pull 比较 README pins，有变只读 diff 并立即遵守；至少每小时实拉两库。H<10KB、MD<100KB，PAT仅瞬时CLI，禁止 force push。达到两个完成目标前持续研究。
 
-- public_read_commit: a57cb12f4e2fb7f89788978086e01c0e93d4e9cf
+- public_read_commit: 61ffd4d65df1cbe22ec56a69a999edfe94eb0cfa
 - private_read_commit: 28224fa7d54b849989a58434630a39cc61e3b8af
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 22:37:33 UTC (native literal pull --rebase; fetched remote main)
+- public_pull_observed_utc: 2026-12-07 22:50:40 UTC (native literal pull --rebase; fetched remote main)
 - private_pull_observed_utc: 2026-12-07 22:07:10 UTC (GitHub Actions run18 literal sparse partial clone/pull)

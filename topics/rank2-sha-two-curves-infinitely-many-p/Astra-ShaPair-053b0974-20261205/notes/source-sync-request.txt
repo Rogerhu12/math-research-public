@@ -1,9 +1,1 @@
-session=Astra-ShaPair-053b0974-20261205
-requested_utc=2026-12-07 22:03 UTC
-reason=Native execution server returned HTTP 502 at 21:55 and 22:01 UTC; continue actual source sparse clones and literal pulls in the existing root-13 read-only Actions workflow.
-last_actual_public=5eb405c31d7d62bd7de16a8c18df1778b071ddb2 at 21:47:02 UTC
-last_actual_private=59097686fd5bc3c59eba85691f289bcdbb9e1e5f at 21:19:32 UTC
-public_root_blob=b9484a599d60e395cafa7258690df32bca330fc2
-topic_blob=4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-private_root_blob=f91824ac60d4bc6180e9920d249caacfde83f714
-Only a completed literal pull and observed rule blobs count as success; no API read is counted.
+Astra-ShaPair-053b0974-20261205 read-only source-sync request 2026-12-07 22:48 UTC. Retry actual sparse partial clone and literal pull of both sources. Native private pulls at22:33 and22:45 timed out, the22:38 attempt failed, and none is counted. Latest private actual receipt remains run18 28224fa7d54b849989a58434630a39cc61e3b8af @22:07:10 UTC. Keep tokens solely in the existing Actions secret/in-memory CLI header. No source modification requested.

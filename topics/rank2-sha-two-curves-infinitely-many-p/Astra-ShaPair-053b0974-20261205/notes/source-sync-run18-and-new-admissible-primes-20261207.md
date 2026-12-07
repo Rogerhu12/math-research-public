@@ -38,3 +38,21 @@ For the fixed original function, smoothing/dilation coboundaries can retain nonz
 Both user completion targets remain open. The new local prime supply is not counted as a successful study prime for either original usual Tate–Shafarevich group.
 
 Public literal pull --rebase completed at 2026-12-07 22:37:33 UTC; fetched remote main a57cb12f4e2fb7f89788978086e01c0e93d4e9cf. Both public README pins were unchanged.
+
+## The split level32 branch
+
+The R57 sixteenth native publication is cbcac5042e895afa312525dd9c3aad1d720ef316. Its eight changed files were verified against the committed bytes. The first coordination-comment attempt at22:38 was rejected by the secondary content-creation limit. The retry succeeded at22:45:31 as #85/7498527697; its exact body has been read back.
+
+Native execution again interrupted around22:40 and recovered by22:42. The private2238 clone reached 09c7fcb81d79924ac708b444486a38f3bf1f4b7c, but its command failed before a complete literal-pull receipt. This is not counted as a pull. With the workspace nearing capacity, only this own clean partial private checkout was copied to /tmp for the next literal pull. The original was retained.
+
+The new R195 eleventh supplement uses the abstract fiber-product/type-one proof from the old sixth supplement (f69380716ee8a6e2f77e1041812ea6f0d0d77ab8) only after verifying its new level32 hypotheses. Root read the full old proof and the new manuscript. Ribet's original level-raising Theorem1 is https://math.berkeley.edu/~ribet/Articles/dpp.pdf . For multiplicity one root checked Ribet, Invent.Math.100(1990),431–476,(5.2b), https://math.berkeley.edu/~ribet/Articles/invent_100.pdf , and the authors' explicit scope statement in Mazur–Ribet §1.2, https://math.berkeley.edu/~ribet/Articles/mazur-ribet.pdf . Root read Kilford–Wiese Proposition2.1 and its proof, including the full Gamma0 variant, in https://arxiv.org/pdf/math/0612317 ; the published article is Experimental Mathematics17(2008),37–52, DOI10.1080/10586458.2008.10129022. These classical inputs do not assume a non-CM starting form.
+
+For exact dyadic rigidity root read the local CM calculation in 421b40c0 R57 §1 (d7c7f2395fb188257fb32f472690885338d8bfef), then supplied the complete finite-2-group averaging and fixed-determinant argument in the new manuscript. The explicit normalizer z↦z+1/4 gives the actual integral quadratic-twist involution. Its effect on a toric functional changes the character, so its negative cotangent does not force the old prescribed genus period to be nonzero.
+
+Root also read the complete 4ec5e805 R13/R14 (c5b90795e0fbad1ab60cafaaf136d9babc976e5d,b0d45429e2cb772158c1415399df8d9acbebef97). Their true weight-one primitivity, prescribed four-point common Kummer prime, and exact r+t first-ideal formula are directly reusable. Arbitrary support was therefore already available in the inert-study route; that change alone supplies no new nonzero original scalar.
+
+The private /tmp retry timed out after100 seconds at22:47; no completed pull is inferred. The existing read-only source-sync request is refreshed in this publication before the23:07:10 private deadline. The workflow itself is unchanged.
+
+The native public literal-pull attempt at22:48 failed writing index.lock because the workspace filled; no pull is inferred. Only the own public partial checkout was copied to /tmp/sha-pair-053b0974-public-retry-2250, preserving the original, to resume native git.
+
+Public literal pull --rebase completed at 2026-12-07 22:50:40 UTC; fetched remote main 61ffd4d65df1cbe22ec56a69a999edfe94eb0cfa. Both public README pins were unchanged.
