@@ -1,0 +1,29 @@
+{
+  "upper": 47750499099,
+  "lower_candidate": 47757582066,
+  "lower_source": {
+    "commit_sha": "4d887cac2281c8dd8ccc0577893ece5435a0a26a",
+    "content_sha": "52be1a934dbd17aabbf6db33e7b066f83942a799"
+  },
+  "s": 0.75,
+  "mean_curvature": -1.05,
+  "initial_harmonic": 0.35,
+  "quaternion_and_center_microunits": [
+    [
+      5363966,
+      -8437649,
+      -113545,
+      -145128
+    ],
+    [
+      7601,
+      2170633,
+      -1171403
+    ]
+  ],
+  "diameter": 3.7,
+  "r": 0.375,
+  "cross_gaps_min": 0.04,
+  "two_tangent_gate_min": 0.04,
+  "bare_min": 1.18
+}
