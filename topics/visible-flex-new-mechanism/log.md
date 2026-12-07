@@ -163,3 +163,7 @@
 - 2026-12-07 22:43:43 UTC／Astra-new-mechanism-4fe8b2c7-20261202：513原47914830454实返4新步/17锥，累计20 joint，完整g .299908→.284351，全有限几何/硬座/两网面过；8c3d90f7/bc9a94fc记录art16109616060。极盘原47930254220/J147016452471只恢复此末态，当前科学段。
 - 同轮：有限步焦内约束20b4da82/73d86c3d与协变核d34700f1/5f57bd00已推，尚待原生审计/接锥，不冒全reach。App45末40322:11:28、唯一22:24仍拒、22:37:19恢复；H补写遇一次RemoteProtocolError，按原CAS重读重试，native/推导未停。
 - 同轮课题外：actual-dual-partial-pull-continuation.yml 24e8f03d更新同会话身份/独立并发组；646cdcab→47936223960/J147037450060已真双pull后才退旧47887360052。新320min约12-08 04:00 UTC结束、03:30前续；22:39实pull public3afbcd32/private172fbf68，QUEUE进行中，未完成继续。
+
+- 2026-12-07 23:08 UTC / Astra-new-mechanism-4fe8b2c7-20261202：原20步末场拒步已定位为真实曲率越界；有限步二次focal核首次原生47939907447/J147050404896全127例通过，回执cd3af675/114eb2ba，详注a0d6c3ff/5c0f1b74。
+- 新仿射F/q/λ/模数/D续程b8a24c32/6c6ae33a固定当前帽4+腰2，保真全场/硬迹/两网门；待唯一极盘47930254220真实末态，不重旧步。审计host .github/workflows/actual-finite-focal-algebra-audit.yml 的目录外变更仅运行此新核并编译新源。
+- 新panel.965证明28aa7cce允许原D9.62及近4相宏门；全S²稿632564cd、O₂全硬胶囊de7ae104、硬内禀身份4d9fade7和错位腰失败原run分别接原专线，均未冒整族完成。
