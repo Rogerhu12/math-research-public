@@ -1,0 +1,30 @@
+{
+  "run": 47737849602,
+  "job": 146361976908,
+  "trigger": "9145c2b910cef02f601d96e4cd76fac7ed2c33b9",
+  "artifact": {
+    "id": 16024193836,
+    "bytes": 1952,
+    "sha256": "3d2c9e133697e3f86b8fdb9b77733549d12d0169358c4db744f5b14dc89f7208"
+  },
+  "initial_skeleton_radius": "98/25",
+  "initial_phase": "261125/262144",
+  "rolling_radius": "499/500",
+  "center_z": "7803/2500",
+  "whole_initial_diameter_upper": "9.836+4e-18",
+  "relative_smoothing_epsilon": "1e-9",
+  "old_initial_geometry_reused": false,
+  "meridian_is_unchanged": true,
+  "base_sphere_primitive_evaluated_exactly": true,
+  "half_area_initial": "[1.4e+2 +/- 4.25]",
+  "interval_cells": 11226,
+  "base_low_b": "0.508078302256762981414794921875000000000000",
+  "uniform_all_phase_flat_crown_plus_belt_upper": "[120.748835645618626190673476518928881672086 +/- 3.82e-40]",
+  "initial_area_minus_universal_flat_upper": "[21.3286474305235877884426306834173463688604 +/- 2.33e-41]",
+  "actual_complete_initial_scale_interval_certified": "1015/1024",
+  "passed": 23,
+  "undecided": 9,
+  "queued": 0,
+  "min_normalized_height_slack_in_accepted": 0.001180439264353481,
+  "scientific_seconds": 149.421615063
+}
