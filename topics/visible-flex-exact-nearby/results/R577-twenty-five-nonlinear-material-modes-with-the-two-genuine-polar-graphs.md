@@ -1,0 +1,33 @@
+# R577. A nonlinear zero of all 25 material Gauss rows at the R497 reference
+
+**Theorem.** All 25 nonlinear material Gauss rows through angular index 24, with unrestricted meridional dependence, the two true polar slope primitives and both R512 gauges, vanish at one common scalar and metric. The correction from the original R497 reference satisfies
+$
+ \|(z,16\,\delta\eta,\delta\kappa)\|<2.4770\,10^{-11}.
+$
+The metric is $w_b\exp(g\,\delta\eta)$, the scalar is $v_b+z$, and no additional shell is present. The return angle and signed subprincipal phase are free. The frozen exterior column remains in the system, with its solved coefficient $\delta\kappa$.
+
+Let $b$ denote the exact R497 physical scalar and metric. Test all meridional functions times the material cosines with indices 0 through 24. Use $(16\,\delta\eta,\delta\kappa)$ for the two parameters, the actual exterior slope primitives at both cuts, the two R512 linear gauges and the R497 frozen exterior column. Let $L$ denote this raw derivative and $f$ the complete residual. If
+$$
+ \|L^{-1}f\|<1.39327865\,10^{-10},
+$$
+the nonlinear projected equations have a zero within product distance $2.3\,10^{-10}$ of $b$. The condition concerns the original R497 physical source. The reference auxiliary coefficient is zero, while the corrected projected solution may have a nonzero auxiliary coefficient. The amplitude of the original frozen metric column is allowed to change. The two material gauges are imposed, and the geometric rotation and signed subprincipal phase are free in this test.
+
+Use the [R567 meridional shooting degree](R567-sixteen-nonlinear-material-modes-and-the-prescribed-physical-rotation.md) for the 25 angular coefficients, their velocities and the two real parameters. The field norm is $H^1(d\tau d\theta/(2\pi))$. R570 and the reference polar slope comparison give $\|L^{-1}\|<28190$. For energy $E=2.3\,10^{-10}$ take 1.14 times the directional strong bounds on all 96 middle intervals and the 240 intervals of each collar. The highest frequency is 72. A projected slope residual of Wiener norm $e$ and its first angular derivative have $L^2$ norms at most $e$ and $72e$. The R570 complete reference slope gaps divided by their cut radii squared are below $3.42\,10^{-13}$ and $7.38\,10^{-15}$. The northern metric scale contributes the original R539 parameter term separately.
+
+Both genuine cap maps are tested on the complex step disk $|\zeta|\le R=6500$. The finite Wiener trace factor is $1.01^{24}\sqrt{48}<1.270\sqrt{48}$. With $g=0$ in the south and $|g|\le 1.234E/16$ in the north, $2R|g|<2.31\,10^{-7}$. The variable angular aperture increment is at most $(R+1.1)A/(.633\cdot2.06)$ by the R567 cap formula, and the mean changes by less than $2.1\,10^{-6}$ including the homothety. Both actual apertures are below .002522, within the R484 disk. Cauchy's estimate prices the nonlinear part of the entire slope primitive by $.24\sup\|P'\|/[2(R-1)]$.
+
+For the cut drift keep the measured reference slope gap and the variation of $S=M W^{-3/2}$. If $H,H_s,H_a,H_{sa}$ are the first collar box prices, put
+$$
+d_W=2H+2.0001 |g|\cdot2.56+1.0001(2\cdot1.514H_s+2\cdot.514H_a+H_s^2+H_a^2).
+$$
+The conformal metric slope is fixed near the cuts. The R539 cofactor formula therefore gives $|\Delta S|\le1.0001[.156H_{sa}+.0111(2.00002|g|+1.5002\cdot1.588d_W)]$. Its product with the material angular trace bounds the drift term. The code uses the original R539 determinant and collar estimates for the remaining rows. The entire real segment satisfies $|\Delta W|/W<.000002177$. The ratios of recovered to allowed bounds are below .878 in the middle, .897 on both collars and .897 on both cut faces. The complete weak nonlinear remainder is less than $3.216464513\,10^{-15}$. Adding the first response and the inverse norm times this remainder gives an energy strictly inside the ball. All strong faces remain strict throughout the homotopy. Its linear end has nonzero shooting degree, so the nonlinear end has a zero.
+
+[Directed calculation](../notes/2026-12-07-e68bc6c3-R570-original-twenty-five-mode-degree.mjs) · [Complete physical polar forcing](../notes/2026-12-07-e68bc6c3-R570-verified-polar-meridian.md)
+
+## The signed first response and the smaller shooting tube
+
+Use the [complete signed source calculation](../notes/2026-12-07-e68bc6c3-R570-packed-material-response.md). Its final read-only runs 47871764287 and 47877745140, job 146833892368, use the immutable scalar and clock with SHA256 prefixes 27cddce and 86e3bde. The measured signed trial has norm less than $1.684953\,10^{-11}$. Projection on the linear nodal test space costs less than $2.762621\,10^{-17}$; the zero-nodal complement costs less than $4.661288\,10^{-16}$. After the complete type-fixed split and change to the raw derivative, the actual first response is below $2.184060\,10^{-11}$. The R570 inverse for this calculation was computed by compiling the physical extended-arrow source at commit 80148b31a42d5c2430762ec74c1f249ae25a395f, blob ca53ec0b0a94b0a6cef0922b08d7bdba63e55310. The final four-by-four check adds every absolute product of its own four pivots to the positive reconstruction size before multiplying by the rounding factor.
+
+Repeat the displayed nonlinear face estimate with energy $2.6\,10^{-11}$, multiplier 1.20 and true cap radius 20000. The extra homothety exponent is below $8.1\,10^{-8}$ and the two complex trace apertures are below .002258 and .002672. The complete weak nonlinear remainder is less than $1.038789500\,10^{-16}$, with all middle ratios below .834, both collar and both cut ratios below .840, and real relative $W$ change below $2.64\,10^{-7}$. At every closed-tube homotopy zero the improved energy is therefore below $2.184060\,10^{-11}+28190(1.038789500\,10^{-16})<2.4770\,10^{-11}$. For the 50 initial meridional values and slopes and the two scalar variables the affine endpoint has nonzero finite shooting degree by R570. On this closed tube the compressed coefficient of the highest radial derivative remains uniformly positive by the R497 sign of $-CW^{-3/2}$ and the stated jet bounds. The finite radial ODE continues on an open neighborhood of the closed solution set. The strict strong, energy and endpoint faces exclude a boundary zero, so the unaltered raw endpoint has the same nonzero degree. This proves the theorem. Replay the directed specialization with arguments `2.6e-11 1.20 20000`.
+
+This is a projected solution with the center and material-amplitude gauges. The high angular rows still have a residual. Locking the geometric rotation or its subprincipal coefficient, removing the frozen auxiliary column, and satisfying the full angular equation require further conditions.
