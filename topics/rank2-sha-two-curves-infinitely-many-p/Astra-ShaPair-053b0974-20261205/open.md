@@ -205,3 +205,7 @@ R156固定标记补篇用同一121点rational algebra或真实P,T的441²有向f
 ## R157小smoothing之后
 
 真实H5与固定g的原导类指数为120，故所有充分大p、全h的实际power test等价。该化简只减小theta求值，不证明此指定值对某个新study p非幂，更不证明无穷多个p。
+
+## 原g两标记交比与允许辅助射线
+
+固定C非根单位与R112全marked test独立。对实际V，若connected角色ρ(Fr)不为1 modp，所有深度的该residue test皆零；原−I ray因此不能读取V。须在允许ρ(Fr)≈1的原射线处理全带权g乘积；固定C的非零及四模式密度不付b_p非零。R372给固定因子精确支持，变量导类量词未变。

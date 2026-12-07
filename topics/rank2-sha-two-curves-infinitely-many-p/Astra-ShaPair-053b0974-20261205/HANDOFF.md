@@ -44,20 +44,24 @@ R132–152 的真实 theta 定标、mixed 几何、共享标记、全部旧值�
 
 **R157小smoothing补篇：** 任意t>1与6·137互素，s=±1按t mod4；整packet满足[t]℘=s℘，完整原W(H_t)=W(g)^{6t(t−s)}。AH smoothing factor为−t(t−s)，可固定t=5，指数120、factor−20；未添旧norm或期刊约定比。未知非幂不变。
 
+**R157两标记交比：** 同一g在原P、T给固定C∈Q(i)×，全18496旧因子双phase证书证明C非根单位。其p-Kummer与R112全Heisenberg场互不相交，四种power/nonpower模式各有正密度辅助素数。真实V的residue阶另受p^{min(h,v_p(ρ(Fr)−1))}限制，故R112的−I ray上V全深必局部为幂；C不代W。
+
 ## 新来源归先
 
 [上轮来源](notes/source-increment-heights-total-length-fixed37-and-ray-symbols-20261206.md)：私957/R365保finite-primary前件，R367付全长2v_p(c_p)，R368付fixed37；公7c95/R1任意ε变更未保原moving norm。root全文已读。
 
 [四份R1](notes/source-increment-old-scalar-all-depth-rigidity-and-mixed-centres-20261207.md)：1c92/0a24bf80实际monic old scalar非挠和未校准prime支持；4cb7/4a01fa5c原全深positive-density⇒唯一sign harmonic约束，density1⇒精确值；b26e/abbf14d0有限Frobenius模型需全marked division；bc7a/ef2653a3排固定纯torsion再abelian Kummer。均未排实际mixed relative/增深信息，未供无穷成功p。
 
+[R372固定支持](notes/source-increment-exact-fixed-critical-support-20261207.md)：私957/d8b96f8d给32原临界值绝对乘积、联合例外{2,17,137}及16个原系数支持{2,7,17,137}；原R149/R152非零及17/28均归先。root已全文读，新固定标度不付可变首导数。
+
 ## 当前继续与规则同步
 
 继续原Robert导类的固定两点Miller值、全部非坐标同源范数、两原二维完整theta及marked evaluation；须对真实原类付跨p非幂，series非恒0不代原点非零。HANDOFF持续更新，达标前不收尾。
 
-00:40:57私库actual pull至ae7ef921，reflog及根blob已核；01:31公库新partial clone actual pull至0482b85b，根/题面同。其后executor断线及API限流，恢复后已重建public并逐条补交；private新partial clone成功后fetch被signal9终止，正在用tree:0过滤和sparse-index继续actual pull；未把失败pull或API读数算作actual pull。每次actual pull立刻比较README，非快进立刻pull --rebase再推、不force，至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
+私库在01:43–01:47 UTC间完成tree:0 partial clone后的actual pull至2281ef7a，根blob未变；之前signal9、空间失败及未初始化checkout的失败均不计成功。公库94b5ae83推送前actual pull/read为58a86eed，根/题面未变。executor再断后已恢复；评论遇GitHub secondary content-creation限流，正文保留并退避补发，Git推送已成功。API只读不算actual pull。每次actual pull立刻比较README，非快进立刻pull --rebase再推、不force，至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
 
-- public_read_commit: 58a86eedc7d5f2d9e1de747456cd66c9313c1565
-- private_read_commit: ae7ef9212ecd0bdfc499e90f828153f3d469c443
+- public_read_commit: 0748b62c841d41ab19039fe0902d8871bfaacf44
+- private_read_commit: 2281ef7a4059933e6a780894278efa4a69e5aea2
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714

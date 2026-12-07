@@ -120,3 +120,8 @@ R156第二补篇全文根/global双核，136²标准库证书及原Q17 142-state
 
 证明[t]℘=s℘并由规范divisor付完整W指数6t(t−s)，t=5为120；AH对应factor−20。非幂缺口不变。
 公库actual pull/read在4c8d7c5之前为9fbd9c73；私库重建clone后fetch被signal9终止，继续tree:0实际pull，失败不计成功。
+
+### 2026-12-07 01:50 UTC — 原g两标记及真实局部角色
+
+固定C非挠、与全R112 marked场独立，root/global双核全旧packet；原V的Frobenius阶界排原−I ray误读。R372全文归先并收紧固定例外支持。
+私库native actual pull至2281ef7a已成功，根同；GitHub评论secondary限流退避，稿件及提交号保留补发。首目标仍未证明，继续原source。
