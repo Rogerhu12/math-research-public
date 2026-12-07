@@ -80,7 +80,7 @@ def coeff(u,k,w,W,S,C,M,p,a,ca,ma,ct,mt):
     return ([AX.d,2*BX.d,EX.d,AX.dt+BX.da,BX.dt+EX.da,dV],
             [AX.v,BX.v,EX.v,AX.t+BX.a,BX.t+EX.a,V])
 
-def cell(AF,T,i,j,row,l,r,root,sg):
+def cell(AF,T,i,j,row,l,r,root,sg,projected=None):
     u,k,w=metric(row,l,r);J=w*w
     v,a,aa,aaa,p,pa,paa,q=scalar_at(AF,i,l,r,sg==1)
     x=centered(l,r,Ball(AF.Z.times[i]))/(Ball(AF.Z.times[i+1])-Ball(AF.Z.times[i]))
@@ -92,7 +92,11 @@ def cell(AF,T,i,j,row,l,r,root,sg):
     if lo(w.rng())<=.27:raise ValueError('angular quadrature radius')
     cr=(-C).rng();tr=TT.rng();wr=(TT/J).rng();jr=J.rng()
     pp=(jr*wr*wr.sqrt()).recip();weight=AF.weight*pp*pp/((cr*cr*tr)*(cr*cr*tr))
-    extra,absolute=coeff(u,k,w,TT/J,B/J,C/J,M/J,p,a,Ca/J,Ma/J,(Ct-2*u*C)/J,(Mt-2*u*M)/J)
+    coeff_input=(u,k,w,TT/J,B/J,C/J,M/J,p,a,Ca/J,Ma/J,(Ct-2*u*C)/J,(Mt-2*u*M)/J)
+    if projected is None:extra,absolute=coeff(*coeff_input)
+    else:
+        from projected_polar_coefficients import coefficient_fees
+        extra,absolute,_=coefficient_fees(*coeff_input,projected,l,r)
     ans=[]
     for h,ht,ha,htt,hta,haa in T.at(j,l,r,root,sg):
         Z=-C*ht+sg*M*ha;Za=-Ca*ht-C*hta+sg*(Ma*ha+M*haa)
@@ -106,7 +110,7 @@ def cell(AF,T,i,j,row,l,r,root,sg):
         ans.append(err)
     return ans,absolute
 
-def trace_fees(AF,T,root,sg,row,receipt):
+def trace_fees(AF,T,root,sg,row,receipt,projected=None):
     l,r=lo(root),hi(root);i=AF.Z.times.searchsorted(l,'right')-1
     if r>AF.Z.times[i+1]:raise ValueError('scalar split at the turning point')
     u,k,w=metric(row,l,r);J=w*w
@@ -124,7 +128,20 @@ def trace_fees(AF,T,root,sg,row,receipt):
         center=dot_matrix(incident.at(1),co)
         delta=-C*ht+sg*M*ha-sg*center
         calc=safe_sqrt(weighted_square(Taylor.const(delta),AF.weight*pp*pp,4096,1e-25))
-        calc+=4.503e-9*safe_sqrt((ht*ht).sum()*2.51/4096)+2.385e-9*safe_sqrt((ha*ha).sum()*2.51/4096)
+        nht=safe_sqrt((ht*ht).sum()*2.51/4096);nha=safe_sqrt((ha*ha).sum()*2.51/4096)
+        if projected is None:calc+=4.503e-9*nht+2.385e-9*nha
+        else:
+            ids=[b for b in range(len(projected['bounds'])) if projected['cuts'][b]<=r and l<=projected['cuts'][b+1]]
+            m=max(projected['bounds'][b][4] for b in ids)*2.2400000000001
+            c=max(projected['bounds'][b][5] for b in ids)*2.2400000000001
+            # R556 shell vanishes at both turns.  The raw momentum polynomial is
+            # converted to natural momentum by the actual 1/(w² W^(3/2)).
+            dJ=Ball(3.35e-10);du=Ball(1.88e-9);jinv=top(J.recip())
+            dC=(Ball(c)+1.0061e-9)*(1+dJ)+dJ*8.526+jinv*du*(sup(p,96)+4.23e-7)
+            dM=(Ball(m)+1.0061e-9)*(1+dJ)+dJ*1.143+jinv*du*(sup(a,97)+2.30e-8)
+            wi=Ball(.630).recip();wi32=wi*wi.sqrt()
+            # |delta W| < 2e-6 at either turning circle (w>.99, |p|/w<1.511).
+            calc=(1.000005*calc+wi32*((dC+dJ*7.526)*nht+(dM+dJ*1.143)*nha))
         exact.append(calc)
         y=incident.at(0)-Ball(np.pad(cf.c,(0,269-len(cf.c))))
         n=np.arange(269);mag=Ball(y.mag())
@@ -138,8 +155,10 @@ def run(args):
     rows=sorted([json.loads(v) for v in args.clock.read_text().splitlines()],key=lambda v:v['l'])
     if any(a['r']!=b['l'] for a,b in zip(rows,rows[1:])):raise ValueError('metric gap')
     left=np.array([v['l'] for v in rows])
-    center=[4.671418214845624,6.230920331077978][side];root=Ball(center,3e-15)
-    starts=center+sg*T.grid;knots=np.r_[np.nextafter(starts-7e-15,-np.inf),np.nextafter(starts+7e-15,np.inf)]
+    projected=json.loads(args.projected.read_text()) if args.projected else None
+    rootfee=([2.501e-11,4.501e-10][side] if projected else 3e-15)
+    center=[4.671418214845624,6.230920331077978][side];root=Ball(center,rootfee)
+    starts=center+sg*T.grid;knots=np.r_[np.nextafter(starts-(rootfee+5e-15),-np.inf),np.nextafter(starts+(rootfee+5e-15),np.inf)]
     a0,a1=min(knots),max(knots)
     if left[0]>a0 or rows[-1]['r']<a1:raise ValueError('metric domain')
     points=np.unique(np.r_[knots,Z.times[(Z.times>a0)&(Z.times<a1)],left[(left>a0)&(left<a1)]])
@@ -148,12 +167,12 @@ def run(args):
         ik=Z.times.searchsorted(l,'right')-1;jk=left.searchsorted(l,'right')-1
         if r>Z.times[ik+1] or r>rows[jk]['r']:raise ValueError('split required')
         bs=[(Fraction.from_float(float(z))-Fraction.from_float(center))*sg for z in (l,r)]
-        fee=Fraction.from_float(3e-15);mn=float(np.nextafter(float(min(bs)-fee),-np.inf));mx=float(np.nextafter(float(max(bs)+fee),np.inf))
+        fee=Fraction.from_float(rootfee);mn=float(np.nextafter(float(min(bs)-fee),-np.inf));mx=float(np.nextafter(float(max(bs)+fee),np.inf))
         if mx<0 or mn>T.grid[-1]:continue
         j0=max(0,T.grid.searchsorted(mn,'left')-1);j1=min(len(T.grid)-2,T.grid.searchsorted(mx,'right')-1)
         obs=None
         for j in range(j0,j1+1):
-            vals,aa=cell(AF,T,ik,j,rows[jk],l,r,root,sg)
+            vals,aa=cell(AF,T,ik,j,rows[jk],l,r,root,sg,projected)
             vals=np.array([hi(b) for b in vals]);obs=vals if obs is None else np.maximum(obs,vals)
             if mn<=.00101:abs_head=np.maximum(abs_head,[hi(x) for x in aa])
         if obs is None:continue
@@ -162,7 +181,7 @@ def run(args):
         if (n+1)%400==0:print('strong cells',side,n+1,'/',len(points)-1,flush=True)
     jroot=left.searchsorted(lo(root),'right')-1
     if rows[jroot]['r']<hi(root):raise ValueError('metric split at the turn')
-    target=np.load(args.incident);edge,tail=trace_fees(AF,T,root,sg,rows[jroot],target)
+    target=np.load(args.incident);edge,tail=trace_fees(AF,T,root,sg,rows[jroot],target,projected)
     Jsum=[Ball(0.) for _ in args.orders]
     for j in range(1,len(T.grid)):
         dl=Ball(T.grid[j])-Ball(T.grid[j-1])
@@ -173,7 +192,7 @@ def run(args):
             before=before-after
         for h in range(len(Jsum)):
             b=Ball(before.c[:,h],before.r[:,h]);jtheta=safe_sqrt(2.51*((b*b).sum()+b.at(0)*b.at(0))/2)
-            Jsum[h]+=15.1*jtheta
+            Jsum[h]+=(15.3 if projected else 15.1)*jtheta
     result=[]
     for j in range(len(sums)):
         e,ea,eaa=tail[j];A,B,E,F,G,V=map(Ball,abs_head)
@@ -188,5 +207,5 @@ def run(args):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('data',type=Path);p.add_argument('clock',type=Path);p.add_argument('trial',type=Path)
-    p.add_argument('incident',type=Path);p.add_argument('out',type=Path);p.add_argument('--side',required=True,type=int);p.add_argument('--orders',nargs='+',type=int,default=[10,13])
+    p.add_argument('incident',type=Path);p.add_argument('out',type=Path);p.add_argument('--projected',type=Path);p.add_argument('--side',required=True,type=int);p.add_argument('--orders',nargs='+',type=int,default=[10,13])
     args=p.parse_args();v=run(args);args.out.write_text(json.dumps(v)+'\n');print(json.dumps(v),flush=True)
