@@ -135,7 +135,8 @@ def main():
                     vs.append(v)
                 vs.append((ax,-by));L=arb(0)
                 for (a,b),(c,dv) in zip(vs,vs[1:]):
-                    L+=((a-c)**2+(b-dv)**2).sqrt()*(1+(a*a+b*b+a*c+b*dv+c*c+dv*dv)/3)
+                    dx=abs(a-c).upper();dy=abs(b-dv).upper()
+                    L+=(dx*dx+dy*dy).sqrt()*(1+(a*a+b*b+a*c+b*dv+c*c+dv*dv)/3)
                 candidates.append(L)
             U[dtheta]=min(high((v+loss)*ss) for v in candidates)
             ph=2*arb.pi()*(2*dtheta%nang)/nang;error=4*arb.pi()/nang
