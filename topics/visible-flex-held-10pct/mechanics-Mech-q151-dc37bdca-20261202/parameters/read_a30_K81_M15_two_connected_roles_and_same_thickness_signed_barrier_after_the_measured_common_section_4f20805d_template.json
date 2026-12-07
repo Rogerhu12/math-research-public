@@ -1,0 +1,42 @@
+{
+  "producer": [
+    "scripts/fold_a30_K81_M15_connected_role_from_one_measured_common_negative_section_4f20805d.py",
+    "0c8f2d4ad982bbe85c1d3a6ef93190a07a44a272afd09be6705f6362b43895e8"
+  ],
+  "common_reader": [
+    "scripts/read_a30_K81_M15_common_negative_section_and_original_material_cursors_4f20805d.py",
+    "e33ed9410ddc0fc6d9a599ed5b9ee0b71dfe33d977cbf89c6580cdd2e3e5b9b4"
+  ],
+  "common": [
+    "results/runs/47793347454/extension-1-read-a30-M15-measured-common-negative-section-and-material-cursors/output/actual_a30_K81_M15_common_negative_section_and_material_sources.json",
+    "d9a3321cf6f975a71e97281278851e35461fe4e073e3c2bd8315b4ce73778893"
+  ],
+  "original_pair": [
+    "results/runs/47777281390/extension-1-read-a30-M13-third-saddle-section-and-signed-same-thickness-barrier/output/a30_K81_M13_actual_third_saddle_section_and_signed_pair_at_00365.json",
+    "ca3f64dcfc8ee96c3547b43f76b498fc40d54824686c208f370d1145f2db2899"
+  ],
+  "roles": {
+    "minimum": {
+      "request": [
+        "parameters/fold_a30_K81_M15_connected_minimum_from_one_measured_common_negative_section_4f20805d.json",
+        "057bbe54a255e2ece7c51bdbfe2f8549defdec9066a826e456702cf256c93ba5"
+      ],
+      "job": [
+        "parameters/fold_a30_K81_M15_connected_minimum_from_one_measured_common_negative_section_4f20805d_job.json",
+        "e49c10cda50233ad4f738b6384437f25b92581fe1df91be1ae963600b3713ee0"
+      ],
+      "archive": null
+    },
+    "saddle": {
+      "request": [
+        "parameters/fold_a30_K81_M15_connected_saddle_from_one_measured_common_negative_section_4f20805d.json",
+        "cc033925b293440a51fd07448645d606a836ed75e8453fff3e7033682a9fc035"
+      ],
+      "job": [
+        "parameters/fold_a30_K81_M15_connected_saddle_from_one_measured_common_negative_section_4f20805d_job.json",
+        "0c1e6c99ff53c8e51c6e17ebca5c56113ba17ed3bf1527fd2aea6d0d74dc647b"
+      ],
+      "archive": null
+    }
+  }
+}
