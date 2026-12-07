@@ -1,51 +1,25 @@
 # 第240批：0.1 mm整条瓣幅路径与原图来源
 
-本批继续同一工程分析。自然A、H150/D150、PA12参数与Koiter模型沿用REPORT，原相邻两级2%门槛不变。没有新增手持平衡；Q0已正式登记的224个真实控制继续引用。本批曲线的调度不预先宣告材料空间收敛，REPORT既有正文及图引用不改。
+[固定提交全文及原行号](https://github.com/Rogerhu12/math-research-public/blob/73ce69b697ee0f48020a729b1b37a911c168d6f1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch240_4f20805d.md?plain=1) · 5585 B · SHA-256 `349b07a9d3b6487b9c51da3b49367ee5a929325310ee8082e679676727d981af`。下列区段保留原换行。
+
+L1–4 · `88abb68957f858d661cca324c5c50d101c3947864bd80ab969b9c6cbe347baa0`
 
 ## 1. H150、0.1 mm、0°与30°的实际曲线
 
-两条路径均使用原25个瓣幅控制C=C0(1-i/24)。30°复用已接受的3045系数半幅场i=12，其余24个原2985系数场在本壳的3045系数空间松弛。0°直接复用自然A与已接受i=12，实际新增23个控制；原自然A的五套2985零向量与本体索引由同一已签NPZ验证，不再为自然A调用积分或优化。
-
-零角入口同时支持0.2 mm原数据格式，但本批只发0.1 mm。0.2 mm零角的独立原格式按自己的G3/G5游标、原场及原归属读取，没有编造其他方位的共享表。两个新作业仅去除原六个刚体方向及规定的两个材料谐波控制，不施加逐点位移固定。
-
-本壳天然参考、当前源矩阵和新增方向均由自己的原档恢复。0.1 mm自然参考使用原47565662588工件15961589755，已签ZIP为216901225字节、SHA-256 `498478e389e2bab9388ae868bbb5129838b590bb818f42df14b9a607e445a8c2`。
-
-原625控制保存运行47577725236的自然A NPZ为1234字节、SHA-256 `47dd02017ea2263d42ebd23d7be313e3fd2b550b63b8ae20a4ffa0580be8c026`。0.1 mm零角索引351字节、SHA-256 `53f5f99de8c096f590036697bc7db010fec0af3af15badb83bb27ee146f3ea78`；自身已接受3045半幅场SHA-256为`a29e3fed86d42fbaaf7d6e898ca2f860be6a8211b9f17b87d7dc6a78a681f67e`。自然零能量的相对差分母为零时单列，不填成一般相对收敛值。
-
-新数值将分别报告总能、膜能、弯能、两面及膜应变和控制反力，逐量核原场与相邻材料空间。各原控制提供独立候选；完整新支路的连接、跳变和全空间稳定性须由实际输出判定。现有0.2 mm、30°全25点作业47588027423/job145887628751继续，不重发。
+L5–16 · `44fda81f1b244a13570bf87eef34cac31fdd93661123fdf7c7376487c50fe884`
 
 ## 2. 45°M11薄侧原档
 
-原运行47577725236、job145854844960、源提交8b59e5ab6b625f4a11c24f0ffa8aa427e4202ca8已保存工件，主分支没有它的小结果。数值步骤和工件上传成功，不能据此断言薄侧驻点、符号或稳定性已完成。
-
-本批纯读原ZIP15967655823，2384848391字节、SHA-256 `02dea96b6c4b06b8a39b0655b851066103ea3d970333bdcfa31c1fdd88592126`，核自身原坐标、参数、G3/G5来源和实际前驱。只读取真正到达的负侧点及其相连侧点；若只有中间游标，则返回中间状态，不继续数值求解。不更改已接受的45°厚侧或临界厚度值。
+L17–22 · `86d5886d052228ed2287ebac5cb176c8b07b25fd191e73a0cadcee8d3c8e962e`
 
 ## 3. 五种试件的15张细步原图
 
-运行47600992866/job145931187404实际读回H150的0.1、0.2、0.4、0.8 mm及D150的0.6 mm各145控制的原图。每种试件有C(α)、总能/膜能/弯能、力矩/应变三图；没有重画或重算。原PNG的15个SHA-256均与输出NPZ里对应uint8数组裸数据SHA-256一致。
-
-[原图与逐试件CSV入口](actual_phase_history_figures_4f20805d.md) · [逐张大小、散列及官方工件](../results/source_receipts/five_complete_fine_phase_original_plot_arrays_4f20805d.json)。官方包15968131369为1777803字节，SHA-256 `35e83d199cb5e67b8b25bed1cb6382ec0703be8787878f86226032f917d1cb2a`。大数组不加入Git；下载包后还原原PNG：
-
-```sh
-python scripts/read_five_complete_fine_phase_original_plot_members_4f20805d.py --extract-from /path/to/downloaded-output --out fine-phase-png
-```
+L23–32 · `3e131aa085ec24be7a2357fbb93ede10cf81d0708c5fcaef1478cbb4e91fcb10`
 
 ## 4. 准确作业入口
 
-稳定job文件包含完整argv，均以本工程目录为根；本批请求散列和各脚本、参数身份见[来源收据](../results/source_receipts/public_batch_240_sources_4f20805d.json)。
-
-| 顺序 | 稳定job文件 | 工作 |
-|---:|---|---|
-| 1 | `parameters/read_a45_M11_original_negative_neighbor_and_connected_flank_fields_4f20805d_job.json` | 原45°薄侧工件纯读 |
-| 2 | `parameters/H010_fixed0_preserved_fields_and_natural_A_own_material_space_4f20805d_job.json` | 本壳0°23控，原A与半幅直接用 |
-| 3 | `parameters/H010_fixed30_preserved_fields_own_material_space_4f20805d_job.json` | 本壳30°25控，原半幅直接用 |
-
-根曲线脚本在离线提交04f9cde967259a7c2fb324ace6cf7d4987952ef1完成原来源审查，发布前逐文件Git blob再次核对一致。源码核对不代替数值验收。材料样本映射沿用已有实现，不因缓存或作业启动成功宣告物理收敛。
+L33–44 · `a30885274ee5254027750e3bef62b6c0b7780012bd2e53193e47b0fdf4d4a2a8`
 
 ## 5. 双仓pull与恢复实测
 
-R51实际public/private pull分别于2026-12-06 03:18:55.253791/03:18:57.858706 UTC完成；与R50分别间隔3250.081092/3249.899560秒。R52由独立规则运行47601112973/job145931860798在03:26:12.978892/03:27:27.774083 UTC完成。两仓根README及公开主题README均与上次整读相同，不重读未变正文。准确原结果和官方工件存于R51、R52收据；独立规则任务继续定时执行。
-
-第238批规则job的原恢复记录实际预取2661个缺失短Git blob，9.55259737700004秒；原4462个登记正文及147个donor恢复检查均完成。原逐件字节、Git blob、SHA-256和模式检查没有减少。不同作业的恢复耗时不可当受控加速实验，此数只说明本次传输，不重算物理结果。
-
-工具侧原文本整份读取且单件少于100000字节；PNG和NPZ只核元数据，数组由Actions读取。容量按实际Git树增量核，推送严格小于200000000字节。正常expected-head更新保留并行工作，冲突即按新头重建本批改动。
+L45–51 · `2864a430fc9961d7113c373dd7208dcf1cc6bc886a6e7feb63271b0f1ce35603`
