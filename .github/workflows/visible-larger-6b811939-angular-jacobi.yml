@@ -1,6 +1,11 @@
 name: Reproduce complete angular-Jacobi shoulder and positive-cap diagnostics
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-angular-jacobi.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_moment.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_audit.js'
 permissions:
   contents: read
 jobs:
