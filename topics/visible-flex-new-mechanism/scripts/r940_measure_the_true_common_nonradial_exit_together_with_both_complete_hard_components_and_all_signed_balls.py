@@ -60,6 +60,7 @@ def develop(inp,donor,cap,j,delta,out):
     lowerx=cap['six'][j,:,:,0].reshape(-1,3);lowern=cap['outward'][j].reshape(-1,3)
     hardtrees=build_tree(dx,dn);capstrees=build_tree(lowerx,lowern)
     baseX=f['six'][:,:,0].reshape(-1,3);baseN=f['outward'].reshape(-1,3)
+    trans={label:signed(baseX,baseN,tree)[0] for label,tree in (("donor",hardtrees),("receiver",capstrees),("transition",build_tree(baseX,baseN)))}
     fields=[];outs=[];reports=[];allX=[baseX];allN=[baseN]
     for x in radii:
         left=u-math.pi/(2*p);right=u+math.pi/(2*p)
@@ -99,7 +100,7 @@ def develop(inp,donor,cap,j,delta,out):
         reports.append(dict(radial=float(x),initial_inside_diameter=dia,diameter_witness=wit,
                     max_principal=float(np.max(abs(q+k))),orthonormal_Gram=float(gram),
                     donor=old,receiver=low,ruled_self=strip,donor_witness=w1,receiver_witness=w2,
-                    self_witness=w3,min_determinant=float(np.min(P+l*A))))
+                    self_witness=w3,full_transition_signed=trans,min_determinant=float(np.min(P+l*A))))
     np.savez_compressed(out/f"full-registered-side-physical-{j}.npz",phase=phase,delta=delta,u=u,
                         flat_arclength=radii,six=np.stack(fields),outward=np.stack(outs),
                         transition_six=f['six'],transition_normal_out=f['outward'])
@@ -118,4 +119,6 @@ def main(inp,out,index):
         worst=lambda z:min(t for k,t in z.items() if k!='(0, 0)')
         compact.append([s["radial"],s["initial_inside_diameter"],worst(s["donor"]),worst(s["receiver"]),worst(s["ruled_self"]),s["orthonormal_Gram"]])
     print("PHYSICAL_EXTENSION",j,delta,json.dumps(compact),flush=True)
-if __name__=="__main__":main(*sys.argv[1:])
+if __name__=="__main__":
+    for j in range(3*int(sys.argv[3]),3*int(sys.argv[3])+3):
+        main(sys.argv[1],str(Path(sys.argv[2])/str(j)),j)
