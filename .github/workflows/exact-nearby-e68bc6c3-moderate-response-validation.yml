@@ -1,0 +1,90 @@
+name: Verify the four selected moderate-shell radial responses
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68bc6c3-moderate-response-validation.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R540-verify-selected-columns.*'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/moderate_response_weak_models.py'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 275
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R540-verify-selected-columns.*
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/physical-time-input.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-broad-phase-control-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R540-select-response-columns.*
+      - name: Synchronize the active rules before the new column calculation
+        run: |
+          prev=$(git rev-parse HEAD)
+          git switch -c research-sync
+          git pull --no-stat --rebase origin main
+          git diff --exit-code "$prev" HEAD -- README.md topics/visible-flex-exact-nearby/README.md
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          git switch --detach "$prev"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: r487-final-27cddce-86e3bde-47685692130
+          run-id: 47685692130
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/physical-cache
+      - name: Validate the entire selected fields and signed compact loads
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check --quiet numpy scipy
+          dir="$RUNNER_TEMP/response-validation"
+          mkdir -p "$dir"
+          n=topics/visible-flex-exact-nearby/notes
+          cache="$RUNNER_TEMP/physical-cache/physical-input.v8"
+          sha=089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb
+          base=$(git rev-parse HEAD)
+          watch="$RUNNER_TEMP/rule-check"
+          git worktree add --quiet -b rule-observer "$watch" "$base"
+          (
+            while sleep 2400; do
+              prev=$(git -C "$watch" rev-parse HEAD)
+              git -C "$watch" pull --no-stat --rebase origin main
+              git -C "$watch" diff --exit-code "$prev" HEAD -- README.md topics/visible-flex-exact-nearby/README.md || { touch "$dir/rules-changed"; exit 1; }
+              git -C "$watch" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            done
+          ) &
+          monitor=$!
+          trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          node --max-old-space-size=5600 "$n/2026-12-07-e68bc6c3-R540-select-response-columns.mjs" "$cache" "$sha" "$dir"
+          node --max-old-space-size=5600 "$n/r508_physical_material_integral/physical-time-input.mjs" "$cache" "$dir" --jets-only
+          R540_MODELS="$dir" python "$n/r508_physical_material_integral/moderate_response_weak_models.py" "$dir" 2048
+          node --max-old-space-size=5600 "$n/2026-12-07-e68bc6c3-R540-verify-selected-columns.mjs" "$cache" "$sha" "$dir"
+          test ! -e "$dir/rules-changed"
+          python "$n/2026-12-07-e68bc6c3-R540-verify-selected-columns.py" "$dir"
+          test ! -e "$dir/rules-changed"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-four-radial-columns-short-receipt
+          path: ${{ runner.temp }}/response-validation/moderate-verified-responses.json
+          retention-days: 1
+          if-no-files-found: error

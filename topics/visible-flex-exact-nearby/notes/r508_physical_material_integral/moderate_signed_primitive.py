@@ -54,37 +54,41 @@ def observe(l,r):
 
 lo=g.lower(R)-H*(max(g.design)+4*L+EW)-2e-14
 hi=g.upper(R)-H*min(g.design)+2e-14
-pts=np.linspace(lo,hi,9)
-snap=[observe(t,t) for t in pts]
-edges=sorted(set([lo,hi,*pts,*[t for t in Z.times if lo<t<hi],*np.linspace(lo,hi,801)]))
-stats={m:{ch:np.zeros(4) for ch in (1,2,4,8)} for m in shapes}
-for l,r in zip(edges,edges[1:]):
-    obs=observe(l,r)
-    for panels in (1,2,4,8):
-        step=8//panels
-        i=min(panels-1,np.searchsorted(pts[::step],(l+r)/2)-1)*step
-        if not pts[i]<=l<=r<=pts[i+step]:raise ValueError('primitive patch crossing')
-        for m in shapes:
-            # Any chosen vectors work. Their binary64 centers are frozen as exact dyadics here.
-            left=Ball(snap[i][m][1].c);right=Ball(snap[i+step][m][1].c)
-            slope=(right-left)/(Ball(pts[i+step])-Ball(pts[i]))
-            affine=left+(E(l,r)-Ball(pts[i]))*slope
-            A,B,G=obs[m]
-            upper=[norm(A),norm(affine),norm(B-affine),norm(G-slope)]
-            stats[m][panels]=np.maximum(stats[m][panels],upper)
-result=[]
-for m,group in stats.items():
-    x,y=(4.752e-7,4.515e-6) if m==3 else (7.737e-7,7.439e-6)
-    # Integral bounds of the shifted and smoothed three-sign shape; convolution costs unit mass.
-    d1sq=np.sqrt(4*H**3*L**3/3);d0sq=np.sqrt(2*H**5*L**5)
-    d1int=2*H**2*L**2;d0int=2*H**3*L**3
-    prices=[]
-    for panel,(a,q,b,g0) in group.items():
-        unit=(a*d1sq+q*d0sq+1.000008*(b*d1int+g0*d0int))*(1+5e-13)+1e-240
-        prices.append(dict(patches=panel,A=float(a),Q=float(q),BminusQ=float(b),GminusQprime=float(g0),unitWeak=float(unit)))
-    price=min(p['unitWeak'] for p in prices)
-    baseline=3.454e-12 if m==3 else 3.292e-12
-    result.append(dict(m=m,patches=prices,controlWeak=(x+y)*price*(1+1e-12),
-      entireSignedWeak=(baseline+(x+y)*price)*(1+1e-12)))
-print(json.dumps(dict(scalar='27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203',
-  angleGrid=g.N,closedTimeCells=len(edges)-1,patchNodes=pts.tolist(),rows=result),separators=(',',':')),flush=True)
+def main():
+    pts=np.linspace(lo,hi,9)
+    snap=[observe(t,t) for t in pts]
+    edges=sorted(set([lo,hi,*pts,*[t for t in Z.times if lo<t<hi],*np.linspace(lo,hi,801)]))
+    stats={m:{ch:np.zeros(4) for ch in (1,2,4,8)} for m in shapes}
+    for l,r in zip(edges,edges[1:]):
+        obs=observe(l,r)
+        for panels in (1,2,4,8):
+            step=8//panels
+            i=min(panels-1,np.searchsorted(pts[::step],(l+r)/2)-1)*step
+            if not pts[i]<=l<=r<=pts[i+step]:raise ValueError('primitive patch crossing')
+            for m in shapes:
+                # Any chosen vectors work. Their binary64 centers are frozen as exact dyadics here.
+                left=Ball(snap[i][m][1].c);right=Ball(snap[i+step][m][1].c)
+                slope=(right-left)/(Ball(pts[i+step])-Ball(pts[i]))
+                affine=left+(E(l,r)-Ball(pts[i]))*slope
+                A,B,G=obs[m]
+                upper=[norm(A),norm(affine),norm(B-affine),norm(G-slope)]
+                stats[m][panels]=np.maximum(stats[m][panels],upper)
+    result=[]
+    for m,group in stats.items():
+        x,y=(4.752e-7,4.515e-6) if m==3 else (7.737e-7,7.439e-6)
+        # Integral bounds of the shifted and smoothed three-sign shape; convolution costs unit mass.
+        d1sq=np.sqrt(4*H**3*L**3/3);d0sq=np.sqrt(2*H**5*L**5)
+        d1int=2*H**2*L**2;d0int=2*H**3*L**3
+        prices=[]
+        for panel,(a,q,b,g0) in group.items():
+            unit=(a*d1sq+q*d0sq+1.000008*(b*d1int+g0*d0int))*(1+5e-13)+1e-240
+            prices.append(dict(patches=panel,A=float(a),Q=float(q),BminusQ=float(b),GminusQprime=float(g0),unitWeak=float(unit)))
+        price=min(p['unitWeak'] for p in prices)
+        baseline=3.454e-12 if m==3 else 3.292e-12
+        result.append(dict(m=m,patches=prices,controlWeak=(x+y)*price*(1+1e-12),
+          entireSignedWeak=(baseline+(x+y)*price)*(1+1e-12)))
+    print(json.dumps(dict(scalar='27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203',
+      angleGrid=g.N,closedTimeCells=len(edges)-1,patchNodes=pts.tolist(),rows=result),separators=(',',':')),flush=True)
+
+if __name__=='__main__':
+    main()
