@@ -1,0 +1,12 @@
+{
+  "source_script": "scripts/r940_extract_the_entire_finite_nonradial_wells_surface_and_price_its_actual_marked_orbit_paths.py",
+  "source_git_blob": "07af5ad9bcfb5a07be9c16bf2cb84e571dd32b81",
+  "dependency_blobs": {
+    "scripts/r940_mesh_the_actual_closed_wells_body_and_evaluate_its_piecewise_quadratic_primal_and_dual.cpp": "1a6a98a9fd57ff82115a18551b316664d8202a32"
+  },
+  "archive_id": 16032556962,
+  "archive_bytes": 6174315,
+  "archive_sha256": "2a3e73ad797d49a72d16e57456b70bfa8a47f8705339427cbe669567f35e70b5",
+  "finite_radius_lower_for_graph": 0.85,
+  "definition": "Same frozen fine initial 17507-site envelope with its stored center perturbations. CGAL unswollen input, weights 2R^2. Distinct independent primal-dual oracle and paths on its actual level."
+}
