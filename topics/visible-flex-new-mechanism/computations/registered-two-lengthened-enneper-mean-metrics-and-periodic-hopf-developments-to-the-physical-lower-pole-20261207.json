@@ -1,0 +1,15 @@
+{
+  "source_script": "scripts/r940_transport_every_periodic_hopf_mode_from_its_stable_end_and_develop_both_complete_lengthened_angular_mean_shoulders_from_the_large_enneper_disk_to_the_lower_flat_pole.py",
+  "source_git_blob": "c0dcc87367d30508e90679a4fff967e00d956619",
+  "dependency_blobs": {},
+  "restore": [],
+  "basis": 11,
+  "max_even_mode": 8,
+  "work_s": 72,
+  "work_u": 32,
+  "held_s": 256,
+  "held_u": 80,
+  "max_evaluations": 110,
+  "reference_metric": "P from the fixed world Hermite coefficients at nominal 5.8 and 6.2, reparametrized by sqrt(Emean)+.18 or .19 times 630*x^4*(1-x)^4; real integral lengths ~6.271725 and 6.616757 respectively. theta arclength unchanged. These are two different fixed metrics.",
+  "second_profile_tail": "For the 6.2 input only, in the last 0.4 units of exact new intrinsic s transition by C2 quintic cutoff to P=.25+zeta+4e-5*(zeta/.4)^6*sin(6 log(zeta/.4)); zeta = Ltrue-s. The infinite signed K intervals meet the exact flat disk with a continuous two-jet. The finite solve samples this declared function."
+}
