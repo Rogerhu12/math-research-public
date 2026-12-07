@@ -57,3 +57,18 @@ First $p\mid UV$. Indeed if $p\nmid J$, then both $U,V$ are $p$-adic units and $
 From the global valuations of $U$ it now has the shape $U=2^{i_2}p^c x^3$, $c=0,1,2$, $x\in\mathbf Z$, with the sign absorbed into $x$. If $p\mid V$, $c=0$. Its nontrivial unit class at $3$ forces $i_2=1$ or $2$. Conversely $p\mid U$ implies $c\ne0$ by $3\nmid v_pJ$. Both $p\equiv2,5\bmod9$ are noncubes of exact order three as $3$-adic units, so $[p^c]_3\ne1$. If $i_2=1$, (3) would require $[U]_3=[2]$, contrary to this nontrivial $p^c$ factor. If $i_2=2$, (3) would require $[U]_3=[4]$, with the same contradiction. Thus $i_2=0$ and $[p^c]_3=[4]$, giving the asserted $c$. The 3-Kummer fields of $U$ have the stated form, and (1) follows.
 
 This proof uses no tests on a chosen original prime. The three-division graph hypothesis and the restriction $3\parallel p+1$ enter respectively in integrality and in faithfully reading the local order-three inertia.
+## The deeper power of three in the rotation order
+
+Under the same hypotheses on the three distinct splitting fields and their plane, suppose instead that $9\mid p+1$. The integrality theorem still applies. The lowest cubic rotation is unramified at every finite prime of $M$ outside $p$: at a Tate pole projective inertia is trivial, and at a place of potential good reduction the cyclic projective inertia has $3$-part at most $3$ even in characteristics $2,3$. Raising to $(p+1)/3$ kills that part. This uses the full order-$p+1$ original rotation at $M$; equivalently its generator can be changed to an inverse without changing the cubic line. The extension is anticyclotomic and cyclic of degree three over $M$. Its Kummer generator can be chosen rational, since conjugation acts both on the cubic character and on $\mu_3$ by inverse; restriction from rational cube classes gives the invariant Kummer classes by degree-two restriction/corestriction. At every $q\ne p$ its rational valuation must be divisible by three: the local ramification indices of $M/\mathbf Q$ are at most two, and a Kummer cube with valuation nonzero modulo three is ramified, also above $3$. Thus its rational generator is $p$ or $p^2$ modulo cubes. It really is nontrivial and $p\equiv-1\bmod9$ is a local cube at $3$, consistently with the required unramified character.
+
+The same sign choice in the Cardano relation now gives $[3(24-v)^2]^b=[p]^{\pm1}$. In particular $3\mid v$, for otherwise the left side has $3$-adic valuation nonzero modulo three. With $V=8-v/3$ this is $[V]^{-b}=[p]^{\pm1}$. Hence
+$$
+ V=p^c y^3,\qquad U=16-V,\qquad p\mid V,\quad p\nmid U,\quad
+ c\in\{1,2\},\quad y\in\mathbf Z.
+$$
+Here the field $M(\sqrt[3]p)$ is the **original rotation field**. The fourth field need not be unramified away from $p$. Combining the two depth cases, every sufficiently large original prime on a genuinely mixed plane has
+$$
+ J=27z(16-z),\qquad
+ z=Cx^3,\qquad C\in\{2,4,p,p^2\}.
+$$
+This uniform parametric restriction omits no rational denominators in the original hypotheses. The local coefficient and the identification of the actual fields are more precise in (1).
