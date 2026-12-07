@@ -62,7 +62,7 @@ In fact there is a single $d_1$ in the residue field such that
 $$
        \Delta D\,g_0(t(z))=-Z^\natural(z)+d_1z^p\pmod p              \tag{6}
 $$
-in this entire window. For a proof put $H(Y)=(S-kY)^{1/p}$ in the completed Laurent field. The $p$th root exists because $\partial=d/dY$ on the central special fiber and $\partial S=k$. The model and the chosen LT coordinate have prime-field coefficients. The elliptic function $D_0(z)=Z(z)-2\zeta_c(z)=\zeta(2z-B)+\zeta(B)-2\zeta(z)$ is a sum of two addition slopes. Hence
+in this entire window. For a proof put $H(Y)=(S-kY)^{1/p}$ in the completed Laurent field. The $p$th root exists because $\partial=d/dY$ on the central special fiber and $\partial S=k$. Here the strict coordinate itself descends to $\mathbf Z_p$. Indeed the original model, its parameter $t$, and its $[-p]$ series are defined there; at a good inert prime the square of absolute Frobenius on the special elliptic curve is $[-p]$, so that series reduces to $t^q$. It and $Y^q-pY$ are Lubin–Tate series for the same uniformizer $-p$ over the unramified quadratic ring. Their integral Lubin–Tate isomorphism of prescribed tangent one is unique. The unramified involution fixes both series and this tangent and hence fixes the isomorphism coefficientwise. Thus $Y(t)$ and its inverse have coefficients in $\mathbf Z_p$, and reducing or taking a $p$th root in this base coordinate retains the indicated prime-field coefficients. The elliptic function $D_0(z)=Z(z)-2\zeta_c(z)=\zeta(2z-B)+\zeta(B)-2\zeta(z)$ is a sum of two addition slopes. Hence
 $$
  S_m(P)=2S(P)+D_0(P)^p,\qquad
  \Delta D\,g_0(t(P))=-2H(Y)-D_0(P).
@@ -121,3 +121,16 @@ $$
  l=k+1-a,\qquad b=l-1,\qquad n=lp-1,\qquad m=l(p-1).
 $$
 The scalar $m!/(n!b!)$ is a $p$-adic unit for fixed $k$ and large $p$, as the $b$ consecutive factors ending at $lp-1$ are all units. The additional exact factors are $k!(-2)^b/a!$. The [two native covariant rows](2026-12-07-separating-the-native-normal-jets-by-integral-p-typical-coordinates.md) give $v_p(\mathrm{GM}^{l-1} f_m^\sigma)\ge s-l+1$. Since $v_p(\widehat b_p)\ge-1$, each fully identified term has valuation at least $s-k$. In particular the first-window $h_4$ on the positive curve when $s\ge4$, and $h_5$ on the negative curve when $s\ge5$, reproduce bounds from the genuine covariant elliptic-unit rows. Formula (2) accounts for every marked polynomial end even before those Selmer bounds are invoked. An individual fixed critical value in one of these ends cannot be isolated by those two first-window tests.
+
+## The entire complementary window
+
+The second strict coefficient for fixed $l$ is $h'_l=[Y^{p-1+l(q-1)}]g(\ell(Y))$. Its starting residue is
+$$
+ h'_l=\operatorname{Res}_{t=0}J(t)\,Y(t)^l\,dt/Y(t)^{p+lq}.
+$$
+After the same first Cartier, the remaining denominator is $Y(u)^{1+lp}$: the original factor $Y(t)^p$ descends to $Y(u)$ and the original $Y(t)^{lq}$ to $Y(u)^{lp}$. Since $lp<q-1$ for the primes considered, the remaining coefficient uses $Y(u)=I(u)$ to sufficient precision. Consequently
+$$
+ (\Delta D)^l h'_l
+  =l![z^{lp}v^l]e^{\widehat b_p z^p v}\mathcal K^\sigma(z,-2v)\pmod p.
+$$
+This uses the same integral lift convention as (8) and needs no preliminary lower-window vanishing. In the term with $a$ exceptional factors put $b=l-a$. For $b=0$ the coefficient is the original exact zero mass of the marked source. For $b\ge1$ use (9) with $n=bp$, $m=b(p-1)$. There is exactly one factor divisible by $p$ among $m+1,\ldots,n$, namely $bp$, and its valuation is exactly one for $b<p$. Thus $v_p(m!/(n!b!))=-1$. The first native row gives $v_p(\mathrm{GM}^b f_m^\sigma)\ge s-b+1$; after the factorial and the $a$ exceptional factors the lower bound on this term is $s-b-a=s-l$. In particular at $l=2$ this is the actual division by $2p$ in the complementary coefficient, with both native rows and all four branch contributions already accounted for.
