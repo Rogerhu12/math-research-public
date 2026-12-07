@@ -2,7 +2,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto');
 const file=process.argv[2],bytes=fs.readFileSync(file);
 const git=crypto.createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
-if(git!=='9e95a844580fab7ba9bb5ed39ac48153977f46f7')throw Error('complete solver identity');
+if(git!=='2913797687b1e148cff1c4d208da27a8d50a336e')throw Error('complete solver identity');
 const source=bytes.toString('utf8'),a=source.indexOf('function worldProbe('),b=source.indexOf('function physicalPositive(');
 if(a<0||b<=a)throw Error('missing actual-coordinate curvature evaluator');
 const probe=new Function(source.slice(a,b)+';return worldProbe;')();
