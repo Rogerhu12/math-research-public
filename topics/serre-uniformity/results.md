@@ -6,6 +6,8 @@
 
 **去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
 
+- **R2065：变化原K的主CM周期、全部整层与二号全支排除**：[R2065](results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md)。实际Hilbert域上λ¹²=ψ¹²给[H′:Q]≤24h_K；整J满足h+1≳max{p,p²/(√D_K log²(2D_K))}，任意有理J有h+1≳max{p,p^{4/3}/(D_K^{1/3}log(2D_K))}。同K多个真实pⁿ层以P、G=∏gcd(12,p+1)保全部次数和深度；非整二层或两个不同异常素数时全部原六邻旋转出现。R1318+R1947+固定CM p²界绝对排掉J−1728正/负有理平方两完整支，故大p时原E[2]必满S₃且二号不为Q(i)。适配原符号行还迫去p判别式D₂′≳p^{2/3}/log^{10/3}p，未删无适配行输入。
+
 - **R2064：原相对及裸三次小导子窗的全根号排除**：[R2064](results/R2064-all-root-numbers-in-the-original-relative-and-bare-cubic-conductor-windows.md)。相对θ≠1、θ₃=1、K=M，及任意K的非立方但三进立方J，其真去3p导子f≤p^{1/2−ε}时J整且h(J)≪εp^{2−ε/4}log²p。固定原θ的惰素Hecke平移给多份真实L(g_M⊗θ,1)非零；在H·Qζ3p上6T(1−u)[x−c]=0并以短整算子付高度。故全部h_K=1原输入绝对排除，裸分拆含九域；也覆盖h_f log²p loglogp≤c√p。相对p11两六邻根号都已覆盖，θ₃野或过大导子仍开。
 
 - **R2063：任意有理分母的原三维周期下界**：[R2063](results/R2063-two-independent-original-periods-and-arbitrary-rational-height.md)。所有类数一原Cartan域、任意有理J统一满足1+h(J)≳p^{4/3}。在同一≤24次域上，把原E的两个独立周期及固定CM短周期同时放进E²×A的真p图，互补同源次数p⁴，可变乘积极化消去全部无穷位尺度。若denJ=B₀^p且logB₀≤c p^{1/3}，联合R2061得log⁺|J|∞≳p²；再接R2049使该同一原六邻轨逐素余维≤p^{1/2+o(1)}，允许任意ω(p+1)及非整J。未给所有分母的反向高度或原同轨秩上界。
