@@ -456,3 +456,7 @@ HANDOFF/open同步正式R1248（两个原门同一固定H/Ω完整系数）及�
 ### 2026-12-07 11:04:39 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 正式登记R1249：完整全局原elliptic-unit类在任意p^n精度的充分判据。根亲核AH Prop3.3、BKO Lem3.14/局部基、Kato15.4.4/15.5与Prop1.3(4)；独立核平滑5的真实30因子及Sah单坐标注入。已修末尾惰p循环核非O_K稳定时不能直接套CM-isogeny版本的问题，改用通用integer theta分布。每一层保全原字符与binomial指数；未声称主无穷量词已解。
+
+### 2026-12-07 11:16:38 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+已完成11:00:56实际partial clone/pull，HEADce3ad648e2ac861c71ba28f0ef5f881c2531059a；两README相对bb647c0b空diff，已核日志/clean/大小。HANDOFF同步正式R1249、真实37 first-Fermat筛及待核纯tame p³/耦合p⁵门，旧完整交接归档。

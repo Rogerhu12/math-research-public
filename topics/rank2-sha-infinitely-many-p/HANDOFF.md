@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。日期2026-12-07（Asia/Taipei）。**进行中；未完成。** 须对固定秩至少二 E/Q 或固定有限族证明无穷不同 p 的整个通常 Sha[p∞] 有限。新公式、条件结论、有限验证均不算完成。
 
-[截至R1247完整交接](notes/2026-12-07-handoff-through-r1247.md)逐字保留前页与旧归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)保留所有既有分支。最新正式 **R1248**。从本页接续，不重做已登记结论。
+[截至R1248完整交接](notes/2026-12-07-handoff-through-r1248.md)逐字保留前页与旧归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)保留所有既有分支。最新正式 **R1249**。从本页接续，不重做已登记结论。
 
 ## 当前实际算术门
 
@@ -13,34 +13,13 @@ h₁=h₂=h_(p+1)=0，h₃=h_(2p+1)；**whole usual Sha[p∞] 无限 ⇒ h₃=h_
 
 R1236 原 h₃ 为Σe Lhat²D^(p−4)(y+xu)²的规范倍数；R1238完整mixed含 q+2p−2 高窗与两项LT补偿。R1243/44已将整条移动标记族严格降为 L=−¼Σe logy=−⅓Σe log(x−r)，常数与两Serre全保。原W=N_p(Σe logy)/(24p²)，N_p=S²D^(3p−2)−4κSD^(2p−1)+2κ²D^p。
 
-## R1245–R1246：当前最强的完整固定原源
+## 原固定flex源与完整Coleman函数
 
-写 R₃=(0,1)，T原标记=X±R₃，X=Q37+D2，c_X=e_(X+R₃)，e_(X−R₃)=−c_X，Σ_D c_(Q+D)=0，〈f〉=Σ_X c_X f(P+X)，含canonical向量扩张。
-**R1245**：
-E₁=2〈1/x〉，E₂=2〈u/x〉，E₃=〈u²/x〉。
-令g_X=1/x(P+X)，v_X=u(P+X)，β=[z^p]ζ（v_pβ=−1），α=−1/[p(1−p^(q−1))]：
-h₃^(1/p)/(2C²)=red[z^(3p−1)]Σc_Xg_X(v_X−βz^p)²；
-h_(p+2)^(1/p)/(2C)=−red[Y^(q+2p−2)]Σc_Xg_X(ellY)(v_X(ellY)−βY^p)，ellY=Y+αY^q到此精度。
-真实S log((y−1)/(y+1))=6u/x，S²=6D(u²/x)，不得冻结flex后微分。
-
-在真实短族 y²=x³+tx+1，r=t²/12，s=1，m=t/2 modt³；z=x_old−r,b=s+mz，x0=z/b^(2/3),y0=y_old/b，a=t/6。**仿射** η_t=(1+ax0)η0，Dt=(1+ax0)^−1D，ft=(1+ax0)^−1/x0。实际mark水平移位 a a_X−a²x_Xa_X。用 e=a u(P+e) 定Ψ，ΨDt=DΨ、VΨ=aDΨ；因此两次Lt实际共轭给
-[a²](Lt²Dt^(p−3)ft)(X(t))=½(Lhat²D^(p−1)(u²/x))(X,a_X)。
-
-完整有限函数：N=(p−2)/3，T=(y−1)/(y+1)，P_N=4^-N T^-N(1−T)^(2N)=x^(2−p)，常数K。I=Σ_(n≠0)[T^n]P_N·T^n/n，J=Σ_(n≠0)[T^n]P_N·T^n/n²。
-\[
-F:=D^{p-1}(u^2/x)=-x^p\mathcal B^2-\frac{Kx^p}{18}(J(T)-J(1)),
-\quad \mathcal B=u/x^p+I/6,
-\quad J(1)=-K\sum_{i=1}^N i^{-2}.
-\]
-D^(p−1)(u/x)=−B。根独立7p全Laurent环证书 [script](scripts/check_native_flex_laurent_identities.js)，185423626658687aa5f1a56268df41db57164790；正式R1245=5d05aee09676eba92c067b7f0d1c89e4500bee8f。
-
-**R1246**：Φ=[−p]，Δ=red log(T∘Φ/T^q)/p，整曲线
-\[
-\Delta=6R/(Kx^q)-C I(T)^p,\qquad
-\iota(\mathcal B)=K\Delta/6,\quad
-\mathcal B^p=(u^p-R)/x^q+K\Delta/6.
-\]
-DB=−K/x，VB=1/x^p，LellΔ=6/x^p。λ=C由完整阶乘块 λK=−1，非任选单位。原p≡−1 mod222时ΦX=X，B(X)^p=K red((1−q)logT_X/p)/6。实际正则弧u=Z有u^p−R=KY，故全germ亦成立。quotient为 **E/μ₃自动同构商**，非三扭translation商。LT原文Lemma1给strict linear exactly1同构。根4p×5点modp²证书见R1246，bbd56391；正式a8de2db07ba8f6c22d1b03fb557decffbf66d85c。
+R1245/46全文及旧交接保留全部细节，不重做：[R1245](results/R1245-the-three-native-order-seventy-four-functions-and-the-complete-binomial-square.md)、[R1246](results/R1246-the-complete-native-finite-flex-integral-as-one-fixed-logarithm.md)。
+R₃=(0,1)，T原=X±R₃，X=Q37+D2，c_X=e_(X+R₃)=−e_(X−R₃)，Σ_Dc=0。真E₁=2〈1/x〉、E₂=2〈u/x〉、E₃=〈u²/x〉；相对族η_t=(1+ax)η0及e=a u(P+e)的Ψ保两L、moving mark与全Witt补偿。
+N=(p−2)/3，T=(y−1)/(y+1)，P_N=4^-NT^-N(1−T)^(2N)。I,J分别以Laurent非零系数除n,n²积分，J(1)=−KΣi≤N i^-2。
+F=D^(p−1)(u²/x)=−x^pB²−Kx^p(J−J1)/18，B=u/x^p+I/6，DB=−K/x，VB=1/x^p。
+Φ=[−p]，Δ=red log(TΦ/T^q)/p，整曲线Δ=6R/(Kx^q)−C I^p、ιB=KΔ/6、B^p=(u^p−R)/x^q+KΔ/6；λK=−1。实际reg arc u^p−R=KY。μ₃是自动同构商，非E[δ] translation。根7p Laurent、4p×5点modp²及LT strict linear1均已核。
 
 **R1248**（8cad75a8370efb9f393e23c480bd8f7fb4d16b2d）：[两个原门同一固定Coleman函数](results/R1248-both-native-inert-tests-from-one-fixed-coleman-function.md)正式已核。
 H=(Ecol21(P−R₃)−Ecol21(P+R₃))/2，D²H=1/x，DH=logT/6；Ωp=(H∘[−p]+p³H)/p²在整个good affinoid整且overconvergent，ιF=−2K²redΩ。原固定ray的H(X)∈p²O，全J由H/p²与Δ²给出。全Faber极部、ST周期精确A_p/p=2、原κ与strict线性1均已核。
@@ -59,9 +38,11 @@ M=mλ=7+9d+4d²+d⁴；
 τ=λ⁶，E=(1+9c/m²)/λ³。根核PARI源、216次域六基验证、不可约及两次Sturm日志：run47795025174/job146546500003，09:59:23成功，source bc1291b9b50e72c67869af86b0c817b2ac7fa67bbc56a787e110889833777b85。
 p≡5 mod222时全六次代数 Frobenius d↦−r/d，r³=37；交换1/5坐标，不能以单个Fp² place替代。
 
-audit已推 [准确秩零中心值](notes/2026-12-07-the-exact-rank-zero-central-value-from-the-same-ordered-thirty-seven-isogenies.md)，769ec619，待根全核。其声称c₅=648εd、L(E37⁵,1)/Ω⁺=18并排p≥5秩零单位例外；p227整个W六坐标 [78,193,32,101,167,35] 与Frob不同±自反，CI47797015765/job146553207106待根核。单p不付主量词。
+audit已推 [准确秩零中心值](notes/2026-12-07-the-exact-rank-zero-central-value-from-the-same-ordered-thirty-seven-isogenies.md)，769ec619，待根全核。根已读c₅=648εd、实period=18完整证明；p227全W=[78,193,32,101,167,35]、Frob不同±自反，根已核CI47797015765/job146553207106日志/source哈希及算术排除，完整脚本再审后登记。单p不付主量词。
 
 audit 的 [supersingular有限部](notes/2026-12-07-the-supersingular-finite-part-of-the-ordinary-level-thirty-seven-logarithm.md)，50e64822，根已全文读、待独立核：canonical target A=E_(p−1)，Γ=(B−A)/p，有 SΓ/κ=q_p37+(p−σ)logU_H/(12p) modp。通过ordinary canonical subgroup的同一h(z)简单极及μ₃无常数，取真实有限部，未在supersingular中心选择p子群；36线p227独立检查待日志核。真χ₃单位积=(6+√37)^−288，但完整W仍含D_a/J_a及其导数，不能删抵消项。
+
+audit [原两门的完整first Fermat筛](notes/2026-12-07-the-first-fermat-quotients-determine-both-original-third-coefficient-readings.md)，4c1e880b，根已全文读：目标Γ(2)∩Γ1(3)、degω=2；原X1固定，单位q行≤10p的first Fermat商同时唯一决定U=(X2−AX1)/p与V=(X3−2AX2+A²X1)/p²，V只差A²M^p，恰被原χ1/χ3同杀。Θ核、真实超奇异目标排U歧义，不能自动得无穷非零。
 
 ## 横向工具与其它保持开启的入口
 
@@ -69,13 +50,16 @@ R1239固定非扭代数log任意规定正密度ray同时固定深度。R1240固�
 
 **R1247**（344ec577d143aa061610a01a0b4406054b9470dd）：类数一K上固定全CM E、固定有限非挠K点，在任意规定正密度split集合保同一正下密度子集与统一log深度。根核二维格整值多项式、D²+1平移无公分支、同一minor/交数/高度完整证明。只适用于fixed point与split，不能替原inert H或moving Heegner点。
 
-global 的 [原全深二阶反圆分unit](notes/2026-12-07-the-full-second-anticyclotomic-elliptic-unit-at-every-integral-depth.md)已根读主体，87a1a0ad附辅助惰ℓ，尚未正式编号。AH Prop3.3+H⁰=0给Srel自由Λ秩1、Sha无限⇒原z∞∈t³Srel，故每n全局D₁/D₂z_n modp^n为零；同一正符号L_j/t²常数有正确奇层精确整Newton余式。固定平滑223，Kato15.4.4/15.5原文已核；agent将其换为平滑5、Euler因子30待根核。全类可由一个实际Robert单位U_jpn在K^ab非p^n幂检测，任意n非幂充分；非零类亦有真正惰rationalℓ余数检验，ℓ密度不等于研究p密度。
-[十二实际单位方向](notes/2026-12-07-twelve-independent-elliptic-unit-directions-at-every-inert-depth.md)，0462a3c5，待根核：同时坏要求全单位/椭圆单位商含(Z/p^n)^12；其子格高度下界不适用于全单位根。literature全wild的同H谱与实域trace已提交，另推进实际plus/rank1-minus cup；全局twist/互反律与跨p非消失仍须付。
+**R1249**（6611ff636602729d40b59537f37685fc5a005f24）：[原全局unit全深度](results/R1249-the-entire-global-second-elliptic-unit-class-at-every-precision.md)已正式。AH Prop3.3+H⁰=0给Srel自由Λ秩1；usual坏⇒原z∞∈t³Srel，各n全局D₁/D₂z_n modp^n零。同一signed L_j/t²常数有正确奇层整Newton余式。固定平滑5因子30或223因子223·222生成同一C。ord_t char Xstr≤2 iff某n单一真Robert单位U_jpn在同一K^ab非p^n幂；任一成功充分。Sah、全CM twist与两个坐标已核。辅助惰ℓ检测的密度不等于研究p密度；末尾degree-p cyclic核非OK稳定，已正确用Kato1.3(4)通用theta分布。
+
+global [十二实际单位方向](notes/2026-12-07-twelve-independent-elliptic-unit-directions-at-every-inert-depth.md)，最新a0dcc21f，根已读原12向量/子格高度，新增纯tame强化待原文核：F0=K(fp)，finite Gras逐角色阶+DMM Th3.2⇒usual坏迫单5-smoothed u0的原ξ_j分量在全单位格为p³倍（两j同一u0）。不能把椭圆单位子格高度下界用于全单位根。
+literature [耦合tame log格](notes/2026-12-07-the-coupled-tame-logarithm-lattice-and-its-fifth-digit-test.md)，32e062b6，待根核：LT[p] π^(q−1)=p，x=(p/π)pr1 logu，y=φ((p/π^p)pr_p logu)，外O线性，image x≡(1+p)y modp²；真p³倍另迫x−(1+p)y∈p⁵，全尾/原双角色不可漏。audit已给真实37两角原T_k与半线性Frob，共同核全p⁵。
+全wild谱与plus/minus cup仍保留；后者在六次扭域的Brauer tracefree线，互反律允许任意局部值，不能替具体非零。
 
 旧E17 split原J≠0 iff whole usual有限（R1227）；R1228 m logρ+E_even中odd有限深度已付，全even未控。R1226逐层Ln超越仍缺vpLn<2n；degree238对照禁止裸用逐层非零。R1225固定389a1真Bℓ缺ordBℓ无限素支撑；R1230原μ_p≠0 iffwhole finite缺无穷非零。其余新rank2/13及nonCM源沿旧open保留。
 
 ## 同步、队列与执行
 
-最近实际partial clone/pull **2026-12-07 10:18:41 UTC**：[run47798812057](https://github.com/Rogerhu12/math-research-public/actions/runs/47798812057)/job146559287223；actual HEAD **bb647c0b05c84ffd000e1110f8061f9b8c68c4de**（request692f6576381afc3d5030c98203e2ed8005c39546）。相对9b28e81fa8c413c5cfdca3541a3ce7a1462cde14两README diff空，根已逐行核日志；root blob b9484a599d60e395cafa7258690df32bca330fc2，topic b886e004cde6a04de19351954aca986d939db3bb。.git66MB，topic78MB，clean。**下次实际pull≤11:18 UTC**，reviewed_commit用actual HEAD；有变只读diff并立即执行。
+最近实际partial clone/pull **2026-12-07 11:00:56 UTC**：[run47805768773](https://github.com/Rogerhu12/math-research-public/actions/runs/47805768773)/job146583187434；actual HEAD **ce3ad648e2ac861c71ba28f0ef5f881c2531059a**（requesta6c8c455212388e8bd864c2bc71a1f74cc530f59）。相对bb647c0b05c84ffd000e1110f8061f9b8c68c4de两README diff空，根已核日志；root blob b9484a599d60e395cafa7258690df32bca330fc2，topic b886e004cde6a04de19351954aca986d939db3bb。.git66MB/topic78MB/clean。**下次实际pull≤12:00 UTC**，reviewed_commit用此actual HEAD；有变只读diff立即执行。
 
-私QUEUE10:22本轮重核仍本会话进行中，blobd4ceca8f53c85400442473b380e6e2b0ddee0146；领取47d8ec01。本地exec10:00再试仍unavailable，沿根README已授权remote真git/只读Actions与小文本CAS。fresh head保并发，lease拒后重新取head重建再推，绝不force。用户PAT未写文件/提交或传连接器。每条已核结论均立即推送，继续直到真正完成。
+私QUEUE10:22本轮重核仍本会话进行中，blobd4ceca8f53c85400442473b380e6e2b0ddee0146；领取47d8ec01。本地exec11:00再试仍unavailable，沿根README已授权remote真git/只读Actions与小文本CAS。fresh head保并发，lease拒后重新取head重建再推，绝不force。用户PAT未写文件/提交或传连接器。每条已核结论均立即推送，继续直到真正完成。
