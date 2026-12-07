@@ -110,3 +110,72 @@ $$
         =C_p\bigl(\mathcal E_1^*(T)-W(T)\bigr)^p,\qquad W=-x^2/y.   \tag{8}
 $$
 For the first equality reverse the coefficients of $A$. There $b_{(p-1)/2-i}=\binom{(p-1)/2}i\bmod p$ and $6((p-1)/2-i)+1=-2(3i+1)\bmod p$. This gives formula (1) of the [dyadic elliptic primitive](2026-12-07-rational-primitive-for-the-inert-plus-four-coefficients.md) with $f(x)=x^3+1$. For the second equality, (7) of that proof and $n\equiv1\bmod\operatorname{ord}(T)$ give $S_p(T)=C_p\mathcal E_1^*(T)^p$, using $D\log\psi_n/n=\mathcal E_1^*(nT)-n\mathcal E_1^*(T)$ off the divisor. Use the same auxiliary $n$ fixing all $T-D$ with $D\in E[2]$. By its (6), $R(T)$ averages the three nonzero dyadic translates of $S_p$. The corresponding average of $\mathcal E_1^*(T-D)$ is $(2\mathcal E_1^*(2T)-\mathcal E_1^*(T))/3=\mathcal E_1^*(T)+x_T^2/y_T$ by the doubling distribution and addition formulas. Formula (8) leaves the omitted tails of the products in (4) and (7) to be controlled. Nonvanishing of (1)'s left-hand residue for infinitely many primes on either fixed curve remains open.
+
+
+## A full boundary identity for the original third digit
+
+Write $m=(p-1)/2$. The entire short binomial sum satisfies
+$$
+ (1+u)^{m+1}C_k(u)=1+3(2k+1)b_k u^l A(u)\pmod p,\qquad
+ C_k(u)=\sum_{r=0}^k b_r u^r.                                      \tag{9}
+$$
+Indeed $2(1+u)C_k'+C_k=(2k+1)b_k u^k$ exactly, while $A+6uA'=(1+u)^m\bmod p$. Since $l=1/6\bmod p$, derivatives of the two sides agree. The constants are one and the degrees at most $(2p-1)/3<p$. Thus the complete $C_k(x_T^{-3})$ also reduces to (8).
+
+For the full lift set $P=[bH^{-p}]_{\le k}$, $a=[u^k]P$, $D_*=[(1+u)b(H'/H)H^{-p}]_{\le k-1}$. Differentiation gives
+$$
+                2(1+u)P'+P=(2k+1)a u^k-2pD_* .
+$$
+Through degree $k-1$ one can differentiate $bH^{-p}$ before truncating; degree $k$ on the left is $(2k+1)a$. Multiply by $(1+u)^m/2$ and integrate:
+$$
+ (1+u)^{m+1}P(u)
+ =1+3(2k+1)a\,u^l\sum_{r=0}^m\binom mr\frac{u^r}{6r+1+p}
+  +\frac p2\int_0^u(1+t)^m\big(P(t)-2D_*(t)\big)\,dt.              \tag{10}
+$$
+The integral is a polynomial antiderivative with zero constant. Its denominators are at most $m+k+1<p$. The boundary denominators in (10) are six times integers in that range.
+
+Put $U_T=x_T^{-3}$, $V_T=x_T^2/y_T$, and
+$$
+ R_{p,*}(T)=\frac1{2y_T^p}\sum_{r=0}^m
+                 \binom mr\frac{x_T^{3r+1}}{3r+1-2p},\qquad
+ {\cal I}_{p,j}(B)=\sum_{T/\mu_6}w(T)^{-1}V_T^p
+                     \int_0^{U_T}(1+t)^m B(t)\,dt.
+$$
+Now $1+U_T=y_T^2/x_T^3$ gives $x_Ty_T(x_T^3)^k/(1+U_T)^{m+1}=V_T^p$. In the boundary term $V_T^p U_T^l=x_T^{(3p-1)/2}/y_T^p$; reversing $r$ in (10) sends $6r+1+p$ to $-2(3r+1-2p)$. With
+$$
+ {\cal R}_{p,j}=\sum_{T/\mu_6}w(T)^{-1}R_{p,*}(T),\qquad
+ {\cal V}_{p,j}=\sum_{T/\mu_6}w(T)^{-1}V_T^p,
+$$
+equation (3) thus becomes
+$$
+ -g^-_{p-1}/6={\cal V}_{p,j}-3(2k+1)a\,{\cal R}_{p,j}
+                     +\frac p2 {\cal I}_{p,j}(P-2D_*).               \tag{11}
+$$
+The scalar boundary has an exact unmarked CM normalization:
+$$
+ a=[z^{p-1}]x(z)^{-2}=\frac{\delta^{p+1}-1}{4}[z^{p-1}]x(z),
+ \qquad \delta=\sqrt{-3}.                                          \tag{12}
+$$
+The first equality is residue change with $x^{-2}=s^4$. For $R=(0,1)$, addition gives $x(z+R)+x(z-R)=4/x(z)^2$. Summing $x(z+U)$ over $E[\delta]$ gives $\delta^2 x(\delta z)$ since the two sides have the same principal parts and constant Laurent term. This proves (12).
+
+
+On the two original rank-two lines one has
+$$
+                                {\cal R}_{p,j}\in p\mathcal O.       \tag{13}
+$$
+Indeed $R_{p,*}$ reduces to $R$ of (8). By the dyadic distribution this is $R(T)=C_p\big(\frac13\sum_{D\in E[2]\setminus\{0\}}\mathcal E_1^*(T-D)\big)^p$. The identity for its complete weighted sum before the $p$th power is in characteristic zero. In fact after summing on **all** four $D$, the inner sum is independent of the dyadic mark of $T$. On the three nonzero dyadic marks in each original fibre the cubic weights add to zero. Removing $D=0$ therefore gives minus the actual mass $\sum_T w(T)\mathcal E_1^*(T)$, which is **exactly** zero on both curves, as proved in the [ordered central mass calculation](2026-12-07-the-exact-rank-zero-central-value-from-the-same-ordered-thirty-seven-isogenies.md). The weighted summands are invariant under $\mu_6$, so division by six gives the orbit sum. As $w^p=w^{-1}$ and $C_p$ lies in the prime field, reduction proves (13).
+
+In particular the complete third digit uses only one power of a finite logarithm, reduced modulo $p$. Explicitly
+$$
+ \begin{aligned}
+ C_1&=[b\log A]_{\le k},&
+ D_0&=[(1+u)b A'/A]_{\le k-1},&
+ D_1&=[(1+u)b(A'/A)\log A]_{\le k-1},\\
+ -g^-_{p-1}/6
+ &={\cal V}_{p,j}
+ -3(2k+1)\big(b_k-p[u^k]C_1\big)\,{\cal R}_{p,j}
+ +\tfrac p2{\cal I}_{p,j}(C_k-2D_0)
+ -\tfrac {p^2}2{\cal I}_{p,j}(C_1-2D_1)
+ \pmod {p^3}.                                                      \tag{14}
+ \end{aligned}
+$$
+Through degree $k$, $A=H$ in characteristic zero. Hence $P=C_k-pC_1\bmod p^2$ and $D_*=D_0-pD_1\bmod p^2$ by expansion with unit denominators. In (11) the error in replacing $a$ by $b_k-p[u^k]C_1$ has valuation at least two and multiplies (13). The term $p[u^k]C_1$ also multiplies (13), so only $C_1\bmod p$ enters there. These facts account for every term of the third digit. The first term of (14) is a sum of $p$th powers of fixed algebraic numbers with their actual character weights. The logarithm is truncated before the polynomial antiderivatives and marked evaluations. One may compute $R_{p,*}=R_{p,1}+2pR_{p,2}+4p^2R_{p,3}\bmod p^3$ with $(3r+1)^d$ replacing $3r+1-2p$ in the definition of $R_{p,d}$. These denominators are units in the stated range. The residual boundary divided by $p$ and the marked antiderivatives in (14) still require a cross-prime argument.
