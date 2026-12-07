@@ -88,7 +88,8 @@ class Model(C.RingModel):
         self.positive_hard=np.r_[region==3,[True,True]]
         if len(self.positive_hard)!=self.n:raise ValueError("Incorrect complete hard-region array")
         self.fixed_negative_and_waist=self.hard&~self.positive_hard
-        yy=np.asarray(data["upper_wall_y"])[abs(np.arange(self.nr)-self.nr//2)]
+        wall_y=np.asarray(data["upper_wall_y"]);distance=abs(np.arange(self.nr)-self.nr//2)
+        yy=np.full(self.nr,np.inf);on_wall=distance<len(wall_y);yy[on_wall]=wall_y[distance[on_wall]]
         material_s=np.asarray(data["material_s"])
         weak=abs(np.remainder(material_s,self.P/2)-self.P/4)<=3.10
         self.unchanged_weak_seat=np.r_[((yy[:,None]<=1.08)&weak[None,:]).ravel(),False,False]
