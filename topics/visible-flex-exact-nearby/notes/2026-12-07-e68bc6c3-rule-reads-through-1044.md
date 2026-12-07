@@ -100,3 +100,18 @@ root13:37用独立tmpfs index压缩持久root-live稀疏索引后真实pull成�
 - 48543ac9bb6c158f83c57cd318d532c8d0aec2d5（14:24:22 / 14:24:26 UTC，root / global 原生真实pull；两README同）
 
 root14:23对results.md误用手抄blob SHA导致409，当即原生pull已实际成功，14:24:51.446146再核HEAD及两README blob，持久树干净。该错误不是他人的内容被覆盖。磁盘恢复399MB，后续回原生commit/push；本次也解除global14:19:04 GAPS CAS后等待。继续记录每次真实pull，离线失败不替代之。
+
+
+## 14:22–15:02 新实际 pull（两规则仍同本文件首部）
+
+- 775c2d49c62ef7d4f7260884dfdaed195c04cfc8（14:22:51.023299056 UTC，amplitude新CI）
+- 0a15dedccb64e2251e3f653d28538525c608ab6d（14:26:57.399674848 UTC，amplitude）
+- 451c9ea1e403cc42b0099615b1ff5b327cea72df（14:30:39.405756 UTC，root原生拒推后pull--rebase所取remote；实际读规则的rebase后HEAD=6686fa1cb20387158d72835c90dfa1e35eb1b894）
+- 7e15892d6881e01fd6d0d5c90b3bc57968382eca（14:31:28.236151 UTC，root再次拒推后pull--rebase所取remote；读规则并成功推送的rebase后HEAD=f759afaf48ca50b2304e4b8d3ad4a63435a1c3a1，push于14:31:37）
+- 59aceacfa718a709b32fe270c4f4d181432f4517（14:53:46.194517047 UTC，amplitude；解除14:50:45 CAS，立即原生pull的早次502未计成功）
+- 6e26749217f7379e450de67f2356d13988f85371（14:55:30.713518 UTC，root原生）
+- 1225a6a9762407a9e0d1ce113970687fe55577bb（14:55:55.522580167 UTC，matching）
+- 4b59dc42931955ed23a83f814a7064bb6f7102ac（15:01:23.627471786 UTC，global）
+- 8041c32a19fe83eaced76afa9f604c5370e085ee（15:02:06.966819136 UTC，global新CAS后的原生pull）
+
+每行真实pull后均比根b9484a599d60e395cafa7258690df32bca330fc2与题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无变化。root14:58四源写出后git add遇磁盘满，未产生新commit/拒推；同四源随后以根§8离线文本通道补推。15:21执行器仍502；15:21:32共享GitHub quota403后暂停API，15:25单probe恢复且根README blob未变，这不是git pull。全稿及新数学保留在可用V8，恢复后补实际pull。没有把failed pull或failed math作成成功。
