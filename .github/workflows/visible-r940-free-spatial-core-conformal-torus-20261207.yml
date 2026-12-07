@@ -271,7 +271,7 @@ jobs:
       - name: Solve the first complete equal-length nonconvex carrier and price its actual parallel geometry
         run: |
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py)" = '4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6'
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py)" = '322fcef3fd7873198483249baebec4792acfe974'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py)" = '1bc2c35c623f278fd1055934b14702d8051dc199'
           python topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py topics/visible-flex-new-mechanism/computations/20261207-one-complete-reversing-nonconvex-carrier-with-equal-mirror-geodesics.json bank result
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
