@@ -1,0 +1,12 @@
+{
+  "source": "bba29c86ff629e1d27c5da8dccbbabf52ba80118",
+  "lambda": [
+    261125,
+    262144
+  ],
+  "R": 0.9979996,
+  "raw_smooth_hausdorff": 2e-18,
+  "terminal_lambda": 0.02,
+  "two_end_float_cushion": 2e-9,
+  "world": "complete upper exact-wall, circular fan, interior sphere of the new relative-smoothed crown; four true hard labels"
+}
