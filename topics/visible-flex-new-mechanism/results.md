@@ -33,3 +33,5 @@
 - [修复角索引后的全盘双端测地追逐证](results/R940-the-complete-auxiliary-nonreal-immersion-certifies-every-rim-pair-against-two-freely-continued-geodesic-pursuers.md)。对实际复扭盘的全标、全相与r≤.814，指定必要判据不排；整周与整盘余格均归零。
 
 - [整张连续闭初帽上两组材料点的真实内距下界](results/R940-integer-lipschitz-potentials-on-an-enclosing-volume-give-intrinsic-distance-lower-bounds-for-the-complete-smoothed-nonreal-cap.md)。实际狭域的103,836个四面体逐个整数验证，初弦2.23687/2.22729提升为初内距下界4.87995942/4.98093727。与真实末弦比较仍留窗口。
+
+- [有限标平移与真实最近点投影给完整几何可行材料族](results/R940-finite-registered-translations-and-true-nearest-projections-give-a-complete-geometrically-feasible-material-isotopy.md)。显式全局可逆条件、投影Jac和有限时间拼合；共同g在随材点算，形状几何在同一整Eulerian面算。seed未标像不变，不能计完成。
