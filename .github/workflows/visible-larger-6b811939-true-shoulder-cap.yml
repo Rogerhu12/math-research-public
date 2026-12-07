@@ -1,0 +1,123 @@
+name: Reproduce the true strong shoulder and whole positive cap
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-true-shoulder-cap.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/r371_true_hard_shoulder.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1385_positive_multi.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1385_positive_response.py'
+      - 'topics/visible-flex-larger-amplitude/computations/angle_metric.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1386_cap_attach.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r371_positive_two_circles.py'
+permissions:
+  contents: read
+jobs:
+  cold-shoulder-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/r371_true_hard_shoulder.py
+            /topics/visible-flex-larger-amplitude/computations/r1385_positive_multi.py
+            /topics/visible-flex-larger-amplitude/computations/r1385_positive_response.py
+            /topics/visible-flex-larger-amplitude/computations/angle_metric.py
+            /topics/visible-flex-larger-amplitude/computations/r1386_cap_attach.py
+            /topics/visible-flex-larger-amplitude/computations/r371_positive_two_circles.py
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/true-shoulder-cap"
+          git fetch --filter=blob:none --depth=1 origin 8f07d8ba7433458db220ed2b64ff8656e8e8628d
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/true-shoulder-cap/read-commit.txt"
+          git diff 8f07d8ba7433458db220ed2b64ff8656e8e8628d "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/true-shoulder-cap/rules.diff"
+          test ! -s "$RUNNER_TEMP/true-shoulder-cap/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/true-shoulder-cap/source-commit.txt"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Authenticate every complete scientific source
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          test "$(git hash-object r371_true_hard_shoulder.py)" = ed14f0420e3361a5e22bacf6df8387ba9f8e3f37
+          test "$(git hash-object r1385_positive_multi.py)" = 1ea045c6bd17945236d8d3c3805659dc5287ace3
+          test "$(git hash-object r1385_positive_response.py)" = 385507db697a372df83ddc399c934bd0a1a2a169
+          test "$(git hash-object angle_metric.py)" = 6dbf2d24464d5e4daa85dffb6a31907bdee0caba
+          test "$(git hash-object r1386_cap_attach.py)" = dff9554444de1035312b0cf81f13a55408f97500
+          test "$(git hash-object r371_positive_two_circles.py)" = 05ea979b51bbbcfb72e36fbe570f710e005789fe
+          sha256sum r371_true_hard_shoulder.py r1385_positive_multi.py r1385_positive_response.py angle_metric.py r1386_cap_attach.py r371_positive_two_circles.py | tee "$RUNNER_TEMP/true-shoulder-cap/source-sha256.txt"
+          python --version | tee "$RUNNER_TEMP/true-shoulder-cap/python-version.txt"
+      - name: Independent actual-coordinate curvature and full map derivative checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          python -B - <<'PY' | tee "$RUNNER_TEMP/true-shoulder-cap/coordinate-curvature.json"
+          import json,numpy as np
+          from r371_true_hard_shoulder import Hyperbolic
+          out=[]
+          for nq in (64,128,256):
+              d=Hyperbolic(nq,[])
+              d.jets=lambda s:(1.,0.,0.)
+              q=d.q
+              X=np.c_[1.2*np.cos(q),.4*np.sin(q),np.zeros(nq)]
+              u=np.tile([0.,0.,1.],(nq,1))
+              v=np.c_[-1.2*np.sin(q),.4*np.cos(q),np.zeros(nq)]
+              e=v/np.linalg.norm(v,axis=1)[:,None]
+              z=np.column_stack([20*np.ones(nq),np.zeros(nq),X,u,e,np.cross(u,e)])
+              a=d.audit(0.,z)
+              assert abs(a['actualC']-7.5)<1e-8 and abs(a['formC']-.05)<1e-12
+              out.append(dict(q=nq,actualC=a['actualC'],unrelatedFormC=a['formC']))
+          print(json.dumps(out))
+          PY
+          python -B r1385_positive_response.py | tee "$RUNNER_TEMP/true-shoulder-cap/implicit-response.json"
+      - name: Regenerate the complete hard shoulder from its literal waist
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          o="$RUNNER_TEMP/true-shoulder-cap"
+          python -B "$p/r371_true_hard_shoulder.py" --rise .15 --rimK .25 --tail .012 --q 512 --step .0003 | tee "$o/short-A-512.json"
+          python -B "$p/r371_true_hard_shoulder.py" --rise .15 --rimK .25 --tail .012 --q 1024 --step .00015 --out "$o/short-A-1024.npz" | tee "$o/short-A-1024.json"
+          python -B "$p/r371_true_hard_shoulder.py" --rise .15 --rimK .25 --tail .012 --q 1536 --step .000075 --out "$o/short-A-1536.npz" | tee "$o/short-A-1536.json"
+          python -B "$p/r371_true_hard_shoulder.py" --rise .35 --rimK .25 --tail .012 --q 1024 --step .00015 --out "$o/short-B-1024.npz" | tee "$o/short-B-1024.json"
+          python -B "$p/r371_true_hard_shoulder.py" --q 1024 --step .0002 | tee "$o/longer-1024.json"
+      - name: Develop the whole pole-regular cap and measure the single-pose weld
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          o="$RUNNER_TEMP/true-shoulder-cap"
+          python -B "$p/r1386_cap_attach.py" --trace "$o/short-A-1024.npz" --model angle --j 11 --nr 10 --parameters '{"d":0.42,"pose":0.18,"polend":0.4,"tail":0.82,"ts":1.18,"te":1.5,"ds":0.023}' --out "$o/cap-A-11.npz" | tee "$o/cap-A-11.stdout.json"
+          python -B "$p/r1386_cap_attach.py" --trace "$o/short-A-1536.npz" --model angle --j 15 --nr 12 --parameters '{"d":0.42,"pose":0.18,"polend":0.4,"tail":0.82,"ts":1.18,"te":1.5,"ds":0.023}' --out "$o/cap-A-15.npz" | tee "$o/cap-A-15.stdout.json"
+      - name: Compare both actual fields on a complete common positive collar
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          python -B "$p/r371_positive_two_circles.py" --width .15 --k .25 --tail .012 --d .006 --q 1024 --ds .00015 --j 12 --nr 17 | tee "$RUNNER_TEMP/true-shoulder-cap/two-circles.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-true-hard-shoulder-and-cap
+          path: ${{ runner.temp }}/true-shoulder-cap/
+          if-no-files-found: warn
