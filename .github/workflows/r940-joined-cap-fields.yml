@@ -4,6 +4,9 @@ on:
     paths:
       - topics/visible-flex-new-mechanism/computations/20261207-joined-cap-atlas-recovery.json
   workflow_dispatch:
+defaults:
+  run:
+    shell: bash
 permissions:
   contents: read
   actions: read
@@ -48,13 +51,14 @@ jobs:
           python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_export_the_retained_true_subwidth_periodic_saddle_shoulders_for_the_fixed_equal_length_polar_carrier.py)" = "c6e16b5df04558b052f3dfdaadfdb32cc26c88a2"
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py)" = "012269737179908fb796478cebd3c59fbe7ab04e"
-          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py)" = "bd4f38ed73493bb43bc7fb85fe6cd76b56d3fade"
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py)" = "9d166c67a8174c7f4ea68d8049b5b997e116b1cb"
           test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_resolve_the_entire_racetrack_cauchy_shoulder_in_normal_angle_coordinates_with_independent_material_rays.py)" = "38d25a4e60e0d80f8c1e5cb282e55782b12aee9f"
           python topics/visible-flex-new-mechanism/scripts/r940_export_the_retained_true_subwidth_periodic_saddle_shoulders_for_the_fixed_equal_length_polar_carrier.py topics/visible-flex-new-mechanism/computations/20261207-joined-cap-atlas-recovery.json output input | tee output/physical-shoulder-check.txt
       - name: Construct the fixed-height whole sphere and its regularly charted poles
         run: |
           python topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py topics/visible-flex-new-mechanism/computations/20261207-joined-cap-atlas-recovery.json output . | tee output/physical-height-matched-check.txt
           python topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_new_two_shoulder_and_spindle_carrier_by_its_actual_parallel_area_and_circumference_including_both_regular_poles.py topics/visible-flex-new-mechanism/computations/20261207-joined-cap-atlas-recovery.json output . | tee output/full-registered-area-chart.txt
+          test -s output/area-and-circumference-coordinates-with-exact-regular-poles-and-whole-soft-mask.npz
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
