@@ -481,3 +481,8 @@ root/global全文核，归档R187交接；runner47794498388两库actual pull于0
 
 CM connected Frobenius的Gaussian双site、Ga×E surface交数、Gaussian integer-valued格和同一minor范数给所有固定非挠点/两place的高深坏素上密度趋零；三方及root全文独核，母R1244前无同结果。
 补原usual local Kummer指数的精确2(t−1)读法，无finite Sha前件。仍未付derived Robert scalar或marked非消失，继续；归档R188交接保完整旧接口。
+
+## 2026-12-07 10:13 UTC — R186全极界的两个原CM读数
+
+任意pole bound逐p-Frobenius peeling给原积分投影有限V-span；真canonical quotient以hatφ*ω定义，full-old π≡1使全部CM曲/level/diamond与同barπ微分因子归位。根另逐项核R175/R181完整point-evaluation格式。
+root/global全文通过；两原marked共一个scalar，不将一般ray或raw mixed F强行识别sD，不宣原M′非消失，继续global derived coefficient。

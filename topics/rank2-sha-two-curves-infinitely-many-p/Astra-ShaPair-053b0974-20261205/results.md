@@ -29,3 +29,7 @@
 ### R189：两原CM曲线上固定非挠点的局部对数深度与实际Kummer指数
 
 [完整证明](results/R189-bounded-local-logarithmic-depth-for-fixed-points-on-the-square-cm-curves.md)。任有限组固定E137(K)、E219(K)非挠点，任ε>0有常数S，使任一split place的Néron log深≥S的坏素数上密度<ε；因而在预指定正密ray同时有界深。证明以Gaussian Frobenius两site矩阵、Ga×E的2Ad交数zero estimate、Gaussian Int格及同一最大minor的全素数范数完成，不用未证外部非消失。对原rational P_j与iP_j，两处通常local Kummer余格长度精确2(t_p−1)，在同一集合有界。未界R155余下height/derived-class因子，未证明原marked总和非零。
+
+### R186 补篇：所有极阶和精度上的完整Frobenius张成与两个原标记
+
+[完整证明](results/R186-supplement-both-original-markings-on-the-full-integral-frobenius-span.md)。不要求M+a−1<p，真原投影在每个Z/p^a仍为有限Σs_jV_p^jD；逐p次根把SS极阶缩至floor((P−1)/p)，所有实际good-Hecke关系、两sign与旧槽保留。canonical V以dual differential定义，无p除法。在固定full-old Gaussian ray，实际π同源逐一固定两行全部CM曲/旧标/diamond，故两原泛函共读s=Σs_j barπ^−j乘各M′。不控制V-degree，不将一般ray的点假作固定，不付wild或标记非消失。

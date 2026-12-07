@@ -24,7 +24,7 @@ R173确将原bad变成同一个非零det的额外Smith关系，R174及全深补�
 
 R178共同primitive补篇给更强的跨p兼容：m_p=m−α_p mS_p，L≤CaX时变化只在r≤Ca；同一monic C(j)保全p^a实际SS jets且Q上的joint图满射。R181共同补篇现在在充分大但未控的截断求出每p唯一循环整余核，坐标(w₀−α_pw_p)·Λ；若原读数全零，joint精确零目标确能在有限全部p同时整实现。这仍未控制为O(aX)截断或给可用height；几何整像与raw整像必须区分。
 
-R183将共同mask的每个SS极阶控制为M=3(N_{p,a}+a−1)，p>M时同一O_old((a+1)X)窗的p′系数唯一确定第一层候选，并给两个固定quadratic投影。仍须识别这些p′系数只在Λ线上；残余谱补篇现只留wild ordinary（扭后权p−2h，0≤h≤M−1）及原m非半单方向，extra wild仍未排；R185已在O_N((M+1)X log²X)窗把原m的全广义投影识别成sD，含旧项和p-shell。R184实际X₀(4) lifted mask进一步使M=B_p，首位M=1，仅留wild unipotent ordinary权p。R186现于M+a−1<p在Z/p^a识别原m全分量，B=R_a[t]/t²；其Fourier投影的整分母成本和互补系统marked值仍未付。附录固定p、深度的平方截止不能代共同linear整界。
+R183将共同mask的每个SS极阶控制为M=3(N_{p,a}+a−1)，p>M时同一O_old((a+1)X)窗的p′系数唯一确定第一层候选，并给两个固定quadratic投影。仍须识别这些p′系数只在Λ线上；残余谱补篇现只留wild ordinary（扭后权p−2h，0≤h≤M−1）及原m非半单方向，extra wild仍未排；R185已在O_N((M+1)X log²X)窗把原m的全广义投影识别成sD，含旧项和p-shell。R184实际X₀(4) lifted mask进一步使M=B_p，首位M=1，仅留wild unipotent ordinary权p。R186给B=R_a[t]/t²；其全极界补篇去M+a−1<p后保F_m在有限V_p^jD张成。在固定full-old ray两原marked泛函仍共同缩为同s乘各M′。Fourier投影整成本、互补wild总读数及M′非消失仍未付。附录固定p、深度的平方截止不能代共同linear整界。
 
 该最近代表元性质在所有原首导都零时仍成立：A/M仍可为固定有限范围内的非零整数。须给出原Gaussian加权组合的额外算术限制，或构造真正严格低于其整除模数的非零整数。任意CRT坐标更短、无界增加插值degree、固定参考非零均不填这一项。
 

@@ -28,6 +28,8 @@ R129/R137付通常primary的全部原角、旧标和任意深度；R153–160保
 
 **短窗与原分量（R183–186）：** 共同X₀(4) mask沿实际E_{p−1} lift精确极阶M=B_p，CM值恰1、degree O_N((a+1)X)，首位M=1。线性窗内p′系数决定第一层候选；simple谱只剩原rho_G与wild ordinary，首位extra为unipotent inertia、权p。三二次域short-product真unit probes与central Frob二阶fixed determinant给原广义分量F_m=sD于O_N((M+1)X log²X)。R186在M+a−1<p把它升至Z/p^a：总同源只加a−1极阶，真实free CM二平面与B/p≤2给B≅R_a[t]/t²。仍未付互补wild的marked值或Fourier投影的整成本。
 
+**R186全极界标记补篇：** 去掉M+a−1<p后，原投影全精度属于有限Σs_jV_p^jD，degree不统一。canonical quotient的微分由dual pullback定义，不除p；在固定full-old ray π≡1 modm₀，各实际CM点/旧标逐一归位，两个原泛函均读同s=Σs_j barπ^−j乘各M′。未宣一般ray或完整F_m=sD，未消wild，也无非零标量保证。
+
 **固定坐标（R187）：** 母R1239在任正密study ray保统一fixed三轴probe/real unit深C，对所有a同一C。原两tests满足max(t_i(0),t_i(e_r))=max(0,b−min(vM′_i,vΛ_r))≥a−C。未构造严格saving。加法ray长C不界residual群环长：深1已可长p。
 
 **真实局部行（R188）：** 两原G137/G73与R166的h保全部标记，固定5/13角log深界给正密ray上的Ω(p)不交SS星、有界两列Smith损失；每primitive方向支撑≥(|SS|−O(1))/6。读的是a+1个完整jets；原h(T₅D)、h(T₁₃D)的完整signed总和仍无条件零。
@@ -55,4 +57,4 @@ token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；不提交可重算
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 09:56:10 UTC (GitHub Actions run47794498388)
 - public_pull_observed_utc: 2026-12-07 09:54:13 UTC (GitHub Actions run47794498388)
-- public_api_read_commit: 12463ffa2c7249445808c8375ea2e29136376ddf
+- public_api_read_commit: 86989a50f43fd546e32b30616e4dd130939ac065
