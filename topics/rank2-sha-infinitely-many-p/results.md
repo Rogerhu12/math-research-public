@@ -4,6 +4,7 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1280（两条原 signed 椭圆单位在固定纯三次域的二阶杯积）**。秩二 $E_{24}$ 的原二阶系数在某个精度非零，等价于 $\mathbf Q(\sqrt[3]{3})$ 上至少一个指定 Brauer 类非零。另给 $E_{-72}$ 的严格解析秩一证书，算出同一固定单位的两个相反局部不变量。原比较在无穷研究素数非零仍待证。[完整证明](results/R1280-two-genuine-signed-elliptic-units-over-one-fixed-pure-cubic-field.md)。
 - **R1279（高斯原二阶杯积在一条完整 Weil 纤维的转移式）**。保留两原导子、两移动角、真实二项式权、逆圆分扭与全部余限制；每个精度均等于一个指定的全局符号。与 R1278 联合给整个通常主部的非零测试，尚须无穷素数的非零。[完整证明](results/R1279-the-complete-gaussian-second-coefficient-on-one-transferred-weil-fibre.md)。
 - **R1278（两条 CM 曲线惰性混合高度与整个通常主部的双向判据）**。$E_{37^3}$ 与 $C_{34}$ 有理秩恰二。固定两点在每个充分大好惰素处给非零混合高度、可逆二阶子块及两个简单初等因子；原 signed 二阶系数非零当且仅当整个通常主部有限。无穷素数的非零仍开。[完整证明](results/R1278-the-inert-mixed-height-and-exact-signed-order-two-for-two-cm-curves.md)。
 - **R1277（两条原 corank 行的完整 Coleman 对数矩）**。全部有限 Taylor 阶在同一真实首壳作 Coleman 积分；写出含共同形式单位的精确换算，正、负两行分别保留 $d\tau/\tau,d\tau$。坏通常主部分别须前三、前四个矩在特征零同时消失。原固定 Jacobi heat 输入与水平标架均已识别；指定矩的跨素数非零仍未证。[完整证明](results/R1277-the-honda-corank-rows-as-complete-systems-of-coleman-logarithmic-moments.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1279**。此前全部公式、完整审稿和执行史在[截至 R1278 的逐字交接](notes/2026-12-07-handoff-through-r1278.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1280**。此前全部公式、完整审稿和执行史在[截至 R1279 的逐字交接](notes/2026-12-07-handoff-through-r1279.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -44,8 +44,14 @@ R1275 的两原中央值在同一正密度剩余类上特征零同时非零，�
 
 [完整证明](results/R1279-the-complete-gaussian-second-coefficient-on-one-transferred-weil-fibre.md)。$C_5,C_{34}$ 的全二阶类在每个精度由两条原射线场的 Mackey 双陪集、两个 CM 单位平均和一整条 Weil 纤维给出。真实权 $s\tau^{-1}\binom{i_n(\tau/s)}2$ 与逆圆分系数均保留；还须证原余限制在无穷素数非零。
 
-未刊的纯三次域比较以 $E_{-648},E_{-72},E_{-8}$ 给同一旧三次角色的目标杯积与非零参考杯积。两独立变量的整 Steinberg 符号在固定 $9$-扭点的两个完整投影中分别给这两原类。参考类在增广点非零，目标读的是二阶。实迹和定四元数 $D_{3,\infty}$ 的研究保留深二球、全部旧 $2,3$ 处权和首角矩；原二阶在无穷 $p$ 非零尚未付。
+## R1280 的固定纯三次域与原二阶杯积
 
-**实际同步。** 2026-12-07 20:58:54 UTC 推送前实际 git pull --rebase --autostash，读 origin/main **888ae12a875cc193412d30367585e95a203b01c0**。相对 20:55:08 和 20:55:48 UTC 两次实际读取的 c9da022a279db7e4351136f3bfde0825bd04bd40，两份 README 差异均空，固定 blob b9484a59/b886e004。全部逐次账目在截至 R1278 的逐字归档链。19:35 已核私 QUEUE 正在进行。R1278 已推 be236429422f6beb980a3783e8062d18c883d98b。下次实际 pull 不迟于 21:58:54 UTC。
+[完整证明](results/R1280-two-genuine-signed-elliptic-units-over-one-fixed-pure-cubic-field.md)。秩二 $E_{24}$ 取三同源模型 $E_{-648}$，辅助曲线 $E_{-72}$ 有严格的解析秩一证书。两条真实 signed 单位的二阶杯积在 $F=\mathbf Q(\sqrt[3]{3})$ 的一次、二次两个 $p$ 处给相反不变量。逐素允许精度变化，一对原 Brauer 类在某层非零等价于原二阶系数非零，足证该 $p$ 的整个通常主部有限。固定单位 $\sqrt[3]{9}-2$ 的非零 Bockstein 给比较基。原系数在无穷研究素数非零仍开。
 
-补充实际同步：2026-12-07 21:01:40 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **213b3ff80941efe29d94b1ef7e2d4ac4215fe3c5**，相对888ae12a两README diff空。非快进时立即rebase重试。
+未刊的同角色比较以 $E_{-8}$ 给一个增广值非零的第二个原杯积。目标二阶与参考零阶之比和固定四元数 $D_{3,\infty}$ 的首角矩仍在审核。保留全部旧 $2,3$ 处权。
+
+**实际同步。** 2026-12-07 21:01:40 UTC 实际 git pull --rebase --autostash，读 origin/main **213b3ff80941efe29d94b1ef7e2d4ac4215fe3c5**，相对 20:58:54 UTC 的 888ae12a 两 README 差异空，blob b9484a59/b886e004。此前同步账目在逐字归档；19:35 核私 QUEUE 仍进行中。R1279 已推 d8448a128b01715e1cd22364fee3a8aa9a93ddc6。下次实际 pull 不迟于 22:01:40 UTC。
+
+补充实际同步：2026-12-07 21:06:26 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **10ddce16c1191c02ff49da57ed50973afd5949da**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
+
+补充实际同步：2026-12-07 21:06:48 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **10ddce16c1191c02ff49da57ed50973afd5949da**，相对10ddce16两README diff空。非快进时立即rebase重试。
