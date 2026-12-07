@@ -36,6 +36,8 @@ R159主稿328d3226对两d及所有大good split/inert p，原tame忠实分量R e
 
 **R160共同固定源：** 在K′=Q(i,√30003)上的E137构造同一固定g_+，原两完整old源恰为g_+σg_+及g_+/σg_+。φ:E219→E137的Néron period比、dyadic/CRT重标、3/73/137各额外old Euler因子及其固定p-unit例外都逐项付。对所有大split p，全h用同一division grid、同一原权−L(a/b)/b组成Wcal；σ固定整个p-field，两个±分量精确给两实际原导类。因此某h Wcal非幂 iff至少一条usual primary有限。横向非幂尚未证明。
 
+**R161真有限合同表示：** normQ的同度Hamilton迹算子在固定V_m整格上为unitary automorphism，包含同向重复素的严格乘法律。R42全section恒等式逐Q锁degree1相位ε_H；全Heisenberg intertwining及固定C*F真空再除higher scalar，T_{H,λ}恰只依H/λ mod4m。m=274,438，两个原norm2Q输入分别是两个固定Nη*种子的真实该群作用；共同旧modulus为lcm(8·137,8·219)。原Q-star各angle的类别排列仍随Q变，此表示未给其完整乘积固定Frobenius公式或无穷p非零。
+
 ## 文献与当前推进
 
 Root已重读Bachmann作者12月6日五页原稿：[原PDF](https://henrikbachmann.com/uploads/7/7/6/3/77634444/nonwolstenholmeprimes.pdf)。旧Lean同提交归先；该短区间整矩阵的local 27/2与arch13不能直接套到原椭圆全mask。真实p扭点平移通常不下降到y/x的P¹，原完整点积尚无同样rank缺口。继续原共同g_+的全mask和原theta同度迹算子的实际复合，不停在等价判据。
@@ -46,7 +48,7 @@ Root已重读Bachmann作者12月6日五页原稿：[原PDF](https://henrikbachma
 
 #85评论7469618728实际报R157交比/R155整指数/R158三项；旧字段漏掉的R156四lift/R157小smoothing已在7469694402补齐。7469785486报R158两ray、R159主稿及补篇。持续逐结论commit/push/评论，只写本会目录。每次pull比较README、变则先读diff；两库至少每小时actual pull。token仅临时CLI，HANDOFF<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 3f6a75f5137a09af950aeff2b26f86686cfbdd10
+- public_read_commit: d72f6635d7f18c2f55989a8fdf575f8e83bfc4e9
 - private_read_commit: b850b9bff01de51803637b3b2e024dc73d6d51ed
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

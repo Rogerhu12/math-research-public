@@ -239,3 +239,8 @@ R159补篇把whole usual primary零精确写为原同一Euler系统存在至多�
 ## 两原曲共用一个固定函数
 
 R160的固定g_+在K′=Q(i,√30003)上的E137定义；同一全网格原权给Wcal，其σ的±分量付回两曲原导类，所有额外old Euler量均unit（固定有限例外外）。所以对每个有限研究素集S，只要在S外证明某个大split p、某h的该同一Wcal非幂即可完成首目标。固定g_+非恒、两divisors不相同、两投影原式正确，都还不是所需横向非幂。
+
+
+## 真有限theta群与仍变化的全角排列
+
+R161逐式构造同度Hamilton迹的有限合同表示，保全部相位和重复素乘法；原两完整截面各为固定两种子的像。对固定Q，各angle u取得哪一合同矩阵仍由真实norm-Q quaternion lift和模barπ斜率共同决定。未证明整张排列或其multiplicative angular moment由某固定数域的Frobenius决定，也未把额外marked读取变为通常Selmer行。

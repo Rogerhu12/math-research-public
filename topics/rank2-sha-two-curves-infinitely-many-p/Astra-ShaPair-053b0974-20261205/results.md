@@ -341,3 +341,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ## R160 — One fixed Miller function for both original derivatives
 
 [R160](results/R160-one-fixed-miller-function-for-both-original-wild-derivatives.md) constructs one fixed function on E137 over K(√30003) whose two quadratic projections, after the exact primitive old-conductor Euler factors, are the two actual original Robert sources. Both original derivatives use one common p-division grid and precisely the same complete logarithmic weight. The change of curve, period ratio, old dyadic normalization and cohomological restriction are explicit. For every sufficiently large split p, a nontrivial common product at some depth is equivalent to finiteness of at least one of the two usual primary groups. The existence of infinitely many such study primes remains unproved.
+
+
+## R161 — The actual finite congruence action on the complete original theta sections
+
+[R161](results/R161-a-finite-congruence-representation-for-the-complete-oriented-theta-correspondences.md) upgrades the finite set of complete sections to a genuine action by a fixed finite congruence group. The same-degree Hamilton traces preserve the integral lattice and metric, and compose exactly even with repeated oriented prime factors. The registered R42 section identity fixes every degree-one phase; the finite Heisenberg action and a fixed vacuum section remove the remaining scalar in higher degree. Each complete original norm-2Q section is the image of one of two fixed seeds. The assignment across the full Q-dependent angle set, and hence its multiplicative moment, remains to be controlled.

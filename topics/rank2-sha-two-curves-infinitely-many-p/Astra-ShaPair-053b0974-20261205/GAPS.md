@@ -53,3 +53,8 @@ R159两辅助素补篇的mod p证书是必要且充分的，但给定p的自适�
 ## F. 两曲的单一固定原source
 
 R160统一两个ordinary原test为K′上同一个固定g_+的同一个complete mask。其在某h非幂 iff至少一条usual primary有限，适用所有大split p。所余无限量词仍为每个有限S外找到这样的p、h；两函数的±投影及fixed Euler-unit除法不证明它。
+
+
+## G. 固定有限群尚不固定原角乘积
+
+R161已付真实有限合同群、完整相位及原种子。所缺在每个变化的Q上，全部angle到合同类的具体排列和相应原乘法矩；有限operator alphabet不等于该乘法矩的固定Galois读数。
