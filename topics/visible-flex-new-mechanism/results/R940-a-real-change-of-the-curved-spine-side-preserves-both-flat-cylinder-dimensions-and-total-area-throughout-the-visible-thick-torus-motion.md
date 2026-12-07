@@ -1,5 +1,8 @@
 # Keeping the full flat components and the total area of the sheared rolling torus
 
+**Material registration.** The reported two-mark lower bound uses the explicitly chosen material map. The [spatial symmetry and material phase theorem](R940-the-spatial-involutions-of-the-rolling-torus-lock-both-material-phases-in-any-exact-continuous-common-metric.md) shows that the moving meridional phase used for this witness is incompatible with a continuous exact common metric on these symmetric surfaces. The diameter, reach and conformal-class statements retain their original hypotheses. The displacement in the symmetry-compatible registration is a separate physical measurement.
+
+
 Use the [two-cylinder construction](R940-a-nonconvex-rolling-torus-has-one-exact-marked-conformal-class-one-total-area-and-simultaneous-strict-thickness-and-two-displacement-bounds.md) with $R=1.003$, $B_0=2.148$, initial side $s_0=.36$, initial positive insert $\ell_0=.03$, and $\beta\in[0,.048]$. Let $P_\beta$ be the circumference of an actual raw cylinder, given by $J(1)$ in the preceding calculation. Choose
 $$
  b_\beta=L/P_\beta,\qquad \ell_\beta=\ell_0 P_\beta/L .
