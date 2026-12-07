@@ -396,3 +396,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [Integer whole-space thickness proof for the selected nonradial skin](results/R940-an-exact-spatial-dual-certificate-bounds-the-thickness-of-the-entire-nonradial-skin-and-nearby-continuous-sources.md). All 742,329 spatial cubes finish with a proved radius of 0.83 for the rational sites and a separate conditional continuous-source budget.
 
 - [首个完整多时一般共同g求解的实际失败记录](notes/2026-12-07-the-first-complete-general-time-metric-family-with-moving-disks-fails-the-global-gates.md)（数值证据）：47754850563释放全桥和每时六刚姿，430新步后held谱峰1.03398、κ12.818、初D5.017及跨时弦缺.152678；不计完成、不重原求解。完整组合差分绝差约5e−10；原唯一全场与哈希保留。
+
+- [完整当前共同g残差的精确矩形Jacobian与伴随](results/R940-the-entire-current-mean-common-metric-residual-has-an-exact-rectangular-jacobian-and-adjoint-with-free-initial-metric.md)：逆平方根的全微分及重复谱公式已证；在精确g处核保留所有时共同δg，不冻结旧初面。新算子对原实际全场的唯一核/一步GN为47762065415，原430步不重。
