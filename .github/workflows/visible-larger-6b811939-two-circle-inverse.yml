@@ -1,0 +1,91 @@
+name: Whole positive cap on two actual controlled-shoulder circles
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-two-circle-inverse.yml'
+permissions:
+  contents: read
+jobs:
+  whole-two-circle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/r371_true_hard_shoulder.py
+            /topics/visible-flex-larger-amplitude/computations/r1386_new_gate.py
+            /topics/visible-flex-larger-amplitude/computations/r1385_positive_multi.py
+            /topics/visible-flex-larger-amplitude/computations/r1386_cap_attach.py
+            /topics/visible-flex-larger-amplitude/computations/angle_metric.py
+            /topics/visible-flex-larger-amplitude/computations/r1386_inverse_ports.py
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/two-circle"
+          git fetch --filter=blob:none --depth=1 origin fe2dd75c639b97190fe9eb5c13ee985233bc0590
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/two-circle/read-commit.txt"
+          git diff fe2dd75c639b97190fe9eb5c13ee985233bc0590 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/two-circle/rules.diff"
+          test ! -s "$RUNNER_TEMP/two-circle/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/two-circle/source-commit.txt"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Check all whole scientific sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          python -B - <<'PY'
+          import hashlib
+          expected={"r371_true_hard_shoulder.py":"21f12a6275e7689c6a1a6f5c249c8559c51654971c727113670e0d5944296686","r1385_positive_multi.py":"8fb0a189a0586d10c34d6a729757e11a93a3503eb9ec06bf8a52da76b1c1fd44","r1386_cap_attach.py":"7dd2bed4d02378cd6a7f3f2cd9d3459eb3c4d4a758770301a831c083fd01bb81","angle_metric.py":"80d975423d475388b91762357b60bdf87cd80060190b428c2967bba2b55a02c7","r1386_new_gate.py":"d9f067fbd08107f3c591c93a2c045f4ce4ec217222e70201e5aac6ac9d4a99ae","r1386_inverse_ports.py":"b34679ba8e91920f90682810a92adede63be64a07b3728434165db6e4fa34742"}
+          for name,want in expected.items():
+              got=hashlib.sha256(open(name,'rb').read()).hexdigest()
+              assert got==want,(name,got,want)
+              print(name,got,flush=True)
+          PY
+          python --version | tee "$RUNNER_TEMP/two-circle/python-version.txt"
+      - name: Regenerate the two original material circles from the hard waist
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          python -B r1386_new_gate.py --nq 1536 --steps 1300 --phase 201 --angle-grid 2049 --save "$RUNNER_TEMP/two-circle/new-1536" | tee "$RUNNER_TEMP/two-circle/shoulder.json"
+      - name: Whole disk with the actual inner normal data
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          o="$RUNNER_TEMP/two-circle"
+          python -B -u r1386_inverse_ports.py "$o/new-1536-1.npz" "$o/new-1536-3.npz" --orders 5 7 --j 9 --nr 10 --angles 128 --component n --out "$o/normal" | tee "$o/normal.jsonl"
+      - name: Whole disk with the actual inner mixed data
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          o="$RUNNER_TEMP/two-circle"
+          python -B -u r1386_inverse_ports.py "$o/new-1536-1.npz" "$o/new-1536-3.npz" --orders 5 7 --j 9 --nr 10 --angles 128 --component m --out "$o/mixed" | tee "$o/mixed.jsonl"
+          sha256sum "$o"/*.npz "$o"/*.json "$o"/*.jsonl "$o"/*.txt > "$o/identities.sha256"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-whole-two-circle-inverse
+          path: ${{ runner.temp }}/two-circle/
+          if-no-files-found: warn
