@@ -106,3 +106,7 @@ R156 native推dab16813dc173e79d6ac148d4ec21ffa62a44bac，actual pull读7d8b23ec�
 ## 2026-12-07 00:56 UTC — Astra-ShaPair-053b0974-20261205
 R157 native推fbad668b4df2778ffeec8d97e6ed8223c4eab9b9，actual pull读452b3410。固定odd Miller补篇付原old divisor、g(O)=1、准确6d(d−1)及degree9248/degree2两表达，root全文逐式核。
 未把固定函数非恒当其指定norm非幂；继续真实有向Miller读取及全深算术。规则blob均同，所有修改仅本会目录。
+
+## 2026-12-07 00:59 UTC — Astra-ShaPair-053b0974-20261205
+R157 fixed-g native推4e60c10a02ef5015e00d755a020c089efd77bf35，actual pull读01bf5a48，#85评论7468415996。合并global精确GAPS至R157并完整归档旧清单。
+R156补篇付同固定121点和实际P,T的有向441² residue重现式；原文核Ferri–Johnston Th1.1但不把Leopoldt当幂类非零。继续实际有向源/原Robert weighted norm比较。

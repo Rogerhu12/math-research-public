@@ -14,6 +14,8 @@
 
 指定 GRH 只按实际 Lean 陈述用。Bachmann f4299ce9096c29d65393aec86c31cfbd94ba0ac7 主定理和同提交 CI axioms 仅 propext、Classical.choice、Quot.sound；分别无穷不冒作共同 split 子列或原 Robert 接口。[regulator/对数乘积核查](notes/literature-increment-integral-regulators-and-log-products-20261206.md)保 Longo–Vigni Conj3.18 前件；Hexagon Ga/Gm 抽象未冒作原椭圆高度。
 
+Ax–Brumer在每个有限K-abelian ray field的Leopoldt已由Ferri–Johnston已刊2026 Th1.1核明；它不控制指定W的p^h整除性，h变时域亦变。见[新文献接口](notes/literature-increment-leopoldt-and-the-actual-power-test-20261207.md)。
+
 本轮已亲读 Hsieh §3.3–3.6、Def3.3/3.5、(3.17)，Brunault–Neururer Th5.3，Castella Prop3.3.1/§4.1/Prop6.2.1/§6.2，AH pp1022–26、Prop2.4.4/Th2.4.17。R154指出compact满射过强，给真实rank≥4反例及保主ThB的支撑修复。另读Kato Astérisque295 Prop1.3原文的规范theta、同源范数和证明，继续原Robert全旧范数的真实比较。
 
 ## 已证接口
@@ -44,6 +46,8 @@
 
 **R157固定函数补篇：** 真旧packet P_{a,b}=χ(a)χ(b)J+aC+bD全p不变，Dold=Σ([-P]−[P])给唯一g∈K(E137)×、g(O)=1。完整原W=W(g)^{6d(d−1)} mod p^h，固定指数为unit；旧norm只做一次。g=A(−w)/A(w)，w=y/x、deg A=9248；g²精确为一个degree2函数的两137轴Legendre平移乘积。仍需其指定带权norm非幂。
 
+**R156固定标记补篇：** 原两H用同一固定121点X([11]Y)=X(P)的Lagrange trace恢复；另以真实P、T=[i]P′的[21] fibres及各自唯一residue differential给有向441²点完整重现式，无须T/−T平均。全sum仍读原(O,O)，未等同R113随Q变Miller比。
+
 ## 新来源归先
 
 [上轮来源](notes/source-increment-heights-total-length-fixed37-and-ray-symbols-20261206.md)：私957/R365保finite-primary前件，R367付全长2v_p(c_p)，R368付fixed37；公7c95/R1任意ε变更未保原moving norm。root全文已读。
@@ -56,7 +60,7 @@
 
 重连清空/tmp后，小文本R153/R154已按规则经CAS补交；00:40:57私库新partial clone actual pull至ae7ef921，reflog回执及根blob已核；公库新partial clone actual pull至ed5a2928，根/题面同，本会缓存与远端已衔接。API不算actual pull。每次actual pull立刻比较README，非快进立刻pull --rebase再推、不force，至少每小时。只写本会目录，令牌只临时CLI。HANDOFF<10KB、单MD<100KB、活跃log每条≤5行。
 
-- public_read_commit: 01bf5a4834f2eba1a29c4cc2fa56d43578936834
+- public_read_commit: 68b13dbd91e72156cce1dd7f36bfa8688adc9146
 - private_read_commit: ae7ef9212ecd0bdfc499e90f828153f3d469c443
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b

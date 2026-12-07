@@ -195,3 +195,5 @@ R155 Miller补篇把原V写成同一固定两点的真实Miller值，而系数b_
 [R157](results/R157-the-marked-isogenies-in-the-original-robert-derivative.md)将原V的输入W全h分成非坐标同源上的真实theta单位，并在h1继续到真正二步邻居的一列Gauss单位；检验到大ray field仍忠实。须给这些指定乘积在无穷不同p某深度的非幂。仅单因子非恒、非回溯邻居的丰富性或某个新CM值非零，都未支付整个原加权乘积的非幂。
 
 R157固定odd Miller补篇把R155原幂test的输入统一成一个真正固定g，且去smoothing的因子明确为6d(d−1)，除固定有限集全unit。待证变成这个指定g的full p-ray weighted norm在无穷不同p某深度非幂。g非恒、divisor非零或其任一torsion取值非幂不够；必须保137两χ、old norm一次、anticyclotomic首权和全部Δ逆角色。
+
+R156固定标记补篇用同一121点rational algebra或真实P,T的441²有向fibres恢复两原H。新kernel来自固定principal differential，完整sum为原点而非单个Miller比。Ax–Brumer在每层K-abelian field的Leopoldt已知，但其log单射不控制此指定p^h幂商，更无随h变域的统一整除上界。
