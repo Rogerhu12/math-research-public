@@ -35,31 +35,43 @@ function generateAlignedCaps(data,old,opt={}){
  });
 }
 function amplitudeCells(data,order=2){
- if(order!==2&&order!==3)throw Error("radial derivative order");
+ if(order!==2&&order!==3&&order!==4)throw Error("radial derivative order");
  const amp=directedR487Metric(data,{eta:0,lambda:0,order:2}),cn=amp.charts, L=I(1/64),R=I(1/16),w2=sub(R,L);
- const J=jets(order),half=I(.5),H=(a,b)=>a.map((w,i)=>hull(w,b[i])),ZJ=J.c(Z),
+ const J=jets(order),half=I(.5),H=(a,b)=>a.slice(0,Math.min(a.length,b.length)).map((w,i)=>hull(w,b[i])),ZJ=J.c(Z),
    ip=(a,b)=>[a[0]>b[0]?a[0]:b[0],a[1]<b[1]?a[1]:b[1]];
  function st(x,l,r){
   const len=sub(r,l), y=div(sub(x,l),len);if(y[1]<=0n)return ZJ;if(y[0]>=ONE)return J.c(U);
   const dl=I(1/64),dr=I(63/64),candidates=[];
-  if(y[0]<=dl[1])candidates.push([sym(I('1e-27')),sym(I('1e-23')),sym(I('1e-19')),sym(I('1e-15'))]);
-  if(y[1]>=dr[0])candidates.push([add(U,sym(I('1e-27'))),sym(I('1e-23')),sym(I('1e-19')),sym(I('1e-15'))]);
+  if(y[0]<=dl[1])candidates.push([sym(I('1e-27')),sym(I('1e-23')),sym(I('1e-19')),sym(I('1e-15')),sym(I('1e-6'))]);
+  if(y[1]>=dr[0])candidates.push([add(U,sym(I('1e-27'))),sym(I('1e-23')),sym(I('1e-19')),sym(I('1e-15')),sym(I('1e-6'))]);
   if(y[1]>=dl[0]&&y[0]<=dr[1]){
    const t=ip(y,[dl[0],dr[1]]), iy=div(U,t),ck=div(U,sub(U,t)),e=sub(ck,iy);
    const logistic=t=>t<=0n?div(exp([t,t]),add(U,exp([t,t]))):div(U,add(U,exp([-t,-t])));const p=[logistic(e[0])[0],logistic(e[1])[1]];
    const p1=add(sq(iy),sq(ck)),p2=scale(sub(mul(sq(ck),ck),mul(sq(iy),iy)),2);
    const pp=ip(mul(p,sub(U,p)),[0n,I('.25')[1]]),b=sub(U,scale(p,2)),p3=scale(add(sq(sq(iy)),sq(sq(ck))),6),pu3=add(p3,add(scale(mul(b,mul(p1,p2)),3),mul(sub(sq(b),scale(pp,2)),mul(sq(p1),p1))));candidates.push([p,mul(pp,p1),scale(mul(pp,add(p2,mul(b,sq(p1)))),1,2),scale(mul(pp,pu3),1,6)]);
   }
-  const a=candidates.reduce(H);return [a[0],div(a[1],len),div(a[2],sq(len)),div(a[3],mul(sq(len),len))].slice(0,order+1);
+  if(order===4 && y[1]>=dl[0] && y[0]<=dr[1]){
+   const t=ip(y,[dl[0],dr[1]]),P=candidates.at(-1),r=J.variable(t,U);
+   const ej=J.sub(J.inv(J.sub(J.c(U),r)),J.inv(r));
+   const PJ=[...P,Z],pp=J.mul(PJ,J.sub(J.c(U),PJ));let last=Z;
+   for(let a=0;a<4;a++)last=add(last,scale(mul(ej[a+1],pp[3-a]),a+1));
+   P.push(scale(last,1,4));
+  }
+  const a=candidates.reduce(H);const out=[a[0],div(a[1],len),div(a[2],sq(len)),div(a[3],mul(sq(len),len))];
+  if(order===4)out.push(div(a[4],sq(sq(len))));return out.slice(0,order+1);
  }
  function chi(x,c,r){ const edge=I('.995'),y=div(sub(x,c),r),candidates=[];
   if(y[1]<=-ONE||y[0]>=ONE)return ZJ;
-  if(y[0]<-edge[0]||y[1]>edge[0])candidates.push([sym(I('1e-35')),sym(I('1e-29')),sym(I('1e-23')),sym(I('1e-17'))]);
+  if(y[0]<-edge[0]||y[1]>edge[0])candidates.push([sym(I('1e-35')),sym(I('1e-29')),sym(I('1e-23')),sym(I('1e-17')),sym(I('1e-12'))]);
   if(y[1]>=-edge[1]&&y[0]<=edge[1]){
    const t=ip(y,[-edge[1],edge[1]]),h=div(U,sub(U,sq(t))),ee=exp(sub(U,h)),
     l1=scale(mul(t,sq(h)),-2),l2=scale(mul(add(U,scale(sq(t),3)),mul(sq(h),h)),-2),
     l3=scale(mul(mul(t,add(U,sq(t))),sq(sq(h))),-24), l4=scale(mul(add(U,add(scale(sq(t),10),scale(sq(sq(t)),5))),mul(sq(sq(h)),h)),-24),f4=add(l4,add(scale(mul(l1,l3),4),add(scale(sq(l2),3),add(scale(mul(sq(l1),l2),6),sq(sq(l1))))));
    candidates.push([div(mul(ee,l1),r),div(mul(ee,add(l2,sq(l1))),sq(r)),div(mul(ee,add(l3,add(scale(mul(l1,l2),3),mul(sq(l1),l1)))),scale(mul(sq(r),r),2)),div(mul(ee,f4),scale(sq(sq(r)),6))]);
+   if(order===4){
+    const F=jets(5),v=F.variable(t,U),a=F.exp(F.sub(F.c(U),F.inv(F.sub(F.c(U),F.mul(v,v)))));
+    candidates.at(-1).push(div(scale(a[5],5),mul(sq(sq(r)),r)));
+   }
   }return candidates.reduce(H).slice(0,order+1);
  }
  function chart(x,ch){
@@ -80,7 +92,8 @@ function amplitudeCells(data,order=2){
    const u=J.add(J.add(chart(x,cn[0]),J.scale(col,gam)),J.scale(chi(x,pc,pr),lm));
    const eta=[toFloat(col[0]),toFloat(col[1]),toFloat(scale(col[2],2))];
    const out={l:left,r:right,u:toFloat(u[0]),k:toFloat(scale(u[1],-1)),kp:toFloat(scale(u[2],-2)),eta};
-   if(order===3){out.kpp=toFloat(scale(u[3],-6));eta.push(toFloat(scale(col[3],6)));}
+   if(order>=3){out.kpp=toFloat(scale(u[3],-6));eta.push(toFloat(scale(col[3],6)));}
+   if(order===4){out.kppp=toFloat(scale(u[4],-24));eta.push(toFloat(scale(col[4],24)));}
    return out;
  };
 }
