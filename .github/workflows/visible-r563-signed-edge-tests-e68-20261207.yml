@@ -1,0 +1,83 @@
+name: Signed polar edge actions on all material wave arrivals
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-r563-signed-edge-tests-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-r563-signed-edge-tests-e68-20261207
+  cancel-in-progress: false
+jobs:
+  proof:
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [0,1]
+        group: [0,1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+      GROUP: ${{ matrix.group }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Pair the prescribed outer derivatives with the complete arrived height traces
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data="$RUNNER_TEMP/positive"
+          out="$RUNNER_TEMP/price"
+          mkdir -p "$data" "$out"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          node "$src/directional_clock.mjs" "$data/meta.json" "$data/metric6.json" 6
+          node "$src/positive_cap_design_clock.mjs" "$data/meta.json" "$data/design.json"
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          node --input-type=module - "$src/.." "$data/low.json" <<'JS'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          import {resolve} from 'node:path';
+          import {pathToFileURL} from 'node:url';
+          const [folder,out]=process.argv.slice(2),base=resolve(folder,'2026-12-07-e68bc6c3-R539-middle-radial');
+          const {middleDirectionalRows}=await import(pathToFileURL(base+'-jet-prices.mjs'));
+          const d=JSON.parse(readFileSync(base+'-coefficient-receipt.json','utf8'));
+          writeFileSync(out,JSON.stringify({cuts:d.groups,bounds:middleDirectionalRows(d,3).map(r=>r.map(x=>Number(x)*(1+1e-12)+1e-25))}));
+          JS
+          node "$src/positive_cap_trial_metric.mjs" "$data" "$CAP" "$data/extension.ndjson" --turn-extension
+          cat "$data/extension.ndjson" >> "$data/clock.ndjson"
+          case "$GROUP" in
+            0) orders=(8 9 11 12 14) ;;
+            1) orders=(15 16 17 18 19) ;;
+            2) orders=(20 21 22 23 24) ;;
+          esac
+          python "$src/prescribed_material_cap_traces.py" "$data/cols.npz" "$data/incident.npz" --side "$CAP" --orders "${orders[@]}"
+          python "$src/strong_polar_height.py" "$data" "$data/design.json" "$data/incident.npz" "$data/strong.npz" --side "$CAP" --orders "${orders[@]}"
+          from=$((1-CAP))
+          old="$RUNNER_TEMP/older"
+          fresh="$RUNNER_TEMP/fresh"
+          gh run download 47757561565 --repo "$GITHUB_REPOSITORY" --name "paired-wave-endpoints-$from" --dir "$old"
+          gh run download 47792202077 --repo "$GITHUB_REPOSITORY" --name "new-physical-traces-$from" --dir "$fresh"
+          python "$src/projected_polar_edge_pairing.py" "$data" "$data/strong.npz" "$data/incident.npz" "$data/low.json" "$old/opposite-$from.npz" "$fresh/opposite-$from.npz" "$CAP"
