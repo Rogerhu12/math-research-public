@@ -19,12 +19,12 @@ $$
 $$
 More precisely, both inequalities hold if $Q$ only includes the primes whose actual cubic inertia is reversed as defined below. Consequently in the integral case all the active nonresidues may be arbitrarily large and their product is unrestricted. The absence of active residue primes excludes every sufficiently large $p$ in this progression.
 
-For $p\equiv11\bmod24$ and integral $J$, let $\delta=+1$ if $[X]_3=[3]$ and $\delta=-1$ if $[X]_3=[-3]$. These are the two possibilities for an original point here, by R1318 since $M$ ramifies at $3$. There is a single bit $a$ such that (1), in its integral form, holds with
+For $p\equiv11\bmod24$ and integral $J$, let $\delta=+1$ if $[X]_3=[3]$ and $\delta=-1$ if $[X]_3=[-3]$. These are the two possibilities for an original point here, by R1318 since $M$ ramifies at $3$. The integral assertion of (1) holds with
 $$
  Q=\prod_{\substack{q\ {\rm active}\\
- (q/p)=\left(\frac{3^{(1+\delta)/2}(-2)^a}{q}\right)}}q. \tag{2}
+ (q/p)=\left(\frac{3^{(1+\delta)/2}}{q}\right)}}q. \tag{2}
 $$
-If $v_2(J)=4$ then $a=0$. Thus, on that dyadic branch, when $\delta=+1$ the required primes satisfy $(q/p)=(3/q)$, and when $\delta=-1$ they satisfy $(q/p)=1$. The same $a=0$ follows whenever $3\nmid v_2(J)>0$ on an original point. Formula (4) below gives the signed rational-denominator version for $p\equiv11\bmod24$.
+In particular, when $\delta=+1$ the required primes satisfy $(q/p)=(3/q)$, and when $\delta=-1$ they satisfy $(q/p)=1$. This includes the genuinely ramified dyadic sign at $v_2(J)=4$. Formula (4) below gives the signed rational-denominator version for $p\equiv11\bmod24$.
 
 In all these statements the prime divisors of $X$ have no size or cardinality bound. The inequality concerns one specified subset of the actual numerator of $J$.
 
@@ -62,7 +62,7 @@ For $p\equiv11\bmod24$ the same computation gives a usable version for rational 
 $$
           (q/p)\,\xi(q)\,\chi_{-3}(q)^e=1.                       \tag{4}
 $$
-Indeed $(p+1)/2\equiv6\bmod12$ in (3), and at inert $q$ the extra factor is $s_T$. In (1) use the active primes satisfying (4). The character in this equation is fixed globally, and $\xi$ is unramified at each tested prime.
+Indeed $(p+1)/2\equiv6\bmod12$ in (3), and at inert $q$ the extra factor is $s_T$. In (1) use the active primes satisfying (4), with the explicit values of $\xi$ and $s_T$ at the end of §3. The character in this equation is fixed globally, and $\xi$ is unramified at each tested prime.
 
 ## 3. Removing the auxiliary character in the integral formula
 
@@ -72,8 +72,26 @@ $$
            =-\delta\operatorname{sgn}X,\qquad
  s_T=-(-1)^a\operatorname{sgn}X .
 $$
-For $q\mid J$, $X\equiv-3\cdot24^2\bmod q$. Consequently $\xi(q)=\bigl(\frac{2^a3^c(-3)\operatorname{sgn}X}{q}\bigr)$. If $\delta=+1$ then $s_T=(-1)^c$; inserting this into (4) gives $(q/p)=\bigl(\frac{3(-2)^a}{q}\bigr)$. If $\delta=-1$ then $s_T=-(-1)^c$ and (4) gives $(q/p)=\bigl(\frac{(-2)^a}{q}\bigr)$. This proves (2).
+For $q\mid J$, $X\equiv-3\cdot24^2\bmod q$. Consequently $\xi(q)=\bigl(\frac{2^a3^c(-3)\operatorname{sgn}X}{q}\bigr)$. If $\delta=+1$ then $s_T=(-1)^c$; inserting this into (4) gives $(q/p)=\bigl(\frac{3(-2)^a}{q}\bigr)$. If $\delta=-1$ then $s_T=-(-1)^c$ and (4) gives $(q/p)=\bigl(\frac{(-2)^a}{q}\bigr)$. It remains to determine $a$.
 
-If $3\nmid v_2(J)>0$, the cover on the three partitions of the four $3$-lines detects true cubic inertia at $2$. The local Cartan field is the unramified quadratic $M_2$. Projective geometric inertia lies both in a cyclic Cartan and in $A_4$ (the automorphism group of the supersingular fibre modulo its central sign), hence is $C_3$. Linear inertia has exponent dividing six. The reference $A_1$ also has inertia of exponent dividing six. Their common-marking ratio on inertia has sixth power one, so $\xi$ is unramified there. Removing the central quadratic inertia by a local quadratic twist leaves tame defect three. On a good model at that level the valuations of $a_1$ give $v_2J\in\{4,8\}\cup[12,\infty)$, as in R2052 III §4 and the dyadic sign source. Thus $v_2X$ is even: it is $4$ at $v_2J=4$ and $6$ at every other allowed value in this case. The square class $d=2^a3^c|X|$ can then be unramified only for $a=0$. This last argument still applies at $v_2J=4$, where the sign field $k$ itself is ramified at two.
+In fact $a=0$ for **every** original curve with $K=M$ and $p\equiv11\bmod24$, even for rational $J$ and without either of the two conditions at $3$. We give the independent calculation since it removes the undetermined bit of R2052 II itself. R2052 II proves the Hilbert norm identity $(3,d)_2=1$. If $d=2^v u$ with $u$ odd, the dyadic Hilbert formula gives
+$$
+  1=(3,d)_2=(-1)^{v+(u-1)/2}.
+$$
+For even $v$, $u\equiv1\bmod4$ and $\mathbf Q_2(\sqrt d)$ is trivial or unramified; for odd $v$ it is ramified. Consequently $v_2d$ is odd precisely when $\xi$ ramifies at $2$.
+
+There is no pole at $2$ by R2. Since $M_2/\mathbf Q_2$ is unramified, all of inertia lies in $G_M$, and its true finite linear image on $E[p]$ is cyclic inside the nonsplit Cartan. It realizes the cyclic good-reduction inertia group of order $e_2$: the kernel of reduction on the prime-to-two $p$-adic lattice is pro-$p$ and the good-fibre automorphisms inject on $E[p]$. The possible cyclic orders are $1,2,3,4,6$ by the automorphism group of an elliptic curve in characteristic two (the supersingular case has group $\mathrm{SL}_2(\mathbf F_3)$). For the reference curve $A_1$ the sixth power of inertia is trivial; it has good reduction over the tame cubic extension of the strict unramified base, by the explicit model in R2052 III §4. Thus $\xi=\nu^6$ on $I_2$ is nontrivial exactly when $e_2=4$. The local criterion for $e_2=4$ gives $v_2\Delta_{\min}=9$ or $15$: these are the two rows labelled $C_4$ in Freitas–Kraus, Proposition 6, Table 5, printed page 31. Conversely if $v_2\Delta_{\min}$ is odd, good reduction at index $e_2$ forces $12\mid e_2v_2\Delta_{\min}$ by change of discriminant, hence $e_2=4$. Finally $J-1728=c_6^2/\Delta_{\min}$ and $n$ is odd at this place, so $v_2\Delta_{\min}\equiv v_2X\bmod2$. Together these calculations give
+$$
+        v_2d\equiv v_2X\bmod2,\qquad a=0.
+$$
+The normalization did not use a choice of local cubic orientation. Simultaneous conjugation of the CM coordinate or a quadratic twist of $E$ leaves the sixth power unchanged. [Freitas–Kraus, Proposition 6 and Table 5](https://arxiv.org/pdf/1607.01218#page=31).
+
+Explicitly, even outside the conductor hypotheses the original comparison at $p$ and every $\ell$ of R2052 II is now fixed by
+$$
+  [d]=[3^c|X|],\qquad (-1)^c=d_3,\qquad
+  s_T=-\left(\frac{\operatorname{sgn}(X)n}{p}\right),\qquad
+ d_3=(-1)^{v_3X}\left(\frac{|X|3^{-v_3X}}3\right).
+$$
+In particular the last factor $(-2/\ell)^a$ in R2052 II (1) is identically one. When the local conductor conditions of this note hold, substituting $a=0$ into the two signed numerator tests above proves (2) without an undetermined bit.
 
 R2052 IV gives the split Frobenius reversal test, V gives the inert marking and a central-value cancellation in a different triadic range, and VI gives a necessary local cubic unit at three. Here both actual directed ring conductors are large, and a fixed quadratic test on the numerator bounds one specified conductor, even with arbitrarily many forward primes. The exponents in (1) retain their original sufficiently-large-$p$ quantifier and give no numerical value for its threshold.
