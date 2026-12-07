@@ -1,0 +1,58 @@
+name: R940 Cartesian mixed cap refinement at the same static metric
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/r940-recover-the-actual-mixed-cap-in-interface-matched-quintic-normal-coordinates.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  continue-oblate:
+    strategy:
+      fail-fast: false
+      matrix:
+        cap: [wide, short]
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      RESULTS_DIR: smooth-polar
+      DOUBLE_SHAPE: ${{ matrix.cap }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the three complete numerical sources by Git object
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/c3400be8b2d9aaaf9ad1f7fa372e6b841ab004b3 --jq .content | base64 -d > core.py
+          gh api repos/${{ github.repository }}/git/blobs/b8e21bfbfadf6890129bb860c899e3e86b2c697e --jq .content | base64 -d > arc.py
+          gh api repos/${{ github.repository }}/git/blobs/9d142295591aefaedee82685b355ce571b87f8b5 --jq .content | base64 -d > oblate.py
+          test "$(git hash-object oblate.py)" = 9d142295591aefaedee82685b355ce571b87f8b5
+          gh api repos/${{ github.repository }}/git/blobs/cef78f3e6aebfc6c7f8700a13b26cf3ef58914ea --jq .content | base64 -d > double.py
+          test "$(git hash-object double.py)" = cef78f3e6aebfc6c7f8700a13b26cf3ef58914ea
+          gh api repos/${{ github.repository }}/git/blobs/ff61ee0895967fdf17e558449877ef7a571b989e --jq .content | base64 -d > refine.py
+          test "$(git hash-object refine.py)" = ff61ee0895967fdf17e558449877ef7a571b989e
+          if [ "$DOUBLE_SHAPE" = short ]; then
+            art=16070343395
+            digest=df898ce4575bf14eab74b4de8360f97b7bc478aa8143d48cacfba729430356fb
+            member=mixed-0006-level-2-held.npz
+          else
+            art=16069834304
+            digest=5b94e063a69223a2b8cb3eda65467d1a878f5b4a1e727fc901e1ec0f515ee04e
+            member=mixed-0002-level-2-held.npz
+          fi
+          gh api repos/${{ github.repository }}/actions/artifacts/$art/zip > old.zip
+          echo "$digest  old.zip" | sha256sum -c
+          unzip -q old.zip "$member"
+          echo "SAVED_TWO_JETS=$member" >> "$GITHUB_ENV"
+          python -m pip install numpy scipy
+      - name: Follow the new oblate branch and reconstruct all actual Cartesian two-jets
+        run: python -u refine.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: interface-matched-two-and-four-${{ matrix.cap }}-${{ github.run_id }}
+          path: smooth-polar/
+          if-no-files-found: warn
