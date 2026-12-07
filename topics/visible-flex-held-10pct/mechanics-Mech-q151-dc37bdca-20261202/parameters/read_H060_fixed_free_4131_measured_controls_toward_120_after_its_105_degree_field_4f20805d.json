@@ -1,0 +1,41 @@
+{
+  "archive": {
+    "run_id": 47732832309,
+    "job_id": 146345960472,
+    "source_commit": "5a939021cd6c4c6e7e87852f369f68798180bff6",
+    "archive_id": 16034482238,
+    "archive_bytes": 136468208,
+    "archive_name": "q151-extension-47732832309-1-contact-H060-fixed-free-measured-105-continue-110-through-120",
+    "archive_sha256": "f22b2c9186c897de105754e38a3f72040b11ddca06a8cc02c6c13bb748388e4a"
+  },
+  "worker": [
+    "scripts/contact_H060_fixed_free_4131_from_measured_95_candidate_through_120_4f20805d.py",
+    "bbd7e2d3dcdfc14216b21540b9522c7779db0b7922b7803b3cb07eb15b44dbee"
+  ],
+  "job": [
+    "parameters/contact_H060_fixed_free_4131_from_actual_105_and_pending_110_to_120_4f20805d_job.json",
+    "fdd97ddcfe5931d209ea25771bcb4e8f4729bf8e6292259614c43c01ffe8f42e"
+  ],
+  "request": [
+    "parameters/contact_H060_fixed_free_4131_from_actual_105_and_pending_110_to_120_4f20805d.json",
+    "1cc69416a692edbdcafe49684da7b8c1cf9e102dc14f70901fec9d31c651d2af"
+  ],
+  "measured_105": [
+    "results/runs/47730851445/extension-1-read-H060-H080-fixed-free-and-H040-soft-synchronous-actual-windows/output/H060_fixed_free/actual_held_window.json",
+    "995813a4e9696f42029ecee24a7f06ab68326810ab7bd9a1d3ca847e121cc041"
+  ],
+  "accepted14": [
+    "results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json",
+    "67ca571e25e76faee661211d4de9f15e9310f8d6895fcc4c15565d0befb9dde6"
+  ],
+  "readers": [
+    [
+      "scripts/read_two_fixed_free_windows_and_the_soft_synchronous_120_degree_control_4f20805d.py",
+      "b2a5a86172ff5ee4bba7cc65603b8f08fa3dd966575c590c370e97ea7f42ab1f"
+    ],
+    [
+      "scripts/read_H080_actual_held_path_short_archive_and_H060_high_order_continuation_4f20805d.py",
+      "c419e717768d93e058b484346840069802e7c0fdc4ff84f221764bec561cab65"
+    ]
+  ]
+}
