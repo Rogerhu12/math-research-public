@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2113应用补充：实/虚原二挠号的整个深零尖型包**：[同一R2113](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。同一真极点、同一标架两parity各有≳p^(1/8)非序SC型，每型每个真p²系统承载原Wε_K^e且中央零；实k未歧p、虚k歧p两正号行均单因子双零、真G在F/H至少三/六零。原一包缺失迫log denJ≤p(p−1)/4·log[p(p+1)/(p−1)]及全h(J)≲p²logp，含整J；高阶型失包数乘L∞≲p²logp。真深度≥2或另有更大异常素迫所有SC包出现。完整原角色与格本原性已付，指定正号因子的反向非零仍缺。
+
 - **R2095应用补充：正平方c₄的真模四首脱层与全最高层积**：[同一R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原负平方模型两点之和无有理半点，真GL₂(Z/4)商为S₄，首脱层总m=2；F=Q∛((u+v)/(u−v))的指定二号有精确范数判别式sf(uv)²。故P²≲Rsf(uv)log⁵(3Rsf(uv))，平方uv时全部极点消失。进一步全正平方c₄的同一P_all²≲ε(R₊W₄)^(1+ε)，W₄只计分母非四倍估值；共M支有效，共I由真二表排。新覆盖是旧可m3/4的共M四次分母支；任大R₊、W₄仍留。
 
 - **R2109应用补充：真 Tate 单位与超出CM射线的原全排族**：[同一R2109 §10](results/R2109-positive-density-pole-certificates-for-finitely-many-original-Cartan-fields.md)。每个真裂极点必使432成为模q的pʰ次幂；完整Φₘₚᵃ(432)支撑迫h<vₚ(432^(p−1)−1)，不偷换分母幂深度为实际表示深度。对每个p>37、p2mod3（含Wieferich），全局Hilbert积构造单一范数多项式，所有极点可过任意有限M/i射线及A₁[pᵃ]真实Frob条件，仍有一极点的432非p次。简单因子把唯一候选锁p，原全族全p>37满射；任两坐标增长及任有限位/有限N同一CM辛比较可同时指定。仅排实际满足证书/构造的原族，不覆盖任意输入。
