@@ -552,3 +552,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R182：固定扭曲 Lang 塔上的完整原角与全 deck 数组
 
 [完整证明](results/R182-the-original-angular-sums-on-a-fixed-twisted-lang-tower.md)。在每个充分大惰性研究 p、任意精度 a，Gaussian ray 与 Kummer 扩张同时给 jλ(−p) 单位及两个原 opposite-axis Euler 因子单位。固定 λ-isogeny 的 Lang torsor 精确携带原 multiplicative angular weight；复合 R99 完整未平均 trace 说明每个层的原角只是同一 Jλ,d 乘单位。更强地，固定旧符号进程上的整个 deck-value 数组在特征零只有 1 与 (−p)^{n₀L₀} 两个特征根。实际规范 theta 向量即使限制单个非零 deck 类仍在非平凡线丛去零空间中稠密，排除固定有限覆盖的逐点代换；不排聚合 cohomology，未得原角非消失。
+
+
+### R183：两原marked Euler泛函的线性傅里叶窗口
+
+[完整证明](results/R183-the-linear-fourier-window-for-the-two-original-marked-euler-functionals.md)。共同CRT在保全部原p^a SS jets和CM值时，另将各SS极阶控为M=3(N_{p,a}+a−1)。p>M的第一层joint候选，在O_old((a+1)X)窗口内由其p′系数唯一决定：T₃先限制极点，dy=0给F=H^p/Ha，极阶及固定J的a_{pj}=0再迫H=0。同窗得到两depleted twist投影及任意固定有限Hecke测试；不由此宣单一Λ方向。附录用完整Hecke/Sturm与selftwist给固定p、j显式终止，最终O_old(p²(B+b+p^b)²)，仍非共同linear整窗或横向非消失。

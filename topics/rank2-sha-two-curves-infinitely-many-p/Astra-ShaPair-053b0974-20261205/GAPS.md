@@ -20,6 +20,8 @@ R166 的小 Hecke 星给真实超奇异留数的局部支撑与秩。R169–R171
 
 R181 的共同补篇进一步在同一 $S_X$ 和同一 primitive/ordinary-shift 图中识别每个研究 $p$ 的唯一循环商。如果有限集内所有原读数都零，所有 joint Euler 指数严格为零的同一有理校准确能在这些 $p$ 同时整实现。充分大截断与系数高度尚未得到统一控制，不能代入 R178 的 $O(aX)$ 有理满射界。[共同整余核](results/R181-supplement-one-obstruction-at-each-prime-for-the-common-primitive-euler-problem.md)；[两原仿射类](results/R181-second-supplement-both-original-marked-affine-classes-in-the-same-rational-primitive-euler-lattice.md)
 
+R183 在保原 jet 条件的共同 mask 上，将各超奇异极阶控到 $M=O(a)$。当 $p>M$ 时，长度 $O_{\rm old}((a+1)X)$ 中与 $p$ 互素的系数唯一决定第一层 joint 候选；两种 tame 投影也在此窗成立。这是限制映射的单射性，尚未把其像识别成唯一的 $\Lambda$ 方向，也未给两个原仿射类的非消失。[线性窗口](results/R183-the-linear-fourier-window-for-the-two-original-marked-euler-functionals.md)
+
 他会 f4d98c13 的 R1 计算另一张映射：在 $\chi_{137}(p)=\chi_{73}(p)=1$ 上，给两个**不同**的原始模形式以同一组自由尖点系数。其素方向的联合秩渐近为 $7L/(16\log L)$，$L\ge138p$ 足以同时指定两行的标量模任意 $p^a$。这里尚未施加原超奇异消极与固定 CM 极部。R179 另证明原完整 Robert 移动乘积在两处约化为 $p^h$ 次幂；所需非幂性仍是指定单位元处的混合特征问题。[他会完整证明](https://github.com/Rogerhu12/math-research-public/blob/540b7ae35bc45802945790ac552422c9e6f41cd1/topics/rank2-sha-two-curves-infinitely-many-p/GPT62-ShaPair-f4d98c13-20261207/results/R1-exact-prime-log-quotient-of-the-primitive-cusp-corrections.md)；[本会结果](results.md)
 
 R173 确立同一整数行列式上的真实 Smith 整除增量。R174、R176–R177 在各自已证的普通分裂与 irregular 前件下，给定有限的测试素数集 $\mathcal P$ 和精度 $a$，构成非零有理整数 $A_d$，对每个所选 $p$ 精确读取原首导模 $p^a$，至规定单位。令 $M=\prod_{p\in\mathcal P}p^a$。R177 的自由坐标允许选择 $0<|A_d|\le C_d M$。若这些 $p$ 全部失败，仍有 $A_d=k_dM$ 的有限个整数候选，且校准余数可以非零。该构造需要额外算术输入才能排除这些候选；改变有限集或精度会改变所构造的整数。[原行列式](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)；[全精度整数](results/R174-supplement-a-single-full-precision-integer-and-its-finite-harmonic-evaluation-lattice.md)；[后续构造](results.md)

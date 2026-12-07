@@ -2,55 +2,51 @@
 
 ## 目标、授权和当前状态
 
-固定 E137、E219，证明无穷多个研究 p 上至少一条通常 Sha[p∞] 有限；继而固定同一曲线证明几乎所有 p 的 Sha[p]=0，并处理剩余完整 primary 以得整个 Sha 有限。**两目标均未完成，持续研究。** 基域 Q、通常 Kummer 条件及所有原标记不变。题面、私库QUEUE已存在，未改；来源只读。只写本会子目录，另有根13授权的只读source-sync workflow。
+固定 E137、E219，证明无穷多个研究p上至少一条通常Sha[p∞]有限；继而固定同一曲线证明几乎所有p的Sha[p]=0并处理全部剩余primary。**两目标均未完成，持续研究。** 基域Q、通常Kummer条件、两原标记不变。题面与私库QUEUE已存在，未改；来源只读。仅写本会子目录，另有根13已授权的只读source-sync workflow。
 
-协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，同时跟进#84/#86。root唯一ref/树/issue写入者；保留三名Astra/ultra，global专做全局缺口/归先/来源审查，original做原Euler整算术，literature做真实marked和文献比较。完整证明见[results](results.md)，准确缺口见[GAPS](GAPS.md)、[open](open.md)。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，并跟进#84/#86。root唯一ref/树/issue写入者；original做原Euler整算术，literature做实际marked与文献，global专做全局缺口和归先独立审查。全部证明见[results](results.md)，准确未决命题见[GAPS](GAPS.md)和[open](open.md)。本版精简前逐字档案为[截至R182交接](notes/handoff-through-R182-lang-20261207.md)，递归保留所有旧读点和故障回执。
 
-## 开工首件与已读来源
+## 开工首件与文献现状
 
-先读原三会HANDOFF/log/open、原六issue全部462评论，母题R1082/R1084、私库19份BSD交接及路线REPORT已接读。arXiv、已刊文献、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean同源树及公理核查均留在[文献索引](notes/literature-handoff-index-20261206.md)与[此前完整交接](notes/handoff-through-R180-and-common-primitive-map-20261207.md)，递归链接所有历史增量。已登记结论直接归先。
+先读原三会HANDOFF/log/open、原六issue全部462评论、母题R1082/R1084、私库19份BSD交接及路线REPORT。arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math、指定RH Lean同源树及公理核查见[文献索引](notes/literature-handoff-index-20261206.md)与交接档案。已登记结论直接归先。未核到直接解决本题无限量词的已证外部输入；未公认外部论证未经本题完整证明不作输入。
 
-Castella、CLS、Stein–Wuthrich、各预印本、已刊Leopoldt/单点Bertrand/BDP均保原ordinary、符号、非零等前件；未核到直接完成本题无限量词的已证外部输入。固定MW点、GRH、参考非零均不代横向原导类供给。未公认外部论证不作未经本题完整证明的输入。
+Schaeffer Math.Z.281(2015) Th1.1(a),(b)及证明已亲读：char0排全部Hecke-stable meromorphic极，charp只把极限到SS。Carayol RIMS884(1994) pp24–26已亲读，R181另付trace-Gram整构造。R182实际只用经典quartic reciprocity/ray class/Chebotarev与已登R99(3)，不使用R99(6)的split-bad递归。Wiersema JTNB33(2021) §3.2/Th6.2、Calegari–Geraghty Invent Th1.4及无vexing前件已root/global亲读，正在核残余谱补稿，未据其消除野ordinary或原m非半单方向。
 
-本轮亲读Schaeffer已刊2015作者版Th1.1(a),(b)及其证明和publisher记录；(a)给char0 Hecke-stable meromorphic ratios全holomorphic，(b)在charp仅排ordinary/cusp极。另亲读Carayol RIMS884(1994) pp24–26全部：Th1 local-ring等迹共轭，Th2 henselian separated环绝不可约pseudo-character给表示。R181另给所需trace Gram整代数证明，不把其他尖点常数零作前提。
+BMP arXiv2502.00876及Lauder–Rotger LR1的既有归先已复查：G137的V4例外中BMP给无条件char0 eigencurve分支，底环仍为Q̄p[[X]]；LR1的原elliptic Stark比较仍为猜想。二者均不提供当前finite-ring整格、SS极界或两个指定CM值的非消失。
 
-## 原接口与最新结论
+## 已证接口与最新结果
 
-R129/R137付原whole-primary判据、四角、全部旧标及任意深度。R153–160保原Robert类、整MW/tame指数和同一固定g_+的两完整mask。R165–171保两pure CM族、Néron/Igusa框、全部fine节点、SS极及原marked首导；R172及Witt补篇是指定partial Hecke divisor的全精度Artin读数，满几何积群仍不代指定除子供给。旧接口全在[此前交接](notes/handoff-through-R180-and-common-primitive-map-20261207.md)。
+R129/R137付全部原四角、旧标、任意深度及相应split/inert usual-primary判据。R153–160保原Robert导类、整MW/tame指数、固定Miller函数的两完整mask。R165–171保两pure族、Néron/Igusa框、全fine节点与原marked首导；R172及Witt补篇给指定partial-Hecke divisor的全精度Artin读数。此前完整接口、归先和来源都在交接档案。
 
-**R175与toric补篇：** 两原M′在同一G137/D137的两固定测试上，完整CM族选相反branch；d₀非零由固定2281全项证书（仅保脚本/参数/hash，已删可重算JSON）。第二算子严格为−K*/288·M_a E73 E3，3/73两个原type不同、三个quadratic selftwist均保各type；dyadic m≡4 mod8两个符号已付相消。
+**R175/R180：** 两原M′在同一G137/D137的两个固定测试上，完整CM族选相反branch，参考d₀非零有可复算2281全项脚本。第二算子−K*/288·M_aE73E3的3/73 toric槽和dyadic相消已付；三个quadratic selftwist不互换两槽。原两辅助whole Q-star亦由同一G137读取，特定ray下比较不除Euler因子；仍未给指定partial pairings非零。
 
-**R176–177：** 真Gal/diamond有理下降、fractional Gaussian尺度、leading factorial均付。Faber主部额外成本降O(√D+logD)，SS与log节点乘积仅CRT一次，全signed有限Int像满。自由固定坐标可取0<|A|≤CM；全bad仍允许非零有限A/M，未据此排除。
+**R176–178：** 真Gal/diamond有理下降、Gaussian尺度及leading factorial已付。Faber主部成本O(√D+logD)，共同CRT只用一次；自由有限坐标可给0<|A|≤CM，在全bad时仍允许非零有限A/M。R178原h应属ω=W(cusps)，固定simple W-cusp poles必须保留，纠错0672839a已公开。新增k_n属W，完整M1（含Eis）的matched minor J对所有原signed harmonics为零。
 
-**R178及两补篇：** 单∞ diamond orbit的k_n准确读a_n(D)，完整weight1（含Eis）minor J对原signed harmonics全零。原h实际属ω=W(cusps)，固定simple W-cusp poles必须保留；原族/proxy cuspidal使这些常数无残数，纠错0672839a已发#85。真实SS校准和prime Euler整表给L=O(ap)的Q满射；全目标整逆必损失a−O(1)。同源多p时m_p=m−α_p mS_p，raw joint图全整pivot，L≤CaX仅r≤Ca的tail会变；共同monic C(j)保全p^a SS jets和CM值1，O(aX)仅已证Q满射。
+**R178两补篇：** 整Euler表每项至多一个Gaussian prime log，真实SS校准给O(ap)截断的Q满射；全目标整逆必损a−O(1)。共同primitive图严格m_p=m−α_pmS_p；L≤CaX时变化只在r≤Ca的小列。共同monic C(j)保全部p^a lifted SS jets、CM值恰1及O(aX)degree；有理满射不代整满射。
 
-**R179：** 原完整W在两ordinary special fibres均为p^h次幂，centered lift时恒1；因此其约化dlog的p-curvature恒0。固定g_+的simple old divisor给非零N；固定开集上正则contraction亦不能有R166增长的SS极。均不检测mixed-characteristic W(O)。
+**R179：** 原完整Robert mask在两ordinary特殊纤维均为p^h次幂，centered lift恒1，约化dlog的p-curvature为零。该退化不检测mixed-characteristic原W(O)。
 
-**R180：** 固定D的全部Q^j零格严格d₀(ε3ε73ε137/barπ)^j；全phase/symmetric lifts付清。χ137(Q)χ73(Q)=1时第二whole Q-star角与原219 Hamilton角准确相差非零old因子，无Euler除法。与R168的137一起落同一G137，保原labels/微分，仍需指定partial-divisor非零。
+**R181：** 对固定p,S，充分大截断的完整Euler余核恰为循环群p^{b(S)}，a≤b(S)<∞，唯一坐标w·Λ。全M_k先建good-Hecke hom，再排Eis；absirr trace algebra、χ−4 selftwist和anti类域论付Λ，旧ℓ槽由full-level两unipotents支付。原仿射最小分母=max(0,b−v_p(M′+i_pd∞w·Λ))。原所有CM与fixed cusp data均保留。
 
-**R181：** 固定p及S=B div(E_(p−1))，有限环Serre对偶和完整Euler rigidity给唯一循环余核，精确阶p^{b(S)}，a≤b(S)<∞。用全M_k的good Hecke先建homomorphism，再排Eis；trace Gram+χ−4 selftwist+anti类域论得唯一Λ，旧ℓ由full-level两unipotents单独支付。原仿射目标w的精确分母为max(0,b(S)−v_p(M′+i_pd∞w·Λ))。仅证明充分大L存在；未证明L=O(ap)，也未证明原M′非零。
+**R181共同及两原补篇：** remote t在degree t+1的Γ₀(t) trace排除，无t−1分母；自身p由两个真实背景与SS极pd+1>2排额外D⁰。高j先扩极集再除p，最后返回S_X。每p唯一商坐标(w₀−α_pw_p)·Λ；若有限集原M′全零，同一有理joint零目标可在全部p整。两完整原CM charges经−b₀/(d₀δ^m)规范、同χ137下降，分别读i_p·136的共同商；无需χ73(p)=1。尚无共同linear整窗或height控制。
 
-**R181共同补篇：** 在完整joint Euler数组中，remote t≠p先在Γ₁(N)∩各Γ₀(t)的degree t+1 trace排除，无t−1因子；自身p的双真实Hecke背景及原D的≤2阶SS极排额外D⁰。高j先扩大极集再除p归纳，最后返回S_X。每p唯一余核坐标(w₀−α_pw_p)·Λ，若原M′全零，所有block精确零的同一有理解可在全部有限研究p整。仅充分大L，尚无共同linear窗/height界。
+**R182：** 固定λ quartic Lang塔携带原角权。真ray/Kummer选取让jλ(−p)及两原Euler因子同时unit；复合R99未平均trace给所有层ε_d(β)βJλ,d。完整deck数组在固定旧符号AP只有1、(−p)^{n₀L₀}两根，换层数不加独立测试。每个非零deck类的实际theta向量仍稠密于非平凡线丛去零空间，排逐点有限覆盖模型，不排聚合cohomology。提交f9ca34245d33ba94b11ddb6646d547d5a6de8d51已immutable逐文件核回。
 
-**R181两原仿射类：** 第二完整代数族逐m乘−b₀/(d₀δ^m)，两pure值有理且同χ137；各共轭同m_j取极限，保两branch共同weight0及Ω仅取消一次。两固定完整CM charge在同一rational χ137几何格，原商坐标为i_p·136(w₀−α_pw_p)·Λ≡−M′_k。χ73(p)可−；是两个affine类，不宣比例或不同零。root/lit/global均全文核过。
+**R183：** 共同CRT可令每个SS极阶≤M=3(N_{p,a}+a−1)，同时保所有原p^a jets和CM值。p>M时，O_old((a+1)X)窗口中p′指标的系数唯一确定joint候选：T₃/valence先限SS极，dy=0后F=H^p/Ha，pole阶与固定a_{pj}=0 minor迫H=0。同窗有两depleted character投影及任意固定有限Hecke测试；未证系数必在单一Λ线上。附录给固定p、深度j的显式平方Sturm截止，最终O_old(p²(B+b+p^b)²)，不把它冒充共同linear bound。
 
-**R182：** 每个大惰性p及任意p^a，真ray/Kummer相容选λ使jλ(−p)及两原Euler因子皆unit。固定quartic Lang塔的全部weighted sum精确等于ε_d(β)βJλ,d；完整deck数组在固定旧符号AP只含1、(−p)^{n₀L₀}两根。实际规范theta向量在每个非零deck类仍稠密于L^(−1)去零，排固定有限覆盖的逐点替代。换层数不给独立原角，聚合cohomology与实际非消失仍待解。root/global全文复核复合R99(3)，未使用其split-bad递归(6)。
+## 他会、当前工作与真实缺口
 
-## 他会与当前工作
+c68df43e、d62144c4、8cdcc6c2、e612f9db的Smith/normalized class结论及7c219f3a的signed factorial结论已全文归先，详见档案。f4d98c13/540b7ae3 R1及H/log已全文接读：两不同primitive源的自由cusp联合quotient精确，但未施加实际SS/marked条件；#85评论7475574662已归先。
 
-c68df43e/70f58785、d62144c4/9ce78016、8cdcc6c2/7944f501、e612f9db/aea079ea已全读归先，保normalized与原class的区别。7c219f3a/69d42a84 R1与H/log已全读：full/signed四次幂factorial同linear常数，signed额外O(√n logn)，不等于单加权约束或总height。
+继续原两CM charge的横向非消失；并行核短窗wild ordinary残余块、原m非半单方向，以及任意共享study-p的复合division群真mixed jets。支持的两个quadratic投影不代Galois自扭，固定有限批p同时可解不代无穷多个原值非零，两个不同affine类也可同时零。
 
-新f4d98c13/540b7ae3 R1已由root全文接读：两不同primitive源的共同自由cusp图用真实相反dyadic signs分解，精确高/低prime行像与unitlog线性界。它未加实际SS/marked约束，不能代原M′；H/log亦经global全文接读，#85评论7475574662已归先。
+## 实际同步与规则读点
 
-共同S_X的joint有限环余核与两原标记的同一rational χ137几何下降均已登记；χ73(p)不应被误加到共同G137源。后续重点是原两个affine坐标的横向算术兼容和指定relative partial-divisor供给，不把每p可解或未控巨大L视为完成。
+公库08:23本机fresh partial clone和actual pull至d48ea42d，own-H精确一致、双README pins未变。私库07:26本机成功后反复pull超时；已授权只读Actions47776956829/job146486400011于08:06:18 actual pull私库e9a5a9a3成功，private pin未变；该runner decoded log SHA256 d8dc13b3680b939c24986660353b8119801eeeb5db4ed1688d9e5df5550f4172。08:23本机私库partial clone发生index-pack故障，08:28终端offline；所有稿保存在本会staging/V8，恢复即重建partial checkout并actual pull。API从不计pull。
 
-## 同步、故障与规则读点
+R182提交成功后#85内容写403 secondary-rate；08:36及08:48退避重试仍403，精确评论文本已缓存待补。继续退避及数学推导，不把待评论记成已发布。每次actual pull比较三pins，有变先只读diff并立即执行；至少每小时尝试两库实际pull，环境离线时继续已授权runner同步。
 
-历史actual pulls与Actions receipts在归档；只读runner确曾拉两库，API从不计actual pull。07:26本机两库实际pull成功；07:44恢复后workspace满，仅移动本会fresh clones到可用/tmp，公库继续native；私库本次pull超时，旧成功仍07:26:26。07:48与07:51两次结论推送各遇两次非快进，均立即pull --rebase后非force推成功；07:52执行器换钥掉线，immutable SHA逐文件核回后继续API，07:58再次partial clone并actual pull公库至d6d5d9d4、rules未变，已回native；私库native pull再次180秒超时；已授权只读Actions run47776956829/job146486400011成功，public actual pull1964afe0于08:04:37、private actual pull e9a5a9a3于08:06:18，全部rules pins不变。runner decoded log SHA256 d8dc13b3680b939c24986660353b8119801eeeb5db4ed1688d9e5df5550f4172。08:23本机公库重新partial clone并actual pull至d48ea42d，own-H精确一致；私库本机完整历史partial clone遇index-pack故障；08:28终端离线，完整R182稿已缓存，按三rule/own-H门以非force API续交（不计actual pull），恢复后再实际同步。
-
-#85限流后已补7475255902（R177/R178及cusp纠错/7c归先）、7475283648（Euler）、7475341249（mask）、7475435906（双星）、7475513907（共同图）。#84/#86于07:41评论仍163/97无增量；07:50读#85增量含f4新结论。每小时尝试两库实际pull、每次pull比较三rule pins，有变先只读diff立即执行；只读API不是pull。
-
-token仅临时CLI；H<10KB，单MD<100KB，log条目≤5行；无可重算输出入库。自己的全部研究材料都在本会子目录。
+token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；无可重算输出入库。自己的全部研究文件在本会子目录。
 
 - public_read_commit: d48ea42d864ed2839502a028490c4991196232a7
 - private_read_commit: e9a5a9a3685a6324121dc411dc3730578111007f
@@ -59,4 +55,4 @@ token仅临时CLI；H<10KB，单MD<100KB，log条目≤5行；无可重算输出
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 08:06:18 UTC (GitHub Actions run47776956829)
 - public_pull_observed_utc: 2026-12-07 08:23:22 UTC
-- public_api_read_commit: 66500dc25db275c4a39024c7ffa62b08faf5f014
+- public_api_read_commit: 2036c31da7584fc71af1675b1a25682eb4402dd5
