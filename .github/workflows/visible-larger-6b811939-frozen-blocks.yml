@@ -1,0 +1,100 @@
+name: Larger whole frozen metric with meridian block refinement
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-frozen-blocks.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_clock_frozen_blocks.py'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_clock_residual_spectrum.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole-frozen-refinement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p topics/visible-flex-larger-amplitude/work
+          git fetch --filter=blob:none --depth=1 origin 15c1c6ad493be50738304c8eb8ff91224a6e3594
+          git pull --rebase origin main
+          git rev-parse HEAD | tee topics/visible-flex-larger-amplitude/work/read-commit.txt
+          git diff 15c1c6ad493be50738304c8eb8ff91224a6e3594 HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee topics/visible-flex-larger-amplitude/work/rules.diff
+          test ! -s topics/visible-flex-larger-amplitude/work/rules.diff
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: larger-physical-clock-frozen-refinement
+          run-id: 47737425084
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: topics/visible-flex-larger-amplitude/work/parent
+      - name: Verify the literal entire fixed metric and completed parent
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,sys,numpy as np
+          sys.path.insert(0,'computations')
+          from larger_clock_frozen_metric import validate_metric
+          expected={'frozen-second.npz':'17a6fd2a9cdbf943c17a508a62db6453c0c6b18adb7f782c59d0ffdd7e810d7e','canonical.npz':'9ece4b3a46aab2af4c5550c34d7d217fbb74041518a7ef7fc7c358fee3323129'}
+          for name,digest in expected.items():
+              p=Path('work/parent')/name
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==digest,name
+          with np.load('work/parent/frozen-second.npz') as a,np.load('work/parent/canonical.npz') as b:
+              assert np.array_equal(a['pin_frequency'],b['frequency'])
+              assert np.array_equal(a['pin_coefficient'],b['coefficient'])
+              digest=validate_metric(a['pin_frequency'],a['pin_coefficient'])[2]
+              assert digest=='3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474'
+              print('Exact parent and complete 1925-frequency metric:',digest)
+          PY
+          python computations/larger_clock_residual_spectrum.py work/parent/frozen-second.npz | tee work/initial-spectrum.json
+          python computations/larger_clock_frozen_blocks.py work/parent/frozen-second.npz --out work/unused.npz --ns 160 --nq 8 --nt 3 --operator-check-only | tee work/operator.log
+      - name: Refine every world coefficient against the identical complete metric
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v python -u computations/larger_clock_frozen_blocks.py work/parent/frozen-second.npz --out work/block-first.npz --ns 160 --nq 8 --nt 3 --passes 3 --max 18 --lsmr-max 350 --relative-floor .00001 --fine-over 2 2> work/first-resources.log | tee work/first.log
+          python computations/larger_clock_residual_spectrum.py work/block-first.npz | tee work/first-spectrum.json
+          python computations/clock_full_gram_bound.py work/block-first.npz work/parent/canonical.npz --radial 8192 --epsilon .000001 | tee work/first-continuous-gram.log
+          LARGER_BOUND_UNITS=$(python -c "import pathlib,re; s=pathlib.Path('work/first-continuous-gram.log').read_text(); print(re.search(r'relative Gram < (\d+) /',s).group(1))")
+          if [ "$LARGER_BOUND_UNITS" -gt 10 ]; then
+            /usr/bin/time -v python -u computations/larger_clock_frozen_blocks.py work/block-first.npz --out work/block-second.npz --ns 192 --nq 10 --nt 4 --passes 2 --max 14 --lsmr-max 500 --relative-floor .00001 --fine-over 2 2> work/second-resources.log | tee work/second.log
+            python computations/larger_clock_residual_spectrum.py work/block-second.npz | tee work/second-spectrum.json
+            python computations/clock_full_gram_bound.py work/block-second.npz work/parent/canonical.npz --radial 16384 --epsilon .000001 | tee work/second-continuous-gram.log
+          fi
+          python - <<'PY'
+          from pathlib import Path
+          import numpy as np
+          with np.load('work/parent/frozen-second.npz') as a:
+              for path in sorted(Path('work').glob('block-*.npz')):
+                  with np.load(path) as b:
+                      for key in ('pin_frequency','pin_coefficient'):
+                          assert np.array_equal(a[key],b[key]),(str(path),key)
+          print('Every actual successor retains the same entire metric arrays')
+          PY
+          sha256sum computations/larger_clock_frozen_blocks.py computations/larger_clock_residual_spectrum.py work/*.npz work/*.json work/*.log > work/hashes.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-whole-frozen-block-refinement
+          path: topics/visible-flex-larger-amplitude/work/
+          retention-days: 30
+          if-no-files-found: error
