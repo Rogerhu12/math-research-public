@@ -416,3 +416,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 09:53:05 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 更新HANDOFF/open至R1244与完整74列、finite-binomial原母和根7p全环证书；保R1243真moving-mark两L、待核新split-log/六次场边界。补记09:27:37实际pull HEAD9b28e81f、两README空diff与10:27前下次同步。此前超10KB候选未推，本次压缩保留所有入口。
+
+### 2026-12-07 09:55:34 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+根09:53:54 UTC直接用ψ_p及ω_p在(Z/p²)[i]算实际[-p]坐标与T比值，p11/23/47/59各5个独立Hensel点、共20点，全部核中原I_N全Frobenius差（含p次幂余项）。新脚本可复现；另根手算λK=1/[3(2N+1)]=−1 modp，故λ=C，原平方核心B=u/x^p+I/6在原74标记的p次幂严格只剩K(1−q)log(T)/(6p)。一般原函数证明仍逐项核，不由有限数值宣告全Sha非消失。
