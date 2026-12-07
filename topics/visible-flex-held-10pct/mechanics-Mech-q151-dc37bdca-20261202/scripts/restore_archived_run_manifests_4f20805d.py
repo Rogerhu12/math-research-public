@@ -113,8 +113,66 @@ def check_export_manifest_outputs(task, root, relative, records, manifests):
             raise ValueError("Restored result differs from its original manifest: " + item["path"])
 
 
+def restore_catalog_locations(task):
+    """Restore eight immutable bookkeeping catalogs before their original validators run."""
+    source = "1256228ff0ef0bd5dffff5566b4d5afb287d76b3"
+    entries = (
+        ("results/source_receipts/archived_completed_transport_and_publication_reports_288_02_4f20805d.json", 99284, "11c871eb8cca76a09a27c7f242ce30e65cde604d47c71c5cc318282cfd35bb60", "1ec96062bc72563473203d3f5ebf792f087fccf5",
+         583, "7b31ab72ab1295f7bdd132cff74c11d4aa3316d77c7b5e547399bc417a348dfe", "d6ea81ba033663bc58b81204f26ae149b8b674fc"),
+        ("results/source_receipts/archived_completed_transport_and_publication_reports_288_01_4f20805d.json", 94112, "63c6a6601e8b1bf8c4a2f0b586069d72850cb8a9b68def595d643490b4cc4521", "d301913c60470890c44d907db23a8d62d0e9a574",
+         583, "d6c1a192b9b6eaf8f5ca7596ed89204c7b134e19c9ff20b4e721fbcdc4c58149", "8e0b153d6a41a1c21d99cadb4afd77446a5de99f"),
+        ("results/source_receipts/archived_completed_corrector_cache_read_receipts_4f20805d.json", 90118, "9e09a8c2fcd08b7b25a6b94091fb7e3306b0a5e262238f7f8dbf28e58f900ca4", "45d0489887d7ad4d10a884dddcf13b696f3ffc67",
+         572, "fff779dbffc5c6fe5e54e8e69d970c84f13d86e4dd3cbe926d02ed46ca419951", "b461d221085ed94b1b7ddf2fb965ce45f1a5c6df"),
+        ("results/source_receipts/archived_completed_run_operations_and_merge_receipts_4f20805d.json", 97391, "73079e332a121626045735b224f3dc5fbd452ea123296d444a3630a2c7464b95", "8ba9e4ebb568b801bf1620e470f2d55d1a5ef18b",
+         576, "c21bb204609b2edb4006e144fe48c1b5cf31e8cf3f63d5eb96fb51317dce43bb", "bf05a5a855e356bc1e7678053628514466a682a0"),
+        ("results/source_receipts/archived_completed_native_capture_environments_01_4f20805d.json", 52792, "20f541f9dfd15027721cb43c579a741a709a8dcc2543ab58ddac85c3e416ba98", "56bd972b8d9cb9922cdc659c1d929e0942449810",
+         573, "3e13eea5e6bffab138e0185fb93866ac70b25ffb1bd5b874df7711fdc2f47e6c", "eb48b31e1749cbb99ff2ebcdddd72c83430e261c"),
+        ("results/source_receipts/archived_completed_native_capture_environments_02_4f20805d.json", 52985, "b763b4cdf2db9144e5ded88c6a19f66d20aad4d75f76d6b47e5d8811a0a3d88f", "8eee739489d1f17a3d33e1598a37cb6121bd6b9f",
+         573, "510b168de02b74e534490e8ab0077789002778f72730f8ebaa63b859816eaacd", "fc4ce93eb00af5f05be96b3ae7afa69ab8689d4c"),
+        ("results/source_receipts/archived_completed_native_capture_environments_03_4f20805d.json", 53115, "739aac65d0c1cff9953d3d3c9b32414c14b54668fef722011ea6f2c4d2464b5d", "b6b01a940194506e179d8d204c8e2916020c3137",
+         573, "e62c3b2f0c0571ce1160a1b26b4709ecffddab4f0c7be17488ccdc579afb35f0", "42edf76c48eb82dc679e1816656a0cc5b24cf8c3"),
+        ("results/source_receipts/archived_completed_265_reference_copies_4f20805d.json", 79648, "1d77efaa64f25698aef960e3d7df4b40ee19d3fa8dede086cf66e415bf587aaf", "d3ef6a61053b364a149ef63c8bf9c9bc3eaabde5",
+         563, "d5237252e2b1c987fe9da5cff461e8e17dc076e37476e3ff54ee65f2a28a094d", "50b22e652fb5d59b90ed8cd69023d092b5966792"),
+    )
+    root = Path(git(task, "rev-parse", "--show-toplevel").decode().strip())
+    relative = task.relative_to(root).as_posix()
+    for directory in (task / "results", task / "results" / "source_receipts"):
+        if directory.is_symlink() or not directory.is_dir():
+            raise ValueError("Different recovery catalog parent directory")
+    pending = []
+    def identity(raw):
+        return (len(raw), hashlib.sha256(raw).hexdigest(),
+                hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest())
+    for name, size, digest, oid, psize, pdigest, poid in entries:
+        path = task / name
+        if path.is_symlink() or (path.exists() and (not path.is_file() or path.stat().st_mode & 0o111)):
+            raise ValueError("Different recovery catalog file mode: " + name)
+        if path.exists():
+            measured = identity(path.read_bytes())
+            if measured == (size, digest, oid):
+                continue
+            if measured != (psize, pdigest, poid):
+                raise ValueError("Changed recovery catalog or location record: " + name)
+        pending.append((name, size, digest, oid))
+    if not pending:
+        return 0
+    if subprocess.run(["git", "cat-file", "-e", source + "^{commit}"], cwd=root,
+                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode:
+        git_transfer(root, "fetch", "--filter=blob:none", "--depth=1", "--no-tags", "origin", source)
+    git_transfer(root, "restore", "--source=" + source, "--worktree", "--",
+                 *(relative + "/" + name for name, _, _, _ in pending))
+    for name, size, digest, oid in pending:
+        path = task / name
+        if path.is_symlink() or not path.is_file() or path.stat().st_mode & 0o111:
+            raise ValueError("Restored recovery catalog has different mode: " + name)
+        if identity(path.read_bytes()) != (size, digest, oid):
+            raise ValueError("Recovery catalog differs from the immutable original: " + name)
+
+    return len(pending)
+
 def main():
     task = Path(__file__).resolve().parents[1]
+    restored_catalogs = restore_catalog_locations(task)
     receipts = task / "results" / "source_receipts"
     catalogs = (
         ("archived_run_manifest_bodies_4f20805d.json", "q151-exact-git-manifest-recovery-v1", "run.json"),
@@ -239,6 +297,8 @@ def main():
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     catalogs += (("archived_completed_launch_sources_300_to_306_4f20805d.json",
                   "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
+    catalogs += (("archived_completed_launch_sources_307_to_310_and_313_4f20805d.json",
+                  "q151-identical-reference-copy-and-publication-sources-v1", "completed_publication_transaction"),)
     for filename, schema, member in catalogs:
         registry = receipts / filename
         if not registry.exists():
@@ -248,6 +308,7 @@ def main():
             raise ValueError("Different registered source timing and cache reports")
         if member == "completed_publication_transaction":
             registered_digests = {
+                "archived_completed_launch_sources_307_to_310_and_313_4f20805d.json": "b7e1e90ae204adfd009152bd7d8d813213f71daf2d891a8818337fcb5c1c3db1",
                 "archived_completed_launch_sources_300_to_306_4f20805d.json": "ea0050a1fe66d2054443ae71be9326109597b1f7ea41af5fdf9af9af2cf28566",
                 "archived_completed_publication_sources_271_to_293_4f20805d.json": "b6b46732e1434f0305b2db880ae2f8c8de5351c8e05b3e12877e7a7d56b81738",
                 "archived_completed_rules_transport_18_to_38_4f20805d.json": "77209bd910862994d93082d918f4d7709425e10d177c728e435a9e5165f9356f",
@@ -407,7 +468,7 @@ def main():
                 original_sources = (isinstance(batch, str) and batch.isdecimal() and 246 <= int(batch) <= 293
                                     and name.name == "public_batch_" + batch + "_sources_4f20805d.json")
             if item.get("record_type") == "completed_launch_source":
-                original_sources = (isinstance(batch, str) and batch in {"300", "301", "302", "303", "304", "305", "306"}
+                original_sources = (isinstance(batch, str) and batch in {"300", "301", "302", "303", "304", "305", "306", "307", "308", "309", "310", "313"}
                                     and name.name == "public_batch_" + batch + "_launch_sources_4f20805d.json")
             workflow_census = (item.get("record_type") == "workflow_census" and name.parent == Path("results")
                                and name.name in ("extension_workflow_census_0133_4f20805d.json",
@@ -953,6 +1014,7 @@ def main():
                           restored_original_coarse_readbacks=restored_readbacks,
                           restored_original_relative_links=restored_links,
                           restored_original_progress_bodies=restored_progress,
+                          restored_bookkeeping_catalogs=restored_catalogs,
                           verified_registered_bodies=len(records), immutable_donors_needed=len(sources),
                           immutable_donors_fetched=len(missing), numerical_recomputations=0)))
 

@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free-local-neighbour-fields-and-current-material-trials",
+  "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free_two_local_neighbour_fields_after_the_411_continuations_4f20805d.json",
+    "--plan-sha256",
+    "3f756f760f126bf2553c9c2444a4c7d9f7a75bf184bbf7226af814b137d38b07",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

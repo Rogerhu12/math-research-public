@@ -1,0 +1,95 @@
+{
+  "reader_case": "read-H080-soft-free-local-neighbour-fields-and-current-material-trials",
+  "cases": [
+    {
+      "target_degree": 275,
+      "unbound_template": [
+        "parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "ed7561839d6a186646c91b88ea53cb8cf2b26a3fcdb07d95e01cca3d00f10ed4"
+      ],
+      "unbound_template_ref": "057fb966b8e2a7e147fa90a6c416ceb372fee481",
+      "unbound_plan_canonical_sha256": "e57512c3598313fbea05374e0cfd2df0919194608b9a181a02f9c71ffa9c0f0a",
+      "worker": [
+        "scripts/contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+        "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b"
+      ],
+      "candidate_helper": [
+        "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+        "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+      ],
+      "source_kernel": [
+        "scripts/contact_parent_stream_rule_4f20805d.py",
+        "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+      ],
+      "producer_plan": [
+        "parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd"
+      ],
+      "producer_job": [
+        "parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d_job.json",
+        "2f70e87d5b0c729633610776e4b08c6913c2d0de23916f9c4db7a6fdf9231109"
+      ],
+      "expected_execution": [
+        47884930542,
+        146859511926,
+        "661bde743a4a539f6dc70f454660de14e2bdf351"
+      ],
+      "solver_step": "failure",
+      "original_manifest": null,
+      "archive": {
+        "run_id": 47884930542,
+        "job_id": 146859511926,
+        "source_commit": "661bde743a4a539f6dc70f454660de14e2bdf351",
+        "archive_id": 16112836014,
+        "archive_name": "q151-extension-47884930542-1-H080-soft-free-load-275-from-the-verified-3023-field-at-270",
+        "archive_bytes": 477108,
+        "archive_sha256": "e2a1be1c199aa709f2c23902e200d6862ae03d3e09a39b96b8e7d2e2c1071b78"
+      }
+    },
+    {
+      "target_degree": 265,
+      "unbound_template": [
+        "parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "008073ad659939a780ffbf195cfddf40f49cb51b7284721c805a3057ec1d8442"
+      ],
+      "unbound_template_ref": "057fb966b8e2a7e147fa90a6c416ceb372fee481",
+      "unbound_plan_canonical_sha256": "22cd378c2ec689ce8289c0908e1f4107968eaf0455e89009455304524c8e840e",
+      "worker": [
+        "scripts/contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+        "2d16026663cf343eb88b81f3fd59ac8bedd7e1a2a5dd4f3a5ee75fe6e7afe74b"
+      ],
+      "candidate_helper": [
+        "scripts/contact_H080_3011_true_trials_on_shared_material_tiles_4f20805d.py",
+        "b4579b5744e82cf60c4d1790c5ff9199602f740c562b67a5335665fd951a8f8e"
+      ],
+      "source_kernel": [
+        "scripts/contact_parent_stream_rule_4f20805d.py",
+        "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+      ],
+      "producer_plan": [
+        "parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+        "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504"
+      ],
+      "producer_job": [
+        "parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d_job.json",
+        "c798df7711d5a8c190dfea25974541b776590dbb8bf0b74c80b3a4f0b4d432a6"
+      ],
+      "expected_execution": [
+        47884930542,
+        146859511917,
+        "661bde743a4a539f6dc70f454660de14e2bdf351"
+      ],
+      "solver_step": "failure",
+      "original_manifest": null,
+      "archive": {
+        "run_id": 47884930542,
+        "job_id": 146859511917,
+        "source_commit": "661bde743a4a539f6dc70f454660de14e2bdf351",
+        "archive_id": 16111977113,
+        "archive_name": "q151-extension-47884930542-1-H080-soft-free-local-unload-265-from-the-verified-3023-field-at-270",
+        "archive_bytes": 477303,
+        "archive_sha256": "c1bef9d2d5f3b893d93843b195671d5c4e67985415e691c4a90196c0e3eb12ea"
+      }
+    }
+  ]
+}

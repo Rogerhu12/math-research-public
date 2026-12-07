@@ -1,0 +1,22 @@
+{
+  "name": "H020-soft-free295-finish-current-short-trials-and-paired-4096-work",
+  "script": "contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.json",
+    "--plan-sha256",
+    "4e108fd117f18510f148eb2540cd92b668f1e369a6fee93ce564871724e0ab06",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

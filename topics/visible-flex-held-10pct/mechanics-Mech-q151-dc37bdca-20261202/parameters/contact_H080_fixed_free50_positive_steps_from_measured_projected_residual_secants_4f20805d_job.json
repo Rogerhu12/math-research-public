@@ -1,0 +1,20 @@
+{
+  "name": "H080-fixed-free50-from-13-steps-and-2175-tiles-with-total-gradient-secants",
+  "script": "contact_fixed_free_positive_material_steps_from_measured_projected_residual_secants_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_free50_positive_steps_from_measured_projected_residual_secants_4f20805d.json",
+    "--plan-sha256",
+    "08900b6e63cc7f8a3ed5ba2dc6d421dce65ae41d6fe83e1b340df04e4430f2c1",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

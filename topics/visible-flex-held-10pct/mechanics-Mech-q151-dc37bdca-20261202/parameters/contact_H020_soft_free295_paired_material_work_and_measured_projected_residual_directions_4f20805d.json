@@ -1,0 +1,32 @@
+{
+  "original_worker": [
+    "scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+    "ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4"
+  ],
+  "original_request": [
+    "parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+    "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46"
+  ],
+  "original_job": [
+    "parameters/contact_H020_soft_free295_continue_the_current_short_step_after_672_tiles_4f20805d_job.json",
+    "bdb665835b3c94b2e37964bc3ea7836874b3d09c2ca7a4f335f313d502019897"
+  ],
+  "earlier": [
+    "results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/current_H020_free295_material_state_and_search.json",
+    "fc27278474ac446490ef2e7bb9c89bfd650bbd35d0cbbf5b64b1e2cdff745a3c"
+  ],
+  "expected_execution": [
+    47872223732,
+    146814598010,
+    "fc5b9b185a183d7d149b618a6ce1859316ca4aed"
+  ],
+  "paired_source": [
+    "scripts/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+    "9012c6ed0871d467670c2100ae6b7cf89d668409588bd79196f0e4d63300f2b8"
+  ],
+  "measured": [
+    "results/runs/47937256271/extension-1-receive-four-original-438-held-field-json-members/output/current_H020_free295_material_state_and_search.json",
+    "74a0eaee9e5c1df6262836bb4ea5bde990f366a2824bb871c0618294ba596ed0"
+  ],
+  "paired_archive": null
+}
