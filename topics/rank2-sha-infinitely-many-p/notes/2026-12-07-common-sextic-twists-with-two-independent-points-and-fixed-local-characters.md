@@ -62,3 +62,35 @@ The smooth projective plane cubic $C_t:Z^3-c^2X^3=(c^2-1)sW^3$ over $\mathbf Q(t
 On $C_c$ put $x=X/W$, $z'=Z/W$ and $d=x^3+s$. On the cover $w^2=d$, the two maps $(x,w)$ and $(z',cw)$ to $E_s$ give sections of its quadratic twist by $d$ over $\mathbf Q(C_c)$. The poles of $x$ and $z'$ are exactly the same three simple points at infinity. The cover is geometrically integral since $d$ has odd pole orders. Both maps are nonconstant of the same degree. As in the sextic construction, an integral relation forces equality up to sign and a constant torsion point, and their common pole support forces this translation to be zero. The coordinate functions $x$ and $z'$ are distinct on the smooth plane cubic. Thus the sections are independent. The twist has zero trace because the cover ramifies and has quadratic monodromy. Specializing at points of unbounded height on $C_c$ gives both independent points over $\mathbf Q$. Each fixed squareclass occurs finitely often by Faltings applied to its double cover of the genus-one curve ramified at the poles. This reciprocal construction does not impose the local conditions of the common-twist construction.
 
 The existing labels in R1217 have $AB=-2$ times a square, outside the two cases just proved. In all the constructions new ramified primes may enter the global conductor. A comparison of the new test vectors and distributions at those places, and a proof of the infinitude of nonvanishing at distinct descent primes, are additional requirements for the original problem.
+
+## What the original spherical correspondence at seven does after a common twist
+
+Consider the original ordered pair $E_{24},E_{-3}$ of [R1211](../results/R1211-the-e24-e-minus3-pair-and-all-36-rational-labels-after-one-seven-neighbor.md). Its character ratio is the quadratic character $\tau_{-2}=\chi^{\rm Dir}_{-2}\circ\mathrm N$. Twisting both curves by the same fixed sextic parameter leaves this ratio unchanged. The following assertion applies whenever the proposed new sections are genuine unary toric eigenvectors on the common physical lattice, the new level is prime to seven, and the standard spherical correspondence is used at seven. The rank construction makes no assertion about the existence of a specified common physical realization at any newly ramified prime.
+
+Write $W$ for the resulting actual ordered Weyl coefficient, $\lambda=2+\sqrt{-3}$, and $U_zW(v)=W(zv)$. On the old places the norm-one action associated with $\lambda/\bar\lambda$ on the matrix coefficient is given by the ratio of the two characters. The product of its local multipliers equals $\chi_{-2}^{\rm Dir}(7)=-1$, by reciprocity, just as in R1211, §1. Extra ramification coming from the common twist cancels in this ratio. Hence
+$$
+ U_{\bar\lambda}W=-U_\lambda W .
+$$
+Write $B_W^\pm(s)$ for the two ordinary weight families of [R1191](../results/R1191-the-four-real-sources-mehler-transform-and-two-cm-weight-directions.md), and put $m(W)=B_W^+(0)=B_W^-(0)=(1-V_p)\Theta_W$. Use a fixed split ray for the entire tame level. The normalized split-prime Hecke formula for the complete correspondence at weight $1+s$ is
+$$
+ T_7B_W^\pm(s)=B_{A_7^\pm(s)W}^\pm(s),\qquad
+ A_7^+(s)=\langle\lambda\rangle^sU_\lambda+
+            \langle\bar\lambda\rangle^sU_{\bar\lambda},\qquad
+ A_7^-(s)=\langle\bar\lambda\rangle^sU_\lambda+
+            \langle\lambda\rangle^sU_{\bar\lambda}.
+$$
+This is the weightwise identity before differentiation in [R1196](../results/R1196-finite-marked-cm-detection-and-the-actual-one-hecke-boundary.md), also written as the operator $A_q^\pm$ in [R1218, §4](../results/R1218-the-ordered-two-step-trace-at-37-kills-each-toric-first-derivative.md). For the present ratio both full families have a common vanishing factor:
+$$
+ T_7B_W^\pm(s)=\pm
+ \big(\langle\lambda\rangle^s-\langle\bar\lambda\rangle^s\big)
+ B_{U_\lambda W}^\pm(s).
+$$
+Thus every first derivative of $B_{U_\lambda W}^\pm$ has zero coefficient in the full sum at $s=0$. The derivative of the minus family minus the plus family is precisely
+$$
+ 2\log_p(\bar\lambda/\lambda)\,m(U_\lambda W).
+$$
+The derivative of the weight-dependent operator itself cancels on taking this difference since the two weight-zero forms are equal. The formula holds after any fixed marked evaluation. In the Iwasawa coordinate $(1+p)^s-1$ divide by $\log_p(1+p)$.
+
+There is a separate constraint on the contribution of a single ordered pair in a leaf. By the actual Mehler computation R1191, (3) and §4, its two evaluations have factors $F(0)J_G(s)$ and $G(0)J_F(s)$ respectively, with the specified periods and weight powers. If the two sources correspond to curves of positive rank, both masses vanish by the CM rank-zero theorem and both families vanish identically at this evaluation. In the original calculation, only $(E_{96},E_{-12})$ can supply a nonzero product in the unramified weight-zero forcing term. The four pairs of [R1217](../results/R1217-only-four-rank-zero-pairs-survive-the-original-seven-neighbor-test.md) describe the possible ordered constituents of individual neighbors. They are not four independently variable characters of a triple product. Their coefficient product has squareclass $-2$. A common rational sextic twist multiplies this product by a square. Passing to the rational $3$-isogenous curve in either slot can only further multiply the squareclass by $-3$. The resulting squareclasses $-2$ and $6$ do not meet the two special reciprocal cases above.
+
+Consequently replacing the two ranks in an individual ordered pair cannot transfer the nonzero spherical mass to either of their first derivatives. A new linear relation on specified marked leaves with a separately evaluated right side, or a genuine non-spherical operator with such a comparison, would add information beyond this complete Hecke sum. The displayed identity determines its entire linear term even if every newly ramified local vector has been identified.
