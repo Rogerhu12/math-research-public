@@ -102,6 +102,36 @@ At .80 the retained thirteen-mode Newton residual was below 3.2e-10, but the com
 ~~~json
 [0.8,0.3473393266749618,0.1740640242918235,0.12908204224981915,0.08121493479323405,0.07308640687811263,0.05823536798639768,0.05919804816932153,0.04726381697324228,0.04049797545348583,0.03664139794264349,0.024840020831808602,0.010216406945033587]
 ~~~
-The three-file partial artifact16067340487 has ZIP bytes4610 and SHA256 fba2b8b370f0d33faee42c6689d9d77863b9007f7cfa5be3013f45766f6ea89c. The J17 job in the same run was still running when this section was written; no unreturned result is asserted.
+The three-file partial artifact16067340487 has ZIP bytes4610 and SHA256 fba2b8b370f0d33faee42c6689d9d77863b9007f7cfa5be3013f45766f6ea89c. The J17 job was still running when the preceding section was written; its subsequently completed return is recorded below.
 
 Every amplitude solve and every J comparison above refits W and the whole cap mixed data. They are design comparisons, not a fixed-entire-metric refinement sequence. They do show which error is hidden by retaining finitely many mixed rows. Pure material phase of an unmarked mirror body still has zero image-quotient displacement; a genuine moving window or a justified fixed grip on this same solved body is required as well.
+
+
+## Actual J17 return and the fixed-metric continuation input
+
+The same public run47834789779 has now completed J17 job146682710628. Its actual pull/read was7138d860c096bccedf54b57a971c4fd7a4cec9ad, with all three README differences empty. It ran
+
+~~~sh
+node r389_receiver_cold.js --j 17 --n 1024 --nr 25 --steps 640 --amp 0.03,0.20,0.38,0.54,0.64,0.72,0.80,0.86 --worldQ 1024 --worldSteps 1600 --worldNr 31 --capSteps 500
+~~~
+
+Exactly six stages returned. The initial evaluation for .80 triggered the positive-hoop/curvature guard and the process exited1 at14:20:35 UTC; .86 was not evaluated. The three-file partial artifact16068942411 has ZIP bytes4732 and SHA256 dfbbe26c1e275eadee6a08d4941f92bd2984c43f23810fa668edd21ff06d4009.
+
+| Amplitude | W | Whole finer waist mixed | Material ratio | Cap Gram | Shoulder Gram | Sampled C D |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.030000000000 | 0.43835890621 | 9.2838006171e-11 | 0.0068866229722 | 9.1667811574e-12 | 1.7385926496e-10 | 6.6833665024 |
+| 0.20000000000 | 0.43842010426 | 2.3335202767e-10 | 0.045951768338 | 9.2470741468e-12 | 1.4242940314e-9 | 7.1147308737 |
+| 0.38000000000 | 0.43858546858 | 6.3258537316e-7 | 0.088091842318 | 1.2273811031e-10 | 4.6086557903e-9 | 7.5782011332 |
+| 0.54000000000 | 0.43882287331 | 0.00063204883100 | 0.12711156316 | 1.9491716130e-8 | 7.7660426384e-7 | 8.7368459331 |
+| 0.64000000000 | 0.43901574382 | 0.0061931627179 | 0.15264033471 | 3.3740861111e-7 | 0.000011211390520 | 12.746584078 |
+| 0.72000000000 | 0.43921113291 | 0.059575519132 | 0.17394352639 | 0.0000013167996352 | 0.00033058819760 | 21.114468692 |
+
+At .64 and .72, the retained Newton residual also failed to reach the requested stopping level: its final Euclidean norms were 1.9486239465617617e-6 and 1.4270095518837572e-5. These are not projected zeros. For .54, all seventeen retained rows have magnitude below2.45e-10, while the whole sampled mixed tail is .0006320488309979811. The actual sampled cap/shoulder principal curvatures are2.844428467535535/3.1045132062502785 and the three waist correction peaks are[9.978909254471091e-9,.000010968876881719668,.0000023055590679684745]. The cap second-jet correction is .000023787446447431915. Its sampled shoulder Gram 7.766042638417384e-7 is below1ppm, but this single sampled corrected surface has only .12711156316426056D material witness and a nonzero seam-correction defect. It is not the topic solution.
+
+For the next, different numerical question, freeze the complete radial word with W=0.43882287330679576. The independent source definitions and every other scalar in the original word remain unchanged. Take this actual .54 cap mixed vector as an initial extrinsic iterate:
+
+~~~json
+[0.54,0.16706569700221652,0.05997188227419034,0.03395051363540549,0.02191823075519221,0.013314110534301201,0.008181310895897007,0.004900836979687151,0.0032235497863540206,0.002163883956785193,0.001463601175316223,0.0009409100054854511,0.0005220393290653009,0.00026130911845602373,0.00013409028738636184,0.00006462564646995348,0.000022884920644528464]
+~~~
+
+With this entire metric fixed, all cap mixed coefficients, including the first one, may be unknown coordinates of the immersion. Their change in a full boundary solve changes the immersion rather than the metric. Testing that solve at increasing angular and radial orders can therefore address a genuine fixed-g closure question. It does not remove the separate macro material and positive image-displacement tasks. The J5/J9/J13/J17 amplitude designs above, where W was itself refitted, remain design comparisons only.
