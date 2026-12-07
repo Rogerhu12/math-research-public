@@ -1,0 +1,13 @@
+{
+  "phase": 0.95,
+  "source": "955b80ad7e55a9885b2dd63d648b2254c2bc4340",
+  "material": "original fixed asymmetric strongcut and return",
+  "saved_world": 16011977451,
+  "validated_angular_chain_inputs": 16016492383,
+  "spacings": [
+    0.18,
+    0.115
+  ],
+  "target": "all three real physical Gram coefficients, both signed focal matrices, convex positive cap, hard and reflected ordered balls, actual hard endpoint and polar requirements",
+  "hard": "Retain all lower material jets. The native quintic Hermite repair of the six measured hard quantities uses LCM(2048,384) evaluation; free C4 Cartesian functions are multiplied by the native C2 mask with zero full two-jet at the seam."
+}
