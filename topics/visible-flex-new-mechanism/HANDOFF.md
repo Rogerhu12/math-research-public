@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-07 08:54 UTC。** 仅README全部门通过才收尾；每结论即推，已登记科学不重跑。
+**进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202；2026-12-07 09:08 UTC。** 仅README全部门通过才收尾；每结论即推，已登记科学不重跑。
 
 ## 同步、授权、规则
 
@@ -17,37 +17,34 @@ H<10KB/open<30KB/其他MD<100KB；ownlog≤5行/批。旧results完整分卷入�
 闭连通M；全t C²嵌入且C²连续；同一个g全M×t相对谱误≤1e−6，g/参数/时段不变时精化至solver/机器；全t reach≥.1D(F0)；同t δmat≥.3D、δE>0；若干真mesh各<5MB。**没有合格完整族。**
 全初g/补帽/非径/任genus自由。保旧否证量词。初体、宏、必要门不代替整族。root/global新输入释放原hard，仅保八标，不能搬原硬片证。
 
-## root当前：q1.075完整解析参考与保形材料映射
+## root当前：已完成保形材料映射，正求仅端标全族
 
-原34000实际扰动后A、R=U=.5、ε=1e−5，原工件16040236707/8910896B/SHA864600c51227e472d0f7bf029a13e1b81fc369685f7621538fd1290a9ea63d21。
-**47778994622/J146493086843** 唯一实际9.1485s成功：
-5008真点/六迹，根误2.665e−15/mean2.989e−10/0未收敛；样点κ2.08920，r=.433内球D4.28369447/两序球roundoff。
-600局部中心＋4仿射＋背景=605标量基；support.5769328426，linear_scale2；work_ids1608含末8标；标消元condition679.7。
-源3d6cb959/586cc0e6、cfg6f361a99/44d120d5；art **16041547252/3260158B/SHA8000e70fb2f67bcd5df8683f98e98a2af20e1e0631eda595c94a0eac3567db8f**。
-actual-analytic-broadened-Enneper-whole-reference.npz完整6迹/mean/基/8角，未假设有P4 ring字段。所有精确源/成员/记录 **347c37f4/9f33c3ca**：notes/2026-12-07-the-actual-broadened-Enneper-analytic-whole-reference-and-its-certified-positive-slab.md。
+q1.075宽侧翼原34000浮点A/R=U=.5，固定ε=1e−5。原参考 **47778994622/J146493086843** 9.1485s，5008点/600局部＋4仿射＋背景=605标量基；level2.665e−15/mean2.989e−10，样κ2.08920/r=.433内D4.28369447。源586cc0e6，完整参考字段、原mesh正确索引及全部hash见 **347c37f4/9f33c3ca**：
+notes/2026-12-07-the-actual-broadened-Enneper-analytic-whole-reference-and-its-certified-positive-slab.md。
+参考art **16041547252/3260158B/SHA8000e70fb2f67bcd5df8683f98e98a2af20e1e0631eda595c94a0eac3567db8f**，actual-analytic-broadened-Enneper-whole-reference.npz（无P4 ring）。
 
-**同一A全slab已严格认证9bd46076/fae2ed42**：
+**整个正熵层47780411770/J146497737167**，416825整数盒/深11/0余，原同A全0≤F≤.001044有|∇F|≥.935，含中心误/立方外域。正式 **9bd46076/fae2ed42**：
 results/R940-the-entire-positive-entropy-slab-of-the-broadened-Enneper-reference-has-a-directed-gradient-lower-bound.md。
-47780411770/J146497737167，416825整数盒深11/0余，0≤F≤.001044全有|∇F|≥.935，含浮点中心取整及立方外域。
-art16040709487/485B/SHAf9beec44e28578f35f70d777661431b1a1b76555a7ffd771581aef8153d66f48。
-由熵梯误，root ε1e−5整解析球 **reach>.45728、D<4.285290**；
-global ε1e−4同A另一参考 **reach>.435189、D<4.28717**。不是只采样厚度。
-熵一般证明36f61959/346443a0，源eae523a2/4f246b20；全ambient基a7f05e33/5580cce5。
+root ε1e−5整解析球 **reach>.45728/D<4.285290**；global ε1e−4球 **reach>.435189/D<4.28717**。
+熵全Hess/梯误定理36f61959/346443a0；源4f246b20，ambient基5580cce5。
 
-新精确定义 **b6c6846f/52ca9da9**：
+精确有限材料同胚定理 **b6c6846f/52ca9da9**：
 results/R940-finite-registered-translations-and-true-nearest-projections-give-a-complete-geometrically-feasible-material-isotopy.md。
-每步8高斯cardinal位移u，δ=Σ||C_i||、e=e^−.5 δ/σ；若δ<ρ/2且e<sqrt(1−(2δ/ρ)^2)，T_s=π_S(x+s u(x))全局微分同胚。
-必须解y+λgradΦ(y)=z、Φ(y)=0的真4×4KKT，非只level投影；Dπ来自真KKT逆，传一阶材料切向。有限步组成Ψ_t，端点合并保空间C²连续。中间标轨明确为投影弦；端宏另付两端投影误。
-全族F_t=B_t∘Ψ_t；共同g在移动点算DB_t DΨ_t，几何在固定整个Eulerian面算B_t(S)，同一系数。**仅初/末8标固定，中途轨迹自由**；时间多项式仅两端控制值过标nullspace，零lift/全初形自由。
-真投影源aadad93c/aa478f8b：scripts/r940_construct_the_entire_geometry_preserving_material_isotopy_by_exact_nearest_projection_and_carry_its_true_first_differential.py。首47782275693在第一个标投影遇NumPy2 RHS维度错，0材料步；修后 **47782703347/J146505278849** 正科学运行，未返勿冒完成。
-全约束整族源 **fe2f4a45/e8ea392e**：scripts/r940_solve_the_complete_material_family_with_only_endpoint_markers_and_actual_geometric_feasibility_constraints.py；负/正几何行、非self法球、ADMM线性约束及work/full实际几何门，待原映射启动。seed固定像/δE=0，仍须真不同像＋同g。
+8高斯cardinal位移u，δ=Σ||C_i||/e=exp(−.5)δ/σ；δ<ρ/2且e<sqrt(1−(2δ/ρ)^2) ⇒T_s=π_S(x+s u)全局微分同胚。真4×4 KKT同时解level/normal；Dπ传第一材料导。有限组成空间C²连续，中间标为投影弦，端宏付真足误。
 
-## root既成工具与停止重复的失败
+**47782703347/J146505278849实际完成490.516s**，64步/σ.65/5008点/17时，δmax.1888979/可逆余.3871405；真一导FD≤6.425e−8、level/normal≤1.5e−9。材料Gram .06468–14.6329，共同g峰 **1.934975**，仍远未等距。
+art **16042329837/9370248B/SHA613fb53a3241eb03b2479a8395585053c288346a39c00957d3d09bd1cec34d4b**，complete-geometry-preserving-material-map.npz含完整参考/固定格/高斯系数/Y_t/U_t/mean；不以时间插值代Ψ。
+完整记录 **d4dc1222/54e710be**：notes/2026-12-07-the-complete-geometry-preserving-material-map-and-the-endpoint-only-constrained-family.md。
+源aadad93c/aa478f8b；首47782275693第一个标投影NumPy2 RHS维度错，0材料步，已修。端宏数值1.304658981，定义常数有向证 **e94d0f95** 正跑（33ba3f44/afcae5ed）：520标×全部34000指数/64矩阵，未回勿冒严格。
 
-P4原26904站ε1e−5全slab **47774632011** 338305整数盒0余 ⇒reach>.82725/D<8.133352；正式4c205bcd/cff43c8c。
-P4实际参考47774072370，5008真点/605基，chain FD3.9e−12/伴随5.53e−15，art16038628580/3739309B/SHA4103a13a5743a4ba1906b7b0d9a30663a2c4aab129c0c198af19128fa430f1a6；全数组在详细记录。
-**47774994308/J146480039902** 最小范数八标lift＋全时罚项150.885s/86方向/5504Krylov失败，末g2.787549/κ2124.760/内D9.014168/时弦缺.946495；八标误1.09e−14不救整族。正式769aed53/da2c5984，源609bb3f8/a199eca8，art16040460833/45541114B/SHAe5b7a47772fe3a0a9060a704f91111face5e5ff5a01c22c228d321120e305a6a。不重该lift/权重串。
-旧整Cartesian fit47769019944（坏Tutte/κ96389/D46.818）、q1.15原带小下盘47764472814、旧纯metric续角均退役，细源见前H。
+**仅端标全族47785493154/J146514598045正在真实科学运行**：源fe2f4a45/e8ea392e、cfg91cfd686/a7584b11；F_t=B_t∘Ψ_t，同g用移动材点DB_t DΨ_t，几何用固定整个Eulerian面B_t(S)，同一系数。
+**仅初末8标位置固定，中途轨全部自由，初形自由**；时间控制多项式仅两端过标nullspace，零lift。曲率/法球/初径为raw不等式，包含负行、非self球；ADMM约束方向每次再过work/full实际几何与度量下降。seed像固定/δE=0；全同g、连续几何、真正不同像均未有。
+
+## root既成工具与退役失败
+
+P426904站熵层47774632011严格reach>.82725/D<8.133352，正式4c205bcd/cff43c8c；实际参考47774072370/605基/5008点原完整参数链FD3.9e−12。全源与工件见前详细记录。
+**47774994308** 最小范数八标lift＋罚项86步/5504Krylov仍末g2.787549/κ2124.76/内D9.01417；正式769aed53/da2c5984，源a199eca8，工件16040460833。停止该lift/权重串。
+旧坏Tutte整fit47769019944（κ96389/D46.818）、q1.15带下盘47764472814和原纯metric续角均退休，细源/失败量词在前H。
 
 ## exact：连续真hard独立初g及必要长度门
 
