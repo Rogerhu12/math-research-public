@@ -81,3 +81,32 @@ $$
  h_3-2h_{p+2}+h_{2p+1}=0
 $$
 in the cyclotomic and anticyclotomic directions respectively. Their difference and sum prove (2). This isolates one original coefficient with fixed index prescription. Its nonvanishing across infinitely many inert primes remains open.
+
+## The full finite character functional equation removes the high coefficient
+
+For these three fixed twists one moreover has
+$$
+h_{3,j}=h_{2p+1,j}\qquad (j=1,3). \tag{6}
+$$
+Thus either one of $h_{3,j}$ and $h_{p+2,j}$, taken alone, suffices for whole primary finiteness when nonzero. In particular the native coefficient $[Y^{3(p^2-1)}]G_j$ is already such a test.
+
+Here is the comparison for all $\alpha\in\mathbb F_q^\times$, including the mixed directions where no signed main conjecture has been used. Since $K$ has class number one, every first-layer wild character of $\mathscr G$ extends to the ray group of the prime ideal $(p)^2$, trivially on its prime-to-$p$ part; equivalently the global unit group lies in the Teichmüller subgroup. Write $\chi^c(\mathfrak a)=\chi(\overline{\mathfrak a})$. The original Hecke characters of all three curves have the same conductor away from $p$. In their unitary normalization $\lambda_j=\overline{\psi_{37^j}}/|\cdot|^{1/2}$ on ideals, one has $\lambda_j^c=\lambda_j^{-1}$. The root numbers of $\lambda_j\chi$ and $\lambda_5\chi$ are equal. Indeed at a place away from $p$ the change from the original epsilon factor after twisting by the unramified local $\chi_v$ depends only on the conductor exponent and the additive character; these coincide for the two original characters. At $p$ the original unramified local characters themselves coincide: the value of each algebraic character on $(p)$ is $-p$. The archimedean types coincide, and the original global signs of the three curves are $+1$. This proves the asserted equality of normalized epsilon factors without imposing self-duality on $\chi$. The completed Hecke functional equation, followed by conjugating ideals, gives
+$$
+\frac{L(\lambda_j\chi,1/2)}{L(\lambda_5\chi,1/2)}
+ =
+\frac{L(\lambda_j(\chi^c)^{-1},1/2)}
+     {L(\lambda_5(\chi^c)^{-1},1/2)} .\tag{7}
+$$
+Both denominators are nonzero. In the common conductor lattice sum they are nonzero fixed factors times $A_5(\chi^{\pm1})$ and the normal-basis resolvent of $z$, each nonzero as shown above. This also proves this nonvanishing for every mixed character of the first wild layer.
+
+To compare (7) exactly with the two finite group ring evaluations, use the **same** complex lattice $\Omega_0\mathcal O_K$ of $E_0$ for all the Hecke sums. The distribution identity only needs the ideal characters $\epsilon_j$ and points $\Omega_0 b/f$ and $\Omega_0/p^2$; the period of the twisted Weierstrass model is never inserted into a varying character argument. The lattice grouping factor from $\chi(f)$ is common to the numerator and denominator. The factors $\overline{\epsilon_j}(p^2)$ are one since $\psi_{37^j}((p))=-p$. The remaining constants in the ratio are independent of $\chi$. The constant of each completed zeta sum is killed by a nontrivial wild character. With either of the simultaneous inverse conventions for the group ring evaluation, (7) yields
+$$
+ (A_j/A_5)(\chi)=(A_j/A_5)((\chi^c)^{-1}).
+$$
+The denominator $A_5$ is a unit in the integral group ring, as already follows from its unit augmentation. In the trivial character the equality is automatic. Character separation in characteristic zero now shows that $A_j/A_5$ is fixed by the involution $\sigma_d\mapsto\sigma_{-\bar d}$ in the **whole** integral group ring.
+
+Reduce this identity in $k[\mathscr G]$ modulo the cube of its augmentation ideal $I$. By (1) the reduction of $A_j$ lies in $I^2$: its augmentation and its two independent linear moments vanish. The reduced class of $A_j/A_5$ in $I^2/I^3$ is the reduced class of $A_j$ multiplied by the inverse of the nonzero augmentation of $A_5$. Thus the quadratic moment of $A_j$ is invariant under $\alpha\mapsto-\bar\alpha$. By (5) and (1) this moment is
+$$
+ \alpha^2 h_{3,j}+2\alpha^{p+1} h_{p+2,j}+\alpha^{2p}h_{2p+1,j}.
+$$
+There exists $\alpha$ with $\alpha^2\ne\alpha^{2p}$, since $p>5$ and $\mathbb F_q^\times$ is cyclic. Invariance gives (6), and (2) gives the two asserted single-coefficient criteria. The degree-$3(p^2-1)$ test uses the whole complex functional equation for the auxiliary rank-zero ratio and the two actual signed Selmer bounds; a signed Selmer comparison in a third direction is unnecessary.
