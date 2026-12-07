@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: ['baseline','0.5','1']
+        mode: ['0.5','1']
     steps:
       - name: Restore the fixed scientific source
         env:
@@ -23,8 +23,8 @@ jobs:
           test "$(git hash-object base.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
           gh api repos/${{ github.repository }}/git/blobs/a320e2d44df55c3c7214a4112ea25b7fc6c8cda8 --jq .content | base64 -d > original_dn.py
           test "$(git hash-object original_dn.py)" = a320e2d44df55c3c7214a4112ea25b7fc6c8cda8
-          gh api repos/${{ github.repository }}/git/blobs/2d03b309f2426a94e986c8dacf4fd1e823c2d3ab --jq .content | base64 -d > whole.py
-          test "$(git hash-object whole.py)" = "2d03b309f2426a94e986c8dacf4fd1e823c2d3ab"
+          gh api repos/${{ github.repository }}/git/blobs/49d87d6d241d9c272129921ca9b4eea4cdc544a6 --jq .content | base64 -d > whole.py
+          test "$(git hash-object whole.py)" = "49d87d6d241d9c272129921ca9b4eea4cdc544a6"
       - name: Retrieve the three existing whole physical spheres
         uses: actions/download-artifact@v4
         with:
