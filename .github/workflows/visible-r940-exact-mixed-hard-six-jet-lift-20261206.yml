@@ -36,8 +36,8 @@ jobs:
           unzip -p belt.zip '${{ matrix.file }}' > actual-hard.npz
           curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/6a76b5f4cb92e476e34a61dd226cdbf99791d5c3" -o harmonic.py
           test "$(git hash-object harmonic.py)" = '6a76b5f4cb92e476e34a61dd226cdbf99791d5c3'
-          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/c6fa5fa2e9a6b93ec858cc58f3e29555a19ad2c2" -o exact_lift.py
-          test "$(git hash-object exact_lift.py)" = 'c6fa5fa2e9a6b93ec858cc58f3e29555a19ad2c2'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/6d6ce8c7c900e1c6f142b7eaa53913673ceeebc3" -o exact_lift.py
+          test "$(git hash-object exact_lift.py)" = '6d6ce8c7c900e1c6f142b7eaa53913673ceeebc3'
           curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${CONFIG_PATH}?ref=${GITHUB_SHA}" -o params.json
           git hash-object params.json
           python -m pip -q install numpy==2.5.5 scipy==1.18.1
