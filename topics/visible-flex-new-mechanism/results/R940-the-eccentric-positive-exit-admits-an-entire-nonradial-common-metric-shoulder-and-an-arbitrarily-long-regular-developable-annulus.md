@@ -63,3 +63,13 @@ It stays below the exit value $2.526$. The actual normal convention is again the
 This gives a genuine nonradial change of common metric followed by an exact full-period developable continuation of arbitrary material width. Its unrestricted length is a statement about a regular immersion. Spatial self-intersections, interactions with the receiving component, diameter, and a terminal closure all depend on the width and still need their own checks. Independently of any terminal choice, the given nonsymmetric $h$ removes the two original material reflections from the metric of the positive transition. The term $\cos u$ forces a rotation stabilizer to be trivial and permits only the first-axis reflection, which $\sin 2u$ removes.
 
 [Full real-frame and phase source](../scripts/r940_transport_a_nonradial_shared_positive_to_flat_transition_and_its_registered_long_ruled_annulus_at_the_new_side_disk.py) · [fixed input and two larger numerical widths](../computations/r940-new-positive-nonradial-and-ruled-20261207.json).
+
+## Actual wider transitions
+
+Run **47753676127** developed the whole rim at nine material phases for each fixed transition width. With $\delta=.012$ the independent 128/256-azimuth, 64/128-step transition six-jet discrepancy was at most $2.04\,10^{-7}$. For $\delta=.025$ it was at most $3.49\,10^{-8}$. The largest angular position compatibility error was $2.81\,10^{-12}$. The two outgoing minimum values of $A$ over the real nodes were $.20461983$ and $.20670283$. Both positive transition fields had peak absolute principal curvature $2.52294593$. Their ruled continuations at material radial stations through $.75$ had peak absolute principal curvatures below $1.653748$ and $1.559068$, respectively. The initial spline interpolation in the explicit cone registration introduced up to $1.49\,10^{-6}$ in the *unnormalized* Gram entries and a two-mesh six-jet difference up to $1.74\,10^{-4}$. Geometry estimates using that interpolation carry this finite accuracy. The small width treated analytically above also has a saved real field. At $\delta=5\,10^{-9}$ the prescribed azimuthal variation in $P$ is below double precision; the exact formula for $P$ specifies it.
+
+| Transition width | Complete nine-phase artifact | Bytes | SHA-256 |
+|---|---:|---:|---|
+| $.012$ | 16031730393 | 6370476 | 88b2b4fdda6bf86e65388f5544afe4ce39807f79b04d80e6a882f38c652cb56b |
+| $5\\,10^{-9}$ | 16031502184 | 4766029 | c7688117573d9c17d4910392d5395dea7278e922f34dd4dee084007311a56f31 |
+| $.025$ | 16030993767 | 6485327 | 33083a8fea467c8033b02b2d5b59f47e50bb32499e7f6ca56a5aba169be21b25 |
