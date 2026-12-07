@@ -8,7 +8,7 @@
 同一连通闭M、固定g、C²连续精确C²嵌入族；两真实开握全时逐点固定、diam H≥.2D；整个未配准像Hausdorff≥.05D；模含反射全部Euclid δE>0；全时reach≥.03D，D为整个初像直径。私QUEUE179150e已进行中。
 每结论即推，拒推立即真pull --rebase、查双README再推；至少每小时真pull。可用终端认证即原生git；宿主不可用才API小文本。H<10000 UTF8B，题≤200000000B；只留源、参数、hash、短收据。始终有global，不做独立重播已成证明。
 两规blob：根b9484a599d60e395cafa7258690df32bca330fc2；题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。私根f91824ac60d4bc6180e9920d249caacfde83f714。每次真实pull读号见[台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)，已补至20:53。root20:38:20.953789读de5510cd44aa3033af5005975da60c01bf594d32；amp20:53:13.090386106读1ad5ed0d3478d4be0abf384e11e13c2a0471dbb0，两规未变。
-最近root原生实际pull：2026-12-07T21:09:29.707366+00:00读origin/main 06f3da1360fc191bdbd7d61a777f730a53069154，双README未变。
+最近root原生实际pull：2026-12-07T21:09:48.079489+00:00读origin/main 01aabffd865223bafba8c6e08537964ccb205561，双README未变。
 
 20:13/20:33/20:48附近宿主反复离线且/dev/shm清空；/workspace暂满，但旧root-live及shared-physical-cache仍见。完整源稿先保再补推，137或CI依赖失败不算数学输出。API20:34恢复；native REST403，全题递归tree Transport closed，分目录metadata可读。旧R150–340索引83975B及R421 GAPS39164B保精确历史入口，净省约121KB，未删计算输入。新只读capacity workflow核当前容量。
 
