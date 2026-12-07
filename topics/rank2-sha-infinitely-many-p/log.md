@@ -498,3 +498,7 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 ### 2026-12-07 13:47:53 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1257：根完整核四份E24证明及真phase脚本，独立重跑71^74全部旧marks、两种low算法、高factorial exact division、六opposite masses/slopes与108 cyclotomic相位。保四条原J公式和两种真不同幂和；同一coordinate correction的全部p³项不删，无穷p量词仍开。归档R1254前HANDOFF/open并更新至R1257、R1255/56及固定symbol/positive etale边界。13:27:10 UTC真partial clone+pull至56687b2b6810475e2ed566bcd27fba39f21628b9，相对de7663bd两README diff空，run47830676962/job146668407758；下次≤14:20 UTC。exec本轮重试unavailable，remote授权继续。
+
+### 2026-12-07 14:28:31 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1258：root逐项核同一Q有理U、true72 orbit/中心constant、所有惯p w(−p)=1、完整共享Teich因子及finite Gras/BK适用；完整p⁵五Faber式逐极正则性与投影精度已审。附同原两ghost的all-depth最高Li₂消去及原六维radical双表，root独立重构72coords、全部12个整unit polynomial、rank35/43及71 unit rank4/5通过；全W convolution和两Lattès恒等式亦直接核。同步更新HANDOFF/open并逐字归档R1257页。14:15:50 UTC真partial clone+pull到b9dc3ac5a8c08b0bd8581aa7f97bcf874c20e047，相对56687b2b两README diff空，run47839753639/job146699964689，.git67M/topic79M；下一次≤15:05 UTC。14:19私QUEUE本会话状态未变，exec再试unavailable，继续remote授权方式。主目标仍未完成，继续原跨p非零与新K−7/11输入。

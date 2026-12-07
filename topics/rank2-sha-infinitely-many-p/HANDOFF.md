@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。2026-12-07（Asia/Taipei）。**进行中，未完成。** 固定 E/Q 秩≥2或固定有限族，证明无穷不同p的整个通常Sha[p∞]有限。有限校准、逐p辅助素数密度、换写原门均非完成。
 
-最新正式R1257。[截至R1254完整交接](notes/2026-12-07-handoff-through-r1254.md)逐字保留旧页及全部归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)保所有分支。不要重做已登记结论。
+最新正式R1258。[截至R1257完整交接](notes/2026-12-07-handoff-through-r1257.md)逐字保留旧页及全部归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)保所有分支。不要重做已登记结论。
 
 ## 最近已审正式结果
 
@@ -16,36 +16,47 @@ usual坏⇒s≥4⇒x,y∈p⁴、coupling∈p⁵；rank≥2自动x,y∈p²、coup
 
 **R1255** fb822eae：原finite Gras使KS primitive；BSS IV core valuation/Stark contraction/反射互反付最小r辅raw非零。逐p **s=2 iff某单辅β非零，或某双辅x非零**；单辅低x恒零（包括split单侧），r≥3使所有≤2辅零。可全取惯ℓ≡−1modp，原ΣI1I2G全marks/30/index已保。成功给rank2、Sha=0。条件s2时，r1单辅密度1−1/p，r2双辅密度(1−1/p)(1−1/p²)，仅是固定p辅密度。根读BSS IV pp5–14/26–32首源、完整证明与密度。
 
-**R1256** 733603e6：原第三位全部log²经精确ODE及全E[2]权迹化为线性log，未丢尾。
-P=[bH0^-p]≤k，a=[u^k]P，D*=[(1+u)b(H0′/H0)H0^-p]≤k−1；
-2(1+u)P′+P=(2k+1)a u^k−2pD*。
-整积分式保Rsum∈p、Rsum/p，D0 modp²及完整I(C1−2D1)，详结果。
-短primitive S=−yx^((p−3)/2)Ck(x^-3)/γ，DS=1 modp，γ=3(2k+1)bk；
-x^m Hk(x^-3)=γ(S²−Cp²x^p)/2，Cp=γ^-1。固定mark Hk(xT^-3)=Cp(aT²−xT)^p/(2xT^m)。
-在(2,−3),a=1，Hk(1/8)=A(1/8)=−Cp2^−((p+1)/2) modp；两扭边界唯一p分母的quartic系数0 modp²。
-特征零∇=D−py/x满足∇Σ=1,∇Φ=γΣ；固定C:Y²=1+s6上的W=sHk(s6)满足D²W=γs^p、W−z=O(z^(p+2))。仍是p变解，不是固定Coleman值。根8p316全系数modp³/边界modp²独立通过。
+**R1256** 733603e6：完整一阶ODE及全E[2]权迹把原第三位log²化成线性log，保Rsum/p、D0 modp²、I(C1−2D1)和所有尾。短primitive S=−yx^((p−3)/2)Ck/γ，DS=1 modp，x^mHk=γ(S²−Cp²x^p)/2；(2,−3)端点给Hk(1/8)=A(1/8)，唯一dyadic分母的quartic系数0 modp²。特征零∇Σ=1,∇Φ=γΣ和W−z=O(z^(p+2))仍是p变解。根8p316全系数/边界独立通过，完整公式在结果与R1257前归档。
 
-## 新固定输入 E24：R1257
+## 固定E24：R1257–58
 
-原E24:y²=x³+24 rank2，真正导子72。δ=1+2ω，β=2δ，D=(-1,0),R=(0,1),A=D+R=(2,−3)。完整2592原标记=6×12×36。原w=μ(δ/(b))3(−8/Nb)；bottom u=1,3,1+2ω,3+2ω，a,b0..2，Y=βΩ(u/8+(1+δ(a+bω))/9)，c=−εu ω^h_ab，h=[[0,0,1],[0,0,0],[2,1,2]]。
-K=K(t,A)由真12top校准，βK(βz,A)=F_D(z)+ωF_D(z+R)+ω²F_D(z−R)，F_D=Dlog((x+1)/y)。K6=([(x+1)²−3y]²)/(x+1)，K″−2K′−(2x+1)K=0。
-B(t)=Σ36c K(Y−t,A)，b_n=6β^n[t^(n−1)]B，n5mod6。
+**R1257** f0fd3d47：真导子72全部2592原标记=6×12×36；E24 rank2。δ=1+2ω，β0=2δ，D=(-1,0),R=(0,1),A=(2,−3)。36个6Y=−A配实际c，B(t)=ΣcK(Y−t,A)，b_n=6β0^n[t^(n−1)]B。K由真12top校准，K6=([(x+1)²−3y]²)/(x+1)，K″−2K′−(2x+1)K=0。
+原J_p=[t^(p−1)]B自动p²，非p³给**整个Sha[p∞]=0**；E−3导子18的全E[4]分布inflate72、signed比较和Cartier杀高b_(q+p−1)modp。71完整第三位29+58ω，低双算、高factorial vp72；根已重跑。R1258已将旧−1mod72门推广至全部充分大惯p。
 
-充分大p≡−1mod72：**J_p=[t^(p−1)]B自动p²，J_p非p³⇒整个Sha[p∞]=0**。E−3导子18以全E[4]分布inflate72，无新增prime support，原signed比较/Cartier给h2=h_(p+1)=0及全部高b_(q+p−1)0modp。其完整smoothed当地第三位为
-(1+p²A_p)(25+5^p)b_p+p²(25+5^(q+p−1))b_high/(q+p−1)，A_p=−1/[p(1−p^M)]。
-71独立双计算低系数71²(27+54ω)，高factorial vp72、高列0mod71，真第三位71²(29+58ω)，Sha[71∞]=0。不是无穷性。
+**R1258，同一个Q有理单位与完整p⁵耦合。**
+a=δ24^(1/6)，a6=−648；E′:y′²=x′³−648与E24三同源，z′=z/a。
+G−=a xR−(x³)，G+=(δ/h)R+(x³)，R±∈Q(X)。
+D72=A24/A12度432，An=monic num(x([n]P)³+4)。H±=N±/D72′，
+H−H+=−12X(X+1)，H−6=−72X²(X+1)³。
+P′=(36X(X+1)/H−²,3H−³/[X(X+1)])∈E′[72]，432个共轭为Q轨𝒫，六µ6轨不交。E′(F5/F7)阶6/13⇒Qtor0，Σ𝒫=O。
+g0有div𝒫−432O，f=g0(P)/g0(−P)，U=f²/(fω fω²)∈Q(E′)，U(O)=U(E2)=1，U(−P)=U(P)^−1。
+**dlogU=−a(G−(az′)+G+(az′))dz′**；原k型b_k=−a^-k[z′^(k−1)]D′logU。中心常数由原rank2 G+(O)=0，非猜。
 
-6Y=−A，K±=K(t,±A)，αY=K−(Y)，W=1/K−；全n5mod6有[t^(n−1)](tK−)^nB=ΣcαY^n。W投影primitive=−Σc log(1−WαY)，**不能直接换LT**。
-s=x^-1/2，t=sH(s6)，h=dt/ds，V=sK−(t(s))。
-全J=Σcα^p+[s^(p−1)]hB(H^-p−V^p)；到p³保两log及全部平方。
-α6=d³r²，d=x+1,r=1−y(Y+D)；dyad d(Y+D)=3/d，ternary r→4/(2−r)→2−4/r，三乘积−8。∏εV(εs)=1−8s6仅控制trivial角；其余5角仍配B。
-六B(jA)分别是真rank1曲线−72,288,−18,72,−288,18中心零；opposite row另外5mass非零，71为10,27,12,4,32。Bdt不descend到Wline，真36pole fibres各有5regular点。
+mT=ordT U。w(p)=−1,w(−p)=1对所有好惯p，故完整
+Norm_[p]U=U∘[−p]，Norm_[2]U=Norm_[δ]U=1。
+直接闭式W=y′²/x′³=1−648/x′³，divW=2[E2]−3[Eδ]+O；
+**U(P)=∏_T W(P−T)^mT**，D′logU=3888ΣmT/(x′y′)(P−T)。
+L2(w)=(8w²−36w+27)²/(9−8w)³，Lδ(w)=w(8w−9)²/(4w−3)³。
+全原乘法卷积[H]=∏H(W(P−T))^mT给[w]=U，[9−8w]=U4，[1−w]=U9，[4w−3]=U3，[8w²−36w+27]=U6，所有常数由O和±T定1，尚非独立非零门。
 
-真**partial Fourier**对d=1,2,3,6,e=6/d逐格保持同c：
-B(t)=Σc K(dY−dt,−eY)。
-令Vd,Y=dsK(dt,eY)，Sd,e=ΣcK(dY,eY)^p，则J=d^(p−1)Sd,e+[s^(p−1)]hΣBd,Y(H^-p−Vd,Y^p)。
-S16=S61，S23=S32，二者自动p，但71时S16/p=29,S23/p=22 mod71，不能等同。两差式消H同时消J，不自付非零。root重跑全部71原脚本及108个Z[ζ36]相位恒等式通过。
-lit当前新研究：vY=barcαY的F2/F3分块，固定K0=Qζ36上至多6维，可能域K0(∛2,12^1/4)。**尚未根审、未登记**；一般组合的log不由basis的q2/q3自动决定，正求全实际坐标。
+[-p]严格LT Y↦Yq−pY，πM=p，P′严格参数在Zp。a∈Kp，但仅在p-torsion上[a^-1]π=Teich(a)^-1π；**单Néron列保a^-k主单位**。
+真F0=K(72p)→L=K(E24[p])=K(E′[p]) norm index432；L唯一p处Kp(π)。
+原平滑全pair=共同unit·(x,y)，unit=−(25+Teich5)Teich(a)^−1/2592（另真primitive mark unit）；
+x=(p/π)P1logU(S)，y=(p/πp)PplogU(S)∈Zp，S=P′(π)。
+**s≤min(vpy,1+vp((x−(1+p)y)/p²))**，坏⇒x,y∈p⁴、coupling∈p⁵。任一失败给rank2/Sha0。
+
+全五个有理函数：F_j∈Zp[x′³]只在O有主部Y^-j，j=kM，常数任取。Z_k(P)=ΣmT F_(kM)(P−T)奇且O0。
+(1/p)log(U([−p]P)/U(P)^q)=−Σ_(k≤n)p^(k−1)Z_k(P)/k modp^n，n≤5。
+根逐极核：正则unit项整，负部exact来自log(1−pY^-M)，proper全局差为常数，O消。Z=Σ_(k≤5)p^(k−1)Z_k/k，
+**x=π^-1P1Z(S)，y=π^-pPpZ(S) modp⁵**。投影后的整误差自带π^a，除法不掉精度；所有高列保全。每个Z_k的两个小pushforward分别零，不留q2标量。
+
+同R1258的完整水平式：F±(s)=∫G±dz，v(z)=s=x^-1/2，A_p=F+−φF−(s^p)/p整且order≥7；W_p=(v(z)^p−v(z^p))/p至q整。
+(Bq+−φBp−)/p²=[zq]{A_p(v)+Σ_(r≥1)p^(r−1)W_p^r(φF−)^(r)(v(zp))/r!}。
+modp²右侧仅r1/2，但全部A_p保；最高固定J_i迭代边界两角Frob后相同，全阶相消，不付独立Li₂门。
+
+**四条真partial Fourier与完整6域输入**同结果全文：d|6,e=6/d时B=ΣcK(dY−dt,−eY)，Sd,e=ΣcK(dY,eY)^p；J=d^(p−1)S+完整H^-p−Vd^p修正。S16/S23均p，71除p为29/22，差式消H也消J。108相位根已重跑。
+V_Y=barc K(Y,6Y)，W_Y=barc K(2Y,3Y)全部72条精确coords已给。K0=Q(δ,r,t)=Qζ36，r²3,t³−3t²+1=0；L=K0(u,v)，u³2,v²2r，degree6。6基×12有理系数公分母72，真实K0-rank6 minor分母1728，Q-rank35（唯一ΣV0），合72条Q-rank43。
+12个relative norm全monic constant1，ordinary realunits；71六嵌入Fermat矩rank4/5。根4.7秒独立精确重构全表通过。**一般元素log仍有五独立unit方向；原G±下降却只给同一有理系数的嵌入，不增加六条同余。** 无穷p的完整两原坐标非零仍缺。
 
 ## 已核研究稿：固定symbol、真实辅助与明确边界
 
@@ -60,8 +71,8 @@ global[原circulant边界](notes/2026-12-07-the-native-torsion-circulant-its-uni
 
 ## 继续方向及同步
 
-主缺口是无穷不同p上的原量非零；E24两真isogeny差、37完整linear-log/固定symbol、BSS原ΣI1I2G均在继续。其它全部旧门在open：E17原J的even不抵消、389a1实际Bℓ的无限素支撑、非CM Ota全二次模符号，不能以某一prefix代全和。global现查Ota；FE规范居中整lift只给p|S不迫p²，反例与旧排版更正待推。
+主缺口是无穷不同p上的原量非零；E24两真isogeny差、37完整linear-log/固定symbol、BSS原ΣI1I2G均在继续。其它全部旧门在open：E17原J的even不抵消、389a1实际Bℓ的无限素支撑、非CM Ota全二次模符号，不能以某一prefix代全和。global已推Ota real norm与FE反例b1b3c81b、全模p^b selector真实源高度下界887f7ec0、rank16固定输入阈15/17的3cd32fd1；根尚待读这些全文。global另换K=Q√−7,d11二次CM rank≥2母，audit/lit继续完整Witt余项。
 
-最近真partial clone/pull **2026-12-07 13:27:10 UTC**：[run47830676962](https://github.com/Rogerhu12/math-research-public/actions/runs/47830676962)/job146668407758。actual HEAD **56687b2b6810475e2ed566bcd27fba39f21628b9**；相对de7663bdce7528a1b55e68ccf4ccc52e937671fd两README diff空，根核git日志。root blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；.git66MB/topic78MB/clean。下次实际pull **≤14:20 UTC**，reviewed_commit用该actual HEAD，变化只读差异即执行。
+最近真partial clone/pull **2026-12-07 14:15:50 UTC**：[run47839753639](https://github.com/Rogerhu12/math-research-public/actions/runs/47839753639)/job146699964689。actual HEAD **b9dc3ac5a8c08b0bd8581aa7f97bcf874c20e047**；相对56687b2b6810475e2ed566bcd27fba39f21628b9两README diff空，根核git日志。root blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；.git67MB/topic79MB/clean。下次实际pull **≤15:05 UTC**，reviewed_commit用该actual HEAD，变化只读差异即执行。
 
-私QUEUE12:39重核仍本会话进行中，blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c；领取47d8ec01。exec本轮再试仍unavailable，根README授权remote真git/只读Actions+CAS。lease拒即fresh head重建再推，不force；每条结论即推。继续实质研究。
+私QUEUE14:19重核仍本会话进行中，blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c；领取47d8ec01。exec14:19再试仍unavailable，根README授权remote真git/只读Actions+CAS。lease拒即fresh head重建再推，不force；每条结论即推。继续实质研究。

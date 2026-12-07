@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 固定秩≥2曲线或固定有限族，证明无穷不同p的整个通常Sha主部有限。
 
-[截至R1254的完整open](notes/2026-12-07-open-through-r1254.md)逐字保留所有旧公式、研究笔记及其归档链。本页只更新当前可用结论；下述任一真正跨p门成功即可完成，不能以一个给定p的无穷辅助素数代替。
+[截至R1257的完整open](notes/2026-12-07-open-through-r1257.md)逐字保留所有旧公式、研究笔记及其归档链。本页只更新当前可用结论；下述任一真正跨p门成功即可完成，不能以一个给定p的无穷辅助素数代替。
 
 ## 最新主门与已付算术
 
@@ -14,22 +14,26 @@
 **R1255，原BSS最小阶门。** 已核原finite Gras index、primitive Stark/KS、class-basis最小阶raw导数非零。逐p s=2 iff某一辅高β非零或某两辅低x非零；单辅低x恒零，包括split一侧。可全取惯ℓ≡−1modp，真实两辅读数是全ΣI1I2G，保30平滑、原CRT和index。r≥3使全部≤2辅为零。条件s2时单辅/双辅Cheb密度均已付，但仍不付study p。
 [同一固定P,Q的兼容选辅](notes/2026-12-07-one-auxiliary-prime-prescribed-by-two-fixed-points-at-many-residual-primes.md)排未知Hilbert域：真Kummer模块与cyclotomic radical互不交，给同一个adelic τ；任意有限p集可用同ℓ实现。s2假设下才知选辅成功；有限同时实现不等于无穷p成功。该完整原加权和的跨p非零仍开。
 
-## 新固定E24的单权与真正两次部分Fourier（R1257）
+## 固定E24的原单列、同一Q有理单位与全部惯p双轴（R1257–58）
 
-固定E24:y²=x³+24 rank2。p≡−1mod72，A=(2,−3)，原36个6Y=−A的bottom marks及c来自完整2592原primitive行。K(t,A)为按真实12top校准的Baker–Akhiezer核，B(t)=ΣcK(Y−t,A)。
-**J_p=[t^(p−1)]B∈p²，J_p非p³⇒Sha(E24)[p∞]=0。**
-E−3导子18全E[4]分布inflate72保同Euler支持，再用原signed比较/Cartier杀完整高列；不是丢高修正。71全低双算、高factorial vp72给第三位29+58ω，故整个71主部0，仅校准。
+E24:y²=x³+24与E′:y′²=x′³−648为同一rank2三同源类。R1257在真72原导子保全部2592标记，36项BA源B的J_p=[t^(p−1)]B自动p²，非p³给整个Sha[p∞]=0；高列经原E−3的18→72全分布、signed/Cartier比较消。71第三位29+58ω已根独立双算法检查。**R1258已把单列和完整双轴门推广到所有充分大惯p**，不再局限−1mod72。
 
-令αY=K(Y,−A)，s=x^-1/2,t=sH(s6)，h=dt/ds,V=sK(t(s),−A)。完整
-J_p=ΣcαY^p+[s^(p−1)]hB(H^-p−V^p)。
-logH、logV及两平方全保至p³。αY6=(xY+1)³(1−y(Y+D))²；dyadic norm3、ternary norm−8，∏εV(εs)=1−8s6只读trivial角，其余5角同样配B。W=1/K−的trace不是LT trace。B(jA)六rank1中心零；opposite另5rank0mass非零；原Bdt在W纤维每个pole只占1/6，故不降为Wline标量。
+原两函数G−=a xR−(x³),G+=(δ/h)R+(x³)，a=δ24^(1/6)，R±∈Q(X)。它们在E′上成为同一个Q有理U的两µ6角，dlogU=−a(G−(az′)+G+(az′))dz′。U的旧72真Q轨与所有留数已付，完整Norm[p]U=U∘[−p]，Norm[2]U=Norm[δ]U=1。原global norm index432、唯一p-place及共享Teich twist因子均精确；单独Néron系数仍保a^-k。
+对π^(p²−1)=p,S=P′(π)，
+x=(p/π)P1logU(S)，y=(p/π^p)PplogU(S)∈Zp，
+**s≤min(vpy,1+vp((x−(1+p)y)/p²))**。
+未证充分命题：任意有限素集外有惯p，使**x非p⁴、y非p⁴、或coupling x−(1+p)y非p⁵**。成功给rank2/Sha0，必须读全坐标。
 
-**全部d=1,2,3,6,e=6/d有同一原c的真函数等式**
-B(t)=ΣcK(dY−dt,−eY)。
-Vd,Y=dsK(dt(s),eY)，Sd,e=ΣcK(dY,eY)^p，
-J_p=d^(p−1)Sd,e+[s^(p−1)]hΣBd,Y(H^-p−Vd,Y^p)。
-两个真正代数差的左端是(6^(p−1)−1)S16、(3^(p−1)−2^(p−1))S23；S16,S23自动p，但71时除p分别29、22。两差式消H也消J。**未证充分命题：任意有限S外有p≡−1mod72使这个完整J_p的vp恰2。**
-108个Z[ζ36]相位恒等式及71完整脚本由root重跑。lit当前继续实际分块和六维radical坐标；一般固定域元素的log不能从basis的q2/q3直接推出，未审的新坐标不当定理。
+这全pair已用五个确切有理函数支付：F_(kM)∈Zp[x′³]唯一负部Y^-kM，Z_k=Σ_T(ord_T U)F_(kM)(P−T)，Z=Σ_(k≤5)p^(k−1)Z_k/k。
+x=π^-1P1Z(S),y=π^-pPpZ(S) modp⁵。
+逐极主部、proper全局常数及投影后π^a因子保证精度；所有高列保留。每个Z_k的小2/δ pushforward已零，不能再抽出孤立q2标量。
+而且U(P)=∏ W(P−T)^mT，W=y′²/x′³=1−648/x′³，DlogU=3888ΣmT/(x′y′)(P−T)。两个Lattès rational maps及[9−8w]=U4,[1−w]=U9,[4w−3]=U3,[8w²−36w+27]=U6都为完整原卷积的恒等式，仍是同一源。
+
+原两水平列也有确切Witt式：F±(s)=∫G±dz，v(z)=s，A_p=F+−φF−(s^p)/p整且order7，W_p=(v^p−v(zp))/p至q整；
+(Bq+−φBp−)/p²=[zq]{A_p(v)+Σ_(r≥1)p^(r−1)W_p^r(φF−)^(r)(v(zp))/r!}。
+modp²仅r1/2，全部A_p仍在。最高J_i在两列Frob后全阶消掉，故固定Li2边界不是独立第二门。
+
+四条d|6的同c partial Fourier保持B=ΣcK(dY−dt,−eY)，完整H^-p−V^p修正不删；两代数差消H也消J。真实S16,S23自动p，在71除p为29/22。两谱全部72个固定元素的精确6×12坐标已推，K0-rank6、Q-rank35/合秩43，relative norm有rank5普通实units；根重构全表、12个monic constant1多项式及71矩阵通过。一般元素的log不只由q2/q3生成；原两G的有理下降也说明不同旧域嵌入不增加六条独立同余。
 
 ## 固定symbol与明确不能使用的桥
 
@@ -38,31 +42,11 @@ J_p=d^(p−1)Sd,e+[s^(p−1)]hΣBd,Y(H^-p−Vd,Y^p)。
 **该正Q矩在E(1)，不是usual central表示**。完整analytic FE t↦ε/t^c将ιε送(ιc)^−1而不送ι。Kings k0的reg注入仍需H²有限；其determinant式不能反向宣称有限。
 [完整原circulant](notes/2026-12-07-the-native-torsion-circulant-its-uniform-nullity-and-the-central-weights.md)modp nullity有固定上界。一个额外zero可迫m|(−p)^(d/2)−1，但usual坏⇒该额外zero尚未证；全群迹本身不能给随m增长的缺秩。若走Bachmann放大，需要真实截断子矩阵及原全读数的比较。
 
-最近实际partial pull13:27:10 UTC，HEAD56687b2b6810475e2ed566bcd27fba39f21628b9，两README diff空。下次≤14:20 UTC；全部同步依据HANDOFF最新记录。
+最近实际partial pull14:15:50 UTC，HEADb9dc3ac5a8c08b0bd8581aa7f97bcf874c20e047，两README diff空。下次≤15:05 UTC；全部同步依据HANDOFF最新记录。
 
-## 最新：固定除法单位、四张量与完整相对原门（R1240–R1242）
+## 固定除法单位的仍存余项（R1240–42）
 
-[R1241](results/R1241-fixed-division-slopes-in-the-complete-native-quadratic-coefficient.md)在原j1/j3标记上完整证明
-\[
- W-2x^pF=\frac{u}{6C}\tau(E_x)+R_0+uR_1,\quad
- \sum_T\frac{e_Ta_T}{6C}\tau(E_x)(T,a_T)
- =\overline{\frac{p^2-1}{6C p\,222^2}\Gamma_{j,\sigma}},
-\]
-其中 \(\Gamma=\sum e_Ta_T\sigma(x_T)\log_p\sigma(\xi_T)\)，
-\(\xi_T=(D\psi_{222}(T)/222)^2/x_T^{222^2}\) 固定。全指数、Teichmüller、实际[-p]图、mixed源规范变换均已付；完整Q/R0/R1保留。bare \(\sum e a\log a\) 在μ6全轨恒零，R1240应用示例已更正。
-
-[R1242](results/R1242-four-independent-native-division-logarithms-and-bounded-inert-projections.md)用完整1296轨有理区间及2663四行行列式，在真实乘法关系之后证明A1,A3及仅共轭coeff的B1,B3四独立。因此每个大p四全值Brumer独立，Γ1/Γ3非代数；原两行的R1240交空间U恰零。**四argument±投影**各有同inert Frobenius项目稳定性，在原正密度ray上可同时付固定有限深度。这没有排除原±两项相消，也没有将R1241的一位比较自动提升至该深度。
-
-[完整相对Ξ母](notes/2026-12-07-the-entire-native-serre-source-in-one-fixed-family-of-division-logarithms.md)是真新比较：令R(t)为实际étale三扭、r(t)=t²/12+O(t⁵)，f=ψ_d²/(x−r)^(d²)，Ξ_T(Z)=f(Z+T)/f(Z)，则在整族上
-\[
- D^2\sum e_T\log Ξ_T=-d^2\sum e_Tx(Z+T),\qquad
- \sum e_TW(T,a_T)=-\frac1{6d^2}(S^2L_H^2D^{p-2}\sum e_T\log Ξ_T)(O).
-\]
-第二式先在特征零作全除p再约化。不能冻结r=0再微分；裸Σe logΞ_T(O)恒零，原高系数不能换成O值。
-
-[两个原门及两余系数的同一family研究稿](notes/2026-12-07-the-two-native-tests-and-both-remaining-vertical-coefficients-from-one-division-family.md)现给L,SL,S²L真Taylor读取、全低位消项、ea^r及eσ(x)a^r六固定权和二扭anchor，分别追回R0/aR1。根正逐项核对。优先问题是由原whole-Sha无限时的**全signed Taylor**关系约束这些完整读数；仅h3/h_(p+2)的modp零不足。audit正核同Ξ的全[p]norm各层及实际tame角色，global保跨p/Heegner其它入口。
-
-根09:06:57 UTC实跑BigInt全轨区间；2663证书公开run47784849537/job146512398074于08:55:26通过。此处08:48的历史同步记录已由HANDOFF中的10:18:41实际pull取代；后续只以HANDOFF最新actual HEAD与下次截止为准。
+全部原相对Ξ母、六个真实权、L/SL/S²L的Taylor和Serre归一在[前版完整open](notes/2026-12-07-open-through-r1257.md)逐字保留。R1241已付W−2x^pF=uτ(E_x)/(6C)+R0+uR1及固定Γ=Σeaσx·logσξ的一位比较；R1242四固定logs在真关系之后独立、原交空间为0。R1239能给这些固定log同时统一有限深度，但完整Q/R0/R1并未消除；一位比较不能自动提升到这个深度。相对r(t)不得先冻结，Ξ(O)的裸sum恒零。后续完整双ghost/原finite unit坐标以本页R1258为准，未关闭原余项的跨p问题。
 
 ## 最新单系数门（R1231）与完整三项公式
 
