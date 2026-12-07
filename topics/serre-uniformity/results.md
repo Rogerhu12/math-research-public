@@ -6,6 +6,8 @@
 
 **去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
 
+- **R2067：两种真野三型的净环类标签与扩大导子窗**：[R2067](results/R2067-clean-ring-class-labels-and-the-two-original-wild-cubic-conductor-windows.md)。原K=M，真实相对θ₃非平/θp平，及裸θJ在3,p均非平，两型在任意原分母下f≤p^{1/3−ε}全部排除；已整J扩大至f≤p^{1−ε}。同一j0最大阶中按整端内容计全部非交换比较，坏末点≤a²R⁴p^{-1+o(1)}，在aR²≤p^{1−δ}保留R/logR个真独取Hecke行；r整除内容的支单独付。原单St/有向cuspidal物理频率、全尖整性、18倍挠及圆分范数给logden=o(p^{4/3})并接两混合周期下界封口。合R2064，3∤v_pJ的裸分拆不分三处类型在三分之一次窗全排；未扩大三平整点的旧平方根窗。
+
 - **R2066：无二挠匹配的原旋转三次调节子**：[R2066](results/R2066-original-prime-line-discriminants-and-the-rotation-cubic-regulator.md)。任意原K、p≡2mod3、整J，原旋转三次域F给h(J)≪p(1+R_F)logp。原线商微分判别式d_ℓ的总积p¹²，低e先延全部Fp²标量使每线p赋值12/(p+1)；三色W_i=V_i³/p¹²是原F普通单位，两个非实色只差p次根和指数小余项。固定两对数并保|n|R_F≪pL得无额外logR损失。九类数一域迫R_F+1≳p/logp，变化K有对应h_K、D_K下界；非整J的(W_i)真为(p²−1)次理想幂，未作普通单位。没有变化R_F的足够上界。
 
 - **R2065：变化原K的主CM周期、全部整层与二号全支排除**：[R2065](results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md)。实际Hilbert域上λ¹²=ψ¹²给[H′:Q]≤24h_K；整J满足h+1≳max{p,p²/(√D_K log²(2D_K))}，任意有理J有h+1≳max{p,p^{4/3}/(D_K^{1/3}log(2D_K))}。同K多个真实pⁿ层以P、G=∏gcd(12,p+1)保全部次数和深度；非整二层或两个不同异常素数时全部原六邻旋转出现。R1318+R1947+固定CM p²界绝对排掉J−1728正/负有理平方两完整支，故大p时原E[2]必满S₃且二号不为Q(i)。适配原符号行还迫去p判别式D₂′≳p^{2/3}/log^{10/3}p，未删无适配行输入。

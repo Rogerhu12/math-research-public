@@ -8,17 +8,19 @@ Astra-serre-272e3495-20261206；2026-12-07（台北UTC+8）。**未完成：全�
 
 ## 最新实际pull和已读规则
 
-公库global **03:00:52 UTC** 实际git pull --rebase --quiet origin main到6390b7491a4d4407c21266de0897a2041a751e43，根/题README未变；确认首R2064候选604752c8非祖先，随后R2064已重提成功5b7f14315e5670fc9d72f7556b4cc62099c60635。下一次公不晚于04:00 UTC。
+公库root **03:46:44 UTC** 实际git pull --rebase origin main到7d911537622af9e5ee7f49ab8ceed5827f369d6a，两README未变；下次不晚于04:46 UTC。此前03:35:42读82cd3e8acb9fa4871a1993113c0a2accbe6e43aa；R2067首CAS933d4eee未落地，已立即实pull后重试。R2066 CLI曾两次non-ff，分别立即pull/rebase，读过HEAD为958dbf00e6e057c7249dd326186fb15ff94ee069（03:21:27）、f6d0078103b56bd781da0ab7c996b61135f065d7（03:21:49）、29208d2dc294201b83c4a752da3e1a0ccf9d77b0（03:22:49），均同两blob，最后推送成功29208d2d。
 
-私库最新实pull **02:43:55 UTC** 到a4ef030bf168fa2e7e3f7919d893b31e2f0ce6bb，既有只读CI run47737541961/job146361011567完整日志已根审；同run公库02:43:48到512bbc3e9cf969e315777736efce666cb3413961亦成功。私库下次不晚于03:43 UTC。三README已读blob：公根b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810；私根f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull核blob，有变只读差异立即照做；API读、触发及失败fetch不算pull。既有双库CI可更新notes/operations/terminal-pull-request.json触发，更新前读当前blob。
+私库root **03:38:41 UTC** 实际git pull --rebase origin main到4fac2314bb3e06011b2ae416dc2a3591e7b0b6f6，根README未变；下次不晚于04:38 UTC。旧CI run47737541961/job146361011567的02:43公私pull已审并保前档。三README已读blob：公根b9484a599d60e395cafa7258690df32bca330fc2；题ff744c6830a98acbdfad473790b5efdc39abf810；私根f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull核blob，有变只读差异立即照做；API读、触发及失败fetch不算pull。既有双库CI可更新notes/operations/terminal-pull-request.json触发，更新前读当前blob。
 
-工作根/workspace/scratch/b147cc10ef34/serre-recovery-20261207，双库同名；global-period-sync独公库checkout。exec显式workdir=/、shell=/bin/bash、login=false。凭据只CLI/env，禁文件/提交/输出。拒推/409/CAS冲突立即实际pull --rebase并核规则，再基于新主线推，循环成功，禁force。终端反复offline/502仍用可用API和推导继续。
+工作根/workspace/scratch/b147cc10ef34/serre-recovery-20261207。终端重置后当前双库稀疏本在/dev/shm/serre-root-live-20261207；旧6669本勿盲推。exec显式workdir=/、shell=/bin/bash、login=false。凭据只CLI/env，禁文件/提交/输出。拒推/409/CAS冲突立即实际pull --rebase并核规则，再基于新主线推，循环成功，禁force。终端反复offline/502仍用可用API和推导继续。
 
 root公库旧本地6669e32533cd262522c335f06219907c10188fd1已被远程更强正文取代，勿盲推。已保refs/heads/session-backup/serre-r2058-before-remote-sync。tree:0局部clone，新notes git add --sparse，勿全展开。磁盘共享满时只处理自己已失败且无进程占用tmp，不删有效pack或别的任务数据。
 
 ## 最新正式结果
 
-- **R2066：无二挠匹配的原旋转三次调节子**：[R2066](results/R2066-original-prime-line-discriminants-and-the-rotation-cubic-regulator.md)。任意原K、p≡2mod3、整J，原旋转三次域F给h(J)≪p(1+R_F)logp。原线商微分判别式d_ℓ的总积p¹²，低e先延全部Fp²标量使每线p赋值12/(p+1)；三色W_i=V_i³/p¹²是原F普通单位，两个非实色只差p次根和指数小余项。固定两对数并保|n|R_F≪pL得无额外logR损失。九类数一域迫R_F+1≳p/logp，变化K有对应h_K、D_K下界；非整J的(W_i)真为(p²−1)次理想幂，未作普通单位。没有变化R_F的足够上界。
+- **R2067：两种真野三型的净环类标签与扩大导子窗**：[R2067](results/R2067-clean-ring-class-labels-and-the-two-original-wild-cubic-conductor-windows.md)。原K=M，真实相对θ₃非平/θp平，及裸θJ在3,p均非平，两型在任意原分母下f≤p^{1/3−ε}全部排除；已整J扩大至f≤p^{1−ε}。同一j0最大阶中按整端内容计全部非交换比较，坏末点≤a²R⁴p^{-1+o(1)}，在aR²≤p^{1−δ}保留R/logR个真独取Hecke行；r整除内容的支单独付。原单St/有向cuspidal物理频率、全尖整性、18倍挠及圆分范数给logden=o(p^{4/3})并接两混合周期下界封口。合R2064，3∤v_pJ的裸分拆不分三处类型在三分之一次窗全排；未扩大三平整点的旧平方根窗。
+
+- **R2066** 29208d2dc294201b83c4a752da3e1a0ccf9d77b0：无二挠匹配的原旋转三次调节子**：[R2066](results/R2066-original-prime-line-discriminants-and-the-rotation-cubic-regulator.md)。任意原K、p≡2mod3、整J，原旋转三次域F给h(J)≪p(1+R_F)logp。原线商微分判别式d_ℓ的总积p¹²，低e先延全部Fp²标量使每线p赋值12/(p+1)；三色W_i=V_i³/p¹²是原F普通单位，两个非实色只差p次根和指数小余项。固定两对数并保|n|R_F≪pL得无额外logR损失。九类数一域迫R_F+1≳p/logp，变化K有对应h_K、D_K下界；非整J的(W_i)真为(p²−1)次理想幂，未作普通单位。没有变化R_F的足够上界。
 
 - **R2065** cfe4012fdf5425ec98f4d93f1f08a9134379af29：[变化K的CM周期及二号排除](results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md)，冻结源6d565bc1f1fd895e60fe149f294645a94f47057a已根全文审。整J下界max(p,p²/(√D log²D))；全有理下界max(p,p^{4/3}/(D^{1/3}logD))。同K多素/高层P保比较域G损失。R1318+R1947+固定CM p²界排掉二号平凡/Q(i)两全部有理J支；大p余点E[2]满S₃。适配行去p判别式D₂′≳p^{2/3}/log^{10/3}p。根亲读高层R1737/R1743、R1318/R1947/R2020/R2049及CM作者讲义。没有给一般D或一般符号的全p界。
 - **R2064** 5b7f14315e5670fc9d72f7556b4cc62099c60635：[全根号三次导子窗](results/R2064-all-root-numbers-in-the-original-relative-and-bare-cubic-conductor-windows.md)。原相对θ₃=1或裸分拆三进立方、f≤p^{1/2−ε}时整且h≪p^{2−ε/4}log²p；全部h_K1绝对排，裸含九域；hf log²p loglogp≤c√p亦排。相对p11两六邻根号都付。真正H·Qζ3p的6T(1−u)挠等式与固定θ多谱已核。
@@ -32,11 +34,10 @@ root公库旧本地6669e32533cd262522c335f06219907c10188fd1已被远程更强正
 
 global原p线三次调节子9e0b83be已正式R2066，完整证据见上。四阶原旋转相对单位拟补，先查重和审，尚未以变化相对调节子推出p排除。
 
-height野3且θp=1单St多频全分母稿82a3512f1467a960ce3d349c0a53aff28d451a9f待根完成审查：声称f≤p^{1/6−ε}全部分母排，已整J可扩f≤p^{1/2−ε}。global/kummer已逐式独核，root仍需核Brandt整标量级数的全尖传递、18倍挠与首个独立Hecke行的范数估计。未据候选删支。
+height两野3型与净标签增强已根逐式审完并正式R2067，源82a3512f/8eb98a9f/24c4036c。任意原分母f三分之一次窗、已整f近一次窗全排；其双真导子和非整高度分离新稿3bdd5e21另待核。
+kummer完整2∞源8a8f72f1725c75e3b386e0f6b538ed88b6fc68c0、合6∞源8d3c509386daa4b7488a659c96a4fa6f6578725a均已根全文审，R2056§5/R1327及Dokchitser原文已再核，待正式。真p惯性给原G₂内−I₂非平；fullGL₂→D₈的S/T及diag(u,1)给Wab=Q(i,k)，随后原R1947小去p导子与p²界冲突。global/height独核。
 
-kummer完整2∞/p∞共同域D₈排除稿8a8f72f1725c75e3b386e0f6b538ed88b6fc68c0已根读，R2056§5/R1327及Dokchitser原文已再核，待正式。真p惯性给原G₂内−I₂非平；fullGL₂→D₈的S/T及diag(u,1)给Wab=Q(i,k)，随后原R1947小去p导子与p²界冲突。global/height独核。
-
-原HR逃出H₂,H_J混合平面、二挠号不等M、其它K、大D/导子/一般分母及原单p仍必须继续。近满秩、Selmer类与调节子下界均非自行矛盾；2-new整格未付。候选野3、D8在正式前仍列open。
+原HR逃出H₂,H_J混合平面、二挠号不等M、其它K、大D/导子/一般分母及原单p仍必须继续。近满秩、Selmer类与调节子下界均非自行矛盾；2-new整格未付。两野3仅按R2067已付量词删支；完整6∞正式前仍列open。
 
 ## 去重和文件规则
 

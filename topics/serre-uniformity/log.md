@@ -16,3 +16,14 @@ R2064首次CAS03:00:34因主线并发未落地，global03:00:52实际pull --reba
 - **R2066：无二挠匹配的原旋转三次调节子**：[R2066](results/R2066-original-prime-line-discriminants-and-the-rotation-cubic-regulator.md)。任意原K、p≡2mod3、整J，原旋转三次域F给h(J)≪p(1+R_F)logp。原线商微分判别式d_ℓ的总积p¹²，低e先延全部Fp²标量使每线p赋值12/(p+1)；三色W_i=V_i³/p¹²是原F普通单位，两个非实色只差p次根和指数小余项。固定两对数并保|n|R_F≪pL得无额外logR损失。九类数一域迫R_F+1≳p/logp，变化K有对应h_K、D_K下界；非整J的(W_i)真为(p²−1)次理想幂，未作普通单位。没有变化R_F的足够上界。
 
 9e0b83be全文根审，并直接读Raynaud1974 Cor3.3.6和已核BW作者§5。关键是先在e≤6的好模型延全部Fp²×，再到所有线定义域；核余切长度相等与总积p12共同给p处精确赋值。真实微分缩放、原实色含μp、两非实共轭主阶相同及nR保持，均逐式核。R2065已推cfe4012fdf5425ec98f4d93f1f08a9134379af29；原三次字段调节子仍可大，继续独立消费及全部原输入。
+
+
+## 2026-12-07 — R2067：净环类标签扩大两种真野三导子窗
+
+- **R2067：两种真野三型的净环类标签与扩大导子窗**：[R2067](results/R2067-clean-ring-class-labels-and-the-two-original-wild-cubic-conductor-windows.md)。原K=M，真实相对θ₃非平/θp平，及裸θJ在3,p均非平，两型在任意原分母下f≤p^{1/3−ε}全部排除；已整J扩大至f≤p^{1−ε}。同一j0最大阶中按整端内容计全部非交换比较，坏末点≤a²R⁴p^{-1+o(1)}，在aR²≤p^{1−δ}保留R/logR个真独取Hecke行；r整除内容的支单独付。原单St/有向cuspidal物理频率、全尖整性、18倍挠及圆分范数给logden=o(p^{4/3})并接两混合周期下界封口。合R2064，3∤v_pJ的裸分拆不分三处类型在三分之一次窗全排；未扩大三平整点的旧平方根窗。
+
+三源全文82a3512f、8eb98a9f、24c4036c已逐项根审。底曲线全部非交换比较先合回真实j0最大阶；3O包含于O_M+O_Mπ，Smith最小指数给循环a核数≤cont(α)的a部分乘p^{o(1)}。r整体除α时先计norm a²坏源，再乘全部r后继，未假设a<√p。总坏量除真实h(O_a)R²后只需aR²<p的幂级余量。两个p型各自付环面积分与物理Whittaker，满层标量级数的整性不假设整JL；18倍挠、有限范数和实Gram首项分别核过。全部有理先付den=o(p^{4/3})，再从三维到二维混合周期得到arch≫p²，已整直接用后者。
+
+R2066已推29208d2dc294201b83c4a752da3e1a0ccf9d77b0；两次non-ff均即刻真实pull/rebase再推。终端重置后恢复tree:0稀疏本，公库03:35:42 UTC实际pull到82cd3e8acb9fa4871a1993113c0a2accbe6e43aa，私库03:38:41到4fac2314bb3e06011b2ae416dc2a3591e7b0b6f6，三README unchanged。野三剩余超窗/非适配型、变化K和孤立p继续；完整六塔待正式，不以阶段成果收尾。
+
+R2067首候选933d4eeef6959448ac8037bd97d805724ddaaa98在03:45:18的更新接口返回错误且正文未落地；root立即实际pull/rebase，03:46:44到7d911537622af9e5ee7f49ab8ceed5827f369d6a，两README unchanged，随后基于新主线重试。
