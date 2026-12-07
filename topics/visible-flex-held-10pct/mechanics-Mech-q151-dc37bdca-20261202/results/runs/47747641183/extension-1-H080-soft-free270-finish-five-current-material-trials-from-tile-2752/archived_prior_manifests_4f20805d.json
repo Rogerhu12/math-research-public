@@ -1,0 +1,8 @@
+{
+  "source_commit": "4e6fc862e70a263441265dfbeba051a907635a8d",
+  "retained_current_manifest": "results/runs/47747641183/extension-1-H080-soft-free270-finish-five-current-material-trials-from-tile-2752/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199941084,
+  "registry_sha256": "96812c4f37542c69c5a15b761d83b32d7aa56046346cfa9b098e61bf208f2887"
+}
