@@ -1,19 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "337: read the measured sources, signed surface peaks and saved material cursors of the archived H040 soft/free 270-degree 2447-direction field.",
+  "purpose": "338: finish the remaining 775 G5/8192 tiles at the measured spring-held 270-degree field and compare complete independent sources and surface grids. Preserve the actual two spring travels and the original 2447 directions.",
   "jobs": [
     {
-      "name": "read-H040-soft-free270-2447-actual-sources-faces-and-material-cursors",
-      "script": "read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.py",
+      "name": "H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field",
+      "script": "contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.json",
+        "{task}/parameters/contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d.json",
         "--plan-sha256",
-        "b5c40f943742261f38107a0a3c6cb2a6680e91ce122377539138e77d92d8cf7c",
+        "3d1eefdec087ad9965c9bba54fdb8d721c5fdc61894ca9bd5f21146edaf6ac0f",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

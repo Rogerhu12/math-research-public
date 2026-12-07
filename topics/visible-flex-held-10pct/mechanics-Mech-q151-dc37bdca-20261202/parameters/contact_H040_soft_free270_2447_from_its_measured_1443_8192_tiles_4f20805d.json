@@ -1,0 +1,14 @@
+{
+  "reader": [
+    "scripts/read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.py",
+    "6b148ae24b4a19110935b236272932e0bc440b57deac021bd689429abf9df452"
+  ],
+  "reader_plan": [
+    "parameters/read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.json",
+    "b5c40f943742261f38107a0a3c6cb2a6680e91ce122377539138e77d92d8cf7c"
+  ],
+  "measured": [
+    "results/runs/47780609256/extension-1-read-H040-soft-free270-2447-actual-sources-faces-and-material-cursors/output/actual_H040_soft_free270_2447_independent_sources_faces_and_cursors.json",
+    "1178278f8b6ab4f3d4307356c36cdaf85b09d4b6fe603bc78c847e815a786d7b"
+  ]
+}

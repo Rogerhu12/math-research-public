@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field",
+  "script": "contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_soft_free270_2447_from_its_measured_1443_8192_tiles_4f20805d.json",
+    "--plan-sha256",
+    "3d1eefdec087ad9965c9bba54fdb8d721c5fdc61894ca9bd5f21146edaf6ac0f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
