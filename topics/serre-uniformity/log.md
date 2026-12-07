@@ -176,3 +176,12 @@ R2114主体成功1f45daa571e512b2cc478d7d47336bb020d1f9e5/blobf6cac1ebf840ae20c7
 R2114两因子补充已成功b19618e4959028d65837a0e824d215b2529c4d2a/blob0113d6e963af6ac6718d94d33bb8eb7c9e1a4893，全文逐字回读。写前HANDOFF8366B原样归档至HANDOFF-archive-2026-12-07-through-R2114-linear-factors.md，不撤回历史与失败收据。2026-12-07 15:49:43 UTC公库实际git pull --rebase成功HEAD0fffe4734e3746e7cd138634e6ab33cd3f2fdfc8；15:49:51私库成功HEAD4094f2fe98808fe3a32cb5668e6aa5a1419bc3ed。run47758374113/job146766978896完整setup至cleaning日志root亲读，私库实际fast-forward。实际git对象根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤16:49 UTC。
 
 16:07:09 UTC Tate首次fresh提交4d2ccfa60ce931ebb56d205209e3ad0431caa487的update_ref返回UNKNOWN，同调用立即rerun实际双pull；2026-12-07 16:07:25 UTC公库实际git pull --rebase成功HEADe2bbdb1bed1fd787d90bd97608b89ecb97c2570e；16:07:33私库成功HEAD07ebffb14a785dfbb990f6af92d97d5057adfa5a。run47758374113/job146779843642完整setup至cleaning日志root亲读，私库实际fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤17:07 UTC。 本次从最新主线重新核六文件并创建新树，不重放失败树。
+
+
+## 2026-12-07 — R2095真模四首脱层与全正平方c4
+
+- **R2095应用补充：正平方c₄的真模四首脱层与全最高层积**：[同一R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原负平方模型两点之和无有理半点，真GL₂(Z/4)商为S₄，首脱层总m=2；F=Q∛((u+v)/(u−v))的指定二号有精确范数判别式sf(uv)²。故P²≲Rsf(uv)log⁵(3Rsf(uv))，平方uv时全部极点消失。进一步全正平方c₄的同一P_all²≲ε(R₊W₄)^(1+ε)，W₄只计分母非四倍估值；共M支有效，共I由真二表排。新覆盖是旧可m3/4的共M四次分母支；任大R₊、W₄仍留。
+
+源4ba23f06772a4276d3d8c039f539013c5ae00a46/blobf8b8a29e5bee2495accf27a3b0924b1ba0800fd4 §§5–8根全文；原R2095、R2098、R2102、R2108接口逐项独核。固定切线八点二同源下降自足，GL2(Z4)真正N′商、分划交换校正−1/−3及Kummer注入全付。精确L/F导子仅声明原uv素6,w≥5；全正平方参数只需无半点和m2，t3的真实原迹排除。新无极点消费者是共M平方uv，旧sfuv>1不重计。各p共用同一K而一次消费全部最高层；一般常数可无效，不能拆各界再把变动支撑漏掉。
+
+R2109 Tate补充已成功324ceadd6154618065276e4a48ee66edc21fddc9/blobe8dc4333a8da820bc5c308deafe0251e0c28afae，全文同文。私库QUEUE在实际HEAD07ebffb14a785dfbb990f6af92d97d5057adfa5a回读blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c，仍本会话进行中；不作无必要改写。

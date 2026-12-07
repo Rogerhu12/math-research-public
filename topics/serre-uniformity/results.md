@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2095应用补充：正平方c₄的真模四首脱层与全最高层积**：[同一R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原负平方模型两点之和无有理半点，真GL₂(Z/4)商为S₄，首脱层总m=2；F=Q∛((u+v)/(u−v))的指定二号有精确范数判别式sf(uv)²。故P²≲Rsf(uv)log⁵(3Rsf(uv))，平方uv时全部极点消失。进一步全正平方c₄的同一P_all²≲ε(R₊W₄)^(1+ε)，W₄只计分母非四倍估值；共M支有效，共I由真二表排。新覆盖是旧可m3/4的共M四次分母支；任大R₊、W₄仍留。
+
 - **R2109应用补充：真 Tate 单位与超出CM射线的原全排族**：[同一R2109 §10](results/R2109-positive-density-pole-certificates-for-finitely-many-original-Cartan-fields.md)。每个真裂极点必使432成为模q的pʰ次幂；完整Φₘₚᵃ(432)支撑迫h<vₚ(432^(p−1)−1)，不偷换分母幂深度为实际表示深度。对每个p>37、p2mod3（含Wieferich），全局Hilbert积构造单一范数多项式，所有极点可过任意有限M/i射线及A₁[pᵃ]真实Frob条件，仍有一极点的432非p次。简单因子把唯一候选锁p，原全族全p>37满射；任两坐标增长及任有限位/有限N同一CM辛比较可同时指定。仅排实际满足证书/构造的原族，不覆盖任意输入。
 
 - **R2114应用补充：两个线性因子各有真实活动素**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。负平方原参数的u+v、u−v各自必有q≥5且估值非三倍，二素不同；任一因子在6外立方或总活动素至多一枚即全p>37满射，含任意2/3估值和任多极点。真5/11/17迹与已执行972全新空间证书接合；匹配两二分域时正反方向都非空。另对p5/11mod24，全w≥5锁二处正向，单一reverse乘积的3及全部小裂素单位条件同时成立。仍留两个以上任大活动素及相容匹配分支。
