@@ -14,10 +14,10 @@ $$
 $$
 with the exact Frobenius restriction
 $$
-                     2e\mid r-\left(\frac{-3}{r}\right).
+                     6e\mid r-\left(\frac{-3}{r}\right).
                                                                           \tag{3}
 $$
-The $6(\tau(P)-1)$ primes thereby specified are all distinct. Each is larger than $79$ and avoids $6$. In particular, one obtains six different witnesses for the whole $P$ at once, one in each of the prescribed integers. The set of integral $J$ on this locus admits no original nonsplit normalizer exception above $37$ either.
+The $6(\tau(P)-1)$ primes thereby specified are all distinct. Each is at least $6e-1$ for its particular index and so is larger than $241$ and avoids $6$. In particular, one obtains six different witnesses for the whole $P$ at once, one in each of the prescribed integers. The set of integral $J$ on this locus admits no original nonsplit normalizer exception above $37$ either.
 
 As a consequence, for every $A\in\mathbf Z$ the nonsingular, non-CM curve
 $$
@@ -43,7 +43,7 @@ Choose $b\in\mathbf Z$ with $bP\equiv1\bmod3$ and put $w_j=\omega^{bj}w$ for $j=
 $$
                     \frac{w_j^e-(\pm\bar w_j)^e}{w_j\mp\bar w_j}.
 $$
-Primitivity excludes $(w_j^2-\bar w_j^2)^2$ and every earlier Lehmer number. A prime of $C$ cannot divide this quotient, by the coprimality already proved. Therefore the residue of $w_j/(\pm\bar w_j)$ has exact order $e$: every proper divisor of $e$ is odd, and at a root of that smaller order its corresponding earlier quotient would vanish. The residue degree in $M$ is at most two, so $r=2,3$ cannot realize $e>37$. At an inert $r$ the field Frobenius sends $w_j/\bar w_j$ to its inverse, while it belongs to $\mathbf F_r^\times$ at a split $r$. The two signs give order $e$ and $2e$, respectively, for $w_j/\bar w_j$. Since $e$ is odd, $r-(\frac{-3}{r})$ is even and (3) follows for both signs.
+Primitivity excludes $(w_j^2-\bar w_j^2)^2$ and every earlier Lehmer number. A prime of $C$ cannot divide this quotient, by the coprimality already proved. Therefore the residue of $w_j/(\pm\bar w_j)$ has exact order $e$: every proper divisor of $e$ is odd, and at a root of that smaller order its corresponding earlier quotient would vanish. The residue degree in $M$ is at most two, so $r=2,3$ cannot realize $e>37$. At an inert $r$ the field Frobenius sends $w_j/\bar w_j$ to its inverse, while it belongs to $\mathbf F_r^\times$ at a split $r$. The two signs give order $e$ and $2e$, respectively, for $w_j/\bar w_j$. For every $r>3$, $r-(\frac{-3}{r})$ is divisible by six: it is even and the quadratic character of discriminant $-3$ equals the residue sign of $r$ modulo three. As $(e,6)=1$, this proves (3) for both signs.
 
 For a fixed rational $r$ the choice of its prime above $r$ can only invert all three ratios simultaneously. At that fixed prime the three ratios differ by the distinct reductions of $\omega^{2bj}$. Two elements of orders coprime to $3$ cannot differ by a primitive cube root of unity. Thus $r$ cannot occur for different $j$. For a fixed $j$ its order determines the sign and $e$ uniquely. This proves simultaneous distinctness across the six columns and all indices.
 
