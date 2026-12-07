@@ -42,6 +42,8 @@ R99 的同时 Euler 单位补篇现在允许任意多辅助因子共享同一研
 
 在惰性 $p$、平方free辅助导子且每个因子 $Q_i\equiv1\pmod{p^a}$ 上，新的原 Frobenius 线使两自相关的有理组合具有不相消的二次读数：精确截断赋值为 $\min(a,2v_pJ_{137},2v_pJ_{219})$。这统一检测两原角，尚未提供任何有限例外外的非零输入。[全精度不相消式](results/R99-supplement-the-inert-frobenius-lines-and-a-rational-test-for-both-original-angular-moments.md)
 
+R188 将 R1239 的固定5、13对数界用于 R166 的两个原 primitive 行及真实测试 $h$，得到正密研究子集上 $\Omega(p)$ 个实际 supersingular 主部和有界两列 Smith 损失。此为完整 jets 的局部结论；原完整 $h(T_qD_i)$ 的 signed 总和在这两颗星上无条件为零。因此不能以局部检测或完整 Hecke 平移替代原两个未平移标记读数。[固定星上的原主部](results/R188-bounded-depth-detection-of-the-two-original-supersingular-principal-parts-on-fixed-stars.md)
+
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。

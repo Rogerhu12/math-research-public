@@ -21,3 +21,7 @@
 ### R187：固定二次ray坐标的有界深度与两原仿射分母
 
 [完整证明](results/R187-fixed-quadratic-ray-coordinates-of-bounded-depth-and-the-two-marked-affine-denominators.md)。母R1239使任固定正密研究ray留下任意接近原密度的子集，同一个C同时界固定Gaussian mismatch系数、两虚二次反不变ray格的probe指数、实二次反不变ray群全长；对所有p^a统一。原两affine tests均满足max(t_i(0),t_i(e_r))=max(0,b_p(S)−min(vM′_i,vΛ_r))≥a−C，故真正低于a−C的指定非零校准足以原非消失。尚未构造该节省。加法Z_p余格长≤C不代modp群环长有界；d=1时后者已可为p。
+
+### R188：固定5、13星上的两原完整超奇异主部有界深检测
+
+[完整证明](results/R188-bounded-depth-detection-of-the-two-original-supersingular-principal-parts-on-fixed-stars.md)。原G137/G73、R166共同h及R170真代表保全部物理标记。母R1239给同一正密研究子集和固定精度a，任primitive两行组合在至少(|SS|−O(1))/6个真实点有非零完整主部；5、13固定相反符号的两星在Ω(p)个不交组上同时检测两列，两个Smith指数≤a−1。完整jets阶≤a+1，高jet非零不代residue。原完整h(T₅D)、h(T₁₃D)总和均为零；原两个未作用Hecke的signed总和仍未解。

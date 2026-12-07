@@ -471,3 +471,8 @@ R185已推7df1993a并原提交hash核回；终端09:37断连后09:41重建公库
 
 母R1239逐式根/global核通过后，固定Gaussian mismatch、三二次probe及real unit在任预指定正密study ray同时有界深；原两测试的零/单列校准有精确max公式，未构造saving。
 明确Z_p加法长度与Fp群环长度的区别，d=1给长度p反例。R186已推565842b7并7文件immutable核回，runner47794498388继续actual source pull；临时检出再次消失后保既有readme/own-H门非force发布。
+
+## 2026-12-07 10:03 UTC — R188固定星的真实主部与新source回执
+
+完整核R170在p>2a+2时N=a+1、5/13符号表和p^t主部注入；两原row有正密集合上的Ω(p)有界深local检测，完整Hecke signed总和仍零。
+root/global全文核，归档R187交接；runner47794498388两库actual pull于09:54:13/09:56:10成功，三rule pins未变，私库失败原生操作未混记。
