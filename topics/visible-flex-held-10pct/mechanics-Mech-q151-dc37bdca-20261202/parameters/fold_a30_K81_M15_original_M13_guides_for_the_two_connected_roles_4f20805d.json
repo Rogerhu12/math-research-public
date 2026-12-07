@@ -1,0 +1,47 @@
+{
+  "common_operator": [
+    "scripts/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.py",
+    "ac7ec1c28249218bf4197965c283ac7de05818141c990a8aa6926e8a59439792"
+  ],
+  "common_request": [
+    "parameters/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.json",
+    "902037ceb5b91d810f6a1b1437f4b2459ee462861c6a49d0476d45167b6833e7"
+  ],
+  "M13_contract": "5ffe9e370f455cd57d8533494b9fb6bca4a2c7137658ce0d168e6cb4fc20e086",
+  "minimum": {
+    "role": "minimum",
+    "M13_guide": [
+      "results/runs/47737042654/extension-1-read-measured-a30-M13-well-and-check-completed-publication-references/output/a30_M13_minimum_at_00365.json",
+      "2480c2ca68d183d0a3df10650a2f9b7e6f7bfd3e5db336e3f5f3e2dbcb52cd79"
+    ],
+    "guide_point": "accepted_minimum",
+    "guide_G5_state": "0b77abc3760591ddc3c85064bd3441a8227d599741bc195934e19e486287d252",
+    "guide_archive": {
+      "run_id": 47714984157,
+      "job_id": 146289077005,
+      "source_commit": "38978f632d3f3aea9152fd4a1dc0b4b10e97012d",
+      "archive_id": 16022197298,
+      "archive_bytes": 2562204615,
+      "archive_sha256": "40ceda040b27ef3970eaf39abc0cfab8cb85ecc429fafaff987100979fb17765",
+      "archive_name": "q151-extension-47714984157-1-a30-K81-M13-minimum-from-224-G3-blocks-at-second-section"
+    }
+  },
+  "saddle": {
+    "role": "saddle",
+    "M13_guide": [
+      "results/runs/47761349616/extension-1-read-a30-M13-saddle-and-same-wall-signed-barrier-against-the-accepted-well/output/a30_K81_M13_same_thickness_saddle_and_signed_pair_at_00365.json",
+      "55cf45443f11d33bf6446e51f9431f21e24188005d436eb0572755745c93af71"
+    ],
+    "guide_point": "latest_measured_fixed_section",
+    "guide_G5_state": "9b7693e485357e58b5e852b9ff186543cd2e81bb47cb16eaa4e21d64825e9121",
+    "guide_archive": {
+      "run_id": 47714984157,
+      "job_id": 146289076964,
+      "source_commit": "38978f632d3f3aea9152fd4a1dc0b4b10e97012d",
+      "archive_id": 16033207174,
+      "archive_bytes": 3921982786,
+      "archive_name": "q151-extension-47714984157-1-a30-K81-M13-saddle-from-original-negative-M13-section-at-00365",
+      "archive_sha256": "79e6bba862597b1d53e6891d08823c3140c9e1b2e30fc60bb56edc832b2424c1"
+    }
+  }
+}
