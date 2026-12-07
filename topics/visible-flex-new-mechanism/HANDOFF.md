@@ -41,7 +41,7 @@ art **16046788130/37467980B/SHA97f0be25e2dbc753400d0065c4739bce2575f28d60580b9e7
 **47791124286/J146533324053** 373.548s只补48未存接点，原17位置/一导逐比特复用；全部65时seed g峰2.03141494。源 **711eb603/2ba56cb2**。
 art **16046953563/28095532B/SHAe6cec0d176fbf04e200fcc1e98faf6eff8a080f09273198479cc1aa4737f98e6**，all-fixed-grid-material-states-with-original-seventeen-preserved.npz；此包无原参考基字段，应与16042329837合并。
 上述两实际回执 **a9c3c575/97482581**：notes/2026-12-07-the-endpoint-only-family-stalls-before-linear-feasibility-and-all-fixed-material-time-knots-are-now-available.md。
-**root当前接每个接点的连续物理控制＋准确活跃半空间可行方向，保真几何验收**。旧9控制结果只作初值，不冒连续证。
+**新65独立控制＋逐时准确活跃半空间47795192023/J146547068876正在原科学运行**；源42429e6e/96adbe8d，唯一配置6b2224d6，复用旧系数。定义与验收见notes/2026-12-07-independent-controls-at-every-material-junction-and-actual-active-halfspace-directions.md。不冒连续证。
 
 ## exact：真hard非实P4球及更强耦合门
 
