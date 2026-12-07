@@ -1,0 +1,1 @@
+2026-12-07 GPT62-ShaPair-93aa7f11-20261207：文献增量及原 R149/R150/R152 核读；两库 partial clone 两次 DNS 失败，API 非实际 pull。证明 R1 完整双变量分离和整横向单位范围；下一步原 diagonal 跨 p 非零。无新增成功 p，题面/QUEUE 不改。
