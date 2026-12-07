@@ -95,4 +95,76 @@ $$
 $$
 The elliptic correction $(t/I)^n$ and the evaluation at the genuine CM $p$-division points persist. Formula (3) shows that repeated integrals of this source against $dt/t$ are finite sums of the classical polylogarithms at $\pm\alpha t$. This does not replace (4) by its rational-parameter coefficient in the Selmer test, or identify the complete projected unit with the logarithm of a fixed number. Infinitely many primes satisfying the test are not proved here.
 
+
+## The two local characters at their first usable precisions
+
+Here the completion of $L$ at $p$ is $L_p=K_p(\pi)$, with $\pi^{q-1}=p$, $q=p^2$. In fact $[-p]$ reduces to the $q$-power Frobenius on $E$ (supersingular trace zero over $\mathbf F_p$). In the rational parameter $\tau$ this gives $[-p](t)\equiv t^q\bmod p$ and its linear term is $-pt$. The Lubin–Tate intertwiner $\tau(P(Y))$ with derivative $1$ and
+$$
+ I(\tau(P(Y)))=\ell(Y),\qquad \ell(Y^q-pY)=-p\ell(Y),\quad\ell'(0)=1
+$$
+is integral. This is the strict isomorphism of the two Lubin–Tate groups for $-p$ over $W(k)$; uniqueness and rational input give coefficients in $\mathbf Z_p$. Take $Q=P(\pi)$. After excluding the fixed primes of bad reduction for the rational functions, the complete logarithmic derivative
+$$
+ Y\,\frac{d}{dY}\log\Phi(P(Y))=\sum_{n\ge1} C_nY^n
+$$
+has integral coefficients. They are anti-invariant under the unramified conjugation $\phi$ of $K_p$. Let $P_i$ denote projection on tame weight $i$ of the local field for $\pi\mapsto[a]\pi$. The coordinates of the global $\mathcal O$-component are
+$$
+ x=\frac{p}{\pi}P_1\log\Phi(Q),\qquad
+ y=\phi\left(\frac p{\pi^p}P_p\log\Phi(Q)\right),\qquad
+ \beta=\frac{x-(1+p)y}{p^2}.
+$$
+The displayed conjugation acts on the local field *before* external coefficient scalars. In particular on the raw coefficients of this specific function it is a minus sign.
+
+The local unit lattice has $\mathcal O$-coordinates $(y,\beta)$, and its finite residual Kummer line is $\ker(y\bmod p)$. These numerical assertions are the local-field calculations in [R1252, §§1–2](../results/R1252-an-exact-selmer-bound-from-the-native-tame-coordinates.md): the field here is the same tame extension of the unramified quadratic field, the Teichmüller scalar on $E[p]$ is the same, and the Lubin–Tate parameter and $[-p]$-polynomial have just been identified. In particular the finite local classes come from division of formal points of parameter valuation one, giving a totally ramified extension with unique break one. The complementary Artin–Hasse basis element of level one has break $p(p+1)-1$.
+
+We explain the global part for this curve. Put $\psi=\omega_p\bmod p$. The $\psi^p$-component of the scalar virtual units in $L^\times/L^{\times p}$ (all valuations divisible by $p$) has $k$-dimension $1+r$, by the class and unit exact sequence and external coefficient conjugation. Its kernel at $p$ has dimension $r$: it is the everywhere unramified character space reflected by the Weil twist $\chi_{\rm cyc}(\psi^p)^{-1}=\psi$. Away from $p$, units give unramified Kummer extensions; the unique prime over $p$ splits in every unramified elementary $p$-extension since its ideal class is killed by $q-1$ (its $(q-1)$-st power is $(p)$). These observations prove that the entire virtual-unit local image is a single line. The original Selmer classes belong to this virtual space by the Weil twist and the local conditions checked above. If $r=s-1$, the strict-kernel bound makes their local image nonzero, so the virtual line is the finite Kummer line. The same conclusions hold on the coefficient-conjugate component. From (2) and finite Gras, the global unit under study is $p^r$ times a full global unit. If $r\ge s$ this already gives $v_p(y),v_p(\beta)\ge s$. If $r=s-1$, the reduction of the full global unit is a virtual unit in the finite line, so it contributes another $p$ to $y$. Therefore in all cases
+$$
+ s\le\min\{v_p(y),\,1+v_p(\beta)\}.                              \tag{5}
+$$
+This argument needs the elliptic-unit inclusion proved above; equality of the particular unit's index with the characteristic ideal is not required. In particular an infinite usual primary group forces $y,x\in p^4\mathcal O$ and $x-(1+p)y\in p^5\mathcal O$.
+
+Put $J(t)=A'(t)/A(t)+A'(-t)/A(-t)$, $B(t)=I(t)/t$, and $f_j=[t^j]J(t)B(t)^{-j-1}$. Thus $f_j$ is a coefficient of the actual invariant-logarithm derivative by (4). Defining $F_r=f_{r-1}/r$, all corrections, including the Lubin–Tate ones, are given by
+$$
+ C_n=n\sum_{r=1}^n F_r[Y^n]\ell(Y)^r.                            \tag{6}
+$$
+Only $r\equiv n\bmod(q-1)$ contribute. Indeed $\ell([a]Y)=[a]\ell(Y)$ for each Teichmüller unit. All coefficients can be computed from the two fixed rational functions and $\ell(Y^q-pY)=-p\ell(Y)$.
+
+In fact $J(0)=-2\sum_\alpha\alpha=0$ in characteristic zero. To verify it arithmetically, (5) gives $y\in p\mathcal O$ for all sufficiently large inert primes. For any integral unit series $u(Y)=1+\cdots$, its logarithmic derivative coefficients obey $C_p\equiv C_1^p\bmod p$, by factoring $u=\prod_{k\ge1}(1-a_kY^k)$ and retaining divisors of $p$. The weight-$p$ projection is $y\equiv\phi(C_p)\bmod p$, so $C_1=J(0)$ vanishes modulo infinitely many primes. The number is fixed, hence zero.
+
+For the full congruences only seven nonzero-index terms are needed. Put $M=q-1$. Expanding the logarithm at $\pi$ gives the exact two sums $x=\sum_{j\ge0}p^{1+j}C_{1+jM}/(1+jM)$ and $y=\phi(\sum_{j\ge0}p^{1+j}C_{p+jM}/(p+jM))$. Thus
+$$
+\begin{aligned}
+ x&=C_q+
+     \frac{p^3 C_{2q-1}}{2q-1}+
+     \frac{p^4 C_{3q-2}}{3q-2}\pmod{p^5},\\
+ y&=\phi\left(C_p+\frac{p^2 C_{q+p-1}}{q+p-1}
+           +\frac{p^3 C_{2q+p-2}}{2q+p-2}
+           +\frac{p^4 C_{3q+p-3}}{3q+p-3}\right)\pmod{p^5}.      \tag{7}
+\end{aligned}
+$$
+For $j=4$ the denominators are units. For $5\le j<p-1$ their valuations are at most one (indeed they are units except possibly $j\equiv1\bmod p$ in the first sum). For $j\ge p-1$ use $p+jM<p^{j-3}$ for sufficiently large $p$. This justifies the truncation independently of the size of $s$.
+
+The first nonlinear term of $\ell$ is $cY^q$, with $c=-1/[p(1-p^{q-1})]$. Consequently
+$$
+ x\equiv f_{q-1},\qquad
+ y\equiv\phi\left((1+p^2c)f_{p-1}
+              +\frac{p^2 f_{q+p-2}}{q+p-1}\right)\pmod {p^3}.     \tag{8}
+$$
+Here $f_{p-1}=C_p$ is integral and is zero modulo $p$: $C_1=0$ and the congruence just proved applies. Hence $f_{q+p-2}=C_{q+p-1}-(q+p-1)c f_{p-1}$ is integral. Reducing (8) modulo $p^2$ and using (5) with $s\ge2$ gives the universal lower congruence $f_{p-1}\equiv0\bmod p^2$. With $M_i=\sum_\alpha\alpha^i$, the low part in (8) has the finite expression
+$$
+ f_{p-1}\equiv -2 M_p
+       -p[t^{p-1}]J(t)\log B(t)
+       +\frac{p^2}{2}[t^{p-1}]J(t)(\log B(t))^2
+             \pmod{p^3}.                                        \tag{9}
+$$
+All coefficients required from $\log B$ are integral: $J(0)=0$ and parity allow truncation at degree $p-3$; the denominators of the integral defining $I(t)$ in that range and of the formal logarithm are $p$-units. Thus the known lower congruence gives a genuine identity for the complete first correction,
+$$
+ [t^{p-1}]J(t)\log B(t)\equiv-2M_p/p\pmod p .
+$$
+On a fixed Frobenius class of the splitting field of $A$, excluding its finite bad primes, the right side can itself be read by algebraic logarithms. If $\sigma$ is arithmetic Frobenius at the chosen place, $\sum_\alpha\sigma\alpha=0$. As all roots are local units, expanding $\alpha^p/\sigma\alpha\in1+p\mathcal O$ gives
+$$
+ \frac{M_p}{p}\equiv-\sum_\alpha\sigma(\alpha)\,
+                    \frac{\log_p\sigma(\alpha)}p\pmod p .
+$$
+Formula (9) still requires its complete next corrections and the separate $f_{q+p-2}$ in (8), or all the terms in (7) for the stronger fourth and fifth digits. Finite depth of the fixed scalar in the last display alone does not prove the required whole-primary conclusion.
+
 [Gross curves and the $X_0(49)$ model](https://arxiv.org/abs/1711.07554) · [Kato, §1.3 and §15.5](https://www.numdam.org/item/AST_2004__295__117_0/) · [Rubin, Theorem 3.3](https://doi.org/10.1007/BF01239508) · [Oukhaba–Viguié, §1 and §4](https://doi.org/10.4153/CMB-2011-173-1) · [Original model and integral invariants](https://www.lmfdb.org/EllipticCurve/Q/49/a/4)
