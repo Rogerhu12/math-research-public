@@ -11,6 +11,8 @@ from scipy.linalg import block_diag
 
 TAU = 2 * np.pi
 A = .5
+CORRUGATION = .005
+AREA_DENSITY = A
 RHO = .31
 MODE_R = [(k,n) for k in range(3) for n in range(4)]
 MODE_Z = [(k,n) for k in range(3) for n in range(1,4) if (k,n)!=(0,1)]
@@ -25,16 +27,18 @@ def raw_field(u,v,theta,b):
     g=sv**2+np.sin(2*u)**2
     gu,gv=2*np.sin(4*u),np.sin(2*v)
     dr=np.zeros_like(u);dru=dr.copy();drv=dr.copy()
-    z=A*sv;zu=dr.copy();zv=A*cv
+    tube=A+CORRUGATION*(np.cos(4*u)-1)
+    tube_u=-4*CORRUGATION*np.sin(4*u)
+    z=tube*sv;zu=tube_u*sv;zv=tube*cv
     for a,(k,n) in zip(theta[:len(MODE_R)],MODE_R):
         if a==0: continue
         x,y=np.cos(2*k*u),np.cos(n*v)
         dr+=a*x*y
         dru-=2*k*a*np.sin(2*k*u)*y
         drv-=n*a*x*np.sin(n*v)
-    r=1+A*cv+g*dr
-    ru=gu*dr+g*dru
-    rv=-A*sv+gv*dr+g*drv
+    r=1+tube*cv+g*dr
+    ru=tube_u*cv+gu*dr+g*dru
+    rv=-tube*sv+gv*dr+g*drv
     for a,(k,n) in zip(theta[len(MODE_R):SHAPE_N],MODE_Z):
         if a==0:continue
         x,y=np.cos(2*k*u),np.sin(n*v)
@@ -97,7 +101,7 @@ class Chart:
         X,Xu,Xv=raw_field(u,v,pars,self.b)
         co=np.cross(Xu,Xv)
         hor=np.sum(co[...,:2]**2,axis=-1);ver=co[...,2]**2
-        def area(c):return np.sqrt(c*c*hor+ver).mean()-A
+        def area(c):return np.sqrt(c*c*hor+ver).mean()-AREA_DENSITY
         if area(.12)>=0 or area(3.)<=0:raise ValueError("area scaling bracket")
         self.c=brentq(area,.12,3.,xtol=5e-15)
         X[...,2]*=self.c; Xu[...,2]*=self.c; Xv[...,2]*=self.c
@@ -105,11 +109,11 @@ class Chart:
         j=np.linalg.norm(norm,axis=-1)
         if j.min()<.012:raise ValueError("singular raw chart")
         self.raw=X;self.normal=norm/j[...,None];self.j=j
-        marginal=j.mean(axis=1)/A
+        marginal=j.mean(axis=1)/AREA_DENSITY
         cu=periodic_primitive(marginal,0);ca=x+cu
         self.u_inverse=CubicSpline(np.r_[ca,TAU],np.r_[-cu,0.],bc_type="periodic")
         self.Ku=CubicSpline(np.r_[x,TAU],np.r_[marginal,marginal[0]],bc_type="periodic")
-        Jv=j/(A*marginal[:,None])
+        Jv=j/(AREA_DENSITY*marginal[:,None])
         cv=periodic_primitive(Jv,1)
         self.cv,self.cvu,self.cvv=[spline_filter(x,order=3,mode="grid-wrap")
                                    for x in (cv,partial(cv,0),Jv)]
@@ -189,11 +193,16 @@ def describe(Q):
     Li=np.linalg.inv(L);wh=Li@G@np.swapaxes(Li,-1,-2)
     eig=np.linalg.eigvalsh(wh)
     return dict(metric_max=float(np.abs(eig-1).max()),metric_rms=float(np.sqrt(np.mean((eig-1)**2))),
-                area_density_max_error=float(abs(np.sqrt(np.linalg.det(G))-.5).max()),
+                area_density_max_error=float(abs(np.sqrt(np.linalg.det(G))-AREA_DENSITY).max()),
                 geometry=[r[2] for r in Q])
 
 
 def run(cfg,out):
+    global AREA_DENSITY
+    uv=square_grid(384)
+    _,Xu,Xv=raw_field(*uv,np.zeros(PARAM_N),1.)
+    AREA_DENSITY=np.linalg.norm(np.cross(Xu,Xv),axis=-1).mean()
+    print("TRUE_AREA_REFERENCE",AREA_DENSITY,CORRUGATION,flush=True)
     out.mkdir(parents=True,exist_ok=True)
     phases=np.array(cfg["times"]);nt=len(phases)
     pars=np.zeros((nt,PARAM_N));ngrid=cfg["material_grid"];n=cfg["cdf_grid"];ng=cfg["geometry_grid"]
