@@ -91,4 +91,32 @@ at cell 711. The unchanged full metric arrays were compared literally before thi
 
 The public cold certificate in [run 47737425084](https://github.com/Rogerhu12/math-research-public/actions/runs/47737425084), job `146360625378`, completed successfully and its full numerical log was read. Its actual pull/read commit is `751f509dc5628ad30180a580cfe87543b8412a8b`; all three README differences were empty. The fresh public world SHA-256 is `f61892e28869c6a474cfda9fe26868485d3143c7cd6b5f3e36206e1f3fa302bc` and its own fresh canonical metric is `9ece4b3a46aab2af4c5550c34d7d217fbb74041518a7ef7fc7c358fee3323129`. They are different literal words from the native pair. On this public pair the same complete kernel gave $\lambda_{\min}\ge.061460359610790$, true ranks $12,9,12$, uncertain intrinsic Jacobian in $(.43102612048354616,1.0061206009971748)$ and full relative Gram $<8.32110\times10^{-7}$. The canonical rounding bounds were $2.2308\times10^{-16}$ in operator norm and at most $3.524937901\times10^{-11}$ through derivative order four.
 
-The public frozen checkpoint SHA-256 is `787a8888c69e9a033ebdb06023297efdc45c0d3d692efc59252c95b625783598` and its complete metric-content digest is `3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474`. Artifact `16024037838` has 82071 bytes and ZIP SHA-256 `71215c6b6030311dd3d817f2d40bd4a2fd42dd2aa7c1fc4da9b2f9a413bef686`. Its dependent job `146360873526` is doing the actual whole-metric refinement; no unreturned result is included here.
+The public frozen checkpoint SHA-256 is `787a8888c69e9a033ebdb06023297efdc45c0d3d692efc59252c95b625783598` and its complete metric-content digest is `3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474`. Artifact `16024037838` has 82071 bytes and ZIP SHA-256 `71215c6b6030311dd3d817f2d40bd4a2fd42dd2aa7c1fc4da9b2f9a413bef686`. Its dependent job `146360873526` has now completed the genuine whole-metric refinement recorded below.
+
+
+## Completed public whole-metric refinement
+
+The dependent job [146360873526 in run 47737425084](https://github.com/Rogerhu12/math-research-public/actions/runs/47737425084) completed on 2026-12-07 at 04:07 UTC. The root read the entire scientific log, downloaded the actual ZIP, checked its SHA-256, and independently compared both full metric arrays in all three checkpoints. The job's actual pull/read commit is 512bbc3e9cf969e315777736efce666cb3413961; the root, topic and definition README differences were all empty.
+
+The material coordinates and time law remain $\theta=q+\tau,\ u=4\tau$. The initial checkpoint has 1,925 signed spatial frequency rows. Both complete pin_frequency and pin_coefficient arrays remain exactly equal through the two solves, with metric-content SHA-256 3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474. Thus these are actual refinements of the same entire $g$.
+
+| Actual physical basis | Independent fine-grid relative Gram | Checkpoint SHA-256 |
+|---|---:|---|
+| $96\times4\times1$, two passes of 40 evaluations, LSMR limit 650 | $3.2551919675951746\,10^{-7}$ | 12948aabdfb6450663224751f55be5baf0f7f7a727520501a5a02e8443383c3d |
+| $128\times6\times3$, two passes of 40 evaluations, LSMR limit 800 | $2.260608801710166\,10^{-9}$ | 17a6fd2a9cdbf943c17a508a62db6453c0c6b18adb7f782c59d0ffdd7e810d7e |
+
+The final nonlinear objective is $3.0538206355703626\,10^{-14}$, with optimality $1.305687490119864\,10^{-7}$ and status0 at the specified budget. Its complete exact Laurent and continuous-cell certificate uses the unchanged canonical word 9ece4b3a46aab2af4c5550c34d7d217fbb74041518a7ef7fc7c358fee3323129. On all 4,096 radial cells, all angular phases and all times it proves
+$$
+\left\|g^{-1/2}(F_\tau^*e-g)g^{-1/2}\right\|_{\rm op}
+<2674\,10^{-12}.
+$$
+The smallest strict determinant margin is at cell 1418 and equals
+$$
+\frac{1053571374181807440375252322511678668009215930962837277900341917543}
+{26959946667150639794667015087019630673637144422540572481103610249216000000000000}.
+$$
+This is a rigorous all-point, all-time decrease from the public initial bound $8.32110\,10^{-7}$ at the same entire metric, with genuinely enlarged physical and time bandwidth.
+
+The final fine-grid geometry diagnostics are $C=3.586607277855574$, initial centered diameter $2.749962477708129$, $CD_0=9.863035436377722$, and four-mark ratio $0.005769104817296174$. These remain sampled diagnostics of this new literal word. The original world's all-time embedding, reach, volume difference and material upper bound are not transferred to it. The rigorous metric bound is still above the original approximately $10^{-11}$ solver tolerance, and the macroscopic construction remains unfinished.
+
+The complete cold source and workflow above already contain both exact commands and the full certificate. The final artifact 16028726234 has 280413 bytes and ZIP SHA-256 a85ab1555c6df2a6f45eda9e1a2b9457776550fd1e00f51b6b07806e65c301d7. It contains the actual initial, first and second checkpoints, canonical metric and complete runtime logs; none of these derived arrays is committed to Git.

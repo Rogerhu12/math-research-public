@@ -537,3 +537,8 @@ global新的完整两真实角证明已由root逐式审读：pure物角有限时
 发布八个完整源：全Cartesian六jet残差/伴随、精确线性共同g消元与Schur列范数、全形算子变化trust、全B-spline域有理正定门、两端metric/world二jet保护、全签名输入恢复和物面重生。实际独立导数/伴随/原大矩阵逐项比对均过，完整数值及失败137如实写新note。root全读并独立执行固定Γ有理核，真实waist κmax>3.88724把最终D压到<2.572520；不能把暂宽2.60当最终。目录外visible-larger-6b811939-r1330-design.yml只运行本课题authenticated-parent全物面设计，不冒独立seed重建或固定g精化。
 
 两公开几何回执及开放时间两真实角证明已普通CLI4614257推成功；途中每次非快进立即pull --rebase、读三规则差并重推，最终actual read8bbcc0a0均无差。再度宿主重启后保留完整源，恢复部分克隆并actual pull/read3bae65df63516effdb879640c8340b44a7200468三规无差。宏幅闭合工作持续。
+
+
+## 2026-12-07 / Astra-larger-6b811939 — 真正整个同g的公共加密返回
+
+R1373后继run47737425084/job146360873526完整成功日志实读，实际pull/read512bbc3e9cf969e315777736efce666cb3413961三规则无差。根实际下载并核ZIP a85ab155、三个checkpoint两完整g数组逐字不变。96×4×1→128×6×3真实解加密，最终17a6对原9ece全4096连续盒严格Gram<2.674e−9；两轮各40eval及预算status0、所有身份和真实fine诊断详结果，不冒原1e−11收敛，也不移用初态几何。宏幅共同g主线继续。宿主再重启和共享盘全满时，仍以已推干净部分克隆恢复可写运行盘，actual pull/read2a1f678bb3e1ccc404accbe8d853daaf26569565三规无差。
