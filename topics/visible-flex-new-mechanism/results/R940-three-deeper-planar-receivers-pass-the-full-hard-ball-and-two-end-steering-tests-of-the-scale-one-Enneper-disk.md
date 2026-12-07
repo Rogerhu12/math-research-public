@@ -61,3 +61,15 @@ A second test follows from the metric and reach of a possible completion. For a 
 This physical initial shape has $E=1$ and the held ranges $-.978449<F<.978449$, $7.133573<G<25.560791$. A global metric invariant under all material angle shifts would require a change to this field. A $64$-angle orbit comparison already finds a $.19647$ short-chord deficit on the last circle. The three hard receiving windows and the analytic result for the upper disk do not assume a particular extension past the rim.
 
 The two meshes, all six world derivatives and four separately integrated high/low curve pairs are retained in run `47750453550`, job `146401832951`, artifact `16029178298`, 6,035,719 bytes, SHA-256 `3f22c3463dfa95c5c60af3629572331d3031b8194711da76478172a21687be34`. The full fine field is `entire-new-annulus-held.npz`. [Full collar evaluator](../scripts/r940_continue_every_material_meridian_of_the_large_enneper_rim_past_both_high_apices_with_a_twelfth_angular_power.py) at commit `39d3e5af1acce83ca85e84080c6de558e8134d94`. [Independent axial integrations](../scripts/r940_continue_four_actual_enneper_axis_meridians_through_the_forced_high_apex_and_a_low_counterturn_against_two_deeper_receivers.py) at commit `1cc01c9019078d6a92fbe02b15b60a8ba6db172c`.
+
+## A radius-independent obstruction for the far-offset disk with this first annulus
+
+A single true meridian gives a stronger conclusion for the specified initial band and the far-offset placement. Take the hard upper label with $(\cos u,\sin u)=(9/41,-40/41)$, its new point $Y(7/8,u)$, and the static lower rim point $Q=(.90,-.12,-2.44)$. At $s=7/8$, the two material labels with angles $\pi/4$ and $5\pi/4$ on the new annulus are more than $4.50683$ apart. Thus every proposed completion must have normal radius greater than $.45068$. Use the smaller radius $.45$.
+
+The initial chord $|Y(7/8,u)-Q|$ is less than $.86241<2(.45)$. The short-chord theorem would give its intrinsic distance less than $\pi(.45)<1.415$. At $\tau=\pi/4$ the hard label $F(q,u)$ is more than $3.14183$ from $Q$. Metric comparison between the two times and the actual initial unit-speed arc would give
+$$
+ d_0(Y(7/8,u),Q)\ \ge\ \sqrt{(1-10^{-6})/(1+10^{-6})}\cdot3.14183-7/8>2.2668 .
+$$
+This contradiction excludes every completion containing this initial annulus out to $7/8$, the specified moving hard disk, and the far-offset static receiver, including nonrotational common metrics. For the two other placements, the general hard-window results and the finite first-annulus tests above continue to apply.
+
+The certificate integrates each actual meridian using 128 equal midpoint panels. Its true unit tangent obeys $|T'|\le2$, so the Euclidean integral error is at most $(7/8)^2/256$. All frame operations, the two elementary harmonics and the two square roots for the terminal rotation use outward-rounded 70-bit intervals. [Integer enclosure](../scripts/r940_certify_one_actual_interior_meridian_and_a_true_diameter_pair_of_the_far_offset_Enneper_collar.js) at commit `1d31fd7a5d61d3f05c853ac48b74ea2e0b38ef0e`, blob `f7b536ad39472120316a153cb87264045a5a5aed`.
