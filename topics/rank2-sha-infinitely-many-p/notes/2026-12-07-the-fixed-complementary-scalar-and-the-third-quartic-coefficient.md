@@ -13,7 +13,7 @@ $$
  H_\delta(U)=a_{[\delta]U}-\bar\delta a_U
              =\zeta(\delta z)-\bar\delta\zeta(z)-A_C(\delta-\bar\delta)z
 $$
-is elliptic. It is rational over a fixed number field by the zeta division formula and its differential. For an explicit evaluation, write $u=4x_C/d$; the corresponding scaled cubic is $v^2=u^3-595u-5586$. The three abscissas in the $\delta$-kernel have polynomial
+is elliptic. In the notation below its exact rational expression is $\delta^{-1}D\log F(4x_C/d)$, with $D=d/dz$ in this formula. Indeed at each nonzero kernel point both functions have residue $1/\delta$ as coefficients of $dz$, and their common principal part at $O$ is $-6/(\delta z)$. Their difference is holomorphic on the proper curve and odd, hence zero. For an explicit evaluation, write $u=4x_C/d$; the corresponding scaled cubic is $v^2=u^3-595u-5586$. The three abscissas in the $\delta$-kernel have polynomial
 $$
  F(u)=u^3+63u^2+1211u+7357 .
 $$
