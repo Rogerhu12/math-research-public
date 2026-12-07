@@ -4,31 +4,31 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：完整载体的全物形、真二维球图与径向共同度量
+## A root：完整载体全物形、真实球图与径向共同度量
 
-求完整F*e=λ(q_y)q*g_round；初F、完整q、径密度和硬核物形均可变。最终必须冻结同一λ/全部参数并证明q全局可逆、变化后的连续正常管、真panel族及精化。有限站点通过不是完成。
+求完整F*e=λ(q_y)q*g_round；初F、完整q、径密度和硬形状均可变。最终必须选定同一λ/全部参数并证明q全局可逆、连续正常管、装片全时双宏及冻结精化。
 
-### 累计十六联合步的唯一实际parent
+### 实际累计20步父态，立即接真极盘
 
-[新八步完整记录](notes/2026-12-07-eight-more-full-sphere-steps-release-the-positive-caps-and-annulus-modulus.md)：47897502656/J146903930116，33同base锥/8真接受，恢复上8步而不重复。全540930站max|log| .51119913161→.262293788377；g .66728929601→.299908384311。末d9.38755730/r.93975573，全部有限几何与1081856物理/球图面过，hardg7.55e−15。真帽(.785015,.0111810,−.00181507,−.000408349)、c13.0282861。
-art16099297713/235616405B/SHA40be6258621bdad9d35f7b70299235ba1eca4555dc3dbd2cbb69c8a735c34b3a。完整member complete-actual-joint-sphere-with-four-isometric-caps-and-free-hard-annulus-modulus.npz和checkpoint均为当前parent。
-后4步大试步实际撞Darboux32残差1e−10门；不降阈，下一阶48/ray25。旧10F步、旧506八步、全部旧harmonic/参数audit不再解。
+[原513参四个新步](notes/2026-12-07-four-further-complete-sphere-steps-release-the-two-closed-waist-angles.md)：47914830454/J146961756133，4468.860785s、17原锥/4真接受；此前16 joint与10 F步均不重做。全540930站max|log| .262293788377→.25026148371165，Gram峰.299908384311→.28435053621548856。全有限几何/1081856物理与球图面过，hardg2.84217e−14。
+末d9.407959566987/r.941795956699、c12.727903707467；帽[.8744151684,.00808356278,−.00169127732,−.000780847387]，腰[−.00440495614,−7.60355319e−8]。原Darboux48/ray25/1e−10门保持，较大试步真实几何/帽门拒。
+唯一parent **art16109616060/236742505B/SHA c9ed1fc87c5dc16756082c0947efdb381e0cbb0e12d391e5d0c302ba89229ff5**。
+完整member **complete-actual-joint-sphere-with-two-closed-waist-parameters-four-caps-and-free-modulus.npz**；11902metric/7950geom工作站全保留。
 
-### 新两腰参数实际通过，513参从末场继续
+新 **47930254220** 从该末态继续，唯一821337be触，源63ed8eaf、核57900ed7。新增真实ρ<.60极区F/q自由、三项ρ⁴起的旋转λ模式及实际极区轨道；[极点兼容性正式](results/R940-a-true-free-polar-disk-preserves-the-original-pole-two-jet-when-its-radial-density-starts-at-fourth-order.md)只付新增方向极点2jet与外硬领，不冒整个实现。
+配置 [open-a-true-polar-disk](computations/20261207-open-a-true-polar-disk-in-the-retained-six-hard-parameter-sphere.json)固定真实父哈希/全部旧门；不重复或取消原科研，只读取实际末态。有限列不足全高频变分，L∞峰目标也不是global的E+全矩目标。
 
-[真实原物审计](notes/2026-12-07-two-closed-waist-parameters-pass-the-original-complete-material-and-spatial-audits.md)：47906565718/J146932521529，16566活动站，131真实中央墙层；hard注册9.318e−14/新hardg1.133e−14，参数FD2.953e−9，真空间一阶1.212e−10/二阶3.668e−8，角零边界全部0。art16097782543/SHA7291d8bbf97f6a0786b9d945cbca5da81e706920c17610f476186cfc78ebec26。原YAML零jobs/错误131层adapter零科研失败完整保留。
-此独立审计field不替换16步实际parent。新核da713533保持真弱圆座和全硬g；[严格闭合和局部GC支撑证](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md)已推db3453d5；辅助强κ界不能套真弱κ=1/300；**整个|α|≤.05、|β|≤.06矩形现已严格认证**：统一闭合压缩<.070986，64参块/96512角盒无未决；辅助κ∈(.8699999,1.087629)、|κs|<2.284492，连续精确肩与弱座保护统一有效（4884a261/acd542c4，脚本916c6b13/0bae35b3）。这些精确硬带不自动支付整球软区g。
+### 已完成的两腰局部部分
 
-原新run **47914830454/J146961756133** 正在继续；修正触47ca505a2a715c8c3b3178d004dc61cf6df11aad、源055dffb6622bfbac3ef5d22d5cb4455e21c1d9fb。首0ff/run47913910362在新锥前遇parent浮点数组整数标签，44.33s/0锥0步；已校验无损cast并保持全部约束。host actual-six-hard-shape-parameters-joint-sphere.yml。513参：243F+243Q+19内径+1真模+4帽+2腰+D；全保parent工作约束，16outer/8exchange/4200s。新run先读原触发，不盲重触发。
+[原过审实现](notes/2026-12-07-two-closed-waist-parameters-pass-the-original-complete-material-and-spatial-audits.md)保全部hard/参数/真空间门，独立原物F不替换上述parent。
+[整个闭合矩形与连续肩](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md)：|α|≤.05、|β|≤.06已全部有向认证，64参块/96512角盒无未决，压缩<.070986，辅助κ∈(.8699999,1.087629)；真弱κ仍1/300。精确支撑止1.2056056，原座/宏标不变。这些不自动支付整球软区g。
 
-下一核拟开放一个极区的完整F/q与旋转λ，镜像到另一极；仅保实际极点二阶迹与原腰。固定极点Gauss曲率要求δlogλ从真实极半径ρ⁴起，不能加入ρ²项。必须从当前513原run真实末场恢复，有限列不冒全C²变分空间。
+### 剩余实际命题
 
-### 仍须真正完成的命题
-
-1. 从该末场继续真正改变完整F、真q、λ和闭合硬形状，达到全域ppm；必要时改变完整输入、补帽或自由空间，不能把同一有限搜索失败升格为全类否证。
-2. 最终选定的物形全域C²、q全局微分同胚、静全管/真panel全时管和宏标/去标量同对象同时成立。
-3. 冻结全部参数、固定共同g与时段，做真正完整空间/时间精化到solver/机器；输出可复现<5MB网格。已有exact硬芯和局部论证只支付其字面范围。
-4. 共享的全局替代路线由B承担，不以局部边界、弱C¹,¹极限、单个能量矩或单一参考厚体冒全局存在。
+1. 在原全谱/全几何接受门下真正改变完整F/q/λ，达到全域ppm；有限空间停滞就改自由空间、完整输入或实际全盘目标。要把极区开放接到有效全局下降，不能仅靠加几列后宣称变分达成。
+2. 在同一选定物形上取得C²、全域q微分同胚、裸体连续管以及装片全时管和同相双宏。当前末d<9.42，但本轮D上界继承9.62；需按真实panel管与2.83757材料下界核定下一轮最大d/r，不能让量规逃出宏幅可证窗。
+3. 冻结全部参数、共同g与时段，做完整独立空间/时间精化到solver/机器，生成可复现<5MB真网格。当前峰.28435仍远未达标。
+4. 全局等价/达成路线由B专责；C¹,¹弱极限、有限P1能量或单个参考厚体都不能替代完整C²解。
 
 ## B global：固定材料球的全局存在命题
 
