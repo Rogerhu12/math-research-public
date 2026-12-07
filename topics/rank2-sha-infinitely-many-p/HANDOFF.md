@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1272**。此前全部公式、完整审稿和执行史在[截至 R1269 交接](notes/2026-12-07-handoff-through-r1269.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1273**。此前全部公式、完整审稿和执行史在[截至 R1272 的逐字交接](notes/2026-12-07-handoff-through-r1272.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -21,8 +21,6 @@ R1266 Tsuji真正universal lift给 **v(m!GM^j f_m)≥s**，m=l(p−1)，j=l−1,
 R1269增强symplectic帧上R整、∇Rω=η、∇Rη=0。SS受限幂R^p=−uF，sl2给R^(h(p+1))M≡u^h(h!)²M，故 **v R^(h(p+1))M≥s**。horizontal e=A E0+B F0、τ=B/A；整connection n!分母、逆及复合给完整divided rows。最终原整normal系数为
 **v m_(j(p+1))≥s−j，v m_(j(p+1)−1)≥s−j+1**（固定j/all large p，或1≤j<p−1）。
 
-关键全local证明：physical F=Qp²，完整Φ降F，个别marks不必F有理；任意complete subgroup基上的Norm[-p]lift唯一，由纯不可分special trace收缩。每个degree-p norm是真quotient lift，全部p+1计数给T_pM_(φv)=0。relative Cartier双Tate term经RR/trace÷p连续延到所有germs，fine N=p+1分开两Fq点，得到 **m_p≡0在整个local conjugate模**。λ=R^pM/(p p!)真整，pλ残零杀usual finite，因此 **v m_p≥s，v R^pM≥s+1**；λ本身残行finite-killer未证。
-
 central root号=(-1)^n w_E。真正最短normal充分门：**无穷惯p有正m_(p+1)非p³，或负m_p非p⁵（负raw R^pM非p⁶）**。相反parity的值exact0。高阶周期/Hecke和半整数权中央因子仍在原值上推进，不能用不同motive的单位替代。
 
 ## E24 和 E37³ 的全局 K₂ 门
@@ -37,20 +35,28 @@ R1270：原rank2 E:y²=x³+37³、原R1250完整u保持。J=K√37上first test 
 
 任固定j0模型，C_N=ω²Ψ_(N−barω)/Ψ_(N−ω)，C_N(P)=e_N(P,ωP)。unram系数估值与LT ramification严格给 ord_t(C_Nbar−1)=(p+1)p^(m−1)。唯一形式Weierstrass因子即原Weil fibre；互补因子在tame marks处的贡献不能删。阿贝尔域下降及精确因子未给无穷非零。
 
-## 正在推进与同步
+## R1271–73、已勘误的重数与剩余门
 
-审稿已完成待登记：`notes/2026-12-07-the-honda-period-rows-and-an-exact-first-shell-root-of-the-original-normal-mass.md`（68cffcf2）。Honda π=−p、d=p+1，A=1+u^d/π、B=u 到degree<q；完整binomial divided rows和第一cyclic shell根α∈Qp，α=−π+O(π^(p²−p+1))，全local b(X)=Σm_(ad−1)X^(a−1)∈(X−α)。不能把深shell平均当逐点零。
+R1271 的两个高斯原单位分别来自解析秩一的 $C_5$ 及秩至少二的 $C_{34}$。完整有向旧边界与同张量 Beilinson–Flach 行列式投影均给 $13+\sqrt{170}$ 的非零单位线。两个中央常数在互易差中相消，尚需原二阶杯积与此线的全局比较。
 
-lit正在原BKO全局二阶杯积、Gaussian rank1/rank2两原unit的有向边界；单fixed unit或角色匹配不代原C2。audit正核RVY半整数权全常数与更高p精度。global代理专职维护GAPS/外部新结果，不分配局部推导。
+R1272 对固定秩二 $E_{24}$ 把普通 Brauer 类降到 $F=\mathbf Q((2/3)^{1/6})$，签名 $(2,2)$。对充分大惰 $p$，先解 Weil 根的扭再余限制，六个 $p$ 处与完整旧标记保留；三层 $m=k=3$ 即保原阶。物理共轭 $cb=-\bar b$，外迹为 $\operatorname{Tr}(b/\sqrt{-3})/2$。须证无穷 $p$ 的实际 $H_p\in\operatorname{Br}(F)[p^3]$ 非零。
 
-**2026-12-07 18:43:01 UTC** 本地终端恢复后的真partial clone/sparse checkout/pull完成，actual HEAD **53624f22f4d0411e090f642401d339949c01f754**。与已读d58d917895bcadf8a8c4fe73bf9c9f3f4671eff6相比根/topic README diff均空，blob仍b9484a59/b886e004；blob:none，.git67MB/topic80MB，clean。下次实际pull≤19:30 UTC（硬上限19:43）。私QUEUE18:41–18:42 UTC复核仍本会话“进行中”。18:35环境重建使临时store丢失，已发表证明安全，待稿从对话保全到本地；现在优先终端git，令牌只在命令行且不入文件/提交。每结论即推；非快进立即pull --rebase并核两README差异再推，不force。
+[R1273 的完整证明](results/R1273-the-exact-honda-first-shell-and-true-selmer-corank-in-both-native-rows.md)。对 $E_{\pm506}$ 置 $\pi=-p,d=p+1$。整水平标架为 $A,B$，$\tau_{\rm per}=B/A$。全部首层 cyclic 商给 $\alpha=u_C^{d}$；在完整物理共轭 local 模上 $b_v(X)=\sum_{a\ge1}m_{ad-1,v}X^{a-1}$ 被 $X-\alpha$ 整除。深层只有平均式。
 
-补充实际同步：2026-12-07 19:44:06 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **123cd51a589bc1c30c92643231f3869df0001183**，相对7c91bb97两README diff空。非快进时立即rebase重试。
+**勘误必须保留。** 完整原留数为 $\operatorname{Res}m A^n(AB'-A'B)/B^{n+1}\,du$。55df1bac 少一个 $A$；已在 a7a731e2 撤回共同二重根及 $P(-1),P'(-1)$ 的额外推论。修正负整权角投影仍成立。完整留数在下述两行及其估值中已使用。
 
-新已证笔记：`notes/2026-12-07-the-two-original-signed-elliptic-units-and-a-fixed-quadratic-bockstein.md` 给E8/E37³两原系统C_n整相容（无1/p），[t²]inv C=b(1)L8(1)[t²]LE；bunit且L8(1)非零。根补E8严格Mellin证书L′>2/35。固定ε=43+5√74的cyc/ac Bockstein恰一非零，但原C2比例未证。18:55 native断连、18:58恢复，workspace保留/tmp清除；audit平方公式526acab已推；55df1原二重零结论因完整留数漏A而撤回，见该note显著勘误。
+令 $r$ 为整个通常 $p^\infty$-Selmer 的 corank，$s$ 为模 $p$ Selmer 维数。对 $a=p^t$，实际正、负两条正规化 Honda 行均满足 $v_p(T_\pm(a))\ge r(t+1)$，在零的渐近 Taylor 系数至 $r-1$ 阶全为零。全局正行的 augmentation 是原 finite Kummer 杀子；负行使用原物理单位的外系数共轭复形，两行在 wild 群的权同为 $(\rho/\bar\rho)^{ad}$。坏通常主部结合 Selmer corank parity 分别给 $r\ge4,5$。短窗多项式分别为 $\bar\mu_h a^h/h!$，$h=4,5$，尚无横向上界控制首系数；这不恢复已撤回的二重根。
 
-**必须保留的更正（19:11 UTC）**：完整R_n=[τ^n]A m的留数是Res m A^n K/B^(n+1)，不是A^(n−1)。55df1双根及依赖它的P(−1)/P′(−1)推论撤回。修正极限只重证全local b(α)=0；526acab完整RVY/Fricke平方与此前R1269/1270不受影响。更正提交9743fcb1（随后更新同步记录再推）。
+研究推进仍用原两个 Jacobi 标记。526acab5 的完整 RVY–Fricke 平方公式已核，原 $n!\mathcal R_n$ 的非零估值在充分大惯素均为偶数；正 $n=p+1$、负 $n=p$ 的成功门分别要求 $v_p(m_{p+1,+})<3$ 或 $v_p(m_{p,-})<5$。不同辅助素数处的单位不能代入研究素数。global 代理仍专职维护全局缺口。
 
-**R1271（高斯两原单位）**：$C_5$ 解析秩一、$C_{34}$ 秩至少二。原导子 $5\lambda^3,17\lambda^4$ 的有向旧边界及同张量 Beilinson–Flach 行列式投影均给 $13+\sqrt{170}$ 的非零单位线；两侧配对的常数中央项相消。完整运动参数为 $W=[\alpha]Q-[\beta]P$，原二阶非零仍开。[证明](results/R1271-the-two-gaussian-elliptic-units-and-a-nonzero-fixed-boundary.md)。本次原生终端中断，已按根规矩用集成提交小文本。
+## 实际同步
 
-**R1272，固定六次数域上的完整 E24 门。** 令 $F=\mathbf Q((2/3)^{1/6})$ 取正实根，签名 $(2,2)$。所有充分大惰 $p$，直接以完整第二槽和固定三挠点测试。先用实际 Weil 根解扭，六个 $p$ 处的 Brauer 余限制各无度数损失；范数递降只差符号，原精度只需 $m=k=3$。物理共轭 $cb=-\bar b$，取外迹 $\operatorname{Tr}(b/\sqrt{-3})/2$，六处的头两坐标 $B,(B-A)/2$ 即可恢复原阶。再余限制至 $F$ 得普通类 $H_p\in\operatorname{Br}(F)[p^3]$。无穷惰 $p$ 上 $H_p\ne0$ 才给结题；固定单位比较的原比例未知。[完整证明](results/R1272-the-complete-e24-brauer-class-over-one-fixed-sextic-field.md)。19:35 UTC 根再读私 QUEUE，本会话仍为“进行中”。
+**2026-12-07 19:44:06 UTC**，执行器恢复后的真实终端部分克隆已再次完成 $\mathtt{git\ pull\ --rebase\ --autostash}$，实际读到 origin/main **123cd51a589bc1c30c92643231f3869df0001183**。相对 7c91bb97，根 README 与本题 README 的 diff 均空，blob 仍为 b9484a59 / b886e004。同步提交 c93073f3。19:35 UTC 已复核私有 QUEUE，本会话“进行中”。下一实际 pull 须在 20:44:06 UTC 前。终端或配额中断时按根规则退避并保全新证明，所有后续公式以公开勘误为准。
+
+执行恢复：R1273推送前两次pull因共享磁盘瞬时满在写index时失败；已分别读其fetch到849a647a、e2da051e后的两README差异，均为空。完整证明与归档已保存在本地提交，失败的autostash另保留。20:06 UTC恢复该提交的五个文件，并将本部分克隆改为cone sparse-index以减少索引写入空间，继续真pull再推。
+
+20:06 UTC 第三次pull在写pack时又遇磁盘满；API同时限流。原目录及所有提交保留，将同一部分克隆复制到仍有空间的本机会话内存文件系统继续实际git操作，待网络推送后再同步工作目录；未宣称本次失败pull完成。
+
+20:09 UTC 内存工作副本发现前次磁盘失败留下未执行任何pick的rebase元数据；核对orig-head为本次未推的04d64d07后abort该失败操作，完整证明/归档/H继续保留。新fetch到2f75eb44，两README相对123cd51a差异空，继续实际pull。
+
+补充实际同步：2026-12-07 20:08:36 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **8fd16bf9576fefe47d524411efbd7f1430ba0b6e**，相对123cd51a两README diff空。非快进时立即rebase重试。
