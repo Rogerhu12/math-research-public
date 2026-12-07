@@ -291,3 +291,41 @@ node larger_macro_coupled.js '{"mode":"audit","start":"/tmp/free-word.json","n":
 node larger_macro_coupled.js '{"mode":"audit","start":"/tmp/free-word.json","n":512,"steps":640,"j":9,"nr":15}'
 ~~~
 The branch's actual six-step word has sampled position/frame gaps about .0779/.2235, finite waist witness .54453 and cap-plus-mirror 2R about 2.679; it is not joined. The independent public cold run is separate. Its complete controls, physical audit output, generated states and identities stay in runtime artifacts; this full source generates them from the independent seed. Joint design of a genuine positive overlap continues.
+
+### Actual independent six-step and fixed-control return
+
+Public [47819272139](https://github.com/Rogerhu12/math-research-public/actions/runs/47819272139), job 146629275657, completed at 2026-12-07 12:22:06 UTC. Node v22.23.5 checked the complete 8ecdc761 source and actually ran all six design steps and all three independent audits. The runner's actual pull/read was c3f4b20dfc29dbdf518195c610bf8cfdc2f80d35 with empty three-README differences.
+
+The actual final physical control word, in the exact order defined above, is:
+~~~json
+[
+  0.45493449556401483,
+  0.4319356066531516,
+  0.8813927501841737,
+  0.698007374581067,
+  0.35002401942736966,
+  5.520935764231282,
+  0.25841236418779556,
+  0.129402708525492,
+  0.22289150926640086,
+  0.001310539993458825,
+  -0.5599791831386752,
+  -0.10809582397454504,
+  -0.18715236040816063
+]
+~~~
+This word is complete independent input for subsequent fixed-control audits, not an unpublished solved field.
+
+| Shoulder n / steps; cap J / nr | Actual sampled shoulder Gram | Actual sampled cap Gram | Actual shoulder C | Actual cap C | Actual position / maximum frame gap |
+|---|---:|---:|---:|---:|---:|
+| 128 / 150; 5 / 10 | .00146197110621898 | 6.464326989918945e-6 | 3.502317662951663 | 2.32285646959055 | .077802760 / .222672341 |
+| 256 / 320; 7 / 12 | 8.391005945473756e-5 | 2.3122413633209203e-6 | 3.500047836631872 | 2.323555276468423 | .077971228 / .222843263 |
+| 512 / 640; 9 / 15 | 5.074054930924825e-6 | 8.882777561420206e-7 | 3.5000014029934388 | 2.323912653403593 | .077918468 / .223525799 |
+
+All cap Cartesian audits use 128 angles. At the finest listed audit, the full cap Gauss residual is .001664815247423429, n-mean mismatch .009872543346787888 and perpendicular C6 difference .06775413881588256. Hence decreasing patch Gram errors do not close the remaining physical seam.
+
+The fine sampled cap-plus-mirror centered 2R is 2.6789602715134935; the shoulder's is 2.3384902882343166. The same word gives sampled antipodal radius difference .5445314881754431 at q=.07171360183365373 and h=1.3537380453090784, within the actual phase range 1.3538071532214457. These sampled unmatched patches do not define the required closed diameter or certified material quotient. The numerical quarter variation is .9165700532817862; the one-cut source does not satisfy R389's separate-circle matching hypotheses.
+
+Artifact 16057654605 contains 11 runtime files, 68148 ZIP bytes, SHA-256 af9b1a720e2a12d83a162039a67fb8cec4a211ba4c50adeda69306b9dfdc07c6. Root read all six actual iteration records, all three complete audit JSONs, source checks and uploader identity; it did not separately download the ZIP.
+
+The next root continuation begins with exactly this public 13-control word, cold-initializes the complete cap and uses n=256, steps=320, J=7, nr=12 for at most 24 new joint iterations. It stops that numerical invocation if no physical control is accepted, records every returned word and then independently audits its final word at 512/640/J9/nr15. This is a new design search, not fixed-g refinement while controls change. Its complete executable driver is in visible-larger-6b811939-macro-continue.yml. The failed native process-creation attempt returned no numerical result; the public return is recorded separately.
