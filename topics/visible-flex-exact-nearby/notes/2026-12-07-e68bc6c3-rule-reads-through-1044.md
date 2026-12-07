@@ -115,3 +115,6 @@ root14:23对results.md误用手抄blob SHA导致409，当即原生pull已实际�
 - 8041c32a19fe83eaced76afa9f604c5370e085ee（15:02:06.966819136 UTC，global新CAS后的原生pull）
 
 每行真实pull后均比根b9484a599d60e395cafa7258690df32bca330fc2与题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无变化。root14:58四源写出后git add遇磁盘满，未产生新commit/拒推；同四源随后以根§8离线文本通道补推。15:21执行器仍502；15:21:32共享GitHub quota403后暂停API，15:25单probe恢复且根README blob未变，这不是git pull。全稿及新数学保留在可用V8，恢复后补实际pull。没有把failed pull或failed math作成成功。
+
+
+- e6cb085e8b8f758d65b1284b9c584da52d8f5c47（2026-12-07 15:41:31.065099 UTC，root新纯规则CI真实partial clone后git pull --rebase origin main；run47857140955/job146761050115）。两README blob完全同上，差异空。新增课题外.github/workflows/exact-nearby-e68bc6c3-rule-refresh.yml仅执行真pull/规则差异，不重跑任何数学；源提交e0897893281a3c19c023cad1d6dd3bb5ea7eaa1a。此pull解除global在15:38:51前及amplitude15:39:28前后的CAS等待；各自即时原生pull此前502不冒成成功。
