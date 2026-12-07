@@ -1,0 +1,16 @@
+{
+  "rho": 0.955,
+  "physical_spacings": [
+    0.24,
+    0.12,
+    0.06
+  ],
+  "support_factor": 2.8,
+  "maximum_new_centers": 600,
+  "restoration_gate": 3e-8,
+  "actual_source_artifact": 16021181649,
+  "actual_source_sha256": "f147446c8f40c6c6897e86df5a445538d9dc44199f9d2f2bd2e48a003dee0f81",
+  "new_work": "Restore the final actual R301/H1617 field without solving it again. Enrich only the harmonic coordinates by fixed C4 functions of initial actual physical positions; same radius, hard waist and initial metric. Independent polynomial two-jet check at actual material points. Prepare a stable representation for the independently certified barely-star-shaped crown.",
+  "old_optimization_steps_repeated": 0,
+  "old_belt_pde_calls": 0
+}
