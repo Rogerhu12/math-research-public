@@ -156,7 +156,7 @@ int main(){
     }
     // Distances on the graph are integer microns. Only a supplied upper path is needed.
     I Usmall=edge_length(FILL),amp=2606895; // amp < .6*4.34482576334 in microns
-    I endcap=1737932; // upper bound .4*4.34482776335 in microns
+    I endcap=1738462; // upper bound .4*4.346153 in microns, covering the diameter normalization
     std::array<int,10> distors={0,2,5,10,15,20,30,40,60,80}; // per thousand
     std::vector<I> mx(distors.size(),0),px(mx),qx(mx),md(mx),cd(mx);
     std::vector<int> ds(m);
