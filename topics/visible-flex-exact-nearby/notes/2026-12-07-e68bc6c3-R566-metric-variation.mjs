@@ -1,0 +1,7 @@
+import {readFileSync} from 'node:fs';
+import {amplitudeCells} from './2026-12-07-e68bc6c3-R549-projected-finite-part.mjs';
+const f=amplitudeCells(JSON.parse(readFileSync(new URL('2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url))),4);
+function calc(s,lo,hi){const abs=a=>Math.max(-a[0],a[1]),rn=6.230920331077978;let tv=0,minQ=1,mx=0,leaves=0;function visit(l,r,n){let a,q;try{a=f(l,r);q=-a.k[1]-1.336e-10*abs(a.eta[1])-3.251e-6-1e-10;if(!(q>0))throw Error('q');}catch(err){if(n>=34)throw Error(String([l,r,n,err]));let m=(l+r)/2;visit(l,m,n+1);visit(m,r,n+1);return;}const v=[(rn-r)*2048-1e-8,(rn-l)*2048+1e-8],edge=[2,9,23,30].some(i=>v[0]<i+1&&v[1]>i),q3=(abs(a.kppp)+1.336e-10*abs(a.eta[4])+(edge?2*3.251e-6*2048**3*40*5.91:0))*(1+1e-10)+1e-10;mx=Math.max(mx,q3);minQ=Math.min(minQ,q);tv+=(r-l)*q3/q**2;leaves++;}for(let j=0;j<4096;j++){let l=lo+(hi-lo)*j/4096,r=lo+(hi-lo)*(j+1)/4096;visit(l,r,0)}return{s,minQ,maxQ3:mx,weightedThird:tv*(1+1e-9)+1e-9,leaves}}
+const answers=[calc(0,4.671418214845624+.000798,5.45117),calc(1,5.45117,6.230920331077978-.000798)];
+const collar=[0,0];for(let a=0;a<2;a++){const rt=[4.671418214845624,6.230920331077978][a];for(let i=0;i<80;i++){const l=i*.00081/80-1e-9,r=(i+1)*.00081/80+1e-9,c=f(a?rt-r:rt+l,a?rt-l:rt+r),norm=z=>Math.max(-z[0],z[1]);collar[a]=Math.max(collar[a],(norm(c.kppp)+1.336e-10*norm(c.eta[4]))*1.0000001+1e-8)}}
+console.log(JSON.stringify({answers,collar}));
