@@ -353,3 +353,35 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run
 git show 471034e0eb44bbf6423bb354ed37c05324e2bec5:topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json > /tmp/run143-cap-rim-original-observation.json
 ```
 旧 [Run143派生总表恢复说明](2026-12-01-run143-derived-summary-complete-recovery.md) 和12958 B的完整恢复源继续保留；它使用固定Git输入，旧cap观察的不可变对象不变。未声称已对全仓所有历史消费者作新穷举。Run164仍有四种子的D2原预算未完成，Run151/122也有未知尾；这些文件本次不删、不改成完成。
+
+## Run143 joint-cartesian and signed-sheets: complete returned failure, generated observations
+
+2026-12-07 17:49 UTC: the two other per-family observations were read, their complete stage/refit status rows decoded, and all eleven original source/parameter files in the preceding Run143 table rechecked against current main. Every Git blob, byte count and SHA-256 still matched. Their common source commit is `90c13716b9d9222fb86383c2a5c08f17d86018f6`; request `computations/run143-r1152-moving-parallel-thick-spheres-request.json`, 19,808 bytes, and all its eleven independent sources/inputs are retained. Neither removed observation is read by the scientific entry point. The original historical derived-summary reader can restore them by the fixed Git commands below; no new exhaustive repository-wide consumer search is claimed.
+
+| Removed generated observation, relative to topic | Bytes | Git blob | SHA-256 |
+|---|---:|---|---|
+| notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json | 71748 | 15c0ee88f78d27cb98875db5fb0868dc1aa24f27 | 31afaf0efd546c0785fe30f6642370c1eab2b4525ef820d4d405ffe108d344dc |
+| notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json | 75155 | 83ccd88473cfae1d20e2e6a1643d2b435e000c67 | 84b4e075137142792e5514d8016e19b0537a299820fe9be355f0e88c3639cdf9 |
+
+The original run is 46397440638, attempt 1. Both child processes returned zero, but **all six training-stage calls and all three refit calls failed before an optimization iteration could complete**: `dict() got multiple values for keyword argument 'optimization'`. Every decoded training row has zero iterations and zero accepted steps, and every refit is `numerical_failure`. The callback at the entry point supplies the `optimization` key a second time when receiving the inverse's progress dictionary. The requested iteration budgets were not executed. No numerical optimum, physical improvement, or completed nonlinear solve is inferred from the process exit. The zero-iteration failure is part of the retained conclusion.
+
+Each family nevertheless completed all three unchanged-word evaluations on the requested 17, 33 and 65 phases, then all **69/69** terminal native/doubled reports and **7/7** requested full meshes. Every mesh's actual byte/vertex hash agreed with its index; the terminal errors and phase-errors lists are empty. These are the actual completed evaluation scopes, not a replacement for the failed training scope. The finite metrics in both are: initial sampled diameter 8.610517091852683, doubled Gram maximum .6965633151240641, sampled principal-curvature maximum 1.0505463902414296, held ratio .23079259928368942 and finite quotient lower .3643252910042185. The large Gram error fails the topic by many orders of magnitude. These facts are unchanged failures, not new candidates or a continuous certificate.
+
+| Family | Original command identity SHA-256 | Family return bytes / SHA-256 | Original scalar-log lines |
+|---|---|---|---:|
+| joint-cartesian | 3481cedb0bfb35ef50e24f364d402e943c3b871e22e1e01679a3a9265b9127a0 | 23110 / 58e3762ad1df0438048e577f568c1312bb9084419f3015d2b421c8f73a39c640 | 220 |
+| signed-sheets | 693649bbdecc9d2f8ca01a4c90170e60ab11bb4c4efad71c9ef555bbec42f552 | 23106 / af93b3bf3d30ee36691969ab693eacf5ff3c37578a72035757cb0b7dc49d38c2 | 220 |
+
+Regeneration uses the same complete eleven-source manifest and exact parameter JSON as the preceding cap-and-rim section. The runtime was Python 3.12.14, NumPy 2.2.6, SciPy 1.15.3, Linux x86_64, four logical CPUs. The source failure is deliberately preserved. For each family run from the repository root, with `RUN143_WORK` an external scratch directory:
+```sh
+python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run143_moving_parallel.py --parameters topics/visible-flex-larger-amplitude/computations/run143-r1152-moving-parallel-thick-spheres-parameters.json --family joint-cartesian --out "$RUN143_WORK/joint-cartesian"
+python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1152_run143_moving_parallel.py --parameters topics/visible-flex-larger-amplitude/computations/run143-r1152-moving-parallel-thick-spheres-parameters.json --family signed-sheets --out "$RUN143_WORK/signed-sheets"
+```
+All six stage calls, all three frozen levels, all three original-g refits and all 69 terminal phases/seven meshes remain selected by the original parameters; no added wall-clock cutoff or changed source is hidden in this recipe. A future repaired optimization is a different experiment.
+
+For **byte-for-byte observation recovery**, the fixed commit below was actually checked to contain both exact blobs:
+```sh
+git show a332de87b3cbed8cfcc8c20fe1ea5422e3800cc9:topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json > topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json
+git show a332de87b3cbed8cfcc8c20fe1ea5422e3800cc9:topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json > topics/visible-flex-larger-amplitude/notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json
+```
+Source/input and failure records are kept in the current tree; only the two generated observations above are retired. The full earlier recovery recipe and the small factual derived-summary record remain. All unrelated unfinished runs and their unknown tails remain untouched.
