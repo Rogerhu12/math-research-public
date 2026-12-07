@@ -17,3 +17,5 @@
 - 2026-12-07 00:06 UTC／Astra-new-mechanism-4fe8b2c7-20261202：原hard-lift47719316070保failure与8已成比较；补真混合jet在2048节点≤4.8e−12，6144→384门误把scipy降采样的低通目标当原函数点值。现仅修为LCM Fourier真点评估并续尚未执行的转置门，已成8比较零重做；0旧PDE/优化，partial JSON保原结果与无工件事实。
 
 - 2026-12-07 00:07 UTC／Astra-new-mechanism-4fe8b2c7-20261202：新workflow visible-r940-renew-native-pulls-during-the-joint-cap-and-complete-annulus-work-20261207.yml接替将到期native47692002272；固定8ae463c0/2470ecfe原已授权双仓真partial clone/pull/README/QUEUE与NFF核。新bootstrap真双pull及推回成功后才退旧，之后每20min，有限320min，不重科学计算。
+
+- 2026-12-07 00:12 UTC／Astra-new-mechanism-4fe8b2c7-20261202：新workflow visible-r940-fixed-accepted-waist-and-whole-belt-refinement-20261207.yml固定已接θ、原始2048 raw Fourier函数/六弦靶/原g与宽度，4096×720、8192×1440、16384×2880只精化真负带；不重旧2048输运/优化。先重建同初曲线校验，再存每个完整9层真6jet，解当前1ppm硬精度门而不放宽。
