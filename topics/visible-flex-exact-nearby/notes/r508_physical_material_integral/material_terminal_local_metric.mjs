@@ -2,15 +2,21 @@
 import fs from 'node:fs';
 import {I,U,Z,add,sub,div,mul,scale,abs,sym,log,exp,hull,toFloat} from '../2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {directedR487Metric,MetricSplit} from '../2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
-const [input,radius,path,left,right]=process.argv.slice(2);
-const meta=JSON.parse(fs.readFileSync(input)),rr=JSON.parse(fs.readFileSync(radius)).result.bounds[0];
+const [input,radius,path,left,right,origin]=process.argv.slice(2);
+const meta=JSON.parse(fs.readFileSync(input));
 const data=JSON.parse(fs.readFileSync(new URL('../2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url)));
 const M=directedR487Metric(data,{eta:meta.eta,lambda:meta.lambdaMetric,order:6});
-const start=4.671418214845624,L=Number(left),R=Number(right);
-if(!(start<L&&L<R&&R<6.2309))throw Error('outside mixed interval');
+const fromSouthCut=origin==='cut';
+const start=fromSouthCut?0:4.671418214845624,L=Number(left),R=Number(right);
+if(!(start<=L&&L<R&&R<=(fromSouthCut?meta.times.at(-1):6.2309)))throw Error('outside metric replay');
+function initialRadius(){
+ if(fromSouthCut)return I(-4);
+ const rr=JSON.parse(fs.readFileSync(radius)).result.bounds[0];
+ return add(log([I(rr.physicalW[0])[0],I(rr.physicalW[1])[1]]),sym(I('3e-15')));
+}
 const cut=M.cuts.map(c=>{const q=add(c,M.southJoin);return Number((q[0]+q[1])>>1n)/2**160;});
 const times=[...new Set([start,L,R,...meta.times,...cut])].filter(t=>t>=start&&t<=R).sort((a,b)=>a-b);
-let lw=add(log([I(rr.physicalW[0])[0],I(rr.physicalW[1])[1]]),sym(I('3e-15'))),count=0,kept=0;
+let lw=initialRadius(),count=0,kept=0;
 const fd=fs.openSync(path,'w');
 function visit(l,r,depth){
  if(depth>44)throw Error('unresolved metric');

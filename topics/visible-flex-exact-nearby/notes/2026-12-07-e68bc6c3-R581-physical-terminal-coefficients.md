@@ -54,3 +54,33 @@ $6.37302509\,10^{-5}$ and $.000225059681$. The field-only values are
 $7.60870694\,10^{-6}$ and $2.55292629\,10^{-6}$. A continuous radial
 gap still requires error control for the complete terminal matrix and the
 actual boundary graphs. These designs use the R581 reference form and principal polar comparison.
+
+**The frozen border on a complete time interval.** The same calculation
+now includes the eighth multiplier $w^2\sqrt W\,\chi\tanh(H-H_0)
+(-A/2\operatorname{ref})/v^2$. The hat interpolation was convolved in
+the meridian variable with the original positive kernel of radius .002.
+The largest participating absolute slope bounds $H'$. For derivatives
+two through four, sum the participating absolute slope jumps and multiply
+by upper bounds for the kernel, its first derivative and its second
+derivative. If the resulting bounds are $h_1,\ldots,h_4$, one fourth
+derivative bound for $\tanh(H-H_0)$ is
+$24h_1^4+36h_1^2h_2+6h_2^2+8h_1h_3+h_4$. Four enclosed evaluations at
+normalized times $-1,-1/2,1/2,1$ produce a cubic interpolant. Its uniform
+error is bounded by this fourth-derivative bound times the physical
+half-width to the fourth power divided by 24. Multiplication by the actual
+smooth cutoff and the other enclosed Taylor factors follows interpolation.
+
+From the exact southern cut $\log w=-4$, directed integration gives 9611
+closed metric intervals on the complete annulus, ending at
+11.969690529955187. On the three common cells covering [4.9485,4.9495],
+the compressed border multiplier error, including omitted stored Fourier
+coefficients, is below $5.809\,10^{-8}$. For reproduction the clock SHA256
+is `279e53c1f37d8317e61f2ac62dfe4720a554c3f44d3c6eeb85e47e3b2662af6a`.
+Use the same slab command with `--kw --uniform-goal 1e-7 --bank rows.bin
+--cone cones.ndjson`. The binary header is `MTERM001` plus two bytes
+(channel and coefficient counts). Each row begins with little-endian
+binary64 interval endpoints and eight operator errors. Each channel then
+has four sequences, each with a little-endian uint16 length followed by
+that many binary64 Fourier coefficients. Half-spectrum truncation is
+charged twice to the corresponding operator error. The full-domain
+sharded calculation uses the same schema.

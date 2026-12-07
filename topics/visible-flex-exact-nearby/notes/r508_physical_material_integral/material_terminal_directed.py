@@ -105,7 +105,7 @@ class Point:
         self.h=json.loads(Path(hpath).read_text());self.knots=np.array(self.h['time'])
         self.H=np.frombuffer(base64.b64decode(self.h['HBinary64LE']),'<f8').reshape(-1,25)
         self.nm=self.h['normalization']
-    def harmonic(self,t):
+    def harmonic(self,t,raw=False):
         H=self.H;kn=self.knots;idx=max(0,min(len(kn)-2,np.searchsorted(kn,t,side='right')-1))
         def slope(i):
             if i<0 or i==len(kn)-1:
@@ -129,6 +129,7 @@ class Point:
                 a,b=corr.hull();corr=Ball.endpoints(np.minimum(0,a),np.maximum(0,b))
             h=h+corr*(slope(i)-slope(i-1))
         ang=self.b.eval(h,self.b.physical)-self.nm['center']
+        if raw:return tanh(ang)
         chi=smooth_step((Ball(t)-.25)*4)*smooth_step((Ball(kn[-1])-.25-t)*4)
         return tanh(ang)*chi*(-.5*Ball(self.nm['A'])/Ball(self.nm['reference']))
     def evaluate(self,t,metric):
