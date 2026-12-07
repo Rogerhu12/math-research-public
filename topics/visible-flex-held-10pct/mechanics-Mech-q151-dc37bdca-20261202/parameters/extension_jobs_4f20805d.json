@@ -1,19 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "374: receive the actual H060 fixed-free80 saved 8192 material field, trial decisions and remaining source cursors from its completed physical archive.",
+  "purpose": "378: correct the same H060 fixed-free80 4197-dimensional material field using its three measured gradients and paired Koiter/contact potential differences at the original 8192 source points.",
   "jobs": [
     {
-      "name": "read-H060-fixed-free80-after-the-resumed-measured-8192-gradient-trial",
-      "script": "read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py",
+      "name": "H060-fixed-free80-measure-small-8192-work-from-three-complete-trials",
+      "script": "contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H060_fixed_free80_after_the_resumed_measured_8192_projected_gradient_trial_4f20805d.json",
-        "--plan-sha256",
-        "8b4a83838eb5eeaa0e78194b612e5045a35127f944df3a3372f16e9a5ddf2583",
+        "--request",
+        "{task}/parameters/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.json",
+        "--request-sha",
+        "448e45e68f2b0f92ffad04658d68d2c0f8b42f480858c7b61949715934d44afd",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]
