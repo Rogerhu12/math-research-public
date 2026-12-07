@@ -52,6 +52,24 @@ Let \(q\mid uv\) split in \(M\). On \(E_-:y^2=x^3-1\), write \(\pi_-(\mathfrak q
 \]
 Equivalently this follows by writing \(A_b^{(-1)}\) as the cubic twist of \(E_-\) obtained over \(M(\sqrt[3]b)\). If the two-division fields match, the condition strengthens to \(\pi_-(\mathfrak q)\equiv1\bmod P\). Both are independent of the choice between the two primes above \(q\). Ordinary CM-unit rays test \(\pi_-^6=1\); the generator normalization in (3) decides the sign which that test forgets. The three-kernel results at \(7,13,37\) compare good reductions away from the poles. Here the split Tate quotient fixes the sign at the actual varying prime in the denominator.
 
+### A divisor of the exceptional level in ordinary integers
+
+For every \(T\) in the preceding norm test, the product of the actual Frobenius endomorphisms used in (1) satisfies
+\[
+        \mu(T-\omega)\equiv \chi_{-4}(T^2+T+1)\pmod{1-\omega}.
+\]
+This also holds at primes \(q=7\bmod12\), since their two nonzero points \((0,\pm ib)\) are exchanged. At the prime over \(3\) we have \(\omega=1\). As \((T^2+T+1,3)=1\), \(T\) is \(0\) or \(2\bmod3\). The character on the right is \(+1\) for \(T=0,3\bmod4\), and \(-1\) for \(T=1,2\bmod4\). Substituting the respective values \(-\omega^2,\omega\) of \(\mu\) from (1) gives the unconditional divisor test below for **all** attained levels, regardless of the two-division fields.
+\[
+ \begin{array}{c|c}
+ T\bmod12&\text{necessary divisibility}\\ \hline
+ 0,2,3,5 & P\mid T\\
+ 6,8,9,11 & P\mid T+1 .
+ \end{array}                                                               \tag{5}
+\]
+Thus each such \(T\) contributes the indicated integer to a simultaneous gcd bound for the product of all attained prime powers. For \(T=3,5,6,8\bmod12\), (5) takes the odd member of \(\{T,T+1\}\), whereas a matched field requires the even member. A single such norm in the actual pole support excludes the matched branch at every \(p>37\).
+
+Write \(N(T)=T^2+T+1\). If \(T>1\), \(T=2,5,8\bmod12\), and \(\operatorname{rad}(N(T)N(T+1))\mid uv\), the original curve has full residual image at **every** prime \(p>37\). The integers in (5) for \(T,T+1\) are respectively \((T,T+1)\), \((T,T+2)\), and \((T+1,T+2)\). Their gcd is at most two. This uses only those two positive norm divisors; all other poles and all positive contact valuations are unrestricted. In contrast the pair of elementary rational norm congruences at the same \(T,T+1\) leaves their shared factor \(T+1\). The condition is realized by coprime coordinates \(u=N(T)^{2k},v=N(T+1)^{2k}\) for any \(k\ge1\): a common prime would divide \(2(T+1)\) and \(N(T)\), impossible. Both are prime to six and the invariant is nonintegral. All prime factors in these two norms may be made larger than any specified bound by also taking \(T=0\bmod\ell\) for every prime \(5\le\ell\) up to that bound: the two residues are then \(1,3\). This does not require that the individual prime factors in these explicit norms satisfy the two separate CM-ray tests. The next construction enforces the earlier individual pole tests separately.
+
 ## Families after the Tate and both CM-unit ray tests
 
 For every fixed prime \(p>37,\ p\equiv2\bmod3\) there exist arbitrarily large primes \(q\), and for each \(q\) infinitely many primes \(r\ne q\), such that
@@ -77,7 +95,7 @@ The valuation of the reduced \(j\)-denominator at \(q\) is \(4p\), so any except
 
 For fixed \(q,p\), bounded \(R\) along infinitely many \(r\) would put the cube-free part \(c_0\) of \(r^{12p}-q^{4p}\) in a finite set, including the finitely many choices at \(2,3\). For \(c_0>1\), the irreducible Thue equation \(X^3-c_0Y^3=q^{4p}\) has only finitely many integral solutions. For \(c_0=1\) use the factorization of a difference of cubes. Taking \(X=r^{4p}\) proves unboundedness. To prescribe many prime contacts on each linear factor, choose distinct auxiliary primes \(\ell\) splitting in \(\mathbf Q(\mu_{12p},\sqrt[3]q)\) and unramified in all the preceding fields and progressions. Modulo each \(\ell\) choose \(r\) with \(r^{6p}=\pm q^{2p}\): a cube root of \(q\) works for the positive sign, and a multiplier of order \(12p\) changes to the negative sign. Avoid the single lift modulo \(\ell^2\) giving equality at that precision. Each new cyclotomic field of conductor \(\ell^2\) is totally ramified at \(\ell\) and intersects the previously imposed finite Galois extension trivially, which makes these progressions compatible with all previous Frobenius prescriptions.
 
-For the finite local comparison, first take the composite \(L_0\) imposed of the two ray fields, the prescribed Kummer fields, and any initial rational cyclotomic conditions. It is finite Galois over \(\mathbf Q\). Its maximal abelian subextension has a finite rational cyclotomic conductor \(m_0\) by Kronecker–Weber. We may add \(\mu_{m_0}\) and arbitrarily high powers of the primes in \(\mathcal S\) to the required rational roots of unity for \(q\): the idèle still fixes these fields and the extension by the \(p\)-th root of \(432\) can still be given the identity. At each \(\ell\in\mathcal S\) take \(q\) sufficiently close to \(1\), so a cube root \(q^{1/3}\) close to \(1\) exists. Choose \(r\) close to
+For the finite local comparison, first take the composite \(L_0\) imposed of the two ray fields, the prescribed Kummer fields, and any initial rational cyclotomic conditions. It is finite Galois over \(\mathbf Q\). Its maximal abelian subextension has a finite rational cyclotomic conductor \(m_0\) by Kronecker–Weber. We may add \(\mu_{m_0}\) and arbitrarily high powers of the primes in \(\mathcal S\) as extra congruences for \(q\) alone: the idèle still fixes these fields and the extension by the \(p\)-th root of \(432\) can still be given the identity. At each \(\ell\in\mathcal S\) take \(q\) sufficiently close to \(1\), so a cube root \(q^{1/3}\) close to \(1\) exists. Choose \(r\) close to
 \[
                        q^{1/3}(1+4t_\ell^3)^{1/(12p)}
 \]
