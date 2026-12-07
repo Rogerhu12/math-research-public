@@ -444,3 +444,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 10:30:11 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 根以BigInt在真六扭X=(2,3),a_X=−1独立算D^(q−3)(1/x)/(q−3)!与完整D^(p−1)(u²/x)，p11/17/23/29均严格验证−K²[ Y^(q−3)]g_X=F(X,a_X)。系数5,11,5,13与F值6,14,2,16；先处理整有理数的全部p阶再取模。此核Faber归一，不作无穷素数外推。
+
+### 2026-12-07 10:34:13 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1248：根核整个第二有限积分及Faber单极、ST moment精度与周期因子、两flex trace的rigid exact和全affinoid整性；两次真实L、竖gauge、原h₁/h₂低项及mixed至p³指标整界全付。h₃/h_(p+2)严格来自同一固定H的Ω两个系数，未删任何原项。独立4p六扭Faber有理数证书已推。继续同一原full-depth signed/单位输入的横向非零。

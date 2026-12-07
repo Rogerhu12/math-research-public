@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1248（整个J、两次整除及双原门同一Coleman源）**：[完整证明](results/R1248-both-native-inert-tests-from-one-fixed-coleman-function.md)。H=(Ecol21(P−R)−Ecol21(P+R))/2，Ω=(H∘[−p]+p³H)/p²整个good affinoid整，ι(Dp−1(u²/x))=−2K²redΩ；保全部gauge与低门后h₃=4[Y²q]Σc^pΩ，在−1 mod222另h_(p+2)=2[Y^(p(q+2p−1))]同和。J、周期和两L均已付，尚缺同一两个高系数无穷非零；四素数精确Faber独立通过。
+
 - **R1247（固定CM点在分裂射线的统一有限深度）**：[完整证明](results/R1247-bounded-depth-of-fixed-cm-elliptic-logarithms-at-split-primes.md)。类数一K上固定全CM曲线及有限非挠K点，深度≥S的split素数上密度随S→∞趋零；任意原指定正密度split集可保同一正下密度子集和统一S。完整二维格整值polynomial、交数rank与同一minor整除/高度证明；不直接替代whole原门、inert source或固定Coleman双积分。
 
 - **R1246（原有限平方核的完整固定对数）**：[完整证明](results/R1246-the-complete-native-finite-flex-integral-as-one-fixed-logarithm.md)。整曲线Δ=red log(T∘[−p]/T^q)/p=6R/(Kx^q)−CI_N^p，λ=C由完整阶乘块确定；原B=u/x^p+I_N/6满足ι(B)=KΔ/6、DB=−K/x、LellΔ=6/x^p。原mark固定时B(X)^p=K red((1−q)logT_X/p)/6，实际germ亦保；四素数20点modp²除法多项式独立通过，J和两层L仍开。
