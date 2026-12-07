@@ -1,0 +1,24 @@
+{
+  "source": "topics/visible-flex-new-mechanism/scripts/r940_solve_the_registered_conformal_density_and_period_matrix_of_an_entire_marked_torus_movie.py",
+  "blob": "0ab87e27e26cc1f9e37934dce57a7a8c8b6a3b60",
+  "levels": [
+    24,
+    48,
+    96
+  ],
+  "held_material": 64,
+  "fit_times": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "work_harmonic": 20,
+  "work_material": 16,
+  "iterations": 9,
+  "damping": 0.004,
+  "held_harmonic": 64,
+  "definition": "F_t is the area-normalized special conformal transform of a free pi-periodic normal graph in its own actual harmonic coordinates, translated by the registered two end marks.",
+  "workflow_schema": 1
+}
