@@ -71,3 +71,7 @@ R193已经将两种原测试放入同一实际Fourier矩阵，Q²两步同源同
 ## 11. 首非单位壳层与新增来源的精确范围
 
 f6 R1/R2 已将 R191 的真实 all-shell 格推进到 p+1≤k≤2p−2，Smith 为 p^k,p。full-old ray 的两原标记使新增 Frobenius residue 仍为同一单位乘原 B，故无约束和受约束格同时加一，净商未增加支持。母 R1252/R1255 的一/二辅助导数等价判据只在固定 p；私 R758–761 的某角非零及新层实现亦未给本题指定读数非零。见[逐源归先](notes/source-attribution-own-p-shells-and-complete-auxiliary-derivatives-20261207.md)，不重复已付格计算，继续原指定至少一行的跨 p 非零。
+
+## 12. 同一实际Q²星的环面修正
+
+R194已完整算出原J的扩张障碍及固定v的分支修正。hat f_bΔ_b与b无关，centered和在char0恒零；不能以此推出超出v_p log_E T的提升。真正变量L_b(P)是私R356固定Miller比h在ker f_b上的norm，其j加权值恰有保实际labels的two-axis norm公式。需要带全旧coeff/Gauss marks将此乘法Kummer类与原G加性角或M′建立比较；bare几何norm不自带χ−4χ137型。当前未证明这样的等式，也未将character检查扩大成排除所有signed比较。

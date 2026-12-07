@@ -30,6 +30,8 @@ R192用到CFJ Prop2.8/Th3.2、Darmon–Rotger Lem2.19、Dimitrov–Nyssen测试�
 
 **R193原普通首导和两辅助角的同一格。** [完整证明](results/R193-the-two-actual-angles-and-the-ordinary-derivatives-in-one-fourier-lattice.md)从同一raw R1/R2出发，用真正两步Q²退化、dual微分与每个old isogeny同步搬运，不需Q完整旧射线。只加CV和CGΣ两列，V=ng0−GΣ、(1−γ)H=V、J=−R(H)，两原star全质量零。非Q频率的完整DFT精确给nx、y−x整；两pure格均不变，同一mixed商在p为O/p^k⊕O/p^a，a=v_p(n)。附加两原读数的真实像是〈B/p^k,J/p^a〉，长为max(0,k−vB,a−vJ,k+a−v(B1J2−B2J1))，不虚加两种条件。p61/Q74177/s15的实际两步框架给B=(49,34)、物理角(30i,0)，d0²在两Gaussian嵌入为59/44，归一mixed minor为unit。证书root完整V8和原native一致；此一例只排普遍成比例，不供无限p。
 
+**R194真实Q²星的广义Jacobian。** [完整证明](results/R194-the-original-generalized-jacobian-on-the-two-step-auxiliary-star.md)逐b给hat f_bΔ_b=Q²(barπ−p)·2T，centered pullback在char0恒零、不能推next lift。对原v的torus correction却真为c^{Q²}/L_b(P)，L_b(P)=∏ker f_b h(u)，h=g_{−P,−T}/g_{−P,T}恰私R356固定函数的共轭比。全部j权分解为同两轴的两个完整norm商，保旧标和norm常数。该乘法类尚未等于原G的加性角；bare几何diamond不含ε，signed old比较仍须另付。root/global全文逐式核。
+
 **既有局部/深度接口。** R178完整Euler转置与整Cartier低窗伴随、R183–190完整原Frobenius张成/真实ker T3界/两SS星检测/固定非挠MW点log深横向有界、R112广义Jacobian lift深度及R99复合角均已证，前件完整保在旧H。它们没有删除原derived Robert scalar，局部非零不能代两个指定全局读数。
 
 ## 继续中的实质问题
@@ -51,4 +53,4 @@ native12:16恢复但共享盘满，只迁本会新clone缓存/检出到tmp并修
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 12:49:21 UTC (GitHub Actions run47823860951)
 - private_pull_observed_utc: 2026-12-07 12:51:17 UTC (GitHub Actions run47823860951)
-- public_api_read_commit: 062da68739d26821847040999a7216e480ba0bf3
+- public_api_read_commit: 2f97c7fdfaf1ede4743ac2bcada34a58ca695e0f

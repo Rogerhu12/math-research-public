@@ -81,3 +81,7 @@
 ### R192 补篇：固定权二投影的逐精度有限公式
 
 [完整证明](results/R192-supplement-the-finite-precision-tail-of-the-fixed-ordinary-weight-two-projections.md)。D_[a]为经典weight1 theta，固定tame、p层≤p^{2a+2}且p-central平凡，在各原multiplicative det-cusp图与D模p^a相同。真实U双陪集逐层降，2a+1步至K0(p)；固定tame covector配三次R_p(U)杀p-new及目标nonordinary root，DR2.19付原Petersson的精确归一。每图至多4B0个原输入系数、index≤B0p^{2a+4}，无随p变的Sturm输出或未知p单位。未求原M′与该row的积分比较标量，亦未证明任一row非零。有限Euler-prime分解的每项真trilinear为零，变层无限和不可逐项投影。
+
+### R194：真实Q²辅助星上的原广义Jacobian与环面修正
+
+[完整证明](results/R194-the-original-generalized-jacobian-on-the-two-step-auxiliary-star.md)。原扩张类2T逐分支的Frobenius障碍拉回全等，centered角权在char0已消；固定v的诱导像与各目标tautological divisor section之间的真差则为c^{Q²}/L_b(P)。唯一归一L_b给固定Miller比h在完整cyclic Q²核上的乘积，全部原j权恰分成两水平轴上的两个norm商；固定旧同源的norm常数明确保留。往返在整个J仍是[Q²]。这些实物恒等式没有识别原weight1 theta角和，未由全部star消失推出额外Frobenius提升。bare diamond检查只限P/T与frame固定的无旧系数构造。
