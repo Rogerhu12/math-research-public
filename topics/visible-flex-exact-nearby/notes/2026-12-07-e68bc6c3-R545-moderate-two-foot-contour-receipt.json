@@ -1,0 +1,27 @@
+{
+  "nominalHeight": 0.0005950000000000002,
+  "positiveRealInputDerivative": 0.009467864199999999,
+  "materialStrip": 0.004520015851663449,
+  "angularMeasure": 787.9688430681125,
+  "lowerPhase": 0.00004944907768661756,
+  "oneLargePhase": 0.00042958999999999993,
+  "upperPhase": 0.0007604100000000001,
+  "rootDensity": 0.9747603218903564,
+  "middleConstant": 164553310905574330000,
+  "middleLinear": 84068585120.78032,
+  "endpointDegreeThreeHalves": 10571711383.512981,
+  "tails": [
+    {
+      "J": 131072,
+      "bound": 0.007828416181249718
+    },
+    {
+      "J": 196608,
+      "bound": 1.7290790563226126e-16
+    },
+    {
+      "J": 262144,
+      "bound": 4.012293501330915e-30
+    }
+  ]
+}
