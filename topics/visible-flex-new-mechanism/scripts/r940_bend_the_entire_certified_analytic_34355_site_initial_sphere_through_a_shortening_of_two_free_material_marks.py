@@ -74,9 +74,8 @@ def main():
     Xseed=old['input_material_positions']
     eps=2**-27
     E=EntropyWells(A,.5,.5,eps,mean_tolerance=3e-11,max_iterations=110)
-    # Only warm starts are taken from the old relative level.
-    warm=old['all_reference_six'][:,0]-.5*old['reference_gradient']
-    X,f,history=E.project(Xseed,warm_mean=warm,steps=12,value_tolerance=4e-11)
+    from stable_graph import graph
+    X,f,history=graph(Xseed,A,eps)
     W,N=reference_six(X,f['gradient'],f['hessian'])
     assert np.min(np.linalg.norm(f['gradient'],axis=1))>.86
     mm=[len(X)-2,len(X)-1];m=X[mm];C=m.mean(axis=0)
