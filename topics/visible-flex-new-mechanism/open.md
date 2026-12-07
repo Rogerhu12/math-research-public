@@ -34,11 +34,13 @@
 3. 冻结全部参数、共同g与时段，做完整独立空间/时间精化到solver/机器，生成可复现<5MB真网格。当前峰.28435仍远未达标。
 4. 全局等价/达成路线由B专责；C¹,¹弱极限、有限P1能量或单个参考厚体都不能替代完整C²解。
 
-## B global：固定材料球的全局存在命题
+## B global：闭物形的全域度量与实际下降
 
-构造一个含原完整圆座、与选定正旋转度量 $g=\lambda(z)g_{\rm round}$ 精确等距的 $C^2$ 厚闭球。若成立，固定材料坐标上的圆作用与真实刚动内凹在开领精确拼接，即给时间在 $C^2$ 拓扑下连续的族。两时 $3.95,4.00$ 的两标幅均 $>2.83757$，切除体积 $>.037$ 使其中至少一时的全体刚动不变惯量差 $>.0033$。新裸载体的连续管若能证明，保持原全柱宽即可把管半径经保护带转给所有时刻，凹片本身须用随相水平中心而非裸载体的固定轴段。[装片转移与两幅同相](results/R940-the-moving-panel-retains-its-normal-tube-at-smaller-radii-and-its-removed-volume-detects-unmarked-change.md)
+真实主线累计20步，整540930站绝对对数峰 $.25026148$、相对谱峰 $.28435054$。已经得到足以产生完整同度量族的静态命题。需实现一个含原平圆座的 $C^2$ 厚闭球，并使其内在圆作用延拓座上的弧长钟。保持凸腰和双弱座时，装片全族的管半径至少为 $\min(r_{\rm bare},.965)$。在邻4的宏标时刻，连续刚动凹体的切除惯量可独立证明去标像发生变化。[全时装片厚度](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)
 
-固定 $g$ 后，也可求一个全局平均曲率 $H$，在全部共形 Killing 矩条件下用唯一 $T$ 满足 $\operatorname{div}T=dH$，再解 $H^2-|T|^2/2=K_g$。有界二形的弱极限只给 $C^{1,1}$；固定材料上的统一 Hölder 控制等额外正则性可升到真正 $C^2$。原 $540{,}930$ 站的 506 参数计算已实返八个联步，最大绝对对数误差 $.63224\to.51120$，仍缺固定度量、几何参数与时间范围后的全域细化。完整历史、邻题量词及独立活动支路见 [GAPS](GAPS.md)。[冻结度量的精确实现与正则性](results/R940-one-global-mean-curvature-equation-characterizes-the-frozen-metric-sphere-carrier.md)
+静态中心对称物只有一个正标量缺陷。由真实两极和对踵规范固定物理统一化图，完整真面积的所有非轴球谐矩为零即恢复全腰圆作用。在厚度与直径一致有界的列上，缺陷趋零可升级到一个冻结正径度量的全域相对Gram趋零；真 $C^2$ 极限仍需额外正则性。自由穿孔极环容许真实两侧 $C^2$ 变分时，有限矩局部可精确调整，可达半径随物形与最高次数变化。[静态两极注册](results/R940-the-flat-waist-clock-is-a-cotangent-in-the-whole-sphere-simple-pole-chart-and-paired-world-twists-preserve-the-physical-volume-witness.md) · [全域紧性与角尾](results/R940-bounded-thickness-controls-the-entire-angular-density-tail-and-zero-whole-area-defect-converges-to-one-fixed-axisymmetric-metric.md) · [有限矩的物理局部可控性](results/R940-every-finite-set-of-nonaxis-area-moments-is-locally-controllable-on-a-free-polar-annulus-of-a-genuinely-thick-static-sphere.md)
+
+实际整S²五时阶6面积方差在原45314点约 .706866，负压 $-.104764$，每相仍有2–3个目标反面，十二实步无可接受注册。新全局原生47946313641对真正第20步裸球单独求双极物形压力，再对五时闭球求两细网的物理伴随与独立差分，保全部真六迹几何守卫。16步父场的另一双盘Riesz三步降16.625%，两半完整PL能量各夹于[3.14416162024,3.14450649533]。上述数值尚未使全域静态或全时条件成立。[全局缺口与邻题](GAPS.md) · [首次五闭球全场](results/R940-five-whole-moving-panel-spheres-reveal-negative-global-pressure-and-a-small-fold-in-the-first-two-discrete-uniformizers.md) · [两细网原运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47946313641)
 
 ## C exact：双肘球的全像障碍与全时具厚度和双幅的闭环面
 
