@@ -1,11 +1,6 @@
 name: Reproduce complete angular-Jacobi shoulder and positive-cap diagnostics
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/visible-larger-6b811939-angular-jacobi.yml'
-      - 'topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_moment.js'
-      - 'topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_audit.js'
 permissions:
   contents: read
 jobs:
@@ -31,12 +26,12 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/angular-jacobi"
-          git fetch --filter=blob:none --depth=1 origin 2cfb8891e71df41ff8c516a995278fd33977eaf0
+          git fetch --filter=blob:none --depth=1 origin 1e3b20c96092c2d42ea0e0be052183b670ebb0ce
           pull_status=0
           git pull --rebase origin main || pull_status=$?
           read_commit=$(git rev-parse origin/main)
           printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/angular-jacobi/read-commit.txt"
-          git diff 2cfb8891e71df41ff8c516a995278fd33977eaf0 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/angular-jacobi/rules.diff"
+          git diff 1e3b20c96092c2d42ea0e0be052183b670ebb0ce "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/angular-jacobi/rules.diff"
           test ! -s "$RUNNER_TEMP/angular-jacobi/rules.diff"
           test "$pull_status" -eq 0
           git rev-parse HEAD | tee "$RUNNER_TEMP/angular-jacobi/source-commit.txt"
@@ -48,8 +43,8 @@ jobs:
         run: |
           set -euo pipefail
           cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
-          test "$(git hash-object larger_angular_jacobi_moment.js)" = 9e95a844580fab7ba9bb5ed39ac48153977f46f7
-          test "$(git hash-object larger_angular_jacobi_audit.js)" = f3f0a2566dc1b3e151095dbd43e4d78c292ca461
+          test "$(git hash-object larger_angular_jacobi_moment.js)" = 2913797687b1e148cff1c4d208da27a8d50a336e
+          test "$(git hash-object larger_angular_jacobi_audit.js)" = f2d77e89df53c02acd0eeebcfc8f4d92f9bc7b27
           test "$(git hash-object r1304_round_port.js)" = d324442220f44329012845c3d7ea073c26303b58
           test "$(git hash-object r1381_sphere_mixed.js)" = d430031dcdd1614f21db819d7e774a791b27ba7e
           node --version | tee "$RUNNER_TEMP/angular-jacobi/node-version.txt"
