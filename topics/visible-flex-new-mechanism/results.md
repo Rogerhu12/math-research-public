@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [整个两参数矩形的精确闭合与统一紧支肩](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md)：|α|≤.05、|β|≤.06全部有唯一平滑修正；64参块/96512有向角盒、统一Cauchy支撑和原弱座/宏标保护，整球软区共同g仍开放。
+
 - [完整盘高频二变分与单个极点二阶迹给出零缺陷极小判据](results/R940-second-variation-on-one-free-concentric-annulus-forces-zero-entire-disk-defect-at-a-genuine-local-minimum.md)，同时处理全时双盘与有标环面，实际极小的可达性仍开放。
 - [全盘熵统一控制度量并保持真面片座](results/R940-the-entire-disk-entropy-controls-the-uniform-metric-and-the-harmonic-registration-can-be-made-exact-on-the-moving-seat.md) · [真实曲面的调和通量误差和整盘变分功](results/R940-a-physical-Dirichlet-flux-gap-can-validate-one-signed-complete-disk-shape-step.md)。
 
