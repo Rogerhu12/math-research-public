@@ -1,0 +1,31 @@
+{
+  "case": "H080_soft90",
+  "received": [
+    "results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/output/actual_H080_soft90_material_state.json",
+    "b2c8a4e918b99454cbd4f7522d0d2f061e5492a0dace7bb39714e1bcbd93f6eb"
+  ],
+  "receipt_reader": [
+    "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+    "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+  ],
+  "state_journal": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "source_worker_sha256": "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed",
+  "accepted": [
+    "a088e0dea46102fd9e7b678893f14d240a262cad3c1df495b08b68f10a0cbecc",
+    "0763a4a527151217db6bdbfced69cfce43d869a38608c32a5d2a798b78cb834e"
+  ],
+  "trial_x": "3d0142ea324c86ea24b4a4f50da8a3919836db0ec0f2bd0ce3d07b0b5240f05c",
+  "trial_d": "fd689fca6e7b14b9330a53213ef86cb6a8918c9dd7e9c3fac5e993480de56af1",
+  "restart_archive": {
+    "run_id": 47761076997,
+    "job_id": 146435472214,
+    "source_commit": "161821ab016716c0d39bf07c9e90d2866c8c5e53",
+    "archive_id": 16050863724,
+    "archive_bytes": 1898703,
+    "archive_sha256": "2ec969a817ccaf080ffdd960d973907e258d6350c300bdceb69fc969270b49ef",
+    "archive_name": "q151-extension-47761076997-1-H080-soft90-continue-positive-material-trial-at-rectangle-76"
+  }
+}
