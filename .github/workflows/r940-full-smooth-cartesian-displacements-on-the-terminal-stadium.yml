@@ -21,8 +21,8 @@ jobs:
           gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16016492383/zip" > cert.zip
           echo '15bad2640196d4d8aa65fdd9073e26a3c46ebfdfb263d97b8e3999a51fefd941  cert.zip' | sha256sum -c -
           unzip -oq cert.zip exact-material-edges-and-prescribed-radii.json -d cert
-          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/955b80ad7e55a9885b2dd63d648b2254c2bc4340" -o smooth.py
-          test "$(git hash-object smooth.py)" = '955b80ad7e55a9885b2dd63d648b2254c2bc4340'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/0247a282a18a4b8ac8a602fe4e1699ace4f0636d" -o smooth.py
+          test "$(git hash-object smooth.py)" = '0247a282a18a4b8ac8a602fe4e1699ace4f0636d'
           python -m pip -q install numpy scipy
           curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/eafd4eef1029cd01235aff2aa935f889293dd991" -o cap.py
           test "$(git hash-object cap.py)" = 'eafd4eef1029cd01235aff2aa935f889293dd991'
