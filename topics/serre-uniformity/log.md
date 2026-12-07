@@ -345,3 +345,15 @@ root不可变全文审40cdbf5b1437e2591bf50add94b5bcdc1fa21d9f/60342fae616f22950
 R1931素数层反向正式19ee18a573c8ab37350cb2c8e013798e16f30554的新正文ee1c05a1e76267e6bd2058c8a419f3619f412b1a及母稿239e2b0780ee49adeffec8e5ccf90f2249a109b4不可变全文与root草稿相同。19:36 API恢复而CLI持续502；本次API只作新鲜HEAD与五元/母稿/README守卫，不冒称actual git pull。
 
 外部2509.18275v1原§3已直接审：Lemma6所用分解群推理有p41/q3/r2反例（群交平而投影非平）；Definition4的理想交集及Lemma4全称用法不相容，Lemma5乘积整除缺互素。此审查不声称该整数方程有解，亦不以该预印本支付本原层排除。
+
+
+## 2026-12-07 UTC — R2112同一水平弦的两类及严格第三方向
+
+**R2112应用补充：同一水平弦的两满阶类与第三严格类**：[同母附页](results/R2112-two-sides-of-one-horizontal-chord.md)。原d=2D+S(l³+l⁻³)上两弦点分别从C^d、C^(−3d)经实际标架和CM三同源进入同一Sel_P(A_b^d)。任指定真pole，CRT给无穷不同d且两类联合阶P²；裂M时单q两槽，惰M时q,p两行。可兼取负根号，奇偶迫第三满P类并可在指定q严格局部零，惰M时亦在p零。generic靶rank0，几何Sha[p^n]^GQ恰(C_{p^min(n,h*)})²；两固定弦另给6/2实单位测试。未假定这些有理纤维rank0或Sha有限，不消任意p。
+root全文独审2a22169b4f4673c2578fef28807472ad579ade06/9bee498838179ddb9e927a26ce39ab48fc6863ea，25,101字符；原50a40全部23,854字符与最后1,247字符严格附段分别核过。Lemos Th1.1、Dokchitser–Dokchitser Th1.4原文直接核。非CM三因子与degree2/6/3等源给完整几何不变量群，局部满商给第三类严格性；不以Sha有限或rank奇偶替代真实p∞Selmer输入。正文母稿和五元同写。
+
+2026-12-07 19:44:10 UTC，root新partialclone /dev/shm/serre-root-1944 后实际git pull --rebase成功HEAD123cd51a589bc1c30c92643231f3869df0001183；公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810均未变。完整stdout已读。19:45 V8重置但文件仍在，从main1fc773aec333701689faba5406494cda9a45c877恢复五元及母稿，blob与已推相符；无mutation重放。
+
+2700原向最后精确层N=2700的23轨根实跑全通过，唯一零轨(2700,2)以E:y²=x³+2500的导子2700及全部1080个Sturm项认证。合先前N≤1350，原向完整125轨已核；general2700与5292独立继续。整个计算不再调用内存膨胀的mfisCM；不扩原p扫描。
+
+2026-12-07 19:48:48 UTC，首次API分支更新返回UNKNOWN，未计成功；root立即原生git pull --rebase，19:49:01 UTC成功fast-forward到89bf3edc1ec0158dad2fbee1f7dbbe58bd55579e，完整输出已读，两README diff为空且blob均为已读版。失败树不重放，随后以新鲜守卫走原生重提。

@@ -312,3 +312,6 @@
 
 
 **R2114应用补充：原每层两号的本原活动素与全部三进深度**：[同母附页](results/R2114-primitive-active-primes-at-every-attained-layer.md)。u=x^(p^h)、v=y^(p^h)且两根不同时±1(mod9)，每层t都有准确阶p^t、2p^t的两个原活动素，共2h互异，R≥∏(2p^t+1)²；另有共同2^k根时每层k+2种准确阶。7/13/37的实际剩余类可检测两根均三进立方的部分支。一般m=min(v₃(x²−1),v₃(y²−1))−1，每个本原层含3^(m+1)不整除原估值的素；m>0不据此计活动。证明用整Stickelberger元和同一半局部三进微分，不假设类数或GRH。
+
+
+**R2112应用补充：同一水平弦的两满阶类与第三严格类**：[同母附页](results/R2112-two-sides-of-one-horizontal-chord.md)。原d=2D+S(l³+l⁻³)上两弦点分别从C^d、C^(−3d)经实际标架和CM三同源进入同一Sel_P(A_b^d)。任指定真pole，CRT给无穷不同d且两类联合阶P²；裂M时单q两槽，惰M时q,p两行。可兼取负根号，奇偶迫第三满P类并可在指定q严格局部零，惰M时亦在p零。generic靶rank0，几何Sha[p^n]^GQ恰(C_{p^min(n,h*)})²；两固定弦另给6/2实单位测试。未假定这些有理纤维rank0或Sha有限，不消任意p。

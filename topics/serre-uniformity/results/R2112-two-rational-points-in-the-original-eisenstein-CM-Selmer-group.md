@@ -639,3 +639,8 @@ The two specializations also give an independent lower bound free of heights. Le
 ## Further full-depth test at the other original contact
 
 See [the fixed Gaussian point supplement](R2112-fixed-gaussian-point-at-the-other-contact.md) for the complete proof at every q≥5 dividing D. It uses the two actual marked points on this same C, retains the complete original P=p^h, and compares them with the p-local row. Inert Gaussian p gives two equal local elementary divisors; split p uses the two true idempotents. The fixed point is p-primitive for all p>37 and its Kummer translations remain available after any prescribed finite abelian CM splitting conditions. These are necessary tests on the original divisor D; they do not assert a chosen Chebotarev prime belongs to it. The old single-pole 2+sqrt(3) row is only combined at full depth, not recounted.
+
+
+## 应用补充：同一水平弦的两满阶类与第三严格方向
+
+完整证明见[双弦附页](R2112-two-sides-of-one-horizontal-chord.md)。原d=2D+S(l³+l⁻³)的两相反M角色通过有理CM三同源进入同一靶；任指定真pole可令两类均满P并独立。负根号纤维有第三满P类，可在原q（惰M时并在p）严格局部零。generic曲线rank0及全部几何Sha不变量恰两槽，但有理特化可能高corank或Sha非零，须另付反向输入。两个固定弦给6/2实单位局部测试；原所有先前正文与附页保持。
