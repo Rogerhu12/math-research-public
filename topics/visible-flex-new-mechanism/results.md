@@ -260,3 +260,6 @@
 - [任同调注册下共同度量的低频面积约束](results/R940-a-common-metric-at-finite-tolerance-constrains-the-area-fourier-coefficients-of-a-marked-torus-under-every-isotopic-registration.md)。包括实际两周期、平坦提升残差、有限容差宏幅上界及调和坐标试函数误差。
 
 - [真实世界场的谱导数与有限工作集未闭](notes/2026-12-07-the-full-eulerian-rolling-torus-metric-derivative-and-the-unresolved-geometry-working-set.md)。原24轮末尚余56个物理限制行，未执行任何非线性试步。
+
+- [A uniform positive total of negative curvature on each half of the registered racetrack sphere](results/R940-each-half-of-a-thick-sphere-carrying-the-registered-racetrack-shift-must-pay-positive-total-negative-curvature.md)
+- [Radial rigidity of compact surface bendings and fixed ambient Möbius transforms](results/R940-a-fixed-nonsimilarity-Mobius-transformation-cannot-preserve-common-metrics-on-a-nonrigid-closed-bending.md)
