@@ -1,0 +1,21 @@
+# One physical cap height matches the two complete meridians at fixed widths
+
+Use the [nonconstant strong arc and its complete reference](R940-the-first-saddle-shoulder-of-a-thick-circular-seat-has-a-quantitative-characteristic-range-and-the-full-changed-arc-develops-through-the-weak-wavefront.md). Choose its equal-meridian reference parameter, its upper flat height $H$, and the corresponding reflected lower cap. In the straight part insert the exact entire saddle shoulder for $0\le v\le .105$, where $v=|y|-1.08$ is the reference material coordinate. From $.105$ to $.28$ multiply the shoulder displacement from the cylinder by $w(z)=(1-z)^3(1+3z+6z^2)$, $z=(v-.105)/.175$. Beyond $.28$ keep the old side and roof.
+
+Take the [off-axis constant-curvature disk](R940-an-off-axis-constant-positive-curvature-cap-has-two-independently-shaped-mirror-ends-and-a-complete-planar-meridian-reachability-test.md) with $R=11$, $h=.51$, $a=Rh$. At the upper pole use original horizontal Cartesian coordinates $\xi=(x,z)$, $p=|\xi|$. Place its tangent point at height $H+t$. Keep the entire disk $p\le .64$. On $.64\le p\le1.38$, put $Y=P+w((p-.64)/.74)(X_t-P)$, where $P=(x,H,z)$ and $X_t$ is the full spindle disk in these same stereographic material coordinates. Keep $P$ outside the transition while the reference roof is planar. Both cutoffs have zero first and second derivatives at their endpoints. The lower replacement is the central reflection. The positive cap carries the exact round metric $(1+p^2/(4R^2))^{-2}|d\xi|^2$ on its entire retained open region. The principal curvatures on the two axial directions at the pole have magnitudes $1/a$ and $h/R$.
+
+There is a fixed $t\in(.08,.09)$ for which the complete two upper meridians have identical lengths. Thus the pole displacement alone can equalize the full meridians, with the old returning side kept throughout. To check the sign, write $L_0,L_1$ for the two upper meridian lengths in the positive $x,z$ directions. Both reference lengths agree. The inner spindle disk has exactly the same radial arclength in both directions. The two shoulder changes, relative to the original cylinder, belong individually to $[0,.000004884]$. This follows by subtracting vertical velocity before integration over the complete fixed interval, so the difference of the two changes has absolute value below $.000004884$. [Whole shoulder derivative enclosure](../scripts/r940_bound_the_full_cutoff_shoulder_curvature_and_vertical_capsule_transversality_by_one_dimensional_exact_rational_inequalities.py)
+
+Set $\theta=2\arctan(p/(2R))$. On the strong and weak axes the respective horizontal spindle coordinates are $a\sin(\theta/h)$ and $R\int_0^\theta(1-h^2\sin^2u)^{1/2}\,du$. Their heights relative to $H$ are $t+a(\cos(\theta/h)-1)$ and $t+a(\cos\theta-1)$. If $x_i',y_i'$ denote the two components of the blended profile derivative, integrate
+$$
+\frac{(x_0'-x_1')(x_0'+x_1')+(y_0'-y_1')(y_0'+y_1')}
+{\sqrt{(x_0')^2+(y_0')^2}+\sqrt{(x_1')^2+(y_1')^2}}
+$$
+over all $p\in[.64,1.38]$. A cover of 2,048 equal subintervals, with fixed-point integer division rounded in each direction at scale $10^{21}$, gives the following intervals for the strong-minus-weak difference contributed by the taper.
+ 
+| $t$ | Lower bound | Upper bound |
+|---|---:|---:|
+| $.08$ | $.00021037$ | $.00038778$ |
+| $.09$ | $-.00048657$ | $-.00029000$ |
+
+The trigonometric and meridional-integral Taylor remainders are included in every interval. Both signs survive the independent shoulder uncertainty. Continuity gives a matching height. One may specify the first zero in the closed bracket. Every height in this bracket preserves the prescribed upper and lower hard pieces, including the two finite polar disks and both complete negative-curvature shoulders. The unconstrained annuli still have to satisfy the rotational-metric equations over their whole material area. [Integer height certificate](../scripts/r940_certify_both_signs_of_the_same_complete_spindle_cap_height_with_fixed_precision_integer_arithmetic.mjs) · [Physical six-jet construction](../scripts/r940_match_the_actual_two_spindle_cap_heights_and_both_global_meridian_lengths_on_the_retained_closed_saddle_shoulder_carrier.py)
