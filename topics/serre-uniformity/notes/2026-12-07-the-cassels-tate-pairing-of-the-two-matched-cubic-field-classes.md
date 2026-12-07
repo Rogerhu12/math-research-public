@@ -9,11 +9,28 @@ Suppose the positive Mordell comparison has the same two-division field. The mar
 \[
  E_U:y^2=x^3+(V/U)^2,\qquad E_V:y^2=x^3+(U/V)^2.
 \]
-Cube-class representatives give these isomorphisms by rational changes of variables. For whichever \(W\) occurs, suppose both \(\xi_\pm\) lie in \(\operatorname{Sel}_2(E_W/\mathbf Q)\) under the real-root identification of the two cubic algebras. The original comparison supplies this hypothesis for every \(w\ge6\). The computation below works at \(w=5\) whenever the individual local conditions hold.
+Cube-class representatives give these isomorphisms by rational changes of variables. For whichever \(W\) occurs, suppose both \(\xi_\pm\) lie in \(\operatorname{Sel}_2(E_W/\mathbf Q)\) under the real-root identification of the two cubic algebras. The original comparison supplies this hypothesis for both targets when \(w\ge6\). On the positive target \(E_U\) it also holds for **every** original square-coordinate case with \(w=5\), by the explicit dyadic calculation below.
 
 **The pairing of \(\xi_+\) and \(\xi_-\) on \(E_W\) vanishes for either marked alternative.** In particular, when their span is two-dimensional and \(\operatorname{rank}E_U(\mathbf Q)=0\) with finite Tate–Shafarevich group, \(16\mid\#\Sha(E_U/\mathbf Q)\). If \(\dim\operatorname{Sel}_2(E_U/\mathbf Q)=2\), both classes lift to \(\operatorname{Sel}_4(E_U/\mathbf Q)\). The latter assertion requires that the indicated two classes span the entire 2-Selmer group. The positive target in the \(U\) case and its negative quadratic twist have separate groups of rational points throughout the calculation.
 
 For the local transfer, the independence tests, and the marking, see [the two individual classes](2026-12-07-the-two-individual-descent-classes-in-the-matched-pure-cubic-field.md) and [the original symplectic comparison](2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md).
+
+## The individual classes on the positive target at depth five
+
+The two-individual-classes result cited above proves all the local conditions away from two at \(w=5\). The remaining condition on \(E_U\) depends on the identified two-torsion point. Put \(r=1/z\). Since \(A,B\) are odd, \(v_2U=1\), \(v_2V=4\), and \(V/U=r_0^3\) for \(r_0=2a\in2\mathbf Z_2^\times\). The cube root of its unit part exists in \(\mathbf Q_2\). Let \(\omega^2+\omega+1=0\) in the unramified quadratic completion \(\mathbf Q_4\). In \(F\otimes\mathbf Q_2=\mathbf Q_2\times\mathbf Q_4\) take the two embeddings \(r\mapsto r_0,\omega r_0\). The two-torsion abscissa on \(E_U\) is \(-r^2\). After the rational scaling \((x,y)\mapsto (x/r_0^2,y/r_0^3)\) to \(A_1:y^2=x^3+1\), the two abscissae are \(-1,-\omega^2\). The true points \(T=(-1,0)\) and \(Q=(4,\sqrt{65})\) on \(A_1(\mathbf Q_2)\) have Kummer values
+\[
+   (3,\omega^2-1),\qquad (5,4+\omega^2).
+\]
+
+Multiplication by \(r^2\) replaces \(\xi_+\) by \(1+r+r^2\) in its square class. If \(a\equiv1\bmod4\), its two residues modulo \(8\) are \(7,\ 5+6\omega\). The first is the product of the two first Kummer values modulo squares. In the second component
+\[
+ 5+6\omega\equiv(1+2\omega)^2(\omega^2-1)(4+\omega^2)\pmod8 .
+\]
+If \(a\equiv3\bmod4\) the residues are \(3,\ 5+2\omega\), and
+\[
+ 5+2\omega\equiv(2+\omega)^2(\omega^2-1)\pmod8 .
+\]
+Every element of \(1+8\mathcal O\) is a square over these unramified dyadic fields by Hensel's lemma. Thus \(\xi_+\) is represented by \(T+Q\) in the first case and by \(T\) in the second. Replacing \(a\) by \(-a\) gives \(\xi_-\). This establishes the required two individual local conditions at \(w=5\) on \(E_U\). The choice of the second abscissa in this argument uses its specific cubic twist.
 
 ## The two positive targets
 
