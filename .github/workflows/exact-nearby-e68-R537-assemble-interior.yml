@@ -1,0 +1,56 @@
+name: Assemble the eight R537 physical interior prices
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-R537-assemble-interior.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TOPIC: topics/visible-flex-exact-nearby
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/assemble_low_phase_interior.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R537-fine-full-angular-interior-receipt.json
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47733631772
+          github-token: ${{ github.token }}
+          pattern: R529-low-field-bulk-*-47733631772
+          path: ${{ runner.temp }}/interior
+      - name: Save the directed aggregate and rule reads
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          python "$TOPIC/notes/r508_physical_material_integral/assemble_low_phase_interior.py" "$RUNNER_TEMP/interior" "$TOPIC/notes/2026-12-07-e68bc6c3-R537-fine-full-angular-interior-receipt.json"
+          cat "$TOPIC/notes/2026-12-07-e68bc6c3-R537-fine-full-angular-interior-receipt.json"
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add "$TOPIC/notes/2026-12-07-e68bc6c3-R537-fine-full-angular-interior-receipt.json"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "R537: aggregate eight full-angular interior prices"
+          for attempt in 1 2 3 4; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+            test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git rev-parse origin/main:$TOPIC/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+            git rev-parse origin/main
+          done
+          exit 1
