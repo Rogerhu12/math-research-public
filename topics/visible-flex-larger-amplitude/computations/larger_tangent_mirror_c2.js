@@ -346,6 +346,4 @@ function run(Q=64, sub=6){
   return result;
 }
 if(require.main===module)console.log(JSON.stringify(run(Number(process.argv[2]||64), Number(process.argv[3]||6)), null, 2));
-module.exports={
-  run
-};
+module.exports = {run, fixedState, capsTo, smoothDisk, angleWorld, frameStep};
