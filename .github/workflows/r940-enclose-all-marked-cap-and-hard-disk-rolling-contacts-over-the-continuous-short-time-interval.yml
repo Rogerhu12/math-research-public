@@ -1,0 +1,53 @@
+name: Enclose every hard disk contact of both short-phase free material tracks
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-directed-contact-with-the-entire-Enneper-disk-at-every-phase-of-the-independent-free-pair-motion.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-free-cap:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Restore actual disk surfaces and all frozen directed cells
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get -qq install -y libcgal-dev libeigen3-dev
+          python -m pip -q install numpy scipy numba python-flint scikit-image
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-directed-contact-with-the-entire-Enneper-disk-at-every-phase-of-the-independent-free-pair-motion.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          jq -r '.sources|to_entries[]|[.key,.value]|@tsv' input.json | while read -r file sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/${sha}" -o "${file}"
+            test "$(git hash-object "${file}")" = "${sha}"
+          done
+          jq -r '.archives|to_entries[]|[.key,.value.id,.value.sha256]|@tsv' input.json | while read -r dir id sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" -o "${dir}.zip"
+            echo "${sha}  ${dir}.zip" | sha256sum --check
+            mkdir -p "${dir}"
+            unzip -q "${dir}.zip" -d "${dir}"
+          done
+          python -m py_compile *.py
+          sed '/^int main(int argc,char\*\*argv)/,$d' original.cpp > global_skin_predicates.hpp
+          g++ -O2 -std=c++17 -DNDEBUG -I/usr/include/eigen3 bracket.cpp -o bracket -lgmp -lmpfr
+          jq --argjson group '${{ matrix.group }}' '.+{group:$group}' input.json > with-q.json
+          mv with-q.json input.json
+      - name: Enclose the four true free marks and every time-radius-angle box against the true hard disk
+        run: python -u verify.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: entire-native-hard-disk-and-all-free-track-times-${{ matrix.group }}
+          path: out
+          if-no-files-found: warn
