@@ -9251,6 +9251,14 @@
       "git_blob": "dbde9b3518400285a26e74564cc5e2d78e8fbc33",
       "source_commit": "33e561f5e67fe9fceafd26b899c0b604c4571c49",
       "producer_script": "read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47748669915/extension-1-read-a90-M17-measured-connected-roots-and-signed-barrier-at-h00218/run.json",
+      "bytes": 2112,
+      "sha256": "59ab82f6b76efb2f063e22275d3f1e3124ab861f617edfdcaf27c19da518547e",
+      "git_blob": "1429d282022437c6466e18b48ab8543677f1c339",
+      "source_commit": "bc6e948f346b46d2595fac6d4ba6923c7d8fac6c",
+      "producer_script": "read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d.py"
     }
   ]
 }
