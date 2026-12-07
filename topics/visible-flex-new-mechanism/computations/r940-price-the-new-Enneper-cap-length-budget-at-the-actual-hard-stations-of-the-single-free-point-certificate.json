@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "measure.py": "003cb7a2189c8fdb16b47524ea21f8213b4168b4",
+    "independent.py": "b442489e76e92090377d135d04cad21ccafdfb87",
+    "geometry.py": "f246534b1e88a3a3d5eaba4bcb10f9badc441db0"
+  },
+  "archives": {
+    "proof": {
+      "id": 16051703392,
+      "sha256": "add7965a4d2a0bfc7d1b8e1829e0a213b433b6a6575c97bba36d9e956a283b64"
+    },
+    "bank": {
+      "id": 16048586457,
+      "sha256": "ef9c17f884e405c91c682de60ccbeb73250275928ccdf08d39d8e316eceae02e"
+    }
+  }
+}
