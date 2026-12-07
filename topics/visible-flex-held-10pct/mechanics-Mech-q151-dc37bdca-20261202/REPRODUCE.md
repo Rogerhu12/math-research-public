@@ -83,3 +83,13 @@ H2参数的measured绑定440接收的438原JSON，paired_archive=null；400经�
 ## 规则拉取记录
 
 [R132原始规则回执](results/runs/47761635857/extension-29-rules-refresh/output/rules.json)记公开／私有仓库的实际只读稀疏检出、pull时间和三份README blob。2026-12-07 22:38 UTC两仓完成，均未变。自动计算工作流只写本工程目录，令牌不写入文件或提交。
+
+## 442两邻角恢复入口与未绑定纯读
+
+[265°原游标续算](parameters/contact_H080_soft_free265_resume_five_joint_trials_after_3616_of_4436_tiles_4f20805d_job.json)及[275°原游标续算](parameters/contact_H080_soft_free275_resume_five_joint_trials_after_1184_of_4436_tiles_4f20805d_job.json)保留原411脚本与原plan路径/SHA，只追加`--resume`和`--resume-sha256`。265°恢复回执599 B／`271203da11479f6654d8d789400f7c696987169a31d72bb5e34f9d7730b6ece2`；275°591 B／`28c365ff7634263ac77b9d23c01f383e2977b37d3a1e20fd66f6e2eaed39f95e`。恢复器会核实际run、source、case、停止状态、ZIP字节与SHA，再核场、梯度、候选和积分游标。原plan路径属于恢复身份，不另起同文参数名。265°是由270°母场局部卸载。
+
+[H020成对功纯读](scripts/read_H020_soft_free295_accepted_field_and_paired_work_4f20805d.py)、[固定指距总梯度纯读](scripts/read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py)、[细自然Gram纯读](scripts/read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py)只验证并整理实际归档，不积分或求新平衡。同名`_template.json`保留null归档；待真实任务结束，核run/job/source、归档id/name/bytes/SHA及数值步状态后再绑定。前两脚本本次仅做静态来源契约核对，未报告运行通过。400此版专用于441首次成对功；407未来续算保留原438测量和395档身份，只更换continued_archive；425检查自己的原点标记及当前细Gram来源。
+
+[R133实际规则回执](results/runs/47761635857/extension-30-rules-refresh/output/rules.json)记23:37 UTC两仓真实pull及README未变；下次须早于2026-12-08 00:37:47 UTC。
+
+[返105°实场纯读](scripts/read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_1135_tile_trial_4f20805d.py)承接437读取的13已受步与1135块原候选。同名参数模板的source/run/job/archive待实际439归档绑定；不把原390的6步/954块断言直接用于新场。

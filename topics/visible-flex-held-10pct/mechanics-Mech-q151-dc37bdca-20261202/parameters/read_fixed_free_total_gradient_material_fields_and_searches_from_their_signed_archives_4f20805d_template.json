@@ -1,0 +1,58 @@
+{
+  "producer": [
+    "scripts/contact_fixed_free_positive_material_steps_from_measured_projected_residual_secants_4f20805d.py",
+    "07b6eb000596955cbe75b01ab166043334eeaad6378658a3aa90cf79e369fdb0"
+  ],
+  "field_reader": [
+    "scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+    "236db16cbb2d3efe8cb7a1592c461c415a5d2d9a3509c7c2dd6910bc51d77c95"
+  ],
+  "compact_reader": [
+    "scripts/receive_four_held_field_measurements_and_active_material_searches_from_the_completed_reader_4f20805d.py",
+    "b13f941edde6730163d7cedfd0ec86f9406c732cc631e53899d9e22d0058a926"
+  ],
+  "cases": [
+    {
+      "case": "H040_free75",
+      "producer_request": [
+        "parameters/contact_H040_fixed_free75_positive_steps_from_measured_projected_residual_secants_4f20805d.json",
+        "01df70e5ef832e9cef3b3a18b5038da5ccd36ea1b50b85499125a2fe02b1e99d"
+      ],
+      "producer_job": [
+        "parameters/contact_H040_fixed_free75_positive_steps_from_measured_projected_residual_secants_4f20805d_job.json",
+        "7b7a8453b298d9d6441cdad6cfea979c7eb7e3b6297efb8745e53c25c75a8016"
+      ],
+      "previous_measurement": [
+        "results/runs/47937256271/extension-1-receive-four-original-438-held-field-json-members/output/current_H040_free75_material_state_and_search.json",
+        "e58db2a651919574ff74facc22711419d4748c0f67a574fc017c342bef3a022d"
+      ],
+      "expected_execution": [
+        null,
+        null,
+        null
+      ],
+      "archive": null
+    },
+    {
+      "case": "H080_free50",
+      "producer_request": [
+        "parameters/contact_H080_fixed_free50_positive_steps_from_measured_projected_residual_secants_4f20805d.json",
+        "08900b6e63cc7f8a3ed5ba2dc6d421dce65ae41d6fe83e1b340df04e4430f2c1"
+      ],
+      "producer_job": [
+        "parameters/contact_H080_fixed_free50_positive_steps_from_measured_projected_residual_secants_4f20805d_job.json",
+        "ba85e4efb8bf260c945a6f82091ad375297ab89eab618dd6fe500a47ff43e670"
+      ],
+      "previous_measurement": [
+        "results/runs/47937256271/extension-1-receive-four-original-438-held-field-json-members/output/current_H080_free50_material_state_and_search.json",
+        "25f8ed336092876291f999aed24d6c93e24008b8803463e9d5f048fb3874d4a3"
+      ],
+      "expected_execution": [
+        null,
+        null,
+        null
+      ],
+      "archive": null
+    }
+  ]
+}

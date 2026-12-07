@@ -1,29 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "441: receive the two 411 neighbour archives and continue the actual 395 material fields from 4, 32 and 13 accepted steps and their saved current trials.",
+  "purpose": "442: resume the two actual 411 neighbour fields and their saved five-candidate material groups without changing their physical plans or the accepted 270 degree parent.",
   "jobs": [
     {
-      "name": "read-H080-soft-free-local-neighbour-fields-and-current-material-trials",
-      "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
+      "name": "H080-soft-free-265-resume-five-joint-trials-after-3616-of-4436-tiles",
+      "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_free_two_local_neighbour_fields_after_the_411_continuations_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
         "--plan-sha256",
-        "3f756f760f126bf2553c9c2444a4c7d9f7a75bf184bbf7226af814b137d38b07",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "H020-soft-free295-finish-current-short-trials-and-paired-4096-work",
-      "script": "contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.json",
-        "--plan-sha256",
-        "4e108fd117f18510f148eb2540cd92b668f1e369a6fee93ce564871724e0ab06",
+        "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -33,49 +19,39 @@
         "--minutes",
         "270",
         "--tile-rings",
-        "4",
+        "2",
         "--kernel-cache-mib",
-        "0"
+        "14000",
+        "--resume",
+        "{task}/results/runs/47945496889/extension-1-read-H080-soft-free-local-neighbour-fields-and-current-material-trials/output/restore_H080_soft_free_265_current_field_and_trials.json",
+        "--resume-sha256",
+        "271203da11479f6654d8d789400f7c696987169a31d72bb5e34f9d7730b6ece2"
       ]
     },
     {
-      "name": "H040-fixed-free75-from-32-steps-and-219-tiles-with-total-gradient-secants",
-      "script": "contact_fixed_free_positive_material_steps_from_measured_projected_residual_secants_4f20805d.py",
+      "name": "H080-soft-free-275-resume-five-joint-trials-after-1184-of-4436-tiles",
+      "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_fixed_free75_positive_steps_from_measured_projected_residual_secants_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_free_loading275_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
         "--plan-sha256",
-        "01df70e5ef832e9cef3b3a18b5038da5ccd36ea1b50b85499125a2fe02b1e99d",
+        "b5e86d793c4a4b77135a9a8b0ccfe6e658869bac6da817ae9748ac3a934dacbd",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-fixed-free50-from-13-steps-and-2175-tiles-with-total-gradient-secants",
-      "script": "contact_fixed_free_positive_material_steps_from_measured_projected_residual_secants_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_positive_steps_from_measured_projected_residual_secants_4f20805d.json",
-        "--plan-sha256",
-        "08900b6e63cc7f8a3ed5ba2dc6d421dce65ae41d6fe83e1b340df04e4430f2c1",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
+        "270",
         "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "2",
+        "--kernel-cache-mib",
+        "14000",
+        "--resume",
+        "{task}/results/runs/47945496889/extension-1-read-H080-soft-free-local-neighbour-fields-and-current-material-trials/output/restore_H080_soft_free_275_current_field_and_trials.json",
+        "--resume-sha256",
+        "28c365ff7634263ac77b9d23c01f383e2977b37d3a1e20fd66f6e2eaed39f95e"
       ]
     }
   ]

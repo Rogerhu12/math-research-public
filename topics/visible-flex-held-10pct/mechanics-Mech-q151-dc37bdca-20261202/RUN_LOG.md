@@ -41,3 +41,17 @@
 ## R132规则核对
 
 实际双仓部分检出与main拉取：公开2026-12-07 22:38:27.970736 UTC，私库22:38:36.399208 UTC。公开根/课题/私库根README与上次全部相同。[原始回执](results/runs/47761635857/extension-29-rules-refresh/output/rules.json)，1548 B／`9b036cd096568d3b202df54a2b42b562afae5d3ef7db5cb105ebe2fff0b115fa`。每次真实pull后核README；按不超过一小时继续拉取。
+
+## 442：两邻角原生续算与下一轮纯读准备
+
+441纯读完整核验物理411两ZIP及实际成员：275°当前五候选1184/4436、局卸265°3616/4436，均因270分钟到时保存，主残差约1.77477未驻。实际纯读来源固定ab123bcb3bf62b284c897526260e2738b2145af6、run47945496889／job147069936468，输出见[results/runs/47945496889/extension-1-read-H080-soft-free-local-neighbour-fields-and-current-material-trials/output/](results/runs/47945496889/extension-1-read-H080-soft-free-local-neighbour-fields-and-current-material-trials/output/)。原物理plan路径、SHA和worker不改，仅追加各自恢复回执及SHA；当前积分G5/4096、2环/块，剩余3252／820块。无新驻点、终场源或面峰，604图和已接受数字不变。
+
+本次同时保存400（19773 B）及407（13816 B）纯读脚本和未绑定模板，425（8825 B）沿用固定原文；均不在本次计算矩阵中启动。400读取成对材料功、旧短候选及已受场；407读取总梯度割线来源，并从实际measured成员辨认此前已完成的候选，不能把小表省略误判为丢失游标。静态契约已核，运行验证待真实新归档。
+
+441实际恢复日志记录8份旧目录、7804份登记原文、514个所需固定来源、当次取回3个，数值重算0；四个恢复准备步骤均成功。
+
+## R133规则核对
+
+公开／私库实际main pull分别于2026-12-07 23:37:47.142688／23:37:53.210418 UTC完成，三份README均未变。[1548 B原件](results/runs/47761635857/extension-30-rules-refresh/output/rules.json)，SHA256 `8337b26a83692b262a3a11c7bf048405517773d9d5ff6a0fc6ad0a3b02eeabbf`。下次实际pull截止2026-12-08 00:37:47 UTC。
+
+439返105°纯读取器也已由固定390原文恢复，源码4783 B／`538c9a8b6981ffbb101b9658b627649edecbdf595cae4288a69937c16491fba2`；仅把前置已受6步／方向i6／游标954改为实际13步／i13／1135。对应模板1773 B／`4c6f5ad7336070d0446b3b401b299f5c985f7e1a49d041999a592ff40c82cc88`，归档仍为空，未启动。

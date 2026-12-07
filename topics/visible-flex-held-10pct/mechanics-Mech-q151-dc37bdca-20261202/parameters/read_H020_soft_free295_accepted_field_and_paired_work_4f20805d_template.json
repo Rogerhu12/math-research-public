@@ -1,0 +1,23 @@
+{
+  "case": "H020_free295",
+  "worker": [
+    "scripts/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.py",
+    "3867619f6faa00c34432fa9c00d5593217248a6e8088d895fd00849830c1d6d6"
+  ],
+  "parameters": [
+    "parameters/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d.json",
+    "4e108fd117f18510f148eb2540cd92b668f1e369a6fee93ce564871724e0ab06"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_soft_free295_paired_material_work_and_measured_projected_residual_directions_4f20805d_job.json",
+    "ede2ee8c3a2dc461941ec5f7225391daf0cf156e664ac1e38cc92849354e87ac"
+  ],
+  "starting_measurement": [
+    "results/runs/47937256271/extension-1-receive-four-original-438-held-field-json-members/output/current_H020_free295_material_state_and_search.json",
+    "74a0eaee9e5c1df6262836bb4ea5bde990f366a2824bb871c0618294ba596ed0"
+  ],
+  "physical_job_name": "H020-soft-free295-finish-current-short-trials-and-paired-4096-work",
+  "archive": null,
+  "solver_step": null,
+  "original_manifest": null
+}

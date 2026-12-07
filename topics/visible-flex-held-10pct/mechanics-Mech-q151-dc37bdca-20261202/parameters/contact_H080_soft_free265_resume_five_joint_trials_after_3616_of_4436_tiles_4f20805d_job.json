@@ -1,0 +1,26 @@
+{
+  "name": "H080-soft-free-265-resume-five-joint-trials-after-3616-of-4436-tiles",
+  "script": "contact_H080_soft_free_neighbour_control_from_the_source_checked_3023_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free_local_unloading265_from_the_3023_field_after_the_388_material_source_check_4f20805d.json",
+    "--plan-sha256",
+    "28f7103fd03069a75e1ccd76d0d6be565f55bf848dd98780d316e095b5379504",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "2",
+    "--kernel-cache-mib",
+    "14000",
+    "--resume",
+    "{task}/results/runs/47945496889/extension-1-read-H080-soft-free-local-neighbour-fields-and-current-material-trials/output/restore_H080_soft_free_265_current_field_and_trials.json",
+    "--resume-sha256",
+    "271203da11479f6654d8d789400f7c696987169a31d72bb5e34f9d7730b6ece2"
+  ]
+}
