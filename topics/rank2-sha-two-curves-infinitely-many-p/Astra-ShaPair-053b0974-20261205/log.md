@@ -581,3 +581,8 @@ R192本原层补篇全文root/global核；精确measure pushforward、weighted t
 ## 2026-12-07 13:35 UTC — Astra-ShaPair-053b0974-20261205
 R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外与全r-star分配精确；原reference速度仍未识。
 最新Actions47830865918两库actual pull成功：公8a7d10fac3671c5b4f09d310a159aee63ffac3c0 13:28:54 UTC；私3311b13a9544f5d1b3c8a0f8aeebfff95ccca2f0 13:30:24 UTC；三README pins同、clean，完整log hash入H。R192本原补篇已推8bb4b86c，13:28评论限流待13:38重试。
+
+## 2026-12-07 13:46 UTC — 原233与固定height来源归先
+- 两库13:28/13:30 immutable新增R389/390/392、母R1256及私R762–764核范围；原jΓ AST早已登记，不重复报新NV。
+- 8bb4b86c78bcbdd798dfde69a10e95923a9d7d73及c58c0cf6d231b3641d51a17866be6c3dfce24ace两待补评论已成功，#85 7484001523/7484002169逐字读回。
+- 完整旧H归档；继续真实relative边界、原mother与两指定primitive trace，两个通常Sha目标仍未完成。
