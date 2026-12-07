@@ -1,0 +1,8 @@
+{
+  "source_commit": "7fc93588e1d40853edfeff13f787ff28a4e80d2d",
+  "retained_current_manifest": "results/runs/47872223732/extension-1-read-H040-soft-free270-last-accepted-curvature-field-and-material-progress/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199986921,
+  "registry_sha256": "d08ce63177b8e716f1a91d7c5c6cffebc939d3e5f25c0da0f4e483524d2039a4"
+}
