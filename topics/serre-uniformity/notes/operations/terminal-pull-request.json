@@ -1,5 +1,5 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_at_utc": "2026-12-07 04:15:48 UTC",
-  "reason": "Run the already-authorized read-only actual partial-clone git pull --rebase for both repositories and compare root/topic README blobs, printing only differences. The last successful private pull was 03:38:41 UTC; subsequent local runtime resets killed private pulls after fetch. Public root last succeeded 03:56:33 and global 04:12:51 UTC. Preserve current queue authorization and run no mathematical probes."
+  "requested_at_utc": "2026-12-07 04:47:36 UTC",
+  "reason": "After global's 04:46 UTC Contents 409, immediately execute the existing authorized read-only actual git pull --rebase origin main for both repositories, compare root/topic README blobs and print differences only. The local actual pull returned runtime HTTP 502. This also renews the private hourly pull before 05:16 UTC. No mathematical probes; retain current queue authorization."
 }
