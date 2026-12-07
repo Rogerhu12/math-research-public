@@ -1,0 +1,29 @@
+{
+  "measured_source": [
+    "results/runs/47748669915/extension-1-read-a90-M17-measured-connected-roots-and-signed-barrier-at-h00218/output/a90_actual_M17_connected_pair_and_same_thickness_M15_comparison.json",
+    "6ac04f9612246071e612871cf0f4751e761bc1592481fad686f4fbcc510de75f"
+  ],
+  "original_entry": [
+    "scripts/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.py",
+    "a7945d5a7d4f670be43a6293f63fb6f35172800ca802e20ac8dd5bd67511edb9"
+  ],
+  "original_request": [
+    "parameters/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.json",
+    "aac0fd2db21a53cf6a3527b0022596fd73b8e1f9edac9ccc18b935f677fc9941"
+  ],
+  "original_contract": "d512b9ce6feaa3e0d857f438d89a6d5d1b43a208fe9f5a5d1e23123b98fd4ae8",
+  "archive": {
+    "run_id": 47717520831,
+    "job_id": 146297246772,
+    "source_commit": "3dc1f12235c0ad425eefe6f3b6f9c92d0f75112d",
+    "archive_id": 16028841574,
+    "archive_name": "q151-extension-47717520831-1-a90-K65-M17-connected-endpoints-from-the-measured-M15-pair-at-h00218",
+    "archive_bytes": 5492198180,
+    "archive_sha256": "389b172938918e513f8d6cd34a899da14663f9eba403bcc8c58612f2fb183729"
+  },
+  "minimum_state": "fa8daf1348c6b4395fe0f8f780f772d871b29668eb972fcec4e066001bd21c69",
+  "middle_state": "9eaadcb4c2c0d30d445b916cf6f3c10ccf844223910b0a2034fb7e2d58c5cee9",
+  "saddle_state": "56104313b720dac0ecce337d26a0b41a17342de2881b466b6cfecb9638a02985",
+  "saddle_x": "212bfd0a204ac4fca1f69b5cf36e6b5f9044ffe6af5217f4e413d27330ef7ead",
+  "saddle_index": "7ea32b8d0369607574db4080f61b87f906a5f8f7b9b0e798886025de12d78dfa"
+}

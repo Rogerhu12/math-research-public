@@ -147,3 +147,13 @@ R97原作业146379182217（47601112973、attempt46）计算及归档成功，发
 H4固定同步返105°原作业146295903277计算失败、归档成功；纯读官方488383字节档16028394031，SHA `0c3a4f1755c9aeacb842f5c56b9c3a5711acf76a5e763f2e496d30390cfd37d0`，分开最后已存场、Armijo试场和各自游标，原停止原因以实际成员为准。[105°回读作业](parameters/read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d_job.json)。
 
 90°M17原作业146297246772于04:08:56完成计算，04:11:34完成归档、04:12:12发布失败。纯读官方5492198180字节档16028841574，全SHA `389b172938918e513f8d6cd34a899da14663f9eba403bcc8c58612f2fb183729`；沿真实source `3dc1f12235c0ad425eefe6f3b6f9c92d0f75112d`，同h=.00218 mm的两角色各按G3/G5取鞍减井，并与原M15同源对比。双根未受理则净垒留空，未从步骤成功标志推断数值。[M17回读作业](parameters/read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d_job.json)。两项均不新增平衡或材料积分。
+
+### 第326批：原试步与M17鞍点的实际续算
+
+325原读回确认H4固定同步返105°因Timeout停止，accepted_updates为空；原657坐标／650方向的G5正权8阶余力.05585044458未过2×10⁻⁵。8个试场已完成2218背景块及30个正权区间，第9个a898ee…只完成1722/2218。续算校验63个原成员和所有试场与原方向的逐x签名，只接剩496背景块及该场正权积分；之后用已测势能与方向导数缩短试步，原Armijo、姿态、驻定、独立源与面网门均保持。[原停点](results/runs/47748669915/extension-1-read-H040-fixed-sync-return105-650-positive-source-correction-and-cursors/output/actual_H040_return105_positive_source_correction_and_material_cursors.json) · [续算作业](parameters/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d_job.json)。
+
+M17在h=.00218 mm的井已受理：C=7.89642429946 mm，G5能量7.70729828552×10⁻⁹ J；同场G3/G5六量通过，M15→M17中面应变差3.83191012%仍未过。鞍首点C=6.78962107630 mm仅完成G3的155/328块，尚无双根净垒。326流式校验原5.492GB档及七状态／七索引，复用井、共同负母场和完整块，续鞍剩173块及其后G5；不从原步骤success推定配对已成。[原读回](results/runs/47748669915/extension-1-read-a90-M17-measured-connected-roots-and-signed-barrier-at-h00218/output/a90_actual_M17_connected_pair_and_same_thickness_M15_comparison.json) · [续算作业](parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d_job.json)。
+
+H6固定自由80°原307作业146297246853计算失败、归档成功、发布失败。只读取官方5864203字节档16029060628，SHA `641240de0c89424eaca4f8bab7082d8e2ab1008ad6925b096c69ccc45ad13baf`，最后受理场与各试场4436块游标分列，原入场余力2.001394×10⁻⁵不冒充新终态。[纯读作业](parameters/read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d_job.json)。
+
+第99次实际双仓pull完成于2026-12-07 04:38:57.716383／04:39:04.050342 UTC，根及课题README均未变。[原1548字节记录](results/runs/47601112973/extension-48-rules-refresh/output/rules.json) SHA `ff66bf41c34b197c24aee7c197b0d3f1ee087e0d117cef516eb2a5c0107ea166`。五份历史索引的320个分段，已从共用原文链接、行号和SHA逐字反向还原旧索引；完整原科学文档仍在原固定提交。

@@ -1,0 +1,18 @@
+{
+  "name": "a90-M17-saddle-after-155-original-G3-blocks-and-the-accepted-well",
+  "script": "fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.json",
+    "--request-sha",
+    "5376103d3e13a25d7909e1ef54951876ac851bfa57ccc68a7ea91835eab41b8f",
+    "--minutes",
+    "265"
+  ]
+}

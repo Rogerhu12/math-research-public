@@ -1,15 +1,35 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "325: read the actual H040 synchronous return-105 positive-source correction and the completed a90 M17 same-thickness connected roots; retain original stops and accept no unmeasured barrier.",
+  "purpose": "326: continue only the measured H040 synchronous return-105 material search and the incomplete M17 saddle at h0.00218; separately read the H060 free-end 80-degree actual 8192-field archive. Reuse all accepted states and completed material blocks.",
   "jobs": [
     {
-      "name": "read-H040-fixed-sync-return105-650-positive-source-correction-and-cursors",
-      "script": "read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d.py",
+      "name": "H040-fixed-sync-return105-continue-actual-650-material-trial-from-tile-1722",
+      "script": "contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_fixed_sync_return105_actual_positive_source_correction_and_material_cursors_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.json",
         "--plan-sha256",
-        "6282b96de3a339157abe682285d30472efdd62f39a1b1fb336fa8989a6051d90",
+        "2f7f41bc11973b5985c243fd6de0804870bdfd134ddb6ee56a0399182b72156f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles",
+      "script": "read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.json",
+        "--plan-sha256",
+        "42675462e99e48ed2ce9e0a9a8e838dd27ad30c792b69fbcc89327377becca1e",
         "--grid-dir",
         "{grid}",
         "--out",
@@ -17,17 +37,21 @@
       ]
     },
     {
-      "name": "read-a90-M17-measured-connected-roots-and-signed-barrier-at-h00218",
-      "script": "read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d.py",
+      "name": "a90-M17-saddle-after-155-original-G3-blocks-and-the-accepted-well",
+      "script": "fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.py",
       "args": [
-        "--out",
-        "{out}",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
+        "--out",
+        "{out}",
         "--request",
-        "{task}/parameters/read_a90_M17_same_thickness_connected_roots_and_measured_signed_barrier_4f20805d.json",
+        "parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.json",
         "--request-sha",
-        "ce6f16adaf0acd69e9b3d07dd4bccdee180c9fdc5a0fb13e64272ce370e7bd95"
+        "5376103d3e13a25d7909e1ef54951876ac851bfa57ccc68a7ea91835eab41b8f",
+        "--minutes",
+        "265"
       ]
     }
   ]

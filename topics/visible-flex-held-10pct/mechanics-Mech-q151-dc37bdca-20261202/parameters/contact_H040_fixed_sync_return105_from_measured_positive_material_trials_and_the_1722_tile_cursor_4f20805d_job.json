@@ -1,0 +1,20 @@
+{
+  "name": "H040-fixed-sync-return105-continue-actual-650-material-trial-from-tile-1722",
+  "script": "contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.json",
+    "--plan-sha256",
+    "2f7f41bc11973b5985c243fd6de0804870bdfd134ddb6ee56a0399182b72156f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
