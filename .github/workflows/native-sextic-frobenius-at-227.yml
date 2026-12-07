@@ -1,0 +1,31 @@
+name: Complete native sextic Frobenius at 227
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check_original_sextic_frobenius_at_227.js'
+      - '.github/workflows/native-sextic-frobenius-at-227.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/check_original_sextic_frobenius_at_227.js
+          sparse-checkout-cone-mode: false
+      - name: Verify the complete native triple and the Frobenius coordinates
+        env:
+          CERTIFICATE: topics/rank2-sha-infinitely-many-p/scripts/check_original_sextic_frobenius_at_227.js
+        run: |
+          set -euo pipefail
+          node --version
+          sha256sum "$CERTIFICATE"
+          node "$CERTIFICATE" | tee "$RUNNER_TEMP/native-sextic-frobenius.txt"
+          sha256sum "$RUNNER_TEMP/native-sextic-frobenius.txt"
