@@ -379,3 +379,6 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [R940 当前均值共同g的完整物理导数＋真实九时非径环独立核](results/R940-the-current-mean-common-metric-operator-has-the-full-physical-derivative-and-passes-an-independent-nine-time-coordinate-audit.md)：原固定P谱峰2.24036e−11，位置独径阶4→12到7.63e−10；非零真XYZ扰动完整mean导到5.7e−16绝差，尚为局部.18带，二阶/闭合继续。
 
 - [A directed 64-mark bound on the nonreal disk and the actual second shoulder](results/R940-directed-radial-transport-on-the-nonreal-disk-certifies-the-full-marked-motion-and-prices-the-second-shoulder.md). The certified material displacement is at least 2.4511225707 over all O(3) and translations. The original four radial control windows miss the active diameter feet.
+
+- [偏心正曲率出口的完整上下硬件](results/R940-a-sideways-stationary-polar-cap-meets-a-large-positive-exit-disk-without-the-short-changing-orbit-of-the-earlier-disk.md)。全盘所有跨相短弦、普通球、异号球均闭；八点位移至少 1.261322811。[完整弯曲欧氏接收盘](results/R940-a-complete-bent-Euclidean-receiving-disk-retains-both-normal-balls-and-the-diameter-margin-at-the-eccentric-positive-outlet.md) 使硬内球凸包直径不超 3.676183，六序跨球均有正余量。
+- [偏心出口的非径共同度量及任长正则可展环](results/R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)。真实正曲率接圈全九相已发展；小宽版有定量存在证，之后任长规则浸入为精确公式。闭面几何仍待两口合拢。
