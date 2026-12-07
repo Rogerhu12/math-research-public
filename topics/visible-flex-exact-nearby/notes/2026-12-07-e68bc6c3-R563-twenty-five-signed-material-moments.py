@@ -17,7 +17,7 @@ def edit(name,blob,replacements):
     for old,new,count in replacements:
         if text.count(old)!=count: raise ValueError(f'changed source fragment in {name}')
         text=text.replace(old,new)
-    tmp=NamedTemporaryFile(suffix=path.suffix,dir=NOTES,mode='w',encoding='utf-8',delete=False)
+    tmp=NamedTemporaryFile(suffix=('-'+name if name==COEFF else path.suffix),dir=NOTES,mode='w',encoding='utf-8',delete=False)
     with tmp: tmp.write(text)
     return Path(tmp.name)
 
@@ -42,7 +42,10 @@ def run(stage,d):
                 ('best>.00048','best>.00030',2)])
         command=['node','--expose-gc','--max-old-space-size=4300',p,d]
         if stage=='grid':command+=['--grid']
-    try: subprocess.run(command,check=True)
+    try:
+        subprocess.run(command,check=True)
+        result={'grid':'directional-head.json','coefficients':'ritz-clock.json','moments':'moment-inertia.json'}.get(stage)
+        if result and not (d/result).is_file():raise RuntimeError(f'{stage} did not create {result}')
     finally: p.unlink(missing_ok=True)
 
 if __name__=='__main__':
