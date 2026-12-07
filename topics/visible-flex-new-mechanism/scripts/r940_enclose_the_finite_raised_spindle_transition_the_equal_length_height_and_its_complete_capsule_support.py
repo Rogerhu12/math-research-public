@@ -14,7 +14,7 @@ def sq(x):
 def vecdot(a,b):return sum(x*y for x,y in zip(a,b))
 def cross(a,b):return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
 def sumsq(a):return sum(sq(x) for x in a)
-R=q(11);h=q(51,100);a=R*h;p0=q(64,100);p1=q(138,100);r=q(9425,10000);L=q(316,100)
+R=q(11);h=q(51,100);a=R*h;p0=q(64,100);p1=q(138,100);r=q(944,1000);L=q(316,100)
 theta=interval(q(108102,100000),q(108132,100000));rc=q(955,1000);H=q(1526,1000)+2*rc*theta.sin()+q(48,100)*theta.cos()+rc
 def lam_integral(lat):
     # Taylor enclosure for 0<=lat<.14. The error uses sin²(t)>=t²-t⁴/3 and the exact square-root remainder.
