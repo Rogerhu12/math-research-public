@@ -18,7 +18,6 @@ on:
       - 'topics/visible-flex-new-mechanism/computations/20261207-physical-curvature-limited-turns-and-straight-paths-to-a-complete-genuine-spindle.json'
       - 'topics/visible-flex-new-mechanism/computations/20261207-complete-closed-nonconstant-racetrack-with-two-saddle-shoulders-and-two-off-axis-positive-caps.json'
       - 'topics/visible-flex-new-mechanism/computations/20261207-actual-full-physical-and-coordinate-joint-with-two-log-matrix-cones-on-the-new-carrier.json'
-      - 'topics/visible-flex-new-mechanism/computations/20261207-true-world-defined-flat-collar-sphere-chart-with-a-full-spectral-minimax-radial-density.json'
   workflow_dispatch:
 permissions:
   contents: read
