@@ -1,60 +1,24 @@
 # visible-flex-larger-amplitude — 未完成问题与当前续接
 
-2026-12-07 更新：R1384的新六次真腰把完整宏幅像变电影归约到一个合格静态闭体；已证短带全角/全法管及绝对材料>.71189。真正闭口、同体全域法管与固定输入数值精化仍开，不能拼接别物体证书。
+2026-12-07 更新至R1390：正向真旋窗与反向真极盘均继续求同一个宏厚静态接收体。全m镜腰、全相移谱与近脐真实平握已各自证明；真正闭口、同体全域法管与固定输入数值精化仍开。
 
 **未完成。Astra-larger-6b811939-20261207 / 2026-12-07（Asia/Taipei）接手。[当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)。上一会话全部未决问题保留。**
 
 ## 当前实际接续
 
-[R1384](results/R1384-a-sixth-power-waist-with-a-certified-material-gap-and-two-moving-sectors.md)原ω=.2/c3.6/L=.02硬带有reach=5/18、四标>.71189498与真quarter窗；一个strict厚度静态闭receiver可双标成宏幅像变电影，闭体仍欠。[新宽窗输入](notes/2026-12-07-wide-waist-and-shorter-material-phase.md)把截止区改[.72,1.02]，用h=π/2−.49保固定反点gap>.581554；两完整有向核实际通过，条件材料比>.20935D。宽窗允许support[0,.72]、均值0、sup≤.05的真腰e，严格剩余gap>.57042；两完整核已付。各实际腰/全参数独立固定后精化。主线同时解真正整肩/正帽、全材料均值和真实XYZ两阶导数；仍须整D、全跨对法管及同材料mesh。
+目标仍是同一完整闭体同时支付宏幅、厚度、共同度量及固定输入精化。[当前GAPS](GAPS-Astra-larger-6b811939-20261207.md)把正向与反向写成同一全函数闭合任务；改变参数个数、射击方向或离散表示不新增独立的数学缺口。此段取代此前的活跃导航；旧段完整保留在[固定历史open](https://github.com/Rogerhu12/math-research-public/blob/a2e13576ee393213f6c08fcb8fc6eedfe2390234/topics/visible-flex-larger-amplitude/open.md)，原证明、输入、失败和未决责任均有效。
 
-R1385进一步排原窄腰中心在闭体外的receiver，含自由材料半转对应轴向环境半转的闭体；R1382指定双滚帽障碍仍用。当前保强腰改短真肩，R371全帽图与R372同g正重叠唯一性供匹配；固定点和实际完整2jet/XYZ Gram/曲率/法管均未付。
+**正向：真实旋窗与两个完整正口。** R1384原六次腰、[独立宽窗输入](notes/2026-12-07-wide-waist-and-shorter-material-phase.md)以及最近允许完整角函数/径向g的设计各是不同物体。真正闭接后，R1383两标窗口可直接给严格正像差；每个新输入仍须核它自己的材料商、全D及全法管。当前R389比较保持同一g贯穿outer/inner正圈，输入inner全m并匹配outer全部高互补C，须同时满足真实正序/绕数条件、单一空间姿态及完整2jet。所有18/20/固定g12角的字面、父源和实际回执见[完整记录](notes/2026-12-07-true-hard-shoulder-and-whole-cap-matching.md)。
 
-[完整原材料均值冷审](notes/2026-12-07-complete-physical-mean-boundary.md)公共47783870162全返：J9均差1e−11，固定word高阶反回1e−7，J20 G3.52e−5/CD10.399/材料.157D、二jet缝.00865。该refine省C端且gap未知，非全闭问题精化；完整端行新设计继续。此前八冷源/Robin帽见原note。
+原宽腰18有采样材料余量，但公共47826838225全5正密度20控13步后卡几何约束；512独验位置.10664、Fqq .68506、全m .05010、全n .82535。固定整个BASE20的公共47830995607实际8角13步和12角16步已全返；冻结末12角1024/J11独验位置.10667、Fqq .85164、全m .14676、全n1.03116。两者仍开，不原样重跑同一继续。R1389全相移谱说明原宽肩有正Herglotz余额，当前肩帽的最低两模及原点平移斜率却不匹配；[两个完整读器](notes/2026-12-07-full-angular-herglotz-flux.md)只定位这两个输入的误差，不证明其他g不可能。继续新的真实径向度量与全角窗口设计；采样CD可行不能替代完整焊接。
 
-R1381的整λ强开带、R1383原常窗及短核、R1384六次新腰各有明确不同输入。球帽辅助支持势图不是物理帽；须用原g/S的GW发展，付同r/r_s/K/材料钟及完整n后配单一空间位姿。
+**反向：从真极盘到全m=0的镜腰。** [R1387](results/R1387-a-whole-mixed-row-gives-a-convex-planar-mirror-waist.md)证明，在真极盘的r_s=0、K<0圈，整m=0及TV(r_s)<3自动给单绕严格凸平面腰，镜射匹配完整C²喷射。公共47832609003已冷复现J5并实完J9四档；后者.54腰尾.003661、材料.127083D、采样CD8.57071。公共47834789779 J13七档实完至.80，第八档.86触发hoop/曲率保护；.54尾.001517/G肩5.30e−6，.80材料约.19626D却G肩.10588/CD576。[完整四源、字面、返回与哈希](notes/2026-12-07-reverse-positive-cap-and-mirror-waist.md)已公开。J17仍在运行，未返回不报数。W每档重解属于新度量设计，不能冒固定g精化。反向全g两端BVP和正向逆字移植继续，全部均值、遗漏角尾、物理两轴与真实Cartesian误差均保留。
 
-[R1380](results/R1380-a-full-circle-curvature-bound-and-a-short-axis-obstruction-on-a-repaired-strong-waist.md)在新的c=2.55、回归[.039,.075]输入上已付真R1304强腰的全圈核心界与实际短轴依赖锥；v=.045强迫C>7.72，不能把通过平均必要界当可接旧肩。现转显式圆子午负K硬核和完整正帽返回，须真闭同g全函数相合。
+**像差门户。** [R1390](results/R1390-a-twofold-near-umbilic-polar-disk-with-a-genuine-flat-grip.md)已付充分近脐D2极盘的真实平握移植与完整外Cauchy响应；其定性半径尚未覆盖实测各向异性.1034。放入一个宏厚闭体还需该体真正完整回归的可逆性/稳定性及严格几何余量。直接把小极盘压平得到O(b²)误差不支付固定g精化，不作完成捷径。R1388只排R1236特定远cut+单负带镜双，其他输入继续。
 
-[R1379](results/R1379-the-stored-radial-target-excludes-tenth-reach-at-a-convex-geodesic-waist.md)已严格排除原03eed及84实际新径向g在任意凸平面geodesic腰上的精确十分之一直径reach：129片/44实际控制的完整Fraction核在v=1/40给全圈Codazzi矛盾。它不给C0误差下界；后续必须真正改变近腰二阶轮廓、一般材料g或整肩输入。
+**全频存在与精化。** 可对同一候选建立真实高压缩及伴随逆界、全部有限Schur补与非线性收缩球；也可在固定g下给实际Cartesian序列统一C²,β紧性、全域Gram与整圈2jet余项趋零并保持严格同体几何。单有曲率上界仅够C¹,¹，有限投影零或旋数均不替代。根将测真转型口到镜腰的两族特征脚，作为同一场的诊断；这不自动给完整返回逆。
 
-[84谐波全圆材料图](notes/2026-12-07-r1330-fourier-material-chart.md)公共47762484991已完整冷返同fcd10e4b word，137475 native点峰.00379965445，图/正g全有理通过而无ppm。全packet公共47759903911真实独立峰反升.00382124561，完整源/失败回执仍保留；不盲续失败的固定字。R1304真强腰、近腰曲率修复g及正负曲率分层真帽肩继续，均须实际全世界和固定g精化。
-
-[R1378帽缘补充](notes/2026-12-07-polar-core-jets-and-negative-gauss-mass.md)将局域H=t³(1−t)²延到b≤.50，严格固定正帽核、全单调半径和唯一负环，并精确计负Gauss质量。b≤.30/.50时v≤.9545/.9455仍K>.015；大b的旋转rim曲率也会超厚度，必须用真正非圆闭BVP及全世界检验，不能只用这些度量可行性界代替构造。
-
-[全packet材料电影](notes/2026-12-07-r1330-packet-material-movie.md)现公开完整三源和零控制入口。两真网训练一个一般材料g与全部XYZ，完整时间函数/闭C²延拓已定义；四网49相位仍只是数值审核。公有全规模独立误差从.00378923升至.00382125，完整失败回执见该note；不冒改进或新reach。
-
-[R1378](results/R1378-a-regular-elliptic-polar-core-with-a-sign-changing-outer-ring.md)给新的精确有理极盘输入：0≤b≤.11不动rim半径/斜率，b*约.07844405后外圈负K而固定v≤.917内核K>.013，整盘0<r_s≤1。可把真正Dirichlet帽切在内核并让剩余原λ进入GC；一个电影必须选定一个b并固定整个g。实际高支数值已穿负K口，但J12整世界Gram.00685/CD11.5784、材料仅.1470D，仍须继续改全肩/帽和同g精化，不能当已构造闭等距族。
-
-[R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md) 的同一完整ce3环面对canonical e75已严格全域ppm；[R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md) 进一步付全时嵌入和正像差，[R1376](results/R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md)再付同体全部时间reach≥.275，但全相位材料上界<.01015D，不能达宏幅。完整e75后继cecc52已公共全16384盒Gram<2.75e−10，所有1925频率/复系数逐字不变，仍欠原约1e−11；按实际m2软块谱改善可逆预条件继续。宏幅路线继续从R1365已证闭球改变整个Cartesian物面与完整腰谱，或从S4双spindle解全时共同g；两路各自核全闭体和厚度，不拼证。
-
-单位切向闭镜肩新增完整物理样条冷链：[完整源与真实结果](notes/2026-12-07-physical-spline-gram-correction.md)。五模新g实测材料比.2030522、CD9.95265、Gram.0107756253；单纯允许h(s)也只能降至.0101333，旧帽本身4.735e−5，均非ppm。继续实际改变角向肩及真解析帽，不能靠度量均值、有限collocation或别体证书填补。
-
-完整三变量有限时钟源已公开：真实电影Y_u(s,q)=Z(s,q+u/4,u)，全部物理Gram只留m+4k=0，保完整复交叉行并固定实际第四谐波；其余g仍是设计变量。96×4×1实际导数/伴随通过，初始Gram2.6361e−5，材料比仅.00577，原生10次后exit137，继续公有完整求解。见[全源、真实检查及两时间谐波限制](notes/2026-12-07-complete-three-variable-finite-clock.md)。小幅、有限样本及新g均不替代完成。
-
-[R1369](results/R1369-a-thick-plane-mirrored-double-spindle-recipient.md)给另一条完整几何输入：两只整个R1243指定盘和开放扩大区都保留的真实平面反射闭球，全参数D<2.484、reach≥.28、材料比>.21147、正像差。两轴测地延拓的曲率失配已经明确，必须实际改变连接区来实现同一g；单纯材料重配准不能把该具体静态体变成精确quarter-clock等距体。完整源码与实际全盒本机通过，公有整体验证进行中。
-
-完整接触修正三阶环面公有run47717662010两组末态已实际读取：μ=.01/.04的独立细格Gram为5.649e−6/5.578e−5，材料比仅.00577/.02302，未成功。解析Jv/伴随检查通过，实际线性子步仍未达到优化停点；继续改善求解和新输入，不能据正常程序退出宣称有限等距族。[完整数值及工件身份](notes/2026-12-07-cubic-torus-and-matrix-free-continuation.md)。
-
-[R1368](results/R1368-an-exact-embedded-strong-polar-cap-with-a-certified-material-witness.md)已经证明同一强极帽的精确g、全盘嵌入、全角曲率<2.812814与全E3材料位移>.62031306451990，实际公有run47717286273两个完整有向核通过。它仍是有边帽且相移同像；必须实际构造闭延拓及全闭体D/reach，不得与另一环带直接拼证。
-
-[R1367](results/R1367-a-thick-analytic-torus-with-a-validated-two-sided-infinitesimal-isometry.md)给同一精确参数根上的真实闭解析环面：reach≥.430、D<4.132658、全局非环境m2无穷小等距场；公有run47714103190完整区间检查成功。原旋转g的二阶障碍明确保留，后续自由g高阶设计不是旧g精化，有限宏幅、正像差和全域族仍开放。
-
-**本会话最新：** [R1365](results/R1365-a-larger-material-phase-on-a-certified-closed-resonant-sphere.md) 给新完整厚闭球 `.13209929<δmat/D<.155239`、整域1ppm，仍同像且不达20%；[R1366](results/R1366-an-exact-thick-image-changing-annulus-with-macroscopic-material-displacement.md) 在同一开放环带同时付精确g、全时间强C²、reach、>20%材料商及正像差。现在主攻该真实带两侧共用固定g的有限肩帽延拓，或能增幅的新非线性闭球设计；不得把不同对象的证书相加。具体定量条件及未付责任见本会话 GAPS。
-
-[R1336](results/R1336-antipodal-distance-aperture-and-cap-filling-winding.md)把1ppm和同一候选自身reach转成实际半转纬的全角口径必要条件；同一纬若在嵌入球上，轴绕数必须±1。新GC搜寻须保口径、真单绕与曲率，闭SE(3)周期本身不足。高K的Gauss控制盘依赖精确等距方程，不能借有限Gram误差直接作为K误差界。
-
-[R1335](results/R1335-a-two-boundary-gauss-codazzi-solve-with-certified-physical-annulus.md)已给真正双边61列GC场、一个全SE(3)闭合标量及重建物面267e1fae…：全139片连续Gram≤5.298473e−7，完整单绕/嵌入和曲率核通过。它仍只有v约.240–.274；两个物理边圈与R1330的真位置/六jet差明确保留。全正K带不只要周期，还要本体厚度与一次绕数，再做两侧接合。
-
-[R1332](results/R1332-the-total-area-of-the-0280-core-excludes-one-ppm-for-every-material-map.md)以总面积严格排除0280 core上任意材料重参数的1ppm目标：全闭物理半面积>8.612866353353而固定8bb半面积<8.612284761757，最小误差>67.53ppm。只改圈外帽无效；[R1333](results/R1333-the-da28-core-preserves-a-sixty-five-ppm-whole-area-excess.md)另对da28独立给>65.62ppm，覆盖R1328/R1330和同物面68c材料后继。必须真正改变主肩世界。新空间步将使用面积微分这一全域标量，而非把更多材料自由度当作能绕过面积。
-
-[R1331](results/R1331-an-embedded-full-angle-shoulder-annulus-with-a-continuous-sub-ppm-gram-bound.md)给同8bb主肩材料v∈[.240,.274]的完整整周新物面：连续Gram≤1.136618e−8、连续主曲率/半径及嵌入已付。它的两边圈尚不接R1330，真实两端位置和一/二阶jet差在证明中保留；正K区需双边同时配准并让实际边界/中央圈改变，不能用薄缓冲冒作C²等距拼接。新初圈参数和137节点生成完全可复现，后续真实固定g精化将用分析式Rvv移除原有限差分floor。
-
-[R1328](results/R1328-a-thick-spatial-successor-with-a-wider-one-ppm-material-collar.md)是固定8bb的新已证厚实体：D<2.56925、reach≥.256926、δmat>.20177D、δE>0；v≥.9971闭带全角全相位达8.633e−7，v≥.998与两帽精确。主肩约.00382，完整精化未付。下一联合求解必须重算同一物体和材料图，不能相加不同对象的有限改善。
-
-[R1329](results/R1329-a-compulsory-bend-and-a-constructive-gram-correction-at-the-rolled-axes.md)付真卷轴必要二形尺度和显式三积分；首步在常用宽度实际变坏，四交汇点与全肩仍缺。同号两卷的负K/Gauss绕数约束促使改新增横卷的物理符号；[R1330](results/R1330-an-opposite-transverse-roll-with-a-certified-thick-one-ppm-collar.md)已在同一目标A/R/49b7及原帽上另付反号实体全管，仍保两完整材料领1ppm。主肩尚未精确，改符号并非存在证明。
-
-Fermi真实run47554027824已完成9射线两档，s=.25时j的半宽相对约1.4356%，说明当前物面的测地分离明显依角，不能只改轴对称r就精确；这不是任意图的C⁰误差下界。[R1334](results/R1334-two-coupled-original-returns-on-the-enlarged-bf5e-mother.md)在真实K48 Lobatto将G推到.320334764、原49端峰下降，626帽≤1.75e−7且12帽端差全降；六肩物理端差反而全增。继续18组物理接口联合校正；内r改目标的较大G方向独立冻结，不能混为固定8cbc精化。
+小闭环面ce3/e75已付全时ppm/法管/像差而材料全相位<.01015D。公共47815944627的8物理方向三pass已完成、全16384盒Gram仍<2.75e−10，原约1e−11容差未达；不重复这8方向。宏闭R1377原几何已付而Gram约.003807；R1381、R1366/68/72仍带边。各对象的完整未决与来源沿下列历史条目保留，证书不能互相拼用。
 
 ## 规则与完整历史
 
@@ -107,7 +71,7 @@ R1298两整mixed各由一整函数正端height给全域非线性响应，负端�
 
 ## 失败、未知、原件读取及实际发布责任
 
-Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense帽1.319485、158完整F3 .5617568648、162原3×33+65+17与五整mesh全付而dense约.5617565/floor=false，均是原失败，不复算为准入门。162原科学3330 rc0、raw15472967036/33569442B与158父15465355615/26057739B保护。148/150/151/152/153十五job failed而真实科学exit/信号/异常/末完整态未知；134/136未知、141prepared、154/155未启、36/37/39的真实消费链、46/48/49/旧R48、RET63/75及其他全部活父继续保护。完整身份与逐项责任见本页历史链，不能因导航压缩删除。
+Run156原12stage/256outer完整但末约.08233166；157完整audit终值及dense帽1.319485、158完整F3 .5617568648、162原3×33+65+17与五整mesh全付而dense约.5617565/floor=false，均是原失败，不复算为准入门。162原科学3330 rc0、raw15472967036/33569442B与158父15465355615/26057739B保护。148/150/151/152/153十五job failed而真实科学exit/信号/异常/末完整态未知；Run134 normal-reserve科学已全返且派生件按根15退役，完整源/参数/恢复见[retirement记录](notes/2026-12-07-generated-actions-retirement.md)；其余134分支及136仍未完/未知、141prepared、154/155未启、36/37/39的真实消费链、46/48/49/旧R48、RET63/75及其他全部活父继续保护。完整身份与逐项责任见本页历史链，不能因导航压缩删除。
 
 Run160 unit1原异常已整读；unit2完整25203B reader log实载科学3861 rc0而上传HTTP404，真ledger1232896B、256新增/768累计盒（564负/204未决/1280待）分记，未复算。原[unit1 receipt](notes/run160-original-dispatch-46613975836/original-retrieval-receipt.json)、[unit2 receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)及Run162[原件receipt](notes/run162-original-reports-46620596408/original-retrieval-receipt.json)均保；读取receipt不代替科学完成。
 
