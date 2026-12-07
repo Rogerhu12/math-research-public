@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "measure.py": "4a42da7c326fc9876a5da1bf2289a9f87136f4c0",
+    "competitors.cpp": "bb1bb2b4ff2b457f21f1a0515af9939be51a813e"
+  },
+  "archives": {
+    "centers": {
+      "id": 16040830713,
+      "sha256": "90900343ef76e90d54bca22721fc7dab70d0241c54523f3dabb0eda0c590e351"
+    },
+    "world": {
+      "id": 16040734750,
+      "sha256": "843555b3bd9c890299f3cc52e7a5ebe05c528cad9cc6f7ea01721bad6f6fe0d2"
+    }
+  }
+}
