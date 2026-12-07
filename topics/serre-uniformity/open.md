@@ -4,15 +4,15 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
-改写前全文见[最新开放档](open-archive-2026-12-07-through-R2116-all-parameters.md)及其旧档链；所有未付量词保留。
+改写前全文见[最新开放档](open-archive-2026-12-07-through-R2117-three-forms.md)及其旧档链；全部未付量词保留。
 
 ## 当前必须保留的输入
 
-[R2117半点](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)及[三二次型补充](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)已给主导素幂/正定质量、三种筛后支撑有效界、普通/marked二类及真Selmer接口；两端全23mod24的任多pole已无half。仍留三种支撑都无界、原p处$j=1$简单分支、二进条件不满足、实际类群/Selmer足够大及非匹配大R。端点一有效阈值未枚举，不等于全部首p原点已排。
+[半点/三型](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)及[同一G升阶](results/R2117-one-fixed-generator-and-simultaneous-order-lifting-at-original-poles.md)已付实际支持、有效界及二类/Selmer接口。仍留三种筛后支撑同时无界、$a_p\ge2$及极点高阶提升、原$p$的$j=1$支、所有指定原$F_C$模形式同时增秩、二进不满足、实际Selmer足够大和非匹配任大R。双平方/真Tate/非平端点的适用范围不得放宽；未枚举端点一阈值不等于首p全排。
 
-[R2116全参数补充](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)已把明确范数族扩至任意分母、整J及无界二号域D；两标各为pole/1728均由同一四次角色排除全部r>37。一般J仍可能不满足该范数条件、有限局部条件或双标；列满秩只阻止单消去字符，真实二元/辛型约束仍在。
+[R2116全参数](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)已排明确范数族的任意分母、整J及无界二号域D。一般J可不满足范数、有限局部条件或双标；列满秩不代真实二元/辛型约束。
 
-[R2112同一CM靶的大小与二三下降](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付Weyl、rank0大小、二三下降及解析rank1判定。**rank1大小排除撤回**：[缺口](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX无库内完整证明，须付真Sha上界及分母；原条件和相容输入保留。
+[R2112实际CM靶](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付Weyl、rank0大小、二三下降和解析rank1。WXX无库内完整证明，rank1旧大小排除仍撤回；经典Heegner替代上界正在全文核对，尚不登记为已证。
 
 原$b$的仿射行和二元约束须共同满足；条件性反向排除已付，相容输入和无绝对上界的整GCD仍留。共同marked三次商及首p同槽双取向已付；极点Cheb相容不证明其全部参数缺双素，marked类群仍须真Selmer局部条件。
 

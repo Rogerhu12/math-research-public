@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2117补充：同一生成点的全部极点升阶**（已证明）：[完整证明](results/R2117-one-fixed-generator-and-simultaneous-order-lifting-at-original-poles.md)。固定$E_0:y^2=x^3+3x$的$G=(1,2)$确为自由生成元。双平方端点的$P_-$可二除迫一个奇$N$同时满足$d_q\mid N$、$v_q(N)=v_q(d_q)+v_q(v)/2-a_q$及$N^2<6\log v+27$。真$P$层Tate同余下至少一个$q\mid v$有$a_q\ge P$；首层可只用$p$。原$p$处另有$N\equiv\pm1$或$\pm3\bmod D_{p,k}$；若$a_p=1$且$v>1$，$\log v>\tfrac12p^2\log p$，原负平方比较支的所有偶PS、两parity SC指定系统在同一$F_C$上增秩。阶提升/指定秩缺失可排各half，再接真实二类和Selmer小条件；未证明剩余高升阶或全部秩增长不可能。
+
 - **R2117补充：三个二次型与筛后支撑**（已证明）：[完整证明](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)。原$P_-$可二除必有$\max(u,v)\le9\sqrt3\,V_{-2}(v)^2$，且每$q\mid u$满足$(3/q)=+$；两端全由$23\bmod24$素组成时任多极点、首$p>37$两half均排。三个固定二次式分别以$u$支撑、$v$中$(-2/q)=+$或$(6/q)=+$的子支撑为整性集，已发表BEG Th2.3/2.1给有效$P\ll L_T^C,\log\log(3H)\ll L_T^C$，其余支撑可任变。原Tate同期另锁同一$j=0/1$参数分支；浅p或3价非三倍迫$j=1$。二类/真Selmer接口保留，全部混合大支撑不宣全排。
 
 - **R2116补充：整个范数族与无界二号域**（已证明）：[完整证明](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)。两个固定标记素处任意$t$都给pole或1728接触，同一Gaussian/Eisenstein真实四次角色统一处理；第一标给固定有限候选$r$，第二标的双CM射线同时剔除额外候选，剩余有限指定集由同一全支撑三次范数矛盾排尽。$2$处同一下降作用控制全部奇素，$7$处真迹2排$K=\mathbf Q\sqrt{-3D}$，故$D$沿素数进程无界仍只剩M再被排。允许任意额外分母、整J及任多估值一接触；每个允许的非CM原点全部$r>37$满射。一般J不满足这些范数/局部条件时仍留。

@@ -65,3 +65,9 @@ root全文核ca11fa85/22db37e3与BEG已发表版p730 Th2.1/2.3；实际2/3 conte
 R2116全参数正文747b2cc2/blob11757fc1已推243505bb；23:02:00实际pull读fae6752a，两README无变。job147047832311实际双pull公22:55:49/私23:02:02读ca11fa85/d06bd9e6，root全日志已读；三README未变，QUEUE仍28f4f745进行中。H/open改写前逐字存through-R2116-all-parameters。 native恢复后23:15:34实际pull读9a062c13，原规则无差异；global六次note授权实际推8c267631，非ff即rebase，结论待root审。
 
 2026-12-07 23:17:22 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADd8f526495b7cb0769dc66cfe84ab8fe6d9d5a617；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+## 2026-12-07 UTC — 同一固定生成点的同步原阶
+
+**R2117补充：同一生成点的全部极点升阶**（已证明）：[完整证明](results/R2117-one-fixed-generator-and-simultaneous-order-lifting-at-original-poles.md)。固定$E_0:y^2=x^3+3x$的$G=(1,2)$确为自由生成元。双平方端点的$P_-$可二除迫一个奇$N$同时满足$d_q\mid N$、$v_q(N)=v_q(d_q)+v_q(v)/2-a_q$及$N^2<6\log v+27$。真$P$层Tate同余下至少一个$q\mid v$有$a_q\ge P$；首层可只用$p$。原$p$处另有$N\equiv\pm1$或$\pm3\bmod D_{p,k}$；若$a_p=1$且$v>1$，$\log v>\tfrac12p^2\log p$，原负平方比较支的所有偶PS、两parity SC指定系统在同一$F_C$上增秩。阶提升/指定秩缺失可排各half，再接真实二类和Selmer小条件；未证明剩余高升阶或全部秩增长不可能。
+root全文核f2a72ae1及7e050c6e固定rank段，正式稿自含rank/torsion/生成元/高度/全部q进升阶及原p两支。SC虚二号域与§10饱和分母门已核；不宣负J双中心零，不假定高升阶有绝对界。
+三型已推f55318e3，23:17:22实际pull读d8f52649；23:20:16隔离height实际pull并推32547411，根题README均无变。H/open改写前逐字存through-R2117-three-forms；rank1旧实数窗口继续撤回，经典替代正在全文核。

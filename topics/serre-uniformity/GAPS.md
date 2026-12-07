@@ -4,6 +4,12 @@
 
 本次压缩前逐字全文见[至R2112三挠标记缺口档案](GAPS-archive-2026-12-07-through-R2112-marked.md)；旧§1的全部已登记覆盖、准确量词与撤回说明均保存。以下保留原§§2–6的实际缺口，较新正式结论以本节和results为准。
 
+## 同一原生成点及原异常素数的同步条件
+
+**R2117补充：同一生成点的全部极点升阶**（已证明）：[完整证明](results/R2117-one-fixed-generator-and-simultaneous-order-lifting-at-original-poles.md)。固定$E_0:y^2=x^3+3x$的$G=(1,2)$确为自由生成元。双平方端点的$P_-$可二除迫一个奇$N$同时满足$d_q\mid N$、$v_q(N)=v_q(d_q)+v_q(v)/2-a_q$及$N^2<6\log v+27$。真$P$层Tate同余下至少一个$q\mid v$有$a_q\ge P$；首层可只用$p$。原$p$处另有$N\equiv\pm1$或$\pm3\bmod D_{p,k}$；若$a_p=1$且$v>1$，$\log v>\tfrac12p^2\log p$，原负平方比较支的所有偶PS、两parity SC指定系统在同一$F_C$上增秩。阶提升/指定秩缺失可排各half，再接真实二类和Selmer小条件；未证明剩余高升阶或全部秩增长不可能。
+
+一个奇$N$必须同时满足全部原极点及原$p$的条件，不能逐处另选倍点。$a_q$、$a_p$高升阶不曾有绝对界，所有指定系统增秩也未构成矛盾。只有真实matched二Selmer或普通类群小条件才能消费非half；非匹配任大R、混合支撑和一般原输入仍在原完成量词内。
+
 ## 三个原半点二次型之后
 
 **R2117补充：三个二次型与筛后支撑**（已证明）：[完整证明](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)。原$P_-$可二除必有$\max(u,v)\le9\sqrt3\,V_{-2}(v)^2$，且每$q\mid u$满足$(3/q)=+$；两端全由$23\bmod24$素组成时任多极点、首$p>37$两half均排。三个固定二次式分别以$u$支撑、$v$中$(-2/q)=+$或$(6/q)=+$的子支撑为整性集，已发表BEG Th2.3/2.1给有效$P\ll L_T^C,\log\log(3H)\ll L_T^C$，其余支撑可任变。原Tate同期另锁同一$j=0/1$参数分支；浅p或3价非三倍迫$j=1$。二类/真Selmer接口保留，全部混合大支撑不宣全排。
