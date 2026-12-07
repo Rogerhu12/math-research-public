@@ -17,3 +17,9 @@ root全文核56d95132/8be84c2d及f1dc79cd/446ee951；全部准确阶、3处AS边
 整坐标/同一CM系统已推2bc57c595bcc7de242146e10c608a3632da76ab4（正文0dd8545d，blob595325d6）；21:52:26 actual pull读HEAD0dd8545d3810c48810991c4e9b24812acc45df17，两README原blob。open改写前逐字存through-R2114-affine，仅压缩已证导航，所有相容剩余输入仍留。 22:28:13/22 Actions job147030948305 actual双pull公568d15ee/私6be50e49，三README原blob无变，root全日志已读；22:28:36 native恢复而旧checkout丢失，22:29:55/22:30:06 root原生双库actual pull读568d15ee/0cc50a37，两README及私根未变，QUEUE原blob仍本会话进行中，现补交。
 
 2026-12-07 22:32:02 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD778a85ab4025e282e5ebbf765dfeb9c8993d0fb8；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+## 2026-12-07 UTC — 同一CM靶的大小及二三下降
+
+**R2112应用补充：同一CM靶的大小与二三下降**（已证明）：[完整证明](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)。对原负平方深度$P=p^h$的同一$A_b$，完整固定角六次矩与导数界给$|L(A_b,1)|+|L'(A_b,1)|\ll_\epsilon R^{1/3+\epsilon}$；真rank0 BSD与原两类迫$\max\{p^{2e},cP^2/(1+t)^2\}\ll_\epsilon R^{2/3+\epsilon}R_2^{1/3}$。两惰素和一惰任多split素的明确三次剩余条件使实际$L(A_b,1)\ne0$；真实二分域$F=\mathbf Q(\sqrt[3]b)$在$b\notin\mathbf Q_3^{\times3}$、奇类数时有$\dim\mathrm{Sel}_2\le1$，正根号给rank0，负根号且$v_2b=2$由2处定位给解析rank1。明确使用Wan–Xiang–Xu的rank1全BSD后，$1+t<c_1p^{h/2}$与$R\le p^{2-\epsilon}$合前述二下降排原点。所有大小、剩余、类群条件保留；单活动素旧BVY覆盖不重计。
+root全文核ce930c61/76e46b5a；固定角权重、M格点四次矩、六次矩/Taylor导数、真实多prime三下降及2处非零定位均付；BF/BT/BS/DD/WXX实际条文直接核，WXX只在解析rank1节使用。所有剩余/类群/R/t假设保留，单素旧BVY不重计。
+此前共同marked条已推c2f6d75b（正文778a85ab，blob5912c776）；22:32:02实际pull已读HEAD778a85ab4025e282e5ebbf765dfeb9c8993d0fb8，两README未变。私库22:30:06读0cc50a37，QUEUE原blob进行中。H/open改写前逐字存through-R2114-common-marked两档，全部未排量词保留。
