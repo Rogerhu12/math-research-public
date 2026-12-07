@@ -246,3 +246,5 @@
 - [有限弯曲扇区将整个固定球帽的材料边界转过 .0614304 弧度，保持硬度量与全时厚度](results/R940-a-parabolic-sector-moves-the-receiving-boundary-of-the-whole-spherical-cap-through-a-finite-angle-with-the-hard-metric-fixed.md)。
 
 - [滚动环面三个空间布局的双周期物理配平与剩余密度](./results/R940-three-period-layouts-measure-a-small-physical-modulus-correction-and-a-large-remaining-density-difference-on-the-rolling-torus.md)。末芯径移趋于 .00139029，面积尺度趋于 1.00018776，最细布局的终态面积密度比仍为 .10715 至 9.96295。
+
+- [Two physical hemisphere energies and area moments characterize the whole registered circle action](results/R940-two-harmonic-disks-and-their-area-moments-characterize-a-whole-sphere-with-the-registered-circle-action.md)
