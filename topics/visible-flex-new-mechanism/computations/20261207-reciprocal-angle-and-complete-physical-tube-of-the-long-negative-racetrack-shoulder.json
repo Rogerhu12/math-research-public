@@ -1,0 +1,26 @@
+{
+  "profile_constructor": "topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_thick_static_sphere_with_a_nonconstant_strong_arc_and_the_original_large_circular_clock_seat.py",
+  "seat_source": "topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py",
+  "parallel_source": "topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py",
+  "tangent_angle_amplitude": -0.08,
+  "hard_half_height": 1.08,
+  "negative_width": 0.43,
+  "negative_slope": 0.12,
+  "drop_width": 0.02,
+  "long_shoulder_exits": [
+    1,
+    1.05,
+    1.1
+  ],
+  "independent_material_rays": 2048,
+  "reciprocal_angular_resolutions": [
+    4096,
+    8192,
+    16384,
+    32768
+  ],
+  "max_temporal_step": 0.0006,
+  "source_blob": "81267beabe477a68663ea58147f88415b042ac91",
+  "directed_certificate_blob": "5f566ee8f58db09cd167cf49fdba377e4b3764e5",
+  "prior_world_run": 47834894777
+}
