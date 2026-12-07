@@ -1,0 +1,20 @@
+{
+  "source": "topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py",
+  "source_blob": "322fcef3fd7873198483249baebec4792acfe974",
+  "carrier_source": "topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py",
+  "carrier_config": "topics/visible-flex-new-mechanism/computations/20261207-one-static-wide-circular-seat-carrier-for-a-rotational-metric.json",
+  "carrier_blob": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
+  "original_full_sphere_zip": 16057786721,
+  "original_archive_sha256": "fd4e8d06fec146247dee811c1d4afd2f64bb6f0affee51808115d31e543622b2",
+  "turn_radius": 0.955,
+  "parallel_radius": 0.947,
+  "weak_straight": 0.48,
+  "axial_smoothing": 0.000002,
+  "material_shift": 4,
+  "independent_angles": [
+    1024,
+    3072,
+    6144
+  ],
+  "export_levels": 200
+}
