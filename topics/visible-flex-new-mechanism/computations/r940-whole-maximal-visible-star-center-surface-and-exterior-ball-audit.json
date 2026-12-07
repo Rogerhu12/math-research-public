@@ -6,5 +6,10 @@
     "outer.py": "be59015f3204a9c6098b67472a306a56b6f77f4a",
     "voxel.cpp": "1354fdcaf40671fc912581aa1a6ba8492526aa48",
     "price.py": "182126417a0804dffea900f4073fa9c121557110"
+  },
+  "workflow_recovery": {
+    "initial_zero_job_run": 47939605812,
+    "reason": "Duplicate steps key removed before scientific work.",
+    "host": "264e5f3efcf48d5ab1f48c3c692d77804b88f59e"
   }
 }
