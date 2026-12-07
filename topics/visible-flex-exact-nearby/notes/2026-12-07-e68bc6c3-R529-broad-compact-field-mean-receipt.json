@@ -1,0 +1,11 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "sourceRun": 47726634374,
+  "materialCells": 234,
+  "angleCells": 512,
+  "absScalarShift": 8.9594e-11,
+  "absoluteMeanVariationOfCompactFieldTrial": {
+    "3": 12.453774601712484,
+    "7": 12.464662764289775
+  }
+}
