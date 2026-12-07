@@ -1,5 +1,8 @@
 # A thick rolling torus with one exact marked conformal class and one total area
 
+**Material registration.** The reported two-mark lower bound uses the explicitly chosen material map. The [spatial symmetry and material phase theorem](R940-the-spatial-involutions-of-the-rolling-torus-lock-both-material-phases-in-any-exact-continuous-common-metric.md) shows that the moving meridional phase used for this witness is incompatible with a continuous exact common metric on these symmetric surfaces. The diameter, reach and conformal-class statements retain their original hypotheses. The displacement in the symmetry-compatible registration is a separate physical measurement.
+
+
 **Proved.** There is a continuous family of $C^2$ embeddings of a fixed marked two-torus, with a common rectangular conformal class and one total area, such that
 $$
 D_0<9.94942736,\qquad {\rm reach}(F_t)>.1D_0+.00134555 .
