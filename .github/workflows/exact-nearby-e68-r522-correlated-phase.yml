@@ -33,6 +33,7 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-material-phase-control-selection.py
             /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-selected-quintic-phase-columns.py
             /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-correlated-smooth-phase.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R487-locked-metric-response-validation.py
       - uses: actions/setup-node@v4
         with:
           node-version: '24.22.3'
@@ -71,8 +72,13 @@ jobs:
           calc_directions() {
             node --max-old-space-size=5000 "$notes/2026-12-07-e68bc6c3-R487-material-phase-control-selection.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" "$CACHE_FILE_SHA" "$taskout" || return 1
             python "$notes/2026-12-07-e68bc6c3-R487-material-phase-control-selection.py" "$taskout" || return 1
+            python "$notes/2026-12-07-e68bc6c3-R487-correlated-smooth-phase.py" "$taskout" --select "$notes/2026-12-07-e68bc6c3-R487-material-phase-control-selection.py" || return 1
             python "$notes/2026-12-07-e68bc6c3-R487-selected-quintic-phase-columns.py" "$taskout" || return 1
             node --max-old-space-size=5000 "$notes/2026-12-07-e68bc6c3-R487-correlated-smooth-phase.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" "$CACHE_FILE_SHA" "$taskout" "$notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json" || return 1
+            if test -f "$taskout/new-trial-requires-validation"; then
+              node --max-old-space-size=5300 "$notes/2026-12-07-e68bc6c3-R487-locked-metric-response-stream.mjs" "$RUNNER_TEMP/physical-cache/physical-input.v8" "$CACHE_FILE_SHA" "$taskout" || return 1
+              python "$notes/2026-12-07-e68bc6c3-R487-locked-metric-response-validation.py" "$taskout" | tee "$taskout/revalidated-phase-responses.txt" || return 1
+            fi
             python "$notes/2026-12-07-e68bc6c3-R487-correlated-smooth-phase.py" "$taskout" --angles 2048 --subtime 2
           }
           calc_directions &

@@ -26,7 +26,8 @@ function bmodel(T,q){const m=(q[0]+q[1])>>1n;return T.model([[m]],[[0n]],q[1]-m)
 let basis=null,cells=0;
 const trialIds=[3,7].map(m=>createHash('sha256').update(readFileSync(join(dir,'phase-response-m'+m+'-lambda.bin'))).digest('hex'));
 const expected=['661ac712a9cba9ab20891c7c0bebb89aee345c4946c4aa409ebb93aeb2bf30cc','d6e16470e0ae2458654392ad97acde042a9648d6efb0abc60e5d1b4680fcdddc'];
-if(trialIds.some((v,j)=>v!==expected[j]))throw Error('R522 vector identity mismatch: '+trialIds);
+const originalTrial=trialIds.every((v,j)=>v===expected[j]);
+console.log('R522_TRIAL_IDENTITIES '+JSON.stringify({trialIds,originalTrial}));
 const info=signedPhysicalDensity(runtime,P.metricData,H,join(dir,'correlated-density'),{onCell(o){
  const {T,op,ph,J,q,parent,r,lo,hi}=o;
  if(!basis)basis=materialAngularBasis(T,runtime.state.warp,7);
@@ -40,4 +41,4 @@ const info=signedPhysicalDensity(runtime,P.metricData,H,join(dir,'correlated-den
 },onProgress:q=>{if(q.parents)console.log('PHASE_FIELDS '+q.parents+'/'+q.total);}});
 closeSync(output);
 if(cells!==4704||!info.complete||info.trueDensityError>.005131||info.maxTrialL1>1.226980)throw Error('existing physical cover or density enclosure changed');
-writeFileSync(join(dir,'correlated-phase-index.json'),JSON.stringify({cells,raw:sha,state:P.stateSha256,clock:P.timesSha256,trialIds,coverage:info.gapFee,densityError:info.trueDensityError}));
+writeFileSync(join(dir,'correlated-phase-index.json'),JSON.stringify({cells,raw:sha,state:P.stateSha256,clock:P.timesSha256,trialIds,originalTrial,coverage:info.gapFee,densityError:info.trueDensityError}));

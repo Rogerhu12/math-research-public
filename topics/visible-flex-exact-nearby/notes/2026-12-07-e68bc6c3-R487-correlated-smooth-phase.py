@@ -6,6 +6,10 @@ time and the Moebius angle. Their first moments vanish upon integration.
 import argparse
 import json
 import math
+import hashlib
+import os
+import subprocess
+import sys
 from decimal import Decimal, localcontext
 from pathlib import Path
 
@@ -193,12 +197,47 @@ def evaluate(fields):
     return np.asarray(ans)
 
 
+ORIGINAL_TRIALS=['661ac712a9cba9ab20891c7c0bebb89aee345c4946c4aa409ebb93aeb2bf30cc',
+                 'd6e16470e0ae2458654392ad97acde042a9648d6efb0abc60e5d1b4680fcdddc']
+
+
+def trial_hashes(directory):
+    return [hashlib.sha256((directory/('phase-response-m%d-lambda.bin'%m)).read_bytes()).hexdigest()
+            for m in (3,7)]
+
+
+def select_identical_or_validate(directory,selector):
+    if trial_hashes(directory)==ORIGINAL_TRIALS:
+        print('Matched the original SuperLU vectors on the default target.')
+        return
+    flags=Path('/proc/cpuinfo').read_text()
+    candidates=['Sandybridge','Haswell'] if 'avx2' in flags else ['Sandybridge']
+    if 'avx512f' in flags:
+        candidates+=['SkylakeX']
+    if 'avx512_bf16' in flags:
+        candidates+=['Cooperlake']
+    for target in candidates+['Nehalem']:
+        env={**os.environ,'OPENBLAS_CORETYPE':target}
+        result=subprocess.run([sys.executable,str(selector),str(directory)],env=env,
+                              stdout=subprocess.DEVNULL,check=False)
+        if result.returncode==0 and trial_hashes(directory)==ORIGINAL_TRIALS:
+            print('Matched original vectors using OpenBLAS target '+target)
+            return
+    subprocess.run([sys.executable,str(selector),str(directory)],stdout=subprocess.DEVNULL,check=True)
+    print('Current vectors require their own complete R522 residual validation.')
+    (directory/'new-trial-requires-validation').touch()
+
+
 def main():
     par=argparse.ArgumentParser()
     par.add_argument('directory',type=Path)
+    par.add_argument('--select',type=Path)
     par.add_argument('--angles',type=int,default=2048)
     par.add_argument('--subtime',type=int,default=2)
     args=par.parse_args()
+    if args.select:
+        select_identical_or_validate(args.directory,args.select)
+        return
     if not (256<=args.angles<=16384 and args.subtime in (1,2,4,8)):
         raise ValueError('verified arithmetic range')
     idx=json.loads((args.directory/'correlated-phase-index.json').read_text())
@@ -220,7 +259,17 @@ def main():
     error=1e-10*acum.sum(axis=1)+1e-10
     # R522's uncovered clock gaps cost less than 1e-20 for all five rows.
     # The final column also pays the full H1 trial uncertainty only for m3,m7.
-    costs=np.array([0.,0.,0.,2.943888*2.266145,1.766030*2.266145])
+    if trial_hashes(args.directory)!=idx['trialIds']:
+        raise ValueError('phase field and selected vector identities disagree')
+    if idx['trialIds']==ORIGINAL_TRIALS:
+        h1=[2.943888,1.766030]
+    else:
+        rows=[json.loads(s.partition(' ')[2]) for s in (args.directory/'revalidated-phase-responses.txt').read_text().splitlines()
+              if s.startswith('CERTIFIED_LOCKED_PHYSICAL_RESPONSE ')]
+        if len(rows)!=2 or [r['m'] for r in rows]!=[3,7] or any(r['state']!=idx['state'] for r in rows):
+            raise ValueError('new R522 vectors lack their own true whole-radial validation')
+        h1=[r['fullRadialResponseH1Error'] for r in rows]
+    costs=np.asarray([0.,0.,0.,*h1])*2.266145
     delta=.005131
     out={}
     for i,(name,row) in enumerate(zip(['constant','eta','lambda','lambda3','lambda7'],total)):
