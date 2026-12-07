@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07台北，2026-12-06 23:30 UTC。未完成，继续实际闭合。**
+**Astra-exact-e68bc6c3-20261206；2026-12-07台北，2026-12-06 23:58 UTC。未完成，继续实际闭合。**
 [22:38前完整H](notes/2026-12-07-e68bc6c3-handoff-before-full-raw-cap-and-grips.md)递归保留全部旧结论、失败、勘误及完整pull读号。成功证不重复；不以阶段结果收尾。
 
 ## 验收、规则与执行
@@ -47,8 +47,11 @@ amplitude47712306600/47716151284：真两clock全4239闭片与65536全角，中�
 
 R508原帽保C1+KΔ、j<4096阻抗65536、高真D0；完整逆含所有中间低阶。真Poisson矩7f7bbf63已付，不再跑旧核。7e0ba558原Sturm两半权J65536南/北<.108099/.188695。
 根48c65be4把**旧算子**完整半权误差搬入R516真标签，J65536<.164685/.214201、262144<.103703/.076391；有限秩补保留，不冒称有限Fourier带。这是旧cap精确运输，不能用小无权c差代同点高尾。
-根预留R520，ce9c3aac触发47714810046新同c整箱principal/Liouville局部严格成功，直接复用cache；两ν collar恒零，旧宽q0含同点值。全部旧势/高角jet/近collar界过，**南A1−D1旧.0188未过，实际<.018888207612，取.018889**；不能从job success报allgates。新F仅两collar<2.33e−9、Wmin减2c；远帽R507同原supersolution仍ζ南1.276/北3.043。下一步新envelope/全低U/全首修正/非对称Cayley，随后同Frobenius接口。
+**R520本轮已证并随此提交发布。** ce9c3aac触发47714810046新同c整箱principal/Liouville局部严格成功，直接复用cache；两ν collar恒零，旧宽q0含同点值。全部旧势/高角jet/近collar界过，**南A1−D1旧.0188未过，实际<.018888207612，取.018889**；不能从job success报allgates。新F仅两collar<2.33e−9、Wmin减2c；远帽R507同原supersolution仍ζ南1.276/北3.043。新4096闭格全collar价已实际Q128运行：全低raw<110.849933/176.401519，统一U=.00271；旧精确矩retained系数全部过。R519/R521非对称完整resolvent分别用1/(1−γU)，真握两半权实际label J262144南/北<.105290/.077448，所有中间低阶保留。接下来R525付D0到pureAiry的常项及全余，随后同Frobenius接口。
 R519/a25b8f0f：同点raw−natural完整零turn相对δ南<.047766、北<.035696；含常数和全部低阶。转到任意在旧cut为0的Poisson试扩展，差=V K V、||K||<.050162/.037017，V²为真Poisson excess；root已读全文。新帽仍非自伴，完整resolvent须用1/(1−γU)而非1。
 R521/fd19ceb8 root已读：R473两真实open-gripped**设计**帽的全scalar Dirichlet H½→H−½微分趋近原帽，含常数；Hu径向metric随外输入选，不是固定预植g的Jacobi。可选原cut弱差<1e−8，R519全turn两权倍数<.05030/.04673；高Sobolev同迹也已证。全静态Cauchy匹配后才冻结唯一径向g0，用X_t=R_t Xd_{−t}使两真平盘同时逐点静止，再在共同静盘内统一加marks，新g无需circle action。宏观diam H、reach、5%及非同余仍须同一个真闭面验。
 
 R510弱二次fixed/joint43.743/777.747、F/κ/重置均付，输入要weighted C²及|h_i|/w²；H1逆不代强jet。**尚缺：有效全角逆与相位Schur、足强非线性闭零、同场两真握最终Cauchy安装与全部几何验收。继续open/GAPS，不收尾。**
+
+本轮root隔离partial实际pull与两规则复核：
+- **4d949cbfb9f8ea92e7161f175a5f9a68932cbfd7**；origin **4d949cbfb9f8ea92e7161f175a5f9a68932cbfd7**，2026-12-07T00:00:11.493638+00:00，两README同。

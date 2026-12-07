@@ -360,3 +360,11 @@
 - [R516. 实际物理锁定点的双端解析角与微分](results/R516-two-analytic-angular-labels-and-the-differential-at-the-actual-physical-lock.md)：3673父/4685闭cell真实复脚，|c*|<8.959390e−11；真H_N∘f_±=H_S±πα和共同解析带>.00250257117，实际材料/曲率label及逆前三阶全付。真射击微分有不变测度公式；完整Jacobi边框仍需接入。
 
 - [R517. 同物理锁点的冻结整profile与精确环域算子](results/R517-one-frozen-auxiliary-profile-gives-the-exact-annular-operator-at-the-physical-phase-root.md)：冻结本点整KW profile保基点值/两投影/κ列，使环域全角Jac恰自伴；完整球每个闭零依严格配对>2.11865仍κ=0。窄锁窗m3/m7全径逆<4690.576/3091.614；raw帽和标量边框保其实际约定。尚无完整非线性零。
+
+- [R518. 完整负曲率带在角阶负一的真实回返](results/R518-the-complete-negative-band-return-at-angular-order-minus-one.md)：真实同锁标签/自伴环体、全中间正负零阶，主模型加双半权紧算子；有效截止与有限核仍须处理。
+
+- [R519. 原始极帽接口相对完整自然形式的扰动](results/R519-the-raw-polar-interface-as-a-relative-perturbation-of-the-complete-positive-cap.md)：同锁全频含常数的零turn相对界，Poisson-excess两因子转移保低频回传，不假称raw自伴。
+
+- [R520. 同物理锁点的完整原始与真握端帽反射](results/R520-complete-raw-and-gripped-cap-reflections-at-the-physical-lock.md)：新参数盒全collar/首修正及所有中间低阶已付，真握非对称Cayley在实际label半权J262144南/北<.105290/.077448；仍须将共同径向阻抗统一到Frobenius形式。
+
+- [R521. 两个三重对称真开握极帽的完整弱外响应](results/R521-the-full-weak-outer-response-of-two-threefold-caps-with-genuine-open-grips.md)：全scalar Dirichlet含均值的H½→H−½设计响应趋近原帽；只在全静态Cauchy接合后冻结单个g并同时固定两开盘，不宣称已有完整闭族。
