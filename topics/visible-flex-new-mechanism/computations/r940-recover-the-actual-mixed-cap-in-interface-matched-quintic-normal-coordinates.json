@@ -1,0 +1,8 @@
+{
+  "purpose": "Recover the actual full saved canonical normals of two independent mixed branches, change only the approximation space and keep the entire static metric and both endpoint amplitudes for the first refinement",
+  "input_artifacts": [
+    16070343395,
+    16069834304
+  ],
+  "source": "ff61ee0895967fdf17e558449877ef7a571b989e"
+}
