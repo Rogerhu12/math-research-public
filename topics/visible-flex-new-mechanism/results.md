@@ -319,3 +319,10 @@
 
 - [闭材料测地的有号法曲率反转所需的周长](results/R940-reversing-the-mean-normal-curvature-of-a-closed-material-geodesic-costs-a-definite-length-above-the-reach-systole.md)。任中间物形中反转平均法曲率要求周长超过 $1.14\cdot 2\pi r$。[两条错位负腰的完整五转球面试验](notes/2026-12-07-two-staggered-saddle-waists-on-the-complete-five-turn-sphere.md)实际覆盖 393216 组参数，两端球门均满足的输入为零。
 - [含拐点的闭渐近线和共用五阶度量数据](results/R940-an-explicit-closed-inflected-asymptotic-line-supports-a-continuum-of-periodic-transverse-curvatures-and-one-common-higher-metric-jet.md)。完整周期方程给出连续横曲率参数，原闭脊的空间 reach 至少 1.4。真圆管的子午纤维由同调类最短路等号恢复。
+
+- [两隔板与全鞍片同一星核](results/R940-all-hard-and-interior-separator-capsules-of-the-moving-saddle-share-one-complete-radius-49-star-body.md)。整运动中的真实硬内心、首隔盘与91球心均可直连同一核。初径至多4.82，两标对初路径分别至少4.055和3.666。
+- [最大星体的两份三维包络](notes/2026-12-07-the-complete-initial-maximal-visible-saddle-body-and-its-first-global-exterior-check.md)。细格保留1,297,196个许可中心和1,453,517个可能胞，外球首轮仍有未决区。
+- [按实际线段足点缩放的外滚球](results/R940-a-scaled-shadow-ball-at-every-active-foot-controls-the-global-reach-of-the-entire-maximal-visible-offset.md)。各活动足点的整体外球配合法锥共同方向可控制完整外偏置的双侧法管。
+- [全部自由遮挡来自真实材料边](results/R940-interior-shadow-contacts-of-the-maximal-star-have-their-true-hard-foot-and-all-free-shadow-cones-come-from-material-edges.md)。硬开片内部只在规定硬足接触，静凸交线的全法扇由实体圆角覆盖。
+- [边缘驻点、两张直纹切影与交棱代价](results/R940-stationarity-on-every-real-material-edge-reduces-the-grazing-shadow-to-two-ruled-faces-and-gives-a-directional-ridge-price.md)。完整一维边的驻点和单侧符号给真外心约束，实际相邻外球扣除切向项。
+- [保硬双偏置的全时弱厚度](results/R940-double-offsets-preserve-the-complete-saddle-hard-patches-and-give-an-explicit-positive-reach-through-the-whole-motion.md)。整时新球族法管至少.018；独立初最大星体的双偏置法管至少.0415。两者距离目标厚度仍远。
