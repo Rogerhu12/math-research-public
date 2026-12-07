@@ -57,3 +57,7 @@
 - [严消元速度和加速度后选择完整闭初形的真实结果](notes/2026-12-07-choosing-an-entire-initial-metric-after-eliminating-its-marked-material-velocity.md)。整物物理曲率与直径活动约束推进了两个时阶的实际兼容方程，已算的 P4 物形仍有显著度量残差。
 - [完整连续 Enneper 初球的世界坐标与斜向自由帽内距](results/R940-directed-world-points-and-tangent-potentials-cover-the-entire-broadened-Enneper-cap-and-clear-two-oblique-material-pairs.md)。两组初自由帽内距严格大于 2.81761673 和 2.88187549，均越过 .62 末弦。
 - [宽 Enneper 初形正标量层上的全空间梯度证](results/R940-the-entire-positive-entropy-slab-of-the-broadened-Enneper-reference-has-a-directed-gradient-lower-bound.md)。416,825 个整数空间盒证明原 34,000 球心的梯度至少 .935；宽熵光顺后的整解析球 reach>.435189，直径<4.28717。
+
+- [Every actual nonreal hard-disk pair passes the full initial-sphere chord test throughout the prescribed motion](results/R940-the-entire-smooth-nonreal-initial-sphere-passes-the-necessary-intrinsic-length-test-for-every-hard-disk-material-pair-through-the-whole-motion.md)
+
+- [A whole Cartesian directional extension keeps the protected disk, initial embedding and a uniform intrinsic Lipschitz bound](results/R940-directional-mcshane-envelopes-on-the-fixed-nonreal-sphere-extend-the-entire-moving-hard-disk-and-preserve-the-complete-initial-embedding.md)
