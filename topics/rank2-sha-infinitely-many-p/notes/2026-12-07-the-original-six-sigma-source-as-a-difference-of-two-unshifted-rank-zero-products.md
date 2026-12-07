@@ -35,6 +35,13 @@ $$
  =-48\delta\,\sigma(z)^{26}x(x^3+1)(7x^6-4x^3+16).
 $$
 
+There is also a certificate using only integer polynomial arithmetic, independent of these six series coefficients. In R297 (4) write $Q_{13}=\gamma(A+\delta B)/13$ with $A=13x^6+26x^3+40$ and $B=78x^3+24$. Let $P=(A+\delta B)/13$ and $X=x^3$. R297 (7)–(8) yield
+$
+ H(\gamma z)/\sigma(z)^{26}
+ =13xP^2-4(X+1)(P''P-(P')^2)-6x^2P'P.
+$
+Subtract the conjugate, use $H(2z)/\sigma^8=x(X-8)$, and multiply out. The [standalone CM13 polynomial certificate](../scripts/certify_unshifted_cm13_rank_zero_products.mjs) checks both the difference formula and (1) as polynomial identities over $\mathbf Z$ after clearing $13^2$.
+
 ## A single unit condition in the ordinary transform
 
 Take any good ordinary split prime on which the native six-sigma Amice measure of [R295](../results/R295-jzero-original-ordinary-central-square-and-full-selmer-bridge.md) is defined and the displayed fixed sections are integral after a common scaling. Choose compatible formal generators in the $B=1$ and $B=17$ coordinates, using $S_{17}(z)=S_1(17^{1/6}z)/17$. Write $\nu_H$ for the measure of the normalized $H$ in the common frame and $L_p(S)=\int_{\mathbf Z_p^\times}\log_p x\,d\nu_S(x)$. The ordinary formal group intertwines a scalar $\alpha\in\mathcal O_K$ with multiplication by its chosen $p$-adic embedding in the Amice variable. Multiplication of two transforms is additive convolution. Thus (1) gives the exact single-unit formula, when $p>13$,
