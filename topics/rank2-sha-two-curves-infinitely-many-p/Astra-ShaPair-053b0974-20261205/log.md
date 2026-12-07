@@ -407,3 +407,8 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved m_p=m−α_p mS_p and the complete integral raw joint image using actual k_r and k_pr, including every old sign and the mismatch factor 2.
 - Built one monic characteristic-zero divisor retaining each p^a lifted supersingular jet and all original marked values; proved rational joint surjectivity at cutoff O(aX), without claiming integral saturation there.
 - Continue the separately audited finite-ring cyclic obstruction; both goals remain open.
+
+### 2026-12-07 07:55:14 UTC — The exact cyclic integral obstruction for the original Euler exponents
+- Proved complete finite-ring rigidity using relative Serre duality, the full high-weight good-Hecke algebra, absolutely irreducible trace descent, quadratic self-twist and the Gaussian anti-character line; paid the old ramified coordinate separately on a full tame cover.
+- Computed the sole Smith exponent b(S), its finiteness and the exact original affine denominator formula, retaining every fixed cusp principal part. Cutoff existence is not a uniform bound or a nonvanishing statement.
+- Root read both relevant primary papers and the complete revised manuscript; archived the previous full HANDOFF and continue the common-divisor and two-original-test arguments.

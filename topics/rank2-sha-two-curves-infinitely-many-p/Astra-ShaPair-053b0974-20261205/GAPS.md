@@ -18,6 +18,8 @@ R166 的小 Hecke 星给真实超奇异留数的局部支撑与秩。R169–R171
 
 R173 确立同一整数行列式上的真实 Smith 整除增量。R174、R176–R177 在各自已证的普通分裂与 irregular 前件下，给定有限的测试素数集 $\mathcal P$ 和精度 $a$，构成非零有理整数 $A_d$，对每个所选 $p$ 精确读取原首导模 $p^a$，至规定单位。令 $M=\prod_{p\in\mathcal P}p^a$。R177 的自由坐标允许选择 $0<|A_d|\le C_d M$。若这些 $p$ 全部失败，仍有 $A_d=k_dM$ 的有限个整数候选，且校准余数可以非零。该构造需要额外算术输入才能排除这些候选；改变有限集或精度会改变所构造的整数。[原行列式](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)；[全精度整数](results/R174-supplement-a-single-full-precision-integer-and-its-finite-harmonic-evaluation-lattice.md)；[后续构造](results.md)
 
+R181 对固定研究 $p$ 和实际极除子 $S$ 已求出完整整余核：所有充分大有限截断上只有一个循环因子 $p^{b(S)}$，其仿射坐标正是原 $M'$。精确分母公式不把该坐标变成非零；在 $M'=0$ 时零 Euler 目标确实有 $p$-整校准。这里的截断仅证明存在，未控制为 R178 有理满射的 $O(ap)$，更未给跨 $p$ 的统一高度。[循环障碍](results/R181-the-cyclic-integral-obstruction-for-the-original-marked-euler-exponents.md)
+
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。

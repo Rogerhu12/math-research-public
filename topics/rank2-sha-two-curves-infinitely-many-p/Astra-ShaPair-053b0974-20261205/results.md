@@ -535,3 +535,7 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R178 第二补篇：共同 primitive Euler 图与精确短 ordinary 修正
 
 [完整证明](results/R178-second-supplement-the-common-primitive-euler-map-and-its-short-ordinary-correction.md)。固定同一源的原 ordinary 指数恰是 m_p=m−α_p mS_p，无额外p或1/p；原k_r、k_pr给共同m及每个tail整像的全pivot，保mismatch的2而不反演。L≤CaX时所有研究p的变化只在r≤Ca的小列。共同 monic C(j) 在各p^a保真实SS高阶jet并在旧CM处恰1，degree O(aX)；T₃/valence/Schaeffer给同一divisor下整个joint图的Q满射。整右逆与高度不由这一步取得。
+
+### R181：原 Euler 指数的唯一循环整障碍与精确仿射分母
+
+[完整证明](results/R181-the-cyclic-integral-obstruction-for-the-original-marked-euler-exponents.md)。有限环Serre对偶把完整整余核化为真正全Fourier Euler式；清Hasse后在全M_k构造完整good Hecke作用，以残余绝不可约、trace-algebra、χ−4自扭和Gaussian类域论强制唯一log方向，旧ℓ项另用full-level上下unipotents消去。对固定实际S，所有充分大截断的p余核恰为Z/p^{b(S)}，b(S)≥a且有限，坐标是w·Λ。原完整CM与固定cusp主部的最小分母精确为max(0,b(S)−v_p(M′+i_pd∞w·Λ))。未控制充分大截断，未给原M′非零。
