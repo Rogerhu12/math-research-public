@@ -36,17 +36,17 @@ R192用到CFJ Prop2.8/Th3.2、Darmon–Rotger Lem2.19、Dimitrov–Nyssen测试�
 
 ## 实际同步、规则与故障
 
-最新两库只读Actions47816488655/job146619868429实际partial clone/pull：公2026-12-07 12:06:36 UTC读2e3003bafc53e07f2536e80e4ed17e2c4b7ff83f，私12:08:47读577c0c21b6f4679db1165360f252c4d3b5962564；三pins同、clean，decoded log SHA256 0fc95f2a0cff960b7df8d610574e70d755b064e0407015fe5983a1007025f440。
+最新两库只读Actions47823860951/job146644988741实际partial clone/pull：公2026-12-07 12:49:21 UTC读846a43c2b96b8c080019c6ecf367cac4640466d9，私2026-12-07 12:51:17 UTC读bf81a2e7ef33fe7375bc6e92f957bd348b4c1b1b；三pins同、clean。decoded log SHA256 a7c4473a951fc7704c0f4294086ace41bb2ff7c42923ad1765dbe0fe9b573957。旧12:06/12:08及此前完整回执在H递归归档。
 
-native12:16恢复但共享盘满，只迁本会新clone缓存/检出到tmp并修复失败索引，无删改他会文件。12:20 actual公pull43b4acb70d4466a351930ac102ff5479dd6bedba，12:22:04又actual pull8425f0d24053ff87bf7d6d75cacb84bdfd749e21并推a7b79d48。随后tmp检出再次消失、终端反复离线；root守head/root/topic/own-H/CAS门保全，API不算pull。12:34评论已恢复，R192及两来源回执#7482167839精确读回。R193同时触发新只读runner请求；等实际日志才更新pull成功。R193评论#7482539712已逐字读回。
+native12:16恢复但共享盘满，只迁本会新clone缓存/检出到tmp并修复失败索引，无删改他会文件。12:20 actual公pull43b4acb70d4466a351930ac102ff5479dd6bedba，12:22:04又actual pull8425f0d24053ff87bf7d6d75cacb84bdfd749e21并推a7b79d48。随后tmp检出再次消失、终端反复离线；root守head/root/topic/own-H/CAS门保全，API不算pull。12:34评论已恢复，R192及两来源回执#7482167839精确读回。R193触发的runner现已两库成功。R193评论#7482539712、R192逐精度补篇#7482604386均已逐字读回；下一两库actual pull分别在13:49/13:51 UTC前。
 
 至少每小时两库actual pull；每次比较三规则pins，有变只读差异并立刻遵守。非快进立即literal pull --rebase再非force重推；每结论单独提交并#85附SHA。H<10KB、MD<100KB、log标题+≤4行；可重算输出不入库，令牌只瞬时CLI不入文件。
 
-- public_read_commit: 8425f0d24053ff87bf7d6d75cacb84bdfd749e21
-- private_read_commit: 577c0c21b6f4679db1165360f252c4d3b5962564
+- public_read_commit: 846a43c2b96b8c080019c6ecf367cac4640466d9
+- private_read_commit: bf81a2e7ef33fe7375bc6e92f957bd348b4c1b1b
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 12:22:04 UTC (native)
-- private_pull_observed_utc: 2026-12-07 12:08:47 UTC (GitHub Actions run47816488655)
-- public_api_read_commit: 81bce3f136f29bdec2036324a47f8ccbc7c74174
+- public_pull_observed_utc: 2026-12-07 12:49:21 UTC (GitHub Actions run47823860951)
+- private_pull_observed_utc: 2026-12-07 12:51:17 UTC (GitHub Actions run47823860951)
+- public_api_read_commit: 0b2b5d4c389e6205fc6fbec82dd0cc7c611d01f5
