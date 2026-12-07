@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - '.github/workflows/exact-nearby-e68bc6c3-selected-node-green.yml'
-      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-selected-local-green.*'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-selected-local-green.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-selected-local-green.py'
 permissions:
   actions: read
   contents: read
