@@ -66,3 +66,20 @@ $$
 A second sufficient condition is $|Q-P|-\max_{s+t\le A}(h_{n_P}(s)+h_{n_Q}(t))\ge2r$. The maximum is obtained by equalizing the slopes until one of the available durations has been exhausted. Each pair can have its own supporting direction. These conditions describe a comparison test on two individual arcs.
 
 The searches on the two pairs retained positive sampled margins near $0.008$ against 448 native hard labels at seven times. Each gave a single-pair marked lower bound near $1.324$. The subsequent updates to the estimated material distance lower bounds reached $0.0102$ and $0.0115$, respectively, which calls for an independent check on the final fields. Archives 16064410296 and 16063563424 contain the complete registered trajectories, including every final position and direction. [Released material placements](https://github.com/Rogerhu12/math-research-public/actions/runs/47828818345)
+
+## Independent full-disk checks on the released trajectories
+
+The second released pair, 29,777 and 3,933, passes all six rolling-ball inequalities against the entire native disk and against each other at every $t\in[0,0.30]$ for $r=0.435$. Interval subdivision covers the native radius, the azimuth and each of the six time intervals. The terminal positions give a conditional marked lower bound greater than $1.32178227$, including the uncertainties in the genuine initial zeros and the relative smoothing.
+
+On an independent grid of 14,112 hard labels and 97 time stations, the two-sided tangent pursuit comparison had margin $0.00766$. The interpolated trajectories still violated the numerical cross-time material chord test near $t=0.175$ and native angle $5.93412$, with deficit $0.03327$ against the upper enclosure used for the largest chord. The deficit uses an interpolation and initial-position allowance, so this floating check alone supplies no directed exclusion. The second pair therefore supplies a valid continuous rolling-ball subconfiguration and a starting point for a whole-surface solve in which both positions and both normals remain free.
+
+For the first released pair the final geometric audit found an opposite-center distance $0.00575$ below the required value at a sampled interior hard radius near $0.98542$. Its pursuit test also lost $0.06270$. The conditional marked lower bound $1.32288463$ does not remedy these physical failures.
+
+The same audit gives a directed lower diameter for the initial sphere. Its source representatives 22,273 and 33,697 have squared separation $480514901800229/Q^2$, where $Q=6553600$. Each representative lies within $12/Q$ of a true source, whose closed ball of radius $1/2$ lies in the initial body by the single-site trial. The two balls give
+$$
+ D_0\ge 1+\frac{\lfloor\sqrt{480514901800229}\rfloor-24}{6553600}-2\times10^{-6}
+ =\frac{8898191529}{2048000000}>4.34482008 .
+$$
+The last allowance covers the chosen relative smoothing. In particular the earlier exclusion at $r=0.434$ applies at the original required reach $D_0/10$. The same initial sphere has upper diameter $4.346151$.
+
+The positive rolling margins at the second pair also permit two small open material patches. Choose a continuous rotation carrying the initial outward normal of each patch center to its prescribed current direction. Transport the patch rigidly with this rotation and center translation. Within initial intrinsic radius $\ell$, the position changes by at most $\ell$ relative to the center and the unit normal by at most $\ell/0.4359$. Thus each signed center differs from its central signed center by less than $2\ell$. For the strictly separated compact time and parameter sets above, take $4\ell$ smaller than their least signed gap. This gives the exact initial metric on each of the two moving patches and keeps all cross-piece rolling inequalities. A complete sphere with a common metric would still have to connect the native donor to both moving patches. [Independent continuous audit](https://github.com/Rogerhu12/math-research-public/actions/runs/47829878693)
