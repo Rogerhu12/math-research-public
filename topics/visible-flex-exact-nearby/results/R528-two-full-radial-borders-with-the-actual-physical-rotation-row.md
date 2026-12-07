@@ -133,3 +133,5 @@ respectively. These are uniform over the true negative band and all angles. To e
 [Directed jumped tests and full angular cells](../notes/2026-12-07-e68bc6c3-R487-meridional-jump-dual.py) · [Two meridional receipts](../notes/2026-12-07-e68bc6c3-R487-meridional-jumps-receipt.json)
 
 The pure finite log-metric remainder of these two phase-selected steps, with the scalar and original metric parameter held at the anchor, is below $8.580\,10^{-15}$ and $1.142\,10^{-14}$ in the full material weak norm. [Exact determinant expansion and rational prices](../notes/2026-12-07-e68bc6c3-R487-broad-phase-gauss-remainder.md)
+
+The full phase-bordered corrections now have all three negative-band physical Hessian entries enclosed on every meridian. The combined scalar and metric jet norm is below $7.205\,10^{-6}$ at $m=3$ and $1.451\,10^{-5}$ at $m=7$. The actual localized nonlinear area contribution of the phase shell costs $2.362\,10^{-12}$ and $5.480\,10^{-12}$ respectively. [Continuous physical Hessians and complete weak northern remainder](../notes/2026-12-07-e68bc6c3-R487-negative-strong-phase-step.md)
