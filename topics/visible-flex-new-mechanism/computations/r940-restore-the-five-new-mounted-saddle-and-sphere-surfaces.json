@@ -1,0 +1,17 @@
+{
+  "source": "5f3b2d0ee88acde212c2fcaed90103c4afe19b86",
+  "missing_fields": [
+    "full sphere",
+    "whole lower graph",
+    "entire circular rounding",
+    "both portal ends",
+    "material marks"
+  ],
+  "phases": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ]
+}
