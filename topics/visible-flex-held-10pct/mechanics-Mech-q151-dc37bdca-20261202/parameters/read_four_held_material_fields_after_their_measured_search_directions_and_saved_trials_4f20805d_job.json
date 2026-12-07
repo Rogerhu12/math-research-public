@@ -1,0 +1,14 @@
+{
+  "name": "read-four-held-material-fields-after-measured-material-searches",
+  "script": "read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json",
+    "--plan-sha256",
+    "bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -330,3 +330,16 @@ python scripts/read_H060_fixed_free80_actual_8192_searches_and_material_cursors_
 ## 349：由固定原件生成604控制表
 
 纯接收脚本 `scripts/receive_sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.mjs`（10596字节；SHA-256 `24d889ddf59bab3c7046d244399f70cbd51c89c8e64fac9a7f8147f0352a6c4f`）；参数 `parameters/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json`（2548字节；SHA-256 `681f3d7114efb005221c986688bf5265ddf40a6ba7dca49198ae64b3882a2f2f`）。在本工程目录运行 `node scripts/receive_sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.mjs .`。参数逐件登记599、600、603底表和346原件的提交、字节及SHA；当前路径不存在或正文不同，则从指定提交的 `git show <commit>:./<path>` 恢复，已归档run.json也可复现。输出 `results/source_receipts/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json`（9343字节；SHA-256 `f1344bd5481d78b5f11e750df8db3a9af61ee5d415b1cb9ecfa7520e71da7295`），不作新积分或平衡；逐量重算新增控制、五项载荷并列、源／面差与三个有符号力矩。原件索引与旧失败记录继续保留。
+
+### 350：四个材料校正归档的纯读取
+
+原归档来自 `47761076997`，生产提交 `161821ab016716c0d39bf07c9e90d2866c8c5e53`。参数逐个登记官方 ZIP 的 id、字节数和摘要；完整下载验签后读取已存数值。该入口不建立新平衡点或积分。重现：
+
+```sh
+python scripts/read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py \
+  --plan parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json \
+  --plan-sha256 bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1 \
+  --grid-dir /tmp/q151-350-grid --out /tmp/q151-350-out
+```
+
+输出四个 `actual_*_after_the_measured_searches.json`，按真实受理场、未完源、存储方向及实际势差分列。若某类记录较多，生成有独立语义的类别表并在总表列明摘要；不拆取原大文件来规避读取限制。

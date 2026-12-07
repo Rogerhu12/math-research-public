@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "348: read the actual H040 fixed-synchronous return105 saved direction, field updates and material-source cursors after its measured restart, without new integration or control points.",
+  "purpose": "350: receive four official material-search archives without recomputing the shell fields; preserve actual accepted prefixes, saved directions, trial steps and incomplete source cursors.",
   "jobs": [
     {
-      "name": "read-H040-sync-return105-actual-saved-directions-and-material-progress",
-      "script": "read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+      "name": "read-four-held-material-fields-after-measured-material-searches",
+      "script": "read_five_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.json",
+        "{task}/parameters/read_four_held_material_fields_after_their_measured_search_directions_and_saved_trials_4f20805d.json",
         "--plan-sha256",
-        "63b99fc744932e173145f73d0aeba3672f471baeb04ed0cf85b80ce392e8e712",
+        "bc90387640c42c148017c9654c8483bf588b4a528fa3dae7f1c7492395b797f1",
         "--grid-dir",
         "{grid}",
         "--out",
