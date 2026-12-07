@@ -1,0 +1,33 @@
+{
+  "operators": {
+    "scripts/fold_a30_K81_M15_native_frame_and_embedded_material_border_4f20805d.py": "b8d32063f1f965c6fc65795a2259191cc29f5b294f2c730a4cc372397e36f3c8",
+    "scripts/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.py": "ac7ec1c28249218bf4197965c283ac7de05818141c990a8aa6926e8a59439792",
+    "scripts/fold_a30_K81_M13_actual_roots_from_original_fixed_section_sources_4f20805d.py": "1339f2b4c683411fe178b19c8a4a29db03341482f9f6c809108674e150c9dd05",
+    "scripts/fold_a30_K81_M13_native_frame_and_retained_M11_material_tangents_4f20805d.py": "d0f42171e260f61f5085d518fbd182d82e204e3d4545f6b2bf24e3952ad29ad3",
+    "scripts/fold_a90_M17_connected_roots_at_the_measured_M15_pair_thickness_4f20805d.py": "a7945d5a7d4f670be43a6293f63fb6f35172800ca802e20ac8dd5bd67511edb9",
+    "scripts/fold_90_actual_M9_plus24_to_M11_natural_border_4f20805d.py": "d92c5029599927a6efed99c1628405eb702fc0a85bf9cd063b8b8fbd0ed9bb6e",
+    "scripts/fold_a90_M13_retained_source_at_an_embedded_M11_field_4f20805d.py": "87258af13f23eedcb0c0376c54862cc8e027b4145f8865a849a82a8068e4f2e1",
+    "scripts/fold_a90_M15_actual_connected_pair_from_measured_material_work_4f20805d.py": "9119165ff45a447ce0f581e80c435f31b3ac4c0eb410ee7e5829786755393d86"
+  },
+  "M13_physical_registration": [
+    "parameters/read_a30_K81_M13_actual_connected_sections_at_the_measured_M11_pair_thickness_4f20805d.json",
+    "d5cefbf1001e5205c701eb1a0ed574e8c1af2851c908844d32262f4eadeb7935"
+  ],
+  "M13_negative_receipt": [
+    "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/output/a30_K81_M13_actual_connected_sections_and_signed_barrier_at_00365.json",
+    "d7de69a0d4559523430729a31bcbded038f3dfd5646de7758cdfcd1ad5fb1040"
+  ],
+  "M13_middle_members": [
+    "results/runs/47712100813/extension-1-read-a30-K81-M13-actual-connected-sections-at-the-measured-M11-pair-thickness/output/actual_K81_M13_source_records/same_middle_M13.json",
+    "f196f83b97402e471167cf00e7ee33bf540fa4ad0c0ab01039c56fd285f1085c"
+  ],
+  "M13_well": [
+    "results/runs/47737042654/extension-1-read-measured-a30-M13-well-and-check-completed-publication-references/output/a30_M13_minimum_at_00365.json",
+    "2480c2ca68d183d0a3df10650a2f9b7e6f7bfd3e5db336e3f5f3e2dbcb52cd79"
+  ],
+  "M13_left_measured_section": [
+    "results/runs/47761349616/extension-1-read-a30-M13-saddle-and-same-wall-signed-barrier-against-the-accepted-well/output/a30_K81_M13_same_thickness_saddle_and_signed_pair_at_00365.json",
+    "55cf45443f11d33bf6446e51f9431f21e24188005d436eb0572755745c93af71"
+  ],
+  "M13_negative": "bdc5b88562a40210eb3455b28cbb2704b79544f774f043a2d3eed2c19c7d9652"
+}

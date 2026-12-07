@@ -212,3 +212,10 @@ R102于06:04 UTC请求重跑原已完成规则job，原运行47601112973随后�
 330确认原#305因时间预算停止。已受两个固定截面C=5.64311996805／5.41868441290 mm的力区间负／正；第三点C=5.62948837703 mm的G3仅39/328块。332校验原3.922GB档和六个完整来源，恢复第三点的原状态、原父、39块索引及成员，接剩289块、该点G5及后续必要求根。原6600坐标／6592允许方向、h=.00365 mm和已受井保持原值。[续算作业](parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d_job.json) · [实际进度](results/runs/47761349616/extension-1-read-a30-M13-saddle-and-same-wall-signed-barrier-against-the-accepted-well/output/a30_K81_M13_same_thickness_saddle_and_signed_pair_at_00365.json)。M15的后续必要精度比较依据见[双源条件下界](results/source_receipts/a30_M13_connected_arc_energy_bound_from_the_measured_fixed_sections_4f20805d.json)，未据此填入正式M13净垒。
 
 R102实际公开／私有main拉取于06:15:20.022561／06:15:25.394616 UTC完成，三README对象未变。根已整读[原1548字节记录](results/runs/47761635857/extension-1-rules-refresh/output/rules.json)，SHA `62c8da7739a334352a1c49588f665bb042effbaea041495a4c0e2d8fa8c4939e`；原运行47761635857／1、job146437299920。18份已完成历史复现日志以固定57abb729原文和连续分段SHA保存，主线09605cf8c37a4a66eeae2b3aec0c00b2a994a6c0释放138499字节；全部127标题／1430原行经逐字重构核验。
+
+
+### 第333批：0.6 mm负矩窗口的原数与30°必要的相邻空间
+
+原314的H6固定自由窗口于06:18:37 UTC计算步骤结束、06:18:42完成归档、06:18:51发布失败。纯读官方档16034482238（136468208字节，SHA `f22b2c9186c897de105754e38a3f72040b11ddca06a8cc02c6c13bb748388e4a`），核原105°末场和110°保存候选、全部父链／G5源／驻定及姿态后，分别接实际受理的110／115／120°。只有读回确认后才改600控制表；本批不新增手持求解。[原窗读者](parameters/read_H060_fixed_free_4131_measured_controls_toward_120_after_its_105_degree_field_4f20805d_job.json)。
+
+30°同h=.00365 mm的双源截面差已超M11净垒2%容许上限约3.49472 pJ，见332条件表。333在原K81/M13位移空间上只增加m14、m15的972个笛卡尔分量，6600／6592增至7572／7564。沿30°本身h_ref=.05 mm天然框与39个原端部坐标，保持六刚体+C/S条件；只在旧坐标逐项嵌入且阶次／物理h相同处复用完整原材料块，位移改变后的场计算自身新材料源。此批只求一次新的共同负反力截面，G3/G5受理即保存本场、两源、自然矩阵和已计算幅值导数后返回；后续井、鞍从同一实档分开续，不重复建共母。[共母作业](parameters/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d_job.json)。M13原第三鞍截面仍在332独立接续。

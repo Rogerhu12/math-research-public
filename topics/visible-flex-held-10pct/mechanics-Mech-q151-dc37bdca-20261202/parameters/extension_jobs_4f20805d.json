@@ -1,10 +1,24 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "332: continue the actual third K81/M13 saddle section at 30 degrees and h=0.00365 mm from its 39 completed G3 material blocks.",
+  "purpose": "333: read actual H060 fixed-free controls after 105 degrees, and form one necessary K81/M15 common negative section for the same-wall 30-degree barrier comparison.",
   "jobs": [
     {
-      "name": "a30-K81-M13-saddle-third-section-after-the-original-39-G3-blocks",
-      "script": "fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.py",
+      "name": "read-H060-fixed-free-4131-measured-controls-from-105-toward-120",
+      "script": "read_H060_fixed_free_4131_measured_controls_toward_120_after_its_105_degree_field_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_fixed_free_4131_measured_controls_toward_120_after_its_105_degree_field_4f20805d.json",
+        "--plan-sha256",
+        "3859f54798e5b0e4e2bdb8bf59ffc8c24dd84f198ceb0f3e5c30e3febcb94938",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "a30-K81-M15-common-negative-section-from-the-measured-M13-field",
+      "script": "fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -13,9 +27,9 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_a30_K81_M13_saddle_from_39_G3_blocks_on_the_third_measured_section_4f20805d.json",
+        "parameters/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.json",
         "--request-sha",
-        "81a1bdbea5d5e3c5c39449d0951dc9a5517745ccac398f1309e791f71e2cbdd9",
+        "902037ceb5b91d810f6a1b1437f4b2459ee462861c6a49d0476d45167b6833e7",
         "--minutes",
         "265"
       ]

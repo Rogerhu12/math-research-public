@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-free-4131-measured-controls-from-105-toward-120",
+  "script": "read_H060_fixed_free_4131_measured_controls_toward_120_after_its_105_degree_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free_4131_measured_controls_toward_120_after_its_105_degree_field_4f20805d.json",
+    "--plan-sha256",
+    "3859f54798e5b0e4e2bdb8bf59ffc8c24dd84f198ceb0f3e5c30e3febcb94938",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
