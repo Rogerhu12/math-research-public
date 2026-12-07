@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1287。此前原公式、执行史及完整交接逐字保存在[截至 R1286 的交接](notes/2026-12-07-handoff-through-r1286.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1288。此前原公式、执行史及完整交接逐字保存在[截至 R1287 的交接](notes/2026-12-07-handoff-through-r1287.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -28,18 +28,18 @@ R1280 给 $E_{24}$ 的三同源模型 $E_{-648}$ 与严格解析秩一曲线 $E_
 
 **正在核查。** 两组真实不定 Heegner 点经原立方角色扭到同一秩一 $A$；重点是原全局点格的第一次群环导数与 $r_p$ 的有向范数。BKO 第一层 $v_p(\delta_\chi(v_+))=-1$。
 
-## R1285 的固定域 Heegner 除子与 Siegel 单位
+**R1285–R1287。** 固定域 Heegner 除子的 Siegel 单位配对保留两个运动纤维及固定域余限制。原范数差在每个原始除点的估值与奇 tame 角已付；相对 Jacobi 变形的两处二挠碰撞在同一 Honda 端点给原矩 $8J_{\pm,k}$。固定 $11^C$ 投影后仍须原零阶整轨的低矩非零。全公式与执行记录见本页首段的逐字归档。
 
-[完整证明](results/R1285-one-fixed-field-heegner-divisor-and-the-native-siegel-unit-regulator.md)。在每层的一条模曲线上，原 $C_{34},C_5$ 二阶杯积是固定数域 CM 除子的广义 Jacobian Kummer 类与同一 Siegel 单位的配对。底部旧标记、两独立运动纤维及完整余限制都保留。尖点盖在每个相关尖点的分歧指数都为 $p^m$；由此给 proper Jacobian 上恰为 $p^m$ 阶的尖点类。此为全局精确阶，指定 $p$ 处的原配对深度仍须证明。最后一次迹中的循环同源位于两条实际商曲线上，不能用同一 $[p]$ 范数取代。
+## R1288 的首层固定分母迹
 
-## R1286 的原范数差与真除点
-
-[完整证明](results/R1286-the-complete-norm-tower-at-every-primitive-division-point-and-both-native-angles.md)。给 $H=N\mathcal J/\mathcal J$、$e=\min v_p\log_E T$。其正规化约化为非零奇有理函数，原点消失阶 $k_p$ 为不超过 288076800 的奇数。充分大惰素的每个原始 $p^m$ 除点都满足 $v_p\log H(Y_m)=e+k_p/((p^2-1)p^{2m-2})$。每个奇 tame 角（含 $1,p$）约化非零，且在充分深处逐点非零。范数极限是一项真实 tame 单位，其一阶变分含原椭圆对数。后续固定 $11^C$ 循环投影把所有正位移阶精确消掉；R1277 指定低矩仍需在原零阶整轨均值证明非零。
-
-## R1287 的相对碰撞与原矩
-
-[完整证明](results/R1287-the-two-relative-jacobi-collision-pairs-and-the-actual-honda-moment-identity.md)。相对 Jacobi 商在两处二挠点另生两对零极。其贡献为 $16(G_\Phi(A_0)-G_\Phi(B_0))$，首个法向系数非零，但被原两个 tame 投影删去。全部平展项、运动乘积及碰撞项在同一 Honda 端点给 $8J_{\pm,k}$。范数极限里碰撞相消，须检测一对真实 tame 单位之差的原对数矩。固定 $11^C$ 的旧导子循环投影在另稿中进一步消掉整个平展乘积。
+[完整证明](results/R1288-a-fixed-denominator-positive-integer-trace-of-the-original-first-layer.md)。BKO 的 $c_1^-$ 在整个第一层负号形式点格给出正规基，非平凡 resolvent 估值均为一，$\delta_\chi(v_+)$ 估值为负一。参考 $E_{-8}$ 的两原中心值乘积除以 $p^2$ 后是单位。固定清分母的 Rankin 迹因此成为非负有理整数，模 $p$ 非零等价 $r_p$ 是单位；其无穷非零频率尚开。全精度仍可用 R1284。
 
 **实际同步。** 2026-12-07 21:40:21 UTC 真实 git pull --rebase --autostash 后已读 origin/main **0121b48b742e8cd44382925c2ce1dbf4fe7aa1e3**，两 README 相对已读固定 blob b9484a59/b886e004 差异均空。下一次实际 pull 不迟于 22:40:21 UTC。此前逐次账目及 19:35 私 QUEUE 的进行中状态见逐字归档。
 
 补充实际同步：2026-12-07 21:44:05 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **7712363b5c92df3dc0d3e8a645b40122d20ff030**，相对0121b48b两README diff空。非快进时立即rebase重试。
+
+按最后一次 21:44:05 UTC 实际 pull，下一次实际 pull 不迟于 22:44:05 UTC。
+
+2026-12-07 21:56:38 UTC API 核验 main 655bb392d6d15a3ddb79c7e62476e8b62a9982f5 的根及本题 README，blob 分别为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。最后一次已证实的实际 pull 仍为 21:44:05 UTC。
+
+2026-12-07 22:03:00 UTC 已执行 blob:none 部分克隆及实际 git pull --rebase，读到 origin/main **7eaa34c54644a280bccd4db6eb0f445e2767f86d**。两份 README 与上记已读 blob 相同，差异为空。下一次实际 pull 不迟于 23:03:00 UTC。[同步执行日志](https://github.com/Rogerhu12/math-research-public/actions/runs/47929685833/job/147014460203)。
