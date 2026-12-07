@@ -6,7 +6,7 @@
 
 ## 同步与完整历史
 
-两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。16:25实际read82584220837816a02ab54ee3a03e1eb2d113c0a4后原生又离线；18:17恢复实际read91bf818854ff7d7a144ad6b86a58c23cccd8f6a8；18:28再恢复实际read68cffcf2f7d68fd039f170fb7643419053e97991；18:30旧workspace/shm均被重置，18:34从公开源重建稀疏克隆并实际pull/read9746eac3fd3f3653ab1ea59c5ba461c00f8b416d。四次均即时比较三规、差空。原生失效期间按根8/17小UTF8补交；API新note一次409未成功，不冒push。旧ad655 bundle本地副本这次已失效，原哈希/恢复责任仍见固定H；未取回的L=.015三任务零字节，均不报科学返回。18:55原生再次502/offline，刚发的CLI推送状态不可回收，API确认新note未到main后按根8/17逐件补发11小源及完整note；未冒实际pull，恢复后保留并处理自己的未推commit。继续每小时及每次实际pull后立即读差，NFF直接rebase再推，不强推。
+两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。16:25实际read82584220837816a02ab54ee3a03e1eb2d113c0a4后原生又离线；18:17恢复实际read91bf818854ff7d7a144ad6b86a58c23cccd8f6a8；18:28再恢复实际read68cffcf2f7d68fd039f170fb7643419053e97991；18:30旧workspace/shm均被重置，18:34从公开源重建稀疏克隆并实际pull/read9746eac3fd3f3653ab1ea59c5ba461c00f8b416d。四次均即时比较三规、差空。原生失效期间按根8/17小UTF8补交；API新note一次409未成功，不冒push。旧ad655 bundle本地副本这次已失效，原哈希/恢复责任仍见固定H；未取回的L=.015三任务零字节，均不报科学返回。18:55原生再次502/offline，刚发的CLI推送状态不可回收，API确认新note未到main后按根8/17逐件补发11小源及完整note；恢复后已保留并合并自己的未推commit；18:54未回收CLI实际read ba216ce167e0be6758c1fb2bc30084c8a4491baf已从原生journal取回，三规差空。继续每小时及每次实际pull后立即读差，NFF直接rebase再推，不强推。
 
 [整理前完整H及全部更早读取链](https://github.com/Rogerhu12/math-research-public/blob/902373eb8e6b5404ce3fc2277f1b27e0a2e965fa/topics/visible-flex-larger-amplitude/HANDOFF.md)保留旧结论、实际输入、行政及未知尾责任。本页只作当前导航，完整证明/原源/参数仍在各正文；[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)的未解项继续，不重做已登记结论。
 
@@ -46,4 +46,4 @@ R1377同a072ec已证闭宏幅/像变/全时reach，Gram仍.003807。R1381精确�
 
 此前全部原生/CI实际读取链及逐次三规空差，见[本次恢复前固定H](https://github.com/Rogerhu12/math-research-public/blob/dbeffc89113af82aa29c1f8c4063f072df5627af/topics/visible-flex-larger-amplitude/HANDOFF.md)。API不冒实际pull。
 
-恢复后实际pull/read（每次立即比较三规）：`151b0417299083af21a227dd488d0297cc0ef8b0`、`2198ac8761cc8784de6660a20091a496806652d7`、`82584220837816a02ab54ee3a03e1eb2d113c0a4`。
+恢复后实际pull/read（每次立即比较三规）：`e6f4a3372868368fb084d1bdf6a1338580e06a42`、`0c1885fb5adcc3f28ff38454426f8e4837613d2b`、`151b0417299083af21a227dd488d0297cc0ef8b0`、`2198ac8761cc8784de6660a20091a496806652d7`、`82584220837816a02ab54ee3a03e1eb2d113c0a4`。
