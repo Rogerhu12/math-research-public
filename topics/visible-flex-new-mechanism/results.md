@@ -31,3 +31,5 @@
 - [26,904站不等径熵参考的完整梯度薄层](results/R940-an-integer-spatial-slab-certifies-the-entire-analytic-entropy-reference-of-the-asymmetric-cap.md)。338,305个整数盒全清，解析初参考的reach大于.82725，直径小于8.133352。
 - [连续硬盘闭初帽的完整世界网与长弦实路上界](results/R940-the-complete-smooth-nonreal-initial-cap-has-registered-world-enclosures-and-directed-short-route-prices-for-every-long-material-chord.md)。全31,484点图对184个长弦源新增实路，末弦下5.0441333008的标对有初路上5.0852067566；仍待独立距离下界与共同度量变形。
 - [修复角索引后的全盘双端测地追逐证](results/R940-the-complete-auxiliary-nonreal-immersion-certifies-every-rim-pair-against-two-freely-continued-geodesic-pursuers.md)。对实际复扭盘的全标、全相与r≤.814，指定必要判据不排；整周与整盘余格均归零。
+
+- [整张连续闭初帽上两组材料点的真实内距下界](results/R940-integer-lipschitz-potentials-on-an-enclosing-volume-give-intrinsic-distance-lower-bounds-for-the-complete-smoothed-nonreal-cap.md)。实际狭域的103,836个四面体逐个整数验证，初弦2.23687/2.22729提升为初内距下界4.87995942/4.98093727。与真实末弦比较仍留窗口。
