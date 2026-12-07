@@ -60,8 +60,16 @@ class RingModel:
         self.faces=np.asarray(data["F"],int)
         normals=np.concatenate([np.asarray(data["world_normal"]).reshape(-1,3),[[0.,-1.,0.],[0.,1.,0.]]])
         sm=np.asarray(atlas["soft_mask_six_global_rows"])
-        if sm.ndim==3:sm=sm[...,None]
-        if sm.shape!=(*rows.shape[:3],1):raise ValueError(("The full hard-core mask uses different true charts",sm.shape,rows.shape))
+        if sm.shape==(self.nr,6):
+            # The retained atlas stores its scalar mask in the common v chart:
+            # every full ring has the same mask jet and zero s, ss and sv jets.
+            if np.any(sm[:,[1,3,4]]!=0):
+                raise ValueError("A row-only mask must have zero actual angular derivatives")
+            sm=np.broadcast_to(sm[:,None,:,None],(*rows.shape[:3],1))
+        elif sm.ndim==3:
+            sm=sm[...,None]
+        if sm.shape!=(*rows.shape[:3],1):
+            raise ValueError(("The full hard-core mask uses different true charts",sm.shape,rows.shape))
         self.raw_mask=np.concatenate([sm.reshape(-1,6,1),np.zeros((2,6,1))])
         U,ss,_=np.linalg.svd(self.raw[:,1:3],full_matrices=False)
         if ss.min()<=0:raise ArithmeticError("A true source material chart collapsed")
