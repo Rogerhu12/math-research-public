@@ -40,9 +40,13 @@ class Fields:
         for v in (self.h,self.F):
             if not np.array_equal(v[1:,0],v[:-1,-1]):raise ValueError('discontinuous flux or trial')
             if np.any(v[-1,-1]):raise ValueError('nonzero far trace')
-        h=self.h[0,0];e=np.zeros_like(h)
-        for k,j in enumerate(self.orders):e[j,k]=1
-        if not np.array_equal(h,d['boundary'] if 'boundary' in d else e):raise ValueError('wrong near trace')
+        h=self.h[0,0]
+        if 'boundary' in d:
+            expected=d['boundary']
+        else:
+            expected=np.zeros_like(h)
+            for k,j in enumerate(self.orders):expected[j,k]=1
+        if not np.array_equal(h,expected):raise ValueError('wrong near trace')
         self.pi=-1
     def init(self,i,ids):
         if i==self.pi:return
@@ -79,7 +83,7 @@ def scalar_at(AF,i,l,r,side):
     q=poly([AF.base(i)[0].at(j+2) for j in range(6)],x)
     return v,a,aa,aaa,p,pa,paa,q
 
-def enclose(AF,trial,ids,i,j,row,l,r,side,root,energy):
+def enclose(AF,trial,ids,i,j,row,l,r,side,root,energy,already_priced=()):
     orient=2*side-1;u,k,w=metric(row,l,r);J=w*w
     v,a,aa,aaa,p,pa,paa,q=scalar_at(AF,i,l,r,side)
     C=aa+u*p-J;M=pa-u*a;B=q-u*p-J;Ca=aaa+u*pa;Ma=paa-u*aa
@@ -109,13 +113,17 @@ def enclose(AF,trial,ids,i,j,row,l,r,side,root,energy):
     fmi=Ball((2.490001,4.300001)[side])
     mtrace=safe_sqrt(Ball(51.500001)*Ball((1.000021,6.80001)[side])*ep(x)*
                      Ball(min(float(ep(2*zeta*x).mag()),float((fmi*fmi).mag()))))
-    for h,dh,ha,haa,P,dtP,Pa in fields:
+    for col,(h,dh,ha,haa,P,dtP,Pa) in enumerate(fields):
+        norm=lambda v:safe_sqrt(weight*real_rms(v,N))
+        if col in already_priced:
+            price.append((Ball(0.),Ball(0.),Ball(0.)))
+            h_norm.append(tuple(norm(v) for v in (h,dh,ha)))
+            continue
         E=-C*dh+orient*M*ha-P;G=-orient*M*P-k*T*ha
         Ga=-orient*(Ma*P+M*Pa)-k*(Ta*ha+T*haa)
         R=C*C*((dtP+orient*u*P)*T-1.5*orient*Tt*P)+C*T*Ga-(Ca*T+1.5*C*Ta)*G+J*C*C*(2*k*T+3*f)*h
         s=safe_sqrt(weighted_square(E,sweight,N,aliasS));s0=safe_sqrt(weighted_square(E,sw0,N,aliasS))
         b=safe_sqrt(weighted_square(R,rweight,N,aliasR))
-        norm=lambda v:safe_sqrt(weight*real_rms(v,N))
         nh,nt,na,naa=[norm(v) for v in (h,dh,ha,haa)]
         # P is the stored numerator. The common physical flux is P*sqrt(J)/T^(3/2).
         Wlow=Ball(.63156)
@@ -132,6 +140,9 @@ def enclose(AF,trial,ids,i,j,row,l,r,side,root,energy):
         ww=(J*(T/J)*(T/J).sqrt()*C*T).recip()*AF.weight
         for ia,(h,dh,ha,*_) in enumerate(fields):
             for ib in range(ia,len(fields)):
+                if ia in already_priced and ib in already_priced:
+                    energies.append(Ball(0.))
+                    continue
                 g,dg,ga,*_=fields[ib]
                 n= -C*C*T*dh*dg+orient*M*C*T*(dh*ga+ha*dg)-(M*M+k*T)*T*ha*ga-J*C*(2*k*T+3*f)*h*g
                 value=(n*ww).mean(N).integral(dx);tail=safe_sqrt(real_rms(n,N))*(1e-25 if N==4096 else 1e-17)
@@ -155,6 +166,9 @@ def run(args):
     left=np.array([x['l'] for x in rows]);right=np.array([x['r'] for x in rows])
     points=np.unique(np.r_[knots,Z.times[(Z.times>lo)&(Z.times<hi)],left[(left>lo)&(left<hi)]])
     indices=[T.orders.index(j) for j in args.orders]
+    reuse=getattr(args,'already_priced',[])
+    if any(j not in args.orders for j in reuse):raise ValueError('unrecognized paired column')
+    already_priced={args.orders.index(j) for j in reuse}
     def enc(b):return [float(b.c),float(b.r)]
     done=min(args.stop or len(points)-1,len(points)-1);begin=args.start
     sums=[[Ball(0.),Ball(0.),Ball(0.)] for j in indices]
@@ -169,7 +183,7 @@ def run(args):
         j0=max(0,T.grid.searchsorted(pmin,'left')-1);j1=min(len(T.grid)-2,T.grid.searchsorted(pmax,'right')-1)
         acc=None;eacc=None
         for j in range(j0,j1+1):
-            v,e=enclose(AF,T,indices,i,j,rows[k],a,b,side,root,args.energy)
+            v,e=enclose(AF,T,indices,i,j,rows[k],a,b,side,root,args.energy,already_priced)
             if acc is None:acc=[[z for z in vv] for vv in v];eacc=e
             else:
                 acc=[[Ball(max(float(a0.mag()),float(b0.mag()))) for a0,b0 in zip(aa,bb)] for aa,bb in zip(acc,v)]
@@ -186,6 +200,16 @@ def run(args):
              integrals=[[enc(x) for x in z] for z in sums],bilinear=[enc(x) for x in energies],
              actualState='27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203',
              fileSHA256={k:hashlib.sha256(p.read_bytes()).hexdigest() for k,p in [('trial',args.trial),('metric',args.metric)]})
+    if reuse:
+        out['alreadyPriced']=reuse
+        for ii,j in enumerate(args.orders):
+            if j in reuse:out['integrals'][ii]=None
+        if args.energy:
+            pos=0
+            for ia,a in enumerate(args.orders):
+                for b in args.orders[ia:]:
+                    if a in reuse and b in reuse:out['bilinear'][pos]=None
+                    pos+=1
     args.out.write_text(json.dumps(out,indent=2)+'\n')
     return out
 
@@ -194,4 +218,6 @@ if __name__=='__main__':
     p.add_argument('trial',type=Path);p.add_argument('out',type=Path);p.add_argument('--side',type=int,required=True)
     p.add_argument('--orders',type=int,nargs='+',default=[10,13]);p.add_argument('--nodes',type=int,default=4096)
     p.add_argument('--start',type=int,default=0);p.add_argument('--stop',type=int);p.add_argument('--energy',action='store_true')
+    p.add_argument('--already-priced',type=int,nargs='*',default=[],
+                   help='omit residuals and mutual energies of existing compact columns when pairing new tests')
     print(json.dumps(run(p.parse_args())),flush=True)
