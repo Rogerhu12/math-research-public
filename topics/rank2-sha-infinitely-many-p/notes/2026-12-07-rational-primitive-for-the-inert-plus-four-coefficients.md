@@ -117,3 +117,35 @@ $$
  [a]_* C^2(G\omega R_a^k)=\bar a^{-k} C^2(G\omega R^k).
 $$
 The average of these complete pushforwards is zero for each of the four positive $k<M$. The residue at the single branch $O$ in (9) therefore retains information beyond the complete trace of the polar data to $D$.
+
+## Fixed Cartier transforms of the unaveraged marked differential
+
+Write $\eta=G\omega$, and construct its companion $\eta^*=H\omega$ from the same finite set of conductor points by replacing $w_b=\overline{\epsilon(b)}$ with $\overline{w_b}$ in the finite rational sum
+$$
+ G(P)=\sum_b w_b\frac{y(P)-y(T_b)}{x(P)-x(T_b)} .
+$$
+Both functions are regular and zero at $O$: the coefficients sum to zero and each addition slope has zero constant Laurent coefficient at $O$. The marked poles at $-T_b$ are simple with residues $w_b$ or $\overline{w_b}$ respectively. The two differential characters of $\mu_w$ are $\nu$ and $\nu^{-1}$. At inert primes Cartier conjugates these scalars and residues. Consequently $C\eta-\eta^*$ is holomorphic of character $\nu^{-1}$, different from the character $\nu$ of $\omega$. This proves $C\eta=\eta^*$. In turn $C\eta^*-\eta$ is holomorphic; at $O$ its coefficient is $h_1^{1/q}-G(O)=0$ in the strict coordinate by (3). Hence $C\eta^*=\eta$.
+
+Use $U=R/C_p$ and denote by $A(Q)$ the fixed algebraic number inside the parentheses of (8). For either $\xi\in\{\eta,\eta^*\}$ put $\xi'=C\xi$, so that $\xi'$ is the other fixed differential. The differential $C(U\xi)$ has at an original marked pole $Q$ the simple residue $A(Q)\overline{\operatorname{Res}_Q \xi}$. At $T\in D$ its residue is $|D|^{-1}(\xi'/\omega)(T)$. To see the second assertion, use the translated strict parameter $Y$ with $\omega=dY$ and $U(T+P)=|D|^{-1}Y^{-p}+O(Y)$. The coefficient of $Y^{p-1}$ in $\xi/dY$ is the $p$th power of $(\xi'/\omega)(T)$. All these poles are at most simple. Both resulting residue lists thus come from fixed algebraic data. Their total sum is zero in characteristic zero as it is zero at all sufficiently large inert primes after reduction (outside the finite exclusions for each fixed marking). Fixed-character differentials with these residues exist by Riemann–Roch and projection under $\mu_w$. Equivalently, construct any differential with the indicated residues and apply the projector; the prescribed data transform with the required character by their reductions at infinitely many inert primes. The output differential characters are $\nu^{-2}$ for $\xi=\eta$ and $1$ for $\xi=\eta^*$. Neither equals $\nu$. This proves that $C(U\eta)$ and $C(U\eta^*)$ are themselves reductions of two fixed rational differentials.
+
+For $C(U^2\xi)$ the marked simple residues become $A(Q)^2\overline{\operatorname{Res}_Q\xi}$. At a point $T\in D$ there is a pole of order at most two with double-pole coefficient $|D|^{-2}(\xi'/\omega)(T)$ in the translated parameter. Indeed the coefficient of $Y^{-p-1}dY$ before Cartier is $|D|^{-2}$ times the coefficient of $Y^{p-1}dY$ in $\xi$. There is no residue: $U^2(\xi/\omega)$ is even about a two-torsion point. A double pole without a residue has the same coefficient in every strict parameter there, so these principal parts use fixed algebraic data. The character after Cartier is $\nu^{-3}$ for $\eta$ and $\nu^{-1}$ for $\eta^*$. The same construction yields fixed rational differentials. They account for the full Cartier transforms except that $C(U^2\eta)$ for $w=4$ may additionally contain a multiple of $\omega$; a subsequent Cartier operation kills this multiple.
+
+For each individual lift set $U_a=[a]^*U/\bar a$. Since $dU_a=dU$, one has $U_a=U+V_a^p$ with a rational $V_a$ on the special fiber over a perfect field. Thus, for example,
+$$
+ C(U_a\xi)=C(U\xi)+V_a\,\xi',
+ \qquad C(U_a^2\xi)=C(U^2\xi)+2V_a C(U\xi)+V_a^2\xi'.
+$$
+These are exact fixed contributions to the Cartier expressions in (9), with explicitly identified additional terms for the true lifts.
+
+In fact the tame average in (9) is regular even at $D$. For $T\in D$, all lifts fix $T$. In the translated strict coordinate, averaging $R_a(T+P)^k$ keeps the Laurent exponents congruent to $k$ modulo $M$ in $R(T+P)^k$. Lifts agree with the Teichmüller action on the finite group scheme through order $q^2$, sufficient also for the principal parts since $pk\le2q$. For $k=1,2$ the lowest exponent is $-pk>k-M$. For $k=p+1$ the only potential negative exponent is $k-M\equiv2\bmod p$, while $R(T+P)^{p+1}$ has exponents only $0$ or $1\bmod p$, since $dR=dY$. For $k=2p$ the two potential negative exponents are $k-M$ and $k-2M$, congruent to $1,2\bmod p$, while all exponents in $R(T+P)^{2p}$ are divisible by $p$. The remaining preimages in (9) are genuinely outside the original fixed markings.
+
+The rational $p$th root $V_a$ used here has a direct division-function formula. Write $t$ for the reduction of $a$ in $\mathbf F_q^\times$ and $N(t)=t^{p+1}$. Since $a\equiv1\bmod2$, the odd-order kernel of $[a]$ has sum zero. Hence there is a rational division function $\Psi_a$ up to constant with divisor $[a]^*O-N_{K/\mathbf Q}(a)O$; the logarithmic derivative descends over the field of definition. Set $A_a=(1/t)(d\log\Psi_a)/\omega$ on the special fiber. The same proof as (7) gives
+$$
+ (S_p([a]P)-t S_p(P))/C_p=A_a(P)^p.
+$$
+At each nonidentity kernel point the leading coefficients are $t^{-p}$ on both sides. At $O$ the right coefficient is $(t^{-1}-t^p)^p=t^{-p}-t$, as required; the difference is again odd. Translation in (6), using $[a]T=T$ for $T\in D$, gives exactly
+$$
+ V_a\omega=\frac1{|D|N(t)}\,d\log\!\left(\prod_{T\in D}\Psi_a(P-T)\right),
+ \qquad C(V_a\omega)=V_a\omega.                                  \tag{10}
+$$
+Indeed the scalar in front of the logarithmic derivative is $t^{-1/p}t^{-1}/|D|$, and $t^{1/p}=t^p$ in $\mathbf F_q$. The differential in (10) has simple residue $1/(|D|N(t))$ at each $Q\in[a]^{-1}D\setminus D$ and residue $(N(t)^{-1}-1)/|D|$ at each $T\in D$. At a fixed primitive conductor point, (8) and $[a]Q=Q$ give $V_a(Q)=(t^{-1/p}-1)A(Q)$. This describes the varying divisor in the Cartier expressions by its actual CM division function.
