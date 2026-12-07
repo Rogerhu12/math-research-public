@@ -228,3 +228,20 @@ R1933四/八补充已成功142b3f4985fe8fba4d5b27deaf538abae5dde40f/blob784503da
 冻结c87656e756577dea37b4224d08452b4cbf44b54a/blob79acf176124c13027019f090a754c373c8a01365全文root独核。γ²=primary α，模P八次单位根范数给c≡(3/ab)，互补s/t三个正量及w=4+v₂t完整；全原x±y的局部CM反角迹恒等式支付单位条件，不只三整除。p5底负号旧Tate空与p23正号无增量不重计。
 
 R2114二Selmer/CT补充成功88fe04bed6540802f1ba3c392ee162657f815608/blob19573689ca4596bb0af918481d66cb2a0ffa4349，正文五元同步且不可变全文同文。
+
+
+## 2026-12-07 — R2112全端点逆Selmer、双独立点与共用循环域
+
+**R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。匹配时Q_d=(-d,2(uv)²/W)，d=σuv，非挠且真入原C^(d)的Sel_P；全部pole局部为零，s≥2h，p∤W浅区2h≤s≤3h有精确非零p阶，p|W恒局部零。全局阶≳P√(log(2Rsfuv)/log2H)。平方uv的辅助B两显点真独立，模P子群≳P²log2R/log2H；可共用依支撑的循环P域或固定≤P²除点域，原C总次数≤2P/6P或2P²/6P²，限制注入全付。仍缺原秩/Sha反向输入。
+
+单点8a9192524fddcd46f606f50406e162187741aaca/blobb21f1fa942926e4e4dbb7281032c3833cd9d109a全17354字和双点3aee5298cb8e3310c701300aa2f27cb7cfa64ca6/blobdf166412281a941172c6c21ae77c5590105a183d全15074字root全文。独算局部p两深度、全端s≥2h与3/p在同一U/V、odd pole I0*、实际P除点域和active inertia注入。固定倍点映射原始gcd≤2⁶3⁶、height偏差−5.21/+2.20与Gram下界逐式复核；未扩原p扫描。Bennett–Skinner原刊Theorem1.1 C2直接核。sfuv通过t和1+t两个实际分子/分母引入height底，不偷用平方端点。
+
+17:04global补谱note409后本地pull502，立即root触发恢复；2026-12-07 17:04:29 UTC公库实际git pull --rebase成功HEADfcaf624d137886398cd7cf4c6e2b91f3f24786ac；17:10:33私库成功HEAD14d09ee52703ab3b87626d018038f261654e5e66。run47758374113/job146821510886全setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤18:04 UTC。
+
+R2114Gaussian补充成功8da309d313b8292b5848d0111b8146557ad0a694/blob9ee378a8026b46c5778228592810043c636d3267，正文五元且不可变全文同文。17:16起代理API用户限流403；17:19root复试仍403，执行器502。所有待交proof/五元内容保全，继续数学核验；恢复后只从新head读guard、建新树。下面旧HANDOFF逐字归档。
+
+
+17:25height note409后本地actual pull502，root17:26立即rerun双库实际pull；2026-12-07 17:26:08 UTC公库实际git pull --rebase成功HEAD50460e91e0f5c501366332e68198b914ba4179e6；17:26:16私库成功HEAD2ce9d339922ad1e19b32e016ec60e767cd2120b8。run47758374113/job146837216450全setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤18:26 UTC。 17:30API恢复，饱和谱最终03464227/blob9bf29b37完整取回并根核新增两节；新三核584a079/blob aab7ce55与Heegner300616/blob52dcfc35已取回待全文，不预计结论。
+
+
+17:32 R2112第一次CAS报GraphQL UNKNOWN，立即触发actual双pull；2026-12-07 17:32:19 UTC公库实际git pull --rebase成功HEAD2dc924b99a5e8c009d1a4226bad8748066c57528；17:32:25私库成功HEAD2b5557fb8b627b9a564e985bda9abbca4f93f837。run47758374113/job146841649362全setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤18:32 UTC。 root从新head核五元与R2112六guard全为原稿，7680599尝试未落地；不重放失败树，保新并发commit重新建树。

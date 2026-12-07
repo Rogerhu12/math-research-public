@@ -442,3 +442,190 @@ The previous marked comparison gives a rational \(A:y^2=x^3+b^2\), of varying \(
 Take any ordinary ideal class on which the quadratic character is negative. Minkowski's ideal class bound gives an integral representative of norm \(\le (4/\pi)3!/3^3\sqrt{|\operatorname{disc}F|}\). It has a negative prime factor. Combining this with the preceding bound proves (1). For the stated radical version, write \(F=\mathbf Q(\sqrt[3]{m n^2})\) for coprime positive squarefree \(m,n\), absorbing signs and rational cubes and using all primes, including 2 and 3. The integral lattice with basis \(1,\sqrt[3]{mn^2},(\sqrt[3]{mn^2})^2/n\) has discriminant \(-27(mn)^2\); the field discriminant divides it. This proves the asserted upper bound without a discriminant congruence case distinction.
 
 
+
+
+## 7. 应用补充：原曲线真逆 Selmer 类、全部端点与共用小次域
+
+2026-12-07，Astra-serre-272e3495-20261206。**已证明。** 继续同一原模型、同一最高层 \(P=p^h\) 和同一实际 CM 比较；本节假定两条二分域匹配。写 \(W\in\{U,V\}\)、\(a=S/W^2\)、\(\sigma=-1,+1\) 分别对应 \(W=U,V\)，并置 \(d=\sigma uv\)。任意端点都有
+\[
+ B_d:y^2=x^3+d^3a^2,\qquad
+ Q_d=(-d,2(uv)^2/W),\qquad B_d[P]\simeq C^{(d)}[P].
+\]
+这个非挠有理点的真实 Kummer 类反向进入 \(\operatorname{Sel}_P(C^{(d)}/\mathbf Q)\)。每个极点的局部像均为零：原奇赋值给 \(I_0^*\) 与全部 \(P\) 可除，偶赋值给好约化中的二挠点；其余位的好模型与 \(p\) 处小分歧有限平坦比较完整支付。
+
+设 \(s=v_pS\)、\(D_{\rm odd}=\operatorname{sf}(uv)\)。全部原端点的真实极点同余给 \(s\ge2h\)。当 \(p\nmid W\) 时该类的局部阶精确为 \(p^{\max(0,h-\lfloor(s-1)/3\rfloor)}\)，在 \(2h\le s\le3h\) 恰非零；当 \(p\mid W\) 时其局部像恒零。全局阶仍有
+\[
+ \#\langle[Q_d]\rangle\gg
+ P\sqrt{\log(2R D_{\rm odd})/\log(2H)}.
+\]
+这不把 \(p\) 处局部零误作全局零。平方端点时退成固定正/负号，且总有 \(p\mid V,p\nmid U\)；负号类在原曲线的 \(\mathbf Q(i)\) 上为负本征分量。
+
+平方端点还给同一曲线 \(B:y^2=x^3+8UV^2\) 上两个实际独立点 \(Q_+=(-2V,4V\sqrt v)\)、\(Q_-=(2V,4V\sqrt u)\)。统一固定 Lattès 高度估计直接证明其 Gram 矩阵正定；它们生成的模 \(P\) 子群大小 \(\gg P^2\log(2R)/\log(2H)\)。在明确的全部极点非裂条件下反向进入 \(C^{(2U)}(\mathbf Q)\) 的 Selmer；一般情况则在一个依极点集合而变的循环 \(P\) 次域上消去所有极点局部类。另一选择是仅依 \(P\) 的固定除点域，次数至多 \(P^2\)。去掉二次/六次扭后，原 \(C\) 的总域次数分别至多 \(2P,6P\)，或 \(2P^2,6P^2\)。两种域的量词不同，均证明全局限制注入。每侧极点上固定点 \((2,4)\in(y^2=x^3+8)\) 的实际模 \(P\) 阶还给两个阶数之积的无高度下界。
+
+这里是在同一原曲线的明确扭和扩域上的真 Selmer 类，不以非零 Selmer 直接推 Mordell–Weil 秩；仅辅助 \(B\) 的两个显点给其自身秩至少二和解析阶至少二。若要排原异常，仍须一个实际秩、\(\Sha\) 或局部值的反向限制。
+
+两份完整冻结源：
+[全端点单点逆向](../notes/2026-12-07-a-rational-point-and-the-inverse-selmer-map-on-the-matched-negative-square-line.md)，commit `8a9192524fddcd46f606f50406e162187741aaca`，blob `b21f1fa942926e4e4dbb7281032c3833cd9d109a`；
+[两个 Mordell 点与共用除点域](../notes/2026-12-07-two-independent-mordell-sections-and-the-fixed-pole-division-point.md)，commit `3aee5298cb8e3310c701300aa2f27cb7cfa64ca6`，blob `df166412281a941172c6c21ae77c5590105a183d`。root 全文核两源，分别复核 \(I_0^*\)、小分歧有限平坦下降、形式对数实际深度、固定倍点映射的 gcd 和 Gram 常数、循环 \(P\) 次域的同一剩余次数、全局惯性无不变量与额外六次域的正确先后顺序。Bennett–Skinner Theorem 1.1 的 \(C=2\) 原刊用于 \(2U\) 非平方，见[原刊第 24 页](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EE8F7CB50159F52DE5CCA7350CD8936C/S0008414X0003162Xa.pdf/ternary-diophantine-equations-via-galois-representations-and-modular-forms.pdf#page=2)。没有重新扩扫原 \(p\)。
+
+### 完整证明
+
+Take the original non-CM negative-square family with coprime distinct positive \(u,v\) prime to \(6\), \(U=u+v,\ V=u-v,\ S=UV,\ D=u^2+v^2\), and \(J=-432S^2/(uv)^2\). Use the representative \(C:y^2=x^3-3S^2x+2DS^2\). Suppose \(P=p^h,\ p>37\), is a genuine original exceptional level in the nonsplit normalizer. Thus \(p\equiv2\bmod3,\ p\nmid uv,\ s=v_p S\ge2h\); \(u\) and \(v\) are \(P\)th powers. Write \(A_b:y^2=x^3+b^2\) for the rational cubic twist with the actual \(\mathbf Q\)-isomorphism \(C[P]\simeq A_b[P]\), choosing \(b>0\) cube-free. We use that very isomorphism and its quadratic twists. For a different initial quadratic form of \(C\), transport the final Selmer assertions by the corresponding quadratic twist.
+
+We first give the fixed-sign form when \(uv\) is a square, so both \(u,v\) are squares. The last section gives the rational point and its exact local order for arbitrary endpoints, together with the additional square-free contribution to the height bound. Assume also that the two actual two-division splitting fields of \(C\) and \(A_b\) coincide. Let \(t=U/V,\ z^3=t,\ F=\mathbf Q(z)\). The two matched alternatives give a single \(W\in\{U,V\}\) with
+\[
+ [b]=[a],\qquad a=S/W^2,\qquad d^3=b/a\quad(d\in\mathbf Q^\times).
+\]
+Here and below brackets in this displayed formula mean modulo rational cubes. The [matched-line analysis](../notes/2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md) gives \(3\mid v_p W,\ v_2W\equiv1\bmod3\). In particular \(W=U\) if \(w=v_2S\not\equiv2\bmod3\), since \(v_2U=1,\ v_2V=w-1\). The [two linear contacts](../notes/2026-12-07-a-separate-active-prime-in-each-linear-factor-at-negative-square-poles.md) each have a prime \(q\ge5\) with \(3\nmid v_q S\); equivalently one may use the two-factor result at commit 02cbe19ac158d1162899297a3d8303fe39972c8a. In particular \(a\) is not a rational cube. Put
+\[
+ R=\prod_{q\ge5,\ 3\nmid v_qS}q,\qquad H=\max(u,v),\qquad
+ \sigma=\begin{cases}+1&W=V,\\-1&W=U.\end{cases}
+\]
+
+### The original two-descent class is a Mordell–Weil class on a specified sign
+
+On \(E_{\sigma,a}:y^2=x^3+\sigma a^2\) take the **rational** point
+\[
+  Q=(-\sigma,\;2\sqrt{uv}/W).
+\]
+Indeed \(\sigma(a^2-1)=4uv/W^2\). Multiplication of coordinates by \(d^2,d^3\) identifies this curve with \(A_b^{(\sigma)}\). Thus the point for \(W=U\) lives on the negative quadratic twist. In the same cubic field \(F\) the real two-root of \(E_{\sigma,a}\) is \(-z^2\) for \(W=V\) and \(z^{-2}\) for \(W=U\). Under the usual two-descent the true class of \(Q\), in both cases, is
+\[
+ [z^2-1]=[\xi_+\xi_-]\quad\hbox{in }F^\times/F^{\times2},
+ \qquad \xi_\pm=z^2\pm z+1.
+\]
+The identity follows from \((z^2-1)\xi_+\xi_-=t^2-1=4uv/V^2\), a rational square. The rational change of coordinates multiplies the descent value by a square. The [first escaping two-adic quotient, §§5–7](../notes/2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md) proves that \(\xi_+\xi_-\) is nontrivial and is the class of \(P_++P_-\) for \(P_+=(S,2vS),P_-=(-S,2uS)\) on \(C\). This also proves \(Q\) is nontorsion: \(E_{\sigma,a}\) has no rational two-torsion because \(a\) is not a cube, so all rational torsion is divisible by two. In the negative sign case the class previously put in \(\mathrm{Sel}_2(A_b)\) is consequently realized by a rational point on the negative twist, and by a point of \(A_b(\mathbf Q(i))\). If its image in \(\Sha(A_b)[2]\) is nonzero, restriction to \(\mathbf Q(i)\) kills it. This uses the natural two-torsion identification of the two quadratic twists (over \(\mathbf Q(i)\) the descent coordinates differ by squares).
+
+### Inverse transport on the original rational curve
+
+The global Kummer image of \(d^2,d^3\) times \(Q\) under the comparison
+\[
+ A_b^{(\sigma)}[P]\ \simeq\ C^{(\sigma)}[P]
+\]
+belongs to the actual group \(\mathrm{Sel}_P(C^{(\sigma)}/\mathbf Q)\). The order of the resulting class is exactly the order of the residue of \(Q\) in \(E_{\sigma,a}(\mathbf Q)/P\). The global cohomology isomorphism is invertible. Its preservation of this point's local conditions needs the following checks.
+
+* At every pole \(q\mid uv\) we have \(q\ge5,\ q\ne p\), and \(W,a\) are \(q\)-units. In the good model \(E_{\sigma,a}\) the displayed point has reduction \((-\sigma,0)\), a two-torsion point. Since \(P\) is odd, that reduction is \(P\)-divisible; the smooth formal kernel is \(P\)-divisible as well. The entire Kummer class is therefore zero at \(q\), independent of the split sign of the original multiplicative curve.
+* At all other finite \(q\ne p\), the two curves are potentially good. After a common extension of degree prime to \(p\) giving good reduction, both Kummer conditions are the unramified condition. Restriction and corestriction descend the assertion, since the Kummer subgroup is stable under corestriction. One may use the finite inertia extensions in the original two-point proof; equivalently the full three-torsion fields give good reduction at \(q\ne3,p\), and the four-torsion fields at \(3\), all of degrees prime to \(p>37\). The quadratic sign changes no such comparison.
+* At \(p\) use the original small-ramification good models and the given \(P\)-torsion isomorphism. Over the common good field of ramification index \(e\le12<p-1\), full faithfulness of the finite-flat generic fiber gives the isomorphism of the finite-flat kernels. The local finite-flat Kummer conditions coincide, and descend through an extension of degree prime to \(p\). The sign quadratic character is unramified at the odd prime \(p\). These are the local conditions of [R2112's two-point comparison](R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md), including the finite-flat argument. At the real place odd-order cohomology is zero.
+
+When \(\sigma=-1\), restriction to \(\mathbf Q(i)\) identifies this class with a class in the **minus** eigenspace of \(\mathrm{Sel}_P(C/\mathbf Q(i))\). Restriction, corestriction and the idempotents \((1\pm\tau)/2\) give the usual eigenspace identifications since \(p\) is odd, including at the local Kummer images. Every class obtained by restricting the original rational classes of \(C\) is in the plus eigenspace.
+
+### Its exact local order and a global lower bound with no bound on the pole set
+
+If \(p\nmid W\), the order of the **local** Kummer class at \(p\) is
+\[
+                 p^{\max(0,h-\lfloor(s-1)/3\rfloor)}.
+\]
+If \(p\mid W\), it is \(p^{\max(0,h-(2s/3-1))}\), with \(3\mid s\). To see both statements, choose \(c^3=a\) and use \(X=x/c^2,\ Y=y/a\) on \(Y^2=X^3+\sigma\). Over \(\mathbf Q_p(c,\mu_3)\) the residual degree is at most two and \(e\le3\). The fixed \(j=0\) model has supersingular reduction, with numbers of points over \(\mathbf F_p,\mathbf F_{p^2}\) prime to \(p\). Every division of a formal point by \(p^k\) is therefore formal. Its formal logarithm and exponential are inverse isometries on the maximal ideal since \(e<p-1\). For a descended rational point the logarithm divided by \(c\) is rational; this follows from the differential under \((c^2X,c^3Y)\) and the identical formal descent action. Division of this logarithm by \(p^k\) therefore descends exactly when its valuation after division is positive.
+
+If \(p\nmid W\) then \(v_p(a)=s,\ v_p(y(Q))=0\), and the good formal parameter \(-X/Y=-cx/y\) has depth \(s/3\). If \(p\mid W\), rescale already over \(\mathbf Q_p\), since \(3\mid s\) and its units are cubes. The reduced point is \((0,\pm\sqrt{\sigma})\); in the negative case \(p\mid u+v\) with \(u,v\) squares forces \(-1\) a local square. Lift this point by its exact rational three-torsion representative. At that section \(X\) is a uniformizer since \(2Y\) is a unit, so translation by the section gives exact depth \(v_p(X)=2s/3\). The torsion part is \(p^k\)-divisible for all \(k\). This proves the local formulas. In particular \(s\le3h,\ p\nmid W\) gives a nonzero original Selmer class, irrespective of the number of split multiplicative primes. In fact \(p\mid V\) and \(p\nmid U\) for **every** original \(p\) here. Write \(u=x^{2P}, v=y^{2P}\) with positive coprime integers \(x,y\). Each \(q\mid xy\) satisfies the original pole congruence \(q\equiv\chi_M(q)\bmod P\); multiplication gives \(x\equiv\pm1,\ y\equiv\pm1\bmod P\), and so \(u\equiv v\equiv1\bmod P\). Since \(p\mid x^2-y^2\), lifting the exponent gives \(s=v_p(V)=h+v_p(x^2-y^2)\ge2h\). For \(W=U\) the local class is therefore nonzero throughout \(2h\le s\le3h\), in all residue classes of \(p\); this is the only matched direction if \(w\not\equiv2\bmod3\). For \(W=V\) one has \(3\mid s\) as well. If \(h=1,2\), then \(s\ge3,6\) respectively; if \(h\ge3\), then \(2s/3-1\ge4h/3-1\ge h\). The local image in this second direction is always zero. Independently, \(3\mid V,\ 3\nmid U\) since the parameters are squares prime to three. The identity \(2D=U^2+V^2\) gives \([\sqrt{2D}]_3=[U]_3\) by \(1+(V/U)^2\in1+9\mathbf Z_3\); the matched choice \(W=V\) requires \([U/V]_3=1\) by the original three-adic comparison.
+
+There are absolute effective constants in the global bound
+\[
+ \#\langle[Q]\rangle_{\mathrm{Sel}_P(C^{(\sigma)}/\mathbf Q)}
+   \ \gg\ P\sqrt{\frac{\log(2R)}{\log(2H)}} .
+\]
+After the cubic scaling, any rational point of \(A_b^{(\sigma)}\) becomes a point on the fixed curve \(Y^2=X^3+\sigma\) with \(X^3=x^3/b^2\) rational. For each \(q\mid R\) its valuation is nonzero, since \(v_q b\not\equiv0\bmod3\). A nontorsion point has \(x\ne0\), and the height of this rational number is at least \(\tfrac12\log R\), by multiplying numerator and denominator in lowest terms. The canonical-height comparison on the two fixed curves gives \(\hat h\ge\tfrac1{12}\log R-O(1)\). There is an absolute effective positive gap for the remaining nontorsion points: the good-model coordinates have degree at most three; in bounded height enumerate the finitely many rational \(X^3\), and use duplication on the fixed curves. Thus every nontorsion rational preimage of \(Q\) has height \(\gg\log(2R)\). For \(Q\) itself, \(X^3=(-\sigma)^3/a^2\), so \(6\hat h(Q)=2h(a)+O(1)\ll\log(2H)\). Rational \(p\)-torsion is absent, for example by good inert reduction at a prime \(q\equiv2\bmod3\) with \(q+1\) prime to \(p\). If \(p^j\) divides \(Q\) in the rational Mordell–Weil lattice, comparison with the height of its preimage gives \(p^{2j}\ll\log(2H)/\log(2R)\). This proves the bound.
+
+The new classes are on the stated sign of the actual comparison. Algebraic rank and the \(p\)-primary part of \(\Sha\) are alternative sources of a nonzero Selmer class. The support bound here concerns its order and imposes no finiteness assumption on \(\Sha\).
+
+### A rational inverse class for arbitrary endpoints, with the odd pole valuations included
+
+Return to arbitrary coprime positive \(u,v\) prime to six under the same attained level and matched-field hypotheses. Retain \(W,W',a,\sigma\), where \(W'\) denotes the other of \(U,V\); thus \(a=W'/W\), and set \(d=\sigma uv\). The actual quadratic twist to use is
+\[
+ B_d:\ y^2=x^3+d^3 a^2,\qquad
+       Q_d=(-d,\,2(uv)^2/W),\qquad B_d[P]\simeq C^{(d)}[P].                  \tag{8}
+\]
+The last arrow uses \([a]=[b]\) and the original global isomorphism, twisted by the same rational quadratic character. Indeed \(d^3(a^2-1)=4(uv)^4/W^2\) in both choices of \(W\). When \(u,v\) are squares, dividing the two coordinates by \(uv\) and \((uv)^{3/2}\), respectively, recovers the previous fixed-sign point.
+
+The two-descent value of \(Q_d\) in the matched field \(F=\mathbf Q(z),z^3=U/V\) is exactly \([\xi_+\xi_-]\). For \(W=V\), the real two-root of \(B_d\) is \(-d z^2\), giving \([uv(z^2-1)]\). For \(W=U\) the root is \(uv z^{-2}\), giving the same class after multiplication by \(z^2\). In both cases \((z^2-1)\xi_+\xi_-=4uv/V^2\). The [tangent proof for the original sum, §§5–7](../notes/2026-12-07-the-symplectic-type-and-the-matched-two-division-field-at-negative-square-poles.md) applies to arbitrary endpoints prime to six and makes this class nontrivial. The curve has no rational point of order two, since \([a]\ne1\); hence its rational torsion is of odd order and divisible by two. This proves that \(Q_d\) is nontorsion.
+
+The entire rational Kummer class of \(Q_d\) modulo \(P\) belongs under (8) to \(\mathrm{Sel}_P(C^{(d)}/\mathbf Q)\). At a pole \(q\mid uv\) put \(v_q(uv)=k\); then \(q\ge5,\ q\ne p\) and \(v_q(a)=v_q(W)=0\). If \(k=2m+1\), divide the coordinates by \(q^{2m},q^{3m}\) on \(B_d\). The resulting equation has constant term of valuation three, and is a ramified quadratic twist of a \(q\)-adically good curve of \(j=0\). It has type \(I_0^*\) in residue characteristic at least five. The rational component group has order at most four, the smooth connected special group is additive, and the formal kernel is pro-\(q\). Thus all of \(B_d(\mathbf Q_q)\) is \(P\)-divisible. If \(k=2m>0\), the same scaling yields good reduction. The two coordinates of \(Q_d\) then have valuations \(0,m>0\). Its reduction is a nonzero two-torsion point, which is \(P\)-divisible; the formal kernel is also \(P\)-divisible. This proves zero on the original side at every pole. Elsewhere away from \(p\) the common potentially good comparison and prime-to-\(p\) descent of the earlier proof apply, including \(2,3\). At \(p\), \(d\) is a unit, so its quadratic character is unramified. The same common good field of absolute ramification index at most \(12<p-1\) and degree prime to \(p\) gives the finite-flat comparison over \(\mathbf Q_p\). At the real place the local cohomology vanishes. If \(d\) is nonsquare, restriction further identifies the resulting class with a class in the minus part over the actual \(\mathbf Q(\sqrt d)\); it is independent of every plus class coming from \(\mathbf Q\) whenever it is nonzero.
+
+The local order at \(p\) is
+\[
+ \begin{cases}
+ p^{\max(0,h-\lfloor(s-1)/3\rfloor)}, &p\nmid W,\\
+ 1, &p\mid W .
+ \end{cases}                                                               \tag{9}
+\]
+To verify the exact division indices, choose \(c^3=a\) and use \(X=x/c^2,Y=y/a\) on the good curve \(Y^2=X^3+d^3\). The previous formal logarithm argument holds since \(d\) is a unit, the good model is a unit twist with trace zero over \(\mathbf F_p\), and the common residue degree is at most two. When \(p\nmid W\), the formal parameter \(-X/Y=-cx/y\) of \(Q_d\) has depth \(s/3\), giving exactly \(\lfloor(s-1)/3\rfloor\) possible rational \(p\)-divisions. When \(p\mid W\), \(v_p(a)=-s\) and \(3\mid s\); the cube-root scaling is rational. Moreover \(d\) is a square in \(\mathbf Q_p\): for \(W=V\) we have \(u\equiv v\), and for \(W=U\) we have \(u\equiv-v\). The image of \(Q_d\) reduces to a nonzero rational three-point with \(X=0\). Its difference from the lift \((0,\pm\sqrt{d^3})\) has exact depth \(2s/3\) since \(X\) is a local parameter with unit derivative there. Hence the maximal rational \(p\)-division exponent is \(2s/3-1\).
+
+For the last step in (9), write \(u=x^P,v=y^P\). The Tate congruences of the individual pole primes give \(x\equiv\chi_M(x)\), \(y\equiv\chi_M(y)\pmod P\). Thus \(p\mid x^2-y^2\) and \(s=h+v_p(x^2-y^2)\ge2h\) by lifting the exponent. If \(p\mid W\), for \(h=1,2\) we have \(s\ge3,6\); for \(h\ge3\), \(2s/3-1\ge4h/3-1\ge h\). In fact the same signs are \(x,y\bmod3\), so \(3\) and \(p\) divide the same one of \(U,V\) at all endpoints. At \(p\nmid W\) the rational inverse class is detected locally precisely in the range \(2h\le s\le3h\). Formula (9) describes the local image and makes no assertion that a globally nontrivial class stays nontrivial at \(p\).
+
+Finally let \(D_{\mathrm{odd}}=\prod_{q\mid uv,\ v_q(uv)\ {\rm odd}}q\), the positive square-free kernel of \(uv\). At all endpoints there is an absolute effective lower bound
+\[
+ \#\langle[Q_d]\rangle_{\mathrm{Sel}_P(C^{(d)}/\mathbf Q)}
+       \gg P\sqrt{\frac{\log(2R D_{\mathrm{odd}})}{\log(2H)}} .              \tag{10}
+\]
+For any rational nontorsion point \((x_0,y_0)\in B_d(\mathbf Q)\), put \(t_0=x_0^3/(d^3a^2)=m/n\) in lowest terms. Each \(q\mid R\) gives \(v_q(t_0)\ne0\) by the noncube valuation of \(a\). Each \(q\mid D_{\mathrm{odd}}\) gives \(v_q(1+t_0)\) odd since \(y_0^2=d^3a^2(1+t_0)\). These two lists are disjoint. Thus \(R D_{\mathrm{odd}}\mid\operatorname{rad}(|mn(m+n)|)\le2e^{3h(t_0)}\). The three integers in that product are nonzero for a nontorsion point: \(x_0=0\) gives a three-point and \(y_0=0\) a two-point. Pass to \(Y^2=X^3+1\) by a rational quadratic and a cubic scaling over a field of degree at most six, with \(X^3=t_0\). The fixed height comparison gives \(6\hat h=h(t_0)+O(1)\); the bounded-degree effective height gap supplies \(\hat h\gg\log(2R D_{\mathrm{odd}})\) also at small heights. At the displayed point \(t_0=-1/a^2\) so \(\hat h(Q_d)\ll\log(2H)\). If \(Q_d\) is \(p^j\)-divisible, its rational preimage has height \(p^{-2j}\hat h(Q_d)\). Rational torsion has no \(p\)-part, either by irreducibility of the original representation or by good inert reduction away from \(p\) of order prime to \(p\). The lower bound on any such preimage proves (10). This sharpens the order estimate using the original poles of odd valuation, including in the case that the local class at \(p\) vanishes.
+
+
+### 两个独立点与共用域的完整证明
+
+### 完整证明
+
+Use the coprime distinct positive square parameters \(u=a^2,v=b^2\) prime to six, \(U=u+v,\ V=u-v,\ S=UV\). Let \(C:y^2=x^3-3S^2x+2(u^2+v^2)S^2\), with the genuine exceptional nonsplit level \(P=p^h,\ p>37\), \(J=-432S^2/(uv)^2\). The denominator forces \(u,v\) to be \(P\)th powers, and therefore \(a,b\) are \(P\)th powers too. Assume that the two-division fields of \(C\) and the actual rational CM comparator \(A_{b_0}:y^2=x^3+b_0^2\) agree; \(b_0>0\) is cube-free. Thus, with \(t=U/V\) and \(z^3=t\), one of \([b_0]=[U/V]\), \([b_0]=[V/U]\) holds in \(\mathbf Q^\times/\mathbf Q^{\times3}\). Let \(W=V,U\) respectively. As in the [two linear factors result](../notes/2026-12-07-a-separate-active-prime-in-each-linear-factor-at-negative-square-poles.md), each of \(U,V\) has a prime \(q\ge5\) of nonzero exponent modulo three. Set
+\[
+ R=\prod_{q\ge5,\ 3\nmid v_q S}q,\qquad H=\max(u,v),\qquad
+ L=\log\max(a,b)=\tfrac12\log H.
+\]
+Neither the argument for the two sections nor their independence requires the field matching. The match is needed to use the stated original comparison \(C[P]\simeq A_{b_0}[P]\).
+
+### Two rational points give the individual two-division classes
+
+Take the single rational curve and two rational points
+\[
+ B:y^2=x^3+8UV^2,\qquad Q_+=(-2V,4Vb),\quad Q_-=(2V,4Va).
+\]
+Indeed \(8V^2(U-V)=16vV^2\) and \(8V^2(U+V)=16uV^2\). In \(F=\mathbf Q(z)\) its real two-root is \(-2Vz\). The two descents of \(Q_+,Q_-\) are \(2V(z-1),2V(z+1)\). Their products with \(z^2+z+1,z^2-z+1\), respectively, are \(4v,4u\), both nonzero rational squares. Thus the [two individual classes](../notes/2026-12-07-the-two-individual-descent-classes-in-the-matched-pure-cubic-field.md) of the two points on \(C\) are now both actual Mordell–Weil classes of the same \(B\). The [single signed section](../notes/2026-12-07-a-rational-point-and-the-inverse-selmer-map-on-the-matched-negative-square-line.md) on \(A_{b_0}\) or its negative twist realizes their product. The independence of the two points on \(B\) proved next concerns the rational Mordell–Weil group; independence of their classes modulo two has the separate tests in the individual-classes note.
+
+### An absolute lower bound for the height pairing
+
+Scale over \(\overline{\mathbf Q}\) from \(B\) to \(E_1:Y^2=X^3+1\). In terms of the rational function \(\mathcal Z=X^3\), the duplication map is
+\[
+ F(a_0/b_0')=\frac{a_0(a_0-8b_0')^3}{64 b_0'(a_0+b_0')^3}.
+\]
+For a coprime pair, the gcd of the two entries divides \(2^6 3^6\). At 2 the numerator is odd unless \(a_0\) is even, in which case the denominator has valuation at most six. At 3 one has \((a_0-8b_0')-(a_0+b_0')=-9b_0'\); if the two factors are divisible by 3, the minimum of their valuations is at most two. There is no other common prime. Normalize \(b_0'\ge0\), and set \(H_0=\max(|a_0|,b_0')\). The larger raw entry lies in \([H_0^4/128,729 H_0^4]\). For the lower end, \(b_0'<H_0/16\) gives \(|a_0-8b_0'|\ge H_0/2\). If \(b_0'\ge H_0/16\) and \(|a_0+b_0'|\ge H_0/8\), use the denominator. Otherwise the two opposite-sign entries \(a_0,b_0'\) have magnitudes at least \(7H_0/8\) and the numerator suffices. The points at poles are interpreted projectively. Iteration gives
+\[
+ h(\mathcal Z)-5.21\ \le 6\widehat h\ \le h(\mathcal Z)+2.20 .
+\]
+Indeed \(-\log(128\cdot2^6 3^6)\le h(F)-4h\le\log729\), one sums the geometric tail \(1/3\), and \(h(X^3)=3h(X)\). The Néron–Tate normalization is \(2\widehat h=\lim 4^{-j}h(x(2^jQ))\).
+
+The two individual values \(\mathcal Z=\pm V/U\) have height in \([2L-\log 2,2L]\) since \((U,V)=2\). The chord slope of \(Q_+,Q_-\) is \(a-b\), so the sum has \(x=(a-b)^2\) and
+\[
+ \mathcal Z(Q_++Q_-)=\frac{(a-b)^4}{8(a+b)^2(a^2+b^2)}.
+\]
+The gcd is a two-power at most 64: if \(4\mid a-b\) the denominator has valuation six, otherwise the numerator has valuation four. Thus its height lies in \([4L-\log8,4L+\log64]\). Consequently the two diagonal entries of six times the Néron–Tate pairing are at least \(2L-5.91\), and the absolute off-diagonal entry is less than \(9.2\). The actual \(P\)th powers \(a,b\) have \(L\ge41\log5\). This proves positive definiteness and **rank at least two** for every stated original input. In particular the Hasse–Weil function of \(B/\mathbf Q\) has vanishing order at least two at its center, by the analytic-rank-at-most-one theorem of Gross–Zagier and Kolyvagin for modular elliptic curves. For \(W=U\) this is a necessary double zero of the actual \(A_{b_0}^{(2U)}\).
+
+Every nontorsion rational \(T\in B(\mathbf Q)\) has \(\widehat h(T)\gg\log(2R)\), with an absolute effective constant. Indeed \(\mathcal Z(T)=x(T)^3/(8UV^2)\) has nonzero valuation at each \(q\mid R\), hence \(h(\mathcal Z)\ge\tfrac12\log R\). For bounded \(R\) use the explicit displayed comparison and a uniform positive gap: for bounded rational \(\mathcal Z\) height there are only finitely many possible values, and all are on the same fixed rational Lattès map. The gap can be computed by enumerating values of bounded height and iterating until they either repeat or leave the height bound. The product of successive minima in the saturated rank-two Mordell–Weil lattice is therefore \(\gg\log(2R)\), whereas the two displayed vectors have covolume \(O(\log(2H))\) by their diagonal heights. There is no rational \(p\)-torsion, for instance by good reduction at a prime \(q\equiv2\bmod3\) with \(p\nmid q+1\). Thus their subgroup in \(B(\mathbf Q)/P\) has order
+\[
+                  \gg P^2\,\frac{\log(2R)}{\log(2H)}.                 \tag{1}
+\]
+This expresses the saturation loss even when the right hand side is less than two.
+
+### Two pole specializations and transport to the original curve
+
+For \(W=U\), write \(b_0=(V/U)d^3\). Since \((2U)^3 b_0^2=8UV^2 d^6\), one has \(B\simeq A_{b_0}^{(2U)}\) over \(\mathbf Q\). Twisting the **same** original isomorphism gives \(B[P]\simeq C^{(2U)}[P]\). In the other case, if \(b_0=(U/V)d^3\), adjoin a sixth root of \(8UV^2/b_0^2\); the resulting field of degree at most six gives \(B\simeq A_{b_0}\).
+
+At \(q\mid u\), \(q\ge5\) and \(U=v,\ V=-v\) in the residue field. The unit change \(x=vX,\ y=vbY\) identifies the good reduction of \(B\) with \(E_8:Y^2=X^3+8\); \(Q_+,Q_-\) specialize to \((2,-4),(-2,0)\). At \(q\mid v\), use \(x=uX,\ y=uaY\), and the two specialize to \((-2,0),(2,4)\). In particular the same single point \(R_8=(2,4)\in E_8(\mathbf Q)\) serves at every pole.
+
+* **A rational conclusion when \(W=U\).** If every \(q\mid uv\) has \((6/q)=-1\), the two global classes of \(B\) belong, after comparison, to \(\mathrm{Sel}_P(C^{(2U)}/\mathbf Q)\), with the bound (1). Indeed the reduced cubic for \(C\) has its double root at the nonvanishing square among \(u^2,v^2\); the original split sign is \((3/q)\). The twist \(2U\) has local sign \((2/q)\) since \(u,v\) are squares. Thus the twisted multiplicative curve is nonsplit at all poles and its rational component group has order at most two. Its unramified \(P\)-torsion module has unramified Kummer condition, as does the good \(B\). Explicitly, the identity torus over the unramified integers is smooth, multiplication by \(P\) is étale, and its rational component index is prime to \(p\); counting the unramified condition by \(\#C^{(2U)}(\mathbf Q_q)[P]\) proves equality. At the other places use the potential-good and finite-flat arguments below. The field \(\mathbf Q(\sqrt{2U})\) is genuinely quadratic here. Otherwise \(U=2c^2\), whereas \(u=x^p,v=y^p\) are distinct coprime odd positive powers, contrary to [Bennett–Skinner, Theorem 1.1, \(C=2\)](https://doi.org/10.4153/CJM-2004-002-2). Restriction therefore realizes this subgroup in the minus eigenspace on the original \(C\) over that quadratic field, independent of its rational plus eigenspace.
+* **Arbitrary pole signs.** Fix one geometric division point \(R'\) with \([P]R'=R_8\) on \(E_8\), and its coordinate field \(H_P=\mathbf Q(R')\). The finite fiber has \(P^2\) geometric points, hence \([H_P:\mathbf Q]\le P^2\). It depends only on \(P\) and the one fixed choice. At every place above every \(q\mid uv\), reduction of this very same \(R'\) divides \(R_8\); the two-torsion specialization is also \(P\)-divisible. Lifting through the formal kernel, both \(Q_+,Q_-\) are in \(P B((H_P)_w)\). The classes vanish there. There is no need to choose different division fields for different poles.
+
+To check global injectivity in the second assertion, let \(H_P'\) be the normal closure. It is contained in the splitting field of \([P]^{-1}R_8\), unramified outside \(6p\) by finite étaleness over the good integral model with its section. Choose an active \(q\ge5,\ q\ne p\), possible since there are at least two, on opposite linear factors. The valuation of \(8UV^2\) there is nonzero modulo three. The tame automorphism of order three on the \(j=0\) good reduction acts without fixed vectors on \(B[p]\) (its eigenvalues are primitive cube roots). All inertia there fixes \(H_P'\), whence \(B[P](H_P')=0\). Inflation–restriction makes \(H^1(\mathbf Q,B[P])\to H^1(H_P',B[P])\) injective, and also its factor through \(H_P\). Any extension of \(H_P\) of degree at most six preserves injectivity by corestriction.
+
+For \(W=U\) the images now belong to \(\mathrm{Sel}_P(C^{(2U)}/H_P)\), or to \(\mathrm{Sel}_P(C/H_P(\sqrt{2U}))\); the latter has degree at most \(2P^2\) over \(\mathbf Q\). For \(W=V\), take the sixth-root field just specified and its compositum with \(H_P\). Its degree over \(\mathbf Q\) is at most \(6P^2\); both classes then belong to \(\mathrm{Sel}_P(C)\) over that field, with the same bound (1). To verify the nonpole local conditions in this last assertion, first compare over the sixth-root field **before** adjoining \(H_P\). At \(q\ne p\), common potential good reduction is obtained in degree prime to \(p\) and the comparison on the unramified Kummer images descends. At \(p\) the comparator \(C,A_{b_0}\) already has the finite-flat comparison over the original small-ramification good field in [R2112](R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md). Over the sixth-root field one must still check that ramification is small. Its local extension at \(p\) is tame with index dividing six. The original good fields can be taken tamely ramified of index dividing twelve, so the composite still has index dividing twelve (the residue extension can first be made unramified). This is less than \(p-1\), and its degree can be taken prime to \(p\). The point of \(B\) there gives an actual point of \(A_{b_0}\); the prolonged full level \(P\) comparison carries the local finite-flat condition to that of \(C\). Only **after this step** restrict that Kummer image to the further field \(H_P\), where the ramification at \(p\) could be large. For \(W=U\) the same argument uses the quadratic twist \(2U\) of the original pair; its extra ramification index is at most two. Upon any subsequent extension of fields local Kummer images restrict to local Kummer images.
+
+These are two distinguished Selmer classes and a lower bound for the order of their subgroup. The rational-point proof on \(B\) precedes the comparison, so it does not assert ranks of the original curve from its Selmer groups.
+
+### A cyclic field of degree \(P\) if dependence on the pole support is allowed
+
+There is also a cyclic degree-\(P\) field \(K/\mathbf Q\), depending on \(P\) and the set of poles, over which all rational points of \(B\) have the required pole condition simultaneously. The field \(H_P\) above retains the distinct advantage of being fixed by \(P\) alone.
+
+For each \(q\mid uv\), the classes of these different \(q\) in \(\mathbf Q(\mu_P)^\times/\mathbf Q(\mu_P)^{\times P}\) are independent over \(\mathbf Z/P\): the valuation at a prime over each \(q\) detects its exponent since \(q\ne p\). In their common Kummer extension take an element over \(\mathbf Q(\mu_P)\) multiplying each \(P\)-root by the same primitive \(\zeta_P\). Chebotarev gives a rational prime \(\ell\) outside \(6pSUV\) in this conjugacy class. Then \(\ell\equiv1\bmod P\) and the \(P\)th power residue symbol of each \(q\) at any chosen prime over \(\ell\) is primitive. The property of having order \(P\) survives every conjugation. The unique degree-\(P\) subfield \(K\) of \(\mathbf Q(\mu_\ell)\) is therefore unramified and has residue degree \(P\) at **every** \(q\mid uv\).
+
+At such a pole \(a_0=U/V\) is a local cube since \(a_0\equiv\pm1\bmod q,\ q\ge5\). The match gives \(A_{b_0}\simeq A_1\) there, and the reductions performed above identify \(B\) locally with \(E_8=A_1^{(2)}\) (the required unit sixth power lifts by Hensel). The Frobenius on \(B[P]\) squares to one: in the original outer case \(q\equiv-1\bmod P\), its trace is zero and its determinant \(q\); in the inner case \(q\equiv1\bmod P\), the nonsplit Cartan element preserves the actual primitive Tate line with eigenvalue \(\pm1\), hence is scalar \(\pm1\). For the latter assertion represent \(C[P]\) as the unramified quadratic ring modulo \(P\); a primitive vector is a unit, so any Cartan scalar having this eigenvalue on that vector equals it in the ring. The quadratic twist leaves the square of Frobenius unchanged. On the unramified local cohomology \(B[P]/(\mathrm{Fr}-1)\), restriction to the degree-\(P\) residue extension is the sum \(1+\mathrm{Fr}+\cdots+\mathrm{Fr}^{P-1}\). Its source is the plus eigenspace (as \(2\) is invertible), and the sum is zero on that eigenspace. This kills **every** local rational Kummer class of the good \(B\) at every pole. At an auxiliary sixth-root field above \(q\), its residue degree is prime to \(p\), and the degree-\(P\) unramified extension still kills the restricted class. The extension \(K\) ramifies only at \(\ell\), where the original curves are good. At \(p\) the small-ramification comparison precedes restriction, as above.
+
+The previously chosen active prime \(q\ge5,\ q\ne p,\ell\) shows \(B[P](K)=0\) by its order-three inertia, so restriction on global \(H^1\) is injective. Thus one obtains the order bound (1) on \(C^{(2U)}\) over a cyclic degree-\(P\) field when \(W=U\), and on \(C\) over fields of degree at most \(2P\) and \(6P\) in the two directions respectively. In fact these maps preserve the orders of the full subgroup \(B(\mathbf Q)/P\).
+
+The two specializations also give an independent lower bound free of heights. Let \(m_u\) be the maximum, over \(q\mid u\), of the order of \(R_8\) in \(E_8(\mathbf F_q)/P E_8(\mathbf F_q)\), with maximum one for an empty set; define \(m_v\) in the same way. Reduction gives \(\#\langle Q_+,Q_-\rangle\ge m_u m_v\) modulo \(P\): the two selected primes see opposite coordinates, and each remaining coordinate specializes to a two-torsion point. Thus if both maxima are \(P\), the two sections retain the entire group \((\mathbf Z/P)^2\) under each applicable inverse transport above. This assertion uses their reductions before passing to the extension and the already established injectivity on the rational Kummer classes.

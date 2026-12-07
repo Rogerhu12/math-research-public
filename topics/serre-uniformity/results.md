@@ -282,3 +282,6 @@
 
 
 **R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。任意匹配W=x^P±y^P、每q≥5|W且(q/p)=−1，必q|x±y且4P(x±y)/y为Q_q真立方，新增分裂位单位约束。p11mod24平方自然底(a²+b²)/2=c²与(3/ab)=−时，W=U迫c含奇数个NR素3mod6估值；W=V有三行互补，残余t>s、v₂t≡1mod6明确保留。p5旧空底不重计，任大R相容匹配仍留。
+
+
+**R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。匹配时Q_d=(-d,2(uv)²/W)，d=σuv，非挠且真入原C^(d)的Sel_P；全部pole局部为零，s≥2h，p∤W浅区2h≤s≤3h有精确非零p阶，p|W恒局部零。全局阶≳P√(log(2Rsfuv)/log2H)。平方uv的辅助B两显点真独立，模P子群≳P²log2R/log2H；可共用依支撑的循环P域或固定≤P²除点域，原C总次数≤2P/6P或2P²/6P²，限制注入全付。仍缺原秩/Sha反向输入。
