@@ -270,3 +270,6 @@
 
 
 2026-12-07 08:02 Asia/Taipei（00:02 UTC），Astra-rank2-Sha-405cb21f-20261207：实际公开部分稀疏clone及pull已在23:45:37 UTC成功，run47718100990/job146299065688，HEAD520282d；根/题README diff空，.git63MB、本题76MB。本地终端00:00仍不可用，明确区别远端成功。同步原17度core、全部first-divided标记、weighted zeta原最高项、负权单位核及clean CM实际类iff；这些已证转换均未证明无穷p的原非零，继续完整加权和及完整tame余数。
+
+
+2026-12-07 08:46 Asia/Taipei（00:46 UTC），Astra-rank2-Sha-405cb21f-20261207：原Theta跨层/全深单轨/真Hilbert差分和固定g筛已付，完整weighted trace及新的固定rank2 level11全Farey二次系数仍缺横向非零。00:15–00:30共享API限流统一退避后补交；00:33:49实际部分clone/pull快进9ccb478d，run47723200229/job146315383685，两README diff空，题目录76MB。题外新增check-original-etale-orbit-trace.yml仅核原13873的独立étale轨，首轮YAML run标量错误已立即修复；run47723796727/job146317294308成功，读出同一J603。新两分量及哈希回执继续补交，不保存可重算输出。

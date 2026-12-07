@@ -6,9 +6,23 @@
 
 ## 原始输入的最新状态
 
-六sigma的所有异常锥已付，真实finite Fourier保住两第一digit列，native Cartier原向量已落原六维block，但原最高系数仍须在无穷p非零。完整48个17扭点给全深Mellin读数；同点固定对数供体全深非零且已接Baker–Brumer，实际slopes与供体的比较未付，两种直接归一已被同p精算否定。新固定CM pair只处理三元组共同层和distinguished条件。新非CM曲线手证rank2、Ota充分门和可用q的无穷性已付，完整模符号二次余数仍待横向非零。具体源与公式见[当前open](open.md)。
+**原E17全深门已成为单一真实轨道。** [全深single-orbit](notes/2026-12-07-the-original-whole-derivative-as-one-etale-orbit-of-logarithms-and-higher-moments.md)把 $b\log_p(1+p)J_S$ 写为真实 $E[\bar\pi]$ 上 $M\{\log_p(pZ)+\sum_{n\ge2}(-1)^{n-1}C_n/(nZ^n)\}$ 的完整迹，Omega严格消去；各高阶项和尾界已付。[兼容theta](notes/2026-12-07-one-compatible-algebraic-theta-system-and-a-fixed-function-for-the-actual-generic-kernel.md)付跨层原权、统一高度及norm。[原Coleman积分](notes/2026-12-07-a-horizontal-primitive-and-the-coleman-integral-of-the-actual-orbit-trace.md)付水平导数和Borel源；其formal母函数全局不代数，不能免费将全尾并为代数log。
 
-本轮确实减少局部和可用输入的限制，但横向非消失命题数没有减少；不得把这些转换写成主目标已完成。
+[固定g的代数迹](notes/2026-12-07-one-fixed-division-differential-on-infinitely-many-split-primes-for-the-actual-trace.md)进一步用 $(\sigma_g^{-1}-1)H=M$ 将全部对数消掉：
+$$
+ b\log_p(1+p)J_S=\sum_{n\ge1}\frac{(-1)^{n-1}}n
+ \operatorname{Tr}\frac{HA_g^n+MC_n}{Z^n},\quad
+ bJ_S\equiv\operatorname{Tr}\frac{HA_g}{pZ}\pmod p.
+$$
+一个固定g对无穷真实好split p可用，证明来自线性筛和有限17候选；S用R300全split core，单轨不再需68-ray。所有精度的residues落同一固定2/3/7/g扭集合。**未证命题**：该完整迹在无穷p非零（第一位非零是更强的充分命题）。H、点域和原权仍随p；固定有理核与有界高度均不自行解决它。单p=13873独立quotient迹复核与原603一致，只校准归一。
+
+**实际类的双向门已付。** [固定clean CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)已补指定Hsieh-vector $\kappa_{\xi,p}\ne0$ iff 通常Selmer维数2 iff 整个Sha主部有限的专门化证明。其无穷p非零仍缺；不反推原J非零。
+
+**原17度反射输入。** [全Hecke角色](notes/2026-12-07-the-two-degree-seventeen-hecke-characters-and-the-reflected-weights.md)识别χ17 twist及全部好split辅助符号；[固定三个rankone来源](notes/2026-12-07-three-simple-central-zeros-and-the-reflected-katz-values.md)付同一CM三维簇的BDP/AST非零outside值。必须接到原unary负权矩及真实加法卷积；三个平方的非零不供任意二次组合非零。三个monomial的pure connection与actual slopes在同p不成公共仿射关系。
+
+**非CM完整tame系数。** [原双2同源rank2](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)与[新的固定−47/level11 rank2](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)都有Ota的whole-primary充分门。后者完整Farey全和、加入坏11后的零端点、全部47/q轴和四个divisor卷积系数已付；无穷合格q可以保density-one局部条件。未证的是完整原二次系数对无穷不同p非零。[任意深端部](notes/2026-12-07-prescribed-ends-of-the-tame-quadratic-coefficient.md)可遍历模p^j全部值，但所选q不同，其余中段不相同。
+
+几何实现、尾项、母对象和辅助素数供应的缺口减少了；决定完成标准的横向非消失命题仍未证明。后面的旧路线和估计继续有效，不从本页的新表述撤销。
 
 ## 本轮边界与最短剩余命题（R1215–R1221）
 

@@ -17,6 +17,16 @@
 - [17度raising与五个挠点核](notes/2026-12-07-degree-seventeen-raising-and-five-torsion-measures.md)：真负权质量及斜率非零，原导数仍含加法卷积。
 - [椭圆单位的互逆17有限角](notes/2026-12-07-an-elliptic-unit-multiplier-between-reciprocal-degree-seventeen-lines.md)：三实际配对均可逆，完整双程中心说明有限比较还不供普通权斜率。
 
+- [跨层兼容代数theta与原权高度](notes/2026-12-07-one-compatible-algebraic-theta-system-and-a-fixed-function-for-the-actual-generic-kernel.md)：同一division field唯一根、真实norm、权高有界及fixed extension函数。
+- [整个原导数的单étale轨道](notes/2026-12-07-the-original-whole-derivative-as-one-etale-orbit-of-logarithms-and-higher-moments.md)：全深加权log与全部Bell尾，真实phase和Ω消去。
+- [原水平primitive与Coleman积分](notes/2026-12-07-a-horizontal-primitive-and-the-coleman-integral-of-the-actual-orbit-trace.md)：真trace导数、完整Borel infinity germ及formal母函数全局超越。
+- [无穷split p的同一固定g](notes/2026-12-07-one-fixed-division-differential-on-infinitely-many-split-primes-for-the-actual-trace.md)：Hilbert difference消全部log，筛法支付固定核；完整weighted trace非零仍缺。
+- [三个原monomial的实际切向](notes/2026-12-07-three-monomial-sources-of-the-degree-seventeen-tangent.md)：全p纯连接非零，单p二维校准排实际slopes的公共仿射替换。
+- [17度的两完整Hecke角色](notes/2026-12-07-the-two-degree-seventeen-hecke-characters-and-the-reflected-weights.md)：真实χ17反射、全部辅助split符号及原双槽gauge。
+- [三个simple central zeros与outside Katz](notes/2026-12-07-three-simple-central-zeros-and-the-reflected-katz-values.md)：固定rankone CM三维簇及逐p非零log；原unary比较另付。
+- [原tame二次系数的任意深端部](notes/2026-12-07-prescribed-ends-of-the-tame-quadratic-coefficient.md)：真实同射线任意残值；不同q的中段仍未匹配。
+- [固定rank2 level11扭与完整Farey式](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)：四斜率、全端点、全部轴、坏11消端及完整divisor卷积；未证无穷p全系数非零。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）

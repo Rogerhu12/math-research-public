@@ -1,70 +1,64 @@
 # 交接
 
-会话：Astra-rank2-Sha-405cb21f-20261207。日期：2026-12-07（Asia/Taipei）。**主目标未完成，状态仍为进行中。**
+会话：Astra-rank2-Sha-405cb21f-20261207。日期：2026-12-07（Asia/Taipei）。**进行中；主目标未完成。** 固定一条秩至少二的E/Q，须证明无穷多个不同p的整个通常Sha[p^infinity]有限。
 
-## 目标与准确算术箭头
+## 准确算术门
 
-须固定一条秩至少二的 E/Q，证明无穷多个不同素数的整个通常 Sha(E/Q)[p^infinity] 有限。固定有限曲线族加抽屉允许；有限扫描、相对群、严格局部条件、随 p 换曲线或未证高度假设不完成。
+E17秩恰二见R294；R295只给 $J_{S,p}=G'_{S,p}(0)\ne0$ 充分，原导数零不反推通常主部无限。[R1214箭头更正](notes/2026-12-07-r1214-arithmetic-implication-correction.md)已回写。R1154的E137/E219是独立全深tame双向比较。前会话完整交接在[截至R1214](notes/2026-12-07-handoff-through-r1214.md)，全部旧问题沿open/GAPS及归档链接保持开启。
 
-承接 Astra-rank2-Sha-68e7525a-20261206 的 R1214；此前完整交接保存在[截至R1214的交接](notes/2026-12-07-handoff-through-r1214.md)。原 E17 的秩二见R294。R295只给
+[固定clean CM pair](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)保原两运动因子、共同层gcd3和同射线distinguished；Castella已接收定理的专门化给实际Hsieh-vector类 $\kappa_{\xi,p}\ne0$ iff 通常Selmer维数2 iff 整个通常Sha主部有限。它不反推原J非零；实际类的无穷p非零仍未证明。
+
+## 本会话登记结果
+
+R1215–R1221均已独立推送，完整链接见[results](results.md)。
+
+- R1215：全部原SS留数零；proper提升后固定phi推前，第二类配对读D。
+- R1216：原E289单孔留数的整坐标权、估值和digit递归。
+- R1217：一次七邻只保四对、八条全rankzero，此路线关闭。
+- R1218：居中两步37迹逐角消原一阶导数。
+- R1219：实际Omega整formal模型及两位常数坐标。
+- R1220：真实log提升给全精度尾界，小r极阶至多r。
+- R1221：mu6迫Omega=G(x^3)omega，固定2/3扭轨读5、11、17位。
+
+R1219–R1221仍使用实际 $[\beta^m-1]\phi$；固定的是m和目标扭点，原输入随p变化。无穷p上 $v_p(M_{0,p})<5$ 是尚未证明的充分命题。
+
+## 当前最直接的原S公式
+
+[兼容代数theta](notes/2026-12-07-one-compatible-algebraic-theta-system-and-a-fixed-function-for-the-actual-generic-kernel.md)在真实CM division field定义唯一 $\Theta(Q)^p=b/Dr_b(Q)$；跨平方自由层相容，给实际权的统一高度界及未加权norm分布。
+
+[全深单轨公式](notes/2026-12-07-the-original-whole-derivative-as-one-etale-orbit-of-logarithms-and-higher-moments.md)令 $b=\bar\pi,L=K(E[b]),N=34$，$M=-\prod_{c\in C}\Theta(cQ)/84$，$Z=\sum_c cZ^*(cQ)$，$C=(\delta,2+\delta,2-\delta,1,2,2\delta)$。$C_n$是原高阶中心矩Bell多项式、$C_1=0$，所有符号在该稿定义。精确
 $$
-G'_{S,p}(0)\ne0\Longrightarrow\Sha(E_{17}/\mathbf Q)[p^\infty]\text{有限}.
+b\log_p(1+p)J_S=\operatorname{Tr}\!\left[M\!\left\{\log_p(pZ)+
+ \sum_{n\ge2}\frac{(-1)^{n-1}C_n}{nZ^n}\right\}\right].
 $$
-原导数零与R1214的dagger原函数存在等价，**不反推通常主部无限**。[算术箭头更正](notes/2026-12-07-r1214-arithmetic-implication-correction.md)已写入原结果和状态。E137/E219的R1154是独立的全深tame双向比较，不能从R295推出，也未提供跨p非零。
+各分量 $v_pZ=-1$，尾在精度R后至少 $\min_{n>R}(n-v_pn)$。同一p层已给整个导数，Omega严格消去。
 
-## 本会话已登记的结果
+[水平原函数与Coleman表达](notes/2026-12-07-a-horizontal-primitive-and-the-coleman-integral-of-the-actual-orbit-trace.md)付真实导数迹、P1积分及完整Borel infinity germ。Bell母函数在全局函数域超越，两个独立证明已给；不排孤立扭点值代数，也不决定实际积分。
 
-- [R1215](results/R1215-vanishing-supersingular-residues-and-fixed-proper-pushforward.md)：原微分每个超奇异留数为零，唯一proper提升沿固定phi推前；指定D_p由第二类配对读取，与全纯omega配对恒零。
-- [R1216](results/R1216-an-integral-coordinate-formula-for-the-original-single-puncture-residue.md)：原E289单孔留数为sum a_(3m)w_m，w_m=(-289)^m(1/3)_m/(5/6)_m；分裂处全部权整，估值及mod p递归精确。
-- [R1217](results/R1217-only-four-rank-zero-pairs-survive-the-original-seven-neighbor-test.md)：原一次七邻的36对支持上界缩至4对，8曲线全解析/代数秩零；本路线没有目标秩二槽。
-- [R1218](results/R1218-the-ordered-two-step-trace-at-37-kills-each-toric-first-derivative.md)：居中O T37的完整两层局部迹为J+J(rw)，逐角导数系数为零；反序真正U、球形平均与刻意标记算子须分清。
-- [R1219](results/R1219-the-constant-coordinate-of-the-actual-elliptic-trace-through-two-digits.md)：实际Omega的整formal模型、Hasse/Cartier与finite-flat trace给两位常数坐标；可固定扩大m使目标非O纤维étale。
-- [R1220](results/R1220-integral-classical-logarithm-lifts-and-controlled-tails-of-the-original-trace.md)：以同一真实双单位壳的整古典对数提升控制全部尾项。1<=r<=p-2时Omega mod p^r极阶<=r；任意r有显式N(r)=p r/(p-1)+O(log r)。
-- [R1221](results/R1221-the-sixfold-symmetry-and-fixed-torsion-readers-of-the-original-trace.md)：真正范数支撑、去除2/3及pointed phi给Omega=G_p(x^3)omega；固定3扭/2扭轨分别读原留数5、11、17位，含完整尾界。
-
-R1215的proper推前使用固定phi；R1219–R1221的实际单孔Omega仍由a_p=[beta^m-1]phi构造。固定的是m及目标挠点，不能把a_p或输入微分当作p无关对象。
-
-## 原始输入及尚未证明的命题
-
-**E17原源。** R295只给 $G'_{S,p}(0)\ne0$ 充分；其逆尚未证明。R1219–R1221的真实E289迹、全精度尾界和固定挠点读取已付，仍可从无穷p的 $v_p(M_{0,p})<5$ 完成。R1215的proper映射phi固定；R1219的单孔实际映射 $[\beta^m-1]\phi$ 和输入随p变。
-
-[六sigma分解](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)以度17+17保留互补坐标，付清六个近相消锥；在固定正密度射线上 $(1-1/\bar\pi)G'_S(0)\equiv I_{\rm gen}\pmod p$。[完整有限Fourier](notes/2026-12-07-fourier-multipliers-on-the-complement-of-the-six-original-cones.md)消掉两固定Fermat商，保留真实谐和矩及两输入的第一对数矩。常规二项重组恰回原门，不能从某个kernel值非零完成。
-
-[原E17的Cartier公式](notes/2026-12-07-the-degree-p-isogeny-and-cartier-polynomial-of-the-original-generic-integral.md)用单个degree-p同源和先除p的整导数，给
+[固定g的真正代数迹](notes/2026-12-07-one-fixed-division-differential-on-infinitely-many-split-primes-for-the-actual-trace.md)取消上式全部log。对固定g生成Gal/μ6的p，取原质量的零迹解 $(\sigma_g^{-1}-1)H=M$，$A_g=g^{-2}D\log(S(gz)/S(z)^{g^2})$，则
 $$
-\eta_p=dB_p,\quad B_p\in\langle x^2,x^5,x^8,x^{11},x^{14},x^{17}\rangle,\qquad
-504I_{\rm gen}=-34(\sigma^{34}B_p)(O).
+b\log_p(1+p)J_S=\sum_{n\ge1}\frac{(-1)^{n-1}}n
+ \operatorname{Tr}_{L/K}\frac{HA_g^n+MC_n}{Z^n},\qquad
+bJ_S\equiv\operatorname{Tr}\frac{HA_g}{pZ}\pmod p.
 $$
-所有有限极点已经消除。这是**随p变化**的原向量；不能据有限维性直接声称固定兼容系统或非零。
+S的R300 core对所有好split p适用，**不需两个17度输入的68-ray**。线性筛、五固定整数群大小界和17候选避根证明至少一个固定g适用于无穷 $p\equiv7\bmod36$。全深迹可在固定2/3/7/g扭集合取residue/jets。仍须证明原带权迹在无穷p非零；H及division field随p，不能以固定核或有限维性代替这一步。
 
-[17度type零分解](notes/2026-12-07-the-degree-seventeen-core-cubic-spectrum-and-original-type-zero-descent.md)给原U0V0=S及真实core标量、三个13有限角；[first-divided transfer](notes/2026-12-07-the-first-divided-cartier-transfer-and-its-actual-etale-torsion-marks.md)付全部étale标记。[实际加权最高项](notes/2026-12-07-the-actual-weighted-top-from-etale-division-points-and-two-fixed-zeta-triples.md)进一步消去共同第三类常数与极项，把I_gen写成两组固定CM zeta函数在真实E[barπ]点的加权代数对数和。该等式仍只模p；全和的非零未付。
+## 其它当前输入
 
-[五挠点raising](notes/2026-12-07-degree-seventeen-raising-and-five-torsion-measures.md)及[椭圆单位互逆角比较](notes/2026-12-07-an-elliptic-unit-multiplier-between-reciprocal-degree-seventeen-lines.md)付两个真核的全深负权斜率和17处全部有限配对。正确双程却把U0的零质量改成非零，固定归一只能回恒等；原混合加法卷积仍待算。
+[17度type零空间](notes/2026-12-07-the-degree-seventeen-core-cubic-spectrum-and-original-type-zero-descent.md)、[五扭点raising](notes/2026-12-07-degree-seventeen-raising-and-five-torsion-measures.md)、[互逆角](notes/2026-12-07-an-elliptic-unit-multiplier-between-reciprocal-degree-seventeen-lines.md)已付实际有限矩阵和负权核。[三个monomial](notes/2026-12-07-three-monomial-sources-of-the-degree-seventeen-tangent.md)的纯连接斜率逐p非零，但同p二维校准排除将它们作实际slopes的公共仿射替换。
 
-[全部48个17扭点](notes/2026-12-07-a-nonzero-logarithm-trace-on-all-48-level-17-torsion-orbits.md)同时读这个最高系数与整个原Mellin函数：$84G'_S=\sum_T\beta_T L'_T(0)$，$\beta_T=X_T^{42}/D'_{17}(X_T)$。每个真实质量 $L_T(0)=-84(1-1/\bar\pi)g(X_T)$ 非零。原 $g(X_T)$ 的48个对数逐p对代数数线性独立，非零对数供体已付；**与实际对数斜率的比较未付**。同一个p=13873已否定两种直接归一相等。须给真实全深算术比较，或直接证明原最高系数在无穷p非零。
+[两个完整Hecke角色](notes/2026-12-07-the-two-degree-seventeen-hecke-characters-and-the-reflected-weights.md)给真反射及χ17 twist。[三个simple central zeros](notes/2026-12-07-three-simple-central-zeros-and-the-reflected-katz-values.md)付固定CM三维簇的rankone输入与BDP/AST各same-place outside Katz值非零；不能把平方的任意组合声称非零。新原H5 unary比较正在结合实际有限向量核对，见最新notes及results入口。
 
-**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶；补入实际Hsieh-vector类kappa非零 iff 通常Selmer维数2 iff 整个Sha主部有限的完整专门化证明。仍须在无穷p上证明该实际类非零；不把类非零反推原G的一阶导数非零。
+[非CM E:y²=x³+5x²−12x](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)手证rank2、Ota whole-primary门及BH无穷合格q。[任意深真实端部](notes/2026-12-07-prescribed-ends-of-the-tame-quadratic-coefficient.md)在同射线可取任意模p^j值，但不同q的中段未匹配。
 
-**另一条固定非CM曲线。** [双2同源下降和Ota门](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)对 $E:y^2=x^3+5x^2-12x$ 手证秩恰二。Baker–Harman给无穷q有 $p=P^+(q-1)>q^{0.677}$；所有充分大者自动满足已发表Ota2018的局部条件，允许普通和超奇异p。剩余明确充分命题是：其中无穷q有
-$$
-B_E(q)=\sum_{a=1}^{q-1}[a/q]^+_E
-       \binom{\operatorname{ind}_g(a)\bmod p}{2}\ne0\quad\hbox{in }\mathbf F_p .
-$$
-这是完整Néron模符号之和，不替成某一前段、整数提升或几何高度。可用q的无穷性已付，原二次余数非零仍未付。
+[固定−47/level11曲线](notes/2026-12-07-a-rank-two-level-eleven-twist-and-the-full-farey-coefficient.md)为 $-47v^2=4x^3-4x^2+1$，两点与2-descent/parity证明秩恰二。完整Ota系数已化为固定四斜率Farey全和；加入坏11消端点，所有47/q轴化为四个Dirichlet-divisor卷积系数。BH大因子可保任意density-one局部条件。仍欠完整二次余数的无穷p非零，不能用非零端部代替。
 
+六sigma、全部异常锥、native Cartier及48个17扭点旧读数仍在[open](open.md)和[results](results.md)索引；不重做已否定的两个裸log归一。
 
-## 公开计算与提交
+## 计算、同步与规则读点
 
-原sigma双递推在[run47713237104](https://github.com/Rogerhu12/math-research-public/actions/runs/47713237104)/job146283566618成功；p=13873给h_(p−1)=12667p modp²、G′=603、I_gen=7238。源与stdout哈希见六sigma笔记§6；仅单素校准。
+单p=13873原sigma双递推run47713237104/job146283566618已成功，$J_S=603,I_{\rm gen}=7238$。独立étale quotient脚本run47723796727/job146317294308也成功，原轨迹给同一603；新增两fixed-tame分量及SHA-256的复核回执正在补入固定g稿。题外workflow check-original-etale-orbit-trace.yml只运行该脚本，首轮YAML plain scalar错误已以78e0ee1修复；不提交可重算输出。R1217八rankzero区间run47705671403已成功。
 
-纯整数局部脚本及八曲线纯有理中央L值脚本已在[run 47705671403](https://github.com/Rogerhu12/math-research-public/actions/runs/47705671403) / job146259541169、提交cd9ce993070e4f01374e4599d473ec8534d29871成功。参数、4个SHA-256见R1217及[回执](notes/2026-12-07-original-local-certificate-run.md)；只留脚本和哈希，不提交重算输出。
+真实公开部分稀疏clone/pull最近于2026-12-07 00:33:49 UTC完成：[run47723200229](https://github.com/Rogerhu12/math-research-public/actions/runs/47723200229)/job146315383685。实际快进至9ccb478db01ce0cc22f4c09b090d21567bc6dfc2，与上次已读520282d比较，两README diff为空；.git65MB、本题76MB。根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。下次真实pull不晚于01:33 UTC，可更新notes/source-sync-request.json。
 
-R1215–R1221、全部新笔记和两组公开脚本均已独立推送，具体证明/回执及提交号见链接；索引持续登记。
-
-## 同步与执行环境
-
-真实部分克隆/pull：公开[run47718100990](https://github.com/Rogerhu12/math-research-public/actions/runs/47718100990)/job146299065688于2026-12-06 23:45:37 UTC成功。运行匿名 `git clone --filter=blob:none --sparse --depth=1 --single-branch --branch main`、仅检出本题、fetch已读点22314085f0367be93e36f21e0803386353a1bd10，再 `git pull --ff-only origin main`；实际HEAD为520282d0edaa68bcff8e10322d751d7071e94757。两README的git diff为空，工作树干净；.git为63MB、本题76MB。下次实际pull不晚于2026-12-07 00:45 UTC，可更新notes/source-sync-request.json触发同一workflow。
-
-最新API读点4d949cbfb9f8ea92e7161f175a5f9a68932cbfd7；根/题README blob为b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb，未新增规则。私根blob f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍为“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。
-
-本地终端最近于2026-12-07 00:00 UTC重试仍unavailable，远端git成功不表示本地恢复。API曾在21:14–21:30、22:15–22:30、23:17–23:30 UTC限流，退避后补交。小文本提交以最新main tree和expected-sha非强推；竞态失败后重读、合并、重建到成功。专用同步workflow只读且无令牌落盘，继续用可用JS/公开Actions推进研究。
+私根blob f91824ac60d4bc6180e9920d249caacfde83f714未变；00:32 UTC核QUEUE仍为本会话进行中，领取提交47d8ec01042fda384927f147e40dc948e2c63b32。本地终端00:00重试仍unavailable；远端git成功不表示本地恢复。API曾四次限流，最近00:15–00:30统一退避后补交；提交按最新main tree和expected-sha非强推，竞态重读重建到成功。
