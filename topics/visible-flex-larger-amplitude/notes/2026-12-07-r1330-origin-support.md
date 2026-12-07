@@ -1,0 +1,29 @@
+# Ordinary radial projection of the full R1330 sphere
+
+Let $X_h$ denote the marked closed sphere with physical specification `c61fc5b8` from [R1330](../results/R1330-an-opposite-transverse-roll-with-a-certified-thick-one-ppm-collar.md). Each outward unit normal satisfies $X_h\cdot\nu_h>1/10$. In particular $X_h/|X_h|$ is a diffeomorphism onto the standard sphere. This concerns the actual Cartesian core and its negative transverse roll, which enter after the earlier positive scalar multiplier constructions.
+
+On each native north quadrant interval let $N=X_u\times X_t$. The test evaluates $X\cdot N-(1/10)\sqrt{N\cdot N}$ with the R1328 outward interval arithmetic. It first requires a positive lower bound for the sum of the component squares of $N$. The sign agrees with the exterior orientation on the true positive polar rim, where the normal has positive axial component. Local subdivision or the original mean-value enclosure certifies each entire rectangle. The test retains every Cartesian correction to the raw core and uses the actual roll sign, original metric radius in the transverse activation threshold, and original physical gate $[199/200,9971/10000]$ when blending the developed coordinates.
+
+The SHA-256 inputs are `d84ba30358da84240c11ca7b5afc31a6d7479325e881fde3dbe5f46a7e8747a1` for the raw Cartesian packet and `03eed60fe7cdffa2c74337872e568d25c65c1749c585430724dadceba470c07e` for the joint material packet. All 308 raw radial intervals are tested on 256 closed angle cells each. The physical gate vanishes for $t<.992$, using $v_t>.671$, $v(1,u)=1$. All ten remaining joint intervals 1062–1071 are checked on the same 256 closed angles. A joint box whose upper material latitude is below the gate uses the established raw bound. Thus raw and signed tests together cover the actual complete shoulder. Coordinate reflections about planes through the origin preserve the oriented unit support; the material angle reparametrization at each time preserves the bare image.
+
+The true polar disk has $\rho=2990671627551/35184372088832<.086$, and the transverse threshold exceeds $\rho$. The primary cylinder roll has tilt $|\theta|<.031$, its axial position is at least $p-.086(.031)$, and $|z|<.086$ in the roll plane. Since $p>1.047$, $\nu_x\ge1-.031^2/2$ and $|\nu_z|<.031$, the support exceeds $(1.047-.086(.031))(1-.031^2/2)-.086(.031)>1.04$. On the moving marked patch, $x\ge p-10^{-8}$, the transverse radius is below $.01$, and the slope is below $.0000271$ by [R1311](../results/R1311-strict-thickness-diameter-and-visible-material-motion-on-the-2228-sphere.md). The corresponding lower bound is $(p-10^{-8})/\sqrt{1+.0000271^2}-.01(.0000271)>1.046$, uniform over the rigid rotations of the marks. These estimates include the disk centers in smooth Cartesian charts.
+
+The support bound gives $|X_h|>0$. The differential of $x\mapsto x/|x|$ restricts invertibly to each surface tangent plane since its kernel is the radial line and $X_h\cdot\nu_h>0$. A local diffeomorphism from a compact connected sphere onto its open and closed image in $S^2$ is a covering. Simple connectivity of $S^2$ gives one sheet. For any positive $C^2$ scalar $b_h$ on the sphere and any material diffeomorphism $\chi_h$, the radial projection of $(b_hX_h)\circ\chi_h$ equals $(X_h/|X_h|)\circ\chi_h$. The corrected map therefore embeds the entire closed sphere. At the seams this statement uses a globally $C^2$ scalar and the identified material charts. A thickness or common-metric conclusion for the correction requires its own bound.
+
+The source uses the same directed trigonometric evaluations and Bernstein/Taylor interval arithmetic as the archived physical geometry validators. Its raw support rows use local radial coordinates scaled separately on every packet piece; their printed lower bounds have that scale. The geometric inequality stated above is in outward *unit* normals.
+
+In a complete run with three raw workers the 78,848 raw boxes all passed at depth zero. The smallest scaled raw lower bound was $7.789817022878847\,10^{-20}$. The ten signed joint intervals took 2,942 boxes and 2,751 leaves, with maximum depth one and smallest active scaled lower bound $3.5473901584099315\,10^{-6}$. Intervals 1062 through 1065 lie entirely in the raw subdomain. The machine summary has SHA-256 `debf1156714383660866c086f60b86664eb4489edbce8914bf86a504e4e1e0f8` and the signed splice stdout has SHA-256 `14dc48d67374f8b2fe1c254241e01642baa51767671c5e703e6b2326efc36792`.
+
+The archived code dependencies all lie in `topics/visible-flex-larger-amplitude/computations`. They are `c9e73f4a_cartesian_bound.cpp`, `c9e73f4a_curvature_bound.cpp`, `c9e73f4a_global_gram_bound.cpp`, `199e704e_normal_opposite.py`, `199e704e_construction_bound.cpp`, and `199e704e_normal_developed.cpp`. The driver checks the first four digests directly, and the authenticated opposite-roll module checks the latter two. The local SHA-256 of the driver is `939ec3595905b58470bf1765f5a0cad5aa59963194cf3eb42fceabecff83c729`.
+
+Starting from the original 17 verified files in `INPUTS`, the public parent-regeneration and spatial-verification workflows use the following three stages. The packet writer also takes the material code from the archived runtime and upstream source tree on `PYTHONPATH`; use the workflow's pinned imports and versions. The partition must hash to `9adea0f6157ff2e446adeb092e6f0174787b30125fa9b6d0b81f2c5fc4d74995` and the arc table to `d984cbcb973b02a0102c082aede6c586bf49bbc55fc533eef2fcbdbaaceea4a3`.
+
+```sh
+python 199e704e_normal_flat_packet.py INPUTS INPUTS/state-1.npz INPUTS/physical.npz PACKETS/body.packet PACKETS/partition.json
+python c9e73f4a_waist_arc_table.py INPUTS/collar.json --out PACKETS/arc.json
+python 199e704e_normal_material.py INPUTS PACKETS/partition.json PACKETS/arc.json PACKETS/material.packet --scope PACKETS/scope.json
+```
+
+```sh
+python r1330_origin_support.py both COMPUTATIONS BUILD PACKETS --jobs 3
+```

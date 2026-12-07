@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1377](results/R1377-a-macroscopic-radial-correction-with-a-global-material-chart.md)：**已证同一实际新径向图的宏幅、全时嵌入与reach**。a072ec完整双材料坐标全域可逆、同新g全域正，真实原点支撑及新283332箱Q/曲率核给D<2.569258461、reach≥.256926、材料>.2017D和δE>0；五完整源与零初值重放公开。其三独立网Gram仍约.003807，未付共同等距和固定g精化。
+
 - [开放时间两真实角计算](notes/2026-12-07-r1330-open-time-two-coordinates.md)：R1330纯物角有限时间阶即使在任意开段也限制共同g角频带；完整证明给连续开段sinc消元、联合镜约束和混合材料角的实际世界修正空间。延用R1370周期规则，不另占结果号；未称已构造合格宏幅族。
 
 - [R1376](results/R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md)：**已证同一ppm有限钟的全部时间reach≥.275**：原ce3世界的完整8192×128角径盒给D<2.749994、曲率<3.62；全短双法弦208842节点遍历，未决0。root完整独审并原生重生两核，同值exit0。与R1373/74确为同物体，可合并共同g、全嵌入、正像差和厚度；材料全时<.01015D仍排宏幅，8ce4后继不借此证。
@@ -14,7 +16,7 @@
 
 - [R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md)：**已证同一ppm有限钟的全时嵌入与正像差**：原ce3世界的8192连续子午格及全部角时波给全时嵌入；精确体积差约6.0272e−10排含反射像同余。同时严格证全相位材料比<.01015，不能达宏幅。R1373另补真正同e75度量校正后的全域Gram<6.15537e−7及公共冷证书实收；不同word不互移几何证明。
 
-- [R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md)：**已证同一完整有限钟的全域共同度量误差**：实际ce3…闭解析环面电影对同一canonical e75…度量全点全时Gram<7.56243e−7；root独立2048盒核得8.32110e−7，目标全域λmin≥.061460359610790且完整Isom有限。当前物面全时浸入；宏幅、全reach及原容差精化未付。给全冷输入、精确系数/连续盒核及真正冻结整个g的后续求解器。
+- [R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md)：**已证同一完整有限钟的全域共同度量误差**：实际ce3…闭解析环面电影对同一canonical e75…度量全点全时Gram<7.56243e−7；root独立2048盒核得8.32110e−7，目标全域λmin≥.061460359610790且完整Isom有限。原物面全时几何见R1374/76且材料不足；公共同完整g真加密128×6×3后继17a6现全域Gram<2.674e−9，仍未到原约1e−11，不移旧物面几何。给全冷源与全度量固定求解器。
 
 - [R1372](results/R1372-certified-eight-label-budget-for-mirrored-strong-caps.md)：**已证同强帽八标预算**：精确R1368帽及其c≥.806平镜副本在四分材料相移下，全E3八标minimax>.79730462346330；真闭延拓若D≤3.555即可得>.2242D，无需腰椭圆承担宏幅。两真实射线高度用原有向核新积分，根独立实跑；共同g闭肩、全体reach/像变仍未付。
 
