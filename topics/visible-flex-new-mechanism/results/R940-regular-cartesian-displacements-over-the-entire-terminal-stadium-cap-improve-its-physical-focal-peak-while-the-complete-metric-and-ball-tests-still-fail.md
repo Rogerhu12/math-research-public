@@ -1,0 +1,26 @@
+# Three smooth Cartesian displacements on the entire terminal stadium cap
+
+At phase $.95$ on the $.18$ stadium reference, a three-component spatial displacement reduced the largest sampled absolute principal curvature from $44.05004$ to $7.02745$. The final maximum relative metric error was $3.120134$. The same cut-transition block attained both maxima. The candidate fails the requested one-part-per-million metric tolerance, the local curvature bound, and the sampled rolling-ball tests.
+
+## Material coordinates and physical test
+
+The initial reference contains the complete return, the ordinary chart on the cut cap, extra samples from both physical cut transitions, and the regular Cartesian pole chart. These four blocks contain $104832$, $31104$, $3402$ and $361$ labels. The original stadium belt is preserved. The computation reads its retained phase-$.95$ physical jets at the specified material phase $.32$. On the 384 collar labels it evaluates the full source Fourier field on the least-common-multiple grid before restriction. A quintic Hermite function of the angular label repairs the three radial traces in the comparison map. On these 384 labels the largest residual among the six physical jets fell from $.001096312$ to $2.23\,10^{-16}$. Agreement between these labels would require the complete angular traces of the initial embedding and the updated surface.
+
+Let $\xi$ be the regular stereographic coordinate of the undeformed cap. The two successive displacement spaces have 291 and 675 scalar Cartesian coefficients. Their three components are independent. Each spatial basis function is multiplied by a cutoff whose value and first two derivatives vanish on the hard edge. The cumulative map, its first two derivatives, and its outward physical normal are retained after each stage. If $E$ contains the two reference tangent vectors as rows, the metric test uses $G_0=EE^T$ and the actual relative variation $G_0^{-1/2}(G-G_0)G_0^{-1/2}$ up to orthogonal conjugacy. The measured errors on the undeformed field were zero on all 139699 labels.
+
+Every accepted full-field update must retain both positive area and positive $Y\cdot(Y_1\mathbin{\times}Y_2)$ at every retained label. The working objective includes the three metric coefficients, both actual second-form focal inequalities at radius $.94634$, positive-cap outward second-form sign, radial support, the material-path inequalities, and signed squared ball excesses. Each of six stages takes 60 quasi-Newton iterations on its current working set. One coarse trial required a half step when all labels were checked. At the final fine stage the minima of the signed triple product and the area were $.40963580$ and $.33063445$. These are numerical checks on the saved spatial labels.
+
+| Physical block | Baseline maximum relative metric error | Coarse error | Fine error | Baseline peak absolute curvature | Fine peak absolute curvature | Fine minimum radial support |
+|---|---:|---:|---:|---:|---:|---:|
+| Return | 4.377021 | 1.539505 | .757291 | 6.383343 | 2.162037 | .542827 |
+| Ordinary cap | 2.345909 | 2.178809 | 1.894154 | 23.369742 | 3.208366 | .612561 |
+| Actual cut transitions | 1.644962 | 2.157754 | 3.120134 | 44.050039 | 7.027447 | .333101 |
+| Cartesian pole chart | .814141 | .260497 | .041141 | 2.550263 | .189341 | 3.569156 |
+
+The independent signed checks used 48132 upper, reflected and hard sites. The fine outer, inner, and opposite-side minima were $-.2211262$, $-.2471249$, and $-.5054674$. The pole radius was $3.8381568$, above the independent $3.796$ necessary cap for this input. The maximum directional-path excess was $.412084$ on the fine working set. The source and whole two-jet fields permit independent checks of these failures. They leave open other placements, reference metrics, spatial bases, hard trajectories and the exact common-metric construction.
+
+## Reproduction
+
+[Physical solver](../scripts/r940_fit_three_true_cartesian_displacement_fields_over_the_entire_smooth_terminal_stadium_return_and_asymmetric_cap.py), [exact input](../computations/r940-refine-the-entire-terminal-stadium-embedding-with-physical-cartesian-vector-fields-on-the-smooth-frozen-reference.json), [whole material-path test](R940-hard-projected-directions-constrain-the-entire-terminal-radial-field-on-every-material-path-through-the-asymmetric-stadium-cap.md), and [earlier triangulations of the same reference](R940-two-complete-cartesian-triangulations-of-the-terminal-stadium-return-and-cap-retain-the-hard-rim-and-measure-the-smooth-reference-error.md).
+
+The successful [run 47720598522](https://github.com/Rogerhu12/math-research-public/actions/runs/47720598522) used job 146307121568, source blob `0247a282a18a4b8ac8a602fe4e1699ace4f0636d`, and input commit `56575c494f0c87c28cb5e4263ae7e51a86349305`. Artifact 16017101844 contains 83405705 bytes with SHA-256 `e25bc4c8c3a42bc6df22275f4d584093a7ab3398f3e8bb789dd8d6fb2597dbb6`. Files `complete-actual-world-vector-displacement-0.18.npz` and `complete-actual-world-vector-displacement-0.115.npz` contain the actual six jets and physical normals. The preceding attempt 47720234716 reached an almost collapsed sampled patch. Its directional derivative check halted the solve. This report uses the subsequent full-label area and orientation constraints.
