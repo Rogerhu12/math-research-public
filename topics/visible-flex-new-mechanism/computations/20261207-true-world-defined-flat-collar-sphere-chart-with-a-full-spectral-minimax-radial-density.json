@@ -1,6 +1,6 @@
 {
-  "source_script": "scripts/r940_build_a_true_world_defined_flat_collar_sphere_chart_and_balance_its_full_spectral_metric.py",
-  "source_git_blob": "7a3224834b6ffb14930a041cc86908628d37ea79",
+  "source_script": "scripts/r940_choose_the_world_height_from_all_actual_orientation_pencil_inequalities_before_fitting_the_two_metric_extremes.py",
+  "source_git_blob": "82068c7a9a256333caeb7c109b47228a060f0983",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -13,7 +13,8 @@
     "scripts/joint_carrier_solve.py": "3e725b2359d33adf485660e22fb580576378473c",
     "scripts/joint_log_metric.py": "711a5b6f678b8c4424eeeac0a4856c39dd074725",
     "scripts/seat_seed.py": "4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6",
-    "scripts/changed_waist.py": "06513a039116f13dcff0027d2ffaf6d962056120"
+    "scripts/changed_waist.py": "06513a039116f13dcff0027d2ffaf6d962056120",
+    "scripts/world_chart.py": "7a3224834b6ffb14930a041cc86908628d37ea79"
   },
   "restore": [
     {
@@ -32,18 +33,10 @@
   "radial_new_constraints": 128,
   "radial_exchange_tolerance": 2e-7,
   "radial_coefficient_box": 50,
-  "vertical_warp_candidates": [
-    0,
-    0.1,
-    0.3
-  ],
-  "stop_after_first_positive_world_chart": true,
-  "scope": "A new true C2 sphere chart is defined directly by world position, preserving the literal entire arclength hard collar and regular poles. It replaces the strong-axis row clock which generated the resolved weak-axis compressive layer. Two actual planar diffeomorphisms, one angular and one logarithmic radial, followed by actual world height and normalization define all six jets. No physical carrier or old coordinate solve is repeated. A full 498434-point sixteen-variable minimax log-density linear program balances both relative metric eigenvalue extremes by constraint generation. Finite chart checks and this finite minimax are explicitly not a continuum certificate. The same unique push asks the joined-cap atlas job to recover prior retained fields and compute only missing whole data.",
-  "execution_recovery": {
-    "prior_trigger_commits": [
-      "690224390c5241270e2a90be4dd089b2f91541ab"
-    ],
-    "last_explicit_absence_check_utc": "2026-12-07 16:05:09 UTC",
-    "reason": "The exact original head was read three times and has no registered native run. The active old workflow and correct committed path were checked. This dedicated two-job host restores any late registered completed fields before computing only missing mathematics. Mathematical input and coefficients are unchanged."
-  }
+  "scope": "The original three completed world-height candidates all failed the actual sphere orientation gate and were not passed to metric fitting. This new construction derives the exact raw orientation pencil A + (f/f') B at every actual point and solves its full scalar monotone inequalities for one height coefficient, rather than retrying the three old charts. It then evaluates only that new complete six-jet chart, audits the pencil against its actual normalized Jacobian, and fits both spectral ends by the full finite radial minimax program if positive. Every newly produced field is retained, including an unresolved orientation field. The whole physical carrier is unchanged. Finite floating exchange gaps are not directed-arithmetic or continuum certificates. The companion atlas job is skipped for this independent continuation.",
+  "relative_orientation_pencil_margin": 0.002,
+  "maximum_height_coefficient": 8,
+  "height_bisection_steps": 58,
+  "height_extra_fraction": 0.01,
+  "height_extra_absolute": 0.000001
 }
