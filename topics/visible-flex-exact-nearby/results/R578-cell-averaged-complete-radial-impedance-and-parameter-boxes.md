@@ -133,3 +133,76 @@ All four jobs made a real partial clone and pull, read both README identities an
 The complete ordered JSON result plus one LF is 48703 bytes, with SHA-256
 **374d550a759116ccaf1b8d847d19252110d020ed5a5dede566ad946d1960b255**.
 It includes all 128 box inequalities, both comparison derivative ranges and each spatial error. Regenerable lists and full outputs are not committed. The source, parameters, run identities and digest determine them.
+
+
+## Complete caps using the averaged envelope
+
+The scalar envelope is now inserted into the **complete** R556 two-cap
+operator. This is a new north radial summand calculation, not a replay of
+the south calculation or of the previously paid nonradial terms.
+
+The source is
+`../notes/2026-12-07-e68bc6c3-R578-averaged-complete-caps.mjs`,
+pushed at `71adb5818869cff0620e85560f5569123990ed2b`.
+Its four retained inputs are the weighted continuation table, the
+192-box direct Riccati output, the complete 128-box averaged output above,
+and the complete three-lines cap output
+`8c02ee182968a83ce5c5a0ff6f198bb7a26f0a673095e326d70b2c986ca669c6`.
+All refer to state
+`27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203`.
+The earlier three-lines proof is
+`835b60381825fca54897e57742a9082e7c4554a0`,
+`notes/2026-12-07-e68bc6c3-R557-three-lines-complete-caps.md`.
+The finite-annulus source at
+`1d9e2bc86eaaf323147e6be4c5fe2854ba6f32c3` is used without a change to its inequalities.
+
+For each north cutoff, replace its radial form bound by the smaller of
+the recorded radial bound and the new finite-annulus bound with
+`averagedFiniteTail`. The suffix envelope covers every real spectral
+parameter; all finite Sturm blocks, their complete derivative recurrences,
+and the infinite continuation above each chosen terminal annulus are
+included. For an unequal pair of cutoffs, replace only the factored radial
+term by the square root of the product of the new two radial bounds.
+The old complete bounds are sums of these precise Q160 radial terms and
+the already established nonradial terms. Thus subtracting the identical
+recorded radial term and adding the new one is an algebraic replacement
+inside a proved upper bound. It assumes neither cancellation between
+different operators nor an estimate on a diagonal Fourier truncation.
+The code requires each resulting nonradial remainder to be nonnegative.
+
+Strict outward upper bounds on the whole cap operators are:
+
+| cutoff J | south, complete | north, radial | north, complete |
+|---:|---:|---:|---:|
+|16384|12.414845737|214.788679839|227.373461685|
+|24576|7.033758344|91.129300957|98.194373132|
+|26624|6.285729842|68.622335728|74.953624010|
+|28672|5.671659849|55.152884009|60.882992541|
+|32768|4.731663850|34.570056165|39.379324282|
+|65536|1.985422750|5.482307712|7.619451357|
+|131072|.951490278|.944675630|2.088698685|
+|1125899906842624|.000176582941|.000337941411|.000394697941|
+
+For $H=2^{50}$, the complete unequal north $H,L$ blocks have the
+following strict upper bounds; the source retains the already proved
+south unequal bounds verbatim.
+
+| L | complete north H,L block |
+|---:|---:|
+|16384|.288754353858|
+|24576|.189934890737|
+|26624|.165954680025|
+|28672|.149523291645|
+|32768|.119987232012|
+|65536|.050978072177|
+|131072|.023712803137|
+
+The single new assembled output, JSON followed by LF, has 9301 bytes and
+SHA-256
+`182c5babab7f84424e557250070318c7229d59a2da361ef82983dd5e00625e8b`.
+Only its source and this short proof receipt are committed. The calculation
+does not claim that a later nonlinear point inherits every nonradial
+coefficient: transfer to that point requires its own root, label, potential,
+and coefficient bounds. In particular, this complete-cap improvement
+alone does not eliminate the finite middle block or prove the final
+closed isometric family.
