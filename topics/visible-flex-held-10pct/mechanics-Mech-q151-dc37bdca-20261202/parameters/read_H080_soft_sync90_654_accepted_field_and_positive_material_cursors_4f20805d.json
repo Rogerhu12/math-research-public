@@ -1,0 +1,43 @@
+{
+  "original_entry": [
+    "scripts/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+    "bee0a6fa856b6272e9814ba774e2d5bf23f79cb04574217b5833a6eaeb302ef0"
+  ],
+  "original_plan": [
+    "parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.json",
+    "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db"
+  ],
+  "original_resume": [
+    "parameters/contact_H080_soft_sync90_resume_the_signed_three_column_basis_and_its_two_initial_material_rules_4f20805d.json",
+    "3d4c4b10cd31f5d7a023b6b2416a38107f8437616cf651021e7ed2773005ae2a"
+  ],
+  "original_job": [
+    "parameters/contact_H080_soft_sync90_resume_the_signed_three_column_basis_and_its_two_initial_material_rules_4f20805d_job.json",
+    "bd96bd04f181508af5c994dd00e696aefa47bdfa01b2133f227003eff629996a"
+  ],
+  "reader_dependencies": [
+    [
+      "scripts/read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+      "972769f39ec4028802e2cf3a766ceb3eb32a2fd28804a0d994c53bc5e3413059"
+    ],
+    [
+      "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+      "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+    ]
+  ],
+  "expected_execution": [
+    47841377866,
+    146705763014,
+    "48543ac9bb6c158f83c57cd318d532c8d0aec2d5"
+  ],
+  "reader_case": "read-H080-soft-sync90-654-accepted-field-and-positive-material-cursors",
+  "archive": {
+    "run_id": 47841377866,
+    "job_id": 146705763014,
+    "source_commit": "48543ac9bb6c158f83c57cd318d532c8d0aec2d5",
+    "archive_id": 16094144953,
+    "archive_name": "q151-extension-47841377866-1-H080-soft-sync90-continue-the-signed-three-column-curvature-basis",
+    "archive_bytes": 1164613,
+    "archive_sha256": "fd67b0baa66b3405a04d5cc0e3dc8310326ae9f891d69f1ac2a2d37af4b8dda5"
+  }
+}

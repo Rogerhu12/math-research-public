@@ -1,23 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "416: compare serial and two isolated processes on four original uniform-material tiles of the saved H040/free75 unaccepted trial; measure exact output equality, ordered sums, memory and elapsed time without accepting a physical step.",
+  "purpose": "428: receive the actual seven accepted H080 soft/sync90 curvature fields and its current positive-material trial from run 47841377866; preserve the original field, force, direction, partial tile and span identities without new quadrature.",
   "jobs": [
     {
-      "name": "benchmark-four-original-H040-free75-unaccepted-trial-material-tiles",
-      "script": "benchmark_H040_fixed_free75_four_original_material_tiles_after_the_813_tile_cursor_4f20805d.py",
+      "name": "read-H080-soft-sync90-654-accepted-field-and-positive-material-cursors",
+      "script": "read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
       "args": [
-        "--request",
-        "{task}/parameters/benchmark_H040_fixed_free75_four_original_material_tiles_after_the_813_tile_cursor_4f20805d.json",
-        "--request-sha",
-        "d69247890daee9ebcb58cef64571eff8ff17353571d70614ddd4583255d91239",
-        "--cache",
-        "{cache}",
+        "--plan",
+        "{task}/parameters/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.json",
+        "--plan-sha256",
+        "bb82de1e27c9393c0421fa6180ee0926a87f131bc21a9c59cd7e1fb75b6d8322",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "60"
+        "{out}"
       ]
     }
   ]
