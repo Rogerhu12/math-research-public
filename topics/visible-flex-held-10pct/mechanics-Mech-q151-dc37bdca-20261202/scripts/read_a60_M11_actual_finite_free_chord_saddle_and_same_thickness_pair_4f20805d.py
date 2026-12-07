@@ -40,7 +40,8 @@ def receive(a, p, physical):
             members = {}
             def copy(name):
                 data, doc = ordinary.document(z,name)
-                ordinary.save(a.out/name,data)
+                if name in (MAIN,'incomplete.json'):
+                    ordinary.save(a.out/name,data)
                 members[name] = {'bytes':len(data),'sha256':ordinary.digest(data)}
                 return doc
             identity = copy('identity.json')
