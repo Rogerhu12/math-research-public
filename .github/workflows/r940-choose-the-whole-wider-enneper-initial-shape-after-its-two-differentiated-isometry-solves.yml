@@ -1,0 +1,33 @@
+name: Move the wider Enneper complete initial shape after both velocity projection solves
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-wider-enneper-true-initial-and-outer-shape-with-two-projected-velocity-orders-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47780029470
+          name: actual-broad-Enneper-wider-entropy-shape-reference-47780029470-1
+          github-token: ${{ github.token }}
+          path: actual
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_choose_the_whole_enneper_reference_metric_with_both_projected_time_derivatives_and_registered_marker_displacements.py actual out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-wide-Enneper-initial-shapes-velocities-and-accelerations
+          path: out
