@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**尚未完成：全部
 
 ## 最新正式结论
 
+- **R2076：完整三初旋转的两低标记一致窗**：[R2076](results/R2076-uniform-conductor-windows-for-the-full-three-primary-rotation-and-two-low-marks.md)。原K=k₂=M，L=3^{v₃(p+1)}、实际满ρ，Ω=χ₂^aχ_J^bρ^{±1}满且Ω₂或Ω₃平：所有L统一，任意分母fΩ≤p^{3/4−ε}全排；fΩ≤p^{1−ε}给arch≤p^{2−ε/4}log²p，整数窗近线性。联合Hecke/deck整数格同时付系数域次数，两反射Linnik的T_r²−(r+1)²消真挠且不损L；全部源周期按Belyi度≤Cp³支付。没有从低低f小推fΩ小，也未全排两个小处均野的Ω。
+
+R2075已成功860b28323ffe05547a812e391e8aabe8f3894217。
+
 - **R2075：两个原低阶三次比较的导子窗**：[R2075](results/R2075-first-prime-exclusions-for-the-two-original-low-division-comparisons.md)。原K=k₂=M，θ=χ₂χ_J^{±1}两真实非平比较（即M∛U、M∛V，U+V=16）：θ₂或θ₃有一处平时，任意分母f≤p^{3/4−ε}全排；θp非平时即使2、3均野，任意分母f≤p^{1/3−ε}全排。全部适配型的整J窗均为f≤p^{1−ε}。Hamilton–Hurwitz真野三c≤2、54倍挠及原2-old额外a_{n/4}逐项支付；两处均野且θp平和超大导子仍开。
 
 - **R2074：任意原K的裸三次角色整性窗**：[R2074](results/R2074-integrality-windows-for-the-bare-cubic-character-over-every-original-cartan-field.md)。非立方且三进立方的原J、真实裸θ：两取向θ与θ(ε_K∘Norm)的F=max(f,f′)≤p^{3/4−ε}迫整；仅偶型即给全部p、任意K且无D限制的f≤p^{2/3−ε}迫整。奇型在HK真实下降为A_g^{ε_K}(H)的θ部分；同q八个Möbius交换子迫单parity支撑≥c p^{1/3}。接R2070整数D_K^{3/4}f≥p^{1−o}，全有理fD_K≥p^{3/4−o}；未全排大D或大导子。
@@ -29,7 +33,7 @@ R2074成功68ec2e209ed4a8f1228686994a3bf5dd5d23d4af，按提交逐字回读blob7
 ## 当前续做与未审源
 
 1. 裸二角色161f1a753e31e54f2535f8aa88bdbaec44d72101及扩展0aec833d58b4b338a96097617c249edb60608a70，root全文主证明已核；两Linnik多项式消原六次域全部挠、原短格arch接口已付。但正在严查覆盖去重：Gaussian两谱窗由新全I_p消费者a473d0c9严格包含；共域2ram的整性早R1947，非立方又须先用R2042排。不得将旧范围计新，不急于正式编号。
-2. height完整三初旋转ρ阶L=3^{v₃(p+1)}与两原小角的Ω=χ₂^aχ_J^bρ^{±1}源 **947f96a1e643d45b5a8a9ac3fdda33bbae9deb31**，root已全文。若Ω₂或Ω₃平，整性fΩ3/4，§5联合Hecke/deck整迹、两反射Linnik ES和全源周期付近线性整数窗，拟正式；真原点的fΩ与原低低f不能互换。
+2. height完整三初旋转947f全稿已正式R2076，见上。明确其近线性窗只界arch；全有理排除来自原fΩ3/4整性与同一CM下界。
 3. height高L物理缺线补稿 **c17f8e8c4584e7196fd81f6ba6877680ca333254**，notes/2026-12-07-the-missing-physical-eigenlines-for-the-full-three-primary-rotation.md，root待全文。真Ω₃野且β=Ωp不等物理κ±时两积分窗；特别9|p+1且3∤v_pJ的低低盲型候选，尚不据未审正文删支。
 4. global两真立方torus新稿 **c5636802e64716eefaf01cebf6588ebe9521cf7d**（原K、3ram）及 **41a121fba262cf5e4367edd39e174ee70414bffa**（真三号K₃、3ram），root待全文；height/kummer已交叉核。global继续两商3未歧及全部非立方原输入，不以局部根负停题。
 5. 原四旋转相对单位blob a89a7da5d819bb56f5b0186c2dbab6767bafedbe根全文核，待正式；K=i,p7mod8的四次域相对类数必要界不是绝对p界。双原三导子/野三分母3bdd5e21根核，需按R2070/71更新旧三平门。

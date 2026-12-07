@@ -112,3 +112,14 @@ R2073正文于05:35通过实际git show逐字核验，blob f17c4304be35c763e86b6
 
 
 R2074正式成功68ec2e209ed4a8f1228686994a3bf5dd5d23d4af，已按提交逐字核正文（blob7973b3dd4542f5431db01cc0affcaa0a4626ffe2）。kummer05:52:05 UTC实际独立稀疏本pull --rebase fast-forward至该头，两README blobs不变，覆盖其05:47 Contents409后未完成的CLI恢复。私QUEUE在05:48实际pull头9480db08bd0ce6f0de8cea29583da4094f8cef95再读，blob eff862edee6a40a7f1cda2b0b07516b23ec0398e，仍为本会话进行中。
+
+
+## 2026-12-07 — R2076：完整三初角色、联合整迹及两反射消挠
+
+- **R2076：完整三初旋转的两低标记一致窗**：[R2076](results/R2076-uniform-conductor-windows-for-the-full-three-primary-rotation-and-two-low-marks.md)。原K=k₂=M，L=3^{v₃(p+1)}、实际满ρ，Ω=χ₂^aχ_J^bρ^{±1}满且Ω₂或Ω₃平：所有L统一，任意分母fΩ≤p^{3/4−ε}全排；fΩ≤p^{1−ε}给arch≤p^{2−ε/4}log²p，整数窗近线性。联合Hecke/deck整数格同时付系数域次数，两反射Linnik的T_r²−(r+1)²消真挠且不损L；全部源周期按Belyi度≤Cp³支付。没有从低低f小推fΩ小，也未全排两个小处均野的Ω。
+
+冻结947f96a1e643d45b5a8a9ac3fdda33bbae9deb31、blob a645839a0c8fb4be03b8c4505041f3f0ebf13652全文根审。有限处指定g/Ω联合嵌入并保同q、同尖与任κ Hadamard；复端F_D、F_L的无交使md未知量与d(m−k)坏槽同时计度，整范数的离散性用于真正Galois闭包。root独核两个−1 mod6p反射素数的Frob²、diamond−1标量、两U消全部挠及Deligne非零；源Jac整周期付μ≤Cp³。只主张arch近线性窗，不误称完整有理height。CST(2.1)、§3A Lem3.1刊本原页及Xylouris Th1.1 pp65–66已直接读。
+
+R2075已成功860b28323ffe05547a812e391e8aabe8f3894217；裸二候选继续查重，Gaussian和2歧旧窗不重复计新增。后续高L物理缺线、两原cube torus待根全文，不据未审稿改开放量词。
+
+R2075正文已按860b2832逐字回读一致，blob ca51f94ccac3e81fa97e19d0c43e8a209ea3a3a9。
