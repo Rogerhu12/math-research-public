@@ -1,0 +1,8 @@
+{
+  "source_commit": "06230dc6887992b5861bcd5a8ab6b8012bee6271",
+  "retained_current_manifest": "results/runs/47727462130/extension-1-read-H020-fixed-free-actual-90-selected-state-and-source-comparisons/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 47954,
+  "tracked_directory_before_bytes": 199836881,
+  "registry_sha256": "5a9f98cf15bbbabc5762a3a7195d3c21007c4a2993a9474108befa50dd193d35"
+}
