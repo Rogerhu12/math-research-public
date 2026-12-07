@@ -1,0 +1,25 @@
+{
+  "source": "9929f1f8c7c240ceb992137d388964678a4098a5",
+  "original_return": 16005963481,
+  "actual_rim_operator": 16018929687,
+  "retained_hard_variations": 16018181562,
+  "base_geometry": "Strong asymmetric plane-cut stadium, initial phase, d=.18, upper return y=.30..1.34",
+  "stage_basis": [
+    [
+      9,
+      24,
+      5
+    ],
+    [
+      15,
+      48,
+      8
+    ],
+    [
+      20,
+      72,
+      10
+    ]
+  ],
+  "physical_boundary": "Genuine hard Cauchy lower trace and an exactly inextensible cylindrical upper trace through the verified original 64-point cap response. No continuum cap extension inferred."
+}
