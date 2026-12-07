@@ -188,3 +188,53 @@ Indeed expanding the two factors \(1+\mathbf1_{\ell\mid us}\) in (10) gives the 
 The Fourier indices in (11) are \(517q,11q,517,11\). For any fixed nontrivial complex character of \(C_{p^j}\) substituted for the group character underlying \(\nu_q\), the series \(F,G\) are 11-depleted weight-one Dirichlet Eisenstein series in their positive-coefficient normalization. In each pair of divisor characters their parity product is odd, because precisely one factor carries the odd character at 47, while \(\lambda\) and the \(q\)-character are even. The standard Eisenstein coefficients in weight one are the Dirichlet divisor convolutions written above. Depletion at 11 removes all coefficients of indices divisible by 11 and the constant term, so no Eisenstein constant term has been discarded from the product in (11). The finite-ring identity (11) is proved by (10) and divisor algebra directly, without an integral specialization of characterwise period factors.
 
 The two terms with indices \(517,11\) use only finitely many divisor inputs. The other two indices and the character at \(q\) still vary. No nonzero evaluation of (11) for infinitely many distinct \(p\) follows from the two fixed indices.
+
+## 8. The entire combination lies on the single level-eleven cuspidal line
+
+There is an exact description at every Fourier index, including those divisible by \(11,47,q\). It also specifies what depends on \(q\) after passage to the fixed line. Work first in the characteristic-zero group ring of \(C=C_{p^j}\), replacing the truncated character \((1+T)^{k(x)}\) on \(q\)-units by the group element \(\sigma^{k(x)}\). Call \(\mathcal H_n\) the following group-ring coefficient: take one quarter of the double sum over the characters and directions in (11), replace each index \(M_*/d'\) by \(nM_*/d'\), and omit \(C\chi(11q)\) and coefficient extraction in \(T\). Then
+\[
+                    \mathcal H_n=a_n(A)\mathcal H_1\qquad(n\ge1).
+ \tag{12}
+\]
+Thus the \(q\)-dependent group-ring series \(\sum_n\mathcal H_n z^n\) is precisely the fixed newform \(f\) multiplied by \(\mathcal H_1\). The original \(B\) reads a degree-two coefficient of that multiplier. We give a direct calculation that avoids inverses of finite group orders or characterwise normalization of a trace operator.
+
+Fix a nontrivial complex character \(\tau\) of \(C\), viewed as a primitive Dirichlet character modulo \(q\). The character \(\eta=\chi\tau\) is primitive odd of conductor \(f_0=47q\). For \(m\) a multiple of this conductor let
+\[
+             P_m(\eta)=\sum_{x\bmod m,\ (x,m)=1}\eta(x)m_A^-(x/m).
+\]
+At index \(nM_*\), the derivation of (10)–(11) gives exactly the crossing sum with primitive conditions at \(11,47,q\), leaving possible common divisors at primes dividing \(n\) away from \(11f_0\). In particular the identity \(1_{\ell\mid us}\) used for (11) needs only \(\ell\mid nM_*\), and remains valid at arbitrary multiplicity. Let \(d_1=(s,t)\) and \(d_2=(u,v)\) for a remaining term. These integers are prime to \(11f_0\), and their product divides \(n\). On dividing the two pairs by their respective gcd, the positive variables become primitive pairs at denominator \(nM_*/(d_1d_2)\). The crossing weight depends on \(t/s\bmod11\), so is unchanged. The two residue evaluations (6) scale by \(d_2/d_1\). Conversely every such reduced primitive tuple lifts uniquely for those two gcd values. The denominator after reduction is still a multiple of 11, so the endpoint term vanishes. Hence
+\[
+ \tau(\mathcal H_n)=
+ \sum_{\substack{d_1d_2\mid n\\(d_1d_2,11f_0)=1}}
+ \bar\eta(d_1)\eta(d_2)P_{11f_0 n/(d_1d_2)}(\eta).                 \tag{13}
+\]
+
+Here is the required evaluation of the auxiliary primitive sums. For any primitive odd Dirichlet character \(\eta\) of conductor \(f_0\), and every integer \(h\ge1\), let \(\epsilon_{11}\) be the principal character modulo 11 and let \(*\) denote ordinary Dirichlet convolution. With \(\mathbf a(m)=a_m(A)\) one has
+\[
+ P_{f_0h}(\eta)=P_{f_0}(\eta)\ D_\eta(h),\qquad
+ D_\eta=(\mu\eta)*(\mu\epsilon_{11}\bar\eta)*\mathbf a .            \tag{14}
+\]
+Indeed, with the usual extension of \(\eta\) by zero, inclusion-exclusion at primes not dividing \(f_0\) and the primitive Gauss sum give
+\[
+ \sum_{x\bmod f_0h,\ (x,f_0h)=1}\eta(x)e^{2\pi i kx/(f_0h)}
+ =\tau_{\rm G}(\eta)
+   \sum_{\substack{b\mid h\\(b,f_0)=1}}
+   \mu(b)\eta(b)\frac hb\,\mathbf1_{h/b\mid k}\,
+       \bar\eta\!\left(k/(h/b)\right).
+\]
+The last factor is taken only where the indicator is one. Insert this identity in the Mellin integral of \(f\) at the rational cusps \(x/(f_0h)\). For the odd character precisely the minus component survives. In the half-plane of absolute convergence, for a divisor \(l=h/b\) the resulting series is \(l^{1-s}\sum_{m\ge1}a_{lm}(A)\bar\eta(m)m^{-s}\) times the factors already displayed. Hecke multiplicativity in weight two, including the principal nebentype at the bad prime, gives
+\[
+ a_{lm}(A)=\sum_{e\mid(l,m)}\mu(e)\epsilon_{11}(e)e\,
+                     a_{l/e}(A)a_{m/e}(A).
+\]
+This follows also by Möbius inversion of the Hecke product formula. Substituting \(m=em'\) leaves \(L(A,\bar\eta,s)\) times the finite sum with terms \(\mu(e)\epsilon_{11}(e)\bar\eta(e)e^{1-s}a_{l/e}(A)\). Continue the Mellin identity to \(s=1\); the cusp integrals converge there, and the powers \(l^{1-s},e^{1-s}\) become one. The common Gauss and period factors are exactly those at \(h=1\), proving (14) without dividing by a central \(L\)-value.
+
+All functions in \(D_\eta\) are multiplicative. At a prime \(\ell\nmid11f_0\), the two gcd sums in (13) convolve \(D_\eta\) with \(\bar\eta*\eta\) locally. These cancel the two local Möbius factors in (14), leaving \(\mathbf a\). At \(\ell\mid f_0\) both Möbius-character factors are trivial Euler factors, and no gcd sum is taken, again leaving \(\mathbf a\). At 11, if \(11^e\parallel n\), the exponent in the primitive sum is \(e+1\), with no gcd correction. Since \(a_{11^k}(A)=a_{11}(A)^k=1\) and \(\epsilon_{11}(11)=0\), one has \(D_\eta(11^{e+1})=(1-\eta(11))a_{11^e}(A)\). This proves the stronger characterwise equality
+\[
+        \tau(\mathcal H_n)
+              =(1-\eta(11))P_{47q}(\eta)\,a_n(A) .                  \tag{15}
+\]
+
+For the trivial character of \(C\), the terms of (13) remain the same finite primitive sums with the quadratic character \(\chi\) on the numerators that are units. Use (14) with its actual conductor \(47\), taking \(q\) as an imprimitive auxiliary factor. The base value \(P_{47}(\chi)\) is proportional by the primitive Gauss formula to \(L(A,\chi,1)=L(E,1)\), which is zero because \(E\) has positive rank and analytic rank zero implies Mordell–Weil rank zero. Thus every primitive sum in (13) vanishes in this specialization. Equality (12) follows for all characters, whence in the characteristic-zero group ring itself. Its coefficients away from the fixed denominators can be reduced to the ring of (11).
+
+In particular no extra weight-two Eisenstein coefficient is hidden in (11). Equation (15) displays the scalar on the only cuspidal line. For each nontrivial \(\tau\) it is proportional to the original central value \(L(A,\overline{\chi\tau},1)\), with its Gauss sum, period and displayed bad-prime factor. Knowing that the line is fixed does not show nonvanishing to second order in the group character at infinitely many distinct \(p\).
