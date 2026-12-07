@@ -74,7 +74,7 @@ def find(z,detail=False,domain_check=True):
     if h*np.sin(ang)>=.988 or ang/h>=1.55:return 12.+abs(h*np.sin(ang))
     target=targets(z)
     guards=max(0,max(abs(target[:,3]))-1/.946,1/a-1/.946,a/R**2-1/.946)
-    p=[primitives(i,target[i],top,ov,3 if detail else 1) for i,(top,ov) in enumerate([(top0,over0),(top1,over1)])]
+    p=[primitives(i,target[i],top,ov,15 if detail else 1) for i,(top,ov) in enumerate([(top0,over0),(top1,over1)])]
     m=len(p[0]['heads']);nv=2*m+6
     # Four independent position equations and one common length. Last six coordinates are residual/diameter slacks.
     eq=np.zeros((5,nv));y=np.empty(5);c=np.zeros(nv);c[-6:-1]=36.;c[-1]=2.
@@ -113,13 +113,21 @@ def find(z,detail=False,domain_check=True):
     # Half-space in both planes and all actual opposite/ordinary signed balls, including the real shoulder boundary.
     occ=[];nocc=[]
     for i,(X,N) in enumerate(fields):
+        if detail:
+            extra_x=[];extra_n=[]
+            for t,amount,heading in zip(p[i]['ends'],ww[i],p[i]['heads']):
+                ff=np.arange(1,int(np.ceil(amount/.004))+1)*.004
+                ff=ff[ff<amount]
+                extra_x.append(X[t]+ff[:,None]*tangent(heading))
+                extra_n.append(np.broadcast_to(normal(heading),(len(ff),2)))
+            X=np.concatenate([X,*extra_x]);N=np.concatenate([N,*extra_n])
         for sig in [-1,1]:
             xx=np.zeros((len(X),3));nn=xx.copy();cc=2*i
             xx[:,cc]=sig*X[:,0];xx[:,1]=X[:,1];nn[:,cc]=sig*N[:,0];nn[:,1]=N[:,1]
             occ.append(xx);nocc.append(nn)
-    phi=np.arange(96 if detail else 20)*2*np.pi/(96 if detail else 20)
-    ca,cn,_,_=cap(R,a,H,np.linspace(0,ang,13 if detail else 4)[:,None]*np.ones((1,len(phi))),phi[None,:])
-    occ.extend([ca.reshape(-1,3),W[::4 if detail else 32,0]]);nocc.extend([cn.reshape(-1,3),nw[::4 if detail else 32]])
+    phi=np.arange(384 if detail else 20)*2*np.pi/(384 if detail else 20)
+    ca,cn,_,_=cap(R,a,H,np.linspace(0,ang,49 if detail else 4)[:,None]*np.ones((1,len(phi))),phi[None,:])
+    occ.extend([ca.reshape(-1,3),W[::1 if detail else 32,0]]);nocc.extend([cn.reshape(-1,3),nw[::1 if detail else 32]])
     xx=np.concatenate(occ);nn=np.concatenate(nocc)
     xx=np.r_[xx,xx*[1,-1,1]];nn=np.r_[nn,nn*[1,-1,1]]
     gap=float(cKDTree(xx-r*nn).query(xx+r*nn)[0].min()-2*r)
