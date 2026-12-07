@@ -67,3 +67,15 @@ c(\Phi)=\frac{L_*-a_0b_0(\Phi)-a_1b_1(\Phi)}{\ell-a_0-a_1},\qquad
 T=T_0+c(\Phi)(t-I_0-I_1)+b_0(\Phi)I_0+b_1(\Phi)I_1 .
 $$
 Then $\partial_t T$ at fixed $\Phi$ is a positive convex combination of $c,b_0,b_1$. The boundary values are $T_0,T_0+L_*$ and its first and second derivatives are exactly those above. The composition of the two cylinder coordinate changes is a global diffeomorphism, and the two actual hard isothermal charts now extend it to a $C^2$ chart over the whole joined sphere using the usual regular Cartesian pole coordinates. Its distortion in the interior is a separate physical quantity, to be measured by both eigenvalues. [Complete physical voltage, conjugate-angle and weld evaluation](../scripts/r940_register_the_complete_physical_soft_annulus_by_conjugate_harmonic_coordinates_and_weld_the_two_hard_circle_labels.py)
+
+### Actual registration of both boundary labels
+
+The same closed physical sphere was kept throughout. The full angular Fourier data on the two boundaries kept their original material labels. The conjugate equation used Dirichlet data $0,\pi/2$ on the two reflection axes and natural Neumann data on both circular interfaces. Three nested quarter-annulus meshes gave the following results. The last column uses a single freely chosen scalar density on each of 64 latitude intervals and both physical triangle eigenvalues.
+
+| Quarter vertices | Isothermal height | Reversed quarter triangles after welding | Peak absolute log eigenvalue after density fitting |
+| ---: | ---: | ---: | ---: |
+| 4,097 | 2.540872 | 12 | 2.597384 |
+| 15,840 | 2.557213 | 6 | 0.972602 |
+| 62,270 | 2.568059 | 0 | 0.689648 |
+
+At the finest resolution the weld registered every measured boundary angle within $6.7\cdot10^{-16}$ and had sampled Jacobian at least $0.75368$. Its complete sphere chart has 540,930 vertices and 1,081,856 positively oriented triangles, including the two physical pole fans. The smallest orientation determinant is $5.45286\cdot10^{-11}$. The polar stereographic scale after welding is $12.0269937413$. The finest pre-weld and post-weld maximum log anisotropy values are $0.85025$ and $0.80628$. The measured common-metric error remains far above one part per million. The artifact supplies the physical vertex correspondence, both quarter-annulus coordinate fields, the welding Jacobian, and the measured latitude eigenvalue tables. The finite element coordinate derivatives and the binned density require independent continuum control. [Three refinements and the complete sphere chart](https://github.com/Rogerhu12/math-research-public/actions/runs/47870343250/artifacts/16080889556)
