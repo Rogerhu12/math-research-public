@@ -71,7 +71,7 @@ def physical_strain(Y, V):
 
 
 class ProjectedShape:
-    def __init__(self, z, rho):
+    def __init__(self, z, rho, marker_motion=spectral_targets):
         self.W = z["reference_six"]
         self.ids = z["work_ids"]
         self.rho = rho
@@ -84,7 +84,8 @@ class ProjectedShape:
         self.train = basis(self.W[self.ids])
         self.space = ExactMarkerSpace(basis(z["marker_reference"]), z["coefficient_scales"])
         self.k = self.all.size
-        self.target = spectral_targets(z, [0.])[0]
+        self.kinematics = marker_motion
+        self.target = marker_motion(z, [0.])[0]
         self.initial = self.space.lift(self.target[0])
         self.constraints = block_diag([self.space.M] * 3).toarray()
         self.n = len(self.ids)
@@ -192,7 +193,7 @@ def certify_trial_samples(model, C, Vc, Ac, z, root, label):
                   second_peak=float(abs(np.linalg.eigvalsh(second)).max()),
                   second_rms=float(np.sqrt(np.sum(second**2)/len(Y))), finite=[])
     times=[.001,.005,.01,.025,.05]
-    targets=spectral_targets(z,times)
+    targets=model.kinematics(z,times)
     for i,t in enumerate(times):
         Ct=C+t*Vc+t*t*Ac/2
         missed=targets[i,0]-(model.space.reference+model.space.M@Ct)
