@@ -148,3 +148,16 @@ The resulting **radial summands**, before adding the other full-cap terms, satis
 Thus at J=65536 the unchanged nonradial prices <1.916356374 and <2.137143646 give complete south/north bounds <1.985426887/<13.400462204. The lower northern cut is not substantially improved by this decomposition. The compact annulus output plus LF has SHA256
 3e65242ffca887688b742c69839709dc3c8cc314d25b58e631c5082dbe7187c3.
 Its optimizing partitions, derivative orders and full interval values are printed by the source; no additional numerical output file is stored.
+
+
+## Three non-dyadic cuts for the next full angular band (2026-12-07 16:50 UTC)
+
+[Short calculator](2026-12-07-e68bc6c3-R557-irregular-complete-cap-cuts.mjs) uses the same already certified weighted table, all sixteen finite derivative rows, all internal Sturm orders and the existing whole-cap additive decomposition. The actual R556 point, two raw/designed cap conventions and every nonradial cost are unchanged. The mixed columns below bound **each orientation** between material cuts L and H=2^50; they do not use the geometric mean of the two entire cap norms.
+
+| L | complete south | complete north | south mixed | north mixed |
+|---:|---:|---:|---:|---:|
+|24576|7.851585494|630.943162105|.031598840676|.473612860528|
+|26624|6.996432195|552.413065700|.029764087972|.443256403282|
+|28672|6.297741465|488.470660404|.028176517863|.416904089361|
+
+All displayed bounds are strict upward decimal enlargements. The first column of these new price computations does not assert any inverse for the remaining finite angular block. The deterministic Q160 calculation was evaluated in the live V8 cell from the retained weighted table and unchanged source modules, without replaying a physical-input producer. JSON(result)+LF SHA-256: `a73df32a349b249029aadccda638344e0b66f4392e3f18a481137633e0fe013a`. The regenerable full output is not committed.
