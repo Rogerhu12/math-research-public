@@ -237,16 +237,6 @@ def run(a):
     sub.resume=sub.resume_sha256=None
     archived=original(a,p,sub.out)
     restore(a,p)
-    import contact_H040_strain_peak_material_windows_4f20805d as windows
-    signed_windows=archived[3]['parent']['new_windows']
-    original_windows=windows.windows
-    def stored_windows(sh,foot,face):
-        added,hits=original_windows(sh,foot,face)
-        check(len(added.patches)==len(signed_windows)==4 and all(
-            old['label']==new['label'] and old['source_peak']==new['source_peak'] and
-            all(np.isclose(old[k],new[k],rtol=2e-8,atol=2e-10) for k in old if k not in ('label','source_peak'))
-            for old,new in zip(added.patches,signed_windows,strict=True)),'Different original measured supports')
-        return type(added)(signed_windows),hits
     def inspect_field(original_solver,folder,ctrl,high,initial,seed,origin,contract,guard,make,old_face):
         assess(a,p,archived,ctrl,high,origin,contract,guard,make)
         raise Complete()
@@ -256,6 +246,17 @@ def run(a):
         import contact_H040_pressure4096_correct_4f20805d as method
         original_solver=method.stationary_field
         def dispatch(*values,**options):
+            # The parent has verified and installed its frozen Koiter modules at this point.
+            import contact_H040_strain_peak_material_windows_4f20805d as windows
+            signed_windows=archived[3]['parent']['new_windows']
+            original_windows=windows.windows
+            def stored_windows(sh,foot,face):
+                added,hits=original_windows(sh,foot,face)
+                check(len(added.patches)==len(signed_windows)==4 and all(
+                    old['label']==new['label'] and old['source_peak']==new['source_peak'] and
+                    all(np.isclose(old[k],new[k],rtol=2e-8,atol=2e-10) for k in old if k not in ('label','source_peak'))
+                    for old,new in zip(added.patches,signed_windows,strict=True)),'Different original measured supports')
+                return type(added)(signed_windows),hits
             with patch.object(windows,'windows',stored_windows),patch.object(windows,'correct_and_read',inspect_field):
                 return original_solver(*values,**options)
         with patch.object(method,'stationary_field',dispatch):

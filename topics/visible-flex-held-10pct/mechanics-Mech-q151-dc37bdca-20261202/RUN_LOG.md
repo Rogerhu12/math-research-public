@@ -103,3 +103,11 @@
 317原档回读确认0.4 mm软指自由去270°的G5/4096驻定和完整2218块。每指2.20107558 N；两表面1.263057%／1.250064%，相邻空间17.749057%／17.484709%未过。318仅在该x、两实际指簧及原六行约束下新增G3/4096、G5/8192和48×1024；必要时才在同空间校正。已受G5/4096、48×512及旧2435源不重算。[单项作业](parameters/contact_H040_soft_free_out270_independent_material_rules_at_the_2447_field_4f20805d_job.json) · [实场数值与SHA](notes/held_and_free_shell_final_comparisons_4f20805d.md#04-mm软指自由270的2447场)。原表35个标题与515行原文已逐段哈希核对，固定提交索引继续保留全部历史数据。
 
 第96次真实双仓pull分别完成于2026-12-07 03:09:05.309188／03:09:09.508736 UTC，根及课题README均未变。[原记录](results/runs/47601112973/extension-45-rules-refresh/output/rules.json)为1548字节，SHA `213b7383805debaea208ba83f6722d005e8cb66c7f089d1a64d3f6aed103f71e`，原作业146368096546的计算、归档、发布全部成功。
+
+### 第319批：冻结模型导入顺序与原80°回读
+
+318在原壳／接触模型身份检查处停止，未产生新场或积分块。[实际错误](results/runs/47740856602/extension-1-H040-soft-free270-2447-two-material-sources-and-angular-face-grid/output/failure_2447_independent_material_sources.json)及[运行清单](results/runs/47740856602/extension-1-H040-soft-free270-2447-two-material-sources-and-angular-face-grid/run.json)分别为2866／2228字节，SHA `2a35b8c6e494c0d73c2d2cc9c045eee34fcb71379f36eb91e6fdebee4916755e`／`e0c938f08c6f6330bb8a6770c3001088e6370a9d7d00d0b0ff3759d7dabbf3b0`。319将峰窗模块的首次导入移至原模型冻结、身份核验通过后的真实物理回调，保留全部原校验及数值过程；同一参数与job继续恢复305的完整2218块。修订入口SHA `4f471905b9056a945a850db1068d1871c5663e1326fa0f1648d3f908261cc98c`。
+
+314的0.8 mm固定／自由80°原作业146345960532于03:19:33 UTC完成计算，03:19:35完成归档，发布失败。319只读取其真实官方档，80°是否受理、载荷是否回落均以档内原场为准；不从步骤成功标志推定驻定或峰位。
+
+[80°原档纯读任务](parameters/read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d_job.json)固定原501125字节ZIP及全SHA；本批不新增80°求解，75°是否已夹峰取70/75/80实值。两项任务的原输出和停止范围分开保存。

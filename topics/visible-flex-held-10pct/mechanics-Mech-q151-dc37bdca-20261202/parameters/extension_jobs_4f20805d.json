@@ -1,6 +1,6 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "318: reuse the actual H040 soft/free 270-degree 2447 field and complete independent G3/4096, G5/8192 and 48x1024 face checks; correct only this retained space if a new source is not stationary.",
+  "purpose": "319: restore the original frozen model before H040 held-source checks, and read the archived H080 fixed/free 80-degree control with its measured 75-degree predecessor.",
   "jobs": [
     {
       "name": "H040-soft-free270-2447-two-material-sources-and-angular-face-grid",
@@ -22,6 +22,20 @@
         "4",
         "--kernel-cache-mib",
         "0"
+      ]
+    },
+    {
+      "name": "read-H080-fixed-free-80-and-its-75-degree-predecessor",
+      "script": "read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}",
+        "--plan",
+        "{task}/parameters/read_H080_fixed_free_80_after_the_measured_75_and_the_saved_same_control_search_4f20805d.json",
+        "--plan-sha256",
+        "58e0a30ae41350c02d58fa8d8a0743d10e086cbf60cc4b6af61a2c70a541a8d9"
       ]
     }
   ]
