@@ -1,0 +1,45 @@
+# Simultaneous independence of all sufficiently large complete division towers over the cyclotomic closure
+
+Let $A=\mathbf Q^{\rm ab}$. There is an absolute constant $P$ such that for every non-CM elliptic curve $E/\mathbf Q$ and every finite set $T$ of primes $s>P$, the fields $A(E[s^\infty])$, $s\in T$, are jointly linearly disjoint over $A$. Equivalently,
+$$
+ \operatorname{Gal}\big(A(E[s^\infty]:s\in T)/A\big)
+   =\prod_{s\in T}\operatorname{Gal}(A(E[s^\infty])/A).          \tag{1}
+$$
+The same product assertion for the infinite set of primes $s>P$ follows from its finite-coordinate projections. This statement makes no assertion that the exceptional primes of a single curve, or the set of primes exceptional for some curve, are absolutely bounded. The proof uses the arbitrary-support cubic independence in [R2059, §7](../results/R2059-uniform-independence-of-original-rotation-fields-and-intersections-of-division-towers.md); it does not deduce many-factor independence from pairwise independence.
+
+## 1. The first-layer linear rotations
+
+We start with the exceptional primes in $T$. At each such prime $s$ the original mod-$s$ group is the full nonsplit normalizer $N_s=\langle x_s\rangle\rtimes\langle w_s\rangle$, with $|\langle x_s\rangle|=s^2-1$, $w_sx_sw_s^{-1}=x_s^s$. Its derived group is the **linear** norm-one group $\langle x_s^{s-1}\rangle=C_{s+1}$. It is exactly the image of $G_A=\overline{[G_\mathbf Q,G_\mathbf Q]}$ at that level. Put $\varepsilon_s=\chi_{K_s}$ for the actual Cartan quotient and $\lambda_s=\chi_{s^*}$ for the quadratic determinant, $s^*=(-1)^{(s-1)/2}s$.
+
+For any prime $\ell\ge5$ dividing $s+1$, the entire $\ell$-part is already seen in the reduction of an element supported only at the $s$-coordinate of the **full** product of towers. Indeed choose an actual inertia element $g_s\in I_s$ generating the image of the cyclic Cartan inertia. Its index in the linear Cartan is exactly one or three by [R294, (294.5)–(294.6)](../results/R294-cartan-scalars-hasse-vanishing-and-exact-inertia.md), for arbitrary original Cartan field. At $s>37$ the original curve is potentially good, and the finite inertia action on every prime-to-$s$ Tate module has order dividing twelve. Thus for any $h$ in the exterior coset at $s$, $[g_s^{12},h]$ acts trivially on *every* other integral Tate module and belongs to $G_A$. Its reduction on $E[s]$ is $g_s^{\pm12(s-1)}$. Relative to the generator $x_s^{s-1}$ this spans the full $\ell$-primary part for every $\ell\ge5$ dividing $s+1$. Neither an unspecified Frobenius choice nor an asserted independence of inertia components is needed.
+
+For $\ell=3$, use the actual order-three quotient of the linear norm-one rotation wherever $3\mid s+1$. The character on $G_{K_s}$ from the rotation modulo cubes in R2059 restricts to this character of $G_A$ up to a unit, because $3\nmid s-1$. Put $K_*=\prod_{s\in T} K_s$ (field compositum). R2059 proves that these cubic characters on $G_{K_*}$ are independent for all sufficiently large selected primes, uniformly in the number of primes and in the fields. If a linear combination vanished on $G_A$, it would factor through $\operatorname{Gal}(A/K_*)$, on which conjugation by $G_\mathbf Q$ is trivial. But the summands for a given Cartan field transform by its nontrivial quadratic sign. Apply the separate sign projectors for the elementary two-group $\operatorname{Gal}(K_*/\mathbf Q)$ over $\mathbf F_3$. Each such summand of the combination must vanish on $G_{K_*}$, which contradicts independence there unless every coefficient vanishes. This proves full independence modulo three over $A$.
+
+The two-primary issue cannot be resolved by these sign projectors. For $G_A\to C_{s+1}\to\mathbf F_2$ use the parity of the exponent of $x_s^{s-1}$. On commutators of $G_\mathbf Q$ its evaluation is $\varepsilon_s\wedge\lambda_s$: $x_s$ has nonsquare determinant, $w_s$ is exterior, and $[w_s,x_s]=x_s^{s-1}$. Suppose that a nonempty set $I\subset T$ gave a dependence of these quadratic rotation characters over $A$. On every pair of elements of $G_\mathbf Q$ we would then have
+$$
+                     \sum_{s\in I}\varepsilon_s\wedge\lambda_s=0. \tag{2}
+$$
+The $\lambda_s$ are independent by their respective ramified primes. In the finite-dimensional $\mathbf F_2$ space spanned by all characters in (2), extend them to a basis. The exterior coefficients involving a complementary basis element and a $\lambda_s$ show that each $\varepsilon_s=\sum_{t\in I}c_{st}\lambda_t$, and the pure $\lambda_s\wedge\lambda_t$ coefficients give $c_{st}=c_{ts}$. This comparison of abstract coefficients is legitimate since evaluation on $G_\mathbf Q$ surjects onto the dual of the span of the characters. Since $s$ is unramified in $K_s$, $c_{ss}=0$.
+
+If $c_{st}=1$, then $s\ne t$ and the two distinct primes ramify in each other's actual Cartan field. The true inertia constraint [R15, (1.1)](../results/R15-ramification-splitting-and-cube-numerator.md) yields
+$$
+                       \left(\frac{-s}{t}\right)
+                      =\left(\frac{-t}{s}\right)=1 .
+$$
+By quadratic reciprocity their product is $(-1)^{u+v+uv}$ where $u=(s-1)/2\bmod2$ and $v=(t-1)/2\bmod2$. It is $+1$ only when *both* primes are $1\bmod4$. Thus every $\lambda_t$ appearing in any $\varepsilon_s$ is even. This contradicts oddness of the character of the imaginary field $K_s$, including when a row has no nonzero coefficient. No relation (2) exists.
+
+It follows that the image of $G_A$ in the first layers is the full product $\prod_{s\in T} C_{s+1}$: a proper subgroup of this finite abelian product is killed by some nontrivial prime-order character, and the prime-order possibilities were just exhausted.
+
+## 2. Separating the deep kernels
+
+Write $P_s$ for the actual image of $G_A$ on $T_sE$ and $H\subset\prod P_s$ for the joint image. For each $s$, let $V_s$ be the subgroup of $P_s$ whose elements, supported on that single coordinate, lie in $H$. It is closed and normal because $H$ projects onto $P_s$. Moreover $\prod V_s\subset H$, and in the quotient $H/\prod V_s\subset\prod(P_s/V_s)$ there is no nonidentity element supported in just one coordinate. Such an element could be lifted and its other coordinates removed using the $V_t$.
+
+The pure commutator constructed in §1 shows that the reduction of $V_s$ contains the full prime-to-six part of $C_{s+1}$. Hence $P_s/V_s$ is an extension of a cyclic $\{2,3\}$-group by a pro-$s$ group, the image of the principal congruence kernel in $P_s$. A pro-$s$ Sylow of the joint quotient maps onto a pro-$s$ Sylow at coordinate $s$, by finite Sylow lifting and passage to the inverse limit. Its other projections must be trivial since $s>37$ and $P_t/V_t$ has prime support contained in $\{2,3,t\}$. The absence of any nonidentity pure element in the joint quotient now forces the entire pro-$s$ kernel in $P_s/V_s$ to vanish. This applies to each $s$. All the remaining coordinate quotients are consequently quotients of the first-layer norm-one groups. Their full joint product was already obtained in §1, proving (1) for all exceptional coordinates. At no point is the full derived $s$-adic image assumed abelian.
+
+## 3. The surjective residual primes
+
+For $s>37$ with full residual image, the integral image is $\mathrm{GL}_2(\mathbf Z_s)$ and its derived group is $\mathrm{SL}_2(\mathbf Z_s)$. Here one uses the usual lifting lemma for $\mathrm{SL}_2$ at primes at least five, applied to the closed derived group, and the surjectivity of the cyclotomic determinant. The group $\mathrm{SL}_2(\mathbf Z_s)$ is perfect and its only finite simple quotient is $\mathrm{PSL}_2(\mathbf F_s)$: a nonabelian simple quotient kills the pro-$s$ congruence kernel and the assertion then follows from the center and simplicity of $\mathrm{PSL}_2(\mathbf F_s)$. The groups $\mathrm{PSL}_2(\mathbf F_s)$ are pairwise nonisomorphic for our different primes.
+
+All finite quotients of an exceptional coordinate $P_t$ are solvable, since its reduction is cyclic and its principal congruence kernel is pro-$t$. Inductively adjoin the full residual primes to the direct product already obtained. Any nontrivial common profinite quotient with the next $\mathrm{SL}_2(\mathbf Z_s)$ has a finite simple quotient. A simple quotient of the existing finite product can only come from an individual coordinate, since the factors commute; none can give this $\mathrm{PSL}_2(\mathbf F_s)$. The profinite fiber-product criterion gives a direct product at this step. This proves (1).
+
+The arithmetic ingredients specific to the original curve are the mutual odd-ramification obstruction R15, the arbitrary-support cubic independence R2059, and the common prime-to-$s$ good-reduction inertia action at $s$. No count, upper bound for the number of participating primes, or numerical probe enters the argument.
