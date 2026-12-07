@@ -1,0 +1,104 @@
+name: Design the true material mean and audit the unchanged radial metric
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-full-mean.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_full_mean.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_mean_refine.js'
+permissions:
+  contents: read
+jobs:
+  complete-mean-design-and-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/larger_block_lobatto.js
+            /topics/visible-flex-larger-amplitude/computations/larger_signed_*.js
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/full-mean"
+          git fetch --filter=blob:none --depth=1 origin 261de8141650a5d93aa91b69a6ac006b96156ac0
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/full-mean/read-commit.txt"
+          git diff 261de8141650a5d93aa91b69a6ac006b96156ac0 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/full-mean/rules.diff"
+          test ! -s "$RUNNER_TEMP/full-mean/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/full-mean/source-commit.txt"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Authenticate the entire cold source chain
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          cd "$C"
+          node --version | tee "$RUNNER_TEMP/full-mean/node-version.txt"
+          test "$(git hash-object larger_block_lobatto.js)" = 710c354b01026d712772930d88588ce726ceb6e6
+          test "$(git hash-object larger_signed_full_mean.js)" = 38a181597f82de7e263779a2942b0dddb707b379
+          test "$(git hash-object larger_signed_mean_refine.js)" = 83ea65b88f2a0e8d572b74b4c88aef5fb4d376fb
+          cat > "$RUNNER_TEMP/full-mean/expected-sha256.txt" <<'EOF'
+          8907469e16bbf20c9e5cebb281108c1f239bcec05abe7dc474263a5677e1c2d6  larger_signed_layers.js
+          144660bd240ea608ff8de68a057215fa9a1454b90030eab7d4335b0394245398  larger_signed_layer_branches.js
+          0c96932946666aaf477be3d269b4c0bf776b063900f5b8736f9768ff4782b008  larger_signed_layer_refine.js
+          86cf7193b7a95e08bd7391027e1566efdf057ff55e16f86be6e609da33a6b6f1  larger_signed_layer_reciprocal.js
+          90b78e47f30f0b2b3ac8ee825707e7786122578f52a6942a37124f4ca9c2b68c  larger_signed_metric.js
+          6d1f39ca8382488d9da2668ee2bf63a7db0c56dbbadbf1830449f3941573ac89  larger_signed_layer_primitive.js
+          c53a8e724defeb6633abe034c884cd9dc5fe4872956e2f700b42f9cef246e1e5  larger_signed_layer_mass.js
+          3f1288f809c60e20d4b231218444bcdf11aa477bd8a4c2c88664c1ca7e0daa62  larger_signed_full_mean.js
+          EOF
+          sha256sum -c "$RUNNER_TEMP/full-mean/expected-sha256.txt"
+      - name: Complete cold design of every retained physical mean condition
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          cd "$RUNNER_TEMP/full-mean"
+          node "$C/larger_signed_full_mean.js" --control first-curvature --initial initial.json --state closed.json | tee design.log
+          node - <<'JS'
+          const fs=require('fs');
+          const rows=fs.readFileSync('design.log','utf8').trim().split(/\r?\n/).map(x=>JSON.parse(x));
+          const last=rows.at(-1);
+          if(last.fraction!==1)throw Error('Incomplete physical-mean design: '+last.fraction);
+          const state=JSON.parse(fs.readFileSync('closed.json','utf8'));
+          if(JSON.stringify(last.word)!==JSON.stringify(state.word))throw Error('Reported/state word differs');
+          console.log(JSON.stringify({designFraction:last.fraction,completeMean:last.final,word:state.word}));
+          JS
+      - name: Audit the reduced boundary equations with the whole word unchanged
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          cd "$RUNNER_TEMP/full-mean"
+          node "$C/larger_signed_mean_refine.js" | tee frozen.log
+          node - <<'JS' | tee frozen-word-identity.json
+          const fs=require('fs');
+          const original=JSON.parse(fs.readFileSync('closed.json','utf8')).word;
+          for(const j of [12,16,20]){
+            const state=JSON.parse(fs.readFileSync('frozen-'+j+'.json','utf8'));
+            if(JSON.stringify(state.word)!==JSON.stringify(original))throw Error('Metric changed at '+j);
+          }
+          console.log(JSON.stringify({allMetricFieldsUnchanged:true,degrees:[12,16,20],word:original,
+            imposedBoundary:'nonconstant rows only; mean independently measured; gap is unknown'}));
+          JS
+          sha256sum *.json > generated-state-sha256.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-physical-mean-audit
+          path: ${{ runner.temp }}/full-mean/
+          if-no-files-found: warn
