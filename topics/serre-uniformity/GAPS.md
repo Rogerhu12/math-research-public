@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2089：原纯三次域的有效四次接触根基**：[R2089](results/R2089-effective-fourth-power-contact-from-the-original-pure-cubic-ideal-lattice.md)。K=M、原非立方J，A为全部正负三活动素积；对每ε>0有有效η>0，使A≤Π_M^η迫B≫Π_M^{4−ε}，B只计J−1728的正奇赋值素。所有分母、二三处和最高层均含；若p|B则B/p为三次尺度。纯三次理想类/单位扇区经保范数归一、三维短和、真实S₄三重Stark留数和同一四循环Frob完成。五模十二旧支已被R2040排；新增十一模十二的缓变A，大A仍留。
+
 - **R2088：满二初消原二号导子与无三进前提的反向分子窗**：[R2088](results/R2088-the-full-two-primary-cancellation-and-original-reversed-numerator-window.md)。原K=M,p11mod12、平方分母、k₃=M₃且所选Ω₂非平，真Θ=χkΩρ_(2^t)=ΩρCM消全部大二号导子；实际去3p f全有理>p^{3/4−ε}、整数>p^{1−ε}，三处可野。p11mod24且v₂J8自动满足k₃条件及同一forward消向Ω₂非平，得P_pole Q_residue四分之三、整数Q_residue近线性，无三进条件。满偶源两分量/联合格保留；p23须保Ω₂条件。旧t₂20、v₃J≥6、平方分母Hilbert空支更正不计新排除。
 
 - **R2087：任意二处的同二号近线性导子窗**：[R2087](results/R2087-the-near-linear-two-division-conductor-window-with-every-dyadic-type.md)。原K=k₂且H₂/k在p三歧，则全部有理J满足√D f₂>p^{1−ε}，f₂含二三；不设2惰/好扭条件，也不设两个三域不同。真球形二处在物理2-old标准型读同一尖，环类孤点及支持剔norm线、t=1/3下降、偶源两分量和额外CM实二次B(c)完整支付。相关β=τ^{±1}κ^B仅用同一q频率，有限Weil三权与短递推排极点，再以R2086/2040消费整数。Siegel阈值未有效化；θp平、大导子或不同K仍留。

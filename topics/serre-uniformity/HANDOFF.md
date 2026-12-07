@@ -18,11 +18,15 @@ R2088首写98a92707在08:19:16 CAS/UNKNOWN失败，即实双pull恢复，再fres
 
 ## 最新正式结论
 
+- **R2089：原纯三次域的有效四次接触根基**：[R2089](results/R2089-effective-fourth-power-contact-from-the-original-pure-cubic-ideal-lattice.md)。K=M、原非立方J，A为全部正负三活动素积；对每ε>0有有效η>0，使A≤Π_M^η迫B≫Π_M^{4−ε}，B只计J−1728的正奇赋值素。所有分母、二三处和最高层均含；若p|B则B/p为三次尺度。纯三次理想类/单位扇区经保范数归一、三维短和、真实S₄三重Stark留数和同一四循环Frob完成。五模十二旧支已被R2040排；新增十一模十二的缓变A，大A仍留。
+
 - **R2088：满二初消原二号导子与无三进前提的反向分子窗**：[R2088](results/R2088-the-full-two-primary-cancellation-and-original-reversed-numerator-window.md)。原K=M,p11mod12、平方分母、k₃=M₃且所选Ω₂非平，真Θ=χkΩρ_(2^t)=ΩρCM消全部大二号导子；实际去3p f全有理>p^{3/4−ε}、整数>p^{1−ε}，三处可野。p11mod24且v₂J8自动满足k₃条件及同一forward消向Ω₂非平，得P_pole Q_residue四分之三、整数Q_residue近线性，无三进条件。满偶源两分量/联合格保留；p23须保Ω₂条件。旧t₂20、v₃J≥6、平方分母Hilbert空支更正不计新排除。
 
 - **R2087：任意二处的同二号近线性导子窗**：[R2087](results/R2087-the-near-linear-two-division-conductor-window-with-every-dyadic-type.md)。原K=k₂且H₂/k在p三歧，则全部有理J满足√D f₂>p^{1−ε}，f₂含二三；不设2惰/好扭条件，也不设两个三域不同。真球形二处在物理2-old标准型读同一尖，环类孤点及支持剔norm线、t=1/3下降、偶源两分量和额外CM实二次B(c)完整支付。相关β=τ^{±1}κ^B仅用同一q频率，有限Weil三权与短递推排极点，再以R2086/2040消费整数。Siegel阈值未有效化；θp平、大导子或不同K仍留。
 
 - **R2086：全部原非立方与异商立方的四次导子尺度**：[R2086](results/R2086-fourth-power-conductor-scales-from-the-original-cubic-and-four-cycle-detectors.md)。非cube且K≠M的全部有理原点、同K最高深度积Π_K满足Π_K²≲(D_K A)^{1/2+ε}，A计全部正负三活动素，常数有效；p|A时D_K(A/p)≥p^{3−o}。真cube、K≠K₃,M则Π_K²≲H^{1/2+ε}，H为D_K,D_K₃联合素积；同K有p1mod4时H≤D_K，得D_K≥Π_K^{4−ε}，无三进/分母限制，Siegel常数未有效化。固定Eisenstein短盘矩及Dirichlet四卷积逐项付边界、删素和全层真迹；大导子仍留。
+
+R2088成功6e514cfab78eee20d9185e02e4a1a0d5527817b6，正文逐字核blob88420e6b6ef2f0852d9029dd3b6133ace8392599。
 
 R2087成功9a3f1f009a7e70f6410f0f55dd09fc8b57edabd1，正文逐字核blob8faeaba2a9eb7243883a87a7dbf5dac892c208b3。
 
@@ -40,7 +44,7 @@ R2082成功17727b1afd20e6f0d6addeea1c1cc5a645c755ef：原cube的真六级/双反
 
 3. **旧Hilbert空支纠正须保留**：R2052已蕴含平方分母、p11mod12下(3,J−1728)₂=(3,J−1728)₃。t₂20mod32且v₃J≥6的旧消费者原本空；原一般s_T和普通Frob取向恒等式独立有效，R2084不受影响。v₂J≥8迫k₃=M₃。此旧蕴含不是新增编号。
 
-4. **global纯三次格根全文审通过，待正式**：最终3bcecb8d3bf7d690e0bfc852d91e6108d6b74ff0/blobeb91be81f6958708d0f67f702d71d09b5711cafb。K=M非cube且A≤P^η ⇒B≫P^{4−ε}有效，全分母。逐类格、单位长1扇区、短/长U、三维CRT矩及H³⁰尾已根审；Widmer原Th2.2和R2040全文核。Stark留数最终修为1/log(3A b0)，真实|D_N|≪(A b0)^C，精确修改已核；height/kummer独审通过。A<p必θp平，不能用R2087消费。
+4. **R2089纯三次格已正式**：最终3bcecb8d3bf7d690e0bfc852d91e6108d6b74ff0/blobeb91be81f6958708d0f67f702d71d09b5711cafb。K=M非cube且A≤P^η ⇒B≫P^{4−ε}有效，全分母。逐类格、单位长1扇区、短/长U、三维CRT矩及H³⁰尾已根审；Widmer原Th2.2和R2040全文核。Stark留数最终修为1/log(3A b0)，真实|D_N|≪(A b0)^C，精确修改已核；height/kummer独审通过。A<p必θp平，不能用R2087消费。
 
 5. **height μ6/μ12 Weyl稿已推、根全文已读待末核**：a676445e21c501023f4da13acb8eb751cb920eb5/blob98404a5b7505d28a52ed6271a97b100fd81e97f0，notes/2026-12-07-independent-weyl-translates-and-the-original-forward-cubic-conductor.md。固定代数数格/有限旋转的唯一极大点递降迫p维Weyl轨道有限维，对任q>p+1亦有效；统一无二标同b、K=M野三vpJ非三倍的全部分母指定forward近p窗。kummer另推共同二号单方向的Arch稿140d80，root待全文；D^{5/4}加强代理审中。global新全部真二号四次界/跨不同K乘积82c1bbec root待全文；不把未核候选计入覆盖。
 
