@@ -24,6 +24,8 @@ E137/E219原Q上通常Kummer条件；先证明无穷研究素数p至少一曲通
 
 ## 当前工作、同步与待补评论
 
+**同一adjoint的实际Hecke分歧。** [R195第六补篇](results/R195-sixth-supplement-the-ramification-of-the-single-signed-level-raised-system.md)全文root/global核：full signed level Mℓ Hecke T=Zp×_Fp R；Ribet multiplicity-one、Fricke perfect pairing给Gorenstein，type-one逐项计算迫R为唯一全分歧DVR、toric H≃R。原平方和非零恰其e=1。只称单个p-adic orbit，不误作全局newform唯一；尚无e=1供给，也未连到原common d。Ribet5.2(b)/6.4截图及KW Prop2.1全文root核。
+
 **两原Poincaré类的共同genus坐标。** [R63补篇](results/R63-supplement-the-canonical-flach-norm-root-and-original-genus-class.md)全文root/global核：原Flach全isogeny Δ-unit给compatible W_q、Norm W_q=q；实际units由σW/W生成，故Cl(HℓH_s)_G[p∞]精确Fp且对应真Heisenberg中心。两原双导数点在同一Poincaré纤维给同一ideal的双norm；其指定首层坐标精确2Γ_d,p乘原Mordell–Weil二行det，含R63 singular负号与当地restriction因子2。Somekawa residue另保原点并无extra p。Gillibert–Wuthrich整/vertical修正、Milne BW兼容及原R63(1)–(6) root重读。尚未证任一指定class非零，抽象中心非零不代之。
 
 **原R195有限坐标的超奇异平方和。** [第五补篇](results/R195-fifth-supplement-the-supersingular-square-sum-for-the-quartic-flach-class.md)全文root/global独核：固定quartic曲线E:y²=x³−137x、M=32·137²上，真Flach Δ比的两norm maps、Stange nets与reduced Tate pairing给C^((ell²−1)/p)=ζ^(24Σu_s²)。两坐标向量各非零，但可各向同性；故两原sν同时零恰该全SS平方和零。DP已刊2026章§11–12仅用几何构造，不借CM不满足的large-image结论；Ihara只给向量非零。尚无平方和非零供给，也未将此adjoint坐标当原Kummer母类。
@@ -38,7 +40,7 @@ E137/E219原Q上通常Kummer条件；先证明无穷研究素数p至少一曲通
 
 共同period及calibration指数已付；原P逐位反射2bf13c9549dc20601cd0649e55e06ca823801f50已五文件exact及#85 7488870715。继续证明共同d=0：Flach有限读数精确是R195 b_ell；另一条沿真实CM Flach单位Norm W=ell的secondary/Poincaré ideal，未把两者冒等。辅助Gr、某非零角或仅测试族无穷均不计完成。latest #85增量root读至16:21，新增4dc7b6e1 R1/R2及H/log全文归先见下；更晚b631fa28由global正读。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
 
-native重建两库partial clone（blob:none）并实际pull：公82584220837816a02ab54ee3a03e1eb2d113c0a4（2026-12-07 16:24:14 UTC），私238fcab871f74be4a1defb5cb642e29ca5c1b0d4（16:24:31 UTC）。三README pins同、两tree clean。前次Actions47861601433/job146776861140完整16:04/16:06回执及log hash保b5f2741b27b830039b79c44043f16d96ae1a42e6的H。16:22 API core quota耗尽后退避；16:27执行端再offline，正文保留，16:33 API恢复。API从不记pull。下一两库截止17:24 UTC。
+native重建两库partial clone（blob:none）并实际pull：公82584220837816a02ab54ee3a03e1eb2d113c0a4（2026-12-07 16:24:14 UTC），私238fcab871f74be4a1defb5cb642e29ca5c1b0d4（16:24:31 UTC）。三README pins同、两tree clean。前次Actions47861601433/job146776861140完整16:04/16:06回执及log hash保b5f2741b27b830039b79c44043f16d96ae1a42e6的H。16:22 API core quota耗尽后退避；16:27执行端再offline，正文保留，16:33 API恢复。API从不记pull。下一两库截止17:24 UTC；17:03 native重试仍502，已更新根13只读runner请求，未把请求计为成功pull。
 
 每小时两库actual pull并查三README，有变只读diff从新；非FF立即literal pull --rebase再非force；每条结论单推及issue完整SHA。H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI，未落文件或提交。
 
@@ -49,4 +51,4 @@ native重建两库partial clone（blob:none）并实际pull：公82584220837816a
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 16:24:14 UTC (native partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 16:24:31 UTC (native partial clone/pull)
-- public_api_read_commit: c52f9f845adf359f1eeb80d475674b35ce7d2cef
+- public_api_read_commit: 8a8ed04232b66eaa131728a0cbde2f93d8a90632

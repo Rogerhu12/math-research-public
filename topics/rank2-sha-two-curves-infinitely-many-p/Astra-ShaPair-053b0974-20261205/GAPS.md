@@ -63,3 +63,5 @@ R193把原B及两原辅助角J置入一张真实Q²退化Fourier矩阵，mixed m
 - R195 finite coordinate: the exact full supersingular square sum is proved in the fifth supplement, but its nonvanishing and its connection with the original Kummer mother remain unproved. A nonzero vector over a finite field does not imply a nonzero norm.
 
 - Original genus class: R63's supplement constructs the actual common quotient and both specified Poincaré ideals, with exact factor-two coordinates. The unresolved input is nonvanishing of one of those ideals in the first quotient, not existence or cyclicity of the ambient class group.
+
+- R195 signed new branch: the full local ring and its unique totally ramified DVR quotient are proved, but no infinite degree-one supply is known here. This is still an adjoint coordinate; its relation to the original Kummer index is not supplied by the Hecke-ring argument.

@@ -141,3 +141,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The two specified classes in the common genus quotient
 
 [The canonical norm-root and Poincaré construction](results/R63-supplement-the-canonical-flach-norm-root-and-original-genus-class.md) places both original curves in the same actual quotient $\operatorname{Cl}(H_\ell H_s)_G[p^\infty]\simeq\mathbf F_p$. The coordinate of the specified class is exactly $2\Gamma_{d,p}$ times the original two-row determinant. Global units have zero first augmentation coordinate. It remains to show that at least one of these specified classes survives in that quotient for infinitely many study primes. The existence of the quotient, of a generator coming from another ideal, or of a nonzero higher augmentation component supplies none of this first-layer assertion.
+
+## The single signed level-raised branch
+
+[The sixth R195 supplement](results/R195-sixth-supplement-the-ramification-of-the-single-signed-level-raised-system.md) proves that the actual completed new block is a single totally ramified DVR. The square sum of the preceding supplement is nonzero exactly when this block has ramification degree one. The required new arithmetic is a supply of degree-one branches under the actual full-old restrictions and a justified link to the original Kummer mother. Neither uniqueness of the branch nor the Gorenstein fiber-product calculation forces degree one.

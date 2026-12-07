@@ -675,3 +675,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核全Δ-product、prime-to-p坏处valuation、unit generator及真实共同Cl coinvariant；原R63(1)–(6)全文重读，指定Poincaré坐标恰2Γ_d,p det。
 - GW已刊整/vertical correction与Milne BW兼容原文已核；Somekawa boundary保原点及actual cofactor，未证明两个指定center值任一非零。
 - Flach平方和6b543a56d0cfae15fec7aae6c4988a3fb1ec1da4七文件exact及#85 7489555813完成；上条UTC改为实际16:58。native重试仍502，研究与API提交继续。
+
+## 2026-12-07 17:03 UTC — the single signed Hecke branch and renewed actual-pull request
+- root/global完整独核full bad-prime Hecke、Fricke duality、Ribet5.2(b)/6.4、KW2.1及fiber-product type-one证明；新R为唯一completed全分歧DVR，e=1等价原adjoint square sum非零。
+- 未证明e=1供应，未将local orbit当global newform，也未识原Kummer母类；R63 77cb8f48541a248d3b163ef5734210fee1f80b79六文件exact及#85 7489669737完成。
+- native仍502，更新根13只读两库partial-clone/pull请求；16:24实际成功回执与17:24截止保留，API从不计pull。
