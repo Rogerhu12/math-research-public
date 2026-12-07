@@ -56,7 +56,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/${{ github.repository }}/actions/artifacts/16048027505/zip >prior.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16048027505/zip >coupled.zip
           gh api repos/${{ github.repository }}/actions/artifacts/16037749528/zip >body.zip
           gh api repos/${{ github.repository }}/actions/artifacts/16032744711/zip >bank.zip
       - name: Rebuild the true free center family and enclose the new entire zero level
