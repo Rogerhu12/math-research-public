@@ -3,8 +3,14 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - '.github/workflows/visible-larger-6b811939-cap-and-signed.yml'
-      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_*.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_layers.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_layer_branches.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_layer_refine.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_layer_reciprocal.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_metric.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_layer_primitive.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_signed_layer_mass.js'
+      - 'topics/visible-flex-larger-amplitude/computations/larger_block_lobatto.js'
       - 'topics/visible-flex-larger-amplitude/computations/r1381_sphere_mixed.js'
 permissions:
   contents: read
