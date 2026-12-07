@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r940_construct_the_entire_geometry_preserving_material_isotopy_by_exact_nearest_projection_and_carry_its_true_first_differential.py",
-  "source_git_blob": "8d3f0e3373d572b4d9d15f944537ed0140ed3bfa",
+  "source_git_blob": "aa478f8b5f8269e56d2837ec831bff911631895a",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -28,5 +28,14 @@
   "derivative_audit_step": 0.00002,
   "derivative_error_limit": 0.001,
   "unprojected_macro_lower_bound": 1.305029914,
-  "scope": "One actual construction of a finite-piece, geometry-preserving material isotopy on the new entire analytic broadened Enneper sphere. True nearest-projection normal and level equations; all material tangent columns are transported by the exact KKT derivative. The seed has fixed unmarked image and delta_E=0. No common-metric family is claimed; directed root and cardinal bounds remain to be certified. No original meshing or material route search is repeated."
+  "scope": "One actual construction of a finite-piece, geometry-preserving material isotopy on the new entire analytic broadened Enneper sphere. True nearest-projection normal and level equations; all material tangent columns are transported by the exact KKT derivative. The seed has fixed unmarked image and delta_E=0. No common-metric family is claimed; directed root and cardinal bounds remain to be certified. No original meshing or material route search is repeated.",
+  "previous_technical_failure": {
+    "run": 47782275693,
+    "job": 146503870958,
+    "artifact": 16042943067,
+    "bytes": 471,
+    "sha256": "ab9c0b9a5d9504f6d264d9d75c9938b35f5d329d7bbb5e154db33d535becfa54",
+    "stage": "First marker projection batch, before any material-map step",
+    "error": "NumPy 2 batched vector RHS requires an explicit trailing singleton dimension; no completed scientific material map existed"
+  }
 }
