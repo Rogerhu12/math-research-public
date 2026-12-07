@@ -22,7 +22,7 @@
 
 现已用实际物形的调和电势选自由纬线，使两条真硬边的材料角均固定。整球调和焊合的最细网全正，细网两边角差 $<6.7\cdot10^{-16}$；用 64 个纬度区间分别拟合标量密度，软区最大绝对对数误差仍为 $.689648$。零模与二模的物理通量相关在三网分别为 $-.07571,-.07260,-.07136$。对任意内区换标，若实际度量达到 $1$ ppm，连续相关绝对值必须 $\le10^{-6}$。 [两边界通量门、实际形导与整球注册](results/R940-the-two-hard-boundary-circles-of-a-complete-soft-annulus-impose-a-one-ppm-harmonic-flux-test-under-arbitrary-interior-registration.md)
 
-恢复同一物形的真实 $C^2$ 坐标导数后，三种世界分片支撑半径的全部 $540{,}930$ 站和 $1{,}081{,}856$ 个三角形都保持正向。所留半径 $.24$ 直接给整球六迹，两个硬芯误差 $<3\cdot10^{-14}$；两端固定到二阶的真实径向样条使最大绝对对数 Gram 误差为 $.617185$。固定硬区的软物形仍要改变。在真实非脐镜经线的一小段外侧，可以用完整空间改形独立调节任意有限组镜偶边界通量和模量；已证明的局部邻域大小还不足以判定能否把全部通量调至目标。 [完整六迹和径向样条](https://github.com/Rogerhu12/math-research-public/actions/runs/47873922007/artifacts/16085160428) · [实际软环的局部形状自由](results/R940-the-complete-physical-soft-annulus-can-adjust-any-finite-set-of-even-boundary-flux-modes-by-smooth-changes-in-one-real-meridian-neighbourhood.md)
+恢复同一物形的真实 $C^2$ 坐标导数后，三种世界分片支撑半径的全部 $540{,}930$ 站和 $1{,}081{,}856$ 个三角形都保持正向。所留半径 $.24$ 直接给整球六迹，两个硬芯误差 $<3\cdot10^{-14}$；两端固定到二阶的真实径向样条使最大绝对对数 Gram 误差为 $.617185$。保持负肩和腰的全部位置场时，正帽可以改变梭面轴比、高度和独立的四、六模边界高度，并逐点保留其材料度量。原全物上九种轴比与五组新非线性帽均已实价，真正两软环仍须求解。[实际帽与材料六迹](results/R940-the-positive-cap-of-the-joined-sphere-admits-independent-even-physical-Dirichlet-modes-with-its-entire-round-material-metric-fixed.md) 在真实非脐镜经线的一小段外侧，可以用完整空间改形独立调节任意有限组镜偶边界通量和模量；已证明的局部邻域大小还不足以判定能否把全部通量调至目标。 [完整六迹和径向样条](https://github.com/Rogerhu12/math-research-public/actions/runs/47873922007/artifacts/16085160428) · [实际软环的局部形状自由](results/R940-the-complete-physical-soft-annulus-can-adjust-any-finite-set-of-even-boundary-flux-modes-by-smooth-changes-in-one-real-meridian-neighbourhood.md)
 
 ## C exact：双肘球的全像障碍与全时具厚度和双幅的闭环面
 
