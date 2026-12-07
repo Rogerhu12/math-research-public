@@ -1,0 +1,115 @@
+{
+  "owner": {
+    "field": "aabd2f3af15f190d5b013d92ee17b124a8b6c68d449a1607bd1364b01cea2c58",
+    "x": "01cb70218efc6bec8fa78ff8a95cf31093250b39cf01d91ccde544388505ca40",
+    "d": "9fea5a4fef872cbae2dd10a928f74f15622bf19b33451120dfd76a354d488187",
+    "operator": "df84dceb779d6bf0f3c14cb9e81f72b80997c499dea7805cc8ee29c364a971a4",
+    "A": "162a3c52e2ccd262075d9ab3a9617685dc8f2764ddc3ce9116e6b48e2b940b93",
+    "W": "b1fed7cf986b4c96f882071f186ff3b472d2114c9745215033c79a16088f34dd",
+    "H0": "75e34fb9c6163a6180975acd341acf7ba0cce5a2c0c186bd6df439ef8a8088c2",
+    "windows": [
+      {
+        "label": "exterior_principal_curvature",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": 1,
+          "q": 0.004790525714338622,
+          "u": 3.141592653589793
+        },
+        "sigma0": 0.004790525714338622,
+        "u0": 3.141592653589793,
+        "radius_mm": 1.767281797750234,
+        "radius_to_equivalent_active_disk": 1.0,
+        "g_sigma_sigma": 3706.456862991088,
+        "g_sigma_u": -7.584419351982068e-14,
+        "g_u_u": 3706.46520681782,
+        "sigma_bound": 0.02902861593271395,
+        "principal_quadratic_coefficients": [
+          6.805340454878438e-26,
+          5.217409493178943e-13,
+          1.0
+        ]
+      },
+      {
+        "label": "interior_principal_curvature",
+        "source_peak": {
+          "chart": "shoulder",
+          "side": 1,
+          "q": 0.007285591190556653,
+          "u": 3.141592653589793
+        },
+        "sigma0": 0.007285591190556653,
+        "u0": 3.141592653589793,
+        "radius_mm": 1.767281797750234,
+        "radius_to_equivalent_active_disk": 1.0,
+        "g_sigma_sigma": 3706.4568632752203,
+        "g_sigma_u": -1.5144280119450198e-13,
+        "g_u_u": 3706.4862131659806,
+        "sigma_bound": 0.0290286159316013,
+        "principal_quadratic_coefficients": [
+          1.0,
+          1.8193859022191394e-12,
+          8.27541265298438e-25
+        ]
+      }
+    ],
+    "plan": "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00",
+    "source": [
+      "results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json",
+      "40d3a239e5b4d7d3e69148ea756b7a899c5880a23ff884418d46657d5d573d69"
+    ],
+    "rule": "g5t4096"
+  },
+  "info": {
+    "active_source_nodes": 5588,
+    "active_tiles": 24,
+    "natural_eigenvalue_range": [
+      6.596810853155055,
+      27.43033422567064
+    ],
+    "source_action_Nmm": -0.0028940483326587974,
+    "central_shell_action_Nmm": [
+      -0.0028940483331194376,
+      -0.0028940483314714503
+    ],
+    "centered_difference_between_steps_Nmm": 1.6479873021779667e-12,
+    "directional_energy_changes_Nmm": [
+      [
+        2.9560091906145544e-08,
+        -2.8320874756243217e-08
+      ],
+      [
+        1.4625143805648694e-08,
+        -1.4315339509065814e-08
+      ]
+    ]
+  },
+  "arrays": {
+    "g": {
+      "path": "reference_arrays/g.npz",
+      "npz_sha256": "84d6212a5902b8bf4b968cbf1dcb130ed187370ddb5b05ebe348338f5be7959b",
+      "raw_sha256": "835aa4b8b70313e6541aae39cb87c5faf90e31878febdb23139536cd0170f465",
+      "shape": [
+        6
+      ]
+    },
+    "gram": {
+      "path": "reference_arrays/gram.npz",
+      "npz_sha256": "c08a311349d228dd684329b1021244cc96252b2a693a934a075f67d0afcf37be",
+      "raw_sha256": "277221c8ec1f2b191ffe5d045dc4e6d74223a961e482b6ff2c772e20ba3b0079",
+      "shape": [
+        6,
+        6
+      ]
+    },
+    "source_map": {
+      "path": "reference_arrays/source_map.npz",
+      "npz_sha256": "e692eca550ca3d0cf2ad13b90cbf01b932592e560617c882b0134a140bb00187",
+      "raw_sha256": "fc2fab519fc29c9781392d83dfbaa13bb39d35e81165a16d4fcb7132610e5bf9",
+      "shape": [
+        6,
+        6
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "attempt": "1",
+  "case": "H040-soft-free270-six-curvature-components-at-the-two-measured-2447-hotspots",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json",
+      "--plan-sha256",
+      "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--minutes",
+      "270",
+      "--tile-rings",
+      "4",
+      "--kernel-cache-mib",
+      "0"
+    ],
+    "name": "H040-soft-free270-six-curvature-components-at-the-two-measured-2447-hotspots",
+    "script": "contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1782, "sha256": "f74153d2007cbfdc461dff7da272288e46ad90a3340b24df010deb09e40fdd8c"},
+    "actual_H040_soft_free270_surface_curvature_space_and_measured_material_sources.json": {"bytes": 5943, "sha256": "580a7d790cdc7ac8f04a44c9453d7f1d0f1318216902a82b185dd4d7cca610eb"},
+    "failure_2453_surface_curvature_field.json": {"bytes": 6370, "sha256": "ab61bcd7e2f38bafb99cfed660d32263ff2308f9e796b0415dcb5d199193c872"},
+    "new_material_work/g5t4096/identity.json": {"bytes": 3833, "sha256": "10a4bee25b8d7570da3ccc1f0022199973eda30bf006481fe312cedf3dd99392"},
+    "new_material_work/g5t4096/reference_arrays/g.npz": {"bytes": 257, "npy_raw_payload_sha256": {"values.npy": "835aa4b8b70313e6541aae39cb87c5faf90e31878febdb23139536cd0170f465"}, "sha256": "84d6212a5902b8bf4b968cbf1dcb130ed187370ddb5b05ebe348338f5be7959b"},
+    "new_material_work/g5t4096/reference_arrays/gram.npz": {"bytes": 463, "npy_raw_payload_sha256": {"values.npy": "277221c8ec1f2b191ffe5d045dc4e6d74223a961e482b6ff2c772e20ba3b0079"}, "sha256": "c08a311349d228dd684329b1021244cc96252b2a693a934a075f67d0afcf37be"},
+    "new_material_work/g5t4096/reference_arrays/source_map.npz": {"bytes": 513, "npy_raw_payload_sha256": {"values.npy": "fc2fab519fc29c9781392d83dfbaa13bb39d35e81165a16d4fcb7132610e5bf9"}, "sha256": "e692eca550ca3d0cf2ad13b90cbf01b932592e560617c882b0134a140bb00187"},
+    "new_natural_frame/identity.json": {"bytes": 4403, "sha256": "e11ad70bd51e39a21f19cda7f969d2dadc3da4516127cf94f9dc9ed71505cc89"},
+    "new_natural_frame/reference_arrays/cross.npz": {"bytes": 109039, "npy_raw_payload_sha256": {"values.npy": "748eed0584794944ede0ee8adcf0150dbe87849bc8113a5cd28042f5d0871de9"}, "sha256": "efa533f7ac37417d4b6f09aa4d6d3c6b8170de2fe2de62158c1c06422715c7ff"},
+    "new_natural_frame/reference_arrays/local.npz": {"bytes": 513, "npy_raw_payload_sha256": {"values.npy": "fc2fab519fc29c9781392d83dfbaa13bb39d35e81165a16d4fcb7132610e5bf9"}, "sha256": "e692eca550ca3d0cf2ad13b90cbf01b932592e560617c882b0134a140bb00187"},
+    "new_natural_frame/reference_arrays/small.npz": {"bytes": 409, "npy_raw_payload_sha256": {"values.npy": "c6e372a7ba46e85143bfddbe10855c947b6c4786884107c1615f4b5c8276fc78"}, "sha256": "ca3ea52c00a586ba1b19b70b555dea2e8d7647796507f41e81b6d21eed8e8c12"},
+    "new_natural_frame/reference_arrays/top.npz": {"bytes": 351, "npy_raw_payload_sha256": {"values.npy": "ece5b38d3fe43557dc9f69e5a21ed1cc9f6d876220ea22f49491fb4d46bc90ed"}, "sha256": "fbe308838d4916683fdf4b1b95b3c7312f15c5107c81e94b059213ac45d8ded4"},
+    "registered_blob_prefetch.json": {"bytes": 24209, "sha256": "c0fc3790c0122cb5edc17f5774fc1045fd7834615d60c9442114de1df13d2c12"},
+    "registered_blob_prefetch_summary.json": {"bytes": 794, "sha256": "d98643cffb3f9170b1e554e27fe3b4c069060e9b70369968c63e89bf6e332e0e"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "7fe1e91dfe2e848aaa0e749a18566beac312ef0271cfc4d370f81ac0c940b1fc",
+  "run_id": "47811770188",
+  "script_sha256": "9c17032a03c7b100796205c9ddd9fef92f9156fd1e6f75c448fbe32946e21ba8",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "22e0509f32f663797b3b20e024d7e1a33bf8eaad"
+}
