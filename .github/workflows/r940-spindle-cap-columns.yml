@@ -43,7 +43,7 @@ jobs:
           unzip -q F.zip 'complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz' -d data
           gh api repos/Rogerhu12/math-research-public/actions/artifacts/16067485333/zip > plane.zip
           echo "414133ccc6f363c8b035dafc6ba48e5db6f2efbbcdade76cbb3628e5309a1dff  plane.zip" | sha256sum -c -
-          unzip -q plane.zip 'complete-nonconstant-strong-arc-carrier-with-unchanged-large-circular-seat.npz' -d data
+          unzip -q plane.zip 'full/complete-nonconstant-strong-arc-carrier-with-unchanged-large-circular-seat.npz' -d data
       - name: Adjust the actual physical body under its reach and diameter inequalities
         run: |
           set -euo pipefail
