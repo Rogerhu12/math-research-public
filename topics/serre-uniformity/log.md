@@ -236,3 +236,14 @@ R2084已成功10ab94cda8ae955abb2394b205f4f548bc80db0d，正文逐字核blobedec
 2026-12-07 07:36:03 UTC公库实际git pull --rebase成功HEAD0e7770fea16a182cd75bcbdbb1544538859cd818，07:36:08私库成功HEAD452f29400c131e2e1db980cc4419fc393771fcee；既有只读run47758374113新job146473960720，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:36 UTC。
 该双pull覆盖global在07:34:51的CAS拒绝。2026-12-07 07:38:15 UTC公库实际git pull --rebase成功HEADd8407dcbe3803476a39b8dc3f6ae3095a68ed848，07:38:20私库成功HEAD85c71ad3b352dde1435dac1e99c9a6c0c426b5a7；既有只读run47758374113新job146474924926，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:38 UTC。
 该双pull覆盖height在07:37:03的CAS拒绝；必须各自读取新head后重建，不回放旧树。两代理新证明保存于永久Git对象及本地pending；根审尚未完成者不改正式覆盖。原p探针未重跑。
+
+
+## 2026-12-07 — R2086：原三次/四循环的Burgess四次导子规模
+
+- **R2086：全部原非立方与异商立方的四次导子尺度**：[R2086](results/R2086-fourth-power-conductor-scales-from-the-original-cubic-and-four-cycle-detectors.md)。非cube且K≠M的全部有理原点、同K最高深度积Π_K满足Π_K²≲(D_K A)^{1/2+ε}，A计全部正负三活动素，常数有效；p|A时D_K(A/p)≥p^{3−o}。真cube、K≠K₃,M则Π_K²≲H^{1/2+ε}，H为D_K,D_K₃联合素积；同K有p1mod4时H≤D_K，得D_K≥Π_K^{4−ε}，无三进/分母限制，Siegel常数未有效化。固定Eisenstein短盘矩及Dirichlet四卷积逐项付边界、删素和全层真迹；大导子仍留。
+
+c89a64f9与d210bdb9两冻结全文根审；height/kummer独审二维矩与原窗口接口。根直接重读R251全部所需§3/§5、R2042全文和R2004全文，核同一个有限全歧好模型保留原Frobenius，以及所有同商最高整层迹零。EBICM原导言/Th1.1、Thorner–Zaman原p1051 Th3.1均直接核读；Weil原DOI读取失败、PMC被浏览器检查阻挡，保留经典有限域乘法角色和引用而不声称已读该扫描原页。
+
+二维原点格盘的两U区间、m₀剩余类平移、yU<Q真实乘积碰撞与除数平方、split两个F_q及inert F_q²均逐项核。大坏d只分配给非零差，没有+1；共同删素的小/大d分界以δ/2支付。到H⁸之后改用周期格边界，不将恒定幂节省积分到无穷；主项非实六阶一处值有效。1D七二角的primitive conductors每边乘积H²，8部固定算术级数，四卷积first-long-coordinate及完整Euler等式，正边实二次L(1)必须保Siegel无效性。立方K≠L/M与p3mod4只联合H的边界明确；R2082旧v₃J0子窗不重计。
+
+R2085成功976e9a061fcd8c26541a84c45d1778cbbfaca0c5，正文逐字核blobc5f003827e0de7009b8f5bdf34eb09e796bf39a9。global二维源在07:36实pull恢复后成功c89a64f9；height偶源在07:38实pull恢复后成功c2b6d849214d16bc005b438b0af6b2dc1a74b37e，blob b37e2446d0f2e9e3e470be023886bb70e84ee238，代理逐字核。根正在全文读kummer68eed有限型、56930偶分量与新ca07球形二处一般化；后者尚未根核不改覆盖。

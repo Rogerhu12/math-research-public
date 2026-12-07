@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2086：全部原非立方与异商立方的四次导子尺度**：[R2086](results/R2086-fourth-power-conductor-scales-from-the-original-cubic-and-four-cycle-detectors.md)。非cube且K≠M的全部有理原点、同K最高深度积Π_K满足Π_K²≲(D_K A)^{1/2+ε}，A计全部正负三活动素，常数有效；p|A时D_K(A/p)≥p^{3−o}。真cube、K≠K₃,M则Π_K²≲H^{1/2+ε}，H为D_K,D_K₃联合素积；同K有p1mod4时H≤D_K，得D_K≥Π_K^{4−ε}，无三进/分母限制，Siegel常数未有效化。固定Eisenstein短盘矩及Dirichlet四卷积逐项付边界、删素和全层真迹；大导子仍留。
+
 - **R2085：二处好扭余型的双歧二分点导子窗**：[R2085](results/R2085-the-remaining-dyadic-good-twist-and-ramified-two-division-conductor-window.md)。原K=k₂、2惰，裸H₂/k在2和p均三歧，则全部有理J满足D^{5/6}f₂>p^{1/3−ε}。真正未被R2079覆盖的是原E在Q₂可二扭为好SS、v₂J≥12且3|v₂J的余型；整数及非Eisenstein全极点三倍赋值旧窗不重计。Bp中所有maximal orders的BT球计数不付h_K额外因子，正标签无+1计数给clean行；同一二旧/新奇首槽、全q范数和变化D的复尖完成一般分母窗。Siegel使阈值未有效化。
 
 - **R2084：二处未定因子全消与原反向分子的二次测试**：[R2084](results/R2084-the-exact-dyadic-character-and-directed-quadratic-numerator-tests.md)。任意原K=M、p11mod24、全部有理J，R2052 II的未定位a恒0，ξ平方类精确为3^c|X|且s_T=−(sgn(X)n/p)，不需三进条件。另若原J在Q₃为cube且三处几何惯性无3，则两个实际Ω±在3同时平；原反向活动分子积P_rev满足全有理P_pole P_rev≥p^{3/4−o}、整数P_rev≥p^{1−o}。p23反向素必(q/p)=+；p11整数按[X]₃=±3分别必(q/p)=(3/q)或+，全无未知bit或B=odd(J−1728)上界。v4/δ−平方分母旧Hilbert空支不重计。
