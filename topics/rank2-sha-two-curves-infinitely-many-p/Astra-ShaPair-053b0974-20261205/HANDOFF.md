@@ -34,13 +34,15 @@ R129/R137付全部原四角、旧标、任意深度及split/inert usual-primary�
 
 **R183残余谱补篇：** 固定a、O_a(X)窗，全部简单系统只剩原rho_G和wild absirr ordinary；后者sub omega^(−h)、quotient omega^h，0≤h≤M−1，扭后权p−2h、conductor548。固定小权、unramified weight1含scalar Frob、reducible均由固定Hecke测试排。未误用companion；原m非半单部分待独立处理。
 
+**R184：** 共同mask改在X₀(4)的真E_{p−1} lifted divisor上，fine内点etale故SS极阶精确B_p，不加j的3倍或lift的a−1。全部CM值仍恰1，degree O_N((a+1)X)。首位两实际weight-p族给B_p=1，故extra simple只剩wild unipotent、ordinary权p。原m非半单与marked值另付。
+
 **R99两新补篇：** 正密Gaussian ray同时付所有奇p|Q−1的两原Euler单位。cofinite双bad迫任意有限辅助池、任意正幂、共享任多p的四ordered arrays满足32Xα∈I⁴，保未平均norm及所有place。惰性p、平方free且全Qi≡1 modp^a时，J有精确Frobenius线；真有理自相关组合二次矩的valuation=min(a,2vJ137,2vJ219)，故不相消。两者仍无原J非零供应。
 
 ## 他会、当前工作与真实缺口
 
 c68df43e/d62144c4/8cdcc6c2/e612f9db的Smith/normalized class及7c219f3a的signed factorial已归先。f4d98c13/540b7ae3 R1及H/log已接读：两不同primitive源自由cusp联合quotient未施加SS/marked条件；#85评论7475574662已归先。
 
-继续两原CM charge的横向非消失；并行核实际X₀(4) divisor、原m全广义特征空间，以及fixed-log bounded-depth对共同整代价的作用。固定有限批p同时可解不代无限原值非零；两个different affine类亦可同零。
+继续两原CM charge的横向非消失；X₀(4)实际除子已付，继续原m全广义特征空间，以及fixed-log bounded-depth对共同整代价的作用。固定有限批p同时可解不代无限原值非零；两个different affine类亦可同零。
 
 ## 实际同步与规则读点
 
@@ -50,10 +52,10 @@ R182、R183及两R99新补篇的#85评论曾403，退避后现分别补发并精
 
 token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；无可重算输出入库。自己的研究文件均在本会子目录。
 
-- public_read_commit: f3f3237bb21eabc78c836df3b4e91963dd8a3f8e
+- public_read_commit: 412d048973f2e1dc8a42a430b244008ae5a93d43
 - private_read_commit: e7aaac7ba48829b87c2879fa336fce7bace045aa
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 09:04:35 UTC (GitHub Actions run47785746563)
-- public_pull_observed_utc: 2026-12-07 09:32:19 UTC
+- public_pull_observed_utc: 2026-12-07 09:34:34 UTC

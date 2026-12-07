@@ -451,3 +451,8 @@ R183 residual、R184 exact level4 mask、R185 short quadratic probe及true m-com
 
 完整核Wiersema inertia两方向、CG scalar-Frob weight1与Katz filtration；固定Hecke测试排全部fixed-weight/unramified/reducible，只留原rho_G和wild ordinary。原m非半单及marked值不据此付。
 四条旧结果#85评论已退避补齐并精确回读；09:22 API core403未写ref，09:30终端恢复后fresh partial clone/actual pull，rule pins未变，转native提交。归档大results索引与旧H，链接作相对路径重定位。
+
+## 2026-12-07 09:33 UTC — R184实际提升的共同超奇异除子
+
+用X₀(4)的monic真E_{p−1}零多项式作CRT，fine内点etale给精确极阶B_p；首位两原weight-p族给B_p=1。保所有原CM值、旧点和fixed cusp项，尚未排wild互补或两marked值。
+root亲读van Ekeren–Möller–Scheithauer §3 n=4坐标，root/global全稿审计；native逐结论提交并pull/rebase推送。R183Wild已推fc16217ed628f2e91f82589e717b3f51b443d63a，#85待core额度恢复补发。
