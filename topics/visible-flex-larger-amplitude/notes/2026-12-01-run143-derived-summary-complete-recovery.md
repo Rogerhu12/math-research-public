@@ -44,3 +44,6 @@ The original counts remain 18 training numerical failures, 9 complete frozen rep
 Whole-file literal review found zero target basename/Git/SHA references in 209 current request/followup documents, 39 prepared Run154/155/157 files and ten active Run156 input files (258 files, 7208950 bytes). The 209 current metadata identities were rechecked at `0d1715391ba0feb91dcd769cd4b500b96e178828`; complete review: control Git `34468898cbc1375167a8c7727ad1fcd6727b6b54`. This states the checked scope; future or unexamined historical consumers may restore the full old path first.
 
 The full original return notes retain all stage/refit/frozen records, terminal details, scientific identities, failure traces and source bindings. All true recovery parents, active/prepared science, source budgets, original arrays and mathematical results remain untouched. Root independently verifies the current target and exact reproduced whole file, then retires only this derived summary through ordinary CLI and records the actual receipt.
+
+
+2026-12-07 再注：本页原恢复所需的三份第一手记录中，cap-and-rim派生观察已按根15从当前树移除；其原完整blob与逐字恢复提交、全部十一源码/参数及完整预算失败范围现列于[retirement记录](2026-12-07-generated-actions-retirement.md)。另外两份仍留当前路径。上面的固定Git输入恢复法不变；先按该记录还原旧cap-and-rim路径即可运行依赖它的旧恢复程序。未删任何独立参数或科学源。
