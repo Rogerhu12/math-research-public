@@ -470,8 +470,11 @@ def main(cfg,root,out):
         raise ArithmeticError("The retained new-waist implementation audit has not passed")
     if waist_receipt["source_blob"]!=cfg["waist_audit_source_blob"] or waist_receipt["config_sha256"]!=cfg["waist_audit_config_sha256"]:
         raise ValueError("The retained independent waist audit is not the configured native result")
-    if int(data["new_joint_steps_accepted"])!=cfg["restored_joint_steps"]:
-        raise ValueError("The retained completed joint parent differs from the specified checkpoint")
+    if int(data["new_joint_steps_accepted"])!=cfg["restored_parent_joint_steps"]:
+        raise ValueError("The retained immediate joint parent differs from the specified checkpoint")
+    inherited_joint_steps=int(data["new_joint_steps_accepted"])+int(data["prior_joint_steps_restored"] if "prior_joint_steps_restored" in data.files else 0)
+    if inherited_joint_steps!=cfg["restored_joint_steps"]:
+        raise ValueError("The complete inherited joint-step history differs from the configured total")
     M=Model(data,atlas,cfg);z=np.zeros(M.size)
     full=full_state(M,z,cfg)
     baseline=full["report"]
