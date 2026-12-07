@@ -1,0 +1,12 @@
+{
+  "source": "feff239ee16c8120ac5cf5eace4014b8b41efd32",
+  "world": "5f3b2d0ee88acde212c2fcaed90103c4afe19b86",
+  "wells": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+  "method": "compute the finite extremal C1,1 initial surface containing the entire new oblique separator, with all hard normals fixed at the sampled stations",
+  "work_radius": 0.49,
+  "working_densities": [
+    "direct",
+    ".12",
+    ".08"
+  ]
+}
