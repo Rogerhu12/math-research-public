@@ -1,0 +1,20 @@
+{
+  "source_script": "scripts/r940_price_a_true_positive_time_interval_of_hamiltonian_stretch_inside_the_verified_open_patches_of_the_fixed_nonreal_metric.py",
+  "source_git_blob": "2c22c1979ea29ec244620c7ca6be05265ebcbd83",
+  "dependency_blobs": {
+    "scripts/r940_price_real_material_routes_across_the_complete_continuous_donor_cap_with_integer_chord_costs_and_enclosed_surface_vertices.py": "dd750a2b35eb44b6e58ec7965e04906f3fdcf550"
+  },
+  "continuous": [
+    2955032,
+    "6e9ce46f7d531ce1f018409e4708c0e806158e02377cc5e09e45d270750f82b2"
+  ],
+  "fit": [
+    746719,
+    "00556b43c155b12e8c9468f448b22f01a2a5342881cf60c14b88c60305c8fde3"
+  ],
+  "patches": [
+    37657,
+    "8dde745c840e81a7b785017a769f46b9ca783ef3fb0f6148ec4c118e223b2fe9"
+  ],
+  "definition": "Use the already registered 123 independent true C4 rate intervals, the actual strict site gaps, and local third derivative bounds to propagate an exact smooth Hamiltonian into a positive time interval and bound every common SPD metric from below."
+}
