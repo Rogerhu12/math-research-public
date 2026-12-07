@@ -14,6 +14,19 @@ def maxb(*vals):return Ball(max(hi(v) for v in vals))
 def pos(v):return Ball(max(0.,hi(v)))
 def sym(b):return Ball(0.,hi(b))
 def sqrt(v):return v.sqrt()
+def positive_ratio(a,b):
+    al,ah=a.hull();bl,bh=b.hull()
+    al=np.nextafter(al,-np.inf);ah=np.nextafter(ah,np.inf)
+    bl=np.nextafter(bl,-np.inf);bh=np.nextafter(bh,np.inf)
+    if np.min(al)<=0 or np.min(bl)<=0:raise ValueError('bad signs in positive quotient')
+    return Ball.endpoints(np.nextafter(al/bh,-np.inf),np.nextafter(ah/bl,np.inf))
+def positive_product(a,b):
+    al,ah=a.hull();bl,bh=b.hull()
+    al=np.nextafter(al,-np.inf);ah=np.nextafter(ah,np.inf)
+    bl=np.nextafter(bl,-np.inf);bh=np.nextafter(bh,np.inf)
+    if np.min(al)<=0 or np.min(bl)<=0:raise ValueError('bad signs in positive product')
+    return Ball.endpoints(np.nextafter(al*bl,-np.inf),np.nextafter(ah*bh,np.inf))
+def urt(a):return upp(a).sqrt()
 def row(s):return Ball.endpoints(s[0],s[1])
 def q_at(AF,i,l,r,reg):
     x=centered(l,r,Ball(AF.Z.times[i]))/(Ball(AF.Z.times[i+1])-Ball(AF.Z.times[i]))
@@ -49,7 +62,10 @@ def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
     else:
         if lo(kap)<=0 or lo(kn)<=0:raise ValueError('nonpositive interior curvature')
         logloss=pos(eps*kp.rng()/kap)
-    a0=W*W.sqrt()/(-C);d0=(jt*(-C)*W.sqrt()).recip();Q=wt*(-C)/W.sqrt()
+    ws=W.sqrt()
+    a0=positive_ratio(positive_product(W,ws),-C)
+    d0=positive_ratio(Ball(1.),positive_product(positive_product(jt,-C),ws))
+    Q=positive_ratio(positive_product(wt,-C),ws)
     t=(Ball.endpoints(l,r)-root)*eps;tlim=hi(t)
     if isgerm:
         mu=row(rowroot['kap'][0]);invint=None
@@ -115,7 +131,7 @@ def half(data,side,nt=512):
         width=z['dt'];htop+=width*pos(z['H']);hlow-=width*pos(-z['H'])
         jac=Ball.endpoints(lo(qstart)*lo(exp(hlow))/hi(z['q'])*(1-1e-14),
                            hi(qstart)*hi(exp(htop))/lo(z['q'])*(1+1e-14))
-        aa=z['a']/jac;dd=z['d']/jac
+        aa=positive_ratio(z['a'],jac);dd=positive_ratio(z['d'],jac)
         # Rates without either singular square root; singular defect is integrated separately.
         k=z['k'];sk=k.sqrt();ivW=(z['W']*z['W'].sqrt()).recip()
         V0=2*ivW;Vf=3*z['j']*mag(z['F'])*ivW/z['W']
@@ -129,11 +145,11 @@ def half(data,side,nt=512):
         e1sing=z['a']*Vf/omega.sqrt()
         # Conjugate energy on (y, I(p-pmean),pmean) at order zero.
         e0diag=maxb(z['ga'],-z['gd']+z['lk'],z['lk'],Ball(0.))
-        e0mean=(aa/mean).sqrt()
+        e0mean=urt(upp(aa)/mean)
         # The inverse derivative is nonlocal; separate its two multiplication norms.
         invd=(Ball(lo(dd)).sqrt()*3).recip()
-        e0c=sk*(upp(e0mean*(1+V0*jac*mean))+upp(V0*jac*aa.sqrt())*invd)
-        e0s=upp(Vf*jac*mean*e0mean)+upp(Vf*jac*aa.sqrt())*invd
+        e0c=sk*(upp(e0mean*(1+V0*jac*mean))+upp(V0*jac*urt(aa))*invd)
+        e0s=upp(Vf*jac*mean*e0mean)+upp(Vf*jac*urt(aa))*invd
         ex1+=(width*(e1diag+upp(e1couple))+invwidth*upp(e1sing))/2
         ex0+=(width*(e0diag+upp(e0c))+invwidth*upp(e0s))/2
         if z['local']:
@@ -147,8 +163,8 @@ def half(data,side,nt=512):
     # Perturbed curvature's signed log variation, charged only on the northern pulse.
     extra=Ball(.035347 if side else 0.)/2
     G1=exp(ex1+extra);G0=exp(ex0+extra)
-    strong=maxb(z['a']/omega,z['d'].recip(),z['k']/z['a']).sqrt()
-    weak=maxb(z['a'],z['k']*z['d'],z['k']/(mean*jac)).sqrt()
+    strong=maxb(z['a']/omega,positive_ratio(Ball(1.),z['d']),z['k']/Ball(lo(z['a']))).sqrt()
+    weak=maxb(z['a'],z['k']*z['d'],z['k']/(mean*Ball(lo(jac)))).sqrt()
     costs=[]
     for t0,la in zip(lv,local):
         A,D,Dlo,Ax,m=[Ball(la[name]) for name in ('ahi','dhi','dlo','ax','mu')]
