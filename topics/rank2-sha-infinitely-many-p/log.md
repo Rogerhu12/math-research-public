@@ -404,3 +404,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 09:18:13 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1243：根独立核整族移动3扭分母、D/S/V交换、原两Kronecker行逐系数符号、带−1赋值的低项及单位两行变换；六固定权的三窗逆、非零mean二扭anchor、W/F竖直二次展开和R0/aR1分别恢复全部保留。真固定family及同精度读数现全明确；高varying Taylor指标与原whole-Sha非消失仍需新算术约束，继续Frobenius全精度比较。
+
+### 2026-12-07 09:29:33 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1244：根独立核dyadic/δ全角色权、K₂六次开方、整族除子与原点常数，原完整函数V严格归于单一log y；duplication全分子、固定x二jet、两次p整除归一及真实S²a项核清。补逐点F₂=F₁G₁而不拆对角和。继续全Frobenius/Witt约束；原无穷p门仍开。另09:27:37实际partial clone/pull成功，HEAD9b28e81fa8c413c5cfdca3541a3ce7a1462cde14，两README相对82024a3 diff空，根已读。

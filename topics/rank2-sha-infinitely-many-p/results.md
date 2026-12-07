@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1244（原完整相对源精确降至单一log y）**：[完整证明](results/R1244-the-complete-native-relative-logarithm-is-a-single-log-y-source.md)。原dyadic/δ角色消项使V=−d²Σe log y/4=−d²Σe log(x−r)/3整族含常数成立；whole W=N_p(U)/(24p²)不丢低位。真实两Serre母显式，第二母逐点F₂=F₁G₁，仍保原对角加权和及高Taylor指标。
+
 - **R1243（原两惰性门及全部纵向余项同一固定相对Ξ）**：[完整证明](results/R1243-both-native-inert-tests-and-all-vertical-remainders-in-one-fixed-division-family.md)。真正移动三扭r(t)后整族D²Σe logΞ=−d²Σe x，真Serre交换给全W；E1/E2/DE3由L,SL,S²L，两原完整Taylor行及单位行变换全付。六固定权与二扭anchor分别追回R0/aR1，积分常数、低位与两除p不删。
 
 - **R1242（原Γ四张量独立与同inert射线四投影有限深度）**：[完整证明及双证书](results/R1242-four-independent-native-division-logarithms-and-bounded-inert-projections.md)。1296全轨外向区间证四个真实乘法商Fourier分量非零，2663有限域四行行列式非零；Γ1/Γ3非代数，各p四值Brumer独立。原两行U=0；argument±四投影各满足Frob项目条件，同射线同时有限深度。未消原全门余项。
