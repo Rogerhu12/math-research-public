@@ -1,0 +1,10 @@
+{
+  "source": "e290b08f55b8c8a944db7947d76e29eb77a38272",
+  "lambda": "261125/262144",
+  "stations": [
+    "LH+59/25",
+    "LH+7/2"
+  ],
+  "terminal": "4/5",
+  "construction": "one complete initial crown, exact reflecting section and last spherical great circle"
+}
