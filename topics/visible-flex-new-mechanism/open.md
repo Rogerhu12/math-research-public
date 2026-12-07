@@ -34,15 +34,13 @@
 
 当前[非凸脊闭环面与九相真空间曲圈](results/R940-a-complete-thick-torus-on-a-nonconvex-spine-has-exact-meridian-distances-and-a-periodic-binormal-continuation-of-nine-moving-marked-ovals.md)首次直接构成整闭初态。初径<9.903370，reach≥.994；同一经线上任两点的**整个环面内距**恰等于较短经线弧长。若指定末经线能接成整面，两标给材料幅>3.02887489，余>.05786414。整全角弧长和公共速度给定的binormal方程自动保留这两项真实Gram及正交性。47872734681/J146816252890，art16083118682，初物与9相位置/空间两喷流已存；8个正相在首宽.03的独立位置角导共同度量峰≤7.23e−7。更宽的单向推进在.033375–.05625触数值守门，二阶径向迹跨网误仍到.03987。当前改作**全经度与脊向周期的二维边值问题**。剩余是同一族的周期回收、完整固定g的空间时间精化、全时reach以及同末真实像变。初物证与单个经线窗不支付这些门。
 
-## D cap：完整Gauss生成函数的非线性闭合与大幅形状
+## D cap：同一厚闭球上的正曲率盘、深鞍片和完整补环
 
-[完整生成函数方程和实际分支](results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md)以h_s=p′b及u=v+b准确实现Gauss面积和联络，只余一个法向闭合标量；h不除p′，混K的不同物质纬度可有独立分支。积分后的实际XYZ及两极/镜中纬二迹才用于g和几何检查，不能把未闭的形式frame当嵌入。
+[深鞍片和正曲率盘的完整球面](results/R940-a-deep-initial-saddle-and-a-positive-disk-on-one-thick-sphere-pass-every-hard-material-pair-distance-at-every-time.md)取固定滚动半径 $.465$ 和骨架球半径 $1.85$。两张硬片各自保持同一度量；相对光顺可保 reach $>.464$、初径 $<4.631$。五对材料标给全刚体商位移 $>1.4720$，末段与初态不全等。初闭面上**任意两硬材料点**的最短距离均不小于各时刻的对应空间弦。证书包含同片、跨片以及任意经过软区的路径。
 
-m3连续七个新状态已得实际g约1e−8，但材料幅很小且下一点先触κD>10。m2真各向异性极、精确极gauge的两整支也在g<1ppm时先到焦门：H.60支为经向曲率，H.72/B.25支为弱侧平面曲率。B.25已满足Xss=Xsu=0可插真正宽柱；再换退K条件不能解决已定位的弱侧压薄。旧两支停止重复。
+两条材料边之间的真实补环由上展面、上圆角、固定半径球面带、下圆角、下平移鞍面五部分构成。[完整补环的边界通量与面积诊断](results/R940-the-whole-registered-complement-of-the-deep-saddle-sphere-has-measurable-boundary-response-and-density-defects.md)在三个独立网格和四个质量参数上计算两条已注册边的反应。最细网初末调和容量为 $2.85276$ 与 $3.43002$；加入全环形导后的实际二十步仍有广义能量比 $.59667$ 至 $1.68400$。现已用七张实际坐标图重新还原五个物理部分的全位置、一阶和二阶导数；后续须同时改变补环形状并控制完整共同度量和光顺接缝。 [七图复现源码](scripts/r940_develop_all_seven_actual_two_jet_charts_of_the_whole_mixed_curvature_annulus_between_the_analytic_disk_and_translation_saddle.py)
 
-当前唯一触8b5de409829d61874ab791c0406a761ee4d09287，真正m2/m4双临界初g的两种全非线性整帽求解：两角控制两个线性出口条件，再实际匹配两个有限幅度、极各向异性、整面六迹。有限生成谐波可生成无限Cartesian角谱，不触已证有限Cartesian谱刚性；线性双根不代非线性存在。双模后续short在固定角和幅度时g降至5.37e−7，静态再定角后1.33e−8；到双幅主项.047时细化至6.08e−7而κD10.5008，材料幅仅.0202D，当前固定比.17分支停止。原工件保留，不再磨同支。另一个解析正K全盘给真正连续时间的各向异性等距盘族；旧两盘间距被双端追逐排除后，选固定H1/16、圆盘q27/500、λ=16^(2t−1)、下盘镜高−1.908−.30t，r.484/目标初D4.83。八标1.47146仅是新局部宏窗，全盘全t两号球和全部标签追逐正在执行；整个补环仍是必须构造的真实物，不把双盘窗口当闭族。
-
-从整面各纬度取上下镜八材料标，可用全O3协方差得到真实幅度下界；腰部两点幅度不是唯一可用见证。选定静态g后才用同一S¹相位，且还需真实全尺寸可见座/装件；恒像相位仍δE=0。
+此前双模 Gauss 静态分支在达到宏幅前遇焦门，其计算及原双盘接收器已归档。 [生成函数与实际分支](results/R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md)
 
 ## 共同完成门
 
