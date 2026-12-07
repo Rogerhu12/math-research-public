@@ -47,3 +47,5 @@ R2116正文e76a6aab/blob b956ee26已推76835152；22:46:00与22:46:14 actual pul
 **秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。须付真rank1上界及分母，单$p$部分整除不能自动变为实数大小。
 root直接核arXiv作者页仅v1与BT正式出版记录；依题README，标注预印本不替代库内完整证明。原条件计算移notes，正文只保独立Reg/Sha下界；继续用已发表输入重建真上界。
 R2117正文d7750e2e/blob0a07f3ff已推ae870d23；22:52:16 actual pull读d7750e2e62f37a6c99031b69ec7901146652d0c5，两README无变。open改写前逐字存through-R2117-half-points，完成标准未放宽。 native再重置后22:55:46公库actual pull读ca11fa85be81aec83ecd8544104bd1590b45c8f4，两README未变；私库另由job147047832311实际pull运行中，未虚报。
+
+2026-12-07 22:58:13 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADea4b68d06e8b241fcdedde5e7283e866b71b4931；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
