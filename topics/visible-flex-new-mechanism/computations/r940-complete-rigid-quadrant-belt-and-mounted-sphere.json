@@ -1,0 +1,23 @@
+{
+  "source": "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d",
+  "amplitude": ".075",
+  "scale": ".92",
+  "mu": "10^(1-2t)",
+  "corner": "pi/4",
+  "sphere_radius": "1.85",
+  "rolling_radius": ".465",
+  "center": [
+    "-.95",
+    "-1.25",
+    "-.1"
+  ],
+  "source_mark": [
+    "-1.35",
+    "-1.35"
+  ],
+  "cap_unit_direction": [
+    ".58",
+    "-.325",
+    ".75"
+  ]
+}
