@@ -1,0 +1,8 @@
+{
+  "source_commit": "7eaa34c54644a280bccd4db6eb0f445e2767f86d",
+  "retained_current_manifest": "results/runs/47929301429/extension-1-read-H040-soft-free270-399-field-and-current-material-trials/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2127,
+  "tracked_directory_before_bytes": 199985869,
+  "registry_sha256": "d66d20288be38a4dea6d905ea8175f24f0961c1114ed63a8ed2bcde483c79233"
+}
