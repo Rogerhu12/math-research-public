@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2114应用补充：同一CM比较的全局辛号**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。原3处真好纤维与非标量Frob锁全部同构为辛正；每个reverse三活动q必(q/p)=+，split还q≥3p²ʰ/4。等二域的单一F=u±v必v₂F1mod3、3|v₃F和vₚF；w非2mod3定唯一因子，并在准确活跃条件下补p11的χ12号。若去2/3/p的B_F是NR，原x±y（u=xᵖʰ,v=yᵖʰ）必有同枚NR素恰3mod6估值；真实cube-free奇部排匹配、不限两接触大小或极点数。非匹配R⁴与大R余支仍留。
+
 - **R2114**：[两条真实二分域的四次方正接触界](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。原负平方参数中，C[pʰ]≅有Q三挠A_b[pʰ]而C[2]/A_b[2]不同，必有效p²ʰ≲ε(10+R)^(1/2+ε)，R仅S的非三倍q≥5；极点个数/大小任意。两真实立方角的乘除导子互补，短理想和及非实留数有效；检测素即使是真pole也由全层CM标量线付q≥3p²ʰ/4。等域精确[b/S]=[u±v]，p/3/所有小裂接触的单位类及单一reverse集合同步测试全付。等域与任大R仍留，不误并不同p的靶/迹。
 
 - **R2112应用补充：原三分划的指定负理想类**：[同一R2112 §6](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。F₃=Q∛(2uv/S)=Q∛J上L₃=F₃√(1+γ²)非平、全部未歧且6uvS全裂。每枚负素理想𝔮|q均迫p²ʰ≤16q，故Minkowski给p²ʰ≤128/(9π)√|discF₃|≤128√3/(3π)rad₃(2uv/S)。同一真三挠靶支付任剩余次数，无ray模数；单层去log，不把不同CM迹误合全积。F₃异于原二挠三次域；变化判别式仍留。
