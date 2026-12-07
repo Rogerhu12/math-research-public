@@ -1,7 +1,8 @@
 name: Restore every chart on five complete mounted spheres including their actual common strip
 on:
   push:
-    paths: ['topics/visible-flex-new-mechanism/computations/r940-restore-the-five-new-mounted-saddle-and-sphere-surfaces.json']
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-restore-the-five-new-mounted-saddle-and-sphere-surfaces.json'
 permissions:
   contents: read
 jobs:
