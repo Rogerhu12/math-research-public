@@ -1,0 +1,78 @@
+{
+  "schema": "q151-completed-free-phase-reference-check-v1",
+  "original_commit": "275371e5cba0107ce128fae11b9cf5a83a81eec6",
+  "candidates": [
+    {
+      "path": "results/runs/47270394616/extension-1-H060-actual-canonical-F5-phase-history-step2p5/output/source.json",
+      "bytes": 17400,
+      "sha256": "c127a3819896a5c8b3ff5432a7322aa8cc8f3c5e5be7052b7bef9c761ac7a7a9",
+      "git_blob": "3ddf88f886249b40c56d0dab10dfa2f5330a0174"
+    },
+    {
+      "path": "results/runs/47270394616/extension-1-H060-actual-canonical-F5-phase-history-step5/output/source.json",
+      "bytes": 16652,
+      "sha256": "0a24b741925d03a871eb1278fcd8e360977fa8eadc35b7419dbe42ea78c48514",
+      "git_blob": "ca7b0b2fe55aa3b838a4fc3a1c6d8e025ed1e6d7"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-D150-actual-canonical-F5-phase-history-step5/output/source.json",
+      "bytes": 26271,
+      "sha256": "a974ab832e8d40b5baad1dd6206e0d70ce6dd3c48d67022ca9d7f7adcaf011f4",
+      "git_blob": "3b45ee87c7157187654bf63846b7716e4c67ebd7"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-H010-exact-runtime-canonical-F5-actual-history-step5/output/source.json",
+      "bytes": 23061,
+      "sha256": "483e9312e39b855769094655bf5c184b1d0a1fb053d6387f0681c76ea940166e",
+      "git_blob": "38f5e52b540b08156bce461bd8eec532edef51bf"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-H020-exact-runtime-canonical-F5-actual-history-step5/output/source.json",
+      "bytes": 23062,
+      "sha256": "cab1289433ef1419567a3fb7531731cab820c6a959eb8f075f10d1d5a87e941e",
+      "git_blob": "d625d33b59fd7c8188d5f1fb03d57588aa14b02f"
+    },
+    {
+      "path": "results/runs/47280244657/extension-1-H040-exact-runtime-canonical-F5-actual-history-step5/output/source.json",
+      "bytes": 23062,
+      "sha256": "60fb9abc5aa75bf2f9afcde7c89ffd7c791725d346032cc7cafeb1d87fa9a6d2",
+      "git_blob": "4b12468d3650e29915c2ba25b3f2b19a4456365e"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-D150-actual-phase-history-saved-prefix-material-increment/output/source.json",
+      "bytes": 26573,
+      "sha256": "f878a34aa3446cac033803f994abf6ec2654cb9026df9b14161d9c17edae0156",
+      "git_blob": "71829328033593a5cc98d8cc722b86ed69fb8b3c"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H010-actual-phase-history-saved-prefix-material-increment/output/source.json",
+      "bytes": 23363,
+      "sha256": "c2e8a8ce555a84e100672f80f2c2f709028bf184e5897584a0be382b85564838",
+      "git_blob": "9f8240d405fa7825d8bd9f778aeddc4c25637134"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H020-actual-phase-history-saved-prefix-material-increment/output/source.json",
+      "bytes": 23364,
+      "sha256": "65118bf8e8b050e1b8cf82b2385dfa31b314826fbf05b0cc8dba41e7979e85d1",
+      "git_blob": "abf8568c688eb4100d85cd4f250ec8e78bb683aa"
+    },
+    {
+      "path": "results/runs/47339909482/extension-1-H080-actual-phase-history-saved-prefix-material-increment/output/source.json",
+      "bytes": 23378,
+      "sha256": "20a4b4a1775e3ef7016c969f1085187572f6fffeb403706aa953fa8b9e3c4c25",
+      "git_blob": "b3fdf7f898259048f509ce0fc7d5d09bfe46682a"
+    },
+    {
+      "path": "results/runs/47642926247/extension-1-H010-45-degree-actual-peak-and-full-controls-with-longer-source-CG/output/original_fixed_curve_fields.json",
+      "bytes": 57680,
+      "sha256": "cf7c03b3572df9817c05200c417f270f436cd08f775a6a9b6e10bd481b030815",
+      "git_blob": "15cd7dab9fbc37bf6d967b567ab0ece5becaf923"
+    },
+    {
+      "path": "results/runs/47645286909/extension-1-H010-zero-angle-membrane-energy-at-eighth-actual-amplitude/output/original_fixed_curve_fields.json",
+      "bytes": 56495,
+      "sha256": "9837d72572c04febeb512f85a28b3be882e656b816b68be577b8c8878defec31",
+      "git_blob": "b59e189afd8eb77ec79f0a2ce6339b82c28615de"
+    }
+  ]
+}

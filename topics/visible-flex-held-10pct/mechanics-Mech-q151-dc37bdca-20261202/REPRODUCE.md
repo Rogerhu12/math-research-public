@@ -372,3 +372,7 @@ H8软同步90°的`contact_H080_soft_sync90_correct_two_springs_from_complete_po
 ### 第311批：从返310°的完整4096源续算
 
 `contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py`从原301官方96027字节ZIP读取实10458字节结果、3606壳梯度及3599投影力。原累计器核算子、source、端点、数组与完整游标，初始剩余块为零。校正沿原自然刚度、实时接触切线、BFGS与13个Armijo步长，固定d=0和七物理行；新x的4096积分、试步方向及已受状态分开保存。主源通过2×10⁻⁵后，才在同一终态读两套2048源及原两面网。所有入口、SHA、归档和执行参数见[311来源](results/source_receipts/public_batch_311_launch_sources_4f20805d.json)。
+
+### 第312批：已完成90°选支的原件回读
+
+入口为`scripts/read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.py`，参数和作业位于`parameters/`下同名`.json`与`_job.json`。原归档16019511814，3772692字节，SHA-256 `990ffc6b84fa67261f50dd595aa471ab7f2d87c82a7223fc695d9b710a55db64`；原控制空间639／633、两腰指固定、下极自由不变。入口检查原85°前驱、两候选及90°真实源与力学读数，输出逐字小原件和`actual_H020_fixed_free_90_selection_and_field_sources.json`。随后的可选`inspect_completed_free_phase_registration_references_4f20805d.py`只读Git对象，不进行壳计算或修改文件。全部入口、参数和原归档身份见[第312批来源](results/source_receipts/public_batch_312_launch_sources_4f20805d.json)。

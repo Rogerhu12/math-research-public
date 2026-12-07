@@ -1,0 +1,111 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 312,
+  "type": "read_completed_small_numerical_documents",
+  "sources": [
+    {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.py",
+      "bytes": 10396,
+      "sha256": "a8ed0dc2e8ed4dbd1ac95dc760459640ef498f427ee0a2caa3f3b09b2c4307a9",
+      "git_blob": "01b68b428901a2cd9c213953d6ec233fe2f09933",
+      "ref": "e376357a089c7d911e6b5302c782d2808de0cb66"
+    },
+    {
+      "ref": "841045612fa13984a0cf4b0900120f2485620f29",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.json",
+      "bytes": 1266,
+      "sha256": "47ffd9bbc67250f99c561dd0ee2eb3f6d0b370c608b69434840a8f7f5200b3fc",
+      "git_blob": "4b198f3f070da25d21bdc80b5ba46c9438960314",
+      "body_git_blob": "4b198f3f070da25d21bdc80b5ba46c9438960314",
+      "git_mode": "100644"
+    },
+    {
+      "ref": "841045612fa13984a0cf4b0900120f2485620f29",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d_job.json",
+      "bytes": 482,
+      "sha256": "e7a7a54e1cf50e150c065d074415d04c8329d5031cf1fe63e4ae109b01a258dc",
+      "git_blob": "86a1ed90aafa122681b61b70fbada2baabc972dd",
+      "body_git_blob": "86a1ed90aafa122681b61b70fbada2baabc972dd",
+      "git_mode": "100644"
+    },
+    {
+      "ref": "0318cc69fbf961d53735c71a556ccbe5b13d06b7",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/inspect_completed_free_phase_registration_references_4f20805d.py",
+      "bytes": 8019,
+      "sha256": "f3a563ffd03d92203aa3c73d28e24d605e391207edac4e42f37ffc09ad6d245b",
+      "git_blob": "a0f182689021e38243c7f4dfd1743d17fa1ffa31",
+      "body_git_blob": "a0f182689021e38243c7f4dfd1743d17fa1ffa31",
+      "git_mode": "100644"
+    },
+    {
+      "ref": "0318cc69fbf961d53735c71a556ccbe5b13d06b7",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/inspect_completed_free_phase_registration_references_4f20805d.json",
+      "bytes": 3882,
+      "sha256": "c811fb44ff877c088411897bc854df535ccc20cc57ec75dc816c113403a56fb8",
+      "git_blob": "e7ea4d767374b1940fd0b99b7cdb6ee2ec09d0e9",
+      "body_git_blob": "e7ea4d767374b1940fd0b99b7cdb6ee2ec09d0e9",
+      "git_mode": "100644"
+    }
+  ],
+  "producer_archive": {
+    "run_id": 47712100813,
+    "job_id": 146279983178,
+    "source_commit": "f0d5325006c4ebec3f180367a1d752b131e60817",
+    "archive_id": 16019511814,
+    "archive_name": "q151-extension-47712100813-1-H020-fixed-free-select-actual-90-after-existing-two-searches",
+    "archive_bytes": 3772692,
+    "archive_sha256": "990ffc6b84fa67261f50dd595aa471ab7f2d87c82a7223fc695d9b710a55db64"
+  },
+  "actual_producing_job": {
+    "run_id": 47712100813,
+    "job_id": 146279983178,
+    "calculation": {
+      "conclusion": "success",
+      "completed_at": "2026-12-07T00:59:30Z"
+    },
+    "archive": {
+      "conclusion": "success",
+      "completed_at": "2026-12-07T00:59:33Z"
+    },
+    "small_receipt_publication": {
+      "conclusion": "failure",
+      "completed_at": "2026-12-07T00:59:44Z"
+    }
+  },
+  "work": {
+    "selected_angle_deg": 90,
+    "fixture": [
+      0.2,
+      "fixed",
+      "free"
+    ],
+    "source_prefix_controls": 18,
+    "maximum_received_controls": 19,
+    "actual_added_controls": "Computed only from the signed completed pointer and original source_step_018; not assigned before receiving it.",
+    "new_equilibria": 0,
+    "new_integrations": 0,
+    "stationarity_threshold_unchanged": 0.00002,
+    "adjacent_relative_gate_unchanged": 0.02,
+    "read_originals": [
+      "source_step_018.json",
+      "physical_018.json",
+      "node_time_018.json",
+      "prefix_complete.json",
+      "original candidate-comparison payload if distinct"
+    ],
+    "new_summary": "actual_H020_fixed_free_90_selection_and_field_sources.json"
+  },
+  "optional_reference_check": {
+    "after": "The main actual numerical receipt has been successfully written, with either 18 or 19 observed controls.",
+    "scope": "Twelve completed input registrations; current Markdown and Git symlink references only.",
+    "mutation": false,
+    "may_block_scientific_receipt": false,
+    "acceptance": "A reference hit or a failed check does not justify removal; no source removal is included in this batch."
+  },
+  "master": {
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+    "bytes": 770,
+    "sha256": "59a6cdc979bd5f85da85fda52f6f6ab8f890affcddec109d3b27329c79512c32"
+  },
+  "no_new_full_cycles_or_amplitude_gates": true
+}

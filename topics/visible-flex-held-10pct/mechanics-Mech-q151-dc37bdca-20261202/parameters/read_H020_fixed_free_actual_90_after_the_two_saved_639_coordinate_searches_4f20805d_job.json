@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-fixed-free-actual-90-selected-state-and-source-comparisons",
+  "script": "read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_fixed_free_actual_90_after_the_two_saved_639_coordinate_searches_4f20805d.json",
+    "--plan-sha256",
+    "47ffd9bbc67250f99c561dd0ee2eb3f6d0b370c608b69434840a8f7f5200b3fc",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
