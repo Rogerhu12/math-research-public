@@ -39,32 +39,48 @@ class Initial:
         # Piecewise interpolation is optional. Initial() takes all profiles from the original integral oracle.
         edges=np.unique(np.clip(pieces.breaks(self.body,int(np.ceil(resolution*self.cycle))),0,self.cycle))
         edges=edges[np.r_[True,np.diff(edges)>8.e-14]];edges[-1]=self.cycle
-        order=6;x=np.cos(np.pi*(np.arange(order)+.5)/order)
+        # Integrate a Chebyshev approximation of the true tangent; all derivative
+        # checks then apply to one position polynomial, including its unnormalized speed.
+        order=16;x=np.cos(np.pi*(np.arange(order)+.5)/order)
         center=(edges[:-1]+edges[1:])/2;radius=np.diff(edges)/2
-        l=(center[:,None]+radius[:,None]*x).ravel()
-        data=[]
-        for slab in np.array_split(l,max(1,(len(l)+999)//1000)):
-            C,T,U,k,Q=reg.profile(self.body,slab)
-            data.append(np.column_stack((C,T,k)))
-        y=np.vstack(data).reshape(len(center),order,7)
-        coeff=np.einsum('ij,njk->nik',np.linalg.inv(np.polynomial.chebyshev.chebvander(x,order-1)),y)
-        def evaluate(l):
+        def split_profile(l):
+            out=[]
+            for slab in np.array_split(l,max(1,(len(l)+999)//1000)):
+                C,T,U,k,Q=reg.profile(self.body,slab)
+                out.append(np.column_stack((C,T,k[:,None]*U)))
+            return np.vstack(out)
+        anchor=split_profile(center)
+        values=split_profile((center[:,None]+radius[:,None]*x).ravel()).reshape(len(center),order,9)
+        tang=values[:,:,3:6]-anchor[:,None,3:6]
+        V=np.polynomial.chebyshev.chebvander(x,order-1)
+        ct=np.einsum('ij,njk->inj',np.linalg.inv(V),tang)
+        ct[0]+=anchor[:,3:6]
+        pos=np.polynomial.chebyshev.chebint(ct,lbnd=0,axis=0)*radius[None,:,None]
+        pos[0]+=anchor[:,:3]
+        vel=np.zeros_like(pos);vel[:len(ct)]=ct
+        acc=np.zeros_like(pos);dct=np.polynomial.chebyshev.chebder(ct,axis=0)/radius[None,:,None]
+        acc[:len(dct)]=dct
+        coeff=np.ascontiguousarray(np.concatenate((pos,vel,acc),axis=2).transpose(1,0,2))
+        def polynomial(l):
             l=np.remainder(l,self.cycle)
             j=np.clip(np.searchsorted(edges,l,side='right')-1,0,len(center)-1)
-            x0=((l-center[j])/radius[j])[:,None];aa=coeff[j]
-            b=np.zeros((len(l),7));c=b.copy()
-            for h in range(order-1,0,-1):
-                a=aa[:,h]+2*x0*b-c;c,b=b,a
-            a=aa[:,0]+x0*b-c
-            C=a[:,:3];T=normalize(a[:,3:6]);U=np.cross(T,ey);k=a[:,6];Q=C+r*U
+            x0=((l-center[j])/radius[j])[:,None]
+            b=np.zeros((len(l),9));c=b.copy()
+            for h in range(order,0,-1):
+                a=coeff[j,h]+2*x0*b-c;c,b=b,a
+            return coeff[j,0]+x0*b-c
+        def evaluate(l):
+            A=polynomial(l);C=A[:,:3];T=A[:,3:6];speed=np.linalg.norm(T,axis=1)
+            T=T/speed[:,None];U=np.cross(T,ey)
+            k=dot(A[:,6:],U)/speed**2;Q=C+r*U
             return C,T,U,k,Q
         self.profile=evaluate
-        target=center+.37*radius
-        direct=[]
-        for slab in np.array_split(target,max(1,(len(target)+999)//1000)):
-            c,t,u,k,q=reg.profile(self.body,slab);direct.append(np.column_stack((c,t,k)))
-        c,t,u,k,q=evaluate(target)
-        self.profile_check=np.max(abs(np.column_stack((c,t,k))-np.vstack(direct)),axis=0)
+        targets=np.r_[center+.37*radius,center-.81*radius,center+.93*radius]
+        pp=polynomial(targets);direct=split_profile(targets)
+        self.profile_derivative_check=np.max(abs(pp-direct),axis=0)
+        c,t,u,k,q=evaluate(targets)
+        self.profile_check=np.max(abs(np.column_stack((c,t,k[:,None]*u))-direct),axis=0)
+        self.speed_error=float(np.max(abs(np.linalg.norm(pp[:,3:6],axis=1)-1)))
         if np.max(self.profile_check)>2.e-7:raise ArithmeticError(('meridian interpolation',self.profile_check))
     def hard(self,l,y):
         l,y=np.broadcast_arrays(np.asarray(l,float),np.asarray(y,float))
