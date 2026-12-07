@@ -1,0 +1,12 @@
+# A full radial trace audit for the intermediate material inertia
+
+Reconstruct the same signed banded arrows as in the [matched meridian](../results/R575-twenty-five-complete-material-meridians-at-the-matched-two-phase-solution.md). The first intermediate count scan did not clear its absolute binary80 row posterior. The sharper audit uses two simultaneous norms on the *same* error before taking inertia. For original unnormalized cosine coefficients \(x_{pj}\) of a continuous nodal interpolant (node \(p\), index \(j\)), write \(\omega_j=(1+9j^2)^{1/2}\), \(m_0=h_{\min}(1-10^{-13})/12\) and \(y_{pj}=\sqrt {m_0}\omega_j x_{pj}\). The material mass obeys \(\sum_{p,j}|y_{pj}|^2\le\|x\|_{H^1}^2\) by the local linear element mass inequality. The exact one-dimensional evaluation bound, including the cosine normalization, gives
+\[
+ |y_{pj}|^2\le 2.000001\,m_0\omega_j \|x_{\cdot j}\|_{H^1}^2 .
+\]
+Here the constant mode also satisfies this bound. Compute an absolute row sum \(q_{pj}\) of the reconstructed residual in the scaled \(y\) coordinates. It includes the original directed assembly radii, divided by \(m_0\omega_j\) when the original row sum has no individual column indices. Then its form norm is at most
+\[
+ \max_j\min_{\sigma\ge0}
+ \{\sigma+2.000001\,m_0\omega_j\sum_p(q_{pj}-\sigma)_+\}.
+\]
+The checker minimizes over the displayed finite list of rational thresholds. For each of the four border rows take the better of the scaled Euclidean row norm and the independent angular trace bound \((\sum_j 2.000001(\sum_p|r_{pj}|)^2/\omega_j)^{1/2}\). Combine the two block rows of these defects by their Frobenius norm. The final 4×4 reconstruction retains the reference checker’s complete absolute-product sum. Every candidate long-double factor is frozen. Large cancellations in a band entry, all border residuals, and the physical Gram entries are reconstructed in binary128 and paid before converting back to binary80. Both binary80 and binary128 row accumulations include an outward error allowance. A failed test can still certify at most \(k\) sub-threshold singular values: if the negative count is \(n+k\) and the complete posterior \(\epsilon\) is below the tested shift \(h\), at most \(k\) singular values of the true \(n\)-dimensional nodal operator lie below \(h-\epsilon\). This follows by the Hermitian dilation and min–max; the same parameter and meridional reconstruction allowances must then be applied to the full operator. A positive gap is recorded only for \(k=0\).

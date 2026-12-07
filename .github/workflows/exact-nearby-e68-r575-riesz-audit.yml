@@ -1,0 +1,50 @@
+name: Riesz row audit of the intermediate physical meridians
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68-r575-riesz-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  count:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [31, 39, 46]
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MODE: ${{ matrix.mode }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Full signed Schur moments and shifted two-sided inertia
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          area="$RUNNER_TEMP/material"
+          mkdir -p "$area"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16083758247/zip" > "$area/original.zip"
+          echo "f29c545303369e2292a62a1becc1964923542e72d53e4ef2624d6a1b62a442f1  $area/original.zip" | sha256sum -c -
+          unzip -qo "$area/original.zip" -d "$area"
+          (cd "$area" && sha256sum -c coefficient-sha256)
+          python -m pip install --quiet numpy
+          python topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R575-weighted-arrow-audit.py "$area" "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r575-scaled-intermediate-counts-${{ matrix.mode }}
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/material/matched-intermediate-counts.json
+            ${{ runner.temp }}/material/moment-inertia.json
