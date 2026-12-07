@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1376](results/R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md)：**已证同一ppm有限钟的全部时间reach≥.275**：原ce3世界的完整8192×128角径盒给D<2.749994、曲率<3.62；全短双法弦208842节点遍历，未决0。root完整独审并原生重生两核，同值exit0。与R1373/74确为同物体，可合并共同g、全嵌入、正像差和厚度；材料全时<.01015D仍排宏幅，8ce4后继不借此证。
+
 - [R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md)：**已证同一ppm有限钟的全时嵌入与正像差**：原ce3世界的8192连续子午格及全部角时波给全时嵌入；精确体积差约6.0272e−10排含反射像同余。同时严格证全相位材料比<.01015，不能达宏幅。R1373另补真正同e75度量校正后的全域Gram<6.15537e−7及公共冷证书实收；不同word不互移几何证明。
 
 - [R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md)：**已证同一完整有限钟的全域共同度量误差**：实际ce3…闭解析环面电影对同一canonical e75…度量全点全时Gram<7.56243e−7；root独立2048盒核得8.32110e−7，目标全域λmin≥.061460359610790且完整Isom有限。当前物面全时浸入；宏幅、全reach及原容差精化未付。给全冷输入、精确系数/连续盒核及真正冻结整个g的后续求解器。

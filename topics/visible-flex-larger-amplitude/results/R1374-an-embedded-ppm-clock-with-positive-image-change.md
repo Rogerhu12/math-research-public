@@ -44,7 +44,7 @@ $$
 {706738825911353731833319000297167406330993558750247583248642480517047910400}.
 $$
 
-The reach of the full movie and fixed-metric convergence remain separate from these assertions. The all-time material upper bound excludes this particular finite world from the macroscopic completion criterion. Its embedding and volume certificate are not automatically transferred to a corrected world with a different coefficient identity.
+[R1376](R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md) now separately proves the full movie has reach at least .275. Fixed-metric convergence remains open. The all-time material upper bound excludes this particular finite world from the macroscopic completion criterion. Its embedding and volume certificate are not automatically transferred to a corrected world with a different coefficient identity.
 
 ~~~sh
 mkdir -p runtime
@@ -55,3 +55,15 @@ python computations/clock_embedding_certificate.py runtime/physical-jet-initial.
 python computations/clock_exact_volume.py runtime/physical-jet-initial.npz
 python computations/clock_material_displacement_bound.py runtime/physical-jet-initial.npz
 ~~~
+
+
+## Completed public cold geometry replay
+
+[Run 47739626449](https://github.com/Rogerhu12/math-research-public/actions/runs/47739626449), job 146367594013, completed successfully. The root read the returned numerical log. Its actual pull/read commit was 72071b15839eb459904b06b1f7fcac7c075d767a, with empty differences for all three README files. It regenerated the public f618 world and 9ece canonical tensor already identified in the R1373 public receipt.
+
+On that actual public word the all-time embedding numerator was 92021755871594281219206024111667 over $2^{112}$, with all 8192 degree cells accepted. The exact signed flux difference divided by $4\pi^2$ was
+$$
+-\frac{995192413282639046505767742402068200711990386233693273944782106542318152267593389}
+{65185151242703554760590262029100101153646988597309960020356494379340201592426774597868716032}.
+$$
+Both endpoint fluxes are strictly negative, and the exact material upper bound again passed at $203/20000$. The generated public input has its own literal coefficient identity, so its rational numerators are retained separately from ce3. Artifact 16025396089 has 43810 bytes and ZIP SHA-256 6a2d3bf8d2e9b1ec810f802bd47eeffe6431c2a7c71015a0fafb47366d0c8fac.

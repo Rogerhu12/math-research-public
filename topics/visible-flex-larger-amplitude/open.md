@@ -4,7 +4,7 @@
 
 ## 当前实际接续
 
-[R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md) 的同一完整ce3环面对canonical e75已严格全域ppm；[R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md) 进一步付全时嵌入和正像差，但全相位材料上界<.01015D，不能达宏幅。真正保全部e75系数不变的一步后继8ce4已严格Gram<6.15537e−7，仍欠到原容差的持续精化。宏幅路线继续从R1365已证闭球改变整个Cartesian物面与完整腰谱，或从S4双spindle解全时共同g；两路各自核全闭体和厚度，不拼证。
+[R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md) 的同一完整ce3环面对canonical e75已严格全域ppm；[R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md) 进一步付全时嵌入和正像差，[R1376](results/R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md)再付同体全部时间reach≥.275，但全相位材料上界<.01015D，不能达宏幅。真正保全部e75系数不变的一步后继8ce4已严格Gram<6.15537e−7，仍欠到原容差的持续精化。宏幅路线继续从R1365已证闭球改变整个Cartesian物面与完整腰谱，或从S4双spindle解全时共同g；两路各自核全闭体和厚度，不拼证。
 
 单位切向闭镜肩新增完整物理样条冷链：[完整源与真实结果](notes/2026-12-07-physical-spline-gram-correction.md)。五模新g实测材料比.2030522、CD9.95265、Gram.0107756253；单纯允许h(s)也只能降至.0101333，旧帽本身4.735e−5，均非ppm。继续实际改变角向肩及真解析帽，不能靠度量均值、有限collocation或别体证书填补。
 

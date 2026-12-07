@@ -1,4 +1,4 @@
-name: Larger clock all-time embedding and positive image change
+name: Larger clock all-time embedding, image change and reach
 on:
   workflow_dispatch:
   push:
@@ -7,6 +7,8 @@ on:
       - 'topics/visible-flex-larger-amplitude/computations/clock_embedding_certificate.py'
       - 'topics/visible-flex-larger-amplitude/computations/clock_exact_volume.py'
       - 'topics/visible-flex-larger-amplitude/computations/clock_material_displacement_bound.py'
+      - 'topics/visible-flex-larger-amplitude/computations/clock_torus_cells.py'
+      - 'topics/visible-flex-larger-amplitude/computations/clock_short_normal_chords.cpp'
 permissions:
   contents: read
 jobs:
@@ -48,7 +50,10 @@ jobs:
           python computations/clock_embedding_certificate.py runtime/physical-jet-initial.npz --radial 8192 | tee runtime/embedding.log
           python computations/clock_exact_volume.py runtime/physical-jet-initial.npz | tee runtime/volume.log
           python computations/clock_material_displacement_bound.py runtime/physical-jet-initial.npz | tee runtime/material-upper.log
-          sha256sum computations/clock_embedding_certificate.py computations/clock_exact_volume.py computations/clock_material_displacement_bound.py runtime/*.npz runtime/*.log > runtime/hashes.sha256
+          python computations/clock_torus_cells.py runtime/physical-jet-initial.npz --radial 8192 --angles 128 --times 1 --pair-cache /tmp/larger-clock-cells.bin | tee runtime/reach-local.log
+          c++ -O3 -std=c++17 -fno-fast-math -ffp-contract=off computations/clock_short_normal_chords.cpp -o /tmp/larger-clock-normal-chords
+          /tmp/larger-clock-normal-chords /tmp/larger-clock-cells.bin 8192 128 | tee runtime/reach-pairs.log
+          sha256sum computations/clock_torus_cells.py computations/clock_short_normal_chords.cpp computations/clock_embedding_certificate.py computations/clock_exact_volume.py computations/clock_material_displacement_bound.py runtime/*.npz runtime/*.log > runtime/hashes.sha256
       - uses: actions/upload-artifact@v4
         if: always()
         with:
