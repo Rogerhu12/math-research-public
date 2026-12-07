@@ -46,7 +46,7 @@ def full_part(data,wave,pilot,side,m,N,part,parts):
     if not np.all(rl[1:]==rr[:-1]):raise ValueError('gap in metric cells')
     roots=json.loads((data/'roots.json').read_text())
     refs={tuple(row['interval']):row['upper'] for row in info['rows']} if same_trial else {}
-    top=0.;where=None;total=0.;srough=0.;sroot=0.;nrough=0.;real_intervals=0;used=0
+    top=0.;where=None;total=0.;srough=0.;sroot=0.;nrough=0.;nroot=0.;real_intervals=0;used=0
     start=nr*part//parts;end=nr*(part+1)//parts
     if not (0<=start<end<=nr):raise ValueError('invalid range')
     switchlo=5.45176731631272;switchhi=5.45176731631274
@@ -99,13 +99,22 @@ def full_part(data,wave,pilot,side,m,N,part,parts):
             if r>switchlo:
                 gain=Ball(mx).sqrt() if mx>0 else Ball(0.)
                 nrough=inc(nrough,plain*(1+gain))
+                if mn>0:
+                    north_inv=width/Ball(mn).sqrt()
+                else:
+                    truewidth=Ball(roots[1]['root'][1])-Ball(l)
+                    if upper(truewidth)>.0000200000001:raise ValueError('unresolved northern curvature sign')
+                    c=lower(Ball.endpoints(*roots[1]['kap'][0]))
+                    if c<=0:raise ValueError('missing positive northern root slope')
+                    north_inv=2*(width/Ball(c)).sqrt()
+                nroot=inc(nroot,Ball(val)*(north_inv+width))
             real_intervals+=1
         if (j-start+1)%400==0:
             print(json.dumps(dict(progress=j+1,part=part,side=side,currentPeak=top)),flush=True)
     return dict(side=side,part=part,parts=parts,cut=m,nodes=N,hash=waveform,steps=nr,
                 indices=[start,end],times=[float(T.time[start]),float(T.time[end])],
                 subcells=real_intervals,reusedCertifiedSubcells=used,peak=top,peakAt=where,
-                integral=total,southReciprocal=sroot,southSqrt=srough,northSqrt=nrough)
+                integral=total,southReciprocal=sroot,southSqrt=srough,northSqrt=nrough,northReciprocal=nroot)
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('data',type=Path);p.add_argument('wave',type=Path)
