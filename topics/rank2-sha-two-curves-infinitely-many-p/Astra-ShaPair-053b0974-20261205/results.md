@@ -9,3 +9,7 @@
 ### R184：在X₀(4)上的实际提升超奇异除子与一阶首位极界
 
 [完整证明](results/R184-a-common-pole-divisor-on-the-modular-curve-of-level-four.md)。X₀(4)无内点椭圆稳定子，其实际E_{p−1}零除子在Z/p^a上由degree (p−1)/2的monic多项式给出。以该真实lift作共同CRT，degree仍O_N((a+1)X)，所有旧CM值恰1，而fine SS极阶精确B_p，无j线的三倍或a−1开销。实际两原weight-p族在首位可取B_p=1，所以R183残余谱只剩原系统及ordinary权p的wild unipotent系统；未据此排广义原分量或marked值。
+
+### R185：原 Hecke 分量的完整识别与每个探针一次作用的截止
+
+[完整分量证明](results/R185-the-full-original-hecke-component-in-a-polylogarithmically-enlarged-fourier-window.md)；[一次作用改进](results/R185-supplement-one-hecke-action-per-quadratic-probe.md)。在O_N((M+1)X log²X)真窗口，候选投影到原rho_G的整个广义分量严格为sD，包括2、137与p的全部系数。三固定二次域的short-product类域论给≤C log²p的真正unit探针。两个inert探针压掉非Gaussian cotangent轴，matched central探针借fixed determinant的二阶项迫最大理想平方零；两符号、p倍Frobenius及primitive tame depletion再恢复完整D。base proof的log⁴截止由一次作用补篇改善。原互补wild系统及其指定marked读数仍未排。

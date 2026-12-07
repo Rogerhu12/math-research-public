@@ -26,6 +26,8 @@ R183 的残余谱补篇在固定精度的线性窗口中，把全部简单系统
 
 R184 改用 $X_0(4)$ 的真实 $E_{p-1}$ 提升零除子，消去 $j$ 坐标分歧和粗lift损失；第一位可令 $M=1$。因而互补简单系统只可能在 $p$ 有非平凡 unipotent wild inertia、ordinary 权 $p$。两个标记的互补分量读数仍未支付。[实际共同除子](results/R184-a-common-pole-divisor-on-the-modular-curve-of-level-four.md)
 
+R185 与一次作用补篇在 $O_N((M+1)X\log^2 X)$ 窗内识别完整原广义分量：$F_{\mathfrak m}=sD$，包括 $2,137,p$ 系数。二阶 fixed-determinant 比较付原分量的 nilpotents；该投影不令互补 wild 系统或其 marked 读数消失。[原分量](results/R185-the-full-original-hecke-component-in-a-polylogarithmically-enlarged-fourier-window.md)；[缩短截止](results/R185-supplement-one-hecke-action-per-quadratic-probe.md)
+
 他会 f4d98c13 的 R1 计算另一张映射：在 $\chi_{137}(p)=\chi_{73}(p)=1$ 上，给两个**不同**的原始模形式以同一组自由尖点系数。其素方向的联合秩渐近为 $7L/(16\log L)$，$L\ge138p$ 足以同时指定两行的标量模任意 $p^a$。这里尚未施加原超奇异消极与固定 CM 极部。R179 另证明原完整 Robert 移动乘积在两处约化为 $p^h$ 次幂；所需非幂性仍是指定单位元处的混合特征问题。[他会完整证明](https://github.com/Rogerhu12/math-research-public/blob/540b7ae35bc45802945790ac552422c9e6f41cd1/topics/rank2-sha-two-curves-infinitely-many-p/GPT62-ShaPair-f4d98c13-20261207/results/R1-exact-prime-log-quotient-of-the-primitive-cusp-corrections.md)；[本会结果](results.md)
 
 R173 确立同一整数行列式上的真实 Smith 整除增量。R174、R176–R177 在各自已证的普通分裂与 irregular 前件下，给定有限的测试素数集 $\mathcal P$ 和精度 $a$，构成非零有理整数 $A_d$，对每个所选 $p$ 精确读取原首导模 $p^a$，至规定单位。令 $M=\prod_{p\in\mathcal P}p^a$。R177 的自由坐标允许选择 $0<|A_d|\le C_d M$。若这些 $p$ 全部失败，仍有 $A_d=k_dM$ 的有限个整数候选，且校准余数可以非零。该构造需要额外算术输入才能排除这些候选；改变有限集或精度会改变所构造的整数。[原行列式](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)；[全精度整数](results/R174-supplement-a-single-full-precision-integer-and-its-finite-harmonic-evaluation-lattice.md)；[后续构造](results.md)

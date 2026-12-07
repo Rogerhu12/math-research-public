@@ -456,3 +456,8 @@ R183 residual、R184 exact level4 mask、R185 short quadratic probe及true m-com
 
 用X₀(4)的monic真E_{p−1}零多项式作CRT，fine内点etale给精确极阶B_p；首位两原weight-p族给B_p=1。保所有原CM值、旧点和fixed cusp项，尚未排wild互补或两marked值。
 root亲读van Ekeren–Möller–Scheithauer §3 n=4坐标，root/global全稿审计；native逐结论提交并pull/rebase推送。R183Wild已推fc16217ed628f2e91f82589e717b3f51b443d63a，#85待core额度恢复补发。
+
+## 2026-12-07 09:36 UTC — R185原完整Hecke分量及一次作用截止
+
+三二次域short-product真unit探针、fixed determinant在central Frob的二阶项、两quadratic符号、p倍Frobenius和primitive 2/137消项共同给F_m=sD；一次作用把log⁴截止降为log²。保原两个不同mark，未对wild互补宣零。
+root/global全文独核；两篇是同一原分量结论的主证与截止改进，一并native提交并逐文件回读。原CM非消失与全深整代价继续。
