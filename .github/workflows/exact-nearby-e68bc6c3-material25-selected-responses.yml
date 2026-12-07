@@ -1,0 +1,55 @@
+name: Twenty-five signed meridional responses
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68bc6c3-material25-selected-responses.yml
+      - topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-selected-three-responses.py
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  responses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Price the negative correction and each unit mean on the entire meridian
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          d="$RUNNER_TEMP/material25-responses"
+          mkdir -p "$d"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16062984065/zip" > "$d/elements.zip"
+          echo "a316727d9a0eee22a0cbd693f3d7dbdd250921fc40d81f8e0487336e714d612b  $d/elements.zip" | sha256sum -c -
+          unzip -q "$d/elements.zip" -d "$d"
+          gh run download 47685692130 --repo "$GITHUB_REPOSITORY" --name r487-final-27cddce-86e3bde-47685692130 --dir "$d"
+          python -m pip install --only-binary=:all: --quiet 'numpy==2.2.6' 'scipy==1.15.3'
+          src=topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-selected-three-responses.py
+          for stage in ports stream select validate; do
+            python "$src" "$d" "$stage" | tee "$d/$stage.log"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: material25-three-selected-responses
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/material25-responses/negative-newton-nodes.bin
+            ${{ runner.temp }}/material25-responses/unit-polar-*.bin
+            ${{ runner.temp }}/material25-responses/select.log
+            ${{ runner.temp }}/material25-responses/validate.log
