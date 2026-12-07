@@ -71,3 +71,26 @@ $$
 For positive primitive characters this is (2). For the opposite parity both Fourier values vanish by the root number $W(\varphi_j\chi)=W(\varphi_j)(-1)^{n-1}$ for characters of order $p^n>1$; see [Burungale–Kobayashi–Ota, Theorem 1.1 and its introductory sign formula](https://arxiv.org/abs/2507.08221). An imprimitive nontrivial character reduces to its conductor by summing in each $E[p]$ fibre. The true weight-one distribution gives $\sum_{A\in E[p]}F_j(P+A)=-pF_j([p]P)$ for all three $j$. For the trivial character the full unit sum is $(-p)^{m-1}(-p-1)F_j(O)$, and $F_j(O)=0$ for $j=1,3$ while $R_j(0)=0$. These are all the characters of $\Gamma_m$. Hence finite Fourier inversion proves (6). The element on the right comes from the integral Iwasawa algebra; the points in the sum on the left have good reduction away from its poles. Under infinite usual $\Sha[p^\infty]$, (6) therefore places the actual $s_{j,m}$ in $(\gamma-1)^3\mathcal O[\Gamma_m]s_{5,m}$ at every level. Also $\operatorname{Tr}_{\Gamma_m/\Gamma_{m-1}}s_{j,m}=-p s_{j,m-1}$ for $m\ge2$, directly by the same fibre sum.
 
 Every rational unit, in particular $2$, is already the identity in $\Gamma_m$. A radial translate by $[2]$ of $F_j$ leaves each full orbit sum in (6) unchanged at every depth. This identifies precisely the loss of a radial base-two Fermat quotient for this anticyclotomic test.
+
+## Real cyclotomic descent of the complete finite approximations
+
+One can descend the quotients rather than the two individual character sums. With the real root $r$ used above put $V_j=r^{j-5}R_j$ and
+$$
+ V_j^+(t)=\tfrac12(V_j(t)+V_j((1+t)^{-1}-1)).
+$$
+For any primitive positive-branch $\chi$ of order $p^n$ one has
+$$
+ V_j(\chi)\in K(\mu_{p^n}),\qquad
+ V_j^+(\chi)\in\mathbf Q(\zeta_{p^n}+\zeta_{p^n}^{-1}).           \tag{7}
+$$
+To see the tame descent, take $\sigma\in G_K$ fixing $\mu_{p^n}$, acting on the conductor marks by $[a]$ and on $A_m$ by $[v]$. CM makes both actions scalar. Reindexing the original weight-one conductor sum makes the numerator scale by $w_j(a)^{-1}$, the denominator by $w_5(a)^{-1}$ and the same wild factor $\theta(v)$ occurs in both. Thus $R_j(\chi)^\sigma=\kappa(a)^{j-5}R_j(\chi)$. The finite character obeys $\kappa(a)=(\sigma r/r)^{-1}$. Indeed $\sigma\iota_j=[\sigma r/r]^j\,\iota_j\sigma$; at good arithmetic Frobenius the base marking is acted on by the value of $\varphi_*$, whose finite part is a unit, and $\kappa$ is trivial on units. Chebotarev gives the identity of the two finite characters on $G_K$. This proves the first claim, and the same reindexing with arbitrary action on the roots of unity sends $V_j(\chi)$ to $V_j(\chi^b)$ if $\zeta\mapsto\zeta^b$. The involution $b=-1$ fixes the symmetrization. Finally each $L_{p\mathfrak f}(\overline{\varphi_j\chi},1)$ is real: complex conjugation of the coefficients reindexes the conjugate ideals, by the rational CM curve and anticyclotomicity of $\chi$. The intersection of $K(\zeta+\zeta^{-1})$ with $\mathbf R$ is its indicated real cyclotomic field. This proves (7).
+
+Take $z=2-(1+t)-(1+t)^{-1}=-t^2/(1+t)$ and $z_i=2-\zeta_{p^{2i-1}}-\zeta_{p^{2i-1}}^{-1}$. Write $Q_i$ for the monic integral minimal polynomial of $z_i$. It is distinguished at $p$ with $Q_i(0)=(-1)^{\deg Q_i}p$. The even part has the form $V_j^+=z A_j(z)$ with $A_j\in\mathcal O_{K_p}[[z]]$ and $A_j(0)=-r^{j-5}[t^2]R_j$. Indeed for $p$ odd the integral parameter $((1+t)-(1+t)^{-1})/2$ changes sign under inversion, and its square is $-z+z^2/4$. Weierstrass division of $A_j$ by $Q=\prod_{i\le s}Q_i$ and interpolation of its remainder give
+$$
+ -r^{j-5}[t^2]R_j\equiv
+ -Q(0)\sum_{i=1}^s\operatorname{Tr}_{\mathbf Q(z_i)/\mathbf Q}
+ \frac{ V_j^+(\chi_i)}
+      {z_i^2 Q_i'(z_i)\prod_{l\ne i}Q_l(z_i)}
+ \pmod {p^s}.                                                       \tag{8}
+$$
+The remainder has the required constant modulo $Q(0)$, and the conjugates in Lagrange interpolation are the actual conjugate twisted values by (7). Thus the right side of (8) is a rational number at every depth. Possible denominator primes of the quotients away from $p$ have not been bounded. In particular reality or rationality of these approximations does not prove that their $p$-adic limit is nonzero.
