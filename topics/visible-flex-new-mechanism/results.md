@@ -91,3 +91,6 @@
 - [First and last rim hits give three strictly short configurations on the genuine whole initial metric](results/R940-a-first-and-last-boundary-hit-transfers-the-complementary-cap-calibrations-to-strictly-short-joint-placements-on-the-actual-nonreal-sphere.md)
 
 - [The actual continuous interpolation of the 176 material neighborhoods and the full moving hard disk](results/R940-one-fixed-time-interpolation-of-many-free-material-patches-does-not-yet-certify-positive-radius-on-the-entire-nonreal-rim.md)
+
+- The complete native Enneper initial sphere has an explicitly fixed relative regularization, with true two-jets on 18,053 registered sites. [Regularized reference and physical derivatives](results/R940-a-fixed-relative-smoothing-of-the-entire-Enneper-sphere-has-computable-physical-two-jets.md)
+- Three native positions exclude a final embedding of that fixed metric throughout $[.59,.61]$. A two-ball calculation gives explicit path budgets for redesigned caps preserving the donor. [Exact three-position certificate](results/R940-a-single-complementary-material-point-obstructs-the-prescribed-full-Enneper-motion-on-the-fixed-thick-source-sphere.md)
