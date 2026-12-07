@@ -1,4 +1,4 @@
-import {closeSync,openSync,readFileSync,writeFileSync,writeSync} from 'node:fs';
+import {closeSync,openSync,statSync,readFileSync,writeFileSync,writeSync} from 'node:fs';
 import {join} from 'node:path';
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
 import {I,fromFloat,add,sub,mul,div,scale,U} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
@@ -12,13 +12,16 @@ import {timeBallAlgebra,upper} from './2026-12-06-e68bc6c3-R487-green-time-ball.
 import {sampleAngularTimeModel} from './2026-12-06-e68bc6c3-R487-green-cubic-trial.mjs';
 import {readVerifiedPhysicalCache} from './2026-12-06-e68bc6c3-R487-verified-physical-artifact.mjs';
 import {cosine,physicalFields,output} from './2026-12-07-e68bc6c3-R570-packed-signed-forcing.mjs';
+import {readBalancedMeridianInput} from './2026-12-07-e68bc6c3-R580-balanced-meridian-input.mjs';
 const [cache,dir,sh,co,oldDir,mode]=process.argv.slice(2),shard=Number(sh),count=Number(co);
 if(!Number.isInteger(shard)||!Number.isInteger(count)||shard<0||shard>=count)throw Error('invalid shard');
 const high=mode==='25..46';
 if(mode&&!high||high&&!oldDir)throw Error('unknown material coefficient range or missing parent clock');
 const start=high?25:0,tag=high?'tail-':'packed-';
-const packet=readVerifiedPhysicalCache(cache,'089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb');
-const runtime=packet.makeRuntime(),{state,times}=runtime,O=8,half=512,E=high?22:25,B=timeBallAlgebra(O);
+const balanced=statSync(cache).isDirectory()?readBalancedMeridianInput(cache):null;
+const packet=balanced??readVerifiedPhysicalCache(cache,'089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb');
+const runtime=balanced?null:packet.makeRuntime();
+const state=balanced?.cutState??runtime.state,times=balanced?.jets.times??runtime.times,O=8,half=512,E=high?22:25,B=timeBallAlgebra(O);
 const metric=directedR487Metric(packet.metricData,{eta:state.gamma,lambda:state.lambda_metric,order:9});
 const partition=Array.from(times);partition.push(5.05,6);
 let blocks=null,oldData,accepted=0,computed=0;
@@ -47,7 +50,7 @@ const alias=pr.tailQ128.slice(start,start+E).map(v=>upper(Number(v)/2**128*(1+1e
 const J=cosine([[scale(div(add(U,a2),den),3)],[scale(div(a,den),6)]]);
 const Y=v=>cosine(v.map(bernsteinTimePowers));
 const pt=(s,i)=>B.make(s.powers.map(v=>v[i]),s.error),fd=openSync(join(dir,tag+shard+'.bin'),'w'),head=[];
-const packetJets=packBalancedJets(runtime);
+const packetJets=balanced?.jets??packBalancedJets(runtime);
 const A=pairedFieldPrimitives(), ratio=(x,n)=>A.div(x,A.I(n));
 packetJets.originalControls=i=>{
  const h=A.sub(A.as(times[i+1]),A.as(times[i])),d1=ratio(h,5),d2=ratio(A.sq(h),20),e=packetJets.e;
