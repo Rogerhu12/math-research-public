@@ -440,3 +440,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 10:22:26 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 10:18:41 UTC实际partial clone/pull完成run47798812057/job146559287223，actual HEADbb647c0b05c84ffd000e1110f8061f9b8c68c4de；两README相对9b28e81f diff空，根已读日志，.git66MB/topic78MB clean。新read commit与下一次11:18前pull记HANDOFF；私QUEUE重核仍本会话进行中。
+
+### 2026-12-07 10:30:11 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+根以BigInt在真六扭X=(2,3),a_X=−1独立算D^(q−3)(1/x)/(q−3)!与完整D^(p−1)(u²/x)，p11/17/23/29均严格验证−K²[ Y^(q−3)]g_X=F(X,a_X)。系数5,11,5,13与F值6,14,2,16；先处理整有理数的全部p阶再取模。此核Faber归一，不作无穷素数外推。
