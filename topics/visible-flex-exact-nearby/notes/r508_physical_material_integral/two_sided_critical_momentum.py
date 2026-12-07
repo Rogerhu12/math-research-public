@@ -85,7 +85,7 @@ def half(data,side,nt=512):
     cuts.extend([nlo,nhi])
     if side:cuts.extend([hi(rt[1]-Ball(.0183)),lo(rt[1]-Ball(.00097))])
     xs=np.unique(np.r_[cuts,rl,Z.times]);xs=xs[(xs>=l0)&(xs<=l1)]
-    cells=[];qstart=None
+    cells=[];qstart=None;rootmin=1e8;rootmax=0.
     for ii in (range(len(xs)-1) if not side else range(len(xs)-2,-1,-1)):
         l,r=xs[ii:ii+2];i=Z.times.searchsorted(l,'right')-1
         if i<0 or r>Z.times[i+1]:raise ValueError('scalar splitting')
@@ -96,10 +96,12 @@ def half(data,side,nt=512):
             if j<0 or r>rows[j]['r']:raise ValueError('metric splitting')
             m=radial_fields(rows[j],l,r)
         z=coef(AF,i,m,gr[side],l,r,root,side,kg,l<nhi and r>nlo)
-        if qstart is None:
-            if l>lo(root) or r<hi(root):raise ValueError('initial density misses the exact root')
-            qstart=z['q']
+        if l<=hi(root) and r>=lo(root):
+            rootmin=min(rootmin,lo(z['q']));rootmax=max(rootmax,hi(z['q']))
         cells.append(z)
+    if xs[0]>lo(root) or xs[-1]<hi(root) or not (0<rootmin<=rootmax<1e8):
+        raise ValueError('initial density misses the exact root')
+    qstart=Ball.endpoints(rootmin,rootmax)
     htop=Ball(0.);hlow=Ball(0.);ex1=Ball(0.);ex0=Ball(0.);haInt=Ball(0.)
     local=[dict(dhi=0.,dlo=1e20,ahi=0.,ax=0.,mu=1e20) for _ in lv]
     omega=Ball(1.);mean=Ball(1.)
