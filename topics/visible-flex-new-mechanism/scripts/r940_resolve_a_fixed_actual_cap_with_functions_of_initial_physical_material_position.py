@@ -58,7 +58,7 @@ def polynomial_check(initial_six,mask,ids):
             P=[Poly([J[0,k]-center[k],X1[k],.5*X2[k]]) for k in range(3)]
             q=Poly([1.])-sum((p*p for p in P),Poly([0.]))/scale**2
             value=Poly([M[0],m1,.5*m2])*q**5
-            zero.append(value.coef[0]);first.append(value.coef[1]);second.append(2*value.coef[2])
+            zero.append(value(0.));first.append(value.deriv(1)(0.));second.append(value.deriv(2)(0.))
         independent=np.array([zero[0],first[0],first[1],second[0],
                               .5*(second[2]-second[0]-second[1]),second[1]])
         error=float(np.max(abs(direct-independent))/max(1.,float(np.max(abs(independent)))))
@@ -129,6 +129,7 @@ def main(cfg):
     baseline,fields=hs.physical(problem,r,restored)
     checkrows=np.r_[np.arange(0,len(j),max(1,len(j)//9)),
                     [int(np.argmax(fields[2])),int(np.argmax(fields[3]))]]
+    fc.dump("out/actual-physical-basis-prior-restoration.json",dict(restoration=difference,frame=frame,physical=baseline))
     checks=polynomial_check(j,mask,np.unique(checkrows))
     rows=[dict(stage=0,dimension=B.dim,**baseline)]
     reports=[worst_points(problem,fields)]
