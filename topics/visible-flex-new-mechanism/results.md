@@ -43,3 +43,9 @@
 - [用自由帽的边圈距离核验整个硬盘的路径约束](results/R940-the-full-hard-disk-length-test-reduces-exactly-to-its-rim-and-an-Enneper-circle-has-a-uniform-free-near-angle-window.md)。任意硬盘点对的长度条件严格归结为边圈点对。两个 Enneper 初形各有连续短角区可直接验证。
 - [加宽 Enneper 自由帽后的完整网格和斜向材料路径](results/R940-broadening-the-physical-Enneper-cap-removes-the-detected-oblique-material-shortcuts-over-a-macroscopic-motion.md)。初网包含完整闭体；加宽后在较短时间区间的有限标检查中，原观察到的捷径消失。
 - [两张较窄的自由帽及其斜向材料捷径](results/R940-two-smaller-free-Enneper-caps-have-complete-thick-initial-reference-spheres-and-explicit-oblique-material-shortcuts.md)。原初形的轴向检查通过，斜向指定材料路径限制了其末相位。
+
+- [Twelve integer free-cap potentials cover 408,847 continuous nonlocal rim rectangles](results/R940-twelve-independently-verified-volume-potentials-leave-241-continuous-rim-pair-cells-on-the-smooth-nonreal-cap.md)
+
+- [Nested angular subdivision leaves 128 original rectangles with unsettled children](results/R940-nested-angular-subdivision-resolves-113-additional-free-cap-rim-rectangles-through-the-complete-motion.md)
+
+- [Joint integer tangential potentials localize the outstanding test to a pair of material rim arcs](results/R940-joint-tangential-calibrations-localize-the-outstanding-free-cap-distance-test-to-one-pair-of-rim-arcs.md)
