@@ -38,7 +38,7 @@ def separated_solve(self,c,gradient=True):
     K=(A+self.reg_factor*diagonal[active]*sp.eye(self.B.dim)).tocsc()
     factor=splu(K);coeff=factor.solve(rhs)
     Z=self.base+self.B.apply(coeff)
-    obj=actual_focal_objective(h,r,Z,self.W,self.rho,self.focal_weight,
+    obj=fc.actual_focal_objective(h,r,Z,self.W,self.rho,self.focal_weight,
                               self.support_weight,gradient)
     if obj is None:return None
     result=dict(objective=obj["objective"],objective_terms=obj["terms"],
@@ -276,6 +276,9 @@ class SeparatedJoint(rj.RefinedJoint):
         problem.zero_correction+=problem.V.T@(xy[:,None]*problem.xi[:,1]+yy[:,None]*problem.xi[:,2])
         problem.solve=MethodType(separated_solve,problem)
         problem.checkpoint=MethodType(separated_checkpoint,problem)
+        fc.dump("out/actual-separated-spaces-prior-restoration.json",
+            dict(radial=radial_restoration,sphere=chart_restoration,settings=settings,
+                 prior_source_artifact=16019374093))
         self.current=problem.solve(self.c)
         if self.current is None:raise ArithmeticError("The enriched coordinate field is inadmissible")
         self.enrichment=dict(radial_functions=problem.R.dim,harmonic_functions=B.dim,
