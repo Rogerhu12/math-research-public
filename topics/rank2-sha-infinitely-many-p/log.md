@@ -476,3 +476,7 @@ HANDOFF压至8785B并逐字归档R1249旧页，open同步R1250/51及尚待核的
 ### 2026-12-07 12:03:31 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 正式登记R1252：根逐式审9e215/11631并独立查Dalawat0909.2541 §1的Kummer break，核LT分点π/t(V)统一化元和v(σz−z)=2、原Weil角色ξ=ψ^p、Sel_K半线性descent与virtual image单线。用exact (y,β)格证明全s上界，不将AH modp近似当深层精确等式。usual坏低坐标须p⁴，完整(14)保高系数；秩零低坐标unit亦给无BV证明。主无穷量词仍未完成。
+
+### 2026-12-07 12:15:28 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+正式登记R1253：全原第三位短Euler/Gauss/Cauchy表达，所有六个固定mark与Dirichlet常数、原完整q逆一并保留。根独立从λ=±1的节点曲线及Laurent recurrence导出c_p，不依赖另一有限数值；Z[x,t]精确核PF恒等式，Q(d)精确核M³(τ−1)=Vτ。根执行独立JS证书逐151行Euler/双和、Tate/Gauss、degree及六点得原170/176。保留所有native p变修正，未把固定Pell log或有限CM评价当无穷证明。
