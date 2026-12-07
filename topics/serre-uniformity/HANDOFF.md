@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；既有2026-12-07登记。**未完成，持续原
 
 ## 最新正式支付
 
+**R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。任意匹配W=x^P±y^P、每q≥5|W且(q/p)=−1，必q|x±y且4P(x±y)/y为Q_q真立方，新增分裂位单位约束。p11mod24平方自然底(a²+b²)/2=c²与(3/ab)=−时，W=U迫c含奇数个NR素3mod6估值；W=V有三行互补，残余t>s、v₂t≡1mod6明确保留。p5旧空底不重计，任大R相容匹配仍留。
+
+R2114二Selmer/CT补充成功88fe04bed6540802f1ba3c392ee162657f815608/blob19573689ca4596bb0af918481d66cb2a0ffa4349，全文回读同文。
+
 **R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。平方uv在w≥6两方向、W=U在全部w≥5，原ξ±各满足真实二Selmer局部条件；独立检测用两边(3/q)=−1极点，平方支D中5mod8旧例为空已撤。w≥8有两个普通类群二号。两类同号Cassels–Tate配对恒零；rank0有限Sha下匹配必W=U且独立时16|Sha₂，若已有p^e类则16p^(2e)|Sha；Sel₂维2时两类升Sel₄。秩/Sha阶输入仍须付，未排任意匹配。
 
 R1933补充成功142b3f4985fe8fba4d5b27deaf538abae5dde40f/blob784503dae2bab5e8b33d64fc0bb0c8c07b6deba0，完整回读同文。
@@ -37,7 +41,7 @@ R2112§6 3fa4a42：F₃≠F₂的未歧负号及显式Minkowski；主体两原�
 
 3. 双点更新3aee5298cb8e3310c701300aa2f27cb7cfa64ca6/blobdf166412281a941172c6c21ae77c5590105a183d，notes/2026-12-07-two-independent-mordell-sections-and-the-fixed-pole-division-point.md待根全文。B:y²=x³+8UV²两个真点，统一Gram正定、固定除点域≤P²和共用循环P域、两pole局部阶积，各量词不混。异号cup抵消旧核不重试。
 
-4. Gaussian更新c87656e756577dea37b4224d08452b4cbf44b54a/blob79acf176124c13027019f090a754c373c8a01365，notes/2026-12-07-the-gaussian-square-at-the-bottom-of-the-matched-positive-factor.md，11334字待根全文。新任意NR q|W需4P(x±y)/y当地立方单位，不只估值3整除。
+4. Gaussian自然底和一般NR完整立方单位已入上述R2114；冻结c87656e全11334字root审完，不重做。一般x±y每个NR素的单位条件保全；p5旧空、p23无负号均不计新覆盖。
 
 5. 同号CT已入R2114，配对恒零，不重试互配矛盾。新CM射线/相邻norm冻结9a91c79ffc66bcc55195a29c2ecdd40c04782263/blobb8bbf799dd8b4e5859b7c49d72589b99d4df63c6，notes/2026-12-07-the-oriented-cubic-symbol-of-the-original-negative-square-poles.md，19341字待root全文。T=2^n,6^n旧Tate已空撤回；新(-1)CM相位族只过µ6/µ4商与432，明确不通过q上A1[p]固定Frob=1，不能混称任意有限CM门。
 

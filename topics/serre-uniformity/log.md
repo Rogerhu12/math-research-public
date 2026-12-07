@@ -219,3 +219,12 @@ R2113尖型补充已成功2c2b0167a0258ceeaebee0511307be95b4f01a69/blobbc5fec25c
 源一3e7042fb178ecb888e6f4d3fe9bdd68c6ec43b23/blob160c54653a7f23655c9920c5fe35dc9f7672b6c6，源二dbccb2f4eaffeaed24c791b7679a8e9b28a0646f/blob9649261e7f43d43a86529e71e438ea90706756fb均root全文。root独算w5两个F4单位平方、w6/7 U5 norm-square唯类、四次Hessian全部系数及q7的三行小证书。Fisher原文Th3.1/Remark3.2(v)，Cremona–Fisher Th11/13直接读。发现D5mod8在平方uv消费者为空后即时通知agent修源，正式证明保一般检测、平方改真极点检测。正E_V非挠点迫rank0匹配只能E_U；全w≤8局部具体点均保，配对结果是零，不作矛盾。
 
 R1933四/八补充已成功142b3f4985fe8fba4d5b27deaf538abae5dde40f/blob784503dae2bab5e8b33d64fc0bb0c8c07b6deba0，正文/五元/旧H同推并不可变回读。17:00执行器仍502，API与原推导继续。下次双实际pull仍不晚于17:35UTC。
+
+
+## 2026-12-07 — R2114自然Gaussian底与NR完整局部立方类
+
+**R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。任意匹配W=x^P±y^P、每q≥5|W且(q/p)=−1，必q|x±y且4P(x±y)/y为Q_q真立方，新增分裂位单位约束。p11mod24平方自然底(a²+b²)/2=c²与(3/ab)=−时，W=U迫c含奇数个NR素3mod6估值；W=V有三行互补，残余t>s、v₂t≡1mod6明确保留。p5旧空底不重计，任大R相容匹配仍留。
+
+冻结c87656e756577dea37b4224d08452b4cbf44b54a/blob79acf176124c13027019f090a754c373c8a01365全文root独核。γ²=primary α，模P八次单位根范数给c≡(3/ab)，互补s/t三个正量及w=4+v₂t完整；全原x±y的局部CM反角迹恒等式支付单位条件，不只三整除。p5底负号旧Tate空与p23正号无增量不重计。
+
+R2114二Selmer/CT补充成功88fe04bed6540802f1ba3c392ee162657f815608/blob19573689ca4596bb0af918481d66cb2a0ffa4349，正文五元同步且不可变全文同文。

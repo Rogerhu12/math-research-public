@@ -279,3 +279,6 @@
 
 
 **R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。平方uv在w≥6两方向、W=U在全部w≥5，原ξ±各满足真实二Selmer局部条件；独立检测用两边(3/q)=−1极点，平方支D中5mod8旧例为空已撤。w≥8有两个普通类群二号。两类同号Cassels–Tate配对恒零；rank0有限Sha下匹配必W=U且独立时16|Sha₂，若已有p^e类则16p^(2e)|Sha；Sel₂维2时两类升Sel₄。秩/Sha阶输入仍须付，未排任意匹配。
+
+
+**R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。任意匹配W=x^P±y^P、每q≥5|W且(q/p)=−1，必q|x±y且4P(x±y)/y为Q_q真立方，新增分裂位单位约束。p11mod24平方自然底(a²+b²)/2=c²与(3/ab)=−时，W=U迫c含奇数个NR素3mod6估值；W=V有三行互补，残余t>s、v₂t≡1mod6明确保留。p5旧空底不重计，任大R相容匹配仍留。
