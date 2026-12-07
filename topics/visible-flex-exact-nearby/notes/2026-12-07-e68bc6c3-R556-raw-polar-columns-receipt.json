@@ -1,0 +1,98 @@
+{
+  "field": "R556 nonlinear P3 and alpha1693",
+  "run": 47790115771,
+  "jobs": [
+    146529978037,
+    146529978325
+  ],
+  "rawPoissonUpper": [
+    6.70725,
+    10.523659
+  ],
+  "sides": [
+    {
+      "side": 0,
+      "orders": [
+        10,
+        13
+      ],
+      "totalCells": 1791,
+      "angularNodes": 4096,
+      "rows": [
+        {
+          "order": 10,
+          "initialMomentumError": 0.00006642888316127647,
+          "tailMomentum": 0.000009067143309380957,
+          "strongIntegral": 0.0017414765144807296,
+          "fluxJumps": 0.00020699697467701806,
+          "tailSource": 0.000009770245714733204,
+          "peak": 0.2257119251726712,
+          "peakCell": 1431
+        },
+        {
+          "order": 13,
+          "initialMomentumError": 0.00012070718925491948,
+          "tailMomentum": 0.00001164475490831804,
+          "strongIntegral": 0.0018811234790978657,
+          "fluxJumps": 0.000305427316987114,
+          "tailSource": 0.000012622055943500477,
+          "peak": 0.3281285106348402,
+          "peakCell": 1431
+        }
+      ],
+      "firstCoefficients": [
+        15.050585655345813,
+        2.2857867295072483,
+        6.844138761998473,
+        872.2402846024597,
+        565.2247678066569,
+        0.09873171990624732
+      ],
+      "trialSHA": "df74a652298403f994f61fc2c4889990e1e1e4ea2a708938bc715f8fbc5a4382",
+      "incidentSHA": "4683ddf282092e9b1ebead744ecd75015c2b08c7f972a97ed3b0c5bb87ce9851",
+      "metricSHA": "edc4b04a2695b25dfcbb07b5810f707258922c374cc1fffbfd9fde980361a607"
+    },
+    {
+      "side": 1,
+      "orders": [
+        10,
+        13
+      ],
+      "totalCells": 5136,
+      "angularNodes": 4096,
+      "rows": [
+        {
+          "order": 10,
+          "initialMomentumError": 0.00007645329220482221,
+          "tailMomentum": 0.00020138304014542506,
+          "strongIntegral": 0.002810469283285772,
+          "fluxJumps": 0.000033819720381458,
+          "tailSource": 0.00022450617460262941,
+          "peak": 0.03476693379689632,
+          "peakCell": 6
+        },
+        {
+          "order": 13,
+          "initialMomentumError": 0.00011471630989322842,
+          "tailMomentum": 0.0002571165493084571,
+          "strongIntegral": 0.0028305307444997188,
+          "fluxJumps": 0.0000455323199969539,
+          "tailSource": 0.0002884878729890679,
+          "peak": 0.04073720062007768,
+          "peakCell": 0
+        }
+      ],
+      "firstCoefficients": [
+        15.050585495964441,
+        2.285785863650215,
+        6.77183377100668,
+        1384.9018283473556,
+        351.278980856527,
+        0.024774187701384398
+      ],
+      "trialSHA": "2a3dd5de41fc0cecec3da450e08821ee0a5f6d0443c7364c9d7ca3f61f73fd37",
+      "incidentSHA": "997f31c88ace4a0821e9eb69b8d68afce748761950fced14944dc8393cfb6027",
+      "metricSHA": "606f90bfcbf34c188539ac090c8c9e53384231857626fae2bd0a7f58d260ae5d"
+    }
+  ]
+}
