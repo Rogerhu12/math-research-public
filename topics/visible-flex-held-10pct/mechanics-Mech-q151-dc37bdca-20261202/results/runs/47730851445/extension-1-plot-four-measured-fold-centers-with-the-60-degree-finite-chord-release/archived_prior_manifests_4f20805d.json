@@ -1,0 +1,8 @@
+{
+  "source_commit": "16e9dfe2bdeb32ab5433ae318dfb52f2165b1c0b",
+  "retained_current_manifest": "results/runs/47730851445/extension-1-plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 4490,
+  "tracked_directory_before_bytes": 199978503,
+  "registry_sha256": "67a54009af9059f7e00452f22c75a9d40c1353b11e57878b42f236c94819111e"
+}
