@@ -1,0 +1,14 @@
+{
+  "name": "read-original-round95-two-repository-pull-record",
+  "script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_original_round95_rules_pull_record_from_completed_archive_4f20805d.json",
+    "--plan-sha256",
+    "7e836a8ddfe19fa01f70b17573d5d560fea6d247600364e438c458fe2bcd95dd",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

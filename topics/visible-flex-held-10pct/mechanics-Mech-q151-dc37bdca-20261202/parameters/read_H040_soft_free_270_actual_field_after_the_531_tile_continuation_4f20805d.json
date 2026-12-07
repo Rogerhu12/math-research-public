@@ -1,0 +1,23 @@
+{
+  "archive": {
+    "run_id": 47714984157,
+    "job_id": 146289077018,
+    "source_commit": "38978f632d3f3aea9152fd4a1dc0b4b10e97012d",
+    "archive_id": 16022077773,
+    "archive_name": "q151-extension-47714984157-1-H040-soft-free270-continue-original-scalar-trial-at-tile-531",
+    "archive_bytes": 565936,
+    "archive_sha256": "ca9e02de69a469d7224b0f31ac7a2564686a0c4a0a9c1b868ef4e015fdfda200"
+  },
+  "producer": [
+    "scripts/contact_soft_free270_from_retained_4096_trial_integrals_4f20805d.py",
+    "a3bef589833bd78552bb54995f458b8c1503b090936bd7211a870e80ba852778"
+  ],
+  "producer_request": [
+    "parameters/H040_soft_free270_finish_the_measured_1687_trial_tiles_4f20805d.json",
+    "d704f4d3e3ca6690cfeec1a1f8032f4541822e1e6c5506cc815aa715097b9f00"
+  ],
+  "producer_job": [
+    "parameters/H040_soft_free270_finish_the_measured_1687_trial_tiles_4f20805d_job.json",
+    "e80e6f0cf9f630e9474b4b2014973bb85c803167bc0936f3ce274c1ac5bfcdbc"
+  ]
+}

@@ -1,15 +1,29 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "316: receive the measured M13 minimum from the completed315 small archive and audit references to60 completed empty operating records.",
+  "purpose": "317: read the actual H040 soft/free 270-degree field after its retained 531-tile source continuation; recover the original round95 two-repository pull record. No new equilibria or integrations.",
   "jobs": [
     {
-      "name": "read-measured-a30-M13-well-and-check-completed-publication-references",
-      "script": "receive_a30_K81_M13_measured_minimum_and_signed_material_fields_4f20805d.py",
+      "name": "read-H040-soft-free-270-actual-2447-field-and-4096-trial",
+      "script": "read_H040_soft_free_270_actual_field_after_the_531_tile_continuation_4f20805d.py",
       "args": [
-        "--request",
-        "{task}/parameters/receive_a30_K81_M13_measured_minimum_and_signed_material_fields_4f20805d.json",
-        "--request-sha",
-        "43175cbaa70f1dacf8e34bfb39fda3f033e66c7f857141f3ba7d5f081bc7c38d",
+        "--plan",
+        "{task}/parameters/read_H040_soft_free_270_actual_field_after_the_531_tile_continuation_4f20805d.json",
+        "--plan-sha256",
+        "a5964729bb167f665a2217acb605e0bd6b1501b529ff637aa6903e457a508b63",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-original-round95-two-repository-pull-record",
+      "script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_original_round95_rules_pull_record_from_completed_archive_4f20805d.json",
+        "--plan-sha256",
+        "7e836a8ddfe19fa01f70b17573d5d560fea6d247600364e438c458fe2bcd95dd",
         "--grid-dir",
         "{grid}",
         "--out",
