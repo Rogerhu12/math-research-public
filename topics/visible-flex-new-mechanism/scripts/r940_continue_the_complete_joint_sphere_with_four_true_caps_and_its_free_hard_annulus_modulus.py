@@ -25,6 +25,23 @@ def largest_ids(score,count):
     if count==0:return np.zeros(0,int)
     return np.argsort(score)[-count:]
 
+def material_cut_groups(nr,na):
+    # These labels diversify the finite cone working set. They are not used
+    # to remove any station from the full linear or nonlinear acceptance test.
+    if na%4:raise ValueError("The retained angular grid needs four complete quadrants")
+    ii,jj=np.indices((nr,na))
+    jj=jj%(na//2);jj=np.minimum(jj,na//2-jj)
+    ii=np.minimum(ii,nr-1-ii)
+    ring=(ii*(na//4+1)+jj).ravel()
+    return np.r_[ring,int(ring.max())+1,int(ring.max())+2]
+
+def representative_sites(ids,score,groups):
+    ids=np.unique(np.asarray(ids,int))
+    if not len(ids):return ids
+    order=ids[np.argsort(score[ids],kind="stable")[::-1]]
+    _,first=np.unique(groups[order],return_index=True)
+    return np.sort(order[np.sort(first)])
+
 class Model(C.RingModel):
     def __init__(self,data,atlas,cfg):
         super().__init__(data,atlas,cfg)
@@ -42,6 +59,7 @@ class Model(C.RingModel):
             order=cfg["released_cap_darboux_order"],ray_nodes=cfg["released_cap_ray_nodes"],
             dirichlet_tolerance=cfg["released_cap_darboux_tolerance"])
         self.nc=4
+        self.cut_groups=material_cut_groups(self.nr,self.na)
         if self.cap.stations!=self.n:raise ValueError("The released cap uses a different whole material ordering")
         self.cap_base=np.asarray(data["released_cap_parameters"] if "released_cap_parameters" in data.files
                                  else cfg["starting_cap_parameters"],float)
@@ -375,10 +393,12 @@ def full_linear_check(M,full,direction,bound,cfg):
         all_actual_stations=M.n,true_one_sided_capsule_choices=True)
     return report,metric_score,geometry_score
 
-def new_sites(score,already,count,tolerance):
-    order=np.argsort(score)[::-1]
-    good=score[order]>tolerance
-    return order[good & ~np.isin(order,already)][:count]
+def new_sites(score,already,count,tolerance,groups):
+    order=np.argsort(score,kind="stable")[::-1]
+    order=order[(score[order]>tolerance)&~np.isin(order,already)]
+    if not len(order):return order
+    _,first=np.unique(groups[order],return_index=True)
+    return order[np.sort(first)][:count]
 
 def main(cfg,root,out):
     began=time.perf_counter();out.mkdir(parents=True,exist_ok=True)
@@ -408,13 +428,19 @@ def main(cfg,root,out):
             largest_ids(full["error"],cfg["initial_hot_metric_sites"])])
     gi=np.unique(np.r_[parent["geometry_sites"],grid[::cfg["geometry_row_stride"],::cfg["geometry_angle_stride"]].ravel(),
             grid[::cfg["axis_row_stride"]][:,axes].ravel(),M.n-2,M.n-1])
+    parent_seed_sizes=dict(metric=int(len(mi)),geometry=int(len(gi)))
+    mi=representative_sites(mi,full["error"],M.cut_groups)
+    gi=representative_sites(gi,full["gscore"],M.cut_groups)
     pool=gi[abs(abs(full["geometry"].C[gi,1])-cfg["capsule_half_length"])>1e-4]
     audit_g=pool[np.linspace(0,len(pool)-1,min(127,len(pool)),dtype=int)]
     audit_m=mi[np.linspace(0,len(mi)-1,min(127,len(mi)),dtype=int)]
     parameter_audit=State(View(M,audit_m,audit_g),z).audit()
     initial=dict(vertices=M.n,faces=len(M.faces),physical_parameters=M.nf,coordinate_parameters=M.nf,
         free_internal_radial_parameters=M.radial.internal_count,free_conformal_modulus_parameters=1,free_diameter_parameters=1,
-        metric_sites=len(mi),geometry_sites=len(gi),restored_prior_physical_steps=cfg["restored_physical_steps"],
+        metric_sites=len(mi),geometry_sites=len(gi),parent_seed_sizes=parent_seed_sizes,
+        finite_working_set_diversified_by_material_reflection_labels=True,
+        all_original_actual_stations_checked_before_any_acceptance=True,
+        restored_prior_physical_steps=cfg["restored_physical_steps"],
         prior_physical_steps_repeated=0,prior_harmonic_or_PU_solves_repeated=0,
         prior_joint_steps_restored=cfg["restored_joint_steps"],prior_joint_steps_repeated=0,
         released_cap_base_parameters=M.cap_base.tolist(),released_positive_cap_parameters=M.nc,
@@ -442,6 +468,7 @@ def main(cfg,root,out):
             stop="configured finite new joint construction budget";break
         exchanges=[];direction=None;lin=None
         for exchange in range(cfg["maximum_same_base_exchanges"]):
+            if exchange and time.perf_counter()-began>cfg["seconds_budget"]:break
             V=View(M,mi,gi);state=State(V,z)
             direction,conic=cone_direction(state,cfg)
             if direction is None:
@@ -449,8 +476,8 @@ def main(cfg,root,out):
             np.savez_compressed(out/("actual-joint-direction-%03d-%02d.npz"%(outer,exchange)),
                 direction=direction,at_parameters=z,metric_sites=mi,geometry_sites=gi)
             lin,ms,gs=full_linear_check(M,full,direction,conic["predicted_full_log_bound"],cfg)
-            newm=new_sites(ms,mi,cfg["maximum_new_metric_sites"],cfg["full_linear_exchange_tolerance"])
-            newg=new_sites(gs,gi,cfg["maximum_new_geometry_sites"],cfg["full_linear_exchange_tolerance"])
+            newm=new_sites(ms,mi,cfg["maximum_new_metric_sites"],cfg["full_linear_exchange_tolerance"],M.cut_groups)
+            newg=new_sites(gs,gi,cfg["maximum_new_geometry_sites"],cfg["full_linear_exchange_tolerance"],M.cut_groups)
             item=dict(exchange=exchange,cone=conic,full_linear=lin,
                       new_metric_sites=newm.tolist(),new_geometry_sites=newg.tolist())
             exchanges.append(item)
