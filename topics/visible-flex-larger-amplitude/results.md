@@ -6,7 +6,7 @@
 
 ## 新增结论
 
-- [R1378](results/R1378-a-regular-elliptic-polar-core-with-a-sign-changing-outer-ring.md)：**已证新极盘度量整族的正则核与变号外环**。精确有理p/R/β、0≤b≤.11保rim半径/斜率与整盘0<r_s≤1；b*约.07844405后唯一简单K零，固定v≤.917仍K>.013。完整Fraction/Bernstein核，准许把同一g的负环留在GC肩；非旋转帽/闭等距延拓和宏幅几何仍欠。
+- [R1378](results/R1378-a-regular-elliptic-polar-core-with-a-sign-changing-outer-ring.md)：**已证新极盘度量整族的正则核与变号外环**。精确有理p/R/β、0≤b≤.11保rim半径/斜率与整盘0<r_s≤1；b*约.07844405后唯一简单K零，固定v≤.917仍K>.013。完整Fraction/Bernstein核；[局域帽缘补充](notes/2026-12-07-polar-core-jets-and-negative-gauss-mass.md)将m3输入延至b≤.50、固定内核K>.015，并精确计负Gauss质量。非旋转帽/闭等距延拓和宏幅几何仍欠。
 
 - [R1377](results/R1377-a-macroscopic-radial-correction-with-a-global-material-chart.md)：**已证同一实际新径向图的宏幅、全时嵌入与reach**。a072ec完整双材料坐标全域可逆、同新g全域正，真实原点支撑及新283332箱Q/曲率核给D<2.569258461、reach≥.256926、材料>.2017D和δE>0；五完整源与零初值重放公开。其三独立网Gram仍约.003807，未付共同等距和固定g精化。
 
