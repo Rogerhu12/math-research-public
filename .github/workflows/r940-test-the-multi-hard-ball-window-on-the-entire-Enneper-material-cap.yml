@@ -1,0 +1,44 @@
+name: Test simultaneous moving hard constraints throughout the initial Enneper cap
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-check-353-hard-material-ball-intersections-at-all-genuine-Enneper-initial-free-queries.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-free-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Restore actual disk surfaces and all frozen directed cells
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy python-flint
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-check-353-hard-material-ball-intersections-at-all-genuine-Enneper-initial-free-queries.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          jq -r '.sources|to_entries[]|[.key,.value]|@tsv' input.json | while read -r file sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/${sha}" -o "${file}"
+            test "$(git hash-object "${file}")" = "${sha}"
+          done
+          jq -r '.archives|to_entries[]|[.key,.value.id,.value.sha256]|@tsv' input.json | while read -r dir id sha; do
+            curl --retry 3 --retry-all-errors -fsSL -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" -o "${dir}.zip"
+            echo "${sha}  ${dir}.zip" | sha256sum --check
+            mkdir -p "${dir}"
+            unzip -q "${dir}.zip" -d "${dir}"
+          done
+          python -m py_compile *.py
+          g++ -O3 -std=c++20 power.cpp -o four-balls
+      - name: Price all material rectangles on both time intervals
+        run: python -u measure.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-Enneper-free-material-positions-distance-balls-normal-balls-and-four-hard-site-duals
+          path: out
+          if-no-files-found: warn
