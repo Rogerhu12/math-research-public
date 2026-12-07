@@ -60,3 +60,10 @@ root公库在终端重置后03:56:33 UTC实际pull到dd38a0ea5fa2ac48835f4890439
 既有只读工作流run47748038687/job146394242352的两段实际git pull --rebase origin main成功：公04:16:02 UTC至5676de9b0345c9cd869f68a337b19237b827d501，私04:16:07 UTC至1f18d8bb157821454670d83f996fd98752ce13e3；root读完整日志，两根/题README blobs不变。私QUEUE在该私库提交再读仍本会话进行中。global04:12:51实际公pull d16e0a3e97b0cae0e7da33890d7ef7452227db31两README不变。API读和触发不算pull。
 
 04:30:40 UTC首CAS（候选7bdcd973cf06faa4dcc077905f48aa22bdf8c4c9）因主线并发/UNKNOWN未落地；global04:31:13立即实际git pull --rebase origin main成功至5f50276b7b0beaf3153a55f84a780b480d75749e，两README blob不变，root据新头重建原子提交。
+
+
+## 2026-12-07 — R2071：同一原分母的全p仿射矩阵矛盾
+
+- **R2071：K=M三平真三次导子的全p四分之三窗**：[R2071](results/R2071-all-prime-integrality-and-exclusion-in-the-eisenstein-cubic-conductor-window.md)。任意原分母，非平裸或固定取向相对θ、θ₃平、f≤p^{3/4−ε}时，全部充分大原p排除。真有向Xns(p)标记在原M上，两个PS奇偶均投同H的非平rankzero部分；全α坏谱≤p^{o}(1+f²/p)。固定同一分母q的两个仿射标架给A∘B=κ([τ])²I、Fourier支撑≥√((p−3)/4)，与坏谱矛盾先迫整，再接R2070亚二次/R2061平方下界。无p mod4/8或p−1大素因子限制；θ₃野、超窗和变化K不据此全排。
+
+先核6cc78029的p11互逆纤维，再全文核f5d94db2bcbdd23461bc0baad4031de917063c95全p稿（blob ed4f3f38eaaa391d80c31701e6dc18e7b78813f2）。root独算4|U|=p−2+η(−1)、两判别参数比λv/T(v)、Hadamard秩≤s²；同q所有α角色按q∤p−1一一约化，未用复范数或换位点。原有向高标记在M，两个奇偶的Hom由满Weil分量的有序循环线对应及图群迹在M上给出，真正消的是原H/M三次等型部分；低频a1=1的首项整性均逐项保留。R2070正式提交23dfb98b28c89db703f6c599b545733286096e9d已逐字回读（body blob957c31d473bf64f91dad8a1869667a47126efe84）。
