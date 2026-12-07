@@ -158,8 +158,7 @@ function currentPrincipalFull(Js){
 }
 return currentPrincipalFull;})();
 export {formPrice,radialPrice};
-export function priceSmallCurrentCaps(whole,turns,{radialParameters=currentRadialParameters,radialTail=actualRadialTail}={}){
- const Js=[2**18,2**19,2**20,2**21,2**22,2**23];
+export function priceSmallCurrentCaps(whole,turns,{radialParameters=currentRadialParameters,radialTail=actualRadialTail,Js=[2**18,2**19,2**20,2**21,2**22,2**23]}={}){
  const principal={baseState:turns.baseState,sides:turns.roots.map(r=>({rootDerivativesPhiQ128:r.principalQ128}))};
  const form=formPrice(whole,principal,Js),radial=radialPrice(Js,radialParameters,radialTail),angular=principalPrice(Js),from=a=>a.map(BigInt);
  const rows=form.rows.map(f=>{const r=radial.rows.find(x=>x.side===f.side&&x.J===f.J),a=angular.rows.find(x=>x.side===f.side&&x.J===f.J);
