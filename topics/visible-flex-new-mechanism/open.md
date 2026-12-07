@@ -18,15 +18,13 @@
 
 **正在执行47849839854/J146735291454**：恢复该图作为真实基底，放开全F／Q／λ。每点[两个完整log矩阵锥](results/R940-two-complete-log-matrix-cones-control-both-metric-extremes-with-the-full-varying-target-differential.md)同时控制上下特征值，完整微分包含目标H的逆根两项及log重根。实际全498k最大|log|必须下降、最大相对误不增、整个球图过，再做完整昂贵法球检查。所有原未缩放锥和线性几何另审计；构造期λ未冻结，有限接受不能代全连续证明。
 
-## B global：真正完整肩、两极帽和中间桥
+## B global：同一厚闭球上的两个硬肩、两顶梭面帽与自由环
 
-新Γ改变强弧曲率，保弱半径300座6.20与钟4。[完整静态新体及特征范围](results/R940-the-first-saddle-shoulder-of-a-thick-circular-seat-has-a-quantitative-characteristic-range-and-the-full-changed-arc-develops-through-the-weak-wavefront.md)给V498434/F996864、r裸≥.944/装件≥.943、D<9.414、宏>2.88757。该物形和后来共同g Cauchy肩是不同输入。
+固定 $W=.105$ 的上下非恒曲率肩、$R=11$ 的两张梭面正帽及所有软过渡已组成同一闭球。统一帽高 $t\in(.08,.09)$ 严格使两条完整镜经线等长。全物有 $540{,}930$ 站、$1{,}081{,}856$ 面及正则极点六迹。有向证给裸 reach $\ge.944$、$D_0<9.418$。直径 $2.08$、深 $.055$ 的凹片随真的长圆弧座走 $4.00$，整族 reach $\ge.943$，两材标幅 $>2.88757$。两肩与两极帽各有精确的旋转内蕴度量。剩余任务是让两个完整自由环也具有同一个材料圆作用。 [完整闭体、管与物形工件](results/R940-the-fixed-equal-meridian-sphere-with-two-entire-saddle-shoulders-and-two-spindle-caps-has-a-continuous-tube-through-the-whole-moving-panel-family.md)
 
-完整W1.10共同负肩虽然局部全周连续管过，闭体必要初径界排除它；D≤9.42要求W<.91548。W.85肩与双真球帽的全部跨法球约束已过，但整个中环欠缺。**旧固定五次J及双镜轴已经由弱轴弦预算排除，不能再把它冻结后求解。**
+现已用实际物形的调和电势选自由纬线，使两条真硬边的材料角均固定。整球调和焊合的最细网全正，细网两边角差 $<6.7\cdot10^{-16}$；用 64 个纬度区间分别拟合标量密度，软区最大绝对对数误差仍为 $.689648$。零模与二模的物理通量相关在三网分别为 $-.07571,-.07260,-.07136$。对任意内区换标，若实际度量达到 $1$ ppm，连续相关绝对值必须 $\le10^{-6}$。 [两边界通量门、实际形导与整球注册](results/R940-the-two-hard-boundary-circles-of-a-complete-soft-annulus-impose-a-one-ppm-harmonic-flux-test-under-arbitrary-interior-registration.md)
 
-真正倒数角131072及独立材射线变分已在47842783764完成：W.43/.80物理位置差至1e−10，独立两迹至1e−7；.80口采样内球D9.302948。短.02退K尾的两分辨率二迹仍差.00197/.01366，不能声称机器级。工件16072900562保存全真口，不重旧FFT。
-
-下一完整输入使用固定长度、曲率限和端切角的有向平面曲线可达性反选两轴及同一桥长，并接**常正K旋转梭面的赤道内真圆盘**作为非圆边正帽。该盘不包括梭面的奇极，原球度量与两镜DN迹必须真实计算；其可达性不能代整桥嵌入或跨球证。两完整桥、一个固定g及全体D/法球仍须一起支付。最新47851152286用有界转弧/直段得到两个真实同长镜经线、整梭帽/真缘的数值可行输入，端位与共长余至4.5e−16，第一物D9.298057、弧κ≤1/.9505；它尚不是所有材料角的完整桥。另在原498k整闭体内接固定正宽负肩、固定面积真梭帽，并对两轴长度修复，正在生成新完整空间母体与所有六迹；初始化时的小参数不代替剩余整g闭合。
+已将真实世界空间的紧支二次分片统一接到两张硬图。新核从同一物形计算整张 $C^2$ 球面映射的一、二导，极点沿用正则材料坐标；纬向对数密度的样条在两个接口固定到二阶。运行只复用已存的调和节点，独立检查真实导数的定向、全部三角形与整软区 Gram。目前尚待该次完整输出，求解中的自由度仍是软区物形及一个共同材料度量。 [复现源码](scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py)
 
 ## C exact：真正大幅可见闭胶囊，释放初态与全材料层
 
