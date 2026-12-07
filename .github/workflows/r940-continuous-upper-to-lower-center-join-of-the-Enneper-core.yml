@@ -1,0 +1,37 @@
+name: Enclose the four dimensional inner-center joins and construct two positive-volume fills
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-build-the-continuous-inner-center-cone-and-the-obstacle-cleared-envelopes-of-two-deeper-enneper-disks.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prove-and-fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        pose: [0, 1]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the single pinned geometric constructor
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-build-the-continuous-inner-center-cone-and-the-obstacle-cleared-envelopes-of-two-deeper-enneper-disks.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          sha="$(jq -r '.source_blob' input.json)"
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/${sha}" -o joins.py
+          test "$(git hash-object joins.py)" = "${sha}"
+      - name: Enclose continuous joins and save both center layouts
+        run: python -u joins.py ${{ matrix.pose }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-continuous-upper-to-lower-core-join-and-cleared-fill-${{ matrix.pose }}
+          path: out
+          if-no-files-found: warn
