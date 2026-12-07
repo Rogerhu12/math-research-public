@@ -75,3 +75,32 @@ The rational upper values are in the table. Its value at zero costs at most $4.0
 Since $y_I=0$ at every node, its angular derivatives there vanish. At each shared node the single-sided increments in $y_\tau/w^2$ cost at most $c_mpr$. Equality of the two radial slopes is the exact interior matching equation. When those slopes agree, the same actual positive radial coefficient determines $k$ uniquely at the node by the displayed pointwise projected equation, so second derivatives also agree. At the two outer cuts one still imposes the actual nonlinear polar slope equations with the appropriate physical orientations. The original optical return is an observable on the negative band; changing all negative cells requires a new phase matching argument. The finite interface solution and its full angular complement are not asserted here.
 
 [Q128-independent directed prices](../notes/2026-12-07-e68bc6c3-R539-nonlinear-dirichlet-panels-receipt.json) · [Full angular error of the input trials](../notes/2026-12-07-e68bc6c3-R536-complete-angular-forcing.md)
+
+
+## The joined interior characteristic also attains the required irrational rotation
+
+Allow the same shell parameter throughout $|x|\le10^{-6}$. Subdivide only the original 4057 cells meeting the true negative band (indices 6798 through 10854, inclusive) into 32 equal parts each; the full mesh then has 145368 cells. At each new and old node take the actual corresponding $v_b+q_m+xd a_m$ trace, and solve the preceding nonlinear Dirichlet equations on every cell. The negative-band positive characteristic is defined by integrating the actual scalar and metric speed on each successive open piece and matching the angular argument continuously at their boundaries. Its reflected branch is then determined. As a function of $x$ this piecewise return attains **exactly** the prescribed $\alpha_{1693}$ for some parameters satisfying
+$$
+ |x_3|<5.420344\,10^{-7},\qquad |x_7|<9.758606\,10^{-7}.
+$$
+These are parameters for the refined nonlinear cell solutions, each with its own scalar and true exterior Dirichlet values. In the finite interface system the phase equation is already attainable on this family. Global regularity, including equality of the two normal derivatives at each node, is still an additional condition. Only after these equalities hold does the concatenated map represent the return of a globally twice-differentiable scalar. No uniqueness of the refined parameter follows from the bracket.
+
+Here are the uniform estimates on the whole parameter window. In the source calculation use $|x|\le10^{-6}$, $|\Delta W|<4.1\,10^{-9}$ and $|F_x|<2.8\,10^{-6}$, obtained from the same determinant expansion with the larger $|x|$. The leading $d''$ price remains its directed complete-angular projection from the 65 original shell cells. On those supports $\|P_m(J_xF_x)\|_2<3.198\,10^{-8}$ for both fields. Elsewhere the earlier $4.027\,10^{-8}$ still applies. The original contraction proof then applies to every cell on the whole window. Every negative-band cell lies in the original material grid of density 2600, its new length is at most $1/(2599\cdot32)$. On these refined cells the contraction constants are $<.005894,.009179$ and the two acceleration norms are $<4.031\,10^{-7},4.045\,10^{-7}$. This controls all speeds up to and including each turning circle. The exterior cells use the original bound $H=1/1449$.
+
+Write $f_{0,t\to N}$ for the uncorrected terminal positive foot of the R536 field at the *same* fixed $x$, and let $\theta_1(t)$ be the piecewise characteristic of the corrected scalar. On each smooth interval,
+$$
+ \frac d{dt}f_{0,t\to N}(\theta_1(t))
+  =(\partial_\theta f_{0,t\to N})(\theta_1(t))
+     [c_1(t,\theta_1(t))-c_0(t,\theta_1(t))].
+$$
+The values of the expression on the left agree from the two incidents at every node. Thus the comparison uses only one continuous *unperturbed* terminal Jacobian. The genuine off-shell identity in [R505](R505-a-uniform-one-foot-twist-and-robust-physical-phase-shooting.md) bounds it by $1.016Q_0(t,\theta_1(t))/.69023238$, all $|x|\le10^{-6}$ as in R536. There is no product of transfer constants over the 129824 fine negative-band cells.
+
+On a fixed point within each cell let $z=y_I$, use the segment $v_x+s z$, $0\le s\le1$, and set $M_z=(z_{\tau\theta}-uz_\theta)/w^2,\ C_z=(z_{\theta\theta}+uz_\tau)/w^2$. Since the metric is unchanged, the square-root factor has no parameter derivative. We have
+$$
+ Q_s\partial_s c_s=
+ \frac w{\sqrt{W_s}}(M_z-M_s C_z/C_s)
+ +\sqrt{-k}(-C_z/C_s+\partial_sW_s/(2W_s)).
+$$
+The prior cell bounds imply $Q_0/Q_s<1.00001$, using $Q=-wC/\sqrt W$, $\sup|C_z|<10^{-11}$ and $\sup|\partial_sW_s|<5\,10^{-11}$. The actual negative band has $w<1.723$, $-C_s>.3879$, $\sqrt{W_s}>.7946$, $W_s>.6314$, $|M_s|<1.142$, $\sqrt{-k}<3.091$ even at the larger shell extent. In the notation above the three source prices for the last display are $c_m b r,c_m t r,L_W r$, respectively. Integrating over the full band length $<1.561$ gives complete positive-foot displacements in physical radians less than $6.885\,10^{-10}$ and $1.575554\,10^{-9}$ on the full parameter interval.
+
+The original R536 whole positive foot is strictly increasing with derivative at least $.0064119753$ in $x$. Center the new comparison at its actual R536 irrational parameter. Take the displacements just obtained divided by that lower derivative to form two surrounding endpoints (or enlarge them arbitrarily slightly). The left and right corrected feet bracket the original foot pointwise. Their reflected branches then bracket its return. Continuous dependence on $x$ of all the local fixed points and finite characteristic compositions gives the claimed irrational rotation by the intermediate value theorem. The two required windows fit strictly inside $[-10^{-6},10^{-6}]$ by the [refined directed receipt](../notes/2026-12-07-e68bc6c3-R539-nonlinear-dirichlet-panels-phase-receipt.json).
