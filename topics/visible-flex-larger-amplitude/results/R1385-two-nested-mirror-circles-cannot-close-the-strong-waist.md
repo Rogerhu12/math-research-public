@@ -54,3 +54,33 @@ Root ran the complete extended Python source with exit 0 and reproduced all six 
 ## Public return of the extended kernel
 
 Public run 47793639228/job 146541836000 completed successfully on 2026-12-07 at 09:48 UTC. Its actual pull/read commit was ac36f34cf833485df1c4134093e16ffb0487ec38, with all three README differences empty. Root read the full returned job log: Python 3.14.4 reproduced all six exact scaled integers, and Node 22.23.5 independently reproduced the original 1024-cell bounds. Artifact 16046534478 contains eight files, 1,638 ZIP bytes; the uploader reports SHA-256 219778a38951e1dbe55a7c82d5c15f62e7d23e1c0cafa37779dd4aa6e7cae879. This receipt is based on actual returned stdout and artifact metadata, without a separate local ZIP download claim.
+
+## Stronger obstruction when the waist center is exterior
+
+A second mirror seam is unnecessary under a precise alternative hypothesis. Let a connected closed embedded $C^2$ surface $S$ contain the same original R1384 hard belt. Let the waist plane be $\Pi$, its strictly convex Jordan disk be $\Omega$, and its centered long tips be $(\pm a,0,0)$. Assume that the center $0$ belongs to the unbounded component of $\mathbb R^3\setminus S$. Then $S$ cannot have reach at least $D/10$.
+
+Here is the full argument. Put $\tau=\operatorname{reach}(S)$ and suppose $\tau\ge D/10$. For any $y\in(S\cap\Pi)\setminus\Gamma$, choose a point $p\in\Gamma$ nearest to $y$ within the plane. The chord $y-p$ is perpendicular to the planar tangent of $\Gamma$. The hard belt's other tangent at $p$ is perpendicular to $\Pi$, so $y-p$ is normal to the full surface there. The normal-ball inequality already proved above gives
+\[
+ |y-p|\ge2\tau.
+\]
+Every point of $\Omega$ is within distance $b$ of $\Gamma$: intersect the line through it perpendicular to the width-$2b$ strip's supports with the convex disk; the nearer endpoint has distance at most $b$. Since $D\ge2a$ and the directed bound is $b<2a/5$, we have
+\[
+ b<2a/5\le D/5\le2\tau.
+\]
+Consequently $S$ has no point in the open planar disk $\Omega$. That disk is connected and contains the center, so it lies entirely in the unbounded complement of $S$.
+
+The Jordan separation theorem gives one bounded inside region for the connected closed embedded surface. At each long tip, the long-axis direction is normal to $S$, since its tangent plane is spanned by the waist tangent and the perpendicular axial direction. Thus a long-axis ray crosses $S$ transversely at that tip. Immediately before the crossing it lies in $\Omega$, hence outside the bounded region; immediately after, it lies inside. Compactness forces that ray to meet $S$ again before it eventually reaches the unbounded exterior. Write such subsequent points as $y_+=(a+d_+,0,0)$ and $y_-=(-a-d_-,0,0)$, with $d_\pm>0$.
+
+The chords from each tip to its subsequent point are normal at the tip. They need not be normal at the other endpoint, and no assertion about nearest points to their midpoints is used. The same normal-ball inequality gives $d_\pm\ge2\tau$. It follows that
+\[
+ D\ge |y_+-y_-|=2a+d_++d_-\ge2a+4\tau
+ \ge2a+\frac{2D}{5},
+ \qquad D\ge\frac{10a}{3}>3.836.
+\]
+The retained hard belt has actual principal curvature magnitude $3.60$, so $\tau\le1/3.60$. Required thickness also gives $D\le10/3.60<2.778$, a contradiction. This proves the claim without assuming any second seam, any nesting of additional circles or any global mirror plane.
+
+In particular, suppose the material surface carries a free half-turn $P$ and an embedding $X$ obeys
+\[
+ X(Pp)=\mathcal R_\pi X(p),
+\]
+where $\mathcal R_\pi$ is the ambient half-turn about the perpendicular axis through the waist center. The image cannot meet that axis: otherwise $\mathcal R_\pi X(p)=X(p)$ and injectivity would imply $Pp=p$, contradicting freeness. The whole axis is connected, disjoint from the compact image and extends to infinity, so the waist center is exterior. The obstruction therefore applies to every such equivariant closed receiver containing this original hard belt, including free-circle-action torus proposals with that ambient half-turn. It does not apply to a polar closure with material fixed points on the axis, to an equivariance-free topology, or automatically to the different wider waist. All numerical constants used here were already supplied by the full directed kernel above.
