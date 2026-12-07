@@ -26,6 +26,7 @@ def mesh(t,b,shift,n,m):
     chart.CORE_RADIUS=b;chart.CORE_SHIFT=shift
     W,N,G,II,k,Y,face,st=chart.look(t,n,m)
     # The two edges in the saved charts are exactly original material labels.
+    Y=Y.reshape(-1,3)
     ids=np.arange(len(Y));bd=np.r_[ids[:m],ids[-m:]]
     v=np.arange(m)*(2*np.pi/m);harm=np.stack([np.ones(m)]+[f(k*v) for k in range(1,5) for f in (np.cos,np.sin)],axis=-1)
     bc=np.zeros((2*m,18));bc[:m,:9]=harm;bc[m:,9:]=harm
