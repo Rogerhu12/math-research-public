@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "short.py": "7245d925d73d3acd407077858248aa6b11aa53bf",
+    "audit.py": "f39f9db215345e9d1928421fcc6d37837640a749",
+    "rebuild.py": "6ce01131515eea9cd17325e4ba07eab6d1f78125",
+    "prepare.py": "890d6b1b7151006bcaf37f0495579cb5499f6f81"
+  },
+  "archives": {
+    "audit": {
+      "id": 16057296324,
+      "sha256": "5ffc19900a17a1068d38b9c2ce7be8faf11863f05f3c53b1fe8c0c529c8516c8"
+    }
+  }
+}
