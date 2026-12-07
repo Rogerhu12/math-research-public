@@ -12,6 +12,32 @@ def tools():
     names=("make_shell","tangent_certificate","isup")
     fs=[a for a in tree.body if isinstance(a,ast.FunctionDef) and a.name in names]
     exec(compile(ast.Module(fs,[]),"primitive-verified-norm.py","exec"),globals())
+def actual_norms(diff,co):
+    result=np.empty(len(co),np.int64)
+    for z,((a,b,c),(_,x,y,w,e)) in enumerate(zip(diff,co)):
+        a,b,c,x,y,w,e=map(int,(a,b,c,x,y,w,e));gg=a*a+b*b+c*c;nn=x*x+y*y+w*w
+        if nn>e*e:
+            dot=abs(a*x+b*y+c*w);u=max(0,nn*gg-dot*dot)
+            cs=math.isqrt(u);cs+=cs*cs<u
+            normal=max(0,(dot*math.isqrt(nn-e*e)-cs*e)//nn)
+            gg-=normal*normal
+        sz=math.isqrt(gg);result[z]=sz+(sz*sz<gg)
+    return result
+def level_prices(pot,tet,cones,h,pay,sp,E):
+    v=pot[tet];grad=actual_norms(np.diff(v,axis=1),cones);glob=int(grad.max());mi=int(pot.min())-1
+    count=400;wid=(int(pot.max())-mi+count+1)//count;ends=(v.min(axis=1)-mi)//wid;tail=(v.max(axis=1)-mi)//wid
+    assert tail.max()<count
+    bound=np.zeros(count,np.int64)
+    for i in range(int((tail-ends).max())+1):
+        k=ends+i;mark=k<=tail;np.maximum.at(bound,k[mark],grad[mark])
+    scale=2**42;slo=[scale//int(a) for a in np.maximum(bound,max(1,(glob+3)//4))];cum=[0]
+    for a in slo:cum.append(cum[-1]+a*wid*h)
+    def value(raw):
+        k=max(0,min(count-1,(raw-mi*h)//(wid*h)))
+        return cum[k]+(raw-(mi+k*wid)*h)*slo[k]
+    pl=np.array([value(int(a)-sp*int(e))//scale for a,e in zip(pay,E)],np.int64)
+    ph=np.array([-((-value(int(a)+sp*int(e)))//scale) for a,e in zip(pay,E)],np.int64)
+    return glob,pl,ph,bound
 def main():
     tools();out=Path("out");out.mkdir(exist_ok=True)
     cfg=json.loads(Path("input.json").read_text());nang=4096
@@ -75,6 +101,10 @@ def main():
         if rp is not None:
             ww=np.load(rp)["witness"];sect={(int(i),int(j)):int(l) for i,j,_,l,_,_,_ in ww}
             lower=np.maximum(lower,[sect.get((int(i),int(j)),0) for i,j in zip(ii,jj)])
+        layer=next(Path("layers").rglob("level-dependent-remaining-Enneper-rim-"+t+".npz"),None)
+        if layer is not None:
+            z=np.load(layer);lay={(int(i),int(j)):int(v) for i,j,v in zip(z["i"],z["j"],z["lower"])}
+            lower=np.maximum(lower,[lay.get((int(i),int(j)),0) for i,j in zip(ii,jj)])
         # An entire old 512-cell may already have been paid by the new fine spatial fields.
         if t=="3-5":
             new=np.load(next(Path("newloads").rglob("updated-complete-rim-pair-ledger.npz")))
@@ -168,14 +198,16 @@ def main():
         if abs(pot).max()>1500000000:raise ArithmeticError("potential overflow")
         df=pot[lst]-pot[fst]
         if abs(df).max()>1000000000:raise ArithmeticError("combined spatial slope overflow")
-        sp=isup(int(np.sum(df*df,axis=1).max()));norm=tangent_certificate(df[live],cones[live])
+        sp=isup(int(np.sum(df*df,axis=1).max()));pay=(pot[rim]*weight).sum(axis=1)
+        norm,pl,ph,bound=level_prices(pot,tet[live],cones[live],h,pay,sp,E)
         if norm<=0:continue
-        pay=(pot[rim]*weight).sum(axis=1);before=[int(np.sum(a>b)) for a,b in zip(req,prev)]
+        before=[int(np.sum(a>b)) for a,b in zip(req,prev)]
         for t,(ii,jj) in enumerate(zip(IArr,JArr)):
             prev[t]=np.maximum(prev[t],(abs(pay[ii]-pay[jj])-sp*(E[ii]+E[jj]))//norm)
+            prev[t]=np.maximum(prev[t],np.maximum(pl[ii]-ph[jj],pl[jj]-ph[ii]))
         after=[int(np.sum(a>b)) for a,b in zip(req,prev)]
         np.savez_compressed(out/f"certified-two-mesh-combination-{step}.npz",nodes=xyz,integer_potential=pot,h=h,depth=d,Q=Q,edge_norm_ceil=norm,
-          global_spatial_norm_ceil=sp,selected_pair=[p,q],coefficients=best,physical_source_blobs=[f.name for f in cf0+ff])
+          global_spatial_norm_ceil=sp,level_bounds=bound,level_price_low=pl,level_price_high=ph,selected_pair=[p,q],coefficients=best,physical_source_blobs=[f.name for f in cf0+ff])
         rec=dict(step=step,target=[p,q],previous=before,remaining=after,field_dimension=nvar,objective=val)
         print("TRUE_TWO_MESH_COMBINED_CAP_CALIBRATION",json.dumps(rec),flush=True);history.append(rec)
     for t,name in enumerate(["3-5","31-50"]):
