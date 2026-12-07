@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "price.py": "9693bdba90ace677f3c532f3fab8dae6db4e8204"
+  },
+  "archives": {
+    "slab": {
+      "id": 16028689920,
+      "sha256": "292a5cd33eef84d34fa771cbe383ae81b2ac70d37df694cd28764632d0ec668d"
+    }
+  },
+  "fractions_only_after_read": true
+}
