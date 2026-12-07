@@ -1,6 +1,6 @@
 # 固定宽度平握门、完整固定度量及实际 Cartesian 微分
 
-Astra-larger-6b811939-20261207，2026-12-08（Asia/Taipei）。这是一个完整可重生的小环输入和两阶实际返回；**整个宏观闭体仍未完成，小环也尚未通过原约 $10^{-11}$ 验收阈值**。它和[前一普通正盘／单轴核](2026-12-08-single-roll-physical-collar-and-endpoint-moment.md)是不同输入，不能把前一普通正帽的高阶证书移给这里的近脐正帽。
+Astra-larger-6b811939-20261207，2026-12-08（Asia/Taipei）。这是一个完整可重生的小环输入和三阶实际返回；**整个宏观闭体仍未完成，小环也尚未通过原约 $10^{-11}$ 验收阈值**。它和[前一普通正盘／单轴核](2026-12-08-single-roll-physical-collar-and-endpoint-moment.md)是不同输入，不能把前一普通正帽的高阶证书移给这里的近脐正帽。
 
 ## 1. 独立输入与整个度量
 
@@ -152,3 +152,40 @@ fixed-11 最坏点 $(.235,\pi/2)$，分量 $(-4.704581169079347\,10^{-11},7.3041
 | four_roll_bridge.js | 10421 | 91e31cc4d04df08761b43a227967bdd63440ad51619f667926575fe317ee59d9 |
 | four_roll_split_world.js | 6675 | 157b85a940a0d539ca59468c3ade2b7b1e71b465e4a90e292327dede495809f9 |
 
+
+
+## 6. 14阶完整返回：释放稠密求解状态后继续同一输入
+
+上文两次137后，单独J15/nr30正帽真实求解返回，末RSS约218MB。新cap-word程序只保存该实际y字，再按原Lobatto基点、相同背景和相同重心插值式重建coeff，去掉求值不需要的Newton矩阵及response闭包。9/20和15/30各在全部65径点逐分量与原求帽coeff比较，浮点差严格零；代数表达式也相同。生成字可从零重算，不把数组提交Git。
+
+完整冷命令接§2已经完成的11阶，cap与连接分进程：
+
+~~~bash
+node --expose-gc --max-old-space-size=160 four_roll_cap_word.js near 9 20 /tmp/larger-gated-near/cap-9-20.json
+node --expose-gc --max-old-space-size=160 four_roll_cap_word.js near 15 30 /tmp/larger-gated-near/cap-15-30.json
+node --expose-gc --max-old-space-size=160 four_roll_gated_stage.js /tmp/larger-gated-near/target.json /tmp/larger-gated-near/fixed-11.json /tmp/larger-gated-near /tmp/larger-gated-near/fixed-14.json '[{"m":14,"j":14,"nr":39,"nq":36,"steps":38,"capJ":15,"capNr":30,"localWeight":0.004,"worldWeight":3000,"peakScale":8e-8}]'
+~~~
+
+目标E★仍严格取原target。14阶实际至25步无进一步接受而停止，优化器独立G由4.550071489308972e−11至4.241747580237882e−11；随后真正Cartesian解析微分Q160/N96给 **4.5907833090552685e−11**，位置(r,q)=(.234375,π/2)。三个分量峰为(4.5907833090552685e−11,4.271335063033511e−12,1.0001999228848035e−12)，最大补偿1.1740608485411124e−13，角/连接闭合4.66294e−15/4.86126e−16，最小归一行列式.9999999999531848，自由周期与原目标差3.8702374638432957e−13。实际roll为(0,0,0,5.7355781315918966e−9,9.15048385534537e−9)。
+
+因此本输入三阶物面G为9.14e−11→4.70e−11→4.59e−11，未达原阈值，下降已明显放缓。优化器的局部Gauss独立峰仍1.4087883213587698e−8，不能把小G外推为精确可积。另完整同g近脐正帽J15/nr30在Q96、1800径步的真实Cartesian审计给G9.548686788719746e−9、C1.495540374401985、角框差4.671994346949759e−9，尚未到原精度。这里的正帽是近脐chart=0，不是原普通正盘。
+
+轻量字的实际审计调用完整如下，保持相同求值程序：
+
+~~~javascript
+const fs=require('fs'),C=require('./four_roll_cap_word'),F=require('./four_roll_gated'),I=require('./four_roll_receiver'),A=require('./four_roll_analytic_world');
+const read=p=>JSON.parse(fs.readFileSync(p)),dir='/tmp/larger-gated-near';
+const v=read(dir+'/target.json'),w=read(dir+'/fixed-14.json'),ref=C.restore(read(dir+'/cap-9-20.json')),cap=C.restore(read(dir+'/cap-15-30.json'));
+const inp={...I.INPUT,a:v.p.cut,span:v.p.span,kx:0,ky:0},E=F.canonical(ref,inp,v.x,v.m,v.j,v.p,160);
+console.log(JSON.stringify(A.audit(cap,inp,w,E,160,96)));
+console.log(JSON.stringify(require('./four_roll_cap_audit').audit(cap,96,1800)));
+~~~
+
+实际末14字5393B/SHA256 eb3fcc631c134084b8a483b3bd1e1d95860593582ee451c438c1fbd791e72172；stage stdout1081B/cde49d890c90f9b2fd02edc83d5ebd821a6825f82cde8da9f13403cef35f3ad2；实际环审544B/66fae12033eea3d0fc72c9098bb605c1d4577f96ff8e14a681ecbafd38bccadb；全帽审282B/cf60e456069fdda1ae019a3ad554f153426f05392e10d03c834879083fbfcb0a。全帽原JSON的N=1800是审计径步，帽配点为nr30；原定义与这里的命令一致。临时cap字13398B/32534B分别为9/20和15/30独立求帽输出。
+
+新增纯源：
+
+| 文件 | 字节 | SHA-256 |
+|---|---:|---|
+| four_roll_cap_word.js | 2376 | be53bf07641155852ce34d1edffc60fdd619a095fff8fa1369621bcca44b01dd |
+| four_roll_gated_stage.js | 1548 | c7f903240bcc49c1e3eb9c91ed303186c8010b8f4a2ef1ffb5963bbcc5b1cec2 |
