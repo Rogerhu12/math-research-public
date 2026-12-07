@@ -303,3 +303,6 @@
 
 
 **R2112应用补充：另一接触上的同一固定Gaussian点**：[同母附页](results/R2112-fixed-gaussian-point-at-the-other-contact.md)。任实际q≥5|D，两原点约化为B:Y²=X³−12X上的G=(-2,-4)、[i]G；p惰于Qi时局部两槽同阶，p裂时与原p浅槽独立。若实际CM Sel_P循环，则惰p全深、裂p且e>0时每个原q|D的G均须P可除。固定G对全部p>37本原，完整Kummer平移与任有限F=Qζ12阿贝尔分裂层相容，可给单q两个完整P槽；应用仍须q真除原D。旧2+√3单pole机制只作全深组合，不重计。
+
+
+**R2114应用补充：自然根各层的两个活动线性因子**：[同母附页](results/R2114-active-primes-at-the-natural-root-tower.md)。原u=a^d、v=c^d且a,c为p次幂，5∤d、6∤d时a±c各有6外三活动素，无二三估值或极点分裂条件。若u=A^(2^k)、v=B^(2^k)，原S的k+2个两两奇素互素因子各有活动，ω(R)≥k+2且R≥5∏(2^(j+1)+1)。全部平方端点的任意两素支撑全排；p根各层的两线活动不自动互异。

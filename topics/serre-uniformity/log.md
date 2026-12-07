@@ -311,3 +311,15 @@ R2114两指定P类附页成功2a97da757ffd83b2b2d2e91ca628663e31d7d38f：附页b
 root完整审读09ed66e335cf8bfd3e5203085c899f64388ceb34/blob64ad6e03dcfb7079f9ee14dbeff693efa534975a全文，复核好约化真缩放、P±映到G/[i]G、原p两首单位及det单位、固定G的p本原性、Gal(K1/F)交换子和任阿贝尔层的相容性。V8独立穷尽H≤8的所有互素分数，只得−3,−2,0,4,6；高度截断正文以(17/2)(1681/1678)<9给出严格有理界，数值8.33426457只是独算核验。旧ε3单pole机制不重复编号，有限Sha成对阶附明确群论推导。正文五元同写；open先逐字存档，再仅缩已证重复摘要，未付段逐字保留。
 
 Heegner正式cf1a255697628954c770bec46ee90118abc2d0a2：附页blob8f2d5d215c5c2b49fb90a777f551ef61479e34a7、母稿blob65f6145ef3dff3a9b2adeea705959c4e55e39571，二稿及H档不可变全文相同。18:56执行器502，18:59恢复但旧shm GP已失；新环境再次清空V8，19:01从main ef8f20a01ff585549a7738a66ddf6c80b65ebccd恢复七文件且blob与已推版相同。BVY刊本Cor3.3/Lem3.4/Prop4.3根直接核，根独立有限域计数复验q5/11/17/23原迹与972四Frey槽；固定谱待复跑，尚不把待审加强计入完成。
+
+
+## 2026-12-07 UTC — R2114自然根完整活动证书
+
+**R2114应用补充：自然根各层的两个活动线性因子**：[同母附页](results/R2114-active-primes-at-the-natural-root-tower.md)。原u=a^d、v=c^d且a,c为p次幂，5∤d、6∤d时a±c各有6外三活动素，无二三估值或极点分裂条件。若u=A^(2^k)、v=B^(2^k)，原S的k+2个两两奇素互素因子各有活动，ω(R)≥k+2且R≥5∏(2^(j+1)+1)。全部平方端点的任意两素支撑全排；p根各层的两线活动不自动互异。
+5105源全文根审；q5/11/17的原模型与四Frey槽独立点数通过；BVY原刊的3.3/3.4/4.3直接核。GP2.15.2全部35轨两输入独算通过，每轨真范数与源一致，正式复演程序改vecmax(qs)免三频上界遗漏。两指数条件等价5∤d且6∤d，二根塔各因子奇素互素、活动映回原S；普通p塔未假称素互异。正文、母稿与五元同写，前H全文归档。
+
+run47758374113/job146904799403：19:02:57 UTC公库实际git pull --rebase成功HEAD4be3fa76e9718478a8d51cb8aafb41c206243ac5；19:03:04私库成功HEADebfdc6b845d0aff4393ddd10c33615aa8efb8cb3。root亲读setup至cleaning完整9149字符日志，私库真fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。 API19:06配额403后协调退避。19:08:46 UTC用用户令牌仅CLI/env完成新的原公库部分克隆及实际pull，HEAD23444f90d83f9472b19b863621e7f03ec4ca2c53；两公README blob仍同上。原根LOG未触碰；token不入文件/提交。下一双库实际pull≤20:02 UTC。
+
+上一正式Gauss成功4be3fa76e9718478a8d51cb8aafb41c206243ac5，附页blob3f748e7918baaaf66616e8efa80fe937ec8a0b1f、母稿345473d289c8db4fa9eba0ff9574dafdd47c406a、open档4fb62307ca07d79594bca83df810f9b3a97b5974三者不可变全文相同。执行器恢复后的2700/5292整批复跑触内存退出137，未记通过；改分精确层、单线程回收缓存，原数学审查继续。
+
+本次正式写入前原生实际pull：2026-12-07 19:17:44 UTC，HEAD1b20de1f9f594f631e56b4536a2ab99af8da04ce；根README b9484a599d60e395cafa7258690df32bca330fc2、题README ff744c6830a98acbdfad473790b5efdc39abf810均与已读版相同。此后若push非快进，立刻rebase并逐次复核两README。
