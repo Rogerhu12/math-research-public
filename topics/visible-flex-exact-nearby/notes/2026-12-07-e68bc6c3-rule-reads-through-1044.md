@@ -93,3 +93,10 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 | 21:45:33.547628 | root-current | 4ef42c9a24eb1aafdb9c373f6176989a6b1f7cc3 |
 | 21:48:42.251590 | matching拒推后rebase | 65cffc2ed1eabe561aef5201cd7b273ecb75dc31 |
 | 21:51:22.365869 | root-current | f9006a0698010c77341c2bbc1d07ae0b833f4e48 |
+
+| 21:48:49.786156727 | amplitude校正run实际pull，双规同 | babedcedecf40c2194f27f9ec96a9115b00abbfe |
+| 22:01:17.762731179 | amplitude真实分离run，双规同 | ec6a040f16d39401c3b88207164267993cd59f7c |
+| 22:07:50.302139 | root纯规则job147017763057实际partial clone及pull --rebase；已读日志和双README，均同 | f585cc22543d3d7525ef06fc82505a1c9a76446d |
+
+| 2026-12-07T22:29:35.668744+00:00 | root native恢复后的实际pull；双规未变 | 568d15eef68076f29f4d5c717dc249307780fe8d |
+| 22:29:30.679521335 | matching实际pull；双规未变 | 568d15eef68076f29f4d5c717dc249307780fe8d |

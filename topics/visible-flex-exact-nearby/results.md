@@ -80,3 +80,5 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 
 - **R585 已证明**：[对称喷射盒下的更紧完整物理两帽](results/R585-sharper-complete-cap-graphs-from-symmetric-jet-boxes.md)。同R580 P24实际点，连续二阶rate转移南9.36/北7.46、五properprefix、有限Sturm从1024；保全部中转和真握，J2^20/30/40/62双帽和<4.595429958/.314002545/.031123082/.000192988。源与精确短回执齐付。
 - R584后续65cffc2e：真实任意内点Green、两帽及北伴随使L65536/H2^42全高压缩逆<19.456、剩174928角幅；备选较小逆<4.119、剩363343。实际有限Schur仍待。
+
+- **R586 已证明**：[两不同Fourier截口的完整混帽](results/R586-complete-mixed-cap-blocks-with-two-different-fourier-cuts.md)。同一R580原两帽、真握及全部中转；正form/纯径全因式分解、moment和principal在√(HL)定价、angular两交叉项保留。双向H2^42↔L2^15/16/18全帽和<.927790388/.603600497/.369441839，为新较低全局带提供实际块。
