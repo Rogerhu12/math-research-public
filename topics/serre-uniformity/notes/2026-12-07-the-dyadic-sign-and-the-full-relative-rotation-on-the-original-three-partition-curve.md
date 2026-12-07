@@ -44,6 +44,10 @@ $$
 
 $p$ 在 $M$ 惰，$p$ 端测 $\upsilon=\Theta_p|_C$，对每个 $\alpha^2\ne1$ 的有限主系列 $V_\alpha$ 均有唯一测试线，因为 $C$ 自由传递于 $\mathbf P^1(\mathbf F_p)$。真正物理投影在另一条 $\kappa=\rho^{\pm j}$ 线上。这两条线无需相等。远处选 $\Theta$ 的实际乘子阶，母导子为 $3^{c-1}F/2$，除以二正因 $D_2$ 局部向量已承担全部二端角。单位 $\zeta_3$ 对环类质量的作用由全局 $\prod_v\Theta_v(\zeta_3)=1$ 消除；二端的 $\beta(\bar\zeta_3)$ 必须保留。
 
+
+
+在原 $K=M$ 且 $\Omega_2\ne1$ 时，$2\nmid D_k$ 还能由原 $J$ 直接辨认。原极点条件排除 $v_2J<0$。若 $\chi_{J,2}$ 非平，$3\nmid v_2J$，在势好情形由 $12\mid e\,v_2\Delta$ 及 $3v_2c_4=v_2J+v_2\Delta$ 可知几何惯性含三；若 $\rho_2$ 非平，则直接由原 $p$-挠见三。$M_2$ 未歧使真射影惯性在 Cartan 中循环。它既含三阶，在势好超奇特殊纤维的 $A_4$ 中便恰为 $C_3$。线性惯性 $C_3$ 或 $C_6$；其唯一二投影对剩余 Frobenius 不变，按 $H^2(\widehat{\mathbf Z},\{\pm1\})=0$ 延为当地二角。作该二扭后有真 $e=3$，并保留 $J$ 和原二挠。Freitas–Kraus 表 5 的四个 $C_3$ 行给 $v_2J=4,8$ 或 $>8$。值四只出现在 $C_{3,\mathrm{iii}}$ 的 $(4,6,8)$，其单位 $\widetilde\Delta\equiv-1\bmod4$，恰使二挠号在二分歧。值八时 $(J-1728)/64\equiv1\bmod8$，值大于八时该单位为 $5\bmod8$，均未歧。因此本定理的二号未歧条件在此精确等价于 $v_2J\ne4$；不需要从二挠的特征二约化断言它忠实检测素外惯性。[Freitas–Kraus，命题 6、表 5](https://arxiv.org/pdf/1607.01218#page=31)。
+
 ## 3. 同一个环类向量与同一个极点
 
 在 Hurwitz 算术商上取 $\Theta$ 的环类和。其每项是有向 CM 轴的有限标记 $v_{2,i}\otimes v_{3,i}\otimes\pi_\alpha(g_i)v_\upsilon$ 乘环类权。母理想以及远素 $T_r$ 的理想代表可选在二处为单位，Hurwitz 类数一的全局平凡化在二端仍是整单位框架。在二除代数的剩余域 $\mathcal O_2/\mathfrak P=\mathbf F_4$ 中，每个框架单位的共轭都是恒等，不能把 $\bar\zeta_3$ 换成 $\bar\zeta_3^2$。因此有理反向的同轴没有另一份相消项；判向用 $\zeta_3$，因 $\sqrt{-3}$ 在模二为标量。正向同轴项按真实单位稳子并轨，其相位由全局角相容，给绝对正常数倍的列质量。每一异轴系数乘上
@@ -67,3 +71,23 @@ $$ S_\alpha=\sum_x\alpha^{-1}(x^2-d)\kappa([x+t])\zeta_p^{hx},
 因母列下界 $\gg R/\log p$、源的 Belyi 次数仍 $\ll p^3$，短整对应的高度、源最短周期、同一个可见奇首槽及剩余指数尾分别沿 R2076 §5；这给 (1) 第二行的 $\delta/4$ 指数。原比较极化对 $K=M$ 的整 $J$ 给 $p^2\ll1+h(J)$，故得到两种原导子下界。[原高阶联合格与周期](2026-12-07-the-full-three-primary-rotation-in-the-two-low-division-comparisons.md)。
 
 最后，$j=0$ 若解释为删掉 $\rho$，便不属于本定理需登记的新增范围。R2040 已给 $p^2\ll AB\log^5(3AB)$，$A=\prod_{q\ge5,\,3\nmid v_qJ}q$，$B=\prod_{q\ge5,\,v_q(J-1728)>0\ {\rm odd}}q$。$k=M$ 时 $B=1$。即使 $k$ 变动，$q\mid B$ 且 $q\ne p$ 时 $k$ 在 $q$ 分歧、$M$ 未歧，故 $\varepsilon\circ N$ 在环类导子里真分歧，而 $\chi_J$ 在该处平；$q\mid A,q\ne p$ 的三次惯性也不能被二次角消掉。$A,B$ 互素，遂 $AB\le p\operatorname{cond}^{(3p)}_{\rm ring}(\chi_J^b(\varepsilon\circ N))$。裸角同窗为旧结论。本稿所取 $j=\pm1$ 时，$A$ 的任意多素可以在 $\chi_J^b\rho^j$ 内抵消；实际限制落在这个单一相对角色及原二次符号的导子上。它不假设单独 $\rho$ 与 $\chi_J$ 等域，也不处理 $K\ne M$。
+## 5. 只用三分划和原 $p$ 方向的两种余支
+
+仍设 $K=M$，本节允许任意二挠符号域 $k$，不要求它在二未歧。保留同一 $\Omega=\chi_J^b\rho^j$，现在以 $f=\operatorname{cond}^{(3p)}_{\rm ring}(\Omega)$ 量取**不乘** $\varepsilon\circ N$ 的导子。令 $\kappa=\rho_0^j$ 为原几何 $p$-环面的物理角，其中 $\rho_0:C\to\mu_L$ 是先前沿原像拉回之前的角。$\kappa$ 与 $\beta=\Omega_p|_{\mathcal O_{M,p}^\times}$ 在同一个 $\mathbf F_{p^2}^\times/\mathbf F_p^\times$ 标架上比较。在上述两个系数角同时取逆时，以下条件不变。
+
+* 若 $\Omega_3=1$，则任意分母有 $f\ge p^{3/4-o(1)}$，已整时 $f\ge p^{1-o(1)}$。
+* 若 $\Omega_3\ne1$ 且 $\beta\notin\{\kappa,\kappa^{-1}\}$，则任意分母有 $f\ge p^{1/3-o(1)}$，已整时 $f\ge p^{1-o(1)}$。
+
+源取 (2) 的后两个实际标记，不加二标。它在 $M$ 上有 $P\in Y(H)$ 且 $\sigma P=uP$，真实的宽是 $3p$。若 $q$ 是原极点且 $f<p$，Tate 计算给 $q>p+1$、$\rho|_{I_q}=1$、$p\mid v_q(\operatorname{den}J)$。$\Omega$ 在 $q$ 未歧再给 $\chi_J|_{I_q}=1$，所以与同一个真尖的参数深度 $v_q(\operatorname{den}J)/(3p)$ 为正整数。此处没有出现 $k$ 的域、二号或真实二标。
+
+第一种情形用判别式三的定四元数代数及三处 $\mathbf F_9^\times/\mathbf F_3^\times$ 的原本原四次角； $\Omega_3(\sqrt{-3})=1$。二处取球形分量，若 $\Omega_2$ 分歧则在环类导子中支付它的 $2$ 因子。$p$ 处用 $V_\alpha$，测 $\beta$，真实标记读 $\kappa$。当有取向反转且 $\beta=1$ 时，$\Omega$ 是 $\operatorname{Pic}(\mathcal O_f)$ 上非平奇阶满角，原类与反类的相位差为 $\alpha(-1)\xi\,\Omega(z)^2/\Omega(z_0)$，$\xi^4=1$；有绝对正常比例的轨给同轴主项的正下界。$\beta\ne1$ 时不同取向的测角正交。其余 Plancherel、非消失、双嵌入及联合短整格完全沿 R2076 §§2–5。真实源的二处现在是全 $\mathrm{GL}_2(\mathbf Z_2)$，故球形新向量无需下拉到旧的二标记，原首一系数不会乘上二处变基系数。去掉二层也没有增加 Hodge 维数、最短周期估计或两个 ES 消挠算子的代价。这证明第一种断言及 $f\le p^{1-\delta}$ 下同 (1) 的复高度上界。
+
+第二种情形用 $B_{p,\infty}$。$\beta=1$ 时，除代数取对 $M_p^\times$ 平凡的未歧范数角，分裂端真有限 Steinberg 模掉 $C$ 平角，保留非平 $\kappa$。$\beta\ne1$ 时，除代数取两条单位角 $\beta^{\pm1}$ 的深零型，分裂端 $W_\beta|_C=\operatorname{Reg}_C-\beta-\beta^{-1}$，给指定的 $\kappa$。三处分歧角的测试在 $\mathbf Z_3+3^{c-1}\mathcal O_{M,3}$ 稳定顶点上进行；二处虽可有真实环类导子，分裂自守表示仍球形。在真实 $3p$ 源上它又正是完整的球形标架。测轨母阶为 $A=3^{c-1}f$，无二号扭。整数标签、其实际 CM 边的唯一性与测角根单位、Nekovář A′ 及在 $M$-CM 情形的 B′(a) 都同[原满三初的尖点型证明](2026-12-07-the-missing-physical-eigenlines-for-the-full-three-primary-rotation.md) §§1–4。取 $R$ 有 $AR^2\le p^{1-\eta}$，其 $\gg_\eta R/\log R$ 条干净行同时用于 $\Omega^h,\beta^h,\kappa^h$ 的系数共轭。 $3$ 端固定非平幺幂频的指标保留；在二处所有 $n$ 直接读 $a_n$，没有 $4\mid n$ 时的二旧附项。局部有限群的同一整数 $S$ 在所有极点给总范数
+$$
+  \log\operatorname{den}J\ll_\eta p^2(\log p)^2/R^2 .
+$$
+同一 $h$ 和一个干净行可同时避开小 $S$ 及小 Gram 主子式，因而原稿的首项压过复尖尾项；这一步仍按联合 $(g,\Omega)$ 特征取秩零，未将同一 $g$ 的不同 $\Omega^h$ 相加。$f\le p^{1/3-\delta}$ 时取 $R=p^{1/3+\delta/4}$，上式与原三周期 $h(J)\gg p^{4/3}$、二维式 $p\sqrt{1+\log^+|J|}\ll1+h(J)+\log p$ 迫 $\log^+|J|\gg p^2$，与首项矛盾。已整且 $f\le p^{1-\delta}$ 时可取 $R=p^{\delta/4}$，以相同二维式直接矛盾。两处 GR 比较只用 $K=M$，并不要求 $k=M$。
+
+特别地，若 $9\mid p+1$ 且 $3\nmid v_pJ$，固定 $b$ 后两种 $j$ 有一种一定通过第二种情形的 $p$-角测试。写 $L=3^n$，$n\ge2$。按 R294 的原满 $p$-挠同一标架，$\delta_p=v_p(\Delta_{\min})$ 有 $\delta_p\equiv-v_pJ\bmod3$，原旋转在单位上的角为 $\rho_0^{\,\pm B}$，其中
+$$ B=1-\delta_p(p^2-1)/12.$$
+故 $v_3(B-1)=n-1$；可写成 $\rho_p=\rho_0^{\,e}\lambda$，$e=\pm1$，$\lambda$ 为该同一环面上阶恰三的角。$\chi_{J,p}$ 也为其中非平三角，因为 $p\ne3$，$M_p$ 含 $\mu_3$ 且 $3\nmid v_pJ$；所以 $\chi_{J,p}=\lambda^s$，$s=\pm1$。取 $j=bs$，则 $\beta=\rho_0^{ej}\lambda^{2j}$ 不能等于 $\rho_0^{ej}$；若它等于 $\rho_0^{-ej}$ 则阶 $L\ge9$ 的 $\rho_0^{2ej}$ 将属 $\mu_3$，亦不可能。因此这一 $j$ 若 $\Omega_3$ 平适用第一种，若不平则适用第二种。结论分别限制实际选定的 $f_{\chi_J^b\rho^j}$，不把两种 $j$ 的远导子混用。
