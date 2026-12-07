@@ -89,3 +89,68 @@ For J=15, the actual full position discrepancy is .13219003545571398; the three 
 The separate explicit polynomial common-collar run reached inner s=.176, normalized cap radius .9931095969502578, r=.8680248775630535, outward slope -.08346530337077929 and K=.3175292632739696. Its true-shoulder inner Gram was 3.3329098381528695e-7. The cap's outer low differences were -.09329542499336174 and -.6477696872383691; outer full n discrepancy .8462538140489211, inner full n discrepancy .8597870661119819, and inner mixed-row discrepancy 1.3651239001187963. The inner n mean/cos2/cos4/cos6 differences were approximately .05321978, -.11400774, -.54006246, -.24633599. This is a measured failure of matching, not the equality hypothesis of R372.
 
 Artifact 16054291283 contains 22 runtime files in 7,493,657 ZIP bytes, SHA-256 a942de6ac2445932d14b42f05b5464be640e1299b1f21e7d3723bcafde99a337. Root read the full scientific stdout, source checks and uploader identity. No separate ZIP download is claimed. All generated states remain runtime outputs; the complete mathematical formulas and all six sources above remain the inputs. Neither this refinement nor either cap gives the missing closed body, its global tube, or the complete fixed-input movie refinement.
+
+## The strict positive rim rotation-order test for a disk without assumed ambient symmetry
+
+Let a regular smooth rotational metric on a closed material disk be
+$g=dy^2+r(y)^2dq^2$, where $q$ increases modulo $2\pi$, $y=0$ is the
+tested material parallel, and $y$ increases toward the regular pole.
+Assume $K>0$ throughout the closed disk. Take an actual isometric
+immersion, smooth on the punctured interior, with continuous positive
+second form on the closed disk, smooth in regular charts at the pole.
+In the orthonormal frame $(\partial_y,r^{-1}\partial_q)$ write $\ell,m,n$
+for its meridional, mixed and angular entries. Use a common positive choice
+of normal. Only the metric has to be rotational. Any ambient placement is
+allowed.
+
+The smooth radial function $h$ with $h_y=r$ has pure-trace Hessian.
+Codazzi therefore closes the one-form $II(\nabla h,\cdot)$. On the simply connected disk it has a
+single-valued primitive $u$; in particular every parallel has zero integral of
+$m\,dq$. The primitive satisfies
+$
+ u_q=r^2m,\qquad u_y=r\ell=r(K+m^2)/n .
+$
+The regular pole is one point and $\nabla h$ vanishes there, so $u$
+is continuous there. Let $Q=u(0,\cdot)$, and write
+$\Delta_\alpha f(q)=f(q+\alpha)-f(q)$.
+Then at **every global maximum** of $\Delta_\alpha Q$,
+$\Delta_\alpha n\ge0$. At every global minimum the inequality reverses.
+
+Indeed $w(y,q)=u(y,q+\alpha)-u(y,q)$ compares two actual positive
+solutions for precisely the same metric. On every strictly positive
+punctured interior neighborhood it obeys the homogeneous elliptic
+difference equation (5) of [R399](../../visible-flex-exact-nearby/results/R399-finite-amplitude-full-physical-mixed-curvature-chart-on-the-R395-disks.md),
+with no zeroth-order term. At the pole $w=0$, and the boundary function
+$\Delta_\alpha Q$ has integral zero. Thus a value strictly greater than
+its boundary maximum would produce a positive maximum on the compact
+disk away from both the pole and the boundary. The strong maximum
+principle on the connected punctured interior and continuity at the pole
+give a contradiction. Negating $w$ gives the lower bound. At a boundary
+maximum $q_*$ we have $w_y(0,q_*)\le0$, while the tangential derivative
+vanishes, so $m(q_*+\alpha)=m(q_*)$. The displayed primitive formula and
+$r(K+m^2)>0$ give the assertion. This argument never uses symmetry of
+either second form. [R423](../../visible-flex-exact-nearby/results/R423-rotation-order-necessary-test-for-complete-matching.md)
+also treats specific parabolic rims using additional regularity. Here the
+strictly positive cut makes the ordinary first inward derivative sufficient.
+
+For a smooth immersion through the strictly positive boundary, the Hopf
+boundary lemma gives strict inequalities if $\Delta_\alpha Q$ is not
+constant. If it is constant, its mean makes it zero. The two comparisons
+then give $w=0$ throughout, and equality of the two full tensors follows
+from the two primitive identities and Gauss. For the weak inequalities,
+continuity through the pole suffices for the punctured comparison.
+
+A check can omit the constant $r(0)^2$ and use
+$G(q)=\int_0^\alpha m(q+t)\,dt$ for $0<\alpha<2\pi$. To exclude
+a certified pair of continuous boundary functions, it suffices to
+localize all global maxima to a set $I$ and certify $\Delta_\alpha n<0$
+on $I$. More quantitatively, if
+$\max G-\sup_{q\notin I}G>\sigma>0$ and
+$\sup_I\Delta_\alpha n<-\eta<0$, every trace perturbation with
+$2\alpha\|\delta m\|_\infty<\sigma$ and
+$2\|\delta n\|_\infty<\eta$ still fails. These are errors in the
+actual second-form traces. A bound on the first fundamental form alone
+does not pay them. A finite spectral word and a whole solved shoulder
+must be identified separately.
+
+This is a strict-positive corollary of the complete comparison identities, not a new cap-existence assertion. Root read R399 at Git 1247def0d1fb35c7ede0c19d7088e786a0b89929 and R423 at a7ca34eee618d598bc7b2b44231801387bc0bc64 in full. At a given numerical shoulder, a finite sampled rotation-order scan remains a diagnostic until its full angular interpolation, all maxima and the actual Cauchy-to-trace error have been controlled.
