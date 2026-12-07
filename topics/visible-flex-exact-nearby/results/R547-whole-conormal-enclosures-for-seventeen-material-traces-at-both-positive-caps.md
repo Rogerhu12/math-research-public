@@ -76,3 +76,8 @@ $$
  \frac{K_1\sup (D/J_t)}{12} n^2\ell_n^2 +.001\,\ell_n/3+1.72 .
 $$
 The first two Fourier bounds follow by $\ell_n^{-1}\le T^{-1}+|n|^{2/3}/\lambda$. Density extends the estimate from finite sums to all $H^{1/3}$ traces.
+
+
+## Propagation on the compact flux centers
+
+The four order-ten and order-thirteen waves with the polar-corrected material momenta now have a complete central determinant in $[.006724247,.012094873]$ on either R540 medium. Adding the signed raw cap tests on the opposite trial heights gives an intermediate determinant in $[.006456320,.012392375]$. The full matching matrix also contains the two cap errors paired with the opposite body errors and the propagated product of the cap errors. [Complete signed polar tests](../notes/2026-12-07-e68bc6c3-R547-opposite-wave-pairs.md) · [Continuous central propagation](../notes/2026-12-07-e68bc6c3-R547-corrected-central-wave.md)
