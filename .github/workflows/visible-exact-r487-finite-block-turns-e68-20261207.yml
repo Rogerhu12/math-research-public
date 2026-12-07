@@ -1,0 +1,105 @@
+name: All physical turning traces of the coupled material basis
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-finite-block-turns-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r487-finite-block-turns-e68-20261207
+  cancel-in-progress: false
+jobs:
+  endpoints:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        side: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Recover the remaining fifteen individual central wave traces
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data="$RUNNER_TEMP/positive"
+          out="$RUNNER_TEMP/traces"
+          mkdir -p "$data" "$out"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          node "$src/directional_clock.mjs" "$data/meta.json" "$data/metric6.json" 6
+          python -c 'import numpy,scipy' || python -m pip install numpy scipy
+          python "$src/cap_corrected_material_traces.py" wave "$data" "$data" "$out" --side "$CAP" --orders 8 9 11 12 14 15 16 17 18 19 20 21 22 23 24
+      - uses: actions/upload-artifact@v4
+        with:
+          name: new-physical-traces-${{ matrix.side }}
+          path: ${{ runner.temp }}/traces
+          retention-days: 1
+  enclose:
+    needs: endpoints
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        side: [0,1]
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R558-finite-material-reference-margin.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-physical-traces-*
+          path: ${{ runner.temp }}/new
+      - name: Bound all finite endpoint pairings and physical height operators
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data="$RUNNER_TEMP/positive"
+          old="$RUNNER_TEMP/old"
+          new="$RUNNER_TEMP/new/new-physical-traces"
+          mkdir -p "$data" "$old"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          for end in 0 1; do
+            gh run download 47757561565 --name "paired-wave-endpoints-$end" --repo "$GITHUB_REPOSITORY" --dir "$old/$end"
+          done
+          opp=$((1-CAP))
+          python -c 'import numpy,scipy' || python -m pip install numpy scipy
+          python "$src/complete_material_turning_traces.py" "$data" "$old/$CAP/own-$CAP.npz" "$new-$CAP/own-$CAP.npz" "$old/$opp/opposite-$opp.npz" "$new-$opp/opposite-$opp.npz" "$RUNNER_TEMP/turn-$CAP.json" --side "$CAP"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-physical-turn-${{ matrix.side }}
+          path: ${{ runner.temp }}/turn-*.json
+          retention-days: 1
