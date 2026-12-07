@@ -43,3 +43,29 @@ Here $\bar\pi\equiv a_p(E_b)=\chi a_p^0$. For $p>7$, $a_p^0\equiv1\bmod p$ would
 The [three-coefficient calculation](2026-12-07-the-terminal-lubin-tate-curvature-of-a-fixed-dyadic-second-difference.md) applies with $M=Q-1$ and the coefficient $\alpha$ of $Y^Q$ in $[2]Y$ given by $\alpha/2=(1-2^M)/(\pi-\pi^Q)$. Its reduction is $q_p(2)$ for $\pi=-p$, and $-\bar\pi q_p(2)$ for split $p$. On exponents $d,d+M,d+2M$ the diagonal of $T_2-I$ is zero. When $d=M$ the constant term is also in this residue class, but any pullback fixes constants and it contributes to none of the positive degrees. The two successive transitions multiply to $d(d+M)(\alpha/2)^2=2(\alpha/2)^2\bmod p$. Substitution of the lower coefficients gives (1).
 
 All the poles used in this construction pull back from $E_0[6]$. The character primitive at $37$ in the original ordinary and signed Selmer comparisons uses $37$-division marks as well. Transport of $U_b$ through $\phi$ gives the fixed even six-torsion source above, and in particular introduces no such primitive residue character. Formula (1) is an unconditional nonvanishing of a fixed elliptic expression on the given rank-two curve; applicability to the usual primary Tate–Shafarevich group still requires a comparison with the original primitive arithmetic coefficient.
+
+## Both genuine six-torsion characters and the primitive trace at $37$
+
+Write $x=x_0$ on $E_0$. The two character projections of $U_+$ that can contribute to the exponent $p-1$ are
+$$
+ B_0(P)=\tfrac13\sum_{v\in\mu_3}U_+([v]P)
+       =\frac{x^3+4}{x^3-8},\qquad
+ B_1(P)=\tfrac13\sum_{v\in\mu_3}v^{-1}U_+([v]P)
+       =\frac{6x}{x^3-8}.
+$$
+Indeed $U_+=1-2/x+3/(x-2)$, $x([v]P)=v x(P)$ for $v\in\mu_3$, and the common denominator $x^3-8$ gives the two expressions. The eigencharacters under $P\mapsto[v]P$ are respectively $1$ and $v$. At split primes only the first can contribute, and at inert primes only the second, since the strict parameter is equivariant under the Teichmüller units and $p-1$ is respectively zero or one modulo three. The same holds at $d+2M$.
+
+The poles of both functions are precisely the six primitive points of $E_0[2\delta]$, where $\delta=\sqrt{-3}$. They are $[\nu](2,3)$ with $\nu\in\mu_6$. In the normalized differential the residues of $B_0\eta_0$, $B_1\eta_0$ there are $\nu/6$, $\nu^{-1}/6$ respectively. This follows from $D_0(x^3-8)=6x^2y$ and $(x,y)([\nu]P)=(\nu^{-2}x,\nu^{-3}y)$. Thus these are the two authentic base six-torsion residue characters. Cartier commutes with translations and endomorphisms. Since $C(U_+\eta_0)=U_+\eta_0$,
+$$
+ C\big(U_+([v]P)\eta_0\big)=v^{1-1/p}U_+([v]P)\eta_0 .
+$$
+It follows that both $B_i\eta_0$ are fixed by Cartier when $p$ splits and are exchanged when it is inert.
+
+Take the actual quadratic $37$-component $\kappa^3$ of the original twist and form
+$$
+ T_{37}B_i(P)=\sum_{s\in(\mathcal O_K/(37))^\times}
+          \kappa^3(s)\,B_i(P+T_s)
+$$
+in a fixed CRT marking with $T_s$ the corresponding primitive $37$-division point. This quadratic character is nontrivial on each split component; its sum vanishes. It is trivial on $\mu_6$, equivalently it is the quadratic symbol of the norm. CRT signs, or a change of base generator, can multiply the comparison by a fixed nonzero character value. The two resulting differentials are the actual conductor-$2\delta\,37$ ordered weight-one zeta sum of the rank-two twist $E_b$ and its inverse residue-character sum, up to constants of proportionality. To check the holomorphic ambiguity, on the base conductor write each $B_i$ as the completed-zeta sum with the six displayed residues plus a constant. This follows by comparing all poles; the linear terms cancel because the residues sum to zero. After translation and $\kappa^3$ summation the additive constant vanishes. The remaining double torsion sum is exactly the CRT expansion of the indicated character. In particular $(T_{37}B_0)(O)=0$ by the original zero central value of $E_b$ in the [fixed native conductor formula](2026-12-07-a-nonzero-tagged-first-tame-coefficient-of-the-rank-two-source-at-thirty-seven.md).
+
+At split primes $C((T_{37}B_0)\eta_0)=(T_{37}B_0)\eta_0$. Both the origin value so obtained and the correction from the degree-$p-1$ coefficient of $\eta_0/dY$ are zero. Thus $[Y^{p-1}]T_{37}B_0=0$. At inert primes $C((T_{37}B_1)\eta_0)=(T_{37}B_0)\eta_0$, since $\kappa^3$ takes values in $\{\pm1\}$. Here $\eta_0=dY$ after reduction and the same zero origin value gives $[Y^{p-1}]T_{37}B_1=0$. The finite trace preserves the $\mu_3$ eigenspaces. Consequently the actual $37$-primitive trace of the source in (1), transported to $E_0$ and then taken in its contributing six-torsion character, has **zero** dyadic second-difference coefficient in both local heights. This establishes exactly where the nonzero quantity in (1) is lost upon passing to the original arithmetic marking.
