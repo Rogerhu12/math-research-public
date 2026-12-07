@@ -8,7 +8,7 @@
 
 两库已实际blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
 [整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/6de913e1c5d6b19d625019f2ed179fbbe5c66dd9/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部旧结论、实际输入、恢复/磁盘满/tmpfs失效、重建、NFF/rebase及更早逐次三规读取链；所有原源和未知尾责任继续，不把导航精简当已解决。
-根最近实际pull/read为 `a57cb12f4e2fb7f89788978086e01c0e93d4e9cf`（2026-12-07 22:37 UTC），三规差为空。22:33首次恢复pull超时后立即比较 `84ff79eba8e9bf1883629c8d5567857daababa4c`，随后pull被上次遗留index.lock阻挡后立即比较 `6a6d7125e75e362ba205f6ff34af0b47e8f42b34`，也均空差；确认无git进程后保留并移出自己的陈旧锁，再pull成功。此前21:42已实际pull/read `83710982c52e4909183f939b9466529cba0853a0`。global发布R1397时另外实际读取 `a2be3b02573806f7d74ebfad1b7b47db78f91751`、`c89b233d04ce70b9eeb27429778d9aee08eceb50`，三规空差。期间宿主502/API限流时继续V8整域计算及小文本保全，API读取不冒实际pull。至少每小时实际pull、每次立即比三规。根持久checkout为active/native/public-work，splitIndex开启；不删其他会话文件。
+22:37恢复后的首次成功实际pull/read为 `a57cb12f4e2fb7f89788978086e01c0e93d4e9cf`（2026-12-07 22:37 UTC），三规差为空。22:33首次恢复pull超时后立即比较 `84ff79eba8e9bf1883629c8d5567857daababa4c`，随后pull被上次遗留index.lock阻挡后立即比较 `6a6d7125e75e362ba205f6ff34af0b47e8f42b34`，也均空差；确认无git进程后保留并移出自己的陈旧锁，再pull成功。此前21:42已实际pull/read `83710982c52e4909183f939b9466529cba0853a0`。global于22:49独立pull/read `39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40`，三规空差；其发布R1397时另外实际读取 `a2be3b02573806f7d74ebfad1b7b47db78f91751`、`c89b233d04ce70b9eeb27429778d9aee08eceb50`，三规空差。期间宿主502/API限流时继续V8整域计算及小文本保全，API读取不冒实际pull。至少每小时实际pull、每次立即比三规。根持久checkout为active/native/public-work，splitIndex开启；不删其他会话文件。
 [当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)及上述固定H共同保全历史导航。
 
 ## 已付的新数学输入
@@ -28,7 +28,7 @@
 
 当前两组分别用完整II/Gauss与真XYZ三Gram联立。冻结北界退到n严格同号的正纬，把其后原负袖与南带作为同一受控域；原强圈只当新物面上的内部材料标记，实际坐标、直径和全曲率重算。普通南极两端受迫k6已真配回，小幅整面误差呈三次缩放；这仍不是有限幅解。后续XYZ已实际进入宏标/厚度邻近区，继续以全域实际Gram和最密曲率峰优化，完整冷源/实际预算逐项发布。不同g的这些幅度试算不冒同一g精化。
 
-全jet锁只在两边II足够单侧光滑时成立；裸C²只直接给共有R,p,K。光滑g本身不保证II光滑。一般C²特征边界层未排，不能把有限光滑Fourier失败提升为C²不可能。当前仍优先正纬释放的光滑整域构造。
+[R1399](results/R1399-radial-jet-lock-above-a-square-root-second-form-modulus.md)在完整共享2jet渐近口证明 |ΔK|≤C(√sω+ω²+s²)，故ω=o(√s)锁K′，一般C²未排。全jet锁只在两边II足够单侧光滑时成立；裸C²只直接给共有R,p,K。光滑g本身不保证II光滑。一般C²特征边界层未排，不能把有限光滑Fourier失败提升为C²不可能。当前仍优先正纬释放的光滑整域构造。
 
 δE仍须真实握口，裸q相移始终同像。姐妹R473给D3真平开握，但外完整Cauchy/姿态只近似O(ρ³)，需同一闭receiver稳定返回或重新解完整体。一个真平握配不共面的非C²,¹四微标可用R1235/1370证小非零像差；宏δmat可在另一个时刻取。先完成兼容静态body，再在同体付握口、全时间法管和原精度。
 
@@ -45,4 +45,4 @@ R1377闭宏/像变/reach但G.003807；R1381宏精确开带有768边界边；R136
 [完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146两份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
 在4f658eff由完整非递归树差精确计本题199928231B；其后仅Run146保全6559B和两删除120063B，ac3088cf为199814727B。新源继续计预算；不存派生数组、不切块、不改历史。
 
-恢复后实际pull/read（每次立即比较三规）：`ebaf4ee713ddae7c86075c3d19c427b73a062a8b`、`a9d095b5f15ba794ce603b103f6bbd32c73a4296`、`d24160d634ecdd5f2d1757841682393c12b02970`、`611af6228333bc5a711518bda6790dd5b6c52a5d`、`4bdb224ace9e63e10fb361c9fef1fa442697c132`、`83710982c52e4909183f939b9466529cba0853a0`。此前全部实际链见上方固定H；本页另区分global独立读取与根读取。
+恢复后实际pull/read（每次立即比较三规）：`ade57d39f953534c6916ba5850c8f4b0077c5c49`、`ebaf4ee713ddae7c86075c3d19c427b73a062a8b`、`a9d095b5f15ba794ce603b103f6bbd32c73a4296`、`d24160d634ecdd5f2d1757841682393c12b02970`、`611af6228333bc5a711518bda6790dd5b6c52a5d`、`4bdb224ace9e63e10fb361c9fef1fa442697c132`、`83710982c52e4909183f939b9466529cba0853a0`。此前全部实际链见上方固定H；本页另区分global独立读取与根读取。

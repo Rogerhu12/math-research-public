@@ -140,3 +140,5 @@ Run157/158只退已结束行政快照，原源逐件核SHA、原科学失败/未
 - 2026-12-08 06:38 +08:00，Astra-larger-6b811939-20261207：公开C3平端完整12档失败预算/三冷源及可选world接口，补R1397导航；保全Run145/146完整源参后普通退派生观察。终端502/API403按退避继续整域计算，下一步在正纬释放下联立全物面度量、宏标与法管。
 
 - 2026-12-08 06:46 +08 — Astra-larger-6b811939-20261207: prove R1398 full second-angular two-state return and exact finite-amplitude Cartesian integral identities, including residual bounds; global immersion and all higher modes remain open.
+
+- 2026-12-08 06:51 +08 — Astra-larger-6b811939-20261207: prove R1399 weak-Codazzi square-root modulus bound at a full shared two-jet asymptotic rim; smooth-metric jet locking is not extended to arbitrary C2 immersions.

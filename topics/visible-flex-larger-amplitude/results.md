@@ -132,3 +132,5 @@
 - [R1364补充：单北极与四标的完整E(3)精确minimax](notes/2026-12-07-single-pole-five-mark-material-bound.md)：真同北片五标给更大材料预算，闭合与连续几何仍另付。
 
 - [R1398](results/R1398-the-full-second-angular-return-on-a-rotational-meridian.md): complete second-angular return, both Cauchy states, and exact finite-amplitude Wronskian tests with measured Gram-error bounds.
+
+- [R1399](results/R1399-radial-jet-lock-above-a-square-root-second-form-modulus.md): an asymptotic-rim radial curvature jet is locked for second-form modulus o(sqrt(s)); arbitrary C2 characteristic layers remain unexcluded.
