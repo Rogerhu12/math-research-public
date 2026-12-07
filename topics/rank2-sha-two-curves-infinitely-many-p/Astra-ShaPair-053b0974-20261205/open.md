@@ -20,6 +20,8 @@ R172及Witt补篇给同一扭曲Igusa塔的Δ²覆盖、全几何积群、固定
 
 R173确将原bad变成同一个非零det的额外Smith关系，R174及全深补篇再压为loghouse O(aX)的共同非零整数。R176付有理下降、真实cusp半径及Gaussian factorial。R177将SS和harmonic坐标的CRT合并一次，主部成本用Faber基压到O(√D+log D)，并证明完整signed有限Int像；自由调整一个固定坐标可得0<|A|≤CM。
 
+R178共同primitive补篇给更强的跨p兼容：m_p=m−α_p mS_p，L≤CaX时变化只在r≤Ca；同一monic C(j)保全p^a实际SS jets且Q上的joint图满射。几何整像与此raw整像必须区分。
+
 该最近代表元性质在所有原首导都零时仍成立：A/M仍可为固定有限范围内的非零整数。须给出原Gaussian加权组合的额外算术限制，或构造真正严格低于其整除模数的非零整数。任意CRT坐标更短、无界增加插值degree、固定参考非零均不填这一项。
 
 ## 5. 原尖点与超奇异条件的联动

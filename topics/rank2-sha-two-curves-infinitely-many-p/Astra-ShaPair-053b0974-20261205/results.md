@@ -531,3 +531,7 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R180：同一 primitive form 的两原辅助 first-angle 星
 
 [完整证明](results/R180-the-two-original-auxiliary-angular-stars-of-one-primitive-form.md)。由真实 Amice measure、全 Weyl phase 与 degree12 的小 eigenline，得 R175 的固定 D 的全部 Q^j 零格为 d₀(ε3ε73ε137/barπ)^j。完整第二 Q-star first angle 严格读其原219的 J(P)，在 χ137(Q)χ73(Q)=1 的ray上与原219 Hamilton角仅差明确非零old系数，无须除 Euler factor。137由R168同时归同一G137。保全部 labels、旧对应与微分；待解仍两个指定 partial-divisor pairings 的供给。
+
+### R178 第二补篇：共同 primitive Euler 图与精确短 ordinary 修正
+
+[完整证明](results/R178-second-supplement-the-common-primitive-euler-map-and-its-short-ordinary-correction.md)。固定同一源的原 ordinary 指数恰是 m_p=m−α_p mS_p，无额外p或1/p；原k_r、k_pr给共同m及每个tail整像的全pivot，保mismatch的2而不反演。L≤CaX时所有研究p的变化只在r≤Ca的小列。共同 monic C(j) 在各p^a保真实SS高阶jet并在旧CM处恰1，degree O(aX)；T₃/valence/Schaeffer给同一divisor下整个joint图的Q满射。整右逆与高度不由这一步取得。

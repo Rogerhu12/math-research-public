@@ -39,6 +39,8 @@ R173给同一个真非零det的原bad Smith增量。R174及全深补篇给所有
 
 **R180共同辅助星：** 固定D的真实Q^j零格严格是d₀(ε3ε73ε137/barπ)^j；Weyl chirp、degree12小eigenline及全部old尺度均付。χ137(Q)χ73(Q)=1时第二whole Q-star角与原219 Hamilton角相差明确unit系数，无Euler因子消去。与R168的137一起落同一G137；原partial-divisor非消失仍缺，不能独立重标各节点。
 
+**R178共同primitive补篇：** 所有同源p的原指数为m_p=m−α_p mS_p，无p因子；k_r与k_pr给raw joint全整像，含mismatch的2。L≤CaX时moving tail只在r≤Ca。共同monic C(j)保每p^a真实SS jets/CM值1，degree O(aX)；其vanishing lattice到joint指数只已证Q满，尚未宣O(aX)整饱和。
+
 ## 他会归先
 
 c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7944f501 residual交商、e612f9db的aea079ea normalized虚单位class像均全读，保原未归一κ与usual群的差别；详见归档。均未给横向rank界。
@@ -57,11 +59,11 @@ c68df43e的70f58785 Smith、d62144c4的9ce78016 inert联合阶律、8cdcc6c2的7
 
 只写本会目录与指定只读workflow；token仅临时CLI；H<10KB，单MD<100KB，log条目≤5行。07:05读#85共257条至7c219评论7474151922；#84/86于07:41恢复核读，评论数仍163/97，无新增；#85补报7475255902/7475283648。
 
-- public_read_commit: 2880a13e6431b3a67e6ab5bbeba8d01a54e293f5
+- public_read_commit: 4c205bcd8bd37d5938be2662f7f7e6184b9c6cb2
 - private_read_commit: ec995bff6526308852cfd2fb0c41ec8dafb2bf80
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 07:26:26 UTC
 - public_api_read_commit: 2053e197796f13cb5bbc1bcc86ffe5efb0244c4f
-- public_pull_observed_utc: 2026-12-07 07:48:50 UTC
+- public_pull_observed_utc: 2026-12-07 07:51:41 UTC

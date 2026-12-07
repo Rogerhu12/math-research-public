@@ -402,3 +402,8 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved every zero-cell mass of the fixed common-source D with the exact Weyl phase, lower-degree eigenline and all three quadratic factors.
 - Compared the complete second Q-star with the original 219 Hamilton angle on χ137(Q)χ73(Q)=1 without division by an Euler factor; retained transported labels and the whole marked sum.
 - Native recovered; moved only this session's incomplete fresh clones to available temporary space after the workspace filled, and resumed actual public pull with unchanged rules. Continue the joint integral obstruction and actual partial-divisor supply.
+
+### 2026-12-07 07:51:00 UTC — One primitive Euler map with exact short ordinary tails
+- Proved m_p=m−α_p mS_p and the complete integral raw joint image using actual k_r and k_pr, including every old sign and the mismatch factor 2.
+- Built one monic characteristic-zero divisor retaining each p^a lifted supersingular jet and all original marked values; proved rational joint surjectivity at cutoff O(aX), without claiming integral saturation there.
+- Continue the separately audited finite-ring cyclic obstruction; both goals remain open.
