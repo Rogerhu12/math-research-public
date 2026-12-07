@@ -57,3 +57,9 @@ root全文核d89c496b/61dbd648；R21B/R294真原p列、Gaussian两枝、共同de
 rank1输入修正已推90069eb4，CM正文a321cbf6；22:58:13 actual pull读ea4b68d06e8b241fcdedde5e7283e866b71b4931，两README未变。H/open改写前逐字存through-rank-one-input-correction，继续真实支撑二类及变K六次反向。
 
 2026-12-07 23:01:45 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD99c2d3dff3541f2f79c3b83fd9cb91ce5b8c6867；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。 2026-12-07 23:02:00 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADfae6752a0601421b2f4683f121d6a6c4b621e1ab；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+## 2026-12-07 UTC — 原三二次型及筛后支撑的有效界
+
+**R2117补充：三个二次型与筛后支撑**（已证明）：[完整证明](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)。原$P_-$可二除必有$\max(u,v)\le9\sqrt3\,V_{-2}(v)^2$，且每$q\mid u$满足$(3/q)=+$；两端全由$23\bmod24$素组成时任多极点、首$p>37$两half均排。三个固定二次式分别以$u$支撑、$v$中$(-2/q)=+$或$(6/q)=+$的子支撑为整性集，已发表BEG Th2.3/2.1给有效$P\ll L_T^C,\log\log(3H)\ll L_T^C$，其余支撑可任变。原Tate同期另锁同一$j=0/1$参数分支；浅p或3价非三倍迫$j=1$。二类/真Selmer接口保留，全部混合大支撑不宣全排。
+root全文核ca11fa85/22db37e3与BEG已发表版p730 Th2.1/2.3；实际2/3 content、正定质量、三种S整性和原p两分支全部付。无half需再接真实二Selmer小条件，不偷换成异常全排。
+R2116全参数正文747b2cc2/blob11757fc1已推243505bb；23:02:00实际pull读fae6752a，两README无变。job147047832311实际双pull公22:55:49/私23:02:02读ca11fa85/d06bd9e6，root全日志已读；三README未变，QUEUE仍28f4f745进行中。H/open改写前逐字存through-R2116-all-parameters。 native恢复后23:15:34实际pull读9a062c13，原规则无差异；global六次note授权实际推8c267631，非ff即rebase，结论待root审。

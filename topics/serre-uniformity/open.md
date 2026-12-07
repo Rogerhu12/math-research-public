@@ -4,11 +4,11 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
-改写前全文见[最新开放档](open-archive-2026-12-07-through-rank-one-input-correction.md)及其旧档链；所有未付量词保留。
+改写前全文见[最新开放档](open-archive-2026-12-07-through-R2116-all-parameters.md)及其旧档链；所有未付量词保留。
 
 ## 当前必须保留的输入
 
-[R2117个别半点与真实二类](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)已付主导素幂门、普通/标记二类、真实匹配靶的双Selmer类，以及端点一时任支撑完美幂半点的绝对有效有限性。仍须处理半点不被排除、二进深度未满足、实际类群/Selmer足够大及非匹配任大R；未枚举的有效阈值不等于首p已排。
+[R2117半点](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)及[三二次型补充](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)已给主导素幂/正定质量、三种筛后支撑有效界、普通/marked二类及真Selmer接口；两端全23mod24的任多pole已无half。仍留三种支撑都无界、原p处$j=1$简单分支、二进条件不满足、实际类群/Selmer足够大及非匹配大R。端点一有效阈值未枚举，不等于全部首p原点已排。
 
 [R2116全参数补充](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)已把明确范数族扩至任意分母、整J及无界二号域D；两标各为pole/1728均由同一四次角色排除全部r>37。一般J仍可能不满足该范数条件、有限局部条件或双标；列满秩只阻止单消去字符，真实二元/辛型约束仍在。
 
@@ -24,7 +24,7 @@ R2095模四补充已付全正平方c₄的P_all²≲ε(R₊W₄)^(1+ε)；共M�
 
 R2109§10的真定向Tate单位与有限CM射线相容构造已付。任意原uv并不一定含该范数多项式支撑，432在全部真裂极点已为p次剩余的输入仍留。圆分必要式h<d_p只涉及实际表示深度，不能以分母的人为幂深度代入。
 
-R2114两个线性因子补充已根核：u±v各有互异三活动q，任一6外立方/总活动素≤1的全原支已排；匹配两方向必须非空。p5/11mod24的全w二处正向及全部局部单位同步已付。两个以上任大活动素、其余p剩余类的二位反向、真实相容匹配继续。
+R2114两线性因子及匹配两方向活动已付，≤1活动素的原支已排。仍留两个以上任大活动素、其余p剩余类的二处反向和真实相容匹配。
 
 R2114正辛号、reverse q必QR及等二域同步类均已付。匹配相容及非匹配任大R仍留，不能另择局部反向集合。
 

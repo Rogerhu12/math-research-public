@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2117补充：三个二次型与筛后支撑**（已证明）：[完整证明](results/R2117-three-quadratic-forms-and-filtered-support-bounds.md)。原$P_-$可二除必有$\max(u,v)\le9\sqrt3\,V_{-2}(v)^2$，且每$q\mid u$满足$(3/q)=+$；两端全由$23\bmod24$素组成时任多极点、首$p>37$两half均排。三个固定二次式分别以$u$支撑、$v$中$(-2/q)=+$或$(6/q)=+$的子支撑为整性集，已发表BEG Th2.3/2.1给有效$P\ll L_T^C,\log\log(3H)\ll L_T^C$，其余支撑可任变。原Tate同期另锁同一$j=0/1$参数分支；浅p或3价非三倍迫$j=1$。二类/真Selmer接口保留，全部混合大支撑不宣全排。
+
 - **R2116补充：整个范数族与无界二号域**（已证明）：[完整证明](results/R2116-all-parameters-of-a-norm-pencil-and-unbounded-two-division-fields.md)。两个固定标记素处任意$t$都给pole或1728接触，同一Gaussian/Eisenstein真实四次角色统一处理；第一标给固定有限候选$r$，第二标的双CM射线同时剔除额外候选，剩余有限指定集由同一全支撑三次范数矛盾排尽。$2$处同一下降作用控制全部奇素，$7$处真迹2排$K=\mathbf Q\sqrt{-3D}$，故$D$沿素数进程无界仍只剩M再被排。允许任意额外分母、整J及任多估值一接触；每个允许的非CM原点全部$r>37$满射。一般J不满足这些范数/局部条件时仍留。
 
 **秩一大小输入修正**：[准确未付命题](notes/2026-12-08-the-unpaid-rank-one-BSD-size-input.md)。WXX2611.29641v1全BSD没有库内完整证明，撤去其rank1实数大小排除的已证登记；rank0全BSD/大小、实际二三下降、解析rank1及Reg/Sha下界保留。须付真rank1上界及分母，单$p$部分整除不能自动变为实数大小。
