@@ -6,7 +6,7 @@
 
 ## 同步与完整历史
 
-两仓库已实际blob:none部分克隆；私库QUEUE普通CLI推4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。三README已全读，blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次实际pull后立即读三规差异，至少每小时；非快进立即pull --rebase再推循环，不强推。14:24恢复后实际pull48543ac9bb6c158f83c57cd318d532c8d0aec2d5，14:29再读0a15dedccb64e2251e3f653d28538525c608ab6d，三规均空；J17完整结果普通CLI推7912b512成功。14:38宿主离线后小UTF8 API保存；14:54恢复实际CLI pull59aceacfa718a709b32fe270c4f4d181432f4517，三规空，未冒API为pull。
+两仓库已实际blob:none部分克隆；私库QUEUE普通CLI推4b44e0c870ee12afb3033e6bdf1956871055b5c0登记本会话。三README已全读，blob为b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。每次实际pull后立即读三规差异，至少每小时；非快进立即pull --rebase再推循环，不强推。14:24恢复后实际pull48543ac9bb6c158f83c57cd318d532c8d0aec2d5，14:29再读0a15dedccb64e2251e3f653d28538525c608ab6d，三规均空；J17完整结果普通CLI推7912b512成功。14:38宿主离线后小UTF8 API保存；14:54恢复实pull59aceacfa718a709b32fe270c4f4d181432f4517，14:58实read e2b10c37、普通推c16cd9dc成功；15:06再离线，按根8/17小UTF8 API，根/题README blob未变。
 
 [本次压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/59aceacfa718a709b32fe270c4f4d181432f4517/topics/visible-flex-larger-amplitude/HANDOFF.md)及其固定历史链接保留全部此前结果与导航。完整数学证明/原输入/源/回执仍在各note/results，没有用H替代。根15只退已完成的派生JSON，全部独立输入及逐字恢复/重算留[retirement记录](notes/2026-12-07-generated-actions-retirement.md)；Run54科学exit0/外job取消区别保留，Run39为39b真实输入仍留。Run156自然RC0全12阶段/256步的69185B派生观察已按根15退，十项原源/参数及完整request/delivery/失败报告全留，固定恢复2f9e831f。Run134 normal-reserve的99784B派生回执已退5aafe31b；完整14原源/参数与重算/恢复c925530e留manifest c758a4c2。科学6+3+3+69+7及family-return全出，外job取消/childRC未知不冒自然0；其余两未完family仍留。Run73等未知尾段、p12缺源、R1353空号/R1362预留等责任沿GAPS/open与旧H保留。
 
@@ -27,7 +27,7 @@
 
 [R1390](results/R1390-a-twofold-near-umbilic-polar-disk-with-a-genuine-flat-grip.md)已推47ef32c9/index0829f0d9：充分近脐D2极盘的真实平握，保留物理m2，用弃去侧源/标距替代在u=0消失的metric列；Hu真图逆、全部even源、外Cauchy C¹响应与C¹+严格曲率界的reach传递已付。实测各向异性.1034尚无定量半径覆盖，仍需真闭return及同体宏厚余量。[GAPS](GAPS-Astra-larger-6b811939-20261207.md)已更新同一固定g的C²,β紧性或全高块/Schur/非线性球两种可付命题。root补真K=0到镜腰的两特征脚诊断，不把旋数当有界逆。
 
-[固定整g反演](notes/2026-12-07-entire-fixed-metric-reverse-return.md)两源/解析切线已付，WORD SHA9846be1e、W永不重解。公共47844979943 J17/21/25均全成功：细网整腰m .000632→.00012579→.00002538，真实肩G7.75e−7→1.31e−7→2.65e−8，末CD8.71672/材料.127135D；仍无宏幅、全级尾或像变。[真实脚图](notes/2026-12-07-true-characteristic-feet.md)公共47847119639两格全返：s*=.44676034848，P位移.6962–1.3444、导数.4793–2.0866，有限轨道约.16309不是Diophantine证明。R1391全角尾+每固定模积分Codazzi误差给跨K零点全II强C0/真C²展开。root基于近闭输入设计真正新g增宏幅后再冻结；spatial转R373正根实际位置/单点conormal，新末ΔK>0；oscillator接R1368另一个真过腹强帽并耦合整身CD，不把开肩宏标冒闭合。
+[固定整g反演](notes/2026-12-07-entire-fixed-metric-reverse-return.md)两源/解析切线已付，WORD SHA9846be1e、W永不重解。公共47844979943 J17/21/25均全成功：细网整腰m .000632→.00012579→.00002538，真实肩G7.75e−7→1.31e−7→2.65e−8，末CD8.71672/材料.127135D；仍无宏幅、全级尾或像变。[真实脚图](notes/2026-12-07-true-characteristic-feet.md)公共47847119639两格全返：s*=.44676034848，P位移.6962–1.3444、导数.4793–2.0866，有限轨道约.16309不是Diophantine证明。R1391全角尾+每固定模积分Codazzi误差给跨K零点全II强C0/真C²展开。root已公开[整g宏幅联合设计](notes/2026-12-07-coupled-macro-metric-design.md)，公共47850226418 J9/13四目标各18步运行；先实际XYZ付目标，再冻结新g。spatial转R373正根实际位置/单点conormal，新末ΔK>0；oscillator的真强北片四标>.74235，镜口被真实高度预算排，转非镜另一正帽，全部相序/闭口仍欠。
 
 ## 已付输入与已登记结论，直接复用
 
@@ -42,7 +42,7 @@ R1365真闭球ppm足厚但材料.132099–.155239D且同像；R1366/68/72带边�
 
 ## 小闭环面：整个同g精化，仍无宏幅
 
-R1373/74/76同ce3/e75严格全时G<7.56243e−7、D<2.749994/reach≥.275/δE>0，材料全相<.01015D。整个1925签名频率/复系数g3980db34/canonical9ece固定。公共47755190516、47780439532和8物理方向47815944627均已实际全返；后者三pass最后不接受，完整16384盒仍G<2.75e−10，约1e−11容差未达。别重复同8方向或把舍入差冒收敛。全部独立输入/完整返回与连续核见[whole-frozen记录](notes/2026-12-07-whole-frozen-clock-preconditioner.md)，新world不能继承旧ce3几何。
+R1373/74/76同ce3/e75全时G<7.56243e−7/reach≥.275/像差>0，却材料<.01015D。冻结1925签名频率的公共47815944627三pass完整返、最后不接受，G<2.75e−10仍未到原容差；不重复8方向。全部原字/全文/旧职责见[whole-frozen记录](notes/2026-12-07-whole-frozen-clock-preconditioner.md)及上方固定历史。
 
 ## 后续每次实际 pull 的规则读取
 
