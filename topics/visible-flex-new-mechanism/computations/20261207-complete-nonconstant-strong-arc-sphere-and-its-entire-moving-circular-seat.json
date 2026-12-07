@@ -1,0 +1,23 @@
+{
+  "scope": "New static material circle with genuine nonconstant curvature on the whole former radius-one arc, 6.20 radius-300 seat, and an entire closed nonconvex cap",
+  "tangent_angle_amplitude": -0.08,
+  "seat_source": "topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py",
+  "parallel_source": "topics/visible-flex-new-mechanism/scripts/r940_construct_the_complete_nonconvex_static_racetrack_roof_from_two_equal_length_returning_meridians_and_a_horizontal_parallel_core.py",
+  "certificate_source": "topics/visible-flex-new-mechanism/scripts/r940_certify_the_continuous_focal_margin_of_the_full_nonconvex_parallel_racetrack_cap_with_every_intermediate_support_direction.py",
+  "turn_radius": 0.955,
+  "parallel_radius": 0.947,
+  "weak_straight": 0.48,
+  "axial_smoothing": 0.000002,
+  "independent_angles": [
+    1024,
+    3072,
+    6144
+  ],
+  "export_levels": 640,
+  "export_angles": 256,
+  "material_shift": 4,
+  "hard_half_height": 1.08,
+  "physical_flat_height_before_turn": 1.526,
+  "normal_radius": 0.944,
+  "decorated_radius": 0.943
+}
