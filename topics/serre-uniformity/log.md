@@ -484,3 +484,19 @@ R2106已成功2a10e58c911f1b55c9aac35abc28df2f25a7b9e7/blob8ce7116eee4d64b9e8536
 冻结源2bef7ba4a36c208866a6c32b9d442fb23a610957/blob0fefef5da0d4b6f775977c13c7d39787494f28cf全文root核，global/kummer独核形式群双向构造。root重新全文读R294/blob7c61522e67d84568afe1be9cce0581397af99a49，核(294.8)非约化Hasse保证s≥2h；近模型u=2s/3、u−h无挠球中的唯一log修正给群同态/逆/等变。残比和高层比的精确对齐、不同K_p同为未歧二扩的换轴、处处未歧主单位消去均已付。root BigInt实际枚举62整数，和BBM原十三CM表交空；Elkies原p131 TheoremB与BBM p2原页均亲读。709只固定Tate唯一59与2√709+1的理论核验，无原p扩扫。P⁴可同号是固定K的各pole χK(q)，未误把可变ν变成同一全P CM扭。
 
 R2107已成功206dace0cdce9683240a7233059eb1482b736a66/blob64026ecb706ebd29dd1eb5faa95fb8c5a3fb9e70并逐字回读。最新双实pull仍11:49:21/11:49:28，三规则blob未变，下一≤12:49 UTC。height继续原两stacky支的BS(p,p,2)输入，generalK与单极点/双极点继续，不因此计数结论结束。
+
+### 2026-12-07 — R2099补齐全部原有理点的有效高度
+
+- **R2099应用补充：全部原有理点的有效有限性**：[同一R2099附录](results/R2099-two-effective-support-bounds-with-no-denominator-primes.md)。D=min{rad(6m)R₂(T),R₃(m)rad(6T)}固定时，全部可能异常的有理J可有效有限枚举，分母任意；实际p给h(J)≤3(18s)^(378p³s)D^(459p²)1728^(18p²)+log(3456D²)。只固定任一整c₄或c₆的素支撑即可，primitive短式亦只有有效有限对(A,B)。无Galois前提时n任e≥3次幂有h(J)≪D^(Ce³)；n平方只能用V=R₃(m)rad(6T)，Pell例禁止擅换min。两支撑同时变大仍未给绝对p界。
+
+源fe2dd75c639b97190fe9eb5c13ee985233bc0590/blob2c1b7a8040d07fb8b031e81a1790b6c473ca2f10已全文root读，global独核；原R2099页blob5dd2704ed8250e144bd8729ee4ac06df0b6f42ab阅读全文、原段原样保留后附录。root直接读2310.09704 Prop4.3 p19、Th2.1(i) p4和Th2.2 pp5–6，核r=2/3、Hf≤D²、S-norm≤1728、非S-unit B、hJ的原有理恢复和所有378/459/18指数。e2仅三次chart；Pell原序列为无Galois的边界例。固定任一系数支撑给有效有限j和primitive(A,B)，未把无穷非primitive二扭模型也称有限。
+
+R2108已成功9bdc3085ab5d9572bb233db9650c7024ea14c016/blobbed8f577d12ac7ba3dc0b58a6df78d586f0de56b逐字回读。终端12:02仍502，继续可用接口和推导；最新实pull11:49双库，下一≤12:49。Hexagon2612.00570主页面再核仍只41/43输入，非arXiv同号，不作全题解决依据；一般Kummer旧R1062/69/70不重做。首次五元准备H10023B被写前尺寸门拦下；H原文逐字归档至R2108后压缩旧索引，未丢旧量词。
+
+R2099高度首次CAS于12:06:29返回UNKNOWN，失败commit47a2944e8f0cb9ef5da82ad7e880cd82cb2a4c0b；立即rerun实pull，不盲推。2026-12-07 12:06:46 UTC公库实际git pull --rebase成功HEADc61284bb067358f6f6102928c14e9050a2591a96；12:06:53私库成功HEAD03ec6553dee7af11742900fe76a6b441c03f6b57。run47758374113/job146620511418完整setup至cleaning日志root亲读。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤13:06 UTC。
+
+R2099高度初次CAS12:06:29 UNKNOWN，立即触发上述双实pull；fresh H仍逐字为R2108旧版，失败对象47a2944e8f0cb9ef5da82ad7e880cd82cb2a4c0b未落地，随后fresh main重新造树提交，不重放。此前11:44和11:49双pull均根读全日志/三规则不变；11:05/11:10及更早403、502、CLI timeout记录见log和逐字档。
+
+新的高度附录与五元从恢复后的main整树重建，原失败树不复用。
+
+第二次R2099高度CAS12:09:43 UNKNOWN，commit70363349f983d9f8ecdc64c43bc6772c6ffeff4d未确认即刻触发实际双pull。2026-12-07 12:10:01 UTC公库实际git pull --rebase成功HEAD6a4fe413f2ca18c9ff7f196227207890c9812a56；12:10:08私库成功HEAD0f29c39b82177cb891a8c6909a3fe9f643b71630。run47758374113/job146622375550完整setup至cleaning日志root亲读。三README blobs均b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810/f91824ac60d4bc6180e9920d249caacfde83f714未变。完整日志root已读，以下仍先fresh核是否落地，再重建，下一实pull≤13:10 UTC。
