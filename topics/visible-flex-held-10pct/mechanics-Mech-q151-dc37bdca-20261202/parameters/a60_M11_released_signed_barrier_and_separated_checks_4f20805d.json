@@ -1,0 +1,39 @@
+{
+  "stem": "a60_M11_released_signed_barrier_and_separated_checks_4f20805d",
+  "source_inputs": {
+    "minimum": {
+      "path": "results/runs/47717105722/extension-1-a60-M11-actual-finite-free-chord-minimum-from-its-measured-eight-row-field/output/finite_M11_free_chord_local_branch.json",
+      "ref": "1ba36326e9516820451da482cfacddd5138c6a28",
+      "bytes": 41074,
+      "sha256": "d6367dc0e20a001d49d7d5b006fbc90a91373129b63183b3e5c3b16808410ace"
+    },
+    "saddle": {
+      "path": "results/runs/47732832309/extension-1-read-a60-M11-finite-free-chord-saddle-and-compare-its-measured-well/output/finite_M11_free_chord_local_branch.json",
+      "ref": "379e51fcd93c2ba24b30b9659d77ad97bd8dc6d5",
+      "bytes": 41128,
+      "sha256": "c0981e692604d2620dae7fc2d215633c897fdec02247332629090595396a99fa"
+    },
+    "fixed_pair": {
+      "path": "results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json",
+      "ref": "1a687f576b2cd92b7d747ed0930294979ddc75f4",
+      "bytes": 26789,
+      "sha256": "304987b1579e23a9c40461d2c09d70573c6cb151390c7fec3cb441e5cf6f32c5"
+    },
+    "archive_pair": {
+      "path": "results/runs/47732832309/extension-1-read-a60-M11-finite-free-chord-saddle-and-compare-its-measured-well/output/measured_a60_M11_released_pair_and_fixed_chord_comparison.json",
+      "ref": "379e51fcd93c2ba24b30b9659d77ad97bd8dc6d5",
+      "bytes": 5420,
+      "sha256": "4195752704acb7ec03c8dca6dc4d922e234f380101f9285548c3576e02e4eeb4"
+    },
+    "archive_sources": {
+      "path": "results/runs/47732832309/extension-1-read-a60-M11-finite-free-chord-saddle-and-compare-its-measured-well/output/original_finite_saddle_document_sources.json",
+      "ref": "379e51fcd93c2ba24b30b9659d77ad97bd8dc6d5",
+      "bytes": 1679,
+      "sha256": "63550082c28b9d6cf71466cc0c3a7033b4a73c56426cbddf0c9ccddc66e30845"
+    }
+  },
+  "stationarity": "Each endpoint keeps the original finite-release fixed-section, chord-force, radial-force and tangent gates.",
+  "relative_gate": 0.02,
+  "source_comparison": "G3 versus G5, same h and matching endpoint role",
+  "space_scope": "Fixed M9 to fixed M11 is retained separately from the same-M11 finite release."
+}

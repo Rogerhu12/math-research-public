@@ -400,3 +400,7 @@ H8软同步90°的`contact_H080_soft_sync90_correct_two_springs_from_complete_po
 ### 第315批原件回读
 
 按[315来源](results/source_receipts/public_batch_315_launch_sources_4f20805d.json)的两个作业调用脚本；30°读者验证原档及各截面/积分块，只输出实际井端或原停止游标，同厚井鞍净垒保持空值。R94读者原样保存rules.json，再隔离执行已完成普通票的全文引用审计；任何未核路径均阻止认定可删。两作业不新增物理计算。
+
+### 60°放弦净垒重放
+
+在本目录执行`node scripts/receive_a60_M11_released_signed_barrier_and_separated_checks_4f20805d.mjs .`，脚本读取[注册参数](parameters/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json)，并逐SHA核验本地井、鞍和旧固定弦原件；各输入的固定提交记录在参数内。输出[8702字节结果](results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json)，SHA256 `45495147b6435571fd7862f3459a7ed0123ade64c53f766f9e2888f0a364eba7`。各积分源先独立相减，再比较空间、释放和积分源，不重算任何物理场。

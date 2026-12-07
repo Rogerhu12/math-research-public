@@ -600,20 +600,20 @@ H150／.6 mm、90°定幅松弛的满幅端，总能.1568164103 J，膜／弯分
 
 [图中数值和原件哈希](results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/output/local_fold_thickness_figure_sources.json)。0°自然A持续为零能极小；图中60°为固定弦旧值，实际放弦后为.00256258684232 mm，变化.01204%。
 
-M9四个非零角均已实测折点两侧，60°当时固定原弦。45°、90°的M11减薄1%时有负反力谷与两侧正翼，增厚1%时反力谷为正。30°M11→M13的厚度、幅值、三能三面共八量在G3、G5均过2%，最大空间差1.76085%，同(h,C)六主量最大源差.0346713%，局部厚度区间.004233643–.004235026 mm。45°的其余响应仍逐项列示。60°原弦在六刚体行与C/S外多限制一维；实际有限释放已重新校正八物理行并得到上述折点，同厚放弦井已受理，G5的C=8.49020158 mm、径向刚度+7.38419×10⁻⁷ N/mm、总能4.18654118×10⁻⁹ J；放弦净垒待同厚鞍原件。[双源井端](results/source_receipts/a60_M11_actual_finite_release_minimum_and_source_comparisons_4f20805d.json)。[30°中心及两源](results/runs/47698475120/extension-1-read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source/output/actual_K81_M13_fold_after_G5_continuation.json) · [60°实放弦与原场身份](results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json) · [全部反力、曲率与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+M9四个非零角均已实测折点两侧，60°当时固定原弦。45°、90°的M11减薄1%时有负反力谷与两侧正翼，增厚1%时反力谷为正。30°M11→M13的厚度、幅值、三能三面共八量在G3、G5均过2%，最大空间差1.76085%，同(h,C)六主量最大源差.0346713%，局部厚度区间.004233643–.004235026 mm。45°的其余响应仍逐项列示。60°原弦在六刚体行与C/S外多限制一维；实际有限释放已重新校正八物理行并得到上述折点，同厚放弦井鞍均已由G3/G5受理，井的G5幅8.49020158 mm、刚度+7.38419×10⁻⁷ N/mm、总能4.18654118×10⁻⁹ J；净垒见下表。[双源井端](results/source_receipts/a60_M11_actual_finite_release_minimum_and_source_comparisons_4f20805d.json)。[30°中心及两源](results/runs/47698475120/extension-1-read-a30-K81-M13-actual-fold-after-continuing-its-G5-material-source/output/actual_K81_M13_fold_after_G5_continuation.json) · [60°实放弦与原场身份](results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json) · [全部反力、曲率与空间比较](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
-90°、.00218 mm的净垒在M9→M11、M11→M13相差18.05%、7.603%。后一级井／鞍的中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。幅值、三能和内外峰已过。30°、.00365 mm的M11净垒双源差.0000223%，位移空间差30.4091%。M13实际已有共同负反力中场和首个井侧截面，下一截面G3完成224/328块；两根与净垒仍空，继续原两分支。[90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
+90°、.00218 mm的净垒在M9→M11、M11→M13相差18.05%、7.603%。后一级井／鞍的中面峰仍差5.133%／2.723%，径向刚度差4.376%／4.012%。幅值、三能和内外峰已过。30°、.00365 mm的M11净垒双源差.0000223%，位移空间差30.4091%。M13井端从第二截面224/328块续算的原档已完成，第315批按实际状态回读；同厚鞍端仍在计算，M13净垒暂空。[90°两源井鞍与空间比较](results/source_receipts/a90_M13_connected_well_saddle_barrier_and_adjacent_M11_response_4f20805d.json)
 
 每对井鞍均从同一中间场连续追得。幅值和刚度按鞍／井排列，归一栏分别给出垒比 $R$ 和 $\mathrm dR/\mathrm d\ln h$。[规定族各角弯能](results/runs/46709564962/phase-fine/direct_q151_n512_g4.json) · [各级井鞍原件](notes/global_4f20805d/GAPS.md#4-高幅逃逸垒)
 
 | 方位、壁厚/mm | 幅值/mm | 径向刚度/µN·mm⁻¹ | 鞍减井/J | 全族峰值归一 | 本角弯能归一 |
 |---|---:|---:|---:|---:|---:|
 | 30° M11，.00365 | 5.64312／7.71563 | −.31638／+.55190 | 3.07781×10⁻¹⁰ | .81019%，−.09168 | 2.65992%，−.30098 |
-| 45°，.00285 | 6.60627／8.07642 | −.31214／+.49876 | 1.35542×10⁻¹⁰ | .74948%，−.17149 | 1.33434%，−.30531 |
+| 45° M9，.00285 | 6.60627／8.07642 | −.31214／+.49876 | 1.35542×10⁻¹⁰ | .74948%，−.17149 | 1.33434%，−.30531 |
 | 90° M15，.00218 | 6.78962／7.89642 | −.25245／+.33352 | 6.00519×10⁻¹¹ | .74196%，−.23260 | .74196%，−.23260 |
-| 60°固定弦M11，.00190899 | 5.96273／8.49188 | −.37569／+.74033 | 5.62690×10⁻¹⁰ | 10.3533%，−.59440 | 13.0934%，−.75171 |
+| 60°放弦M11，.00190899 | 5.96353／8.49020 | −.37551／+.73842 | 5.62416×10⁻¹⁰ | 10.3483%，−.59389 | 13.0870%，−.75107 |
 
-60°原弦系数.1682177821。M9→M11鞍减井的膜／弯／净能差为1.32883%／2.18405%／.270905%，弯能分项未过2%；井、鞍幅值均过。井自身膜能、刚度、外面峰仍差18.76%、19.54%、2.499%，鞍刚度差6.780%；折点膜能、中外面峰仍超差。固定弦空间差、同M11放弦效应分列。[分能原数](results/source_receipts/positive_material_stationarity_and_signed_a60_component_comparisons_4f20805d.json) · [逐项误差](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
+60°原弦系数.1682177821。M9→M11鞍减井的膜／弯／净能差为1.32883%／2.18405%／.270905%，弯能分项未过2%；井、鞍幅值均过。井自身膜能、刚度、外面峰仍差18.76%、19.54%、2.499%，鞍刚度差6.780%；折点膜能、中外面峰仍超差。同M11放弦的膜／弯／净垒改变.08469%／.10388%／.04882%；放弦净垒双源差.00104046%。固定M9至放弦M11的弯分项合成差2.29020%，不等同独立两级放弦空间差。[放弦原数](results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json) · [分能原数](results/source_receipts/positive_material_stationarity_and_signed_a60_component_comparisons_4f20805d.json) · [逐项误差](notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦)
 
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
@@ -657,7 +657,7 @@ M9四个非零角均已实测折点两侧，60°当时固定原弦。45°、90°
 
 H150五种厚度的规定族弯垒从薄到厚依次为.0007812274132、.006249819305、.04999855444、.1687451212、.3999884355 J。固定形状的膜、弯能分别与h、h³成正比；松弛井和鞍的形状随厚度改变。
 
-60°、.001908991 mm固定原弦的M11鞍减井分能为膜+1.615236×10⁻⁹ J、弯−1.052546×10⁻⁹ J。净垒为同厚规定族弯垒的10.3533%，M9→M11差.270905%。局部导数−.594397表明减薄会提高这一邻域的垒比。[原同支分能与两级对照](results/source_receipts/a60_M11_connected_affine_well_saddle_and_measured_barrier_4f20805d.json)
+60°、.001908991 mm的M11放弦鞍减井：膜+1.61386932×10⁻⁹ J、弯−1.05145378×10⁻⁹ J，净+5.62415544×10⁻¹⁰ J。全族／本角弯垒归一为10.3483%／13.0870%，局部dR/dln h分别−.593894／−.751072，减薄会提高这一邻域的垒比。空间和释放误差按11.3分列。[实际放弦分能与对照](results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json)
 
 同一方位下若等距候选 $F_\alpha$ 满足约束，则 $M(F_\alpha)=0$。对全局极小者，以及实测满足 $E_h(y_h)\le E_h(F_\alpha)$ 的支路，非负弯能给出 $M(y_h)\le h^2 B(F_\alpha)$。按参考面积归一化后，正定膜能控制应变的加权平方均值。该均值的上界为 $O(h^2)$，均方根的上界为 $O(h)$。把这项度量控制落实到具体壳，还需分别测量最大面应变、离规定或最佳拟合等距面的距离，以及追踪中亚稳支的实际能量。
 
