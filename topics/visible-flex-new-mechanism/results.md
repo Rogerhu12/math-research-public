@@ -248,3 +248,5 @@
 - [滚动环面三个空间布局的双周期物理配平与剩余密度](./results/R940-three-period-layouts-measure-a-small-physical-modulus-correction-and-a-large-remaining-density-difference-on-the-rolling-torus.md)。末芯径移趋于 .00139029，面积尺度趋于 1.00018776，最细布局的终态面积密度比仍为 .10715 至 9.96295。
 
 - [Two physical hemisphere energies and area moments characterize the whole registered circle action](results/R940-two-harmonic-disks-and-their-area-moments-characterize-a-whole-sphere-with-the-registered-circle-action.md)
+
+- [整滚动环面两反号真剪切的谐周期二次界](results/R940-the-two-opposite-physical-shears-of-the-rolling-torus-have-a-complete-quadratic-conductivity-and-period-bound.md)。322361个有向叶盒全过，能量上下因子为 $1+2.65\sin^2\beta$。同一输入的[整法向图实际拒步](notes/2026-12-07-normal-graph-control-on-the-complete-period-coordinates-of-the-rolling-torus.md)保留了全两jet、物质位移及两侧球。
