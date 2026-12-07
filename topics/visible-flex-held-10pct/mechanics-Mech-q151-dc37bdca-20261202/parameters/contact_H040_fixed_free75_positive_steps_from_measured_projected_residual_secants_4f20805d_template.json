@@ -1,0 +1,31 @@
+{
+  "case": "H040_free75",
+  "original_worker": [
+    "scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+    "aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b"
+  ],
+  "original_request": [
+    "parameters/contact_H040_fixed_free75_after_20_accepted_material_steps_and_813_uniform_tiles_4f20805d.json",
+    "231a6c869ddb007852ea794db39a874c87eada64f9a50c89ab5d746c7f12b479"
+  ],
+  "original_job": [
+    "parameters/contact_H040_fixed_free75_after_20_accepted_material_steps_and_813_uniform_tiles_4f20805d_job.json",
+    "d66bb3c4213a8f63aa5e2d9637f755e4e60c329c9e240718cd6d63947491d8cd"
+  ],
+  "expected_execution": [
+    47872223732,
+    146814598170,
+    "fc5b9b185a183d7d149b618a6ce1859316ca4aed"
+  ],
+  "earlier": [
+    "results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/current_H040_free75_material_state_and_search.json",
+    "b1aa066fbaa95a9d1e423db1d5affc247fb0e02b5ab8ef945314cd7878827b8c"
+  ],
+  "multiplier": [
+    "scripts/contact_H060_fixed_free80_paired_material_differences_after_three_measured_8192_trials_4f20805d.py",
+    "9012c6ed0871d467670c2100ae6b7cf89d668409588bd79196f0e4d63300f2b8"
+  ],
+  "archive": null,
+  "measured": null,
+  "continued_archive": null
+}
