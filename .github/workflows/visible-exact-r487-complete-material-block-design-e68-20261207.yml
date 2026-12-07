@@ -11,18 +11,12 @@ concurrency:
   group: visible-exact-r487-complete-material-block-design-e68-20261207
   cancel-in-progress: false
 jobs:
-  proof:
-    strategy:
-      fail-fast: false
-      matrix:
-        side: [0,1]
+  recover:
     runs-on: ubuntu-latest
-    timeout-minutes: 320
+    timeout-minutes: 12
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      CAP: ${{ matrix.side }}
     steps:
       - name: Partial clone and read the current rules
         shell: bash
@@ -42,45 +36,19 @@ jobs:
           git rev-parse HEAD
           node --version
           du -sb topics/visible-flex-exact-nearby
-      - name: Develop the fifteen new coupled material columns with the two existing verified traces
-        shell: bash
-        run: |
-          set -euo pipefail
-          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
-          data="$RUNNER_TEMP/positive"
-          out="$RUNNER_TEMP/price"
-          incident="$RUNNER_TEMP/incident"
-          mkdir -p "$data" "$out" "$incident"
-          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
-          gh run download 47757561565 --name "paired-wave-endpoints-$CAP" --repo "$GITHUB_REPOSITORY" --dir "$incident"
-          python -c 'import json,hashlib,struct,sys; b=json.load(open(sys.argv[1]))["times"]; ids={0,1,741,742,3687,3688,7230,7231}|{i+k for i in range(0,742,64) for k in (0,1)}|{i+k for i in range(3584,7232,64) for k in (0,1)}; print("CAP_TIME",hashlib.sha256(b"".join(struct.pack("<d",x) for x in b)).hexdigest(),json.dumps({i:b[i] for i in sorted(ids) if i<len(b)}))' "$data/meta.json"
-          node "$src/directional_clock.mjs" "$data/meta.json" "$data/metric6.json" 6
-          python -c 'import numpy, scipy' || python -m pip install numpy scipy
-          python "$src/complete_material_block_design.py" side "$data" "$incident" "$out/endpoint-$CAP.npz" --side "$CAP"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: complete-material-block-design-${{ matrix.side }}
-          path: ${{ runner.temp }}/price
-          retention-days: 1
-
-  combine:
-    needs: proof
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
-          persist-credentials: false
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: complete-material-block-design-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/endpoints
-      - name: Compare the two endpoint Wronskians and compute all finite singular values
+      - name: Decode stored endpoint values and compare both actual traces
         shell: bash
         run: |
           set -euo pipefail
           src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
           ep="$RUNNER_TEMP/endpoints"
-          python -c 'import numpy, scipy' || python -m pip install numpy scipy
-          python "$src/complete_material_block_design.py" combine "$ep/endpoint-0.npz" "$ep/endpoint-1.npz" "$ep/observations.json"
+          mkdir -p "$ep"
+          python -c 'import numpy,scipy' || python -m pip install numpy scipy
+          for side in 0 1; do
+            old="$RUNNER_TEMP/original-$side"
+            mkdir -p "$old"
+            gh run download 47773900969 --repo "$GITHUB_REPOSITORY" --name "complete-material-block-design-$side" --dir "$ep"
+            gh run download 47757561565 --repo "$GITHUB_REPOSITORY" --name "paired-wave-endpoints-$side" --dir "$old"
+            python "$src/complete_material_block_design.py" repair "$ep/endpoint-$side.npz" "$old" "$ep/checked-$side.npz"
+          done
+          python "$src/complete_material_block_design.py" combine "$ep/checked-0.npz" "$ep/checked-1.npz" "$ep/observations.json"
