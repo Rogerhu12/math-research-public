@@ -1,0 +1,66 @@
+name: Larger S4 macroscopic double spindle complete cold geometry
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-s4-spindle.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/spindle_s4_axes.py'
+      - 'topics/visible-flex-larger-amplitude/computations/spindle_s4_body.py'
+      - 'topics/visible-flex-larger-amplitude/computations/s4_spindle_clock.py'
+      - 'topics/visible-flex-larger-amplitude/computations/export_s4_surface.py'
+      - 'topics/visible-flex-larger-amplitude/computations/cert_s4_global.cpp'
+permissions:
+  contents: read
+jobs:
+  cold-and-directed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p topics/visible-flex-larger-amplitude/work
+          git fetch --filter=blob:none --depth=1 origin 2ae230383d91c1b9c94bd78b558eb2e955c26323
+          git pull --rebase origin main
+          git rev-parse HEAD | tee topics/visible-flex-larger-amplitude/work/read-commit.log
+          git diff 2ae230383d91c1b9c94bd78b558eb2e955c26323 HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee topics/visible-flex-larger-amplitude/work/rules.diff
+          test ! -s topics/visible-flex-larger-amplitude/work/rules.diff
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Complete cold axes, physical shoulder, movie and continuous proof
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          python computations/spindle_s4_axes.py --runs 4 --n 28 --m 3 --name work/axes | tee work/axes.log
+          python computations/spindle_s4_body.py work/axes.json --J 4 --M 6 --nt 25 --nq 48 --cw .09,.45,1.2 --steps 28 --name work/body1 | tee work/body1.log
+          python computations/spindle_s4_body.py work/axes.json --resume work/body1.json --J 5 --M 8 --nt 32 --nq 52 --cw 1.6,2.7 --budget 9.05 --steps 31 --name work/body2 | tee work/body2.log
+          python computations/s4_spindle_clock.py work/body2.json --out work/movie --q 128 --t 81 --phases 17 | tee work/movie.log
+          python computations/export_s4_surface.py work/body2.json work/body.fit
+          g++ -O3 -std=c++17 -fno-fast-math -ffp-contract=off computations/cert_s4_global.cpp -o /tmp/larger-s4-cert
+          /tmp/larger-s4-cert work/body.fit 10 64 1 5 | tee work/directed.log
+          sha256sum work/*.json work/*.fit work/*.log work/movie/* > work/hashes.sha256
+          python - <<'PY'
+          from pathlib import Path
+          for p in Path('work/movie').glob('*.obj'):
+              assert p.stat().st_size < 5000000, p
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-s4-complete-cold-geometry
+          path: topics/visible-flex-larger-amplitude/work/
+          retention-days: 30
+          if-no-files-found: error

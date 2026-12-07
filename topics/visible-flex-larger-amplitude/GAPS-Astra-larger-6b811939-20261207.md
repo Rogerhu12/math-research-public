@@ -62,4 +62,4 @@ Hu 的旋片在真实开平圆领上与平面标准参数化相合，领外存�
 
 [R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md) 与 [R1374](results/R1374-an-embedded-ppm-clock-with-positive-image-change.md) 对同一个ce3闭解析环面世界、同一个canonical e75度量付清全域Gram<7.56243e−7、g正定且Isom有限、全时间嵌入及严格正像差。其全时间材料上界却为.01015D，不能靠选相位达到20%；[R1376](results/R1376-a-certified-full-time-normal-tube-for-the-ppm-clock.md)进一步证明同体全时间reach≥.275>D0/10。一个真实保持整个e75不变的后继8ce4已有全域Gram<6.15537e−7；尚未完成到原容差的持续加密，且原ce3的几何证明不自动转给8ce4。
 
-另一S4完整双spindle比较族已有同体D<2.728951、reach≥.275、材料比>.227及体积变化的有向核和独立全局复核，完整冷源正登记；它对已选同g的实际Gram约.5147，不能和上述小环面的ppm相加。宏幅主线仍要实际改变完整世界场来解同g；小环面的固定g精化继续解决它自身的数值缺口。
+[R1375](results/R1375-a-thick-macroscopic-s4-double-spindle-comparison.md) 的S4完整双spindle比较族已有同体D<2.728951、reach≥.275、材料比>.227及体积变化的有向核，root与另分区全局独核均通过，完整冷源已公开；它对已选同g的实际Gram约.5147，不能和上述小环面的ppm相加。宏幅主线仍要实际改变完整世界场来解同g；小环面的固定g精化继续解决它自身的数值缺口。
