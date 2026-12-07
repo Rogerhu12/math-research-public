@@ -1,21 +1,28 @@
 {
   "session": "Astra-new-mechanism-4fe8b2c7-20261202",
-  "operation": "Finite native continuation of the current explicitly requested research session",
+  "operation": "Finite native continuation of the same ongoing user-authorized research session",
   "source_git_blobs": {
     "actual_dual_partial_clone_pull": "8ae463c06bf8fdf99efad161607c810b014f2255",
     "finite_keeper": "2470ecfeb89d2d37fe985e4e705282ea178fe999"
   },
   "period_minutes": 20,
   "maximum_duration_minutes": 320,
-  "superseded_own_run": 47834708849,
-  "superseded_own_head": "550658802e578f8931959c2e75d26f771fab0d92",
-  "previous_replacement_commits_without_registered_runs": [
-    "50a1014482eb437cea172ae20d100308e59da412",
-    "c6a6a8b6813a31dde5bd85996127601c04d6af2a"
-  ],
-  "scope": "This short dedicated workflow only performs the next actual dual partial pulls. The pinned bootstrap must publish its fresh actual README and private QUEUE checks before retiring run 47834708849. It shares the new 1810 concurrency group with the unregistered prior request so that overlapping submissions cannot run two active replacement pull loops. No mathematical computation is repeated.",
-  "prepared_UTC": "2026-12-07 18:09:40 UTC",
-  "registered_workflow_blob": "b5e5b19badd24f181143f098173aea13f7b02e47",
-  "previous_same_host_request_without_a_registered_run": "2daf1038af57213243c4b60b31474d0a012a477d",
-  "prior_request_time_correction": "The earlier request was actually committed at 18:04:37 UTC. Its prepared_UTC=18:09 field and host comment were intended continuation-window labels and were not an actual pull or actual timestamp. Only native receipts establish pull times."
+  "superseded_own_run": 47887360052,
+  "superseded_own_head": "9ebdccc06b5573aabc9aaaa7b0f79e5403eec24a",
+  "superseded_own_workflow": ".github/workflows/actual-dual-partial-pull-continuation.yml",
+  "registered_workflow_blob": "82b2e81283ad0a085f056087a426d58414c47565",
+  "prepared_UTC": "2026-12-07 22:38:21 UTC",
+  "scope": "Continue actual public and private partial clone/pull operations at twenty-minute intervals while this same session owns the active topic. After each pull, inspect the two actual README revisions, keep private QUEUE in progress for this session and update only the two actual sync fields in HANDOFF. The new native bootstrap must publish its real successful dual pull before the host retires ONLY the authenticated superseded own run 47887360052. Use the distinct 2238 concurrency group so the successful replacement can begin while the previous keeper remains available. No scientific solver or old mathematical experiment is repeated.",
+  "ongoing_original_scientific_run": 47930254220,
+  "last_actual_parent_run": 47914830454,
+  "prior_actual_dual_pull": {
+    "utc": "2026-12-07 22:30:54 UTC",
+    "public_commit": "568d15eef68076f29f4d5c717dc249307780fe8d",
+    "private_commit": "7f13f2a543c9137cdad39eb9600fc2163b9bda60"
+  },
+  "connector_pause45": {
+    "last_403_before_probe": "2026-12-07 22:11:28 UTC",
+    "still_limited_at": "2026-12-07 22:24:26 UTC",
+    "recovered_at": "2026-12-07 22:37:19 UTC"
+  }
 }
