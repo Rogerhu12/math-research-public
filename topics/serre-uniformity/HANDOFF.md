@@ -2,45 +2,35 @@
 
 ## 会话与完成标准
 
-Astra-serre-272e3495-20261206，既有2026-12-07登记。**未完成，持续全部原任务。** 只有全部非CM E/Q的绝对异常素界或完整无界反例族才完成。私QUEUE已是本会话进行中，最后核blob28f4f7454f964cbe717eb592ed14087d037cec21。根README18条及题README全文已读；root独写正式正文及五元，agents写notes。旧完整交接及所有已付/未付量词见[HANDOFF-archive-2026-12-07-through-R2112-fixed-gaussian.md](HANDOFF-archive-2026-12-07-through-R2112-fixed-gaussian.md)，内链全部旧档；归档不撤回任何结论。
+Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，持续全部原任务。** 仅全部非CM E/Q的绝对异常素界或完整无界异常反例族才完成。根README18条、题README及既有全文已读；root独写正式正文与五元，agents只写notes。完整前交接逐字存[HANDOFF-archive-2026-12-07-through-R1931-prime-reverse.md](HANDOFF-archive-2026-12-07-through-R1931-prime-reverse.md)，内链全部旧档，归档不撤任何结论。
 
-## 实际同步与执行规矩
+## 同步与执行
 
-run47758374113/job146904799403：19:02:57 UTC公库实际git pull --rebase成功HEAD4be3fa76e9718478a8d51cb8aafb41c206243ac5；19:03:04私库成功HEADebfdc6b845d0aff4393ddd10c33615aa8efb8cb3。root亲读setup至cleaning完整9149字符日志，私库真fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。
-随后19:08:46 UTC，root原生CLI用新partialclone再次实际pull公库main，HEAD23444f90d83f9472b19b863621e7f03ec4ca2c53，两公README blob不变。其后实际pull见末尾逐次记录。每pull比较README，有变只读diff立即执行；读过HEAD/三个blob均入记录。
+最近根实际公库pull --rebase：2026-12-07 19:23:44 UTC，HEADef63cbd6d5c71244d3a427aa909ea67589b13e28；最近私库实际pull19:22:05 UTC，HEADe23a751cebf3e6d19fabc8be44f6ed0c4b9e0196。root亲查实际目录/完整stdout，公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。私QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21仍为本会话进行中。下一双库实际pull≤20:17 UTC；任何mutation error/nonff/409/UNKNOWN立刻actualpull/rebase再新读守卫，不重放失败树、不force。
 
-CAS/nonff/409/UNKNOWN或任何mutation error立即actual pull --rebase，再读完整日志与规则，fresh guards/rebase后再推，不force，不重放失败树。token只CLI/env不入文件/提交；根LOG不动。单md<100KB、H<10KB、open尽量30KB。原p扫描DONE含983/run47187329247，只许固定证明证书。环境切换可同时清缓存和中断agents，需显式followup；不因失败收尾。
+每pull比较两README，变则只读diff立刻执行，读过HEAD/blob入记录。token只CLI/env不入文件提交；根LOG不动。单md<100KB、H<10KB、open尽量<30KB。原p扫描DONE含983/run47187329247，不重跑、不扩样；仅固定证明证书可。执行器及V8会分别重置，agents可被中断，检查后显式followup；不因离线停止研究。19:35–19:40CLI仍502；19:36 API配额恢复，已用API完成后述写入，不冒称git pull。
 
-19:06 API403协调退避，19:08原生部分克隆恢复/dev/shm/serre-root-1907；随后环境又重连，使用前检查实际存在。GP恢复/tmp/serre-gp-1907/usr/bin/gp；完整972两组根跑已过。大层整批OOM137不记通过，改每精确层单线程。新执行器若再次清空，这些审核证据和冻结源不重做旧结论。
+## 最新正式结论
 
-## 最新正式证明与边界
+**R2114应用补充：原每层两号的本原活动素与全部三进深度**：[同母附页](results/R2114-primitive-active-primes-at-every-attained-layer.md)。u=x^(p^h)、v=y^(p^h)且两根不同时±1(mod9)，每层t都有准确阶p^t、2p^t的两个原活动素，共2h互异，R≥∏(2p^t+1)²；另有共同2^k根时每层k+2种准确阶。7/13/37的实际剩余类可检测两根均三进立方的部分支。一般m=min(v₃(x²−1),v₃(y²−1))−1，每个本原层含3^(m+1)不整除原估值的素；m>0不据此计活动。证明用整Stickelberger元和同一半局部三进微分，不假设类数或GRH。
+完整源40cdbf5b/60342fae 7,049字符根已全文核；整Stickelberger原条款和全3进深度原论证均审。没有把m>0深度界换成活动数。新齐次Dupuy源尚未完整根审，其3类假设不能省。
 
-**R1931应用补充：真实三spin的素数层反向测试**：[同母附页](results/R1931-prime-level-reverse-test-for-the-original-spin.md)。任原非cube J、p>37、两parity及d>4，在实际spin的p处分歧也用真Kirillov单shell造测试。对每个原level p²的PS g，指定L(gδε^j,1)L(gTε^j,1)非零，当且仅当同一spin的权二Γ0(p)、neb α^(±2)形式在该g的真扭有非零分量。可选只依两spin、对所有单位Satake均真的共同tame张量；Sturm界⌊(p+1)/6⌋。局部存在不宣全球形式非零；任变tame复杂度与原反向非消失仍缺。
-源b9c52efb2a284ff9fdb5b0bc418e92cd8fb19db7/29d7e4a105463eff65a5da1d14a986710c21cd6a根完整审；所有p-shell、主系原标签、两parity和共Satake局部向量已付。Casselman/Prasad/HK原条款已核，仍无global形式非零结论。
+R1931素数层反向测试已成功19ee18a573c8ab37350cb2c8e013798e16f30554；新附页ee1c05a1e76267e6bd2058c8a419f3619f412b1a、母稿239e2b0780ee49adeffec8e5ccf90f2249a109b4两稿不可变全文与草稿完全相同。真p² PS、p分歧spin、两parity、所有Satake单位圆的共tame张量及Sturm⌊(p+1)/6⌋已付；global投影非零仍缺。Casselman/Prasad/HK已核。
 
+R2114自然根08b8048c/09c4893b：两根5∤d、6∤d各线活动，2^k根k+2奇素互素因子、所有平方端点两素支撑全排。根独算全部35轨四频/三频通过，原刊BVY3.3/3.4/4.3全核。R2112固定Gauss4be3fa76/3f748e79：D处同G及iG、p处独立槽、G本原和任有限CM阿贝尔层相容的完整P平移已付；必须检测素真除原D。
 
-**R2114应用补充：自然根各层的两个活动线性因子**：[同母附页](results/R2114-active-primes-at-the-natural-root-tower.md)。原u=a^d、v=c^d且a,c为p次幂，5∤d、6∤d时a±c各有6外三活动素，无二三估值或极点分裂条件。若u=A^(2^k)、v=B^(2^k)，原S的k+2个两两奇素互素因子各有活动，ω(R)≥k+2且R≥5∏(2^(j+1)+1)。全部平方端点的任意两素支撑全排；p根各层的两线活动不自动互异。
-完整源5105c3c1b2a7cadd1af1c0121194dc67013e9a36/blob1a7e3a47b738849583b5e75b7ce0ecaf0cbaf96d，5978字符根全文核。BVY原刊3.3/3.4/4.3直接核；完整35轨四频/三频范数每项独算，零CM沿用旧R2106；两根塔因子映回原S已核。
+Heegner cf1a2556/8f2d5d21、p类2a97da7、R1931全三余类3b18de8、R2109定向493a7ca、R2111饱和16f6755及更早全文均保留，精确边界见档链/GAPS。固定b=140/700/980/4900的条件性原支已全排；不把Selmer corank称真rank，不把有限Sha模div称全Sha有限。
 
-Gauss正式4be3fa76e9718478a8d51cb8aafb41c206243ac5：附页3f748e7918baaaf66616e8efa80fe937ec8a0b1f、R2112母稿345473d289c8db4fa9eba0ff9574dafdd47c406a。真实D的同G两原标、p处分裂两行及与任有限CM阿贝尔层相容的完整P平移均付；H≤8五横坐标根穷尽，仍须测试q真除原D。旧ε3机制不重计。
+## 已冻结待整合
 
-Heegner正式cf1a255697628954c770bec46ee90118abc2d0a2/8f2d5d215c5c2b49fb90a777f551ef61479e34a7：匹配逆类的基本点严格可除、b140/700/980/4900且u,v>1全nonsplit原极点全排、fullP局部正交和奇偶。两rank1固定H=Q√−59指数<10真证书；不用rank1BSD。r+t=3只给Selmer corank，不冒称rank。R2114两指定P类2a97da7、R1931全三余类3b18de8、R2109定向493a7ca、R2111饱和16f6755及更早完整正文均保留，准确边界见档案及GAPS。
+1. primitive PS c460bdd4/180e2a2a 20,318字符根早已全文审：整个primitive轨、无穷单点、k=0 Jacobi、一般阶条件与density-one p上PS allbut o(p²)。待独立正式附页；不扩到SC，不付全部孤立p。
+2. R35任端点源5105c3c1/35c1dad2，8,610字符根全文数学核；2700原向全部N≤1350根实跑通过，N2700在mfisCM OOM−9，未记全过。分范数和具体j0曲线Sturm：2700 c25/625/2500；general2700共9条 c=1,4,16,100,400,10000,25,625,2500。5292九零源有完整c表，200轨仍待根执行。不要重跑已过35轨或原p扫描。
+3. 双弦完整源2a22169b4f4673c2578fef28807472ad579ade06/blob9bee498838179ddb9e927a26ce39ab48fc6863ea。前50a40的23,854字符根已全文数学审：同一CM靶两满P、真极点及p测试、generic rank0和精确几何Sha、负号第三满P。Lemos1.1已直接读，Dokchitser1.4原页待核；strict末段根已读独立局部拆分，需不可变整源再核。未正式预计。
+4. 双弦真实算术Brauer源a8f419a1d9db36fd2c4965c2080ed282efaefcef/blob9c65c0917c4091fa87ab5389455bb3a2aa052f98，6,200字符待root全文。混合rank18固定晶格的all-prime统一界仍是未付，不能借rank19固定ℓ结果。
+5. CM大小/三下降ce930c61/76e46b5a的37,249字符root未全文；BF2206 Cor2、BT2506.03465v2 Th1.1已核。Nelson混合下降、奇类与Wan2611.29641未全审，不消费。
 
-## 接着处理的已冻原稿
+## 新文献审核与未闭合量词
 
-1. global primitive源c460bdd4b3adb6c4ca78ffe40355c5591302cc35/blob180e2a2a3498a02031f116fc2c6ea64d0f70fad2，20318字符根已全文核：完整primitive轨活动、∞单点质量、k=0 Jacobi、一般阶条件及density-one p上主系列allbut o(p²)；不误包SC。待正式独立附页。
-2. 同一spin全部tame与prime-level反向已正式，完整证据见最新正式节；继续真实全球非零，不重做局部共测试。
-3. height R35任端点及任F单素5/7源5105c3c1b2a7cadd1af1c0121194dc67013e9a36/blob35c1dad2215bf9d47b2319c410ad0d76323c3585，全8610字符根全文及Frey/降层/七小域真迹已核；2700/5292共125/200轨与九Sturm独跑未成功，须完成分层单线程。旧91bf818十八立方线和四反向曲线已根核，不重记被更强支包含的平方局部分支。p-cyclotomic primitive基础已在ccef5620 notes，3-adic V2已冻60342fae616f2295059878b4f846f362c0fa06ce并根全文核，待推与正式并入；新齐次Dupuy节未审，不预记。
-4. kummer的原水平弦两点到同一3同源CM靶、全实际极点及p选法、genus3函数域Sha源50a40e83/21d0dae4已冻待root全文审，不能把任意可选CM扭秩/几何Sha非零当Serre矛盾。
-5. ce930c6197c3f5cff1f92f43d840be5c5c6431d6/blob76e46b5aa51e6983f25290d8fccc949224634e26的CM大小/三下降37249字符待根全文。BF2206 Cor2与BT2506.03465v2 Th1.1已核；Nelson混合下降与奇类数细节待审。Wan2611.29641未全审，不作输入。
+root已直接读2509.18275v1 §3原文：Lemma6从D_r∩H′=1推L^D_r⊃K′不成立；p=41,q=3,r=2时ord₄₁2=20、2在Qζ₃惰，分解群为图而交平。此为中间群推理反例，不是原Diophantine方程反例。Definition4理想交集的max估值与Lemma4(3)全称量词也不相容，Lemma5缺乘积互素性。故该稿不能作为剩余立方层排除的输入。
 
-## 仍未闭合的原量词
-
-指定原θ/八面体因子的反向非零、任变大支撑/导子和完全相容CM、孤立大异常素仍开放。必要秩、L零、类群/几何Sha非零及正密度局部族都不等于矛盾。首脱16不可照搬四/八层角；density-one素不覆盖全部原素。每条完整根核结论即推，继续下一个，不停在阶段性汇报。
-
-本次正式写入前原生实际pull：2026-12-07 19:17:44 UTC，HEAD1b20de1f9f594f631e56b4536a2ab99af8da04ce；根README b9484a599d60e395cafa7258690df32bca330fc2、题README ff744c6830a98acbdfad473790b5efdc39abf810均与已读版相同。此后若push非快进，立刻rebase并逐次复核两README。
-
-2026-12-07 19:23:44 UTC，根代推height已冻primitive原稿blob840c571316d407ca0c1c4199040775e60b31fe47；当前仅notes，5,541字符基础及7/13/37附式根已全文，未正式重编号。此前actual pull --rebase HEADef63cbd6d5c71244d3a427aa909ea67589b13e28，根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810；完整输出根核。
-
-kummer于2026-12-07 19:22:05 UTC实际partialclone并pull私库成功HEADe23a751cebf3e6d19fabc8be44f6ed0c4b9e0196；root在同一真实目录亲查HEAD、README blobf91824ac60d4bc6180e9920d249caacfde83f714、QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本课题仍进行中（Astra-serre-272e3495-20261206 / 2026-12-07），规则未变。
-原公自然根正式08b8048c/09c4893b；primitive初稿notes ccef56209b97b0da324eb47e4bf8f366da99bdb5/840c571316d407ca0c1c4199040775e60b31fe47。双弦完整源ef63cbd6/6ceb29已到达，后续负号第三满P附段50a40e83/21d0dae4待root逐段核；不能预认新Q-Sha消失。2700轻量复跑通过N≤1350，2700本层在mfisCM仍OOM−9，下一步分开范数与CM-Sturm。最迟下一双库实际pull≤20:17 UTC，发生nonff则即时pull/rebase查规则。
+指定原theta/八面体因子的反向非零、任变大支撑/导子和全部相容CM、孤立任大异常p仍开放。必要秩/中央零、类群/几何或算术Brauer非零、正密度局部族均非矛盾。每条完整根核结论即推，随后接原open；不在阶段报告结束。

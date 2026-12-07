@@ -297,3 +297,9 @@ q分裂M时两个本地比较为同一A1的互逆三次扭；非平角会迫π=b
 
 **R1931应用补充：真实三spin的素数层反向测试**：[同母附页](results/R1931-prime-level-reverse-test-for-the-original-spin.md)。任原非cube J、p>37、两parity及d>4，在实际spin的p处分歧也用真Kirillov单shell造测试。对每个原level p²的PS g，指定L(gδε^j,1)L(gTε^j,1)非零，当且仅当同一spin的权二Γ0(p)、neb α^(±2)形式在该g的真扭有非零分量。可选只依两spin、对所有单位Satake均真的共同tame张量；Sturm界⌊(p+1)/6⌋。局部存在不宣全球形式非零；任变tame复杂度与原反向非消失仍缺。
 有限Artin像阶48使p>37处野惯性平、cond≤2；Casselman真标架及非平U线给α张量，Kirillov支撑b/p+Zp使局部积分完整非零。所有有限处目标principal-series与S自对偶det1付split符号，∞(1,1,2)亦split；HK和multiplicity-one保指定g，而非另一个系统。坏处共测试在Satake整个单位圆用解析性、紧覆盖与开好系数集建立。局部tame张量的存在和实际群轨非零不控制其全球对角限制；仍缺原spin变导子全范围的非零。
+
+
+### R2114各本原层的两号活动与三进深度
+
+**R2114应用补充：原每层两号的本原活动素与全部三进深度**：[同母附页](results/R2114-primitive-active-primes-at-every-attained-layer.md)。u=x^(p^h)、v=y^(p^h)且两根不同时±1(mod9)，每层t都有准确阶p^t、2p^t的两个原活动素，共2h互异，R≥∏(2p^t+1)²；另有共同2^k根时每层k+2种准确阶。7/13/37的实际剩余类可检测两根均三进立方的部分支。一般m=min(v₃(x²−1),v₃(y²−1))−1，每个本原层含3^(m+1)不整除原估值的素；m>0不据此计活动。证明用整Stickelberger元和同一半局部三进微分，不假设类数或GRH。
+本原性来自x/y的准确阶而非一般Zsigmondy存在；因q≠p，升到最高S不改该q估值。单位群两个检验分别读取xy与x/y，整T消类数阻碍。m>0时可能所有估值仍为3倍，故本项不排两根三进立方且全部原接触剩余平的层，也不排任意巨大R。新齐次范数或3类输入尚未根审，不合并为无条件结论。

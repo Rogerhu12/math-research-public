@@ -309,3 +309,6 @@
 
 
 **R1931应用补充：真实三spin的素数层反向测试**：[同母附页](results/R1931-prime-level-reverse-test-for-the-original-spin.md)。任原非cube J、p>37、两parity及d>4，在实际spin的p处分歧也用真Kirillov单shell造测试。对每个原level p²的PS g，指定L(gδε^j,1)L(gTε^j,1)非零，当且仅当同一spin的权二Γ0(p)、neb α^(±2)形式在该g的真扭有非零分量。可选只依两spin、对所有单位Satake均真的共同tame张量；Sturm界⌊(p+1)/6⌋。局部存在不宣全球形式非零；任变tame复杂度与原反向非消失仍缺。
+
+
+**R2114应用补充：原每层两号的本原活动素与全部三进深度**：[同母附页](results/R2114-primitive-active-primes-at-every-attained-layer.md)。u=x^(p^h)、v=y^(p^h)且两根不同时±1(mod9)，每层t都有准确阶p^t、2p^t的两个原活动素，共2h互异，R≥∏(2p^t+1)²；另有共同2^k根时每层k+2种准确阶。7/13/37的实际剩余类可检测两根均三进立方的部分支。一般m=min(v₃(x²−1),v₃(y²−1))−1，每个本原层含3^(m+1)不整除原估值的素；m>0不据此计活动。证明用整Stickelberger元和同一半局部三进微分，不假设类数或GRH。

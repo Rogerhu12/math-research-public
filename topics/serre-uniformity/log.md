@@ -335,3 +335,13 @@ root全文核b9c52的20383字符，包括新增6051字符的Satake整圆共测�
 kummer于2026-12-07 19:22:05 UTC实际partialclone并pull私库成功HEADe23a751cebf3e6d19fabc8be44f6ed0c4b9e0196；root在同一真实目录亲查HEAD、README blobf91824ac60d4bc6180e9920d249caacfde83f714、QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本课题仍进行中（Astra-serre-272e3495-20261206 / 2026-12-07），规则未变。 公库自然根正式08b8048c36afb23c5d059378121085d3075a166f，附页09c4893b17f4a0f96f734cec212d51404bdc4e5b、母稿bc88278edd5d3863f5cec43b42f728b323bf5b3b和H档0b48c25bc4e23c32a0aa3ffb6f26ab65f327669a在不可变提交中逐字核过。primitive初稿ccef56209b97b0da324eb47e4bf8f366da99bdb5/840c571316d407ca0c1c4199040775e60b31fe47已推notes；同源全3-adic V2已根读新增且直接核Sharifi定义4.5.1及Th4.5.6、原刊Sairaiji–Yamauchi Prop7.1，尚待其正式独立消费者整合。
 
 2700分层单线程复跑已通过所有真N≤1350；N2700在mfisCM处仍OOM退出−9，故全125轨未记通过。下一步把范数与CM识别分开，零轨用具体j0曲线的Sturm全系数替代耗内存的mfisCM。5292及全部200轨仍待根完整验证。无原p扫描。
+
+
+## 2026-12-07 UTC — R2114每个本原层的活动素及完整三进深度
+
+**R2114应用补充：原每层两号的本原活动素与全部三进深度**：[同母附页](results/R2114-primitive-active-primes-at-every-attained-layer.md)。u=x^(p^h)、v=y^(p^h)且两根不同时±1(mod9)，每层t都有准确阶p^t、2p^t的两个原活动素，共2h互异，R≥∏(2p^t+1)²；另有共同2^k根时每层k+2种准确阶。7/13/37的实际剩余类可检测两根均三进立方的部分支。一般m=min(v₃(x²−1),v₃(y²−1))−1，每个本原层含3^(m+1)不整除原估值的素；m>0不据此计活动。证明用整Stickelberger元和同一半局部三进微分，不假设类数或GRH。
+root不可变全文审40cdbf5b1437e2591bf50add94b5bcdc1fa21d9f/60342fae616f2295059878b4f846f362c0fa06ce，逐核准确阶、T=Σaσ_a⁻¹、B₁/B₂、模9及全3^d深度、三个实际接触的原剩余式。原primary Sharifi4.5和Sairaiji–Yamauchi7.1已直接核；无类数假设或原p扫描。H和open先逐字存档，open仅缩重复已证摘要，所有未付段逐字保持。
+
+R1931素数层反向正式19ee18a573c8ab37350cb2c8e013798e16f30554的新正文ee1c05a1e76267e6bd2058c8a419f3619f412b1a及母稿239e2b0780ee49adeffec8e5ccf90f2249a109b4不可变全文与root草稿相同。19:36 API恢复而CLI持续502；本次API只作新鲜HEAD与五元/母稿/README守卫，不冒称actual git pull。
+
+外部2509.18275v1原§3已直接审：Lemma6所用分解群推理有p41/q3/r2反例（群交平而投影非平）；Definition4的理想交集及Lemma4全称用法不相容，Lemma5乘积整除缺互素。此审查不声称该整数方程有解，亦不以该预印本支付本原层排除。
