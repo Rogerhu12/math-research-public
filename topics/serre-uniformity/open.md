@@ -4,11 +4,13 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
-改写前全文见[最新开放档](open-archive-2026-12-07-through-R2112-CM-size.md)及其旧档链；所有未付量词保留。
+改写前全文见[最新开放档](open-archive-2026-12-07-through-R2116-two-poles.md)及其旧档链；所有未付量词保留。
 
 ## 当前必须保留的输入
 
-[R2116两个真实极点](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)已排两实际Tate参数皆$p$次、全部正支撑受同一循环三次范数控制而两CM角色不相容的原族，允许任有限局部预检及任多活动接触。一般原$J$可没有这两个pole，或实际支撑列没有共同消去字符；列满秩也不等于全部二元/辛型/仿射测试相容。仍须覆盖这些输入，不能以可选择的Chebotarev素代替给定分母。
+[R2117个别半点与真实二类](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)已付主导素幂门、普通/标记二类、真实匹配靶的双Selmer类，以及端点一时任支撑完美幂半点的绝对有效有限性。仍须处理半点不被排除、二进深度未满足、实际类群/Selmer足够大及非匹配任大R；未枚举的有效阈值不等于首p已排。
+
+[R2116](results/R2116-two-genuine-pole-characters-and-an-unbounded-positive-support.md)已排指定两pole的全支撑字符不相容原族；无指定pole、无共同消去字符或全部真实标签/辛型相容的原$J$仍留，列满秩本身不判总相容。
 
 [R2112同一CM靶的大小与二三下降](results/R2112-the-size-and-two-three-descent-of-the-actual-CM-target.md)已付固定角Weyl界、明确多素三下降、奇类数二下降及解析rank1反向界。全部$R,R_2,t$大小、剩余、类群及解析秩条件保留；未满足条件的实际靶仍留，单素旧BVY不重计。
 

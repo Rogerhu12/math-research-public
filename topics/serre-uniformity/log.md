@@ -32,6 +32,10 @@ root全文核ce930c61/76e46b5a；固定角权重、M格点四次矩、六次矩/
 root全文核84ff79eb/c2c39eca，完整CRT次序、p处同好SS模块、2处原Cartan唯一性与两pole真实Tate参数均付；R2052原VI–VII比对明确，旧global cubic class不重计。
 22:41 native重置后部分重建公库22:42:59 actual pull读e8c6f31947cf8323334d5e41a1ed4fb9e268f29d，两README未变；私pull超时仍退避，最近成功22:30:06。open改写前逐字存through-R2112-CM-size，继续全t强化、原halfpoint和全称反向门。
 
-2026-12-07 22:46:00 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADb34ecd60be1b03c4b95603d9181bdabc25c64df7；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+2026-12-07 22:46:00 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADb34ecd60be1b03c4b95603d9181bdabc25c64df7；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。 2026-12-07 22:46:14 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD86ec06b73a872653f0bd72bee1eb927eb223a335；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
 
-2026-12-07 22:46:14 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD86ec06b73a872653f0bd72bee1eb927eb223a335；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+## 2026-12-07 UTC — 原个别半点、未歧二类与有效完美幂门
+
+**R2117：原个别半点界与真实二类**（已证明）：[完整证明](results/R2117-global-half-point-bounds-and-unramified-classes-at-original-poles.md)。若$P_-$可二除，必$u$平方且每个$\ell^e\Vert v$满足$\ell^e\le15\sqrt u+63v/\ell^e$；另一点交换端点。失败时指定$\xi_\pm=z^2\pm z+1$给非零二类，平方端点且$w\ge8$时普通未歧，$w\ge9$及明确极点分裂条件给标记，双类独立且在真实匹配靶上进$\mathrm{Sel}_2$。$u=1$任支撑完美幂的可半点$v$属于绝对有效有限集，由固定二次多项式的Schinzel–Tijdeman Cor1，未枚举且不宣阈值小于37。相应类群/Selmer小条件排匹配，接R2114四次界；任大非匹配R及测试相容仍留。
+root全文核4bdb224a/53e60281的10266字符；切线四次式、primitive gcd、dyadic未歧/分裂、两真Kummer类与Selmer定位逐式核，ST原刊p199 Cor1直接读取，末R窗以ε/2留余量。
+R2116正文e76a6aab/blob b956ee26已推76835152；22:46:00与22:46:14 actual pull读b34ecd60/86ec06b7，两README无变，非ff即时rebase后已成功。H/open改写前逐字存through-R2116-two-poles，私库网络超时继续退避，最近成功仍22:30:06。
