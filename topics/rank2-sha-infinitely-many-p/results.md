@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1242（原Γ四张量独立与同inert射线四投影有限深度）**：[完整证明及双证书](results/R1242-four-independent-native-division-logarithms-and-bounded-inert-projections.md)。1296全轨外向区间证四个真实乘法商Fourier分量非零，2663有限域四行行列式非零；Γ1/Γ3非代数，各p四值Brumer独立。原两行U=0；argument±四投影各满足Frob项目条件，同射线同时有限深度。未消原全门余项。
+
 - **R1241（原二次系数的固定除法斜率）**：[完整比较](results/R1241-fixed-division-slopes-in-the-complete-native-quadratic-coefficient.md)。ψ_p(T)^(222²)=γ_T^(p²−1)与固定ξ_T的全指数值，实际[-p]图给τ(E_x)一次及W−2Q=uτ(E_x)/(6C)+R0+uR1，原Γ=Σe·a·σ(x)logσ(ξ)首位正确出现；Q/R0/R1及完整混合源规范变换全部保留。
 
 - **R1240（固定代数系数log线性型及有限族统一有限深度）**：[完整证明](results/R1240-bounded-depth-of-fixed-algebraic-logarithmic-forms-and-finite-families.md)。有效非零tensor且Frobenius保持系数直线时，深度≥S的素数上密度随S→∞为0；小格/活跃子集/多列Casoratian/近满minor全证。有限族可用真实Galois轨行空间W与U=∩σ^aW非零判据。当前惰性原标记的tensor、U及全精度比较尚未验证。

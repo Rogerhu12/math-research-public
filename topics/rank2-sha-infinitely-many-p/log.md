@@ -392,3 +392,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 09:06:08 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1241：根复核固定division slopes全ψ_dp恒等式、ψ_p常数/φ_p最高项、Teichmüller与原[-p]向量图，完整二次系数接到真实Γ首位，保留Q/R0/R1及mixed源的全部规范变化。另亲读2663整数Fourier脚本与08:55:26成功Actions日志（run47784849537/job146512398074）；该证书给Γ全深非零，不能替代首位非零或完整Sha比较。继续全germ/真Serre桥。
+
+### 2026-12-07 09:10:39 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1242：根通读并实跑BigInt全1296轨外向区间，确认四个真正乘法商Fourier分量；连同已核2663四行证书，付原Γ1/Γ3及系数共轭四张量有效独立、逐p Brumer全值独立、原两行U=0及argument±四投影同inert ray有限深度。亲读DLMF及Dasgupta Theorem4.3精确输入；尚不控制原和的相消与全Sha判据。
