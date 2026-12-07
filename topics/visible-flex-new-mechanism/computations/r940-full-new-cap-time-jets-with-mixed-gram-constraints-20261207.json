@@ -1,0 +1,15 @@
+{
+  "source": "d9a8fd67fa5b71075358255d6f57361091324ab0",
+  "workflow": "6c2fd4686df27f6cff1312e694e2f596b57013c5",
+  "parent": [
+    47765585596,
+    47768960556
+  ],
+  "C": 0.31,
+  "d": 0.27,
+  "start_angle": 0.39269908169872414,
+  "tail_motion": 0.7853981633974483,
+  "r": 0.3,
+  "D_budget": 3,
+  "training": "whole initial actual cap with a common reference metric that is determined by it; first/second true metric variations; every-step focal/balls/inward-diameter inequalities"
+}
