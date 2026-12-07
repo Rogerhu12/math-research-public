@@ -1,0 +1,25 @@
+# Two material points limit the width of the eccentric donor's exact developable continuation
+
+Use the previously proved $5\cdot10^{-9}$ nonradial transition, with positive-outlet donor $P_b=2.05$. Its exact Fermi extension as a ruled immersion has canonical width coordinate $x$ and generator parameter $l$ with $(r_0+x)^2=(r_0+l)^2+l^2\beta^2$, $r_0=P_{\rm exit}/P'_{\rm exit}>1$. For the finite material witness choose the two ruling generators starting at angular parameters $\pi/2$ and $3\pi/2$ at time zero, at the *same* canonical width $x=W$. Freeze their resulting canonical material labels at all later times. They need not themselves be weak-axis generators in a later immersion. [Complete nonradial material registration](R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)
+
+At the original two weak feet $m=0$. The rigorous transition changes $m,k$ by at most $3\cdot10^{-6}$ and $k>.02801$; hence $|\beta|<.000108$. For $W\le.12$ we have $0\le W-l\le W^2\beta^2/(2r_0)$, $|l\beta|<.000013$ and the canonical material angle differs from its original axial value by less than $.000008$. The change of the original position and unit frame across the thin transition has norm at most $\delta$ and $2.526\delta$, respectively. The reflected original axial fields therefore give an upper bound for the **initial** distance by $2|F_y+WT_y|$, plus the two stored physical-node errors and $.000081$. At $\tau=\pi/4$ these same material labels came from the diagonal pair of the original rim, up to the angular allowance. The original diagonal chord is at least $2.66939062$, including the full source-node position errors. Subtract $2(W+\delta)$ for the two exact Fermi paths and $.000034$ for the small angular mismatch. At $\tau=.70$ subtract a further $2P_b(\pi/4-.70)<.350136$. All the center-rotation factors drop out of each chord.
+
+| Canonical width | Initial chord upper | Corresponding chord lower at $.70$ | Corresponding chord lower at $\pi/4$ |
+|---:|---:|---:|---:|
+| $.08$ | $.685798$ | $2.159220$ | $2.509356$ |
+| $.10$ | $.660048$ | $2.119220$ | $2.469356$ |
+| $.12$ | $.634299$ | $2.079220$ | $2.429356$ |
+
+For necessity let $r=D_0/10$. Both radius-$r$ inward balls at true points of a smooth closed embedded surface lie in its bounded side when its reach is at least $r$. The diameter of that bounded side is the diameter of its boundary. For test radius $R=.375$ evaluate two inward centers with the actual outward normals at actual material points. With $L_R$ their separation plus $2R$, the required diameter is at least $L_R-4(R-r)$ whenever $r<R$, by the ordinary triangle inequality. This extrapolation uses the positions and normals at the sample points irrespective of whether the closed surface has reach $R$. Consequently $r\ge\min\{R,(L_R-4R)/6\}$. The terminal diameter is not constrained in this argument. At the upper pole the principal curvatures include magnitude $2.2$, so $r\le1/2.2$ for every candidate here.
+
+| Initial components used in the lower bound | $L_R$ lower | Required $r$ lower |
+|---|---:|---:|
+| Upper alone in the prescribed outward orientation | $3.475986$ | $.329331$ |
+| Upper plus the bent Euclidean receiver | $3.645799$ | $.3576331$ |
+| Upper plus the second positive disk at its rational pose | $3.612592$ | $.3520986$ |
+
+Each bound uses one pair of actual nodes. Candidate selection uses finitely many floating-point projections, but the selected norm is bounded from below with the integer square root and the two directed positional and normal errors. The previously computed 16 upper enclosures and the complete lower receiver enclosure were reused. Finite covering errors are unnecessary for a witnessed diameter lower bound.
+
+For either stated receiver, at $W=.08$ the initial chord is strictly below $2r$. The reach chord–arclength theorem then bounds its initial intrinsic distance by $\pi r\le \pi/2.2<1.429$. At either terminal time the same pair has Euclidean distance greater than $2.159220$. The contradiction survives a relative metric error of $10^{-6}$ even when taking the ratio $\sqrt{(1+10^{-6})/(1-10^{-6})}$. A larger retained width contains the two same material witnesses. At $W=.12$ the upper component alone already gives the contradiction for any receiving component. The previously certified width $.0005$ is disjoint from these exclusions. In particular ordinary and opposite-center sample checks on a longer freely immersed annulus could not establish a closed completion.
+
+Directed witness run **47760899173**, job **146434859403**, artifact **16033044251**, 478 bytes, SHA256 **4b8f9d9f80f9249a11e44bef9b33681db0bad6d2ee75a9cca333960d2190ad76**. [Source](../scripts/r940_bound_the_two_material_marks_where_the_exact_developable_upper_tail_fails_the_global_chord_test.py) · [Two positive caps](R940-two-independently-clocked-positive-exits-have-a-strict-entire-rolling-ball-and-initial-diameter-window.md) · [Reach and distortion, Theorem 1](https://doi.org/10.1007/s00454-019-00139-5)
