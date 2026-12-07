@@ -1,0 +1,8 @@
+{
+  "source_commit": "78e91f97d643e2620a6720a36118992a8e3a21ba",
+  "retained_current_manifest": "results/runs/47785237853/extension-1-read-H080-soft-free270-3023-current-material-sources-after-tile-2752/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 11752,
+  "tracked_directory_before_bytes": 199874608,
+  "registry_sha256": "eb548021be5db13162d7a458b5ddec973489ad0a5337c41f523f84c87b866f39"
+}
