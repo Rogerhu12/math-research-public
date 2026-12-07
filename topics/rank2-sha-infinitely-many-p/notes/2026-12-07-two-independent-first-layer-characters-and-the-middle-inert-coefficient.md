@@ -110,3 +110,27 @@ $$
  \alpha^2 h_{3,j}+2\alpha^{p+1} h_{p+2,j}+\alpha^{2p}h_{2p+1,j}.
 $$
 There exists $\alpha$ with $\alpha^2\ne\alpha^{2p}$, since $p>5$ and $\mathbb F_q^\times$ is cyclic. Invariance gives (6), and (2) gives the two asserted single-coefficient criteria. The degree-$3(p^2-1)$ test uses the whole complex functional equation for the auxiliary rank-zero ratio and the two actual signed Selmer bounds; a signed Selmer comparison in a third direction is unnecessary.
+
+## A cubic sufficient condition from parity
+
+For the same fixed $E_j$ ($j=1,3$) and sufficiently large inert $p$, one also has
+$$
+ h_{4,j}-3h_{p+3,j}\ne0\quad\Longrightarrow\quad
+ \Sha(E_j/\mathbb Q)[p^\infty]\ \text{is finite}.
+ \tag{8}
+$$
+
+Let $s_p$ be the $\mathbb Z_p$-corank of the **usual** $p^\infty$-Selmer group over $\mathbb Q$. By [T. and V. Dokchitser, Annals of Mathematics 172 (2010), Theorems 1.4 and 4.19](https://annals.math.princeton.edu/2010/172-1/p11), $(-1)^{s_p}$ equals the rational root number for every elliptic curve over $\mathbb Q$ and every prime $p$. Here the sign is $+1$. The Kummer exact sequence gives $s_p=\operatorname{rank} E_j(\mathbb Q)+\operatorname{corank}_{\mathbb Z_p}\Sha(E_j/\mathbb Q)[p^\infty]$. The primary group is cofinitely generated, so if it is infinite then its corank is positive. Since the rank is at least two, $s_p\ge3$ and its parity gives $s_p\ge4$. Both integral orders in the two global directions above are at least $s_p$. In particular the anticyclotomic valuation in (4) is then at least four.
+
+Assume this infinitude at the fixed $p$ and suppress $j$. All reduced moments of total degree at most two vanish. Indeed (1), (2), (5), (6) give $m_0=m_1=m_p=m_2=m_{p+1}=m_{2p}=0$. These are the constant, linear and quadratic moments in the two independent linear coordinates $d,d^p$ of $\mathbb F_q$ after scalar extension. Equivalently $\bar A_j\in I^3$. In $I^3/I^4$, the class of $A_j/A_5$ is therefore $\bar A_j$ times the inverse augmentation of $A_5$. Its invariance under $d\mapsto-d^p$ gives
+$$
+m_{3p}=-m_3,\qquad m_{2p+1}=-m_{p+2}.
+$$
+Here cubic polynomial moments factor through the third augmentation quotient, as follows by taking three finite differences. The two coordinates form a basis since the function $d\mapsto d^p$ is not a scalar multiple of $d\mapsto d$.
+
+Take a nonzero trace-zero $\alpha\in\mathbb F_q$. The anticyclotomic valuation bound implies that the cubic moment of $e_d=\operatorname{Tr}(\alpha d)=\alpha(d-d^p)$ vanishes. To see this, expand the value at the order-$p$ character in powers of $\zeta-1$ through degree three. Lower moments vanish modulo $p$ and an unramified coefficient divisible by $p$ has valuation at least $p-1>3$. Since $6$ is a unit, the binomial cubic and the ordinary cubic have the same vanishing after the lower moments are removed. Dividing by $\alpha^3$ gives
+$$
+0=m_3-3m_{p+2}+3m_{2p+1}-m_{3p}
+  =2m_3-6m_{p+2}.
+$$
+Finally, expanding (5) one degree further in the two needed positions gives $h_4=m_3$ and $h_{p+3}=m_{p+2}+2m_{p+1}$. The second sum has multiplicity two because the increments $1,p+1$ in the geometric series can occur in either order. As $m_{p+1}=0$, this proves (8). The condition tests the indicated difference, and its nonvanishing at infinitely many study primes is open.
