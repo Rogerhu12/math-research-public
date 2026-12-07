@@ -1,0 +1,39 @@
+name: Steer two long nonplanar low Enneper rays with both full hard rolling-ball signs
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-two-long-nonplanar-low-rim-darboux-rays-to-the-verified-lower-disk.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rods:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [0, 1, 2, 3]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the exact two boundary frames and physical ray integration
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-two-long-nonplanar-low-rim-darboux-rays-to-the-verified-lower-disk.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/cecce1160dbd8f964987070045c95607b7bf8c5a" -o template.py
+          test "$(git hash-object template.py)" = 'cecce1160dbd8f964987070045c95607b7bf8c5a'
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/d57f4936853260a28cb4c7dd431907714fc38a02" -o rods.py
+          test "$(git hash-object rods.py)" = 'd57f4936853260a28cb4c7dd431907714fc38a02'
+          python -m py_compile template.py rods.py
+      - name: Shoot the complete proper frames and verify real centers on a finer second integration
+        run: python -u rods.py ${{ matrix.case }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-unit-speed-low-enneper-ray-and-half-turn-${{ matrix.case }}
+          path: out
+          if-no-files-found: warn
