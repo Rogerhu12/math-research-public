@@ -1,0 +1,87 @@
+name: Check swept tangent centers around the new large kernel of the mounted saddle
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-whole-visible-491-kernel-and-the-91-site-physical-separator-completion.json'
+permissions:
+  contents: read
+jobs:
+  static-and-section:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Restore immutable geometry sources and the new certified center family
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = "fd128008551af8365c82aaca549c86af9f1e2b92"
+          gh api repos/${{ github.repository }}/git/blobs/b71905d4aeddc10925886225de227aa38fa61ec3 --jq .content | base64 -d > throat.py
+          test "$(git hash-object throat.py)" = "b71905d4aeddc10925886225de227aa38fa61ec3"
+          gh api repos/${{ github.repository }}/git/blobs/f2090a54fa537ea657935570cd2c2f856962726f --jq .content | base64 -d > bank.py
+          test "$(git hash-object bank.py)" = "f2090a54fa537ea657935570cd2c2f856962726f"
+          gh api repos/${{ github.repository }}/git/blobs/6bd0af15af760fdc41166dcd69b4c82fa8f48504 --jq .content | base64 -d > support.py
+          test "$(git hash-object support.py)" = "6bd0af15af760fdc41166dcd69b4c82fa8f48504"
+          gh api repos/${{ github.repository }}/git/blobs/5397bd5bd914c6607f31e8acf442fa2e962cf44a --jq .content | base64 -d > star.py
+          test "$(git hash-object star.py)" = "5397bd5bd914c6607f31e8acf442fa2e962cf44a"
+          gh api repos/${{ github.repository }}/git/blobs/648d975adda56f266072287893e42705c9a10824 --jq .content | base64 -d > epigraph.mjs
+          test "$(git hash-object epigraph.mjs)" = "648d975adda56f266072287893e42705c9a10824"
+      - run: python -m pip install numpy python-flint
+      - name: Certify the complete epigraph kernel and the four changed planar sections
+        run: |
+          node epigraph.mjs
+          sed -i 's/n=48;I=rat(0)/n=384;I=rat(0)/' mounted.py
+          python support.py
+      - name: Compare the two complete stationary sections to the filled paths of centers
+        run: OPENBLAS_NUM_THREADS=1 python star.py static
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-91-replacement-and-fixed-visible-center-checks
+          path: |
+            support/
+            star/
+  moving:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        chart: [plane, rounding, first, arc, foci]
+        param: ['wide 0 1', 'wide 2 3 4', 'wide 5 6', 'narrow 0 1 2 3 4 5 6']
+    steps:
+      - name: Restore immutable geometry sources and the new certified center family
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d"
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = "fd128008551af8365c82aaca549c86af9f1e2b92"
+          gh api repos/${{ github.repository }}/git/blobs/b71905d4aeddc10925886225de227aa38fa61ec3 --jq .content | base64 -d > throat.py
+          test "$(git hash-object throat.py)" = "b71905d4aeddc10925886225de227aa38fa61ec3"
+          gh api repos/${{ github.repository }}/git/blobs/f2090a54fa537ea657935570cd2c2f856962726f --jq .content | base64 -d > bank.py
+          test "$(git hash-object bank.py)" = "f2090a54fa537ea657935570cd2c2f856962726f"
+          gh api repos/${{ github.repository }}/git/blobs/6bd0af15af760fdc41166dcd69b4c82fa8f48504 --jq .content | base64 -d > support.py
+          test "$(git hash-object support.py)" = "6bd0af15af760fdc41166dcd69b4c82fa8f48504"
+          gh api repos/${{ github.repository }}/git/blobs/5397bd5bd914c6607f31e8acf442fa2e962cf44a --jq .content | base64 -d > star.py
+          test "$(git hash-object star.py)" = "5397bd5bd914c6607f31e8acf442fa2e962cf44a"
+          gh api repos/${{ github.repository }}/git/blobs/648d975adda56f266072287893e42705c9a10824 --jq .content | base64 -d > epigraph.mjs
+          test "$(git hash-object epigraph.mjs)" = "648d975adda56f266072287893e42705c9a10824"
+      - run: python -m pip install numpy python-flint
+      - name: Certify both directions against the actual six-dimensional physical inputs
+        env:
+          PARAMS: ${{ matrix.param }}
+          CHART: ${{ matrix.chart }}
+        run: |
+          read -ra PARAMETER <<< "$PARAMS"
+          OPENBLAS_NUM_THREADS=1 python star.py "${PARAMETER[0]}" "$CHART" "${PARAMETER[@]:1}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-swept-centers-${{ matrix.chart }}-${{ strategy.job-index }}
+          path: star/
