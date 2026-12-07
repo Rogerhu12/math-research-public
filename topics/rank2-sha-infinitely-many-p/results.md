@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1250（2026-12-07）**：[原tame单位的全局三位与耦合局部第五位](results/R1250-three-global-tame-digits-and-the-coupled-fifth-local-digit.md)。finite Gras+DMM使whole usual坏⇒同一5-smoothed unit原ξ/ξ^p全单位格p³；精确双log格x−(1+p)y∈p²迫坏时x,y∈p³及耦合∈p⁵。原CRT双角色、完整八系数、固定flex/真norm递推、1296全局norm推广全部好惰ray；16,260个exact local factor复核。无穷研究p非零未得。
+
 - **R1249（2026-12-07）**：[全深度的原全局二阶椭圆单位类](results/R1249-the-entire-global-second-elliptic-unit-class-at-every-precision.md)。原signed L_j/t²常数的全部奇层整Newton余式、D₂局部类及其精确阶；AH全局自由Λ秩一与usual坏⇒z∞∈t³S；固定平滑5（因子30）或223、单一实际Robert单位在同一K^ab的非p^n幂充分判据；真惰rational辅助ℓ检测与任意prime-to-5 cyclic-isogeny分布。全原twist/坐标/范围已核，无穷研究p非幂仍开。
 
 - **R1248（整个J、两次整除及双原门同一Coleman源）**：[完整证明](results/R1248-both-native-inert-tests-from-one-fixed-coleman-function.md)。H=(Ecol21(P−R)−Ecol21(P+R))/2，Ω=(H∘[−p]+p³H)/p²整个good affinoid整，ι(Dp−1(u²/x))=−2K²redΩ；保全部gauge与低门后h₃=4[Y²q]Σc^pΩ，在−1 mod222另h_(p+2)=2[Y^(p(q+2p−1))]同和。J、周期和两L均已付，尚缺同一两个高系数无穷非零；四素数精确Faber独立通过。

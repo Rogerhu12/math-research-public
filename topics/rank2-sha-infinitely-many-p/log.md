@@ -460,3 +460,7 @@ HANDOFF/open同步正式R1248（两个原门同一固定H/Ω完整系数）及�
 ### 2026-12-07 11:16:38 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 已完成11:00:56实际partial clone/pull，HEADce3ad648e2ac861c71ba28f0ef5f881c2531059a；两README相对bb647c0b空diff，已核日志/clean/大小。HANDOFF同步正式R1249、真实37 first-Fermat筛及待核纯tame p³/耦合p⁵门，旧完整交接归档。
+
+### 2026-12-07 11:45:30 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+正式登记R1250：根全文复核finite Gras精确假设、DMM普通类群下界、Kato–Robert原lattice与全局p³；纠正local两角选择χ=Teichψ=ξ^p的外O系数约定。真耦合格指数p²使p³根另迫第五位；全部eight coefficients/CRT 7776/平滑(25+ω5)/3及完整加权norm已付，1296全局投影覆盖5与−1两ray。根独立exact BigInt 16,260 factor与四p真双列det vp=2，脚本同推。未宣称无穷p或第六位新探索已证。
