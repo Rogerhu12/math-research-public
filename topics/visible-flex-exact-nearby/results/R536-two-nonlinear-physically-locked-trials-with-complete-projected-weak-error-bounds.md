@@ -79,3 +79,5 @@ Adding all errors proves the table for the actual irrational parameters. In part
 [Radial regularity of the particular corrections, both turning intervals and the fixed smoothing kernel](../notes/2026-12-07-e68bc6c3-R536-quintic-turn-germs.md)
 
 [Complete nonlinear residual on all material angle and radial modes, both actual caps and both gauges](../notes/2026-12-07-e68bc6c3-R536-complete-angular-forcing.md)
+
+[Full radial inverses of the current nonlinear Jacobians at the two exact physical locks](../notes/2026-12-07-e68bc6c3-R536-recentered-radial-inverses.md)
