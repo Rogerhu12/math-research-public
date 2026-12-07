@@ -564,12 +564,12 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 
 | 腰指/下极、角度 | 方向 | 驻定余力 | 该场响应与比较 |
 | --- | ---: | --- | --- |
-| .2 mm软/自由295° | 1931 | 2.06761555×10⁻⁵未驻 | 已受2步，每指.300970990 N，上/合矩−.00786272222 N·m。 [场与游标][q151-9] |
-| .4 mm固定/自由75° | 1824 | 5.09820232×10⁻⁴未驻 | 已受13步，暂无新面峰。原内拉峰.615231%的空间与面网比较见原表。 [场与游标][q151-9] |
+| .2 mm软/自由295° | 1931 | 2.07281488×10⁻⁵未驻 | 已受3步，每指.300970990 N，上/合矩−.00786272223 N·m；当前两短步672/2218块。 [场与游标][q151-9] |
+| .4 mm固定/自由75° | 1824 | 正权8阶4.46369240×10⁻⁴未驻 | 已受20步，每指2.582186/2.582149 N、上矩+.050257039 N·m；i20试点813/2218，暂无新面峰。 [场与游标][q151-9] |
 | .4 mm固定/同步返105° | 650 | .01352669未驻 | 正权源已受6步，每指2.845440/2.845519 N、合矩−.047230027 N·m。i6试点954/2218块，暂无新面峰。 [场与游标](results/runs/47863845997/extension-1-receive-H040-return105-measured-current-field-and-material-search/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json) |
 | .4 mm软/自由270° | 2447 | G5/4096、G3/4096、G5/8192均过（1.508×10⁻⁶、1.499×10⁻⁵、1.471×10⁻⁵） | 每指2.20108 N，主量源差≤.00374052%。48×512→48×1024三绝峰不变，外压/内拉1.26306%/1.25006%。2435→2447两面差17.749%/17.485%未过。 [三源对照](results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json) |
 | .6 mm固定/自由80° | 4197 | G5/8192为2.0013935×10⁻⁵，略超门 | 每指8.33378 N，上矩+.1290033 N·m。三试向均积全4436块后拒绝，零新受理步；未补出新面峰。 [实际搜索](results/runs/47845257523/extension-1-read-H060-fixed-free80-after-the-resumed-measured-8192-gradient-trial/output/actual_H060_fixed_free80_8192_searches_and_material_cursors_after_the_half_step.json) |
-| .8 mm固定/自由50° | 1869 | 正权8阶4.02615248×10⁻⁴未驻 | 512/1024互代未驻。已受3步，每指约13.0630 N、合矩+.406939744 N·m。 [场与游标][q151-9] |
+| .8 mm固定/自由50° | 1869 | 正权8阶6.77916511×10⁻⁴未驻 | 已受9步，每指13.063083/13.063187 N、上矩+.406948291 N·m；i9全步拒后，缩步360/2218。 [场与游标][q151-9] |
 | .8 mm软/自由270° | 3023 | G5/4096、G3/4096过（2.499×10⁻⁶、2.363×10⁻⁶），G5/2048未过（3.932×10⁻⁵） | 每指9.64950/9.64944 N、幅比.089433，主量源差≤.004093%。经/角面网、3017→3023两面空间差过。同场8192已3630/4436块，余806接续；终值与邻角待核。 [源与面网](results/runs/47806577248/extension-1-read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks/output/actual_3023_soft_free270_terminal_material_rules_and_face_grids.json) |
 | .8 mm软/同步90° | 646（644壳＋两簧） | 四材料规则均过，最大1.50102132×10⁻⁵ | 16步末场每指9.98132206/9.98132233 N，幅比.110764885；外压/内拉1.250979%/1.167613%。44源量、34面网量均过2%，近零矩按绝差。旧639→651中/外/内峰空间超差仍在，待新空间实比。[同场四源与三面网](results/source_receipts/H080_soft_sync90_four_material_rules_and_three_face_grids_after_16_corrections_4f20805d.json) |
 | .8 mm固定/同步返310° | 3599 | G5/4096为2.7905462×10⁻⁴未驻 | 已受1步，每指13.270741/13.265592 N、合矩−.404364414 N·m。次方向已积254/2218块，暂无新面网。原空间比较另列。[实场与游标](results/runs/47855400582/extension-1-read-H080-sync-return310-after-one-measured-material-step-and-next-trial/output/current_H080_sync310_material_state_and_search.json) |
@@ -708,7 +708,7 @@ H150五厚与D150/.6均从自然A完成0°→180°→0°（5°步73点，2.5°�
 [q151-6]: notes/held_and_free_shell_measurement_tables_4f20805d.md#近满瓣折点与固定弦
 [q151-7]: results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json
 [q151-8]: results/source_receipts/two_fixed_amplitude_controls_after_304_original_readback_4f20805d.json
-[q151-9]: notes/held_and_free_shell_final_comparisons_4f20805d.md#四个材料校正场在355回收后的实际进度
+[q151-9]: results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/output/
 
 **H150/.6去返。** F15、5°步同角幅/矩最大差1.10×10⁻⁶ mm/4.56×10⁻⁷ N·m，圈功−4.3551×10⁻⁸ J。
 
