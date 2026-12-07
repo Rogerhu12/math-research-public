@@ -9,7 +9,7 @@
 
 每条结论即推；拒推立刻真pull --rebase、查双README再推，至少每小时真pull。终端可用即nativegit，不可用才API小文本。H<10000B，题≤200000000B；只源/参数/hash/必要短收据。保持global，不做已成证明的独立重播。两规blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 
-root最新真实pull：2026-12-07T22:43:18.606328+00:00 native pull --rebase到e8c6f31947cf8323334d5e41a1ed4fb9e268f29d，双README未变；全部读号见台账。
+root最新真实pull：2026-12-07T22:44:40.283463+00:00拒推后native pull --rebase到d24160d634ecdd5f2d1757841682393c12b02970，双README未变；全部读号见台账。
 
 容量run47919892325/job146979734250：21:10:54的7d008584题199994392B，仅余5608B。后续增长触限，现按根§15移除51份旧CI冗长执行日志共1185469B；保留源、输入、科学结果、短报告，逐路径/blob/字节及精确历史入口见[清单](notes/2026-12-07-e68bc6c3-old-ci-log-capacity.md)。当前原始物理输入未删。待新capacity run回报精确当前总量。
 
