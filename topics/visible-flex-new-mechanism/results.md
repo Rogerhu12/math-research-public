@@ -168,3 +168,9 @@
 - [真闭胶囊全时守面积、两极完整内距及厚度，材料和图像同末大幅](results/R940-a-smooth-closed-bending-capsule-preserves-area-and-its-complete-intrinsic-pole-distance-and-exceeds-both-visible-motion-thresholds-with-global-reach.md)。全时reach≥.98，δmat>3.31179、δE>1.00723；真Gram与Gauss分布仍变。
 
 - [A common area form in both capsule pole charts and the independent held-time failure of a full physical fit](results/R940-the-complete-capsule-has-a-common-material-area-form-in-both-pole-charts-and-free-physical-fitting-reveals-an-intermediate-thickness-failure.md)
+
+## 2026-12-07：完整坐标与真实联合续算
+
+- [平柱纬角图不可消剪切](results/R940-a-latitudinal-angular-twist-on-a-true-flat-cylinder-has-an-unavoidable-metric-error.md) — 5628433e / d1ca6603；仅限受限纬角图，不能推全坐标no-go。
+- [新完整非恒强弧体的六个延迟图](notes/2026-12-07-six-delayed-charts-on-the-new-complete-nonconstant-carrier-still-have-large-metric-error.md) — 287b6e3f / 9ddf9f2a；全正度数图仍g9385，实际源/工件保存。
+- [恢复三步后新增十七个全物理对数更新](notes/2026-12-07-seventeen-unsaturated-log-metric-updates-preserve-finite-geometry-but-do-not-produce-a-common-metric.md) — 11368ed5 / 5c8490f4；有限全几何过，平均log下降但真实最大g增大；art16070901010。
