@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "322: read the original H080 soft/free 270-degree termination, current field and all retained material cursors after the five-field source continuation.",
+  "purpose": "323: receive the two actual five-degree changes from the same H020 fixed-gap synchronous 270-degree field, keeping local unloading distinct from the chronological first cycle.",
   "jobs": [
     {
-      "name": "read-H080-soft-free270-actual-material-progress-after-the-five-field-trial",
-      "script": "read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d.py",
+      "name": "read-H020-fixed-sync-275-and-local-unloading-265-from-measured-270",
+      "script": "read_H020_fixed_sync_275_and_local_unloading_265_from_the_same_measured_270_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_free_270_actual_material_progress_after_the_five_field_3744_tile_checkpoint_4f20805d.json",
+        "{task}/parameters/read_H020_fixed_sync_275_and_local_unloading_265_from_the_same_measured_270_field_4f20805d.json",
         "--plan-sha256",
-        "d1e96ac53649e5e0888c2f3cdbfe49d45bdb3343175f8a4c4467b4787386da9d",
+        "2e5932200ec1ab3316bbfce7babfeb9e1cef7e81e5035d89e85e79ba170ae722",
         "--grid-dir",
         "{grid}",
         "--out",
