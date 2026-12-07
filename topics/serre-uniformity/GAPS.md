@@ -279,3 +279,9 @@ q分裂M时两个本地比较为同一A1的互逆三次扭；非平角会迫π=b
 
 **R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。匹配逆类真阶p^a迫(1−c)Y_H全局p^a可除及每原pole的Y_H局部p^a可除，Tam自动槽与真norm-one约化测试均付。b=140/700/980/4900且u,v>1、全部pole非裂时全p>37排；两rank1以H=Q√−59的基本Heegner指数<10认证Sha_p=0，不用rank1BSD。仍在u,v>1下，任实际CM靶rank r、Sha_p=0且r+t=2/3，原C的p∞Selmer corank恰r+t、Sha有限商零；r+t=2真rank2且Sha_p=0。rank1靶t=1/2时原G在每split惰M pole都须完整P可除。一般变化靶与全部相容局部条件仍留。
 逆类的阶保持同一原曲线、同一个P；先用Matar–Nekovář精确指数消杀再消全局指数，不假定p好约化或p不歧H。pole局部真正p^a可除另需所有非零Smith长度≥h，不能只由阶不等式普遍推出。四固定CM的rank0部分与旧小支撑证书去重，rank1部分直接计算基本点指数；不调用未经核实的新rank1BSD。两局部结构的交在q=1(P)保留unit线，在q=−1(P)为零；正交与奇偶使用同一全局Weil配对。r+t=3只给corank三及Sha模div零，未排可能可除Sha。各处真正全P条件均相容时，原异常量词仍开放。
+
+
+### R2112固定Gaussian点及两个真实槽
+
+**R2112应用补充：另一接触上的同一固定Gaussian点**：[同母附页](results/R2112-fixed-gaussian-point-at-the-other-contact.md)。任实际q≥5|D，两原点约化为B:Y²=X³−12X上的G=(-2,-4)、[i]G；p惰于Qi时局部两槽同阶，p裂时与原p浅槽独立。若实际CM Sel_P循环，则惰p全深、裂p且e>0时每个原q|D的G均须P可除。固定G对全部p>37本原，完整Kummer平移与任有限F=Qζ12阿贝尔分裂层相容，可给单q两个完整P槽；应用仍须q真除原D。旧2+√3单pole机制只作全深组合，不重计。
+同一个G在所有D处出现，p本原性由显式倍点高度及有限分数枚举给出，完整Kummer平移由p′限制注入和原G的Q稳定性给出。两CM槽在有限Sha情形迫配对阶的结论是旧交替原理的应用；不把非有限Sha当作消失。p裂时±i与原p的±1行行列式为单位。任意原D不保证含构造的Chebotarev素，有限CM阿贝尔条件可相容并非完整异常反例。

@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；既有2026-12-07登记。**未完成，持续原
 
 ## 最新正式结论与精确边界
 
+**R2112应用补充：另一接触上的同一固定Gaussian点**：[同母附页](results/R2112-fixed-gaussian-point-at-the-other-contact.md)。任实际q≥5|D，两原点约化为B:Y²=X³−12X上的G=(-2,-4)、[i]G；p惰于Qi时局部两槽同阶，p裂时与原p浅槽独立。若实际CM Sel_P循环，则惰p全深、裂p且e>0时每个原q|D的G均须P可除。固定G对全部p>37本原，完整Kummer平移与任有限F=Qζ12阿贝尔分裂层相容，可给单q两个完整P槽；应用仍须q真除原D。旧2+√3单pole机制只作全深组合，不重计。
+源09ed66e335cf8bfd3e5203085c899f64388ceb34/blob64ad6e03dcfb7079f9ee14dbeff693efa534975a根全文独审，H≤8分数穷尽与严格截断独核。原q∣D为必备输入；open逐字档open-archive-2026-12-07-through-R2112-heegner.md保留压缩前全文。Heegner正式cf1a255697628954c770bec46ee90118abc2d0a2/8f2d5d215c5c2b49fb90a777f551ef61479e34a7已不可变核。
+
+
 **R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。匹配逆类真阶p^a迫(1−c)Y_H全局p^a可除及每原pole的Y_H局部p^a可除，Tam自动槽与真norm-one约化测试均付。b=140/700/980/4900且u,v>1、全部pole非裂时全p>37排；两rank1以H=Q√−59的基本Heegner指数<10认证Sha_p=0，不用rank1BSD。仍在u,v>1下，任实际CM靶rank r、Sha_p=0且r+t=2/3，原C的p∞Selmer corank恰r+t、Sha有限商零；r+t=2真rank2且Sha_p=0。rank1靶t=1/2时原G在每split惰M pole都须完整P可除。一般变化靶与全部相容局部条件仍留。
 
 最终Heegner源5d9b76775e766ca01d9a0e248413dfee3a684d53/blob191e6e100081dbb95611571509a00848e4789dec全34033字符（基础31179+追加2854）root全文。R2112基本点附页含主体全层指数消杀、Tam自动槽、固定四CM证书及实际两局部结构。root已完整读源，直接核Matar–Nekovář、Jetchev、GZ常数/Manin、Cremona全生成与rank0 exact。两rank1的a_j至40000、固定点幂和、Riemann周期、BigInt倍点/高度均独立复算；十二/十三项交错级数的有理误差与e上下界精确核。MR2007 Th1.4/Prop2.1刊本直接核，原C的corank三不冒称rank三。rank0四靶部分与旧小支撑方法去重；不使用Wan新rank1BSD。
@@ -34,7 +38,7 @@ R2114自然Gaussian/NR真立方8da309d、二Selmer/CT88fe04b；R1933任K和ram-p
 
 2. height源91bf818854ff7d7a144ad6b86a58c23cccd8f6a8/blobd6792901ab34928392593398d607a8e5fed740c5，notes/2026-12-07-the-two-division-field-and-the-reciprocal-mordell-point-on-the-smallest-contact-support.md，全7366字符root已完整读，18线十素表和四行13/19、三群逐项复算，Cremona四原行按6fedd3ab固定HEAD直接fetch核。R35任端点锁二域；w1mod3、3|v3S平方支四个真实反标全排。自然根各线性因子的BVY972固定35轨加强与可能任端点R35的2700/125轨消费者正在独审，不能预写为已证明。
 
-3. kummer继续原D接触在固定j1728曲线Y²=X³−12X、G=(-2,-4)的真点Kummer槽，与原p槽的独立性；未冻结/未正式。一般有限Sha含两同阶类的直接旧交替推论不新计。
+3. 固定Gaussian已正式；kummer继续天然扭2D/6D及水平弦的两真实点，需核全处Selmer与同目标两行。height更新5105c3c1b2a7cadd1af1c0121194dc67013e9a36：972真resultant blob1a7e3a47b738849583b5e75b7ce0ecaf0cbaf96d、2700/5292 blob35c1dad2215bf9d47b2319c410ad0d76323c3585；后者新任F单素5/7阻断仍待根全文。global全tame追加b9c52efb2a284ff9fdb5b0bc418e92cd8fb19db7/blob29d7e4a105463eff65a5da1d14a986710c21cd6a待全文。
 
 4. CM三下降/大小ce930c6197c3f5cff1f92f43d840be5c5c6431d6/blob76e46b5aa51e6983f25290d8fccc949224634e26，notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md，全37249字符仍待root全文；BF2206.09874v3 Cor2与BT2506.03465v2 Th1.1已直接核，Nelson混合下降/2奇类数细部待审。Wan2611.29641未全核，不作无条件输入。
 

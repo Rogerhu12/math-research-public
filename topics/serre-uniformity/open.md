@@ -4,6 +4,8 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
+本轮整理前逐字全文另见[open-archive-2026-12-07-through-R2112-heegner.md](open-archive-2026-12-07-through-R2112-heegner.md)。只把下文重复的已证长摘要换为正式正文入口；各条未付条件原文保留。
+
 ## 当前必须保留的输入
 
 R2113超尖补充现付实/虚k、同q两parity各p^(1/8)型和全真g的中央零；虚k在p歧的正号支亦有单因子双零及F/H三/六零。原包缺失的整分母系数1/4、全高度含整J及高阶型失包数均已付。仍缺指定原θ的反向非消失：大Δ时每个CM有向旗的θ加权和可能抵消，普通类数平均或升p标记不支付此门。旧小Δ实窗不重计；真深2/另一大p只迫全SC系统承载原点，不消孤立大p。
@@ -137,53 +139,59 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 
 ### 原四/八层新增已付接口
 
-**R1933应用补充：原四/八层任意Cartan号与p处分歧的同系统中央零**：[同一R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)。原单极点两parity各≳p^(1/3)活动PS型，每型每g承载真实四线块或同g两八线块；两值乘积零且各正号。偶型内≳p^(1/3)/logp个g的固定η−4/η−8标量非零，指定原三维单因子至少双零，原四次域扭后增秩，δ奇时至少三零。J>1728真S3二域时四线每个活动g均单因子双零。R1936两块及首槽是旧输入，不重计；主系互逆扭使共导平方自由，p未歧与ε=δ限制已去掉。指定反向非零、二/四活动交集和首脱16仍缺。
+**R1933应用补充：原四/八层任意Cartan号与p处分歧的同系统中央零**：[同一R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 仍要在这些同一原八面体分量上给真正可矛盾的反向输入；仅增加中央零或秩下界不能消去所有大p。对十六层，二次角色读不到最高Cartan主单位，不能照抄八层证明。
 
 
 ### 匹配二Selmer和配对已付
 
-**R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。平方uv在w≥6两方向、W=U在全部w≥5，原ξ±各满足真实二Selmer局部条件；独立检测用两边(3/q)=−1极点，平方支D中5mod8旧例为空已撤。w≥8有两个普通类群二号。两类同号Cassels–Tate配对恒零；rank0有限Sha下匹配必W=U且独立时16|Sha₂，若已有p^e类则16p^(2e)|Sha；Sel₂维2时两类升Sel₄。秩/Sha阶输入仍须付，未排任意匹配。
+**R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 继续查实际比较曲线的秩零/二主阶，或让原p主类与已付二配对合成可矛盾的阶。配对为零已经核实，不能继续把这两个同号类本身的互配当作非零候选。
 
 
 ### 匹配自然根的完整单位条件
 
-**R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。任意匹配W=x^P±y^P、每q≥5|W且(q/p)=−1，必q|x±y且4P(x±y)/y为Q_q真立方，新增分裂位单位约束。p11mod24平方自然底(a²+b²)/2=c²与(3/ab)=−时，W=U迫c含奇数个NR素3mod6估值；W=V有三行互补，残余t>s、v₂t≡1mod6明确保留。p5旧空底不重计，任大R相容匹配仍留。
+**R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 继续用这些真实局部立方单位与正/负自然根的全局关系；仅证明有若干必要活动素或估值增长，仍不足以消去所有原参数。
 
 
 ### 全端点的逆Selmer已付
 
-**R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。匹配时Q_d=(-d,2(uv)²/W)，d=σuv，非挠且真入原C^(d)的Sel_P；全部pole局部为零，s≥2h，p∤W浅区2h≤s≤3h有精确非零p阶，p|W恒局部零。全局阶≳P√(log(2Rsfuv)/log2H)。平方uv的辅助B两显点真独立，模P子群≳P²log2R/log2H；可共用依支撑的循环P域或固定≤P²除点域，原C总次数≤2P/6P或2P²/6P²，限制注入全付。仍缺原秩/Sha反向输入。
+**R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 下一步只可用同一原扭/原域上的真实反向秩、Sha或局部证书；辅助B的rank≥2不是原C的rank结论。p|W的局部零和全局非零必须分别跟踪。
 
 
 ### 同一原分母已消费到同g两步，但未闭合孤立p
 
-**R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。任d>4两parity，m2/4/适用8映射各有r logden≲p²logp；同一全实Gram D在全极点只付一次范数，高d另有r(1+hJ)同界。真实二层或另更大p迫每型每g所有适用映射非挠；J>1728真S3且n^(1/p)≥p11，每型至少(1/30−o1)同g在Q⊂F2⊂F6两次增秩且L(G/F6)至少五零。反向非零与绝对p界仍缺。
+**R2111应用补充：全分母饱和行列式与同g两次原秩增长**：[同一R2111](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 现在不能再把全极点同时相消的行列式损失当作未付；每处各自的DVR饱和基均受一个固定Gram整数控制。仍需指定原因子的反向非零、统一秩上界，或覆盖小分母/小整体高度及非实二域的另一原输入。真深二/另一大p全系统检测本身不排孤立p。
 
 
 ### 完整CM相位已经固定，未覆盖全部原支撑
 
-**R2109应用补充：真定向CM极点与两相邻范数的全p消费者**：[同母附页](results/R2109-oriented-cubic-pole-consumers.md)。原负平方模型每个裂极点的固定π−必π−³=1(P)，匹配再π−=1；T模12的完整符号表使rad N(T)N(T+1)|uv且T≡2,5,8mod12时全p>37满射。每固定惰M的p另有负相位Cheb族，通过旧μ6/μ4商、432及任预定有限原局部N比较，真实R无界仍全p37满射；检测q不声称固定A1[p]的Frob1。一般原uv与相容全部相位仍留。
+**R2109应用补充：真定向CM极点与两相邻范数的全p消费者**：[同母附页](results/R2109-oriented-cubic-pole-consumers.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 普通射线单位商不能代替固定π−的实际符号；未含相邻范数支撑的原uv、所有完整相位相容的真实CM比较和变化大支撑仍未排除。T=2^n或6^n旧族不得再作为新局部消费者。负相位族是满射的校准族，并非所求异常反例。
 
 
 ### 原三核完整谱与三步真实秩后的反向门
 
-**R1931应用补充：非立方原四条三核的全余类与同g三次秩增长**：[同一R1931 §6](results/R1931-original-three-torsion-cover-and-full-height.md)。任非整非cube原J，两parity每型r logden≲p²logp；三étale与μ3保不同p标架，零余类的低Hecke行精确消掉。单pole各≳p^(1/3)型每g有真T3与正号双积零；even或odd K=M可剥固定标量。真S3二域且n^(1/p)≥p8，任实号每型≥(1/7−o1)同g两次增秩；J>1728且≥p14有≥(1/26−o1)同g三次增秩。深二/另大p全系统，K=M全高使相应门内all but o(p²)。指定反向非零仍缺。
+**R1931应用补充：非立方原四条三核的全余类与同g三次秩增长**：[同一R1931 §6](results/R1931-original-three-torsion-cover-and-full-height.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 原F4在本节指一条三核的四次域，F6仍是一条四核的六次域。任意实号的F2→F2F4只用S4中指数三D8传递；第三步须J>1728使两三挠共同S3商的实虚号冲突。下一门为同一实际spin在检测到的同g上的反向非零；只有固定spin/有界导子的矩范围不等于全部原输入。
 
 
 ### 指定p类与大立方完全分裂后的余门
 
-**R2114应用补充：两指定p类、加权Fermat与真实复合完全分裂**：[同母附页](results/R2114-p-primary-ideal-classes-and-weighted-contact.md)。不需匹配或uv平方，原F的H±真P虚单位及两实际理想受两侧2、单1728的2与2+√3、原p深度检测；各完整P阶/中间阶与同域多p积均付。指定指数E|P给logA≤4√(E/P)log(16H)+3log2；E<P迫primitive商整立方部分>H^(5/4)。最高层X*的余质量G*须在L_C L_b或L_C M((P))全裂，log(X*/G*)≤1.5log27+24√(E/P)log(16H)；三真实探针给48/p、6/p、24/p并迫G*>1。任大指数与全部分裂相容仍留。
+**R2114应用补充：两指定p类、加权Fermat与真实复合完全分裂**：[同母附页](results/R2114-p-primary-ideal-classes-and-weighted-contact.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 不再把虚单位的范数一、两类的完整P层检测或大立方所需的真实Frobenius条件留作未付。需继续同一F普通类群的反向上界，或证明原X*不可能把必要质量集中在指定完全分裂集合；Chebotarev允许正密度本身不排给定原参数。没有额外局部探针时也不能把√(E/P)任改成1/p。
 
 
 ### 严格Heegner与固定CM证书后的未排输入
 
-**R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。匹配逆类真阶p^a迫(1−c)Y_H全局p^a可除及每原pole的Y_H局部p^a可除，Tam自动槽与真norm-one约化测试均付。b=140/700/980/4900且u,v>1、全部pole非裂时全p>37排；两rank1以H=Q√−59的基本Heegner指数<10认证Sha_p=0，不用rank1BSD。仍在u,v>1下，任实际CM靶rank r、Sha_p=0且r+t=2/3，原C的p∞Selmer corank恰r+t、Sha有限商零；r+t=2真rank2且Sha_p=0。rank1靶t=1/2时原G在每split惰M pole都须完整P可除。一般变化靶与全部相容局部条件仍留。
+**R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。 已证范围及证明以此完整正文为准；原完整摘要保存在本次逐字档案。
 未出现违反局部可除证书的原点、变化的大CM靶、r+t更大和其他c₄支仍待处理。固定H的指数认证只给这两条rank1曲线；不可把一般Heegner非挠性当作p本原性，也不可把Selmer corank替换真秩。任意基本点的(1−c)可除及Tam自动槽不是反向非消失。
+
+
+### 另一接触的固定点测试后的原输入
+
+**R2112应用补充：另一接触上的同一固定Gaussian点**：[同母附页](results/R2112-fixed-gaussian-point-at-the-other-contact.md)。任实际q≥5|D，两原点约化为B:Y²=X³−12X上的G=(-2,-4)、[i]G；p惰于Qi时局部两槽同阶，p裂时与原p浅槽独立。若实际CM Sel_P循环，则惰p全深、裂p且e>0时每个原q|D的G均须P可除。固定G对全部p>37本原，完整Kummer平移与任有限F=Qζ12阿贝尔分裂层相容，可给单q两个完整P槽；应用仍须q真除原D。旧2+√3单pole机制只作全深组合，不重计。
+同一原D若全部指定G局部可除，或CM Selmer非循环，本测试本身不排曲线。裂Gaussian p而e=0时只保两个真实CM槽的较小阶；一般不能用单槽替代两槽。原D、变动CM秩/Sha与其余c₄支仍在量词内。

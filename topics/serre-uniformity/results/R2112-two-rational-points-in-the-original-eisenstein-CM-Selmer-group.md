@@ -634,3 +634,8 @@ The two specializations also give an independent lower bound free of heights. Le
 ## 应用补充：同一严格极点的基本 Heegner 点与全层正交
 
 完整证明见同母附页[严格Heegner与固定CM消费者](R2112-heegner-strict-pole-consumers.md)。上述真实逆类的全局阶直接强迫原扭上基本Heegner点的全局反不变部分与各严格极点的可除性；固定四CM靶的基本点指数给真实Sha消杀及全P局部正交消费者。最后的奇偶计算还给临界r+t=2/3时原曲线的Selmer corank与Sha有限商；不以corank三冒充真秩三。原正文全部点、饱和秩与二/三下降证明保留。
+
+
+## Further full-depth test at the other original contact
+
+See [the fixed Gaussian point supplement](R2112-fixed-gaussian-point-at-the-other-contact.md) for the complete proof at every q≥5 dividing D. It uses the two actual marked points on this same C, retains the complete original P=p^h, and compares them with the p-local row. Inert Gaussian p gives two equal local elementary divisors; split p uses the two true idempotents. The fixed point is p-primitive for all p>37 and its Kummer translations remain available after any prescribed finite abelian CM splitting conditions. These are necessary tests on the original divisor D; they do not assert a chosen Chebotarev prime belongs to it. The old single-pole 2+sqrt(3) row is only combined at full depth, not recounted.

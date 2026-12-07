@@ -300,3 +300,6 @@
 
 
 **R2112应用补充：严格Heegner、四固定CM靶与全P正交**：[同母附页](results/R2112-heegner-strict-pole-consumers.md)。匹配逆类真阶p^a迫(1−c)Y_H全局p^a可除及每原pole的Y_H局部p^a可除，Tam自动槽与真norm-one约化测试均付。b=140/700/980/4900且u,v>1、全部pole非裂时全p>37排；两rank1以H=Q√−59的基本Heegner指数<10认证Sha_p=0，不用rank1BSD。仍在u,v>1下，任实际CM靶rank r、Sha_p=0且r+t=2/3，原C的p∞Selmer corank恰r+t、Sha有限商零；r+t=2真rank2且Sha_p=0。rank1靶t=1/2时原G在每split惰M pole都须完整P可除。一般变化靶与全部相容局部条件仍留。
+
+
+**R2112应用补充：另一接触上的同一固定Gaussian点**：[同母附页](results/R2112-fixed-gaussian-point-at-the-other-contact.md)。任实际q≥5|D，两原点约化为B:Y²=X³−12X上的G=(-2,-4)、[i]G；p惰于Qi时局部两槽同阶，p裂时与原p浅槽独立。若实际CM Sel_P循环，则惰p全深、裂p且e>0时每个原q|D的G均须P可除。固定G对全部p>37本原，完整Kummer平移与任有限F=Qζ12阿贝尔分裂层相容，可给单q两个完整P槽；应用仍须q真除原D。旧2+√3单pole机制只作全深组合，不重计。
