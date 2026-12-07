@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2114应用补充：两齐次范数、全层缺失数与首层活动素**：[同母附页](results/R2114-two-homogeneous-cyclotomic-norms-and-the-first-active-layer.md)。在 $3\nmid h_p^-$ 或指定全实域普通类群的反不变商为零条件下，任一空本原层迫原端点深度 $d_0\ge\max(d(x),d(y))$；单浅端点取等号。两原范数的真实消项与曲率给单素幂端每分支至多一空，任多极点给明确缺失数。乘积恒等式补首 $p$ 层：单素幂端或唯一浅极点且余深度差至少二时，每个实际层至少一枚准确阶 $p^t$ 或 $2p^t$ 的原活动素，不限总活动支撑。共同 $2^k$ 根的单素幂端有至少 $\max\{h,(k+2)h-2\}$ 枚；类群假设与任大相容支撑继续保留。
+
 - **R2113应用补充：实/虚原二挠号的整个深零尖型包**：[同一R2113](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。同一真极点、同一标架两parity各有≳p^(1/8)非序SC型，每型每个真p²系统承载原Wε_K^e且中央零；实k未歧p、虚k歧p两正号行均单因子双零、真G在F/H至少三/六零。原一包缺失迫log denJ≤p(p−1)/4·log[p(p+1)/(p−1)]及全h(J)≲p²logp，含整J；高阶型失包数乘L∞≲p²logp。真深度≥2或另有更大异常素迫所有SC包出现。完整原角色与格本原性已付，指定正号因子的反向非零仍缺。
 
 - **R2095应用补充：正平方c₄的真模四首脱层与全最高层积**：[同一R2095](results/R2095-an-effective-linear-conductor-bound-at-the-first-dyadic-exit.md)。原负平方模型两点之和无有理半点，真GL₂(Z/4)商为S₄，首脱层总m=2；F=Q∛((u+v)/(u−v))的指定二号有精确范数判别式sf(uv)²。故P²≲Rsf(uv)log⁵(3Rsf(uv))，平方uv时全部极点消失。进一步全正平方c₄的同一P_all²≲ε(R₊W₄)^(1+ε)，W₄只计分母非四倍估值；共M支有效，共I由真二表排。新覆盖是旧可m3/4的共M四次分母支；任大R₊、W₄仍留。

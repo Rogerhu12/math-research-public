@@ -668,3 +668,8 @@ The quotient is a \(q\)-adic unit with the indicated residue, which proves (3). 
 ## 应用补充：每个已达本原层的两个活动素
 
 完整证明见[本原层与全三进深度附页](R2114-primitive-active-primes-at-every-attained-layer.md)。u=x^(p^h)、v=y^(p^h)的两根不同时为三进立方单位时，每个t有准确阶p^t、2p^t的互异活动素；共同2^k根进一步逐层k+2种准确阶。7/13/37实际接触给剩余立方根部分支的独立检测。一般三进深度控制每层估值的最大公三次幂，m>0不转作活动数。完整论证只用整Stickelberger元，无类数限制。任大R及所有相容原输入仍保留，既有全文不改。
+
+
+## 应用补充：双齐次范数与原首层活动
+
+完整证明见[双范数与首层附页](R2114-two-homogeneous-cyclotomic-norms-and-the-first-active-layer.md)。保留明确的相对三类数或原全实类群反不变商条件；原全部已达层有深度必要式、曲率单射与缺失数。两因子恒等式补齐单素幂端及单浅两阶gap端的首层，每层至少一枚准确阶活动素，不限制总支撑大小。类群测试不满足及全部活动相容输入仍留；既有无条件三进层结论不改。

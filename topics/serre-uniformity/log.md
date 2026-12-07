@@ -359,3 +359,11 @@ root全文独审2a22169b4f4673c2578fef28807472ad579ade06/9bee498838179ddb9e927a2
 2026-12-07 19:48:48 UTC，首次API分支更新返回UNKNOWN，未计成功；root立即原生git pull --rebase，19:49:01 UTC成功fast-forward到89bf3edc1ec0158dad2fbee1f7dbbe58bd55579e，完整输出已读，两README diff为空且blob均为已读版。失败树不重放，随后以新鲜守卫走原生重提。
 
 2026-12-07 19:50:19 UTC，本次原生push非快进/失败后立即git pull --rebase成功HEADf33dc36bbf5b5d1538578064c62ce994615c7d8a；根/题README blob均与已读版相同，差异为空。
+
+
+## 2026-12-07 20:07 UTC — R2114两齐次范数与每个实际首层
+
+**R2114应用补充：两齐次范数、全层缺失数与首层活动素**：[同母附页](results/R2114-two-homogeneous-cyclotomic-norms-and-the-first-active-layer.md)。在 $3\nmid h_p^-$ 或指定全实域普通类群的反不变商为零条件下，任一空本原层迫原端点深度 $d_0\ge\max(d(x),d(y))$；单浅端点取等号。两原范数的真实消项与曲率给单素幂端每分支至多一空，任多极点给明确缺失数。乘积恒等式补首 $p$ 层：单素幂端或唯一浅极点且余深度差至少二时，每个实际层至少一枚准确阶 $p^t$ 或 $2p^t$ 的原活动素，不限总活动支撑。共同 $2^k$ 根的单素幂端有至少 $\max\{h,(k+2)h-2\}$ 枚；类群假设与任大相容支撑继续保留。
+Astra-serre-272e3495-20261206：root全文核23,615字符源6be9235f/41831162及Dupuy原条款，补全C₃×C₂类域分解群证明；正文/母稿/五元同写。open/H改写前全文存档，只缩已证摘要，未付量词保留；不扫描原p。
+20:01双actualpull run47758374113/job146931998438完整日志root全读，公HEAD88c3b8db、私6000efa7，三README未变；root原生20:04:43公pull b313ad8a，sparse参数报错后立即20:05:32再pull06900802并核两README空diff。下一双pull≤20:50 UTC。
+2700原125和general125全部范数、general九CM全Sturm已实际根通过；5292前所有N≤2646通过，仅5292最后28轨被OOM，专用Actions补尾，不重跑既证层；绝对目标仍未完成。

@@ -8,6 +8,8 @@
 
 本次继续前逐字全文另见[open-archive-2026-12-07-through-R1931-prime-reverse.md](open-archive-2026-12-07-through-R1931-prime-reverse.md)；只缩短重复的已证摘要，各条未付段逐字保留。
 
+本次整理前全文见[open-archive-2026-12-07-through-R2112-double-chord.md](open-archive-2026-12-07-through-R2112-double-chord.md)；仅压缩两段重复已证摘要，原未付条件保留。
+
 ## 当前必须保留的输入
 
 R2113超尖补充现付实/虚k、同q两parity各p^(1/8)型和全真g的中央零；虚k在p歧的正号支亦有单因子双零及F/H三/六零。原包缺失的整分母系数1/4、全高度含整J及高阶型失包数均已付。仍缺指定原θ的反向非消失：大Δ时每个CM有向旗的θ加权和可能抵消，普通类数平均或升p标记不支付此门。旧小Δ实窗不重计；真深2/另一大p只迫全SC系统承载原点，不消孤立大p。
@@ -123,7 +125,7 @@ R2074新增变化K裸三平的两种整性窗：F≤p^{3/4−ε}或f≤p^{2/3−
 
 ## 最新正式工具与已完成分支
 
-- **R2113**：[固定实域无条件张成与全部原二邻系统中央零](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。任实二次k、任同余群的k型闭轨无条件张成紧模曲线复H₁；固定裂素幂的双截断分别余C^(−1/3+ε)、C^(−1/6+ε)。原J>1728非整S₃二挠，任何同一q首项单位的两parity高阶PS、每个p²或2p² St₂真g，均有L(gWε_K^e,1)=0；p²全双零，真扭G在原F增秩、F/H至少三/六零。不限p|D_k、L′g或辅助角导子；同一g的反奇偶周期、一次全张量降导、四独立奇线和原A_g的AST对数全付。复张成不声称整指数；指定原W的反向非零仍缺，非绝对界。
+- **R2113**：[实域张成与同系统中央零的完整证明](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。全部已证范围保留，指定原因子的反向非零仍缺。
 
 R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界以及有理三挠标记已完成；R2108§6：p11的D⁺整范数与固定整数整除已完成。R2111整n content/高度二择及既有三次域秩包、R2110固定d两幂方程、其余旧覆盖全部保留，完整逐条入口见[结论索引](results.md)与[本次开放档](open-archive-2026-12-07-through-R2112-marked.md)，不重新登记。
 
@@ -213,10 +215,15 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 
 ### 本原层的准确阶与剩余立方层
 
-**R2114应用补充：原每层两号的本原活动素与全部三进深度**：[同母附页](results/R2114-primitive-active-primes-at-every-attained-layer.md)。u=x^(p^h)、v=y^(p^h)且两根不同时±1(mod9)，每层t都有准确阶p^t、2p^t的两个原活动素，共2h互异，R≥∏(2p^t+1)²；另有共同2^k根时每层k+2种准确阶。7/13/37的实际剩余类可检测两根均三进立方的部分支。一般m=min(v₃(x²−1),v₃(y²−1))−1，每个本原层含3^(m+1)不整除原估值的素；m>0不据此计活动。证明用整Stickelberger元和同一半局部三进微分，不假设类数或GRH。
+**R2114本原层与全三进深度**：[完整证明](results/R2114-primitive-active-primes-at-every-attained-layer.md)。已证范围保留；旧摘要见本次全文档。
 两根均三进立方且7/13/37三个原接触检验均平时，仍须给每个本原商真正非立方的输入。全3进深度只限制其最大公3次幂，不消除立方情形。即使所有层活动，任大支撑仍不与原曲线存在矛盾；不能把按h的支撑下界误作全部p的上界。
 
 
 ### 双弦的实际反向输入
 
 [同一双弦证明](results/R2112-two-sides-of-one-horizontal-chord.md)已给两满P及负号第三严格类。仍须在这些指定有理扭上给循环Selmer或严格群消失；几何Sha的精确两槽与可能高秩不构成原p矛盾。
+
+
+### 齐次范数后的剩余立方层
+
+[双范数与首层证明](results/R2114-two-homogeneous-cyclotomic-norms-and-the-first-active-layer.md)已在明确类群条件下支付每层准确阶的首层消费者及缺失数，包含单素幂端和单浅两阶gap的任多极点。仍须处理类群测试不满足、其余相消深度以及全部准确阶已出现的任大支撑；不得删去这些原输入，也不得把条件性活动结论当绝对界。
