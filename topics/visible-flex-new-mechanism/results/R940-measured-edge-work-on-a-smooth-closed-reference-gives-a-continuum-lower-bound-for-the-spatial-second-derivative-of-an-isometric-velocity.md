@@ -57,3 +57,35 @@ $$
 The numerical comparison on the entire $q=1.075$ cap used **47773010246 / 146473612488**, 10,905 free vertices, 21,231 faces and 1,280 genuine analytic hard anchors. The 577 cut vertices remained free; their largest displacement from the analytic boundary is $.001839539$. The coarse 378-free-point minimax linear program attained $9.1402168$. For the 1,149- and 3,636-free-point graphs the stored-weight lower prices, conditional on the exact listed locations, were $30.5075$ and $98.5780$. The first uncertainty estimate, which paid location errors at each force instead of per edge, retained $29.3737$ and $80.0136$ at free-location tolerance $10^{-5}$ and returned zero at tolerance $.002$. The finest single-triangulation fit gave RMS normalized chord work $.0042472$ at the cost of free speeds up to $4985.76$. The original finite Wells body has yet to place the whole analytic hard disk on its physical zero set. These listed-point estimates consequently do not certify those positive numerical lower bounds on that original continuous body.
 
 [Complete registered graph kernel](../scripts/r940_project_the_analytic_waist_velocity_on_two_entire_free_caps_and_measure_the_work_of_the_unbalanced_edge_stress.py) · [Enneper configuration](../computations/r940-full-real-smaller-enneper-cap-physical-first-velocity-20261207.json) · [Directed arithmetic for true registered feet and velocities](../scripts/r940_certify_chord_work_on_a_fixed_smooth_closed_cap_with_registered_position_and_hard_velocity_errors.py). The Enneper artifact is 16039945283, 1,503,670 bytes, SHA-256 **39d7ae34e9529d8746938fbd634c04b709a6a2e867c7dbbd85fdb9de59b48776**.
+
+## Finite times and continuous paths
+
+**Proved for the exact common metric.** The work price imposes a curvature-variation rate even on a family without a time derivative. For $t>0$ define
+
+$$
+V_t=(F_t-F_0)/t,\qquad C_t=\|\nabla_g^2 V_t\|_{\rm op},\qquad
+\bar F_t=(F_0+F_t)/2 .
+$$
+
+Suppose both endpoint surfaces have the same metric $g$ and absolute principal curvature at most $B$. The midpoint map need not be an immersion. Algebra gives $\operatorname{sym}(d\bar F_t^\top dV_t)=0$. Along each unit $g$-geodesic, the two endpoint accelerations have norms at most $B$, so their average has the same bound. The double-integral argument therefore gives $|\Delta\bar F_t\cdot\Delta V_t|\le BC_t h_e^4/12$. Express the midpoint chord using the initial chord to obtain
+
+$$
+ \left|\Delta F_0\cdot\Delta V_t+\frac t2|\Delta V_t|^2\right|
+ \le B C_t h_e^4/12 .
+$$
+
+The preceding registered work inequality remains valid with the hard velocities replaced by their actual secants, the constants $V_H,G_H$ bounding those secants and their hard spatial differential, and with an additional right-hand term
+
+$$
+ \frac t2\sum_{e=ij}|w_e| h_e^2
+ [G_H+C_t(\min(D_i,D_j)+h_e/2)]^2 .
+$$
+
+This is a scalar quadratic inequality for the nonnegative $C_t$ and can be inverted monotonically. If the known hard motion has a spatially $C^1$ first speed at zero, any lower bound obtained from the first-speed work formula also gives
+
+$$
+ \liminf_{t\downarrow0}
+ \frac{\|\mathrm{II}_t N_t-\mathrm{II}_0 N_0\|_{\rm op}}{t}\ \ge C_{\rm work}.
+$$
+
+Indeed $\nabla^2_gF_t=\mathrm{II}_t N_t$ on a true isometric immersion. Along any sequence with bounded $C_t$, the additional term tends to zero and the registered hard secant work tends to the first-speed hard work. Sequences with unbounded liminf satisfy the lower estimate directly. Only the prescribed hard motion is assumed differentiable. The estimated quantity refers to the common material metric and the imposed world motion of its hard points. A finite positive lower bound gives required bending variation; it does not rule out a more rapidly varying family.
