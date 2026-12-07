@@ -478,3 +478,30 @@ Regenerate either full numerical family from the repository root with Python3.12
     done
 
 Use the entire original six-stage, three frozen-level, three refit and 69-phase terminal budget. This review did not rerun the numerical experiment or copy runtime arrays into Git. It preserves the complete mathematical/source inputs and actual finished failure. Run145's preceding cap-and-rim deletion actually committed as 4f658effc1c3bebf551fc6ff4dcf77f0affa03a8 after its full retention note d7d05b7424aa1f168f5e5aaf9714f523a3f2cc7d.
+
+## Run146 signed-sheets: remaining completed derived observation
+
+The remaining signed-sheets observation is `notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json`, 61163 bytes, Git blob `3b5e0ed23ec93f1e93900b199b7861f6f2a8cb45`, SHA256 `5b494644b562d8a433c5e09c6d9b4aed77424478ecfb329154745d0df9328287`. The exact pre-retirement recovery commit is `e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a`. This section records a completed original run; no new scientific rerun is asserted.
+
+Its request is the same retained 18298-byte `computations/run146-r1155-neutral-rail-request.json`, SHA256 `ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060`, and original source commit `10ecbad76a9e29bce0039d08d772eb194cc70ed8`. Its complete twelve-role source binding is exactly equal, path by path and length/Git/SHA256 by length/Git/SHA256, to the 121450-byte Run146 closure printed above. All twelve sources and the literal parameters remain independent files in the current tree. Their current Git object identities, together with this observation, were checked against that recovery commit and all thirteen matched. No additional frozen field, private artifact, fitted array or unknown tail is an input to this replay.
+
+Use the full Run146 cold-source instructions above with family `signed-sheets`; the actual scientific command was Python 3.12.14, `-u scripts/resume_20261130/r1155_run146_neutral_rail.py --parameters computations/run146-r1155-neutral-rail-parameters.json --family signed-sheets --out LARGER_OUTPUT_DIRECTORY`, from the topic tree. NumPy 2.2.6 and SciPy 1.15.3 were returned, with four logical CPUs and affinity [0,1,2,3]. The complete request and parameter JSON supply every stage, sampling level, seed and iteration budget; they are retained, not replaced by this command synopsis.
+
+The original Actions run is 46414563513, attempt 1, signed-sheets matrix job. PID 3459 started at 2026-11-30 12:01:33 UTC and returned code 0 at 13:33:52 UTC. All six requested stages returned complete with empty errors:
+
+| Stage | Accepted / attempted | Requested phases | Doubled-grid Gram |
+|---:|---:|---:|---:|
+| 0 | 5/5 | 11 | 0.3913480676445774 |
+| 1 | 5/5 | 11 | 0.39107724806844557 |
+| 2 | 5/5 | 11 | 0.3910862017211776 |
+| 3 | 0/6 | 17 | 0.3911000165818044 |
+| 4 | 0/8 | 33 | 0.3910862017211776 |
+| 5 | 0/10 | 65 | 0.3911059350477755 |
+
+The last three zero-acceptance stages still executed their full 6/8/10 budgets. The unchanged original target is SHA256 `ff1fa8175c068f00dfe5570b3c41be1f77e1dc4e61a1fee08e6f052c240f8b8d`, with original field word `90a4828f678baf8f381464a19609f5624a73c0447938c1c4863b50eaa0a05d78`. The three complete frozen checks have 17/33/65 phases in both actual grids and doubled Gram .3910862017211776, .39110464192856254 and .3911042830908593. The three fixed-target refits execute 6/8/10 steps, accept 2/2/2, and return doubled Gram .3908321948231115, .3905822246996166 and .39063287756852866. Every error list is empty.
+
+The final selection is `fixed-metric-refit-02`. All 69 requested phases, 69 geometry reports, 69 detail files and seven requested meshes returned. Each mesh's independently retained raw PLY byte count, SHA256 and little-endian vertex SHA256 agrees with its index. Both terminal error lists are empty. The doubled terminal maxima are Gram .3906338380949842, absolute principal curvature 2.3893935370393087, ordered inverse 1.5165293220546978, material held ratio .17748444145009795 and ball shortfall at radius .865 equal to .000018669042996855012. The maximum sampled diameter is 8.610517091852683. These are finite measurements with an explicit large metric failure; they supply no continuum completion.
+
+The 23827-byte `family-return.json` has SHA256 `33180f6a303acec36c7a10f4ca983a0cc786de0e30d429cb9362949ee7d829b1`. Its final 13713-coefficient word is `d0a28231e1e197216aa39fdafe44ffd6976f8cbf6b26ddaf20cdc7cfec34c70d`, final NPZ SHA256 `3fa97c6238449491a2d05ee5f18db0333e711361b4a8319ecb9bdd05f944fb5b`. The original complete 229899-byte stdout/stderr identity is `653487a89beb9646573792567b6ab1eb47f272fcf981eb4a8084d78312e31dc1`; its 274 scalar lines and complete terminal receipt were reported. The 58586-byte terminal receipt has SHA256 `9726ef42c9aaa36ed7dcd5a57ec7e441ab2e45a204270fc6b42911b887ded7db`.
+
+For byte-for-byte restoration of this derived observation, run `git show e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a:topics/visible-flex-larger-amplitude/notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json` and check the byte count and SHA256 above. The independent current source/parameter closure remains available for scientific reproduction. Unknown and unfinished observations, including the previously listed Run13/14 cases, remain untouched.

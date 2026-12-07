@@ -7,7 +7,7 @@
 ## 同步与完整历史
 
 两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
-[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/1243faaeb35bc2a2e254a6a269427cabeadab7af/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部原源、旧结论、失败/未知尾、历次pull/read与NFF/盘满/tmpfs失效责任。最近活动部分克隆/tmp/larger-native-2313/public-work，helper同父目录retry_push.py；持久原副本及active/native/git-before-tmp-2302备份保留。23:14实际pull/read eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b，后续最新在页末，三规空差；每次pull立即检查、至少每小时一次。R1400盘满空版cc76已38ad完整修复9702B。API保全不冒pull，不删他人内容。
+[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/1243faaeb35bc2a2e254a6a269427cabeadab7af/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部原源、旧结论、失败/未知尾、历次pull/read与NFF/盘满/tmpfs失效责任。最近活动部分克隆active/native/public-2330，helper为active/retry_push_2330.py；持久原副本及active/native/git-before-tmp-2302备份保留。23:14实际pull/read eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b，后续最新在页末，三规空差；每次pull立即检查、至少每小时一次。R1400盘满空版cc76已38ad完整修复9702B。API保全不冒pull，不删他人内容。
 [当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)及上述固定H共同保全历史导航。
 
 ## 已付的新数学输入
@@ -47,7 +47,7 @@ R1377闭宏/像变/reach但G.003807；R1381宏精确开带有768边界边；R136
 
 ## 数据与保全
 
-[完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146两份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
-在4f658eff由完整非递归树差精确计本题199928231B；其后仅Run146保全6559B和两删除120063B，ac3088cf为199814727B。新源继续计预算；不存派生数组、不切块、不改历史。
+[完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146两份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146前两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
+在4f658eff由完整非递归树差精确计本题199928231B；其后仅Run146保全6559B和两删除120063B，ac3088cf为199814727B。Run146剩余signed-sheets已核完整源/六阶段/三冻结/三refit/69末审/7mesh并写保全，下一提交退其61163B派生观察。新源计预算，不存派生数组、不切块、不改历史。
 
-恢复后实际pull/read（每次立即比较三规）：`86d58a80ff684b865ab76cf1c7b7cdd5073e9853`、`6694515be86c97c843a973d7958f19dbc4e32f37`、`fd17ac2e61b69476651ad3ae056fcbcdbc957feb`、`19fa92eb155e2572f5400edb551feb2e7bf12139`、根 `3254741194eed70eb5c8ff2e6c9efe412548af51`，global独立 `9a062c13517f1725cf58b1ceee52d0348a20d7bd`。均空差；此前完整逐次链见上述1243faae固定H。
+恢复后实际pull/read（每次立即比较三规）：`3b73423905b33435230148a816bb058199ebcd23`、`86d58a80ff684b865ab76cf1c7b7cdd5073e9853`、`6694515be86c97c843a973d7958f19dbc4e32f37`、`fd17ac2e61b69476651ad3ae056fcbcdbc957feb`、`19fa92eb155e2572f5400edb551feb2e7bf12139`、根 `3254741194eed70eb5c8ff2e6c9efe412548af51`，global独立 `9a062c13517f1725cf58b1ceee52d0348a20d7bd`。均空差；此前完整逐次链见上述1243faae固定H。
