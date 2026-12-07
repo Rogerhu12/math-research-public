@@ -1,0 +1,38 @@
+name: Price the actual upper shoulder of the high single-port spindle
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/price-the-complete-high-single-port-spindle-and-its-true-material-edges.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_graphical_single_high_port_spindle_and_its_real_time_two_jets_over_the_stationary_oval.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore numerical arrays
+        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
+      - name: Evaluate the actual full geometric fields and both independent layouts
+        run: |
+          source_path=topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_complete_graphical_single_high_port_spindle_and_its_real_time_two_jets_over_the_stationary_oval.py
+          test "$(git hash-object "$source_path")" = "15f6bf6fefe59dc2cba3d4e01e6c9f6a2721f319"
+          python "$source_path" result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-single-high-port-world-six-jets-and-true-static-oval
+          path: result/
+          retention-days: 14
