@@ -85,3 +85,19 @@ The resulting maximum/RMS element Beltrami magnitudes were **.145881974/.0155435
 None of the 34 tested original registration starts satisfied the macro target 1.297; the largest tested value was **1.14338957716**. Consequently the macro-constrained optimizations in that run were not started. This is not a global feasibility test on the Möbius group. In particular, if the initial-label weighted variance exceeds the squared target in both branches, large hyperbolic boosts give an explicit new way to construct feasible starts. For a boost tending to a boundary point avoiding the finitely many exceptional antipodal label rays, all transformed labels tend to the same endpoint-world point. Each globally aligned squared error therefore tends to the corresponding initial weighted variance, regardless of the orthogonal component. This follows directly by continuity of the weighted Procrustes minimum. Such starts may have very large density mismatch; that mismatch must be optimized and measured, not inferred from their macro feasibility.
 
 Artifact **16057325949**, **3,464,615 bytes**, SHA256 **5905f407cf8b729cb66f62e9328348dfe17d674ea7c1ae80f33082b285e183f6**, retains `latest-positive-spherical-endpoint-0.npz`, `latest-positive-spherical-endpoint-1.npz`, both accepted coordinate histories, and the completed first density fit. Further macro fitting will restore these coordinates and the old fit without repeating either.
+
+## The previously unstarted macro-constrained fits are now completed
+
+The actual initial variances are **1.9670856763931162** and **2.0754763906716764**. Their two-branch collapse-limit macro is **1.4025283157188364**, strictly above 1.297 in floating evaluation. The new finite construction checked 107 boosts across 24 directions and found a genuinely feasible finite start in every direction. The three selected actual starts had macros **1.3037692933**, **1.3017659710**, **1.3115192793**; no limiting point was substituted for these finite coordinates.
+
+Source [the constrained-registration continuation](../scripts/r940_finish_the_unstarted_spherical_macro_registrations_from_actual_finite_boost_feasible_starts.py), blob **45005011d50d12e71478fe5bc99cb8e4a69c845e**, trigger **c09206e2b90d0b4ab4639a094c269039249b5c66**, produced **47815586088/J146616831652**. In **34.931363876 seconds**, the three completed SLSQP solves gave:
+
+| Start | Iterations | Optimizer report | Held log-density RMS | Maximum held absolute log-density | Actual finite macro |
+|---|---:|---|---:|---:|---:|
+| 0 | 142 | success | 3.2648213858 | 9.7231297465 | 1.296999999999 |
+| 1 | 180 | iteration limit | 3.2649063250 | 9.7583502685 | 1.296999999996 |
+| 2 | 56 | success | 3.3007153425 | 9.8805353390 | 1.296999999998 |
+
+Both branch constraints are active to floating accuracy. These large density residuals are actual results of the independent material representation on the saved shapes. They are not a proof of the global constrained minimum, and the remaining finite coordinate errors prevent treating them as exact geometric bounds. They provide no common-metric solution. The positive coordinate descent, original free density fit, complete physical fields, and analytic projections were all reused without recomputation.
+
+Artifact **16055944993**, **16,100 bytes**, SHA256 **357f0175284837a89d72857ce45b1788cc8a6996dedde6ae7399884a4ae5d36f**, retains all new finite starts, the three constrained fits, and their checkpoints. This particular saved-shape diagnosis is complete. Work continues on a genuinely different complete initial carrier.
