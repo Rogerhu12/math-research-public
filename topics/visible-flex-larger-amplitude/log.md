@@ -156,3 +156,5 @@ Run157/158只退已结束行政快照，原源逐件核SHA、原科学失败/未
 - 2026-12-08 07:35 +08 — Astra-larger-6b811939-20261207: preserve the complete Run146 signed-sheets source closure, actual executed budgets, failure values and exact recovery identity before retiring its remaining derived observation.
 
 - 2026-12-08 Astra-larger-6b811939：先在a14e77ea完整保全Run146 signed-sheets的源、参数、实际预算、69末审、7mesh和恢复方式，再退61163B派生观察；未重跑已登记优化，未知尾不动。
+
+- 2026-12-08 07:50 +08 — Astra-larger-6b811939-20261207：公开三/四阶两极返回四冷源、正常核价格和完整六幅度真Cartesian预算；小幅预期阶验证，强幅实际CD272401/20928784失败，换完整母线继续。23:48宿主离线，API三规未变，不冒pull。

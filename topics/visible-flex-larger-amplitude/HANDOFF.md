@@ -7,7 +7,7 @@
 ## 同步与完整历史
 
 两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
-[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/a14e77ea4e961d6503a245483ab10a9d4eccc1bc/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部原源、旧结论、失败/未知尾、历次pull/read与NFF/盘满/tmpfs失效责任。最近活动部分克隆active/native/public-2330，helper为active/retry_push_2330.py；持久原副本及active/native/git-before-tmp-2302备份保留。23:14实际pull/read eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b，后续最新在页末，三规空差；每次pull立即检查、至少每小时一次。R1400盘满空版cc76已38ad完整修复9702B。API保全不冒pull，不删他人内容。
+[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/12b9f7ef8391dcdc155fc3b92304491e953635d4/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部原源、旧结论、失败/未知尾、历次pull/read与NFF/盘满/tmpfs失效责任。最近活动部分克隆active/native/public-2330，helper为active/retry_push_2330.py；持久原副本及active/native/git-before-tmp-2302备份保留。23:14实际pull/read eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b，后续最新在页末，三规空差；每次pull立即检查、至少每小时一次。R1400盘满空版cc76已38ad完整修复9702B。API保全不冒pull，不删他人内容。
 [当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)及上述固定H共同保全历史导航。
 
 ## 已付的新数学输入
@@ -31,23 +31,21 @@
 
 [真正两极帽的完整stage1–4](notes/2026-12-08-c3-cartesian-whole-design-through-genuine-poles.md)及六冷源已付：22/27/20/22接受步，forced k6与真极帽全2jet，最密同体G=.07209360、七标.20768236D、CD9.68324。
 [延拓stage5/6及三冷源](notes/2026-12-08-c3-prolonged-cartesian-design-and-actual-gauss-rows.md)已全公开：631控、6/6/6再4步，零冷重算逐字复现。独立N640/Q128同一真闭XYZ的stage6 G=.04717315、C2.69858194、D样本3.58931919、七标.20785809D、CD9.68607、普通支持>.54697；真K残差峰3.97916。真极盘近machine只属各自开盘。连续几何证、ppm、固定g原精度和像变仍欠，不移借别体；裸phase同像。
+[三/四阶完整返回与四冷源](notes/2026-12-08-c3-third-fourth-return-full-worlds.md)已公开：三阶小幅Gram按ε⁴、四阶按ε⁵下降，强幅ε=.15实CD272401/20928784且支持为负。旧三阶价−123.80775要求单bump系数109.6069，正常核给更一般紧支撑mean的物理必要价；两端返回消失未控制内场，改造完整母线继续，不原样叠更高阶。
+
 完整II/Gauss与真XYZ两组继续联立：冻结北界退正纬、原负袖全部释放为内部物面；whole-S²标量H消Codazzi和两极正则，完整Gauss及新世界几何仍未解。单Gauss拟合可掉宏幅，必须同时约束同一闭XYZ的材料标、C/D/支持。
 
 [R1399](results/R1399-radial-jet-lock-above-a-square-root-second-form-modulus.md)在完整共享2jet渐近口证明 |ΔK|≤C(√sω+ω²+s²)，故ω=o(√s)锁K′，一般C²未排。全jet锁只在两边II足够单侧光滑时成立；裸C²只直接给共有R,p,K。光滑g本身不保证II光滑。一般C²特征边界层未排，不能把有限光滑Fourier失败提升为C²不可能。当前仍优先正纬释放的光滑整域构造。
 
 δE仍须真实握口，裸q相移始终同像。姐妹R473给D3真平开握，但外完整Cauchy/姿态只近似O(ρ³)，需同一闭receiver稳定返回或重新解完整体。一个真平握配不共面的非C²,¹四微标可用R1235/1370证小非零像差；宏δmat可在另一个时刻取。先完成兼容静态body，再在同体付握口、全时间法管和原精度。
 
-## 已登记的其他完整预算
+## 已登记预算与继续责任
 
-[固定g平握门与全帽](notes/2026-12-08-gated-flat-disk-and-analytic-cartesian-refinement.md)已公开全部源。E★8→11→14真G9.13984e−11→4.70458e−11→4.59078e−11，仍未原容差；原两次137仍记。近脐整帽J15真G9.55e−9。旧单roll全域3.48673ppm，指数平端相容与全角尾未付，不缩门掩盖固有缺陷。普通正盘另一个同g J17/19/21真G3.91e−10/5.60e−11/5.53e−12已到原容差，不能转给旧桥。
-R1392是同rim三数据正脐帽及局部D2同g小族；R1393只排指定凸平核正桥；R1394只给指定负rim的Smyth浸入盘与spin限制。完整证明、源及未付条件沿各结果和固定H保留。
-
-[25bc固定H](https://github.com/Rogerhu12/math-research-public/blob/25bc6a9d86e3392a19f6c40ba474c0c00b4e8914/topics/visible-flex-larger-amplitude/HANDOFF.md)及原正文保全部早期完整输入。47844979943末G2.645e−8、CD8.71672、材料.127135D；47850226418两字材料.150661/.152015D、G.0002139/.0005813；47865115063完整12尝试/9接受/8world/末帽Newton失败，物理范数.791279、全尾.438136，均不原样重跑。
-R1377闭宏/像变/reach但G.003807；R1381宏精确开带有768边界边；R1365闭ppm厚体材料仅.132–.155D且同像；R1373–76同ce3/e75真全时ppm/reach/像变但材料<.01015D，整个g冻结47815944627三pass2.75e−10未到原容差。R1391统一尾假设仍欠；有限网不代证。真实脚点47847119639、34JSON和R373仍未闭。所有未知尾、未解原句与编号责任沿固定H/GAPS，不因换新对象被抹掉。
+固定E★全14阶G4.59078e−11、普通正盘另一同g21阶5.53e−12、R1392–94适用范围、旧47844979943/47850226418/47865115063完整预算，以及R1377/R1381/R1365/R1373–76均见上述12b9f7ef固定H与原notes；其中没有同时满足宏幅、厚度、全闭和原容差的同一族。R1391统一尾、47847119639真脚点/34JSON/R373和所有未知科学尾继续保留，已登记结论不原样重跑。
 
 ## 数据与保全
 
 [完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146三份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146前两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
-在4f658eff由完整非递归树差精确计本题199928231B；其后仅Run146保全6559B和两删除120063B，ac3088cf为199814727B。Run146 signed-sheets全部源/六阶段/三冻结/三refit/69末审/7mesh已在a14e77ea完整保全后，退其61163B派生观察；原完整报告在e71a6cf1逐字可恢复。新源计预算，不存派生数组、不切块、不改历史。
+12b9f7ef由已核72ac6e71基准及全部13路径blob字节差精确计本题199910446B、余89554B。Run146 signed-sheets全部源/六阶段/三冻结/三refit/69末审/7mesh已在a14e77ea完整保全后，退其61163B派生观察；原完整报告在e71a6cf1逐字可恢复。新源计预算，不存派生数组、不切块、不改历史。
 
-恢复后实际pull/read（每次立即比较三规）：`f72834a421bd322d7887972c8b84d6ccdc3f220e`、`e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a`（持久部分克隆恢复后）、`3b73423905b33435230148a816bb058199ebcd23`。均空差；此前完整逐次链及global独立读见上述a14e77ea固定H。
+恢复后实际pull/read（每次立即比较三规）：`f72834a421bd322d7887972c8b84d6ccdc3f220e`、`e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a`（持久部分克隆恢复后）、`3b73423905b33435230148a816bb058199ebcd23`。均空差；此前完整逐次链及global独立读见上述12b9f7ef固定H。23:48 UTC宿主transport断开，CLI尚不可创建；API读16b375bf00a2ec57bb4d4271464c56d455c8facf三规相同，不冒actual pull，原生恢复后补拉。
