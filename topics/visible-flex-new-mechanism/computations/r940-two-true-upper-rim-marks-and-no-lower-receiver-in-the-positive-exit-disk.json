@@ -1,0 +1,17 @@
+{
+  "source": "5d7fefe7959e68c99f5a2350bc84ab75ceb33820",
+  "mother_artifact": 16028133488,
+  "mother_sha256": "e4fcd019020a7d0169822c74bf8c80695e320371d6ffa92ed4721c569a1f7919",
+  "rational_bootstrap": [
+    "7/25",
+    "8/25"
+  ],
+  "frozen_indices": [
+    128,
+    256
+  ],
+  "P": [
+    223,
+    100
+  ]
+}
