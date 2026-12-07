@@ -1,6 +1,6 @@
 {
   "sources": {
-    "measure.py": "d26165bdeafef829d46e9c519cae4686ffd47ee1",
+    "measure.py": "506589d206ebed3833018f8d371f531705200f84",
     "power.cpp": "a116607505f4b3fa97ce2ff8b46d3004d27c73ab",
     "checked-power.py": "9e0dace9dccb2c39e7a9029f0d4fd971eeb99717"
   },
@@ -17,5 +17,9 @@
     590000,
     593719,
     600000
-  ]
+  ],
+  "prior_world": {
+    "id": 16049280105,
+    "sha256": "fa5cd387b510e154f0fcfb29636ff2ab8c7c05fbe1d35d5ef182a47b49157f70"
+  }
 }
