@@ -1,5 +1,5 @@
 {
-  "source": "ec4e83c431a5f9fadf62ba655e796112ac5686bd",
+  "source": "e87a64b0d395529759ad40f6423d222e807dbc41",
   "charts": "342c7dcb84d7ef3ae5165f31459074a95580b35f",
   "harmonic": "49d87d6d241d9c272129921ca9b4eea4cdc544a6",
   "full_hard_trajectories": "unchanged",
@@ -10,5 +10,6 @@
   "independent_prices": [
     "four massive boundary matrices",
     "real two jets"
-  ]
+  ],
+  "prior_failure": "mesh ring tensor was passed to triangle assembly before the first parameter was evaluated"
 }
