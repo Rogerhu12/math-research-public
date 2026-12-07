@@ -1,0 +1,58 @@
+name: Two larger radii for the same two certified positive hard components
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-positive-eccentric-physical-hard-radii-385-and-390-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - {r: 385000, m: bare, j: 0}
+          - {r: 385000, m: bare, j: 1}
+          - {r: 385000, m: bare, j: 2}
+          - {r: 385000, m: bare, j: 3}
+          - {r: 385000, m: opposite, j: 0}
+          - {r: 385000, m: opposite, j: 1}
+          - {r: 385000, m: opposite, j: 2}
+          - {r: 385000, m: opposite, j: 3}
+          - {r: 390000, m: bare, j: 0}
+          - {r: 390000, m: bare, j: 1}
+          - {r: 390000, m: bare, j: 2}
+          - {r: 390000, m: bare, j: 3}
+          - {r: 390000, m: opposite, j: 0}
+          - {r: 390000, m: opposite, j: 1}
+          - {r: 390000, m: opposite, j: 2}
+          - {r: 390000, m: opposite, j: 3}
+          - {r: 390000, m: cross, j: 0}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy python-flint numba
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47750499099
+          github-token: ${{ github.token }}
+          path: old
+      - if: matrix.m == 'cross'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 47759105717
+          name: full-positive-receiver-directed-2
+          github-token: ${{ github.token }}
+          path: old/lower
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_reprice_the_existing_positive_donor_ranges_at_stronger_radii_using_axiswise_world_boxes.py old output ${{ matrix.r }} ${{ matrix.m }} ${{ matrix.j }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unchanged-two-hard-disks-${{ matrix.r }}-${{ matrix.m }}-${{ matrix.j }}
+          path: output
