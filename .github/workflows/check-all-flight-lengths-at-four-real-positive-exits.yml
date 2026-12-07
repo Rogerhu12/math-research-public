@@ -1,0 +1,36 @@
+name: Check all two-ended flight lengths on four actual positive-exit disks
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-continuous-two-flight-lengths-on-four-positive-outlets-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1, 2, 3]
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy numba
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47765585596
+          name: donor-new-unconstrained-flight-search-${{ matrix.group }}
+          github-token: ${{ github.token }}
+          path: old
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_test_all_two_ended_flight_lengths_on_the_real_new_positive_outlets_before_constructing_a_closure.py old out ${{ matrix.group }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-all-length-prices-${{ matrix.group }}
+          path: out
