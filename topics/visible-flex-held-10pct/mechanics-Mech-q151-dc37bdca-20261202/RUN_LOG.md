@@ -160,3 +160,6 @@ R103实际公开／私有main拉取于06:49:30.207405／06:49:33.334043 UTC完�
 334的125°单点已于07:03:59 UTC进入物理计算（运行47768057529、job146457800114）。335独立读取原314档中110／115／120°三件已完成比较，调用已验334的原指针与摘录函数，新增平衡、材料积分和面采样均为零。只为分清三源驻定与逐量2%判断；原603控制及全部载荷峰保持原值。[读取作业](parameters/read_H060_fixed_free_original_material_and_surface_differences_at_110_115_and_120_4f20805d_job.json)。
 
 R104实际公开／私有main拉取完成于07:19:39.730318／07:19:46.221955 UTC，三README对象未变。[原1548字节记录](results/runs/47761635857/extension-3-rules-refresh/output/rules.json) SHA `0f288cde090f069853d4c29be2e18378e0ddcaa86db49a3a7f2351394dc51c86`，运行47761635857／3、job146464511673；原1700字节清单SHA `838cc0c4789bb66ee0eb8e6ac3d2201491672513c295cfc480e0c04a48c3dd0c`。根遇07:21:34 API限流后，使用另一代理此前已取的完整两原件核字节与SHA，未重复请求。
+
+
+335实际纯读取于07:34:34–07:34:39 UTC完成，原三表23487字节、SHA `f9fc846fb5883f73d9c453d02004100c9b1b4e900505741b15243576bf4b4b7d`，运行47772134097／1、job146470882927、源2c806e5439a22461104c150f8487df5789df5d4e；发布于07:35:27完成。根与独立复核重算186个原比较元组的绝差与非零相对差：源96项通过，24项零分母绝差为0；面网66项通过。源／面网最大差.55877384%／.34493260%。[完整原件](results/runs/47772134097/extension-1-read-H060-fixed-free-110-115-120-original-material-and-surface-differences/output/H060_110_115_120_original_material_and_surface_differences.json) · [能量、三面峰与适用精度](notes/held_and_free_shell_final_comparisons_4f20805d.md)。125°仍在原334求解，未计为第604点。另明确Q3原轨迹在初段0–2.5°内没有已读的更细加载序列，未以四非零角的hc外推该区间。
