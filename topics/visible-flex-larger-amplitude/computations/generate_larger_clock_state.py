@@ -14,14 +14,18 @@ from larger_clock_normal_input import NormalClock, normal_seed
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('input')
-    p.add_argument('--kind',choices=['normal','jet'],default='normal')
+    p.add_argument('--kind',choices=['normal','jet','symmetric'],default='normal')
     p.add_argument('--ns',type=int,default=96)
     p.add_argument('--nq',type=int,default=4)
     p.add_argument('--nt',type=int,default=1)
     p.add_argument('--amplitude',type=float,default=.01)
     p.add_argument('--out',type=Path,required=True)
     a=p.parse_args()
-    if a.kind=='jet':
+    if a.kind=='symmetric':
+        from larger_clock_symmetric_jet import SymmetricJetClock, projection_check
+        projection_check()
+        cls=SymmetricJetClock
+    elif a.kind=='jet':
         from larger_clock_material_jet import JetClock, projection_check
         projection_check()
         cls=JetClock

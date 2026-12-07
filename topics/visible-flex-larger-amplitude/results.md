@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1373](results/R1373-a-complete-clock-with-certified-uniform-ppm-metric.md)：**已证同一完整有限钟的全域共同度量误差**：实际ce3…闭解析环面电影对同一canonical e75…度量全点全时Gram<7.56243e−7；root独立2048盒核得8.32110e−7，目标全域λmin≥.061460359610790且完整Isom有限。当前物面全时浸入；宏幅、全reach及原容差精化未付。给全冷输入、精确系数/连续盒核及真正冻结整个g的后续求解器。
+
 - [R1372](results/R1372-certified-eight-label-budget-for-mirrored-strong-caps.md)：**已证同强帽八标预算**：精确R1368帽及其c≥.806平镜副本在四分材料相移下，全E3八标minimax>.79730462346330；真闭延拓若D≤3.555即可得>.2242D，无需腰椭圆承担宏幅。两真实射线高度用原有向核新积分，根独立实跑；共同g闭肩、全体reach/像变仍未付。
 
 - [R1371](results/R1371-a-positive-clock-target-with-finite-intrinsic-isometry.md)：**已证指定目标度量**：真实normal初态的完整共振加复钉参考g全域λmin≥.061224701；在(π/6,π/8)的曲率标量Jacobian严格落于(.71856631706610,.71856631706611)，故完整Isom(g)有限。全冷源及有理核，未证明闭体等距实现、宏幅或reach。

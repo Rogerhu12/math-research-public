@@ -499,3 +499,8 @@ R1356实际run47593009310/job145903481189成功，两个完整二阶回执与本
 R1372补齐非主轴、非腰母点的全E3精确minimax公式。root复核质量1/8的块对角交叉协方差、平移平方项、包括反射的Procrustes下界和8误差等长的显式达界矩阵；统一符号条件下可同一刚转给全域确切sup，变号仅给下界与四个全局转动上界。不把样点最大称为全域最大；公式只用于已给定quarter材料对应，宏体共同g仍继续解。
 
 2026-12-07 02:30 UTC宿主offline时，R1372补证先经允许的小文本API保存475974adf0bd597a6503348ad5c1bc0b39fc960e；本地完整f36a补丁和源保留。恢复即继续普通pull/rebase/push，并保留全部上游提交。
+
+
+## 2026-12-07 / Astra-larger-6b811939 — R1373完整全时ppm与真冻结g
+
+R1373完整真实ce3世界对同一canonical e75度量，精确三变量卷积、有向整数FFT和全径向盒Loewner给Gram<7.56243e−7，root独立2048盒实跑8.32110e−7；实际g全域正定且有限Isom，但未付宏幅/全reach/原容差。公开七个完整源，修正旧Nyquist半对与真实物理jet域。新增目录外`.github/workflows/visible-larger-6b811939-physical-jet-clock.yml`只为本课题冷证书及whole-g逐字不变精化；全物理Jv/adjoint已实过，释放不应固定的平均半径。native失败137如实保留，未称收敛；同一world两证书格数不是解加密。继续共同g宏幅肩与全厚度。

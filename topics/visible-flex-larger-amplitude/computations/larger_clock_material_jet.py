@@ -21,6 +21,14 @@ class JetClock(FastClock):
         if ns < 2 or nq < 4:
             raise ValueError('The full cubic seed and fourth jet require ns>=2,nq>=4')
         self.orders = [(a,b) for a in range(5) for b in range(5-a)]
+        # The true quadratic Gram has these exact bandwidths. In particular,
+        # exclude the unpaired time Nyquist bin on an even oversampling grid;
+        # keeping only half of a conjugate Nyquist pair is not a projection.
+        fq = np.rint(np.fft.fftfreq(len(self.q))*len(self.q)).astype(int)
+        fu = np.rint(np.fft.fftfreq(len(self.u))*len(self.u)).astype(int)
+        fs = np.rint(np.fft.fftfreq(len(self.s))*len(self.s)).astype(int)
+        self.resonant &= (abs(fq[:,None]) <= 4*(nq-1)) & (abs(fu[None,:]) <= 2*nt)
+        self.full_mask = (abs(fs[:,None,None]) <= 2*ns) & self.resonant[None,:,:]
         p = np.arange(-2*ns,2*ns+1)
         ell = np.arange(-min(nq-1,2*nt),min(nq-1,2*nt)+1)
         es = np.exp(1j*p[:,None]*(self.s[None,:]-self.jet_s))
@@ -50,8 +58,7 @@ class JetClock(FastClock):
         self.pin_coefficient = np.zeros((3,len(self.orders)))
 
     def full_resonant(self, a):
-        f = np.fft.fftn(a,axes=(1,2))
-        return np.fft.ifftn(f*self.resonant[None,:,:],axes=(1,2)).real
+        return np.fft.ifftn(np.fft.fftn(a)*self.full_mask).real
 
     def small_coordinates(self, a):
         return (self.us@a.reshape(len(self.s),-1)@self.ut.T).ravel()
@@ -90,10 +97,30 @@ class JetClock(FastClock):
 
     def assess(self, x):
         result = super().assess(x)
-        target = self.metric(self.build(x)['gram'])
+        world = self.build(x)['gram']
+        target = self.metric(world)
         actual = np.array([self.jet(g) for g in target])
         result['fixedMaterialJetRelativeError'] = float(np.max(
             abs(actual-self.pin_coefficient)/np.maximum(1,abs(self.pin_coefficient))))
+        # The preceding check concerns the target's construction. Report the
+        # actual world derivatives independently: small Gram L2 error alone
+        # need not control a fourth derivative at one material point.
+        fp = np.rint(np.fft.fftfreq(len(self.s))*len(self.s)).astype(int)
+        fq = np.rint(np.fft.fftfreq(len(self.q))*len(self.q)).astype(int)
+        mask = (abs(fp[:,None]) <= 2*self.ns) & (abs(fq[None,:]) <= 4*(self.nq-1))
+        transforms = [np.fft.fftn(g,axes=(0,1))*mask[:,:,None]
+                      /(len(self.s)*len(self.q)) for g in world]
+        values=[]
+        for a,b in self.orders:
+            left=(1j*fp)**a*np.exp(1j*fp*self.jet_s)
+            right=(1j*fq[:,None])**b*np.exp(1j*fq[:,None]*(self.jet_q+self.u[None,:]/4))
+            values.append([np.einsum('s,sqt,qt->t',left,g,right).real for g in transforms])
+        errors=abs(np.transpose(values,(1,0,2))-self.pin_coefficient[:,:,None])
+        result['worldMaterialJetMaxAbsByOrder'] = {
+            str(d):float(errors[:,[a+b==d for a,b in self.orders],:].max())
+            for d in range(5)}
+        result['worldMaterialJetMaxAbs'] = float(errors.max())
+        result['targetMaterialJetMaxAbs'] = float(abs(actual-self.pin_coefficient).max())
         result['fixedMaterialJetPoint'] = [float(self.jet_s),float(self.jet_q)]
         result['fixedMaterialJetOrders'] = self.orders
         return result
