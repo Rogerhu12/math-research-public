@@ -46,4 +46,4 @@ Whole-file literal review found zero target basename/Git/SHA references in 209 c
 The full original return notes retain all stage/refit/frozen records, terminal details, scientific identities, failure traces and source bindings. All true recovery parents, active/prepared science, source budgets, original arrays and mathematical results remain untouched. Root independently verifies the current target and exact reproduced whole file, then retires only this derived summary through ordinary CLI and records the actual receipt.
 
 
-2026-12-07 再注：本页原恢复所需的三份第一手记录中，cap-and-rim派生观察已按根15从当前树移除；其原完整blob与逐字恢复提交、全部十一源码/参数及完整预算失败范围现列于[retirement记录](2026-12-07-generated-actions-retirement.md)。另外两份仍留当前路径。上面的固定Git输入恢复法不变；先按该记录还原旧cap-and-rim路径即可运行依赖它的旧恢复程序。未删任何独立参数或科学源。
+2026-12-07 再注：本页原恢复所需的三份第一手记录中，cap-and-rim派生观察已按根15从当前树移除；其原完整blob与逐字恢复提交、全部十一源码/参数及完整预算失败范围现列于[retirement记录](2026-12-07-generated-actions-retirement.md)。随后另两份joint-cartesian/signed-sheets派生观察也已按同规移出当前树；其逐字恢复固定提交a332de87b3cbed8cfcc8c20fe1ea5422e3800cc9与实际失败/全返回范围均列在retirement新增段。上面的固定Git输入恢复法不变；先按该记录还原三个旧观察路径即可运行依赖它们的旧恢复程序。未删任何独立参数或科学源。
