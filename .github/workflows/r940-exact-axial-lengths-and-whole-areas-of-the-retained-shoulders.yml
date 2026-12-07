@@ -1,0 +1,41 @@
+name: Recover three actual shoulder areas and exact axial length upper bounds
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-exact-axial-shoulder-polynomial-lengths-and-complete-physical-areas.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Restore the exact mother, Cartesian tensor and complete geometry objective
+        run: |
+          set -euo pipefail
+          python -m pip -q install numpy scipy
+          gh api 'repos/${{ github.repository }}/contents/topics/visible-flex-new-mechanism/computations/r940-large-enneper-whole-shoulder-csc-jets-focal-ball-and-short-diameter.json?ref=${{ github.sha }}' --jq .content | base64 -d > input.json
+          artifact_id="$(jq -r .mother_artifact input.json)"
+          archive_sha="$(jq -r .mother_sha256 input.json)"
+          mkdir -p retained out
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${artifact_id}/zip" > mother.zip
+          echo "${archive_sha}  mother.zip" | sha256sum -c -
+          unzip -q mother.zip -d retained
+          curl --retry 3 --retry-all-errors -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/007490f88122c4bd997db8341596ae215aec228d" -o solve.py
+          test "$(git hash-object solve.py)" = '007490f88122c4bd997db8341596ae215aec228d'
+          python -m py_compile solve.py
+      - name: Read retained coefficients and certify the complete two axial curves
+        run: python -u solve.py
+      - name: Store all work and independent complete surfaces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exact-axial-lengths-and-measured-areas-on-the-three-fitted-shoulders
+          path: out/
+          if-no-files-found: warn
