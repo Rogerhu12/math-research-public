@@ -1,0 +1,8 @@
+{
+  "source_commit": "7ffddedb23c7ce10a23bb0446be131eea980f9c4",
+  "retained_current_manifest": "results/runs/47810967936/extension-1-receive-four-measured-held-fields-and-their-active-material-searches/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199877111,
+  "registry_sha256": "10d90e66d458a9c3b470ab0e7b218f7066f2e3e76a148a6995f55870bf293624"
+}
