@@ -1,0 +1,70 @@
+name: e68 averaged radial parameter boxes
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/exact-nearby-e68bc6c3-averaged-radial.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  boxes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    env:
+      RICCATI_SHARD: ${{ matrix.shard }}
+    steps:
+      - name: Real pull, rule differences, and new disjoint parameter boxes
+        run: |
+          python3 - <<'PY'
+          import datetime,json,os,pathlib,posixpath,re,subprocess,time
+          repo=pathlib.Path(os.environ["RUNNER_TEMP"])/"e68-averaged-radial"
+          def git(args):
+              for attempt in range(6):
+                  p=subprocess.run(["git"]+args,text=True,capture_output=True)
+                  if p.returncode==0:return p.stdout
+                  if attempt==5:raise RuntimeError(p.stderr)
+                  time.sleep(min(20,2**attempt))
+          git(["clone","--filter=blob:none","--depth=1","--single-branch","--branch","main","--no-checkout","https://github.com/Rogerhu12/math-research-public.git",str(repo)])
+          def g(args):return git(["-C",str(repo)]+args)
+          expected={"README.md":"b9484a599d60e395cafa7258690df32bca330fc2","topics/visible-flex-exact-nearby/README.md":"7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"}
+          g(["sparse-checkout","init","--no-cone"])
+          g(["sparse-checkout","set",*["/"+p for p in expected]])
+          g(["checkout","main"])
+          g(["pull","--rebase","origin","main"])
+          head=g(["rev-parse","HEAD"]).strip()
+          blobs={p:g(["rev-parse","HEAD:"+p]).strip() for p in expected}
+          print("RULE_PULL "+json.dumps({"actual_pull":True,"head":head,"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"rule_blobs":blobs,"rules_unchanged":blobs==expected}),flush=True)
+          if blobs!=expected:
+              old="6e26749217f7379e450de67f2356d13988f85371"
+              g(["fetch","--filter=blob:none","--depth=1","origin",old])
+              print(g(["diff",old,head,"--",*expected]),flush=True)
+              raise RuntimeError("Changed rules require reading their differences before mathematics.")
+          prefix="topics/visible-flex-exact-nearby/notes/"
+          entry=prefix+"2026-12-07-e68bc6c3-R557-averaged-radial-envelope.mjs"
+          queue=[entry,prefix+"2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json",prefix+"2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json",prefix+"2026-12-07-e68bc6c3-R556-current-two-turns-receipt.json"]
+          seen=set()
+          while queue:
+              path=queue.pop()
+              if path in seen:continue
+              seen.add(path)
+              content=g(["show","HEAD:"+path])
+              dest=repo/path
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              dest.write_text(content,encoding="utf-8")
+              if path.endswith(".mjs"):
+                  for imp in re.findall(r"from\s+['\"]([^'\"]+)['\"]",content):
+                      if imp.startswith("."):queue.append(posixpath.normpath(posixpath.join(posixpath.dirname(path),imp)))
+          shard=int(os.environ["RICCATI_SHARD"])
+          # Indices 0..23 and 32,64,96 already have live-V8 results. Root owns 24..39.
+          # These four jobs cover only 40..127 except 64 and 96; no old successful box is repeated.
+          p=subprocess.run(["node",str(repo/entry),"--start",str(40+shard),"--stop","128","--stride","4","--skip","64,96"],text=True,capture_output=True)
+          if p.stderr:print(p.stderr,flush=True)
+          print(p.stdout,flush=True)
+          if p.returncode:raise RuntimeError("new radial parameter boxes did not complete")
+          
+          PY
