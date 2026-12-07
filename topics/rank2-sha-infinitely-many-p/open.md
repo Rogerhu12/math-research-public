@@ -22,6 +22,22 @@ $$
 [R1233](results/R1233-one-rational-two-torsion-window-for-the-native-inert-coefficient.md)另给完整三个二扭平移后的一个固定有理窗口：h₃,₁^(1/p)=(3/(2u₀²))[Y^(2p²+p−3)]G₅(D₀+P(Y))，D₀=(-1,0)。同窗前两指定系数零；三个经典值是同一全纯Hecke族的非零Euler积，但必须保LT对数给出的p⁻¹/p⁻²修正后再约化。当前首p层真实完整代数迹虽可证明非零，usual失败只迫它有正p阶，仍需新的整除控制。[固定纯CM及有界极比较判据](notes/2026-12-07-nonvanishing-from-one-low-weight-complete-frobenius-trace.md)明确什么样的全值Frobenius比较能付无穷量词；原graph reader并不消灭所有exact cochains，固定canonical对数子空间的完整比较尚缺。
 
 
+### 完整mixed方向、同mark比较与统一有限深度（R1237–R1239）
+
+[R1237](results/R1237-four-derivatives-determine-the-complete-marked-value.md)已付固定扩张总极3p+O(1)内kerD^k(k≤4)的完整原读数零，以及真实ι与-Lellι=ιD。**[R1238](results/R1238-the-complete-mixed-inert-readout-and-two-digit-faber-reciprocity.md)**给第二原方向：
+\[
+h_{p+2}^{1/p}/C=
+\overline{-f_{2,t}+bf_{1,t-p}-a((2p-1)f_{2,2p-1}-b(p-1)f_{1,p-1})},
+\quad t=q+2p-2,\ a=-1/[p(1-p^{q-1})].
+\]
+两位Faber互反已补齐Z至q+2p−6与所有整除；不能再把该高阶primitive当未知、也不能删最后LT修正。真J=A+CuF_(q+2p−1)满足D̂²J=F_(q+p+1)，**Σe_TJ=−h_(p+2)^(1/p)**。
+
+[真实同mark二次下降](notes/2026-12-07-the-two-actual-wild-readouts-in-the-same-conjugate-marked-space.md)在p≡−1 mod222保原权，W−2x^pF+J/(3C²)的F_q图消最高两极，但仍有2/15与1/(21C)的真下一项，L²/L⁴均非零。不可从最高两极抵消宣称Lamé齐次槽Z被两门消掉。固定Z已[化作全Coleman双对数和](notes/2026-12-07-the-surviving-linear-lame-term-as-one-fixed-elliptic-dilogarithm-sum.md)的精确赋值2门，仍未给Z→Sha或无穷首位非零。
+
+**[R1239](results/R1239-bounded-depth-of-fixed-algebraic-logarithms-on-prescribed-primes.md)**新付真正跨p工具：有限固定非扭代数数的全部嵌入，可在任意正密度Cheb类中同时保留统一log深度<S，例外上密度任意小。全数域Frobenius双半区、同一非零minor的同步整除/高度已证明。其S固定而不随p增长。R1228原odd项m log(ω²γ/barγ)直接适用，m非unit仅迹1零密度；现在若对**完整even量**E_p付同一S精度，便能推出无穷原J≠0。尚未证明E_p∈p^S，也未消去它。
+
+[base2非Wieferich加强](notes/2026-12-07-nonwieferich-primes-outside-a-thin-chebotarev-set.md)由新Bachmann原矩阵得排除δ<1/27 Cheb集后的正下密度；五独立CM域/固定rank≥2 twists能覆盖规定类型，但尚无原Sha读数比较。固定首位或固定log分别非零，均不能代整个原weighted值。
+
 ### 固定族与同一固定向量扩张（R1235–R1236）
 
 [R1235](results/R1235-two-integral-invariant-operators-on-one-fixed-deformation.md)把完整三项合成全部尖点整的 M_p=(F₃−2AF₂+A²F₁)/p²，并在固定 E_t:y²=x³+tx+1 及所有原T(t)上证明
