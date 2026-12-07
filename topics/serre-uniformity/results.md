@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2114应用补充：整接触坐标与同一CM仿射系统**（已证明）：[完整证明](results/R2114-the-integer-contact-coordinates-and-the-one-CM-affine-system.md)。等二域的同一整因子上，每个split非立方单位接触均迫$p^h\mid B_q$、$q=A_q^2+3B_q^2\ge3p^{2h}+4$，并有确切$p/2^e$立方测试。任意两二分域下，同一个$b$的全部接触、3处及split极点给共同F₃仿射行；系统不相容即排原深度。指定三进条件迫实际反向$q$，其整数$H_q=B_q(A_q^2-B_q^2)$须被$p^h$整除，$p8\bmod9$另须$p$模$q$立方；全候选失败即排原p，无支撑大小门。相容余支仍留。
+
 - **R2112应用补充：共同幂与原分点塔上的完整截面群**（已证明）：[完整证明](results/R2112-common-power-sections-over-the-original-division-towers.md)。任$(P,6)=1$，原两点曲面在$z=t^P$基变后仍恰为$\mathbf ZQ_+\oplus\mathbf ZQ_-$；允许所有三处分歧指数素于$P$的代数常数域，含$\mathbf Q^{ab}$及$P=p^h$时原$C/A_b$两完整分点塔的合成。四个ramified Prym分量在三处的惯性排尽新同变Hom，两点高度格行列式付整基和全部分点。具体原参数的专化跳秩仍未受约束，绝对$p$界未付。
 
 - **R2114应用补充：分裂辅助指数与同一有理三下降**（已证明）：[完整证明](results/R2114-split-auxiliary-orders-and-the-actual-rational-three-descent.md)。原共同指数含满足条件的split辅助素$\ell$时，每个指定准确阶给非立方估值，顶层LTE抵消逐素扣除；$\ell=31$可含首个$3\cdot31p$阶。同一$C_3^N/\mathbf Q$在两个原纯三次域上均未分歧、全部指定标记处分裂，并在实际$A_B$上给$t\times N$的有理$\varphi$-Selmer矩阵，秩$\le t-1$。$t\ge N$，粗核下界至多一；任大相容支撑及绝对$p$界仍留。
