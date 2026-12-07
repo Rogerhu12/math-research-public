@@ -781,3 +781,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - double-small点保原negative E_A，positive改为E_5A；不把p-unit清分母当arch小height或原E_d双星NV。完整old Euler/域范数的两GZ比较继续。
 - 4a68 R1/H/log root全文核并归先；run17完整log今可读，证两库19:01/19:03已actual pull，纠正仅据native回执推测的deadline gap。新公actual19:46 pull、两README同。
 - R195十70e7628e860154e1b81b8f2932f0380a30e6e6ee八文件exact/#85 7493687945；其来源SHA澄清8480a3fa0cb72a500b2416c1493ddae7193d5b77三文件exact，数学无改。
+
+## 2026-12-07 19:56 UTC — two actual polarized comparisons on the same elliptic line
+- root/global全文独核ecd7；5处Euler单位条件、真Q范数、旧局部adjoint、双处Tam及period比均保，BF Cor8原文全statement/proof亲读并映到两实际augmentation。
+- 原E_d正因子已进入同线等式，但nonalignment是假设，μ/k0整性未付，不把新donor unit移作原c_p非零；两目标继续open。
+- R57第五eef5240a9ee297f5fc2719b755ceb46a83da9c1a十文件immutable/native exact，#85 7494185115逐字回读；只读回执的展示截断由immutable H/source全文逐hash恢复，无仓库内容损失。

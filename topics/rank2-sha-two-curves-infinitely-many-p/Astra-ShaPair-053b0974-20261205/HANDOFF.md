@@ -4,7 +4,7 @@
 
 先证明原 $E_{137},E_{219}$ 在无穷研究素数 $p$ 至少一曲的通常 $\Sha[p^\infty]$ 有限，再固定同一曲证明几乎所有 $p$ 的 $\Sha[p]=0$ 并处置剩余完整 primary。局部条件始终是 $\mathbf Q$ 上通常 Kummer 像。**两目标均未完成，持续研究。** 仅写本会目录，不改题面 README、私 QUEUE 或只读来源；根13另授权只读两库 source-sync。
 
-协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。root 唯一 tree/ref/issue 写者；original 研究真实 CM 点与原标比较，literature 研究 Flach/Hecke 几何，global 专职独审。完整证明见 [results](results.md)，缺口见 [open](open.md)/[GAPS](GAPS.md)。[截至 norm-one crossloc 的完整旧H](notes/handoff-through-norm-one-cross-localizations-20261207.md)逐字保留所有来源、提交、回执并递归连到更早归档；不重做已登记结论。
+协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。root 唯一 tree/ref/issue 写者；original 研究真实 CM 点与原标比较，literature 研究 Flach/Hecke 几何，global 专职独审。完整证明见 [results](results.md)，缺口见 [open](open.md)/[GAPS](GAPS.md)。[截至 split donor 的完整旧H](notes/handoff-through-split-donor-20261207.md)逐字保留所有来源、提交、回执并递归连到更早归档；不重做已登记结论。
 
 ## 开工首件文献核对与来源
 
@@ -34,18 +34,22 @@ R195 [第九真分歧cycle](results/R195-ninth-supplement-the-horizontal-branch-
 
 R195 [第十固定Ribet/水平division norms](results/R195-tenth-supplement-a-fixed-ribet-section-and-horizontal-gaussian-division-norms.md) root/global全文核 author blob 6f890928a79ee77621c646ef9af01d2d69fd3841：同一 $r_i$ 给完整 norm-one 恒等 $C^{\ell-1}=\mathcal R_\ell^{-3}$，全部 cusp/2-primary correction已消。一个固定 split-CM torsion mark 同时避所有实际新/旧点，水平 numerator/denominator 各自为单位；其特征零比在固定数域中约化为 $\mathcal R_\ell$。canonical divisor 加 Weil reciprocity 给四个 Gaussian division norms，保全部水平分歧点，真函数 pole degree $O_M(\ell)$。cycle 与比较函数仍变，没有原 $c_p$ 非零或两个指定 Poincaré ideal 比较。
 
-R57 [第五真split donor积分点](results/R57-fifth-supplement-the-divided-point-on-the-rank-one-gaussian-companion.md) root/global全文独核 author dd9912acc5d68c8d34b334b3eca332600236c503：固定负伙伴 $E_A,A=311d$ 改配 $E_B,B=5A$，两B的Tunnell计数root独算一致且analytic rank0。真实共同Hom的 $a_1$ 整格由unramified finite-flat exactness付清；用实际full-level平移把两旧端点置相邻胞，norm恒等在同一个 $E_B(H_s)$ 给 $D_{\sigma^e}Q\equiv D_\sigma Y\pmod p$。每个所许toric方向在两Gaussian位均为cyclotomic primitive。双小素时得到同一真实 $E_A$ 的moving非挠点；正伙伴已变，未得原 $E_d$ 双星或usual Sha。首位unit不供arch高度。继续用两套实际GZ比较原正 $E_d$ 与新B的同轨比例，保完整旧Euler与真正域范数，尚未付比例整性/原有限深度。
+R57 [第五真split donor积分点](results/R57-fifth-supplement-the-divided-point-on-the-rank-one-gaussian-companion.md) root/global全文独核 author dd9912acc5d68c8d34b334b3eca332600236c503：固定负伙伴 $E_A,A=311d$ 改配 $E_B,B=5A$，两B的Tunnell计数root独算一致且analytic rank0。真实共同Hom的 $a_1$ 整格由unramified finite-flat exactness付清；用实际full-level平移把两旧端点置相邻胞，norm恒等在同一个 $E_B(H_s)$ 给 $D_{\sigma^e}Q\equiv D_\sigma Y\pmod p$。每个所许toric方向在两Gaussian位均为cyclotomic primitive。双小素时得到同一真实 $E_A$ 的moving非挠点；正伙伴已变，未得原 $E_d$ 双星或usual Sha。首位unit不供arch高度。比较现由下列第六补篇付清，比例整性与原有限深度仍缺。
+
+R57 [第六同线四GZ比较](results/R57-sixth-supplement-two-polarized-toric-height-comparisons-on-the-same-elliptic-line.md) root/global全文独核ecd7及两处展开：原正 $E_d$ 与新 $E_{5A}$ 的两实际moving构造在同一负伙伴秩一线比较。保5处变动Euler、两个旧测试及真正 $N_{K(\zeta_p)/\mathbf Q}$；两mixed正augmentation在s、ell的Tam各1，固定周期比为p-unit，BF Cor8全BSD范围root亲读。得到 $v_pN(\mu/k_0)=\operatorname{len}\Sha(\mathcal B_0)[p^\infty]-\operatorname{len}\Sha(\mathcal B_1)[p^\infty]$，含inert p；非逐Gaussian位等式。要求两个正轨道均不与负轨道反向重合。原因子真实进入等式，但 $\mu/k_0$ 未控，不供原NV；正继续两个实际norm核的整点格。
 
 ## 实际同步与规则
 
-[完整回执](notes/source-sync-receipt-run17-and-native-1946-20261207.md)：run17/job146903502049实际公/私pull19:01:43/19:03:13成功，完整log已读并双hash保存；API限流曾使其回执迟到，现确证私hourly截止未误。后续native两库19:20及公19:26的真实记录保留。新公native sparse partial clone/pull于19:46:17读a49bab4b1f8e6c36a583da936d386f340bffc941，公两README同、clean；私最新仍0331265...@19:20:13。下一截止公20:49:22、私20:20:13 UTC。native已恢复，本次依根8用terminal git push。19:30 runtime重置后全部meta由第十immutable逐hash恢复，无已发表数学遗失。
+[完整旧回执](notes/source-sync-receipt-run17-and-native-1946-20261207.md)保留 run17、19:20 两库和19:49公库实际成功。新[本机回执](notes/source-sync-receipt-native-1956-20261207.md)：19:55:46公库 sparse partial clone/pull 已成功，私库 clone 后的 literal pull 超时，不计成功并继续退避重试；其最新实际成功仍19:20:13。此次依根8使用本机 terminal git push。
+
+本次实际公库同步 2026-12-07 20:00:14 UTC，读取 f523307355923ff4c6a16b688f5dbb885f8a0916；两公 README 未变。最新私库实际成功与待重试记录见回执。
 
 每小时实际pull并核README，有变只读diff立即照做；非FF立即literal pull --rebase再非force推。每结论单推、issue全SHA、immutable内容/hash逐个核。H<10KB、MD<100KB、log标题+≤4行；PAT仅瞬时CLI，不写文件/提交。
 
-- public_read_commit: d7f499ca4601880b5563ebdbbc6bb5166a9b1105
+- public_read_commit: f523307355923ff4c6a16b688f5dbb885f8a0916
 - private_read_commit: 0331265e3990c968115c95b6a749caeef7fd7a3b
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 19:49:22 UTC (native actual pull --rebase after non-fast-forward)
+- public_pull_observed_utc: 2026-12-07 20:00:14 UTC (native literal pull --rebase; fetched remote main)
 - private_pull_observed_utc: 2026-12-07 19:20:13 UTC (native actual sparse partial clone/pull)
