@@ -1,0 +1,102 @@
+name: Fixed entire metric with true waist angular corrections
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/visible-larger-6b811939-fixed-waist.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fixed-waist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 0
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/
+          sparse-checkout-cone-mode: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/fixed-waist"
+          git -c merge.stat=false pull --rebase origin main
+          git diff 4899e1a89ea7b0cd3c01af5c02ee57759ca39d7d HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/fixed-waist/rules.diff"
+          git rev-parse HEAD | tee "$RUNNER_TEMP/fixed-waist/actual-read-commit.txt"
+          test ! -s "$RUNNER_TEMP/fixed-waist/rules.diff"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Authenticate every physical source
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          bindings={
+            "macro_positive_pair.py":"dea9ab39fbe9cc8d73afa68051eae3e4a6aa8fa8",
+            "r371_true_hard_shoulder.py":"ed14f0420e3361a5e22bacf6df8387ba9f8e3f37",
+            "r1386_inverse_ports.py":"34a93dca4d43f91c3fe59491443b8c627ba62995",
+            "r1385_positive_multi.py":"1ea045c6bd17945236d8d3c3805659dc5287ace3",
+            "r1386_new_gate.py":"02668cc6db416f9fd58865d0452847b481af2e94",
+            "r1386_cap_attach.py":"dff9554444de1035312b0cf81f13a55408f97500",
+            "angle_metric.py":"6dbf2d24464d5e4daa85dffb6a31907bdee0caba"}
+          for path,sha in bindings.items():
+              b=Path(path).read_bytes()
+              assert hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()==sha,path
+              print(path,len(b),hashlib.sha256(b).hexdigest())
+          b=Path("larger_fixed_metric_waist.py").read_bytes()
+          assert len(b)==4894 and hashlib.sha256(b).hexdigest()=="7b085f3b8085cefa18fc61983da10976d575c92b574b85b8301cc13599efe4e1"
+          compile(b,"larger_fixed_metric_waist.py","exec")
+          PY
+      - name: Check entire radial input independence and cold zero angular correction
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations
+          python - <<'PY' | tee "$RUNNER_TEMP/fixed-waist/metric-independence.jsonl"
+          import json,hashlib,gc
+          import numpy as np
+          import larger_fixed_metric_waist as m
+          word=np.array([0.33,0.41,0.85,0.04,0.02,0.6,0.222,0.28,0.33138506568702414,0.05198342035014162,-1.0684703118961953,-0.3478123758339191,-0.7343621067579982,0,0,0,-0.0029629430625899528,2.95])
+          m.BASE=np.r_[word[:13],0.,0.,word[13:]]
+          records=[]
+          for e in [np.zeros(8),np.linspace(-.02,.02,8)]:
+              f=m.FixedMetricFront(e,256)
+              f.true_ports(.30/80)
+              g=m.parent.FreeMetric(f)
+              records.append(np.r_[np.array([f.jets(s) for s in np.linspace(0.,f.edge,81)]).ravel(),np.array([g.at(t) for t in np.linspace(0.,1.,97)]).ravel()])
+              m.parent.FreeMetric.atpoint.cache_clear()
+              gc.collect()
+          assert np.array_equal(records[0],records[1])
+          print(json.dumps(dict(base=m.BASE.tolist(),baseSHA256=hashlib.sha256(m.BASE.astype("<f8").tobytes()).hexdigest(),radialProbeSHA256=hashlib.sha256(records[0].astype("<f8").tobytes()).hexdigest(),unchanged=True,scope="sampled identity plus source dependency; not a continuum error certificate")))
+          PY
+          python larger_fixed_metric_waist.py --base '[0.33,0.41,0.85,0.04,0.02,0.6,0.222,0.28,0.33138506568702414,0.05198342035014162,-1.0684703118961953,-0.3478123758339191,-0.7343621067579982,0,0,0,-0.0029629430625899528,2.95]' --modes 8 --j 7 --nr 9 --nq 256 --steps 320 --it 20 --out "$RUNNER_TEMP/fixed-waist/e8.npz" | tee "$RUNNER_TEMP/fixed-waist/e8.jsonl"
+      - name: Add actual waist angular degrees at the same entire metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations
+          python larger_fixed_metric_waist.py --base '[0.33,0.41,0.85,0.04,0.02,0.6,0.222,0.28,0.33138506568702414,0.05198342035014162,-1.0684703118961953,-0.3478123758339191,-0.7343621067579982,0,0,0,-0.0029629430625899528,2.95]' --modes 12 --start "$RUNNER_TEMP/fixed-waist/e8.npz" --j 9 --nr 13 --nq 512 --steps 640 --it 16 --out "$RUNNER_TEMP/fixed-waist/e12.npz" | tee "$RUNNER_TEMP/fixed-waist/e12.jsonl"
+          python larger_fixed_metric_waist.py --base '[0.33,0.41,0.85,0.04,0.02,0.6,0.222,0.28,0.33138506568702414,0.05198342035014162,-1.0684703118961953,-0.3478123758339191,-0.7343621067579982,0,0,0,-0.0029629430625899528,2.95]' --modes 12 --start "$RUNNER_TEMP/fixed-waist/e12.npz" --j 11 --nr 17 --nq 1024 --steps 1200 --it 0 --audit | tee "$RUNNER_TEMP/fixed-waist/frozen-fine-audit.jsonl"
+          sha256sum macro_positive_pair.py larger_fixed_metric_waist.py "$RUNNER_TEMP/fixed-waist"/* > "$RUNNER_TEMP/fixed-waist/identities.sha256"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-fixed-entire-metric-waist
+          path: ${{ runner.temp }}/fixed-waist/
+          if-no-files-found: error
