@@ -1,0 +1,33 @@
+name: Certify the eccentricity of the oval base and the high rigid port motion
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/certify-the-high-single-circular-port-and-its-oval-base.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_high_single_tilted_circular_port_against_its_actual_oval_base_and_all_rigid_alignments.py
+      - name: Enclose the full material motion, all hard balls and radial continuation inequalities
+        run: |
+          source_path=topics/visible-flex-new-mechanism/scripts/r940_certify_the_high_single_tilted_circular_port_against_its_actual_oval_base_and_all_rigid_alignments.py
+          test "$(git hash-object "$source_path")" = "4b5b4eb3ec5bb0b5c3822fbb4d96a13f34bb5816"
+          python "$source_path" result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-high-tilted-port-oval-base-and-the-hard-full-phase-geometry
+          path: result/
+          retention-days: 14
