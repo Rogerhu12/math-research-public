@@ -6,6 +6,8 @@
 
 **去重更正（R2034）：** K=-3且v₃(J)=0的原输入早由R1318的奇分歧包含排空；R2034不新增原点覆盖，不再将其根基窗口作为独立进展。正文已前置更正并保留历史计算，v₃(J)>0的其他原支不因此撤回。
 
+- **R2057：真实三次导子的整性窗与相对原支排除**：[R2057](results/R2057-integrality-windows-for-the-original-cubic-conductor-and-relative-exclusion.md)，正文6aec1d513e029a6e8a38fff79d8724627bf0b9f6。任意原K、两类p、非立方且J在Q₃为立方时，真分拆去3p导子f满足12f²<p²、24h_f√p<p−1即迫J整（绝对大p）；原K=−3的非平相对θ、θ₃=1有对应全部p>37整性，并接真六槽排p5全部或p11真实正奇号。另有r|p−1、r>4√p+20、24h_f<r的大素因子窗，以及300h_f2^ω(D)<D和精确阶有限Fourier筛的确定窗；后一窗在密度一素数上覆盖f≤p^(1−ε)的任意分母。Nekovář A′及CM相合时B(a)支付同一真实S₃字段的相对秩，原q>p+1>f使深度≥1。一般K的整点、野三角、超窗导子和负奇号尚开；密度不是全p排除。
+
 - **R2056：原二挠域与旋转三商同域的有效全域界**：[R2056](results/R2056-an-effective-prime-bound-for-original-two-division-rotation-entanglement.md)，正文116453b98da8b8a106c1ab1a565503af5d24a20c。任意原K、任意J分子/分母，若真实Q(E[2])恰原旋转三商连反射的S₃域，则每p>37迫J整、h(J)≪√p且p<8,000,000。Hurwitz定代数对每个非二次主系给Q秩零商，同尖全部奇偶首槽排分母；两尖轨的精确2p阶Siegel单位给非零Bernoulli主项。普遍地，全部非CM曲线在p≥该界时Q(E[2])∩Q(E[p∞])均阿贝尔；完整2∞与p∞塔在真N型仅可能余K=Q(i)/Q√−2、p3mod4、e_p=4的D₈公共群，其余包含KQ√p*。异三商和其余原异常点仍开。
 
 - **R2055：原 Eisenstein 有理立方的全分母绝对界**：[R2055](results/R2055-an-absolute-prime-bound-for-all-original-eisenstein-rational-cubes.md)，正文be8040d3f1182b809c0424b24d975c9d4e5a5f8b。对每个原K=Q√−3、J∈Q³的非CM异常点，所有p>37迫J整，再接R2027给整个该支的绝对素数界；分母及其支撑任意。原N_ns(3)×C_ns(p)的同一K点，每个奇非二次主系给真K秩零商；同尖κ=1首系全消的Fourier反证排每个分母素。五模十二全部有理早由R2003、整立方与平方分母早由R2027/29覆盖，新增十一模十二的一般非平方分母。其它K及非立方不由本条覆盖。
