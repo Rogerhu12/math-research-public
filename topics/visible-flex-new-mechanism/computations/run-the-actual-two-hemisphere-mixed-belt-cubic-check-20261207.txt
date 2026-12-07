@@ -1,0 +1,1 @@
+At the same fixed half-length and the same fixed intrinsic sphere metric, compute the zero and six-fold inhomogeneous corrections, then price the cubic return to mode three using both entire round polar caps and the whole mixed-curvature belt. Persist all three spatial fields and the regularity and join checks.
