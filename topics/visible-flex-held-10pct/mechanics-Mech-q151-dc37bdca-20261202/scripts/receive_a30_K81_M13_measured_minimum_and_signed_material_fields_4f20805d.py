@@ -30,10 +30,10 @@ def receive(a):
         s['accepted_minimum']={k:root[k] for k in 'parent C_mm G5_state force_interval_N slope_interval_N_per_mm sign_bracket_mm by_rule'.split()}
     else:
         s['latest_measured_fixed_section']=d.get('latest_measured_fixed_section')
-    for tag,step in d.get('latest_minimum_progress',{}).items():
-        field=step['field']
-        cursor={k:field[k] for k in ('C_mm','x_sha256','checkpoint_sha256','status')}
-        s.setdefault('source_cursors',{})[tag]=dict(cursor,index=step['full_section'])
+        for tag,step in d.get('latest_minimum_progress',{}).items():
+            field=step['field']
+            cursor={k:field[k] for k in ('C_mm','x_sha256','checkpoint_sha256','status')}
+            s.setdefault('source_cursors',{})[tag]=dict(cursor,index=step['full_section'])
     return s
 
 
