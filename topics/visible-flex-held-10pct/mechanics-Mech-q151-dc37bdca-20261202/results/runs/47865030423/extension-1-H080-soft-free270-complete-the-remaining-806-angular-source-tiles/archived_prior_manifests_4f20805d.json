@@ -1,0 +1,8 @@
+{
+  "source_commit": "29a068b9bf389dc3e7bcc8980d3a639d0773133e",
+  "retained_current_manifest": "results/runs/47865030423/extension-1-H080-soft-free270-complete-the-remaining-806-angular-source-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199972716,
+  "registry_sha256": "33686fefbe96e648a20855d99834a42219fd3e400665ef5356520414e551f652"
+}
