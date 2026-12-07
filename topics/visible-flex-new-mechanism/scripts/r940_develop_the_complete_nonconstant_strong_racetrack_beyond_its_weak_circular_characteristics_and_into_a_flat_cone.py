@@ -54,23 +54,50 @@ def solve(size,steps,drop_steps):
         if y.ndim==1:return irfft(rfft(y)*wave,n=size)
         return irfft(rfft(y,axis=0)*wave[:,None],n=size,axis=0)
     Y=np.column_stack([k,0*k,world(G)+[0,hard,0],world(T),np.tile([0,1.,0],(size,1)),-world(N)])
-    def rhs(v,y):
-        k,m=y[:,:2].T;J,jp=jj(v)
-        X,E,V,Ni=np.split(y[:,2:],4,axis=1)
-        n=(m*m-d(v)**2)/k;ms,ns=ds(np.column_stack([m,n])).T
-        return np.column_stack([ms/J+jp/J*(n-k),ns/J-2*jp/J*m,V,m[:,None]*Ni,n[:,None]*Ni,
-                                -m[:,None]*E-n[:,None]*V])
     records={0.:Y.copy()}
+    grid=np.arange(size);du=period/size
+    def cubic(a,delta):
+        # Periodic monotone cubic Hermite interpolation in material arclength.
+        xx=grid+delta/du;lo=np.floor(xx).astype(np.int64);z=xx-lo
+        lo%=size;hi=(lo+1)%size
+        diff=np.roll(a,-1)-a;prev=np.roll(diff,1);sl=np.zeros_like(a)
+        use=(prev*diff)>0
+        sl[use]=2*prev[use]*diff[use]/(prev[use]+diff[use])
+        H=z*z*(3-2*z)
+        return (1-H)*a[lo]+H*a[hi]+z*(1-z)**2*sl[lo]-z*z*(1-z)*sl[hi]
+    def local_reaction(p,q,v,h):
+        J,jv=jj(v);alpha=jv/J;dv=d(v)
+        return p+h*alpha*p*(1-q*q+(dv*p)**2),q-h*alpha*q*(1+q*q-(dv*p)**2)
+    def transport_frame(y,m,n,h):
+        X,E,V,N=np.split(y[:,2:],4,axis=1)
+        mag=np.hypot(m,n);inv=np.divide(1,mag,out=np.zeros_like(mag),where=mag>0)
+        W=(m[:,None]*E+n[:,None]*V)*inv[:,None];angle=mag*h
+        sn=np.sin(angle)[:,None];cm=(-2*np.sin(angle/2)**2)[:,None]
+        turn=cm*W+sn*N
+        dx=(np.sinc(angle/np.pi)-1)[:,None]*h*W+((-cm[:,0])*inv)[:,None]*N
+        X=X+h*V+(n*inv)[:,None]*dx
+        return np.column_stack([X,E+(m*inv)[:,None]*turn,V+(n*inv)[:,None]*turn,N+cm*N-sn*W])
     def advance(a,b,n,record):
         nonlocal Y
         h=(b-a)/n
+        p=1/Y[:,0];q=Y[:,1]*p
         for i in range(n):
-            v=a+h*i
-            f1=rhs(v,Y);f2=rhs(v+h/2,Y+h*f1/2);f3=rhs(v+h/2,Y+h*f2/2);f4=rhs(v+h,Y+h*f3)
-            Y+=h*(f1+2*f2+2*f3+f4)/6
+            v=a+h*i;vm=v+h/2;J=jj(vm)[0];dm=d(vm)
+            p0,q0=local_reaction(p,q,v+h/4,h/2)
+            plus=q0+dm*p0;minus=q0-dm*p0
+            # These foot corrections follow the opposite characteristic during the half step.
+            shift=.5*h*(plus+minus)/J
+            cminus=cubic(minus,shift);cplus=cubic(plus,shift)
+            u=cubic(plus,h*cminus/J);w=cubic(minus,h*cplus/J)
+            pn=(u-w)/(2*dm);qn=(u+w)/2
+            pn,qn=local_reaction(pn,qn,v+3*h/4,h/2)
+            if not np.isfinite(pn).all() or pn.min()<=0:
+                raise ValueError(('characteristic angular curvature failed',size,v,pn.min(),pn.max()))
+            pavg=(p+pn)/2;qavg=(q+qn)/2
+            m=qavg/pavg;nn=qavg*qavg/pavg-dm*dm*pavg
+            blocks=transport_frame(Y,m,nn,h)
+            Y=np.column_stack([1/pn,qn/pn,blocks]);p,q=pn,qn
             if (i+1)%record==0 or i==n-1:records[round(v+h,12)]=Y.copy()
-            if (i+1)%100==0 and (not np.isfinite(Y).all() or np.min(Y[:,0])<=0):
-                raise ValueError(('lost true positive angular second form',size,v,np.nanmin(Y[:,0])))
     advance(0,width,steps,steps//10)
     advance(width,last,drop_steps,drop_steps//4)
     six=[];norms=[];errors=[];levels=[];shape=[]
@@ -149,118 +176,126 @@ def solve(size,steps,drop_steps):
 def k_at_waist(size):
     return g['profile'](np.arange(size)*period/size)[3]
 
-# Use a single specified rotational metric through both regular poles. Input angles and levels fix the meridian units.
-L=float(config['full_reference_pole_arclength']);start=hard+last
-pulse=[(1.83,2.18,.03),(4.83,5.54,.035)]
-means=[(a+b)/2 for a,b,e in pulse]
-total=sigma+j
-target=J0+j*(L-start)
-c1=(target-total*(L-means[1]))/(means[1]-means[0]);c2=total-c1
-def step(x):
-    x=np.clip(x,0.,1.)
-    return x**4*(35-84*x+70*x*x-20*x**3)
-def forcing(l):
-    return -sum(c*step((l-a)/e)*step((b-l)/e)/(b-a-e) for c,(a,b,e) in zip((c1,c2),pulse))
-def body(l,z):return [z[1],forcing(l),sigma/z[0]]
-early=solve_ivp(lambda l,z:[sigma/jj(l-hard)[0]],(hard,start),[sigma*hard],
-                    method='DOP853',rtol=2.3e-14,atol=3e-16,max_step=.001,dense_output=True)
-parts=[]
-jstate=np.array([J0,j,early.y[0,-1]])
-knots=sorted(set([start,*[v for a,b,e in pulse for v in (a,a+e,b-e,b)]]))
-for a,b in zip(knots,knots[1:]):
-    row=solve_ivp(body,(a,b),jstate,method='DOP853',rtol=2.3e-14,atol=4e-16,max_step=.004,dense_output=True)
-    parts.append(row);jstate=row.y[:,-1]
-hi=knots[-1]
-assert abs(jstate[0]-sigma*(L-hi))<1e-10 and abs(jstate[1]+sigma)<1e-10
-pole_const=jstate[2]+np.log(L-hi)
-def density(l):
-    if l<hard:
-        J,jp,jpp,V=1.,0.,0.,sigma*l
-    elif l<start:
-        J,jp=jj(l-hard);jpp=d(l-hard)**2*J;V=early.sol(l)[0]
-    elif l<hi:
-        row=parts[min(np.searchsorted(knots[1:],l,side='right'),len(parts)-1)]
-        J,jp,V=row.sol(l);jpp=forcing(l)
-    else:
-        gap=L-l;J=sigma*gap;jp=-sigma;jpp=0
-        z=(np.exp(2*pole_const)-gap*gap)/(np.exp(2*pole_const)+gap*gap)
-        den=((np.exp(pole_const)+np.exp(-pole_const)*gap*gap)/2)**2
-        return [l,J,jp,jpp,z,den,-2/(1+z),2/(1+z)**2]
-    z=np.tanh(V);den=(J*np.cosh(V)/sigma)**2;h=1-z*z
-    dz=2*(jp/sigma+z)/h
-    dd=2*(1+J*jpp/(sigma*sigma*h))/h+4*z*(jp/sigma+z)/(h*h)
-    return [l,J,jp,jpp,z,den,dz,dd]
-ell=np.unique(np.r_[np.linspace(0,L,4097),hard,hard+width,start,knots])
-tensor=np.array([density(x) for x in ell])
-np.savez_compressed(out/'fixed-radial-target-from-both-regular-poles-to-the-complete-real-hyperbolic-collar.npz',
-    half_meridian_table=tensor,column_names=['ell','J','Jprime','Jsecond','sphere_z','density','log_density_z','log_density_zz'],
-    material_period=period,pole_arclength=L,first_full_negative_width=width,zero_K_return_width=transition,
-    positive_corrections=[c1,c2],positive_pulse_intervals=pulse,pole_conformal_constant=pole_const)
-# A second fixed target uses two genuine radius-two regular spherical pole caps.
-R=2.;h_pole=4.394
-rise=.12
-round_edge=hi+rise
-def roundK(l):return step((l-hi)/rise)/(R*R)
-x=L-round_edge
-Jround=sigma*R*np.sin(x/R);jround=-sigma*np.cos(x/R)
-back=solve_ivp(lambda l,y:[y[1],-roundK(l)*y[0]],(round_edge,hi),[Jround,jround],
-               method='DOP853',rtol=2.3e-14,atol=2e-16,max_step=.002,dense_output=True)
-rightJ,rightj=back.y[:,-1]
-ctot=j-rightj;ctarget=J0+j*(hi-start)-rightJ
-rc1=(ctarget-ctot*(hi-means[1]))/(means[1]-means[0]);rc2=ctot-rc1
-def openforce(l):
-    return -sum(c*step((l-a)/e)*step((b-l)/e)/(b-a-e) for c,(a,b,e) in zip((rc1,rc2),pulse))
-round_parts=[];rz=np.array([J0,j,early.y[0,-1]])
-for a,b in zip(knots,knots[1:]):
-    val=solve_ivp(lambda l,y:[y[1],openforce(l),sigma/y[0]],(a,b),rz,method='DOP853',
-                  rtol=2.3e-14,atol=3e-16,max_step=.004,dense_output=True)
-    round_parts.append(val);rz=val.y[:,-1]
-assert abs(rz[0]-rightJ)<1e-10 and abs(rz[1]-rightj)<1e-10 and min(rc1,rc2)>0
-closing=solve_ivp(lambda l,y:[sigma/back.sol(l)[0]],(hi,round_edge),[rz[2]],method='DOP853',
-                  rtol=2.3e-14,atol=3e-16,max_step=.002,dense_output=True)
-pc=closing.y[0,-1]+np.log(np.tan((L-round_edge)/(2*R)))
-def round_density(l):
-    if l<start:return density(l)
-    if l<hi:
-        row=round_parts[min(np.searchsorted(knots[1:],l,side='right'),len(round_parts)-1)]
-        J,jp,v0=row.sol(l);jpp=openforce(l)
-    elif l<round_edge:
-        J,jp=back.sol(l);jpp=-roundK(l)*J;v0=closing.sol(l)[0]
-    else:
-        x=L-l;t=np.tan(x/(2*R));exp2=np.exp(2*pc)
-        z=(exp2-t*t)/(exp2+t*t);dn=1+z+exp2*(1-z)
-        value=(2*R*np.exp(pc)/dn)**2
-        return [l,sigma*R*np.sin(x/R),-sigma*np.cos(x/R),-sigma*np.sin(x/R)/R,z,value,
-                -2*(1-exp2)/dn,2*(1-exp2)**2/dn**2]
-    z=np.tanh(v0);H=1-z*z;value=(J*np.cosh(v0)/sigma)**2
-    return [l,J,jp,jpp,z,value,2*(jp/sigma+z)/H,2*(1+J*jpp/(sigma*sigma*H))/H+4*z*(jp/sigma+z)/H**2]
-levels=np.linspace(round_edge,L,65)
-s_cap=np.arange(256)*period/256
-ex=np.column_stack([np.cos(sigma*s_cap),np.zeros(len(s_cap)),np.sin(sigma*s_cap)])
-ep=np.column_stack([-np.sin(sigma*s_cap),np.zeros(len(s_cap)),np.cos(sigma*s_cap)])
-ey=np.array([0.,1,0.])
-cap=[];capn=[]
-for l in levels:
-    x=(L-l)/R;si,co=np.sin(x),np.cos(x)
-    n=si*ex+co*ey
-    cap.append(np.stack([(h_pole-R)*ey+R*n,R*sigma*si*ep,-co*ex+si*ey,
-                      -R*sigma*sigma*si*ex,-sigma*co*ep,-n/R],axis=1));capn.append(n)
-cap=np.asarray(cap);capn=np.asarray(capn)
-pole_six=np.zeros((2,6,3));pole_six[:,0]=[[0,-h_pole,0],[0,h_pole,0]]
-pole_six[:,1]=[1,0,0];pole_six[:,2]=[0,0,1]
-pole_six[0,[3,5],1]=1/R;pole_six[1,[3,5],1]=-1/R
-ecap=np.unique(np.r_[ell,round_edge])
-np.savez_compressed(out/'fixed-mixed-curvature-sphere-target-and-its-two-complete-physical-positive-caps.npz',
-        half_meridian_table=np.array([round_density(k) for k in ecap]),column_names=['ell','J','Jprime','Jsecond','sphere_z','density','log_density_z','log_density_zz'],
-        positive_corrections=[rc1,rc2],material_period=period,pole_arclength=L,material_s=s_cap,levels=levels,
-        upper_six=cap,lower_six_outward_radial=cap*[1,-1,1],upper_normal=capn,lower_normal=capn*[1,-1,1],
-        two_pole_regular_six=pole_six,cap_radius=R,cap_pole_height=h_pole)
-print('whole genuine round caps',round_edge,pc,rc1,rc2,'flat target',c1,c2,flush=True)
-s256=np.arange(256)*period/256
-_,nor,tang,kap,kap_s=g['profile'](s256)
-np.savez_compressed(out/'new-waist-spherical-coordinate-angular-map-and-its-first-two-derivatives.npz',
-    material_s=s256,horizontal_core_normal_angles=np.unwrap(np.arctan2(nor[:,1],nor[:,0])),
-    horizontal_core_normal_angle_s=kap,horizontal_core_normal_angle_ss=kap_s,period=period)
+if config.get('reuse_proved_density_and_cap_artifact'):
+    bank=Path(sys.argv[3])
+    name='fixed-radial-target-from-both-regular-poles-to-the-complete-real-hyperbolic-collar.npz'
+    with np.load(next(bank.rglob(name))) as previous_density:
+        c1,c2=previous_density['positive_corrections']
+        means=np.mean(previous_density['positive_pulse_intervals'][:,:2],axis=1)
+    print('Retaining the saved regular-pole densities, physical upper and lower caps and all 256 angular derivatives',flush=True)
+else:
+    # Use a single specified rotational metric through both regular poles. Input angles and levels fix the meridian units.
+    L=float(config['full_reference_pole_arclength']);start=hard+last
+    pulse=[(1.83,2.18,.03),(4.83,5.54,.035)]
+    means=[(a+b)/2 for a,b,e in pulse]
+    total=sigma+j
+    target=J0+j*(L-start)
+    c1=(target-total*(L-means[1]))/(means[1]-means[0]);c2=total-c1
+    def step(x):
+        x=np.clip(x,0.,1.)
+        return x**4*(35-84*x+70*x*x-20*x**3)
+    def forcing(l):
+        return -sum(c*step((l-a)/e)*step((b-l)/e)/(b-a-e) for c,(a,b,e) in zip((c1,c2),pulse))
+    def body(l,z):return [z[1],forcing(l),sigma/z[0]]
+    early=solve_ivp(lambda l,z:[sigma/jj(l-hard)[0]],(hard,start),[sigma*hard],
+                        method='DOP853',rtol=2.3e-14,atol=3e-16,max_step=.001,dense_output=True)
+    parts=[]
+    jstate=np.array([J0,j,early.y[0,-1]])
+    knots=sorted(set([start,*[v for a,b,e in pulse for v in (a,a+e,b-e,b)]]))
+    for a,b in zip(knots,knots[1:]):
+        row=solve_ivp(body,(a,b),jstate,method='DOP853',rtol=2.3e-14,atol=4e-16,max_step=.004,dense_output=True)
+        parts.append(row);jstate=row.y[:,-1]
+    hi=knots[-1]
+    assert abs(jstate[0]-sigma*(L-hi))<1e-10 and abs(jstate[1]+sigma)<1e-10
+    pole_const=jstate[2]+np.log(L-hi)
+    def density(l):
+        if l<hard:
+            J,jp,jpp,V=1.,0.,0.,sigma*l
+        elif l<start:
+            J,jp=jj(l-hard);jpp=d(l-hard)**2*J;V=early.sol(l)[0]
+        elif l<hi:
+            row=parts[min(np.searchsorted(knots[1:],l,side='right'),len(parts)-1)]
+            J,jp,V=row.sol(l);jpp=forcing(l)
+        else:
+            gap=L-l;J=sigma*gap;jp=-sigma;jpp=0
+            z=(np.exp(2*pole_const)-gap*gap)/(np.exp(2*pole_const)+gap*gap)
+            den=((np.exp(pole_const)+np.exp(-pole_const)*gap*gap)/2)**2
+            return [l,J,jp,jpp,z,den,-2/(1+z),2/(1+z)**2]
+        z=np.tanh(V);den=(J*np.cosh(V)/sigma)**2;h=1-z*z
+        dz=2*(jp/sigma+z)/h
+        dd=2*(1+J*jpp/(sigma*sigma*h))/h+4*z*(jp/sigma+z)/(h*h)
+        return [l,J,jp,jpp,z,den,dz,dd]
+    ell=np.unique(np.r_[np.linspace(0,L,4097),hard,hard+width,start,knots])
+    tensor=np.array([density(x) for x in ell])
+    np.savez_compressed(out/'fixed-radial-target-from-both-regular-poles-to-the-complete-real-hyperbolic-collar.npz',
+        half_meridian_table=tensor,column_names=['ell','J','Jprime','Jsecond','sphere_z','density','log_density_z','log_density_zz'],
+        material_period=period,pole_arclength=L,first_full_negative_width=width,zero_K_return_width=transition,
+        positive_corrections=[c1,c2],positive_pulse_intervals=pulse,pole_conformal_constant=pole_const)
+    # A second fixed target uses two genuine radius-two regular spherical pole caps.
+    R=2.;h_pole=4.394
+    rise=.12
+    round_edge=hi+rise
+    def roundK(l):return step((l-hi)/rise)/(R*R)
+    x=L-round_edge
+    Jround=sigma*R*np.sin(x/R);jround=-sigma*np.cos(x/R)
+    back=solve_ivp(lambda l,y:[y[1],-roundK(l)*y[0]],(round_edge,hi),[Jround,jround],
+                   method='DOP853',rtol=2.3e-14,atol=2e-16,max_step=.002,dense_output=True)
+    rightJ,rightj=back.y[:,-1]
+    ctot=j-rightj;ctarget=J0+j*(hi-start)-rightJ
+    rc1=(ctarget-ctot*(hi-means[1]))/(means[1]-means[0]);rc2=ctot-rc1
+    def openforce(l):
+        return -sum(c*step((l-a)/e)*step((b-l)/e)/(b-a-e) for c,(a,b,e) in zip((rc1,rc2),pulse))
+    round_parts=[];rz=np.array([J0,j,early.y[0,-1]])
+    for a,b in zip(knots,knots[1:]):
+        val=solve_ivp(lambda l,y:[y[1],openforce(l),sigma/y[0]],(a,b),rz,method='DOP853',
+                      rtol=2.3e-14,atol=3e-16,max_step=.004,dense_output=True)
+        round_parts.append(val);rz=val.y[:,-1]
+    assert abs(rz[0]-rightJ)<1e-10 and abs(rz[1]-rightj)<1e-10 and min(rc1,rc2)>0
+    closing=solve_ivp(lambda l,y:[sigma/back.sol(l)[0]],(hi,round_edge),[rz[2]],method='DOP853',
+                      rtol=2.3e-14,atol=3e-16,max_step=.002,dense_output=True)
+    pc=closing.y[0,-1]+np.log(np.tan((L-round_edge)/(2*R)))
+    def round_density(l):
+        if l<start:return density(l)
+        if l<hi:
+            row=round_parts[min(np.searchsorted(knots[1:],l,side='right'),len(round_parts)-1)]
+            J,jp,v0=row.sol(l);jpp=openforce(l)
+        elif l<round_edge:
+            J,jp=back.sol(l);jpp=-roundK(l)*J;v0=closing.sol(l)[0]
+        else:
+            x=L-l;t=np.tan(x/(2*R));exp2=np.exp(2*pc)
+            z=(exp2-t*t)/(exp2+t*t);dn=1+z+exp2*(1-z)
+            value=(2*R*np.exp(pc)/dn)**2
+            return [l,sigma*R*np.sin(x/R),-sigma*np.cos(x/R),-sigma*np.sin(x/R)/R,z,value,
+                    -2*(1-exp2)/dn,2*(1-exp2)**2/dn**2]
+        z=np.tanh(v0);H=1-z*z;value=(J*np.cosh(v0)/sigma)**2
+        return [l,J,jp,jpp,z,value,2*(jp/sigma+z)/H,2*(1+J*jpp/(sigma*sigma*H))/H+4*z*(jp/sigma+z)/H**2]
+    levels=np.linspace(round_edge,L,65)
+    s_cap=np.arange(256)*period/256
+    ex=np.column_stack([np.cos(sigma*s_cap),np.zeros(len(s_cap)),np.sin(sigma*s_cap)])
+    ep=np.column_stack([-np.sin(sigma*s_cap),np.zeros(len(s_cap)),np.cos(sigma*s_cap)])
+    ey=np.array([0.,1,0.])
+    cap=[];capn=[]
+    for l in levels:
+        x=(L-l)/R;si,co=np.sin(x),np.cos(x)
+        n=si*ex+co*ey
+        cap.append(np.stack([(h_pole-R)*ey+R*n,R*sigma*si*ep,-co*ex+si*ey,
+                          -R*sigma*sigma*si*ex,-sigma*co*ep,-n/R],axis=1));capn.append(n)
+    cap=np.asarray(cap);capn=np.asarray(capn)
+    pole_six=np.zeros((2,6,3));pole_six[:,0]=[[0,-h_pole,0],[0,h_pole,0]]
+    pole_six[:,1]=[1,0,0];pole_six[:,2]=[0,0,1]
+    pole_six[0,[3,5],1]=1/R;pole_six[1,[3,5],1]=-1/R
+    ecap=np.unique(np.r_[ell,round_edge])
+    np.savez_compressed(out/'fixed-mixed-curvature-sphere-target-and-its-two-complete-physical-positive-caps.npz',
+            half_meridian_table=np.array([round_density(k) for k in ecap]),column_names=['ell','J','Jprime','Jsecond','sphere_z','density','log_density_z','log_density_zz'],
+            positive_corrections=[rc1,rc2],material_period=period,pole_arclength=L,material_s=s_cap,levels=levels,
+            upper_six=cap,lower_six_outward_radial=cap*[1,-1,1],upper_normal=capn,lower_normal=capn*[1,-1,1],
+            two_pole_regular_six=pole_six,cap_radius=R,cap_pole_height=h_pole)
+    print('whole genuine round caps',round_edge,pc,rc1,rc2,'flat target',c1,c2,flush=True)
+    s256=np.arange(256)*period/256
+    _,nor,tang,kap,kap_s=g['profile'](s256)
+    np.savez_compressed(out/'new-waist-spherical-coordinate-angular-map-and-its-first-two-derivatives.npz',
+        material_s=s256,horizontal_core_normal_angles=np.unwrap(np.arctan2(nor[:,1],nor[:,0])),
+        horizontal_core_normal_angle_s=kap,horizontal_core_normal_angle_ss=kap_s,period=period)
 previous=None;all_summary=[]
 for size,steps,drop_steps in config['native_refinements']:
     summary,W,N=solve(size,steps,drop_steps)
@@ -272,4 +307,4 @@ for size,steps,drop_steps in config['native_refinements']:
         print('registration versus previous independent resolution',summary['refinement_max_xyz'],summary['refinement_max_normal'],summary['refinement_max_all_six'],flush=True)
     previous=(W,N);all_summary.append(summary)
     (out/'full-cauchy-cone-and-jacobi-summary.json').write_text(json.dumps({'radial_J_Jprime':[float(J0),float(j)],
-                 'positive_correctors':[c1,c2],'pulse_means':means,'all':all_summary},indent=2))
+                 'positive_correctors':[c1,c2],'pulse_means':list(means),'all':all_summary},indent=2))
