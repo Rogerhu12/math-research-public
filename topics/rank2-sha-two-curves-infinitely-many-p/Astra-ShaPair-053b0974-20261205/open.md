@@ -157,3 +157,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## Deepening one auxiliary conductor preserves a one-digit limitation
 
 [The third R63 supplement](results/R63-third-supplement-uniformly-bounded-missing-mixed-orbits-at-arbitrary-auxiliary-depth.md) proves that the number of missing actual mixed character orbits is bounded independently of the depth of one auxiliary conductor. Its primitive derivative is nevertheless divisible by $p^{k-1}$ at level $p^k$, because the other conductor still has order $p$. Thus arbitrarily many nonzero auxiliary levels do not give arbitrarily many digits of the fixed original scalar. A useful next input must address the actual two-ended integral geometry, a small-prime average with all point conditions, or another valid original-primary comparison.
+
+## The moving correspondence removes ordinary points exactly
+
+[The eighth R195 supplement](results/R195-eighth-supplement-the-two-division-coordinates-on-the-semistable-hecke-correspondence.md) gives an exact trace on the actual two-legged level-$M\ell$ Kummer cover for every allowed auxiliary prime. Atkin–Lehner interchanges the two smooth components and leaves only the supersingular nodes in the fixed-point count. Nearby cycles add the exact factor $1+\ell$ when using the generic fibre. The node gluing records the individual Kummer values themselves; this is a representation varying with the auxiliary prime. The fixed-cover short-prime supply and the original common-index arithmetic remain unresolved.

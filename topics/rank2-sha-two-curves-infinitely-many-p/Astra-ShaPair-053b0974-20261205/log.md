@@ -715,3 +715,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 0297677b R1/H/log全文root核，global全文独核；线性Int degree与fixed-mask实际weighted gZ归先，不重报R177或假定mask严格节省。
 - Actions47882286405/job146849958744 actual公/私pull17:45:12/17:47:44成功，完整SHA/log hash与三README同入H；私957新H全文读，深层nonvanishing仍不代central。
 - 当前旧H逐字归档。6aa90a0cbd6e63b15fd85dc51891fa4fda5c08c5的64result blob及H/log/request核完，#85 7490830299；更正固定trace条目起时为实际17:32。
+
+## 2026-12-07 17:59:21 UTC — exact two-legged supersingular trace without a size cutoff
+- root/global完整核双[p]坐标、wF节点、branch交换负号与nearby-cycle fee；DR VI6.9及其proof、Illusie (1.1.3)/(1.2.3)/(2.7.1)/6.3原文读过。
+- special与generic trace精确相差1+ell，分别modp³/p⁴读原SS平方和；表示仍随ell的节点粘合变，不声称fixed Cheb或原c_p非零。
+- aeaf778850004c23f4320b73012c5f64cfc110f6五文件exact、#85 7491132278；actual双库17:45/17:47回执已保，继续真同轨相关平均。
