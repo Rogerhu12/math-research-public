@@ -364,3 +364,7 @@ L398–403
 ## 第399批：直接接首个2453方向试场
 
 L404–406
+
+## 第408批：复用完整3023场的8192材料源
+
+物理入口与388参数保持原签；使用[806块接续作业](parameters/contact_H080_soft_free270_complete_the_remaining_806_angular_source_tiles_4f20805d_job.json)的全部参数，已有3630块不重算。实际[运行清单](results/runs/47865030423/extension-1-H080-soft-free270-complete-the-remaining-806-angular-source-tiles/run.json)列原worker `47b6e1c9…`、参数 `b282443b…`、恢复登记 `b446456d…`及完整输出签。原物理ZIP为16086099962／135414 B／`f01b96f292376874cbb70b0c5ccaa797bb463c3516273cfd775ea5583dfc720d`。后续邻角要取此物理档，原270°末场及五个主力分量仍按339／324的原登记恢复；此档另存G3与8192两组壳／投影力和两张原面网。
