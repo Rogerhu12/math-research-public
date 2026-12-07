@@ -6,8 +6,8 @@
 
 ## 同步与完整历史
 
-两库已实际blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
-[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/f7fc73c17e389bc472e5633262180be2351954ce/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部旧结论、原输入、逐次三规读取与恢复/NFF/磁盘满责任；历史链接及未知尾继续。原生实际pull/read均立即比较三规，至少每小时一次，有差即执行；最新记录列于页末。盘满后曾将活动checkout/git/helper移到tmpfs；23:10重连tmpfs已清，持久原副本和active/native/git-before-tmp-2302备份完整保留，正重新部分克隆。所有已公开科学源保留，未推正文亦在内存和持久稿。R1400在cc76盘满截断，38ad7af9完整恢复9702B，空版不作结论。23:08宿主又离线，按根8小文本发布；API不冒实际pull，不删他人内容。
+两库已真实blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
+[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/1243faaeb35bc2a2e254a6a269427cabeadab7af/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部原源、旧结论、失败/未知尾、历次pull/read与NFF/盘满/tmpfs失效责任。最近活动部分克隆/tmp/larger-native-2313/public-work，helper同父目录retry_push.py；持久原副本及active/native/git-before-tmp-2302备份保留。23:14实际pull/read eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b，后续最新在页末，三规空差；每次pull立即检查、至少每小时一次。R1400盘满空版cc76已38ad完整修复9702B。API保全不冒pull，不删他人内容。
 [当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)及上述固定H共同保全历史导航。
 
 ## 已付的新数学输入
@@ -29,7 +29,8 @@
 [全Cartesian平/扁南盘比较及四冷源](notes/2026-12-08-c3-cartesian-flat-and-oblate-comparisons.md)保全部实际预算：平南五阶段真G .360264、C·D10.2603；扁正南真帽加全2jet肩G .451674且极距过长。均非合格，不原样重跑。
 旧强北双轴七返回、完整Codazzi矩和下一宽帽字均已全返失败，全部实际输入/冷源沿固定H和原正文留存。正南帽+有号肩的一阶仅给极点线；强幅必须纳入受迫j6及更高角、均值g和实际单姿，不能以线性共振当非线性闭合。
 
-[真正两极帽的完整stage1–4](notes/2026-12-08-c3-cartesian-whole-design-through-genuine-poles.md)及六个新冷源已付。forced k6只把小幅残差推到三次，ε=.15仍G_arc1.05403。其后22/27/20/22接受步，真极帽与二阶体全2jet拼接；最密N540/Q128同一闭XYZ：G=.07209360、C=2.69931481、D样本3.58729504、七标.20768236D、CD9.68324、普通支持>.52016。均为完整数值比较；尚欠连续几何证、ppm与固定g原容差，裸phase同像。所有g/原强圈实际坐标均重算，不冒同g精化。
+[真正两极帽的完整stage1–4](notes/2026-12-08-c3-cartesian-whole-design-through-genuine-poles.md)及六冷源已付：22/27/20/22接受步，forced k6与真极帽全2jet，最密同体G=.07209360、七标.20768236D、CD9.68324。
+[延拓stage5/6及三冷源](notes/2026-12-08-c3-prolonged-cartesian-design-and-actual-gauss-rows.md)已全公开：631控、6/6/6再4步，零冷重算逐字复现。独立N640/Q128同一真闭XYZ的stage6 G=.04717315、C2.69858194、D样本3.58931919、七标.20785809D、CD9.68607、普通支持>.54697；真K残差峰3.97916。真极盘近machine只属各自开盘。连续几何证、ppm、固定g原精度和像变仍欠，不移借别体；裸phase同像。
 完整II/Gauss与真XYZ两组继续联立：冻结北界退正纬、原负袖全部释放为内部物面；whole-S²标量H消Codazzi和两极正则，完整Gauss及新世界几何仍未解。单Gauss拟合可掉宏幅，必须同时约束同一闭XYZ的材料标、C/D/支持。
 
 [R1399](results/R1399-radial-jet-lock-above-a-square-root-second-form-modulus.md)在完整共享2jet渐近口证明 |ΔK|≤C(√sω+ω²+s²)，故ω=o(√s)锁K′，一般C²未排。全jet锁只在两边II足够单侧光滑时成立；裸C²只直接给共有R,p,K。光滑g本身不保证II光滑。一般C²特征边界层未排，不能把有限光滑Fourier失败提升为C²不可能。当前仍优先正纬释放的光滑整域构造。
@@ -49,4 +50,4 @@ R1377闭宏/像变/reach但G.003807；R1381宏精确开带有768边界边；R136
 [完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146两份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
 在4f658eff由完整非递归树差精确计本题199928231B；其后仅Run146保全6559B和两删除120063B，ac3088cf为199814727B。新源继续计预算；不存派生数组、不切块、不改历史。
 
-恢复后实际pull/read（每次立即比较三规）：`3254741194eed70eb5c8ff2e6c9efe412548af51`、`049d888ec26766e97eaa86803952b1886033805e`、`ede6ece741ae85f723faafbabcaf901692e9eff8`、`72ac6e715bb3a14677dd505760ba49ae542ce916`、`b46b36112c90d7ec6ba3b9ee817e7c6352423dbd`、根最近成功 `ade57d39f953534c6916ba5850c8f4b0077c5c49`，随后磁盘满失败仍立即比 `ae870d2323fe466b4a064be6603ee6c5f1ccb1f1`；global独立 `39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40`。均空差，全部更早实际链见上述f7fc73c固定H。
+恢复后实际pull/read（每次立即比较三规）：`86d58a80ff684b865ab76cf1c7b7cdd5073e9853`、`6694515be86c97c843a973d7958f19dbc4e32f37`、`fd17ac2e61b69476651ad3ae056fcbcdbc957feb`、`19fa92eb155e2572f5400edb551feb2e7bf12139`、根 `3254741194eed70eb5c8ff2e6c9efe412548af51`，global独立 `9a062c13517f1725cf58b1ceee52d0348a20d7bd`。均空差；此前完整逐次链见上述1243faae固定H。
