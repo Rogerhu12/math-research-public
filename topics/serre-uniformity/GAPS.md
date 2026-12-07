@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2100：同一原理想类、双边本原素与六个完整短式族**：[R2100](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。非整n=B^P及任|t|<2n、(t,n)=1给虚F中精确类阶g|P；每e|P/g,e>1迫两端2n±t各有不同r_e²，且2e|r_e−χ_F(r_e)，跨e/两端全异。432|m且0<J<1728时F=[c₄]，逐最高层或由见证或由同一类阶支付；任非整J可作四域八邻数。所有y²=x³+x+C、x³+3x+C，以及x³+3d s²x+C（d19/43/67/163，supp s⊂6d）的非CM成员全排p>37，全部整边界864/432/1296以同一F23迹−4/−6/8付清；另x³−3x+C、C3mod6由差4的真Tate两幂全排。变化类群/双侧支撑仍开。
+
 - **R2099：无极点的两项有效支撑界**：[R2099](results/R2099-two-effective-support-bounds-with-no-denominator-primes.md)。原J=m/n、T=m−1728n、全部实际最高层积P满足P≲min{rad(6m)R₂(T),R₃(m)rad(6T)}^C，绝对有效、全部商与全部有理分母。因整模型g同时除c₄³/c₆²，亦P≲min{rad(6c₄),rad(6c₆)}^C；固定任一整短式系数的素支撑，另一项任意的全族由同一有效界覆盖。非整以真n=B^P及BBGMOS的S-norm版指数界付任大S单位；整J用Th2.1(ii)再保R1838真实d_T≤P^1/5吸收。两端支撑可增长，未给全题绝对界。
 
 - **R2098：所有非同二号商的同时界与偶极点全消**：[R2098](results/R2098-simultaneous-noncommon-cartan-quotients-without-even-pole-support.md)。k为原二挠号、D=|disc k|、U仅正三活动，任s∈Gal(T/k)的同一负号组最高层积P_s²≲ε(3DU)^{1+ε}。J>1728时真复共轭一次取全部原商，故P_all²同界；虚k若不能全负，平均给P_≠k²≲(3DU)^{2+ε}，可相容则仍一次方。W=1+δ+χ_−4 Std₂，两相同极点；每个真实Tate q均P_all|q²−1，倒数和P^(−1/2+o)付全部污染，单一合数分配同一非零迹支付所有最高层。与R2095合给共同虚k全积平方≲(3DU)^{3+ε}V_e log⁵，Siegel无效。全部偶极点不入DU，大支撑未排。

@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成：须全部
 
 ## 最新正式结论
 
+- **R2100：同一原理想类、双边本原素与六个完整短式族**：[R2100](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。非整n=B^P及任|t|<2n、(t,n)=1给虚F中精确类阶g|P；每e|P/g,e>1迫两端2n±t各有不同r_e²，且2e|r_e−χ_F(r_e)，跨e/两端全异。432|m且0<J<1728时F=[c₄]，逐最高层或由见证或由同一类阶支付；任非整J可作四域八邻数。所有y²=x³+x+C、x³+3x+C，以及x³+3d s²x+C（d19/43/67/163，supp s⊂6d）的非CM成员全排p>37，全部整边界864/432/1296以同一F23迹−4/−6/8付清；另x³−3x+C、C3mod6由差4的真Tate两幂全排。变化类群/双侧支撑仍开。
+
+源d6dc6882/blob47c44229全文根核、kummer独审；Patel§2原定义/Th2直接核，固定23三证书实际exit0，六类群短Minkowski证完。R2099成功adfd93759acbd2ca336736d271cdae353627959a/blob5dd2704ed8250e144bd8729ee4ac06df0b6f42ab。
+
 - **R2099：无极点的两项有效支撑界**：[R2099](results/R2099-two-effective-support-bounds-with-no-denominator-primes.md)。原J=m/n、T=m−1728n、全部实际最高层积P满足P≲min{rad(6m)R₂(T),R₃(m)rad(6T)}^C，绝对有效、全部商与全部有理分母。因整模型g同时除c₄³/c₆²，亦P≲min{rad(6c₄),rad(6c₆)}^C；固定任一整短式系数的素支撑，另一项任意的全族由同一有效界覆盖。非整以真n=B^P及BBGMOS的S-norm版指数界付任大S单位；整J用Th2.1(ii)再保R1838真实d_T≤P^1/5吸收。两端支撑可增长，未给全题绝对界。
 
 源42beafb805e6d1c6e2c011fda719aa741b4b58f3/blob5e55d3c118688528da14533d38ca16cb2c2b5579全文根审，BBGMOS原Th2.1(ii)、2.2完整常数直接读；R1838全文blob685ed0a26650029b55afff8925897735936cbfb4核真实次数。
@@ -28,13 +32,13 @@ R2095同商实际首脱层e∈{1,2,3}给P_k²≲DUV_e log⁵有效；R2094小DU�
 
 ## 已冻结待核与继续方向
 
-1. BHV源d6dc6882218ebcd3bb18773530e704228503c508/blob47c44229328174f8d45104bb818342c133407029，notes/2026-12-07-the-original-intermediate-quadratic-field-and-two-primitive-divisors-at-each-exceptional-depth.md。root全文核了同一理想类g|P、两Lehmer对、逐e两端平方素及四邻域；kummer完整独审通过。下一核BHV一手定义及固定F23证书后正式登记六个类数一短式全族。只对虚域吸收单位，实域无限单位不借用；split例C≡3mod6用直接Tate即可。
+1. BHV d6dc已正式R2100；其通用大类阶和双侧见证仍开。
 
 2. height反向二表c1c7c07f90dad4eaa68289809783d8507384d0e1/blob6111dd9cc6c8c61df0bcefa3ba22659d40e7f776，notes/2026-12-07-the-original-dyadic-field-from-the-valuation-and-a-fourth-power-bound-for-all-depths.md。全二型及b8/12/6u1用同一局部元让所有实际K同负，接R2090全积四次；kummer独审通过，root待全文。
 
-3. 原c₄±平方且既约分子m立方候选：global正平方dc62c12b75a4a01de4cd7f40205e4900de0f331f，notes/2026-12-07-the-positive-square-c4-locus-and-the-frey-curve-at-three.md；height负平方6b09f9f3ab3d5bc1527b6481733834e087137254/blob159ce49fa155f2f7739cce1cd581830f2f123778，notes/2026-12-07-the-negative-square-invariant-and-the-complete-two-six-denominator-equation.md。前者BVY及真3惯降18，后者Bennett–Chen V²+X⁶=B^p。root未全读不改覆盖；p1mod3由R15有m立方。
+3. 原c₄±平方且既约分子m立方候选：global正平方dc62c12b75a4a01de4cd7f40205e4900de0f331f，notes/2026-12-07-the-positive-square-c4-locus-and-the-frey-curve-at-three.md；height负平方6b09f9f3ab3d5bc1527b6481733834e087137254/blob159ce49fa155f2f7739cce1cd581830f2f123778，notes/2026-12-07-the-negative-square-invariant-and-the-complete-two-six-denominator-equation.md。前者BVY及真3惯降18，后者Bennett–Chen V²+X⁶=B^p。root已全文读两源，直接核BVY刊本完整所需接口及Bennett–Chen Th1；kummer独核通过。待整边界与原局部最终复核后合并正式，当前不改覆盖；p1mod3由R15有m立方。
 
-4. kummer八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c，notes/2026-12-07-the-first-octahedral-escape-at-eight-and-positive-central-values-at-a-genuine-pole.md。首脱m3的真实模8顶层及物理首槽，代理互核通过、root待读。乘积零不能当两因子各零；正在追加用单parity Petersson已知非零因子消费。正根号不当非零。
+4. kummer八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c，notes/2026-12-07-the-first-octahedral-escape-at-eight-and-positive-central-values-at-a-genuine-pole.md。首脱m3的真实模8顶层及物理首槽，代理互核通过、root待读。乘积零不能当两因子各零；追加源666bdc8a0f56a5b868adca656770731ae4ad15c9/blobe648aa2ba0deb1e650418ab6b71ed40d2fe826f1，notes/2026-12-07-a-single-octahedral-central-zero-and-order-three-over-the-original-quartic-field.md；单parity Petersson已知非零因子消费，root待全文。正根号不当非零。
 
 5. 七母dacd92cbf8c817a604f56d70307d9c26b9dd9ef7/blob9624d7ff30eac5b11f62bb7ef2d57375be76ae34，notes/2026-12-07-the-ramified-seven-torus-and-the-rational-pole-on-the-original-nonsplit-seven-curve.md。E[7]⊂Nns7且7|D_K的全rat√D_K近p窗，global独核，root待全文。5S4且5歧旧R119已空撤回，不记新排除。
 
