@@ -1,0 +1,26 @@
+{
+  "C": "1/4",
+  "d": "13/100",
+  "c0": 2,
+  "end_P": "223/100",
+  "r": "43/100",
+  "H": -2,
+  "polar_radius": ".35",
+  "normal": "outward T cross E on donor, -e_z on receiver",
+  "source": "9ed5e579cbeb6bb914c8c7d9f8f2de216d9f4d2c",
+  "expected_output": [
+    "actual-positive-exit-complete-disk.npz",
+    "actual-circle-0128.npz",
+    "directed-radial-cells.npz"
+  ],
+  "stored_six_order": [
+    "F",
+    "F_s",
+    "F_u",
+    "F_ss",
+    "F_su",
+    "F_uu"
+  ],
+  "angular_motion": "R_z(-tau)F(s,u+tau)",
+  "riemannian_chart": "s is increasing physical unit geodesic arclength, u increases counterclockwise at pole"
+}
