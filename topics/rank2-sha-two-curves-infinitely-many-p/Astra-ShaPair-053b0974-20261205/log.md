@@ -359,7 +359,13 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Root/global independently audited the complete proof. Continue the full Faber/principal-part and CRT budget on this same rational integer, with no field-degree or coordinate-scale loss suppressed.
 
 
-### 2026-12-07 06:56 UTC — Restore actual source synchronization during executor outage
+### 2026-12-07 06:55 UTC — Restore actual source synchronization during executor outage
 - Removed the regenerable R175 JSON output under root rule 15, retaining its checker, fixed parameters and receipt SHA-256 in the proof.
 - Added this session's read-only `.github/workflows/sha-pair-053b0974-source-sync.yml` under root rule 13 because the local executor cannot perform the due private pull; no private file contents or credentials are logged.
 - Public actual pull at 06:37:22 is recorded; private timeout/reconnection failures are not counted as success. Continue the two original toric tests and exact single-cusp principal parts while the fallback runs.
+
+
+### 2026-12-07 06:59 UTC — One joint integer with exact representative freedom
+- Proved the Faber principal-part bound, the rational coefficient at each Gaussian pair, and a single joint CRT preserving the supersingular multiplier and all true logarithmic unit indicators.
+- Proved the full signed finite integer-valued evaluation image and the exact adjustment 0<|A|≤CM; explicitly retained the permitted all-bad multiples instead of claiming nonvanishing.
+- Read-only Actions run 47767626782 completed actual public/private sparse pulls at 06:56:01/06:57:32; all rule blobs stayed fixed. Continue the actual supersingular combination and the two fixed toric types.

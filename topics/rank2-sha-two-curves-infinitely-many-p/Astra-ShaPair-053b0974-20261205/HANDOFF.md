@@ -18,15 +18,13 @@ Castella/CLS/SW/各预印本的ordinary、非零、non-CM等前件不省；两�
 
 R165–171完整接口均在[截至R173交接](notes/handoff-through-R173-original-smith-increment-20261207.md)：原primitive/old/toric框、实际D与fixed h、两星rank2支持、固定cusp系数整性、完整Hamilton/DFT、fine-label全矩零节点及全precision周期、SS线性极阶和Legendre整数组全部已付。它们没有将非零形式、不同p条目或局部支持冒作原值非零。
 
-**R172部分Hecke除子：** 同一fine Igusa曲线的两原函数给Δ_s²覆盖，保原微分、所有旧同源与true Q-star。原角向矩是同一个kernel(j)部分除子的Artin符号，闭点推前重数、mass零及j(r_Q)单位的正密度aux门槛均有证明；两覆盖几何群全积。特定部分除子的剩余坐标供给仍缺，任意闭点Chebotarev不填它。Gross §5原文已核。**R172补篇**另分Fp[C_(p^a)]全augmentation与真正W_a系数first angle：扭曲Igusa塔保持k及p∤[k:Fp]，canonical Witt lift的connected-group框精确恢复原星。Δ_s² Witt覆盖的两几何群全积，原全p^a角矩仍是指定partial divisor的Artin读数；bad没有被提升为任意I^b条件。Borger–Gurney已刊§3.2/4/6.1/7.1亲读，root/global全审。
-
-**R173同一整数的Smith增量：** 原residue-sum零比较模与各权harmonic列定义char0非零Fourier minor，Wronskian给poly截断。全split整值三角改基付共同基线，原主列除p；SS消极后进入比较模 iff 原B_d=0，真增同一det的Smith整除。CRT共同mask保全部CM值1，压至O(X)列、loghouse O(X²logX)。
-
-**R174单个linear-height整数：** 全Gaussian四次幂的整值格有固定三角基P_r及log d_r=2rlogr+O(r)。全cusp整数值CRT与同一SS mask构造单个A_i(X)∈O_F，其loghouse O(X)，每个窗口内irregular split p的A_i/p精确读原首位；额外p iff B_i=0。固定Serre-residue校准和独立q₀保证A_i真的非零，q₀从study表剔除。全split/每曲irregular密度及有限相位原样保留；坏素下界与height均linear，尚无严格常数不等式。root/global全文独审。**R174全深补篇**把截断log及其除p都放入真整值格，给共同非零A_i/p或另选A_i*，模p^a精确读原首导、loghouse O(aX)且常数不随a改变。所有irregular split的全cusp unit indicators由单权高幂极限付清，log E与log D₀逐系数消去。有限Gaussian评价格按residue簇的Vandermonde给精确index，首位signed pair像满；加形式degree不能免费增加独立读数。继续原加权像的真实常数与两个marked读数的联合约束。
+R171–174的精确接口及根审均见[截至R176交接](notes/handoff-through-R176-rational-cusp-20261207.md)：R171保原有限代数数组；R172及全精度补篇把真正first angle化为扭曲Igusa/Witt覆盖上指定partial Hecke divisor的Artin符号，几何积群满而该除子供给未证；R173使原bad确增共同非零det的Smith整除；R174及全深补篇构造loghouse O(aX)的共同非零整数，精确保所有irregular split的unit indicators和原首导，各p的finite evaluation index也已付。指定读数的非零与严格预算仍缺，任意点Chebotarev或形式degree不能代替。
 
 **R175两原导数共用同一primitive tangent：** 用原P219的137-Weyl升D及完整旧3/73/2标，构造同一个G137的第二固定测试；与原137测试在两条完整ordinary族上呈对角，非零分支交换。第二首导精确为−b⁻¹Ω_p D(0)M′219。每个local phase、73² degeneracy及其73^m、最终index顺序和Néron框已付；无新square-root选择、无D的measure假设。固定D(0)在2281的全136项证书为−16，55个A219系数与原R135逐字一致；root用V8执行完整checker，global异实现重算且双方全文审。该place仅证参考常数，不是Sha成功p。
 
 **R176有理整数与真实cusp半径：** primitive Θ_m的几何Gal字符精确χℓ（含Tate根标的diamond），代数pure jet有理，取m_j=(p^f−1)p^j先作代数共轭再极限，证明所有共轭原泛函对D的值。等变平均hχ与Q校准保原M′，使R174所有共同scalar真在Z，height不再损[field]。j-mask保所有旧标1，fractional Nz≤p_max/12+O(1)；D₀²或4ℓ整数缩放损失明确保留。另按固定coset z=τ+w作两Gaussian-place CRT及归一trace，可用Nw≤p_max/12+O(√X)。Gaussian整值factorial给原生评价常数(1/2)e^(L′/L)·p_max/12+o(X)，只估该项，mask/谐波CRT及真实cusp费用没有被忽略。root/global全文审。
+
+**R177联合一次CRT：** 整Faber基使实际尖点主部在坐标之外只增O(√D+log D)对数成本；逐非实Gaussian共轭pair的系数经全部harmonic矩和Vandermonde降为固定整分母的iQ。每个原SS坐标乘真正带unit indicators的log节点后只CRT一次，给同一非零A∈Z精读全部p^a原M′。全Int_Q(Z[i])有限signed像满且校准保非零；一个固定基坐标的自由度更给0<|A|≤CM。所有原值零仍允许该有限商，故下一步必须使用原算术组合而非代表元大小。root全文核。
 
 ## 他会已登记输入
 
@@ -44,15 +42,15 @@ R165–171完整接口均在[截至R173交接](notes/handoff-through-R173-origin
 
 ## 规则与同步
 
-历史actual pull、断线小文本保存及回执见交接归档。06:37:22公库fresh partial clone/pull至c145b8cf，H=308e71eb与R176逐字一致，公根/题面未变。私库最近成功仍05:55:45的f2d4a765；06:37 fresh clone后的pull超时，06:46/06:52终端重连失败，均不计成功。为恢复实际同步，按根13增加本会只读Actions workflow；其run未完成前不记成功。06:28 API限流退避恢复；根15要求移除可重算R175 JSON，只留脚本、参数和hash。API不计actual pull。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行，API不冒计pull。
+历史actual pull和中断回执见[截至R176交接](notes/handoff-through-R176-rational-cusp-20261207.md)。本机06:37:22公库实际partial clone/pull至c145b8cf，规则未变；私库本机05:55:45后两次timeout/重连失败均不计成功。按根13建本会只读workflow，Actions [run 47767626782](https://github.com/Rogerhu12/math-research-public/actions/runs/47767626782)于06:56:01公库、06:57:32私库实际partial clone/pull成功（远程runner，不冒称本机）；三规则blob未变。该run decoded job log的SHA-256为`3fd03b56aa2693cd45b02a1ba1ea9a61c1b443aa438ef427c362774cb6a7bf63`，无可重算输出入库。API不计actual pull。根15已移除R175可重算JSON，证明保脚本、参数和hash。两库至少每小时实际pull；非快进立即literal pull --rebase再推，变化只读diff后执行。
 
 #85近期R171–173各提交回执已逐字回读；06:03复核全部9个题issue标题和三活跃串全评论（163/250/97），新增e612的R1已补读并双重审核。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: c145b8cf4b0e27c99639566b51d8e2b7db7448ce
-- private_read_commit: f2d4a765cc87ce0e6760698e2e2c7dcaa0843efe
+- public_read_commit: f6992c811d5316b4de234553d8990586ff897cca
+- private_read_commit: 02e0567864ea12a3c08027871d1208474e2cd4a8
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- private_pull_observed_utc: 2026-12-07 05:55:45 UTC
-- public_pull_observed_utc: 2026-12-07 06:37:22 UTC
-- public_api_read_commit: cbaf93bb147ec977d6c6e940ff186e104cf5cc4a
+- private_pull_observed_utc: 2026-12-07 06:57:32 UTC
+- public_pull_observed_utc: 2026-12-07 06:56:01 UTC
+- public_api_read_commit: 78f95b695327689c079a957a0d3321a639fc2c99
