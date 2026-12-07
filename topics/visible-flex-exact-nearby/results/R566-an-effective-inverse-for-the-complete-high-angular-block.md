@@ -1,0 +1,56 @@
+# An effective inverse for the complete high angular block at the nonlinear rotation root
+
+Use the four-mode nonlinear meridian, physical rotation and optical coordinates of [R556](R556-the-prescribed-physical-rotation-at-a-nonlinear-four-mode-radial-zero.md), [R560](R560-an-all-frequency-signed-half-turn-gap-at-a-nonlinear-meridional-zero.md) and [R561](R561-analytic-characteristic-coordinates-at-the-nonlinear-meridional-rotation-root.md). In the R518 matching row retain both polar lines, placing every slow and fast component with \(|j|<J=2^{108}\) in the border before eliminating either port. The remaining high matching row, with the two exterior weights \(\sqrt{|j|}\), has inverse norm **less than 20** in the fractional row normalization below. Its physical crossing includes all intermediate frequencies. The finite border and its return through this inverse still require a separate calculation.
+
+## Whole-field inputs
+
+Write \(q=-k,\ z=\sqrt q,\ u=3(x+s),\ v=3(x-s)=g_\tau(u),\ D=r_+r_-\). With \(H,g,L,V\) as in the [R564 material potentials](../notes/2026-12-07-e68bc6c3-R556-complete-riemann-kernel.md), the actual residual potential is
+\[
+ U=P/D-V_0(s),\quad P=-q''/(4q^2)+5(q')^2/(16q^3)-Hq'/(4q^2)+B/q,\quad
+ B=-D_0g/2-g^2/4-Hg/2+qL+V .
+\]
+Here \(D_0=\partial_\tau-(M/C)\partial_\theta\). Write \(D_u=\partial_\tau|_u\). From R561/R564, \(D^{-1}<3.573,\ \Re g_\tau'>.31,\ |r_-|_{.0008}<3\). At fixed \(u\), \(s_\tau=zr_-\), \(v_\tau=-6zr_-\). Each own-leg derivative of \(\log r_\pm\) equals \(-H\). Taking the opposite leg for one factor adds a term of absolute size at most \(6zr_+|\partial_u r_-|/r_-\). Cauchy on the .0008 strip, \(r_+<1/.59,\ r_->1/1.89,\ z<1\) give \(|D_u\log D|<80060\).
+
+On either side of every material knot the actual field satisfies
+\[
+ |B|<3.21\,10^9,\quad |D_u B|<3.75\,10^{16},\quad |H|<24,\quad |D_u H|<3.03\,10^9 .
+\]
+The [polynomial observer](../notes/r508_physical_material_integral/meridional_wave_derivative_bounds.py) encloses the balanced radial field on every negative-band panel, including both central bubbles. Each material harmonic of order \(m\) after \(l\) physical-angle derivatives costs at most another factor \(8(m+l)\), since the physical angle derivative is a degree-one trigonometric multiplier times the material angle derivative. The meta and jet file SHA256 are ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b and 55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5.
+
+For the actual difference of angular bandwidth nine use the R556/R564 material bounds \(1.36\,10^{-8},6.7\,10^{-7},.0001\) at radial orders zero through two, then Bernstein's inequality. Set the next unknown low radial derivative to zero in the differentiated physical projected equation. Its omitted term is exactly the mass \(P_3(C/W^{3/2})P_3\) applied to that derivative. The inverse norm is below \(1/.020\), and the angular \(L^2\)-to-sup factor is \(\sqrt7\). First differentiation gives the missing third derivative below \(6.655\,10^6\); insert it before the second differentiation, which bounds the fourth by \(8.187\,10^{13}\). The [jet recurrence and interaction prices](../notes/2026-12-07-e68bc6c3-R566-counterpropagating-prices.mjs) carry normalized mixed derivatives and the frozen auxiliary source with the positive-quintic anchor. Both Hessians in the frozen ratio separately satisfy the input boxes. The raw profile and its first two derivatives cost \(2,2.238,4000\): the affine slope is bounded by 1.118255, its positive smoothing kernel of width .002 has derivative \(L^1\) cost at most \(2(109395/65536)/.002\), the final multiplier is below two, and the cutoff equals one. The positive recurrences are widened before the stated decimal ceilings. The actual total low projection solves its ODE in the total low unknown, so the total scalar is \(C^3\) across the bookkeeping quintic knots. Consequently \(U\) is continuous and the piecewise derivative needs no jump fee.
+
+The [metric variation oracle](../notes/2026-12-07-e68bc6c3-R566-metric-variation.mjs) uses the Q160 spline charts for the whole amplitude box. For the fourth normalized logistic derivative use \(p'=p(1-p)e'\); on \(y\le1/64,\ s=1/y\), the degree-eight polynomial exponential bound is below \(10^{-6}\). At the flat bump use the fifth Taylor coefficient of \(\exp(1-1/(1-y^2))\); for \(|y|\ge.995\) the degree-ten exponential bound is below \(10^{-12}\) in the normalized jet. On the four possible pulse edges add \(2(3.251\,10^{-6})2048^3(40)(5.91)\) to \(|q'''|\), by the normalized smoothing-bump derivative prices. The two 4096-cell outer grids overlap the true .0008 collars. Their minima for \(q\) exceed .0146264 and .00175190, and their integrals of \(|q'''|/q^2\) are below \(2.670\,10^{12}\) and \(2.716\,10^{15}\). On the two .00081 root collars the same oracle with 80 intervals per end gives \(|q'''|<38\); the pulse vanishes there.
+
+## Interaction of different characteristic feet
+
+Put \(d=.0008,\ t_0=10^{-9}\), using actual inward material distance. On the two omitted \(t<t_0\) collars the complete density mass is below
+\[
+ (2.389211+10.643272)\sqrt{t_0/d}+
+ (6.084563+.387734)(t_0/d)^{3/2}<.014571 .
+\]
+These are R564's pointwise powers \(t^{-1/2},t^{1/2}\) integrated from the moving roots. The exact waves enlarged by the midpoint gamma factor cost 1.89001, and the plane waves cost 1.452 on each material graph, by the lower Jacobian \(1-.525\) of \(x\mapsto x\pm s\). Thus the price of the omitted exact interactions and of restoring their same-foot planes is at most \((2/3)(1.89001^2+1.452^2)\) times this mass, below .055180. The two directed parts of each sine have exterior diagonal multipliers of modulus \(1/2\), including both Hardy signs.
+
+On the retained region the minimum optical distance \(s_*\) to either end exceeds \(.49t_0^{3/2}\). In both collars \(q\ge2t,\ r_\pm>1/1.89\); outside, the action accumulated up to \(d\) and the opposite-end action give the bound with \(d\) in place of \(t_0\). From the midpoint, comparison of either normalized cosecant wave with its directed planes costs at most
+\[
+ 10/J^2+1.453(1.00001)\,\frac5{54Js_*}.
+\]
+The first price is the R523 gamma amplitude discrepancy. In free Duhamel the variable endpoint graph gives composition norm at most 1.453 for either direction, with multiplier \(1/(3J)\). Integrate \(|V_0|\) on the union of both intervals from the midpoint, cost at most \(5/(18s_*)\), using the constant-time Sonin bound on each source. The indicator restricting a given spatial point to the intervening times has norm one. Multiplication by the total mass, both evaluation norms as in the code, and the factor \(2/3\) gives less than \(2\,10^{-16}\).
+
+For a different-foot pairing use the volume \(zr_-d\tau\,du/(2\pi)\). Replace the high wave at \(v\) by its periodic primitive, cost \(1/J\), and integrate by parts at fixed \(u\). Composition with \(g_\tau\) costs \(1/\sqrt{.31}\), while \(v_\tau=-6zr_-\) cancels the volume factor before differentiation. Each such pairing costs at most
+\[
+ \frac{\sup|U_{\rm left}|+\sup|U_{\rm right}|+
+        \int\sup|D_u U|\,d\tau}{6\sqrt{.31}\,J}.
+\]
+The adjoint exchanges which exterior wave is conjugated. The numerator is below \(1.692\,10^{30}\). Bound \(P\) and \(D_u P\) by the positive polynomials in \(1/q\) in the pricing source, retaining \(q'''/(4q^2)\) separately. Use \(q\ge2t,\ |q'|<22,\ |q''|<36000,\ |D_us|<11\sqrt t\) in the collars and \(q>.00175,\ |D_us|<2\) on the outer part. The optical derivative of \(V_0\) costs at most \((5/18)(\pi/2)^3\min(s,S-s)^{-3}\). The corresponding minimum is at least \(.49t^{3/2}\) on each collar, and \(.49d^{3/2}\) outside. The code integrates each power and both boundary terms, using the measured outer integral of \(|q'''|/q^2\).
+
+Even charging two unit different-foot products before the matching factor \(2/3\) costs below .002081 after that factor. The combined collar, plane-comparison and different-foot costs are below .057260. This leaves the same-direction first variation on the complete legs in the normalization of the [R561 sparse row](../notes/2026-12-07-e68bc6c3-R556-real-directional-sparse-budget.md). Its same-foot opposite-Hardy Hankel terms sample indices at least \(2J\). The individual leg strip price \(6\,10^{18}\) at width .00075 bounds their total by \(10^{-12}\).
+
+## Closing the actual polar graphs
+
+If the actual cap column obeys \(f_e=(I+F_e)s_e\), initialize the northern Wronskian test with the adjoint graph \((I+F_N)^*\). Its Wronskian then tests the actual weak northern defect. Taking the adjoint preserves all bounds, including those for the nonsymmetric raw seam. Compress the enlarged system before eliminating its high cap variables. The [R557 whole-graph bounds at larger cutoffs](../notes/2026-12-07-e68bc6c3-R557-nonlinear-complete-frobenius.mjs) give \(e_S<.018324671,\ e_N<.041415290\) by compression from \(2^{30}\).
+
+The good and discarded paths in [R564](R564-all-repeated-wave-interactions-between-the-two-actual-turning-circles.md) cost below \(10^{-12}\) at this \(J\) for all orders at least two. For mixed cap-wave terms, the entire first variation in midpoint Sonin coordinates costs \(1.89^2(1847.842)\), the complete higher orders less than one. Changing the two Wronskian-one exterior data to midpoint data costs at most \(2.312/3\) together after the two \(\sqrt{|j|}\) weights (sum the squared midpoint Sonin bounds for the two pure columns). Even the extra reference change \(\sqrt3\) leaves the norm below 10000. Each mixed cap-wave term in the sparse-row formula contains at least one intervening \(D^{-1}P_J\); those terms and the pure cap product together cost below \(10^{-12}\). Thus the raw cost beyond the principal directional term and the two pure linear cap terms is below \(c=.05727\).
+
+Take the exceptional set \(j\,\mathrm{dist}(j\alpha+b/j,\mathbb Z+1/2)<32\), including both Hardy signs. Its complement has diagonal modulus above 201.06; its nonzero offsets through 75318 from an exceptional frequency have modulus above \(8.18\,10^{-5}J\). The mean-zero directional norm is below 7.8, its Fourier tail after that degree below .000015, and its direct exceptional compression below \(10^{-12}\). The R560 diagonal has modulus above .1464809701. The linear cap price is at most \((1/\sqrt3+\pi(32+.775)/J)(e_S+e_N)\) on the exceptional diagonal and \(2(e_S+e_N)/\sqrt3\) elsewhere. The fractional row normalization costs an additional \(2\,10^{-12}\). The [two-sided Schur estimate](../notes/2026-12-07-e68bc6c3-R556-real-directional-sparse-budget.md) gives total exceptional error below .091845 and margin above .05463. The complementary inverse norm is below \(1/(201.06-7.8-.126253)\). Reconstruction costs at most \([1+(7.8+.126253)/(201.06-7.8-.126253)]^2\) times the larger of the two inverse norms, yielding the stated 20.
+
+All excursions into lower frequencies inside the actual wave and both physical caps have been included. The remaining finite matching system contains the lower slow and fast exterior traces, the gauges and metric columns, and their two-way coupling to this high inverse. Its invertibility and a sufficient nonlinear radius are separate requirements for a genuine geometric solution.
