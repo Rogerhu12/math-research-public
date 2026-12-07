@@ -53,4 +53,21 @@ The two sine arguments after factorization differ by $(t_2-t_1)/(2R)$, so at lea
 
 The [registered two markers](R940-a-single-rotational-metric-sphere-with-a-wide-moving-rigid-circular-seat-reduces-the-closed-isometry-problem-to-one-static-embedding.md) are $(s,y)=(0,0),(P/2,0)$, both outside the fixed material replacement. Their world positions are precisely $\Gamma(t)$ and $\Gamma(P/2+t)$ in the horizontal waist. Each has speed one per unit of shift. Their half-chord-change lower bound for $\delta_{\rm mat}$ varies by at most $|t-t'|$. The verified endpoint value exceeds $2.88757$, giving a bound above $2.83757>.3(9.42)$ at both specified times. Thus one and the same phase has the macroscopic marked change and positive unmarked gap. This detection is valid without recognizing any curvature feature or imposing a finite symmetry group on the new soft complement.
 
+## A numerical lower bound for the genuine Hausdorff quotient
+
+For these same times, assume the certified whole diameters are at most $D=9.42$ and the decorated normal radii are at least $\rho=.9$. The former holds for every placement inside the bare body. For any Euclidean registration denote the two enclosed bodies by $A,B$, their boundary Hausdorff distance by $h$, and $\Sigma=\partial A$. If $h\ge .001$ no smaller bound is needed. Suppose $h<.001$.
+
+For $h<q<.001$ the deep inner and outer regions at distance greater than $q$ from $\Sigma$ are each connected. For instance the closed inner core at depth $q'<\rho$ is the continuous image of the solid obtained by pushing every point of inward depth below $q'$ along its unique normal to depth $q'$ and retaining the rest. Taking the increasing union as $q'\downarrow q$ gives the open deep region. The same construction on the unbounded exterior gives the outer claim. The boundary of $B$ is in the closed $h$-collar, so each of these two regions lies entirely inside or outside $B$. The outer one is outside. If the inner one were also outside, $B$ would be contained in the closed $q$-collar. That collar has inradius at most $q$, since at each point in it one can exit by moving along its unique normal. The bounded body $B$ contains an interior ball of radius $.45$ by its reach. Hence the inner core is inside $B$ and $A\triangle B$ is contained in the closed $q$-collar. Let $q\downarrow h$.
+
+Put $S=\operatorname{area}\Sigma$. The two-sided normal coordinates and Gauss–Bonnet for the sphere give
+$$
+\operatorname{vol} U_u(\Sigma)=2uS+\frac{8\pi}{3}u^3\qquad(0<u<\rho).
+$$
+The diameter of this tube is at most $D+2u$. The Euclidean isodiametric inequality and $u\uparrow\rho$ give $S\le \pi(D+2\rho)^3/(12\rho)<411$. The two convex hulls are at Hausdorff distance at most $h$, so every point of either solid is at distance at most $D+h$ from either centroid. Using $I(A)=\min_z\int_A|x-z|^2dx$ and comparing at the two centroids, one obtains
+$$
+|I(A)-I(B)|\le (D+h)^2\operatorname{vol}(A\triangle B)
+\le (D+h)^2(2hS+8\pi h^3/3)<73000h .
+$$
+For the macro phase already proved to have inertia difference $>.0033$, every registration therefore has $h\ge .0033/73000>4.5\cdot10^{-8}$. This strict lower bound for the genuine quotient Hausdorff distance is conservative. It measures the unchanged physical panel on the same carrier and uses no additional marker.
+
 To yield the required exact family, the static carrier must still realize its fixed rotational material metric in $C^2$. Then one defines the outside map by the carrier composed with its intrinsic circle action and the map on the material disk by the rigid seat motion applied to the fixed panel. These maps agree on an open boundary collar. The same post-replacement material metric is induced at every phase, and the family is continuous in $C^2$. The geometric conclusions above do not establish this remaining static isometry.
