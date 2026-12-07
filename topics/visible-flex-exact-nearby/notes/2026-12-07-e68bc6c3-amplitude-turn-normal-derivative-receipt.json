@@ -1,0 +1,34 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "cells": 16384,
+  "bounds": [
+    {
+      "curvatureAngleNormalDerivative": [
+        -13.97562518330857,
+        3.3278660043256205
+      ],
+      "physicalLockedNormalDerivative": [
+        -1688.9794089240731,
+        1658.231205831273
+      ],
+      "regularOpticalConstant": [
+        -1689.9507980241085,
+        1657.2598167312494
+      ]
+    },
+    {
+      "curvatureAngleNormalDerivative": [
+        2552.1741292639063,
+        2571.623293006866
+      ],
+      "physicalLockedNormalDerivative": [
+        1570.6262679880194,
+        3631.5950831407495
+      ],
+      "regularOpticalConstant": [
+        1569.6548788879768,
+        3630.6236940407325
+      ]
+    }
+  ]
+}
