@@ -1,0 +1,11 @@
+{
+  "source": "a320e2d44df55c3c7214a4112ea25b7fc6c8cda8",
+  "world_file": "complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz",
+  "strides": [
+    4,
+    2,
+    1
+  ],
+  "artifact": 16079922324,
+  "sha256": "d110ddd42bf3f36b540633acd9215ae122b9ad351309052becad405092547ebd"
+}
