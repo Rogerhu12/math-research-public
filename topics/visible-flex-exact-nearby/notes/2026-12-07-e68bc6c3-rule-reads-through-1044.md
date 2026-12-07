@@ -118,3 +118,19 @@ root14:23对results.md误用手抄blob SHA导致409，当即原生pull已实际�
 
 
 - e6cb085e8b8f758d65b1284b9c584da52d8f5c47（2026-12-07 15:41:31.065099 UTC，root新纯规则CI真实partial clone后git pull --rebase origin main；run47857140955/job146761050115）。两README blob完全同上，差异空。新增课题外.github/workflows/exact-nearby-e68bc6c3-rule-refresh.yml仅执行真pull/规则差异，不重跑任何数学；源提交e0897893281a3c19c023cad1d6dd3bb5ea7eaa1a。此pull解除global在15:38:51前及amplitude15:39:28前后的CAS等待；各自即时原生pull此前502不冒成成功。
+
+
+## 15:02–16:26 补充实际 pull 与恢复（两规则同首部）
+
+- 94193b6055016d0d2575845c2ad10dd90f73ea2a（15:02:50.781720592 UTC，amplitude split-nodal/zero核）
+- 237aa91be29a0f702e823a825b3f506737990b45（15:48:18.424919678 UTC，amplitude原系数半径分解核）
+- 01bdd1103549416f85748655422890d59698ee86（15:48:56.971162 UTC，root纯规则runner实际pull--rebase；run47857140955/job146766438384，解除global新CAS）
+- 4ba23f06772a4276d3d8c039f539013c5ae00a46（15:52:46.381184 UTC，global同纯规则runner；job146769199506，解除再次CAS）
+- 41f7dcf11935e3d2e3be9bf457e5484c4dac76c8（16:03:39.385243874 UTC，amplitude新Q136四片最后一次pull；已成输出宽度不改善，不重复其成功计算）
+- 66f0a89ec441a263441b53a94d680ab11e4e8d19（16:05:02.159431297 UTC，matching新exceptional向量设计；run47861826352/job146777655373）
+- 74c3c116ddb32dd5ca3b33e376af522a7cd0b51a（16:20:55.014665552 UTC，matching原生独立浅树）
+- 82584220837816a02ab54ee3a03e1eb2d113c0a4（16:23:54.846927880 UTC，amplitude原生新partial）
+- 82584220837816a02ab54ee3a03e1eb2d113c0a4（16:24:46.146802195 UTC，global原生）
+- 1a0d59c987caac3067a1da3704b2b6e5f7a1529c（16:26:44.955098 UTC，root持久root-live原生pull--rebase，fast-forward自6e26749217f7379e450de67f2356d13988f85371）
+
+上述每次真正pull后均核根b9484a599d60e395cafa7258690df32bca330fc2和题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无规则变化。root恢复时先逐SHA256核四份14:58草稿正是已main内容，再原子移到自身scratch备份，恢复两个tracked旧文件后pull，最后status干净；未触代理树或旧未推autostash。16:21:59–22:03 shared API403后各线暂停，16:28:58根单probe恢复，根规则blob未变。16:27后终端再次offline，继续保留V8稿和必要API小文本，不作失败pull记录冒成功。
