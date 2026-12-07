@@ -430,3 +430,51 @@ Public run 46402887409/1, job 141793635548, source 4a6b902be0435d828ebd3b4034dde
 Its final family-return is 23153 bytes, SHA-256 7c170b9f244aeb3e0ecb7a1e986017dafd76d8a27ce3252b3ee8c04ff16beb63. The terminal doubled-grid maximum fixed Gram defect is .4984754502262733, sampled maximum principal curvature 72.15901371838626, ordered inverse normal-chord maximum 26.79173522357252, held-ratio lower maximum .22779426426243066, and maximum .865-ball shortfall .30469898488968505. Initial sampled diameter is 8.610517091852683. This field fails the metric and thickness requirements. Zero sampled triangle contacts does not repair those failures or prove continuous embedding.
 
 Regenerate the numerical experiment using the unchanged command/environment above, with `fam=cap-and-rim`, the full original parameter JSON, and its entire six-stage/frozen/refit/terminal budget. The source, original request, parameters, mathematical conclusions and recovery program stay on main. No re-execution or new numerical outcome is asserted here. Run13/14's inspected official cancelled records have unreturned scientific suffixes and remain untouched.
+
+## Run146: two ended R1155-carrier observations, with original inputs retained
+
+The cap-and-rim and joint-cartesian reports below are reproducible outputs of complete Run146, not inputs to the numerical entry. The twelve-role source/parameter closure totals 121450 bytes. Six shared sources have the just-verified unchanged Run145 identities; all six other complete current files were fetched and checked against their length, Git blob and whole SHA-256. The entry reads its one full parameter JSON and listed imports, starts all three seeds from its literal carrier, and creates its later solver states within the same invocation. No unknown or running continuation is used as a parent.
+
+The retained full request is `computations/run146-r1155-neutral-rail-request.json`, 18298 bytes, Git `be6a88fc9e9707a0aa5be804104a1eb06e298969`, SHA-256 `ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060`. Its entire settings, imported scientific files, control sources and original command remain public. The numerical source commit is `10ecbad76a9e29bce0039d08d772eb194cc70ed8`. All current source identities are:
+
+| Role | Topic-relative file | Bytes | Git blob |
+|---|---|---:|---|
+|analytic_jet_and_ellipse_support|`scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py`|7752|`b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc`|
+|moving_parallel_core_and_target|`scripts/resume_20261130/r1152_moving_parallel_thick_sphere.py`|6250|`be39acdf7337b7f4e00e8482c733906be64c81c7`|
+|unit_speed_neutral_rail_carrier|`scripts/resume_20261130/r1155_unit_speed_neutral_axis.py`|5429|`79c3ab8a3652c6fcaccb58833c9d1dbbe1d76194`|
+|common_material_world_and_space|`scripts/resume_20261130/r1155_parallel_world.py`|10826|`956dfce046ce8160016a95228f73a233a7f0f2aa`|
+|whole_physical_inverse|`scripts/resume_20261130/r1155_parallel_inverse.py`|10793|`67abcd273e8846dcb360c921200b61259f5731bc`|
+|actual_geometry_measurements|`scripts/resume_20261130/r1155_parallel_measurements.py`|9716|`09477ccc6728b281a0ab4768a8d522e16230df8d`|
+|script|`scripts/resume_20261130/r1155_run146_neutral_rail.py`|9204|`93cf74935aa06ab9f5a2d37e6e84fc207cd7c262`|
+|original_principal_jet_partials|`scripts/resume_20261129/r1036_wide_physical_rows.py`|7066|`ee3a33b80f95af7713990aa860b2069e6230105d`|
+|original_quotient_and_normal_balls|`scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py`|18585|`61819934c446199b1b860879e44c3454a800c148`|
+|original_closed_mesh_terminal|`scripts/resume_20261128/closed_body_mesh_terminal.py`|16874|`e86f09bfd360b67abfe8075f0a1b6bf0dace7279`|
+|original_full_pairs_and_contacts|`scripts/resume_20261128/closed_body_mesh_geometry.py`|8315|`23ce25eeb6c3ca89667537152fe59c59a5c2d1a1`|
+|parameters|`computations/run146-r1155-neutral-rail-parameters.json`|10640|`cd2e42919aa3aa8c52466b9c3baed8f2d2b66c6a`|
+
+Only these two generated observations are retired. Their entire bytes are fixed at `4f658effc1c3bebf551fc6ff4dcf77f0affa03a8` and remain recoverable by `git show COMMIT:topics/visible-flex-larger-amplitude/PATH` followed by the whole-file SHA-256 check. The signed-sheets observation and all numerical inputs remain current.
+
+| Topic-relative original | Bytes | Git blob | SHA-256 |
+|---|---:|---|---|
+|notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json|60214|87092df65a83687f69472bf8ff4576003e8caec4|0d7e53f28cbb61c4bb657de23302b8f880c3f3c55e702e936c0d3f83dc052194|
+|notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json|59849|4b406c6edf243156cf0af103ae061ab7fdd0c77e|05a41c7541770d311176c3e8e5ae2459cb266601deca4d0ce5deb8904a06e535|
+
+Official run 46414563513/1 used jobs 141833825709 and 141833825294 respectively. Scientific PID3554 returned zero at 2026-11-30T12:58:34Z; PID2618 returned zero at 2026-11-30T13:11:07Z. Each six-stage table is complete with empty errors. Accepted/attempted counts are cap-and-rim **3/5,5/5,4/5,6/6,3/8,2/10** and joint-cartesian **5/5,5/5,5/5,5/6,2/8,3/10**. Both full frozen-word sequences returned 17/33/65 phases. Their fixed-metric refit counts are respectively **2/6,0/8,0/10** and **0/6,0/8,0/10**. Zero acceptance does not mean an unexecuted budget. Each final terminal returns 69/69 phases, all 69 detail identities, all seven whole meshes matching the index, and empty phase errors.
+
+| Family | Terminal doubled Gram | Sampled maximum curvature | Ordered inverse maximum | Held lower ratio | Maximum .865-ball shortfall | Family-return bytes / SHA-256 |
+|---|---:|---:|---:|---:|---:|---|
+|cap-and-rim|0.389841314457528|5.79442102123641|1.3005552104207714|0.17751119182029793|0.00009426764405229271|23822 / 227e88837ef607f5d31c7c62060432df4477336c780e02e5d77b3c06a83b09b7|
+|joint-cartesian|0.38958736756507883|4.7812627961829905|3.0491078245377405|0.1774969423886577|0.00014411059351071565|23831 / d477409af2e2391b15215e588d62918eb13f613c0ca43811487fa4605bda0195|
+
+Initial sampled diameter was 8.610517091852683. Both fields violate the metric requirement and show finite curvature/normal-ball failures; the held lower values do not determine the complete rigid-motion quotient. These outcomes and the third family's independent results remain in [the full Run145/146 recovery and conclusions](2026-12-01-run145-run146-derived-summaries-complete-recovery.md). That retained exact-summary recovery selects historical full first-hand observations and verifies their hashes. Restore the complete old report before an old working-tree consumer if needed; no universal consumer census is claimed.
+
+Regenerate either full numerical family from the repository root with Python3.12.14, NumPy2.2.6 and SciPy1.15.3:
+
+    p=topics/visible-flex-larger-amplitude
+    export PYTHONPATH="$p/scripts/resume_20261130:$p/scripts/resume_20261129:$p/scripts/resume_20261128"
+    export PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+    for fam in cap-and-rim joint-cartesian; do
+      python -u "$p/scripts/resume_20261130/r1155_run146_neutral_rail.py" --parameters "$p/computations/run146-r1155-neutral-rail-parameters.json" --family "$fam" --out "/tmp/run146-replay-$fam"
+    done
+
+Use the entire original six-stage, three frozen-level, three refit and 69-phase terminal budget. This review did not rerun the numerical experiment or copy runtime arrays into Git. It preserves the complete mathematical/source inputs and actual finished failure. Run145's preceding cap-and-rim deletion actually committed as 4f658effc1c3bebf551fc6ff4dcf77f0affa03a8 after its full retention note d7d05b7424aa1f168f5e5aaf9714f523a3f2cc7d.
