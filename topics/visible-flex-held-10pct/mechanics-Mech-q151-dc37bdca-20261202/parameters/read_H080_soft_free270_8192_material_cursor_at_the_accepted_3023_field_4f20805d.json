@@ -1,0 +1,32 @@
+{
+  "worker": [
+    "scripts/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d.py",
+    "47b6e1c97d2f7e72a629e6c41e852b0ce45af1cf8f71ffe857b6146b1dae13e3"
+  ],
+  "producer_request": [
+    "parameters/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d.json",
+    "b282443be8f719e9416a7ee6ca8fbb9b0c9c053eedba87edf5979be494ea81f6"
+  ],
+  "producer_job": [
+    "parameters/contact_H080_soft_free270_G5_8192_angular_source_at_the_accepted_3023_field_4f20805d_job.json",
+    "cb69933ea11947cecb932fce412c703969c4dddfbe0e252c2993b5bb639e3896"
+  ],
+  "archive_reader": [
+    "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+    "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+  ],
+  "expected_execution": [
+    47810967936,
+    146601018048,
+    "81d455de64c993967d7b05c633bdc62c3d2fff4d"
+  ],
+  "archive": {
+    "run_id": 47810967936,
+    "job_id": 146601018048,
+    "source_commit": "81d455de64c993967d7b05c633bdc62c3d2fff4d",
+    "archive_id": 16079400825,
+    "archive_name": "q151-extension-47810967936-1-H080-soft-free270-G5-8192-at-the-same-accepted-3023-field",
+    "archive_bytes": 87092,
+    "archive_sha256": "3abf2f4ba6c09e4b120deef73ade9afa5722355e1e7f348244b421d68d0e00a8"
+  }
+}
