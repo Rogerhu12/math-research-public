@@ -75,11 +75,18 @@ def data(root,feet,s):
         with np.load(file) as z:
             phase=float(z['phase']);v=z['v'];i=int(np.argmin(abs(v-.30)))
             if abs(v[i]-.30)>1e-8:raise ValueError('missing true hard cut')
-            jet=z['jets'][i];normal=unit(np.cross(jet[:,1],jet[:,2]))
+            all_jets=z['jets']
+            jet=all_jets[i];normal=unit(np.cross(jet[:,1],jet[:,2]))
+            if abs(phase)<1e-10:
+                si=z['s'];iv=int(np.argmin(abs(z['v'])))
+                if abs(z['v'][iv])>1e-12 or abs(si[0])>1e-10 or max(abs(si-np.arange(len(si))*L/len(si)))>1e-8:
+                    raise ValueError('initial physical waist grid')
+                initial_rim=interp(all_jets[iv,:,0],s,L)+np.array([0.,1.34,0.])
         v=foot+.32*phase/.95
         jp=interp(jet,v,L);forward=unit(jp[:,1]+ds[:,None]*jp[:,2])
         current=dict(phase=phase,P=jp[:,0],T=forward,N=unit(interp(normal,v,L)),U=interp(feet['U'],s,L),
                      angle=interp(feet['hard_hinge_angle'],s,L))
+        if abs(phase)<1e-10:current['physical_initial_rim']=initial_rim
         out.append(current)
     out.sort(key=lambda z:z['phase'])
     if len(out)!=5:raise ValueError(('true phase count',len(out)))
@@ -98,6 +105,22 @@ def prices(x,idx,h):
     vals=np.stack((norm(z)-b,low-para,norm(off)-side,norm(e)-radius))
     grad=np.stack((unit(z),-T,unit(off),unit(e)))
     return vals,grad,e
+
+def align_initial_material(ref,idx,h):
+    """Restore the origin used by the material sampler, without fitting a pose.
+
+    The reference generator saves every true upper point with WALL_END
+    subtracted from its world y component. A single inverse translation
+    restores the true initial embedding, including all interior vertices.
+    """
+    transformed=ref.copy()
+    transformed[:,1]+=1.34
+    target=h['physical_initial_rim']
+    detail=dict(translation=[0.,1.34,0.],source_center=ref[idx].mean(axis=0).tolist(),
+                target_center=target.mean(axis=0).tolist(),rim_error=norm(transformed[idx]-target).tolist(),
+                before_gates=prices(ref,idx,h)[0].max(axis=1).tolist(),
+                after_gates=prices(transformed,idx,h)[0].max(axis=1).tolist())
+    return transformed,detail
 
 def advance(cap,x,lengths,idx,h,path,n,stage,allow_flips):
     tab,bd=update(cap,lengths);events=[];history=[];tabu=set()
@@ -158,6 +181,12 @@ def main(root,out):
         if len(candidates)!=1:raise ValueError(('actual initial material input',n,len(candidates)))
         with np.load(candidates[0]) as z:ref=z['reference_xyz'];mat=z['upper_tags']
         s=np.arange(n)*float(feet['period'])/n;hs,registration=data(root,feet,s)
+        if max(abs(mat[:n,1]-s))>1.e-7:raise ValueError('source material arc mismatch')
+        ref,anchor=align_initial_material(ref,np.arange(n),hs[0])
+        (out/f'n{n}-physical-initial-anchor.json').write_text(json.dumps(anchor,indent=2))
+        print('PHYSICAL_INITIAL_MATERIAL_ANCHOR',n,anchor,flush=True)
+        if max(anchor['rim_error'])>1.e-5 or max(anchor['after_gates'])>1.e-5:
+            raise ValueError('the measured reference rim failed its physical initial material check')
         for active in ((False,True) if n==16 else (True,)):
             cap,x,es,idx,ids=make(ref,n);tab,_=update(cap,es)
             np.savez_compressed(out/(f'n{n}-actual-initial-material.npz'),original_xyz=x,original_faces=cap.faces,
