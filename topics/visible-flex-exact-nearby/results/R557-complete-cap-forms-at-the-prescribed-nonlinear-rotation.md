@@ -421,3 +421,49 @@ new complete certificate, not a rerun of an already passed old result.
 Earlier local sparse-checkout invocation and disconnected file transfers
 did not finish a mathematical test and are not counted as successful
 replays.
+
+
+### 6.5 Audit of the signed shooting center
+
+The [physical source-sign correction](../notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)
+uses the actual solution as
+\[
+ v=v_b-q_3+\Gamma A_3+\widehat z,\qquad
+ \|(\widehat z,16\delta\eta,\delta\kappa)\|<2.135727\,10^{-9}.
+\]
+The externally frozen auxiliary profile retains its original definition
+at the positive-quintic trial. If the displacement is instead measured
+from that positive trial, \(z_+=\widehat z-2q_3\), its energy bound is
+\(2.383727\,10^{-9}\); the smaller number must not be used for \(z_+\).
+
+The current cap estimates in this result remain valid with the numbers
+printed above. This follows from their actual inputs, independently of
+the mistaken historical interpretation of the particular field as a
+negative Newton step. In the two-turn source, every increment is the
+sum of a nonnegative quintic jet bound and a bound on the solved
+displacement. The complete positive-cap transfer and raw-response
+sources use exactly these absolute sums for the field, slopes, Hessian,
+true-cap trace and density changes. The positive-collar Python observer
+inserts both the field jets and the piecewise quintic third derivative
+as symmetric interval balls. Its separately frozen \(C_x/C_b\) factor
+also encloses the original positive-quintic profile. Differentiating the
+true total-field equation cancels the artificial third-derivative jump
+for either coordinate convention.
+
+The radial metric, moving-root intervals and Langer calculations depend
+only on the already restored physical parameter boxes. The full positive
+form then uses these metric intervals and the same enclosed absolute
+field coefficients. Finally the R560/R561 source audit retains the
+actual phase, inverse labels and their bounds at this solution. Thus
+all inputs to §§1–6.4 are still bounds for the same physical equations
+and all intermediate modes. No fixed positive-trial signed residual
+was substituted into the complete-cap calculations. The independently
+passed numerical certificate therefore needs no changed input and is
+not repeated.
+
+The source audit covers R556-current-two-turns.mjs,
+R556-complete-positive-cap-transfer.mjs, R556-raw-polar-response.mjs,
+R556-positive-collar-metric.mjs,
+r508_physical_material_integral/nonlinear_positive_collar.py,
+R556-positive-form-envelope.mjs, and R556-langer-germs.mjs,
+with the date/session prefixes appearing in the linked sources.
