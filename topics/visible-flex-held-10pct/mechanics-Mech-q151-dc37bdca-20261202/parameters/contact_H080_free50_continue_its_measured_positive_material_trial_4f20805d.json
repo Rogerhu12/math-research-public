@@ -1,0 +1,22 @@
+{
+  "case": "H080_free50",
+  "received": [
+    "results/runs/47758404375/extension-1-read-five-measured-held-fields-and-their-material-source-cursors/output/actual_H080_free50_material_state.json",
+    "d03e043c05c512cfe5d7616dc463bddecb5f5da108fe70564574fcc618fa1a0b"
+  ],
+  "receipt_reader": [
+    "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+    "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+  ],
+  "state_journal": [
+    "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+    "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132"
+  ],
+  "source_worker_sha256": "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed",
+  "accepted": [
+    "9cc0bb3e6d5fccc0bfbe19ae2b86cb4e0da9685c21c442d9282c15ea6e38f7bf",
+    "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  ],
+  "trial_x": "32931c6d17715f35f380c49effc8a7922ff82062ce7dfcf49d024e052d91abcb",
+  "trial_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+}

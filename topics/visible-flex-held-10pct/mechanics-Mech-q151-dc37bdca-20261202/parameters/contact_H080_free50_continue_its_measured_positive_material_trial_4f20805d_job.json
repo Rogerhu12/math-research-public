@@ -1,0 +1,20 @@
+{
+  "name": "H080-free50-continue-positive-material-trial-at-uniform-tile-2060",
+  "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d.json",
+    "--plan-sha256",
+    "bad33e7d0761658da60d448db788672998f15975d1ee11f78240b4d587b82382",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
