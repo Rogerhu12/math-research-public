@@ -1,14 +1,19 @@
-name: Visible exact full material Wronskian at angular index ten
+name: Visible exact finite material Wronskian
 on:
   push:
     paths:
       - '.github/workflows/visible-exact-r487-whole-material-wave-e68-20261207.yml'
   workflow_dispatch:
+    inputs:
+      order:
+        type: choice
+        default: '13'
+        options: ['10','13']
 permissions:
   contents: read
   actions: read
 concurrency:
-  group: visible-exact-r487-whole-material-wave-e68-20261207
+  group: visible-exact-r487-material-wave-${{ inputs.order || '13' }}
   cancel-in-progress: false
 jobs:
   scalar:
@@ -16,6 +21,7 @@ jobs:
     timeout-minutes: 175
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MATERIAL_ORDER: ${{ inputs.order || '13' }}
     steps:
       - name: Partial clone and read the current rules
         shell: bash
@@ -68,26 +74,38 @@ jobs:
           m=PolynomialWave(d,d/'metric6.json',1536,-1.0058324694667465e-11)
           lab=m.label(n,k)
           for s in (0,1):
-              polynomial_probe(m,lab,s,10,268,start_panel=len(m.clock)+1,trial_dir=t)
+              polynomial_probe(m,lab,s,int(os.environ['MATERIAL_ORDER']),268,start_panel=len(m.clock)+1,trial_dir=t)
           PY
-          if ! python - "$pilot" "$output_dir/trial" <<'PY'
+          if ! python - "$pilot" "$output_dir/trial" "$MATERIAL_ORDER" <<'PY'
           import hashlib,json,sys
           from pathlib import Path
           r=json.loads(Path(sys.argv[1]).read_text())['observations']
           def sha(f):
               with f.open('rb') as h:
                   return hashlib.file_digest(h,'sha256').hexdigest()
-          sys.exit(int(any(sha(Path(sys.argv[2])/r[3+s]['wave'])!=r[3+s]['sha256'] for s in (0,1))))
+          sys.exit(int(sys.argv[3]!='10' or any(sha(Path(sys.argv[2])/r[3+s]['wave'])!=r[3+s]['sha256'] for s in (0,1))))
           PY
           then
-            python "$source_dir/verified_material_wave_endpoint.py" "$output_dir/input" "$output_dir/trial/j10-cut268-side0.bin" "$output_dir/trial/j10-cut268-side1.bin" "$output_dir/results/new-endpoint.json" --cut 268 --nodes 2048
+            python "$source_dir/verified_material_wave_endpoint.py" "$output_dir/input" "$output_dir/trial/j${MATERIAL_ORDER}-cut268-side0.bin" "$output_dir/trial/j${MATERIAL_ORDER}-cut268-side1.bin" "$output_dir/results/new-endpoint.json" --cut 268 --nodes 2048
           fi
+          python - "$output_dir/input" "$output_dir/trial" "$output_dir/results" "$MATERIAL_ORDER" "$source_dir" "$notes" <<'PY'
+          import json,sys
+          from pathlib import Path
+          data,trial,out,index,source,notes=sys.argv[1:]
+          sys.path.insert(0,source)
+          from moderate_wave_geometry import wave_prices
+          info=json.loads((Path(notes)/'2026-12-07-e68bc6c3-amplitude-material-wave-geometry-receipt.json').read_text())
+          info['waves']=[wave_prices(Path(trial)/f'j{index}-cut268-side{s}.bin',info) for s in (0,1)]
+          output=Path(out)/'actual-trial-geometry.json'
+          output.write_text(json.dumps(info)+'\n')
+          print(json.dumps({'order':index,'waves':info['waves']}),flush=True)
+          PY
           check_stamp=$(date +%s)
           parts=2
           processes=()
           for side in 0 1; do
             for part in 0 1; do
-              python "$source_dir/whole_material_wronskian.py" "$output_dir/input" "$output_dir/trial/j10-cut268-side$side.bin" "$pilot" "$output_dir/results/part-$side-$part.json" --side "$side" --part "$part" --parts "$parts" --cut 268 --nodes 2048 &
+              python "$source_dir/whole_material_wronskian.py" "$output_dir/input" "$output_dir/trial/j${MATERIAL_ORDER}-cut268-side$side.bin" "$pilot" "$output_dir/results/part-$side-$part.json" --side "$side" --part "$part" --parts "$parts" --cut 268 --nodes 2048 &
               processes+=("$!")
             done
           done
