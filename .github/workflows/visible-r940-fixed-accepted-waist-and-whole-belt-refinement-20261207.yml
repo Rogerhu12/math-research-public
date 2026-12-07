@@ -1,0 +1,47 @@
+name: Refine the fixed retained actual waist and the complete negative belt
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261207-fixed-accepted-waist-refinement.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fixed-waist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CONFIG_PATH: 'topics/visible-flex-new-mechanism/computations/20261207-fixed-accepted-waist-refinement.json'
+    steps:
+      - name: Recover the two retained actual fields and exact transport
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16009271909/zip" > old-hard.zip
+          echo 'e570c15667845c039a670a7f5dfc395cc3001436568c8f3d17cda91a006c0c7c  old-hard.zip' | sha256sum -c -
+          unzip -p old-hard.zip '3-combined-low-eps0p02-complete-real-negative-belt.npz' > actual-hard.npz
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16017080908/zip" > joint.zip
+          echo '5cebe1edcb4c473d6139717a10cedbceaf16afeb367fc0b2ae1645843aa843a9  joint.zip' | sha256sum -c -
+          unzip -oq joint.zip 'actual-joint-waist-cap-state.npz' -d joint_previous
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/9200877cd5d98b6ef010043d4e805c58c9a316d9" -o waist.py
+          test "$(git hash-object waist.py)" = '9200877cd5d98b6ef010043d4e805c58c9a316d9'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/bd8c05633dfba6d46899bd656c6bb3448e8f753a" -o belt.py
+          test "$(git hash-object belt.py)" = 'bd8c05633dfba6d46899bd656c6bb3448e8f753a'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/git/blobs/538e9f8a7aa9a9df9e3d7989900fa3b7495f7d71" -o refine.py
+          test "$(git hash-object refine.py)" = '538e9f8a7aa9a9df9e3d7989900fa3b7495f7d71'
+          curl -fsSL -H 'Accept: application/vnd.github.raw+json' -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${CONFIG_PATH}?ref=${GITHUB_SHA}" -o params.json
+          git hash-object params.json
+          python -m pip -q install numpy==2.5.5 scipy==1.18.1
+      - name: Refine only quadrature and transport at the fixed accepted parameters
+        run: |
+          python -m py_compile refine.py waist.py belt.py
+          python refine.py --config params.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: fixed-accepted-nonplanar-waist-refinement
+          path: out/
+          if-no-files-found: warn
+          retention-days: 45
