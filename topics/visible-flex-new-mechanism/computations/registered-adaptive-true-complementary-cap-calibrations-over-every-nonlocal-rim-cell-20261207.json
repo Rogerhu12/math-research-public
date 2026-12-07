@@ -1,0 +1,25 @@
+{
+  "source_script": "scripts/r940_extend_true_intrinsic_cap_distance_calibrations_to_all_rim_pairs_with_adaptively_selected_boundary_loads.py",
+  "source_git_blob": "3976dc850e556ed4b12a5df54236bd184291450a",
+  "dependency_blobs": {
+    "scripts/r940_certify_intrinsic_marked_distances_by_tangent_lipschitz_potentials_on_the_true_continuous_cap.py": "b866fbce49a77dc18fbfaeb792c6eba5c50e8b21",
+    "scripts/r940_price_real_material_routes_across_the_complete_continuous_donor_cap_with_integer_chord_costs_and_enclosed_surface_vertices.py": "dd750a2b35eb44b6e58ec7965e04906f3fdcf550"
+  },
+  "ledger": [
+    8730087,
+    "8e7060d502ad82f9f77fddeb11730da6e3279a34b900ff299b3b3c844dd6f555"
+  ],
+  "cones": [
+    779744,
+    "3191f8957c7ede4af86c597dbc04bb2b3a8330d83e7cfdd167fcc3a529d99a94"
+  ],
+  "endpoint_arc_budget": 160811,
+  "terminal_cover_budget": 162660,
+  "source_limit": 8,
+  "iterations": 360,
+  "save_at": [
+    135,
+    360
+  ],
+  "definition": "Adaptively choose new source/target boundary loads only from still-unresolved continuous angular rectangles; price each resulting potential on the entire actual complementary cap with integer transported normal constraints."
+}
