@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "measure.py": "9052a0e8c28723fb95913a490ace39b8f530e657",
+    "angular.py": "eb4d228437765533418dac3efa9520de12b7f440"
+  },
+  "archives": {
+    "combo": {
+      "id": 16046609207,
+      "sha256": "731af2b3d84a1407397b88911173ba836464d5f3dd87307591c45f6fde04ba4e"
+    },
+    "portals": {
+      "id": 16045818370,
+      "sha256": "1ca3273a73411dc1c13fdf91c0cfaf3c154c11b60cfb3971eb0e53c6d52bb156"
+    }
+  }
+}
