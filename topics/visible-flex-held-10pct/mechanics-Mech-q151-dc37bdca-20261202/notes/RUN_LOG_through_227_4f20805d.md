@@ -1,666 +1,479 @@
 # q151 力学计算记录
 
-会话 Mech-q151-dc37bdca-20261202；工程分析，不修改研究会话、课题 README 或 QUEUE。
+原文按当时的批次记录计算运行、原始工件、实测结果和未完成项。提交 `d16e0a3e97b0cae0e7da33890d7ef7452227db31` 的[完整原文](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md)共666行、99,552字节，SHA-256 `ef9b5d391f4382b21fc3601dd31f71f6cdef9adc253a26df9299ebd491fac23c`，Git blob `5ceea4ac0c2d986c8690c10a6cd94e3638967f63`。
+
+按下列原标题查阅每段原文。各行号范围首尾相接，段后校验值为包含标题、空行及末尾换行的原始 UTF-8 字节的 SHA-256。后续运行及科学读数分别见[当前运行记录](../RUN_LOG.md)和[后续实测对照](held_and_free_shell_final_comparisons_4f20805d.md)。
+
+[原文第1–4行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L1-L4) · `5bf5078d1a3f56c6d7e3a734d25a9922b8ece8a92eef5eb7cf48944a013d8c8b`
 
 ## 2026-12-02（Asia/Taipei）
 
-- 公开仓库部分克隆并实际 pull；初读 a03fcb731，恢复后 99ae4402d，两份规则无差异。
-- 三份原工件已恢复并核对 R153 ZIP SHA；原张量、帽场及重生成的共二 jet 帽基 SHA 全部相同。
-- flat17 原报告及复现包已取回核对，比较限度见材料/模型笔记。
-- 首次工作盘满，随后执行器重启导致临时盘清空；未推送代码从原工具调用恢复，未结束的计算不登记为收敛。
-- 额外的 .github/workflows/mechanics-q151-dc37bdca.yml 仅用于本工程分析的 GitHub Actions 计算，所有分析成果置于本目录。
-- 当前为输入恢复与模型实现检查点，完整收敛报告尚在计算。
+[原文第5–13行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L5-L13) · `005775b55f5ba445d28a676a03b80705ca56496944396ce50907759a7505a959`
 
 ## 夹持与释放加密检查点
 
-- 两仓库初始部分克隆与实际 pull 已完成。私库 main 为 82375984edd172c71056bba5f0eed482e6d78af2，根 README blob 为 ed9da425aff9f33396e31bb43abfdf086c20f3f7；私库没有写入。
-- 公开库最新实际 pull 为 c35ecc7af8df8531a90d9c12eda52526aa8df293；对照已读规则，根与课题 README 均无差异。
-- 第一轮工程 Actions 46709564962 的来源为 330d45e32dd5148665a903919da37d2f45266dbc。phase-coarse、phase-fine、release-fine、revolution-medium 成功并已提交小数值回执；另两个作业在几何输入哈希核对处失败，不构成力学结果。
-- 已实验定位该差异为 NumPy SIMD 分派影响接帽拟合末位。禁用 AVX-512 后准确再现 c67790db…；因此直接取原运行 46635492522、artifact 15480168552 中已发布的 96e791d4… 基，始终校验完整 SHA-256，不使用差异候选。
-- 该检查点加入独立连续热点核对、四张原场绘图、高阶 Ritz、可测方位/幅值约束与实际低阶候选向高阶空间的释放复核。局部正 Hessian 仅是指定试形空间中的结果，不能据此声称连续壳存在稳定中间态。
+[原文第14–21行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L14-L21) · `3302f21cc529e9591000838f2bdb0619e0189118acf679332c5bef35839ab57c`
 
 ## 收敛补充与复现命令（2026-12-02 03:35，Asia/Taipei）
 
-- 公开库实际 CLI 推送因 main 前进出现非快进拒绝后，立即 pull --rebase，再推送成功；工程源码检查点为 5698e89dfe47e1263895e5d98c57f4ebf5b88e45。
-- 此后执行环境不可用，定期重试没有可运行的终端。因此继续使用仓库连接的受支持接口提交本工程小文本，并在每次非快进/409 冲突后读取新 main 再重试；没有强推，也没有改研究文件。2026-12-02 03:32 台北时间，云端核对根 README blob 7995ed481ede27c17bd5bc67b80604612403a328、课题 README blob 97184886944bc839ebc52d95162523125f9608c8，均与已读版本一致。该核对不冒称已执行终端 git pull。
-- 第二轮 46713691421 的九个矩阵作业全部产出回执。45°/90° 低阶正 Hessian 候选经实际保存状态加密后均有下降方向；自然 A 和自由自然 B 的释放分别回到各自零能自然形。
-- 46715502967 的原跨度全相位表层包络与 K48/K64 检查完成。K64 原900次上限和局部峰值未收敛仍明确保留，未以 job success 替代收敛。
-- 46718637047 的 K12/K16 横向探针完成；48 个有限幅正负扰动均升能，但结论限定在所检切空间。独立审计在 notes/TRANSVERSE_AUDIT.md。
-- 46720253136 的严格夹持指定预加载三环宽两级积分已完成；高阶 K64 抛光→K80→K96 仍在计算，未把未完成结果列成最终数值。
-- 新增 46726262173 单独检查旋转自然参考壳在 q151 两块极片位置固定时的释放。Y 自然高151.270274 mm与固定150 mm不相容，不能用自由B的零能结果代替此边界。
-- 原场四张 PNG 已提交。343 行工程数表由46724617539、源码f9e75d38c7bf19b704d2c45004e7a9767f70f884生成；独立核验24项全部通过。新脚本保留输入SHA-256，没有把执行器遗失的旧汇总声称为已保存。
-- REPRODUCE.md 已在 f89702d005bee16fe913ba5e8b81b819eadc20bf 提交，完整列出恢复、相位、原场极值、严格夹持、释放、模态、汇总与作图命令。最终报告等待余下高阶核对后填入结论。
+[原文第22–33行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L22-L33) · `a8f55b8efe02051738ab1e027ef581c5bbff5847e8725cfcf0420a8cd4b22d1e`
 
 ## 第二尺寸与最终边界核对（2026-12-02 04:08，Asia/Taipei）
 
-- 原规定相位的独立谱复算46729639370完成并核回main；3600异相位点、最高256频的对称投影支持0–90°单调升能，连续未解析高频仍不在该证据范围内。
-- 旋转自然形固定于q151两极片的位置：首轮46726262173的三种细级初值到达同一个近回转正能量态，但K24→K32能量相差约4%。正在46729156350从实际保存K32状态继续；原首轮没有被标成终态收敛。
-- 同时以46732313601检查自然B在明确规定的C²夹持预加载路径上的相位矩，只在夹具外适配环增加原场积分；这与最优平衡反力不同。
-- D150的能量相似变换、物理G4回读、反力单位和缓存隔离经独立审查，修正了附加系数的无量纲注释及自然B高度元数据。实际尺寸仍取R154的直径区间中点，未独立缩放参考B。
-- D150的11个释放算例提前由46733204233启动，受控支路等待A最终保存场及哈希。该步骤避免用H150终态直接替代第二尺寸的非线性平衡。
-- notes/geometry.md补全原肩张量、帽场、未接帽场及准确接帽基的冻结生产提交、原命令、温启动依赖、成员/ZIP两类哈希及脱机恢复条件。没有提交任何几何数组，也没有把本次未重跑的上游优化写成已验证。
+[原文第34–42行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L34-L42) · `cd1eff984dfa9663cabd17725d12a79ce9f41da331a617e7e66145a1e165b086`
 
 ## 恢复实际 pull 与独立第二尺寸释放（2026-12-02 04:50，Asia/Taipei）
 
-- 执行器恢复后，在独立临时目录重新做两仓库部分克隆并实际 pull。公开库当时 main 为 0ea9591960708245d08a64a2513cef34f45d3eef，私库为 0963954cff758a55dc4ad7deba1eec963fd8db53；根及课题 README 的已记录 blob 均未改变。私库仅作规则与来源读取，没有提交或推送。此后临时目录再次丢失，继续以云端已核哈希的文本与工件作为恢复点。
-- 46733204233 的 D150 独立释放 11 例已完成：A 的三种支撑在 K24/K32 与扰动初值下回到初始自然形，B 的全自由 K24/K32 回到旋转参考形。此为重新最小化 c²Um+Ub 的结果，未把 H150 的解直接当作第二尺度的平衡。最大方向差分相对差约1.42e−8；释放是静态耗散终态计算，不提供实际运动时间。
-- 自然 B 的严格夹片指定路径 46732313601 已完成两级核验。固定 q151 极片破坏自由相位中性：H150 的指定路径相位矩峰约0.013660 N·m，D150 的同路径缩放约0.012572 N·m。它们不是最小能量支路的反力；总能量和力矩的粗细级差分别小于5.82e−10 J、3.41e−11 N·m。
-- 46741083717 专用绘图作业已把相位图下栏改为外部驱动力矩 dU/dα。A/B 两条各3601点与原 CSV 相应列逐点一致；PNG SHA-256 为5cac6fc7601282381deacace7921f9af8311c9eacd6240786bdca4a25b453ee3，1739×864、159297字节。其余三图不变。
-- 读取最终回执后确认：H150 受控支路46720253136于20:48 UTC结束、自然 B 固定端加密46729156350于20:30 UTC结束，但二者均未通过完整接受规则。A 的K80→K96观测量已经进入1%/2%差值目标，K96的45°/90°白化余力仍为1.22e−4/5.10e−4，超过2e−5；B的K88→K104能量差约.176%，但压缩应变/VM仍变化3.77%/3.67%。继续从实际保存场抛光并定位夹缘曲率表示，不能把成功结束的作业登记为已收敛。D150允许以这些真实场仅作温启动，自身两级平衡必须独立满足标准。
+[原文第43–50行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L43-L50) · `c31cdaaea18f99cde41c483c5c7ac18d49b12bcea79cadd061d17da8cf53bbe5`
 
 ## 两仓库再次实际拉取与求解器续算（2026-12-02 04:59，Asia/Taipei）
 
-- 环境恢复后两仓库均在新的独立稀疏部分克隆实际 checkout/pull main，工作区干净。公开 main=d668f8874c7011b867d10476c495d52e560e0f06；私库 main=5fe5afc5925a888904aec80fb6311a96d064e2cb。根 README 两份及 held10 README 的 blob 均与已读规则相同，无需重复阅读全文；私库仍只读。
-- 原A高阶优化确实在多次迭代预算末端停止，余力未达目标。新运行46743470285以固定原约束投影的解析Newton/Krylov方法对K80/K96驻点抛光；内层现形材料切线只作预条件，验收门槛不改变。D150在46743470377独立使用其实际尺度重新求解，两者同源d668f8874c7011b867d10476c495d52e560e0f06；旧实际工件只作热启动。
-- B的C²试形还额外限制夹缘外侧二阶导数，旧最高两级局部压峰位于夹缘外约.4mm。续算46743339795（源码35377c8540204154a0bdb94b700d4e588fbd2f5c）增加C¹局部样条，仍严格规定位移和转角，允许自由的外侧曲率迹，并将新增结点纳入分片积分。全局径向空间与局部网格均逐级增加，原自然度量、自然曲率及固支材料域不变。实际接受结果另记，不以理论改进替代测得的收敛。
+[原文第51–56行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L51-L56) · `ffeaec2bc511b41ea999430b3bed2fbaed3bccce2f3051e0db570c7a09e7698b`
 
 ## H150 驻点通过与边界交叉检查（2026-12-02 05:22，Asia/Taipei）
 
-- 46743470285的K80/K96、45°/90°四个状态全部达到原投影余力2e−5门槛。最坏实测余力3.80e−6；S/C约束最大偏差1.91e−13mm。两级的能量、45°相位矩差均小于1%，两面峰和VM差均小于2%。独立来源/残差/约束/Hessian作用检查已由9d2782f190c2c3b8c02f54b2b3f581795467a19d提交，详见results/held_stationarity_crosscheck.json。
-- 原C²空间仍强加夹缘外侧的二阶位移迹。尽管该态峰值远离端片，仍以46746909125（源码7de3167b384a8c292fe685a4f79ae086aef22887）从真正已收敛K96/90°场加入12/24单元C¹局部自由度，保持原全局DOF和两项控制量，联合核查局部峰、自由侧曲率及总能。此具体边界误差没有被前述成功的同类空间加密掩盖。
-- 名义D150的指定B夹片路径已由独立标准库脚本scale_reference_clamp_path.py重建并提交。结果reference_clamp_d150_scaling.json完整记录输入哈希、19节点、余弦谱和两级差；这与尚在进行的D150受控平衡是两项不同计算。
-- R154严格reach比例重新核为>.10325050，对应H150下界18.732516mm；报告不把四位小数近似.1033写成更强的严格不等式。该舍入修正不影响.3mm半壁厚远离偏置自交界的判断。
+[原文第57–63行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L57-L63) · `2707ef49a6650de349358badc3329aed9f56e928128cec305b6bea6b8205004d`
 
 ## 自然 B 的 C¹ 接边两级通过（2026-12-02 05:48，Asia/Taipei）
 
-- 46743339795在K56/局部24与K72/局部48通过原接受门槛，结果提交d99afa7dbabc952207c475c43bedeabd91ea4f3d。原跨度G4总能从.0032737850到.0032731967 J；最压/最拉主应变与VM分别收敛到−.347428%/+.306867%/4.77309MPa，相邻变化均小于.44%。两级白化余力小于7.3e−8。保留的可见二瓣量只有约.002mm，不宣称这个微米级残量已同相对精度收敛。
-- 1775维所检对称Hessian最小白化值+.0036688；群外方向另以完整双半面全角域回读及低阶探针处理。缩减积分JSON中的未投影gradInf约30并非全域驻点残差：镜区未抵消的群外列必须用完整积分另算。相关原始字段全部保留，报告解释了适用范围。
-- 真实壳计算的夹缘由直径区间中点定义，q=1.9135555458144013；几何audit按直径上界给的外握持点是另一口径，差.0005525mm。所有新的左右迹均用壳计算本身的D和准确边界，未混用。C¹后的压/VM峰仍在距夹缘约.300/.312mm处，局部三维接触应力仍超出理想薄壳模型范围。
-- 固定已接受局部网格、仅将全局径向阶数加至K104的独立检查与低阶非对称扰动由46749608839继续，源码5e63944290fda2e288e71b1b99f8578f07c76acc。
-- 21:42 UTC再次尝试终端，明确返回执行环境不可用；21:43 UTC用仓库接口核对两仓库根README及held10 README，三份blob均未改变。此轮云端规则检查不冒称实际git pull；最近成功的两仓库实际pull仍是20:59前的独立克隆记录。
+[原文第64–71行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L64-L71) · `418896ea92e96f53c10a6ee1dbb7036baff6897c0311c59e884f6667bb8a63ab`
 
 ## 独立 B 加密通过与受控夹缘定点细化（2026-12-02 06:08，Asia/Taipei）
 
-- 46749608839 的自然 B 独立交叉检查已完成，结果提交 ac806a5366ce1dd34861351d120f20d0e5670c51。在相同48局部单元、全局/局部角阶16/12下，仅将全局径向K72加到K104，原跨度G4总能为.00327254550049 J，压/拉面峰−.353732521%/+.305603696%，VM4.84885203MPa；两级能差.0198992%，面峰及VM最大差1.78223%，残差和非零单边迹均通过原门槛。压/VM峰移到距真实夹缘.202941mm；没有把热点坐标宣称为连续全局极值的严格认证。
-- 在实际K72场上，独立184维附加低阶切空间的最小归一Hessian值+.0283319，最软方向正负有限扰动升能。该空间包含自由相位、幅值及已检镜面对称空间之外的低阶Cartesian列，不是所有位移模态的稳定性证明。
-- 46743470377 的名义D150 K80/K96受控状态均达到驻点门槛，90°全部观测量通过。45°的压/拉表面峰仍分别相差2.12613%/2.04229%，略超原2%标准；没有放宽标准，由46753526125从真实K96/45°状态继续至K112，必要时再K128。90°的独立C¹边缘检查由46753183206执行，未套用H150的平衡。
-- H150 C¹的46746909125已完成12/24局部单元、保留原K96全局自由度的联合优化。两级全域能量、正负面峰和VM均稳定，但夹圈压峰及自由侧非零迹尚变化约3.53%。由46755455380在同K96、同局部角阶10下只将24局部单元加到48；必要时才加至96。夹片固定侧两面迹均为零，另作零值核对，未用零分母计算相对误差。
-- 22:00:44 UTC再次实际尝试两仓库git pull，均因没有可用执行环境失败；同时云端读取两份根README及held10 README，三份blob仍与原记录一致。该记录保留最近成功的20:59实际pull，不将云端读取冒称终端拉取。
+[原文第72–79行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L72-L79) · `53042e341d5a5ebf695ce0070cb9d059834badea1280357b9e1bd06dc6991d63`
 
 ## 执行器恢复后的实际规则检查（2026-12-02 06:12，Asia/Taipei）
 
-- 两仓库在独立临时目录重新部分稀疏克隆、checkout main并实际pull --ff-only均成功；公开HEAD为cd4c9f0da2f1ec7899a9d181e1b3b3c3e48cda47，私库HEAD为0c8771dd3c23317ca1386018e7d6f36607b39731。两工作区均干净，根README和held10 README的三个已记录blob立即核对，均未改变。私库只读，没有提交或推送。
-- 工程小文件预检查覆盖247项，总计5.72MB，最大单文件771332字节；没有PDF或大场数组，没有发现凭证字面量模式。最终报告及新增续算回执提交后再作最后清单检查，本次不是最终交付验收。
-- 复现审计发现部分高阶入口原样依赖5天保留的机械工件，故补齐由原几何重生成低阶状态和本地NPZ续算的入口。正式档案回放仍严核原SHA；另一台机器重算的成员哈希另记，不伪造旧ZIP或旧运行身份。数值内核与原验收门槛不因这一输入适配改变。
+[原文第80–85行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L80-L85) · `e9eb96aded25896e71cc8a9f674572a1cc155e5a78c0c5c3bf8a935bff981616`
 
 ## 本地复现链与第二尺寸峰值定位（2026-12-02 06:31，Asia/Taipei）
 
-- scripts/local_replay.py 已于8dd3f8e9f936c6425f78694842134b89c34d824e提交，验证回执于d990cabe33dfb4deed2c9d5cac53695be8955b18提交。六份真实机械工件、九组check-only输入组合与七个原入口的恢复函数调用均核查过，明确停在首个数值内核之前，没有重复宣称完成高阶求解。新适配器记录本地真实前代身份和SHA，保持源输入只读，原数值内核和接受门槛不变。
-- REPRODUCE第6节已补首轮A/B从几何生成、实际K8候选加密、两条不同K48来源、K64→80→96本地续算、B的C²前代，以及上述七类本地入口。只重建温启动与逐级G4的命令没有被写成也能重建全部历史全空间残差汇总；所用原小回执与新本地输入明确区分。独立只读复审未发现阻断接续的参数或文件名错误。
-- D150/45°运行46753526125已保存K112中途工件15546276257，ZIP SHA-256 db506fc2b588014d0587fc4024a68a69fdad223e6c4c2fd0ea6fad0577ed86ad，状态NPZ SHA-256 fa3574e6755e02a9bdabd98895f885cdbf0a344132f028077f81341a4906bb9c。K112余力8.30e−8，但K96→112的两面峰/VM仍变化约5.35%/4.02%/3.36%，未通过2%门槛；同一作业已继续K128，未把K112作为最终值。
-- D45两级全部全域面峰与VM热点均位于原结点q=.031738242052694925、距近极.7314896180D，离夹边.63149D，远在C¹局部支持范围之外。夹圈应变及VM远低于全域峰。该定位支持只继续必要的全局加密，不无依据扩展45°局部夹缘算例；90°夹缘仍分别独立核验。
+[原文第86–92行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L86-L92) · `11dba6956d94dc653c4b7f34fccf845c2daf5253911f0eaef5610940a81ba3c6`
 
 ## 局部收敛风险与再次拉取（2026-12-02 06:54，Asia/Taipei）
 
-- H150/90°的E48已达到驻点、全域峰也稳定，但E24→E48自由侧迹约变化10.17%、夹圈VM约5.33%，仍未通过2%局部门槛；46755455380已按原条件继续E96。D150/90°的E24全域量通过，但局部迹约变化2.60423%，由46760602972在同K96与局部角阶10下继续E48，必要时E96。
-- 这一新的局部表示证据使B此前的联合加密不能单独排除误差抵消。46761461471（源码1b2a1c26c298a7ad840a24aba3f58d55197b139b）专门固定全局K104/M16与局部M12，从实际E48状态独立细化到E96，必要时E192；不增加新的Hessian全谱任务。云端排队期间，同一原SHA输入、同数值依赖的本地独立计算也已启动；未完成结果不记为收敛。
-- 22:54:05 UTC两仓库实际pull --ff-only均成功，公开HEAD为4c1a27bb700244fcd4aa2661b8988d5165d05ff4，私库HEAD为43655879f9ae375cd1a9a2233038c9c26d71186f，两工作区干净。两份根README及held10 README的三个已记录blob立即核对均未改变。研究线新提交不替换本报告已冻结的q151输入。
-- 已只读核实当时19份mechanics-q151*dc37bdca*工作流均为本会话新增，初始树中不存在，没有发现其他现役工作流对其具体路径/显示名的依赖。所有本会话计算结束后才将当前及必要的历史工作流版本归档到本目录；此时尚未迁移，正在运行的作业不受影响。
+[原文第93–99行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L93-L99) · `d8f47dae8b6ab5dc85d72aa5ae4e30800f877b994be87fd21f1ab66e6d1a5aea`
 
 ## H150 局部验收通过与 D45 继续（2026-12-02 07:18，Asia/Taipei）
 
-- H150/90°的46755455380最终edgeTraceAccepted=true。同K96/M20、局部角阶10的E48→96，G4能量差.007384%，全域两面峰/VM最大差.2893%，夹圈及非零自由侧迹最大差1.7814%；E96原白化余力2.53e−9。最终G4 U=.15709063715J、压/拉主应变−1.01219995%/+1.03630302%、VM18.4258921MPa，幅值共轭力17.43748068N。固定侧迹为零，自由侧两面包络±.2573393%、VM3.41852692MPa。本工况按原标准停止加密。
-- H150完整工件15549268334，ZIP SHA-256 ca13bf21502eb34f7cdafb16fcee7898af93a2ed2e4bbfa8d4bb8daf64c6657d；E96状态0ee9c3d5d366d6798195c2637bc1713114d5345718bbc4273428eda3f7287d04。报告保留之前未通过的E24/E48局部记录，不将其改写成成功。
-- D150/90°E48亦已达到驻点，但局部迹仍约变化10.31%，故46760602972继续E96。其全域峰变化不到.2%，全域与局部的接受状态分列。
-- D150/45°的46753526125完成K128后，能量/力矩相邻差.05875%/.02993%已通过，但压/拉主应变及VM相邻差3.689%/2.803%/2.273%仍超2%。以真实K128场启动46767031361（source1daeb711917cda6e68314ee64b75ae41b029d2b8），先K144，必要时K160；原门槛不变，且新入口可用显式本地前代目录复算。
-- B的本地备用E96进程在23:02:49 UTC被观测为SIGKILL/exit137，无平衡态、无可用数值结果；成因unknown，不将低内存快照写成确定因果。中断回执results/reference_radial_local_interruption.json已于3bd693cdab97be71a423eb8644fb4b75a38493bc保存。独立云端46761461471继续原E96/E192检查。
+[原文第100–107行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L100-L107) · `77622de61d3d5f94a041f8318ae6bab2e54f69c9b478f4c89cbf0785848b8abb`
 
 ## 接手续算（Mech-q151-7a71d21b-20261202，2026-12-02，Asia/Taipei）
 
-- 按用户覆盖指令，新会话全部产出继续置于本原工程目录；已部分克隆两仓，公开实际pull及根/题README核对至cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7，两个规则blob不变。私库克隆cd21182b451289615a653055c50027dbc13e3037，根规则已读；实际pull先缺进程认证、认证重试exit137，随后执行器失联，未成功的pull不登记为完成。
-- 已读RUN_LOG、REPRODUCE、SOURCE_MANIFEST和结果；46760602972的D150/90 E96全局量稳定但局部迹相邻差2.24463%，原2%门未过；继续真实E96的局部E192。46761461471的B独立E48→E96已通过，无须重算。
-- 46767031361在K144 Newton前置Hessian差分核对失败（4.4453784575e-5），没有保存平衡态；保留失败身份，检查多步长差分与解析作用，不放宽驻点/1%能量力矩/2%峰迹门槛。
-- 原几何三个字段、已发布接帽基及真实K128工件已恢复并核完整SHA-256，已接受结果不重求。宿主在只余约300MB盘和约1.4GB可用内存时再次失联（因果未定）；用受支持仓库接口保存小文本、Actions续算，恢复后补实际pull。云读规则blob再次一致，不冒称git pull。
+[原文第108–114行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L108-L114) · `80e12bdc8372feb025d601478a0acecbe79b8e182185c32dca8663f6c982ba9d`
 
 ## 原目录续算入口与终端恢复（2026-12-02 16:07，Asia/Taipei）
 
-- REPORT.md 初稿已于 acece81a0c58dc9c34b12c1e7cc3b5e3c1cd783d 推送；覆盖六问，明确保留 D45/D90 未收敛身份。复核另发现 D150 自然 B 固定片只有指定路径、没有独立平衡回执，补作第二尺度重优化及全局/局部相邻核对，不重算 H150。
-- D90 从真实 E96 的四个 SHA 核验成员直接接 E192，仅在原门槛仍未通过且驻点完成时接 E384。数值主体仅提取成同一个 solve_level，原全局/局部角阶、控制量、积分及验收条件不变；新增 .github/workflows/mechanics-q151-d90-e192-7a71d21b.yml 仅供此项已授权工程计算，并保存双仓规则 pull 回执。
-- D45 解析 Hessian 作用逐项复核未发现漏项；保留原方向与 h=2e-4 诊断，增加七个半步长和相邻 Richardson 一致性核对，仍用 2e-5，前移到昂贵材料切线之前。原驻点及1%/2%观测门槛不改。初值和异常回执先保存；BLAS用4线程，几何仍恢复逐字节核验的原字段。真实K144结果另记，不以补丁通过语法检查代替数值验收。
-- 显式 workdir=/ 的终端可用，原临时cwd确已不存在；重新部分克隆后两仓实际 pull 成功：public 9b8d2b1be4f99f5b5721769b20518eaf9964d06d，private 6c00924c01f6a3f14e4721ec6584086db9e3e2b0。两根 README 及 held10 README 的已读 blob 均未变；之前未成功的拉取不追记为成功。
-- 四张现有 PNG 已逐张目视检查；原报告94个相对链接中一处 D150 release 目录名已修正。原谱/热点/材料数值沿用来源，没有重新求解已接受结果。
+[原文第115–122行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L115-L122) · `cd9db9a77b9e5ab99628801f39d01aca467be1cd8e99c325cbcf81a15c87eb84`
 
 ## 两尺度固定片分析补全（2026-12-02 16:19，Asia/Taipei）
 
-- 1d238e3146ee71f64c96b2cf61b4f0cc491476a9 已成功推送，D45 run46838663799和D90 run46838663806实际进入求解；首次非快进立即pull --rebase再推成功。D90独立规则job两仓pull成功且规则blob均未改变。
-- 已保存E96归档/本地两入口真实核对及660点嵌套样条传递检查代码与小JSON；值、一阶、二阶相对差分别3.96e−16、7.03e−15、4.71e−13，不重新求解已接受状态。
-- 新增D150自然B固定片的独立平衡入口与专用工作流 .github/workflows/mechanics-q151-d150-fixed-b-7a71d21b.yml，理由是补齐原题第二尺度工况；同一H150 K72/E48仅作温启动，D150全局和局部各自加密，物理G4峰与归一坐标诊断明确区分。代码语法和实际几何相似映射已核对，平衡结论待云端实际回执。
-- REPORT新增规定固定片路径的三宽度数表，纠正其最窄环宽实际为.025D；H15090°的规定窄环峰3.64032%不能与自由松弛的1.03630%混同。新标准库脚本按c²Um+Ub恢复D150同路径能量，两级最大差1.46e−9J；没有另跑原积分或声称新平衡。
+[原文第123–129行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L123-L129) · `b0e5487cf72acf135caa345cdac58f837866e4b63b6d8d7e3944d18fbd200e8f`
 
 ## D45 差分区间诊断续算（2026-12-02 16:30，Asia/Taipei）
 
-- run46838663799 在首个 K144 Newton 步前再次停止，没有平衡态；本次真实转移初值和异常JSON已保存。结构化差分回执另存 results/k144_hessian_failed_audit_46838663799.json，保留失败而不追记通过。
-- 同一方向中，h=.0016 的中心差分误差4.64e−6，h=.0008的 Richardson误差1.28e−5，但随后更小步长误差递增；原“两连续Richardson值及相互差均≤2e−5”没有满足。该形态与舍入/相消相容，不独自证明误差成因。只向较大h增加.0128/.0064/.0032三个检查点，原h、seed15137、解析Hessian、投影驻点与1%/2%观测门槛均保持。
-- D150自然B固定片新平衡由run46840612420（source d29c4138b627dcdf7db86bee272453c529511d94）实际运行。D90 run46838663806继续，不重复已接受H150结果。公开仓再次实际pull至e5a700273260d144270558b062f3bf023730fc6c，根/题README blob未变。
+[原文第130–135行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L130-L135) · `c67465c3d35fca5789b68cf426e7c6bb510b2739f120eebb43bcf2b9218aa441`
 
 ## Hessian 诊断器独立核对（2026-12-02 16:36，Asia/Taipei）
 
-- b3632405151d664672715b1a8c2a52b1c2796cc3已推送；run46841947055在08:30:42 UTC实际启动，同真实K128、十个步长、原阈值。原七步失败run46838663799仍为失败。
-- 新增解析作用推导与可复现的小对照：多项式有精确h²中心差分误差并被Richardson消除；人为偏置0.1%的Hessian被拒绝；原q151小型K8/M4的双仿射约束方向核验与混合虚功对称性通过。该核对不运行平衡优化，不能替代实际K144结果。跨作业线程和白化基底可不同，误差随h变化的判断基于同一作业内同一方向。
-- REPORT/REPRODUCE的105个相对链接及原D90、B径向、D45三份运行已提交小结果SHA复核，无缺失或哈希不符。此次不代替最终新增结果的交付检查。
+[原文第136–141行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L136-L141) · `5ae81327db13461e143a2a41799a3bee760f88e61716a97cafb335d3cd56967b`
 
 ## 控制支路逐面迹口径复核（2026-12-02 16:43，Asia/Taipei）
 
-- 只读核对发现原run_controlled_edge的traceAdjacentRelativeToFiner取跨面freeMin/freeMax/freeVm包络，未逐项涵盖每一物理面的较小另一个极值。新标准库脚本从原SHA核验小JSON逐项检查全部24条，原数值状态不重算。
-- H150 E48→96：原包络最大1.7814%，逐面非零最大1.8343034%，仍满足原2%门槛；原接受状态保留。D150原E48→96：包络2.24463%，逐面最大2.5736837%，仍未通过。此前“所有非零迹至多1.7814%/2.24463%”应按此更完整口径修正。两尺度固定侧12条均严格为0。
-- 新D90结果将同时核原能量/驻点/包络标准与全部逐面迹；不放宽阈值，不以包络通过代替逐面通过。
-- 同时补齐原入口的接受谓词：保留原跨面包络字段，增加全部逐面比较；旧摘要也从最后两级数据派生逐面判定，避免旧包络true阻断必要的局部接续。求解数学主体、原阈值与真实前代均未改变。该补丁不改变正在执行的旧源码作业，新回执仍独立复核。
+[原文第142–148行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L142-L148) · `a51aa4508657d7619251ce6dd812785c71c10af41c80e959de1f8852b9deb67b`
 
 ## 尺度换算与瓣幅低能见证归档（2026-12-02 17:05，Asia/Taipei）
 
-- 控制A的全部物理面迹核对与谓词补齐已推送7ceff32，原H150接受状态不变，未重求H150场。
-- 自然B的D150坐标变换审计保存原九点数据、完整NPZ系数身份及代码哈希。第一/第二基本形式和面积按c²/c/c²转换，膜/弯曲能按c²/1转换；另取同九点的1%规定伸长避免用近零膜信号作相对误差依据。所有审计都不运行平衡优化。
-- 报告§4.3补已完成angle-only的两级低能可行场与来源。小残余瓣幅及其最优能量没有被升级为相对收敛结果，省能量见证与稳定相位结论明确区分。
-- 私库一次拉取返回失败后，串行低线程重试实际pull成功至1467c55883261a0483724bc97a2989aa766216dc，根README blob未变，时间08:54:16 UTC。随后执行器在约08:58 UTC失联并替换，临时checkout丢失；已推送数据与云端作业均继续。
-- 新宿主公开部分克隆和实际pull成功至a54dc8daca84ead826dc8366f156911e3b6178a3，根/题README blob未变。私库已重新部分克隆，认证检出和实际pull另行核对，未成功的尝试不冒称完成。原输入三字段与join再次恢复并核原SHA；唯一未推送的审计三文件从实际工具输出逐字恢复，全部原SHA匹配，未重新求解或重编数值。
+[原文第149–156行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L149-L156) · `5bdb41535ce5fecf61cf8398dfb613c6c8d208e314f933c4017542fcdad4c29a`
 
 ## D150/90° E192 全部逐面验收通过（2026-12-02 17:21，Asia/Taipei）
 
-- run46838663806（source1d238e3146ee71f64c96b2cf61b4f0cc491476a9）完成真实E96→E192。原能量、驻点、包络及独立逐面核对均通过；E384已跳过，原H150状态不重算。最终G4 U=.155073869698J，压/拉峰−1.25217138%/+1.27178975%，VM22.50628244MPa，幅值共轭力20.66945578N，投影余力6.74314e−9。
-- 相邻G4能差.009301126%，全域逐面峰/VM最大差.350332941%，夹圈逐面最大1.569816176%，12项非零自由迹最大1.569816160%；12项固定侧迹两级均0。独立标准库审计输出D150_E192_physical_face_trace_audit.json。原摘要的跨面包络与逐面结果均保留。
-- 实际下载153311字节工件15586819133，ZIP本地计算SHA与API摘要一致；全部5成员SHA同已提交run.json。状态NPZ的58550项向量、(41,476,3)系数、193个边缘节点、相位π/2和有限性均核对。细节在controlled_d90_e192_archive.json。
-- 恢复宿主后的私库认证检出及实际pull已完成，HEAD4c1b51ed7bce76a44e3ab05b03580cbeed926235，09:13:41UTC；根README unchanged。公开实际pull至5928848428e6c8e36a3f4c6a794d6de60e1595c1并复核根/题README unchanged。
+[原文第157–163行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L157-L163) · `d1d01f5e14aed182bbcdb321ff9b51e02c5777fd172f80bf4ad3136cb2f142d8`
 
 ## 2026-12-02 09:29 UTC — Mech-q151-7a71d21b-20261202：逐物理面面积峰补核
 
-- 只读取原G4回执，新增标准库入口 `check_controlled_face_peaks.py`；两面的全域/夹圈绝对主应变与VM八项、有符号应变/VM十二项分别保存，输入SHA与原run/source逐项核验。H150 E48/E96全部有符号指标最大差1.83430431%，D150 E96/E192最大1.56981618%，均通过原2%标准。没有重新优化已接受状态。
-- 修正报告链接分隔并把原E96迹审计与新E192迹审计并列；逐面表格数值与原回执相符。182份当前run.json所列且已提交的输出哈希全部一致，源R152–R154链接在git树内存在；大数组仍只在外部缓存。D45与D150自然B尚待各自实际后继回执。
+[原文第164–168行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L164-L168) · `7e2004c3ab06c12391c51c8fb02b0ed171cc07c8bd00efe0163de1befb226720`
 
 ## 2026-12-02 09:33 UTC — Mech-q151-7a71d21b-20261202：D150 自然 B 原两条核对通过
 
-- run46840612420 的 K72→K104（E48固定）与 E48→E96（K104固定）原31项验收均通过，K136/E192均跳过；E96物理G4能量.002736605522J，压/拉面峰−.42213510%/+.37191110%，VM5.78685296MPa，白化余力9.55004e−7。报告补独立D150结果并明确未移植H150的Hessian稳定性结论。
-- 实际下载15589760480归档142107字节，ZIP与API digest一致；16个成员逐一匹配冻结run-E96.json，包括真实NPZ。后继E192跳过改变的是当前累计ledger，不更换E96冻结回执。每物理面全域/夹圈摘要另从已存场只读回放，正在补齐。
-- 先保存两份后处理代码检查点：原G4只加默认关闭的数组回调，新入口累计逐面峰并核对还原原能量/包络，不优化任何状态。公共实际pull于09:30:02UTC完成，HEAD d22dc3178c588a234b17bd8cd186ed6ba70d632a，根及课题README blob不变。
+[原文第169–174行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L169-L174) · `3086ebe76b5318a9490b58382bfa8e974dd781a89d870ebc07c8518f814662c6`
 
 ## 2026-12-02 09:42 UTC — Mech-q151-7a71d21b-20261202：K144 实际驻点及未通过峰值
 
-- 实际工件15589557206已下载核验（ZIP ef48c3bc…），四份原JSON另存K144-checkpoint，两个NPZ仅记完整SHA。前置三大步长窗口通过，原2e−4单步失败值不删；真实驻点投影余力2.2895e−6。K128→144能量/力矩差小于.1%，表面包络仍差5.505/4.134/3.064%，故不接受、继续K160。
-- 标准库独立逐面面积峰比较八项最大差5.12231%、十二有符号项最大5.50503%；另明确内夹圈VM差5.08395%。未把小积分能差或Actions步骤成功当作完整收敛。原90°审计抽出共享比较函数后H150输出逐字节相同。
-- 模量表补两尺度严格夹持90°试算VM的E比例敏感性，并说明降低整壳积分能不必降低局部峰。
+[原文第175–180行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L175-L180) · `c2011097d25497f26eb75157ab44329a13ff919d2d217b37370bfbee6f8be736`
 
 ## 2026-12-02 09:43 UTC — Mech-q151-7a71d21b-20261202：固定 B 逐面后处理检查点
 
-- 六个未产出回执的慢后处理进程已逐个终止，只替换自己的读场任务；使用SciPy同一球谐递推的批量值/导数查表，保留原Basis逐项组合顺序和 `--scalar-harmonics` 回退入口。64环的全套值及一/二阶导数、真实K104/M16生产径向基矩阵对照均逐项相同。六份原状态只读回放仍核验恢复原总能与跨面包络，不重新优化。
+[原文第181–184行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L181-L184) · `55d9cab73ca3285b8be07c98f758a722be87d8e7225d593765348f33ddae2a0f`
 
 ## 2026-12-02 09:53 UTC — Mech-q151-7a71d21b-20261202：逐面回放首个实值及验收口径
 
-- 已保全D150自然B的K72/E48逐面后处理：外/内面最大绝对应变.414239514%/.373367728%，VM5.69226658/5.12481053MPa，均在夹圈。重新代入同一冻结场恢复原能量/包络的最大相对差3.27e−13；其余五份补核仍进行。等值球谐检查的实际小JSON与完整六状态复现命令已保存。
-- 在K160结果返回前明确必要判据：保留原驻点2e−5、能量/力矩1%、跨面全域压/拉峰/VM2%；另检每物理面全域/夹圈maxabs应变及VM八项2%。较小有符号极值全部记录作诊断，不擅自增加新的终止门槛，也不放宽原全域有符号门槛。报告说明全局升阶同时含原生积分和最邻近赤道观测环的变化。
-- 补读同一几何R158（7527字节）：未标记主体像为原像的转向，微标记的整像非同余量与材料位移量不同；报告据此解释非零材料弯曲能。两库于09:44:29/09:44:52UTC完成actualpull且规则哈希不变。
+[原文第185–190行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L185-L190) · `c86216c39d06a3f7eba7c046a2026bfd21f38f40e9ee07536625caf0cb5eeb88`
 
 ## 2026-12-02 10:06 UTC — Mech-q151-7a71d21b-20261202：B逐面验收完成，真实K144接K160
 
-- H150/D150自然B六个实际存场均完成每物理面全域/夹圈回放；四组必要maxabs/VM相邻差最大1.78223%、.0396591%、1.82917%、.0419934%，均通过2%，所有较小有符号极值也通过；原总能/包络最大重现相对差3.47e−13。报告补两面独立峰值，B不再求解。
-- run46841947055的K160于导数预检中断，无驻点。实际完整15590678570工件SHA3583f915…与正式run.json及源提交已绑定；新单级请求只取已驻点K144的863b83d0…，独立核旧K128 G4，明确拒用K160-start。13个FD步长保留原十步及原2e−5，只增.1024/.0512/.0256。原驻点、能量/力矩、全域及逐面峰门槛不变。
-- 新工程配套 .github/workflows/mechanics-q151-d45-next-7a71d21b.yml 一次仅跑一个必要相邻级别（350分钟）；旧extension请求不改，不触发K144重算。输入契约实际执行到首个几何调用前截停，未启动本地优化。后续全部输出仍在本工程目录。
-- 新G4只替换held_peak自己的Basis类别名，用等值批量球谐查表且保留原分块类契约及scalar回退；原Ritz/梯度/Hessian类不替换。K160/M28、K192/M32三张径向矩阵与六项块jets各自逐项差均为0。原读场本来每120环构造、每12环应用，不建立全域巨大表。
+[原文第191–197行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L191-L197) · `e00e3f1586e4b00ad7a73a94bc062124fc65278db60df0eb63063b32fc96ace3`
 
 ## 2026-12-02 18:16（Asia/Taipei）— Mech-q151-7a71d21b-20261202：K160 正式单级接续
 
-- 新单级入口及六态B逐面验收已由 `e8a2b769e654c9435c3f959e85e24c57a65cb26f` 实际推送。Actions run46858032899于10:08:01UTC创建，job143379592872已完成原场恢复并进入K160计算；此记录不预先认定预检、驻点或峰值收敛。
-- 原run46841947055的K144实值、完整K160导数失败曲线及输入SHA全部保留。后续验收仍同时要求原全域观测门槛与各物理面全域/夹圈的必要八项；不重算已接受的D90或自然B状态。
+[原文第198–202行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L198-L202) · `3115c0906c0683679c98a4c69d8f2fd732d9872f5f6fba0594afc48491983188`
 
 ## 2026-12-02 18:16（Asia/Taipei）— H150/45° 验收范围纠正
 
-- 对 `held_stationarity_crosscheck.json` 的逐项来源复审发现，旧 `observedTargets` 的45°项只有能量和相位矩，最压/最拉及VM三项取自90°；两份原 `held_K80/K96_G4.json` 也只包含90°。因此此前“两个相位面峰均通过”的文字超出证据范围，现已纠正REPORT及清单，保留旧回执原字节，不冒改历史结果。
-- 两份实际H150/45° K80/K96状态从run46743470285的官方工件15537799450/15541145852重新取回，ZIP SHA与API digest逐一吻合。补核仅从这些已存场读取共同原跨度G4及每物理面峰；是否需要后继升阶取决于实际两级差，不重算已通过的90°。
-- 本轮公开实际pull于10:14:33UTC成功，根及课题README blob均未改变；非快进拒绝已立即rebase并成功推送0307c31ed4590abe9b160b1c54a0a917c82c02bd。
+[原文第203–208行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L203-L208) · `70bf523beab0448087a18356ff068b680097267e84e46306b5ec607e3480a898`
 
 ## 2026-12-02 18:45（Asia/Taipei）— H15045真实补核与复现范围收尾
 
-- 两个本地H15045只读进程实际exit137，均无G4输出，成因unknown；不归为已证实的OOM。原脚本/失败小回执由fe54366590d6ae5d3182cd88c6806f6489e4a23b发布，新Actions run46862625861的两个独立runner均成功。实际K80→96共同G4能差.263845%，两面全域绝对应变约2.218/2.215%、夹圈约3.223/4.606%，未过2%。
-- 从原K96真实驻点继续的K112及按需后继由62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7发布，run46863831316于10:42:11UTC进入运行。H150保持原Cm/Cb与HeldPath定义；只在后处理patch已验证的批量球谐，不再调用旧K80/K96优化。正式输入已独立核到新级首次构网之前。
-- 报告另纠正四处解释范围：开头用同规格应变/力矩实值比较；自然B微标记各点零能与未标记主体换元分开说明；K8多初相位与三个实际90°候选的K24/K32加密分开；横向探针明确在K48/M14加载背景上。
-- D45本地独立重算入口与官方精确SHA路线分开，三项实际输入验证通过：同数组不同NPZ封装接收为本地、余力不一致拒绝、三处同改H150比例也拒绝。原官方入口也核到实际K160调用前；这些都是输入检查，不重算平衡。K144→160请求另存不可变副本，活动触发参数的后续更新不破坏这组复现命令。
-- 原私库密集索引多次fetch/拉取收到signal9、转换索引亦失败；另建tree:0部分稀疏只读克隆后，经两次网络低速超时重试，于10:41:54UTC实际pull成功至221da15645279793a19c7830085f7c340cd64650，根README blob unchanged。公开库改为稀疏索引并于10:43:27UTC实际pull成功至f61b92e8a221005c5b957805ad4d8932638e7c56，根及课题README blob unchanged；未将失败尝试写为成功。
+[原文第209–216行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L209-L216) · `93d536d1a759341360972c36e3a9148178e23a95d7b09717ebaefe32cfd4e7d2`
 
 ## 2026-12-02 19:07（Asia/Taipei）— D160真实未通过，单级接D176
 
-- run46858032899完成K160：投影余力3.49086e−6，G4 U=.086612322973J，矩.149560376759Nm；原压峰相邻差2.5111%，内夹圈绝对应变/VM2.6804/2.6860%，均按原门保留未接受。实际工件15596080977下载228613字节，ZIP c6614b68…同API digest；原run.json SHA8b28832a…及全部成员核验，状态6d5680d9…只作真实前代。
-- 原13步中 [.1024,.0512,.0256] 三联通过，两个Richardson与解析差2.7960e−6/4.6617e−6、互差6.1278e−6；原2e−4单步仍5.3333e−4，保留原值。完整门差小回执和固定K160→176请求于6b28046a76b71eecb113d4479576f304b67fdf18发布，run46866644043于10:59:03UTC实际启动，仅求必要K176。
-- H15045的K112、K128分别达到真实驻点，但全域面峰均未过，原工作流已按条件从真实K128启动K144。两45°在最终控制表中均仍标pending；其余四个已接受最终工况的物理U/Um/Ub、两物理面及分层验收由标准库脚本从41份小JSON重建。
-- 原C² K80/K96的90°全域逐面门通过，但历史夹圈未过；后续固定K96的C¹局部E门另验收。报告明确不声称已作C¹后的联合K/E张量误差检查。全相位表层CSV经只读核对确含3601行及7196个非零相位热点，镜像材料角和当前坐标映射已写明，未重跑原搜索。
-- 公开库11:01:46UTC实际pull成功，HEAD1afb01dbdd765c81712650eacdb6da0cf934d60c，根/题README blob unchanged。
-
-- 11:17UTC保存报告时工作区磁盘写满；已保留中断前缀，删除本次任务已弃用的旧私库临时克隆，按HEAD中未修改的文件导航后缀恢复完整报告。当前新私库只读稀疏克隆及所有工程结果保留，云端两45°计算不受影响。
+[原文第217–226行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L217-L226) · `a9601d67f5fb871a4f684551d1b4d952a81a00e29d0989364675d4c3642d7433`
 
 ## 2026-12-02 19:19（Asia/Taipei）— 终稿证据范围核对
 
-- 原CSV 3601行保存跨两面应变与VM包络及各自获胜点，材料角列以度计；报告修正标签、镜像单位，并直接列最高VM点的外/内面两主值与各面VM。谐波表裸竖线改成数学分隔符，保留正确Markdown列数。
-- H150自然B的1775维对称块和184维附加探针实际背景都是K72/E48；核三份原小回执SHA后在报告与清单写明，不把其谱移植给最终K104/E96。早期H15045的观测范围与未驻点记录同步澄清。
-- 11:17UTC公开库实际pull/rebase后根及课题README unchanged；控制工况汇总、真实K160未过/接K176、H150K128未过/接K144及全相位映射已推送cae34ef708a973cdfe3985ce11b6a15a81e20119。
-
-- 11:23:22.612165UTC新私库稀疏规则检出完成实际pull --ff-only，HEAD b4a8042c4225d973f7c0773c28230ca01c783fbf，根README仍ed9da425…；公开库11:20UTC实际pull后根/题README unchanged。清单同步最新时间字段。只读交付预检共421个工程文件、6,597,456字节，最大771,332字节；无NPZ/PDF/超5MB/令牌样式内容，报告134个相对链接（85唯一）均存在git树，表格列数一致。
+[原文第227–234行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L227-L234) · `723593d62c04f1cac33d68efd35d72b05738ea2b5dc1884e957a154c1f705a71`
 
 ## 2026-12-02 19:32（Asia/Taipei）— H15045的K144实际未过，继续K160
 
-- K144回执由run46863831316于11:27:51UTC提交4dac2a7e58f568ee212e80dc6077026b1bcc5776；投影余力2.7324076186e−6，G4 U/Um/Ub=.0877961184404/.00299245834935/.0848036600911 J，相位矩.151340796437Nm。能量/矩相邻差小于.1%，但原压/拉/VM峰5.939492/2.494077/3.390285%，八项逐面门最大5.442810%，原门未放宽。
-- 实际工件15596089787 ZIP076476f1…、状态34ef066b…及G4 53956032…与正式小回执逐项核对，真实前代K128 SHA5b79bc4b…一致。完整小审计已存results/H150_45_K144_gate_receipt.json；工作流从此真实K144继续K160，没有重求前代。
-- 公开库11:31:36.701190UTC实际pull至954669832024e3f1e1e456e5777eda7c7987e499，根及课题README均未变。
+[原文第235–240行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L235-L240) · `29f6f45816803a0d235f484182206ed29c07d64e97ab7d692654ece789d6f95d`
 
 ## 2026-12-02 19:46（Asia/Taipei）— D15045终态K176验收
 
-- run46866644043/source6b28046a…完成；实际工件15599708591共269764字节，ZIP2e6c2452…及全部9个成员SHA独立核对；K176状态a980d92f…、G4 51bff81d…与正式run.json一致。独立从K160/K176小回执重算原5项门和逐面8项门，均通过，停止K176，不再请求K192。
-- 投影余力4.70225950e−6；U/Um/Ub=.086589463938/.003143541630/.083445922308J，矩.149530953762Nm，幅值反力12.66668301N。原全域峰门最大.648551%，逐面门最大1.95057666%；外/内全域绝应变.842947581%/.864106253%，VM15.81994572/13.85534379MPa。
-- 原13步诊断中 [.1024,.0512,.0256] 三联通过；两个外推对解析3.17220e−6/6.24763e−6、互差8.06513e−6，原2e−4单步误差5.25076e−4仍保留。原解析Hessian与验收阈值未变。
-- 已更新报告、复现命令、清单与控制汇总，五个工况接受、只剩H15045 pending；旧失败未覆盖。公开库11:44:23.830162UTC实际pull成功，根及课题README未变。
+[原文第241–247行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L241-L247) · `0066317213c550f86d1dc063cf08ca360977bad6c33126ae18d952a7f7709064`
 
 ## 2026-12-02 19:54（Asia/Taipei）— H15045的K160全域通过，内夹圈待K176
 
-- H150 K160实际驻点余力1.3206097608e−5，G4 U/Um/Ub=.0877812347545/.00299022964248/.0847910051120J，相位矩.151336770032Nm。K144→160能量/矩差.0169554/.00266056%，原全域压/拉/VM全过；逐面门仅内夹圈绝应变2.686192%、VM2.692058%未过，按原条件继续K176。
-- 小回执commit5e646ef12a02f8b3a8647d5b398e4ecad4b05bf7，实际工件15600607536 ZIP11d402e7…、终态184fdb33…、G4 077f6ae3…均逐项核验，真实前代K144一致。审计保存results/H150_45_K160_gate_receipt.json；未把全域通过改写为该工况全部通过。
-- 公开库11:53:22.040784UTC实际pull至ebfe80b68e93040cef2ccb3426400581f4e29da0，根和课题README未变。此前D176终验与五工况汇总已推065dc3177eed4e4127b9047154fdd1eb914cbef3。
-
-- 11:59:49.068143UTC私库只读规则检出再次实际pull --ff-only成功，HEAD cb9bb734d87c204ef8834ca89dc6b06ffdbb861c，根README仍ed9da425…。公开库最近实际pull为11:55:42.693420UTC，根/题README未变；H160中途门差已推b06b1ec0f2919a05d330a1ff38e108997457875c，当前仅H176求解未完。
-
-- 12:49:29.582920UTC公开库实际pull至872163c6a69500131e85b5d39efbfcfc3dee303f；12:49:38.760987UTC私库实际pull至3f0e11432b3b0172babf7a1a67e917607460ae1c。公开根、课题根及私库根README blob均未变。H15045 K176仍在实际数值步骤，未将运行中状态写成验收完成；其余五个控制工况已接受。
-
+[原文第248–258行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L248-L258) · `c9ee13b561ed13bf9334a0ea63029a24da2dd7432ee476f6ff27e500d7b1dcf3`
 
 ## 2026-12-02 21:05（Asia/Taipei）— H15045终态验收与六工况完成
 
-- run46863831316/source62b03441…于12:55:40UTC全部完成；K176成功、K192按冻结条件跳过。正式小回执commit e6895172545d704fb0de1b067661a0a245dd2a0f。实际工件15605731888的ZIP47ecb428…、终态1530ce3e…、G4 f5c37ac3…与全部成员完成独立核验；只从实际K160接续，没有重求已接受状态。
-- H150 K176投影余力4.89918348e−6；G4 U/Um/Ub=.087756638924/.002985443473/.084771195451 J，相位矩.151301239330Nm，幅值共轭力10.68786979N。K160→176原生/G4能量差.0329404/.0280273%、矩.0234834%；跨面压/拉/VM差.7657554/.4973617/.0538059%，逐面必需八项最大1.4403544%，全部通过冻结门槛。
-- 十二项补充有符号/VM诊断的最大值2.0242551%来自内夹圈较小拉应变峰（终值+.1470158%）；它不属于该面的最大绝对应变。该量完整保留在原比较、报告和最终摘要中，未把它改写成通过2%，也未根据结果修改原验收规则。
-- [.1024,.0512,.0256]三步Richardson对解析Hessian作用误差3.63630e−6/7.68936e−6、互差9.52862e−6，按原门通过；小步.0002误差7.725287e−4仍保留。
-- 六个控制工况的小JSON汇总已实际执行并从48份输入核SHA；最终H/D45均K176、H/D90分别K96/E96与K96/E192、H/D固定自然B均K104/E96。摘要另增加两45°较小有符号诊断字段，不改变任何数值验收。
-- 13:01:53.350884UTC公开库实际pull成功至4ceb0a5d2070bc7b3352780d797f506f4acaae02，根及课题README blob未变。随后终端与执行环境断开；该批私库pull未返回完成回执，不能记为新的成功，私库最后已证实pull仍为12:49:38.760987UTC。通过支持的仓库接口继续终稿和归档，并重试终端。
-- 全部25份本工程临时工作流以公开库上述实际pull HEAD冻结、逐字节归档并移出活动目录；历史精确工作流仍按各run.source_sha恢复。旧失败和被跳过级别保留，研究README、QUEUE、HANDOFF及研究会话文件未改。
-
-- 执行器恢复后补充诊断版控制汇总已再次真正执行，JSON/CSV的SHA分别2188055c…/9651e6e…与最终文件逐字一致。25份归档经原Git blob读回和生成器独立重生，28个归档文件全相同。私库旧空index.lock确认无活动检出进程后移除，13:08:37.812360UTC实际pull成功至323911270d5216cbc196fe6af1384739e13f7d1d，根README仍ed9da425…；私库未编辑或推送。
-
-- 终稿只读检查通过：485个工程文件、最大771332字节，无NPZ/NPY/PDF/凭据样式内容；报告、复现和归档说明的167个相对链接均在工作树或Git树存在，表格列数一致。六个控制态、48份输入SHA和28个归档文件再生一致；暂存范围仅原工程目录及25份自有工作流的原路径。
+[原文第259–272行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L259-L272) · `71c3131c25b238ddec7c68dfda34aeeb9828a79ddec8314eddb76a6327a3501e`
 
 ## 2026-12-02 23:35（Asia/Taipei）— Mech-q151-c813950b-20261202 瓣幅/厚度补算
 
-- 公开库部分克隆并实际 pull 到 2ef63c9cb0634c793b4352370a33ad6138fce24a；根 README blob 7995ed481ede27c17bd5bc67b80604612403a328 与先前一致。原报告、日志、复现、来源和模型/验收数据已读取；新工作只写原工程目录及本次临时计算工作流。
-- 三原场及接帽基从原缓存复制后核完整 SHA；已接受的六个硬夹具工况不重算。手持沿规定族和逐点硬夹具的措辞修订由本会话单独提交，全部旧数字不变。
-- 自由壳新增全域局部样条、六刚体整体规范、材料谐波双控及主动集方位单控；粗网格和导数检查已实际跑通，只标调试，尚未通过相邻级验收。补正负相位富集配对后才运行批量表。
-- 私库 blob:none 首次 pull 的 index-pack 失败，改 tree:0 部分克隆重试；只读未改。公开端本地提交 769071f1c 推送先被非快进拒绝，立即 pull/rebase 时共享磁盘写满；随后的执行环境断开，未将该提交标为已推送。GitHub 小文本接口仍可用，改由该接口保留本次源代码并启动 Actions；本地环境持续重试。未触及课题 README、QUEUE 或研究会话文件。
-
+[原文第273–280行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L273-L280) · `c10de4c058412bd19028e9a1956ff8575d7e2b7b7338226a742de12f96723cfa`
 
 ## 2026-12-03 00:00–01:24（Asia/Taipei）— Mech-q151-4f20805d-20261202 早期记录
 
-本会话该时段的原始计算、失败与恢复记录已移至 [早期工程记录](notes/RUN_LOG_4f20805d_20261203_early.md)，原字节摘要与来源提交见文件开头；既有结论不变。
+[原文第281–284行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L281-L284) · `f04120c41b948dcd428e759ed849f2e1100c2b6fa143ff4cca01f94a54a3ff88`
 
 ### 2026-12-03 05:01 Asia/Taipei — Mech-q151-c813950b-20261202
 
-本节原记录移至 [本会话早期运行日志](notes/RUN_LOG_c813950b_20261203_before0927.md)；日期、结果与限制未改，仅调整相对链接。
+[原文第285–288行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L285-L288) · `64787e417216989a59429b961f45ee5364bea41d4e321e2c43109faad589ef8b`
 
 ### 2026-12-03 05:33 Asia/Taipei — Mech-q151-4f20805d-20261202
 
-- L2/0.6 mm弹性指距、自由另一端实际返回145个加载态和8个释放态，run46926975423、artifact15651655783；同一L2与同步端比较的合计力矩最大差仅0.04084%，但各自L1→L2力矩仍差约13.8%，不作收敛接受。三组小表由1b2cc15新增只读Python复现入口，实际已发布表来自返回的原回执与V8计算，尚未声称新Python已执行。
-- 18个细级松手态的完整位姿已归档cfd4d40a/488ed522。自由端90°极片释放虽到零能自然形邻域，同时平移约173 mm并离开指垫；报告区分形状复原与原位留在手中。L2去程70°几乎保幅却只拟合到约−29.904°材料相位，REPORT 4cbe9524并列了相位、幅值与两种RMS，未写成遵循α=−θ。
-- K21/90°本级折叠完成：h=0.0210235703 mm、C/C0=0.9104565，实际上下1%厚度括区存在；相对K17M7厚度仍差15.49%，空间及独立积分未通过。结果6b61195a/b3b84c65和待用读回参数c8f565c9已提交；K25及H.1 K17全路径继续运行。原源码续算入口54a317d9只接续未完成折叠，不重算已有完整结果。
-- 严格单转角终态读回8f459289分别保留接触合力向量/模、张合分量与法压积分；实际检查点完整切线续验208bfa4d、原始正权积分截面纠正d32affc5已备好但尚未执行。第六至第九批21:25 UTC仍仅plan排队，未重复激活；SOURCE_MANIFEST a1d3255d逐项登记运行、完整哈希、适用范围与未验收状态。
-- 21:24 UTC三份规则README的API blob均未改变；21:30后终端再次尝试仍无可用执行环境，不能完成实际git pull。继续保留最近成功pull身份并使用小文本接口推进，未把API读取写成pull。报告98453字节，接近根README单篇100 KB上限，后续扩展将先精简本节重复过程描述；既有六个验收工况和其他会话内容不动。
+[原文第289–296行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L289-L296) · `9446184ff3a459a78ed1f34059a93744a0e5cc812fd50484f996e21581e0ae4f`
 
 ### 2026-12-03 06:07 Asia/Taipei — Mech-q151-c813950b-20261202
 
-本节原记录移至 [本会话早期运行日志](notes/RUN_LOG_c813950b_20261203_before0927.md)；日期、结果与限制未改，仅调整相对链接。
+[原文第297–300行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L297-L300) · `1d8c6408b6f4e6a64c995579fa43d7020d6208375044aa4733e37cbf1f8d6830`
 
 ### 2026-12-03 06:34 Asia/Taipei — Mech-q151-4f20805d-20261202
 
-- 原H150/0.1 mm K17完整路径实际完成：run46931697963、artifact15660233200，ZIP SHA256=671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437。250个固定幅态及74个方位态的原系数/父链已核；96×256独立积分驻点仅14/250、4/74通过，同时全部门仅2/250、4/74通过。REPORT 0d981bb并列两厚度原生数值、实际反力和门失败；15°附近的幅值起伏没有登记成物理跳变，也未接受新的hc或激活能。
-- 两条原固定指距L2在300分钟预算后保留129/145、87/145态，真实父包逐成员/原始数组摘要固定在fb033999。续算入口d8b8e191只补缺角和读场，完整去程小表75199670/d113ab83保留4个共同未决谱。第十批活动源码adc76289、run46978155586已排队；同批读取已完成K21中心，不重求旧折叠。第十一批bbace8f9、run46979793964只核既有F90路径能量上界和K21消元导数；两批冻结参数另存，不把准备或排队写成运行成功。
-- 第五批两条0.6 mm自由下端5°相位富集对照及Q2接触半格释放已返回。固定/弹性指距的15→5°力矩曲线峰归一差仍28.465%/6.093%，均未过2%；Q2两种节点的释放均回到零能自然形并脱离两指。精细接触的持端能量虽仅改约0.00122%，释放分支却改变，因此能量接近不能代替释放收敛。新只读再现入口12ddc12尚待Python实际执行。
-- 复用完整R152/R154几何法管下界和严格凸赤道，notes dab19dd/213531d给出初始全外皮唯一相切，以及严格轴角控制下局部自然形刚转加侧移的零能脱握路径。没有重算reach，没有由局部法管推断整个水平逃逸射线畅通，也未把局部比较当作所选全周期。REPORT区分仅yaw与保持捏端手五项平均位姿的子工况；旧六个验收数值不变。
-- REPORT本会话较长手持过程原文移存af406fb的HAND_RESULTS_HISTORY，主报告97893 B，原第1–10节及另一会话11.7保持。SOURCE_MANIFEST 8a6a5d1登记新原生结果、实际SHA和未验收状态，纠正K21读回已在第十批激活。REPRODUCE f1d4850记录第十一批和小表核验。五项闭集软件入口9a15284具23秒/低优先级/单线程约束，尚无实际执行证据；未修改另一会话的活动publisher。
-- 22:30:42 UTC再次调用执行入口仍返回无可用环境；最近规则API核对21:57:07 UTC三份README均未变，未冒称新的实际pull。继续以小文本接口提交和处理真实云回执；一次409后立即重新读main并仅重施本会话清单更新，最终已成功提交。K25和其余既有队列继续，未重复触发已完整计算的工况，未改课题README、QUEUE或研究会话文件。
+[原文第301–309行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L301-L309) · `7c8549e5024f4cd86f08d87387a712365ee337ee4e89f4f1008495adf0ea576c`
 
 ### 2026-12-03 06:54 Asia/Taipei — Mech-q151-c813950b-20261202
 
-本节原记录移至 [本会话早期运行日志](notes/RUN_LOG_c813950b_20261203_before0927.md)；日期、结果与限制未改，仅调整相对链接。
+[原文第310–313行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L310-L313) · `b8eb4195d34bd6010783d6abc123e1fd6a112f899559cda54aec4a9926b6997c`
 
 ### 2026-12-03 07:38 Asia/Taipei — Mech-q151-4f20805d-20261202
 
-- 本地执行器23:20:42 UTC实际恢复。原未提交脚本、参数和积分文件先复制再stash保全，公开库23:24实际pull到b9e4a9d2；其后每次pull/rebase均核根/课题README，blob继续7995ed48/97184886。私库临时git元数据重建为部分克隆，补回缺失的浅历史祖先后，23:29:25实际pull到0e363e5073cd690ed2ba655e879949929588104e，根规则ed9da425未变。六次公开push因并发新提交被拒，逐次立即重拉/rebase，继续重试，不强推；API读数与实际pull分列。
-- 零预紧严格yaw模型的全圈横移脱握构造已推广并核至四厚度、两指距、两下端控制共16组合。它是完整自然A刚体零能分支的存在结果，不唯一选定手中局部历程。脚本9c0a93f0先验三份原几何blob，实际Python3.12.16执行`--check`逐字重现全部JSON/CSV；原reach/全域半径结论只复用。REPORT链接完整构造和16行数表，不把零力矩误解为能按材料穿手的方式玩。
-- 9项独立小表/制造核验已实际通过，修复前8/9的Q2历史绝对路径键失败回执保留；仅修读取器唯一basename及签名pin，原数值不变。最终suite SHA ddcd7995…、参数efb83473…、回执b3d9b60b…，8.7534s。源8的轴角/梯度/接触Hessian制造例也真实通过。备用小软件workflow25a39573只触发本会话请求，本地完成后未激活；这是本轮唯一涉及工程目录外的新文件，原因是执行器中断时保留可用的软件核验入口，没有改别人publisher。
-- 原材料滑移完整积分快照已恢复：全源G4 SHA2e878f82…（3452块）、均匀两级fce616d8…（88/180块），原参数及读取器e5388e9…均保全，未重积分。90°保存松极场的曲率−.09864293795 N·m/rad，角步差.001848%、均匀16→32差.954461%、细级至全源差.253742%，在该方向排除局部极小。d7da正式几何身份汇总实际exit0，JSON bccd2435…/CSV8bdc6ac7…；不推出实际放手位置或完整循环收敛。
-- K21原场按第十adc76289进行96×256→192×512实际只读，JSON b2229d9e…；能/应变差至多.1470%，但径向反力相对原±1%括区裕量18.86%→8.53%，候选hc仍不验收。第十一bbace8f9原生Schur检查实际完成，293.177s/RSS409800KiB/零新平衡，主要2%导数门通过、近零点相对失败保留，JSONe08128d2…。原31436b6a新K25同积分Newton已开始，实际括区和空间门仍待；原云K25任务的失败检查点另行恢复，未从零重启。
-- 补入0.2mm固定指距5°试形对照：与15°集的力矩曲线差67.6802%，整圈旧残余能约.00076282J降至约2.8e−15J；释放事件只按实际交集比较，未决谱不改为稳定。两厚度324个竞争场的精确h/h³重加权及23列数值全部再现，但5°/10°薄壳候选高于同控制既有F族能量，不能作全局最小值。0.6mm/F90保存路径连续上界正在本地核算，参考已验能量没有重算。REPORT精简自己的11.5并存原文，保持小于100KB；旧第1–10节、其他会话内容及研究文件不动。
+[原文第314–322行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L314-L322) · `a1706a28fc0da184343c560528b19a80437c8f161542e5de087312a027597653`
 
 ### 2026-12-03 08:23 Asia/Taipei — Mech-q151-4f20805d-20261202
 
-- 前批三个恢复提交经持续实际pull/rebase后，于00:13:27 UTC普通push成功，main为4d2868c591e8231f09db273aadcdeb3aba4627fb。已先成功推送的检查点分支保留；PR3在确认main成功后关闭，未合并、未强推。每次pull核根/课题README，三份规则blob未变。
-- 只对本会话部分克隆压缩元数据；原记录和本地三提交经字节/对象连通性核对后保全。共享磁盘再次写满时，1735个文件共54832849字节逐SHA迁至可用临时存储，原路径保持可访问，git状态一致；运行中的物理任务使用隔离源文件，未改参数。具体拉取与恢复回执另存executor_publish_recovery_4f20805d.json。
-- 原K25云任务在310分钟后留下1261态，归档/哈希/提交步骤成功。原源恢复逐核5044载荷；第一次本地追加11态后SIGKILL，第二次实际恢复1272态继续。独立只读恢复和真正launch回执分别存档，新增包装与实际执行字节相同；只提交参数、小日志和SHA，不提交NPZ。当前未接受新的hc或激活能，64与48积分的候选也不冒充同一空间收敛级。
-- K21、材料滑移、F90连续路径和九项软件读回已在上一main提交保全；F90的固定场五厚度重加权不是五次新平衡。近零膜能组合门及旧参考严格上界门仍失败，未把有限网格路径上界宣称为连续壳零能垒。
-- 固定指距free L2从原129态继续，未重做原去程。既有Actions队列继续；尝试读取待撤销冗余作业时HTTP403发生在GET阶段，未发送取消请求，故不记为已取消。下一步完成原K25双侧检查、同积分更高空间和实际接触返程，再逐项填补物理收敛门。
+[原文第323–330行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L323-L330) · `85d26448cf89e31349ba5e41022431e16c6f866d422baa8476bf0c76b6006667`
 
 ### 2026-12-03 08:28 Asia/Taipei — Mech-q151-c813950b-20261202
 
-本节原记录移至 [本会话早期运行日志](notes/RUN_LOG_c813950b_20261203_before0927.md)；日期、结果与限制未改，仅调整相对链接。
+[原文第331–334行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L331-L334) · `5235073592a39e8f213cb1e02977acf26dc34f2472fab508cf51c3e141adfbd9`
 
 ### 2026-12-03 09:02 Asia/Taipei — Mech-q151-c813950b-20261202
 
-本节原记录移至 [本会话早期运行日志](notes/RUN_LOG_c813950b_20261203_before0927.md)；日期、结果与限制未改，仅调整相对链接。
+[原文第335–338行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L335-L338) · `85390e014ef277ac36a8b716ec972491685b4b98ab086ee57c7c428f770ff51c`
 
 ### 2026-12-03 09:27（Asia/Taipei）— c813950b：主线整合、再次恢复与可复现接续
 
-- 执行器中断期间，已核main提交320e2a72ca511e84e40a4937e6781a2ad090e92e完整送达检查点、两张PNG及粗级唯一后继请求；66项变化仅在工程目录和本会话临时工作流。实际粗续段为47008393513，未重发。
-- 01:13 UTC左右执行器恢复，原临时工作树不在，11个原始ZIP仍在。重建部分稀疏克隆；公开库01:22:15实际pull至d15e77459bc7db0c434ffeaee215260d7dc31c8a，私库01:22:05至a1c1b183694e22e21a06bc43b88c1b77f321f3f9。两根README及主题README均未变；API观察与实际pull继续分列。
-- 补齐REPRODUCE第10.6及原生续算说明，核对冻结driver实际参数，登记共同N96局部插入、8条折叠的211个恢复状态和图表的固定数据版本。未把丢失的本地5528fe226e说成已发布原字节。
-- 细级46949320372已封存8态/24成员，官方ZIP15673613636已实际下载，283519 B、SHA256 f23d8164e4070139df8715e2d2c069aa6b950e664571b5197713f57623320127。内部状态链及后继请求另核；空间/角步/完整往返未验收。
-
+[原文第339–346行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L339-L346) · `c89a1998754a5f59c9f8e78e99154685be39f89a342c2721fe6a41793b8f621a`
 
 ### 2026-12-03 09:33 Asia/Taipei — Mech-q151-4f20805d-20261202
 
-- 恢复执行环境，原/tmp工作树丢失，使用depth64部分克隆恢复公开工程目录；实际pull至3e2d47a39def9d85ed75d1ee17fa73e047e53f08，根/课题README仍为7995ed48/97184886，无规则差异。私有只读新partial clone实际pull至db4991b5062ec479f114eee3de9185359f3945a9，根仍为ed9da425。旧未完整checkout的私有克隆强制checkout被自动审批拒绝，理由为可能丢弃本地修改；该检出保留不动，采用独立只读clone完成pull，未绕过拒绝。
-- 收录h020 K17实际324态、完整fixed/free L2的145加载+8释放、K25原新增61截面与真实下侧两根。四张PNG由原签名小表生成，Node逐字复现h020汇总通过；没有重算已接受几何/规定族。所有新物理曲线仍列原失败门，未增加整案例收敛接受数。fixed/free圈功0.0280326 J由四个未通过独立门的同角支路差主导，不称真实滞回。
-- 实际完成F5→2.5非物理表示检查：追加主元保旧场后sampler通过，但直接几何源误差仍高于1e-7；全F2.5门未过，因此取消本次计划中的重复云诊断，不据此启用已验证空间。K25上侧v2实际1261场/源预检通过，下侧微小总能差正作独立积分；分量相消不能用分项2%代替总差2%。
-- 工作流全量16run/107job census识别四次分支重复触发及#16只回写失败。两项#10排队重复已有#11完整main结果；尝试正常Actions cancel API返回403，未取消任何任务，也未改变权限。工程目录外仅修改本会话`.github/workflows/mechanics-q151-extension-4f20805d.yml`：main分支筛选、仅携带新receipt提交、普通pull/rebase/no-thin push，解决重复排队和旧源祖先回写冲突；不改研究课题README/QUEUE/log等文件。
-- 第十二批激活两项必要计算：K25原64×128上侧剩余15目标和K21→K25同48×128积分延续，参数归档twelfth；不重复云上仍运行的fixed/sync、h040或其他厚度。报告前十节与c813950b的11.7节逐字不变；旧K8/K12/K21折叠详细文字原样移入独立notes，维持Markdown<100KB。
-
+[原文第347–355行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L347-L355) · `77cb801578f50c7dce6d57b6fa116f791bc91f3bb8019257d4610c3343f04fd8`
 
 ### 2026-12-03 09:55 Asia/Taipei — Mech-q151-4f20805d-20261202
 
-- 前批56文件经普通Git检查点推送和正常PR#5合并入main de3617111a4935591736c0c1e809cf14791209fb，实际触发第17次工作流47014392602。直接main推送期间持续非快进，均立即pull/rebase再推；合并后普通pull正确跳过已应用提交，最终Everything up-to-date，实际head4f0bae955f387e48df73b6e9a81e22e675b916a6。每次根/主题README差异均为空，没有强推。
-- K25两根新增唯一缺失192×256读场；固定场两轴2%通过，细级分母总差1.870962079e-9 J。旧输出/未通过粗级/exit137保留，原因未定为OOM。新增v2只读汇总两次逐字一致；不把两场积分通过扩大为hc或位移空间通过。
-- 接触源采样128→256/512的四图324对核对完成，原F2.5表示仍单独处理；25–35°真实双向2.5/1.25°续算入口及两个已存anchor实际预检通过，下一批24新态，不重做全圈。
-- h0.6满幅90°在原576坐标上真实做一次96×128修正，驻点7.15e-7；新场192×128盲读仍0.00210035，不接受该级。完整保留v1代码/结果，v2按细级分母并可逐块运行；源855肩分片G3/G5两规则正式纠正由本地full90与云端zero90/well30分担。
-- 激活第十三批3job，原样归档thirteenth；前批K25与其他仍运行厚度不重发。工程目录外继续只修本会话workflow：初次有界fetch后，回写循环普通pull不反复重设浅历史深度，避免本轮实际出现的缺失祖先问题。报告前十节与11.7原文不变，所有Markdown<100KB。
+[原文第356–363行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L356-L363) · `884d8b9b18cf163c65f33ccb717105f7c549cd8d8d35cf4d00c06a8fb3c2cd20`
 
 ### 2026-12-03 09:46（Asia/Taipei）— c813950b：细级真封包接续与厚度重权
 
-- 文档恢复经15次非FF后的即时pull/rebase重试，01:34:30 UTC推送78085bcd7d40bf0c4bde79e31fb4b3a4bd675741成功。细首段官方ZIP再次逐24成员核验，8个实际2254维有限系数、三处SHA、父链、原生驻点/固定射线切线、proper体架及rank6一致；b81迁移生成与预审原件逐字相同。仅一次活动细请求在01:44:05 UTC推送27499e63d6db2b96f5a1503ef340aec5804f4f6e；官方唯一后继47014025382。粗后继仍唯一47008393513，排队不写成新平衡。
-- 两级真实首段8对小表固化；总能/幅值/力矩联合0过、7失败、自然零量1未决。45.46875°两级均严格单边零幅，但总能差2.05503%，零量相对门不自动通过。REPORT仅更新本会话11.7，保留之前93,278字节；不将另一实验室指垫接触控制等同于此处材料瓣方位控制。
-- 同C的0.1/0.6 mm原L24场作26对只读重权，互为竞争场的两项必要能量不等式全部通过；膜能有效指数2.772456–4.781795，弯能2.972982–2.976442。未求新平衡、未开数组，最大代数恒等式差7.38e−18 J；不据此宣称全局最小或逃逸垒h幂律。脚本、冻结参数、JSON/CSV及数学说明入库。
-- 8个原存L24场的位置删结点诊断用于选择后续加密；其dtdu权重、删结点数和适用范围明确，不作能量或h_c误差估计。01:37:10的原72批快照单独保留：60固定幅作业8完成、5在跑、47排队，30组合中4组两级已结束；之后完成不倒填旧快照。所有新完整物理算例仍未通过全部门。
+[原文第364–370行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L364-L370) · `c7f3d5af3cfc416d28db9eddd0e58a6b9138003b44f0abaeb2613fdf4ec3fb4c`
 
 ### 2026-12-03 10:36（Asia/Taipei）— c813950b：第三次恢复、加密封口与小表整合
 
-- 02:06 UTC附近执行器第三次不可用，代码、报告恢复和标量表仅通过小文本后备枝保存。02:30 UTC执行器恢复后停止API写；私库02:30:43实际pull至901089525ec78d5f6f3ebc922411aa6055bf2b99，公开库02:30:58实际pull至6782dc3d7344b6f73d8a006e1709e62a86a52e7d；两根及主题README未变。
-- 合并bf9厚度重权及旧场位置诊断、8d报告短节与原节笔记、81bd的104个固定幅回执和0.8 mm首段小表、9bc数值准备。原fd/d1本地提交对应字节已重建，但未来冻结计算源采用实际可取的9bc。报告只替换11.7，其它会话正文保留。
-- local16作业47002812056真实成功；正式ZIP15677872781（318877 B，c6c387788ea91850fde61f41f576d19e1e3d17ab4479ef073fb65164277b2bc7）及三个同源续段ZIP已由终端重读匹配整包SHA。local16两层G4/G6本级驻点、全H与峰搜均过，但空间总能1.3905%、膜能11.3685%、最大面应变2.29694%仍未过。只启动冻结9bc的区域只读定位；不重求旧平衡、不称物理工况已收敛。
-- 三个同源原生续段专名请求已按实际二读更新，canonical未改；整包及封面强制门与真实三ZIP/30个NPY的QA一并保存，随后各自单独触发。旧完整往返、角步与临界厚度验收继续未决。五节早期本会话日志归档以保持Markdown小于100 KB；原数值、其它会话和已接受结果不改。
+[原文第371–377行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L371-L377) · `ae252ff5a8c187364bf6ff881f1cccbb13e9fd93d6f819d832161ecd35a1bf34`
 
 ### Mech-q151-4f20805d-20261202：10:55–17:28前的运行原记录
 
-本会话该段实际命令、返回数与阶段限制完整保存在[运行原记录](notes/RUN_LOG_HISTORY_1055_1728_4f20805d.md)。前后其他会话记录均保留。
+[原文第378–381行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L378-L381) · `da7a7ca6282a5405ec5b5127a81ac26a9798d35cfb02f9fff86ec32783413e47`
 
 ### 2026-12-03 17:28–20:50（Asia/Taipei）手持与自由壳计算（4f20805d）
 
-记录涵盖手持源积分与位移空间、瓣幅折点及相位方向，保留原运行号、未过项和续算参数。[按时间查看13条原记录](notes/held_and_free_run_log_20261203_1728_2050_4f20805d.md)。
+[原文第382–385行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L382-L385) · `0c37a467eab79c22c1c68a440b2c420d6313f2c97afe07d98c483d37e65c32b9`
 
 ### Mech-q151-4f20805d-20261202：第38至40批运行历史
 
-本会话原段逐字保留于[运行历史](notes/RUN_LOG_batches38_to40_history_4f20805d.md)，来源及验收记录不变。
+[原文第386–389行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L386-L389) · `d328bef60dabaebb9172ddb86156802dc2daa485a857649b1191d25fa3a18166`
 
 ### Mech-q151-4f20805d-20261202：第41至43批运行历史
 
-本会话这三批完整运行/来源/规则检查原文逐字保存在[运行历史](notes/RUN_LOG_batches41_to43_history_4f20805d.md)。
+[原文第390–393行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L390-L393) · `0601e0de64414365bc12e6093a61bade3415139492974021d47ce7ceae6c682d`
 
 ### Mech-q151-4f20805d-20261202：第44至48批运行历史
 
-[第44至48批逐字记录](notes/RUN_LOG_batches44_to48_history_4f20805d.md)保留原来源与失败/完成状态。
-
-第49–51批的实际回件、原命令与运行记录已按原字节归档。[49–51批日志](notes/RUN_LOG_batches49_to51_history_4f20805d.md)
+[原文第394–399行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L394-L399) · `72c8b79ae8a9640e98131d35dc877cae9ebe469ce8a0dd81b4fe8094e11bd57c`
 
 ### 第52至54批的实际派发及回件（4f20805d）
 
-[三批完整原文、日期与工件](notes/RUN_LOG_batches52_to54_history_4f20805d.md)。
+[原文第400–403行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L400-L403) · `b8f097427651f21b4ddd2512619baa2d6b5c6dff9ac25e3eff19b50e56f748fc`
 
 ### 2026-12-04 05:14（Asia/Taipei） 第55批，实测手持邻级与方位空间（4f20805d）
 
-本批运行与来源见[该批日志原文](notes/RUN_LOG_batches55_to57_history_4f20805d.md)。
+[原文第404–407行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L404-L407) · `16ed6810331959d82788eb781c3a8f99a4ff5b49742bde86dee70f6b728999c0`
 
 ### 2026-12-04 05:50（Asia/Taipei） 第56批，手持邻级、薄垒与材料相位几何（4f20805d）
 
-本批运行与来源见[该批日志原文](notes/RUN_LOG_batches55_to57_history_4f20805d.md)。
+[原文第408–411行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L408-L411) · `10b43b5c0d7bd8ea72f9ff94b9b34405a6f25babf0fe217be91e13fc8ce0348c`
 
 ### 2026-12-04 06:05（Asia/Taipei） 第57批，细指垫、真实同步去返与自由壳代表态（4f20805d）
 
-本批运行与来源见[该批日志原文](notes/RUN_LOG_batches55_to57_history_4f20805d.md)。
+[原文第412–415行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L412-L415) · `bd26c7f89696e2d9500d502206b8da0c4d1e541e06f10495f169cabd7db1ca01`
 
 ### 第58、59批工程计算（4f20805d）
 
-[两批记录原文](notes/RUN_LOG_batches58_to59_history_4f20805d.md)。
+[原文第416–419行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L416-L419) · `e9dabafef0a1734c089395e89209fc490447d9c2e6cdfd8df50cedbcb237e20b`
 
 ### 第60至64批　手持峰与释放、薄壳折点及材料相位几何
 
-五批的运行号、输入参数、来源提交、实收项及未完成项见[当时的逐批记录](RUN_LOG_60_64_4f20805d.md)。原文 5078 B，SHA256 `ad7c0a57b4e2b25b9639c3d8b20afd6e3362b09152ce36b810f3b1e41ca9cc17`。
+[原文第420–423行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L420-L423) · `9885a84aa210b267bd8488e0e1f60a629a3e6d74817577c8632910ef1be3b972`
 
 ### 第65至67批运行历史（4f20805d）
 
-三批的源提交、合并及实收记录保存在[原文](notes/RUN_LOG_batch65_to67_4f20805d.md)，3610 B，SHA256 `a0c779d9e50ee087bd491affd00ba813673ad39a528dbeaa0e93b8bf0cb2dece`。
+[原文第424–427行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L424-L427) · `c04b8c320463b01e022cf4aa74f634b3c720e6ac0d825a9153fc94817c85b78c`
 
 ### 第68至70批运行历史（4f20805d）
 
-[原时间、源计算与派发记录](notes/RUN_LOG_batch68_to70_4f20805d.md)。
+[原文第428–431行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L428-L431) · `1f49ce03713d683ff716ca69ef37b992a38c5cede4e12ff70cf6d76c4f663f0f`
 
 ### 第71至75批运行历史（4f20805d）
 
-[原文、实际作业、双库规则刷新及请求摘要](notes/RUN_LOG_batches71_to75_4f20805d.md)。
+[原文第432–435行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L432-L435) · `299d12a03a89a31d4de9734766a87689f9611ad327f56c2fc785277c53b5e2f6`
 
 ### 第76至79批实测与发布记录（4f20805d）
 
-[各批普通Git提交、真实作业、接收数与校验](notes/RUN_LOG_batches76_to79_4f20805d.md)。
+[原文第436–439行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L436-L439) · `9abb6b442618c5e5549f6b56f0474a1cafac37766880d508709ce18468010815`
 
 ### 第80至82批，两圈路径、厚度锚点及控制端接合
 
-[三批实收与发布记录](notes/RUN_LOG_batches80_to82_before_batch83_4f20805d.md)。
+[原文第440–443行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L440-L443) · `a35340ef8da2cd8c3004ef2971846ca41d8a24d076a4cc624e5932e5c2cf3774`
 
 ### 第83至84批，折点、手持场与固定幅值曲线
 
-[实收和发布记录](notes/RUN_LOG_batches83_and84_before_batch85_4f20805d.md)。
+[原文第444–447行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L444-L447) · `5e2d91126264fdebbf750bf3deb35e38dd82f70a9374cde69e56041f0f2239c8`
 
 ### 第85至87批，手持次圈、实际材料网格及零幅末段
 
-[发布和实收记录](notes/RUN_LOG_batches85_to87_before_batch88_4f20805d.md)。
-
-第88至90批的实际来源、入口及发布链见[原日志](notes/RUN_LOG_batches88_to90_4f20805d.md)。
+[原文第448–453行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L448-L453) · `88c426153d0efced67ef6fffab35926b7046ab8d7684c9e833919d2d822a8d47`
 
 ### 2026-12-04 17:29（Asia/Taipei） 第91批，H150四厚的五方位定幅曲线及薄壳同步握持的两圈比较
 
-第90批在09:14:23.569772 UTC经普通Git推入主干 `f7e607c618f19c34403d8f1b367dff16febfb40e`；[运行#96](https://github.com/Rogerhu12/math-research-public/actions/runs/47304670579) 已启动。厚0.8 mm的最后45个正幅态、先返的30态与各自早段按系数签名接合，五支各24点。由原小表两次独立重建CSV、JSON和PNG。H2同步两握法的首、次圈在去30°仍有不同材料场，当次请求沿各自原场核查材料相位方向。后续方位历程可复用同一壳、同一材料节点的几何采样；该缓存保存与读取均逐数组校验。[五角逐场表](results/H150_h080_L2_120_positive_fixed_amplitudes.csv) · [缓存核验](notes/fixed_source_sample_transport_4f20805d.md) · [本批请求](parameters/extension_jobs_4f20805d_batch91.json)。
+[原文第454–457行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L454-L457) · `f880410af9d20938c77090e115013dd2796acdf0de5431ce9a7480cc7c8e1f14`
 
 ### 2026-12-04 17:45（Asia/Taipei） 第92批，实际方位步进、薄壁井鞍和手持源收敛
 
-第91批主干 `19df9197f2969b4d5c49a10fda0987bb714a2db1` 于09:34:14.264379 UTC推入，三项请求见[第97次运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47307763421)。第81次运行的0.6 mm两条方位去程分别保留0–15°和0–7.5°的实平衡，各从自己的未完步继续。90°原64环受限M9折点已由两源返回；厚.005 mm的M7井、鞍放宽材料与周向位移后均出现可辨下降。手持去80°的4096角积分已由同场2048复核，返310°沿已保存2960维空间继续校正。[两条实际去程](results/H060_canonical_two_actual_prefixes_received_4f20805d.json) · [薄壳三项实收](results/original64_material_work_M9_and_W1_received_4f20805d.json) · [请求](parameters/extension_jobs_4f20805d_batch92.json)。
+[原文第458–461行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L458-L461) · `69e142473a6ce104ff67da06203491cf5c56b23632dccbe818340d7aef792144`
 
 ### 2026-12-04 17:53（Asia/Taipei） 第93批，同角实去程与局部位移扩展
 
-第92批主干 `4f577c699336f5b9d6ffafd817cc7d93b0000c7e` 于09:46:28.016701 UTC推入，[第98次运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47309669649)。以五个实际数据文件和旧74点表核两种材料位移字典的共同0–15°去程，独立生成两次图和数字并逐字比对。宽肩四个实场均通过两种源驻点。新作业分别取0.6 mm固定去80°的实际4096源平衡和.005 mm的实际井鞍父场。[共同角的源记录](results/H060_measured_early_phase_spaces_4f20805d.json) · [宽肩实测](results/four_measured_outer_wide_received_4f20805d.json) · [本批请求](parameters/extension_jobs_4f20805d_batch93.json)。
+[原文第462–465行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L462-L465) · `32a2e10aa5366fbdb4a58b9d48883275d43af8b3c8541a2c7adb4ea6c713a41c`
 
 ## 2026-12-04　已归档的定幅接合、材料方向与夹持细源
 
-- D150/.6的五条实际零端接合由[第96次运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47304670579)取得。125行曲线沿用原120个正幅态，五个零端分别记录实际场。第104次运行的绘图作业145016473311直接从该表生成213657字节PNG，SHA-256为 `88e4f90802357524bf67a02d55a310740fa9f98083820873b7e3727dc612c94a`。[数据与分角摘要](results/D150_h060_L2_125_own_zero_endpoints_4f20805d.json)。
-- H150/.6五个半幅旧场均出现可行的定控降能步。H150/.8的软指去270°有新的1024角源实平衡，固定指距／同步返310°有2960维实平衡。三项均保留原场和独立积分的逐量比较。[半幅虚功](results/H060_five_half_fields_joint_material_virtual_work_received_4f20805d.json) · [软指1024](results/contact_H080_soft_free_270_pressure36_source1024_4f20805d.json) · [固定指距M20](results/contact_H080_fixed_sync_return310_M20_actual_4f20805d.json)。
-- 单独复跑规则读取作业145019275059。公库、私库均在第一次尝试完成实际pull，UTC时间分别为11:36:04、11:36:10。两仓根README分别仍为 `b9484a59`、`f91824ac`。[双仓回执](results/runs/46952928086/extension-9-rules-refresh/output/rules.json)。
-- 第105次运行的H150/.2、D150/.6、H150/.8方位历史与H150/.6五个半幅作业均在读取参考框架归档时停止。四份实际失败记录给出的原因为Python将字符串与`PosixPath`相加，均未进入新的积分或平衡校正。H150/.2固定指距去90°的材料相位作业独立运行。[失败记录与该批五项](https://github.com/Rogerhu12/math-research-public/actions/runs/47328052763)。
+[原文第466–472行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L466-L472) · `998e8f0cba46ebc5b45f988c784fd2bbbe6fa330c409e55989123448c229eb79`
 
 ## 2026-12-04　H150两种厚度的完整定幅图
 
-第110次运行从已接收的CSV与五个实测零端生成两张PNG。每图含五个方位的125个控制点，分别画总能、膜能和弯能。0.1 mm作业145049908502的PNG为203660字节，SHA-256 `a8ff4f46d2655d7a3de325267bc711433717cf4c1fc6a861422d77acd4145d0d`。0.8 mm作业145049908494的PNG为221698字节，SHA-256 `eedae111a09003178ed5f652d33776ce7ce80f2b6085c8d938e1c4a5dfca9e0d`。两项新积分与平衡次数均为零。[0.1 mm逐图来源](results/runs/47335548487/extension-1-H150-h010-draw-five-joined-125-control-energy-paths/output/H150_h010_L2_125_actual_zero_connections_4f20805d_figure_source.json) · [0.8 mm逐图来源](results/runs/47335548487/extension-1-H150-h080-draw-five-joined-125-control-energy-paths/output/H150_h080_L2_125_actual_zero_connections_4f20805d_figure_source.json)。
-
-本会话单独重跑只读规则作业145043113707，第10次尝试在12:22:29和12:22:36 UTC分别完成公、私库实际pull，根README仍为 `b9484a59` 和 `f91824ac`。[两库回执](results/runs/46952928086/extension-10-rules-refresh/output/rules.json)。
+[原文第473–478行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L473-L478) · `9173ad25bd141d7686121cc0f84a160b3010d4767397b67a9f0e147eb6083d73`
 
 ## 2026-12-04　收回重复运行输出的工作树空间
 
-工程快照占 231,699,735 字节。本会话清理 5,002 个可由原提交逐字节恢复的运行输出，收回 45,030,795 字节。核对了保留的各次运行文件索引、当前数值入口、历史报告引用，并在清理后的独立目录重新生成四份握持接收、32 工况汇总及两图、三个 125 点定幅表和到 40° 的同控比较表。[复核范围、清单与原件恢复方法](notes/reproducible_run_output_storage_4f20805d.md)。
-
-本工程专用 Actions 在完整工件上传后，只略去可由合格点身份明确区分的重复工作表。来源清单同步无改动时，主干回执保留签名与计数，避免每次原样累加所有旧项。用 1,127 份已完成点工作表和 359 份真实合并回执验证，并检查缺终场、缺工件编号时的回退。[筛选依据与实测字节数](notes/reproducible_run_output_storage_4f20805d.md#后续运行)。
+[原文第479–484行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L479-L484) · `61fabeb2499beddba92158575731345300bca3f3877dcb90b90eae2936d33e1b`
 
 ### 手持与自由壳第122至130批运行记录（4f20805d）
 
-原记录保留各批的源提交、断点、实际回件和判据。[读取9,552字节原文](notes/held_and_free_runs_122_to130_4f20805d.md)。SHA-256 为 `1481e6b1ea91e735e4ce4355ab4139262d84d9a43625862a22d048f3a56d136f`。
+[原文第485–488行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L485-L488) · `b4406c53169a05d596cde0c7a504cb4ab3c297a7380d3f049a8b27c760ff85c8`
 
 ### 手持与自由壳第131至139批运行记录（4f20805d）
 
-[真实断点、逐批请求、相邻位移空间与导出记录](notes/RUN_LOG_batches_131_to_139_4f20805d.md)。原段 SHA-256 为 `8d7f145ce2408e0ef16e9bbfc8a2a47b1302c841ea42a71c6ddbd984e5f8b835`。
+[原文第489–492行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L489-L492) · `5b3b9f1b8d3912387660963eff5ce11f82d2be9f46e75c626816120f03b6e037`
 
 ### 手持与自由壳第140至148批运行记录（4f20805d）
 
-[读取9,643字节的逐批原始记录](notes/RUN_LOG_batches_140_to_148_4f20805d.md)。原文覆盖两种角步的实际去返、细指垫与压区续算、定幅能量和真实截面。原段 SHA-256 为 `94aefac5ebc9d13fb8d3c56a63f13194473757a25c0be3f0761a13f544015968`。
+[原文第493–496行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L493-L496) · `61a3771d6a94aa9348981b74a2917be783913e7a7cde8fae303d68928c22933f`
 
 ### 手持与自由壳第149至157批运行记录（4f20805d）
 
-[六节原始运行记录](notes/RUN_LOG_batches_149_to_157_4f20805d.md)收录149–152、154–157批的实际请求、源码和停点。原计划153的三项各自转至155、156批执行。该段共11259字节，SHA-256 为 `f6bcc215bc60debabf93a9bdef1b5741b39bd77d601d4bdb2e9a225e41167f4c`。
+[原文第497–500行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L497-L500) · `68687097612e08843989efa928efefbb31ff5bcd070ec722aab8de66d2bf9f87`
 
 ### 手持与自由壳第158至164批运行记录（4f20805d）
 
-[第158至164批的原文记录](notes/run_log_158_164_4f20805d.md)保留真实手持后续、六组近零幅端点、D/H尺寸对照、旧大运行清单恢复、三条0.6 mm历史和近折点截面的来源。包括规则第五次实际pull及超过一小时的实测间隔。来源为提交`c5ca487f78a847cfd1ffa19e4bb521f94c71d904`，物理结果和验收状态未变。
+[原文第501–504行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L501-L504) · `8d50c9c93ffcd0953e89511f7c7acd950406562039d8036fa7ed8d1b5c27cbf9`
 
 ### 手持与自由壳第165至170批运行记录（4f20805d）
 
-[第165至170批原文记录](notes/run_log_165_170_4f20805d.md)保留完整自由壳圈、相邻材料方向与峰值核对、各手持实场的源／接触／位移空间比较、真实断点续算、相连井鞍输入和第六次实际规则pull。原文共11732字节，SHA-256为`008ca337ed9289a9d71fde4edb2b4f12c81119556b2e98f25c57f668da028155`，来自主提交`cf20993a0c4bc9bd6092518dbaf9891ddb92bcad`。其他会话日志及既有物理数值未变。
+[原文第505–508行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L505-L508) · `8b1116ef0104d52f20b83c2e87f0532f3dd365ed72938c891fb62e09207df7ff`
 
 ### 手持与自由壳第171至176批运行记录（4f20805d）
 
-[第171至176批原文记录](notes/run_log_171_176_4f20805d.md)保留细步返程、16项真实握持请求、受持终场、近折点截面、旧清单逐字恢复与第七次实际双仓pull。原文共10532字节，SHA-256为`736fd215cd742bc4d56dddfb8669ef09c98d4e1e3fbe77a62c2f2217e08eb1d3`，来自主提交`12072373d76875e0ab889b668a49e09749d06f47`。原记录完整迁入本会话笔记。
+[原文第509–512行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L509-L512) · `5c077169d3f0635f759fd38c05257bbffd15168c233abcaf8875ff00d8a1d56a`
 
 ### 手持与自由壳第177至180批运行记录（4f20805d）
 
-本会话第177至180批运行记录逐字见[归档原文](notes/run_log_177_180_4f20805d.md)：9786字节，SHA-256 `e69f62911e77c4574387feb4de518d02b4ffc9e78178f5bb16e2d0e37e9c7e47`，取自主提交 `f4a734b607c69ccba0adc0adbb9c34388d64ee95`。所有实际字段、工件、脚本、输入回执和未完成范围保持不变。
-
+[原文第513–517行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L513-L517) · `b98e170c98e05c1f9ddd09d741d5a7e8b5f96228b31983d3fcb550314740c640`
 
 ### Extension 181–183 archived original log
 
-The exact original continuation and source-verification records are retained in [notes/run_log_181_183_4f20805d.md](notes/run_log_181_183_4f20805d.md), from commit `fb7df239e5a22ff13802b7d1d88d153175c04cf3`. Archived body SHA-256 `ac6367c5d17d50f1905b99cc46464cd3af33750f11eb06b72749428a915adfec`. Prior numerical values and pending statuses are unchanged.
+[原文第518–521行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L518-L521) · `6e33afb037843f2c17922c08be57a2e8a770fc71b4db10c826aced6be056bfad`
 
 ### 手持与自由壳第184至186批运行记录（4f20805d）
 
-第184、185、186a及186批的真实作业、来源与计量见[原文](notes/run_log_184_186_4f20805d.md)。原文 13607 字节，SHA-256 `b5731eeb7adb7df4b9285fab3c99da6cd9cca44815bcc3cbb47e2015c9f33af6`，来源提交 `de9835e304b541554d8b51a51a0aca0935e3c899`。
+[原文第522–525行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L522-L525) · `0afc9b3751c267f3c7d895af68ff650ca4d1dbce404ee1b99967cfefc7d0a00d`
 
 ### 第187至191批手持续算与自由壳收件
 
-第187至191批的真实作业、井鞍及完整细角圈收件见[五批运行原文](RUN_LOG_187_191_4f20805d.md)。原文14352字节，SHA-256 `33e145822fc4e259ffb5f65468f56c455e472a4094e4dbf98d4a29925cd3464b`，来源提交 `5e0aaa9d0a0f1edbea8bc1f273bf5e5c4287964f`。
-
+[原文第526–530行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L526-L530) · `e6b47cac1c3190a17c6bbeac477a23aa7496c6320af9c02f88dd546fd7f3051e`
 
 ### 第192至197批手持历程、位移加密与薄壳折点
 
-这六批记录了从自然态起步的手持路径、两种松手响应、45°井鞍势差、90°局部折点、半幅场和指垫加密的逐项结果。[六批原文及各批输入、复现入口](RUN_LOG_192_197_held_histories_and_measured_fold_branches_4f20805d.md)。原段来自提交 `1c5af2f2f493b9d80c8263340dd3db9d5fcb93d2`，共11301字节，SHA-256 为 `7fc84b11e33aa02644225ff9f43833971e09b52f3696d0ed2e7a0450777492e4`。
+[原文第531–534行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L531-L534) · `e336f343564b9abb77c3f37712d4d1e75ccd1b050f3a76e40b3b91aeede65078`
 
 ### 手持40°实程、近满瓣空间比较与原始数值回读（第198–203批）
 
-第198–203批记录了0.6 mm手持从自然态到40°、0.2 mm局部压区加密、固定控制下的低幅曲率，以及90°近满瓣支在M9与M11中的同幅比较。两处已测势垒同时给出相对本方位和全等距族弯能峰的比例。[六批运行原文](https://github.com/Rogerhu12/math-research-public/blob/a0e647bce2a61c915d5538ec30bc99e4352cfd71/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md#L535-L586) · [手持40°与80°独立场](notes/reproduction_batch_198_4f20805d.md) · [同幅空间比较](results/source_receipts/a90_h00218_M9_M11_at_the_same_high_amplitude_4f20805d.json) · [两个势垒的参考弯能](results/source_receipts/two_measured_barriers_relative_to_prescribed_family_peak_4f20805d.json)
+[原文第535–538行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L535-L538) · `c62c72e7cedf7d72a7104aed65d76f15b881c2d946f2ebdf443b2a4faed7bb43`
 
 ### 接续补算 204：实折点两侧与同场续算
 
-采用203已读回原工件：90°M11两支只修报告路径拼接，继承全部已存源块；45°以同场折点 .003047489723 mm 的0.99/1.01厚度继续。H150/.1去5°真实弦校正场与.2五角半幅的原两源读数纳入报告，分别标出位移空间未过2%的项目。26件已完成接触详细记录按原提交及双哈希归档，完整摘要保留，求解前恢复原路径。R25两仓实际pull于13:34 UTC完成，根README未变。四个数值任务及全部来源见[复现204](notes/reproduction_batch_204_4f20805d.md)和[输入清单](results/source_receipts/public_batch_204_inputs_4f20805d.json)。尚无已收敛临界厚度或完整加密握持圈结论。
+[原文第539–542行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L539-L542) · `aafc3cd2e62a8666b4dbf8a949d91d0bf6e84e90a15af628914079766305151d`
 
 ### 接续补算205：两条真实握持历程与两处本场断点
 
-204已推送32d05eaf87e0da736dbe789a7d2fcccbedc63323，运行47526690887。205优先从原#190官方ZIP继续.2软指同步端及.8软指自由端，先核自己的受理序列再推进；原发布因容量失败不抹去已算节点。30°高井恢复第三截面G5第480/556块；H150/.1低幅30°恢复原迭代95、梯度与逆。30°实鞍读数和60°微小弦方向的积分域限制入报告；后者尚不能判定可分辨下降。[复现205](notes/reproduction_batch_205_4f20805d.md)与[全部输入](results/source_receipts/public_batch_205_inputs_4f20805d.json)记录来源，所有未过空间门槛的量继续明标。
+[原文第543–546行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L543-L546) · `99fe9b9f74e354679fc04758d34dc119c91b6f9efd026f8e9d1df21087c9a794`
 
 ### 205来源范围更正
 
-核对60°原完整源记录和实际RadialRule后，盖冠16/32段均覆盖从0到R的名义区间；首个正权节点分别为.00207793695543/.000432452272626，并非通用phase_mechanics入口。将“积分域外／从1e−9起算”更正为“实际节点未采极小标记支撑”。全部力、能、谱及未定分类逐键不变，汇集器重新逐字重放。[完整更正及原源码](notes/a60_actual_cap_quadrature_scope_correction_4f20805d.md)。205四续算的请求、源场与作业均不变。
+[原文第547–550行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L547-L550) · `acfe60aa31f9bb8ffc0d3cb09886ba6a6abbb432e9131676e10a9b20640a2da0`
 
 ### 第206批：真实60°去程、2048角积分终谱与五半幅独立源
 
-登记0.8 mm软指／同步从A到60°的13个已驻点及65°真实未驻候选；补0.8 mm固定／同步返310°的G5×2048源与读峰验收。四项接续保留原场：该点终谱、60°原节点几何导数核对、软同步真首圈、H010五半幅的未完G5分块。55个退役谱转为原Git可恢复目录，原分类与摘要保持。R26两个仓库实际pull及README核对完成。[逐项来源与复现](notes/reproduction_batch_206_4f20805d.md)。
+[原文第551–554行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L551-L554) · `6433a5a8ae942552f626468b13ca628d05648477f7ed3b3cbd7273c0a6c79548`
 
 ### 第207批：0.4 mm真实手持续算与两个原场补读
 
-续接H040固定指距／下极自由的原完整归档；在已接受H020零相位半幅场只测36个新增材料方向；只读90°正侧厚度已完成的原数值，回收发布失败的小件。各有原参数和完整工件SHA，不由运行状态预报收敛结论。[来源和复现](notes/reproduction_batch_207_4f20805d.md)。
+[原文第555–558行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L555-L558) · `880220736bd2167b164846ed15da7f9c7ec691e675eda0b4f94787e24ede013f`
 
 ### 第208批：三条真实手持断点与60°局部折点
 
-接续H020固定／自由、软指／自由至30°和H080固定／同步至50°的实际下一候选，原源梯度直接复用。接收K28细化点与60°几何分辨结果；第四任务沿60°原有限仿射支求耦合折点。普通末点、空间未收敛与谱未定各保原范围。R27双库实际pull完成，76份已终诊断用原封相对链接保留。[来源与复现](notes/reproduction_batch_208_4f20805d.md)。
-
+[原文第559–563行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L559-L563) · `966c80b9363100c46ef1df6d9f38ee77e01ce6d5fe7b26f274ccb9448da9d197`
 
 ### 批次208a：归档已退役工作诊断
 
-逐份整读99个原诊断和39份原run.json（总138份），核93个原outputs成员及6个零改动SOURCE_MANIFEST发布回执；后者added、deferred、conflict均为空且前后manifest哈希相同。完整原字节固定在207提交，登记Git对象、大小、SHA256；恢复器在计算前恢复原路径。现行物理场、原控制、矩阵、谱、CSV和208的69个保留链接目标未变。此批不发起新计算。
-
+[原文第564–568行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L564-L568) · `fd6f0395a209b3e2a5f6399f82f01bd36fc08ead7ce40a2e8b4650c4d439c023`
 
 ### 批次209：两条真历程、K32与已驻软指场
 
-提交H.2固定同步、H.4软指自由的原193归档续算；原小件因容量未发布，先从官方完整ZIP逐项核本场与下一候选，再续至首返。H.8固定自由50°由K28扩至K32，仅新增204径向列；旧梯度与矩阵保留。H.8软指自由270°的3011/4096场已驻，续余下8192、全域峰及谱；原六份小件与90°厚侧三份原件已逐份回放。REPORT仅更新第11节。来源见本批收据和复现说明。
-
+[原文第569–573行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L569-L573) · `1512601d056c2eed0f38cb40106727125a894ccf89d8dc8a05b2e4bb124eeef3`
 
 ### 批次209a：完成段归档与R28
 
-18个被后续实场取代的正谱与14个已成L2分段汇总按完整原Git归档；83整件、520个CSV同场和28端点核验完成。14原producer仅读Git元信息，未传输其中11份超限原文。原逐点数据、CSV与现行场保留。R28实pull公／私15:04:32／37 UTC，规则未变。详见本批容量说明。
+[原文第574–577行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L574-L577) · `82546356e873bba2e6a53a981c6782c130f213bb9c87559e8bfaf920971535b3`
 
 ### 批次210：两握持原场、两折点与半幅积分
 
-H040固定／同步从原192归档的真实35°历程与下一候选接续；H080同步返310°沿用已驻2048场，先记录新旧接触片系数差，再恢复原注册系数和严格所有者校验以补终谱。H040五半幅仅续实际游标；30°与90°M11分别沿自身完整矩阵求幅反力和曲率同时为零的折点。16路107个已驻控制点的最大已测载荷纯读汇集，只作首圈峰值下界。198—203原长记录按固定提交保留，本页留索引。见[本批复现](notes/reproduction_batch210_4f20805d.md)及[来源收据](results/source_receipts/public_batch_210_sources_4f20805d.json)。
+[原文第578–581行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L578-L581) · `acdbe26e0aef80a819ca2a89c6e7d8d8bbdddb0d92827b0d4bf76ebb480ddd98`
 
 ### 批次211：三条首圈原档、两分支只读与厚侧
 
-从#194原档接H.6软指自由／固定同步及H.4软指同步；节点范围先由原日志登记，整档按本场NPZ、G5梯度和前驱链核过才推进。两项只读接收#204 M11高幅支与#189 60°仿射鞍；不能由计算步骤成功预判已成根。45°厚1%局部最小反力为正，8整件接收函数重放；37次实际G5切线的计时从25整件重放，新增计时不加源积分。R29双库实际pull于15:34:40／43 UTC完成，规则未变。[来源与复现](notes/reproduction_batch211_4f20805d.md)。
+[原文第582–585行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L582-L585) · `1fee8dc30fbbbc9445cce68b63115428a75dbd8ff1804490d4243a731898e78c`
 
 ### 批次212：同类实井、45°相邻空间与两份原档
 
-接收90°/.00218 mm的M11高幅井C=7.908485454 mm；M9→M11八量四过四未过，四原件纯函数逐字重放。45°从自身48圈、.034自然参考的两原源分别补780角向列和边框，再求耦合折点。H.8方位回程及90°薄1%两作业只读原档，不预判闭圈或薄侧符号。报告15旧段完整移入来源注，链接所指不变、原节和20图保持；639交叉内核候选仅保存代码，未接任何本批计算。[复现与来源](notes/reproduction_batch212_4f20805d.md)。
+[原文第586–589行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L586-L589) · `a7077716c80598004eeb567407700bfa1ed0ed58d8e8f0c4c3f423ffeb7e6a17`
 
 ### 批次212a：37份已完成旧登记归档
 
-80个完整原文与原Git对象核验后，归档9个旧手持完成登记、5个已成径向详单、18个旧绘图索引及5个已执行容量计划。分别保留两个共享输入但终态不同的旧运行身份；全部正式数值、475个绘图节点与54图保持。无新作业。[复现与来源](notes/reproduction_batch212a_capacity_4f20805d.md)。
+[原文第590–593行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L590-L593) · `9fbcca08aff3070f31c7b4b9e3369f8e773101913c4054af67a634d8ce20b6a2`
 
 ### 批次213：真实鞍夹、原控制类型与R30
 
-60°同一仿射支四个完整双源截面夹住反力换号；小结果由四原文逐字复演，第五截面G5从124/556继续。H.8固定同步返310°恢复原压力窗的浮点字面控制身份，八原件重演512及2048哈希后沿已驻场补终谱。物理控制、门槛与已受理量保持。R30公私两实际pull于16:04:38／42 UTC完成，规则未变。[复现与来源](notes/reproduction_batch213_4f20805d.md)。
+[原文第594–597行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L594-L597) · `3569f84e093c10d8d86941fdbdb48248fa660eea1e7d0766d6672da2884f6bf1`
 
 ### 批次213a：旧部分历程图原样归档
 
-36张已被后续完整历程取代的PNG按原Git归档，保留原CSV、图的生成登记与不可变查看链接。12份原登记及12条CSV已完整核对；PNG仅核原Git对象及登记字节，不将二进制正文传入对话。原恢复器在执行端核完整SHA后恢复。当前图、链接目标与数值不动。[复现与范围](notes/reproduction_batch213a_capacity_4f20805d.md)。
+[原文第598–601行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L598-L601) · `e70fd55bd18845fd4906e9f8c45a3e54c947c0a9d7b89647aea69afdb50a7f96`
 
 ### 批次214：完整方位闭圈与实际缺块（2026-12-05 UTC）
 
-接收H150/.8 mm完整73点方位去返、90°薄1%反力中心/低幅翼和H150/.2 mm半幅36方向原功；逐字重放两个正式接收器。启动原H8全程图与H1原后继读取、90°高幅翼G5剩余463块、H2同场缺失天然交叉核。R31两库实际pull距前次约1804/1807秒，根规矩未变。源、角步、空间、谱和手持完整圈仍分别验收。[具体来源与命令](notes/reproduction_batch214_4f20805d.md)。
+[原文第602–605行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L602-L605) · `e70fd9baed27f2c114039b81ba86343a746ec4230e15621bcdeb466fda9cda50`
 
 ### 批次215：手持真50°与实际45°松手（2026-12-05 UTC）
 
-接收0.6 mm固定／自由真45°和50°、55°原未驻场及矩阵来源；保留两点未测谱与50°缺独立读数的限制。从真45°分别释放腰部／极端。四厚完整方位73点逐角对照已重放，0.8 mm独立2.5°步另行推进。五段原详细比较完整保留在来源注，原前节与20图不动。[复现与原件](notes/reproduction_batch215_4f20805d.md)。
+[原文第606–609行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L606-L609) · `b6cc4069b20ea7516cdf1bef804bc1ef6aacafb1a56e65da71c1cab60bc734c7`
 
 ## 批次216：完整五厚方位循环及接触原源
 
-收取H150/.1 mm完整73点、五厚365场同角比较、.6 mm五个固定半幅和.2 mm软指295°的1024实场。源积分与空间未过项分列；0.8 mm原三图已链接。继续两项实际接触源/谱，启动.1 mm独立2.5°步及原图恢复。实际两仓pull在2026-12-05 17:04 UTC完成、规则未变。[复现与边界](notes/reproduction_batch216_4f20805d.md) · [全部来源](results/source_receipts/public_batch_216_sources_4f20805d.json)。
+[原文第610–613行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L610-L613) · `376146be89df97ed2be524cbc42a4b4b6d24f7636d2acfb7d218337c72481005`
 
 ## 批次217：同支井鞍与半幅空间误差
 
-新增90° M11与60°固定原弦的两对真实井鞍，明确90°能垒相邻空间差18.05%未过。收取H040五半幅两源及空间比较、H060独立去80°真实预算；继续后者实际源游标与H060半幅0°外峰的36材料方向。九段正文详细读数保留在来源注。[复现与限制](notes/reproduction_batch217_4f20805d.md) · [原件收据](results/source_receipts/public_batch_217_sources_4f20805d.json)。
-
-同批修正H080原七行记录的文件大小访问，并收回90°已完成的薄侧高翼；21张无入链旧进度图按逐图原Git哈希可逆归档，原表和最终图保留。完整3037维驻定声明以实辨秩为前提。
-
+[原文第614–620行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L614-L620) · `a88b74ace64508d0f07d9e8db4683467909d9df6fa269786da61879fa47617bc`
 
 ## 批次218：半幅新方向与原图恢复
 
-接收H020零相位半幅的3037允许方向实测，以及H080五半幅两空间比较；0°外峰和90°膜峰仍超2%。派90°原M11井鞍新增780角向方向、H040半幅0°内外峰和36材料方向，及H010原73点三图小档恢复。337份相同小JSON保留原路径和字节，仅转为相对链接。R33两仓实际pull于2026-12-05 17:34 UTC完成、规则未变。[复现与逐项界限](notes/reproduction_batch218_4f20805d.md) · [输入收据](results/source_receipts/public_batch_218_sources_4f20805d.json)。
-
-随后核实217四job均在恢复旧输出步骤6退出，数值步骤7全部跳过。原小错误指向9张已登记PNG的路径判据遗漏；本批仅补三个精确run/case，不扩原范围，并原样重发四请求。另读30°原高井完整工件，只有实根合格才与同母鞍形成势差。
+[原文第621–626行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L621-L626) · `cfebe963e68744d7922ed59025206950278deb04dca696514275458f5bb8625f`
 
 ## 批次219：真实握持40°／50°与自身材料方向
 
-接收H060软指同步至40°、H080固定自由至50°的自然A真实前缀，以及两种H080极控同角对照；各自从实际未驻后继续算。H010低幅30°已在3735物理系数中通过源驻定，空间未过项和变形谱未定保持。H020四半幅与H080两半幅只补本厚缺失方向；H040独立8192源增加精确tile保存。D150五半幅和45°薄侧只读原完整工件。H01073点原三图已发布。[复现与范围](notes/reproduction_batch219_4f20805d.md) · [全部来源](results/source_receipts/public_batch_219_sources_4f20805d.json)。
-
-R34两仓实际pull的UTC完成时刻为公开 2026-12-05T18:04:45.029124+00:00、私库 2026-12-05T18:04:48.867954+00:00；两根及公开课题README均与已读版本一致。原完整rules.json、run.json与官方工件分别核对，私库正文不导出。
+[原文第627–632行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L627-L632) · `ea8d2329574fda52fd9803ab3137e6e33fe45bd76cbfd823b6b5e8ee0b92024c`
 
 ## 批次220：真实软指续算、同支井鞍与90°空间比较
 
-接收H020软指同步0°–40°九实点，续其实际45°候选；H080软指自由恢复#205原档后逐点核前驱再续。30°实井鞍及90°M9两侧已接收；90°M11临界厚度相邻差.7183%过2%，幅位置和原同厚势垒未过，本级两侧待核。H010补低幅30°全切线并只读五半幅原档，H060半幅0°先做原几何行物理重放。精确副本改相对链接，五幅旧图由原Git对象可恢复。[复现](notes/reproduction_batch220_4f20805d.md) · [来源](results/source_receipts/public_batch_220_sources_4f20805d.json)。
-
-R35两仓实际pull的UTC完成时刻：公开 2026-12-05T18:34:39.073318+00:00；私库 2026-12-05T18:34:45.073850+00:00。两根与公开课题README对象均未变，沿用已读规矩。原规则文件、作业清单与官方工件已分别核对，私库正文不导出。
+[原文第633–638行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L633-L638) · `0627a01c5ae1d998a0efdd9b9f4e36788981e405f026aba61b086fad92768eb4`
 
 ## 批次221：131点手持载荷、真实两前缀与M13校正
 
-.8 mm软指同步实到90°，.4 mm固定自由实到55°；分别从未完成95°／60°续。载荷表107→120→131，末点与各通道峰角分开，均未称完整周期。M13新方向实功已逐字接收，下一步从同一实际负中场校正两根；另核30°新972方向、90°M11自身两厚侧。两项原档短读无新增积分。两仓R36真实pull约50分间隔，README均未变。[复现](notes/reproduction_batch221_4f20805d.md) · [完整来源](results/source_receipts/public_batch_221_sources_4f20805d.json)。
+[原文第639–642行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L639-L642) · `9d6226c715c12ebdf7505c491a4008f3de89f8e0e22f086f5769289a34e85f1a`
 
 ## 批次222：三手持接续与实际低幅全谱
 
-.4 mm零方位半幅的新36方向响应通过相邻2%；.1 mm五半幅仍有23项空间例外。实际.1 mm低30°固定方位3728维切线两源全正，撤方位仍有非零反力。独立.8 mm去50°K32力矩过、膜能及局部峰仍需K36。八项请求含三真实首圈、两个原档只读与三空间加密；R37两仓pull完成。[复现及来源](notes/reproduction_batch222_4f20805d.md)。
-
+[原文第643–647行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L643-L647) · `4dc3b636c1d62cf0e66ae1ea35d31ec02337159c7c82c7fe2e76b401ab997294`
 
 ### 223 — 六条原手持前驱续算与两角松手
 
-收回四个原始连续前缀，实测载荷表由131增至148点；逐源、逐父及五通道旧前缀读数均核同。两条H060的厚度从原几何及壳参数逐SHA确认。继续六个真实首圈，另对H080软指同步真45°、90°各算两种松手。R38两仓实际pull已成，规则未变。参数、原档、限制与复现见[本批记录](notes/reproduction_batch223_4f20805d.md)。
+[原文第648–651行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L648-L651) · `fc07ffa3d8b16b5d5e64ee88bdbec86babaae95f5e54eb48ee9bd56943fa4fdf`
 
 ### 224 — 四个半幅的相邻空间核对与真实细步
 
-H020四个非零方位半幅新增36方向后仍驻定，48项双源及48项G5相邻响应全过；原场零校正。六项请求补H080原8192源、读取两折点、推进H020/H040/D150自身细步及60°第七实际截面。R39双库真实pull完成，规则未变；41份旧计数诊断保原Git恢复。详见[本批来源与复现](notes/reproduction_batch224_4f20805d.md)。
+[原文第652–655行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L652-L655) · `80533b99940daac5e8faf44c7b5a747dc6e39d2741126b5a51dac12259c3cd49`
 
 ### 225 — 实际65°手持、45°M11折点与共同零幅
 
-H060固定自由由50°实到65°，载荷原表148→151点；每指7.80634 N，已测上矩峰在60°为.210955 N·m，三新点仍待独立源及谱核。45°M11厚度相邻差1.4403%过、幅和能量仍未过。六项请求接续真实首圈、双松手原档、23正幅控制及共同零幅；625原场只登记出处。R40双库实际pull完成，规则未变。[复现和界限](notes/reproduction_batch225_4f20805d.md)。
+[原文第656–659行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L656-L659) · `a199654e15d6e3156bcd03a88d4257d3495360f39e06e18619e8665db0031ead`
 
 ### 226 — 同场2048与新增972方向
 
-H020软自由295°的2048主源与同场G3已驻；4096、共同面峰和谱尚待。30°M11只有原井鞍新增972方向实虚功，未称新势垒。继续30°原50块与45°自身两厚侧，读H060半幅真实停点并保625原数组。R41/R42两仓pull完成；M11同支两根续算。[复现及范围](notes/reproduction_batch226_4f20805d.md)。
+[原文第660–663行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L660-L663) · `d5e46c1f9487ea9362868026df1f3a52bf3956751447d32832535deb6e7b1257`
 
 ### 227 — 真实松手与材料空间
 
-同一去45°母场松腰回A并得正谱；松极剩3651列。收.8返310终谱、D五半幅、H8两半幅及45°M9薄侧。续D两角，纯渲染已测图。[范围与复现](notes/reproduction_batch227_4f20805d.md)。
+[原文第664–666行](https://github.com/Rogerhu12/math-research-public/blob/d16e0a3e97b0cae0e7da33890d7ef7452227db31/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RUN_LOG_through_227_4f20805d.md?plain=1#L664-L666) · `7af7116406171a1137ea9b7355bee85f3c1a15cad83daefda71d6cec1db9181f`
