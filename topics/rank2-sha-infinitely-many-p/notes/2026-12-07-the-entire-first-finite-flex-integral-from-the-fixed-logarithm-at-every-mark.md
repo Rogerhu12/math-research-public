@@ -68,3 +68,23 @@ $$
 Oddness under $T\mapsto1/T$ fixes every remaining coefficient. Therefore $B=-\lambda I_N$.
 
 Finally $I_b=-6R/(K x^{2p})$. The two sides have the same $\partial$-derivative because $DR=-K$ and $P_b=x^{1-2p}$. The right side is invariant under cubic units and is rational in $T$, with possible poles only at $0,\infty$, of order at most $b<p$. Indeed $R$ has pole of order $p$ at $O$ and a simple zero at each flex by $DR=-K$. Thus no nonconstant $p$th-power ambiguity occurs, and inversion kills the constant. Since $P_N=x^{2-p}$, (3) is (1). At the true marks $R(X)=a_X^p$ by the marked addition law, and $\Phi X=X$ on the stated ray. This proves (2).
+
+## The actual square core on the whole extension
+
+In fact $\lambda=C$. To see this directly, remove from $A_b$ the exceptional numerator $2+3N=p$ in the sequence $2+3j$, $0\le j\le2N$. The remaining residues pair as $-3j,3j$, $1\le j\le N$. Hence
+$$
+ \lambda=4^N(-1)^N(N!)^2/(3(2N+1)!),\qquad
+ \lambda K=1/(3(2N+1))=-1\pmod p .
+$$
+Let $\mathcal B=u/x^p+I_N/6$, the entry actually squared in the finite binomial formula, and let $\iota$ denote the marked Atiyah substitution $x,y\mapsto x^p,y^p$, $u\mapsto R$. Equation (1) now gives on the full special fibre
+$$
+ \mathcal B^p=(u^p-R)/x^q+(K/6)\Delta,\qquad
+ \iota(\mathcal B)=(K/6)\Delta,\qquad
+ D\mathcal B=-K/x,\quad V\mathcal B=1/x^p .                          \tag{5}
+$$
+For the derivative use $DI_N/6=x^{1-p}-K/x$. In particular at every original mark fixed by $\Phi$ the complete core, including the extension coordinate, satisfies
+$$
+       \mathcal B(X,a_X)^p
+                  =\frac K6\,\overline{(1-q)\log_p(T_X)/p}.          \tag{6}
+$$
+On the actual regularized strict arc $u=Z=(C R-Y)^{1/p}/C$ one has $u^p-R=K Y$. The same identity survives translation by each of the original marks because $u^p-R$ is additive and vanishes at their canonical lifts. Thus (5) is also an equality of the entire marked germs, with first term $K Y/x(P+X)^q$. Applying the [fixed connection identity](2026-12-07-four-derivatives-and-the-marked-fixed-connection-for-the-complete-lame-value.md) $-L_{\rm ell}\iota(F)=\iota(DF)$ to (5) gives $L_{\rm ell}\Delta=6/x^p$. This checks a full derivative as well as the marked value.
