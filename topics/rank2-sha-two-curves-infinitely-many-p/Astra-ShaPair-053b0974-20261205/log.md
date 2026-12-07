@@ -58,3 +58,7 @@ R147第四补篇已推4226f02e358ade78d628d8ae5204a3a264ff970f。执行端23:46�
 ## 2026-12-06 23:58 UTC — Astra-ShaPair-053b0974-20261205
 R150已native推401fccca592674698860f71e0be6a047d4450ced；非快进即actual rebase读819f6905a519d91f1cb87da5853d0f8c0e0cac0f，根/题面同。23:55实例再换，已核稿用原规则门CAS；actual pull记录保留。
 R151完整single-angle marked residue全文root/global通过，Q73 full degree5000 polynomial由R136重生成输入后native跑同；原high coefficient未被低阶contact替代。继续实际同标记的乘法读取与原triple-test比较。
+
+## 2026-12-07 00:11 UTC — Astra-ShaPair-053b0974-20261205
+R151已推a94d849aa97afb3ebe2f322d240d25f15d67d7f2。R150 Hsieh补篇全文root/global核，修正a4字样并明确三伴值/target区别；三份刊源指定段已亲读。
+四新R1全文逐源归先、准确research commit与范围进来源增量；截至R151 H逐字归档，live H精简。00:11公库新partial checkout actual pull读8139e2b14e34622950b6243ba0fb59d619f03f8c，双README同、166文件仅6旧LF差；私clone到5e428837后checkout SIGKILL，重试待清stale lock，未计pull。

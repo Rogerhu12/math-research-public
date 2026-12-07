@@ -271,3 +271,7 @@ R147 [full untwisted period](results/R147-fourth-supplement-the-full-untwisted-o
 
 [R151](results/R151-the-highest-original-angle-as-a-single-marked-residue.md) gives, for each original137 angular label, an actual odd Gaussian two-leg lift and an integral elliptic function $\Phi$ retaining the full theta frame. The fixed function $\rho$ transfers the original highest coefficient to exactly $4iJ=\operatorname{Res}_{T_+}\Phi\rho^Q\omega$. Only one mixed inverse branch vanishes there; all other branch units remain. The flat-to-integral parameter calculation pays the possible top denominator explicitly. An equivalent exact Hasse coefficient on the quotient line and the full degree5000 marked calculation atQ73 independently fix the sign and factors. The low quadratic contact is annihilated by the original Cartier reading and is not new angular nonvanishing.
 
+
+
+R150 [exact Hsieh test and all dyadic factors](results/R150-supplement-the-exact-dyadic-test-in-the-ordinary-triple-product-projection.md) identifies the literal original ordinary period with the normalized star-vector projection for the conjugate first Hida family. Both surviving dyadic translates give exactly 4q_g³; every one-sided depletion, Euler and stabilization factor is retained. All displayed Euler corrections are units outside O(√X logX) split primes up to X. The three fixed companion central values are nonzero; the rank-two target central value vanishes. Its generalized Kato specialization remains an unproved nonvanishing input.
+

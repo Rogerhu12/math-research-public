@@ -153,3 +153,9 @@ R150已将原single-sided/completed source的primitive p^e全塔付成真实old-
 
 R151已把每个真实137原最高角系数保frame/全部34分支搬到同一固定T+ residue，odd αβ使两半周期标记齐保；明确ρ与X-line Hasse导数，原危险top分母不需假整。单角源本身在某good progression每个label有非零二次接触，但它对Q>3直接被原Cartier系数消掉。下一步须在该完整marked读取上付乘法比较/非零，不能只取唯一消零branch而丢33个unit。
 
+
+
+## R150 与真正 triple-product 构造的精确接合
+
+[R150补篇](results/R150-supplement-the-exact-dyadic-test-in-the-ordinary-triple-product-projection.md)已付原ordinary period到Hsieh literal (V8g)h[k] 的全部2、p和对偶first-family因子，Eσ只在O(√X logX)素数例外可能非unit。三rank0伴值由R149付；rank2第二constituent仍是原E137。需要真正Kato类的原点特殊值非零，而不是总级数非恒0或若干非平凡有限ray值非零。
+
