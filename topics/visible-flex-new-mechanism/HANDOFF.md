@@ -4,8 +4,8 @@
 
 ## 同步、规则、执行
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 04:27:49 UTC / 973150036a900ad90a074121b4835bfbea3f1f47**。
-私库最近实际终端 pull 为 **2026-12-07 04:27:49 UTC / 1947b9f37d864fca64761b40d6d1132f90a00d7b**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 04:47:03 UTC / 4d1c8080237fa2d1fd82ec29aeafaba15fe17093**。
+私库最近实际终端 pull 为 **2026-12-07 04:47:03 UTC / 6421f9d77f401e17bb194bcc6e8a6d000230978c**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每真实pull/NFF核两README，有变只读diff、立即照新规记SHA；无force。
 native **47720248907/J146306001923** 每20min双部分clone/pull、QUEUE、双README/NFF；源8ae463c0/2470ecfe，wf8b2a5884/0639c973。320min预计05:27止，**05:10前接替，先新双pull再退旧**。root04:36读04:27实拉与私QUEUE（eff862ed，状态正确；表内旧题简介不覆盖本题新README）。
 04:24仍无电脑/attach工具，依根§8小UTF8 connector＋native Actions；PAT未用/存。第30轮共享403首04:22:44，root唯一probe **04:35:03** 恢复且根README未变，各分支此前停App继续缓存源码/真推导；native实pull独立续行。
