@@ -33,10 +33,12 @@ The signed integrals use 144-bit enclosures and fixed dyadic trial fields on the
 
 ## Changes to material coordinates on the same surfaces
 
-A second calculation fixes every physical vertex and energy field. At a point of a positive material overlap, write the pair pencil as (Q=(G_j-G_i)/2), (M=(G_j+G_i)/2), with (Qv=uMv) and (v^TMv=1). If the two interior charts move by vector fields (V_i,V_j), the first derivative of the eigenvalue is
-[
+A second calculation fixes every physical vertex and energy field. At a point of a positive material overlap, write the pair pencil as $Q=(G_j-G_i)/2$ and $M=(G_j+G_i)/2$, with $Qv=uMv$ and $v^TMv=1$. If the two interior charts move by vector fields $V_i,V_j$, the first derivative of the eigenvalue is
+
+$$
  (1+u)(G_i v)\cdot(DV_i v)-(1-u)(G_j v)\cdot(DV_j v).
-]
+$$
+
 Each disk receives two free coordinates per interior vertex. The finite proposal limits all four entries of each triangle's displacement gradient and holds the entire collar boundary fixed. At an actual trial, quantize the moved coordinates to one common integer scale, verify every face orientation, reconstruct every positive-area overlap, and check all parent-area identities again.
 
 All four successive updates lower the worst actual three-state error. The final partition contains 16,525 cells. The maximum falls from 0.95465106 to **0.88215197**, the 95th percentile from 0.85061208 to 0.74520799, and the mean from 0.56785647 to 0.54351947. The active worst parent face triple moves from ((1188,568,452)) to ((137,137,195)). The six signed energy bounds apply unchanged. The independently paid all-phase geometry belongs to the incoming annulus; the three finite cap disks still require physical curvature repair, a continuous completion, and a single refinable common metric.
