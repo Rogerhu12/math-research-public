@@ -32,15 +32,15 @@ def join():
             rows.extend(sub)
             with data.open("rb") as stream:
                 shutil.copyfileobj(stream, out)
-    if len(rows)!=11906 or len(rows)!=len(old) or any(a[:2]!=b[:2] for a,b in zip(rows,old)):
-        raise ValueError("material endpoints or cell traversal order changed")
+    a=np.array(sorted(old,key=lambda t:t[0]));b=np.array(sorted(rows,key=lambda t:t[0]))
+    if len(a)!=11906 or b[0,0]!=a[0,0] or b[-1,1]!=a[-1,1] or np.any(b[1:,0]!=b[:-1,1]) or np.any(b[:,1]<=b[:,0]) or not set(a[:,0]).issubset(set(b[:,0])):
+        raise ValueError("incomplete refined physical forcing partition")
     (area / "packed-joined.bin").replace(area / "specific-load.bin")
-    # Norm envelopes used for the Hessian observer are each valid separately.
-    for oldrow,newrow in zip(old,rows):
-        if not (newrow[2]>0 and newrow[3]>=0):
-            raise ValueError("invalid metric envelope")
-        oldrow[2:4]=[max(a,b) for a,b in zip(oldrow[2:4],newrow[2:4])]
-    (area / "specific-load-head.json").write_text(json.dumps(old,separators=(",",":")))
+    for r in rows:
+        k=int(np.searchsorted(a[:,0],r[0],side="right")-1)
+        if not (a[k,0]<=r[0]<r[1]<=a[k,1] and r[2]>0 and r[3]>=0): raise ValueError("unpaired metric envelope")
+        r[2:4]=[max(j,l) for j,l in zip(r[2:4],a[k,2:4])]
+    (area / "specific-load-head.json").write_text(json.dumps(rows,separators=(",",":")))
     print("ORIGINAL_CLOCK_MATCHES_PACKED_FORCE",len(rows),flush=True)
 
 def select():
@@ -74,8 +74,16 @@ def select():
 def price():
     path=notes / (prefix+"selected-split-residual.py")
     s=path.read_text().replace("3.326e-15","3e-30")
+    s=replace(s,"self.count.max()>512","self.count.max()>4096")
     gaugestart="    return install_split(s)"
-    s=replace(s,gaugestart,'''    s=change(s,"abs(y[0,0,0]-y[-1,0,0])+4.419e-16",
+    s=replace(s,gaugestart,'''    s=change(s,"[grid,clock[:,0],clock[:,1]]","[grid,clock[:,0],clock[:,1],fmeta[:,0],fmeta[:,1]]")
+    s=change(s,"    bs0=np.array","    orderF=np.argsort(fmeta[:,0]); sortF=fmeta[orderF,0]; fid=orderF[np.searchsorted(sortF,L,side='right')-1]\\n    if np.any(L<fmeta[fid,0]) or np.any(R>fmeta[fid,1]):raise ValueError('source grid crosses a cell')\\n    bs0=np.array")
+    old="if np.any(fmeta[inside,0]!=cl[:,0]) or np.any(fmeta[inside,1]!=cl[:,1]):raise ValueError('changed source clock')"
+    s=change(s,old,"fi=fid[ix]; tf=b.coordinates(L[ix],R[ix],fmeta[fi,0],fmeta[fi,1],False)")
+    s=change(s,"F=force[inside,:e,:]","F=force[fi,:e,:]")
+    s=change(s,"b.extend(tm),F[:,:,9,None]","b.extend(tf),F[:,:,9,None]")
+    s=change(s,"wi=fmeta[inside,2];u=fmeta[inside,3]","wi=fmeta[fi,2];u=fmeta[fi,3]")
+    s=change(s,"abs(y[0,0,0]-y[-1,0,0])+4.419e-16",
         "abs((y[0,0,0]-y[-1,0,0])-150339791332564632726461/2**128)+2e-14*(abs(y[0,0,0])+abs(y[-1,0,0]))+1e-30")
     s=change(s,"abs(ga@y[anchor,:,0])+8.747e-17",
         "abs(ga@y[anchor,:,0]-29756493648893159442542/2**128)+2e-13*(abs(ga)@abs(y[anchor,:,0]))+2.24e-20")
