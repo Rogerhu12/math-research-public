@@ -356,3 +356,14 @@ python scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the
 ```
 
 输出 `actual_H040_soft_free270_surface_curvature_space_and_measured_material_sources.json`；试步、原始阵列和完整游标留在官方数值归档，仓库只发布小表及摘要。重启只恢复本场签名匹配的材料源与存储试步。
+
+### 352：已完成270°材料源的原件恢复
+
+```sh
+python scripts/read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.py \
+  --plan parameters/read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.json \
+  --plan-sha256 5b5e3af2630cd685832082d1dbad861040065d87c89c2570223fcb26fd91ae56 \
+  --grid-dir /tmp/q151-352-grid --out /tmp/q151-352-out
+```
+
+入口验签340原ZIP及脚本／参数／作业，原件 `actual_3023_soft_free270_terminal_material_rules_and_face_grids.json` 小于100000 B时完整复制；原大小、SHA-256、归属及输出摘要另存 `original_340_terminal_material_document_source.json`。若原件超过普通读取上限，按完整材料源、面网、终场比较生成语义摘要。不计算新平衡点。

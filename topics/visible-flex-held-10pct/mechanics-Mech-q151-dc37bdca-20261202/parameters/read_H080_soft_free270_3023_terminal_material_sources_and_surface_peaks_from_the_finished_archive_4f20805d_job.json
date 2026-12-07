@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free270-3023-terminal-material-sources-and-surface-peaks",
+  "script": "read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free270_3023_terminal_material_sources_and_surface_peaks_from_the_finished_archive_4f20805d.json",
+    "--plan-sha256",
+    "5b5e3af2630cd685832082d1dbad861040065d87c89c2570223fcb26fd91ae56",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
