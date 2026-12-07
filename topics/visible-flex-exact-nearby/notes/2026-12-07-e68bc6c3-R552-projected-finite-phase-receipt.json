@@ -1,0 +1,212 @@
+{
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203 plus the R540 threefold low correction, both moderate shells and the actual R549 meridional solution",
+  "workflowRun": 47763777384,
+  "job": 146444137232,
+  "source": "1342063fb6f1020a7164b91991e37bb01ea4fc9c",
+  "sourcePull": {
+    "when": "2026-12-07T06:26:49Z",
+    "head": "20b023bbc0855d858aa97793fbce9fc8367f3f9b",
+    "root": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"
+  },
+  "controls": {
+    "x": 6.317e-8,
+    "y": 4.803e-7,
+    "absEta": 1.879e-10,
+    "absAuxiliary": 3.005667e-9,
+    "reference": "fiberwise smooth R540 field and its original metric parameter"
+  },
+  "exterior": {
+    "closedPanels": 24772,
+    "amounts": [
+      0.00004693304637280289,
+      0.000005239356644752781,
+      0.000024591365349079497,
+      0.00013033535324259195,
+      0.00010786044915795027,
+      0.0000018271533218070272
+    ],
+    "byZone": [
+      [
+        0.0000027571279308314273,
+        1.6633636918315026e-7,
+        0.000007388621809514054,
+        0.00002484947443029645,
+        5.706362010110675e-7,
+        1.237316103501687e-8
+      ],
+      [
+        1.950369291200136e-7,
+        0.0000023733605004328265,
+        0.0000010164987239574448,
+        0.000040167329595847594,
+        0.00010536350739078492,
+        0.0000018111712175509075
+      ],
+      [
+        0.00004398088148938491,
+        0.000002699659772517127,
+        0.000016186244803312306,
+        0.00006531854915127971,
+        0.000001926305512224107,
+        3.6089423075251892e-9
+      ]
+    ],
+    "upper": 0.0003167867240889844
+  },
+  "endpointRun": [
+    {
+      "side": 0,
+      "head": 0.00007143901048990654,
+      "core": 0.000005275776252915224,
+      "outer": 0.000299114738668652,
+      "boundary": 0.00009554320370159215,
+      "price": 0.00005001420096805519
+    },
+    {
+      "side": 1,
+      "head": 0.00015621452265933997,
+      "core": 0.000015519847513127513,
+      "outer": 0.0005440622677141895,
+      "boundary": 0.005284058961773737,
+      "price": 0.0006366044526522982
+    }
+  ],
+  "usingTransportedMeanAtFinalCut": {
+    "southB": 0.000040504,
+    "northB": 0.000107632,
+    "exteriorB": 0.00031679,
+    "totalB": 0.000464926
+  },
+  "lockedSmoothReference": [
+    ".69887212277",
+    ".70084146260"
+  ],
+  "nonlinearAtSameControls": [
+    ".69840719677",
+    ".70130638860"
+  ],
+  "arithmetic": {
+    "radius": ".000000029259",
+    "beta": [
+      ".69840719677",
+      ".70130638860"
+    ],
+    "minimumBeforeFirst": {
+      "j": 355,
+      "lower": 0.589237814936481
+    },
+    "first16": [
+      8907,
+      10356,
+      11805,
+      13254,
+      14703,
+      14845,
+      16294,
+      17743,
+      19192,
+      20641,
+      20783,
+      22090,
+      22232,
+      23539,
+      23681,
+      24988
+    ],
+    "lessThanPointOneThrough4096": [],
+    "cumulative": [
+      {
+        "j": 199,
+        "possibleExactResonance": 0,
+        "weightedChordBelowPointOne": 0,
+        "minimumToHere": 0.6696752321814597,
+        "activeMinimum": 7
+      },
+      {
+        "j": 978,
+        "possibleExactResonance": 0,
+        "weightedChordBelowPointOne": 0,
+        "minimumToHere": 0.589237814936481,
+        "activeMinimum": 355
+      },
+      {
+        "j": 1120,
+        "possibleExactResonance": 0,
+        "weightedChordBelowPointOne": 0,
+        "minimumToHere": 0.589237814936481,
+        "activeMinimum": 355
+      },
+      {
+        "j": 1575,
+        "possibleExactResonance": 0,
+        "weightedChordBelowPointOne": 0,
+        "minimumToHere": 0.589237814936481,
+        "activeMinimum": 355
+      },
+      {
+        "j": 1717,
+        "possibleExactResonance": 0,
+        "weightedChordBelowPointOne": 0,
+        "minimumToHere": 0.589237814936481,
+        "activeMinimum": 355
+      },
+      {
+        "j": 2048,
+        "possibleExactResonance": 0,
+        "weightedChordBelowPointOne": 0,
+        "minimumToHere": 0.589237814936481,
+        "activeMinimum": 355
+      },
+      {
+        "j": 4096,
+        "possibleExactResonance": 0,
+        "weightedChordBelowPointOne": 0,
+        "minimumToHere": 0.589237814936481,
+        "activeMinimum": 355
+      },
+      {
+        "j": 8192,
+        "possibleExactResonance": 0,
+        "weightedChordBelowPointOne": 0,
+        "minimumToHere": 0.589237814936481,
+        "activeMinimum": 355
+      },
+      {
+        "j": 16384,
+        "possibleExactResonance": 7,
+        "weightedChordBelowPointOne": 7,
+        "minimumToHere": 0,
+        "activeMinimum": 8907
+      },
+      {
+        "j": 32768,
+        "possibleExactResonance": 30,
+        "weightedChordBelowPointOne": 30,
+        "minimumToHere": 0,
+        "activeMinimum": 8907
+      },
+      {
+        "j": 65536,
+        "possibleExactResonance": 124,
+        "weightedChordBelowPointOne": 124,
+        "minimumToHere": 0,
+        "activeMinimum": 8907
+      },
+      {
+        "j": 131072,
+        "possibleExactResonance": 501,
+        "weightedChordBelowPointOne": 501,
+        "minimumToHere": 0,
+        "activeMinimum": 8907
+      },
+      {
+        "j": 262144,
+        "possibleExactResonance": 2009,
+        "weightedChordBelowPointOne": 2009,
+        "minimumToHere": 0,
+        "activeMinimum": 8907
+      }
+    ]
+  }
+}

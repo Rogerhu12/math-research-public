@@ -1,0 +1,39 @@
+# The complete signed phase under the physical R549 root motion
+
+Let \(v=v_b+q_3+\Gamma a_3+z\) be the [R549 meridional solution](../results/R549-a-full-radial-nonlinear-zero-through-physical-frequency-nine.md), at its physical amplitude change \(|\delta\eta|<1.879\cdot10^{-10}\) and the same two moderate controls as R540. All estimates concern ordinary material time and every material angle. The comparison value is the actual R540 mean at the chosen controls. The scalar and metric are varied simultaneously in the closed boxes joining the two inputs. The Galerkin equation is used only at the R549 solution, to bound its third derivative [on the two inner collars](2026-12-07-e68bc6c3-R549-projected-root-third.md).
+
+## The fixed common interval
+
+Use the fixed endpoints \(4.671418214845624+.0009\) and \(6.230920331077978-.0009\), each interpreted as the binary64 result of the displayed addition. On this interval take \(q=-k\), \(T=\det B/W\), \(C=B_{\theta\theta}\), \(M=B_{s\theta}\), \(p=v_\tau\), \(a=v_\theta\) and \(Q=-wC/\sqrt W\). There is no rounding of the reference geometric root in the endpoint calculation below.
+
+The material density of \(3\pi b\) has the four terms \(A k_\tau^2 q^{-5/2}+B k_\tau q^{-3/2}+C_0q^{-1/2}+E q^{1/2}\) of R529. Its material angular means can be differentiated before taking absolute values. The identities used for that purpose are
+\[
+ Qg=-uQ-2wpT/\sqrt W,\qquad Qg^2=u^2Q+4uwpT/\sqrt W+4wp^2 T^2/[(-C)\sqrt W],
+\]
+\[
+ \ell^2/Q=4\{p^2M^2/(-C)-2pMa+(-C)a^2\}/(w W^{3/2}).
+\]
+The actual residual occurs through \(T=K+F/W\). Independently, \(\partial_\tau\langle Q\rangle=\langle Q[uX/C+pF/(CW)]\rangle\), which follows by integrating the exact off-shell density identity in the physical angle. The logarithmic derivative of the mean is bounded by 8.51. The two true turning means are bounded by 1.008 and .921 throughout the interpolation, by the same enclosing boxes as in the [moving-root proof](2026-12-07-e68bc6c3-R549-projected-moving-roots.md). The mean is thus bounded by the minimum of its pointwise estimate and its two transported endpoint bounds. This improves the two powers of \(k_\tau\) without changing the measure in the angle integral.
+
+For the full physical interval the original R496, R540 and R549 boxes give \(W>.629\), \(W<7.03\), \(.386<-C<7.56\), \(|M|<1.16\), \(|X|<8.17\), \(|p|/w<1.514\), \(|a|/w<.515\). For example the entire R540 change in a first or second field derivative is bounded by the R536 quintic and the two moderate controls with \(|x|+|y|<5.435\cdot10^{-7}\), \(|d|<1/4096,|d'|<1/64,|d''|\le1\) and \(|a_3|<2.32,|\partial_\theta a_3|<.79,|\partial_\theta^2 a_3|<3.14\). Against R497 this adds less than \(2\cdot10^{-6}\) to any frame-Hessian coefficient. The additional field components from R549 are bounded in all 96 original groups, with global Hessian cost \(<1.449\cdot10^{-5}\). The actual common-interval chart bounds \(|c_1|<1.347\) and \(|c_1'|<12\) give the metric change. The product rule for the determinant with these bounds gives \(|F|<.0004\). The physical amplitude changes \(u\) by \(\delta\eta c_1\), \(-k\) by \(\delta\eta c_1'\), and \(k_\tau\) by \(-\delta\eta c_1''\). The true radius changes in logarithm by at most \(1.235|\delta\eta|\).
+
+The Q160 chart evaluates both companion Hermite cubics at common time. At each ordinary smoothing junction \(T_i\), their difference factors exactly as \((t-T_i)^2(a_i+b_i(t-T_i))\), since their values and first derivatives agree there. The input cutoffs and all four dimensionless derivatives required for \(c_1''\) are enclosed as in R537, including both flat tails. The two explicit moderate corrections to the curvature derivative are bounded by \(2(5.91)(2048)(|x|+|y|)\) on their support, with zero change elsewhere. The radius at the start is between 1.0019709 and 1.00202 by the true southern root radius and \(0<u<.05\) on the first .0009. Its integral is enclosed on all 24772 cells. The six contributions to \(|\Delta b|\) (metric curvature, metric curvature slope and four coefficient changes) are bounded by .000046934, .000005240, .000024592, .000130337, .000107862 and .000001828 respectively. Summing the unrounded upper endpoints gives **.000316790**.
+
+## The two moving endpoints
+
+For inward distance \(t\), \(\epsilon=\partial_t\tau=\pm1\), set \(h=-k/t\), \(r=\epsilon(1+t h'/h)/2\). Multiplication by \(t^{5/2}\) makes the complete physical density
+\[
+ A+tB,\quad A=\langle Qr^2\rangle/(8\sqrt h),\qquad
+ B=\langle Qrg\rangle/(4\sqrt h)+t[\langle Qg^2\rangle/(8\sqrt h)-w^3\langle WV\rangle/(2\sqrt h)]-t^2\sqrt h\langle\ell^2/Q\rangle/8 .
+\]
+In \(\Delta A\) and \(\Delta B\) the two occurrences of \(t\) are measured from the respective true roots. The time displacement of the old coefficients is charged by \(|\Delta r|\) times their next material derivative. Write \(k_i=\partial_\tau^i k/i!\) and let \(k_{i,\eta}\) be its physical amplitude derivative. Integrating from each exact root encloses the normalized \(j\)th inward derivative of \(h\) by the hull of \(-\epsilon^{j+1}k_{j+1}\). The corresponding finite change is bounded by
+\[
+ |\delta\eta|\sup|k_{j+1,\eta}|+(j+2)|\Delta r|\sup|k_{j+2}|.
+\]
+Both suprema run over the interpolated root-to-point segments. The held shells vanish here. The coefficient oracle never divides an independently rounded value of \(k\) by a box containing zero.
+
+At a common length \(L=.0009\) the boundary contribution is \(-2\Delta A(0)/(3L^{3/2})-2(\Delta A'(0)+\Delta B(0))/\sqrt L\). Subtract these two Taylor terms inside the integral. Up to \(t_0=.00002\), Taylor's theorem bounds each residual by \((\sup|\Delta A''|/2+\sup|\Delta B'|)t^2\). On \([t_0,L]\) the bound is \(t(\sup|\Delta A'|+|\Delta A'(0)|+\sup|\Delta B|+|\Delta B(0)|)\). This second bound uses only the R549 material value, first derivatives and Hessians. At both ends charge the remaining segment from root plus or minus \(L\) to its actual fixed outer endpoint. This last signed boundary would be missed by differentiating at fixed material time within the root collars.
+
+The root calculation uses exact finite product differences (including the quadratic cross term), the true low scalar third derivative on the inner pieces, and direct full closed-angle integration. The coefficient differences extend across old scalar time knots by taking bounds on each intersected real piece. Only the original low quintic is twice differentiated at its more distant knots. All high components are the original piecewise degree-seven/nine R497 scalar. The read-only job completed on the recorded commit. Before division by \(3\pi\), the two sets of three bounds (counterterms, inner regular remainder, remaining collar) were \((.00007143902,.00000527578,.00029911475)\) and \((.00015621453,.00001551985,.00054406228)\). At the moving outer edge the same transported physical mean bounds \(\langle Q\rangle\le1.008e^{8.51t}\), \(.921e^{8.51t}\), apply to both integrals. All points on the two tiny segments have \(t\in[.00089999960,.00090000040]\). The southern \(h\) is in \((20.32722,20.53832)\), \(|k_\tau|<20.33034\), and the northern constants are \((2.18685,2.27355)\), \(|k_\tau|<2.18740\). The true physical lengths, including endpoint rounding for both inputs, are bounded by \(2.034\,10^{-11}\), \(3.692\,10^{-10}\). The boundary fees before division by \(3\pi\) fall below .000005912 and .000298610. The complete fees in \(b\) on the two moving collars are **.000040504** and **.000107632**. Adding the fixed common exterior gives **.000464926**.
+
+[Physical closed-interval source](2026-12-07-e68bc6c3-R549-projected-finite-part.mjs) · [Root-aligned angle and time calculus](r508_physical_material_integral/projected_aligned_phase.py) · [Directed postprocessor](2026-12-07-e68bc6c3-R552-projected-finite-phase-postprocessor.mjs) · [Complete short receipt](2026-12-07-e68bc6c3-R552-projected-finite-phase-receipt.json)
