@@ -1,0 +1,79 @@
+{
+  "operator": "R571 matched physical two-phase solution, material 0..24, real full meridional H1, 16*deta/dkappa and center/amplitude",
+  "reference": "R570 signed elements",
+  "source": "8a3b466f941d5fbbc003ea2d47d6e02ceaa9bb14",
+  "run": 47864769759,
+  "job": 146788017283,
+  "archiveId": 16080820638,
+  "archiveSHA256": "1c2339ea996e9b0be8cfdc48b93598864b59fd46475bfd9c4e87bbbc344003df",
+  "sourceArchiveId": 16062984065,
+  "sourceZipSHA256": "a316727d9a0eee22a0cbd693f3d7dbdd250921fc40d81f8e0487336e714d612b",
+  "elements": 19601,
+  "nodalDimension": 490052,
+  "scaledSourceBounds": [
+    0.0001878674,
+    0.000085417037
+  ],
+  "trials": [
+    {
+      "youngPower": -19,
+      "shiftNumerator": 160,
+      "negative": 490052,
+      "posteriorUpper": 0.00006853997948284725,
+      "certifiedGapLower": 0
+    },
+    {
+      "youngPower": -20,
+      "shiftNumerator": 125,
+      "negative": 490053,
+      "posteriorUpper": 0.00013988287773292283,
+      "certifiedGapLower": 0
+    },
+    {
+      "youngPower": -20,
+      "shiftNumerator": 100,
+      "negative": 490053,
+      "posteriorUpper": 0.00001631895738982604,
+      "certifiedGapLower": 0
+    },
+    {
+      "youngPower": -20,
+      "shiftNumerator": 147,
+      "negative": 490053,
+      "posteriorUpper": 0.0026250257284942593,
+      "certifiedGapLower": 0
+    },
+    {
+      "youngPower": -20,
+      "shiftNumerator": 85,
+      "negative": 490053,
+      "posteriorUpper": 0.00010410811318238842,
+      "certifiedGapLower": 0
+    },
+    {
+      "youngPower": -19,
+      "shiftNumerator": 182,
+      "negative": 490052,
+      "posteriorUpper": 0.000025996204576951696,
+      "certifiedGapLower": 0.0000173959768195327
+    }
+  ],
+  "winningCoreInertia": [
+    240,
+    489811
+  ],
+  "winningBorderNegative": 1,
+  "shiftPower": -22,
+  "zeroCoercivityLower": 0.0917,
+  "nodalGapLower": 0.0000173959768195,
+  "amplitudeTransitionUpper": 4.283e-8,
+  "fieldLiftBound": 0.34,
+  "borderLiftBound": 0.0035,
+  "reconstruction": {
+    "gap": 0.000017353146819499996,
+    "lift": 10.907856796696333,
+    "product": 1.126397174236973,
+    "inverse": 64921.1622304428
+  },
+  "fullInverseUpper": 64921.163
+}
