@@ -82,7 +82,7 @@ def regularity(row,t,n,strict=False):
 
 def observe(mesh,row,t,eta,anchor):
     mark=mesh.solve(row[:ng])
-    z=row[:ng]; beta=t*np.array([.30,2.60])+t*row[ng:]
+    z=row[:ng]; beta=t*np.array(cfg['initial_harmonic_translation'])+t*row[ng:]
     p=mark.invert(eta+beta)
     q=mark.invert(anchor+beta)
     x,xu,xv=physical(p,z,.018*t)
