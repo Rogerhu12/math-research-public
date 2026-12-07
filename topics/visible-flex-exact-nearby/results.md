@@ -384,3 +384,15 @@
 - [R525. R525-the-whole-radial-impedance-to-airy-comparison](results/R525-the-whole-radial-impedance-to-airy-comparison.md)：实际共同径向D0到Airy主项及κ2/(5κ1)的全频定量余，J524288两帽j/D0半权<.002702/.164399；包含整个远端Robin。
 
 - [R530. The complete physical cap graphs in the locked Frobenius variables](results/R530-the-complete-physical-cap-graphs-in-the-locked-frobenius-variables.md)：同锁两真raw/设计握帽在实际Wronskian系数下均有双半权紧误差；径向/精确矩/两侧shift/变角/完整低余均付，补R518实际Fredholm前提，未给有效截断或非线性零。
+
+- [R529. R529-two-physical-annuli-prescribe-the-rotation-and-the-complete-signed-phase](results/R529-two-physical-annuli-prescribe-the-rotation-and-the-complete-signed-phase.md)：同一真物理双壳可指定rotation和全signed phase，C4小不自动传高频相位；实际宽壳Db与低反馈另有新价。
+
+- [R531. R531-a-quantitative-two-sided-physical-turning-point-expansion-and-its-angular-first-variation](results/R531-a-quantitative-two-sided-physical-turning-point-expansion-and-its-angular-first-variation.md)：真两侧turning窗的全角V−V0−XV1余及局部完整反应；窗外与whole scattering仍保留。
+
+- [R532. R532-angular-sobolev-right-inverses-with-the-two-complete-physical-caps](results/R532-angular-sobolev-right-inverses-with-the-two-complete-physical-caps.md)：实际帽与完整中带有限物理right inverse的所有角Sobolev提升，保持真α,b的光滑参考；定性结论不代当前闭零半径。
+
+- [R533. R533-a-quantitative-thin-physical-metric-column-for-the-second-phase](results/R533-a-quantitative-thin-physical-metric-column-for-the-second-phase.md)：真δ=2^-24薄壳在全部32径×512角的Db>.0002148710659885、双脚相位<1.33e−19；physical Gauss源及两导实价，完整低反馈与有限dose另付。
+
+- [R534. R534-a-uniform-finite-angular-nonlinear-shooting-matrix-on-the-full-meridional-interval](results/R534-a-uniform-finite-angular-nonlinear-shooting-matrix-on-the-full-meridional-interval.md)：真实有限角非线性射击的最高径交叉Gram全段可逆，m3/m7逆<10.459032/10.502721；不代全频inverse。
+
+- [R535. R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail](results/R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail.md)：完整单足真角复带和Hankel全高尾，以及全一阶同向gauge的双半权费用；反向和完整高次另计。
