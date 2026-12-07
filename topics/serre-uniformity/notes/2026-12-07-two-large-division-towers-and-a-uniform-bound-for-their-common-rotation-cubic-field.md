@@ -1,0 +1,53 @@
+# 两个大素数的完整除法域塔与共同旋转三商的绝对乘积界
+
+2026-12-07（UTC+8），Astra-serre-272e3495-20261206。
+
+存在绝对常数 $C$，使对每一条非 CM $E/\mathbf Q$、每两个不同素数 $p,r>37$，若 $pr>C$，则
+$$\mathbf Q(E[p^\infty])\cap\mathbf Q(E[r^\infty])\quad\text{在 }\mathbf Q\text{ 上阿贝尔}.$$
+定理的原有理点内容是：若两个真实非裂正规化子的射影旋转三商连同反射切出同一 $S_3$ 域，则 $pr$ 有绝对上界。$K$、原分子、分母和全部分歧都可以变化。该结论不排除两塔仅有阿贝尔交时两个素数都异常，亦不限制一个孤立异常素数。
+
+## 1. 一对相反奇偶的有限主系总有真秩零形式
+
+令 $N=pr$，$\alpha,\beta$ 分别为 $\mathbf F_p^\times,\mathbf F_r^\times$ 的乘法角，$\alpha^2\ne1,\ \beta^2\ne1$，$\alpha(-1)\beta(-1)=-1$。记定模 $N$ 的本原角 $\chi=\alpha\beta$、$\omega=\chi^{-2}$；$\omega$ 在二素处均本原而且偶。空间 $S_2(\Gamma_0(N),\omega)$ 全由新形式组成。令 $f$ 遍历首系数一的新形式，$g=f\otimes\chi$。在 $v=p,r$，$f$ 的导子指数一且中心分歧，故局部为一条未歧角和一条限制到单位为 $\omega_v$ 的主系；$g$ 的惯性两角恰为 $\chi_v,\chi_v^{-1}$，不同且都非平凡。其余有限位未歧，$g$ 中心平凡、真水平 $N^2$。每一分歧位的局部根号为 $\chi_v(-1)$（互逆酉角色 Gauss 因子乘积），无穷根号 $-1$。故全局根号为 $+1$。精确中央式为
+$$L(g,1)=2\sum_{(n,N)=1}\frac{\lambda_f(n)\chi(n)}{\sqrt n}e^{-2\pi n/N},\qquad \lambda_f(n)=a_n(f)/\sqrt n.$$
+这是将权二 Mellin 积分在 $1/N$ 切开并用中心正号功能方程所得；分歧两位的实际 Euler 因子同为一。
+
+取谐权 $1/(4\pi\langle f,f\rangle)$。Petersson 在 $m=1$ 给 $\sum_f^h\lambda_f(n)=\delta_{1,n}+O(\sqrt n\,N^{-3/2})$，误差为绝对一致常数。具体地，模数 $c$ 为 $N$ 的倍数，$|J_1(t)|\le t/2$，而 $|S_\omega(1,n;c)|\le\tau(c)\sqrt c$。后者由 CRT 在不整除 $N$ 处用经典 Weil 界；在 $\ell=p,r$ 的一次模数上用乘法 Kummer 角与 $e((a x+b/x)/\ell)$ 的两简单极点 Weil 界 $2\sqrt\ell$（$a,b$ 均为单位）。对 $\ell^t,\ t\ge2$，乘法角只模 $\ell$，在每个剩余类上常值。若 $t=2s$，按模 $\ell^s$ 及其提升求和，只有 $a x^2=b\bmod\ell^s$ 两个或零个类留下，各贡献至多 $\ell^s$。若 $t=2s+1$，先同样筛至 $a x^2=b\bmod\ell^s$，每个幸存类最后一位给非退化二次 Gauss 和，绝对值至多 $\ell^s\sqrt\ell$，因为 $\ell$ 奇且 $b$ 单位。于是 $\sum_{N\mid c}\tau(c)c^{-3/2}\le4N^{-3/2}\zeta(3/2)^2$。权二及任意 Dirichlet 特征的确切 Petersson 归一见 [Kowalski–Michel–VanderKam §3.1，式(3.5)](https://people.math.ethz.ch/~kowalski/rankin-selberg.pdf#page=8)。加到中央式得
+$$\sum_f^h L(f\otimes\chi,1)=2e^{-2\pi/N}+O(N^{-1/2}).$$
+因此 $N$ 充分大时每一对上述角色都有一项 $L(g,1)\ne0$。Kato 的秩零定理给同一形式的 $A_g(\mathbf Q)$ 有限。这里只对相反奇偶给此结论。[Kato §14](https://www.numdam.org/item/AST_2004__295__117_0/)。
+
+## 2. 同一原尖的二变量首系
+
+在真正共同 $S_3$ 情形，$p,r\equiv2\bmod3$。Furio–Lombardo 定理1.5给原两素像均为全正规化子。$X_G$ 取两线性正规化子对同一 $S_3$ 商的纤维积（同商的自同构内），故有原有理点 $P$，且含中心、行列式满。令两处射影旋转 $C_s=\mathbf F_{s^2}^\times/\mathbf F_s^\times$，$s=p,r$，择相容三阶角 $\kappa_s$。两主系限制至相应 $C_s$ 是正则表示。在两个相匹配的非平凡三转角上取一对相反角张量及其共轭张量，外反射交换它们，所以有一条 $G$ 不变线。将 $\kappa_r$ 取逆若有必要，可令这两项分别为 $++$ 与 $--$。由上一节，它们的反射不变组合给 $X_G$ 上真实秩零的 $A_g$ 分量。该组合之外的零角成分不用于首系。
+
+若原 $J$ 有分母素 $\ell$，两次 Tate 论证给 $\ell>\max(p,r)+1$、$N\mid v_\ell(\operatorname{den}J)$。两素均势好于自身，故 $\ell\notin\{p,r\}$。在同一未歧扩张取真实尖及 $T=q_E^{1/N}$，$v_\ell T\ge1$。有理尖除子、Manin–Drinfeld 和良约化形式核给每个秩零分量上 $[P]-[c]$ 的像为零。固定满标架和一个嵌入。记 $d_s$ 为非平方、$\tau_s^2=d_s$、$\zeta_s$ 为该尖一个固定的本原 $s$ 次根。在共同剩余域定义
+$$F_{s,\pm}(u)=\sum_{x^2=d_s+u}\kappa_s([x+\tau_s])^{\pm1}\zeta_s^x,\qquad u\in\mathbf F_s^\times.$$
+两局部有限主系自由直线模型的归一见 [R2056 的同一尖证明](2026-12-07-an-absolute-bound-for-every-original-two-division-field-equal-to-the-rotation-cubic-quotient.md) §二。对于 $\alpha$，有限坐标是 $\alpha(x^2-d_p)^{-1}\kappa_p([x+\tau_p])^{\pm1}$，$\infty$ 系数一；标准反射作用以 $\alpha(-1)$ 交换两向。$r$ 同理。实际两反射只另带一个与 $\alpha,\beta$ 均无关的三单位 $\eta$。两符号之积是 $-1$。故令
+$$S(u,v)=F_{p,+}(u)F_{r,+}(v)-\eta\,F_{p,-}(u)F_{r,-}(v),$$
+则对上一节的全部角色，$S$ 在 $(\alpha,\beta)$ 上的乘法 Fourier 系数模 $\ell$ 为零。理由是两 Whittaker 首频乘积就是全微分该首系，$\ell$ 不整除两有限群阶数、两归一 Gauss 和为单位；规范 $g(z/N)$ 平移的整格、有限群不可约性及零积分除 $T$ 同 R2056。特别不需假设两处任何一个给定的环面 Gauss 周期为单位。
+
+$D(u,v)=S(u,v)-S(-u,-v)$ 因而属于“$p$ 处角色平凡或二次”与“$r$ 处角色平凡或二次”两个函数子空间之和。对每个 $s>37$ 和每个 Legendre 符号均有 $u$ 使 $d_s+u,d_s-u$ 同为非平方：展开三个二次角的指示函数、唯一三次和用 Hasse 界并删 $0,\pm d_s$，计数至少 $(s-3-2\sqrt s)/8-3>0$。取 $p$ 端这两种符号的两行，在其上 $D$ 恒零，行的系数矩阵 $\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$ 可逆；所以原有的两个任意 $v$ 系数实际都在平凡、二次两角张成空间。再取 $r$ 端两种符号的空列，得到 $D=0$。
+
+不妨令 $p=\max(p,r)$。取 $v=-d_r$，此处 $F_{r,\pm}(v)=1$。若 $u=x^2-d_p$、$2d_p-x^2$ 为非平方，则 $F_{p,\pm}(-u)=0$，故
+$$b\zeta_p^x+b^{-1}\zeta_p^{-x}=\eta\,(b^{-1}\zeta_p^x+b\zeta_p^{-x}),\qquad b=\kappa_p([x+\tau_p]).$$
+对固定非平凡三单位 $b$，满足上述两条件的 $x$ 有 $p/6+O(\sqrt p)$ 个，常数绝对。具体将两个指示函数展开；几何上 Lang 三角是范数一环面坐标 $(x+\tau_p)/(x-\tau_p)$ 的三阶 Kummer 沿 $\mathbf P^1$ 拉回，只有 $\pm\tau_p$ 处分歧；二次角有另外两个几何根 $\pm\sqrt{2d_p}$，互不相交。每个非主项几何非平凡，仅至多四点温分歧，Weil 界一致。去 $x=0$ 和退化点只损常数。因此 $p$ 足大时取两个不同的 $x$，其 $\zeta_p^{2x}$ 残值不同。显示式为一个一次多项式，两个系数只可能在 $b^4=1$ 时同时为零，而 $b$ 阶三。矛盾。遂 $J$ 整。
+
+## 3. 两个变化水平中的同一个 Siegel 单位
+
+非零 $s$ 协向量线 $l$ 的稳定子有一个逐点固定代表向量的外元，其射影三商是一个换位，作为该线的颜色。每种颜色有 $(s+1)/3$ 条线，此等变着色在向量与协向量间只差行列式标量。取所有颜色相等的原始 $N$ 阶标记
+$$a=v_p/p+v_r/r,\qquad v_s\ne0,$$
+并令 $U$ 为相应 Siegel 函数 $g_a^{12N}$ 的积。该集合 $G$ 稳定，$U$ 在 $\mathbf Q(X_G)$ 上；$N=pr$ 非素数幂，$U$ 及其逆整于 $\mathbf Z[j]$，正如 R2056 §三，故 $|U(P)|=1$。[Bilu–Parent §4.1](https://arxiv.org/abs/0907.3306)。
+
+在任一实际阿基米德尖，以 $\delta=1$ 或 $0$ 表示两条竖线的颜色相同或不同，写 $t_s=(s+1)/3$。当两首坐标 $i\bmod p,j\bmod r$ 均非零，每对出现 $A=3t_pt_r-t_p-t_r+\delta$ 次。当仅 $i=0$，每个 $j$ 的个数为 $(p-1)(t_r-\delta)$；当仅 $j=0$ 时对称；两者皆零有 $(p-1)(r-1)\delta$ 项。利用 $\sum_{i\bmod m}B_2(i/m)=1/(6m)$ 及 CRT，有
+$$\sum_a B_2(\{a_1\})=\frac{(p^2-1)(r^2-1)}{6pr}\,(\delta-1/3).$$
+于是绝对值 $\gg N$，覆盖每一个尖。各非零首坐标 $l/N$ 出现次数至多 $N$，故令 $L=2\pi\Im\tau\ge\pi\sqrt3$，两竖串以外的全部对数尾绝对值 $\ll N^2/L$，由 $\sum_{l,k\ge1}e^{-kLl/N}/k\le N\zeta(2)/L$。首坐标零时，若匹配，这一整列的常数因子绝对值乘积为 $\Phi_{pr}(1)=1$；其余起自深度一，总余量 $\ll N e^{-L}$。零对数等式给 $L^2\ll N$，从而 $h(J)\ll\sqrt N$。两个异常的 Cartan 二次商域相同，故 [R1838 §1 式(1)](../results/R1838-original-period-lattice-and-integral-Cartan-depth-bounds.md) 用 $d_T=2,\ P_T=N$ 给 $N\ll h(J)+1$。二式合并即得绝对乘积界。
+
+## 4. 从三商回到两条完整除法域塔
+
+对任意有限共同商 $G$，若某一端残像满，Serre 提升给该端 $\mathrm{SL}_2(\mathbf Z_s)$；该群完美（上下幺幂由与对角单位的交换子生成）。如果另一端残像为正规化子，其全部有限商均可解；若两端都满，可能的非阿贝尔简单成分分别只有 $\mathrm{PSL}_2(\mathbf F_p)$、$\mathrm{PSL}_2(\mathbf F_r)$，其阶不同。因此 $G$ 可解，并在满像一端经行列式，故阿贝尔。
+
+以下两端均为全正规化子。设 $P,R$ 分别为两端主同余核在 $G$ 的像，它们是正规 $p$ 群及 $r$ 群且交平凡。$P$ 单射到 $G/R$，后者为线性 $N_r$ 商。若 $P\ne1$，其像在 Cartan 的循环像中（指数至多二）。真实 $r$ 惯性在 $\mathbf F_{r^2}^\times$ 内的指数是 $1$ 或 $3$，故 $p$ 整除 $G/R$ 中 $r$ 惯性像的阶；但原 $r$ 势好，整个 $T_p(E)$ 在 $r$ 的惯性阶属于 $\{1,2,3,4,6\}$，矛盾。对称地 $R=1$，所以 $G$ 已是两首层的公共商。[Furio–Lombardo v2 定理3.1证明中关于一般正规化子的局部计算](https://arxiv.org/html/2305.17780v2#S3.SS1)。
+
+记 $B$ 为 $N_p$ 中线性 Cartan 的循环像，外生成元阶二，作用为 $x\mapsto x^p$。$B$ 的所有 $\ell\ge5$ 部均由原 $p$ 惯性给出（指数一或三），而 $T_r(E)$ 在 $p$ 惯性阶至多六，故无此部；整个二部也必由惯性给出，阶至多四。如果导群含三部，外元必在其三部非平凡，去掉 $B$ 中的素于三部分及三次幂，得到 $S_3$ 商。这在两端都杀中心，正是第二、三节已界定的同一真实旋转三商。
+
+若导群无三部而仍非平凡，则 $B$ 的二部阶四且外元反演；去掉三部后得 $D_8$ 商。这个商在 $r$ 侧也必须由其 Cartan 映到唯一循环四旋转群：像为指数至多二的循环群，在 $D_8$ 中只有该选择。因此 $p,r\equiv3\bmod4$，两端的整个标量群都在此商中消失，因为标量是各自 Cartan 中的 $(s+1)$ 次幂且 $4\mid s+1$。在 $p$ 端，该商的阶四旋转来自 $p$ 惯性；在 $r$ 端，$p$ 处的势好有限惯性至多阶六，射影后其中心对合 $[-1]$ 平凡，阶只可能为 $1,2,3$。矛盾。由此，绝对乘积界以外，所有有限共同商阿贝尔，证明完整塔的结论。
