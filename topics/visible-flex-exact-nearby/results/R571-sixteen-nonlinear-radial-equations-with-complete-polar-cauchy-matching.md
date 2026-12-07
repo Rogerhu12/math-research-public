@@ -49,4 +49,4 @@ The cap has zero intrinsic residual and the new exterior primitive vanishes at t
 
 ## A fixed-width comparison
 
-At physical width $2^{-15}$ the two complete polar two-jets can instead be matched at the original double-lock input with a full weak load increment below $6.816\,10^{-15}$ and added radial Hessian below $.002435$. That particular width has an explicitly priced comparison field. [Fixed-width collar](../notes/2026-12-07-e68bc6c3-R571-fixed-width-two-jet-collar.md)
+At physical width $2^{-15}$ the two complete polar two-jets can instead be matched at the original double-lock input with a full weak load increment below $6.816\,10^{-15}$ and added radial Hessian below $.002435$. The [fixed-width continuation](../notes/2026-12-07-e68bc6c3-R571-fixed-width-nonlinear-double-lock.md) re-solves the sixteen rows and both phase conditions at this width. Its two complete boundary loads vanish, and its remaining whole augmented body has material dual norm $<4.448\,10^{-9}$. [Fixed-width collar](../notes/2026-12-07-e68bc6c3-R571-fixed-width-two-jet-collar.md)
