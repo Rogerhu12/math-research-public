@@ -4,7 +4,7 @@ This executable static matching experiment joins the R1384 hard-belt input to a 
 
 ## Complete source and literal input
 
-The [full solver](../computations/larger_angular_jacobi_moment.js) is 22,845 bytes, Git `9e95a844580fab7ba9bb5ed39ac48153977f46f7`, SHA-256 `eeace765a687745102bcd4378f4c38d49e769d6508ee7405d8c773ec443b7c39`. Its only scientific dependencies are the complete [hard-belt source](../computations/r1304_round_port.js), 6,330 bytes, Git `d324442220f44329012845c3d7ea073c26303b58`, SHA-256 `906ad28cdeab1030a1eb433ee3b18dd0d712e3edf02fd8c368fcadf605d0b387`, and [positive-cap source](../computations/r1381_sphere_mixed.js), 8,356 bytes, Git `d430031dcdd1614f21db819d7e774a791b27ba7e`, SHA-256 `d99b271d9c1160768c05210d1b6e1ff68d3b5e7af25c5eb96660466453b5b964`. Both entire dependency blobs are checked before use. The initial coefficient word is completely specified in the solver.
+The initially published [full solver](https://github.com/Rogerhu12/math-research-public/blob/b45403e7e672a7e0b1b39d14a10cb4a319f0629a/topics/visible-flex-larger-amplitude/computations/larger_angular_jacobi_moment.js) was 22,845 bytes, Git `9e95a844580fab7ba9bb5ed39ac48153977f46f7`, SHA-256 `eeace765a687745102bcd4378f4c38d49e769d6508ee7405d8c773ec443b7c39`. Its only scientific dependencies are the complete [hard-belt source](../computations/r1304_round_port.js), 6,330 bytes, Git `d324442220f44329012845c3d7ea073c26303b58`, SHA-256 `906ad28cdeab1030a1eb433ee3b18dd0d712e3edf02fd8c368fcadf605d0b387`, and [positive-cap source](../computations/r1381_sphere_mixed.js), 8,356 bytes, Git `d430031dcdd1614f21db819d7e774a791b27ba7e`, SHA-256 `d99b271d9c1160768c05210d1b6e1ff68d3b5e7af25c5eb96660466453b5b964`. Both entire dependency blobs are checked before use. The initial coefficient word is completely specified in the solver.
 
 From the computations directory, use absolute dependency paths:
 
@@ -61,7 +61,7 @@ The physical tangent pair is T and X_q and its unit normal is their normalized c
 \]
 These two forms determine the actual principal curvatures. The prescribed l,m,n spectrum remains separately labeled as a proxy. True Gram, true coordinate curvature and the whole-pole position/unwound-frame discrepancies enter the design objective.
 
-The independent coordinate audit uses per-step rigid-frame rotations and differences of the resulting Cartesian coordinates. The whole cap is separately developed from its genuine polar data and aligned by one Euclidean map at one rim frame; every other rim point and frame uses that same map. The present output gives position/frame seam errors. Full physical second-jet comparisons at both ends remain necessary, alongside all omitted angular traces and the limiting equations.
+The independent coordinate audit uses per-step rigid-frame rotations and differences of the resulting Cartesian coordinates. The whole cap is separately developed from its genuine polar data and aligned by one Euclidean map at one rim frame; every other rim point and frame uses that same map. The original 9e95 output gives position/frame seam errors. The complete physical second-jet audit added below measures both ends; all omitted angular traces and the limiting equations remain to be solved.
 
 ## Actual cold return
 
@@ -98,3 +98,22 @@ Public run 47796188747/job 146550401008 completed successfully on 2026-12-07 at 
 Node 22.23.5 reproduced the cold findings, including narrow true C=18.09714845054699 against proxy 3.829000932527314 and wide true C=3.678759833564569. The wide 20-step design used J=3,N=36,V=5,CN=5,H=385 with the literal cold seed. Its independent actual-coordinate Gram was .4282013403112229, true sampled curvature 3.678759833564569, twice center extent 3.2532132071652806, and their product 11.967790076541405. Rim position/frame discrepancies were .1054592187855222/.11190251739065217. The refined Gauss maximum was .9057984192186725; full-cell floating radius margin .8311561114349424. Its cap Gram/Gauss maxima were 8.416156416525273e-10/8.267285028784599e-8. The program exited normally after its specified design iterations; none of these numbers establishes closure, ppm, sufficient thickness or convergence.
 
 Artifact 16049140859 holds nine complete runtime files, 4,820 ZIP bytes, including the actual final parameter word and all cold returns. Its uploader SHA-256 is 1314f37228b18b2ebcab4ce141c8df8378b01dd4792ea29425f57bbc44401e33. The full word is reproducible from the specified public source/command and is retained as generated runtime output, not copied into Git. This receipt relies on actual job stdout and artifact metadata, without claiming a separate local download.
+
+## Complete physical two-jet audit in the 291379 successor
+
+The full solver successor is 24,234 bytes, Git `2913797687b1e148cff1c4d208da27a8d50a336e`, SHA-256 `e0d85d8a0d3bd294826f9776aee1a50654b3040e42a4b14e929b7a575b4eb5ca`. The analytic-cylinder audit is now pinned to that source: 1,096 bytes, Git `f2d77e89df53c02acd0eeebcfc8f4d92f9bc7b27`, SHA-256 `e4e11e196958e2d26395e5065f17cbe10d7f07660efffc43608ad496c5b163ca`. The two scientific dependencies and literal seed are unchanged. The solver, audit and workflow pins below identify this same complete source.
+
+At the hard/shoulder weld the source compares the actual unprojected Gauss value l=(K+m²)/n against the retained shoulder l in X_ss=lN. At the cap/shoulder weld it compares X_s, X_q, X_ss, X_sq and X_qq using the same single Euclidean alignment already used for positions. The cap meridian points in the opposite material direction: its s and sq derivatives change sign, while ss does not. The q, sq and qq values use sixth-order differences of actual Cartesian X and T; these are sampled numerical discrepancies, without an interval or continuum bound.
+
+Root independently executed both literal cold inputs and the analytic-cylinder audit with this exact complete source; all exited zero. The actual returned discrepancies were:
+
+| Physical derivative gap | Narrow, H=129 | Wide, H=385 |
+|---|---:|---:|
+| Hard/shoulder ss | .9728147854001026 | .3510255350637474 |
+| Cap/shoulder s | .9083119100202051 | .869482003365431 |
+| Cap/shoulder q | 1.11357462530334 | .9454009875686102 |
+| Cap/shoulder ss | .7793303868564632 | .7500397891387826 |
+| Cap/shoulder sq | 1.2284256734311405 | 1.170921481688626 |
+| Cap/shoulder qq | 35.75622700945204 | 2.304336994723378 |
+
+The actual-coordinate Gram maxima remained 4.371280737390008 and 3.344860648347394 respectively. The cylinder test again approached 7.5 through 7.500005330915908, 7.500000083778827, 7.500000001310388 and 7.500000000019969. These cold inputs fail physical C² closure as well as the metric condition. Retained Fourier endpoint coefficients alone do not settle either requirement. The earlier 47796188747 receipt is specifically for the historical 9e95 source; public execution of this successor must have its own receipt.
