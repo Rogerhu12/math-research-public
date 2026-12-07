@@ -2,7 +2,7 @@
   "world_file": "complete-height-matched-closed-racetrack-hard-saddles-and-positive-spindle-caps.npz",
   "dtn_source": "topics/visible-flex-new-mechanism/scripts/r940_measure_the_true_two_boundary_harmonic_response_and_its_physical_shape_derivative_on_the_complete_joined_soft_annulus.py",
   "chart_source": "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py",
-  "source": "ed05d03b4f0372eb06e7e157a684bfd0ae246d45",
+  "source": "b206e641f09bb51ade26b4d1b0842a1d722fed70",
   "radius": 0.944,
   "diameter": 9.418,
   "locations": 48,
@@ -13,5 +13,13 @@
   "stride": 2,
   "coefficient_step": 0.04,
   "ridge": 0.0001,
-  "max_steps": 6
+  "max_steps": 6,
+  "previous_measured_uniform_peaks": [
+    0.07248556577786594,
+    0.07226408815153625,
+    0.0720658529776516,
+    0.07187170703888332,
+    0.07114567867962313,
+    0.07077853501693292
+  ]
 }
