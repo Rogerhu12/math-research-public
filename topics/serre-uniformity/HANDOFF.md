@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成：须全部
 
 ## 最新正式结论
 
+- **R2101：立方原分子上的正负平方c₄全排**：[R2101](results/R2101-signed-square-c4-and-a-cubic-original-numerator.md)。原既约J=m/n若m有符号立方且c₄∈±Q×²，则全部p>37满射，任意K/分母/支撑；因此任c₄∈±平方的非CM曲线对全部p>37、p1mod3满射（R15自动立方）。正平方参数J=432(a+b)²/(ab)的全系数行由BVY付，最后真原三惯给Q₃根和2+b−3z=0mod9降18；三歧K仅−3/−6，−6由R2097，−3以原二迹/三挠域排，故p2mod3同样有效。负平方归一无2/3余因子的V²+X⁶=B^p，Bennett–Chen全解排；整边界−216/1728由完整因子证书和a₂₃=−6付。一般c₄类及p2mod3非立方m仍留。
+
+两源dc62/blobfc71f77e与6b09/blob159ce49f全文根审、kummer独审；BVY刊本四接口及Bennett–Chen Th1直接读，整边界有限因子证书及固定23亲核。R2100成功5eca18bf148572b5f7823777adfa9d5313e929e4/blobad2d88ec2a6d221bd6d2b71c99685a427f95657d。
+
 - **R2100：同一原理想类、双边本原素与六个完整短式族**：[R2100](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。非整n=B^P及任|t|<2n、(t,n)=1给虚F中精确类阶g|P；每e|P/g,e>1迫两端2n±t各有不同r_e²，且2e|r_e−χ_F(r_e)，跨e/两端全异。432|m且0<J<1728时F=[c₄]，逐最高层或由见证或由同一类阶支付；任非整J可作四域八邻数。所有y²=x³+x+C、x³+3x+C，以及x³+3d s²x+C（d19/43/67/163，supp s⊂6d）的非CM成员全排p>37，全部整边界864/432/1296以同一F23迹−4/−6/8付清；另x³−3x+C、C3mod6由差4的真Tate两幂全排。变化类群/双侧支撑仍开。
 
 源d6dc6882/blob47c44229全文根核、kummer独审；Patel§2原定义/Th2直接核，固定23三证书实际exit0，六类群短Minkowski证完。R2099成功adfd93759acbd2ca336736d271cdae353627959a/blob5dd2704ed8250e144bd8729ee4ac06df0b6f42ab。
@@ -34,9 +38,9 @@ R2095同商实际首脱层e∈{1,2,3}给P_k²≲DUV_e log⁵有效；R2094小DU�
 
 1. BHV d6dc已正式R2100；其通用大类阶和双侧见证仍开。
 
-2. height反向二表c1c7c07f90dad4eaa68289809783d8507384d0e1/blob6111dd9cc6c8c61df0bcefa3ba22659d40e7f776，notes/2026-12-07-the-original-dyadic-field-from-the-valuation-and-a-fourth-power-bound-for-all-depths.md。全二型及b8/12/6u1用同一局部元让所有实际K同负，接R2090全积四次；kummer独审通过，root待全文。
+2. height反向二表0857305f3ed8d39fff3eaa24ce9ff39aa92e4db2/blob2f7e12ca9b981431d32fb444e733e02e72d8a244，notes/2026-12-07-the-original-dyadic-field-from-the-valuation-and-a-fourth-power-bound-for-all-depths.md。全二型及b8/12/6u1用同一局部元让所有实际K同负，接R2090全积四次；新b6u5在J<1728或n非平方也同一元素付全K（可用q3奇Tate），正J平方分母只保局部mirror歧类。前稿kummer独审通过，最终13895字符root待全文。
 
-3. 原c₄±平方且既约分子m立方候选：global正平方dc62c12b75a4a01de4cd7f40205e4900de0f331f，notes/2026-12-07-the-positive-square-c4-locus-and-the-frey-curve-at-three.md；height负平方6b09f9f3ab3d5bc1527b6481733834e087137254/blob159ce49fa155f2f7739cce1cd581830f2f123778，notes/2026-12-07-the-negative-square-invariant-and-the-complete-two-six-denominator-equation.md。前者BVY及真3惯降18，后者Bennett–Chen V²+X⁶=B^p。root已全文读两源，直接核BVY刊本完整所需接口及Bennett–Chen Th1；kummer独核通过。待整边界与原局部最终复核后合并正式，当前不改覆盖；p1mod3由R15有m立方。
+3. 原c₄±平方与立方分子两源已正式R2101。下一处理一般c₄类或p2mod3的非立方分子；kummer转原c₆立方及Eisenstein六线性本原素。
 
 4. kummer八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c，notes/2026-12-07-the-first-octahedral-escape-at-eight-and-positive-central-values-at-a-genuine-pole.md。首脱m3的真实模8顶层及物理首槽，代理互核通过、root待读。乘积零不能当两因子各零；追加源666bdc8a0f56a5b868adca656770731ae4ad15c9/blobe648aa2ba0deb1e650418ab6b71ed40d2fe826f1，notes/2026-12-07-a-single-octahedral-central-zero-and-order-three-over-the-original-quartic-field.md；单parity Petersson已知非零因子消费，root待全文。正根号不当非零。
 

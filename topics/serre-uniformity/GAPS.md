@@ -4,6 +4,8 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2101：立方原分子上的正负平方c₄全排**：[R2101](results/R2101-signed-square-c4-and-a-cubic-original-numerator.md)。原既约J=m/n若m有符号立方且c₄∈±Q×²，则全部p>37满射，任意K/分母/支撑；因此任c₄∈±平方的非CM曲线对全部p>37、p1mod3满射（R15自动立方）。正平方参数J=432(a+b)²/(ab)的全系数行由BVY付，最后真原三惯给Q₃根和2+b−3z=0mod9降18；三歧K仅−3/−6，−6由R2097，−3以原二迹/三挠域排，故p2mod3同样有效。负平方归一无2/3余因子的V²+X⁶=B^p，Bennett–Chen全解排；整边界−216/1728由完整因子证书和a₂₃=−6付。一般c₄类及p2mod3非立方m仍留。
+
 - **R2100：同一原理想类、双边本原素与六个完整短式族**：[R2100](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。非整n=B^P及任|t|<2n、(t,n)=1给虚F中精确类阶g|P；每e|P/g,e>1迫两端2n±t各有不同r_e²，且2e|r_e−χ_F(r_e)，跨e/两端全异。432|m且0<J<1728时F=[c₄]，逐最高层或由见证或由同一类阶支付；任非整J可作四域八邻数。所有y²=x³+x+C、x³+3x+C，以及x³+3d s²x+C（d19/43/67/163，supp s⊂6d）的非CM成员全排p>37，全部整边界864/432/1296以同一F23迹−4/−6/8付清；另x³−3x+C、C3mod6由差4的真Tate两幂全排。变化类群/双侧支撑仍开。
 
 - **R2099：无极点的两项有效支撑界**：[R2099](results/R2099-two-effective-support-bounds-with-no-denominator-primes.md)。原J=m/n、T=m−1728n、全部实际最高层积P满足P≲min{rad(6m)R₂(T),R₃(m)rad(6T)}^C，绝对有效、全部商与全部有理分母。因整模型g同时除c₄³/c₆²，亦P≲min{rad(6c₄),rad(6c₆)}^C；固定任一整短式系数的素支撑，另一项任意的全族由同一有效界覆盖。非整以真n=B^P及BBGMOS的S-norm版指数界付任大S单位；整J用Th2.1(ii)再保R1838真实d_T≤P^1/5吸收。两端支撑可增长，未给全题绝对界。
