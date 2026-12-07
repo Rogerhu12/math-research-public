@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1273**。此前全部公式、完整审稿和执行史在[截至 R1272 的逐字交接](notes/2026-12-07-handoff-through-r1272.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1274**。此前全部公式、完整审稿和执行史在[截至 R1273 的逐字交接](notes/2026-12-07-handoff-through-r1273.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -49,14 +49,10 @@ R1272 对固定秩二 $E_{24}$ 把普通 Brauer 类降到 $F=\mathbf Q((2/3)^{1/
 
 研究推进仍用原两个 Jacobi 标记。526acab5 的完整 RVY–Fricke 平方公式已核，原 $n!\mathcal R_n$ 的非零估值在充分大惯素均为偶数；正 $n=p+1$、负 $n=p$ 的成功门分别要求 $v_p(m_{p+1,+})<3$ 或 $v_p(m_{p,-})<5$。不同辅助素数处的单位不能代入研究素数。global 代理仍专职维护全局缺口。
 
-## 实际同步
+## R1274 与实际同步
 
-**2026-12-07 19:44:06 UTC**，执行器恢复后的真实终端部分克隆已再次完成 $\mathtt{git\ pull\ --rebase\ --autostash}$，实际读到 origin/main **123cd51a589bc1c30c92643231f3869df0001183**。相对 7c91bb97，根 README 与本题 README 的 diff 均空，blob 仍为 b9484a59 / b886e004。同步提交 c93073f3。19:35 UTC 已复核私有 QUEUE，本会话“进行中”。下一实际 pull 须在 20:44:06 UTC 前。终端或配额中断时按根规则退避并保全新证明，所有后续公式以公开勘误为准。
+[完整证明](results/R1274-the-two-signed-global-units-and-the-secondary-cup-at-the-central-coefficient.md)。对 $E_8,E_{37^3}$，真正两套正负系统给 $C_2=-[\widehat A_1\smile B_0+A_0\smile B_1]$，局部原 $B_0=du$ 须保 $B'_1(g)=B_1(g)-\ell(g)gu$。指定惰 $p$ 处 $C_2$ 等于秩一非零因子乘 $[t^2]\mathscr L_E$。固定 $43+5\sqrt{74}$ 的两种 Bockstein 分别在相应局部方向非零；原 strict 类 $B_0=c_p(\log P\,Q-\log Q\,P)$ 的 $c_p$ 仍须控制。完整穿孔曲线转移中两个运动标记均保留。
 
-执行恢复：R1273推送前两次pull因共享磁盘瞬时满在写index时失败；已分别读其fetch到849a647a、e2da051e后的两README差异，均为空。完整证明与归档已保存在本地提交，失败的autostash另保留。20:06 UTC恢复该提交的五个文件，并将本部分克隆改为cone sparse-index以减少索引写入空间，继续真pull再推。
+**实际同步**：2026-12-07 20:08:36 UTC，在内存文件系统上的同一部分克隆中真正完成 git pull --rebase --autostash，实际读取 origin/main **8fd16bf9576fefe47d524411efbd7f1430ba0b6e**。相对 123cd51a，根与本题 README 的 diff 均空，blob 仍为 b9484a59、b886e004。19:35 已核私有 QUEUE 为进行中。磁盘写满与 autostash 的恢复经过保存在上述逐字归档；R1273 已推 759d01d7。下次实际 pull 不迟于 21:08:36 UTC。
 
-20:06 UTC 第三次pull在写pack时又遇磁盘满；API同时限流。原目录及所有提交保留，将同一部分克隆复制到仍有空间的本机会话内存文件系统继续实际git操作，待网络推送后再同步工作目录；未宣称本次失败pull完成。
-
-20:09 UTC 内存工作副本发现前次磁盘失败留下未执行任何pick的rebase元数据；核对orig-head为本次未推的04d64d07后abort该失败操作，完整证明/归档/H继续保留。新fetch到2f75eb44，两README相对123cd51a差异空，继续实际pull。
-
-补充实际同步：2026-12-07 20:08:36 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **8fd16bf9576fefe47d524411efbd7f1430ba0b6e**，相对123cd51a两README diff空。非快进时立即rebase重试。
+补充实际同步：2026-12-07 20:26:26 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **86c7b56234d7f83593ed7adb859232086ed2c808**，相对fe15adc3两README diff空。非快进时立即rebase重试。
