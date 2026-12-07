@@ -55,7 +55,25 @@ def radius_bounds(B, ql, delta):
     print("B q_long short_offset hundredths", B, ql, delta,
           "a_lo b_hi radius1_lo radius2_hi gap_lo window_half_clearance_lo",
           a, b, rl, rs, rl-rs, margin)
+    return rl-rs
 
 
 for row in ((90, 12, 14), (96, 17, 21), (102, 22, 27)):
-    radius_bounds(*row)
+    last_gap = radius_bounds(*row)
+
+# Independent smooth turn-speed controls on the fixed hard metric:
+# arbitrary quadrant-mean-zero e supported in [0,.72], |e| <= .05.
+Cw = rational(3441, 1000)
+assert scale(rational(2955, 1000), 1000, 859)[1] < Cw[0]
+assert scale(trig(rational(72, 100), True), 1)[0] > rational(74, 100)[1]
+assert (4*74**6)*20 > 5*100**6   # .8 cos(.72)^6 > .05
+d = add(rational(1000, 3441), neg(rational(301, 50000)))
+assert d[0] > rational(5, 18)[1]
+arc = rational(859*88, 100000)
+schur = scale(trig(scale(mul(Cw, arc), 1, 2)), 2000, 3441)
+after_drift = add(schur, neg(rational(36, 25000)))
+assert after_drift[0] > rational(5, 9)[1]
+two_mark_loss = rational(8591*72**2, 10000*20*100**2*2)[1]
+assert last_gap-two_mark_loss > rational(5, 9)[1]
+print("variable_waist_scale d_lo chord_after_drift_lo two_mark_loss_hi gap_lo",
+      S, d[0], after_drift[0], two_mark_loss, last_gap-two_mark_loss)

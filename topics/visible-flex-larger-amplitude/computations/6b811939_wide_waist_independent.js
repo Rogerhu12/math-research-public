@@ -48,7 +48,18 @@ function verifyWideCutoff() {
   check(margin>S/100n && r1-r2>rq(5,9)[1],'macro and moving window');
   results.push({B,ql,delta,aLower:a.toString(),bUpper:b.toString(),longRadiusLower:r1.toString(),shortRadiusUpper:r2.toString(),gapLower:(r1-r2).toString(),windowHalfClearanceLower:margin.toString()});
  }
- return {scale:S.toString(),cells:N,results};
+
+ const Cw=rq(3441,1000);
+ check(2955n*1000n<3441n*859n,'perturbed curvature');
+ check(trig(rq(72,100),true)[0]>rq(74,100)[1] && 4n*74n**6n*20n>5n*100n**6n,'turn-speed positivity');
+ const d=add(rq(1000,3441),neg(rq(301,50000)));
+ const chord=add(sc(trig(sc(mu(Cw,rq(859*88,100000)),1,2)),2000,3441),neg(rq(36,25000)));
+ const loss=rq(8591n*72n**2n,10000n*20n*100n**2n*2n)[1];
+ const gap=BigInt(results.at(-1).gapLower)-loss;
+ check(d[0]>rq(5,18)[1] && chord[0]>rq(5,9)[1] && gap>rq(5,9)[1],'full perturbed belt');
+ const variableWaist={barrierLower:d[0].toString(),farChordAfterDriftLower:chord[0].toString(),twoLabelLossUpper:loss.toString(),gapLower:gap.toString()};
+ return {scale:S.toString(),cells:N,results,variableWaist};
+
 }
 
 console.log(JSON.stringify(verifyWideCutoff()));

@@ -33,12 +33,12 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/sixth-waist"
-          git fetch --filter=blob:none --depth=1 origin e913739243845f1b029c9e31e520910df9999aec
+          git fetch --filter=blob:none --depth=1 origin 1036c6fccf08c558307efa37f1033258e96936d9
           pull_status=0
           git pull --rebase origin main || pull_status=$?
           read_commit=$(git rev-parse origin/main)
           printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/sixth-waist/read-commit.txt"
-          git diff e913739243845f1b029c9e31e520910df9999aec "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/sixth-waist/rules.diff"
+          git diff 1036c6fccf08c558307efa37f1033258e96936d9 "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/sixth-waist/rules.diff"
           test ! -s "$RUNNER_TEMP/sixth-waist/rules.diff"
           test "$pull_status" -eq 0
           git rev-parse HEAD | tee "$RUNNER_TEMP/sixth-waist/source-commit.txt"
@@ -52,8 +52,8 @@ jobs:
           cd "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
           test "$(git hash-object 6b811939_six_power_waist.py)" = c87ad47a2d4ada0e4996af00195bd15d049610d9
           test "$(git hash-object 6b811939_six_power_waist_independent.js)" = 3c55e1bda78e07ccd6432e32dc095ed2cb7b565a
-          test "$(git hash-object 6b811939_wide_waist.py)" = 99f7b169d7dae0dd539309fe8bbe2901668dc6e4
-          test "$(git hash-object 6b811939_wide_waist_independent.js)" = da871b500faadd863f708dfa501e09f290e52563
+          test "$(git hash-object 6b811939_wide_waist.py)" = 4ff179f4ea255fe3e0cc4301c90524a488aa3c76
+          test "$(git hash-object 6b811939_wide_waist_independent.js)" = 05de1df4a5c3f61542e9f80a0afe988b7dff5196
           python3 --version | tee "$RUNNER_TEMP/sixth-waist/python-version.txt"
           node --version | tee "$RUNNER_TEMP/sixth-waist/node-version.txt"
           sha256sum 6b811939_six_power_waist.py 6b811939_six_power_waist_independent.js 6b811939_wide_waist.py 6b811939_wide_waist_independent.js | tee "$RUNNER_TEMP/sixth-waist/source-sha256.txt"
