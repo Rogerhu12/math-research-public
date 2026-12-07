@@ -103,3 +103,13 @@ R2112已成功ada5e212252e15036e96bf4db2d91fb5900d2087/blob503b73238761102c5d5d2
 - **R2112应用补充：原两点保留的真有理三挠标记**：[同一R2112 §5](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。同一C的全层CM对照平方类仅1/−3，经Q上三同源取y²=x³+b²，保原两点与全部Selmer条件。2处tame三好模、p处固定基惯性选向全付；7·13·37|S，13/37新增相交迹全消。任预设p0十一模十二，两任大真惰极点皆3mod4、过原Tate同余且χ12正的原全族由13迹−5排全部p37；可使p本位两类零、接触幂筛不适用、D⁺>p0²。全部接触大且三标记约束相容的原输入仍留。
 
 源6ed6497c1bde01eac3d4de5503478c99af39b349/blobe41ed75e3004b15646af796192fbb1d289490719按SHA根全文核；二处完整tame模型、p处共同I₀上不同的niveau-two角与有理3同源保全部Kummer条件逐项核。root实际JS执行7/13/37完整点数，所有集合与源一致；r,s指定p0族逐CRT核且不宣称全local相容。R2052可改源扭、R2107本原假设的不同范围准确保留。R2108§6已成功04612f290c5ac0f847eafc218082879d042702be/blob310d32e2270eb0ee72110687a567e0959bf01814逐字回读。
+
+## 2026-12-07 — R2113固定实域复张成与每个实际二邻中央零
+
+- **R2113**：[固定实域无条件张成与全部原二邻系统中央零](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。任实二次k、任同余群的k型闭轨无条件张成紧模曲线复H₁；固定裂素幂的双截断分别余C^(−1/3+ε)、C^(−1/6+ε)。原J>1728非整S₃二挠，任何同一q首项单位的两parity高阶PS、每个p²或2p² St₂真g，均有L(gWε_K^e,1)=0；p²全双零，真扭G在原F增秩、F/H至少三/六零。不限p|D_k、L′g或辅助角导子；同一g的反奇偶周期、一次全张量降导、四独立奇线和原A_g的AST对数全付。复张成不声称整指数；指定原W的反向非零仍缺，非绝对界。
+
+root按不可变3d8540dd/blobabf8c28a全文亲读独核；另读c96e5849/blob5d1841c0有理全部Weil分量映射及单parity支持，71c3dbab/blobc82bfc01二新原μ₂宽一首项，d620b9ce/blob9d4b14be原点AST与四局地线。完整证明已并正式页：增长ℓ部分首参数单位、非对称两个截断、反全纯项、有限环类真实符号，任导子Tate提升，一次全张量降p²为p，所有局部号及四独立张量坐标均付。原新形式不变，辅助角色不替换原W。根直接读Waldspurger Th2 pp221–222、DR Lem6.9、BSV ThB/Cor8.2/(3)/(5)/(192)/(193)、Fuchs–Pham Th2.2、Ash–Yasaki§12及Carmichael–Kimmel Lem2.5；不使用GRH、不声称整指数。无新增原p扫描。
+
+2026-12-07 14:46:48 UTC公库实际git pull --rebase成功HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc；14:50:58私库成功HEADd8c5c7013a9ee23ab843f5ca490d242b1aec73aa。run47758374113/job146721587937完整setup至cleaning日志root亲读，私库网络延迟约4分钟后fast-forward。实际git对象根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤15:46 UTC。
+
+私QUEUE在此私HEAD全文回读，blob199fb68c9d83f89dab8e521e6a2b4b21ee581c2c，仍‘进行中（Astra-serre-272e3495-20261206 / 2026-12-07）’。open/GAPS/H的压缩前全文各原样归档；最新实际原输入及尚未正式的源在新H。持续原任务，尚未达到绝对完成量词。

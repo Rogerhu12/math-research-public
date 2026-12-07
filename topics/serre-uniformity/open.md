@@ -2,13 +2,15 @@
 
 ## 完成量词与原文保全
 
-完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2103及正接触开放问题档案](open-archive-2026-12-07-through-R2103-and-contacts.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
+完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
 ## 当前必须保留的输入
 
+R2113已把固定实域的复张成和同一g的BSV接口全部支付：原J>1728非整S₃分支所有活动两parity系统都有指定原Wε_K^e的中央零；余门是这个同一原因子的相反非消失或统一秩上界。辅助环类角可任意升导而非零，不能替换原θ，故任大D_k和全部中央零相容的原点仍保留。p²与2p²两水平的适用符号已分清；复同调张成没有整格本原性结论。
+
 R2112§5进一步把同一原两点的对照固定到有Q三挠的M曲线，13/37真迹新增闭支，仍保留7·13·37|S及所有已付必要条件相容的原输入。不能以单ℓ的BSD小窗重记BVY既已排的原单ℓ支；继续实际多活动素下降及负号理想消费者。
 
-R2108§6付同一原Gaussian接触在p11的整Eisenstein裂部分及跨p非零整数整除，D⁺1负号全排；仍须保留D⁺任大及正号。完整构造可避两接触旧幂筛，但未宣称所有其他局地筛同时相容。待核三挠标记与原三次域小素消费者，不能把D⁺的依参数界写成绝对p界。
+R2108§6付同一原Gaussian接触在p11的整Eisenstein裂部分及跨p非零整数整除，D⁺1负号全排；仍须保留D⁺任大及正号。完整构造可避两接触旧幂筛，但未宣称所有其他局地筛同时相容。三挠标记已见R2112§5；继续原三次域小素消费者，不能把D⁺的依参数界写成绝对p界。
 
 R2112两原点已入同一有理CM Selmer，且每处准确阶和r−t/纯根域独立性全付。两类同零强迫真实分裂极点数与总高度增长、非裂及接触质量稀薄；CM Selmer本身可非零，不能删去有非零类的原曲线，或把Sha成分当成有理点。任变M扭、两类均局地可消、其他正平方参数与一般c₄仍待真正排除消费者。
 
@@ -103,60 +105,17 @@ R2074新增变化K裸三平的两种整性窗：F≤p^{3/4−ε}或f≤p^{2/3−
 
 ## 最新正式工具与已完成分支
 
-- **R2112应用补充：原两点保留的真有理三挠标记**：[同一R2112 §5](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。同一C的全层CM对照平方类仅1/−3，经Q上三同源取y²=x³+b²，保原两点与全部Selmer条件。2处tame三好模、p处固定基惯性选向全付；7·13·37|S，13/37新增相交迹全消。任预设p0十一模十二，两任大真惰极点皆3mod4、过原Tate同余且χ12正的原全族由13迹−5排全部p37；可使p本位两类零、接触幂筛不适用、D⁺>p0²。全部接触大且三标记约束相容的原输入仍留。
+- **R2113**：[固定实域无条件张成与全部原二邻系统中央零](results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md)。任实二次k、任同余群的k型闭轨无条件张成紧模曲线复H₁；固定裂素幂的双截断分别余C^(−1/3+ε)、C^(−1/6+ε)。原J>1728非整S₃二挠，任何同一q首项单位的两parity高阶PS、每个p²或2p² St₂真g，均有L(gWε_K^e,1)=0；p²全双零，真扭G在原F增秩、F/H至少三/六零。不限p|D_k、L′g或辅助角导子；同一g的反奇偶周期、一次全张量降导、四独立奇线和原A_g的AST对数全付。复张成不声称整指数；指定原W的反向非零仍缺，非绝对界。
 
-
-- **R2108应用补充：十一模十二的整裂接触**：[同一R2108 §6](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。原J=−432S²/(uv)²，D=u²+v²的1mod12整素幂部分D⁺必有本原M范数β，(β/β̄)³=χ12(uv) modpʰ；D⁺>1给3p²ʰ/4或p²ʰ/4下界，所有p11最高层另整除一个固定非零整数。D⁺1且χ12负合旧p5号排全部p37；两任大Gaussian素构造无界原族，能避两接触旧幂条件及任意有限小极点。不同p可异选向，矩阵近标量不损深度；一般D⁺任大、正号及其他原参数继续。
-
-
-- **R2112**：[两个原点与同一CM Selmer的极点质量界](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。J=−432(u²−v²)²/(uv)²、uv素6，两个显示点的类在每个真实pʰ转入同一M扭Selmer；u,v>1时原点独立，准确p位/每极点阶全付。任原秩r有dim Selₚ≥r−t，纯根域Q(R¹/ᵖʰ)上保(Z/pʰ)ʳ。两指定类的阶m≳p²ʰ((G+W)/H)²≳p²ʰ/(1+t)²有效；若全零则t≳pʰ、log uv≳p²ʰlog(pʰ)且非裂/接触/最大极点质量≲H/pʰ。t≤1直接给有理Selmer非零；仍未把非零Selmer误作异常素排除。
-
-
-- **R2111应用补充：整分母与全型反向二择**：[同一R2111 §4](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。原S₃二挠、任J符号/分母，若某偶PS真g的三邻差全挠，则n^(1/p)|C_{p,d}≤p^((p−1)/4)、h(J)≪p²logp，C为明定Bessel范数的整数content。超过界或非整真深度2/另有更大异常素，全部偶高阶PS在同一F增秩。固定复频的均值另给bα(1+log⁺|J|)≪p²logp；整J及D_K≤p^(2−δ)仅o(p²)失原秩，正J小D_K更给单W双零多数。整个n与同一g/频率均保留；全增秩一侧、任变D仍未绝对排。
-
-
-- **R2111**：[原二次同源在真实三次域的整型秩与中心零](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。J>1728非整、原E[2]为S₃时，不限原K/D_F及p分歧；≳p^(1/3)偶PS型中每个g在同一真F增秩且L(g/F)中心至少三零，共≳p^(4/3)系统。每型≳p^(1/3)/logp有L′(g)真非零，指定g⊗W至少双零。实δ扭保W，同一g/δg共用Rankin因子，原六次H上至少六零；Zhang A与系数域相等付准确秩桥。仍缺实际同一g的共同非零或秩上界，不能把三/六零本身作排点。
-
-
-- **R2110**：[同一正有理J的本原六次/四次方程](results/R2110-sextic-and-quartic-equations-for-the-same-positive-rational-invariant.md)。0<J<1728；原[k]=[−3n]且m/(27d)六次，或原(1728n−m)/108四次，严格给x²+dy⁶=Bᵖ或v⁴+du²=Bᵖ，互素、B素6p，原K仅i/M并付准确二表。两式d1/2/3全p37；其余固定d明确阈值和两条含准确类数条件的渐近行已付。六次偶d且n平方给d≫εp^(1−ε)，K=M且B立方给p²≪d log⁵(3d)。同一J，无反射异常性假设；d任变及表外/阈值内输入继续。
-
-
-- **R2108应用补充：同一分母的两二次符号**：[同一R2108 §5](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。J=−432(u²−v²)²/(uv)²，u,v正互素且素于6；原全部p5mod12的实际全层P₅同时迫u/v≡χ₋₄(uv)=χ₋₃(uv)，故χ₁₂(uv)=−1时该支全空。任p₀5mod12>37，任大r5、s11mod12且两者−1modp₀，u=rᵖ⁰、v=sᵖ⁰给全部p>37满像原族，两极点皆惰M；可另令两接触各有任大素估值二，使R2106两幂条件均不适用。R2051旧高斯原则不重记；χ₁₂=+1和一般p11余支仍留。
-
-
-- **R1318应用补充：原接触的负七范数**：[同一R1318 §4](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)。J=m/n、S=m−1728n，若7∤S且|S|是Q(√−7)整范数，即|S|=u²+uv+2v²，则任分母、任符号、任实际K的原非CM曲线全p>37满。任整短式只须3∤A、7∤B，且3v_qA<2v_qB并v_qA奇的q全裂于负七；其他共因子任意，包含A=U²V、B=UW的不可本原化整族。纯歧化好模型保F₇，非1728即普通，原外陪集迫非零小迹为p倍。一般ℓ7mod8给实际全层共迹整除；固定有限符号探针的相容候选仅说明该方法余量，不是异常例。未满足范数/七条件者继续。
-
-- **R2109**：[有限原商的正密度极点证书与同类双极点](results/R2109-positive-density-pole-certificates-for-finitely-many-original-Cartan-fields.md)。任有限虚二次原K表都有正自然密度的单真极点集，一极点排尽全部p>37；每个普通理想类、任有限Frobenius条件和指定P₀ᵃ同余均有精确接口。primitive/I-M/正平方c₄三表各相对密度>.94；正平方参数无证书者≪X²/(log X)^(0.47−η)，固定同余类亦然。另无界负d、任指定惰M奇支撑及任a给同一阶3非主类两极点：两点各自到Pᵃ可有签名，合起来排全部p；同类理想对证书相对密度>.999。旧R21/R2009原理不重记，所有无限尾/共同局地群已付。密度与构造原族不覆盖无认证极点的任意原曲线。
-
-- **R2106应用补充：任一四次接触全排**：[同一R2106 §6](results/R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4-locus.md)。正平方c₄的既约m或m−1728n任一侧在6外的估值全4倍，则原全部p>37满，二三处与分母任意。若(ab,6)=1，更容任一a±b的正平方自由核1/2/3/5/6/10/11/13/17。BS五个精确水平96/128/384/768/1152全部付清：42有理系统，768余八维的T₅、T₇各为(X²−8)²(X²−12)²，原K逐项排除；root实际执行完整JS、核全部42原模型及总新维数。两接触都非三次/四次及未列核者继续保留。
-
-- **R2099应用补充：全部原有理点的有效有限性**：[同一R2099附录](results/R2099-two-effective-support-bounds-with-no-denominator-primes.md)。D=min{rad(6m)R₂(T),R₃(m)rad(6T)}固定时，全部可能异常的有理J可有效有限枚举，分母任意；实际p给h(J)≤3(18s)^(378p³s)D^(459p²)1728^(18p²)+log(3456D²)。只固定任一整c₄或c₆的素支撑即可，primitive短式亦只有有效有限对(A,B)。无Galois前提时n任e≥3次幂有h(J)≪D^(Ce³)；n平方只能用V=R₃(m)rad(6T)，Pell例禁止擅换min。两支撑同时变大仍未给绝对p界。
-
-- **R2108**：[正平方c₄的全层极点与固定超奇异约化](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。原同一K由二处固定：v₂J3/6为i，8或≥14为M；任真裂极点q给每个实际pⁿ≤2√q+1，M支≤√q+1，故709极点全p37排。一般正c4全层λₙ=ψₙν̃，M中ν⁶=1；近模型log桥与R294.8付清p处，非仅残层推断。若2或3|ab，原全部异常素数落62固定非CM不变量SS素，计数O(X³ᐟ⁴)、倒数和有限；ab素6时只得同一J或J−1728的全P⁴接触（I选后者，M由mod3选），两个CM种子不能计入非CM上界。
-
-- **R2107**：[本原短式全部最高层的同一有理CM曲线](results/R2107-one-rational-CM-curve-at-all-primitive-Cartan-depths.md)。全互素整数A,B的原异常乘积P=∏pⁿ有同一C_E/Q使E[P]≅C_E[P]，原K=i/M且C_E只取2/3单位扭的一个有理同源类；真裂极点的同一π_q≡(6B/q) modP，故P²|q+1−(6B/q)a_q(C_E)。A=9x²时B奇行P²|x³、B≡±1；B=2v奇行3x³≡±1、v≡±1，均为全P单一符号。由此x=±5rʰ、任素r及h≥0、任B素于3x全p37；另一完整竖族的充分常数集相对密度>.9906。twice-odd全族的所有异常p还属固定j1296非CM曲线的SS素集，只有上密度0；Gaussian已空坐标不重复计数，其他primitive及一般输入未全排。
-
-- **R2106**：[正平方c₄的任一接触与全部整J](results/R2106-either-cubic-contact-and-all-integral-j-on-the-square-c4-locus.md)。全J=m/n，若c₄正平方且m或m−1728n任一侧在6外全估值3倍，则全p37满；不限制2/3指数或分母。该类全部整J也全排，无接触条件；含全primitive A=−3w²、B任意互素。两真BVY母曲线在同一原E上，972全部35轨、非有理范数、9CM零系及62整参数均精确付；原全K进一步仅i/M。余支须p2mod3、非整且两接触均非6外cube，不能把本条件删掉。
-
-- **R2105**：[原c₆立方的唯一层24与大分歧接触](results/R2105-the-level-24-system-and-ramified-contact-for-a-cubic-c6.md)。全分母/全K：p必2mod3，K在5/7/11/13全裂、3不惰，5理想阶≥6故hK≤5全排；必有q≥17原ram且落立方接触奇赋值。primitive(A,2v³)=1的全v、无支撑限制全p37；非primitive须共同q的奇vA<2vv。m立方再迫p11mod12及一真ram q≥p²/4（q2mod3则≥p²）。固定56个非CM次数≤2不变量给全该族异常素上密度0；大类数/大接触及单个大SS素仍留。
-
-- **R2104**：[本原短式的实际商与任一系数](results/R2104-the-actual-cartan-field-and-either-coefficient-on-primitive-short-equations.md)。全互素整数A,B、全奇偶符号，若任一C∈{A,B}的每个q≥5估值被p整除则全p37满；尤其任一系数为带号2/3单位则另一系数任意互素，全p37。全部primitive原K只{i,M}精确二表，4∥B全空（公共奇因子1/3mod8亦空）。真实辅助核24/96/162、单位边和非有理81全付；一般24S Hecke determinant只无重复P₀，固定支撑M_T有效。非primitive一般支撑仍未全排。
-
-- **R2102应用补充：正接触的全部Cartan共同号**：[同一R2102附录](results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md)。q≥5、v_qJ正且非3倍时同一真几何C₃给εp|D_q=δ|D_q，含q=p；真野3同样。实k有q7mod12或5/11两接触，或奇次奇极点配q5（及7/11对），全P²≲D_k^(1/2+ε)；b6u5实k配7/11接触或野3补全部局部镜像类。v₃J0且(J/3)=sgn(J−1728)时任二型全P亦同界；b6u5实k的v₃J正、k₃非裂只对全部p1mod3层给此界（v₃J>3自动）。无效常数与任大D不消，非新绝对界。
-
-- **R2100应用补充：原Gaussian对角的全层见证**：[同一R2100附录](results/R2100-the-original-ideal-class-and-complete-primitive-divisor-families.md)。负平方c₄的J=1728U²/(U²+V²)在原同一n再取t′=4UV/2^a，U,V,U±V每e|P分别迫4e|r−χi(r)，全部四组见证互异。由此全整数A的x³+3A²x+(2A³±B)，当B支撑不能提供大p模数时全p37排；特别B1全A，分子和c₆均可非立方。此为R2100已有原则的真实新消费，轴上单位常数族不重复计数。
-
-- **R2103：原c₆立方的六坐标全层本原素**：[R2103](results/R2103-six-eisenstein-coordinates-at-every-original-exceptional-depth.md)。J=1728U³/(U³+V³)、原全最高层积P的每e>1因子，在U/V/U−V/2U−V/U−2V/U+V分别迫6e|r−χ−3(r)，全部6(τ(P)−1)枚互异；同一固定Eisenstein环三旋转两符号。整边界864/1536/192以固定23迹−4/−6/8全付。全部整数A的x³+Ax+2及二次扭每p>37满射；2v³常数项若v支撑不容大p的r−χ亦同样全排。无m立方、K或分母限制；一般c₆与六线皆可见证者仍留。
-
-其余R2102–R2080逐条准确界及更早依赖全部保留于[本次逐字开放档](open-archive-2026-12-07-through-R2103-and-contacts.md)和[正式索引](results.md)。前面的未排输入逐条继续有效。
+R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界以及有理三挠标记已完成；R2108§6：p11的D⁺整范数与固定整数整除已完成。R2111整n content/高度二择及既有三次域秩包、R2110固定d两幂方程、其余旧覆盖全部保留，完整逐条入口见[结论索引](results.md)与[本次开放档](open-archive-2026-12-07-through-R2112-marked.md)，不重新登记。
 
 ## 继续中的具体证明输入
 
-1. c₆cube母稿85e1c719与三处/密度41b098a已全文根审并正式R2105；完整原量词和大类数/接触余支见前，不再当待审输入重复做。
-2. 正平方c₄双接触a053bb1c已完整根核并正式R2106，包含两份实际GP和62整参数。一般该类新极点/密度消费者在写，只有残层12次角，不提前升级最高层或删除两侧都不立方的余支。
-3. 全primitive同一个Q-CM曲线及各最高层稿f63bc6ab：待root全文；Gaussian A=3x²且8|B已由R2101全空，不计新增。Eisenstein相位和固定j1296理论47证书的新整B族应与已有BHV消费者逐条去重。
-4. 3c42b5be同一正J的真实六次/四次方程：新冻结待根核；固定d阈取最终出版版本，d变化大仍留。八线bf0e41/单因子666bdc仍待根全文；七母dacd92已根全文，剩固定七type与物理period接口尚待根核。
+1. 负号ideal源a6f0159e（notes/2026-12-07-the-negative-ideal-class-of-the-original-pure-cubic-field-and-its-least-prime.md）root全文和独立数学已核，尚待正式。原真三次域的未歧二扩与Minkowski给不含log的单p界；不同p可有不同CM迹，不合并成一个假整积。
+2. 原正接触R⁴源42f0afc2（notes/2026-12-07-a-fourth-power-positive-contact-bound-from-the-two-actual-two-division-fields.md）及R2086原解析源c89a64f9，待root完整短理想和/删坏Euler核；全w两线性因子源02cbe19a待核。固定972证书可重用，不扩原p扫描。
+3. 同一CM真下降源ce930c61（notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md）含37e前版，待root全文；辛号/匹配二域源32e5162c待核。单ℓ旧BVY空支不计BSD新覆盖；真实多活动素、全wild3、Weyl固定∞型、已刊/预印本条件逐项分开。
+4. R2113后继续指定真实Wε_K^e的反向非零；八线bf0e41/单因子666bdc与七母dacd92的旧未付接口仍在HANDOFF档，不因本页S₃实域BSV完成而宣S₄全部完成。
 
 ## 去重与执行边界
 
-根独写正式五元，代理只提交notes并互核；每条完整结论核定即推。原p探针DONE含983/run47187329247，禁止重跑/扩样/新p扫描；仅固定证明证书可。R1980撤号、R2096原二歧匹配入口空支和旧误读均保持校准。两原相对角的缺权、物理整格、任大D/导子及孤立p不因相邻族排除而消失。更早候选与未审列表见本次开放档、HANDOFF及其逐字档链。
+根独写正式五元，代理只提交notes并互核；每条完整结论核定即推。原p探针DONE含983/run47187329247，禁止重跑/扩样/新p扫描；仅固定证明证书可。R1980撤号、R2096原二歧匹配入口空支和旧误读保持校准。所有任大D/导子、物理整格及孤立p余支保留，具体旧输入有本次逐字档链。
