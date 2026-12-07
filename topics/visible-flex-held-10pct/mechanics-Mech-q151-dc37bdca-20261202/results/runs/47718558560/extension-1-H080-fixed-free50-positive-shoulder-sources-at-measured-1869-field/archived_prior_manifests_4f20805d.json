@@ -1,0 +1,8 @@
+{
+  "source_commit": "b59d9601c53fa6614f6932d30812a720633001b5",
+  "retained_current_manifest": "results/runs/47718558560/extension-1-H080-fixed-free50-positive-shoulder-sources-at-measured-1869-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3305,
+  "tracked_directory_before_bytes": 199124078,
+  "registry_sha256": "b5c541497775be604d31421c7fa853fc1a70a7322b2dfb73c64839a8a8bc6d72"
+}

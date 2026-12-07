@@ -8925,6 +8925,14 @@
       "producer_script": "contact_H040_fixed_free75_same_1824_field_on_both_original_independent_sources_4f20805d.py"
     },
     {
+      "path": "results/runs/47704104686/extension-1-contact-H080-sync-return310-two-sources-at-actual-3599-field/run.json",
+      "bytes": 3305,
+      "sha256": "9b1795ce668125e89e8476ce61a02e93b0742a87a9baede79529c7f76f3ca5b5",
+      "git_blob": "7b3e7042e73c0bc06523b33446c24a4d0ced1ded",
+      "source_commit": "b59d9601c53fa6614f6932d30812a720633001b5",
+      "producer_script": "contact_H080_fixed_sync_return310_independent_material_rules_at_the_actual_3599_field_4f20805d.py"
+    },
+    {
       "path": "results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/run.json",
       "bytes": 2187,
       "sha256": "1358a0b3fab75c2f791911096e15c2d453a7469f311798874776a995fc41c9f2",
