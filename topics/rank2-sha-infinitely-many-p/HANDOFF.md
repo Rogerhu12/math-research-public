@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1296。此前原公式、执行史及完整交接逐字保存在[截至 R1295 的交接](notes/2026-12-07-handoff-through-r1295.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1297。此前原公式、执行史及完整交接逐字保存在[截至 R1296 的交接](notes/2026-12-07-handoff-through-r1296.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -15,22 +15,6 @@ R1276 的 $Q(s)$ 与倒数变换各给 248 非挠点且两组不交。R1277 由�
 ## 完整二阶类
 
 R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278 对两个秩二模型给真实惰性混合高度与 signed 二阶数门；R1279 保留 Weil 纤维的运动系数与逆圆分扭。R1280–R1285 的原立方杯积、固定域模单位及 Bianchi 读数见逐字归档；固定供体非零仍须转到原 signed 投影。
-
-## R1284–R1288 的有理迹及固定全局类
-
-固定曲线 $E_{-648}$ 的原 Rubin 商二次项由任意精度的有理迹读取。首野层通过整个参考形式点格得到真实单位及带固定分母的正整数，仍须排除它在无穷素数处的整除。固定域 Heegner、双原始除点、两条 CM Jacobi 碰撞与更早完整公式见本页首段归档。
-
-## R1289–R1290 的两个未平方比较
-
-固定四元数代数上的原整比值与同一秩一曲线的原 Heegner 点格，给原二阶数和整一阶导数的固定倍数范数。全部原归一化及局部门见逐字归档。
-
-## R1291 两个原 Honda 系统的固定旧导子循环范数
-
-固定分裂素理想 $\lambda\mid11$ 和指数 $C$，在一个正密度惰素集合上，同一个 $11^C$ 项相对 Galois 范数在全部 992 个原标记上消去位移后的椭圆单位。指定 Honda 矩正好等于剩余相对 Jacobi 商在此循环轨道上的归一化完整迹。原始除点处的非零范数差在此投影中全消，低矩的跨素数非零仍待证。[完整证明](results/R1291-a-fixed-length-old-conductor-norm-for-both-original-honda-moment-systems.md)。
-
-## R1292 两个原 toric 分量与全部偶球面上的一个代数对数
-
-两条原曲线在同一固定四元数代数的真实局部测试及全部偶球面给出未平方导数的有向代数对数。一个多素同球面的代数数同时实现各个不同惰素的原整同余，保留全部旧权、素数幂的两项球面差及固定非零归一。其在无穷素数上越过指定整除界仍待证。[完整证明](results/R1292-the-two-toric-packets-and-one-algebraic-logarithm-on-all-native-quaternion-spheres.md)。
 
 ## R1293 原四元数除子每个分裂素位的一致估值界
 
@@ -48,10 +32,12 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 原两组奇层整点的关系延至整个带标记形变圆盘。固定代数 Gauss–Manin 初值给两列正权系数，商精确读出 $F(b^{k(p+1)}-1)$。Ax–Schanuel 给每个所需同余类无穷多个非零参考系数，局部极限恢复 $F'(0)$ 与零点阶数。第一壳反向坐标在 $p+1$ 整除权时两原系数都为零。跨素数非消失仍开。[完整证明](results/R1296-the-canonical-and-opposite-weight-readings-of-the-original-integral-heegner-quotient.md)。
 
+## R1297 原 dyadic 环上的一次固定权相对切向
+
+两条权一 CM 分支的右旧环向量在二进邻接树上有确切非零系数。左归一 Gram 常数与右原 toric 标记一并给出原立方导数的固定权二、半斜率读取。需证明该具体投影在无穷惰素上非零。[完整证明](results/R1297-one-constant-weight-ordinary-tangent-on-the-native-dyadic-annulus.md)。
+
 ## 最近实际同步
 
-此前完整交接、全部真实 pull 与 API 回执、两份 README 的规则校验、19:35 私 QUEUE 状态及原留数勘误已逐字存入[截至 R1295 的交接](notes/2026-12-07-handoff-through-r1295.md)。
-
-补充实际同步：2026-12-07 23:05:57 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d6921c7ec212af138c27f408fce89fb114159031**，相对3d08298f两README diff空。非快进时立即rebase重试。
+先前实际同步的完整逐次回执见页首归档。
 
 R1296 逐文件恢复采用 GitHub Contents API。已按固定 R1295 提交 fb0f25a9340afcf26ba7b714304415c85e3455e7 回读索引、日志及交接，并逐字归档含 23:05:33、23:05:41、23:05:49、23:05:57 UTC 四次实际 pull 的状态。
