@@ -4,7 +4,8 @@ const n=4, ids=[];for(let d=0;d<=n;d++)for(let t=0;t<=d;t++)ids.push([t,d-t]);
 const make=f=>Array.from({length:n+1},(_,t)=>Array.from({length:n+1},(_,a)=>t+a<=n?f(t,a):0));
 const scalar=v=>make((t,a)=>t+a===0?v:0),scale=(p,c)=>make((t,a)=>p[t][a]*c),add=(...p)=>make((t,a)=>p.reduce((s,x)=>s+x[t][a],0));
 function mul(x,y){return make((t,a)=>{let h=0;for(let s=0;s<=t;s++)for(let b=0;b<=a;b++)h+=x[s][b]*y[t-s][a-b];return h;});}
-const cap=(x,b)=>{x[0][0]=Math.min(x[0][0],b);return x;};
+const complex=process.argv.includes('--complex-envelope');
+const cap=(x,b)=>{if(complex)return x;x[0][0]=Math.min(x[0][0],b);return x;};
 function power(x,lower,index){
  const y=scale(x,1/lower);y[0][0]=0;let yk=scalar(1),w=1,p=scalar(1);
  for(let j=1;j<=n;j++){w*=Math.abs(index-j+1)/j;yk=mul(yk,y);p=add(p,scale(yk,w));}
@@ -16,28 +17,29 @@ const metric=v=>make((t,a)=>(a===0?v[t]:0)/fac[t]);
 const w=metric([1.724,1.90,4,50,70000]),u=metric([1.1,.93,22,36000,0]),k=metric([.93,22,36000,0,0]);
 const iw2=power(w,.99,-2),w2=mul(w,w),w3=mul(w2,w);
 function fields(d3,d4){
- const o=[1.36e-8,6.7e-7,.0001,d3,d4],v=make((t,a)=>(background[t][a]+o[t]*9**a)/(fac[t]*fac[a]));
+ const o=[1.36e-8,6.7e-7,.0001,d3,d4],v=make((t,a)=>((complex?1.6:1)*background[t][a]+(complex?1.05:1)*o[t]*9**a)/(fac[t]*fac[a]));
  const p=der(v,1,0),a=der(v,0,1);
  const W=cap(add(scale(v,2),mul(iw2,add(mul(p,p),mul(a,a)))),7.04);
  const C=cap(add(scalar(1),mul(iw2,add(der(a,0,1),mul(u,p)))),51);
  const S=cap(add(scalar(1),mul(iw2,add(der(p,1,0),mul(u,p)))),8);
  const M=cap(mul(iw2,add(der(a,1,0),mul(u,a))),4.3);
- const invC=power(C,.385,-1),invW=power(W,.627,-1);
+ const invC=power(C,complex?.45:.385,-1),invW=power(W,complex?.64:.627,-1);
  const det=add(mul(S,C),mul(M,M)),F=cap(add(det,mul(k,mul(W,iw2))),.00061);
- const fw=mul(w2,power(W,.627,-1.5));
- const frozen=mul(mul(w2,power(W,.627,.5)),mul(scale(power(v,.313,-2),.25),mul(C,invC)));
+ const fw=mul(w2,power(W,complex?.64:.627,-1.5));
+ const frozen=mul(mul(w2,power(W,complex?.64:.627,.5)),mul(scale(power(v,.313,-2),.25),mul(C,invC)));
  const Z=metric([2,2.238,4000,0,0]),err4=2.646*(2*mul(fw,F)[2][0]+2.136e-9*2*mul(frozen,Z)[2][0])/.020;
  const c0=cap(mul(M,invC),12),H=cap(mul(add(mul(u,S),mul(p,mul(F,invW))),invC),24);
  const g=cap(add(scale(mul(p,mul(det,mul(invC,invW))),2),u),14);
  const La=scale(mul(der(W,0,1),invW),.5),La2=der(La,0,1);
- const Qinv=mul(power(w,.99,-1),mul(invC,power(W,.627,.5)));
+ const Qinv=mul(power(w,.99,-1),mul(invC,power(W,complex?.64:.627,.5)));
  const Qlog=add(mul(der(C,0,1),invC),La);
  const L=mul(mul(Qinv,Qinv),add(La2,mul(La,La),mul(Qlog,La)));
- const V=mul(mul(w3,Qinv),add(scale(mul(k,mul(iw2,power(W,.627,-.5))),2),scale(mul(F,power(W,.627,-1.5)),3)));
+ const V=mul(mul(w3,Qinv),add(scale(mul(k,mul(iw2,power(W,complex?.64:.627,-.5))),2),scale(mul(F,power(W,complex?.64:.627,-1.5)),3)));
  const B=add(scale(add(der(g,1,0),mul(c0,der(g,0,1))),.5),scale(mul(g,g),.25),scale(mul(H,g),.5),mul(k,L),V);
  const cplus=12+Qinv[0][0],along=x=>x[1][0]+cplus*x[0][1];
  const err3=2.646*(mul(fw,F)[1][0]+2.136e-9*mul(frozen,Z)[1][0])/.020;return {lowThree:err3,lowFour:err4,B:B[0][0],alongB:along(B),H:H[0][0],alongH:along(H),cplus};
 }
+if(complex){const b=fields(6.655e6,8.187e13);if(!(b.B<8.34e9&&b.H<10600))throw Error('strip budget'); console.log(JSON.stringify({B:b.B,H:b.H}));process.exit(0);}
 const zero=fields(0,0),d3=zero.lowThree*1.00000001+1,first=fields(d3,0),second=fields(d3,first.lowFour*1.00000001+1);
 console.log(JSON.stringify({zero,first,second}));
 
