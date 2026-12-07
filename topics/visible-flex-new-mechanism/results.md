@@ -202,3 +202,5 @@
 - [Three complete noncircular collars, their area and negative-curvature integrals, and two central passage lengths](results/R940-three-noncircular-support-collars-preserve-two-total-curvature-and-area-constraints-while-changing-the-material-length-of-the-central-passage.md)
 
 - [Fixed-metric reconstruction of convex material hoops in parallel planes, including free plane heights](results/R940-a-common-metric-reconstructs-the-heights-and-registered-pose-of-every-strictly-convex-material-hoop-in-parallel-planes.md)
+
+- [Tilted noncircular hoops match their exact latitude lengths and retain a measured curvature and metric failure](results/R940-exact-material-latitude-lengths-on-moving-tilted-ovals-leave-longitudinal-strain-and-a-real-two-ball-intrusion-on-the-whole-elbow-sphere.md)
