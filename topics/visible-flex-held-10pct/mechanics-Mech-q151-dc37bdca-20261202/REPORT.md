@@ -555,7 +555,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。平衡总势对转角�
 |---|---|
 | .4 mm固定／自由75° | 原内面拉峰.615231%的空间／面网差已过；正权源初始余力约.00124237未过。已受一次校正步，当前余力.013664仍未驻，暂无新面峰。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点) |
 | .4 mm固定／同步返105° | 650方向实场每指约2.8455 N、合矩−.0472299 N·m；正权8阶余力.0558504未过。续算在旧试步坐标校验处停止，原积分与场均未变。[实际停止及游标](results/runs/47754978080/extension-1-read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722/output/actual_return105_650_stop_and_changed_material_trials_after_1722.json) |
-| .4 mm软指／自由270° | 2447方向G5/4096余力1.508×10⁻⁶已过；每指2.20108 N。外压／内拉峰1.26306%／1.25006%，2435→2447空间差17.749%／17.485%未过；独立源和面网待验。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#04-mm软指自由270的2447场) |
+| .4 mm软指／自由270° | 2447方向G5/4096、G3/4096余力1.508×10⁻⁶、1.499×10⁻⁵过；G5/8192尚余775/2218块。每指2.20108 N。48×512→48×1024三绝峰不变，外压／内拉1.26306%／1.25006%；2435→2447空间差17.749%／17.485%仍未过。[实场与各类误差](notes/held_and_free_shell_final_comparisons_4f20805d.md#04-mm软指自由270的2447场) |
 | .6 mm固定／自由80° | 4197方向最后接受场的G5/8192余力2.0013935×10⁻⁵略超门；每指8.33378 N、上矩+.1290033 N·m。续算尚未接受新驻点，原表面读数的空间差仍按各面保留。[实场与未完试步](results/runs/47751453902/extension-1-read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles/output/actual_H060_fixed_free80_4197_field_and_8192_trial_cursors.json) |
 | .8 mm固定／自由50° | 同1869方向1024源每指约13.0630 N、合矩+.40693619 N·m；正权8阶实际余力.00178377未过，当前场未变，试步剩158背景块。原512／1024互代不驻的记录保留。[实场](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点) |
 | .8 mm软指／自由270° | 原6曲率方向内的新场余力3.071×10⁻⁴未过；旧五场已完整，新五场2752/4436块待续。无新独立源和面峰，不生成邻角。[实停点](notes/held_and_free_shell_final_comparisons_4f20805d.md#08-mm软指自由270的实际未驻场) |
