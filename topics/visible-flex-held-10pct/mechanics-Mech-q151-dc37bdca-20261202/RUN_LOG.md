@@ -153,3 +153,10 @@ R103实际公开／私有main拉取于06:49:30.207405／06:49:33.334043 UTC完�
 [原文第228–232行](https://github.com/Rogerhu12/math-research-public/blob/0ea7bc8e4f3cdbb91624a7fa70682a0434a88f25/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md#L228-L232) · SHA-256 `13e2dd98dcf527da9a8530d940b4c5c459c6fce8ece74c19a3904b3e19e7e783`
 
 [original-run-log-228-285]: https://github.com/Rogerhu12/math-research-public/blob/ceac90f9891e16549cb745b9250d21748887bc1f/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md
+
+
+### 第335批：三张既有材料源与面网比较的提前接收
+
+334的125°单点已于07:03:59 UTC进入物理计算（运行47768057529、job146457800114）。335独立读取原314档中110／115／120°三件已完成比较，调用已验334的原指针与摘录函数，新增平衡、材料积分和面采样均为零。只为分清三源驻定与逐量2%判断；原603控制及全部载荷峰保持原值。[读取作业](parameters/read_H060_fixed_free_original_material_and_surface_differences_at_110_115_and_120_4f20805d_job.json)。
+
+R104实际公开／私有main拉取完成于07:19:39.730318／07:19:46.221955 UTC，三README对象未变。[原1548字节记录](results/runs/47761635857/extension-3-rules-refresh/output/rules.json) SHA `0f288cde090f069853d4c29be2e18378e0ddcaa86db49a3a7f2351394dc51c86`，运行47761635857／3、job146464511673；原1700字节清单SHA `838cc0c4789bb66ee0eb8e6ac3d2201491672513c295cfc480e0c04a48c3dd0c`。根遇07:21:34 API限流后，使用另一代理此前已取的完整两原件核字节与SHA，未重复请求。
