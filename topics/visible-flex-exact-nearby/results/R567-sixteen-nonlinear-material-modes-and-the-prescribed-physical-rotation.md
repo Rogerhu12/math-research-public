@@ -8,7 +8,7 @@ $$
  v=v_b+\xi d A_7+z,\quad w=w_b\exp(\xi d+g\,\delta\eta),\qquad
  \|(z,16\delta\eta,\delta\kappa)\|<1.681389\cdot10^{-9}.
 $$
-The compact profile $d$ and its orientation are the crossing profile in [R562](../notes/2026-12-07-e68bc6c3-R562-crossing-turn-lock.md). In physical order, the four positive/negative curvature steps have width $L=1/2048$ and their convolution width is $L/64$. The field multiplier is the binary64 R562 $A_7$ with zeros in slots $8,\ldots,15$ as recorded in the new receipt. The background has the R497 scalar state hash starting with `27cddce` and clock hash starting with `86e3bde`.
+The compact profile $d$ and its orientation are the crossing profile in [R562](../notes/2026-12-07-e68bc6c3-R562-crossing-turn-lock.md). The signed curvature steps have successive lengths $L,2L,L$ and values $+1,-1,+1$, with $L=1/2048$ and convolution width $L/64$. The field multiplier is the binary64 R562 $A_7$ with zeros in slots $8,\ldots,15$ as recorded in the new receipt. The background has the R497 scalar state hash starting with `27cddce` and clock hash starting with `86e3bde`.
 
 ## The signed physical linear correction
 
