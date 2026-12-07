@@ -18,14 +18,14 @@ def trace_fee(path,m,side):
         d=d+Ball(tail)
         da=d*dy
         norm=lambda a:(a*a).sum()/2+(a.at(0)*a.at(0))/2
-        h2=norm(d)*2.51;dh2=norm(da)*22.59
+        retained=Ball(H0.c[:m+1]);h2=norm(d)*2.51;dh2=norm(da)*22.59
         prices=[]
         for L in (.50,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125):
             l=Ball(L)
             B=(Ball(30.1)/l)+10.1*l+1.72
             prices.append(float((B*h2+7.19*l*dh2).mag()))
         fee=np.nextafter(np.sqrt(min(prices)),np.inf)
-        ans.append(dict(order=int(j),L2=float(np.nextafter(np.sqrt(h2.mag()),np.inf)),
+        ans.append(dict(order=int(j),lowHeightL2=float(np.nextafter(np.sqrt((norm(retained)*2.51).mag()),np.inf)),L2=float(np.nextafter(np.sqrt(h2.mag()),np.inf)),
                         Htheta=float(np.nextafter(np.sqrt(dh2.mag()),np.inf)),wholePortEnergy=float(fee)))
     return ans
 if __name__=='__main__':
