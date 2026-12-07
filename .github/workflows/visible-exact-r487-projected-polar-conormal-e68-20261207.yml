@@ -67,7 +67,6 @@ jobs:
           JS
           node "$src/positive_cap_trial_metric.mjs" "$data" "$CAP" "$data/extension.ndjson" --turn-extension
           cat "$data/extension.ndjson" >> "$data/clock.ndjson"
-          python "$src/material_positive_poisson.py" "$data" "$data/clock.ndjson" "$data/poisson.json" --angular 512 --side "$CAP" --projected
           python "$src/strong_polar_height.py" "$data" "$data/design.json" "$incident/own-$CAP.npz" "$data/strong.npz" --side "$CAP" --orders 10 13
           python "$src/strong_polar_conormal.py" "$data" "$data/clock.ndjson" "$data/strong.npz" "$incident/own-$CAP.npz" "$out/price.json" --side "$CAP" --orders 10 13 --projected "$data/low.json"
       - uses: actions/upload-artifact@v4
