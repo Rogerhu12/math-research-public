@@ -1,0 +1,8 @@
+{
+  "source_commit": "9bc6c198fb6726d3622e524ab3a82208ffb0d5c9",
+  "retained_current_manifest": "results/runs/47862925821/extension-1-read-H080-soft-free270-actual-8192-material-cursor-and-saved-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3742,
+  "tracked_directory_before_bytes": 199912003,
+  "registry_sha256": "8b339c37d101687de09b5798fc6aea44c629ea60bc49f1018b023c26cca36a9f"
+}
