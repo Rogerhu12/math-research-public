@@ -11,10 +11,18 @@ from scipy.spatial import cKDTree
 cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True,parents=True)
 bank=Path(sys.argv[3])
 ref=np.load(next(bank.rglob('complete-nonconstant-strong-arc-carrier-with-unchanged-large-circular-seat.npz')))
-prior=np.load(next(bank.rglob('complete-two-negative-shoulders-and-two-anisotropic-positive-caps.npz')))
-upper=prior['world_six_global_rows'];upper=upper[(len(upper)-1)//2:].copy()
+qfile=next(bank.rglob('complete-two-negative-shoulders-and-two-anisotropic-positive-caps.npz'),None)
+checkpoint=None
 old=ref['world_six_global_rows'];old=old[(len(old)-1)//2:]
-wall=prior['upper_wall_y'];upper[len(wall):]=old[len(ref['upper_wall_y']):]
+if qfile is not None:
+    prior=np.load(qfile);upper=prior['world_six_global_rows'];upper=upper[(len(upper)-1)//2:].copy()
+    wall=prior['upper_wall_y'];upper[len(wall):]=old[len(ref['upper_wall_y']):]
+else:
+    checkpoint=np.load(next(bank.rglob('retained-actual-subwidth-shoulder-checkpoint.npz')))
+    wall=checkpoint['wall'];upper=np.concatenate([checkpoint['newwall'],old[len(ref['upper_wall_y']):]])
+    prior=dict(material_s=ref['material_s'],period=ref['period'],negative_full_width=float(cfg['negative_full_width']),
+               horizontal_core_curvature=checkpoint['horizontal_core_curvature'],
+               horizontal_core_curvature_s=checkpoint['horizontal_core_curvature_s'],gc_refinement_max=checkpoint['checks'].max(axis=0))
 s=prior['material_s'];P=float(prior['period']);H=float(ref['physical_top_height'])
 Wc=float(prior['negative_full_width']);g={'np':np}
 for node in ast.parse(Path(cfg['seat_source']).read_text()).body:
@@ -50,7 +58,8 @@ def arc_difference(gr):
         ans.append(simpson(np.sqrt(sum(a.c[1]**2 for a in q))-1,x=gr))
     return np.array(ans)
 original=True;raise_height=0.;outside=1.13
-delta=prior['original_axis_length_shifts']-arc_difference(np.linspace(0.,outside,2001))
+delta=(prior['original_axis_length_shifts']-arc_difference(np.linspace(0.,outside,2001)) if checkpoint is None else
+       simpson(np.linalg.norm(checkpoint['small'][:,[0,len(s)//4],2],axis=-1)-1,x=checkpoint['sample'],axis=0))
 original=False;outside=cfg['top_blend_end_radius']
 grid=np.unique(np.r_[np.linspace(0,center,257),np.linspace(center,outside,769)])
 def diff(height):
@@ -79,7 +88,7 @@ normal=np.cross(full[:,:,2],full[:,:,1])
 norm=np.linalg.norm(normal,axis=-1);normal/=norm[...,None]
 V=np.r_[full[:,:,0].reshape(-1,3),poles[:,0]];F=g['sphere_tri'](len(full),len(s))
 N=np.r_[normal.reshape(-1,3),[[0,-1,0],[0,1,0]]]
-r=.9425
+r=.944
 peaks=[];mink=1e12
 for cut in np.array_split(np.arange(len(full)),24):
     W=full[cut];T=W[:,:,1:3];G=T@T.swapaxes(-1,-2)
