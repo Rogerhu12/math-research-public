@@ -412,3 +412,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [真正加长的初帽与剩余厚度缺口](results/R940-an-enlarged-initial-cap-clears-the-measured-seven-ball-shortcuts-and-localizes-its-remaining-thickness-deficit.md)。新D=8.0567259，六个新物消掉已测捷径，独立精网的最优方差半径仍差0.01630。
 
 - [不等内外切球的完整零面方差界](results/R940-unequal-interior-and-exterior-tangent-radii-control-opposite-curvatures-of-the-complete-wells-level.md)。同一零面的两种有向曲率尺度、直径与活混胞范围均由实际半径决定。
+
+- [完整物理约束矩形Jac与实际Newton失败](notes/2026-12-07-the-full-physical-constraint-jacobian-is-verified-but-the-complete-moving-disk-family-remains-infeasible.md)（数值证据）：47764472814真全组合梯度相对3.52e−16/转置≤1.04e−14；4接受后held g.98973/κ11.7387/初D5.06965仍坏，未选g，旧小盘输入不续原步。
