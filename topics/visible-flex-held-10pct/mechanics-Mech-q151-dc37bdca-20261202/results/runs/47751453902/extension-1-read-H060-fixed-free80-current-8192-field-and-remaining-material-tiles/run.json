@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.json",
+      "--plan-sha256",
+      "42675462e99e48ed2ce9e0a9a8e838dd27ad30c792b69fbcc89327377becca1e",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H060-fixed-free80-current-8192-field-and-remaining-material-tiles",
+    "script": "read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1449, "sha256": "b6f36230e8d6a5b3f7459da72fb2324a039df388124734b68cd36636a98ab8fd"},
+    "actual_H060_fixed_free80_4197_field_and_8192_trial_cursors.json": {"bytes": 14002, "sha256": "60f09a3e6bb282c62248faaf80f7a29a0f68c30a17f3b0fbcb2dbe5209d175fe"},
+    "registered_blob_prefetch.json": {"bytes": 24195, "sha256": "5583d595622aa09b993a60b6dcfe694138e6309b270abaec5391c30787d7c0b7"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "552512a0900508e2b45980ac1cf7632ca2e6e19e5977c5131bf3029175f93974"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "63161e7c0090df2244b91f3c329b583efd1704a2745d33300112d544d7a9aad2",
+  "run_id": "47751453902",
+  "script_sha256": "4b829a0eb3570dd8859a8a81a70374b19995757779a8fb0f2a7d02fdd5dd726b",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "0d5b100bb756e75ee2ceba7781a59637b6a7fd8f"
+}
