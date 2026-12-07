@@ -70,3 +70,24 @@ $$
           \Psi((\alpha))=e(\bar\alpha)^{-1}\alpha/|\alpha|
 $$
 is a well-defined unitary multiplicative function on ideals prime to $f$. The class number is one. Therefore the displayed component is $6C L^{(f)}(\Psi,3/2)$, which is nonzero by the absolutely convergent Euler product. Multiplication by $-3$ gives the assertion for (2). This complex nonvanishing determines a fixed motivic input from the actual iterated integral. Neither its regulator nor its tame evaluations have been equated with the moving coefficient $[z^{p-1}]J_1 L'$ in (1). The valuation condition on the complete native coordinate still has to be proved at infinitely many primes.
+
+## Descent to the same fixed rational rank-two curve
+
+There is a direct descent of (2) to $E_{37^j}$, retaining the original power $j$. The [native conductor definition](2026-12-07-a-nonzero-tagged-first-tame-coefficient-of-the-rank-two-source-at-thirty-seven.md) is
+$$
+ e(b)=\epsilon_0(b)\kappa(b)^j,\quad
+ \psi_{37^j}((b))=\epsilon_0(b)\kappa(b)^j b,\quad
+ \psi_0((b))=\epsilon_0(b)b .
+$$
+Here $\kappa$ is trivial on the global units and $\epsilon_0(\nu)=\nu^{-1}$. On the $E_0$ marking let $\sigma$ act as $T_b\mapsto T_{a b}$. At every prime ideal $\mathfrak l=(b)$ away from the finite exceptional set the arithmetic Frobenius has $a=\psi_0(\mathfrak l)\bmod f$, so
+$$
+ e(a)=\kappa(b)^j=\psi_{37^j}(\mathfrak l)/\psi_0(\mathfrak l).
+$$
+Put $u=37^{1/6}$ and $\vartheta(\sigma)=\sigma(u)/u$. The map $i_j:E_0\to E_{37^j}$ given by $(x,y)\mapsto(u^{2j}x,u^{3j}y)$ satisfies $i_j^\sigma=i_j\circ[\vartheta(\sigma)^{-j}]$. On the Tate modules this identifies the Frobenius ratio above as $\vartheta(\sigma)^{-j}$. All three finite characters factor through a fixed finite extension of $K=\mathbf Q(\sqrt{-3})$. Equality at the unramified Frobenius elements proves $e(a)=\vartheta(\sigma)^{-j}$ for every $\sigma\in G_K$.
+
+Take the normalized $g_T$ in (2), with constant coefficient field $K$ for the tensor factors. Galois acts on the symbol through
+$\sigma{\cal Z}_j=e(a)^{-1}{\cal Z}_j$ by reindexing $T$. Also $[\nu]^*{\cal Z}_j=\nu^{-1}{\cal Z}_j$: the second entry becomes $x/x_{\nu^{-1}T}$, and the extra constant $\nu^{-d}$ in the first entry gives zero in a rational Milnor symbol. Therefore
+$$
+             \sigma{\cal Z}_j=[\vartheta(\sigma)^{-j}]^*{\cal Z}_j .
+$$
+It follows that $(i_j^{-1})^*{\cal Z}_j$ is invariant over $K$. Restriction and transfer in any finite Galois mark field show that it is the pullback of a rational-coefficient class on $E_{37^j}/K$. Denote that class by $Z_j$. Its transfer from $K$ to $\mathbf Q$ is nonzero: after restriction the transfer is $Z_j+cZ_j$, where geometric conjugation $c$ acts with the tensor coefficient field held fixed. The two summands have different $[\omega]^*$ eigenvalues, $\omega^{-1}$ and $\omega$, since $c[\omega]c^{-1}=[\bar\omega]$ and $i_j$ respects CM. The first is nonzero by (3) and its complex regulator calculation. Taking the $\omega^{-1}$ projection of the restriction of this rational-curve class returns precisely $Z_j$. This establishes the ownership of the fixed symbol in (1) on each actual rank-two rational curve.
