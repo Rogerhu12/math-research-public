@@ -1,0 +1,36 @@
+name: R940 complete branchwise Gauss sphere and independent whole metric
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/r940-branchwise-normal-generating-function-sphere.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '1'
+      RESULTS_DIR: gauss-sphere-results
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Load the exact physical source
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/6043217f0d52248ff7aabd0381410ed23e68309b --jq .content | base64 -d > solve.py
+          test "$(git hash-object solve.py)" = 6043217f0d52248ff7aabd0381410ed23e68309b
+          python -m pip install numpy scipy
+      - name: Solve the complete scalar equation and integrate the physical shapes
+        run: python -u solve.py
+      - name: Save every computed whole physical field
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: whole-branchwise-gauss-sphere-${{ github.run_id }}
+          path: gauss-sphere-results/
+          if-no-files-found: warn
