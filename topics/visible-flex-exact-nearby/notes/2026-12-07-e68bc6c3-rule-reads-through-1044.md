@@ -81,3 +81,22 @@ root12:18持久树index磁盘满、12:30 tmpfs路径被host重置、12:42 patch�
 - 3294f7c75b7178c1808f7844199048df529bc600（13:18:29.918503239 UTC，matching原生新partial；两规同）
 - bd4430f3c0a62d422701e6e480ca98af0d4eaf37（13:19:31.850897029 UTC，root新tmpfs partial实际pull；两规同）
 root13:16先缩旧sparse在index写入时空间不足，未执行到pull；改用独立tmpfs partial实际完成，不动他人工作树。
+
+
+## 13:17 后补录与恢复（两规则同上）
+
+- 302dd26c8d08767dffe734b8d354196470799544（13:17:33.790742789 UTC，amplitude 原生）
+- 80148b31a42d5c2430762ec74c1f249ae25a395f（13:17:47.650204448 UTC，amplitude 新25模高精度CI）
+- a58bfeeb9d7aa80f7af28f4f80219e79fe9a5120（13:39:29.227007647 UTC，root 原生；root-only cone+sparse index）
+- d6c1199b02781b088884554c945b2f98285dcaea（13:45 UTC，global 原生）
+- c68a41badcdd143de860dd73a6ab623ebf8eb193（14:02:26.375330167 UTC，amplitude 原生）
+- de581532a83a8695e6cd724effc44c038b2eaca1（14:02:56 UTC，global 原生；解其13:54:25 CAS）
+- 9e7d5080dc83d50426348b603593de00e0696fd8（14:08:38.110397318 UTC，matching 原生）
+
+root13:37用独立tmpfs index压缩持久root-live稀疏索引后真实pull成功；14:01仅撤16份已main的冗余历史指针暂存。14:02–03 pull取得origin/main=c68a41badcdd143de860dd73a6ab623ebf8eb193但index写满而失败，14:06–09替代index流程又在promisor blob/index-pack写入时失败，二者均不记成功pull。14:15环境offline，继续V8新计算和API短文本，不改写失败事实。global13:54:25的CAS拒后立即原生pull曾502；直到上述14:02成功才重推。19旧整份日志/交接副本均换可准确恢复的a58bfeeb历史指针，未删除任何数学或独有输入。
+
+
+- 712eb30f229e7d04c35fee05e889e3dd44d94bf1（13:53:12.818541858 UTC，amplitude 新25模响应CI；原时钟未排序导致其后数学失败，不计成功响应）
+- 48543ac9bb6c158f83c57cd318d532c8d0aec2d5（14:24:22 / 14:24:26 UTC，root / global 原生真实pull；两README同）
+
+root14:23对results.md误用手抄blob SHA导致409，当即原生pull已实际成功，14:24:51.446146再核HEAD及两README blob，持久树干净。该错误不是他人的内容被覆盖。磁盘恢复399MB，后续回原生commit/push；本次也解除global14:19:04 GAPS CAS后等待。继续记录每次真实pull，离线失败不替代之。

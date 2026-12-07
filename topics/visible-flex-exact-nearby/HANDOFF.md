@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07 14:21 UTC。未完成，持续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-07 14:25 UTC。未完成，持续闭题。**
 [此前完整H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/e70c0a4d214b7961d713d9f7151a6a4ddb400134/topics/visible-flex-exact-nearby/HANDOFF.md)保留全部旧证、失败、勘误、输入身份和规则读号。已登记数学不重做；阶段结果不是结束。
 
 ## 验收、规矩与输入
@@ -10,7 +10,7 @@
 H<10000 UTF8B，题≤200000000B，md/API文本<100KB；仅源、必要参数/hash/短记录，可重生输出不存。根§12不要求独立重播/整快照副本。规则blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。
 445f1bcf将37重复整H改准确历史指针省322711B；13:30题tree8b4b60948d13074cf52ef28c6ea4612e031acd15为199985149B/17483 blobs。dbe4b6d7至712eb30f再将19旧整H/open/log副本改准确a58bfeeb历史指针，净省308963B，后续新增另计。每个原blob/bytes与恢复命令保留；不删数学/独有输入，不再复制整H。
 physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。artifact47685692130在12-07 19:23:49Z过期，用既有cache勿重生大输入。
-持久root-live已13:39真pull；14:01仅撤16份已main的冗余pointer暂存。14:02/09后续pull因磁盘/缺blob失败，未记成功。可用tmpfs替代index做root-only cone sparse，host重置会丢；旧/workspace/math-research-e68-root-public有本地autostash/未推commit不可删。14:15终端offline，小文本API/V8继续；勿动代理树。
+持久root-live已13:39真pull；14:01仅撤16份已main的冗余pointer暂存。14:02/09后续pull因磁盘/缺blob失败，未记成功。可用tmpfs替代index做root-only cone sparse，host重置会丢；旧/workspace/math-research-e68-root-public有本地autostash/未推commit不可删。14:15终端offline期间以API/V8继续；14:24原生恢复、持久树干净、可用399MB，恢复原生推送。勿动代理树。
 
 ## 中央符号与实际物理点
 
@@ -50,4 +50,4 @@ amplitude run47835344428正在同元素求真负Newton及两个帽mean响应；�
 
 ## 实际pull与规则读号
 
-[逐次完整ledger](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)及前H递归保全部SHA/失败。root最近成功13:39:29.227007647Z a58bfeeb9d7aa80f7af28f4f80219e79fe9a5120；matching14:08:38.110397318Z 9e7d5080dc83d50426348b603593de00e0696fd8。两README blob同上。14:02/09 root磁盘失败、14:15离线均非pull成功。
+[逐次完整ledger](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)及前H递归保全部SHA/失败。root14:24:22及global14:24:26 UTC均真实pull至48543ac9bb6c158f83c57cd318d532c8d0aec2d5；两README blob同上。root14:23索引写入误用blob触发409，立即真实pull后重提。14:02/09磁盘失败、14:15离线均非pull成功。
