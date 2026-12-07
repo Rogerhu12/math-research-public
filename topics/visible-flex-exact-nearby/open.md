@@ -1,18 +1,17 @@
 # 待解：同一可见精确闭等距族的实际存在
 
-## 2026-12-07 12:13 UTC 当前真正缺口
+## 2026-12-07 13:21 UTC 当前真正缺口
 
-**完整高角逆已成；全有限回接与全角非线性零仍未成。** 所有字段统一按[R549负Newton坐标勘误](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)：真场为v_b−q+ΓA+ẑ，原+q仅作为冻结κ profile及旧R540试场各自的身份，不迁移旧phase/弱残。
+**已有同一P15非线性径向零及两个物理相位同时锁定；尚无全部角向Gauss零。** 中央[R549负Newton修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)持续有效。不同P3、P7、P15物理点各有自己的metric、真根、帽及相位，不能混价。
 
-1. **同一R556真P3/α的完整有限Schur。** [R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)已经保全内部低中高频和两个实际raw帽，J=2^60完整高逆<19；e9a16c9e更联合消2^24以上的非共振角及完整高块，混合逆<25。余下|j|<2^24与12770个算术例外角，以及它们通过已消空间的全部双向反馈，仍须真正闭合。不能把“有限”当成已算。R563同P3的10/13块和I=8..24去19/23的15列完整压缩逆<114.251已付，未代全Schur。较小cut的[完整两帽](notes/2026-12-07-e68bc6c3-R557-smaller-current-cap-cuts.md)已可用；继续完整非共振块和剩余实际端口。
-2. **真实P15非线性零与同场相位。** [R565](results/R565-sixteen-material-modes-at-both-projected-rotation-locks.md)已经覆盖0..15材料角的所有径向H¹函数、真raw帽、两参数与gauge：原场修正型逆1987.763，原始primitive另1990.204；两个真正P3/P7锁点原primitive分别2377.482/5164.674。matching继续新负Newton特定第一步、真实mean口响应及全部参数tube，以原A7北crossing形接P15真相位。此处尚无P15非线性零，不以离散SV或强tube代零。
-3. **全部角同时零、κ消失与同一闭族。** 须使完整Gauss、两全帽、gauge、相位在一个物理对象同时成立，定量非线性半径容纳全部残源；然后消κ、安装两个真正开握并冻结同一g，证明全族C²、精确嵌入和整个像的5%/reach/模全部Euclid非同余阈。R566 Fredholm加R527余伴随分离仅给有限控制的定性满射，尚不能将当前非零源纳入其非线性像。
+1. **有效全有限回接与全角非线性闭零。** 同R556真P3的[R566完整混合角逆](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)已降至2^20起、逆<55，留下低头j<2^20及18091个上段可能角阶。它们和已消空间的全部双向Schur反馈仍须支付。新[R557二阶泄漏](notes/2026-12-07-e68bc6c3-R557-second-derivative-finite-leakage.md)给J2^20整帽南/北<.246108198/.878800402；[R563完整17极波压缩](notes/2026-12-07-e68bc6c3-R563-correlated-material-compression.md)逆<172.491598，均非全有限Schur。25角所有径向首惯性run47824753787已给原场逆314815，尚不够搬P3；同P3转移8011eee6已<.000032292，继续既有有向元素的高精度offset。继续使实际剩余源落在真正全逆的非线性像内。
+2. **利用新的同P15双锁对象继续全题。** [R567](results/R567-sixteen-nonlinear-material-modes-and-the-prescribed-physical-rotation.md)已成十六角所有径向、两完整raw帽及规范的真零，并锁α；[R568](results/R568-sixteen-radial-equations-with-both-physical-phases-prescribed.md)重新求同一真径向系统并以薄壳同时锁b=.7，全整数模型隙>.61948073/j。δ只定性存在，不继承P3高cut/标签数值。P15全|ξ|≤2.5e−6真C¹图及raw逆<2420.841、全H¹dual剩余源<1.354e−8已付；其余角仍须精确为零。6e98c07e已合真全帽/设计双握，[R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)已成同点完整Fredholm、非有效高逆limsup<1.615及有限控制分离；仍无有效全闭零半径。
+3. **非有效存在性与实际小源之间的最后一步。** 有限控制分离、非有效高逆或Fredholm只保证某个局部像，不保证这个非零残差在像里。须给有效半径、连续消残差的全程论证，或换为真正产生全零的构造。保原冻结κ/双规范的投影系统与删规范改极辅助后的满射系统应明确区分。
+4. **同一闭族验收。** 全零后消κ、安装两真实开握、冻结单个g，构造整个C²连续精确C²闭嵌入族；对同族同时证明整像未配准5%、握径20%、全时reach3%和模含反射Euclid非同余。条件几何管已有余，不可在全零前当作已完成。
 
-root新[translated odd-label 相位恒等式](notes/2026-12-07-e68bc6c3-R556-translated-phase-adjoint-design.md)已证：固定α下δβ=−∫wδf，w∝(h_N′(f+β))²f′。新单行数值伴随H¹范约20.479174，远小于逐脚设计的1292；仍需连续残差、原场到真锁转移及非线性余，不能据此缩小已经证明的phase窗口。
+当前同范全剩余源P3/P7/P15分别<3.725e−8/3.984e−8/1.354e−8，是真完整体+双raw primitive/gauge，非只高角尾。全部波反复、已成帽图和旧完整径向逆直接引用，不重做。root正在扩大真实正Langer领以改善有限帽泄漏，并保新flat-switch全部jet；单加宽坐标而沿用旧势界无效。加权相位伴随design20.479174尚未成为连续逆界。
 
-同P3真E<2.135727e−9，另一实际metric的P7/α真E<3.465329e−9；两点不混。全未投影Gauss/双raw帽源及解析尾642c4af0已付，冻结κ源含；高角尾小仍非所有角精确零。R564所有≥2波作用和R557完整帽的中间频均已付，后续直接引用，不重做。
-
-以下是保留的历史缺口与具体入口，遇“当前/待付”以本节、最新HANDOFF和正式结果为准；旧完整前缀可由7b400dac等提交历史恢复。
+以下保留历史入口；遇“待付/当前”以本节、最新HANDOFF和正式结果为准。[此前完整当前段](https://github.com/Rogerhu12/math-research-public/blob/387fd139ac2f602cf99ff88173337f4054ab87ea/topics/visible-flex-exact-nearby/open.md)可准确恢复。
 
 ## 2026-12-07 08:01 UTC 先前缺口记录
 
