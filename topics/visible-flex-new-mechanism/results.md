@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [自由环带共形模保持两真实硬度量、正则极图和原刚性圆座（已证参数化，非完整解）](results/R940-a-free-annulus-modulus-preserves-both-hard-metrics-and-the-exact-moving-panel-seat.md)
+
 - [冻结同一球面度量时，全局平均曲率方程、弱紧性和精确 $C^2$ 升级的不同条件](results/R940-one-global-mean-curvature-equation-characterizes-the-frozen-metric-sphere-carrier.md)
 - [真凹片的保护带法管转移及由切除体积严格检出的去标变化](results/R940-the-moving-panel-retains-its-normal-tube-at-smaller-radii-and-its-removed-volume-detects-unmarked-change.md)
 - [有位置误差的整闭面弦应力给物理二形变化速度的连续下界](results/R940-measured-edge-work-on-a-smooth-closed-reference-gives-a-continuum-lower-bound-for-the-spatial-second-derivative-of-an-isometric-velocity.md)。固定精确共同度量时，有限时刻的中点恒等把同一门延至不可微时间族；数值应力无需精确顶点平衡。
@@ -20,6 +22,10 @@
 - [一对带符号实体障碍强制 Enneper 自由帽的两条弱材料距离](results/R940-one-signed-pair-of-solid-obstacles-forces-both-weak-material-distances-on-the-free-cap-of-the-large-Enneper-disk.md)。两个轴向距离已支付；其余材料对及同一完整初体仍须分别检查。
 
 ## 最近数值记录
+
+- [真自由环模实现保持两硬g；原空间差分失败完整保留，只新增两小步后过原门](notes/2026-12-07-the-actual-free-annulus-modulus-preserves-both-hard-metrics-and-passes-the-new-spatial-refinement.md)
+
+- [完整F/Q/径密度八真步使全log .63224降至.51120，保存全部有限几何和唯一末场parent](notes/2026-12-07-eight-complete-physical-coordinate-radial-steps-reduce-the-full-spectrum-while-preserving-finite-geometry.md)
 
 - [完整物理约束 Jacobian 已验证，但原带移动小下盘的完整族仍失败](notes/2026-12-07-the-full-physical-constraint-jacobian-is-verified-but-the-complete-moving-disk-family-remains-infeasible.md)。47764472814 五个方向、四次接受；held 共同度量峰 .989733，曲率 11.7387，初内球径 5.11868，跨时弦缺 .144421；停止重复这个输入。
 
