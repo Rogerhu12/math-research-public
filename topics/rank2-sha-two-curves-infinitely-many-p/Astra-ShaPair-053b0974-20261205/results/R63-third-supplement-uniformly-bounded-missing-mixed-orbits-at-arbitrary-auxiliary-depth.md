@@ -44,6 +44,14 @@ $$
        DZ=p^{k-1}\frac{p}{t-1}Z\in p^{k-1}M,
 $$
 because $(t-1)D=p^k$ on the primitive module and $p/(\zeta_{p^k}-1)$ is integral. Thus the literal Kummer class of $DZ\bmod p^k$ after restriction to this cyclic field has exponent at most $p$; whenever it descends, absence of rational $p$-torsion preserves that bound by inflation–restriction. Likewise the operator $N_v$ kills the entire mixed sector and at the trivial character takes the value $p$. Neither an unbounded number of active mixed orbits nor the displayed single cyclic derivatives supplies unbounded-depth readings of the fixed original scalar $c_p$. The p-primary finiteness problem for the original curves therefore remains open.
+## Any point descent that retains one shallow norm
+
+The precision restriction has an operator-independent form. Let $L/K$ be a finite Galois extension with $E[p](L)=0$, let $C\subset\operatorname{Gal}(L/K)$ have order $p^b$, and let $Z\in E(L)$ have $N_C Z=0$ in the free point group. If its Kummer class modulo $p^a$ is the restriction of $x\in H^1(K,E[p^a])$, then $p^b x=0$.
+
+Indeed the restricted class is $C$-invariant. The Kummer injection $E(L)/p^a E(L)\hookrightarrow H^1(L,E[p^a])$ is equivariant, so the point class $[Z]$ is invariant as well. On this class the norm acts as multiplication by $|C|=p^b$, while the actual norm-zero condition makes its norm zero. Prime-to-$p$ torsion has zero image in this quotient, so the free-group formulation suffices. Thus $p^b[Z]=0$ and $p^b\operatorname{res}(x)=0$. Inflation–restriction makes restriction injective because $E[p^a](L)=0$, proving the assertion.
+
+For the present family $b=1$. This also applies after any integral operation or justified division whose resulting point still lies in that actual norm kernel. Adding other auxiliary conductors does not alter this conclusion. To read greater order from such point descents one must deepen every retained norm-zero factor or leave this point-descent setup with a separately proved original-class comparison. The assertion concerns these actual Kummer descents; it is not a statement that every possible original Euler or adjoint class has order $p$.
+
 ## Independent verification and limits
 
 The frozen author proof has Git blob SHA `4632fa113071a4db0197b5625adc932cd095c66f`. The coordinator and the independent global reviewer read it in full. The additional cyclotomic digit is imposed jointly with the same actual mod-$p$ point tests, without a claim of arbitrary full-depth Kummer surjectivity. The integral annihilator counts rational primitive orbits; it is applied before reducing at the full orbit of places. The derivative identity uses the actual primitive lattice, not a rational idempotent applied after reduction.

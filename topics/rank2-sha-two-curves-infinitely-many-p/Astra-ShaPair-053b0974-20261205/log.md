@@ -725,3 +725,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global完整独核cc5219，重读R57dec8f4全原文；Selberg尾剪从真六point活动包减，small-p组仍正比例，无split p无穷声明。
 - paired lattice短/长central及非central全付、虚coordinate行原cutoff剔除，四separate均值与真双星高度o(p²)；same-orbit乘积仍未付。
 - R195两腿64c06cef6d63b5f82e2ac1a59546eef0c8d2ea67五文件exact、#85 7491240897；非FF立即literal pull尝试后新head非force成功。继续真实joint相位。
+
+## 2026-12-07 18:07:23 UTC — the general shallow-norm bound for actual point descents
+- root与global独核不依赖D的norm证明：可下降的[Z]不变，N_C[Z]=p^b[Z]=0，再由E[p](L)=0的restriction注入得全局阶≤p^b。
+- 保实际norm kernel的整操作或已付除法均适用；不扩大到adjoint或任意原Euler类。原c_p与usual-primary目标继续。
+- R57双小4e2b4bc0c70d8c01b2b4eb4f52601d533dd9ebaf五文件exact、#85 7491318137；后续joint平均必须保原相位，非绝对格点细化。
