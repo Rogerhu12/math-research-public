@@ -58,7 +58,7 @@ function certify() {
   }
   // Every subinterval has length <=.01001. On a complex disk of radius .03
   // around every point of its real piece, the polynomial continuations of
-  // all six integration functions have modulus <100. Cauchy's estimate
+  // all closure and Jacobian integration functions have modulus <100. Cauchy's estimate
   // and the exact Gauss8 remainder constant give the following bound.
   const rho=rat(3,100);
   const base=mul(rat(123,100),add(1,mul(rat(8,100),pow(add(1,div(add(mul(2,mul(rat(12,10),rho)),mul(rho,rho)),mul(E.half,E.half))),6))));
@@ -82,7 +82,7 @@ function certify() {
     rigorous_gauss_remainder:gaussRemainder,included_in_each_integral_error:2e-14,
     center_corrections:coef.slice(2),closure_residual:at.F,closure_jacobian_box:J,constant_preconditioner:R,
     preconditioner_determinant:detR,krawczyk_offset:K,box_radius:radius,contraction_norm:contraction,
-    full_curvature:{cells,minimum,maximum,derivativeMaximum,curvature_outside_the_strong_arc:1},
+    auxiliary_periodic_curvature:{cells,minimum,maximum,derivativeMaximum,auxiliary_curvature_outside_the_strong_arc:1},
     all_stated_gates_passed:passed,continuous_shoulder_PDE_not_numerically_solved:true,original_native_audit_not_repeated:true};
   if(!passed)throw Error(JSON.stringify(report));return report;
 }
