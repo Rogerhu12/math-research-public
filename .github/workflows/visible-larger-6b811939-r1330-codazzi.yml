@@ -1,0 +1,115 @@
+name: R1330 two exact radial Codazzi exclusions
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-r1330-codazzi.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/r1330_radial_codazzi_budget.py'
+      - 'topics/visible-flex-larger-amplitude/computations/r1330_fourier84_codazzi.py'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  codazzi-budget:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/codazzi-budget"
+          git fetch --filter=blob:none --depth=1 origin 728bb72a741f7e7bf525187c78b901c511d236db
+          pull_status=0
+          git pull --rebase origin main || pull_status=$?
+          read_commit=$(git rev-parse origin/main)
+          printf '%s\n' "$read_commit" | tee "$RUNNER_TEMP/codazzi-budget/read-commit.txt"
+          git diff 728bb72a741f7e7bf525187c78b901c511d236db "$read_commit" -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/codazzi-budget/rules.diff"
+          test ! -s "$RUNNER_TEMP/codazzi-budget/rules.diff"
+          test "$pull_status" -eq 0
+          git rev-parse HEAD | tee "$RUNNER_TEMP/codazzi-budget/source-commit.txt"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - name: Restore the authenticated original material packet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api /repos/Rogerhu12/math-research-public/actions/artifacts/16030906875/zip > parent.zip
+          echo '01c470f825dd43a9bd8afaa94fc602c2ca8495553efcb56c80a16d92f15ac12a  parent.zip' | sha256sum -c -
+          python - <<'PY'
+          import gzip, hashlib, pathlib, zipfile
+          required = {
+              '03eed60fe7cdffa2c74337872e568d25c65c1749c585430724dadceba470c07e': 'material.packet',
+          }
+          with zipfile.ZipFile('parent.zip') as archive:
+              for member in archive.infolist():
+                  if member.is_dir():
+                      continue
+                  body = archive.read(member)
+                  if member.filename.endswith('.gz'):
+                      body = gzip.decompress(body)
+                  key = hashlib.sha256(body).hexdigest()
+                  if key in required:
+                      name = required.pop(key)
+                      pathlib.Path(name).write_bytes(body)
+                      print(name, len(body), key)
+          if required:
+              raise SystemExit('parent artifact is missing geometry packets: ' + str(required))
+          PY
+          sha256sum material.packet > codazzi-budget/packet-sha256.txt
+      - name: Restore the actual public Fourier84 state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api /repos/Rogerhu12/math-research-public/actions/artifacts/16034676663/zip > chart.zip
+          echo 'b623809e3ed0efdba09d13ce8cc68715461b8f93dafcc8b6edf0410f77725174  chart.zip' | sha256sum -c -
+          python - <<'PY'
+          import hashlib, pathlib, zipfile
+          wanted = '2c26c870c0c7b3595d970585dc561ee33687ec1c65482bb053aa1d4679894e8a'
+          found = False
+          with zipfile.ZipFile('chart.zip') as archive:
+              for member in archive.infolist():
+                  if member.filename.endswith('state.npz'):
+                      body = archive.read(member)
+                      if hashlib.sha256(body).hexdigest() == wanted:
+                          pathlib.Path('fourier-state.npz').write_bytes(body)
+                          found = True
+          assert found, 'missing authenticated public state'
+          PY
+          sha256sum fourier-state.npz > codazzi-budget/state-sha256.txt
+      - name: Evaluate both exact radial-metric inequalities
+        shell: bash
+        run: |
+          set -euo pipefail
+          C="$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations"
+          sha256sum "$C/r1330_radial_codazzi_budget.py" "$C/r1330_fourier84_codazzi.py" > "$RUNNER_TEMP/codazzi-budget/source-sha256.txt"
+          python "$C/r1330_radial_codazzi_budget.py" "$RUNNER_TEMP/material.packet" | tee "$RUNNER_TEMP/codazzi-budget/replay-old.log"
+          python "$C/r1330_fourier84_codazzi.py" "$RUNNER_TEMP/material.packet" "$RUNNER_TEMP/fourier-state.npz" --require-obstruction | tee "$RUNNER_TEMP/codazzi-budget/replay-fourier84.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r1330-original-radial-codazzi-budget
+          path: |
+            ${{ runner.temp }}/codazzi-budget/replay-*.log
+            ${{ runner.temp }}/codazzi-budget/*-sha256.txt
+            ${{ runner.temp }}/codazzi-budget/read-commit.txt
+            ${{ runner.temp }}/codazzi-budget/source-commit.txt
+            ${{ runner.temp }}/codazzi-budget/rules.diff
+          if-no-files-found: warn
