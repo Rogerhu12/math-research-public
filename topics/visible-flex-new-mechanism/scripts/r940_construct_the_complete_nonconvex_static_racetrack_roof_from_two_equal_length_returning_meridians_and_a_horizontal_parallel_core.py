@@ -108,6 +108,7 @@ def src(s):
 def entries(pos):
     return np.stack([np.stack(np.broadcast_arrays(*[q.c[i] for q in pos]),axis=-1) for i in range(6)],axis=-2)
 def side_data(s,ys):
+    ys=np.asarray(ys)
     f=src(s);sw=smoother(strong,ys);ww=smoother(weak,ys)
     U,W=jcurve(sw),jcurve(ww);Uy,Wy=jder(sw),jder(ww)
     Hh=W+(U-W)*f['eta'];Ht=(U-W)*f['et'];Hy=Wy+(Uy-Wy)*f['eta']
@@ -183,7 +184,35 @@ def test(n):
     return dict(angles=n,layers=len(ys),core_horizontal_radius=min(w['rad'] for w in ws),core_principal_min=worst['lower'],
                 core_principal_max=max(w['upper'] for w in ws),offset_principal_max=max(w['curvature'] for w in ws),
                 largest_world_radius=max(w['max_norm'] for w in ws),interior_support=min(w['hmin'] for w in ws),worst_core_station=worst['pos'])
+def wall_lengths():
+    W=.12;turn=.16;ta=.025
+    out=[]
+    for axis_radius in [1.,300.]:
+        def speed(j,h):
+            q=axis_radius*g['Psol'](j)[1]
+            one_minus_z=q*q/(1+np.sqrt(1-q*q))
+            return np.sqrt(1-2*h*(1-h)*one_minus_z)
+        val=1.10+W
+        val+=quad(lambda z:turn*speed(W+turn/np.pi*np.sin(np.pi*z),np.cos(np.pi*z)),0,1,epsabs=1e-13)[0]
+        val+=quad(lambda j:speed(j,-1),ta,W,epsabs=1e-13)[0]
+        val+=quad(lambda z:2*ta*speed(ta*(1-z)**3*(1+z),-(1-z)**2*(1+2*z)),0,1,epsabs=1e-13)[0]
+        out.append(val+y0-1.525)
+    return np.asarray(out)
+def reset(t):
+    global theta,D,v,alpha,yc,H,weak,strong,top,yc0,x0
+    theta=t;D,v,alpha=pars(theta);yc=y0+D;H=yc+r
+    weak=Pieces(True);strong=Pieces(False);top=Top();top.knots=[v]
+    yc0=yc+rp*(1+np.sin(alpha))*.5;x0=v+np.sqrt(rp*rp-(yc0-yc)**2)
 def save():
+    before=float(theta);walls=wall_lengths()
+    def difference(t):
+        reset(t)
+        return len_sources()+walls[0]-walls[1]
+    a0=difference(before-.00015);a1=difference(before+.00015)
+    assert a0*a1<0,(a0,a1)
+    root=brentq(difference,before-.00015,before+.00015,xtol=2e-13)
+    reset(root)
+    print('complete equal-length clock',before,root,'two bracket endpoints',a0,a1,'retained wall lengths',walls.tolist(),flush=True)
     diag=[test(n) for n in config['independent_angles']]
     for d in diag:print('whole core and parallel',d,flush=True)
     s=ref['material_s'];n=len(s);ys=stations(config['export_levels']);xt=top_stations(81)
@@ -202,7 +231,7 @@ def save():
     shift=config['material_shift'];soft=np.r_[yold,ys,x0+xt+ys[-1]]
     t=np.clip((soft-1.08)/.25,0,1);mask=(t**3*(10-15*t+6*t*t));mask1=30*t*t*(1-t)**2/.25;mask2=60*t*(1-t)*(1-2*t)/.25**2
     mx=np.vstack([mask,mask1,mask2]).T;mx=np.concatenate([mx[:0:-1]*[1,-1,1],mx])
-    axis_diff=len_sources()
+    axis_diff=len_sources()+walls[0]-walls[1]
     # Support bound of the physical meridian and the complete outer-parallel cylinder around it.
     Dbound=2*(r+max(np.hypot(v,yc),np.hypot(A-r,y0)))+.00020
     hc=np.max(np.abs(np.linalg.norm(np.cross(two[:,:,2],two[:,:,1]),axis=2)))
