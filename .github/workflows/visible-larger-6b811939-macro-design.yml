@@ -1,0 +1,123 @@
+name: Coupled full metric and macro material design
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/visible-larger-6b811939-macro-design.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fixed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {j: 9, n: 256, nr: 17, steps: 320, wq: 1024, ws: 1800, wr: 27, cs: 500}
+          - {j: 13, n: 512, nr: 21, steps: 640, wq: 1024, ws: 1800, wr: 27, cs: 500}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/reverse_6b811939/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Frozen inputs and actual rule synchronization
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/macro-design/source"
+          git fetch --no-tags --filter=blob:none --depth=1 origin 7912b5122d8de074821d049f553b447e5eeac5bc
+          printf '%s\n' 7912b5122d8de074821d049f553b447e5eeac5bc > "$RUNNER_TEMP/macro-design/last-read.txt"
+          cat > "$RUNNER_TEMP/macro-design/pull-rules.sh" <<'SH'
+          check_rules() {
+            local previous rc now
+            previous=$(cat "$RUNNER_TEMP/macro-design/last-read.txt")
+            set +e
+            git -c merge.stat=false pull --rebase origin main
+            rc=$?
+            set -e
+            git diff "$previous" HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/macro-design/rules.diff"
+            now=$(git rev-parse HEAD)
+            printf '%s\n' "$now" | tee "$RUNNER_TEMP/macro-design/last-read.txt"
+            printf '%s %s %s\n' "$(date -u +%FT%TZ)" "$now" "$rc" >> "$RUNNER_TEMP/macro-design/actual-reads.txt"
+            test "$rc" = 0 && test ! -s "$RUNNER_TEMP/macro-design/rules.diff"
+          }
+          SH
+          source "$RUNNER_TEMP/macro-design/pull-rules.sh"
+          check_rules
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, os, shutil
+          root=Path("topics/visible-flex-larger-amplitude/computations/reverse_6b811939")
+          dest=Path(os.environ["RUNNER_TEMP"])/"macro-design/source"
+          identities={
+           "r389_receiver_core.js":(2742,"d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523"),
+           "r389_receiver_cold.js":(1923,"79c99a08ac6851be6ad3e7fe369c0b19a26db990ab5537306483f8630f756dee"),
+           "r389_inner_m_disk.js":(7613,"106ef8eaf9167d4173ec3ae31c107cdc6590d9c27ccf071db5f218411eae7842"),
+           "r389_free_waist_metric.js":(10099,"d4aa33e42b44d6c0c5100a923a4c0a3a05c6eedf73569b8d72cdb98d6559cdad"),
+           "r389_reverse_hooks.js":(1880,"29bf895b1e1d45fa63af3422acc30028e473761a5ab4317b6e6ab66f053eed6c"),
+           "r389_fixed_metric_inverse.js":(8930,"92d7469b69a9e8169982182b1c979aa70ebe170fb4d7acb6afc8edaae2868e24"),
+           "r389_macro_metric_design.js":(4775,"970faac0c9aceda41e3b00e2070f13d06d1e52342704bbb8120b66b6aa6c239e")}
+          for name,(n,h) in identities.items():
+              b=(root/name).read_bytes()
+              assert len(b)==n and hashlib.sha256(b).hexdigest()==h,name
+              shutil.copyfile(root/name,dest/name)
+              print(name,n,h)
+          PY
+      - name: Coupled metric design with actual Cartesian objectives and frozen final audit
+        shell: bash
+        env:
+          F_J: ${{ matrix.j }}
+          F_N: ${{ matrix.n }}
+          F_NR: ${{ matrix.nr }}
+          F_STEPS: ${{ matrix.steps }}
+          F_WQ: ${{ matrix.wq }}
+          F_WS: ${{ matrix.ws }}
+          F_WR: ${{ matrix.wr }}
+          F_CS: ${{ matrix.cs }}
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/macro-design/pull-rules.sh"
+          node --expose-gc --max-old-space-size=2048 "$RUNNER_TEMP/macro-design/source/r389_macro_metric_design.js" --j "$F_J" --n "$F_N" --nr "$F_NR" --steps "$F_STEPS" --capSteps 240 --targets .14,.16,.18,.205 --its 18 --out "$RUNNER_TEMP/macro-design/final.json" --worldQ "$F_WQ" --worldSteps "$F_WS" --worldNr "$F_WR" --worldCap "$F_CS" > "$RUNNER_TEMP/macro-design/complete.jsonl" 2>&1 &
+          solver=$!
+          tail --pid="$solver" -n +1 -f "$RUNNER_TEMP/macro-design/complete.jsonl" &
+          streamer=$!
+          (
+            while kill -0 "$solver" 2>/dev/null; do
+              sleep 2700
+              kill -0 "$solver" 2>/dev/null || break
+              if ! check_rules; then
+                printf '%s\n' 'Rule synchronization changed or failed; solver interrupted for current-rule handling.'
+                kill -TERM "$solver"
+                break
+              fi
+            done
+          ) &
+          watcher=$!
+          trap 'kill "$watcher" "$streamer" 2>/dev/null || true' EXIT
+          set +e
+          wait "$solver"
+          status=$?
+          set -e
+          printf '%s\n' "$status" > "$RUNNER_TEMP/macro-design/solver-exit.txt"
+          kill "$watcher" 2>/dev/null || true
+          wait "$streamer" || true
+          sha256sum "$RUNNER_TEMP/macro-design/source"/*.js "$RUNNER_TEMP/macro-design/"*.json* > "$RUNNER_TEMP/macro-design/identities.sha256"
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-metric-macro-design-${{ matrix.j }}
+          path: ${{ runner.temp }}/macro-design/
+          if-no-files-found: error
