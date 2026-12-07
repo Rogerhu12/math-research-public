@@ -1,0 +1,8 @@
+{
+  "source_commit": "439a7096141681d13510126c246e3c376528fc43",
+  "retained_current_manifest": "results/runs/47833389363/extension-1-read-H080-soft-sync90-original-three-column-stop-and-material-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2133,
+  "tracked_directory_before_bytes": 199985679,
+  "registry_sha256": "984ac60182a589f63fa76d30d4242826bae9b2090820d68b26a1d5355e39a5e8"
+}
