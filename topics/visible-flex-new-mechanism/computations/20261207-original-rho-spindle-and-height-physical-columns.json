@@ -1,0 +1,18 @@
+{
+  "kernel": "topics/visible-flex-new-mechanism/scripts/r940_released_spindle_cap_physical_six_jets_and_its_two_parameter_jacobian.py",
+  "jets": "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_two_boundary_harmonic_registration_by_a_smooth_world_partition_with_both_prescribed_hard_metrics_and_regular_poles.py",
+  "source": "31a7d220e1455109831a4845f72b018f27610a14",
+  "whole_reference": 16079922324,
+  "plane_reference": 16067485333,
+  "aspects": [
+    0.34,
+    0.43,
+    0.49,
+    0.51,
+    0.57,
+    0.68,
+    0.86,
+    1,
+    1.14
+  ]
+}
