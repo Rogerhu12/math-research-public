@@ -43,3 +43,5 @@ For the infinite radial reconstruction put \(s=\sqrt{1+9m^2}/4549.86,\ H=\sqrt{1
 The R575 lift bound is \(L(a)L(\sqrt{a^2+b^2})/(\mathrm{gap}-4.283\,10^{-8})+H^2/d\), \(L(x)=\sqrt{1+H^2x^2+2sx}\). It yields the three full inverse bounds. The Schur conclusion follows by compressing the full inverse to the orthogonal complement of the known invertible \(E_{24}\) bordered block. Angular indices above 46 and their feedback remain open in the full Gauss equation.
 
 [Directed checker](../notes/2026-12-07-e68bc6c3-R581-complete-material-transfer.mjs) · [Short receipt](../notes/2026-12-07-e68bc6c3-R581-complete-material-transfer-receipt.json)
+
+The [full 354-index reduction](../notes/2026-12-07-e68bc6c3-R581-finite-terminal-meridians.md) gives 166275 variational coordinates or a 357-dimensional terminal matrix at the fixed-width double lock.
