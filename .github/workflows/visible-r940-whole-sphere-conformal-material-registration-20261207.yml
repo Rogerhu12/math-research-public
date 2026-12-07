@@ -1,8 +1,5 @@
 name: Whole sphere conformal coordinates and independent material registration
 on:
-  push:
-    paths:
-      - 'topics/visible-flex-new-mechanism/computations/20261207-actual-whole-sphere-conformal-registration-of-the-saved-physical-endpoints.json'
   workflow_dispatch:
 permissions:
   contents: read
