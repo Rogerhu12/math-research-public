@@ -1,60 +1,27 @@
 # 批次225：真实手持接续、共同零幅和45°折点
 
-会话：Mech-q151-4f20805d-20261202。继续同一工程的Q0—Q4；Q5原措辞修订保留。前批提交 `bf3ae46435997eaf1b64cb89988b46279e819738`。本批具体原件、提交、逐字大小及哈希见[来源收据](../results/source_receipts/public_batch_225_sources_4f20805d.json)。只接收已经实际产生的读数；请求中的未来计算不列作完成结果。
+[固定提交中的完整原文与复现命令][original-full]，7694 字节、60 行，SHA-256 `85bee4759a18820f780baa5b5451a26e4acb69eaf669683ab53a66ef814fa416`。行段摘要包含原换行。从仓库根目录执行以下命令可逐字取回原件。
+
+```sh
+git show 88915fec4768ec3cead5a2927eae2c669070b0d5:topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch225_4f20805d.md
+```
+
+[原文第1–4行][original-full] · SHA-256 `e8b9e40874fb3cb09af7f23986014453471e443e9090442758c0fa5e001d5436`
 
 ## 已接收的真实数值
 
-H150、0.6 mm、固定指距／下极自由的首圈从原50°继续到65°。三个新点的前驱链、系数、原材料场与载荷由#215原始逐点JSON接收，未经重复求平衡。
-
-|去程角|每侧指开口反力，N|上极矩，N·m|膜能，J|弯曲能，J|总势能，J|
-|---|---:|---:|---:|---:|---:|
-|55°|6.765030|0.200136|0.00485482847|0.05760826604|0.06258739520|
-|60°|7.365373|0.210955|0.00544632062|0.07501252939|0.08059910413|
-|65°|7.806344|0.209652|0.00583541755|0.09306060541|0.09904812699|
-
-两侧数值均保存在[正式原前缀](../results/contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.json)。表中指力各取该角较大的一侧；下极矩为零。总势能包括接触罚项，不能与膜能加弯曲能混为一项。这三个源级普通驻点尚待独立源、材料三面峰和相关稳定性核查；65°的独立全表面峰未完成。已有148点加这3点为151点，不改变全16工况当前已测最大下界16.562 N／0.44777 N·m。完整首圈、回程及松手仍继续。
-
-原始发布 `cfd7010559e2b50580ccebcd4db1d229ff4d7125`；run47544353611、job145749536600；ZIP15953907626，134000590字节，SHA256 `ab738919d052720627b7dfea2db5d35d42b45f0ac31de838a9be045b201b7e55`。新55°／60°／65°逐点原件、原run清单与路径指针分别按完整正文核对。
-
-45°K65/M11原耦合折点由#224短读接收，G3、G5均在 $h=0.0030920244490692593$ mm、$C=7.220344693853844$ mm。M9→M11以M11为分母，厚度差1.44031%过2%，瓣幅2.06647%、总能3.03348%、膜能5.80191%、弯曲能2.60178%仍未过；三面峰也未过。该级两厚侧尚待实测，不能把单项厚度通过称为整组验收。30°K81/M9只有三个完成的G3试截面；第四个实际H源50/328块，尚无折点值。[原折点与游标](../results/source_receipts/a45_M11_actual_fold_and_a30_three_K81_trials_before_fourth_source_4f20805d.json)
-
-H150的0.1、0.2、0.4、0.8 mm和D150的0.6 mm共625个定幅控制的出处，已逐厚、逐角登记：5个自然态、620个档案场，来源23个原ZIP。这里只建立原场／原父／原曲线索引，不新增平衡点，也不提高原空间收敛等级。[625点原始出处](../results/source_receipts/five_geometries_fixed_amplitude_original_field_routes_4f20805d.json)
+[原文第5–22行][original-full] · SHA-256 `c2bb138084ec126cd870de0bbb9b986bf0450a9733219949c72396398d715ae2`
 
 ## 接收器复现
 
-在工程根执行下列命令；它们只读原小文件及登记Git原件，不重新计算壳平衡。
-
-```sh
-node scripts/receive_contact_H060_fixed_free_215_measured_first_return_through65_4f20805d.mjs
-node scripts/receive_a45_M11_actual_fold_and_a30_three_K81_trials_before_fourth_source_4f20805d.mjs
-node scripts/receive_five_geometries_fixed_amplitude_original_field_routes_4f20805d.mjs
-```
-
-各接收器同名parameters文件保留原路径、字节、SHA及提交；输出格式以脚本为准。已归档原件由登记不可变Git对象恢复，不将旧同名文件误作新结果。
+[原文第23–34行][original-full] · SHA-256 `e209fc73ed8cac13285c54c759a035e3b49be31a064d20deab603f7c6881e1aa`
 
 ## 六项原场计算请求
 
-|任务|准确CLI及参数|
-|---|---|
-|H080软指同步：从真70°沿2.5°前驱走到90°|[作业](../parameters/contact_H080_soft_sync_actual70_to90_step2p5_4f20805d_job.json)|
-|H060固定自由：真65°及未驻70°继续首个回程|[作业](../parameters/contact_H060_actual70_after_three_accepted_source_controls_4f20805d_job.json)|
-|H060真45°的两种松手：读各自原档和实际停止位置|[作业](../parameters/contact_H060_215_two_original_out45_releases_and_column_cursors_4f20805d_job.json)|
-|H060、30°定幅整曲线：补23个正幅控制的材料方向|[作业](../parameters/H060_fixed30_full_curve_material_corrections_4f20805d_job.json)|
-|H060共同零幅场：补24方向后按五方位重投影|[作业](../parameters/H060_common_zero_field_fixed_CS_joint_24_material_directions_4f20805d_job.json)|
-|60°原H/g的两控制响应：保留实际错误上下文|[作业](../parameters/a60_released_chord_response_with_original_failure_context_4f20805d_job.json)|
-
-H080细步只承接自身原70°，在72.5°、75°、77.5°、80°、82.5°、85°、87.5°、90°逐点实算。旧粗步候选必须通过当前控制真实下降与原条件；选到远处分支时标记重新起支，不宣称连续。旧G5切线只用于有限次试探，当前接触、指簧、余力和实际能量重新评价；保留原梯度与当前H回退。已有独立积分顺便保存实际同场完整g，不冒充未发生的性能改进。
-
-H060延续保存实际4131物理系数、六整体规范行与4125允许方向；先补55°、60°、65°的独立读数，再推进真实70°。旧搜索H明确属于其实际线性化场，不能称为当前刚度。双松手读取任务分别下载原腰手档与极手档；原腰手已完成、极手步骤失败，失败原因须由原档实际记录读取。本批不预判落点、谱或错误类型，也不重启同一盲算。
-
-H060的30°定幅任务恢复四个原ZIP；12号半幅已接受，直接用。其余23个正幅控制在自己3009系数材料空间补缺失方向与实际余力，只校正不驻定点。G5原全梯度仅在同一物理场按哈希复用；G3没有同场原梯度则实际积分。共同零幅另用原i24全场，在固定C=S=0的同一允许空间测新方向；五种方位的两反力按实际二谐波旋转。这个共同端点不能替代其他四条非零整曲线的空间核查，也不能凭逐点驻定宣称相邻C的路径已连续。
-
-60°任务仅重读已存的原H/g和实际控制行，逐个保存已完成响应；原#222读取失败没有可用错误正文，新包装保留真实类型、位置与角色，物理积分数仍为零。它不把固定弦结果误写成放开弦的最终厚度。
+[原文第35–53行][original-full] · SHA-256 `94cbc3fe2c0cc34a4a8d448dd4473073e373ffe0dc9916eb9f1b582731570139`
 
 ## 规则刷新与容量
 
-R40公开／私库真实pull的UTC完成时刻分别为2026-12-05T21:24:42.433083+00:00／21:24:46.339145+00:00，距R39为1798.835753／1721.849472秒。两根及公开课题README对象未变。原run47435091859 attempt40，job145833437496；ZIP15954081502、1720字节、SHA256 `b4b75b0ad225822335d9ce84b75b6d5f468b00c5be5978bab59593ff12e440d7`。私库正文不导出。
+[原文第54–60行][original-full] · SHA-256 `6a36ecb065f5387fb09f1623513ba608ffa98b6dc3fd6a9f312728dce6d0ee4f`
 
-另登记已完成自由方位旧历程的259份迭代progress作为条件性可恢复归档候选，合1954111字节。实际发布器必须确认同处已验收point_result、原父Git对象、当前字节及无现行Markdown或相对链接依赖后才删除；i5/i6和既有别名目标保护。原场、H/g、CSV及正式小结果不列入。当前树的6259个链接中有517条指向其中251个旧progress，只有另外8个、48161字节在此轮没有入链；发布器保留有依赖的原件。条件性空间不能计作已释放。容量按本批实际Git树差额计算，旧原件逐项登记Git恢复，不重算。
-
-本批另普通删除5张较早的H060 K17试算图，共600368字节。它们均未被当前314个Markdown或6259个相对链接直接引用。原图来源清单、render审计和折点CSV保留；两个原始图清单提供一致SHA，当前树提供大小与Git对象。不通过GitAPI读取PNG正文；恢复时从原不可变Git提交逐字核验。[五图恢复目录](../results/source_receipts/archived_provisional_H060_K17_render_figures_4f20805d.json)。REPORT的20个现行图链接保持原样。
+[original-full]: https://github.com/Rogerhu12/math-research-public/blob/88915fec4768ec3cead5a2927eae2c669070b0d5/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch225_4f20805d.md
