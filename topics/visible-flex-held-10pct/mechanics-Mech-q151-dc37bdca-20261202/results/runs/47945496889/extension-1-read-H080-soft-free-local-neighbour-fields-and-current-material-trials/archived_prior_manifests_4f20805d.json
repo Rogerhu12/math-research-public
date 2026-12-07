@@ -1,0 +1,8 @@
+{
+  "source_commit": "09d1ad0875406a8f8f3f3c6db378abca6937590c",
+  "retained_current_manifest": "results/runs/47945496889/extension-1-read-H080-soft-free-local-neighbour-fields-and-current-material-trials/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199415172,
+  "registry_sha256": "d456b10d937f28b1fe240d5ff15e85ecc0208f23818c6d3566251465f9e074dd"
+}
