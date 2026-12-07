@@ -1,7 +1,7 @@
 import {readFileSync} from 'node:fs';
 import {I,U,Z,ONE,fromFloat,toFloat,neg,mul,add,sub,scale,div,sq,abs,hull,sym,max,min,exp,sqrt} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {amplitudeCells,generateAlignedCaps} from './2026-12-07-e68bc6c3-R549-projected-finite-part.mjs';
-function pricePureRadial(data,old){
+function pricePureRadial(data,old,graphWeight=false){
  const read=amplitudeCells(data,3), caps=generateAlignedCaps(data,old,{eta:'1.3351e-10',southShift:'2.501e-11',northShift:'4.501e-10'}),t0=I(1/1250),stop=I('.780'),eta=I('1.3351e-10');
  const E=x=>[fromFloat(x[0])[0],fromFloat(x[1])[1]],absQ=x=>[0n,abs(x)],N=512,g=[],gp=[],edges=[2,9,23,30],steps=[1,2,2,1];
  function bump(j){if(j===0||j===N)return Z;const a=I(j/N),p=mul(a,sub(U,a));return exp(sub(I(4),div(U,p)));}
@@ -15,7 +15,7 @@ function pricePureRadial(data,old){
  const dz=add(scale(absQ(l),2,5),scale(mul(t0,C2),4,35)),dmax=mul(t0,dz);
  const cube=sq(sq(sub(U,dmax)));if(cube[0]<=0n)throw Error('root Taylor radius');
  const tail=mul(div(scale(sqrt(t0),2),sqrt(mu)),add(add(scale(absQ(lt),1,2),scale(sq(l),1,4)),scale(add(scale(C2,8,35),div(scale(sq(dz),3),cube)),5,16)));
- let A=Z,cost=Z,negative=Z,positive=Z,oldAbs=Z,cnt=0,minq=ONE,maxqpp=0n,groups=Array.from({length:9},()=>Z);const NN=256;
+ let weighted=Z;let A=Z,cost=Z,negative=Z,positive=Z,oldAbs=Z,cnt=0,minq=ONE,maxqpp=0n,groups=Array.from({length:9},()=>Z);const NN=256;
  for(let j=0;j<NN;j++){const y=scale(t0,j,NN),b=scale(t0,j+1,NN),T=hull(y,b),mf=add(k0,mul(T,em[1]));
   A=add(A,scale(mul(sqrt(mf),sub(mul(b,sqrt(b)),mul(y,sqrt(y)))),2,3));}
  function run(a,b,depth){if(depth>35)throw Error('radial subdivisions');const dt=[b-a,b-a],t=[a,b],time=add(root,scale(t,ep)),af=toFloat(time);let raw;
@@ -33,12 +33,12 @@ function pricePureRadial(data,old){
  if(!(side&&a<I('.0153')[1]&&b>I('.00097')[0])&&dt[1]>I('0.00000015')[1]&&qpp[1]-qpp[0]>max(I(15)[0],abs(qpp)/20n))return cut();
  const z=sqrt(q),Abox=hull(A,add(A,mul(dt,z))),inv=div(U,q);
  const differenti=add(scale(mul(qpp,inv),-1,4),scale(sq(mul(qp,inv)),5,16)),geo=scale(div(q,sq(Abox)),5,36),rawdiff=sub(differenti,geo),fee=div(mul(dt,absQ(rawdiff)),z);
- cost=add(cost,fee);positive=add(positive,div(mul(dt,[0n,max(0n,rawdiff[1])]),z));negative=add(negative,div(mul(dt,[0n,max(0n,-rawdiff[0])]),z));
+ if(graphWeight)weighted=add(weighted,div(fee,sqrt(z)));cost=add(cost,fee);positive=add(positive,div(mul(dt,[0n,max(0n,rawdiff[1])]),z));negative=add(negative,div(mul(dt,[0n,max(0n,-rawdiff[0])]),z));
  oldAbs=add(oldAbs,div(mul(dt,add(absQ(differenti),geo)),z));let group=b<I('.002')[0]?0:b<I('.016')[0]?1:b<I('.02093')[0]?2:b<I('.025')[0]?3:b<I('.030')[0]?4:b<I('.04')[0]?5:b<I('.05')[0]?6:b<I('.3')[0]?7:8;groups[group]=add(groups[group],fee);
  A=add(A,mul(dt,z));cnt++;minq=min(minq,q[0]);maxqpp=max(maxqpp,abs(qpp));}
- run(t0[0],stop[1],0);return {side,leaves:cnt,germ:toFloat(tail)[1],exterior:toFloat(cost)[1],positive:toFloat(positive)[1],negative:toFloat(negative)[1],fullUpper:toFloat(add(tail,cost))[1],separate:toFloat(oldAbs)[1],groups:groups.map(v=>toFloat(v)[1]),action:toFloat(A),minQ:toFloat([minq,minq])[0],maxQpp:toFloat([maxqpp,maxqpp])[1]};
+ run(t0[0],stop[1],0);return {side,...(graphWeight?{exteriorGraphMass:toFloat(weighted)[1]}:{}),leaves:cnt,germ:toFloat(tail)[1],exterior:toFloat(cost)[1],positive:toFloat(positive)[1],negative:toFloat(negative)[1],fullUpper:toFloat(add(tail,cost))[1],separate:toFloat(oldAbs)[1],groups:groups.map(v=>toFloat(v)[1]),action:toFloat(A),minQ:toFloat([minq,minq])[0],maxQpp:toFloat([maxqpp,maxqpp])[1]};
  });}
 
 const read=n=>JSON.parse(readFileSync(new URL(n,import.meta.url),'utf8'));
 const data=read('2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json'),old=read('2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json');
-console.log(JSON.stringify(pricePureRadial(data,old)));
+console.log(JSON.stringify(pricePureRadial(data,old,process.argv.includes('--graph-weight'))));
