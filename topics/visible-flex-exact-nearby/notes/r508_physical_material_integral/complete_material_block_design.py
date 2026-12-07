@@ -4,6 +4,27 @@ from pathlib import Path
 import numpy as np
 from material_mobius_wave_design import PolynomialWave
 
+def saved_endpoint(packet,order,clock_index):
+    raw=packet['raw'][list(packet['orders']).index(order)]
+    if raw.shape!=(4,2,269) or clock_index not in (0,1):
+        raise ValueError('unexpected interleaved endpoint values and derivatives')
+    return raw[2*clock_index]
+
+def repair_saved(block,old,out):
+    with np.load(block) as z:
+        payload={k:z[k] for k in z.files}
+    side=int(payload['side'])
+    for role in ('own','opposite'):
+        with np.load(old/f'{role}-{side}.npz') as x:
+            # The packed records always put the turn-side clock first.
+            turn=(4.671418214845624,6.230920331077978)[side if role=='own' else 1-side]
+            at=int(np.argmin(abs(x['times']-turn)))
+            if abs(x['times'][at]-turn)>1e-10:
+                raise ValueError('mismatched material endpoint')
+            for j in (10,13):
+                payload[role][:,list(payload['orders']).index(j)]=saved_endpoint(x,j,at)
+    np.savez(out,**payload)
+
 def evolve(data,old,out,side,cut=268):
     cap=data/'cols.npz';z=np.load(cap)
     expected=['fc9ddf424ac3595ae5c288961a04537752f5db7fdaf7b96d0d54acb736e71010','4b4547da8772837d676b114546c3fb1c408cbdcb020e851c0ba4967e0f182a7b'][side]
@@ -44,7 +65,7 @@ def evolve(data,old,out,side,cut=268):
         # The earlier two certified trial endpoint cubics can be read at the design root.
         for k,j in enumerate(orders):
             if j in fresh:f[:,k]=calc[:,fresh.index(j)]
-            else:f[:,k,:269]=x['raw'][list(x['orders']).index(j),:2,at]
+            else:f[:,k]=saved_endpoint(x,j,at)
         roots.append(f)
     weights=[]
     for t in P.ends:
@@ -64,12 +85,15 @@ def combine(south,north):
     mat=(ms+mn)/2;u,sv,vt=np.linalg.svd(mat,full_matrices=False)
     return dict(numericalOnly=True,orders=A['orders'].tolist(),cut=n,steps=[int(A['steps']),int(B['steps'])],
         endpointDifferenceMax=float(np.max(abs(ms-mn))),endpointDifferenceNorm=float(np.linalg.norm(ms-mn,2)),
-        singularValues=sv.tolist(),weakestIncident=vt[-1].tolist(),weakestTest=u[:,-1].tolist(),matrix=mat.tolist())
+        singularValues=sv.tolist(),weakestNorth=vt[-1].tolist(),weakestSouth=u[:,-1].tolist(),
+        differenceRowMax=np.max(abs(ms-mn),axis=1).tolist(),differenceColumnMax=np.max(abs(ms-mn),axis=0).tolist(),matrix=mat.tolist())
 if __name__=='__main__':
     p=argparse.ArgumentParser();sub=p.add_subparsers(dest='mode',required=True)
     q=sub.add_parser('side');q.add_argument('data',type=Path);q.add_argument('old',type=Path);q.add_argument('out',type=Path);q.add_argument('--side',type=int,required=True)
+    q=sub.add_parser('repair');q.add_argument('block',type=Path);q.add_argument('old',type=Path);q.add_argument('out',type=Path)
     q=sub.add_parser('combine');q.add_argument('south',type=Path);q.add_argument('north',type=Path);q.add_argument('out',type=Path)
     a=p.parse_args()
     if a.mode=='side':evolve(a.data,a.old,a.out,a.side)
+    elif a.mode=='repair':repair_saved(a.block,a.old,a.out)
     else:
         ans=combine(a.south,a.north);a.out.write_text(json.dumps(ans)+'\n');print('SPECTRUM',json.dumps(ans),flush=True)
