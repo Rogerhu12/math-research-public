@@ -1,0 +1,8 @@
+{
+  "source_commit": "6a72b4680d93b7a106ac4b01baeb0ae4728751d1",
+  "retained_current_manifest": "results/runs/47923960964/extension-1-read-H040-fixed-sync-return105-389-field-and-material-search/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2288,
+  "tracked_directory_before_bytes": 199960868,
+  "registry_sha256": "fd47236c68c29bf0b859de910e1b887ccae7f44a91e964b14d7a79834939eea5"
+}
