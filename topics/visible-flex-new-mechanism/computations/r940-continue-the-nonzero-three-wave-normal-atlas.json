@@ -1,0 +1,26 @@
+{
+  "source_blob": "b8e21bfbfadf6890129bb860c899e3e86b2c697e",
+  "base_source": "c3400be8b2d9aaaf9ad1f7fa372e6b841ab004b3",
+  "input_artifact": 16069055685,
+  "sha256": "0f1d74b6394c4a143d20b82cdbd588cf5435036d5359f6328afeb279605e18ab",
+  "source": "atlas040-fine.npz",
+  "fixed_L": 0.6109410465008235,
+  "resolution": [
+    [
+      20,
+      15,
+      7
+    ],
+    [
+      26,
+      20,
+      9
+    ]
+  ],
+  "static_continuation": "metric coefficient L and material warp amplitude both free; secant arclength from known zero-branch crossing",
+  "initial_step": 0.003,
+  "max_step": 0.008,
+  "max_accepted": 36,
+  "work_metric_gate": 9.6e-7,
+  "independent_metric_gate": 0.000001
+}
