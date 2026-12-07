@@ -28,8 +28,8 @@ jobs:
           test "$(git hash-object dn.py)" = "49d87d6d241d9c272129921ca9b4eea4cdc544a6"
           gh api repos/${{ github.repository }}/git/blobs/a320e2d44df55c3c7214a4112ea25b7fc6c8cda8 --jq .content | base64 -d > original_dn.py
           test "$(git hash-object original_dn.py)" = "a320e2d44df55c3c7214a4112ea25b7fc6c8cda8"
-          gh api repos/${{ github.repository }}/git/blobs/ec4e83c431a5f9fadf62ba655e796112ac5686bd --jq .content | base64 -d > fit.py
-          test "$(git hash-object fit.py)" = "ec4e83c431a5f9fadf62ba655e796112ac5686bd"
+          gh api repos/${{ github.repository }}/git/blobs/e87a64b0d395529759ad40f6423d222e807dbc41 --jq .content | base64 -d > fit.py
+          test "$(git hash-object fit.py)" = "e87a64b0d395529759ad40f6423d222e807dbc41"
       - name: Install numerical dependencies
         run: python -m pip install numpy scipy python-flint
       - name: Compute the complete signed core and outward surface
