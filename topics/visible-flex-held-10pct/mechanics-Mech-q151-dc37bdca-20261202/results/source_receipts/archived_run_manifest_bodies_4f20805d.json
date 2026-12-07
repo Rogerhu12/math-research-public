@@ -9155,6 +9155,14 @@
       "git_blob": "f22f2c610a4687bd935e5b641835e0940211fdbc",
       "source_commit": "f61fafbe0070756352a8ee60e24c78eba5a09c41",
       "producer_script": "read_a60_M11_actual_finite_free_chord_saddle_and_same_thickness_pair_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47734544951/extension-1-read-original-round94-two-repository-pull-record/run.json",
+      "bytes": 2132,
+      "sha256": "72b800f2941ff511af84cb24f787c3d0e9683ed97c4fd401df882d560cc78af1",
+      "git_blob": "cead68fd559c2bf3af1ad776949da5482b2f1a12",
+      "source_commit": "ade1619e4c410488e2686dc0b5fc346c23d91527",
+      "producer_script": "read_original_rules_pull_record_from_completed_archive_4f20805d.py"
     }
   ]
 }

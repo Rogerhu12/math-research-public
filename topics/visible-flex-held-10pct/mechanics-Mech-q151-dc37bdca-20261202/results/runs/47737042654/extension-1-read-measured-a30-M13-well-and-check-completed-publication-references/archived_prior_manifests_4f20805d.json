@@ -1,0 +1,8 @@
+{
+  "source_commit": "ade1619e4c410488e2686dc0b5fc346c23d91527",
+  "retained_current_manifest": "results/runs/47737042654/extension-1-read-measured-a30-M13-well-and-check-completed-publication-references/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2132,
+  "tracked_directory_before_bytes": 200000235,
+  "registry_sha256": "06bb4252d3eade35485622f1343949727fb935fe0c67df187cc488282d96bd0f"
+}
