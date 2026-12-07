@@ -53,7 +53,8 @@ def main():
     q=arb(43)/40;P=q*(1+q*q);BPI=2*arb.pi()*P
     for nom,num,den in [("3-5",3,5),("31-50",31,50)]:
         coarse=np.load(next(Path("fine").rglob("all-verified-rim-margins-"+nom+".npz")))["pending"]
-        half=np.load(next(Path("half").rglob("half-plane-and-axial-"+nom+".npz")))["proof_type"]
+        half_file=next(Path("half").rglob("half-plane-and-axial-"+nom+".npz"),None)
+        half=np.load(half_file)["proof_type"] if half_file is not None else np.zeros(coarse.shape,np.uint8)
         I,J=np.where(coarse&(half==0));n=len(coarse);parent=np.arange(len(I),dtype=np.int64)
         rootI,rootJ=I.copy(),J.copy()
         stats=[]
