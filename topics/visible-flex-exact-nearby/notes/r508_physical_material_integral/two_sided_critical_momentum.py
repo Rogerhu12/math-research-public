@@ -45,8 +45,7 @@ def coef(AF,i,m,rowroot,l,r,root,side,isgerm,pulse):
     else:
         if lo(kap)<=0 or lo(kn)<=0:raise ValueError('nonpositive interior curvature')
         logloss=pos(eps*kp.rng()/kap)
-    a0=W*W.sqrt()/(-C);d0=1/(jt*(-C)*W.sqrt());Q=wt*(-C)/W.sqrt()
-    A0=1/a0
+    a0=W*W.sqrt()/(-C);d0=(jt*(-C)*W.sqrt()).recip();Q=wt*(-C)/W.sqrt()
     t=(Ball.endpoints(l,r)-root)*eps;tlim=hi(t)
     if isgerm:
         mu=row(rowroot['kap'][0]);invint=None
@@ -97,7 +96,9 @@ def half(data,side,nt=512):
             if j<0 or r>rows[j]['r']:raise ValueError('metric splitting')
             m=radial_fields(rows[j],l,r)
         z=coef(AF,i,m,gr[side],l,r,root,side,kg,l<nhi and r>nlo)
-        if qstart is None:qstart=z['q']
+        if qstart is None:
+            if l>lo(root) or r<hi(root):raise ValueError('initial density misses the exact root')
+            qstart=z['q']
         cells.append(z)
     htop=Ball(0.);hlow=Ball(0.);ex1=Ball(0.);ex0=Ball(0.);haInt=Ball(0.)
     local=[dict(dhi=0.,dlo=1e20,ahi=0.,ax=0.,mu=1e20) for _ in lv]
@@ -108,7 +109,7 @@ def half(data,side,nt=512):
                            hi(qstart)*hi(exp(htop))/lo(z['q'])*(1+1e-14))
         aa=z['a']/jac;dd=z['d']/jac
         # Rates without either singular square root; singular defect is integrated separately.
-        k=z['k'];sk=k.sqrt();ivW=1/(z['W']*z['W'].sqrt())
+        k=z['k'];sk=k.sqrt();ivW=(z['W']*z['W'].sqrt()).recip()
         V0=2*ivW;Vf=3*z['j']*mag(z['F'])*ivW/z['W']
         if z['isgerm']:
             # Integral across a subinterval of t^-1/2 is at most 2 sqrt(width).
@@ -122,7 +123,7 @@ def half(data,side,nt=512):
         e0diag=maxb(z['ga'],-z['gd']+z['lk'],z['lk'],Ball(0.))
         e0mean=(aa/mean).sqrt()
         # The inverse derivative is nonlocal; separate its two multiplication norms.
-        invd=1/(Ball(lo(dd)).sqrt()*3)
+        invd=(Ball(lo(dd)).sqrt()*3).recip()
         e0c=sk*(upp(e0mean*(1+V0*jac*mean))+upp(V0*jac*aa.sqrt())*invd)
         e0s=upp(Vf*jac*mean*e0mean)+upp(Vf*jac*aa.sqrt())*invd
         ex1+=(width*(e1diag+upp(e1couple))+invwidth*upp(e1sing))/2
@@ -138,7 +139,7 @@ def half(data,side,nt=512):
     # Perturbed curvature's signed log variation, charged only on the northern pulse.
     extra=Ball(.035347 if side else 0.)/2
     G1=exp(ex1+extra);G0=exp(ex0+extra)
-    strong=maxb(z['a']/omega,1/z['d'],z['k']/z['a']).sqrt()
+    strong=maxb(z['a']/omega,z['d'].recip(),z['k']/z['a']).sqrt()
     weak=maxb(z['a'],z['k']*z['d'],z['k']/(mean*jac)).sqrt()
     costs=[]
     for t0,la in zip(lv,local):
