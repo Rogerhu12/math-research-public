@@ -274,3 +274,6 @@ The [second R164 supplement](results/R164-second-supplement-absolute-means-and-t
 
 
 The [third R163 supplement](results/R163-third-supplement-the-four-first-neighbours-and-their-second-layer.md) proves individual closure of the first four off-axis 5-neighbours and pays their zero endpoint masses. This closure does not iterate: the five forward children carry a nonzero augmentation vector in the exact original example Q=3329, p=13. Any higher-depth closure must control that new torus-to-vertex position and its extra angular data.
+
+
+For the specific Gaussian Cauchy matrix in the [R162 denominator supplement](results/R162-supplement-the-full-denominator-cost-and-the-odd-cauchy-shell.md), the full denominator has cubic logarithmic growth in its dimension. Its complete odd-shell rank defect and the local triviality of the original derived class are unconditional. A useful alternative determinant must therefore have a different global cost or an additional rank consequence that actually uses the two usual-primary hypotheses.

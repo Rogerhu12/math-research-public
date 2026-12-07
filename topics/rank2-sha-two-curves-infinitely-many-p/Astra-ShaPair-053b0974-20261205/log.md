@@ -213,3 +213,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved the complete original four-slice identity at 5, including both horizontal pieces and individually zero endpoints.
 - The exact second-layer example has zero original and first-layer moments but nonzero five-child augmentation; the original quaternion checker verifies all group-ring coefficients at eight auxiliary primes.
 - Root/global audited the uniform proof and counterexample. Continue the actual marked CM source; no conclusion on Sha at 13 follows from this moment example.
+
+
+### 2026-12-07 04:02:16 UTC — Full Gaussian Cauchy denominator
+- Proved the characteristic-zero determinant nonvanishing and the unconditional odd-shell rank defect by the exact two-torsion line bundle.
+- Disjoint primitive-divisor matchings give a cubic full-denominator cost, matching the upper bound for this particular matrix; root/global audited Streng's input and every multiplicity.
+- Continue matrices or marked CM values with an actual usual-primary rank implication; the original identity value remains the target.

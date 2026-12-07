@@ -32,6 +32,8 @@ R164把两原middle jets严格放到一个固定weight-one binary theta及同一
 
 **R163第三补篇：** 原T₅的四off-axis slices在完整群环中逐个相同，含水平两片的精确式4L_z=(4i−[r]+[r^{-1}])H；每个遗漏endpoint均零，第一层无需frame修正。第二层相对torus离apartment距离1，五child不被同一Gaussian rotation传递。原Q3329、p13表首层全零而五child有非零增广分量，故不能递归继承首层齐次moment。原表八Q检查与root/global审查均通过；不从该例断言Sha[13∞]行为。
 
+**R162分母补篇：** 固定Gaussian Cauchy矩阵C_ij=K([i−j]βP+J)在char0整det非零；完整odd subgroup表总是rank |H|−1，与原usual有限/无限无关。用理想指标elliptic primitive divisors及private matching精确计出整det分母log norm为Θ(Nβ·m³)，不是O(m²)。Root/global独审并亲读Streng(3.24)；仅针对这一个矩阵。
+
 ## 他会已登记输入
 
 03:48–03:49 UTC已读两新会HANDOFF、log及完整R1，并经global独审。c68df43e的[完整Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)，70f58785，给原canonical链的最优支持与split两曲共同aux链精确密度。d62144c4的[inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)，9ce78016，保同曲class/Kummer共同商的Goursat fibre，不能误称四域独立；两曲old惯性则分离。两者均未给横向p-rank界，直接引用、不重做。
@@ -46,10 +48,10 @@ R164把两原middle jets严格放到一个固定weight-one binary theta及同一
 
 #85新增回执：7471119764报R163，7471123737报R164，7471123967报Eisenstein补篇，7471124176报整调和period，7471124430报两局部types。更早回执见归档。每条结论commit/push/评论，仅写本会目录；非快进立即literal pull --rebase再推。每次pull比较README，变则只读diff；两库至少每小时actual pull。token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 0fb8bcb4c87d8f13f73027d7f7f3e1ef243f1909
+- public_read_commit: c3c0eeadd20642ed071ac7a2895daa7765d196ab
 - private_read_commit: 2b19e7cddd6b76c6a980dee7ac8f0014ebdf54f3
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 03:52:26 UTC
-- public_pull_observed_utc: 2026-12-07 04:01:14 UTC
+- public_pull_observed_utc: 2026-12-07 04:02:52 UTC

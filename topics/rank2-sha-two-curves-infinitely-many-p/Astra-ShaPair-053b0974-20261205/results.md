@@ -384,3 +384,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R163 third supplement — The four first neighbours and the actual second layer
 
 [Proof](results/R163-third-supplement-the-four-first-neighbours-and-their-second-layer.md) and [original-table checker](scripts/brandt137-one-step-at-five.mjs) identify each of the four off-axis 5-neighbour group-ring measures, with both horizontal pieces and all endpoint values. Each first moment is i times the original moment. The second layer changes the torus-to-vertex position and introduces a genuine order-five augmentation space. At the exact Q=3329, p=13 negative ray all original and depth-one moments vanish, while the five forward child moments do not vanish separately. This rules out the proposed automatic iteration of the first-layer identity, while making no claim about the usual 13-primary group.
+
+
+### R162 supplement — The full denominator cost and the odd Cauchy shell
+
+[Proof](results/R162-supplement-the-full-denominator-cost-and-the-odd-cauchy-shell.md) computes a specific Gaussian Cauchy determinant without identifying its collision divisor with its full denominator. Riemann–Roch proves its characteristic-zero nonvanishing and the unconditional rank |H|−1 on any complete odd subgroup. Private primitive elliptic divisors give disjoint polar matchings and show that the logarithmic denominator grows as Θ(Nβ·m³) for each fixed β. The local original power condition is integrally strict even when the global class is nonzero. These facts account for the actual costs and limits of this proposed matrix; they do not exclude another matrix or prove the original horizontal nonvanishing.
