@@ -1,0 +1,76 @@
+name: Quartic material residual with the exact existing end data
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-quartic-wave-pilot-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r487-quartic-wave-pilot-e68-20261207
+  cancel-in-progress: false
+jobs:
+  proof:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        side: [0]
+        mode: [16,24]
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+      MODE: ${{ matrix.mode }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Price two new quartic trials on their complete material intervals
+        shell: bash
+        run: |
+          set -euo pipefail
+          notes=topics/visible-flex-exact-nearby/notes
+          src="$notes/r508_physical_material_integral"
+          data="$RUNNER_TEMP/positive"
+          waveDir="$RUNNER_TEMP/waves"
+          out="$RUNNER_TEMP/price"
+          mkdir -p "$data" "$waveDir" "$out"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          node "$src/directional_clock.mjs" "$data/meta.json" "$data/metric6.json" 6
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009714893/zip" > "$RUNNER_TEMP/clock.zip"
+          unzip -q "$RUNNER_TEMP/clock.zip" -d "$RUNNER_TEMP/clock"
+          clock=$(find "$RUNNER_TEMP/clock" -name metric.ndjson -type f -print -quit)
+          cp "$clock" "$data/metric.ndjson"
+          cp "$(dirname "$clock")/roots.json" "$data/roots.json"
+          python -c 'import numpy,scipy' || python -m pip install numpy scipy
+          python "$src/cap_corrected_material_traces.py" wave "$data" "$data" "$waveDir" --side "$CAP" --orders "$MODE" --keep-waves
+          wave="$waveDir/j$MODE-cut268-side$CAP.bin"
+          pilot="$notes/2026-12-07-e68bc6c3-amplitude-complete-material-pilot-receipt.json"
+          python "$src/quartic_material_wave.py" "$data" "$wave" "$RUNNER_TEMP/bubbles.npy" | tee "$out/bubbles.json"
+          python "$src/whole_material_wronskian.py" "$data" "$wave" "$pilot" "$out/body.json" --side "$CAP" --part 0 --parts 1 --cut 268 --nodes 2048 --bubbles "$RUNNER_TEMP/bubbles.npy"
+          cp "$waveDir/spec-$CAP.json" "$out/identities.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quartic-wave-${{ matrix.side }}-${{ matrix.mode }}
+          path: ${{ runner.temp }}/price
+          retention-days: 1
