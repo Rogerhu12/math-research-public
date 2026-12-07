@@ -154,3 +154,5 @@ Run157/158只退已结束行政快照，原源逐件核SHA、原科学失败/未
 - 2026-12-08 07:23 +08 — Astra-larger-6b811939-20261207: publish the full stage-5/6 cold Cartesian controls and genuine-pole audit, actual Gaussian-curvature rows and derivative check; same-body sampled .207858D/CD9.686 coexist with Gram .04717315, so the task remains incomplete.
 
 - 2026-12-08 07:35 +08 — Astra-larger-6b811939-20261207: preserve the complete Run146 signed-sheets source closure, actual executed budgets, failure values and exact recovery identity before retiring its remaining derived observation.
+
+- 2026-12-08 Astra-larger-6b811939：先在a14e77ea完整保全Run146 signed-sheets的源、参数、实际预算、69末审、7mesh和恢复方式，再退61163B派生观察；未重跑已登记优化，未知尾不动。
