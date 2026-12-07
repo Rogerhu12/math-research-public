@@ -4,6 +4,16 @@
 
 [全窗非零矩阵前完整缺口](GAPS-before-every-window-nonzero-20261205.md) 逐字保存所有旧缺口及全部归档链；本页压缩不撤销任何旧问题。当前须在固定秩至少二的曲线或固定有限族上证明无穷不同素数的**整个通常** $\Sha[p^\infty]$ 有限，不能以其它局部条件、相对群或有限数据替代。
 
+## R1250–R1252 的驯分歧层 Selmer 上界
+
+固定 $E_j:y^2=x^3+37^j$，$j=1,3$。对充分大的好惰性 $p$，令 $u_j$ 是下节平滑椭圆单位 $u_0$ 的原 CM 角色投影。在一阶分点域唯一的 $p$ 位，取其两个归一化局部对数 $x_j,y_j$，并令 $z_j=(x_j-(1+p)y_j)/p^2$。[R1250](results/R1250-three-global-tame-digits-and-the-coupled-fifth-local-digit.md) 证明 $z_j$ 整，通常主部无穷时，全局单位 $u_j$ 是 $p^3$ 倍。[R1252](results/R1252-an-exact-selmer-bound-from-the-native-tame-coordinates.md) 识别了有限局部 Kummer 条件，并给出通常剩余 Selmer 群的上界
+$$
+ \dim_{\mathbf F_p}\operatorname{Sel}_p(E_j/\mathbf Q)\le\min\{v_p(y_j),1+v_p(z_j)\}.
+$$
+因此，只须在无穷多个不同的好惰性 $p$ 上，各找到 $j\in\{1,3\}$ 使 $y_j\notin p^4\mathcal O$ 或 $z_j\notin p^3\mathcal O$。每个成功的素数给出相应曲线整个通常 $\Sha[p^\infty]$ 有限。固定秩零比较曲线的 $y_5$ 为单位，尚无跨角色等式把它的单位性传给两条原曲线。
+
+在 $p\equiv5\pmod{222}$ 上，[R1251](results/R1251-the-native-single-column-third-digit-and-its-exact-finite-recovery.md) 给出原权 $p$ 模形式在 $37$ 对应两条原标记上的投影。要算模 $p^k$ 的两投影，只须真宽六尖点处 $1\le n\le6p+4$ 且 $p\nmid n$ 的 Fourier 系数模 $p^k$。该有限恢复给出逐素数的第三位检验；尚未证明它在无穷多个素数上成功。全层二次导单位的另一充分条件见下节 R1249。
+
 ## R1248–R1249 与同一驯分歧层的单位
 
 [R1248](results/R1248-both-native-inert-tests-from-one-fixed-coleman-function.md) 把两条原曲线 $E_j:y^2=x^3+37^j$（$j=1,3$）的两个惰性判据都写为同一固定 Coleman 函数的有权泰勒系数。固定的是函数及其 $74$ 阶标记。取系数的次数随 $p$ 变化。已知标记处的函数值尚未决定这些高次系数。
