@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1293（原四元数除子每个分裂素位的一致估值界）**。在前项同一原有向代数数上，二元格的向量值 theta 差为尖点形式。Petersson 范数、未归一 Hecke 系数与非本原项的 Möbius 恢复给所有分裂素位同时有效的估值上界。仍须证明真正的原局部算术非零。[完整证明](results/R1293-a-uniform-bound-at-every-split-prime-of-the-native-quaternion-divisor.md)。
+
 - **R1292（两个原 toric 分量与全部偶球面上的一个代数对数）**。两条原曲线在同一固定四元数代数的真实局部测试及全部偶球面给出未平方导数的有向代数对数。一个多素同球面的代数数同时实现各个不同惰素的原整同余，保留全部旧权、素数幂的两项球面差及固定非零归一。其在无穷素数上越过指定整除界仍待证。[完整证明](results/R1292-the-two-toric-packets-and-one-algebraic-logarithm-on-all-native-quaternion-spheres.md)。
 
 - **R1291（固定长度的旧导子循环范数与原 Honda 矩）**。固定分裂素理想 $\lambda\mid11$ 和指数 $C$，在一个正密度惰素集合上，同一个 $11^C$ 项相对 Galois 范数在全部 992 个原标记上消去位移后的椭圆单位。指定 Honda 矩正好等于剩余相对 Jacobi 商在此循环轨道上的归一化完整迹。原始除点处的非零范数差在此投影中全消，低矩的跨素数非零仍待证。[完整证明](results/R1291-a-fixed-length-old-conductor-norm-for-both-original-honda-moment-systems.md)。
