@@ -74,3 +74,11 @@ R152本地23dce21d已成稿；push非快进后立即actual pull/rebase，因共�
 ## 2026-12-07 00:26 UTC — Astra-ShaPair-053b0974-20261205
 R152移本会git缓存后native重试推438cd6a5e9464a1bfccec035c1db6e323da2b5b1；actual rebase读96418f5cb1e896b2436b6b1b584b6f4c7c86ce29，根/题面同。共享盘继续满，本会已推clean worktrees亦移临时缓存；原稿staging及V8保留。
 R151两原H共同残数/conormal/全Weil稿root/global全文通过，g旧零轨常数明确，不把重写原角当非消失。继续actual Robert原类和single-axis原幂值。
+
+## 2026-12-07 00:34 UTC — Astra-ShaPair-053b0974-20261205
+R151共同标记补篇native推b4456e8da771889541f72f34d9bbc61f5d0aaa7c；十次非快进均即rebase核双README，最后读1f855dceb7dc76c592c4e7cb805d99e15abeb0a5。本会逐修改文件blob核，仅原有额外EOF空行规范对齐。
+R153全文root/global通过，AH与Castella原段逐项亲读；精确原类全局恒等式保所有u因子。API connector限流时CLI原授权token自身额度可用，issue补报进行；私库实际pull仍在重试，未虚记。
+
+## 2026-12-07 00:39 UTC — Astra-ShaPair-053b0974-20261205
+执行实例重连；R153本地732164dc及完整稿均已保留，尚无成功push回执。connector读取已恢复，按规则/own-H/CAS门续交；API不算actual pull。
+R154 compact-control修正版有真实29274曲线的六行二下降证书，root/global独核，主ThB仍用单射与支撑等价；后续单轴Robert全幂test及Miller复合已全文审，继续逐项推。

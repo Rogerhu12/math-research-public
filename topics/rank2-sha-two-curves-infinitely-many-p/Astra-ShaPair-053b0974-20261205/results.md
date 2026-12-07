@@ -283,3 +283,8 @@ R150 [exact Hsieh test and all dyadic factors](results/R150-supplement-the-exact
 
 R151 [both original tables, their common conormal and full Weil product](results/R151-supplement-the-two-original-tables-at-a-common-mark-and-their-weil-product.md) retains both complete Hamilton sources at the same two-torsion mark. The common highest residues become a fixed logarithmic differential after two Cartier applications, while their true conormal gives exactly the original angular label modulo μ4. Decoding the finite Gaussian alphabets before exponentiation yields a genuine integer-weighted Weil reciprocity identity. Every old zero orbit contributes the fixed rational constant (2^22·17/12)^4 in this calculation; its powers cancel by augmentation. The original variable angular quantity remains unevaluated.
 
+
+
+## R153 — The actual Robert class, original angular series and projected Kato class
+
+[R153](results/R153-the-original-angular-series-and-the-anticyclotomic-robert-class.md) identifies the actual twisted Robert class and original diagonal projection in one global CM Selmer module. Over the characteristic-zero augmentation DVR, c_a=uσ,p·T·Zσ with uσ,p a unit. The proof includes actual local base change, the full regulator ratio, the two independently normalized Katz branches and the global localization injection. Its derived specialization is uσ,p(0)T′(0)κσ,p. The identity retains all normalizations and works even when that derivative or class is zero. It provides no independent nonvanishing at varying p.

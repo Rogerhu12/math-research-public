@@ -169,3 +169,8 @@ R151已把每个真实137原最高角系数保frame/全部34分支搬到同一�
 
 [R151补篇](results/R151-supplement-the-two-original-tables-at-a-common-mark-and-their-weil-product.md)保全部原137/219权，把它们的同一T+ conormal识别为 [2^42 barδ73/u]，并付真正整数权Weil式。旧31/48零轨的完整norm贡献恰为固定常数，augmentation使它消去，剩余γ/α就是原angle。这个恒等式恢复原乘积，并未独立计算它；C²后的固定dlog也仍以原H作系数。
 
+
+
+## R153 的原Robert导类
+
+[R153](results/R153-the-original-angular-series-and-the-anticyclotomic-robert-class.md)已在真实global CM module证明 c_a=u·T·Z，u为augmentation处char0 unit；sp(c_a/S)=u(0)T′(0)κ。原Robert导类的独立非零会同时支付所需原ordinary导数与Kato特殊化，但这个导类自身仍需跨p非零。没有用compact Selmer特殊化满射，也没有把两regulator约定比或Katz约定比冒作固定跨p有理数。
