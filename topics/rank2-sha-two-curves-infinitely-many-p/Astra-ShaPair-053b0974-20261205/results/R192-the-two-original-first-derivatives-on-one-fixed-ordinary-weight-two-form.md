@@ -12,7 +12,7 @@ $
 where the derivatives on the left are in the R175 $T$ coordinate. The single weight-one $p$-adic input on the right is
 $
  D(q)=\sum_{p\nmid n}\frac1{2\log_p(1+p)}
- \sum_{\substack{N\mathfrak a=n\$\mathfrak a,\operatorname{cond}\eta)=1}}
+ \sum_{\substack{N\mathfrak a=n\\(\mathfrak a,\operatorname{cond}\eta)=1}}
  \eta(\mathfrak a)\log_p(\bar z_{\mathfrak a}/z_{\mathfrak a})q^n,\quad
  (z_{\mathfrak a})=\mathfrak a .                                                \tag{2}
 $

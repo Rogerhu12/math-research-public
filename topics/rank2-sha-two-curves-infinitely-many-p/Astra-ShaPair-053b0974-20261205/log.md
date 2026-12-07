@@ -685,3 +685,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - b631fa28 R1/H/log全文root核，δ与Mahler endpoint cancellation及O(s^(1/3)log s)真horizontal correction归先，不冒全局height/NV。
 - Actions47874103884/job146821069910两库actual pull17:04:45/17:06:35成功，完整SHA/log hash及三README同入H；全部旧H逐字归档。
 - R195第六83a15b9ef15f3c699ebf62d6a3df68d6db09af96已七文件exact及#85 7489730057；继续原指定class与有范围限制的SS cover入口。
+
+## 2026-12-07 17:14 UTC — restore two mathematical row separators
+- root读原式发现并精确还原R135 cases的4pt行分隔、R192 substack的理想互素条件；仅排版，后续delimiter转换跳过双反斜杠。
+- 2611.09192版本增查仍Nov6 v1，已登记的finite Sha/regulator/derived-log前件照旧；不重做旧文献结论。
+- 7c7eb1ff12884f911d8dc8b1b7806261a4719c5c五文件exact、#85 7489942288；研究继续实际首层与whole-primary非零。

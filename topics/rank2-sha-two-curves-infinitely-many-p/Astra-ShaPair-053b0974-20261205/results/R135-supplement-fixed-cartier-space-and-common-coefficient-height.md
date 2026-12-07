@@ -33,7 +33,7 @@ $$
  {\cal C}(F\omega)=
  \begin{cases}
  \displaystyle\omega\sum_{h=0}^{34} [X^{n+hQ}]\bigl((1-X)^{m/2}g(X)\bigr)X^h,
-                                                        &d=137,\$4pt]
+                                                        &d=137,\\[4pt]
  \displaystyle t\omega\sum_{h=0}^{54}[X^{n+hQ}]g(X)X^h,&d=219 .
  \end{cases}                                                               \tag{4}
 $$
