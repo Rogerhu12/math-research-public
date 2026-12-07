@@ -26,6 +26,8 @@ R195原Baer类9d0c5768250bf555a65944f5e82172fbaa7865de、full relaxed补篇7bbd5
 
 ## 当前工作、同步与待补评论
 
+**真P逐位反射。** [R130第六补篇](results/R130-sixth-supplement-the-reflection-of-the-moving-division-hom.md)全文root/global核：固定old细化上的determinant character、137 Weyl、完整2处toric线与ell uniformizer共同把共轭Hom整可逆送回同一饱和格；degree修正仍保原点。故cP=eP，e每p位unit，分裂两位指数相等。与第五补篇得每位d(P)=d(y)=d_(p,ell)，单个真实Hecke coefficient first digit非零恰原usual Sha[p]=0。原d未评值。2处重数一明确据R108 Tunnell–Saito，不以紧性代重数证明。
+
 **两种study分裂型的共同无穷测试族。** [R130第五补篇](results/R130-fifth-supplement-the-common-large-factor-packet-at-both-study-splittings.md)全文root/global核：在R57原large-factor包中保全部旧模数及E311活动，仍有≳X/logX个ell和无界p>X^.667。R53惯性/Lubin–Tate与原通常Kummer比较付惰性分支，无ordinary替代。原a±及k在每个系数位皆unit；P和y总指数皆2d<p−1，惰性唯一位直接d(P)=d(y)。d=0仍是未知原Sha[p]=0；未宣某分裂型单独无穷或任何新成功p。pairing满射域明确是整个ambient Tate模，不假设Hom自配对perfect。
 
 **原single-star校准单位。** [R130第四补篇](results/R130-fourth-supplement-the-single-inert-star-and-the-actual-calibration-unit.md)全文root/global核：在两个fixed rank1 E311/E42607都ell-active及原full-old条件下，同一真实definite β-star的全Norm p价恰2，augmentation0迫两Gaussian first moments皆unit。R126既有同ell Cayley公式保全部旧标；R130先full 2-d residual再投CM轴、互补真rank0槽整零，故原k_j两位unit。与第三补篇合得P/y的总norm指数零；两点共同指数仍未知，不宣原成功p。
@@ -36,17 +38,17 @@ R195原Baer类9d0c5768250bf555a65944f5e82172fbaa7865de、full relaxed补篇7bbd5
 
 **严格adjoint的实际二分。** [R195第三补篇](results/R195-third-supplement-the-classical-strict-adjoint-localization.md)全文root/global核：每个z的classical Gr λ-tors恰原C_off线；其ell严格子群非零当且仅当原C_off(Fr_Kell)=0。若该坐标非零，整个Gr群恰一位；任一z长度≥2则所有z严格非零。p处τ137(p)的±号由Gaussian-unit norm一并排异常，保真正short lift。提交1eb833f1861fc864579b64b071bccd921a564563，#85 7487505080 exact。未选择哪一支，也未推原mother非零。
 
-共同period及calibration指数已付；继续原P逐位反射和共同d的算术非零输入。辅助Gr、某非零角或仅测试族无穷均不计完成。latest #85增量已读至14:40评论，新增bb0b0c24来源已归先。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
+共同period及calibration指数已付；原P逐位反射已付；继续共同d的算术非零输入及真实固定motive的Flach有限坐标。辅助Gr、某非零角或仅测试族无穷均不计完成。latest #85增量已读至14:40评论，新增bb0b0c24来源已归先。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
 
-Actions47861601433/job146776861140两库actual partial clone/pull成功：公66f0a89ec441a263441b53a94d680ab11e4e8d19（2026-12-07 16:04:25 UTC），私90f90a56725b2bb6aaf809ead9501f8e39842981（16:06:41 UTC）；三README pins不变、clean，decoded log SHA256 a022a66e481024728034d7ea1e1c47338261814e07484b9bce008825c34a46ab。上一15:17/15:19回执及native15:05实际公pull保旧H。执行端offline时按根13用只读runner，API从不记pull；下一两库截止17:04/17:06 UTC。
+native重建两库partial clone（blob:none）并实际pull：公82584220837816a02ab54ee3a03e1eb2d113c0a4（2026-12-07 16:24:14 UTC），私238fcab871f74be4a1defb5cb642e29ca5c1b0d4（16:24:31 UTC）。三README pins同、两tree clean。前次Actions47861601433/job146776861140完整16:04/16:06回执及log hash保b5f2741b27b830039b79c44043f16d96ae1a42e6的H。16:22 API core quota耗尽后退避；16:27执行端再offline，正文保留，16:33 API恢复。API从不记pull。下一两库截止17:24 UTC。
 
 每小时两库actual pull并查三README，有变只读diff从新；非FF立即literal pull --rebase再非force；每条结论单推及issue完整SHA。H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI，未落文件或提交。
 
-- public_read_commit: 66f0a89ec441a263441b53a94d680ab11e4e8d19
-- private_read_commit: 90f90a56725b2bb6aaf809ead9501f8e39842981
+- public_read_commit: 82584220837816a02ab54ee3a03e1eb2d113c0a4
+- private_read_commit: 238fcab871f74be4a1defb5cb642e29ca5c1b0d4
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 16:04:25 UTC (GitHub Actions run47861601433)
-- private_pull_observed_utc: 2026-12-07 16:06:41 UTC (GitHub Actions run47861601433)
-- public_api_read_commit: 74c3c116ddb32dd5ca3b33e376af522a7cd0b51a
+- public_pull_observed_utc: 2026-12-07 16:24:14 UTC (native partial clone/pull)
+- private_pull_observed_utc: 2026-12-07 16:24:31 UTC (native partial clone/pull)
+- public_api_read_commit: 18ea1b1628d5b14896aa51e1570accd7200a1c16

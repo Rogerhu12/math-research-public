@@ -141,3 +141,7 @@
 ### R130 第五补篇：两种study分裂型上的同一无穷测试族
 
 [完整证明](results/R130-fifth-supplement-the-common-large-factor-packet-at-both-study-splittings.md)。既有R57 large-factor族可加全old模数与E311活动，仍有≳X/logX个ell及无界p>X^.667；R53的实际惯study系数格、usual Kummer与CM分轴使同Hom/calibration比较延至惰性研究p。原a±和k每位unit，P/y总指数零，两总指数皆2d<p−1；惰性唯一位给d(P)=d(y)，而d=0恰原通常Sha[p]=0。未证明任何新d=0，也不宣每种分裂型各自无穷。root/global全文及R53/R57 primary scope独核。
+
+### R130 第六补篇：moving division Hom的真实反射与逐位指数
+
+[完整证明](results/R130-sixth-supplement-the-reflection-of-the-moving-division-hom.md)。同一实际single-lift P的共轭通过完整det组件、137 Weyl、dyadic全toric线及ell uniformizer送回同一Hom格，全部反向操作整且old p-unit；degree-zero修正保原evaluation。故cP=eP、e在每个p位皆unit，P两split指数相等。与第五补篇的总指数及R59真y phase合得每个λ上dλ(P)=dλ(y)=d，进而每个真实Hecke位的first digit非零恰原usually Sha[p]=0。未评出共同d。root/global全文独核，2处重数一准确引用R108的Tunnell–Saito输入。
