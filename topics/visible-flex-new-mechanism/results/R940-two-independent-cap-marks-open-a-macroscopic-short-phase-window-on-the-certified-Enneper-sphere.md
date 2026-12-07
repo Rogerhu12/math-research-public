@@ -35,4 +35,34 @@ Use $s=0.25$ and $r=0.435$. For the first pair $d<0.89626$ and $b>0.88797$, givi
 
 ## Directed local checks on the isolated marks
 
-For each of the four material IDs the continuous initial defining field has a unique transverse zero on a specified rational segment. The endpoint values have opposite signs and the directional derivative has a positive lower bound. An independent allowance of $3\times10^{-6}$ is included for relative smoothing of the initial position and normal. This gives conditional marked displacement bounds greater than $1.50579$ and $1.42891$ if the released full motion realizes the same endpoint positions. For each isolated pair the opposite and ordinary rolling tests against the complete analytic hard disk passed for all $0.05\le t\le 0.30$. The mutual rolling tests passed at every time from $0$ to $0.30$. For three marks the first hard interval is being refined. The geodesic contradiction above accounts for the stronger restriction imposed by a complete surface. [Exact initial transverse brackets](../scripts/r940_certify_the_actual_initial_free_marks_and_their_outward_normals_on_the_continuous_Enneper_cap.cpp) · [Continuous rolling tests](https://github.com/Rogerhu12/math-research-public/actions/runs/47825708307)
+For each of the four material IDs the continuous initial defining field has a unique transverse zero on a specified rational segment. The endpoint values have opposite signs and the directional derivative has a positive lower bound. An independent allowance of $3\times10^{-6}$ is included for relative smoothing of the initial position and normal. This gives conditional marked displacement bounds greater than $1.50579$ and $1.42891$ if the released full motion realizes the same endpoint positions. For each isolated pair the opposite and ordinary rolling tests against the complete analytic hard disk passed for all $0.05\le t\le 0.30$. The mutual rolling tests passed at every time from $0$ to $0.30$. A separate computation refined the full continuous hard-source distances at four exact dual points. The four initial normal brackets then sufficed on the entire first time interval as well. All six signed rolling orders hold for both proposed pairs throughout the full time interval and over the entire native hard disk. [Refined initial directions and complete first intervals](https://github.com/Rogerhu12/math-research-public/actions/runs/47827182186). The geodesic contradiction above accounts for the stronger restriction imposed by a complete surface. [Exact initial transverse brackets](../scripts/r940_certify_the_actual_initial_free_marks_and_their_outward_normals_on_the_continuous_Enneper_cap.cpp) · [Continuous rolling tests](https://github.com/Rogerhu12/math-research-public/actions/runs/47825708307)
+
+## The old terminal coordinates exclude every possible normal
+
+A search over directions is unnecessary for this conclusion. At a terminal mark $P$, let $v=P-H$ for a true native hard point $H$ with outward unit normal $m$. If $n$ is the unknown unit normal at $P$, the two opposite rolling-center inequalities imply, for each sign $\sigma$,
+$$
+ (2r\sigma v-2r^2m)\cdot n
+ \le |v|^2-2r^2-2r\sigma(v\cdot m).
+$$
+Write the selected rows as $a_i\cdot n\le b_i$. For any nonnegative weights, the support bound in direction $e$ is
+$$
+ e\cdot n\le\sum_i\lambda_i b_i+
+ \left|e-\sum_i\lambda_i a_i\right|.
+$$
+Two rows suffice for $e=Q-P$ and two for $e=P-Q$ at each chosen terminal mark. The calculation uses native radii $1.075 i/12$, physical angular argument $j\pi/64$, the actual world rotation through $-0.30$, and decimal rational multipliers. It computes trigonometric values with outward-rounded integer arithmetic and a Machin enclosure of $\pi$.
+
+Even with $r=0.434$, the resulting upper bound on the arrival distance is $0.798241$ using the first point of the first pair and $0.854984$ using the second point of the second pair. Both are strictly below $2r=0.868$. The calculation also allows both terminal coordinates to vary independently in closed Euclidean balls of radius $\eta$. For each hard row the right side increases by at most $(2|v|+4r)\eta+\eta^2$, and the objective direction changes by at most $2\eta$. The first pair remains excluded for $\eta=0.017$ and the second for $\eta=0.003$. Their corresponding distance upper bounds are $0.866723$ and $0.866145$. These are obstructions to the chosen endpoint neighborhoods and the prescribed native disk motion. [Exact four-point certificates and all multipliers](../scripts/r940_enclose_every_possible_terminal_normal_of_the_two_proposed_free_material_pairs_with_four_true_hard_contacts.mjs)
+
+## Independent changes to positions and tangent planes
+
+Both pairs admit alternative endpoint coordinates on the numerical material graph. The new calculation varied the two world positions and two unit normals independently. It maintained both signs of the rolling balls, the measured upper path lengths, the reach-induced lower chords, and a sufficient test that two prescribed launch directions cannot force a short chord using only a curvature bound and the available lengths. The latter test permits the two comparison arcs to turn away from a common separating plane. For an unrestricted time budget its sufficient condition is
+$$
+ \max_{\sigma,\omega=\pm1}|Q-P+r(\sigma n_P+\omega n_Q)|\ge4r.
+$$
+For a limited budget $A$, set $w=(Q-P)/|Q-P|$. If a starting normal is $n$, the largest possible incursion toward the plane by an arc that turns away as fast as permitted is
+$$
+ h_n(s)=r\left[\sin\!\left(\min\left\{\frac\pi2,\arcsin |w\cdot n|+\frac{s}{r}\right\}\right)-|w\cdot n|\right].
+$$
+A second sufficient condition is $|Q-P|-\max_{s+t\le A}(h_{n_P}(s)+h_{n_Q}(t))\ge2r$. The maximum is obtained by equalizing the slopes until one of the available durations has been exhausted. Each pair can have its own supporting direction. These conditions describe a comparison test on two individual arcs.
+
+The searches on the two pairs retained positive sampled margins near $0.008$ against 448 native hard labels at seven times. Each gave a single-pair marked lower bound near $1.324$. The subsequent updates to the estimated material distance lower bounds reached $0.0102$ and $0.0115$, respectively, which calls for an independent check on the final fields. Archives 16064410296 and 16063563424 contain the complete registered trajectories, including every final position and direction. [Released material placements](https://github.com/Rogerhu12/math-research-public/actions/runs/47828818345)
