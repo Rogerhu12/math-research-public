@@ -149,3 +149,5 @@
 ### R126 补篇：惰性研究p的一枚第二Frobenius
 
 [完整证明](results/R126-supplement-a-single-second-frobenius-at-inert-study-primes.md)。保原two-star系数及R126 finite/singular identity。在R130实际共同包上，d=0的strict D与relaxed reference各为Fp²线，semilinear conjugation使每块Fr²读数为t+a t^p（Fp秩1）；两不同Fp不可约块独立，条件相对density恰(1−1/p)²。d>0原mother零，完整old progression所有第二系数零。未产生非零第一mother；不是无限成功p结论。root精确重建author blob并全文核，旧split cases一处排版修复。
+
+- [R195 fifth supplement: the exact supersingular square sum for the finite quartic Flach coordinate](results/R195-fifth-supplement-the-supersingular-square-sum-for-the-quartic-flach-class.md). The two actual adjoint maps vanish exactly when the full Frobenius-plus square sum vanishes. Both vectors are nonzero; no self-pairing nonvanishing or original-mother identification is asserted.

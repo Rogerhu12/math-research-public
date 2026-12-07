@@ -59,3 +59,5 @@ R193把原B及两原辅助角J置入一张真实Q²退化Fourier矩阵，mixed m
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。
 
 各局部前件、已有固定素数和辅助证书、旧路线的具体适用范围保存在[上一版逐项清单](https://github.com/Rogerhu12/math-research-public/blob/eb304214bf87b3721e783e477d56700d95b34ea2/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/GAPS.md)、[截至 R154 的归档](notes/gaps-through-R154-20261207.md)及[截至 R175 的交接](notes/handoff-through-R175-common-primitive-tangent-20261207.md)。
+
+- R195 finite coordinate: the exact full supersingular square sum is proved in the fifth supplement, but its nonvanishing and its connection with the original Kummer mother remain unproved. A nonzero vector over a finite field does not imply a nonzero norm.

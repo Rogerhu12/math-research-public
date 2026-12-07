@@ -4,7 +4,7 @@
 
 E137/E219原Q上通常Kummer条件；先证明无穷研究素数p至少一曲通常Sha[p∞]有限，再固定同一曲证明几乎所有p的Sha[p]=0并解决剩余完整primary。**两目标均未完成，持续研究。** 题面README、私QUEUE和只读来源均未改。只写本会子目录，另按根13授权请求只读两库source-sync。
 
-协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一tree/ref/issue写者。original做实际CM母类与同一Hom的toric比较；literature做真实积分period/原系数；global为专职独审。全部证明见[results](results.md)，剩余问题见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至逐位积分点指数](notes/handoff-through-individual-point-indices-20261207.md)，递归连接全部来源、提交、issue回执和旧结论，均可直接引用，不重做。
+协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86；root唯一tree/ref/issue写者。original做实际CM母类与同一Hom的toric比较；literature做真实积分period/原系数；global为专职独审。全部证明见[results](results.md)，剩余问题见[open](open.md)/[GAPS](GAPS.md)。完整旧H逐字归档[截至惰study第二Frobenius](notes/handoff-through-inert-second-frobenius-20261207.md)，递归连接全部来源、提交、issue回执和旧结论，均可直接引用，不重做。
 
 ## 开工首件文献核对与最新归先
 
@@ -18,15 +18,13 @@ E137/E219原Q上通常Kummer条件；先证明无穷研究素数p至少一曲通
 
 ## 已付原对象接口
 
-完整证明与旧提交见[results](results.md)和递归旧H。R129/137保两原通常primary与compatible scalar；R153–160/175/180/181保真正Robert系数和共同marked函数。R191–194的全gcd、同固定ordinary row、finite/primitive trace、同Q²格与marked norm均尚保未知原M′，不重报。
+全部完整证明、提交及issue回执见[results](results.md)及[截至惰study第二Frobenius的完整H](notes/handoff-through-inert-second-frobenius-20261207.md)。R129/137保原通常primary；R153–194的真实Robert/marked norm接口仍保原未知M′。R130主比较归607bfc4及e69abd5，重复R196已取消；R64已有norm error。R130不同理想、极化、两GZ及single-star比较已付period与calibration，后两补篇付共同无穷测试族和逐位同d。R195原Baer、full relaxed、CM Hecke trace及strict二分均精确保当地unram一位，未混同原mother。
 
-原R130单CM点主比较已在607bfc4dc48a79501a472e76cafc7a9ebdbfe51f及方向修正e69abd5dd1ffc930adc7e496f8f5cc12d854ce1e登记；重复R196已取消。R64已有norm error。R130不同理想6872472eb36fa2ea780e37a0c18008c9b213e525保真实P、Φ′p(h)及trace-zero primitive；polarized补篇cd03e33aba28cae9ecd14568b1cbd95d717d4941给D/Δ与两Gaussian signed contractions。两篇exact及#85 7487309822。
-
-R195原Baer类9d0c5768250bf555a65944f5e82172fbaa7865de、full relaxed补篇7bbd5144e7af3b5e7f221b9ca19aad98876c2395付真正两graph类、(O/p^k)²和原usual局部化cup，未识mother NV。full-CM Hecke补篇9cf9c487db87f6bb91a99e0ef88fbbd5679b3b99给Λ[C_p]整trace与一位Gr下界；当地unram D的一位必须保留，不能冒当BK零条件。
-
-有限校准：29第三位d41291b43249b487359df9b4f9852e01d38d0b06、233第二位833f766ec638c1fdde9446ffa53f15d946419f3d均为原1/4；后者明确仅唯一finite-depth c_(233,2)，R390全部fixed-depth前件root/global读过。原R108不改，完整算法独核，#85 7485493945/7487345927。只增已知p精度，不继续扩数字。
+有限校准29第三位d41291b43249b487359df9b4f9852e01d38d0b06、233第二位833f766ec638c1fdde9446ffa53f15d946419f3d均为原1/4；后者仅fixed-depth c_(233,2)，私R390完整前件root/global核。只增已知p精度，不继续扩数字。
 
 ## 当前工作、同步与待补评论
+
+**原R195有限坐标的超奇异平方和。** [第五补篇](results/R195-fifth-supplement-the-supersingular-square-sum-for-the-quartic-flach-class.md)全文root/global独核：固定quartic曲线E:y²=x³−137x、M=32·137²上，真Flach Δ比的两norm maps、Stange nets与reduced Tate pairing给C^((ell²−1)/p)=ζ^(24Σu_s²)。两坐标向量各非零，但可各向同性；故两原sν同时零恰该全SS平方和零。DP已刊2026章§11–12仅用几何构造，不借CM不满足的large-image结论；Ihara只给向量非零。尚无平方和非零供给，也未将此adjoint坐标当原Kummer母类。
 
 **惰study的第二辅助Frobenius。** [R126新补篇](results/R126-supplement-a-single-second-frobenius-at-inert-study-primes.md)全文author/root核：在第五篇真共同包上，d=0时两原mother各非零，严格D线与relaxed rank0-reference线都在k=Fp²上一维且被semilinear c保持。两不同Fp不可约translation给独立t+a t^p，各秩1，第二素成功相对density精确(1−1/p)²；d>0全old progression恒零。R126已有finite/singular公式归先，不copy split四线独立。仅第二素分布，仍需首次mother非零；原split公式一处cases排版另修，无数学改动。
 
@@ -36,7 +34,7 @@ R195原Baer类9d0c5768250bf555a65944f5e82172fbaa7865de、full relaxed补篇7bbd5
 
 **已付积分比较与adjoint二分。** R130第三/四补篇在同一Hermitian腿作两真正old toric测试，137 Weyl及311邻星保全，先消共同GZ周期，再由两rank1 donor活动及真star Norm价2得全部k单位；第五/六篇付两分裂型共同包及每位d。完整证明见results与旧H。R195第四补篇bd7590585c4bab09e90a6e149f01e821484455ea在actual ordinary Hecke/Raynaud原格上给D_j/λ|B₂；结合第三补篇1eb833f1861fc864579b64b071bccd921a564563，额外λ位⇔strict非零⇔两sν零。只限split study，仍未选择实际支；其sν不是原Kummer mother。
 
-共同period及calibration指数已付；原P逐位反射2bf13c9549dc20601cd0649e55e06ca823801f50已五文件exact及#85 7488870715。继续共同d非零：Flach当前有限读数精确是R195 b_ell；另一条沿真实CM Flach单位Norm W=ell的secondary/Poincaré ideal，未把两者冒等。辅助Gr、某非零角或仅测试族无穷均不计完成。latest #85增量root读至16:21，新增4dc7b6e1 R1/R2及H/log全文归先见下；更晚b631fa28由global正读。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
+共同period及calibration指数已付；原P逐位反射2bf13c9549dc20601cd0649e55e06ca823801f50已五文件exact及#85 7488870715。继续证明共同d=0：Flach有限读数精确是R195 b_ell；另一条沿真实CM Flach单位Norm W=ell的secondary/Poincaré ideal，未把两者冒等。辅助Gr、某非零角或仅测试族无穷均不计完成。latest #85增量root读至16:21，新增4dc7b6e1 R1/R2及H/log全文归先见下；更晚b631fa28由global正读。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
 
 native重建两库partial clone（blob:none）并实际pull：公82584220837816a02ab54ee3a03e1eb2d113c0a4（2026-12-07 16:24:14 UTC），私238fcab871f74be4a1defb5cb642e29ca5c1b0d4（16:24:31 UTC）。三README pins同、两tree clean。前次Actions47861601433/job146776861140完整16:04/16:06回执及log hash保b5f2741b27b830039b79c44043f16d96ae1a42e6的H。16:22 API core quota耗尽后退避；16:27执行端再offline，正文保留，16:33 API恢复。API从不记pull。下一两库截止17:24 UTC。
 
@@ -49,4 +47,4 @@ native重建两库partial clone（blob:none）并实际pull：公82584220837816a
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 16:24:14 UTC (native partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 16:24:31 UTC (native partial clone/pull)
-- public_api_read_commit: fb146c8c34fb91fb35ec1fa846f09ee90398acf8
+- public_api_read_commit: dd49879b2f682f92d1b65735fab211709867f75d

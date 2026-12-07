@@ -133,3 +133,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The second auxiliary prime at either study splitting
 
 [The inert-study Frobenius calculation](results/R126-supplement-a-single-second-frobenius-at-inert-study-primes.md) now gives the same exact conditional relative density $(1-1/p)^2$ as the old split calculation. On the actual common packet it is positive exactly when the original first mother is nonzero, equivalently when d=0. The semilinear trace argument does not create a nonzero first mother. Continue the actual common-index arithmetic, including the precisely identified adjoint Flach coordinate and the distinct original Kummer/secondary comparison.
+
+## The actual finite Flach coordinate
+
+[The supersingular square-sum formula](results/R195-fifth-supplement-the-supersingular-square-sum-for-the-quartic-flach-class.md) identifies the R195 adjoint obstruction with the self-pairing of the actual supersingular reduction vector of a fixed quartic elliptic parametrization. Ihara supplies a nonzero vector, while its self-pairing may vanish in the residue field. The required arithmetic must now decide that self-pairing on enough auxiliary/study primes and relate the conclusion to the original Kummer common index; neither step follows just from the formula.
