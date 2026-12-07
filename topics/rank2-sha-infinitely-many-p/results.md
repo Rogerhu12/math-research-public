@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1303（两次 Cartier 返回固定权二空间）**。全原有理分量的超奇留数在二次有限域上定义。两步 Cartier 消除所有简单极，所得固定 tame 权二形式的原 Gram 行给原导数第一位。其 Sturm 检验使用真两列格系数。[完整证明](results/R1303-two-cartier-steps-return-the-original-cubic-derivative-to-weight-two.md)。
+
 - **R1302（Cartier 与一级尖点的超奇配对）**。一次带权 Cartier 将原超奇和入权二倍惰素的真形式。Baker 的 Hasse 导数恒等式与全局留数将其化为一级模曲线单一尖点的有限系数。[完整证明](results/R1302-cartier-and-a-single-level-one-cusp-for-the-supersingular-pairing.md)。
 
 - **R1301（一个最高 Hasse 极读取原立方导数）**。完整 dyadic harmonic 的整提升与对偶化迹给单极的整估值。原导数的第一位等于全部超奇点的最高极系数有序和，保留 [p+1]、分歧和原 Néron 归一。[完整证明](results/R1301-the-original-cubic-derivative-in-a-single-supersingular-hasse-pole.md)。

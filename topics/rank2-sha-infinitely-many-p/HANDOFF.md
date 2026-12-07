@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1302。此前原公式、执行史及完整交接逐字保存在[截至 R1301 的交接](notes/2026-12-07-handoff-through-r1301.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1303。此前原公式、执行史及完整交接逐字保存在[截至 R1302 的交接](notes/2026-12-07-handoff-through-r1302.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -15,10 +15,6 @@ R1276 的 $Q(s)$ 与倒数变换各给 248 非挠点且两组不交。R1277 由�
 ## 完整二阶类
 
 R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278 对两个秩二模型给真实惰性混合高度与 signed 二阶数门；R1279 保留 Weil 纤维的运动系数与逆圆分扭。R1280–R1285 的原立方杯积、固定域模单位及 Bianchi 读数见逐字归档；固定供体非零仍须转到原 signed 投影。
-
-## R1298 原立方导数等于固定椭圆曲线的一个留数
-
-用有理 Gram 行把固定旧模曲线的全部原微分推至秩一曲线，所有超奇处经 [p+1] 落到原点。原立方二次门由该处的一个指定留数读取，含原 p 依赖权一切向的归一。[完整证明](results/R1298-the-original-cubic-derivative-as-one-residue-on-a-fixed-elliptic-curve.md)。
 
 ## R1299 原两张 Heegner 映射全部正权系数的整格与共同余数
 
@@ -36,12 +32,14 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 一次带权 Cartier 将原超奇和入权二倍惰素的真形式。Baker 的 Hasse 导数恒等式与全局留数将其化为一级模曲线单一尖点的有限系数。[完整证明](results/R1302-cartier-and-a-single-level-one-cusp-for-the-supersingular-pairing.md)。
 
+## R1303 两次 Cartier 返回固定权二空间
+
+全原有理分量的超奇留数在二次有限域上定义。两步 Cartier 消除所有简单极，所得固定 tame 权二形式的原 Gram 行给原导数第一位。其 Sturm 检验使用真两列格系数。[完整证明](results/R1303-two-cartier-steps-return-the-original-cubic-derivative-to-weight-two.md)。
+
 ## 最近实际同步
 
 先前实际同步的完整逐次回执见页首归档。
 
-补充实际同步：2026-12-07 23:25:07 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **8e4a4862bd817ef901039f0af910271f655fa63e**，相对d70a0b94两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 23:31:22 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
-
 补充实际同步：2026-12-07 23:32:14 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a**，相对e71a6cf1两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:33:51 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **571cecc13ea0f86b4e64930579ba12e27a49419e**，相对e71a6cf1两README diff空。非快进时立即rebase重试。
