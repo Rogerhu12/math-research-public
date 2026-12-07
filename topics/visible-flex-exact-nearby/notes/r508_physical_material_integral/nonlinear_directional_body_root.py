@@ -43,7 +43,7 @@ def correction(side):
                       for k,f in enumerate(row)) for l,row in enumerate(jets)]
     return change
 
-def observe(z,rows,side,n):
+def observe(z,rows,side,n,field_changes=correction):
     rr=rows[side][0];root=Ball.endpoints(*rr['root'])
     shift=rr['rootShift']+2e-14;newroot=out(root+Ball(0.,shift))
     current=metric_row(rows,side,newroot,True);ct=metric_row(rows,side,newroot,False)
@@ -52,9 +52,9 @@ def observe(z,rows,side,n):
     result=np.zeros(6)
     for j in range(0,n,128):
         i=np.arange(j,min(n,j+128))
-        G,b,m=projected(current,trace,z,side,i,n,tables,tube,(0.,T0),perturb=correction(side))
+        G,b,m=projected(current,trace,z,side,i,n,tables,tube,(0.,T0),perturb=field_changes(side))
         Go,_,_,fo,_=projected(reference,trace,z,side,i,n,tables,ang,(0.,0.),details=True)
-        _,_,_,fn,_=projected(ct,trace,z,side,i,n,tables,ang,(0.,0.),perturb=correction(side),details=True)
+        _,_,_,fn,_=projected(ct,trace,z,side,i,n,tables,ang,(0.,0.),perturb=field_changes(side),details=True)
         M=float(np.max(m.mag()));B=float(np.max(b.mag()))
         if B>4 or M*T0>.1:raise ValueError('initial tube')
         E=np.sqrt(T0)*(np.max((G-Go).mag())+M*T0/(1-M*T0)*np.max(G.mag()))
