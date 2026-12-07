@@ -1,0 +1,16 @@
+{
+  "schema": "H020_fixed_sync_measured_270_and_its_loading_and_unloading_neighbors_4f20805d",
+  "source": {
+    "commit": "d16e0a3e97b0cae0e7da33890d7ef7452227db31",
+    "path": "results/runs/47746826409/extension-1-read-H020-fixed-sync-275-and-local-unloading-265-from-measured-270/output/H020_fixed_sync_270_and_its_outgoing_275_and_local_unloading_265.json",
+    "bytes": 60962,
+    "sha256": "4ea65045fe7610a87cbbd0caa998e6869412d59b9c06222db86e976c5576f90f"
+  },
+  "parent": {
+    "commit": "d16e0a3e97b0cae0e7da33890d7ef7452227db31",
+    "path": "results/contact_H020_fixed_sync_out270_actual632_penalty256_received_4f20805d.json",
+    "bytes": 37904,
+    "sha256": "04efc5e27961688643f935baa0989604ff22419c6482126f80518e6e4257d00d"
+  },
+  "result": "results/source_receipts/H020_fixed_sync_measured_270_and_its_loading_and_unloading_neighbors_4f20805d.json"
+}
