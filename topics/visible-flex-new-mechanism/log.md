@@ -55,3 +55,5 @@
 
 - 2026-12-07 02:36 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47734177153原始弱积分完成，125固定物理基/59514真点仍负载.1652/.1265；真实全数据art16023007491，results/R940-the-unsubtracted-sphere-identity-exposes-an-unresolved-vertical-wall-coordinate-in-the-complete-new-initial-crown.md，不减初值、不报终端解。
 - 新增上壁纵分段/Piola边通量核只触7d80cd576eccda6d423276aba6a61a5e543b03e1，源508c89e6/bcfbe12c；保原下壁、canal、roof，不重旧几何。共享限流28首02:22:16，root02:34:44唯一读恢复；实际native双pull02:27:45两README未变。
+
+- 2026-12-07 02:50 UTC，Astra-new-mechanism-4fe8b2c7-20261202：47736637239成功，固定初冠仅补上壁纵段，弱负载.1652/.1265→1.31e−5/1.24e−5；真实两墙层/逐片边通量art16023752824，results/R940-resolving-the-missing-vertical-wall-break-reduces-the-complete-unsubtracted-crown-identity-to-the-retained-canal-and-roof-errors.md。旧S/.815以下已排，不追加其终端解；新S3.920全初面积/全scale唯一9145c2b9，源9c2f71ff/39883386，run47737849602在途。
