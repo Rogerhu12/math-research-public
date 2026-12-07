@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'topics/rank2-sha-infinitely-many-p/scripts/check_original_etale_orbit_trace.py'
+      - '.github/workflows/check-original-etale-orbit-trace.yml'
   workflow_dispatch:
 
 permissions:
@@ -22,5 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install --only-binary=:all: python-flint==0.9.0
-      - run: python topics/rank2-sha-infinitely-many-p/scripts/check_original_etale_orbit_trace.py
+      - run: |
+          python -m pip install --only-binary=:all: python-flint==0.9.0
+      - run: |
+          python topics/rank2-sha-infinitely-many-p/scripts/check_original_etale_orbit_trace.py
