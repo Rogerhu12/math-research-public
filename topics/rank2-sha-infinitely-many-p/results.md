@@ -4,6 +4,7 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1279（高斯原二阶杯积在一条完整 Weil 纤维的转移式）**。保留两原导子、两移动角、真实二项式权、逆圆分扭与全部余限制；每个精度均等于一个指定的全局符号。与 R1278 联合给整个通常主部的非零测试，尚须无穷素数的非零。[完整证明](results/R1279-the-complete-gaussian-second-coefficient-on-one-transferred-weil-fibre.md)。
 - **R1278（两条 CM 曲线惰性混合高度与整个通常主部的双向判据）**。$E_{37^3}$ 与 $C_{34}$ 有理秩恰二。固定两点在每个充分大好惰素处给非零混合高度、可逆二阶子块及两个简单初等因子；原 signed 二阶系数非零当且仅当整个通常主部有限。无穷素数的非零仍开。[完整证明](results/R1278-the-inert-mixed-height-and-exact-signed-order-two-for-two-cm-curves.md)。
 - **R1277（两条原 corank 行的完整 Coleman 对数矩）**。全部有限 Taylor 阶在同一真实首壳作 Coleman 积分；写出含共同形式单位的精确换算，正、负两行分别保留 $d\tau/\tau,d\tau$。坏通常主部分别须前三、前四个矩在特征零同时消失。原固定 Jacobi heat 输入与水平标架均已识别；指定矩的跨素数非零仍未证。[完整证明](results/R1277-the-honda-corank-rows-as-complete-systems-of-coleman-logarithmic-moments.md)。
 - **R1276（原两 Jacobi 除子及全部 248 个非挠零点）**。固定 $-28$ 曲线上，完整两原标记由一个有理 $124$ 次多项式及其倒数变换给出。两个 CM 方向的真实 Miller 推导、整插值、相对素性和 124 个剩余次数的一次群乘证明两组额外零点都非挠且不交。两原 $p$ 窗及其不同分母、原 Bol 形式的准确接触阶保留。[完整证明](results/R1276-the-reciprocal-original-jacobi-sections-and-all-their-nontorsion-zeros.md)。

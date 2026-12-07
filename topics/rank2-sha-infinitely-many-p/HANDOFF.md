@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1278**。此前全部公式、完整审稿和执行史在[截至 R1277 的逐字交接](notes/2026-12-07-handoff-through-r1277.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
+**主目标未完成，持续研究。** 固定秩≥2的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 **R1279**。此前全部公式、完整审稿和执行史在[截至 R1278 的逐字交接](notes/2026-12-07-handoff-through-r1278.md)及归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效。不重做已登记结论。
 
 ## 原算术门与当前最短非零命题
 
@@ -32,18 +32,20 @@ R1271 的两高斯原单位给 $13+\sqrt{170}$ 的非零有向边界；原二阶
 
 [完整证明](results/R1274-the-two-signed-global-units-and-the-secondary-cup-at-the-central-coefficient.md)。对 $E_8,E_{37^3}$，真正两套正负系统给 $C_2=-[\widehat A_1\smile B_0+A_0\smile B_1]$，局部原 $B_0=du$ 须保 $B'_1(g)=B_1(g)-\ell(g)gu$。指定惰 $p$ 处 $C_2$ 等于秩一非零因子乘 $[t^2]\mathscr L_E$。固定 $43+5\sqrt{74}$ 的两种 Bockstein 分别在相应局部方向非零；原 strict 类 $B_0=c_p(\log P\,Q-\log Q\,P)$ 的 $c_p$ 仍须控制。完整穿孔曲线转移中两个运动标记均保留。
 
-## R1275–76 的中央平方与固定除子
+## R1275–77 的曲线与全部 Coleman 矩
 
-两真实中央值是常数乘有理平方，并在同一正密度惰素剩余类上特征零同时非零；本处估值 $3,5$ 的阈值仍开。R1276 在 $Y^2=s(s^2-42s-7)$ 上确定原 $Q(s)$ 和倒数变换。Miller gcd、124 个剩余次数的群阶与 Montgomery 梯证明两组 248 个非挠零点不交。两窗保留不同分母、$-p\log H$ 补偿以及正一、负二的 Bol 接触阶。
-
-## R1277 的全部 Coleman 对数矩
-
-[完整证明](results/R1277-the-honda-corank-rows-as-complete-systems-of-coleman-logarithmic-moments.md)。$\tau=B/A$、$\alpha=u_C^{p+1}$。对正确 tame 投影 $M_0=Am^0,M_-=Am^-$，从原点到首壳取 $\log^k(\tau^{p+1}/\alpha)$ 对数矩，正行乘 $M_0\,d\tau/\tau$、负行乘 $M_-\,d\tau$。在 $t=u^{p+1}/\alpha$ 上固定 0、1 的单位切向，以逐阶 Coleman 原函数取端值；其二项式积分递推给一共同形式单位。两实际 $T_\pm(a)$ 的全部有限 Taylor 阶分别为这些矩的指数生成函数乘已明非零因子及 $a$。坏 usual 主部须正行 $k=0,1,2$ 或负行 $k=0,1,2,3$ 在特征零全消。原 Jacobi heat 对角的代数/Honda 换帧已付。还需把其中一个完整矩的非零接到固定算术输入。
+R1275 的两原中央值在同一正密度剩余类上特征零同时非零，尚未控制本处 $3,5$ 阈值。R1276 确定 $Q(s)$ 与其倒数变换的两组 248 个非挠零点并证不交。R1277 以单位切向端值和共同 beta 单位把全部水平 Taylor 阶化为 Coleman 对数矩，正行微分 $M_0\,d\tau/\tau$，负行 $M_-\,d\tau$；坏主部分别使前三和前四个矩全消。待证一个完整原矩的横向非零。
 
 ## R1278 的惰性混合高度
 
 [完整证明](results/R1278-the-inert-mixed-height-and-exact-signed-order-two-for-two-cm-curves.md)。两条曲线 $E_{37^3},C_{34}$ 的有理秩经二同源下降均恰为二。对各自 CM 域的充分大好惰素，两固定点的严格方向 $W=\log(P)Q-\log(Q)P$ 与 $P$ 给 signed Bockstein 的可逆二阶子块；广义 Jacobian 及解析子群定理证明混合高度非零。signed 模在增广点无条件含两个一次初等因子。原二阶系数 $[t^2]\mathscr L_E\ne0$ 当且仅当整个通常主部有限。无穷素数的二阶非零仍待证。
 
-**实际同步。** 2026-12-07 20:55:08 UTC 重新部分克隆并实际执行 git pull --rebase；20:55:48 UTC 推送前实际执行 git pull --rebase --autostash。两次均已读 origin/main **c9da022a279db7e4351136f3bfde0825bd04bd40**，两份 README 相对固定 blob b9484a59/b886e004 均无差异。20:42:03 UTC 的实际 pull 读取 c92ff22ff120e5e739488120d83f212f72c76aef。更早的 SHA 和逐次执行记录在截至 R1277 的逐字归档链。19:35 已核私 QUEUE 正在进行。R1277 已推 141f2b11d697de9885ce47954498a3787c79072d。下次实际 pull 不迟于 21:55:48 UTC。
+## R1279 的高斯原 Weil 纤维与未刊分支
 
-补充实际同步：2026-12-07 20:58:54 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **888ae12a875cc193412d30367585e95a203b01c0**，相对c9da022a两README diff空。非快进时立即rebase重试。
+[完整证明](results/R1279-the-complete-gaussian-second-coefficient-on-one-transferred-weil-fibre.md)。$C_5,C_{34}$ 的全二阶类在每个精度由两条原射线场的 Mackey 双陪集、两个 CM 单位平均和一整条 Weil 纤维给出。真实权 $s\tau^{-1}\binom{i_n(\tau/s)}2$ 与逆圆分系数均保留；还须证原余限制在无穷素数非零。
+
+未刊的纯三次域比较以 $E_{-648},E_{-72},E_{-8}$ 给同一旧三次角色的目标杯积与非零参考杯积。两独立变量的整 Steinberg 符号在固定 $9$-扭点的两个完整投影中分别给这两原类。参考类在增广点非零，目标读的是二阶。实迹和定四元数 $D_{3,\infty}$ 的研究保留深二球、全部旧 $2,3$ 处权和首角矩；原二阶在无穷 $p$ 非零尚未付。
+
+**实际同步。** 2026-12-07 20:58:54 UTC 推送前实际 git pull --rebase --autostash，读 origin/main **888ae12a875cc193412d30367585e95a203b01c0**。相对 20:55:08 和 20:55:48 UTC 两次实际读取的 c9da022a279db7e4351136f3bfde0825bd04bd40，两份 README 差异均空，固定 blob b9484a59/b886e004。全部逐次账目在截至 R1278 的逐字归档链。19:35 已核私 QUEUE 正在进行。R1278 已推 be236429422f6beb980a3783e8062d18c883d98b。下次实际 pull 不迟于 21:58:54 UTC。
+
+补充实际同步：2026-12-07 21:01:40 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **213b3ff80941efe29d94b1ef7e2d4ac4215fe3c5**，相对888ae12a两README diff空。非快进时立即rebase重试。
