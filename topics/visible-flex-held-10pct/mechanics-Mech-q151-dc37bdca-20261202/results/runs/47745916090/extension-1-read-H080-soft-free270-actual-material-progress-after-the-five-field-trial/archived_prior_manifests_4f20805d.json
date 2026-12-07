@@ -1,0 +1,8 @@
+{
+  "source_commit": "3c21ce80e69f752ccabf595b7db6827e803cc423",
+  "retained_current_manifest": "results/runs/47745916090/extension-1-read-H080-soft-free270-actual-material-progress-after-the-five-field-trial/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2208,
+  "tracked_directory_before_bytes": 199966772,
+  "registry_sha256": "7d20e1f4b2abee702dd6b5fa0e15f991648e0e5adc6a69093f75cad5186db100"
+}
