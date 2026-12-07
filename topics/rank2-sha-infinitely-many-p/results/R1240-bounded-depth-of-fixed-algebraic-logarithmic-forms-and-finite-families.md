@@ -98,7 +98,12 @@ Both terms tend to zero as $S\to\infty$. Dyadic summation, partial summation and
 
 ## Scope for the marked elliptic sources
 
-The fixed weights can be genuinely algebraic. To apply the result to $\sum_T e_Ta_T\log_p a_T$ one must establish the nonzero tensor after all multiplicative relations and verify the stated projective action on the effective coefficient vector at the desired primes. Galois permutation of the pairs $(c_i,\alpha_i)$ by itself need not make $\sigma(c_i)/c_i$ independent of $i$. Complete splitting in the coefficient field and an imposed inert condition in an imaginary quadratic field can also be incompatible. Finally the result supplies a fixed finite depth depending on the density of the chosen ray. A comparison with the complete original Selmer invariant to that depth, with a unit multiplier, is still required. A first-order Bockstein calculation and a bound on the depth of a separate logarithm do not establish it.
+The fixed weights can be genuinely algebraic. The actual degree-two term of the [native division-slope comparison](../notes/2026-12-07-fixed-division-slopes-in-the-quadratic-coefficient-of-the-native-comparison.md) contains
+$
+\Gamma_{j,\sigma}(p)=\sum_T e_{j,T}a_T\,\sigma(x_T)\log_p\sigma(\xi_T),
+\qquad \xi_T=(D\psi_{222}(T)/222)^2/x_T^{222^2}.
+$
+To apply the theorem one must establish the nonzero tensor after all multiplicative relations and verify the stated projective action on the effective coefficient vector at the desired primes. The superficially shorter sum $\sum_T e_Ta_T\log_p a_T$ is identically zero on the full marking: multiplication by $\nu\in\mu_6$ multiplies $e_Ta_T$ by $\nu^{-2}$, while $\log_p(\nu^{-1}a_T)=\log_p a_T$ whenever $a_T\ne0$, and the six phases sum to zero. Terms with $a_T=0$ may be omitted. That vanishing example is not an eligible nonzero tensor. In the actual $\Gamma$ the extra factor $\sigma(x_T)$ restores phase zero at the specified inert primes. Galois permutation of the pairs $(c_i,\alpha_i)$ by itself need not make $\sigma(c_i)/c_i$ independent of $i$. Complete splitting in the coefficient field and an imposed inert condition in an imaginary quadratic field can also be incompatible. Finally the result supplies a fixed finite depth depending on the density of the chosen ray. A comparison with the complete original Selmer invariant to that depth, with a unit multiplier, is still required. A first-order Bockstein calculation and a bound on the depth of a separate logarithm do not establish it.
 
 
 ## A fixed finite family on a ray with nonscalar Frobenius

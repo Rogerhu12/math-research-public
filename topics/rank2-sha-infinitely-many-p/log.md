@@ -384,3 +384,7 @@ R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原�
 ### 2026-12-07 08:49:06 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1240：根独立核任意秩代数权log形式的small-grid与active-subset rank、同一Casoratian多列总重数、近满minor缺行代价、双Taylor指数全尾、Frobenius系数同倍及有限族U判据。亲读Roy/Philippon Theorem5.1原加性群陈述，不套用未付切向零估计。该定理只对合资格Frob；当前原惰性标记的有效tensor/U和whole finite-depth比较均仍开放。继续固定division-slopes与原一次余项。
+
+### 2026-12-07 09:04:08 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+修正R1240的应用示例：bare Σe·a·log(a) 在完整μ6轨恒零；替换为原division-slopes实际 Γ=Σe·a·σ(x)logσ(ξ)，逐项写相位。定理与证明不变，仍须有效Frob/有限族交空间条件及原Sha判据的全精度比较。
