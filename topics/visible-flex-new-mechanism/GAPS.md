@@ -1,18 +1,14 @@
 # 离完成还缺什么
 
-截至 2026-12-07 06:34 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
+截至 2026-12-07 06:49 UTC。完整闭面上的共同材料度量仍是缺口。一次真实有限自由上盖已在同一组材料顶点上通过四标两条弦、最小平板宽度、全部正曲率星形的局部支持符号及所有两序异号法球。这个结论把有限门并成了同一个物体；连续法向与真实光滑度量仍需实现。
 
-## 真实偏心接收盘与非径共同度量出口
+## 正曲率出口的真实进展与决定性全闭障碍
 
-新正口 $C=.20,d=.17,P=2.05$ 的整个圆盘和偏心弯接收盘 $b=.24$ 在所有相位已有同一组材料。半径 $.375$ 的普通与异号球全部通过，初硬内球凸包直径至多 $3.676183$，八标全刚体均方根位移至少 $1.261322811$。全部材料双点的跨相短弦门经过连续域检验。整圆出口已有共同非径正曲率过渡层，并在其后精确接出任长的正则可展浸入。完整闭面尚需确定一段同时满足直径、全法球与接收边界的实体，并实现两个真口之间的共同度量。非径过渡的严格宽度是 $5\,10^{-9}$；较大 $.012,.025$ 已有真实九相场与独立网格收据。 [整盘和全部异号球](results/R940-a-sideways-stationary-polar-cap-meets-a-large-positive-exit-disk-without-the-short-changing-orbit-of-the-earlier-disk.md) · [完整欧氏弯盖](results/R940-a-complete-bent-Euclidean-receiving-disk-retains-both-normal-balls-and-the-diameter-margin-at-the-eccentric-positive-outlet.md) · [同一非径度量及完整平带](results/R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)
+$C=.20,d=.17,P_b=2.05$ 的上盘、弯平下盖和第二正曲率 CMC 下盘都有实际材标和二阶迹；双正盘甚至通过半径 $.390$ 的全部硬片自球与跨球。其非径共同度量正曲率领和平尾是确切等距材料。**这张上盘本身的指定大幅运动已在两个法向选择下严格排除任意厚闭补，包括 $10^{-6}$ 相对度量误差。** 闭面必须容许两条从弱轴真口向外发出的初测地线，各取 $.21$ 后初外弦 $<.652259$；末态原两材标裸弦 $>2.66939$，扣两路后仍与初内距冲突。更换下盘、补自由帽或在原纬圈增加空间自由度均不能消除此特定输入的矛盾。 [任闭补的去向、厚度与弦长全证](results/R940-two-unprescribed-geodesics-rule-out-every-closed-completion-of-the-large-side-positive-exit-disk-in-either-normal-orientation.md) · [原双盘的独立全管与直径](results/R940-two-independently-clocked-positive-exits-have-a-strict-entire-rolling-ball-and-initial-diameter-window.md) · [精确非径共同度量与可展延伸](results/R940-the-eccentric-positive-exit-admits-an-entire-nonradial-common-metric-shoulder-and-an-arbitrarily-long-regular-developable-annulus.md)
 
-## 两个正曲率出口和可展带的真实长度
+全闭共同度量给出两条三维法向通量与一条标量 Herglotz 恒等式。原 $P_b=2.05$ 的真实边界通量两相均 $>5.64642$；四个边点和极点同时排任何内外选择下的全正支撑中心。另有完整严格等距的负曲率平移方片，原尺度法半径 $.49$、两态无权二形差行列式积分 $>9.23$。已实际试的四个空间组件中，跨球均正的摆放初径却为 $3.99278$，未取得闭面。 [四足和真实全圈通量](results/R940-four-true-rim-feet-exclude-every-positive-support-center-for-the-eccentric-positive-outlet.md) · [闭面恒等式与显式有限方片](results/R940-a-whole-exact-translation-saddle-can-supply-the-opposite-sign-in-the-closed-common-metric-herglotz-identity.md)
 
-上盘 $C=.20,d=.17,P_b=2.05$ 现在有两种经完整有向检验的接收件。新增的下盘为 $C=-1.05,d=0,c(0)=.35,s=.75$ 的非旋转 CMC 盘，它可用独立材料时钟。两完整硬件在半径 $.375$ 的全部自球和跨球已经通过，初始内球凸包直径 $<3.70$；上端保留非径过渡和 $.0005$ 平尾后仍可取半径 $.371$、直径 $<3.70195$。需要以同一个度量、完整两端二阶迹和全时法管接起这两片。 [双盘整证和全部物理二阶数据](results/R940-two-independently-clocked-positive-exits-have-a-strict-entire-rolling-ball-and-initial-diameter-window.md)
-
-较长的平尾虽然是精确等距浸入，两固定材料点在初末两相的欧氏弦长不相容。宽 $.08$ 配弯平盘或正 CMC 盘已严格排除；宽 $.12$ 单靠上盘即排任意接收件。禁止的是这些具体剪裁，短尾或较早离开可展材料的桥仍可用。 [同一对材料点和所需半径](results/R940-two-actual-material-points-limit-how-far-the-common-developable-shoulder-can-be-retained-in-any-thick-completion.md)
-
-闭面共同度量的 Herglotz 标量平衡在所有面上成立；用补偿区的符号判断时，须另查两态支撑函数之和。上盘每个非零相差的二形差行列式在全盘为负。相反，这张上盘本身不存在使所有支撑函数均正的空间中心，实际闭补须使用一致的全域法管判据。整盘的两对径口足严格排任世界中心，完整负荷必须改由不依赖支撑符号的法球估计。两态真实边界法向通量在竖直方向均大于 $5.64642$，所以精确闭补的新区域须有 $\int|\det(S_1-S_0)|\,dA>5.64642$。另有严格厚度 $.49$ 的显式平移双曲方片，初末行列式差的无权积分 $>9.23$。四件实际摆放已测17相；最接近的那组所有新增跨球有正余，初径却为 $3.99278>3.71$。这些组件还没有构成一个共同度量闭面。 [四足与全圈有向通量](results/R940-four-true-rim-feet-exclude-every-positive-support-center-for-the-eccentric-positive-outlet.md) · [全闭恒等式、精确方片及约束范围](results/R940-a-whole-exact-translation-saddle-can-supply-the-opposite-sign-in-the-closed-common-metric-herglotz-identity.md)
+新母盘先检查裸上盘的自洽初径、全刚体标幅、两侧法球与不指定补面形状的双端测地飞行。256 组预设径向参数中，3204 个有正出口且进入相应初筛的截面/法向组合，16 行、9 个不同参数与朝向通过首个有限网。保留的四张实际整盘都有独立的 $97\times256$ 六迹和真实曲率；例如 $C=.26,d=.23,P_b\simeq1.71124$ 的飞行检验有 $.07468$ 的有限余量，工作半径 $.31030$，八标 RMS $1.03376$。更强的全长度与全角检验及完整闭体仍需实付。 [新真正自由飞行筛选与物理场](scripts/r940_search_new_positive_exit_donors_with_both_unconstrained_tangent_flights_before_selecting_any_lower_cap.py)
 
 ## 大幅圆盘的两次完整否证
 
