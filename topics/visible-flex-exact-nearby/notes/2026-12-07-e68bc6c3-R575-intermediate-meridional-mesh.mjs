@@ -1,3 +1,4 @@
+import {pathToFileURL} from 'node:url';
 import {readFileSync} from 'node:fs';
 import {I,U,Z,ONE,add,sub,mul,div,sq,sqrt,scale,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 function reductionTable(middle){
@@ -20,7 +21,7 @@ function reductionTable(middle){
   return {m,polarLower:toFloat(polar)[0],positiveMiddleLower:toFloat(pos)[0],mixedMiddleLower:toFloat(neg)[0],allDerivativeLower:toFloat(d)[0],zeroNodeMaterialInverse:toFloat(div(factor,d))[1],nodalDimension:19602*(m+1)+2};
  });
 }
-function adaptiveMaterialMesh(mid,m,goal){
+export function adaptiveMaterialMesh(mid,m,goal){
  const inflate=x=>add(mul(I(x),I('1.00000000000005')),I('1e-110'));
  const ceiling=a=>Number((a[1]+ONE-1n)/ONE),n=I(3*m),pi0=I('3.14');
  let sum=U;for(let j=1;j<=m;j++)sum=add(sum,div(I(2),sqrt(I(1+9*j*j))));const C=sqrt(mul(I('1.000000001'),sum));
@@ -42,12 +43,13 @@ function adaptiveMaterialMesh(mid,m,goal){
  const H2=add(U,mul(add(U,sq(n)),sq(div(largest,pi0))));
  return {m,goal,weakPotential:toFloat(rho)[1],total,dimension:(total+1)*(m+1)+2,minimum:toFloat(cert)[0],maxStep:toFloat(largest)[1],zeroInverse:toFloat(div(H2,cert))[1],counts};
 }
-const mid=JSON.parse(readFileSync(new URL('./2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json',import.meta.url),'utf8'));
-const rows=reductionTable(mid),adaptive=[24,32,128,354,512,900].map(m=>{
- const {counts,...price}=adaptiveMaterialMesh(mid,m,'.06');
- if(counts.reduce((x,y)=>x+y,0)!==price.total)throw Error('mesh count');
- return {...price,withExtraGaugeNodeDimension:price.dimension+m+1};
-});
-if(rows.find(x=>x.m===354).allDerivativeLower<.08797911330||adaptive.find(x=>x.m===354).total!==2152)throw Error('changed intermediate-mode certificate');
-console.log(JSON.stringify({common:rows,adaptive},null,2));
-
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+ const mid=JSON.parse(readFileSync(new URL('./2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json',import.meta.url),'utf8'));
+ const rows=reductionTable(mid),adaptive=[24,32,128,354,512,900].map(m=>{
+  const {counts,...price}=adaptiveMaterialMesh(mid,m,'.06');
+  if(counts.reduce((x,y)=>x+y,0)!==price.total)throw Error('mesh count');
+  return {...price,withExtraGaugeNodeDimension:price.dimension+m+1};
+ });
+ if(rows.find(x=>x.m===354).allDerivativeLower<.08797911330||adaptive.find(x=>x.m===354).total!==2152)throw Error('changed intermediate-mode certificate');
+ console.log(JSON.stringify({common:rows,adaptive},null,2));
+}

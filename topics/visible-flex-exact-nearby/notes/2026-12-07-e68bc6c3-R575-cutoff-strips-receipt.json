@@ -1,0 +1,99 @@
+{
+  "run": 47875809501,
+  "job": 146827030539,
+  "sourceCommit": "ab6d3c958144c85aa0e63c10839b3893ac51a40a",
+  "cells": 6811,
+  "angularGrid": 1024,
+  "domain": [
+    4.29,
+    7.11
+  ],
+  "rows": [
+    {
+      "widthY": ".055",
+      "physicalWidth": 0.02191842960971826,
+      "realNegativeC": 0.24229830394573762,
+      "worstScalarCell": 3584
+    },
+    {
+      "widthY": ".070",
+      "physicalWidth": 0.02789251833244471,
+      "realNegativeC": 0.24033694745758988,
+      "worstScalarCell": 3584
+    },
+    {
+      "widthY": ".085",
+      "physicalWidth": 0.0338639701585344,
+      "realNegativeC": 0.23789195793379464,
+      "worstScalarCell": 3584
+    },
+    {
+      "widthY": ".10",
+      "physicalWidth": 0.03983222192788143,
+      "realNegativeC": 0.23495457557971397,
+      "worstScalarCell": 3584
+    },
+    {
+      "widthY": ".12",
+      "physicalWidth": 0.04778394179877486,
+      "realNegativeC": 0.2302514983057148,
+      "worstScalarCell": 3584
+    },
+    {
+      "widthY": ".14",
+      "physicalWidth": 0.05572764494486525,
+      "realNegativeC": 0.2246046153265197,
+      "worstScalarCell": 3584
+    },
+    {
+      "widthY": ".16",
+      "physicalWidth": 0.06366200757866072,
+      "realNegativeC": 0.17430850580146545,
+      "worstScalarCell": 1052
+    },
+    {
+      "widthY": ".18",
+      "physicalWidth": 0.07158571157926666,
+      "realNegativeC": 0.03122354427776636,
+      "worstScalarCell": 1052
+    },
+    {
+      "widthY": ".20",
+      "physicalWidth": 0.07949744528360486,
+      "realNegativeC": -0.34211048484455575,
+      "worstScalarCell": 1052
+    },
+    {
+      "widthY": ".23",
+      "physicalWidth": 0.09133975028429113,
+      "realNegativeC": -14.42817806320992,
+      "worstScalarCell": 1077
+    },
+    {
+      "widthY": ".27",
+      "physicalWidth": 0.10707548900311506,
+      "realNegativeC": -619.9905439427396,
+      "worstScalarCell": 1100
+    },
+    {
+      "widthY": ".32",
+      "physicalWidth": 0.12664402758815776,
+      "realNegativeC": -46082.27301879735,
+      "worstScalarCell": 1083
+    }
+  ],
+  "curvature": [
+    {
+      "l": 4.54,
+      "r": 4.67,
+      "cells": 195,
+      "referenceIntrinsicKTimesRadiusSquaredLower": 0.00010466367811460323
+    },
+    {
+      "l": 6.233,
+      "r": 6.86,
+      "cells": 2733,
+      "referenceIntrinsicKTimesRadiusSquaredLower": 0.0174628569757558
+    }
+  ]
+}
