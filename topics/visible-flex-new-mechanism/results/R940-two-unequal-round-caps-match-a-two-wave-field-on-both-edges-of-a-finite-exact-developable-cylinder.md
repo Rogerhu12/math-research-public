@@ -101,3 +101,27 @@ A second solve uses the analytic complete $V$ itself, its exact angular derivati
 | 0.06 | 0.1183021 | 0.2015662 | 4.398199 | 3.127273 |
 
 These rows use the finer of two spaces. The true cylinder remains exactly isometric in its analytic formulation; its new-control table above is sampled. The fitted cap fields at the smallest positive amplitude still exceed the whole-sphere tolerance on the north. [Coupled source](../scripts/r940_match_the_cylinder_shape_and_the_two_complete_positive_caps_together_from_the_actual_analytic_linear_field.py) · [Both resolutions at all six amplitudes](https://github.com/Rogerhu12/math-research-public/actions/runs/47731939910/artifacts/16022366441), job 146343097670, 18,311,911 bytes, SHA-256 `b51a9b3f3a118f7a9fd3492b348b281455da66d118f152740a25c535a7810dde`.
+
+## The full two-pole third-order compatibility test on this fixed metric
+
+Write $Y=X_0+tV+t^2Z+t^3T+\cdots$. In a material meridional/angular basis the six quadratic and cubic strain right-hand sides are the coefficients of $-\tfrac12 dV^{\mathsf T}dV$ and $-\operatorname{sym}(dV^{\mathsf T}dZ)$. In the degree $j$ row write $f_{ss},f_{s\theta},f_{\theta\theta}$ for the respective cosine, sine, cosine coefficients. The original homogeneous transport acquires the two source functions
+$$
+f=f_{ss}/\sin\alpha-\alpha'f_{\theta\theta}/(P\sin^2\alpha),\qquad
+g=2f_{s\theta}/P^2 .
+$$
+The recovered normal displacement uses $C=(f_{\theta\theta}/P-jPW-P'U\sin\alpha)/\sin\alpha$. Northern polar regularity fixes $D_N=U-W$ at its equator. Southern polar regularity, in the same north-to-south meridional coordinate and with the lower cap of radius $R$, fixes $S_S=U+RW$ at the southern equator. In the positive caps these two combinations have decaying integrating factors when propagated from their own pole to their equator. The complementary combination is propagated backwards to that pole after solving the global match.
+
+The quadratic modes $0,4$ match. For degree four the north homogeneous initial pair $(1,1)$ has southern return $U+RW=-47.95178251$. This removes the nonconstant quadratic mismatch. A common vertical translation normalizes degree zero. Adding the resonant degree-two solution at quadratic order cannot affect the degree-two cubic price because its product with the first degree-two field has degrees zero and four.
+
+For degree two the homogeneous return is zero by the exact choice of $\ell$. Propagate the polar admissible northern state $(D_N/2,-D_N/2)$ through the entire northern shoulder, flat cylinder and lower shoulder. Its southern return minus $S_S$ must vanish for a time-$C^3$ fixed-metric curve with this specified first derivative. The four radial refinements gave the following values.
+
+| Cells per shoulder | Omitted polar angular radius | Cubic return minus $S_S$ |
+|---:|---:|---:|
+| 256 | 0.004 | -47.87701412 |
+| 512 | 0.002 | -47.87702298 |
+| 1024 | 0.001 | -47.87701943 |
+| 1536 | 0.0006 | -47.87701932 |
+
+On the finest grid the computed homogeneous degree-two return is $3.74\,10^{-11}$ in absolute value, the maximum checked quadratic strain coefficient is $5.40\,10^{-7}$, and the largest position mismatch among the four joins is $7.89\,10^{-10}$. The cubic value is a numerical obstruction for this fixed reference and specified regular tangent. The directed certificate in the first section applies to the linear match and physical cylinder. No directed enclosure of the cubic return or classification of arbitrary continuous paths is asserted.
+
+[Complete asymmetric polar test](../scripts/r940_compute_the_two_full_polar_regularity_conditions_and_the_cubic_projection_for_the_unequal_caps_and_flat_cylinder.py) · [Run 47732892213, job 146346106506, complete first and second spatial fields](https://github.com/Rogerhu12/math-research-public/actions/runs/47732892213/artifacts/16022247343), 7,893,617 bytes, SHA-256 `c57596d72e229569b1ea2a938100ed9975b78b0e39d577b46633754926b4a840`.
