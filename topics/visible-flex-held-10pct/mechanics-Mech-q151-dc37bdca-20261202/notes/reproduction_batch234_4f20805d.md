@@ -1,78 +1,41 @@
 # 第234批：224个手持控制、90°薄侧与真实续段
 
-会话 `Mech-q151-4f20805d-20261202`。模型、参数、整体刚体规范和2%相邻比较门槛沿用既有报告。三个接收器均读取已完成原件，不重新求其平衡；未完成的手持和井鞍支路按各自原场接续。
+[完整原文][original-full] · 9285 bytes · 78 行 · SHA-256 `cc35785cc8678f3cb3d77e12631d74585127cbf9f1796477524142bcd00a9534`.
+
+[原文第 1–4 行][original-full] · SHA-256 `133ca19aec475a566ae1dcfafd4f475620bfeed0751e4e8c31dfede26eb16ab9`.
 
 ## 1. 0.2 mm固定指距、下极自由的五个实际控制
 
-原第222批run47565662588/job145816782386从9个已受理节点走到14个，最后受理65°，70°候选未完成。原发布为 `da6b7c9f1d295cb4c49fbffe107ac292d9e71534`，ZIP15962677593、405537字节、SHA-256 `b3ffb78b1e48048e4994b0d7f76ba55565dbe198eb53e3194fb138ddfcbdce56`。从原指针、原9节点回放、逐步材料梯度与实际两源点读回新增五项。
+[原文第 5–27 行][original-full] · SHA-256 `497eb1f4109726bf20c748303f706d450b5ce97fe8043d05dc8d8baf3d040f7a`.
 
-| 去程角度 | 较大单侧手指开口力/N | 上极及合力矩/N·m |
-|---:|---:|---:|
-| 45° | 0.3542643741415931 | 0.006591621284735473 |
-| 50° | 0.37673616656654085 | 0.006908981135147803 |
-| 55° | 0.40107693382990145 | 0.007240764413892293 |
-| 60° | 0.41455694665776455 | 0.0073146182886073925 |
-| 65° | 0.41204482193873493 | 0.006864413924844175 |
-
-[五控制的源、前驱及本场量](../results/source_receipts/contact_H020_fixed_free_222_original_measured_load_extension_4f20805d.json)。60°有本场独立材料源及分面读数。其余四点保留各自原细源量，验收范围分别记录。两个峰均仅是当前这条加载段的已测最大值。该支真实后继已在第233批run47591750880/job145899548415创建，本批不再重复启动。
-
-[正式224点表](../results/source_receipts/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json)以原219点表加上述五点，逐点核对末场和前驱。四种厚度、四种握法的完整细空间往返仍为0/16，五个全局已测载荷峰与219表相同。新接收器把16条当前终端全部持久记录，后续继续用实际端点合并。
-
-原五点接收器复用第232批脚本，11个完整原件125229字节所得10442字节JSON逐字相同，SHA-256 `217e17bc9331407dd37583e149eaf394c3351d17574dcfd202e1e18ad6cf7f66`。224聚合按两个原收据54514字节执行，输出36253字节逐字相同，SHA-256 `5d6e9e0f5a5ccf9477d1c5310558109d29d393fd94aa491d0ef6a4c34ea8b3ae`。
-
-```sh
-node scripts/receive_contact_H040_fixed_free_221_original_measured_load_extension_4f20805d.mjs parameters/contact_H020_fixed_free_222_original_measured_load_extension_4f20805d.json /tmp/q151-H020-fixed-free-five.json
-node scripts/receive_sixteen_grip_load_bounds_from_measured_extensions_4f20805d.mjs . parameters/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json /tmp/q151-grip224.json
-```
+[五控制的源、前驱及本场量](../results/source_receipts/contact_H020_fixed_free_222_original_measured_load_extension_4f20805d.json) · [正式224点表](../results/source_receipts/sixteen_grip_load_bounds_with_actual_224_controls_4f20805d.json)
 
 ## 2. 90° M11减薄1%的真实夹区间
 
-实际薄侧壁厚为0.002257190540514041 mm，是本M11局部折点厚度0.002279990444963678 mm的0.99倍。4524个物理系数、4516个固定C/S允许方向的三个截面，先从同支反力极小出发，再向两侧连接。中点的反力区间严格为负，两翼严格为正；低幅翼径向斜率为负，高幅翼为正。所有区间来自同场G3/G5及各自分辨误差。
+[原文第 28–42 行][original-full] · SHA-256 `399f4e7568c7ee6cbe51e18634a7ca07f22d25f6b869a21da1a97eeec864ff4e`.
 
-- 鞍侧根的幅值夹区间：[7.036585958441565, 7.389384239495844] mm。
-- 井侧根的幅值夹区间：[7.389384239495844, 7.658706999848682] mm。
-
-三截面的18项工程响应在两源间均过2%。这给出本有限空间薄侧的两根夹区间；厚侧与其他空间的差异分别验收。45°和90°的M9→M11折点厚度相邻差已分别为1.4403%、0.7183%，相应折点C差2.0665%、2.2935%仍超门；保留逐量状态。
-
-[薄侧三截面和M13原积分进度](../results/source_receipts/a90_M11_thinner_wall_signed_flanks_and_M13_connected_sections_4f20805d.json)由实际run47589855947/job145894590031纯读原档所得，发布 `2e7390ef0d10c888409b38351c2f51bc3e8344dd`；本次小读档ZIP15962849059、13379字节、SHA-256 `8f8e5daaa9ce41dac43daf9dc402ab0a1647ac33f2c99a1ff5afda7cd8a077cb`。七个完整原短件44718字节重放原接收函数，20987字节结果逐字相同，SHA-256 `e812596800417933e56a73f8c27610be4fb387933d1c10a797fde03ba6c90a95`。
-
-```sh
-node scripts/receive_a90_M11_thinner_wall_signed_flanks_and_M13_connected_sections_4f20805d.mjs . > /tmp/q151-a90-M11-thin-M13-sources.json
-```
+[薄侧三截面和M13原积分进度](../results/source_receipts/a90_M11_thinner_wall_signed_flanks_and_M13_connected_sections_4f20805d.json)
 
 ## 3. M13同厚井鞍仍在接续
 
-0.00218 mm的5304系数、5296允许方向M13实读目前只有共同负反力中场和井侧两个已驻截面，尚无受理井、鞍两根，势差保持空值。原中场C=7.571154714225928 mm。井侧已成C=7.908485454025115与7.739820084125522 mm两个截面，第三个C=7.896424299459699 mm的G3完整截面积分停在226/328块。此前三个截面的328/556块均已保存。
-
-两个新任务从同一已驻的负反力中场分开继续。井侧恢复已算两截面及第三截面的原226块；鞍侧直接从已驻中场向低幅连接。恢复过程逐项核原状态、父状态、实际壁厚、源积分、自然参考与原物理合同，不改变原求解逻辑。原第221批工件ZIP15961920734、3520602185字节、SHA-256 `6f147a3790fa80d4b7a9ff17ffc27b5c222a062320c1e6d1e99199dad1ede729`。大数组继续保留于工件和可重建脚本，未进Git。
+[原文第 43–48 行][original-full] · SHA-256 `cbdd89614cf9e868c1f995206ee298819d51b1f0fb85404da1f1475b11e2ed88`.
 
 ## 4. 本批四个真实任务
 
-| 稳定作业参数 | 原场和范围 |
-|---|---|
-| [H150/.8 mm固定／同步首圈](../parameters/contact_H080_fixed_sync_222_signed_archive_to_first_return_4f20805d_job.json) | 原第222批起点为16个真节点、去75°。核新已签ZIP中实际末点、原前驱与保存的当前场后继续；新截止角由档中取得。 |
-| [90° M13井侧](../parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d_job.json) | 从已保存的真实226/328源进度继续，已成截面直接复用。 |
-| [90° M13鞍侧](../parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d_job.json) | 从同一个真实负反力中场向另一幅值方向连接。 |
-| [H150/.1和.8 mm细方位原表](../parameters/read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d_job.json) | 第229批纯读已成功但小件发布失败。本次只读取137665字节的已签小ZIP，核两条原CSV、场前驱及各量比较，不再求原平衡。 |
+[原文第 49–63 行][original-full] · SHA-256 `1c0452135bdfebf2d06d76537b0bb0bf3b653cfcd9ef20878d6d22c9600c3e6f`.
 
-H8固定／同步原run47565662588/job145816782298的ZIP为15962762196、544161字节，SHA-256 `49003bee2f5d737c535b53bf9306c29b1ce254b3daf0dd512c8f39aaee50b751`。原模型632个允许壳方向、无弹簧坐标，沿第233批已审的签档入口续算。这里的“16个”是其原输入控制数，新返回的实际控制数等开档核实。
-
-H1/H8纯读的原run47584571911/job145876525782，ZIP15963290963、137665字节、SHA-256 `0d869fcb8bb98824541688840cece6f3c1966d5fdfa65dbfe2b73a79e261e06f`。再次发布不意味着预先认定完整145点；逐份原表决定实际覆盖和收敛状态。
-
-总请求 `parameters/extension_jobs_4f20805d.json` 的四项argv与上表稳定作业JSON一致。所有实际新输出以对应run.json记录；发起任务不计为已完成结果。
+[H150/.8 mm固定／同步首圈](../parameters/contact_H080_fixed_sync_222_signed_archive_to_first_return_4f20805d_job.json) · [90° M13井侧](../parameters/fold_a90_M13_minimum_from_measured_common_interior_4f20805d_job.json) · [90° M13鞍侧](../parameters/fold_a90_M13_saddle_from_measured_common_interior_4f20805d_job.json) · [H150/.1和.8 mm细方位原表](../parameters/read_H010_H080_fine_histories_from_their_signed_short_readback_4f20805d_job.json)
 
 ## 5. 已出图与存储／运输实现
 
-第233批实际生成了[219点时的覆盖与载荷图](../results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)。PNG112072字节，SHA-256 `2ef09d797701c18d9e21f0ef71f776e6a351453366bacd6c29f553333ad999dd`。原图源658字节JSON把它绑定到219点表；实际run47591750880/job145899548435，ZIP15963587650、106676字节、SHA-256 `e40aa9b7f2c11c236a65226deacd01cbbb5cdefbc77a81b200692e59aa184345`。本批数表已224点，图仍标219点时间截面。根侧仅核PNG元数据和原runner SHA。
+[原文第 64–71 行][original-full] · SHA-256 `2a13ead6b1fa75ae05b9ab85c568b0acb6043ff4f578f1e8904cd7fdcb094aa9`.
 
-发布镜像辅助脚本只对三个明确登记且脚本SHA一致的639坐标入口增加去副本处理：从本次已签物理请求和实际指针枚举对象，找已跟踪的stage0普通JSON目标，核Git对象、SHA-256、字节数及当前原文完全相同才建立工程目录内相对链。原已接受数值和普通永久目标均保留，未满足条件时沿用原复制方式。
-
-本批同时保存首用材料映射模块及其参数，供下一条必要的真实续算启用。其完整空间和文件描述符分配不足时使用原压缩读取；首次计算仍返回原采样数组。当前四个任务未调用此新增模块，净节时保持未测。原统计中的逻辑映射返回字节不当作物理磁盘读取量。既有数值源、刷新条件、梯度、矩阵和验收门保持。
+[219点时的覆盖与载荷图](../results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
 
 ## 6. 规则与来源
 
-R48实际公开仓库pull在2026-12-06 01:24:40.238506 UTC，另一仓库在01:24:43.222776 UTC，间隔分别1720.804962与1718.382098秒。根README均未变，公开课题README未变。实际job145903102030、ZIP15963407579的原结果、manifest和官方哈希已互核。01:11共享API限流后采用统一退避，01:24必要查询恢复；期间已提交的远端计算继续。
-
-REPORT第11节以前、11.7全文及20个原图链接保持逐字不变。最新容量清理233a净释放717947字节，仅把58个已核同字节回放副本换为相对链；未更改释放终场、原谱或矩阵。容量按最新工程树重算，不重复计旧释放。
+[原文第 72–78 行][original-full] · SHA-256 `a74e19ff7845df83c4ecff2191f815e41f78dd5817926aba5c424f3cf31833e8`.
 
 [本批脚本、参数、实际源、逐字重放与范围](../results/source_receipts/public_batch_234_sources_4f20805d.json) · [缺口](global_4f20805d/GAPS.md)
+
+[original-full]: https://github.com/Rogerhu12/math-research-public/blob/57abb7297134331758aec5e20b113e4bc6f617f7/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch234_4f20805d.md
