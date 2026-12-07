@@ -1,0 +1,27 @@
+name: Complete asymmetric sphere cubic compatibility
+on:
+  push:
+    paths: ['topics/visible-flex-new-mechanism/computations/run-unequal-caps-full-polar-cubic-20261207.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-polar-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Price both regular polar conditions and all four shoulder seams
+        run: python topics/visible-flex-new-mechanism/scripts/r940_compute_the_two_full_polar_regularity_conditions_and_the_cubic_projection_for_the_unequal_caps_and_flat_cylinder.py --out artifacts
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: whole-unequal-cap-polar-fields
+          path: artifacts/
