@@ -234,3 +234,8 @@ R159对两d、所有大split/inert研究p给R eχg_d(t)=p^ℓU，ℓ为真实cla
 ## 原Euler系统的两辅助素证书
 
 R159补篇把whole usual primary零精确写为原同一Euler系统存在至多两辅助素的非零mod p canonical导数。辅助素必须在F(μ_p)/K完全分裂，导数保新增ray conductor和H90根；现有单个marked交比或R158的p^{h+1}-torsion mask不能直接替代它。Chebotarev是在给定class rank r后产生r个素，并未证明r≤2横向发生。
+
+
+## 两原曲共用一个固定函数
+
+R160的固定g_+在K′=Q(i,√30003)上的E137定义；同一全网格原权给Wcal，其σ的±分量付回两曲原导类，所有额外old Euler量均unit（固定有限例外外）。所以对每个有限研究素集S，只要在S外证明某个大split p、某h的该同一Wcal非幂即可完成首目标。固定g_+非恒、两divisors不相同、两投影原式正确，都还不是所需横向非幂。

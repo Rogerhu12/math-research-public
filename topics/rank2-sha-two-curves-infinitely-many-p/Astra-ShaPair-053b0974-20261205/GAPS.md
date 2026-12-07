@@ -48,3 +48,8 @@ R159给两原g_d在忠实tame格的精确class指数；其global p³非幂足给
 
 
 R159两辅助素补篇的mod p证书是必要且充分的，但给定p的自适应Chebotarev构造需要r个辅助素，仍缺无穷p的r≤2。不得把原R112 −I处几何nonpower或R158全mask直接当新增导子的canonical Kolyvagin类。
+
+
+## F. 两曲的单一固定原source
+
+R160统一两个ordinary原test为K′上同一个固定g_+的同一个complete mask。其在某h非幂 iff至少一条usual primary有限，适用所有大split p。所余无限量词仍为每个有限S外找到这样的p、h；两函数的±投影及fixed Euler-unit除法不证明它。

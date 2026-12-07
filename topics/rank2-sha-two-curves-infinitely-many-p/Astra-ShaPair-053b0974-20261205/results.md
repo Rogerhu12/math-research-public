@@ -336,3 +336,8 @@ R158 [the two inert marked rays](results/R158-supplement-the-original-robert-der
 
 
 R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxiliary-prime-test-for-the-usual-primary-group.md) proves that the least support size of a nonzero residual derivative of the same canonical Robert Euler system equals the number of generators of its faithful ideal class component. The upper bound uses the exact single-unit index and a full-order large-exponent derivative before the compatible Hilbert 90 descent to exponent p. For either original curve, a genuine witness with at most two auxiliary primes is equivalent to vanishing of the whole usual primary group. Constructing such witnesses for infinitely many study primes remains open.
+
+
+## R160 — One fixed Miller function for both original derivatives
+
+[R160](results/R160-one-fixed-miller-function-for-both-original-wild-derivatives.md) constructs one fixed function on E137 over K(√30003) whose two quadratic projections, after the exact primitive old-conductor Euler factors, are the two actual original Robert sources. Both original derivatives use one common p-division grid and precisely the same complete logarithmic weight. The change of curve, period ratio, old dyadic normalization and cohomological restriction are explicit. For every sufficiently large split p, a nontrivial common product at some depth is equivalent to finiteness of at least one of the two usual primary groups. The existence of infinitely many such study primes remains unproved.

@@ -155,3 +155,9 @@ R158两ray已推727ac8cc；R159源R8、Rubin Th1/AWS、Oukhaba三式root全文�
 
 R159主稿已推328d3226，literal pull读fc81f010，根/题面同。补篇root全文读Rubin AWS §§8–9与逐项论证，original独审：最小非零mod p原导数support恰为class p-rank，≤2 iff whole usual primary零。
 大M全order经universal cocycle/H90兼容降p，不将任意大层非零冒作首层非零；继续真正横向供给。
+
+
+### 2026-12-07 02:25 UTC — 两原曲的单一固定Miller源
+
+R159补篇已推6ecf3e53；私库02:21:20–02:23:10 actual pull b850b9bf、根同。R160全文root/global双核：φ真period、dyadic/CRT和每个old Euler、σ固定p-field、同一full weight与usual下降齐备。
+旧H逐字归档至R159；#85评论7469785486报两ray及R159两稿。R42原66d1f99f与Bachmann新五页全文再读，继续同一原mask的横向输入。
