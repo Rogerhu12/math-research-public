@@ -1,0 +1,22 @@
+{
+  "run_id": 47794714887,
+  "job_id": 146545564106,
+  "source_commit": "c0f763938a780f929667e62db53324ba0d950ab1",
+  "archive": null,
+  "producer_entry": [
+    "scripts/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.py",
+    "b0a675d358c436561649badab6d3b7af4a70a31d83e4f83731700c0a59aa2e09"
+  ],
+  "producer_request": [
+    "parameters/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.json",
+    "a67b31dfb870e41e77e20bfc61abb5f3843e600ab38610c1a1fea066c409e964"
+  ],
+  "producer_job": [
+    "parameters/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d_job.json",
+    "2bd38e1bcbcd58e2e42684460c1a46201d9114d70817e02335f3f6c237b62727"
+  ],
+  "reader": [
+    "scripts/read_a90_M17_resumed_saddle_and_same_thickness_signed_barrier_from_the_155_block_field_4f20805d.py",
+    "9feb03c417ad1fa3699fe859f790f02fc6e859a8ca172ce640e4c83bb7993764"
+  ]
+}
