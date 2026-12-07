@@ -1,0 +1,15 @@
+{
+  "geometry_source": "topics/visible-flex-new-mechanism/scripts/r940_generate_the_true_periodic_racetrack_strip_and_entire_thick_torus_with_all_world_six_jets.py",
+  "geometry_config": "topics/visible-flex-new-mechanism/computations/20261207-true-racetrack-ring-torus-with-a-wide-retracting-periodic-strip.json",
+  "field_source": "topics/visible-flex-new-mechanism/scripts/r940_export_all_nine_closed_racetrack_spheres_with_the_true_two_saddle_shoulders_and_material_roof_two_jets.py",
+  "field_blob": "95545b58c1f5b5fcd8dca506768ac9657dd6e439",
+  "route_source": "topics/visible-flex-new-mechanism/scripts/r940_price_the_full_initial_distance_routes_between_the_registered_racetrack_shoulder_material_on_the_new_closed_sphere.py",
+  "route_blob": "acc32dd0b89f594a74e5ef9c1fe100aae67fff56",
+  "retained_artifact": 16053505893,
+  "retained_sha256": "b023ae95f03832926468ba6d24aa5bff0626834ca3f1a1c60e9f18494e2c3f4d",
+  "drawing_n": 192,
+  "hard_angular_stride": 2,
+  "phases": 9,
+  "common_metric_width": 1.5,
+  "complete_certified_reach": 0.925
+}
