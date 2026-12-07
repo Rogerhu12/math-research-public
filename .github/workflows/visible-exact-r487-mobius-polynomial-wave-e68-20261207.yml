@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/visible-exact-r487-mobius-polynomial-wave-e68-20261207.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_mobius_wave_design.py'
   workflow_dispatch:
 permissions:
   contents: read
