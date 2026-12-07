@@ -1,5 +1,18 @@
 # Correlated physical polar compression at the nonlinear rotation lock
 
+## All seventeen incident modes
+
+At the same R556 nonlinear four-mode solution with rotation \(\alpha_{1693}\), use every incident index from 8 through 24. The physical weak matching matrix, with the adjoint raw northern test, is invertible and satisfies
+\[
+ \|W^{-1}\|_{2\to2}<172.491598,\qquad r_{\rm comparison}<.934755212.
+\]
+The southern and northern polar responses and both wave legs include all angular modes before taking the seventeen tests. The controls, the continuous radial low space of R565 and the other incident coordinates still have to be coupled to this finite matrix.
+
+The last extension of the [compact receipt](2026-12-07-e68bc6c3-R563-physical-compression-receipt.json) adds the two true polar discrepancies at 23 and the northern quartic enclosures for 20, 21, 22 and 23. Each new northern enclosure has 18113 physical radial panels and 2048 angular cells. Cubic and quartic hashes match both endpoints and the body residual. The mean is included. Unaltered or conservatively enlarged half-wave norms suffice wherever a new matching half estimate is unavailable. The original quartic job identifiers, signed interval Gram matrix, four exceptional entries, whole critical propagation cost and all sixteen directed comparison vertices are retained by the arithmetic source below. Applying its default calculation to these data gives .9347552119427497 and 172.49159795297234. The previous fifteen- and sixteen-mode results remain available from the intermediate ledgers.
+
+## Earlier submatrices
+
+
 Use the R556 nonlinear four-mode solution with rotation $\\alpha_{1693}$, the physical material angle and the exact compact endpoint heights of R563. Rows are southern launches. Columns can be northern raw waves or northern adjoint raw tests as in the final section of R563. The true polar graphs and the material propagation include the mean and every intermediate angular mode before the final tests. The fifteen incoming indices are $8,9,10,11,12,13,14,15,16,17,18,20,21,22,24$. The complete one-sided physical closure matrix on these coordinates has Euclidean inverse norm below **114.251**. Its directed comparison radius is below **.910553**.
 
 For the additional ports the [frozen height and unsigned numerator](r508_physical_material_integral/prescribed_material_cap_traces.py) are constant radial cubics throughout the two genuine root boxes. Their numerator has zero evaluation displacement. Its physical norm is below 33, by the complete band sample-polynomial norm plus its directed endpoint correction in the signed wave ledger. Charge the same coefficient and shear changes as in R563. Run 47806566293 certified each complete polar discrepancy on 4096 closed angle cells and every radial leaf. Its southern and northern triples use the incident groups $(8,9,11,12,14),(15,16,17,18,19),(20,21,22,23,24)$. The four original R563 ports retain their own signed incident and root evaluation costs.
