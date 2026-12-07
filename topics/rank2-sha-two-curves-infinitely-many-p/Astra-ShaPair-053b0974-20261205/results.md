@@ -45,3 +45,7 @@
 ### R175 补篇：两条实际 CM 分支的同余序与原 period 理想
 
 [完整证明](results/R175-supplement-the-cm-branch-congruence-order-and-the-original-marked-period-ideal.md)。实际两 normalized CM family 的好Hecke像为B={(x,y):x−y∈TΛ}，conductor=TΛ²，完整整q格由H+、W=(H−−H+)/T生成且与B完配。按原Ωp、d0、2δ相位规范，两marked元素为(M137,0)、(0,−M219)。故Λ-Fitt0(B/J)=M137M219/T，Λ-Fitt1=(M137/T,M219/T)，并有conductor余商的两精确因子；T-DVR的Smith指数是min(r1,r2)−1及max(r1,r2)。同余阶(T)不迫两原元素生成conductor，原非消失正是未付的first-Fitting特化。
+
+### R178 Cartier 补篇：自身p移位的真实低窗口伴随
+
+[完整证明](results/R178-supplement-the-first-digit-cartier-adjoint-of-the-shifted-primitive-cusp-row.md)。在full-old ray首位，真正SS消极的单cusp测试u有u♯=Cartier(u/Ha)，精确把cusp cap pl降到l；所有原CM charge同乘barπ⁻¹，Frobenius的点、frame与标量均保留。真实V_pD=D^p/Ha使Cartier(uV_pD)=u♯D。若p(degω−degL)+2g−2<0，借B¹短正合、Serre dual和RR，所有u♯恰满整个对应低窗仿射空间。该对应识别移位漏掉的实际SS residue，未证明其为零；原marked零仍可由此SS项取消所选低窗cusp读数。

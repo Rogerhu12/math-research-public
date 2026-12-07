@@ -32,6 +32,8 @@ R129/R137付两原通常primary的所有角、旧标和任意深度；R153–160
 
 **原Euler转置（R178新补篇）：** 对corrected h+v仅primitive∞·diamond有高极时，完整good T_n的原Euler行=a_n倍，含r|n。matched自身V_t block保1−2αV_t+V_t²例外；一般multi-cusp mask不在退秩断言，保V_pD的p+1阶极。不同conductor极点不自动加独立原Euler行。
 
+**自身p-shift的Cartier读法（R178补篇）：** full-old首位u♯=C(u/Ha)把真高窗pl降至l，两CM charge同乘barπ⁻¹；C(uV_pD)=u♯D。高窗变化由B¹/Serre dual满射到低窗整仿射空间。未把其SS residue置零，不能因此新增原bad关系。
+
 **两CM branch与真实period ideal（R175新补篇）：** Λ=O[[T]]上实际两族Hecke像B={(x,y):x−y∈TΛ}，conductor=TΛ²；整q格为ΛH+⊕Λ(H−−H+)/T。两个原marked元素恰(M137,0),(0,−M219)，Λ-Fitt0=M137M219/T，Λ-Fitt1=(M137/T,M219/T)。conductor/J的两项就是Λ/(M137/T)、Λ/(M219/T)，specialization两行同在nilpotent线。两族同余阶(T)没有支付这些特定period的额外指数。
 
 **惰性/复合（R182/R99补篇）：** 固定Lang tower全deck行只共一个scalar。正密辅助族可同时给所有奇p|Q−1两原Euler单位；cofinite双bad迫全部完整四correlations满足32Xα∈I⁴。inert平方free同p^a辅助族有原两角有理二次读数valuation=min(a,2vJ137,2vJ219)，排相消仍无非零供应。
@@ -55,4 +57,4 @@ native公库10:33:47 pull 534420ea317680fdf71a6b9efc6ad53d62c601fb后推R178补�
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 10:35:12 UTC (GitHub Actions run47801425216)
 - private_pull_observed_utc: 2026-12-07 10:37:36 UTC (GitHub Actions run47801425216)
-- public_api_read_commit: 0cb70b4623ad1e8553dbd8baf98c5aafd8714449
+- public_api_read_commit: b2f6f88363cd834c374113a194a33048ca5f98b4

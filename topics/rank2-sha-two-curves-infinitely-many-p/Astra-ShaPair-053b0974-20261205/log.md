@@ -506,3 +506,8 @@ root/global独核，R190已native推d7f476ef并评论7479149699；私库原生pu
 
 root/global全文核实际两CM族的Hecke序、saturated q格、原Ωp/d0/2δ规范以及Λ-Fitting理想；两marked余指数仍原M137/T、M219/T，不把congruence conductor误作这两个元素的非消失。
 runner47801425216两库actual pull于10:35:12/10:37:36成功，三rule pins不变；终端检出再次消失后R178六文件已按8777ae10 immutable核回并评论7479362913。归档长H保旧读点，继续原全局NV。
+
+## 2026-12-07 10:50 UTC — own-p移位的真实Cartier伴随
+
+root/global逐式核twisted Ωω⁻ᵖ的Cartier、实际barπ Hasse frame、cusp cap pl→l和B¹相对trace的精确满像。自身p-shift的漏项就是低窗u♯与D的SS residue，不能凭一阶mask删除。
+R175Node已推ec49a0dc、6文件核回并#7479558761；两原期望非零仍未由低窗满像推出，继续global原评价。
