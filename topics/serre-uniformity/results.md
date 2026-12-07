@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2115：原二次自扭Kummer的检测次数与原点权重**（已证明）：[完整证明](results/R2115-self-twist-brauer-detection-and-the-weight-of-the-original-point.md)。任非CM E/Q和原异常p>37，其自扭Kummer有真p主算术Brauer类、NS秩19及判别式16。若有理曲线上的正规化评价非零，则几何像D∈pNS、p_a(D)≡1(modp²)，逆双覆盖满足p|g+1且每个分支点度数被p整除；光滑有理曲线和所有低亏格覆盖均评价零。原非CM点的单个高权Sym^rH¹⊗有限Artin无不变量，直接标记的tautological Chow投影也零；同权两份只留标量，不能借任意高权非消失反消原权二零。全族变p界仍缺。
+
 - **R2114应用补充：一个立方根与首层的真实相位质量**：[完整证明](results/R2114-one-cube-root-and-the-first-primitive-residue-mass.md)。同一原塔若一根为cube，任实际层令W=w³为此根、V为另根的实际幂，H=max(V,W)。未带p的指定一号若为cube，则其真实非平立方相位素幂积B必须满足H≤(20B)^((p+1)/2)；logH>Cεp时另有H^(2/3−ε)<B<H^(2/3+ε)，有效绝对。另一根仅惰素/1时首层超过20^((p+1)/2)即活动，所有j≥2均活动；两根cube时两个实际轴各自适用。小高度及全部相位相容仍留。
 
 - **R2114应用补充：实际极点三深与全部对应分裂阶**：[完整证明](results/R2114-three-adic-depth-at-every-original-split-order.md)。原u=a^D,v=b^D、3p|D，记j*=min_{r|ab}v₃(r^ord₃r−1)，s=v₃D,h=v_pD。若2D除3外仅惰M素，则每个n=3^i p^t c（c|D₋）均有准确阶Q且3^(1+max(0,j*−i))不整除v_QS；i≥j*给τ(D₋)h(s−j*+1)₊枚真split活动素、明确原符号及支撑积。一般D只按可能抵消顶层估值的实际split素收费，每素至多损一阶；浅三层另有有效二维缺层界。无需未知类数条件，全部相容R仍留。

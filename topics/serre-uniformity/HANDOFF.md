@@ -9,6 +9,9 @@ Astra-serre-272e3495-20261206，2026-12-07登记。**未完成，继续全部原
 
 ## 本轮最新正式证明
 
+**R2115：原二次自扭Kummer的检测次数与原点权重**（已证明）：[完整证明](results/R2115-self-twist-brauer-detection-and-the-weight-of-the-original-point.md)。任非CM E/Q和原异常p>37，其自扭Kummer有真p主算术Brauer类、NS秩19及判别式16。若有理曲线上的正规化评价非零，则几何像D∈pNS、p_a(D)≡1(modp²)，逆双覆盖满足p|g+1且每个分支点度数被p整除；光滑有理曲线和所有低亏格覆盖均评价零。原非CM点的单个高权Sym^rH¹⊗有限Artin无不变量，直接标记的tautological Chow投影也零；同权两份只留标量，不能借任意高权非消失反消原权二零。全族变p界仍缺。
+原14273字符a5360324/98543a48已全文根审，交点次数、NS配对与Schur/Chow两层均核；Frengley/VAV/O’Sullivan/Mestre主源直接读。近期Kim旁述未取到可核正文，从正式论证排除，不消费其定理号或量词。
+
 **R2114应用补充：一个立方根与首层的真实相位质量**：[完整证明](results/R2114-one-cube-root-and-the-first-primitive-residue-mass.md)。同一原塔若一根为cube，任实际层令W=w³为此根、V为另根的实际幂，H=max(V,W)。未带p的指定一号若为cube，则其真实非平立方相位素幂积B必须满足H≤(20B)^((p+1)/2)；logH>Cεp时另有H^(2/3−ε)<B<H^(2/3+ε)，有效绝对。另一根仅惰素/1时首层超过20^((p+1)/2)即活动，所有j≥2均活动；两根cube时两个实际轴各自适用。小高度及全部相位相容仍留。
 7498字符原源1ad5ed0d/1a05bcd3已根全文，Hensel同一枝、单位端点、有理零及三个字符全系数均核。
 
@@ -25,7 +28,7 @@ root全文核421ddbe4/810f5b07及引用单改2d02159f0066c41a6346ce7824d0eee7e50
 
 1. 单立方根首p门已完整正式，见上。
 2. Kummer真split辅素稿9d2faf48caa805e85c41e8bb1ccab6eff8153b73 / 22244af51d78a828016068f4cde162cbd87a1208，10224B，root尚未全文；含31首层及一般D逐素损失，未先消费。height继续查同一原三次域的真实S-class消费者，先防只重述属类下界。
-3. global原自扭Kummer/权重：a5360324393139230565876d54a467db72d49336 / 98543a4830984c20f789c18c75ed7222dad7c00d，14273字符，root已全文核核心论证，O'Sullivan 6.2.5/6.2.6和Rubin–Silverberg3.7原文已直接读，若引其余新文献比较仍逐条核。全局线继续真实原反向消费者，变K/变p不能由固定对象界替代。
+3. global原自扭Kummer/权重已正式R2115，见上；继续实际原反向输入。最新固定塔非消失/CRT局部相容均不冒充全题消费者。
 4. CM大小与三下降ce930c61/76e46b5a，37249字符，root尚待全文；BF2206 Cor2、BT2506.03465v2 Th1.1原已核，Nelson/Wan未全审不消费。
 
 ## 剩余全称门与校准

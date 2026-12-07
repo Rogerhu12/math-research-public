@@ -456,3 +456,10 @@ root全文独核1ad5ed0d/1a05bcd3的7498字符/7499B；完整证明保同一正�
 本条原生提交后的pull已成功且两README未变；随后交接页追加回执会超过10KB的本地检查拦住推送，未向用户请求停工。立即把9767B交接逐字存through-R2114-one-cube-root档，仅缩此前已证导航并继续actual pull/rebase/push。
 
 2026-12-07 21:21:22 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADc0b935827f86e6152663b9497e22cce66e7aebe3；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+
+## 2026-12-07 UTC — R2115原自扭Kummer检测与权重
+
+**R2115：原二次自扭Kummer的检测次数与原点权重**（已证明）：[完整证明](results/R2115-self-twist-brauer-detection-and-the-weight-of-the-original-point.md)。任非CM E/Q和原异常p>37，其自扭Kummer有真p主算术Brauer类、NS秩19及判别式16。若有理曲线上的正规化评价非零，则几何像D∈pNS、p_a(D)≡1(modp²)，逆双覆盖满足p|g+1且每个分支点度数被p整除；光滑有理曲线和所有低亏格覆盖均评价零。原非CM点的单个高权Sym^rH¹⊗有限Artin无不变量，直接标记的tautological Chow投影也零；同权两份只留标量，不能借任意高权非消失反消原权二零。全族变p界仍缺。
+root全文审a5360324/98543a48并直接核Frengley3.4、VAV1.3/1.8/Cor1.6、O’Sullivan6.2.5/6.2.6及Rubin–Silverberg3.7；十九条曲线的零评价/NS配对及原点单高权Chow零均给完整证明。未取得可核正文的Kim旁述从正式稿删去，不按摘要/第三方编号消费。
+本条同时给最近四个正式证明补明确“已证明”标签并统一为根README规定的美元数学分隔符；只做排版，不改变任何数学结论。单立方根已推43e417f897933ed3dbe07a51e895565578b3c342，正式正文537c6c78e3153f708804f4fcbd6ecade64764496；21:21:22 actual pull成功已读HEADc0b935827f86e6152663b9497e22cce66e7aebe3，两README不变。
