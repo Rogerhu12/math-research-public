@@ -10,7 +10,7 @@ L1–15
 
 ## 最近的实测和接续
 
-R125真实两仓拉取在17:49:10／17:49:15 UTC完成，三份README沿用原版本。[交接与当前版本](HANDOFF.md)
+R126真实两仓拉取在18:20:41／18:20:45 UTC完成，三份README沿用原版本。[交接与当前版本](HANDOFF.md)
 
 L16–21
 
@@ -288,4 +288,4 @@ L324–326
 
 ## 第416批：四个原材料块的执行方式比较
 
-从393保存的H040固定自由75°未受试点读取813块前缀，只比较813–816四个原块的串行与两独立进程输出、按原次序的累计值、内存及冷／热耗时。现场材料、几何与块形状沿用原程序。此项只产生执行方式比较表，尚无逐字一致或加速结论。[固定试点参数](parameters/benchmark_H040_fixed_free75_four_original_material_tiles_after_the_813_tile_cursor_4f20805d.json)。
+416运行47887003423／job146866771088已成功，源提交a91efd8ae93aac81692d1789ddff022ab0936d88。393保存的H040固定自由75°未受试点原813块前缀不改，813–816四块的20组输出字节及5组原序累计哈希均一致；无新物理受理步。串行2.131922 s，两进程热态1.183070 s（1.80203倍），含启动冷态4.835626 s；不含双方原逐块物理写盘时间。四块均是局部窗未活动的正侧肩部，不能推广到全部材料区域或整场提速。父与两子抽样RSS和峰4472012 KiB，可重复计共享页；两子的高水位读数与父先前值完全相同，不能当实际独占工作集。[固定参数](parameters/benchmark_H040_fixed_free75_four_original_material_tiles_after_the_813_tile_cursor_4f20805d.json) · [9849 B实测表](results/runs/47887003423/extension-1-benchmark-four-original-H040-free75-unaccepted-trial-material-tiles/output/H040_free75_four_original_material_tiles_after_813.json)（SHA-256 `2025140f0fcee1b5a51d399350440eb20032bd56391b2791681311d8909076f6`）。
