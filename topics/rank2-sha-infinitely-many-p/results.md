@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1238（第二原惰性方向的完整四项公式）**：[证明](results/R1238-the-complete-mixed-inert-readout-and-two-digit-faber-reciprocity.md)。两位整Faber互反补齐严格primitive至q+2p−6；原h_(p+2)给两个高Eisenstein–Kronecker系数及一个含两低系数的LT修正，所有除p已付。真标记扩张源J满足D̂²J=F_(q+p+1)，加权读数为−h_(p+2)^(1/p)。仍缺无穷p全值非零。
+
 - **R1237（已证明）** [原完整标记读数由末四阶导数确定及其归一固定连接](results/R1237-four-derivatives-determine-the-complete-marked-value.md)：总极≤3p+C、竖直次数<p 时 D^k f=0（k≤4）即原全部加权值零；故同D²或D⁴候选即可替代R1236的W。末端Frobenius常数已实际消掉。另付ι_p的两算子及所有原扭点值，整W的无穷非零仍缺。
 
 - **R1236（已证明）** [相对单极原函数与固定向量扩张上的完整原平方来源](results/R1236-the-relative-primitive-and-the-complete-fixed-vector-extension-source.md)：R=D^(p−2)x 满足 dR=(Hx−K)η、R(T(t))=a_T(t)^p−Ha_T(t)。真实Serre流把R1235全t²项归还到固定E₀#、固定(y+xu)²及两次含竖直修正的整算子。全p-curvature最高项被原低阶零关系杀掉；无穷非零仍缺。
