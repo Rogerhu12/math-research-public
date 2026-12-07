@@ -150,3 +150,6 @@
 - [完整非凸载体首轮三次真实物理更新及其尚未消除的度量误差](notes/2026-12-07-three-joint-updates-on-the-complete-nonconvex-carrier-do-not-yet-give-a-rotational-metric.md)。47824637171；保存三步C后续，不重原步，不以受界目标下降冒共同g。
 - [真实帽角产生完整正向球图，但不是低应变解](notes/2026-12-07-the-actual-cap-angle-produces-a-positive-whole-sphere-chart-but-not-a-low-strain-metric.md)。47829646317全580096面正；真实H误19592.90，后继只把它作为新自由坐标初值。
 - [非饱和SPD对数度量残差的精确物理／球图／径密度微分和伴随](results/R940-an-unsaturated-log-metric-residual-has-an-exact-joint-physical-coordinate-and-radial-adjoint.md)。包括目标逆平方根、矩阵log重根与全部自由变量；代数核不替存在性。
+
+- [34355 站解析初球的三阶场导和 220 步固定初度量实算](results/R940-the-selected-analytic-34355-site-sphere-has-resolved-material-jets-but-a-220-step-fixed-initial-metric-whole-surface-optimization-misses-the-required-bounds.md)。47833116011 二十五时完整场回存，真实受限几何与共同度量均未过。
+- [真实近直径材料点的 30 步投影同胚及完整二阶导](results/R940-thirty-small-projected-maps-carry-two-nearly-diametral-materials-on-the-complete-34355-site-analytic-sphere-with-independent-second-jet-checks.md)。47834533362 保初厚度和整像，两标真弦由 4.344826 降至 1.719659；相对度量实峰 122.991，去标像差为零。
