@@ -134,3 +134,27 @@ $$
                  \tau(F^\sharp_{q+2p-1})=C\widehat L v .            \tag{10}
 $$
 Here the next term after $Y^{-q-2p+1}$ in $(Y^\sharp)^{-q-2p+1}$ is $dY^{-2p}$ and all further terms have nonnegative degree. Equation (10) matches the entire linear coefficient of the mixed source with the original divided operator. The corresponding scalar $A$ also changes under this coordinate choice and remains part of its marked evaluation.
+
+
+## Both lower native equations on the same fixed operator
+
+Put $\mathcal A_j^\vee(H)=\sum_Te_T^pH(T,a_T)$. The two unconditional lower moments give
+$$
+ \mathcal A_j(\partial_u\widehat L F)=0,\qquad
+ \mathcal A_j^\vee(\widehat D\widehat L F)=0.                       \tag{11}
+$$
+These are values with specified weights; they do not follow from differentiating a vanishing value.
+
+First $\widehat D F=c(x-u^2)/6$. Taking a further derivative gives R1237's $\widehat D^2F=cv/3$. The difference is killed by $\widehat D$, hence by $\partial_u$ since $\widehat D^p=c\partial_u$. Its degree in $u$ is less than $p$, so it is a scalar $p$th power. Its bound $p+3$ makes the root have at most a simple pole at $O$, and the nontrivial character excludes a constant.
+
+Let $B'=F_{q+p-1}$. Formula (6) gives $L B'=B-x^p$ by its two principal terms and the nontrivial phase. Positive terms in $B'$ contribute no pole under (6). Consequently $\widehat D\tau(B')=x-\tau(B)$ and (9) gives
+$$
+       \tau(B')=\tfrac C2\widehat L(u^2-x)+(\alpha_p-1)u .          \tag{12}
+$$
+For the integration step the derivative of the difference is zero. Since $D B'=F_{p+1}^p$ and $D^2B'=0$, its inverse $\tau(B')$ has degree one with bound $p+2$: the scalar part has principal part $-C\operatorname{PP}(Z Y^{-p-1})$, as in (7) of the mixed note. The same bound holds on the right of (12), which has vertical degree at most one because its top scalar coefficient before $\widehat L$ is constant. Thus the derivative-zero difference again has a scalar $p$th root of pole order at most one and is zero by its phase. Now $F_{(p+1)(q-1)+1}=(B')^p$ and $h_{p+1}=0$ give $\mathcal A_j^\vee(\tau(B'))=0$. In detail the weight for $h_{p+1}^{1/q}$ is $-e_T^p$, as in (1); the extra powers of $p$ are field Frobenius. Also $\mathcal A_j^\vee(u)=0$ is the original weight-one central value. Substituting $\widehat DF=c(x-u^2)/6$ in (12) proves the second equation in (11).
+
+For the first, the $u$ coefficient of $\tau(F_{2q-1})$ is $C x^p$ by $D F_{2q-1}=F_{2p}^p$ and $D^2F_{2q-1}=0$. It is also the $u$ coefficient of $3C\partial_u\widehat L F$ by $[u^2]F=B_0/6$ and $LB_0=x^p$. The difference is scalar. Formula (6) shows $LF_{2q-1}=-F_{q+p}+\mathrm{constant}$, and $F_{q+p}=F_{p+1}^p$. On the other side $\widehat D(3C\partial_u\widehat L F)=\widehat L u$ and $\widehat L u=F_{p+1}+\mathrm{constant}$. Indeed $D\widehat L u=-Lx=-F_{p+2}=DF_{p+1}$, and the remaining $p$th power has root of pole order at most one. Thus the derivative of the scalar difference is constant. Subtracting a multiple of $S$ leaves a $p$th power of a function of pole order at most two, since each original term has bound $2p+O(1)$. Its root is a combination of $1$ and $x$, both excluded by the weight of the difference. It follows that
+$$
+       \tau(F_{2q-1})=3C\partial_u\widehat L F+\lambda_0 S
+$$
+for a scalar $\lambda_0$. The true $h_2=0$ gives $\mathcal A_j(\tau(F_{2q-1}))=0$ and the original $h_1=0$ gives $\mathcal A_j(S)=0$. This proves the first equation.
