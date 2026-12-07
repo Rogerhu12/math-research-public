@@ -104,3 +104,26 @@ For \(J>1728\), apply (2) independently to the real two-line augmentation and th
 shows both strict relative ranks, over the Hecke field in the corresponding fixed spaces, since \(W_4\) has no \(F_2\)-fixed vector. For every such system the real-quadratic toral selection and rank bridge of [R2113](../results/R2113-unconditional-real-toral-spanning-and-every-original-two-neighbor-central-zero.md) force \(L(GW_2,1)=0\). The monomial \(W_4=\operatorname{Ind}_{F_2}^{\mathbf Q}\psi\) and Zhang's theorem over that same totally real cubic, as in the [four-line paper](2026-12-07-the-second-octahedral-summand-and-the-fixed-even-scalar-at-four-and-eight.md), force \(L(GW_4,1)=0\). Both are holomorphic and of sign \(+\); for either parity \(G\) has sign \(-\). The degree-six permutation identity now proves (4) for the original \(F_6\). No independence of two unrelated residue-field supports is used.
 
 Across all types the excluded small orders number at most \(p^{1/2+o(1)}\) and contribute \(p^{3/2+o(1)}\) forms. In particular, along families satisfying the stated real two-division hypotheses, if \(h(J)/(p\log p)\to\infty\) then all but \(o(p^2)\) systems have the two simultaneous rank increases and (4). This includes any family with \(\log n/(p\log p)\to\infty\), regardless of \(\log^+|J|\). In the \(K=\mathbf Q(\sqrt{-3})\) branch the three-dimensional lower bound of R2063 gives \(h(J)\gg p^{4/3}\) for all rational \(J\); hence this implication there needs no archimedean-size premise. More generally one may insert any proved whole-height lower bound in (3). The inequalities impose a restriction in the presence of torsion systems; the uniform exclusion of an isolated exceptional prime remains open.
+
+## Every system at a second exceptional layer
+
+There is also a one-system consequence with a numerical coefficient for all three maps. If any one actual neighbor map is torsion in one system, use just the first normalized row at each of its type conjugates. Its pivot entry is \(1\), so \(D=1\) in the single-row argument irrespective of the number of other systems. Equation (9) and the fixed Parseval product give the following necessary inequality:
+\[
+                  \log n\ \le\ \frac{mp(p-1)}{8}\log p .                        \tag{11}
+\]
+At \(m=2\) this is the earlier bound of the two-neighbor theorem. At \(m=4,8\) the same estimate uses the unit odd-frequency pair differences on the four or eight actual branches. In the eight-line case it holds separately for each of the two signed maps.
+
+For an original nonintegral point whose genuine normalizer depth at \(p\) is at least two, the Tate condition gives \(p^2\mid v_q(n)\) at every pole. If instead the same original curve has a larger exceptional prime \(p'>p\), it gives \(pp'\mid v_q(n)\). In either case \(n\ge(2p-1)^{p^2}\), which exceeds the bound in (11) even for \(m=8\). Every system of every indicated type \(d>4\), in either parity, consequently detects every applicable map simultaneously. In the real \(S_3\) case of (3) this proves both successive strict rank increases and (4) for **every** such \(g\), including types below the order cutoff in (2). This deduction does not require a lower estimate for \(|J|\) at infinity.
+
+
+The same denominator estimate also gives a fixed first-layer threshold. Uniformly in the pivot indices \(n_j<p\), Deligne gives \(|a_{n_j}(g)|\le\sqrt p\,p^{o(1)}\), since the divisor function through \(p\) is \(p^{o(1)}\). The Euclidean length of each row is at most \(\sqrt r\,p^{1/2+o(1)}\). Hadamard in (5) therefore gives
+\[
+          \frac{\log |N D|}{2[F:\mathbf Q]}
+                 \le k\bigl(\tfrac12\log r+(\tfrac12+o(1))\log p\bigr)
+                 \le (1+o(1))k\log p .
+\]
+For \(M=\log n/(p\log p)\), if \(M\ge M_0>m/2\), (10) yields
+\[
+                  \frac r{s_\alpha}\le \frac{3}{2M_0/m-1}+o(1).                \tag{12}
+\]
+The error is uniform for fixed \(M_0\), for all \(d>4\) and for every actual curve. At \(m=2,4\) the two upper bounds have sum \(3/(M_0-1)+6/(M_0-2)\), strictly below one as soon as \(M_0>6+\sqrt{22}\). Thus for the real \(S_3\) case, \(n^{1/p}\ge p^{11}\) gives both successive relative ranks and (4) for at least \((1/30-o(1))s_\alpha\) systems in **every** indicated unordered type, in both parities. This includes original first-layer denominators for which the integer \(n^{1/p}\) has at least eleven prime factors counted with multiplicity. Every such factor is at least \(2p-1\). Here the estimate uses the individual finite-place inequality (10) and does not require the high-order condition for the complex estimate.
