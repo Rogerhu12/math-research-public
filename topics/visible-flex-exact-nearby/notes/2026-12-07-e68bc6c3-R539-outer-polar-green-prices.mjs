@@ -29,12 +29,14 @@ function capForcing(m,north,E,shell,restored=false){
  const para=north?div(mult(q(3),E),q(16)):0n;
  return {total:add(para,shell?0n:add(div(c,sq(wc)),polarShift)),angular:add(mult(n,para),shell?0n:add(div(cg,sq(wc)),mult(n,polarShift)))};
 }
-function prices(records,m,north,shell,N=240,restored=false,expose=false){
+function prices(records,m,north,shell,N=240,restored=false,expose=false,loads=null){
  const rows=records.filter(x=>x.side===(north?'north':'south'));
  const T=q(north?'3.0599999999':'2.3999999999'),h=div(T,q(N)),w=q(north?'.20':'.19'),wh=q(north?'.207':'.200');
- const E=q(shell?(m===3?'5.628e-10':'4.644e-10'):(restored?(m===3?'2.259053e-9':'4.439324e-9'):(m===3?'2.976e-8':'2.352e-8'))),tr=mult(q('1.000008'),E);
+ const E=loads?q(loads.energy):q(shell?(m===3?'5.628e-10':'4.644e-10'):(restored?(m===3?'2.259053e-9':'4.439324e-9'):(m===3?'2.976e-8':'2.352e-8'))),tr=mult(q('1.000008'),E);
  const body=restored?add(shell?0n:q('1.70e-9'),mult(q('.70'),E)):add(shell?0n:q('4.017e-8'),mult(q(20),E));
- const cut=capForcing(m,north,E,shell,restored),eg=add(mult(q('.09'),tr),mult(q('7.25'),cut.angular),mult(q('.62'),cut.total)),em=add(mult(q('.50'),tr),mult(q('7.4'),cut.total));
+ const cut=capForcing(m,north,E,shell,restored);
+ if(loads){cut.total+=q(loads.cut);cut.angular+=mult(q(3*m),q(loads.cut));}
+ const eg=add(mult(q('.09'),tr),mult(q('7.25'),cut.angular),mult(q('.62'),cut.total)),em=add(mult(q('.50'),tr),mult(q('7.4'),cut.total));
  const lam=q('2.004'),mu=q('1.94'),one=Array(N).fill(U),zero=Array(N).fill(0n);
  const stepDown=k=>k*T/(U*BigInt(N));
  const arrays=[];
@@ -71,7 +73,7 @@ function prices(records,m,north,shell,N=240,restored=false,expose=false){
   for(let i=0;i<N;i++){
    const z0=mult(trPrice[i],restored?mult(t,q(".707108")):t),Y=add(dot(dir[i],g),z0,mult(gy[i],theta)),Z=add(dot(ref[i],g),z0,mult(gz[i],theta)),
     P=add(dot(mean[i],g),mult(eMinus[i],constant)),p=add(P,div(Z,q(3))),a=div(Y,q(3));
-   const [ay,az,ap,qv,qf]=sourceBounds[i];const G=add(mult(ay,Y),mult(az,Z),mult(ap,P),mult(qv,t),mult(qf,F));
+   const [ay,az,ap,qv,qf]=sourceBounds[i];const G=add(mult(ay,Y),mult(az,Z),mult(ap,P),mult(qv,t),mult(qf,add(F,loads&&!hom?q(loads.strong[i]):0n)));
    out.push(detail?[t,mult(wh,p),mult(wh,a),add(G,Y,mult(q('1.002'),p)),add(Z,mult(q('1.002'),a)),add(Y,mult(q('1.002'),p)),p,a,Y,Z]:G);
   }
   return out;
@@ -87,7 +89,7 @@ function prices(records,m,north,shell,N=240,restored=false,expose=false){
   positiveMajorantNorm:show(ratio),linearTail:show(tail),field:show(E),cut:show(cut.total),cutAngular:show(cut.angular),
   realJets:collect(N),interiorRealJets:collect(inner),interiorTimeAtLeast:show(T*BigInt(inner)/BigInt(N))};
 }
-export function polarDirectionalRows(data,m,north){return prices(data.rows,m,north,false,240,true,true);}
+export function polarDirectionalRows(data,m,north,loads=null){return prices(data.rows,m,north,false,240,true,true,loads);}
 export function prove(data){return [3,7].flatMap(m=>[false,true].flatMap(n=>[false,true].map(s=>prices(data.rows,m,n,s))));}
 export function proveWithRestoredParameterSeed(data){return [3,7].flatMap(m=>[false,true].map(n=>prices(data.rows,m,n,false,240,true)));}
 if(process.argv[1]?.endsWith('R539-outer-polar-green-prices.mjs')){

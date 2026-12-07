@@ -17,11 +17,11 @@ import {middleDirectionalRows} from './2026-12-07-e68bc6c3-R539-middle-radial-je
 const norm2=(...x)=>root(add(...x.map(sq)));
 const up=x=>q((x*(1+2e-12)+1e-120).toPrecision(16));
 function cubeRoot(a){let l=0n,r=mx(U,a);while(l+1n<r){const c=(l+r)/2n;if(c*c*c>=a*U*U)r=c;else l=c;}return r;}
-function quote(m,mid,outer){
- const E=q(m===3?'2.259053e-9':'4.439324e-9'), eta=div(E,q(16)), gm=mult(q('1.234'),eta);
+function quote(m,mid,outer,tube=null){
+ const E=tube?q(tube.energy):q(m===3?'2.259053e-9':'4.439324e-9'), eta=div(E,q(16)), gm=mult(q('1.234'),eta);
  const cm=mult(root(q(2*m+1)),q('1.000008'));
  const tRoot=q('3.461'),ampWidthRoot=q('1.454'),iw0=q('1.588'),p0=q('1.514'),a0=q('.514');
- const mesh=middleDirectionalRows(mid,m);
+ const mesh=tube?tube.middle:middleDirectionalRows(mid,m);
  const rows=mesh.map((v,i)=>{
   const a=mid.upper[i].map(up),left=mid.groups[i],right=mid.groups[i+1];
   return {v,met:[a[11],a[14],a[12],a[13],a[7],mx(0n,a[15]<q('2.478')?a[15]:q('2.478'))],
@@ -29,7 +29,7 @@ function quote(m,mid,outer){
  });
  const cuts=[];
  for(const n of [false,true]){
-  const c=polarDirectionalRows(outer,m,n);
+  const c=tube?tube.polar[+n]:polarDirectionalRows(outer,m,n);
   cuts.push(c.cut.map(q));for(const v of c.jets)rows.push({v,met:
    ['.156','.668','.603','.0111',n?'.207':'.200',n?'2.51':'.997'].map(q),
    len:div(q(n?'3.06':'2.4'),q(240)),active:false});
@@ -82,12 +82,15 @@ function quote(m,mid,outer){
   cap+=add(complexFee,primitive,drift);
   const endpointFlux=mult(add(mult(q('.25'),ht),mult(q('.02'),ha)),mult(H0,E));
   flux+=endpointFlux;
-  capSummary.push({side:b?'north':'south',Y:show(Y),complexT:show(aperture),Pprime:show(Pprime),Cauchy:show(complexFee),primitive:show(primitive),drift:show(drift),flux:show(endpointFlux)});
+  const rawD=add(dD,mul(q('.121'),cm,p));
+  const rawCut=div(add(complexFee,primitive,mult(rawD,ht)),W2);
+  capSummary.push({...(tube?{rawNormalized:show(mult(q('1.0003'),rawCut))}:{}),side:b?'north':'south',Y:show(Y),complexT:show(aperture),Pprime:show(Pprime),Cauchy:show(complexFee),primitive:show(primitive),drift:show(drift),flux:show(endpointFlux)});
  }
  const total=add(first,second,third,fourth,small,mul(q('1.00002'),add(cap,flux)));
  return {m,E:show(E),maximumRelativeWChange:show(maxDw),first:show(first),second:show(second),
  amplitudeWithoutF:show(third),unprojectedDensityVariation:show(fourth),baseDensity:show(small),cap:capSummary,total:show(total)};
 }
+export function tubeWeakRemainder(m,mid,outer,tube){return quote(m,mid,outer,tube);}
 export function actualNewtonRemainder(mid,outer){return [3,7].map(m=>quote(m,mid,outer));}
 if(process.argv[1]?.endsWith('R539-true-newton-remainder.mjs')){
  const get=n=>JSON.parse(readFileSync(new URL('./2026-12-07-e68bc6c3-R539-'+n+'-coefficient-receipt.json',import.meta.url)));

@@ -11,21 +11,21 @@ const div=(a,b)=>ceil(a*U,b),sq=a=>mult(a,a),mx=(a,b)=>a>b?a:b;
 const show=x=>{const a=10n**25n,n=ceil(a*x,U);return String(n/a)+'.'+String(n%a).padStart(25,'0');};
 function root(a){let l=0n,r=mx(a,U);while(l+1n<r){const t=(l+r)/2n;if(t*t>=a*U)r=t;else l=t;}return r;}
 
-function rate(row,m,supportsShell){
+function rate(row,m,supportsShell,energy,forcing){
  const r=row.map(x=>q((x*(1+4e-14)+1e-120).toPrecision(16)));
  const [di,x,mc,baseP,baseA,V,eta,wa,wi,abU,diff,j,d,s,xj,ak]=r;
- const E=q(m===3?'2.259053e-9':'4.439324e-9'),n=q(3*m),width=sq(wa);
+ const E=energy?q(energy):q(m===3?'2.259053e-9':'4.439324e-9'),n=q(3*m),width=sq(wa);
  const H=q('1.006e-9'),dw=add(mul(q(2),q('2.849424e-12')),mul(q(2),q('1.514'),q('2.047814e-11')),
    mul(q(2),q('.514'),q('2.436719e-12')),q('1e-20'));
  const shellFree=add(mul(j,q('1.885e-9')),mul(add(d,xj,mul(q(2),s)),H),mul(j,q(2),sq(H)),mul(j,ak,dw));
  const F=supportsShell?mx(shellFree,q(m===3?'5.59948e-9':'5.52433e-9')):shellFree;
- const raw=mul(width,di,F),ep=div(mul(width,eta),q(16)),kp=mul(width,di,q(11));
+ const raw=mul(width,di,add(F,forcing?q(forcing):0n)),ep=div(mul(width,eta),q(16)),kp=mul(width,di,q(11));
  return {n,E,wi,wa,abU,diff,j,d,s,xj,raw,ep,kp,
    az:add(baseA,mul(n,x)),ap:add(baseP,mul(n,mc)),av:mult(width,V),x,baseA};
 }
-function prices(data,m,expose=false){
+function prices(data,m,expose=false,loads=null){
  const {upper,groups}=data,N=upper.length;
- const rows=upper.map((r,i)=>rate(r,m,groups[i]<=6.230920331077982-.00097656249&&groups[i+1]>=6.230920331077975-.01806640626));
+ const rows=upper.map((r,i)=>rate(r,m,groups[i]<=6.230920331077982-.00097656249&&groups[i+1]>=6.230920331077975-.01806640626,loads?.energy,loads?.strong[i]));
  const w=q('1e-13'),lo=(a,b)=>q(groups[b]-groups[a])-w,hi=(a,b)=>q(groups[b]-groups[a])+w;
  const n=q(3*m),E=rows[0].E,hv=q('1.000008'),ha=q('.707108');
  const basis=root(q(2*m+1)),theta=root(q(2*Array.from({length:m},(_,j)=>(3*j+3)**2).reduce((a,b)=>a+b,0)));
@@ -70,7 +70,7 @@ function prices(data,m,expose=false){
   largestAt:worst.map(i=>[groups[i],groups[i+1]]),slopeWindows:worst.map(i=>origin[i]),supAbsZtOverW2:normalized,
   metricJet:show(div(mul(q('2499.092'),E),q(16)))};
 }
-export function middleDirectionalRows(data,m){return prices(data,m,true);}
+export function middleDirectionalRows(data,m,loads=null){return prices(data,m,true,loads);}
 export function middleRadialJets(data){return [3,7].map(m=>prices(data,m));}
 if(process.argv[1]?.endsWith('R539-middle-radial-jet-prices.mjs')){
  const d=JSON.parse(readFileSync(new URL('./2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json',import.meta.url)));
