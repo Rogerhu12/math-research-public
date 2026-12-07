@@ -63,3 +63,43 @@ For each sufficiently large $p$, each $a\ge1$ and any independent rational point
 For clarity, write $V=E[p]$. The fields $K$ and $\mathbf Q(E[p^m])$ are disjoint over $\mathbf Q$ for all $m$ and large $p$: the full linear image has only one quadratic quotient, through the determinant (its special linear subgroup is perfect), giving the quadratic field of conductor $p$. Over $K(E[p^{a+1}])$ the simultaneous translations on $p^a$-division points of these three independent points fill $E[p^a]^3$. To check this first modulo $p$, the scalar $2I$ is central in the finite linear Galois group and acts as $2$ on $V$. Sah's lemma gives $H^1(\operatorname{Gal}(K(E[p^{a+1}])/K),V)=0$. Thus the three Kummer classes remain linearly independent on that field, excluding the fixed prime divisors of their saturation index. The translation image there is a $\mathrm{GL}_2(\mathbf F_p)$-submodule of $V^3$. A proper submodule is killed by some nonzero scalar row $V^3\to V$: $V^3$ is a direct sum of copies of the simple standard module with endomorphism ring $\mathbf F_p$. This contradicts the independence. Reduction of the level-$p^a$ translation image is therefore $V^3$, and Nakayama proves fullness at level $p^a$.
 
 Choose a rational Frobenius lift with nontrivial restriction to $K$ and matrix $A=\operatorname{diag}(1,-1+p^a)\bmod p^{a+1}$. Its determinant and trace give the required two congruences. For division points $R_i$ of order of division $p^a$, write $gR_i=\epsilon_i R_i+z_i$, where $\epsilon_1=\epsilon_2=1$, $\epsilon_-=-1$. Changing a lift permits three independent arbitrary $z_i\in E[p^a]$ by the preceding translation result. Then $g^2R_i-R_i=(A+\epsilon_i)z_i$ at this level. This runs freely over the positive line for each rational point and over the negative line for the twist point. Chebotarev gives the claim in the finite Galois field obtained by adjoining the indicated points and torsion. In particular an auxiliary prime can satisfy the necessary restriction (4) even at full division depth. These prescribed finite Kummer values do not determine the class $\xi$ itself or force a nonzero $B_\ell$ for infinitely many $p$.
+
+## Arbitrary moving trace and the exact observer distribution
+
+The evaluation (2) also handles $q\nmid a_\ell$. Write
+$$
+ d=\min(w,v_p(a_\ell)),\qquad
+ p^t=\operatorname{ord}\left(\frac{n+a_\ell}{p^d}\bar P_-\right).
+$$
+For $a_\ell=0$ take $d=w$, and for $d=0$ set $t=0$. On $T=E[q]$, $F^2-1=a_\ell F$ since $q\mid n$. Consequently $T^{F^2=1}=E[p^d]$ and $T/(F^2-1)T$ identifies with $E[p^d]$ by multiplication by $p^{w-d}$. Apply this multiplication to the Frobenius value of the $q$-Kummer cocycle of $P_-$: if $qR=\bar P_-$, then $p^d(p^{w-d}R)=\bar P_-$. The computation of (3) at level $p^d$ gives exactly $-((n+a_\ell)/p^d)\bar P_-$. The unramified–singular Weil pairing agrees, since $e_q(X_0,T_0)=e_{p^d}(X_0,p^{w-d}T_0)$ for $X_0\in E[p^d]$, $T_0\in E[q]$. Thus (4) strengthens to $s+t\le d$ and (5), (6) remain true for all good inert $\ell$ and every $w>0$ under the same fixed large-$p$ assumptions.
+
+The coefficient $k$ in (5) is unique modulo $q$ because the Kummer class $\eta$ of $P_-$ has order $q$ already over $H$ (inflation–restriction). Put $d_k=\min(w,v_p(k))$, including $d_k=w$ if $k=0$. In fact
+$$
+        v_p(\operatorname{ord}B_\ell)=a-d_k+s.
+\tag{7}
+$$
+By R1225 the divisibility depth of the actual $U$, truncated at $a$, is $a-b$. It is at most $w$ by the moving bound, or simply by $(\sigma-1)U=\binom n2Y-\sigma W$. Therefore the order of $\xi$ is $p^{w-a+b}$, including the case $w=a$ and $U$ divisible beyond $a$. Its order is at least the order $p^s$ of the moving localization; $p^s\xi=k\eta$ has order $p^{w-d_k}$. This proves (7). In particular $s\le d_k$, as follows also by multiplying the relation by $p^{w-s}$. For $p\nmid a_\ell$ one has $s=t=0$ and $U\equiv kP_-\bmod qE(H)$ on the complete ring class field at every available division depth.
+
+The order $p^s$ admits a separate readout by comparing reductions of the actual $D_2Y$ with $\bar P_-$ at *other* good primes. For fixed $p,\ell,w$ choose an inert rational observation prime $r\ne p,\ell$ with arithmetic Frobenius on $E[p^{w+1}]$ conjugate to $\operatorname{diag}(1,-1+p^w)$. Every such $r$ splits over $K_r$ in $H/K$: rational Frobenius is outside the index-two cyclic subgroup of the generalized dihedral group, hence squares to the identity. All reductions can therefore be taken in $\mathbf F_{r^2}$. On $Q\in E(\mathbf F_{r^2})$ use the actual finite Kummer evaluation
+$$
+ C_r(Q)=\frac{a_r}{q}F_r Q-\frac{r+1}{q}Q\quad\in E[q].
+$$
+As in (3) this is $q$-Kummer evaluated on $F_r^2$. Impose also that $C_r(\bar P_-)$ has order $q$, a positive-density additional condition by the Frobenius argument above. Since $\xi$ and $\eta$ have negative sign, both Frobenius values lie in the same cyclic negative line. Define the unique $\lambda_r\in\mathbf Z/q$ by
+$$
+ C_r(\bar U)=\lambda_r C_r(\bar P_-).
+$$
+This is independent of the prime chosen in $H$ above $r$, since $\sigma U\equiv U\bmod q$ and conjugation changes both classes by the same sign. The complete set of these observation ratios, *with equal relative densities*, is
+$$
+          \{\,z\in\mathbf Z/q:p^s z=k\,\}.
+\tag{8}
+$$
+In particular its cardinality is exactly $\operatorname{ord}(\bar X)$. A discrepancy between two observed ratios proves $s>0$, and in that event (1) of the first-jet note implies $b>0$. This readout uses marked CM reductions and a fixed global generator rather than a choice of local division branch. The existence of a discrepancy for infinitely many $p$ remains open.
+
+Here are the Galois details verifying both directions and the density in (8). Put $R=\mathbf Z/q$. Quadratic restriction identifies the two negative classes with classes over $\mathbf Q$ in the twist $T'=E[q]\otimes\chi_K$. On the Galois group of $L=K(E[p^{w+1}])$ the two cocycles are homomorphisms to $E[q]$. Restriction there detects every $R$-linear relation: over $K$ this follows by the central scalar $2I$ and inflation–restriction as above. Write the first class as $\eta$, the second as $\xi$. The order of $\xi$ modulo $R\eta$ is exactly $p^s$: its localization is transverse of order $p^s$, $R\eta$ is finite there, their intersection is zero, and $p^s\xi=k\eta$. Finite and transverse intersect trivially because the first is unramified and an inflated class of this totally ramified extension is detected by inertia. Since $\eta$ has order $q$, all row relations between the two classes are the multiples of $(-k,p^s)$.
+
+View the image of the pair of translation homomorphisms as a space of two-by-two matrices over $R$, with columns the two translations. It is stable by left multiplication by $\mathrm{GL}_2(R)$, hence by all matrix units: use differences of transvections to obtain the off-diagonal units and products to obtain the diagonal ones. Thus the two rows independently range over one common submodule $L_0\subset R^2$. Its ordinary row annihilator is exactly the global relation submodule just computed. Double annihilation returns $L_0$, as is seen by putting any submodule of $R^2$ into elementary-divisor form over $R$. Therefore
+$$
+                 L_0=\{(u,v):p^s v=ku\}.
+$$
+
+Fix an actual rational Frobenius lift $g$ with the specified linear action $A$ in a chosen basis and nontrivial restriction to $K$. Its squared cocycle evaluations for the two twisted classes are $(1-A)$ times their $g$-evaluations. Modulo $q$ this keeps twice the negative row. Varying $g$ over all lifts adds every pair of rows from $L_0$ to this row, each equally often in the finite joint cocycle extension. The squared evaluation already belongs to $L_0$, since $g^2$ acts trivially on $T'$ and $p^s\xi=k\eta$. Thus the negative-row pairs $(u,v)$ range uniformly over precisely $L_0$. Given any $u\in R^\times$, the possible $v/u$ are exactly the $p^s$ solutions of $p^s z=k$, with equal multiplicities. A change of basis, or conjugating $g$ in the full finite extension, changes both Frobenius evaluations by the same isomorphism, preserving primitivity and the ratio. Chebotarev consequently gives equal relative densities $1/p^s$ under the two stated observation conditions, proving (8).
