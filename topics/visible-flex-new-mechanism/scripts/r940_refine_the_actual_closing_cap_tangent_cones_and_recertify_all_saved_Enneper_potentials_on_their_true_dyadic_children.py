@@ -57,7 +57,8 @@ def main():
         d=np.load(next(Path("ledger").rglob("all-ordered-rim-rectangles-"+name+".npz")))
         sc=int(d["scale"]);err=int(d["one_pair_extension"])
         rhs[name]=(d["chord_upper_integer"]*Q+sc-1)//sc+(err*Q+sc-1)//sc
-        hp[name]=np.load(next(Path("half").rglob("half-plane-and-axial-"+name+".npz")))["proof_type"]
+        half_file=next(Path("half").rglob("half-plane-and-axial-"+name+".npz"),None)
+        hp[name]=np.load(half_file)["proof_type"] if half_file is not None else d["proof_type"]
         non[name]=hp[name]==0
     files=sorted(Path("stage").rglob("calibration-*.npz"))+sorted(Path("world").rglob("verified-Enneper-free-tangent-potential-*.npz"))
     bounds=[]
