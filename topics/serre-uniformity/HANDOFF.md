@@ -41,3 +41,5 @@ root全文核421ddbe4/810f5b07及引用单改2d02159f0066c41a6346ce7824d0eee7e50
 2509.18275v1 §3 Lemma6的D∩H′=1不推出投影平，p41/q3/r2只是中间群反例；理想交max估值和全称用法亦不合。未构造原整数反例，不用其强Fermat–Catalan主张。每条完整根核结论立即全文/五元推送并继续open，不在阶段报告结束。
 
 2026-12-07 21:17:40 UTC，root新partialclone后原生actual pull --rebase成功，公库已读HEADf51eb0f5c0c705978bc6a557d0ff8d5b26571785，两README仍原b9484a59/ff744c68，完整stdout已读。21:17执行器再清空，pending正文从会话内保全恢复；当前公/私目录/dev/shm/serre-root-2117和/dev/shm/serre-private-root-2117。私库该次pull仍待完成，最后成功仍21:06:32；不将等待算成功。
+
+2026-12-07 21:18:09 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEAD41ea87b267691ca49b31a3721ec4df73b6b46d25；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
