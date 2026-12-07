@@ -511,3 +511,16 @@ R2055日志CAS409后，根立即实pull尝试获502；启动原只读CI477168462
 R2056三挠层补充已加入正式正文：充分大p时Q(E[3])与p∞塔交阿贝尔，阈值另含R2054，不误称八百万。二阶导群Q8和实际p惯性已根核；全3∞塔未在此证明。
 
 07:47公库实际pull因ENOSPC失败；私库本地先核clean且无未推commit，再试cone+sparse-index压缩134MB索引，进程exit137，未把它记成功、未删原文件。空闲恢复后07:56:09.728451公库真实pull fast-forward到aa2a33862b3da7385258c3a36f24d906eea9aa62，根/题README仍b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810。私库最新成功仍CI07:32:59，须08:32前再实pull。global另报告07:52–53独checkout实pull至17fba068a531c8b98029af342bb087c192816e3b，两公规则同。精确旧交接归档173d7359de84b013c899374315315ef51b35e552。
+
+
+## 2026-12-07 — R2058：原混合六分点平面、真整性与三族
+
+正文cc273a27ec82257f5c31ac9aae121c619ef39319；后补bcfb78ab64a9157955b570cc5682f5179bc3ffb8已排系数4，现只余C=2,p,p²。root全文读c88bc483、1d885798、aba30861，亲核Freitas–Kraus Proposition 6/Table 5的四个实际C₃行、Mordell两三局部根号以及同一真实Γ和H₂/H_J的惯性。p>500的18p²秩零商经真6p尖的单角首系排分母；两类三进深度均已处理。一般v₂J=4/8的奇单位3mod4与原三分拆忠实惯性一起排旧U=4x³全部。两个误读FK表的“三处全排”候选均撤回，不作结论；C=2,p,p²仍有真正CM种子及相容局部邻域，不能冒称它们已全排。
+
+## 2026-12-07 — R2059：多旋转角统一独立及两大素完整塔
+
+root全文核48cb9d6a、debb21e3、8c822c00源稿与正式正文；height另逐节独审。真水平N²主系的中央Mellin长度N、Petersson谐权、方自由本原中心及Kloosterman素数幂驻相均付。任意k的平均误差2^k/√N→0；各坐标空纤插值在同一尖、同一η下杀全部低角。原Siegel单位的加权Bernoulli至少N/(18ζ(2))，常数独立k；再接R1838同一E、degψ=N²、d_T=2的单次周期界，获得任意非零三角关系的绝对支撑积界。完整p∞/r∞塔以实际自身惯性先消两主同余核，再排S₃/D₈非阿贝尔共同商；不同K的三角用二群上的F₃幂等元分离。同一E的混合六分点支至多一枚大异常p，但原首枚p未排。根亲读KMV§3.1(3.5)、Carmichael–Kimmel§2.4/Lemma2.5–2.6、Le Fourn Proposition4.1原文。没有新原p扫描。
+
+操作：CI47726291339/job146325217584的完整成功日志已根读。公库2026-12-07 01:01:57 UTC（台北09:01:57）实际pull到6ec172ba36e1d47340be77325eb5aa9b7e1ffcf7；私库01:07:05 UTC到48b0c076a8926b0a60f8b971d4caf014c55be6e8。公根/题/私根README仍b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714，未变故未重读。根公库另在00:40:23真实pull到695a683d4658680e2723f45d894fb25ab8f6133e；global独checkout00:31两次非快进均立刻rebase、核两README后再推成功。后续ENOSPC/exec断线使本地6669e325元数据提交仍未推，而更强R2058正文已API成功；不得在恢复时用旧稿覆盖新版。私库clean/ahead0时只重建生成索引至1113字节，公库只压缩索引并恢复原已缺文件skip-worktree位，未删原文件或有效pack；两clone改tree:0。01:13曾读到5.2GB空闲及双库status0，但写backup ref时终端再次断线，未把该命令或后续失败当作成功同步。01:15:39 API亦403限流，保稿、退避、继续证明；下次公库实pull不晚于02:01、私库不晚于02:07 UTC。准确旧HANDOFF逐字归档至R2057。
+
+补记01:26:49 UTC global独占公库实际rebase pull到61d943e70cb093b01f13a0e5b278606ebf51f9da，两README不变；root私库01:30:29.527805实际pull到a7d27e028cd5e65beb35d76e46daa25d5266e1b1，私README不变。root公库backup ref已成功保护6669e325；本次公pull fetch后仍因ENOSPC取promisor树6572241b失败，未冒记成功。API约01:25恢复，继续登记；后续同步时限公02:26、私02:30 UTC。
