@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "close.py": "3e2141d279b946a6585e8e69dd823b2803bf882d",
+    "directed.py": "d52aaf25ae34a58402f98bb73a23b2589976987b",
+    "shared.py": "54f0fe0b0765adc42489885ddc1ba1dd0b252914",
+    "fill.py": "2c036a2287b3154eda9a6d18983a355b6531a93c",
+    "path.py": "5476c418e7148e45f0e440efee66ffb3ed04f053",
+    "oracle.cpp": "1a6a98a9fd57ff82115a18551b316664d8202a32"
+  },
+  "archives": {
+    "upper": {
+      "id": 16030097430,
+      "sha256": "f941ea1f48cfc06b224f4533b526f05d31a4a6e954d443fde904fd7602d3fb2f"
+    },
+    "lower": {
+      "id": 16032992323,
+      "sha256": "7225c73e22da07167b6270d49f615e3c07d6020ba832d7ebb8715ecfbbe9ad5c"
+    },
+    "skin": {
+      "id": 16034643523,
+      "sha256": "fddccd4eaff42a64525c49639e92cef0a1f349aa6d19dd977c40ef79be57a636"
+    }
+  },
+  "hard_cross_all_times_bare_bound": 1.18,
+  "working_radius": 0.375,
+  "hard_and_mixed_diameter_upper": 3.7
+}
