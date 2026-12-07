@@ -134,3 +134,7 @@
 - [R1398](results/R1398-the-full-second-angular-return-on-a-rotational-meridian.md): complete second-angular return, both Cauchy states, and exact finite-amplitude Wronskian tests with measured Gram-error bounds.
 
 - [R1399](results/R1399-radial-jet-lock-above-a-square-root-second-form-modulus.md): an asymptotic-rim radial curvature jet is locked for second-form modulus o(sqrt(s)); arbitrary C2 characteristic layers remain unexcluded.
+
+- [R1400](results/R1400-threefold-whole-sphere-codazzi-kernels-and-physical-tail-bound.md): explicit two-pole threefold Codazzi kernels, compact integration, full smooth angular tails and a necessary physical higher-mode size; specializes sister R940B11.
+
+- [R1401](results/R1401-a-closed-cartesian-sphere-from-a-controlled-gauss-residual.md): two actual polar developments joined in one pose into a genuine closed Cartesian sphere, with explicit whole Gram and actual principal-curvature bounds from full Gauss residuals.

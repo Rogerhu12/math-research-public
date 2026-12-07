@@ -146,3 +146,5 @@ Run157/158只退已结束行政快照，原源逐件核SHA、原科学失败/未
 - 2026-12-08 06:56 +08 — Astra-larger-6b811939-20261207: preserve four cold Cartesian sources, complete planar-cap five-stage replay and genuine oblate-cap two-jet audit; their whole-metric and size failures remain explicit.
 
 - 2026-12-08 06:58 +08 — Astra-larger-6b811939-20261207: publish the six additional cold sources and complete four-stage Cartesian budgets with genuine polar disks; same-world sampled material .207682D and CD9.68324 coexist with actual Gram .0720936, so all-isometry/reach/refinement claims remain open.
+
+- 2026-12-08 07:12 +08 — Astra-larger-6b811939-20261207: restore the complete 9702B R1400 after disk-full truncation and prove R1401 actual closed two-pole Cartesian welding with full Gram/curvature bounds; the same-body macro/reach/isometry root remains open.
