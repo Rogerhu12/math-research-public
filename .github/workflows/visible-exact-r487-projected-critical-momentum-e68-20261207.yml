@@ -1,0 +1,93 @@
+name: Visible exact critical propagation at the nonlinear P3 rotation lock
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-projected-critical-momentum-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r487-projected-critical-momentum-e68-20261207
+  cancel-in-progress: false
+jobs:
+  proof:
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Price the full moving-root Hamiltonian propagation
+        shell: bash
+        run: |
+          set -euo pipefail
+          notes=topics/visible-flex-exact-nearby/notes
+          src="$notes/r508_physical_material_integral"
+          data="$RUNNER_TEMP/positive"
+          out="$RUNNER_TEMP/price"
+          mkdir -p "$data" "$out"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009714893/zip" > "$RUNNER_TEMP/clock.zip"
+          unzip -q "$RUNNER_TEMP/clock.zip" -d "$RUNNER_TEMP/clock"
+          clock=$(find "$RUNNER_TEMP/clock" -name metric.ndjson -type f -print -quit)
+          cp "$clock" "$data/metric.ndjson"
+          node --input-type=module - "$notes" "$data/aligned-metric.json" <<'JS'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          import {resolve} from 'node:path';
+          import {pathToFileURL} from 'node:url';
+          const [folder,out]=process.argv.slice(2);
+          const {generateAlignedCaps}=await import(pathToFileURL(resolve(folder,'2026-12-07-e68bc6c3-R549-projected-finite-part.mjs')));
+          const get=n=>JSON.parse(readFileSync(resolve(folder,n),'utf8'));
+          const data=get('2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json');
+          const original=get('2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json');
+          writeFileSync(out,JSON.stringify(generateAlignedCaps(data,original,{eta:'1.335e-10',southShift:'2.5e-11',northShift:'4.5e-10'})));
+          JS
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          python "$src/projected_critical_momentum.py" "$data" "$out/price-$CAP.json" --side "$CAP"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: projected-critical-${{ matrix.side }}
+          path: ${{ runner.temp }}/price
+          retention-days: 1
+  combine:
+    needs: proof
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: projected-critical-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/combined
+      - name: Match all incoming dyadic bands and the infinite tail
+        run: |
+          python -c 'import numpy' || python -m pip install numpy
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_critical_comparison.py "$RUNNER_TEMP/combined/price-0.json" "$RUNNER_TEMP/combined/price-1.json"
