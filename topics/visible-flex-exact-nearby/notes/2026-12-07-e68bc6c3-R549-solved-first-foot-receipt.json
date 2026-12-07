@@ -1,0 +1,87 @@
+{
+  "operator": "R512 m3 full material radial operator",
+  "sourceBox": "R540 compact control full physical interpolation, both signed columns",
+  "validation": {
+    "sourceCommit": "6fb0db3415e83dffa5d2faebf7805de9a17e32a4",
+    "run": 47766506115,
+    "job": 146452794237,
+    "pullUtc": "2026-12-07T06:47:09.1363326Z",
+    "pull": "652a65651e9d86f353af343c8bd50403e04c9328",
+    "rootReadme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topicReadme": "7e2b93d66ee7dc61b0962cd6f2545dceb01daf12",
+    "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+    "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+    "cache": "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb",
+    "left": "136f17de865875dcc7f8e8eea95f9f7a2a4760fc97b505f24c2c462dfcc8d3df",
+    "right": "f64479eb110120d5c218d5b0cc18e09776402eb74555828fe4034fb4140cbd60",
+    "rows": [
+      {
+        "column": 1,
+        "mid": 5.023657644443133e-9,
+        "radius": 1.3385951540468716e-9,
+        "panels": 1657
+      },
+      {
+        "column": 2,
+        "mid": 5.005572270998053e-9,
+        "radius": 1.4092279650571812e-9,
+        "panels": 1657
+      }
+    ]
+  },
+  "independentCompanionMeasurements": {
+    "run": 47759708599,
+    "job": 146431092568,
+    "retained": "Dyadic nodal right pair, the two derivative-dual zero-node source bounds and matched trial IDs. Scalar signed tests in this companion run had a panel-width broadcasting defect; their values were discarded.",
+    "rows": [
+      {
+        "column": 1,
+        "trialHash": "477b0c25e31f1b49c67b00d376f58192480e8dbd895e6e0f21ca78f6d23ddd6a",
+        "rightTestH1PairQ128": [
+          "-4008295294097201658602713275953353",
+          "-4008295294097201658602713275874948"
+        ],
+        "sourceZeroNodal": 0.0000012445132675181818,
+        "adjointBubbleRadius": 2.729850292744235e-10
+      },
+      {
+        "column": 2,
+        "trialHash": "29dd8c2edec8d47f08883860d56ae0ddc247c1c5f314b0d45fb5b35a031accbc",
+        "rightTestH1PairQ128": [
+          "-3993865291880717488230657796123411",
+          "-3993865291880717488230657796045006"
+        ],
+        "sourceZeroNodal": 0.0000014996308884029059,
+        "adjointBubbleRadius": 3.2894529343817585e-10
+      }
+    ]
+  },
+  "directed": {
+    "regular": 0.00010748703701828737,
+    "exponential": 0.0000176157435267434,
+    "metricRoot": 4.372506685119751e-8,
+    "fixedFirstLower": 0.0050479384943881035,
+    "externalColumn": 3.45548372851508e-11,
+    "rows": [
+      {
+        "pair": 2.178408180985042e-9,
+        "effectiveNorm": 1.4856098909665577e-7,
+        "firstProjection": 5.3289501322206675e-9,
+        "nodalError": 0.000058562449265917856,
+        "wholeError": 0.0000775567673765172,
+        "geometricResponse": 0.0005705816343355613,
+        "phaseFeedback": 0.004341639954225372,
+        "firstLower": 0.000706298540162758
+      },
+      {
+        "pair": 2.3090755319282442e-9,
+        "effectiveNorm": 1.5688622499034598e-7,
+        "firstProjection": 5.636173199292993e-9,
+        "nodalError": 0.00006185013092477333,
+        "wholeError": 0.00008191066780379742,
+        "geometricResponse": 0.0005981427991184437,
+        "phaseFeedback": 0.0045513569289851626
+      }
+    ]
+  }
+}
