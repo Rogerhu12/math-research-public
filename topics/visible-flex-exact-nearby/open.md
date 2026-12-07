@@ -1,17 +1,17 @@
 # 待解：同一可见精确闭等距族的实际存在
 
-## 2026-12-07 14:21 UTC 当前真正缺口
+## 2026-12-07 15:37 UTC 当前真正缺口
 
-**已有同一P15非线性径向零、两个物理相位及完整极帽Cauchy匹配；尚无全部角向Gauss零。** 中央[R549负Newton修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)持续有效。不同P3/P7/P15、薄壳双锁和新正侧匹配物理点的metric、根、帽及相位须分别核验。
+**R571已在明确正领e=2^-15上同时得到P15全径向零、α/b=.7及两完整极帽C²匹配；尚无全部角向Gauss零。** 该宽度的真零已完成，不再作为待办。中央[负Newton勘误](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)仍有效；P3/P7/P15与薄壳双锁是不同真实介质，具体逆价须属于所用同一点。
 
-1. **有效全有限回接与全角非线性零。** 同R556真P3的[R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)第四带已ea1da263/558b4557：完整混合逆<13，留下j<2^18及80362个上段可能角阶。保所有内角/两真帽/北adjoint/各带反馈，不代表剩余有限Schur已可逆。[R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)已得同P3的25角每角全部径向/参数/gauge原raw逆<299211，消E15后的j16..24真径向Schur同界；除至多一个/两个方向后逆近似数<3989.856/<1579.429。继续其真实特定负Newton及mean响应，再付所有其余有限方向及已消空间的双向反馈。
-2. **固定正领宽度上的全角极帽拼接与P15真零。** [R571](results/R571-sixteen-nonlinear-radial-equations-with-complete-polar-cauchy-matching.md)已证明某个足够小正领可同时使P15/α/b及两真cap全部Cauchy迹相合，设计握可接；强Hess不随领宽一致有界。固定ε=2^-15比较场另有全角C²拼接、Hess增加<.002435、弱源增加<6.816e−15，负带两相位不变。未知cap迹供应已计入真P15 Jac逆2817.175；新16行源<1.933e−16、首步<5.446e−13。仍须证明这个明确宽度的真非线性零在足小强tube，并联合α,b；重价全未投影体余和已归零的全部边界源。
-3. **同P15双锁的完整全角解法。** [R568](results/R568-sixteen-radial-equations-with-both-physical-phases-prescribed.md)真P15+α+b=.7给全j模型隙>.61948073/j。[R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)在该固定点给完整Fredholm与非有效高逆limsup<1.615；[R572](results/R572-a-full-angular-physical-direction-changing-only-the-signed-phase.md)在未握P3/P15给完整线性DF=0、Dρ=0、Db=1方向和所有有限角Sobolev提升。以上仍不提供足容实际残差的非线性像。原冻结κ/双gauge投影系统，与删gauge改紧支极aux加有限径metric列的满射系统必须分清。
-4. **同一闭族验收。** 全零后消κ、安装两个真实开握、冻结同一g，构造整个C²连续精确C²闭嵌入族；同时证明整像未配准5%、握径20%、全时reach3%和模含反射全部Euclid非同余。已有条件几何管不能替代全零及同族检验。
+1. **同固定宽P15的全部余角。** [完整同点极帽与体源](notes/2026-12-07-e68bc6c3-R571-complete-angular-body-after-polar-matching.md)已付，两raw口源严格0；全体H1dual<4.448e−9、一/二角损<2.559e−6/.001362，j≥1120一角损<6.669e−30。[同点ambient头](notes/2026-12-07-e68bc6c3-R571-ambient-material-head.md)完整raw/R501 type-fixed P15逆<3781.798/<13890.21，低forcing严格0；继续全低回传、j16起所有有限径向与高角双向Schur。完整Fredholm/R572线性相位方向已转此同点，但定性满射不能替足容实际残差的非线性像。全部全角Gauss零和κ消失仍须证。
+2. **同P3有效全有限接回。** [R566六带](notes/2026-12-07-e68bc6c3-R566-six-current-angular-bands.md)完整混合逆<13，只留下j<65536及59839个上段可能角阶；所有中转/零模、双raw帽、北adjoint和带间反馈均保。[R573](results/R573-exponential-frequency-separation-for-the-complete-two-ended-wave.md)整二向中央波给远隔频指数块，帽另价。[新全帽高导列](notes/2026-12-07-e68bc6c3-R557-high-derivative-finite-leakage.md)在2^18全北帽<1.196102324，H2^50不等块<.019013219764。继续剩余有限方向与完整反馈，不能把有限压缩或模型弦隙当全逆。真实一阶物理系数+固定光学时真角均参考正在另建，不能把新一阶预算直接代旧二阶Born质量。
+3. **原场25模的特定响应与更强极图。** [R570](results/R570-twenty-five-material-modes-and-the-complete-nine-mode-schur-complement-at-the-four-mode-lock.md)同P3每角全径向/双帽/参数/gauge原raw逆<299211，除≤1/≤2方向后近似数<3989.856/<1579.429。既有元素上的真负Newton及单位南北mean响应已完整求出；特定raw响应<1.7809342e−8，mean raw<403.29375/556.13213。[原场真j>7极源](notes/2026-12-07-e68bc6c3-R570-seven-mode-polar-comparison.md)<9.304e−18/4.331e−21。继续全部signed极图/mean、nodal与零节点余分别计价及P2补空间；不得将原27cdd的精确极源移作R571源，也未声称25模非线性零。
+4. **同一闭族验收。** 全零后消κ、安装两个真实开握、冻结同一g并构造整个C²连续精确C²闭嵌入族。整像未配准Hausdorff≥.05D、握径≥.2D、全时reach≥.03D、模含反射全部Euclid δE>0须同时在此族成立。R494条件几何管、R571已付的正/负Hess变化<.013/.001及C1<8e−6w并不替代上述全零和同族证明。
 
-root完整帽新价已发表：[宽正Langer领](notes/2026-12-07-e68bc6c3-R557-wider-positive-langer.md)保flat-switch全部8阶jet，J2^19南/北<.339801652/1.623057367；[异频全帽](notes/2026-12-07-e68bc6c3-R557-mixed-actual-cap-blocks.md)H2^50,L2^18南/北<.008173335176/.069433716643，两向/全部内部频率均保。全wave及真帽直接引用，不重做。已知同范完整未投影源P3/P7/P15<3.725e−8/3.984e−8/1.354e−8；它不等于极口坡差除w²，也不能把模型小分母或单个有限压缩当完整逆。
+固定宽零、完整positive caps、极三次非退化、全体解析尾和ambient头直接引用最新正式证，不重做。R569/R572更换紧支极aux、删数值gauge、加有限真径metric列的满射系统，与原冻结κ投影系统必须分清。做完一项继续余项，不以阶段报告、时间或执行环境结束。
 
-以下保留历史入口；遇“待付/当前”以本节、最新HANDOFF和正式结果为准。[前一当前段](https://github.com/Rogerhu12/math-research-public/blob/4a23c05a54c283cad52c097e56d2cf1c642e5e7b/topics/visible-flex-exact-nearby/open.md)可准确恢复。
+以下保留历史入口；遇“待付/当前”以本节、最新HANDOFF和正式结果为准。[此前完整open](https://github.com/Rogerhu12/math-research-public/blob/f759afaf48ca50b2304e4b8d3ad4a63435a1c3a1/topics/visible-flex-exact-nearby/open.md)可准确恢复。
 
 ## 2026-12-07 08:01 UTC 先前缺口记录
 
