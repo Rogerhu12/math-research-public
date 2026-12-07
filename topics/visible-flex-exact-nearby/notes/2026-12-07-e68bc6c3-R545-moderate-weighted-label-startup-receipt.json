@@ -1,0 +1,59 @@
+{
+  "final": {
+    "strip": 0.0006031934195979612,
+    "realLower": 0.976457033548856,
+    "realUpper": 1.0236909423082918,
+    "realSecond": 53.33138162793233,
+    "realThird": 142791.85316078115,
+    "realShift": 0.00003586135466624093
+  },
+  "continuation": {
+    "completeScan": true,
+    "initialRadius": ".00108933",
+    "initialDirectComplex": "1.884e-9",
+    "initialCenteredComplex": "1.816e-9",
+    "initialCenteredReal": "6.775e-11",
+    "realLockRequired": true,
+    "admissible": true,
+    "best": {
+      "admittedLabelStrip": 0.0006484350084094385,
+      "sumOfAllStripLosses": 0.0003196869056494817,
+      "firstStep": {
+        "sigma": 0.0001488525465838509,
+        "zeroMeanDerivative": 0.12208348528194551
+      },
+      "outputDerivativeLower": 0.9963574343807345,
+      "inputDerivativeLower": 0.9963574290748027,
+      "output": {
+        "complexDistanceFromOne": 0.18692204631372317,
+        "realFirstDerivativeUpper": 1.0036442443609825,
+        "realSecondDerivative": 21.500584520347882,
+        "realThirdDerivative": 82039.42312153963
+      },
+      "input": {
+        "complexDistanceFromOne": 0.18692403150532222,
+        "realFirstDerivativeUpper": 1.003644249670093,
+        "realSecondDerivative": 21.50065419053828,
+        "realThirdDerivative": 82039.94878910575
+      },
+      "maximumInputStepDerivativeLoss": 0.12208503026569405
+    }
+  },
+  "N": 40000,
+  "R": ".00247",
+  "T": ".00113",
+  "realV": 0.000013879354666240924,
+  "realD": 0.019971126120106153,
+  "realD2": 30.84261725073407,
+  "realD3": 53486.758681510015,
+  "stripV": 0.00004064029939312164,
+  "stripD": 0.07498121036763901,
+  "inputD": 0.0749951490389096,
+  "fullT": 2.4215552910509258e-8,
+  "next": {
+    "radius": 0.0010893354850539676,
+    "centeredComplex": 1.8157114669515872e-9,
+    "centeredReal": 6.774205979940007e-11,
+    "full": 1.8834535267509875e-9
+  }
+}
