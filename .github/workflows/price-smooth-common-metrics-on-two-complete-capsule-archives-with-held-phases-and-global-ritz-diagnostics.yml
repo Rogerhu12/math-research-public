@@ -1,0 +1,50 @@
+name: Price common smooth metrics and whole intrinsic spectral witnesses on two actual capsule archives
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/price-smooth-common-metrics-on-two-complete-capsule-archives-with-held-phases-and-global-ritz-diagnostics.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_price_a_single_smooth_covariant_common_metric_and_the_low_intrinsic_spectrum_on_existing_complete_capsule_world_fields.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Read existing true fields and assemble the smooth tensor and complete weak energies
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_price_a_single_smooth_covariant_common_metric_and_the_low_intrinsic_spectrum_on_existing_complete_capsule_world_fields.py)" = "d847354a0e563471a8e624b41c88a19dc6f34ca9"
+          mkdir -p input/meridian input/joint result
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16073122532/zip" > meridian.zip
+          echo "a9348735b35e28abe90b014729629ad1e87b1efdcc695e56d12d81056fc4b481  meridian.zip" | sha256sum -c -
+          unzip -q meridian.zip -d input/meridian
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16074750846/zip" > joint.zip
+          echo "6d853da83348f1c7d46e744ce87d28d48ceefc7504830e375f04391bf5f5e410  joint.zip" | sha256sum -c -
+          unzip -q joint.zip -d input/joint
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python topics/visible-flex-new-mechanism/scripts/r940_price_a_single_smooth_covariant_common_metric_and_the_low_intrinsic_spectrum_on_existing_complete_capsule_world_fields.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: smooth-common-material-metrics-and-global-ritz-values-on-two-whole-capsules
+          path: result/
+          retention-days: 14
