@@ -164,3 +164,20 @@ R2078已成功2761802c3ba0009e3cefe2ba50c646c38d790aaa，正文逐字回读一�
 root独立新稀疏本于2026-12-07 06:41:46.473665 UTC实际git pull --rebase成功，HEAD418f37904a19a05161e3aad177312def9243e5a7；公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810不变。新本/dev/shm/serre-root-current-20261207-0639，旧未推本不回放。私库新clone退出247且环境再次offline，未计实pull；私最新成功仍06:32:27 HEAD8f9154ab88ece5cc6c9f6a03fd2efec65ade4edb，根f91824ac60d4bc6180e9920d249caacfde83f714不变，QUEUE该头已再读为本会话进行中。下次实pull公不晚于07:41、私不晚于07:32 UTC。
 
 global06:38:06独立稀疏本实际pull至8b0efd85c9f1556df843274687509c5759023e0c、两README不变，覆盖其新六级notes Contents409；未执行或ENOSPC失败不记成功。完整新六级源1d5a12e5、三ram强谱de3db、sign2扩展5d6b和双野edb已保存待后续正式根审。
+
+
+## 2026-12-07 — R2080：两个原三歧号的近平方整性与 Hecke 多重性
+
+- **R2080：原有理立方的两个三歧号近平方整性窗**：[R2080](results/R2080-near-square-integrality-and-hecke-multiplicity-for-the-two-ramified-three-signs.md)。原J=t³，3|D_K取S=D_K；原三号L=Q√−3(t²+12t+144)在3歧则取S=|disc L|^(p)。两行各自给S≤c p²/log⁴p迫整、S D_K^{3/2}≫p²/log²⁰p；第一行D_K≫p^{4/5}/log⁸p。真实p/3定向源、有限三型、W3/9交尖核与旧中央零均逐项支付；第二行全程保去p，任意二号及原分母。此前两toric较小窗被本条包含，不重计；大导子仍开。
+
+三冻结源de3db4942、c5636802、41a121fb全文根审合并，强谱严格包含两toric旧数值窗，后者只保完整物理线/原源/复端证明而不重编号。主代理直接核Le Fourn Prop12双陪集与Lemma6全空间AFE；新nebentype交尖右下元QDA₀相位直接推导，K₁的唯一对角项及V₄三共轭投影系数1/4、W₃半核1/2均核。第二行3-old的两个Mellin中央值确因旧符号负而零，实际3-new保留全部3幂Euler系数。p|d只扭移测试ν，不改变物理偶μ；去p导子全程一致。移动r²的gcd尾和同型多份短整格沿R2078，原有限q与复尖两端均使用原定向源。
+
+R2079已成功推送bab40a13f5d25f98034d6815740af416ddff1289，正文逐字回读一致，blobf33e968b4162ffe63c3cc14defcdd3db7cb5089b。新六级χ_(t−12)源1d5a已全文根审；sign2/full相对5d6b已全文根审，按L=3旧窗去重；变化定向分子积6e32待根全文及独审。继续一般原输入，不把近平方整性或变化判别式必要界当绝对完成。
+
+
+2026-12-07 07:02:14 UTC公库实际git pull --rebase成功HEADc3fa59a9f2187de444628e8868d5f6d668fcd992，07:02:20私库成功HEAD629c288614ddc1240336a3f4e4d5601f9a643bad；既有只读run47758374113新job146459307590，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:02 UTC。
+R2080初建bb64a3e6f0f60a9068ab13d4b5a6af0e36a3d8cf于07:01:58 CAS报GraphQL错误；立即rerun实际双库pull，读完整新日志和三规则blob后才重试。错误后远端HANDOFF逐字仍R2079，不将初建计成功；重新基于新main建树，保留其它课题并发变更。
+
+
+2026-12-07 07:04:39 UTC公库实际git pull --rebase成功HEAD11ae6557f8c4145cf786ba0bad4ca14c37ece234，07:04:45私库成功HEAD2012ea4dd626ba66f66b65789a64cf9f4635224a；既有只读run47758374113新job146460309666，root已亲读完整新日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均不变。下一双库实pull不晚于08:04 UTC。
+R2080第二次CAS08202ecd647c5001a11d53f4e9c2f8927f000482于07:04:18报错，即时rerun新job完成上述实pull/规则核对再重试。07:02私实头629c2886的QUEUE逐字再读仍本会话进行中。终端07:04再次502，使用已授权API和既有真实拉取作业持续，不丢待提交内容。
