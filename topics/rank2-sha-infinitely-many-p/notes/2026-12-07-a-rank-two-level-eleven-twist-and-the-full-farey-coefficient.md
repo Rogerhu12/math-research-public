@@ -205,7 +205,7 @@ $$
 At index $nM_*$, the derivation of (10)–(11) gives exactly the crossing sum with primitive conditions at $11,47,q$, leaving possible common divisors at primes dividing $n$ away from $11f_0$. In particular the identity $1_{\ell\mid us}$ used for (11) needs only $\ell\mid nM_*$, and remains valid at arbitrary multiplicity. Let $d_1=(s,t)$ and $d_2=(u,v)$ for a remaining term. These integers are prime to $11f_0$, and their product divides $n$. On dividing the two pairs by their respective gcd, the positive variables become primitive pairs at denominator $nM_*/(d_1d_2)$. The crossing weight depends on $t/s\bmod11$, so is unchanged. The two residue evaluations (6) scale by $d_2/d_1$. Conversely every such reduced primitive tuple lifts uniquely for those two gcd values. The denominator after reduction is still a multiple of 11, so the endpoint term vanishes. Hence
 $$
  \tau(\mathcal H_n)=
- \sum_{\substack{d_1d_2\mid n\$d_1d_2,11f_0)=1}}
+ \sum_{\substack{d_1d_2\mid n\\ (d_1d_2,11f_0)=1}}
  \bar\eta(d_1)\eta(d_2)P_{11f_0 n/(d_1d_2)}(\eta).                 \tag{13}
 $$
 
@@ -218,7 +218,7 @@ Indeed, with the usual extension of $\eta$ by zero, inclusion-exclusion at prime
 $$
  \sum_{x\bmod f_0h,\ (x,f_0h)=1}\eta(x)e^{2\pi i kx/(f_0h)}
  =\tau_{\rm G}(\eta)
-   \sum_{\substack{b\mid h\$b,f_0)=1}}
+   \sum_{\substack{b\mid h\\ (b,f_0)=1}}
    \mu(b)\eta(b)\frac hb\,\mathbf1_{h/b\mid k}\,
        \bar\eta\!\left(k/(h/b)\right).
 $$
