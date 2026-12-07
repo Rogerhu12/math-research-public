@@ -44,3 +44,43 @@ $$
 up to an integral unit (including the compatible-generator change). Both displayed factors are units outside the fixed small exceptions, since $b\equiv a_p\not\equiv1\bmod p$. The raw axis norm computes the Euler factor even though the units denoted $\zeta_m$ in Johnson-Leung–Kings Definition 3.2 already include a norm at every prime above $p$. This proves (1).
 
 Combined with the inert result, both fixed curves have the same all-prime coefficient test. It suffices to find infinitely many distinct $p$ at which $v_p(f_{p-1,+})<4$ or $v_p(f_{p-1,-})<5$. The coefficients in each of the two sequences are nonzero by the corresponding absolutely convergent positive-weight CM Euler products; their valuations at the index-dependent rational prime remain the horizontal question.
+
+## All whole Hurwitz derivatives on the split axis
+
+Keep $p$ split as above. Put $r=\operatorname{corank}_{\mathbf Z_p}\operatorname{Sel}_{p^\infty}(E/\mathbf Q)$, and let $X=\gamma-1$ be a parameter of the wild one-axis Iwasawa ring $\Lambda_1=\mathbf Z_p[[X]]$. For every positive integer $m$ divisible by $p-1$,
+$$
+ v_p(m! f_m)\ \ge\ \max\{s,\;r(1+v_p(m))\}.                    \tag{2}
+$$
+This is an assertion about the complete physical Hurwitz derivative of the original unsmoothed function. Indeed the local cohomology in the preceding specialization is a free module of rank one. Choose any integral basis, compose localization with its coordinate, and append this $\Lambda_1$-linear row to the global matrix before evaluating any character. The determinant is the coordinate of the localized elliptic-unit class up to an integral unit. At the maximal ideal $(p,X)$ the residual kernel contains the entire usual $s$-dimensional Selmer subspace, as proved above, so this coordinate belongs to $(p,X)^s$. At the characteristic-zero augmentation $X=0$ the rational usual Kummer space on the same étale axis is zero: the reduction group has rank zero and the formal group is entirely in the opposite CM axis. Restricting to $K$, splitting the two components and using the same degree-seven twist isogeny gives a rational Selmer subspace of dimension $r$ in the augmented matrix kernel. Eliminate unit pivots over the discrete valuation ring $(\Lambda_1)_{(X)}$ to obtain valuation at least $r$. Contraction back gives $(X)^r$ in $\Lambda_1$ since divisibility by a power of $X$ is equivalent to the vanishing of the corresponding initial coefficients. The localized global class therefore lies in the intersection of these two ideals times the free local module.
+
+The map $u\mapsto D^mg_u(0)$ is integral on that module for every $m$: in an integral formal parameter the invariant operator $D$ is an integral unit power series times ordinary differentiation. In the one-axis Tate normalization it specializes the group-ring action by $\rho^m$. Evaluation sends $(p,X)$ into $(p)$ and sends $X$ into $p^{1+v_p(m)}\mathbf Z_p$, since the image of the wild character $\rho$ lies in $1+p\mathbf Z_p$. On the normed physical Kato vector the row gives
+$$
+ \pm (25+5^{m+1})(1-b^{-(m+1)})\,m! f_m/2
+$$
+up to an integral unit. For $m$ divisible by $p-1$ the two factors remain units by the same nonanomalousness used in (1). This proves (2).
+
+There is also a direct integral row for ordinary-power-series coefficients. Write $M_1=p-1$, $l\ge1$, $m=lM_1$, and take a strict Lubin–Tate coordinate for $[\alpha]Y=\alpha Y+Y^p$. Changing a unit normalization of the parameter only introduces an $m$th power of a local unit. Let $\ell$ be the logarithm, and choose $\pi^{M_1}=p$. In $L(Z)=\ell(\pi Z)/\pi$ only degrees $1+jM_1$ occur, by the Teichmüller action. Each coefficient $p^j\ell_{1+jM_1}$ lies in the base field. For $j=1$ it is $p/(\alpha-\alpha^p)$, a unit reducing to $p/\alpha$. For $j\ge2$ its valuation is at least one: the invariant differential $\ell'$ has integral coefficients, and $1+jM_1<p^j$. Hence $L$ and its compositional inverse $U$ lie in $\mathbf Z_p[[Z]]$ and $\bar L=Z+\overline{p/\alpha}\,Z^p$. For any local class in the tame component the integral physical $g_u$ has only terms $c_{jM_1}Y^{jM_1}$. The constant makes no contribution at $lM_1>0$. Thus
+$$
+ p^{\,l-1}[z^{lM_1}]g_u(\ell^{-1}(z))
+     =[Z^{lM_1}]\sum_{j=1}^l p^{j-1}c_{jM_1}U(Z)^{jM_1}
+$$
+is integral on the full local module over the base ring. Applying the same two ideal inclusions proves
+$$
+ v_p(p^{\,l-1} f_{l(p-1)})\ge\max\{s,\;r(1+v_p(l))\}.            \tag{3}
+$$
+Legendre's formula shows that (2) gives the stronger lower bound on $f_m$ whenever the base-$p$ digit sum of $m$ exceeds $p-1$.
+
+## One fixed series for any prescribed finite precision
+
+Use the fixed global quartic coordinate of the two twists. Let $I(0)=0$, $I'(0)=1$, $B(t)=I(t)/t$, $J(t)=\phi'(t)/\phi(t)$, and $\theta=t\,d/dt$. For each fixed integer $R\ge1$ define in the coefficient field, independently of $p$,
+$$
+ F_R(t)=\sum_{j=0}^{R-1}\frac{(-1)^j}{j!}
+  (\theta+1)^j\bigl(J(t)(\log B(t))^j\bigr).
+$$
+For either fixed signed source and each coefficient-field place above every sufficiently large prime $p$,
+$$
+ f_{p-1}\equiv[t^{p-1}]F_R(t)\pmod{p^R}.                         \tag{4}
+$$
+Indeed $G(z)\,dz=J(t)\,dt$, $z=I(t)$, and taking residues gives $f_{p-1}=[t^{p-1}]J B^{-p}$. Both $B$ and $J$ are even, and the native central mass is exactly $J(0)=0$ in characteristic zero for both signed sources. In particular their required product coefficients use $B$ and $\log B$ only through degree $p-3$. The integral quartic differential gives $[t^n]B=[t^n]I'/(n+1)$, so all those coefficients are $p$-integral. As $B-1$ has order at least two, the logarithm to this precision uses denominators less than $p$, as do all factorials in the exponential of $-p\log B$ contributing to degree $p-1$. Old prime-to-$p$ marks give $J$ integral at all but finitely many primes by its fixed rational expression at zero. The terms with $j\ge R$ thus contribute zero modulo $p^R$. Finally $(\theta+1)^j$ acts on each individual monomial $t^n$ by $(n+1)^j$, preserving its degree. It neither lowers a term involving $[t^{p-1}]B$ into the retained product nor brings a constant to that degree. This proves (4), including after every differentiation in the displayed fixed series.
+
+In particular it would suffice to find infinitely many rational primes with $[t^{p-1}]F_{4,+}\not\equiv0\bmod p^4$ or $[t^{p-1}]F_{5,-}\not\equiv0\bmod p^5$. Formula (4) identifies complete values at a prescribed precision; it does not establish either horizontal nonvanishing.
