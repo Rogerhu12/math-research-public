@@ -79,3 +79,5 @@ R194已完整算出原J的扩张障碍及固定v的分支修正。hat f_bΔ_b与
 ## 13. 两原投影的本原字符迹
 
 R192第二补篇已将两真正normalized C_i写为各自整measure的first moment与本原层weighted field trace之和，逐层U、α、Haar、old tests和p-unit因子皆精确。须证明任有限素集外，某一列的S_i,b在某层modp^b非零；即使所有高导子Ξ_i,b非零，也未控制Tr(Ξ_i,b/(ζ_b⁻¹−1))。继续这两个指定trace的算术和真实分母/高度，而不从单个新向量非零推出原目标。
+
+R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片仍属Eisenstein特征，在Q普通退化的centered类又是局部n幂；因此当前fixed marked norm不能经这些Hecke交换算子提供原Π。须在真正R140 U_ar/reference速度或R114 weighted relative cycle上给新比较，而不继续单纯增加Gauss norm的旧扭。

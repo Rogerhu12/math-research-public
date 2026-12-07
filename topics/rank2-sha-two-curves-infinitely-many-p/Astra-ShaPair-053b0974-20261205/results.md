@@ -89,3 +89,7 @@
 ### R192 第二补篇：两原普通投影的本原字符域迹
 
 [完整证明](results/R192-supplement-the-primitive-character-traces-of-the-two-original-projections.md)。同固定ℓ、α与两个原h构造逐层整measure，精确U归一给pushforward及质量0；原C_i就是first moment。每层增量是Tr(Ξ_i,b/(ζ_b⁻¹−1))，不是unweighted trace；后者也有独立精确公式。原primitive周期为单一真正old translate的Haar integral乘Bβ^{2b+1}，相邻项被新向量conductor平均杀；全tame局部比在所有p幂层均p-unit。控制指定weighted trace的跨p非零仍为原开放问题。
+
+### R194 补篇：原137 Gauss单位的真实marked norm和全Hecke分配
+
+[完整证明](results/R194-supplement-the-original-gauss-unit-in-the-marked-two-isogeny-norm.md)。保原χ137，U_I(P,T)=L_I(P−T)/L_I(P+T)且h^χ的实际kernel norm恰U_target/U_source^degree；同一个v在old translates上的torus修正明确。Q处普通两步星全退化为[Q]，排固定有限碰撞后centered norm为局部n幂。完整远端r-star给∏U_C=U^rU([r]P,[r]T)^χ(r)，每个偶齐次k≥2有Eisenstein值1+χ(r)r^{k−1}，故不能经交换的old算子投至原CMΠ；整片residual版本保同一Hecke格条件。未识原U_ar非线性参考速度。

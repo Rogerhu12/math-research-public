@@ -32,23 +32,25 @@ R192所用CFJ、DR、DN、Collins及Tunnell均已root/global读；DR高权命题
 
 **R194原J与Q²星。** [证明](results/R194-the-original-generalized-jacobian-on-the-two-step-auxiliary-star.md)，07cc0d97f62b33be9532873a9d506896308ddc03，#85 7483151558已读回。hat f_bΔ_b=Q²(barπ−p)·2T不依赖b，centered回推在char0已零。原v的torus差却为c^{Q²}/L_b(P)，L_b(P)=∏ker f_b h，h是私R356 fixed Miller函数的共轭比；全j乘积有同两轴的两个norm商公式，old norm常数保留。该乘法类未等于原G加法角；裸几何diamond检查不排带真signed old系数的比较。
 
+[R194 Gauss补篇](results/R194-supplement-the-original-gauss-unit-in-the-marked-two-isogeny-norm.md)保原137符号，U_I=L_I(P−T)/L_I(P+T)及其translated h^χ的全部kernel norm。给真正全r-star分配式∏U_C=U^r·U([r]P,[r]T)^χ(r)，齐次k≥2的Hecke值1+χ(r)r^{k−1}，故不能经Hecke交换的old算子投原Π；整片上可选inert r≡1(p)使此值2。Q普通退化时各分支同[Q]，centered norm为局部n幂。原U_ar/reference速度未由此识别。
+
 **固定几何与深度。** R178整Cartier低窗伴随、R183–190真实Frobenius张成/kerT3界/SS星检测/固定MW log深界皆已证并归档。R112固定J的Frobenius提升恰至v_p log_E T，由R189在正密ray界定。它们均未消原derived Robert系数；R116非零central response尚待。
 
 ## 继续目标与同步规则
 
 须在任有限S外供至少一原M′或原完整角非零。继续两指定primitive trace的算术以及原U_ar/reference velocity与真实marked correspondence的比较。原mixed格/某角/某局部非零、固定reference、另一Teich支均不替指定全局非零。首目标后还须同一曲线整个通常群。
 
-最新Actions47823860951/job146644988741两库实际拉取：公846a43c2b96b8c080019c6ecf367cac4640466d9（12:49:21 UTC），私bf81a2e7ef33fe7375bc6e92f957bd348b4c1b1b（12:51:17 UTC），三pins不变，clean；decoded log SHA256 a7c4473a951fc7704c0f4294086ace41bb2ff7c42923ad1765dbe0fe9b573957。
+最新只读Actions47830865918/job146669077486两库actual partial clone/pull均成功：公8a7d10fac3671c5b4f09d310a159aee63ffac3c0（2026-12-07 13:28:54 UTC），私3311b13a9544f5d1b3c8a0f8aeebfff95ccca2f0（2026-12-07 13:30:24 UTC）；三pins不变，clean；decoded log SHA256 e4a36cfee4fdcd1f768e96e5797dbc63c3e45d50181ce3581369c9afd98518f6。前次12:49/12:51及13:17 native回执保于归档。
 
-13:17:41 native新partial public checkout再次actual pull成功至1dd5fe04994dd04bc9c52dd58874358d0d16f244，双README同、clean；本会310个当前映射文件逐blob全相等。私新clone后的pull先150秒超时、后−9，不冒作成功；保上次12:51实际回执。本轮新增只读同步请求。共享workspace已满，只用本会tmp checkout/保留完整V8稿，执行端再离线继续规则/own-H/CAS门补交，API读不算pull。
+13:17 native公开pull后，本会310当前文件hash全对。私native先超时后−9；随后实例再次变化、tmp检出消失，已由上述runner补齐两库。workspace满只使用本会tmp/保全V8稿；规则/own-H/CAS门继续，API读不作pull。13:28 GitHub secondary content限流使R192本原层评论待补，完整body已保留，13:38后退避重试。下一两库actual pull在14:28/14:30 UTC前。
 
-至少每小时实际pull两库并核三README pins，有变只读diff立即遵守；私下次13:51 UTC前。非快进即literal pull --rebase再非force重推。每结论单独提交及issue附完整SHA。H<10KB、MD<100KB、log标题+≤4行；令牌仅瞬时CLI，不入文件。
+至少每小时实际pull两库并核三README pins，有变只读diff立即遵守；非快进即literal pull --rebase再非force重推。每结论单独提交及issue附完整SHA。H<10KB、MD<100KB、log标题+≤4行；令牌仅瞬时CLI，不入文件。
 
-- public_read_commit: 1dd5fe04994dd04bc9c52dd58874358d0d16f244
-- private_read_commit: bf81a2e7ef33fe7375bc6e92f957bd348b4c1b1b
+- public_read_commit: 8a7d10fac3671c5b4f09d310a159aee63ffac3c0
+- private_read_commit: 3311b13a9544f5d1b3c8a0f8aeebfff95ccca2f0
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 13:17:41 UTC (native partial clone/pull)
-- private_pull_observed_utc: 2026-12-07 12:51:17 UTC (GitHub Actions run47823860951)
-- public_api_read_commit: 0740dcbbd01f8b3027ee9b4d6cba965636523561
+- public_pull_observed_utc: 2026-12-07 13:28:54 UTC (GitHub Actions run47830865918)
+- private_pull_observed_utc: 2026-12-07 13:30:24 UTC (GitHub Actions run47830865918)
+- public_api_read_commit: 7cead011d25a5c1b6f95cd0519a2969f5373fa30
