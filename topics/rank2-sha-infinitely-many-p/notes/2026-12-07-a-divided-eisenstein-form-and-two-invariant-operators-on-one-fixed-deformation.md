@@ -40,7 +40,7 @@ $$
  \mathcal M=(F_3-2AF_2+A^2 F_1)/p^2 .
  \tag{3}
 $$
-For the holomorphic Serre derivative $S_m=\theta-mE_2/12$, $\theta=q_{\rm mod}\,d/dq_{\rm mod}$, one has $\delta_m=S_m+mE_2^*/12$. At $\tau_0$ the weight-two almost holomorphic form $E_2^*$ and its weight-four derivative $\delta_2E_2^*$ both vanish by the elliptic stabilizer. The equalities $\delta F=SF$ and $\delta^2 F=S^2F$ there hold for arbitrary tame-level forms. The derivation $S$ preserves integral holomorphic modular forms over $\mathbb Z_{(p)}$ by its expansion at every cusp. Néron evaluations are integral by the full-level $q$-expansion principle at $p\nmid 6N$, with $N$ any fixed rational level defining the given marking. [Katz, Chapters I and III, modular differential operators and the full-level Eisenstein expansion](https://doi.org/10.2307/1970966).
+For the holomorphic Serre derivative $S_m=\theta-mE_2/12$, $\theta=q_{\rm mod}\,d/dq_{\rm mod}$, one has $\delta_m=S_m+mE_2^*/12$. At $\tau_0$ the weight-two almost holomorphic form $E_2^*$ and its weight-four derivative $\delta_2E_2^*$ both vanish by the elliptic stabilizer. The equalities $\delta F=SF$ and $\delta^2 F=S^2F$ there hold for arbitrary tame-level forms. The derivation $S$ preserves integral holomorphic modular forms over $\mathbb Z_{(p)}$ by its expansion at every cusp. Néron evaluations are integral by the full-level $q$-expansion principle at $p\nmid 6N$, with $N$ any fixed rational level defining the given marking. [Katz, Chapters I and III, modular differential operators and the full-level Eisenstein expansion](https://doi.org/10.2307/1970966). [Katz, *p-adic properties of modular schemes and modular forms*, Corollary 1.6.2 and §§2.0–2.1](https://doi.org/10.1007/978-3-540-37802-0_3).
 
 The normalized $B$ has constant $-B_{p+1}/(p+1)$ and remaining coefficients $2\sigma_p(n)$. The Bernoulli Kummer congruence gives $B\equiv-E_2/12\bmod p$ in the $q$-expansion. Also $SA_0\equiv E_2/12\bmod p$ and both sides being compared, $B$ and $SA_0$, have weight $p+1$. The Hasse invariant has a simple zero at the marked CM point, as also computed explicitly below, hence $SA_0$ there is a Néron unit. The ratio $\gamma_p$ is a rational $p$-unit congruent to one modulo $p$. Rationality follows by evaluating the two rational level-one forms of the same weight on the rational Néron model. The elliptic stabilizer gives $A(\tau_0)=\delta^2A(\tau_0)=0$ (weights $p-1$ and $p+3$). By definition $\delta A(\tau_0)=-B(\tau_0)$.
 
@@ -107,3 +107,39 @@ $$
 $$
 
 There is also a finite characteristic-$p$ interpretation of the two operators in (9). On the integral formal curve choose a parameter $u$ with Néron logarithm $u-a_*u^p/p!+O(u^{p+1})$. To obtain one, successively remove the coefficients of degrees $2,\ldots,p-1$ by integral coordinate changes. The degree-$p$ coefficient left is $c/p$ with $c\equiv a_*\bmod p$, by Cartier on $\eta$ at $O$. Wilson's congruence shows $c/p+a_*/p!$ integral, so one more integral change gives the required coefficient. Taylor expansion in the Néron logarithm gives $L_{a_*}f(P)=(p-1)![u^p]f(P+P_t(u))$. The $D^{p-3}$ factor uses $(p-3)![w^{p-3}]$ in the same parameter. Equivalently (9) reads a coefficient of the actual threefold elliptic sum at exponent $(p,p,p-3)$ and base exponent two. No disjoint torsion orbit, scalar central value, or isolated summand has replaced the original marked source. Nonvanishing of this coefficient for infinitely many inert primes remains open.
+
+## A relative single-pole primitive and its actual values on the moving marks
+
+In the special-fibre family write $f_t=x^3+tx+1$, $H=[x^{p-1}]f_t^{(p-1)/2}$, $K=[x^{p-2}]f_t^{(p-1)/2}$. Let $s=-x/y$. The odd rational function
+$$
+ R=D^{p-2}x,\qquad dR=(Hx-K)\eta,\qquad
+ \operatorname{pp}_O R=s^{-p}-Hs^{-1}                         \tag{10}
+$$
+is defined even on ordinary fibres. Here is a direct check of the differential. For the relative Cartier operator in a local separating parameter with derivation $D$ dual to $\eta$, the coefficient function of $F^*C_{\rm rel}(g\eta)$ in the Frobenius-twisted differential frame is $Hg-D^{p-1}g$. Indeed apply Cartier after writing $\eta=\alpha\,du$ and $D=\alpha^{-1}d/du$, or check the equality on the $p$ local basis elements over relative Frobenius pullbacks. On the Weierstrass model write $x\eta=x f_t^{(p-1)/2}dx/(2y^p)$. Only the coefficient of $x^{p-1}$ contributes, giving $K$ in that frame. This proves (10). For its principal part $x\sim s^{-2}$ and $D s(O)=1$ give the coefficient $1$ of $s^{-p}$ by Wilson's congruence. Equation (10) excludes all remaining terms except $-Hs^{-1}$. There are no other poles. An odd primitive in this pole bound is unique, since any difference comes by relative Frobenius from a function with at most one simple pole on a proper genus-one curve. Thus $-R$ is the unique odd primitive of $(K-Hx)\eta$ with this bound. At $t=0$ it equals $K(0)S_p$, with $K(0)C_p=-1$.
+
+Write $m(P,Q)=(y(P)-y(Q))/(x(P)-x(Q))$. The exact addition law is
+$$
+ R(P+Q)-R(P)-R(Q)=m(P,Q)^p-Hm(P,Q).
+$$
+For fixed general $Q$ both sides have the same polar parts at $P=O,-Q$ by (10) and the addition law for the short model. In the translated $s$-coordinate the respective residues of $m$ as a function are the coefficients $-1,+1$ of $s^{-1}$. The difference is constant in $P$ and then in $Q$ by symmetry. Simultaneous inversion kills the constant. Hence $(P,u)\mapsto u^p-Hu-R(P)$ gives an additive homomorphism on the vector extension with affine addition cocycle $m$. On each fixed prime-to-$p$ torsion section $T(t)$ let $a_T(t)$ denote its canonical vector-extension torsion lift in this frame. At $t=0$ this specializes to the $a_T$ of the Fay formula. Since the additive group has no nonzero prime-to-$p$ torsion,
+$$
+ R(T(t))=a_T(t)^p-H(t)a_T(t).                                 \tag{11}
+$$
+In particular its coefficient through base order two uses just $a_T(0)^p$ and $-H'(0)t(a_T(0)+ta_T'(0))$.
+
+There is a short formula for the deformation with $x$ fixed. All following derivatives are in the special fibre. Put $J=(2/3)tH'+H/6$, where primes denote $d/dt$. Then
+$$
+ \left.\partial_tR\right|_x=\frac{H'x^2+K'x+J}{y},\qquad
+ 3H'+2tK'=K/2,\qquad 3K'=tJ.                                 \tag{12}
+$$
+Indeed the fixed-$x$ derivative has at most a simple pole at each nonzero two-torsion point. There $y$ is a local parameter and $R$ is an odd polynomial of $x$ times $y$. At $O$ it has at most a simple pole by (10), since $(s^{-p})'=0$ and $\partial_t s=-sx/(2y^2)$ is regular and vanishes to order five. Thus this odd function has the form $(A x^2+B x+C)/y$. Differentiating $DR=Hx-K$ at fixed $x$ gives $D(\partial_tR)=H'x-K'-x(Hx-K)/(2f_t)$. On multiplying by $f_t$, comparing successively powers $x^4,x^3,x^2,x,1$ proves (12). In particular $K(0)=6H'(0)$, and at fixed $x$, with $y_0^2=x^3+1$,
+$$
+ [t]R=\frac{H'(0)x^2}{y_0},\qquad
+ [t^2]R=H'(0)\left(\frac{5}{12y_0}-\frac{x^3}{4y_0^3}\right).
+$$
+This uses $H=H'(0)t+O(t^4)$ and $K=K(0)+O(t^3)$ from their binomial definitions. For a primitive mark with $y_T\ne0$, differentiating (11) at zero and using $DR|_{t=0}=-K(0)$ now yields
+$$
+ \left.\frac{d x(T(t))}{dt}\right|_{0}=(x_T^2+y_Ta_T)/3.
+ \tag{13}
+$$
+All quantities in (13) are reductions of fixed algebraic numbers attached to the étale torsion lift over the characteristic-zero family. The equality at infinitely many inert primes therefore also proves (13) in characteristic zero. This computes the motion of the marks. The horizontal target (9) still requires the two further fibre primitives in $D^{p-4}x$ and the complete action of $L_{a_*}^2$.
