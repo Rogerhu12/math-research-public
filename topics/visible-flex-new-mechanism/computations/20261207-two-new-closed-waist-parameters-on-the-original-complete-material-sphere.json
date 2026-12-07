@@ -39,5 +39,11 @@
   "normal_radius": 0.943,
   "capsule_half_length": 3.16,
   "diameter_epigraph": 9.42,
-  "scope": "Build only the original material adapter and audit the two new closed-angle parameters, including true C2 angular and radial zero collars. Restore the actual full original field without rebuilding it or repeating its old scientific Cauchy/cap solves. Register the new local absolute hard field, verify complete parameter and independent spatial differences, check both hard metrics and full finite geometry. Preserve actual outputs even if an audit fails. This original-carrier audit field is not a replacement for the actual eighth joint parent of run 47879359037 or its currently running 511-parameter continuation. No continuous Cauchy-existence, changed tube or common-metric completion is asserted."
+  "scope": "Build only the original material adapter and audit the two new closed-angle parameters, including true C2 angular and radial zero collars. Restore the actual full original field without rebuilding it or repeating its old scientific Cauchy/cap solves. Register the new local absolute hard field, verify complete parameter and independent spatial differences, check both hard metrics and full finite geometry. Preserve actual outputs even if an audit fails. This original-carrier audit field is not a replacement for the actual eighth joint parent of run 47879359037 or its currently running 511-parameter continuation. No continuous Cauchy-existence, changed tube or common-metric completion is asserted.",
+  "workflow_repair": {
+    "failed_run": 47904481618,
+    "job_count": 0,
+    "scientific_operations": 0,
+    "reason": "The unquoted single-line pip command contains a colon followed by a space; place it in a YAML block scalar. Scientific source, parameters and original retained field are unchanged."
+  }
 }
