@@ -1,0 +1,62 @@
+name: Large positive-exit directed world prices
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-large-positive-exit-directed-world-prices-20261207.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  transport:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        slab: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install python-flint numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: positive-exit-donor-radial
+          run-id: 47743566618
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: radial
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_transport_the_large_mixed_type_disk_into_directed_world_coordinate_balls.py radial/directed-radial-cells.npz frozen ${{ matrix.slab }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-positive-exit-world-${{ matrix.slab }}
+          path: frozen/
+  contact:
+    needs: transport
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install python-flint numpy numba
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fixed-positive-exit-world-*
+          path: inputs
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: positive-exit-donor-radial
+          run-id: 47743566618
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs/base
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_bound_every_large_positive_exit_disk_pair_using_its_actual_tangent_or_boundary_tangent.py inputs out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: large-positive-exit-directed-prices
+          path: out/
+          if-no-files-found: warn
