@@ -1,0 +1,24 @@
+{
+  "name": "H080-soft-sync90-continue-three-curvature-columns-from-measured-positive-forces",
+  "script": "contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.json",
+    "--plan-sha256",
+    "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--resume",
+    "{task}/parameters/contact_H080_soft_sync90_from_the_measured_three_column_field_and_saved_positive_sources_4f20805d.json",
+    "--resume-sha256",
+    "d6d50e53ef114c2857ae4aaabfb5ae3d281a14c6e707dad9310ee8577739bbf2"
+  ]
+}

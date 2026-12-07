@@ -16,6 +16,7 @@ from zipfile import ZipFile
 import contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d as physical
 import numpy as np
 
+ORIGINAL_AFTER = physical.after
 HERE = Path(__file__).resolve()
 BASE, check, digest, raw, save = physical.BASE, physical.check, physical.digest, physical.raw, physical.save
 OUT = 'actual_H080_soft_sync90_curvature_at_both_signed_surface_extrema.json'
@@ -384,7 +385,8 @@ def next_space(a,p,doc,req,ctrl,make,origin,contract,guard):
         solve=native_method(BASE/p['search_method'][0],'solve',[
                 ("a.out/'fields'/(key[0]+'_'+key[1])/'g5t4096'/'observed.json'",
                  "a.out/'material_fields'/(key[0]+'_'+key[1])/'g5t512_measured.json'")],{})
-        xx,dd,data,v=solve(a,p,fresh,z,d,guard,measure,result,top)
+        with patch.object(physical,'after',ORIGINAL_AFTER):
+            xx,dd,data,v=solve(a,p,fresh,z,d,guard,measure,result,top)
         result.update(stage='retained positive-8 field measured',current=v[2],final_x=raw(xx),final_d=raw(dd),
                       primary_stationarity=fresh.allowed(v[2]))
         save(top,result)
@@ -432,6 +434,46 @@ def next_space(a,p,doc,req,ctrl,make,origin,contract,guard):
     finally:high.stream.close()
 
 
+def restore_embedded_source(a,p,reg,z):
+    pair=reg.get('initial_source_report')
+    if pair is None:return
+    result=physical.signed(pair)
+    check(sha256(z.read(OUT)).hexdigest()==pair[1] and result['parent_field']==p['endpoint'] and
+          (result['old_x'],result['old_d'],result['old_operator'])==(p['x'],p['d'],p['operator']),
+          'Different accepted parent of the saved three-column source')
+    initial=result['initial']
+    x,d=initial['x_sha256'],initial['d_sha256']
+    check(d==p['d'] and initial['operator_identity']==result['operator'] and
+          initial['source_rule']=='g5t512_rect8','Different embedded material evaluation')
+    prefix='material_fields/'+x+'_'+d+'/'
+    record=prefix+'g5t512_measured.json'
+    data=json.loads(z.read(record))
+    check(set(data['orders'])=={'4','8'} and data['orders']['8']['actual']==initial and
+          data['meridional_spans']==95 and data['new_shell_work_columns']==3,
+          'Different saved 4/8 material evaluation')
+    members={}
+    for name in z.namelist():
+        if not name.startswith(prefix) or Path(name).suffix not in ('.npz','.json'):continue
+        body=z.read(name)
+        sig=sha256(body).hexdigest()
+        physical.extract(z,a.out,name,sig)
+        members[name]=dict(bytes=len(body),sha256=sig)
+    for order,row in data['orders'].items():
+        actual=row['actual']
+        check((actual['x_sha256'],actual['d_sha256'],actual['operator_identity'],actual['source_rule'])==
+              (x,d,result['operator'],'g5t512_rect'+order),'Different material force owner')
+        folder=a.out/prefix/'g5t512'/('order_'+order)
+        for kind,size in [('shell_gradient',654),('projected_total',649)]:
+            ref=row['arrays'][kind]
+            check(ref['path']=='reference_arrays/'+kind+'.npz' and
+                  (folder/ref['path']).relative_to(a.out).as_posix() in members,
+                  'Missing registered embedded force')
+            physical.array(folder,ref,size)
+    save(a.out/'restored_H080_soft_sync90_embedded_material_source.json',
+         dict(original_archive=reg['archive'],original_report=pair,x=x,d=d,operator=result['operator'],
+              members=members))
+
+
 def run(a):
     p=physical.signed([str(a.plan),a.plan_sha256])
     for path,sig in p['operators']+[p['search_method']]:
@@ -440,7 +482,9 @@ def run(a):
     a.out.mkdir(parents=True,exist_ok=True);a.grid_dir.mkdir(parents=True,exist_ok=True)
     restore=native_method(BASE/p['search_method'][0],'restore',[
             ("'fields','surface_search'","'fields','surface_search','material_fields'"),
-            ('reg[\'entry\']==digest(__file__)','reg[\'entry\']==digest(HERE)')],{})
+            ('reg[\'entry\']==digest(__file__)','reg[\'entry\']==digest(HERE)'),
+            ("            common.extract(z,a.out,name,ref['sha256'])",
+             "            common.extract(z,a.out,name,ref['sha256'])\n        restore_embedded_source(a,p,reg,z)")],{})
     restore(a,p)
     replay=copy(a);replay.plan=BASE/p['original_plan'][0];replay.plan_sha256=p['original_plan'][1]
     def enter(_a,case,ctrl,make,prior_x,prior_d,obs,prior_g,origin,contract,guard,unused):

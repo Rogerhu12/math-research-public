@@ -1,0 +1,60 @@
+{
+  "entry": "ad748fbb13686d94be844b0dbd61d1f8bd60a9422ecbef3633db544539f5ef9b",
+  "plan": "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db",
+  "endpoint": "00d985829b64b287dc967d667d734e43557f91be7d1e6ed9daab4a6c906197f5",
+  "archive": {
+    "run_id": 47829089007,
+    "job_id": 146663048360,
+    "source_commit": "57f4b9d0b39f8d7df33e96ac6ea57447f0dd2e70",
+    "archive_id": 16064697167,
+    "archive_name": "q151-extension-47829089007-1-H080-soft-sync90-three-curvature-columns-at-the-shared-surface-peak",
+    "archive_bytes": 57131,
+    "archive_sha256": "8053ff3001e47a6496d40771bf9d6733c6f722cea85d1367cdd7c8ad6a8149ab"
+  },
+  "source_receipt": [
+    "results/runs/47833389363/extension-1-read-H080-soft-sync90-original-three-column-stop-and-material-work/output/original_H080_soft_sync90_three_column_stop_and_saved_work.json",
+    "5f3c19b0f6919b59336667bd54c904114a8d411820521ce442d745d0bdbb1c4c"
+  ],
+  "initial_source_report": [
+    "results/runs/47833389363/extension-1-read-H080-soft-sync90-original-three-column-stop-and-material-work/output/actual_H080_soft_sync90_curvature_at_both_signed_surface_extrema.json",
+    "083aed33d336e5b108e05af1e17864b463e2bb54387993caba151dbd65765b2d"
+  ],
+  "members": {
+    "new_natural_frame/identity.json": {
+      "bytes": 4783,
+      "sha256": "0f44345e8bd7b839e99f712c522861a46b83ada385db7715cb4d1eef3b88fc10"
+    },
+    "new_natural_frame/reference_arrays/cross.npz": {
+      "bytes": 14201,
+      "sha256": "44ca7a28525e74e1fbb11476e437632ccd56260c50faebc50993c20688517418"
+    },
+    "new_natural_frame/reference_arrays/small.npz": {
+      "bytes": 263,
+      "sha256": "fec99058a137a40157e3d61d304bb22f96ceaacf0323908e94b31265b068b717"
+    },
+    "new_natural_frame/reference_arrays/local.npz": {
+      "bytes": 285,
+      "sha256": "74ae693bbdb67fa1085442e72445d3a8a4160a21d14b83bbfc0293c8adcfdeb1"
+    },
+    "new_natural_frame/reference_arrays/top.npz": {
+      "bytes": 253,
+      "sha256": "2ce05c2a55d53ece8c169300fb43da21422cabed5b5887e5e724b606c2f81903"
+    },
+    "new_material_work/g5t512/identity.json": {
+      "bytes": 4286,
+      "sha256": "04fda92b724d44c1e4d1e46873c07cce4d462910810e560f7eadf4e990d2c2df"
+    },
+    "new_material_work/g5t512/reference_arrays/g.npz": {
+      "bytes": 231,
+      "sha256": "e2826174677fc67a1c11dec931444582dd98d47cbbf1a4459896f48ead86e031"
+    },
+    "new_material_work/g5t512/reference_arrays/gram.npz": {
+      "bytes": 275,
+      "sha256": "8f0de608f32cec08f2f7466e4501892b9e05e438524002f6e0ad816de3928c49"
+    },
+    "new_material_work/g5t512/reference_arrays/source_map.npz": {
+      "bytes": 285,
+      "sha256": "74ae693bbdb67fa1085442e72445d3a8a4160a21d14b83bbfc0293c8adcfdeb1"
+    }
+  }
+}
