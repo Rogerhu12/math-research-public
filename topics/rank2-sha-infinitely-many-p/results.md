@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1299（原两张 Heegner 映射全部正权系数的整格与共同余数）**。在同一代数 Gauss–Manin 标架上，对每个 $k\ge1$ 证明 $p^{k-1}h_{i,k(p+1)}$ 整，并给出它相对首系数的完整 Fuss–Catalan 余数。第二窗保留原 $F'(0)$ 与参考首系数的乘积。固定分母外 $m!h_{i,m}$ 整，完整基准分母及其余同余类亦有逐项估计。尚需控制原分子随研究素数的非消失。[完整证明](results/R1299-the-uniform-picard-fuchs-jet-lattice-of-the-two-original-heegner-maps.md)。
+
 - **R1298（原立方导数等于固定椭圆曲线的一个留数）**。用有理 Gram 行把固定旧模曲线的全部原微分推至秩一曲线，所有超奇处经 [p+1] 落到原点。原立方二次门由该处的一个指定留数读取，含原 p 依赖权一切向的归一。[完整证明](results/R1298-the-original-cubic-derivative-as-one-residue-on-a-fixed-elliptic-curve.md)。
 
 - **R1297（原 dyadic 环上的一次固定权相对切向）**。两条权一 CM 分支的右旧环向量在二进邻接树上有确切非零系数。左归一 Gram 常数与右原 toric 标记一并给出原立方导数的固定权二、半斜率读取。需证明该具体投影在无穷惰素上非零。[完整证明](results/R1297-one-constant-weight-ordinary-tangent-on-the-native-dyadic-annulus.md)。

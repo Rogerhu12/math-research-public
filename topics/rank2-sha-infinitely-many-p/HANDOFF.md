@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1298。此前原公式、执行史及完整交接逐字保存在[截至 R1297 的交接](notes/2026-12-07-handoff-through-r1297.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1299。此前原公式、执行史及完整交接逐字保存在[截至 R1298 的交接](notes/2026-12-07-handoff-through-r1298.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -36,8 +36,14 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 用有理 Gram 行把固定旧模曲线的全部原微分推至秩一曲线，所有超奇处经 [p+1] 落到原点。原立方二次门由该处的一个指定留数读取，含原 p 依赖权一切向的归一。[完整证明](results/R1298-the-original-cubic-derivative-as-one-residue-on-a-fixed-elliptic-curve.md)。
 
+## R1299 原两张 Heegner 映射全部正权系数的整格与共同余数
+
+在同一代数 Gauss–Manin 标架上，对每个 $k\ge1$ 证明 $p^{k-1}h_{i,k(p+1)}$ 整，并给出它相对首系数的完整 Fuss–Catalan 余数。第二窗保留原 $F'(0)$ 与参考首系数的乘积。固定分母外 $m!h_{i,m}$ 整，完整基准分母及其余同余类亦有逐项估计。尚需控制原分子随研究素数的非消失。[完整证明](results/R1299-the-uniform-picard-fuchs-jet-lattice-of-the-two-original-heegner-maps.md)。
+
 ## 最近实际同步
 
-先前实际同步的完整逐次回执见页首归档。
+此前完整状态及历次同步的回执逐字保存于[截至 R1298 的交接](notes/2026-12-07-handoff-through-r1298.md)。
 
-R1296 逐文件恢复采用 GitHub Contents API。已按固定 R1295 提交 fb0f25a9340afcf26ba7b714304415c85e3455e7 回读索引、日志及交接，并逐字归档含 23:05:33、23:05:41、23:05:49、23:05:57 UTC 四次实际 pull 的状态。
+补充实际同步：2026-12-07 23:13:49 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **eda51b0c9aacdf69f8880fc6e7f8bf9cb0d9d97b**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
+
+补充实际同步：2026-12-07 23:15:59 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **9a062c13517f1725cf58b1ceee52d0348a20d7bd**，相对eda51b0c两README diff空。非快进时立即rebase重试。
