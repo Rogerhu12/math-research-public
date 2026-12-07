@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1370](results/R1370-a-finite-intrinsic-clock-step-on-a-thick-closed-sphere.md)：**已证明有限步原型**：任意4整除N，同一厚闭球存在真N阶非环境材料等距和连接该一步的共同g强C²闭族；完整内禀等距群有限，中途正像差，reach>.80、D<5.36。重复步的材料下界仍仅原小幅弦差，未达到20%；三方向全肩方程另列待解。
+
 - [R1369](results/R1369-a-thick-plane-mirrored-double-spindle-recipient.md)：**已证明几何比较族**：两只完整指定spindle盘及开放扩大区同在一闭球，整个参数区间D<2.484、reach≥.28、八标δmat/D>.21147与正像差。完整有向源码/材料网格生成器已付；连接区的准确曲率失配表明其尚非共同g族，须改实际肩。
 
 - [R1368](results/R1368-an-exact-embedded-strong-polar-cap-with-a-certified-material-witness.md)：**已证明**：同一精确强极帽含真实极点及固定切口，全盘嵌入、全角曲率<2.812814，全部E3商后材料四分相移>.62031306451990；49,407径格和275×96整帽盒的有向整数源公有通过。闭体、reach与像差仍欠。

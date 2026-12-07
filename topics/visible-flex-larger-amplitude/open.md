@@ -118,3 +118,7 @@ P实际新0b816001…整世界谱.03238939仍未闭；有限平g单独接原P不
 ## R1310：真实单位速表示已付的正则性和全时范围
 
 已证明在真正C²帽/镜缝、E≡1及缝上F=0时，真实面积密度C²，所构造材料圆作用全极C²且时间在强C²拓扑连续。实际圆平均g的全时relativeGram supremum恰为一份整面空间supremum。故单位速真世界不必另修第三阶法向缝来取得材料流；仍须在同一真实解上把两余Gram压到规定精度，并固定g作收敛、付全管和δE。任意固定坏肩仅改面积钟不能变成精确旋转度量，[完整证明](results/R1310-c2-area-actions-across-arclength-seams-and-one-spatial-metric-audit.md)。
+
+## R1370与有限时钟全肩
+
+[R1370](results/R1370-a-finite-intrinsic-clock-step-on-a-thick-closed-sphere.md)给实际共同g厚闭球的真有限材料步及中途像变，完整Isom(g)有限，任意4|N。重复并不放大原小幅弦差；仍欠20%。新整体未知为共动Z(s,θ,u)，全部Gram仅允许m+Nk=0；保两整个R1243真盘、周期非恒a(u)、固定同一材料镜腰与全部空间二喷射。必须真的解出整肩和全相位法管，不能只作C4端点等距。详细硬数据及时间频率范围见[继续记录](notes/2026-12-07-finite-clock-and-protected-double-spindle.md)。
