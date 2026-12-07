@@ -367,3 +367,5 @@ A complete embedded positive radial disk joins the entire original rim to a roun
 - [Two nonminimal physical rims and a large conformal length](results/R940-stable-harmonic-moments-transfer-arbitrary-nonminimal-physical-six-trace-rims-and-resolve-a-mode-with-conformal-length-1024.md). A manufactured second-jet transfer at angular frequency 128 and conformal length 8 had absolute errors below 3.31e-12 on all six traces.
 
 - [Rolling-ball constraints on every plane of a mirrored double](results/R940-an-inward-rolling-ball-diameter-and-an-opposite-mirror-ball-bound-constrain-every-plane-of-a-reflected-disk-double.md). A single maximum-radius screen controls all smaller thickness ratios. Finite measurements on the positive-exit disk locate two conflicting plane heights for the less restricted normal orientation.
+
+- [R940：完整材料相位与径坐标的 reach 必要门及实际XYZ导数](results/R940-complete-material-orbit-and-radial-coordinate-reach-constraints-with-their-physical-derivatives.md)：全闭g的S1量词、1ppm比例和完整转置已证；原47747238116两全盘布局发现正K盘自身相位缺口.2449867，活动分支FD尚未称机器核完，不继续该供体。
