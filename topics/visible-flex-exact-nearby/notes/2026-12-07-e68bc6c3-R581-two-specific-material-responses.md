@@ -1,0 +1,14 @@
+# Two signed particular responses of the complete 47-mode meridional linearization
+
+The reference is the exact Hermite/double-moment R497 field, state SHA256 27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203, with both raw polar graphs, the exterior multiplier, the scaled radius parameter and both gauges as in R581. The first right-hand side is the negative physical residual. The second is the physical \(d_1\) interior metric perturbation with the held \(A_3\) field. The data vector uses the material modes \(0,\ldots,46\). Every mode retains its full meridional dependence.
+
+Run 47925084955, job 146998144660, selected both trial vectors with an unshifted block elimination on the original 19,602 nodes. The two directed meridional residuals use 59,392 and 65,431 complete common-clock subintervals. The actual mass, both signed end sources, both non-diagonal cap derivative errors, the frozen exterior column and the corotational gauges enter the estimate. The sign convention is fixed by measuring the equation for the negative of the stored vector against the positive physical load. The integral norm is the R581 complete material \(H^1\) energy with Euclidean coordinates \((16\delta\eta,\delta\kappa)\).
+
+| Right-hand side | Trial energy | Nodal dual residual | Zero-node dual residual | Verified norm of exact response |
+|---|---:|---:|---:|---:|
+| Negative physical residual | \(1.684835\,10^{-11}\) | \(1.377491\,10^{-16}\) | \(5.762483\,10^{-16}\) | \(1.515511\,10^{-10}\) |
+| Interior control | \(1.236635\,10^{-5}\) | \(1.507273\,10^{-9}\) | \(4.632320\,10^{-9}\) | \(1.180675\,10^{-3}\) |
+
+All table entries are upper bounds. The six full pointwise quantities for the first **trial**, in order \((|z|,|z_\tau|/w,|z_\theta|/w,|H_{ss}|,|H_{s\theta}|,|H_{\theta\theta}|)\), are bounded by \((2.545\,10^{-12},1.773\,10^{-11},7.209\,10^{-13},6.779\,10^{-10},1.210\,10^{-11},2.217\,10^{-11})\). Their use in a nonlinear argument requires a separately enclosed correction. The two signed coordinates of this trial are \((-1.159031645\,10^{-11},3.547465\,10^{-19})\) up to the displayed rounding. The corresponding control trial has \((-8.861050659\,10^{-6},6.807353\,10^{-14})\).
+
+The two binary trial SHA256 digests are 95634f4d66090509b6331afda2e9d9a615f22ddc1eced5ca901fa0b103a96bcc and f8528f8f667847a5ebc3d0909e3ae0159f6a6c9dd086d076667a8d72adbef375. Artifact 16107353409 had ZIP SHA256 0cb54d510a4adf0bd60b3a832d2735fb4e9ff1394a349c473601b51e73342d17. The physical body integrates the four original exact-centre low source shards and the four high shards retained by runs 47911320573 and 47906426038. The read-only entry dfc8b86ec0848236071b08ecaaec5bb9c5e050e3 fixes the two original cap inputs, the signed stream, and the source and validation programs. The earlier default-Python attempt stopped during SciPy installation, before solving. The original whole-inertia certificate is reused.
