@@ -172,6 +172,7 @@ class FeasibleFamilyState(BaseFeasibleFamilyState):
             required_material_macro_target=self.macro.target,
             all_endpoint_positions_free=True,
             original_sixteen_world_marker_positions_imposed=False,
+            all_raw_geometry_rows=len(self.geometry_h),macro_rows=2,
             lower_bound_directed_certification_done=False)
         return ans
 
