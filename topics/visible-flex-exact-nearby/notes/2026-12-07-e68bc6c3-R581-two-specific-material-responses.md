@@ -12,3 +12,30 @@ Run 47925084955, job 146998144660, selected both trial vectors with an unshifted
 All table entries are upper bounds. The six full pointwise quantities for the first **trial**, in order \((|z|,|z_\tau|/w,|z_\theta|/w,|H_{ss}|,|H_{s\theta}|,|H_{\theta\theta}|)\), are bounded by \((2.545\,10^{-12},1.773\,10^{-11},7.209\,10^{-13},6.779\,10^{-10},1.210\,10^{-11},2.217\,10^{-11})\). Their use in a nonlinear argument requires a separately enclosed correction. The two signed coordinates of this trial are \((-1.159031645\,10^{-11},3.547465\,10^{-19})\) up to the displayed rounding. The corresponding control trial has \((-8.861050659\,10^{-6},6.807353\,10^{-14})\).
 
 The two binary trial SHA256 digests are 95634f4d66090509b6331afda2e9d9a615f22ddc1eced5ca901fa0b103a96bcc and f8528f8f667847a5ebc3d0909e3ae0159f6a6c9dd086d076667a8d72adbef375. Artifact 16107353409 had ZIP SHA256 0cb54d510a4adf0bd60b3a832d2735fb4e9ff1394a349c473601b51e73342d17. The physical body integrates the four original exact-centre low source shards and the four high shards retained by runs 47911320573 and 47906426038. The read-only entry dfc8b86ec0848236071b08ecaaec5bb9c5e050e3 fixes the two original cap inputs, the signed stream, and the source and validation programs. The earlier default-Python attempt stopped during SciPy installation, before solving. The original whole-inertia certificate is reused.
+
+## The corrected signed action
+
+The unshifted nodal correction uses the signed center of the first response and the same exact R497 field. With the seven cellwise zero-node weights, completed run 47926965414 gives the following outward upper bounds. The columns give the represented norm, zero-node lift, remaining weighted zero-node source, and the total norm of the true response.
+
+| right side | trial | lift | remaining | true norm |
+| --- | ---: | ---: | ---: | ---: |
+| original negative Newton load | 1.684775e-11 | 1.350027e-15 | 1.769231e-17 | 4.834333e-11 |
+| unit interior metric/material column | 1.236587e-5 | 9.459393e-9 | 2.071376e-11 | .000330240 |
+
+The corrected trial SHA-256 hashes are `08193f119493fd303f34ecfcc782d15b2bf322eb04533a072f69203ea4661d10` and `ca70cbdbcbc4b5e7af1316376722883ed4d2620ef5b42c47a541432b3bcc28e0`. Run 47929269081 splits the negative-trial nodal price on the same input. The signed center is below 2.451e-20, while the positive gradient-coefficient enclosure contributes 1.126e-16 and the two genuine boundary sources together cost less than 9.246e-18. The total true errors of the trial fields are below 3.149558e-11 and .000317874, respectively. These estimates concern the two linear responses.
+
+## Nonlinear weak load of the represented correction
+
+Use the particular quintic $h$ and its two scalar coordinates with SHA-256 `08193f119493fd303f34ecfcc782d15b2bf322eb04533a072f69203ea4661d10`. Take the line through the original R497 data in precisely this direction. The R539 weak Taylor identity, including both physical conormal primitives and their endpoint flux, gives a remainder below **4.113e-19** in the complete material dual. The finite output uses the original center and amplitude gauges and the same fixed exterior column. The auxiliary multiplier has no second derivative in this frozen formulation.
+
+Let $J=W^{-3/2}$, $X,M,C$ be the physical orthonormal Hessian-minus-metric entries and $N=-w^2FJ$. On each of the original 96 middle and $2\times240$ polar cells, write $dX,dM,dC,dW,dK$ for bounds on changes divided by line parameter $t$. The six signed-trial jet bounds come from 59,392 closed common pieces. Changes of normalized Hessian include the two conformal-scale factors and the connection change. In the radial and angular diagonal entries use $23,35$ to bound the corresponding unscaled entries plus one, and $5$ for the mixed entry. These follow from the R539 cell bounds for $JX,JC,JM$, $W\le4.425$ and the outer collar table. The cellwise bound
+$$
+ |N_t-N_0|/t\le1.0002w^2[ |JC|dX+|JX|dC+2|JM|dM
+ +J(dX dC+dM^2+4.425dK+|K|dW)]
+ +10^{-5}(2.001|g|+1.5002dW/W)
+$$
+uses $g=\delta\log w$. Multiply the resulting radial $L^2$ sum by $[3(1.588)\|h\|_\infty+\|g\|_\infty(1+6(2.214)(1.588))]/2$. This bounds the density part by $2.989\cdot10^{-19}$. The three other main volume terms cost $1.420,7.163,1.915$ in units of $10^{-20}$, respectively. The remaining base-density term is below $3\cdot10^{-24}$.
+
+The two nonconstant cut $H^{1/2}$ norms are below $4.125\cdot10^{-18},1.023\cdot10^{-18}$ on these same represented traces. Consequently $Y=\|h_{\theta\theta}\|_2/w^2\le138^{3/2}\|h^\circ\|_{H^{1/2}}/w^2$ is below $1.994\cdot10^{-11},1.752\cdot10^{-11}$. The Wiener factor for $j=1,\ldots,46$ is at most $1.287\sqrt{92}$ by weighted Cauchy–Schwarz. On the complex line of radius $10^6$ the two R484 aperture parameters remain below .001350 and .000326 and the scaled mean is below .000017. The full analytic polar derivative, with its principal term retained, then gives the two Cauchy errors $3.981\cdot10^{-21},1.163\cdot10^{-21}$. The old-boundary deviation, drift, and traces of the weak flux are included separately. All real estimates apply on the prescribed line for either sign of its parameter. This is a Taylor price on the explicit trial and applies prior to any continuation argument for the nonlinear equations.
+
+The numerical checker is `2026-12-07-e68bc6c3-R581-represented-trial-taylor.mjs`. It substitutes the displayed inputs in the R539 directed decimal kernel and uses its original R539 coefficient receipt.

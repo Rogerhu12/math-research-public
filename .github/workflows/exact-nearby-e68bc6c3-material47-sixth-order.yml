@@ -1,0 +1,85 @@
+name: Sixth-order meridional action on the physical signed trial fields
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-material47-sixth-order.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  derivative:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Enclose the new derivative on the genuine clock
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          d="$RUNNER_TEMP/f46"; mkdir -p "$d"
+          gh run download 47906213426 --repo "$GITHUB_REPOSITORY" --name verified-material47-input --dir "$d"
+          python topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R581-sixth-order-material-coefficients.py "$d" "$SHARD"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material47-operator6-${{ matrix.shard }}
+          retention-days: 1
+          path: ${{ runner.temp }}/f46/operator6-*
+  responses:
+    needs: derivative
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Collect the eight complementary physical source files and both verified boundaries
+        run: |
+          set -euo pipefail
+          git pull --rebase --no-stat origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          d="$RUNNER_TEMP/responses"; mkdir -p "$d"
+          archives=(16083149731 16086425460 16085935469 16086300211 16083758247)
+          hashes=(225ab42a7fbbb833e0f295644de4ff47214981224dc564a0c19551736e7fd949 8402f4b43cb1a6f30de3acaf0ba535275cfeae0e16af37f6703b25d1ebb2d64a 4b8f05c2ade79403862c861b2479f96e87d80e3511c632214ef6005cd6ccbf44 5d6d0f5d15e8329081d2862437e0c28a472fb6bc949610ce4f679933683c985c f29c545303369e2292a62a1becc1964923542e72d53e4ef2624d6a1b62a442f1)
+          for k in 0 1 2 3 4; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/${archives[$k]}/zip" > "$d/input.zip"
+            echo "${hashes[$k]}  $d/input.zip" | sha256sum -c -
+            unzip -qo "$d/input.zip" -d "$d"
+          done
+          gh run download 47906213426 --repo "$GITHUB_REPOSITORY" --name material47-polar-inputs --dir "$d"
+          for k in 0 2; do gh run download 47911320573 --repo "$GITHUB_REPOSITORY" --name "material47-moments-$k" --dir "$d"; done
+          for k in 1 3; do gh run download 47906426038 --repo "$GITHUB_REPOSITORY" --name "material47-moments-$k" --dir "$d"; done
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Measure the signed material residual and each interval contribution
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/responses"; p=topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-
+          gh run download 47926965414 --repo "$GITHUB_REPOSITORY" --name material47-corrected-signed-responses --dir "$d"
+          for k in 0 1 2 3; do gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name "material47-operator6-$k" --dir "$d"; done
+          python "${p}R581-local-bubble-forcing.py" "$d" "$d/local-rates.npy" --modal
+          python "${p}R580-material47-responses.py" "$d" shell
+          python "${p}R581-sixth-order-signed-residual.py" "$d" negative-newton unit-shell
