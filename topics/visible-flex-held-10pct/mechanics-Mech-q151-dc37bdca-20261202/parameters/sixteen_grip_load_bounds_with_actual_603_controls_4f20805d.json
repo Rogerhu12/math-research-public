@@ -1,0 +1,38 @@
+{
+  "stem": "sixteen_grip_load_bounds_with_actual_603_controls_4f20805d",
+  "base": {
+    "commit": "5a939021cd6c4c6e7e87852f369f68798180bff6",
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_599_controls_4f20805d.json",
+    "bytes": 31532,
+    "sha256": "ec4169ddc2390b860140834250b193981a4687e4a7d44fda1c0d0583c067580f"
+  },
+  "previous": {
+    "path": "results/source_receipts/sixteen_grip_load_bounds_with_actual_600_controls_4f20805d.json",
+    "commit": "ea8dda5830a33d19e72fc5479b14c08eae26be80",
+    "bytes": 5531,
+    "sha256": "c6c9cb5ecd7a0fbea14ed5b8af46e3c29e84c689a1287a59c21517c4dc9c4e21"
+  },
+  "prior": {
+    "path": "results/runs/47730851445/extension-1-read-H060-H080-fixed-free-and-H040-soft-synchronous-actual-windows/output/H060_fixed_free/actual_held_window.json",
+    "commit": "2657dc5dec66cdc46fcb8f077ec5e17654d2e343",
+    "bytes": 8385,
+    "sha256": "995813a4e9696f42029ecee24a7f06ab68326810ab7bd9a1d3ca847e121cc041"
+  },
+  "current": {
+    "path": "results/runs/47765862921/extension-1-read-H060-fixed-free-4131-measured-controls-from-105-toward-120/output/actual_H060_fixed_free_controls_after_105_toward_120.json",
+    "commit": "c03aafadf12ff1de90e193782974e708025fca0f",
+    "bytes": 17235,
+    "sha256": "f7635bb79acc156bb4af93c801373fb8309c18c1982a3513db029bd71f05b315"
+  },
+  "manifest": {
+    "path": "results/runs/47765862921/extension-1-read-H060-fixed-free-4131-measured-controls-from-105-toward-120/run.json",
+    "commit": "c03aafadf12ff1de90e193782974e708025fca0f",
+    "bytes": 2112,
+    "sha256": "e89a452fdcba9012eb649d743a01f7ce8f26cb33dab489406cee4b04a1f98f0c"
+  },
+  "readback_run_id": "47765862921",
+  "readback_source": "08db5b6bd8442938f697085074155318714608de",
+  "reader_sha256": "5c85248ce43f141fe43a11138326b55b05ec6d02b8967ec9c729846f27011bff",
+  "physical_archive_id": 16034482238,
+  "physical_archive_sha256": "f22b2c9186c897de105754e38a3f72040b11ddca06a8cc02c6c13bb748388e4a"
+}

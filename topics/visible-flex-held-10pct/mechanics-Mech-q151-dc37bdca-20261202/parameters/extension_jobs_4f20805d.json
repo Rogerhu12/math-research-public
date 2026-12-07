@@ -1,38 +1,36 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "333: read actual H060 fixed-free controls after 105 degrees, and form one necessary K81/M15 common negative section for the same-wall 30-degree barrier comparison.",
+  "purpose": "334: one 125-degree control from the measured H060 fixed-gap free-lower 120-degree field; first receive the three original material/surface comparisons without new integration.",
   "jobs": [
     {
-      "name": "read-H060-fixed-free-4131-measured-controls-from-105-toward-120",
-      "script": "read_H060_fixed_free_4131_measured_controls_toward_120_after_its_105_degree_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_fixed_free_4131_measured_controls_toward_120_after_its_105_degree_field_4f20805d.json",
+        "{task}/parameters/contact_H060_first_phase_and_chronology_4f20805d.json",
         "--plan-sha256",
-        "3859f54798e5b0e4e2bdb8bf59ffc8c24dd84f198ceb0f3e5c30e3febcb94938",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "a30-K81-M15-common-negative-section-from-the-measured-M13-field",
-      "script": "fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.py",
-      "args": [
+        "35c1e69ca49d8f70d8e26600da47a0ca583b431acc8038c887f3518a248825e9",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_a30_K81_M15_common_negative_section_from_the_measured_M13_material_field_4f20805d.json",
-        "--request-sha",
-        "902037ceb5b91d810f6a1b1437f4b2459ee462861c6a49d0476d45167b6833e7",
+        "--through-index",
+        "25",
+        "--release-action",
+        "register",
+        "--kernel-cache-mib",
+        "-1",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "265"
-      ]
+        "270",
+        "--resume",
+        "{task}/parameters/contact_H060_fixed_free_125_from_the_measured_4131_state_at_120_4f20805d.json",
+        "--resume-sha256",
+        "0305b898ac5223739b1edb00f4b0b7ea6e7bf4ac7ea2f41613bac43aaa9245aa"
+      ],
+      "name": "contact-H060-fixed-free-one-125-degree-control-from-its-actual-120-field",
+      "script": "contact_H060_fixed_free_125_from_the_measured_4131_state_at_120_4f20805d.py"
     }
   ]
 }

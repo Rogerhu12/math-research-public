@@ -525,7 +525,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。平衡总势对转角�
 
 .6 mm固定／自由去5°，最佳方位−.0294°、位置RMS .0355 mm。规定−5°的RMS为.6336 mm。 [九场位置与拟合角](notes/held_and_free_shell_measurement_tables_4f20805d.md#受持形与规定方位)
 
-**首圈载荷。** 16案600个实测控制，未走完整圈的峰值为全圈下界。.6 mm软指同步至150°，上／合矩绝对峰分别−.0822134 N·m（115°）／+.160957 N·m（70°）。软指下极自由合矩峰+.160955 N·m（70°）。固定指距同步至125°，每指峰9.22758 N（75°），合矩60°为+.215508869、120°为−.215508844、125°回落至−.206561716 N·m。.8 mm两软指完整圈每指峰9.98628 N，同步／下极自由合矩峰.282179／.282207 N·m。固定指距同步至125°，每指峰21.39242 N（105°），上／下／合矩绝对峰−.273832／−.244302／−.518134 N·m（120°）。下极自由已至80°；70°、75°、80°每指分别21.20731、21.39266、21.35478 N，75°为这三点的力峰，上矩峰仍为+.518117 N·m（60°）。 [600个控制的载荷与原599底表](results/source_receipts/sixteen_grip_load_bounds_with_actual_600_controls_4f20805d.json) · [219点时的载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
+**首圈载荷。** 16案603个实测控制，未走完整圈的峰值为全圈下界。.6 mm软指同步至150°，上／合矩绝对峰分别−.0822134 N·m（115°）／+.160957 N·m（70°）。软指下极自由合矩峰+.160955 N·m（70°）。固定指距同步至125°，每指峰9.22758 N（75°），合矩60°为+.215508869、120°为−.215508844、125°回落至−.206561716 N·m。.8 mm两软指完整圈每指峰9.98628 N，同步／下极自由合矩峰.282179／.282207 N·m。固定指距同步至125°，每指峰21.39242 N（105°），上／下／合矩绝对峰−.273832／−.244302／−.518134 N·m（120°）。下极自由已至80°；70°、75°、80°每指分别21.20731、21.39266、21.35478 N，75°为这三点的力峰，上矩峰仍为+.518117 N·m（60°）。 [603个控制及原载荷表](results/source_receipts/sixteen_grip_load_bounds_with_actual_603_controls_4f20805d.json) · [219点时的载荷图](results/runs/47591750880/extension-1-plot-actual-219-grip-load-bounds-and-outgoing-coverage/output/grip_first_return_measured_219_load_bounds_and_coverage.png)
 
 ![0.8 mm软指、双极同步的145个真实控制，按去返次序给出手力、分矩、瓣幅、能量和三面源点峰](results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png)
 
@@ -572,7 +572,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。平衡总势对转角�
 
 ![四厚度壳能与表面应变，L1未收敛](figures/q151_contact_shell_L1_4f20805d.png)
 
-.6 mm固定／自由去105°每指8.284868 N、上矩−.170270271 N·m，已测开力／上矩峰在85°／60°。.4 mm同握法至105°的两峰在70°／60°。 [各案力矩、峰角及松手场][q151-4]
+.6 mm固定／自由已至120°。110°／115°／120°上矩为−.196634098／−.209652391／−.210954962 N·m，每指8.10605／7.80634／7.36537 N；三套材料源均驻定。120°绝矩与60°正峰相差1.93×10⁻⁷ N·m（.0000913%），仍待125°下降侧。原开力／上矩峰在85°／60°不变。[三新点及来源](results/runs/47765862921/extension-1-read-H060-fixed-free-4131-measured-controls-from-105-toward-120/output/actual_H060_fixed_free_controls_after_105_toward_120.json)。.4 mm同握法至105°的两峰在70°／60°。 [各案力矩、峰角及松手场][q151-4]
 
 ### 11.3 自由瓣幅路径、极值和“临界厚度”的定义
 
