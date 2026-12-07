@@ -1,0 +1,21 @@
+{
+  "retained_initial_gate": 5e-8,
+  "refinements": [
+    {
+      "nodes": 4096,
+      "steps": 720
+    },
+    {
+      "nodes": 8192,
+      "steps": 1440
+    },
+    {
+      "nodes": 16384,
+      "steps": 2880
+    }
+  ],
+  "retained_joint_artifact": 16017080908,
+  "retained_joint_sha256": "5cebe1edcb4c473d6139717a10cedbceaf16afeb367fc0b2ae1645843aa843a9",
+  "new_work": "Fix all retained raw Fourier functions, actual accepted theta, quarter targets and original belt metric, then refine only spatial quadrature and RK4. Do not rerun the old2048 belt or optimize again.",
+  "prior_optimization_steps_repeated": 0
+}
