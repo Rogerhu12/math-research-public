@@ -364,3 +364,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R164 supplement — Complete original Dirichlet Eisenstein decomposition
 
 [Proof](results/R164-supplement-the-full-dirichlet-eisenstein-decomposition-of-the-original-middle-jets.md) gives the full fixed decomposition of each actual binary theta form, with its absolute mean, physical half-characteristics and all Euler polynomials at 2, 3 and the old split prime. Every even Dirichlet character occurs: 68 at 137 and 36 at 73. The coefficient fields after division by the actual mean are exactly the corresponding real cyclotomic fields. The proof retains the same CM point and differential; the minimal period-one form permits the equivalent common point i/(4·137·219). This is a statement about the entire original forms, not nonvanishing of their CM quadratic digits.
+
+
+### R163 supplement — An integral harmonic period retaining the whole original negative packet
+
+[Proof](results/R163-supplement-an-integral-harmonic-period-for-the-complete-negative-angular-product.md) and [verifier](scripts/r163-original-negative-harmonic-period.mjs). A Wronskian of the original Hamilton eigenfunction and one fixed old translate is an integral harmonic cochain on the auxiliary norm-one graph. The exact eight-shell closed apartment retains the negative central sign and the original dyadic table. Its unit-period residue is the sixteenth power of the complete original real or imaginary angular product. The normalization at Q=1801 is checked from the original integer packet. A global elliptic Hecke projection and nonvanishing across study primes remain to be established.

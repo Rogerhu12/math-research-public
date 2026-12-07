@@ -260,3 +260,8 @@ The two original rows are now fixed weight-one binary theta forms at the same CM
 
 
 The [complete R164 Eisenstein decomposition](results/R164-supplement-the-full-dirichlet-eisenstein-decomposition-of-the-original-middle-jets.md) now pays every fixed coefficient and old Euler factor. All 68/36 even character columns are present. Their distinct cusp eigencharacters do not separate the one original CM evaluation: a Galois action also moves its level mark. Work must keep that joint action, or give another genuine CM nonvanishing argument.
+
+
+### R163 harmonic period: preserve the global target
+
+The [integral harmonic-period construction](results/R163-supplement-an-integral-harmonic-period-for-the-complete-negative-angular-product.md) realizes the entire original negative angular product, to a fixed sixteenth power, at the same auxiliary curve. Harmonicity is integral in characteristic zero, with all eight old phases and axis masses accounted for. It does not identify this edge class with the simultaneous good-prime Hecke eigensystem of the original elliptic target. That localization and its usual marked Selmer interpretation are still required.
