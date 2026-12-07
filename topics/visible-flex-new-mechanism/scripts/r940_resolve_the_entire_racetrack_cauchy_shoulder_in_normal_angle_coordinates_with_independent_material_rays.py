@@ -23,12 +23,13 @@ dmax = ramp*config['negative_slope']
 height = config['hard_half_height']
 nray = config['independent_material_rays']
 s = np.arange(nray)*period/nray
-xy, normal, tang, _, _ = g['profile'](s)
+xy, normal, tang, init_k, _ = g['profile'](s)
 def world(x):
     return np.column_stack([x[:,0],np.zeros(len(x)),x[:,1]])
 def inward_rays():
     return np.column_stack([np.unwrap(np.arctan2(normal[:,1],normal[:,0])),world(xy)+[0,height,0],world(tang),
-                            np.tile([0,1,0],(nray,1)),-world(normal)])
+                            np.tile([0,1,0],(nray,1)),-world(normal),world(tang),
+                            -init_k[:,None]*world(normal),np.zeros((nray,3)),-init_k[:,None]*world(tang)])
 
 # Values at these fixed material rays use Lagrange interpolation on eight consecutive angle nodes.
 def interpolate(field, points):
@@ -81,7 +82,7 @@ def solve(n):
     offset = 2*n+6
     z = np.r_[initial.ravel(),[1.,1.,0.,0.,float(g['A']),height],inward_rays().ravel()]
     def parts(y):
-        return y[:2*n].reshape(2,n),y[2*n:offset],y[offset:].reshape(nray,13)
+        return y[:2*n].reshape(2,n),y[2*n:offset],y[offset:].reshape(nray,25)
 
     def partials(y,decay):
         (p,q),(length,J,j,beta,ax,ay),rays = parts(y)
@@ -99,12 +100,17 @@ def solve(n):
         dp = -divergence[0]+alpha*p*(1-cmean)
         dq = -divergence[1]-alpha*q*(1+cmean)
         xx = rays[:,0]
-        pp,qq,bb = interpolate(np.column_stack([p,q,B]),angle_map(xx)).T
+        allm = q/p
+        alln = q*allm-decay*decay*p
+        m_s,n_s = irfft(rfft(np.stack((allm,alln)),axis=1)*wave,n=n,axis=1)*J/(length*p*dx_dxi)
+        pp,qq,bb,ms,ns = interpolate(np.column_stack([p,q,B,m_s,n_s]),angle_map(xx)).T
         m = qq/pp
         nn = qq*m-decay*decay*pp
-        _,E,V,N = np.split(rays[:,1:],4,axis=1)
+        _,E,V,N,_,Es,Vs,Ns = np.split(rays[:,1:],8,axis=1)
         raydot = np.column_stack([bb+qq/(length*pp),V,m[:,None]*N,nn[:,None]*N,
-                                  -m[:,None]*E-nn[:,None]*V])
+                                  -m[:,None]*E-nn[:,None]*V,Vs,ms[:,None]*N+m[:,None]*Ns,
+                                  ns[:,None]*N+nn[:,None]*Ns,
+                                  -ms[:,None]*E-m[:,None]*Es-ns[:,None]*V-nn[:,None]*Vs])
         return np.r_[dp,dq,alpha*length*cmean,j,decay*decay*J,decay*decay*p[0],
                      np.sin(beta),np.cos(beta),raydot.ravel()]
     def advance(start,until,y,d):
@@ -177,7 +183,7 @@ def solve(n):
         nn = qx*m-decay*decay*px
         W = np.stack([X,J*E,V,(J*J*k)[:,None]*Ni-J*j*V,
                       j*E+(J*m)[:,None]*Ni,nn[:,None]*Ni],axis=1)
-        Xr,Er,Vr,Nr = np.split(rays[:,1:],4,axis=1)
+        Xr,Er,Vr,Nr,Xrs,Ers,Vrs,Nrs = np.split(rays[:,1:],8,axis=1)
         angle_error = (xx-rays[:,0]+np.pi)%(2*np.pi)-np.pi
         # A separate ring derivative check uses material-ray positions and tangents plus the analytic material jets.
         ds = 1j*np.arange(nray//2+1)*(2*np.pi/period)
@@ -194,6 +200,9 @@ def solve(n):
                        independent_world_X=maxnorm(X-Xr),independent_E=maxnorm(E-Er),
                        independent_V=maxnorm(V-Vr),independent_N=maxnorm(Ni-Nr),
                        radial_Xs_and_angular_Fss_Fvs=[maxnorm(e) for e in er],
+                       independent_material_variations=[maxnorm(Xrs-W[:,1]),maxnorm(J*Ers-W[:,3]),maxnorm(Vrs-W[:,4]),
+                           maxnorm(Nrs+(J*k)[:,None]*E+(J*m)[:,None]*V)],
+                       point_orbit_diameter=maxnorm(2*X),inscribed_ball_orbit_diameter=2*(.944+maxnorm(X+.944*Ni)),
                        max_q=float(abs(q).max()),max_qs=float(qs.max()),first_ruling_focus=float(tight),
                        maximum_positive_curvature=float(principal.max()),maximum_negative_magnitude=float(-negative.min()),
                        radial_range=[float(X[:,1].min()),float(X[:,1].max())],
@@ -213,6 +222,10 @@ def solve(n):
     for end in config['long_shoulder_exits']:
         state,count3 = advance(t,end,state,lambda v:dmax)
         observed[f'long-{end}'] = snapshots(state,end,dmax,f'long-{end}')
+        if end in config.get('drop_after_long',[]):
+            stop = end+config['drop_width']
+            down,steps = advance(end,stop,state,lambda v:max(0.,dmax*(stop-v)/config['drop_width']))
+            observed[f'long-flat-{end}'] = snapshots(down,stop,0.,f'long-flat-{end}')
         t = end
     return observed
 
