@@ -8,6 +8,10 @@
 
 ## 新增结论
 
+- [真实两极规范给全腰时钟与全域静态矩条件，精确端相旋流保切除体积惯量](results/R940-the-flat-waist-clock-is-a-cotangent-in-the-whole-sphere-simple-pole-chart-and-paired-world-twists-preserve-the-physical-volume-witness.md)
+- [球面Poisson通量与硬域体积平均控制真实全物矩](results/R940-the-true-whole-sphere-area-moments-admit-a-flux-and-volume-certificate-even-at-the-simple-material-pole.md)
+- [几何厚度控制完整角尾，若缺陷趋零即可收敛到一个固定度量](results/R940-bounded-thickness-controls-the-entire-angular-density-tail-and-zero-whole-area-defect-converges-to-one-fixed-axisymmetric-metric.md)
+- [穿孔极环真实形变能局部精确改变任意有限组全域非轴球谐矩](results/R940-every-finite-set-of-nonaxis-area-moments-is-locally-controllable-on-a-free-polar-annulus-of-a-genuinely-thick-static-sphere.md)
 - [五张真panel闭球的整Poisson、负压、十二实步与尚存图反面](results/R940-five-whole-moving-panel-spheres-reveal-negative-global-pressure-and-a-small-fold-in-the-first-two-discrete-uniformizers.md)
 - [六世界波有限步公式、双点管预算和真平极的全球线性求图](results/R940-six-world-coordinate-waves-give-a-finite-physical-descent-test-for-the-whole-spherical-area-functional.md)
 - [单硬边切线规范下全S²时间面积矩的零缺陷定理](results/R940-one-normalized-hard-boundary-tangent-gives-a-common-free-spherical-patch-for-the-full-time-area-variance.md)
