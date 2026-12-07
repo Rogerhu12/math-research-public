@@ -250,3 +250,5 @@
 - [Two physical hemisphere energies and area moments characterize the whole registered circle action](results/R940-two-harmonic-disks-and-their-area-moments-characterize-a-whole-sphere-with-the-registered-circle-action.md)
 
 - [整滚动环面两反号真剪切的谐周期二次界](results/R940-the-two-opposite-physical-shears-of-the-rolling-torus-have-a-complete-quadratic-conductivity-and-period-bound.md)。322361个有向叶盒全过，能量上下因子为 $1+2.65\sin^2\beta$。同一输入的[整法向图实际拒步](notes/2026-12-07-normal-graph-control-on-the-complete-period-coordinates-of-the-rolling-torus.md)保留了全两jet、物质位移及两侧球。
+
+- [Compact attainment of the two-disk defect with a continuum tube and a geometric mean-curvature budget](results/R940-a-minimizer-of-the-two-disk-symmetry-defect-exists-among-thick-spheres-with-a-geometric-mean-curvature-budget.md)
