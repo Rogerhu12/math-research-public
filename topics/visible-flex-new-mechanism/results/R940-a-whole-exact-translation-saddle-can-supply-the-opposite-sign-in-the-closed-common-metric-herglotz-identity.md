@@ -41,3 +41,19 @@ $$
  \ge(1-\alpha^2/L^4)\,4\arcsin^2\alpha-8e^2>9.23.
 $$
 For the last elementary bound one can use $\sin(1.526)<.999$ (the degree-nine alternating Taylor upper polynomial at $1.526$ suffices). Two such components have unweighted positive integral exceeding $18.46$. Spatial rescaling by $l$ leaves this integral unchanged, multiplies all ball radii and material lengths by $l$, and divides every principal curvature by $l$. In particular $l=.77$ gives two-ball radius $.3773$ and side length $.77\pi/2$. A concrete first clock is $\lambda(\tau)=.1\,100^{\tau/T}$ for $0\le\tau\le T$, where $T=.70$ or $\pi/4$. All positions and derivatives are continuous even at the ends of this interval. This calculation gives finite physical components with the correct sign and scale. Their signed **weighted** contribution depends on the chosen normals and actual positions, the global hard-ball diameter and cross-prices require the same poses, and a complete same-metric surface must satisfy the identity at *every* pair of times. The remaining seams and their shared metric are substantive conditions.
+
+
+### Boundary flux and arbitrary support origins
+
+There are two vector identities as well. On an oriented material piece $U$ with outward material conormal $\nu$,
+$$
+ V_i(U):=\int_U N_i\det D\,dA
+  =(-1)^{1-i}\int_{\partial U}dF_i\!\left(\operatorname{cof}D\,\nu\right)\,dl,\qquad i=0,1 .
+$$
+Indeed the covariant Hessian of each coordinate of $F_i$ is its corresponding normal coordinate times $B_i$. The divergence proof used above applies componentwise. In particular the two vector integrals both vanish on any closed completion, whatever the origins or support signs. For the scalar load relative to two origins one can likewise use the boundary integral of $\operatorname{cof}D\,\nu$ paired with $\nabla(|F_1-o_1|^2/2-|F_0-o_0|^2/2)$. Therefore the load of one exact hard piece can be measured from its entire material boundary, using its two fundamental forms and first spatial traces in only two phases. For prescribed pieces $U$ and any common-metric completion, $\int_{M\setminus U}|\det D|\,dA\ge\max_i|V_i(U)|$. This necessary bound survives the failure of a positive-support center.
+
+### A joint placement test
+
+Two squares at scale $.77$, both positive disks in their fixed rational relative pose, and a common exterior rotation were evaluated in run **47762137851**. The lower material clock was zero, the upper clock ended at $.70$, and the saddle clock ranged logarithmically from $.1$ to $10$. Each candidate used two actual proper poses and full analytic saddle normals. The held evaluation used 17 phases and $19^2$ sites per square. In the closest candidate by the physical cross-prices, all new ordinary, opposite-center and bare tests were positive; its initial inward-ball diameter reached $3.99278$, above $3.71$. The other three trial placements also failed. With a common support origin selected on these finite fields, this candidate's two signed weighted saddle estimates were $+46.93$ and $+46.91$, versus $-19.74$ on the upper positive-outlet disk and zero on the lower disk. Its minimum support was negative. Those four numbers are actual finite registered-piece quadratures; a geometric placement and a closed weighted balance remain separate tests. The search did not optimize arbitrary lower poses, all permissible time-dependent proper placements, or a continuous bridge. [Joint physical source](../scripts/r940_place_two_actual_fixed_metric_translation_saddles_beside_both_positive_disks_and_compute_the_weighted_cancellation.py)
+
+For the actual first disk each normal flux at the quarter-turn has a vertical component above $5.64642$. Its two pairs of rim feet preclude a globally positive-support origin for either orientation. [Four-foot obstruction and true rim flux](R940-four-true-rim-feet-exclude-every-positive-support-center-for-the-eccentric-positive-outlet.md)
