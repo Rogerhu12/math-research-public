@@ -8,6 +8,9 @@
 
 ## 新增结论
 
+- [完整盘高频二变分与单个极点二阶迹给出零缺陷极小判据](results/R940-second-variation-on-one-free-concentric-annulus-forces-zero-entire-disk-defect-at-a-genuine-local-minimum.md)，同时处理全时双盘与有标环面，实际极小的可达性仍开放。
+- [全盘熵统一控制度量并保持真面片座](results/R940-the-entire-disk-entropy-controls-the-uniform-metric-and-the-harmonic-registration-can-be-made-exact-on-the-moving-seat.md) · [真实曲面的调和通量误差和整盘变分功](results/R940-a-physical-Dirichlet-flux-gap-can-validate-one-signed-complete-disk-shape-step.md)。
+
 - [两真闭合强腰参数的精确等距肩部支撑：有向闭合、整辅助曲率和退化GC连续存在](results/R940-two-exactly-closed-strong-waist-parameters-have-compactly-supported-isometric-shoulders-away-from-the-rigid-seat.md)，扰动支撑≤1.2056056而整刚性圆座不动；不是完整软区共同度量。
 
 - [全曲面另八步：真帽与环带模量使相对Gram误从.6673降至.2999，累计十六步末场完整保留](notes/2026-12-07-eight-more-full-sphere-steps-release-the-positive-caps-and-annulus-modulus.md)。有限原物几何通过，仍未完成。
