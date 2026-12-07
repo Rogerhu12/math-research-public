@@ -61,3 +61,65 @@ For \(3\nmid v_q(c)\), the choice \(W=U\) gives \(v_q(d)\equiv-v_q(S)\bmod3\). T
 This proves the claimed parity. The test on \(c\) retains information lost upon taking the symbol of \(c^2\). The earlier symbol \((3/uv)\) is identically \(+1\) for these square endpoints.
 
 For \(p\equiv5\bmod24\) the same primary square can be reduced in either split Gaussian completion. There \(i,-i\) are nonsquares, so the negative value of \((3/ab)\) is already excluded by the pole congruences alone. For \(p\equiv23\bmod24\), the inert calculation instead gives \(\gamma^{p+1}=1\), and \(c\equiv1\bmod P\) for either value of \((3/ab)\). Neither row gives the exclusion (1) in that prime class.
+
+## The other matched choice on the same square
+
+Suppose again that \(p\equiv11\bmod24\), \((a^2+b^2)/2=c^2\) and \((3/ab)=-1\), but now \(W=V\). Write
+\[
+                  s=|\operatorname{Re}\gamma|,\qquad
+                  t=|\operatorname{Im}\gamma|.
+\]
+Then \(s\) is odd, \(t\) is even and both are positive. In fact \(\alpha\bmod P\) is \(\pm i\), so the real part of \(\gamma^2\) is zero modulo \(P\). Equation (2) gives
+\[
+             s^2\equiv t^2\equiv-\tfrac12\pmod P .
+\]
+Neither coordinate vanishes, even modulo \(p\). The identity \(a+ib=\epsilon(1+i)\gamma^2\) for a Gaussian unit \(\epsilon\) gives the exact factorization
+\[
+                 |a^2-b^2|=8st\,|s-t|\,(s+t).
+\]
+The odd parts of \(s,t,|s-t|,s+t\) are pairwise coprime. This follows from \((s,t)=1\), itself a consequence of \((\gamma,\bar\gamma)=1\).
+
+In each of the following rows there must be a prime \(q\ge5,\ q\ne p\) in the indicated positive odd integer \(L\), with \(v_qL\equiv3\bmod6\) and \((q/p)=-1\). The number of such primes in \(L\) is odd.
+
+| Condition | \(L\) |
+| --- | --- |
+| \(s\equiv t\bmod p\) | \(s(s+t)\) |
+| \(s\equiv-t\bmod p,\ s>t\) | \(s(s-t)\) |
+| \(s\equiv-t\bmod p,\ t>s,\ v_2t\) even | \((t/2^{v_2t})(t-s)\) |
+
+For the first two rows, \(L\equiv2s^2\equiv-1\bmod p\). In the third row \(2^{v_2t}L\equiv2t^2\equiv-1\bmod p\), with \(2^{v_2t}\) a square. Hence \((L/p)=-1\) in all three rows. The prime 3 is a square modulo \(p\). At every \(q\ge5\) dividing \(L\), the pairwise coprimality and lifting the exponent give \(v_qL=v_q(a^2-b^2)=v_q V\), since \(p\nmid L\). Once again, the choice \(W=V\) makes a valuation not divisible by three a reversed contact. Its Legendre symbol is positive. The asserted parity follows.
+
+In particular the union of the two matched choices is excluded if \(s>t\) and none of the five odd parts of \(c,s,t,|s-t|,s+t\) has a prime of valuation \(3\bmod6\). Without the ordering assumption, the same valuation condition leaves only \(W=V,\ t>s,\ v_2t\) odd, \(p\mid s+t\). Here \(p\mid s+t\) strengthens to \(P\mid s+t\) since \(s^2-t^2\equiv0\bmod P\) and \(p\nmid st\). Also \(w=4+v_2t\), and \(W=V\) requires \(w\equiv2\bmod3\). Thus the remaining case has \(v_2t\equiv1\bmod6\). This statement preserves the positive absolute values in the three rows, which matter because \(-1\) is a nonsquare modulo \(p\).
+
+## The complete cubic class at a nonresidue divisor
+
+For this statement return to arbitrary coprime positive endpoints \(u=x^P,\ v=y^P\), still prime to six, and to either matched choice \(W=u+\epsilon v\), \(\epsilon\in\{1,-1\}\). Keep the nontrivial cubic field and the other original hypotheses of the matched-field note. This section does not assume that the endpoints or a Gaussian norm are squares. Let \(p\equiv2\bmod3\).
+
+For every \(q\ge5\) dividing \(W\) with \((q/p)=-1\), one has
+\[
+ q\mid x+\epsilon y,\qquad
+                     4P\,\frac{x+\epsilon y}{y}\in\mathbf Q_q^{\times3}. \tag{3}
+\]
+In particular at a split prime \(q\equiv1\bmod3\) both the valuation and the residue of the normalized unit must pass the cube test, however large \(q\) is. In the Gaussian-square setting of (1), the same \(q\), if split, must satisfy
+\[
+     [P]_q=[(c/q^{v_qc})/b]_q\quad\text{in }\mathbf F_q^\times/\mathbf F_q^{\times3}.
+\]
+Here \(x=a^2\) and \(y=b^2\). This gives a further exclusion if every candidate for (1) is split and fails this equality.
+
+To prove (3), put \(W'=u-\epsilon v\) and choose \(r_q=\sqrt{2D}\equiv2v\bmod q\), where \(D=u^2+v^2\). Put \(d'_q=S r_q\). The same good-reduction comparison as in section 2 of the matched-field note gives \(C[P]\simeq A_{(d'_q)^2}[P]\) at \(q\) whether or not \(v_qW\) is a multiple of three. Here \(A_t\) denotes \(Y^2=X^3+t\). The reduction after the common scaling by \((d'_q)^{1/3}\) has linear coefficient of positive valuation \(2v_qS/3\). The globally chosen cube class of \(d\) gives
+\[
+              [d\,d'_q]_q=[(W')^2r_q]_q=[8v^3]_q=1 ,
+\]
+because \(W'\equiv-2\epsilon v\bmod q\) and principal units at \(q\) are cubes.
+
+If \(q\) splits in \(M\), the two local curves are therefore inverse cubic twists of \(A_1\). On the first CM line let their characters be \(\psi\vartheta\) and \(\psi\vartheta^{-1}\). For any arithmetic Frobenius lift, equality of the original two traces modulo \(P\) gives
+\[
+               (\pi-\bar\pi)(\vartheta-\vartheta^{-1})=0\bmod P ,
+\]
+where \(\pi\) is the actual Frobenius of \(A_1\) at the chosen prime above \(q\). Its norm is \(q\). If the cubic character is nontrivial, one can take a Frobenius lift with \(\vartheta\ne1\): this holds for the unramified nontrivial character and follows by changing the lift by inertia in the ramified case. The difference of the nontrivial cube roots is a \(p\)-unit. Hence \(\pi\equiv\bar\pi\bmod P\), which would make \(q\) a square modulo \(p\). Thus \(\vartheta\) is trivial and \(d'_q\) is an actual local cube. This trace identity also gives the alternative \(\pi\equiv\bar\pi\bmod P\) or \(4W/v\in\mathbf Q_q^{\times3}\) at every split \(q\mid W\), without imposing a Legendre symbol. At an inert \(q\) with \((q/p)=-1\), the matched-field result forces \(3\mid v_qW\); every rational \(q\)-adic unit is a cube. Again \(d'_q\) is a cube.
+
+The residue of \(W'r_q\) is \(-4\epsilon v^2\). Since signs are cubes, the preceding assertion is equivalent to \(4W/v\in\mathbf Q_q^{\times3}\). Finally the order of \(x/y\) modulo \(q\) divides \(2P\) and cannot be divisible by \(p\), since \(q\equiv1\bmod p\) would contradict \((q/p)=-1\). Thus \(q\mid x+\epsilon y\), and
+\[
+ \frac{x^P+\epsilon y^P}{x+\epsilon y}\equiv P y^{P-1}\pmod q .
+\]
+The quotient is a \(q\)-adic unit with the indicated residue, which proves (3). In the Gaussian-square setting, \(4P(x+y)/y=8P(c/b)^2\); removing its cube valuation gives the stated residue test.
