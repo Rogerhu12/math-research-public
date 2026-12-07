@@ -110,11 +110,11 @@ def extension(cells,U):
     return ((interior+outside)*(1+60*EPS))**.5*(1+8*EPS)
 
 
-def measured(cells,E,U,local=None):
+def measured(cells,E,U,local=None,calibration=None):
     p=len(U)-1;n=E.m+1
     L,R=cells[0][0],cells[-1][1];T=Ball(R)-L
     du=[(U[j+1]-U[j])*p/T for j in range(p)];carry=Ball(np.zeros_like(U[0].c));prior=0.
-    records=[];mean=Ball(np.zeros_like(U[0].c));freq=3*np.arange(n)
+    records=[];mean=Ball(np.zeros_like(U[0].c));freq=3*np.arange(n);modelprior=0.;modelcost=0.
     if U[0].c.ndim==2:freq=freq[:,None]
     for l,r,e,s in cells:
         if local is not None:e=[(x+y)*(1+10*EPS) for x,y in zip(e,local(l,r))]
@@ -140,6 +140,10 @@ def measured(cells,E,U,local=None):
         eg=(3*E.m*e[1]*dv+3*E.m*e[2]*av+e[3]*vv)*(1+100*EPS)
         prior=(prior+h.mag()*eg)*(1+10*EPS)
         records.append((h,y,ef+prior))
+        if calibration is not None:
+            irr=calibration(l,r);ef0=irr[0]*dv+irr[1]*av;eg0=3*E.m*(irr[1]*dv+irr[2]*av)+irr[3]*vv
+            modelprior=(modelprior+h.mag()*eg0)*(1+40*EPS)+1e-160
+            modelcost+=h.mag()*(ef0+modelprior)**2*(1+40*EPS)
     base=pert=0.;k=0
     for h,y,error in records:
         # Jensen gives a directed upper for the exact Bernstein mass Gram.
@@ -148,7 +152,9 @@ def measured(cells,E,U,local=None):
         pert+=h.mag()*error**2;k+=len(y)
     fee=1+(k+64)*EPS
     # Raw cos coefficient l2 for z' is at most sqrt(2) times the material norm.
-    return (2*base)**.5*fee,(2*pert)**.5*fee
+    values=((2*base)**.5*fee,(2*pert)**.5*fee)
+    if calibration is not None:return (*values,(2*modelcost)**.5*fee+1e-160)
+    return values
 
 def coercivity(path,m):
     rows=list(map(json.loads,Path(path).read_text().splitlines()))

@@ -50,5 +50,24 @@
   "inputSHA256": {
     "bank": "1b48c1236239477c8ea1d624264756f8028c3af30054d023b9ee93960eb9e937",
     "cones": "6e8961e5e1e696cd41db1d77bdb2fceae46ec4dd34524d0340fd080bb647d1e9"
+  },
+  "directForm": {
+    "p": 6,
+    "interval": [
+      4.9485,
+      4.9495
+    ],
+    "columns": 710,
+    "trialRootMeanSquares": [
+      70.01401409488733,
+      4.5361773604659845,
+      0.03501547783794185
+    ],
+    "coefficientCost": 9.323317166970501e-07,
+    "bankConeSubtraction": 4.6242518094001224e-11,
+    "signedCubicGalerkinDifference": [
+      -9.325631e-07,
+      9.323328e-07
+    ]
   }
 }

@@ -1,0 +1,78 @@
+name: Certify the complete field endpoint forms on the graded physical grid
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-locked-panel-forms.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {shard: 0, points: '0 2.4000'}
+          - {shard: 1, points: '4.671420'}
+          - {shard: 2, points: '4.94890'}
+          - {shard: 4, points: '5.244888502563817'}
+          - {shard: 7, points: '5.6500'}
+          - {shard: 11, points: '6.215781 6.229944 6.230915'}
+          - {shard: 15, points: '6.4400'}
+          - {shard: 22, points: '8.90970'}
+          - {shard: 23, points: '11.96968'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-*-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-whole-material-body-transfer.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-original-twenty-five-mode-degree.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R580-interior-physical-lock.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47927124421
+          github-token: ${{ github.token }}
+          name: material-eight-shard-${{ matrix.shard }}-47927124421
+          path: ${{ runner.temp }}/bank
+      - env:
+          POINTS: ${{ matrix.points }}
+          OPENBLAS_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes "$RUNNER_TEMP/science"
+          (while sleep 2400; do sync_rules; done) &
+          monitor=$!
+          trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          cd "$RUNNER_TEMP/bank"
+          sha256sum -c hashes.txt
+          node "$RUNNER_TEMP/science/2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs" physical.ndjson
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$RUNNER_TEMP/science/r508_physical_material_integral/material_terminal_panel_grid.py" --bank rows.bin --local physical.ndjson --points $POINTS --out panel-prices.ndjson
+      - uses: actions/upload-artifact@v4
+        with:
+          name: locked-endpoint-forms-${{ matrix.shard }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/bank/panel-prices.ndjson
+          retention-days: 1

@@ -94,3 +94,19 @@ For the full map take both endpoint copies of the 355 physical cosine coefficien
 Here $S_U$ is the true physical form evaluated on the frozen polynomial lifts. The estimate concerns all coupled endpoint heights on this panel. Replacing $S_U$ by a computed comparison-coefficient matrix, the two border loads, the remaining panels and the end-cap propagation each require their own bounds.
 
 [Locked local coefficient evaluator](2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs) · [Trace and coefficient receipts](2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients-receipt.json)
+
+### Comparison with the finite signed cubic matrix
+
+Let $S_6^0$ be the exact real degree-six Galerkin Dirichlet form for the frozen center cubics, with their full angular matrices. It is the Schur complement of the zero-end polynomial block. The common degree-six lift $U$ used above lies in that Galerkin space. If $\varepsilon_D,\varepsilon_S,\varepsilon_G,\varepsilon_V$ bound the actual coefficient differences from the cubics, let $E_d,E_a,E_v$ bound the root mean squares of $U',\partial_\theta U,U$, respectively, as maps from scaled endpoint coordinates into the normalized physical angular space. The direct form change on these lifts costs
+\[
+ g=h(\varepsilon_DE_d^2+2\varepsilon_SE_dE_a+\varepsilon_GE_a^2+\varepsilon_VE_v^2).
+\]
+For example, the derivative coefficients $A_i$ in the Bernstein basis give $E_d^2\le\|\sum_i A_i^* W A_i/p\|$, where $W=\operatorname{diag}(1,1/2,\ldots,1/2)$ and $p$ is the number of derivative control points. This inequality keeps every angular cross term of the trace. The implementation encloses the double-precision Gram products in operator norm and bounds the largest eigenvalue by the largest absolute row sum.
+
+For the full 710-column panel above the three bounds are 70.014015, 4.536178 and .035016, giving $g<9.323318\,10^{-7}$. The exact center-cubic zero-end coercivity costs at most another $4.625\,10^{-11}$ from the reference cone. The computed center residual of the frozen trial gives a finite-bank Galerkin energy excess below $8.69\,10^{-13}$. Combining the two variational extrema with the already certified true excess gives, on both scaled endpoints,
+\[
+ -9.325631\,10^{-7}I \le S_{\rm R580}-S_6^0\le 9.323328\,10^{-7}I.
+\]
+Here both forms are positive-energy oriented. This bounds the actual, continuous radial map directly against a specified, finite-dimensional reference form. Summing or propagating such inequalities requires control of the corresponding endpoint amplitudes throughout the physical cylinder.
+
+[Directed coefficient Gram comparison](r508_physical_material_integral/material_terminal_form_change.py) · [Physical-grid common-cell evaluator](r508_physical_material_integral/material_terminal_panel_grid.py)
