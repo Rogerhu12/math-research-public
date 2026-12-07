@@ -74,3 +74,43 @@ $$
 The $5$-column left minor has determinant $3\bmod7$. Every row sums to zero. Since $f=1$ at all six points, (5) and (6) force $b$ to be constant modulo $7$. Constant vectors have zero divisor by (3). Therefore $648n_j=0\bmod7$ for all $j$, hence $n_j=0$ by the degree bound. This contradicts nonconstancy.
 
 The certificate uses exact finite-field group operations and checks all $2592$ rotated marks, all orders used in (6), the origin constant and the minor. It was executed in JavaScript with the displayed output. The theorem concerns $K$-rational units whose two complete divisors have primitive support. The elementary pair $(W,1-W)$ before convolution has lower-order support, and remains available for identities that retain these additional divisors. No horizontal value of either original tame coordinate follows from (3) or (6).
+
+## Allowing all lower marks in the original two elementary norms
+
+There is a stronger conclusion. Put $\mathcal T=(\bigcup_j S_j)\cup E'[2\delta]$.
+
+**Theorem.** A function in $K(E')^\times$ with divisor supported on $\mathcal T$ which has **one common finite, nonzero value at all the points of any one primitive orbit** is constant. Consequently, if $f$ and $1-f$ both have their divisors supported on $\mathcal T$, every point over $0,1,\infty$ lies in $E'[2\delta]$ unless $f$ is constant.
+
+The lower points are precisely the four $W$-fibres $\infty,0,1,9/8$, of sizes $2,3,1,6$, respectively. For the final fibre, add a nonzero $\delta$-division point to a nonzero two-division point, or scale the point $(2,3)$ of $y^2=x^3+1$ and rotate. Each fibre is transitive over $K$: the nonzero two-division points give the cubic extension $K(\sqrt[3]{3})$, and the nonzero $\delta$-division points the quadratic $K(\sqrt{-2})$. These Galois extensions of coprime degree are disjoint.
+
+Add to the six positive products the four functions
+$$
+ W,\qquad 1-W,\qquad 8W-9,\qquad
+ A(P)=\prod_{T\in\mathcal P}(x'(P)^3-x'(T)^3).
+$$
+The last function has simple zeros at all $2592$ primitive points and its only pole is $O$. The ten divisors span the lattice of $K$-invariant degree-zero divisors on $\mathcal T$ after inverting $6$. Indeed $A$ supplies the constant primitive vector and (2) the primitive sum-zero vectors. The three quotient functions span the remaining degree-zero divisors on the four lower orbits: $W$ has order $2$ on its three zeros, $1-W$ has order $6$ at $O$, and $8W-9$ has order $1$ on the six mixed points; the common pole orbit then follows by degree. All indices in this argument have prime divisors among $2,3$.
+
+Rotate so the specified orbit is $S_0$. Use the same ratios of leading coefficients as in (6), adding the four new columns. For $A$ in the unscaled model the leading coefficient at $T$ is
+$$
+ 6x(T)^2 y(T)\prod_{\substack{Q\in\mathcal P\\Q\ne T}}
+ (x(T)^3-x(Q)^3).
+$$
+The scale cancels between rows. The other three functions have regular nonzero values there. The new row indices are $1,2,3,4,5,6,7,12,13$ relative to the base mark of index $0$ in the very same enumeration. The [exact certificate](../scripts/e24-primitive-orbit-steinberg-certificate.js) gives
+$$
+ \begin{pmatrix}
+3&0&4&0&0&0&6&2&5&5\\
+3&0&0&0&4&0&6&2&5&5\\
+2&5&5&5&2&2&0&1&5&5\\
+4&4&2&6&3&2&1&0&4&6\\
+5&4&4&5&0&3&6&3&3&3\\
+4&0&0&3&0&0&1&0&1&2\\
+6&0&5&4&0&6&0&2&6&0\\
+4&2&6&3&4&2&3&4&2&4\\
+4&4&6&6&4&4&6&3&0&5
+ \end{pmatrix}.
+$$
+Deleting the sixth column gives determinant $2\bmod7$. The kernel consists of the multiples of $(1,1,1,1,1,1,0,0,0,0)$, which has zero divisor. Applying the matrix to an expression for $f^N$ in the ten functions with $(N,7)=1$ shows that $\operatorname{div} f$ is divisible by $7$.
+
+The degree-zero divisor $\operatorname{div}(f)/7$ is principal: its Picard class is at once $7$-torsion and a sum of points in $E'[72]$. It is defined over $K$, and fixing the leading coefficient at the rational origin descends a function with that divisor to $g\in K(E')$. Thus $f=c g^7$. The ratios $g(T)/g(T_0)$ for $T,T_0\in S_0$ are seventh roots of unity in $K(E'[72])$. That field is unramified above $7$ by good reduction and the prime-to-$7$ division order, whereas $\mathbf Q(\zeta_7)/\mathbf Q$ is totally ramified there. Hence the ratios equal $1$. Applying the matrix again to $g$ and repeating shows that every order of $f$ is divisible by all powers of $7$. Its divisor is zero. The assertion about $0,1,\infty$ follows by permuting these three values.
+
+This distinguishes identities over $K$ after descent from the individual translated pairs $(W(P-T),1-W(P-T))$ over the division field. The latter have valid Steinberg symbols before taking the Galois trace. A trace of symbols or a relation involving further divisors does not reduce to a normalized pair of the stated support over $K$ by this argument.

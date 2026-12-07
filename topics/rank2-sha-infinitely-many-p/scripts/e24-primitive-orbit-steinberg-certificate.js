@@ -157,3 +157,24 @@ function determinant(A) {
 const minor=(determinant(rows.map(row=>row.slice(0,5)))%7+7)%7;
 check(minor!==0,"rank");
 console.log(JSON.stringify({origin:origin.map(Number),divisor,rows,minor}));
+
+function seventhLog(z) { return rootIndex.get(power(z,720).join(",")); }
+function extendedRow(T) {
+  const w=div(power(T[1],2),power(T[0],3));
+  const X=power(T[0],3);
+  let derivative=scale(mul(power(T[0],2),T[1]),6);
+  let matches=0;
+  for (const Q of orbit) {
+    const difference=sub(X,power(Q[0],3));
+    if (equal(difference,zero)) matches++;
+    else derivative=mul(derivative,difference);
+  }
+  check(matches===1,"simple primitive root");
+  return residueRow(T).concat([w, sub(one,w), sub(scale(w,8),elem(9)), derivative].map(seventhLog));
+}
+const indices=[1,2,3,4,5,6,7,12,13];
+const extendedBase=extendedRow(orbit[0]);
+const extended=indices.map(i=>extendedRow(orbit[i]).map((x,j)=>(x-extendedBase[j]+7)%7));
+const extendedMinor=(determinant(extended.map(row=>row.filter((_,j)=>j!==5)))%7+7)%7;
+check(extendedMinor!==0,"extended rank");
+console.log(JSON.stringify({indices,extended,extendedMinor}));
