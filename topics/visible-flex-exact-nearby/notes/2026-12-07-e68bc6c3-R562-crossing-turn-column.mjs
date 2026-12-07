@@ -31,7 +31,7 @@ export function crossingTurn(P,selected){
  extra[0]=L0;extra[128]=L1;
  const positive=I('0.000008'),ell=as(L),ga=sym(mul(positive,sq(ell))),gp=sym(mul(positive,ell)),gpp=sym(positive);
  const eg=[ep(ga[0])[0],ep(ga[1])[1]],invE2=div(one,sq(eg)),A0=sym(I('2.32')),A1=sym(I('.789')),A2=sym(I('3.132'));
- const Y0=sym(I('2.85e-12')),Y1=sym(I('2.048e-11')),Ya=sym(I('2.437e-12')),Y2=sym(I('1.006e-9'));
+ const Y0=sym(I('.00000000000285')),Y1=sym(I('.00000000002048')),Ya=sym(I('.000000000002437')),Y2=sym(I('.000000001006'));
  const peak=[0n,0n,0n,0n],boxes={};let previous=L0,leaves=0;
  function observe(k,v){const prev=boxes[k];boxes[k]=prev?[min(prev[0],v[0]),max(prev[1],v[1])]:v;}
  visitBalancedElements(packBalancedJets(run),extra,(ix,l,r,co)=>{
@@ -57,7 +57,7 @@ export function crossingTurn(P,selected){
    const dW=sum([scalar(add(Y0,mul(ga,A0)),2),neg(mul(sub(invE2,one),add(sq(P),sq(A)))),
                   neg(mul(div(invE2,W2),sum([scalar(times(w,P,dp),2),sq(dp),scalar(times(w,A,da),2),sq(da)])))]);
    const dK=div(sub(mul(sub(invE2,one),met.k),mul(invE2,gpp)),W2);
-   const F=sum([sym(I('1.885e-9')),mul(X0,dC),mul(C0,dX),mul(dX,dC),neg(scalar(mul(M0,dM),2)),neg(sq(dM)),neg(mul(K,dW)),neg(mul(dK,W0))]);
+   const F=sum([sym(I('.000000001885')),mul(X0,dC),mul(C0,dX),mul(dX,dC),neg(scalar(mul(M0,dM),2)),neg(sq(dM)),neg(mul(K,dW)),neg(mul(dK,W0))]);
    const V=add(scalar(K,2),div(scalar(F,3),W));
    if(closed){
     for(const [name,value] of Object.entries({w:wnew,u,k,K,X,M,C,W,p,a,v,F,D:neg(mul(C,J)),MC:div(M,C),XC:div(X,C)}))observe(name,value);
@@ -73,7 +73,7 @@ export function crossingTurn(P,selected){
    rows.forEach((b,j)=>table[j].push(b));
   }
   observer.observeFields(co,met,(j,raw,rad)=>{calculate(raw,false);calculate(raw.map((v,k)=>add(v,[-rad[k],rad[k]])),true);},true);
-  const rows=table.map((v,j)=>weights.project(v,I('1e12')[1],j===1));
+  const rows=table.map((v,j)=>weights.project(v,I('1000000000000')[1],j===1));
   const [D,S,G,V]=rows.slice(0,4).map((row,j)=>matrix(row,j));
   const p1=D.map((row,j)=>add(dot(row,a),rows[4][j]));
   const p0=S.map((row,j)=>sub(dot(row,a),q0[j]));
