@@ -1,0 +1,50 @@
+name: Matched-cap twenty-five-mode singular pair
+on:
+  push:
+    paths:
+      - .github/workflows/exact-nearby-e68-r571-material25-pair.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Design the remaining material pair
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          area="$RUNNER_TEMP/pair"
+          mkdir -p "$area"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16062984065/zip" > "$area/moments.zip"
+          echo "a316727d9a0eee22a0cbd693f3d7dbdd250921fc40d81f8e0487336e714d612b  $area/moments.zip" | sha256sum -c -
+          unzip -qo "$area/moments.zip" -d "$area"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16005690625/zip" > "$area/state.zip"
+          echo "f3523b99cb15964e2d150a9e437a8e806d939f5d1342bab3b7054c079d4edfa0  $area/state.zip" | sha256sum -c -
+          unzip -qo "$area/state.zip" -d "$area"
+          echo "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb  $area/physical-input.v8" | sha256sum -c -
+          notes=topics/visible-flex-exact-nearby/notes
+          python -m pip -q install numpy scipy
+          node "$notes/2026-12-07-e68bc6c3-R562-signed-schur-moments.mjs" "$area" --grid
+          python "$notes/2026-12-07-e68bc6c3-R570-selected-three-responses.py" "$area" ports
+          python "$notes/2026-12-07-e68bc6c3-R571-material25-pair.py" "$area"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r571-material25-singular-pair
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/pair/material25-*.bin
+            ${{ runner.temp }}/pair/material25-pair.json
