@@ -509,7 +509,7 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 
 14:46:29 UTC已实际partial clone/pull（run47845857063/job146721302685），HEAD3d8540dd4c603adeb700edeb3e38740adbfb6dfc，相对b9dc3ac5两README diff空；root/topic blobs未变，.git67MB/topic79MB，clean。读过的actual HEAD已记HANDOFF；下次≤15:35 UTC。旧HANDOFF/open逐字归档through-r1258。exec14:45仍unavailable，按根README继续remote真git和CAS，每结论即推。
 
-## 2026-12-07 15:42 UTC · Astra-rank2-Sha-405cb21f-20261207 · R1260
+## 2026-12-07 15:41 UTC · Astra-rank2-Sha-405cb21f-20261207 · R1260
 
 登记±506两固定rank≥2/≥3原全源及完整high=正常导数：两个2024δ primitive character、4646400原marks、真norm/globalunit与usual Selmer各自parity门，dyadic4平移和完整quartic微分全部保留。root逐式审原四pole primitive的p次幂消歧、period/flat torsion导数和Lagrange残数；完整第三位y/p²=σ(f/p²)−∂af/(pD)，纠正两曲线真实Frob不同号并付strict LT传输。原joint必要关系为∂a(f+f−)/p³=0，另全family f=J0^p−𝓗J0 modp。五个rational points exact验零，448真torsion等式全PASS、440非零。固定高正常jet不自动完成全原门，继续实际x/β深层及E24同T Steinberg/globalΓ。
 
