@@ -1,0 +1,29 @@
+{
+  "source_script": "scripts/r940_change_the_initial_nonreal_closing_body_near_the_six_obstructed_world_points_using_new_certified_inside_or_exterior_balls.py",
+  "source_git_blob": "d09a3bee68c447d6da78808f0c96878f25c11cae",
+  "dependency_blobs": {
+    "scripts/r940_install_the_entire_continuous_nonreal_hard_disk_in_the_lengthened_initial_cap_and_quantify_its_smooth_collar.py": "4a8d3001ec6d009d54ecafbeb7464d018c9a69ac",
+    "scripts/r940_evaluate_the_actual_unequal_inside_and_outside_radius_envelope_and_its_regular_boundary.cpp": "f6fe0bb6a062a9f23f815a32ad125af53a9457e4",
+    "scripts/r940_bound_the_continuous_native_and_discrete_free_center_families_separately_in_every_asymmetric_level_cube.cpp": "f2040548b7e557305fa6bdcf56d13825532c6836"
+  },
+  "bank": [
+    5739680,
+    "44f86b9686c6b5c436cda11dd20b446a49190809d08dd4ddb5f0059ec9e9515f"
+  ],
+  "body": [
+    2955032,
+    "6e9ce46f7d531ce1f018409e4708c0e806158e02377cc5e09e45d270750f82b2"
+  ],
+  "prior": [
+    638990,
+    "883e84c9b724a3bd36491ab1c2f142dd0d9ad897ad674c45ff1773ff8d544875"
+  ],
+  "selected": [
+    80,
+    81,
+    90,
+    117,
+    121,
+    156
+  ]
+}
