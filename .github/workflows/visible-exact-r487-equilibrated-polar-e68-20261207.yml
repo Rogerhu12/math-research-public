@@ -1,0 +1,63 @@
+name: Visible exact conservative polar flux
+on:
+  push:
+    paths:
+      - '.github/workflows/visible-exact-r487-equilibrated-polar-e68-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r487-equilibrated-polar-e68-20261207
+  cancel-in-progress: false
+jobs:
+  proof:
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      CAP: ${{ matrix.side }}
+    steps:
+      - name: Partial clone and read the current rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -c protocol.version=2 fetch --filter=blob:none --depth=1 origin main
+          git sparse-checkout init --cone
+          git sparse-checkout set topics/visible-flex-exact-nearby
+          git checkout -B main FETCH_HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --no-stat origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git rev-parse HEAD
+          node --version
+          du -sb topics/visible-flex-exact-nearby
+      - name: Verify the equilibrated polar trial on every time cell
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data="$RUNNER_TEMP/positive"
+          out="$RUNNER_TEMP/price"
+          mkdir -p "$data" "$out"
+          gh run download 47753928083 --name "positive-input-$CAP-47753928083" --repo "$GITHUB_REPOSITORY" --dir "$data"
+          node "$src/directional_clock.mjs" "$data/meta.json" "$data/metric6.json" 6
+          node "$src/positive_cap_design_clock.mjs" "$data/meta.json" "$data/design.json"
+          python -c 'import numpy, scipy' || python -m pip install numpy scipy
+          python "$src/equilibrate_polar_conormal.py" "$data" "$data/design.json" "$data/cols.npz" "$data/equilibrated.npz" --side "$CAP" --orders 10 13 --step .004
+          python "$src/verified_finite_cap_trial.py" "$data" "$data/clock.ndjson" "$data/equilibrated.npz" "$out/price.json" --side "$CAP" --orders 10 13 --nodes 2048
+      - uses: actions/upload-artifact@v4
+        with:
+          name: equilibrated-polar-${{ matrix.side }}
+          path: ${{ runner.temp }}/price
+          retention-days: 1
