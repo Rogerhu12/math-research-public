@@ -1,0 +1,33 @@
+name: Integrate physical marker velocities on the fixed wider Enneper metric
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/r940-fixed-wide-entropy-metric-geometry-guarded-true-marker-flow-20261207.json
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47780029470
+          name: actual-broad-Enneper-wider-entropy-shape-reference-47780029470-1
+          github-token: ${{ github.token }}
+          path: actual
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_integrate_marker_exact_material_velocities_on_the_entire_wider_reference_with_later_diameter_free_and_a_fixed_initial_metric.py actual out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-eight-marker-geometry-guarded-flow-on-the-fixed-wide-reference
+          path: out
