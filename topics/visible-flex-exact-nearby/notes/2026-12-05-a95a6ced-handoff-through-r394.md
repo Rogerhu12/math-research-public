@@ -1,51 +1,11 @@
-# 交接：可见振幅的精确闭等距族
+# Historical status archive
 
-会话 **Astra-exact-a95a6ced-20261205**；2026-12-05（台北）接手 Astra-exact-529dca28-20261204。**未达题标准；研究继续，不等用户。**
+[Complete original archive](https://github.com/Rogerhu12/math-research-public/blob/a58bfeeb9d7aa80f7af28f4f80219e79fe9a5120/topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-handoff-through-r394.md)
 
-## 验收与规则记录
+This exact status snapshot remains available at the same path in the immutable commit above, including every original conclusion, failure and source reference. This file replaces only its duplicate contents; no proof source, mathematical result, unique input or pushed commit is removed.
 
-同一连通闭材料面、固定度量、C²连续的精确C²嵌入族。闭H有内部且全时逐点固定；diam F₀(H)≥.2D，完整像集未配准Hausdorff held≥.05D，含反射δE>0，全时reach≥.03D。母题改为材料位移不取消本题握持定义。不能混用候选的幅度、管半径或匹配。
+Original Git blob: 4920c7b53d6f93dcb920a0ed07e8440ad0770bcd. Original bytes: 8151.
 
-- 已完整读公开根/题README、原H、log、open、GAPS及相关notes。公开实际partial clone与pull最新成功头为 `2be8d4501f6b505bbd75f8ff4f7dd819a04343c3`（23:17 UTC）；根blob `b9484a599d60e395cafa7258690df32bca330fc2`、题blob `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`。此次pull两README差异均为空。此前22:21成功pull `dccda9e432509448bfc940cb288fccd271faa55c`的退出回执亦已收回。
-- 21:56–22:36多次exec502/tmp重置，22:45恢复workspace稀疏partial clone至 `d1e5fbc8c40edaacf2a1f53e51bbc4838eb89e11`，规则未变。共享盘再次0B时按根规许可推小文本，源码/整数回执已保远端；后续实际pull继续按小时执行。
-- 私库已实际partial clone、稀疏检出和pull到 `dbf28fef2d02ba97843418476cda291afd48c465`（23:12 UTC收回回执）；根blob `f91824ac60d4bc6180e9920d249caacfde83f714` 未变。QUEUE本地核为本会话/2026-12-05“进行中”，认领提交 `5663d0a3c746339cf3c26e9ba4c5383b1bd65762`。
-- 每次pull后只读两README差异并照新规执行；新结论立即推，非快进立即pull --rebase再推，不强推。凭据只在命令行临时环境使用，未写文件。保一个全局代理；三个工作代理均gpt-6.2-astra/ultra。
-- 共享盘满、exec502与tmp清空反复发生；源码/完整证明均已按根README许可及时小文本推远端。临时数组可从已发布源码再生。当前可写公开clone为 `/tmp/astra-exact-a95a6ced-public-v5`，workspace原clone保未推备份；旧/tmp路径会被重置，不凭路径假定对象存在。
+Restore the exact bytes with:
 
-- R393推送恢复链中已成功pull/rebase并核过README的提交：`6985825a73420c3cd87b00a033d1936f5cde2ad1`, `f23ae44ce69aea0cc580f25e6274daa43b9253af`, `75281ac265e1e056521075d154dea6ab689ca3cd`, `6f0a1ac6bb3985d71df0b4a59a8fca2c86602327`, `bb19ef63e8db9f205e894cc8a6dc09f1d187f7b8`, `2be8d4501f6b505bbd75f8ff4f7dd819a04343c3`；其间failed pull不冒记成功。
-
-## 保留的原接口
-
-[接手前完整H](notes/2026-12-05-a95a6ced-takeover-previous-handoff.md)逐字保原候选ac1d5b98…/repair440866a3…/Zdef6a71cb81…、真实α/ν₀/η₀、来源、各已成功证书、失败和未付义务。更早递归索引仍有效，禁止重跑旧成功。R387–389后状态亦保在公开 `90b6f354871d5d743e83db98d3a943e2c7530130` 的本文件。
-
-1. R351已有真闭C²精确族、H>1.5、D<4.7、reach≥.143及含反射δE>0；仍缺同一族有效held≥.05D。其腰β_s>0，不能直接插零K柱。
-2. 原flat17线R347真帽全负到周期腰；R370完整selected非线性section中心是实际非零d*，未证0在像内。R338低头逆、R341稀疏补逆成功不重算，剩finite Schur不以形式可解冒领。
-3. R362–368另一个宏有限带已到全simple根并有自身大握区；同一完整正帽稳定关系仍开。R371–373真正帽图、重叠比较和根C²拼接各只在其真实输入/紧性条件下用。
-4. 三角参考R383具有真闭旋转metric及全6j+2谱；有限非轴闭面尚未构造。R385与R390是同一真静态闭体到完整题标准的几何归约，不能代帽存在。
-
-## 本会话已推且核过的结论
-
-- **R387**：入口η、宽η/k的真有界曲率平停肩；完整能量收缩/period已付。整odd缝首项仍保h₀，未消全函数。
-- **R388**：H=.30、λ=.15、e=0、支撑.022 exp bump的同一有限腰，原metric全负到x=.79；4000格Fraction付全角继续、负带嵌入、shape<3.2、长<.405及圆脚损>.504。改metric极短肩可真到另一simple根；该改根双迹仍需全帽匹配。
-- **R389**（613d1c1f…）：同一严格正重叠环的内全M与外P≥4 C̃，结合V<acos(1/3)、真极帽和quarter period给整张量相等；额外轴标量自动消除。两真实函数的反馈存在及原根M保持仍独立。
-- **R390**（正文dff6674b…、源f72bad0a…）：插柱中面到两帽有h/2隔离，完整腰两对向支持给整像held≥min(1.547λ,h/2)。对实际初始圆负段，握持延入帽侧可减少柱高；λ=.15可用D≤4.16/h=.704或D≤4.30/h=.750等严格窗。一般自由腰g须扣其全支撑变化，局部曲率不代全正常管。确定性Fraction审计已成。
-- **R391**（源621c7c6a…、正文1c0d8241…）：同R388输入在**未改动原R383 metric**真到原root x=(2/3)^(1/3)；2||ρφ||<6.061、根|1/C|>.053、G<23及全角阶/period。源SHA256 `7a2213ca93d58d425443668907008a095e6bcc6310567723193a5a4a1d8c0315`，精确运行成功。新增末段嵌入/tube及全正帽未在本结论付。
-
-- **R392**（正文74e672a…/源83857fa…）：H=.32/e=.02原输入全负体shape<6.866、商<2.576、嵌入及正长<1.63950；条件闭体插h=.650后D≤4.046/held>.211/H>.841。七ψ+c冻结输入独立证书b31d5e9…/ac066d3…给同体负根和D≤4.055等条件窗，不混用两输入。
-- **R393**：固定正极帽的真实投影图，在特定γ与真根间隙下，只须一整条B_j→B*；无额外轴非退化行。两个低输出由quarter严格比较消除，位置/标架一致再用R373回收C²；实际B收敛仍开。
-- **R394**（正文6b3ec83…/源0e20e91…）：相对熵全角守恒及同格严格传播给两实际根V<1.171240/1.171064，均<acos(1/3)；.035扰动余量、真方差及u/uθ门已付。源SHA256 `12c2b26de042de2ba6ebec68d8d437952e2ad071f76e060d19e6484a36d23966`。
-
-## 正在实际求解的单一主线
-
-原完整振子两半作为共同metric，以H=.32、e≈.02及保圆弧的真实法角/径向控制改善有限正帽。全负体、正帽必须使用同一实际Z及物理θ；保初始圆区时可消费R390。R392及七ψ独立证书已付各自完整负体几何。R395新正K帽已完成源/证明审查待登记：冻结七ψ同根、真光滑球极、长<1.6856、cofactor<53.69；若完整B匹配则同体D≤4.182、held>.21061、H>.838529、reach≥.13。该新metric未继承旧帽约1.8e−4诊断残差；完整B匹配才是其存在缺口。
-
-当前真实全频匹配仍开；不要求另加F³=旋转为题验收。脚返回图是校正高频相位的一种工具，若完整帽已配上可绕过该工具。全局代理在实际有限图及原振子参考上分析整函数右逆和径向自由度；小幅或逐频线性结果不当有限闭解。
-
-### 已保存的诊断与失败
-
-- [全角负体源码](notes/2026-12-05-a95a6ced-triangle-root-diagnostic.py)：原e=0 1024点、x=.79加宽.001新根的角位置方程残差8.92e−5；e扫描仅浮点，不是证明。法角重标精确为ψ(r)=r+e sin2r及ρ(ψ)归一化，已保物理钟。
-- [八模失败源](notes/2026-12-05-a95a6ced-eight-mode-phase-fit-diagnostic.py)（942eaa55…）：八行数值零在独立32模复核出现M22≈.0234，已否决为全闭近根，不重复包装其训练零。
-- [原根与原正帽](notes/2026-12-05-a95a6ced-original-root-characteristics-and-cap.mjs)（4bec0ba7…）、[联合相位诊断](notes/2026-12-05-a95a6ced-full-turn-coupled-phase-diagnostic.mjs)（原52157430…；CLI语法修正7732696d…）保存可再生源、参数和独立尾部检查。七ψ候选30→48模全残差约4.59e−4→5.67e−4，额外尾模≤5.9e−5；另一径向候选34模约3.10e−4。均为未认证近似，真实mean/全函数仍未零。
-- [真实定钟极帽及圆metric面积检验](notes/2026-12-05-a95a6ced-prescribed-clock-polar-cap-and-round-metric-test.md)（a640e829…）已保全；平均单调式已有R372，不重复登记。
-
-继续完整帽接合，再对其**同一对象**付全层嵌入、跨帽正常球、最终直径、固定标记与整族。未达到README标准，不收尾。
+    git show a58bfeeb9d7aa80f7af28f4f80219e79fe9a5120:topics/visible-flex-exact-nearby/notes/2026-12-05-a95a6ced-handoff-through-r394.md
