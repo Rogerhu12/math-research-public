@@ -730,3 +730,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root与global独核不依赖D的norm证明：可下降的[Z]不变，N_C[Z]=p^b[Z]=0，再由E[p](L)=0的restriction注入得全局阶≤p^b。
 - 保实际norm kernel的整操作或已付除法均适用；不扩大到adjoint或任意原Euler类。原c_p与usual-primary目标继续。
 - R57双小4e2b4bc0c70d8c01b2b4eb4f52601d533dd9ebaf五文件exact、#85 7491318137；后续joint平均必须保原相位，非绝对格点细化。
+
+## 2026-12-07 18:16 UTC — the actual horizontal branch cycle and Miller reading
+- root/global全文独核47c：真H分歧cycle、节点length两项、完整old/cusp correction与函数norm首单位均逐式核。
+- actual Miller多项式读取8Σu²，非CH0或degree不变量；仍无水平NV及原Kummer比较，两目标持续open。
+- R63一般norm界269ba0072134bc4c4fe8b725972ed943c84100cb四文件exact、#85 7491459660；继续原类与真相关平均。
