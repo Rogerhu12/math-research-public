@@ -536,3 +536,9 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 ## 2026-12-07 17:13:35 UTC — R1265 全cyclic及semistable原符号正式登记
 
 根全文审18ea1b及8aa09d86的五篇完整证明，亲读Buzzard3.3(v,vi)、Gross5.2与Edixhoven–Parent2.2；补审CRT真CM isogeny逐oldmark兼容。正式R1265保留全cyclic trace、n2/n3不同理想、Igusa全log/Cartier、两native symbol和1p cofactor、Drinfeld完整finite product及tail。非normalizer非pth power仅为重排symbol，不替代原canonical CM。HANDOFF/open截至R1264逐字归档并更新。最新实际pull仍16:41:43/5121bc3，README两diff空，下次≤17:25；私QUEUE17:01复核进行中。Tsuji GM/PF新稿a4a02d17及lit1230efda四稿已收到，继续根审，不以阶段结论停下。
+
+## 2026-12-07 17:36:01 UTC — R1266 真GM整行、逐normal jets及二次全补偿
+
+根全文审c1dd、27e0c8a8、c51f8b0e；Tsuji PD/全local lift、CEGM3.3–3.5和JN parity亲读。独核PF differential、κ′、三branch residues、完整2p除法；固定S=F_p的全ζ加法、Legendre k=ΔD/2及原两sheet cubic准确给全部端补偿，不再把f_(p−3)单项当门。整p-typical shear/relativeCartier/KS character和两triangular arrays均逐项审；没有用普通素双theta整性代替惯素证明。H/open截至R1265逐字归档并更新。
+
+同步：17:17–17:24 GitHub core403退避，17:28:44恢复并提交3c9c514请求；**17:29:07实际partial clone/pull** run47879277721/job146839305655，真fast-forward到7bd30f703872fdb4f7b39a8186b464daf7610614。相对reviewed5121bc3两README diff空，根/topic blobs仍b9484a59/b886e004；.git67MB/topic80MB/clean。下次actual pull≤18:10。exec17:20仍unavailable，继续授权只读Actions+CAS，全部待稿恢复后补推。d1bee39c全k Jacobi新稿已收到待根审，E24固定Miller继续，主目标未完成。

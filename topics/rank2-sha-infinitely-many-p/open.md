@@ -2,7 +2,7 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 固定秩≥2曲线或固定有限族，证明无穷不同p的整个通常Sha主部有限。
 
-[截至R1264的完整open](notes/2026-12-07-open-through-r1264.md)逐字保留全部旧公式、研究笔记和归档链；[交接归档](notes/2026-12-07-handoff-through-r1264.md)保留执行与审稿历史。本页突出当前经过完整证明的强门，不撤销旧门，也不把有限校准、辅助素数密度或一个新的等价式当完成标准。
+[截至R1265的完整open](notes/2026-12-07-open-through-r1265.md)逐字保留全部旧公式、研究笔记和归档链；[交接归档](notes/2026-12-07-handoff-through-r1265.md)保留执行与审稿历史。本页突出当前经过完整证明的强门，不撤销旧门，也不把有限校准、辅助素数密度或一个新的等价式当完成标准。
 
 ## A. 两条固定二次CM源的两个整窗口（R1260–62）
 
@@ -36,31 +36,30 @@ h4+或h5−任意一项非零足够完成该p，但其无穷非零也未证。�
 
 指定ST Fourier原矩𝓜(g;s′)=∫O×<x>^s′dν_g，ord0 e_p有限且≥r；正m∈MZ有真值(1−(−p)^(m+1)/q)Ω_p^-m m!f_m≠0。真实p^k序列v(p^(p^k−1)f_(p^kM))最终=k e_p+c_p。常数与开始处依p，正权Euler product非零未给e_p跨p上界。
 
-## B. 同一原源的normal三/四阶unit与具体待接处
+## B. 真normal rows、完整二次补偿与仍需的高精度非零
 
-R1261原mass J0±的正常阶恰2/3：−506 ψ³中心的weight4 level49真Manin关系证明零；+ψ⁵∈(1.02,1.03)、−ψ⁷∈(.90,.92)，完整Hecke AFE定向与严格tail已根复算。Maass三角式连接全部torsion EK和的实际a导数。
+R1261原mass J0正常阶为2/3，正ψ⁵和负ψ⁷非零均严格证明。R1266用真正Tsuji canonical universal lift而非任意横导数，给m=l(p−1)、j=l−1,l的整行
+**v(m! GM^j f_m)≥s**，完整physical unit/外σ/全old marks保留；原flat-b **∂af_low∈p^s**。
+固定高motiveV_h=ρ^(h+1)barρ^-h的CEGM双AH有限核给v(f_((h+1)(p−1)))≥rankBK(V_h)。Tsuji global center零→augdet奇异直接给positiveBK rank；JN parity在7 supercuspidal适用，故f_(2p−2),+∈p、负∈p²。
 
-令𝓗=[t^(p−1)]P^((p−1)/2)，D=∂a𝓗 unit，动a时固定b并平坦动所有marks。R1260完整四pole primitive及Lagrange证明
-**f_(q+p−2)=D^-1σ((∂af_(p−1))/p) modp**。
-R1262现在单独迫f_high,+∈p、f_high,−∈p²，所以两源∂af_low∈p²；原第三坐标的normal项普遍消。不能再把旧A±与B±的相消作为仍未排的可能。
-全family f_low=J0^p−𝓗J0 modp，故
-正∂a^k f=0(k≤2)，**∂a³f=−3D J0,+″ unit**；
-负∂a^k f=0(k≤3)，**∂a⁴f=−4D J0,−‴ unit**。
-原高normal jet和wild系数仍为不同变量，不能只凭前者非零排坏。
+同一CM中心strictY可整延到L=Y+(U/p)Yp+O(Yq)，relativeCartier逐剪切付所有pk分母，U是实际eigen正规坐标。KS k(U)∈O[[U^(p+1)]]×，projected connection起U^p；h<p的GM等unit·h![Uh]。
+令J_i(U)=[Yi]∂YlogΦ_U，则
+**v([Ul]J_l(p−1)),v([U^(l−1)]J_l(p−1))≥s−l+1**。
+这是原s的两条对角；固定V_t另有v([Uh]J_(t+1+h)(p−1))≥s_t−h，s_t属于另一个motive。正V2/负V3在全部大惯p由既有contactunit给s_t=0，不能移用到原E。原mass高normal jet所在对角不同，尚未转成原s上界。
 
-**具体当前工作**：完整计算f_(p−1+2M)、更深第二窗口或mixed野矩，把上述同源高jet接入实际坏界，保每个p分母、fixed complementary scalar与polynomial end term。
-c4a759稿已根全文/脚本审：quartic CM阶−28（非原j−3375）；kerδ cubic F=u³+63u²+1211u+7357，ζ hol coef A_C=9d/4，s=[t^(p−1)]h/p，**sD=κ=5/(14d)**，Hδ=δ^-1DlogF。
-完整h3=[t^(3q−1)−3K2 t^(q−1)]JY²，K2=−a/6。两轮Cartier有W2主部分Σm_i V_i²/(u−σt_i)和poly A+B u²；reciprocal把B±接到**另一原源f_(p−3)**，不可丢。g′=(κh−h_a)/D+Y^(p−1)h，g=−Znatural(I)/(ΔD)+λu^p；λ效应在h2,J0零时消。
-在坏假设下，R1262才允许删f_M/p²、f2M/p。一般原公式仍保这两项。不能裸用∂a^j/p^j：原mass正常阶2/3正可能产生分母障碍。
+**R1266完整二次窗口已经算清，勿再重复。** c1dd fullW/h同读n=2p与3p−1，两个poly端A+B t²原样保。全PF含每个oldmark acceleration：
+4(Δ∂a²+2a∂a+1/4)(dt/w)=d[t(1−bt⁴)/w³]；
+κ=5/(14d)，κ′=201/(98d²)，KS_h′/h=2a/Δ。
+三个nonbranch项精确写成GM² f_(w−1)、λGM f_(w−p)、λ²f_(w−2p+1)；整体除2p有同界。四branch term的完整primitive为−h(A0+B0t²)，其中2L_r=A0+B0r²，L_r=½Σm_i(vi−r′)²/(ui−r)。
 
-audit 18ea1b全cyclic p^n及D^{j(p−1)} leading tame angles已根全文审：normal单位首raw角总在奇n的1+(r+1)(p−1)或偶n的1−r(p−1)，不是两native角；新Morava-frame even/odd正常残余桥另核。无论哪一条，必须给原tame projector、原Hodge frame、所有低层迹及integral corrections，不能以某个未平均邻居有unit替代原门。
+余两端也不是新的横向同余：**D²A=A0，D²B=B0** 在原reciprocal ray恒成立。证明用S=F_p、DS=k=ΔD/2、S(T)=a_T^p（完整ζ加法），F_(p−2)=(S³−3Sx^p−2yp)/(3k²)。全residue及t每fiber两个P,B−P同时保，给D² f_(p−3)=A0−Z，Z=Σm vi²/ui；reciprocal A0+C^-1 B0#=Z完成另一端。单个固定cubic EK值可非零但完全被端部补偿；不得再用矩阵rank或其单项Euler product当目标突破。
 
-### R1265：原几何与实际native位置已完全分清
+任固定d0≥1,b0≥0有完整fixed-strip公式
+**k^b0 f_(d0p−b0−1)=−b0!Σm_PH_(d0,b0)(P,a_P)^p modp**。
+H由fixed Kronecker coefficients及保持U=A−ζ_c的导数构造；δ真CM恒等式付所有bounded Frobenius coefficients。只覆盖固定负offset和modp，不能当p⁴/p⁵信息。立方W3的全部poly ends已由(d0,b0)=(2,3),(1,2)固定描述；Z在固定范围所有i≥2的[z^(ip)]均p整，单z^p需正规化。
+全k proper moment PF递推也已证，新增branch数据有限。audit的全部W_k与fixed Jacobi packet/唯一b_p剩项正在正式登记并逐字根审；heat变换须保Tsuji factorial的全部p因子，不援引ordinary-only双theta整性于inert。真正剩题仍是原native低窗的controlled leading combination或A节全prime f_low非p⁴/p⁵无穷次。
 
-正式登记18ea1b/8aa09d86五个完整证明。所有cyclic p^n quotient的原mass估值是(d_n+r0)/e_n；同r0=2/3的leading raw角均不是1,p。真CM isogeny CRT逼近固定全部旧marks，full n2/n3 trace给正常系数m_j(p+1)=0(1≤j<s)、m_p+j(p+1)=0(0≤j<s−1)，范围j<p，未杀m_r0。
-全Igusa函数(F+Fp)η=−Σ k^-1 dlogΦ^(p)(kP)，Cartier C(Fη)=Fpη；[U^(p²r0)]Jm=J0p m_r0^(p²)unit，但J∈k[[U^(p+1)]]，仍留原r0类。
-两true native symbol在每个ordinary component有χbar(b)(F+Fp)η；逆cyclic push系数Jχ,ℓ/p≡−χbar(b)^−1，有且仅有1p损失。Drinfeld原leading pair=C/d·(A^(r0p)B^(p−r0),A^(p−r0)B^(r0p))，d=(r0+1)(p−1)+1。非normalizer basis可证scalar非pth power，但canonical CM在AB=0；GL2改basis不保物理CM投影。故这些全局函数的非零不能替代原native值。
-c1dd完整second square与canonicalgraph恒等式已根审：两个窗口读同W/h，charp完整graph在目标degree返回原系数。当前正做真正Tsuji整GM rows/原Φ universal norm lift/完整char0 PF消项；新稿须亲审后另登记，不能假设新候选bound提前过门。
+R1265全cyclic/Igusa/Drinfeld原式见正式全文及归档：cyclic leading raw角非native；Selmer迫两normal residue classes而未杀m_2/m_3；Igusa Cartier高unit仍在r0类；非normalizer Drinfeld unit不等原CM evaluation。所有全标记、1p cyclic cofactor和canonical双零轴已确定，不重复以函数独立或某邻居非零替代原点。
 
 ## C. 固定E24：全单位、独立第一槽与全global余量
 

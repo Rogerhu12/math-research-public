@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1266（真整GM行、两native正常对角、完整二次端补偿）**：[全文](results/R1266-integral-gauss-manin-rows-native-normal-jets-and-the-complete-second-square-compensation.md)。Tsuji全Coleman lift与CEGM真有限核付m!GM^{l−1,l}f_l(p−1)∈p^s、∂af_low∈p^s；fixed cubic motives给±系数p/p²，p-typical帧分出单normal jets。完整PF除2p及全部两sheet Faber证D²A=A0、D²B=B0，二次两端无额外横向门；任固定Ap−b strip有全fixed-Frobenius式，立方ends已算。惯p的真实高精度非零仍待证。
+
 - **R1265（完整cyclic／normal残余类／两native semistable symbols）**：[全文](results/R1265-complete-cyclic-traces-normal-residue-classes-and-both-native-semistable-symbols.md)。全部cyclic p^n trace精确估值与首角；真实CM isogeny固定全旧marks，Selmer迫两normal residue classes。完整Igusa Cartier式、两native component矩阵及cyclic cofactor恰损1p；Drinfeld leading pair显式，非normalizer可非pth power而canonical CM在双零轴。五篇全证明与主源已根审，未把modular函数非零代原CM值。
 
 - **R1264（2026-12-07）**：[所有大素数的同一原系数与两个固定精度母级数](results/R1264-one-original-coefficient-at-all-large-primes-and-two-fixed-precision-series.md)。补split全norm与étale finite=0，原Euler恰1−b^-p；有理2扭排全部大异常，联合R1262得每个足够大p、每个系数位v(f_(p−1))≥整个Sel_p维数s。split全Hurwitz和缩放CW行从(p,X)^s∩X^r给精确估值。固定无p级数F_R=Σ_(j<R)(−1)^j(θ+1)^j[J(logB)^j]/j!的p−1系数恢复原f modp^R；J0=0与θ保degree严付p−3分母界。F4+非p⁴或F5−非p⁵无穷次足够完成，尚未证此横向命题。

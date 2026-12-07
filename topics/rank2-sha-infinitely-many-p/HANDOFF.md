@@ -2,7 +2,7 @@
 
 **主目标未完成，持续研究。** 必须固定一条秩≥2曲线或固定有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。不得以可除商、辅助素数密度、有限校准或中间报告收尾。
 
-最新正式 **R1265**。[截至R1264交接](notes/2026-12-07-handoff-through-r1264.md)和[完整open归档](notes/2026-12-07-open-through-r1264.md)逐字保留旧页及所有归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效，不重做已登记结论。
+最新正式 **R1266**。[截至R1265交接](notes/2026-12-07-handoff-through-r1265.md)和[完整open归档](notes/2026-12-07-open-through-r1265.md)逐字保留旧页及所有归档链；[open](open.md)、[GAPS](GAPS.md)、[results](results.md)继续有效，不重做已登记结论。
 
 ## 原算术门与固定曲线
 
@@ -28,38 +28,45 @@ q=p²,M=q−1，第一野层z=y^M，R=O[(Fq,+)]，m_T=Rz自由、z(z−p)^M=p、
 
 R1264全部大split素：在𝔭取 **étale T=barρ**，finite Kummer=0，locz∈(p,X)^s∩X^r。drop另一轴的真实primitive norm是Φ(Y)/Φ([b^-1]Y)，b=ψbar𝔭，Euler1−b^-(m+1)。有理2扭给a_p偶，Hasse排b≡1（p≥7），故m∈(p−1)Z时unit。**v_p f_(p−1)≥s对所有充分大p/每个系数位成立**；还得v(m!f_m)≥max{s,r(1+vpm)}，v(p^(l−1)f_l(p−1))≥max{s,r(1+vpl)}。
 固定无p级数 **F_R=Σ_(j<R)(−1)^j(θ+1)^j[J(log(I/t))^j]/j!**，θ=t∂t，给f_(p−1)≡[t^(p−1)]F_R modp^R。J偶且J0=0，所需B最大阶p−3避免p分母。最短充分目标：无穷p原F4+系数非p⁴或F5−非p⁵。**尚未证。**
-原ST Fourier矩𝓜(g;s′) ord e_p≥r且有限；正m∈MZ值=(1−(−p)^(m+1)/q)Ω_p^-m m!f_m非零。v(p^(p^k−1)f_(p^kM))最终=k e_p+c_p；常数依p，未给统一上界。
+原ST Fourier矩的全插值及最终估值已在R1262证明；e_p≥r且有限，但常数依p，无跨p上界。
 
-## R1265：完整cyclic、normal与semistable几何
+## R1265：原cyclic及semistable函数
 
-根全文审18ea1b及8aa09d86四notes，主源Buzzard3.3(v,vi)、Gross5.2、Edixhoven–Parent2.2已亲读。
-全部cyclic C_n：e_n=(p+1)p^(n−1)，d_n=1+…+p^(n−1)，S(C_n)=c_n m(U_n)，vU_n=1/e_n，vc_n=d_n/e_n，**vS=(d_n+r0)/e_n**；首raw角奇n为1+(r0+1)(p−1)、偶n为1−r0(p−1)，始终非native1,p。D^{j(p−1)}同角。
-全Selmer迫真实eigenframe mass：m_j(p+1)=0(1≤j<min(s,p))、m_p+j(p+1)=0(0≤j<min(s−1,p)) modp。n2/n3全trace与different已付；用α_i≡1 modoldN、α_i≡t modp^(n+i)的真CM isogeny固定每个旧mark，非假设formal[t]全族椭圆自同构。
-Igusa原F=f/a，η=KS(a²)，a^(p−1)=Ha：
-(F+Fp)η=−Σk^-1 dlogΦ^(p)(kP)，**C(Fη)=Fpη，C²=1**。
-Hasse U下Σ([U^pn]Jm)^(1/p)Un=Jm^p，所以[U^(p²r0)]Jm=J0^p m_r0^(p²) unit；eigenframe J∈k[[U^(p+1)]]，未进入native残余类。
-两真symbol Uχ=M^-1Σχ(v)^-1⊗Φ(αv)在ordinary component ℓ(v)=Tr(bv)上dlog=χbar(b)(F+Fp)η。两component乘子矩阵det=bp−b。cyclic norm回投系数 **Jχ,ℓ=(p−1)χ(b)^-1Σ_Trx=1χ(x)**，trace-one Teich sum≡p modp²，恰损1p。
-Drinfeld d=(r0+1)(p−1)+1，C=[Y^(d−1)]g unit，z_v=Av+Bvp、A^(p+1)−B^(p+1)=const≠0：
-(logV_c)/π^d=(V_c−1)/π^d≡(C/d)(c A^(r0p)B^(p−r0)+cp A^(p−r0)B^(r0p)) modπ。
-原finite product控制全尾与n=p分母；universal u∈π^(q−p)。AB≠0某scalar非pth power（d<M且p∤d），但canonical CM在AB=0，改basis不保原CM idempotent。不能用全函数独立代原点非零。
+完整证明见R1265/归档，根亲读18ea与8aa及Buzzard/Gross/Edixhoven–Parent。全cyclic S(C_n)=c_nm(U_n)、v=(d_n+r0)/e_n；首raw角非native1,p。CRT真CM isogeny固定全部old marks，Selmer迫m_j(p+1)=0(j<s)、m_p+j(p+1)=0(j<s−1)，j<p，不杀m_r0。
+原Igusa (F+Fp)η=−Σk^-1 dlogΦ^(p)(kP)，C(Fη)=Fpη；高unit仍在r0类。两native符号在ordinary成χbar(b)(F+Fp)η，cyclic回投恰损1p。Drinfeld首pair=C/d·(A^(r0p)B^(p−r0),A^(p−r0)B^(r0p))；非normalizer非pth power，但canonical CM在AB=0，GL2不保原idempotent。
 
-## 当前继续的真实计算
+## R1266：真GM行、逐normal系数和完整二次补偿
 
-c4a759 full complementary scalar根全文/脚本核：quartic CM阶−28，A_C=9d/4，κ=5/(14d)，sD=κ。c1ddcecf完整second square根全文审，m*=p−1+2M读[z^(2p)](W/h)(t(z))；首窗h3读[z^(3p−1)]同式，W=h²W2+2hg0W1+g0²σJ。**两个poly ends A±+B±t²保留**，reciprocal B±=−cp[t^(p−1)]J∓T²、A±=−c^-p[t^(3p−1)]J∓T²。
-canonical charp全graph identity对任意k≤p−1是∂^(p−1−k)(wJ)/(p−1−k)!，在目标degree完整返回原coef，无独立unit。
-global/audit正在证真正Tsuji universal整GM rows、固定mixed motive的AH有限核，以及完整char0 PF把proper square缩成两固定branch标量。主源已根读，**正式稿尚待全文根审登记**，当前不得以新候选∂af_low∈p^s等代入已证结论。
+根全文审c1dd/27e0c8a8/c51f8b0e，Tsuji PD split/全Coleman lift、CEGM3.3–3.5、JN1.2.3主源亲读。原Φ全marked spreading就是Tsuji唯一norm lift：真实universal isogeny的同divisor、±kernel配对及O1去base常数。CRT prime-to-p isogeny给精确权ρ^(m+1+j)barρ^-j，绝非任取横导数。
+**m=l(p−1),1≤l<p: v(m! GM^j f_m)≥s，j=l−1,l**。任意local unit整，modp为H^(l−1)(Hg0−g0p)的两normal读；外σ位置保留，两行杀真finite，附全JLK determinant。所以原flat-b **∂af_(p−1)∈p^s**。
+固定V_h=ρ^(h+1)barρ^-h之CEGM低AH指数N=(h+1)p−h、N′=(p−h)p+h，双tame及unram−p→p尺度已付；ghost杀BK(V_h)。
+v(f_((h+1)(p−1)))≥dim Hf¹(K,V_h)。Tsuji centralL零使augdet奇异直接给rank≥1；JN parity于7的ramified CM induction(supercuspidal)给负cubicrank≥2。因此**f_(2p−2),+∈p，−∈p²**，非analytic=algebraic假设。
+
+真整p-typical帧保原CM strictY：
+L=Y+(U/p)Yp+O(Yq)，U0=0、U modp=Hasse、weightt^(1−p)。relativeCartier逐剪切付pk分母。KS k(U)∈O[[U^(p+1)]]×、connectionβ∈U^p FracO[[U^(p+1)]]，j<p时GM^j=unit·j![Uj]。
+J_i=[Yi]∂YlogΦ_U，全l<p得 **v([Ul]J_l(p−1)), v([U^(l−1)]J_l(p−1))≥s−l+1**，由真正triangular系数(-1)^(l−k)binom(lp−k,l−k)p^(k−1)逐级消。固定V_t还有v([Uh]J_(t+1+h)(p−1))≥s_t−h（l<p），s_t为其自己残余BK维。contactunits给正V2/负V3各s_t=0，不能移到原E。
+
+c1dd两窗口同读W/h，poly A+B t²全保。完整char0 PF：
+4(Δ∂a²+2a∂a+1/4)(dt/w)=d[t(1−bt⁴)/w³]；
+κ=5/(14d)，κ′=201/(98d²)，KS_h′/h=2a/Δ。
+全部moving-mark quadratic U的三nonbranch项整体可写两GM行与low f；除2p后亦消于s≥3。四branch L_r=½Σm_i(vi−r′)²/(ui−r)，2L_r=A0+B0r²，branch完整primitive=−h(A0+B0t²)。于是两native tests仅为Coeff h((D²A−A0)+(D²B−B0)t²)。
+
+**这个两端系统已完全自动，勿再追矩阵rank/单端非零。**
+S=F_p单极，DS=k=ΔD/2，S(T)=a_T^p在每个tame点由全ζ加法证。
+F_(p−2)=(S³−3Sx^p−2yp)/(3k²)，全residue（原每t两sheet均计）给D²f_(p−3)=−4Σm(a³−3ax−2y)^p/(3Δ²)。
+逐fiberζ加法与branch插值给 **D²f_(p−3)=A0−Z，Z=Σm vi²/ui**，故D²A=A0；reciprocal A0+C^-1B0#=Z再给D²B=B0。旧“两原f_(p−3)同余”本身也是恒等。
+固定任d0,b0有 **k^b0 f_(d0p−b0−1)=−b0!ΣmH_(d0,b0)(T,aT)^p modp**；H由fixed Kronecker和保持U=A−ζ_c(Z)的导数形成。δ真CM identity付S的每个bounded Frobenius系数，非数值拟合。仅modp负offset，不控更高p位。
+立方W3的两个ends也已fixedFrob；Z的每个[z^(ip)],i≥2 fixed均p整，单z^p需减。任j proper moments的全PF递推已证。audit正在登记全j Jacobi packet与真实heat转换，待根全文审，不预认完成；即使所有原低窗表达齐全，仍须无穷p controlled leading combination。
 
 ## E24另一路仍在推进
 
 R1263原E24↔E′−648同rank2；全72/2592marks、432Q轨、Q有理U保留；原单列自动p²，非p³⇒wholeSha0。完整母h=8W−17+9/W与primitive18 B*给𝒯h=U^-2、𝒯B*=U^-3。rank1R来自E108(6,18)，[1−h]=U5UR。
 同T Steinberg回−3{2,U}，constant2原角全消；独立双marks算子3+Στ_(εa,εQ)的唯一order3零块被Norm2杀，原support可逆。精确回{UR(P_m),U(S1)}且只有一个p-place；原432/2592完整mod71导数=72(5+10ω)非零，根脚本PASS。
-全six fixed EDS A_j=R+ε^jT0，F=K72度432，N=p^m，全nonp指数
-±6/M Σ_j ε^-j Σ_Ann(Ajbar)=(N) ν_(ℓ,Aj) Σ_γ Teichγ^-1 log_ξ( U([γp^(m−1)]Ajbar)^((Nℓ−1)/p^k)) modp^k。
-ξ=e_N(Abar,ωAbar)^(N/p^k)，亦用C_N=ω²Ψ_(N−barω)/Ψ_(N−ω)。432全轨、orientation Normγ、2/3全p可除均付。m≥3,k3全和无穷非零尚未证。
-lit新1230efda四notes（half-orbit Jacobi/K3 norm fibres/mixed底层units/单Q division ratio严格降层）已推，**待根全文审**；未登记成结论。389a1、E17、nonCM Ota、BSS双辅和全部旧门保留在open归档。
+R1263全six fixed EDS、F=K72度432及A_j=R+ε^jT0的完整nonp和见正式全文/归档。Weil配对ξ亦由C_N=ω²Ψ_(N−barω)/Ψ_(N−ω)定向，432全轨、multiplicity、Normγ和2/3全p可除均保。m≥3,k3全和无穷非零尚未证。
+lit1230efda四notes已根全文读，mixed72脚本连原依赖实际重跑PASS(1.085s)；half-orbit仅乘原unit，单Q ratio严格降observed order而保p^k。新的固定六阶torsion Miller全配对正在审，待另正式登记。389a1、E17、nonCM Ota、BSS双辅和全部旧门保留在open归档。
 
 ## 同步与执行
 
-最近真partial clone/pull **2026-12-07 16:41:43 UTC**，run47869578623/job146805079396，request5bdff322ce9027839d8247b3c0323738d78d280a，actual HEAD **5121bc3f0f31226b5e63c98c7decdc39dcc16665**。相对已读38a57f50b9931f5a35ec8921009eabb583826a34，两README diff空；根blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；.git67MB/topic79MB/clean。下次实际pull **≤17:25 UTC**，reviewed_commit用actual HEAD，变更只读diff立即执行。
+最近真partial clone/pull **2026-12-07 17:29:07 UTC**，run47879277721/job146839305655，request3c9c5141cd6d65b5eb162d7ba735c8d5b19d98c8，actual HEAD **7bd30f703872fdb4f7b39a8186b464daf7610614**。相对已读5121bc3f0f31226b5e63c98c7decdc39dcc16665，两README diff空；根blob b9484a599d60e395cafa7258690df32bca330fc2/topic b886e004cde6a04de19351954aca986d939db3bb；真fast-forward，.git67MB/topic80MB/clean。下次实际pull **≤18:10 UTC**，reviewed_commit用actual HEAD，变更只读diff立即执行。
 
-私QUEUE17:01复核仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，原领取47d8ec01。native exec最近16:49:24重试unavailable；根README授权只读Actions真git+CAS，所有写串行/每结论即推/CAS拒freshhead重建不force。令牌不存文件/提交。持续研究。
+私QUEUE17:01复核仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”，原领取47d8ec01。native exec17:20重试仍unavailable；GH core17:17–17:24限流，17:28:44重试恢复，完整待稿保留后补推。根README授权只读Actions真git+CAS；写者串行、每结论即推、拒则freshhead重建不force；令牌不存文件/提交。持续研究。
