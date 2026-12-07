@@ -62,3 +62,5 @@ OPENBLAS_NUM_THREADS=1 python notes/r508_physical_material_integral/material_mid
 ```
 
 [Numerical material integrator](r508_physical_material_integral/material_middle_columns.py) · [Short numerical observation](2026-12-07-e68bc6c3-amplitude-material-middle-columns-observation.json) · [Finite clock identity](2026-12-07-e68bc6c3-amplitude-midpoint-clock-receipt.json)
+
+[Three finite polynomial defect rows and an independent full-band midpoint experiment](2026-12-07-e68bc6c3-amplitude-material-hamilton-numerators.md)

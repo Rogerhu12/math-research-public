@@ -1,0 +1,83 @@
+{
+  "purpose": "sampled cubic Hamilton defects at radial midpoints; continuous error not yet bounded",
+  "run": 47738554239,
+  "job": 146364209951,
+  "head": "5f0eab4ce2538c3a5b18cefccc704e263fab63bf",
+  "outputs": [
+    {
+      "side": 0,
+      "rootData": "physical finite clock and angular projection",
+      "steps": 18041,
+      "samples": 18041,
+      "sampledRH_H": 0.00003497074114098992,
+      "sampledRP_dual": 0.00004414699110165425,
+      "sampledJoint": 0.00004778816160415988,
+      "peakTimes": [
+        5.000405913106479,
+        4.95975084426928,
+        4.974138284138789
+      ],
+      "sampledJointL1": 0.0000060954317255573865,
+      "endHeightL2": 0.5334354489446641,
+      "endMomentumL2": 0.7208525620373187
+    },
+    {
+      "side": 1,
+      "rootData": "physical finite clock and angular projection",
+      "steps": 18041,
+      "samples": 18041,
+      "sampledRH_H": 0.0000703808970521236,
+      "sampledRP_dual": 0.00006404430842450673,
+      "sampledJoint": 0.00008252900792815018,
+      "peakTimes": [
+        4.992224192608346,
+        4.95401071109735,
+        4.978013835953694
+      ],
+      "sampledJointL1": 0.000009836105978632981,
+      "endHeightL2": 0.30422429459759875,
+      "endMomentumL2": 1.3287604494057417
+    },
+    {
+      "side": 0,
+      "rootData": "physical finite clock and angular projection",
+      "steps": 18696,
+      "samples": 18696,
+      "sampledRH_H": 2.0072907392098547e-8,
+      "sampledRP_dual": 1.9168316828706084e-8,
+      "sampledJoint": 2.7665579769229582e-8,
+      "peakTimes": [
+        4.746690447166285,
+        4.753184361751337,
+        4.749666824684434
+      ],
+      "sampledJointL1": 4.840264605966606e-9,
+      "endHeightL2": 0.5334354480247389,
+      "endMomentumL2": 0.7208525637107508
+    },
+    {
+      "side": 1,
+      "rootData": "physical finite clock and angular projection",
+      "steps": 18696,
+      "samples": 18696,
+      "sampledRH_H": 3.3195040886959897e-8,
+      "sampledRP_dual": 3.2068987724334626e-8,
+      "sampledJoint": 4.609059727400908e-8,
+      "peakTimes": [
+        4.746690447166285,
+        4.749666824684434,
+        4.747772766263793
+      ],
+      "sampledJointL1": 7.962548664009678e-9,
+      "endHeightL2": 0.3042242943289342,
+      "endMomentumL2": 1.3287604577797136
+    }
+  ],
+  "exactIdentitiesTest": {
+    "exactManufacturedJetCases": 19,
+    "prime": 65537,
+    "angularJets": 7,
+    "radialJets": 4,
+    "comparedNumerators": 57
+  }
+}
