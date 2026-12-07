@@ -7,7 +7,7 @@ $$
  \|(z,16\delta\eta,\delta\kappa)\|_{H^1(d\tau\,d\theta/(2\pi))\oplus\mathbb R^2}
  <3.005667\,10^{-9}.
 $$
-All three scalar frame-Hessian increments, in the starting metric, are $<1.448\,10^{-5}$ on the entire annulus. In particular the solution has a genuine complete Dirichlet fill on both caps. The four projected primitive matches leave the outgoing higher angular harmonics untested. The starting point has the R540 values of the rotation and subprincipal phase. Both moderate controls stay fixed in this argument; the two phase equations at the new solution, vanishing of the auxiliary variable, and the equations in the remaining angles are open. There is no uniqueness assertion.
+All three scalar frame-Hessian increments, in the starting metric, are $<1.448\,10^{-5}$ on the entire annulus. In particular the solution has a genuine complete Dirichlet fill on both caps. The four projected primitive matches leave the outgoing higher angular harmonics untested. The starting point has the R540 values of the rotation and subprincipal phase. Both moderate controls stay fixed in this argument; the two phase equations at the new solution, vanishing of the auxiliary variable, and the equations in the remaining angles are open. The zero is unique inside the tube described below; the uniform derivative estimate and its control graph are proved in the supplement.
 
 [Starting point and two physical controls](../notes/2026-12-07-e68bc6c3-R540-first-order-physical-foot.md) · [Full raw slope primitive](../notes/2026-12-07-e68bc6c3-R539-primitive-node-jacobian.md) · [Complete cap chart](R484-a-full-scalar-dirichlet-chart-on-both-threefold-positive-polar-caps.md)
 
@@ -60,3 +60,7 @@ The intervals for $w_c$ in R484 make the extra factor $1.0003$ sufficient when n
 Any zero of (1) now solves the **original linear** strong system with prescribed load $-r-sQ(h)$. Feed the just-proved middle, two polar and two boundary prices (with $s\le1$) into the original triangular meridional slope and polar Green inequalities, using the a priori energy $R$. This supplies the strict interior jet and cut ratios stated above. The interpolation and projected radial coefficient are exactly the original ones. The maximum frame-Hessian bound for the new solution follows from $.803435\cdot 2\cdot9.0080\,10^{-6}<1.448\,10^{-5}$.
 
 [Directed endpoint and whole-interval evaluator](../notes/2026-12-07-e68bc6c3-R539-nonlinear-radial-degree.mjs) · [Short m3 receipt](../notes/2026-12-07-e68bc6c3-R539-nonlinear-radial-degree-receipt.json)
+
+## The exact local control graph
+
+At the true zero the full material inverse costs less than $28621$. The proof holds uniformly on the entire shooting tube and proves uniqueness there. Both moderate shell parameters may therefore vary locally with the actual augmented radial equations still solved. [Complete derivative and both genuine cap differences](../notes/2026-12-07-e68bc6c3-R549-regular-shooting-graph.md)
