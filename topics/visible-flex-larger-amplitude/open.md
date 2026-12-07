@@ -8,7 +8,7 @@
 
 [R1384](results/R1384-a-sixth-power-waist-with-a-certified-material-gap-and-two-moving-sectors.md)原ω=.2/c3.6/L=.02硬带有reach=5/18、四标>.71189498与真quarter窗；一个strict厚度静态闭receiver可双标成宏幅像变电影，闭体仍欠。[新宽窗输入](notes/2026-12-07-wide-waist-and-shorter-material-phase.md)把截止区改[.72,1.02]，用h=π/2−.49保固定反点gap>.581554；两完整有向核实际通过，条件材料比>.20935D。宽窗允许support[0,.72]、均值0、sup≤.05的真腰e，严格剩余gap>.57042；两完整核已付。各实际腰/全参数独立固定后精化。主线同时解真正整肩/正帽、全材料均值和真实XYZ两阶导数；仍须整D、全跨对法管及同材料mesh。
 
-R1385已排原腰共面嵌套双镜圈闭接（完整有向核与证明已付）；正帽仍开。当前求完整正帽m→n与整个肩的返回，直接核真实XYZ Gram、真实Cartesian曲率及单一帽位姿，径向原函数保持一个g。R1382仅排指定相反双滚帽的|r_s|≤1接入；单滚/别帽未排。
+R1385严排原腰共面嵌套双镜圈；R1382排指定相反双滚帽的|r_s|≤1接入。当前用相邻R371整正盘图接首次K>0口（向外r_s≈−.45005），实付两低标量、另一全边界行和单一位姿；完整二jet冷审仍大差。正帽闭体、同g真实XYZ Gram/曲率及法管均开。
 
 [完整原材料均值冷审](notes/2026-12-07-complete-physical-mean-boundary.md)公共47783870162全返：J9均差1e−11，固定word高阶反回1e−7，J20 G3.52e−5/CD10.399/材料.157D、二jet缝.00865。该refine省C端且gap未知，非全闭问题精化；完整端行新设计继续。此前八冷源/Robin帽见原note。
 
