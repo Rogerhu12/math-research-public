@@ -6,6 +6,8 @@
 
 ## 当前实际接续
 
+[R1380](results/R1380-a-full-circle-curvature-bound-and-a-short-axis-obstruction-on-a-repaired-strong-waist.md)在新的c=2.55、回归[.039,.075]输入上已付真R1304强腰的全圈核心界与实际短轴依赖锥；v=.045强迫C>7.72，不能把通过平均必要界当可接旧肩。现转显式圆子午负K硬核和完整正帽返回，须真闭同g全函数相合。
+
 [R1379](results/R1379-the-stored-radial-target-excludes-tenth-reach-at-a-convex-geodesic-waist.md)已严格排除原03eed及84实际新径向g在任意凸平面geodesic腰上的精确十分之一直径reach：129片/44实际控制的完整Fraction核在v=1/40给全圈Codazzi矛盾。它不给C0误差下界；后续必须真正改变近腰二阶轮廓、一般材料g或整肩输入。
 
 [84谐波全圆材料图](notes/2026-12-07-r1330-fourier-material-chart.md)公共47762484991已完整冷返同fcd10e4b word，137475 native点峰.00379965445，图/正g全有理通过而无ppm。全packet公共47759903911真实独立峰反升.00382124561，完整源/失败回执仍保留；不盲续失败的固定字。R1304真强腰、近腰曲率修复g及正负曲率分层真帽肩继续，均须实际全世界和固定g精化。
