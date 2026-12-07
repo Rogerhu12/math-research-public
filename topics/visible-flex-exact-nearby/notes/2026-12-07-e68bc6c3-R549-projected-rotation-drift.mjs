@@ -2,27 +2,27 @@
  * The R539 meridional groups and complete R549 energy are inputs to this observation. */
 import {pairedFieldPrimitives} from './2026-12-06-e68bc6c3-R487-low-schur-paired-balanced-fields.mjs';
 import {physicalSlopeCurvature} from './2026-12-06-e68bc6c3-R487-low-schur-physical-curvature-column.mjs';
-export function closedRadialPhaseMetric(data,mid){
+export function closedRadialPhaseMetric(data,mid,config={}){
  const {ONE,I,as,qr,cd,add,sub,mul,div,sq,abs,absTop,zero,one,two,hull,min,max,upper}=pairedFieldPrimitives();
  const pow13=a=>{let l=0n,r=max(a[1],ONE);const n=a[1]*ONE*ONE;while(l+1n<r){const m=(l+r)>>1n;if(m*m*m>=n)r=m;else l=m;}return [0n,r];};
  const plus=(...a)=>a.reduce(add,zero),times=(...a)=>a.reduce(mul,one);
  const group=mid.groups.map(x=>as(x)[0]);
  const pt=x=>[x,x],norm=x=>pt(absTop(x)),rt=x=>{if(x[0]<0n)throw Error('negative radicand');const calc=n=>{if(!n)return 0n;let u=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){const v=(u+n/u)>>1n;if(v>=u)return u;u=v;}};return [calc(x[0]*ONE),calc(x[1]*ONE)+1n];},minus=x=>[-x[1],-x[0]];
- const M=physicalSlopeCurvature(data,4.061398403453756e-6,6.581255954053919e-7),delta=I('.0000000001879'),S=I('4.671418214845624'),N=I('6.230920331077978'),
-   srad=I('.00000000002033'),nrad=I('.00000000036918'),collar=I('.000001'),s=sub(S,srad)[0],n=add(N,nrad)[1],A=add(S,collar)[1],B=sub(N,collar)[0],
+ const M=physicalSlopeCurvature(data,4.061398403453756e-6,6.581255954053919e-7),delta=I(config.eta ?? '.0000000001879'),S=I('4.671418214845624'),N=I('6.230920331077978'),
+   srad=I(config.srad ?? '.00000000002033'),nrad=I(config.nrad ?? '.00000000036918'),collar=I('.000001'),s=sub(S,srad)[0],n=add(N,nrad)[1],A=add(S,collar)[1],B=sub(N,collar)[0],
    shellLo=I('6.2128')[0],shellHi=I('6.2300')[1],cuts=[s,A,B,n],parts=8192n;
  for(let j=1n;j<parts;j++)cuts.push(A+(B-A)*j/parts);
  for(const c of M.pieceCuts)for(const x of c)for(const shift of M.southJoin){const t=x+shift;if(A<t&&t<B)cuts.push(t);}
  for(const t of group)if(A<t&&t<B)cuts.push(t);cuts.push(shellLo,shellHi);const mesh=[...new Set(cuts)].sort((a,b)=>a<b?-1:a>b?1:0);
- let g=0,relative=I("1.0001"),ej=I("1.03"),E=I(".000000003005667"),Ms=zero,Mu=zero,Mg=zero,Mabs=zero,Jprev=zero,MJ=zero;let integrals=Array(9).fill(zero),largest=zero,innerMin=null,accurate=0;
+ let g=0,relative=I(config.relative ?? "1.0001"),ej=I(config.suffix ?? "1.03"),E=I(config.energy ?? ".000000003005667"),Ms=zero,Mu=zero,Mg=zero,Mabs=zero,Jprev=zero,MJ=zero;let integrals=Array(9).fill(zero),largest=zero,innerMin=null,accurate=0;
  function cell(l,r,lev){
   if(l===r)return;while(group[g+1]<=l)g++;if(r>group[g+1])throw Error("middle partition");const side=r<=A?-1:l>=B?1:0,T=[l,r],width=pt(r-l),local=sub(T,M.southJoin),k=M.at(local),dc=k.dc,c=k.c,fee=mul(delta,norm(dc));
-  let q=add(minus(k.k),[-fee[1],fee[1]]);if(l<shellHi&&r>shellLo){let v=I('.0000005435')[1];q=add(q,[-v,v]);}
+  let q=add(minus(k.k),[-fee[1],fee[1]]);if(l<shellHi&&r>shellLo){let v=I(config.shell ?? '.0000005435')[1];q=add(q,[-v,v]);}
   if(!side&&q[0]<=0n){if(lev>=24)throw Error('unresolved interior '+upper(l));let m=(l+r)>>1n;cell(l,m,lev+1);cell(m,r,lev+1);return;}
   let z=rt([max(0n,q[0]),max(0n,q[1])]),inv;
   if(side){const derivative=I(side<0?'20':'2.2'),len=side<0?sub(pt(r),sub(S,srad)):sub(add(N,nrad),pt(l));inv=mul(two,rt(div(len,derivative)));}
   else {inv=div(width,z);innerMin=innerMin===null?q[0]:min(innerMin,q[0]);}
-  const row=mid.upper[g].map(x=>as(x)),Dinv=mul(relative,row[0]),Xc=mul(relative,add(row[1],I('.000043'))),Mc=mul(relative,add(div(row[2],two),I('.000043'))),
+  const row=mid.upper[g].map(x=>as(x)),Dinv=mul(relative,row[0]),Xc=mul(relative,add(row[1],I(config.ratioAddition ?? '.000043'))),Mc=mul(relative,add(div(row[2],two),I(config.ratioAddition ?? '.000043'))),
    iw=mul(relative,row[8]),w=mul(relative,row[7]),u=add(row[9],I('.000001')),wpt=mul(relative,pow13(row[11])),Wpt=sq(wpt),cw=add(Mc,times(z,Dinv,Wpt,iw)),
    u1=times(u,iw,wpt),pn=times(I('1.514'),iw,Wpt),Bz=mul(z,Wpt),Bp=add(mul(u1,cw),mul(z,pn)),Ba=add(mul(u1,Xc),times(z,cw,pn)),
    BM=times(norm(c),wpt,add(I('.514'),mul(cw,I('1.514')))),BG=times(two,I('1.235'),add(times(I('2.213'),z,Wpt),times(w,cw,wpt)));
@@ -39,7 +39,7 @@ export function closedRadialPhaseMetric(data,mid){
    if(jseg[0]>jseg[1])throw Error('disjoint signed integrations');
   }
   const hj=hull(Jprev,add(Jprev,hull(zero,jf))),
-   A0=add(mul(u,Xc),I('.005'));
+   A0=add(mul(u,Xc),I(config.flux ?? '.005'));
   MJ=add(MJ,times(ej,width,A0,norm(hj)));Jprev=add(Jprev,jseg);
   // Entries are envelopes integrated against physical material time.
   const a=[mul(width,norm(c)),mul(mul(width,norm(c)),z),mul(width,norm(dc)),mul(norm(dc),inv),width,mul(width,z),mul(width,sq(z)),mul(width,mul(z,sq(z))),mul(width,sq(sq(z)))];

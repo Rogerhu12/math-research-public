@@ -40,11 +40,12 @@ function normalizedStrong(v,met,E,active){
  return show(add(f2,mult(ej,f1),mult(q('.0001'),rj)));
 }
 function scaled(a,k){return a.map(x=>show(mult(q(x),k)));}
-function estimate(m,mid,outer,energy,scale,base){
- const E=q(energy),k=q(scale),middle=base.middle.map(r=>scaled(r,k)),polar=base.polar.map(d=>({jets:d.jets.map(r=>scaled(r,k)),cut:scaled(d.cut,k)}));
- const weak=tubeWeakRemainder(m,mid,outer,{energy,middle,polar}),newE=add(q(m===3?'2.259053e-9':'4.439324e-9'),mult(q(m===3?'8452.69':'7000.82'),q(weak.total)));
+function estimate(m,mid,outer,energy,scale,base,config={}){
+ const E=q(energy),k=q(scale),middle=base.middle.map(r=>scaled(r,q(config.middleScale ?? scale))),polar=base.polar.map(d=>({jets:d.jets.map(r=>scaled(r,k)),cut:scaled(d.cut,k)}));
+ const weak=tubeWeakRemainder(m,mid,outer,{energy,middle,polar}),newE=add(q(config.reference ?? (m===3?'2.259053e-9':'4.439324e-9')),mult(q(m===3?'8452.69':'7000.82'),q(weak.total)));
  const cm=mid.upper.map((r,i)=>normalizedStrong(middle[i],[r[11],r[14],r[12],r[13],Math.min(2.478,r[15])].map(up),E,mid.groups[i]<6.757&&mid.groups[i+1]>4.647));
  const cp=polar.map((d,b)=>d.jets.map(row=>normalizedStrong(row,['.156','.668','.603','.0111',b?'2.51':'.997'].map(q),E,false)));
+ for(const [i,value] of Object.entries(config.extraStrong ?? {}))cm[i]=show(add(q(cm[i]),q(value)));
  const mr=middleDirectionalRows(mid,m,{strong:cm,energy});
  const pr=[false,true].map((n,b)=>polarDirectionalRows(outer,m,n,{strong:cp[b],energy,cut:weak.cap[b].rawNormalized}));
  const ratios=(a,b)=>a.map((r,i)=>r.map((x,j)=>div(q(x),q(b[i][j])-1n)));
@@ -54,9 +55,9 @@ function estimate(m,mid,outer,energy,scale,base){
   middleJetRatio:max(ratios(mr,middle)),polarJetRatios:pr.map((d,i)=>max(ratios(d.jets,polar[i].jets))),
   polarCutRatios:pr.map((d,i)=>max(ratios([d.cut],[polar[i].cut])))};
 }
-export function nonlinearRadialDegree(mid,outer,choice=3){
+export function nonlinearRadialDegree(mid,outer,choice=3,config={}){
  const base={middle:middleDirectionalRows(mid,choice),polar:[false,true].map(n=>polarDirectionalRows(outer,choice,n))};
- return estimate(choice,mid,outer,choice===3?'3.63e-9':'7.1e-9','2',base);
+ return estimate(choice,config.coefficients ?? mid,outer,choice===3?'3.63e-9':'7.1e-9','2',base,config);
 }
 if(process.argv[1]?.endsWith('R539-nonlinear-radial-degree.mjs')){
  const get=n=>JSON.parse(readFileSync(new URL('./2026-12-07-e68bc6c3-R539-'+n+'-coefficient-receipt.json',import.meta.url)));

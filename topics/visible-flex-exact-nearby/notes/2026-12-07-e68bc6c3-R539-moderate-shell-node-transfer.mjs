@@ -9,10 +9,10 @@ function q(x){
 const add=(...x)=>x.reduce((a,b)=>a+b,0n),mul=(...x)=>x.reduce((a,b)=>ceil(a*b,U),U),
  div=(a,b)=>ceil(a*U,b),sq=x=>mul(x,x),max=(...xs)=>xs.reduce((a,b)=>a>b?a:b),
  show=(x,n=24)=>{const s=10n**BigInt(n),y=ceil(x*s,U);return String(y/s)+'.'+String(y%s).padStart(n,'0');};
-export function priceModerate(m,contained=false){
+export function priceModerate(m,contained=false,config={}){
 const h=div(U,q(1449)),phi=q(m===3?'2.646':'3.874'), n=q(3*m),eu=q('1.0014'),u=q('1.002'),w=q('1.724'),w2=q('2.973');
-const fBare=q('4.017e-8'), wmin=q('1.5816'), fN=q(m===3?'2.748e-8':'4.329e-8');
-const total=add(q(m===3?'4.752e-7':'7.737e-7'),q(m===3?'4.515e-6':'7.439e-6')),d=div(q(7),q(2048)),d0=sq(d),gam=mul(total,d0),gp=mul(total,d),ggp=div(gp,wmin),gpp=div(total,sq(wmin)),exp=mul(q('2.00002'),gam);
+const fBare=q('4.017e-8'), wmin=q('1.5816'), fN=q(config.projected ?? (m===3?'2.748e-8':'4.329e-8'));
+const total=config.sum === undefined ? add(q(m===3?'4.752e-7':'7.737e-7'),q(m===3?'4.515e-6':'7.439e-6')) : q(config.sum),d=div(q(7),q(2048)),d0=sq(d),gam=mul(total,d0),gp=mul(total,d),ggp=div(gp,wmin),gpp=div(total,sq(wmin)),exp=mul(q('2.00002'),gam);
 const ym=q('2.85e-12'),pm=q('2.048e-11'),am=q('2.437e-12'),hsm=q('1.006e-9'),aa=q('2.319474'),ab=q('.788363'),ac=q('3.131725');
 const vz=add(ym,mul(gam,aa)),pp=add(pm,mul(ggp,aa)),ap=add(am,div(mul(gam,ab),wmin));
 const P=q('1.512'),A=q('.513'),pc=add(P,pp),ac0=add(A,ap);
@@ -42,17 +42,17 @@ return Object.fromEntries(Object.entries({m:q(m),union:q('.01708984375'),strongP
 }
 
 function root(a){let l=0n,r=a>U?a:U;while(l+1n<r){const m=(l+r)/2n;if(m*m>=a*U)r=m;else l=m}return r}
-function nodeTransfer(m){
- const r=priceModerate(m),n=q(3*m),phi=q(m===3?'2.646':'3.874'),R=q(r.radius),h=div(U,q(1449)),trace=q('1.000008'),w2=q('2.973');
- const core=q('.01709'),edge=mul(q(2),h),shell=q(m===3?'4.991e-6':'8.213e-6'),n0=q(m===3?'1.071e-7':'1.719e-7');
+export function nodeTransfer(m,config={}){
+ const r=priceModerate(m,false,config),n=q(3*m),phi=q(m===3?'2.646':'3.874'),R=config.smooth ? 0n : q(r.radius),h=div(U,q(1449)),trace=q('1.000008'),w2=q('2.973');
+ const core=q('.01709'),edge=mul(q(2),h),shell=q(config.sum ?? (m===3?'4.991e-6':'8.213e-6')),n0=q(config.unprojected ?? (m===3?'1.071e-7':'1.719e-7'));
  const field0=q(m===3?'.000033612':'.000078393'),eta0=q(m===3?'.000088530':'.000160706'),kw=q('3.5e-7'),old=q(m===3?'4678.08':'3086.18');
  function region(coreCell){
   const L=coreCell?core:edge,Sn=coreCell?q('1.1490'):q('.6313'),j=coreCell?q('.813'):q(2),jl=coreCell?q('1.066'):q('4.78');
   const D=coreCell?q('.892'):q('3.17'),S=coreCell?q('.145'):q('.777'),G=coreCell?q('.033'):q(20),X=coreCell?q('.039'):q('8.155'),C=coreCell?q('1.096'):q('7.527'),M=coreCell?q('.178'):q('1.143');
   const w=q('1.724'),pc=coreCell?q('2.095'):mul(w,q('1.514')),ac=coreCell?q('.179'):mul(w,q('.514')),v=q('2.213'),kk=q('2.478');
-  const yy=q(r.valueOverW2),yP=q(r.slopeOverW2),d0=mul(w2,yy),dp=mul(w2,yP),da=mul(w2,n,yy);
+  const yy=config.smooth ? 0n : q(r.valueOverW2),yP=config.smooth ? 0n : q(r.slopeOverW2),d0=mul(w2,yy),dp=mul(w2,yP),da=mul(w2,n,yy);
   const dw=mul(q(2),add(d0,mul(q('1.515'),w,yP),mul(q('.515'),w,n,yy))),dJ=mul(jl,dw);
-  const hy=q(r.physicalHss),hm=q(r.mixed),hc=q(r.tt);
+  const hy=config.smooth ? 0n : q(r.physicalHss),hm=config.smooth ? 0n : q(r.mixed),hc=config.smooth ? 0n : q(r.tt);
   const dfy=add(mul(D,hy),mul(G,hc),mul(q(2),S,hm),mul(j,add(mul(hy,hc),sq(hm),mul(kk,dw))),mul(q('.00004'),dJ));
   let dt=dw,dc=hc,dm=hm,dx=hy,N=dfy,vv=d0,dpraw=dp,daraw=da,ge=0n;
   if(coreCell){
@@ -77,8 +77,10 @@ function nodeTransfer(m){
  const inner=region(true),halo=region(false);
  const a=add(field0,inner.field,inner.jump,halo.field,halo.jump),b=add(eta0,inner.eta,halo.eta);const full=root(add(sq(a),sq(b),sq(kw)));
  const factor=mul(old,full);if(factor>=U)throw Error([a,b,factor].map(x=>show(x)).join('/'));
- const inverse=div(old,U-factor),interp=add(U,div(mul(root(add(U,sq(n))),h),q('3.14')));
- const trueCore=q(m===3?'2.748e-8':'4.329e-8'), strongBase=q('4.017e-8'), weakBase=q(m===3?'1.1874e-10':'1.9299e-10');
+ const inverse=div(old,U-factor);
+ if(config.smooth)return Object.fromEntries(Object.entries({field:a,metric:b,kw,relative:factor,fullInverse:inverse}).map(([k,v])=>[k,show(v)]));
+ const interp=add(U,div(mul(root(add(U,sq(n))),h),q('3.14')));
+ const trueCore=q(config.projected ?? (m===3?'2.748e-8':'4.329e-8')), strongBase=q('4.017e-8'), weakBase=q(m===3?'1.1874e-10':'1.9299e-10');
  const outsideY=q(m===3?'3.547e-11':'3.542e-11'), z0=div(h,q('3.14')), hz=root(add(U,mul(add(U,sq(n)),sq(z0))));
  const Ys=div(mul(z0,q('2.973'),root(add(mul(core,sq(trueCore)),mul(edge,sq(strongBase))))),q(m===3?'.096':'.092')),Y=root(add(sq(outsideY),sq(Ys)));
  const rhs=mul(interp,add(weakBase,q('1e-15'),mul(q('.036'),Y))),response=mul(inverse,interp,rhs);
