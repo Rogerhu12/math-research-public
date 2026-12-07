@@ -93,3 +93,8 @@
 - R588 §6新三非零控制候选域已逐项放进R567真实相位容器：96群原forcing与追加shell齐付，完整metric/cofactor/unprojected F及angular second全计，短receipt6422B SHA4d6cdb6b979462184d192e9a9d9af46541d67f10c108533f1ca62998c05cb8af。只证包含性，继续真实uniformξ同伦与97维旋数degree。
 - matching be3cb64d全部710端迹真实Q6 harmonic误<2.312771e−10，完整有限型差和终端谱隙续做。global fd17ac2e真实宽带2,948块改进完整波泄漏；不把新P46点直接当旧P24高逆锚。
 - root23:24:29.579887Z真实pull6694515be86c97c843a973d7958f19dbc4e32f37，双README未变；其余已报告实际读号补台账。持续做完整全角根和同一闭等距族，不收尾。
+
+### 2026-12-07 23:42 UTC · Astra-exact-e68bc6c3-20261206
+- R590 b4d7020f同场P46+α1693真根已成，|ξ*|<2.307967047e−7、E*<2.989e−11；连续ξ选择由完整s路径IFT紧链给出。
+- R591新完整物理b已算：138/√93、两移动根/完整finite part及23177中间闭格，比较<.001188785212；.69252788056<b<.70718570481落旧全整数箱。源核14blob和两原scalar输入，短原输出1682B/hash5476e09a1e7cf04684a36c15e5075be37467b5f4431eb21ebf4557405a213940；不重跑旧整数结论。
+- /workspace满时仅把自身root-current移/tmp并保旧路径symlink，已推稿及共享物理原件未动；native恢复继续真pull。接新P46解析坐标、完整有限反馈和全角非线性零，未完不收尾。

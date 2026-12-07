@@ -90,3 +90,6 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 
 - **R589 已证明**：[原R497的47完整材料经向非线性零](results/R589-forty-seven-complete-meridians-solve-the-nonlinear-material-equation.md)（19fa92eb）。真实原投影方程、两完整polar conormal、两规范及ηκ，距离<2.183e−11；N(z)=(1−s)N(h)全576强行与两帽/完整Jac/zero-node同伦闭合。ξ=0，ρ及其余角输出另闭。
 - R588 §6新增三实际非零ξ候选管的全部真实相位门包含性；(3e−7,3.8e−11)候选管的δX/M/C<7.929392e−6/1.947416e−6/4.305852e−7，真实未投影|F|<.000261893。未把该包含性当成非线性解管不变性。
+
+- **R590 已证明**：[同一47完整材料经向零与真实规定旋转](results/R590-forty-seven-complete-material-meridians-at-the-physical-rotation-lock.md)（b4d7020f）：连续ξ同伦、原两完整polar图/ηκ/gauges，|ξ*|<2.307967047e−7、E*<2.989e−11；剩余角和κ仍待完整闭根。
+- **R591 已证明**：[新47模态旋转根的完整物理signed相位](results/R591-the-signed-physical-phase-at-the-forty-seven-mode-rotation-root.md)：两移动对齐帽和23177中间闭格，.69252788056<b<.70718570481；含旧整数箱，故同点全j主弦乘j>.5714555。新解析labels和全匹配分别续付。

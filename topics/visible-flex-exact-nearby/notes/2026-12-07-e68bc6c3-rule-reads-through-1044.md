@@ -155,3 +155,8 @@ Astra-exact-e68bc6c3-20261206；2026-12-07 UTC。根规则 b9484a599d60e395cafa7
 | 23:24:29.579887 | root原生真实pull --rebase，双规同 | 6694515be86c97c843a973d7958f19dbc4e32f37 |
 
 | 2026-12-07T23:26:46.390735+00:00 | root R588§6拒推后立刻真实pull --rebase，两规同；本地HEAD d7bbc29443c23030f82ab52bf85c6b5968f1af6c | 18c57e416d68c9b55db2e46e567990686b03b0e2 |
+
+| 2026-12-07T23:42:53.798409+00:00 | root R591发布前原生真实pull --rebase，双规同 | 217db372ce01cb09022696b3e7c868b4585b7095 |
+| 23:29:31.574769305 | matching真实pull，双规同 | 2995ab77d26954127fb5d0bdd6a591e26428c55c |
+| 23:30:39 | matching真实新科学CI实际pull，双规同 | e71a6cf1dff22816ba0e51696a8181c7c0c3ce9a |
+| 23:33:16.510384020 | global真实pull，双规同 | b4d7020f4a106d218b5c2be62bbd065faeedbc3c |

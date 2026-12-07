@@ -1,0 +1,177 @@
+{
+  "status": "New R590 P46 physical signed phase with complete moving collars; characteristic labels and the full operator remain separate",
+  "state": "27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203",
+  "clock": "86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8",
+  "physical": {
+    "meta.json": {
+      "bytes": 139306,
+      "sha256": "ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b"
+    },
+    "jets.bin": {
+      "bytes": 16836096,
+      "sha256": "55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5"
+    }
+  },
+  "parameters": {
+    "materialHighest": 46,
+    "physicalHighest": 138,
+    "pointEvaluationSquared": 93,
+    "xi": "2.307967047e-7",
+    "eta": "1.869e-12",
+    "kappaTotal": "2.990e-11",
+    "rootShifts": [
+      "2.1e-13",
+      "3.8e-12"
+    ],
+    "sixJets": [
+      "3.672288e-10",
+      "1.216776e-8",
+      "2.150871e-9",
+      "3.833449e-6",
+      "9.742321e-7",
+      "2.127839e-7"
+    ],
+    "angularClosedCells": 512
+  },
+  "originalOutput": {
+    "bytes": 1682,
+    "sha256": "5476e09a1e7cf04684a36c15e5075be37467b5f4431eb21ebf4557405a213940"
+  },
+  "third": [
+    {
+      "side": 0,
+      "span": [
+        4.671415214845623,
+        4.671442214845625
+      ],
+      "massLower": 0.7665400536664063,
+      "FThirdUpper": 1371.0422217831883,
+      "FFirstUpper": 0.0009425009140286615,
+      "finiteFieldMetricFPrimeChange": 0.0007587397355194106,
+      "frozenAuxiliaryPrimeUpper": 1.3618101798822673,
+      "zThirdUpper": 0.02398414535393601
+    },
+    {
+      "side": 1,
+      "span": [
+        6.230896331077977,
+        6.230923331077979
+      ],
+      "massLower": 0.3360623139594517,
+      "FThirdUpper": 91.44753302824509,
+      "FFirstUpper": 0.0009425000609655357,
+      "finiteFieldMetricFPrimeChange": 0.00019567704960036573,
+      "frozenAuxiliaryPrimeUpper": 2.186881624717923,
+      "zThirdUpper": 0.057928053749676786
+    }
+  ],
+  "collars": [
+    {
+      "side": 0,
+      "head": 0.00013339047859923766,
+      "core": 0.000020748209714852697,
+      "outer": 0.0010537240239377403,
+      "boundary": 0.000001080409038684275,
+      "price": 0.00012827285024182643
+    },
+    {
+      "side": 1,
+      "head": 0.0005146019596570627,
+      "core": 0.00006795616810657874,
+      "outer": 0.004070105846224335,
+      "boundary": 0.00005467361774401405,
+      "price": 0.0004994640325170939
+    }
+  ],
+  "exterior": {
+    "closedPanels": 23177,
+    "amounts": [
+      4.6449275319124747e-7,
+      6.1633751420972e-8,
+      0.0000301959014635693,
+      0.00035601787460609575,
+      0.00017264517141936766,
+      0.0000016632539427056928
+    ],
+    "byZone": [
+      [
+        2.742453837117611e-8,
+        1.6545112656224659e-9,
+        0.000005329243139133838,
+        0.000029432071101466015,
+        6.753243266412912e-7,
+        1.1766931982596832e-8
+      ],
+      [
+        2.397616846222791e-9,
+        3.322454297999154e-8,
+        5.420657035269082e-7,
+        0.000106971792133828,
+        0.00016546519150325626,
+        0.0000016456546371704866
+      ],
+      [
+        4.3467059774160234e-7,
+        2.675469714454117e-8,
+        0.00002432459260581056,
+        0.00021961401119279203,
+        0.000006504655503147528,
+        5.832372720981634e-9
+      ]
+    ],
+    "upper": 0.0005610483279363507
+  },
+  "total": 0.0011887852118141495,
+  "scalarEnclosure": {
+    "delta": [
+      0.006350627169075837,
+      0.006350627169075839
+    ],
+    "lower": [
+      0.6925278805649241,
+      0.6925278805649243
+    ],
+    "upper": [
+      0.7071857048007757,
+      0.7071857048007759
+    ],
+    "Q160": {
+      "delta": [
+        "9281452005682454015434537822174055499109088240",
+        "9281452005682454015434537822174055499109110608"
+      ],
+      "lower": [
+        "1012130631342936644221582581926631243081232415147",
+        "1012130631342936644221582581926631243081232437516"
+      ],
+      "upper": [
+        "1033553065463342459476170072671890093560343069020",
+        "1033553065463342459476170072671890093560343091389"
+      ]
+    }
+  },
+  "totalKappaJustification": {
+    "energy": 2.9030751885190898e-11,
+    "kappa": 2.90743518851909e-11,
+    "q160": [
+      "42492212884541318021351750147542137222",
+      "42492212884541318021351750147542137226"
+    ]
+  },
+  "sourceManifest": {
+    "2026-12-07-e68bc6c3-R549-projected-root-third.mjs": "5c352f35dfe988737dfaace351e8e709c15d4f83",
+    "2026-12-07-e68bc6c3-R549-projected-finite-part.mjs": "73f1cbb219d36b6f552184e65b1f90dec0d5b9a9",
+    "r508_physical_material_integral/projected_root_third.py": "d5bca3ce7d6fd7e24ed50b1e0eb57974befd6f6b",
+    "r508_physical_material_integral/projected_aligned_phase.py": "b1119243ed2125dd79708f2d5e49f43d0786d833",
+    "2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs": "7f6bc48900087f2fd2fe174210849a15fe3d9ab9",
+    "2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json": "b844742506799542ecd964a445608022326d098d",
+    "2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json": "d593df4b9ce3130ca00fc10c3c2facbc354ae243",
+    "2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json": "b26531692607236a487af00c8df8553f5d5b4a28",
+    "2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs": "295ef390557a4d7339524db82c93c69926b8fbc9",
+    "2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs": "98a32d31ce81a3b13dcc56ca8b4f22cb11bbc71f",
+    "r508_physical_material_integral/r508_material_scalar.py": "47b791f39d0330fb21dec4616d222f3241dc5cdc",
+    "r508_physical_material_integral/broad_root_field.py": "38d61117ed2df67874d373d3ca2c293ac18fcb40",
+    "r508_physical_material_integral/r508_material_inner.py": "b855fb86c4a47ac7f3ab846b363390db99c992df",
+    "r508_physical_material_integral/broad_phase_mean.py": "e21dd12bcb06b317e73211210acf56eaa721dd58"
+  }
+}
