@@ -1,0 +1,8 @@
+{
+  "source": "64e7647766393c54cb8b3af92fce7efaea521e19",
+  "reference_run": 47780029470,
+  "radius": 0.429,
+  "original_metric": "the full analytic epsilon=1e-4 surface, no initial deformation",
+  "terminal_phase": 0.6,
+  "conditional_inequalities": "physical source normals, signed balls, focal spectrum, no later diameter cutoff"
+}
