@@ -1,0 +1,17 @@
+{
+  "source_script": "scripts/r940_construct_complete_actual_enneper_to_lower_pole_shoulders_with_both_full_boundary_two_jets_and_check_the_entire_geometric_seed.py",
+  "source_git_blob": "cecce1160dbd8f964987070045c95607b7bf8c5a",
+  "dependency_blobs": {},
+  "restore": [],
+  "donor_radius": 1.15,
+  "receiver_radius": 0.25,
+  "receiver_height": -2.5,
+  "test_normal_radius": 0.49,
+  "length_parameters": [
+    5.8,
+    6.2
+  ],
+  "angular_nodes": 128,
+  "radial_intervals": 160,
+  "scope": "Only two new complete static shoulder seeds with exact physical inner and outer two-jets. Measure actual angle metric defect, focal spectrum, complete finite diameter and both ordered ball fields before selecting a nonlinear full-space solve. No isometry or continuum tube certificate is asserted."
+}
