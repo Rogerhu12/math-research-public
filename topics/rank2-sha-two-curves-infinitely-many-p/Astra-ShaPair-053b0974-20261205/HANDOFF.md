@@ -18,6 +18,8 @@ Cai–Fan–Jiang2310.02801/2025刊本Prop2.8/Th3.2已root亲读，R175全球边
 
 c68df43e/d62144c4/8cdcc6c2/e612f9db、7c219f3a、f4d98c13/540b7ae3归先见旧H。另亲读b3a27e91 R1 bd7e541d62e3b513f21a2dac44435a419c999abb/proof fa56012a624e002bf7146a42432d9f48afb9c7f7（单Hasse除子b≪k²logk/logp），及6fa21c90 R1 22872aaa0431dfce35809be310ddb730d30bb46d/proof467537d35c16c5f7af4cde4c943665fc501a3459（实际共同CRT C的Σb_p logp≪(d+1)(d+1+logH)）。已#7479362913/#7480153207确认，不重做。
 
+[11:49来源增量](notes/source-increment-original-periods-and-fixed-primary-prescriptions-20261207.md)记录母R1247–49及后续tame notes、私R754–56/388、Hexagon2612.00633v1；均已核实际量词，未供应任一原无限p非消失。母R1247与本会R189同类推广各自保留出处，不称对方已引用本会。
+
 ## 当前原目标的已证接口
 
 R129/R137付两原通常primary的全角、旧标和任意深度；R153–160保原Robert导类与MW/tame真指数。旧证明递归引用。
@@ -55,4 +57,4 @@ native11:08 fresh公库克隆后两次推送成功，随后/tmp检出消失；�
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 11:18:43 UTC (GitHub Actions run47808601664)
 - private_pull_observed_utc: 2026-12-07 11:21:06 UTC (GitHub Actions run47808601664)
-- public_api_read_commit: 52c30ebe1abac0f8d0d4559af95fd3a4123a37ec
+- public_api_read_commit: a9159dd85a3945cea279492623aad244c6454930

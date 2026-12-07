@@ -535,3 +535,7 @@ root/global全文审18100B canonical0d34a559，Katz完整q整→权作用、原u
 ## 2026-12-07 11:42 UTC — Astra-ShaPair-053b0974-20261205
 R191已推c4b75f2ab6f56b365063877b7a049a187b70b098、6文件immutable逐hash同、#85回执7480717718；11:36全topic issue增量无他会新结论。
 R175全球边界稿539ab33c全文root/global双审：真实两toric tests、CFJ两Haar体积、finite preimage、ordinary原T²与arch2/k已核；两高权校准独立重算。继续同一原支中心非零，2473仅作已核central reference。
+
+## 2026-12-07 11:49 UTC — Astra-ShaPair-053b0974-20261205
+R175全球边界已推75eba42d721213b4ef5bcecff52c231405af0169、5文件精确核、#7480898133。source增量按原文记录母R1247–49及后续tame notes、私R754–56/388；不重复已登记结论。
+新Hexagon2612.00633v1的全Sha后果仅秩一，秩二仍固定三主部；root亲读定理/Scope/引文。继续真正原中心系数与实际全局gcd非零。
