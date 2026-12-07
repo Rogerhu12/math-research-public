@@ -101,3 +101,36 @@ $$
        \frac{D\psi_n(T)}{n}=\gamma_T^{m^2}.                           \tag{8}
 $$
 Indeed $\psi_d(T+z)=D\psi_d(T)z+O(z^2)$ and $[d](T+z)$ has logarithm $dz$ in the formal disc; the leading factor of $\psi_m(dz)$ is $m(dz)^{1-m^2}$. In particular the full $p$-adic logarithm of the left side in (8) is $m^2\log_p\gamma_T$ outside the fixed bad primes. One can adjoin fixed choices $\xi_T^{d^2}=\gamma_T$ and restrict to a Frobenius of order two, for example a complex-conjugation class in the Galois closure also containing $\mu_{222}$. At a marking with this Frobenius $\sigma$, the reduction of (8) is $(\xi_T\sigma(\xi_T))^2$ since $(p+1)^2=(q-1)+2(p+1)$. The exponent identity is used only after reduction. Finally $\gamma_{\nu T}=\nu^{-d^2}\gamma_T=\gamma_T$ for $\nu\in\mu_6$. Thus their bare logarithms have zero sum with the original nontrivial unit character. The positive Taylor coefficients of $D\log\psi_n$ also discard the multiplicative constant in (8); recovering the native residual sum requires its original weights and the remaining marked germs.
+
+
+## Matching the whole linear coefficient with the divided Lamé operator
+
+There is an exact simplification of $B=F_{q+2p-1}$, including its lower polar data. Let $w$ be the scalar coefficient of $\widehat L v$ and retain $V=F_{p+2}$. Then
+$$
+ \tau(B)=C\widehat L v+\alpha_p x .                                 \tag{9}
+$$
+The last scalar can be removed without changing either original readout.
+
+Indeed work before reduction with the central integral operator $\widehat L=(\widehat D^p-k_p\partial_u)/p$ of [R1236](../results/R1236-the-relative-primitive-and-the-complete-fixed-vector-extension-source.md), $k_p=6H'(0)$ in its normalization. Set $\kappa_p=-(p+1)!/p\equiv1\bmod p$. The linear coefficient of $\widehat L v$ is $Lx=\kappa_p g_{p+2}(P)$ in characteristic zero and is $V$ after reduction. On the analytic graph $u=\zeta(z)$ one has $d\zeta/dz=-x$ and $y+x\zeta=O(z^3)$ at $O$. Therefore as a characteristic-zero principal part, with $w$ here represented by the integral lift,
+$$
+ \operatorname{PP}(w)=
+       -\kappa_p\operatorname{PP}(\zeta(z) z^{-p-2})
+       -(k_p/p)z^{-2}.
+$$
+This follows by evaluating the full operator at the analytic graph, where the ordinary $p$th derivative of $y+x\zeta$ has no pole. In the term subtracted from the graph evaluation one may replace $g_{p+2}$ by its principal part $z^{-p-2}$, as its nonpolar part has zero constant. Through these pole orders the strict $Y$ and $z$ give the same principal parts. The true formula $\tau(B)=U+C uV$ has $\operatorname{PP}(U)=-C\operatorname{PP}(Z Y^{-p-2})$. The two scalar principal parts cancel except possibly at order two by the strict germ calculation. The functions have the same nontrivial $\mu_6$-character and only pole at $O$. Hence their difference is the specified multiple of $x$, with
+$$
+ \alpha_p=C\big(\kappa_p[z^p]\zeta+k_p/p-[Y^p]Z\big)\pmod p .
+$$
+The first two terms inside the parentheses are reduced together: the preceding principal part of the integral $w$ proves that their sum is integral.
+
+In the special fibre put $Y^\sharp=Y+dY^q$, $d=-\alpha_p^p$. This is a parameter with the same invariant differential and the same Teichmüller equivariance as $Y$. For the projected conductor series $\sum h_lY^{l(q-1)}$, the residue change of variable through degree $(p+2)(q-1)$ gives
+$$
+ h^\sharp_3=h_3+2d h_2+d^2 h_1,\qquad
+ h^\sharp_{p+2}=h_{p+2}+d h_{p+1}+d^p h_2+d^{p+1}h_1 .
+$$
+The numerator power in the latter change is $(1+dY^{q-1})^{p+1}$; the first term from the denominator has degree $q(q-1)$ beyond the window. Since $h_1=h_2=h_{p+1}=0$ for both native rank-two markings, both readouts retain their original values. On the other hand $F_p,F_{p+2}$ are unchanged by their pure principal parts, and
+$$
+ F^\sharp_{q+2p-1}=B+dF_{2p}=B+d x^p,\qquad
+                 \tau(F^\sharp_{q+2p-1})=C\widehat L v .            \tag{10}
+$$
+Here the next term after $Y^{-q-2p+1}$ in $(Y^\sharp)^{-q-2p+1}$ is $dY^{-2p}$ and all further terms have nonnegative degree. Equation (10) matches the entire linear coefficient of the mixed source with the original divided operator. The corresponding scalar $A$ also changes under this coordinate choice and remains part of its marked evaluation.
