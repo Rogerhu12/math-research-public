@@ -1,0 +1,92 @@
+# Complete angular-Jacobi shoulder and positive-cap diagnostic
+
+This executable static matching experiment joins the R1384 hard-belt input to a complete positive-curvature Robin cap. Its actual cold return has large metric and closure discrepancies. It supplies complete numerical source and independent coordinate checks for the continuing closed-boundary problem.
+
+## Complete source and literal input
+
+The [full solver](../computations/larger_angular_jacobi_moment.js) is 22,845 bytes, Git `9e95a844580fab7ba9bb5ed39ac48153977f46f7`, SHA-256 `eeace765a687745102bcd4378f4c38d49e769d6508ee7405d8c773ec443b7c39`. Its only scientific dependencies are the complete [hard-belt source](../computations/r1304_round_port.js), 6,330 bytes, Git `d324442220f44329012845c3d7ea073c26303b58`, SHA-256 `906ad28cdeab1030a1eb433ee3b18dd0d712e3edf02fd8c368fcadf605d0b387`, and [positive-cap source](../computations/r1381_sphere_mixed.js), 8,356 bytes, Git `d430031dcdd1614f21db819d7e774a791b27ba7e`, SHA-256 `d99b271d9c1160768c05210d1b6e1ff68d3b5e7af25c5eb96660466453b5b964`. Both entire dependency blobs are checked before use. The initial coefficient word is completely specified in the solver.
+
+From the computations directory, use absolute dependency paths:
+
+```bash
+node larger_angular_jacobi_moment.js /absolute/path/r1304_round_port.js /absolute/path/r1381_sphere_mixed.js wide_scaled 3 24 4 3 385 0 - 129
+node larger_angular_jacobi_audit.js larger_angular_jacobi_moment.js
+```
+
+The numerical parameters are angular degree J, shoulder cells N, free Codazzi basis size V, radial-shape basis size CN, hard-belt quarter nodes H, and optimization iterations. The next argument is a runtime word JSON or `-` for the literal cold seed, followed by independent coordinate quarter nodes and optional optimizer ray count. N is even, H is 1 modulo 64, and the coordinate grid must divide H−1. Default derivative constraints use 33 evenly distributed quarter angles plus the listed transition samples; the radial/angle re-evaluation doubles the shoulder cells and uses at least 65 quarter angles plus transition samples. The cold command above uses 44 and 75 actual derivative angles.
+
+`canonical` and `canonical_scaled` select the original unscaled and normalized cutoffs. `wide_scaled` selects the [wider normalized cutoff](2026-12-07-wide-waist-and-shorter-material-phase.md) with e=0 and h=pi/2−.49. `soft` is a separate numerical design. Changing radial parameters or waist choice changes the design; fixed-input refinement must subsequently freeze the selected whole word and g.
+
+## One radial metric and the retained endpoint equations
+
+For shoulder length W and t in [0,1], define
+\[
+P_0(t)=p_c+(1-t)^2[A+Bt+t^2\sum_jc_j\cos(j\pi t)],
+\quad A=-r_s-p_c,\quad B=WK_0r_i+2A.
+\]
+The complete code integrates this expression by polynomial primitives and the elementary recurrence for t^k cos(j pi t). Let I_0 denote that primitive. Then
+\[
+R=r_i-WI_0(1),\quad \sigma=W(1-p_c^2)/R,\quad
+P=P_0+\sigma t^2(1-t)(1.5-2.5t),
+\]
+\[
+r(t)=r_i-W[I_0(t)+\sigma t^3(1-t)^2/2],\qquad K=P_t/(Wr).
+\]
+The correction has zero integral, so the same R defines both the shoulder endpoint and the complete cap. The endpoint K is (1−p_c^2)/R^2.
+
+The bound on |dr/dt| is W times
+\[
+|p_c|+|A|+4|B|/27+\sum|c_j|/16+2|\sigma|/9.
+\]
+Nearest-endpoint Lipschitz margins cover each entire radial cell. Inconclusive cells are bisected with the same analytic primitive; nonpositive radii or unresolved cells after 14 subdivisions are rejected. The returned positive margin is floating arithmetic, not a directed certificate.
+
+Each retained angular mode uses the established complete Codazzi moment formulas, including the mean. Hermite endpoint data and an interior moment correction impose the retained l,m,n traces up to the specified quadrature. The full H-node hard input is used in the Fourier projection. The Gauss residual includes all product modes through 2J. Higher hard-belt and cap trace modes remain unpaired at finite J. In particular, the projected hard-end l can produce a physical second-derivative jump; retained endpoint matching does not establish a C² seam.
+
+## Actual coordinate curvature and independent development
+
+For Y=(X,T,E,N), the meridian equations are
+\[
+X_s=T,\quad T_s=lN,\quad E_s=mN,\quad N_s=-lT-mE.
+\]
+The solver differentiates them twice in the material q and evolves all 36 scalar components of Y, Y_q and Y_qq. For example,
+\[
+(T_{qq})_s=l_{qq}N+2l_qN_q+lN_{qq}.
+\]
+Retained Fourier derivatives are explicit. Initial jets use full hard-belt coordinates, reflected parity and sixth-order differences.
+
+The physical tangent pair is T and X_q and its unit normal is their normalized cross product. The actual first form is (|T|²,T dot X_q,|X_q|²); its second-form coefficients are
+\[
+\langle lN,\nu\rangle,\quad \langle T_q,\nu\rangle,\quad
+\langle X_{qq},\nu\rangle.
+\]
+These two forms determine the actual principal curvatures. The prescribed l,m,n spectrum remains separately labeled as a proxy. True Gram, true coordinate curvature and the whole-pole position/unwound-frame discrepancies enter the design objective.
+
+The independent coordinate audit uses per-step rigid-frame rotations and differences of the resulting Cartesian coordinates. The whole cap is separately developed from its genuine polar data and aligned by one Euclidean map at one rim frame; every other rim point and frame uses that same map. The present output gives position/frame seam errors. Full physical second-jet comparisons at both ends remain necessary, alongside all omitted angular traces and the limiting equations.
+
+## Actual cold return
+
+Root ran the literal wide command with exit 0. The sampled hard-belt curvature was 3.6000004044, a numerical value near its independently proved bound 3.60.
+
+| Quantity | Returned value |
+|---|---:|
+| Floating entire-cell radius lower margin | .6117417009770076 |
+| Gauss maximum after radial refinement | 3.099425095252468 |
+| 75-ray derivative Gram maximum | 3.344236988018589 |
+| Independent coordinate Gram maximum | 3.344860648347394 |
+| 75-ray actual curvature maximum | 3.6787598335645706 |
+| Independent coordinate curvature maximum | 3.678759833564569 |
+| Complete cap actual curvature maximum | 1.4054129364333843 |
+| Complete cap Gram maximum | 4.9765969385197454e-11 |
+| Rim position discrepancy | 1.0122253674838573 |
+| Rim frame discrepancy | .869482003365431 |
+| Twice sampled center extent | 3.951902784794479 |
+| Endpoint radius difference | 0 |
+| Endpoint K residual | 2.220446049250313e-16 |
+
+The two derivative methods agree on the curvature peak while exposing large metric and closure errors. The sampled extent and local curvature samples do not certify the global reach.
+
+The [analytic-shape audit](../computations/larger_angular_jacobi_audit.js) evaluates the elliptical cylinder X=(s,1.2 cos q,.4 sin q), whose exact maximum curvature is 1.2/.4²=7.5. Root independently evaluated the exact same source function in V8 at 32/64/128/256 q points, obtaining 7.5000053309/7.50000008378/7.500000001310/7.500000000020. The supplied auxiliary angular frame is not the ellipse's arc-length frame, so this checks the use of actual coordinate derivatives.
+
+The separate narrow-cutoff cold experiment had actual shoulder curvature 18.09714845 and prescribed-form proxy 3.82900093. Its waist differs from the wide input, so this is a design comparison.
+
+The existing [finite angular second-form rigidity theorem](../../visible-flex-exact-nearby/results/R150-supplement-finite-angular-second-form-rotational-sphere-rigidity.md) applies to the entire second form on a smooth two-pole sphere. These finite retained spaces are numerical approximations. The entire fixed g, nonzero angular tails, all physical jets, full closure and continuous normal tube still have to be paid by one final object.
