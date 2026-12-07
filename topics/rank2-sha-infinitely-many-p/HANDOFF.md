@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1304。此前原公式、执行史及完整交接逐字保存在[截至 R1303 的交接](notes/2026-12-07-handoff-through-r1303.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1305。此前原公式、执行史及完整交接逐字保存在[截至 R1304 的交接](notes/2026-12-07-handoff-through-r1304.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -40,16 +40,16 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 原 Picard–Fuchs 周期的两个异常系数有相同非零余数。完整准典范壳判定给第二壳参数的范数与迹，从而 $h_{E,p+1}\equiv\lambda_p\alpha_{\rm old}\log_A(P_0)/p\pmod p$；无需假设固定点具有非 Wieferich 性质。原分子非消失仍开。[完整证明](results/R1304-the-original-first-heegner-reference-residue-in-the-fixed-period-frame.md)。
 
+## R1305 一个完整首壳积分读取原 Heegner 导数
+
+原分子在两个端点同时为零，完整首壳积分等于 $F'(0)$ 乘 $d\log_p(b)\alpha_{\rm old}\log_A(P_0)/p$。由实际固定非挠点知这一参考量在每个充分大惰素处非零。权 $k=p^h$ 上的分母和解析尾同时受控；分子积分的跨素数非消失仍开。[完整证明](results/R1305-one-complete-first-shell-integral-for-the-original-heegner-derivative.md)。
+
 ## 最近实际同步
 
-此前完整交接、全部真实 pull 与 API 回执、两份 README 的规则校验、19:35 私 QUEUE 状态及原留数勘误已逐字存入[截至 R1303 的交接](notes/2026-12-07-handoff-through-r1303.md)。
-
-补充实际同步：2026-12-07 23:33:51 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **571cecc13ea0f86b4e64930579ba12e27a49419e**，相对e71a6cf1两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 23:37:14 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **e29bf0187c5e377c9e928cc24ba83655a70d4d59**，相对571cecc1两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 23:39:54 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **41357e919b787b07cfd362a267729fc18103da64**，相对e29bf018两README diff空。非快进时立即rebase重试。
-
-补充实际同步：2026-12-07 23:40:03 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **25272e9430c7502aa673a778239c384dbcbf8f34**，相对41357e91两README diff空。非快进时立即rebase重试。
+此前完整交接、全部真实 pull 与 API 回执、两份 README 的规则校验、19:35 私 QUEUE 状态及原留数勘误已逐字存入[截至 R1304 的交接](notes/2026-12-07-handoff-through-r1304.md)。
 
 补充实际同步：2026-12-07 23:40:15 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **ac4154c900999084a367e3e8b50ad2d6bc515824**，相对25272e94两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:42:30 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **ab123bcb3bf62b284c897526260e2738b2145af6**，相对ac4154c9两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:42:39 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **3e7efca60058fc7d0e185d53f054b2f0256816f2**，相对ab123bcb两README diff空。非快进时立即rebase重试。
