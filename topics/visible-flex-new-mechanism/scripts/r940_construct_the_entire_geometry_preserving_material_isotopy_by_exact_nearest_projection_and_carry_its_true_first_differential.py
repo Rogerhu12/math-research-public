@@ -75,7 +75,7 @@ class TrueNearestProjection:
                      [value[i] for i in active]) for key,value in a.items()}
             K=self.kkt(aa,lam[active])
             rhs=-np.column_stack([h[active],a["value"][active]])
-            delta=np.linalg.solve(K,rhs)
+            delta=np.linalg.solve(K,rhs[...,None])[...,0]
             length=np.linalg.norm(delta[:,:3],axis=1)
             # A numerical safeguard only; the exact map is defined by the KKT
             # equations and the unique normal tube, not by this iteration.
