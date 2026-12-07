@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2090：原二号四次尺度与全部异商深度乘积**：[R2090](results/R2090-the-fourth-power-two-division-discriminant-and-all-eligible-cartan-depths.md)。k非平且非Q(i)、T=k(i)、D=|disc k|；任原K不含于T有Π_K²≲D^{1/2+ε}，所有有理J。更强同一相容符号s的P_s²同界，全部eligible最高层总积P_elig²≲D^{1+ε}。真T分裂偶二挠Frob迹非零；四Burgess卷积和保留同一Siegel留数的短块Tate筛支付所有q+1污染，常数无效。D的≥5根基精确B·sf(den J)，不含三活动积；K⊂k(i)及大D仍留。
+
 - **R2089：原纯三次域的有效四次接触根基**：[R2089](results/R2089-effective-fourth-power-contact-from-the-original-pure-cubic-ideal-lattice.md)。K=M、原非立方J，A为全部正负三活动素积；对每ε>0有有效η>0，使A≤Π_M^η迫B≫Π_M^{4−ε}，B只计J−1728的正奇赋值素。所有分母、二三处和最高层均含；若p|B则B/p为三次尺度。纯三次理想类/单位扇区经保范数归一、三维短和、真实S₄三重Stark留数和同一四循环Frob完成。五模十二旧支已被R2040排；新增十一模十二的缓变A，大A仍留。
 
 - **R2088：满二初消原二号导子与无三进前提的反向分子窗**：[R2088](results/R2088-the-full-two-primary-cancellation-and-original-reversed-numerator-window.md)。原K=M,p11mod12、平方分母、k₃=M₃且所选Ω₂非平，真Θ=χkΩρ_(2^t)=ΩρCM消全部大二号导子；实际去3p f全有理>p^{3/4−ε}、整数>p^{1−ε}，三处可野。p11mod24且v₂J8自动满足k₃条件及同一forward消向Ω₂非平，得P_pole Q_residue四分之三、整数Q_residue近线性，无三进条件。满偶源两分量/联合格保留；p23须保Ω₂条件。旧t₂20、v₃J≥6、平方分母Hilbert空支更正不计新排除。

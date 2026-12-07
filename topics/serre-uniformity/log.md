@@ -285,3 +285,16 @@ c2b6d849/blob b37e2446全文根审，kummer独审。原同标记ξ|GM=χk使Θ=�
 最终3bcecb8d/blob eb91be81全文根审，早稿8a3546仅Stark留数句有补充，root精确核差异。逐类代表Nb≪A、单位log长1块、g_j保norm与g_j²乘积碰撞、短/长区间的同扇区u、局部Fq²或Fq×Fq本原二角、真差无+1矩均已核；H³⁰以后可积尾与共同删素也逐项付。Widmer原Th2.2和R2040完整§1–4直接读取，三重Stark有效主项来自真实D_N≪(A b0)^C，不冒用B上界。原四循环排Tate并同时读取最高层P，非立方原输入与全部分母未变。height全文独审、kummer群和真实深度接口独审通过。
 
 R2088已成功6e514cfab78eee20d9185e02e4a1a0d5527817b6，冻结正文逐字核blob88420e6b6ef2f0852d9029dd3b6133ace8392599。首次CAS后08:19双实pull收据见上。当前A<p分支θp平，故R2087不能当本条无条件消费者；继续不同原角色和大导子输入。
+
+
+## 2026-12-07 — R2090：原二号四次尺度与所有合格深度
+
+- **R2090：原二号四次尺度与全部异商深度乘积**：[R2090](results/R2090-the-fourth-power-two-division-discriminant-and-all-eligible-cartan-depths.md)。k非平且非Q(i)、T=k(i)、D=|disc k|；任原K不含于T有Π_K²≲D^{1/2+ε}，所有有理J。更强同一相容符号s的P_s²同界，全部eligible最高层总积P_elig²≲D^{1+ε}。真T分裂偶二挠Frob迹非零；四Burgess卷积和保留同一Siegel留数的短块Tate筛支付所有q+1污染，常数无效。D的≥5根基精确B·sf(den J)，不含三活动积；K⊂k(i)及大D仍留。
+
+82c1bbec/blob df8e1641全文根审。R1318完整真实奇处惯性及潜好全歧Frob论证已直接核；两种偶二挠置换分别给奇迹/2mod4的同一非零好迹。四卷积全部本原导子各≪D、总乘积D²，首长变量分解及删素长度逐项核。新跨域Tate筛先一支持整数付τ(P_s)，大q进程给绝对幂省；小q贪块t≤D^{2u}后X/t仍在主项区，使同一个Siegel留数R保留于倍数上界并相消。其θ=M/loglogD Euler矩击败2^{ωD}，未误以D^{-ε}留数可直接被任意次对数筛胜过。Haar半权得全部eligible积，未假多号可同时取负；同p最高层一直保留。
+
+R2089已成功60bb695a33ebe9b08876e1832afcf732b1dde3e9，逐字核blob70508f572ff8c7a6e27adb85d95a6a1c8a83e029。root在私库实际08:19 HEAD e00a50f2再次读QUEUE，仍为本会话/2026-12-07进行中。本次至R2089 HANDOFF逐字归档，旧全部规则收据和候选路径继续保全。
+
+
+2026-12-07 08:29:12 UTC公库实际git pull --rebase成功HEAD46e849cda18e3c8664148690551a7a6a37571bf8（从dd5a3f92快进），08:29:20私库成功HEADe5ea59ec07afc2f00519c0424193092f5f42a286；现有只读run47758374113新job146498913154，root已亲读完整日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull不晚于09:29 UTC。
+本次立即覆盖R2090首写b0bfb827022e0dcfb9d1585831b1e8f557008c22于08:28:56的CAS/UNKNOWN，及height08:28:55单note409；代理CLI502失败未算pull。根亲核新真实日志后从fresh tree重建。GHS正式PDF扫描web仅有占位、本地读取502；root改直接读同作者arxiv0808.1495全文I.1的2/√p与nonsplit全权定义，不称已看扫描。
