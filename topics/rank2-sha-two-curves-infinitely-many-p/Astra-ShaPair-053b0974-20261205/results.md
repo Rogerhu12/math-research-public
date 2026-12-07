@@ -562,3 +562,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R99 补充：两原 Euler 因子的同时单位与无奇Sylow分离的复合四阶约束
 
 [完整证明](results/R99-supplement-simultaneous-euler-units-and-unrestricted-composite-augmentation.md)。Gaussian ray加二维筛给正密辅助Q族，使每个奇p|Q−1上的两原reference Euler因子在全部place均unit，且可预设任有限p的v_p(Q−1)。若有限S外两通常primary均无限，任意有限该族、任意正幂和双向选择的原完整四个ordered correlations均满足32Xα∈I⁴；允许任多因子共享同一奇p。真实unary删除、未平均kernel norm及原双边Fourier相位分别支付混合、分母与另一p-place。保固定有限Gaussian alphabet。尚须证明这些mixed tests在任意有限例外外有实际违反。
+
+
+### R99 补充：惰性素数处两原角的全精度Frobenius线与有理不相消测试
+
+[完整证明](results/R99-supplement-the-inert-frobenius-lines-and-a-rational-test-for-both-original-angular-moments.md)。p惰性、α平方free且每个Q_i≡1 modp^a时，原unary J_d在O_K/p^a并严格满足bar J_d=(−1)^{r−1}ε_d J_d/α；给显式unit basis，不需参考非零或usual前件。完整有理整数数组Y=X137,self+ε137ε219 X219,self的二次角矩恰−C/α(J137²+ε137ε219J219²)，其精确截断valuation为min(a,2vJ137,2vJ219)。缺因子strata的前三矩均由真未平均norm消去。两原值的相消已排，仍未给无穷p的非零供应。

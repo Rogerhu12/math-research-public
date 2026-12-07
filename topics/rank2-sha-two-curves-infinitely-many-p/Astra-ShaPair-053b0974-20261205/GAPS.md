@@ -30,6 +30,8 @@ R182 对惰性研究素数构造了固定辅助 $\lambda$ 的扭曲 Lang 塔。R
 
 R99 的同时 Euler 单位补篇现在允许任意多辅助因子共享同一研究 $p$，并允许任意正幂。若有限集外两原通常主部全无限，同一正密辅助族的每个完整原相关数组满足 $32X_\alpha\in I^4$。这保留完整群上的混合三阶测试；尚须从实际有限 Gaussian alphabet 证明违反该约束，而非仅构造这组约束。[共享研究素数的完整复合约束](results/R99-supplement-simultaneous-euler-units-and-unrestricted-composite-augmentation.md)
 
+在惰性 $p$、平方free辅助导子且每个因子 $Q_i\equiv1\pmod{p^a}$ 上，新的原 Frobenius 线使两自相关的有理组合具有不相消的二次读数：精确截断赋值为 $\min(a,2v_pJ_{137},2v_pJ_{219})$。这统一检测两原角，尚未提供任何有限例外外的非零输入。[全精度不相消式](results/R99-supplement-the-inert-frobenius-lines-and-a-rational-test-for-both-original-angular-moments.md)
+
 ## C. 同一条曲线的整个通常群
 
 证明 A 以后，若要得到同一条曲线整个 $\Sha(E_d/\mathbf Q)$ 有限，还须证明几乎所有 $p$ 有 $\Sha[p]=0$，并解决有限个剩余 $p$ 的全部通常主部。无穷多个有限主部本身未给出这两项。

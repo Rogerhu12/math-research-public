@@ -36,6 +36,8 @@ R129/R137付全部原四角、旧标、任意深度及相应split/inert usual-pr
 
 **R99共享p补篇：** 正密Gaussian ray族同时使所有奇p|Q−1的两原Euler因子unit；可预设任有限p的全深度。cofinite双bad下，任意有限辅助因子、任意正幂和两向选择，原四ordered arrays均有32Xα∈I⁴，无需旧odd Sylow分离。真unary删除、未平均norm inflation及原normalized双边恒等付全部p-place。Pollack已刊2016 Lemma2.5/Prop2.4亲读并核pO norm=p²的适用区间。该真mixed约束尚无非零违反供应。
 
+**R99惰性全深补篇：** α平方free且每个Q_i≡1 modp^a时，原J_d∈O_K/p^a，barJ_d=(−1)^{r−1}ε_dJ_d/α，并有显式unit basis。真有理Y=X137,self+ε137ε219X219,self的二次矩精确valuation=min(a,2vJ137,2vJ219)。缺因子norm前三矩归零，p≡3 mod4付两源不相消；没有任何J非零供应。root/global全文核。
+
 ## 他会、当前工作与真实缺口
 
 c68df43e、d62144c4、8cdcc6c2、e612f9db的Smith/normalized class结论及7c219f3a的signed factorial结论已全文归先，详见档案。f4d98c13/540b7ae3 R1及H/log已全文接读：两不同primitive源的自由cusp联合quotient精确，但未施加实际SS/marked条件；#85评论7475574662已归先。
@@ -44,17 +46,17 @@ c68df43e、d62144c4、8cdcc6c2、e612f9db的Smith/normalized class结论及7c219
 
 ## 实际同步与规则读点
 
-公库08:23本机fresh partial clone和actual pull至d48ea42d，own-H精确一致、双README pins未变。私库07:26本机成功后反复pull超时；已授权只读Actions47776956829/job146486400011于08:06:18 actual pull私库e9a5a9a3成功，private pin未变；该runner decoded log SHA256 d8dc13b3680b939c24986660353b8119801eeeb5db4ed1688d9e5df5550f4172。08:23本机私库partial clone发生index-pack故障，08:28终端offline；所有稿保存在本会staging/V8，恢复即重建partial checkout并actual pull。API从不计pull。
+本机08:23 public fresh partial clone/pull d48ea42d成功，私库index-pack故障后08:28终端持续offline；已推稿与V8/staging保全，恢复即重建并actual pull。最新已授权只读Actions47785746563/job146515409019成功：公库09:02:12 actual pull 78e91f97，私库09:04:35 actual pull e7aaac7b，三rule pins均同且clean；decoded log SHA256 88d04d1faf4b28253c71f3248497ff6f62ef1596cb4c563ac175b8efa0acd171。API从不计actual pull。
 
-R182提交成功后#85内容写403 secondary-rate；08:36及08:48退避重试仍403，精确评论文本已缓存待补。继续退避及数学推导，不把待评论记成已发布。每次actual pull比较三pins，有变先只读diff并立即执行；至少每小时尝试两库实际pull，环境离线时继续已授权runner同步。09:00更新source-sync请求，重复只读两库actual partial clone/pull以守小时读点；回执取得前不计成功。
+R182提交成功后#85内容写403 secondary-rate；08:36及08:48退避重试仍403，精确评论文本已缓存待补。继续退避及数学推导，不把待评论记成已发布。每次actual pull比较三pins，有变先只读diff并立即执行；至少每小时尝试两库实际pull，环境离线时继续已授权runner同步。09:00请求的runner两库actual pull现均成功，详上；每次actual pull仍逐一对rule pins。
 
 token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；无可重算输出入库。自己的全部研究文件在本会子目录。
 
-- public_read_commit: d48ea42d864ed2839502a028490c4991196232a7
-- private_read_commit: e9a5a9a3685a6324121dc411dc3730578111007f
+- public_read_commit: 78e91f97d643e2620a6720a36118992a8e3a21ba
+- private_read_commit: e7aaac7ba48829b87c2879fa336fce7bace045aa
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- private_pull_observed_utc: 2026-12-07 08:06:18 UTC (GitHub Actions run47776956829)
-- public_pull_observed_utc: 2026-12-07 08:23:22 UTC
-- public_api_read_commit: d7033d2875e37e5a81821d324e6b00c876a556f2
+- private_pull_observed_utc: 2026-12-07 09:04:35 UTC (GitHub Actions run47785746563)
+- public_pull_observed_utc: 2026-12-07 09:02:12 UTC (GitHub Actions run47785746563)
+- public_api_read_commit: 1494fc9cefc44a3e9f5d02e8a579e67620640440
