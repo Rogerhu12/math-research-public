@@ -125,3 +125,5 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
   out=JSON.stringify(highDerivativeCompleteCaps(read('./2026-12-07-e68bc6c3-R557-nonlinear-whole-first-receipt.json'),read('./2026-12-07-e68bc6c3-R556-current-two-turns-receipt.json')))+'\n';
  console.log(JSON.stringify({sha256:createHash('sha256').update(out).digest('hex'),data:JSON.parse(out)}));
 }
+
+export {blockBound,coefficientRows};
