@@ -36,10 +36,10 @@ function splitFiniteRadial(c,Js,tail,N=16,{potentialJets=null}={}){
  }
  const out=[];
  for(const J of Js){
-  const j=I(J),f=mul(pw(j,-1,6),I(c.L)),jp=[U];for(let n=1;n<=N;n++)jp.push(mul(jp[n-1],j));
+  const j=I(J),sixth=pw(j,1,6),f=mul(pw(j,-1,6),I(c.L)),jp=[U];for(let n=1;n<=N;n++)jp.push(mul(jp[n-1],j));
   const dp=Array(edges.length).fill(null),parent=Array(edges.length);dp[0]=Z;
   for(let b=1;b<edges.length;b++)for(const pair of pairs.filter(x=>x.b===b)){
-   const els=cs.map((z,n)=>mul(pw(j,1,6),z.reduce((a,c,l)=>add(a,mul(div(c,jp[n+1-l]),div(pair.ds[l],jp[l]))),Z)));
+   const els=cs.map((z,n)=>mul(sixth,z.reduce((a,c,l)=>add(a,mul(div(c,jp[n+1-l]),div(pair.ds[l],jp[l]))),Z)));
    let best=mul(sq(f),mul(beta2,pair.frac)),method=0;
    for(let n=0;n<N;n++){const e=sq(els[n]);if(e[1]<best[1]){best=e;method=n+1;}}
    const sum=add(dp[pair.a],best);if(!dp[b]||sum[1]<dp[b][1]){dp[b]=sum;parent[b]={a:pair.a,method,priceQ160:best.map(String)};}
