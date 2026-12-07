@@ -4,7 +4,7 @@
 
 [本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)逐字保留旧问题、原公式及全部归档链；本页压缩不撤销其中任何未解决分支。读数、局部实现和非零供体都须接到原算术充分条件，不能用新增等价读数代替横向非零。
 
-**原完整源已正式至R1246，横向点对数工具至R1247。** R1245给全部74标记的2〈1/x〉、2〈u/x〉、〈u²/x〉、真实Ψ两L传输和完整有限平方/I/J；R1246将原平方核B的整个函数、actual mark与germ精确接到原flex单位T=(y−1)/(y+1)的固定log差Δ，λ=C和LT归一均核，独立modp²证书已付。完整第二J的固定Coleman H/Ω关系0e615177以及两L的新系数表达正在根核，不作无穷非零。37商的τ,M,E六次根式已精确全域/实嵌入验证，M=7+9d+4d²+d⁴；两个原投影仍须跨p不同时零。R1247只给fixed CM point在指定split集合统一有限深度，须接全源。详见最新HANDOFF与正式结果，不重新打开已核计算。最新actual pull09:27:37 HEAD9b28e81fa8c413c5cfdca3541a3ce7a1462cde14，两README空diff，下次≤10:27 UTC。
+**原完整源已正式至R1246，横向点对数工具至R1247。** R1245给全部74标记的2〈1/x〉、2〈u/x〉、〈u²/x〉、真实Ψ两L传输和完整有限平方/I/J；R1246将原平方核B的整个函数、actual mark与germ精确接到原flex单位T=(y−1)/(y+1)的固定log差Δ，λ=C和LT归一均核，独立modp²证书已付。完整第二J的固定Coleman H/Ω关系0e615177以及两L的新系数表达正在根核，不作无穷非零。37商的τ,M,E六次根式已精确全域/实嵌入验证，M=7+9d+4d²+d⁴；两个原投影仍须跨p不同时零。R1247只给fixed CM point在指定split集合统一有限深度，须接全源。详见最新HANDOFF与正式结果，不重新打开已核计算。最新actual pull10:18:41 HEADbb647c0b05c84ffd000e1110f8061f9b8c68c4de，两README相对9b28e81f空diff，根已核日志，下次≤11:18 UTC。
 
 ## 最新：固定除法单位、四张量与完整相对原门（R1240–R1242）
 
@@ -28,7 +28,7 @@
 
 [两个原门及两余系数的同一family研究稿](notes/2026-12-07-the-two-native-tests-and-both-remaining-vertical-coefficients-from-one-division-family.md)现给L,SL,S²L真Taylor读取、全低位消项、ea^r及eσ(x)a^r六固定权和二扭anchor，分别追回R0/aR1。根正逐项核对。优先问题是由原whole-Sha无限时的**全signed Taylor**关系约束这些完整读数；仅h3/h_(p+2)的modp零不足。audit正核同Ξ的全[p]norm各层及实际tame角色，global保跨p/Heegner其它入口。
 
-根09:06:57 UTC实跑BigInt全轨区间；2663证书公开run47784849537/job146512398074于08:55:26通过。此处08:48的历史同步记录已由HANDOFF中的09:27:37实际pull取代；后续只以HANDOFF最新actual HEAD与下次截止为准。
+根09:06:57 UTC实跑BigInt全轨区间；2663证书公开run47784849537/job146512398074于08:55:26通过。此处08:48的历史同步记录已由HANDOFF中的10:18:41实际pull取代；后续只以HANDOFF最新actual HEAD与下次截止为准。
 
 ## 最新单系数门（R1231）与完整三项公式
 

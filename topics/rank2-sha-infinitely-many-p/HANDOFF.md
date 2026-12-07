@@ -69,6 +69,6 @@ global 的 [原全深二阶反圆分unit](notes/2026-12-07-the-full-second-antic
 
 ## 同步、队列与执行
 
-最近实际partial clone/pull **2026-12-07 09:27:37 UTC**：[run47790133500](https://github.com/Rogerhu12/math-research-public/actions/runs/47790133500)/job146530036645；actual HEAD **9b28e81fa8c413c5cfdca3541a3ce7a1462cde14**（request88256969）。相对82024a302509060ccca1d26c257c5074f65536c2两README diff空，根已读；root blob b9484a599d60e395cafa7258690df32bca330fc2，topic b886e004cde6a04de19351954aca986d939db3bb。.git66MB，topic78MB，clean。**下次实际pull≤10:27 UTC**，reviewed_commit用actual HEAD；有变只读diff并立即执行。
+最近实际partial clone/pull **2026-12-07 10:18:41 UTC**：[run47798812057](https://github.com/Rogerhu12/math-research-public/actions/runs/47798812057)/job146559287223；actual HEAD **bb647c0b05c84ffd000e1110f8061f9b8c68c4de**（request692f6576381afc3d5030c98203e2ed8005c39546）。相对9b28e81fa8c413c5cfdca3541a3ce7a1462cde14两README diff空，根已逐行核日志；root blob b9484a599d60e395cafa7258690df32bca330fc2，topic b886e004cde6a04de19351954aca986d939db3bb。.git66MB，topic78MB，clean。**下次实际pull≤11:18 UTC**，reviewed_commit用actual HEAD；有变只读diff并立即执行。
 
-私QUEUE09:08:12核本会话进行中，blob5c57919c53d2b3569e9f75af4e0e443bdc52446a；领取47d8ec01。本地exec10:00再试仍unavailable，沿根README已授权remote真git/只读Actions与小文本CAS。fresh head保并发，lease拒后重新取head重建再推，绝不force。用户PAT未写文件/提交或传连接器。每条已核结论均立即推送，继续直到真正完成。
+私QUEUE10:22本轮重核仍本会话进行中，blobd4ceca8f53c85400442473b380e6e2b0ddee0146；领取47d8ec01。本地exec10:00再试仍unavailable，沿根README已授权remote真git/只读Actions与小文本CAS。fresh head保并发，lease拒后重新取head重建再推，绝不force。用户PAT未写文件/提交或传连接器。每条已核结论均立即推送，继续直到真正完成。
