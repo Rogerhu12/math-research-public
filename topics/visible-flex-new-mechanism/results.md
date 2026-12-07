@@ -299,3 +299,7 @@
 - [整个移动无界图的共同核](results/R940-a-fixed-491-thousandths-ball-sees-the-entire-unbounded-mounted-saddle-epigraph-at-every-phase.md)。以4824个纯整数区间证固定半径.491球在每个相位都能看见整个上图。
 
 - [原生鞍片上的固有曲率坐标](results/R940-two-independent-intrinsic-curvature-invariants-fix-the-continuous-identity-registration-of-the-moving-saddle.md)。以有理内点验证两个固有量独立，使连续的精确等距身份分支固定真实材料开带。
+
+- [同模环面的真实调和面积系数和百万分之一材料相移界](results/R940-a-one-dimensional-divergence-free-current-bounds-the-actual-harmonic-area-mode-and-excludes-a-large-symmetric-phase-at-one-ppm.md)。初物保留的左右反射将经向平移限制在周期的 .000186292 以内，排除原粗相位。
+- [时间变空间反演对同一九时实体的实际测量](notes/2026-12-07-moving-ambient-inversion-poles-on-the-complete-period-controlled-torus.md)。20个有限候选中的留存大幅场谱 .07705 至 15.18051。
+- [负曲率整腰反接所需的两种转向和错位圆口](results/R940-a-sign-reversal-on-saddle-waists-needs-opposite-turns-and-staggered-circular-mouths-on-a-thick-rotational-surface.md)。单个反接腰耗去负曲率积分 (4π)。两端正向嵌入须抵消子午转数；当初径不超过十个管半径时，共柱水平口的单纯反接排尽。
