@@ -142,7 +142,7 @@ def cannot(a,b,tag):
         v=a if bside==0 else b
         other=b if bside==0 else a
         for j in range(2):
-            if j==0 and not (pa if bside==0 else pb):continue
+            if not (pa if bside==0 else pb):continue
             t=v[6+3*j:9+3*j];te=v[14+j]
             dt=np.dot(d.astype(np.float64),t.astype(np.float64))
             # components below 5e6; every integer product and sum lies below 2^53.
