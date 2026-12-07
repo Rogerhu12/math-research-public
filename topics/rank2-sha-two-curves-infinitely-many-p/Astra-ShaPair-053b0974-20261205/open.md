@@ -285,3 +285,6 @@ The [two-layer Hankel supplement](results/R43-supplement-two-integral-hankel-lay
 ### R165: the actual unsquared cross source
 
 [R165](results/R165-the-original-single-root-on-a-marked-weight-one-cm-newform.md) identifies the first-order original Mellin quantity on a primitive CM cusp form at its full marked CM point. The rank-zero reference factor is a unit at all sufficiently large allowed split primes. The remaining issue concerns this original first derivative, after retaining its finite toric orbit and its p-adic frame. The finite Artin inducing representation of the cusp form does not turn its elliptic toric twist, of infinity type (1,0) at the base point, into a finite-order character. Continue the actual pure-jet family comparison and arithmetic nonvanishing.
+
+
+The [complete R165 finite toric projection](results/R165-supplement-the-full-finite-toric-projection-of-the-two-original-operators.md) now pays the old orbit rather than leaving it as an extra comparison. The single actual CM value equals the specified full character average for all m divisible by four, retaining every marked phase and differential. The remaining question is its first derivative and its nonvanishing across study primes; the finite Artin nature of G_δ does not remove the elliptic toric factor.

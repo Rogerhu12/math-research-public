@@ -18,47 +18,39 @@ Ferri–Johnston已刊2026 Th1.1给K-abelian ray fields的Leopoldt，不能控�
 
 ## 已证接口与归先
 
-此前完整接口与同步逐字保于[交接归档](notes/handoff-through-R164-and-R163-local-types-20261207.md)，递归链接历次旧档；全部证明仍按[结果目录](results.md)查。归档不表示缺口闭合。
+完整旧接口与逐项同步保于[截至R165主稿的归档](notes/handoff-through-R165-cross-source-20261207.md)，递归链接全部旧档；证明按[结果目录](results.md)查。所有归档均保未闭缺口。
 
-R129/R137保两原曲、split/inert研究p、全h和通常whole-primary。R153–159保原Robert比较、compact控制、全局派生类的整MW指数、两ray高权及忠实tame单位指数；原派生类在两个p处integrally strict，局部幂关系本身不能区分usual有限。class length与p-rank不同；≤2个canonical辅助素非零的无穷研究p供给尚缺。a091/R28原integral补篇的AH阶比较保其所有前件。
+R129/R137保持两原曲、split/inert研究p、全h与通常whole-primary。R153–159保持原Robert类及自然控制、整MW/tame单位指数、同源两ray和canonical辅助链；global原派生类在两p处integrally strict，局部幂关系不能分辨全局有限。class length与p-rank不混用，≤2 aux原导数非零的横向供给尚缺。a091/R28原integral AH阶比较按已登记前件使用。
 
-R160在K′=Q(i,√30003)上将两完整old源写为同一g_+的g_+σg_+与g_+/σg_+；两period、dyadic/CRT及每个old Euler-unit均付。原完整mask在同一division grid的某h非幂 iff至少一条usual primary有限。R161把原同度theta迹组成真有限合同群，重复同向素复合和全部phase均付；全Q-star的angle排列尚随Q变。R162给同一W(Z)的任意有限Gaussian非挠平移在函数域全p^h独立，固定p,h下除有限专门值同时独立；例外仍可能包含原O。O(n²)碰撞理想不等于整det分母。
+R160在K′=Q(i,√30003)将两full old源统一成g_+σg_+、g_+/σg_+及同division grid/同mask；某h非幂 iff至少一条usual primary有限。R161付真有限合同表示、全部phase与重复同向素复合，未付变化Q的angle排列。R162给全mask有限非挠平移的函数域全p^h独立和固定p,h下除有限专门值独立，未控原O；其Cauchy补篇付特定矩阵全det分母Θ(Nβ·m³)，odd-shell rank缺口无条件。
 
-R163给完整两端、origin projector和含全部endpoint masses的Hecke群环式，原负ray的17-star有18^{16}强迫项；移位表非零质量阻止直接继承usual解释。第一补篇整调和8-shell的unit residue恰原angular product^{16}；第二补篇逐项付dyadic/137/89 compact types、remote eval跨度与E1/E137两种Q-new sign，保product^{16D}。同时good-Hecke椭圆投影和通常marked映射仍缺。
+R163付含端点质量的真实两端Hecke式、17-star强迫项、整调和8-shell period=原product^{16}及两elliptic compact types。global good-Hecke/通常marked映射仍缺。第三补篇付T₅四off-axis首片逐项闭合，但第二层五child有真实非零增广，不能直接递归。R43双层Hankel原p233例中digit皆零而归一116det非零，未多出pivot；完整整数checker及root/global审查已登记。
 
-R164把两原middle jets严格放到一个固定weight-one binary theta及同一CM点，原all-k整除给首两Mahler系数零，原二次digit为指定CM处(R²G/p²)/2乘明单位。完整Eisenstein补篇付2/3/ℓ全部old多项式，68/36偶字符全非零，归一系数域恰Q(ζℓ)^+；Galois同时移动CM标，不能把一条零值拆成各字符零值。
+R164将两middle jets放到同一固定CM theta点；完整Eisenstein分解、全部old因子、68/36角色和绝对mean136/√274、−288/√438均付。真实Serre–Tate测度为κ^{-1}e_dΩ_p(cxy)_*(μ_d⊗μ_d)，所有有限字符与真depletion均保；其principal系列仍是原平方，未带来跨p非消失。
 
-**R164第二补篇：** 绝对mean为136/√274及−288/√438；由实际old Heisenberg正交、κ_d及degree3半特征逐项算出。物理Igusa帧满足ω_can=Ω_p^{-1}ω₀，固定middle form的真实Serre–Tate测度恰κ^{-1}e_dΩ_p(cxy)_*(μ_d⊗μ_d)，c=4D/d。所有矩、finite-character值和真p-depletion的平方Euler因子均付；principal Mellin仍是原M_d的平方，不提供新的非消失。Root/global独审全文，并亲读Castella–Hsieh §3.1和BDP的算子比较；未调用其高权主定理于weight one。
+**R165主稿：** P_d(Z₁)P_h(δZ₂)严格给primitive η_δ权一CM cuspform G_δ（level4ℓ）与原old多项式、final additive shift、绝对4κ_d/√(2h)。在τ_d=i/(4d)的物理Igusa测度为b^{-1}Ω_p[4δ]_*(μ_d*×μ_h)，参考M_h(0)为大split p单位。unshifted新形式标的CM order4h，level-ℓ标在barδ轴，候选toric角色的factor是E_d与E_h。
 
-**R163第三补篇：** 原T₅的四off-axis slices在完整群环中逐个相同，含水平两片的精确式4L_z=(4i−[r]+[r^{-1}])H；每个遗漏endpoint均零，第一层无需frame修正。第二层相对torus离apartment距离1，五child不被同一Gaussian rotation传递。原Q3329、p13表首层全零而五child有非零增广分量，故不能递归继承首层齐次moment。原表八Q检查与root/global审查均通过；不从该例断言Sha[13∞]行为。
-
-**R162分母补篇：** 固定Gaussian Cauchy矩阵C_ij=K([i−j]βP+J)在char0整det非零；完整odd subgroup表总是rank |H|−1，与原usual有限/无限无关。用理想指标elliptic primitive divisors及private matching精确计出整det分母log norm为Θ(Nβ·m³)，不是O(m²)。Root/global独审并亲读Streng(3.24)；仅针对这一个矩阵。
-
-**R43两层Hankel补篇：** 原B_j=e_d(P_d^{(4j)}(0))²给两层整基X^i、X^i(X^t−a_p²)/p。p233时两原quadratic digits均零，58阶首块det分别136、166，116阶归一det却为72、61非零；原raw Smith profile为58个unit、58个p²，指定lower entry零未多出pivot。Root/global从原多项式独立复跑；区别于旧单腿232-rank检查。
-
-**R165无平方原源：** 用P_d(Z₁)P_h(δZ₂)的完整cross Fourier表得到真正primitive η_δ权一CM cusp form G_δ，level4ℓ、原2/3 old多项式、final additive shift和绝对prefactor4κ_d/√(2h)全付。τ_d=i/(4d)物理Igusa测度恰b^{-1}Ω_p[4δ]_*(μ_d*×μ_h)，principal首导是原M′_d乘p-unit，参考M_h(0)由full2torsion/Hasse保unit。unshifted新形式的实际CM order为4h，level-ℓ标在barδ轴；候选toric角色ψ_h^{2m+1}N^{-m}η_barδ^{-1}给原E_d与E_h两factor。Root/global全审。完整finite轨投影正在独审；一阶非消失尚未证明。
+**R165完整finite投影补篇：** 对所有m≥0且4|m，原old组合在完整C₄/C₁₂轨上仅留ξ_m=ϑ_h^{2m+1}η_barδ^{-1}。2处六个实际newvector积分、3处四邻及中心符号、经典V_n与raising尺度均逐项算出；先保4/16全标，再除global i为2/8。单一带标值恰其规范toric平均，每项相同。原quotient微分和ψ₁^{2m+1}N^{-m}的Galois搬运均付。Root/global/literature独审，m0零直接由P_d(0)=0。完整首导非消失仍缺。
 
 ## 他会已登记输入
 
-03:48–03:49 UTC已读两新会HANDOFF、log及完整R1，并经global独审。c68df43e的[完整Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)，70f58785，给原canonical链的最优支持与split两曲共同aux链精确密度。d62144c4的[inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)，9ce78016，保同曲class/Kummer共同商的Goursat fibre，不能误称四域独立；两曲old惯性则分离。两者均未给横向p-rank界，直接引用、不重做。
+已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
 
-## 文献与当前推进
+## 当前原文核查与推进
 
-[最新原文核查](notes/literature-real-periods-and-finite-periods-20261207.md)保真实整minor、real/sequential-period前件。Bachmann五页原稿及既有Lean同提交已核，原椭圆全mask尚无对应局部rank缺口。[cross/adjoint原文增量](notes/literature-increment-original-cross-theta-and-adjoint-derivatives-20261207.md)核Stubley的CM level及DLR regular-RM/Betina–Dimitrov irregular-CM前件。此处quadratic finite角色满足BD (0.1)，但其q系数定理不是原CM点值非零。继续完整old标轨、PURE两族差与原首导的精确比较及横向供给。
+[cross/adjoint增量](notes/literature-increment-original-cross-theta-and-adjoint-derivatives-20261207.md)核Stubley、DLR、Betina–Dimitrov的准确前件。Root另亲读BDP已刊PJM260(2012)Th1/2：simple-zero或odd sign/odd discriminant前件不用于本rank2，不据此断言其conjugate Katz值。真实PURE两CM族差与原M′的证明已全审，随后提交；继续该实际CM值，及其固定tame表示与supersingular极数据。
 
 ## 规则与同步
 
-公库actual pull提交/UTC与API只读提交分列末尾，根/题面与本会H逐项校准。私库03:52:26 UTC actual partial clone/pull至2b19e7cd，根blob未变。03:16:36 API core限流后退避，03:47:33恢复；五条暂存评论已全部发布且逐字回读核验，未留backlog。#84/#85/#86全量评论已增量读至03:49 UTC。
+根/题面每次actual pull校准并记末尾。04:07终端断开时R165主稿按已读根8/17以expected-head非force小文本保存，六文件在d2d797e9逐hash回读；API只读不计pull。04:12:13公库partial clone/pull至1e3cba92并核本会H一致，恢复原生。私库重试状态见末尾最近成功actual字段；超时不计成功。两库至少每小时actual pull，非快进立即literal pull --rebase再推；README变化只读diff后执行。
 
-#85新增回执：7471119764报R163，7471123737报R164，7471123967报Eisenstein补篇，7471124176报整调和period，7471124430报两局部types。更早回执见归档。每条结论commit/push/评论，仅写本会目录；非快进立即literal pull --rebase再推。每次pull比较README，变则只读diff；两库至少每小时actual pull。token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
+#85回执：7471313674报R164绝对常数/ST，7471339455报R163首四邻，7471369474报Cauchy，7471400434报Hankel，7471485301报R165；均逐字回读。03:49全issue增量与他会R1已读，04:00再读#85无遗漏。更早回执见归档。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-04:07 UTC终端transport断开，本条按已读根规则8/17用小文本tree与expected-head非force更新保存；此API读不计actual pull，恢复后补原生同步。
-
-- public_read_commit: b8b014b0dab4f3da2472993a1c6a762c136575cf
+- public_read_commit: 1dff904adacf0ffc513624a6f2e20ee6a78597bf
 - private_read_commit: 2b19e7cddd6b76c6a980dee7ac8f0014ebdf54f3
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 03:52:26 UTC
-- public_pull_observed_utc: 2026-12-07 04:04:07 UTC
 - public_api_read_commit: 795fbdffc2d65526d35ed6dc1fa3a3a0f9311785
+- public_pull_observed_utc: 2026-12-07 04:19:54 UTC

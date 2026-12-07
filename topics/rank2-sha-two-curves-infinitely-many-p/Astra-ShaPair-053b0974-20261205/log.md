@@ -231,3 +231,9 @@ R160已推3598bb4d；R161 root/global全文审完，root重读R42原式与规范
 - Proved the absolute cross-section Fourier identity, primitive level-4ℓ CM representation, every old factor and the original barδ level direction.
 - The physical Serre–Tate measure is the original μ_d convolved with μ_h; its reference constant is a unit, so its first derivative retains exactly the original vanishing. Root/global independently audited all constants and CM conductors.
 - Read the exact classical theta and weight-one derivative sources. The executor disconnected before patching; preserve this checked small-text result through a nonforce expected-head update and continue the full toric projection and actual first derivative.
+
+
+### 2026-12-07 04:18:55 UTC — The complete original finite toric projection
+- Computed all dyadic and ternary local toric integrals, retained the 4/16 marked cover and its 2/8 class quotient, and proved that the original old operators select exactly the baseline character.
+- Paid the raising and Néron differential scalars, including the precise ideal action. Root/global/literature independently audited the full proof; root checked the BDP hypotheses and uses P_d(0)=0 directly at m=0.
+- Public native partial clone/pull restored the API-published R165 state with unchanged rules; continue the exact ordinary CM-family tangent and its original value.
