@@ -20,9 +20,13 @@ R2106四次首次CAS12:29:23 UNKNOWN（93ae5b4a90b7aeffa2bf5239579125c863338ab1�
 
 ## 最新正式母结论
 
+- **R1318应用补充：原接触的负七范数**：[同一R1318 §4](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)。J=m/n、S=m−1728n，若7∤S且|S|是Q(√−7)整范数，即|S|=u²+uv+2v²，则任分母、任符号、任实际K的原非CM曲线全p>37满。任整短式只须3∤A、7∤B，且3v_qA<2v_qB并v_qA奇的q全裂于负七；其他共因子任意，包含A=U²V、B=UW的不可本原化整族。纯歧化好模型保F₇，非1728即普通，原外陪集迫非零小迹为p倍。一般ℓ7mod8给实际全层共迹整除；固定有限符号探针的相容候选仅说明该方法余量，不是异常例。未满足范数/七条件者继续。
+
+负七最终1e394ea5/blobd9e8fbac根全文；Zywina§1.1/Lem2.2/2.3/2.5原页亲读。R1318旧全文blob4b4947303d551ef743462953399dd840b657840e原样保留再附§4，原签名线性法不改名。root实核F7全42非奇异短模型，与3b Hasse计算一致。
+
 - **R2109**：[有限原商的正密度极点证书与同类双极点](results/R2109-positive-density-pole-certificates-for-finitely-many-original-Cartan-fields.md)。任有限虚二次原K表都有正自然密度的单真极点集，一极点排尽全部p>37；每个普通理想类、任有限Frobenius条件和指定P₀ᵃ同余均有精确接口。primitive/I-M/正平方c₄三表各相对密度>.94；正平方参数无证书者≪X²/(log X)^(0.47−η)，固定同余类亦然。另无界负d、任指定惰M奇支撑及任a给同一阶3非主类两极点：两点各自到Pᵃ可有签名，合起来排全部p；同类理想对证书相对密度>.999。旧R21/R2009原理不重记，所有无限尾/共同局地群已付。密度与构造原族不覆盖无认证极点的任意原曲线。
 
-R2109四个冻结源全根读并独立核：一般K c5de2316/blobc15e8ffb；primitive f50a1537/blob81a7bcc2；正平方9bbdec24/blobdd553ff4；双极点64626135/blobb8794c42。全文在新页，准确40位及notes路径均载明。DGRS Th3 p2和Wong p769原页亲读，Selberg权、一般类resultant大尾、非独立多域相容均付；height独核参数筛，global独核双极点局地共同群与分歧交域。root精确有限和5005730，总坏<.058817；pair坏<.000813。只说签名/范数/赋值分别兼容，不虚称全部局地Kummer已付。
+R2109成功e995a8b9d0559d44f85be236b1862c644a27e15d/blobd241003fb3e77d4ac0af9558caa9a07a02aeac06逐字回读。四个冻结源全根读并独立核：一般K c5de2316/blobc15e8ffb；primitive f50a1537/blob81a7bcc2；正平方9bbdec24/blobdd553ff4；双极点64626135/blobb8794c42。全文在新页，准确40位及notes路径均载明。DGRS Th3 p2和Wong p769原页亲读，Selberg权、一般类resultant大尾、非独立多域相容均付；height独核参数筛，global独核双极点局地共同群与分歧交域。root精确有限和5005730，总坏<.058817；pair坏<.000813。只说签名/范数/赋值分别兼容，不虚称全部局地Kummer已付。
 
 R2106四次补充成功54b4f3af57ed69ab6abe2876c0d1e8849f2d303d/blob8ab1cb1865fb73b66065559de0af3a52fb13ea43逐字回读：正平方c4任一原接触6外四次、二三/分母任意，全p37；ab素6任一a±b核1/2/3/5/6/10/11/13/17亦全排。五精确BS水平42有理系、768余八维两T5/7谱、类数一Euclidean、BS/DV原接口均根实际付。旧三次/整J全文及972全谱保留。
 
@@ -36,7 +40,7 @@ R2105 c6cube小类数/primitive2v³；R2104 primitive任一系数6外p幂/23单�
 
 ## 冻结后待根审及正在推进
 
-1. height四次接触67cf74ea/blob79a751eb已根审并入R2106§6；原方程、五精确水平、全部有理/非有理空间和原处迹都付清。继续ab素6两CM种子的非极点双迹平方界，尚未 formal；不把必要增长当绝对。global一般非平方c4负七范数及有限普通探针局限已冻1e394ea592d326a05f52dfaf45d9284d06ed57f8/blobd9e8fbac1047f09cdbf09366dcfad07d7a00cbe0，notes/2026-12-07-the-negative-seven-norm-in-the-original-contact-numerator.md，root待最终全文；须保三七条件。
+1. height四次接触67cf74ea/blob79a751eb已根审并入R2106§6；原方程、五精确水平、全部有理/非有理空间和原处迹都付清。继续ab素6两CM种子的非极点双迹平方界，尚未 formal；不把必要增长当绝对。general负七范数已根审并入R1318§4；未满足三七与范数的真实剩余继续。
 
 2. 固定单项支撑的全有理有效高度已并R2099附录，无Galois的n平方只V条件继续保留。两项支撑同时变化仍需新全局输入。
 
@@ -44,7 +48,7 @@ R2105 c6cube小类数/primitive2v³；R2104 primitive任一系数6外p幂/23单�
 
 4. 原位六次/四次59bb8a4e35c6d79a01f9c741fed79fbc312cd79d/blobaeb8a58643903a67c5b33763d3d0f10f0cf29f23，notes/2026-12-07-primitive-sextic-and-quartic-equations-at-the-same-positive-rational-invariant.md，root待全文/最终刊本阈值。固定d2/3六次、d1/2/3四次全37；d5/6/7各有阈；变化d仍留，不用旧109界。
 
-5. 八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c与单因子666bdc8a0f56a5b868adca656770731ae4ad15c9/blobe648aa2ba0deb1e650418ab6b71ed40d2fe826f1，路径见前档，root待全文。必须先非零一个因子；另一因子/四次S4域中心零≥3不是矛盾。global已否定同奇偶有向交数桥：恒零；同层mod3本原性可因真环类升导子失效，不能绝对消费。新真全实三次F的PS型Std双零/三次基变换三零在独立notes推进，仍需逆向消费者，不把中心零必要增长当排点。七母dacd92cbf8c817a604f56d70307d9c26b9dd9ef7/blob9624d7ff30eac5b11f62bb7ef2d57375be76ae34根全文，Furio–Lombardo1.5/ELMV3.4原页读；七type和原period接口待根核。勿忘此方向、勿先前结论重复登记。
+5. 八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c与单因子666bdc8a0f56a5b868adca656770731ae4ad15c9/blobe648aa2ba0deb1e650418ab6b71ed40d2fe826f1，路径见前档，root待全文。必须先非零一个因子；另一因子/四次S4域中心零≥3不是矛盾。global已否定同奇偶有向交数桥：恒零；同层mod3本原性可因真环类升导子失效，不能绝对消费。新真全实三次F的PS型Std双零/三次基变换三零冻结3268a8accd6c16026862db5c2eae36f22db19057/blob25d51450b3a20ac9974f2651d7de1b92c387ecd0，notes/2026-12-07-rank-three-over-the-original-totally-real-cubic-two-division-field.md，root待全文；仍需L′(g/F)非零逆向消费者，不把必要中心零增长当排点。七母dacd92cbf8c817a604f56d70307d9c26b9dd9ef7/blob9624d7ff30eac5b11f62bb7ef2d57375be76ae34根全文，Furio–Lombardo1.5/ELMV3.4原页读；七type和原period接口待根核。勿忘此方向、勿先前结论重复登记。
 
 ## 持续剩余量词
 
