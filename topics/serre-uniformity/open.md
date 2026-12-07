@@ -6,6 +6,8 @@
 
 ## 当前必须保留的输入
 
+R2082新增真实t−12/双反符号的S近平方整性。p1mod4有理立方：3∤u且u小已迫整，非整v₃J0的变化原D_K必须至少p⁴/log⁸；全部p仅保带sf分母及去p的四次支撑式。u23等表外原分子族任意分母已排充分大p1mod4，其余同余类或大u/v仍开。
+
 R2081新增K=M完整相对Ω的真二号窗口，以及任意k的高L无二标窗口；F=cond(ΩχkNorm)与f=condΩ不可混用。v₂J=4不能走真二号未歧行，但可走其余实际3p源；β=κ±和超窗仍留。L=3无二标及j=0旧窗已去重。
 
 R2080新增原有理立方的两种三歧号：3|D_K或3|d(K₃)时分别使用S=D_K或d(K₃)^(p)。S近平方小窗已迫整，S D_K^{3/2}必须至少p²/log²⁰；两个三号均平或导子超窗仍留，不由下界宣称绝对完成。
@@ -27,7 +29,9 @@ R2074新增变化K裸三平的两种整性窗：F≤p^{3/4−ε}或f≤p^{2/3−
 
 ## 最新正式工具与已完成分支
 
-- **R2081：真二号与满相对三初旋转的剩余窗**：[R2081](results/R2081-the-true-dyadic-sign-and-full-relative-three-primary-rotation.md)。原K=M，Ω=χJ^bρ^{±1}满且非平。两小处野、原二号k在2未歧时，真2-sign测试Θ=ΩχkNorm给实际F三分之四全分母排、整数近线性；二未歧精确等价v₂J≠4。另去二标的真实3p源允许任意k：Ω₃平给f三分之四，Ω₃野且β避κ±给f三分之一，整窗均近线性。后一新增限L≥9，L=3和j=0旧窗不重计；各处只用所选Ω的实际导子。
+- **R2082：双有向符号与原立方分子的四次支撑**：[R2082](results/R2082-directed-cartan-signs-and-fourth-power-support-in-the-original-cube-numerator.md)。原J=t³，六级实际χ_(t−12)ε^i在3平或相应二进正号，及双反实际χ_Bε在3平，各给S近平方迫整及S D_K^{3/2}近平方必要界。t=a/b既约、u=sf|a−12b|、v=sf(a²+12ab+144b²)：p1mod4时真实双反消分母，3∤u且u≤cp²/log⁴迫b=1；非整且v₃J0进一步D_K≫p⁴/log⁸。全p保sf(b)u^(p)v^(p)四次界。整后真二进表排任意分母u23及指定模8族的全部充分大p1mod4，K可任意变；其余大支持仍开。
+
+- **R2081：真二号与满相对三初旋转的剩余窗**：[R2081](results/R2081-the-true-dyadic-sign-and-full-relative-three-primary-rotation.md)。原K=M，Ω=χJ^bρ^{±1}满且非平。两小处野、原二号k在2未歧时，真2-sign测试Θ=ΩχkNorm给实际F四分之三全分母排、整数近线性；二未歧精确等价v₂J≠4。另去二标的真实3p源允许任意k：Ω₃平给f四分之三，Ω₃野且β避κ±给f三分之一，整窗均近线性。后一新增限L≥9，L=3和j=0旧窗不重计；各处只用所选Ω的实际导子。
 
 - **R2080：原有理立方的两个三歧号近平方整性窗**：[R2080](results/R2080-near-square-integrality-and-hecke-multiplicity-for-the-two-ramified-three-signs.md)。原J=t³，3|D_K取S=D_K；原三号L=Q√−3(t²+12t+144)在3歧则取S=|disc L|^(p)。两行各自给S≤c p²/log⁴p迫整、S D_K^{3/2}≫p²/log²⁰p；第一行D_K≫p^{4/5}/log⁸p。真实p/3定向源、有限三型、W3/9交尖核与旧中央零均逐项支付；第二行全程保去p，任意二号及原分母。此前两toric较小窗被本条包含，不重计；大导子仍开。
 

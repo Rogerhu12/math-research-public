@@ -16,20 +16,24 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**尚未完成：全部
 
 ## 最新正式结论
 
-- **R2081：真二号与满相对三初旋转的剩余窗**：[R2081](results/R2081-the-true-dyadic-sign-and-full-relative-three-primary-rotation.md)。原K=M，Ω=χJ^bρ^{±1}满且非平。两小处野、原二号k在2未歧时，真2-sign测试Θ=ΩχkNorm给实际F三分之四全分母排、整数近线性；二未歧精确等价v₂J≠4。另去二标的真实3p源允许任意k：Ω₃平给f三分之四，Ω₃野且β避κ±给f三分之一，整窗均近线性。后一新增限L≥9，L=3和j=0旧窗不重计；各处只用所选Ω的实际导子。
+- **R2082：双有向符号与原立方分子的四次支撑**：[R2082](results/R2082-directed-cartan-signs-and-fourth-power-support-in-the-original-cube-numerator.md)。原J=t³，六级实际χ_(t−12)ε^i在3平或相应二进正号，及双反实际χ_Bε在3平，各给S近平方迫整及S D_K^{3/2}近平方必要界。t=a/b既约、u=sf|a−12b|、v=sf(a²+12ab+144b²)：p1mod4时真实双反消分母，3∤u且u≤cp²/log⁴迫b=1；非整且v₃J0进一步D_K≫p⁴/log⁸。全p保sf(b)u^(p)v^(p)四次界。整后真二进表排任意分母u23及指定模8族的全部充分大p1mod4，K可任意变；其余大支持仍开。
+
+- **R2081已推**72a2fc9a7a3ad906bcf347cefb38181f1dcd15e9，正文逐字回读一致；索引中文3/4误写已本次改“四分之三”，数式及证明不变。
+
+- **R2081：真二号与满相对三初旋转的剩余窗**：[R2081](results/R2081-the-true-dyadic-sign-and-full-relative-three-primary-rotation.md)。原K=M，Ω=χJ^bρ^{±1}满且非平。两小处野、原二号k在2未歧时，真2-sign测试Θ=ΩχkNorm给实际F四分之三全分母排、整数近线性；二未歧精确等价v₂J≠4。另去二标的真实3p源允许任意k：Ω₃平给f四分之三，Ω₃野且β避κ±给f三分之一，整窗均近线性。后一新增限L≥9，L=3和j=0旧窗不重计；各处只用所选Ω的实际导子。
 
 - **R2080：原有理立方的两个三歧号近平方整性窗**：[R2080](results/R2080-near-square-integrality-and-hecke-multiplicity-for-the-two-ramified-three-signs.md)。原J=t³，3|D_K取S=D_K；原三号L=Q√−3(t²+12t+144)在3歧则取S=|disc L|^(p)。两行各自给S≤c p²/log⁴p迫整、S D_K^{3/2}≫p²/log²⁰p；第一行D_K≫p^{4/5}/log⁸p。真实p/3定向源、有限三型、W3/9交尖核与旧中央零均逐项支付；第二行全程保去p，任意二号及原分母。此前两toric较小窗被本条包含，不重计；大导子仍开。
 
 - **R2080已推**070746c0be4501fef3ae8822c85a7193a1ac4cda，全文逐字核；三冻结源de3db/c563/41a强谱合并不重计旧toric窗口。
 - **R2079已推**bab40a13f5d25f98034d6815740af416ddff1289，blobf33e968b4162ffe63c3cc14defcdd3db7cb5089b。K=k₂、2惰、θ₂平或ρ₂野时√D f₂全有理3/4窗已排；两角都野才选Ω消二。实际fΩ小单独只迫整，整数全排使用原裸f₂与旧R1837/2042。
-- **R2078已推**2761802c3ba0009e3cefe2ba50c646c38d790aaa，原二号正谱表D₀D_K^{3/2}近平方，D₂′四/五界。负号行仍留。
+- **R2078已推**2761802c3ba0009e3cefe2ba50c646c38d790aaa，原二号正谱表D₀D_K^{3/2}近平方，D₂′的p^{4/5}界。负号行仍留。
 - R2077满三标Ω₃野β避κ±给f1/3全有理、整数1；R2076满三标Ω₂或Ω₃平给f3/4全有理、近线性仅arch；R2075低低两比较同窗；R2074任意K裸三平F3/4或f2/3整性。R2073完整塔Qab独立不排孤立p，R2072整个Brau–Jones族已绝对排。完整旧量词见逐字档及open/GAPS。
 
 ## 当前原输入与冻结源
 
-1. **下一原六级/双反消费者**：1d5a12e5c1c539e4d0e3a468abaea0fc4718f4c2，notes/2026-12-07-the-two-division-sign-on-the-directed-three-division-curve-of-an-original-rational-cube.md；20fa6e2b08c564b0bb13fc5d2f6307de55729f7d，notes/2026-12-07-the-two-directed-cartan-signs-and-both-factors-of-the-original-cube-numerator.md。两文root已全文独审，R1927/R1940/R15原定理已再次全文读。前者真实χ_(t−12)ε^i的3平或旧正号S近平方整性；后者ω=χ_B ε双反源3平亦付。p1mod4下ω=χ_(−u)消分母，非整且v₃J0迫两个互素分子u,v各≥p²/log⁴，DK≥p⁴/log⁸；u小后整性接真实二进表，排任分母u23族。全p仅ru^(p)v^(p)四次，不误用K识别。
+1. **R2082正式**：1d5a12e5与20fa6e2b合并完整原六级/双反/消费者。root全文独审且重读R1927/R1940/R15；真S近平方整性，p1mod4消分母与D_K四次界、任分母u23族；全p保r与p剥离。下一先登记6e32指定子积，再审height1165e779。
 2. **指定原分子方向**：6e32d041c491fadefadc66c1d82ef0cae24ddfb1，notes/2026-12-07-the-directed-numerator-product-in-the-varying-two-division-rotation-comparison.md，root全文审且height独审。K=k、2惰、θ₂及ρ₂皆野，取在2相消的Ω；其fΩ=3^a A*，A*为正vqJ非3倍中的未相消指定子积。整点D^{5/4}A*>p^{1−ε}，任意分母A*>min(p^{3/4−ε}/√D,p^{1−ε}/D^{5/4})；真同Ω整格/反射Linnik/全源周期均付，原另一方向可无限大。
-3. **原反向素的二次角色**：7169a5fa85566be4e81560c7c86a5b3ff2bc416d，notes/2026-12-07-quadratic-characters-of-the-numerator-primes-that-reverse-the-original-cubic-marking.md，root已取12646字符尚未全文读。height/kummer在核p11的全局bit a=0校准，待新冻结后一起审；不把待核范围先删。
+3. **原反向素与二处全校准**：新1165e779e8434b21251a7b3108ebb562333a8f06，notes/2026-12-07-quadratic-characters-of-the-numerator-primes-that-reverse-the-original-cubic-marking.md，root已取并全文读14278字符，待R2052原接口再审。候选a=0适用于所有K=M,p11mod24原J/分母，不需三进条件；新局部三平窗给指定二次剩余分子子积近线性。FK Th1(i)已root直接读原页；R2052全文已取按§II/III4/IV/V/VI读接口。代理后续v4平方分母全排仍待去重，不提前删。
 4. **双野2,p裸二角**：edb0bc146b9e70e43cc187a6092cf2201f266829，notes/2026-12-07-the-two-ramified-cubic-places-of-the-original-bare-two-division-field.md，root已取25820字符未全文。候选D^{5/6}f>p^{1/3−ε}；R2079已覆盖ρ₂含C3部分，真正新余型只θ₂、θp皆野而ρ₂平。kummer再推相关(β,κ)的Bp有限首槽，未完成不计窗。
 5. Gaussian全惯性a473d0c97993edf7637f97830066e2146dceaa33根待全文；0aec/0b0b只谱机制，旧Gaussian/二歧/整数覆盖不重计。原四旋转单位bloba89a7da5和双原三导子/野三分母3bdd5e21根已核但待去重；d2028398/0fb8bcb4 Baker、8738f3ce、cb70579a两色1728、cb00934c Lehmer待根读，详细路径在旧档。
 
