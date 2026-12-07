@@ -37,7 +37,7 @@ int main(int argc,char**argv){
         points.emplace_back(x,y,z);
     }
     if(!input)throw std::runtime_error("incomplete integer coordinates");
-    Shape shape(points.begin(),points.end(),K::FT(2)*R*R);
+    Shape shape(points.begin(),points.end(),K::FT(2)*K::FT(double(R))*K::FT(double(R)));
     if(shape.dimension()!=3)throw std::runtime_error("source not three dimensional");
     std::array<long,4> f={0,0,0,0};
     Components inside,outside;
