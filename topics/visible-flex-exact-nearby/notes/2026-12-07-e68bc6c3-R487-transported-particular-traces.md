@@ -86,3 +86,16 @@ Both extrema are computed on the same physical metric as the Newton vectors. The
 The derivative costs vanish off the indicated support, and the log-radius primitive may have a constant northern tail. These are global strong metric prices for the original $\eta$ component of the projected true Newton step.
 
 [Directed common-radius calculation](2026-12-07-e68bc6c3-R487-amplitude-weighted-shape-on-the-locked-field.mjs) · [Weighted-curvature receipt](2026-12-07-e68bc6c3-R487-amplitude-weighted-shape-on-the-locked-field-receipt.json)
+
+## Transport of the signed singular directions
+
+The [projected signed-source estimates](2026-12-07-e68bc6c3-R487-signed-source-on-the-two-actual-left-directions.md) give the true full-radial base bounds $2.585952\,10^{-8}$ and $3.398475\,10^{-8}$. The normalized $\eta$ coordinates of those solutions are bounded by $1.981211\,10^{-8}$ and $2.486505\,10^{-8}$, respectively. These bounds include the nodal complement, both actual raw caps and the chosen gauges. Insert these two separate bounds into the transport proof above. With $b$ the full base bound, $d=5.694558\,10^{-7}$ the operator change, $M$ the locked inverse bound, and $s=2.5419791\,10^{-13}$ the residual beyond the three displayed directions, the remaining full-radius correction has norm at most $M(s+db)$. The $\eta$ component of that term is bounded by one sixteenth of its norm. The southern control is multiplied by its actual selected response and error. The physical constant and the frozen auxiliary column have zero $\eta$ component.
+
+| Maximum $j$ | True projected Newton $H^1$ product norm | $|\delta\eta|$ | $\sup|c'_1\delta\eta|/w^2$ | $\sup_{\{k<0\}} |z_{\theta\theta}|/w^2$ |
+|---:|---:|---:|---:|---:|
+| 3 | $3.264217\,10^{-8}$ | $1.602290\,10^{-9}$ | $2.937068\,10^{-6}$ | $1.006066\,10^{-6}$ |
+| 7 | $3.908859\,10^{-8}$ | $1.814232\,10^{-9}$ | $3.325568\,10^{-6}$ | $5.651105\,10^{-6}$ |
+
+The $\theta\theta$ column gives the angular coordinate derivative at every negative latitude. The meridional and mixed derivatives require additional estimates. The full meridional test space and physical $\eta$ normalization are the same on both sides of this transport.
+
+[Directed evaluation](2026-12-07-e68bc6c3-R487-left-singular-particular-at-the-lock.mjs) · [Short receipt](2026-12-07-e68bc6c3-R487-left-singular-particular-at-the-lock-receipt.json)
