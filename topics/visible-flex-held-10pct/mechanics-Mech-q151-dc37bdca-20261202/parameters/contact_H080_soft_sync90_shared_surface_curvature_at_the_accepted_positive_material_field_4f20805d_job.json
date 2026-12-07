@@ -1,0 +1,20 @@
+{
+  "name": "H080-soft-sync90-three-curvature-columns-at-the-shared-surface-peak",
+  "script": "contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.json",
+    "--plan-sha256",
+    "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

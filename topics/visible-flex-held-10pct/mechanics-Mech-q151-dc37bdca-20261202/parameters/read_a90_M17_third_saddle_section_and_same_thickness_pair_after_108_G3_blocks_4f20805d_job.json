@@ -1,0 +1,14 @@
+{
+  "name": "read-a90-M17-third-saddle-section-and-measured-same-thickness-barrier",
+  "script": "read_a90_M17_third_saddle_section_and_same_thickness_pair_after_108_G3_blocks_4f20805d.py",
+  "args": [
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--request",
+    "{task}/parameters/read_a90_M17_third_saddle_section_and_same_thickness_pair_after_108_G3_blocks_4f20805d.json",
+    "--request-sha",
+    "1f976828580a156644fbe2c33bd2a80aea87ef5ae2bc4406abfbe131edc1a778"
+  ]
+}

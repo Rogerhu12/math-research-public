@@ -1,19 +1,53 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "362: read the completed H080 soft-sync90 physical archive once; recover the actual accepted field, original fourteen-step prefix, source and face comparisons after publication failed; zero new equilibria or material integrations.",
+  "purpose": "364: extend only three local curvature components from the stationary H080 soft-sync90 field; independently recover completed a90-M17 and a30-M15 minimum physical archives without recomputing their equilibria.",
   "jobs": [
     {
-      "name": "read-H080-soft-sync90-completed-material-field-from-its-original-archive",
-      "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
+      "name": "H080-soft-sync90-three-curvature-columns-at-the-shared-surface-peak",
+      "script": "contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_sync90_actual_material_field_and_comparisons_after_the_completed_search_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.json",
         "--plan-sha256",
-        "44095ecf30983d0c710c7945c1638fffb7bc29b29c78741b64b2430cf124670a",
+        "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-a90-M17-third-saddle-section-and-measured-same-thickness-barrier",
+      "script": "read_a90_M17_third_saddle_section_and_same_thickness_pair_after_108_G3_blocks_4f20805d.py",
+      "args": [
         "--out",
         "{out}",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--request",
+        "{task}/parameters/read_a90_M17_third_saddle_section_and_same_thickness_pair_after_108_G3_blocks_4f20805d.json",
+        "--request-sha",
+        "1f976828580a156644fbe2c33bd2a80aea87ef5ae2bc4406abfbe131edc1a778"
+      ]
+    },
+    {
+      "name": "read-a30-K81-M15-measured-minimum-and-its-two-material-sources",
+      "script": "read_a30_K81_M15_two_connected_roles_and_same_thickness_signed_barrier_after_the_measured_common_section_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}",
+        "--request",
+        "{task}/parameters/read_a30_K81_M15_minimum_role_after_the_measured_common_negative_section_4f20805d.json",
+        "--request-sha",
+        "6ae30790aa68b77147136a90547bc7a6308525c3ef95855e76f49279fe9424b4"
       ]
     }
   ]
