@@ -145,3 +145,5 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
   read('./2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json'),
   read('./2026-12-07-e68bc6c3-R556-current-two-turns-receipt.json'))));
 }
+
+export {directedR487Metric,sqrtJet};
