@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1296（整 Heegner 比值在整个带标记形变圆盘上的正权和反向权读数）**。原两组奇层整点的关系延至整个带标记形变圆盘。固定代数 Gauss–Manin 初值给两列正权系数，商精确读出 $F(b^{k(p+1)}-1)$。Ax–Schanuel 给每个所需同余类无穷多个非零参考系数，局部极限恢复 $F'(0)$ 与零点阶数。第一壳反向坐标在 $p+1$ 整除权时两原系数都为零。跨素数非消失仍开。[完整证明](results/R1296-the-canonical-and-opposite-weight-readings-of-the-original-integral-heegner-quotient.md)。
+
 - **R1295（第二准典范壳上的两个原 Heegner 系数）**。源曲线的严格 tame 坐标和完整旧投影给首次野分支的两个积分系数。分子的一次系数模 $p$ 恒零，第二个系数等于原整导数、参考首项及弱分歧单位之积。参考首项由固定点 $P_0$ 的椭圆对数读取；第二个系数模 $p$ 非零足以得整个通常主部有限，尚待无穷素数非零。[完整证明](results/R1295-the-two-genuine-heegner-jets-in-the-second-quasi-canonical-shell.md)。
 
 - **R1294（真正立方角导数在经典半斜率投影的读取）**。原四元数角对数经两条真正权一分支及旧 Euler 因子进入近过收敛权二源。归一化的半斜率迫使其在零次滤过并由 Coleman 经典性给出原一阶矩在两根的独立读取。固定 CM 裂分下的无穷素数非零尚开。[完整证明](results/R1294-the-original-cubic-angular-logarithm-in-a-classical-half-slope-projection.md)。
