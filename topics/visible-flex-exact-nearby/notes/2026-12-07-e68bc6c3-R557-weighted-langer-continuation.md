@@ -118,3 +118,33 @@ e183e9ed9bb149906a818849c771933afed4a61d5b3dc0415a0936b91c963f59
 and 14823 bytes. Its 1280 temporary cell records have compact-JSON-plus-LF SHA256
 6c5a58c9d3db29aa349749dbe47eb2e565c147af945fe33fe3a46f81f09c0f21.
 Neither regenerable output is committed. The source, existing immutable inputs, parameter list, formulas and hashes determine all directed bounds. The lower cap prices do not by themselves solve the remaining finite Schur block or the nonlinear all-angle problem.
+
+
+## Disjoint finite spectral annuli
+
+[The annulus source](2026-12-07-e68bc6c3-R557-finite-spectral-annuli.mjs) strengthens the finite-column step without changing the physical collar. For disjoint true Sturm projections E_I partitioning P_<K, write
+\[
+ A_I=P_{\ge J}|D_u|^{1/6}T E_I |R_0(H)|^{1/2}.
+\]
+The full finite radial form is the sum of A_I sign(R0) A_I*, so its norm is at most the sum of the squared column norms. For each interval I apply the preceding derivative recurrence to maxima over that interval, rather than the whole prefix. There is also the full fractional bound
+\[
+ \|A_I\|^2\le
+ (L_{1/3}J^{-1/6})^2\beta^2
+ \max_{j\in I} R_j(1+j^2+v/9)^{1/3}. \tag{4}
+\]
+Indeed 1-partial_x^2 <= (1+v/9)(1+H/9) as nonnegative forms. The power 1/3 preserves the inequality; the previously proved H^(1/3) norm of T and the exterior Fourier cutoff give (4), including the constant Sturm mode.
+
+For each interval take the smaller of (4) and all sixteen derivative bounds. The 28 specified endpoints in the source give 378 possible intervals. A finite dynamic minimization chooses a partition, summing only positive proved upper bounds. The index enclosure still uses 640 closed cells; every actual Sturm mode below K belongs to one partition member, and the unchanged complete infinite tail starts at K>=65536.
+
+The resulting **radial summands**, before adding the other full-cap terms, satisfy:
+
+| J | South radial | North radial |
+|---:|---:|---:|
+| 16384 | .178283783 | 1225.274775462 |
+| 32768 | .121578830 | 386.600018819 |
+| 65536 | .069070513 | 11.263318558 |
+| 131072 | .040656739 | .946045582 |
+
+Thus at J=65536 the unchanged nonradial prices <1.916356374 and <2.137143646 give complete south/north bounds <1.985426887/<13.400462204. The lower northern cut is not substantially improved by this decomposition. The compact annulus output plus LF has SHA256
+3e65242ffca887688b742c69839709dc3c8cc314d25b58e631c5082dbe7187c3.
+Its optimizing partitions, derivative orders and full interval values are printed by the source; no additional numerical output file is stored.
