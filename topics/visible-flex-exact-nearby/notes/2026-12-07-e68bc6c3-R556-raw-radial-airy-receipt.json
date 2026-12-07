@@ -1,0 +1,253 @@
+{
+  "variable": "lambda = nu^(2/3), D0 on the whole current 1/16 positive segment",
+  "finite": [
+    {
+      "side": 0,
+      "meshCells": 1921,
+      "stepLambda": 2,
+      "lastLambda": 8192,
+      "kMax": 0.9966421696770859,
+      "airy": [
+        0.7290111329471258,
+        0.7290111329473259
+      ],
+      "scale": [
+        2.7385149221179033,
+        2.7385149245641354
+      ],
+      "rootShift": [
+        1.1254670252749117,
+        1.125467035522133
+      ],
+      "bands": [
+        {
+          "lambdaFrom": 0,
+          "lambdaTo": 16,
+          "minusAbsolute": 6.261750858141358,
+          "plusAbsolute": 14.928870704586899
+        },
+        {
+          "lambdaFrom": 16,
+          "lambdaTo": 32,
+          "minusAbsolute": 13.817842708648813,
+          "plusAbsolute": 0.5482117949226339
+        },
+        {
+          "lambdaFrom": 32,
+          "lambdaTo": 64,
+          "minusAbsolute": 16.290395013380977,
+          "plusAbsolute": 0
+        },
+        {
+          "lambdaFrom": 64,
+          "lambdaTo": 128,
+          "minusAbsolute": 12.988788740546909,
+          "plusAbsolute": 4.293915573383935
+        },
+        {
+          "lambdaFrom": 128,
+          "lambdaTo": 256,
+          "minusAbsolute": 5.151041691103138,
+          "plusAbsolute": 5.145540462893309
+        },
+        {
+          "lambdaFrom": 256,
+          "lambdaTo": 512,
+          "minusAbsolute": 6.277611315690628,
+          "plusAbsolute": 6.276641852510386
+        },
+        {
+          "lambdaFrom": 512,
+          "lambdaTo": 1024,
+          "minusAbsolute": 8.354376566765145,
+          "plusAbsolute": 8.35506953660353
+        },
+        {
+          "lambdaFrom": 1024,
+          "lambdaTo": 2048,
+          "minusAbsolute": 11.744752855844814,
+          "plusAbsolute": 11.75433722194272
+        },
+        {
+          "lambdaFrom": 2048,
+          "lambdaTo": 4096,
+          "minusAbsolute": 17.1647145060512,
+          "plusAbsolute": 17.19855069018714
+        },
+        {
+          "lambdaFrom": 4096,
+          "lambdaTo": 8192,
+          "minusAbsolute": 27.409914681530537,
+          "plusAbsolute": 27.47535903284096
+        }
+      ]
+    },
+    {
+      "side": 1,
+      "meshCells": 1921,
+      "stepLambda": 2,
+      "lastLambda": 8192,
+      "kMax": 0.07200757013457569,
+      "airy": [
+        0.7290111329471258,
+        0.7290111329473259
+      ],
+      "scale": [
+        1.3149190982249432,
+        1.3149191193696672
+      ],
+      "rootShift": [
+        4.210195061895911,
+        4.2101952711520045
+      ],
+      "bands": [
+        {
+          "lambdaFrom": 0,
+          "lambdaTo": 16,
+          "minusAbsolute": 1.9496007363512295,
+          "plusAbsolute": 11.794805283654524
+        },
+        {
+          "lambdaFrom": 16,
+          "lambdaTo": 32,
+          "minusAbsolute": 5.89603038316694,
+          "plusAbsolute": 0
+        },
+        {
+          "lambdaFrom": 32,
+          "lambdaTo": 64,
+          "minusAbsolute": 5.31288013389862,
+          "plusAbsolute": 13.805653437669829
+        },
+        {
+          "lambdaFrom": 64,
+          "lambdaTo": 128,
+          "minusAbsolute": 0,
+          "plusAbsolute": 42.46422450924263
+        },
+        {
+          "lambdaFrom": 128,
+          "lambdaTo": 256,
+          "minusAbsolute": 0,
+          "plusAbsolute": 76.54866943743929
+        },
+        {
+          "lambdaFrom": 256,
+          "lambdaTo": 512,
+          "minusAbsolute": 0,
+          "plusAbsolute": 82.77891891359677
+        },
+        {
+          "lambdaFrom": 512,
+          "lambdaTo": 1024,
+          "minusAbsolute": 0,
+          "plusAbsolute": 72.44934874232095
+        },
+        {
+          "lambdaFrom": 1024,
+          "lambdaTo": 2048,
+          "minusAbsolute": 4.282504106240407,
+          "plusAbsolute": 24.09401148288462
+        },
+        {
+          "lambdaFrom": 2048,
+          "lambdaTo": 4096,
+          "minusAbsolute": 7.510235912052414,
+          "plusAbsolute": 7.500702884289706
+        },
+        {
+          "lambdaFrom": 4096,
+          "lambdaTo": 8192,
+          "minusAbsolute": 13.050354671197567,
+          "plusAbsolute": 13.062650875811027
+        }
+      ]
+    }
+  ],
+  "tail": [
+    {
+      "side": 0,
+      "impedanceFloorForLambdaFrom128": 1.9399999999999997,
+      "byLambda": [
+        {
+          "lambda": 2048,
+          "X": 2.8042229030298174,
+          "rawAfter": 113.26964713179204,
+          "normalizedIndexAfter": 934.1826567570478
+        },
+        {
+          "lambda": 4096,
+          "X": 5.608445806059635,
+          "rawAfter": 0.0036802452181811706,
+          "normalizedIndexAfter": 0.0429249707250354
+        },
+        {
+          "lambda": 8192,
+          "X": 11.21689161211927,
+          "rawAfter": 0.00020633450003926942,
+          "normalizedIndexAfter": 0.0034034556707508356
+        },
+        {
+          "lambda": 16384,
+          "X": 22.43378322423854,
+          "rawAfter": 0.0001031672487392973,
+          "normalizedIndexAfter": 0.0024066065543889956
+        },
+        {
+          "lambda": 32768,
+          "X": 44.86756644847708,
+          "rawAfter": 0.000051583624211493675,
+          "normalizedIndexAfter": 0.0017017278090389666
+        },
+        {
+          "lambda": 65536,
+          "X": 89.73513289695416,
+          "rawAfter": 0.000025791812085978048,
+          "normalizedIndexAfter": 0.001203303272582877
+        }
+      ]
+    },
+    {
+      "side": 1,
+      "impedanceFloorForLambdaFrom128": 0.9389999999999998,
+      "byLambda": [
+        {
+          "lambda": 2048,
+          "X": 1.3464747012517655,
+          "rawAfter": 2889.640231812895,
+          "normalizedIndexAfter": 49237.746228973716
+        },
+        {
+          "lambda": 4096,
+          "X": 2.692949402503531,
+          "rawAfter": 154.82854582105116,
+          "normalizedIndexAfter": 3730.95854044958
+        },
+        {
+          "lambda": 8192,
+          "X": 5.385898805007062,
+          "rawAfter": 0.014850778310636687,
+          "normalizedIndexAfter": 0.506096811438098
+        },
+        {
+          "lambda": 16384,
+          "X": 10.771797610014124,
+          "rawAfter": 0.003038964678924271,
+          "normalizedIndexAfter": 0.14646202562751873
+        },
+        {
+          "lambda": 32768,
+          "X": 21.543595220028248,
+          "rawAfter": 0.0015194820525882243,
+          "normalizedIndexAfter": 0.10356427195489494
+        },
+        {
+          "lambda": 65536,
+          "X": 43.087190440056496,
+          "rawAfter": 0.0007597409905626644,
+          "normalizedIndexAfter": 0.07323099554382037
+        }
+      ]
+    }
+  ]
+}
