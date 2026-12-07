@@ -47,3 +47,9 @@ R2109成功e995a8b9d0559d44f85be236b1862c644a27e15d/blobd241003fb3e77d4ac0af9558
 - **R2108应用补充：同一分母的两二次符号**：[同一R2108 §5](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。J=−432(u²−v²)²/(uv)²，u,v正互素且素于6；原全部p5mod12的实际全层P₅同时迫u/v≡χ₋₄(uv)=χ₋₃(uv)，故χ₁₂(uv)=−1时该支全空。任p₀5mod12>37，任大r5、s11mod12且两者−1modp₀，u=rᵖ⁰、v=sᵖ⁰给全部p>37满像原族，两极点皆惰M；可另令两接触各有任大素估值二，使R2106两幂条件均不适用。R2051旧高斯原则不重记；χ₁₂=+1和一般p11余支仍留。
 
 冻结5b6bc577229b0d893f00dc8ce12a65e90a72b08d/blobce1c04c7f8a81c31ed920b452628f1e519277034逐字根读。root独核整层内陪集饱和、四次扭的比值号、(u+iv)/(1+i)的强制单位相位、同一Tate号及CRT简单根；kummer另独核。保留R2108旧正文blobbed8f577d12ac7ba3dc0b58a6df78d586f0de56b逐字，追加§5。无新增原p扫描，未纳有限CM逼近或泛称全部局地兼容。R1318七范数已成功f71bae5efa110ba5eded156ecd096230488239db/blobbe53a2a63cb6d1cf2255741b67da40664263e34f；H压缩前全文归档，当前双pull收据不变。
+
+## 2026-12-07 — R2110原正J本原六次与四次消费者
+
+- **R2110**：[同一正有理J的本原六次/四次方程](results/R2110-sextic-and-quartic-equations-for-the-same-positive-rational-invariant.md)。0<J<1728；原[k]=[−3n]且m/(27d)六次，或原(1728n−m)/108四次，严格给x²+dy⁶=Bᵖ或v⁴+du²=Bᵖ，互素、B素6p，原K仅i/M并付准确二表。两式d1/2/3全p37；其余固定d明确阈值和两条含准确类数条件的渐近行已付。六次偶d且n平方给d≫εp^(1−ε)，K=M且B立方给p²≪d log⁵(3d)。同一J，无反射异常性假设；d任变及表外/阈值内输入继续。
+
+冻结59bb8a4e35c6d79a01f9c741fed79fbc312cd79d/blobaeb8a58643903a67c5b33763d3d0f10f0cf29f23根全文及归约独核。PVT最终Th5.2及7/8两表、GMP小d§3.2与Th3.4–3.8、GMP2025最终Th3.23/3.24、BEN1、Koutsianas1均根直接读；d5的499采用六次证明加更新large-image，正文说明打印y⁵误植，未把五次定理偷换。2025六次正文classnumber素6条件全部保留；Th3.23定位修为刊本1917。原R2093和R2040正文直接读，平方分母的bare f₂与立方B的AB各付自己条件；旧d1覆盖不重登记。R2108两号已成功062da68739d26821847040999a7216e480ba0bf3/blobb736033c5e49a2b8356fa3979a31c7d45434db27，逐字回读。

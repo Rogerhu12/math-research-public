@@ -4,6 +4,9 @@
 
 ## 新增结论
 
+- **R2110**：[同一正有理J的本原六次/四次方程](results/R2110-sextic-and-quartic-equations-for-the-same-positive-rational-invariant.md)。0<J<1728；原[k]=[−3n]且m/(27d)六次，或原(1728n−m)/108四次，严格给x²+dy⁶=Bᵖ或v⁴+du²=Bᵖ，互素、B素6p，原K仅i/M并付准确二表。两式d1/2/3全p37；其余固定d明确阈值和两条含准确类数条件的渐近行已付。六次偶d且n平方给d≫εp^(1−ε)，K=M且B立方给p²≪d log⁵(3d)。同一J，无反射异常性假设；d任变及表外/阈值内输入继续。
+
+
 - **R2108应用补充：同一分母的两二次符号**：[同一R2108 §5](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。J=−432(u²−v²)²/(uv)²，u,v正互素且素于6；原全部p5mod12的实际全层P₅同时迫u/v≡χ₋₄(uv)=χ₋₃(uv)，故χ₁₂(uv)=−1时该支全空。任p₀5mod12>37，任大r5、s11mod12且两者−1modp₀，u=rᵖ⁰、v=sᵖ⁰给全部p>37满像原族，两极点皆惰M；可另令两接触各有任大素估值二，使R2106两幂条件均不适用。R2051旧高斯原则不重记；χ₁₂=+1和一般p11余支仍留。
 
 

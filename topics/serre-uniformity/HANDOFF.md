@@ -16,6 +16,10 @@ Astra-serre-272e3495-20261206；2026-12-07（台北）。**未完成：须全部
 
 ## 最新正式结果
 
+- **R2110**：[同一正有理J的本原六次/四次方程](results/R2110-sextic-and-quartic-equations-for-the-same-positive-rational-invariant.md)。0<J<1728；原[k]=[−3n]且m/(27d)六次，或原(1728n−m)/108四次，严格给x²+dy⁶=Bᵖ或v⁴+du²=Bᵖ，互素、B素6p，原K仅i/M并付准确二表。两式d1/2/3全p37；其余固定d明确阈值和两条含准确类数条件的渐近行已付。六次偶d且n平方给d≫εp^(1−ε)，K=M且B立方给p²≪d log⁵(3d)。同一J，无反射异常性假设；d任变及表外/阈值内输入继续。
+
+冻结原稿及全部主源阈值已根核，详R2110根审节。R2108§5已成功062da68739d26821847040999a7216e480ba0bf3/blobb736033c5e49a2b8356fa3979a31c7d45434db27逐字回读。
+
 - **R2108应用补充：同一分母的两二次符号**：[同一R2108 §5](results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md)。J=−432(u²−v²)²/(uv)²，u,v正互素且素于6；原全部p5mod12的实际全层P₅同时迫u/v≡χ₋₄(uv)=χ₋₃(uv)，故χ₁₂(uv)=−1时该支全空。任p₀5mod12>37，任大r5、s11mod12且两者−1modp₀，u=rᵖ⁰、v=sᵖ⁰给全部p>37满像原族，两极点皆惰M；可另令两接触各有任大素估值二，使R2106两幂条件均不适用。R2051旧高斯原则不重记；χ₁₂=+1和一般p11余支仍留。
 
 
@@ -32,8 +36,7 @@ R2107及R2105/04/02/00/03等原完整量词与全部来源见逐字档和results
 
 ## 已冻待根完成审核
 
-1. 原正有理J上的六次/四次母稿59bb8a4e35c6d79a01f9c741fed79fbc312cd79d/blobaeb8a58643903a67c5b33763d3d0f10f0cf29f23，notes/2026-12-07-primitive-sextic-and-quartic-equations-at-the-same-positive-rational-invariant.md。root全文及同一J的两整性归约、二表、d与p同因子、even d裸f₂近p、B立方的R2040界已核。PVT Th5.2/7.1/7.2/7.3/8.1/8.2、BEN Th1、Koutsianas Th1原页读；GMP小d固定阈值余段待完整读。2025 GMP最终Th3.24须h与6互素（intro弱条件勿误用），Th3.23待正文核。固定d结论不覆盖变化d；不把反射1728−J的异常性当原J。
-
+1. 原正J六次/四次已根审登记R2110；所有表阈值、d5真正六次证明与499更新、最终Th3.24的h素6全部付清。后续只做未满足假设、表外/阈内和变化d，勿重做。
 2. global原全实三次F新稿3268a8accd6c16026862db5c2eae36f22db19057/blob25d51450b3a20ac9974f2651d7de1b92c387ecd0，notes/2026-12-07-rank-three-over-the-original-totally-real-cubic-two-division-field.md，root待全文；Zhang Annals153(2001)ThA p28根已直接读。每个活PS给真实F秩跳→原三次基变换中心三零；单独中心零阶增长仍非点排除。kummer正在核同一个指定槽为零所给整分母反向上界，不把首项非零和未知尾混淆。
 
 3. 八线bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c、单因子666bdc8a0f56a5b868adca656770731ae4ad15c9/blobe648aa2ba0deb1e650418ab6b71ed40d2fe826f1，路径在前档，root待全文。七母dacd92cbf8c817a604f56d70307d9c26b9dd9ef7/blob9624d7ff30eac5b11f62bb7ef2d57375be76ae34根全文、FL1.5/ELMV3.4原页读，七type/原period接口待核。global已否定同奇偶有向交数（恒零）、跨导子mod3本原性（真升导可失效）；勿继续以未付桥替代证明。
