@@ -157,3 +157,7 @@ M17在h=.00218 mm的井已受理：C=7.89642429946 mm，G5能量7.70729828552×1
 H6固定自由80°原307作业146297246853计算失败、归档成功、发布失败。只读取官方5864203字节档16029060628，SHA `641240de0c89424eaca4f8bab7082d8e2ab1008ad6925b096c69ccc45ad13baf`，最后受理场与各试场4436块游标分列，原入场余力2.001394×10⁻⁵不冒充新终态。[纯读作业](parameters/read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d_job.json)。
 
 第99次实际双仓pull完成于2026-12-07 04:38:57.716383／04:39:04.050342 UTC，根及课题README均未变。[原1548字节记录](results/runs/47601112973/extension-48-rules-refresh/output/rules.json) SHA `ff66bf41c34b197c24aee7c197b0d3f1ee087e0d117cef516eb2a5c0107ea166`。五份历史索引的320个分段，已从共用原文链接、行号和SHA逐字反向还原旧索引；完整原科学文档仍在原固定提交。
+
+### 0.2 mm固定同步270°及同母场两邻点
+
+323的60962字节实场与原37904字节罚参数对照已逐字段重放为[三点小表](results/source_receipts/H020_fixed_sync_measured_270_and_its_loading_and_unloading_neighbors_4f20805d.json)，新主圈控制数为零。270°／275°加载／265°局卸每指约.336253／.349174／.349174 N，合矩近零／−.002435961／+.002435963 N·m；材料源与面网通过。原罚128→256的手力／面峰通过，接触面积／罚能／穿透未过；近零矩仅报告绝对差。粗圈同角与细局部场仍有显著混合差，局卸265°不当作从360°完整返回。[报告中的三点范围](notes/held_and_free_shell_final_comparisons_4f20805d.md)。
