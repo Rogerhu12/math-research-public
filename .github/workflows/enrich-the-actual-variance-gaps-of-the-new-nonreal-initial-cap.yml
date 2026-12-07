@@ -1,0 +1,93 @@
+name: Fill the actual active center gaps of the changed nonreal initial cap
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/enrich-the-actual-variance-gaps-of-the-new-nonreal-initial-cap.yml'
+      - 'topics/visible-flex-new-mechanism/computations/registered-active-cell-enrichment-of-the-six-changed-nonreal-neighborhoods-20261207.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  entire:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 240
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/registered-active-cell-enrichment-of-the-six-changed-nonreal-neighborhoods-20261207.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_fill_the_actual_active_center_variance_gaps_of_the_modified_nonreal_cap_while_retaining_the_five_protected_inside_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r940_stream_complete_query_packets_before_emitting_their_original_nonreal_primal_dual_projection_results.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_install_the_entire_continuous_nonreal_hard_disk_in_the_lengthened_initial_cap_and_quantify_its_smooth_collar.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_unequal_inside_and_outside_radius_envelope_and_its_regular_boundary.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_continuous_native_and_discrete_free_center_families_separately_in_every_asymmetric_level_cube.cpp
+            /topics/visible-flex-new-mechanism/computations/registered-active-cell-enrichment-of-the-six-changed-nonreal-neighborhoods-20261207.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the exact array and interpolation dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+      - name: Build the registered directed level kernel at the two new budgets
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install libcgal-dev libeigen3-dev
+          python - <<'PY'
+          from pathlib import Path
+          import os
+          t=(Path(os.environ["PROJECT"])/"scripts/r940_bound_the_continuous_native_and_discrete_free_center_families_separately_in_every_asymmetric_level_cube.cpp").read_text()
+          for a,b in [("817*Q/1000+1","817*Q/1000+1"),("815*Q/1000+1","815*Q/1000+1"),("c.depth<16&&visited+queue.size()<5600000","c.depth<16&&visited+queue.size()<4300000")]:
+              assert t.count(a)==1
+              t=t.replace(a,b)
+          Path("registered-continuous-budget.cpp").write_text(t)
+          PY
+          clang++ -std=c++17 -O2 -DNDEBUG -I/usr/include/eigen3 -I"$PROJECT/scripts" registered-continuous-budget.cpp -lgmp -lmpfr -o wells-directed
+          clang++ -std=c++17 -O2 -DNDEBUG -I/usr/include/eigen3 "$PROJECT/scripts/r940_stream_complete_query_packets_before_emitting_their_original_nonreal_primal_dual_projection_results.cpp" -lgmp -lmpfr -o continuous-oracle
+      - name: Restore the exact prior physics archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/16051294337/zip >changed.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16032744711/zip >bank.zip
+      - name: Rebuild the true free center family and enclose the new entire zero level
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=project/os.environ['CFG'];raw=cfg.read_bytes();c=json.loads(raw)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='0eb2abb686295a2c03bf93aafc9219c3600b8eb7'
+          for path,sha in {c['source_script']:c['source_git_blob'],**c['dependency_blobs']}.items():
+              data=(project/path).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
+              if path.endswith('.py'):compile(data,path,'exec')
+          s=project/c['source_script'];out=Path('result');out.mkdir()
+          sys.path.insert(0,str(s.parent));sys.argv=[str(s),str(cfg),str(Path(os.environ['RUNNER_TEMP'])/'registered'),str(out)]
+          start=time.perf_counter_ns();rec=dict(source_blob=c['source_git_blob'],config_sha256=hashlib.sha256(raw).hexdigest(),trigger=os.environ['GITHUB_SHA'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],run=os.environ['GITHUB_RUN_ID'])
+          try:
+              runpy.run_path(str(s),run_name='__main__');rec['status']='completed'
+          except BaseException as error:
+              rec.update(status='partial',error=repr(error));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-start
+              p=out/'summary.json'
+              if p.exists():rec['summary_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n');print('REGISTERED_FULL_SPACE_RETURN receipt',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: enriched-actual-nonreal-continuous-cap-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 7
+          if-no-files-found: warn
