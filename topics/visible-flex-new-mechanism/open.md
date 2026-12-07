@@ -52,13 +52,13 @@
 
 [九时独立物理测量](results/R940-two-independent-physical-layouts-price-the-registered-metric-and-area-moments-of-the-complete-period-controlled-torus.md)在已证同模母体首末测得 $|Z_{11}|$ 差0.009497，数值超过异标必要窗。[转弯半径与真侧长联立的新物](results/R940-all-spine-radii-in-the-marked-period-search-have-a-global-reach-margin-and-the-independent-Dirichlet-fields-narrow-the-period-brackets.md)在整个 $2.106\le B\le2.151$ 参数窗有全域 reach>0.9940391366，规定初径<9.933470010，末径>10.0099567935。九时低阶周期根的末半弦变化3.109306、真实Gram谱0.06068至18.8762。在五个相位上，七次调和试场从两侧夹住同模半径；整相位有向求积仍欠。下一实体改变平筒以外的三维核心，同时求奇次面积模式与周期。另一组[五次真实环境场凸优化](notes/2026-12-07-five-strictly-convex-world-directions-move-the-whole-rolling-torus-with-all-current-geometry-rows.md)将独立半对数峰从1.522680降至1.492720，收末后的连续厚度尚欠。
 
-## D cap　移动鞍片穿过完整圆角的共度量材料带
+## D cap　两块完整隔板和具有共同球核的移动鞍面
 
-[整个正宽材料带](results/R940-a-plane-quadrant-carries-an-entire-positive-width-material-band-from-a-bending-saddle-across-a-rounding-and-onto-a-spherical-cap.md)从弯曲鞍片跨过平面接头与完整圆角，抵达固定球帽。带内各时刻逐材等距。原完整闭初形有一条长度小于 $1.66$ 的路径，终态同一对材料点的弦长超过 $4.04$，因此该初度量不能用于这段运动。
+[同一正宽材料带](results/R940-a-plane-quadrant-carries-an-entire-positive-width-material-band-from-a-bending-saddle-across-a-rounding-and-onto-a-spherical-cap.md)从鞍片经静平面、真圆角抵达球帽。原宽端 $.84$ 进入一个真实硬球。改用 $s\le.755$ 的宽带加到 $.806$ 的窄接头后，[所有真实跨件双号球](results/R940-the-shorter-wide-saddle-and-its-narrow-material-throat-pass-every-ordered-cross-ball-test-against-the-entire-fixed-receiver.md)已严格通过。
 
-[新的斜截面与第一块内球隔板](results/R940-an-entire-oblique-interior-disk-forces-a-four-unit-initial-intrinsic-distance-between-the-material-marks-of-a-mounted-saddle-and-spherical-cap.md)把同一对标记的所有初始表面路径约束在 $4.055$ 以上。全初硬外球心距隔板中心盘均超过 $.9801$，规定内球凸包直径小于 $4.79$。有限壳的计算厚度从 $.313225$ 升至 $.418187$，仍低于所需的 $.476710$。原宽条伸至 $s=.84$ 时进入圆角的一个普通切球，正在全时验证改成 $s\le.755$ 的宽主条和 $s=.73$ 至 $.806$ 的窄接头。第二个球弧标的最大弦位于中间时相，新的完整截面按 $3.666$ 计价。两个窗口的全部交叉切球、完整柔性补盘及其固定度量仍需逐项落实。
+[全部硬中心和两个截面在完整运动星体内](results/R940-all-hard-and-interior-separator-capsules-of-the-moving-saddle-share-one-complete-radius-49-star-body.md)。固定 $O_2=(.08,-1.965,.525)$，所有从 $O_2$ 到硬内心、首块整盘及新91心的整段距硬外心至少 $.98$。它们的 $.49$ 偏置是完整径向球，初径不超过 $4.820$，两对指定材料点的全部初始路径分别至少 $4.055$ 和 $3.666$。三组最后的窄口有向检查已完成。原[340心另一闭体](notes/2026-12-07-full-saddle-body-with-340-interior-sites-and-its-failed-free-thickness.md)虽为一球，七次整域计算的半径仅 $.126595$，已经退出。新 $O_2$ 体的全自由外法管仍欠，正在整三维格上验证所有允许中心的最大星体，并分别保存里外包及外滚动球证书。
 
-[最短测地在截面处的连续切向](results/R940-the-continuous-tangent-of-a-shortest-geodesic-improves-an-interior-path-separator-on-the-mounted-saddle.md)同时给出两端和折点的转角代价。保留的鞍片中心是高斯曲率的严格局部极小点，其无向平均曲率随末段时间严格变化，因此任意固定闭初像仅有至多可数个全等时刻。此前[完整圆柱扇区](results/R940-a-parabolic-sector-moves-the-receiving-boundary-of-the-whole-spherical-cap-through-a-finite-angle-with-the-hard-metric-fixed.md)是独立的完整几何结果。
+[内禀曲率坐标](results/R940-two-independent-intrinsic-curvature-invariants-fix-the-continuous-identity-registration-of-the-moving-saddle.md)固定该真实硬带上连续的精确等距身份分支。整个补域的固定度量、持续精化和实际 $C^2$ 全法管仍未获得。
 
 ## 共同完成门
 
