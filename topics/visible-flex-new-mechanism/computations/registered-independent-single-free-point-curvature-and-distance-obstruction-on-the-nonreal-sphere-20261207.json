@@ -1,0 +1,29 @@
+{
+  "source_script": "scripts/r940_verify_a_single_free_point_obstruction_on_the_fixed_nonreal_sphere_by_exact_three_dimensional_box_certificates.py",
+  "source_git_blob": "b442489e76e92090377d135d04cad21ccafdfb87",
+  "dependency_blobs": {},
+  "transfer": [
+    3121923,
+    "fa98b97e55e6edbc9ea33d0dea19e0ba57cbff6595688d8db25eb5c96a70cd4d"
+  ],
+  "prior": [
+    638990,
+    "883e84c9b724a3bd36491ab1c2f142dd0d9ad897ad674c45ff1773ff8d544875"
+  ],
+  "bank": [
+    5739680,
+    "44f86b9686c6b5c436cda11dd20b446a49190809d08dd4ddb5f0059ec9e9515f"
+  ],
+  "distance": [
+    63879941,
+    "bddbef743eabb385e837947b58ec26ed56163c78709ce15341910711ef6caaf8"
+  ],
+  "labels": [
+    80,
+    81,
+    90,
+    117,
+    121,
+    156
+  ]
+}
