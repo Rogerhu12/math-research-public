@@ -1,0 +1,200 @@
+{
+  "schema": "q151-source-bound-engineering-launch-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 309,
+  "previous_execution": {
+    "run": 47718558560,
+    "source_commit": "2e6dab1e18b163132931f8ba4cb60a41686c9c55"
+  },
+  "accepted_document_publication": "d03f0db09e64bbde1ea4de631b7a6a13fc3a5400",
+  "rule_round": 90,
+  "held_controls": 595,
+  "additional_fixed_controls_closed": 21,
+  "additional_primary_quantities_closed": 126,
+  "free30_3999_comparison_closed": true,
+  "source_files": [
+    {
+      "path": "scripts/contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.py",
+      "bytes": 8608,
+      "sha256": "745020640f011fd7c837019dd2344d4930b8d535ade146593bf63b1a0c16e9c1",
+      "git_blob": "4021ae507742c525e9c624fd155949c957a81fbc",
+      "source_commit": "9ecd9e8b1b4ab673f8b3b54957e3185835e36f98"
+    },
+    {
+      "path": "parameters/contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.json",
+      "bytes": 1646,
+      "sha256": "231c1b3dfd5458a575b8b9150c8c28a0ddfb2eb7be813265ab7e85262b332026",
+      "git_blob": "5c83ce3385e0ba83d5417514c279a7d28852ca04",
+      "source_commit": "9ecd9e8b1b4ab673f8b3b54957e3185835e36f98"
+    },
+    {
+      "path": "parameters/contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d_job.json",
+      "bytes": 590,
+      "sha256": "7d81eb970c47ddd5f282807871b74314dbe799671683d57db4f743ee8a0f1ea6",
+      "git_blob": "91476628ccb851def371b0cbd61459b91dbd444a",
+      "source_commit": "9ecd9e8b1b4ab673f8b3b54957e3185835e36f98"
+    },
+    {
+      "path": "results/source_receipts/contact_H040_fixed_free75_308_complete_positive_material_sources_original_archive_manifest_4f20805d.json",
+      "bytes": 7470,
+      "sha256": "168a3783790b621cf9795f7272f6c461a086d9058628ee7c5e8ae2938b87581c",
+      "git_blob": "adeaef1344a858947a7fa06892f682ef7d3c94e3",
+      "source_commit": "9ecd9e8b1b4ab673f8b3b54957e3185835e36f98"
+    },
+    {
+      "path": "RUN_LOG.md",
+      "bytes": 41876,
+      "sha256": "10225fab3c4a8cc7f76b2653d5df78368a312bc4737252e5e93c00f93866f170",
+      "git_blob": "fe518223ee21e8c028852d9a1a869352bae64d11",
+      "source_commit": "b15e925f6a55456bc579aeca97815f729b327575"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 42561,
+      "sha256": "52bde411d5060c6f602720f352a922066cef5baf1951388b380c947a1edfe818",
+      "git_blob": "cd4e59e90c13381c2fcd8d6d2fc35c1d08176db6",
+      "source_commit": "b15e925f6a55456bc579aeca97815f729b327575"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 913,
+      "sha256": "11b1db61ea4d6d0ba02d3fffbe159e9623e0dcd1fbf6beaf3b737271ce478cd5",
+      "git_blob": "1c12f1f28d779fa221c3a64540d457fe94494d15",
+      "source_commit": "b15e925f6a55456bc579aeca97815f729b327575"
+    },
+    {
+      "path": "scripts/contact_H040_fixed_free75_positive_material_sources_on_the_registered_numerical_dispatch_4f20805d.py",
+      "bytes": 3064,
+      "sha256": "1a1f7f24a244bbf3cb3f8b9e5aaf7f52ea2b5b4d8c7ad96f7bfb1e6cd542c876",
+      "git_blob": "2196a084a2fa1d10cca1446ce0d5eca255999297",
+      "source_commit": "f007ef38d138fda743bdc4766463c731218796ef"
+    },
+    {
+      "path": "scripts/contact_positive_two_dimensional_material_quadrature_on_local_shoulder_windows_4f20805d.py",
+      "bytes": 9602,
+      "sha256": "ddbf3d11708d1198ed9873b40fd5e3705af23bb41cf28c72e5937fb3f20d632b",
+      "git_blob": "ce7d96a8baa981dd01b8b8ec169a24fe2dd81b8c",
+      "source_commit": "95f4f6c8718a17291344b38fb5e3d7ae85a6075d"
+    },
+    {
+      "path": "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "bytes": 20129,
+      "sha256": "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed",
+      "git_blob": "3c6e47afff60496dd2f8ea36e3785a995e5a33a3",
+      "source_commit": "95f4f6c8718a17291344b38fb5e3d7ae85a6075d"
+    }
+  ],
+  "execution": {
+    "master": {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 913,
+      "sha256": "11b1db61ea4d6d0ba02d3fffbe159e9623e0dcd1fbf6beaf3b737271ce478cd5",
+      "git_blob": "1c12f1f28d779fa221c3a64540d457fe94494d15",
+      "source_commit": "b15e925f6a55456bc579aeca97815f729b327575"
+    },
+    "jobs": [
+      "H040-fixed-free75-correct-the-measured-positive-material-force"
+    ],
+    "existing_case_name_limit": 80
+  },
+  "actual_start": {
+    "result": {
+      "path": "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/output/positive_material_rules_and_measured_held_field.json",
+      "bytes": 17240,
+      "sha256": "456ac70496b8ed3c3301e1aa9224772eae515aed1eb1fc7acb67a8f3e2b11004",
+      "git_blob": "6a6361608be293024d1bf10afadee5ee4d7e4383",
+      "source_commit": "173d7359de84b013c899374315315ef51b35e552"
+    },
+    "dispatch": {
+      "path": "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/output/actual_75_material_frame_dispatch.json",
+      "bytes": 389,
+      "sha256": "f0b51ac9ff33fe1a4872fec38dfc2d3c528122984c65f94948478ab119bf217f",
+      "git_blob": "dea733b2047fe16a816534d943fec358d135829c",
+      "source_commit": "173d7359de84b013c899374315315ef51b35e552"
+    },
+    "old_manifest": {
+      "path": "results/runs/47718558560/extension-1-H040-fixed-free75-positive-material-sources-with-registered-native-dispatch/run.json",
+      "bytes": 7470,
+      "sha256": "168a3783790b621cf9795f7272f6c461a086d9058628ee7c5e8ae2938b87581c",
+      "git_blob": "adeaef1344a858947a7fa06892f682ef7d3c94e3",
+      "source_commit": "173d7359de84b013c899374315315ef51b35e552"
+    },
+    "stable_verbatim_manifest": {
+      "path": "results/source_receipts/contact_H040_fixed_free75_308_complete_positive_material_sources_original_archive_manifest_4f20805d.json",
+      "bytes": 7470,
+      "sha256": "168a3783790b621cf9795f7272f6c461a086d9058628ee7c5e8ae2938b87581c",
+      "git_blob": "adeaef1344a858947a7fa06892f682ef7d3c94e3",
+      "source_commit": "9ecd9e8b1b4ab673f8b3b54957e3185835e36f98"
+    },
+    "original_sha256_unchanged": true,
+    "run": 47718558560,
+    "job": 146300584560,
+    "physical_coordinates": 1830,
+    "allowed_directions": 1824,
+    "control_degree": 75,
+    "h_mm": 0.4,
+    "gap": "fixed",
+    "other_pole_yaw": "free",
+    "x_sha256": "158c447b61e47c6b6671f102f2939497db3cefb2ab95bd5571bd6d77afa8a93c",
+    "material_orders": [
+      4,
+      8
+    ],
+    "independent_radial_orders": [
+      3,
+      5
+    ],
+    "actual_G5_order8_projected_inf": 0.0012423719841065698,
+    "positive_rules_all_nonstationary": true,
+    "restored_initial_members": 12,
+    "new_initial_integrations": 0
+  },
+  "correction_scope": {
+    "same_original_support": true,
+    "same_original_material_field": true,
+    "same_1830_by_1824_displacement_space": true,
+    "same_mean_pose_constraints": true,
+    "same_original_10mm_finger_geometry": true,
+    "new_path_controls": 0,
+    "real_trial_potential_and_gradient": true,
+    "original_armijo_criterion": true,
+    "final_sources_and_face_grids_measured": true,
+    "source_stationarity_not_inferred_from_energy": true
+  },
+  "numerical_limits": {
+    "stationarity": 0.00002,
+    "adjacent_relative": 0.02,
+    "job_completion_is_not_numerical_acceptance": true
+  },
+  "protections": {
+    "report_original_prefix_bytes": 60820,
+    "report_original_tail_bytes": 4754,
+    "current_images": 23,
+    "ordinary_text_byte_limit": 100000,
+    "engineering_current_tree_byte_limit": 200000000,
+    "topic_readme_queue_and_research_sessions_untouched": true
+  },
+  "rules": {
+    "original": {
+      "path": "results/source_receipts/rules_refresh_round90_original_4f20805d.json",
+      "bytes": 1548,
+      "sha256": "3edc450d8e8c66dd11d2492bd5c5fe9687882e7f83a4588768b7a4ece2c5f2c0",
+      "git_blob": "ee9e22ef50dcca533b2c74ea79e83a2ff3cd15d5",
+      "source_commit": "d7fa79dc5aaaaff80f4460fd614c3d1243374c51"
+    },
+    "artifact": {
+      "path": "results/source_receipts/rules_refresh_round90_artifact_4f20805d.json",
+      "bytes": 2591,
+      "sha256": "a4a4668a255669f1d32a9a018f71131f54dd3d9624426f3893af6c4f4c977a20",
+      "git_blob": "3ef70983f413f59c38bf20bec6aa97844e29661b",
+      "source_commit": "d7fa79dc5aaaaff80f4460fd614c3d1243374c51"
+    },
+    "all_readmes_unchanged": true
+  },
+  "source_review": {
+    "root_whole_read_four_files": true,
+    "independent_reviewer": "amplitude_radial",
+    "original_profile_before_first_numpy": true,
+    "stable_manifest_preserves_original_bytes": true
+  }
+}

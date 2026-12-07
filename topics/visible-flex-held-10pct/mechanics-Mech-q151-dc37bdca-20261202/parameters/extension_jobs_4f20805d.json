@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "308: restore the original numerical dispatch for the existing H040 free75 check; resolve the measured H080 free50 material-source difference within the retained 1869 directions.",
+  "purpose": "309: correct the measured nonstationary positive material force at the retained H040 fixed/free 75-degree field, reusing all completed initial material integrals.",
   "jobs": [
     {
-      "name": "H040-fixed-free75-positive-material-sources-with-registered-native-dispatch",
-      "script": "contact_H040_fixed_free75_positive_material_sources_on_the_registered_numerical_dispatch_4f20805d.py",
+      "name": "H040-fixed-free75-correct-the-measured-positive-material-force",
+      "script": "contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/H040_fixed_free75_positive_material_subdomains_at_the_measured_field_4f20805d.json",
-        "--plan-sha256",
-        "312c1f63e711209165bb462218995b6c4644a5f469335a5ccf79fe5ec7e2094d",
+        "--request",
+        "{task}/parameters/contact_H040_fixed_free75_from_complete_positive_source_forces_and_rectangle_integrals_4f20805d.json",
+        "--request-sha",
+        "231c1b3dfd5458a575b8b9150c8c28a0ddfb2eb7be813265ab7e85262b332026",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -20,26 +20,6 @@
         "4",
         "--minutes",
         "270"
-      ]
-    },
-    {
-      "name": "H080-fixed-free50-positive-shoulder-sources-at-measured-1869-field",
-      "script": "contact_H080_fixed_free50_positive_shoulder_sources_at_its_measured_1024_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H080_fixed_free50_positive_shoulder_sources_at_its_measured_1024_field_4f20805d.json",
-        "--plan-sha256",
-        "58f90b6953273d74da50f29a519c49d09ade0a5659dfbc81036ae287850d0851",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "268",
-        "--tile-rings",
-        "4"
       ]
     }
   ]
