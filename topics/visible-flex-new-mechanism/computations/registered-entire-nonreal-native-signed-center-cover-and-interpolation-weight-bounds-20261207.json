@@ -1,0 +1,13 @@
+{
+  "source_script": "scripts/r940_enclose_every_world_position_normal_and_signed_center_of_the_actual_twisted_donor_by_midpoint_frame_transport.py",
+  "source_git_blob": "d4fff5549268e83a0dea1a19a9a166701348b466",
+  "dependency_blobs": {
+    "scripts/r940_enclose_the_exact_nonreal_donor_radial_flow_and_its_sixty_four_physical_boundary_marks_against_all_spatial_rigid_motions.py": "8e05b59b1ba2122ecf8f4944c8d9f01087a49ec0",
+    "scripts/r940_transport_the_large_mixed_type_disk_into_directed_world_coordinate_balls.py": "640a75575256059e8a2002d30b9d2ddd45ceaf36"
+  },
+  "count": 8192,
+  "group": 16,
+  "nu": 1024,
+  "radial_n": 257,
+  "definition": "Directed whole native world-center cover. Uniform second-order midpoint angular-velocity transport, physical tetrahedral-independent bilinear-source error and conditional variance for X±0.88N. No full shoulder or full surface inferred."
+}
