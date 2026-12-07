@@ -414,3 +414,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R165 第三补充：原始带标切向量的严格Hasse过滤与四重局部对称
 
 [完整证明](results/R165-third-supplement-the-hasse-filtration-and-fourfold-symmetry-of-the-marked-tangent.md)。给出显式整权p代表及其共同primitive降模公式，证明原切向量Katz filtration恰p，故有真实supersingular simple pole。对一般m=t(p−1)精确计满Ha因子，并算出两分支全部mixed CM jets；物理ST切向量仅有4Z阶导数，原值为零时至少四阶消失。结论保原old算子、final shift及微分，不推出原值的横向非消失。
+
+
+### R165 第四补充：固定meromorphic测试函数与原始首导的全深留数
+
+[完整证明](results/R165-fourth-supplement-the-fixed-meromorphic-test-and-the-original-supersingular-residues.md)。以固定primitive曲线上的good-Hecke投影和Serre对偶构造一个特征零h，证明原M′/b在所有p^a等于同一h对实际两theta族除差的supersingular留数总和。单点residue整且随a相容；不需残余multiplicity-one。原T₅方程另给除O(1)顶点的真实六边非零局部和，不能以其代原未输送h的全局带符号总和。

@@ -36,6 +36,8 @@ R164将两middle jets放到同一固定CM theta点；完整Eisenstein分解、�
 
 **R165 Hasse/混合jets补篇：** 原整广义切向量模p有显式权p代表B(H_{−,p−1}−H_{+,p−1})/p；其Katz filtration严格为p，权一有理代表在真实supersingular除子上至少一个simple pole。两primitive源共同降为Ha·G−εG^p，degree-one Gaussian ray prime的单位对数与真Hecke式排除全Ha整除。原CM的全部mixed jets亦逐常数给出，物理ST切向量在log t中仅有4Z次幂；原首导若零则该点至少四阶零，未断言第四导也零。root/global/literature全审；Katz §IV原文已读。
 
+**R165固定留数补篇：** 在primitive X₁(4ℓ)上，以固定good-Hecke投影和Serre对偶构造同一个特征零meromorphic权一h。原取值M′_d/b在每个p^a恰为−Σ_SS Res KS(hR_a)，R_a为两真实harmonic族的除差除以E_{p−1}^{p^{a−1}}；每个lifted pole的整residue逐a相容。普通底值G_α的Frobenius项全留。T₅真实Gaussian log使全SS除O(1)的六边局部和在其第一有效位非零，但原h的全局signed总和仍待控。root/global全篇独审。
+
 ## 他会已登记输入
 
 已读两新会HANDOFF、log及完整R1并global独审。c68df43e的70f58785 [Smith profile](../GPT62-ShaPair-c68df43e-20261207/results/R1-full-invariant-factor-profile-and-simultaneous-original-robert-chains.md)付canonical支持、split共同aux链密度；d62144c4的9ce78016 [inert联合阶律](../GPT62-ShaPair-d62144c4-20261207/results/R1-inert-joint-class-kummer-order-law.md)保同曲Goursat共同商与两曲old惯性分离。均未供横向p-rank界，直接归先引用。
@@ -46,15 +48,15 @@ R164将两middle jets放到同一固定CM theta点；完整Eisenstein分解、�
 
 ## 规则与同步
 
-根/题面每次actual pull校准并记末尾。04:07终端断开时R165主稿按已读根8/17以expected-head非force小文本保存，六文件在d2d797e9逐hash回读；API只读不计pull。04:12:13公库partial clone/pull至1e3cba92恢复原生；04:27再断开后，PURE原生提交1b95882a的五文件已API逐hash核验，04:29:25再partial clone/pull至fa245b91并核本会H一致。私库重试状态见末尾最近成功actual字段；超时不计成功。两库至少每小时actual pull，非快进立即literal pull --rebase再推；README变化只读diff后执行。
+根/题面每次actual pull校准并记末尾。04:07终端断开时R165主稿按已读根8/17以expected-head非force小文本保存，六文件在d2d797e9逐hash回读；API只读不计pull。04:12:13公库partial clone/pull至1e3cba92恢复原生；04:27再断开后，PURE原生提交1b95882a的五文件已API逐hash核验，04:29:25再partial clone/pull至fa245b91并核本会H一致。私库早先两pull超时、depth1尝试因浅边界不能fast-forward；重连后fresh partial clone及04:29:39 actual pull至21a72994成功，根规则未变，工作树干净。两库至少每小时actual pull，非快进立即literal pull --rebase再推；README变化只读diff后执行。
 
 #85回执：7471313674报R164绝对常数/ST，7471339455报R163首四邻，7471369474报Cauchy，7471400434报Hankel，7471485301报R165、7471718029报finite投影、7471790693报PURE；均逐字回读。03:49全issue增量与他会R1已读，04:00再读#85无遗漏。更早回执见归档。仅写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
-- public_read_commit: 597c9ea01cbd4221f8e021ebf0d35dd6512c503c
-- private_read_commit: 2b19e7cddd6b76c6a980dee7ac8f0014ebdf54f3
+- public_read_commit: 83c911ae1354064ed178228ea48f06649e0dfc9b
+- private_read_commit: 21a72994657d279d41ee4249283859a0e116f817
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- private_pull_observed_utc: 2026-12-07 03:52:26 UTC
+- private_pull_observed_utc: 2026-12-07 04:29:39 UTC
 - public_api_read_commit: 795fbdffc2d65526d35ed6dc1fa3a3a0f9311785
-- public_pull_observed_utc: 2026-12-07 04:30:13 UTC
+- public_pull_observed_utc: 2026-12-07 04:36:20 UTC
