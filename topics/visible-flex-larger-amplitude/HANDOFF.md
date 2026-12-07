@@ -6,7 +6,7 @@
 
 ## 同步与完整历史
 
-两库已真实blob:none部分克隆；私库QUEUE普通CLI提交 `4b44e0c870ee12afb3033e6bdf1956871055b5c0` 已标本会话进行中。根、题与定义README已全读，blob依次 `b9484a599d60e395cafa7258690df32bca330fc2`、`ae89a2f979b9505f32f3c8fe44a30b97d63e249e`、`0fcd0958b4c11d310601a8add083087d6c038b90`；API检查到 `902373eb8e6b5404ce3fc2277f1b27e0a2e965fa` 仍同三blob，API不冒充pull。14:58最后实际原生pull/read后普通push `c16cd9dc37175537d6a478dde8f9067af8d9dcf2` 成功。15:06–16:20宿主502离线，期间退避并按根8/17小UTF8 API续存；16:20原生恢复但旧shm克隆消失，已从保留的持久helper/日志重建blob:none部分克隆。实际pull/read `b5f2741b27b830039b79c44043f16d96ae1a42e6`，自上次e2b10c37三规差为空；改回普通CLI提交推送。每次真实pull后立即读三规差异，至少每小时；非快进立即pull --rebase再推循环，不强推。
+两库已真实blob:none部分克隆；私库QUEUE普通CLI提交 `4b44e0c870ee12afb3033e6bdf1956871055b5c0` 已标本会话进行中。根、题与定义README已全读，blob依次 `b9484a599d60e395cafa7258690df32bca330fc2`、`ae89a2f979b9505f32f3c8fe44a30b97d63e249e`、`0fcd0958b4c11d310601a8add083087d6c038b90`；API检查到 `902373eb8e6b5404ce3fc2277f1b27e0a2e965fa` 仍同三blob，API不冒充pull。14:58最后实际原生pull/read后普通push `c16cd9dc37175537d6a478dde8f9067af8d9dcf2` 成功。15:06–16:20宿主502离线，期间退避并按根8/17小UTF8 API续存；16:20原生恢复但旧shm克隆消失，已从保留的持久helper/日志重建blob:none部分克隆。实际pull/read `b5f2741b27b830039b79c44043f16d96ae1a42e6`，自上次e2b10c37三规差为空；普通CLI推1a0d59c987caac3067a1da3704b2b6e5f7a1529c成功。16:27宿主再502、16:31仍离线，继续退避和小UTF8续存；原GC试算终端5659已实际取回137，科学stdout未知，不冒完成。每次真实pull后立即读三规差异，至少每小时；非快进立即pull --rebase再推循环，不强推。
 
 [整理前完整H及全部更早读取链](https://github.com/Rogerhu12/math-research-public/blob/902373eb8e6b5404ce3fc2277f1b27e0a2e965fa/topics/visible-flex-larger-amplitude/HANDOFF.md)保留旧结论、实际输入、行政及未知尾责任。本页只作当前导航，完整证明/原源/参数仍在各正文；[GAPS](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)的未解项继续，不重做已登记结论。
 
@@ -26,7 +26,7 @@ spatial独立degree18双峰完整南g在固定非mean n下J7→15真实G降至1.
 
 [整个g固定反演](notes/2026-12-07-entire-fixed-metric-reverse-return.md)公共 `47844979943` J17/21/25全成功；W=.43882287330679576和所有g控制严格不动，全腰m .000632→.00012579→.00002538，真实肩G7.75e−7→1.31e−7→2.65e−8，最后CD8.71672/材料.127135D。全级统一尾及宏幅未付。[真实特征脚](notes/2026-12-07-true-characteristic-feet.md) `47847119639` 两格全返；P′=.4793–2.0866、有限轨道约.16309，不是Diophantine或有界逆。R1391已付统一全肩角尾+积分Codazzi残差的真实C²极限，不能拿三个有限网代其假设。
 
-[整g宏幅联合设计](notes/2026-12-07-coupled-macro-metric-design.md) `47850226418` J9已全四目标/71接受/细网自然返回：末材料.15066134D、CD9.72750、全m.01083393、肩G.000213876，仍失败；原字、20个完整末坐标、四末g SHA、命令/源及工件全留。J13仍运行，必须收整个结果与细网后再登记。设计时改变g，不能冒前项同g精化。
+[整g宏幅联合设计](notes/2026-12-07-coupled-macro-metric-design.md) `47850226418` J9已全四目标/71接受/细网自然返回：末材料.15066134D、CD9.72750、全m.01083393、肩G.000213876，仍失败；原字、20个完整末坐标、四末g SHA、命令/源及工件全留。J13也已16:19自然完整返回64条，58接受+no-step；同字细网材料.152015D、CD9.56307、肩G.000581328、全m.00736085，仍失败；两份原预算不重复。设计时改变g，不能冒前项同g精化。
 
 正向窄/宽20控与固定宽g的8→12角全34JSON已完整失败，位置/Fqq/n/m差及原字/末字均在[whole-cap正文](notes/2026-12-07-true-hard-shoulder-and-whole-cap-matching.md)。R373同字更逼近正根并未消除实际缝，已转两真正正帽。每evaluate后释放旧缓存，禁止原样只加ν重跑。
 
