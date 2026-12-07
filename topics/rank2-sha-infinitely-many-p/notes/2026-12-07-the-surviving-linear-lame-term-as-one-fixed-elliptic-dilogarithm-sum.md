@@ -62,7 +62,7 @@ $$
  \varpi^{-2}\int_{\mathcal O^\times}t^{-2}\,d\mu_F
  =(\mathcal U H)(O)=(1+p^{-3})\sum_Tm_T E^{\rm col}_{2,1}(-T).   \tag{4}
 $$
-To check the integration constants, apply the Fourier transform to $\varpi^{-2}t^{-2}\mathbf1_{\mathcal O^\times}\mu_F$ as a function on the full open disk of $O$. Its second derivative is $\mathcal U F$, and it is fixed by $\mathcal U$. The difference from $\mathcal U H$ has second derivative zero and is affine in $\log_E$ on this disk. Both affine basis functions are killed by $\mathcal U$ since all $p$-torsion logarithms vanish. The difference is therefore zero. The nonzero original conductor marks avoid the logarithmic singular disks and the cited authors' Proposition 4.12 gives branch independence at these points.
+To check the integration constants, apply the Fourier transform to $\varpi^{-2}t^{-2}\mathbf1_{\mathcal O^\times}\mu_F$ as a function on the full open disk of $O$. Its second derivative is $\mathcal U F$, and it is fixed by $\mathcal U$. The difference from $\mathcal U H$ has second derivative zero and is affine in $\log_E$ on this disk. Both affine basis functions are killed by $\mathcal U$ since all $p$-torsion logarithms vanish. The difference is therefore zero. The nonzero original conductor marks avoid the logarithmic singular disks and the cited authors' Lemma 4.12 gives branch independence at these points.
 
 In particular the fixed marked sum in (4) has valuation at least two, and (2)–(4) imply
 $$
