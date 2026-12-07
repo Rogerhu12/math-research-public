@@ -130,3 +130,5 @@
 
 - [Complete equal-arclength material shooting and its physical curvature](results/R940-the-moving-single-port-closes-every-physical-meridian-at-one-long-arclength-while-the-angular-and-curvature-defects-persist.md)
 - [Lower-tilt rigid port and the all-parameter parallel-translation test](results/R940-a-lower-tilt-physical-port-pays-both-amplitudes-while-every-parallel-translated-rigid-cap-on-the-same-oval-misses-the-material-threshold.md)
+
+- [Independent free-source radii, exact zero-cell gradient formula and changing whole-cap diameter](results/R940-independent-free-source-radii-change-the-whole-Enneper-complement-and-its-actual-diameter-and-terminal-phase-budget.md)
