@@ -134,3 +134,24 @@ $$
                   \ell(\ell-1)\log\ell.
 $$
 This contradicts the **exact finite-place** bound (3) of R2020 for any missing nontrivial rotation, so for nonintegral $J$ all those rotations occur for **every** $D$ and $\ell>37$. The same argument holds for the smaller exceptional prime $\ell$ of any pair of distinct genuine exceptional primes $\ell<s$, regardless of whether their Cartan fields coincide: $\ell s$ divides the same positive pole valuation and $q\ge2s-1$. No period comparison or asymptotic constant is used in these two nonintegral statements.
+
+## Excluding the two degenerate original two-division signs
+
+Write $\delta=\operatorname{sgn}(E[2])$, $\varepsilon=\chi_K$ and $\xi=\delta\varepsilon$. Put $k=\mathbf Q(\sqrt{J-1728})$ and $D_2=|\operatorname{disc}k|$, with $D_2=1$ for $k=\mathbf Q$. For every sufficiently large original exceptional prime,
+$$
+ \operatorname{Gal}(\mathbf Q(E[2])/\mathbf Q)=S_3,
+ \qquad k\ne\mathbf Q(i).                                    \tag{12}
+$$
+In particular both full rational families $J-1728\in\mathbf Q^{\times2}$ and $1728-J\in\mathbf Q^{\times2}$ are excluded. There is no hypothesis on the size of $J$, its denominator, the primes in its numerator with valuation prime to three, or its rational cube class.
+
+Indeed R1318 shows directly that $\delta=1$ or $\delta=\chi_{-4}$ forces $K=\mathbf Q(i)$ (and $p\equiv11\bmod12$). For exactly these two signs R1947 gives $J$ integral and $h(J)\ll p\log^3(2p)$. In the first case $\delta$ is even with odd conductor; in the second it is odd with even conductor. Thus both meet the actual R330-cover row of the R1947 theorem, with a fixed conductor $1$ or $4$. Formula (2) with $D=4$ and $h_K=1$ gives instead $1+h(J)\gg p^2$, a contradiction for large $p$. The three nonzero points of $E[2]$ form a transitive Galois set by the exclusion of a rational $2$-isogeny at any original $p>37$ (Lemos, Theorem 1.1). A transitive subgroup of $S_3$ with nontrivial sign is $S_3$. Previously the estimates in R1325, R1328 and R1332 for the degenerate signs used the size or support of $U=\prod_{q\ge5,\ 3\nmid v_q(J)>0}q$. The cubic difference in R21 for the Gaussian field is retained throughout; (4) kills it over a bounded comparison field. [R1318, particularly §3](../results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md). [R1947, opening theorem](../results/R1947-short-integral-hecke-operators-and-near-linear-original-height.md). [Lemos, Theorem 1.1](https://doi.org/10.1007/s00209-018-2189-8).
+
+There is also a growing-discriminant version. Say that a row is available if either $\omega=\delta$ has positive sign with odd conductor or negative sign with even conductor, or $\omega=\xi$ has negative sign with odd conductor or positive sign with even conductor. Use the specified row throughout. Set $D_\omega=\operatorname{cond}(\omega)$ and $D_0=D_\omega/p^{\mathbf1_{p\mid D_\omega}}$. Then
+$$
+    D_2\gg\frac{p^{2/3}}{(\log(2p))^{10/3}}.                 \tag{13}
+$$
+More precisely when $D_2\le p$,
+$$
+ (1+D_0)\sqrt D\gg \frac{p}{(\log(2D))^2(\log(2p))^3}.      \tag{14}
+$$
+In particular for a fixed Cartan field the right side of (14) gives $1+D_0\gg_K p/\log^3(2p)$ in this range. If $D_2>p$, (13) is immediate. Otherwise R1318's odd ramification inclusion and the fact that the two-part of a quadratic conductor is at most $8$ show $D,D_\omega\le 8D_2$. This includes $\omega=\xi$: its odd support is contained in the union of the supports of $\delta,\varepsilon$, hence in the support of $\delta$. We have $D_0\le8p$; for all sufficiently large $p$ the numerical conductor hypothesis $D_0\le c p^2/\log^4 p$ in R1947 holds. That theorem therefore gives $J\in\mathbf Z$ and $H_J\ll p(1+D_0)\log^3(2p)$. Apply (2) and rearrange to obtain (14). Since $D_\omega,D\le8D_2$, (13) follows. The sign condition in this general statement cannot be removed by simply changing which quadratic character is used. In ranges with a stronger prior estimate, for example the disjoint-field line of R1318 or the cube and full four-level cases of R1325, that prior estimate still applies.
