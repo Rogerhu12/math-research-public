@@ -76,7 +76,37 @@ def measure(directory, coordinates=None):
     return out
 
 
+def incident_separation(directory):
+    from complete_material_turning_traces import gram
+    import hashlib
+    expected=('fc9ddf424ac3595ae5c288961a04537752f5db7fdaf7b96d0d54acb736e71010',
+              '4b4547da8772837d676b114546c3fb1c408cbdcb020e851c0ba4967e0f182a7b')
+    table=physical_matrix();result=[]
+    for s in range(2):
+        path=directory/f'cols-{s}.npz'
+        with path.open('rb') as f:
+            if hashlib.file_digest(f,'sha256').hexdigest()!=expected[s]:
+                raise ValueError('incorrect prescribed height data')
+        with np.load(path) as z:
+            if list(z['orders'])!=list(range(8,25)):raise ValueError('incorrect order')
+            h=z['boundary'][:,8:].T
+        pad=np.zeros((9,269));pad[:,:h.shape[1]]=h;C=Ball(pad,np.zeros_like(pad))
+        low=dot_matrix(C,table)
+        err=Ball(C.mag()*np.arange(269)).sum(axis=1)*2.46*2**-54
+        low+=Ball(0.,np.broadcast_to(err.mag()[:,None],low.c.shape))
+        high=gram(C)-dot_matrix(low,Ball(low.c.T,np.broadcast_to(low.r,low.c.shape).T))
+        row={'side':s}
+        for j in (16,20):
+            k=np.arange(j-16,9)
+            d=lower_singular(high.at(np.ix_(k,k)))
+            # 2 sqrt(1+48²) tanh(sqrt(1+48²)) > 95.99 on the two unit collars.
+            row[j]=[d,float(np.nextafter((Ball(d)*Ball(95.99,2e-14).sqrt()).hull()[0],-np.inf))]
+        result.append(row)
+    return result
+
+
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('directory',type=Path)
-    p.add_argument('--coordinates',type=Path);args=p.parse_args()
-    print(json.dumps(measure(args.directory,args.coordinates),separators=(',',':')))
+    p.add_argument('--coordinates',type=Path);p.add_argument('--incident',action='store_true');args=p.parse_args()
+    result=incident_separation(args.directory) if args.incident else measure(args.directory,args.coordinates)
+    print(json.dumps(result,separators=(',',':')))
