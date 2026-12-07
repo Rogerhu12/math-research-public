@@ -1,0 +1,21 @@
+name: R940 larger Enneper receivers and opposite focal balls
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-larger-enneper-receivers-20261207.json'
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Evaluate both full-domain receiver certificates
+        run: node topics/visible-flex-new-mechanism/scripts/r940_certify_the_larger_quarter_phase_enneper_disk_its_two_flat_receivers_and_all_opposite_focal_balls.cjs > larger-receivers.json
+      - name: Record exact bounds
+        run: cat larger-receivers.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: larger-enneper-receivers
+          path: larger-receivers.json
