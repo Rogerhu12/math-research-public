@@ -691,7 +691,7 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 2611.09192版本增查仍Nov6 v1，已登记的finite Sha/regulator/derived-log前件照旧；不重做旧文献结论。
 - 7c7eb1ff12884f911d8dc8b1b7806261a4719c5c五文件exact、#85 7489942288；研究继续实际首层与whole-primary非零。
 
-## 2026-12-07 17:34 UTC — fixed-study trace with the exact supersingular window
+## 2026-12-07 17:32 UTC — fixed-study trace with the exact supersingular window
 - root/global全文独核完整fine frames、Hasse排ordinary、实际Kummer sheets和p³整分母；Stacks完整curve trace及twist原文核。
 - 窗外完整固定j纤维可贡献非零；未断言全ordinary总和、所需short Chebotarev或原mother非零。两原Sha目标持续open。
 - 4ef1c53d8a44bf339384e23025980a065359e78b四文件immutable已恢复精确核对，#85 7490455980逐字回读；17:16配额退避期间证明在V8持续。
@@ -710,3 +710,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - 按固定manifest仅改64篇result的764个独占行数学定界符，逐个旧/new blob精确核对，公式内容、归档及任何数学结论均未改。
 - 已纠正两条issue评论的改动文件数并逐字回读；R63第三f2090d8a8c8d884d3089bb438f65805a6fee0fce为五文件，不是六文件。
 - 根13只读双库partial clone/pull请求续发，17:04/17:06 actual成功回执和18:04/18:06截止保留；API读取不计pull。继续双小素数真均值。
+
+## 2026-12-07 17:55:31 UTC — finite-node attribution and actual hourly source receipts
+- 0297677b R1/H/log全文root核，global全文独核；线性Int degree与fixed-mask实际weighted gZ归先，不重报R177或假定mask严格节省。
+- Actions47882286405/job146849958744 actual公/私pull17:45:12/17:47:44成功，完整SHA/log hash与三README同入H；私957新H全文读，深层nonvanishing仍不代central。
+- 当前旧H逐字归档。6aa90a0cbd6e63b15fd85dc51891fa4fda5c08c5的64result blob及H/log/request核完，#85 7490830299；更正固定trace条目起时为实际17:32。
