@@ -1,0 +1,27 @@
+# A smooth physical cap family and the curvature lost by fitting only finite vertices
+
+The three jointly changed polygonal caps and their positive registrations are recorded in [the preceding calculation](R940-three-physical-cap-shapes-reduce-all-six-boundary-energy-gaps-and-positive-material-maps-reduce-the-entire-three-way-gram-peak.md). Their largest terminal hinge estimate, 6.00525037, lies on edge 22–79, between faces 21 and 79. Both triangles lie wholly within the two fixed material rings. With at least one free vertex the largest terminal hinge estimate is still 5.81767841, now on edge 110–111. At the initial and middle times the respective largest fixed-collar hinge estimates are 1.46521027 and 1.46484375. A fixed coarse triangle pair can constrain a PL optimization even when the corresponding smooth incoming annulus has a much smaller true principal curvature.
+
+## A full physical construction
+
+The upper wall continues the true material ear and its two jets, then joins a vertical cylinder over the entire native plane curve. A rounded quarter turn of radius 0.9932 and relative endpoint easing width 0.004 joins the vertical wall to the planar inner disk. Its actual inward offset is 0.99633346638. For the whole profile the normalized angle clock obeys $W(t)\leq\min(1,t/(1-e))$. Thus the total inward displacement is at most $R(1+\pi e/[2(1-e)])<1$. The unit tube of the exact plane longitude therefore supplies a simple inner parallel and its bounded inner disk at every parameter. The opposite cap is the physical reflection.
+
+Twelve compact Cartesian cubic B-spline shears fit the upper cap to the three finite physical targets. Each shear changes one coordinate. The cardinal spline derivative in that direction is a convex combination of adjacent coefficient differences divided by the physical knot spacing; include zero coefficients outside the finite grid. The actually retained fields have this absolute derivative below 0.660000000000001. The check rounds the largest dyadic difference upwards before dividing by the exact spacing. At intermediate parameters the coefficients of each individual shear are convex interpolants of the two neighboring stored sets. The resulting full-space maps have a positive derivative above 0.339999999999999 along every changed coordinate and equal the identity below height 33/32. Bounded displacement and strict monotonicity on each coordinate line give global inverses. Their composition preserves the hard inputs and leaves the original finite target points free to have fitting residuals. The signed tube and common metric of a completed surface still depend on the physical shapes.
+
+For the negative second fundamental form convention, a shear $Y=X+e f(X)$ gives $d=1+e\cdot\nabla f$, $u=(N\cdot e)/d$ and $m=N-u\nabla f$. The new normal is $m/|m|$ and its second fundamental form is $(II-u\,T^T D^2 f\,T)/|m|$, with physical tangent columns $T$. These identities allow a true curvature check on the wall, fillet, and roof independently of all PL hinge estimates. Three interior chart tests at spatial difference step $2\cdot10^{-5}$ gave first-derivative and signed-curvature contraction errors below $2.36\cdot10^{-9}$.
+
+## What the true curvature check finds
+
+| Annulus parameter | Smooth seed maximum sampled absolute curvature | Fitted maximum sampled absolute curvature | Largest fitted unit-ball penetration |
+|---:|---:|---:|---:|
+| 1 | 1.006847 | 6.414340 | 0.677780 |
+| 0.755 | 1.006847 | 6.707075 | 0.665324 |
+| 0.51 | 1.006847 | 4.665568 | 0.576690 |
+| 0.265 | 1.006847 | 7.310535 | 0.693412 |
+| 0.02 | 3.498768 | 15.807333 | 0.939823 |
+
+The unfitted terminal wall already has actual curvature near $-3.48043,+3.49877$ and a sampled unit-ball penetration of 0.105669. The fitted terminal fillet reaches $-15.80733,+15.20436$. The initial sampled diameter changes from 10.00335844 to 9.93025490. Position fits alone cannot accept this physical family. These values come from actual analytic shape operators and actual pairs on five measured surfaces. No global curvature upper bound follows from the sampled maxima.
+
+On the material meshes through the newly fitted smooth objects, the relative Gram peak is 0.94714230. The largest rigorous directed energy obstruction for these new PL interpolants exceeds 0.40206419. A complete continuous energy transfer would require separate integral bounds on the smooth surfaces. On the old three PL targets the corresponding signed lower bound was 0.20725210. This change is large even though all the fitted maps are spatial diffeomorphisms.
+
+The smooth source is `scripts/r940_evaluate_the_whole_smooth_shortened_cap_wall_subunit_fillet_and_inner_disk_with_a_continuous_family_of_positive_spatial_shears.py`, blob `ec059d260a99b6c3743ac689b6a1e6e351b4165a`. The physical driver is `scripts/r940_fit_a_single_continuous_family_of_both_smooth_caps_to_three_actual_physical_disks_and_read_the_true_curvature_and_both_ordered_balls.py`, blob `6de4a6c1edccaf6536d050db1b33920fbefee802`, with configuration `f70e2252c17d71d6ff406ac978d8116c4585bf44`. Run 47723317748, job 146315760020, used 5.177167485 scientific seconds. Artifact 16018402105 contains 3240601 bytes, SHA-256 `706c282c9be1e366d8d61c9cd9274e28df65aacd0a4a234824a9a6e73ae61a69`. It retains every physical shear, five full smooth chart fields with normals and curvature, three full material interpolants, and the initial, middle, and terminal fitting histories.
