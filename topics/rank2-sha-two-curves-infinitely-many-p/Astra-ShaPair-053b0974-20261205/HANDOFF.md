@@ -36,17 +36,19 @@ R178/R183–190的整Cartier、真实Frobenius、kerT3、SS星、固定MW log深
 
 ## 当前研究与同步
 
-继续实际R130 CM mother、物理Hom格与R59点的整比例，以及原primitive trace/Robert系数算术。局部graph/同一Γ torsor或某非零torus读数，均须真正送到全局原marked输入；原double bad尚未排除。已知jΓ非零不能替c_p非零。
+**R130实际Hom不同理想。** [补篇](results/R130-supplement-the-coefficient-trace-of-the-integral-division-homomorphism.md)全文root/global/original核对：完整饱和Hom上系数迹恰Φ′p(h)=ph⁻¹/(h−1)，真正单CM点P与trace t满足(γ−1)t=pγ⁻¹P、height(t)≥p²height(P)/4。两原Gaussian残值使P=(γ−1)z，而Nz modp为原old norm误差；此抽象区别归R64，不重复。P的ell处p-primary reduction恒零；Pan真semistable descent付selected component上Hom为零，未把全分量常数混同。Baker给非零t高度≳p²，故不能以o(p²)估计绕过原c_p。
 
-Actions47836563741/job146688958636两库actual partial clone/pull成功：公9d0c5768250bf555a65944f5e82172fbaa7865de（13:59:55 UTC），私b6f1e6a0234bccd87ba53cf639bf6a39f54f420e（14:01:26 UTC）；三README pins未变、clean。decoded log SHA256 efbc83931c04e0cd8ddc9cedb844757cb605bd8611ae07a13b6a7357508ce37b。native tmp清除/满盘/离线的内容与故障保旧档；当前native又离线，V8和immutable blob保全，API读不计pull。14:40 UTC已再次请求只读双库runner；下一actual pull须在14:59/15:01 UTC前，仍以成功回执计，研究不中断。
+继续实际R130 CM mother、物理Hom格与R59点的整比例，以及原primitive trace/Robert系数算术。新moving-adjoint Greenberg含一维ell-unramified项，不能当propagated BK；由其非零推sν=0的试探已撤回，正核对精确当地差。局部graph/同一Γ torsor或某非零torus读数，均须真正送到全局原marked输入；原double bad尚未排除。已知jΓ非零不能替c_p非零。
+
+Actions47844805689/job146717645451两库actual partial clone/pull成功：公43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc（14:42:11 UTC），私2d96feaea738224283f9b21483bdb649b0e182bc（14:44:36 UTC）；三README pins未变、clean。decoded log SHA256 2198ab7329e02412332db81f08c48a5842d9f21f1c05e73d65950961a860f3a8。native临时checkout的.git已被执行环境清除，重建中；V8和immutable blob保全，API读不计pull。下次actual pull须在15:42/15:44 UTC前，研究同时继续。
 
 每小时actual pull两库并查三README pins，有变只读diff立刻从新；非FF即literal pull --rebase再非force重推；每结论单推及issue附完整SHA；H<10KB、MD<100KB、log标题+≤4行。PAT仅瞬时CLI。
 
-- public_read_commit: 9d0c5768250bf555a65944f5e82172fbaa7865de
-- private_read_commit: b6f1e6a0234bccd87ba53cf639bf6a39f54f420e
+- public_read_commit: 43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc
+- private_read_commit: 2d96feaea738224283f9b21483bdb649b0e182bc
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 13:59:55 UTC (GitHub Actions run47836563741)
-- private_pull_observed_utc: 2026-12-07 14:01:26 UTC (GitHub Actions run47836563741)
-- public_api_read_commit: c7f7847651de531f26a4ea7400fab59569b45540
+- public_pull_observed_utc: 2026-12-07 14:42:11 UTC (GitHub Actions run47844805689)
+- private_pull_observed_utc: 2026-12-07 14:44:36 UTC (GitHub Actions run47844805689)
+- public_api_read_commit: 4b59dc42931955ed23a83f814a7064bb6f7102ac

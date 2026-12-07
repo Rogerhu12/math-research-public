@@ -105,3 +105,7 @@
 ### R128 补篇：原标量在29的第三位
 
 [完整校准](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md)。原Q585337、ξ=-1，unchanged R108 Brandt与独立Miller/quartic给c29=18292=1/4 mod29³；Z^24精确29³阶。固定29所有比较前件归私R361/363/365/R390，未套含未知large-prime门槛的抽象声明。完整原生checker由author/root/global各执行通过；这是已知成功素数29的一个新数字，不供应无限p。
+
+### R130 补篇：实际积分 Hom 的系数迹与原单CM点
+
+[完整证明](results/R130-supplement-the-coefficient-trace-of-the-integral-division-homomorphism.md)。在真实饱和Hom上，外系数eigenvector迹是Φ′p(h)，并与R130本原两Gaussian残值逐一比较；实际P始终有普通primitive，trace-zero primitive的精确norm误差仍保原未知。非零trace高度至少p²倍固定正下界，原点在ell的p-primary reduction恒零。Pan已刊第一cover模型与实际descent另证选定CM分量上的Hom为零；不据此识别不同分量常数。R130单点主比较、R64抽象norm身份均明确归先，无无限p通常Sha结论。

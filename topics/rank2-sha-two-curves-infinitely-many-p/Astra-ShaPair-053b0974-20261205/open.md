@@ -97,3 +97,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## The existing single CM point and the next integral comparison
 
 [R130 attribution](notes/source-attribution-the-existing-single-cm-point-20261207.md) records that the single-point primitivity equivalence was already proved. The new degree-p cover draft is not counted again. R64 already retains the exact norm error in a trace-zero primitive. Continue the actual R130 Hom normalization and its ratio with the actual R59 point; neither characteristic-zero nonvanishing nor an unrelated small-height point settles that ratio. The [new third digit at 29](results/R128-supplement-the-third-digit-of-the-original-scalar-at-29.md) is only a finite calibration of the original scalar.
+
+## R130 actual different and the remaining comparison
+
+[The integral coefficient trace](results/R130-supplement-the-coefficient-trace-of-the-integral-division-homomorphism.md) identifies the exact different on the actual Hom lattice and the residual norm of the original single CM point. Its ordinary Tate class and its elliptic p-primary reduction at ℓ are always zero. The trace-zero primitive retains the original unknown; its nonzero trace has a quadratic lower height bound. Continue the integral ratio with the distinct R59 point. In the parallel adjoint calculation, Greenberg's unramified local group at the ramified auxiliary prime has one residual dimension; it cannot be replaced by the zero propagated characteristic-zero finite condition.
