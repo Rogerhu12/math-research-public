@@ -30,3 +30,28 @@ On the real annulus \(|\theta'-\theta|<.000025760\) and \(|Y_A|<.001895\), from 
 The closed Kazdan–Warner identity forces \(\kappa=0\). For \(\kappa=0\) the invertible angular change and positive scalar factors give the original physical Gauss equation back identically.
 
 [Same locked root and recovered jets](../results/R580-the-prescribed-physical-rotation-at-a-twenty-five-mode-meridional-zero.md) · [Frozen-profile normalization](../results/R517-one-frozen-auxiliary-profile-gives-the-exact-annular-operator-at-the-physical-phase-root.md) · [Closed material moment test](../results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md)
+
+
+## Exterior component of the projected zero
+
+For the original bare 25-mode operator \(L_0\), let \(e_\kappa\) select the exterior scalar in the product norm of R570. Solve the transposed finite design with right side \(e_\kappa\), then reconstruct its dyadic quintic and integrate the complete adjoint defect. The end functional is tested on both full traces, including their means. The two remaining scalar components are the actual metric and exterior columns. Job 146884575821 of run 47892035601 gives trial norm \(<5.036128\), bulk \(<.000198515\), terminal trace cost \(<.001945067\) and total residual \(<.002143636\) on 31503 common intervals. Including the original derivative correction \(1.60315\,10^{-7}\) before applying the full bare inverse 28190 gives the directed result
+\[
+ \|e_\kappa^* L_0^{-1}\|<65.487963.
+\]
+The selected nodal SHA256 is `bd636d04d9e77511d64c064f16343c71d342f9d14dbabc437d206fdf5189583a`. The forward negative-Newton and shell trials from jobs 146833892368 and 146860086362 have exterior components of absolute size below \(3.594\,10^{-19}\) and \(2.382\,10^{-13}\). Their bare residuals are bounded by
+\[
+ r_0=1.088322\,10^{-15}+1.60315\,10^{-7}(1.684953\,10^{-11}),\qquad
+ r_1=8.334389\,10^{-9}+1.60315\,10^{-7}(.00001236997).
+\]
+Put \(X=2.482509\,10^{-7}\) and \(E=4.505093\,10^{-11}\) from the four successive R580 recoveries. Expanding the projected equation against this one original adjoint, the residual left after the two signed trials is at most
+\(r_0+X(r_1+1.435\,10^{-10})+1.3\,10^{-6}E+2.542441\,10^{-16}
+ <3.508970\,10^{-15}\).
+The last three terms enclose the variation of the shell source, the variation of the baseline linear operator and the true weak Taylor remainder. Consequently the actual simultaneous 25-mode/rotation zero has
+\[
+ |\kappa_*| < 3.594\,10^{-19}+X(2.382\,10^{-13})+65.487963(3.508970\,10^{-15})
+ <2.297958\,10^{-13}.
+\]
+Vanishing of this parameter at a completely transmitted zero follows separately from the closed identity above.
+
+[Adjoint trial and continuous residual](2026-12-07-e68bc6c3-R580-exterior-adjoint.py) · [Signed material load](2026-12-07-e68bc6c3-R570-packed-material-response.md) · [Recovered lock](2026-12-07-e68bc6c3-R580-interior-physical-lock.mjs)
+
