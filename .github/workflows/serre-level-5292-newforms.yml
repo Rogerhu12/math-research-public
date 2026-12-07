@@ -1,0 +1,64 @@
+name: Serre level 5292 newforms
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    container: debian:bookworm-slim
+    timeout-minutes: 120
+    steps:
+      - name: Install the recorded PARI/GP release
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends pari-gp
+          gp --version
+      - name: Check the 28 newform orbits and three CM identifications
+        env:
+          OMP_NUM_THREADS: "1"
+        run: |
+          set -eu
+          verification=$(mktemp)
+          gp -fq > "$verification" <<'GP'
+          default(parisizemax, 10000000000);
+          default(nbthreads, 1);
+          verify() = {
+            my(n = 5292, qs = [5,11,13,17,23,37]);
+            my(allowed = [[0],[0],[-7,2,5],[0],[0],[-10,-1,11]]);
+            my(expected = [1,1,1,1,1,1,0,0,140,140,0,140,140,1,1,1,10,10,7,7,9,1,1,9,1,1,7,7]);
+            my(cm = [[7,49],[8,196],[11,2401]]);
+            if (version() != [2,15,2], error("PARI/GP version mismatch"));
+            my(space = mfinit([n,2], 0));
+            my(forms = mfeigenbasis(space));
+            if (#forms != #expected, error("orbit count: ", #forms));
+            my(row = vector(#forms));
+            for (j = 1, #forms,
+              my(a = mfcoefs(forms[j], 37), pol = mfparams(forms[j])[4], g = 0);
+              for (i = 1, #qs,
+                my(b = prod(k = 1, #allowed[i], a[1+qs[i]] - allowed[i][k]));
+                g = gcd(g, abs(polresultant(pol, lift(b), y)));
+              );
+              row[j] = g;
+            );
+            print("Full coefficient-field norm gcds: ", row);
+            if (row != expected, error("level 5292 orbit row mismatch"));
+            my(bound = mfsturm([n,2]));
+            if (bound != 2016, error("Sturm bound: ", bound));
+            for (i = 1, #cm,
+              my(j = cm[i][1], c = cm[i][2], curve = ellinit([0,c]));
+              if (ellglobalred(curve)[1] != n, error("conductor for c=", c));
+              my(a = mfcoefs(forms[j], bound), b = ellan(curve, bound));
+              for (k = 1, bound,
+                if (a[k+1] != b[k], error("Sturm mismatch at orbit ", j, ", index ", k));
+              );
+              print("Orbit ", j, ", c=", c, ": all ", bound, " coefficients agree.");
+            );
+            print("N5292 full-field and Sturm assertions passed");
+          };
+          iferr(verify(), E, print(E); quit(1));
+          quit(0);
+          GP
+          cat "$verification"
+          grep -Fx 'N5292 full-field and Sturm assertions passed' "$verification"
