@@ -81,3 +81,16 @@ The computation took the original three-wave reference and left its static shoul
 | .28 | 18 and 14 | 7 | .5350498038 | .161416 | 3.79026 | .0516431 |
 
 On the finer $.04$ field, the sampled minimum support was $.81238$, the sampled diameter was $3.20774$, and the raw midpoint height discrepancy before the explicit smooth correction was $3.82\,10^{-8}$. The current $L$ changes slightly between refinements, so these first two rows do not prove convergence at a fixed prescribed metric. The material witness uses a sixth-turn and mirror-paired sample weights. For the intrinsic slide the unmarked image is exactly stationary. At $.42$ the independent Gauss-coordinate check failed and no physical surface was reconstructed. The archive contains the five successfully reconstructed full-symmetry fields, coefficients, actual and prescribed normals, Gram matrices, curvatures and scalar defects. Run 47839683206, job 146699739117, completed the first five fields and failed at the sixth physical check. Artifact 16069055685 has 36,688,833 bytes and SHA-256 0f1d74b6394c4a143d20b82cdbd588cf5435036d5359f6328afeb279605e18ab. [Actual program and all five fields](https://github.com/Rogerhu12/math-research-public/actions/runs/47839683206).
+
+## Continuation on the nonzero three-wave branch
+
+The saved first nonzero field was refined twice at the same static shoulder length $L=0.6109410465008235$. The measured peak relative Gram error fell from $3.11\times10^{-7}$ to $4.67\times10^{-8}$. A pseudo-arclength corrector then varied both the equatorial material-angle amplitude and $L$. Seven successive nonzero states satisfied the working physical metric check. The stricter comparison used 577 meridional stations and 336 material angles on the upper half and its reflected completion.
+
+| Equatorial amplitude | $L$ | Held peak relative Gram error | Sampled $D\max|\kappa_i|$ | Marked RMS lower estimate |
+| --- | --- | --- | --- | --- |
+| 0.05855141 | 0.61102201 | $1.132\times10^{-8}$ | 9.56253 | 0.05514 |
+| 0.06380278 | 0.61104967 | $1.236\times10^{-8}$ | 11.36087 | 0.05983 |
+
+The second state violates the focal condition $D\max|\kappa_i|\le10$ at the sampled points. The first still requires a global tube check and sufficient marked motion. The solver stopped at that geometric crossing after seven accepted correctors. Both state files retain the full physical two-jets, the reflection and the actual Gram and curvature fields. These finite diagnostics locate a crossing on this particular static branch. Each continuation parameter has its own reference metric. Material angle shifts use one fixed state at a time.
+
+The source commit is 07a43881fd156bd467bdd5341fc209ffc1e771f8 and the source blob is b8e21bfbfadf6890129bb860c899e3e86b2c697e. Run 47841135669, job 146704794268, produced artifact 16068028403 with 82,372,877 bytes and SHA-256 3c07fdae8aee5244ea2514da4a11c73ae11ad197929d8a857355516e88fda2f4. [Reproduction and complete continuation states](https://github.com/Rogerhu12/math-research-public/actions/runs/47841135669).
