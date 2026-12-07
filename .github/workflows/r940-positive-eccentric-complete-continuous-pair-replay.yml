@@ -1,0 +1,51 @@
+name: Complete pair prices from the frozen enclosed positive disk
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-positive-eccentric-complete-continuous-pair-replay-20261207.json'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: position, sector: 0, parts: 1}
+          - {part: opposite, sector: 0, parts: 8}
+          - {part: opposite, sector: 1, parts: 8}
+          - {part: opposite, sector: 2, parts: 8}
+          - {part: opposite, sector: 3, parts: 8}
+          - {part: opposite, sector: 4, parts: 8}
+          - {part: opposite, sector: 5, parts: 8}
+          - {part: opposite, sector: 6, parts: 8}
+          - {part: opposite, sector: 7, parts: 8}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy numba python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47750499099
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pattern: new-side-enclosed-world-*
+          path: pools
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47750499099
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          name: new-side-disk-radial
+          path: pools/base
+      - run: python topics/visible-flex-new-mechanism/scripts/r940_certify_the_eccentric_positive_exit_disk_its_orbit_short_chords_and_both_rolling_balls.py pools out ${{ matrix.part }} ${{ matrix.sector }} ${{ matrix.parts }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: positive-side-complete-${{ matrix.part }}-${{ matrix.sector }}
+          path: out/
+          if-no-files-found: warn
