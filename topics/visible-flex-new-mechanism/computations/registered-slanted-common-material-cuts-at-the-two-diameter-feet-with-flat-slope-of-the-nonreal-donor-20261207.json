@@ -1,0 +1,20 @@
+{
+  "source_script": "scripts/r940_propagate_a_common_warped_metric_from_two_slanted_noncharacteristic_windows_at_the_actual_twisted_diameter_feet.py",
+  "source_git_blob": "bfdae5e122f0ef5806431cf0f4ab4a6a1de59594",
+  "dependency_blobs": {
+    "scripts/r940_propagate_every_physical_frame_on_four_simultaneous_noncharacteristic_material_sectors_of_the_actual_twisted_donor.py": "1c5c37729ee840b56370e8f28ad67a29b19cdd02"
+  },
+  "input_size": 9344501,
+  "input_sha": "76bf9d10d2f6eb622c94a40454b7e27b0955734dc34176ee2dcc2ae7865ae457",
+  "member": "held-complete-twisted-donor-1.npz",
+  "center": 0.7792622402459057,
+  "r": 0.81,
+  "coarse": [
+    2048,
+    5
+  ],
+  "fine": [
+    4096,
+    9
+  ]
+}
