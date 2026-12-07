@@ -1,0 +1,8 @@
+{
+  "source_commit": "1fccd4d61ec31459078e1862a2f8e71af3c94bfb",
+  "retained_current_manifest": "results/runs/47824607744/extension-1-read-H080-soft-sync90-completed-material-field-from-its-original-archive/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199909786,
+  "registry_sha256": "bcbe377c8774c75d9fef5150bc0281b9a8065152005ccea771676023b394ef79"
+}
