@@ -9309,6 +9309,14 @@
       "producer_script": "read_H060_fixed_free80_saved_8192_field_and_material_trials_after_its_4197_correction_4f20805d.py"
     },
     {
+      "path": "results/runs/47754978080/extension-1-H060-fixed-free80-4197-from-the-measured-half-step-and-its-8192-source/run.json",
+      "bytes": 15852,
+      "sha256": "0d05391bc5b74124ee7274cf8abdf956bae8d7aa3d930017d773f75107ba2ccb",
+      "git_blob": "5779a746bedde042156da9d6387cb759ceb22363",
+      "source_commit": "6a190658daefb6bc6bff2d93472d0fb04a879288",
+      "producer_script": "contact_H060_fixed_free80_from_the_rejected_full_step_and_2373_half_step_tiles_4f20805d.py"
+    },
+    {
       "path": "results/runs/47754978080/extension-1-read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722/run.json",
       "bytes": 2296,
       "sha256": "4c946323e50ae352bb832393c0b14bf413f30b805d3847b8b4c8eb871400dfea",

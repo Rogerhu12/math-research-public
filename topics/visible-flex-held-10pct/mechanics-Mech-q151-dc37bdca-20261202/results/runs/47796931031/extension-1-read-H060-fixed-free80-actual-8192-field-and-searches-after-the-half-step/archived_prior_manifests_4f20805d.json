@@ -1,0 +1,8 @@
+{
+  "source_commit": "6a190658daefb6bc6bff2d93472d0fb04a879288",
+  "retained_current_manifest": "results/runs/47796931031/extension-1-read-H060-fixed-free80-actual-8192-field-and-searches-after-the-half-step/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 15852,
+  "tracked_directory_before_bytes": 199854120,
+  "registry_sha256": "e475bb62479fd229606fdff0a4186fbe2498682772c5ec9a5301b25e126e7e6c"
+}
