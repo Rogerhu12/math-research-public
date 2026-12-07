@@ -1,6 +1,6 @@
 {
-  "source_script": "scripts/r940_improve_the_saved_spherical_coordinates_by_orientation_preserving_harmonic_descent_and_register_the_physical_endpoints.py",
-  "source_git_blob": "60171110f9bfe7678aff03e2d5fe8fcba44c0c2d",
+  "source_script": "scripts/r940_finish_the_unstarted_spherical_macro_registrations_from_actual_finite_boost_feasible_starts.py",
+  "source_git_blob": "45005011d50d12e71478fe5bc99cb8e4a69c845e",
   "dependency_blobs": {
     "scripts/entropy_field.py": "4f246b20cf123c7ea3ee1e9af0c832cd70eba225",
     "scripts/ambient_basis.py": "5580cce5c3baac330f58dbab6028d3f77e778e9c",
@@ -9,13 +9,14 @@
     "scripts/physical.py": "170fda5df629a7e9116bd3c436cc5a06f7d480a1",
     "scripts/reference_build.py": "e0292bca5ff97b6e24be3eceab4795eee77c3573",
     "scripts/endpoint_family.py": "e8ea392e03a5cf6f849df86e7fbccaab6c21d3b3",
-    "scripts/original_uniformize.py": "530e80bd61a4fd533cf3e4d956da668ed67f63b0"
+    "scripts/original_uniformize.py": "530e80bd61a4fd533cf3e4d956da668ed67f63b0",
+    "scripts/positive_spherical.py": "60171110f9bfe7678aff03e2d5fe8fcba44c0c2d"
   },
   "restore": [
     {
-      "artifact_id": 16055262727,
-      "bytes": 20288394,
-      "sha256": "01cce395d186c729063831e297c7e6db8666baba7b32ae8462e5612e1bd66687"
+      "artifact_id": 16057325949,
+      "bytes": 3464615,
+      "sha256": "5905f407cf8b729cb66f62e9328348dfe17d674ea7c1ae80f33082b285e183f6"
     },
     {
       "artifact_id": 16051458757,
@@ -62,16 +63,22 @@
   "unconstrained_registration_iterations": 120,
   "rotation_starts": 32,
   "constrained_registration_starts": 3,
-  "constrained_registration_iterations": 120,
-  "scope": "Restore the two completed actual physical endpoint six-jet arrays and the valid final sphere chart from run 47811957698. Use that positive degree-one chart for both endpoints, improve only the coordinates by finite element harmonic energy descent with three fixed separated vertices, and accept only strict energy decrease and positive orientation of every sphere face. Preserve completed checkpoints after every accepted step. Then perform the previously unperformed free and macro-constrained Mobius density registration. No analytic reference query, original FLASH call, geometry optimization or previous material flow is repeated. Actual chart errors and the known physical thickness failures remain explicit; this is not a full common-metric proof.",
-  "execution_route": "R940_SPHERE_UNIFORMIZATION through the proven existing reference workflow; obsolete original reference job skips the tag. Unique continuation after completed coordinate run 47811957698.",
+  "constrained_registration_iterations": 180,
+  "scope": "Reuse the completed positive sphere charts, both saved physical endpoint images and the original unconstrained density fit. Verify the actual initial-label variances in both orthogonal components, construct new finite-boost starts with actual macro at least 1.300 using the coalescence limit only as a conditional existence explanation, and perform only the macro-constrained density fits which never started in run 47813673588. No coordinate descent, FLASH, analytic reference query, original unconstrained fit or physical optimization is repeated. Chart errors and actual physical thickness failures remain; no global nonexistence or completion claim.",
+  "execution_route": "R940_SPHERE_UNIFORMIZATION through the proven workflow; original reference skips the tag. Only unstarted constrained registrations continue.",
   "original_partial_run": 47808381167,
-  "initial_harmonic_step": 0.05,
-  "minimum_harmonic_step": 1e-10,
-  "maximum_harmonic_step": 0.5,
-  "maximum_harmonic_steps": 120,
-  "maximum_harmonic_backtracks": 90,
-  "minimum_relative_spherical_face_area": 0.01,
-  "harmonic_energy_tolerance": 2e-11,
-  "original_coordinate_run": 47811957698
+  "original_coordinate_run": 47811957698,
+  "original_positive_coordinate_run": 47813673588,
+  "boost_directions": 24,
+  "boost_lengths": [
+    0.75,
+    1,
+    1.25,
+    1.5,
+    2,
+    2.5,
+    3
+  ],
+  "seed_macro_margin": 0.003,
+  "boost_component_bound": 3.2
 }
