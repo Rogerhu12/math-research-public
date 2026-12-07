@@ -1,0 +1,62 @@
+name: Exact nearby nonlinear meridional directional root source
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r556-directional-root.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/nonlinear_directional_body_root.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Fetch the exact mathematical sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+      - name: Verify both local rules and the live main revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          echo "DIRECTIONAL_SOURCE_PULL $(git rev-parse HEAD) $(date -u +%FT%TZ)"
+      - name: Download the verified physical scalar
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 47685692130
+          artifact-ids: 16005690625
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r549-input
+      - name: Enclose the nonlinear material source at both turning latitudes
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          set -euo pipefail
+          phase_dir="$RUNNER_TEMP/r549-phase"
+          mkdir "$phase_dir"
+          notes="topics/visible-flex-exact-nearby/notes"
+          psrc="$notes/r508_physical_material_integral"
+          raw=$(find "$RUNNER_TEMP/r549-input" -type f -name physical-input.v8)
+          echo "089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb  $raw" | sha256sum -c
+          node --max-old-space-size=4500 "$psrc/physical-time-input.mjs" "$raw" "$phase_dir" --jets-only
+          python -c 'import numpy' || python -m pip install --quiet numpy
+          NOTES="$notes" OUT="$phase_dir" node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import {pathToFileURL} from 'node:url';
+          const notes=path.resolve(process.env.NOTES);
+          const get=n=>JSON.parse(fs.readFileSync(path.join(notes,n),'utf8'));
+          const mod=await import(pathToFileURL(path.join(notes,'2026-12-07-e68bc6c3-R549-projected-finite-part.mjs')).href);
+          const caps=mod.generateAlignedCaps(get('2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json'),get('2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json'),{eta:'1.3351e-10',southShift:'2.501e-11',northShift:'4.501e-10'});
+          fs.writeFileSync(path.join(process.env.OUT,'aligned.json'),JSON.stringify(caps));
+          JS
+          python "$psrc/nonlinear_directional_body_root.py" "$phase_dir"
