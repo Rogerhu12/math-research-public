@@ -109,10 +109,18 @@ function fixedCutMetrics(P){
  return [{w,u:us,rho:rs,a:div(sub(one,us),add(one,us)),b:zero,e:zero},
  {w:["3312066147000273019922233541979523467","3312066147000278903333586311955077264"].map(BigInt),u:rt(sub(one,sq(rn))),rho:rn,a:div(I('.4175'),A),b:div(B,A),e:div(I('-.3975'),mul(I('.835'),A))}];
 }
+const selectedData=[{"d":-2.1031754919783023,"ac":[0.0011693004590207202,5.751725355736238e-10,4.3626825363179457e-16,-9.926672533264611e-17,1.0896775737019035e-16,-9.353014432353125e-17,1.0346589548095664e-16]},{"d":-2.103269320623463,"ac":[0.000138107718735215,4.856229083198787e-14,6.179827442698578e-17,-9.989082336123589e-18,3.9618792203092895e-17,-3.194900776526842e-17,3.41896465360158e-17]}];
+export function selectedCurvatureHeads(){
+ const P=pairedFieldPrimitives(),m=fixedCutMetrics(P);
+ return selectedData.map(({ac},i)=>{const C=approximateRadial(ac,i,Number(m[i].u[0])/2**128,7,28,12);let er=P.zero;
+  for(let j=2;j<=7;j++){const a=[...C.U[7+j],...C.U[7-j]].map(P.as).reduce(P.add,P.zero);let w=P.one;for(let l=0;l<j;l++)w=P.mul(w,P.I('1.01'));er=P.add(er,P.mul(w,P.abs(a)));}
+  return {tail:er,w:m[i].w,rho:m[i].rho};
+ });
+}
 export function physicalPolarMoments(state){
  if(state.degree!==96||state.warp!==.43)throw Error('wrong original state');
  const P=pairedFieldPrimitives(),cap=actualPolarTracePrimitives(),m=fixedCutMetrics(P);
- const ac=[{"d":-2.1031754919783023,"ac":[0.0011693004590207202,5.751725355736238e-10,4.3626825363179457e-16,-9.926672533264611e-17,1.0896775737019035e-16,-9.353014432353125e-17,1.0346589548095664e-16]},{"d":-2.103269320623463,"ac":[0.000138107718735215,4.856229083198787e-14,6.179827442698578e-17,-9.989082336123589e-18,3.9618792203092895e-17,-3.194900776526842e-17,3.41896465360158e-17]}];
+ const ac=selectedData;
  return ac.map(({d,ac},side)=>{
   const J=7,K=28,u=Number(m[side].u[0])/2**128,C=approximateRadial(ac,side,u,J,K,12);Object.assign(C,{J,K,d});
   const curve=verifyRadialTrial(P,C,side,m[side]);
