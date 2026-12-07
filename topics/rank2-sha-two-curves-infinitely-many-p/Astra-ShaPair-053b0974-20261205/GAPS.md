@@ -67,3 +67,5 @@ R193把原B及两原辅助角J置入一张真实Q²退化Fourier矩阵，mixed m
 - R195 signed new branch: the full local ring and its unique totally ramified DVR quotient are proved, but no infinite degree-one supply is known here. This is still an adjoint coordinate; its relation to the original Kummer index is not supplied by the Hecke-ring argument.
 
 - R195 fixed-p trace: the seventh supplement proves an exact cohomological reading only after the size-bound isolation of supersingular points. No short-interval Frobenius supply, cancellation of the entire ordinary locus, or original-mother nonvanishing has been proved.
+
+- Actual mixed-conductor traces: the second R63 supplement supplies simultaneous characteristic-zero nonvanishing and zero negative auxiliary primary groups, while its positive residual equality preserves the original obstruction exactly. It does not prove a new original success prime or the required infinitude.

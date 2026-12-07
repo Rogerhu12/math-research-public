@@ -695,3 +695,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global全文独核完整fine frames、Hasse排ordinary、实际Kummer sheets和p³整分母；Stacks完整curve trace及twist原文核。
 - 窗外完整固定j纤维可贡献非零；未断言全ordinary总和、所需short Chebotarev或原mother非零。两原Sha目标持续open。
 - 4ef1c53d8a44bf339384e23025980a065359e78b四文件immutable已恢复精确核对，#85 7490455980逐字回读；17:16配额退避期间证明在V8持续。
+
+## 2026-12-07 17:35:10 UTC — simultaneous nontorsion of the actual mixed-conductor traces
+- root/global完整独核actual common Kummer span、整annihilator、全places reduction、两CM GZ和usual Selmer；Gauss高度给交集≫logX。
+- 负辅助primary零，正辅助残余维数恰原Sha[p]，两原目标仍open；不给第二ell短界，不将各斜整除独立累加。
+- R195固定trace 2dc924b99a5e8c009d1a4226bad8748066c57528六文件exact、#85 7490502250逐字回读；该评论的“七个”应为“六个”，在本次协调评论更正。
