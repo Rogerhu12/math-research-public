@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1293。此前原公式、执行史及完整交接逐字保存在[截至 R1292 的交接](notes/2026-12-07-handoff-through-r1292.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成，持续研究。** 固定秩至少二的一条曲线或有限族，证明无穷不同研究素数的整个通常 Sha 主部有限。最新正式 R1294。此前原公式、执行史及完整交接逐字保存在[截至 R1293 的交接](notes/2026-12-07-handoff-through-r1293.md)。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常 Selmer 门与原 Jacobi 行
 
@@ -40,18 +40,18 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 
 在前项同一原有向代数数上，二元格的向量值 theta 差为尖点形式。Petersson 范数、未归一 Hecke 系数与非本原项的 Möbius 恢复给所有分裂素位同时有效的估值上界。仍须证明真正的原局部算术非零。[完整证明](results/R1293-a-uniform-bound-at-every-split-prime-of-the-native-quaternion-divisor.md)。
 
+## R1294 真正立方角导数在经典半斜率投影的读取
+
+原四元数角对数经两条真正权一分支及旧 Euler 因子进入近过收敛权二源。归一化的半斜率迫使其在零次滤过并由 Coleman 经典性给出原一阶矩在两根的独立读取。固定 CM 裂分下的无穷素数非零尚开。[完整证明](results/R1294-the-original-cubic-angular-logarithm-in-a-classical-half-slope-projection.md)。
+
 ## 最近实际同步
 
-2026-12-07 22:36:07 UTC 已实际 git pull --rebase --autostash 至 origin/main **f69fbdbaecba407c6797c00fb0b82356e0fc9482**，相对 d082c10e 两 README diff 空。此前全部 pull、固定 README blob、19:35 私 QUEUE 状态和原留数勘误逐字保存在[截至 R1290 的交接](notes/2026-12-07-handoff-through-r1290.md)。上次实际同步后至迟一小时再次实际 pull。
-
-2026-12-07 22:43:49 UTC，原发布会话中断后以 GitHub Contents API 逐件核验并补齐 R1291。已在提交 4d76caf8ac9bf32dc5b26a3e831d7cfc2d34bb36 读取根及题 README 的 blob，分别为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb，均与已核规则一致。上段的 22:36:07 UTC 保留为最近一次有回执的实际 pull。
-
-补充实际同步：2026-12-07 22:46:09 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **e15b815842d22f4235f36aebe1e57e2002ad4504**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
-
-补充实际同步：2026-12-07 22:57:58 UTC 执行器恢复后重新blob:none部分克隆并完成实际git pull --rebase；本次已读 origin/main **6c8f40400696150a0cbe86213603557d237a00f2**，两README相对已读固定blob b9484a59/b886e004差异均空。待推全文均另备份workspace；该次真实同步将在下一结论一并提交。
+此前实际pull、R1291/92的API回执、两README已读blob、原留数勘误及19:35私QUEUE状态，完整保存在[截至R1293的交接](notes/2026-12-07-handoff-through-r1293.md)。
 
 补充实际同步：2026-12-07 22:59:41 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **d1217cd6dbc17f8af9c09540c594c64c1a0c3705**，相对6c8f4040两README diff空。非快进时立即rebase重试。
 
 补充实际同步：2026-12-07 22:59:50 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **7db8b16b2d956283ef5d787947e59798f2b5516a**，相对d1217cd6两README diff空。非快进时立即rebase重试。
 
 补充实际同步：2026-12-07 22:59:58 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **ce13a08ed6861e1fdc104dfeb9fc574c5281f71c**，相对7db8b16b两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-07 23:01:46 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **72ac6e715bb3a14677dd505760ba49ae542ce916**，相对ce13a08e两README diff空。非快进时立即rebase重试。
