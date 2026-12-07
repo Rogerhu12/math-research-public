@@ -56,6 +56,8 @@ $r_q^+=r_p+\#\{\text{cyclic factors of }A_p\text{ of order at least }p^j\}$ is e
 
 ## What remains across primes
 
+The [earlier fourth-order tensor calculation](2026-11-13-original-heegner-fourth-jet-and-derived-heights.md) treats the same one-sided second moment after projection to a degree-$p$ field under $p\parallel\ell+1$, $p\nmid a_\ell$, and the odd branch of its lattice decomposition. Formula (1) treats every admissible inert prime, arbitrary $p$-power depth and the full point lattice. It uses Darmon's Theorem 3.15 directly to obtain the exponent bound.
+
 It suffices to prove that the orders of the actual classes $B_\ell$, with $\ell$ running through these inert primes, have infinitely many distinct prime divisors. Dirichlet's theorem gives eligible $\ell$ for every large $p$ and any prescribed $j$. It gives no lower bound on $v_p(\operatorname{ord}B_\ell)$. Unbounded orders supported on a fixed finite set of primes would also leave the question open.
 
 The quotient retains a second layer even when the image in $V/\Delta V$ vanishes. Indeed $\Delta$ induces $V/\Delta V\simeq\Delta V/\Delta^2V$ by injectivity. At any precision $p^j\mid n$ the identity $\Delta U=-\sigma W\bmod p^j$ shows that $U$ detects a nonzero first derivative as well. When $W=0\bmod p^j$, it puts $U$ in the $G$-fixed subgroup modulo $p^j$. In this case conjugation gives the negative sign on $U$ by Darmon's Proposition 3.11 and Lemma 4.2, since $NY=0$ and $E$ has root number $+1$. These statements specify the actual point on which horizontal input is needed.
