@@ -152,3 +152,27 @@ Apply [R2095, equation (1)](../results/R2095-an-effective-linear-conductor-bound
  P_M^2\ll R\,\operatorname{sf}(uv)\log^5\!\bigl(3R\,\operatorname{sf}(uv)\bigr).   \tag{10}
 \]
 For square \(u,v\) the right side is \(R\log^5(3R)\), independently of every pole, including poles of valuation prime to three. This bound applies also when the two-division fields of \(C\) and its CM comparison agree. It is obtained from the first escaping level and the two specified horizontal tangents, with no assumption on the ordinary class number. The evenness assertion in (9) is a consequence for the pure cubic field of the parameters themselves.
+
+## 8. One denominator product for every positive square \(c_4\)
+
+For a non-CM curve with \(c_4\) a nonzero rational square, use the coprime signed coordinates \(a,b\) of [R2108](../results/R2108-square-c4-at-full-depth-and-fixed-supersingular-reductions.md):
+\[
+ J=432(a+b)^2/(ab),\quad k=\mathbf Q(\sqrt{3ab}),\qquad
+ R_+=\prod_{\substack{q\ge5\\3\nmid v_q(a+b)}}q,\qquad
+ W_4=\prod_{\substack{q\ge5\\4\nmid v_q(ab)}}q .
+\]
+Let \(P_{\rm all}\) be the product of all attained maximal exceptional depths, with \(p>37\). For every \(\epsilon>0\),
+\[
+              P_{\rm all}^2\ll_\epsilon (R_+ W_4)^{1+\epsilon}.        \tag{11}
+\]
+The uniform constant in (11) is allowed to be ineffective. On the common-field branch the effective bound (10) holds with \(R=R_+\) and \(\operatorname{sf}(uv)\) replaced by \(W_4\). Poles of valuation divisible by four contribute nothing even if their valuations are prime to three.
+
+Indeed R2108 gives the same Cartan field \(K\) for every exceptional prime of the curve, either \(I=\mathbf Q(i)\) or \(M\). When \(K\ne k\) the identity on \(k\) extends to an element acting nontrivially on this one field \(K\); this includes \(k=\mathbf Q\). Thus [R2098, equation (1)](../results/R2098-simultaneous-noncommon-cartan-quotients-without-even-pole-support.md) takes **all** the attained depths at once. Its positive contact product is \(R_+\), and its sign-field discriminant is at most \(24\prod_{q\ge5,\,2\nmid v_q(ab)}q\le24W_4\). This whole noncommon-field branch was already in R2098 and R2108.
+
+If \(K=k=I\), the two square classes \(J-1728\) and \(J\) agree and equal \([-1]\). Consequently \(J\) is a negative square, and \(v_2J\) is even. The Gaussian row of R2108 therefore requires \(v_2J=6\). The dyadic unit \(s=\sqrt[3]{J}/4\) is \(7\bmod8\), since every odd unit equals its cube modulo eight. The order-eight inertia row of [R2102](../results/R2102-the-complete-dyadic-table-and-simultaneous-fourth-power-depths.md) gives the local square class \(-3(s^2+3s+9)\equiv3\bmod8\), inconsistent with \(I_2\).
+
+It remains to take \(K=k=M\). Now \(J=-3X^2,\ J-1728=-3Y^2\) with positive rational \(X,Y\), so \(Y^2-X^2=576\). Equivalently \(J=-432(t-t^{-1})^2\), with \(t=(Y+X)/24=u/v>1\) in lowest terms. In the \(a,b\) coordinates the two coprime absolute values are \(u^2,v^2\), in either order. Thus \(W_4\) is the square-free part of \(uv\) away from six. The curve \(C\) above has this \(J\), and its scalar quadratic twist to the original curve leaves the projective level-four quotient unchanged. R2094 gives the required full residual \(S_3\) on the two-torsion.
+
+The tangent calculation in Section 5 used the prime-to-six hypothesis only at its last step, to remove \(t=3,1/3\). Here those values give \(J=-3072\); the specific curve \(C:y^2=x^3-192x+1280\) has good reduction at five. Its equation modulo five is \(y^2=x^3+3x\), with ten points and trace \(-4\). Five is inert in \(M\), so Frobenius would have trace zero modulo \(p\). The scalar quadratic twist to the given curve cannot alter this test. For every remaining actual input Sections 5–6 give the full mod-four \(S_4\)-quotient even when \(3\mid uv\); only the group calculation and (8) are needed. The first escaping level is four. R2095 then has \(D=3,\,U_{\rm pos}=R_+,\,V_1=W_4\) and proves the effective claim.
+
+When \(W_4>1\) in the common branch, a pole already has valuation \(2\bmod4\), so R2094 previously forced the same first escaping level. The new part of (11) is the absence of every denominator prime on the common \(M\) branch when all its pole valuations away from six are divisible by four. Neither \(R_+\) nor \(W_4\) is bounded across this family.
