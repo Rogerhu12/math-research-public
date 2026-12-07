@@ -56,3 +56,16 @@ h_{qq}=\langle F_{qq}/r^2,\nu\rangle.
 ## 4. 本轮未付的条件
 
 新公开计算的结果须读取完整返回后另记；发布源或Actions成功均不等于科学通过。需要真实未偏置的全角n/m匹配、同一整体刚体姿态下的完整C²缝、全角Gram/极点光滑、连续直径/reach以及全时间像距。裸材料相位仍只给材料位移；像改变要用已登记的真实几何机制并对同一最终闭面支付全部余量。
+
+
+## Complete public run, 2026-12-07 16:20 UTC
+
+Run [47865115063](https://github.com/Rogerhu12/math-research-public/actions/runs/47865115063), job 146789251844, naturally completed. Its full 60,566-character log was read; all twelve source SHA-256 values matched the manifest above. The actual post-checkout pull/read was `8d79f6a3bead3b78fd296271ed7bd7d472afaaf3`, with immediate empty diffs for the root, topic and definition READMEs. This was an actual CI pull, not an API read.
+
+The original 12-attempt budget returned 9 accepted continuation states, 8 actual Cartesian world reports and one reported final-audit exception. The accepted parameters were 0, .013, .0299, .05187, .0661505, .075432825, .0874998475, .10318697675 and .11338361076250003. The last accepted state had transformed defect \(1.9482515492271618\,10^{-5}\), but its **unoffset physical** return had Euclidean norm .7912794143584931 and maximum row .5254898097266933. Its full 512-angle tail was .43813593326640005, and minimum Q was .3140132263359508. Thus the original offset was still physically substantial.
+
+At that last state the independent cap refinement failed with `spin Newton stalled at 0.00021909431273647861`. The driver caught and printed this exception and exited zero after its allotted attempts. Accordingly, a successful process exit does **not** supply a final Cartesian audit. No world report from an earlier state is transferred to this state.
+
+For clarity, the preceding accepted state, at .10318697675, actually returned north-cap Gram \(2.4408113312042473\,10^{-8}\) and curvature 1.604835280963577; north shoulder Gram .008864286631200206 and curvature 2.6567037344906352; south Gram .00008927632749570052 and curvature 2.6971973460332026. Its finite diameter sample was 2.8312204347727694, finite CD was 7.636360242704083, and the **old four-marker** diagnostic was .5815161350119596 / D = .20539415718742207. The one-pose X/U/T/N seam errors were .24639976170483172, .30600386951047825, .40890420077777473 and .3764458023359487. These failed seams and Gram errors preclude interpreting those separate geometry diagnostics as a closed macro surface.
+
+The generated runtime output is the Actions artifact 16081690010, 48,799 bytes, ZIP SHA-256 `64e2842c602cdd81410a588f18caae7ab30de16ccf34a19a838a57b707dae20b`. The complete pure sources, literal independent input and exact command above allow regeneration without that artifact. No generated state array is copied into Git. This original scientific budget is fully returned, including its failed final audit; it is not to be rerun unchanged. The continuing experiment changes the actual north controls and uses the true n-chart/full mixed trace, plus a formulation retaining the full Gauss polynomial through zero hoop curvature.
