@@ -2,6 +2,7 @@ import {readFileSync,writeFileSync} from 'node:fs';
 import {ONE,I,U,Z,min,max,fromFloat,add,sub,neg,mul,div,sq,sqrt,exp,scale,abs,hull,jets,toFloat} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
 import {directedR487Metric} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
 import {physicalRadiusOracle} from './2026-12-06-e68bc6c3-R487-low-schur-physical-radius-oracle.mjs';
+const sym=x=>[-abs(x),abs(x)];
 function curvatureCells(data){
  const amp=directedR487Metric(data,{eta:0,lambda:0,order:3}),cn=amp.charts, L=I(1/64),R=I(1/16),w2=sub(R,L);
  const J=jets(3),half=I(.5),H=(a,b)=>a.map((w,i)=>hull(w,b[i])),ZJ=J.c(Z),

@@ -17,7 +17,7 @@ def price(source,metric,l,r):
     # Use the common Q at the rim without normalizing its period to 2pi/3.
     # R505 bounds every complete suffix integral of the common h, hence every
     # subinterval by .401 (also by direct integration of absolute values).
-    habs=np.array([x['h'] for x in a]);H=min(.401,np.sum(dt*habs))*(1+1.e-10)+1.e-14
+    habs=np.array([x['h'] for x in a]);H=np.sum(dt*habs)*(1+1.e-10)+1.e-14
     rmin=math.exp(-H);rmax=math.exp(H)
     angle=np.array([x['hAngle'] for x in a])*dt
     beta=rmax/rmin*np.cumsum(angle[::-1])[::-1]
