@@ -7,8 +7,7 @@
 ## 同步与完整历史
 
 两库已实际blob:none部分克隆；私库QUEUE普通CLI提交4b44e0c870ee12afb3033e6bdf1956871055b5c0已标进行中。根/题/定义README全读，blob依次b9484a599d60e395cafa7258690df32bca330fc2、ae89a2f979b9505f32f3c8fe44a30b97d63e249e、0fcd0958b4c11d310601a8add083087d6c038b90。
-[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/6de913e1c5d6b19d625019f2ed179fbbe5c66dd9/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部旧结论、实际输入、恢复/磁盘满/tmpfs失效、重建、NFF/rebase及更早逐次三规读取链；所有原源和未知尾责任继续，不把导航精简当已解决。
-22:37恢复后的首次成功实际pull/read为 `a57cb12f4e2fb7f89788978086e01c0e93d4e9cf`（2026-12-07 22:37 UTC），三规差为空。22:33首次恢复pull超时后立即比较 `84ff79eba8e9bf1883629c8d5567857daababa4c`，随后pull被上次遗留index.lock阻挡后立即比较 `6a6d7125e75e362ba205f6ff34af0b47e8f42b34`，也均空差；确认无git进程后保留并移出自己的陈旧锁，再pull成功。此前21:42已实际pull/read `83710982c52e4909183f939b9466529cba0853a0`。global于22:49独立pull/read `39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40`，三规空差；其发布R1397时另外实际读取 `a2be3b02573806f7d74ebfad1b7b47db78f91751`、`c89b233d04ce70b9eeb27429778d9aee08eceb50`，三规空差。期间宿主502/API限流时继续V8整域计算及小文本保全，API读取不冒实际pull。至少每小时实际pull、每次立即比三规。根持久checkout为active/native/public-work，splitIndex开启；不删其他会话文件。
+[整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/f7fc73c17e389bc472e5633262180be2351954ce/topics/visible-flex-larger-amplitude/HANDOFF.md)保全部旧结论、原输入、逐次三规读取与恢复/NFF/磁盘满责任；历史链接及未知尾继续。原生实际pull/read均立即比较三规，至少每小时一次，有差即执行；最新记录列于页末。根持久checkout active/native/public-work，splitIndex开启。22:53共享磁盘满及随后宿主断线，保留本地未推科学提交，按根8继续小文本API保全；API不冒实际pull，不删其他会话内容。
 [当前准确缺口](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)及上述固定H共同保全历史导航。
 
 ## 已付的新数学输入
@@ -27,7 +26,8 @@
 [全Cartesian平/扁南盘比较及四冷源](notes/2026-12-08-c3-cartesian-flat-and-oblate-comparisons.md)保全部实际预算：平南五阶段真G .360264、C·D10.2603；扁正南真帽加全2jet肩G .451674且极距过长。均非合格，不原样重跑。
 旧强北双轴七返回、完整Codazzi矩和下一宽帽字均已全返失败，全部实际输入/冷源沿固定H和原正文留存。正南帽+有号肩的一阶仅给极点线；强幅必须纳入受迫j6及更高角、均值g和实际单姿，不能以线性共振当非线性闭合。
 
-当前两组分别用完整II/Gauss与真XYZ三Gram联立。冻结北界退到n严格同号的正纬，把其后原负袖与南带作为同一受控域；原强圈只当新物面上的内部材料标记，实际坐标、直径和全曲率重算。普通南极两端受迫k6已真配回，小幅整面误差呈三次缩放；这仍不是有限幅解。后续XYZ已实际进入宏标/厚度邻近区，继续以全域实际Gram和最密曲率峰优化，完整冷源/实际预算逐项发布。不同g的这些幅度试算不冒同一g精化。
+[真正两极帽的完整stage1–4](notes/2026-12-08-c3-cartesian-whole-design-through-genuine-poles.md)及六个新冷源已付。forced k6只把小幅残差推到三次，ε=.15仍G_arc1.05403。其后22/27/20/22接受步，真极帽与二阶体全2jet拼接；最密N540/Q128同一闭XYZ：G=.07209360、C=2.69931481、D样本3.58729504、七标.20768236D、CD9.68324、普通支持>.52016。均为完整数值比较；尚欠连续几何证、ppm与固定g原容差，裸phase同像。所有g/原强圈实际坐标均重算，不冒同g精化。
+完整II/Gauss与真XYZ两组继续联立：冻结北界退正纬、原负袖全部释放为内部物面；whole-S²标量H消Codazzi和两极正则，完整Gauss及新世界几何仍未解。单Gauss拟合可掉宏幅，必须同时约束同一闭XYZ的材料标、C/D/支持。
 
 [R1399](results/R1399-radial-jet-lock-above-a-square-root-second-form-modulus.md)在完整共享2jet渐近口证明 |ΔK|≤C(√sω+ω²+s²)，故ω=o(√s)锁K′，一般C²未排。全jet锁只在两边II足够单侧光滑时成立；裸C²只直接给共有R,p,K。光滑g本身不保证II光滑。一般C²特征边界层未排，不能把有限光滑Fourier失败提升为C²不可能。当前仍优先正纬释放的光滑整域构造。
 
@@ -46,6 +46,4 @@ R1377闭宏/像变/reach但G.003807；R1381宏精确开带有768边界边；R136
 [完整派生数据retirement](notes/2026-12-07-generated-actions-retirement.md)含全部原源/参数/实际预算/结果/哈希与逐字恢复。Run143三份、Run145三份、Run146两份已退派生观察，所有科学输入留存。Run145最后一份实际删除4f658eff；Run146两份62d1da69/ac3088cf，完整源121450B、实际69/69审计及失败原值均留。Run13/14已检查为官方cancelled且科学尾未返，保留；Run39/73/100/136/151/160/164、p12缺源等未知责任不动。R1353空号/R1362预留沿旧H/GAPS。
 在4f658eff由完整非递归树差精确计本题199928231B；其后仅Run146保全6559B和两删除120063B，ac3088cf为199814727B。新源继续计预算；不存派生数组、不切块、不改历史。
 
-22:53原生pull因共享磁盘满失败，随后立即实际三规比较 `ae870d2323fe466b4a064be6603ee6c5f1ccb1f1`，空差；已保留本地未推科学提交，宿主又断线后按根8用小文本发布。
-
-恢复后实际pull/read（每次立即比较三规）：`ade57d39f953534c6916ba5850c8f4b0077c5c49`、`ebaf4ee713ddae7c86075c3d19c427b73a062a8b`、`a9d095b5f15ba794ce603b103f6bbd32c73a4296`、`d24160d634ecdd5f2d1757841682393c12b02970`、`611af6228333bc5a711518bda6790dd5b6c52a5d`、`4bdb224ace9e63e10fb361c9fef1fa442697c132`、`83710982c52e4909183f939b9466529cba0853a0`。此前全部实际链见上方固定H；本页另区分global独立读取与根读取。
+恢复后实际pull/read（每次立即比较三规）：根最近成功 `ade57d39f953534c6916ba5850c8f4b0077c5c49`，随后磁盘满失败仍立即比 `ae870d2323fe466b4a064be6603ee6c5f1ccb1f1`；global独立 `39c8ad7b1b0587bc49d3bf7a1e1bb0525def4e40`。均空差，全部更早实际链见上述f7fc73c固定H。
