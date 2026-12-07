@@ -4,6 +4,9 @@
 
 ## 1. 唯一完成量词与覆盖
 
+- **R2111**：[原二次同源在真实三次域的整型秩与中心零](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。J>1728非整、原E[2]为S₃时，不限原K/D_F及p分歧；≳p^(1/3)偶PS型中每个g在同一真F增秩且L(g/F)中心至少三零，共≳p^(4/3)系统。每型≳p^(1/3)/logp有L′(g)真非零，指定g⊗W至少双零。实δ扭保W，同一g/δg共用Rankin因子，原六次H上至少六零；Zhang A与系数域相等付准确秩桥。仍缺实际同一g的共同非零或秩上界，不能把三/六零本身作排点。
+
+
 - **R2110**：[同一正有理J的本原六次/四次方程](results/R2110-sextic-and-quartic-equations-for-the-same-positive-rational-invariant.md)。0<J<1728；原[k]=[−3n]且m/(27d)六次，或原(1728n−m)/108四次，严格给x²+dy⁶=Bᵖ或v⁴+du²=Bᵖ，互素、B素6p，原K仅i/M并付准确二表。两式d1/2/3全p37；其余固定d明确阈值和两条含准确类数条件的渐近行已付。六次偶d且n平方给d≫εp^(1−ε)，K=M且B立方给p²≪d log⁵(3d)。同一J，无反射异常性假设；d任变及表外/阈值内输入继续。
 
 

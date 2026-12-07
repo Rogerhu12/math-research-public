@@ -53,3 +53,19 @@ R2109成功e995a8b9d0559d44f85be236b1862c644a27e15d/blobd241003fb3e77d4ac0af9558
 - **R2110**：[同一正有理J的本原六次/四次方程](results/R2110-sextic-and-quartic-equations-for-the-same-positive-rational-invariant.md)。0<J<1728；原[k]=[−3n]且m/(27d)六次，或原(1728n−m)/108四次，严格给x²+dy⁶=Bᵖ或v⁴+du²=Bᵖ，互素、B素6p，原K仅i/M并付准确二表。两式d1/2/3全p37；其余固定d明确阈值和两条含准确类数条件的渐近行已付。六次偶d且n平方给d≫εp^(1−ε)，K=M且B立方给p²≪d log⁵(3d)。同一J，无反射异常性假设；d任变及表外/阈值内输入继续。
 
 冻结59bb8a4e35c6d79a01f9c741fed79fbc312cd79d/blobaeb8a58643903a67c5b33763d3d0f10f0cf29f23根全文及归约独核。PVT最终Th5.2及7/8两表、GMP小d§3.2与Th3.4–3.8、GMP2025最终Th3.23/3.24、BEN1、Koutsianas1均根直接读；d5的499采用六次证明加更新large-image，正文说明打印y⁵误植，未把五次定理偷换。2025六次正文classnumber素6条件全部保留；Th3.23定位修为刊本1917。原R2093和R2040正文直接读，平方分母的bare f₂与立方B的AB各付自己条件；旧d1覆盖不重登记。R2108两号已成功062da68739d26821847040999a7216e480ba0bf3/blobb736033c5e49a2b8356fa3979a31c7d45434db27，逐字回读。
+
+## 2026-12-07 — R2111真实二挠三次域与六次域
+
+- **R2111**：[原二次同源在真实三次域的整型秩与中心零](results/R2111-original-two-isogeny-packets-over-the-true-cubic-field.md)。J>1728非整、原E[2]为S₃时，不限原K/D_F及p分歧；≳p^(1/3)偶PS型中每个g在同一真F增秩且L(g/F)中心至少三零，共≳p^(4/3)系统。每型≳p^(1/3)/logp有L′(g)真非零，指定g⊗W至少双零。实δ扭保W，同一g/δg共用Rankin因子，原六次H上至少六零；Zhang A与系数域相等付准确秩桥。仍缺实际同一g的共同非零或秩上界，不能把三/六零本身作排点。
+
+原3268全文、增补569f及display修复60cad2ba708eb794b62e1dee1353934ac6b3ba07/blob25e5f8a0fe2026c475b9f4a183d21d7c4ff23512根读取。Zhang Annals153(2001)ThA p28和Mao–RallisCJM52(2000)Th1 p172根原页读，采用前者直接对any A的版本；后者仅好处定义，有限坏Euler中心不改阶，未误引全处断言。系数域在真非正规F前后一致、全处PS⊗W与δ扭符号、同一t/−t物理首项、E₁导数矩均独核。八线及单因子两稿根也全文读，仅此处所需有限型/首槽与矩已用，另S₄ BSV桥未冒充同一S₃。
+
+R2110已成功34d4416edce8daa988cc62b5e47c4b675b7d1703/bloba102c9da226ff9dd894cd50e45aeda5ae944bfc0并逐字回读。kummer新整n/高度反向源99fce0524b1a6e911600cb9b7e30322712fef1b2/blob5c21699a5ce63ec71501e0b5619482138ee95ae3根全文读取；height独核，root已直接重读R1928/R1947所用几何/整对应，下一应用核。终端13:17恢复，已启动双库实际pull，只有收齐完成输出及规则差异才更新实际收据。
+
+13:17终端恢复后，公库实际git pull --rebase于13:19:26 timeout，已fetch至bd4430f3但HEAD仍6669e32533cd262522c335f06219907c10188fd1；私库13:19:51 timeout，fetch至e5331e27bf而HEAD仍c216f9667aaaf431cf1dbf2db58564c4b89d8c5a。每次pull后已检对应README blob，均未变；私QUEUE对应行仍本会话2026-12-07进行中。kummer13:20:35的API409亦即刻走真实pull恢复，root共同消费其收据，未重复触发。
+
+2026-12-07 13:21:16 UTC公库实际git pull --rebase成功HEAD290914cb03b76c24e63e8a78d4ba8eb43dc805fc；13:21:21私库成功HEAD2c4b29796a2321c6be14e78e20ff9f312ce5efe8。run47758374113/job146664760609完整setup至cleaning日志root亲读；三个README另按这两个实际HEAD直接取回。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实pull≤14:21 UTC。
+
+R2111首次CAS13:23:24 UNKNOWN，失败对象4225bf0acc1865547b15986e235af706ab1ad033；同调用即刻触发双实pull。13:23:36起REST403限流，CLI随即断线，待交全稿和五元保留且继续推导；13:30退避后REST恢复，root读全新日志和规则，再查fresh H后从新main整树重建，不重放失败对象。
+
+2026-12-07 13:23:38 UTC公库实际git pull --rebase成功HEAD4899e1a89ea7b0cd3c01af5c02ee57759ca39d7d；13:23:44私库成功HEAD363d7cdb9d26115ba47b6ffcbf2ef6e92ddf91b8。run47758374113/job146666230958完整setup至cleaning日志root亲读。实际git对象给公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714，三规则均未变。下一双库实pull≤14:23 UTC。
