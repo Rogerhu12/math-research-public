@@ -18,6 +18,15 @@ R580 已另付真实中央两极间二阶及以上的全部 Born 作用，包括
 
 ## 从余源到精确闭解
 
+R580 的旋数与 R584 波算子对应同一个非线性输出的真实微分。以该场为锚，令 \(N=F/W^{3/2}\)、\(l=(-C)^{-\chi}\)，在输出角上应用 R501 的时一流 \(\Psi\) 与正权 \(m\)。固定原辅助列及弱归一，使锚上仍是实际物质投影值。R517 的环带行有精确恒等式
+\[
+ -D_v{\cal T}/(w_*^2l_*)=
+ \operatorname{div}_{g_*}\!\left[W_*^{-3/2}
+  \bigl(\operatorname{cof} B_*-\chi F_*\Pi_\theta/C_*\bigr)\nabla\right]
+ -2K_*/W_*^{3/2}-3F_*/W_*^{5/2}.
+\]
+在负带和两根 \(\chi=1\)，主矩阵去权后的行列式恒等于 \(K_*W_*\)，无须 \(F_*=0\)。原始非零余源仍须进入求解。辅助量消失时，角流可逆、乘子非零，故完整零集等于物理 \(F=0\)。在新锚上若取解析条带 Newton 估计，可令 \(E_0,E_1,E_2\) 分别为 \(lN\) 的锚值、线性项与二阶余的范数，\(x=\|X\|/d,\ y=\|Y\|\)，其中 \(d\) 为一次缩带宽度。流的二阶积分式给余 \(e^y[E_2+(x+y)E_1+(3x^2/2+xy+y^2/2)E_0]\)。将这条公式化为容纳真实全余源的半径，还须同场计入度量、帽、有限反馈与控制参数。 [主矩阵恒等式](results/R499-a-nonlinear-normalization-with-the-exact-type-fixed-principal-symbol.md) · [输出流和带宽余项](results/R501-an-exact-self-adjoint-newton-row-by-an-angular-change-of-the-residual.md) · [冻结外列和闭根](results/R517-one-frozen-auxiliary-profile-gives-the-exact-annular-operator-at-the-physical-phase-root.md)
+
 须在一个具体场上同时给出原始两正帽、全角体方程、规范及物理参数的解。若用有界右逆或有损迭代，需证明原始带符号余源落在已定价的像邻域中，给出平滑损失、非线性余项和足够小的最终强误差。若用有限维约化和度数，则须对包含实际余源到零的同伦证明边界无零、紧性及强范数恢复。Fredholm 指标或有限个度量列的线性满射只能识别可用参数。改变冻结剖面时必须在新方程中重计源；在一个真正的完整零点上，按 R503/R517 的假设再用 Kazdan–Warner 配对消去 \(\kappa\)。[物理增广消项](results/R503-the-physical-border-vanishes-at-every-complete-augmented-root-in-the-final-neighborhood.md) · [R571 完整源](notes/2026-12-07-e68bc6c3-R571-complete-angular-body-after-polar-matching.md)
 
 ## 从闭解到验收
