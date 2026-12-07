@@ -1,0 +1,50 @@
+{
+  "next_tile": 3947,
+  "tiles": 4436,
+  "partial_sha256": "8fa365d1e57f95c8146f7ebb52f63e3ec45fa8375180429b88ce79db0aba919c",
+  "schedule": "98b15fb53b7e3969e6201551babc9f185c29fe63fda4e694e5c74f4805cfccbf",
+  "endpoint": "8a1037711f6a430ebde7165ecda4816a434939700a320c795fa59a493f2e82c8",
+  "source": {
+    "angular_weights_sha256": "16fdebf6dc4ca390bea1a875f1abff6f868191099c6c63aecf517e48e5dbc56c",
+    "axes": {
+      "cap": {
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "nodes": 160,
+        "panels": 32,
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354,
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      },
+      "shoulder": {
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "nodes": 4275,
+        "panels": 855,
+        "q_first": 0.00014981595351801376,
+        "q_last": 1.9161915587412588,
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+      }
+    },
+    "cap_panels": 32,
+    "kind": "source",
+    "nt": 8192,
+    "order": 5,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "radial_node_and_weight_hashes": {
+      "cap": [
+        "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      ],
+      "shoulder": [
+        "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+      ]
+    },
+    "source_aligned": true,
+    "u_sha256": "113076239e12821681e885465c32eda9219f0dadf09e5bd8a122ea8876f23c80"
+  },
+  "x": "430aab47690209a3962868719d75f93bd8eba1f50299933e3d3e71d03a5066f8",
+  "operator": "03fe5397f628bd65f994df63da046f9e05b64fb658609b7608d9c9b4fd5a9de0"
+}
