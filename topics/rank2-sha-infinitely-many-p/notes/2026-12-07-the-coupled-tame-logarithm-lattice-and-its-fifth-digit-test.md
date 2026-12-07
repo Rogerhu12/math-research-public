@@ -22,7 +22,7 @@ $$
 $$
 For $k=p$ this pair is accurate modulo $p^3$: subsequent admissible exponents $n$ are $p+M$ and $1+M$, respectively, and both contributions have valuation at least three. For $c_1=c_p=1$ the determinant of the two actual pairs therefore has valuation exactly two. This gives equality with the right side of (1), already shown to contain the image. Normalizing each of the two coordinates to have unit image individually misses the index $p^2$ coupling.
 
-For the full projected global unit one may first take the $\mathbf Z_p$-rational idempotent $e_\xi+e_{\xi^p}$. Its torsion-free class is in $p^3$ times the whole unit lattice if the usual primary $\Sha$ is infinite, by the cited finite Gras and class-rank criterion. Equivalently apply (1) $\mathcal O$-linearly to $e_\xi$ on the localized tensor. In the second coordinate the **local** $\phi$ acts before the external coefficients are multiplied. Thus the correct raw $p$-angle sum uses the coefficient-conjugate tame weights before $\phi$. Both coordinates transform by the same external tame $p$-character: $P_1\sigma_\zeta=\zeta P_1$ and $\phi P_p\sigma_\zeta=\zeta\phi P_p$. Prime-to-$p$ torsion has zero log, and $p$-power roots of unity also contribute zero. We obtain the three necessary congruences
+For the full projected global unit first take the $\mathbf Z_p$-rational idempotent $e_\xi+e_{\xi^p}$. Its torsion-free class is in $p^3$ times the whole unit lattice if the usual primary $\Sha$ is infinite, by the cited finite Gras and class-rank criterion. In the convention of that criterion, $\xi=\operatorname{Teich}(\bar\psi_j\bmod p)$. Since $\psi_j(\sigma_\zeta)=\zeta$, both coordinates in (1) select $e_{\xi^p}=e_{\operatorname{Teich}(\psi_j\bmod p)}$ on the localized tensor. They kill the other summand of the rational idempotent. In the second coordinate the **local** $\phi$ acts before the external coefficients are multiplied. Thus the correct raw $p$-angle sum uses the coefficient-conjugate tame weights before $\phi$. Both coordinates transform by the same external tame $p$-character: $P_1\sigma_\zeta=\zeta P_1$ and $\phi P_p\sigma_\zeta=\zeta\phi P_p$. Prime-to-$p$ torsion has zero log, and $p$-power roots of unity also contribute zero. We obtain the three necessary congruences
 $$
  x\equiv y\equiv0\bmod p^3,\qquad
  x-(1+p)y\equiv0\bmod p^5.                                      \tag{2}
@@ -56,3 +56,38 @@ $$
                  {p^2 f_{q+p-2}\over q+p-1}\right)\pmod {p^3}.  \tag{4}
 $$
 The first extra coefficient $p+qA$ has valuation $q$ and $1+p^2 A\equiv1-p\bmod p^3$. Use the full indicated sums for integral reduction. Formula (3), unlike (4), keeps the terms of orders three and four needed in (2). The nonvanishing of the resulting expression for infinitely many of the original primes remains to be proved.
+
+## Removing the smoothing and comparing the native wild generator
+
+On $E_*:y^2=x^3+1$ put $g(P)=(y(P)-1)/(y(P)+1)$ and $R=(0,1)$. For clarity, use $f=2\delta\,37$ and split the original class $1/(fp)$ as $-1/f+S$ on the CM torus, where $S=[f^{-1}\bmod p](1/p)$ and we use its actual primitive parameter $\pi$. The first summand is correct because $p\equiv-1\bmod f$. For a principal ideal $(a)$, write $\varphi_j((a))=\epsilon_j(a_f)a$ in the two CRT labels $a_f,a_p$. On the original elliptic-unit values the two torsion arguments are multiplied by these labels, up to simultaneous multiplication by a CM unit (which preserves the logarithm of the normalized smoothing). The $e_{\xi^p}$ projector has $a_f$ coefficient $w_j(a_f)=\epsilon_j(a_f)^{-1}$, and $a_p$ weight $\omega(a_p)^{-1}$. Replacing the first argument $-a_f/f$ by $b/f$ changes the weight to $-w_j(b)$, by oddness. Thus the first row uses the conjugates of the original $-w_j^{-1}$ array. For the raw second column the coefficients are $-w_j(b)^{-1}$ before $\phi$. The common finite normalization is $1/|(\mathcal O_K/\mathfrak f)^\times|=1/7776$: summing over both CRT groups and dividing by their product of orders already accounts for the diagonal six CM units. This factor is a $p$-unit and is omitted in the unnormalized complete arrays below. In either complete tame array let $e_T$ be its actual coefficients, $c_X=e_{X+R}$ for the order-$74$ marks, so $e_{X-R}=-c_X$. Let $W(P)=\sum c_X\log g(X+P)$, with the coefficients understood externally. Equations below apply to each actual array; the second coordinate still conjugates its local coefficients as in (1). Since $\operatorname{div}g=3[R]-3[-R]$,
+$$
+   \sum_T e_T[-T]=-\tfrac13\sum_X c_X\,\operatorname{div}\bigl(g(X+P)\bigr).
+$$
+The smoothing has divisor $\operatorname{div}({}_5\theta)=25[O]-[5]^*[O]$. Multiplication by $5$ has $e_{5T}=-e_T$ for either actual array: at the inert prime $5$ the Hecke value on $(5)$ is $-5$. Applying the two divisor identities on the translated curve gives
+$$
+ 3\sum_T e_T\log U_T(P)=25W(P)+W([5]P)+\text{constant}.              \tag{5}
+$$
+One can take products with integer exponents in each coefficient coordinate before taking logs. The nontrivial $p$-tame angles kill all constants. On $E[p]$, multiplication by $5$ equals multiplication by its Teichmüller lift $\omega(5)\in\mathbf Z_p$. The two projections in (1) therefore both multiply the corresponding coordinates of $W$ by the **same** scalar $(25+\omega(5))/3$, a $p$-unit for the primes in question. No derivative-dependent smoothing factor remains at the actual torsion evaluation.
+
+The norm identity for each unsmoothed function is exact. For $g$ itself the product over the $[-p]$-fibre equals $g$ at the image, since $[-p](\pm R)=\pm R$ and at $O$ the pairs of opposite nonzero $p$-division points give reciprocal values. The same norm identity holds for $g_X(P)=g(X+P)$ because $[-p]X=X$. Writing $C_k(X)$ for its strict logarithmic derivative coefficients gives the full recurrence
+$$
+ C_k(X)=\sum_{d\ge0}p^d\binom{k+d-1}{d} C_{qk+Md}(X)\qquad(k\ge1).  \tag{6}
+$$
+Indeed for all roots $r$ of $r^q-pr-Y=0$ one has $\prod_r(1-rZ)=1-pZ^M-Y Z^q$. Thus $[Z^N](-\log(1-pZ^M-Y Z^q))=\sum_r r^N/N$. Use the trace of $\log g_X(r)$ and compare its coefficient at $Y^k$ with $C_k(X)/k$. The summation converges since all $C_N(X)$ are integral and for fixed $k$ the displayed trace has the factor $p^d$. The same proof works for the entire linear combination. In particular $C_1=\sum_{d\ge0}p^d C_{q+dM}$. For $k=p$ the first four nonzero summands modulo $p^5$ have weights $1,p^2,p^3(p+1)/2,p^4(p+1)(p+2)/6$.
+
+Finally one can use exactly the [complete integral Coleman function of both native wild tests](2026-12-07-both-original-divided-derivatives-on-the-fixed-flex-coleman-function.md). In the same array set
+$$
+ B(Y)=\sum_X c_X\Omega(X+P(Y))=\sum_{k\ge0}\beta_kY^k,\qquad
+ \Omega(P)=(H([-p]P)+p^3H(P))/p^2,\quad DH=\tfrac16\log g.
+$$
+All its coefficients are integral. Write $\beta_k^*$ for the series for the raw second array before applying $\phi$. At $S=P(\pi)$ the term $DH([-p](X+S))=DH(X)$ is constant on every nonzero $p$-division orbit. Also differentiating $\ell(Y^q-pY)=-p\ell(Y)$ at $Y=\pi$ gives $\ell'(\pi)=-M$. Thus the unsmoothed coordinates for (5) satisfy
+$$
+\begin{split}
+ x(W)&=-{6\over M}\sum_{d=0}^4 p^d(2+dM)\beta_{2+dM}\pmod{p^5},\\
+ y(W)&=-{6\over M}\phi\!\left(\sum_{d=0}^4
+                    p^d(p+1+dM)\beta^*_{p+1+dM}\right)\pmod{p^5}.   \tag{7}
+\end{split}
+$$
+This follows by projecting $D B=(dB/dY)/\ell'(Y)$ at $S$ and using $D\Omega(U)=p\,DH(U)-p^{-1}DH([-p]U)$. In the first row use the complete weights $\overline{c_{j,X}}$ of the cited wild $B_p$ when the first angle is the central $j$-array. The opposite orientation follows by taking the conjugate array and coefficient convention throughout.
+
+For this actual central array $\beta_2=0$ in characteristic zero: $D^2H=1/x$, $[-p]X=X$, and $D^2 B(0)=(1+p)\sum_X\overline{c_{j,X}}/x(X)=0$ by the original complex central value. The $d=2$ term *inside the sum* of the first row is $2p^4\beta_{2q}$. This is $p^4 h_{3,j}/2$ modulo $p^5$, with the same wild scalar and sign as in the cited formula $h_{3,j}=4\bar\beta_{2q}$. If the whole usual primary group is infinite this term vanishes modulo $p^5$. The other wild test occurs at $2+(p+2)M=p(q+2p-1)$; its direct weight in (7)'s infinite sum is too deep to enter the displayed precision. The remaining coefficients in (7) have not been eliminated.
