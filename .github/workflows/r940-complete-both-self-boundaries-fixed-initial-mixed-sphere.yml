@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: ['sections','upper','lower']
+        mode: ['upper','lower']
     steps:
       - name: Restore the fixed scientific source
         env:
@@ -22,8 +22,8 @@ jobs:
           test "$(git hash-object base.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
           gh api repos/${{ github.repository }}/git/blobs/c6520751b5d2260bd7bdaaf90bc696c10420717e --jq .content | base64 -d > deep.py
           test "$(git hash-object deep.py)" = "c6520751b5d2260bd7bdaaf90bc696c10420717e"
-          gh api repos/${{ github.repository }}/git/blobs/94604dafbcae061e753971d9df23c213637ffd21 --jq .content | base64 -d > same.py
-          test "$(git hash-object same.py)" = "94604dafbcae061e753971d9df23c213637ffd21"
+          gh api repos/${{ github.repository }}/git/blobs/540af5fba0b0875a4964975b4aff3cd12cda4f5a --jq .content | base64 -d > same.py
+          test "$(git hash-object same.py)" = "540af5fba0b0875a4964975b4aff3cd12cda4f5a"
       - name: Install numerical dependencies
         run: python -m pip install numpy scipy python-flint
       - name: Compute the complete signed core and outward surface
