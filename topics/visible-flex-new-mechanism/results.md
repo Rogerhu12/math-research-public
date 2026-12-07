@@ -136,3 +136,8 @@
 - [Whole nonconvex sphere, equal mirror meridians and a directed normal tube](results/R940-an-entire-nonconvex-racetrack-sphere-has-equal-long-mirror-meridians-and-a-continuous-normal-radius-above-one-tenth-of-its-diameter.md)
 
 - [A finite moving panel on any carrier with the prescribed full hard cylinder](results/R940-a-large-inward-moving-panel-preserves-the-normal-radius-of-any-thick-closed-carrier-with-the-prescribed-periodic-hard-cylinder.md)
+
+- [Retired bounded spatial rods on the lower-tilt port](results/R940-bounded-spatial-meridians-close-at-registered-angles-on-the-lower-tilt-port-but-the-independent-whole-shoulder-fails.md)
+- [Seven complete short-phase spatial fields with two free material positions](results/R940-seven-real-world-jets-carry-the-two-free-short-phase-marks-and-the-entire-Enneper-disk-but-the-first-complete-motion-exceeds-the-curvature-and-metric-budgets.md)
+- [A fixed analytic initial sphere with radius above 0.43571 and diameter below 4.346153](results/R940-a-selected-analytic-34355-center-entropy-sphere-has-a-certified-normal-graph-reach-above-0_43571-and-diameter-below-4_346153.md)
+- [Whole-sphere circular bends, their genuine material points and their volume tests](results/R940-an-injective-circular-bend-of-an-entire-selected-analytic-sphere-has-a-controlled-pair-of-material-marks-and-an-intrinsic-volume-test.md)
