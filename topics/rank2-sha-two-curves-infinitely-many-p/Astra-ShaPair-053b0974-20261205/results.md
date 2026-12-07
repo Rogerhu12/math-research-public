@@ -209,3 +209,7 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R195 第十一补篇：split level32 的真实 signed 新分支必为偶分歧
 
 [完整证明](results/R195-eleventh-supplement-even-ramification-in-the-split-level-thirty-two-packet.md)。对 R57第十六的每个 q，重新核 level32 下 full Hecke 的 Gorenstein 与 old root 深度1，得 $T=\mathbf Z_p\times_{\mathbf F_p}\mathcal O_L$，$L/\mathbf Q_p$ 唯一全分歧。实际 $\chi_{-4}$ 内扭保 q-new 正符号而非恒等，故次数偶、余切纯负，split good Hecke 差在最大理想平方。完整2处 lift 刚性另证；原 genus 周期随扭改变 character，未推出原非消失。
+
+### R57 第十七补篇：两原完整角函数的整留数读数、形式解与代数独立
+
+[完整证明](results/R57-seventeenth-supplement-residues-and-formal-primitives-of-the-two-original-functions.md)。真实 $g_+,\sigma g_+$ 的两个原留数行给 $M\delta_{ij}$；扩到真实辅助division点的兼容权消全部指定rational dilation coboundary。原完整双角函数的读数为 $M\delta_{ij}n_sn_\ell\bmod p^a$，精确aux深度时张成split rank2。原未平移两源另有整ordinary formal差分解；用有限轨道/ML构造并用不变多项式、Hasse偏导和极点树证明两个解在特征0及modp对几何函数域代数独立。没有把极点泛函、形式解或函数类非零认作指定 $V_j(O)$ 非零。

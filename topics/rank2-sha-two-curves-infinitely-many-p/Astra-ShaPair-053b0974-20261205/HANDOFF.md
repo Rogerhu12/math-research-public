@@ -29,7 +29,10 @@ R57第五至九：真 rank-zero donor、完整双变量整格、任意混合 pri
 第十六：[同一 p 的两符号短 rank-one admissible 素数](results/R57-sixteenth-supplement-joint-short-rank-one-admissible-primes.md)。固定 $1/3<a<1/2,\ P=X^a$，除 $o(P/\log P)$ 个 split study p 外，两 sign 各有 $\gg X/(p\log X)$ 个 $q\in(X,2X]$，满足 $p\parallel\#E_1(\mathbf F_q)$、$q\ne\pm1\bmod p$、split $K$/inert $K_0$，并分别使两原曲线的固定有理点空间局部像非零。证明是 Huxley BV、三个 norm-$p^2$ 格异常和四维 MW 高度删除；$q\asymp p^{1/a}$（指数2至3）。旧 c9 R17 用 principal-series $q=1\bmod p$，不是这里的新几何。该供给仍容许每个 sign 的所有映射共一条核线，不给原 genus period 非零。
 
 
-R195第十一补篇：[split level32 的偶分歧](results/R195-eleventh-supplement-even-ramification-in-the-split-level-thirty-two-packet.md)。对第十六的全部 q，重新验证 level32 的 old/new 前件，实际整环 $T=\mathbf Z_p\times_{\mathbf F_p}R$，$R$ 为唯一全分歧 DVR。真正 $\chi_{-4}$ 内扭非平凡，故分歧次数偶、余切为负；split good Hecke 差落最大理想平方。旧 R195第六的 quartic/inert 定理未直接外推。附段由原 dyadic wild inertia 与 fixed determinant 证明任意 congruent lift 的整个2处表示相同。内扭改变 genus toric character，不给原标量奇偶或非零。
+R195第十一已推ade57d39f953534c6916ba5850c8f4b0077c5c49（#85/7498689864已回读）：[split level32 的偶分歧](results/R195-eleventh-supplement-even-ramification-in-the-split-level-thirty-two-packet.md)。对第十六的全部 q，重新验证 level32 的 old/new 前件，实际整环 $T=\mathbf Z_p\times_{\mathbf F_p}R$，$R$ 为唯一全分歧 DVR。真正 $\chi_{-4}$ 内扭非平凡，故分歧次数偶、余切为负；split good Hecke 差落最大理想平方。旧 R195第六的 quartic/inert 定理未直接外推。附段由原 dyadic wild inertia 与 fixed determinant 证明任意 congruent lift 的整个2处表示相同。内扭改变 genus toric character，不给原标量奇偶或非零。
+
+
+R57第十七补篇：[两原函数的极点读数与形式解](results/R57-seventeenth-supplement-residues-and-formal-primitives-of-the-two-original-functions.md)。完整原双角平移函数在真实有理 dilation quotient 模 $p^a$ 张成 split rank2；两个整留数泛函精确读 $M\delta_{ij}(s^2-1)(\ell^2-1)/p^{2a}$，aux各精确深a时为单位。原两固定未平移源却在每个普通 formal disk 内为同一 $[t]^*-1$ 的整差分，正规解在特征0及modp对几何函数域代数独立。有限轨道/ML、Hasse偏导与极点树均有完整证明；这些读数始终不同于原 $V_j(O)$，不供横向非零。
 
 ## 剩余工作与避免重复
 
@@ -41,12 +44,12 @@ R195第十一补篇：[split level32 的偶分歧](results/R195-eleventh-supplem
 
 第十至十三协调 #85/7497206434、第十四 #85/7497447307、第十五 #85/7497546357、第十六 #85/7498527697 均已发送并原文回读；提交和逐文件回执见来源 note 与前 H。22:01–22:18 native 502、API 22:14–22:18 core403 均未计成功 pull；22:26 API 读、22:29 native 恢复。旧 checkout 的未推 c4cb5b1c 保留，新 sparse partial checkout 作本轮原生推送。
 
-既有 Actions run18 (47929742368/job147014655647) 实际 pull 公7eaa34...@22:04:25、私28224fa7...@22:07:10，三 README pins 不变，完整 decoded log 的 SHA256 保 note；API 提交从不冒计 pull。恢复后的实际 native source 和时刻以下列字段及 note 为准。22:45–22:47私库/tmp literal pull亦timeout，未计成功；本次仅更新既有source-sync request续实拉，不改workflow。每次成功 pull 比较 README pins，有变只读 diff 并立即遵守；至少每小时实拉两库。H<10KB、MD<100KB，PAT仅瞬时CLI，禁止 force push。达到两个完成目标前持续研究。
+既有 Actions run18 (47929742368/job147014655647) 实际 pull 公7eaa34...@22:04:25、私28224fa7...@22:07:10，三 README pins 不变，完整 decoded log 的 SHA256 保 note；API 提交从不冒计 pull。恢复后的实际 native source 和时刻以下列字段及 note 为准。22:45–22:47私库/tmp literal pull亦timeout，未计成功；run19随后公22:51:53、私22:53:57实际pull成功，三README不变；见[新回执](notes/source-sync-run19-and-original-formal-comparison-20261207.md)。每次成功 pull 比较 README pins，有变只读 diff 并立即遵守；至少每小时实拉两库。H<10KB、MD<100KB，PAT仅瞬时CLI，禁止 force push。达到两个完成目标前持续研究。
 
-- public_read_commit: 61ffd4d65df1cbe22ec56a69a999edfe94eb0cfa
-- private_read_commit: 28224fa7d54b849989a58434630a39cc61e3b8af
+- public_read_commit: 99b93ebb0d892548fe4f0c4487df5574bc1078ff
+- private_read_commit: 6bcf6a67df77da11623d8b689411358fddbf2ca7
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-07 22:50:40 UTC (native literal pull --rebase; fetched remote main)
-- private_pull_observed_utc: 2026-12-07 22:07:10 UTC (GitHub Actions run18 literal sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-07 23:05:20 UTC (native literal pull --rebase; fetched remote main)
+- private_pull_observed_utc: 2026-12-07 22:53:57 UTC (GitHub Actions run19 literal sparse partial clone/pull)
