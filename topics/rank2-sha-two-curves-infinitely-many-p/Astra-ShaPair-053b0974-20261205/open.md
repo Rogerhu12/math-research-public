@@ -363,3 +363,8 @@ R171已用固定Legendre多项式及固定CM坐标环adjugate，使全部原极�
 ## 同一整数中的原零读数已经进入Smith关系
 
 [R173](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)给出真正共同非零det以及完整列关系；原B_d=0确实增加其整除，不能再仅视为各p无关的局部零块。全split基础整除与height都在同一leading量级，原bad额外量为O(X)。须控制基础整除后的真实剩余商或建立收益超过成本的共同标量，不能仅相减两个含未知常数的O界。
+
+
+## 单个linear-height整数的严格常数
+
+[R174](results/R174-a-single-linear-house-integer-for-the-two-original-first-digits.md)已把原首位读数同时放入单个真非零整数，窗口p的坏性确实增加其整除，loghouse从det的二次量级降为O(X)。坏素总贡献也为O(X)，因此还须严格优于CRT、真实cusp几何及有限Gaussian评价格的全部成本；不能仅据量级下降宣称目标成立。

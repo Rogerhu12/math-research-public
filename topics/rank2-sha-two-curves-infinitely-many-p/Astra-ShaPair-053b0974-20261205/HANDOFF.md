@@ -16,21 +16,17 @@ Castella 2204.09608v3 Th.B/Rem1.3.1、CLS、Stein–Wuthrich、Banwait、Chang�
 
 ## 已证接口与归先
 
-全部证明见[结果目录](results.md)，逐项接口和旧同步见[截至R170及全矩周期的交接](notes/handoff-through-R170-and-the-full-moment-period-20261207.md)，递归连接旧档。R129/R137保通常whole-primary和所有good辅助Q；R153–159保原Robert类、整MW/tame指数；R160统一两full-old源。R161–164及原Cauchy/Hankel反例已登记，直接引用。
+全部证明见[结果目录](results.md)；准确旧接口、源版本与每次实际pull见[截至R173完整交接](notes/handoff-through-R173-original-smith-increment-20261207.md)，递归连接此前档案。R129/R137保原usual whole-primary在所有good辅助Q的蕴涵；R153–159保Robert派生类、整MW/tame指数；R160统一两full-old源。R161–164及原Cauchy/Hankel反例直接引用。
 
-**R165原首导：** primitive权一Gδ连完整old算子、final shift和有限toric投影全部付清。两真实普通CM族的原值为b⁻¹Ω_p〈2〉^T M_d与0，切向量Dδ的原标记值恰b⁻¹Ω_pM′_d。D严格filtration p、SS simple pole；原点仅4Z jets。固定权一meromorphic h全精度读原M′/b，ordinary CM极保全；精确projector为N292的1、N548的1−T₃²/2和真diamond。逐cusp固定Gaussian符号母U给D=ℓ_p((1−V_p)U)，全部端点和旧相位保留。形式非零不代原值非零。
+R165已付两个primitive权一源、完整old/toric投影、纯CM族、固定Néron/Igusa框与真实D切向量，固定meromorphic h全精度读原M′/b；D严格filtration p、SS simple poles，ordinary原点四重对称。显式tame投影292为1、548为1−T₃²/2。R166两真实星有≫p/log²p的rank2支持，但完整signed和仍可双零。R167整cusp系数的任意minor高度统一付清，R168完整普通Q星的Hamilton群环/DFT连4/Q及reference-unit门槛严格比较，Q与study p分离。
 
-**R166–168：** q±≪log²p同时付两原Gaussian符号及log单位；同一h的两留数在真实Hecke星给≫p/log²p互不重叠的rank2 minor，signed和仍可双零。R167用CM常1因子、单位Toeplitz和Schur块给原完整cusp系数任意s阶minor高度O((X+s)log(2+X+s))，全Gaussian列统一整化。R168给普通Q星的真代数微分/共同Igusa框，原Hamilton和权一全arrays的群环与DFT精确相等；参考mass为unit时保每层augmentation，一般保原first angle和4/Q常数。Q≠study p，不以无权迹替原角向和。
+R169以固定y=P(j)、有限fine-label Z_t在全部原CM点取1：所有矩的零节点正是B_d=M′/b，Hankel shift秩差精确检测它；全precision共同周期保起点读数。R170双disk log截断及primitive端点相消，给N≤a+a/(p−1)+O(log_p(2a)+1)的真实SS极阶与degree O(ap)短投影。R171固定Legendre母和CM坐标环adjugate让全部原极有相同精确值，给真实finite代数数组全精度读数，清分母和height O(ap log(2+ap))均付；不同p条目未当共同整数。
 
-**R169全矩：** 固定y=P(j)和有限Z_t在每个原CM极都等1，在每个SS fiber完整恢复fine labels。所有非负矩的零节点恰B_d=M′/b modp；真Hankel与shift的秩差精确检测它。全p^a中SS用长度N_a的整jet，明确共同周期(p²−1)p^(a−1+ceil(log_p N_a))，起点差仍原M′/b；全部精度的起点等式 iff 原首导精确零。
+**R172部分Hecke除子：** 同一fine Igusa曲线的两原函数给Δ_s²覆盖，保原微分、所有旧同源与true Q-star。原角向矩是同一个kernel(j)部分除子的Artin符号，闭点推前重数、mass零及j(r_Q)单位的正密度aux门槛均有证明；两覆盖几何群全积。特定部分除子的剩余坐标供给仍缺，任意闭点Chebotarev不填它。Gross §5原文已核。
 
-**R170线性极阶：** 双disk log截断及primitive两端相消给真实weight1代表，E_(p−1)^N R整cuspidal，N≤a+a/(p−1)+O(log_p(2a)+1)。在全部原CM点/cusp同模p^a。SS整数投影A_p(S)^(N+a−1)的degree O(ap)、log norm O(a logp)，仅留下原零节点；不把p-dependent投影当共同integer。
+**R173同一整数的Smith增量：** 原residue-sum零比较模与各权harmonic列定义char0非零Fourier minor，Wronskian给poly截断。全split整值三角改基付共同基线，原主列除p；SS消极后进入比较模 iff 原B_d=0，真增同一det的Smith整除。CRT共同mask保全部CM值1，压至O(X)列、loghouse O(X²logX)。
 
-**R171固定有限代数数组：** full2-cover只按degree2拉回h，z=256λ使全部原CM标记整。固定CM多项式T的乘法矩阵/adj给C_m=H_m u_m≡c_m modT；m=(p−1)/2时SS上降模为0、c_m为unit，所有原CM值在char0都恰c_m。固定poly Xᵏ[X⁻ᵏlogX]≤n的逐cusp harmonic有限和，连C_m^l原残数，给四索引代数数组严格读取(p−1)log(1+p)M′/b modp^(a+1)。全部ordinary correction、变化log列、Igusa周期均已消去；首位是单一m序列p²读数。固定整化及全嵌入高度O(ap log(2+ap))完整。不同p仍选不同条目；真正共同minor整除/高度总比较继续审，未宣布无限非零。root/global全审。
-
-**R172真实部分Hecke除子：** 固定study p，在同一fine Igusa曲线上以两个原权一节除canonical a，得到只有simple SS poles的两函数；共同原Q星经同一实际Néron/Igusa框评价。原角向矩精确为kernel(j)部分除子在Δ_s²覆盖的Artin符号，完整支付闭点像的pushforward次数、总mass零及j(r_Q)单位的正密度aux门槛。两覆盖的几何群是全积，但通常bad只强迫这些指定除子的剩余坐标零；任意闭点Chebotarev不提供所缺partial-divisor分布。root/global全审，Gross §5已亲读。
-
-**R173同一整数的真Smith增量：** 固定y上的residue-sum零比较模有整基和统一cusp次数界；与全部harmonic权列合成一个char0非零Fourier minor，Wronskian给多项式截断。全split p的u(u^((p−1)/4)−1)三角整值改基先付共同基线，原ray的主列再除p；SS消极后进入比较模 iff 原B_d=0，真实增加同一个det的Smith整除。CRT共同SS mask值在所有原极恰1，将列数压O(X)、loghouse O(X²logX)。额外bad量仅O(X)，未有严格总估计。root/global全稿审，后续单整数与成本优化继续。
+**R174单个linear-height整数：** 全Gaussian四次幂的整值格有固定三角基P_r及log d_r=2rlogr+O(r)。全cusp整数值CRT与同一SS mask构造单个A_i(X)∈O_F，其loghouse O(X)，每个窗口内irregular split p的A_i/p精确读原首位；额外p iff B_i=0。固定Serre-residue校准和独立q₀保证A_i真的非零，q₀从study表剔除。全split/每曲irregular密度及有限相位原样保留；坏素下界与height均linear，尚无严格常数不等式。root/global全文独审。继续全precision、实际有限评价格及两个原marked读数的联合约束。
 
 ## 他会已登记输入
 
@@ -50,7 +46,7 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 
 历史actual pull、断线小文本保存及回执见交接归档。05:55:26公库fresh partial clone/pull至c34c79d8，H=a1dfa0f2与R171不可变回读逐字一致；05:55:45私库fresh partial clone/pull至f2d4a765。三规则blob未变，两树干净。旧私库超时不计成功。两库至少每小时actual pull；非快进立即literal pull --rebase再推；README变化只读diff后执行，API不冒计pull。
 
-#85近期回执7472718946 R169、7472814508 R170已逐字回读；05:07三issue完整增量与新8cdcc6c2 R1已读。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
+#85近期R171–173各提交回执已逐字回读；06:03复核全部9个题issue标题和三活跃串全评论（163/250/97），无未读他会增量。只写本会子目录；token仅临时CLI；H<10KB、单MD<100KB、log每条≤5行。
 
 - public_read_commit: d7589ef2980fe277de3544a411d4ed2ad1349c10
 - private_read_commit: f2d4a765cc87ce0e6760698e2e2c7dcaa0843efe
@@ -59,3 +55,4 @@ Jaswal 2026-12-06修订的[尾深度预印本增量](notes/literature-increment-
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 05:55:45 UTC
 - public_pull_observed_utc: 2026-12-07 06:01:48 UTC
+- public_api_read_commit: 12a4eafb63341e7620eaaafce2f1e564d1f3987b

@@ -479,3 +479,8 @@ R159 [at most two genuine auxiliary primes](results/R159-supplement-the-two-auxi
 ### R173：同一个非零整数行列式中的原标记Smith增量
 
 [完整证明](results/R173-a-common-integral-determinant-with-an-extra-smith-relation-from-the-original-marked-residue.md)。固定residue-sum零比较模、全部Gaussian harmonic列与多项式Fourier截断定义真正非零整数minor。全split的三角整值改基付全局基础整除；原ray主列及全部原矩关系给额外Smith增量，其中最后一维精确使用原B_d=0。共同CRT超奇异mask将列数压O(X)，并保所有原CM值恰1；其整数loghouse为O(X²logX)，尚未超过坏素贡献。
+
+
+### R174：保所有原首位的单个线性对数高度整数
+
+[完整证明](results/R174-a-single-linear-house-integer-for-the-two-original-first-digits.md)。全Gaussian四次幂整值格的leading factorial给log d_r=2rlogr+O(r)，配逐cusp有限值CRT和共同SS mask，将所有窗口p的原首导首位放入一个非零A_i(X)，loghouse O(X)。固定Serre-residue校准给独立q₀处非零；A_i/p的精确同余使v(A_i)≥2 iff 原首位零。全部irregular split prime适用；同阶上下界的常数尚不足证明无限非零。
