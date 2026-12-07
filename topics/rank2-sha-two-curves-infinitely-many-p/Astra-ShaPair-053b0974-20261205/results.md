@@ -37,3 +37,7 @@
 ### R190：实际超奇异 T₃ 全核的对数维数界
 
 [完整证明](results/R190-a-logarithmic-bound-for-the-entire-supersingular-kernel-of-the-inert-hecke-operator.md)。在固定 fine level，整个 H⁰(SS,ω^p) 上的真实 ker T₃ 维数为 O_N(p/log p)，包括 wild 系统。以四维整 Hom 格经 p 次微分映到真实 residual weight；对偶同源给整 adjoint，短环计数与树球 Bessel 界付 char0 零空间，再用有界谱和所有满秩 minors 控 modp 秩损。相同界适用于真 simple-SS-pole weight-one 候选。未界 generalized 零空间；线性窗原 Euler prime columns 已同为 O(p/log p)，故此界尚非原行列式的严格节省，也不决定两个指定 CM 值。
+
+### R178 补篇：原单尖点 Euler 行的完整 Hecke 转置与唯一自身移位块
+
+[完整证明](results/R178-supplement-complete-hecke-transposes-of-the-two-original-euler-rows.md)。对真正 corrected h+v 的 primitive∞·diamond 高极支撑，所有好 T_n 的完整 Euler 输出精确为 a_n 倍原行，含 r|n 的 Euler 导数项；[u,G]由两原 CM 恒等式和完整 residue theorem 为零。几何不同 conductor 极点不因此给独立原 Euler 行。匹配 study t 的自身 V_t block 有真 (1−2α_tV_t+V_t²) 例外，其余块零；保 ordinary p-shell，不以 D 的一阶SS mask消 V_pD 的 p+1 阶极。一般多cusp mask 不在单轨道退秩断言内。

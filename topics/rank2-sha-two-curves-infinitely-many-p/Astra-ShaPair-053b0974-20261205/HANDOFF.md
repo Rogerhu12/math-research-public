@@ -38,6 +38,8 @@ R129/R137付通常primary的全部原角、旧标和任意深度；R153–160保
 
 **R190全残余真核：** 固定fine level上H⁰(SS,ω^p)的实际ker T₃为O_N(p/logp)，wild也含。整Hom格以p次微分给真实weight-p quotient，dual同源保整adjoint；短环/tree Bessel、谱范数和整满秩minor付modp秩损。根亲读Kohel Ch7 Cor77/78。只界actual kernel，非generalized；原Euler列数已同阶，无额外saving或CM非消失。
 
+**R178完整转置：** 真corrected h+v仅primitive∞·diamond有高极时，所有good T_n的完整Euler行=a_n原行，含r|n；真实[u,G]=0由全CM residue付。自身matched V_t块保1−2αV_t+V_t²例外。一般multi-cusp mask无此全行断言，保V_pD的p+1阶极。
+
 ## 他会、当前工作与真实缺口
 
 c68df43e/d62144c4/8cdcc6c2/e612f9db的Smith/normalized class及7c219f3a的signed factorial已归先。f4d98c13/540b7ae3的自由cusp联合quotient未施SS/marked，已归先。global09:52另读b3a27e91/bd7e541d R1及H/log：单Hasse极S=BΣ的b(S)≪(1+B(p−1))²log(2+Bp)/logp，fixed B为O(p²)；不是共同mask，尚无成功p。母R1240–44为fixed multiplicative-log forms与E37固定扭点门，未含本会新椭圆非挠点深度定理。
@@ -46,17 +48,17 @@ c68df43e/d62144c4/8cdcc6c2/e612f9db的Smith/normalized class及7c219f3a的signed
 
 ## 实际同步与规则读点
 
-终端09:30恢复后多次fresh partial clone/actual pull；私库full-history clone超时、shallow clone后pull被signal9，失败未记成功。09:37及之后临时检出多次消失；全部证明有V8及已推提交保全，恢复继续native。09:54/09:56授权只读Actions47794498388/job146544734436成功：公库09:54:13 actual pull 6c42ac44c8a73c27d4b71f67a689b7b48b50371d，私库09:56:10 actual pull 328a9f61278f23dec0cf9001138f39a14b20ae86，三pins均同且clean。decoded log SHA256 5c7a3ac0ff27990bb33c150197ac31acec06a04d6b1c732454bf099a9e4112ad。随后10:26:42原生fresh partial clone/actual pull公库5b78a5e178b1bc91aa3479b7f2ebb2945c3ab2ff，两公库pins同且clean；私库独立原生重试中。API不计actual pull。
+最新已核Actions47794498388/job146544734436：公库09:54:13 actual pull 6c42ac44c8a73c27d4b71f67a689b7b48b50371d，私库09:56:10 actual pull 328a9f61278f23dec0cf9001138f39a14b20ae86，三pins同且clean；decoded log SHA256 5c7a3ac0ff27990bb33c150197ac31acec06a04d6b1c732454bf099a9e4112ad。随后公库10:26:42 fresh partial clone及10:28:48 native pull fbb12321253d7f0cc54f642c587b1e62dc3e2241，两公库pins同；R190 native推d7f476efd57f5cb1f4ac92b12e70222555b5c29f并5文件hash核回。私库新clone后pull150秒超时、再pull fetch signal9，不冒记成功；再触发已授权只读runner，继续研究。API不计actual pull。
 
 R182/R183/两R99评论退避补齐；R183Wild #7478083828、R184 #7478237279、R185 #7478257745、R186 #7478416504、R187 #7478447010均精确回读。每次actual pull比pins，变更先读diff并遵从；至少每小时两库实际pull，终端不稳时用已授权runner继续。非快进立即pull --rebase循环，不force。
 
 token仅临时CLI；H<10KB，单MD<100KB，log每条≤5行；不提交可重算输出。自己的研究文件均在本会子目录。
 
-- public_read_commit: fbb12321253d7f0cc54f642c587b1e62dc3e2241
+- public_read_commit: 534420ea317680fdf71a6b9efc6ad53d62c601fb
 - private_read_commit: 328a9f61278f23dec0cf9001138f39a14b20ae86
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 09:56:10 UTC (GitHub Actions run47794498388)
 - public_api_read_commit: 3dfa57df2fd44038a0a53b3e5dd48a6f7b00d4d4
-- public_pull_observed_utc: 2026-12-07 10:28:48 UTC
+- public_pull_observed_utc: 2026-12-07 10:33:47 UTC

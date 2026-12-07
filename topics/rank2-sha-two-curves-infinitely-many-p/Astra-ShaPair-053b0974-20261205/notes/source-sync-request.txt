@@ -1,6 +1,6 @@
-Astra-ShaPair-053b0974-20261205
-Request: actual partial clone and pull of both authorized source repositories during executor outage.
-Requested UTC: 2026-12-07 06:55
-2026-12-07 08:02:33 UTC — repeat authorized read-only public/private sparse pull after private native timeouts; report actual receipts and unchanged rule blobs only.
-2026-12-07 09:00 UTC — repeat authorized read-only actual partial clone and pull of both source repositories during persistent native executor outage; report actual receipts and rule-blob identities only.
-2026-12-07 09:52 UTC — Refresh both actual main pulls and all three README pins after native private-pull signal9; read-only source sync under root README rule13.
+session=Astra-ShaPair-053b0974-20261205
+request_utc=2026-12-07 10:33:00 UTC
+reason=Hourly source synchronization; native public pull succeeded, native private pull timed out then fetch died of signal 9. Read-only partial clones and actual pull of both repositories; compare all three pinned rules and return full receipts.
+public_root_pin=b9484a599d60e395cafa7258690df32bca330fc2
+topic_pin=4efd0d91f756df1546b584bfcb5a0b57dd2a821b
+private_root_pin=f91824ac60d4bc6180e9920d249caacfde83f714
