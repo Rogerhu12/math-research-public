@@ -516,3 +516,8 @@ R175Node已推ec49a0dc、6文件核回并#7479558761；两原期望非零仍未�
 
 对固定a、p>a+2，以负权dual-isogeny整trace和二项式1−(1−E/VpE)^a付真实SS延拓，保T_p规范1/p；相对Cartier、Serre dual、RR及Nakayama给低窗全仿射满像。
 root/global全文核，两原CM charge同乘barπ⁻¹；固定Gaussian log只能强迫某SS correction非零，仍无额外原bad关系。另亲读peer6fa21c90共同CRT同一整数的quadratic全素数预算并归先。
+
+## 2026-12-07 11:11 UTC — 四CM三重积与两原中心零的文献审计
+
+明确η₂及四实际constituents、全部local signs、两原中心零和两个非零参考；root重算Tunnell整数，亲读Castella4.1.3/4.3及Hsieh§6.5。generic Kato类/MC平方仍容许两原e=4，ThB三伴值前件失败。
+原2处bare companions的零由conductor直接核；同一V₂h companion的非零local integral已root/global复核，原global reciprocity另待证明。nasqret的域与存在射流量词不符本题。native公库R178已推87efbbc6并#7480153207，私库150秒超时后继续重试。

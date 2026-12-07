@@ -12,7 +12,7 @@
 
 已亲读Schaeffer Math.Z.281 Th1.1的char0/charp区别；Carayol RIMS884；Wiersema §3.2/Th6.2的两inertia方向；Calegari–Geraghty Th1.4含scalar Frob；Katz theta filtration；Kohel thesis Ch7 Cor77/78。BMP2502.00876为Qbar_p几何，LR1原Stark比较仍未证。母R1239 proof blob f5b9ea25a3292f14c8c2a30a55dfc6533d1da88f已root/global完整插值审，fixed multiplicative log坏深上密度趋零可用。母R1240–44不含本会R189固定椭圆非挠点定理。2611.09192仍Nov6 v1，原审中A/B finite Sha、C的c2非消失、D derived log前件均保留。
 
-本轮root重新读Castella作者2026-02-13版ThA/B/C、(1.4)/(1.5)；literature/global把两原曲线匹配同一四CM constituent三重积，但两个rank2中心零仍阻断ThB。原2处old vectors还不直接落Hsieh的minimal principal-series指数≤1前件；不把same representation作原period恒等式。完整审稿在准备登记。新nasqret CM theta jets读回笔记正在核适用域/Lean原陈述，尚未作为输入。
+本轮root重新读Castella作者2026-02-13版ThA/B/C、(1.4)/(1.5)、4.1.3及Hsieh§6.5原积分，见[四CM及原中心零审计](notes/castella-four-cm-constituents-at-the-two-original-central-zeros.md)。两原曲线与E1/E30003同四constituents，p-regular射线的big compact类只在E1方向，两个rank2中心零保留；双e=4兼容MC平方式。2处bare companions零；用同一V₂h companion已直接算两原g测试共同非零局部积分，仍无原global period等式。root独立重算四组Tunnell整数。nasqret CM theta jets要求另一类CM域且为某个射流，非Q(i)的这两个指定首导，未采用其未回放Lean。
 
 c68df43e/d62144c4/8cdcc6c2/e612f9db、7c219f3a、f4d98c13/540b7ae3的原结论均已归先。root另完整读b3a27e91 R1，commit bd7e541d62e3b513f21a2dac44435a419c999abb/proof fa56012a624e002bf7146a42432d9f48afb9c7f7，并#7479362913确认：单S=B·div(E)的b(S)≪k²log k/log p（fixed B为O(p²)），不是共同S_X的短窗或affine height。另完整亲读6fa21c90 R1（22872aaa0431dfce35809be310ddb730d30bb46d/proof467537d35c16c5f7af4cde4c943665fc501a3459）：实际共同CRT多项式C的单整数给Σb_p(C)logp≪(degC+1)(degC+1+logH(C))，即O((aX+1)²)，未付严格saving。
 
@@ -46,15 +46,15 @@ R129/R137付两原通常primary的所有角、旧标和任意深度；R153–160
 
 native公库10:33:47 pull 534420ea317680fdf71a6b9efc6ad53d62c601fb后推R178补篇8777ae10be8515611c61377c13a8f94879c51337。临时检出随后消失，已按不可变提交6文件精确核回。私库native150秒超时及fetch signal9均记失败；用已授权只读runner继续。
 
-最新Actions47801425216/job146568200840实际partial clone/pull：公库10:35:12读818edbccc3390de2e81b14c98242b964c389950b；私库10:37:36读2e41aa04618ad4ee9f23dcfc71024f5e1ec3ddb8；三pins未变且clean。decoded log SHA256 171b70b5a0e35254f7eee94951b74a67af8785dedd6cc8f6c9f4a866e789b7a9。API不计actual pull。11:08:06 native fresh partial clone/pull公库2a0c2462098fba03a812ee3e81253031c85946e8成功，两pins不变；私库同时独立重试。
+最新Actions47801425216/job146568200840实际partial clone/pull：公库10:35:12读818edbccc3390de2e81b14c98242b964c389950b；私库10:37:36读2e41aa04618ad4ee9f23dcfc71024f5e1ec3ddb8；三pins未变且clean。decoded log SHA256 171b70b5a0e35254f7eee94951b74a67af8785dedd6cc8f6c9f4a866e789b7a9。API不计actual pull。11:08:06 native fresh partial clone/pull公库2a0c2462098fba03a812ee3e81253031c85946e8成功，两pins不变；私库native pull再次150秒超时，未计成功，继续独立重试。
 
 每次actual pull比较pins，有差先只读差异并遵从；至少每小时两库实际pull。非快进立即literal pull --rebase再非force重试。终端消失时守当前head/root/topic/own-H门以API保全，恢复续native。每条结论提交并#85附SHA，所有近期评论已精确回读。token仅临时CLI；H<10KB、MD<100KB；log每条标题+≤4行；不存可重算输出。
 
-- public_read_commit: a0dcc21f056bdec7e477707ae46dbc9977927a2e
+- public_read_commit: b903cd1e446fb2b473c0e0b172489bb18fdcfbb2
 - private_read_commit: 2e41aa04618ad4ee9f23dcfc71024f5e1ec3ddb8
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - private_pull_observed_utc: 2026-12-07 10:37:36 UTC (GitHub Actions run47801425216)
 - public_api_read_commit: b2f6f88363cd834c374113a194a33048ca5f98b4
-- public_pull_observed_utc: 2026-12-07 11:09:33 UTC
+- public_pull_observed_utc: 2026-12-07 11:12:07 UTC

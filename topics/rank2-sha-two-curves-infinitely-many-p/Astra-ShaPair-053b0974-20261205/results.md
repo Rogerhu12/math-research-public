@@ -53,3 +53,7 @@
 ### R178 整精度补篇：自身p移位的完整低窗伴随
 
 [完整证明](results/R178-supplement-the-shifted-primitive-cusp-functional-to-bounded-integral-precision.md)。固定a、p>a+2、full-old ray上，以E^a消去真实SS极的primitive测试u有模p^a的整伴随u♯；负权dual-isogeny trace与1−(1−E/VpE)^a付SS整延拓，保规范T_p中的1/p。高cusp cap pl→l、原两CM charge同乘barπ⁻¹，且l=O_X(a+1)时RR/相对Cartier/Serre dual/Nakayama给整个对应低窗仿射满像。两低窗选择的差可检测固定Gaussian log，并在R187固定深ray得到至少一个非零自身p的SS correction；这个项仍可取消cusp读数，未付原M′非消失。
+
+### 文献与原局部测试：四个CM因子同时含两条原曲线
+
+[完整审计及局部计算](notes/castella-four-cm-constituents-at-the-two-original-central-zeros.md)。显式构造η₂，四实际因子为E30003、E1、E137、E219；双中心零未被Castella generic类或MC平方消掉。2处导子指数(2,4,5)，bare companions给零；直接展开principal-series积分和Atkin–Lehner矩阵，(g_new,V₂h_new,φ_new)非零且两原g测试同得非零局部因子。该局部修补未付两原Mellin周期的全局等式或非消失。另记录Calonge Fabregat及nasqret theta-jets的实际前件。
