@@ -1,0 +1,73 @@
+# Nonvanishing of the original conditional-mean logarithmic trace at every division level
+
+Let $E:y^2=x^3+17$, $K=\mathbf Q(\delta)$, $\delta^2=-3$, and let $p>35$ be a good split prime, $\pi b=p$, with distinguished place $\pi$, $\kappa=\pi/b$. Set $d=\log_p(1+p)$ and use $\log_p p=0$. For the original degree-34 section $S$, write $J_S=d^{-1}\int_{\mathbf Z_p^\times}\log_p(x)\,d\nu_S(x)$.
+
+For $n\ge1$, $P=p^n$, use the original cylinder labels $a\bmod P$ and the étale points $Q_a\in E[b^n]$ of the [whole-orbit formula](2026-12-07-the-original-whole-derivative-as-one-etale-orbit-of-logarithms-and-higher-moments.md). For $a$ a unit modulo $P$ put
+$$
+ m_a=b^{-n}M(Q_a),\qquad d_a=\kappa^n Z(Q_a),\qquad
+ L_n=\sum_{a\in(\mathbf Z/P)^\times}m_a\log_p d_a .
+$$
+Then, at *every* such $p$ and every $n\ge1$,
+$$
+ L_n\text{ is transcendental over }\mathbf Q,\qquad
+ dJ_S-L_n\in p^{2n}\widehat{\mathcal O}^{\,\mathrm{nr}}_\pi .              \tag{1}
+$$
+The logarithms here are only those of the original conditional means, after removing the common ordinary period. The weights are the original masses.
+
+## The conditional means
+
+The actual translated section on a nonzero cylinder is $b^{-n}S[Q_a](\kappa^n z)$. This follows by the core and translation proof of the whole-orbit formula, using the core of R300 at $p^n$ and the perfect pairing on the two $p^n$-kernels, as spelled out in the [higher-level calculation](2026-12-07-the-deep-cancellation-shell-at-one-fixed-two-torsion-mark.md). The algebraic functions at the torsion points are
+$$
+ M(Q)=-84^{-1}\prod_{c\in C}\Theta(cQ),\qquad
+ Z(Q)=\sum_{c\in C}c Z^*(cQ),\qquad
+ C=(\delta,2+\delta,2-\delta,1,2,2\delta).
+$$
+The normalized torsion roots and $Z^*$ belong to $K(E[b^n])$. At $\pi$ the $Q_a$ have exact prime-power order in the étale kernel, so their reductions and the reductions of all six $cQ_a$ are nonzero. Their sigma factors are units: the division relation gives a unit $P$th power using the étale division polynomial at its simple zero (or the good-model leading coefficient $b^n$ and its simple nonzero roots). Hence $m_a$ is a unit. Differentiating the *original* cylinder once gives its actual mean
+$$
+ \frac1{m_a}\int_{a+P\mathbf Z_p}x\,d\nu_S=\Omega d_a
+             \in a+P\widehat{\mathcal O}^{\,\mathrm{nr}}_\pi .
+$$
+The congruence also follows directly from bounded integrality of the measure. The center need not lie in $\mathbf Z_p$. Expand $\log_p(x)$ at $\Omega d_a$ on this cylinder. The centered linear term has integral zero. Every higher term has valuation at least $\min_{j\ge2}(nj-v_p(j))=2n$. The unit masses sum to zero, so their common $\log_p\Omega$ drops. This gives the estimate in (1).
+
+## The first nonconstant term at the conjugate place
+
+Now work at $b$, where the *same* $Q\in E[b^n]$ is connected. Let $t=-x/y$ and let $[a]$ denote formal multiplication for $a\in\mathbf Z_p$. The integral parameter
+$$
+ u=\frac1{p-1}\sum_{\epsilon\in\mu_{p-1}}\epsilon^{-1}t\circ[\epsilon]
+$$
+has unit linear coefficient, $u\circ[\epsilon]=\epsilon u$, and $u(z)=z+O(z^p)$ in the invariant additive coordinate. The last assertion holds because $t(z)=z+\cdots$ and the sum keeps exactly the Taylor exponents $1\bmod p-1$. At a point of exact connected order $p^n$, $v_b(u)=1/e$ for $e=(p-1)p^{n-1}$ by the integral ordinary formal isomorphism with the multiplicative group.
+
+In this disk $M(Q)$ is the actual value of the integral formal sigma section and $Z(Q)$ is its actual invariant logarithmic derivative. Indeed the formal sigma division identity differentiated at the connected zero identifies its logarithmic derivative with $Z^*(Q)$ and the cubic rotation fixes the torsion root; this is §2 of the whole-orbit proof, now at the conjugate ordinary place. The same holds at $cQ$ for each original multiplier. The two needed integral expansions are
+$$
+ M=u^6(1+O(u)),\qquad
+ Z=\frac6u(1+s_6u^6+O(u^7)),\qquad
+ s_6=-17\cdot1976/210 .                                                   \tag{2}
+$$
+For the coefficient write $S(z)=-\prod_c\sigma(cz)/84$. Its leading coefficient is one. For $g_3=-4\cdot17$, the equation of $x=\wp$ gives $x=z^{-2}+g_3 z^4/28+\cdots$, hence $D^2\log\sigma=-x$ gives $\log(\sigma(z)/z)=-g_3z^6/840+\cdots$. Directly $\sum c^6=-1976$ (the two conjugate sixth powers sum to $-286$). Thus $S=z^6(1+s_6 z^6+\cdots)$ in the additive coordinate and $D\log S=6z^{-1}(1+s_6z^6+\cdots)$. The first seven terms are unaffected by changing to $u$. All remainder coefficients in (2) are integral: in the formal parameter $t$, $S$ is $t^6$ times an integral unit, $D$ is an integral invariant derivation, and $u$ is an integral change of parameter with integral inverse. Since $1976=8\cdot13\cdot19$, $s_6$ is a unit for the stated primes.
+
+## Faithful characters in both original factors
+
+The Galois group of $K(E[b^n])/K$ is $(\mathbf Z/P)^\times$. Indeed complex multiplication gives the containment. At $b$ the other CM line is unramified and the determinant on inertia is the surjective cyclotomic character, since $K_b=\mathbf Q_p$. Rotation by $\mu_6$ fixes $M$ and $Z^6$, so act on these quantities by the cyclic group $G=(\mathbf Z/P)^\times/\mu_6$ of order $N=hp^{n-1}$ with $h=(p-1)/6$.
+
+For each distinct prime $\ell\mid h$ choose a Teichmüller unit $\epsilon_\ell$ whose image has exact order $\ell$ in $\mu_{p-1}/\mu_6$, and let $A=\prod_{\ell\mid h}(\sigma_{\epsilon_\ell}-1)$ in the integral group ring. Acting additively on $M$, this gives a series with leading term $c_1u^6$, $c_1=\prod(\epsilon_\ell^6-1)$ a unit. Acting multiplicatively on $Z^6$, it gives a root of unity times an integral unit series $1+c_2u^6+O(u^7)$, with $c_2=6s_6\prod(\epsilon_\ell^6-1)$ a unit. In fact the monomial $6^6u^{-6}$ contributes only a root of unity and each factor acts on the unit series by a quotient. There is at least one such factor since $h>1$.
+
+For $n=1$ it follows that $AM(Q)\ne0$ and that the multiplicative value $A Z(Q)^6$ is nontorsion: after removing the root its logarithm has valuation $6/e>1/(p-1)$. For $n>1$ add the factor $\sigma_g-1$ with $g=1+p^{n-1}$, of order $p$. Write $\Delta u=u([g]Q)-u(Q)$. Since $[p^{n-1}]Q$ has exact order $p$, the integral addition law $u(Q+R)=u(Q)+u(R)+O(u(Q)u(R))$ gives $v_b(\Delta u)=1/(p-1)>1/e$. For either series with first nonconstant term $c u^6$ above the difference of its values at $u+\Delta u$ and $u$ has valuation
+$$
+       5/e+1/(p-1).
+$$
+The first derivative term $6c u^5\Delta u$ has this valuation and every other term has strictly larger valuation by integrality. Division by a unit preserves it in the multiplicative case. The resulting multiplicative quotient therefore has nonzero logarithm. These computations exhibit nonzero components of both the additive and multiplicative orbits after acting by the product of the order-prime difference operators over *all* prime divisors of $N$.
+
+## The distinguished logarithmic trace
+
+In $\mathbf Q[G]$ this last product is nonzero exactly on the faithful characters: a character of a cyclic group is faithful precisely when it is nontrivial on every subgroup of prime order. The faithful rational summand is the single simple module $\mathbf Q(\mu_N)$. Map $\mathbf Q[G]$ to the multiplicative orbit space $\overline{\mathbf Q}^{\,\times}\otimes_{\mathbf Z}\mathbf Q$ by sending $[g]$ to $g(Z(Q)^6)$ in additive tensor notation. Project the target further modulo $\mathbf Q\cdot p$ in the same notation, which discards the trivial class responsible for $\log_p p=0$. The computation at $b$ proves this map is nonzero on the faithful summand: its exhibited multiplicative difference has norm one under $G$ and is nontorsion, hence cannot represent a rational power of $p$. Simplicity makes the restriction injective. At the distinguished $\pi$, the kernel of the logarithm on algebraic numbers in this rational multiplicative space consists exactly of $\mathbf Q\cdot p$ (clear the rational valuation, then a local unit with zero logarithm is a root of unity). The logarithms of a rational basis of the image modulo that kernel are therefore rationally independent. Taking suitable powers and removing rational powers of $p$ represents these logarithms by logarithms of algebraic local units. [Brumer's theorem](https://doi.org/10.1112/S0025579300003703) gives their linear independence, together with $1$, over $\overline{\mathbf Q}$.
+
+Consider the vector $\sum_{g\in G}g(M(Q))[g]$ over $\overline{\mathbf Q}$. It has nonzero projection to the faithful summand. Indeed applying the product of order-prime differences to the coefficient function (using inverse translations if acting on the group ring) gives the nonzero difference computed above; inverting any of the generators only multiplies the corresponding operator by a signed group element. The kernel of the preceding rational equivariant multiplicative map is a $G$-submodule and has zero intersection with the faithful summand. Its scalar extension therefore cannot contain this vector. Brumer's independence applies to its nonzero image, and the resulting linear form in logarithms is transcendental. Up to the nonzero factor $b^{-n}$ this form is exactly $L_n$: summing over the six rotations and replacing $\log Z$ by $\log Z^6$ cancel the factor six, while the term $\log_p\kappa^n$ drops by zero total mass. This proves (1).
+
+The same conclusion applies after every finite Taylor correction in the actual orbit formula. If $C_j(Q)$ denotes its centered Bell polynomial, the logarithmic expansion on the cylinder at $Q=Q_a$ contributes
+$$
+ m_a\log_p d_a+m_a\sum_{j\ge2}
+       \frac{(-1)^{j-1} C_j(Q)}{j Z(Q)^j}
+$$
+after dropping the common period. This follows by successively differentiating $S[Q](\kappa^n z)\exp(-\kappa^n Z(Q)z)$ at zero. Each finite sum added to $L_n$ is algebraic, so it still gives a transcendental number. The omitted tail after $j=R\ge1$ has valuation at least $\min_{j>R}(nj-v_p(j))$, either by the cylinder support and the centered moment expansion or by integral higher logarithmic derivatives at the étale points. This assertion uses only the true higher jets of the original orbit.
+
+The estimate identifies the remaining local requirement as $v_p(L_n)<2n$ for at least one $n$ at infinitely many split primes. Qualitative transcendence in (1) allows $L_n$ to lie in $p^{2n}\widehat{\mathcal O}^{\,\mathrm{nr}}_\pi$ for every $n$.
