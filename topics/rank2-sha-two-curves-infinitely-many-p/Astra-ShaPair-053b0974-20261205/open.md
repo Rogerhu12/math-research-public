@@ -164,3 +164,8 @@ R151已把每个真实137原最高角系数保frame/全部34分支搬到同一�
 
 [R152](results/R152-the-individual-old-spectral-coefficient-and-the-prime-power-period.md)逐σ给非零常数 bσ=(17/28)σ(barβ)，完整原ordinary period无需总迹相消来识别。规定admissible ordinary分支上除固定有限集及O(√X logX)集合，Euler与classical/Hida同余数都unit，十六条canonical diagonal series同原角级数理想。仍须证明它们的共同augmentation阶为所需值；总级数非恒0、单位比较或任意多primitive character值非零都不支付该特殊化。
 
+
+## 两原残数的共同Weil乘积后仍缺什么
+
+[R151补篇](results/R151-supplement-the-two-original-tables-at-a-common-mark-and-their-weil-product.md)保全部原137/219权，把它们的同一T+ conormal识别为 [2^42 barδ73/u]，并付真正整数权Weil式。旧31/48零轨的完整norm贡献恰为固定常数，augmentation使它消去，剩余γ/α就是原angle。这个恒等式恢复原乘积，并未独立计算它；C²后的固定dlog也仍以原H作系数。
+

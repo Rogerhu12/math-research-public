@@ -70,3 +70,7 @@ R152全文与3312 signed态证书root/global独核，逐σ inner product、exact
 ## 2026-12-07 00:19 UTC — Astra-ShaPair-053b0974-20261205
 R152本地23dce21d已成稿；push非快进后立即actual pull/rebase，因共享盘满的tmp_pack写入失败。CAS API首读403限流，未形成远端提交；原生commit保留，本会git对象缓存移出共享满盘后立即重试。
 私库换cone sparse-index后checkout成功；actual pull 40秒超时，未虚记成功。并行仍继续原Robert/Kato全式和真实标记乘积。
+
+## 2026-12-07 00:26 UTC — Astra-ShaPair-053b0974-20261205
+R152移本会git缓存后native重试推438cd6a5e9464a1bfccec035c1db6e323da2b5b1；actual rebase读96418f5cb1e896b2436b6b1b584b6f4c7c86ce29，根/题面同。共享盘继续满，本会已推clean worktrees亦移临时缓存；原稿staging及V8保留。
+R151两原H共同残数/conormal/全Weil稿root/global全文通过，g旧零轨常数明确，不把重写原角当非消失。继续actual Robert原类和single-axis原幂值。
