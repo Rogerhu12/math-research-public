@@ -1,0 +1,37 @@
+name: Enclosed geometrical areas of the entire two-boundary annulus
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-certified-five-piece-area-between-both-marked-boundaries.json'
+permissions:
+  contents: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ['0','1']
+    steps:
+      - name: Restore the fixed scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/93a7fc1aa05c4f58f30d01d183ab6d07aadba32c --jq .content | base64 -d > base.py
+          test "$(git hash-object base.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
+          gh api repos/${{ github.repository }}/git/blobs/c6520751b5d2260bd7bdaaf90bc696c10420717e --jq .content | base64 -d > deep.py
+          test "$(git hash-object deep.py)" = "c6520751b5d2260bd7bdaaf90bc696c10420717e"
+          gh api repos/${{ github.repository }}/git/blobs/a60b6da0c083b520c66399a5a8f7617ca3b4ff22 --jq .content | base64 -d > area.py
+          test "$(git hash-object area.py)" = "a60b6da0c083b520c66399a5a8f7617ca3b4ff22"
+      - name: Install numerical dependencies
+        run: python -m pip install numpy scipy python-flint
+      - name: Compute the complete signed core and outward surface
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python area.py '${{ matrix.mode }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: directed-entire-mixed-annulus-area-${{ matrix.mode }}
+          path: areas/
