@@ -8,6 +8,13 @@
 
 ## 新增结论
 
+- [五张真panel闭球的整Poisson、负压、十二实步与尚存图反面](results/R940-five-whole-moving-panel-spheres-reveal-negative-global-pressure-and-a-small-fold-in-the-first-two-discrete-uniformizers.md)
+- [六世界波有限步公式、双点管预算和真平极的全球线性求图](results/R940-six-world-coordinate-waves-give-a-finite-physical-descent-test-for-the-whole-spherical-area-functional.md)
+- [单硬边切线规范下全S²时间面积矩的零缺陷定理](results/R940-one-normalized-hard-boundary-tangent-gives-a-common-free-spherical-patch-for-the-full-time-area-variance.md)
+- [三步Riesz真实下降与两个完整PL盘的嵌套原对偶能量夹](results/R940-three-global-geometric-Riesz-steps-and-a-nested-primal-dual-flux-enclosure-on-the-complete-physical-half-spheres.md)
+- [两真实弱边内圆盘给出全运动凹片.965法管窗](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)
+- [Hu新全图输入在全刚体商下的精确首阶幅度函数](results/R940-the-leading-full-rigid-motion-quotient-on-a-new-Hu-graph-disk-is-an-explicit-radial-profile-functional.md)
+
 - [真实曲率拒步与有限步内锥的原生审计](notes/2026-12-07-the-real-curvature-backtracks-and-the-new-finite-focal-inner-cone.md)：原20步末场的较大步长由真实focal矩阵越界拒绝；首次127非正交六迹审计47939907447通过，仿射F/q/λ接入保留原全场门，真实续程仍待唯一极盘末态。
 
 - [真实有限步的双号焦内约束](results/R940-a-convex-quadratic-remainder-enforces-both-finite-step-focal-inequalities-for-an-actual-surface-displacement.md)：当前连接扣除后的六迹增量给精确新法向/二形，凸二次余量可置SOC并保持缩步；非线性帽/腰JVP不能冒有限变化，全局reach另欠。
