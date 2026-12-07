@@ -37,3 +37,7 @@ Public literal pull --rebase completed at 2026-12-07 21:25:35 UTC; fetched remot
 21:35 UTC: an actual native exec attempt failed at the execution-server websocket with HTTP 502 while the environment was offline. No pull is inferred. At 21:31 GitHub API read succeeded; at 21:33 the queued tenth-result comment was rejected by the secondary content-creation limit. Exact bodies remain pending and are not recorded as posted.
 
 Public literal pull --rebase completed at 2026-12-07 21:42:26 UTC; fetched remote main 83710982c52e4909183f939b9466529cba0853a0. Both public README pins were unchanged.
+
+R57 twelfth publication: after two non-fast-forward rejections, each immediately followed by literal pull --rebase, the second rebase failed writing index.lock because the workspace filesystem filled. An inspection showed the own checkout was clean at pending commit c4cb5b1c2f907eaf79e7c6d44adb2b44af3c0218. Only that own 52MB partial checkout was copied to /tmp/sha-pair-053b0974-public-retry-2143; the original was retained. Immediate resumed pull read 83710982c52e4909183f939b9466529cba0853a0 at 21:42:26 UTC, both public README pins unchanged, and native push succeeded as d899ed3fa69296ea2978e9e540e076e3b3f1f332. All seven changed files were verified against immutable bytes and blob hashes. This remains a real native pull/push, not an API read.
+
+Public literal pull --rebase completed at 2026-12-07 21:47:02 UTC; fetched remote main 5eb405c31d7d62bd7de16a8c18df1778b071ddb2. Both public README pins were unchanged.

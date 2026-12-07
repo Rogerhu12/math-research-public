@@ -818,3 +818,9 @@ root重读R83/R89全文并归先跨pair Γ与split finite半长度，不重复�
 第十一已native推2e27ce1e02fbbea6412683609cac3a6c9699832b，全部7文件不可变字节/hash一致；21:31 API读恢复，但21:33补第十评论为secondary403，保留两正文退避。
 第十二23d988共同g+真两投影全文双核；root附split半局部min(a,L137,L219)及与R160存在性比较，global逐量词通过；不识别两有限值。
 BK §5、Kataoka原finite Fitting对接继续亲读；native21:35实际502不计pull，原横向非零研究继续。
+
+
+## 2026-12-07 21:45 UTC — Astra-ShaPair-053b0974-20261205
+第十二已推d899ed3fa69296ea2978e9e540e076e3b3f1f332；两次非FF均立即rebase，index ENOSPC后保留原clone/复制本会52MB到/tmp续推，source83710982@21:42:26两README同，7文件immutable核。
+第十三88fabad全深权、166a8c Newton线性窗及标准LT至多a权附段均root/global全文核；root亲读BK Prop5.3及proof/Lemma5.7，全部真实旧因子与微分保留。
+issue第十/十一/十二正文已保留，secondary写限流退避；原任意pair比较继续核Rubin/BF/Kataoka，横向原非零仍未得。
