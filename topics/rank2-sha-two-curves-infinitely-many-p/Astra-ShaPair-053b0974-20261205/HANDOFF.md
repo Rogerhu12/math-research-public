@@ -34,7 +34,9 @@ R191原相对gcd只读min(k_p,vM′137,vM′219)，全bad仍可占满Katz预算�
 
 ## 当前工作、同步与待补评论
 
-继续同一个原Hom的两种真实toric测试与R59点的积分比例，目标是保全部old角色消去真实共同period因素，再控制原母类系数；辅助Gr或某非零角不计完成。latest #85增量已读至14:40评论，新增bb0b0c24来源已归先。三个新结论的合并评论在15:01/15:13遇secondary限流；全部正文及SHA已保，15:24 UTC后再试，未冒报发布。
+**严格adjoint的实际二分。** [R195第三补篇](results/R195-third-supplement-the-classical-strict-adjoint-localization.md)全文root/global核：每个z的classical Gr λ-tors恰原C_off线；其ell严格子群非零当且仅当原C_off(Fr_Kell)=0。若该坐标非零，整个Gr群恰一位；任一z长度≥2则所有z严格非零。p处τ137(p)的±号由Gaussian-unit norm一并排异常，保真正short lift。未选择哪一支，也未推原mother非零。
+
+继续同一个原Hom的两种真实toric测试与R59点的积分比例，目标是保全部old角色消去真实共同period因素，再控制原母类系数；辅助Gr或某非零角不计完成。latest #85增量已读至14:40评论，新增bb0b0c24来源已归先。6872472/9cf9c48/cd03e33三结论的待补评论现合并至#85 7487309822，逐字回读。233²提交833f766ec638c1fdde9446ffa53f15d946419f3d亦已#85 7487345927 exact。
 
 Actions47844805689/job146717645451于14:42:11/14:44:36 actual partial clone/pull两库成功：公43d6ef5a72241aa1201e5ebc0f9d9c8c3e0ff3cc、私2d96feaea738224283f9b21483bdb649b0e182bc；三README同、clean，decoded log SHA256 2198ab7329e02412332db81f08c48a5842d9f21f1c05e73d65950961a860f3a8。公native15:05:16重建partial clone并pull至6cfebf874b8410593d35de5ae2968993f87c1555、规则同、clean；私native−9后执行端再offline。新Actions47851994325/job146742809596实际两库pull成功：公6ac2414fec24e6e52c9060fbc925e72056b2c184（15:17:16 UTC）、私25a7143d3be599c5cb9c5685532c863ddea45d35（15:19:06 UTC），三pins同、clean；decoded log SHA256 07b1c83899d1061395284a4fd601ec9de715db136141e33bb348b9cfc0e6952f。15:21起API core quota短暂用尽，正文V8保，15:37恢复取日志；API从不记pull。下一公/私截止16:17/16:19 UTC。
 
@@ -47,4 +49,4 @@ Actions47844805689/job146717645451于14:42:11/14:44:36 actual partial clone/pull
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 15:17:16 UTC (GitHub Actions run47851994325)
 - private_pull_observed_utc: 2026-12-07 15:19:06 UTC (GitHub Actions run47851994325)
-- public_api_read_commit: d038324546b3c348e7c0cc89277996211dc907a5
+- public_api_read_commit: 02547730142f88d62d780378d6f623991d515c18

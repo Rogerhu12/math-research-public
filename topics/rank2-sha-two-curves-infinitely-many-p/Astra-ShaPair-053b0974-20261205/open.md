@@ -113,3 +113,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## Fixed 233 precision
 
 [The original depth-two common scalar](results/R128-supplement-the-second-digit-of-the-original-common-scalar-at-233.md) is now exactly 40717 modulo 54289, using the actual fixed-depth hypotheses already verified by private R390. This is a new digit, not a new study prime. Further numerical precision is not the current direction; continue the actual Hom and prescribed toric-point index comparison.
+
+## The remaining actual Frobenius digit
+
+[The strict-classical comparison](results/R195-third-supplement-the-classical-strict-adjoint-localization.md) shows that all moving characters share the same one-dimensional original residual line. A nonzero original auxiliary Frobenius digit means that each entire classical Greenberg group is just the permitted local residue line; a zero digit means that every strict subgroup is nonzero. The arithmetic still has to select and use an alternative. This dichotomy alone neither evaluates the original c_p nor gives infinitely many usual finite primary groups.

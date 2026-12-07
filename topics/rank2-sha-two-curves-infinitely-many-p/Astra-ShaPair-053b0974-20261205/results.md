@@ -121,3 +121,7 @@
 ### R128 补篇：原共同标量在233的第二位
 
 [完整证明](results/R128-supplement-the-second-digit-of-the-original-common-scalar-at-233.md)及[完整checker](scripts/the-second-digit-of-the-original-scalar-at-233.mjs)：Q8686241=160·233²+1，原符号−1，69489920个完整四平方非轴代表给angular log41288；独立Miller/quartic同Z6693937，Z^160精确233²阶，原B^160=(Z^160)^13572。私R390已付固定233²的真实graph/old/local全部前件；故唯一原finite-level c_(233,2)=40717=1/4 mod54289，兼容旧175 mod233。只增加一个已知成功p的精度；未扩成任意p标量恒等式。author native，root/global各完整V8独核。
+
+### R195 第三补篇：原Frobenius坐标与所有classical strict adjoint群
+
+[完整证明](results/R195-third-supplement-the-classical-strict-adjoint-localization.md)。真实moving Gr群λ-tors在原residual系数下恰R195 C_off线，p处短晶体检验保τ137(p)两号。其ell严格子群非零⇔原Fr_Kell坐标零；坐标非零时整个Gr群精确一位。任一z额外长度迫所有z的strict群非零；尚未确定实际哪支。sharp trace模型已归第二补篇，不再报新。
