@@ -1,0 +1,23 @@
+{
+  "measured_source": [
+    "results/runs/47790802259/extension-1-read-a90-M17-resumed-saddle-and-same-thickness-signed-barrier/output/a90_M17_actual_resumed_saddle_and_same_thickness_signed_barrier.json",
+    "80ef4bba81cb597223d64fe780e28138522abebf2b03ec1ff94772c05e3e0aa4"
+  ],
+  "previous_entry": [
+    "scripts/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.py",
+    "1b063193cce525b679c7106206599fa072d1a0ab66e5261c5cd40dea3fbbe53a"
+  ],
+  "previous_request": [
+    "parameters/fold_a90_M17_saddle_after_155_original_G3_blocks_with_the_measured_well_4f20805d.json",
+    "5376103d3e13a25d7909e1ef54951876ac851bfa57ccc68a7ea91835eab41b8f"
+  ],
+  "archive": {
+    "run_id": 47751453902,
+    "job_id": 146405063747,
+    "source_commit": "0d5b100bb756e75ee2ceba7781a59637b6a7fd8f",
+    "archive_id": 16044743943,
+    "archive_bytes": 8412313019,
+    "archive_sha256": "53ba57872b34ac39c59845115be8f11e1c167f39b20090284c06608b6a3d603c",
+    "archive_name": "q151-extension-47751453902-1-a90-M17-saddle-after-155-original-G3-blocks-and-the-accepted-well"
+  }
+}

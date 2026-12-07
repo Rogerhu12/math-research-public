@@ -1,0 +1,18 @@
+{
+  "name": "a90-M17-saddle-from-108-G3-blocks-of-its-third-measured-section",
+  "script": "fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_a90_M17_saddle_from_the_third_section_after_108_actual_G3_blocks_4f20805d.json",
+    "--request-sha",
+    "a67b31dfb870e41e77e20bfc61abb5f3843e600ab38610c1a1fea066c409e964",
+    "--minutes",
+    "265"
+  ]
+}
