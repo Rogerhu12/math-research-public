@@ -1,0 +1,10 @@
+{
+  "source": "26703b9270107208a41c8cae7621d607cd6a5a31",
+  "reference_arithmetic": "a6f2ca434af4a18d514dc1372107c289b8035771",
+  "rectangles": 18,
+  "radial_eighths": 8,
+  "reference_physical_artifact": 16079922324,
+  "portal_radius": 0.944,
+  "moving_panel_radius": 0.943,
+  "maximum_diameter": 9.418
+}
