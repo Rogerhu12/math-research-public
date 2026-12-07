@@ -128,3 +128,25 @@ $$
       =-\frac{\Omega_p}{\log_p(1+p)}N_p(UH).
 $$
 Composition uses only seventeen-torsion translations, all regular for the $t$ factor on their formal disks. For the inverse moment, rotation by $\xi\in\mu_6$ multiplies the value by $\xi^{-1}$, as follows by the unit substitution. Thus only the rotation-$5$ component of $UH$ contributes. Since the $UH$ span the entire degree-34 space, these projections span its complete rotation-$5$ subspace. The reflected injectivity theorem now says that the displayed limits of a single actual deep shell span a space of dimension **five** over $\overline{\mathbf Q}$, for every prime in scope. This rank statement uses the genuine $H$ above and the negative finite projection. The positive projection continues to read the separate central value $J(S)$.
+
+## All nonzero seventeen-torsion translates of the positive source have nonzero principal derivative
+
+Use the inversion-normalized order-17 Weyl operators from the finite projector and write $S_T=U_T S$, $s_T=S_T(0)$. The evenness of $S$ and $WS=\iota S=S$ give the fixed exact identity
+$$
+                 16 J(S)=\sum_{T\in E[17]\setminus\{O\}}J(S_T).
+$$
+These are marked derivatives of the same positive projected source. Every term on the right is nonzero for every split prime in scope.
+
+Indeed the normalized degree-34 theta transfer on the zero $p$-cylinder is $H_p=\pi U_\pi^\dagger U_b$ in R295's pullback notation. It preserves geometric inversion and sends the translation point $T$ to $\kappa T$: pullback by $b$ lifts it to $b^{-1}T$, and descent along $\pi$ sends that point to $\pi b^{-1}T$ on $E[17]$. There is no residual scalar in the conjugation $H_p U_T H_p^{-1}=U_{\kappa T}$. Both sides are order-17 lifts of the same translation and are taken to their inverses by $\iota$. A scalar discrepancy would have its square and seventeenth power equal to one. Since $H_p S=S$ by the actual core, the zero and total cylinder masses give
+$$
+          m_T=\int_{\mathbf Z_p^\times}d\nu_{S_T}
+                 =s_T-b^{-1}s_{\kappa T}.
+$$
+
+For $T\ne O$, $s_T$ is a unit at every place over either $\pi$ or $b$. To see this, use $\mathcal O(34O)$ on the good elliptic model after an extension splitting the finite tame marks. An isomorphism with its translate by such a $T$ on the generic fiber extends after a vertical-fiber adjustment to an integral line-bundle isomorphism: a divisor supported on the single smooth special fiber is a multiple of that fiber. Its seventeenth power is then an integral automorphism, a unit scalar. Normalizing this power to one only rescales by a unit, and the remaining Weyl phase is a root of unity. In the standard $\sigma^{34}$ frame the section $S$ corresponds to $x^2P_4(X)$ on $\mathcal O(34O)$. Its divisor consists of the six tame kernels counted by the sigma factors. The section has no vertical component, as seen from its leading coefficient $1$ in the parameter at $O$. Its value at the reduction of $T\ne O$ is nonzero, since $17$ is coprime to each of the six norms and reduction is injective on the combined prime-to-$p$ torsion. This proves the unit assertion, also for $\kappa T$. At a place over $b$ the two terms in $m_T$ thus have valuations $0,-1$, proving $m_T\ne0$.
+
+Finally take a power $\phi^f$ of the arithmetic Frobenius lift at $\pi$ fixing the algebraic coefficients of $S_T$ in its pole-order basis. As in the [positive principal-weight calculation](2026-12-07-simultaneous-nonvanishing-at-positive-principal-weights-for-almost-every-split-prime.md), the actual period transforms by $\phi^f\Omega=b^{-f}\Omega$. For the unnormalized derivative used here this yields
+$$
+        \phi^f J(S_T)=J(S_T)-f\,m_T\log_p b/\log_p(1+p).
+$$
+The difference is nonzero. The finite trace above retains zero total mass, $\sum_{T\ne O}m_T=16m_O=0$, so its periodic drift cancels exactly. The individual nonvanishing and the rank-five result for the other projection do not yet determine the value of this positive trace.
