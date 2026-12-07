@@ -336,3 +336,7 @@
 ### 2026-12-07 06:04 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 R1231正式登记后压缩交接并逐字归档旧HANDOFF，更新open的两原方向、单h₃门和R1230整μ_p现状。根核完整Fay三项、原Cartier、唯一p项及BKT Cor2.7归一；全组合的横向非零仍缺，继续全Witt补偿。本轮本地exec重试仍unavailable，授权小文本CAS与实际远端git持续；下一次实际pull不晚于06:31 UTC。
+
+### 2026-12-07 06:10 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1232：完整原h₃三项Kronecker式、原Cartier/Fay及非整p项清除，补单极primitive与七个低Faber全局恒等式。根亲读BKT Def2.6/Cor2.7并核finite Fourier角色、原h₁=h₂=0规范；只对全组合取模。继续原值横向非零和固定三二扭窗的新输入，不以等价公式完成。

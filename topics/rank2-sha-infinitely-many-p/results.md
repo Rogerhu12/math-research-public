@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1232（已证明）** [原惰性第三系数的完整三项低次数公式](results/R1232-three-complete-low-index-terms-for-the-native-inert-coefficient.md)：R1231两固定曲线的原h₃，经原Cartier与完整Fay化为次数p−1、2p−1、3p−1的三个Kronecker系数整组合；保b_p的p分母、原有限角色及唯一p项。附单极primitive构造、固定torsion值和七个全局低Faber函数。无穷p的整个组合非零仍缺。
+
 - **R1231（两个原惰性方向与单个低系数，已证明）**：[完整证明](results/R1231-two-native-inert-directions-and-one-low-coefficient.md)。固定E37/E37³，$h_\ell=[Y^{\ell(p^2-1)}]G$，原圆分plus与反圆分Rubin两通常Selmer门使$h_1=h_2=h_{p+1}=0$；完整mixed有限函数方程给$h_3=h_{2p+1}$。单$h_3\ne0$或单$h_{p+2}\ne0$均推出整个通常Sha主部有限。已保原local periods及共导子rankzero比；未证无穷p的单项非零。
 
 - **R1230（原Heegner整标量与未平方regular高度，已证明）**：[完整证明](results/R1230-one-integral-heegner-scalar-and-the-unsquared-regular-height.md)。任一原二阶值转移至正密度Kolyvagin一次供体；所有深度、所有实际一次导数共享$\mu_p\in\mathbf Z_p$，并经完整Shapiro局部条件给regular $d$的原未平方高度式。普通大p上$\mu_p\ne0$ iff整个通常Sha主部有限，有限时阶为$p^{2v_p\mu_p}$。无穷p的标量非零仍未证。
