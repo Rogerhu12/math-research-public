@@ -1,0 +1,17 @@
+{
+  "stem": "a30_M13_measured_minimum_and_adjacent_M11_observables_4f20805d",
+  "source_inputs": {
+    "M11": {
+      "path": "results/source_receipts/a30_K81_M11_connected_well_saddle_and_signed_barrier_4f20805d.json",
+      "ref": "7924233e7a42b425f265c2d8c143cfe647645411",
+      "bytes": 29459,
+      "sha256": "b9a78b6d319a5687d6d89c232fa8150b855033ba639479b4eb5bc962c8d5dbeb"
+    },
+    "M13": {
+      "path": "results/runs/47737042654/extension-1-read-measured-a30-M13-well-and-check-completed-publication-references/output/a30_M13_minimum_at_00365.json",
+      "ref": "7924233e7a42b425f265c2d8c143cfe647645411",
+      "bytes": 3303,
+      "sha256": "2480c2ca68d183d0a3df10650a2f9b7e6f7bfd3e5db336e3f5f3e2dbcb52cd79"
+    }
+  }
+}
