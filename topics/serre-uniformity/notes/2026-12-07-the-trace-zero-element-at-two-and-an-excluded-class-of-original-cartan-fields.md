@@ -55,3 +55,35 @@ This checks the phase in (1) by a second route. The local induced-determinant pr
 R15 §1(2) already forces $d$ odd for $p\equiv3\bmod8$ and $d_{\rm odd}\equiv1\bmod4$ for even $d$ and $p\equiv5\bmod8$. For $p\equiv7\bmod8$ its table imposed no additional parity condition. R1940 Theorem A excludes ramification at $2$ for $p\equiv1\bmod8$ and gives, for $p\equiv1\bmod4$ with dyadic ramification, $p\equiv5\bmod8$, $v_2J=6$ and its precise unit and denominator-sign conditions. Thus the elimination of $d\equiv6\bmod8$ for $p\equiv7\bmod8$ and the even-versus-odd distinction in the actual inertia groups are the changes here. The older R119 Gaussian bound is at ramified odd $q\ge5$, $q\equiv1\bmod4$. Its same-residue-field principle is also used at two in R1940 §2, but R119 supplies no $q=2$ trace-zero-element test. The earlier signed ring-class test at two concerns a matched sign on $I_{K_2}$ and conductor-dependent inequalities. The preceding absolute restriction makes no assumption on that sign and uses no conductor window.
 
 [Original odd-prime restriction and reciprocity table](../results/R15-ramification-splitting-and-cube-numerator.md) · [Original dyadic Frobenius classification](../results/R1940-original-dyadic-Frobenius-and-empty-ramified-negative-branch.md) · [Ramified odd Gaussian bound](../results/R119-ramified-prime-gaussian-frobenius-square-bound.md) · [Signed varying-field conductor test](2026-12-07-the-dyadic-sign-and-an-integral-numerator-bound-for-a-varying-cartan-field.md).
+
+
+## 5. The original dyadic $j$ and its three-division marking
+
+Write $s=\sqrt[3]J$ when the local cube root exists. In either ramified-inertia row of the theorem it does exist in $\mathbf Q_2$. On the four projective $3$-torsion lines the projective inertia is a subgroup of the normal Klein four: the determinant on inertia is one and the inertia group is a $2$-group. Thus the action on the three pairings is unramified, and Frobenius transposes two pairings and fixes the third since its determinant is $2\bmod3$. Over $\mathbf Q_2$ the three-partition splitting field is $\mathbf Q_2(\zeta_3,\sqrt[3]J)$, with $\mathbf Q_2(\zeta_3)$ the unramified quadratic field. A cubic extension arising from a valuation of $J$ prime to three would be ramified, whereas all dyadic units are cubes. The unique local cube root corresponds to the fixed pairing. In its stabilizer $D_8\subset S_4$ the nonsplit $3$-Cartan rotation sign has square class
+$$
+            [-3B(s)],\qquad B(s)=s^2+12s+144.                       \tag{2}
+$$
+This is the local four-root resolvent calculation in R1940 §3: for the chosen pairing $\{12\mid34\}$ the product of the ordinary permutation sign and the two-block sign has kernel the cyclic rotation subgroup. The square class remains correct when the local group is a proper subgroup of $D_8$. [Local three-division calculation](../results/R1940-original-dyadic-Frobenius-and-empty-ramified-negative-branch.md).
+
+For $e_2=4$ the element $c$ from §2 anti-commutes with the actual outside inertia generator $i$ since $c^p=-c$. The full linear torsion field over $\mathbf Q_2$ is therefore nonabelian. Freitas–Kraus Proposition 8 and its proof (author PDF pp. 33–34) give
+$$
+             v_2J=6,\qquad J/64\equiv5\bmod8,\qquad s\equiv20\bmod32 .
+$$
+This applies as well at $p\equiv7\bmod8$. One can check the local three-mark here directly. The chosen degree-one Frobenius has trace zero, so on the four $3$-torsion lines it is a transposition. The inertia is a commuting double transposition. With the first transposition $(12)$ the latter must be $(12)(34)$; this is precisely the square of the rotation $(1324)$ of the fixed pairing $\{12\mid34\}$. Thus the local $3$-Cartan character is the unramified quadratic character. [Freitas–Kraus, Proposition 8](https://arxiv.org/pdf/1607.01218#page=34).
+
+If $k$ is the sign field of $E[2]$, its local square class is $[J-1728]$. Put $s=4u$ with $u\equiv5\bmod8$. Then $(J-1728)/128=(u^3-27)/2\equiv1\bmod4$. The possible local square classes of $k$ are $2$ and $10$, while the possible classes of $K$ are $-2$ and $-10$. Their product has class $-1$ or $-5$, both ramified at two. In particular the conditional ramified-dyadic case in §4 of the [varying-field sign test](2026-12-07-the-dyadic-sign-and-an-integral-numerator-bound-for-a-varying-cartan-field.md), which required $e_2=4$ and $\varepsilon_k\varepsilon_K$ unramified there, is empty for all original curves. Its independent inert-dyadic conductor estimate retains the scope given there.
+
+For $e_2=8$ there is an additional identification
+$$
+                       K_2=\mathbf Q_2\big(\sqrt{-3B(s)}\big).       \tag{3}
+$$
+Take a degree-one Frobenius $g\in G_{K_2}$; such a lift exists as $K_2/\mathbf Q_2$ is ramified. By the mod-$3$ determinant argument in §2, it acts nontrivially on the common projective inertia $V_4$. Its $p$-projective image is a rotation $v$. Conjugation by $v$ sends an inertia reflection $h$ to $v^2 h$. The only rotations in $V_4$ are $1$ and the involution, so $v^2$ must be that involution. It follows that $v$ has order four. Thus on the same true good special fiber over $\mathbf F_2$ the Frobenius trace satisfies $a^2\equiv 2\det(g)=4\bmod p$, since its two eigenvalues have ratio of order four. The Hasse bound gives $a=\pm2$. On the projective $3$-torsion this Frobenius is a four-cycle: its determinant is $-1\bmod3$ and its trace is nonzero, so it is an odd permutation and cannot be a projective involution. The corresponding local $3$-image contains normal $V_4$ and that four-cycle and lies in the pairing stabilizer, hence is $D_8$. At both primes $3,p$, the rotation subgroup meets the common inertia $V_4$ in its unique order-two subgroup fixed by $g$; the faithful geometric comparison makes this a comparison of actual inertia characters. At both primes $g$ itself is a rotation. The two characters agree on inertia and this Frobenius, hence on the full local decomposition group. This proves (3).
+
+The formula has the following explicit consequences, with $u$ an odd dyadic unit. Here $d$ is odd and $d\equiv1\bmod4$.
+
+| $d\bmod8$ | Possibilities for $s=\sqrt[3]J$ |
+|---|---|
+| $1$ | $2u$ or $8u$ with $u\equiv1\bmod4$, or $4u$ with $u\equiv3\bmod8$ |
+| $5$ | $2u$ or $8u$ with $u\equiv3\bmod4$, or $4u$ with $u\equiv7\bmod8$ |
+
+Indeed $B(s)$ must have odd unit part $3d\bmod8$. For $s=2u$ or $8u$ the unit is $5+6u\bmod8$; for $s=4u$ it is $2+3u\bmod8$. For $s$ odd or $v_2s=4$ the unit is $5\bmod8$, and for $v_2s\ge5$ it is $1\bmod8$, excluding these cases. Potentially good reduction gives $v_2s\ge0$. These are necessary constraints on the original local invariant, not assertions of global realization.
