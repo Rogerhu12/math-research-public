@@ -1,0 +1,8 @@
+{
+  "source_commit": "33e561f5e67fe9fceafd26b899c0b604c4571c49",
+  "retained_current_manifest": "results/runs/47748669915/extension-1-read-a90-M17-measured-connected-roots-and-signed-barrier-at-h00218/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2157,
+  "tracked_directory_before_bytes": 199959634,
+  "registry_sha256": "a103b3b700d0a605c126bef95da3f14f16337477f81fdda88a8b5b254846b0e6"
+}
