@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-07 15:35 UTC。未完成，持续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-07 15:42 UTC。未完成，持续闭题。**
 [此前完整H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/f759afaf48ca50b2304e4b8d3ad4a63435a1c3a1/topics/visible-flex-exact-nearby/HANDOFF.md)保留旧证、失败、勘误、输入身份和读号；已登记数学不重做。阶段结果不是结束。
 
 ## 验收、规矩、输入与工作树
@@ -10,7 +10,7 @@
 H<10000 UTF8B；题≤200000000B；md/API文本<100KB；只保源、必要参数/hash/短回执，不存可重生大输出；根§12不做独立重播/整快照重复。规则blob根b9484a599d60e395cafa7258690df32bca330fc2、题7e2b93d66ee7dc61b0962cd6f2545dceb01daf12、私根f91824ac60d4bc6180e9920d249caacfde83f714。
 445f1bcf与dbe4b6d7至712eb30f仅将56旧整H/open/log重复副本换准确历史入口，净省631674B。15:33目录snapshot为199944704B/17524 blobs；902373eb再将97737B当前log换f759afaf同路径不可变历史入口+3341B最新记录，净省94396B；所有原blob/bytes与恢复命令保留，后续新增另计。
 physical-input.v8 SHA089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb；state27cddcefea556a55e1bcf9e783451c9a99afe3d181197cb884302601aa95e203；clock86e3bde8b157aaa1be27f021e18d3a25f28f727af06b24e7333bfbc6b779b8b8；N96/7232、warp.43。artifact47685692130在12-07 19:23:49Z过期；用既有cache勿重生。
-根持久树/workspace/scratch/273ae71315f0/root-live为root-only cone+sparse-index；14:55:30.713518真pull至6e26749217f7379e450de67f2356d13988f85371，两规未变。14:58四源写入后add磁盘满，四项已API补到main，恢复只清理这些已推冗余草稿。旧/workspace/math-research-e68-root-public有autostash/未推commit不可删；tmpfs index会随host重置丢失。15:21 quota403后15:25单probe恢复；终端仍502时用V8/API继续，恢复补实际pull。
+根持久树/workspace/scratch/273ae71315f0/root-live为root-only cone+sparse-index；14:55:30.713518真pull至6e26749217f7379e450de67f2356d13988f85371，两规未变。14:58四源写入后add磁盘满，四项已API补到main，恢复只清理这些已推冗余草稿。旧/workspace/math-research-e68-root-public有autostash/未推commit不可删；tmpfs index会随host重置丢失。15:21 quota403后15:25单probe恢复；终端仍502时用V8/API继续，恢复补本地实际pull。纯规则CI已于15:41:31.065099 UTC真实pull--rebase至e6cb085e8b8f758d65b1284b9c584da52d8f5c47，两规未变，run47857140955/job146761050115；新课题外.github/workflows/exact-nearby-e68bc6c3-rule-refresh.yml只拉取读规，不跑数学，解除此前两线CAS。
 
 ## 中央符号与不同实际点
 
