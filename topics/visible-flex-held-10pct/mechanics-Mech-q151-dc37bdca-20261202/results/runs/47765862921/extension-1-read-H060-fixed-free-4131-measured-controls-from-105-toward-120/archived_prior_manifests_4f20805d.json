@@ -1,0 +1,8 @@
+{
+  "source_commit": "791994538b49ccf119efb3e78cb1c4355fdb5943",
+  "retained_current_manifest": "results/runs/47765862921/extension-1-read-H060-fixed-free-4131-measured-controls-from-105-toward-120/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199874697,
+  "registry_sha256": "48936fc8f81cfa94459914648903125f3c2bf58ec6beb0d7280e339122e1b1ea"
+}

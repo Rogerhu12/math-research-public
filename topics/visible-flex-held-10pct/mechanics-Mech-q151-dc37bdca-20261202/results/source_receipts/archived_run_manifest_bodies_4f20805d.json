@@ -9315,6 +9315,14 @@
       "git_blob": "486a344089f69b8604b71292bf52ef7938929d4c",
       "source_commit": "0c72633073583384197b0fc43b979127cd73d4e3",
       "producer_script": "read_a30_K81_M13_saddle_and_same_thickness_signed_pair_after_the_independent_continuation_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47761635857/extension-1-rules-refresh/run.json",
+      "bytes": 1700,
+      "sha256": "cb392348a734b6971526a1ea94326f39b9061334e6127d570155223b781fb67d",
+      "git_blob": "e05d621f15fc8677e6d8460f0948824fd6aff392",
+      "source_commit": "791994538b49ccf119efb3e78cb1c4355fdb5943",
+      "producer_script": "rules_pull_private_sparse_index_4f20805d.py"
     }
   ]
 }
