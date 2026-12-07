@@ -1,0 +1,1 @@
+Hold one initial hemisphere and mixed-belt metric fixed, prescribe six nonzero material Fourier heights, enforce both whole polar caps and exact C2 central reflection, and measure the resulting first and second fundamental forms at two resolutions. Store the complete physical coefficients and the independently registered quadratic predictors.
