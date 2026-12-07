@@ -1,0 +1,20 @@
+{
+  "O": [
+    0.08,
+    -1.965,
+    0.525
+  ],
+  "R": 0.49,
+  "strict_saddle_support": 0.491,
+  "original_complete_hard_pairs": "2863edd5312b05d8a33b60f0bef5716815f35079",
+  "sole_geometry": "whole segments for all true hard centers, 91 independent rational foci and the complete first separator disk",
+  "source_blobs": {
+    "mounted.py": "8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d",
+    "separator.py": "fd128008551af8365c82aaca549c86af9f1e2b92",
+    "throat.py": "b71905d4aeddc10925886225de227aa38fa61ec3",
+    "bank.py": "f2090a54fa537ea657935570cd2c2f856962726f",
+    "support.py": "6bd0af15af760fdc41166dcd69b4c82fa8f48504",
+    "star.py": "5397bd5bd914c6607f31e8acf442fa2e962cf44a",
+    "epigraph.mjs": "648d975adda56f266072287893e42705c9a10824"
+  }
+}
