@@ -1,0 +1,46 @@
+# Whole-sphere uniformization separates the shape equation from material registration
+
+The retained 65-time physical family is a family of actual images of a complete analytic sphere. Its material metric has so far been evaluated through a fixed globally defined material isotopy followed by a finite ambient basis. The new diagnostic keeps the saved physical shapes and computes independent conformal coordinates on each entire endpoint sphere. This addresses whether the chosen finite representation of the material map is imposing an additional cost.
+
+## The exact reduction on a sphere
+
+Let \(X_t:\mathbb S^2\to\mathbb R^3\) be orientation-preserving conformal coordinates for the image at time \(t\), so
+\[
+ X_t^*e=\rho_t\,g_{\rm round},\qquad \rho_t>0.
+\]
+An orientation-preserving material isometry from the initial image to the later image must, in these coordinates, be a Möbius map \(m_t\in PSL(2,\mathbb C)\). Indeed
+\[
+ m_t^*(\rho_tg_{\rm round})=\rho_0g_{\rm round}
+\]
+implies that \(m_t\) is conformal for the round sphere, and every orientation-preserving conformal automorphism of the sphere is Möbius. Conversely the scalar identity
+\[
+ \rho_t(m_t n)\,\kappa_{m_t}(n)^2=\rho_0(n)                 \tag{1}
+\]
+gives a material isometry, where \(m_t^*g_{\rm round}=\kappa_{m_t}^2g_{\rm round}\). A continuous material family beginning at the identity remains orientation preserving. Euclidean alignment in the macro criterion still ranges over both components of \(O(3)\).
+
+Thus (1), with the actual positive densities and a continuous choice of the six real Möbius parameters, is an exact full-metric equation. Equal area alone is insufficient. Equality of the conformal class alone supplies no restriction for a sphere.
+
+The calculation parameterizes the whole Möbius group as a rotation followed by a ball boost. For \(v\in B^3\),
+\[
+ B_v(n)=
+ \frac{(1-|v|^2)n+2(1+v\cdot n)v}{1+|v|^2+2v\cdot n},
+ \qquad
+ \kappa_{B_v}(n)=\frac{1-|v|^2}{1+|v|^2+2v\cdot n}.
+\]
+It compares \(\log\rho_t(B_vRn)+2\log\kappa_{B_v}(Rn)-\log\rho_0(n)\) on separate working and held spherical points. A second finite registration enforces the same two orthogonal-component macro minima used in the [free-endpoint formulation](2026-12-07-all-endpoint-positions-are-free-and-two-global-orthogonal-minima-retain-the-material-macro.md).
+
+## Original physical input and coordinate checks
+
+The input is the actual final field of original run 47797963016, artifact 16051458757. Its original 32,210-vertex, 64,416-face whole mesh is restored from artifact 16040236707. The 5,000 completed analytic reference vertices are kept bitwise; only the other 27,210 mesh vertices are projected onto the same fixed analytic entropy level. The original topology, field coefficients and completed physical updates are unchanged. The dense reference and both physical endpoint six-jet arrays are retained for future work.
+
+The coordinate implementation is the primary [LaPy conformal module](https://github.com/Deep-MI/LaPy/blob/053f62856c98d8af07d158600ca3bfd7b55a6595/lapy/conformal.py), commit **053f62856c98d8af07d158600ca3bfd7b55a6595**, file blob **2c8f75c75cd530e3bc12bfa0223f6902de13cda7**. LaPy attributes the method to P. T. Choi, K. C. Lam and L. M. Lui, *FLASH: Fast Landmark Aligned Spherical Harmonic Parameterization for Genus-0 Closed Brain Surfaces*, SIAM Journal on Imaging Sciences 8 (2015), 67–94, [doi:10.1137/130950008](https://doi.org/10.1137/130950008). It combines harmonic coordinates with a Beltrami correction. The exact installed implementation is hashed before use and its complete dependency versions are saved.
+
+A smooth degree-one harmonic map between spheres is conformal by the vanishing of its holomorphic Hopf differential. This exact statement does not make a finite-element result exactly conformal. The script therefore measures the actual signed spherical degree, every face orientation and the Beltrami distortion of every normalized spherical element at its barycenter. A folded or wrong-degree map is not used for density registration. The resulting finite density comparisons still include mesh and chart error and are not directed common-metric bounds.
+
+The two images also receive actual dense geometry diagnostics before coordinate registration. A failure there is retained as a failure of that physical state and is not repaired by a coordinate change.
+
+## Reproducible original computation
+
+Source [r940_uniformize_the_saved_complete_physical_spheres_and_separate_Mobius_material_registration_from_shape.py](../scripts/r940_uniformize_the_saved_complete_physical_spheres_and_separate_Mobius_material_registration_from_shape.py), blob **530e80bd61a4fd533cf3e4d956da668ed67f63b0**. The [unique registered input](../computations/20261207-actual-whole-sphere-conformal-registration-of-the-saved-physical-endpoints.json) is commit **78ba59d09c859218a886b32f890a458c770b3529**, blob **de263147ebbcfb00758be02f8b7023bd8e602686**.
+
+This computes a previously unperformed registration on actual saved images. It makes no claim of a solution to (1), no claim of a closed isometric movie, and no global nonexistence claim from the finite search. If the coordinates are accurate enough to be useful, their densities provide a different residual for a full physical shape solve with a free initial metric.
