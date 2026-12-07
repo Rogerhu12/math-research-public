@@ -1,0 +1,41 @@
+name: Exactly isometric three-piece continuation on a cone, spindle, and saddle
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-two-edge-physical-window-for-three-isometric-mixed-annulus-pieces.json'
+permissions:
+  contents: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ['directed','0','0.5','1']
+    steps:
+      - name: Restore the fixed scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/93a7fc1aa05c4f58f30d01d183ab6d07aadba32c --jq .content | base64 -d > base.py
+          test "$(git hash-object base.py)" = "93a7fc1aa05c4f58f30d01d183ab6d07aadba32c"
+          gh api repos/${{ github.repository }}/git/blobs/c6520751b5d2260bd7bdaaf90bc696c10420717e --jq .content | base64 -d > deep.py
+          test "$(git hash-object deep.py)" = "c6520751b5d2260bd7bdaaf90bc696c10420717e"
+          gh api repos/${{ github.repository }}/git/blobs/342c7dcb84d7ef3ae5165f31459074a95580b35f --jq .content | base64 -d > chart.py
+          test "$(git hash-object chart.py)" = "342c7dcb84d7ef3ae5165f31459074a95580b35f"
+          gh api repos/${{ github.repository }}/git/blobs/a60b6da0c083b520c66399a5a8f7617ca3b4ff22 --jq .content | base64 -d > area.py
+          test "$(git hash-object area.py)" = "a60b6da0c083b520c66399a5a8f7617ca3b4ff22"
+          gh api repos/${{ github.repository }}/git/blobs/dfb0e790139b8078249124204b2cb9561bfb9da3 --jq .content | base64 -d > solve.py
+          test "$(git hash-object solve.py)" = "dfb0e790139b8078249124204b2cb9561bfb9da3"
+      - name: Install numerical dependencies
+        run: python -m pip install numpy scipy python-flint
+      - name: Compute the complete signed core and outward surface
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python solve.py '${{ matrix.mode }}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: three-whole-isometric-subannuli-${{ matrix.mode }}
+          path: spindles/
