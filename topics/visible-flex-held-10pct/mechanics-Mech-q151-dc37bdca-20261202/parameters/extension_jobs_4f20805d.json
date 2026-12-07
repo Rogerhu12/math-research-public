@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "328: correct the same held return-105 field with preserved actual trial coordinates, and read five completed local numerical archives without new integration.",
+  "purpose": "329: continue five measured held-shell material searches in their original spaces, preserving actual accepted fields and remaining source integrals.",
   "jobs": [
     {
-      "name": "H040-sync-return105-correct-same-650-field-after-direction-replay",
-      "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+      "name": "H040-free75-continue-positive-material-trial-at-uniform-tile-777",
+      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.json",
+        "{task}/parameters/contact_H040_free75_continue_its_measured_positive_material_trial_4f20805d.json",
         "--plan-sha256",
-        "35addb44412309b264bc3ec4b7b438e8133a87b9e6b876ae056382fb216c1bdc",
+        "5b98c415fa503d9aa32755323180b559dc41e738255713a4836a67fada494bda",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -23,17 +23,87 @@
       ]
     },
     {
-      "name": "read-five-measured-held-fields-and-their-material-source-cursors",
-      "script": "read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+      "name": "H080-soft90-continue-positive-material-trial-at-rectangle-76",
+      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.json",
+        "{task}/parameters/contact_H080_soft90_continue_its_measured_positive_material_trial_4f20805d.json",
         "--plan-sha256",
-        "9f6408046eead6a5b7e8640ba1bf04f24720d1089e3c82d7a3889892e5475dc6",
+        "171b3f0122d2af8e5956bb0ad60c9bf45385be0ac18df2bdc28a700d82bfb53c",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-free50-continue-positive-material-trial-at-uniform-tile-2060",
+      "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d.json",
+        "--plan-sha256",
+        "bad33e7d0761658da60d448db788672998f15975d1ee11f78240b4d587b82382",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H020-soft-free295-correct-from-accepted-first-step-and-measured-sources",
+      "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+        "--plan-sha256",
+        "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "H080-fixed-sync-return310-complete-403-tiles-and-correct-the-measured-field",
+      "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d.json",
+        "--plan-sha256",
+        "0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

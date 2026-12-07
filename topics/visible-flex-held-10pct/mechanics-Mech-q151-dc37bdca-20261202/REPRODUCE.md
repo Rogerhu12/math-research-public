@@ -261,3 +261,16 @@ python scripts/contact_H040_return105_positive_material_search_after_the_measure
 ```
 
 物理入口首先核327真实停止记录和326入口签名，恢复306原63件材料积分。九个旧试步若逐字匹配，继续原未完成试步；若不匹配，保留旧件，从原已接受坐标、完整正权8阶梯度和能量生成新的同空间下降方向。新方向与试步在`return105_direction_history/`写入完整坐标、亲本、payload和实际势差，之后的恢复不能仅凭试步编号替代这些身份。原7行、657壳坐标／650允许方向、固定零指移、2×10⁻⁵驻定门及2%相邻门均未改变。大数组留官方存档，重放脚本与哈希留仓库。
+
+
+### 第329批：五个原材料搜索的续算
+
+三正权案共用[入口](scripts/contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py)，15498字节、SHA `aa4f764c518614bbf3b23dcd74af9ef8f0bf8e84a4f1e69c88514c69908e5a6b`；295°与返310°共用[入口](scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py)，24163字节、SHA `ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4`。从工程目录按下列五个登记job的`script`与`args`运行；`{task}`替换为工程目录，`{cache}`、`{grid}`、`{out}`分别替换为不同工作目录。
+
+- [0.4 mm固定自由75°](parameters/contact_H040_free75_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `5b98c415fa503d9aa32755323180b559dc41e738255713a4836a67fada494bda`。
+- [0.8 mm软指同步90°](parameters/contact_H080_soft90_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `171b3f0122d2af8e5956bb0ad60c9bf45385be0ac18df2bdc28a700d82bfb53c`。
+- [0.8 mm固定自由50°](parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `bad33e7d0761658da60d448db788672998f15975d1ee11f78240b4d587b82382`。
+- [0.2 mm软指自由295°](parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d_job.json)：参数648字节，SHA `ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46`。
+- [0.8 mm固定同步返310°](parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d_job.json)：参数648字节，SHA `0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957`。
+
+各计划绑定328原实件、整ZIP和原生产入口。恢复时逐字段重读实件，核各自x/d、允许方向、原梯度与已受割线；不能重现的旧试步保持原样，不将其部分积分挪给新坐标。三正权案的新坐标和方向存`held_material_search/`；另两案存`material_search_after_measured_trials/`。295°完整组从done=total读取，不重复积分；剩128块若已在实测有效尺度之外，改开有独立身份的更短组。310°恢复原实际方向后补403块。新受理场的独立材料源和面网仍按原接口计算，各量逐项报告精度。大数组只留运行归档并登记哈希。

@@ -180,3 +180,18 @@ R100实际双pull于2026-12-07 05:08:07.119405／05:08:09.937393 UTC完成，根
 R101实际双仓main拉取于公开05:37:30.312960、私有05:37:32.951053 UTC完成；三处README对象与R100相同。原运行47601112973/50、job146423319458，首发表82d64260e2c01f5f6043932df7b051c29a7a8f51。[1548字节原规则记录](results/runs/47601112973/extension-50-rules-refresh/output/rules.json)，SHA `1d6ae7dd8ec30a1888b81a3c696e243e6270a0af2a859a80c06291837518344e`；没有复制私库内容。
 
 为留出新数值空间，主线0c0fa2cd9074c7e46b37aaa996397c365e86189c与dfcc6d4918f127453a680ed37b63fdc7c733e1d9将13份已完成历史Markdown改为同名固定源索引，共释放188457字节。原标题、连续原文行号、整件和分段SHA均保留，逐段可重构原文。科学JSON/CSV、运行中的脚本、当前三份主报告及24图未在这次整理中改动。
+
+
+### 第329批：五个实际受理场与未完材料试步
+
+328纯读五档均成功，实际小件已发布于`18ada0fbac1493920df825b5faf5d925d5387c53`。H4固定自由75°实际受理1步，正权8阶余力.01366399653；H8软同步90°受理3步，余力.00170066115；H8固定自由50°未受理新步，余力.00178376901。三案未完试场分别停在背景777/2218、正权矩形76/95、背景2060/2218。H2软自由295°受理1个短步后余力2.07029906×10⁻⁵，三组双试步完整、第四组128/2218；H8固定同步返310°仍为原场，余力2.79012760×10⁻⁴，原方向已存、第二试步1815/2218。所有余力仍高于2×10⁻⁵，受理步数不记作新增路径控制，600控制表不变。[逐案实测膜、弯、总势和手力](notes/held_and_free_shell_final_comparisons_4f20805d.md#五个局部材料校正的实际停点)
+
+329在各自原允许空间续算。三正权案只在旧试场坐标与方向逐项重现时接原游标，否则从当前受理场及完整实测梯度建独立新方向。295°先利用三组完整势能和方向导数测有效步长；原方向不能精确复现时在同1931维建立新方向。返310°复用已存3599维方向，先完成第二试场余403块。每个新方向与试步坐标先保存，实际同源N·mm势差判Armijo；原单边接触、两簧、几何和驻定／相邻门未改。
+
+- [0.4 mm固定自由75°](parameters/contact_H040_free75_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `5b98c415fa503d9aa32755323180b559dc41e738255713a4836a67fada494bda`。
+- [0.8 mm软指同步90°](parameters/contact_H080_soft90_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `171b3f0122d2af8e5956bb0ad60c9bf45385be0ac18df2bdc28a700d82bfb53c`。
+- [0.8 mm固定自由50°](parameters/contact_H080_free50_continue_its_measured_positive_material_trial_4f20805d_job.json)：参数1092字节，SHA `bad33e7d0761658da60d448db788672998f15975d1ee11f78240b4d587b82382`。
+- [0.2 mm软指自由295°](parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d_job.json)：参数648字节，SHA `ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46`。
+- [0.8 mm固定同步返310°](parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d_job.json)：参数648字节，SHA `0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957`。
+
+30°M13同厚鞍点原作业146289076964于05:50:30 UTC计算成功、05:52:35归档成功，05:53:08发布失败；其数值另从原官方档读取，本批未由步骤成功标志推定净垒。

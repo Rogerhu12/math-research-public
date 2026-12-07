@@ -1,0 +1,22 @@
+{
+  "name": "H020-soft-free295-correct-from-accepted-first-step-and-measured-sources",
+  "script": "contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H020_soft_free295_from_the_accepted_short_step_and_measured_trial_groups_4f20805d.json",
+    "--plan-sha256",
+    "ab4c16ad2590148d528a7f0083f862186d7443ab2f46e2fc5fb7397d17eefd46",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

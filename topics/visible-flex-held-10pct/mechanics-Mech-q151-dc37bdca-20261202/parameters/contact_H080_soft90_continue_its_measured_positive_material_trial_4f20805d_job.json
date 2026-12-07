@@ -1,0 +1,20 @@
+{
+  "name": "H080-soft90-continue-positive-material-trial-at-rectangle-76",
+  "script": "contact_continue_three_held_fields_from_their_measured_positive_material_trials_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft90_continue_its_measured_positive_material_trial_4f20805d.json",
+    "--plan-sha256",
+    "171b3f0122d2af8e5956bb0ad60c9bf45385be0ac18df2bdc28a700d82bfb53c",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
