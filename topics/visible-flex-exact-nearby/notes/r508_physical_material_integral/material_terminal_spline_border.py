@@ -2,7 +2,7 @@
 import math
 from pathlib import Path
 import numpy as np
-from material_terminal_directed import tanh, EPS
+from material_terminal_directed import tanh, smooth_step, EPS
 from material_terminal_kw_slab import FrozenBorder, cutoff
 from r508_material_scalar import Ball
 from r508_material_taylor import Taylor, poly, addcost
@@ -50,7 +50,10 @@ class SplineBorder(FrozenBorder):
         f=Taylor.const(base)+v*d-v*v*(base*d)+v*v*v*((3*base*base-1)*d/3)
         f.e=addcost(f.e,16*L**4/24*(1+20*EPS)+1e-190)
         t=Taylor.affine((Ball(l)+Ball(r))/2,half)
-        chi=cutoff((t-.25)*4)*cutoff((self.knots[-1]-.25-t)*4)
+        def window(x):
+            try:return cutoff(x)
+            except ArithmeticError:return Taylor.const(smooth_step(x.rng()))
+        chi=window((t-.25)*4)*window((self.knots[-1]-.25-t)*4)
         return f*chi*(-.5*Ball(self.nm['A'])/Ball(self.nm['reference']))
 
 def geometry(F,row,l,r):

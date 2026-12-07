@@ -13,7 +13,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        part: [low]
         shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+        include:
+          - shard: 0
+            part: high
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,6 +47,7 @@ jobs:
       - env:
           OPENBLAS_NUM_THREADS: '1'
         run: |
+          set -euo pipefail
           check_rules() {
             git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
             date -u +%FT%T.%NZ
@@ -62,12 +67,14 @@ jobs:
           echo 'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b  meta.json' | sha256sum -c -
           (cd "$RUNNER_TEMP/original" && sha256sum -c hashes.txt)
           mkdir "$RUNNER_TEMP/derived"
-          python "$RUNNER_TEMP/science/r508_physical_material_integral/material_terminal_spline_border.py" . "$RUNNER_TEMP/original/rows.bin" "$RUNNER_TEMP/derived/border.bin" --part low --goal 3e-8 | tee "$RUNNER_TEMP/derived/summary.json"
+          threshold=3e-8
+          if [[ "${{ matrix.part }}" == high ]]; then threshold=3e-7; fi
+          python "$RUNNER_TEMP/science/r508_physical_material_integral/material_terminal_spline_border.py" . "$RUNNER_TEMP/original/rows.bin" "$RUNNER_TEMP/derived/border.bin" --part ${{ matrix.part }} --goal "$threshold" | tee "$RUNNER_TEMP/derived/summary.json"
           cd "$RUNNER_TEMP/derived"
           sha256sum border.bin summary.json > hashes.txt
           cat hashes.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spline-low-border-${{ matrix.shard }}-${{ github.run_id }}
+          name: spline-${{ matrix.part }}-border-${{ matrix.shard }}-${{ github.run_id }}
           path: ${{ runner.temp }}/derived
           retention-days: 1
