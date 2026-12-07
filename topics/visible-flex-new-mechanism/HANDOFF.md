@@ -4,8 +4,8 @@
 
 ## 同步、规则、验收
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-07 21:50:55 UTC / e9eab6b521417db080190ed02e7703ffe2a307c9**。
-私库最近实际终端 pull 为 **2026-12-07 21:50:51 UTC / 7eeeb458c214d3b9b0e2d1a151078a30210e6bb8**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-07 22:10:57 UTC / 496c259df7908b7b2a1a94a699ed04c1a2615268**。
+私库最近实际终端 pull 为 **2026-12-07 22:10:54 UTC / ffa79b3225b148c5e697653b1c864ca672d876c9**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；21:42双README同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **47887360052/J146867948979** 每20min真双partial pull；触9ebdccc06b5573aabc9aaaa7b0f79e5403eec24a、源8ae463c0/2470ecfe。320min约23:31结束，**23:00前续，新真双pull成功才退旧**。
 无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App#44末40321:05:19，唯一21:20仍拒、21:34:01恢复；再403全员停App≥12min后根唯一探，native/数学继续。H<10KB/open<30KB；log每批≤5行。global专责全局。
