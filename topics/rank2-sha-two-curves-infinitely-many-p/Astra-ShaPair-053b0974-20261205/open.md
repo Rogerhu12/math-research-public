@@ -75,3 +75,7 @@ f6 R1/R2 已将 R191 的真实 all-shell 格推进到 p+1≤k≤2p−2，Smith �
 ## 12. 同一实际Q²星的环面修正
 
 R194已完整算出原J的扩张障碍及固定v的分支修正。hat f_bΔ_b与b无关，centered和在char0恒零；不能以此推出超出v_p log_E T的提升。真正变量L_b(P)是私R356固定Miller比h在ker f_b上的norm，其j加权值恰有保实际labels的two-axis norm公式。需要带全旧coeff/Gauss marks将此乘法Kummer类与原G加性角或M′建立比较；bare几何norm不自带χ−4χ137型。当前未证明这样的等式，也未将character检查扩大成排除所有signed比较。
+
+## 13. 两原投影的本原字符迹
+
+R192第二补篇已将两真正normalized C_i写为各自整measure的first moment与本原层weighted field trace之和，逐层U、α、Haar、old tests和p-unit因子皆精确。须证明任有限素集外，某一列的S_i,b在某层modp^b非零；即使所有高导子Ξ_i,b非零，也未控制Tr(Ξ_i,b/(ζ_b⁻¹−1))。继续这两个指定trace的算术和真实分母/高度，而不从单个新向量非零推出原目标。

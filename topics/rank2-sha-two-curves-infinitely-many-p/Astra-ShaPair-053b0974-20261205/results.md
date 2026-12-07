@@ -85,3 +85,7 @@
 ### R194：真实Q²辅助星上的原广义Jacobian与环面修正
 
 [完整证明](results/R194-the-original-generalized-jacobian-on-the-two-step-auxiliary-star.md)。原扩张类2T逐分支的Frobenius障碍拉回全等，centered角权在char0已消；固定v的诱导像与各目标tautological divisor section之间的真差则为c^{Q²}/L_b(P)。唯一归一L_b给固定Miller比h在完整cyclic Q²核上的乘积，全部原j权恰分成两水平轴上的两个norm商；固定旧同源的norm常数明确保留。往返在整个J仍是[Q²]。这些实物恒等式没有识别原weight1 theta角和，未由全部star消失推出额外Frobenius提升。bare diamond检查只限P/T与frame固定的无旧系数构造。
+
+### R192 第二补篇：两原普通投影的本原字符域迹
+
+[完整证明](results/R192-supplement-the-primitive-character-traces-of-the-two-original-projections.md)。同固定ℓ、α与两个原h构造逐层整measure，精确U归一给pushforward及质量0；原C_i就是first moment。每层增量是Tr(Ξ_i,b/(ζ_b⁻¹−1))，不是unweighted trace；后者也有独立精确公式。原primitive周期为单一真正old translate的Haar integral乘Bβ^{2b+1}，相邻项被新向量conductor平均杀；全tame局部比在所有p幂层均p-unit。控制指定weighted trace的跨p非零仍为原开放问题。
