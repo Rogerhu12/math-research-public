@@ -373,3 +373,14 @@ R2095已成功78e91f97d643e2620a6720a36118992a8e3a21ba，逐字核blobf711a8b026
 2026-12-07 09:27:27 UTC公库实际git pull --rebase成功HEAD f86b9f77f61fcb1ec4fc23ee1bdfb3f2cd3bb726（Already up to date）；09:27:36私库成功HEAD62af5f927bacefe205fa1e3287b6b70a770022cf（f73784d9→62af5f92快进）。run47758374113新job146529972201；root09:30亲读完整9352字符日志。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。本次立即恢复height09:26:47单path409（actual bf0e41d7、expected fccab857）；代理CLI502不算pull，根核后允许fresh重试。下一双库实pull≤10:27 UTC。09:30终端pwd已恢复成功。
 
 height额外实际公库pull于09:31:48–54从0b9aed3c快进到a1940ea548ba379bbc096f5d664369e04dcc8214；root09:35亲读/dev/shm/serre-height-actual-0931.log，根/题blobs未变。V2 fresh重试成功2635763d，未回放409的旧expected。09:30终端短暂恢复，/workspace仅2.8MB余、/dev/shm4.7GB余，后续大写走/dev/shm；09:35后环境再次offline仍继续API/推导。
+
+
+## 2026-12-07 — R2098：全部非同二号商的同时界
+
+- **R2098：所有非同二号商的同时界与偶极点全消**：[R2098](results/R2098-simultaneous-noncommon-cartan-quotients-without-even-pole-support.md)。k为原二挠号、D=|disc k|、U仅正三活动，任s∈Gal(T/k)的同一负号组最高层积P_s²≲ε(3DU)^{1+ε}。J>1728时真复共轭一次取全部原商，故P_all²同界；虚k若不能全负，平均给P_≠k²≲(3DU)^{2+ε}，可相容则仍一次方。W=1+δ+χ_−4 Std₂，两相同极点；每个真实Tate q均P_all|q²−1，倒数和P^(−1/2+o)付全部污染，单一合数分配同一非零迹支付所有最高层。与R2095合给共同虚k全积平方≲(3DU)^{3+ε}V_e log⁵，Siegel无效。全部偶极点不入DU，大支撑未排。
+
+1f7e15b5/blobe0f081aa全11855字符根审。每个真Tate q在整数Cartan内保本原线则必scalar、在外则trace0，逐最高层给P_all|q²−1。最小q≥√(P+1)与至多2^ωP同余类给P^(−1/2+o)倒数和，d₄系数倍数估量直接压过Siegel次幂留数，未借独立选负号或额外高度。Wψ奇处实际不变维2，无额外二次惯性；每个单ψ的二三有界，不把整个多二次域次数塞入导子。两个同留数1/δ在s|k=1加，平均误差不乘群阶；k平凡的复留数用绝对值，不声称正实性。单一合数m的每个奇指数good q给同一原Frob非零迹，按q分配所有最高层后Hasse相乘。R2095同商有效界与本稿虚k非同组界合成DU三次V_e，Siegel无效性保留。
+
+R2097已成功8b242f34c97f109284e3f5825e0b6cf280820ec4，逐字核blobb813283c7295adcfe5525a9b75f12074ffe3c416；同次R2096页首校准blob1c56311b69f98ffb70e086bd21919a3617c76876。没有把R2065已全排的平凡/Qi号重新作新增。
+
+新BBG42beafb8与BHVd6dc6882冻结待根完整审。height已独核BBGMOS Th2.2只依S-norm、复合P、Th2.1(ii)整数3,3及R1838的d_T≤P^1/5吸收；根目前直接读原论文Th2.1，下一核Th2.2和全文。八线bf0e41及七母dacd92cb均待根完整读，非零/窗口未提前写覆盖。

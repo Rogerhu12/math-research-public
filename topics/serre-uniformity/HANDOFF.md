@@ -24,6 +24,10 @@ R2090首写b0bfb827于08:28:56 CAS/UNKNOWN失败，立即上述双pull；也覆�
 
 ## 最新正式结果
 
+- **R2098：所有非同二号商的同时界与偶极点全消**：[R2098](results/R2098-simultaneous-noncommon-cartan-quotients-without-even-pole-support.md)。k为原二挠号、D=|disc k|、U仅正三活动，任s∈Gal(T/k)的同一负号组最高层积P_s²≲ε(3DU)^{1+ε}。J>1728时真复共轭一次取全部原商，故P_all²同界；虚k若不能全负，平均给P_≠k²≲(3DU)^{2+ε}，可相容则仍一次方。W=1+δ+χ_−4 Std₂，两相同极点；每个真实Tate q均P_all|q²−1，倒数和P^(−1/2+o)付全部污染，单一合数分配同一非零迹支付所有最高层。与R2095合给共同虚k全积平方≲(3DU)^{3+ε}V_e log⁵，Siegel无效。全部偶极点不入DU，大支撑未排。
+
+1f7e15b5/blobe0f081aa全文根审，k平凡复留数取绝对值。R2097成功8b242f34c97f109284e3f5825e0b6cf280820ec4、blobb813283c7295adcfe5525a9b75f12074ffe3c416；同次R2096校准blob1c56311b69f98ffb70e086bd21919a3617c76876，均逐字核。
+
 - **R2097：二分歧原Cartan域的绝对排除与完整局部校准**：[R2097](results/R2097-the-ramified-dyadic-cartan-field-and-the-original-trace-zero-frobenius.md)。K=Q√−d、d正平方自由、2歧。d偶必d≡2mod8、e₂=4、p5/7mod8、v₂J6及J/64≡5mod8；d≡6mod8对全部p>37/全部J分母全排，新增旧表的p7mod8行。d奇1mod4必e₂=8、p3mod4，真K₂=[−3(t₂²+12t₂+144)]且v₂J∈{3,6,9}及准确单位表。当地诱导φ(t)^(p−1)=ε_K(−1)、同一F₂迹及真3/p惯性比较无导子窗。共同K=k₂的全部偶d亦全排，二歧余支仅v₂J6和指定u表。偶支迫k₂K₂分歧，故R2096的二歧匹配入口全空，条件估量不算原应用；其二惰三惯结论保留。
 
 2635763d/blob979483cb最终17942字符全文根核；FK原Prop8及R15/R1940直接核，首个74bb后新增§5只读差异。R2096页首加ram空入口校准，不把条件谱论当原覆盖；A仍有效。R2096原提交2b3dbcdc8a2cc2ae0da9c4d518603210c95a481d、原blob7bed6c4e64b3893a3c8d2fd0a3d4921be7cf59dc。
@@ -46,11 +50,9 @@ R2093及此前全部准确前提、提交、依赖见至R2096逐字交接及resu
 
 1. height原2635763d dyadic稿已正式R2097；继续更完整二未歧/二分裂反向分类，尚未核者不改覆盖。
 
-2. global **1f7e15b50f9eb4fbaa0ab9f7a8eafb891e767ca3**，
-notes/2026-12-07-simultaneous-noncommon-cartan-quotients-from-the-two-division-permutation-and-the-gaussian-sign.md，
-blobe0f081aa1af911265c9f4c58e632d8a43519dc75，11855字符，root已全文核通过，下一正式待写。W=1+δ+χ_−4 Std₂；原Tate全部层q²≡1，倒数和P^(−.5+o)支付所有污染。候选相容P_s²≲(DU)^(1+ε)、k实时全部商同界，虚k平均给P_≠k²≲(DU)^(2+ε)。Siegel无效；未正式不算覆盖。
+2. global W/全非同商源已正式R2098。BBG冻结42beafb805e6d1c6e2c011fda719aa741b4b58f3/blob5e55d3c118688528da14533d38ca16cb2c2b5579；BHV冻结d6dc6882218ebcd3bb18773530e704228503c508/blob47c44229328174f8d45104bb818342c133407029。height完整独核BBG原论文Th2.2与Th2.1(ii)通过，kummer独核BHV进行；root下一全文核。只将实际完成的源改覆盖。
 
-3. kummer完整bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c，13889字符，notes/2026-12-07-the-first-octahedral-escape-at-eight-and-positive-central-values-at-a-genuine-pole.md，代理互核通过，root尚待全文读。首脱m=3的真实模8顶层R=Std(S₄)χ₂及物理primitive首槽；全正根号本身不证明非零，仍需中心值消费。原K=k₂剩余二split/θ₂野λ₂无3继续；Nns4/8内阿贝尔角色无新排除不重复记。辅助5S₄且5|D_K已由R119全空，撤；7处Nns7/7|D_K候选先与旧小级别去重。
+3. kummer完整bf0e41d7e3b8c6e99ef646e7aec135d079c1fce8/blob5ace0aa2501f6adb900e92120140fb7f4d25393c，13889字符，notes/2026-12-07-the-first-octahedral-escape-at-eight-and-positive-central-values-at-a-genuine-pole.md，代理互核通过，root尚待全文读。首脱m=3的真实模8顶层R=Std(S₄)χ₂及物理primitive首槽；全正根号本身不证明非零，仍需中心值消费。原K=k₂剩余二split/θ₂野λ₂无3继续；Nns4/8内阿贝尔角色无新排除不重复记。辅助5S₄且5|D_K已由R119全空，撤；7处母源已dacd92cbf8c817a604f56d70307d9c26b9dd9ef7/blob9624d7ff30eac5b11f62bb7ef2d57375be76ae34，notes/2026-12-07-the-ramified-seven-torus-and-the-rational-pole-on-the-original-nonsplit-seven-curve.md；全rat√D_K近p窗，global独核，root待读。
 
 4. Gaussian a473d0c、四旋转单位、双原三导子、Baker d202/0fb8、8738、cb705、cb00934c等旧候选状态在逐字档；未核不算覆盖，已付窗口不重做。
 
@@ -63,4 +65,3 @@ open至R2092逐字档保留全部旧未排量词。继续open的下一真实输�
 
 额外公库实pull09:31:48–54 HEAD a1940ea548ba379bbc096f5d664369e04dcc8214，root亲读/dev/shm/serre-height-actual-0931.log，双README未变。09:20 API403退避后09:25恢复、09:27实际双pull恢复height409；详情log。/workspace仅2.8MB余，使用/dev/shm；终端会间歇offline。
 
-global新BBG源42beafb805e6d1c6e2c011fda719aa741b4b58f3（两个独立c4/c6支撑有效界）、BHV源474512d9c7e2a7175a7ff175487be0c8ad5450ad（同一类群指数/双边本原素及原显式族），均待根全文及原文核，暂不计覆盖。
