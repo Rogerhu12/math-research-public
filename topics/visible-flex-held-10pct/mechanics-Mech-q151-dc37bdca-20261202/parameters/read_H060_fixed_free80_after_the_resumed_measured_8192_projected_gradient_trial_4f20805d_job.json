@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-free80-after-the-resumed-measured-8192-gradient-trial",
+  "script": "read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free80_after_the_resumed_measured_8192_projected_gradient_trial_4f20805d.json",
+    "--plan-sha256",
+    "8b4a83838eb5eeaa0e78194b612e5045a35127f944df3a3372f16e9a5ddf2583",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

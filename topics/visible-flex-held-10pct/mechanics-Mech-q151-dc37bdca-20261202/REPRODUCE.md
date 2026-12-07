@@ -356,3 +356,7 @@ L391–400
 ## 第373批：M15实际配对的分项复核
 
 第371批读取器与参数原样复用，输出[同厚配对](results/runs/47840257641/extension-1-read-a30-K81-M15-measured-saddle-and-signed-barrier-with-the-received-well/output/actual_a30_M15_connected_roles_and_same_thickness_signed_barrier.json)及[鞍原追踪](results/runs/47840257641/extension-1-read-a30-K81-M15-measured-saddle-and-signed-barrier-with-the-received-well/output/saddle_M15_source_and_trace.json)。两规则各自对accepted_saddle、accepted_minimum的source_observables作差，空间分母取M15同量绝值；源比较分母取G5同量绝值。井的旧固定提交／路径／字节／SHA原引用保留，无重复井文件。根复算与独立复核相同；逐项数据、原档签名及局部根误差说明见[最新对照](notes/held_and_free_shell_final_comparisons_4f20805d.md#30m15同厚井鞍的净垒与分能通过)。
+
+## 第374批：0.6 mm／80°原档纯读
+
+[参数](parameters/read_H060_fixed_free80_after_the_resumed_measured_8192_projected_gradient_trial_4f20805d.json)1348 B／SHA `8b4a83838eb5eeaa0e78194b612e5045a35127f944df3a3372f16e9a5ddf2583`，[具体作业](parameters/read_H060_fixed_free80_after_the_resumed_measured_8192_projected_gradient_trial_4f20805d_job.json)507 B／`ee323108cc8e6ca23ce1887ca8d3ad8835d0f4065fdc4e84a60aa06c7136d9b9`。入口read_H060_fixed_free80_actual_8192_searches_and_material_cursors_after_the_retained_half_step_4f20805d.py沿用13954 B／`9cd009878143b31244bba3f6a7d145132a39302d73be41d0210156ec590ba650`。整档验16070311013的字节及SHA，复核原恢复marker；仅当前原archive变化，已有field、source、Armijo、secant及面网判据保持。实际停因与受理结果以输出原小表为准。
