@@ -40,6 +40,24 @@ Symmetric coordinate line endpoints differ from the corresponding geodesic endpo
 
 This result gives an exact $C^{1,1}$ embedded limit. Relative smoothing with strict geometric margins can give smooth approximate families converging to its fixed target metric. An exact $C^2$ isometric carrier and its family continuous in $C^2$ remain stronger requirements. The stated numerical steps establish neither a vanishing continuum error sequence nor a continuously differentiable normal derivative for its limit.
 
+### An intrinsic curvature budget upgrades a physical sequence to an exact $C^2$ limit
+
+For the preceding sequence of actual physical embeddings, add a uniform $C^{0,\alpha}$ bound on the oriented material mean curvatures $H_j$, with some $0<\alpha<1$. Then the limiting isometry really is $C^{2,\alpha}$, assuming a smooth fixed $g$. This criterion does not require derivatives of $g_j$ to be close to derivatives of $g$.
+
+Indeed $dF_j$ converges weakly to $dF$ in $L^2(g)$ after extraction. Moreover
+$$
+\int |dF_j|_g^2\,dA_g=\int\operatorname{tr}_g(g_j)\,dA_g
+\longrightarrow 2\operatorname{area}_g(S^2)
+=\int |dF|_g^2\,dA_g .
+$$
+The last equality uses the established exact isometry of the limit. Equality of the limiting norms in this Hilbert space gives strong $L^2$ convergence. The derivatives are uniformly bounded, so oriented cross products in each chart converge strongly in $L^2$ as well. The area densities of $g_j$ converge uniformly to that of $g$. Hence $N_j\to N$ strongly in $L^2$; the common orientation is fixed on the seat. A subsequence of the $H_j$ converges uniformly to some $H\in C^{0,\alpha}$. For smooth material test functions with values in $\mathbb R^3$, pass to the limit in the invariant weak form of $\Delta_{g_j}F_j=2H_jN_j$. The resulting equation is $\Delta_gF=2HN$. The $C^{1,1}$ immersion $F$ has Lipschitz normal and the right side is $C^{0,\alpha}$. Interior Schauder regularity in a finite atlas gives $F\in C^{2,\alpha}$. The registered seat, initial diameter and reach pass as above. A fixed smooth intrinsic action and the original moving rigid panel now give an **exact** family continuous in $C^2$, subject to the strict geometric margins in the separate insertion result.
+
+One completely geometric sufficient bound for this upgrade, independent of the chosen sphere charts, is
+$$
+\sup_j\int_{F_j(S^2)} (|H_j|^p+|\nabla_{\Sigma_j}H_j|^p)\,dA_{\Sigma_j}<\infty,\qquad p>2.
+$$
+The metrics and area elements are uniformly comparable to $g$ in material coordinates. The integrals therefore give a uniform $W^{1,p}(S^2,g)$ bound, and the two-dimensional Morrey inequality gives the required positive Hölder exponent $1-2/p$. In particular $p=4$ gives the concrete exponent $1/2$. Bounded total mean-curvature energy alone or a finite angular sample does not establish this estimate. A uniform estimate at every refinement, together with vanishing *continuum* Gram error and the stated tube bound, would separate a real $C^2$ limit from merely $C^{1,1}$ metric compactness.
+
 ## A second-form compactness test and its regularity upgrade
 
 At one fixed $g$, suppose symmetric $B_j$ satisfy the uniform focal bounds
