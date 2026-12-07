@@ -700,3 +700,8 @@ R194 Gauss补篇全文root/global核：原χ137、norm常数、Q处有限例外�
 - root/global完整独核actual common Kummer span、整annihilator、全places reduction、两CM GZ和usual Selmer；Gauss高度给交集≫logX。
 - 负辅助primary零，正辅助残余维数恰原Sha[p]，两原目标仍open；不给第二ell短界，不将各斜整除独立累加。
 - R195固定trace 2dc924b99a5e8c009d1a4226bad8748066c57528六文件exact、#85 7490502250逐字回读；该评论的“七个”应为“六个”，在本次协调评论更正。
+
+## 2026-12-07 17:40:29 UTC — uniformly bounded missing orbits at arbitrary auxiliary depth
+- root/global全文独核cyclotomic联合指定、真p^a-star范数、socle及整annihilator；两原缺失orbit总数独立a有界。
+- primitive D含p^(k−1)，本家族不增加原c_p读数深度；高层s分裂/局部格未付，不搬一层Selmer结论。
+- R63第二 b21735a4984a4fcf2742b19ad2f8865f4590f969六文件exact、#85 7490589806；非FF已立即literal pull尝试后CAS新head推成，17:39 native重试仍502。

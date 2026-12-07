@@ -34,7 +34,7 @@ R195原Baer/full relaxed/CM Hecke/strict/整极化各篇保真实原graph类和�
 
 17:14排版修复：root读实际原式发现R135 cases的换行长度、R192 substack的互素条件被早期delimiter转换误写，逐处还原两个LaTeX行分隔，不改数学；后续转换保留双反斜杠。2611.09192增查仍Nov6 v1，既有finite-primary/regulator前件不变，不重记为新结果。
 
-优先真正的原c_p非零/共同d=0，且分清whole-primary有限与残余unit。R195第七[固定p trace](results/R195-seventh-supplement-a-fixed-study-prime-trace-for-the-supersingular-square-sum.md)已由root/global全文独核：fine4/p与fixed-target Kummer cover在p²>4ell精确隔离SS，原平方和为分母p价3的整trace，modp⁴足；一个完整ordinary j纤维在窗外可给非零读数。尚无短区间Chebotarev供应或全ordinary消去，亦不冒识原Kummer母。[R63第二补篇](results/R63-second-supplement-simultaneous-nontorsion-in-mixed-conductor-subfields.md)root/global全文独核：同一实际两原星的斜order-p范数各有≥p−1−b_d条非挠，交集≫logX；两CM L因子非零且negative辅助primary零。positive辅助残余Sha维数却精确等于原Sha[p]，故未消原障碍。只用s的高度，ell无短界。继续高深同母原scalar关系。
+优先真正的原c_p非零/共同d=0，且分清whole-primary有限与残余unit。R195第七[固定p trace](results/R195-seventh-supplement-a-fixed-study-prime-trace-for-the-supersingular-square-sum.md)已由root/global全文独核：fine4/p与fixed-target Kummer cover在p²>4ell精确隔离SS，原平方和为分母p价3的整trace，modp⁴足；一个完整ordinary j纤维在窗外可给非零读数。尚无短区间Chebotarev供应或全ordinary消去，亦不冒识原Kummer母。[R63第二补篇](results/R63-second-supplement-simultaneous-nontorsion-in-mixed-conductor-subfields.md)root/global全文独核：同一实际两原星的斜order-p范数各有≥p−1−b_d条非挠，交集≫logX；两CM L因子非零且negative辅助primary零。positive辅助残余Sha维数却精确等于原Sha[p]，故未消原障碍。只用s的高度，ell无短界。[R63第三补篇](results/R63-third-supplement-uniformly-bounded-missing-mixed-orbits-at-arbitrary-auxiliary-depth.md)root/global全文核：固定(p,s)，任意a可选深ell，全部a(p−1)个真实mixed orbit仅≤b137+b219个缺失；但primitive导数含p^(k−1)，同精度类阶至多p，不供应原c_p新位。高层Selmer未套一层结论。继续两小辅助素数的真实平均和两端深层。
 
 [最新actual回执](notes/source-sync-receipt-20261207-1704.md)：Actions47874103884/job146821069910实际公pull至30989d6390e4c03db82c4d04f11ac9c64d2ab5f9（2026-12-07 17:04:45 UTC），私至24e5e3a92c8f38a86fed038eca1a97873e9c442c（17:06:35 UTC）；三README pins同、clean。完整decoded log SHA-256 ef63023cca52394b2b9e1b2232a5f915ed2ff7a9e0e59870ae81e7600173e4f0。native当前502；API永不冒计pull。下一公/私截止18:04:45/18:06:35 UTC。
 
@@ -47,4 +47,4 @@ R195原Baer/full relaxed/CM Hecke/strict/整极化各篇保真实原graph类和�
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
 - public_pull_observed_utc: 2026-12-07 17:04:45 UTC (GitHub Actions actual partial clone/pull)
 - private_pull_observed_utc: 2026-12-07 17:06:35 UTC (GitHub Actions actual partial clone/pull)
-- public_api_read_commit: d1bee39c7702eab181f5e79d5e215a08fdf4397e
+- public_api_read_commit: 16f675585cf8f611ee13411dc30a3c85d2706938

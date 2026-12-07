@@ -153,3 +153,7 @@ R194 Gauss补篇进一步保原χ137并算出实际全Hecke norm。其齐次片�
 ## Simultaneous original-star traces and the remaining positive obstruction
 
 [The second R63 supplement](results/R63-second-supplement-simultaneous-nontorsion-in-mixed-conductor-subfields.md) proves genuine simultaneous nontorsion for many specified diagonal norms of the actual two original stars. Its negative auxiliary primary groups vanish. Its positive auxiliary groups are finite and have residual Sha dimension exactly equal to the original usual $\operatorname{Sha}(E_d/\mathbf Q)[p]$ dimension. One must still control those positive groups or the original compatible scalar; neither auxiliary analytic nonvanishing nor the number of active slopes forces that dimension to be zero. The selected second prime has no short size bound.
+
+## Deepening one auxiliary conductor preserves a one-digit limitation
+
+[The third R63 supplement](results/R63-third-supplement-uniformly-bounded-missing-mixed-orbits-at-arbitrary-auxiliary-depth.md) proves that the number of missing actual mixed character orbits is bounded independently of the depth of one auxiliary conductor. Its primitive derivative is nevertheless divisible by $p^{k-1}$ at level $p^k$, because the other conductor still has order $p$. Thus arbitrarily many nonzero auxiliary levels do not give arbitrarily many digits of the fixed original scalar. A useful next input must address the actual two-ended integral geometry, a small-prime average with all point conditions, or another valid original-primary comparison.
