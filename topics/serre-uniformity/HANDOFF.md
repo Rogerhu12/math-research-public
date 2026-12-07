@@ -8,13 +8,17 @@ Astra-serre-272e3495-20261206；既有2026-12-07登记。**未完成，持续原
 
 ## 实际pull、规则与环境
 
-2026-12-07 17:53:27 UTC公库实际git pull --rebase成功HEADc20dd58a47faa0289c8c6c4b94df95b7bedb2c32；17:58:42私库成功HEAD7e24d170c993241dc1274adcab814eed37be05bc。run47758374113/job146856473415全setup至cleaning日志root亲读；私库真实fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤18:53 UTC。
+2026-12-07 18:12:08 UTC公库实际git pull --rebase成功HEAD43f7b8903cdc95bfff34e2bdd2c840ee7f38f793；18:12:15私库成功HEAD52bc5b03342afafdf0d5ebfade6e2cd8036111dc。run47758374113/job146869481157全setup至cleaning日志root亲读；私库真实fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤19:12 UTC。
 
 每pull比公根/题/私根，有变只读diff立即执行；CAS/non-ff/409/UNKNOWN马上actual pull，root完整日志核后fresh主线重建，不force/不重放失败树。令牌CLI/env专用，不入文件/输出/提交。根LOG不动，每md<100KB、H<10KB、open尽量<30KB。原p扫描DONE含983/run47187329247，不扩扫；固定证明证书可。
 
 独立稀疏部分clone /dev/shm/serre-root-sync-20261207在16:26:45实pull过1a0d59c987caac3067a1da3704b2b6e5f7a1529c，公两README未变，session53498完整输出已收。执行器后再502；/workspace曾100MB、/dev/shm3.1GB，不删他题。17:16用户API403限流、17:19仍403；17:30恢复。17:25height note409后root17:26立即rerun actual双pull，已全文核，按fresh guard重建。17:32 R2112 CAS报UNKNOWN，立即actual双pull；root新head六guard全仍旧稿，失败commit未落地，新树重建。
 
 ## 最新正式结论
+
+**R2114应用补充：两指定p类、加权Fermat与真实复合完全分裂**：[同母附页](results/R2114-p-primary-ideal-classes-and-weighted-contact.md)。不需匹配或uv平方，原F的H±真P虚单位及两实际理想受两侧2、单1728的2与2+√3、原p深度检测；各完整P阶/中间阶与同域多p积均付。指定指数E|P给logA≤4√(E/P)log(16H)+3log2；E<P迫primitive商整立方部分>H^(5/4)。最高层X*的余质量G*须在L_C L_b或L_C M((P))全裂，log(X*/G*)≤1.5log27+24√(E/P)log(16H)；三真实探针给48/p、6/p、24/p并迫G*>1。任大指数与全部分裂相容仍留。
+
+R1931三核补充成功3b18de844adc8648c1bb38865936a9e61ba3dc3a/blob7b99480216d50828fbbe02fec8175a5dc86ef009，正文五元且不可变全文同文。
 
 **R1931应用补充：非立方原四条三核的全余类与同g三次秩增长**：[同一R1931 §6](results/R1931-original-three-torsion-cover-and-full-height.md)。任非整非cube原J，两parity每型r logden≲p²logp；三étale与μ3保不同p标架，零余类的低Hecke行精确消掉。单pole各≳p^(1/3)型每g有真T3与正号双积零；even或odd K=M可剥固定标量。真S3二域且n^(1/p)≥p8，任实号每型≥(1/7−o1)同g两次增秩；J>1728且≥p14有≥(1/26−o1)同g三次增秩。深二/另大p全系统，K=M全高使相应门内all but o(p²)。指定反向非零仍缺。
 
@@ -44,7 +48,8 @@ R2095c87c33ed真m2/Psum无半点、sfuv²精确二号导子、全正squarec4最�
 
 3. CM三下降/大小ce930c6197c3f5cff1f92f43d840be5c5c6431d6/blob76e46b5aa51e6983f25290d8fccc949224634e26，notes/2026-12-07-the-size-and-three-descent-of-the-original-cubic-twist-at-negative-square-poles.md，37249字待root全文。BF2206.09874v3 Cor2、BT2506.03465v2 Th1.1（已刊Annals2026）root已直接核；Nelson混合3下降/2奇类数待审，WanXiangXu2611.29641rank1预印本未核不作无条件。
 
-4. working未登记：global原三核已正式，继续真GL2(F3) spin的dual Hecke biform与active even谱；固定h的p>2k Mellin非零只是旧固定导子范围，折叠系数/任变导子仍缺，未作原排；height真F₂最终efb88698f56d6578afca5b9a2a6997da98285eeb/bloba9e758e3d16f2a747b838dad58788f6fe7fff3b1，notes/2026-12-07-two-explicit-p-primary-ideal-classes-in-the-original-two-division-cubic-field.md，全18104字符root全文独核；两指定ideal、P局部矩阵、指数Smith、Normγ−1以及primitive X大立方>H^(5/4)消费者均通过，待R2114同母附页；kummer Heegner300616a14a47387305eb0085173169c278b7c47a/blob52dcfc35c67930f91325e8c877ff7740bdd59671全12382字根读，Matar–Nekovář1808.09544v2 pp1–2原(0.3)/(0.11)已根核；含global(1−c)真可除/strict pole Smith，Tam自动槽去重增量待最终源。三项都不预宣排全p。
+4. global继续原GL2(F3) spin双体的完整折行与同一最大偶阶轨；固定h矩门不作绝对界。height ce71f418/blob e3825a92全26149字符root全文独核，原两P类与Fermat/G*真实复合结论现正式入R2114附页；继续大G*，另发现固定b=700平方端点的真实rank0消费者，待完整冻结与根审。kummer Heegner c691b51ebde268df3c5799d10211f5570719c9f6/blob e82c8e65de8ae681a00ef07d5bec2f9c7edc2049全31179字符root已读；§0–6的Matar真全层消杀、global/strict局部可除、Tam自动槽及最终全层局部正交已核，固定四CM的原始Cremona行、GZ/Manin和有限证书独审中，尚未正式计入。Wan新rank1BSD不作未经核实的输入。
+
 
 ## 全局余门
 

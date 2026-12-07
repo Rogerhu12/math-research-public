@@ -653,3 +653,8 @@ The residue of \(W'r_q\) is \(-4\epsilon v^2\). Since signs are cubes, the prece
 \]
 The quotient is a \(q\)-adic unit with the indicated residue, which proves (3). In the Gaussian-square setting, \(4P(x+y)/y=8P(c/b)^2\); removing its cube valuation gives the stated residue test.
 
+
+
+## 应用补充：原二分三次域的 p 主理想类与大立方分裂
+
+完整证明见同母附页[两指定理想类与加权接触](R2114-p-primary-ideal-classes-and-weighted-contact.md)。不要求两二分域匹配或uv平方；两枚显式P虚单位给普通类群中指定阶，其指数控制原高层Fermat商的非三倍估值质量。指数小于P时须有大立方部分；后者的绝大质量进一步在原二分域与实际CM二分域、或普通P射线域的指定复合完全分裂，三个原局部探针给明确非空分裂因子。所有相容的任大分裂支仍保留。既有二号、四次接触、CT与完整NR单位证明全不改。

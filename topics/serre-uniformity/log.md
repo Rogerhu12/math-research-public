@@ -277,3 +277,15 @@ R2109定向附页成功493a7ca915a39384f3da6e5e56b56c8cf4904aad，附页blobdfb3
 
 
 17:53 R1931 CAS再报GraphQL UNKNOWN，root立即rerun实际双pull；2026-12-07 17:53:27 UTC公库实际git pull --rebase成功HEADc20dd58a47faa0289c8c6c4b94df95b7bedb2c32；17:58:42私库成功HEAD7e24d170c993241dc1274adcab814eed37be05bc。run47758374113/job146856473415全setup至cleaning日志root亲读；私库真实fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤18:53 UTC。 失败尝试fac593d5不重放，先读新head完整六guard，按其现状处理。
+
+
+## 2026-12-07 — R2114两指定p类与Fermat大立方的完全分裂
+
+**R2114应用补充：两指定p类、加权Fermat与真实复合完全分裂**：[同母附页](results/R2114-p-primary-ideal-classes-and-weighted-contact.md)。不需匹配或uv平方，原F的H±真P虚单位及两实际理想受两侧2、单1728的2与2+√3、原p深度检测；各完整P阶/中间阶与同域多p积均付。指定指数E|P给logA≤4√(E/P)log(16H)+3log2；E<P迫primitive商整立方部分>H^(5/4)。最高层X*的余质量G*须在L_C L_b或L_C M((P))全裂，log(X*/G*)≤1.5log27+24√(E/P)log(16H)；三真实探针给48/p、6/p、24/p并迫G*>1。任大指数与全部分裂相容仍留。
+
+冻结ce71f418bab4fa39d1c3d893ead16781a64e8b83/blobe3825a92d1f97294059dc4fb4c636625247500bc全26149字符root全文，18104旧源与8045附加逐字核过。两理想在所有地点的P次、各两行列式及先全P后抽象商、单位秩一Smith、γ的严格非平与全高度、原X/X*的各估值、Norm与disc不同消费者、两个真实复合及q≥P²−P+1、48/p/6/p/24/p原局部关系全部独核。源notes相对链接移入附页后改为../notes/，主稿仅加指向，保100KB。
+
+R1931上次重建成功3b18de844adc8648c1bb38865936a9e61ba3dc3a/blob7b99480216d50828fbbe02fec8175a5dc86ef009，正文五元原子同步且不可变全文同文。当前实际双pull17:53:27/17:58:42，三README仍原blob，完整日志已亲读；下一≤18:53 UTC。固定四CM的Heegner源c691b51/blobe82c8e65全31179字符root已读，§0–6及最后局部正交增量通过，§7独立数值/GZ检查继续，尚未预登记。
+
+
+18:11 R2114附页CAS报GraphQL UNKNOWN，立即重跑实际双pull；2026-12-07 18:12:08 UTC公库实际git pull --rebase成功HEAD43f7b8903cdc95bfff34e2bdd2c840ee7f38f793；18:12:15私库成功HEAD52bc5b03342afafdf0d5ebfade6e2cd8036111dc。run47758374113/job146869481157全setup至cleaning日志root亲读；私库真实fast-forward。公根b9484a599d60e395cafa7258690df32bca330fc2、题ff744c6830a98acbdfad473790b5efdc39abf810、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。下一双库实际pull≤19:12 UTC。 失败树不重放，按fresh六guard重建后再写。

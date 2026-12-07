@@ -294,3 +294,6 @@
 
 
 **R1931应用补充：非立方原四条三核的全余类与同g三次秩增长**：[同一R1931 §6](results/R1931-original-three-torsion-cover-and-full-height.md)。任非整非cube原J，两parity每型r logden≲p²logp；三étale与μ3保不同p标架，零余类的低Hecke行精确消掉。单pole各≳p^(1/3)型每g有真T3与正号双积零；even或odd K=M可剥固定标量。真S3二域且n^(1/p)≥p8，任实号每型≥(1/7−o1)同g两次增秩；J>1728且≥p14有≥(1/26−o1)同g三次增秩。深二/另大p全系统，K=M全高使相应门内all but o(p²)。指定反向非零仍缺。
+
+
+**R2114应用补充：两指定p类、加权Fermat与真实复合完全分裂**：[同母附页](results/R2114-p-primary-ideal-classes-and-weighted-contact.md)。不需匹配或uv平方，原F的H±真P虚单位及两实际理想受两侧2、单1728的2与2+√3、原p深度检测；各完整P阶/中间阶与同域多p积均付。指定指数E|P给logA≤4√(E/P)log(16H)+3log2；E<P迫primitive商整立方部分>H^(5/4)。最高层X*的余质量G*须在L_C L_b或L_C M((P))全裂，log(X*/G*)≤1.5log27+24√(E/P)log(16H)；三真实探针给48/p、6/p、24/p并迫G*>1。任大指数与全部分裂相容仍留。
