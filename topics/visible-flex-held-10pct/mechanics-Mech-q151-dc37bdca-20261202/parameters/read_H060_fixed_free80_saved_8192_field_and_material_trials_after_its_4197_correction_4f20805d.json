@@ -1,0 +1,23 @@
+{
+  "worker": [
+    "scripts/contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d.py",
+    "e82798d5513bb7066bba5ead542c95dd91e9f53fa507d3846ad64d59b8790082"
+  ],
+  "physical_plan": [
+    "parameters/contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d.json",
+    "cdfdcb302bc4cb16aced61362405fd519b2ba61cf180063051d3f909805ae634"
+  ],
+  "job": [
+    "parameters/contact_H060_fixed_free80_actual_8192_correction_and_remaining_material_tiles_4f20805d_job.json",
+    "d74bc9d2cb36ebf28ecc39edd67970de97fade6c49dd579dafd3ea253ba857ed"
+  ],
+  "archive": {
+    "run_id": 47717520831,
+    "job_id": 146297246853,
+    "source_commit": "3dc1f12235c0ad425eefe6f3b6f9c92d0f75112d",
+    "archive_id": 16029060628,
+    "archive_name": "q151-extension-47717520831-1-H060-80-read-measured-8192-correction-and-resume-its-unfinished-source-tiles",
+    "archive_bytes": 5864203,
+    "archive_sha256": "641240de0c89424eaca4f8bab7082d8e2ab1008ad6925b096c69ccc45ad13baf"
+  }
+}
