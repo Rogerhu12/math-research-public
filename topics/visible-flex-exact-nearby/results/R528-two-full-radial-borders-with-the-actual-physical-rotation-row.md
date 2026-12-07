@@ -63,3 +63,31 @@ Its Frobenius norm gives the stated estimates.
 For the specific old weak Newton datum the [signed singular directions](../notes/2026-12-07-e68bc6c3-R487-transported-particular-traces.md) give $\|B_m^{-1}f\|<3.264217\,10^{-8},\,3.908859\,10^{-8}$. The actual phase deficit of the anchor is zero. The resulting estimates for $|\delta\xi|$ are $.002872$ and $.002929$, while the old $X_m$ block of that particular solution has norm below $4.931601\,10^{-8}$ and $5.029716\,10^{-8}$. These physical $\xi$ estimates exceed the proved preserving window $2.34375\,10^{-7}$. They leave the size of an admissible nonlinear correction open. Angular modes $j>m$, their coupling through this inverse, stronger field regularity, and the full nonlinear root remain to be verified.
 
 [Directed calculation](../notes/2026-12-07-e68bc6c3-R487-thin-turn-physical-phase-border.mjs) · [Price receipt](../notes/2026-12-07-e68bc6c3-R487-thin-turn-physical-phase-border-receipt.json) · [R517 physical low blocks](R517-one-frozen-auxiliary-profile-gives-the-exact-annular-operator-at-the-physical-phase-root.md) · [R522 actual weak metric rows](R522-the-physical-log-metric-column-can-replace-the-amplitude-column-in-two-complete-radial-borders.md)
+
+## A compact trial on the wider physical shell
+
+Use the same profile at $h=1/3072$ and $a=1/1024$. The complete type-preserving interval is now $|\xi|\le 2\,10^{-5}$. There is no need to bound the weak response by $M_m\|b_d\|$ on this wider support. In the physical nonorthonormal basis $\cos(3j\theta)$, let $D,S,L$ be the matrices such that the field part pairs with a test $\varphi$ as
+$$
+ \int\{(D z'+S z)\cdot\varphi'+(S^Tz'+Lz)\cdot\varphi\}\,d\tau .
+$$
+In particular $D_{ij}=\langle(-C/W^{3/2})\cos(3i\theta)\cos(3j\theta)\rangle$. The three weak metric moment vectors $b_0,b_1,b_2$ multiply respectively $d'\varphi',d'\varphi,d\varphi$, with $b_{0,i}=\langle-W^{-1/2}\cos(3i\theta)\rangle$. Select at the northern true root a fixed real dyadic vector $a_m$ approximating $-D^{-1}b_0$ and a dyadic vector $q_m$ approximating $S^Ta_m+b_1$. The selected numbers and their actual residual bounds are in the receipt. The trial is $z_{\rm tr}=d\,a_m$, $\delta\eta_{\rm tr}=\delta\kappa_{\rm tr}=0$. It vanishes in neighborhoods of both cuts and gauge rows. One integration by parts of $q_m d'\cdot\varphi$ gives
+$$
+ \begin{aligned}
+ p&=(Da_m+b_0)d'+(Sa_m-q_m)d,\\
+ q&=(S^Ta_m+b_1-q_m)d'+(La_m+b_2)d .
+ \end{aligned}
+$$
+These formulas test the selected trial directly, including the actual $\chi F/C$ terms. No claim of exact angular divisibility by $C$ is used.
+
+Write $H=\operatorname{diag}(1,\tfrac12,\ldots,\tfrac12)$ and measure each of the four vector coefficients in the dual norm with weight $H^{-1}$. The verified maxima on the complete shell are $(.000466248,.894899,.000773837,2.116690)$ for $m=3$ and $(.000572897,.894905,.001180150,2.116697)$ for $m=7$. To obtain them, reconstruct the actual balanced physical scalar on every meridional interval in the shell and near the true root, and evaluate $\cos$ and $\sin$ moments through index $14$ on 1024 true angular nodes with the full $.045$-strip alias bound of R522. All 30 closed meridional pieces in the padded shell contribute. The full locked interval for $c_*$ and the off-shell determinant error $2.34\,10^{-9}$ are included. Denote the four bounds by $P_1,P_0,Q_1,Q_0$. Then
+$$
+ \|B_mz_{\rm tr}+b_d\|\le P_1\|d'\|_2+P_0\|d\|_2+
+ 1.000000001\big(Q_1\|d'\|_1+Q_0\|d\|_1\big).
+$$
+Here $\|d'\|_2^2\le h^3\|\psi'\|_\infty\|\psi'\|_1$, $\|d\|_2^2\le h^5\|\psi\|_\infty\|\psi\|_1$. The full projected weak residuals are below $2.888497\,10^{-10}$ and $3.486580\,10^{-10}$, respectively. Both trial product norms are below $1.119431\,10^{-6}$. Use $2.254315$ on this explicit scalar and $2.266145M_m$ on the remaining weak residual. This gives phase feedback smaller than $5.593884\,10^{-6}$ and $4.966264\,10^{-6}$. Against the direct two-foot value $>.0003052636555$, the actual unscaled Schur lower bounds become
+$$
+ |S_3|>.00029966977,\qquad |S_7|>.00030029739.
+$$
+For the particular currently known old-block corrections the corresponding bounds on $|\delta\xi|$ are $.000247$ and $.000296$. The available finite physical interval here is $.000020$ in each direction.
+
+[Complete compact trial and signed moment validator](../notes/2026-12-07-e68bc6c3-R487-compact-primal-phase-column.mjs) · [Projected vectors and true full shell receipts](../notes/2026-12-07-e68bc6c3-R487-compact-primal-phase-column-receipt.json)
