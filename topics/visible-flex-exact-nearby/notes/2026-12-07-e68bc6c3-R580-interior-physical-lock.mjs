@@ -34,7 +34,7 @@ function support(){
  if(rt(sum(sq(op),sq(et)))>=q('.00000090')||strong>=q('6.5e-9'))throw Error('support failed');
  return {field:Number(op)/1e42,amplitude:Number(et)/1e42,strong:Number(strong)/1e42};
 }
-export function lockedTube(){
+export function lockedTube(recover=false,includeRows=false){
  const source=readFileSync(new URL(own+'R570-original-twenty-five-mode-degree.mjs',import.meta.url),'utf8');
  if(digest(source)!=='30e707b0de51d2ecb511e657b17096f253b50920')throw Error('reference identity');
  let s=source.slice(source.indexOf('function once'),source.indexOf('if(process.argv[1]')).replace('export function price','function price');
@@ -44,8 +44,16 @@ export function lockedTube(){
  s=once(s,"let s=once(weak,","const weakShell=once(weak,\"const small=mul(q('.00001')\",\"const small=mul(q('.0001')\");let s=once(weakShell,");
  s=once(s,"const amount=q(energy)-mul(q('28190'),q(r.rawWeak.total));","const amount=q(energy)-mul(q('29400'),q(r.rawWeak.total));");
  s=once(s,'return {energy,scale,admissibleRawFirstResponse:',"const band=base.middle.filter((_,i)=>mid.groups[i]<6.23094&&mid.groups[i+1]>4.6714);const max=a=>a[0].map((_,j)=>Math.max(...a.map(r=>Number(r[j])))*Number(scale)*(1+2e-13));return {band:max(band),all:max([...base.middle,...base.polar.flatMap(d=>d.jets)]),energy,scale,admissibleRawFirstResponse:");
+
+ if(recover){
+  const at=s.indexOf('strong+`'), end=s.indexOf('`)(middleRows,polarRows,weakRow(radius))',at);
+  if(at<0||end<=at)throw Error('recovery specialization');
+  const body="\n return function(mid,out,energy,scale,base){\n const scaleRows=(rows,k)=>rows.map(r=>scaled(r,k));\n let tube={middle:scaleRows(base.middle,q(scale)),polar:base.polar.map(d=>({jets:scaleRows(d.jets,q(scale)),cut:scaled(d.cut,q(scale))}))};\n let E=q('7.017e-11'),xi=q('3.594e-7');const series=[];\n for(let iter=0;iter<4;iter++){\n const density=mul(xi,q('.00494')); // extra FJ beyond the shell-free source\n const rec=estimate(24,mid,out,show(E),'1',tube,{reference:'0',extraStrong:{56:show(density)}});\n const pair=(a,b)=>a.map((r,i)=>r.map((x,j)=>show(q(x)<q(b[i][j])?q(x):q(b[i][j]))));\n tube={middle:pair(tube.middle,rec.next.middle),polar:tube.polar.map((d,i)=>({jets:pair(d.jets,rec.next.polar[i].jets),cut:pair([d.cut],[rec.next.polar[i].cut])[0]}))};\n const den=U-mul(q('28190'),q('1.3e-6'));\n const e0=div(q('2.184060e-11')+mul(q('28190'),q(rec.rawWeak.total)),den);\n const slope=div(q('5.392917e-5')+mul(q('28190'),q('1.435e-10')),den);\n const nextxi=div(q('2.535e-10')+mul(q('22.912'),e0),q('.00517906290')-mul(q('22.912'),slope));\n xi=xi<nextxi?xi:nextxi;const e=e0+mul(xi,slope);E=E<e?E:e;\n const all=[...tube.middle,...tube.polar.flatMap(d=>d.jets)],band=tube.middle.filter((_,i)=>mid.groups[i]<6.23094&&mid.groups[i+1]>4.6714);\n const peak=(rows)=>rows[0].map((_,j)=>show(rows.map(r=>q(r[j])).reduce(mx)));\n series.push({energy:show(E),width:show(xi),weak:rec.rawWeak.total,south:tube.middle[33],north:tube.middle[56],band:peak(band),all:peak(all),cut:tube.polar.map(d=>d.cut),cap:rec.rawWeak.cap.map(c=>c.Pprime)});\n }\n return FINAL_RECOVERY;\n };".replace('FINAL_RECOVERY',includeRows?'{series,rows:tube}':'{series}');
+  s=s.slice(0,at)+"strong.replace('return {m,energy,scale,fieldAfterInverse:','return {next:{middle:mr,polar:pr},m,energy,scale,fieldAfterInverse:')+`"+body+s.slice(end);
+ }
  const r=Function('kernel','read',s+'\nreturn price;')(kernel,read)('1.1e-10','1.17',9000);
+ if(recover)return r;
  if(Number(r.weak)>=8.838e-16||Number(r.admissibleRawFirstResponse)<=8.286e-11)throw Error('degree face');
  return {support:support(),...r};
 }
-if(process.argv[1]===fileURLToPath(import.meta.url))console.log(JSON.stringify(lockedTube()));
+if(process.argv[1]===fileURLToPath(import.meta.url))console.log(JSON.stringify(lockedTube(process.argv.includes('--recover'),process.argv.includes('--rows'))));
