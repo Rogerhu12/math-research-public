@@ -72,15 +72,22 @@ function moderateMaterialTransfer(geom,arrow){
     res.push(Object.fromEntries(Object.entries(obj).map(([k,v])=>[k,lnPrice(v)])));
   }
   const [O,I]=res, t=O.signed, p=I.signed;
-  function finalGate(rL,rR){
+  function finalGate(rL,rR,oldIntegrals=null,testPrice=87.09){
     const a=dy(rL),b=dy(rR), one=dec('1.000002'),st=dy(O.HsL),rt=dy(O.HrL),rk=dy(O.HrKL);
-    const ES=src(src(mul(one,a),'2.252')+src(st,'.781')+src(rt,'1.471')+src(rk,'.464'),'58.237');
-    const EN=src(src(ES,'.395')+src(mul(one,a),'.979')+src(st,'.198')+src(rt,'.780')+src(rk,'.346')
+    // All inputs are directed upper bounds. The sup fallback uses the new metric.
+    // Input integrals use the old metric, whose two northern sqrt weights change by <=1.002.
+    function improve(key,fallback,north=false) {
+      if(!oldIntegrals || oldIntegrals[key]===undefined)return fallback;
+      const bound=src(dy(oldIntegrals[key]),north?'1.002':'1');
+      return bound<fallback?bound:fallback;
+    }
+    const ES=src(mul(one,improve('southL',src(a,'2.252')))+src(st,'.781')+src(rt,'1.471')+src(rk,'.464'),'58.237');
+    const EN=src(src(ES,'.395')+mul(one,improve('northL',src(a,'.979'),true))+src(st,'.198')+src(rt,'.780')+src(rk,'.346')
            +src(dy(I.HsL),'.00324')+src(dy(I.HrL),'.018')+src(dy(I.HrKL),'.00054'),'141.472');
-    const south=src(src(mul(one,b),'1.245')+src(dy(O.HrR),'.781')+src(dy(O.HrKR),'.346')+src(dy(O.HsR),'.464'),'3.89');
-    const north=src(src(mul(one,b),'4.450')+src(dy(O.HrR),'3.67')+src(dy(O.HrKR),'.199')+src(dy(O.HsR),'.780'),'3.89')
+    const south=src(mul(one,improve('southR',src(b,'1.245')))+src(dy(O.HrR),'.781')+src(dy(O.HrKR),'.346')+src(dy(O.HsR),'.464'),'3.89');
+    const north=src(mul(one,improve('northR',src(b,'4.450'),true))+src(dy(O.HrR),'3.67')+src(dy(O.HrKR),'.199')+src(dy(O.HsR),'.780'),'3.89')
        +src(src(dy(I.HrR),'.176')+src(dy(I.HrKR),'.00528')+src(dy(I.HsR),'.018'),'.945');
-    const signed=src(src(a,'1.561'),'87.09')+src(dy(t),'1.561')+src(dy(p),'.018');
+    const signed=mul(improve('plainL',src(a,'1.561')),dy(testPrice))+src(dy(t),'1.561')+src(dy(p),'.018');
     const product=src(mul(ES,south)+mul(EN,north),'1.241');
     return {ES:lnPrice(ES),EN:lnPrice(EN),signedFee:lnPrice(signed),dualFee:lnPrice(product),total:lnPrice(signed+product)};
   }
