@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "measure.py": "c8e86bbbd4b098652dbdc97cfef9232faa7226aa",
+    "boxes.cpp": "8c622cbbea8185989b99ce80787de7608c908f96"
+  },
+  "archives": {
+    "centers": {
+      "id": 16040830713,
+      "sha256": "90900343ef76e90d54bca22721fc7dab70d0241c54523f3dabb0eda0c590e351"
+    },
+    "bank": {
+      "id": 16048586457,
+      "sha256": "ef9c17f884e405c91c682de60ccbeb73250275928ccdf08d39d8e316eceae02e"
+    },
+    "previous": {
+      "id": 16049280105,
+      "sha256": "fa5cd387b510e154f0fcfb29636ff2ab8c7c05fbe1d35d5ef182a47b49157f70"
+    },
+    "combo": {
+      "id": 16046609207,
+      "sha256": "731af2b3d84a1407397b88911173ba836464d5f3dd87307591c45f6fde04ba4e"
+    },
+    "fine": {
+      "id": 16043748176,
+      "sha256": "d6b48e073f059fcf8a3f7e9eacb646b89645f13e7e0f9eb2992db17908b56b11"
+    }
+  },
+  "representatives": 1200,
+  "nodes_per_point": 20000
+}
