@@ -9,7 +9,7 @@ The sign convention exchanges \(u,v\) without affecting the assertions. We use t
 \[
  R=\prod_{\substack{q\ge5\\3\nmid v_q S}}q,\qquad e=\max(0,h-\lfloor(s-1)/3\rfloor).
 \]
-Here \(s\ge2h\) by the original Tate conditions on \(u,v\). All implied constants below are absolute and effective. Constants in the power-saving restatements may depend on the specified saving.
+Here \(s\ge2h\) by the original Tate conditions on \(u,v\). The elementary constants in Sections 1–5 are absolute and effective. The estimates in Sections 6–7 have constants depending on the indicated saving, with no explicit threshold claimed.
 
 ## 1. Two quantities belonging to the same curve
 
@@ -139,7 +139,69 @@ The same criterion works with any number of split contact primes. Let \(R=r\prod
 \]
 under the same condition on \(e\) or \(t\), with the absolute constant of (1). The residue conditions themselves permit arbitrarily many unbounded contact primes. Inductively choose a new split prime completely split in the normal closure of the ray class field of \(M\) of modulus \(9\prod_{i\le m}\ell_i\). Its primary generator is \(-1\) modulo that modulus after choosing a generator of its trivial ray class. Cubic reciprocity in both conjugate primes gives the required pairwise cubes. Once the split primes have been chosen, Dirichlet's theorem gives an \(r\) in the required class modulo nine and in a noncube class modulo every \(\ell_i\). This constructs residue data for the test and makes no assertion that an exceptional curve realizes them.
 
+## 6. A conductor bound from the CM character
+
+Let \(\chi=\psi_b|\cdot|^{-1/2}\) be the unitary Hecke character of \(M\) whose central value is \(L(A,1)\). Its angular character is fixed. Write \(Q=\prod_{q\mid R}q^2=R^2\). Its conductor outside 2 and 3 has norm \(Q\). Indeed at each such rational prime dividing \(b\) the inertia twist is cubic and tame, at both primes if it splits and at the unique prime of degree two if it is inert. Its conductor at 2 and 3 is bounded absolutely. For every \(\epsilon>0\),
+\[
+ |L(A,1)|+|L'(A,1)|\ll_\epsilon R^{1/3+\epsilon}.                    \tag{6}
+\]
+Here the derivative is of the finite Hasse--Weil \(L\)-series in its arithmetic normalization. We give the fixed-local-type argument for (6), since the statement of Nelson's Theorem 1.6 requires trivial infinite component.
+
+Use the cubic-moment argument for \(\sigma_0=\mathcal I(\chi)\) in P. D. Nelson, *Eisenstein series and the cubic moment for \(\mathrm{PGL}_2\)*, pp. 22--26 of the 77-page manuscript, in particular Remark 4.6(ii), the proof headed “The case of Theorem 1.6”, and equations (4.7)--(4.9). Put the complex place and **all** places over 2 and 3 into \(S_0\). At each of these places the representations \(\mathcal I(\chi_v|\cdot|_v^{it})\), for \(|t|\le 2\), are in a fixed compact set of unitary principal series. At the finite places their restrictions to the units range over a finite set. At the complex place the weight is the fixed CM weight and only the bounded continuous parameter varies. Use the basic nonnegative weights of that remark, positive at any prescribed unitary generic representation. A finite sum majorizes the indicated compact set. The corresponding dual transforms are bounded and have bounded conductor support at the finite places and rapid decay at the infinite place. These majorants have no dependence on \(R\).
+
+At the remaining ramified places \(v\), use exactly the weights of Nelson's Proposition 3.3 with \(Q_v=C(\chi_v)\). The conductor exponents are all one, so there are no terms from the atypical support in that proposition. Unramified places use the spherical weight. The fourth-moment estimate (4.6) then gives (4.7) with right hand side \(O_\epsilon(Q^{1+\epsilon})\): the fixed \(S_0\) contributes only a constant. The degenerate terms have the same bound by (4.9) and Section 15, whose constants allow the fixed choices of basic weights. If \(R=1\) there are only finitely many curves and one enlarges the constant. Positivity on the primary side now gives a bound \(O_\epsilon(Q^{1+\epsilon})\) for the integral over a unit interval of \(|L(1/2+it,\chi)|^6\), with the continuous-spectrum denominator absorbed by the usual \(L(1+2it,\chi^2)\ll_\epsilon Q^\epsilon\). The squared character has nontrivial angular weight. The omitted finite Euler factors cost \(O_\epsilon(Q^\epsilon)\), uniformly on that interval. The local-mean-to-value estimate in the Eisenstein case of (4.8) gives \(|L(1/2+it,\chi)|\ll_\epsilon Q^{1/6+\epsilon}\) for \(|t|\le1\). This uses only compact archimedean types. No uniformity in growing angular weight or unbounded small-prime conductor is required here.
+
+For the derivative, apply the three-lines estimate on \(1/2\le\Re s\le 3/2\) to \(L(s,\chi)\exp((s-1/2)^2 A)\) with \(A\) a sufficiently large constant times \(\log(2Q)\). On the central boundary \(|\Im s|\le1\) use the preceding bound, and outside it use convexity and Gaussian decay. On the right boundary the Dirichlet series is absolutely bounded before the exponential factor. Interpolation at distance \(O(1/\log(2Q))\) from the central line costs an absolute factor. On the left half of this disk use the functional equation, including its bounded gamma quotient and its conductor factor \(O(1)\). Cauchy's formula on the disk gives the derivative estimate with a logarithm absorbed in \(\epsilon\). The conjugate character obeys the same compact-type bounds. As an independent bound for the central value, L. Yang, *Relative trace formula and twisted \(L\)-functions: the Burgess bound*, Corollary 1.2 (1.3), gives \(O_\epsilon(Q^{3/16+\epsilon})\) directly for arbitrary unitary Hecke characters.
+
+Consequently, if \(L(A,1)\ne0\), the maximum on the left of (2), including \(p^2\) under its stated nonzero-subgroup hypothesis, satisfies
+\[
+ \max\{p^{2e},\,c p^{2h}/(1+t)^2\}\ll_\epsilon
+                   R^{2/3+\epsilon} R_2^{1/3}.                         \tag{7}
+\]
+Thus \(R\le p^{2-\epsilon}\) forces \(L(A,1)=0\) whenever \(e>0\) or \(1+t<c_0p^h\), for all sufficiently large \(p\) depending on \(\epsilon\). Bounded \(R_2\) permits \(R\le p^{3-\epsilon}\). The same improvements apply in Sections 4 and 5 when their descent proves nonvanishing. The previously explicit elementary constant in Section 3 does not use any subconvexity theorem. No numerical value for the power-saving thresholds in (7) is asserted.
+
+## 7. The two-division field of the comparison curve
+
+Suppose \(b\notin\mathbf Q_3^{\times3}\), and put \(F=\mathbf Q(\sqrt[3]b)\). This is the cubic field of a nonzero point of \(A[2]\), since the roots of \(X^3+b^2\) have the same fields as the corresponding cube roots of \(b\). If the two division fields of \(A\) and \(C\) agree, \(F\) is also a cubic field of an actual nonzero point of \(C[2]\). The cubic field of the three-partition of \(C[3]\) is a different construction.
+
+If the ordinary class number of \(F\) is odd, the following statements hold.
+
+* If the root number of \(A\) is \(+1\), then \(L(A,1)\ne0\). In particular (7) applies.
+* If the root number of \(A\) is \(-1\) and \(v_2b=2\), then the analytic rank and the Mordell--Weil rank of \(A/\mathbf Q\) are both one.
+
+Here is a direct verification of the two-descent. The Kummer map in \(F^\times/F^{\times2}\) uses \(x-\alpha\), where \(\alpha^3=-b^2\), with square norm. The local classes have even valuations at all prime ideals. If \(q\mid b\), the cubic polynomial is irreducible over \(\mathbf Q_q\), because \(3\nmid v_qb\). Its root field is totally ramified by the denominator of the root valuation. The square norm forces the unique valuation to be even. The same argument applies at 3 when \(3\mid b\). If \(3\nmid b\), the noncube assumption again gives irreducibility at 3. Its degree-three root field cannot be unramified, since the unramified cubic extension is Galois whereas the polynomial's nonsquare discriminant has squareclass \(-3\). Thus 3 has a single place with residue degree one. For every other prime, including 2 if \(b\) is odd, the integral root algebra for \(X^3+b^2\) is unramified with separable reduction. If \(v_qx<0\), then \(2v_qy=3v_qx\), so all valuations of \(x-\alpha\) are even. If \(x\) is integral, at most one place can divide \(x-\alpha\); that place has residue degree one, and its valuation is even by the square norm. The usual value at a local two-torsion point follows by continuity from nearby points. These calculations yield the upper bound
+\[
+        \dim_{\mathbf F_2}\operatorname{Sel}_2(A/\mathbf Q)
+              \le 1+\dim_{\mathbf F_2}\operatorname{Cl}(F)[2].
+\]
+Indeed the square ideal defines a 2-class, and its kernel is contained in the units positive at the unique real embedding modulo squares, of dimension one. This is the elementary upper-bound direction of the cubic-field description of two-descent; compare Barrera Salazar, Pacetti and Tornaría, *On 2-Selmer groups and quadratic twists of elliptic curves*, §2.
+
+When the class number is odd, 2-parity and \(A(\mathbf Q)[2]=0\) give Selmer dimension zero for root number \(+1\), and one for root number \(-1\). The former case gives the first assertion by the Burungale--Tian zero-corank theorem. In the latter case the nonzero Selmer class is a totally positive unit modulo squares. If its localization at 2 vanished, this unit would be square in every completion over 2. Its square root would give a nontrivial quadratic extension of \(F\) split at the dyadic and real places and unramified at all odd places. This contradicts the odd class number. Consequently the class has nonzero localization at 2. If \(b=4b_1\) with \(b_1\) odd, the rational model \(Y^2+b_1Y=X^3\) has good supersingular reduction at 2. Burungale and Skinner, Corollary A.2 in the appendix to Alpöge--Bhargava--Shnidman, now gives the second assertion with genuine analytic rank one. Both local hypotheses of their corollary have been used.
+
+### A consequence using the rank-one BSD preprint
+
+The following addition uses Theorem 1.1 of the November 2026 preprint of Wan, Xiang and Xu on the **full** rank-one BSD formula for rational CM curves. Equations (6)--(7) and the two sign assertions above are independent of this preprint.
+
+Assume only that \(A\) has analytic rank one. The cited formula gives
+\[
+ \#\Sha(A/\mathbf Q)\operatorname{Reg}(A/\mathbf Q)
+                \ll b^{1/3}|L'(A,1)| .
+\]
+The regulator is bounded below by an absolute positive constant. Indeed a generator maps under the cubic-twist isomorphism to a nontorsion point of \(y^2=x^3+1\) of degree at most three, with unchanged canonical height. Northcott finiteness gives the positive lower bound on this fixed curve. A stronger lower bound of order \(\log(2R)\) follows directly: its new \(x\)-coordinate is \(x_0/b^{2/3}\) with \(x_0\in\mathbf Q^\times\). For every \(q\mid R\), the valuation of \(x_0^3/b^2\) is nonzero. Half the sum of the absolute logarithmic valuations is the rational logarithmic height, so \(h(x_0^3/b^2)\ge(\log R)/2\). The bounded difference between the fixed curve's canonical height and half its \(x\)-height gives the assertion for large \(R\).
+
+The rank-one rational Mordell--Weil quotient modulo \(p^h\) has size \(p^h\). Therefore
+\[
+        \#\Sha(A/\mathbf Q)[p^h]\ge c\, p^h/(1+t)^2 .
+\]
+When \(1+t<c_1p^{h/2}\), this group is nonzero and the alternating Cassels pairing forces \(p^2\mid\#\Sha(A/\mathbf Q)\). The rank-one BSD formula and (6) then give the same power-saving exclusions as (7). Thus with this additional preprint input, \(1+t<c_1p^{h/2}\) and \(R\le p^{2-\epsilon}\) imply analytic rank at least two for large \(p\), and at least three if the sign is negative. If \(b\notin\mathbf Q_3^{\times3}\), \(h_F\) is odd and \(v_2b=2\), the preceding two sign assertions instead force rank zero or one. Under these same size conditions the original point is therefore excluded for either sign. The original restriction on \(t\) is required on the rank-one side.
+
 ## References
+
+* P. D. Nelson, *Eisenstein series and the cubic moment for PGL(2)*, §§4.3–4.7, especially pp. 22–26. https://arxiv.org/pdf/1911.06310#page=22
+* L. Yang, *Relative trace formula and twisted L-functions: the Burgess bound*, Corollary 1.2. https://arxiv.org/pdf/2305.10719#page=3
+* D. Barrera Salazar, A. Pacetti and G. Tornaría, *On 2-Selmer groups and quadratic twists of elliptic curves*, §2. https://arxiv.org/abs/2001.02263
+* A. Burungale and C. Skinner, Appendix A, especially Corollary A.2 and Remark A.5, in L. Alpöge, M. Bhargava and A. Shnidman, *Integers expressible as the sum of two rational cubes*. https://people.math.harvard.edu/~alpoge/papers/integers%20expressible%20as%20the%20sum%20of%20two%20rational%20cubes.pdf#page=48
+* X. Wan, Z. Xiang and R. Xu, *The Birch and Swinnerton-Dyer formula for CM elliptic curves of analytic rank one*, preprint, Theorem 1.1. https://arxiv.org/abs/2611.29641
 
 * C. Friesen, B. K. Spearman and K. S. Williams, *Another proof of Eisenstein’s law of cubic reciprocity and its supplement*, Rocky Mountain Journal of Mathematics 16 (1986), equation (1.1). https://people.math.carleton.ca/~williams/papers/pdf/141.pdf
 
