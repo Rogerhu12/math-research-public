@@ -1,0 +1,50 @@
+name: Larger complete prescribed double spindle
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-6b811939-double-spindle.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/certify_spindle_double.cpp'
+      - 'topics/visible-flex-larger-amplitude/computations/spindle_double.py'
+permissions:
+  contents: read
+jobs:
+  complete-geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Runtime
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Full parameter and every surface box
+        working-directory: topics/visible-flex-larger-amplitude
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p runtime
+          g++ --version | tee runtime/compiler.log
+          g++ -std=c++17 -O2 -ffp-contract=off -fno-fast-math computations/certify_spindle_double.cpp -o runtime/check
+          /usr/bin/time -v runtime/check 1024 2> runtime/interval-resources.log | tee runtime/interval.log
+          python computations/spindle_double.py --phase 0 --obj runtime/phase0.obj --geodesics 3 | tee runtime/phase0.log
+          python computations/spindle_double.py --phase .5 --obj runtime/phase05.obj | tee runtime/phase05.log
+          python computations/spindle_double.py --phase 1 --obj runtime/phase1.obj | tee runtime/phase1.log
+          wc -c runtime/*.obj | tee runtime/mesh-sizes.log
+          sha256sum computations/certify_spindle_double.cpp computations/spindle_double.py runtime/*.log runtime/*.obj > runtime/hashes.sha256
+          rm runtime/check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-complete-double-spindle
+          path: topics/visible-flex-larger-amplitude/runtime/
+          retention-days: 30
+          if-no-files-found: error
