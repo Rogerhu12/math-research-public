@@ -144,3 +144,47 @@ The last sum is \(o(1)\) by partial summation from \(\pi_{\mathcal A}(t)=o(t/\lo
 For a fixed non-CM curve the anomalous primes \(p\) with \(a_p=1\) have relative density zero. For instance, at every sufficiently large fixed auxiliary prime \(\ell\), Chebotarev bounds their upper density by the proportion of trace-one matrices in \(\mathrm{GL}_2(\mathbf F_\ell)\), which is \(O(1/\ell)\) because the full matrix algebra has only \(\ell^3\) matrices of trace one. Let \(\ell\) tend to infinity. For large \(p\), anomalous reduction is exactly the excluded condition \(p\mid\#E(\mathbf F_p)\), by Hasse. Baker–Harman's proof, §7 (7.1), gives a positive lower proportion of primes \(q\) with \(P^+(q-1)>q^{0.677}\), explicitly recorded in Kurlberg–Pomerance, Lemma 19. Equation (9) therefore retains a positive lower proportion with nonanomalous \(p\). On these pairs \(v_p(q-1)=1\), and \(p>\sqrt q+1\) eventually excludes full \(E(\mathbf F_q)[p]\) by Hasse. This supplies the local hypotheses of (1) and (7) for this same level-eleven twist at a large prime factor, without imposing a positive-density residue class on that factor. It does not determine the residue in (7).
 
 [Baker–Harman, *Shifted primes without large prime factors*, §7](https://doi.org/10.4064/aa-83-4-331-361) · [Kurlberg–Pomerance, *On the periods of the linear congruential and power generators*, Lemma 19](https://www.impan.pl/shop/en/publication/transaction/download/product/82225) · [Ford, *Sieve methods*, Theorem 2.5 on linear forms](https://ford126.web.illinois.edu/sieve2023.pdf)
+
+## 7. One fixed bad prime removes the endpoint and absorbs both exceptional axes
+
+There is a second expression for the same \(B\) in which the endpoint vanishes term by term. It expresses the complete coefficient through four Fourier indices of products of divisor series. For \(A\), the reduction at 11 is multiplicative and split, because its only bad prime is 11 and its global sign is \(+1\). As \(\chi(11)=-1\), \(E\) has nonsplit multiplicative reduction at 11, so \(a_{11}(E)=-1\). Ota's original norm relation (Proposition 2.3(1)), which also holds when the added prime divides the conductor, gives
+\[
+ \pi_{11q/q}\theta_{11q}(E)=(-1-\mathrm{Fr}_{11})\theta_q(E).
+\]
+Consequently its quadratic coefficient after projection to \(C_{p^j}\) is \(-2B\), and its constant and linear entries are zero. Apply the same 47-twist identity as in (2), now with the original denominator \(11q\) and the level-eleven denominator
+\(M_*=11\cdot47q\). Equation (2) holds with \(-2B,\chi(11q),M_*\) in place of \(B,\chi(q),M\). Its proof uses all units modulo \(11q\) on the twist side and all units modulo \(M_*\) on the other.
+
+The Farey identity still applies at \(M_*\). For the endpoint \(s+t=M_*\) and \((s,t)=1\), both are units modulo 11, so formula (4) gives \(\Xi(s,t)=0\). The interior crossing weight vanishes if \(11\mid st\). When \(11\nmid st\), the equation \(us+vt=M_*\) and \((u,v)=1\) force \(11\nmid uv\) as well. Conversely, after restricting all four variables to 11-units, the remaining gcd conditions need only be imposed at 47 and \(q\). The extension of the first weight in (4) by zero is even as a function of \(t/s\), since \(3\Delta=h(1-t/s)+h(1+t/s)\). It has mean zero: interchanging \(s,t\) negates \(\Delta\), by the Manin relations (or direct substitution of (3)). Hence in its character expansion only even nonprincipal characters \(\lambda\bmod11\), all of order five, can contribute.
+
+We now give an explicit formula that includes all possibilities at 47 and \(q\). Work through degree two in \(R=(\mathbf Z/p^j)[T]/(T^3)\), extended by \(\mu_{10}\) and the fixed period denominators as needed. Put \(\nu_{47}=\chi\) and \(\nu_q(x)=(1+T)^{k(x)}\) on units. Both each character and its inverse are extended by zero at nonunits of their own modulus. In particular the notation \(\nu_\ell^{-1}(0)\) denotes this zero extension. For any quadruple of positive integers solving \(us+vt=M_*\), the following factor imposes the gcd conditions at \(\ell\) and gives the correct local character of \(n\) when they hold:
+\[
+ \frac{1+\mathbf1_{\ell\mid us}}2
+ \left(\nu_\ell(-u)\nu_\ell^{-1}(t)
+                   +\nu_\ell(v)\nu_\ell^{-1}(s)\right),\qquad \ell=47,q.
+ \tag{10}
+\]
+If \(\ell\nmid us\), all four factors \(u,s,v,t\) are units there and the two evaluations agree because \(-u/t=v/s\bmod\ell\). If \(\ell\mid us\), then \(\ell\mid vt\). When both gcd conditions hold, exactly one of the displayed evaluations is nonzero, with its value given by (6). When either gcd fails, both evaluations vanish. This proves (10) in every case.
+
+For each \(\lambda\) and each choice of one of the two summands in parentheses for both primes, construct four completely multiplicative functions \(a,b,c,e\) as follows. Start each with the principal character modulo 11, zero on multiples of 11. Multiply \(b\) by \(\lambda^{-1}\) and \(e\) by \(\lambda\). At a prime \(\ell\) where the first summand is chosen, multiply \(a\) by \(\nu_\ell\), \(e\) by \(\nu_\ell^{-1}\), and record the scalar \(\nu_\ell(-1)\). At a prime where the second is chosen multiply \(c\) by \(\nu_\ell\) and \(b\) by \(\nu_\ell^{-1}\). Let \(\varepsilon\) be the product of the recorded scalars. Set
+\[
+ F(z)=\sum_{n\ge1}\sum_{us=n}a(u)b(s)z^n,\qquad
+ G(z)=\sum_{n\ge1}\sum_{vt=n}c(v)e(t)z^n,\qquad
+ \rho_\ell=(a(\ell)+b(\ell))(c(\ell)+e(\ell)).
+\]
+Here \(z\) is a formal Fourier variable. Exactly one of \(a(\ell),b(\ell)\) and exactly one of \(c(\ell),e(\ell)\) is zero. The other is a unit. Thus if \(A_n=[z^n]F,\ B_n=[z^n]G\), then for all positive \(n\),
+\[
+       A_{\ell n}=(a(\ell)+b(\ell))A_n,\qquad
+       B_{\ell n}=(c(\ell)+e(\ell))B_n .
+\]
+For squarefree \(d'\mid47q\) put \(\rho_{d'}=\prod_{\ell\mid d'}\rho_\ell\). The full result is
+\[
+ \boxed{\ -2 B=\frac{C\chi(11q)}4 [T^2]
+  \sum_{\lambda,\ {\rm choices}}d_\lambda\,\varepsilon
+             \sum_{d'\mid47q}\rho_{d'}[z^{M_*/d'}]F(z)G(z)
+            \pmod {p^j}.\ }                                         \tag{11}
+\]
+Indeed expanding the two factors \(1+\mathbf1_{\ell\mid us}\) in (10) gives the conditions \(d'\mid m_1=us\). Since \(d'\mid M_*\), we also have \(d'\mid m_2=vt\). The displayed coefficient recursions convert the corresponding complete additive convolution into \(\rho_{d'}[z^{M_*/d'}]FG\). All constants in (11) come from (2), the original bad-prime norm relation, and the two halves in (10).
+
+The Fourier indices in (11) are \(517q,11q,517,11\). For any fixed nontrivial complex character of \(C_{p^j}\) substituted for the group character underlying \(\nu_q\), the series \(F,G\) are 11-depleted weight-one Dirichlet Eisenstein series in their positive-coefficient normalization. In each pair of divisor characters their parity product is odd, because precisely one factor carries the odd character at 47, while \(\lambda\) and the \(q\)-character are even. The standard Eisenstein coefficients in weight one are the Dirichlet divisor convolutions written above. Depletion at 11 removes all coefficients of indices divisible by 11 and the constant term, so no Eisenstein constant term has been discarded from the product in (11). The finite-ring identity (11) is proved by (10) and divisor algebra directly, without an integral specialization of characterwise period factors.
+
+The two terms with indices \(517,11\) use only finitely many divisor inputs. The other two indices and the character at \(q\) still vary. No nonzero evaluation of (11) for infinitely many distinct \(p\) follows from the two fixed indices.
