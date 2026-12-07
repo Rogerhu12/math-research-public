@@ -1,0 +1,395 @@
+"""Continue the genuine polar sphere with a proved finite focal reserve.
+
+The physical basis is affine. All four exact cap parameters and both closed
+waist parameters are held at the ACTUAL retained values in this continuation.
+This is essential: a nonlinear hard-shape JVP cannot stand for a finite
+physical displacement in the quadratic focal theorem.
+"""
+from pathlib import Path
+import json,sys,time
+import numpy as np
+from scipy import sparse
+import clarabel
+import polar_joint_base as B
+from finite_focal_reserve import FiniteFocalReserve,audit_finite_focal_algebra
+
+S,C=B.S,B.C
+BaseModel,BaseState=B.Model,B.State
+old_full_state,old_full_linear_check=B.full_state,B.full_linear_check
+old_save,old_emit=S.save,S.emit
+RUN_OUT=None
+
+def active_ids(M):
+    return np.r_[np.arange(2*M.nf+M.nafree),M.size-1].astype(np.int64)
+
+def assert_affine_direction(M,direction):
+    k=2*M.nf+M.nafree
+    if np.max(abs(np.asarray(direction)[k:M.size-1]),initial=0)>1e-15:
+        raise ArithmeticError("A nonlinear cap or waist increment entered the affine focal step")
+
+class Model(BaseModel):
+    def __init__(self,data,atlas,cfg):
+        super().__init__(data,atlas,cfg)
+        self.active=active_ids(self)
+        self.focal_gamma=None;self.focal_gamma_radius=None
+        self.focal_weight_base=None;self.latest_complete=None
+        self.focal_weight_updates=[]
+    def full(self,z):
+        assert_affine_direction(self,z)
+        return super().full(z)
+    def variation(self,dz,z):
+        assert_affine_direction(self,dz)
+        return super().variation(dz,z)
+
+def new_reserve(M,F,r,ids=None):
+    rmax=max(float(r),.1*M.cfg["maximum_diameter_epigraph"]+.001)
+    if M.focal_gamma is None:
+        g=M.cfg["focal_initial_gamma"];gr=M.cfg["focal_initial_gamma_radius"]
+    else:
+        take=slice(None) if ids is None else np.asarray(ids,int)
+        g=M.focal_gamma[take];gr=M.focal_gamma_radius[take]
+    return FiniteFocalReserve(F,r,rmax,
+        tangent_norm_bound=M.cfg["focal_tangent_frobenius_bound"],gamma=g,gamma_radius=gr)
+
+def full_state(M,z,cfg,mesh=True):
+    result=old_full_state(M,z,cfg,mesh=mesh)
+    M.latest_complete=result
+    return result
+
+def current_full(M,z):
+    full=M.latest_complete
+    if full is None or not np.array_equal(full["parameters"],z):
+        full=full_state(M,z,M.cfg,mesh=False)
+    return full
+
+def full_reserve(M,full):
+    if "_finite_focal" not in full:
+        full["_finite_focal"]=new_reserve(M,full["F"],full["geometry"].r)
+    return full["_finite_focal"]
+
+class State(BaseState):
+    def __init__(self,V,z):
+        super().__init__(V,z)
+        self.focal=new_reserve(V.model,self.Fg,self.geometry.r,V.gi)
+    def refresh_weights(self):
+        M=self.view.model
+        self.focal.set_majorizers(M.focal_gamma[self.view.gi],
+                                  M.focal_gamma_radius[self.view.gi])
+    def derivative(self,dz):
+        V=self.view;M=V.model
+        dF,dY,da,dG,dd=V.variation(dz,self.z)
+        jm=C.symmetric_triplet(self.metric.jvp(dF,dY,da)/self.metric.common.sqrt_weight[:,None])
+        gp,gs=self.geometry.jvp(dG,dd)
+        dQ,qc,dh=B.coordinate_derivatives(self.metric,M,V.mi,dY,da)
+        focal=self.focal.linear_fields(dG,.1*dd)
+        return dict(metric=jm.ravel(),geometry=C.triplet(gp).ravel(),
+            scalars=np.r_[(gs/M.scalar_scales).ravel(),qc],
+            world=dG[:,0].ravel(),physical_first=dG[:,1:3].ravel(),
+            coordinate_position=dQ[:,0].ravel(),
+            coordinate_first=(self.metric.root_density[:,None,None]*dQ[:,1:3]).ravel(),
+            log_density=dh,
+            focal_quadratic=focal["convex_quadratic_coordinates"].ravel(),
+            tangent_A=focal["A"].ravel())
+    def audit(self):
+        M=self.view.model;rng=np.random.default_rng(202612072259)
+        dz=np.zeros(M.size);dz[M.active]=.01*rng.normal(size=len(M.active))
+        dz[-1]=-abs(dz[-1])
+        dF,dY,da,dG,dd=self.view.variation(dz,self.z)
+        ml=rng.normal(size=self.metric.residual().shape)
+        gl=rng.normal(size=self.geometry.matrices.shape)
+        sl=rng.normal(size=self.geometry.scalars.shape)
+        gp,gs=self.geometry.jvp(dG,dd)
+        left=float(np.sum(ml*self.metric.jvp(dF,dY,da))+np.sum(gl*gp)+np.sum(sl*gs))
+        lf,ly,la=self.metric.vjp(ml);lg,ld=self.geometry.vjp(gl,sl)
+        right=float(self.view.transpose(lf,ly,la,lg,ld,self.z)@dz)
+        adj=abs(left-right)/max(1.,abs(left),abs(right))
+        derivative=self.derivative(dz)
+        target=np.r_[derivative["metric"],derivative["geometry"],derivative["scalars"]]
+        fd=[]
+        for h in (2e-5,5e-6,1e-6):
+            plus=State(self.view,self.z+h*dz);minus=State(self.view,self.z-h*dz)
+            a=np.r_[plus.mt.ravel(),plus.gt.ravel(),plus.sc]
+            b=np.r_[minus.mt.ravel(),minus.gt.ravel(),minus.sc]
+            fd.append(dict(step=h,relative_error=float(np.linalg.norm((a-b)/(2*h)-target)/
+                                                       max(np.linalg.norm(target),1e-30))))
+        cov=self.focal.linear_fields(dG,.1*dd)["linear_pencil_increment"]
+        cov=cov.copy();negative=self.geometry.sign<0;cov[negative]=cov[negative,::-1]
+        transformed=np.einsum("nai,nsij,nbj->nsab",self.focal.L,gp[:,:2],self.focal.L)
+        agreement=float(np.max(abs(cov-transformed)))
+        factor=1.
+        for _ in range(24):
+            finite=self.focal.actual_step_report(factor*dG,factor*.1*dd)
+            if not finite["trust_or_radius_failures"]:break
+            factor*=.5
+        plus_fields=self.view.fields(self.z+factor*dz)
+        affine_error=float(max(np.max(abs(plus_fields[0]-self.F-factor*dF)),
+                               np.max(abs(plus_fields[3]-self.Fg-factor*dG))))
+        if adj>2e-8 or min(x["relative_error"] for x in fd)>3e-5 or agreement>2e-10:
+            raise ArithmeticError(("The new affine metric/focal chain failed",adj,fd,agreement))
+        if affine_error>2e-12 or finite["trust_or_radius_failures"] or finite["inner_pass_but_actual_fail"]:
+            raise ArithmeticError(("The true finite field audit failed",affine_error,finite))
+        if finite["minimum_proved_matrix_difference"]< -2e-10:
+            raise ArithmeticError(("The new finite focal matrix lower bound failed",finite))
+        return dict(adjoint_relative_error=adj,centered_parameter_derivatives=fd,
+            current_covariant_focal_jvp_agreement=agreement,
+            actual_affine_physical_increment_error=affine_error,
+            finite_step_factor=factor,actual_finite_focal_check=finite,
+            frozen_true_cap_parameters=M.cap_parameters(self.z).tolist(),
+            frozen_true_closed_waist_parameters=M.waist_parameters(self.z).tolist(),
+            true_coordinate_and_density_modulus_paths_included=True)
+
+def padded(J,nextra):
+    return sparse.hstack([J,sparse.csc_matrix((J.shape[0],nextra+1))],format="csc")
+
+def norm_rows(J,width,limit,nextra):
+    count=J.shape[0]//width
+    if count*width!=J.shape[0]:raise ValueError("Malformed physical norm block")
+    q=J.tocoo();row=(q.row//width)*(width+1)+1+q.row%width
+    A=sparse.csc_matrix((-q.data,(row,q.col)),
+        shape=(count*(width+1),J.shape[1]+nextra+1))
+    rhs=np.zeros(count*(width+1));rhs[::width+1]=limit
+    return A,rhs,[clarabel.SecondOrderConeT(width+1) for _ in range(count)]
+
+def solve_cone(state,cfg,reserved):
+    began=time.perf_counter();V=state.view;M=V.model;ids=M.active;n=len(ids)
+    m,ng=len(V.mi),len(V.gi);ne=ng if reserved else 0;nv=n+ne+1
+    keys=("metric","geometry","scalars","world","physical_first",
+          "coordinate_position","coordinate_first","log_density","focal_quadratic","tangent_A")
+    columns={key:[] for key in keys};unit=np.zeros(M.size)
+    for k in ids:
+        unit[k]=1.;der=state.derivative(unit)
+        for key in keys:columns[key].append(sparse.csc_matrix(der[key][:,None]))
+        unit[k]=0.
+    jac={key:sparse.hstack(columns[key],format="csc") for key in keys}
+    del columns
+    probe=np.sin(np.arange(n)+.71)/np.sqrt(n);full_probe=np.zeros(M.size);full_probe[ids]=probe
+    direct=state.derivative(full_probe)
+    agreement={key:float(np.max(abs(jac[key]@probe-direct[key]),initial=0)) for key in keys}
+    if max(agreement.values())>cfg["jacobian_column_audit_tolerance"]:
+        raise ArithmeticError(("New cone columns disagree with the independent physical JVP",agreement))
+    norm=np.sqrt(sum(np.asarray(jac[key].power(2).sum(axis=0)).ravel()/max(1,jac[key].shape[0])
+                     for key in ("metric","geometry","scalars")))
+    scale=np.minimum(cfg["cone_maximum_right_scale"],1/np.maximum(norm,cfg["cone_column_floor"]))
+    for key in keys:jac[key]=(jac[key]@sparse.diags(scale)).tocsc()
+    J,A,SC=jac["metric"],jac["geometry"],jac["scalars"]
+    tau=sparse.csc_matrix((-np.ones(m),(3*np.arange(m),np.zeros(m,int))),shape=(3*m,1))
+    zero=sparse.csc_matrix((3*m,ne))
+    blocks=[sparse.hstack([-J,zero,tau],format="csc"),
+            sparse.hstack([J,zero,tau],format="csc")]
+    rhs=[state.mt.ravel(),-state.mt.ravel()]
+    cones=[clarabel.SecondOrderConeT(3) for _ in range(2*m)]
+    if reserved:
+        gram=C.triplet(state.geometry.G)
+        station=np.repeat(np.arange(ng),6)
+        rows=(9*np.arange(ng)[:,None]+np.arange(6)[None,:]).ravel()
+        values=np.repeat(gram[:,None,:],2,axis=1).ravel()
+        eta_gram=sparse.csc_matrix((values,(rows,station)),shape=(9*ng,ng))
+        geometry=sparse.hstack([-A,eta_gram,sparse.csc_matrix((9*ng,1))],format="csc")
+    else:geometry=padded(-A,0)
+    blocks.append(geometry);rhs.append(state.gt.ravel())
+    cones.extend(clarabel.SecondOrderConeT(3) for _ in range(3*ng))
+    trusts=[("world",3,cfg["world_step_trust"]),("physical_first",6,cfg["first_jet_step_trust"]),
+            ("coordinate_position",3,cfg["coordinate_position_trust"]),
+            ("coordinate_first",6,cfg["coordinate_first_jet_trust"]),
+            ("tangent_A",4,cfg["focal_tangent_frobenius_bound"])]
+    for key,width,limit in trusts:
+        ma,rr,cc=norm_rows(jac[key],width,limit,ne);blocks.append(ma);rhs.append(rr);cones.extend(cc)
+    if reserved:
+        # eta >= ||C dz||^2 by one exact 14-dimensional Lorentz cone/site.
+        sigma=cfg["focal_epigraph_scale"];q=jac["focal_quadratic"].tocoo()
+        qr=(q.row//12)*14+2+q.row%12
+        rr=np.r_[qr,14*np.arange(ng),14*np.arange(ng)+1]
+        cc=np.r_[q.col,n+np.arange(ng),n+np.arange(ng)]
+        vv=np.r_[-2*np.sqrt(sigma)*q.data,-np.ones(ng),-np.ones(ng)]
+        blocks.append(sparse.csc_matrix((vv,(rr,cc)),shape=(14*ng,nv)))
+        right=np.zeros(14*ng);right[::14]=sigma;right[1::14]=-sigma;rhs.append(right)
+        cones.extend(clarabel.SecondOrderConeT(14) for _ in range(ng))
+    # Exact finite affine point-diameter constraint: ||2(X+dX)|| <= d+dd.
+    q=jac["world"].tocoo();rr=np.r_[(q.row//3)*4+1+q.row%3,4*np.arange(ng)]
+    cc=np.r_[q.col,np.full(ng,n-1)]
+    ddscale=M.cfg["diameter_parameter_scale"]*scale[-1]
+    vv=np.r_[-2*q.data,np.full(ng,-ddscale)]
+    blocks.append(sparse.csc_matrix((vv,(rr,cc)),shape=(4*ng,nv)))
+    right=np.empty((ng,4));right[:,0]=state.d;right[:,1:]=2*state.Fg[:,0]
+    rhs.append(right.ravel());cones.extend(clarabel.SecondOrderConeT(4) for _ in range(ng))
+    scalar_blocks=[padded(SC,ne)];scalar_rhs=[-state.sc]
+    H=padded(jac["log_density"],ne)
+    scalar_blocks.extend([H,-H]);scalar_rhs.extend([np.full(m,cfg["log_density_step_trust"])]*2)
+    box=padded(sparse.eye(n,format="csc"),ne)
+    scalar_blocks.extend([box,-box]);scalar_rhs.extend([np.full(n,cfg["cone_scaled_parameter_box"])]*2)
+    diameter=np.zeros((4,nv));diameter[:,n-1]=[ddscale,-ddscale,ddscale,-ddscale]
+    scalar_blocks.append(sparse.csc_matrix(diameter))
+    scalar_rhs.append(np.array([cfg["maximum_diameter_epigraph"]-state.d,
+        state.d-cfg["minimum_diameter_epigraph"],cfg["diameter_step_trust"],cfg["diameter_step_trust"]]))
+    modulus_index=2*M.nf+M.nafree-1
+    alpha_scale=M.radial_scale*scale[modulus_index]
+    modulus=np.zeros((4,nv));modulus[:,modulus_index]=[alpha_scale,-alpha_scale,alpha_scale,-alpha_scale]
+    scalar_blocks.append(sparse.csc_matrix(modulus))
+    scalar_rhs.append(np.array([cfg["maximum_modulus_increment"]-state.a[-1],
+        state.a[-1]-cfg["minimum_modulus_increment"],cfg["modulus_step_trust"],cfg["modulus_step_trust"]]))
+    scalar=sparse.vstack(scalar_blocks,format="csc");br=np.concatenate(scalar_rhs)
+    blocks.append(scalar);rhs.append(br);cones.append(clarabel.NonnegativeConeT(len(br)))
+    matrix=sparse.vstack(blocks,format="csc");right=np.concatenate(rhs)
+    objective=np.zeros(nv);objective[-1]=1.
+    P=sparse.diags(np.r_[np.full(n,cfg["cone_step_penalty"]),np.zeros(ne+1)],format="csc")
+    settings=clarabel.DefaultSettings();settings.verbose=False;settings.max_iter=cfg["cone_iterations"]
+    settings.tol_gap_abs=settings.tol_gap_rel=settings.tol_feas=cfg["cone_tolerance"]
+    solution=clarabel.DefaultSolver(P,objective,matrix,right,cones,settings).solve()
+    report=dict(status=str(solution.status),parameters=n,physical_parameters=M.nf,
+        coordinate_parameters=M.nf,finite_focal_epigraph_parameters=ne,
+        nonlinear_cap_and_waist_parameters_frozen=True,
+        frozen_positive_cap_parameters=M.cap_parameters(state.z).tolist(),
+        frozen_closed_waist_parameters=M.waist_parameters(state.z).tolist(),
+        free_internal_radial_parameters=M.radial.internal_count,
+        free_polar_radial_parameters=M.radial.polar_count,free_conformal_modulus_parameters=1,
+        free_diameter_parameters=1,metric_sites=m,geometry_sites=ng,
+        matrix_rows=int(matrix.shape[0]),matrix_nonzeros=int(matrix.nnz),
+        full_column_jvp_errors=agreement,right_scale_range=[float(scale.min()),float(scale.max())],
+        actual_quadratic_focal_reserve_enforced=bool(reserved),
+        exact_affine_point_diameter_cones=True,seconds=time.perf_counter()-began)
+    if solution.x is None or str(solution.status) not in ("Solved","AlmostSolved"):
+        return None,report
+    x=np.asarray(solution.x);primary=x[:n];direction=np.zeros(M.size);direction[ids]=primary*scale
+    bound=float(x[-1]);pred=state.mt+(J@primary).reshape(m,3)
+    pg=(state.gt+(A@primary).reshape(3*ng,3)).reshape(ng,3,3)
+    if reserved:pg[:,:2]-=x[n:n+ng,None,None]*C.triplet(state.geometry.G)[:,None,:]
+    tests=dict(metric=float(np.max(abs(pred[:,0])+B.row_norm(pred[:,1:])-bound)),
+        geometry=float(np.max(np.linalg.norm(pg[...,1:],axis=-1)-pg[...,0])),
+        all_scalar_rows=float(np.max(scalar@x-br)))
+    for key,width,limit in trusts:
+        tests[key]=float(np.max(B.row_norm((jac[key]@primary).reshape(-1,width))-limit))
+    newX=state.Fg[:,0]+(jac["world"]@primary).reshape(ng,3)
+    tests["actual_point_diameter"]=float(np.max(2*np.linalg.norm(newX,axis=1)-state.d-ddscale*primary[-1]))
+    if reserved:
+        quadratic=(jac["focal_quadratic"]@primary).reshape(ng,12)
+        tests["focal_quadratic_epigraph"]=float(np.max(np.sum(quadratic**2,axis=1)-x[n:n+ng]))
+        report["maximum_focal_epigraph"]=float(np.max(x[n:n+ng]))
+    worst=max(0.,*tests.values())
+    report.update(predicted_full_log_bound=bound,maximum_original_unscaled_violation=worst,
+        original_cone_checks=tests,seconds=time.perf_counter()-began)
+    if worst>cfg["cone_raw_tolerance"]:
+        raise ArithmeticError(("An original unscaled affine/focal cone failed",report))
+    assert_affine_direction(M,direction)
+    return direction,report
+
+def update_weights(M,full,seed,label):
+    dF,_,_,dd=M.variation(seed,full["parameters"])
+    reserve=full_reserve(M,full)
+    report=reserve.choose_majorizers_from_direction(dF,.1*dd)
+    M.focal_gamma=reserve.gamma.copy();M.focal_gamma_radius=reserve.gamma_radius.copy()
+    M.focal_weight_base=np.array(full["parameters"],copy=True)
+    report.update(label=label,actual_stations=M.n,affine_world_increment=True)
+    M.focal_weight_updates.append(report)
+    S.save(RUN_OUT/"finite-focal-majorizer-updates.json",M.focal_weight_updates)
+    S.emit("ACTUAL_FINITE_FOCAL_MAJORIZER",report)
+
+def cone_direction(state,cfg):
+    M=state.view.model;full=current_full(M,state.z)
+    if M.focal_weight_base is None:
+        pilot,report=solve_cone(state,cfg,False)
+        S.save(RUN_OUT/"new-frozen-shape-weight-selection-cone.json",report)
+        S.emit("ACTUAL_FINITE_FOCAL_WEIGHT_SELECTION_CONE",report)
+        if pilot is None:return None,report
+        np.savez_compressed(RUN_OUT/"new-frozen-shape-weight-selection-direction.npz",
+            direction=pilot,at_parameters=state.z,metric_sites=state.view.mi,geometry_sites=state.view.gi)
+        update_weights(M,full,pilot,"one new frozen-shape cone; weights only, no physical step accepted")
+    elif not np.array_equal(M.focal_weight_base,state.z):
+        update_weights(M,full,state.z-M.focal_weight_base,
+                       "actual preceding accepted affine displacement in the new current frame")
+    state.refresh_weights()
+    return solve_cone(state,cfg,True)
+
+def full_linear_check(M,full,direction,bound,cfg):
+    report,ms,gs=old_full_linear_check(M,full,direction,bound,cfg)
+    dF,_,_,dd=M.variation(direction,full["parameters"])
+    reserve=full_reserve(M,full);v=reserve.linear_fields(dF,.1*dd)
+    eta=np.sum(v["convex_quadratic_coordinates"]**2,axis=1)
+    delta=C.triplet(v["linear_pencil_increment"]);base=C.triplet(reserve.base)
+    tangent=np.linalg.norm(v["A"].reshape(M.n,-1),axis=1)
+    def inner_score(a):
+        q=base+a*delta
+        q=q.copy();q[...,0]-=a*a*eta[:,None]
+        return np.max(np.linalg.norm(q[...,1:],axis=-1)-q[...,0],axis=1)
+    inner=inner_score(1.)
+    exact_point=2*np.linalg.norm(full["F"][:,0]+dF[:,0],axis=1)-full["geometry"].d-dd
+    gs=np.maximum.reduce([gs,inner,tangent-reserve.a0,exact_point])
+    factor=min(float(report["full_linear_geometry_and_trust_factor"]),
+               reserve.a0/max(float(tangent.max()),1e-30),1.)
+    if float(inner_score(factor).max())>cfg["actual_geometry_tolerance"]:
+        lo,hi=0.,factor
+        for _ in range(34):
+            middle=(lo+hi)/2
+            if float(inner_score(middle).max())<=cfg["actual_geometry_tolerance"]:lo=middle
+            else:hi=middle
+        factor=lo
+    focal_factor=factor
+    # Direct true scalar geometry on the affine field. No second Darboux
+    # solve or changing hard-shape parameter occurs in this finite check.
+    F=full["F"];geo=full["geometry"]
+    def actual_scalar_max(a):
+        X=F[:,0]+a*dF[:,0];T=F[:,1:3]+a*dF[:,1:3]
+        cross=np.cross(T[:,0],T[:,1]);area=np.linalg.norm(cross,axis=1)
+        if np.any(area<=0):return np.inf
+        N=geo.sign[:,None]*cross/area[:,None];d=geo.d+a*dd;r=.1*d+.001
+        centre=X-r*N;V=centre.copy();V[:,1]-=np.clip(centre[:,1],-geo.L,geo.L)
+        return float(max(np.max(2*np.linalg.norm(X,axis=1)-d),
+            np.max(2*np.linalg.norm(centre,axis=1)+2*r-d),
+            np.max(M.cfg["capsule_support_floor"]-np.einsum("nc,nc->n",N,V))))
+    scalar_attempts=0
+    while factor>cfg["minimum_trial_factor"] and actual_scalar_max(factor)>cfg["actual_geometry_tolerance"]:
+        factor*=.5;scalar_attempts+=1
+    if factor<1:factor*=.98
+    while factor>cfg["minimum_trial_factor"] and actual_scalar_max(factor)>cfg["actual_geometry_tolerance"]:
+        factor*=.5;scalar_attempts+=1
+    report.update(maximum_full_finite_focal_inner_violation=float(max(0.,inner.max())),
+        maximum_full_tangent_frobenius=float(tangent.max()),
+        maximum_full_focal_quadratic_reserve=float(eta.max()),
+        full_focal_feasible_factor_before_scalar_check=float(focal_factor),
+        actual_affine_scalar_backtracks=scalar_attempts,
+        actual_affine_scalar_violation_at_returned_factor=actual_scalar_max(factor),
+        full_linear_geometry_and_trust_factor=float(factor),
+        maximum_full_linear_geometry_violation=float(max(0.,gs.max())),
+        exact_actual_physical_increment_used=True,
+        focal_only_is_not_a_whole_surface_reach_certificate=True)
+    return report,ms,gs
+
+def metadata(data):
+    if isinstance(data,dict):
+        data.update(actual_finite_focal_quadratic_reserve=True,
+            nonlinear_cap_and_waist_parameters_frozen=True,
+            frozen_true_positive_cap_parameter_count=4,
+            frozen_true_closed_waist_parameter_count=2,
+            free_positive_cap_parameter_count=0,free_closed_waist_parameter_count=0,
+            old_polar_kernel_audit_not_repeated=True,
+            actual_focal_theorem="R940-a-convex-quadratic-remainder-enforces-both-finite-step-focal-inequalities-for-an-actual-surface-displacement.md")
+    return data
+
+def save(path,data):
+    if Path(path).name in ("summary.json","actual-smooth-coordinate-joint-initial.json"):
+        metadata(data)
+    return old_save(path,data)
+
+def run(cfg,root,out):
+    global RUN_OUT
+    RUN_OUT=out;out.mkdir(parents=True,exist_ok=True)
+    algebra=audit_finite_focal_algebra()
+    old_save(out/"new-finite-focal-independent-algebra-audit.json",algebra)
+    old_emit("ACTUAL_FINITE_FOCAL_ALGEBRA_AUDIT",algebra)
+    prior_path=root/cfg["retained_polar_kernel_audit_path"]
+    prior=json.loads(prior_path.read_text())
+    if not isinstance(prior,dict) or not prior:
+        raise ArithmeticError("The original accepted polar audit was not restored")
+    def retained_polar(_):
+        return dict(retained_original_polar_audit=prior,
+            original_source_blob=cfg["retained_polar_kernel_source_blob"],
+            completed_native_run=cfg["retained_polar_native_run"],
+            previous_polar_audit_repeated=False)
+    B.Model=Model;B.State=State;B.full_state=full_state
+    B.cone_direction=cone_direction;B.full_linear_check=full_linear_check
+    B.audit_new_polar_kernel=retained_polar;S.save=save
+    B.main(cfg,root,out)
+    result=json.loads((out/"summary.json").read_text())
+    metadata(result);old_save(out/"summary.json",result)
+
+if __name__=="__main__":
+    run(json.loads(Path(sys.argv[1]).read_text()),Path(sys.argv[2]),Path(sys.argv[3]))
