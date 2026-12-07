@@ -34,7 +34,7 @@ def exact_node_data(q,rows,L,selection,A,eta):
         nonlocal idx
         if idx>=len(A):raise ValueError("missing physical center")
         diff=[Q*t-int(v) for t,v in zip(a,A[idx])]
-        if not sum(t*t for t in diff)<eta**2:raise ValueError(("exact source order or rounding",idx,A[idx],diff))
+        if any(not abs(t)<eta/2 for t in diff):raise ValueError(("exact source order or rounding",idx,A[idx],diff))
         idx+=1
     for i in range(89):
         p=qa*i/88;w=1+p*p
@@ -43,7 +43,7 @@ def exact_node_data(q,rows,L,selection,A,eta):
             x=[p*c-p**3*c3/3,p*s+p**3*s3/3,p*p*c2]
             normal=[-2*p*c/w,2*p*s/w,(1-p*p)/w]
             rec=[price.rounded(t,Q) for t in x]
-            if not sum((Q*t-int(h))**2 for t,h in zip(x,rec))<4:raise ArithmeticError("hard surface sample rounding")
+            if any(not abs(Q*t-int(h))<1 for t,h in zip(x,rec)):raise ArithmeticError(("hard surface sample rounding",i,j,x,rec))
             hx.append(rec);accept([t-n/2 for t,n in zip(x,normal)])
     nh=idx
     ids=np.unique(np.rint(np.linspace(0,len(rows)-1,nplane)).astype(int))
