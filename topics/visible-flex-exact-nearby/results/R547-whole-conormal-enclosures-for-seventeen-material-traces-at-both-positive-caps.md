@@ -81,3 +81,8 @@ The first two Fourier bounds follow by $\ell_n^{-1}\le T^{-1}+|n|^{2/3}/\lambda$
 ## Propagation on the compact flux centers
 
 The four order-ten and order-thirteen waves with the polar-corrected material momenta now have a complete central determinant in $[.006724247,.012094873]$ on either R540 medium. Adding the signed raw cap tests on the opposite trial heights gives an intermediate determinant in $[.006456320,.012392375]$. The full matching matrix also contains the two cap errors paired with the opposite body errors and the propagated product of the cap errors. [Complete signed polar tests](../notes/2026-12-07-e68bc6c3-R547-opposite-wave-pairs.md) · [Continuous central propagation](../notes/2026-12-07-e68bc6c3-R547-corrected-central-wave.md)
+
+
+## Strong conormal errors and the complete critical map
+
+For these same four incident waves the material $L^2$ error of the full conormal is below $.00260821,.00362170$ south and $.00188200,.00207145$ north, in order 10,13. A separate two-root estimate gives $\|T_{12}\|_{L^2\to L^2}<108227$, with the mean and every intermediate frequency included. The resulting simple product estimate is wider than the determinant margin. [Strong conormals](../notes/2026-12-07-e68bc6c3-R547-strong-polar-conormals.md) · [Two-root critical transfer](../notes/2026-12-07-e68bc6c3-R547-critical-l2-propagation.md)
