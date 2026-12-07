@@ -79,11 +79,11 @@ def price():
         "abs((y[0,0,0]-y[-1,0,0])-150339791332564632726461/2**128)+2e-14*(abs(y[0,0,0])+abs(y[-1,0,0]))+1e-30")
     s=change(s,"abs(ga@y[anchor,:,0])+8.747e-17",
         "abs(ga@y[anchor,:,0]-29756493648893159442542/2**128)+2e-13*(abs(ga)@abs(y[anchor,:,0]))+2.24e-20")
-    s=change(s,"[(0,.000948545),(-1,.000083153)]", "[(0,.000378239),(-1,.000038449)]")
+    s=change(s,"[(0,.000948545),(-1,.000083153)]", "[(0,.000088312),(-1,.000016163)]")
     s=change(s,"    extra+=.000011165", "    print('ACTUAL_CAP_TRACE_NORMS',*[norms(y[i,:,0]*sd) for i in (0,-1)],eta,flush=True)\\n    extra+=.000011165")
     return install_split(s)''')
     insertion="""    original=change(original,"    data=np.fromfile(area/'negative-newton-nodes.bin',dtype='<f8')", """ + repr("""    for side,(key,rows) in enumerate((('south',srows),('north',cap['rows']))):
-        for rr,(lo,hi) in zip(rows,polar):
+        for rr,(lo,hi) in zip(rows,polar[side]):
             rr[key]={'loQ128':str((lo*(1<<128))//10**24),'hiQ128':str(-((-hi*(1<<128))//10**24))}
     data=np.fromfile(area/'negative-newton-nodes.bin',dtype='<f8')""") + """)
     original=change(original,"scope['splitMeans']=True","scope['splitMeans']=False")
