@@ -1,15 +1,35 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "438: receive the three completed395 physical archives through the frozen original readers and compare their current accepted histories with the registered3,20,9-step predecessors.",
+  "purpose": "439: resume the exact H040 return105 accepted field and1135-tile current trial; independently read the completed399 H040 soft-free270 archive through the frozen reader.",
   "jobs": [
     {
-      "name": "read-three-395-held-fields-and-current-material-trials",
-      "script": "read_current_held_fields_material_searches_and_source_cursors_directly_from_their_physical_archives_4f20805d.py",
+      "name": "H040-fixed-sync-return105-from-13-accepted-steps-and-1135-tiles",
+      "script": "contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_three_395_held_fields_and_actual_material_trials_after_the_measured_restarts_4f20805d.json",
+        "{task}/parameters/contact_H040_fixed_sync_return105_resume_13_accepted_material_steps_and_1135_uniform_tiles_4f20805d.json",
         "--plan-sha256",
-        "2addae03ef804c295c7b74c62a9a0908b1870af78caa005249d32eb4eae475ce",
+        "97bff06a0316e58e62d19abbee956a60dea4f64538e699a01cb9d48e6a883960",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-H040-soft-free270-399-field-and-current-material-trials",
+      "script": "read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_actual_399_curvature_field_and_saved_material_search_4f20805d.json",
+        "--plan-sha256",
+        "d20e396264027e92e0d9b6642fcb7726375ed8be5979e89cf5524f6d3053dade",
         "--grid-dir",
         "{grid}",
         "--out",

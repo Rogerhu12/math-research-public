@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-399-field-and-current-material-trials",
+  "script": "read_H040_soft_free270_2453_accepted_field_and_current_material_tiles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_actual_399_curvature_field_and_saved_material_search_4f20805d.json",
+    "--plan-sha256",
+    "d20e396264027e92e0d9b6642fcb7726375ed8be5979e89cf5524f6d3053dade",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

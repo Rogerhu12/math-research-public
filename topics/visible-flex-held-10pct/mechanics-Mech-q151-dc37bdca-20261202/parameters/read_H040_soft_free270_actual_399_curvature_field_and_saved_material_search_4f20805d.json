@@ -1,0 +1,28 @@
+{
+  "original_entry": [
+    "scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
+    "97b83d6d0a7a65a78de6d43850209c1ed84b30b88836e4d0290c38214d5d8114"
+  ],
+  "original_plan": [
+    "parameters/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.json",
+    "e27ad2741cf068c0c3fe75c41723a58173207a8de5024f959f1e7fc1b6b4fc00"
+  ],
+  "original_job": [
+    "parameters/contact_H040_soft_free270_resume_the_current_2453_curvature_trial_after_1826_tiles_4f20805d_job.json",
+    "8c46d380e7183e7e9c48b72048d95d760a09f071f9516c8b2734ed4a42510be3"
+  ],
+  "expected_execution": [
+    47874286992,
+    146821844078,
+    "30989d6390e4c03db82c4d04f11ac9c64d2ab5f9"
+  ],
+  "archive": {
+    "run_id": 47874286992,
+    "job_id": 146821844078,
+    "source_commit": "30989d6390e4c03db82c4d04f11ac9c64d2ab5f9",
+    "archive_id": 16107627253,
+    "archive_name": "q151-extension-47874286992-1-H040-soft-free270-resume-the-measured-2453-curvature-trial-after-1826-tiles",
+    "archive_bytes": 723465,
+    "archive_sha256": "e4a3d7741c9b65d8804cfdf43e98cd1d979ba95867f6eb78c0d3a3b51b2dc02f"
+  }
+}
