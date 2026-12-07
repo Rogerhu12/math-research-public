@@ -14,10 +14,11 @@ function make(rows,m,degree,err=0n,trim=true){
 }
 function blank(t,m){return Array.from({length:t+1},()=>Array(2*m+1).fill(0n));}
 function integer(n){return make([[BigInt(n)*S]],0,0,0n);}
-function cosine(input,fees=[]){const degree=input.length-1,t=Math.max(...input.map(x=>x.length))-1,rows=blank(t,degree);let er=0n;
- for(let j=0;j<=degree;j++){for(let k=0;k<input[j].length;k++){const [c,e]=fixed(input[j][k]);if(!j){rows[k][degree]=c;er+=e;}
-  else {const v=c>>1n;rows[k][degree-j]=rows[k][degree+j]=v;er+=e+abs(c-2n*v);}}
-  if(fees[j])er+=up(top(fees[j]),1n<<24n);
+function cosine(input,fees=[],dy=0){const degree=input.length-1,t=Math.max(...input.map(x=>x.length))-1,rows=blank(t,degree);let er=0n;
+ for(let j=0;j<=degree;j++){for(let k=0;k<input[j].length;k++){const [c,e]=fixed(input[j][k]);if(!j){rows[k][degree]=c;if(dy)rows[k][degree]=0n;else er+=e;}
+  else {const v=c>>1n,z=dy===0?1n:dy===1?-BigInt(j):-BigInt(j*j);
+   rows[k][degree+j]=z*v;rows[k][degree-j]=(dy===1?-z:z)*v;er+=abs(z)*(e+abs(c-2n*v));}}
+  if(fees[j])er+=BigInt(j**dy)*up(top(fees[j]),1n<<24n);
  }return make(rows,degree,degree,er);
 }
 const coeff=(a,k,j)=>k>=0&&k<=a.t&&Math.abs(j)<=a.m?a.rows[k][j+a.m]:0n;
@@ -45,8 +46,9 @@ function product(a,b){
  for(const row of rows)for(let j=0;j<row.length;j++){let v=row[j];if(!v)continue;let c=(v+(S>>1n))>>P;er+=abs(v-c*S)?1n:0n;row[j]=c;}
  return make(rows,m,a.degree+b.degree,er);
 }
-function physicalFields(v,p,q,u,k,wi,J){
- const va=product(J,deriv(v,-1)),vaa=product(J,deriv(va,1)),pa=product(J,deriv(p,-1)),up=product(u,p);
+function physicalFields(v,p,q,u,k,wi,J,material=null){
+ const vy=material?material.vy:deriv(v,-1),va=product(J,vy),pa=product(J,material?material.py:deriv(p,-1)),up=product(u,p);
+ const vaa=material?product(J,linear(product(J,material.vyy),product(deriv(J,-1),vy),-1n)):product(J,deriv(va,1));
  const ss=linear(product(wi,linear(q,up,-1n)),integer(1),-1n),tt=linear(product(wi,linear(vaa,up)),integer(1),-1n);
  const st=product(wi,linear(pa,product(u,va),-1n)),W=linear(linear(v,v),product(wi,linear(product(p,p),product(va,va),-1n)),-1n);
  const F=linear(linear(product(ss,tt),product(st,st)),product(product(k,wi),W),-1n);
