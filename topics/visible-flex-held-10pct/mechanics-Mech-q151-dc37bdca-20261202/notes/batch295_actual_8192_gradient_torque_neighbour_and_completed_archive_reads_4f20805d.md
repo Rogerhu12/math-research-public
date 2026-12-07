@@ -1,13 +1,5 @@
 # 第295批：接实际8192源、负力矩邻点与已完成原档
 
-会话Mech-q151-4f20805d-20261202。五个作业延续原2%相邻量差和2e−5驻定门槛。
+原页 1789 B，全文 SHA-256 `a09757e769b258b5b1d770f8bae30a69243870e72f4bfe10d9f890021ebe35f7`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch295_actual_8192_gradient_torque_neighbour_and_completed_archive_reads_4f20805d.md)
 
-0.6 mm固定指距、下极自由去80°的4436/4436源块已全成，8192角规则的投影余力为2.0013935238865992e−5，尚未过门。本次复用这份原场、完整梯度和三个原4096实试步；后者只构成搜索方向，每个新试步仍用真实8192能量和梯度验收。原场内面2.129861813%应变作为未通过该驻定门的实面读保留，不能提前称为最终收敛值。
-
-0.6 mm固定指距且两极同步的真实支路已受25个控制，到120°；本次只续它自己的125°未成候选，用于核负峰的下降侧。0.6 mm自由壳45°中间空间任务的原失败来自六元返回值按五元接收；只补未使用梯度的占位，不改变原H0或已受细空间场。
-
-另两个任务只读取已完成的官方档：0.8 mm固定同步返310°的3599方向源与表面峰，以及五个已完成的瓣幅／方位小档。不重算其中已受物理场。每个普通数值文件保留原成员SHA和来源。
-
-为遵守当前树的容量上限，新启动作业仅在官方档已成、原索引完整328/328或556/556、同层小签的索引SHA/合同/计数全部吻合时，省去该完整索引的额外Git副本。小签、run.json的完整成员清单、官方ZIP、未成索引、真实进度和全部科学数值保持。该规则不改变旧归档类别。
-
-[逐文件来源、原状态与五个参数](../results/source_receipts/public_batch_295_launch_sources_4f20805d.json)。30312B的H6原场正式数值是续算强依赖，接收脚本与参数在固定提交28fe6a87c3fe7fd4fa930b45d22ff4336368c930可逐字复现，并与后续正式表一起合入。
+[第 1–13 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch295_actual_8192_gradient_torque_neighbour_and_completed_archive_reads_4f20805d.md#L1-L13) · 1789 B · SHA-256 `a09757e769b258b5b1d770f8bae30a69243870e72f4bfe10d9f890021ebe35f7`

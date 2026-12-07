@@ -1,13 +1,5 @@
 # 第263批：原握持档与45°薄侧上翼
 
-会话：Mech-q151-4f20805d-20261202。
+原页 1745 B，全文 SHA-256 `7d50036c36f2a8ac962f28616fe2869a641f56a7efc4cb271b56808838aa9022`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch263_actual_saved_hand_paths_and_45_degree_upper_flank_4f20805d.md)
 
-本批两项作业均只读取已结束的原第244批官方档案。0.2 mm软指同步、0.6 mm软指同步、0.8 mm固定指距且下极自由三条原作业已保存数组，但数值步骤及发布步骤未成功完成。本批按各自原注册、原作业参数、原入口和当前实际档案逐案读取：已接受点、真实末角、原前驱、当前迭代、原停止原因、手力/力矩/应变和首返状态。未读取前不填写完成数量，不由计时或档案大小推断结果；只在真实145个点均在时标记首返完成。三个模型的指距和下极控制、壳方向数及指簧数分别保留。
-
-45°、M11、薄侧0.99倍折点厚度的上翼续算，原物理步骤于10:02:44 UTC结束，官方数组档案于10:03:38保存，发布步骤失败。本次恢复同一原负中场和已核低幅翼，沿原第021截面的G3第230/328块前缀，读取实际高幅翼及其两源反力、应变和前驱。只有实际报告与完整两源支持时才给出高幅翼值。本批不重算天然矩阵、截面或材料源。
-
-两件报告整理将第11节的部分重复过程移到原专题表，已保存的全部数值与来源保留；前10节、11.7和21个原图引用逐字保持。REPORT缩至95253字节，方便后续直接加入实际收件。主库存仍是385个已正式接收的工况—控制点，此处不预增。
-
-原作业、档案ID、字节数、SHA-256与新稳定参数均列在本批来源；最新两仓实际pull沿用已核第63轮09:46:27及09:46:30 UTC，第64轮已单次请求、尚待真实回执。
-
-[本批来源](../results/source_receipts/public_batch_263_sources_4f20805d.json)
+[第 1–13 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch263_actual_saved_hand_paths_and_45_degree_upper_flank_4f20805d.md#L1-L13) · 1745 B · SHA-256 `7d50036c36f2a8ac962f28616fe2869a641f56a7efc4cb271b56808838aa9022`

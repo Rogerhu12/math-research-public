@@ -1,8 +1,5 @@
 # 80°细指垫K16结果原文
 
-本会话REPORT第11.2原段逐字保留，未改数字与未过项。原提交：733bacb48dd29aa30f86e9306f07f28118e7c3a2；原段SHA256：03d59b2422e35faddc701ad896f6819b915d9241ba88a41d6ae5ee5b64ee8911。
+原页 1180 B，全文 SHA-256 `63cb6591d2e412d61f1554d4c88d97dd2c47e4c29b675232deb66ea413fd16df`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_80_K16_HISTORY_before_batch39_4f20805d.md)
 
-80°的接触积分48×1536→96×3072以及同细网罚刚度128→256 N/mm³，力、壳能、应变和指下内移的原相邻检查已通过；面积、压力分布与接触丧失范围仍各保留限制。[原轴结果](notes/HAND_80_K12_HISTORY_before_batch36_4f20805d.md)
-
-随后在原细指网/kp256上实际从K12升至K16，新增204允许方向；完整825维余力1.96224e−8，本级最小特征值+0.00137742。每指张合力9.433301 N、矩0.14909334 N·m，邻差0.8001%/0.9940%；外/内面绝对峰差1.3552%/0.4893%、指下内移1.153953 mm差0.3902%、二维幅差0.2067%，这些本K轴物量已过。膜能0.00204934 J差21.6555%、膜峰0.000946529差2.5646%仍未过，只续实际K20。覆盖面积2.121615 mm²/指在K轴差0.5944%虽过，不能代替原罚轴43.13%失败；源积分两轴与两面读峰轴在新场均过。[实际K16与每量门](results/contact_F15_80deg_K12_K16_received_4f20805d.json)
-
+[第 1–8 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_80_K16_HISTORY_before_batch39_4f20805d.md#L1-L8) · 1180 B · SHA-256 `63cb6591d2e412d61f1554d4c88d97dd2c47e4c29b675232deb66ea413fd16df`

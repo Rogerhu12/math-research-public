@@ -1,6 +1,5 @@
 # 30°手持K16原段
 
-原文来自 7167d91192484a2ec8dafd3889e4912dfa00da8f，864 字节，SHA-256 2f1c345bd2a7af5744f79bfe3553020b49b01602e4ae36aec179b1e803b7e744。保留当时数值及未决状态；当前实际后继见REPORT11.2。原相对链接按工程目录解释。
+原页 1142 B，全文 SHA-256 `d09cafeeebe352a84644b1d19c1bbd0a7ec7b4ef9cc818706281ae677e21af0a`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_30_K16_HISTORY_before_batch35_4f20805d.md)
 
-30°去、返程已各由原真实K12父进入K16，保留全部621方向并加204个方向，最终余力分别4.828e−6、2.888e−6，源积分与独立两面读峰均过。去程Π=0.01260315 J（膜0.00523228、弯0.00724191）、力矩0.1301093 N·m、每指5.221735 N、二维瓣幅比1.299090；矩/手力与K12分别差6.42%/12.56%，仍未过空间门。返程矩0.05765866 N·m、每指3.35434 N已相近，但Π仍差2.153%、膜/弯差3.535%/4.301%，最大膜及两面峰差8.475%/3.041%/3.573%。返程825维谱本级为正；去程活动接触切换使原谱判断未决，不能只取正的活动侧特征值宣布稳定。两态分别继续实际K20，未重置到另一低能分支。[去程](results/contact_F15_30deg_increasing_K12_K16_received_4f20805d.json) · [返程](results/contact_F15_30deg_decreasing_K12_K16_received_4f20805d.json)
-
+[第 1–6 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_30_K16_HISTORY_before_batch35_4f20805d.md#L1-L6) · 1142 B · SHA-256 `d09cafeeebe352a84644b1d19c1bbd0a7ec7b4ef9cc818706281ae677e21af0a`

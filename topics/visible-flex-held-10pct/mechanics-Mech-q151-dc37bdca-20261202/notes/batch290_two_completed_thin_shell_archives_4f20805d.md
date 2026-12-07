@@ -1,7 +1,5 @@
 # 第290批两份原档读取
 
-第289批六项入口已由提交58d2506355eabdf61d6a492262601e5396ac098e启动，运行47674598249。本次先收两份已经完成物理步骤和官方归档的原件：#272的30°、K81/M13局部折点与自身自然矩阵，以及#253的90°、M15同厚连接井鞍。两项均只读原场、原源与原停止状态，不重新积分或求平衡。实际驻点、完整源和相邻2%比较分别按小输出核验；第7步成功不代替逐量通过。
+原页 1326 B，全文 SHA-256 `596fb2dae26a6f6acc50fe1bedf940109e2abfc0d4b940b197773c2edd5758b7`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch290_two_completed_thin_shell_archives_4f20805d.md)
 
-30°原档15996054168、3393860712字节、SHA-256 5a1d8a8b5581b9501cb9498440b65080cd6ac4ea9113cd13d10a9290711be6e0；其第7步16:14:09 UTC、第10步16:15:51成功，第12步16:16:23写回失败。原自然矩阵若确实完整可直接复用到后续同厚井鞍，未完整时只报告实际游标。90°原档15995058884、3686529608字节、SHA-256 f492bc5ab983c0d4d8be76c1127ce9dda833555f5c8b6645f20ab78a83ee909f。原M13同厚净垒5.87552447544e−11 J仅作为相邻基准，不预先填入M15结果。
-
-[完整入口和逐文件身份](../results/source_receipts/public_batch_290_launch_sources_4f20805d.json)。完整参数各自列原运行、实际归档及读取校验，不把大数组放进主树。已准备的正式数表及报告随后随工程数据提交合入，本次仍保持原REPORT、RUN_LOG与REPRODUCE。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch290_two_completed_thin_shell_archives_4f20805d.md#L1-L7) · 1326 B · SHA-256 `596fb2dae26a6f6acc50fe1bedf940109e2abfc0d4b940b197773c2edd5758b7`

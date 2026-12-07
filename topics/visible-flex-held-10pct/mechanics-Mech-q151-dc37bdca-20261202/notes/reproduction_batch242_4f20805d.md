@@ -1,11 +1,7 @@
 # 第242批：已登记历史场的入链只读核对
 
-本批不求新的壳平衡，也不改变已接受的数值。为继续提交工程结果，在实际检出上核对旧历史场重复普通文件及其所有已跟踪入链；本批只输出可审查的映射，不改任何已跟踪文件。
+原页 1444 B，全文 SHA-256 `8bc0c413154bdea6013d6f87054f6a18c83c8cc30f638067f718c3a7de9d94cd`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch242_4f20805d.md)
 
-参数逐件登记16份原 `run.json`、132项场成员的来源与哈希。两份大于100000字节的原件只使用原清单、Git对象与文件大小，不读取正文。其余原件只整件读取并核长度、SHA-256与Git blob。扫描项目Git树的全部已跟踪链接，保留每项原mode/OID；后续如实施别名，所有新别名和旧入链都直接指向保留的普通原件。
+[第 1–11 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch242_4f20805d.md#L1-L11) · 1444 B · SHA-256 `8bc0c413154bdea6013d6f87054f6a18c83c8cc30f638067f718c3a7de9d94cd`
 
-每个对象组完整进入结果或完整留出，结果整件不超过27000字节。输出的 `applied_bytes` 固定为0；列出的潜在节省不计作已释放空间。后续提交还须核验当前HEAD、受影响原项与新入链，并重新计算工程目录大小。
-
-复现入口为 `scripts/inspect_existing_path_object_aliases_4f20805d.py --base <工程目录> --out <临时输出目录>`。固定参数、源文件哈希与本批提交的确切绑定见 `results/source_receipts/public_batch_242_sources_4f20805d.json`；Actions入口仍为本目录的 `parameters/extension_jobs_4f20805d.json`。
-
-手持及瓣幅求解继续使用已登记运行，本批没有重算任何已接受场，也不增加未实测的收敛结论。
+`scripts/inspect_existing_path_object_aliases_4f20805d.py --base <工程目录> --out <临时输出目录>`

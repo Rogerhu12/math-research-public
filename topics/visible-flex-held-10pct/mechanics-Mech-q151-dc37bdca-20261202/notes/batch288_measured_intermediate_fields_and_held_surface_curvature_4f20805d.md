@@ -1,7 +1,5 @@
 # 第288批：原中间层与局部曲率峰
 
-会话Mech-q151-4f20805d-20261202。H040/30 i3与H080/30 i0两个实际3009场的六主量双源、相邻空间均通过；中面峰相邻差分别.00134940%和.00591672%。H010/30 i4与i5的实际3045场已双源驻定，但原空间各仍3/6通过，故只补这两个3009中间场。[逐量实测及来源](held_and_free_shell_measurement_tables_4f20805d.md)
+原页 1097 B，全文 SHA-256 `56b930a575c2535d9dddc9067110379816a0817a05d5bef5bfec0f3e8cb91985`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch288_measured_intermediate_fields_and_held_surface_curvature_4f20805d.md)
 
-四项只读原档，分别收回H060软指自由115°/120°、H010/90原三场、H020/30两个中间场及90°第二正厚度井鞍；第7步成功与每场驻定分开判断。另一个物理接续仅补H040固定同步返105°两面实峰的六曲率方向，并对原/新场各核独立源。所有已受节点、整圈、自然矩阵和源数组直接沿用，不增加全曲线或全圈的额外门槛。
-
-报告原60820字节前段、11.7起4754字节尾段及22张图引用保持；细化握持主路径仍570点。原2%逐量门、材料、几何、壳模型与目录范围不变。[完整原件及参数入口](../results/source_receipts/public_batch_288_sources_4f20805d.json)
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch288_measured_intermediate_fields_and_held_surface_curvature_4f20805d.md#L1-L7) · 1097 B · SHA-256 `56b930a575c2535d9dddc9067110379816a0817a05d5bef5bfec0f3e8cb91985`

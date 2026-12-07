@@ -1,9 +1,7 @@
 # 批次213a：退役的部分方位历程图归档
 
-本批不发起计算。36张旧PNG来自12个尚未画满控制路径的较早结果，共4264758字节；每张均已由后来的完整历程图取代，原CSV、逐场结果、生成脚本及当前完整图保留。源固定为213提交d1561ae68ae768e01f457bf2451ac2891250cc75，各图原路径、Git对象、字节、SHA256和不可变直图链接登记在 `results/source_receipts/archived_superseded_partial_sweep_plots_4f20805d.json`。
+原页 1592 B，全文 SHA-256 `592a3f7689ce26c639ef0c33025cfa430e32038d6ca77e50b81121a14500af93`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch213a_capacity_4f20805d.md)
 
-按根规则不把二进制正文读入对话。这里核验的是12份已完整读取的原figures.json、12份原CSV和36个PNG的Git对象元数据；原图SHA256取自原生成登记，不声称在工具中重新散列图体。恢复器在执行端从原Git逐字恢复时检查完整字节、Git对象及SHA256。上述12条CSV的全部绘图节点已在212a按序号、角度、方向与结果SHA核过。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/reproduction_batch213a_capacity_4f20805d.md#L1-L9) · 1592 B · SHA-256 `592a3f7689ce26c639ef0c33025cfa430e32038d6ca77e50b81121a14500af93`
 
-独立同伴核到213工程树1127730b4cc3598b4e16a02f05b000d8eb37a69e：301份Markdown、5533个符号链接均无指向这36路径的入边；另12个旧图路径本身为链接，6个普通图为已有链接目标，均保留。当前H.8完整73点图的接收不在本批范围。推前以最新树再核增量。
-
-原图工作副本移出4264758字节，目录37617字节、恢复器净增554字节，合计净释放4226587字节；本说明、日志与收据另计。复现命令仍为 `python scripts/restore_archived_run_manifests_4f20805d.py`；增加的受限范围仅为三个原PNG文件名和对应旧run目录。归档图可按目录里的原提交URL直接查看。
+`python scripts/restore_archived_run_manifests_4f20805d.py`

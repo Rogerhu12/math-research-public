@@ -1,27 +1,17 @@
 # H150、0.6 mm、K17/M5、90°两个源积分平衡端点
 
-自然形、材料参数、原48×128材料环控制、576个笛卡尔系数、六个整体规范和两个谐波约束沿用原计划。源积分逐个使用原855肩跨度；粗级G3、帽16片，细级G5、帽32片，两者角向128点。满幅和零幅都从原run46931697963的真实保存场出发，没有改变参考度量、自然曲率或控制环。
+原页 3475 B，全文 SHA-256 `df168bb911f0a7da25e87ed182576c7054004c78c380ca41ae32087ab31242c6`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_SOURCE_ENDPOINTS_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_SOURCE_ENDPOINTS_4f20805d.md#L1-L4) · 421 B · SHA-256 `0508ed8c543a12446e3e603fb0d6014ebb71915868d637f7e2ef3a09c69f4d39`
 
 ## 来源
 
-| 项目 | 满幅（ordinal200） | 零幅（ordinal224） |
-|---|---|---|
-| 原父x SHA-256 | 57df18c098ee30b2013e31bc0860f21a3babd7bcecd58ae25cec353a4da1ef8c | 8f706d84bafc02694f222b264a0c79c9fdae97519cc586468b1ecff359a0a1cf |
-| 新x SHA-256 | e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9 | 1a290928d6451331132c3121158081f59a9df527784c87361b38f31baa9fa62f |
-| 新NPZ SHA-256 | 7fb09334b2b84d85e5699de0b25a314a334a1f6161663ec80193be6115a141f0 | 785ab93f07d304272248baa1738e62370af9d7db1917265cff2c48529d8f7f75 |
-| 实际G3纠正步 | 1 | 1 |
-| 数值来源 | [旧已完成单点小回执](../results/free_shell_H060_K17_full90_aligned_observed_4f20805d.json) | [原始生产结果](../results/runs/47016983500/extension-1-radial-K17-H060-zero90/output/radial_equilibrium.json) |
-
-满幅在先前本地计算完成，原16146字节大回执的SHA、恢复记录和源版本保存在小回执中；不声称丢失的本地NPZ已恢复。零幅来源run47016983500、job144012426515，生产提交cb7c0f6fa433969303214929f76c204219f79c0f，脚本 `amplitude_radial_refine_4f20805d.py` SHA a4e12b7f1db02282c60248d03c173e58d9e4b5fedd22fab4aa9bc559fa5928f4。零幅官方工件15686457641为14718字节，ZIP SHA 54c0317641857770acf1e2d74811d39bcb018627c44486abf906444dd0605f0c；04:59:09 UTC发布，普通CI提交ae8179b59ba02a72de6d3c341a860b82bf167ce1。[生产清单](https://github.com/Rogerhu12/math-research-public/blob/ae8179b59ba02a72de6d3c341a860b82bf167ce1/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47016983500/extension-1-radial-K17-H060-zero90/run.json)
+[第 5–16 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_SOURCE_ENDPOINTS_4f20805d.md#L5-L16) · 1635 B · SHA-256 `f8b6a55b470dcde2f65998cde991862d401517eba5cfe8290996ed3935d20a12`
 
 ## 已通过的范围
 
-两端在G3/G5下的投影一阶余力均低于2e−5。满幅G5总/膜/弯能为0.1669033693970388/0.001676950756110248/0.16522641864092855 J；零幅为0.04669640969926378/0.0004565917871919291/0.04623981791207185 J。各自三能量和三积分节点应变峰的最大相邻相对差为0.0064350828%与0.0100252130%，分母取细值。
-
-两端总能差G3为0.12020695967115677 J，G5为0.120206959697775 J，相邻相对差2.214367e-10。膜、弯分项差为0.001220358968918319、0.1189866007288567 J。这里只相减两个实际平衡端点，没有把内部路径补成直线，没有据此定义激活垒。root由零幅原小回执重新计算六个相邻差，并与生产清单核同新x及NPZ摘要；执行器不可用，本轮没有独立打开该NPZ。
-
-零幅G5的名义90°射线反力为+9.167770663115231 N；零幅的方位本身未定义，该离散场释放两个谐波后仍有一阶下降方向。该量不是手指力，也不是局部稳定性特征值。
+[第 17–24 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_SOURCE_ENDPOINTS_4f20805d.md#L17-L24) · 1008 B · SHA-256 `5c9d67a90d7302376d438f0c73bc842ae40aec96a16cd073813d29cc18e9cd6b`
 
 ## 正在补齐的部分
 
-`amplitude_radial_profile_4f20805d.py`只纠正201–223这23个原内部场，各态按原x/NPZ/父链恢复，复用G3几何和分块G5读取。两端引用上述已过结果。该步骤仍是K17的一条有限采样下降支路；完整校正Hessian、相邻位移空间、上升支路、连续应变峰和未采样极值的验收另列，不能以一次source积分通过代替。
+[第 25–27 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_SOURCE_ENDPOINTS_4f20805d.md#L25-L27) · 411 B · SHA-256 `bfa738bceb60002dbb41f8952ecdfa6558ce08d655566d75f93eac48e6bca4f1`

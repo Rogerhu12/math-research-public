@@ -1,9 +1,5 @@
 # 实际原生折点的源规则续算
 
-首个输入仅为30°K21真实原场：run46931697963、工件15697829547，原255样本和1020 raw数组已在run47069575178审计。中心为order177，NPZ909011daad27bed1ec560b37b5d3aaa1092d6ad310aaa20dea38a25ab04e46e9，x c4e9db04c1676ac88ae4e2b06da005d77a685d065a21bf4f7f0614b8cdc3f58f。脚本核原run、fold.json、审计、ZIP、成员与raw数组全部SHA。
+原页 1610 B，全文 SHA-256 `66b44ef621c9dd8d5152c05a7f7f745db67d3b78827e6264b44354ee9c762e14`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/NATIVE_ANGLE_SOURCE_CONTINUATION_4f20805d.md)
 
-保留原48×128/K21/M5、两材料环、C0=8.977422205948898 mm、参考白化厚度0.05 mm和六体架规范；原生中心只作一次同场能量、分项、峰、余力与反力回放，不再求原生平衡。新G3源修正从该真实场出发。可选的source-gradient预松弛使用原1e−8内层门，逐个接受场写标准检查点；原完整源H、Schur、幅反力、曲率及横截方向导数仍逐外层调用。每次预松弛之后独立核它与原完整截面的同x能量/余力是否一致。预条件器的符号不作源稳定证据。
-
-同一job的--pair-rules只在G3实回solved且原可信父门过后，使用其NPZ/真实h/C在同一新建原生网格目录转入G5。G3/G5输出分目录，共用原参考几何身份；任何一层未解都保留实际断点。未预填G5父、未重求已接受G3。rule_pair.json不把中心两个规则解出自动叫作空间收敛或两侧证书。
-
-代码保留原通用参数范围与最终门，新增输入计划可由各真实45°/60°原档独立建立；当前只排30°，不会读取或推算尚未验证的其它原场。脚本静态审阅不是运行证据；物理结果只能来自本次Actions实际输出。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/NATIVE_ANGLE_SOURCE_CONTINUATION_4f20805d.md#L1-L9) · 1610 B · SHA-256 `66b44ef621c9dd8d5152c05a7f7f745db67d3b78827e6264b44354ee9c762e14`

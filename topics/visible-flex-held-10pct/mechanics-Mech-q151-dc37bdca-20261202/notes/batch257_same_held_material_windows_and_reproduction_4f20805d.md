@@ -1,13 +1,5 @@
 # 第257批：原材料窗恢复与同场4096校正
 
-会话：Mech-q151-4f20805d-20261202。
+原页 1892 B，全文 SHA-256 `aa3a072ecada1cba4b35ba4e3055437470f985571bde5c0e7484ddbcd2ffd832`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch257_same_held_material_windows_and_reproduction_4f20805d.md)
 
-第255批的0.2 mm软指、自由极片295°校正在建立原K36材料窗时停止，尚未进行新的4096积分或接受物理步。原错误为存档screen归属与重新构造归属不同；错误文件没有逐项记录差异，不能据此断言具体是哪一个浮点量。原发布提交为1509f6a3d9cc28d0986ad0840e91e4950e02ea18，run 47626063811，job 146008298182；原failure SHA-256为bd2f6a790c484a6aa8740547c77847df31f415a1efec3a63cf948d4a934ba9ec。
-
-本批沿用同一原场、两根指簧和已存G5×4096梯度。在原72列窗构造处，先核对原screen与reference全文哈希、原x/d、载荷角、积分规则和数学归属。四个原材料窗的位置、标签、源峰与半径因子须相同；重新构造的自然度量及支撑半径须在128倍双精度机器舍入尺度内，并保存逐项实际差。通过后全部下游统一使用归档原窗系数，继续原H0/W、接触导数与4096校正。完整归属的原精确核对仍执行，驻点门2e-5和工程相邻2%门均不改变。
-
-修复只恢复同一已签基底，不添加物理方向或新边界条件，不把该任务排队当作新的驻点。原2048驻点及4096余力超门结果仍见第256批正式JSON。
-
-复现说明补入第242–256批的稳定作业入口及四个纯接收器命令；先恢复原run.json全文再作字节比较。报告11.4统一使用R=ΔU/E_iso(h)及同支dR/d ln h=−2ΔUm/E_iso(h)，已列冻结试形的结论限于该有限比较，不增加全局极小性证明任务。旧数值、前10节、完整11.7及20个图引用保持原样。
-
-[稳定校正作业](../parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d_job.json) · [本批来源](../results/source_receipts/public_batch_257_sources_4f20805d.json)
+[第 1–13 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch257_same_held_material_windows_and_reproduction_4f20805d.md#L1-L13) · 1892 B · SHA-256 `aa3a072ecada1cba4b35ba4e3055437470f985571bde5c0e7484ddbcd2ffd832`

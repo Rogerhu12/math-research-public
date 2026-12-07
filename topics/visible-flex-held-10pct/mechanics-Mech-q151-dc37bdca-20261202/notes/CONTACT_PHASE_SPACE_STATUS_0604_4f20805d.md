@@ -1,12 +1,9 @@
 # 相位试形空间状态的原文归档
 
-会话 Mech-q151-4f20805d-20261202。原文来自提交 `8bc1af93f98a4e08e2424b4a11bb7278de2fde2a` 的 REPORT 11.5；原段 UTF-8 SHA256 `7d7a6f90c481493514609cebb993b02d4a46533c4b7aa194e20d6c1a23dc3e7f`。为满足单个 Markdown 小于100KB，将原段完整保留于此，只调整链接相对层级。新的真实软件回件在正文及独立回执另记，历史失败不删除。
+原页 2080 B，全文 SHA-256 `94a55e36093e684f0bb76e8be4d2001463cee8f454d0fb1a9829ec189a2e7281`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/CONTACT_PHASE_SPACE_STATUS_0604_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/CONTACT_PHASE_SPACE_STATUS_0604_4f20805d.md#L1-L4) · 431 B · SHA-256 `7c75955243b0ed5f084e57c3aca653df696334aaa3aaf8c6faa0455e9c06ed8d`
 
 ### 11.5 相位试形空间的独立核对
 
-试函数相位间隔与加载角步分别核对。固定10°加载步，仅将试函数15°丰富到5°，0.2 mm固定、0.6 mm固定和弹性指距的三条自由端完整L1循环，力矩曲线差分别67.680%、28.465%、6.093%，均未过2%；对应膜能、应变及释放的失败仍保留。0.2 mm原整圈残能在丰富后归零，不能把粗级残留叫成锁定。2.5°原始集合的场传递误差为量级1，已拒绝，新增候选须先保留旧允许空间再实际松弛。[原数表、完整原文与来源](../notes/CONTACT_PHASE_SPACE_HISTORY_4f20805d.md) · [试形空间与加载步的区别](../notes/AMPLITUDE_PHASE_RESOLUTION_4f20805d.md)
-
-解析极片候选在共同8×256的设计矩阵为290/290满秩，新增方向在极点内圈六jet严格为零。原201与新290系数空间去六项整体控制后分别保留195、284个方向；24个小特征值仅设置预条件分母下限，未删除方向，原允许切空间包含于新空间的数值误差约2.64e−15。完整F2.5源空间的额外局部表示门仍未过，继续按解析极片增广候选作真实平衡对照。[表示及原失败](../notes/CONTACT_DENSE_FROZEN_AND_LOCAL_CAP_4f20805d.md) · [实际切空间](../notes/CONTACT_WHITENER_SUBSPACE_4f20805d.md)
-
-原F5保存30°场在原8×64上余力约4.01e−6，改用共同8×256后，旧/新空间分别约0.06711/0.05587，均超过2e−5。两者预条件坐标不同，不由∞范数数值大小判定哪一空间更好；能量变化小仍不足以称平衡。[同一实际场的一阶复核](../notes/CONTACT_DENSE_SEED_RESIDUAL_4f20805d.md)
-
+[第 5–12 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/CONTACT_PHASE_SPACE_STATUS_0604_4f20805d.md#L5-L12) · 1649 B · SHA-256 `09cc2f8f80208a0bc8746316d4b77f677ccbf22dc19d713dac333d98904fa2be`

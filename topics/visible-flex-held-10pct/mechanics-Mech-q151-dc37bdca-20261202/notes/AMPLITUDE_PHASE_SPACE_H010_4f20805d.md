@@ -1,9 +1,7 @@
 # H150 0.1 mm 在 5° 方位的角空间核对
 
-原 48×128 的 15° 快照、M5、K17 方位去程在 5° 仅控正交谐波，幅值自由。原场在 96×256 上总能为 3.97952084545×10⁻⁵ J，膜能为 1.94353639235×10⁻⁵ J，弯曲能为 2.03598445310×10⁻⁵ J，投影余力为 1.41011251806×10⁻⁴。相同方位的指定满瓣场在原 512 角点、源跨度 G4 上为 8.10988×10⁻⁶ J。两次积分不同，能量比为 4.90701。该截面比相同厚度 10° 的 1.77855 倍差距更大。原始输入来自步骤 1，前态为同一去程的自然态。[两厚度实际比较](AMPLITUDE_TWO_THICKNESS_COMPETITORS_4f20805d.md)
+原页 2675 B，全文 SHA-256 `5a0c6254e7f7e89d9529cd4651a2192bdfe6860702a3c23628611577c34fa070`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_PHASE_SPACE_H010_4f20805d.md)
 
-保持 K、M、48×128 材料环、厚度、几何比例、求积规则和 5° 加载点不变，第一项核对将 15° 快照加密为 7.5°。原 11 个非零相位在新 23 个候选相位中全部保留。程序按原始生成元的三角正交化系数构造精确线性映射，验证每个旧规范和幅值约束、完整旧场六个 jet、各归一富集的独立采样以及力的伴随。M5→M7 是另一控制变量；它在固定径向 K 增加 12K 个普通球谐坐标。两个改变在不同计算中单独测量。[既有受控小网格比较](AMPLITUDE_PHASE_RESOLUTION_4f20805d.md)
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_PHASE_SPACE_H010_4f20805d.md#L1-L9) · 2675 B · SHA-256 `5a0c6254e7f7e89d9529cd4651a2192bdfe6860702a3c23628611577c34fa070`
 
-新的相位富集依然没有 5° 本身的快照。程序在相同 G3 和 G5、两肩两帽上直接积分原解析相位族，极区标记保留材料坐标，并检验原 48 环的 C、S、配准及正面积。仅当同一控制下的真实见证在两级上均低于已松弛场且超过两级能差时，记录这个有限的低能竞争者。它不独立确立全局极小。若将来从 7.5° 再加精确 5°，需要保留原 7.5° 全部快照；直接换成均匀 5° 会丢失部分旧生成元。
-
-参数文件 `parameters/amplitude_branch_source_H010_phase5_4f20805d.json`冻结实际原始 NPZ 与整份运行回执。先用 `amplitude_branch_source_levels_4f20805d.py` 在原 15° 快照上获得同一截面的真实相邻 K 结果。标准接续要求 K、源积分、C、扭矩及 S 反力均通过门限，再用 `amplitude_source_phase_space_4f20805d.py --producer RUN/ATTEMPT/CASE/ARTIFACT/SHA --K K --axis phase_snapshots` 接入。为先辨别已知的相位富集缺口，可用空间入口先做单个 K41/F15 的源规则驻点，再用角空间入口的 `--parent-scope single-K-diagnostic` 在同 K 比 F7.5；结果保留 `parent_adjacent_K_qualified=false` 和 `angular_comparison_conditional_on_K=true`，后续 K49 仍须单独验证。两个脚本均须指定相同的 `--plan`、`--plan-sha` 及常规缓存与输出参数。此说明尚无上述新高阶场的运行结果。
+`amplitude_source_phase_space_4f20805d.py --producer RUN/ATTEMPT/CASE/ARTIFACT/SHA --K K --axis phase_snapshots`

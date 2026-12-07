@@ -1,19 +1,13 @@
 # 第276批：实际第三材料层与局部面峰
 
-会话Mech-q151-4f20805d-20261202。沿用原模型、2%相邻门及原驻点门。
+原页 1785 B，全文 SHA-256 `723f65f5f151fed0492f588d5d0acaeb6b52501cce236b92c8a6772da867996d`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch276_actual_three_level_endpoint_and_remaining_local_surface_error_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch276_actual_three_level_endpoint_and_remaining_local_surface_error_4f20805d.md#L1-L4) · 137 B · SHA-256 `2bcc1b4e6a9bbe3a9b2b2d3cbe08b332e10a786f6d9aab0306996d57e63e291d`
 
 ## 已完成的接收
 
-- .6 mm、30°满幅的3009→3045主六量，在G3、G5相邻空间及两源均6/6通过；真实校正一次。中面应变原2985→3009差2.81317%，新相邻差.00871154%。
-- .8 mm固定指距、两极同步返310°的3596方向实际场，指力与三矩相邻差均<.11%；中、外、内面峰仍分别差3.75527%、19.82055%、15.38944%。外压与内拉峰落在同一实际肩点，按此点补一个半径减半的3方向窗口。
-- 30°K81/M11、厚.00365 mm的原井与鞍已实际接成。原任务写外层状态发生KeyError，已保存的accepted_root完整。净垒3.07780765556×10⁻¹⁰ J；两源相符，较M9仍差30.4091%，保留未收敛标记。
-
-正式接收器逐一读取完整小原件及对应不可变提交；每个原数绑定实际源、状态、参数与大数组哈希。REPORT第1–10节、11.7历史段和22图均保持原样。
+[第 5–12 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch276_actual_three_level_endpoint_and_remaining_local_surface_error_4f20805d.md#L5-L12) · 899 B · SHA-256 `e825d61e96517d15a08dd14dd6aa6021f50a74615288f7d25d1d27b952d89803`
 
 ## 三项必要任务
 
-1. 在.8 mm返310°同一真实末场，从3596增至3599允许方向；保留原G5/2048与96×512面搜索，重新搜索新场三层峰并分别比较各手力与矩。
-2. 重发第275批已成功数值读取但因200MB目录门被阻止提交的四握持纯读。原输出ZIP15987159080已完整保存；没有重复四条物理计算。
-3. 只读.1 mm、30°低井4035坐标的原末场、当前G3和真实PCG历史。只有G3原报告含两个天然HVP见证，G5-even未另测该项，不虚构缺省值。
-
-第275批实际提交及运行已补入RUN_LOG，复现入口、两个接收器的显式输出参数和另两个标准输出接口已按脚本实际入口写入REPRODUCE。已受理与未通过量继续分列。
+[第 13–19 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch276_actual_three_level_endpoint_and_remaining_local_surface_error_4f20805d.md#L13-L19) · 749 B · SHA-256 `c6993705797ab4239158f0300b92ca449bab2b786eed5f7c90e4f024f6e80116`

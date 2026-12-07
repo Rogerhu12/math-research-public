@@ -1,7 +1,5 @@
 # 第299批：两个原握持控制峰的相邻空间
 
-会话 Mech-q151-4f20805d-20261202。0.4 mm固定指距、下极自由去75°的M12场，在同96×512面网上内面峰仍与M8差3.477771%，而自己的48→96读网仅差.314042%。本批沿真实负肩内面拉峰加入三个物理方向，复用原场、原自然矩阵及原G5/512梯度，重搜两面的张压峰。
+原页 981 B，全文 SHA-256 `05eb7bd00f0766644f8c8dd7a14e4fe318e16895e15186fa7fa68fba77d13d2d`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch299_two_remaining_held_peak_controls_4f20805d.md)
 
-0.8 mm软指、两极同步去90°使用该握法自己已受的639场、两簧位移和完整G5梯度。它在原145点圈中同时控制手力和外／内面峰。本批在实接触压力与未覆盖的实面峰处增加6至12个方向，核同一控制的载荷、幅值、能量、应变和真实余力。另一握法的细场不替代本案；105°中面峰、110°矩峰仍按各自角度读。
-
-两案均沿原Koiter模型、原手持边界和2%门槛，不重算整圈。见[全部来源、参数和所补工程量](../results/source_receipts/public_batch_299_launch_sources_4f20805d.json)。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch299_two_remaining_held_peak_controls_4f20805d.md#L1-L7) · 981 B · SHA-256 `05eb7bd00f0766644f8c8dd7a14e4fe318e16895e15186fa7fa68fba77d13d2d`

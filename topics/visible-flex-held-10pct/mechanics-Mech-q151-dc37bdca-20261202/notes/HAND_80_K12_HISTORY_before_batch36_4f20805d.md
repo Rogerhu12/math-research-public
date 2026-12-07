@@ -1,6 +1,5 @@
 # 80°原K12细指垫与罚参数轴原记录
 
-原提交 de1d6d1526a4f27b40cc68d4e1613f3d081e7c24；原文826字节，SHA-256 f465cbbd648d7ffe12bb69d9c458ad8e1ff06a6b6de6d911112b2e717ac07516。保留原已过轴和未过面积范围；原相对路径按本工程目录解释。
+原页 1105 B，全文 SHA-256 `caa1474958c338502d56b5525df698078c7e28b32b3345c3e803ab28f688890e`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_80_K12_HISTORY_before_batch36_4f20805d.md)
 
-80°的接触积分48×1536→96×3072已通过；随后在同细网实际将罚刚度128→256 N/mm³重新驻定，余力2.50027e−6、621维切线本级正定。新矩0.15057535 N·m、每指张合力9.50877598 N，邻级差0.279%/0.204%；总势0.155942013 J、膜0.001605545 J、弯0.154113710 J，膜能及两面峰也过2%。压力法向合量9.59685063 N与张合力分开；相对最佳等距族内移1.158456 mm，邻差1.163%。接触面积3.054759→2.134225 mm²/指仍差43.13%，面积、压力分布和接触丧失区间未验收；趋零的罚能和数值穿入仅列诊断，不强求以其自身为分母的2%。本点力、壳能、应变、内移的罚参数轴通过，位移空间与整圈仍开。[两实际罚参数平衡及逐量](results/contact_F15_outgoing80_kp128_kp256_received_4f20805d.json)
-
+[第 1–6 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_80_K12_HISTORY_before_batch36_4f20805d.md#L1-L6) · 1105 B · SHA-256 `caa1474958c338502d56b5525df698078c7e28b32b3345c3e803ab28f688890e`

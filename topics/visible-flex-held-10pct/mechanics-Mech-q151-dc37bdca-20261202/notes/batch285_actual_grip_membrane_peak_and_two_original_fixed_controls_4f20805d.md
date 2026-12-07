@@ -1,9 +1,5 @@
 # 第285批：按尚未通过的实际量补算
 
-会话Mech-q151-4f20805d-20261202。此批接收0.8 mm固定指距、自由端去50°的1866允许方向场，以及0.2 mm、45°满瓣幅实际第81步场。数值来自各自已结束的原作业和官方档案；不把工作流成功等同于逐量2%通过。
+原页 1445 B，全文 SHA-256 `f19c39a748559ce39f00eb47f81e2781358f5b845b4b1bf0377b2fe12c0eaf8c`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch285_actual_grip_membrane_peak_and_two_original_fixed_controls_4f20805d.md)
 
-前一场的手力、上极及合矩、膜弯能、两表面绝峰的相邻空间比较通过，中面绝峰仍差3.02684%；该场还没有独立积分轴结果。后一场六主量双源全部通过，空间中面峰仍差8.18358%；相位反力、力矩和近零S的原差继续保留。[实际逐量数表](held_and_free_shell_measurement_tables_4f20805d.md) · [全部来源与入口](../results/source_receipts/public_batch_285_sources_4f20805d.json)
-
-本批三个任务只针对既有必要量：H080去50°真实膜峰三个更窄方向与原／新两场源比较，H020/45满幅i0的3009中间层，以及H020/30谷邻i11的3009中间层。两个定幅任务的已接受3045场只作比较，不重算已受半幅、零幅或整曲线。局部独立场不增加570个5°主路径库存。
-
-报告60820字节原段、11.7起4754字节尾段与22处图片引用保持。工程目录容量按主分支实际树差计量，保留已有完全相同副本的原文位置和恢复校验，不改物理归档或未完成积分块。仍用原2%相邻量标准，不引入新的全圈、全曲线、全局最优或连续证明门。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch285_actual_grip_membrane_peak_and_two_original_fixed_controls_4f20805d.md#L1-L9) · 1445 B · SHA-256 `f19c39a748559ce39f00eb47f81e2781358f5b845b4b1bf0377b2fe12c0eaf8c`

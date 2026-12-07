@@ -1,7 +1,5 @@
 # 第282批：已测中间场与握持源恢复
 
-H010零方位i8的3009→3045六个主量通过2%，保留原2985→3009四项超差及近零辅助S差。H010/45满幅与i4的实际第81步驻定已收，空间主量9/12；只为这两个控制补中间离散。
+原页 810 B，全文 SHA-256 `cdbd7d1ede07ea42101da988fc0df297e44ecfd639cd60e3c01b952b5936093f`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch282_measured_intermediate_fields_and_exact_grip_source_recovery_4f20805d.md)
 
-两项纯读接收已经完成但受目录容量影响而未写回的H060软同步半角步和H020/90原计算。三处恢复修正分别为H2/60模块名冲突、H2返295°明确缺失的诊断JSONL、H4返105°旧压力窗的原签参数；三者均保持原物理场、材料与驻定/2%门。旧工作流的真实失败记录及原因并列保存，未把基础设施或入口失败解释成壳体失稳。
-
-本批还改正已完成的60° M9减薄邻侧的过期缺口文字。原报告60820字节前段、4754字节尾段与22图保持。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch282_measured_intermediate_fields_and_exact_grip_source_recovery_4f20805d.md#L1-L7) · 810 B · SHA-256 `cdbd7d1ede07ea42101da988fc0df297e44ecfd639cd60e3c01b952b5936093f`

@@ -1,13 +1,11 @@
 # 两个手持 30° 源积分父场的角向继续计算
 
-运行 47049154422 使用 H150、0.6 mm、固定指距与自由下极片。两条 F15 路径在各自真正的 G3→G5 源径向规则上驻定。径向再平衡后的加载力矩为增角 0.13846239911603828 N·m、减角 0.05759113502122949 N·m。两场在 G5×256 上的完整 621 维活动侧谱均为正。两条路径的 48×128→48×256 同场独立读数都只有 equator/exterior_max 没过原区域门，增角差 2.189737%、减角差 2.234166%。此时不能接受区域应变的角向收敛，单角两态亦不足以判断物理滞回。
+原页 2016 B，全文 SHA-256 `554701c6ae257c2c4c0cbfa8eb72f13c4f483397033b16e824b2b13228f7f02a`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/CONTACT_F15_SOURCE_ANGULAR_4f20805d.md)
 
-`parameters/contact_F15_source_angular_4f20805d.json` 记录两条工件、官方签收和实际 G5 端点。运行器就地核对归档、摘要、详细数据、NPZ 各数组、系数场、上极片约束和 621 列允许坐标的身份。`results/contact_F15_source_30deg_received_4f20805d.json` 从签收对应的小 summary.json 提取实际量，差矩取增角减减角。两份完整 result.json 仅在 CI/终端内读。
+[第 1–13 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/CONTACT_F15_SOURCE_ANGULAR_4f20805d.md#L1-L13) · 2016 B · SHA-256 `554701c6ae257c2c4c0cbfa8eb72f13c4f483397033b16e824b2b13228f7f02a`
 
 ```bash
 python scripts/contact_F15_source_angular_4f20805d.py \
   --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT" \
   --kernel-cache-mib 6500 --tile-rings 4
 ```
-
-同一作业依次从两份 G5×256 端点进入 G5×512。原六行位姿约束、允许坐标、指垫积分 48×1536、惩罚系数 128 N/mm³ 均沿用。每个父场只新增该源规则完整 621 方向余力和必要独立区域积分。当前场通过原驻点门时，保留系数，用签收过的 48×256 数据与新 48×512 对照。若需重新驻定，使用原真实势和梯度，重求后在同一个最终场读取缺少的 256 数据；每次接受的迭代留存签名断点。程序复用此前的 G3/G5 结果与 G5×256 全谱。本批没有求 G5×512 全谱，不能将先前全谱数值标注到新积分级。结果角向核对分别列源全余力、物理量细级分母、独立全局九量和原区域门。空间、指垫、罚系数与全圈功仍为单独的验收轴。

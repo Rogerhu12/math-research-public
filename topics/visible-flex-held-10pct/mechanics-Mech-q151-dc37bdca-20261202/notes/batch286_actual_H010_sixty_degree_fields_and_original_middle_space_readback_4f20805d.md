@@ -1,7 +1,5 @@
 # 第286批：实际薄壁驻点与已完成中间场读回
 
-会话Mech-q151-4f20805d-20261202。本批接收H010、60°的i0第82步及i4第24步：六主量跨源12/12通过，原位移空间9/12通过。i0中面峰与i4膜能、中面峰仍未达到2%。i3只有完整G3与468/556块G5，保持未完成；原i2/i5/i24未新增接受状态。[逐量数表](held_and_free_shell_measurement_tables_4f20805d.md)
+原页 1063 B，全文 SHA-256 `821dce5f08648be1fb15e8a6d7d2d0cc86fd879ec91efc11c1003523e34ee758`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch286_actual_H010_sixty_degree_fields_and_original_middle_space_readback_4f20805d.md)
 
-三任务分别仅读已完成的H040/30 i3、H080/30 i0的3009场，接续H010/60 i3的剩余88块G5，以及只求H010/60 i0/i4的两个3009中间场。已受3045场只作比较，原半幅、原自然参考和完整源直接复用。不增加整曲线验收门。[全部来源、原档及入口](../results/source_receipts/public_batch_286_sources_4f20805d.json)
-
-R73已实际同步两个main，README未变。原报告60820字节前段、11.7起4754字节尾段和22图保留。接收器输出本身不增加物理解；任务发布不代表相邻量通过。仍按各物理量分别报告源积分、位移空间和控制步长的原2%结果。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch286_actual_H010_sixty_degree_fields_and_original_middle_space_readback_4f20805d.md#L1-L7) · 1063 B · SHA-256 `821dce5f08648be1fb15e8a6d7d2d0cc86fd879ec91efc11c1003523e34ee758`

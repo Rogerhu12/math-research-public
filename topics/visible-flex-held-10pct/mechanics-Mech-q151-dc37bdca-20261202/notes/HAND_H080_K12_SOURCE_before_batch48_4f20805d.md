@@ -1,8 +1,5 @@
 # 0.8 mm软指代表点原K12源记录
 
-以下REPORT旧段逐字保留；UTF8 SHA256：c5e8e48003887ff38797d110627c93c7b04bf0bd7758a07d9f93dd7b96d8764f；原字节数：1169。
+原页 1347 B，全文 SHA-256 `097cd8a6353c0ddd18550457c242a1a146ea2aa125ef92a1e7e35f166bf86651`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_H080_K12_SOURCE_before_batch48_4f20805d.md)
 
-**0.8 mm软指自由端的真实塌幅场。** 原去270°i54与去90°i18源余力约.122，不能直接沿用原平衡；只校正i54真实场及其非零两指行程。K12/M8的623允许方向在G5下余力3.43064e−7、最低谱+.00863159；源与峰读取通过，空间尚未收敛。每指力和每指行程分别9.98748043 N、9.98748043 mm，二维幅比.11025122，总势.19084781 J，其中两指簧.09974977 J，力矩近零；表面张压包络为[−.00643709,+.00651078]。相位族基准面内移8.32832337 mm**含全局幅塌**，不是已分离的局部压痕；罚穿透.050427 mm、每指有效面积2.93819 mm²另列。后续在实际压力峰材料环扣除低阶整体变形并检查截面高谐波余量，不能把几何余量归因成纯接触压痕。[完整源回执及定义](results/contact_h080_compliant_free_270_source_received_4f20805d.json)
-
-对该同一实际场半转换指，球心差≤1.96e−14 mm、总势差打印为零、623梯度差≤4.27e−14；这允许同场壳积分复用。原i18/i54两段历史仍有真实场差，未由对称性判作同一历史。下一经向级保两独立指行程，不能重置为零。
-
+[第 1–8 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_H080_K12_SOURCE_before_batch48_4f20805d.md#L1-L8) · 1347 B · SHA-256 `097cd8a6353c0ddd18550457c242a1a146ea2aa125ef92a1e7e35f166bf86651`

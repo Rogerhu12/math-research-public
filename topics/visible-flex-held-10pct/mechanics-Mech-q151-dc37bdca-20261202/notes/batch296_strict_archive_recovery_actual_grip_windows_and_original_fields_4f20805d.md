@@ -1,9 +1,5 @@
 # 第296批：修复原文件恢复并继续真实控制
 
-会话Mech-q151-4f20805d-20261202。294三作业的求解步骤均跳过；295在本次排程核查时也没有任何作业开始求解。原因是原普通交易回执没有pointer字段，而恢复程序统一按带pointer记录访问。b9283317c4964bc0584171a5128453122638bda0只修正该分支：无pointer的原文件必须同时通过字节数、SHA-256和Git对象校验，带pointer记录保留原检查，恢复路径范围不变。八个原请求仍用自己的实际场、参数和已有积分进度，不把此次恢复故障列成物理结果。
+原页 1455 B，全文 SHA-256 `883454bfeac6432661d5dc70c7861ea9b3c20b9b2b899a8617ba8ffcd430c093`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch296_strict_archive_recovery_actual_grip_windows_and_original_fields_4f20805d.md)
 
-新增握持任务只有两处：0.8 mm固定指距、下极自由，从已受70°和已有75°候选继续到80°，确定仍在上升的手力峰窗；0.2 mm软指下极自由295°先读原停止、当前场和源块游标，只在确实为源积分超时且有未成块时接原积分，其他状态如实报告。
-
-两个额外瓣幅读者取得已完成0.1 mm／90°及0.2 mm／45°中间空间的真实字段与相邻比较。R79只取本来已完成两仓库pull的原rules.json；不再次拉取或声称未读出的逐仓库时刻。短读者排在矩阵前部，随后为握持和原折点续算。所有原物理门槛保持。
-
-[完整参数、来源和实际重启依据](../results/source_receipts/public_batch_296_launch_sources_4f20805d.json)。正式表、报告与对应接收代码另随已验真数值一起合入。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch296_strict_archive_recovery_actual_grip_windows_and_original_fields_4f20805d.md#L1-L9) · 1455 B · SHA-256 `883454bfeac6432661d5dc70c7861ea9b3c20b9b2b899a8617ba8ffcd430c093`

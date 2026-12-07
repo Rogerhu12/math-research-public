@@ -1,17 +1,13 @@
 # D150 真实 45° 停点的零瓣幅面续算
 
-会话：`Mech-q151-4f20805d-20261202`。这是工程分析的未完成节点续算，仍用 REPORT 的几何、PA12 线弹性 Koiter 壳和原验收门槛。
+原页 2358 B，全文 SHA-256 `984a65f7468cff4ea180af770181285e04848f2c1b568cf5e1a26bc6e79922ef`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_actual_zero_face_continuation_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_actual_zero_face_continuation_4f20805d.md#L1-L4) · 208 B · SHA-256 `0253eb4e9fcd104d61378b5a842a2417e69603f500c0d2740e2d823486b02425`
 
 ## 实际输入及已有结论
 
-来源为运行 `47339909482` 的 `D150-actual-phase-history-saved-prefix-material-increment`，源提交 `b27f7b81b0448a74c07ece02aaa01c2b3c7e4842`，产物 `15855884527`，ZIP SHA256 `c1421880511b56df10b0c245a018a0451b982c765b63c267954ca961ef296cd7`。运行清单 SHA256 `6d61d42f66936e68968f837df68de95485d18f12b085f61b38a60e327a3abf31`。
-
-原去程 0–40° 的 8 个加载节点通过原两源驻定与积分门，直接保留。45° 原迭代 27 在 `G3_line_search_stalled` 停止，G3/G5 规范余力约 0.0019733867，高于 2e-5；其接近零的 C 不能直接记为合格平衡、跳变或稳定性结论。45° 原场 `d60958ab2eba6af291f5364eb542eff3f0fa1c208f28e15a1221e6adf6927090` 的 NPZ SHA256 为 `901bb939cd62c88e6affea39843cbbba7e06fabe1418583175ba7d32eebbecfb`，真实前驱仍是原 40° 节点。
+[第 5–10 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_actual_zero_face_continuation_4f20805d.md#L5-L10) · 858 B · SHA-256 `1972eac99b4e31a34be45b08a8be6d6c14c4d3dbf458f269ea9a7eef42ae3e1b`
 
 ## 继续计算的范围
 
-新入口 `scripts/amplitude_D150_outgoing45_actual_zero_face_4f20805d.py`、同名参数 JSON 和 `_job.json` 绑定每个源文件与完整依赖 SHA。它恢复原 D150 自然矩阵、两组自然坐标及 D150 自有预条件器，在原失败场上对 C=S=0 做固定面的必要修正，随后按原只规定方位的可行单边方向核对驻定。只有满足原门后才计算事件所需的实际变形截面惯性；各源分别保存完整矩阵的哈希与所需小量。
-
-H150 事件程序仅提供原修正与切线算法；三处执行绑定把输入尺寸、结果尺寸及预条件器路径/合同指向 D150。D150 预条件器使用 `D150_native/` 和目标自然合同 `e9735bc065aa517956405d9b16e96327627183f697a6c44a0958230b9a2600f8`。H150 的已接受初始场用于材料坐标来源核对，不作为 D150 的初猜或变形切线。原代码可逐字逆变换恢复；已实际导入并核对这三项绑定和全部 37 个依赖，未重积分自然矩阵，也未重求前 8 个平衡。
-
-本次提交时，新的 D150 45° 修正尚未执行，后续角度、往返滞回、步长与空间收敛尚不由本准备工作得到。完整实际父链、source/x/g、几何六 jet 与目标自然合同都在执行时继续逐项核对。
+[第 11–17 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_actual_zero_face_continuation_4f20805d.md#L11-L17) · 1292 B · SHA-256 `f26b5b1a10649e13692adf0acb9090debb5b4a400e8279004329528f3394a4c3`

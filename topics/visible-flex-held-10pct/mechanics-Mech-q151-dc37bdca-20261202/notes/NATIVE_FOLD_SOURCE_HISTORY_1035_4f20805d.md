@@ -1,16 +1,13 @@
 # 本会话原源积分中心记录（10:35 UTC 收拢）
 
-来源提交：7429659b06e8c10b99550047b168684f0589e731。下列为 REPORT 本会话中已被较高一级结果和邻接段重复覆盖的原段；数值不改，链接只改为 notes 相对位置。
+原页 1897 B，全文 SHA-256 `9fe09c32886c2e3b65201ed6aa0a9bc8c0914cefbcde39c7ba5b1f5b9fb9c5cb`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/NATIVE_FOLD_SOURCE_HISTORY_1035_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/NATIVE_FOLD_SOURCE_HISTORY_1035_4f20805d.md#L1-L4) · 260 B · SHA-256 `5f3afc90ded24252f5547df754dc88772ba7c458f57534be55f498257445e276`
 
 ## 原段 1
 
-原 UTF-8 段 SHA-256：1f6a93a97f92006f4f6e7a87d013847203148790059a0172d0fee857871065ac。
-
-90°的K25源积分折点现过G3/G5本级核对：hc=0.01874972286 mm、C/C0=0.9172943；G5余力2.92e−11、幅反力2.16e−10 N、Schur曲率3.51e−10 N/mm，固定832维截面谱最小0.0238935，六量最大径向差0.00710452%。新run47054153314的13个原网格数组完全一致，直接读原G3父，未执行身份转换或重算G3；前次零块失败保留。K25本级源积分通过与空间收敛分开，真实两侧根仍未补全。[双规则实际回执](../results/free_shell_source_fold_a90_K25_G3_G5_receipt_4f20805d.json) · [旧双根与空间限制](../notes/AMPLITUDE_FOLD_REPORT_DETAIL_4f20805d.md)
+[第 5–10 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/NATIVE_FOLD_SOURCE_HISTORY_1035_4f20805d.md#L5-L10) · 736 B · SHA-256 `d3360966ee5ffdfa8b23a24d26f9622e283617762d3950d21ba14431d2497ad5`
 
 ## 原段 2
 
-原 UTF-8 段 SHA-256：ec87967e7ebe91b58e7853c7182ae09d3051456f4280f601b09805d83852ef0c。
-
-90°高幅折点的K33/G3和G5在同一个实际x、h=0.01584740646 mm、C=8.329933189 mm处均解出中心方程；G5余力6.78e−10、幅反力3.28e−9 N、约化幅曲率2.64e−10 N/mm，完整1096维固定截面最小值0.01325585。两种源规则的中心核对已通过；K25→33同G3厚度差18.31414%，真实两侧源支也尚未补齐，因此没有改写通用空间/双侧证书。30°原生K21中心h=0.03819180921 mm及±1%原两侧保留；其新源中心h=0.03817293941 mm已过G3/G5，真正源两侧与同48环邻K仍待核。α=0°的自然A具有非负总能与零能，按特殊点单列。[90°双规则真中心](../results/fold_source_a90_K33_G3_G5_received_4f20805d.json) · [30°原生中心和双侧](../results/fold_a30_K21_native_small_received_4f20805d.json)
-
+[第 11–16 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/NATIVE_FOLD_SOURCE_HISTORY_1035_4f20805d.md#L11-L16) · 901 B · SHA-256 `114d8439eabfb8055b7ff1f600aa42fc2f50d5fb301a19054e5009f231a0423e`

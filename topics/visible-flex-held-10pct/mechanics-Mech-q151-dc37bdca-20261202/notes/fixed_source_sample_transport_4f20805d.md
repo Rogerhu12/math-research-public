@@ -1,49 +1,28 @@
 # 固定材料几何的无损缓存与真实历史续算
 
-会话：Mech-q151-4f20805d-20261202。这里只核验固定几何数组的保存、恢复和调用；没有新增壳平衡、应变、力矩、天然矩阵或稳定性谱，也没有重算任何已接受的状态。缓存续算入口已写好，本次没有为它另开纯软件 Actions 作业，也尚未以它续出新的物理状态。
+原页 6619 B，全文 SHA-256 `8b9d1b442e9e0238c8cdce9a9ebb7c5eb92e07604df5de1e39aff88aa758550c`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/fixed_source_sample_transport_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/fixed_source_sample_transport_4f20805d.md#L1-L4) · 399 B · SHA-256 `610dead4ae97c05dfadaa9a248e3e21f75727729a9da0d0f8377a01df778e4d1`
 
 ## 为什么需要这一改动
 
-完整材料 F5 字典的源积分反复使用相同的材料位置和位移基。已经完成的 [run 47289328048](https://github.com/Rogerhu12/math-research-public/actions/runs/47289328048) 中，G3、G5 完整切线各自的固定几何生成计时约为 417 秒、704 秒；每次迭代重新生成这些数组会占用实际路径续算的预算。这里保存的内容仅为原 `sample(chart,q,u,side)` 的输出：参考面六个 jets、材料坐标、球谐/经向基数组及固定附加位移列。变形系数、膜应变、弯曲变化、力、Hessian 和收敛判断都不放进缓存。
+[第 5–8 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/fixed_source_sample_transport_4f20805d.md#L5-L8) · 634 B · SHA-256 `ce93bc77c6b0befef7080a9154a578ae444490775e305fe93c4bb83517ed4c84`
 
 ## 已完成的实际数组核对
 
-输入是上述 run 的官方 artifact `15820922454`，ZIP 为 704669874 bytes，SHA-256 为 `7e1733341308a2d51dce25994866e69171c11d9fa939d6014cf892caf6fa6a5b`。其中 `native_coordinate_capture/accepted_arrays.npz` 为 270849902 bytes、SHA-256 `f2dfe348f5d2eee2ff7db0e88f335c94f85e588e2eee0430319e9412ee04fc57`；其官方说明的 SHA-256 为 `2aa70ae5694d87468b0335c6d301f8b8017430d21253ab46d7ccc3276eb8c39b`。
-
-诊断先验证所用的 49 个完整原生数组 payload，再从正、负两侧的肩部和极帽各取 16 条真实材料纬线、128 个方位、全部 39 个已归档附加列。读取切片时显式收集为 C 连续存储。运算传递检查使用实际首个 5° 状态的 K57 系数及 39 个附加系数，故不包含原全空间中的 33 个局部经向列；这个摘片检查不冒充完整 3009 维壳状态或源积分。
-
-每个块有 12073176 bytes 的数值 payload。保持全部浮点位不变，将各数值的字节按位组重排，再用 DEFLATE level 1 压缩，实测如下；末列分母为同一数组集合的普通 `np.savez` 文件。
-
-| 真实材料摘片 | 新缓存 bytes | 新缓存 / 普通 NPZ |
-| --- | ---: | ---: |
-| 正侧肩部 | 7116403 | 58.8763% |
-| 正侧极帽 | 7755370 | 64.1627% |
-| 负侧肩部 | 7116991 | 58.8812% |
-| 负侧极帽 | 7755910 | 64.1672% |
-
-四块全部通过：每个原始 dtype、shape 和 payload SHA 恢复相同；位移 jets 收缩和伴随收缩逐位相同；原 `OriginalSpans.blocks` 与缓存取样后的块构造在参考形式、法向符号、Jacobian、逆度量和权重上逐位相同。改变厚度或把原 model 浅复制后，旧缓存拒绝这个调用者；损坏一个自有缓存成员后，调用回到未改动的原采样器。所有检查是数据与运算传递检查，既没有第二次求平衡，也没有据此判定任何物理收敛轴通过。
-
-完整记录见 [fixed_sample_storage_audit_4f20805d.json](../results/fixed_sample_storage_audit_4f20805d.json)，当前文件 SHA-256 为 `7ce42f79ef085d4641cf988e6015e4ba90af82049010ecc5bee0dd6157a7fa30`；脚本和参数 SHA 均在该记录内。这里尚未测量整个 G3/G5 缓存的总容量或实际历史的加速比，不能将四个摘片的容量比例当成全任务计时结果。
+[第 9–27 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/fixed_source_sample_transport_4f20805d.md#L9-L27) · 2302 B · SHA-256 `9bef45e35b97bcfc8bc0995ffc2f7c183b7b969033199daf36edbf01504465d0`
 
 ## 物理身份和失败退路
 
-`FrozenSampleCache` 只接受准备完成的那个具体 shell。它不覆盖 `model.sample`，也不改变 model 的类；后续 `copy(model)` 仍有原类的正常采样方法。缓存键还包含固定字典身份、材料与尺寸、chart、side，以及 q/u 数组的 dtype、shape 和原始哈希。每次命中都验证完整 payload。只缓存 C 连续数组；其它内存布局沿原方法计算，避免改动数值内核所见的数组布局。
-
-缓存文件位于本次进程自建的临时目录；不接受其它进程、其它模型或下载工件中的缓存文件。写后立即完整读回，核对后才可命中；按实际压缩字节计入容量。低盘空间、写入失败、缓存损坏、未知数组布局均退回原流式采样，不用替代精度或近似数组。结束时只清理本进程自己的缓存目录。小的读写统计留在运行输出中，大缓存不提交，也不是需要永久保存的数值工件。
+[第 28–33 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/fixed_source_sample_transport_4f20805d.md#L28-L33) · 991 B · SHA-256 `61445a52cdb4b319c0651cac04dcfd00daea000cc54ef69f7ef8acf40389fb83`
 
 ## 续算入口如何保持原路径
 
-[amplitude_cached_canonical_history_resume_4f20805d.py](../scripts/amplitude_cached_canonical_history_resume_4f20805d.py) 调用原有、逐文件签名不变的 H150 或 D150 历史程序。原相位控制、材料模型、加载顺序、种子、正确器、源余力门、相邻比较和实际父状态都保持原请求。新包的参数与原参数逐项比较，只允许加上缓存执行元数据；它不能借缓存改变物理请求。
-
-第一次恢复原工件仍走原 manifest 校验。以后恢复同一缓存入口的工件时，分别验证实际 workflow 入口 SHA、`cache_driver.json`、原物理程序和参数 SHA、完整 `history_identity.json` 以及每个数值成员的签名。没有重写原生产者的 manifest，也没有把新入口伪称为旧入口。已完成点直接读回；未完成点由原正确器继续。入口要求显式提供 `--resume`，本参数包没有选择或虚构新的父工件。
-
-新的执行记录还逐一说明三个运行时包装位置：在 `prepared_model` 返回后登记固定 sampler 所有者；在 `restore` 中识别真实缓存入口的来源；在 `save_summary` 时记录读写统计。真正的受控松弛、物理源运算和验收函数不替换。缓存块构造只把原来那一次参考几何取样换为等值数组读取。
-
-本包附有 H150、0.6 mm、5° 步长的执行参数封装，原物理参数 SHA 仍为 `49510ef671aed6b9d28b7ea6bc2536d28fd287043aac6abae3bd87ccc848e2e7`。其它已在运行的厚度和角步仍各自完成或保存真实预算断点，不能因为有缓存入口就从 A 再算一遍。
+[第 34–43 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/fixed_source_sample_transport_4f20805d.md#L34-L43) · 1643 B · SHA-256 `99beed7fdf2fc12aab1d690a633d095d276f7b9509dd01146c8b1294f298c983`
 
 ## 复现
 
-在本工程目录内，用记录的官方 ZIP 做数据传递诊断：
+[第 44–56 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/fixed_source_sample_transport_4f20805d.md#L44-L56) · 650 B · SHA-256 `8d0483389d8b5b15247d60d1efce12bbfb0b749f58b6a980441d7bfa4f6d1f9b`
 
 ```bash
 python scripts/audit_fixed_sample_storage_4f20805d.py \
@@ -52,5 +31,3 @@ python scripts/audit_fixed_sample_storage_4f20805d.py \
   --out /tmp/q151-fixed-sample-storage-audit.json \
   --scratch /tmp
 ```
-
-给另一个现有历史制作执行参数时，使用 `make_cached_canonical_history_plan_4f20805d.py`，指定其原参数和原入口。生成器只写参数，不安排计算；随后在请求中引用实际已返回的父工件，再由本仓库 Actions 执行。这里没有把未完成的续算列为已收敛结果。

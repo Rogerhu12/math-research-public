@@ -1,11 +1,5 @@
 # 实际零瓣幅事件接回原方位历史
 
-当前这两个入口只备好了可执行的接续机制；没有据此新增平衡结果，也没有给尚未返回的事件填入源哈希或运行成功标记。先等实际 `H060-outgoing45-actual-zero-face-and-one-sided-KKT` 的两源结果，再决定是否使用。
+原页 2043 B，全文 SHA-256 `255071e87d949f42d2415260944ac50c9e4504be39661e32b15e471dbbbddb1a`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/zero_amplitude_actual_history_reuse_4f20805d.md)
 
-`amplitude_actual_zero_face_history_4f20805d.py` 保留原 0.6 mm、5° 历史的几何、材料、天然参考、逐点父节点、校正器和验收门槛。`amplitude_actual_zero_face_history_import_4f20805d.py` 只接受已有真实 40° 父节点所生的 45° 事件；要求其两条原源积分规则上的固定 C=S=0 与原只控方位的单边驻值检查都通过，并有同一实际场的正切线分类。原失败点、事件场、两源梯度和见证各保留独立身份；新结果显式记事件来源，旧 run 与 manifest 不改。
-
-对以后的每个原加载角，都在这个实际场上重新算控制行、全空间及保留空间的原单边 KKT。严格正的归一化径向一阶变分配合同场固定 C,S 的正二阶型，才使用相应局部分类；径向一阶变分处在原数值分辨范围时，另外要求当前固定 S 行和实际事件的固定 S 行张成同一线性空间，并复用该同场的完整正二阶型。这里的重复利用依赖于位形、天然张量、材料和积分规则不变，不是把上一角度的稳定标签直接复制过去。到任一角的原条件不再成立，就停止延伸这段公共场，并由原校正器从最近的真实父节点接续。
-
-C=S=0 时二次谐波的方位没有定义。因此这些行只记录该角度的控制方程及其实际反力，不能描述为壳沿等距族转过相应角度。脚本保持整体空间/角步长收敛未完成的标记，不从单个事件推断完整往返、滞回或松手结果。
-
-终端恢复后，两入口已实际 `py_compile`、正常导入并执行 `--help`。后续物理调用需用实际返回的 run、参数、场和梯度 SHA-256；当前没有新算例请求。
+[第 1–11 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/zero_amplitude_actual_history_reuse_4f20805d.md#L1-L11) · 2043 B · SHA-256 `255071e87d949f42d2415260944ac50c9e4504be39661e32b15e471dbbbddb1a`

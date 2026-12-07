@@ -1,7 +1,5 @@
 # 第287批：实际受持表面峰及原字段接续
 
-会话Mech-q151-4f20805d-20261202。本批正式接收H040固定同步返105°的644允许方向场，手力与各矩相邻差<.113%、中面峰差.06330%；两表面峰约1.02%、相邻差13.12%/15.45%，保留未收敛状态。H020/90零幅端两源和空间六主量均通过，近零C和S反力的旧相对失败保留；满幅只到原G3第80步。[实际读数与逐量差](held_and_free_shell_measurement_tables_4f20805d.md)
+原页 1052 B，全文 SHA-256 `d8d049d9b78f9cfc714b60648431065e1f500b4aaab4556a40f1f98375407905`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch287_actual_held_surface_peaks_and_original_material_archives_4f20805d.md)
 
-四任务中两项只读已有原档：H060三个非零角满幅，以及H020/60原3009满幅。另两项恢复H080去50°原物理模块的载入顺序后执行原窄窗/独立源，以及只续H020/90的原满幅场。已受半幅、零幅及原场不重算。[所有来源、参数与入口](../results/source_receipts/public_batch_287_sources_4f20805d.json)
-
-报告原60820字节前段、11.7起4754字节尾段和22张图引用保持。主路径细化库存仍570，局部独立场与重复纯读不重复计数。原2%逐量门及工程目录范围不变。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch287_actual_held_surface_peaks_and_original_material_archives_4f20805d.md#L1-L7) · 1052 B · SHA-256 `d8d049d9b78f9cfc714b60648431065e1f500b4aaab4556a40f1f98375407905`

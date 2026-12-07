@@ -1,7 +1,5 @@
 # 第298批：取回已完成场的实际比较
 
-会话 Mech-q151-4f20805d-20261202。本批只读取已完成原档，不重新求平衡或积分。握持读数包括0.6 mm固定／自由95°至120°窗口、0.8 mm固定／自由75°原停止，以及0.8 mm固定／同步返310°的原3599场。自由壳读数包括十六个已计算控制、0.6 mm／90°满幅、0.1 mm／45°与60°的四个中间空间场，以及刚完成的0.6 mm／45°满幅中间空间场。各自保留真实场、梯度、迭代、源积分覆盖、三项能量和三面峰，只有满足原驻定与2%相邻量检查的结果才转为已收敛。
+原页 1156 B，全文 SHA-256 `006c6277e6bd494de872e3e77c6e6fe713dd4f605caeb1a05b5f3724e9651971`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch298_completed_material_fields_and_their_measured_comparisons_4f20805d.md)
 
-R81只读取本来已经执行的两仓库pull记录，不再发送拉取请求。另一独立只读作业核对第二组267个既有归档定位副本和当前引用，并用Git元数据统计体积；未通过或有引用的条目保留。首组已依据真实完整检查移除了455个无引用定位副本，规范原件和原恢复登记保留，物理结果及验收条件未改。
-
-[全部脚本、参数、原件来源和首组实际检查](../results/source_receipts/public_batch_298_launch_sources_4f20805d.json)。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch298_completed_material_fields_and_their_measured_comparisons_4f20805d.md#L1-L7) · 1156 B · SHA-256 `006c6277e6bd494de872e3e77c6e6fe713dd4f605caeb1a05b5f3724e9651971`

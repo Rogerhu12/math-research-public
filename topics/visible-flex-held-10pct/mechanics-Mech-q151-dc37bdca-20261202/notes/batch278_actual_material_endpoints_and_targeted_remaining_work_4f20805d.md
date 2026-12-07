@@ -1,5 +1,5 @@
 # 第278批：实际材料端点与有限的后续工作
 
-沿用REPORT原几何、Koiter模型、PA12参数及2%相邻门。正式接收H150/.2 mm、45°零幅，D150/.6 mm、30°和60°两满幅第三材料层，以及H150/.1 mm、0°第8控的真实第7步与保留的未收敛项。原受理结果不重算；REPORT的60820字节前段、4754字节历史尾段与22个图引用保持。
+原页 817 B，全文 SHA-256 `ee8d457e765bdec537825eb7d47f7fd080471918d3c352eeb35525998aa4e586`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch278_actual_material_endpoints_and_targeted_remaining_work_4f20805d.md)
 
-五项作业各自绑定原实际档案与参数：两个纯读、一个原握持候选积分游标继续、原30°井鞍上的M13新增功、一个零角第8控的中间空间。它们分别对应已有的具体缺口，不增加全路径重算要求。第277批修复已由四握持纯读的真实恢复及发布成功验证。所有原输入与文件签名列在本批来源表，接受状态按各物理量逐项给出。
+[第 1–5 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch278_actual_material_endpoints_and_targeted_remaining_work_4f20805d.md#L1-L5) · 817 B · SHA-256 `ee8d457e765bdec537825eb7d47f7fd080471918d3c352eeb35525998aa4e586`

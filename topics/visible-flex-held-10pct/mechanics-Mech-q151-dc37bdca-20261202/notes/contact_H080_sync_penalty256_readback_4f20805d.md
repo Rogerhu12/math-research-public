@@ -1,42 +1,21 @@
 # 0.8 mm 固定间距、两端同步：罚刚度核对后的真实续算起点
 
-会话：`Mech-q151-4f20805d-20261202`。这是工程分析的原始场读回记录。读取发生于 2026-12-04 UTC；没有新求平衡、源积分、自然刚度或特征分解。
+原页 4136 B，全文 SHA-256 `12f84f2b1c0c7733dc0d4a50584e9a59a3d9aedadfadc7a029f2c1ff1281a1f9`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_sync_penalty256_readback_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_sync_penalty256_readback_4f20805d.md#L1-L4) · 264 B · SHA-256 `87ea252a0a7fce40a95fd6e5237d28b187aa3b9cdff49f9337dec2ae02730171`
 
 ## 来源与物理控制
 
-读取 [运行 47284809603](https://github.com/Rogerhu12/math-research-public/actions/runs/47284809603)，源提交 `00a730a1163952ec453afd8e64f145efa4cb32b7`，作业 `144878846324`，产物 `15819005998`。其 ZIP 为 147842 B、SHA-256 `e6d0766140127119bca0b806cf46c81a7c0e757151af858dadf77f60400adb5d`。完整清单、原脚本与参数哈希写在 `parameters/contact_H080_fixed_sync_return310_M12_penalty256_actual_parent_4f20805d.json`。
-
-这是 H150、h=0.8 mm 的固定指间距、上下极片同步转动工况，第一次卸载的第 82 个控制，θ=310°。使用原 K24/M12 壳空间、96×3072 接触采样、罚刚度 256，与旧状态的唯一物理参数差别是罚刚度从 128 增至 256。两个手指位移均为零；这里的 `finger_stiffness=1` 是共用记录字段，固定间距工况并未引入手指弹性能。七个整体握持约束保持原定义，极片内部仍可变形。
+[第 5–10 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_sync_penalty256_readback_4f20805d.md#L5-L10) · 945 B · SHA-256 `d104804ff3d31a5a974a40c0867dafd2e75527ce51946d116c9e2b5911526ff2`
 
 ## 实际读回与验收范围
 
-`scripts/contact_H080_sync_penalty256_terminal_4f20805d.py` 读取新源的完成态和检查点，核对两个路径的 NPZ 字节哈希一致、1815 个实际壳系数及两个零位移指变量的原始数组哈希一致。另读出实际的壳梯度、接触梯度、指反力梯度、固定间距变量和全部 1808 个允许方向中的总梯度。
-
-旧实际场的七行控制矩阵 A、完整 W 和 H0 从其原产物链读取：`15813728240` → `15809339658` → `15761737653`。这里保留全部允许方向，没有筛掉自然软模。三数组的形状分别为 7×1815、1815×1808、1815×1815；其原始 SHA-256 均与新源声明逐字相同。读回的 `W.T @ (shell_gradient + contact_gradient)` 与新源保存的完整总梯度最大绝对差为 **1.1102230246251565e-16**；这是数组一致性结果，不是新的求解误差门槛。
-
-| 原源实际量 | 数值 |
-|---|---:|
-| 两侧法向指力 N | 13.67704027218157 / 13.677040272359122 |
-| 总驱动力矩 N·m | -0.41374161005353033 |
-| 上 / 下极片力矩 N·m | -0.20289217265584716 / -0.21084943739768316 |
-| 总势能 J | 0.10460306225015738 |
-| 膜能 J | 0.011081415732551204 |
-| 弯曲能 J | 0.0931545797253135 |
-| 接触罚能 J | 0.0003670667922926598 |
-| 手指弹性能 J | 0 |
-| 真二次谐波幅值 / C0 | 1.3997597616530506 |
-| 固定相位的有符号 C / C0 | 1.1216936246711842 |
-| G5×512 完整允许方向最大余力 | 1.8733444123206309e-7 |
-| 原完整 1808 方向切线的最小特征值 | +0.004565636186025847 |
-
-实际 G3×512 和 G5×256 独立源读数亦已驻定，保留原 `2e-5` 余力门槛。原完整谱使用原符号分辨门槛 `0.0002`，此点判为 `resolved_positive`。这些只是原有限空间中这个实际平衡态的验收，不是整圈或空间极限的证明。罚刚度相邻两级的力、力矩、能量和各表面应变验收已由原源给出；不因接触面积这一诊断量变化另行重开已通过的物理量门槛。
+[第 11–33 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_sync_penalty256_readback_4f20805d.md#L11-L33) · 2009 B · SHA-256 `1dbf1251136e316899bb0f8fbe2309ac4267a36ff3a1e66e65f2f28c3129027c`
 
 ## 复现与下一步
 
-将上述四个原始 ZIP 置于同一目录并按产物号命名后，从本工程目录运行：
+[第 34–42 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_H080_sync_penalty256_readback_4f20805d.md#L34-L42) · 918 B · SHA-256 `601332184ca8489d7bdb667b4f89357732e902d1153af2b3148689f12567e388`
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python scripts/contact_H080_sync_penalty256_terminal_4f20805d.py --registry parameters/contact_H080_fixed_sync_return310_M12_penalty256_actual_parent_4f20805d.json --registry-sha256 38d74b2e5f23eb7b03d7b8e167c91be2b4f6e3d6f2a71e5f0358e724f29cc53b --archive-dir /path/to/artifact-zips --out /path/to/readback
 ```
-
-小结果是 `results/contact_H080_sync_penalty256_readback_4f20805d.json`，保留上述读回及两个独立源的各项比较；大数组不入库。入口的 `measured_parent(q, folder)` 把这个实际 kp=256 场及完整原参考交给 K24/M12→M16 的空间核对。下一层由该实际场嵌入开始，保持接触离散与罚刚度不变，不能从旧 kp=128 状态冒充同一起点；本读回本身不宣称 M16 已运行或已收敛。

@@ -1,11 +1,5 @@
 # 第291批：原握持窗口与局部材料场
 
-会话 Mech-q151-4f20805d-20261202。
+原页 1338 B，全文 SHA-256 `5f283736d55c66d0b9a316e7a046a1ec3162e1819ddc1678ce36cc3fb95c4a3f`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch291_original_held_windows_and_local_material_fields_4f20805d.md)
 
-优先接收第289批四个握持原档与第290批30°/M13、90°/M15已完成的小结果档。三个转接作业分别验证官方档字节数及SHA，将原小档写入各自日志；物理大档和已成场不重算。H040固定自由与软指同步的两个实际窗口、H020两自由握法，以及H010低幅/60°中层与H080原正幅场均按各自原档独立读取，保留实际未完成状态。
-
-局部计算从已有材料场继续：H080软指自由270°只在实际外压峰与内拉峰各补三个曲率方向；H040软指自由270°从自己的第二个2447方向场继续，并保存原线搜索各试点的材料块。H060/45°满幅及H010/90°满幅、第四控制分别补中间位移空间；H010/90°第三控制只续实际82步场尚缺的111块G5源。原余力、2%相邻差、接触模型和材料参数不变。
-
-H080/270°的3017方向正式JSON采用紧凑缩进格式，数值、键次序、字符串及数值字面量完全保留；接收器仅改变JSON输出缩进，后继参数同步记录新文件SHA。
-
-[逐文件来源与稳定作业入口](../results/source_receipts/public_batch_291_launch_sources_4f20805d.json)。未读取的原档不据作业状态先填数，局部场不计为新增全圈节点。
+[第 1–11 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch291_original_held_windows_and_local_material_fields_4f20805d.md#L1-L11) · 1338 B · SHA-256 `5f283736d55c66d0b9a316e7a046a1ec3162e1819ddc1678ce36cc3fb95c4a3f`

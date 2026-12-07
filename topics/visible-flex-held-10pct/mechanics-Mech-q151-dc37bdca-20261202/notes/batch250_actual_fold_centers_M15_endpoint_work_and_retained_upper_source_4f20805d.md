@@ -1,9 +1,5 @@
 # 第250批：两角临界厚度、90°新增方向与30°薄侧高翼
 
-本批四个任务独立于手持轨迹续算运行。30°沿自身K81材料框恢复M9两积分规则各自的真实折点形状、完整H和g，再向M11补972个材料方向；60°沿自身K65框及原仿射弦系数.16821778205495375补780个方向。它们分别先求同一旧厚度、旧幅值下的本级驻点，再沿原幅反力和消元径向切线同时为零的耦合方程求M11中心。两积分规则的原场不要求相同；新的G5段以本级实际G3为父。厚度、幅值、三能量和三应变峰分别与本角M9比较，原2%条件不变。60°仍保留已报告的原弦分辨范围，不把这一有限仿射结果称为连续壳的稳定性证明。
+原页 1810 B，全文 SHA-256 `0f4b7ea483f065c1a5fd592e7dd03faa38886c513456a4e610a221ffcb89e604`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch250_actual_fold_centers_M15_endpoint_work_and_retained_upper_source_4f20805d.md)
 
-90°在h=.00218 mm沿实际M13井和鞍加入下一对周向阶次。原5304坐标／5296定幅方向和原两源完整矩阵保留，只测新增780方向的虚功、七个旧力见证及选定方向的实际切线作用。当前输出中M15能垒保持空值；单方向响应或普通余力门不能代替在新空间重新平衡后的井鞍差。必要的新M15根将接用这一实测结果，不重复已收的M13物理源。
-
-30°减薄1%的高幅翼直接从原section021的G5场与section022已有95个G3源块继续，保原同厚、同幅、同前驱。尚未完成的G3为233块，之后才读G5。若当前原生坐标重放的D确有浮点差异，只重放原两条方向差分；已存Cartesian矩阵、力与能量不重算。高翼符号以本次实际完成的两源值填写。
-
-所有源码、参数和原状态引用列于results/source_receipts/public_batch_250_sources_4f20805d.json；REPORT没有因任务派出而改写收敛结论。H150/D150、E=1300 MPa、ν=.38和几何非线性、材料线弹性Koiter模型保持原值。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch250_actual_fold_centers_M15_endpoint_work_and_retained_upper_source_4f20805d.md#L1-L9) · 1810 B · SHA-256 `0f4b7ea483f065c1a5fd592e7dd03faa38886c513456a4e610a221ffcb89e604`

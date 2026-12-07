@@ -1,29 +1,12 @@
 # 径向积分的真实驻点修正与独立检查
 
-会话：Mech-q151-4f20805d-20261202。本页是未完成空间收敛的数值工程记录。
+原页 5329 B，全文 SHA-256 `9e549a5ae41aee91c47de2c4540b804adef78ff33a775f1c2642d72e0cd7d145`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md#L1-L4) · 147 B · SHA-256 `6b06e4afb9f690df1c9c937a8dd8d9eff543370d358c8057f5e760d17ee54f32`
 
 ## 已实际执行的均匀积分修正
 
-原H150/0.6 mm、90°、固定满瓣幅K17场来自run46931697963，源码fa0a95e4e175de96e00964c071820d20b799863f。官方artifact15645460880的SHA256为a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac。原576系数、材料环、体架和白化矩阵保持；没有重新定义幅值或逐点支撑。
-
-六项场及导数在两侧肩/帽160个同材料点的最大绝对传递差9.95e-14；原能量、幅值、体架同时复现。原系数哈希57df18c098ee30b2013e31bc0860f21a3babd7bcecd58ae25cec353a4da1ef8c。真实96×128纠正后新系数哈希e02cfdbc97752c3cdc62802c5a5ebc9ef2f46ab3fe174c2fa4fe53dbc4d3cf64，L2系数步长0.0168855，一次全步下降。
-
-| 量 | 96×128纠正后 | 同一新场192×128独立读取 |
-|---|---:|---:|
-| 总能/J | 0.166957214933 | 0.166905828662 |
-| 原坐标投影余力无穷范数 | 7.15060969e-7 | 0.002100353294 |
-| 驻点门2e-5 | 通过 | 未通过 |
-
-细级分母下总能差0.03078758%，三项能量及三项积分节点应变最大差0.1248593%；这些量通过2%不替代驻点。纠正后的幅值误差3.55e-15 mm，两步长能量导数校验误差1.90e-10。旧48×128读取新场余力约0.00804478，说明新场确实在不同积分上重新驻定，不能同时把旧、新积分都称为充分。
-
-原v1脚本和实际13KB输出保持原字节；v2只读后处理用细级绝对值为分母，保留旧对称分母为辅助。输入哈希、实际父场与新场在以下文件：
-
-- `results/free_shell_H060_K17_full90_uniform_radial_4f20805d.json`
-- `results/free_shell_H060_K17_full90_uniform_fine_denominator_4f20805d.json`
-- `scripts/amplitude_radial_equilibrium_4f20805d.py`
-- `scripts/amplitude_radial_refine_4f20805d.py`
-
-复现真实修正：
+[第 5–32 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md#L5-L32) · 2098 B · SHA-256 `82c08c660313ad09471d3c463e34170f0cca2de0d11b8bb6a7b7dfb3eab570e2`
 
 ```bash
 python scripts/amplitude_radial_equilibrium_4f20805d.py --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT" --uniform-pilot --case full90 --max-steps 14
@@ -32,26 +15,8 @@ python scripts/amplitude_radial_refine_4f20805d.py --postprocess "$Q151_OUT/radi
 
 ## 源肩分片的下一组必要纠正
 
-保留源肩855个多项式跨度、材料转换点及整个帽，主积分每段Gauss3/周向128/帽16片，独立读取Gauss5/周向128/帽32片。主求解只使用前者，后者不参与修正。固定90°满幅、固定90°零幅及只控30°方位低幅谷采用各自已保存真实父场，控制与原PathSolver类文本逐字核对。
-
-`parameters/free_shell_H060_K17_radial_source2_4f20805d.json`仅派zero90和well30两项云计算。full90由本地`--stream`逐块计算，避免约2GB常驻缓存且不派重复云任务。每次已完成更新保存NPZ和小JSON检查点；NPZ不入Git。源分片结果未返回前不增加径向通过数；即使将来径向门通过，位移空间、完整新Hessian惯性、专用峰值搜索和完整路径仍须分别核对。
+[第 33–38 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md#L33-L38) · 826 B · SHA-256 `b93c787c92185f96ce5338ad09320e550605e09c9f6b86a241a795cacd9d674e`
 
 ## 90°满幅点的源分片纠正已完成
 
-源父场、576坐标、原材料环及体架不变。主积分G3真实松弛一步，独立G5仅读取新场。两者周向均为128点；这是径向规则核对，不是同时宣称新的周向或位移空间收敛。
-
-| 量 | 源跨度G3、帽16片 | 同场G5、帽32片 |
-|---|---:|---:|
-| 总能/J | 0.16690336933046457 | 0.1669033693970388 |
-| 膜能/J | 0.0016769507560241523 | 0.001676950756110248 |
-| 弯能/J | 0.1652264185744404 | 0.16522641864092855 |
-| 原坐标投影余力无穷范数 | 3.8124572196082673e-7 | 3.80738561518712e-7 |
-| 幅值控制反力/N | 19.067531694090686 | 19.067531699466805 |
-
-三能量与三项积分节点应变的细级分母最大相对差6.435082764936788e-5，均过2%；两余力均过2e-5。积分节点膜/外/内绝对应变峰为0.0006201061279592394、0.009235469177192233、0.009297786346755772，尚不是专用峰值搜索的验收。原48×128读回新场余力约0.00582668，不能将原积分也称为充分。幅值仍为8.977422205948898 mm，S约5.94e-17 mm。C反力为能量对该广义坐标的导数，不能代替腰部接触力。
-
-实际新x的SHA256为e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9，NPZ为7fb09334b2b84d85e5699de0b25a314a334a1f6161663ec80193be6115a141f0。G5第一次被exit137中断，保留真实已纠正场后，以每块8个径向点续读，完成1110/1110块；没有再次优化该场。恢复脚本amplitude_radial_finish_4f20805d.py的SHA256为ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463。
-
-16,146字节原完整JSON的SHA256为167f10e6114f24753b23943e7b8e92c0c28f910604ac0c983202622bf1173d35。02:10 UTC左右执行器不可用后，独立检查点ad7f9d0673d8d31961a15ef9451be2b8f32534b4保全字节相同的恢复脚本，以及从实际输出重建的精简观测表free_shell_H060_K17_full90_aligned_observed_4f20805d.json；精简表不冒称与原完整JSON逐字相同。原数组不入Git，环境恢复后先核原文件再续接K21/K25。
-
-本点现在只接受上述径向平衡/积分检查。完整几何Hessian、K与M空间、加载路径及专用峰搜仍是独立余项；不能由这个点宣称0.6 mm整条路径、临界厚度或手持循环已收敛。
+[第 39–57 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md#L39-L57) · 2258 B · SHA-256 `7e8f38043f3410b52cecc608d114f1639b32afcf5021e879aa6e620734832d5c`

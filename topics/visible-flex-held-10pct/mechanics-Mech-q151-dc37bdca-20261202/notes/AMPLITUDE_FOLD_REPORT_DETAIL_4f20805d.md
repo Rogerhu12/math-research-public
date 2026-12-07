@@ -1,5 +1,5 @@
 # 原生折点与固定场两轴积分的已观测细节
 
-来源：REPORT.md，提交 b5cc831a67cd0140b54d455a6366e3f861841782。下段保留该时刻原文；实际完整脚本和各级数表见段内链接。
+原页 1180 B，全文 SHA-256 `767d59b4ea68544d79290324eb15305bccaf8c470c82ccb4fec4231cfbec42e1`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_FOLD_REPORT_DETAIL_4f20805d.md)
 
-折叠厚度尚无收敛值。90°的K21原生候选为 $h=0.02102357$ mm、$C/C_0=0.9104565$；上下1%厚度已实际检查，但相邻空间改变15.49%，原场细积分径向反力相对括区裕量仍有18.86%→8.53%，均不能验收。K25原64×128候选为0.01875479 mm，实际下侧一峰一谷差仅 $1.93715\times10^{-9}$ J，膜/弯分量约150倍抵消，须直接核对总差。原两场独立384×512积分的总差为 $1.87096\times10^{-9}$ J；径向相邻差0.09546%、角向相邻差约 $1.72\times10^{-9}\%$，两轴通过。它仍未重新求独立积分驻点或完成位移空间收敛，上侧15点另续算。[两轴实算与细级分母](AMPLITUDE_K25_PAIR_QUADRATURE_V2_4f20805d.md)。[各级原文和来源](AMPLITUDE_FOLD_LEVEL_HISTORY_4f20805d.md) · [K25两根与分项](../results/free_shell_fold_K25_lower_pair_4f20805d.json) · [61个新增截面的真实哈希](../results/free_shell_fold_K25_local_delta_1273_1333_4f20805d.json)
+[第 1–5 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/AMPLITUDE_FOLD_REPORT_DETAIL_4f20805d.md#L1-L5) · 1180 B · SHA-256 `767d59b4ea68544d79290324eb15305bccaf8c470c82ccb4fec4231cfbec42e1`

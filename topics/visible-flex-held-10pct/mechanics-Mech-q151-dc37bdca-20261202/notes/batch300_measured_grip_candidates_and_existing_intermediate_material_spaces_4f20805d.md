@@ -1,7 +1,5 @@
 # 第300批：接续实际握持场和已有中间空间
 
-修复0.8 mm固定指距、下极自由75°的原读档适配器；0.6 mm同握法从已接受100°及未完105°实场接到120°。0.6 mm固定指距同步125°、30°M13临界厚度和第298批三个已完成的小读数直接收原档，计算完成与量的收敛分别判断。
+原页 959 B，全文 SHA-256 `6d0b50b7051e8b5c1807167adca4cd7a492203cb2d25d750a29043d6bf4a0419`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch300_measured_grip_candidates_and_existing_intermediate_material_spaces_4f20805d.md)
 
-固定瓣幅只补五个仍超差控制自己的3009空间；0.1 mm／90°的另两个3009场从各自第80步继续。自由30°低井只比较已有3999与4035空间。已接受细级位移场、源积分和原壳参数沿用；在新位移上的梯度重新求值。
-
-[脚本、参数、原提交与12项任务](../results/source_receipts/public_batch_300_launch_sources_4f20805d.json)。正式结果仍须从实际输出检查驻定、三能三面和对应的2%差，任务退出状态不替代数值验收。第82轮双仓真实pull为2026-12-06 20:08:48.211621／20:08:52.182232 UTC，三份README均未变。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch300_measured_grip_candidates_and_existing_intermediate_material_spaces_4f20805d.md#L1-L7) · 959 B · SHA-256 `6d0b50b7051e8b5c1807167adca4cd7a492203cb2d25d750a29043d6bf4a0419`

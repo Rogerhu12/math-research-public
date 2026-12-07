@@ -1,21 +1,21 @@
 # D150 自然 B 双夹片的坐标换算与复现
 
-全局数值来源为运行 `46840612420`、提交 `d29c4138b627dcdf7db86bee272453c529511d94`。材料厚度保持 0.6 mm。设两种尺寸的线性比例为 $c=0.8268001397201997$。原 H150 长度坐标中的目标函数为 $c^2U_m+U_b$。相位与瓣幅乘子是无量纲数；Cartesian 位移系数乘 $c$ 后以真实 D150 毫米进入原跨度 G4 全域审计。自然参考面及目标面的空间 jets 用相同长度比例。
+原页 3195 B，全文 SHA-256 `b444562b14908f1a832d21ab119a01cd7e5cc37c88d02e6ad8f023b32b743b45`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_B_REPLAY_CONTINUATION.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_B_REPLAY_CONTINUATION.md#L1-L4) · 487 B · SHA-256 `45f364db85afafbf079b48606fc7d35209c637ef4774d0af4e1d8076f7066f30`
 
 ## 小范围坐标核对
 
-运行以下命令前，按 [工程复现说明](../REPRODUCE.md) 恢复原张量、帽场和接帽基，并设置 Q151_CACHE。脚本使用归档的已接受 H150 K72/E48 热启动（run 46743339795，工件 15542720801），检查 ZIP 和成员完整 SHA-256。
+[第 5–15 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_B_REPLAY_CONTINUATION.md#L5-L15) · 1258 B · SHA-256 `6353945896fc59936fca9a97f8ca8cbab04f1b328dda00a3cc1fd6a9f77f30e6`
 
 ```bash
 python scripts/check_reference_d150_scale.py \
   --cache "$Q151_CACHE" --out "$Q151_OUT/d150_reference_scale_check.json"
 ```
 
-选上肩原材料坐标 $q=.08,.5,1.2$ 与 $u=.1,.2,.3$ 弧度的九种组合。以 $c^2,c,c^2$ 逆缩放真实 D150 第一基本形式、第二基本形式、面积因子，分别与原 H150 值的最大绝差为 $9.095\times10^{-13},2.842\times10^{-14},9.095\times10^{-13}$。原场弯曲能密度逆缩放相对最大值的偏差为 $2.89\times10^{-16}$。原 q151 与旋转参考近似等距，膜能密度最大约 $1.31\times10^{-16}$，其绝差仅 $2.56\times10^{-21}$；改取同九点的规定 1% 等比伸长，使膜信号可辨，两种坐标求出的膜能密度相对残差为 $1.42\times10^{-14}$。另核过完整 NPZ 的两个无量纲自由度、全部 Cartesian 系数、全局阶和局部结点。此检查只计算九处原几何及数组映射。[小范围回执](../results/d150_reference_scale_check.json)
-
 ## 实际 D150 固定端释放
 
-在工程目录创建单独的输出目录。以下五个阶段依次执行。第一阶段核验旧归档的 H150 种子。离线重放时，可向第一条阶段命令附加 `--h150-seed PATH/TO/C1-K72.npz` 以读取本地真实重建的 H150 K72/E48；程序记录该输入自己的 SHA-256。后续阶段读取本轮已优化的 D150 前代。
+[第 16–27 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_B_REPLAY_CONTINUATION.md#L16-L27) · 1450 B · SHA-256 `e242378a19bdf2ed595251b349dca4c111f65db87176d3c91fe9cfc2984873f9`
 
 ```bash
 for stage in K72 K104 K136 E96 E192; do
@@ -23,5 +23,3 @@ for stage in K72 K104 K136 E96 E192; do
     --out "$Q151_OUT/D150-fixed-B" --stage "$stage"
 done
 ```
-
-全局 K72→K104 使用相同的 48 个局部单元，全局/局部角阶保持 16/12。全局比较不达标才启用 K136；随后固定选定全局阶比较 E48→E96，必要时才执行 E192。每个级别均在本尺寸最小化自由瓣幅与对称 Ritz 变量；全半球积分重评全部系数余力，原跨度 G4 回读两物理面、夹圈及每个夹缘侧。每两级白化余力各须不超过 $2\times10^{-6}$，能量差须在 1% 内，面/夹圈/每一侧非零迹极值须在 2% 内。最终按 `d150-B-convergence.json` 的两项实际接受标志报告所检空间的静态局部终态。归一化求解器原始 `initial/final` 的曲率应变与位移摘要仍以 H150 长度表示；应引用 `physical-G4.json` 和转换后的 `physicalEquatorR2mm`。[参数](../parameters/run_request_d150_reference_clamps.json) · [计算入口](../scripts/solve_reference_d150.py)

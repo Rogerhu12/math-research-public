@@ -1,10 +1,5 @@
 # 原手持相位字典和极帽实现记录
 
-归档前来源：REPORT.md提交 b194fbef6c2ca82b19937901f2866f39c8a5712d；本会话原段SHA-256 4df20ecb1f31f6f2c3c75ca63712788574023fe48b0d026ae53b11f3afa35f05。原数值和文字保留，仅为本位置修正相对链接。
+原页 1573 B，全文 SHA-256 `9bbe5667912f29f53aea645ebfa213f45a16c524507ab982a5457566821b0331`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_PHASE_HISTORY_1016_4f20805d.md)
 
-固定10°加载步，仅将试形15°丰富到5°，原三条L1力矩差67.680%、28.465%、6.093%，均未过；不与角步细化混为一轴。解析极片候选保留旧201并增至290系数，允许切空间195→284，24个小特征值只设预条件下限，不删方向。原F5/30°场在共同8×256下两空间余力0.06711/0.05587均失败，坐标不同不横比其∞范数。[原文、失败与来源](../notes/CONTACT_PHASE_SPACE_STATUS_0604_4f20805d.md)
-
-真实run47036070638已完成紧凑实现的两场独立全节点对照；全部活动节点和投影量一致，最大相对梯度误差1.59e−9，实际W秩195/284。这是实现等价性通过，零次新平衡；并不验收该物理空间。[软件两阶段正式回执](../results/contact_sync_binary_compact_receipts_4f20805d.json)
-
-原F5的201→解析极帽290系数比较已实际完成，原生总能、力矩、二维幅值和最大表面应变接近，独立径向/角向全局读数也过；但原优化积分到同场细读的总能差约2.47%、弯能4.28%，因此原平衡的源驻点仍须另核。这组kp8结果不代替主F15/kp128的K12→K16检查；较小的局部符号峰差仍保留为诊断。[实际两场、全部范围及哈希](../results/contact_F5_201_290_30deg_returned_4f20805d.json)
-
+[第 1–10 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/HAND_PHASE_HISTORY_1016_4f20805d.md#L1-L10) · 1573 B · SHA-256 `9bbe5667912f29f53aea645ebfa213f45a16c524507ab982a5457566821b0331`

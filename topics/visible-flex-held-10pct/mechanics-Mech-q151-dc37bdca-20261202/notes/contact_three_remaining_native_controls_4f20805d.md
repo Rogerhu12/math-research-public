@@ -1,43 +1,21 @@
 # 三种握法的实际峰值场与控制注册
 
-会话 `Mech-q151-4f20805d-20261202`。本表为下一轮握持核对绑定真实起点，未进行新的壳积分、平衡或谱计算。所选三种是 H150 的 0.4 mm 软指／两端同步、0.4 mm 固定间距／两端同步，以及 0.8 mm 固定间距／另一端自由。它们不能由相同厚度下另一种握法的精化点代替。
+原页 4808 B，全文 SHA-256 `14c59f583ec1910a60f0a493bcd0e95a3cb10b0535087fbaf7ca7fa349c1e9e6`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_three_remaining_native_controls_4f20805d.md)
+
+[第 1–4 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_three_remaining_native_controls_4f20805d.md#L1-L4) · 395 B · SHA-256 `d95349e2ac7d8b7617ad0a0ff158bb4e73e229948b8611337f9ae5a663a54c60`
 
 ## 实际资料与完整读回
 
-`scripts/contact_three_remaining_native_controls_4f20805d.py` 对三个原始 ZIP 的完整文件哈希、`states.npz` 中每个原始数组、145×627 个系数、145×2 个手指位移及其原 `cycle.json` 逐项核对。三种握法合计 **435 个原始加载状态**均与各自官方独立读回 CSV 的 x 哈希、控制角和去返方向一致。原始元数据和状态表也逐项一致，未通过角度对称、近似力值或相近形状合并任何状态。
-
-| 握法 | 实际完整原场运行 | 产物号 | 原场说明 |
-|---|---|---:|---|
-| 0.4 mm 软指／同步 | [46926975423](https://github.com/Rogerhu12/math-research-public/actions/runs/46926975423) | 15711799302 | 原完整 145 个状态 |
-| 0.4 mm 固定／同步 | [47094511658](https://github.com/Rogerhu12/math-research-public/actions/runs/47094511658) | 15726823904 | 原第 90 个状态之后的真实续算及此前保留场 |
-| 0.8 mm 固定／自由 | [46926975423](https://github.com/Rogerhu12/math-research-public/actions/runs/46926975423) | 15722124435 | 原完整 145 个状态 |
-
-原空间均为 K12/M8、16×128 壳网格、48×1536 接触网格、罚刚度 128、角步 5°。软指刚度为每侧 1 N/mm；固定间距的两个实际位移数组均严格为零。原自然字典和模型实现由各自 `model_source_sha256` 保存。本登记不把这些原生结果称为真实相位或 G5 驻定的结果。
+[第 5–16 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_three_remaining_native_controls_4f20805d.md#L5-L16) · 1438 B · SHA-256 `63f5bf0f3d8dff4881f3746adc656005dfc954d7c78c54f159f9d988db2701a5`
 
 ## 三类优先核对点
 
-每一种先取其自己的最大单指力、最大绝对表面应变及最小真二次谐波幅值状态。表中力取原加载记录，表面峰取对同一实际场的独立较细读回；两者各自的计算来源与验收范围仍分开。
-
-| 握法 | 最大单指力点 | 最大绝对表面应变点 | 最小真瓣幅点 |
-|---|---|---|---|
-| 0.4 mm 软指／同步 | 去 115°，i23，2.5338952108377812 N | 去 95°，i19，0.005623319224853252 | 返 90°，i126，C/C0=0.752092699746164 |
-| 0.4 mm 固定／同步 | 返 105°，i123，5.056595985215652 N | 返 285°，i87，0.007629522370572893 | 去 90°，i18，C/C0=0.9953888142466061 |
-| 0.8 mm 固定／自由 | 去 50°，i10，22.72275696068303 N | 去 80°，i16，0.013157233759291412 | 去 270°，i54，C/C0=0.9851191051114576 |
-
-这九个状态供下一次实际源和新增相位方向核对使用；此处不宣称它们已完成该核对，也不以原生峰值回答实物最终需要多大的力。较细相位空间若改变支路，后续的关键角和极值必须从该实际新支路重新确定。
-
-完整小结果另保留三种握法共 **32 个**各自峰值与始末场，包括膜能、弯曲能、壳能、总势能、两侧力、力矩、各面应变及最大／最小幅值的实际控制。0.4 mm 固定／同步的正侧指力峰是去 255°的 i51（5.056591913542269 N），负侧峰是返 105°的 i123；数值接近也保留为两个不同的 x、d、去返历史。所有状态的双指位移、原投影余力、原谱标签、x/d 原始 SHA-256 和控制签名均在 JSON，CSV 提供逐点索引。
-
-`i144` 的标签是 `first_cycle_held_return_to_zero`：它指保持原握持边界、转回 0°的末态。真正松开腰部或极片属于各自独立的释放计算，不能由这个标签代替。i0 仅作为原自然起点的身份参照，不需要重算其零能状态。
+[第 17–32 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_three_remaining_native_controls_4f20805d.md#L17-L32) · 1911 B · SHA-256 `a50cba35f7bbe180109ae3b29c5b1900de956fda07f55076e2e5450ef594aff4`
 
 ## 复现
 
-参数文件 `parameters/contact_three_remaining_native_controls_4f20805d.json` 绑定原生运行清单、全 ZIP、既有完整独立读回 JSON/CSV 和十六工况末态登记。输入快照是主干提交 `1cd1f10fa7ea509de9a85142a35969d44d1f4ea5`；后续未改变这些输入。各小文件的字节数与 SHA-256 均列在参数中。
-
-在本工程目录运行：
+[第 33–43 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/contact_three_remaining_native_controls_4f20805d.md#L33-L43) · 1064 B · SHA-256 `d24ff061a509defce76f64fed3bb3ad5aff857ec25eacc4390dae7d39ef09d7f`
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python scripts/contact_three_remaining_native_controls_4f20805d.py --plan parameters/contact_three_remaining_native_controls_4f20805d.json --plan-sha256 f3d6050521071a1801dfba75c626d1d65a8ccacb9986e43f66223d53b9069da8 --base . --archives /path/to/artifact-zips --out /path/to/received
 ```
-
-`--archives` 下三个 ZIP 以原产物号命名。控制签名由脚本公开定义的物理参数、原模型哈希、指中心、厚度、控制序号、角度及去返方向确定，是本次登记的可复现签名；它不替换任何原生产者哈希。大系数数组仍只在原产物中，Git 仅保存脚本、参数、这份说明与小 JSON/CSV。

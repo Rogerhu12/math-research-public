@@ -1,11 +1,5 @@
 # 第284批：实际570个握持控制及有限续算
 
-会话：Mech-q151-4f20805d-20261202。H150、PA12、Koiter模型与原相邻2%标准保持。已接受的完整粗路径、零端、自然矩阵和积分块直接复用。
+原页 1832 B，全文 SHA-256 `1c64123701e745c1e265234ddd1f8449c8c563ee870cbb46db3f6a1e4d32bb13`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch284_measured_570_grip_controls_and_original_saved_field_continuations_4f20805d.md)
 
-本批正式接收三组实际输出：0.6 mm软指同步的同85°母场两次2.5°步及直接5°步比较；0.2 mm、30°、i4的实际3045场；0.6 mm固定指距自由端的85°和90°两个新接受点。最后一组使5°细化主路径库存568→570；87.5°的角步检验不计为新的5°主路径点。近零90°力矩的相对差和未通过的空间应变差继续保留。[数值汇总](held_and_free_shell_measurement_tables_4f20805d.md) · [逐项来源](../results/source_receipts/public_batch_284_sources_4f20805d.json)
-
-四个任务按顺序为：H020/90原档纯读；H080固定同步返310°恢复旧四窗后只补原定三窄方向；H060固定自由从真实95°候选继续至120°；H020/30仅i4的3009中间场。H080原owner比对仍严格，原12方向按已签窗口定义恢复，未据不明身份差重算旧场。H020/90先前物理计算已经完成，纯读排队不改变其数值。任务发布不等于新的物理结果或收敛通过。
-
-H060原95°候选没有被接受；续算保持原梯度、前驱与参考矩阵身份。H020/30 i4原膜能7.65109%、中面峰20.51288%的空间差仍标未通过。每个新增实际结果由同名接收器、参数、原run/job、官方档案SHA及小结果SHA绑定。
-
-R72真实双pull在2026-12-06 14:08:02.647958 UTC（公）及14:09:20.429812 UTC（私）完成，两根README未变。主报告原60820字节前段及11.7起4754字节尾段、22个图片引用保持；不修改课题README、QUEUE或研究会话。未要求额外的所有高阶整圈、所有高阶整曲线或连续证明作为验收条件。
+[第 1–11 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch284_measured_570_grip_controls_and_original_saved_field_continuations_4f20805d.md#L1-L11) · 1832 B · SHA-256 `1c64123701e745c1e265234ddd1f8449c8c563ee870cbb46db3f6a1e4d32bb13`

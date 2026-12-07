@@ -1,13 +1,5 @@
 # D150/.6 的固定材料方位历史
 
-会话 Mech-q151-4f20805d-20261202。此项是待执行的工程计算请求，不是新的平衡结果。材料仍为PA12、E=1300 MPa、ν=.38，几何非线性而材料线弹性的Koiter壳。
+原页 2508 B，全文 SHA-256 `c1af11df9a6a8534cd50e8245a109cf8e9822b76549b44c2a5c6e7bc1caed104`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_canonical_F5_actual_history_request_4f20805d.md)
 
-采用 [已明确的缩尺坐标](canonical_D150_homothety_coordinates_4f20805d.md)：s=.8268001397202，B_D=B_H，x_D=s x_H。代码分别重建D150的几何量和控制量，检查两个半壳、肩部/帽部、主/半角网的独立解析列，另在四个实际G3小块检查生产能量、梯度与三个切线作用的缩尺关系。原H150的完整天然积分和参考分解直接读取；D150自己的满空间及保留空间参考由 C_m,D=C_m,H、C_b,D=C_b,H/s² 形成并通过原天然参考门。
-
-`amplitude_canonical_D150_F5_history_4f20805d.py` 从D150自然A开始，实际计算0→180→0°。除整体刚体规范外只给方位与非负瓣幅，余下自由度松弛。每一步继承本支的实际父场，先校正G3，再独立读G5的余力、膜/弯能、力矩和三层应变。没有H150的平衡系数进入D150父链。运行时间到时仅保存实际前缀，物理核对未过的末态仍记录为未解。
-
-原D150单个真实F5方向的首5°点来自run `47168598134`，源提交 `5079bb469903838e9ebf074cf86feff94d666b07`。它的参数、材料环、C0及自然A祖先在使用前核对；只比较同角物量，不导入原系数。该原点G5总能约.00157894538 J，二维幅7.28779871 mm，外矩+.0355103762 N·m；本请求没有重算这三个原读数。[原实点](../results/runs/47168598134/extension-1-D150-actual-first-phase-with-one-true-F5/output/points/D150_h060_first5_F5/point_result.json)。
-
-先发 [5°请求](../parameters/extension_jobs_D150_actual_canonical_F5_history_4f20805d.json)。2.5°历史之后从自己的A出发，允许继承已合格的D150天然参考及天然预条件缓存，禁止把5°历史作为较细步的平衡历史。参考身份不含加载步长，包含实际H来源、缩尺、厚度、物理分量、坐标字典和执行算子。复用时重新验证原参考文件与物理数组SHA；新建映射的原有数值误差检查仍然执行，其舍入诊断数不冒充坐标字节身份。
-
-精确原生运行时恢复与四厚修复共用已签名助手；没有恢复原坐标则不计算D150。完整历史、源积分、角步长、位移空间和变形稳定性分别验收。相邻相对差2%以及原投影余力2e-5均不变，有限精度核对不表述成证明。
+[第 1–13 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/D150_canonical_F5_actual_history_request_4f20805d.md#L1-L13) · 2508 B · SHA-256 `c1af11df9a6a8534cd50e8245a109cf8e9822b76549b44c2a5c6e7bc1caed104`

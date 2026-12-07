@@ -1,7 +1,5 @@
 # 第289批计算入口先行
 
-会话Mech-q151-4f20805d-20261202。主树的新并发小结果使44文件完整批次暂超过既定200000000字节上限；本次只先发布六个已经签定和交叉检查的计算入口。报告、已成正式数表和本批完整来源已保存在各自不可变Git原提交中，随后在同一工程目录合入；本次不将未合入的数表记作主树新增结果。
+原页 1181 B，全文 SHA-256 `e2b8de74b70d43de9ed37e08c7672a6b18fa9a31baddb727caf8c2ecf748e407`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch289_registered_original_field_jobs_4f20805d.md)
 
-三个任务纯读已完成的原归档：#265/#266四个握持原档、H010/45两个原3009场、H010/60 i3与H020/45的两独立原档。另三个只继续H020/60原3009第80步、H060/60原3045第80步与H060/90自己的完整源。保留各自原当前场、自然矩阵、源银行及全部历史；24次Hessian向量作用只增加线性求解预算，原非线性余力、线搜索、约束和2%量门不变。已受场不重算。
-
-[六项稳定参数、逐文件SHA及原提交](../results/source_receipts/public_batch_289_launch_sources_4f20805d.json)。运行入口仍为parameters/extension_jobs_4f20805d.json，各独立_job.json保留完整argv。原REPORT、RUN_LOG和REPRODUCE在这次只发入口的提交中不变。无PDF或大数组进入主树。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch289_registered_original_field_jobs_4f20805d.md#L1-L7) · 1181 B · SHA-256 `e2b8de74b70d43de9ed37e08c7672a6b18fa9a31baddb727caf8c2ecf748e407`

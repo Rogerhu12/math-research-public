@@ -1,13 +1,5 @@
 # 第262批：完整手持首圈图
 
-会话：Mech-q151-4f20805d-20261202。
+原页 1905 B，全文 SHA-256 `2c722ca149cd3fcd60f36bf3e8e992561bae590071f2545b25dbbade41346d8b`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch262_actual_complete_held_cycle_figure_4f20805d.md)
 
-原第260批绘图步骤在实际运行47634156030、作业146034923243完成，首发提交a45c31024485ae32d2aaeb3e3b8ecbf7f2fe4989。本批只将实际生成图加入报告，并用已完成145点路径替换旧的“第二半圈接合待实测”描述；未添加物理作业，未改当前作业总表。
-
-CSV含145个实际5°控制，按0→360→0的行程排列。角度的弧度换回度数舍入误差最大2.842×10⁻¹⁴度。每指开口峰约9.98627944 N；去110°合矩为−0.282178625 N·m。去90°幅比为0.11040806，膜能0.00104535006 J、弯能0.08971266740 J，壳总能0.09075801747 J；包括指簧与接触的总势为0.19081986141 J。六面板分别显示手力、上下及合矩、二次谐波幅比、壳总/弯/总势、膜能、三层源节点应变。
-
-37组相隔180°的去程控制交换两指后，各指最大差为3.64×10⁻¹²和5.33×10⁻¹² N，合矩最大差1.30×10⁻¹³ N·m；幅比、膜弯能及三层源点绝峰逐值相同。它们是本支实际已计算点的读数比较，不是所有场系数字节相同的断言，也不代替其它握法。
-
-PNG为260120字节；原运行清单与图索引同时给出SHA-256 456e12e2487cbf67bf84f3d8efb0f55e189520a4d9824277bdd39f323f0221c4。CSV46100字节，SHA-256 0e2a21c19aa5a153b5c4ebac30f7b1ffbc6d5c4c219aa8f4f142a6464a8b432e。绘图脚本、计划、实际运行和全部小输出的来源见本批收据。
-
-[完整图](../results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_cycle.png) · [145行CSV](../results/runs/47634156030/extension-1-plot-H080-soft-sync-first-measured-complete-held-cycle/output/H080_soft_sync_145_actual_held_controls.csv) · [本批来源](../results/source_receipts/public_batch_262_sources_4f20805d.json)
+[第 1–13 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch262_actual_complete_held_cycle_figure_4f20805d.md#L1-L13) · 1905 B · SHA-256 `2c722ca149cd3fcd60f36bf3e8e992561bae590071f2545b25dbbade41346d8b`

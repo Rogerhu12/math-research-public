@@ -1,7 +1,5 @@
 # 第277批：修复已登记重跑路径并重发尚未开始的任务
 
-第276批公开提交16af5ea4c3f9c78c086da55f15ec5052901f2c2d、运行47650607735的三个任务均在第6步恢复原件时遇到`Out-of-scope recovery path`；第7步物理计算或纯读全部跳过。该故障不构成任何数值收敛结论。
+原页 1065 B，全文 SHA-256 `c4b1598ea0a2fbd15688e93dbaa4722f1d7e846110147dbce7e82e496f4c4ea3`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch277_recover_registered_rule_attempts_and_reissue_unstarted_jobs_4f20805d.md)
 
-根因是已签名的旧结果目录含规则检查运行47601112973的17个真实重跑记录，而旧路径判定仅接受`extension-1`。本次只为该运行、原记录类型和两个精确文件后缀补入原有8或9个实际重跑号；仍保留SHA-256、Git blob、文件模式、路径边界及原catalog验证。252个已登记条目的路径核对全部通过，8个路径或类型篡改样例全部拒绝，详见接收记录。正式恢复还以本次实际第6步为准。
-
-重发三项保持第276批输入不变：.8 mm固定指距同步返310°的3599方向局部面峰计算、四条253a握持路径的原档纯读、.1 mm低井4035坐标原末场及梯度纯读。第276批先前接收的物理结果及2%门槛不变。
+[第 1–7 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch277_recover_registered_rule_attempts_and_reissue_unstarted_jobs_4f20805d.md#L1-L7) · 1065 B · SHA-256 `c4b1598ea0a2fbd15688e93dbaa4722f1d7e846110147dbce7e82e496f4c4ea3`

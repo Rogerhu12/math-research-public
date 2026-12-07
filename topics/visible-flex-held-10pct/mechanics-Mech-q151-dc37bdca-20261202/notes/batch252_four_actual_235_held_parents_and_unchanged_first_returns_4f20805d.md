@@ -1,9 +1,5 @@
 # 第252批：四条握持路径从第235批的实际父状态续算
 
-四个任务接用第235批已经实际上传的原始档案，分别为H150的0.4 mm弹性手指／另一端自由，及0.2、0.4、0.6 mm固定间距／另一端同步转动。每个任务先读取第223批与第235批两份原档，逐一核对物理模型、同一控制、原先已接受状态的完整父链，并把实际停止原因和接收数量写入小JSON。仅当原档确实记录了运行时限异常时，才从实际最后父状态调用原计算；其他停止原因保留原诊断，不推定可以推进。
+原页 1855 B，全文 SHA-256 `412406c2fe838b697d978f395eaa0b2c6fe28d6da45ca773ca26d0461368e304`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch252_four_actual_235_held_parents_and_unchanged_first_returns_4f20805d.md)
 
-0.4 mm弹性手指／另一端自由的第235批档案已由原producer发布20个接受状态，末点95°；100°的未完成候选不计入平衡路径。其余三案的数量、停止位置和反力均以本次读取的原档为准。四档的官方编号、ZIP字节数、SHA-256、原脚本、原参数及物理模型登记在各参数文件中。第235批job的发布步骤失败不等同于力学求解未产生状态，也不能代替对原档的读取。
-
-加载仍以自然A为起点，原0°→360°→0°的145个控制索引及其已接受前缀不变。632个允许壳方向的同步工况保持无手指弹簧；0.4 mm弹性手指／自由端工况保留633个允许壳方向和两只独立手指的行程。原接触片、法向单边接触、无切向锁定、材料权重及原几何均保持不变。不存在把候选场计入接受路径、跨物理模型拼接原场、或重新计算已接受前缀的步骤。
-
-这些续算提供路径继续推进所需的实际状态。相邻级2%核对仍按载荷、能量、膜应变和表面应变分别报告；本批派算本身不增加已收敛结果，不将尚未完整的路径称为完整往返循环。出处总表见results/source_receipts/public_batch_252_sources_4f20805d.json。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch252_four_actual_235_held_parents_and_unchanged_first_returns_4f20805d.md#L1-L9) · 1855 B · SHA-256 `412406c2fe838b697d978f395eaa0b2c6fe28d6da45ca773ca26d0461368e304`

@@ -1,9 +1,5 @@
 # 第297批：两处实测场的剩余核对
 
-会话 Mech-q151-4f20805d-20261202。0.2 mm 软指、下极自由295°的两组4096源试探均已完成2218/2218块，原停止发生在其后的完整变形切线。继续复用原方向及两组真实能量和梯度，缩短步长并做实际4096源Armijo与原2e−5平衡检查，不重算两组试探或完整切线。
+原页 1105 B，全文 SHA-256 `84506ea1d35c1a4ffe9aea2dfe636b026357ffe570e1541aa2c13a26c2ce1c2a`。[查看固定版本](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch297_two_measured_grip_fields_and_registered_reference_audit_4f20805d.md)
 
-0.8 mm 固定指距、下极自由50°的1869个允许方向场已算完。原512源上表面应变随空间缩小已接近，但中面局部峰仍受角向源分辨率影响；本批固定真实场和几何窗口，核对1024源与48×1024表面网格，只在实际余力未达标时使用原修正器。不能用未通过的局部峰替换正式收敛值。
-
-另一个只读作业核对既有归档登记的定位文件、规范原件与当前文档/符号链接引用。它不删除文件、不产生新的力学结果。后续容量整理只依据此真实检查和当时主分支的精确身份核对。
-
-[脚本、参数、原始场和作业清单](../results/source_receipts/public_batch_297_launch_sources_4f20805d.json)。
+[第 1–9 行](https://github.com/Rogerhu12/math-research-public/blob/126b712ccf66a2039b35d30443f4646ac4bcd40a/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/batch297_two_measured_grip_fields_and_registered_reference_audit_4f20805d.md#L1-L9) · 1105 B · SHA-256 `84506ea1d35c1a4ffe9aea2dfe636b026357ffe570e1541aa2c13a26c2ce1c2a`
