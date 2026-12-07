@@ -9411,6 +9411,14 @@
       "git_blob": "ccf15ff56bcb009f9f20fd6fc3a605c83b299f68",
       "source_commit": "82024a302509060ccca1d26c257c5074f65536c2",
       "producer_script": "read_H040_soft_free270_2447_measured_independent_material_rules_and_actual_angular_face_grid_4f20805d.py"
+    },
+    {
+      "path": "results/runs/47785237853/extension-1-read-H080-soft-free270-3023-current-material-sources-after-tile-2752/run.json",
+      "bytes": 2153,
+      "sha256": "178e8cdf90b03b977bb43868a5553dcd71b995bedb04da527b4667791524eed9",
+      "git_blob": "0fd920b3ea05d5ea8a4a08434193fc31633a6300",
+      "source_commit": "d4ccb8390548c295f7ad2d86afa904bf412502cd",
+      "producer_script": "read_H080_soft_free270_actual_3023_field_after_the_changed_material_group_at_tile_2752_4f20805d.py"
     }
   ]
 }
