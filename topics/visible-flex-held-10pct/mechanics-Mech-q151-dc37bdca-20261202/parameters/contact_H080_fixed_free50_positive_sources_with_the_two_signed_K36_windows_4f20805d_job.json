@@ -1,0 +1,20 @@
+{
+  "name": "H080-fixed-free50-positive-sources-from-two-signed-K36-windows",
+  "script": "contact_H080_fixed_free50_positive_sources_with_the_two_signed_K36_windows_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/contact_H080_fixed_free50_positive_sources_with_the_two_signed_K36_windows_4f20805d.json",
+    "--request-sha",
+    "6ccd64f9e9be42c0b83ce48f8a09d675bcf80fa499691a863f8614f2e886e367",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}",
+    "--cache",
+    "{cache}",
+    "--minutes",
+    "268",
+    "--tile-rings",
+    "4"
+  ]
+}
