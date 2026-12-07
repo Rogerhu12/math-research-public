@@ -6,6 +6,8 @@
 
 ## 逐项完整证明
 
+- [R1394](results/R1394-signed-smyth-caps-at-prescribed-negative-rims.md)：任偶k≥4的脐极解析浸入盘可给指定负rim区间；完整两端参数证明与负圈spin绕数限制，未付嵌入/整闭匹配。
+
 - [R1393](results/R1393-signed-phase-height-barrier-on-a-convex-flat-core-disk.md)：凸平核正环带的有号相移高度障碍与完整四冷输入核；真平核公式已付，负曲率连接及整闭返回仍开。
 - [R1392](results/R1392-embedded-umbilic-overhanging-caps-and-a-same-metric-twofold-family.md)：同rim三数据的完整嵌入正帽与同g、脐极、真实像变的D2光滑帽族；仍须与北肩全圈焊接及整闭几何。
 - [R1391](results/R1391-angular-compactness-for-a-fixed-mixed-curvature-belt.md)：固定g全肩角尾与积分Codazzi残差的强C²极限；统一尾假设及同体几何仍待付。
