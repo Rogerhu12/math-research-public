@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-free80-paired-8192-work-after-the-completed-378-search",
+  "script": "read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.json",
+    "--plan-sha256",
+    "f9a59a69dbdd809ff468cc8095e6c5c3ea976c40fc89032b99431e2cfc943b0e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

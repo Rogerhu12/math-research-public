@@ -10,7 +10,7 @@ L1–15
 
 ## 最近的实测和接续
 
-R126真实两仓拉取在18:20:41／18:20:45 UTC完成，三份README沿用原版本。[交接与当前版本](HANDOFF.md)
+R128真实两仓拉取在19:49:23／19:49:26 UTC完成；本地两库另于19:47:43／19:51:12完成pull，三份README均未变。[交接与当前版本](HANDOFF.md)
 
 L16–21
 
@@ -289,3 +289,11 @@ L324–326
 ## 第416批：四个原材料块的执行方式比较
 
 416运行47887003423／job146866771088已成功，源提交a91efd8ae93aac81692d1789ddff022ab0936d88。393保存的H040固定自由75°未受试点原813块前缀不改，813–816四块的20组输出字节及5组原序累计哈希均一致；无新物理受理步。串行2.131922 s，两进程热态1.183070 s（1.80203倍），含启动冷态4.835626 s；不含双方原逐块物理写盘时间。四块均是局部窗未活动的正侧肩部，不能推广到全部材料区域或整场提速。父与两子抽样RSS和峰4472012 KiB，可重复计共享页；两子的高水位读数与父先前值完全相同，不能当实际独占工作集。[固定参数](parameters/benchmark_H040_fixed_free75_four_original_material_tiles_after_the_813_tile_cursor_4f20805d.json) · [9849 B实测表](results/runs/47887003423/extension-1-benchmark-four-original-H040-free75-unaccepted-trial-material-tiles/output/H040_free75_four_original_material_tiles_after_813.json)（SHA-256 `2025140f0fcee1b5a51d399350440eb20032bd56391b2791681311d8909076f6`）。
+
+## 第428–430批：接收七步曲率场并保留完整来源
+
+372物理运行47841377866在19:00:41达到时限，归档与发布均成功。654物理分量、647壳方向加两簧的7个受理步，把初余力.0919616降至.0104082971，仍大于2×10⁻⁵；G5正权4／8阶均未驻。i7整步已实测，α.0145719787试点的未完材料积分仍在原档。428从同一1164613 B归档实核28个成员，当前试点1915/2218块、余303及95跨；场、两簧、割线和方向均保持原签，源提交10f8f78285cc84a61a25aac0d6da60d0bb97c138，run47901036733／job146920281191。没有新终场、面峰或空间通过量。[372原实场](results/runs/47841377866/extension-1-H080-soft-sync90-continue-the-signed-three-column-curvature-basis/output/actual_H080_soft_sync90_curvature_at_both_signed_surface_extrema.json) · [428具体作业](parameters/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d_job.json)
+
+378的0.6 mm固定／自由80°物理续算于19:50:12结束；6217059 B官方归档16098041805已成功保存，SHA-256 `0ae667b12b824f36a3efbe18ab0ce2f4198bb119219fa64c071a2af3d76bd458`。本次小结果发布失败，432以已登记379纯读取器直接读取此实档；未用结束状态替代已核旧场。
+
+429将372的68109 B输出成员清单留在固定提交，并在原路径保留785 B指针；恢复器按原长度、SHA-256与Git对象复原。430对18份已完成发布事务作同样的固定来源登记，净腾294501 B；各事务另列的原始科学JSON／CSV不动，282的来源订正也保留。[372清单登记](results/source_receipts/archived_completed_held_material_search_manifests_428_4f20805d.json) · [18份完整事务原文](results/source_receipts/archived_completed_publication_sources_271_to_293_4f20805d.json)

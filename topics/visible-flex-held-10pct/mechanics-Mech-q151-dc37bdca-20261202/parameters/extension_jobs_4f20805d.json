@@ -1,15 +1,35 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "428: receive the actual seven accepted H080 soft/sync90 curvature fields and its current positive-material trial from run 47841377866; preserve the original field, force, direction, partial tile and span identities without new quadrature.",
+  "purpose": "432: finish the original H080 synchronous i7 trial at its measured 1915/2218 material cursor before using the registered fine natural Gram for new proposals; independently read the completed H060 paired-work archive without new integration.",
   "jobs": [
     {
-      "name": "read-H080-soft-sync90-654-accepted-field-and-positive-material-cursors",
-      "script": "read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.py",
+      "name": "H080-soft-sync90-finish-the-1915-tile-trial-before-fine-Gram-proposals",
+      "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+      "args": [
+        "--request",
+        "{task}/parameters/H080_soft_sync90_curvature_direction_model_after_the_1915_tile_original_material_search_4f20805d.json",
+        "--request-sha256",
+        "327bea3aae4af22bdb0f0cb4de5c59e43aee01568b433ed251150a81ed61cdf8",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-H060-fixed-free80-paired-8192-work-after-the-completed-378-search",
+      "script": "read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_sync90_654_accepted_field_and_positive_material_cursors_4f20805d.json",
+        "{task}/parameters/read_H060_fixed_free80_actual_8192_paired_material_work_and_accepted_fields_4f20805d.json",
         "--plan-sha256",
-        "bb82de1e27c9393c0421fa6180ee0926a87f131bc21a9c59cd7e1fb75b6d8322",
+        "f9a59a69dbdd809ff468cc8095e6c5c3ea976c40fc89032b99431e2cfc943b0e",
         "--grid-dir",
         "{grid}",
         "--out",

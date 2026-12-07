@@ -1,0 +1,60 @@
+{
+  "original_entry": [
+    "scripts/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.py",
+    "bee0a6fa856b6272e9814ba774e2d5bf23f79cb04574217b5833a6eaeb302ef0"
+  ],
+  "original_plan": [
+    "parameters/contact_H080_soft_sync90_shared_surface_curvature_at_the_accepted_positive_material_field_4f20805d.json",
+    "fe2500dd4c3767d8e0f49fc6be2f2b042665058613a0de9d86cfc8ae134601db"
+  ],
+  "original_job": [
+    "parameters/contact_H080_soft_sync90_resume_the_signed_three_column_basis_and_its_two_initial_material_rules_4f20805d_job.json",
+    "bd96bd04f181508af5c994dd00e696aefa47bdfa01b2133f227003eff629996a"
+  ],
+  "search_method": [
+    "scripts/contact_H040_soft_free270_two_surface_curvature_directions_at_the_measured_2447_field_4f20805d.py",
+    "97b83d6d0a7a65a78de6d43850209c1ed84b30b88836e4d0290c38214d5d8114"
+  ],
+  "registered_frame_and_work": [
+    "parameters/contact_H080_soft_sync90_resume_the_signed_three_column_basis_and_its_two_initial_material_rules_4f20805d.json",
+    "3d4c4b10cd31f5d7a023b6b2416a38107f8437616cf651021e7ed2773005ae2a"
+  ],
+  "expected_execution": [
+    47841377866,
+    146705763014,
+    "48543ac9bb6c158f83c57cd318d532c8d0aec2d5"
+  ],
+  "primary": "g5t512_rect8",
+  "uniform_rule": "g5t512",
+  "shape": [
+    654,
+    647,
+    3
+  ],
+  "operator": "5aa5b1d6e922f9e5977c25bb4a25a4ce7ed262718376e884b1070a0748569453",
+  "frame": {
+    "A": "b14e4498852a7619d716b88b8aedac3c7ef0b23dd48dbc862b440b17f553d8d9",
+    "W": "fd51f0cbed4323bcef32b19aa18b7f31b1dfe8251737277c8709787e7efd5e6f",
+    "H0": "a886b3a14864b2cd0a50e9bbb31a9704dc6446597077ed5bdf87bf02c143557b"
+  },
+  "archive": {
+    "run_id": 47841377866,
+    "job_id": 146705763014,
+    "source_commit": "48543ac9bb6c158f83c57cd318d532c8d0aec2d5",
+    "archive_id": 16094144953,
+    "archive_name": "q151-extension-47841377866-1-H080-soft-sync90-continue-the-signed-three-column-curvature-basis",
+    "archive_bytes": 1164613,
+    "archive_sha256": "fd67b0baa66b3405a04d5cc0e3dc8310326ae9f891d69f1ac2a2d37af4b8dda5"
+  },
+  "actual_field": [
+    "results/runs/47901036733/extension-1-read-H080-soft-sync90-654-accepted-field-and-positive-material-cursors/output/actual_H080_soft_sync90_654_field_and_positive_material_cursors.json",
+    "6353e4469f0c610ae02ac572f270f7cbddd7b2eed2423507ea8036a6886e3adf"
+  ],
+  "actual_restore": [
+    "results/runs/47901036733/extension-1-read-H080-soft-sync90-654-accepted-field-and-positive-material-cursors/output/restore_H080_soft_sync90_654_field_and_positive_material_cursors.json",
+    "aa9b41895d354736b6695392d5b85e1416f11f7f6d3af6eb29a6b677bc868702"
+  ],
+  "continued_archive": null,
+  "continued_receipt": null,
+  "continued_restore": null
+}

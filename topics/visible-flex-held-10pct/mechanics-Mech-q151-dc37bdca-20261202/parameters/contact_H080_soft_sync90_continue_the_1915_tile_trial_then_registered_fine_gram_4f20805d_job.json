@@ -1,0 +1,20 @@
+{
+  "name": "H080-soft-sync90-finish-the-1915-tile-trial-before-fine-Gram-proposals",
+  "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/H080_soft_sync90_curvature_direction_model_after_the_1915_tile_original_material_search_4f20805d.json",
+    "--request-sha256",
+    "327bea3aae4af22bdb0f0cb4de5c59e43aee01568b433ed251150a81ed61cdf8",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}
