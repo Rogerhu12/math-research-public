@@ -298,3 +298,7 @@
 将 R1226/R1227 写入 HANDOFF、open、GAPS 和结果索引；在 R295、R1214 及最初箭头更正稿加日期补记，保留先前不等式不足以证明逆向的历史审计。R1214 的完整 dagger exact 仅在其自身全部前件下可升级为通常主部无限的等价；有限位零读数不升级。
 
 实际稀疏部分克隆与 pull main 于 02:52:58 UTC 成功，run47738541855/job146364169219；请求提交 da1fae503a964d345efe69b84ff80189e102fda6，实际HEAD 5f0eab4ce2538c3a5b18cefccc704e263fab63bf。从025e9e66b8f4ed9c2e74cbf69834312bef5c1d3d到实际HEAD的根/课题README diff空；根又按实际HEAD核对两个blob仍 b9484a599d60e395cafa7258690df32bca330fc2 / b886e004cde6a04de19351954aca986d939db3bb。git filter=blob:none，工作树干净，.git65MB、本题76MB。下次真实pull须在03:52 UTC前。02:54本地exec仍unavailable，远端成功不表示本地恢复。未改题外文件。
+
+### 2026-12-07 04:00 UTC — R1228：原源的完整无平移秩零卷积
+
+根独立重算整数多项式和六个决定系数，全通过；正式登记原 $H(2z)(H(\gamma z)-H(\bar\gamma z))=-336\delta S$。普通全深公式保两个独立unit masks、原非单位输入、相容B=1/17 formal frame。固定 $J_D$ 点的像 $R(T)=\omega^2\gamma/\bar\gamma$ 给已付非零反演奇log，完整反演偶差仍保留。R1227将完整不抵消准确接到整个通常Sha主部有限，尚未给无穷p不抵消。本地exec在03:53 UTC重试仍不可用；精确计算在可用V8内实际执行，未把远端git成功写成本地恢复。

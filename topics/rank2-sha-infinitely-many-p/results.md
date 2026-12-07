@@ -48,9 +48,13 @@
 
 - [原反圆分 sigma 导数的新逆箭头](notes/2026-12-07-the-converse-for-the-original-anticyclotomic-sigma-derivative.md)及[两个固定有理点的真实混合高度](notes/2026-12-07-the-eisenstein-mixed-height-on-the-two-marked-rational-points.md)：R1227 的完整来源；实际 clean κ 的非零集合也因而与原 J 一致，但比例常数尚未识别。
 
+- [原六sigma源的两个无平移秩零乘积](notes/2026-12-07-the-original-six-sigma-source-as-a-difference-of-two-unshifted-rank-zero-products.md)：R1228的原推导及固定广义Jacobian项；两独立精确证书已核。
+
 以上笔记区分已证明的转换/算例和未证明的最终非零，均不宣称本课题完成。
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
+
+- **R1228（原源的无平移秩零卷积，已证明）**：[完整证明](results/R1228-the-original-source-as-two-unshifted-rank-zero-products.md)。实际 $H(2z)(H(\gamma z)-H(\bar\gamma z))=-336\delta S$，经原native普通变换给两项各自单unit掩码的完整卷积；固定广义Jacobian点 $T-O$ 的像满足 $R(T)=\omega^2\gamma/\bar\gamma$，其非零log恰是反演奇部。剩余反演偶差不可删除；无穷p上不抵消仍待证明。
 
 - **R1227（原导数与整个通常 Sha 主部有限的双向门）**：[完整证明](results/R1227-the-original-anticyclotomic-derivative-detects-whole-primary-finiteness.md)。对每个 $p>7$、$p\equiv1\pmod3$，$G'_p(0)\ne0\iff\#\Sha(E_{17}/\mathbf Q)[p^\infty]<\infty$。先将 $h^-([\sqrt{-3}]P,Q)$ 写成同一广义 Jacobian 上非零代数线性对数式，用稠密代数点及 AST 证明其非零；在 Sha 有限假设下得到非退化的二乘二紧 Selmer 高度矩阵，再以 Perrin–Riou 的通常 Selmer 首项与 Rubin/AH 原分支使 Katz 阶恰二、原 G 阶恰一。全部 split p 的 Leopoldt、Euler 和有限分支条件已核。补上逆箭头，不断言无穷 p。
 
