@@ -1,0 +1,52 @@
+name: E68 actual main pull and current rule differences
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68bc6c3-rule-refresh.yml'
+permissions:
+  contents: read
+concurrency:
+  group: exact-nearby-e68bc6c3-rule-refresh
+  cancel-in-progress: false
+jobs:
+  rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Real partial clone, pull --rebase and two rule comparisons
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, pathlib, subprocess, time
+          repo=pathlib.Path(os.environ["RUNNER_TEMP"])/"e68-current-rule-pull"
+          def git(args, folder=None):
+              command=["git"]+(["-C",str(folder)] if folder else [])+args
+              for attempt in range(6):
+                  p=subprocess.run(command,text=True,capture_output=True)
+                  if p.returncode==0:
+                      return p.stdout.strip()
+                  if attempt==5:
+                      print(p.stderr,flush=True)
+                      raise RuntimeError("git operation did not complete")
+                  time.sleep(min(20,2**attempt))
+          old="6e26749217f7379e450de67f2356d13988f85371"
+          expected={"README.md":"b9484a599d60e395cafa7258690df32bca330fc2",
+                    "topics/visible-flex-exact-nearby/README.md":"7e2b93d66ee7dc61b0962cd6f2545dceb01daf12"}
+          git(["clone","--filter=blob:none","--depth=1","--single-branch","--branch","main","--no-checkout",
+               "https://github.com/Rogerhu12/math-research-public.git",str(repo)])
+          git(["sparse-checkout","init","--no-cone"],repo)
+          git(["sparse-checkout","set",*["/"+p for p in expected]],repo)
+          git(["checkout","main"],repo)
+          before=git(["rev-parse","HEAD"],repo)
+          git(["pull","--rebase","origin","main"],repo)
+          head=git(["rev-parse","HEAD"],repo)
+          blobs={p:git(["rev-parse","HEAD:"+p],repo) for p in expected}
+          print(json.dumps({"actual_pull":True,"before":before,"head":head,
+              "utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              "rule_blobs":blobs,"rules_unchanged":blobs==expected}),flush=True)
+          if blobs!=expected:
+              git(["fetch","--filter=blob:none","--depth=1","origin",old],repo)
+              print(git(["diff",old,head,"--",*expected],repo),flush=True)
+          PY
