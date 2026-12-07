@@ -10,7 +10,7 @@ permissions:
   actions: read
 jobs:
   full:
-    if: ${{ !contains(github.event.head_commit.message, '[torus path audit]') && !contains(github.event.head_commit.message, '[full saddle geometry]') && !contains(github.event.head_commit.message, '[circular seat]') }}
+    if: ${{ !contains(github.event.head_commit.message, '[torus path audit]') && !contains(github.event.head_commit.message, '[full saddle geometry]') && !contains(github.event.head_commit.message, '[circular seat]') && !contains(github.event.head_commit.message, '[metric clock transport]') }}
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 45
     env:
@@ -189,5 +189,49 @@ jobs:
         if: always()
         with:
           name: one-complete-wide-circular-seat-racetrack-carrier-with-free-roof-directions-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 60
+
+  complete-killing-transport:
+    if: contains(github.event.head_commit.message, '[metric clock transport]')
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py
+            /topics/visible-flex-new-mechanism/computations/20261207-one-static-wide-circular-seat-carrier-for-a-rotational-metric.json
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_intrinsic_killing_equations_on_the_complete_static_circular_seat_sphere_and_compare_at_both_regular_poles.py
+            /topics/visible-flex-new-mechanism/computations/20261207-anchored-killing-transport-on-the-one-circular-seat-sphere.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the complete original physical sphere without resolving its Cauchy problem
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16057786721/zip > physical.zip
+          echo 'fd4e8d06fec146247dee811c1d4afd2f64bb6f0affee51808115d31e543622b2  physical.zip' | sha256sum -c -
+          unzip -q physical.zip -d bank
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Integrate all registered clock directions and compare in both ordinary pole charts
+        run: |
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_build_one_closed_sphere_with_a_genuine_large_rigid_circular_material_seat_and_soft_only_shape_directions.py)" = '4fd1f50fadc87a7fe07a8ec5da3543dcb7ef35a6'
+          test "$(git hash-object topics/visible-flex-new-mechanism/scripts/r940_transport_the_intrinsic_killing_equations_on_the_complete_static_circular_seat_sphere_and_compare_at_both_regular_poles.py)" = '3f484d92e521ee37b555fde4ec2b365adc822b08'
+          python topics/visible-flex-new-mechanism/scripts/r940_transport_the_intrinsic_killing_equations_on_the_complete_static_circular_seat_sphere_and_compare_at_both_regular_poles.py topics/visible-flex-new-mechanism/computations/20261207-anchored-killing-transport-on-the-one-circular-seat-sphere.json bank result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: normalized-intrinsic-clock-transport-on-the-entire-static-circular-seat-sphere-${{ github.run_id }}-${{ github.run_attempt }}
           path: result/
           retention-days: 60
