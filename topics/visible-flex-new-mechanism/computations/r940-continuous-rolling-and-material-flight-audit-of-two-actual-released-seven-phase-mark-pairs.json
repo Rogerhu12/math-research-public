@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "prepare.py": "890d6b1b7151006bcaf37f0495579cb5499f6f81",
+    "audit.py": "f39f9db215345e9d1928421fcc6d37837640a749",
+    "marks.py": "78c7d49b681cedbf233862623087717957c5289e",
+    "release.py": "289fa3344ac05194425c26f36edede9aadada1d5",
+    "base.py": "311a537c4c7348ebe57743000f00a075f390d8c8",
+    "check.py": "4d28240d3d95c94c45af3efb91f5cdf3a9e61347",
+    "terminal.mjs": "bfc15eacba91b4848bdffc916a015bc6e3f27c8b"
+  },
+  "archives": {
+    "old": {
+      "id": 16057296324,
+      "sha256": "5ffc19900a17a1068d38b9c2ce7be8faf11863f05f3c53b1fe8c0c529c8516c8"
+    },
+    "normals": {
+      "id": 16063576322,
+      "sha256": "cf52413dfb10b2b48f3101fb8adec6685f8ae048705070706acc00cb19d11b85"
+    },
+    "source": {
+      "id": 16057607650,
+      "sha256": "04ebdc1f6aa7192fcf756aeb26b082ec2cedff96b88c7e3a4b9b282bad52f5c4"
+    },
+    "pair0": {
+      "id": 16064410296,
+      "sha256": "7e9aea1558d1cb34d135d4a031a1c73c9115327713755bba5e42c056b594e71a"
+    },
+    "pair1": {
+      "id": 16063563424,
+      "sha256": "817d5d8a1366ca73d4f8ddeb16c90c0ebab85d8c225d23eb3044b0b1720ba433"
+    }
+  }
+}
