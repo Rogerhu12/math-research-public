@@ -14,7 +14,7 @@ export function priceCurrentCapTransfer(whole){
  
  const oldM=I('2.306e-10'),oldR=I('.0027122'),oldB2=add(mul(I('.05403418'),sq(add(U,div(oldM,oldR)))),mul(I('1.00002714'),div(scale(oldM,2),sq(oldR))));
  check('old input correction second derivative',oldB2,'.0542');
- const growth=exp(I('.042')),dc=mul(I('1.006e-9'),growth),qp=mul(I('2.047814e-11'),growth),qa=mul(I('2.436718e-12'),growth),
+ const growth=exp(I('.021')),dc=mul(I('1.006e-9'),growth),qp=mul(I('2.047814e-11'),growth),qa=mul(I('2.436718e-12'),growth),
  dw=add(add(scale(mul(I('2.849424e-12'),growth),2),scale(add(mul(I('3.31'),qp),mul(I('1.13'),qa)),2)),add(add(sq(qp),sq(qa)),I('1.791878e-10'))),
  realC=div(I('1.006e-9'),I('.38823')),realW=div(I('2.4931262e-10'),I('.6315')),
  meanRatio=add(realC,mul(add(U,realC),realW));
@@ -24,7 +24,7 @@ export function priceCurrentCapTransfer(whole){
  check('old/current complex curvature derivative ratio',ratio,'1e-7');
  const phiLower=div(mul(I('.9987'),I('.3882299989')),mul(sqrt(I('4.4244')),I('1.008')));
  if(phiLower[0]<=I('.18')[1])throw Error('current curvature density floor');
- check('old/current curvature map second derivative',div(I('1e-7'),mul(I('.006'),I('.18'))),'.001');
+ check('old/current curvature map second derivative',div(I('1e-7'),mul(I('.003'),I('.18'))),'.001');
  const rows=[],angular=[];
  for(let side=0;side<2;side++){
   const c=params[side],j=I(8192),N=I(4096),p=I(c.p),V=I(c.V),Vp=I(c.Vp),
