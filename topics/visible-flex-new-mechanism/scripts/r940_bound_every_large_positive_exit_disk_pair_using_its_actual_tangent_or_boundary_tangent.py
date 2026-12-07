@@ -1,5 +1,5 @@
 """Whole directed hard-component prices and an exhaustive first-contact test for one disk."""
-import json,sys
+import json,sys,math
 from pathlib import Path
 import numpy as np
 from flint import arb,ctx
@@ -8,6 +8,7 @@ ctx.prec=125
 S=10**6
 R=430000
 CP=2.2501
+Pterminal=2230000
 
 def sqnorm(x):return np.sum(x*x,axis=-1)
 def sqroot_upper(x):return np.sqrt(x.astype(float))+1.
@@ -18,7 +19,7 @@ def euclidean_upper(x):
     assert np.all(y*y>=sqnorm(x))
     return y
 
-def recover(inp):
+def recover(inp,pend=35680,B100=22501):
     a=[]
     for name in sorted(Path(inp).glob("**/enclosed-disk-*.npz")):
         f=np.load(name)
@@ -28,7 +29,7 @@ def recover(inp):
     z=np.stack([b for _,b in a])
     p=z[0,:,0]*625//10
     # Use outward rational bounds rather than rounding centroids for the near-pair chart.
-    pp=z[0,:,0];assert np.all(z[:,:,0]==pp) and pp[0]==0 and pp[-1]==35680
+    pp=z[0,:,0];assert np.all(z[:,:,0]==pp) and pp[0]==0 and pp[-1]==pend
     pe=pp*(S//16000) if S%16000==0 else (pp*S+8000)//16000
     dc=np.maximum(np.r_[np.diff(pp),0],np.r_[0,np.diff(pp)])
     dr=ceildiv(dc*S,32000)+1
@@ -43,9 +44,9 @@ def recover(inp):
     v=np.load(next(Path(inp).rglob("directed-radial-cells.npz")))["V_J_A_K"]
     if np.min(v[:,0])<=1/3 or np.max(v[:,1])>=1.001:raise ArithmeticError("physical angular velocity bounds")
     ex=sx+ell
-    en=sn+ceildiv(22501*ell,10000)+1
-    et=sn+ceildiv(22501*ell,10000)+3*phi+3
-    ee=2*sn+ceildiv(22501*ell,10000)+3*phi+10
+    en=sn+ceildiv(B100*ell,10000)+1
+    et=sn+ceildiv(B100*ell,10000)+3*phi+3
+    ee=2*sn+ceildiv(B100*ell,10000)+3*phi+10
     # E_u=-P' T+Pk N, E_s=m N: use the same local derivative bound as for T.
     I=np.arange(1024)
     seg=I//256;theta=np.where(seg%2==0,I%256,256-I%256)
@@ -92,7 +93,10 @@ def price(a,npers,raw):
     if not lower>arb(129)/100:raise ArithmeticError(("movement bound",str(lower)))
     return dict(inward_donor_diameter_upper=int(top)/S,cross_diameter_upper=far/S,
                 complete_receiver_gaps=vals,common_witness_RMS_lower=mathfloor(lower))
-def mathfloor(x):return int((x.lower()*10**9).floor())/1.e9
+def mathfloor(x):
+    n=math.floor(math.nextafter(float(x.lower())*1e9,-math.inf))-1
+    if not arb(n)/1000000000<x:raise ArithmeticError("output rounding")
+    return n/1.e9
 
 def tree(y,err):
     rows=[];ids=[]
@@ -132,8 +136,8 @@ def cannot(a,b,tag):
     d=b[:3]-a[:3];de=a[12]+b[12]
     if tag==0:
         return 2 if d2(d)>de*de else 0
-    pa=a[16]+a[17]<2229999
-    pb=b[16]+b[17]<2229999
+    pa=a[16]+a[17]<Pterminal-1
+    pb=b[16]+b[17]<Pterminal-1
     if pa and pb:
         ep=a[13]+b[13]
         if d2(a[3:6]-b[3:6])>ep*ep and d2(a[3:6]+b[3:6])>ep*ep:return 3
