@@ -1,0 +1,33 @@
+{
+  "source_script": "scripts/r940_restore_a_whole_nine_time_nonneutral_twisted_donor_the_two_ended_curved_shoulder_and_its_movable_flat_lower_disk.py",
+  "source_git_blob": "fd24dcf65444ac273a19a8dabe640029deec7e0d",
+  "dependency_blobs": {},
+  "input_size": 9344501,
+  "input_sha": "76bf9d10d2f6eb622c94a40454b7e27b0955734dc34176ee2dcc2ae7865ae457",
+  "shoulder_size": 16916015,
+  "shoulder_sha": "9acad8ad09f1a1801408bf00bbdd11a20814586a207e5eb8f8913ed027f8bfaa",
+  "center": [
+    -0.1638614152717429,
+    -3.689407597626597,
+    0.8561797829211388
+  ],
+  "axis": [
+    0.27354862588553924,
+    0.9511234293983295,
+    -0.14330167942384317
+  ],
+  "radius": 0.1,
+  "r": 0.81,
+  "search_power": 6,
+  "geometry_angles": 1024,
+  "layouts": [
+    [
+      41,
+      96
+    ],
+    [
+      69,
+      160
+    ]
+  ]
+}
