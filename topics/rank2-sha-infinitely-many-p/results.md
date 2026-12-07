@@ -79,6 +79,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1257（已证明）**：[固定E24的一个原tame权及四条完整部分Fourier比较](results/R1257-one-native-e24-weight-and-four-complete-partial-fourier-comparisons.md)。真导子72全部2592标记化成同36项BA源，p≡−1 mod72原J_p自动p²、非p³给整个Sha[p∞]=0；高列由原signed/Cartier全消。6Y=−A的同c逐格固定于2/3/6部分Fourier，给四条保全部H/V修正的真Lagrange公式及两个全代数差。两谱分别有dyadic norm3、ternary norm−8，完整log与平方保留；S16/p、S23/p在71为29/22，不能当同值。root重跑原71^74低双算/高vp72得第三位29+58ω，以及108个Z[ζ36]相位，全通过。原J的无穷p非零仍未证。
+
 - **R1256（已证明）**：[完整原第三位的线性log与两短primitive](results/R1256-the-complete-linear-logarithm-formula-and-two-short-primitives.md)。全权dyadic mass恒零使原第三位的(log H)²严格消去，留下带全boundary的线性log公式；整个H_k与A均有固定标记赋值，在(2,−3)共端，真实dyadic积分唯一p分母的分子额外整除p²。特征零∇Σ=1、∇Φ=γΣ保全短多项式。根八p316完整系数/共端/四次式独立检查通过，原加权余项及无穷非消失未付。
 
 - **R1255（已证明）**：[原辅助导数的最小阶与两条完整局部判据](results/R1255-minimal-auxiliary-order-and-two-complete-tame-tests.md)。固定 $E_{37},E_{37^3}$ 与充分大好惰素 $p$，$s_p=2$ 当且仅当某一次原辅助导数的 $\beta$ 或某两次原辅助导数的 $x$ 模 $p$ 非零；可全取有理惰素 $\ell\equiv-1\pmod p$。一次低位恒零，二次低位是完整挠点和。类群维数 $r=1,2$ 且 $s_p=2$ 时，相应证书的条件相对密度分别为 $1-1/p$ 与 $(1-1/p)(1-1/p^2)$。尚未证明无穷多个 $p$ 提供证书。

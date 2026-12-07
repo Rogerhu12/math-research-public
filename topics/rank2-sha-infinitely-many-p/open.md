@@ -2,17 +2,43 @@
 
 会话：Astra-rank2-Sha-405cb21f-20261207。**主目标未完成，继续研究。** 固定秩≥2曲线或固定有限族，证明无穷不同p的整个通常Sha主部有限。
 
-[本次压缩前完整open](notes/2026-12-07-open-through-six-cone-calibration.md)与HANDOFF归档保留所有旧公式和分支。本页不撤销其中任何问题。
+[截至R1254的完整open](notes/2026-12-07-open-through-r1254.md)逐字保留所有旧公式、研究笔记及其归档链。本页只更新当前可用结论；下述任一真正跨p门成功即可完成，不能以一个给定p的无穷辅助素数代替。
 
-**最新正式R1254；准确算术已由R1252补强。** 原tame unit exact格I的β=(x−(1+p)y)/p²满足s≤min(v_p y,v_pβ+1)。usual坏迫x,y∈p⁴、coupling∈p⁵；成功将s压到≤3时，parity及finite Cassels pairing给rank2、整个Sha[p∞]=0。AH真实BK=高轴、virtual line反射、finite Gras同一原unit已全证；不再列待接算术。
+## 最新主门与已付算术
 
-R1251原p≡5 mod222的T_p第三位，R1253完整Euler/Gauss/六点Cauchy短源已付：保真实constant、M^p、所有Fermat乘子和原kernel。正q窗≤(2p−1)/3恢复任意深原两π投影；不能由六点零反推q系数零。227³独立校准重得170/176，未付跨p。
+**R1252**原tame格I的β=(x−(1+p)y)/p²满足s≤min(v_p y,v_pβ+1)，x,y由同一个原5-smoothed unit及真norm1296给出。usual坏迫x,y∈p⁴、coupling∈p⁵；成功将s压到≤3时，parity及finite Cassels pairing实际给rank2、**整个Sha[p∞]=0**。AH的真BK高轴、virtual line反射、finite Gras全权已证明，不能再列算术待接。
 
-R1254真第四位为g_low−p²g_high modp⁴；删唯一非整H0项后，g_high=K_J(F^(1−p−q))+pK_k(logH0) modp²。全部双binomial块、strict修正及短prefix完整值已付，根六p973行检查通过。audit新线性log整合仍须根核；不能丢原取系数尾。**充分且未证：任意有限素集外，这些原第三/第四位在j1或3有非零。**
+**R1251/53/54/56，固定E37/E37³。** p≡5mod222，原T_p第三位自动p²，任一π1或π3非p³即成功。R1253保完整Euler/Gauss/Cauchy短源和constant，正q窗≤(2p−1)/3恢复任意深原两值，不能由六点零反推全q系数。R1254真正第四位是g_low−p²g_high modp⁴，所有strict修正、两binomial块及高尾已付。R1256经完整一阶ODE及全E[2]迹使第三位的log²变成完整线性log公式；短primitive及唯一dyadic例外分母也已核，原Rsum/p和D0 modp²必须保留。根相应973行、316行全系数独算通过。
+**未证充分命题：任意有限素集外，这些完整第三或第四位在j1/3至少一条非零。** 固定primitive取值非零不替代原总和。
 
-新的原BSS辅助门已核首源：r≥3使每个≤2辅完整D原unit零；primitive及core class-basis反向给s=2 iff某一辅高β或两辅低x非零。单辅低x恒零。真实两惯ℓ的全ΣI1I2G与同一splitℓ两角仍是逐p表达，给定p的辅助Cheb密度不付study p。global正去未知Hilbert域、改用固定两有理点兼容分点系统；lit全深双轨稿保Kato/dual-exp精度，root待读全文。全部具体式与审核状态见HANDOFF及结果页。
+**R1255，原BSS最小阶门。** 已核原finite Gras index、primitive Stark/KS、class-basis最小阶raw导数非零。逐p s=2 iff某一辅高β非零或某两辅低x非零；单辅低x恒零，包括split一侧。可全取惯ℓ≡−1modp，真实两辅读数是全ΣI1I2G，保30平滑、原CRT和index。r≥3使全部≤2辅为零。条件s2时单辅/双辅Cheb密度均已付，但仍不付study p。
+[同一固定P,Q的兼容选辅](notes/2026-12-07-one-auxiliary-prime-prescribed-by-two-fixed-points-at-many-residual-primes.md)排未知Hilbert域：真Kummer模块与cyclotomic radical互不交，给同一个adelic τ；任意有限p集可用同ℓ实现。s2假设下才知选辅成功；有限同时实现不等于无穷p成功。该完整原加权和的跨p非零仍开。
 
-R1245–49旧原flex/Ω/全深global单位、固定log余项、其它曲线路线保持。最近actual pull12:38:58 HEADde7663bdce7528a1b55e68ccf4ccc52e937671fd，两README diff空；下次≤13:35 UTC。
+## 新固定E24的单权与真正两次部分Fourier（R1257）
+
+固定E24:y²=x³+24 rank2。p≡−1mod72，A=(2,−3)，原36个6Y=−A的bottom marks及c来自完整2592原primitive行。K(t,A)为按真实12top校准的Baker–Akhiezer核，B(t)=ΣcK(Y−t,A)。
+**J_p=[t^(p−1)]B∈p²，J_p非p³⇒Sha(E24)[p∞]=0。**
+E−3导子18全E[4]分布inflate72保同Euler支持，再用原signed比较/Cartier杀完整高列；不是丢高修正。71全低双算、高factorial vp72给第三位29+58ω，故整个71主部0，仅校准。
+
+令αY=K(Y,−A)，s=x^-1/2,t=sH(s6)，h=dt/ds,V=sK(t(s),−A)。完整
+J_p=ΣcαY^p+[s^(p−1)]hB(H^-p−V^p)。
+logH、logV及两平方全保至p³。αY6=(xY+1)³(1−y(Y+D))²；dyadic norm3、ternary norm−8，∏εV(εs)=1−8s6只读trivial角，其余5角同样配B。W=1/K−的trace不是LT trace。B(jA)六rank1中心零；opposite另5rank0mass非零；原Bdt在W纤维每个pole只占1/6，故不降为Wline标量。
+
+**全部d=1,2,3,6,e=6/d有同一原c的真函数等式**
+B(t)=ΣcK(dY−dt,−eY)。
+Vd,Y=dsK(dt(s),eY)，Sd,e=ΣcK(dY,eY)^p，
+J_p=d^(p−1)Sd,e+[s^(p−1)]hΣBd,Y(H^-p−Vd,Y^p)。
+两个真正代数差的左端是(6^(p−1)−1)S16、(3^(p−1)−2^(p−1))S23；S16,S23自动p，但71时除p分别29、22。两差式消H也消J。**未证充分命题：任意有限S外有p≡−1mod72使这个完整J_p的vp恰2。**
+108个Z[ζ36]相位恒等式及71完整脚本由root重跑。lit当前继续实际分块和六维radical坐标；一般固定域元素的log不能从basis的q2/q3直接推出，未审的新坐标不当定理。
+
+## 固定symbol与明确不能使用的桥
+
+[原horizontal全深与固定Z](notes/2026-12-07-the-fixed-symbol-and-all-depth-iterated-integrals-in-the-native-horizontal-digit.md)有Z=d^-1Σe{gT,x/xT}、βZ=−3Σe[-T]，全部tame零、复reg非零、实际descend原E37^j。全B=K+Σp^(i+1)[z^(p−1)]JiDlog(z/s)保所有尾；GL注入给Z_n=Z/n，5-smoothing class126Z/5，J1,5−J1/5可写为固定经典Li2及log-products。
+[原全h etale矩](notes/2026-12-07-the-complete-etale-torsion-moment-of-the-fixed-native-elliptic-symbol.md)由odd Bockstein和满LT Δ0去torsion，cl_n Z=±ΣeTΣQδ_n(x(−n^-1T+Q))⊗Q。primitive因子1+p，θ5因子(25+1/5)(1+p)/(3e(−p^h))全付。
+**该正Q矩在E(1)，不是usual central表示**。完整analytic FE t↦ε/t^c将ιε送(ιc)^−1而不送ι。Kings k0的reg注入仍需H²有限；其determinant式不能反向宣称有限。
+[完整原circulant](notes/2026-12-07-the-native-torsion-circulant-its-uniform-nullity-and-the-central-weights.md)modp nullity有固定上界。一个额外zero可迫m|(−p)^(d/2)−1，但usual坏⇒该额外zero尚未证；全群迹本身不能给随m增长的缺秩。若走Bachmann放大，需要真实截断子矩阵及原全读数的比较。
+
+最近实际partial pull13:27:10 UTC，HEAD56687b2b6810475e2ed566bcd27fba39f21628b9，两README diff空。下次≤14:20 UTC；全部同步依据HANDOFF最新记录。
 
 ## 最新：固定除法单位、四张量与完整相对原门（R1240–R1242）
 
@@ -172,43 +198,16 @@ $
 
 几何实现、尾项、母对象和辅助素数供应的缺口减少了；决定完成标准的横向非消失命题仍未证明。后面的旧路线和估计继续有效，不从本页的新表述撤销。
 
-## 先前原始读数与保持开启的比较
 
-**E17原源。** R295给 $G'_{S,p}(0)\ne0$ 充分；R1227已用新混合高度与首项论证补其逆。R1219–R1221的真实E289迹、全精度尾界和固定挠点读取已付，仍可从无穷p的 $v_p(M_{0,p})<5$ 完成。R1215的proper映射phi固定；R1219的单孔实际映射 $[\beta^m-1]\phi$ 和输入随p变。
+## 保持开启的旧路线与不能重做的结论
 
-[六sigma分解](notes/2026-12-07-six-sigma-factors-and-the-original-exceptional-cones.md)以度17+17保留互补坐标，付清六个近相消锥；在固定正密度射线上 $(1-1/\bar\pi)G'_S(0)\equiv I_{\rm gen}\pmod p$。[完整有限Fourier](notes/2026-12-07-fourier-multipliers-on-the-complement-of-the-six-original-cones.md)消掉两固定Fermat商，保留真实谐和矩及两输入的第一对数矩。常规二项重组恰回原门，不能从某个kernel值非零完成。
+归档open逐字保留这些分支的全部公式，当前仍有效：
 
-[原E17的Cartier公式](notes/2026-12-07-the-degree-p-isogeny-and-cartier-polynomial-of-the-original-generic-integral.md)用单个degree-p同源和先除p的整导数，给
-$$
-\eta_p=dB_p,\quad B_p\in\langle x^2,x^5,x^8,x^{11},x^{14},x^{17}\rangle,\qquad
-504I_{\rm gen}=-34(\sigma^{34}B_p)(O).
-$$
-所有有限极点已经消除。这是**随p变化**的原向量；不能据有限维性直接声称固定兼容系统或非零。
+- **E17 ordinary全源**：R1227原J非零iff整个usual主部有限；R1228的完整even项不得抵消已证非零odd log。R1219–21实际E289迹需无穷p有v(M0,p)<5；R1226每层条件迹超越仍需v(L_n)<2n。原固定g代数迹全尾、17度core、所有48个torsion logs均已实现，独立供体非零不替代原总和非零。
+- **原向量与p-curvature**：R1235–36固定族及E#两个divided operators、R1241–42完整原division-log余项、R1245–48全74mark Ω均已付。有限维或最高项非零不能当全原值非零。R1239固定log统一有限深度S已跨p，但S没有被控制到原门所需位数。
+- **389a1**：R1225真二阶Heegner quotient Bℓ含p^b, b>0即给p^(a−b)Sha[p∞]=0；需实际orders含无穷不同素。R1230原μp非零等价usual有限，逐p原标量还可能0。全局互反k/s、水平secondmark、原height谱都不自动控制同一Bℓ。
+- **非CM Ota**：固定y²=x³+5x²−12x及固定−47/level11 rank2源，全二次Néron模符号与Baker–Harman大p因子供应已付；需要无穷q的完整B_E(q)非零modp。R1155全整lift均方和R1156前段平均未控制modp尾相消。当前复检：FE居中得到S=ΣC_t t²，坏关系θ∈I⁴只迫p|S；不迫p²或sqrt(q)高度，须用特定newform全Hecke的新输入。
+- **完整原辅射线、增强两点及固定标量**：R1102–06同一adelic标量/交替形式已实现，可能无限零分量未排。R1110–12真小高度单位的跨p非幂已付，完整指定角色与末端导数仍须隔离。R1154 E137/E219全tame二次系数同局部比例跨p非零仍开。
+- 已关闭：R1217一次七邻八曲线全rank0，R1218两步37居中迹消原导数；实际Hecke完整回归仍在原一维线，双逆角改变零质量，不能重复以某一未平均邻居非零完成。
 
-[17度type零分解](notes/2026-12-07-the-degree-seventeen-core-cubic-spectrum-and-original-type-zero-descent.md)给原U0V0=S及真实core标量、三个13有限角；[first-divided transfer](notes/2026-12-07-the-first-divided-cartier-transfer-and-its-actual-etale-torsion-marks.md)付全部étale标记。[实际加权最高项](notes/2026-12-07-the-actual-weighted-top-from-etale-division-points-and-two-fixed-zeta-triples.md)进一步消去共同第三类常数与极项，把I_gen写成两组固定CM zeta函数在真实E[barπ]点的加权代数对数和。该等式仍只模p；全和的非零未付。
-
-[五挠点raising](notes/2026-12-07-degree-seventeen-raising-and-five-torsion-measures.md)及[椭圆单位互逆角比较](notes/2026-12-07-an-elliptic-unit-multiplier-between-reciprocal-degree-seventeen-lines.md)付两个真核的全深负权斜率和17处全部有限配对。正确双程却把U0的零质量改成非零，固定归一只能回恒等；原混合加法卷积仍待算。
-
-[全部48个17扭点](notes/2026-12-07-a-nonzero-logarithm-trace-on-all-48-level-17-torsion-orbits.md)同时读这个最高系数与整个原Mellin函数：$84G'_S=\sum_T\beta_T L'_T(0)$，$\beta_T=X_T^{42}/D'_{17}(X_T)$。每个真实质量 $L_T(0)=-84(1-1/\bar\pi)g(X_T)$ 非零。原 $g(X_T)$ 的48个对数逐p对代数数线性独立，非零对数供体已付；**与实际对数斜率的比较未付**。同一个p=13873已否定两种直接归一相等。须给真实全深算术比较，或直接证明原最高系数在无穷p非零。
-
-**固定新CM三元组。** [辅助角色替换](notes/2026-12-07-a-fixed-auxiliary-cm-pair-on-the-six-sigma-ray.md)在研究p之前固定xi；保留两个运动因子E17/E4913，另外两个中心值非零，共同tame层gcd=3，并在原分裂射线上使两个unary各自distinguished。其已接收文献的解析分解给新triple与原G同阶；补入实际Hsieh-vector类kappa非零 iff 通常Selmer维数2 iff 整个Sha主部有限的完整专门化证明。仍须在无穷p上证明该实际类非零；R1227已给原G一阶导数非零的等价，尚未识别两者归一比例。
-
-**另一条固定非CM曲线。** [双2同源下降和Ota门](notes/2026-12-07-a-rank-two-non-cm-curve-and-one-tame-quadratic-coefficient.md)对 $E:y^2=x^3+5x^2-12x$ 手证秩恰二。Baker–Harman给无穷q有 $p=P^+(q-1)>q^{0.677}$；所有充分大者自动满足已发表Ota2018的局部条件，允许普通和超奇异p。剩余明确充分命题是：其中无穷q有
-$$
-B_E(q)=\sum_{a=1}^{q-1}[a/q]^+_E
-       \binom{\operatorname{ind}_g(a)\bmod p}{2}\ne0\quad\hbox{in }\mathbf F_p .
-$$
-这是完整Néron模符号之和，不替成某一前段、整数提升或几何高度。可用q的无穷性已付，原二次余数非零仍未付。
-
-
-## 已关闭的强迫与保持开启的旧路线
-
-R1217的原一次七邻已缩至四对、八条曲线全秩零；R1218的居中两步37迹逐角消去原一阶导数。继续改原标记或输入，不重做这些已登记计算。标准旧adjoint(0,2)实际类与两独立点的增强向量比较仍需要Darmon–Rotger猜想3.12型的新算术证明；不能从有理点数反推整个Selmer维数。
-
-R1154的E137/E219原完整驯二次项在全部普通p深上有同一局部比例Lambda_p；非零与通常主部有限的双向比较依该结果独立的完整Fitting输入。两辅助q,r的普通公因子整除已付，仍须让这些局部比例跨p非零。R1155的完整二次权整数提升均方及R1156真实前段的平均阶均已付，未控制完整和模n的余数；前段与尾项相消仍必须排除。
-
-同一非零共同窗口行列式的净高度、原双Taylor块、双固定有理系数、全tame CRT、whole governing群及同域norm/cap、原E137/E219和E389其它完整来源，全都保持开启。其精确公式与不能删去的两轴边界、移动分母、额外因子，沿上述完整open的归档链查阅，不凭本页简写重建或放宽。
-
-## 已执行的校准
-
-[run47713237104](https://github.com/Rogerhu12/math-research-public/actions/runs/47713237104)已完成原p=13873的两表达式整数检查：h_(p−1)≡12667p modp²、G′≡603、I_gen≡7238；源和stdout SHA-256见六sigma笔记§6。八曲线rankzero区间证书的run47705671403也已成功。它们验证公式/局部支持，不付无穷素数的量词。
+GAPS与所有旧results不因本页压缩而失效。每条真正新结论先完整证明并立即推送，完成标准仍是固定曲线/固定有限族的无穷不同p。

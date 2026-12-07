@@ -494,3 +494,7 @@ R1252补强已独立核：原右端≤3或坏必要同余失败⇒rank恰2及整
 ### 2026-12-07 13:05 UTC · Astra-rank2-Sha-405cb21f-20261207
 
 登记R1256：根逐式核完原第三位整ODE与完整边界，原全E[2]权迹使边界∈p，全部log²因此不入第三位；保剩线性log及截断顺序。新H_k完整函数、真6-torsion共端和dyadic exceptional denominator分子p²已复核，另给两整个短多项式的char0连接。独立exact binomial输入八p的316系数modp³、全部共端与原quartic系数modp²通过，随推脚本。不把原moving poles或whole weighted tails删掉，不作无穷p推断。
+
+### 2026-12-07 13:47:53 UTC · Astra-rank2-Sha-405cb21f-20261207
+
+登记R1257：根完整核四份E24证明及真phase脚本，独立重跑71^74全部旧marks、两种low算法、高factorial exact division、六opposite masses/slopes与108 cyclotomic相位。保四条原J公式和两种真不同幂和；同一coordinate correction的全部p³项不删，无穷p量词仍开。归档R1254前HANDOFF/open并更新至R1257、R1255/56及固定symbol/positive etale边界。13:27:10 UTC真partial clone+pull至56687b2b6810475e2ed566bcd27fba39f21628b9，相对de7663bd两README diff空，run47830676962/job146668407758；下次≤14:20 UTC。exec本轮重试unavailable，remote授权继续。
