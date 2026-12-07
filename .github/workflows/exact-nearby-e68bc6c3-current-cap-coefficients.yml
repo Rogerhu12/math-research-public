@@ -1,0 +1,109 @@
+name: Exact nearby current positive cap coefficients
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68bc6c3-current-cap-coefficients.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R546-current-principal-cap.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R546-current-turning-liouville.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R546-current-local-coefficients-run.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: exact-nearby-e68bc6c3-current-cap-coefficients
+  cancel-in-progress: false
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Enclose the new current coefficient boxes from the verified cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          task_repo="$RUNNER_TEMP/r546-repo"
+          task_output="$RUNNER_TEMP/r546-output"
+          task_cache="$RUNNER_TEMP/r546-input"
+          mkdir -p "$task_output" "$task_cache"
+          git -c credential.helper= -c credential.helper='!gh auth git-credential' clone --filter=blob:none --depth=1 --single-branch --no-tags --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" "$task_repo"
+          cd "$task_repo"
+          git config credential.helper '!gh auth git-credential'
+          git sparse-checkout set --no-cone '/README.md' '/topics/visible-flex-exact-nearby/README.md' '/topics/visible-flex-exact-nearby/notes/*.mjs' '/topics/visible-flex-exact-nearby/notes/**/*.mjs' '/topics/visible-flex-exact-nearby/notes/*.js' '/topics/visible-flex-exact-nearby/notes/**/*.js' '/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-final-physical-cache-artifact.json' '/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json' '/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-optical-row-prices-receipt.json'
+          git checkout main
+          root_rule=b9484a599d60e395cafa7258690df32bca330fc2
+          topic_rule=7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          sync_rules() {
+            git pull --no-stat --rebase origin main
+            current_root=$(git rev-parse HEAD:README.md)
+            current_topic=$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)
+            if [ "$current_root" != "$root_rule" ] || [ "$current_topic" != "$topic_rule" ]; then
+              git diff "$root_rule" "$current_root"
+              git diff "$topic_rule" "$current_topic"
+              return 78
+            fi
+            python - "$task_output/r546-rules-sync.json" "$root_rule" "$topic_rule" <<'PY'
+          import datetime,json,pathlib,subprocess,sys
+          p=pathlib.Path(sys.argv[1])
+          rows=json.loads(p.read_text()) if p.exists() else []
+          r=dict(time=datetime.datetime.now(datetime.timezone.utc).isoformat(),head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),rootRule=sys.argv[2],topicRule=sys.argv[3])
+          rows.append(r)
+          p.write_text(json.dumps(rows,indent=2)+'\n')
+          print('ACTUAL_NATIVE_RULE_READ '+json.dumps(r),flush=True)
+          PY
+            task_last_pull=$(date +%s)
+          }
+          sync_rules
+          task_tries=0
+          until gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16005690625/zip" > "$task_cache/artifact.zip"; do
+            task_tries=$((task_tries+1))
+            if [ "$task_tries" -ge 8 ]; then exit 75; fi
+            sleep 20
+          done
+          python - "$task_cache" <<'PY'
+          import hashlib,pathlib,sys,zipfile
+          p=pathlib.Path(sys.argv[1])
+          archive=p/'artifact.zip'
+          assert archive.stat().st_size==12291755
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()=='f3523b99cb15964e2d150a9e437a8e806d939f5d1342bab3b7054c079d4edfa0'
+          with zipfile.ZipFile(archive) as a:
+              assert set(a.namelist())=={'physical-input.v8','physical-input.sha256'}
+              a.extractall(p)
+          raw=p/'physical-input.v8'
+          assert raw.stat().st_size==17151387
+          assert hashlib.sha256(raw.read_bytes()).hexdigest()=='089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb'
+          print('Verified original physical cache; new q_m boxes only')
+          PY
+          notes=topics/visible-flex-exact-nearby/notes
+          for task_source in current-principal-cap current-turning-liouville current-local-coefficients-run; do
+            node --check "$notes/2026-12-07-e68bc6c3-R546-$task_source.mjs"
+            sha256sum "$notes/2026-12-07-e68bc6c3-R546-$task_source.mjs"
+          done
+          node --max-old-space-size=5600 "$notes/2026-12-07-e68bc6c3-R546-current-local-coefficients-run.mjs" "$task_cache" "$task_output" &
+          task_pid=$!
+          trap 'kill "$task_pid" 2>/dev/null || true' EXIT
+          while kill -0 "$task_pid" 2>/dev/null; do
+            if [ $(( $(date +%s) - task_last_pull )) -ge 2400 ]; then sync_rules; fi
+            sleep 15
+          done
+          task_exit=0
+          wait "$task_pid" || task_exit=$?
+          sync_rules
+          python - "$task_output" <<'PY'
+          import pathlib,sys
+          p=pathlib.Path(sys.argv[1])
+          for f in p.glob('*.json'):
+              assert f.stat().st_size<100000
+              print(f.name,f.stat().st_size)
+          PY
+          exit "$task_exit"
+      - name: Retain short coefficient and rule receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exact-nearby-r546-current-cap-coefficients
+          path: ${{ runner.temp }}/r546-output/*.json
+          retention-days: 1
+          if-no-files-found: error
