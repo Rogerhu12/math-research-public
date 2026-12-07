@@ -1,5 +1,9 @@
 # A perfect power in the linear coefficient of a primitive short equation
 
+For any coprime nonzero integers $A,B$ let $E_{A,B}:\ Y^2=X^3+AX+B$ be nonsingular and non-CM. Let $p>37$ be prime. If $p\mid v_q(A)$ for every $q\ge5$, then $\bar\rho_{E_{A,B},p}$ is surjective. Both coefficients may have either sign and the constant term may be even or odd. In particular every non-CM member with $A=\pm2^h3^t$ and arbitrary $B$ coprime to $A$ has surjective mod-$p$ representation simultaneously for every $p>37$. This includes the two families $Y^2=X^3\pm X+B$ with unrestricted integral $B$ subject to nonsingularity and the non-CM hypothesis.
+
+We first prove the odd-constant case, including a determinant for partially unrestricted valuations. The last section proves the even-constant case.
+
 Let $p>37$ be prime. Take nonzero signed integers $u,B$ with $\gcd(3u,B)=1$ and $B$ odd, and assume that
 $$
                     E:\quad Y^2=X^3+3uX+B
@@ -57,3 +61,42 @@ $$
           u=\pm 2^h3^t\prod_{q\in T}q^{M_T e_q},\qquad h,t,e_q\ge0,
 $$
 has full mod-$p$ image for all $p>37$, simultaneously. Indeed any exceptional $p$ would divide $M_T$ and all the indicated valuations, contrary to the level-$24$ calculation. This permits arbitrary fixed $T$ containing five, with no bound on the number or size of its primes, and no prime-support restriction on the odd constant term other than primitivity.
+
+## Even primitive constant terms
+
+We prove the assertion at the start for all the remaining primitive short equations. For odd $B$ the original character argument in the [primitive-model classification, (3)](2026-12-07-primitive-short-equations-with-an-odd-perfect-power-constant-term.md) forces $3\mid A$. Indeed otherwise the original model would also be good at three, where its Cartan field has to ramify. Dividing $A$ by three preserves all its valuations at $q\ge5$, so the preceding odd-constant theorem applies.
+
+Assume $B=2v$ is even, hence $A$ odd and $(A,v)=1$. Put $i=v_2(A^3+27v^2)$. The same primitive classification leaves the following possibilities for an actual exception. If $8\mid B$ then $i=0$ and $K=\mathbf Q(\sqrt{-1})$. If $2\parallel B$ then either $i=2$ and $K=\mathbf Q(\sqrt{-3})$, or $i=3$ and $K=\mathbf Q(\sqrt{-1})$. The row $4\parallel B$ is already excluded. In particular an odd $v$ occurs when $i=2,3$, and $4\mid v$ when $i=0$. At any $q\ge5$ with $q\mid\Delta$ this original curve has a true pole by primitivity. Neither five nor seven can be a pole by R2. Thus both give good reduction on this primitive model.
+
+If $3\nmid A$, then $A=y^p$ with $y$ a signed integer prime to six. Indeed $A$ is odd and all exponents in its factorization are divisible by $p$. The third prime does not divide $A^3+27v^2$. Removing its two-part from this integer leaves precisely the signed original denominator by primitivity. Its prime exponents are multiples of $p$ by R2. Hence $A^3+27v^2=2^i Z^p$ and
+$$
+                       (-y^3)^p+2^i Z^p=3(3v)^2.                      \tag{4}
+$$
+The power variables and $3v$ are nonzero and pairwise coprime; in the even-coefficient case both power variables are odd. For $i=0$ Bennett–Skinner Theorem 1.1 with $C=3$ excludes (4). Equality of the two power variables would force both to be $1$ or $-1$ by primitivity, which cannot give $27v^2$. For $i=2,3$ their Theorem 1.2 with $C=3$ and $\alpha=i$ excludes $|y^3 Z|>1$. In the remaining unit case $27v^2\le1+2^i\le9$, which is impossible.
+
+Now take $A=3u$. Here $u$ is odd, $3\nmid v$, and R2 gives
+$$
+                  u^3+v^2=2^i3^j Z^p,\qquad
+                  0\le j\le3,\qquad jv_3(u)=0,\qquad
+                  \gcd(Z,6uv)=1 .                                     \tag{5}
+$$
+Indeed $J=1728u^3/(u^3+v^2)$. If $3\mid u$ the denominator on the right of this expression is a unit at three. Otherwise R2 gives the upper bound $j\le3$. All other assertions follow from primitivity and the fact that $27$ is a two-adic unit. Write $t=v_3u$, $u=3^t y^p$ with $(y,6)=1$, $y$ signed. The primitive equation to which Bennett–Skinner applies is
+$$
+                   2^i3^j Z^p+ 3^{\,3t\bmod p}Y^p=v^2,\qquad
+                   Y=-3^{\lfloor3t/p\rfloor}y^3 .                      \tag{6}
+$$
+Its two coefficient-times-variable products and $v$ are pairwise coprime. The prime $p$ divides neither coefficient.
+
+If $i=2$, then $K=\mathbf Q(\sqrt{-3})$ and the good original Frobenius at five is again supersingular. Its Hasse invariant forces $5\mid u$. Thus the auxiliary curve is multiplicative at five, $5\mid Y$, and the nontriviality $|YZ|>1$ holds. The even coefficient in (6) has valuation exactly two and the power variables are odd. The residual newform therefore again has level dividing $24$ by case (iii), and its trace modulo $p$ at five is $\pm6$. The same determinant $32$ excludes this possibility.
+
+It remains to take $i=0$ or $3$. The field is $\mathbf Q(\sqrt{-1})$, so seven is inert and the trace of the original good Frobenius at seven is congruent to zero modulo $p$. The Hasse bound makes it zero over the integers. The Hasse invariant modulo seven is the coefficient of $X^6$ in $(X^3+AX+B)^3$, which is $3B$. Hence
+$$
+                         7\mid B,\quad 7\mid v,\quad 7\nmid uZ .       \tag{7}
+$$
+If three is absent from the $p$-power-free coefficients in (6), apply Bennett–Skinner Theorem 1.1 ($C=1$) for $i=0$, and Theorem 1.2 ($C=1,\alpha=3$) for $i=3$. These exclude the nonunit solutions; primitivity rules out equal power variables in Theorem 1.1 except in the same unit boundary.
+
+If three occurs in the $p$-power-free coefficients and $|YZ|>1$, the exact newform level is $96$. For $i=0$ both coefficient-times-variable entries are odd and $v$ is even, so §2(i) gives the factor $2^5$. For $i=3$ the even coefficient has valuation three, so §2(iv) gives this same factor, including the radical in Lemma 2.1(b). Lemma 3.2 gives a single factor of three, and Lemma 3.3 gives weight two and trivial character. The two level-$96$ newforms have eigenvalues $4$ and $-4$ for $T_7$. This fixed calculation can be reproduced with the two conductor-$96$ curves $y^2=x^3\pm x^2-2x$. Their traces at seven are opposite and of absolute value four, as a sum of seven quadratic characters shows. They exhaust the new space: the genus at level $96$ is nine, the lower new dimensions at levels $24,32,48$ are one each, and their old multiplicities at $96$ are $3,2,2$. This is also tabulated in [the conductor-$96$ table of Cremona](https://johncremona.github.io/book/fulltext/table1.pdf#page=10). On the other hand the actual Frey equation is $y^2=x^3+2c x^2+b_0x$ in case (i), and $y^2=x^3+c x^2+(b_0/4)x$ in case (iv), with $c=\pm v$ and $b_0$ the chosen coefficient-times-power entry. Both entries in (6) are units at seven by (7). The curve therefore has good reduction there and reduces to $y^2=x^3+d x$ with $d\ne0$ in $\mathbf F_7$. Its trace is zero: pairing $x$ and $-x$ interchanges opposite quadratic characters since $-1$ is nonsquare modulo seven. Congruence to either of the two eigenvalues modulo $p>37$ is impossible.
+
+Finally $|YZ|=1$ in these last rows gives $|u|=3^t$, $Z=\pm1$. If $t=0$, (5) requires $v^2=\pm2^i3^j\pm1$ with $0\le j\le3$. Since $7\mid v$ and $v^2\le217$, its square would be $49$ or $196$. Neither is among these integers for $i=0,3$. If $t>0$, then $j=0$ and the positive sign for $u$ gives $v^2\le8$, again impossible. For $u<0$ we have $v^2=3^{3t}\pm2^i$. For $i=0$ the integer $v$ is divisible by four, and reduction modulo eight forces the minus sign and even $t$. Two positive squares would differ by one. For $i=3$ the integer $v$ is odd, and reduction modulo eight forces even $t$. The only positive odd squares differing by eight are $1,9$, whereas $7\mid v$. This completes all rows of the primitive classification.
+
+The effective fixed-support construction using R2099 now applies to $A$ itself for every parity of $B$. With the same definitions of $F_T$ and $M_T$ using a bound for $\operatorname{rad}(6c_4)=\operatorname{rad}(6A)$, every original primitive model with $A=\pm 2^h3^t\prod_{q\in T}q^{M_T e_q}$ has full image at all primes $p>37$, simultaneously.
