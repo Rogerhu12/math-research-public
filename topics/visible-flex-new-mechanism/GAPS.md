@@ -4,6 +4,8 @@
 
 全局缺口已有两项可以条件性移除。对于保持原整圈柱带 $|y|\le1.08$ 的新补面，只要连续证明裸 reach $\ge r_0$、$2r_0>b$，原保护带证明即给全时装片 reach $\ge\min\{r_0,.943\}$；原点固定轴段支撑在凹片上一点实际 $<-.130$，不能套在面片上。单个凹片切去的正体积 $m>.037$ 给出对全部刚动不变的定量区分：在 $3.95,4.00$ 至少一时与初始的中心体积惯量相差 $>.0033$，同两时的材料幅皆 $>2.83757$，且至少一时的去标 Hausdorff 距离严格 $>4.5\cdot10^{-8}$（保守下界）。所以新的软区不须另证去标特征唯一性，仍须拿到真实的全域静态等距体，有限网守卫尚不能补此项。 [保护柱带、切除体积与同一达到两幅的时刻](results/R940-the-moving-panel-retains-its-normal-tube-at-smaller-radii-and-its-removed-volume-detects-unmarked-change.md)
 
+另一条判据只需要实际裸球的两个半盘。以真腰弧长给定 $U=e^{2\pi i s/P}$，在两盘各解复调和 Dirichlet 问题。注册圆作用存在恰当且仅当两盘的 Dirichlet 能量都为 $\pi$，且面积推前的所有非径矩 $\int U^p\bar U^q\,dA$（$p\ne q$）皆为零。其中一个经过误差控制的有限矩或能量就能给全体内区重标共同适用的误差下界。该方式保留整个内区实际面积密度，两个线性边值解替代独立的全球坐标拟合；尚无使全部条件成立的载体。 [两整盘的充分必要条件与 ppm 界](results/R940-two-harmonic-disks-and-their-area-moments-characterize-a-whole-sphere-with-the-registered-circle-action.md)
+
 固定旋转密度的另一坐标消元已有 [R930 的全局 Killing 势](results/R930-a-global-scalar-Killing-potential-and-an-exactly-periodic-material-action.md)：在实际诱导度量上解无迹 Hessian 为零，真开柱归一生成元及周期，物理形导后内层对势线性，Lie 导数的上确界控制全时畸变。该定理与算法能移到新球的整自由区；R925 旧输入的误差及厚度不迁移。[邻题的实际势函数与流复核程序](../visible-flex-larger-amplitude/computations/c9e73f4a_hamiltonian_world.py)
 
 相邻课题的不同物件仍须分开。19:35 UTC 复核，较大幅度题的 R1377 保宏幅、像变与管，但共同度量误差为 $.003807$；另一组 R1373–76 的有像变厚闭环面已全时达 ppm、固定度量进一步降至 $2.75\cdot10^{-10}$，材料幅仍 $<.01015D$。R1392、R1394 的两类新帽尚无整圈闭合。精确邻题 R577、R580 已得到同一输入的 25 个角模、两真帽、指定相位的有限系统零，全部高模反馈、非线性零和完整闭族仍开放。原可见闭面 R9036 的 HANDOFF 内容未变，$(.10060355,.171259)D$ 的范围仍不足本题。这里真正缩短的是新软区改形后全时安装与去标验收；全局曲率方程给同一缺口的另一种表述，尚未消去固定度量精确等距与正则性任务。 [较大幅度题](../visible-flex-larger-amplitude/HANDOFF.md) · [精确邻题](../visible-flex-exact-nearby/HANDOFF.md)
