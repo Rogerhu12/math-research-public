@@ -6,6 +6,8 @@
 
 ## 新增结论
 
+- [R1389](results/R1389-whole-angle-herglotz-spectra-and-shared-pose-conditions.md)：**已证全相移Herglotz边界谱与共同姿态条件**。真实肩的体积分等于整圈边界通量；两真正圈焊接须逐阶谱及共同原点平移斜率一致。当前两冻结输入的低两模/轴移不合仅是数值证据；完整两读器/字面已公开。
+
 - [R1388](results/R1388-the-far-negative-cut-exceeds-the-mirror-thickness-budget.md)：**已证指定远半负cut镜双路线的厚度障碍**。保留R1236两旧口和两单位纬圈，接单个负K带至平面测地腰时，各方向宽度与腰曲率迫$D\|S\|_\infty>10.57$，不能达到reach≥D/10；不排其他输入。
 
 - [R1387](results/R1387-a-whole-mixed-row-gives-a-convex-planar-mirror-waist.md)：**已证完整极盘的全混合行闭腰定理**。$r_s=0$、$K<0$、整圈$m=0$与$\mathrm{TV}(r_s)<3$使腰共面、单绕且严格凸；反射匹配全部二阶导数得C²浸入。全体嵌入、reach、宏幅与像差仍须本体支付。
