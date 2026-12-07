@@ -1,0 +1,77 @@
+name: Full-angle reverse mirror branch at increasing amplitude
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/visible-larger-6b811939-reverse-amplitude.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reverse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        order: [13, 17]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 0
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+            /topics/visible-flex-larger-amplitude/computations/reverse_6b811939/
+          sparse-checkout-cone-mode: false
+      - name: Actual pull and immediate rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/reverse-amplitude"
+          git -c merge.stat=false pull --rebase origin main
+          git diff 50b052c2866988f55f27e6192c67ef01faa54dc8 HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md | tee "$RUNNER_TEMP/reverse-amplitude/rules.diff"
+          git rev-parse HEAD | tee "$RUNNER_TEMP/reverse-amplitude/actual-read-commit.txt"
+          test ! -s "$RUNNER_TEMP/reverse-amplitude/rules.diff"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify all original scalar and source inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations/reverse_6b811939
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          identities={
+           "r389_receiver_core.js":(2742,"d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523"),
+           "r389_receiver_cold.js":(1923,"79c99a08ac6851be6ad3e7fe369c0b19a26db990ab5537306483f8630f756dee"),
+           "r389_inner_m_disk.js":(7613,"106ef8eaf9167d4173ec3ae31c107cdc6590d9c27ccf071db5f218411eae7842"),
+           "r389_free_waist_metric.js":(10099,"d4aa33e42b44d6c0c5100a923a4c0a3a05c6eedf73569b8d72cdb98d6559cdad")}
+          for p,(n,h) in identities.items():
+              b=Path(p).read_bytes()
+              assert len(b)==n and hashlib.sha256(b).hexdigest()==h,p
+              print(p,n,h)
+          PY
+      - name: Solve complete eight-amplitude chain and true Cartesian geometry
+        shell: bash
+        env:
+          REVERSE_ORDER: ${{ matrix.order }}
+        run: |
+          set -euo pipefail
+          cd topics/visible-flex-larger-amplitude/computations/reverse_6b811939
+          if test "$REVERSE_ORDER" = 13; then
+            node r389_receiver_cold.js --j 13 --n 512 --nr 21 --steps 480 --amp 0.03,0.20,0.38,0.54,0.64,0.72,0.80,0.86 --worldQ 1024 --worldSteps 1600 --worldNr 27 --capSteps 500 | tee "$RUNNER_TEMP/reverse-amplitude/complete.jsonl"
+          else
+            node r389_receiver_cold.js --j 17 --n 1024 --nr 25 --steps 640 --amp 0.03,0.20,0.38,0.54,0.64,0.72,0.80,0.86 --worldQ 1024 --worldSteps 1600 --worldNr 31 --capSteps 500 | tee "$RUNNER_TEMP/reverse-amplitude/complete.jsonl"
+          fi
+          sha256sum *.js "$RUNNER_TEMP/reverse-amplitude"/* > "$RUNNER_TEMP/reverse-amplitude/identities.sha256"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reverse-cap-mirror-amplitude-complete-${{ matrix.order }}
+          path: ${{ runner.temp }}/reverse-amplitude/
+          if-no-files-found: error
