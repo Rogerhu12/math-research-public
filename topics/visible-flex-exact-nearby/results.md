@@ -397,9 +397,9 @@
 
 - [R535. R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail](results/R535-the-analytic-physical-directional-phase-and-its-complete-hankel-tail.md)：完整单足真角复带和Hankel全高尾，以及全一阶同向gauge的双半权费用；反向和完整高次另计。
 
-## R536–R566 的实际范围与接续
+## R536–R569 的实际范围与接续
 
-首Newton符号统一按[中央修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)；旧R540试场、真R556四模点与真R562八模点分别对待。
+首Newton符号统一按[中央修正](notes/2026-12-07-e68bc6c3-R549-physical-quintic-sign-and-shooting-coordinates.md)；旧R540试场、真R556四模点、真R562八模点与真R567/R568十六模点分别对待。
 
 - [R536](results/R536-two-nonlinear-physically-locked-trials-with-complete-projected-weak-error-bounds.md)：两旧锁定试场的完整投影弱误；首Newton正号源按中央勘误更正。
 
@@ -455,10 +455,16 @@
 
 - [R562](results/R562-eight-nonlinear-material-modes-on-the-complete-meridian-and-both-true-caps.md)：另一真实介质上八物质模式全径向零、两真帽和同一α联合锁。
 
-- [R563](results/R563-two-completely-matched-material-wave-modes-at-the-nonlinear-four-mode-rotation-lock.md)：同一R556点的完整10/13实际北伴随闭合块，det>.00650154、逆<44.0665；其余Schur反馈另付。
+- [R563](results/R563-two-completely-matched-material-wave-modes-at-the-nonlinear-four-mode-rotation-lock.md)：同一R556点的完整10/13实际北伴随闭合块，det>.00650154、逆<44.0665；现已包含全部8..24真17极波，逆<172.491598。与全径低空间/其余角的Schur反馈仍另付。
 
 - [R564](results/R564-all-repeated-wave-interactions-between-the-two-actual-turning-circles.md)：两实际转圈之间第二及所有更高阶波作用，保全部中间频；首阶与有限border另付.
 
 - [R565](results/R565-sixteen-material-modes-at-both-projected-rotation-locks.md)：十六材料角的全部径向H¹、两真raw帽、参数与gauge的完整逆；两实际P3/P7锁点分别<2377.482/<5164.674，P15非线性零另付。
 
-- [R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)：同R556真场的完整高角匹配逆，含全部内部频率；J2^60逆<19，并接非共振中频的混合消元。剩余有限边框及其全部Schur反馈另付。
+- [R566](results/R566-an-effective-inverse-for-the-complete-high-angular-block.md)：同R556真场的完整高角匹配逆，含全部内部频率；J2^60逆<19，现联合消2^20起的指定非例外角，完整混合逆<55；余j<2^20及18091个上段可能角阶和全Schur反馈。
+
+- [R567](results/R567-sixteen-nonlinear-material-modes-and-the-prescribed-physical-rotation.md)：真十六材料角的所有径向方程、两完整原raw帽、双规范与指定α同点为零，E<1.681389e−9；原raw逆<2420.841，余全角方程另付。
+
+- [R568](results/R568-sixteen-radial-equations-with-both-physical-phases-prescribed.md)：在同一真P15径向零上以真根内薄壳同时锁α及任意有限b；b=.7时全整数模型弦*j>.61948073。δ只定性存在，全角非线性零及有效全逆未由此得到。
+
+- [R569](results/R569-the-complete-fredholm-return-at-the-sixteen-mode-two-phase-solution.md)：同R568 P15双相位点的完整高匹配逆limsup≤1/.61948073<1.615，原raw及设计握帽同面；无握donor的physical控制分离有限余核。无有效起始cut/全有限逆/非线性半径。
