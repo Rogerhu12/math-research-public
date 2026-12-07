@@ -1,0 +1,8 @@
+{
+  "source_commit": "5bdff322ce9027839d8247b3c0323738d78d280a",
+  "retained_current_manifest": "results/runs/47868598670/extension-1-read-three-held-fields-after-their-current-material-searches/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1701,
+  "tracked_directory_before_bytes": 199989032,
+  "registry_sha256": "f5dbf4ce009d7eced4e98e37a45e5010a69d575e5397fa63aaa43110f639a2fe"
+}
