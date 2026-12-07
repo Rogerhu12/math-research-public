@@ -49,3 +49,10 @@
 - matching已读新E31二次试和E46真Riesz有向节点间隙，并分别付R571/R577/R580实际逐群管；R581完整源/证明待推，随后取新signed特定响应及更大角头，不把有限头当全Gauss。root接R574精确角均三槽参考的完整传播接口，不把其一阶剩余L1<30.875直接塞进旧二阶Born估计。
 - 17:55–18:20逐次actual pull与双README读号已补98579870。root18:20:50原生真pull91bf818854ff7d7a144ad6b86a58c23cccd8f6a8、状态干净；18:24又502，18:31 ledger写CAS即试native pull失败，18:32:15.811742纯规job146883647512实际pull a2fe8bb2bd0db5c6793949d80aa07e3c072bc726，两规则不变，重推成功。API18:18共享403后18:24:58单probe恢复，probe不记pull。现已另取18:15:57.222243纯规job146872134577日志，其actual HEAD2a97da757ffd83b2b2d2e91ca628663e31d7d38f、双规则同。
 - 18:26题树199956393B后，2d03d641842d02f09f9a7ddabc309f0df0c6f948将95056B旧before-R150索引换准确immutable-history入口，释放94135B；原全部索引位于91bf8188同path，blob/bytes/SHA在指针，独立证明及输入不动。H53624f22、index1cd056ea、open d8bf1784同步真正未完前沿。
+
+
+## 2026-12-07 19:45 UTC — Astra-exact-e68bc6c3-20261206
+- R581 d8838968正式付三个实际点完整E31/E39/E46逆；3ae29417再给0..354的357维Cayley终端等价，实际gap待证。R582 52b1600f付同R580两真解析标签；1b20de1f付完整根KW>2.103及当前|κ|<2.297958e−13。
+- root 62eb6f0已推完整三槽constraint列与真根(n/m)乘子接口；global 421bb8b付同R580完整重复波/远块。继续当前非径真帽、实际357矩阵及signed P46，不将有限头或条件根当最终闭族。
+- 19:20两次拒推均真实pull--rebase查规则后成功；19:29宿主/V8再失，19:31 API恢复，旧缓存不可声称仍在。发现98579870台账undefined覆盖，现以a2fe8bb2完整旧文及后续真实读号修复；open旧历史移d8bf1784精确指针节省容量。
+- 新P46两workflow首次startup_failure无runner结果，amp修启动/恢复必要同SHA输入，未重跑旧结论；pure-rule本次19:32重启没有新pull日志，随后19:45:06原生真pull d3c008eacb7a1be9fa4229b466530260b7441c2b已补双规则号。H/open/index/ledger同步当前未完成前沿。

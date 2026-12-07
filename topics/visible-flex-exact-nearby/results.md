@@ -66,3 +66,10 @@
 - [R579](results/R579-the-signed-physical-phase-at-the-unshelled-twenty-five-mode-zero.md)：原R577全物理signed b∈(.69862440140,.70108918397)，移动根/finite-part/全中间径格完整。真正R580同P24+ρ=α点b∈(.69235791178,.70735567359)，全整数有符号主模型j乘弦>.5714555；真root/q0/V/V′已付，完整波耦合与标签不能由主模型gap省掉。
 
 - [R580](results/R580-the-prescribed-physical-rotation-at-a-twenty-five-mode-meridional-zero.md)：原R497加负带内部宽d1，原25材料Gauss行的全部经向、两真polar投影primitive/两规范与实际ρ=α1693同点为零。53维degree；|ξ*|<3.594e−7、E*<7.017e−11，整ξ±1e−6管有全raw逆<29263及真实脚两面余>2.4347e−9。后续逐槽同根收窄在R579使用|ξ*|<2.482509e−7、E*<4.505093e−11；κ及未投影角仍未消。
+
+- [R581](results/R581-forty-seven-complete-material-meridians-at-three-physical-states.md)：分别在R571/R577/R580三个真实点证明完整H¹径向、两帽、ηκ和规范的E31/E39/E46逆<791675/2359716/209199；含全部零节点函数与原primitive真帽差。R580自身E24<31863。[完整有限终端化](notes/2026-12-07-e68bc6c3-R581-finite-terminal-meridians.md)将同R571的0..354含正翼/参数/规范化为357维Cayley终端矩阵，实际矩阵隙待证，不将化约冒充可逆。
+
+- [R582](results/R582-analytic-characteristic-coordinates-at-the-twenty-five-mode-rotation-root.md)：真正R580 P24+α点的两真逆曲率波标签都解析于宽>.00529的带，sup|ψ′|<1.719，实三阶导与四套同一共轭KAM明确支付，改善R578旧label容器；完整非径帽与高波费用仍须同点计。
+
+R574新增[完整三槽约束列与真根trace](notes/2026-12-07-e68bc6c3-R574-triangular-constraint-column.md)（62eb6f0）：w=v−ic/(2n)保全部槽与独立forcing；真根输出精确为(n/m)R_(m−n)，零输入非零w行消去但constraint/stationary槽保留。新内部j⁻²费不是Frobenius端点界。
+R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exterior-profile.md)（1b20de1f）：明定闭根管内KW>2.103故κ=0；当前仅P24零的实际|κ|<2.297958e−13，未宣称0。[同点完整重复波](notes/2026-12-07-e68bc6c3-R580-complete-wave-interactions.md)（421bb8b）付全二阶及以后作用与远频双向块，首Born、完整有限反馈及非线性根另付。
