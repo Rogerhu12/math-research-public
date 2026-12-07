@@ -97,7 +97,7 @@ class Geometry:
         self.gaps.append(limit-price)
         self.storage.append(price)
 
-    def make(self):
+    def make(self,k_limit=K_LIMIT,d_limit=D_LIMIT):
         # The possible double eigenvalue at an umbilic only affects the local
         # prediction. Each accepted trial is independently repriced.
         ids=np.argsort(abs(self.k).ravel())[::-1]
@@ -105,7 +105,7 @@ class Geometry:
         for ix in ids:
             i,j=divmod(int(ix),2)
             k=self.k[i,j];sg=np.sign(k);p=abs(k)
-            if p<K_LIMIT-.11 or len(selected)>=72:
+            if p<k_limit-.11 or len(selected)>=72:
                 break
             if any(j==oj and np.linalg.norm(self.p[i]-self.p[oi])<.10 for oi,oj in selected):
                 continue
@@ -117,7 +117,7 @@ class Geometry:
             grad=np.zeros((6,3))
             grad[1:3]=self.n_pull(i,z)-2*k*a[:,None]*v
             grad[3:]=h[:,None]*self.N[i]
-            self.record(("k",i,j),sg*self.add_rows(i,grad),p,K_LIMIT)
+            self.record(("k",i,j),sg*self.add_rows(i,grad),p,k_limit)
         hull=ConvexHull(self.ci).vertices
         dist=squareform(pdist(self.ci[hull]))
         dist[np.tril_indices(len(hull))]=0
@@ -128,7 +128,7 @@ class Geometry:
             ii,jj=np.unravel_index(v,dist.shape)
             i,j=hull[ii],hull[jj]
             p=dist[ii,jj]+2*self.r
-            if p<D_LIMIT-.10 or len(picked)>=40:
+            if p<d_limit-.10 or len(picked)>=40:
                 break
             if any(np.linalg.norm(self.p[i]-self.p[a])+np.linalg.norm(self.p[j]-self.p[b])<.22
                    for a,b in picked):
@@ -136,7 +136,7 @@ class Geometry:
             picked.append((i,j))
             direction=(self.ci[i]-self.ci[j])/dist[ii,jj]
             row=self.center(i,-self.r,direction)-self.center(j,-self.r,direction)
-            self.record(("d",int(i),int(j)),row,p,D_LIMIT)
+            self.record(("d",int(i),int(j)),row,p,d_limit)
         gd,jd=cKDTree(self.ci).query(self.co,k=10)
         order=np.argsort(gd.ravel())
         count=0
