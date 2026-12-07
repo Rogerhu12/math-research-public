@@ -71,3 +71,20 @@ sha256sum /tmp/run75-completed-report.json
 ```
 
 Replace the path with the Run76 path for its report. Restore such generated output only in a runtime directory. This ordinary current-tree deletion preserves the full Git history.
+
+## Two further naturally completed finite shells
+
+Root independently read the actual Run71/74 generated receipts and their full mathematical reports. Both receipts have `terminal: true` and child exit 0. This ordinary current-tree retirement removes **81,877 bytes** of derived JSON only. Run73's two snapshots were inspected and retained: later official records report cancellation and unknown suffix science, so they are not called naturally completed. Run77/81/98 and all independent inputs also remain.
+
+| Retired generated path | Bytes | Current Git blob | SHA-256 |
+|---|---:|---|---|
+| notes/run71-darboux-finite-shell-46208926705-1.json | 40261 | bb7a6a4b56f16ba16e1bf091cfe7a041c02bcdf3 | 18bdb1391920c5805c254ab37c3f0fb4a71e99268284b4d895f1fff38e31cb56 |
+| notes/run74-full-angular-codazzi-shell-46209779968-1.json | 41616 | a4ccb7521a36d6b1431b49814eb3da1e56e8a030 | e84e5a335f9877b63f899d71c5ef12a7ba71dc1cd4146864a73518937fe9bae1 |
+
+The unchanged complete reports are [Run71](2026-11-29-run71-three-original-finite-darboux-shell-terminals.md), blob `af04ca51af3b01ca0cbb0b8f1d22427a80150126`, and [Run74](2026-11-29-run74-three-shells-continuous-support-and-finite-terminals.md), blob `65737510830dc0114167afae01e2ac43ae167bb5`. They retain the full mathematical conclusions, actual failures, all three frozen-field refinement records, 21 mesh identities per run and original source/output identities. Run71 completed run 46208926705/job 141177988877 on 2026-11-29 at 01:19:21 UTC; Run74 completed run 46209779968/job 141180661358 at 01:34:20 UTC. Both completed 18 stages and 69 measured phases per family. Their Gram errors and curvatures fail the target; historical grip measurements do not reinstate a removed completion condition.
+
+The complete independent requests remain `computations/run71-darboux-finite-shell-request.json` (24,696 B, Git `e0dd3a65532b30031e60d1908b1f08fadfa9c9b6`, SHA-256 `921f0b7742dab64841db5b4b65eb1b888b6ec46365ce17e2ea5d4c712bd377ca`) and `computations/run74-full-angular-codazzi-shell-request.json` (27,943 B, Git `00dc24517f402e2bcc3aadc6bee5411d3189d3c9`, SHA-256 `d5dad650305643a79599cdfae88c1bb080dd4cb7087ec26f6f855d57fe696ed1`). Original independent designs are `darboux-finite-shell-design-v1.json` (Git `3e9d92c708ca10c4e1c992fc857ec7a5779c52a3`) and `codazzi-full-angular-shell-design-v1.json` (Git `cce24a55b3c9347f3788c59fd6accd5888f8ed26`), in `computations/`. The requests bind all scientific sources and the full runtime restoration protocol; all bound source paths remain.
+
+Original source commits are `6ac52b2dbf8090320a8f6d86548c44e16a53a578` and `5a36b446a953325fab21a13f0e17879a66c8e21e`. Entrypoints are `scripts/resume_20261129/darboux_finite_shell_phase.py` and `scripts/resume_20261129/codazzi_finite_shell_phase.py`, with `--params` the corresponding independent design and `--out` a runtime directory, after the request's restoration and source checks. Use Python 3.12.14, NumPy 2.2.6 and SciPy 1.15.3. The full R780 donor and independently retained binding are described above; neither is removed.
+
+For the exact compact JSONs, use `git show 56b7fe80f00880aed30189fe9565af6465c206f0:topics/visible-flex-larger-amplitude/PATH` into a runtime directory and verify the displayed SHA-256. All historical bytes remain.
