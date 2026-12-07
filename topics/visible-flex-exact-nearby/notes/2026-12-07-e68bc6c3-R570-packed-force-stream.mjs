@@ -1,0 +1,57 @@
+import {closeSync,openSync,writeFileSync,writeSync} from 'node:fs';
+import {join} from 'node:path';
+import {I,fromFloat,add,sub,mul,div,scale,U} from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+import {bernsteinTimePowers} from './2026-12-06-e68bc6c3-R487-angular-time-model.mjs';
+import {prepareDirectedMetricClock} from './2026-12-06-e68bc6c3-R487-directed-metric-primitive.mjs';
+import {directedR487Metric} from './2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs';
+import {packBalancedJets,visitBalancedElements} from './2026-12-06-e68bc6c3-R487-low-schur-bidirectional-elements.mjs';
+import {physicalGalerkinWeights} from './2026-12-06-e68bc6c3-R487-low-schur-true-physical-projection.mjs';
+import {certifiedPhysicalBasis} from './2026-12-06-e68bc6c3-R487-certified-physical-angular-dft.mjs';
+import {timeBallAlgebra,upper} from './2026-12-06-e68bc6c3-R487-green-time-ball.mjs';
+import {sampleAngularTimeModel} from './2026-12-06-e68bc6c3-R487-green-cubic-trial.mjs';
+import {readVerifiedPhysicalCache} from './2026-12-06-e68bc6c3-R487-verified-physical-artifact.mjs';
+import {cosine,physicalFields,output} from './2026-12-07-e68bc6c3-R570-packed-signed-forcing.mjs';
+const [cache,dir,sh,co]=process.argv.slice(2),shard=Number(sh),count=Number(co);
+if(!Number.isInteger(shard)||!Number.isInteger(count)||shard<0||shard>=count)throw Error('invalid shard');
+const packet=readVerifiedPhysicalCache(cache,'089fa830ef42879b586536363984511fa62add8085d2d076d5bc77e562953cfb');
+const runtime=packet.makeRuntime(),{state,times}=runtime,O=8,half=512,E=25,B=timeBallAlgebra(O);
+const metric=directedR487Metric(packet.metricData,{eta:state.gamma,lambda:state.lambda_metric,order:9});
+const mt=prepareDirectedMetricClock(metric,[...new Set([...times,5.05,6])].sort((a,b)=>a-b),{tolerance:'1e-18'});
+if(mt.pieces.length!==11906)throw Error('original material time partition');
+const geo=certifiedPhysicalBasis({size:half*2,degree:195,warp:0}),N=half+1,cut=v=>v.map(a=>a.subarray(0,N));
+const basis={...geo,size:N,C:cut(geo.C),S:cut(geo.S)},pr=physicalGalerkinWeights(48,half,'.045'),weights=[],qt=1n<<128n;
+for(let i=0;i<N;i++){const node=Array.from({length:N},(_,k)=>k===i?[qt,qt]:[0n,0n]);weights.push(pr.project(node,0n,false).slice(0,E).map(z=>{
+ const l=Number(z[0])/2**128,h=Number(z[1])/2**128,m=(l+h)/2;
+ return [m,upper(Math.max(m-l,h-m)+3e-16*(Math.abs(m)+Math.abs(l)+Math.abs(h))+1e-36)];
+}));}
+const alias=pr.tailQ128.map(v=>upper(Number(v)/2**128*(1+1e-15)+1e-35)),a=fromFloat(state.warp),a2=mul(a,a),den=sub(U,a2);
+const J=cosine([[scale(div(add(U,a2),den),3)],[scale(div(a,den),6)]]);
+const Y=v=>cosine(v.map(bernsteinTimePowers));
+const pt=(s,i)=>B.make(s.powers.map(v=>v[i]),s.error),fd=openSync(join(dir,'packed-'+shard+'.bin'),'w'),head=[];
+let ordinal=0,peak=0,low=0,worst,pre=0;
+const lo=Math.floor(mt.pieces.length*shard/count),hi=Math.floor(mt.pieces.length*(shard+1)/count);
+try{
+ visitBalancedElements(packBalancedJets(runtime),mt.times,(i,l,r,v)=>{
+  const k=ordinal++;if(k<lo||k>=hi)return;
+  const h=mt.byInterval.get(l+'|'+r);if(!h)throw Error('changed scalar/metric clock');
+  const m=h.model,wi=cosine([h.reciprocal],[h.reciprocalRemainder]),u=cosine([m.u],[m.uRemainder]),kk=cosine([m.k],[m.kRemainder]);
+  const M=physicalFields(Y(v.v),Y(v.p),Y(v.q),u,kk,wi,J);
+  const WF=output(M.F,O),WW=output(M.W,O),wout=output(wi,O),uout=output(u,O);
+  const F=sampleAngularTimeModel(WF,basis,O),W=sampleAngularTimeModel(WW,basis,O),
+   bs=m=>B.fromIntervals(m.l.map((a,k)=>[a[0],m.h[k][0]]),m.error[0]),
+   wic=bs(wout),uc=bs(uout),wsq=B.inverse(wic),out=new Float64Array(E*(O+2)),absS=new Float64Array(out.length),er=new Float64Array(E);
+  for(let v=0;v<N;v++){const a=B.sqrtInverse(pt(W,v)),f=B.multiply(pt(F,v),B.multiply(wsq,B.multiply(a,B.multiply(a,a)))),nf=B.norm(f);
+   for(let j=0;j<E;j++){const[c,fee]=weights[v][j],off=j*(O+2);for(let h=0;h<=O;h++){const z=c*f.c[h];out[off+h]+=z;absS[off+h]+=Math.abs(z);}
+    er[j]=upper(er[j]+upper(Math.abs(c)*f.e+fee*nf));}
+  }
+  for(let j=0;j<E;j++){let b=upper(er[j]*(1+4e-13)+upper(2e-7*alias[j]));for(let p=0;p<=O;p++)b=upper(b+upper(4e-13*absS[j*(O+2)+p]));out[j*(O+2)+O+1]=b;}
+  peak=Math.max(peak,out[O+1]);pre=Math.max(pre,WF.error[0]);low+=(r-l)*out[O+1]**2;
+  if(peak===out[O+1])worst=[l,r,WF.error[0],F.error,ww(wsq),out[O+1]];
+  const bytes=Buffer.from(out.buffer);for(let w=0;w<bytes.length;){const n=writeSync(fd,bytes,w,bytes.length-w);if(n<=0)throw Error('incomplete projection stream');w+=n;}
+  head.push([l,r,B.norm(wic),B.norm(uc)]);
+  if(head.length===1||head.length%500===0)console.log('PACKED_FORCE_PROGRESS',JSON.stringify({shard,k,l,worst,meanRadiusSquared:low,peak}));
+ });}finally{closeSync(fd);}
+function ww(q){return B.norm(q)}
+if(ordinal!==mt.pieces.length||head.length!==hi-lo)throw Error('incomplete meridian');
+writeFileSync(join(dir,'packed-'+shard+'.json'),JSON.stringify(head));
+console.log('PACKED_SIGNED_FORCE',JSON.stringify({state:packet.stateSha256,clock:packet.timesSha256,shard,lo,hi,pre,peak,meanL2:Math.sqrt(low),worst}));
