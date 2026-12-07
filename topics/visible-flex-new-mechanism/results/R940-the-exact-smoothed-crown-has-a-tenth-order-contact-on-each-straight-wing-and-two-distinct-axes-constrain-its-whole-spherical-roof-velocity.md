@@ -67,3 +67,37 @@ For reference, the central maximal line is $4.744\le l\le7.944$, including the t
 | Sixth piece | 1.04784, 3.75191 | .50223 |
 
 The actual tests above are analytic. The scale checks are floating-point evaluations of the original source formulas. Fixed material intervals inside the outboard lines persist for a small initial phase interval; their endpoints move at larger phases. The reference proof addresses infinitesimal isometries about the true smoothed initial surface. In a finite comparison the cofactor in the height-difference equation also contains the second shape operator of the unknown immersion. The initial curvature product of order seventeen and a pointwise curvature bound do not by themselves identify the vanishing orders and angular coefficients of that second operator. The eighteen-dimensional linear lifting accordingly gives no uniqueness theorem for arbitrary finite $C^2$ isometries at this interface.
+
+## Finite comparison with a one-sided spatial regularity assumption
+
+There is a finite rigidity result when the straight wing stays in its given plane through an open contact arc. Assume the material map agrees with a rigid placement on the planar side of that arc, and its height relative to that placed plane is $C^{12}$ up to the arc **from the curved side** in the initial meridional arclength and angle. No derivative with respect to time is assumed. Choose the sign of the positive curvature branch to agree with the initial immersion. Reversing this choice gives its reflection in the clamping plane.
+
+Write $u=s-s_0$ for meridional arclength into the bend, so $g=du^2+P(u)^2d\theta^2$, $P(0)=a$, $P'(0)=1$. Arclength on the initial graph is obtained by integrating $\sqrt{1+\phi'^2}$, an analytic function on the curved side with value one at the edge. Thus its initial signed height $h_0$ has the expansion $c u^{10}+O(u^{11})$, $c\ne0$, and $K=k_{17}u^{17}+O(u^{18})$, $k_{17}>0$. The candidate height $h$ has $h=h_u=0$ at the arc. Its full Darboux equation is
+$$
+ h_{uu}(h_{\theta\theta}+PP'h_u)
+ -(h_{u\theta}-P'h_\theta/P)^2
+ =KP^2(1-h_u^2-h_\theta^2/P^2).
+$$
+The $C^{12}$ assumption supplies expansions with two angular or radial differentiations wherever used below. If the first term is $a_j(\theta)u^j$ with $2\le j\le10$, the leading left coefficient is $a j^2(j-1)a_j^2 u^{2j-3}$. The mixed square starts one order later. Applying this successively at all angles rules out every jet from two through nine and forces the tenth coefficient to equal $c$ on the chosen branch. In particular, at order ten one can compare both sides including where a candidate coefficient might have vanished, because the curvature coefficient is strictly positive. This derivation uses the new height itself; it does not assume that a second shape operator degenerates at the initial rate.
+
+Set $H=(h+h_0)/2$, $w=h-h_0$, and
+$$
+ A=H_{\theta\theta}+PP'H_u,\qquad B=H_{uu},\qquad C=H_{u\theta}-P'H_\theta/P .
+$$
+The coefficients $A/u^9$, $B/u^8$, $C/u^9$ extend with bounded first derivatives to small closed angular subarcs. For example $A,C$ have ten continuous derivatives, so division by $u^9$ after their first nine vanishing Taylor coefficients leaves a continuously differentiable quotient. Their respective boundary values are $10ac,90c,0$. Consequently $PP'B/A-9/u$ is bounded. Subtracting the two nonlinear equations uses exactly these averaged coefficients since both the determinant of a two-dimensional symmetric matrix and the squared gradient are quadratic. For $u>0$ it gives
+$$
+ w_{uu}+\frac{B}{A}w_{\theta\theta}
+ -2\frac{C}{A}w_{u\theta}
+ +\left(\frac{PP'B}{A}+\frac{2KP^2H_u}{A}\right)w_u
+ +\left(\frac{2P'C}{PA}+\frac{2KH_\theta}{A}\right)w_\theta=0.
+$$
+Put $u=|z|^2/4$ for $z\in\mathbb R^{18}$ as above, and $W(z,\theta)=w(u,\theta)$. The lifted principal part is
+$$
+ \Delta_z W+\frac{u B}{A}W_{\theta\theta}
+ -\frac{C}{A}\,z\cdot\nabla_z W_\theta .
+$$
+Indeed the $9/u$ term supplies the remaining radial terms of the eighteen-dimensional Laplacian. The coefficients of $z\cdot\nabla_z W$ and $W_\theta$ are respectively $(PP'B/A-9/u+2KP^2H_u/A)/2$ and $u(2P'C/(PA)+2KH_\theta/A)$, both bounded. The principal coefficients are Lipschitz and are uniformly elliptic in a small full neighborhood of the axis: on it the symbol is $\operatorname{diag}(I_{18},9/a)$. The lifted difference solves the equation weakly across that axis. It is $C^2$ there, and the axis has zero Lebesgue measure. It vanishes identically on the axis and is invariant under every rotation of $z$.
+
+For clarity, zero values on such a high-codimension axis work here because of the rotation invariance of the **solution**. Suppose it is nonzero in every neighborhood of an axis point. Strong unique continuation for uniformly elliptic equations with Lipschitz principal parts and bounded first-order terms implies finite order of vanishing there. Thus along some $r_j\downarrow0$ the ratios of the squared $L^2$ integrals over $B_{2r_j}$ and $B_{r_j}$ stay bounded: if every sufficiently small doubling ratio exceeded any assigned power of two, dyadic iteration would give infinite order. Normalize the functions on the rescaled unit ball to have $L^2$ norm one. On the doubled ball their $L^2$ norms are bounded. Interior estimates for these uniformly elliptic equations give a subsequence converging locally uniformly on the doubled ball, as well as strongly in $L^2$ on the unit ball. One can use the divergence form after absorbing the bounded derivatives of the principal coefficients into the first-order terms, followed by Caccioppoli and interior Hölder estimates. The constant-coefficient limiting equation is elliptic, the lower-order coefficients scale to zero, and the limit still has norm one. It is analytic, rotationally invariant in $z$ and zero on the $\theta$-axis. The radial power-series recursion used above for the frozen operator forces it to vanish, a contradiction. Thus $h=h_0$ locally. See [Garofalo and Lin, Unique continuation for elliptic operators](https://doi.org/10.1002/cpa.3160400305).
+
+On this same one-sided collar the horizontal projected metrics of the two maps equal $g-dh_0^2$ and their projected images are regular. Two orientation-compatible local Euclidean isometries with the same projection on the planar edge therefore agree. A curve arc already excludes the reflected planar Euclidean motion if needed. This gives equality of the actual immersions there. Any extension along a connected strictly positive part to which positive-curvature unique continuation for the two actual immersions applies consequently keeps that rigid placement. For example the properly oriented $C^{2,1}$ case is covered by [Ghomi and Spruck, Rigidity of nonnegatively curved surfaces relative to a curve](https://arxiv.org/abs/1805.02580). The local finite comparison at the edge uses the stated one-sided $C^{12}$ and a planar clamped wing. The problem's spatial $C^2$ bound and the low hard strip alone supply neither of these conditions.
