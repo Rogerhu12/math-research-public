@@ -252,3 +252,11 @@
 - [整滚动环面两反号真剪切的谐周期二次界](results/R940-the-two-opposite-physical-shears-of-the-rolling-torus-have-a-complete-quadratic-conductivity-and-period-bound.md)。322361个有向叶盒全过，能量上下因子为 $1+2.65\sin^2\beta$。同一输入的[整法向图实际拒步](notes/2026-12-07-normal-graph-control-on-the-complete-period-coordinates-of-the-rolling-torus.md)保留了全两jet、物质位移及两侧球。
 
 - [Compact attainment of the two-disk defect with a continuum tube and a geometric mean-curvature budget](results/R940-a-minimizer-of-the-two-disk-symmetry-defect-exists-among-thick-spheres-with-a-geometric-mean-curvature-budget.md)
+
+- [双真实插筒环面共用严格标记共形类与总面积](results/R940-a-nonconvex-rolling-torus-has-one-exact-marked-conformal-class-one-total-area-and-simultaneous-strict-thickness-and-two-displacement-bounds.md)。全时 reach 超过 $.1D_0+.00134555$，同一末态同时满足两种位移。精确共同度量还受完整平片尺寸约束。
+
+- [在真正弯曲侧边上匹配两平筒尺寸及全物总积](results/R940-a-real-change-of-the-curved-spine-side-preserves-both-flat-cylinder-dimensions-and-total-area-throughout-the-visible-thick-torus-motion.md)。整非凸脊的侧长修正小于 .0056，保留全时厚度及同步位移。
+
+- [任同调注册下共同度量的低频面积约束](results/R940-a-common-metric-at-finite-tolerance-constrains-the-area-fourier-coefficients-of-a-marked-torus-under-every-isotopic-registration.md)。包括实际两周期、平坦提升残差、有限容差宏幅上界及调和坐标试函数误差。
+
+- [真实世界场的谱导数与有限工作集未闭](notes/2026-12-07-the-full-eulerian-rolling-torus-metric-derivative-and-the-unresolved-geometry-working-set.md)。原24轮末尚余56个物理限制行，未执行任何非线性试步。
