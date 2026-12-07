@@ -1,0 +1,29 @@
+{
+  "sources": {
+    "rods.py": "01398ff0cdb6f1fd47e3ca91d1ae457a168c07f7",
+    "whole.py": "aadb367a9e88127f380c2ccb7c75db8ea14fb941",
+    "tensor.py": "9e91009af970367a7765d3eb4c374f6eef01d11a",
+    "template.py": "cecce1160dbd8f964987070045c95607b7bf8c5a",
+    "physical.py": "170fda5df629a7e9116bd3c436cc5a06f7d480a1",
+    "pathwindow.py": "7c3eb2854f0b58ff22d0ebbf5ee765a940ec54f1",
+    "newtail.py": "32181fe9845922c1be88c9c8efbf9ee40e813b47"
+  },
+  "source_run": 47743081454,
+  "artifact": 16026817527,
+  "sha256": "c1fef91bde109b7bb64f77b73c605c6ff9a717186175e9f5a0166a1c4ec5b023",
+  "positive_collar_run": 47750453550,
+  "receivers": [
+    0,
+    1
+  ],
+  "cut_stations": [
+    0.14,
+    0.23,
+    0.31,
+    0.39
+  ],
+  "iterations": [
+    110,
+    125
+  ]
+}
