@@ -54,33 +54,7 @@ jobs:
           node "$source_dir/material_residual_polynomials_test.mjs"
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16009714893/zip" > "$output_dir/metric.zip"
           unzip -q "$output_dir/metric.zip" -d "$output_dir/actual-metric"
-          radial_model=$(rg --files "$output_dir/actual-metric" | rg '(^|/)metric.ndjson
-          for pair in '1536 268'; do
-            read -r angles cap <<< "$pair"
-            python "$source_dir/material_mobius_wave_design.py" "$output_dir/input" "$notes" "$output_dir/input/metric6.json" "$output_dir/results/defects-$cap.json" --trial-dir "$output_dir/trial" --sections "$output_dir/clock" --order 10 --angles "$angles" --cut "$cap" &
-            calc_pid=$!
-            while kill -0 "$calc_pid" 2>/dev/null; do
-              if (( $(date +%s) - check_stamp > 2400 )); then
-                git pull --rebase --no-stat origin main
-                test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
-                test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
-                check_stamp=$(date +%s)
-              fi
-              sleep 15
-            done
-            wait "$calc_pid"
-            for side in 0 1; do
-              python "$source_dir/verified_material_wave_panels.py" "$output_dir/input" "$output_dir/trial/j10-cut$cap-side$side.bin" "$output_dir/results/continuous-$side.json" --cut "$cap" --nodes 2048 --times 4.7496668 4.974138 5.44979216 5.69392692 5.9885942 5.99996 6.23084
-            done
-          done
-      - name: Retain the two short numerical observations
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: material-directed-wave-panels-${{ github.run_id }}
-          path: ${{ runner.temp }}/material-dual/results/*.json
-          retention-days: 2
-)
+          radial_model=$(rg --files "$output_dir/actual-metric" | rg "metric[.]ndjson$")
           test -f "$radial_model"
           cp "$radial_model" "$output_dir/input/metric.ndjson"
           check_stamp=$(date +%s)
@@ -98,6 +72,9 @@ jobs:
               sleep 15
             done
             wait "$calc_pid"
+            for side in 0 1; do
+              python "$source_dir/verified_material_wave_panels.py" "$output_dir/input" "$output_dir/trial/j10-cut$cap-side$side.bin" "$output_dir/results/continuous-$side.json" --cut "$cap" --nodes 2048 --times 4.7496668 4.974138 5.44979216 5.69392692 5.9885942 5.99996 6.23084
+            done
           done
       - name: Retain the two short numerical observations
         if: always()
