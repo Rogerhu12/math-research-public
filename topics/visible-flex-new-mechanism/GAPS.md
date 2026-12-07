@@ -1,6 +1,10 @@
 # 离完成还缺什么
 
-截至 2026-12-07 08:53 UTC，仍须构造一整个闭面在同一材料度量下的连续大幅弯曲，并在同一族上验证全管、标记位移与去标变化。新参考有完整、可复现的光滑初面和一阶必要量。现有计算尚未把这个初面推进到合格的非零相位。
+截至 2026-12-07 09:54 UTC，仍须构造一整个闭面在同一材料度量下的连续大幅弯曲，并在同一族上验证全管、标记位移与去标变化。新参考有完整、可复现的光滑初面和一阶必要量。现有计算尚未把这个初面推进到合格的非零相位。
+
+## 闭环面上的一个标量度量条件
+
+现有一族完整光滑、同共形类、同总面积的闭环面，初径为 $3$，全时法半径 $>.362$，两标在全体刚体下的材料幅 $>.9984$。两端包围的体积不同，故去标签的像也发生了变化。把两条周期均规范成 $2\\pi$，在同一等温坐标里，仍须使各时材料面积密度成为同一函数。允许初末的实际环面分别改形时，还须匹配两项共形模数；唯一剩余的坐标自由是一个全域材平移。此前强加上下镜面且四标在末态分到两条镜面纬圈的分支已由调和周期严格排除精确等距。新两标族不受该四标限制。[完整面积保持基准](results/R940-a-complete-area-registered-genus-one-motion-has-a-third-diameter-material-displacement-and-two-free-intrinsic-metric-components.md) · [共形族的实际公式、几何预算与规范周期](results/R940-the-full-torus-harmonic-registration-and-a-conformal-closed-movie-with-two-material-marks-leave-one-scalar-density-to-match.md)
 
 ## 当前的完整初面与真实运动检验
 
@@ -8,7 +12,7 @@
 
 另一种设计把整盘释放，只固定八条真实标记轨道，同时让闭初形决定共同度量。解析熵参考的局部世界坐标基在 5008 个真实位置上能精确消去八标位置。原整时测试 47774994308 在相位 $.05$ 的独立度量误差为 $.1486$、曲率峰 $2.19$；到 $\pi/4$ 为 $2.7875$ 和 $2124$。当前分支改由已有厚几何出发，初形与等距首速联动后仍须检验完整非线性时间段。该八标问题与上一个严保上盘的参考有不同约束。
 
-Enneper 的两个较宽侧翼已有严格连续硬源。$q=1.075$ 的相对光滑完整初体有法管 $>.4299$、$D_0<4.28508$；$q=1.10$ 的独立物体有法管 $>.4449$、$D_0<4.426511$。在 541 个材料标记和实际缩短路径的有限筛选中前者至 $.70$、后者至 $.65$ 未发现违例；后者在 $.70$ 有违例。另一个与之区分的 $q=1.075$、熵宽 $.0001$ 的完整解析初面有严格法管 $>.435189$、$D_0<4.28717$。八个真实初足的注册误差 $<2\cdot10^{-9}$，预设终标的全刚体材料幅 $>1.3047019$。放开初形取七次实步后 $.05$ 时的整面度量误差仍为 $.2471$；在原证明的解析初面上逐时改速，五次实步到 $.016301875$，5008 站度量误差 $.0873743$。没有获得同一闭面度量的达标运动。[连续硬初体](https://github.com/Rogerhu12/math-research-public/actions/runs/47778729500) · [宽熵初面、八个真足和两种完整延拓](results/R940-eight-true-material-stations-on-the-broadened-analytic-Enneper-reference-retain-the-full-motion-budget-at-entropy-width-one-ten-thousandth.md) · [非实盘的整初形一二阶消元](notes/2026-12-07-choosing-an-entire-initial-metric-after-eliminating-its-marked-material-velocity.md)
+Enneper 的两个较宽侧翼已有严格连续硬源。$q=1.075$ 的相对光滑完整初体有法管 $>.4299$、$D_0<4.28508$；$q=1.10$ 的独立物体有法管 $>.4449$、$D_0<4.426511$。对第一物的完整连续硬盘，现已证明任何一对硬标的真初内距至少为所有相位 $0\\le t\\le .60$ 的对应裸弦；终端全刚体材料幅 $>1.305029916$。这仍留下自由帽的共同度量。第二物的 541 标与实际缩短路径有限检验在 $.65$ 未发现违例，在 $.70$ 有违例。[连续硬盘长度证书](https://github.com/Rogerhu12/math-research-public/actions/runs/47792693965)另一个与之区分的 $q=1.075$、熵宽 $.0001$ 的完整解析初面有严格法管 $>.435189$、$D_0<4.28717$。八个真实初足的注册误差 $<2\cdot10^{-9}$，预设终标的全刚体材料幅 $>1.3047019$。放开初形取七次实步后 $.05$ 时的整面度量误差仍为 $.2471$；在原证明的解析初面上逐时改速，五次实步到 $.016301875$，5008 站度量误差 $.0873743$。没有获得同一闭面度量的达标运动。[连续硬初体](https://github.com/Rogerhu12/math-research-public/actions/runs/47778729500) · [宽熵初面、八个真足和两种完整延拓](results/R940-eight-true-material-stations-on-the-broadened-analytic-Enneper-reference-retain-the-full-motion-budget-at-entropy-width-one-ten-thousandth.md) · [非实盘的整初形一二阶消元](notes/2026-12-07-choosing-an-entire-initial-metric-after-eliminating-its-marked-material-velocity.md)
 
 ## 已知完整族与缩放检验
 
