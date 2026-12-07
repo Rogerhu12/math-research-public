@@ -4,7 +4,7 @@
 
 完成仅指全部非 CM E/Q 的绝对异常素数界，或真正完整无界反例族。**尚未完成，持续处理全部原输入。** 当前压缩前逐字原文见[至R2112三挠标记开放问题档案](open-archive-2026-12-07-through-R2112-marked.md)，内链此前各档案；全部旧结论与未排量词继续有效。完整覆盖账见[GAPS.md](GAPS.md)，全部正式证明见[results.md](results.md)。
 
-本次整理前逐字全文见[最新开放档](open-archive-2026-12-07-through-R2114-support35.md)，内链全部旧档；仅压缩已证摘要与重复导航，所有未付段保留。
+本次整理前逐字全文见[最新开放档](open-archive-2026-12-07-through-R2114-split-residues.md)，内链全部旧档；仅压缩已证摘要与重复导航，所有未付段保留。
 
 ## 当前必须保留的输入
 
@@ -139,25 +139,25 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 
 ### 原四/八层新增已付接口
 
-**R1933应用补充：原四/八层任意Cartan号与p处分歧的同系统中央零**：[同一R1933](results/R1933-original-octahedral-rank-bridge-and-forced-zero.md)。 已证部分见正文及本次档案。
+已证全文见上述逐字档及对应正式证明。
 仍要在这些同一原八面体分量上给真正可矛盾的反向输入；仅增加中央零或秩下界不能消去所有大p。对十六层，二次角色读不到最高Cartan主单位，不能照抄八层证明。
 
 
 ### 匹配二Selmer和配对已付
 
-**R2114应用补充：匹配正CM的个别二Selmer与零配对**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。 已证部分见正文及本次档案。
+已证全文见上述逐字档及对应正式证明。
 继续查实际比较曲线的秩零/二主阶，或让原p主类与已付二配对合成可矛盾的阶。配对为零已经核实，不能继续把这两个同号类本身的互配当作非零候选。
 
 
 ### 匹配自然根的完整单位条件
 
-**R2114应用补充：自然底Gaussian平方与NR素完整立方单位**：[同一R2114](results/R2114-fourth-power-contact-growth-from-the-two-actual-two-division-fields.md)。 已证部分见正文及本次档案。
+已证全文见上述逐字档及对应正式证明。
 继续用这些真实局部立方单位与正/负自然根的全局关系；仅证明有若干必要活动素或估值增长，仍不足以消去所有原参数。
 
 
 ### 全端点的逆Selmer已付
 
-**R2112应用补充：全端点的真逆Selmer与共用P次域**：[同一R2112](results/R2112-two-rational-points-in-the-original-eisenstein-CM-Selmer-group.md)。 已证部分见正文及本次档案。
+已证全文见上述逐字档及对应正式证明。
 下一步只可用同一原扭/原域上的真实反向秩、Sha或局部证书；辅助B的rank≥2不是原C的rank结论。p|W的局部零和全局非零必须分别跟踪。
 
 
@@ -243,3 +243,8 @@ R2112及§5：同一原两点的完整Selmer转运、每处阶、极点质量界
 ### 原立方剩余与固定共幂域的余门
 
 [完整证明](results/R2114-cubic-residues-and-primitive-split-factors.md)已在实际pole的立方剩余或联合虚S单位测试下给指定阶活动素及其原符号。仍须处理所有测试均相容、未在B_d分裂的原极点和任大活动支撑；Chebotarev相容例只是整数输入，不是异常曲线。
+
+
+### Runge 与全部实际立方相位后的输入
+
+[完整证明](results/R2114-runge-estimates-and-all-original-cubic-residue-labels.md)已付同一原塔的实逼近、惰质量和每个split相位对的大小门；匹配对角任两层皆不活动会迫原x−ey具有H₀^(2/3±ε)的非平相位部分。仍须处理这些必要相位全部相容的原整数，并把首p的Oε(p logp)有效门与真正可用的高度常数比较。相位个数下界和任大P下的支撑增长不构成绝对p界。

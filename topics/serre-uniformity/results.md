@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R2114应用补充：同一原本原塔的Runge估计与全部立方相位**：[完整证明](results/R2114-runge-estimates-and-all-original-cubic-residue-labels.md)。任指定s个原因子，以两整性行的共同核J和b=|J|构造非零整Padé行；近轴/对角的指数为b/(b−1)+ε，惰质量指数1/b+ε。若各因子皆不活动，则实际V的每个非平立方相位对都须有H₀^(2/b±ε)大小的真实split素幂支撑，共至少(b−1)/2个不同素；匹配对角任两层有b=3。首p两号的有效高度门为logH₀=Oε(p logp)，无类数假设；任大相容支撑及绝对p界仍未排。
+
 - **R2114应用补充：原极点立方剩余与固定共幂域**：[完整证明](results/R2114-cubic-residues-and-primitive-split-factors.md)。原split M极点若p非立方则每层至少一准确阶活动；p立方而互补根非立方则两号皆活动。一般d保顶层修正，固定d的虚S单位域B_d及联合剩余向量测试给所有 \(jp^t\) 阶，\(j\mid2d,j>2\)，无类数假设。额外p立方且p∤d给τ(2d)h枚及显式支撑积界；3|j者真split M且两原符号明确。d=9只需四个明确立方测试。与实际CM相位的重叠已核，任大相容支撑仍未排。
 
 - **R1931应用补充：本原主系列全轨与原spin能量**：[完整证明](results/R1931-primitive-principal-series-and-the-original-spin-energy.md)。任真极点，在 \(p/2^{2s}>5s(\sqrt p+1)\)、\(s=2^{\omega((p-1)/2)}\) 时，每个本原偶PS系统承载原三核 \(T\)。同阶球型spin反向行有 \(pE_k\ll(s\sqrt p+s^2)L_k^2\)，无穷邻点的单点质量及 \(p\mid k\) 的精确Jacobi恒等式均包含。一般阶条件 \(p/2^{T_d}>5T_d(\sqrt p+1)\) 给整轨；密度一p上PS中除 \(o(p^2)\) 外同时满足各实际2/3/4/8核的原条件及相应秩增长。未证明原反向行非零，也未消稀疏孤立大p。

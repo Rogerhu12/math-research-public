@@ -413,3 +413,11 @@ primitive PS已推ae5247b312af7b9e9b827df2cdf3fe888531fada，正文5ff8c61a5ffb5
 2026-12-07 20:53:19 UTC，root恢复后新partialclone并原生actual pull --rebase成功，公库已读HEAD1ad5ed0d3478d4be0abf384e11e13c2a0471dbb0，完整stdout已读；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。最近私库成功actual pull仍为20:36:57、HEADf393484b80524a6c3b1a569efaea344a337c2736，私根f91824ac60d4bc6180e9920d249caacfde83f714、QUEUE28f4f7454f964cbe717eb592ed14087d037cec21已核，本题本会话进行中。20:53私库pull45秒超时，立即继续退避重试；失败不计成功。下一双库actualpull≤21:25 UTC。每pull比较README，有变只读diff并执行；mutation error/nonff立即pull --rebase再推，不force、不重放失败树。
 
 2026-12-07 20:59:51 UTC，root本次正式提交后原生actual git pull --rebase成功，已读HEADd1f12b4bba1e17b3d1694aec3bec16b70cfb7da0；根/题README仍b9484a599d60e395cafa7258690df32bca330fc2/ff744c6830a98acbdfad473790b5efdc39abf810，差异为空。
+
+
+## 2026-12-07 UTC — R2114同一原塔的Runge与全部实际立方相位
+
+**R2114应用补充：同一原本原塔的Runge估计与全部立方相位**：[完整证明](results/R2114-runge-estimates-and-all-original-cubic-residue-labels.md)。任指定s个原因子，以两整性行的共同核J和b=|J|构造非零整Padé行；近轴/对角的指数为b/(b−1)+ε，惰质量指数1/b+ε。若各因子皆不活动，则实际V的每个非平立方相位对都须有H₀^(2/b±ε)大小的真实split素幂支撑，共至少(b−1)/2个不同素；匹配对角任两层有b=3。首p两号的有效高度门为logH₀=Oε(p logp)，无类数假设；任大相容支撑及绝对p界仍未排。
+root全文审ab63eef9/c232e570共22,974字符；独核不同分圆零点的Kummer独立、两个整数指数行、有理零的完整范数、所有惰处及3/p分母、各split处同一真实相位和首p系数界。证明不需Padé行列式指定非零，初等线性代数完整写出。符号对角大小统一使用绝对值；负对角直接落大|V|分支。首p的Oε(p logp)门与旧上界同量级，尚未比较可用常数，绝不记作消去原输入。
+改写前H9413B/open29600B逐字归档于through-R2114-split-residues两档；open只缩已证四节导航，全部未付段保留。split-residue正式已推eb9706485314c37e175fb8fc8cc97a10b8d53321，完整七文件blob已确认。21:04执行器再断线、21:05 app API403时继续全文推导，恢复后新clone接续。
+2026-12-07 21:06:26/32 UTC，root恢复后两个新partialclone分别actual git pull --rebase成功；公库已读HEAD10ddce16c1191c02ff49da57ed50973afd5949da，私库已读HEAD22e9d6f7f17eb54cb3a66a0741d6c74b0938e3bc，完整stdout均已读。公根/题README仍b9484a599d60e395cafa7258690df32bca330fc2 / ff744c6830a98acbdfad473790b5efdc39abf810，私根仍f91824ac60d4bc6180e9920d249caacfde83f714，差异全空；QUEUE blob28f4f7454f964cbe717eb592ed14087d037cec21，本题仍本会话进行中。21:04旧私库session在exec断线后失败，未冒充成功；21:05 Actions回退因API403未启动，21:06改走实际native成功。下一双库pull≤21:55 UTC。
