@@ -1,0 +1,26 @@
+{
+  "inputs": [
+    "H=.60 restore the actual first irregularly resolved continuation point into the exact linear gauge and refine its independent physical metric",
+    "H=.72 independently shaped waist with regular-cap-matched second harmonic B=.25, chosen from the linearized focal/diameter screening"
+  ],
+  "input_artifact_id": 16070036547,
+  "source": "aef4c75cf4fdb121bf2757390a0e16641d4ab2b5",
+  "discretization": [
+    [
+      30,
+      23,
+      8
+    ],
+    [
+      42,
+      32,
+      10
+    ],
+    [
+      54,
+      43,
+      12
+    ]
+  ],
+  "sampled_acceptance": "true physical two-jets under independent reevaluation"
+}
