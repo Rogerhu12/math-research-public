@@ -1,0 +1,23 @@
+{
+  "archive": {
+    "archive_id": 16030766729,
+    "archive_name": "q151-extension-47751453902-1-H040-fixed-sync-return105-continue-actual-650-material-trial-from-tile-1722",
+    "archive_bytes": 489756,
+    "archive_sha256": "dd26a1b55743f11bea9b1b9245d700de16be5ee7eae171f08c014a49a1b13475",
+    "run_id": 47751453902,
+    "job_id": 146405063821,
+    "source_commit": "0d5b100bb756e75ee2ceba7781a59637b6a7fd8f"
+  },
+  "worker": [
+    "scripts/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.py",
+    "49293d2b7330d73ad6076d4d8cfe0f47f5e9b97c268ff5dcaa46ccb0e80b3fb4"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.json",
+    "2f7f41bc11973b5985c243fd6de0804870bdfd134ddb6ee56a0399182b72156f"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d_job.json",
+    "32845f98826f115192eef9c11408584ca6906eefc5acdee9e19a55e3375feb70"
+  ]
+}
