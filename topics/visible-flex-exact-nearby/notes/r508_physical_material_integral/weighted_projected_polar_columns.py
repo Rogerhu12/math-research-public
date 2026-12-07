@@ -13,7 +13,7 @@ from strong_polar_conormal import Height,cell,trace_fees
 from projected_polar_coefficients import coefficient_fees
 
 
-def run(data,clock,trial,incident,domain,side):
+def run(data,clock,trial,incident,domain,side,orders):
     # From the completed Poisson steps of 47783365911. The later volume failure
     # in those jobs was superseded by the all-panel proof 47790115771.
     mass,log,amplitude,growth,raw,maximum=[
@@ -34,7 +34,7 @@ def run(data,clock,trial,incident,domain,side):
     root_center=[4.671418214845624,6.230920331077978][side]
     fee=[2.501e-11,4.501e-10][side];root=Ball(root_center,fee)
     N=4096;cs=root_table(N);Z=Scalar(data/'meta.json',data/'jets.bin');AF=ScalarAngular(Z,N,cs)
-    orders=[10,13];T=Height(trial,cs,orders);T.orders=orders
+    T=Height(trial,cs,orders);T.orders=orders
     rows=sorted(map(json.loads,clock.read_text().splitlines()),key=lambda z:z['l'])
     if any(a['r']!=b['l'] for a,b in zip(rows,rows[1:])):raise ValueError('metric gap')
     left=np.array([z['l'] for z in rows]);bounds=json.loads(domain.read_text())
@@ -52,7 +52,7 @@ def run(data,clock,trial,incident,domain,side):
         thi=hi((Ball(max(l,r) if sg==1 else min(l,r))-root)*sg)
         if thi<0 or tlo>T.grid[-1]:continue
         j0=max(0,T.grid.searchsorted(tlo,'left')-1);j1=min(len(T.grid)-2,T.grid.searchsorted(thi,'right')-1)
-        inc=np.zeros(2)
+        inc=np.zeros(len(orders))
         for j in range(j0,j1+1):
             env.clear()
             v,ab=cell(AF,T,i,j,rows[k],l,r,root,sg,bounds,coefficients=coefficients)
@@ -64,11 +64,11 @@ def run(data,clock,trial,incident,domain,side):
             for h,L in enumerate(widths):
                 if tlo<=L:
                     heads[h]=np.maximum(heads[h],[hi(x) for x in ab]+[hi(p)])
-        for h in range(2):volumes[h]+=Ball(inc[h])*(Ball(r)-Ball(l))
+        for h in range(len(orders)):volumes[h]+=Ball(inc[h])*(Ball(r)-Ball(l))
         if (n+1)%500==0:print('weighted polar leaves',side,n+1,len(nodes)-1,flush=True)
     target=np.load(incident);lo0,hi0=lo(root),hi(root)
     cuts=np.unique(np.r_[lo0,hi0,left[(left>lo0)&(left<hi0)],Z.times[(Z.times>lo0)&(Z.times<hi0)]])
-    edge=np.zeros(2);tail=np.zeros((2,3))
+    edge=np.zeros(len(orders));tail=np.zeros((len(orders),3))
     for l,r in zip(cuts[:-1],cuts[1:]):
         k=left.searchsorted(l,'right')-1
         if k<0 or r>rows[k]['r']:raise ValueError('uncovered turning piece')
@@ -80,7 +80,7 @@ def run(data,clock,trial,incident,domain,side):
         val=Ball(T.val[j-1,-1])-Ball(T.val[j-1,-2])
         ht=val*T.deg/(Ball(T.grid[j])-Ball(T.grid[j-1]))
         if j+1<len(T.grid):ht-=(Ball(T.val[j,1])-Ball(T.val[j,0]))*T.deg/(Ball(T.grid[j+1])-Ball(T.grid[j]))
-        for h in range(2):
+        for h in range(len(orders)):
             g=ht.at((slice(None),h))
             jumps[h]+=jump[j]*safe_sqrt(2.51*((g*g).sum()+g.at(0)*g.at(0))/2)
     out=[]
@@ -102,6 +102,7 @@ def run(data,clock,trial,incident,domain,side):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     for n in ['data','clock','trial','incident','domain','output']:p.add_argument(n,type=Path)
-    p.add_argument('--side',type=int,choices=(0,1),required=True);a=p.parse_args()
-    o=run(a.data,a.clock,a.trial,a.incident,a.domain,a.side)
+    p.add_argument('--side',type=int,choices=(0,1),required=True)
+    p.add_argument('--orders',type=int,nargs='+',default=[10,13]);a=p.parse_args()
+    o=run(a.data,a.clock,a.trial,a.incident,a.domain,a.side,a.orders)
     a.output.write_text(json.dumps(o,indent=2)+'\n');print(json.dumps(o),flush=True)
