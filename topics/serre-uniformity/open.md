@@ -15,6 +15,8 @@
 
 ## 最新正式工具与已完成分支
 
+- **R2069：原行列式三/四色单位、近二次整高度与第二层排除**：[R2069](results/R2069-determinant-cubic-and-quartic-units-near-quadratic-integral-height-and-depth-exclusions.md)。整J、任意变化K：p1mod3给h≪p²log³p/h₃+p logp，p1mod8给h≪p²log⁴p/(h₄/h₂)+p log²p；p5mod8保真实f=pD_K。真首常数在小域内吸收，四色消二次基本单位只付相对秩二。全深度P_E≤p^{2+o}、≥p深度和≤2；同K高层CM比较进一步在D_K≤cp⁴/log^{10}p（三色）或log^{12}p（四色）排p²层及同K另一ℓ≥p，固定K两类均只有首层。Shanks素数p=n²+3n+9时h≪p log³p，原D_K≤p^{2−ε}整支全排；任K也无第二≥p层。一般首层和一般分母仍开。
+
 - **R2068：完整六塔阿贝尔交及圆分底余交**：[R2068](results/R2068-abelian-intersection-with-the-complete-six-division-tower-and-cyclotomic-base-change.md)。对全部非CM原E及充分大p，Q(E[6∞])∩Q(E[p∞])有限阿贝尔；满像时含于Qζp，异常时含于K·Q√p*。pro3层的共轭模无非平一维商，混合三角回到R2062真平面；真实同步−I₂/−I₃和原符号高度排尽D₈，并完成2∞最后余型。过Qab的两原塔交至多二次；真二次迫p势好指数4、p3mod4及p|disc(k₂)，所以p1mod4或二号于p未歧时完全不交。允许孤立大异常p，未由塔交代替原素数界。
 
 - **R2067：两种真野三型的净环类标签与扩大导子窗**：[R2067](results/R2067-clean-ring-class-labels-and-the-two-original-wild-cubic-conductor-windows.md)。原K=M，真实相对θ₃非平/θp平，及裸θJ在3,p均非平，两型在任意原分母下f≤p^{1/3−ε}全部排除；已整J扩大至f≤p^{1−ε}。同一j0最大阶中按整端内容计全部非交换比较，坏末点≤a²R⁴p^{-1+o(1)}，在aR²≤p^{1−δ}保留R/logR个真独取Hecke行；r整除内容的支单独付。原单St/有向cuspidal物理频率、全尖整性、18倍挠及圆分范数给logden=o(p^{4/3})并接两混合周期下界封口。合R2064，3∤v_pJ的裸分拆不分三处类型在三分之一次窗全排；未扩大三平整点的旧平方根窗。
@@ -36,7 +38,7 @@
 
 ## 继续中的具体证明输入
 
-height 的两野三型及净标签计数已经正式 R2067；全部已覆盖窗口从旧开放行中剔除，未适配局部型或超窗输入继续保留。global 的原三次普通单位已经正式 R2066，四阶相对单位及行列式三色/四色整点高度稿继续核查。kummer 的完整2∞及合6∞/p∞阿贝尔交、全部圆分底余交已正式 R2068。root保持正式元数据；global持续负全题责任。
+height 的两野三型及净标签计数已经正式 R2067；全部已覆盖窗口从旧开放行中剔除，未适配局部型或超窗输入继续保留。global 的原三次普通单位已经正式 R2066，行列式三色/四色整点高度及真实第二层排除已经正式 R2069；四阶原旋转相对单位和任意分母的理想方法继续核查。kummer 的完整2∞及合6∞/p∞阿贝尔交、全部圆分底余交已正式 R2068。root保持正式元数据；global持续负全题责任。
 
 ## 去重与执行边界
 

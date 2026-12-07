@@ -38,3 +38,14 @@ R2067首候选933d4eeef6959448ac8037bd97d805724ddaaa98在03:45:18的更新接口
 圆分底证明另取S=L_p∩L₆Qab，其在W之上的核中心，导群为pro{2,3}而pro-p像与之交平凡，故只剩N′/γ₃(N)=C₂。若真二次，原p惯性Legendre负元的三次幂在e|6时于两小塔均标量，导致交换子同时平凡和非平；遂e=4并且p在原二号分歧。没有从基域交阿贝尔直接宣称扩底不交。
 
 R2067已推15b949d0d45ce7f075e75acedd978346b46030d0。终端再次offline，正式正文及元数据保全后由可用接口提交；继续原孤立p、高导子、变化K与一般分母。
+
+
+## 2026-12-07 — R2069：小行列式域的单位格与真实高层排除
+
+- **R2069：原行列式三/四色单位、近二次整高度与第二层排除**：[R2069](results/R2069-determinant-cubic-and-quartic-units-near-quadratic-integral-height-and-depth-exclusions.md)。整J、任意变化K：p1mod3给h≪p²log³p/h₃+p logp，p1mod8给h≪p²log⁴p/(h₄/h₂)+p log²p；p5mod8保真实f=pD_K。真首常数在小域内吸收，四色消二次基本单位只付相对秩二。全深度P_E≤p^{2+o}、≥p深度和≤2；同K高层CM比较进一步在D_K≤cp⁴/log^{10}p（三色）或log^{12}p（四色）排p²层及同K另一ℓ≥p，固定K两类均只有首层。Shanks素数p=n²+3n+9时h≪p log³p，原D_K≤p^{2−ε}整支全排；任K也无第二≥p层。一般首层和一般分母仍开。
+
+三色4ca0a3d6、四色bab26530全文根审，并重读R1838整周期基与真d_T、R1851式(2)、R2065同域高层式。三色尖阶的非平Fourier为Jacobi×Gauss×L(2)，大小p²；首常数比在同一F₃为普通单位，W=1以其它真实共轭的尖阶排除，不假设γ与U同向循环。四色原θ=χ₄或χ₄ε_K，导子为p或pD_K；实际n,m两条整关系消L基本单位，BW只付相对秩二及有理p。相对类数范数满由F/L在p分歧支付。Bajolet–Sha原文Th1.1及§3.1–3.3的半线性作用与尖展开已直接读。Shanks小单位只用显式多项式判别式和120度共轭独立，未假设素值无穷。
+
+同K二层以R2065保G≤144给h≳p⁴/(√D log²D)，与本条近二次上界比较；这是第二层非存在性，不是重记原旋转满出现。全变化K的logD上界是p²logp，依旧不压到完成所需的绝对范围。
+
+root公库在终端重置后03:56:33 UTC实际pull到dd38a0ea5fa2ac48835f489043902a0160b12db5，两README unchanged；覆盖height note 409后未完成的旧promisor pull。私库最后成功仍03:38:41到4fac2314bb3e06011b2ae416dc2a3591e7b0b6f6；后来一次private进程退出247，未记作成功。R2068已推1227ad3f8808d77bf32e4826f23fd4e73dc0f33b。本次逐字归档HANDOFF至R2068，所有未审源和真正原量词继续保留。
