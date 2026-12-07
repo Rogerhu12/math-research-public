@@ -23,7 +23,13 @@ def restore(entry):
     if member.endswith('.json'):
         value=json.loads(b);keys=list(value)
     else:
-        value=np.load(io.BytesIO(b),allow_pickle=False);keys={k:list(value[k].shape) for k in value.files if k not in ['definition','notes']}
+        value=np.load(io.BytesIO(b),allow_pickle=False);keys={}
+        with zipfile.ZipFile(io.BytesIO(b)) as inner:
+            for k in value.files:
+                with inner.open(k+'.npy') as f:
+                    version=np.lib.format.read_magic(f)
+                    reader=np.lib.format.read_array_header_1_0 if version==(1,0) else np.lib.format.read_array_header_2_0
+                    keys[k]=list(reader(f)[0])
     return value,dict(file=member,bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),source_keys=keys)
 def sharp(A,X,out):
     src=out/'work';src.mkdir(exist_ok=True)
@@ -60,8 +66,7 @@ def main(out):
     E=EntropyWells(bank,.5,.5,.000006,mean_tolerance=2e-9,max_iterations=110)
     pts,f,warm,history=ad.project_relative(Y,E,WARM)
     W,N=reference_six(pts,f.g,f.H)
-    if len(W)>3:
-        shape=np.einsum('ni,nkij,nj->nk',N[:,0:0],np.empty((len(W),0,0,0)),N[:,0:0]) if False else np.stack([np.einsum('ni,ni->n',N,k) for k in W[:,3:].transpose(1,0,2)],-1)
+    shape=np.einsum('ni,nki->nk',N,W[:,3:])
     H=shape[:,[0,1,1,2]].reshape(-1,2,2);km=np.linalg.eigvalsh(H)
     pts_h=[];N_h=[];source_h=[]
     for j in range(1,16):
