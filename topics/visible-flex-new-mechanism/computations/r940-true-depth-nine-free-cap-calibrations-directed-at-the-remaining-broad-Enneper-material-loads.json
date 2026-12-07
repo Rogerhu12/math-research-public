@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "measure.py": "602af599065d00364b56e1eb830432cc7ab2792a",
+    "prepare_oblique.py": "53471b3c06c4f535ff4de483ee39f01db87bb0af",
+    "tangent.certificate.py": "b866fbce49a77dc18fbfaeb792c6eba5c50e8b21"
+  },
+  "archives": {
+    "fine": {
+      "id": 16043748176,
+      "sha256": "d6b48e073f059fcf8a3f7e9eacb646b89645f13e7e0f9eb2992db17908b56b11"
+    }
+  },
+  "source_limit": 8,
+  "iterations": 360,
+  "save_at": [
+    90,
+    210,
+    360
+  ]
+}
