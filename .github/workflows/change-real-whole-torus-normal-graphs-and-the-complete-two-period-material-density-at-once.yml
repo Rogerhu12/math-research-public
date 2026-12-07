@@ -1,0 +1,54 @@
+name: Change the complete physical torus normally at every clock with its marked density
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/change-real-whole-torus-normal-graphs-and-the-complete-two-period-material-density-at-once.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 95
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_same_area_density_at_every_material_point_and_all_continuous_times_on_a_complete_visible_thick_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_equalize_the_physical_period_modulus_of_the_complete_rolling_tori_and_measure_the_remaining_density_in_harmonic_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_rolling_torus_by_true_normal_graphs_and_differentiate_both_periods_and_the_remaining_material_density.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Recompute the full harmonic chart and the complete physical metric after every candidate
+        run: |
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          mkdir -p staged result
+          cp topics/visible-flex-new-mechanism/scripts/r940_propagate_normalized_binormal_motion_of_complete_marked_ovals_on_the_metric_of_a_closed_nonconvex_stadium_torus.py staged/loops.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_build_an_entire_visible_thick_nine_phase_torus_by_shearing_a_true_convex_meridian_core_before_rolling_the_normal_ball.py staged/rolled.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_restore_the_same_area_density_at_every_material_point_and_all_continuous_times_on_a_complete_visible_thick_torus.py staged/area.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_equalize_the_physical_period_modulus_of_the_complete_rolling_tori_and_measure_the_remaining_density_in_harmonic_coordinates.py staged/harmonic.py
+          cp topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_rolling_torus_by_true_normal_graphs_and_differentiate_both_periods_and_the_remaining_material_density.py staged/study.py
+          test "$(git hash-object staged/loops.py)" = 8e4e3933c2efb9c5d069b0d85c1352d6c24e4eb7
+          test "$(git hash-object staged/rolled.py)" = f91a08631a8a045a9713d6ec22fda965c8a4560d
+          test "$(git hash-object staged/area.py)" = fac95711b76fe5e5019fda230399520fea6f26a8
+          test "$(git hash-object staged/harmonic.py)" = a1996b3a70a331b98f47f73a1d3414caead51712
+          test "$(git hash-object staged/study.py)" = 8957d17651b2de37244c84a2d4add7c8287f80cc
+          python staged/study.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-physical-normal-torus-graphs-with-both-clock-periods-and-density
+          path: result/*
+          retention-days: 14
