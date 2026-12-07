@@ -1,0 +1,24 @@
+# The analytic 34,355-site initial sphere resolved numerically and the fixed-initial-metric whole-surface trial
+
+The [selected analytic normal graph](R940-a-selected-analytic-34355-center-entropy-sphere-has-a-certified-normal-graph-reach-above-0_43571-and-diameter-below-4_346153.md) was evaluated at 7,242 registered material points with epsilon exactly `2^-27`. The initial closed component has a proved global reach above 0.435712 and diameter below 4.346153. Across those points its sampled principal curvatures ranged from −2.157881 to 2.162650. The endpoint of the following optimization missed the curvature and metric requirements.
+
+The first numerical projection from the earlier blended field failed on this small entropy parameter in job [47829566737](https://github.com/Rogerhu12/math-research-public/actions/runs/47829566737). The [centered dual solver](../scripts/r940_evaluate_small_entropy_on_the_true_finite_Wells_normal_graph_using_the_sharp_active_simplex_and_centered_dual_Gibbs_coordinates.py) instead projected every point onto the true sharp level and computed the unique smooth root along its sharp normal. Three sharp iterations and two entropy evaluations on each material normal reduced the maximum level residual to 3.80e-16 and the maximum mean stationarity residual to 2.00e-12. The minimum gradient magnitude was 0.9247267. This selected the same component as the proof and supplied its world positions, normals, tangents and second derivatives.
+
+The first [full circular bend](R940-an-injective-circular-bend-of-an-entire-selected-analytic-sphere-has-a-controlled-pair-of-material-marks-and-an-intrinsic-volume-test.md) had a nominal pair chord of 3.909920838 initially and 1.270000000 at its endpoint. Exact rational primal and dual witnesses gave two opposite sharp signs within 5.1e-6 of each numerical material. The analytic normal lift added at most 1e-6. The resulting marked lower bound above 1.3194816 holds for the actual analytic surface and this original bend under all Euclidean rigid motions. Its measured endpoint curvature reached 27.63876.
+
+The joint run retained the analytic initial metric, allowed all positive-time XYZ and normals to move, and only bounded the terminal distance between the two marked points. The endpoint inequality was projected onto the actual Euclidean ball in relative-position space. The field used three temporal functions and 64 compact ambient centers. Its 65, 75 and 80 optimization steps were applied to 492, 866 and 1,220 training sites; after each round 5,542 independently registered sites were evaluated at thirteen times. The scalar directional derivative differed from an independent centered difference by 8.80e-11.
+
+| Last trial quantity | Actual value |
+| --- | ---: |
+| Initial sampled diameter | 4.34384199 |
+| Terminal diameter over all 7,242 sites | 4.70802084 |
+| Terminal pair rigid-quotient lower bound at the numerical registrations | 1.30484590 |
+| Terminal maximum Gram deviation relative to the fixed initial metric | 3.21835559 |
+| Terminal full signed curvature range | −8.732481 to 10.283860 |
+| Terminal smallest signed-ball-center to surface distance at test radius 0.435 | 0.26687671 |
+| Terminal closest opposite signed centers at that radius | 0.64741704 |
+| Last independent thirteen-time curvature peak over 5,542 sites | 9.68528722 |
+
+The numerical study saved all 25 time evaluations of all 7,242 material six-jets. It also evaluated the third derivative of the entropy field directly from the third centered Gibbs moment at 49 true material samples. Independent centered dual-curve differences gave median relative error 2.88e-9 and maximum 1.05e-5, with normalization by the larger of one and the derivative norm. [Third derivative and projection formulas](../scripts/r940_recover_the_exact_third_derivative_and_the_material_two_jet_of_nearest_projection_on_a_finite_entropy_level.py).
+
+The [reference and bend job](https://github.com/Rogerhu12/math-research-public/actions/runs/47832775579) returned artifact `16066320006`, 11,975,774 bytes, SHA-256 `fb795fffb93d99c1a5b3d63129dc4a68a833b3b1ade4eacbba8a37eb637063fa`. The [joint job](https://github.com/Rogerhu12/math-research-public/actions/runs/47833116011) returned artifact `16063744598`, 25,757,698 bytes, SHA-256 `4e0651e50273de5802816d307e10f23ab1e8a0f8f4ea4adda86bf0be81a54d0f`. Its radius and marked thresholds refer to this specific fixed initial shape. The measurements leave the full construction open. [Joint source](../scripts/r940_relax_every_part_of_the_certified_34355_site_sphere_while_constraining_only_the_actual_terminal_chord_of_two_free_material_marks.py) · [rational two-mark certificate](../scripts/r940_locate_two_original_free_marks_on_the_selected_34355_analytic_component_with_exact_rational_Wells_signs.py).
