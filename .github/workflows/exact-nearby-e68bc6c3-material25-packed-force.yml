@@ -20,7 +20,7 @@ jobs:
         with:
           fetch-depth: 1
           persist-credentials: false
-      - name: Project one contiguous range of material panels
+      - name: Project one range of the exact Hermite and balanced double integral
         env:
           GH_TOKEN: ${{ github.token }}
           SHARD: ${{ matrix.shard }}
