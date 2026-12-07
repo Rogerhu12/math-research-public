@@ -33,3 +33,23 @@ The numerical residual functional at the finest level has action $4.7289162$ on 
 ## Reproduction
 
 [Full velocity and true-belt solver](../scripts/r940_test_the_whole_initial_stadium_metric_for_a_real_zero_strain_velocity_with_nine_independent_four_mark_waist_controls.py) and [exact input](../computations/r940-test-the-strong-cut-reference-at-zero-phase-with-a-whole-sphere-velocity-and-nine-fixed-mark-waist-controls.json). [Run 47722193564](https://github.com/Rogerhu12/math-research-public/actions/runs/47722193564) used job 146312165302, source blob `ded0f1632ad472ee17d3e54878416a6efcabb2f6`, and input commit `7e853e7fd75bd717efa3ad9e845bd2d193fa69bb`. Artifact 16018181562 has 184105123 bytes, SHA-256 `c43872e6b082a47d3cf2a2445d38b1ae20e90439baca581c2f8638035ba96870`. Files `complete-hard-tangent-traces.npz` and `three-real-velocity-components-0.085.npz` retain the negative-belt responses, nine waist controls, and complete finest three-strain and six-jet fields.
+
+## A ruled return and a free receiving cap
+
+A second input starts with zero velocity throughout the open cap. In the return it differentiates
+$$
+X_t(s,j(y))+(y-j(y))V_{t,0}(s),
+$$
+where $V_{t,0}$ is the genuine evolving waist conormal. The displacement from the initial reference tapers to zero with both spatial derivatives at $y=1.34$. At the hard edge $j=.30$ all six original velocity jets persist. The separate 2304-site Cauchy solve differed from the retained 1536-site rim by $.000039015$ in its full response. For the natural velocity alone the complete initial peak before fitting fell to $3.08841$, all on the return. The cap's rigid rotations and the three components of regular stereographic basis functions then become independent unknowns.
+
+This input separates two notions of normal variation. With outward sign $b_{ij}=N\cdot X_{ij}$, adding a true normal velocity $WN$ contributes $-2Wb$ to the infinitesimal metric. At every free site where $b\ne0$, orthogonal projection of the strain onto the Frobenius complement of $b$ gives the exact minimum over an independent scalar $W$. Flat sites retain all three equations. The hard edge retains its prescribed velocity. The physical solve instead multiplies smooth scalar basis functions by a common Cartesian vector field that approximates $N$. This direction is a tensor spline of the regular initial coordinate. Its actual first and second derivatives enter the complete velocity field.
+
+| Scalar basis size | Physical working norm | Full physical peak | Full physical RMS | Working norm allowing an independent normal speed | Full projected peak with those fitted coefficients |
+|---:|---:|---:|---:|---:|---:|
+| 145 | .188743 | 4.359681 | .213753 | .155255 | 1.768542 |
+| 326 | .109680 | 8.541707 | .326251 | .067482 | 5.254488 |
+| 577 | .072392 | 5.937823 | .257855 | .036064 | 4.509604 |
+
+The finest physical field has peak strains $.595828$, $.781792$, $5.937823$ and $.003358$ across the return, ordinary cap, cut transitions and pole. Its actual shape-operator derivative has peak $394.72$. Giving the same physical field independent normal speeds at every free site yields projected peak $3.86903$. Reoptimizing with that freedom lowers the working norm but requires speed up to $33.36$ and has full projected peak $4.50960$. The relaxed scalar array supplies no common spatial derivatives. The observed concentration in the cut transitions motivates a whole-label maximum-norm comparison and an actual nonlinear continuation of the feasible Cartesian velocities.
+
+[Ruled-return and physical director source](../scripts/r940_remove_the_prescribed_cap_velocity_lift_and_test_cauchy_rulings_and_free_normal_speeds_on_the_complete_initial_stadium.py), [exact input](../computations/r940-strongcut-initial-physical-ruled-collar-with-free-cap-normal-velocity.json), and [run 47723245600](https://github.com/Rogerhu12/math-research-public/actions/runs/47723245600). Job 146315524632 used source blob `21bf55ab9e887eca08e040d304e5cd9a2ae15c80` and input commit `94d3d78ea0b6031722fbc108ae68493a431f7913`. Artifact 16018138531 has 302146944 bytes with SHA-256 `11f47c071e14e7edebfcad3354297252505d5d5e746a5f426f3feeabfa55c93f`. It includes the actual complete six jets of all ten input fields and all six fitted upper-half velocity fields.
