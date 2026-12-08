@@ -1,0 +1,8 @@
+{
+  "source_commit": "628645059a69fba08d7d22dfa3a7e442f0e730b1",
+  "retained_current_manifest": "results/runs/47967771270/extension-1-H080-fixed-sync-return310-from-four-accepted-steps-and-1997-fine-trial-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199239963,
+  "registry_sha256": "29ded95a8c6f7f98aa3e41b715524fa7d2125e0c4dc770698347ef042e37863d"
+}
