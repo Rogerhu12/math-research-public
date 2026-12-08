@@ -153,3 +153,5 @@
 2026-12-08 13:42:30 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48051194597新可行径密真实返回1材料步：log降至.1370988575，普通Gram反升.1469414532，两者并列；新epigraph原行残0，旧超限向量未改判。物形焦违约仍.02670412；Q64后继继续，另显式几何恢复48072881110已起。
 
 - 2026-12-08 13:42 UTC，B，35个单正流场系数第一次由真径密度谱根预测；同一新物上独立重解两完整场，.12523009/.12518489，890287足两焦正。48072071508/J147497239007/A16172117928。[正文](results/R940-one-full-exponential-flow-graph-uses-the-registered-Green-metric-and-reduces-both-actual-scalar-prices-on-the-mirrored-sphere.md)
+
+- 2026-12-08 13:46 UTC，D，新等面积闭环单材图的显式张量在全时空满足 0.52g≺G≺1.48g。13908真剩余地址展开42900次，遗留0。48073466749/J147502160476/A16172517856。[证明](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)
