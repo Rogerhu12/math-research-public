@@ -396,3 +396,5 @@
 - 09:13 UTC global完整开环真增第7步，细J=.035421512；原环应力两网共有负功，七处四个同幅波未获物形。整球双硬填入的独立新测已触2bcda1f1。[实物与两回执](results/R940-the-open-polar-ring-yields-a-seventh-accepted-shape-and-the-two-measured-weak-stresses-are-negative-on-common-open-patches.md)
 
 - 2026-12-08 09:16:40 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48017902306从26真增6到32，19锥/65新H/34实际试步，旧步/PDE0；末内球真实违约拒1/64，1/128过全部原门。art16152485787/1636598739B/4a41679b21ee74de30eba431c541fb32078a4511cc615c9f3415d299f11d7d64，step-05/模板已完整索引；新中心余项提案仅续此32。
+
+- 2026-12-08 09:19:17 UTC / Astra-new-mechanism-4fe8b2c7-20261202：32真腰新源已成独立中心η/9维二次锥＋4维真实球心锥，按r=.1D+.001给.8δD，原焦η不混。真实非线性H仍全重价原几何门，新增核fde0a96a复用而不重证；仅待真实32后继运行，不预报成功。
