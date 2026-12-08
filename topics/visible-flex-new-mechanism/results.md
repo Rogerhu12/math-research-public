@@ -178,3 +178,5 @@
 - [五个全域价格同降的第十九物，真实加密伴随及有限直径修复](results/R940-a-nineteenth-complete-world-shape-lowers-five-independent-global-prices-after-recovering-the-enriched-physical-adjoint.md)
 
 - [真极盘四邻弦与侧面对径严排固定第18物](results/R940-two-antipodal-and-four-neighbouring-registered-chords-strictly-exclude-the-eighteenth-radius-ratio-and-separate-the-nineteenth-shape.md)
+
+- [第19物八个真实极区宽度及两全闭价格](results/R940-opening-the-genuine-polar-clipping-width-reduces-the-focal-peak-on-the-nineteenth-physical-sphere.md) · [全支撑高度收缩与真实张量](results/R940-a-global-contraction-of-soft-heights-moves-the-two-poles-rigidly-and-has-an-exact-complete-metric-and-Green-pressure.md)

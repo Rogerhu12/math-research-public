@@ -58,6 +58,10 @@
 
 五步闭环面已在同一族上证得所有时刻 reach≥.2658、初径≤2.658、材料幅>.313656D₀、去标幅>.06754。该指定影像族的端面无法承载题设精度的共同度量。方向 (95,96) 的两端调和能量比>1.00528748254587，连续同位重注册仍需误差>2636.77033437 ppm。最短整数格能量另给任意两端映射类下>2636.584 ppm。原指定同材图的更大误差>.46121210仅属该图；更改真实空间形状要重新付这些量。 [全时法管与两宏](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md) · [两端真实调和能量](results/R940-the-two-actual-endpoint-images-of-the-proved-thick-torus-have-separated-unmarked-harmonic-energies.md)
 
+另一个实际改变XYZ后的八步五次样条闭环面已在完整 88×82×68 时材结点并集上严证同一 D₀≤2.66478、全时 reach≥.266478，两法向符号的材料幅>.30862622D₀/.44992944D₀，去标距离>.07016445（绝对单位）。该受证物原注册单点真误差>.376383。前一五步物的任重标调和能量下界不能迁移到这八步物。 [新全时全材料体及其完整归档](results/R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md)
+
+在第19物真实极区把宽度从.00012扩大到.00060，16095材点的焦峰1.076566→.907218，两全闭价微降。随后按在同一原材料盘解出的两条裁截线铺整个曲域，实测共同度量的连续误差仍开。 [八物及唯一新任务](results/R940-opening-the-genuine-polar-clipping-width-reduces-the-focal-peak-on-the-nineteenth-physical-sphere.md)
+
 第18冻结物的极盘五个真实位置已严格排除原d，并将必要d窗收至[9.285656508598,9.286520124050]。新窗宽.000863615452，全reach下界仍缺。[有向回执](results/R940-an-interval-enclosure-of-the-actual-outer-pole-chords-tests-the-diameter-selected-before-curved-mesh-refinement.md)。
 
 在第18闭球上，五个真实材料位置和一对反足已严格给出 D₀≥9.285656508598、reach≤.928874652834。[区间回执](results/R940-five-directed-free-side-positions-and-one-antipodal-pair-give-a-narrow-necessary-radius-window-for-the-eighteenth-carrier.md)。另一个独立的五次样条Bour环面已严格具备全时reach≥.2658、D₀≤2.658、δmat>.313656D₀及δE>.06754，最后8,534,489个近对区间全部封闭。该同一对象的指定材料注册仍需误差>.46121210；任意重新注册及新八步物形另计。[同一环面的完整证明](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)。
