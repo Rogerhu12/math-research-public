@@ -20,7 +20,7 @@
 
 ## B global：整球Green检验与真实几何
 
-[第九物形与独立四面试验](results/R940-two-complete-Green-pressures-move-the-actual-closed-sphere-and-a-four-surface-test-measures-negative-second-order-work.md)。48027840522/art16154045253两真步使整闭量 $J_S$ 从.048597/.046343至.031746/.029903，d9.254906，有限几何均过；第七父±试验另证平均负功。[三标与全座紧性](results/R940-a-uniform-physical-normal-tube-and-three-separated-marks-bound-the-normalized-sphere-density-and-the-real-seat-clock.md)。全域续48028958062，48031708401恢复早期空间系数。尚缺连续实价和冻结共同g。
+[14个实物步与固定细肩](results/R940-five-further-whole-sphere-pressure-steps-are-retained-while-the-fine-shoulder-is-fixed-for-independent-mesh-refinement.md)。48028958062/art16154652494从9真增5，整闭 $J_S$ .02844925/.02669478，d9.267051，有限几何全过。原粗肩3次/1024角、细肩5次/2048角，价逐物记。旧三组系数已恢复，独立新点全固定细肩；[连续通量夹](results/R940-one-singular-primal-and-two-divergence-free-flux-comparisons-enclose-the-entire-closed-sphere-metric-defect.md)已实测双流，尚缺曲面有向价与冻结共同g。
 
 ## C exact　厚环面的整形与共同度量
 

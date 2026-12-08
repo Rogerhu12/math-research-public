@@ -110,3 +110,5 @@
 - [五个真实六硬步保留第23完整球面](notes/2026-12-08-five-genuine-six-hard-steps-retain-the-complete-twenty-third-sphere.md)：48020886394，10锥/34新H尝试/30成功，2J.3850742720/.3941223892，全部原有限门；旧Q Gram3.962697反增，末大步分别因真实帽求解和焦失败而拒，只续art16153772752末场。
 
 - [3192个真实时窗](notes/2026-12-08-measure-all-ordered-time-windows-of-the-physical-torus-before-selecting-one-fixed-final-metric.md)中仅10个满足采样几何与宏门，最佳窗内部22/80仍迫平衡共g误≥.149945。完整数组16155160464。
+
+- [第9至14五个真球、缺三组系数恢复及整面互补流](results/R940-five-further-whole-sphere-pressure-steps-are-retained-while-the-fine-shoulder-is-fixed-for-independent-mesh-refinement.md)。14父两闭J=.02844925/.02669478；原粗/细肩的深角重构分别3/1024和5/2048，单物精化固定细模型。
