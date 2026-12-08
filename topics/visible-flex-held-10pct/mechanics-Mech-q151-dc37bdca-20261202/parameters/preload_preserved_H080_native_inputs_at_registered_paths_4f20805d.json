@@ -301,7 +301,39 @@
           "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058"
         ]
       ]
+    },
+    {
+      "worker": [
+        "scripts/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+        "290470a49ae544e3cf87b01eed78082958ddf6d4655b0a64a46637fbcacadd3c"
+      ],
+      "grid_relative": "original_frames/compliant_native/15734418475.zip",
+      "native_registration": [
+        "parameters/contact_H080_compliant_sync_first_return_phase_4f20805d.json",
+        "b47e464f03ab9bbc1b7199a0e6397e61187392bd891dd83ab1d54a9a55f656c5",
+        "native_cycle"
+      ],
+      "original": {
+        "run": "46926975423",
+        "case": "contact-h080-compliant-sync-L2",
+        "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+        "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+        "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+        "artifact_id": 15734418475,
+        "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+        "zip_bytes": 1349631
+      },
+      "path_sources": [
+        [
+          "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+          "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+        ],
+        [
+          "scripts/contact_H080_compliant_natural_A_first_return_4f20805d.py",
+          "87d5fe66693d8c4858f3e90fc8d7c0c4beb463be9efe7f522c80052578a98058"
+        ]
+      ]
     }
   ],
-  "scope": "Prepare the genuine newer backup in the token-enabled input step, then decode exact original ZIP bytes after the standard Git text restoration. The original four worker selectors remain unchanged; the new recent-total-gradient free50 and measured-direction-quality657 selectors clone their respective original native registrations, path sources and grid locations. This transport changes no numerical worker, arguments, material field or acceptance criterion."
+  "scope": "Prepare the genuine newer backup in the token-enabled input step, then decode exact original ZIP bytes after the standard Git text restoration. The original four worker selectors remain unchanged; the new recent-total-gradient free50 and measured-direction-quality657 selectors clone their respective original native registrations, path sources and grid locations. This transport changes no numerical worker, arguments, material field or acceptance criterion. The signed-membrane-geometry continuation clones the same original657 native selector; its separate explicit worker registration changes no native archive, location, numerical argument or source check."
 }

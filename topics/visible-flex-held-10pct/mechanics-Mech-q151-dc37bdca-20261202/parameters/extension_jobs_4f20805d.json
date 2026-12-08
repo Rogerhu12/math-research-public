@@ -1,21 +1,45 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 497,
+  "batch": 498,
   "jobs": [
     {
-      "name": "H080-soft-free265-continue-the-current-field-and-3648-of-4436-material-tiles",
-      "script": "contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.py",
+      "name": "H080-soft-sync90-657-continue-the-1501-tiles-with-signed-membrane-geometry",
+      "script": "contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_soft_free265_continue_the_current_source_field_and_3648_of_4436_material_tiles_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
         "--plan-sha256",
-        "d7cfe67e6c54cab395e1ebb1fce1a269de7b84c8cd7e8385ea63c7f437cc82d2",
+        "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0",
+        "--resume",
+        "{task}/results/runs/48127305800/extension-1-receive-H080-sync90-657-original-493-readback-and-physical-stop/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+        "--resume-sha256",
+        "61f4519bdbecd8ecd5adfca2a14c0cab6d0114566a765bb5f266041990f022f7"
+      ]
+    },
+    {
+      "name": "read-H020-free295-480-current-with-signed-six-step-history",
+      "script": "read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.json",
+        "--plan-sha256",
+        "7ddbcf45ed4e1241ccd021d0f801dac00a0a8c4c9d76971b8ace62eb95f0d062",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

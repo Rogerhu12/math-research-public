@@ -1,0 +1,26 @@
+{
+  "name": "H080-soft-sync90-657-continue-the-1501-tiles-with-signed-membrane-geometry",
+  "script": "contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
+    "--plan-sha256",
+    "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0",
+    "--resume",
+    "{task}/results/runs/48127305800/extension-1-receive-H080-sync90-657-original-493-readback-and-physical-stop/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "--resume-sha256",
+    "61f4519bdbecd8ecd5adfca2a14c0cab6d0114566a765bb5f266041990f022f7"
+  ]
+}

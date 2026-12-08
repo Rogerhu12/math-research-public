@@ -211,3 +211,13 @@ R8实际公开/私有pull分别17:56:59.396666/17:57:07.297217 UTC，三README�
 496搬运所得657原actual29650 B/9dc30f13…与restore1334 B/61f4519b…已完整核。其6173 B/e48a3bd0…STOP的具体消息是Different frozen principal middle-strain direction，原linear_membrane第215行复合检查；未保存失败子项，不猜向量翻号或机器原因。原200/200工作逐字同，advanced_cursors=0，11步/i11整步1501块都仍保全。geometry1051 B/c8f1c4e5…已有签名峰、site、主向、线性系数与原张量，后续仅在其真实来源保持时恢复既有三列，并留全部物理核对；本批未派657新物理或诊断。
 
 H2原pure小proof8761 B/18bf334b…确认真实480 ZIP已核，随后继承检查缺一旧历史state b5fb191c…npz而停，尚未进入新场解析。原native单cycle确实交付，未伪称恢复旧ZIP。该最小历史来源适配由child继续，不能据此撤销旧7步或猜新数值。其它原物理18:13均Step7；494/310真实起点18:00:07。REPORT仍99989 B，全部原门和已受结果保持。
+
+## 498：签名657几何恢复与H2限定历史读取
+
+657新入口10890 B/290470a4…绑定496实际geometry1051 B/c8f1c4e5…与原200/200工作。原657三列的site/linear coefficients直接取已签对象；先逐项核原654父场、face、现场张量/主方向、原frame及自然/材料数组，再核原单位导数与material jets。四个重建metric系数按原native几何容差比较，构造仍用注册值；原复合错误没有记录失败子项，不预称原因是尾差或翻号。原11步/i11 alpha1的1501/2218材料工作保持。仅后续新方向复用495已审质量半径；新pure4501 B/2960043a…逐项读实际几何比较记录，未来archive/execution仍空。447独立静审无具体接口阻断，未编译或运行，不能写恢复成功。
+
+H2新pure16054 B/5b641b09…保原480真实ZIP与producer，计划7603 B/7ddbcf45…明确原20项历史与copied-progress别名。只在原verify_inherited的同context/book/ZIP调用域内，为实际缺席项从已签六步祖档供给同字节原件；不改本档names，不借当前场/工作，也不放宽原数组、owner、前缀与科学核对。428按原读取顺序和别名返回核对无阻断。该作业仅接收数值，不重算；496仍只证缺旧state，尚无新的已读当前场。
+
+native表16325 B/b0ed023b…第七row克隆原657并换新worker，旧六row完全相同；helper8360 B/754cdcc0…只联动REQUEST SHA。两原hook不变。此批只派657续算与H2 pure。[源码、实际前驱与核对](results/source_receipts/signed657_geometry_and_exact_H020_history_recovery_498_4f20805d.json)。497已推b586cc8a…，265实际run48132092610；原正在执行工况不重派。
+
+R9实际公开/私库pull18:36:46.906095/18:36:54.899084 UTC，三README均原blob、规则diff空；fixed4d7a8339…rules1548 B/8d788806…。下轮19:16独立job147710872945，公期限19:36:46.906。18:35:48终端仍不可用，19:05:48再试；Actions继续。

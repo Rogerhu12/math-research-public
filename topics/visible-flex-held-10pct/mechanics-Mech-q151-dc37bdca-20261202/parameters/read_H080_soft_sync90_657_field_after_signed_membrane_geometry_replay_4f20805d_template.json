@@ -1,0 +1,33 @@
+{
+  "schema": "q151-read-h080-657-measured-radius-continuation-v1",
+  "entry": [
+    "scripts/read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d.py",
+    "2960043a218c710f5007188c722daf0a3b8ed74157effcf26c5856e29bfa8cf9"
+  ],
+  "producer": [
+    "scripts/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+    "290470a49ae544e3cf87b01eed78082958ddf6d4655b0a64a46637fbcacadd3c"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
+    "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d_job.json",
+    "be6b563b3fd3e7d44f6469b2e25b51c7a3a1ee99efc482f4c5ef465c9ae3db76"
+  ],
+  "previous_restore": [
+    "results/runs/48127305800/extension-1-receive-H080-sync90-657-original-493-readback-and-physical-stop/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+    "61f4519bdbecd8ecd5adfca2a14c0cab6d0114566a765bb5f266041990f022f7"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "original_reader": [
+    "scripts/read_H080_soft_sync90_657_middle_membrane_work_and_common_grid_4f20805d.py",
+    "0469c139fd57b912077f0080e10b38b6adc11523b685c316b6fe83779c8d4047"
+  ],
+  "radius_reader": [
+    "scripts/read_H080_soft_sync90_657_field_and_signed_direction_model_quality_4f20805d.py",
+    "1cab8c34396fa5be05f6ba5115b1b8da7cd37078e6373597cf966b007ae4d153"
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "schema": "q151-signed657-geometry-and-exact-H020-history-recovery-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 498,
+  "previous_batch": {
+    "commit": "b586cc8a5d25d79eac54be00717095b06d168631",
+    "parent": "46affdebd5073546c5922243903467220154d22f",
+    "root_tree": "e45bfa2b9d05442d067dd78d6800959e75ebc46e",
+    "current_head": "b586cc8a5d25d79eac54be00717095b06d168631",
+    "engineering_tree": "1f5f4adf348219cff35f1eb87d71d263bf7d8244",
+    "engineering_bytes": 199778906,
+    "files": 9,
+    "attempts": 1,
+    "checkpoint": {
+      "path": "notes/batch497_root_runtime_incremental_checkpoint_4f20805d.json",
+      "bytes": 4747,
+      "sha256": "596e13a124c62daf567e39945d47a56946c4f48bad4900d2fe704c861e2f9ede",
+      "git_blob": "17895b20e3e37d8fcf04af767a4074edcc70130d"
+    },
+    "receipt": {
+      "path": "results/source_receipts/actual265_3648_tile_continuation_and_preserved657_stop_497_4f20805d.json",
+      "bytes": 26001,
+      "sha256": "b456bccd153701dda87b15147562affd378f88d51e71674c86a7732ee26c81b5",
+      "git_blob": "e69454b62baa786b44ef2074c97aac863dab6cc8"
+    }
+  },
+  "geometry657": {
+    "source_files": [
+      {
+        "path": "scripts/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+        "bytes": 10890,
+        "sha256": "290470a49ae544e3cf87b01eed78082958ddf6d4655b0a64a46637fbcacadd3c",
+        "git_blob": "c8f57cc6bba879f8b037ce8d9fca19c22ea46fb2",
+        "ref": "3ad75e73a1ef45f4d657df0272c592f250859b98"
+      },
+      {
+        "path": "parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.json",
+        "bytes": 1904,
+        "sha256": "2e486726e627abcbaef2a2144e7de2ef52f274aa16175f2430898faa5b709c3a",
+        "git_blob": "57c0d02dc6bc652eb36787f0fa8b37206baad432",
+        "ref": "3ad75e73a1ef45f4d657df0272c592f250859b98"
+      },
+      {
+        "path": "parameters/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d_job.json",
+        "bytes": 944,
+        "sha256": "be6b563b3fd3e7d44f6469b2e25b51c7a3a1ee99efc482f4c5ef465c9ae3db76",
+        "git_blob": "f4046800e1eb7c10d89d0861ff5e413f692da129",
+        "ref": "3ad75e73a1ef45f4d657df0272c592f250859b98"
+      },
+      {
+        "path": "scripts/read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d.py",
+        "bytes": 4501,
+        "sha256": "2960043a218c710f5007188c722daf0a3b8ed74157effcf26c5856e29bfa8cf9",
+        "git_blob": "1ffa744738d1396313a38c0cc2470238b9ad8f80",
+        "ref": "3ad75e73a1ef45f4d657df0272c592f250859b98"
+      },
+      {
+        "path": "parameters/read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d_template.json",
+        "bytes": 1628,
+        "sha256": "d9dd628b05fdeae85e1b574ebd6f3249aec1b018b3f1871febce2dd3b3063cf9",
+        "git_blob": "a0a633a20a4bc93f8e39d2fd9a925e0be6b68e7c",
+        "ref": "3ad75e73a1ef45f4d657df0272c592f250859b98"
+      }
+    ],
+    "original_physical": {
+      "run_id": 48111764454,
+      "job_id": 147638575763,
+      "source_commit": "565ae6067b47dc7ed40b723e8892d8f7d4cbe6aa",
+      "archive_id": 16191174884,
+      "archive_bytes": 4343468,
+      "archive_sha256": "9d41f81eae8d4f70d1644975020c372cbc409f6b1fe3333384c40f8352415342"
+    },
+    "actual_received": {
+      "path": "results/runs/48127305800/extension-1-receive-H080-sync90-657-original-493-readback-and-physical-stop/output/actual_H080_soft_sync90_657_middle_membrane_field_and_common_grid.json",
+      "bytes": 29650,
+      "sha256": "9dc30f135806bbbbb0d20806816dbb88cfe86cd597203861177a09614600b81b",
+      "git_blob": "7e218a77ae7866b0f1bc1fa016ac76fbe4b61056",
+      "ref": "e659da50a9a9e23d4f02669eb763bd0a4f3121aa"
+    },
+    "actual_restore": {
+      "path": "results/runs/48127305800/extension-1-receive-H080-sync90-657-original-493-readback-and-physical-stop/output/restore_H080_soft_sync90_657_middle_membrane_work.json",
+      "bytes": 1334,
+      "sha256": "61f4519bdbecd8ecd5adfca2a14c0cab6d0114566a765bb5f266041990f022f7",
+      "git_blob": "2c8fba07cce4a58be38ec28e49594d14fddf6bda",
+      "ref": "e659da50a9a9e23d4f02669eb763bd0a4f3121aa"
+    },
+    "actual_stop": {
+      "path": "results/runs/48127305800/extension-1-receive-H080-sync90-657-original-493-readback-and-physical-stop/output/H080_sync90_middle_membrane_stop.json",
+      "bytes": 6173,
+      "sha256": "e48a3bd064e1cf41e6b27a26f0680cb139de341489a2825f2e0dfbf1533942ef",
+      "git_blob": "531bd0e83701cc6099fb9f809caddbe29849055d",
+      "ref": "e659da50a9a9e23d4f02669eb763bd0a4f3121aa"
+    },
+    "prior_members": 200,
+    "unchanged_members": 200,
+    "accepted_steps": 11,
+    "pending_iteration": 11,
+    "pending_alpha": 1,
+    "pending_tiles": 1501,
+    "total_tiles": 2218,
+    "changes": [
+      "Use the previously signed site and principal linear coefficients to reconstruct the same retained three-column membrane basis.",
+      "Record and check the live original654 field, face, tensor, principal equation/direction and every retained source/array signature before use.",
+      "The four computed metric coefficients are compared to their signed inputs in the original native geometry tolerance; construction uses the signed coefficients. The prior compound error did not identify a failing subcondition, so no cause is presumed.",
+      "Preserve the original unit directional derivative and registered material jets, and return the original frozen geometry dictionary.",
+      "Reuse the published495 measured-radius implementation only for future new directions; the existing i11 direction and accumulated material tiles continue under their original rules."
+    ],
+    "actual_recovery_completed": false,
+    "future_readback": {
+      "path": "parameters/read_H080_soft_sync90_657_field_after_signed_membrane_geometry_replay_4f20805d_template.json",
+      "bytes": 1628,
+      "sha256": "d9dd628b05fdeae85e1b574ebd6f3249aec1b018b3f1871febce2dd3b3063cf9",
+      "git_blob": "a0a633a20a4bc93f8e39d2fd9a925e0be6b68e7c",
+      "ref": "3ad75e73a1ef45f4d657df0272c592f250859b98"
+    },
+    "future_archive_and_execution_unbound": true
+  },
+  "H020_history": {
+    "source_files": [
+      {
+        "path": "scripts/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.py",
+        "bytes": 16054,
+        "sha256": "5b641b09205e98991764da2513cf11c16ae4bae7868940d9fec1782b2b45cc61",
+        "git_blob": "8ed0f6d166f89d7810d1c66107f8194d15aebd0b",
+        "ref": "87a1e46ba9ba9fd74a4b77c0b2cf8bad86a3ff31"
+      },
+      {
+        "path": "parameters/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.json",
+        "bytes": 7603,
+        "sha256": "7ddbcf45ed4e1241ccd021d0f801dac00a0a8c4c9d76971b8ace62eb95f0d062",
+        "git_blob": "87884d2616386ff11313b742e5f8cd2c5a2ad693",
+        "ref": "87a1e46ba9ba9fd74a4b77c0b2cf8bad86a3ff31"
+      },
+      {
+        "path": "parameters/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d_job.json",
+        "bytes": 462,
+        "sha256": "dd29c04ebc9ea26a5e23635b8f5cb30a583c4b960fbb0f43daccdcd8e60b49d7",
+        "git_blob": "33933beaa25bb470ad44462de824e03558b52c96",
+        "ref": "87a1e46ba9ba9fd74a4b77c0b2cf8bad86a3ff31"
+      },
+      {
+        "path": "notes/H020_480_exact_six_step_history_readback_source_review_4f20805d.json",
+        "bytes": 4610,
+        "sha256": "188555b0167654d81d521c0dd636d09203e098fd9d0a83845daa281288e8f6b5",
+        "git_blob": "57d9d5a6bd208130686eff1fb930ac5045060746",
+        "ref": "87a1e46ba9ba9fd74a4b77c0b2cf8bad86a3ff31"
+      }
+    ],
+    "actual_failure": {
+      "path": "results/runs/48127305800/extension-1-read-H020-free295-480-current-epoch-and-paired-work/output/H020_continued_epoch_cycle_and_ancestry_readback.json",
+      "bytes": 8761,
+      "sha256": "18bf334b87844db3d87ad567b5c084f26ddd46620dd1589abba6e88934b3345c",
+      "git_blob": "f01b565a1f27d66cc0991ffa6c8d01fd398c090e",
+      "ref": "e659da50a9a9e23d4f02669eb763bd0a4f3121aa"
+    },
+    "physical_archive": {
+      "run_id": 48069944256,
+      "job_id": 147489896638,
+      "source_commit": "886bf8f82d18d29c89db07b7e0642c7eb39d2c03",
+      "archive_id": 16196462479,
+      "archive_name": "q151-extension-48069944256-1-H020-soft-free295-seven-steps-1282-tiles-with-exact-native-cycle",
+      "archive_bytes": 2171570,
+      "archive_sha256": "cf13cc1d9665a37b406483da5102d454b8cc476000edc98200a8bf93495e6803"
+    },
+    "exact_historical_members": [
+      {
+        "requested": "paired_295_inputs.json",
+        "member": [
+          "paired_295_inputs.json",
+          524,
+          "6057c1591402b3fe0b654ec165b0fb366c435c6951fcc30089246097e0a0d198"
+        ]
+      },
+      {
+        "requested": "extension_material_restart.json",
+        "member": [
+          "extension_material_restart.json",
+          1274,
+          "19ab1599fb9874ad440d0aef5662a5d6ddcb5e2723a4a18e21ecb5b79c1ed1fa"
+        ]
+      },
+      {
+        "requested": "peak_field/paired_295_search/6/direction.npz",
+        "member": [
+          "peak_field/paired_295_search/6/direction.npz",
+          16482,
+          "54fa24ba0286aaabeb0181a38c3db6c9f9759f369a64e1689a493e76842b59bb"
+        ]
+      },
+      {
+        "requested": "peak_field/paired_295_search/6/choice.json",
+        "member": [
+          "peak_field/paired_295_search/6/choice.json",
+          246,
+          "620e056ac73cd5f769bdb75953079b0d80fd72d61abcd3698f9d7d118496ddaa"
+        ]
+      },
+      {
+        "requested": "peak_field/paired_295_search/6/00/points.npz",
+        "member": [
+          "peak_field/paired_295_search/6/00/points.npz",
+          32654,
+          "0b57874a12b3dc0a8bbddb58c4e69a47a11101ed5492f2001891711f5e07c498"
+        ]
+      },
+      {
+        "requested": "peak_field/paired_295_search/6/00/work.npz",
+        "member": [
+          "peak_field/paired_295_search/6/00/work.npz",
+          30160,
+          "b20ff745e946ef2895f731dfb326a298ff6cf8e170175cc688a284ebf7280871"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_000.json",
+        "member": [
+          "peak_field/measured_short_steps/accepted_000.json",
+          3423,
+          "978b84a5a35ed07e475191ad4ac494bc0480b096d05acae15e40a280b15e52b6"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_000.npz",
+        "member": [
+          "peak_field/measured_short_steps/accepted_000.npz",
+          46479,
+          "435d637bd2822b35d6a9ba576a61540a5f0aa5dd288680b356a13ca2c08a2ffa"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_001.json",
+        "member": [
+          "peak_field/measured_short_steps/accepted_001.json",
+          3294,
+          "ac016e8bc3afabbef8e0a672c515143795f3e0894cbb1b9abc8142558fae191f"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_001.npz",
+        "member": [
+          "peak_field/measured_short_steps/accepted_001.npz",
+          46448,
+          "d3f047837beae593203312be8c831a90a7933a03b5adaa230524ca767dce2af9"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_002.json",
+        "member": [
+          "peak_field/measured_short_steps/accepted_002.json",
+          3295,
+          "504e603184074eca7ca7f0f141a0a49e2f9cf6563c39a0ac48846ee49f10ee00"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_002.npz",
+        "member": [
+          "peak_field/measured_short_steps/accepted_002.npz",
+          46429,
+          "e7ec7c72b2e5a3b10066b96ad862bda65b40ffa4fd1b5a23625bb005976d8ba3"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_003.json",
+        "member": [
+          "peak_field/measured_short_steps/accepted_003.json",
+          3292,
+          "dcc0e0f95c31ca92afe28feeb16650ed39958144d589f9bee6b7c4ce49486055"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_003.npz",
+        "member": [
+          "peak_field/measured_short_steps/accepted_003.npz",
+          46394,
+          "0b3a9d9a63d8401df85552bb08cc87b543c77b4a3a6bb3d98aca8fa3848ed91c"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_004.json",
+        "member": [
+          "peak_field/measured_short_steps/accepted_004.json",
+          3311,
+          "6c9755158d51666992fd82c1d9370324c92b3432b146ab4bc2e767078fec1548"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_004.npz",
+        "member": [
+          "peak_field/measured_short_steps/accepted_004.npz",
+          46404,
+          "9aaac6975762816b5e8606769a0f8ddbffed35ba3f0d87dcb5497f7fee667fd6"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_005.json",
+        "member": [
+          "peak_field/measured_short_steps/accepted_005.json",
+          3451,
+          "2bd315fbfeed6acf82f04644f3f86b09e54f420f260f648666f5b89a298b9ffe"
+        ]
+      },
+      {
+        "requested": "peak_field/measured_short_steps/accepted_005.npz",
+        "member": [
+          "peak_field/measured_short_steps/accepted_005.npz",
+          46328,
+          "9478c5a0ee690e4a1f7c2a3424bb0abd296991289be56aa1902850a21b6f5a95"
+        ]
+      },
+      {
+        "requested": "peak_field/states/b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2.npz",
+        "member": [
+          "peak_field/states/b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2.npz",
+          19727,
+          "b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2"
+        ]
+      },
+      {
+        "requested": "peak_field/saved_g5_1e78d780efe84b279ef2511474bd31f4342cb9a107d3400a68b6722133b89a8c.npz",
+        "member": [
+          "peak_field/saved_g5_1e78d780efe84b279ef2511474bd31f4342cb9a107d3400a68b6722133b89a8c.npz",
+          16015,
+          "89a47efd9fcf470ac35e33ecd8e723541ab7150e0d1e7182073f33e66ba24cd5"
+        ]
+      },
+      {
+        "requested": "peak_field/paired_295_scaled_gradient_epoch/origin/progress_at_six.json",
+        "member": [
+          "peak_field/progress.json",
+          8827,
+          "8d6ddaf92005712dea0ae9ef1df947c1689063e8853aa57b9782af78206c681b"
+        ]
+      }
+    ],
+    "source_review": {
+      "path": "notes/H020_480_exact_six_step_history_readback_source_review_4f20805d.json",
+      "bytes": 4610,
+      "sha256": "188555b0167654d81d521c0dd636d09203e098fd9d0a83845daa281288e8f6b5",
+      "git_blob": "57d9d5a6bd208130686eff1fb930ac5045060746",
+      "ref": "87a1e46ba9ba9fd74a4b77c0b2cf8bad86a3ff31"
+    },
+    "scope": [
+      "The exact original20 historical members and copied-progress alias are the only permitted donor entries.",
+      "Compare their membership with the unchanged actual480 ZIP once; missing registered history is independently checked against the signed original six-step ZIP.",
+      "Borrow only while the unchanged original verify_inherited function reads the same current book and context. Present but changed entries fail normally; unknown missing or current scientific members never fall back.",
+      "Keep the original accepted prefix, paired work, arrays/owner, Armijo, source, stationarity and face checks.",
+      "This pure reader creates no equilibrium or integration and makes no new current-field claim before actual reception."
+    ],
+    "new_integrations": 0,
+    "new_equilibria": 0,
+    "actual_current_field_reception_completed": false
+  },
+  "native_preload": {
+    "files": [
+      {
+        "path": "parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+        "bytes": 16325,
+        "sha256": "b0ed023b4376ba418a7e549cde15f536ffd3889d2e48dca2661bd7d36e69c3e9",
+        "git_blob": "a0c9289d70c6025bce113a2bc7ac40c6b58a37ec"
+      },
+      {
+        "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+        "bytes": 8360,
+        "sha256": "754cdcc0929d4df3bb586002705fe660ab6128198f9620509e68934ced8625be",
+        "git_blob": "2701865ab473d83b05725efeefcd8c4a4d5c522b"
+      }
+    ],
+    "verification": {
+      "old_parameter": [
+        "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.json",
+        14647,
+        "ba1e2ba64c59b900a322571d53ac6c36373187dbaada0cc0679bfe7a3522396f"
+      ],
+      "old_helper": [
+        "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+        8360,
+        "4d2fca6738be1c805b54fcc5bb5a2e9d80dc7d6e1cab981ef84568e8903efa75"
+      ],
+      "old_selectors_exact": true,
+      "added_selector": [
+        "scripts/contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py",
+        "290470a49ae544e3cf87b01eed78082958ddf6d4655b0a64a46637fbcacadd3c"
+      ],
+      "other_selector_fields_exact": true,
+      "helper_only_request_hash_changed": true
+    },
+    "genuine_backup_parameter": {
+      "path": "parameters/materialize_four_preserved_H080_original_native_archives_4f20805d.json",
+      "bytes": 1545,
+      "sha256": "038ccbcc84057e5407dbdc8afec7579d7dbe3f81b58a1fb4f78d5b9855502846",
+      "git_blob": "71ff2b97144e5e5bef3f04bc463ec015f65d6a2c",
+      "ref": "3fa35271b96178b3f5c7d1669e275e70fc6fd5d6"
+    },
+    "original_hooks_unchanged": true
+  },
+  "static_reviews": {
+    "geometry657": {
+      "reviewer": "/root/capacity_review_447",
+      "five_whole_source_files_checked": true,
+      "original_registration_shape_checked": true,
+      "original_frozen_return_checked": true,
+      "old_exact_member_hashes_unchanged": true,
+      "original_i11_material_prefix_preserved": true,
+      "new_directions_only_use_existing_quality_policy": true,
+      "blocking_interface_found": false,
+      "python_executed": false,
+      "physical_recovery_observed": false
+    },
+    "H2_history": {
+      "reviewer": "/root/contact_restore_428",
+      "four_whole_source_files_checked": true,
+      "original_verify_inherited_body_unchanged": true,
+      "exact_20_members_and_copied_progress_order_checked": true,
+      "scope_current_book_and_original_inheritance_only": true,
+      "unknown_or_current_missing_members_fail": true,
+      "original_arrays_owner_accepted_source_face_checks_unchanged": true,
+      "blocking_interface_found": false,
+      "python_executed": false,
+      "current_field_reception_observed": false
+    }
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147710872945,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T18:36:46.906095+00:00",
+    "private_completed_utc": "2026-12-08T18:36:54.899084+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T19:36:46.906Z",
+    "source": {
+      "ref": "4d7a833993a56fb0e0a4bcec07a55a2db288adef",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-9-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "8d78880690afbbbe204a2c68b3226bf314523a2f18f76030fc49717425a80091"
+    },
+    "next_request_target_job_id": 147710872945,
+    "next_request_utc": "2026-12-08T19:16:00Z"
+  },
+  "native_retry": {
+    "at_utc": "2026-12-08 18:35:48 UTC",
+    "result": "Selected environment unavailable",
+    "next_retry_no_earlier_than": "2026-12-08 19:05:48 UTC"
+  },
+  "planned_jobs": [
+    {
+      "name": "H080-soft-sync90-657-continue-the-1501-tiles-with-signed-membrane-geometry",
+      "script": "contact_H080_soft_sync90_657_reuse_the_signed_membrane_geometry_and_measure_new_direction_quality_4f20805d.py"
+    },
+    {
+      "name": "read-H020-free295-480-current-with-signed-six-step-history",
+      "script": "read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.py"
+    }
+  ],
+  "science_status": {
+    "new_closed_gates": [],
+    "original_seven_local_gates_and_265_275_retained": true,
+    "accepted_Q1_to_Q5_and_604_and_partial_cycle_limits_unchanged": true,
+    "stationarity_tolerance": 0.00002,
+    "adjacent_relative_tolerance": 0.02
+  },
+  "future_execution": null,
+  "validation": {
+    "whole_small_text_source_bytes_and_hashes_checked": true,
+    "independent_static_reviews_completed": true,
+    "python_compilation": false,
+    "physical_execution_of_new_geometry_recovery": false,
+    "H020_new_pure_execution": false
+  }
+}

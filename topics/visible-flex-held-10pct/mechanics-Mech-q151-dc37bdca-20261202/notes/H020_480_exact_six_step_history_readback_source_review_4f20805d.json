@@ -1,0 +1,91 @@
+{
+  "schema": "q151-H020-480-signed-history-readback-source-review-v1",
+  "actual_failure": {
+    "commit": "e659da50a9a9e23d4f02669eb763bd0a4f3121aa",
+    "path": "results/runs/48127305800/extension-1-read-H020-free295-480-current-epoch-and-paired-work/output/H020_continued_epoch_cycle_and_ancestry_readback.json",
+    "bytes": 8761,
+    "sha256": "18bf334b87844db3d87ad567b5c084f26ddd46620dd1589abba6e88934b3345c",
+    "type": "KeyError",
+    "missing_member": {
+      "member": "peak_field/states/b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2.npz",
+      "bytes": 19727,
+      "sha256": "b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2"
+    }
+  },
+  "physical_archive": {
+    "run_id": 48069944256,
+    "job_id": 147489896638,
+    "source_commit": "886bf8f82d18d29c89db07b7e0642c7eb39d2c03",
+    "archive_id": 16196462479,
+    "archive_name": "q151-extension-48069944256-1-H020-soft-free295-seven-steps-1282-tiles-with-exact-native-cycle",
+    "archive_bytes": 2171570,
+    "archive_sha256": "cf13cc1d9665a37b406483da5102d454b8cc476000edc98200a8bf93495e6803"
+  },
+  "ancestor_receipt": {
+    "commit": "a42bdaa86a586e5ab742b8ca5fac91686f9c0673",
+    "path": "results/runs/47987588547/extension-1-read-H020-soft-free295-441-paired-work-archive/output/actual_H020_soft_free295_accepted_field_and_paired_work.json",
+    "bytes": 23077,
+    "sha256": "87a9499d2810afe547e4ba1042a74097b8755c7349be6301d5428ff7aff9a1bd"
+  },
+  "prior_reader": [
+    "scripts/read_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+    "8869199ad8fd14fdf896a83e9408dd007f76678dc223a14cd8cb610c674b1b5c"
+  ],
+  "new_reader": [
+    "scripts/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.py",
+    "5b641b09205e98991764da2513cf11c16ae4bae7868940d9fec1782b2b45cc61"
+  ],
+  "scope": "Only the original verify_inherited call may borrow exact registered six-step history absent from the real current ZIP. Current field, paired material work, accepted decisions and source/face checks retain the original current-archive reads.",
+  "source_checks": [
+    {
+      "source": [
+        "scripts/contact_H020_soft_free295_scaled_gradient_epoch_from_the_six_accepted_material_steps_4f20805d.py",
+        "b4b839d94d4adb7ac513a8110b0389c1a2b4fa0c589ecbc8b7c44a887e8babdd"
+      ],
+      "functions": [
+        "inherited_members",
+        "verify_inherited"
+      ],
+      "inherited_members": 20,
+      "copied_progress": 1
+    },
+    {
+      "source": [
+        "scripts/read_five_held_fields_and_their_saved_material_source_cursors_4f20805d.py",
+        "2b19621eba8e850bc44769ebf22fe771cb15458382df051931f80d948b1acef2"
+      ],
+      "functions": [
+        "Members.read",
+        "Members.arrays",
+        "short_case"
+      ],
+      "members_read_returns": "actual member name, bytes and SHA256; original current-field parser remains unchanged"
+    },
+    {
+      "source": [
+        "scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+        "ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4"
+      ],
+      "function": "archive_files",
+      "observation": "Original restore copies all peak_field .npz/.json members from the received archive. The later removal site was not established; the missing member is verified from actual 496 failure, not inferred from a deletion hypothesis."
+    }
+  ],
+  "validation": {
+    "source_anchors_checked": true,
+    "actual_ancestor_receipt_read_and_hashed": true,
+    "python_compilation": false,
+    "readback_executed": false,
+    "new_integrations": 0,
+    "new_equilibria": 0
+  },
+  "constraints": [
+    "The actual current ZIP and donor ZIP are independently verified by exact size and SHA256.",
+    "The parameter allowlist must exactly equal the signed original six-step inheritance inputs, including the explicit copied-progress alias.",
+    "Only actually absent entries are borrowed; a present but different entry retains the original failure.",
+    "The real current ZIP member inventory is never expanded or rewritten.",
+    "Original inheritance checks run unchanged; the previous independent gradient shape/finite/raw/owner check is retained.",
+    "Unknown missing members and any missing current field/material work remain hard read errors.",
+    "This repair does not claim a new accepted step or a closed scientific gate before actual execution.",
+    "Future physical continuations must explicitly recognize the new reader and this historical access contract; no old producer identity is synthesized."
+  ]
+}

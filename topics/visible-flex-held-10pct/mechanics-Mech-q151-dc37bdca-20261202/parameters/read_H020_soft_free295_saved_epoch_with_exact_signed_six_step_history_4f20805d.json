@@ -1,0 +1,217 @@
+{
+  "schema": "q151-H020-signed-six-step-history-readback-v1",
+  "entry": [
+    "scripts/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.py",
+    "5b641b09205e98991764da2513cf11c16ae4bae7868940d9fec1782b2b45cc61"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+    "80ce9e31064ef3d2f8f55df173b10a06e67bfc294a1caf95244370c95e9cd355"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.json",
+    "90ce690aead36b047554b4fb35be1b3d16814ee688a2f0bf045da52501c68947"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d_job.json",
+    "2104634e6fccaebe72764e7df7f56f401b8b46dd64e9bbee44109ff4852573c5"
+  ],
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "expected_execution": [
+    48069944256,
+    147489896638,
+    "886bf8f82d18d29c89db07b7e0642c7eb39d2c03"
+  ],
+  "archive": {
+    "run_id": 48069944256,
+    "job_id": 147489896638,
+    "source_commit": "886bf8f82d18d29c89db07b7e0642c7eb39d2c03",
+    "archive_id": 16196462479,
+    "archive_name": "q151-extension-48069944256-1-H020-soft-free295-seven-steps-1282-tiles-with-exact-native-cycle",
+    "archive_bytes": 2171570,
+    "archive_sha256": "cf13cc1d9665a37b406483da5102d454b8cc476000edc98200a8bf93495e6803"
+  },
+  "solver_step": "failure",
+  "original_manifest": null,
+  "previous_reader": [
+    "scripts/read_H020_soft_free295_saved_epoch_with_exact_native_cycle_and_ancestor_4f20805d.py",
+    "8869199ad8fd14fdf896a83e9408dd007f76678dc223a14cd8cb610c674b1b5c"
+  ],
+  "history_receipt": [
+    "results/runs/47987588547/extension-1-read-H020-soft-free295-441-paired-work-archive/output/actual_H020_soft_free295_accepted_field_and_paired_work.json",
+    "87a9499d2810afe547e4ba1042a74097b8755c7349be6301d5428ff7aff9a1bd"
+  ],
+  "historical_members": [
+    {
+      "requested": "paired_295_inputs.json",
+      "member": [
+        "paired_295_inputs.json",
+        524,
+        "6057c1591402b3fe0b654ec165b0fb366c435c6951fcc30089246097e0a0d198"
+      ]
+    },
+    {
+      "requested": "extension_material_restart.json",
+      "member": [
+        "extension_material_restart.json",
+        1274,
+        "19ab1599fb9874ad440d0aef5662a5d6ddcb5e2723a4a18e21ecb5b79c1ed1fa"
+      ]
+    },
+    {
+      "requested": "peak_field/paired_295_search/6/direction.npz",
+      "member": [
+        "peak_field/paired_295_search/6/direction.npz",
+        16482,
+        "54fa24ba0286aaabeb0181a38c3db6c9f9759f369a64e1689a493e76842b59bb"
+      ]
+    },
+    {
+      "requested": "peak_field/paired_295_search/6/choice.json",
+      "member": [
+        "peak_field/paired_295_search/6/choice.json",
+        246,
+        "620e056ac73cd5f769bdb75953079b0d80fd72d61abcd3698f9d7d118496ddaa"
+      ]
+    },
+    {
+      "requested": "peak_field/paired_295_search/6/00/points.npz",
+      "member": [
+        "peak_field/paired_295_search/6/00/points.npz",
+        32654,
+        "0b57874a12b3dc0a8bbddb58c4e69a47a11101ed5492f2001891711f5e07c498"
+      ]
+    },
+    {
+      "requested": "peak_field/paired_295_search/6/00/work.npz",
+      "member": [
+        "peak_field/paired_295_search/6/00/work.npz",
+        30160,
+        "b20ff745e946ef2895f731dfb326a298ff6cf8e170175cc688a284ebf7280871"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_000.json",
+      "member": [
+        "peak_field/measured_short_steps/accepted_000.json",
+        3423,
+        "978b84a5a35ed07e475191ad4ac494bc0480b096d05acae15e40a280b15e52b6"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_000.npz",
+      "member": [
+        "peak_field/measured_short_steps/accepted_000.npz",
+        46479,
+        "435d637bd2822b35d6a9ba576a61540a5f0aa5dd288680b356a13ca2c08a2ffa"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_001.json",
+      "member": [
+        "peak_field/measured_short_steps/accepted_001.json",
+        3294,
+        "ac016e8bc3afabbef8e0a672c515143795f3e0894cbb1b9abc8142558fae191f"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_001.npz",
+      "member": [
+        "peak_field/measured_short_steps/accepted_001.npz",
+        46448,
+        "d3f047837beae593203312be8c831a90a7933a03b5adaa230524ca767dce2af9"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_002.json",
+      "member": [
+        "peak_field/measured_short_steps/accepted_002.json",
+        3295,
+        "504e603184074eca7ca7f0f141a0a49e2f9cf6563c39a0ac48846ee49f10ee00"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_002.npz",
+      "member": [
+        "peak_field/measured_short_steps/accepted_002.npz",
+        46429,
+        "e7ec7c72b2e5a3b10066b96ad862bda65b40ffa4fd1b5a23625bb005976d8ba3"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_003.json",
+      "member": [
+        "peak_field/measured_short_steps/accepted_003.json",
+        3292,
+        "dcc0e0f95c31ca92afe28feeb16650ed39958144d589f9bee6b7c4ce49486055"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_003.npz",
+      "member": [
+        "peak_field/measured_short_steps/accepted_003.npz",
+        46394,
+        "0b3a9d9a63d8401df85552bb08cc87b543c77b4a3a6bb3d98aca8fa3848ed91c"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_004.json",
+      "member": [
+        "peak_field/measured_short_steps/accepted_004.json",
+        3311,
+        "6c9755158d51666992fd82c1d9370324c92b3432b146ab4bc2e767078fec1548"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_004.npz",
+      "member": [
+        "peak_field/measured_short_steps/accepted_004.npz",
+        46404,
+        "9aaac6975762816b5e8606769a0f8ddbffed35ba3f0d87dcb5497f7fee667fd6"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_005.json",
+      "member": [
+        "peak_field/measured_short_steps/accepted_005.json",
+        3451,
+        "2bd315fbfeed6acf82f04644f3f86b09e54f420f260f648666f5b89a298b9ffe"
+      ]
+    },
+    {
+      "requested": "peak_field/measured_short_steps/accepted_005.npz",
+      "member": [
+        "peak_field/measured_short_steps/accepted_005.npz",
+        46328,
+        "9478c5a0ee690e4a1f7c2a3424bb0abd296991289be56aa1902850a21b6f5a95"
+      ]
+    },
+    {
+      "requested": "peak_field/states/b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2.npz",
+      "member": [
+        "peak_field/states/b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2.npz",
+        19727,
+        "b5fb191c892cb66f4c6b6dc82b642e2a8fdd27f6daba2f5e57a64c2f4d895ab2"
+      ]
+    },
+    {
+      "requested": "peak_field/saved_g5_1e78d780efe84b279ef2511474bd31f4342cb9a107d3400a68b6722133b89a8c.npz",
+      "member": [
+        "peak_field/saved_g5_1e78d780efe84b279ef2511474bd31f4342cb9a107d3400a68b6722133b89a8c.npz",
+        16015,
+        "89a47efd9fcf470ac35e33ecd8e723541ab7150e0d1e7182073f33e66ba24cd5"
+      ]
+    },
+    {
+      "requested": "peak_field/paired_295_scaled_gradient_epoch/origin/progress_at_six.json",
+      "member": [
+        "peak_field/progress.json",
+        8827,
+        "8d6ddaf92005712dea0ae9ef1df947c1689063e8853aa57b9782af78206c681b"
+      ]
+    }
+  ]
+}

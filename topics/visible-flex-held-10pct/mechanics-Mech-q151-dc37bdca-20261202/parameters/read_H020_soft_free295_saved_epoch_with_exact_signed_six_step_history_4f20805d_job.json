@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-free295-480-current-with-signed-six-step-history",
+  "script": "read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_soft_free295_saved_epoch_with_exact_signed_six_step_history_4f20805d.json",
+    "--plan-sha256",
+    "7ddbcf45ed4e1241ccd021d0f801dac00a0a8c4c9d76971b8ace62eb95f0d062",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
