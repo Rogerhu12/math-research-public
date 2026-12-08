@@ -15,6 +15,8 @@ middle.upper[56]=middle.upper[56].map((x,k)=>Math.max(x,[2.588,.09,.77,1.13,.34,
 const sum=(...x)=>x.reduce(add,Z),prod=(...x)=>x.reduce(mul,U),mx=(x,y)=>x[1]>y[1]?x:y;
 const inflate=x=>add(mul(I(x),I('1.00000000000004')),I('1e-116'));
 const useLocal=process.argv.includes('--local-curvature');
+const separate=process.argv.includes('--separate-reference');
+if(separate&&!useLocal)throw Error('separating the measured reference requires local physical radii');
 const eta=I(useLocal?'1.030581e-12':'1.350335e-12'),xi=I(useLocal?'1.8463060e-7':'2.170103e-7'),ell=I(7/2048);
 const w0=I('1.58'),w2=sq(w0),ac=I('2.32'),a1=I('.789'),a2=I('3.132'),su=I('.4');
 
@@ -76,7 +78,7 @@ function price(jets,ref,shell,type,flat,first,pv,clock){
    const dk=add(mul(sub(e2,U),K),mul(e2,add(mul(g2,eta),shell?div(xi,w2):Z)));
    const ym=div(sum(mul(mov[1],add(scale(add(M,m),2),mov[1])),mul(K,wm),
        useLocal?Z:mul(dk,sum(I('4.426'),dw,wm)),mul(add(Y,yd),mov[0])),ct);
-   const cubicDifference=sum(mul(j0,div(fb,cm)),mul(Y,remJ),mul(yd,shiftJ),mul(j0,remY),
+   const cubicDifference=sum(separate?Z:mul(j0,div(fb,cm)),mul(Y,remJ),mul(yd,shiftJ),mul(j0,remY),
        mul(add(Y,yd),dj),mul(j,ym),useLocal?div(dk,mul(ct,sqrt(L))):Z);
    p[2]=flat?cubicDifference:mx(p[2],cubicDifference);
  }
@@ -86,6 +88,7 @@ function price(jets,ref,shell,type,flat,first,pv,clock){
    for(let i=0;i<3;i++)p[i]=sum(I(pv[i]),mul(old[i],mul(jp,dw1)),mul(j0,h[i]));
  }
  p.push(sum(I(pv[3]),prod(I(2),K,sq(w),jp,dw1)));
+ if(separate)p.push(type?div(sq(ref.inv),cm):Z,type?div(U,cm):Z);
  return p.map(x=>toFloat(x)[1]);
 }
 const T=11.969690529955187,rowsOut=[];
