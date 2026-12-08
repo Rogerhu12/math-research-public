@@ -1,0 +1,8 @@
+{
+  "source_commit": "3ee0620dfbd93763ce7998bbfc987e3091f4f448",
+  "retained_current_manifest": "results/runs/48127305800/extension-1-receive-H080-sync90-657-original-493-readback-and-physical-stop/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2554,
+  "tracked_directory_before_bytes": 199730340,
+  "registry_sha256": "6376aee6ce69ede1c998c00fb252ca6ce55845d58410c02b26474a022e799856"
+}
