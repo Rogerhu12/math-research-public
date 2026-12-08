@@ -118,3 +118,5 @@
 root原生部分克隆恢复至/tmp/e68-root-0031；00:39:08.377241Z实际pull --rebase读015166bfe684f88593c0884729c4103634c81e71，双规同。一次容量ls-tree -l会触发稀疏promisor取尺寸，未登记为容量证明，改用远端树元数据另查。amplitude 15b3532e完整跨带已把同点全余源降至1.800e−11；global c109eebb/9b031dac给同P46全中央核与完整重复Born，所有中转保持。
 
 R592两曲率标签正文已正式441787d6a435ce73de7c808149f143d9ff1231ac（源4a43b9b6、收据0ff2ab0f）。原生部分克隆的blob物化在网络授权等待后取消，保留本地两小源文件并用根§8允许的小文本普通Contents端点完成推送；未将未成功操作记作pull。matching b30a6332已有完整4119元连续双序界，续两总惯量/4×4定向分解。
+
+2026-12-08 UTC. The read-only `.github/workflows/exact-nearby-e68-r590-directional-injection.yml` prices the signed regularized R590 injection on both full circles for the existing material-transport trial. It uses the P46 differentiated scalar and actual aligned metric.
