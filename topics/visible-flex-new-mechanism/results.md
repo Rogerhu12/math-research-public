@@ -454,4 +454,4 @@
 
 - 2026-12-08 [真负肩接入后的整体双网测量](results/R940-two-registered-physical-hemispheres-with-the-original-negative-shoulder-have-separate-complete-Green-and-adjoint-solves.md)，47991940000/art16137731266，正价10.312340/10.033212；[强3000倍的真实Enneper极盘及完全厚体](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md)和[保整个硬盘的统一化自由纬带](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)，aa1920d6。
 
-- [五步真物的严格初径、同末双宏与修复父首次异足余盒](“results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md)
+- [五步真物的严格初径、同末双宏与修复父首次异足余盒](results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md)

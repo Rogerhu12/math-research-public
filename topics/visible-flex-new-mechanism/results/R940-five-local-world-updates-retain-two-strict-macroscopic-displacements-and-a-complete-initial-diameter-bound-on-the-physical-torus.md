@@ -39,3 +39,5 @@ Further subdivision starts only from these eight saved arrays. The new filter co
 * [Earlier all-time focal and complete endpoint reach proof](R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md)
 * [Unit-normal filtering of the saved intermediate-time rectangles](../scripts/r940_filter_only_saved_first_contact_boxes_by_a_simultaneous_directed_normal_and_unit_chord.py)
 * [Physical area, both marked periods and two full torus registrations](../notes/2026-12-08-physical-area-and-marked-periods-in-the-five-step-torus-before-another-relabeling.md)
+
+The sole saved-box continuation is [run 47996782990](https://github.com/Rogerhu12/math-research-public/actions/runs/47996782990). The new physical area, periods, direct focal matrices and material maps use [run 47996782910](https://github.com/Rogerhu12/math-research-public/actions/runs/47996782910).
