@@ -1,0 +1,8 @@
+{
+  "source_commit": "e90734d5a9fd92759252750a4ce3fcf8a2e25e6b",
+  "retained_current_manifest": "results/runs/48046382703/extension-1-read-H040-fixed-sync-return105-452-with-strict-signed-vector-target-audit/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2400,
+  "tracked_directory_before_bytes": 199789460,
+  "registry_sha256": "5d2c3e7c99c9444484ea013a52c8fc94aefc78232f3b80da5d940a40f579eba3"
+}
