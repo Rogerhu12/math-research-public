@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-strict-fourth-power-saving-for-the-actual-gaussian-three-line-field**（已证明）：[完整证明](results/R2119-strict-fourth-power-saving-for-the-actual-gaussian-three-line-field.md)。原J=t³且真实三分点旋转域为I时（例如所有正奇阶J−1728素皆2 mod3），任实际K≠I的整组Pk满足Pk≪(1+V)^(1/4−σ)，绝对σ>0、合并阈值含Siegel无效常数；K=M由真5处排。原quartic ω与χK在T共同惯性逐处抵消，U=V/T小于D^η时有效D≫Pk^(4+c)，另一侧用已付四次边界。故V≤CX⁴时一切≥X的原组只有I。若δ=[c∏pi]、c在Nagell零秩子群、e≤4个pi11 mod12相当大，则Di=pi全独立且full实际邻居扭秩零；非整原点给(6Pall/n)ω(H)≤Σdq/n≤Σ(pi−1)log(pi+1)/(4log(2n−1))。C<24时选定层均一次且无其他≥X原素，任C排最大素二层或更大额外素；Gaussian本身及一般大V仍留。
+
 **R2119-at-most-one-class-number-three-quotient-prime-on-the-same-original-curve**（已证明）：[完整证明](results/R2119-at-most-one-class-number-three-quotient-prime-on-the-same-original-curve.md)。任非CM原E的全部真实Cartan商域中，普通类数三的异常素合计至多一个；若有则p∈{41,47,53,59,107}，实际深h=vp(N)=1并有恰浅一次的真pole，故整J全排类数三。Watkins完整16域以固定非主理想三次主化所得非零T36−T12整数先穷尽，再将同一Λ(𝔯)=c固定于全部probe，留下17态；不同p的99对由同一原好纤维迹在q=5,7,11,13,17,19,23逐对不交，排跨域共现。没有扩大原p有限扫描；类数≥4及非整单一浅层余支仍在。 附节4用17态的153个严格惰性/非零真迹探针排全部九类数一伙伴，故同曲线其余异常素的商域必类数≥4。379/53强(2185/B)=−1，499/41强(145/B)=−1，各有指定实域惰的奇阶真pole；883/41若B平方则真实二分点符号仅±883。
 
 **R2119-quadratic-subfields-of-the-original-cartan-compositum-and-the-marked-neighbor-relations**（已证明）：[完整证明](results/R2119-quadratic-subfields-of-the-original-cartan-compositum-and-the-marked-neighbor-relations.md)。原J非有理立方时，令A为全部非三倍J估值支持（含pole），W(L)由实际整组Pk≥L的二次角色生成。每δ∈W(L)去1/χ−3，哪怕实域或非实际商域，均有效满足L²≪ε(DA)^(3/4+ε)；A≤L^η时D≥cL^(4+c′)。原三分点迹检测与全部pole联合计数去掉域数及各Ki判别式代价。真邻居角色若在固定F0中有关系，必须H0∏p≥cL^(4+c′)，故相当大素无≤4关系、深h无≤4h关系。非整输入删最大素（有二层可保留）后全部复合邻居在同一Mordell曲线上非挠，给1+t+C(t,2)及t≤4时2^t真实独立方向；任大A、长关系及秩上界仍留。
