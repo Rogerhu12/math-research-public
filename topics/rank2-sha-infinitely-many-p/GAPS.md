@@ -1,7 +1,18 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1433 及其后续完整补篇，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1438，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
+
+
+## R1434–R1438之后的原检验
+
+R1434的密度一、任意多真实单位Fourier支撑仍容许整个principal级数恒零，其实际第三向量就是反例。R1435的两旧表与原principal数位联合等分布给 $o((p+1)N^2)$，首导消零所迫 $N$ 整除尚未被排除。仍须同时使用原好Hecke系统与全部wild标签。[R1434](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md) · [R1435](results/R1435-joint-distribution-of-the-marked-quaternionic-tables-and-the-original-principal-digit.md)
+
+R1436的新四次角色实现已经纠正为 $B_{3,\infty}$。三进自扭与正规化子反交换直接排除旧split一维线，全表示维数12或4，只取其中二维单位环面不变子空间。真实 $j$ 处理二进反字符线后，两原signed级数仍与新模型差单位。两个替代普通CM字段的切向量不等于原反圆分切线，经典单copy原曲线的holomorphic点regulator恒零。旧Hamilton稿与其所谓全二维旧型已明确撤回，不能重用。[正确替代证明](results/R1436-the-quartic-tests-on-the-algebra-ramified-at-three-and-their-original-signed-derivatives.md) · [直接反证与历史更正](results/R1436-a-quartic-hamilton-model-for-both-original-curves-and-its-exact-genus-tangents.md)
+
+R1437的原Cauchy微分具有全边界shadow支撑，不能在整个端点变量上等于有限代数微分的原函数；在 $p$ 换位后的proper曲线，原全好Hecke系统也不出现于所述有限cohomology对象。单独CM点对的算术特殊值公式仍未被排除。[完整边界及适用范围](results/R1437-the-complete-cm-endpoint-kernel-and-the-original-good-hecke-system.md)
+
+R1438在四次 $E_{-200}$ 行获得全未投影单一秩一对 $E_{-50},E_{100}$；严格AFE与完整signed比较给所有充分大惯素的奇矩 $M_1\ne0$。真实Gaussian射线在正密度 $p\equiv5\bmod24$ 给全旧向量的两期，式(6)保留所有中央环、端帽和Busemann权。尚须对原偶矩 $M_0$ 求出实际跨素数非零关系；两期、原奇矩和内扭的奇偶相位不单独给此关系。[完整局部证明与严格证书](notes/2026-12-08-the-single-rank-one-pair-in-the-complete-quartic-dyadic-moment-and-its-gaussian-ray.md)
 
 ## 同一原导数与已证邻点输入
 
