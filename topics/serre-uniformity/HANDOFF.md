@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生15:39:38 UTC最近复测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生16:00 UTC最近复测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
 
 ## 最新已核与恢复
 
@@ -32,7 +32,7 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 核验：root完整18867；global §§1–2、kummer §§3–4独审；root原推fullN共sign数格并亲读BEG2.4/2.5、Feldman原文。新§5高度与M*量词逐项核，effective与ineffective常数分开。
 
 
-正在核新原分支：global源7554fb095c3baafcb71ac8fde47429ccfca3a5e0（25217字符）从孤立p≡1(12)、k属六个类数一域恢复未标二挠的实际CM各层，root尚在全文/原Hecke依赖复核；两代理已全文读。另代理继续所有实际M的惰pole算术筛，不把密度视作绝对uniformity。
+七域无二标比较已正式并在f4d8a675929b6fbaf007a82b99ad38ef2002d050逐字核正式证明和五表，冻结源d1ae49a63b593666c7b68191d4ca07a7bf17fd4c。当前global继续其他p同余的真实有限角色/原小层耦合及变动K；height继续奇N原二分域的真良素与分母平方自由支撑；kummer在−7/−8两新域构造保原pole接触且所有原系数p好化的同一Frey曲线。三条均待完整证明/root审查，不先计结果。原任大支撑及绝对界仍未付。
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
@@ -43,6 +43,9 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 **R2119-exact-cm-torsion-from-one-unmarked-class-number-one-cartan-prime**（已证明）：[完整证明](results/R2119-exact-cm-torsion-from-one-unmarked-class-number-one-cartan-prime.md)。原任意非CM E/Q只给一个p>37、p≡1 mod12及其真Cartan域类数1，即构造同一Q-CM A，真pole非空且N=gcd全部pole阶满足E[m]≅A[m]当且仅当m|N；N所有素因惰，E的全部>37异常素恰N的大素因、共同域k、精确深度v_r(N)。七域均涵盖，未预设E[2]、符号域或偶N；k=−7、−2时N奇，另五域N偶才自动恢复原五域标记和v₂N≤3。旧all-cusp整Hecke生成被逐项重用；−8以六个primitive theta形填满exact256 newspace并由T₃与全部竞争项的纯2范数差确定整个最小平坦Hecke代数。每个原pole仍有全N同一Tate号的CM范数条件。未给N绝对界，其他p同余及变动非类数1域仍未完成。
 
 核验：根全文审37307字冻结原稿及两条旧Hecke证明的正文/正式差异，height与kummer独审全部七节；Lemos刊文Th1.3/1.4、Diamond Def3.1/§§4–6、Hecke–Shimura exact level公式原文核对，−8的C条件/六形分离/整代数不跳过。
+
+
+本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
