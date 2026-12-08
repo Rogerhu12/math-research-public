@@ -134,3 +134,39 @@ R1419将原 \((225,25)\) 和 \((-1800,-200)\) 两有序对转入同一真 \(\pi_
 R1420在同一个原秩二乘积上给出完整2、3处交换，两投影是单位。令 \(a_j=[T^j]Q_{225},d_j=[T^j]Q_{-200}\)，则两单位比的二阶原系数为 \(-2a_1d_1/o\)，另两投影之和的三阶系数为 \(4(a_1d_2-a_2d_1)\)，其中 \(o\) 是固定非零参考质量。在无穷素数使后一系数非零即可；单位的常数项本身未给出此结论。[四真交换及两个单位](results/R1420-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md)
 
 R1417已把原 Gaussian 整差降到一次 Cartier 读取，并保留三次整差的完整两位等ogeny球。补证进一步算出真实 Eisenstein 权和所有两位 Hermite 项：两个表面上新增的高系数自动相消，最终只剩原行列式 \(g=-\Delta(p+1)/((p+1)!(2p+2)!)\)。不能再把其中任何一个高项当作独立非零输入。[Cartier、完整球及自动相消](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)
+
+
+## 固定权二投影、超奇异读取与全精度首导
+
+R1421在最大阶的全部四元数范数壳上构造真整形式 \(H_p\)（权 \(3p-1\)），并证明
+\[
+ U H_p\equiv\Lambda_{ij,p} f_{75}^{[M]}\pmod p,\qquad
+ \Lambda_{ij,p}=-12(p+1)\delta\tau_p M_{ij,p}.
+\]
+这里 \(M_{ij,p}\) 是原首层完整切向矩；两原曲线的旧标签、固定分母及高 \(p\) 壳均保留。右 \(j\) 对称进一步给 \(H_p=A H_{1,p}\)，其中 \(A\) 是 Hasse 不变量，故 \(\Xi_p=\operatorname{KS}(H_{1,p}/A^2)\) 只有二重超奇异极。以固定模参数 \(b:X_1(N)\to E_{75}\)、\(b'=(1-\operatorname{Fr}^{2m})b\)、\(t=-x/y\) 写
+\[
+ \Lambda_{ij,p}=\frac{c_bK_p}{\deg b'}\sum_{P\ {\rm SS}}
+                \operatorname{Res}_{P}\big((t\circ b')\Xi_p\big),\qquad
+ K_p=\binom{(p-1)/2}{(p-2)/3}75^{(p+1)/6}\ne0 .
+\]
+每个贡献只需实际商曲线的四个局部系数。相应线性泛函在 \(B_p=A G,\ G\in M_4\) 上恒零，而对明确参考 \(B_p=\theta f_{75}\) 严格等于 \(1\)。因此已证明读取映射非零；仍须证明原 \(B_p\) 在它所读的方向上非零。固定权四降权不能代替这一点。[完整范数壳、四局部系数及归一化证明](results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md)
+
+R1422保留同一有限旧表 \(W(x,y)\)，令 \(l(x)=\log_p(x/\bar x)\)，并定义
+\[
+ \mathcal A_{p,W}(q)=\sum_{p\nmid x,y}W(x,y)(l(y)-l(x))q^{Nx+Ny}.
+\]
+对所有适用的惰素有完整特征零恒等式
+\[
+ \lim_{m\to\infty}(-p)^{-m}U^{2m}\mathcal A_{p,W}
+ =24\,\frac{\log_p\gamma}{p}\,\mathcal N'_{ij}(0) f_{75}^{[M]}.
+\]
+在该证明所指定的正密度素数集，这个极限正是真正固定权二 nearly overconvergent 形式的 \(U^2=-p\) 投影。第一行 \((i,j)=(225,25)\) 的原导数为 \(\mathcal N'_{ij}(0)/(p+1)\)，第二行 \((-1800,-200)\) 为 \(-\mathcal N'_{ij}(0)/(p+1)\)。只要在无穷 \(p\) 证明至少一个这样的完整投影非零，即完成固定二元组目标；不要求它是单位。
+
+完整旧 Fourier 展开中，每个非零频率满足 \(\chi(\chi')^c=\Omega_{\rm id}^{-1}\)。其固定旁角色 \(\Lambda=\chi\chi'\) 的两个中央 Rankin 因子都非零；全部自共轭 Eisenstein 频率因原秩二中央零而消失。全部剩余项共同拥有变动分量 \(\operatorname{Ind}(\Omega_{\rm id}^{-1}\kappa_X^2)\)。对 \(X=1+T,\ \sigma=l/(2\log_p\gamma)\)，完整开圆盘上还有
+\[
+ \lim_m(-p)^{-m}U^{2m}
+ \sum_{p\nmid x,y}W(x,y)X^{\sigma(x)-\sigma(y)}q^{Nx+Ny}
+ =-\frac{12}{p}\prod_{j\ge1}\frac{\Phi_{p^{2j}}(X)}p\,
+       \mathcal N_{ij}(T)f_{75}^{[M]} .
+\]
+每个固定 \(q\) 系数在紧子盘上一致收敛，求导恢复上式。固定旁因子非零及整个圆盘级数非零，尚未证明移动分量在原点的首导非零。[全精度投影、两类权一切向量与完整圆盘证明](results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md)
