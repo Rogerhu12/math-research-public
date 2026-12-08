@@ -27,3 +27,15 @@
 R1410已合并两个完整同号补篇（现0852dd9d06c4773eafb867812430b4662c3fca8c）：固定Euler原函数的真实trivial角超收敛障碍恰原首导；同一未投影germ在惯/分裂处仍有严格半径界，6/12两角和普通connected p-division残数共同排除任意非零两行组合的全半径改善。另以实际Hermite公式及两个非零固定权证明绝对常数A_C,B_C代数，得到所有含carry的primitive参考估值2v(k!)+2v binom((p+1)k,k)，目标行精确另加2v𝒟_C(k)。这些都没有排除两个固定原首导同时为零。
 
 最新问题页已对齐：open提交68b33ecdc44a9955bcd3d485f5322cdbbfc3a7d0、GAPS提交fe6f47db38b2be53d63004c5a437b559a8361168，涵盖R1406全惰型、R1407两完整类、R1409两种质量、R1410实际Newton条件。现继续真实有限wild角色在同一scalar5模型的完整p处Schwartz轨道及两原Serre类的余留数；有限角色取值和原平凡角色阶数之间的接口须完整证明后才能登记。整体germ独立、个别条件log非零、或全有限字符非零均不能单独收尾。
+
+### R1411：原wild theta完整轨道、真实signed Iwasawa次数与四阶整群环检验
+
+在原scalar5模型中逐项构造偶导子2m的完整p处Schwartz轨道，保模p^(2m)相位、同一物理嵌入和实际BKO Coates–Wiles归一。首层原整角商在真Kp(μp) uniformizer的值给原signed函数；首单位指标L满足2L<p−1时μ=0、λ=2L。所有层的整Fourier恒等式无除p^(m−1)，usual无限迫实际(ξ0(γ)X−1)^4整除。尚未证明两固定原行在无穷不同p至少一条失败。[完整证明](results/R1411-the-original-wild-theta-orbits-and-the-signed-iwasawa-degree.md)。
+
+实际同步：2026-12-08 13:51:03 UTC，Actions run 48074612965 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e50e5d5a366d5878219491219f7144df1bd9f01c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 13:51:08 UTC，Actions run 48074612965 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b0d1505fab59bab250e83e2e43762bbd9dc77976**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 13:51:17 UTC，Actions run 48074612965 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f2847b5745172bc4685585c5692bdc5514df6236**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 13:51:30 UTC，Actions run 48074612965 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9e3ebf41565c030c83b6fc479fef15b0904f458d**；相对前次已读提交，根 README 与本课题 README diff 均为空。

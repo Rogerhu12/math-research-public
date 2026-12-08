@@ -411,3 +411,7 @@
 2026-12-08 13:30:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1410。在真实同线rankzero参考下分离唯一βz^(p+1)/p项，给全部k含carry的原Hermite导数归一与同一原signed首导的精确线性式；第ℓ列赋值恰ℓ+v((ℓ−1)!)。联合CM图、独立极化和精确纯不可分层进一步证明原点整角商每一p^a余类都有无穷单位系数；明确这些子列非零与固定原首导可能相消相容，未替代无穷研究素数的通常Sha结论。终端中断期间由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 13:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜run37完整回执：R1409正式833ee106、R1410正式438ed505，最后actual pull13:30读833ee106，两README空差。R1410完整同号补篇现0852dd9d：真实Euler原函数trivial角障碍等于原首导、两型完整半径及两行6/12残数秩；绝对Hermite标尺给全carry的primitive参考估值。原目标仍待证明，继续完整finite wild轨道和两Serre类；open/GAPS已对齐R1410。
+
+2026-12-08 13:51:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1411。在原scalar5模型中逐项构造偶导子2m的完整p处Schwartz轨道，保模p^(2m)相位、同一物理嵌入和实际BKO Coates–Wiles归一。首层原整角商在真Kp(μp) uniformizer的值给原signed函数；首单位指标L满足2L<p−1时μ=0、λ=2L。所有层的整Fourier恒等式无除p^(m−1)，usual无限迫实际(ξ0(γ)X−1)^4整除。尚未证明两固定原行在无穷不同p至少一条失败。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 13:51:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

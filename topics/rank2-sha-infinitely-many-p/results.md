@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1411（原wild theta完整轨道、真实signed Iwasawa次数与四阶整群环检验）**。在原scalar5模型中逐项构造偶导子2m的完整p处Schwartz轨道，保模p^(2m)相位、同一物理嵌入和实际BKO Coates–Wiles归一。首层原整角商在真Kp(μp) uniformizer的值给原signed函数；首单位指标L满足2L<p−1时μ=0、λ=2L。所有层的整Fourier恒等式无除p^(m−1)，usual无限迫实际(ξ0(γ)X−1)^4整除。尚未证明两固定原行在无穷不同p至少一条失败。[完整证明](results/R1411-the-original-wild-theta-orbits-and-the-signed-iwasawa-degree.md)。
+
 - **R1410（原超奇异首导的完整Newton换参、逐列精确代价与原点全部系数子列）**。在真实同线rankzero参考下分离唯一βz^(p+1)/p项，给全部k含carry的原Hermite导数归一与同一原signed首导的精确线性式；第ℓ列赋值恰ℓ+v((ℓ−1)!)。联合CM图、独立极化和精确纯不可分层进一步证明原点整角商每一p^a余类都有无穷单位系数；明确这些子列非零与固定原首导可能相消相容，未替代无穷研究素数的通常Sha结论。[完整证明](results/R1410-the-exact-newton-transform-of-the-original-supersingular-derivative.md)。
 
 - **R1409（两原质量的完整非挠等值纤维与真质量加权子球对数积分）**。固定比U的degree162纤维由六重原点和156个简单非挠点构成，有限点单一G_Q及G_K轨；两个指定MW有理标值整纤维亦全非挠，模7/17给26次不可约证书。证明原无权每层trace独立及不消失，并在同一物理位付完整原b_B权、真实父子相位与log积分，所有深度除有界坏父外估值恰h+k。完整总矩保留两种原权和同阶项；新非挠极在乘回差行质量后一阶逐点消去，尚未排除全原Mellin相消。[完整证明](results/R1409-the-non-torsion-equality-fiber-and-the-original-mass-weighted-logarithmic-child-integrals.md)。
