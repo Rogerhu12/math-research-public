@@ -329,3 +329,7 @@
 
 - [含拐点的真实闭渐近线清空全部有序异号切球](results/R940-the-complete-inflected-asymptotic-circle-clears-both-ordered-opposite-normal-balls-of-radius-seven-fifths.md)。半径 $7/5$，有向中距 6927 叶全过。[闭带与两种完整圆管实际结果](notes/2026-12-07-whole-periodic-inflected-collars-and-two-different-complete-spine-tubes.md)记录四个细父全违反焦界。
 - [完整非圆截面在对侧拐点消去扭率焦项并保持真实横材周长](results/R940-a-closed-noncircular-normal-section-cancels-the-opposite-inflection-focal-cost-while-preserving-its-entire-material-perimeter.md)。两项真实物形自由度同时允许变化，另外两个 Gram 分量与全域管仍须定价。
+
+- [最大星体的真实初径等于 4.82](results/R940-the-two-directed-safe-centers-realize-the-full-4point82-diameter-of-the-maximal-saddle-body.md)。两座许可内球中心确实相距 3.84，完整初体的目标法管须达到 .482。
+- [末端平片与球弧的整片切影互斥](results/R940-the-entire-distal-planar-saddle-and-the-true-spherical-receiver-arc-have-disjoint-visible-ball-directions.md)。真实物料端宽进入有向计算，同一整小圆的两个内部切足也不能同时出现。
+- [最大星体六个完整八分体达到目标外管条件](notes/2026-12-08-six-complete-spatial-octants-of-the-actual-saddle-star-pass-the-required-exterior-normal-cone-bound.md)。另两八分体只余 23 和 9053 个边长 .002 的空间盒，已分别存下真实位置和可能材料边。
