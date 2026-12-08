@@ -36,3 +36,13 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 
 
 本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：mdivergence
+
+**R2119-distinct-actual-eisenstein-cubic-twists-and-a-compulsory-nonprincipal-prime**（已证明）：[完整证明](results/R2119-distinct-actual-eisenstein-cubic-twists-and-a-compulsory-nonprincipal-prime.md)。同一原E的真Eisenstein层按全局三次角色分组，差异支撑Uij有效满足Uij≫min(Pi⁺,Pj⁺)^(κ−ε)，共同六次角色平凡时κ=(8/3)e^(2/3)，否则减半；Pi⁺保留原极点最大公约数允许的实际对角加深，整J为Pi²。给出逐素二元加权累积界、split原特殊接触的完整反向组≤2√q/2q与十二次显式整数检验。二三处无三阶几何惯性时，实际有号有理cube类乘积必为4模9；仅visible7且v7J≡1模3迫任意原商域中7分裂且两素理想非主，排全部九个类数一域，并给兼容真实二三处局部模型的无限J=7c³族。任大非主理想类仍未排除。
+
+核验：root全文、两独审；精确七处迹递推及2/3真实局部模型核验；第5节单根抬升保持同一Frobenius，真极点例外总权o(X)，不额外增加差异角色导子。
+
+
+本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。

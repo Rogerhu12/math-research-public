@@ -144,3 +144,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 原任意非CM E/Q、任意不同实际 Cartan 域的完整原层 P=∏p^h：每个真pole q均有J∈Q_q^{×P}（split读真Tate单位、inert由q≡−1）。原F=Q√{J(J−1728)}、u+u⁻¹=2−J/432的负分支给[u]=[432]⁻¹；仅由v₂J<4/v₃J<3定义S₀。一个定向真pole理想𝔟满足 ord((432)_q mod同一norm-one S-unit像) | ord[𝔟O_S]=b |h(F)，b|P；ordinary Cl(F)还保留P[𝔟]=Σ2e_t[𝔱]。最大m=P/b时同一个norm-oneη、z有u=ηz^m；N(432η)的2赋8证明F(μ_m,∛[m]{432η})/F(μ_m)真度m，全部指定负槽有degree-one位，q1(modm)时仅该槽全裂。S₀空且F虚时全部单位消，所有真pole对432的残类阶lcm整除同一ordinary类阶，任p的不同pole可共同强制整乘积|h(F)。七域全比较下固定真ordinary probes证明F≠Q,k；d19/43/67/163有v₂J≥12、v₃J=3，故S₀自动空。任大h(F)或全局unit同解仍未排，未声称必有失败pole。
 核验：root/height全文；原局部Tate单位与不同K的整P、ordinary/S-class精确阶、norm-one精度及dyadic Kummer degree核；七行norm/Legendre BigInt证书；(10)所选负槽全裂范围已消歧，R2101旧恒等式不重计。
 实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-distinct-actual-eisenstein-cubic-twists-and-a-compulsory-nonprincipal-prime.md完整证明及五表同步。
+同一原E的真Eisenstein层按全局三次角色分组，差异支撑Uij有效满足Uij≫min(Pi⁺,Pj⁺)^(κ−ε)，共同六次角色平凡时κ=(8/3)e^(2/3)，否则减半；Pi⁺保留原极点最大公约数允许的实际对角加深，整J为Pi²。给出逐素二元加权累积界、split原特殊接触的完整反向组≤2√q/2q与十二次显式整数检验。二三处无三阶几何惯性时，实际有号有理cube类乘积必为4模9；仅visible7且v7J≡1模3迫任意原商域中7分裂且两素理想非主，排全部九个类数一域，并给兼容真实二三处局部模型的无限J=7c³族。任大非主理想类仍未排除。
+核验：root全文、两独审；精确七处迹递推及2/3真实局部模型核验；第5节单根抬升保持同一Frobenius，真极点例外总权o(X)，不额外增加差异角色导子。
+实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
