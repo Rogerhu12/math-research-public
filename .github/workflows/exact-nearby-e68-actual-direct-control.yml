@@ -1,0 +1,80 @@
+name: Compute the locked two-foot phase variation of the original compact control
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-actual-direct-control.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  direct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47998180140
+          artifact-ids: '16139752698'
+          path: ${{ runner.temp }}/common
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48022573471
+          artifact-ids: '16151150791'
+          path: ${{ runner.temp }}/inputs/arc
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47927124421
+          artifact-ids: '16107629334'
+          path: ${{ runner.temp }}/inputs/clock
+      - name: Integrate the complete original compact control in the actual fixed northern label
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          cp -a "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral" "$RUNNER_TEMP/science"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          mkdir -p inputs
+          tar xf "$(find common -name common.tar -print -quit)" -C inputs
+          for i in {0..23}; do
+            (cd "inputs/banks/material-eight-shard-$i-47927124421" && sha256sum -c hashes.txt)
+            (cd "inputs/spline/spline-low-border-$i-47937527657" && sha256sum -c hashes.txt)
+            if [[ $i == 0 ]]; then
+              (cd inputs/spline/spline-high-border-0-47937527657 && sha256sum -c hashes.txt)
+            else
+              (cd "inputs/high/spline-border-$i-47935367082" && sha256sum -c hashes.txt)
+            fi
+          done
+          python science/material_terminal_true_direct_control.py --root inputs --label "$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-anchored-physical-foot-receipt.json" --out result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: locked-actual-direct-control-${{ github.run_id }}
+          path: ${{ runner.temp }}/result
+          retention-days: 2
+          if-no-files-found: error
