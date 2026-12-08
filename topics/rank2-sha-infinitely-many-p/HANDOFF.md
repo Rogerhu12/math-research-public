@@ -57,3 +57,14 @@
 同一固定整数列的两类素数幂斜率精确读取原比值的零阶；互补角系数同时给出精确局部收敛半径与全局最大分母增长。后者在原导数全坏的反设下仍成立，故整体分母改进不能替代原跨素数非零。[完整证明](results/R1342-the-two-newton-slopes-and-the-common-denominators-of-the-original-fixed-heegner-germ.md)。
 
 实际同步：2026-12-08 02:52:40 UTC，Actions run 47974307955 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **132d320a4696f6f709f228f3205b86e488836625**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 两次短暂恢复的实际同步与原件位置
+
+以下实际拉取发生在登记工作流之前；推送遭非快进拒绝后已立即变基重试，随后执行器重连丢失当时的内存克隆，故现补记完整回执。它们均已检查根 README 与本课题 README；基线 blob 为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
+
+- 2026-12-08 02:37:47 UTC；部分克隆后 git pull --rebase；本次已读 origin/main **f734c27f414d3be2dc193337f8edea53908add27**；两份 README 的 diff 均空。
+- 2026-12-08 02:41:37 UTC；推送前 git pull --rebase --autostash；本次已读 origin/main **677541cbe2197dbce2bde387c34a3c3d30932f3e**；两份 README 的 diff 均空。
+- 2026-12-08 02:41:45 UTC；非快进后立即 git pull --rebase --autostash；本次已读 origin/main **f59339433981c4faad7bab5b2683fa192fcdd35f**；两份 README 的 diff 均空。
+- 2026-12-08 02:45:15 UTC；持久 Git 元数据部分克隆后 git pull --rebase；本次已读 origin/main **9295fc5a88db761dddae6c2dc7d9e017e5880b6d**；两份 README 的 diff 均空。
+
+R1315 原件仍在工作目录 global-pending/R1315-publish，正式登记尚未完成。完整旧工作树已逐文件校验 5234 件后保存为 old-checkout-recovery/active-through-r1314-with-pending-20261208.tgz，大小 31992583 字节，SHA256 8f4bfe70819f20c29430ced6ee2d19cbae5e25a806566135928e296996375e30；原工作树已清理以释放空间。最新部分克隆的 Git 元数据已保存在 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git，指向 /dev/shm/rank2-sha-worktree；若内存工作树消失，应改 core.worktree 到持久的窄稀疏工作树并恢复 index 所指文件，不重写或丢弃可能未推的 commit。02:49 起执行器再次离线，继续用已授权文本接口保存完整源稿及 Actions 实际拉取/逐条推送。主目标未完成。
