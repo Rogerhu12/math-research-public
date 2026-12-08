@@ -34,3 +34,13 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：strict
+
+**R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer**（已证明）：[完整证明](results/R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer.md)。已证固定六域浅二进首差的两原余族可加强为有效T≫P(E)^(4+c)，某绝对c>0。按有理norm的非负Euler系数与精确二号扭、唯一大坏素分解、逐素幂1/3比较给Vinogradov严格增益；primitive非实三/六次字符用Hadamard及3+4cos+cos2排近实零，保同一residue且常数不随后选epsilon恶化。变U和Gaussian段明确为待付输入的条件传递。任大真实T仍未给上界。
+
+核验：根17148字符源码全文核；TZ刊本Lemma2.1原页直接读，primitive六/三次zero-free、零核逐项比较、按rational norm非负系数/唯一大坏素、θ先于ε的统一常数均独立核。
+
+
+本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

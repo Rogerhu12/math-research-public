@@ -278,3 +278,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 已证五个w₂域U=1及6外半稳且平方分母的全部原族，T=∏_{v₂(−v_qJ)=min v₂}q有有效T≫εP(E)^(4−ε)，保全部异常p^h及任意深pole支撑。整组CM合并、低2^b真格、sl₂(F₂)三nilpotent标量首差使λ_Q恰在T分歧；三轮换原良好整数迹和固定虚二次格短和给界，非实六次L(1)有效，未用Siegel。Shapiro小导子Norm T另有精确说明，但不武断提高指数；任大T仍未消去。
 核验：根22716字符源全文与global独立审均付：整组P_A、有限环trace/内共轭、三nilpotent真实λ、全T²导子、所有短和范围、period尾及有效非实L1逐项核；source4e33按精确ref全同。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer.md完整证明及五表同步。
+已证固定六域浅二进首差的两原余族可加强为有效T≫P(E)^(4+c)，某绝对c>0。按有理norm的非负Euler系数与精确二号扭、唯一大坏素分解、逐素幂1/3比较给Vinogradov严格增益；primitive非实三/六次字符用Hadamard及3+4cos+cos2排近实零，保同一residue且常数不随后选epsilon恶化。变U和Gaussian段明确为待付输入的条件传递。任大真实T仍未给上界。
+核验：根17148字符源码全文核；TZ刊本Lemma2.1原页直接读，primitive六/三次zero-free、零核逐项比较、按rational norm非负系数/唯一大坏素、θ先于ε的统一常数均独立核。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

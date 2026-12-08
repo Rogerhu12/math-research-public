@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer**（已证明）：[完整证明](results/R2118-a-strict-power-improvement-for-the-first-discrepant-pole-layer.md)。已证固定六域浅二进首差的两原余族可加强为有效T≫P(E)^(4+c)，某绝对c>0。按有理norm的非负Euler系数与精确二号扭、唯一大坏素分解、逐素幂1/3比较给Vinogradov严格增益；primitive非实三/六次字符用Hadamard及3+4cos+cos2排近实零，保同一residue且常数不随后选epsilon恶化。变U和Gaussian段明确为待付输入的条件传递。任大真实T仍未给上界。
+
 **R2118-fourth-power-growth-of-the-shallowest-dyadic-pole-support**（已证明）：[完整证明](results/R2118-fourth-power-growth-of-the-shallowest-dyadic-pole-support.md)。已证五个w₂域U=1及6外半稳且平方分母的全部原族，T=∏_{v₂(−v_qJ)=min v₂}q有有效T≫εP(E)^(4−ε)，保全部异常p^h及任意深pole支撑。整组CM合并、低2^b真格、sl₂(F₂)三nilpotent标量首差使λ_Q恰在T分歧；三轮换原良好整数迹和固定虚二次格短和给界，非实六次L(1)有效，未用Siegel。Shapiro小导子Norm T另有精确说明，但不武断提高指数；任大T仍未消去。
 
 **R2117-fibonacci-many-twists-at-the-original-half-divisors**（已证明）：[完整证明](results/R2117-fibonacci-many-twists-at-the-original-half-divisors.md)。已证原half指标N的每条独立除数选择给固定J=Jac(y²=x⁵−48x)的显式二次扭非挠点，Kummer像恒−2且自由部分模2非零。真实order标记图为上升路径，令m=# {r≥5:r|N}、ν=1_{3|N}，指定实多二次L中rank J(L)≥(1+ν)F_{m+2}，再添√2至少翻倍；(N,b)=1时换2^m。L只由b中奇估值或同时整除N的实际素和所需3生成。没有统一rank上界，不消去任大支撑或half存在性。
