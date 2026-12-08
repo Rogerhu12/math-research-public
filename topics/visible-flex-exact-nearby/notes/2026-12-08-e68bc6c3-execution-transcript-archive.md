@@ -132,3 +132,14 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 
 原统计每片64文件；part1原/compact/历史saving为1615592/1166120/449472 B，part2为1615520/1166048/449472 B。所有原header/part/method/filter均保留。精确恢复：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME。
 第二笔CAS遇main从8913e55f进b4742dd3；16:09:10即时native pull无环境，真pure run47969585632/job147604938249在16:09:38.113220实际pull到b4742dd33ab2a6723942a8e42c4b99d0558fb526，两README原blob同，读回后重推成功。
+
+## 16:25 UTC：最初历史格式审计的前两片
+
+完整当前枚举及blob逐字核对原提交后，只换旧格式操作审计为恢复收据。原128个科学manifest不动，所有科学源/输入/数据/bank/结论均保留。完整原提交仍是bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96。
+
+| notes/下文件 | 原bytes | 原blob | 原SHA256 | 收据commit |
+|---|---:|---|---|---|
+|2026-11-27-legacy-native-metadata-whitespace-part1.json|30600|1fe6b0318732547a7fc0e159d66def291be5b41f|246caef94901e13ea927dfbbb5bf40f7b8426d3f98d7dc8a4c1b16e866e5bf9a|904ae9dd66de8e67cc18104cfd8dbb41c0a1a322|
+|2026-11-27-legacy-native-metadata-whitespace-part2.json|30748|9cd44c67e9623f51ac1ccf0ae1a2ea3911e48bc5|88df7a55c70c0a90e18c7a68c69b1baae26b0a1c739ea1e45f5441e162b2b782|80d7efa14e0542af1b3ed4828a34b934ca4549b5|
+
+各收据1771 B，合计净省57806 B；part1原统计1632600/1178358/454242 B，part2为1616420/1166948/449472 B，各64文件。全部原header及方法、过滤规则、分片参数均保留。原消费者须先恢复完整枚举：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME。当前收据故意使用独立schema，不能当原per-file列表。
