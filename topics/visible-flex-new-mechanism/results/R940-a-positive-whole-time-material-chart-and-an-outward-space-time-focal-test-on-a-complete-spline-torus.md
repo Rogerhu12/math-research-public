@@ -57,3 +57,22 @@ The same map admits a direct common-metric test. At \(y=(9793/11000,38379/43000)
 For this material registration any common relative tensor tolerance must therefore exceed **0.46121210204**. This test keeps both the actual world images and the material chart fixed. The separate eight-step Cartesian family has different images and a distinct measured tensor defect.
 
 [Run 48051543148](https://github.com/Rogerhu12/math-research-public/actions/runs/48051543148), job 147426233568, source eb1bce17ce5daafab92babdc717b101704e6a3e8, artifact 16164110042, 1,812 bytes, SHA256 **c4a8fa3a96cfc127b4b87beebe2b0cfba4edf2dc51283c682e8f02c8a245ffb6**.
+
+## Closing the last remote pairs and the complete normal tube
+
+The remaining material-box pairs corresponded to 236,518 ordered clusters across the 64 time slabs. For a pair of raw parameter rectangles, choose a common continuous lift through the periodic coordinates. Along each straight material segment \(x(\sigma)=(1-\sigma)p+\sigma q\), its velocity is \(D Y_t(x(\sigma))(q-p)\). A rectangular range table bounds the two diagonal Gram terms and the signed off-diagonal term throughout each traversed range. These interval upper speeds, summed over dyadic subdivisions when necessary, give an upper bound on the true world-surface path length for *all* endpoint choices in the two rectangles and *all* times in the slab. The two parameter-ordered rectangular routes give further valid upper bounds. The test compares with the lower interval endpoint of the exact number \(\pi(2658/10000)\).
+
+If any such material path has length below \(\pi r\), the intrinsic distance \(L\) on the compact immersed torus is also below \(\pi r\). A unit-speed minimizing geodesic exists independently of prior injectivity of the world immersion. Its spatial unit tangent turns by at most \(s/r\) by the already proved focal bound. Its chord therefore has dot product at least
+\[
+ \int_0^L \cos(s/r)\,ds=r\sin(L/r)>0
+\]
+with the initial tangent whenever the parameters are distinct. This excludes a zero chord and excludes a chord perpendicular to both tangent planes.
+
+**All 8,534,489 previously unverified pair boxes pass this strict short-path test. No unresolved material pair remains.** Each passed at the original cluster level. No older hierarchy comparison or focal calculation was repeated. Thus the compact world immersion is injective at each time, hence is an embedding. The quotient argument above then proves both signed global rolling-ball inequalities. In particular
+\[
+ \operatorname{reach}(F_t(T^2))\ \ge\ 2658/10000
+ \ \ge\ D_0/10\qquad (0\le t\le1).
+\]
+The initial squared diameter was compared against the *lower* endpoint of the square of the exact rational \(2658/1000\). The decimal 2.658000000000019 is the outward printout of that rational bound. The degree-one registered closed \(C^4\) family therefore satisfies the continuous embedding, material motion, physical image change and global thickness conditions on this one object. Its specified material tensor still has the strict lower error 0.46121210204 above. Constructing the common intrinsic metric requires changes to that registration, to the world images, or both.
+
+[Final whole-time pair run 48051774394](https://github.com/Rogerhu12/math-research-public/actions/runs/48051774394), job 147427034311, source 8432d20a4792df60263148b4cc8933a7e7453201, trigger d29f3781bb8644d32e0bef53e2e12293f52594f4, artifact 16162158954, 843 bytes, SHA256 **cdfa6df064fa3957f902f905380c65eb3ad8a2e4274b15c7b7d16b40d7f622f5**. The initial driver had a compilation-only name conflict and executed zero pair tests. The corrected run used the original stored pair addresses and world-control hashes.
