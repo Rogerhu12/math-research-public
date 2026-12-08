@@ -29,3 +29,21 @@ There were 21 distinct positive-weight anchor labels, giving exact support radiu
 Across this held grid the two-ray or four-ray dual lower witness for the relative common-metric error decreased from $.48671335$ to $.47832529$. Direction refinement on the sixty tightest sites gave ratios up to $2.8964582791$ before and $2.8338066709$ after. At the highest witness in each angular bank one material direction sufficed. The upper tests in that direction-refinement stage cover those sixty sites only. The complete surface and the other times are covered by the **geometric and chart proofs**, while a full registered metric upper bound needs its own calculation.
 
 [Actual free-tensor stresses](../scripts/r940_price_and_differentiate_the_two_and_four_ray_free_common_tensor_duals_on_the_actual_registered_quartic_torus.py), [anchored positive layers](../scripts/r940_fix_the_actual_signed_motion_witnesses_exactly_in_a_positive_composition_of_periodic_material_maps_on_the_thick_quartic_torus.py), and [full registered computation](../scripts/r940_minimize_the_free_common_tensor_by_crossing_direction_world_material_steps_on_the_certified_thick_harmonic_class.py). Run 48119764750, job 147666846538, artifact 16194802620, 14,815 bytes, SHA-256 `1d23184befe472423e15a87b25fa01ea2aaba0e2b84b4deba0aafd3eeabf0f85`. The accepted coefficients, exact anchor labels, dyadic steps and time nodes are in `strictly-positive-whole-quartic-material-charts-fixing-both-witnesses.npz`.
+
+## Joint world and material step on the seven-map family
+
+The seven maps were composed on the original thick family before releasing one physical normal component and two further material components. Each component has 49 real spatial Fourier coefficients at each of 13 time nodes. The 1,911-variable direction used 46 work times. Its largest world coefficient is 0.0017. The predicted matrix ratio changed from 2.79523 to 2.68362. Run 48121461891 saved the entire direction in artifact 16194894338 (SHA256 `a82e9ff2a318ae92e6616a90b04060379c8227bfc5c6b1e2ac7ee113ca5340af`) before an omitted fraction import stopped its first held evaluation. Run 48122244342 loaded this coefficient array and recomputed the physical images, registered tangents and signed witnesses. It did not resolve the direction.
+
+For each of 91 times, 4,053 material labels contributed the full induced matrix. At every label a common SPD matrix was produced and all 91 generalized spectra were evaluated against it. Crossing rays give an independent dual lower bound. The geometry columns give sampled normalized focal and point-pair rolling-ball quotients. The last column lists the two orientation components of actual marked motion divided by the diameter cap 2.66501.
+
+| Step | Common relative error, dual to primal | Focal | Ball | Initial chord | Signed motion lower bounds |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0.47753888372 to 0.47753888378 | 0.997170 | 0.995075 | 2.663512 | 0.335342, 0.405300 |
+| 0.125 | 0.47311718664 to 0.47312424071 | 0.996810 | 0.994907 | 2.663694 | 0.335305, 0.405339 |
+| 0.375 | 0.47177501881 to 0.47178178236 | 0.997147 | 0.995836 | 2.664064 | 0.335231, 0.405414 |
+| 0.70 | 0.47005748971 to 0.47005750620 | 0.998599 | 0.997239 | 2.664554 | 0.335133, 0.405510 |
+| 1 | 0.46846079363 to 0.46846081459 | 1.000353 | 0.999212 | 2.665016 | 0.335040, 0.405594 |
+
+At step 0.70 the entire table for the explicit tensor spans [0.52994249493,1.47005750620]. A separate 117 by 127 grid gives period and log-area change at most $2.26\,10^{-8}$ after the nonlinear invariant return. The unchanged seven-layer field at step zero inherits the complete tube certificate. The nonzero world steps need their own continuous-time geometry proof. For the full step the focal quotient already exceeds one when recalibrated with its measured initial chord as the necessary lower bound on the problem radius.
+
+Physical and material direction source 1b583df0, held recovery efc78d6d, job 147675664986, artifact 16195913791 (540913 bytes), SHA256 `77eaf070705a921e123fe8ff2b6991eab112c4672c58c59e52859c25a48bbcdd`. The tensor at every held material label and step is included in the artifact.
