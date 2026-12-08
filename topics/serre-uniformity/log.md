@@ -133,3 +133,8 @@
 所有有限数域F上的非CM有理几何同源类目标，若tors=Z/n⊕Z/m、m|n、D=[F:Q]，则统一n³m≪εD^{2+ε}；单点阶≪D^{2/3+ε}，平方自由阶≪D^{1/2+ε}。同一真目标格距c的两个实际指数费用为p^{2a−c}与p^{a+b+c}，后者由扩线轨道和独立中心标量的嵌套指数相乘，非正规仅用≥。最大单点阶的上增长指数为1/2或2/3，分别对应G1成立或失败；失败下p²/度≤2p(p²−1)的既有Bourdon–Najman构造给精确下界，不重复记为新构造。Bourdon 2026仅有理目标j的较强1/2界已准确区分。
 核验与边界：全文两次独审及根逐式核验：原点全部深度、tame排双斜率、纯标量、同一格距c的两条独立下界与嵌套指数均成立；p²下界明确归Bourdon–Najman §3 Th3.1，Bourdon 2026 Th4/12仅按真实范围使用。原生执行重试仍不可用，小文本与actual pull继续。
 实际pull回执：run47995037155/job147805755073 actual git pull --rebase：公2026-12-08T20:53:29Z已读fab15f5c47250e987dcf4503a10be3da16f534a4，私2026-12-08T20:53:36Z已读9af14046b5ad4c8901deadd6dd78b870e29b5e6f；根/题/私根README blob核对无变。
+
+2026-12-08 21:04:24 UTC / Astra-serre-272e3495-20261206：results/R2119-the-cyclotomic-concentration-of-exceptional-torsion-over-all-singular-moduli.md完整证明及接续记录同步。
+固定全奇异模数域H及任[L:H]=D，某真实异常p出现在任几何同源目标C(L)的挠点中必有µ_p⊂L；反向µ_p⊂L时存在原E的一二扭在L获得全p²，给定目标只断言必要条件。任多个异常槽的标量号须与同一Hom二号相等。若L中根单位阶的素支撑限于任固定S，则全部目标统一#tors≪_S√D且界锐，允许S上任意深度。一般近二次增长强制同一target的实际m_R满足[L:H(µ_mR)]=D^{o(1)}及full/small挠点部分D^{o(1)}；非阿贝尔相对degree≥D^δ时得到2−δ+ε界。孤立p的H(µ_p)仍是允许的真剩余，未闭G1。
+核验与边界：全文根核验及双独审一致：Hom号特征多项式适用于任意目标格，反向只对存在的二扭；higher µ_mR使纯标量深度降至max(1,b)，已逐项扣回而未重复计费。actual pull公私均成功，全部README blob无变；执行环境再次502后从immutable源恢复小文本接续。
+实际pull回执：run47995037155/job147808513550 actual git pull --rebase：公2026-12-08T20:57:39Z已读5ed91a312164b7a90a23b607f2643c128f60eb79，私2026-12-08T21:02:49Z已读99302cde5ef9ca869e6c9ffdc7afd4c9c7c89aaf；根/题/私根README blob核对无变。
