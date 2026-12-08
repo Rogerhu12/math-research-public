@@ -54,3 +54,21 @@ Write \(C_0\pm e_0\) and \(C_1\pm e_1\) for the two signed interior contractions
  C_0\ \pm\{e_0+1.8463061\,10^{-7}(|C_1|+e_1)+3.263535\,10^{-12}D\}.
 \]
 The last radius uses the R596 posterior relative to the same two literal trials. The physical shape and high extension use their own estimates. Both cut derivative terms remain in addition, each bounded by the square root of its endpoint entry in the signed density report times the actual \(L^2_\theta\) cut derivative.
+
+## The three entries on the actual field
+
+All eight consecutive density artifacts from run 47995968058 were integrated in run 48014658909, job 147300670086. The full dual norms of the three interior densities are below \(527.875,522.005,580.102\). After evaluating the two signed trials and including the unresolved continuous low response, the three interior entries have the following enclosures.
+
+| Pair | Signed center | Absolute radius |
+|---|---:|---:|
+| 1,1 | \(1.29220\,10^{-12}\) | \(1.803509\,10^{-9}\) |
+| 1,3 | \(-3.14800\,10^{-13}\) | \(1.780332\,10^{-9}\) |
+| 3,3 | \(1.02040\,10^{-12}\) | \(1.978702\,10^{-9}\) |
+
+On the 47 low modes the actual cut bounds on \(\|z_\tau\|_{L^2_\theta}/w^2\) are below \(4.918\,10^{-9}\) and \(6.056\,10^{-9}\). These are the two actual cut rows of the R590 tube retained in the R596 common-anchor inclusions. The additional lift at these cuts lies in the high angular complement. The largest endpoint multipliers on the three pairs are \(7.093\,10^{-31}\) south and \(1.107\,10^{-33}\) north. As \(w<2\), the full two-cut cost is below \(1.41\,10^{-38}\) for each entry. Adding the reference prices above gives the actual three absolute entries of the full retained field perturbation
+\[
+ |(q_1,E q_1)|<5.73401\,10^{-7},\qquad
+ |(q_1,E q_3)|<5.60167\,10^{-7},\qquad
+ |(q_3,E q_3)|<5.47765\,10^{-7}.
+\]
+These simultaneously enclose the quadratic form on the span of the two meridians. The radial complement, the physical ports and all other comparison directions enter the endpoint inertia separately.
