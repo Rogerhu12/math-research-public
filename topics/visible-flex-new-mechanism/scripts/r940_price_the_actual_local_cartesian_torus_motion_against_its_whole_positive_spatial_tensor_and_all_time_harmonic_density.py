@@ -80,7 +80,11 @@ class NonlinearFamily:
                 periods[j].append([hm[0,0],hm[0,1],hm[1,1],float(harmonic.density.mean())])
                 moments[j].append(moment(harmonic));returns[j].append(error)
                 if endpoint:marks[j].append(parts[3][:,0])
-            if it%10==0:print('true periodic Cartesian world and registered metric',it,len(ts),flush=True)
+            if (it+1)%12==0:
+                np.savez_compressed(out/'actual-local-world-ordered-time-prefix.npz',times=ts[:it+1],steps=steps,
+                                    errors=np.asarray(worst),geometry=np.asarray(geometry),moments=np.asarray(moments),
+                                    periods=np.asarray(periods),returns=np.asarray(returns))
+                print('true periodic Cartesian world and registered metric',it+1,len(ts),flush=True)
         base=None;records=[]
         for j,h in enumerate(steps):
             moment_table=np.array(moments[j]);H=np.array(periods[j]);hodge=lambda row:np.array([[row[0],row[1]],[row[1],row[2]]])
