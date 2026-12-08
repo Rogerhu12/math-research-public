@@ -8,6 +8,7 @@
 
 ## 新增结论
 
+- [第11步全细交换](notes/2026-12-08-five-fine-focal-steps-on-the-regular-torus-reduce-the-whole-pair-spectrum-and-increase-the-marked-displacement.md) 96bb3eca，57时1596对log .838685→.527137，实宏3.192815、D初9.495979/末12.988215、κ1.052380，三有限球门过；原连续几何证属未改初族。
 - [完整第33步径规球及全部原门](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md) e3962c38/0246f8dc，47964540436真3步；log.241311/Gram.272917，有限表示待加局部尺度，真父16129372845。
 - [四个新实际压力步及第9步全局球](notes/2026-12-08-four-more-actual-finer-pressure-steps-retain-the-nine-step-global-sphere.md)735e01c9/97a5b850，47968769046两J .480047/.490806；末pilot未解不能称无下降，真父16128645964。
 - [真实硬形与软场同步的一次全门接受](notes/2026-12-08-one-actual-curved-hard-and-soft-step-passes-every-original-gate.md)343cef7f/c9109fef，47973879947仅α=.0625过两新图；四次旧H参数重求计数已勘误，0新锥，真父16130340435。
