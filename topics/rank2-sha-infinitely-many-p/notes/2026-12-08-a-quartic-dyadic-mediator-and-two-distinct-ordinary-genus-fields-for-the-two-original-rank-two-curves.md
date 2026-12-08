@@ -1,3 +1,9 @@
+# 撤回记录：四次角色稿中的 Hamilton 转移错误
+
+**2026-12-08 19:32 UTC：下列历史正文的 $B_{2,\infty}$ 模型、split 三进 toric 线、所谓整个二维 $W_1$ 及依赖这些步骤的 signed 比较均已撤回，不可作已证结论使用。** 正确位置是三进除代数；修正全文另行逐项核读。错误及不依赖 epsilon 约定的自扭反证见 [R1436更正](../results/R1436-a-quartic-hamilton-model-for-both-original-curves-and-its-exact-genus-tangents.md)。原提交857521eb77838a7b11935ed143ca54e4ee5853e3保留，不改写历史。
+
+## 以下仅保留已撤回版本的历史正文
+
 # A quartic dyadic character for two rank-two curves and the two ordinary genus fields
 
 Let $K=\mathbf Q(\sqrt{-3})$, $\delta=\sqrt{-3}$, $\omega=(-1+\delta)/2$, and $E_C:y^2=x^3+C$. Let $\theta_C$ be the unitary CM character, in a common orientation. Write $q_D=\epsilon_D|_{G_K}$ for the restriction of the rational quadratic character; under reciprocity it is $\epsilon_D\circ N$. We construct two weight-two CM forms with the same four finite-order factors at weight one. Their two Artin factors both have alternative imaginary quadratic induction fields in which a common good supersingular prime for the original curves can split. We determine which tangent this construction yields.
