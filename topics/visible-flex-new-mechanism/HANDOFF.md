@@ -38,9 +38,9 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 凸腰真圆座给全时装片管 $\min(r_{裸},.965)$ 及同相两幅；裸球仍须真等距。满PL三网、两极面积压力及物理父见A。新固定Cartesian双盘的64格物已有径规误.335但焦界未过；另一整帽通过内核真实抬升0,.7,1.4,2，连续reach≥.89/D<8.873，保原座和混K（016e33ae）。两个独立网的完整Green正价43.8321→11.8860和43.7110→11.2288，末极高4.26363，完整四形和两网场47967969085/art16126531678。单Green真零等价于整半球圆作用；完整自由水平圈负应力给有余时的物理下降，但尚无令缺陷趋零的全域序列。现有负条可动；若固定它或限定所有真实纬圈平面，原非圆柱均不能封极（a59f3396）。[全域缺口及实算](GAPS.md)
 
-## C exact：完整三维环面的大幅展开
+## C exact：厚环面的完整物理改形
 
-[解析闭管](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md) c8e6779f/e0bc1f53，全时reach=1，初D₀=66/7、末δmat≥24/7、δE≥12/7；面积/体积恒，原Gram与负K有缺。[原20个独立场的真实谱步](notes/2026-12-08-an-actual-all-time-pair-spectral-step-moves-every-saved-torus-physically-and-releases-both-material-coordinates.md) 9fe703ba使最坏双时log 1.96707→1.92687，第13/24与14/24之间正曲率材钟实有尖点。[严格规律的新闭脊](results/R940-a-tangent-cusp-separates-two-saved-fixed-curvature-states-and-a-smooth-unwinding-torus-clock-crosses-the-same-time-window.md) e865b2d1：h≤.70的57时测得最优SPD误.515707、材幅2.98648，初D₀=66/7；实际全场仍须解共同g、证明全时远足。更早[八球反证](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)。
+[连续解析厚环面](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，初D₀=66/7、全时reach≥.95；同末δmat>2.963939、δE>1.249653。[闭球切曲率配平](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8，保厚与双宏，整材面积及两有号主曲率全时同值，Frenet扭率剪切仍变。[实际57时全XYZ及两材料改形](notes/2026-12-08-six-accepted-physical-and-material-updates-reduce-the-full-relative-spectrum-on-the-regular-torus.md) b11839d1，六步最坏双时log 1.139185→.838685，实际有限κ1.052561、D初9.46316、宏2.91172；47973335223从第六步接全细焦/谱。固定g未达。
 
 ## D cap：四个真实足排除最大星体双偏置，改接两盘全自由环
 
