@@ -1,0 +1,206 @@
+name: The actual phase on the five updated meridional responses
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-true-five-phase-actions.yml']
+  workflow_dispatch:
+permissions: {contents: read, actions: read}
+jobs:
+  half:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env: {OPENBLAS_NUM_THREADS: '1'}
+    strategy:
+      matrix:
+        include:
+          - {side: south, oldTrace: '16184373253', oldInner: '16186096069'}
+          - {side: north, oldTrace: '16187210693', oldInner: '16186034150'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: ${{ matrix.oldTrace }}
+          run-id: 48090913784
+          path: ${{ runner.temp }}/inputs/original/traces
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: ${{ matrix.oldInner }}
+          run-id: 48090913784
+          path: ${{ runner.temp }}/inputs/original/inner
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: bk-cartan-traces-${{ matrix.side }}-48111509277
+          run-id: 48111509277
+          path: ${{ runner.temp }}/inputs/increment/traces
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          name: bk-cartan-interiors-${{ matrix.side }}-48111509277
+          run-id: 48111509277
+          path: ${{ runner.temp }}/inputs/increment/inner
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16184185580'
+          run-id: 48094981290
+          path: ${{ runner.temp }}/inputs/phase0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16183862109'
+          run-id: 48094981290
+          path: ${{ runner.temp }}/inputs/phase1
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16182363684'
+          run-id: 48094981290
+          path: ${{ runner.temp }}/inputs/phase2
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16182307750'
+          run-id: 48094981290
+          path: ${{ runner.temp }}/inputs/phase3
+      - name: Pair the actual phase row with the summed physical coefficients and both metric changes
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: scipy==1.15.3 numpy==2.2.6
+          cd topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          python material_terminal_five_actual_phase.py "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/result" --side ${{ matrix.side }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase-on-five-${{ matrix.side }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 2
+          if-no-files-found: error
+  aggregate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    needs: half
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: phase-on-five-south-${{ github.run_id }}
+          path: ${{ runner.temp }}/inputs/south
+      - uses: actions/download-artifact@v4
+        with:
+          name: phase-on-five-north-${{ github.run_id }}
+          path: ${{ runner.temp }}/inputs/north
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16183451889'
+          run-id: 48095973305
+          path: ${{ runner.temp }}/inputs/metric
+      - name: Add the true metric phase row and restrict the certified Bernstein interval
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: scipy==1.15.3 numpy==2.2.6
+          cd topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          python material_terminal_five_actual_phase.py "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-phase-on-five-control-responses-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 2
+          if-no-files-found: error
+  increment-budget:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env: {OPENBLAS_NUM_THREADS: '1'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16195950802'
+          run-id: 48111509277
+          path: ${{ runner.temp }}/gate/whole
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16194835865'
+          run-id: 48111509277
+          path: ${{ runner.temp }}/gate/south
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16193689263'
+          run-id: 48111509277
+          path: ${{ runner.temp }}/gate/north
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16141936990'
+          run-id: 48001598866
+          path: ${{ runner.temp }}/gate/geometry
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          pattern: 'bk-eight-zero-*-48102029138'
+          run-id: 48102029138
+          path: ${{ runner.temp }}/gate/parameter-prices
+      - name: Price both full coefficients, physical ports, caps and complementary radial action
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd topics/visible-flex-exact-nearby/notes
+          node 2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs "$(find "$RUNNER_TEMP/gate" -name new.ndjson -print -quit)" "$RUNNER_TEMP/gate/posterior.ndjson"
+          python r508_physical_material_integral/material_terminal_cartan_increment_gate.py "$RUNNER_TEMP/gate" "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-cartan-increment-gate-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 2
