@@ -1,0 +1,33 @@
+# Two exact radial Enneper patches on the broad closed carrier
+
+Use the construction of the [broad Minkowski carrier](R940-a-broad-weak-side-Minkowski-carrier-preserves-the-whole-required-tube-and-exactly-matches-both-mirror-meridians.md) with end taper \(d=.04\), elliptic minor radius \(\eta=.35\), and the same \(R=.940\), \(H=1.081\), \(w''=.530 S((y-H)/.04)\). The whole-core exterior support proof applies because the ellipse still lies inside the unit disk. The two horizontal polar plates of the physical radius-\(R\) parallel each contain a true Euclidean disk of radius at least
+\[
+ .35 w(H+2.10)\ge .35(.530/2)(2.10-.04)^2>.3935.
+\]
+The integer interval program from the preceding construction with exactly these changed taper and ellipse constants gives bare \(D\le9.311383521\) for all \(2.10\le L\le2.32\). The unmodified weak-minus-strong lengths are at most \(-.189318976\) and at least \(+.054528074\) at the two ends.
+
+### The material metric on each open polar disk
+
+Write \(\xi=u+iv\), \(C=1/7500,\ \alpha=\sqrt{3C}=.02,\ m=.00130\). For \(|\xi|\le a=.10\), use horizontal position \(p=\psi(\xi)=\xi-C\bar\xi^3\) and vertical height above the old upper plane \(f=-m+\alpha(u^2-v^2)\). Direct differentiation gives the complete polar metric
+\[
+ (1+3C|\xi|^2)^2(du^2+dv^2).
+\]
+The origin is a rank-two ordinary material point. Its two principal curvatures have opposite signs and magnitude .04. Reflect the actual patch across the equatorial plane to obtain the lower polar disk with the same metric.
+
+Through the annulus \(a<|\xi|<b=.24\), keep \(p=\psi(\xi)\) and multiply \(f\) by \(1-S((|\xi|-a)/(b-a))\), with the same quintic \(S\). Outside this annulus take the old plane. The joins are \(C^2\). The horizontal differential has singular values \(1\pm3C|\xi|^2\). The branch on the small disk is injective by the Lipschitz bound for the cubic perturbation, and the entire resulting height is a single \(C^2\) function of \(p\) extended by zero to the plane. In particular the displayed polar metric is exact on its entire stated disk. The joining annulus has its own actual metric.
+
+Set \(M=m+\alpha b^2=.002452\). The height is everywhere in \([-M,0]\). The radial cutoff has first derivative bounded by \(1.875/(b-a)\) and Hessian norm bounded by \(\max\{5.78/(b-a)^2,1.875/[a(b-a)]\}\). The product rule gives material gradient norm at most .042440 and Hessian norm at most 1.02024. After passing to the physical plane using the inverse differential of \(\psi\) and the cubic second derivative bound \(6Cb\), the corresponding bounds are \(u_*=.043,\ k_*=1.021\). All perturbed physical points project within \(b+Cb^3<.240002\) of the center.
+
+### Nonlocal sides of the normal-ball test
+
+Take \(r=.933\). The whole planar graph obeys the two signed radius-\(r\) ball inequalities by Taylor's theorem and \(k_*<1/r\). We verify its interaction with every other part of the old sphere, at every frame of the original moving cylindrical panel. The latter already has the full \(R=.940\) tube. Its solid lies below the upper plate, and above the lower plate. The original equatorial panel is an inward cut in that old solid. Within the disk of radius .3935 every point on the plate has its full old interior normal coordinate through depth \(R\), and its interior ball reaches strictly to depth \(2R\).
+
+For a new graph point, let \(N_y=(1+|\nabla f|^2)^{-1/2}>0\) be its vertical normal component. An outward ball that reaches below the old plane does so only at points with horizontal displacement from its base at most \(r u_*+\sqrt{2rM+r^2u_*^2}\). Adding the support radius gives less than .36, inside the genuine plate. Its below-plane penetration is at most \(M+ru_*^2/2<R\). A point of the old surface in this range can only be on the original plate. All of the original plate's surviving points are covered by the planar graph comparison.
+
+For a new inward ball, use the old inward radius-\(R\) ball based at the vertical projection of its center onto the plate. The projection is inside that plate by the same guard. The two centers have vertical separation \(|R-r+f+r(1-N_y)|\). For a nonpositive function with Hessian norm at most \(k_*\), the supporting quadratic in its gradient direction gives \(|\nabla f|^2\le2k_*(-f)\). Thus \(r(1-N_y)\le-f\), and \(f+r(1-N_y)\ge-M>-2(R-r)\). The new inward ball is contained in the old interior ball. New-to-new comparisons on the replaced graph follow from its Hessian bound.
+
+In the reverse order an old exterior ball stays out of the new solid, which has only been cut inward. An old interior radius-\(r\) ball meeting a new point must have a center at vertical depth \(d\in[r,r+M]<R\). The horizontal distance between that center and the new point is at most \(\sqrt{2rM}\), hence its vertical foot lies in the actual plane disk. The foot is therefore the unique nearest old surface point, at distance \(d\). The original base of that center is also its unique nearest point, at distance \(r\), by the old reach. So the old base was a point of the plane. This last interaction is again covered by the global graph inequality. The two opposite polar replacements are separated by more than \(2r\); the same proof applies at the lower end. These ordered comparisons furnish the full two-sided normal tube at radius .933, with no assumption that a global tangent support plane exists at other points.
+
+Both replacements are actual inward cuts. With the equatorial panel installed, the same initial diameter bound \(D_0\le9.311383521\) holds, so the new full radius is greater than \(D_0/10\). The cylindrical seat and the two macroscopic material trajectories are unchanged. The central symmetry of the bare body with mirrored polar replacements is preserved; the removed moving equatorial volume has precisely the same noncongruence certificate. This does not require using either polar patch as an extrinsic marker.
+
+Finally, the whole graph along each half-axis lengthens the old central planar segment by at most \((b+Cb^3)u_*^2/2<.00023\), by the graph arclength formula. The two opposite strict endpoint signs therefore survive the actual polar change. There is an \(L\) matching the two meridians **of the final physical carrier**, while also retaining the exact regular radial metric on both polar disks and the exact material metric on the original flat belt. The two complete intervening annuli must still attain one global radial metric for the required clock. [Full physical source](../scripts/r940_install_a_true_radial_Enneper_disk_in_both_smooth_caps_of_the_broadened_carrier_and_match_the_complete_mirror_lengths.py).
