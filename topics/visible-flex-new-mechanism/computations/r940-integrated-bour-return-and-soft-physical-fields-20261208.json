@@ -1,18 +1,22 @@
 {
-  "entry": "core_driver.py",
+  "entry": "continue.py",
   "programs": {
-    "core.cpp": [
+    "continue.py": [
+      "scripts/r940_continue_the_directed_bour_spine_curvature_certificate_via_its_single_positive_trigonometric_quotient.py",
+      "4c74f1221d26fe8022ec9c3b611bfdf6944840b8"
+    ],
+    "core.hpp": [
       "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
       "f86868e5f51f6079c0934655b5700fd077976347"
     ],
-    "core_driver.py": [
-      "scripts/r940_certify_every_pitch_and_angle_of_the_actual_balanced_screw_contact_spine_and_record_the_unresolved_rectangles.py",
-      "6a6ff91e991ac3a8aedf06760d7fb8bf46f9d140"
+    "factor.cpp": [
+      "scripts/r940_factor_the_exact_bour_radical_as_one_positive_laurent_polynomial_and_verify_only_remaining_physical_spine_rectangles.cpp",
+      "d46fe2ad5029ada8e0097c67623fb1cbc7147d9f"
     ]
   },
   "previous": [
-    16145530638,
-    "0104a70025947990f97ad819aa2fad1927b3ed027a36b7869b72845c2fe8fd48"
+    16146554440,
+    "503c0d0c3b6a33fc20e75ce68ae7275e64b263ad034b70fcd30c3232ae4bf739"
   ],
-  "subject": "All continuous screw pitches and angles for the curvature of the existing physical contact spine, by a signed-root Taylor enclosure. No endpoint weights or original radius tests rerun."
+  "subject": "Continue exactly the 150382 open curvature boxes using the true global positive Laurent quotient, without touching certified leaves."
 }
