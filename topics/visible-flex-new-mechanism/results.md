@@ -8,6 +8,12 @@
 
 ## 新增结论
 
+- [完整第33步径规球及全部原门](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md) e3962c38/0246f8dc，47964540436真3步；log.241311/Gram.272917，有限表示待加局部尺度，真父16129372845。
+- [四个新实际压力步及第9步全局球](notes/2026-12-08-four-more-actual-finer-pressure-steps-retain-the-nine-step-global-sphere.md)735e01c9/97a5b850，47968769046两J .480047/.490806；末pilot未解不能称无下降，真父16128645964。
+- [真实硬形与软场同步的一次全门接受](notes/2026-12-08-one-actual-curved-hard-and-soft-step-passes-every-original-gate.md)343cef7f/c9109fef，47973879947仅α=.0625过两新图；四次旧H参数重求计数已勘误，0新锥，真父16130340435。
+- [不可行双盘父的24个混合真步仍有几何缺陷](notes/2026-12-08-twenty-four-true-mixed-disk-metric-steps-still-leave-a-geometric-defect.md)ef54fbaa/edbd8cc4，47966983405的log.28885不能掩盖几何缺.07010；严格几何后继另从25步可行父启动。
+
+
 - [整时厚且有双宏的真闭运动，逐点保持面积及两主曲率](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8。44个有向时间叶付全转长短性，大k严格保reach≥.95；真实扭率使g仍变。
 - [无尖点新闭环面全时reach与同一末态双宏有向证](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d。D₀=66/7，reach≥.95、δmat>2.963939、δE>1.249653；52次远足覆盖0余。
 - [实际57时整物理/材料六个下降步](notes/2026-12-08-six-accepted-physical-and-material-updates-reduce-the-full-relative-spectrum-on-the-regular-torus.md) b11839d1。全1596对held最坏log 1.139185→.838685，末有限宏2.91172、球及焦门过，严格全时几何仍另付。
