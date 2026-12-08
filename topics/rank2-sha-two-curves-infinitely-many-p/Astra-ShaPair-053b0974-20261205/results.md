@@ -350,3 +350,10 @@ full Cartan商Y→X_old的degree为nφ(n)，原两CM标插值可在S=O_L0[1/(Bn)
 原X_q的常数/二次/全部even模式为零，六次模式精确为ρ(k)^−1τ(ρ)√−3·J_q(2+√3)。Kummer–Chebotarev供任深同ray两单位角；另用固定AP的BV/BT与固定单位范数高度，构造无穷p的短同p多素数组，真六次及至少一order10模式同为unit。六次卷积Z_q=(γ−1)V_q中V_q为unit，完整原CT的[S²T²]恰(-√−3)²J_s(η)J_l(η)W_d，保原全部旧权。219旧3不孤立六次模式，原常数项仍未证非零。
 
 [完整证明](results/R57-thirty-sixth-supplement-the-sextic-projections-of-the-original-angular-kernel.md)；[范围及同步请求](notes/the-original-sextic-angular-kernel-and-source-sync26-20261208.md)。
+
+
+### R57第三十七：实际CM商、两原usual研究条件与整局部Euler除法
+
+实际四角CM Hom的a1给整normal-basis格，r_η及r_{η^-1}在两Gaussian轴本原；同一cup D_η在KLZ归一covector与Petersson两侧精确相消，Pr_α保真整格。每full-support任阶v(d_ref)=4a、v(d_tar)=4a+v(U_J)，逆全Fourier由分母m⁴得两refinement的两个原分量均在研究p usual。更强同A线公式A·d_tar=H_S U_J·D，H_S=∏(1+q^-1)；真局部除H_S后增广估值等原U_J，Gaussian局部除后unit。适用于任合法四q的target；未证global类可除H_S或原U_J非零。
+
+[完整证明](results/R57-thirty-seventh-supplement-the-physical-cm-quotient-in-the-four-angle-bf-regulator.md)；[定标与范围](notes/the-physical-cm-lattice-and-the-local-four-euler-division-20261208.md)。

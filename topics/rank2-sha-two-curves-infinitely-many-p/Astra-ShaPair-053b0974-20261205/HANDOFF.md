@@ -38,20 +38,22 @@
 
 继续直接研究原trivial一素CM类在指定E1 congruence block的非零、原CT完整双奇配对，以及实际BF周期/格的准确指数。未公认外部证明不作黑盒。
 
+第37：[实际CM映射与BF局部因子](results/R57-thirty-seventh-supplement-the-physical-cm-quotient-in-the-four-angle-bf-regulator.md)。实际四角CM Hom的a1给整normal-basis格，r_η及r_{η^-1}在两Gaussian轴本原；同一cup D_η在KLZ归一covector与Petersson两侧精确相消，Pr_α保真整格。每full-support任阶v(d_ref)=4a、v(d_tar)=4a+v(U_J)，逆全Fourier由分母m⁴得两refinement的两个原分量均在研究p usual。更强同A线公式A·d_tar=H_S U_J·D，H_S=∏(1+q^-1)；真局部除H_S后增广估值等原U_J，Gaussian局部除后unit。适用于任合法四q的target；未证global类可除H_S或原U_J非零。
+
 ## 实际同步与提交
 
-source-sync25完成实际sparse partial clone和literal pull：公0994dbede6ee3e65cb06649d62813afbbfd9d210 @2026-12-08 03:26:23 UTC，私97e4fdcbf9e12ac9717e11d0959dde1889d034e6 @03:28:25。两树clean、三README blob未变，已逐一比较。run47978675935/job147182368077，decoded log7379B，SHA256 c3089fb7a8a77873bb92c59bd9101bfd2b2262a94ba3d153929de41a5bbd9b51；完整JSON回执见本轮note。
+source-sync26已完成实际sparse partial clone和literal pull：公778fb977fc9c23e07ac4d154cdcf6a7800ede296 @2026-12-08 04:12:45 UTC，私dcda63615ac05f86f21b6fc61097b73e2c422c49 @2026-12-08 04:14:31 UTC。两树clean、三README blob未变，root于04:38限流解除后逐一比较。run47984671366/job147202088822，decoded log7379B，SHA256 49cc24d3a531729d47b97fa5423ed80a2692ffed885d5ca785a52c4fd9de342b；完整JSON回执见本轮note。
 
-第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline，04:03再试仍unavailable；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
+第36 583d1006/评论7505615687，第35 10cd690d/评论7505493145，第32整比较6e038d63/评论7505352778，第32局部b7c4b822/评论7504991604，第33 c249d74b/评论7504894129，第32 f3672337/评论7504705397，第30留数65dba074/评论7504778023，第31 ce7d3888/评论7504412614均已推。旧回执与结论在上述逐字H归档。native02:48磁盘满后offline，04:03再试仍unavailable；本轮non-FF立即literal pull --rebase仍unavailable，随后读新main差异保他会文件force:false顺推。API不计actual pull。
 
-source-sync26已在本提交请求；待实际pull回执才更新read_commit，最迟04:26:23/04:28:25须各库实拉。
+04:13至04:25共享GitHub core限流，04:38恢复；冻结原文与证明现顺序补交。native04:26再试仍unavailable，仍由既有只读workflow履行实际pull。
 
 每次actual pull比较README、有变只读diff立即遵守，至少每小时两库实拉。H<10KB、MD<100KB、log至多四内容行；PAT只瞬时CLI。两个目标完成前持续研究。
 
-- public_read_commit: 0994dbede6ee3e65cb06649d62813afbbfd9d210
-- private_read_commit: 97e4fdcbf9e12ac9717e11d0959dde1889d034e6
+- public_read_commit: 778fb977fc9c23e07ac4d154cdcf6a7800ede296
+- private_read_commit: dcda63615ac05f86f21b6fc61097b73e2c422c49
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-08 03:26:23 UTC (GitHub Actions run25 literal sparse partial clone/pull)
-- private_pull_observed_utc: 2026-12-08 03:28:25 UTC (GitHub Actions run25 literal sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-08 04:12:45 UTC (GitHub Actions run26 literal sparse partial clone/pull)
+- private_pull_observed_utc: 2026-12-08 04:14:31 UTC (GitHub Actions run26 literal sparse partial clone/pull)
