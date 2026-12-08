@@ -27,8 +27,12 @@ def main():
     if len(statuses)!=68 or any(any(z[3:6]) for z in statuses):
         raise ArithmeticError('the exact same 68-slab positive focal verification is incomplete')
     upper=int((parent/'actual-knot-union-diameter-and-radius.txt').read_text().split()[0])
-    source=next(parent.glob('latest-complete-log-metric-torus-fields.npz'))
-    union_world.dump_controls(source)
+    members=('latest-complete-log-metric-torus-fields.npz','actual-diameter-torus-shape-registration-and-target.npz')
+    paths=[parent/name for name in members if (parent/name).exists()]
+    if len(paths)!=1:raise ArithmeticError('one physical control set required')
+    union_world.dump_controls(paths[0])
+    if (out/'physical-seven-time-controls.bin').read_bytes()!=(parent/'physical-seven-time-controls.bin').read_bytes():
+        raise ArithmeticError('the focal and remote control fields differ')
     p=path_region.SOURCE.split('void halve(')[0]+'\n}\n'
     extra=pairs.EXTRA.replace('void search_pair(int a,int b,int t){',INSERT+'\nvoid search_pair(int a,int b,int t){')
     extra=extra.replace('if(near_pair(A,B)){near++;return;}','if(near_pair(A,B)){near++;return;} if(short_material_block(A,B)){solved_by_true_path++;return;}')
