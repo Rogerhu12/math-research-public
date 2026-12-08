@@ -30,7 +30,7 @@ def run(root):
     nAa=np.sqrt(np.sum(Aa[:,0]**2)/2)*(1+2e-15)
     def mag(x):return x.mag()*(1+2e-12)+1e-145
     cuts=np.unique(np.r_[lower,upper,nodes[(nodes>lower)&(nodes<upper)],
-             B.starts[(np.array(B.starts)>lower)&(np.array(B.starts)<upper)] if isinstance(B.starts,np.ndarray) else np.array(B.starts)[(np.array(B.starts)>lower)&(np.array(B.starts)<upper)],
+             np.asarray(B.starts)[(np.asarray(B.starts)>lower)&(np.asarray(B.starts)<upper)],
              np.linspace(lower,upper,1+int(np.ceil((upper-lower)*2**19)))])
     beg=np.searchsorted(nodes,lower,'right')-1;end=np.searchsorted(nodes,upper,'left')
     one=np.ones_like(g.c);model=0.;num=0.;zero=0.;headmodel=0.;highmodel=0.
@@ -89,7 +89,7 @@ def run(root):
         num+=np.sum(mm.r**2/weight)*(1+1e-11)
         def projection(s):
             low=np.maximum(0.,abs(s.c)-s.r)*(1-1e-12)
-            return max(0.,np.sum(low**2/m*(2*np.arange(len(low))[:,None,None]+1))*(1-3e-12)/h.mag()
+            return max(0.,np.sum(low**2/m*(2*np.arange(len(low))[:,None,None]+1))*(1-3e-12)/h.mag())
         zero+=(np.sqrt(max(0.,mag(px)-projection(pm)))+h.mag()/11*np.sqrt(max(0.,mag(qx)-projection(qm))))**2*(1+1e-11)
     np.save(root/'full-d1-physical.npy',out[beg:end])
     result=dict(first=int(beg),end=int(end),cells=len(cuts)-1,nodes=nodes[beg:end+1].tolist(),numeric=np.sqrt(num)*(1+1e-9)+1e-100,
