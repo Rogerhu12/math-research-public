@@ -438,3 +438,5 @@
 - [三组旧初末物的全负曲率质量有向分离](results/R940-the-complete-negative-curvature-masses-of-three-earlier-torus-endpoint-pairs-are-disjoint-under-every-material-registration.md)，全材注册均无精确共同度量；[两次真实剪切与所有材料图的二阶链](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)、[有向法网双足筛](results/R940-directed-stations-of-an-intrinsic-net-exclude-oppositely-oriented-bottleneck-pairs-and-bound-the-remaining-contact-radius.md)接后续实际世界场。
 
 - [R940 共享喷C²芯的4096整块直接证](results/R940-the-exact-shared-jet-C2-cauchy-core-has-a-directed-complete-one-ppm-Gram-and-local-geometry-certificate.md)：全芯完整相对Gram误差<3.158060e−7，双焦/正流/点径有严格余量；不转移PDE误差，不声称外帽或全时完成。
+
+- [B环面旧靶的真测地球面积下界](results/R940-the-smooth-shared-comparison-metric-of-the-endpoint-corrected-torus-exceeds-its-permitted-intrinsic-curvature-at-a-certified-material-point.md)严排3.8992522 ppm，见 `48188324571`。[同一真实物形的新解析比较靶](results/R940-one-analytic-marked-torus-target-improves-both-physical-spectrum-bounds-and-passes-the-entire-curvature-and-gauss-image-tests.md)在17时3426点取误差.40894602、完整内禀曲率与正曲率面积均严格过，见 `48188192251`/`48188494629`。
