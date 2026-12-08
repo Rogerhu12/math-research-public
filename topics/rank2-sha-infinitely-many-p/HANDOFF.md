@@ -41,3 +41,9 @@ R1439、R1440、R1441、R1442的正式提交依次为1c96b646383698c7e02fcc4e8cb
 20:14:54至20:26:52 API限流期间未冒报同步；20:39:17恢复后先补交完整HANDOFF，再依次补交冻结源。原生终端20:50:57仍502，继续退避。最近真正pull为20:48:10 UTC，已读c1ba1f731bd3e7d2dce1b30c1c20070f75866c3b；下一小时截止21:48:10 UTC。open旧全文已归档至notes/2026-12-08-open-through-r1438-359d60c1f8ef.md，当前open更新提交afb66686ce10f087f709a05689b7aacf87f1b90b，29385字节；GAPS更新f9363c28cfb66c73d458686e9b3b1c684d39997b。私有QUEUE仍为本会话进行中。
 
 audit新完成12542字节的Frei–Tinková素数线性形式补证，SHA256 1f670913abdad1514fc620b0bd5042a1d28e8d4d006b7638395ee018d10ae982：原混合样本可有非零Hecke因子及任意多个独立外层split除子，原既约分母在这些活跃样本上超过任给固定幂。根与lit已全文核证并读Cor1.6及其四条件，待单源推送和正式登记；这不控制纯对角的研究素数估值。global正把所有混合壳编码进固定有理系数级数及真实Dwork差，逐项保留与原导数的整性等价并检验复解析结构。lit继续固定辅助惯素的真实高导频带比较，保全高频尾与原一阶极限，不以已有秩零旁值收尾。
+
+### R1443：非零原Hecke因子的同时外层素除子
+
+固定原旧扇区后，用Frei–Tinková无条件Chebotarev素数线性形式定理，在任给有限研究惯素偶深上取得N=P²q，补因子c(M)非零且单研究素数时为单位，并有任给多个外层分裂素处的精确估值18D*。逐项证明最大交换子域兼容性，原既约分母在这些活跃混合样本上超过任给固定幂；可指定选中因子的局部角度，但剩余因子保留精确补偿，未得到原完整导数非零。[完整证明](results/R1443-simultaneous-private-split-primes-with-a-nonzero-original-hecke-multiplier.md)。
+
+实际同步：2026-12-08 21:11:39 UTC，Actions run 48162329644 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **aded406009c9a4f833c9e0a5e5b20f8e5745e275**；相对前次已读提交，根 README 与本课题 README diff 均为空。
