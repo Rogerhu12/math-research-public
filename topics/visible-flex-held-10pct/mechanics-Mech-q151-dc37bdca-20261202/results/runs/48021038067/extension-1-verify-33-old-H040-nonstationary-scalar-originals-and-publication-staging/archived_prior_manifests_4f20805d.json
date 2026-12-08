@@ -1,0 +1,8 @@
+{
+  "source_commit": "2a07cbfdcaa294ed27a141187f278e23e2096c60",
+  "retained_current_manifest": "results/runs/48021038067/extension-1-verify-33-old-H040-nonstationary-scalar-originals-and-publication-staging/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2139,
+  "tracked_directory_before_bytes": 199790828,
+  "registry_sha256": "667bfcf239cd01b8635a08461c8591b812781cbaf32f5c2c4aa12b0c78835b1b"
+}
