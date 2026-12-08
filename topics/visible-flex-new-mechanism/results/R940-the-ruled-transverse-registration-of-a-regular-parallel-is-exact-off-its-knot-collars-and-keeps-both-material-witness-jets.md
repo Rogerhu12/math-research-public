@@ -32,3 +32,13 @@ Consequently $\partial_s u_t(Z)>.95$ and $.03\cdot.95>d$. At every raw unit tang
 Where the material point lies outside the support of both the knot cut-off and the active mark corrections the ray is exactly the original normal. At a marked point, $U=N$ and $D_MU=-S_i$, so the hit is $X+dN$ and its first derivative is $(I-dS_i)DX$. Its second derivative uses only the matched raw two-jet, with the same marked formula as the stopped-flow chart. The same two macroscopic material and image lower bounds hold. Independent prices of the whole re-registered Gram and of any subsequent new physical image remain necessary.
 
 For direct second derivatives, put $V_i=X_i+sU_i$, $n=\nabla u_t(Y)$, $s_i=-n\cdot V_i/(n\cdot U)$ and $Y_i=V_i+s_i U$. Define $Q_{ij}=X_{ij}+sU_{ij}+s_iU_j+s_jU_i$. With $S_d=-D^2u_t(Y)$, use $s_{ij}=(Y_i\cdot S_dY_j-n\cdot Q_{ij})/(n\cdot U)$ and $Y_{ij}=Q_{ij}+s_{ij}U$. No third derivative at an original knot enters a terminal event.
+
+## A larger grid with separate value and first-jet supports
+
+For numerical use on the same physical movie, a second fully specified atlas admits the larger world mesh $h=1/4096$ whenever the raw mark spacing is at least $1/8$. Choose
+$$
+ w=1/64,\quad\eta_v=\min(1/16,|P_1-P_2|/4),\quad
+ h=\min(1/4096,\eta_v/128),\quad
+ \eta_j=\min(\eta_v,1/1024).
+$$
+Use $\eta_v$ in the preliminary value bump and $\eta_j$ in the logarithmic first-jet blend. Retain the eight-piece finite knot cover and scalar mask mesh $l=w/32$. The initial normal field error is at most $67h$ and its world derivative norm at most $22.1$. The scalar mask term adds less than $(\sqrt3/w)67/4096<1.82$. The value bump has gradient norm at most $2/\eta_v$, since the maximum of $8x(1-x^2)^3$ on $[0,1]$ occurs at $x=1/\sqrt7$. This adds at most $134/128$, giving $\|D_Mv_c\|<25$. The log correction adds less than $(1.875/12)(12.5+1.001\cdot25)$, so $\|D_M U\|<30.9$. The direction error is at most $\max(134h,25.013\eta_j)<.033$. Thus on $0\le s\le.03$, the signed-distance normal differs from the starting normal by less than $.03(.033)/(.08-.03(1.033))<.0203$, and the level speed exceeds $.945$. The two-dimensional projection bound is now $\sqrt{1-(.033/.967)^2}-.03(30.9)>.072$. Both the complete degree-one argument and the exact marked two-jet formulas apply. The larger mesh and these two supports are fixed when comparing its numerical refinements.
