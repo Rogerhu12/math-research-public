@@ -504,3 +504,19 @@ The two horizontal reads are equal to $V_{CP_3}$, and all original markings rema
 The spherical Whittaker vector has even-distance support; the translated vector has odd-distance support. The convergent complex split-torus integral continues to the rational function
 $$I_p=\frac{p^2-1}{(p+\nu^2)(p+\nu^{-2})},\qquad \nu=-z,$$
 which has residue $-1$ at the study place. The actual adjacent-edge test has pairing $2$, raw toric value $4I_p$, and normalized factor $2I_p$. This local unit fixes no lower bound for the global original signed value.
+
+## R57.50 — one unramified square identity at every finite depth
+
+[Complete proof](results/R57-fiftieth-supplement-the-unramified-square-of-the-signed-theta-reading-at-full-tame-depth.md).
+
+The common family of R57.48 is defined over the integers $O$ of a finite unramified extension at the study prime. The finite Weil constants use prime-to-$p$ roots and roots of units; the CM torsion and prime-to-$p$ quotient curves have good unramified models. The modular-unit $12N$-th roots and the fourth roots comparing normalized theta constants remain unramified. Angular roots of $p$-power order are introduced only when specializing the formal group variables.
+
+Conjugate the original global algebraic coefficients and invert the angle variables before applying the chosen $p$-adic embedding. The rational quaternion normalizer identifies the Gaussian functional of $W_SF$ as a unit, retaining the prescribed old dyadic and moving lines. The quotient of this functional and the conjugate family's Gaussian functional is $d\in A^\times$. Multiplicity one at each nontrivial angle tuple and injectivity of the full spectral evaluation give the actual identity $F'=dW_SF$ in $A$.
+
+At augmentation only balanced Walsh components survive by the usual-Selmer criterion R57.25. Thus $c_{I^c}=(\prod_i d_i)c_I$. The four selected quartic angles are $2b_i$ in either orientation and all additional monomials augment to one. Hence a single unit $u$ satisfies
+$$\epsilon U_{J(I)}=u c_I^2\quad\text{in }O/p^aO.$$
+A nonzero arm has even integral valuation. There is no valuation assertion beyond the precision for a zero arm.
+
+For either parity group let $z_1,\ldots,z_4$ be the four complementary-pair arm values. The balanced Walsh relations give $x_1+\cdots+x_4=0$ with $z_j=u x_j^2$, and therefore
+$$\big((z_1+z_2-z_3-z_4)^2-4z_1z_2-4z_3z_4\big)^2=64z_1z_2z_3z_4.$$
+The identity is integral, including rings with nilpotents; it divides by no arm value. It supplies no original nonzero value.

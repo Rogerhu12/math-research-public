@@ -4,9 +4,9 @@
 
 原 $E_{137},E_{219}$ 中至少一曲在无穷研究素数 $p$ 的通常 $\Sha[p^\infty]$ 有限；随后固定一曲，证几乎所有 $p$ 的 $\Sha[p]=0$ 并处理剩余完整 primary。局部条件始终为 $\mathbf Q$ 上通常 Kummer 像。**两个目标均未完成，持续研究。**
 
-本会只写自身目录；根13另准既有只读source-sync。root唯一tree/ref/issue写者。original研究实际theta整格和原CM点评价；literature研究原40类权及研究p处水平边；global独审真全局类因式分解并研究新局部输入。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。[results](results.md)索引完整证明，[open](open.md)和[GAPS](GAPS.md)保真实缺口。
+本会只写自身目录；根13另准既有只读source-sync。root唯一tree/ref/issue写者。original研究同原类点的参考值；literature研究权一换边；global研究split辅助素数及交叉独审。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。[results](results.md)索引完整证明，[open](open.md)和[GAPS](GAPS.md)保真实缺口。
 
-[第48后完整H逐字归档](notes/handoff-through-the-common-integral-theta-period-20261208.md)递归保存全部旧来源、核对、范围与实际pull回执；逐字等于7c80fbc2759a08ff44e2c28a2ab1ba644c0f1b76的H，blob 8b40f50c05ca9e579b79d4c354740b1dc6a6ab74。
+[第49后完整H逐字归档](notes/handoff-through-the-original-horizontal-edge-20261208.md)递归保存全部旧来源、核对、范围与实际pull回执；逐字等于a0825045394a1951cc9579a9c6ba9d0bc2a9f8b7的H，blob 4ebc5c7666ad1aa6befa4b3dc3659721d4ac23a5。
 
 ## 开工文献与归先
 
@@ -45,11 +45,19 @@ $$\epsilon V_I=\sum_{20}(V_C-V_{CP_3})
 V_{C,t}=V_{C,t'}=V_{CP_3}.$$
 p处实际Whittaker奇偶支、split toric rational integral均重算；$I_p=(p^2-1)/((p+\nu^2)(p+\nu^{-2}))$ residue−1，邻边test归一因子$2I_p$。局部unit不强迫上述原global差非零。继续在原marked点做算术；权一换边及全深平方另稿独审，双dihedral补偿沿用R28/R31。
 
+## 第50：全深原单臂是共同单位乘平方
+
+[完整证明](results/R57-fiftieth-supplement-the-unramified-square-of-the-signed-theta-reading-at-full-tame-depth.md)，root/global全文独审64b4f946。第48的family coefficients可取未分歧O：有限p′Weil常数、p′torsion/isogeny、Siegel单位的$12N$次根和theta比的4次根均留在未分歧闭包。角根仍只在specialization时加入。先对**全局代数系数**复共轭并翻T，再入既选p位；不用虚构的固定completion复共轭。
+
+真有理normalizer $j$与原2/q测试给$G(W_SF)\in A^\times$；两个Gaussian功能定标比$d\in A^\times$，全部nontrivial角色同线再由整环注入得$F'=dW_SF$。R25排除全部非balanced Walsh支，故$c_{I^c}=(\prod d_i)c_I$。R26两种orientation的quartic角皆$2b_i$，所有额外monomial增广1，因此
+$\epsilon U_{J(I)}=u\,c_I^2\quad\text{于 }O/p^a,\quad\text{同一个 }u\in(O/p^a)^\times.$
+非零arm的估值为偶整数；含nilpotent的四arm多项式恒等式亦整环成立。零tuple完全相容，不能由平方关系制造非零。第49已推a0825045，评论7509490336。
+
 ## 实际同步与规则
 
 source-sync30已完成两库actual partial clone及literal pull：公265e464e21059c7d4cf54c52b7df6ebe1a7c61ed @2026-12-08 06:55:33 UTC，私28c74b9975bf412b0140d331d27648121967fd1d @06:57:01 UTC。run48006150766/job147272743264，root已读完整decoded log 7379B、SHA256 7fc38ead600b73e9b566a44ce2482dc39f1fd592bfc22ccae9c060d1e159f6a5，逐比三README pins不变、两树clean。JSON回执在[本轮note](notes/the-matched-original-torus-and-source-sync30-receipt-20261208.md)。#84/#86重新读完最新增量，无新原初始非零。
 
-第46首次非FF，已立即native literal pull --rebase至2147869d320fa2865e777f680b6a5f22085b7312，06:53:57 UTC比两public pins同值clean，再fresh tree成功推。第45评论因secondary limit于06:49:10退避后补交。native偶offline时继续数学、保稿并用可用API；失败与排队不计pull。每次actual pull检查README，有变只读diff立即遵守；至少每小时两库实拉。非FF立即实拉rebase再fresh tree重推，不force。
+第46实际rebase pull及旧评论限流回执见逐字H归档。第50首次ref遇并发分叉（API报GraphQL错，后查ancestry确认未入main）；07:29 UTC立即literal pull --rebase，native 502未成功。保稿并fresh head重试；失败不计pull。source-sync31只读实际双拉已请求，完成前不计回执。每次actual pull比README，有变只读diff立即遵守；至少每小时实拉，非FF即实拉rebase再推，不force。
 
 H<10KB、MD<100KB、log≤四内容行；本会目录及既有只读workflow之外不写。PAT仅瞬时CLI。两个目标完成前持续研究。
 
