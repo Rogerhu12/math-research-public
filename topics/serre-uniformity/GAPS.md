@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant**（已证明）：[完整证明](results/R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant.md)。任固定虚二次阶的整基生成元给原F_D(A,B)=B^dH_D(A/B)每一实际素幂因子权≤[(1+1/p)2√(2m)/9+o]H，含p|判别/导子和q=p/2/3；最大局地共轭损只付固定disc。D=−15真实范数整数参数可在任1/2/3个变化分裂素上任深，Pell单位平衡使log|F|≥2H−O，故全原p^a及其积有效有界；23个classno2阶统一给单素版本。原全CM与real norm两阶严格区分，不假设多项式取素，仍未覆盖任意支持。
+
 **R2119-single-prime-cm-contacts-including-the-residual-prime-and-all-contact-characteristics**（已证明）：[完整证明](results/R2119-single-prime-cm-contacts-including-the-residual-prime-and-all-contact-characteristics.md)。任一真实单素数q接近十个有理CM中心，含q=原p、q2/3、supersingular及全整倍指数：M_q/H≤w(1+1/p)2√(2m)/9+o(1)，最坏平方14112/15129<1。用任意局部根pair在原projective Nns的≤N(1+1/p)轨、各向异性polarization及非étale深度u−a的真实群同构，故J=j*±q^b与B≤Cq^b的有理版本全部真p^a及其积有效有界。只计同一q上各place，未把不同q轨直接相加。
 
 **R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius**（已证明）：[完整证明](results/R2119-a-compulsory-positive-quadratic-factor-and-nearly-full-scalar-cm-frobenius.md)。五域每条原有pole记录的显式正定Q携H/3+O(1)真实ordinary接触，Σμlog(N/gcd(N,s_q))≪HloglogN，故同一真q在近全N上scalar并q≫N²/polylogN；含2/3全depth。精确剥content/ramified得到Q*，其所有因子均真contact；每块给N|s_q lcm(≤K(1+H)/μq)，Q*>1且ω(Q*)≤r则同q有N|C_r s_q、q≫rN²。δ-balanced块得N|CδI；Q*=q^m更有N|C·|I|/gcd(|I|,m)，直接约束原裸cubic参数。五Q因子与resultants已exact整数核，不保留会造成空族的固定content。

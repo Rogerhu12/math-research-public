@@ -345,3 +345,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 任一真实单素数q接近十个有理CM中心，含q=原p、q2/3、supersingular及全整倍指数：M_q/H≤w(1+1/p)2√(2m)/9+o(1)，最坏平方14112/15129<1。用任意局部根pair在原projective Nns的≤N(1+1/p)轨、各向异性polarization及非étale深度u−a的真实群同构，故J=j*±q^b与B≤Cq^b的有理版本全部真p^a及其积有效有界。只计同一q上各place，未把不同q轨直接相加。
 核验：25018源root/height/kummer全文独审；p=q formal contraction的加法/单射/满射/迹范数、所有q的好模厚度、任根pair轨与md²抵消全核。Q原同条明确Q*>1存在量词及实际e=0校准，不另计结论。
 实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant.md完整证明及五表同步。
+任固定虚二次阶的整基生成元给原F_D(A,B)=B^dH_D(A/B)每一实际素幂因子权≤[(1+1/p)2√(2m)/9+o]H，含p|判别/导子和q=p/2/3；最大局地共轭损只付固定disc。D=−15真实范数整数参数可在任1/2/3个变化分裂素上任深，Pell单位平衡使log|F|≥2H−O，故全原p^a及其积有效有界；23个classno2阶统一给单素版本。原全CM与real norm两阶严格区分，不假设多项式取素，仍未覆盖任意支持。
+核验：14464源root/height/kummer全文独审；root直读Hedayat–Arpin–Scheidler Lem4.4，独立精确枚举23 reduced-form表、Norm19与单位、严格系数gap；primitive α modp非标与Galois同一q轨逐项付。
+实际pull回执：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。

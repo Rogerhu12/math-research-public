@@ -12,7 +12,7 @@
 
 ## 当前推进与尚未覆盖
 
-root串行formal/五表，所有代理HOLD main。Qblock15330原源2ec7d15d已root/height全文，附root exact多项式证书和kummer真实primitive norm消费者已正式cb08699c6d5d08da35f7cc1081ece66cbb4a3a7a/immutable8dad8fb79f5f819cfe361d769ebbf6d6e94de580，本次同条补量词及实际e=0。singlecontact25018源6ff148976086f05ca87d217d9270902f5ae2531b已root/height/kummer全文通过，本次正式；classpoly14464源4910828eff4871b1fcd9d61cd3c44749541e1164已height/kummer全审，root待读；arch26983源561e0d1b16c2b81004c7cedd59dcf8a3eb1ce1a8已global全文/kummer§5–6复核，root待读。后两尚未正式，不能预支。global/height回原五cubic，正推E×实际A的异曲线det（源/jet高度各半、真辛局部graph），尚未登记；kummer继续多素Q*的实际Kummer剩余条件，不按CM中心重复计条。
+root串行formal/五表，所有代理HOLD main。Qblock15330原源2ec7d15d已root/height全文，附root exact多项式证书和kummer真实primitive norm消费者已正式cb08699c6d5d08da35f7cc1081ece66cbb4a3a7a/immutable8dad8fb79f5f819cfe361d769ebbf6d6e94de580，本次同条补量词及实际e=0。singlecontact25018源6ff148976086f05ca87d217d9270902f5ae2531b已root/height/kummer全文通过，已正式e32e8066并immutable核同；classpoly14464源4910828eff4871b1fcd9d61cd3c44749541e1164已root/height/kummer全文通过，本次正式；arch26983源561e0d1b16c2b81004c7cedd59dcf8a3eb1ce1a8已root/global全文/kummer§5–6复核，待串行正式，不能预支。global/height回原五cubic，正写只沿固定A取高jet的异曲线det，已三方独核directional injectivity，但全文/可变k常数尚未完；kummer多支撑实际Kummer矩阵17287源10c4340a41c542cecdc6ba1071f748f70fc0d0f4已冻，待global/root全文审。不按CM中心重复计条。
 
 [open](open.md)、[GAPS](GAPS.md)：全体非CM E/Q绝对异常素界或完整无界反例族仍未完成。巨大scalar普通接触、任大I/primitive norm以及原全一般支仍须继续；fixed E/域/S有限不替代量词。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续，不以时长/环境/阶段结果停。
 
@@ -33,6 +33,16 @@ root串行formal/五表，所有代理HOLD main。Qblock15330原源2ec7d15d已ro
 核验：25018源root/height/kummer全文独审；p=q formal contraction的加法/单射/满射/迹范数、所有q的好模厚度、任根pair轨与md²抵消全核。Q原同条明确Q*>1存在量词及实际e=0校准，不另计结论。
 
 14:00:44 UTC singlecontact候选e84bf53cbe77f3de82003c0bf2f7ee303205777b的ref返回UNKNOWN，立即重跑actual pull；root核b9ca6fa1五表仍旧，候选未落main。本次在新pull后fresh tree重建，禁止force。
+
+
+本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：classpoly
+
+**R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant**（已证明）：[完整证明](results/R2119-prime-power-divisors-of-ring-class-polynomials-on-the-original-invariant.md)。任固定虚二次阶的整基生成元给原F_D(A,B)=B^dH_D(A/B)每一实际素幂因子权≤[(1+1/p)2√(2m)/9+o]H，含p|判别/导子和q=p/2/3；最大局地共轭损只付固定disc。D=−15真实范数整数参数可在任1/2/3个变化分裂素上任深，Pell单位平衡使log|F|≥2H−O，故全原p^a及其积有效有界；23个classno2阶统一给单素版本。原全CM与real norm两阶严格区分，不假设多项式取素，仍未覆盖任意支持。
+
+核验：14464源root/height/kummer全文独审；root直读Hedayat–Arpin–Scheidler Lem4.4，独立精确枚举23 reduced-form表、Norm19与单位、严格系数gap；primitive α modp非标与Galois同一q轨逐项付。
 
 
 本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -1,0 +1,79 @@
+# R2119. Prime-power divisors of homogeneous ring class polynomials on the original invariant
+
+Let $E/\mathbf Q$ be non-CM, write $J=A/B$ with $(A,B)=1,\ B>0$, and put $h=\log\max(|A|,B)$. An actual level is $N=p^a$ with $p>37,\ a\ge1$ such that the original representation on $E[N]$ is contained in a nonsplit Cartan normalizer. Fix any imaginary quadratic order $\mathcal O_D$ of discriminant $D<-4$. Write $P_D(X)$ for its monic ring class polynomial, of degree $d$, and
+$$ F_D(A,B)=B^dP_D(A/B)\in\mathbf Z\setminus\{0\}.$$
+Take an integral generator $\alpha$ of the order over $\mathbf Z$, of trace $s$ and norm $m$. All constants below are effective for the fixed order and generator. In particular $p$ may divide $D$, $m$, or the order conductor. For every $\epsilon>0$ and all sufficiently large actual levels,
+$$
+  v_q(F_D(A,B))\log q
+  \le \left((1+1/p){2\sqrt{2m}\over9}+\epsilon\right)h                 \tag{1}
+$$
+for every rational prime $q$, including $q=p$. Equivalently one may put a uniform effective $o_D(h)$ on the right along actual $N\to\infty$. For a set of at most $t$ primes, the sum of the left sides has the corresponding factor $t$. No splitting hypothesis on $q$, in either the CM field or the splitting field of $P_D$, enters this bound.
+
+As an application there are primitive rational invariants of unbounded height for which a genuine degree-two class polynomial has precisely a prescribed split-prime-power support and the logarithm of its absolute value is at least $2h-O_D(1)$. Whenever $d=2$ and
+$$                    t\,{42\over41}{2\sqrt{2m}\over9}<2,               \tag{2}
+$$
+the levels of **all** primitive pairs with this height inequality and support size at most $t$ have an effective uniform bound. Thus (2) applies in particular to the constructed families. We describe one explicit discriminant permitting three distinct varying prime factors, and give the finite enumeration for the single-prime case. For any bound $M$ obtained for every actual prime power the product of the maximal actual levels over the distinct primes divides $\operatorname{lcm}(1,\ldots,\lfloor M\rfloor)$.
+
+## 1. Algebraic CM centres, including primes of their discriminants
+
+Let $j_1,\ldots,j_d$ be the distinct roots of $P_D$ in a fixed splitting field $L/\mathbf Q$. The classical CM theorem gives algebraic integers and the characteristic-zero elliptic lattice for each root with full geometric endomorphism order $\mathcal O_D$. Since $D<-4$, none of the roots is $0$ or $1728$. Choose the curve $C_j:y^2=x^3-3c(j)x-2c(j)$, $c(T)=T/(T-1728)$ for each root and define all choices of the endomorphism corresponding to $\alpha$ over a common fixed finite normal extension. Either quadratic embedding of the CM order supplies trace $s$, norm $m$. The action of $\alpha$ on $C_j[p]$ is nonscalar for **every** prime $p$. Indeed if it were $[z]$ there, the endomorphism $\alpha-[z]$ would factor through $[p]$ by the universal property of the quotient by $C_j[p]$ in characteristic zero. This would imply $\alpha\in\mathbf Z+p\mathcal O_D$, impossible since $1,\alpha$ form an integral basis. This proves the required linear independence even for a ramified or nonmaximal order at $p$; the residual matrix may then have a Jordan block.
+
+We apply the geometric determinant, integral jet and local group-comparison arguments of [A single prime carrying the distance to a rational CM invariant, including the residual prime](R2119-single-prime-cm-contacts-including-the-residual-prime-and-all-contact-characteristics.md), §§1–6 (formal commit e32e8066fbd8df6c26a31ca652156d706bc474c9). The following details verify their extension to these conjugate centres. For $q\mid F_D(A,B)$ one has $q\nmid B$, since this homogeneous form is monic in $A$. Thus $J$ and all $j_i$ are integral at every fixed place $v_0$ over $q$, normalizing $v_0(q)=1$. Select a root $j_0$ maximizing $L_0=v_0(J-j_i)$ at this place. All values being nonnegative,
+$$
+ \begin{split}
+  v_q(F_D(A,B))&=\sum_i v_0(J-j_i),\\
+  \sum_{j_i\ne j_0}v_0(J-j_i)
+     &\le\sum_{j_i\ne j_0}v_0(j_0-j_i)
+      \le \tfrac12 v_q\bigl(|\operatorname{disc}P_D|\bigr).            \tag{3}
+ \end{split}
+$$
+Indeed the ultrametric inequality gives the termwise comparison even for ties, and the full product of squared differences is the discriminant. In particular the lost logarithmic weight is at most $\frac12\log|\operatorname{disc}P_D|$, uniformly in $q$. Multiple roots modulo a ramified prime need no separability in the residue field here.
+
+Over a finite local extension identify $E$ with the same short equation at $J$; this entails only the isomorphism class of this original curve, and transports its marked points with it. If $L_0>v_0(j_0-1728)$, then
+$$ v_0(c(J)-c(j_0))=L_0+v_q(1728)-2v_0(j_0-1728).$$
+At places away from the fixed primes dividing $6\operatorname{Norm}(j_0(j_0-1728))$ both reference and varying compared equations already have unit discriminant. At every place of the fixed exceptional set choose an admissible coordinate change over a finite extension that makes the reference good, possible by integral $j_0$. Apply the same change to the other equation: their coefficient differences remain divisible to normalized depth at least $L_0-c_{v_0,j_0}$, since transformed differences are fixed linear combinations of the two displayed coefficient differences. Positive remaining depth makes both discriminants units, hence the common truncated equation gives an actual isomorphism of smooth elliptic groups. Small $L_0\le v_0(j_0-1728)$ is covered by enlarging this fixed constant. There are finitely many roots and finitely many such reference places, including those above $2,3$. Fix the maximum of $c_{v,j}\log q$ for all of them; it is effective by finding good reference models as in §3 of the cited proof. Thus at $v_0$ we have true models identified to normalized thickness $u$ with $u\log q\ge v_q(F_D(A,B))\log q-O_D(1)$, or zero if all of this weight is absorbed in the bounded loss.
+
+For $q\ne p$, specialization of the finite étale $N$-torsion matches the whole torsion group at thickness $u$. For $q=p$ discard thickness $u\le2a$. Otherwise lifting each section through the common smooth group and correcting its $[p^a]$ error in the integral formal group gives the unique $p^a$-torsion lift at depth $u-a>a$. The correction is obtained by solving $[p^a](T)=z$ for $v(z)\ge u>2a$ with $v(T)\ge u-a$. Uniqueness at that depth proves additivity and injectivity for the same map on the entire group, and the cardinalities give bijectivity. Hence at $v_0$ there is an actual graph of a conjugate $\gamma$ of $\alpha$ acting on $E[N]$ that agrees everywhere with a degree-$m$ graph on the truncated good model. Its conjugate $s-\gamma$ does as well. With $u'$ its matching thickness, we have
+$$ u'\log q\ge v_q(F_D(A,B))\log q-O_D(1)-2{\bf1}_{q=p}\log N.         \tag{4}$$
+
+Take a finite Galois number field $K$ containing the roots, marked torsion, endomorphism coefficients and global data of the graph determinant. On passage from $v_0$ to any place over $q$ use the same automorphism of $K/\mathbf Q$ on $j_0$, its elliptic curve, its geometric endomorphism, the original torsion markings and both identified truncated curves. An isomorphism of completed algebraic closures extending this automorphism conjugates any further finite local good-model extension chosen at $v_0$. The endomorphism may belong to a different characteristic-zero curve at the new place, but it acts to the same thickness and has the same degree. Since $E$ is over $\mathbf Q$, its resulting pair of matrices is the conjugate of $\{\gamma,s-\gamma\}$ by its **actual** mod-$N$ representation, hence in the same nonsplit-normalizer orbit. Local extension just scales Smith exponents by ramification, preserving normalized costs. This explicitly includes the model changes at $2,3$: independently selecting a closest root at every place is unnecessary.
+
+The normalizer orbit of this unordered pair has at most $N(1+1/p)$ elements. In the nonsplit quadratic ring write $2\gamma-s=A'+B'\sigma$ with $\overline{A'}=-A'$. If $B'=p^j b\ne0$, choose a trace-zero unit $\xi$; $(\xi b)\sigma$ takes the matrix to its negative. If $B'=0$, use $\sigma$ directly. Along with scalars this stabilizes the unordered pair, proving the count. The anisotropic positive line $mD_1+D_2$ and the theta commutator use only trace $s$, determinant $m$, non-scalar reduction and $s^2<4m$; all were verified above. Thus the same order-$k$ determinant ratio as in (11)–(12) of the single-prime source applies with $w=1$ and (4). For $0<\lambda<1/\sqrt{2m}$, the limiting upper coefficient before sending $k\to\infty$ is
+$$ (1+1/p)\left({1\over3\lambda k}+{1-1/k^2\over9m\lambda^3}\right).   \tag{5}$$
+The losses in (4) and in the determinant bounds are $o(h)$ along $N\to\infty$ by the actual period estimate $N\ll1+h$. This proves (1), with constants depending on this fixed order and generator. Each distinct $q$ may have its own orbit, so addition of $t$ bounds incurs exactly the stated factor $t$.
+
+## 2. Unbounded genuine prime-power values in degree two
+
+Suppose $d=2$. The root $j_1$ at the principal CM lattice is real: its complex conjugate lattice represents the same ideal class. Its conjugate $j_2$ is real as well. Put $F=\mathbf Q(j_1)$, a real quadratic field, and $\mathcal R=\mathbf Z[j_1]$. Note carefully that $\mathcal R$ here is an order of the *real* field $F$ and its conductor is unrelated to the conductor of the imaginary quadratic CM order. The homogeneous norm form is exactly
+$$                       F_D(A,B)=(A-Bj_1)(A-Bj_2).                    \tag{6}$$
+There are fixed effective $e\ge1$ and $C_D$ with the following property. Take up to $t$ distinct rational primes $q_i$ split in $F$ and prime to $\operatorname{disc}\mathcal R$, choose one prime $\mathfrak q_i$ above each and arbitrary $n_i>0$ divisible by $e$. There is a primitive pair $A,B$, $B>0$, with
+$$
+ |F_D(A,B)|=\prod_iq_i^{n_i},\qquad
+ h\le \tfrac12\sum_i n_i\log q_i+C_D.                                 \tag{7}
+$$
+To prove this let $f=[\mathcal O_F:\mathcal R]$, so $f\mathcal O_F\subset\mathcal R$. If $f=1$ no congruence condition is needed in what follows. The class number $h_F^{\rm cl}$ makes $\mathfrak q_i^{h_F^{\rm cl}}$ principal in $\mathcal O_F$ with an integral generator prime to $f$. Raising each generator to the exponent of $(\mathcal O_F/f\mathcal O_F)^\times$, or to its cardinality, yields an element $1\bmod f\mathcal O_F$ and hence in $\mathcal R$. Use the same fixed exponent for every $q_i$, setting $e$ equal to its product with $h_F^{\rm cl}$. Taking the required further powers and multiplying yields $x_0\in\mathcal R$ generating $\prod_i \mathfrak q_i^{n_i}$ in $\mathcal O_F$.
+
+Choose a norm-one order unit $\varepsilon>1$ whose other embedding is $\varepsilon^{-1}$; for example square a non-torsion maximal-order unit and raise it to the same fixed congruence exponent. Its inverse too is in $\mathcal R$. For a suitable integer $u$ the ratio of the two real absolute values of $x=x_0\varepsilon^u$ is between $\varepsilon^{-1}$ and $\varepsilon$, by rounding in the logarithmic coordinate. Both values are therefore $\le \varepsilon^{1/2}(\prod q_i^{n_i})^{1/2}$. Express $x=A-Bj_1$ in the integral basis $1,j_1$ of the *order*. The inverse of the fixed two-by-two embedding matrix bounds $|A|,|B|$ by a fixed multiple of this maximum, giving (7). No rational prime can divide both $A$ and $B$: otherwise $(x)$ would be divisible by its rational ideal, but above each $q_i$ only one side occurs and every other rational prime is absent. There is at least one chosen prime; its two different ideal exponents also show $B\ne0$. Negate $x$ if necessary to have $B>0$. The constants, ideals and units are effective by ordinary quadratic ideal arithmetic and the real Pell algorithm. Since $|F_D(A,B)|\ll_D e^{2h}$, unbounded exponents give unbounded rational height with this single choice of integral form; only finitely many of the invariants are rational CM invariants.
+
+Under (2), (1) at each of the at most $t$ primes and (7) exclude arbitrarily large actual $N$. More generally the same proof applies to *any* primitive pair with at most $t$ prime factors and the displayed height inequality, irrespective of how it is constructed or of the splitting of those primes. It applies to fixed additive constants in place of $C_D$. The argument here uses (7); powers of units chosen without balancing need not satisfy (7).
+
+For $D=-15$ take $s=1,m=4$. The exact polynomial and roots are
+$$
+ P_{-15}(X)=X^2+191025X-121287375,\qquad
+ j_{1,2}=(-191025\pm85995\sqrt5)/2.
+$$
+They are also recorded in T. Hedayat, S. Arpin and R. Scheidler, [*The spine of a supersingular $\ell$-isogeny graph*](https://lucant.org/papers/2025/250201-Scheidler.pdf#page=11), Lemma 4.4, first display of its proof . Thus $F=\mathbf Q(\sqrt5)$, $f=85995$, and $3(42/41)2\sqrt8/9<2$. For a particularly explicit infinite sequence take $q=19$, $\pi=(9+\sqrt5)/2$, with norm $19$, and $\eta=(3+\sqrt5)/2$, with norm one. For example put $e=(f^2)!$; both $\pi^e$ and $\eta^e$ are $1$ modulo $f\mathcal O_F$, since their norms are prime to $f$ and the finite unit group has size at most $f^2$. For each $n$ divisible by $e$, multiply $\pi^n$ by an integer power of $\eta^e$ as above and extract $(A,B)$ from $A-Bj_1$. This gives actual primitive rationals with $|F_{-15}(A,B)|=19^n$, heights $\frac12 n\log19+O(1)$ and a common effective bound on **every** exceptional prime power. More generally any one, two or three varying split primes away from $5f$ may be used simultaneously as in (7). The claim of existence therefore uses no unproved prime-values hypothesis for a quadratic polynomial.
+
+For reference one may enumerate all discriminants with class number two and $m\le38$, using $s=0$ or $1$ according to the parity of $D$. The negative values of $D$ obtained are
+$$
+ -15,-20,-24,-32,-35,-36,-40,-48,-51,-52,-60,-64,-72,-75,
+ -88,-91,-99,-100,-112,-115,-123,-147,-148 .
+$$
+One finite check considers $3\le n\le152$ with $n\equiv0,3\bmod4$, then the triples $(a,b,c)$ with $1\le a\le\sqrt{n/3},-a\le b\le a$, $c=(b^2+n)/(4a)$ integral, $a\le c$, $\gcd(a,b,c)=1$, and $b\ge0$ when $|b|=a$ or $a=c$. Retain exactly two such triples, using the reduced-forms class count. For odd $n$ put $m=(n+1)/4$ and otherwise $m=n/4$. The displayed list has maximum $m=37$ and satisfies (2) for $t=1$. The list instantiates one norm-form criterion; no conclusion about unrestricted support on a general original invariant is used.
+
+
+## Verification of the arithmetic examples and scope
+
+The root, height and Kummer readers independently checked all 14,464 characters of the source. The root directly read the stated class polynomial and its two roots in Hedayat–Arpin–Scheidler, Lemma 4.4, and repeated the full reduced-form enumeration for $3\le |D|\le152$, obtaining exactly the 23 listed discriminants and maximum norm $m=37$. The two explicit real-quadratic elements have norms $19$ and $1$ by $(81-5)/4=19$ and $(9-5)/4=1$. The strict margin for three primes at $D=-15$, and for one prime at each of the 23 orders, follows by squaring the positive quantities in (2) and comparing integers.
+
+The generator is primitive in the full geometric endomorphism order, so its nonscalarity is proved before invoking the graph estimate, including every prime dividing the discriminant or the conductor. The real quadratic order used to manufacture norm values is separate from this imaginary CM order; the proof states both conductors and imposes the real-order congruence on the generators and units. The balancing step is part of the constructed family and of the height hypothesis used here. No assertion is made that arbitrary units preserve that height inequality, or that a general original invariant has bounded prime support in this particular norm.
