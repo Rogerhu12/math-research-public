@@ -32,11 +32,14 @@ class Core:
         self.P=waist.period
         x=np.linspace(0,self.P,num+1)
         ga,gw=leggauss(5)
-        nodes=((x[:-1]+x[1:])[:,None]+np.diff(x)[:,None]*ga)/2
-        z,n=waist.waist_complex(nodes.ravel())
-        deriv=partition(n[:,0])*(z[:,1]-R*n[:,1])[None]
-        steps=((deriv.reshape(4,num,-1)*gw).sum(axis=2)*np.diff(x)[None]/2).T
-        Y=np.vstack([np.zeros(4),np.cumsum(steps,axis=0)])
+        increments=[]
+        for start in range(0,num,2048):
+            xs=x[start:min(start+2048,num)+1]
+            nodes=((xs[:-1]+xs[1:])[:,None]+np.diff(xs)[:,None]*ga)/2
+            z,n=waist.waist_complex(nodes.ravel())
+            deriv=partition(n[:,0])*(z[:,1]-R*n[:,1])[None]
+            increments.append(((deriv.reshape(4,len(xs)-1,-1)*gw).sum(axis=2)*np.diff(xs)[None]/2).T)
+        Y=np.vstack([np.zeros(4),np.cumsum(np.vstack(increments),axis=0)])
         self.err_close=float(np.max(abs(Y[-1])))
         Y-=Y[num//4].real
         z,n=waist.waist_complex(x)
@@ -210,9 +213,20 @@ def main():
         s=d['s'];P=(s[1]-s[0])*len(s)
     with np.load(member(root,'integer-curvature-and-true-physical-pressure-design.npz')) as d:
         initial=d['polynomials'].copy()
-    waist=RoundedReleasedDisk(root,P,cfg);C=Core(waist,16384);check=Core(waist,8192)
+    waist=RoundedReleasedDisk(root,P,cfg)
     pts=P*(np.arange(513)+.314159)/513
-    difference=float(np.max(abs(C.fit(pts)-check.fit(pts))))
+    # The preceding run measured a 2.8951e-9 difference at 8192/16384 and stopped before a physical solve.
+    # Start the new comparison one full pair finer and retain every completed checkpoint.
+    check=Core(waist,32768)
+    for count in (65536,131072,262144):
+        C=Core(waist,count)
+        difference=float(np.max(abs(C.fit(pts)-check.fit(pts))))
+        np.savez_compressed(out/f'actual-independent-four-summand-world-check-{count}.npz',
+                            physical_s=pts,candidate=C.fit(pts),comparison=check.fit(pts),
+                            half_widths=C.ax,maximum_difference=difference)
+        print('ACTUAL_CURVATURE_INTEGRAL_CHECK',count,difference,flush=True)
+        if difference<=1e-10:break
+        check=C
     if difference>1e-10:raise ArithmeticError(('independent four-way integral',difference))
     print('ACTUAL_CURVATURE_MEASURES',C.ax.tolist(),difference,flush=True)
     for j in range(2):
