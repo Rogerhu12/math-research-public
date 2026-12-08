@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-112-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：109–112已合并回报实际提交号，评论7528556340；113评论7528586305；108评论7527337316；更早见归档。
+root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-112-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：109–112已合并回报实际提交号，评论7528556340；114评论7528802661；113评论7528586305；108评论7527337316；更早见归档。
 
 ## 文献和来源
 
@@ -26,9 +26,11 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 第113：原Hilbert全部指数来自固定有理序列V_n；原B对应同一积分theta/全纯Shimura系列的真q系数，固定a1由73V73在5处赋值−3供给全深Kummer非零。Uq传递尚未证明，不能把a1单位算原B非零。 提交d1545a830b89e929e9a75f89b3dd3d4af5d1e015。
 
-第114：在χ3=−1、χ73=+1射线，两真nonsplit环面给F=Q(√73)两genus及完整mod32/3局部表；Σu_b=0且原B^96=(∏b^{6u_b})^96。原绝对−N1[X²]K=(jB/12)²逐假设延伸，q9mod16时原全部奇部可读；非零供给仍缺。 本提交。
+第114：在χ3=−1、χ73=+1射线，两真nonsplit环面给F=Q(√73)两genus及完整mod32/3局部表；Σu_b=0且原B^96=(∏b^{6u_b})^96。原绝对−N1[X²]K=(jB/12)²逐假设延伸，q9mod16时原全部奇部可读；非零供给仍缺。 提交0353bf75e2e09639e695f6b9db2244c9a7b90d79。
 
-一侧Hilbert ray字符正尝试把原导数放在level q并付全部trace(qt)项；rankzero项留下实际Uq−λ，Fricke号与q-new相容，不能以a1单位代替原非零。另一支在同一固定曲线上逐项计算正则3标与原零点角之间的移动交数。
+一侧Hilbert ray字符正尝试把原导数放在level q并付全部trace(qt)项；rankzero项留下实际Uq−λ，Fricke号与q-new相容，不能以a1单位代替原非零。另一支已把四个3标统一到同一Q源，正用真正norm3四核与T3Tq交换逐项处理moving divisor；k−219在3处一水平、三conductor3 vertical分支均保留，不以a3(E1)=0删除section。
+
+第115：同一固定覆盖保全部原β及inseparable行，四个3标单位在2473有−4I4估值阵；g(div F)^3=u^{12n}B^−64V^{96a}。单一Q源h=ψ3/3给原moving divisor、真[3]推前核及四固定flex线读数，逐有效交次数384+408q；共同原jB仍未排零。 本提交。
 
 ## 正在补的实际恒等式
 
@@ -60,8 +62,8 @@ Native publication pull receipts: [notes/native-publication-109-pull-receipts-20
 
 Native publication pull receipts: [notes/native-publication-110-pull-receipts-20261208.md](notes/native-publication-110-pull-receipts-20261208.md).
 
-- api_fallback_checked_commit: 8746568c590542b9f7a1549708ccc3298f6dcaac
-- api_fallback_checked_utc: 2026-12-08 19:34:35 UTC
+- api_fallback_checked_commit: ea0996ac1e5be7bcff9d6f3925461cd9b7f71a85
+- api_fallback_checked_utc: 2026-12-08 19:42:17 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
 source46两库实际partial clone及pull已完成，完整日志已读，三规则blob无变、两树clean；[source46回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。运行48142170434，公库19:27:52、私库19:29:32 UTC。19:32 native仍502，代码runtime重置后从精确Git对象恢复已发布材料。
