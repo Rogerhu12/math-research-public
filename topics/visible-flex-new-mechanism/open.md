@@ -10,7 +10,7 @@
 
 ### 直接从实际末态继续
 
-- [33 joint](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md)：47964540436真3步，父art16129372845，log.2413112513434984/Gram.2729171708357583，14422/9160工作点，全部原门过。宽支撑有限空间缓慢，下一保粗尺度另加独立小尺度F/Q列，真父完整恢复，不回放旧33步。
+- [33 joint](notes/2026-12-08-three-real-joint-steps-retain-the-complete-thirty-third-sphere.md)：47964540436真3步，父art16129372845，log.2413112513434984/Gram.2729171708357583，14422/9160工作点，全部原门过。宽支撑有限空间缓慢；新47977910215/J147179806685保粗尺度另加128个独立.60局部F/Q轨道，先核完整父与全链导数，不回放旧33步。
 - [26 joint＋9 global](notes/2026-12-08-four-more-actual-finer-pressure-steps-retain-the-nine-step-global-sphere.md)：47968769046真4步，父16128645964，两J .4800473036/.4908055757，原物理/硬g/两新图/全场焦过，13268/10088站。末pilot InsufficientProgress只说明本次数值求解失败；9e98e29f修停止文案，47976013040/J147173431061从此真父以1e−3系数正则续，原门不降。
 - [真实硬形同步一新步](notes/2026-12-08-one-actual-curved-hard-and-soft-step-passes-every-original-gate.md)：47973879947取保存02-05方向，α=.0625原全门过，J .5931127578/.5691991375，父16130340435；独立26 joint＋2 global支。四次H参数实际取旧目标03–06重求，已纠正0旧目标误计；0新锥/不重父PDE。下一用已存实际H偏移，勿重复四个完整试步。
 
