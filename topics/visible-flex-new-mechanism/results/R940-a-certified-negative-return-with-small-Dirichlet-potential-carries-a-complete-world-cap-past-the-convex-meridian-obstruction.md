@@ -34,3 +34,15 @@ Every checkpoint uses the same mixed metric and full physical world lattice of 4
 Independent evaluation of the four actual piecewise-polynomial axial curves on the final world field gives lengths $5.754588,5.527592,5.754575,5.528103$. The two weak projected tangents make reverse turns of $1.15605$ and $1.15778$ radians. The reconstructed curves depart from their nominal mirror planes by at most $.000265$. These axial quadratures are numerical; the target length and the global radial inequalities above are directed. The real weak geometry can now turn outward, whereas the four lengths still differ. The independent source-side angular and mixed jet discrepancies at the shoulder remain those recorded for the underlying physical Cauchy disk.
 
 The first target-selection run was 48126767078, job 147691772133. Source `9833a246224dead9e69032480ba42fe48862f577`, trigger `bb646d8927f0d152d1e6d98cac21750c9e16e699`, run 48127255286, job 147693513624, artifact 16197142903 (902585 bytes, SHA256 `477ccb7c9856e150ab3bb3ee2f5c663e853cb0940290553b2312176f5804a81d`) supply the new target and first hundred complete physical iterations. Directed source `5e34c11889e0c789f4b47cdfb447389de3ea3bdc`, trigger `e53f16a145ff9b7530597b74ab5daf52c3c4eebf`, run 48128409561, job 147697628408, artifact 16198563026 (1130 bytes, SHA256 `1ddaf578f8b3fb23d8573e5b7d560009f9889cd641542265c6a4b774f82769e2`) give the separate target proof and axial prices.
+
+## Four independent meridian controls
+
+From the saved hundredth field, four additional world displacements are $[\cos(u-u_j)]_+^4 B_j(\xi)$, with $u_j=j\pi/2$ and clamped cubic radial splines. They are $C^2$ at the center since their value and first two jets there vanish, with $B_j=O(\xi^3)$. Their first two boundary jets also vanish. The length of each complete axial curve depends on only one scalar amplitude. On the radial quadrature the four roots are $.213290528,.047898754,.213271373,.048391934$, with a shared length $5.60849660796812$. The smallest endpoint residual in the eight sampled brackets is $.00268762$ in absolute value.
+
+| Fraction of the four controls | Gram eigenvalue range | Peak absolute log | Twice maximum radius | Maximum absolute principal curvature |
+|---:|---:|---:|---:|---:|
+| 0 | .856687 to 1.339178 | .292056 | 9.560255 | 1.247096 |
+| .5 | .811682 to 1.270607 | .239495 | 9.481076 | 1.281873 |
+| 1 | .733023 to 1.261160 | .310579 | 9.517334 | 1.413278 |
+
+The complete four-length correction reduces the tangential Poisson peak from $.985383$ to $.858450$. It exceeds the focal limit at the tested radius $.955$. The lengths in this table are quadratures on the explicit world field. The independently directed target-length interval above encloses their common numerical target. Source commit **215aef7f049a58ec18969df48d63488cdfb876cd**, blob **b5159868af62774f07db90d5b21bf2acb2bf9fbc**, trigger **d45c9989b8e983d98fb384c10cceb5598bc1a3c1**, run **48129302193**, job **147700831255**, artifact **16199332028** (302648 bytes, SHA256 **02843bd1661fef26d198145bcdda073e49eb8afa1cc2654cf2ab6f45c59dc426**).

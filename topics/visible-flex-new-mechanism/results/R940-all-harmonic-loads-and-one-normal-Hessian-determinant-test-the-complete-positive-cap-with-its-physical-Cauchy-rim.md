@@ -82,3 +82,5 @@ $$
  T_{(K_g)_-}(0)=\frac12\int_0^1(-\log x)\,[(xh'(x))']_+\,dx,\qquad x=|z|^2 .
 $$
 It is convex in the log density. A substantial negative annular curvature near the rim can therefore be included without losing this global determinant criterion. Validating the integral continuously on the particular chosen target, checking the physical curvature bounds, and obtaining the actual world equations remain separate requirements.
+
+The [full Cauchy estimate](R940-the-complete-physical-Cauchy-collar-removes-the-curvature-sign-condition-and-two-world-jets-control-the-metric-error.md) removes the curvature-sign restriction under exact first boundary metric jets and supplies a separate bound from two physical derivatives for approximate fields.
