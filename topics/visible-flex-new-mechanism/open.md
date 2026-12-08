@@ -34,11 +34,13 @@
 
 以真实开平领焊两个Cartesian盘，等温圆作用等价于盘内两个共形方程和一个消去圆平均的面积标量；整物形可变。64格真实初物的焦峰1.19525须修正。另一全显式初物的脊顶能在原硬座上抬高2，完整连续D<8.873、reach≥.89、真负曲率开环和满秩极均保持。两独立全Green价从43.8321/43.7110降至11.8860/11.2288。当前固定负条阻止精确作用，须开放肩的实际三维物形及非平面纬圈，令全域缺陷收敛。半球单Green应力提供有余完整自由层的下降条件，仍须防降量消失或几何约束变活。[全局固定盘空间](results/R940-two-flat-collared-cartesian-disks-give-a-dense-smooth-construction-space-and-an-exact-fixed-coordinate-test-for-the-static-carrier.md) · [严格厚初物](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md) · [全域缺口](GAPS.md)
 
-## C exact：三维非平面环面上的完整共同度量
+## C exact：有严格厚度与双宏的完整环面
 
-[完整闭管解析基准](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md)全时reach=1、D₀=66/7，两宏达标，固定注册误>.47、负K积分异。[原20态更新](notes/2026-12-08-an-actual-all-time-pair-spectral-step-moves-every-saved-torus-physically-and-releases-both-material-coordinates.md)的全对相对谱对数峰1.967067→1.926873、真实样本κ1.046012、最大初径9.48817、材幅3.03098。[实际正振幅支的中间尖点与新的无尖点闭脊](results/R940-a-tangent-cusp-separates-two-saved-fixed-curvature-states-and-a-smooth-unwinding-torus-clock-crosses-the-same-time-window.md)：原相邻已存二振幅强迫材钟失去C²；新b=−99h/200对全时间正则，平行法标整圈闭合。0≤h≤.70的57时中，固定注册最优SPD误.51570658、材幅2.986475、两标初/末弦4/9.97295、远轴筛1.98297。正在以真三分量环境场和两材料自由度共同降全双时谱，几何按完整组合后的六迹重验；需同一固定g全时达标、全管及独立加密。
+[连续解析厚环面](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，初D₀=66/7、全时reach≥.95；同末δmat>2.963939、δE>1.249653。严格估值包括56×256全时焦及远足52次覆盖/34时间叶0余。[原弧钟尖点及其全时替代](results/R940-a-tangent-cusp-separates-two-saved-fixed-curvature-states-and-a-smooth-unwinding-torus-clock-crosses-the-same-time-window.md) e865b2d1。[球切大频配平](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8，在同一固定Frenet材标给逐点相同面积、Gauss及两有号主曲率，保两宏与全管；完整g仍差真实τ，求解时释放H。k6独立样本宏3.733823、Frenet双时log5.69808。
 
-[旧八球路径反证](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)与[旧同度量Cantor多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)保留原作用范围。
+[六步真实全物理/材料续算](notes/2026-12-08-six-accepted-physical-and-material-updates-reduce-the-full-relative-spectrum-on-the-regular-torus.md) b11839d1，57时全部1596对、192×48站的最大log从1.139185降.838685；实际D初9.46316、D末13.19825、宏2.91172、κ1.052561、三有限球门全过。全57套96×32六迹原档16129161184。该修正表面需独立连续几何证；已从第六步末态在47973335223全细焦/谱交换并增加材模，留全部真实试步。最终仍需同一光滑g的全域全时精化。
+
+[旧八球路径排除](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md)与[紧支真实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)保原作用范围。
 
 ## D cap　保两块真硬盘的全自由软环
 
