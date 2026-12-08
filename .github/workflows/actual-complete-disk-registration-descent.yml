@@ -443,6 +443,7 @@ jobs:
           fi
           if [[ "$GLOBAL_RUN_MESSAGE" == *R940_MIRRORED_TWIN_TILTED_GLOBAL_HEIGHT_WORLD* ]]; then
             CFG='computations/20261208-release-two-perpendicular-mirrored-height-coordinates-on-the-saved-nineteen-speed-closed-sphere.json'
+            echo "CFG=$CFG" >> "$GITHUB_ENV"
           fi
           if [[ "$GLOBAL_RUN_MESSAGE" == *R940_FULL_STRONG_ENNEPER_JOINED_GLOBAL* ]]; then
             test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
