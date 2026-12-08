@@ -1,5 +1,5 @@
 {
-  "entry": "solve.py",
+  "entry": "active.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -92,13 +92,21 @@
     "r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
       "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
+    ],
+    "fullpull.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_pull_every_active_absolute_harmonic_metric_eigenvalue_and_marked_position_through_the_real_inverse_chart_of_a_full_normal_graph.py",
+      "086756af0fec3c31ce216e9e09ff54f7db94ef4e"
+    ],
+    "active.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_unsmoothed_all_time_material_metric_with_two_true_motion_branches_and_new_normal_shape_at_every_time.py",
+      "5ca3ed59c85c1b18b37bd0bc609586c06870d3f8"
     ]
   },
   "previous": [
     16155220463,
     "072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c"
   ],
-  "subject": "Actual entire normal graph with both marked Green periods, anchored full torus density stress, real offset focal and motion gates",
+  "subject": "65-time unsmoothed full inverse-harmonic metric with new spatial normal displacement and two moving-material controls, two signed physical gates, whole area and rolling checks",
   "additional_previous": [
     [
       16157435968,
@@ -107,6 +115,10 @@
     [
       16158979437,
       "e6cef57f4a417dfeaaddd293ceb2e38aeb2ed0dbf9b22e0f79219c55ee95e805"
+    ],
+    [
+      16159883553,
+      "7416344cebf7cfd2f07a487d82a8284f0ac88b1923d3c8fac6b92b616cf1558f"
     ]
   ]
 }
