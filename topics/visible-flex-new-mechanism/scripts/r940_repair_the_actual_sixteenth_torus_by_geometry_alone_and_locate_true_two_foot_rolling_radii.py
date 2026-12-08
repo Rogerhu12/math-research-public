@@ -103,7 +103,7 @@ def Hphi(x):
 def main():
     book=np.load(next(pathlib.Path('.').rglob('actual-torus-after-interior-time-and-normal-contact-exchange.npz')))
     v=book['final'];P=pa.bsh.prep(384,12288);hh=np.linspace(0,.7,57)
-    qq=grid(192,64);coarse=grid(104,40);start=[]
+    qq=grid(192,64);start=[]
     # Reduce the original material-independent ambient displacement near the initial end only if needed.
     # No change to the previous material map or other time's baseline tube is implied.
     for blend in (0.,.03,.07,.12,.20,.30,.44,.6,.8,1.):
@@ -111,11 +111,11 @@ def main():
         rr=[refined(s,r) for r in sorted(recs)[:8]]
         D=diameter(Y);low=min(min(rs),min(r['r'] for r in rr))
         # Leave space for an independent diameter upper bound and all unseen contacts.
-        lo=.956/low;hi=9.465/D
+        lo=.9585/low;hi=9.465/D
         start.append(dict(blend=blend,rho=rs.tolist(),local=rr,D=D,scale_required=lo,scale_upper=hi))
         if lo<hi:break
     if lo>=hi:raise RuntimeError('initial true geometry has no feasible amplitude in the tested family')
-    scales=[];candidates=[];table=[];rows=[]
+    candidates=[];table=[];rows=[]
     for j,h in enumerate(hh):
         sh=Shape(P,h,v,blend);R,rec,Y=raw_foot(sh,qq,True)
         if j%4==0 or j==56:
