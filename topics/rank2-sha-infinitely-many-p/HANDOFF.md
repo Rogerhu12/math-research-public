@@ -4,11 +4,17 @@
 
 此前完整交接与每次实际拉取回执逐字保存在 [2026-12-08-handoff-before-R1396-7931688af573.md](notes/2026-12-08-handoff-before-R1396-7931688af573.md)；沿其归档链读取更早记录。并读 [open](open.md)、[GAPS](GAPS.md) 与 [结果索引](results.md)。
 
-固定曲线 D:y²=x³−648 的整个通常 Sha 在 11、13 的主部都已证有限（R1376）。分裂与惰素均已接到同一固定中心值序列 H_D；在惰素处，原零角及对侧的原权二 fp 导子值均已给出（R1373–R1379）。若通常 Sha 的该主部无限，这个权二原值的标准估值至少为 4+1/(p+1)；仍要证明无穷多个不同 p 违反相应原门。另保留高斯 C34 的原反循环一阶导数及 K=Q(√−7) 上 ±506 的原整阈值。
+固定秩二曲线 $D:y^2=x^3-648$ 现在有同一条与素数无关的有理序列 $b_n$。令 $M=\mathbf Q(\sqrt{-2})$、$V_n=(1+\sqrt{-2}\,b_n)/(1-\sqrt{-2}\,b_n)$ 和 $d=p-(\frac{-3}{p})$。对充分大好素数 $p$，若整个通常 $\Sha(D/\mathbf Q)[p^\infty]$ 无限，则每个定义了参考周期的 $n=2dk$、$k\ge1$ 都满足 $V_n\equiv1\bmod p^{2(1+v_p k)}$，并且在 $M$ 的每个 $p$ 上素位成立。所缺的是证明无穷多个不同 $p$ 各有某个 $k$ 使同余失败。
 
-本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的完整原 note、原 result、整数脚本和历史交接均已在 main 保存并回读一致，原索引及日志新增条目已合并；Actions run 47990571750 的独立 Machin π 界与完整整数证书成功。05:30 UTC 执行环境重置后旧本地工作树和备份目录消失，关键完整原稿及历史回执已在远端。已重新部分克隆并建立 rank2-sha-active 窄稀疏工作树，Git 元数据为 /workspace/scratch/6b80cebbbeaf/rank2-git-persistent/.git；05:33:26 UTC 原生 git pull 成功至 74d977c7a73d9a325d1c023736a3eb1e2b87c47d，两 README diff 空，详见交接归档。后续实际拉取逐次记在下方。
+在已指定的分裂素数类上，R1395 把同一首导数定位在固定曲线的正则微分直线上。全深度的有理输入数为 $O_N(p^r)$，同一有限极点组的二类积分系数在取极限时全部消失，仍须控制余下的代数数极限。R1396 把首位的独立输入数降到 $O_N(p)$，保留了固定中心的最高阶系数和所有超奇异像。两条单曲线的已证小素数仍分别是 $D$ 的 5、7、11、13 与 $D':y^2=x^3-200$ 的 7、11、13。 [R1394](results/R1394-a-rational-square-root-on-the-indefinite-shimura-curve-of-discriminant-fifteen.md)、[R1395 及同号补篇](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)、[R1396](results/R1396-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md)。
+
+高斯 C34 与 $\mathbf Q(\sqrt{-7})$ 上正负 506 的原整门仍保留。
+
+本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的完整原 note、原 result、整数脚本和历史交接均已在 main 保存并回读一致，原索引及日志新增条目已合并；Actions run 47990571750 的独立 Machin π 界与完整整数证书成功。05:30 UTC 执行环境重置后旧本地工作树和备份目录消失，关键完整原稿及历史回执已在远端。08:14 临时迁移的旧 Git 元数据在重连后失效；08:47 已在 `/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-0848` 新建独立原生部分克隆。08:47:08.573168 在该克隆真实拉取 fee06f57ad6bc72789e0f71fae99a166a9e400b8 → b09aa818be872ce02278daf82d61f45d48cf5db9，两 README 差异为空，完整回执在上列交接归档；05:33:26 UTC 原生 git pull 成功至 74d977c7a73d9a325d1c023736a3eb1e2b87c47d，两 README diff 空，详见交接归档。后续实际拉取逐次记在下方。
 
 ## 本次继续登记
+
+登记批次 26 在 08:50:04 UTC 实际拉取 4ad1db9f148eed8abac68ad753856ad1483e72b2，08:50:07 实际拉取 343d17fcf2c8f73f7271d74f99edbb50f1ead23a；两次核对根 README 与本课题 README 均无差异。08:50:14 拉取 ab3f1573d7ff6218e14b4410f04c2a7460bf11bb 后在 results.md 的 rebase 出现冲突，本次登记未推送。重跑批次 27 在 08:55:25 实际拉取 8f08ddef24430c9f259ca4062f72d45d09ad9189，两 README 差异为空，R1394 正式提交 7931688af5731f4ef69648fe6b3e5927d4fcf884。随后 R1396 正式提交 071121519710333b5aa39a8422b9d99dd2d84612，其拉取回执在下方。
 
 ### R1396：原分裂首位的一个固定 CM 中心与线性数量的独立输入系数
 
