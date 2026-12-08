@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-fixed-cubic-norm-obstruction-for-an-original-isolated-cartan-prime**（已证明）：[完整证明](results/R2119-a-fixed-cubic-norm-obstruction-for-an-original-isolated-cartan-prime.md)。对真实I₃含三循环的任一孤立原p>37，若K_p=Q(i)，正非三重接触支集U₃必须含一个在固定C₅=Q(根(X³−75X−150))惰的素数；若K_p=Q(√−2)，必须在三个明示固定三次域中至少一个有这样的惰素。经逐处principal-idèle关系把3处非零角色送到5或11、17、19的真实Hasse迹，原p本身与19跨probe例外均保留。故对应分子范数条件直接排除该p。进一步V₄空、v₃j=3、v₃(j−1728)=4时按3处单位选唯一K，这给整个J=1728U²/(U²+3V²)、U为C₅范数的非CM族在所有p>37满射；可构造任多r≡1(mod12)正接触且赋值恰2，完全不限制U₃支集。
+
 **R2119-the-whole-hecke-orbit-in-the-field-generated-by-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-whole-hecke-orbit-in-the-field-generated-by-all-singular-moduli.md)。在唯一固定域H=Q(所有奇异模数)中，非CM原E的n次循环同源邻点（n只含>37素数）恰在n|P(E)时全部出现，否则一个也无；出现时数为ψ(n)，其中恰2^{ω(n)}个实邻点且都在固定H₀=Q(j(i√d):d>0整数)。全Hecke轨基数为统一有界小素因子乘∏(1+(p+1)(p^h−1)/(p−1))，其统一有界等价于Serre一致性。全层正规化子由H的metabelian性、三条真实线与迹单位恢复，未只读残余层。再给确定测试域Q(j(i p^a√|D_k|))：Φ_{p^a}(J,Y)有度≤gcd(12,p+1)/2因子当且仅当原层a≤h_p且k=K_p；所需环类导子的p指数恰a。仅取最大阶或固定导子支集S的CM域时，整个Hecke轨数已无条件对全部E一致有界，说明未控制的导子必须包括变化原p。
 
 **R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons**（已证明）：[完整证明](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)。按完整原量词合并已有输入：J为有理立方时，全部实际Cartan深度乘积P_all≪(2+D₂)^C，唯一额外余支缩为d=19,43,67,163四个固定CM域、同一A′上的全E[m]比较、6|N且E[6p]同模。N奇时一个真奇阶极点就给P_all≤D₂+1；N偶排d=7,8的有理二同源，d=11由Eisenstein范数排除。剩余两平方类给t=12−3x²、x⁴−12x²+48=3dy²。Rubin–Silverberg已证明四条参考的六层同模各有无限有理j，故六层本身不产生有限性；新增p层和原极点阶仍须消费。一般D₂可增长，一般非立方J的旧五域余支仍保留。
@@ -46,7 +48,7 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 2. 仍须证明的原命题
 
-**G1：任意非CM原曲线的全部异常素绝对有界。** 须存在绝对C，使所有非CM E/Q 的每个异常p≤C。现有P(E)≪(6DU)^C、含真实浅pole的界及UR界中的D/U/R可任大，尚不能推出此命题。整J、固定导子、固定接触支撑分别有限或有效也不能替代全部量词。 有理立方J已进一步归为P_all≪(2+D₂)^C，外加下述四个固定CM全层余支；D₂的任大增长仍未控制。
+**G1：任意非CM原曲线的全部异常素绝对有界。** 须存在绝对C，使所有非CM E/Q 的每个异常p≤C。现有P(E)≪(6DU)^C、含真实浅pole的界及UR界中的D/U/R可任大，尚不能推出此命题。整J、固定导子、固定接触支撑分别有限或有效也不能替代全部量词。 有理立方J已进一步归为P_all≪(2+D₂)^C，外加下述四个固定CM全层余支；D₂的任大增长仍未控制。 已另排所述固定三次norm分子、真实3处三循环的全p子族，允许U₃任大；任意分子是否通过这些norm测试仍是实际限制。
 
 **G2：同一CM比较的两个余族。** 对原异常p>37、完整层h，须消费同一A上的E[2p^h]≅A[2p^h]：M支为R=1、原E[2]决定的两个立方类，U可增长；五域支为d=11,19,43,67,163、U=1、R=d、固定CM二挠。两支所有原极点阶偶。参考曲线经共同二扭后的数量已绝对有界，尚未证明这些实际比较的p绝对有界。固定S的高genus扭曲有限j只覆盖固定S，不能计成一般结论。 对其中J为有理立方的支，[R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)已将额外固定D₂余支压到d=19,43,67,163、6|N及同一E[6p]；t=12−3x²且x⁴−12x²+48=3dy²。各固定参考的六层同模本来有无限非CM有理j（Rubin–Silverberg），必须继续消费变化p层和原极点阶；此四域缩小不替代一般J的五域清单。
 

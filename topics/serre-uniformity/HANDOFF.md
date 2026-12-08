@@ -15,3 +15,13 @@
 本次实际同步：run47995037155/job147764186378 actual git pull --rebase：公2026-12-08T19:52:34Z已读0506829e06cef80fcf56b21b9e800892a052c23e，私2026-12-08T19:52:40Z已读e7210c9bf4f341ff8a70d47e102e14cd077310a7；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：cubicnorm
+
+**R2119-a-fixed-cubic-norm-obstruction-for-an-original-isolated-cartan-prime**（已证明）：[完整证明](results/R2119-a-fixed-cubic-norm-obstruction-for-an-original-isolated-cartan-prime.md)。对真实I₃含三循环的任一孤立原p>37，若K_p=Q(i)，正非三重接触支集U₃必须含一个在固定C₅=Q(根(X³−75X−150))惰的素数；若K_p=Q(√−2)，必须在三个明示固定三次域中至少一个有这样的惰素。经逐处principal-idèle关系把3处非零角色送到5或11、17、19的真实Hasse迹，原p本身与19跨probe例外均保留。故对应分子范数条件直接排除该p。进一步V₄空、v₃j=3、v₃(j−1728)=4时按3处单位选唯一K，这给整个J=1728U²/(U²+3V²)、U为C₅范数的非CM族在所有p>37满射；可构造任多r≡1(mod12)正接触且赋值恰2，完全不限制U₃支集。
+
+根全文核对15065字，kummer逐字独审通过。根精确核四个固定多项式的判别式及唯一可能分歧支，实跑C₁₁模19无根；Hasse gcd复用上一已实跑4077734400000000。核验γ在裂/惰剩余域的立方、β在原p的真实单位、q=19跨probe、各Frobenius在全歧好模型的同一个真迹，以及CRT给任大真实正接触族。未进行原系数素数有限扫描。 实际rebase job147775846859已成功；GitHub core403于20:29恢复，原生执行环境20:24仍不可用，按退避继续。
+
+本次实际同步：run47995037155/job147775846859 actual git pull --rebase：公2026-12-08T20:09:29Z已读e2c8debb1131d14c258a6599011212d2eb596760，私2026-12-08T20:15:10Z已读51e0d474efac882f3cedf21138fe50e53dfe8ec0；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
