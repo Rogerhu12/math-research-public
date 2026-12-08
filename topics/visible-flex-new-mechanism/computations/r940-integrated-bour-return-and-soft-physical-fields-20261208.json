@@ -1,5 +1,5 @@
 {
-  "entry": "active.py",
+  "entry": "direct.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -100,13 +100,21 @@
     "active.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_solve_the_unsmoothed_all_time_material_metric_with_two_true_motion_branches_and_new_normal_shape_at_every_time.py",
       "5ca3ed59c85c1b18b37bd0bc609586c06870d3f8"
+    ],
+    "atlas.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_retain_the_actual_inverse_harmonic_material_two_jet_and_release_every_cartesian_component_of_the_full_torus.py",
+      "bfe4ab7791e1b62b121e20dde244d8116b144b0d"
+    ],
+    "direct.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_registered_cartesian_torus_metric_with_both_actual_normal_ball_signs_and_material_motion_as_active_constraints.py",
+      "987c8233f567ea60f2ae401874f3523b5d4e8ec7"
     ]
   },
   "previous": [
     16155220463,
     "072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c"
   ],
-  "subject": "65-time unsmoothed full inverse-harmonic metric with new spatial normal displacement and two moving-material controls, two signed physical gates, whole area and rolling checks",
+  "subject": "Release all three true Cartesian coordinates over the restored second-order material chart, keeping two-sign focal and remote ball constraints and actual displacement",
   "additional_previous": [
     [
       16157435968,
@@ -119,6 +127,10 @@
     [
       16159883553,
       "7416344cebf7cfd2f07a487d82a8284f0ac88b1923d3c8fac6b92b616cf1558f"
+    ],
+    [
+      16158809421,
+      "c32105f3a2b258902d317773b2e18b8be65af391773b0bfeef8ed7976bf87322"
     ]
   ]
 }
