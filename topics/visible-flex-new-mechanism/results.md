@@ -163,7 +163,7 @@
 
 - 第18物真实两坐标嵌套后的数值、独立外顶焦足及新直径窗，见[完整受验证的计算](results/R940-angular-and-radial-refinement-on-one-physical-sphere-reduces-the-Green-flux-residual-and-reveals-an-outer-cap-focal-contact.md)。连续误差可由[局部各向异性控制](results/R940-the-sharp-cellwise-transfer-of-a-Green-and-conjugate-flux-residual-only-requires-the-metric-anisotropy.md)。任何有限活跃点的法向/切向喷能否修复，取决于[整个活跃接触系统](results/R940-a-finite-set-of-regular-active-reach-contacts-can-be-preserved-while-decreasing-integral-shape-prices.md)，当前采样仍未给出这一全域前提。
 
-- [Bour 全时样条物与材料图](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)：64个整时间区间全部正则，8,534,489个余下双足盒全过。D₀≤2.658、reach≥.2658、双签δmat>.313656/.440477D₀、实际δE>.06754069776。此注册任何共同g的相对误差>.4612121。
+- [Bour 全时样条物与材料图](results/R940-a-positive-whole-time-material-chart-and-an-outward-space-time-focal-test-on-a-complete-spline-torus.md)：64个整时间区间全部正则，8,534,489个余下双足盒全过。D₀≤2.658、reach≥.2658、双签δmat>.313656/.440477D₀、实际δE>.06754069776。此注册任何共同g的相对误差>.4612121；[两实际端面的无标调和能量](results/R940-the-two-actual-endpoint-images-of-the-proved-thick-torus-have-separated-unmarked-harmonic-energies.md)对任意独立重新注册仍给>2636.58 ppm。
 
 - [一个真八维材料旋量空间的全时闭周期](results/R940-one-material-spinor-space-controls-all-six-world-periods-and-two-actual-generators-through-the-entire-torus-clock.md)。独立有向矩和420条件的整数合同证给原系数至真空间距离小于7.32704e−10，全部六世界均值及两条基环12分量恒零。局部旋度、逐材等度量及真实管仍未通过。
 
