@@ -25,7 +25,7 @@
 
 - **第60篇给点依赖的精确SS配对。** 原 finite-flat Lie 差分 Cartier 零，构造 $dG=\omega$，精确算出全部SS主部；用原标记 $D$ 的 Cartier 固定对偶差分得到 $G(D)=\sum_s w_s a_s^{-2}b_s^{2-p}e_s(D)^p$。对偶选择不影响结果。非恒定 $G$、多数单项非零均不保证这个原总和非零。
 
-- **第61篇保留实际完整原分子的全Gaussian整像。** usual主部无限时，对生成研究p局部单位群的Gaussian old-ray池，两个类型均有 $f_d=\sum\Delta_\alpha^3V_{\alpha,d,p}$，$V$ 整，惯p用真实纯算术点理想幂及全部tame支，普通p用同原Amice源。每个p的分解不必相同。若余有限p两原皆无限，则所有有限jet在同一全Gaussian整子模中；证明原余核类有无界prime support仍未完成。通用余核指数不代这些原类。
+- **第61篇逐p保留单位算子。** 完整原函数的两型三次差分整像已证；全球检验是只取 $p\nmid N\alpha$ 的局部像再交成 $\mathcal M_H$。不受限全Gaussian总和因含p-非单位膨胀而无条件满，首稿此定义已在c1266b42更正。新检验是有限地方、有限Newton矩阵，指数上界 $\log D_H\le(3/2)H\log H+O(H)$。这只控制环境整格，未证明原两类的无界prime support，也不产生全球共同preimage。
 
 第51–61篇已依序登记；本清单列出的完整稿均已登记。原非消失前件仍未证明，两个目标均未完成。
 
