@@ -1,0 +1,45 @@
+name: Price the complete high material phase row on the true locked field
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-material-phase-tail.yml']
+  workflow_dispatch:
+permissions: {contents: read, actions: read}
+jobs:
+  phase-tail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_source_phase_tail.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '16116823595'
+          run-id: 47949691154
+          path: ${{ runner.temp }}/existing-tubes
+      - name: Integrate signed curvature means and charge all three phase densities
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          cd topics/visible-flex-exact-nearby/notes
+          python r508_physical_material_integral/material_terminal_source_phase_tail.py "$RUNNER_TEMP/existing-tubes" 2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json | tee "$RUNNER_TEMP/material-phase-tail.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: material-phase-tail-${{ github.run_id }}
+          path: ${{ runner.temp }}/material-phase-tail.txt
+          if-no-files-found: error
+          retention-days: 2
