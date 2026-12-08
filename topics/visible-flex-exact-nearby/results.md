@@ -71,3 +71,13 @@
 - [真根邻全Cauchy口](notes/2026-12-08-e68bc6c3-R596-physical-shoulder-ports.md)，a5b6f8cd：原物质355 T12的Hermitian/d下界.06406169/.68409566，保无限角中转和常数；d=.00014逆<111500/10442。
 - [完整真正帽与半权高接口](notes/2026-12-08-e68bc6c3-R596-positive-cap-analytic-ports.md)，f76fc1e9：真实两帽/远grip/mean及整负肩四CK块齐保，非交换乘子已付；j≥36658标准高行两列南<5.973e−12/3.225e−13、北<1.884e−8/7.152e−9。完整中央finite/high匹配仍open。
 - [五个有号二次项及两完整波源](notes/2026-12-08-e68bc6c3-R596-five-signed-quadratics-and-the-two-complete-wave-sources.md)，2e9de1f4：真实P6连续伴随与逐层物质转移后，同R596归一全raw q1/q3<8.634957e−18/1.968145e−17；两帽、全部355测试、ηκ/gauges均保留。两真gauge投影不能消#3 retained项，已登记避免重复。
+
+
+### 同点真旋数、全帽与完整355逆（12:50 UTC）
+
+- [R607真实α的两帽显式C²场](results/R607-an-explicit-cauchy-matched-meridian-at-the-prescribed-physical-rotation.md)，7d16594d/cdb3e66b：|ξ|<1.699863e−7、ρ=α1693、两原完整帽value/p/pp齐匹配，整个raw<1.220e−15。全±S显式族<1.340e−15；真旋数由连续性及严格次序锁定，非残差零。
+- [R608本显式点的完整355逆](results/R608-the-complete-355-mode-meridional-inverse-at-the-explicit-cauchy-matched-rotation-lock.md)，ec317fa5：0..354任意径H1、ηκ、两完整帽含mean、两gauges，gap≥2442279/10^16、逆<4094536292。真实全Neumann核保连续跨元，将窄Hss内部费降至1.985845e−12；两极trace吸收、异常signed forms及参数列全计。phase/≥355未以此省略。
+- [实际joint宽脚](notes/2026-12-08-e68bc6c3-R607-wide-joint-feet.md)，5ec12e10：同族原ξ*处真实scalar+η+moving-root+两affine labels，完整mixed和pureη链后每脚<1.324288e−10，北Z=.00155上的return误<2.65e−10。其后reset的复body另付。
+- [有限quintic强界及复turn输运](notes/2026-12-08-e68bc6c3-R607-explicit-control-and-turn-densities.md)，6442c44d：cB用有限四次径导Legendre核而非H1虚推C²；实际t/tξ全八jet及短δξ南/北log密度变化<3.482e−6/.6461e−6。
+- [本点两完整Gauss波源](notes/2026-12-08-e68bc6c3-R607-two-complete-material-wave-sources.md)，45eaf844：完整355 q1/q3归一raw<2.596036e−18/2.607755e−18，保五有号Q、两帽/ηκ、确定实际s和非线性余；不把原R596未知y混入新场。
+- [真正canonical cap两向异频](notes/2026-12-08-e68bc6c3-R596-optical-cap-frequency-gap.md)，61f6deec：先解两完整真实帽再作外投影，m/ζ非交换和mean保留；正领角变形在远翼严格恒等，D½E D½两个方向有明确指数界。与95ee2101完整负带对端Λ口共用，尚未直接迁移到R607新labels。
