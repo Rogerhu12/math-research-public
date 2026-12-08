@@ -12,7 +12,7 @@
 
 ## 当前推进与尚未覆盖
 
-root串行formal五表，所有代理HOLD main。Kummer多支撑17287源10c4340a已四读且root exact恒等，本次正式；三个contact轨24557修订源a8a0fbcc已root及三代理全文，固定Q2=Q/4与逐点Q*严格区分；root独补五个明确C3及J−j_d=4096d·ZQ2C3/G² exact证书，待串行正式。代理继续原G=Y^p与全支持联立行，不把素数个数下界当闭合。
+root串行formal五表，所有代理HOLD main。Kummer多支撑17287源10c4340a已四读且root exact恒等，正式0f230a1b/immutable837576c2；三个contact轨24557修订源a8a0fbcc已root及三代理全文，固定Q2=Q/4与逐点Q*严格区分；root独补五个明确C3及J−j_d=4096d·ZQ2C3/G² exact证书，本次正式。代理继续跨q同一固定det候选清单、一般同k的十二次CM角色与原G=Y^p全pole单位Kummer行；未冻结全审不预支，不把素数个数下界当闭合。
 
 [open](open.md)、[GAPS](GAPS.md)所有未付量词保留：一般支持可增长，标量prime的幂剩余行可能为空，不能假设随机满秩；全体非CM E/Q绝对原p界或完整无界反例族未完成。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用；fixed E/域/S有限不替代。每条结论后继续，不以时长/环境或阶段总结停。
 
@@ -21,6 +21,16 @@ root串行formal五表，所有代理HOLD main。Kummer多支撑17287源10c4340a
 **R2119-coupled-power-residues-at-all-primes-of-the-original-quadratic-factor**（已证明）：[完整证明](results/R2119-coupled-power-residues-at-all-primes-of-the-original-quadratic-factor.md)。原G=Y^n在同一Q*=∏q_i^m_i的实际有向素理想给联立行λ_i(c/A)+Σm_jλ_i(π̄_j)=0，并以原剩余乘法阶削减p深；精确A³G+8U³=Q(9U+D0Z)还给另一线性因子的检验。Ray–Kummer相交完全付清后，可造任意多且平衡的支持，使所有原CM Frobenius全scalar、任意预给局部测试全过，而所有方向同一上双对角矩阵仅gcd(n,∏e_i)个指数余类存活。是原参数的必要条件及真排除族，非异常反例族，也未假设一般矩阵满秩。
 
 核验：17287源root/global/height/kummer全文；root exact五恒等/不交常数核同、亲读Lenstra–Stevenhagen p18区分ray生成与Chebotarev、独核F∩R=cyclo和全orientation共同kernel、c=|A|逆量词。
+
+
+本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：threesupport
+
+**R2119-the-real-place-and-all-three-original-cm-contact-supports**（已证明）：[完整证明](results/R2119-the-real-place-and-all-three-original-cm-contact-supports.md)。固定A方向jet在∞给log⁺|J−j_d|⁻¹≪E_N，E_N=∏(1+1/p)(1+H)/√min(N²,(1+H)/log2N)。同一原分解J−j_d=4096d·Z(Q_d/4)C3/G²，三轨各有H/6,H/3,H/2+O(E_N)独立质量及≫H/E_N个互不交的实际接触素；删任u块余≥iH/6−O((u+1)E_N)。五bare任p≪(1+ω|Z|)²，C3及Q*同，支持素和深度任变。显式五C3及整数恒等/非零resultants附全文；未断言任意支持有界。
+
+核验：修订24557四方全文独审；固定Q2/逐点Q*已纠正，root/height独核五C3七系数exact恒等，root另核Res(C3,G)=2^12d³与五Res(Q2,C3)；可变k analytic及三轨分别扣高全付。
 
 
 本次推前实际同步：run47995037155/job147512640630 actual git pull --rebase：公2026-12-08T14:01:02Z已读b9ca6fa1d79fe2b2c39dcb057929314450e8faca，私2026-12-08T14:06:20Z已读895f9b9b609d81bb95a06c701d936b5358c1471c；根/题/私根三README原blob无变，root已核实际回执与空差异。

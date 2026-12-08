@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-real-place-and-all-three-original-cm-contact-supports**（已证明）：[完整证明](results/R2119-the-real-place-and-all-three-original-cm-contact-supports.md)。固定A方向jet在∞给log⁺|J−j_d|⁻¹≪E_N，E_N=∏(1+1/p)(1+H)/√min(N²,(1+H)/log2N)。同一原分解J−j_d=4096d·Z(Q_d/4)C3/G²，三轨各有H/6,H/3,H/2+O(E_N)独立质量及≫H/E_N个互不交的实际接触素；删任u块余≥iH/6−O((u+1)E_N)。五bare任p≪(1+ω|Z|)²，C3及Q*同，支持素和深度任变。显式五C3及整数恒等/非零resultants附全文；未断言任意支持有界。
+
 **R2119-coupled-power-residues-at-all-primes-of-the-original-quadratic-factor**（已证明）：[完整证明](results/R2119-coupled-power-residues-at-all-primes-of-the-original-quadratic-factor.md)。原G=Y^n在同一Q*=∏q_i^m_i的实际有向素理想给联立行λ_i(c/A)+Σm_jλ_i(π̄_j)=0，并以原剩余乘法阶削减p深；精确A³G+8U³=Q(9U+D0Z)还给另一线性因子的检验。Ray–Kummer相交完全付清后，可造任意多且平衡的支持，使所有原CM Frobenius全scalar、任意预给局部测试全过，而所有方向同一上双对角矩阵仅gcd(n,∏e_i)个指数余类存活。是原参数的必要条件及真排除族，非异常反例族，也未假设一般矩阵满秩。
 
 **R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor**（已证明）：[完整证明](results/R2119-directional-jets-and-many-primes-in-the-original-quadratic-contact-factor.md)。在实际E[N]≅A_d[N]上仅沿固定A_d取j阶jet：几何满秩由j(N²−l)>3l²+√2Nl+l，预算O(H+jlogl)且无jlogH；取j≈min(N²,H/log2N)得每个实际CM接触素幂质量≪H·∏(1+1/p)/min(N,√(H/log2N))，含2/3/残余素。故原Q*有≫min(N,√(H/log2N))/∏(1+1/p)个不同素，其中同数量在近全N上scalar；五bare原p≪1+ω(Q*)²。未限制一般输入的支持数。
