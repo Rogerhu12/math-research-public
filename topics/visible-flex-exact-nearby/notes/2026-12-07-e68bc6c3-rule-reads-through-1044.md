@@ -86,3 +86,8 @@ run48147157240；以下由matching逐日志亲读双原blob。每条job加前缀
 20:36:16.068135749Z，48155100582/job147793907605实际pull@b80ea28cb464ab333b8cad02e47755efb9886f10，matching亲读双规同。全矩阵完成后仅JSON longdouble序列化失败，临时NPZ未由success-only旧workflow上传；只重40秒汇合，已成四面及所有旧物理不重做。
 20:38:48.933839574Z，48155100582/job147795616073实际pull@cb079cabb0782c8dea3ebb0f12867ca48567957c，matching亲读双规同，完整355整圈Gram实际成功，artifact16213490526/正式10869eb5。
 root ledger写入CAS409后立即native pull无环境，再发实际CI；20:39:12.506453Z @8aaa8e03b304b357e74b20cca85c7fdc42f43c64，47969585632/job147796083975，root/matching亲读双规同，20:39:14.475579题199980289B/18222files、余19711B/tree559b7974eeb831fbd2fd3a20354c917337087bce。恢复后重推未成ledger，不覆盖已成H/index。
+
+2026-12-08 20:47:53.218104622Z，48157808275/job147801871548实际pull@2139964e761606112ed2848cd45563b563b18d03；root/amp/global亲读两README原blob同，第一全南压力witness完成。
+2026-12-08 20:56:08.828852Z，pure47969585632/job147807498677实际pull@573aeba43dc09350a4f988323596f614a0a1640e；matching在外图wf CAS409后立即native失败、实际CI rebase、亲读双规同再重推0597e6f8。
+2026-12-08 20:56:49.222564787Z，48159484829/job147807823779实际pull@9998c012c43dd2c0750bf091b53f91b37b7030f6；matching/root亲读双规同，全52/50外图成功，后正式a179990a。
+2026-12-08 20:57:20.534606156Z，48159608795/job147808266163实际pull@d2fd14dcadd9119f388bdde0f462bc1a2d8b012b；amp/root亲读双规同，完整均衡南压力成功，R62388f3217d。21:00原生新网关仍502/V8草稿重置，已从main恢复源码，无已推科学丢失，三子agent恢复运行。21:10新负波workflow38f9619d继续真实部分checkout/pull/双规则与全题容量检查，未读取其实际输出前不登记新HEAD。
