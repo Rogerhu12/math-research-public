@@ -126,6 +126,72 @@ Here Frobenius denotes its unique transport to the extension $D/K$ fixing $K$. L
 
 At a single $p\mid b$ put $s=v_p(m)$, so $s<h_p$. If (8) holds with $i=s+1$, let $z\in F$ satisfy $z^{p^s}=u$. It is norm one and is globally not a $p$-th power. Its ideal valuations are all divisible by $p^{h_p-s}$, and it is locally a $p$-th power at its own $p$ by (2) and the local unit calculation. Apply the ordinary and real-field argument to $z^{1/p}$ to obtain an unramified real cyclic $p$-extension already over $F(\mu_p)^+$. If moreover a true $q$ has nontrivial class of $432$ modulo $p$-th powers, then $s=0$ by the negative-valuation local formula, and its ideal has nontrivial Frobenius in that particular extension by (9) at $R=p$. Conversely absence of such a quotient, including absence of the specified even eigenspace in the ordinary class group at $p$, forces failure of (8) at $i=s+1$ when $p\mid b$. At several levels (2) gives the exact loss and (9) retains the common original poles. The real class group is allowed to have this eigenspace; its absolute vanishing is not a consequence of the calculation.
 
+## 4. When the original pole field is the actual Cartan field at the same coefficient
+
+Keep the hypotheses and normalization of the pole-unit theorem, including $0<J<1728$, $v_2J\ge4$, $v_3J\ge3$. Fix one attained $p^h\parallel P$ for which $F=K_p$ is the **actual** quadratic Cartan field of $E[p^h]$. There is no condition on the other coefficients' fields. Write
+
+$
+       s=v_p(m),\qquad b_p=p^{h-s},\qquad
+       S_p=\{q\mid H: v_p(v_q H)=h,\quad
+                           432\notin(\mathbf F_q^\times)^p\}.
+
+$
+Then
+
+$
+  t_p\ge h-1,\qquad
+  S_p=\varnothing\ \Longrightarrow\ t_p\ge h,\qquad
+  \#S_p=1\ \Longrightarrow\ t_p=h-1 .                               \tag{10}
+
+$
+In particular the entire signed class factor $b_p$ survives in a real ordinary cyclic class quotient if $S_p$ is empty; in all cases at most one factor of $p$ is lost from $b_p$. More precisely, with $j=\min(h,t_p)-s\ge0$, the real field $F(\mu_{p^j})^+$ has an ordinary cyclic class quotient of order $p^j$. Thus for $h=1$ and $p\mid b$, absence of a degree-$p$ quotient in the indicated even eigenspace over $F(\mu_p)^+$ **forces a genuine original pole** with exactly $p\parallel v_qH$ at which $432$ is a non-$p$th-power. If there is exactly one such true pole, it forces the failure of the explicit congruence (8) with $i=h$. For $h>1$ in the singleton case the true residue at that pole already gives $s=0$, so the real ordinary class factor obtained necessarily has order $p^{h-1}$. If there are several such places, their nonzero contributions can cancel, and there is an exact common relation accounting for them.
+
+For the proof use the [doubled character at the actual attained power](../results/R2118-a-doubled-character-and-the-exact-shallow-pole-conductor.md), with the positive Lubin–Tate orientation on $O=\mathcal O_{F,p}=\mathbf Z_{p^2}$. Write $a:G_F\to (O/p^{2h})^\times$ for that character and use arithmetic reciprocity. At $p$ its reduction on units after the twelfth power is the inverse twelfth power of the natural embedding of $F_p^\times$ on units, modulo $p^{2h}$; the finite correcting character of order dividing twelve has disappeared. Outside the true poles and $p$, $a^{12}$ is unramified on units. At each place over a pole of multiplicity $n_q=v_q H$, its inertia image is cyclic of exact order $p^{\max(0,2h-v_p(n_q))}$. More precisely its image on units is contained in $1+p^{v_p(n_q)}O$ when $v_p(n_q)<2h$; this follows either from the actual diagonal coefficient of the Tate unipotent $1+n_q N$ in the cited proof, or from the filtration on the principal units of the unramified ring and the displayed order. This group has no torsion of order $p$ in characteristic zero and the principal-unit logarithm computes the filtration modulo $p^{2h}$.
+
+Project the global character $a^{12(p^2-1)}$ to $(1+pO)/(1+p^{h+1}O)$; the projection is legitimate since $h+1\le2h$. Denote the resulting local factors on idèles by $\Theta_w$. Every value in its target has order dividing $p^h$, so every local $p^h$-th power contributes one, including powers with nonzero valuation. At $w\nmid p$ outside the poles the local factor on $u$ is one because $a^{12}$ is unramified there and $u$ is a unit. At $p$ it is exactly $u^{-12(p^2-1)}\bmod p^{h+1}$. No unramified normalization at $p$ is needed since $u$ is a unit. There is no infinite-place character. Every pole $q$ is split in $F=K_p$. Write $\mathfrak q$ for the negative-valuation place. At this place $u=432^{-1}$ modulo local $p^h$-th powers by the actual original pole theorem. At the conjugate place $\bar{\mathfrak q}$ its local class is $432$, since $\bar u=u^{-1}$. These facts use both valuation and the original Tate unit.
+
+The local factors on the rational unit $432$ at the two places are related by
+
+$
+       \Theta_{\bar{\mathfrak q}}(432)=
+            \overline{\Theta_{\mathfrak q}(432)}
+            =\Theta_{\mathfrak q}(432)^{-1}.
+
+$
+The first equality follows by conjugating $a$. The second follows because $\det\rho(\operatorname{Art}_{\mathfrak q}(432))=1$: this idèle is a unit at $q\ne p$, so the $p$-adic cyclotomic determinant is unramified on it; use $a\bar a=\det$ in the cited doubled theorem. Thus the product of the two local contributions of $u$ is $\Theta_{\mathfrak q}(432)^{-2}$. Only $q$ with $v_p(n_q)=h$ can contribute, and these factors lie in $(1+p^hO)/(1+p^{h+1}O)$. At each such $\mathfrak q$ the map on units onto its cyclic order-$p$ subgroup is nontrivial: the exact full inertia order $p^h$ at this pole remains order $p$ on reduction to this grade. Raising to $12(p^2-1)$ relative to $a^{12}$ does not kill the $p$-part. It factors through $\mathbf F_q^\times$ since $q\ne p$. As this multiplicative group is cyclic, the kernel is exactly its subgroup of $p$-th powers. This also proves $p\mid q-1$ whenever the local image here is nontrivial. There are no additional rational places from the denominators of $432$, because at $2,3$ one used $u$ itself, and it is a unit there.
+
+Principal idèle reciprocity now gives, for one common embedding $O/p^{h+1}$ and all these actual poles,
+
+$
+        u^{12(p^2-1)}
+               =\prod_{q\in S_p}\Theta_{\mathfrak q}(432)^{-2}
+                       \pmod {p^{h+1}}.                               \tag{11}
+
+$
+Changing the chosen root $u$ conjugates both sides. The nontrivial factors on the right lie in the same trace-zero line of $p^hO/p^{h+1}O$; no individual nonzero factor is killed by squaring. As $p>37$ and $F/\mathbf Q$ is unramified and inert at $p$, (2) gives $t_p=v_p(u^{p^2-1}-1)-1$. Identity (11) implies (10) including the asserted singleton case. In particular this result does not require prescribing a pole or supposing the whole doubled representation stays in a normalizer.
+
+For the class-field consequence take $z\in F$ with $z^{p^s}=u$. Such a norm-one root is unique in $F$, and for $s<h$ it has no further $p$-th root there by the class-ideal calculation. Its valuations are divisible by $p^{h-s}$ at all prime ideals, and its local $p$-depth equals $t_p-s$ by logarithm. If $j>0$, the extension $F(\mu_{p^j},z^{1/p^j})/F(\mu_{p^j})$ is therefore cyclic of exact degree $p^j$ by (1), unramified away from $p$ by its ideal and unramified (indeed split) at $p$ by (2). Descending complex conjugation as in §3 gives the stated ordinary cyclic extension over the real field. This also explains the case $s=h$: there $b_p=1$ and the displayed class lower bound is one. Formula (11) is additional information on the original local unit and true poles, independent of the size of the ordinary class group.
+
+
+### A compulsory second true pole in the own-contact cases
+
+There is a useful elimination from (10) which needs no ordinary class number computation. Continue to assume $F=K_p$. If $v_p J>0$, then $u=1\bmod p$ and
+
+$
+                  v_pJ=2v_p(u-1)=2(t_p+1).
+
+$
+If $v_p(J-1728)>0$, then $u=-1\bmod p$ and likewise $v_p(J-1728)=2v_p(u+1)=2(t_p+1)$. Here $p$ is inert in $F$ and $p>37$. The identities follow from $(u-1)^2/u=-J/432$ and $(u+1)^2/u=-(J-1728)/432$, and from $p\nmid(p^2-1)$ after removing the residue $1$ or $-1$. Let $w$ be either positive contact valuation. Thus
+
+$
+  w\ge 2h,\qquad w>2h\Longrightarrow t_p\ge h,\qquad
+                       \#S_p=1\Longrightarrow w=2h .                 \tag{12}
+
+$
+In particular if a true $p$ has a positive own contact $w$ whose prescribed divisibility makes $w=2h$ impossible, every pole in the nonempty set $S_p$ has at least one **different true pole** in that same set. More precisely the nonzero contributions in (11) sum to zero in the common trace-zero line. The complete $b_p$ then occurs as a real ordinary class quotient by (10), independently of whether any pole was specified. This uses valuations of the actual $J$ and its attained $p$-action, even if there is no second exceptional coefficient.
+
+For example suppose $p$ divides the numerator of $J$, that numerator is a signed cube, and $3\nmid h$. Then its valuation is divisible by three and the preceding quadratic identity makes it even, hence a multiple of six. It cannot equal $2h$. Consequently a single true pole with $v_p(v_qH)=h$ and $432$ non-$p$th-power, with every other pole deeper or passing this local power test, is impossible for this actual original coefficient. In particular on the one-denominator-prime locus these three conditions rule out the coefficient directly when the unique pole is shallow and fails the residue test, regardless of all class numbers of the input and of its cyclotomic fields. The signed cube condition holds automatically if the original has any exceptional coefficient $1\bmod3$ by the original cubic numerator theorem. In general (12) also excludes a positive own contact with $w<2h$ outright, and when $w=2h$ it forces $S_p$ to be nonempty by (10). These assertions do not force a failing residue among deeper poles to have a partner among the shallow ones.
+
 ## 接续状态
 
 本文的实数域普通类群商允许非平凡；其存在本身未矛盾。没有使用 Vandiver 型消失断言，也没有从无限挠点域的局部裂分直接省略有限底域的未分歧核验。全体非 CM 原曲线的绝对一致性仍未完成。
