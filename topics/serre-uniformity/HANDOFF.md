@@ -33,3 +33,9 @@ root串行formal及五表，代理HOLD main。双层左右行23607已56ac5538、
 
 
 本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+auxcurve转稿修正：数学原源6146448d不变；生成器处理literal美元/撇号时插入重复尾段，已改为回调替换重建完整正文，三节各一份。正式核验以本修正后的immutable文件为准。
+
+
+本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
