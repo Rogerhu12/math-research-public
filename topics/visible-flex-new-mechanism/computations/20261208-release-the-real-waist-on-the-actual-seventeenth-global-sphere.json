@@ -100,7 +100,7 @@
   "maximum_new_geometry_sites": 256,
   "scope": "Restore the exact actual 26-joint plus seventeen-global accepted sphere, both current whole-domain loads and all 13268 metric/11942 geometry stations. Jointly release only the two genuine closed-waist parameters with all soft physical coefficients and diameter; freeze all four positive-cap parameters, Q, radial density and modulus. The original hard domains remain unchanged; each waist trust is .005. Recompute the actual nonlinear waist for every true finite trial, use its actual complete six-jet increment and fresh full-field focal reserves, and accept only through every original hard/physical/mesh gate plus both genuinely new global objective solves. No old accepted step, parent PDE, independent hard LP or old target loop is repeated. Independent audit 47982855074 established exact agreement of V, raw zero-jets and both loads on this seventeenth parent. Exact accepted zero-jet export uses 6d119d4f25b133426d44b2c30babae1e027de4f3. This is a finite sampled continuation, not a completed common-metric family.",
   "parent_checkpoint_member": "16131269406/latest-global-physical-coefficients.npz",
-  "restored_physical_steps": 17,
+  "restored_physical_steps": 10,
   "coordinate_parameter_scale": 0.25,
   "radial_parameter_scale": 0.25,
   "sphere_area_fraction_floor": 0.03,
@@ -220,7 +220,7 @@
     "prior_joint": 20,
     "new_joint": 6,
     "total_joint": 26,
-    "prior_physical": 17,
+    "prior_physical": 10,
     "complete_log_peak": 0.24808720228633505,
     "complete_relative_gram_error": 0.2815716833023605,
     "completed_native_seconds": 4410.562794598,
@@ -398,5 +398,16 @@
   "joint_released_hard_slots": [
     0,
     1
-  ]
+  ],
+  "corrected_parent_counter_provenance": {
+    "failed_run": 47990138035,
+    "failed_job": 147220139456,
+    "error": "Incorrect original physical parent",
+    "actual_original_physical_steps": 10,
+    "actual_global_steps": 17,
+    "new_cones": 0,
+    "new_hard_derivative_probes": 0,
+    "new_parent_PDE_solves": 0,
+    "all_exact_parent_gates_unchanged": true
+  }
 }
