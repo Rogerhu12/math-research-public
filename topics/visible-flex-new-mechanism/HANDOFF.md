@@ -28,7 +28,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 ## B global：同一个Green场检验余环
 
-[完整弱侧新载体](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)的D<9.315361、全时管>.93456。[两硬端/所有内层实际价](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)48006314470/art16143526877：双T/2 .01481/.01470→.000970/.000923，内域I 4.142/3.907→2.201/2.003。余环两项同归零时才达完整径规；现保原势反传内域压力。
+[完整弱侧新载体](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)的D<9.315361、全时管>.93456。[两硬端/所有内层实际价](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)48006314470/art16143526877：双T/2 .01481/.01470→.000970/.000923，内域I 4.142/3.907→2.201/2.003。余环两项同归零时才达完整径规； [完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。
 
 ## C exact：厚环面的完整物理改形
 

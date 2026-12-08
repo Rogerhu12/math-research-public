@@ -146,3 +146,5 @@ $q=23/20$ 的 Enneper 盘仍有九标严格位移 $>1.666443295447$ 和全盘半
 [四测度真实Green后继](results/R940-the-four-waist-summands-reduce-both-measured-hard-end-energies-by-more-than-one-half.md)在同一厚宏体令两网边迹能下降52%，残腰m2仍.02590。[新全高三次收缩与椭圆支撑](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)的初D<9.315361、全时管>.93456已证。现在连续T（两端非恒通量）＋I（同一Green全内域层速度Cauchy差）=0为这完整半球径规的充分必要式，数值正残和极小元存在性仍是缺口。
 
 [48006314470的真实T与I](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)在同一宽宏载体上全域同时下降；fine T/2=.00092324、I=2.003075，仍未正证共同g。可达方向不应只改硬端，新的全环高度/角向支持使两目标共同价，曲率及全D的有限步充分约束在此真实物上为半空间。
+
+[完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。 整体径规仍须两真价同归零。为恢复可大步调节的全域圈长自由，应同时改变完整收缩/椭圆扩展两高度律，并使两完整镜线的长度差恢复为零。

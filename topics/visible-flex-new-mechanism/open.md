@@ -18,7 +18,7 @@
 
 ## B global：在全自由支撑中解同一Green场的两价
 
-[三次收腰和椭圆外鼓](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)有严格全时管/初径，真两硬片和完整座保留。[新物两网实测](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)硬端误降约94%、内域方差约半，fine腰m2=.006009而剩I=2.003。需要整环两者均达精确固定径规。可在自由高度和角向允许正负支撑，径向及水平凸性由同一有限步线性充分门处理。
+[三次收腰和椭圆外鼓](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)有严格全时管/初径，真两硬片和完整座保留。[新物两网实测](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)硬端误降约94%、内域方差约半，fine腰m2=.006009而剩I=2.003。需要整环两者均达精确固定径规。可在自由高度和角向允许正负支撑，径向及水平凸性由同一有限步线性充分门处理。 [完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。
 
 ## C exact：厚环面的完整物理改形
 

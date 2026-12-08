@@ -496,3 +496,5 @@
 - [28有向焦站保留第13六真硬控制球面](notes/2026-12-08-twenty-eight-directed-focal-sites-retain-the-thirteenth-sphere-with-six-true-hard-controls.md)：48005619472，α1/4、两J.4417627325/.4518896476、13268/11242站；半步内球微违仍拒，公共g未完成。
 
 - [恢复三个积分量和几何余量后四层环面的真实初径与两宏](notes/2026-12-08-a-certified-integer-point-diameter-and-quadratic-surface-support-error-for-the-returned-period-corrected-torus.md)：整初D≤9.4848973256，末δmat≥3.3037897792、δE≥1.7688483320，全时reach≥.2505634897。该新物的采样焦/球仍非强全域管证。
+
+- [完整24项双价物理步](results/R940-a-signed-whole-annulus-step-decreases-both-actual-Green-prices-and-retains-the-full-continuous-rolling-tube.md)在两网同降，fine T/2=.0009167163、I=1.988297；实际全角落点已通过768²有向管证。
