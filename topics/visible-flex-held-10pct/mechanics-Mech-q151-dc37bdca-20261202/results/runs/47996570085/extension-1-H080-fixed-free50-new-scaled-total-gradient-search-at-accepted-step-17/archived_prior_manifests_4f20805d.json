@@ -1,0 +1,8 @@
+{
+  "source_commit": "a6a05d599ff94f401fee86d94216412aefb051da",
+  "retained_current_manifest": "results/runs/47996570085/extension-1-H080-fixed-free50-new-scaled-total-gradient-search-at-accepted-step-17/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1750,
+  "tracked_directory_before_bytes": 199072213,
+  "registry_sha256": "076cc63beb48c1f6978f3aa97c1de175c29507bf1f29585b74a0a193b320c592"
+}
