@@ -1,0 +1,33 @@
+name: Extract actual physical contact pairs from the two remaining octants
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-price-the-physical-points-and-contact-feet-of-the-last-two-positive-star-octants.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  inspect-retained:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47949986195
+          artifact-ids: 16118925713,16118314249,16118456983
+          path: input
+      - name: Retrieve the exact source and inspect every surviving contact class
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/6b37c0c55596ddf3bfa773a8114741952510d4a1 --jq .content | base64 -d > contacts.py
+          test "$(git hash-object contacts.py)" = 6b37c0c55596ddf3bfa773a8114741952510d4a1
+          python -m pip install numpy
+          python contacts.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-contact-feet-on-all-remaining-octants
+          path: diagnosis/
