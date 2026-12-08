@@ -1,0 +1,11 @@
+# Signed northern metric column for a new meridional correction
+
+At the R497 field, in the convention with positive body density \(w^2JF\), write \(g_N\) for the northern value of the derivative of \(\log w\) with respect to \(\eta\). The complete northern cut column per unit \(\delta\eta\), including all angular modes, differs from \(g_N\,0.00000904277924989749\) times the constant test-mean functional by less than \(1.717030\,10^{-8}\) in physical \(H^{-1/2}\). The southern scale column vanishes.
+
+Let \(D=CJ,\ S=-MJ\) at the annular cut and let \(T=D\,D\mathcal P+S\partial_\theta\) be the full northern weak graph, where \(\mathcal P\) uses annular-clock slopes. The sign is positive at the north end in the R512 boundary bilinear form. Scaling the physical metric gives the exact derivative \(2g_N D(\mathcal P-D\mathcal P[V])\). Thus after division by \(g_N\) the column is
+\[
+ 2(Dp+S V_\theta-TV)+2D(\mathcal P-p).
+\]
+The final term has Wiener norm at most \(2\|D\|_{\mathcal A}\,6.97820\,10^{-19}\) by the [complete reference slope](2026-12-07-e68bc6c3-R570-verified-polar-meridian.md). This formula keeps the variation of the fixed Dirichlet trace when scaling the cap.
+
+For the physical cosine means \(v_0,p_0\), put \(W_0=2v_0-p_0^2/w^2\) and \(A=(up_0/w^2-1)W_0^{-3/2}\) using the annular \(u<0\). The signed coefficient is \(2(Ap_0+0.000004099098897\,v_0)\). The R570 complete \(T1\) error costs \(1.235\,10^{-9}|v_0|\), and \(T(V-v_0)\) costs at most \((.143429934+.000016162)\|V-v_0\|_{H^{1/2}}\). For this last norm the sum of the physical Wiener value and first derivative suffices. In the \(Dp\) term charge \(\|D-A\||p_0|+\|D\|\|p-p_0\|\). The \(S V_\theta\) term uses the full \(J\)-weighted mixed coefficient. The [directed observer](2026-12-08-e68bc6c3-R596-signed-north-scale.mjs) applies the 1074-bit R487 material change of angle to the original endpoint data and pays the two analytic Fourier tails. Run 47998465695, job 147247518523, gave the signed Q128 interval with endpoints 3077098326698665772083036896820580 and 3077098326698668526822487264595746, divided by \(2^{128}\), and full error below \(1.390307\,10^{-8}\) per unit log scale. Here \(|g_N|<1.235\). A later selected meridian must enter its actual signed mean in the residual before taking this remainder.
