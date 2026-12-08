@@ -1,0 +1,8 @@
+{
+  "source_commit": "cf7bb0d4f9484b8c14f69c39f721e6c209e8e92a",
+  "retained_current_manifest": "results/runs/48106131059/extension-1-read-H080-soft-sync90-657-membrane-field-and-original-work-after-471/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2449,
+  "tracked_directory_before_bytes": 199743934,
+  "registry_sha256": "03ac01508e586e25ba6d340a19a87f33b83067265289eb5748701504215b5668"
+}
