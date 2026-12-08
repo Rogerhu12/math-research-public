@@ -1,0 +1,83 @@
+name: Exact nearby P46 two root density charts
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r592-p46-root-density.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R592-forty-seven-root-density.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  two-actual-roots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Read the exact mathematical sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+      - name: Actual pull and both rule identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R592-forty-seven-complex-domain.py)" = 158c235ee0260686a33bbffa0359bf6d95070aa4
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R592-forty-seven-root-density.py)" = 005b55e22eb268a86d68fff3163cb987d0a02935
+          echo "R592_ROOT_ACTUAL_RULE_PULL $(git rev-parse HEAD) $(date -u +%FT%TZ)"
+      - name: Recover the existing complete scalar export
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: 16097253299
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r592-root-scalar
+      - name: Recover the already proved P46 domain inputs
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 47949691154
+          artifact-ids: 16116823595
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r592-existing-domain
+      - name: Only the two new root density computations
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          set -euo pipefail
+          python -c 'import numpy' || python -m pip install --quiet numpy
+          python - <<'PY'
+          import os, pathlib, hashlib, shutil, json
+          base = pathlib.Path(os.environ['RUNNER_TEMP'])
+          source = base/'r592-root-scalar'
+          target = base/'r592-root-input'
+          target.mkdir()
+          hashes = {'meta.json':'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b',
+                    'jets.bin':'55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5'}
+          for name, want in hashes.items():
+              valid = [p for p in source.rglob(name) if hashlib.sha256(p.read_bytes()).hexdigest() == want]
+              assert len(valid) == 1, (name, len(valid))
+              shutil.copyfile(valid[0], target/name)
+              print('ACTUAL_SCALAR',name,want,flush=True)
+          metric = list((base/'r592-existing-domain').rglob('metric.json'))
+          assert len(metric) == 1
+          raw = metric[0].read_bytes()
+          assert len(json.loads(raw)) == 2952
+          shutil.copyfile(metric[0],target/'metric.json')
+          print('EXISTING_METRIC_SHA256',hashlib.sha256(raw).hexdigest(),flush=True)
+          PY
+          notes="topics/visible-flex-exact-nearby/notes"
+          python -m py_compile "$notes/2026-12-08-e68bc6c3-R592-forty-seven-root-density.py"
+          python "$notes/2026-12-08-e68bc6c3-R592-forty-seven-root-density.py" "$RUNNER_TEMP/r592-root-input" | tee "$RUNNER_TEMP/r592-root-density.jsonl"
+      - name: Keep the two necessary short receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r592-p46-two-root-density
+          retention-days: 1
+          path: ${{ runner.temp }}/r592-root-density.jsonl
