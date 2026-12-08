@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-first-nonzero-layer-in-the-full-ternary-neighbor-tower**（已证明）：[完整证明](results/R2119-the-first-nonzero-layer-in-the-full-ternary-neighbor-tower.md)。去除旧三色定理的3∥p+1限制，任实际p≡5mod6以n=3^a∥p+1全色塔，在原2标签/精确torsion条件下终层真和非挠。取首次非挠j，父和仅为tors而保留DFT项；真实Φ_{3^j}旋转模维2·3^{j−1}，H_j/H_{j−1}真增秩≥3^{j−1}。在H_{j−1}D的指定两个相反三扭（K≠Q√−3时）均有非挠点，D_jζ₃上非同源；含p≡8mod9、整J与孤立首层，但不武断指定j=1或a，不把CM自动供给的秩当排除。
+
 **R2119-the-cubic-ray-parameters-of-the-actual-three-color-neighbors**（已证明）：[完整证明](results/R2119-the-cubic-ray-parameters-of-the-actual-three-color-neighbors.md)。五个真实2p-CM比较、3∥p+1：在固定D=Q√3d明确真实色参数v=(g/ḡ)ε^{−ℓ(g/ḡ)/ℓ(ε)}（p在D分裂，ℓ=(u²−1)/√3d mod√3d）。以k类数1自足证明3∤h(D)、ℓε≠0及此v恰唯一p-ray三字符；真实两个点在B_{(Bv)²},B_{(B/v)²}无限阶，故2Bv与2B/v均为D中两非零立方之和。包括11mod12；相反参数共轭，不计独立条件；B cube支仍须区分CM参考本来可给的点，不称已排p。
 
 **R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice**（已证明）：[完整证明](results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md)。仅加强已付同一三色定理：直接应用Furiò–Lombardo Th1.5，原非CM、p>37实际像为全N_ns，故三色像必S3、实色场必严格三次、真实d在Dζ₃仍非cube；删除原intransitive/d=1备选，两个实际cubic twists在Dζ₃非同源无须额外非平假设。全torsion/两点下降旧证明保留；不把已登记秩增长重计，更不据此宣称有p绝对界。

@@ -129,3 +129,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五个真实2p-CM比较、3∥p+1：在固定D=Q√3d明确真实色参数v=(g/ḡ)ε^{−ℓ(g/ḡ)/ℓ(ε)}（p在D分裂，ℓ=(u²−1)/√3d mod√3d）。以k类数1自足证明3∤h(D)、ℓε≠0及此v恰唯一p-ray三字符；真实两个点在B_{(Bv)²},B_{(B/v)²}无限阶，故2Bv与2B/v均为D中两非零立方之和。包括11mod12；相反参数共轭，不计独立条件；B cube支仍须区分CM参考本来可给的点，不称已排p。
 核验：冻结10595源由root/global全文独审；ℓ虚单位注入、三次ray唯一性、实际参数Kummer注入、六次缩放及p41范数/ℓ均独立核验。
 实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-first-nonzero-layer-in-the-full-ternary-neighbor-tower.md完整证明及五表同步。
+去除旧三色定理的3∥p+1限制，任实际p≡5mod6以n=3^a∥p+1全色塔，在原2标签/精确torsion条件下终层真和非挠。取首次非挠j，父和仅为tors而保留DFT项；真实Φ_{3^j}旋转模维2·3^{j−1}，H_j/H_{j−1}真增秩≥3^{j−1}。在H_{j−1}D的指定两个相反三扭（K≠Q√−3时）均有非挠点，D_jζ₃上非同源；含p≡8mod9、整J与孤立首层，但不武断指定j=1或a，不把CM自动供给的秩当排除。
+核验：9694完整源root/global/height全审；唯一三次子域、终端m prime3、父tors项、Φ不可约商及reflection实半维与旧层交零均逐项核。
+实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
