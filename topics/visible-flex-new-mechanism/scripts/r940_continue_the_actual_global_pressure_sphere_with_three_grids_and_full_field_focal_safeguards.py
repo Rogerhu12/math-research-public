@@ -141,6 +141,19 @@ def main(cfg,root,out):
     S.save(out/"actual-global-physical-initial.json",initial)
     S.emit("ACTUAL_GLOBAL_PHYSICAL_FOCAL_INITIAL",initial)
     history=[];accepted=0;stop="configured actual global physical step count";global_reports=base_reports
+    # Keep the newly priced full-grid parent even if a later solve fails.
+    for j,item in enumerate(loads):
+        np.savez_compressed(out/("initial-three-grid-world-load-%d.npz"%j),
+            parent_flat_ids=item["parent_flat_ids"],world_gradient=item["world_gradient"],
+            whole_degree6_score=values[j],physical_vertices=full["F"][item["parent_flat_ids"],0],
+            material_rows=np.asarray(grid_maps[j]["material_rows"]),
+            material_angle_ids=np.asarray(grid_maps[j]["material_angle_ids"]))
+    np.savez_compressed(out/"initial-three-grid-physical-coefficients.npz",
+        parameters=z,metric_sites=mi,geometry_sites=gi,global_objective_values=values,
+        new_global_physical_steps_accepted=0,
+        prior_joint_steps_restored=cfg["restored_joint_steps"],
+        prior_global_physical_steps_restored=cfg["restored_global_physical_steps"],
+        physical_active_ids=M.active)
     for outer in range(cfg["outer_iterations"]):
         if time.perf_counter()-began>cfg["seconds_budget"]:
             stop="configured original scientific job budget";break
@@ -241,9 +254,8 @@ def main(cfg,root,out):
         np.savez_compressed(out/"latest-global-physical-coefficients.npz",
             parameters=z,metric_sites=mi,geometry_sites=gi,global_objective_values=values,
             new_global_physical_steps_accepted=accepted,prior_joint_steps_restored=cfg["restored_joint_steps"],
-        prior_global_physical_steps_restored=cfg["restored_global_physical_steps"],
-        total_global_physical_steps=cfg["restored_global_physical_steps"]+accepted,
             prior_global_physical_steps_restored=cfg["restored_global_physical_steps"],
+            total_global_physical_steps=cfg["restored_global_physical_steps"]+accepted,
             physical_active_ids=M.active)
         for j,item in enumerate(loads):
             np.savez_compressed(out/("latest-global-world-load-%d.npz"%j),
@@ -262,6 +274,8 @@ def main(cfg,root,out):
     result=dict(seconds=time.perf_counter()-began,initial=initial,final_full=full["report"],
         whole_global_objective_values=values.tolist(),final_global_charts=global_reports,
         new_global_physical_steps_accepted=accepted,prior_joint_steps_restored=cfg["restored_joint_steps"],
+        prior_global_physical_steps_restored=cfg["restored_global_physical_steps"],
+        total_global_physical_steps=cfg["restored_global_physical_steps"]+accepted,
         metric_sites=len(mi),geometry_sites=len(gi),stop=stop,
         three_discrete_global_objectives_are_not_a_continuous_error_certificate=True,
         diagnostic_Q_and_lambda_were_not_optimized=True,
