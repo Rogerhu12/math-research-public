@@ -12,7 +12,7 @@
 
 ## B global：旧三阶连接环严退，整圈真负肩已换入
 
-[两异圆心的曲率首项](results/R940-the-finite-angular-joining-annulus-of-the-polar-cap-cannot-extend-the-literal-waist-circle-action.md)严格排除有限角插值连接环对任何径规的精确腰钟延拓。两旧末场仅作新物种子。48151069615五真物步曾给log .234849、κ1.086928；48150339984的两网[正交面积圈](results/R940-an-orthogonal-area-evolution-from-the-physical-open-waist-tests-every-possible-rotational-metric-on-the-same-hemisphere.md)在A≈10.043已给log≈.105，极端通量失真。[新的全圈负肩](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)取面积深z、λ=.12，z≤.45全周负主曲率绝对值<.883、正主≤κΓmax；48156365812在实际10帽重新做z≥.43外侧可变接环，并单独导出根19真腰至z=.45。完整新帽g、全管及精化仍待。
+[两异圆心的曲率首项](results/R940-the-finite-angular-joining-annulus-of-the-polar-cap-cannot-extend-the-literal-waist-circle-action.md)严格排除有限角插值连接环对任何径规的精确腰钟延拓。两旧末场仅作新物种子。48151069615五真物步曾给log .234849、κ1.086928；48150339984的两网[正交面积圈](results/R940-an-orthogonal-area-evolution-from-the-physical-open-waist-tests-every-possible-rotational-metric-on-the-same-hemisphere.md)在A≈10.043已给log≈.105，极端通量失真。[新的全圈负肩](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)取面积深z、λ=.12，z≤.45全周负主曲率绝对值<.883、正主≤κΓmax；48157145272实换第10帽整环，最佳采样κ1.49747尚越焦；根19真腰独立六喷在16213227272，粗X_u误.00351，集中角新算只精化同一面积律。完整新帽g与管均待。
 
 ## C exact jet extension
 [两完整端管及同末双宏](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)在原17/625平行体已证，另相似变体达全时题厚。实际保存的三步物材叠加[330局部焦补](results/R940-a-focal-correction-retains-the-actual-three-step-torus-while-releasing-both-marked-first-jets-removes-only-the-local-metric-cost.md)，97时6895点有限门过，完整新管和全域共同g精化仍缺；同标首导放开仅清局部误差，现查同标真实两端内距并以全时张量约束继续。
