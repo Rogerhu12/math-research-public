@@ -1,0 +1,9 @@
+# Integral quartic coefficients on the actual four selected places
+
+The proof is [R57, twenty-sixth supplement](../results/R57-twenty-sixth-supplement-the-four-selected-tame-places-in-the-quartic-central-value.md). It uses the published [Kings–Sprang article](https://annals.math.princeton.edu/2025/202-1/p01/) and its [full author text](https://arxiv.org/pdf/1912.03657), specifically Lemma4.2, Theorem4.9, Proposition4.12 and Corollary4.13. Root read these precise statements. To handle an imprimitive old character at the larger modulus, choose a full-support auxiliary angular twist with exact conductor, apply Corollary4.13 per ray, and cancel its root-of-unity value on that ray. Thus no imprimitive-conductor extension is assumed.
+
+The abelian scheme is the Serre product of the fixed Gaussian elliptic curve with the integers of the quartic field, hence an actual copy of E² with the induced CM type. Its differential basis and product period differ from the original Ω_E² by fixed algebraic units outside a fixed finite set. The smoothing ideal (5) contributes 625−25=600, invertible at every study prime under discussion. Integrality is before Fourier evaluation and no angle-group order is divided away.
+
+The four-angle coefficient, exact mixed sum, eight orientation classes, factorized diagonal, its genuine single-arm ambiguity, the character-theoretic scope of Artin factorization and the two Walsh square relations are proved in the result. None proves the original genus period is nonzero.
+
+The preceding projection result is c5c38889c65ab78dcc8e67097c8ee395d58ffd38, issue85 comment7502799394. Public/private actual pulls remain source-sync23 @01:50:48/01:53:21 UTC with unchanged rules, as recorded in the previous note. Native still returns502; publication uses the authorized small-text, nonforced API fallback. The prior HANDOFF is preserved verbatim. Main objective and whole-Sha continuation remain open.

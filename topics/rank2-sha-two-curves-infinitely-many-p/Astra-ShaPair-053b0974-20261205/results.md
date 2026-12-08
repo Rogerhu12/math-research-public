@@ -254,3 +254,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第二十四补篇：保留原双角读数的forward二次同源投影
 
 [完整证明](results/R57-twenty-fourth-supplement-the-forward-two-isogeny-projector-for-the-original-mixed-angular-reading.md)。逐行原生奇导有限symplectic Fourier、真dyadic路径和浅层原CM投影给两行新层支不交；SS微分范数构造 $P=UQ$、$UP=P$ 与原点 $P(o)=Q(o)$。Hasse零计数及真实SL₂(F311)旧权证明P整体非零。固定rank-zero裸donor可令其原点评价为原双角读数乘固定单位，不依赖角对。所有frames、微分及原旧权保留；指定CM边上的非零未证。
+
+
+### R57 第二十六补篇：原四次中心值的四个单臂系数
+
+[完整证明](results/R57-twenty-sixth-supplement-the-four-selected-tame-places-in-the-quartic-central-value.md)。实际E²的KS逐ray平滑值在任意好study型整，600平滑后逐个去Euler面，得到单臂A₀商与精确mixed增广读数。同S同臂所有非平凡阶只测同一首位，16选择共轭归8。八角双臂对角精确等于两原Gaussian四角商乘积，存在保全部Euler面和对角的单臂变形，不能据此推原非零。Clifford字符论证穷尽Artin分解为Gaussian对角。第25迫实际属周期Walsh支只有六balanced角色，从同一CST单位得两组四平方关系；全零仍可能。
