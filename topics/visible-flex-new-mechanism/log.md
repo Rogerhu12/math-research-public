@@ -247,3 +247,5 @@
 2026-12-08 05:43 UTC [五步真物的几何与中时远足回执](results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md)。47992524332 新物全起径、两真宏与一步材料实返。47991745203 首次远足八工件完整保留；仅续余盒，并在新物实测完整面积、两周期、两种全时配准及二层焦形式。
 
 2026-12-08 05:57 UTC / Astra-new-mechanism-4fe8b2c7-20261202：登记真腰47991792868的7锥/9成功H/0接受与完整art16137886992；保留独立合格005，首个未试α=.5，0旧锥/探针/PDE/整步回放，原真实门不降。新34/11触2f4dded9已通过全部源git校验、工件原token退避；真C²盘自由D继续。H/open根A已同实际父更新，余g/连续厚度/同相宏仍未完成。
+
+2026-12-08 06:01 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增题外workflow actual-seventeenth-saved-qualified-waist-reserve.yml，仅恢复47991792868已合格005及全部13222几何站，从未试α=.5作真H回溯；源精确pin且工件原token长退避，0旧锥/探针/父PDE/整步重放，所有原实际门保留并并列新旧焦界。下一收实际候选后继续共同g。
