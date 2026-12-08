@@ -144,3 +144,8 @@
 ## 第87补篇
 
 [第87：固定Poincaré扩张降为Q上norm-one环面扩张B及整有理点y；真实Ind core的一阶杯积给generic原角平方 = usual长度余因子×j_q([#E(Fq)]ȳ)²的精确valuation。双倍精度得原角理想(Γ_p j_qY_q)，两高斯地方及所有旧坏位已付；固定右端可由真中心commutator选满阶，原Γ非零仍缺。](results/R57-eighty-seventh-supplement-a-fixed-rational-semiabelian-point-in-the-generic-four-colour-formula.md)
+
+
+## 第88补篇
+
+[第88：同一ground inert pair以精确定向Stark替换行校准，所有generic q的(N219/N1)(jB)²=𝔠_p(jY)²；𝔠_p跨q及深度唯一，v_p𝔠_p为通常Sha全长，且𝔠_p=u_p²。双倍精度得b/(a−1)jB=±u_p jY，未供u_p非零或跨研究p常数。](results/R57-eighty-eighth-supplement-one-scalar-for-the-original-four-colour-product-at-all-generic-split-primes.md)

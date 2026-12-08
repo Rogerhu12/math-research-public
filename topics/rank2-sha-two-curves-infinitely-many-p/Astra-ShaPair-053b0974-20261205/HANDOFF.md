@@ -32,11 +32,13 @@ Herblot1204.6336 Def2.4–2.5/Th6.1、Bost–Chambert-Loir Def3.7/Th6.1及Bost�
 
 86：第86：原例外q在p^(2a)深度的gradient给无除法period lift；全Galois CH模保留至多两份不同长度E扭点。原完整CM点经polar quotient成为通常Selmer类，其unsquared角读取保阶；若原B_d,q阶p^b>1，则通常Sha_d完整主部指数≤p^(a−b)。同时保137原192标和219原96单旗；未供无穷p非零。 提交24ec2c07907d98b35f101cd70ae5337d4baeef47。
 
-87：第87：固定Poincaré扩张降为Q上norm-one环面扩张B及整有理点y；真实Ind core的一阶杯积给generic原角平方 = usual长度余因子×j_q([#E(Fq)]ȳ)²的精确valuation。双倍精度得原角理想(Γ_p j_qY_q)，两高斯地方及所有旧坏位已付；固定右端可由真中心commutator选满阶，原Γ非零仍缺。 本提交。
+87：第87：固定Poincaré扩张降为Q上norm-one环面扩张B及整有理点y；真实Ind core的一阶杯积给generic原角平方 = usual长度余因子×j_q([#E(Fq)]ȳ)²的精确valuation。双倍精度得原角理想(Γ_p j_qY_q)，两高斯地方及所有旧坏位已付；固定右端可由真中心commutator选满阶，原Γ非零仍缺。 提交a7cd3f45ea58a92b01346b2895da1f374313849b。
+
+88：第88：同一ground inert pair以精确定向Stark替换行校准，所有generic q的(N219/N1)(jB)²=𝔠_p(jY)²；𝔠_p跨q及深度唯一，v_p𝔠_p为通常Sha全长，且𝔠_p=u_p²。双倍精度得b/(a−1)jB=±u_p jY，未供u_p非零或跨研究p常数。 本提交。
 
 ## 当前推进与完整缺口
 
-root继续原有限全局矩阵的无界素支撑及同一原pivot的净有限处分母预算。original已用真实Poincaré扩张识别generic q的中央配对为固定半阿贝尔点；87保留原Γ/通常长度余因子，续查不同q之间的同一定标。literature的例外period lift、非自由isotypic模和原CM class通常降回已登记86；原33的constructive good-to-Iwahori及torsor接口逐段已核，仅用选定饱和copy，不用旧层唯一性。继续这些真原类的非消失；split长短Gaussian轴新稿另核。
+root继续原有限全局矩阵的无界素支撑及同一原pivot的净有限处分母预算。original已用真实Poincaré扩张识别generic q的中央配对为固定半阿贝尔点；87保留原Γ/通常长度余因子，88已给不同q的同一定标；续以具体广义Jacobian及原48项的固定二元几何证明非消失。literature的例外period lift、非自由isotypic模和原CM class通常降回已登记86；原33的constructive good-to-Iwahori及torsor接口逐段已核，仅用选定饱和copy，不用旧层唯一性。继续这些真原类的非消失；split长短Gaussian轴新稿另核。
 
 真正缺口仍是两原指定值至少一个对无穷多个研究p非零。可选的MW行列式、参考分母、非零Schwartz函数或移动AS点均不能替代它。第二目标须固定同一d，不能只在每p任选一条。
 
@@ -52,7 +54,7 @@ source-sync39成功，root读完整7379B log，SHA256 21f3f23fe75430116941a50b7c
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-下一public pull须15:18前、private须15:20前。native于13:19再次offline，14:34探测仍502；已有proof走授权小文本Git API回退，每次fresh parent、own-H lease、force false，保持其他会话提交。恢复即literal pull/rebase。自己的checkout保留全部内容移至/tmp，旧路径symlink；未删他会。private native clone成功但pull因signal9中断，不充actual pull。
+下一public pull须15:18前、private须15:20前。native于13:19再次offline，14:48 root、14:55 global探测仍502；已有proof走授权小文本Git API回退，每次fresh parent、own-H lease、force false，保持其他会话提交。恢复即literal pull/rebase。自己的checkout保留全部内容移至/tmp，旧路径symlink；未删他会。private native clone成功但pull因signal9中断，不充actual pull。
 
 H<10KB、每MD<100KB、log≤四内容行；归档保原文。根12不设独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。凭据仅CLI瞬时。nonFF立即pull --rebase再推，不force。
 

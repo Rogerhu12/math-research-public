@@ -1,5 +1,5 @@
 # log
 
-第87：真实Poincaré扩张给固定半阿贝尔点，原generic四colour全深精确式保通常Sha余因子；原非零仍缺。
-source39实际pull公14:18:04、私14:20:43 UTC，三规则pin无变；全文回执见notes。
-原84–86 issue评论待14:56 UTC secondary-limit退避后补；native14:34仍502，继续原完整乘积的固定全局身份。
+第88：精确定向ground inert基pair校准原全部generic q，得到跨q及深度唯一的平方标量，通常Sha全长保留。
+第87提交a7cd3f45ea58a92b01346b2895da1f374313849b；source39公14:18:04、私14:20:43 UTC actual pull，三pin无变。
+正在固定genus2源上比较原48项与具体Miller坐标；无穷研究p非零仍待证，issue84–88待补。

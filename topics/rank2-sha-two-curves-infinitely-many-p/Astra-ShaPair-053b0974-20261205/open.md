@@ -91,3 +91,8 @@
 ## 原generic角与一个固定半阿贝尔点
 
 第87把实际Poincaré扩张和积分点降到Q上固定norm-one环面扩张B及有理点y。原Ind core的一阶杯积、全局二cocycle及两Gaussian地方给精确式 v_b((j_q B_q)^2)=min(b,t+2v_b j_q([#E(F_q)]ȳ))；double depth降回保原Γ。额外ordinary study splitting与坏处积分均已核。真实中心commutator可在每个固定p深度使右端读数满阶；原Γ非零仍未给。该固定对象目前仅在比较式右端，不能直接用两个固定点的support定理。
+
+
+## 不同generic q之间的唯一标量
+
+第88以同一预选inert基packet在每个actual core作精确行替换，先在ground usual读数定向；Euler norm给唯一Nd/q因子。结合原R55字面−4C0/(72²N1)领先系数，(Nd/N1)(jB)²=𝔠_p(jY)²在同一study p所有generic q、所有深度成立。真中心Kummer单位读数使𝔠_p唯一且兼容，原CM norm关系使其为Z_p平方。此标量仍可能为零，且依赖固定lift与MW帧；不能以数值样本直接断言𝔠_p=144或所有p非零。
