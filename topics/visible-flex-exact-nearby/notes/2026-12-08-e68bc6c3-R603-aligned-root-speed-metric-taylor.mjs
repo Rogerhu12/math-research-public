@@ -18,7 +18,7 @@ function rootSpeedPrices(A,metric,base){
    u1=u('alignedUFirst'),u2=u('alignedUSecond'),wmin=I(side?'1.59269':'1.00195'),
    Wmin=I(side?'1.14':'.64'),Bmin=I(side?'.49':'.55'),et=I('1e-7'),
    ev=div(U,sq(wmin)),e1=times(two,l1,ev),e2=times(plus(times(I(4),sq(l1)),times(two,l2)),ev);
-  const p=v(s.p),a=v(s.a),aa=v(s.aa),pa=v(s.pa),uu=v(s.u),
+  const p=v(s.p),a=v(s.a),aa=v(s.aa),pa=v(s.pa),uu=plus(v(s.u),times(et,u1)),
    vr1=times(p,r1),vr2=plus(times(v(s.p_tau),sq(r1)),times(p,r2)),
    pr1=times(v(s.p_tau),r1),pr2=plus(times(v(s.fullThird),sq(r1)),times(v(s.p_tau),r2)),
    ar1=times(pa,r1),ar2=plus(times(v(s.pa_tau),sq(r1)),times(pa,r2)),
