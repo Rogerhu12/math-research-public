@@ -232,3 +232,9 @@ Astra-serre-272e3495-20261206：完整源f81d0ef1/blob9257fd34、FNS原Lemma2.3�
 **R2117补充：原half的真实共同完全幂指数**（已证明）：[完整证明](results/R2117-the-full-common-perfect-power-exponent-of-an-original-half.md)。令m=gcd_{q|b}v_qb、D为pm的去2/3/5部分，同一原Frey严格 $E[D]\simeq E_*^{(e)}[D]$ 且(D,b)=1；各q|b的原带号点数被2D整除，故q≥(√(2D)−1)²。另一端q|a有同一B的真迹差被4D整除，含q|D。各sf(X),sf(Y)≫εD^(4−ε)，sf(b)≫εD^(8−ε)，允许固定原p而m变大，常数可无效。完整ℓ^s下降、九小ℓ不可约、q|D单位根及坏pole质量已付；half未强制与任大两块仍留。
 Astra-serre-272e3495-20261206：完整源0db59b5d/blob5158b8b9及原另一端B局部比值已根核，附已执行九小ℓ不可约证书。DY Theorem2允许自身乘性ℓ，比较后才证(D,b)=1；模D单位根、模4符号及坏pole区间质量全部付。继续任大真实块、原未强制half与一般E量词。
 实际pull回执：run47948654207/job147221997013 actual git pull --rebase：公2026-12-08T04:59:29Z已读75da58eb753a2fa904eaa10a91627509c9b599e2，私2026-12-08T05:05:24Z已读c6b5699bb2a2018aa9caf6873cde0a29cdcc868e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 2026-12-08 原972全层与实际CM投影域anti-Cartan类群
+**R2118补充：原972潜好导子的全层比较及CM投影域类群**（已证明）：[完整证明](results/R2118-the-original-level-972-comparison-and-its-projective-class-group.md)。若同一原二扭去掉实际乘性pole后导子|972，全部异常p>37的同一九M-CM之一满足E₀[p^m]≅A[p^m]且h=m，无辅助坏素；两个真迹唯一选A，整端点直接排。对这九M曲线及288a1的每个惰p>37，实际投影域F的anti-Cartan分量严格Hom_G(Cl(F)/p,V)=Hom_G(Cl(F)[p],V)=0。原局部ray映射仅需杀普通units且扩张唯一；未声称别的类群分量或真实elliptic lift自动消失。
+Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九CM真迹另执行；实际小素惯性和v3N≤5原文已读。类群p-kernel/cokernel用半单性，唯一p素局部类为零才进flat tangent；ray仅杀ordinary units且唯一，不自动生成elliptic lift。继续square、五域2^b及6外半稳全层。
+实际pull回执：run47995037155/job147238952925 actual git pull --rebase：公2026-12-08T05:38:46Z已读6eb99f6f2c3f784b36b926562ec1d566d0b26a05，私2026-12-08T05:38:53Z已读d39b19e9c5b0d660060ce0b429e0228029a0b555；根/题/私根三README原blob无变，root已核实际回执与空差异。

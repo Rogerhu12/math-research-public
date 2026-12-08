@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118补充：原972潜好导子的全层比较及CM投影域类群**（已证明）：[完整证明](results/R2118-the-original-level-972-comparison-and-its-projective-class-group.md)。若同一原二扭去掉实际乘性pole后导子|972，全部异常p>37的同一九M-CM之一满足E₀[p^m]≅A[p^m]且h=m，无辅助坏素；两个真迹唯一选A，整端点直接排。对这九M曲线及288a1的每个惰p>37，实际投影域F的anti-Cartan分量严格Hom_G(Cl(F)/p,V)=Hom_G(Cl(F)[p],V)=0。原局部ray映射仅需杀普通units且扩张唯一；未声称别的类群分量或真实elliptic lift自动消失。
+
 **R2117补充：原half的真实共同完全幂指数**（已证明）：[完整证明](results/R2117-the-full-common-perfect-power-exponent-of-an-original-half.md)。令m=gcd_{q|b}v_qb、D为pm的去2/3/5部分，同一原Frey严格 $E[D]\simeq E_*^{(e)}[D]$ 且(D,b)=1；各q|b的原带号点数被2D整除，故q≥(√(2D)−1)²。另一端q|a有同一B的真迹差被4D整除，含q|D。各sf(X),sf(Y)≫εD^(4−ε)，sf(b)≫εD^(8−ε)，允许固定原p而m变大，常数可无效。完整ℓ^s下降、九小ℓ不可约、q|D单位根及坏pole质量已付；half未强制与任大两块仍留。
 
 **R2118补充：原primitive Frey曲线的三个真迹与全部深度**（已证明）：[完整证明](results/R2118-three-original-traces-and-every-primitive-Frey-depth.md)。对互素a,b、D=a²+b³≠0且(D,6)=1的原E:y²=x³+3bx−2a，每个异常p>37由原5/7/13三真迹唯一选择同一八CM系统之一，所有p同时 $h_p=m_p$、$E[p^{m_p}]\simeq A[p^{m_p}]$；无辅助坏素，|D|=1直接无异常。原全部split pole有M²整除同一参考点数，inert pole有M|q+1。固定三残余空间仅728/193536通过，好约化空间179/180强制全部p>37满；八存活类及一般E仍留。
@@ -38,7 +40,7 @@
 
 3. **指定Mordell靶的增秩。** [两个全部K的有理靶](results/R2119-two-rational-Mordell-twists-for-every-original-Cartan-field.md)与[只依p的三次域](results/R2119-the-original-discriminant-curve-in-a-prime-determined-cubic-field.md)已正式。两靶同时正秩尚可能；p≡1 mod9的负根号行中心值同时零，不能要求逆向至少一项非零。原$(c_4,c_6)$非挠点已排现查零Selmer稳定性的初始假设。matched common-power的几何秩零已正式，覆盖全部实际p^h替换；特化跳秩仍不能删去，下一步必须消费同一指定Q纤维的秩或Selmer条件。
 
-4. **首逃和普通行全相容。** [首逃V-unit的完整判据](results/R2118-the-first-escaping-class-and-units-of-the-original-projective-field.md)已保真实Tate系数与全部浅pole。所有这些原行仍可同时为零或相消；ordinary类群和offdiag类群均可能兼容。新offdiag一pole构造只在K=−7，旧ordinary全部K的一pole族是另一独立CRT结论，勿误并或撤回。非二扭好p保其真实局部项。
+4. **首逃和普通行全相容。** [首逃V-unit的完整判据](results/R2118-the-first-escaping-class-and-units-of-the-original-projective-field.md)已保真实Tate系数与全部浅pole。对本次九M参考及288a1的实际投影域，offdiag普通类群障碍和歧义已严格消失，原局部映射扩张当且仅当杀ordinary units；这些真实unit行仍可同时为零或相消。其余投影域和ordinary分量仍保留。新offdiag一pole构造只在K=−7，旧ordinary全部K的一pole族是另一独立CRT结论，勿误并或撤回。非二扭好p保其真实局部项。
 
 5. **原半点、全部大支撑和双高估值。** 共M双平方下的强制接触、三倍b0/b1、同一d三指定曲线正秩以及首p半点指标均已付。任大平方自由块、多指定靶同时正秩、3∤N的half和未被迫有half的输入仍在。通用EDS任意k^p不由prime-power支撑定理解决；两个magnified点皆整也不能自动套用只覆盖一个分母素的定理。
 
