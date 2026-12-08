@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs**（已证明）：[完整证明](results/R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs.md)。全奇异模数域H包含任一二次数域任一元素的平方根，且H∩Q^ab=B[4]、µ(H)=µ240；原E每个实际p>37有同一绝对Galois元素z_p在T_p上−I、所有别槽上1且固定M=H Q^ab。故对实际N、t=ω(N)，H(E[N])∩M=H(µ_N)、[H(E[N]):H]=2^t[H(µ_N):H]；任几何target获满N的最小H相对度为2^{t−1}[H(µ_N):H]。固定E在M上的p挠点对H/B/B[4]定义targets分别恰见实际p≠1(8)/p=1(4)/p=5(8)，多二次或M内奇次定义target及M定义同源全torsion绝对有界；同K来源的GH标量角色一致，p=1(4)还跨不同K一致。一般几何扭曲仍可实现单个任大实际p，未闭G1。
+
 **R2119-the-cyclotomic-concentration-of-exceptional-torsion-over-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-cyclotomic-concentration-of-exceptional-torsion-over-all-singular-moduli.md)。固定全奇异模数域H及任[L:H]=D，某真实异常p出现在任几何同源目标C(L)的挠点中必有µ_p⊂L；反向µ_p⊂L时存在原E的一二扭在L获得全p²，给定目标只断言必要条件。任多个异常槽的标量号须与同一Hom二号相等。若L中根单位阶的素支撑限于任固定S，则全部目标统一#tors≪_S√D且界锐，允许S上任意深度。一般近二次增长强制同一target的实际m_R满足[L:H(µ_mR)]=D^{o(1)}及full/small挠点部分D^{o(1)}；非阿贝尔相对degree≥D^δ时得到2−δ+ε界。孤立p的H(µ_p)仍是允许的真剩余，未闭G1。
 
 **R2119-the-order-of-a-single-torsion-point-throughout-rational-non-cm-geometric-isogeny-classes**（已证明）：[完整证明](results/R2119-the-order-of-a-single-torsion-point-throughout-rational-non-cm-geometric-isogeny-classes.md)。所有有限数域F上的非CM有理几何同源类目标，若tors=Z/n⊕Z/m、m|n、D=[F:Q]，则统一n³m≪εD^{2+ε}；单点阶≪D^{2/3+ε}，平方自由阶≪D^{1/2+ε}。同一真目标格距c的两个实际指数费用为p^{2a−c}与p^{a+b+c}，后者由扩线轨道和独立中心标量的嵌套指数相乘，非正规仅用≥。最大单点阶的上增长指数为1/2或2/3，分别对应G1成立或失败；失败下p²/度≤2p(p²−1)的既有Bourdon–Najman构造给精确下界，不重复记为新构造。Bourdon 2026仅有理目标j的较强1/2界已准确区分。

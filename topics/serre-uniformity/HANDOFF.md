@@ -35,3 +35,15 @@
 本次实际同步：run47995037155/job147808513550 actual git pull --rebase：公2026-12-08T20:57:39Z已读5ed91a312164b7a90a23b607f2643c128f60eb79，私2026-12-08T21:02:49Z已读99302cde5ef9ca869e6c9ffdc7afd4c9c7c89aaf；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：habelian
+
+**R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs**（已证明）：[完整证明](results/R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs.md)。全奇异模数域H包含任一二次数域任一元素的平方根，且H∩Q^ab=B[4]、µ(H)=µ240；原E每个实际p>37有同一绝对Galois元素z_p在T_p上−I、所有别槽上1且固定M=H Q^ab。故对实际N、t=ω(N)，H(E[N])∩M=H(µ_N)、[H(E[N]):H]=2^t[H(µ_N):H]；任几何target获满N的最小H相对度为2^{t−1}[H(µ_N):H]。固定E在M上的p挠点对H/B/B[4]定义targets分别恰见实际p≠1(8)/p=1(4)/p=5(8)，多二次或M内奇次定义target及M定义同源全torsion绝对有界；同K来源的GH标量角色一致，p=1(4)还跨不同K一致。一般几何扭曲仍可实现单个任大实际p，未闭G1。
+
+root/height逐字复审24539字source，root另独审全部新域/惯性/非正规定义域/精确次数；完整代数包含证明不用错误的未分裂嵌入问题。O/p^a单位的全群不假设循环，§5仅用循环2-Sylow且要求真实global character等式；异K普适性只用nonsplit系数代数。各有限层可扭实现不当作全G1完成。
+
+本次实际同步：run47995037155/job147815481322 actual git pull --rebase：公2026-12-08T21:07:58Z已读e9cfc9f91b0a32760fd330f023a23eff0d20f7b1，私2026-12-08T21:08:07Z已读0e475321f58b99627c845a0b57c92a79b453a2e7；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+本条发布前另核main da2872aeed484a18b72047a049a183b04714853d 的根/题README，blob均与上述已读版本相同。新一轮实际pull工作流已请求；尚无完成回执，不记为已pull。
