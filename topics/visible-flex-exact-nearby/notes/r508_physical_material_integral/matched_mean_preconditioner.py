@@ -47,8 +47,23 @@ def prepare(data, output):
         width.append(np.full(n,h))
         indices.append(np.full(n,i,dtype=int))
     first=np.concatenate(first);width=np.concatenate(width);indices=np.concatenate(indices)
-    mid=int(np.argmin(abs(first-ANCHOR)))
-    if abs(first[mid]-ANCHOR)>1e-11:raise ValueError('interior anchor')
+    mid=int(np.searchsorted(first,ANCHOR))
+    if mid>=len(first) or mid==0:raise ValueError('anchor outside annulus')
+    if first[mid]!=ANCHOR:
+        i=mid-1
+        if not first[i]<ANCHOR<=first[i]+width[i]+1e-13:raise ValueError('anchor crosses scheduling gap')
+        # Preserve both pieces of the containing signed cubic at the exact
+        # common interior height. A sub-ulp sliver uses the existing node.
+        if abs(first[mid]-ANCHOR)<1e-13:
+            pass
+        elif abs(first[i]-ANCHOR)<1e-13:
+            mid=i
+        else:
+            width=np.insert(width,mid,first[mid]-ANCHOR)
+            width[i]=ANCHOR-first[i]
+            first=np.insert(first,mid,ANCHOR)
+            indices=np.insert(indices,mid,indices[i])
+    print('actual reference split',len(first),mid,repr(first[mid]),flush=True)
     M,K=forms()
     dest=output/'mean-matrix.bin'
     with dest.open('wb') as block:
