@@ -15,3 +15,5 @@
 同一实际Gaussian轴给出中央单位环、全部双向环带和两个原分布的精确收敛展开，端点无遗漏常数；保留两期旧相位并求全几何级数。原偶矩模p等于−4δ(S0+2(c/p)S1)，其中S0是完整深二层原表、S1是完整奇首层表。非零奇总矩与这个指定组合仍须作实际比较，跨素数非零未证。[完整证明](results/R1431-the-entire-gaussian-annular-decomposition-of-the-two-physical-logarithmic-moments.md)。
 
 实际同步：2026-12-08 17:50:12 UTC，Actions run 48122981507 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **af7f75a7e4b01a5528b578743a20822f5a27eb9e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 17:50:15 UTC，Actions run 48122981507 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3db67fea823ba51a4a59a63be545df213967cf04**；相对前次已读提交，根 README 与本课题 README diff 均为空。
