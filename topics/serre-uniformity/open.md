@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-coprime-reference-annihilators-at-the-compulsory-ordinary-contact-and-all-denominator-primes**（已证明）：[完整证明](results/R2119-coprime-reference-annihilators-at-the-compulsory-ordinary-contact-and-all-denominator-primes.md)。四CM原EDS的每个已支持n>2，I=2T_n(Q)是O_n=Z[ζ_n+ζ_n⁻¹]的无挠秩一理想，真v=γw，w=2P_n col(A)、v=2P_n col(F)。以同一参考tuple定义所有位模m的消子A(m)，b=vℓ(j(F)−j_d)=e_d+vℓ(r−η)。真实小ℓ接触使v与w的正规化子置换同消子，而所有q^{v_qZ}都杀v，逐DVR得A(ℓ^b)+A(Z)=O_n；γ分子含A(Z)，在A(ℓ^b)各处是单位且满足实际rotation二次多项式或γ²−1全幂次同余，无清分母损失。若全部𝔱|ℓ由真AZ提供，T=(σ^{2j}+ℓ)(σ^{−2j}+ℓ)≡1 modℓ和正式群给b logℓ≪_d(p+1)²(rad n/n)²log(2p)；超此界必有一个𝔱在所有真q消子中缺席。全部角色门以上，max_τ|τγ|≫_d(n/rad n)r/((p+1)√(p log p))。两个固定好素的无分歧abelian Frobenius给所有Md(H)非挠点统一有效正高度，再由O_n基底packing/Hadamard得|O_n/A(Z)|^{1/t_n}≪_d√t_n(p+1)(rad n/n)√(r²+log p)，同一个AZ合并全部真实q。仍未证明AZ必须含指定𝔱或排除任大p,r的同时返回。
+
 **R2119-every-nontrivial-rotation-character-of-the-actual-prime-index-markings-beyond-a-denominator-threshold**（已证明）：[完整证明](results/R2119-every-nontrivial-rotation-character-of-the-actual-prime-index-markings-beyond-a-denominator-threshold.md)。四原CM序列、全部原p>37惰k、任意真Z素支撑、r=p及两Weil乘子：若同一真F的p+1个实际Mordell邻点缺任一阶n>1旋转角色，则单个非零整数D_{p,n}满足Z^{6φ(n)}|D_{p,n}≤(p+1)^{(p−1)φ(n)/2}。统一torus移动∞后余图只差affine频率与单位相位；同一q的全部φ(n)系数共轭可在同一频率同时取6v_qZ，全部q合入同一个范数；Parseval的p²−1给上界。故12logZ>(p−1)log(p+1)时真F单轨道的p个非平凡角色全非零，单一真pole的v_qZ≥⌈(p−1)/12⌉亦足够。Bosser–Surroca固定rank1的有效椭圆对数界给缺失时r²hhat(G)≤p(p−1)log(p+1)/12+C_d log(2r)loglog(3r)。因此r>C_d p√log(p+1)时全部非平凡角色同时出现，尤其每个已由CM参考支持的n>2都给真A/F同一real-cyclotomic秩一空间里的非零比例。此前小核eigenpacket范数及单q日志行列式不包含这整个实际循环表示；r小支及全体原p仍未排除。
 
 此前完整页面保存在[2026-12-08-open-before-integral_normal_bases.md](notes/2026-12-08-open-before-integral_normal_bases.md)；未付量词均保留。
