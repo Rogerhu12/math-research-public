@@ -54,10 +54,12 @@ int execute(){
         if(det.l<=0||Z[0].l<=0||Z[2].l<=0)throw 97;
         I loss=I(1)-I(1)/det;
         I delta[2]={I(0,max(0.,(loss*Z[0]).h)),I(0,max(0.,(loss*Z[2]).h))};
+        std::ofstream checkpoint("world/rigorous-response-integrals.txt",std::ios::app);checkpoint<<std::setprecision(17)<<t;for(I z:Z)checkpoint<<" "<<z.l<<" "<<z.h;checkpoint<<"\n";checkpoint.close();
         I mat[2][2],v[2]={Z[0],Z[2]};
+        auto root_upper=[](I x){return x.h<=0?I(0):root(I(x.h));};
         for(int a=0;a<2;a++)for(int j=0;j<2;j++){
             // row a uses pairing (0,a); ambient B has operator norm one so relative energy derivative <=2.
-            I er=2*(root(delta[0]*v[a])+root(v[0]*delta[a])+root(delta[0]*delta[a]));
+            I er=2*(root_upper(delta[0]*v[a])+root_upper(v[0]*delta[a])+root_upper(delta[0]*delta[a]));
             mat[a][j]=Z[3+3*j+a]+I(-er.h,er.h);
         }
         I den=mat[0][0]*mat[1][1]-mat[0][1]*mat[1][0];
@@ -69,7 +71,7 @@ int execute(){
     }return 0;
 }
 }
-int main(){return marked_energy::execute();}
+int main(){try{return marked_energy::execute();}catch(int e){cerr<<"certified response interval exit "<<e<<endl;return e;}}
 '''
 def prepare(C):
     p=Path('previous');w=E.World(p)
