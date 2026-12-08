@@ -2,6 +2,8 @@
 
 **状态：已证明下列显式假设下的推论；全 BSD 假设在本仓库尚未证明，因此相关增长窗不是无条件结论。** 2026-12-01 来源范围纠正：课题 README 要求未公认来源的所用论证在仓库完整证明；标注“新预印本”不能代替该要求。
 
+**2026-12-08 独立无条件补充：** [固定层属Heegner和与原扭窗口](R1712-fixed-level-genus-Heegner-points-and-unconditional-twist-windows.md)已证明固定$\Sigma$外的Sha实数界$C(E)\#\Sha(E)_{\Sigma'}\operatorname{Reg}E\ll D^{5/6+\epsilon}$，因此对充分大的原标记素给$12/5$窗及同一全局Kummer标量。下述完整Sha公式(BSD1)及依它写出的旧公式仍保留原条件；新补充没有控制固定小素部分。
+
 2026-12-01。保留 R1696–1711 的原四个固定 $d$、独立充分大的 $r,p$、$B_r(G_d)=|Z|^p>1$、实际标记与混合分母号。分别以 $\delta_F,\delta_A$ 表示 $D_F,D_A$ 的有符号平方自由代表，$D_X=|\delta_X|$；本篇 $D_X$ 仅指这个正整数。令
 $$
  E_F=A_d^{(\delta_F)},\qquad E_A=A_d^{(\delta_A)},\qquad
