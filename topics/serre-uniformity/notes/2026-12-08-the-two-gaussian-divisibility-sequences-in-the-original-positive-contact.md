@@ -195,3 +195,23 @@ Here $p\nmid d_p$: rational two-torsion makes $\#E(\mathbf F_p)$ even, while Has
 More generally, at $p$ itself the root-contact disk in (11) has a multiplicity $e$ equal to $1$ or $3$. Put $k=v_p(S)/e$, an integer in that disk. Formula (11) and the formal logarithm give $\operatorname{ord}_{E(\mathbf Z/p^k\mathbf Z)}G\mid m-j$ for the center $j=0,-2,-1,1$ of this disk. If $k>a_p$, this strengthens $n\ge p d_p-3$ to $n\ge p^{k-a_p}d_p-3$ and the same argument gives (15) with that stronger factor. In particular the actual inequality $v_p(S)>3a_p$ suffices even when $a_p\ge2$. Without an order lift divisible by $p$, the argument for the extra factor $(p-2)/3$ does not follow from the original congruences at $p$ alone.
 
 The sufficient size clauses refer only to the primitive-divisor thresholds for the two fixed pairs $(E,H)$ and $(E,G)$ over $\mathbf Q(i)$, and the two discarded residue characteristics. More precisely it suffices that the two ideals $(\gamma_j)$ and the five ideals $(m),(m+2),(m+1),(m-1),(N)$ lie beyond their respective finite exceptional sets (and $|m|>2$). The divisibility assertions and (11) hold without these thresholds whenever the indicated nonzero multiples are defined. For the bounded remaining indices one can evaluate the fixed multiples and the two rational ratios directly. The bounds do not assert that an arbitrary integral generator has only finitely many perfect-power denominators.
+
+
+## The second scalar at the designated prime
+
+Retain the same $q,n,s$ and the first-layer hypotheses used in (15). For the normalized division-polynomial units
+$$
+ U_j=2^{\,1-j^2}\psi_j(G)^4,\qquad
+ T_p=\min_{j=d_p\pm1}v_p(U_j^{p-1}-1)
+$$
+the two values of $U_j$ are $p$-units. Assume now that $a_p\ge2$ and $T_p=1$. The exact second-scalar comparison proves $d_p\mid N-s$ and $p\mid N^2-s^2$, using $k=2$ in its equation (1). Consequently $n\equiv s'$ modulo $p$ for a signed $s'=\pm1,\pm3$, and $n\ge p-3$ for $n>3$. The proof of (15) at its single primitive prime therefore gives, without a rank or sign assumption,
+$$
+                B\ge q\ge \frac{p-2}{3}(p-3)-1.                    \tag{16}
+$$
+In particular every sufficiently large designated $p$ for which $\min(a_p,T_p)=1$ permits neither half if all poles satisfy $q\le(1/3-\epsilon)p^2$, for any $\epsilon>0$. [Division-polynomial comparison, equations (1) and (4)](2026-12-08-a-division-polynomial-unit-at-the-designated-prime-of-an-original-rational-half.md)
+
+The signed congruences $N=s\bmod d_p$ and $N=\pm s\bmod p$ need not use the same sign. In the first sign case $p d_p\mid N-s$ and (15) holds as written. For $p\equiv11\bmod12$ the fixed curve has $d_p\mid p+1$. In the opposite sign case write $N=-s+pk$. Reduction modulo $d_p$ gives $k=-2s\bmod d_p$. Thus either
+$$
+     n\ge p(d_p-6)-3\qquad\hbox{or}\qquad N=-s(2p+1).
+$$
+Let $o$ be the lcm of the multiplicative orders of $U_{d_p-1},U_{d_p+1}$ modulo $p$. The second-scalar equation (4) also gives $o\mid N^2-s^2$. At the displayed exceptional index this is $4s^2p(p+1)$, so $o\mid8s^2$ because $o\mid p-1$. In particular $o\nmid72$ eliminates that index. For these designated primes the lower bound $B\gg p^2\sqrt{\log p}$ follows once again from (15)'s lower bound on $d_p$ and $q\ge(p-2)n/3-1$. The hypotheses and the finite primitive-divisor convention in the preceding section still apply.
