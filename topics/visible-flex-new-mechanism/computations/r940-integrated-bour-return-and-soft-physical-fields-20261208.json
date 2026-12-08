@@ -1,5 +1,5 @@
 {
-  "entry": "affine_periods.py",
+  "entry": "area_coords.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -141,29 +141,24 @@
       "topics/visible-flex-new-mechanism/scripts/r940_assign_one_explicit_periodic_common_tensor_to_the_complete_changed_torus_by_its_full_material_fiber_centers.py",
       "8fa535c40be412b18cbedd9c258afeaa287caf01"
     ],
-    "affine_periods.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_both_physical_harmonic_periods_and_equal_area_of_the_certified_bour_torus_with_global_affinities_and_price_the_complete_material_metric.py",
-      "6738820d81f34b80e28ebdce91293a87f09039f9"
+    "area_coords.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_invert_both_global_orders_of_the_actual_material_area_coordinates_on_the_proved_equal_area_bour_torus_and_measure_all_three_gram_entries.py",
+      "8677061c73ec87b06cb57d4aaa9dc98c575b8d1f"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Use two true torus harmonic period responses and explicit area to move the whole world by affine transformations while testing the full registered tensor",
+  "subject": "Compute both full area-material charts and their single target tensors on the actual equal-area physical family",
   "additional_previous": [
     [
       16165639229,
       "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
-    ],
-    [
-      16167453910,
-      "0590638bc294759fd67dbebf630b530b476ae919b1fa7dafde6aa5bd7344bb34"
     ]
   ],
   "restore_members": [
     "world-time-spline-sites.bin",
-    "registered-chart-spline-sites.bin",
-    "actual-single-quintic-common-metric-controls.bin"
+    "registered-chart-spline-sites.bin"
   ]
 }
