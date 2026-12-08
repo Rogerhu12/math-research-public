@@ -70,3 +70,27 @@ Thus all R1427 centered scalar, normal-vector and trace conditions hold exactly 
 ## Independent root completion
 
 The root independently checked the regular diagonalization, all displayed characteristic bounds, the first-derivative continuation bootstrap, finite propagation, the full horizontal injectivity argument and the boundary-flux proof. It also executed the entire original256/512/1024/2048 cold budget, with156/312/624/1248 time steps and all3 states, without reducing or stopping any level. The last level inspected708401 material/time stations; its extreme-state Gram maximum was2.368037632649589e−8, middle-state maximum5.197393626588109e−10, and retained-core metric difference3.392247815980909e−9. Total execution took82779ms. The code's Cfield is a finite recovered-frame diagnostic; it is not a continuous spatial tube bound or a substitute for the actual closed complement.
+
+
+## A closed continuation must leave the global horizontal pencil
+
+Suppose a connected closed C² material surface admits one exact common metric and a strong-C² continuous family
+$$
+F_z=(U-zX,\ V-z^{-1}Y,\ H_z),\qquad 0<z\in J,
+$$
+where J is a nondegenerate interval and U,V,X,Y are globally defined C² functions independent of z. This entire family is necessarily a family of translations.
+
+Indeed in any local g-orthonormal frame put a=dU−z dX and b=dV−z^(-1)dY. The omitted vertical row gives I−a⊗a−b⊗b=dH_z⊗dH_z, so
+$$
+0=1-|a|^2-|b|^2+|a\wedge b|^2.
+$$
+This Laurent polynomial vanishes on an interval. Its z² and z^(-2) coefficients give
+$$
+|dX\wedge dV|^2=|dX|^2,\qquad
+|dU\wedge dY|^2=|dY|^2.
+$$
+If X were nonconstant, the C² Sard theorem supplies a nonempty regular compact level. A connected component is a closed curve; for either unit tangent T along it the first identity implies |dV(T)|=1. This continuous derivative has a fixed sign, contradicting the zero integral of dV around a closed curve. Thus X is constant; the second identity proves Y constant in the same way.
+
+Remove the resulting two horizontal translations. Now dH_z⊗dH_z is independent of z. At a point where dH is nonzero, continuity on J prevents switching its two possible signs; where it is zero every state's differential is zero. Hence dH_z=dH_z0 everywhere. Connectedness makes H_z−H_z0 a spatial constant, proving the claim.
+
+The same conclusion holds if a global time-dependent rigid registration first puts the family into this form: the original motion is then rigid. The argument does not assume a global orthonormal frame, graph, curvature sign or reach. It does not exclude a closed extension using a different spatial form outside the current patch. Such an extension must genuinely change the outer mechanism.
