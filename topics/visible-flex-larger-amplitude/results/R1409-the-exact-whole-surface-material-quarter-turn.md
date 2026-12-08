@@ -41,3 +41,56 @@ $$ |F(t,q+\pi/2)-RF(t,q)|\le\int_0^t(t-u)b(u)\,du $$
 in the centered frame. Indeed the radial geodesic carries the parallel tangent frame $U=F_t$, $T=F_q/r$. In the physical orthonormal frame $(U,T,N)$ its derivatives are $U'=\ell N$, $T'=mN$, $N'=-\ell U-mT$. Writing the frame matrices as $A_i'=A_i B_i$, one has $\|B_1-B_2\|_{op}=\sqrt{(\ell_1-\ell_2)^2+(m_1-m_2)^2}=|(S_1-S_2)e_1|$. Here the two second forms are expressed in the same abstract ordered pair of parallel tangent directions. If $K>0$ on the circle, its connectedness and continuity give the same definiteness sign everywhere. Its two principal curvatures have absolute values in $[K/C,C]$. The difference of two self-adjoint matrices lying between the same scalar bounds has norm at most the width $C-K/C$ of that interval. At other circles the triangle inequality gives $2C$. Duhamel's formula, with orthogonal propagation on both sides, gives $\|A_1(u)-A_2(u)\|\le\int_0^u b(v)dv$. Integrating the tangent difference from the common pole gives the claim.
 
 In a positive round-metric polar piece $K=k$ the upper bound is $(C-k/C)t^2/2$ irrespective of the actual shape of that piece. Thus with $\operatorname{reach}\ge D/10$ a latitude of this piece can supply $M>D/5$ only if $t>\sqrt{(2D/5)/(10/D-kD/10)}$ when the denominator is positive. If it vanishes, every such pair there agrees under $R$. Separately, at the plane mirror waist all unit meridian tangents point along the same vertical direction. So $M(s)\le M(0)+Cs^2$ with $s$ the arc distance from that waist. These bounds apply to a genuine common radial metric and global curvature budget. They provide conditional search bounds on incomplete computed shapes.
+
+
+## Half-sector motion for other dihedral orders
+
+Replace the two meridian mirror hypotheses by a genuine labeled dihedral action of order n≥3. Put h=π/n. The material reflections q↦−q and q↦2h−q act as the physical vertical mirrors at angles0 and h, and the waist reflection changes the sign of z. Orient the fundamental material sector to the physical sector0≤arg(x+iy)≤h. This is the standard faithful sector correspondence; it must hold for the actual world. Let R_h be the physical rotation through h.
+
+Then the exact ambient quotient of q↦q+h is
+\[
+ M_h=\sup_{s,q}|F(s,q+h)-R_hF(s,q)|.
+\]
+If n is even, the same central-inversion argument gives D=2sup|F−O|. For odd n the quotient identity still holds, but this diameter identity is not asserted.
+
+To prove the quotient, fix P,z and Q,w at q,q+h and take their2n alternating rotated images, followed by the waist-reflected mates. Translation again contributes |a|² to the mean squared residual. For n≥3 the rotation average of a real horizontal block of A∈O(3) is αI+βJ. With complex horizontal coordinates p,q, its averaged target/source correlation is
+\[
+ \tfrac12(q\bar p+e^{2ih}p\bar q)=e^{ih}c,\qquad
+ c=\operatorname{Re}(e^{-ih}q\bar p).
+\]
+The resulting mean squared residual is
+\[
+ |a|^2+|P|^2+|Q|^2+z^2+w^2
+ -2c(\alpha\cos h+\beta\sin h)-2A_{33}zw.
+\]
+Orthogonality gives αcos h+βsin h=tr(R_{−h}A_{xy})/2≤1 and |A33|≤1. Embedding and the actual mirrors keep the paired points in successive sectors: their horizontal angular difference is between0 and2h. Thus c≥cos(h)|P||Q|≥0. The paired heights have the same sign, so zw≥0. The mean squared error is therefore at least
+\[
+ |P|^2+|Q|^2-2c+(z-w)^2.
+\]
+One R_h simultaneously attains this bound at every orbit point. Taking the supremum proves the formula for all rotations, improper orthogonal maps and translations.
+
+In one fundamental sector, pair F(s,q)=(x,y,z) with F(s,h−q)=(x',y',z'). The residual equals
+\[
+ \big[(x-\cos h\,x'-\sin h\,y')^2
+ +(y-\sin h\,x'+\cos h\,y')^2+(z-z')^2\big]^{1/2}.
+\]
+The same position-error and grid-coverage estimates as above apply. For a pure fourfold word use n=4,h=π/4; a mixed twofold word has no automatic fourfold equivariance. The polar Duhamel bound extends to any phase h if the pole tangent is intertwined with R_h by the genuine radial metric, since its frame-difference estimate is independent of the phase.
+
+### Convex horizontal latitudes cannot supply a D4 half-sector macro mark
+
+Let a simple convex planar latitude γ(t), parametrized by arclength, have total length P and γ(t+2L)=e^{2ih}γ(t), where L=P/(2n). Its oriented tangent angle is monotone and turns exactly2h over2L; over any L it therefore turns between0 and2h. Put
+\[
+ a=\int_t^{t+L}T(v)\,dv,\qquad b=\int_t^{t+L}T(v+L)\,dv.
+\]
+Then a+b=(e^{2ih}−1)γ(t), and
+\[
+ \gamma(t+L)-e^{ih}\gamma(t)=\frac{e^{ih}a-b}{1+e^{ih}}.
+\]
+Each paired tangent obeys |e^{ih}T(v)−T(v+L)|≤2sin(h/2), so the entire longitude range satisfies
+\[
+ \sup_t|\gamma(t+L)-e^{ih}\gamma(t)|\le L\tan(h/2)
+ \le\frac{\pi}{2n}\tan\!\frac{\pi}{2n}\operatorname{diam}\gamma.
+\]
+For the last inequality, the variation of a convex curve's projection in a fixed direction is twice its width. Integrating |T·u| over directions gives P=∫₀^πwidth(θ)dθ≤πdiam γ. This also covers non-strict convexity by continuity.
+
+At n=4 this is π(√2−1)diam(γ)/8<.163diam(γ). Thus every horizontal convex latitude of an exact radial-metric D4 body supplies less than.2D under the half-sector phase, including off-axis points. A successful witness at this phase must use a nonplanar or nonconvex latitude. This statement is about the specified half-sector phase; it does not silently exclude other phases or other symmetry classes.
