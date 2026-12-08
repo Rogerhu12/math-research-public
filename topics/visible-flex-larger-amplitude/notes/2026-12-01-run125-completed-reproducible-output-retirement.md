@@ -10,13 +10,15 @@ The [complete scientific conclusion](2026-11-29-run125-two-height-spheres-offici
 
 ## Exact complete report recovery
 
-The complete [manifest](2026-12-01-run125-completed-reproducible-output-manifest.json) remains at its original path:25556B,Git204ebb943dc1a617bebf46fe2a62963ef1be521f,SHA25605f3766d16aebc8e14e034cc51abd8e8b1aa976c2b3cbb0af5397f67cf092a80. The unchanged [reader](../scripts/restore_run125_completed_output.py),Git00353b0ad346b48e986bb54689f0df34ca353dce,checks its whole hash and the fixed output path,size,whole SHA256 and Git before exclusive creation.
+The complete [manifest at fixed history](https://github.com/Rogerhu12/math-research-public/blob/b91fc6b536ff421577217f1856540aa4e0818442/topics/visible-flex-larger-amplitude/notes/2026-12-01-run125-completed-reproducible-output-manifest.json) remains recoverable as one whole file:25556B,Git204ebb943dc1a617bebf46fe2a62963ef1be521f,SHA25605f3766d16aebc8e14e034cc51abd8e8b1aa976c2b3cbb0af5397f67cf092a80. The unchanged [reader](../scripts/restore_run125_completed_output.py),Git00353b0ad346b48e986bb54689f0df34ca353dce,checks its whole hash and the fixed output path,size,whole SHA256 and Git before exclusive creation.
 
 ```sh
+git fetch --filter=blob:none --depth=1 origin b91fc6b536ff421577217f1856540aa4e0818442
+git show b91fc6b536ff421577217f1856540aa4e0818442:topics/visible-flex-larger-amplitude/notes/2026-12-01-run125-completed-reproducible-output-manifest.json > /tmp/run125-complete-manifest.json
 git fetch --filter=blob:none --depth=1 origin 013156c5a23dcee89d93f39dac0c38ac3518b587
-python topics/visible-flex-larger-amplitude/scripts/restore_run125_completed_output.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-run125-completed-reproducible-output-manifest.json --repo . --index 0 --variant original --output /tmp/run125-whole-original-0.json
+python topics/visible-flex-larger-amplitude/scripts/restore_run125_completed_output.py --manifest /tmp/run125-complete-manifest.json --repo . --index 0 --variant original --output /tmp/run125-whole-original-0.json
 ```
 
 Indices0/1/2 are balanced-disk/flux-gate/normal-budget. For later whole representations fetchcc77f5f74a93e78ab4dc022bc3a2e83f2cae9ffd,use --variant current and a new output. Exact original/current contents remain independently bound; recovery needs no scientific rerun,fragment reconstruction or expiring artifact.
 
-This replacement shortens only the administrative navigation. The complete manifest itself remains in the current tree; no scientific output or input is removed or counted. Earlier retirement savings are not counted again. Any new scientific reproduction follows the complete original fixed-source commands,parameters,environment and full budgets and records its own actual identities.
+This replacement shortens only administrative navigation and retires the ended 25556-byte administrative manifest copy from the current tree after reading its complete source, input, parameter, budget, terminal and consumer sections and its unchanged reader. Whole fixed historical bytes and exact reader remain independently recoverable; no scientific output or input is removed or counted. Earlier retirement savings are not counted again. Any new scientific reproduction follows the complete original fixed-source commands,parameters,environment and full budgets and records its own actual identities.
