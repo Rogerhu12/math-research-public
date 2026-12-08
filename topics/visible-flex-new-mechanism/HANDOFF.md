@@ -38,7 +38,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## C exact jet extension
 
-[原有理环面](results/R940-an-all-time-area-envelope-on-the-certified-rational-torus-tests-a-genuine-equal-area-physical-family-with-both-marked-displacements.md)全时reach≥.94819989226、同刻双宏已严过，任配准仍需≥1005.730ppm。[真实修复与新固定指标](results/R940-a-repaired-torus-clears-its-two-real-focal-contacts-and-a-separate-prescribed-area-target-passes-its-whole-curvature-and-gauss-budgets.md)：8+2+4旧物在$t=1/16$缺焦，新实体$9.4790584≤D₀≤9.4835$、该两主焦>.950804，同刻材幅≥2.878919047、像幅≥1.294344991。全域其余焦/双足待核。独立A5同面积新固定g全域639135叶0余，$|K|<1.084989$、正负曲率积分均>14.1181；44真物理+材料步在57时将相对峰.170111→.156400，但初D9.504788与焦.948700实测越门，保真方向修形。共同g仍欠。
+[新修复闭环面](results/R940-a-complete-repaired-initial-torus-has-a-strict-rolling-tube-and-its-least-continuous-time-similarity-preserves-both-terminal-displacements.md)已严证 $9.4790584≤D₀≤9.4835$、全初 reach≥.94835（107733焦节点、4829058双足节点全清）。规定 $s(t)=\max(1,.94835/\mathrm{reach}(F_t))$ 后，同一明确新族全时厚度及末材幅≥2.878919047、像幅≥1.294344991均过；其真实 $s(t)^2G_t$ 待共同g。原物101结点的506次相时搜索最小焦.948574，仅数值。独立[处方面积固定g](results/R940-a-repaired-torus-clears-its-two-real-focal-contacts-and-a-separate-prescribed-area-target-passes-its-whole-curvature-and-gauss-budgets.md)全域曲率已证，44真实物理和材料步后，另一次105时几何修复数值 D₀=9.490104、焦.949451、远足.950975、材幅2.875452，相对谱峰回升至.186821；从此场继续受限三Gram。
 
 ## D cap　Bour 闭环的全局共同度量
 
