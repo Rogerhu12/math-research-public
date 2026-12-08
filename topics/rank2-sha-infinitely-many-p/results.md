@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1354（两条原高斯椭圆单位族的固定二次 Brauer 目标与整数指数）**。真正有界射线系的两条原单位族在杯积中消去全部变动特征，得到固定二次特征的 Brauer 类；有限权值处两局部坐标均非零。整数主猜想和秩零行的剩余控制给另一局部坐标的精确单位指数；若通常主部无限，原高秩单位至少被 p³ 整除。仍需无穷素数上的指数上界。[完整证明](results/R1354-a-fixed-real-quadratic-brauer-target-for-the-two-gaussian-elliptic-unit-families.md)。
+
 - **R1353（其余两条高斯原分支的偶环面比与三层普通提升）**。对同一秩零新形式逐处核对 genus 参考与原环面测试，统一正规化和反演平移，证明原反循环 Rankin 标量为单位乘一个中心为零的偶函数的平方，至少四阶消失。两处实际普通调节子遂给原首导数的三层普通提升；没有证明首导数非零或无穷素数结论。[完整证明](results/R1353-the-even-genus-toric-period-and-three-ordinary-orders-on-the-two-remaining-gaussian-branches.md)。
 
 - **R1352（四阶环面商的原旧测试中两个 CM 域的共同来源）**。在完整左右旧角色投影、非单位剩余层和固定 Hecke 投影之后，每个有贡献的第二单变量分量仍有同一个 Q(√−2) 自扭。精确两变量诱导恒等式保留原测试；固定七处的奇阶系数只区分两方向，尚未证明原完整二阶或三阶矩非零。[完整证明](results/R1352-both-cm-fields-in-the-actual-old-test-for-the-fourth-order-toric-quotient.md)。

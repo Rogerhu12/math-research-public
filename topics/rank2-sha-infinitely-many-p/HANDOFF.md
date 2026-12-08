@@ -39,3 +39,9 @@
 对同一秩零新形式逐处核对 genus 参考与原环面测试，统一正规化和反演平移，证明原反循环 Rankin 标量为单位乘一个中心为零的偶函数的平方，至少四阶消失。两处实际普通调节子遂给原首导数的三层普通提升；没有证明首导数非零或无穷素数结论。[完整证明](results/R1353-the-even-genus-toric-period-and-three-ordinary-orders-on-the-two-remaining-gaussian-branches.md)。
 
 实际同步：2026-12-08 04:01:13 UTC，Actions run 47983238198 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5080af9c9776c1246256cbc36b2a39550445023c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1354：两条原高斯椭圆单位族的固定二次 Brauer 目标与整数指数
+
+真正有界射线系的两条原单位族在杯积中消去全部变动特征，得到固定二次特征的 Brauer 类；有限权值处两局部坐标均非零。整数主猜想和秩零行的剩余控制给另一局部坐标的精确单位指数；若通常主部无限，原高秩单位至少被 p³ 整除。仍需无穷素数上的指数上界。[完整证明](results/R1354-a-fixed-real-quadratic-brauer-target-for-the-two-gaussian-elliptic-unit-families.md)。
+
+实际同步：2026-12-08 04:08:26 UTC，Actions run 47984201154 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d29dfdd60d27b39b1ec77b8e238577680081aed6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
