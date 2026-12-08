@@ -35,7 +35,7 @@ class Scene:
                 if len(chosen)>=14:break
             if len(chosen)>=14:break
         self.sites=pool[chosen]
-        self.coefficient=np.zeros((mat.NT,len(chosen),4))
+        self.coefficient=np.zeros((mat.NT,len(chosen),5))
     @lru_cache(240)
     def anchors(self,h):
         W=self.parent.six(h,self.sites);r=patch.radii(W[:,0]);S=patch.frame(W)[2]
@@ -48,7 +48,7 @@ class Scene:
         return self.field(h,self.coefficient).apply(self.parent.six(h,x))
     def all_time_lipschitz(self,c):
         E=c[:,:,[0,1,1,2]].reshape(c.shape[:2]+(2,2))
-        e=float(np.linalg.norm(E,ord=2,axis=(2,3)).max())
+        e=float((np.linalg.norm(E,ord=2,axis=(2,3))+abs(c[:,:,4])).max())
         b=float(abs(c[:,:,0]+c[:,:,2]+c[:,:,3]).max())
         return 1.25*max(e,b)+2*e+e*e+b
 
@@ -72,7 +72,7 @@ class Samples:
         h=self.hs[i];field=self.scene.field(h,c);W=self.src[i][ids];_,_,f=self.scene.anchors(float(h))
         out=[];control=mat.at(c,h)
         for j in range(len(control)):
-            for k in range(4):
+            for k in range(control.shape[1]):
                 dz=np.zeros_like(control);dz[j,k]=f[j]
                 out.append(field.apply(W,dz))
         return np.stack(out,axis=1)
@@ -101,7 +101,7 @@ def tensor_direction(W,dW):
 
 class Cones:
     def __init__(self,scene):
-        self.scene=scene;self.k=len(scene.sites)*4
+        self.scene=scene;self.k=len(scene.sites)*scene.coefficient.shape[-1]
         self.first=mat.NT*self.k;self.target=self.first+3*mat.SITES
         self.diameter=self.target+3;self.epi=self.diameter+1;self.n=self.epi+1
         self.sc=.035
@@ -222,8 +222,36 @@ class Cones:
             self.cones+[clarabel.NonnegativeConeT(2*self.n)],cfg).solve()
         if str(out.status) not in ('Solved','AlmostSolved'):return None,dict(status=str(out.status))
         z=np.array(out.x)
-        return (z[:self.first].reshape(mat.NT,-1,4)*self.sc,z[self.first:self.target].reshape(mat.NX,mat.NY,3)*mat.DH,z[self.target:self.diameter]*.002),dict(
+        return (z[:self.first].reshape(mat.NT,-1,self.scene.coefficient.shape[-1])*self.sc,z[self.first:self.target].reshape(mat.NX,mat.NY,3)*mat.DH,z[self.target:self.diameter]*.002),dict(
             status=str(out.status),predicted=float(z[-1]),constraints=len(b),iterations=out.iterations)
+
+def fit_center_grams(scene,q):
+    inv=search.frame(scene.raw,scene.sites);fr=np.linalg.inv(inv)
+    target=fr@(np.eye(2)+mat.symmetric(mat.Basis(scene.sites).field(q)[0]))@fr.swapaxes(1,2)
+    controls=[];exact=[]
+    for h in mat.TIME:
+        W,r,f=scene.anchors(float(h));n,U,S=patch.frame(W)
+        alpha=np.linalg.inv(W[:,1:3]@U)
+        M=alpha@target@alpha.swapaxes(1,2);d=np.sqrt(np.linalg.det(M))
+        K=(M+d[:,None,None]*np.eye(2))/np.sqrt(np.trace(M,axis1=1,axis2=2)+2*d)[:,None,None]
+        E=K-np.eye(2);candidate=[]
+        for i in range(len(r)):
+            best=None
+            for w in np.linspace(-.12,.12,17):
+                R=np.array([[np.cos(w),-np.sin(w)],[np.sin(w),np.cos(w)]])
+                A=R@K[i];z=A.T@S[i]@A-S[i]
+                beta=r[i]**2*np.sum(z*S[i])/(.12+r[i]**2*np.sum(S[i]**2))
+                value=np.sum((A-np.eye(2))**2)+.12*beta*beta+r[i]**2*np.sum((z-beta*S[i])**2)
+                ctrl=np.array([E[i,0,0],E[i,0,1],E[i,1,1],beta-np.trace(E[i]),w])
+                if best is None or value<best[0]:best=(value,ctrl)
+            candidate.append(best[1])
+        true=np.array(candidate)
+        out=patch.ContactMap(W,true,r).apply(W)
+        exact.append(float(np.max(abs(out[:,1:3]@out[:,1:3].swapaxes(1,2)-target))))
+        controls.append(true/f[:,None])
+    controls=np.array(controls)
+    while scene.all_time_lipschitz(controls)>.75:controls*=.8
+    return controls,max(exact)
 
 def blank():
     return np.zeros((mat.NT,mat.NX,mat.NY,2))
@@ -238,7 +266,7 @@ def stats(w):
 
 def fd(scene,ge):
     j=len(ge.hs)//2;h=float(ge.hs[j]);Y=ge.src[j];X,r,f=scene.anchors(h)
-    rng=np.random.default_rng(172911);a=rng.normal(size=(len(r),4))*.011*f[:,None]
+    rng=np.random.default_rng(172911);a=rng.normal(size=(len(r),5))*.011*f[:,None]
     da=rng.normal(size=a.shape)*.012*f[:,None]
     m=patch.ContactMap(X,a,r);z=m.apply(Y,da);checks=[]
     for d in (.002,.0006,.0002):
@@ -270,6 +298,25 @@ def main():
     contacts=np.unique(np.vstack((scene.extrema,zz)),axis=0)
     first_peak=max(float(base_score.max()),float(vv.max()));peak=first_peak
     initial_mark=mat.mark(scene,blank())[0];history=[];logs=[]
+    controls,center_fit_error=fit_center_grams(scene,q);seed_trials=[]
+    for scale in (1.,.52,.25,.115,.052,.021):
+        ac=scale*controls;scene.coefficient=ac
+        gg=act.geo(heldgeo.six(ac));dd,ss=periodic_measure(heldmeas,ac,93,47,shift)
+        den_s=dd.price(mat.TIME,ss,12,40)
+        mm=mat.mark(scene,blank())[0]
+        rough=float(held.tensor(ac,q).max())
+        seed_trials.append(dict(scale=scale,held_log=rough,geometry=gg,density=den_s,mark=mm))
+        if (rough>=peak-1e-6 or parent.gap(gg)<min(.0007,parent.gap(geo)-.00002) or
+                mm<.3*gg['diameters'][0] or gg['diameters'][1]<=gg['diameters'][0] or
+                np.any(np.ptp([stats(p) for p in dd.P],axis=0)>keep_area+6e-5) or
+                den_s['value']>den['value']+3e-6 or den_s['peak_true_mesh_log_range']>den['peak_true_mesh_log_range']+.00012):continue
+        f=fine.tensor(ac,q);zz,vals,_=search.refine(scene.raw,scene,blank(),q,search.peaks(fine,f,18))
+        costs=max(rough,float(f.max()),float(vals.max()),float(search.scattered(scene.raw,scene,blank(),q,contacts).max()))
+        if costs<peak-1e-6:
+            a,geo,den,shift,peak=ac,gg,den_s,ss,costs
+            contacts=np.unique(np.vstack((contacts,zz)),axis=0)
+            history.append(np.r_[a.ravel(),q.ravel()]);seed_trials[-1]['accepted_actual_peak']=peak;break
+    scene.coefficient=a
     print('INITIAL',k,first_peak,geo,den,numerical,check,flush=True)
     for iteration in range(5):
         if iteration and time.monotonic()-start>5500:break
@@ -328,7 +375,7 @@ def main():
     for h in hh:
         W,r,f=scene.anchors(float(h));cc.append(patch.inspect_centers(W,mat.at(a,h)*f[:,None]))
     final_mark,pair=mat.mark(scene,blank())
-    result=dict(centers=k,nonzero_validation=numerical,six_direction_fd=check,initial_peak=first_peak,
+    result=dict(centers=k,exact_target_fit_error_at_anchors=center_fit_error,price_of_analytic_anchor_target=seed_trials,nonzero_validation=numerical,six_direction_fd=check,initial_peak=first_peak,
         selected_peak=peak,held81_peak=float(fine.tensor(a,q).max()),initial_held_geometry=old,final_held_geometry=geo,
         independent_65_geometry=ag,independent_65_margin=parent.gap(ag),initial_positive_density=den0,final_positive_density=den,
         independent_four_bandwidths=density,period_area_spans=np.ptp([stats(p) for p in mu.P],axis=0).tolist(),

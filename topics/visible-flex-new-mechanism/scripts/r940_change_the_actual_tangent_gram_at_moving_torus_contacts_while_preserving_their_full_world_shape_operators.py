@@ -24,17 +24,24 @@ def parameters(W,e,delta=None):
     n,U,S=frame(W)
     E=e[:,[0,1,1,2]].reshape(-1,2,2)
     beta=np.trace(E,axis1=1,axis2=2)+e[:,3]
-    A=np.eye(2)+E
+    angle=e[:,4] if e.shape[1]==5 else np.zeros(len(e))
+    co,si=np.cos(angle),np.sin(angle)
+    R=np.stack((co,-si,si,co),axis=1).reshape(-1,2,2)
+    A=R@(np.eye(2)+E)
     if np.linalg.det(A).min()<=0:raise ValueError('center tangent transform reversed')
     if delta is None:
         Q=A.swapaxes(1,2)@S@A-(1+beta)[:,None,None]*S
+        tangent=A-np.eye(2)
     else:
         Z=delta[:,[0,1,1,2]].reshape(-1,2,2)
         db=np.trace(Z,axis1=1,axis2=2)+delta[:,3]
-        k=Z.swapaxes(1,2)@S@A
+        dangle=delta[:,4] if delta.shape[1]==5 else np.zeros(len(e))
+        J=np.array([[0.,-1.],[1.,0.]])
+        tangent=R@Z+dangle[:,None,None]*(J@A)
+        k=tangent.swapaxes(1,2)@S@A
         Q=k+k.swapaxes(1,2)-db[:,None,None]*S
-        E=Z;beta=db
-    L=U@E@U.swapaxes(1,2)+beta[:,None,None]*(n[:,:,None]*n[:,None,:])
+        beta=db
+    L=U@tangent@U.swapaxes(1,2)+beta[:,None,None]*(n[:,:,None]*n[:,None,:])
     return n,L,U@Q@U.swapaxes(1,2),S
 
 class ContactMap:
