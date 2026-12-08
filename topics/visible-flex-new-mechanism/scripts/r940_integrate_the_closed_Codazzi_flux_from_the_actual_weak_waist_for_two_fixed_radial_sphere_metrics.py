@@ -19,7 +19,7 @@ class Frozen:
             self.c=list(map(exact_double,z['coeff']))
         self.R=(arb.pi()-arb(31)/1500-arb(3)/25*(1+arb(1)/300)+arb(31)/5+arb(6)/25)/arb.pi()
         self.a=arb(144)/10000*self.R*self.R*5
-        self.k=list(map(exact,self.knots));self.c[-3:]=CurvatureMetric.last(self.R,self.k,lambda x:x.log())
+        self.k=list(map(exact,self.knots));self.c[-3:]=CurvatureMetric.last(self.R,self.k,lambda x:arb(x).log())
         self.p=diff_controls(self.c,self.k,3);self.pp=diff_controls(self.p,self.k[1:-1],2)
         self.sigma=1/self.R;self.radius=9.359577924193305/10.
     def fields(self,a,b):
@@ -47,7 +47,7 @@ class Cartesian:
         h,K=z.directed(a,b,self.variant)
         if -exact(a).log()/(2*sig)<=exact(z.extension):return h,-1/s,K
         rp=de_boor(z.pieces[1],s,mid)
-        if -exact(b).log()/(2*sig)>=exact(z.extension+0) + exact(z.transition):return h,rp,K
+        if -exact(b).log()/(2*sig)>=exact(z.extension)+exact(z.transition):return h,rp,K
         rho=de_boor(z.pieces[0],s,mid)
         u=(-s.log()/(2*sig)-exact(z.extension))/exact(z.transition)
         v=interval(Fraction(max(0.,low(u))),Fraction(min(1.,high(u))))
@@ -91,8 +91,9 @@ def screen(obj,resolution,cut=Fraction(1,1024)):
 def main():
     cp,root,out=map(Path,sys.argv[1:4]);out.mkdir(exist_ok=True);cfg=json.loads(cp.read_text());ctx.prec=180
     rows=[]
-    for obj in [Frozen(root/str(cfg['green_archive'])),*(
-            Cartesian(root/str(cfg['root_archive']),v) for v in ['exact_two_pi_over_saved_period','actual_binary_runtime'])]:
+    objects=(Cartesian(root/str(cfg['root_archive']),'exact_two_pi_over_saved_period'),
+             Cartesian(root/str(cfg['root_archive']),'actual_binary_runtime'),Frozen(root/str(cfg['green_archive'])))
+    for obj in objects:
         for n in (4096,32768):
             rec=screen(obj,n);rows.append(rec)
             print('ACTUAL_DIRECTED_GLOBAL_CODAZZI_ARC_WINDOW',json.dumps(rec),flush=True)
