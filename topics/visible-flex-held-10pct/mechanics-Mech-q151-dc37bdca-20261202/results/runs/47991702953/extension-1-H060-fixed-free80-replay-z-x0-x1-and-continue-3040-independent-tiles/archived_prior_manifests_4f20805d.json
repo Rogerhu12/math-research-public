@@ -1,0 +1,8 @@
+{
+  "source_commit": "35f55104a629717144eaa2ba7e91ff5a75e7cc89",
+  "retained_current_manifest": "results/runs/47991702953/extension-1-H060-fixed-free80-replay-z-x0-x1-and-continue-3040-independent-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2632,
+  "tracked_directory_before_bytes": 198869300,
+  "registry_sha256": "b5cb13b9b212eeda797fa5d5f55bb27479e0fa7fb24909677d449e763e21c81f"
+}
