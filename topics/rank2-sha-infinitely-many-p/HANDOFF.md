@@ -31,3 +31,5 @@ D×D的完整四项源d6ba5e48963ab861a27416736815097b1eeea5d9（f12182642eb35a5
 R1413 run40=48078233002/job147518878001完整回执已实读，正式提交21a63fdf9703f6442aae48540d7caf828dc463c3（blob83b6aac7357a39eed28de690dd8708cc996b9550）；最后实际pull为14:10:22 UTC读7b36b0a1d721d8fe66f4dca7a7f51c2ce6579f07，两README均无差。14:13核私有QUEUE，本课题仍为本会话/2026-12-07进行中（QUEUE blob cdd94fb8f097efa23c25f54672f499b1ea2d4de5）。14:18原生终端重试仍502。
 
 在研：原wild theta商的同一K域下降、共轭与角色逆的真实关系及全部非p分母；共同坏素假设下固定两/三行Casoratian在研究素位的最早可非零项；双D三对非零质量高阶的完整相消。只记录已经完整核验的结论，域下降与分母稿审读完成后再登记。
+
+实际同步：2026-12-08 14:21:11 UTC，Actions run 48080353810 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1ed101d626331ab04ff0517f79360a3ed8c06c9e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
