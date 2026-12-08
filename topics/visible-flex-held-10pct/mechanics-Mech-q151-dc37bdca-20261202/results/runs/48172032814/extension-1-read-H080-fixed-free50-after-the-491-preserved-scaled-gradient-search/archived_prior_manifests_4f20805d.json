@@ -1,0 +1,8 @@
+{
+  "source_commit": "06d71c6ec907178c896ab817a39cc74de488ed67",
+  "retained_current_manifest": "results/runs/48172032814/extension-1-read-H080-fixed-free50-after-the-491-preserved-scaled-gradient-search/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2286,
+  "tracked_directory_before_bytes": 198654154,
+  "registry_sha256": "743c2494e25ab02fc4212ed68229cfa3628a4d409e5040673af35eb64ade1850"
+}
