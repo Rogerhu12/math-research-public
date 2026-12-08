@@ -101,3 +101,99 @@ There is an exact check on the order-zero term. Put \(g=[z^{3e}]G=-\Delta(e)/(e!
        T_1(0)=(3e)_{\underline{p+5}}\,g/p.                           \tag{6}
 \]
 Both multipliers have valuation one: the first range contains \(3p\) and the second contains \(2p,3p\) before its single division. In particular the order-zero term uses the same physical higher determinant. Controlling it alone yields no upper bound. The \(d\) and \(2d\) coefficients in (5) retain their integral corrections from the full isogeny weight and the two translated Hermite rows; their noncancellation at infinitude of study primes remains open.
+
+## Supplement. The Eisenstein contribution on the original curve and the cancellation of the two higher isogeny coefficients
+
+Keep the curve, finite markings and the progression \(p\equiv5\bmod12\) of [the two actual isotropic derivatives on the isogeny sphere, (1)–(6)](2026-12-08-the-two-original-isotropic-derivatives-and-three-integral-coefficients-on-the-first-isogeny-sphere.md). Assume \(p\) is sufficiently large, in particular \(p>11\). Put \(k=p-1,\ e=p+1,\ M=p^2-1,\ d=e/3\). We give the Eisenstein multiplier in that construction by a Laurent series on the *original* \(E_1\); we also determine which coefficients of the original section actually survive both digits of the trace. The apparent new coefficients at large degree cancel. This calculation explains why nonvanishing of just one such term does not settle the original determinant.
+
+### The universal weight from a single pole
+
+In the fixed Néron uniformization \(\Lambda=\Omega\mathcal O_K\) the quotient subgroup changes the lattice to its superlattice with cosets \(Q+\Lambda,\ Q\in D\). For an even \(k>2\) the weight-\(k\) normalized Eisenstein form in that differential is \(-k!/B_k\) times the absolutely convergent sum of the inverse \(k\)-th powers of the nonzero lattice elements. Indeed the usual normalization divides by \(2\zeta(k)\), and the Néron modular frame contributes \((2\pi i)^k\). The sign follows from \((2\pi i)^k/(2\zeta(k))=-k!/B_k\). For \(Q\ne O\), differentiating the Weierstrass series for \(x=\wp\) gives that coset sum as \(\mathcal D^{k-2}x(Q)/(k-1)!\). The \(O\)-coset contributes zero since \(\Lambda\) has the sixth-root symmetry and \(6\nmid k\). Thus exactly in characteristic zero,
+\[
+              a_D=-\frac{k}{B_k}\sum_{Q\in D\setminus O}\mathcal D^{k-2}x(Q).
+                                                                    \tag{1}
+\]
+The formula uses the pullback differential in the definition of \(a_D\) and so includes the isogeny factor. The identities for the underlying series are [DLMF 23.2.4](https://dlmf.nist.gov/23.2.E4) and [25.6.2](https://dlmf.nist.gov/25.6.E2).
+
+We take a strict Honda parameter \(Y\) on the original Néron formal group such that \([-p]Y=Y^{p^2}-pY\). To see existence directly, in a rational good parameter the reduction of \([-p]\) is the square of absolute Frobenius on this \(a_p=0\) curve, so its series \(g(t)\in\mathbf Z_p[[t]]\) reduces to \(t^{p^2}\) and has derivative \(-p\). Solve \(Y(g(t))=Y(t)^{p^2}-pY(t)\) successively from \(Y=t+\cdots\). At degree \(n>1\) the linear coefficient is \((-p)^n+p\), of valuation one, and the known error is divisible by \(p\) since the lower polynomial has rational \(p\)-integral coefficients. This gives the strict integral solution and inverse. For each \(v\in\mu_M\) the transferred endomorphism commuting with this series and of derivative \(v\) is uniquely \(vY\), by the same degree-wise uniqueness in characteristic zero. In particular \(Y(P)^M=p\) exactly for a primitive \(P\in E[p]\).
+
+Let \(\gamma\) be the Teichmüller lift in \(\mu_M\) of \(\kappa^{-1}\bmod p\) from the previous paper. For all \(P\in[\kappa]D\), \([\gamma]P=[\kappa^{-1}]P\) because their difference belongs to \(p\mathcal O_{K,p}\). This replacement is made on the *division points*, before choosing a formal interpolation for the rational function in (1). It does not assert that the endomorphisms have identical germs. Define the integral series
+\[
+ E(X)=-\frac{k^2}{pB_k}
+       \sum_{m\ge0} [Y^{(3m-1)k}]
+             \big((\mathcal D^{k-2}x)([\gamma]Y)\big)\,X^m.          \tag{2}
+\]
+The Laurent series before extraction is integral with pole order \(k\) and leading coefficient \((k-1)!\gamma^{-k}\), since \(x=Y^{-2}+\cdots\). Also \(pB_k\equiv-1\bmod p\) by von Staudt–Clausen. Averaging over the \(k\) generators of the marked line in (1) selects exponents divisible by \(k\); the sixth-root character of \(\mathcal D^{k-2}x\) further selects the displayed residue class. With \(x_D=Y(P)^k,\ X_D=x_D^3\) this gives exactly \(a_D=p x_D^{-1}E(X_D)\). Thus the polynomial \(E_*\) in (3) of the preceding note can be replaced throughout its trace by the power series \(E\) of (2). The coefficients of the polynomial and of the series are not asserted to agree prior to reduction by \(X^d-p\). In particular
+\[
+ b=E(0)=-\frac{k^2(k-1)!}{pB_k}\gamma^{-k}
+      \equiv\kappa^k\bmod p.                                         \tag{3}
+\]
+All traces may now be taken with \(X_D^d=p\).
+
+The second old angular projection can, if desired, be taken exactly in the completed field. Namely in the formulas replace the finite projected graph by
+\[
+       G(Y)=\frac1e\sum_{\rho\in\mu_e}
+                       s_A(iz(Y))s_B(\rho z(Y)).                    \tag{4}
+\]
+In this expression only the integral *paired* germs are evaluated away from zero. To verify its use in the two-digit geometric formula, approximate each \(\rho^{-1}\) \(p\)-adically by rational norm-one \(\xi\in K^\times\) of prime-to-\(p\) denominator, using the rational parametrization of the norm-one conic (and the point at infinity). In each finite set take the original normalized slashes \(g_\xi\) with coefficient \(1/e\). Each intermediate Gaussian wave still admits the integral binomial cubic and the two-digit isogeny formula: its proof at units, its spherical \(p\)-component and the global integrality of its holomorphic prime-to-\(p\) translates did not use the Lagrange moment identities. The old-level fields used at a finite stage are unramified at \(p\) after the indicated good exclusions. At zero the Gaussian top weight depends on finitely many covariant derivatives, which converge to the projection onto the orders divisible by \(e\). In computing its degree \(3e\) only the orders \(e,2e\) of the second row contribute, by the two zero masses. At every \(p\)-division label the derivatives of the paired germ converge by the integral multiplication-function proof of (2) of the preceding note: the true \(p^2\)-marked translates are fixed once the approximation is sufficiently precise, and their jets are polynomial in the convergent direction. Equivalently the integral paired germs converge coefficientwise, and their values and differentiated values converge uniformly on a closed subdisc containing this finite sphere. These limits are at fixed \(p\) in a complete valued field; the congruences modulo \(p^2\) are closed. The limit therefore gives the original divided determinant with (4), including its higher angular coefficients. Formula (4) removes auxiliary growing tame levels from the final local input. The subsequent calculation applies both to it and to the earlier three-cluster projection.
+
+### Coefficients before the two traces
+
+Write \(T_0,T_1\) for (4) of the previous note in parameter \(Y\). Let
+\[
+  W=\alpha^{-1} L_1/L_0=(\varpi\kappa/(2c))^k,\qquad
+  P(X)=3W E(X)^2 T_1(X)-2E(X)^3 T_0(X).                             \tag{5}
+\]
+Here \(\kappa^2=4c k_0^2/u\) follows from the explicit period in (1) of that note. Since \(\varpi/(2c)\) is a rational \(p\)-adic unit at the selected Gaussian embedding, \(W\equiv b\bmod p\) and \(\alpha^{-3}L_3/L_0=W^3\). If \(g=[Y^{3e}]G=-\Delta(e)/(e!(2e)!)\), the exact CM value is \(F_3(\omega)=L_0W^3 (3e)!g/p^3\). The two-digit trace becomes
+\[
+  pW^3(3e)!g/p^3\equiv ek\{P(0)+p[X^d]P+p^2[X^{2d}]P\}
+                        \pmod {p^3}.                                 \tag{6}
+\]
+First, \([X^d]P\in p\mathcal O\). Indeed, from the falling factorials of the preceding note, \(T_0(0)/p\equiv T_1(0)/p\equiv36g\bmod p\). Explicitly the three residues
+\[
+  (3e)!/p^3,\quad (3e)_{\underline6}/p,\quad
+                     (3e)_{\underline{p+5}}/p^2
+                  \quad\text{are}\quad -36,\ 36,\ 36 .
+\]
+For the first split the three full factorial blocks by Wilson; for the third divide also by \((2p-2)!/p\equiv-1\). Thus \(ekP(0)/p\equiv-36W^3g\bmod p\), in agreement with the left side after division by \(p\).
+
+We now show the stronger facts that
+\[
+ [X^{2d}]P\in p\mathcal O,\qquad
+ [X^d]P\bmod p^2\text{ depends only on }g
+       \text{ among the coefficients of }G.                         \tag{7}
+\]
+The second statement includes the coefficient \( [Y^{M+3e}]G\), which might have been expected to survive the first trace. Both parts retain the Eisenstein coefficients and their ordinary first corrections.
+
+Here are details of the required finite Honda differential calculation. With \(z'(Y)=h(Y)\) the invariant differential has integral coefficients, constant one, and further exponents divisible by \(M\). Differentiation of the formal logarithm identity yields
+\[
+ h(Y)=(1-pY^M)h(Y^{p^2}-pY).
+\]
+In degrees \(<3M\), the second factor is one modulo \(p^3\): a possible nonconstant term is a multiple of \(Y^{aM}(Y^M-p)^{aM}\) for \(a\ge1\), and the relevant binomial powers have index at most two. Consequently \(\mathcal D=h^{-1}\partial_Y\equiv(1+pY^M)\partial_Y\bmod p^2\) on this truncation. All the extra degrees required by the derivatives below, including the initial Laurent pole of \(x\), stay below \(3M\). For integral series,
+\[
+          \mathcal D^{p+5}/p\equiv
+                \partial_Y^{p+5}/p-Y^{p k}\partial_Y^6
+                       \pmod p                                     \tag{8}
+\]
+in the required range. In fact the first-order term in \(\mathcal D^p\) modulo \(p^2\), after division by \(p\), is
+\(\sum_{j=0}^{p-1}\partial_Y^j (Y^M\partial_Y)\partial_Y^{p-1-j}\) modulo \(p\). In characteristic \(p\) this is the iterated commutator \({\rm ad}(\partial_Y)^{p-1}(Y^M\partial_Y)=(\partial_Y^{p-1}Y^M)\partial_Y=-Y^{pk}\partial_Y\). Multiplying by \(\mathcal D^5\) now reduces to \(\partial_Y^5\), which commutes with \(Y^{pk}\bmod p\). The divided ordinary derivative is integral termwise.
+
+For \(0\le m\le2d\), (2) and ordinary differentiation modulo \(p\) imply
+\[
+           [X^m]E\equiv0\bmod p\quad
+                    \text{unless }m=0,\ d,\ 2d-1.                  \tag{9}
+\]
+Indeed the Laurent input degree for \(\partial_Y^{p-3}\) is \((3m-1)k+p-3\equiv-2-3m\bmod p\). Its falling factorial of length \(p-3\) can survive only in residue degrees \(-3,-2,-1\). Hence \(3m\equiv1,0,-1\bmod p\). The indicated list follows from \(3d=p+1\). Composition by \(\gamma\) only multiplies the extracted coefficient by the corresponding Teichmüller power.
+
+The ordinary derivative part of both coefficients \(T_{0,m},T_{1,m}\) reads the *same* degree \(n_m=3mk+3e\) of \(G\), with the respective multipliers
+\((n_m)_{\underline6},(n_m)_{\underline{p+5}}/p\).
+The second term in (8) contributes \(-T_{0,m-d}\bmod p\), interpreted as zero below index \(d\), since \(p k= (3d-1)k\). At \(m=0,1,d,2d\), the residues \(n_m\bmod p\) are respectively \(3,0,2,1\). The length-six falling factorial is zero modulo \(p\), and the length-\((p+5)\) one has at least two multiples of \(p\). The possible subtraction for \(m=d,2d\) is also zero. Thus both \(T\)'s vanish at these four indices modulo \(p\). By (9), the coefficient of \(X^{2d}\) in (5) can only use exactly these four \(T\) indices. This proves the first assertion of (7).
+
+For \(0\le m<d\), one has \(T_{1,m}\equiv T_{0,m}\bmod p\). For \(m<d-1\) the ratio between the two ordinary falling factorial multipliers, after factoring the common length-six one, is \((ak)_{\underline{k}}/p\) with \(a=3m+3\), \(3\le a<p\). This is \(1\bmod p\): the interval omits the nonzero residue \(1-a\) and contains the single multiple \((a-1)p\). For \(m=d-1\), \(n_m=p^2+5\); both multipliers vanish modulo \(p\), since the longer interval contains \(p^2\) even after division. There is no contribution from the correction in (8) in this range.
+
+It follows that in \([X^d]P\bmod p^2\) one may replace every \(E\) by its constant \(b\). For indices \(1\le m<d\) this follows by (9) and the linear coefficient \(6b(WT_1-b T_0)\equiv0\bmod p\) below \(d\); terms using two such factors have two powers of \(p\). The possible \(E_d\) occurs only linearly against the constant of that same expression, which is in \(p^2\) by \(T_1(0)/p\equiv T_0(0)/p\) and \(W\equiv b\). We obtain
+\[
+            [X^d]P\equiv b^2(3W T_{1,d}-2b T_{0,d})\pmod {p^2}.
+\]
+In characteristic zero \(\mathcal D= h(Y)^{-1}\partial_Y\) has coefficient degrees in \(M\mathbf Z_{\ge0}\). Thus \(T_{j,d}\) can involve only degrees \(M+3e\) and \(3e\) of \(G\); the multipliers on degree \(M+3e\) are exactly the two ordinary falling factorials, with no higher-order corrections. At \(n=M+3e=(p+1)(p+2)\) the length-six one has valuation one. The ratio of the length-\((p+5)\) one divided by \(p\) to it is
+\((n-6)_{\underline k}/p\equiv2/3\bmod p\): here \(n-6=(p+4)k\), the omitted residue is \(-3\) and the single multiple of \(p\) is \((p+2)p\). Hence \(3W\cdot(2/3)-2b\equiv0\bmod p\) cancels this degree to precision \(p^2\). The only surviving input is \(g\), proving (7). This is a cancellation in the physical trace, independent of any hypothesis on the two Tate–Shafarevich groups. Inferring a new obstruction to their simultaneous largeness from one of the larger Hermite degrees prior to its inclusion in the full trace would miss this cancellation.
