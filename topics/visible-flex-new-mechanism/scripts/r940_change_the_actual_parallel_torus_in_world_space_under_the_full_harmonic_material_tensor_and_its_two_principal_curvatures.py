@@ -106,14 +106,16 @@ def stretches(F,white):
     m=white@F['mat'];v,dirs=np.linalg.eigh(m@tr(m,1,2))
     return v,dirs,m
 
-def phase_update(m,t,data,c,L):
+def phase_update(m,t,data,c,L,material_load=None,material_trust=.0008):
     k=int(t*(NT-1));W,mt,p=data;S=state(m,t,data,c)
     C=columns(W,m.anchor[k],m.direction[k]);x,T=m.mapped(t);aC=area_cols(x,T,m.anchor[k],m.direction[k])
     st=S['area_tan'];G=st@tr(st,1,2)
     ell=np.einsum('p,pij,pjd,pidk->k',S['area'],np.linalg.inv(G),st,aC,optimize=True)/S['area'].sum()
     J=S['scale']*C-S['W'][:,:,:,None]*ell/2
     eig,dirs,uw=stretches(S,L);log=np.log(eig)
+    nm=0 if material_load is None else material_load.shape[-1]
     dU=np.einsum('pab,pbc,pcdk->padk',L,mt,J[:,1:3],optimize=True)
+    if nm:dU=np.concatenate((dU,material_load),axis=-1)
     rows=[];rhs=[]
     for a in (0,1):
         v=dirs[:,:,a]
@@ -135,10 +137,10 @@ def phase_update(m,t,data,c,L):
         dk=np.einsum('pi,pijk,pj->pk',dl,dB,dl,optimize=True)-2*ks[:,a,None]*np.einsum('pa,pad,pb,pbdk->pk',dl,t0,dl,J[:,1:3],optimize=True)
         ia=np.argsort(-abs(ks[:,a]))[:135]
         for sg in (1.,-1.):
-            rows.append(np.column_stack((sg*dk[ia],np.zeros(len(ia)))))
+            rows.append(np.column_stack((sg*dk[ia],np.zeros((len(ia),nm+1)))))
             rhs.extend(1/R-sg*ks[ia,a])
-    A=np.vstack(rows);lp=linprog(np.r_[np.zeros(len(c[k])),1.],A_ub=A,b_ub=rhs,bounds=[(-.018,.018)]*len(c[k])+[(0,None)],method='highs')
-    if not lp.success:return np.zeros(len(c[k]))
+    A=np.vstack(rows);lp=linprog(np.r_[np.zeros(len(c[k])+nm),1.],A_ub=A,b_ub=rhs,bounds=[(-.018,.018)]*len(c[k])+[(-material_trust,material_trust)]*nm+[(0,None)],method='highs')
+    if not lp.success:return np.zeros(len(c[k])+nm)
     return lp.x[:-1]
 
 def costs(m,t,data,c,white,remote):
