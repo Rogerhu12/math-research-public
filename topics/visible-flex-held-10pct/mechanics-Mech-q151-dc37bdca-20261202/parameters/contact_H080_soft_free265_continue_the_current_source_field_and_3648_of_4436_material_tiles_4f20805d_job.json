@@ -1,0 +1,16 @@
+{
+  "name": "H080-soft-free265-continue-the-current-field-and-3648-of-4436-material-tiles",
+  "script": "contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free265_continue_the_current_source_field_and_3648_of_4436_material_tiles_4f20805d.json",
+    "--plan-sha256",
+    "d7cfe67e6c54cab395e1ebb1fce1a269de7b84c8cd7e8385ea63c7f437cc82d2",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

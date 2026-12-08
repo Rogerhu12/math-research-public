@@ -253,3 +253,9 @@ native新增selector仅换worker，其余原注册逐值相等；表SHA联动至
 H2使用`read_H020_soft_free295_after_the_480_exact_native_cycle_and_ancestor_recovery_4f20805d_job.json`，计划1632 B/8f7f6429…、job465 B/9bcc640c…；原9879接收器与480 source完全保持，只填实际ZIP/失败Step7，original_manifest=null。265使用`read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d_job.json`，计划1688 B/e98830fd…、job484 B/5d7c2379…；实际8794原manifest路径及SHA完整给出，原9acb纯读继续核两个不同epoch。
 
 `receive_H080_soft_sync90_657_actual_field_and_stop_from_the_completed_493_reader_4f20805d_job.json`的计划1588 B/e3b36a13…、job489 B/20512ed1…绑定真正493纯档，receiver6945 B/634ee8b3…只调原签名下载器。在CI核job/head/reader/args和7/10/11success、12failure，再核完整53299 B ZIP，直接复制原actual/restore。原页在归档中逐件核签，索引明确页身份；恢复对象本身保原物理档和完整工作摘要。STOP仅在与原成员三签相同后另发，否则嵌入原actual保留。没有重新解析数值数组或执行原pure；下次物理续算用接回的真实恢复对象。
+
+## 497：265原epoch的实际后继
+
+`contact_H080_soft_free265_continue_the_current_source_field_and_3648_of_4436_material_tiles_4f20805d_job.json`运行未改700c8a46…。对应2992 B/d7cfe67e…参数与原2727 B/f916da28…逐键比较，唯一差异continued=496实际1207 B/38cafb97…路径/SHA。原恢复器核先前真实epoch、producer、完整ZIP库存后原样复制全部14件工作；原0→3接受序列、当前5候选的3648块累加器及原算子保持。不得把donor旧梯度或原group0游标用到新current。
+
+后继`read_H080_soft_free265_after_continuing_the_3648_of_4436_material_tiles_4f20805d_template.json`已签新physical plan/job，archive/execution/solver_step/manifest仍空，实际结束后再填。原source/face、驻点2e-5及相邻2%要求不变。657此次只接回原失败与原11步工作，H2只定位历史state读取问题，均没有额外物理运行。

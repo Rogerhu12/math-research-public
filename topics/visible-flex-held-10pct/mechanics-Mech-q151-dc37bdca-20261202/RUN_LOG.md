@@ -201,3 +201,13 @@ R8实际公开/私有pull分别17:56:59.396666/17:57:07.297217 UTC，三README�
 493原657 pure已7/10/11成功而12失败，正式53299 B纯档704b0ec2…保存。新6945 B/634ee8b3…小搬运只核真实493 job/脚本/计划/全ZIP，原actual与restore逐字复制；各原小页在纯档核签并入索引。若嵌入STOP不能还原同字节同SHA，只保原actual内STOP及其原签，不另造原件。没有重跑pure、积分或平衡；489早停原因和新场待读。[三项接收出处](results/source_receipts/two_original_480_readers_and_saved_493_small_outputs_496_4f20805d.json)。
 
 495已推be51747c…，实际B199611042，首GraphQL服务错误后freshhead非强制重试成功。新方向代码仍未绑定物理，当前491/490/494/484原计算不中断；REPORT保持99989 B，原七门+265/275和全部已受结果保持。
+
+## 497：265真实材料续算与657恢复止点
+
+496/265原pure已整读：22579 B/1be065a7…、restore1207 B/38cafb97…，两页7508/1241cb8a…与5228/34122c58…逐签相等。旧五候选共享4436/4436完成，实际决定0及3受理，势179.981306950585→179.78606073210256→179.64159489382337 Nmm；不能把无决定的其余候选统称拒绝。当前e25802f7…/9a40e0ce…，r1.7523111633041848仍未驻，每指9.4238357132/9.42383579025 N，膜/弯.00406124501122/.08439249326397 J。新五候选组已3648/4436，余788、尚无决定；terminal/endpoint_matches仍null，原pure已独立核current数组与源，未完成峰值或源/面门。
+
+本批原700c8a46…入口的2992 B/d7cfe67e…参数仅continued从null换为上述实际恢复，job556 B/0a28bf2b…保原CLI；原epoch、候选、材料游标、模型/验收不变。后继pure1019 B/e7a2aa89…留真实未来执行/归档为空。[实际场与续算来源](results/source_receipts/actual265_3648_tile_continuation_and_preserved657_stop_497_4f20805d.json)。
+
+496搬运所得657原actual29650 B/9dc30f13…与restore1334 B/61f4519b…已完整核。其6173 B/e48a3bd0…STOP的具体消息是Different frozen principal middle-strain direction，原linear_membrane第215行复合检查；未保存失败子项，不猜向量翻号或机器原因。原200/200工作逐字同，advanced_cursors=0，11步/i11整步1501块都仍保全。geometry1051 B/c8f1c4e5…已有签名峰、site、主向、线性系数与原张量，后续仅在其真实来源保持时恢复既有三列，并留全部物理核对；本批未派657新物理或诊断。
+
+H2原pure小proof8761 B/18bf334b…确认真实480 ZIP已核，随后继承检查缺一旧历史state b5fb191c…npz而停，尚未进入新场解析。原native单cycle确实交付，未伪称恢复旧ZIP。该最小历史来源适配由child继续，不能据此撤销旧7步或猜新数值。其它原物理18:13均Step7；494/310真实起点18:00:07。REPORT仍99989 B，全部原门和已受结果保持。
