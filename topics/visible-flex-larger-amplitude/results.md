@@ -53,3 +53,5 @@
 - [R1418 — Whole positive cap as one Gauss-area equation](results/R1418-a-scalar-gauss-area-equation-for-the-complete-positive-cap.md): complete true-rim/frame/period reduction, strictly elliptic branch, actual Cartesian defect integral and nonumbilical pole germ; explicit chart/regularity hypotheses, no existence claim. The open extrinsic round-core limitation is proved under the stated smoothness.
 
 - [R1419. Uniform quarter-turn obstruction at the actual finite spindle shoulder](results/R1419-uniform-quarter-turn-obstruction-at-the-finite-spindle-shoulder.md): the whole R1245 negative interval excludes every classical strictly positive receiving trace with both uniform n,m errors≤.04; exact384-cell enclosure, arbitrary receiver radius and no receiver symmetry required. Further signed shoulders and changed donor input remain open.
+
+- [Complete R1418 Gauss-area cold sources and actual-world checks](notes/2026-12-08-gauss-area-whole-dirichlet-calibrations.md): exact old-spindle calibration, full slow-waist return and nonzero-residual Cartesian integration check; the unknown whole cap remains open.
