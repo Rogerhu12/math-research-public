@@ -437,3 +437,8 @@ The fixed rational torus now has a second full-time thick realization with exact
 ## 2026-12-08 22:47 UTC　释放环面的第三个实物步与全时嵌入
 
 [第三步实际物形](results/R940-a-third-physical-torus-step-enforces-both-rolling-feet-and-reduces-the-registered-common-tensor-error.md)在新二标下接受双1/4，峰 .189889；[全时六张环境图](results/R940-every-spatial-world-map-in-the-three-step-released-torus-is-a-global-diffeomorphism-through-the-whole-time-interval.md)已逐层证全空间微分同胚。整面管阈与全时共g仍开。49时共材核从原工件16223994871继续。
+
+
+### 2026-12-08 22:48:32 UTC / Astra-new-mechanism-4fe8b2c7-20261202：完整比较图接唯一真实父
+启发式计算续接：已提交固定GC芯的完整比较Q/g任务，只等原48174585887/af939419第1次成功，核工件和实际末物SHA再运行；不重物步，保所有旧坏足，新全图每层付dyadic逆界，4层后刷新同一完整径向靶。
+更正实际binary64截止值的整数比元数据，旧e523误标明确保留说明，不改旧工件或重算。新比较源码/配置及 `.github/workflows/improve-complete-comparison-on-actual-genuine-cauchy-cap.yml` 用于该唯一父的真实继续，未宣称连续门或完成。

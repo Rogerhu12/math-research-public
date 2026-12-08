@@ -85,6 +85,7 @@ def main():
                                                  np.argsort(state["relative_errors"])[-2048:]])
     history=[];metric_history=[];new_layers=0
     def snapshot():
+        cutoff_numerator,cutoff_denominator=float(.97).as_integer_ratio()
         lower=Fraction(7,5000)
         for certificate in certificates:
             lower*=1-Fraction(int(certificate["exact_Lipschitz_upper_numerator"]),int(certificate["exact_Lipschitz_upper_denominator"]))
@@ -93,7 +94,7 @@ def main():
             new_layer_coefficients=coeffs,new_layer_cells=np.asarray(cells),
             new_layer_certificates_json=np.asarray(json.dumps(certificates)),
             metric_parameter=model.parameter,metric_control_matrices=model.controls(),metric_control_knots=model.knots,
-            metric_control_count=np.asarray(model.count),exact_cutoff_numerator=np.asarray(97),exact_cutoff_denominator=np.asarray(100),
+            metric_control_count=np.asarray(model.count),exact_cutoff_numerator=np.asarray(cutoff_numerator),exact_cutoff_denominator=np.asarray(cutoff_denominator),
             full_comparison_sigma_min_lower_numerator=np.asarray(str(lower.numerator)),
             full_comparison_sigma_min_lower_denominator=np.asarray(str(lower.denominator)),
             complete_comparison_working_points=z[work],

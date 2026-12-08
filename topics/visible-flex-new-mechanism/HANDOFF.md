@@ -23,7 +23,7 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 [真连接实物](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)固定core/end=.02/.45。首8步末816d4b81；精确32→64续48168880784只新接受1步，共9步末 **ce4fec79/art16221929561**，独立516097点焦1.517976、完整g0误.250663。其后十案在参数盘中心.55冻结下停滞，不能重复。新唯一续算恢复第9物全系数，实际记录每个坏焦足的旧/新有效列，解除这个额外中心冻结，只保真Cauchy芯；同时从原8物的432×1117独立布局补存全部几何坏足。全新真实XYZ步使用下述完整比较靶。
 
-[完整径向正靶](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)48171154632在8物上2步实得 **e523c51f/art16220549628**，328700点误.248555、482545独立.248495；48dyadic正控统一下界>.4954015，Arb严格z(.97)>.0308142保全芯。K数值[-.907244,.918331]非连续证。应用第9物必须重新真价；**比较g/Q不得回流到固定构造g/Q**。[新比较Q层](notes/2026-12-08-release-the-comparison-chart-while-fixing-the-entire-genuine-cauchy-core.md)源码已备：χ=(1−s/.97)³₊，全dyadic L=Dx+Dy+2M<1付C²全域逆，保硬芯，实际双谱/完整梯度重价；只待48174585887的真实末物，不重其物步。仍欠全管、同一g1ppm、冻结精化和mesh。
+[完整径向正靶](notes/2026-12-08-free-the-complete-radial-comparison-tensor-without-changing-the-cauchy-world.md)48171154632在8物上2步实得 **e523c51f/art16220549628**，328700点误.248555、482545独立.248495；48dyadic正控统一下界>.4954015，Arb严格z(.97)>.0308142保全芯。K数值[-.907244,.918331]非连续证。应用第9物必须重新真价；**比较g/Q不得回流到固定构造g/Q**。[新比较Q层](notes/2026-12-08-release-the-comparison-chart-while-fixing-the-entire-genuine-cauchy-core.md)唯一续算配置已提交：χ=(1−s/.97)³₊，全dyadic L=Dx+Dy+2M<1付C²全域逆，保硬芯，实际双谱/完整梯度重价；自动等待48174585887/af939419原attempt成功，绑定其实际工件/末物哈希后才算，不重物步。每4新图层刷新同一全径向g，另存431×1021新独立几何足；实际cutoff整数比已更正。仍欠全管、同一g1ppm、冻结精化和mesh。
 
 ## B global：全圈真负肩、固定正流图和全帽材料钟
 
