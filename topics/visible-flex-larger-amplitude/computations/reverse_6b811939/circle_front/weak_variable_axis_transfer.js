@@ -1,0 +1,11 @@
+'use strict';
+function frame(K,d){const w=Math.sqrt(Math.abs(K)),v=w*d,c=K<0?Math.cosh(v):Math.cos(v),s=Math.abs(K)<1e-12?d:(K<0?Math.sinh(v):Math.sin(v))/w;const sk=Math.abs(K)*d*d<1e-5?-(d**3)/6+K*d**5/60-K*K*d**7/1680:(d*c-s)/(2*K);return[c,s,-K*s,c,-d*s/2,sk,-s-K*sk,-d*s/2];}
+const mul=(a,b)=>[a[0]*b[0]+a[1]*b[2],a[0]*b[1]+a[1]*b[3],a[2]*b[0]+a[3]*b[2],a[2]*b[1]+a[3]*b[3]],act=(a,v)=>[a[0]*v[0]+a[1]*v[1],a[2]*v[0]+a[3]*v[1]];
+function rows(axes,start,end,n,weights){const out=[];for(const ring of axes){let y=[start.r,start.p],def=0;const saved=[];
+ for(let i=0;i<ring.length;i++){const a=ring[i],dt=(ring[Math.min(i+1,ring.length-1)].t-ring[Math.max(i-1,0)].t)/2,m=frame(a.K,a.v*dt);def+=dt*(a.v-a.h);saved.push({y,m,dt,point:a});y=act(m,y);}
+ const grads=[new Float64Array(n),new Float64Array(n),new Float64Array(n)],e=[y[0]-end.r,y[1]-end.p,def];let P=[1,0,0,1];for(let i=saved.length-1;i>=0;i--){const {m,y,dt,point}=saved[i],dv=act(P,[-point.K*m[1]*y[0]+m[0]*y[1],-point.K*(m[0]*y[0]+m[1]*y[1])]),dk=act(P,act(m.slice(4),y));for(const [id,v,k,h] of point.c){grads[0][id]+=dv[0]*dt*v+dk[0]*k;grads[1][id]+=dv[1]*dt*v+dk[1]*k;grads[2][id]+=dt*(v-h);}P=mul(P,m);}
+ for(let i=0;i<3;i++)out.push({g:grads[i],e:e[i],w:weights[i]});}return out;}
+const dot=(a,b)=>a.reduce((s,v,k)=>s+v*b[k],0);
+function increment(H,b,n,band,items,chol){const fact=H.slice(),y=chol(fact,b,n,band),solve=a=>{const W=band+1,z=a.slice();for(let i=0;i<n;i++){for(let j=Math.max(0,i-band);j<i;j++)z[i]-=fact[i*W+i-j]*z[j];z[i]/=fact[i*W];}for(let i=n-1;i>=0;i--){for(let j=i+1;j<Math.min(n,i+band+1);j++)z[i]-=fact[j*W+j-i]*z[j];z[i]/=fact[i*W];}return z;},T=items.map(row=>solve(row.g)),m=items.length,A=Array.from({length:m},(_,i)=>items.map((v,j)=>dot(items[i].g,T[j])+(i===j?1/v.w:0))),u=items.map(v=>v.e+dot(v.g,y));
+ for(let i=0;i<m;i++){for(let j=0;j<=i;j++){let s=A[i][j];for(let k=0;k<j;k++)s-=A[i][k]*A[j][k];A[i][j]=i===j?Math.sqrt(s):s/A[j][j];}for(let k=0;k<i;k++)u[i]-=A[i][k]*u[k];u[i]/=A[i][i];}for(let i=m-1;i>=0;i--){for(let k=i+1;k<m;k++)u[i]-=A[k][i]*u[k];u[i]/=A[i][i];}return y.map((v,j)=>v-u.reduce((s,h,k)=>s+h*T[k][j],0));}
+module.exports={frame,rows,increment};

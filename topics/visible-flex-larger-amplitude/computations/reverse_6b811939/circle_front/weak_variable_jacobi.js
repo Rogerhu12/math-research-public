@@ -1,0 +1,8 @@
+'use strict';const R=require('./local_cartesian_rows'),C=require('./weak_variable_chart'),M=require('./weak_variable_joint');
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+function at(z,g,x,nr,na,t,q){const s=g.at(t),c=Math.cos(q),sn=Math.sin(q),p=z.strip.prepare(t),sJ=[0,1,0,2,1,0],qJ=[0,0,1,0,1,2],a=sJ.map((b,k)=>{const v=p(q,b,qJ[k]);return[c*v[0]+sn*v[1],-sn*v[0]+c*v[1],v[2]].map(d=>d/s.r**qJ[k]);});for(const u of R.support(t,q,z.lo,z.hi,nr,na,s.r)){const v=x[u.id];if(v)for(let i=0;i<6;i++)for(let j=0;j<3;j++)a[i][j]+=v*u.jets[i][j];}return {s,a,v:R.invariants(a,s)};}
+function audit(prior,now={},o={}){const {z,g}=C.recover({input:{pencil:o.pencil??.65}},prior),nr=o.nr??16,na=o.na??12,x=now.shape||now.x||prior.x,rad=now.metricX?{at:t=>M.metric(g.at(t),M.knobs(z,nr,t),now.metricX)}:g,N=o.N??512,dt=(z.hi-z.lo)/N,V=[];
+ for(const q of [0,Math.PI/2]){const row=[];for(let i=0;i<=2*N;i++)row.push(at(z,rad,x,nr,na,z.lo+i*dt/2,q));const lo=row[0],hi=row.at(-1);let A=[lo.s.r,lo.s.p,0,0],mn=A[0],mx=0;for(let j=0;j<N;j++){const rhs=(a,j)=>{const b=row[j],v=Math.sqrt(dot(b.a[1],b.a[1]));return[v*a[1],-v*b.v.K*a[0],v,b.s.h];},comb=(a,b,c)=>a.map((v,i)=>v+c*b[i]),a=rhs(A,2*j),b=rhs(comb(A,a,dt/2),2*j+1),c=rhs(comb(A,b,dt/2),2*j+1),d=rhs(comb(A,c,dt),2*j+2);A=A.map((v,i)=>v+dt*(a[i]+2*b[i]+2*c[i]+d[i])/6);mn=Math.min(mn,A[0]);mx=Math.max(mx,Math.abs(A[0]-row[2*j+2].s.r));}
+ V.push({q,J:A[0],V:A[1],targetJ:hi.s.r,targetV:hi.s.p,dJ:A[0]-hi.s.r,dV:A[1]-hi.s.p,length:A[2],targetLength:A[3],minJacobi:mn,pathMismatch:mx});}
+ const shortest=Math.min(...V.map(v=>v.length)),longest=Math.max(...V.map(v=>v.length));return{axes:V,anyRadialGramLower:(longest**2-shortest**2)/(longest**2+shortest**2),sampleCount:2*N+1};}
+module.exports={at,audit};

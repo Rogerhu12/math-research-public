@@ -1,0 +1,10 @@
+'use strict';
+const W=require('./weak_variable_cold_world'),C=require('./weak_variable_chart'),J=require('./weak_variable_joint'),R=require('./local_cartesian_rows'),Fit=require('./local_cartesian_fit');
+function prolong(x,nr,na){const weights=[1/8,1/2,3/4,1/2,1/8],r2=2*nr+3,q2=2*na,z=new Float64Array(r2*3*(q2+1));
+ for(let i=2;i<=nr+1;i++)for(let k=-1;k<=na+1;k++){const src=k<0?-k:k>na?2*na-k:k;
+ for(let c=0;c<3;c++){if(c===1&&(src===0||src===na))continue;const a=x[3*((i-2)*(na+1)+src)+c]*(c===1&&(k<0||k>na)?-1:1);if(!a)continue;
+ for(let j=-2;j<=2;j++)for(let l=-2;l<=2;l++){const rr=2*i+j-2,qq=2*k+l;if(qq<0||qq>q2)continue;z[3*(rr*(q2+1)+qq)+c]+=a*weights[j+2]*weights[l+2];}}}return Array.from(z);}
+function chart(prior,now,o={}){const nr=o.nr??16,na=o.na??12,{z,g}=C.recover({input:{pencil:o.pencil??.65},smooth:o.smooth??.025},prior),m={at:t=>J.metric(g.at(t),J.knobs(z,nr,t,o.eps??.12),now.metricX)};return{z,m,nr,na};}
+function fitFrom(prior,now,o={}){const {z,m,nr,na}=chart(prior,now,o),e={nr:2*nr+3,na:2*na},mesh=W.mesh(z,m,{...e,N:o.N??152,Q:o.Q??192}),x=prolong(now.shape,nr,na),f=Fit.fit(mesh,{initial:x,iter:o.steps??18,kw:o.kw??.00035,cw:o.cw??1.2,damp:.017,scale:.04,peakwt:1,connection:o.connection??.00042,targetC:o.cmat??5.97,minMark:.202,minSupport:.025}),fine=W.audit(z,m,f.x,{...e,N:o.fineN??256,Q:o.fineQ??288});return{shape:f.x,attempt:f.history.length-1,accept:f.accept,initial:f.history[0],train:f.history.at(-1),fine};}
+function test(nr=5,na=4){const z={lo:.025,hi:.645},x=Array.from({length:nr*3*(na+1)},(_,k)=>.1*Math.sin(k*.81)),y=prolong(x,nr,na),r=.52;let err=0;const evalAt=(t,q,w,a,b)=>{const v=new Float64Array(18);for(const b0 of R.support(t,q,z.lo,z.hi,a,b,r))for(let i=0;i<6;i++)for(let j=0;j<3;j++)v[3*i+j]+=w[b0.id]*b0.jets[i][j];return v;};for(let i=0;i<=41;i++)for(let j=0;j<=27;j++){const t=z.lo+i*(z.hi-z.lo)/41,q=j*Math.PI/54,A=evalAt(t,q,x,nr,na),B=evalAt(t,q,y,2*nr+3,2*na);for(let k=0;k<18;k++)err=Math.max(err,Math.abs(A[k]-B[k]));}return err;}
+module.exports={prolong,chart,fitFrom,test};
