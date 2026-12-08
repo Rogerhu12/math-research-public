@@ -35,3 +35,19 @@ $$
 \end{aligned}
 $$
 This is the exact quadratic expansion in the horizontal normal error followed by the Euclidean triangle inequality. Also $|X|^2\le (|\Gamma_h|+\delta_X)^2+(|h_0|+Z)^2$. Hence a one-dimensional interval cover of $\Gamma$ can certify both signed focal pencils, a centered diameter bound and the complete inner-offset ray support on this two-dimensional strip. Reflection in the waist plane gives the lower shoulder with the same inequalities. For a complete sphere, the free closing caps must pass these tests with the same $A,r_0$ before the global ray theorem applies. This result concerns the mathematical Cauchy solution. A single interpolated position used in a numerical cap has separate derivatives and separate error obligations.
+
+
+## The actual nineteenth waist
+
+The computation restores the original directed quarter-curve primitive table from run **48111746142**, artifact **16190903387**, archived member SHA-256 **06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98**. Its two horizontal coordinates are outward interval Taylor polynomials with separate remainder bounds for each derivative. For the positive quarter the exact outward unit normal is $(z',-x')$, and the exact signed curvature is $x'z''-z'x''$. Reflections give the other quarters. In each cell the normalized parameter $0\le t\le1$ multiplies the enclosed difference of the true exact endpoints. The archive's polynomial coefficients, endpoint intervals and signed Taylor-jet error budgets enter the inequality without replacing their centers by a nominal curve.
+
+At 192-bit precision the test uses the rational values $\lambda=12/100$, $r_0=952905/1000000$, $\kappa_{\min}\ge3332/10^6$, $M=303$, $|h_0|\le1093/1000$, and $A=2^{-20}\operatorname{diag}(30545,148552,2966631)$. The computed signs are strict on **all 1637 original primitive cells** at both depths, with zero remaining cells. For the larger interval the uniform proof uses $\beta=.1325322$, $\tau=.01215$, $\delta_N<.020933$, $\delta_X<.014910$, and $\delta_y<.132607$. Outward rounding gives the following lower bounds.
+
+| Complete depth interval | Positive focal margin | Negative focal margin | Inner-offset ray support | $(8.9/2)^2-|X|^2$ |
+| --- | ---: | ---: | ---: | ---: |
+| $0\le z\le.02$ | .00154852597 | .99833691396 | .09266508518 | 1.4386797524 |
+| $0\le z\le.45$ | .00154852597 | .15806269305 | .02249183742 | .1729765943 |
+
+The same test proves $\kappa_\Gamma-3332/10^6>1.33243\,10^{-6}$ everywhere. Radius $.952905$ exceeds the construction's $.9529041832074551$. The ideal shoulder's three geometric requirements therefore hold at that latter radius as well. The normal transversality and both focal signs pertain to this open subset of the closed candidate. Global embeddedness, reach and the physical cap connection require the complete closed sphere.
+
+Run **48170127923**, job **147845544091**, trigger **e0855cfe51b19b558cfdaf00c115dbf5615303bb**, finished the original-table test in .491 seconds. The certificate source is commit **05adce81d49e11356bf99a0bf29e4dee1e0c9c52**, blob **b928e8c68e9ee2feccf56c27515961ed0b75804b**. Parameter hash **1d8a44ea4732242a94836508223702fe59a7f6831c0f1abd35a945ec606b6a16**. Artifact **16221653378**, 920 bytes, archive SHA-256 **397085dd3e089ba84801ad8c6d43514537cedc19627e86ebae508568ee735527**. The numerical Gauss–Codazzi grids and Hermite positions enter none of these interval tests.
