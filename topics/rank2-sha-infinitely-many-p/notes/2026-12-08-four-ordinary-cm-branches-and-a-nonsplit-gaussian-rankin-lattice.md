@@ -19,7 +19,7 @@ For $B$ apply Tunnell's theorem for positive odd squarefree integers. Both count
 
 On $A$ the rational point $P_A=(-2,14)$ doubles to a point of abscissa $2809/196$, hence is nontorsion by Lutz–Nagell. The integral model has $a_1=a_2=a_3=a_6=0$, $a_4=-102$, discriminant $\Delta=64\cdot102^3$, and $b_8=-102^2$. At $2,3,17$ the discriminant valuations are respectively $9,3,3$, all less than $12$, so the model is minimal at each place. The reduced cubic has its unique singular point at $(0,0)$; no coordinate translation is needed. At each prime $\ell$ in this set the invariant $c_4$ is divisible by $\ell$, $a_6=0$ passes the type-II step, and $v_\ell(b_8)=2$ gives type III. Tate's algorithm gives $f_\ell=v_\ell(\Delta)-1$, hence $f_2=8$, $f_3=f_{17}=2$ and $N=2^8\cdot51^2=665856$. See [Cremona, *Algorithms for Modular Elliptic Curves*, Chapter III, §3.2, pp. 66–67](https://johncremona.github.io/book/fulltext/chapter3.pdf). The $e=8$ row below is the actual conductor; the lower rows record the previously checked range. The coefficients $a_n$ are calculated from the Euler recurrence with $a_\ell$ from point counting and $a_2=a_3=a_{17}=0$.
 
-Here is the analytic certificate; its script is [check_gaussian_middle_curve_at_102.py](../scripts/check_gaussian_middle_curve_at_102.py). Put $c=2\pi/\sqrt N$. If the root number is positive, the central value equals $2\sum_{n\ge1}(a_n/n)e^{-cn}$; if it is negative the first derivative equals $2\sum_{n\ge1}(a_n/n)E_1(cn)$, where $E_1(v)=\int_v^\infty e^{-r}\,dr/r$. These follow by splitting the Mellin integral at $1/\sqrt N$, using the Fricke involution and differentiating in the odd case. The certified enclosing intervals, multiplied by $1000$ and rounded outwards, are as follows.
+The following table records the earlier multi-conductor enclosure. Its original program, `check_gaussian_middle_curve_at_102.py`, remains in the preserved interrupted working directory. The independently reproducible actual-conductor certificate below suffices for the analytic claims used here. Put $c=2\pi/\sqrt N$. If the root number is positive, the central value equals $2\sum_{n\ge1}(a_n/n)e^{-cn}$; if it is negative the first derivative equals $2\sum_{n\ge1}(a_n/n)E_1(cn)$, where $E_1(v)=\int_v^\infty e^{-r}\,dr/r$. These follow by splitting the Mellin integral at $1/\sqrt N$, using the Fricke involution and differentiating in the odd case. The certified enclosing intervals, multiplied by $1000$ and rounded outwards, are as follows.
 
 | $e$ | even-sign expression | odd-sign expression |
 |---|---:|---:|
@@ -32,6 +32,40 @@ Here is the analytic certificate; its script is [check_gaussian_middle_curve_at_
 | 6 | 1782–1783 | 5139–5909 |
 | 7 | 1881–1882 | 5721–6607 |
 | 8 | 1918–1919 | 6314–7337 |
+
+### An independent certificate at the actual conductor
+
+The complete source [certify_a102_actual_conductor.py](../scripts/certify_a102_actual_conductor.py) uses only integer arithmetic and rational numbers. At the now established $N=665856$ it certifies
+$
+ 1.918247046083
+ <2\sum_{n\ge1}\frac{a_n}{n}e^{-\pi n/408}
+ <1.918247046084,
+$
+and
+$
+ 6.758175159758
+ <2\sum_{n\ge1}\frac{a_n}{n}E_1(\pi n/408)
+ <6.776286727766 .
+$
+Here is the enclosure argument, including both infinite tails. The Fourier coefficients through $6000$ are obtained by exact quadratic-residue point counts at the good primes, $a_2=a_3=a_{17}=0$, and the multiplicative Euler recurrence. Machin's formula with alternating rational bounds for $16\arctan(1/5)-4\arctan(1/239)$ encloses $\pi$; $\sqrt N=816$ is exact. Every numerical interval is represented by two integers on the common scale $10^{80}$, with lower divisions rounded down and upper divisions rounded up.
+
+For $0\le x\le120$, the positive Taylor series for $\exp(x/1024)$ is summed through degree $80$. The remaining tail is at most twice its first omitted positive term, since $x/1024<1/8$. Taking its reciprocal and squaring ten times gives outward intervals for $\exp(-x)$. For $E_1$, use the fixed grid starting at $1/1024$ with ratio $1001/1000$ rounded upwards on this integer scale, and ending at $120$. On a cell $[a,b]$,
+$
+ \frac{e^{-a}-e^{-b}}{b}
+ \le\int_a^b\frac{e^{-t}}{t}\,dt
+ \le\frac{e^{-a}-e^{-b}}{a}.
+$
+The tail after $120$ is between zero and $e^{-120}/120$. Summing these inequalities backwards, with the same formula on a final partial cell, encloses every needed $E_1(\pi n/408)$. Its monotonicity handles the rational interval for the argument. The positive and negative $a_n$ are accumulated with their respective interval endpoints.
+
+Finally $|a_n|\le d(n)\sqrt n\le2n$. With $c=\pi/408$ and $T=6000$ the absolute tails of the two displayed series are bounded respectively by
+$
+ \frac{4e^{-c(T+1)}}{1-e^{-c}},
+ \qquad
+ \frac{4e^{-c(T+1)}}{c(T+1)(1-e^{-c})}.
+$
+The program uses the lower bound for $c$ in these positive upper bounds and obtains values below $4.462097279802\cdot10^{-18}$ and $9.6566323668\cdot10^{-20}$. These tails are already included in the displayed enclosing intervals.
+
+The program was actually executed successfully in [Actions run 47967929147](https://github.com/Rogerhu12/math-research-public/actions/runs/47967929147), job 147146324007, on 2026-12-08 at 02:05:28 UTC. The SHA-256 of the program bytes is 7f30297fea7bad31bd074db35c5fc97852fbb4dcfa69ba1a4591c64d11d4f1c5; the SHA-256 of the comma-separated integer sequence $a_1,\ldots,a_{6000}$ is 671f5df75387def381d21b39a55dea3d5273908cd3766fb43f8aec645a9fa5ae. The program and all parameters are retained; no numerical-data archive is needed.
 
 For every possibility both expressions are strictly positive. The even sign would contradict the analytic rank-zero theorem since $P_A$ is nontorsion. Therefore the sign is negative and $L'(A,1)\ne0$. Gross–Zagier and Kolyvagin imply algebraic rank one and finite Tate–Shafarevich group for $A$.
 
