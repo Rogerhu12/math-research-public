@@ -27,9 +27,9 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 新[三径旋转张量](results/R940-three-radial-tensor-functions-preserve-the-entire-material-circle-action-and-give-its-intrinsic-curvature.md)同19/Q64的48127927377全710859点误.13962685→.13711885，但K采[-67.72,43.37]，该靶退役；精确径规仍可用。改以实际面积/Gauss质量双矩选同周长平领新g。仍缺完整g、剩余外环管/同相双宏与冻结精化。已有.965面板定理只待同一裸管等前提，不重做已付面板证明，不把纯重标当像运动。
 
-## B global：真负回转帽与全盘Poisson条件
+## B global：混K整帽四条真弧长与全Cauchy条件
 
-[同一混K全物](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)由原真肩数值Cauchy三迹起，14径系数已全域192bit证K∈[−.120774,1.039231]、整个外半负、T₋<.135109；M=.5下负势乘积<.46431。[全盘充分门](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)需真实边正交、两切Poisson零及法行列式=K。4096角100个内开XYZ步，Gram[.85669,1.33918]、κmax1.24710、2max半径9.56026，强弱经长5.75459/5.52759对真靶5.60847–5.60853，四径独立补偿后继d45c9989。原.45肩角/混合导还差.002313/.018596。原全正帽在三实镜类已由[.2907经长差](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)排除；其余混K/非镜不受此门。第35物和原正帽计算保[GAPS](GAPS.md)各自数据。
+[固定混K盘](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)全径192位证K∈[−.120774,1.039231]、外半负及T₋<.135109；真实百步物后用224位逐段原多项式和512弦，四条完整材料经线在同一C²映射同时精确达到目标长5.608466–5.608527（48130974089）。数值成根全幅κ1.41328、Gram[.73302,1.26117]，半幅log.23950。原.45肩角/混合导还差.002313/.018596。[全边Cauchy](results/R940-the-complete-physical-Cauchy-collar-removes-the-curvature-sign-condition-and-two-world-jets-control-the-metric-error.md)下，切向Poisson零与法行列式=K足以给任符号精确g；近似时有仅需真二喷的全盘界。全极点射线/Jacobi新原生48131980879。旧[全正镜帽](results/R940-a-short-true-saddle-shoulder-cannot-close-by-any-everywhere-locally-convex-radial-cap-with-the-three-physical-mirrors.md)已排，完整共同g和管仍缺。
 
 ## C exact jet extension
 

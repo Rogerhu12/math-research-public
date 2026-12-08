@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[真负返回与完整物理帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)整径192bit证负势<.135109，百步实物Gram[.85669,1.33918]、κ1.24710，强弱径长余.227仍未过。
+[完整负返回帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)原核百步后，用四个真世界自由度使四条全部材料轴在同一C²映射精确达到固定g的完整经长；强弱八端均经有向多项式与加速度积分证。数字成根物κ1.41328仍过焦，实际经线是否全为真测地另查。[全Cauchy两喷判据](results/R940-the-complete-physical-Cauchy-collar-removes-the-curvature-sign-condition-and-two-world-jets-control-the-metric-error.md)对任变号K成立。
 
 另一个75段等周期闭环面母已在同一实体严格付全时管、双宏、全H及总面积；其真实谐面积模(1,−1)的差>.01116344，迫任连续配准共同g误>46ppm。改世界物形才构成新输入。 [任配准下限](results/R940-the-actual-isoperiodic-thick-quartic-torus-images-exclude-any-common-metric-within-forty-six-ppm-under-continuous-material-registration.md)。
 
