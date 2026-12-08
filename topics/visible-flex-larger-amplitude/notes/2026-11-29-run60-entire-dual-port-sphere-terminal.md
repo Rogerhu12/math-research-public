@@ -21,3 +21,6 @@ Each finest closed-stage Gram maximum is attained at 0.9 and exceeds 350,000. Ev
 | released46 | 0.9846731416895024 | 0.005793815302487015 | (0.1908766, 0.1353079), (0.5371068, 0.4780438) |
 
 The public terminal index `r797-run60-entire-dual-port-spheres-46199512333-1-index.json` is 40624 bytes, SHA-256 `b296674d3e275b8bbf68941118573927054a650b98afa3455dc1d80bdc430a39`, Git `cf863438023f08219c6c92315eb86749199ce28d`. It preserves the original scientific source set, all 60 report byte counts and whole SHA-256 identities and independent finite extrema. Its original complete inventory is 64207 bytes, SHA-256 `64c8c6e43bea2d6a1c6a5a6d9650598b2e7cbcd22e6811da27b7c7df28ed5ce3`, covering all 481 runner products. The separate public rules-read ledger `r797-run60-entire-dual-port-spheres-46199512333-1-reads.json` is 959 bytes, SHA-256 `6f9f4df8f15d2bc9e094400a1a69d3036fe305dd144183ce2114b1964872ddb5`, Git `53a094387f39fc720121e78fe83072d81cfb1cfc`. The underlying reproducible coordinates, reports and logs remained runner-local.
+
+
+2026-12-08: every original index scientific field is retained in [the complete tables](2026-12-08-run60-complete-retained-terminal-tables.md), with whole-index recovery. The conclusions and unchanged launch/source/pull records above remain valid.
