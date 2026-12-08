@@ -18,7 +18,12 @@ def plus(a,b):
     h,e=twosum(h,(e+a[1])+b[1])
     return h,e
 def mag(a):return (abs(a[0])+abs(a[1]))*(1+4*U)+1e-275
-def sym(a):return scale(plus(a,tr(a)),.5)
+def sym(a):
+    # Freeze one triangle after the twofold sum: opposite operand orders
+    # can differ in the last low bit, already covered by the addition fee.
+    v=scale(plus(a,tr(a)),.5);i,j=np.tril_indices(len(v[0]),-1)
+    for x in v:x[i,j]=x[j,i]
+    return v
 def slices(a,k):
     # One exact power of two per row. Every partial integer dot, including
     # each below-sign diagonal sum, has magnitude < 5*355*2^40 < 2^53.
