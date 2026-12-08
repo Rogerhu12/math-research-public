@@ -1,90 +1,49 @@
 # 实际pull与读规台账
 
-Astra-exact-e68bc6c3-20261206。只登记真正完成的git pull --rebase；每次比较根/题README，有变只读差异并立即执行。失败、限额、排队和只读旧日志不计新pull。
+Astra-exact-e68bc6c3-20261206。只登记真正完成的git pull --rebase；每次比较根/题README，有变只读差异并立即执行。失败、排队、旧日志回读不计新pull。
 
-[截至17:39的完整逐次台账](https://github.com/Rogerhu12/math-research-public/blob/f86d3c996c6075aabf2d44acf430453d0a5675e0/topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)逐字保全部16cubic、16原8Z、此前所有实际HEAD/time/job与读者，以及08e34594更早完整台账的递归入口；Git blob d3a64936957a74faf9f98cce5b5d3d12c8f1f221，10466B。git show该commit:path可完整恢复。只常规卷存执行文字，不删科学数据/源/证明。
+[截至19:28完整逐次台账](https://github.com/Rogerhu12/math-research-public/blob/2f155ddad4b0858d80850c33792ddbdaabdb4f67/topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)逐字保此前所有实际HEAD/time/job、各读者、全部16片科学读规及递归更早台账；Git blob 26429d288888c859ede7bd936caa81fb2770abcd，11191B，SHA256 4b869dc20f03d187eed51e4fc2f28c4b299ec8a5f8d7e36d27e1b880b9f675a7。常规历史原文可git show该commit:path完整恢复；不删科学内容。
 
-已读根/题blob：b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。以下各次双规均未变。
+已读根/题blob：b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；私根f91824ac60d4bc6180e9920d249caacfde83f714。以下实际pull双规均相同。
 
-|实际UTC 2026-12-08|完整HEAD|run/job及读者|
+## 新实际pull
+
+|实际UTC 2026-12-08|完整HEAD|run/job、读者|
 |---|---|---|
-|17:14:50.569955323Z|233609a77c5e83636b2891604c9d65663adad6df|48111509277/147652764650，matching北五增量回代|
-|17:38:51.981557263Z|4bbd7fb26da4eca5c786c5c75edd4e2b932f3ae8|48111509277/147670294376，matching五列全并|
-|17:44:09.020415Z|20d5dd003c204cbd7b86a9837c3b0f2191ffa425|47969585632/147674104552，root/matching/global亲读；CAS后的实际pull|
-|17:45:32.028056839Z|409667fc91ef270b3ec6c498dcd752cbc39b3485|48122045654/147674973705，matching真实五方向phase|
-|17:45:36.620916979Z|409667fc91ef270b3ec6c498dcd752cbc39b3485|48122045654/147674973168，matching真实五方向phase|
-|17:45:59.134224320Z|86a082b6529271dc5ea5ed26b56afd3d93746dcc|48122045654/147674973840，matching增量实际gate|
-|17:46:21.609639404Z|33f91034871d51a444e21522ee38334619a82033|48122045654/147675642586，matching合并|
-|17:48:00.952696828Z|4928081359a8f2fca81a9cab98c0de85839d1580|48122331925/147675994438，root亲读完整五响应C²|
-|17:53:58.204913799Z|28388d9382ed346de3b9957515db45b0cf47327b|48123630484/147680632589，matching完整五源Γ|
+|19:35:29.499474Z|17c0fec789b88aea64f29335f62609ae8b42393f|47969585632/147752321593，matching|
+|19:36:24.744697Z|feae700eecff469f168466b42a251b1b6c8e0dfa|47969585632/147752982180，matching/root，CAS后恢复|
+|19:39:04.853595Z|f784e1c73dcdafec902e53d5c2fdb5c996c76b8e|47969585632/147754757083，amp|
+|19:41:41.702892Z|b103173fb36e7ae6c8cd9190cbf8efd9937cb3ef|47969585632/147756646069，amp，CAS后恢复|
+|19:43:07.575643Z|d5ce054eb877cdf596e4fd3dee86fe33cfac0053|47969585632/147757642799，root亲读|
+|19:53:34.263559Z|8c0448863f987b48f1321751da83a0b7426f13f2|47969585632/147764786065，matching/root|
+|19:55:04.407979Z|7b164488e7e1b835318880f61022e070bee49816|47969585632/147765887311，root亲读|
 
-17:43:37 matching新workflow遇409，立即native pull --rebase仍无执行环境；root重触发pure并亲读17:44真pull及两规，fb94329e重推成功。17:44:11.670621Z实题199965846B/18167files、余34154B，treea94eea98eec2953d341a40f017ff877c780c49e3；后续逐笔另计。
+19:36 matching workflow CAS和19:41 amp H4 source CAS后均立即尝试native pull --rebase，环境仍不可用，随后立即真实CI部分checkout/pull并读规，再推成功。19:31临时exec stores重置未丢外部已推文件；root重新核六份当前导航文件SHA，未重复任何科学计算。
 
-根C² workflow首入口48121319543在任何job/科学输入前失败；仅将runner路径移到可执行step的c7d06a78后，48122331925首次实际计算全成，artifact16196825330。没有把入口失败计pull或重复旧科学。matching旧phase selectedMagnitude用了旧span2.171e−7，64bcf099修为真实五列1.715474e−7，五条原signed区间和PDE gate不变；按已存五区间做精确de Casteljau，旧选定值明确弃用。
+## 原角载荷十六分区
 
-17:20共享403退避后17:31恢复的全部旧探测记录在前页；没有自动审批拒绝。新科学全部以真实原输入/已成artifact为消费者，未重建bank或重解旧列。
+下列48135495290各次实际pull和双规由amp逐日志核对。完整artifact/member/原物理身份保存在[正式收据](https://github.com/Rogerhu12/math-research-public/blob/1d0206fdc3768333e20b12124f82e834c1624e17/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R607-complete-angular-force-receipt.json)，root亲读此完整收据。33043原叶仅测新观察费用，21先成叶按索引/端点复用；未重算原物理中心。
 
-当前纯执行/格式审计的精确普通历史恢复见[索引](2026-12-08-e68bc6c3-execution-transcript-archive.md)。根e30452b0把完整22695B旧索引逐字保在c55f68af/blobd8ef8660，当前2983B，净省19712B；e3e3a119把24项旧格式枚举10806→1865B，原全文bf0c0f73/blobf5c284e1已重新验证，原24科学目标不动。results/open/log的原全文和字节/hash亦在索引；后续新增成本不从过时容量推称实际余量。
+|part|实际UTC 2026-12-08|完整HEAD|job|
+|---|---|---|---|
+|0|18:53:30.779454236Z|551a3a8374b299d9b075e70101adfaa09ac6418c|147722904295|
+|1|18:53:28.875523123Z|551a3a8374b299d9b075e70101adfaa09ac6418c|147722904333|
+|2|18:53:31.459780155Z|551a3a8374b299d9b075e70101adfaa09ac6418c|147722904411|
+|3|18:53:32.823606988Z|551a3a8374b299d9b075e70101adfaa09ac6418c|147722904285|
+|4|18:53:35.754091156Z|1870626706b522bcb69378ddd9377f3ed6aa64cb|147722904428|
+|5|18:53:34.011525865Z|1870626706b522bcb69378ddd9377f3ed6aa64cb|147722904424|
+|6|18:53:30.186867520Z|551a3a8374b299d9b075e70101adfaa09ac6418c|147722904291|
+|7|18:53:27.143899363Z|0e4491d4640a6d4d0606a98bf60951f682833465|147722904233|
+|8|19:06:39.250998183Z|b3ce3d64e57bc450c71094c829934bfeb2e181a9|147722904369|
+|9|19:08:00.695683315Z|3ce07668e2fe97894b4d32b691ffe4b95ca44252|147722904313|
+|10|19:08:21.226147020Z|83b0b626f07349ff5b00b5646cc7ce1d26e530ec|147722904232|
+|11|19:08:36.192354387Z|a5be6364744815e7fa9e0201465a488de10da673|147722904589|
+|12|19:09:13.714743935Z|f443f3fa47dfc78070c5fb2525aaef96eaa5af43|147722904308|
+|13|19:13:31.523050662Z|d9b8d2e9a6818b1b791b5a3413a720553283d7f7|147722904375|
+|14|19:14:21.240932015Z|7fed1c3f8fc863f174fc14bacd47afd194904615|147722904398|
+|15|19:14:30.245064138Z|c5bee22fa34d7eed488253f7fa46e5900d03196d|147722904471|
 
-## 18:17 actual pull
+19:43:09.053534Z完整题实测199974666B/18214files，余25334B，tree7ef767de6bcc9fde9f5c4feddd24b81dd03b280c；随后完整e′Z证明f199aec4新增11096B。旧execution两行政卷01715199/a5f238b0净省27636B，全科学原值不变，精确原文见[恢复索引](2026-12-08-e68bc6c3-execution-transcript-archive.md)。后续新增按逐笔净字节计，并在新actual pull复测。
 
-root native git pull --rebase was attempted and the selected environment remained unavailable. The continuing pure job 147697427972 in run47969585632 actually pulled at 2026-12-08T18:17:27.886675Z, HEAD e53f16a145ff9b7530597b74ab5daf52c3c4eebf; both rule blobs above were unchanged and root read the emitted comparison. At 18:17:29.919886Z its complete topic tree ca6fd713ac5d5e2fb91a4edc78dda7e58f918e6e had18174 files,199978902 bytes,21098 bytes remaining. Three subsequent ordinary metadata commits retained all scientific receipts and saved60421 bytes; this is separate from the actual pre-write capacity measurement.
-
-## Actual pulls after 18:17
-
-Every row below compares the same two README blobs above; neither changed. Readers are distinguished from root's own log review. All times are UTC on2026-12-08.
-
-| Time | Full HEAD | Run / job and reader |
-|---|---|---|
-|18:24:34.779726564|842286dcabdfc36a86cf4b9c3e21377658429d7d|48129777096/147702519199; matching, common-weight preflight only; original artifact ordering stopped before science|
-|18:29:38.695776596|c1aaed748c4c2c66ed2a69580d9b73b4894d508b|48129777096/147706091062; matching and root, successful common weights|
-|18:32:24.915919500|e44b0919c4f3e1081f3c8ec17614297fb6dd90a9|48131352639/147708064327; amplitude, new source window2|
-|18:32:27.531600552|e44b0919c4f3e1081f3c8ec17614297fb6dd90a9|48131352639/147708063720; amplitude, new source window0|
-|18:33:54.700000306|100ee4541f644d05d3a8f096bb615dd1ed646c9d|48131636226/147709061291; global and root, signed midpoint|
-|18:37:54.234004|f987a937db2509462db6039e58d27f2725779227|47969585632/147712085463; root, actual pull and capacity|
-|18:38:20.545073172|f987a937db2509462db6039e58d27f2725779227|48132500124/147712126938; root, complete five polar retraction|
-|18:41:20.271878200|4b7f056337b3ab295496668ebbdd41f09ef62469|48133135976/147714381779; matching, true phase arc0|
-|18:41:26.261149757|e6d18ef26d05b2f277e90350b27b53ba1d513900|48133135976/147714381729; matching, true phase arc2|
-|18:41:28.016315693|e6d18ef26d05b2f277e90350b27b53ba1d513900|48133135976/147714381594; matching, true phase arc3|
-|18:42:09.077677291|6884061110c28737bd33d8685d6719f661fd2a2c|48133135976/147714381166; matching, true phase arc1|
-|18:42:39.496126|373f687c02c9248a8fcf05cc3c014d9ec748de09|47969585632/147715416413; root and amplitude, after CAS|
-|18:51:39.231662|13a51121ff4e5439d83b22b8ac9772e97b7d3c48|47969585632/147721685303; root, actual pull and capacity|
-
-At18:41:41 the whole-positive proof write encountered a non-fast-forward/CAS conflict with remote1830050be3704b95b2db6c480458a1b3fd8b31f6. The immediate native pull attempt at18:41:44 still had no execution environment. The actual18:42:39 CI pull above and both rule comparisons were read before retry; the proof succeeded as7591e7fd20a034b5b4dce94934e035e97bcacc87. No force push was used.
-
-The measured topic at18:37:54 had199988463 bytes/18184files/tree4cdaf3c4a514d376c9454483902920c065fd5fc3. After four exact administrative replacements and subsequent proofs,18:42:41.245580 measured199952944 bytes/18189files/treea6e4123aaa3b68505b0e9f37d89d00e818cf67dc. At18:51:41.858818 the complete topic tree52c566cf7ca09455b0c02e7c6fa92175717dcb0f had199993293 bytes/18193files and6707 bytes remaining. The three later administrative replacements ddf7b67f/7cf83277/c9d41a87 released50615 bytes. Current science and all numerical receipts remain in place; exact history recovery is in the linked archive index.
-
-The following three further pulls also left both rules unchanged; root read all three complete log receipts.
-
-| UTC time | Full HEAD | Run / job |
-|---|---|---|
-|18:53:57.683566520|c3a7aaffed0a51e59968b1d1334e9929bd1303ae|48135642495/147723264092, complex regular Jost insertion|
-|18:54:51.013779576|9e5bd1324e7dd938414d5fd7736e047dab1d5fdc|48135810374/147723852258, signed original high polar source|
-|18:55:26.302047|d537b18716d97264a1d931648c135993a4766341|47969585632/147724261332, pure actual pull|
-
-The latter measured the complete topic at18:55:28.108555:199969721 bytes,18198files,30279 remaining, tree d6f3f68211e4b770027c371d19eac4a0f7a04e63. These are actual pre-metadata values.
-
-At19:02 root read the completed CAS-recovery job147727230371/run47969585632: actual pull18:59:45.214287Z at dd66ed9d3ba9f28cb1ff6796f7ae82bd9ee01dcf, both README blobs unchanged. The18:59:21 archive-index write had encountered remote608c45c5ee73cbb7453ad6e007c4c643ced4769d instead of expected2c6e41d3abc55b91fc4ba84fc1f1a3c98528f98e. An immediate native pull at18:59:27 again returned unavailable environment; the continuing actual CI pull preceded the retry. At18:59:47.198386 the topic was again199969721 bytes/18198 files/tree d6f3f68211e4b770027c371d19eac4a0f7a04e63,30279 remaining.
-
-## Actual rule reads through19:28 UTC
-
-Root personally read each complete job receipt here; the agents' preceding reads are also identified. Every actual pull checked the unchanged root/topic blobs b9484a599d60e395cafa7258690df32bca330fc2 and7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. Reading old scientific logs is not a new pull.
-
-| UTC on2026-12-08 | Full HEAD | Run/job and readers |
-|---|---|---|
-|19:03:44.667993|6fc42c5a939e121393eef47f1711b7b70c44d770|47969585632/147729995031; root|
-|19:05:00.223630629|a5f17d92ba4370cf2ccaad56e6278eda8a993702|48137797487/147730897509; matching and root; three angular slots|
-|19:09:42.888228|e0127a57b21d2b4af97ad1f598421b73f089aa36|47969585632/147734181633; root|
-|19:15:36.630156|7e9e9c61034ec3f5308749ae3af081d223344ed7|47969585632/147738399871; root|
-|19:23:24.383552|857521eb77838a7b11935ed143ca54e4ee5853e3|47969585632/147743874961; matching and root|
-|19:24:07.921322|e1e8c1d7805df1a2f16b484bbe5b334b172df8b0|47969585632/147744387941; matching and root; CAS recovery|
-|19:24:51.603655074|2ca4366eca9f8fe87c7eb38bda2f1510d616bed0|48141718037/147744862500; matching and root; eight new adjoints|
-|19:25:20.664513|c8ba5934670cacff28578ea882c4eea2e26bd683|47969585632/147745238809; amplitude and root|
-|19:26:38.797029|5f23da2c44c477cdc0acd6d6c796fb5299534dda|47969585632/147746127946; global and root|
-|19:28:10.008418|e678d413c4b396fcb76f226c93e36b54b1f04dac|47969585632/147747167006; root|
-
-After the19:23 pull the first observation source hit CAS (expected main prefix b7af680b, remote3f3fb2d4). Matching immediately attempted native git pull --no-stat --rebase; no execution environment was available. The19:24:07 real CI pull and rule reads preceded successful source d6828ff048269099db86823e0de3d185334c3b26. No force push was used. Root's further native pull before reviewing the19:28 job also found the selected environment unavailable.
-
-Complete topic capacities:19:03:47.485564,199993391B/18200files/tree f6e83b5c894810b79566e1161906591ed1dbec69;19:09:45.247041,199979132B/18202/tree5bbc68ee6100e95a0c92305dc491686ca4a577cb;19:15:38.388743,199989936B/18203/tree b7896cbc6031da2d59667855248977264eba1b8e. After seven verbatim-science administrative recoveries,19:23:27.394118 and19:24:09.603631 both measured199910847B/18203/tree c77cb2dc45c338b550c8765797e9662e204b03df. At19:25:22.730431:199923217B/18205/tree24719722fb21d4c9e81ffd2e298eae53ee77b5f0;19:26:40.837251:199939764B/18207/tree13fc49492480970d8ac64e8f3e5bc860fb91e4f2. Latest19:28:12.415369:199963522B/18210/tree d58e29c356e954dc2840deab8aa014ec132ab49e,36478 remaining before metadata.
-
-The temporary root execution runtime was reset at19:31. All six current navigation files were fetched again and matched their preceding Git blobs. No external write from the interrupted preparation occurred; the scientific commits and all nineteen current administrative recoveries remain intact. Native failure did not stop the mathematical work or the verified CI pulls.
+八新转置48141718037实际pull：北19:25:32.341491440Z @5e1235908103ee73724a33d53fb1dc5bb911ef6d/job147745159276；南19:25:49.249861877Z @f4d21d2bd7116c8765e95c3d3ff44807dd1202ea/job147745159405；合并19:51:59.507237045Z @a8d33aa80b47f889231295d698c709e0628a6359/job147763708358，matching亲读双规同。南端/内16207218540/16208489889，北16209665419/16210235071，完整4120×355×8工件16209210399。16Z首片19:52:55读637496a0，早于新增逐模质量源；不冒称早产物已有该新量。
+19:55:06.440020Z实题199986446B/18215files，余13554B/tree4919f2fa3a34a549f55d471accc8977f0232df53。此后仅把本台账和恢复索引各自完整前版定钉普通历史，腾出导航容量；数学文件不动。
