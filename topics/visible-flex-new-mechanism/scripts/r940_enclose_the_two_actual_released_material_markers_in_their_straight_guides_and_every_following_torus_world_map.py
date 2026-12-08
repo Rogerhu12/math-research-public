@@ -123,7 +123,7 @@ def compile_kernel():
     # Reuse the D1/D2/D3 enclosures and exact dyadic reader from the endpoint test.
     code=getsource(base.write_cpp).split("    Path('prove-new-endpoint-pair.cpp')")[0]
     code=code.replace('def write_cpp():','def common():')+'    return core+cc+geom\n'
-    globals_src={'chain':chain,'Path':Path}
+    globals_src={'chain':chain,'Path':Path,'__file__':base.__file__}
     exec(code,globals_src)
     older=Path(base.__file__).with_suffix('.cpp').read_text()
     prefix=older[:older.index('J actual(')].replace('groups[3]','groups[4]')

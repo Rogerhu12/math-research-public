@@ -217,7 +217,7 @@ jobs:
           github-token: ${{ github.token }}
           name: true-physical-torus-both-rolling-feet-and-full-registered-tensor
           path: topics/visible-flex-new-mechanism/three-foot
-      - name: Bound the straight-guide endpoints, all ambient updates and a long terminal diameter pair
+      - name: Compile the shared endpoint kernel and bound both straight-guide chords and image diameter
         working-directory: topics/visible-flex-new-mechanism
         run: python scripts/r940_enclose_the_two_actual_released_material_markers_in_their_straight_guides_and_every_following_torus_world_map.py
       - uses: actions/upload-artifact@v4
