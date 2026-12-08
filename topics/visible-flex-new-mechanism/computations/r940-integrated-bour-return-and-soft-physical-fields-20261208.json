@@ -1,5 +1,5 @@
 {
-  "entry": "full_density_newton.py",
+  "entry": "true_newton_world.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -488,13 +488,17 @@
     "full_density_newton.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_solve_the_space_time_normal_newton_equation_for_a_common_canonical_density_with_actual_period_area_motion_and_curvature_constraints.py",
       "8cc901ab382031ec77e534d70645cba70c6eb139"
+    ],
+    "true_newton_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_complete_spacetime_newton_normal_fields_on_the_returned_torus_with_nonlinear_period_area_and_material_metric_control.py",
+      "34e16d60dd2f65781e81a3c378fc3737271d2e7f"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Full simultaneous marked-density linear equation with true physical contact, area, period and motion cotangents",
+  "subject": "Price the true nonlinear physical field under two full normal-density Newton directions",
   "additional_previous": [
     [
       16179384245,
@@ -523,6 +527,10 @@
     [
       16214531906,
       "3980a0473012b04a2919019b7ab4986673b62d54ee3fff323a4563944d3475f7"
+    ],
+    [
+      16214919491,
+      "2ee966a59cde4a1013da50e2c1708248d027e52493fb9d0d1e9b0a6760460e4d"
     ]
   ],
   "restore_members": [
@@ -549,6 +557,7 @@
     "compact-window-physical-curvature-correction.npz",
     "new-compact-support-physical-audit.npz",
     "compact-physical-late-time-correction-and-all-unchanged-stations.json",
-    "canonical-normal-density-physical-shape-directions.npz"
+    "canonical-normal-density-physical-shape-directions.npz",
+    "complete-simultaneous-density-normal-world-steps.npz"
   ]
 }
