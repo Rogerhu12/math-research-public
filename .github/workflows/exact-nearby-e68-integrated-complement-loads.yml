@@ -1,0 +1,102 @@
+name: Integrate the complementary physical loads against cubic radial moments
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-integrated-complement-loads.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-*-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R562-whole-material-body-transfer.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R570-original-twenty-five-mode-degree.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R580-interior-physical-lock.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47927124421
+          github-token: ${{ github.token }}
+          pattern: material-eight-shard-*-47927124421
+          path: ${{ runner.temp }}/banks
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47935367082
+          github-token: ${{ github.token }}
+          pattern: spline-border-*-47935367082
+          path: ${{ runner.temp }}/high
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47937527657
+          github-token: ${{ github.token }}
+          pattern: spline-*-border-*-47937527657
+          path: ${{ runner.temp }}/spline
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47953742924
+          github-token: ${{ github.token }}
+          name: meridian-radial-complement-47953742924
+          path: ${{ runner.temp }}/radial
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes "$RUNNER_TEMP/science"
+          (while sleep 2400; do sync_rules; done) &
+          old=$!
+          trap 'kill "$old" 2>/dev/null || true' EXIT
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP/banks"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16083758247/zip" > reference.zip
+          unzip -q reference.zip ritz-clock.json directional-head.json
+          echo 'f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d  ritz-clock.json' | sha256sum -c -
+          inputs=()
+          for i in {0..23}; do
+            dir="material-eight-shard-$i-47927124421"
+            (cd "$dir" && sha256sum -c hashes.txt)
+            inputs+=(--bank "$dir/rows.bin")
+            high="$RUNNER_TEMP/high/spline-border-$i-47935367082"
+            if [[ "$i" == 0 ]]; then high="$RUNNER_TEMP/spline/spline-high-border-0-47937527657"; fi
+            low="$RUNNER_TEMP/spline/spline-low-border-$i-47937527657"
+            (cd "$high" && sha256sum -c hashes.txt && test -s summary.json)
+            (cd "$low" && sha256sum -c hashes.txt && test -s summary.json)
+            inputs+=(--high-border "$high/border.bin" --low-border "$low/border.bin")
+          done
+          node "$RUNNER_TEMP/science/2026-12-07-e68bc6c3-R581-locked-terminal-local-coefficients.mjs" physical.ndjson
+          python "$RUNNER_TEMP/science/r508_physical_material_integral/material_terminal_projected_loads.py" --clock ritz-clock.json --head directional-head.json --radial "$RUNNER_TEMP/radial/penalties.bin" --local physical.ndjson "${inputs[@]}" --part "${{ matrix.part }}" --out "$RUNNER_TEMP/extreme.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cubic-complement-loads-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/extreme.json
+          retention-days: 1
+

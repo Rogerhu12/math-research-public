@@ -29,7 +29,7 @@ def radial_file(path):
     if len(data)!=4119 or np.any(data[:-1,1]!=data[1:,0]):raise ValueError('incomplete radial grid')
     return data
 
-def sources(B,l,r,table,theta=.05):
+def sources(B,l,r,table,theta=.05,details=False):
     h=(r-l)*(1+2e-12);T=h/11
     si=subset(B.starts,l,r);ci=subset(B.clock[:,0],l,r)
     c=B.clock[list(ci)]
@@ -76,10 +76,13 @@ def sources(B,l,r,table,theta=.05):
     # Every zero-end complementary field is orthogonal to constants in value,
     # so the fixed angular vector subtracted from each value row integrates out.
     complement2=h*np.array([(fdspan+fd+T*(fvspan+fv))**2,(T*sum(dirs))**2])*(1+2e-9)+1e-140
-    return base+np.array([wd,wa,wv]),weak2,complement2
+    result=(base+np.array([wd,wa,wv]),weak2,complement2)
+    if details:return (*result,np.asarray([fd,fv,*dz])*(1+1e-10)+1e-143)
+    return result
 
 def prepare(B,local,radial):
     N=len(radial);aux=np.zeros((N,3));weak=np.zeros(2);res=np.zeros(2)
     for i,(l,r,*_) in enumerate(radial):
         aux[i],w,z=sources(B,l,r,local);weak+=w;res+=z
     return aux,weak*(1+1e-9),res*(1+1e-9)
+
