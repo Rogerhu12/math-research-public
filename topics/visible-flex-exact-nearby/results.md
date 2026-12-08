@@ -95,3 +95,6 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 - **R591 已证明**：[新47模态旋转根的完整物理signed相位](results/R591-the-signed-physical-phase-at-the-forty-seven-mode-rotation-root.md)：两移动对齐帽和23177中间闭格，.69252788056<b<.70718570481；含旧整数箱，故同点全j主弦乘j>.5714555。新解析labels和全匹配分别续付。
 
 - **R592 两真实曲率标签已证明**：[同一P46旋转根的完整解析坐标](results/R592-analytic-characteristic-coordinates-at-the-forty-seven-mode-rotation-root.md)441787d6。两逆曲率标签共同解析于带>.00384893、复导<1.671，全部实三导及更紧正向a/χ三导已付；新两根密度和完整one-foot<1.185241e−7，不移用P24帽或全角逆。
+
+- **R593 已证明**：[同一P46实际根的完整两帽及双向混块](results/R593-complete-physical-caps-at-the-forty-seven-mode-root.md)（2af0a6ae、b84bd7e6）。新全正form/两正领/根四导/真labels/全零中转及ε1e−8真握齐付，J2^42/46双帽和<.017336910/.006880150。新16阶径向列、九个低cut与H2^42真实混块另齐付；J32768全帽和<85.416512781、混和<.936995127。只复用确含当前metric/root的uniform scalar箱，未搬P24完整算子。
+- **R594 已证明**：[同一P46根的完整无限匹配压缩](results/R594-the-infinite-matching-compression-at-the-forty-seven-mode-rotation-root.md)（ca994a06）。全部中转、两真帽、北伴随和真mixed价在五块12权层内，剩36,657绝对频率、高逆<4.979874、余>.26252399。真正有限Schur和材料/迹范数接口、完整非线性族继续。
