@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "ed5183d673a2759386b0311df529294f8e798581",
+  "reviewed_commit": "303f27f0e54048bcb58a9cf70d4c7b996a47cb0f",
   "entries": [
     {
-      "number": 1420,
-      "source": "notes/2026-12-08-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md",
-      "source_blob": "0a26447da0240ce16891fd109ccd7ac96b45f922",
-      "result": "results/R1420-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md",
-      "title": "两原秩二曲线的四个完整旧交换与两个真signed单位",
-      "summary": "在同一原AD乘积上校准2、3处实际SU交换的符号均为负，得到四原tensor精确符号(+,-,+,-)。新增E−1800保持完整2/3/5旧向量与固定代数尺度；两个局部投影成为真signed单位。两单位比的二阶系数为原首导乘积−2a1d1/o，两个零质量投影之和的三阶系数为原楔4(a1d2−a2d1)，没有从单位质量推出这两项非零。"
+      "number": 1421,
+      "source": "notes/2026-12-08-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md",
+      "source_blob": "502210b5d552e3158df467d6800754ec73fc5ec9",
+      "result": "results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md",
+      "title": "两个原惯性首矩的完整范数壳、固定权二形式与原留数读取",
+      "summary": "在disc3最大阶全部范数壳上保原旧表，RC核的两次p整除给真整形式H_p；包括所有高p壳和old Euler因子的完整q展开证明UH_p=−12(p+1)δτ_p M_ij,p f75^[M]模p。两个原曲线只改变真实标量，不改变固定Hecke行。绝对Cartier与固定模参数、Lang迹将标量精确读为E75原点二阶系数及全部SS两jet留数，系数域L及Frobenius半线性均保留。仍待证明无穷p至少一个真实标量非零。"
     }
   ]
 }
