@@ -4,23 +4,23 @@ import subprocess
 import spline
 
 EXTRA=r'''
-struct Data {V x,u,v;};
-struct Block {Data a;int i,j,ni,nj,left=-1,right=-1;};
+struct SpatialBounds {V x,u,v;};
+struct Block {SpatialBounds a;int i,j,ni,nj,left=-1,right=-1;};
 vector<Block> hier;
 vector<P> early,late;
-vector<Data> tiles;
+vector<SpatialBounds> tiles;
 using UV=array<V,2>;
 array<array<vector<UV>,5>,5> tab;
 double radius_upper;
 long long visit=0,big=0,disjoint=0,station=0,near=0,finevis=0,openpairs=0,deep[5]{};
-Data spatial(const P&a,const P&b){
-    Data q;q.x=a[0][0];q.u=scalev(5,subv(a[1][0],a[0][0]));q.v=scalev(5,subv(a[0][1],a[0][0]));
+SpatialBounds spatial(const P&a,const P&b){
+    SpatialBounds q;q.x=a[0][0];q.u=scalev(5,subv(a[1][0],a[0][0]));q.v=scalev(5,subv(a[0][1],a[0][0]));
     for(auto *p:{&a,&b})for(int i=0;i<6;i++)for(int j=0;j<6;j++){
         cover(q.x,(*p)[i][j]);if(i<5)cover(q.u,scalev(5,subv((*p)[i+1][j],(*p)[i][j])));
         if(j<5)cover(q.v,scalev(5,subv((*p)[i][j+1],(*p)[i][j])));
     }return q;
 }
-Data together(Data a,Data b){cover(a.x,b.x);cover(a.u,b.u);cover(a.v,b.v);return a;}
+SpatialBounds together(SpatialBounds a,SpatialBounds b){cover(a.x,b.x);cover(a.u,b.u);cover(a.v,b.v);return a;}
 UV uvunion(UV a,UV b){cover(a[0],b[0]);cover(a[1],b[1]);return a;}
 void window_table(){
     for(int q=0;q<=4;q++)for(int p=0;p<=4;p++){
@@ -62,7 +62,7 @@ bool near_pair(const Block&A,const Block&B){
     return aa.l>0&&bb.l>0&&(aa*bb-sq(ab)).l>0;
 }
 bool nonzero(I a){return a.l>0||a.h<0;}
-int separate(const Data&a,const Data&b){
+int separate(const SpatialBounds&a,const SpatialBounds&b){
     V d=subv(a.x,b.x);if(length_sq(d).l>sq(2*I(radius_upper)).h)return 1;
     if(nonzero(dot3(d,a.u))||nonzero(dot3(d,a.v))||nonzero(dot3(d,b.u))||nonzero(dot3(d,b.v)))return 2;
     return 0;
@@ -77,7 +77,7 @@ ofstream unresolved;
 int refine_limit=380;
 void fine(const Slab&a,const Slab&b,int t,int pa,int pb,int depth,long long address,int &count){
     count++;finevis++;
-    Data x=spatial(a.ends[0],a.ends[1]),y=spatial(b.ends[0],b.ends[1]);
+    SpatialBounds x=spatial(a.ends[0],a.ends[1]),y=spatial(b.ends[0],b.ends[1]);
     int done=separate(x,y);if(done){if(done==1)disjoint++;else station++;return;}
     if(depth>=14||count>refine_limit){
         unresolved<<t<<" "<<pa<<" "<<pb<<" "<<depth<<" "<<address<<"\n";openpairs++;return;
