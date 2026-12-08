@@ -8,6 +8,8 @@
 
 ## 新增结论与近期真实计算
 
+- [真实开腰极射线四材料＋三物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)独立谱峰.194198；[原材面积响应两物步](results/R940-the-actual-polar-Jacobi-area-and-the-literal-product-seat-have-a-complete-relative-area-registration.md)在另一实体将软面积债降至.00546237、κ1.09226。
+
 - [整球四个真物步](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)使固定目标注册峰.379960→.320302、实际极帽κ1.314643→1.196720。[两真开端的整盘相对面积配准](results/R940-the-actual-polar-Jacobi-area-and-the-literal-product-seat-have-a-complete-relative-area-registration.md)给周期生成迹和正向全延拓。
 
 - [实际外环焦点的严格半径窗口](results/R940-the-actual-outer-annulus-focal-witness-leaves-a-strict-window-above-the-required-initial-diameter-radius.md)：工作r失效，单点临界半径[.95358207306,.95358207492]仍高于D/10；只续844余盒，全部旧叶按r单调继承，未冒全管。
