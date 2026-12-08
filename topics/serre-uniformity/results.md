@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2119-original-prime-saturation-and-joint-kummer-images**（已证明）：[完整证明](results/R2119-original-prime-saturation-and-joint-kummer-images.md)。任实际p>37，对同p所有原曲线全tors及所有二次D^ab（含p歧）合域，加任正常底e_L满足某ℓ-adic gap的L^ab，原E与任Q-CM A均p^a饱和，H¹(Q,A[p^a])限制注入。绝不可约时独立真实Selmer/点类给全联合(A[p^a])^j；多p≡5mod12的全部2^t原signed marks在同一B1和同一底上有精确p^{2Σ(a−s_p,S)+}次数及各p直积。CM分歧只不强称不可约；保留有理index，不假原点p-primitive或秩界。
+
 - **R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders**（已证明）：[完整证明](results/R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders.md)。五域真实E[2P]≅同一A[2P]下，任原p>37及任B，所有r|gcd v_q(B)均惰于k且真E[r]≅A[r]，无旧5,000,001阈值或p同余限制；r=d由完整level1固定空间证书排除，r≠d用精确C4惯性类型及X(d)全部尖点H≤27。得到全2^bP·rad(g)原Tate号/CM范数下界，d∤g及所有split辅助r幂排除；不把旧r3情形重计，g1与辅助高幂仍不由此解决。
 
 - **R2119-the-full-third-division-module-for-cubical-pole-factors**（已证明）：[完整证明](results/R2119-the-full-third-division-module-for-cubical-pole-factors.md)。五域真实E[2P]≅A[2P]下任p>37、任同余及r=0/1正规化，B cube时全排d11；其余四域由四条原3线的u/β平方类、D8同sign内自同构及4个固定好迹校掉标量，给同一A的真E[3·2^bP]≅A[3·2^bP]。所有原极在Q√3d裂；裂极同一Tate号迫π≡s_q mod m=3·2^bP，q≥(d+1)(m/2)²−m+1，惰极q≡−1modm。原R1297的p1mod3 d11/大阈值3模仅作已知基线，不重计；新证无需5,000,001阈值或新增p扫描。

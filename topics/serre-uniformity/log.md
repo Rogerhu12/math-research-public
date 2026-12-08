@@ -144,3 +144,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域真实E[2P]≅同一A[2P]下，任原p>37及任B，所有r|gcd v_q(B)均惰于k且真E[r]≅A[r]，无旧5,000,001阈值或p同余限制；r=d由完整level1固定空间证书排除，r≠d用精确C4惯性类型及X(d)全部尖点H≤27。得到全2^bP·rad(g)原Tate号/CM范数下界，d∤g及所有split辅助r幂排除；不把旧r3情形重计，g1与辅助高幂仍不由此解决。
 核验：22480全文root/global独审；root另以Delta q-product、全系数行和独立Gauss消元核五行表；MS§4–6、Carayol、CEGS当前§1.4、Ash–Stevens权界及Berger2≤k≤r+1原文已核；精确同一A、r=d、r3、坏位与真Tate商均覆盖。
 实际pull回执：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-original-prime-saturation-and-joint-kummer-images.md完整证明及五表同步。
+任实际p>37，对同p所有原曲线全tors及所有二次D^ab（含p歧）合域，加任正常底e_L满足某ℓ-adic gap的L^ab，原E与任Q-CM A均p^a饱和，H¹(Q,A[p^a])限制注入。绝不可约时独立真实Selmer/点类给全联合(A[p^a])^j；多p≡5mod12的全部2^t原signed marks在同一B1和同一底上有精确p^{2Σ(a−s_p,S)+}次数及各p直积。CM分歧只不强称不可约；保留有理index，不假原点p-primitive或秩界。
+核验：35187完整源root/kummer/global核；14865联合扩展root全文核；z_ℓ标量lift、有限商comm纯ℓ、任意affine cocycle固定点、CM ram中心化及实际2^t模不混淆均明证。
+实际pull回执：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。

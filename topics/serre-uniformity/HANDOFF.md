@@ -52,3 +52,13 @@ root串行五表/正式results；各代理HOLD main，可冻proof blob。global�
 
 
 本次推前实际同步：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：fullp
+
+**R2119-original-prime-saturation-and-joint-kummer-images**（已证明）：[完整证明](results/R2119-original-prime-saturation-and-joint-kummer-images.md)。任实际p>37，对同p所有原曲线全tors及所有二次D^ab（含p歧）合域，加任正常底e_L满足某ℓ-adic gap的L^ab，原E与任Q-CM A均p^a饱和，H¹(Q,A[p^a])限制注入。绝不可约时独立真实Selmer/点类给全联合(A[p^a])^j；多p≡5mod12的全部2^t原signed marks在同一B1和同一底上有精确p^{2Σ(a−s_p,S)+}次数及各p直积。CM分歧只不强称不可约；保留有理index，不假原点p-primitive或秩界。
+
+核验：35187完整源root/kummer/global核；14865联合扩展root全文核；z_ℓ标量lift、有限商comm纯ℓ、任意affine cocycle固定点、CM ram中心化及实际2^t模不混淆均明证。
+
+
+本次推前实际同步：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。
