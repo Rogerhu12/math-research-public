@@ -209,3 +209,8 @@
 ## 第100补篇
 
 [第100：原全部q+1行的S4自由轨及三类短轨给显式24次根；真实四个旧标轨的固定二次域恒等再付完整48/96次幂。原C由真half及Weil互反为8次幂。所有旧射线均覆盖，但这些固定2、3幂不提供大奇study p的原非消失。](results/R57-one-hundredth-supplement-the-complete-four-colour-product-is-a-ninety-sixth-power-and-the-original-miller-value-is-an-eighth-power.md)
+
+
+## 第101补篇
+
+[第101：完整原Hecke函数及全部移动除子真正降到原E219/Fq，真实两标为O、−P；又有保B^8的非平凡字符降到固定P¹，标值v=±73/11，逐β对为固定genus1的真二次范数。实际half-Lang Hecke式、全Cartier/resultant与规范Miller商均明确；末端原值比较仍未证明。](results/R57-one-hundred-first-supplement-elliptic-and-rational-line-descent-of-the-entire-original-marked-hecke-product.md)
