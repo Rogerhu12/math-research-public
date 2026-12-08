@@ -17,3 +17,13 @@ R1332全文及GQ.2原二挠判别式量词已核；只用已证原单p输入完�
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 18:33 UTC ref更新遇服务端UNKNOWN，检查main确认未生效；立即执行上述actual rebase并重新核三README，于18:43 UTC在新head重建本次提交。原生18:40 UTC复试仍不可用；完整待提交证明一直保留。
+
+## 本次完成：retainedcubes
+
+**R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets**（已证明）：[完整证明](results/R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets.md)。0<J<1728、S0空且原分子cube时，单一真实pole类b留下m=P/b。其远离原分子的每n|m有canonical根迹a/c、c^n=H，完整整数Qn为有号cube且2c−a=4w³；任p1 mod3全部层皆在此范围。真实t模9给p4/7 mod9全层入b（v3J≥6），一般q给带H^(1−n)的准确cubic符号；自身p接触另精确Qp^j=p^j y³并保p^(−2j)校正。四CM原普通纤维固定J剩余，对同一全部divisor集合给31/17非平剩余发生总≤2、9/21总≤1，含重复深度；未通过的所有原层同时落入同一类阶，不扩大原p扫描。任大类阶及通过余类仍留。
+
+全文、所有保留除数的同一全局根、原整立方分解及own-p接触校正已核；root独立执行20条有限域证书和全部成对/三重预算，两同伴全文复核。辅助有限域表只限制真原剩余类，没有把中间不变量视为异常曲线，也未推出数值P绝对界。
+
+本次实际同步：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

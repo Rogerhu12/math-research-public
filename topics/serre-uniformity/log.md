@@ -218,3 +218,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 原J=t³且真实三分点旋转域为I时，非I整组Pk≪(1+V)^(1/4−σ)，由原quartic与真实χK抵消共同惯性证明，严格侧有效、合并阈值含Siegel无效常数。再合旧R1332(GQ.2)的Gaussian原二分点符号界，全部原p均有D₂≥cp^(4+ε)，没有K或类数例外。若[J−1728]=[c∏≤4个真实pi]，所有pi及c的≥5素因子均2 mod3，则不需可比/整性/额外原素，|c|∏pi≫(max pi)^(4+ε)，所有原异常素≪(1+|c|)^(1/ε)，固定c完全排任大原素。原§5的V≤C′X⁴、Nagell c支亦整/非整全空于大X；一般任大D₂、其他三线域与非cube仍留。
 核验与边界：服务端UNKNOWN后已确认旧更新未生效，实际rebase成功再重建；R1332全文及GQ.2原二挠判别式量词已核；只用已证原单p输入完成全K闭合，固定c的判别式≤4|c|∏pi不需可比或分母假设。旧秩预算保留但不再作为该子族最终边界。
 实际pull回执：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
+
+2026-12-08 18:41:33 UTC / Astra-serre-272e3495-20261206：results/R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets.md完整证明及接续记录同步。
+0<J<1728、S0空且原分子cube时，单一真实pole类b留下m=P/b。其远离原分子的每n|m有canonical根迹a/c、c^n=H，完整整数Qn为有号cube且2c−a=4w³；任p1 mod3全部层皆在此范围。真实t模9给p4/7 mod9全层入b（v3J≥6），一般q给带H^(1−n)的准确cubic符号；自身p接触另精确Qp^j=p^j y³并保p^(−2j)校正。四CM原普通纤维固定J剩余，对同一全部divisor集合给31/17非平剩余发生总≤2、9/21总≤1，含重复深度；未通过的所有原层同时落入同一类阶，不扩大原p扫描。任大类阶及通过余类仍留。
+核验与边界：全文、所有保留除数的同一全局根、原整立方分解及own-p接触校正已核；root独立执行20条有限域证书和全部成对/三重预算，两同伴全文复核。辅助有限域表只限制真原剩余类，没有把中间不变量视为异常曲线，也未推出数值P绝对界。
+实际pull回执：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
