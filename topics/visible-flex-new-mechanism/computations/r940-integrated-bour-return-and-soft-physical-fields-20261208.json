@@ -1,5 +1,5 @@
 {
-  "entry": "clear.py",
+  "entry": "support.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -25,14 +25,14 @@
       "topics/visible-flex-new-mechanism/scripts/r940_measure_an_entire_torus_about_the_unoffset_bour_contact_curve_with_pointwise_constant_axis_speed_and_real_nonround_sections.py",
       "e9480dbeab83723985569c919f70a645b925f912"
     ],
-    "clear.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_trade_excess_real_motion_for_focal_and_two_foot_clearance_on_the_actual_unoffset_bour_centerline.py",
-      "3fd086b514ea5a61d9352438dcdb8156dc8d6bdb"
+    "support.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_current_bour_tube_metric_in_area_corrected_plane_support_functions_and_two_free_material_coordinates.py",
+      "e7becacd5f70994ccaf40af1ceb0ad3263df533a"
     ]
   },
   "previous": [
-    16153215582,
-    "509a5c54ba7ed7aa071d25ffb21a471151f843ad5e8329cb6980b6d6b4763f93"
+    16153271088,
+    "5639a1f385164cacb72367c5129f0cd6b207b9f944850f4cb9ba65037e453d6b"
   ],
-  "subject": "Continue only the accepted new unoffset centerline, using both true signed endpoint controls and every centerline normal radius to recover extra thickness."
+  "subject": "Solve every normal-section length and total area exactly on each nonround moving unoffset torus, then vary its physical supports and two full material coordinates under actual focal and rolling checks."
 }
