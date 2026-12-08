@@ -6,7 +6,7 @@
 
 本会只写自身目录；根13另准既有只读source-sync。root唯一tree/ref/issue写者。original研究实际theta整格和原CM点评价；literature研究原40类权和移动division向量；global研究真整Hecke上的四torus周期关系及初始非零。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。[results](results.md)索引完整证明，[open](open.md)和[GAPS](GAPS.md)保真实缺口。
 
-[第42后完整H逐字归档](notes/handoff-through-the-original-signed-exchange-20261208.md)递归保存全部已读来源、文献核对、旧结论、scope和actual pull回执；归档逐字等于95a256417ab29127f9107f2b834765f3425737c1的H（blob afd220df962a808c1e209d53db83338e72b40dd3）。
+[第43后完整H逐字归档](notes/handoff-through-the-gaussian-sign-and-original-genus-operator-20261208.md)递归保存全部已读来源、文献核对、旧结论、scope与actual pull回执；逐字等于fb48d02df5784c082e3fd84f161e77418da2d5d2的H，blob fc722f6d82d9e32e820f444ec80d2e13907fa617。
 
 ## 开工文献与归先
 
@@ -20,16 +20,11 @@
 
 ## 当前原对象结论
 
-第35（10cd690d）原one-prime usual类、从任有限深非零到完整primary指数界；第36（583d1006）原六次Pell角；第38（dbda3067）完整旧Robert乘积与真双角CT；均沿用，参考unit不作原非零。
+第35原one-prime finite-depth非零给通常完整primary界；第36原Pell六次角；第38完整旧Robert值与真CT；第39真实BF全塔Euler除法、去面逐角整除及保阶有限—奇异律；第40真实visibility fiber与原$D_1$ Weil互易：均沿用归档全文，不重做。这些结果没有给原初始非零。
 
-第39（5908adbe）给真实BF全圆分塔整除$C_S=\prod(1+q^{-1}\sigma_q^{-2})$、同一$p$层有界分母、weight-one及全群环整降模、再去面逐角除法。每refinement仅一个原分量无条件$p$-usual，另一分量的singular坐标生成$(\epsilon U_J)$；真全塔有限—奇异律保持有限深阶。
+[第41](results/R57-forty-first-supplement-the-three-prime-beilinson-flach-class-and-its-original-cm-span.md)（a2440ae0，评论7507158234）：BF支持≤2为零；三支持两原usual、旧三arm strict。深$p^a$阶$p^j>1$使两原全primary有限、指数≤$p^{a-j}$，可添第四weak素同阶读取。首位非零类的共轭张成三行MW核；其各原分量落在同支持真signed CM span。均须初始非零。
 
-第40（fb7f0164）给原Robert加法Weil-resolvent及真实$B=(J_t\times E)/\operatorname{graph}(-Q_t)$有限visibility fiber。Jacobian另一resolvent补全角色；实际原$D_1$评价与Weil读数、$f(F_sD_1)/f(D_1)$的自足互易等值。函数非零未推出该点评价非零，固定Pell单位在weak ray的Kummer为零。
-
-第41（a2440ae0；评论7507158234）：[同系统三支持BF与同素CM span](results/R57-forty-first-supplement-the-three-prime-beilinson-flach-class-and-its-original-cm-span.md)。真实BF的$|I|\le2$类全局为零；$|I|=3$两原usual且三个选定旧arm whole-strict。阶$p^j>1$于深$p^a$则两通常全primary有限、指数$\le p^{a-j}$，可选第四weak素使原quartic quotient阶至少$p^j$。不加短素数界。
-首位若$x=k_I\ne0$，每允许新$t$有$\epsilon U_{I+t}\ne0$当且仅当$x_t\ne0$；三个旧finite行秩3、$x^c$张成其余子式核。每个$x_\delta$落在同$I$及old marks的R57.33真signed CM classes之$\mathbf F_p$-span。均不证明初始$x\ne0$。
-
-第42（95a25641；评论7507392928）：[逐素交换与真实quartic单位](results/R57-forty-second-supplement-exchanging-the-original-signed-primes-and-detecting-the-quartic-period.md)。固定准study $p$（split或inert），某真实四weak signed genus period为unit，等价于某真四single-arm quartic quotient的augmentation为unit。给定初始unit，可对任意$a$移到$p^a\parallel q_i+1$的R57.23稀疏包，全部六个原balanced签皆unit。用两原通常$\Sha=0$后的真三支类、两rank2行基交换和真实Chebotarev实现；交换只在mod$p$，不假定单一char0本征形式高深同余。Gaussian非零投影、honest线、逆Walsh和R22/R26给反向。
+[第42](results/R57-forty-second-supplement-exchanging-the-original-signed-primes-and-detecting-the-quartic-period.md)（95a25641，评论7507392928）：每准study $p$，原四weak signed unit存在等价真四single-arm quartic augmentation unit存在。给定初始unit，经真三支类、两rank2行基交换和Chebotarev，移到任深$p^a\parallel q_i+1$的Gaussian稀疏包，六个原balanced签皆unit；诚实线与逆Walsh给quartic unit。交换只mod$p$，不假单一char0本征形式高深同余。初始输入未证。
 
 ## 第43：Gaussian正号与原40类算子
 
@@ -49,11 +44,23 @@ $$
 $$
 模$p$乘数$(10/11)(343/361)$，$p>19$两共轭皆unit。**这是原tensor的Gaussian平均，未给原$x_k$点评价。**
 
-root、original、global独立核Gaussian正号；root、original、global逐项核40类、fine角色、实际dyadic轨道及球递推。审读凭据和raw blob在[本轮note](notes/the-gaussian-sign-and-the-exact-forty-class-operator-20261208.md)。新局部有限Weil整格及Rallis系数另审中，未提前当作原全局非零。
+root、original、global独立核Gaussian正号；root、original、global逐项核40类、fine角色、实际dyadic轨道及球递推。审读凭据和raw blob在[本轮note](notes/the-gaussian-sign-and-the-exact-forty-class-operator-20261208.md)。第43提交fb48d02df5784c082e3fd84f161e77418da2d5d2，评论7507786390。
+
+## 第44：惰性division处的整Weil格
+
+[完整证明](results/R57-forty-fourth-supplement-the-integral-oscillator-and-its-gaussian-local-factor.md)。对$m=p^a\parallel q+1$、$h=(q+1)/m$，实际有限Schrödinger格的exceptional $p'$字符整投影给
+$L_0\simeq O[C_m]/(1+t+\cdots+t^{m-1}).$
+Gauss迹为regular减quadratic；整Weyl基给$\operatorname{End}(L\bmod p)$一trivial加free，从stable endomorphism维1及$q\equiv-1\bmod m$得唯一长度$m-1$块，再Nakayama提升，不除$q+1$。真整向量及其对偶实现矩阵系数$T-1$；四处tensor逐面trace零，逐角除后在四个整商，联合增广在$O/mO$。
+
+root已逐式核Yang (1997) Theorem1.11(1.16)、Cor2.4(2.9)、Theorem2.6(2.18–19)。在full central $L/L(1,\epsilon)$归一化，概率投影贡献$(\eta^{\pm1}-1)/m$、两个未平均theta和各乘$m$、$c_q(0)=(1+q^{-1})^{-1}$计一次，合为$(q/h)(\eta^{\pm1}-1)$，$q/h$为unit。完美双线性配对无需除未知范数。旧向量、global Haar volumes与整系数场的全局比较仍须保留。
+
+原$k$的norm-one到projective torus经Hilbert90是square，原quadratic genus在其像上平凡。全周期必须保留全部similitude cosets和旧权。本篇只支付局部格与系数，未付原全局theta点评价。详见[核对note](notes/the-integral-oscillator-and-yang-normalization-audit-20261208.md)。
 
 继续直接找初始原signed周期、同原genus point-value或原quartic finite-depth非零。任意MW核、全函数非零、参考unit、全测度$\mu=0$均不支付原输入。无穷study $p$的初始原非零仍未证；固定曲几乎所有$p$与整个$\Sha$有限亦未证。
 
 ## 实际同步与规则
+
+source-sync29随本提交触发；完成前以下列实际pull为准，排队不算pull。
 
 source-sync28两库actual sparse partial clone和literal pull：公cef8ae02e1108d9c67d4bb6c8df2d928c0cd01ca @2026-12-08 05:34:54 UTC，私59fa21d99871a66e04fbf22ced539dee2a583c62 @05:37:27 UTC。run47995212702/job147236798488，decoded log7378B，SHA256 80ec0946bd35201f2b18f18bd8ca5ee063e2d0965752c48d8d1c9968448aa9d6；root全读，三README pins不变，两树clean。完整JSON在[第42note](notes/the-original-signed-exchange-the-quartic-unit-and-source-sync28-20261208.md)。
 

@@ -419,3 +419,12 @@ $$
  (1-z_{11}^2/11)(1-z_{19}^2/19+z_{19}^4/19^2)\mathcal R_K(f).
 $$
 The multiplier is a unit at both coefficient places for $p>19$. This evaluates a Gaussian average of the exact original tensor, not the original forty-term point value. No original horizontal nonvanishing or whole-primary finiteness is asserted from it.
+
+
+## R57.44 — the integral oscillator and its local Gaussian coefficient
+
+[Complete proof](results/R57-forty-fourth-supplement-the-integral-oscillator-and-its-gaussian-local-factor.md).
+
+For $m=p^a\parallel q+1$, the exceptional prime-to-$p$ character component of the true finite Schrödinger lattice is integrally $O[C_m]/N$. Its finite Weil trace is computed by a quadratic Gauss sum. The integral Weyl-operator basis of its endomorphisms has one trivial and otherwise free $C_m$-orbits; the stable endomorphism dimension and total dimension force the length-$m-1$ modular block. Nakayama lifts the identification without dividing by $q+1$. The perfect pairing realizes $T-1$ by actual integral vectors; four factors give trace-zero faces and the four integral quotients before any character specialization.
+
+For the local Gaussian pairing, the probability projector divides by $m$, the two unaveraged theta integrals multiply by $m^2$, and Yang's inert ramified coefficient is $(1+q^{-1})^{-1}$ in front of the full central $L/L(1,\epsilon)$. The product is $(q/h)(\eta(t)^{\pm1}-1)$, a unit times one angular difference. No second denominator Euler factor or unknown self-pairing is removed. This is a local normalization theorem, not original global genus nonvanishing.

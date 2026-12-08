@@ -231,3 +231,10 @@ $$
                        \sum_{b=0}^4z_{19}^bR_{19}^b .
 $$
 All old genus weights and the fine ring-class phases are retained, and the four moving division lines are unchanged. Its Gaussian average is a unit multiple of the unshifted Gaussian projection, with residue multiplier $(10/11)(343/361)$. That average does not determine the value at $x_k$ of the translated, generally non-Gaussian-invariant tensor. The initial original nonzero input for infinitely many study primes is still missing; neither original target is complete.
+
+
+## After R57.44: integral moving local vectors
+
+[R57.44](results/R57-forty-fourth-supplement-the-integral-oscillator-and-its-gaussian-local-factor.md) identifies the actual exceptional finite-Weil lattice with $O[C_{p^a}]/N$ and realizes the matrix coefficient $T-1$ with two integral local vectors. In Yang's full central $L/L(1,\epsilon)$ convention, the two unaveraged angular sums and the inert ramified coefficient give $(q/h)(\eta(t)^{\pm1}-1)$, where $h=(q+1)/p^a$. The denominator's Euler factor is already present.
+
+The original global comparison must still retain the old tensor, integral coefficient field, global volumes and all genus-weighted similitude cosets. The norm-one component alone loses the quadratic genus. Neither the local primitive coefficient nor its Gaussian pairing evaluates $(T_\theta f)(x_k)$ from R57.43. The original infinite-prime nonvanishing remains unresolved.
