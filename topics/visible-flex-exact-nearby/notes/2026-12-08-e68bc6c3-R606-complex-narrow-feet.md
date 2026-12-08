@@ -54,7 +54,7 @@ Let \(L_\sigma(h)\) be the resulting linear functional evaluated on the original
 \]
 The full three-by-three quadratic matrix is retained in the [short receipt](2026-12-08-e68bc6c3-R606-complex-narrow-feet-receipt.json). Its construction is \(Q_P+\operatorname{sym}(\ell_P,d_y)\), with \(\ell_P\) the angular derivative of the linear functional, not its value. The complete partial physical displacement is below \(3.174918\,10^{-11}\).
 
-The actual narrow H¹ norm is below the already priced \(1.345964\,10^{-13}\). Its complete reference displacement is therefore below \(5\,10^{-7}\). A straight physical-angle comparison segment stays in reference width .000607231, strictly inside .00067. This verifies the domain needed for the mean-value comparison in (1); it is not an assumption that all candidates in a larger box have the same displacement.
+The domain follows independently from the exact partial first-jet identity. Before a first exit from the candidate chart, the complete partial physical displacement above is below \(3.174918\,10^{-11}\). On the wider base chart \(|G_{N,\theta}|<6.894548(5.224934)\). A straight comparison segment stays in that wider chart by its own first-exit argument, so the actual reference coordinate has width below \(.00059+6.894548(5.224934)(3.174918\,10^{-11})<.000590001144\), strictly inside .00067. This prevents exit and validates the mean-value comparison in (1), without the previous middle-velocity energy price. See the [explicit complex-input correction](2026-12-08-e68bc6c3-R606-corrected-complex-middle.md).
 
 ## Absorbing the two endpoint terms exactly
 
