@@ -1,0 +1,8 @@
+{
+  "source_commit": "241f8386b6cb01778103bd10df507af14f9fcabe",
+  "retained_current_manifest": "results/runs/47979009406/extension-1-read-H040-soft-free270-original-trial-and-fine-Gram-field-after440/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2138,
+  "tracked_directory_before_bytes": 199077456,
+  "registry_sha256": "2e2a39612209c48511ea83b5c22f8622dcdd93540d42d8d67e882290c69b0722"
+}
