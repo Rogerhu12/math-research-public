@@ -1,7 +1,6 @@
 """Use both marked flat lattices in the finite-wave registration test, and assemble its actual physical two-Poisson cotangent."""
 import numpy as np
 from strip_minimax import price,test,values
-import exact_periods as hp
 
 
 def unit_hodge(H):
@@ -53,6 +52,7 @@ def relative(k,p,q,H0,H1):
 
 
 def physical_weights(o,k,weights):
+    import exact_periods as hp
     rho=o.density;mass=rho.sum();k=np.asarray(k)
     phases=np.exp(2j*np.pi*(o.U@k.T));m=np.einsum('ij,ijk->k',rho,phases)/mass
     w=np.asarray(weights).conj()
