@@ -52,6 +52,7 @@ on:
       - 'topics/visible-flex-new-mechanism/computations/20261208-the-seventh-actual-sphere-with-a-full-weak-round-density-objective-including-the-true-flat-collar-and-the-true-polar-disk.json'
       - 'topics/visible-flex-new-mechanism/computations/20261208-test-the-saved-common-negative-pressure-footprints-at-separate-true-geometric-amplitudes.json'
       - 'topics/visible-flex-new-mechanism/computations/20261208-move-the-real-seventh-sphere-by-the-two-entire-round-Green-pressures-and-finite-contact-tangents.json'
+      - 'topics/visible-flex-new-mechanism/computations/20261208-continue-the-true-ninth-closed-Green-sphere-in-a-larger-physical-space-with-all-real-contact-constraints.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -99,6 +100,7 @@ jobs:
             /topics/visible-flex-new-mechanism/computations/20261208-the-seventh-actual-sphere-with-a-full-weak-round-density-objective-including-the-true-flat-collar-and-the-true-polar-disk.json
             /topics/visible-flex-new-mechanism/computations/20261208-test-the-saved-common-negative-pressure-footprints-at-separate-true-geometric-amplitudes.json
             /topics/visible-flex-new-mechanism/computations/20261208-move-the-real-seventh-sphere-by-the-two-entire-round-Green-pressures-and-finite-contact-tangents.json
+            /topics/visible-flex-new-mechanism/computations/20261208-continue-the-true-ninth-closed-Green-sphere-in-a-larger-physical-space-with-all-real-contact-constraints.json
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -280,6 +282,10 @@ jobs:
           fi
           if [[ "$GLOBAL_RUN_MESSAGE" == *R940_ACTUAL_WEAK_RIESZ_PHYSICAL_STEP* ]]; then
             CFG='computations/20261208-price-the-weak-normalized-gradient-on-the-reconnected-physical-cap-and-move-the-same-smooth-shape-on-both-material-meshes.json'
+            echo "CFG=$CFG" >> "$GITHUB_ENV"
+          fi
+          if [[ "$GLOBAL_RUN_MESSAGE" == *R940_NINTH_WHOLE_GREEN_CONTINUATION* ]]; then
+            CFG='computations/20261208-continue-the-true-ninth-closed-Green-sphere-in-a-larger-physical-space-with-all-real-contact-constraints.json'
             echo "CFG=$CFG" >> "$GITHUB_ENV"
           fi
           if [[ "$GLOBAL_RUN_MESSAGE" == *R940_TRUE_WHOLE_ROUND_SHAPE* ]]; then
