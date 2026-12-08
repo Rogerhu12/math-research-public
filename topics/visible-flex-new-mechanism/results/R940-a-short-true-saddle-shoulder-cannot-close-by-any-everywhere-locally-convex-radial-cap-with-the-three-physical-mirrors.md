@@ -30,3 +30,16 @@ $$
 The difference between this lower bound and $1.04+1.164H$ is decreasing for $H\ge0$, since the slope of the square root is at most one. For $w=.02$, take $H\le3.476$: the difference exceeds $.3005$. For every $0\le w\le.02$, take $H\le3.49484$: the difference exceeds $.2907$. These comparisons can also be checked by squaring the two positive sides. The exact radial metric would give $L_{\rm strong}=L_{\rm weak}$, a contradiction.
 
 The geometric conclusion is about an exactly mirror-symmetric closed realization. The separate fine Cauchy calculation retained an actual closed-pole world representation and reduced its sampled log Gram peak from 1.79999 to .449055 at iteration 55. At that point the actual curvature reached 1.54533 and the least Gauss curvature was $-.35761$, with twice the maximum radius 9.65484. Further finite descent of the integrated objective to iteration 100 gave log peak .476878 and least Gauss curvature $-.38478$. The independent gradient comparison was .00814984193095 against .00814984194076. Source `2d607ba9690dbd3b14af07897db029aad7a0c89e`, trigger `08d8789147216427141d1db06cd6ece0b092cfa2`, run 48124698275, job 147684452282, artifact 16198025238 (901753 bytes, SHA256 `7ad92a98aae86105a774e6596ad38af2f412c729544c09379acf573a529eb00a`). This physical field is retained as a mixed-curvature construction input. It supplies no exact positive cap and is not a geometry certificate. The preceding length argument is independent of these approximations.
+
+## A quantified reverse turn required of a mixed return
+
+Use the heading convention above, and now allow arbitrary signed meridian curvature between the weak rim and the pole. Set $U=\int(\theta')_+\,d\ell$. The signed quadrant turn still fixes the lifted endpoint at $-\pi/2$. With $\delta=.15$, the entire heading then lies in $[-\pi/2-U,\delta+U]$. Put $v=(\delta-\pi/2)/2$, $z=(\delta+\pi/2)/2$ and $m=\cos(z+U)$. For $U\le .14$, projecting the weak chord onto the unit direction with angle $v$ gives
+$$
+ -b_e\sin v+H\cos v
+ =\int\cos(\theta-v)\,d\ell
+ \ge m L_{\rm weak}+r\{I-m(\pi/2-\delta)\},
+ \qquad I=\sin(-\delta-v)-\sin(-\pi/2-v).
+$$
+Indeed the heading must cross every value in $[-\pi/2,-\delta]$; $\cos(\theta-v)-m\ge0$ everywhere and $|\theta'|\le1/r$ bounds its rate on this necessary crossing. For a precise one-dimensional argument, integrate the nonnegative function of the heading against $r|\theta'|d\ell$ and use the fundamental theorem on a primitive between the endpoint headings. No monotonicity is required.
+
+Here $I>1.28962$ and $\pi/2-\delta<1.42080$. Substitute the strong-axis chord lower bound for $L_{\rm weak}$, $r\ge.82$, $b_e<1.04$ and $H\le3.49484$. The weakest comparison occurs at the largest $H$: the slope of the chord term multiplied by $m$ is at most $m\le\cos z<\cos v$. It also occurs at the smallest allowed $m$ since the strong length is larger than $.82(\pi/2-\delta)$. Even at $m=\cos(z+.14)$ the necessary right side exceeds the available chord projection by more than $.0158$. Thus every such exact mixed return needs $U>.14$ radians after the prescribed shoulder. At $w=.02,\ r\ge.941,\ D_0\le9.62$ the same expression gives $U>.189$ radians. An arbitrary inclusion of negative target curvature does not ensure this geometric turn.

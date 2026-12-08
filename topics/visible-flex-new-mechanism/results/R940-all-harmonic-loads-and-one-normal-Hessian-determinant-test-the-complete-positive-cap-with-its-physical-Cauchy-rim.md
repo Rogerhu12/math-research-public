@@ -57,3 +57,28 @@ Use the two previously stored, separately discretized parabolic rims from archiv
 The sampled fine-grid area Jacobian stays above .40151. Twice the largest sampled distance to the origin is 9.40000. Its three specified rim traces agree to $2.8\cdot10^{-15},5.6\cdot10^{-16},3.1\cdot10^{-16}$. Independently differentiating the original shoulder's rim position and its radial derivative gives discrepancies .002313 and .018596 from its stored angular and mixed jet slots (coarse values .006313 and .021128). The actual represented world cap therefore satisfies a consistent Cauchy trace of the reconstructed input, while the original shoulder still needs its own true boundary enclosure. Both the positive-curvature and isometry requirements fail on the global trials. Fourier sums and radial quadrature reported here are finite diagnostics.
 
 Source `a04166a875eefbfd672186a5266c0c2d0198e48e`, trigger `2e4aaedfbcd6d562d4b7f3b68993e6535470ecb0`, run 48123354193, job 147679654713, artifact 16196032270 (23016103 bytes, SHA256 `1a468cb7d746b3aa487ac8ea58cf1eafd1f7a1214b2063411d39bba07c291a7d`). The archive supplies both full physical coefficient arrays, the material rim, six world slots on a reduced reporting lattice and the price on each full material row.
+
+## Extension to a genuinely mixed disk with controlled negative Green potential
+
+For a radial mixed-curvature target keep the same full boundary Gram data, a genuine immersion, and the exact equation $(\Delta_g F)^\top=0$. It still follows from the disk Hopf differential that $F^*e=e^{2v}g$. Assume $|v|\le M$ and put $A_M=(e^{2M}-1)/M$ ($A_0=2$). The coefficient $b=K_g(1-e^{-2v})/v$ now need not be positive, but its negative part is bounded by $A_M(K_g)_-$. For any bounded nonnegative radial function $W$, the solution of $-\Delta_g T_W=W$, $T_W|_{\partial}=0$ has maximum
+$$
+ T_W(0)=\int_0^L\frac{\int_0^\ell W(s)a(s)\,ds}{a(\ell)}\,d\ell
+       =\int_0^1(-\log\xi)W(\xi)e^{h(\xi^2)}\xi\,d\xi ,
+$$
+where $g=e^{h(|z|^2)}|dz|^2$. This Dirichlet Green potential gives the following sufficient global criterion:
+$$
+ A_M T_{(K_g)_-}(0)<1,\qquad \det_g B=K_g
+ \quad\Longrightarrow\quad F^*e=g.
+$$
+Indeed in the weak sense $-\Delta_g|v|\le b_-|v|$ for an exact determinant, by the scalar Kato inequality (or by smoothing $|v|$). With determinant error at most $\varepsilon$, the right-hand side gains at most $e^{2M}\varepsilon$. Comparing with the nonnegative Dirichlet potentials and taking the supremum gives
+$$
+ \|v\|_\infty\le
+ \frac{e^{2M}T_1(0)\varepsilon}{1-A_M T_{(K_g)_-}(0)} .
+$$
+The exact tangential equation, prescribed orthonormal boundary frame, and initial bound on $v$ are essential to this estimate. It supplies no common metric by itself.
+
+For choosing a new radial density the negative budget has an especially simple expression:
+$$
+ T_{(K_g)_-}(0)=\frac12\int_0^1(-\log x)\,[(xh'(x))']_+\,dx,\qquad x=|z|^2 .
+$$
+It is convex in the log density. A substantial negative annular curvature near the rim can therefore be included without losing this global determinant criterion. Validating the integral continuously on the particular chosen target, checking the physical curvature bounds, and obtaining the actual world equations remain separate requirements.
