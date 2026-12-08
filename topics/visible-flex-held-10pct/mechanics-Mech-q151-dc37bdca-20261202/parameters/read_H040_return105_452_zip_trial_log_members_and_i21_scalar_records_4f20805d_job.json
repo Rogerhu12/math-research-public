@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-452-ZIP-log-members-and-signed-i21-records",
+  "script": "read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d.json",
+    "--plan-sha256",
+    "61f02c9cba35e127ebeeb59b93faf850d0503f319a76693939144ce4a5a9c71b",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

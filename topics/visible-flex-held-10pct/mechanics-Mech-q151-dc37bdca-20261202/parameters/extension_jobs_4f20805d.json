@@ -1,19 +1,61 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 465,
+  "batch": 466,
   "jobs": [
     {
-      "name": "read-H040-fixed-sync-return105-452-field-and-current-material-trial",
-      "script": "read_H040_fixed_sync_return105_current_650_field_and_progress_from_the_measured_2009_tile_trial_4f20805d.py",
+      "name": "read-H060-fixed-free80-after-the-461-signed-replay-and-independent-sources",
+      "script": "read_H060_fixed_free80_committed_field_replay_and_independent_source_cursors_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_fixed_sync_return105_after_the_452_material_continuation_4f20805d.json",
+        "{task}/parameters/read_H060_fixed_free80_after_the_461_signed_replay_and_independent_sources_4f20805d.json",
         "--plan-sha256",
-        "52b7972ba4b52e6d9270b828f186bc45353d0e4f5ed589973793dbcd20dfb331",
+        "d119926f44590d51d267d783d427526274f3d94c240531eac62085737f5d75aa",
         "--out",
         "{out}",
         "--grid-dir",
         "{grid}"
+      ]
+    },
+    {
+      "name": "read-H080-soft-sync90-after-the-457-exact-projection-continuation",
+      "script": "read_H080_soft_sync90_material_field_after_the_exact_432_projection_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_sync90_after_the_457_exact_projection_continuation_4f20805d.json",
+        "--plan-sha256",
+        "3d0f6c89f344773c1ef733b8868f172ace0827c273f022af888864f432dedbd4",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H040-return105-452-ZIP-log-members-and-signed-i21-records",
+      "script": "read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d.json",
+        "--plan-sha256",
+        "61f02c9cba35e127ebeeb59b93faf850d0503f319a76693939144ce4a5a9c71b",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "verify-33-old-H040-nonstationary-scalar-originals-and-publication-staging",
+      "script": "verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_4f20805d.json",
+        "--plan-sha256",
+        "d6dd1e54b4499f4b6773e593ef17490019f56b17ff9154d61a5800614ac8562c",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

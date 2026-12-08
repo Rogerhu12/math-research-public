@@ -242,6 +242,8 @@ def restore_catalog_locations(task):
 
 def main():
     task = Path(__file__).resolve().parents[1]
+    from restore_unstationary_H040_return105_scalar_reports_4f20805d import restore as restore_unstationary_scalars
+    restore_unstationary_scalars(task)
     restored_catalogs = restore_catalog_locations(task)
     receipts = task / "results" / "source_receipts"
     catalogs = (

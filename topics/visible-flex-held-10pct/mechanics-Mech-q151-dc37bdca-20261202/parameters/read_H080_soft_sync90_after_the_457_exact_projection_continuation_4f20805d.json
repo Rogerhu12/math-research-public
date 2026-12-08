@@ -1,0 +1,30 @@
+{
+  "schema": "q151-read-h080-exact-projection-wrapper-v1",
+  "producer": [
+    "scripts/contact_H080_soft_sync90_resume_the_signed_i12_with_the_exact_recovered_projection_4f20805d.py",
+    "73d695c589678bcc69791ddef4879ba57784ec8548e335c8602f7847e97055f7"
+  ],
+  "physical_request": [
+    "parameters/H080_soft_sync90_continue_i12_with_the_453_exact_projection_4f20805d.json",
+    "2803a4dd1053eb06d2ec0f39f9f9674db45db49dd5605b03b9f007b07dcfcd74"
+  ],
+  "physical_job": [
+    "parameters/H080_soft_sync90_continue_i12_with_the_453_exact_projection_4f20805d_job.json",
+    "ec23b241d1e33b8d838976100082a6122779d18c6367793d11b3ae2c4998df88"
+  ],
+  "reader_case": "read-H080-soft-sync90-material-field-after-the-exact-432-projection",
+  "expected_execution": [
+    47983889243,
+    147199539676,
+    "3eee5a799562a176ff88004a3ecae4a4485642ed"
+  ],
+  "archive": {
+    "run_id": 47983889243,
+    "job_id": 147199539676,
+    "source_commit": "3eee5a799562a176ff88004a3ecae4a4485642ed",
+    "archive_id": 16148518740,
+    "archive_name": "q151-extension-47983889243-1-H080-soft-sync90-resume-i12-with-the-exact-signed-453-projection",
+    "archive_bytes": 1415228,
+    "archive_sha256": "256cc5c63938375ae33ac363d6ac5a66f95248541f0a273a318b927a1a879d20"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "q151-return105-452-archive-and-i21-record-probe-v1",
+  "entry": [
+    "scripts/read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d.py",
+    "ed3d8f1dd202913b708ee6d53799203057f41751bb6290a8ce68ad846a3d2273"
+  ],
+  "transport_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "archive": {
+    "run_id": 47975698215,
+    "job_id": 147172464533,
+    "source_commit": "4b1e344a12c12bf376d372ae55c4c578024f531f",
+    "archive_id": 16145967520,
+    "archive_name": "q151-extension-47975698215-1-H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles",
+    "archive_bytes": 3266804,
+    "archive_sha256": "7e0644c9d4ef93361a88afc734a978d1709ada50bbb01e517c9fdf3172b2c0a0"
+  },
+  "original_failed_readback": {
+    "commit": "1d1d2cb6689d825fc2862bc860cd0b6dca315fe1",
+    "path": "results/runs/48015549332/extension-1-read-H040-fixed-sync-return105-452-field-and-current-material-trial/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 17548,
+    "sha256": "24d37385cbaca584fdeab0a8bedcb2ad33d5bb61a8bac9c893ad28b8d9cdd2cc"
+  },
+  "signed_members": {
+    "direction": {
+      "member": "return105_direction_history/21/direction.json",
+      "bytes": 2295,
+      "sha256": "17e63da9b1e6bb19de280bf50defb19af1c7c198cf4cb4b80ac2980f211163c8"
+    },
+    "decision": {
+      "member": "return105_direction_history/21/decision_0x1.0000000000000p+0.json",
+      "bytes": 565,
+      "sha256": "2809ba97021bcfee7582c114c9150d759c5ef8ab256a79ea24bca2d5d32a6f5c"
+    },
+    "trial_measurement": {
+      "member": "material_fields/08a2d5994b61d7313d729d0fca86edda04caf2969be2a3d3713e6e3c2f81c728_374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb/g5t1024_measured.json",
+      "bytes": 5149,
+      "sha256": "b98c5864bca75ba1fb24f4c9d75331d9134b2d1079e3513ce04da050ba86f263"
+    }
+  }
+}

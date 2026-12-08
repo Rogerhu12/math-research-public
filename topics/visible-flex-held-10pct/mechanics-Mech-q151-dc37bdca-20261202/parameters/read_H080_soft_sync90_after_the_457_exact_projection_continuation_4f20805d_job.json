@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-sync90-after-the-457-exact-projection-continuation",
+  "script": "read_H080_soft_sync90_material_field_after_the_exact_432_projection_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_sync90_after_the_457_exact_projection_continuation_4f20805d.json",
+    "--plan-sha256",
+    "3d0f6c89f344773c1ef733b8868f172ace0827c273f022af888864f432dedbd4",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

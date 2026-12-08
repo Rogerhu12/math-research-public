@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-fixed-free80-after-the-461-signed-replay-and-independent-sources",
+  "script": "read_H060_fixed_free80_committed_field_replay_and_independent_source_cursors_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_fixed_free80_after_the_461_signed_replay_and_independent_sources_4f20805d.json",
+    "--plan-sha256",
+    "d119926f44590d51d267d783d427526274f3d94c240531eac62085737f5d75aa",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
