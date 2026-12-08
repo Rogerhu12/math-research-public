@@ -32,11 +32,11 @@ jobs:
           set -eu
           mkdir -p input/shard input/head out
           gh api repos/Rogerhu12/math-research-public/actions/artifacts/16107029371/zip > shard.zip
-          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16107629334/zip > clock.zip
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16083758247/zip > clock.zip
           echo 'd3db3c2f3247427cab6f9cc971f1c0546c528e91b6744cb96ff2785f91294599  shard.zip' | sha256sum -c
-          echo '88b79e74bc4a135f07b678b022863c1caedf889c363fde7852d41c2ea650cc84  clock.zip' | sha256sum -c
           unzip -jo shard.zip '*rows.bin' -d input/shard
-          unzip -jo clock.zip '*directional-head.json' -d input/head
+          unzip -jo clock.zip directional-head.json ritz-clock.json -d input/head
+          echo 'f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d  input/head/ritz-clock.json' | sha256sum -c
           python work/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/matched_anchor_moments.py input out
       - uses: actions/upload-artifact@v4
         with:
