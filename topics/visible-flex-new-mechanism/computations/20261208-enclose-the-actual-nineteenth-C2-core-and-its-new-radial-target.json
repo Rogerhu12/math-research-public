@@ -28,5 +28,13 @@
     "precision_bits": 192,
     "maximum_interval_checks": 50000,
     "interval_seconds": 120
+  },
+  "runtime_repair": {
+    "previous_native_run": 48100567239,
+    "previous_job": 147598451287,
+    "previous_trigger": "c39ee2d8d47326d25278fa27345308c9ccbd1575",
+    "failure": "python-flint was missing at the first radial import; no scientific interval or core loop had run",
+    "change": "Install pinned python-flint 0.8.0; retain all exact nineteenth coefficients and all mathematical parameters",
+    "retire_only_pending_incompatible_target_run": 48090461663
   }
 }

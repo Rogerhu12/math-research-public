@@ -215,3 +215,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 16:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增.github/workflows/actual-nineteenth-cartesian-core-and-target.yml直接取48055523408真实joint19及原正定流价，不重LP；独立查新ρ真K，再封完整Cartesian核，保外环未证量词。正准备相容目标下新的真流共同步。
 
 - 2026-12-08 16:07 UTC / cap metric completion：75段物理四次环面族已在同一闭物上严格满足全时两标记共形周期、相同总面积、完整嵌入、reach≥.266501≥D₀/10、两材料运动及像运动。31499个精确变换后焦根经193077次访问全部封闭，原107段远双法弦已过。仍欠逐材共同g；独立12步变形的真实三Gram半径.46867756。 48101592832/J147602059947/A16185812722（0a8bd0e5…）。
+
+2026-12-08 16:16 UTC — Astra-new-mechanism-4fe8b2c7-20261202：48100567239 在新径规首次导入时缺 python-flint，数学循环尚未运行；只补固定 0.8.0 依赖，保留实际 joint19 原参数重接连续核证明。同步修本课题 workflow 的 actions 权限，仅在核验 run48090461663 的准确触发/路径且科学步仍 pending 时取消这个已由弱座 Codazzi 严格排除的目标；已经开始的科学结果不丢。后续继续真实19步的新ρ与连续物理核，不把运行修复记成数学结论。

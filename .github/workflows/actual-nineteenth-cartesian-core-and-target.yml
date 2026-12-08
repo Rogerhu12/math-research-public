@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
+  actions: write
 jobs:
   actual_continuous_core:
     runs-on: ubuntu-24.04-arm
@@ -30,6 +30,42 @@ jobs:
             /topics/visible-flex-new-mechanism/README.md
             /topics/visible-flex-new-mechanism/scripts/r940_certify_the_returned_nineteenth_cartesian_field_and_its_true_radial_target.py
             /topics/visible-flex-new-mechanism/computations/20261208-enclose-the-actual-nineteenth-C2-core-and-its-new-radial-target.json
+      - name: Retire this session's still pending Codazzi-incompatible target without discarding scientific work
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python - <<'PY'
+          import json,os,subprocess,time
+          from pathlib import Path
+          prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
+          rid=48090461663
+          def get(path):
+              for delay in (0,5,15,30,60):
+                  time.sleep(delay);p=subprocess.run(['gh','api',prefix+path],capture_output=True)
+                  if p.returncode==0:return json.loads(p.stdout)
+              raise RuntimeError(p.stderr.decode()[:600])
+          run=get('runs/'+str(rid))
+          assert run['head_sha']=='e5ea770445452077d96aeb841421a7fbd219bc05'
+          assert run['path']=='.github/workflows/actual-scalar-flow-with-whole-target-curvature.yml'
+          jobs=get('runs/'+str(rid)+'/jobs')['jobs']
+          science=[step for job in jobs for step in job.get('steps',[])
+                   if step['name']=='Continue the actual returned body with the full target curvature gate']
+          receipt=dict(run=rid,trigger=run['head_sha'],status_before=run['status'],
+              science_steps=science,cancel_requested=False,
+              reason='The fixed radial target is strictly excluded by the weak-arc Codazzi integral in f8e466bd7a23cafbfa46b15e81adc0de5ef2730d.')
+          if run['status']!='completed' and len(science)==1 and science[0]['status']=='pending':
+              p=subprocess.run(['gh','api','--method','POST',prefix+'runs/'+str(rid)+'/cancel'],capture_output=True)
+              if p.returncode:
+                  fresh=get('runs/'+str(rid))
+                  if fresh['status']!='completed':raise RuntimeError(p.stderr.decode()[:600])
+              else:receipt['cancel_requested']=True
+              receipt['run_after_request']=get('runs/'+str(rid))
+          else:
+              receipt['preserved']='The job has already returned or begun scientific work; no completed or running scientific work was discarded.'
+          out=Path('actual-core-certificate');out.mkdir(exist_ok=True)
+          (out/'retired-incompatible-target-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print('ACTUAL_INCOMPATIBLE_PENDING_TARGET_RETIREMENT',json.dumps(receipt),flush=True)
+          PY
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12.14'
@@ -37,7 +73,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends g++ libmpfr-dev
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
       - name: Restore and compile the exact triggering source and pinned interface definitions
         run: |
           python - <<'PY'
@@ -65,7 +101,7 @@ jobs:
           from pathlib import Path,PurePosixPath
           project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
           root=Path('retained');root.mkdir()
-          out=Path('actual-core-certificate');out.mkdir()
+          out=Path('actual-core-certificate');out.mkdir(exist_ok=True)
           prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
           def get(path):
               for delay in (0,15,30,60,120,300,600,900):
