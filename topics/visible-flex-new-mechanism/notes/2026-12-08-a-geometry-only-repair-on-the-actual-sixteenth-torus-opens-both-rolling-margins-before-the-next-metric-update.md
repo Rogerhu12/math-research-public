@@ -1,0 +1,21 @@
+# A geometry-only repair opens both rolling margins on the sixteenth torus
+
+The initial Gaussian world displacement was reduced by one fifth and gradually restored across time. A smooth positive whole-world dilation then improved the sampled rolling clearances independently of the common-metric objective. The minimum radius found by the independent moving-foot, curvature and time optimization is 0.9563699469. Working radius is 0.95. On the independent grid the sampled initial diameter is 9.46424908, the terminal diameter is 12.97265625 and the two-mark displacement is 3.31419530. The pairwise logarithmic Gram objective on the 57-time registered measurement increased slightly to 0.4009638931.
+
+Specifically, if $x=h/0.7$, the sixteenth world displacement becomes $[1-0.2(1-x)^2]V_h$. All original material Fourier coefficients are retained. The positive global scale uses the basis $1,x,4x(1-x),4x(1-x)(2x-1),16x^2(1-x)^2$ with coefficients
+$$
+(0.9986338842155378,\quad0.00831041136698829,\quad-0.0023252103652723066,\quad0.0017712079782314133,\quad0.000861117637309364).
+$$
+The initial condition and the sampled rolling inequalities determined this scale. The initial diameter alone entered the size constraint. Terminal contraction was never required.
+
+For distinct feet $P,Q$ with $D=P-Q$, the one-sided ordinary roll has critical radius $-|D|^2/(2\sigma D\cdot n_P)$ when the denominator has negative sign. For opposite ball centers at $P+rn_P,Q-rn_Q$ the critical radius is
+$$
+\frac{|D|^2}{\sqrt{[D\cdot(n_P+n_Q)]^2+|D|^2|n_P-n_Q|^2}-D\cdot(n_P+n_Q)}.
+$$
+A vanishing denominator imposes no finite upper bound in that formula. At short chords the search integrates the signed ambient tangent along the connecting parameter segment to resolve the actual normal projection of its chord. The separate curvature search includes the zero-separation limits.
+
+The initial amplitude search used 192 × 64 true material sites, explicit one-sided focal radii and local two-foot searches. The independent 113-time test used 224 × 72 sites per time, with alternating shifted stations. Its minimum critical radii were 1.11701819098 for exterior ordinary, 0.95640335351 for interior ordinary, and 0.95655555115 for opposite centers. Twenty-four separated starting contacts or curvature candidates underwent an additional continuous search in the two feet and time with 49,152 angular quadrature stations for the true spine clock. All returned finite margins are positive. This search is a lower-envelope diagnostic on the explored constraints. A directed covering of the entire space-time surface is required to prove a global 0.95 reach lower bound.
+
+The [source](../scripts/r940_repair_the_actual_sixteenth_torus_by_geometry_alone_and_locate_true_two_foot_rolling_radii.py) ran at 47982778606, job 147195831731. Artifact 16134110731 contains 21,588 bytes and has SHA256 b194e1a8dbe64e046379cab40b58ad7560c1bf71c602b1f7e9a2c53e6be4daa4. It preserves the entire parent coefficient vector, the actual new amplitude and temporal dilation, the original registered two marks, the accepted and rejected initial scale intervals, every independent time row, and the final refined contact positions. Its [sixteenth parent](../results/R940-the-sixteenth-physically-deformed-torus-is-a-continuous-embedded-movie-with-both-required-macroscopic-displacements.md) already has a rigorous whole-time embedding and two strict displacement witnesses. This changed motion requires its own diameter, two witnesses and full reach analysis.
+
+The independent [parallel displacement and mean-curvature normalization](../results/R940-parallel-surfaces-and-dilations-give-two-exact-global-normalizations-of-an-entire-moving-torus.md) was also evaluated on the sixteenth parent at run 47981857955, job 147192815243, artifact 16132318102, 24,469,344 bytes, SHA256 68fb7dda299c2250ffc18fd8ea53e20ca7e3d4d1f91a1b058730657bbb50149e. Matching total area and integrated mean curvature increased the measured Gram log from 0.399751 to 0.433345, with maximum curvature 1.065033 and negative opposite clearance −0.002293. Adding five affine shape freedoms to fit the two marked periods produced Gram log 0.676064, maximum curvature 1.649428 and opposite clearance −0.316378. Several late-time period targets remained unresolved on the fitting grid. These two alternatives were discarded.
