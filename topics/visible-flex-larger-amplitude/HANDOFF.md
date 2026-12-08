@@ -14,7 +14,7 @@ Actually pull at least hourly and before publication clusters. Read changed rule
 
 No runtime numerical arrays in Git, including detached blobs. Pure sources, fixed independent parameters and compact receipts only. Topic≤200000000B; HANDOFF<10000B; otherMD<100000B. Push each conclusion; own log append-only≤5lines/update; root LOG untouched. Never cancel, shorten or replace an original budget.
 
-Native48091915744 restored five entire inventories411500B/1184rows and all original six-reader modes; all13 guards passed. Native14 original48103112816/job147608080237 hit its30-minute limit without a receipt;48107261268 failed parsing before execution. Second48107756675 remains live. New pure e96f7ff0 runs at48110765852 with immutable metadata; all14 restorations/16 guards/search scope remain. Three original inventories233098B/420rows remain unchanged pending a complete return and consumer audit. Preserve all science and unknown parents when retiring ended identities. Both administrative notes and the predecessor contain exact whole-byte recovery records.
+Native14 completed at48110765852/job147635320036:3whole233098B/420rows plus original5whole411500B/1184rows and original6whole453177B/all3archives/Python modes;16 rejection guards passed. Root matched all4 output identities and reviewed the10712-source/17-term consumer scan. Three metadata inventories now use the reversible identity codec; all scientific fields and old whole-byte recovery remain. Original48103112816 hit its30-minute limit;48107261268 failed parsing before execution;48107756675 remains uncancelled. Both administrative notes retain all exact inputs, returns, failures and protected unknown identities.
 
 ## New actual chord construction
 
