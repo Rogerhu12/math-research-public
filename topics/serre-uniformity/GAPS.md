@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2118-the-odd-pole-layer-controls-the-original-exceptional-radical**（已证明）：[完整证明](results/R2118-the-odd-pole-layer-controls-the-original-exceptional-radical.md)。实际Chen8原点奇层T=∏_{h_q odd}q满足T≫ε rad(P)^{4/3−ε}。双2域mod4差cocycle在每个真q仅一K素处歧化；(a,b,κ,Λ)=(0,1,1,−1)强制两真迹差4 mod8，Hasse给M²级最小见证。八因子正Euler积以四个O(T)变导及Yang 3/16给T^{3/2+ε}见证；共轭单歧化消Siegel、完整2-分裂域枚举付前序effectivity。T>1有效；T=1 genus3/Faltings有限原J单列无效。不冒称全P或绝对界。
+
 **R2118-the-fixed-dyadic-companions-have-no-geometric-conjugate-isogenies**（已证明）：[完整证明](results/R2118-the-fixed-dyadic-companions-have-no-geometric-conjugate-isogenies.md)。实际fixed nonCM伴随B与全部三个非平凡Galois共轭均不几何isogenous：primitive同源经二扭在K定义、核循环；双curve唯一2挠禁循环4，故几何同源必须保双2域无序对。η奇二估值/α偶禁swap，三共轭乘积的负实嵌入逐个排稳定。于是无任何proper basechange twist；Dimitrov Remark1.2付固定有限伴随共同阈以上LI_Ind，不冒称尚需核的prime-power R=T已自动成立。
 
 **R2119-two-descent-on-actual-neighbors-in-the-original-cubic-resolvent**（已证明）：[完整证明](results/R2119-two-descent-on-actual-neighbors-in-the-original-cubic-resolvent.md)。非cube原J的真3-line纯三次L上，对实际有理neighbor twist以t=δD∈C_L（任意unique-prime支持）得Sel₂维≤1+h₂(L)，含split2直接偶估值修补。odd h_L时正root号迫rank0；3|v₂J且t局部1/−3使两ε根号相反；3∤v₂J时明确两dyadic Kummer线深1/5、共用唯一正unit，覆盖奇v₂(∆D)及偶且指定unit1mod4，无root假设。可与原R比较但须真实joint(D,ε)取得。t1/−3另用Das–Jha强迫指定2ℓ三次域3-rank2及2 cubic residue；保even类群/剩余unit/未取得角色边界。

@@ -29,3 +29,8 @@
 实际fixed nonCM伴随B与全部三个非平凡Galois共轭均不几何isogenous：primitive同源经二扭在K定义、核循环；双curve唯一2挠禁循环4，故几何同源必须保双2域无序对。η奇二估值/α偶禁swap，三共轭乘积的负实嵌入逐个排稳定。于是无任何proper basechange twist；Dimitrov Remark1.2付固定有限伴随共同阈以上LI_Ind，不冒称尚需核的prime-power R=T已自动成立。
 核验：源45d33111/a9d9926e全文4100 root审；primitive HomZ/sign/cyclic核与2-isogeny双field逻辑核；root精确K六共轭乘积实际执行；DimitrovRemark1.2及Definitions4.2–4.5/Theorem6.6 primary已亲读。
 实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-the-odd-pole-layer-controls-the-original-exceptional-radical.md完整证明及五表同步。
+实际Chen8原点奇层T=∏_{h_q odd}q满足T≫ε rad(P)^{4/3−ε}。双2域mod4差cocycle在每个真q仅一K素处歧化；(a,b,κ,Λ)=(0,1,1,−1)强制两真迹差4 mod8，Hasse给M²级最小见证。八因子正Euler积以四个O(T)变导及Yang 3/16给T^{3/2+ε}见证；共轭单歧化消Siegel、完整2-分裂域枚举付前序effectivity。T>1有效；T=1 genus3/Faltings有限原J单列无效。不冒称全P或绝对界。
+核验：d469891d/6c023893全文17406 root/global双审；模4行列式、唯一歧化素位及好/坏真迹分别核；Yang Cor1.2(1.3)、Raynaud Cor3.3.6 primary亲读；全degree≤6二分裂域有效枚举增补已逐项审。
+实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
