@@ -1,0 +1,86 @@
+name: Price the true incoming body data at both moved R607 roots
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-incoming-body-transfer.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  incoming:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R549-projected-finite-part.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json
+      - name: Pull main and check the two read rules
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:$NOTES/2026-12-07-e68bc6c3-R549-projected-finite-part.mjs)" = 73f1cbb219d36b6f552184e65b1f90dec0d5b9a9
+          test "$(git rev-parse HEAD:$NOTES/r508_physical_material_integral/r518_pointwise_root_body.py)" = 2386fbb3b7b0c4f5875895a1ad40b500cb99edd0
+          test "$(git rev-parse HEAD:$NOTES/r508_physical_material_integral/projected_root_third.py)" = d5bca3ce7d6fd7e24ed50b1e0eb57974befd6f6b
+          python -c 'import hashlib,os,pathlib; p=pathlib.Path(os.environ["NOTES"])/"r508_physical_material_integral/r607_incoming_body_transfer.py"; assert hashlib.sha256(p.read_bytes()).hexdigest()=="7ccd7c742b96ada741c119c2d8f5ccaa63c0a3f907e9896fe796f582e5dd6dbd"'
+      - name: Check actual topic capacity without filling the partial clone
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const {execFileSync}=require('node:child_process');
+            const treeSha=execFileSync('git',['rev-parse','HEAD:topics/visible-flex-exact-nearby'],{encoding:'utf8'}).trim();
+            const r=await github.rest.git.getTree({...context.repo,tree_sha:treeSha,recursive:'1'});
+            if(r.data.truncated)throw Error('truncated topic tree');
+            const blobs=r.data.tree.filter(x=>x.type==='blob');
+            const bytes=blobs.reduce((n,x)=>n+x.size,0);
+            core.info(JSON.stringify({utc:new Date().toISOString(),tree:treeSha,files:blobs.length,bytes}));
+            if(bytes>200000000)throw Error('topic size limit');
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48071466117
+          artifact-ids: '16173625023'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/body-data/phase
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48135495290
+          artifact-ids: '16202371315'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/body-data/physical
+      - name: Enclose the whole characteristic tubes and the paired singular data
+        run: |
+          set -o pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$NOTES/r508_physical_material_integral/r607_incoming_body_transfer.py" "$RUNNER_TEMP/body-data" "$NOTES" --angles 8192 | tee "$RUNNER_TEMP/body-data/incoming-body.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-incoming-body-transfer-${{ github.run_id }}
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            ${{ runner.temp }}/body-data/incoming-body/metric.json
+            ${{ runner.temp }}/body-data/incoming-body/report.json
+            ${{ runner.temp }}/body-data/incoming-body.txt
