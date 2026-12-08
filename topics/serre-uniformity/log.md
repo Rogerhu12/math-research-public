@@ -230,3 +230,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 对原非整J及所有真实p^h和任v，存在真pole squarefree T′|T使Π(ve(T′))≤G(M₀T/(6T′))，局部Steinberg在所有尖精确为ξ(q)^v_qn。单pole若一簇>A，则必惰且所有其余簇总积≤G(M₀/6)²，完全不含q及观察损C；任s个独立大惰簇积≤A^{s/(s−1)}，三异奇χ自动独立给q^(3/4+ε)。全χ独立时该幂界及于全P；split单簇有X₀精确4H界，双pole给四个同真J sign-product条件。
 核验：16294源600183d4de906c063897901b9ce23db3d25eb0e9经root/global全文核；复用已证integralone局部输入，det=n新pole因子、valence、全p^h整除与单/双pole有限F₂组合逐核，B<1/t1均覆盖；primary Assing–Corbett直接核。
 实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-whole-original-division-field-and-its-first-abelian-step.md完整证明及五表同步。
+任真pole q及所有B_c，F_j∩T=(F₁∩T)M(μ_q^j)，固定反cyclotomic A_qj∩T=M（也对DT）；不是仅单ℓ塔。T^ab上所有H¹的核精确为0或H¹[q]，依F₁是否⊂T；独立原marks联合像为V_j^k或qV_j^k，最多一层。M-split q有限Y=DE[t]另有独立unram循环q^(j−1)，与marked层合给Cl(Y)↠C[q^b]×Z/q^(j−1)、Cl(HilbY)↠C[q^(j−b)]，b≤1，故q^(3j−1)联合整除两类数积。
+核验：14239源98ae51bb50fa35186cac4a9eb4231e98f696ccad经root/height/kummer独审；root回核normalbase与poleclass输入。pure-q adjoint、anti q号必在q不歧、Hall交域、H¹ exact sequence、同h的联合comm满像及finite unram独立性逐项核。
+实际pull回执：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -24,3 +24,16 @@ root独占正式results与五表，代理HOLD main可冻proof。待正式：glob
 
 
 本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：adelic
+
+**R2119-the-whole-original-division-field-and-its-first-abelian-step**（已证明）：[完整证明](results/R2119-the-whole-original-division-field-and-its-first-abelian-step.md)。任真pole q及所有B_c，F_j∩T=(F₁∩T)M(μ_q^j)，固定反cyclotomic A_qj∩T=M（也对DT）；不是仅单ℓ塔。T^ab上所有H¹的核精确为0或H¹[q]，依F₁是否⊂T；独立原marks联合像为V_j^k或qV_j^k，最多一层。M-split q有限Y=DE[t]另有独立unram循环q^(j−1)，与marked层合给Cl(Y)↠C[q^b]×Z/q^(j−1)、Cl(HilbY)↠C[q^(j−b)]，b≤1，故q^(3j−1)联合整除两类数积。
+
+核验：14239源98ae51bb50fa35186cac4a9eb4231e98f696ccad经root/height/kummer独审；root回核normalbase与poleclass输入。pure-q adjoint、anti q号必在q不歧、Hall交域、H¹ exact sequence、同h的联合comm满像及finite unram独立性逐项核。
+
+
+directpole已3e0edee141c67c73d13beb026f4107dd196bbbe7推，immutable6fdd609cf60606ff4bf465f9c8498b75903ecaf7全文核同。residualpole16438源56475a7d6dd9afe9b7bf4c4d2d0687835e7272f7已root/height/kummer全文核，下一条正式：actual C残层最多唯一nontriple pole且v₃(q−χ_M(q))=1，并有每大r|q−χ_M(q)为同E异常且K_r=M的筛。norm附段3119 root独审已过，随后升级raysymbol同一formal，不重计原13451。
+
+
+本次推前实际同步：run47995037155/job147424566034 actual git pull --rebase：公2026-12-08T11:34:28Z已读26f6784453a770a5310a4f63fc9c6f00ea8ed2b9，私2026-12-08T11:34:36Z已读650e91f4c5238e34579d1a9cf80f37b378759f0d；根/题/私根三README原blob无变，root已核实际回执与空差异。
