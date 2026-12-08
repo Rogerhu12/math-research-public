@@ -27,11 +27,13 @@
 
 两整件均已完整取得核SHA。当前整件全读，原/current完整语义差异仅十件源码身份的同值引用归并；科学结果字段无差异。
 
-[完整manifest](2026-12-01-run116-repaired-completed-report-manifest.json) 7957B / Git c3504faef4fecae471292d3c626ace3d7fc8b05d / SHA256 8961ad517ddcc1d6a170f507b9d5750fa11e1aae10836961d8a49f3d175ef501，绑定全部原生成输入和两个完整历史表示。[完整恢复器](../scripts/restore_run116_repaired_completed_report.py) 仅执行小整Git对象身份核验和独占新文件写出：
+[完整manifest](https://github.com/Rogerhu12/math-research-public/blob/22f392c6e4de87db596f8e09644a37ed92f8c047/topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-manifest.json) 7957B / Git c3504faef4fecae471292d3c626ace3d7fc8b05d / SHA256 8961ad517ddcc1d6a170f507b9d5750fa11e1aae10836961d8a49f3d175ef501，绑定全部原生成输入和两个完整历史表示。[完整恢复器](../scripts/restore_run116_repaired_completed_report.py) 仅执行小整Git对象身份核验和独占新文件写出：
 
 ```sh
+git fetch --filter=blob:none --depth=1 origin 22f392c6e4de87db596f8e09644a37ed92f8c047
+git show 22f392c6e4de87db596f8e09644a37ed92f8c047:topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-manifest.json > /tmp/run116-manifest.json
 git fetch --filter=blob:none origin ec5a9c4b640cc135627df7ae8e726a73cdc873e6
-python topics/visible-flex-larger-amplitude/scripts/restore_run116_repaired_completed_report.py --manifest topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-manifest.json --repo <independent-checkout> --index 0 --variant original --output <new-report-file>
+python topics/visible-flex-larger-amplitude/scripts/restore_run116_repaired_completed_report.py --manifest /tmp/run116-manifest.json --repo <independent-checkout> --index 0 --variant original --output <new-report-file>
 ```
 
 选择current时先fetch表中的current commit。恢复器先核manifest完整SHA，再核固定commit:path、size、整bytes/SHA/Git；输出必须为不存在的新文件。其默认original正是保留终态指针的原根。这不是凭hash恢复未保存的数据。
@@ -43,3 +45,7 @@ python topics/visible-flex-larger-amplitude/scripts/restore_run116_repaired_comp
 完整资格审阅 48458B / Git eb5f5828747d1189d7975e4ef1811d3c77d00a22 / SHA256 055eb04bd6efa680460357e2075fb68e889447a4fc7581bea62f4ff323d02b81 位于root控制包。原失败116、Run76未闭合的R780父链、118取消未知后缀、98/110/112/121等未完记录以及全部活父都未退。
 
 普通发布器会真实pull并立即核双README、重新核21完整源/参和两个历史path，写本次真实receipt，再只移除此50007B副本并普通commit/push；NFF立即pull --rebase再推。净量必须取实际receipt和成功main census，不提前计入、不重计旧退件。本课题未完成，随后继续完整数学和科学工作。
+
+## 2026-12-08: complete administrative manifest in immutable history
+
+The ended administrative manifest is preserved whole at the fixed link and by the revised recovery commands: 7957 bytes, Git `c3504faef4fecae471292d3c626ace3d7fc8b05d`, SHA256 `8961ad517ddcc1d6a170f507b9d5750fa11e1aae10836961d8a49f3d175ef501`. Its exact fixed-commit content was read and matches the unchanged reader's embedded full-manifest hash; the reader remains Git `29660cd6dc551e61b3c583c268045cbc78eeddb1`. Only this administrative duplicate is removed now. The earlier scientific report saving is not counted again. Full source, independent inputs, scientific conclusions, all raw/recovery objects and unresolved branches remain. In particular the independent pre-repair Run116 failure and all unfinished parents remain protected.
