@@ -60,6 +60,8 @@
 
 [真实调和面积系数](results/R940-a-one-dimensional-divergence-free-current-bounds-the-actual-harmonic-area-mode-and-excludes-a-large-symmetric-phase-at-one-ppm.md)把原对称同模母体在1 ppm下允许的连续经向平移严格限制到周期的 .000186292 内。此前 .1973 相移所给幅度只对原形的自由注册成立。[时间变空间反演](notes/2026-12-07-moving-ambient-inversion-poles-on-the-complete-period-controlled-torus.md)在一个有限候选上付了实际两幅与两侧球测量，留存度量谱仍为 .07705 至 15.18051。相邻课题 R1058 的正曲率翻向排除已明确核对。[保持正曲率片定向的负曲率腰](results/R940-a-sign-reversal-on-saddle-waists-needs-opposite-turns-and-staggered-circular-mouths-on-a-thick-rotational-surface.md)每个耗负曲率积分 $4\pi$。单翻与共半径叠口已排，错位或错轴环口仍待联立真实初径、厚度与共同度量。
 
+[新闭渐近脊与同一五阶度量迹](results/R940-an-explicit-closed-inflected-asymptotic-line-supports-a-continuum-of-periodic-transverse-curvatures-and-one-common-higher-metric-jet.md)给出完整周期的非零横曲率；[闭脊半径 $7/5$ 的两序球](results/R940-the-complete-inflected-asymptotic-circle-clears-both-ordered-opposite-normal-balls-of-radius-seven-fifths.md)已在整圈证明。393216 个错位腰颈实算没有留下两端球门同时通过的候选。[两个整管公式的144组实体](notes/2026-12-07-whole-periodic-inflected-collars-and-two-different-complete-spine-tubes.md)中，入选的四个细网初态都违反焦界。[新非圆截面](results/R940-a-closed-noncircular-normal-section-cancels-the-opposite-inflection-focal-cost-while-preserving-its-entire-material-perimeter.md)可消去同一真实拐点处的扭率焦项，并在全时保持整个横向弧长 Gram。其余两项度量、全物厚度与幅度尚待同一族完成。
+
 ## D cap　两块完整隔板和具有共同球核的移动鞍面
 
 [同一正宽材料带](results/R940-a-plane-quadrant-carries-an-entire-positive-width-material-band-from-a-bending-saddle-across-a-rounding-and-onto-a-spherical-cap.md)从鞍片经静平面、真圆角抵达球帽。原宽端 $.84$ 进入一个真实硬球。改用 $s\le.755$ 的宽带加到 $.806$ 的窄接头后，[所有真实跨件双号球](results/R940-the-shorter-wide-saddle-and-its-narrow-material-throat-pass-every-ordered-cross-ball-test-against-the-entire-fixed-receiver.md)已严格通过。
