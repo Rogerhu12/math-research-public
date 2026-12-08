@@ -492,3 +492,5 @@
 - [三全域量共同值可动时的真实几何修复](notes/2026-12-08-restoring-the-rolling-margins-of-the-period-and-area-corrected-torus-with-a-free-common-reference.md)：独立97时×192×58最低正余.00114028，注册log.36135656，非连续域认证。[真谐和通量对全环面积矩的有向误差公式](notes/2026-12-08-a-certified-harmonic-flux-and-the-marked-period-pullback-control-area-fourier-data-on-the-complete-physical-torus.md)。
 
 - [完整三次载体的两端与全部内部层，以及带真实滚动余量的全环支撑方向](results/R940-a-single-measured-Green-field-on-the-cubic-carrier-lowers-both-hard-traces-and-the-interior-level-variance.md)。
+
+- [28有向焦站保留第13六真硬控制球面](notes/2026-12-08-twenty-eight-directed-focal-sites-retain-the-thirteenth-sphere-with-six-true-hard-controls.md)：48005619472，α1/4、两J.4417627325/.4518896476、13268/11242站；半步内球微违仍拒，公共g未完成。

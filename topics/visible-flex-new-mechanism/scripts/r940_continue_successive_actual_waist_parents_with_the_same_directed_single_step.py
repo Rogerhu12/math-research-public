@@ -87,7 +87,8 @@ def parent_after(cfg,summary,directory,root,index):
         new_cones=summary["actual_new_cones"],old_parent_PDE_solves=0,
         new_hard_targets=summary["actual_new_hard_target_attempts"])
     nxt["current_hard_increment_discretization"]["finite_path"]=(
-        "actual immediately preceding accepted field plus the true H48 finite difference plus the affine soft increment")
+        "actual immediately preceding accepted field plus the true H%d finite difference plus the affine soft increment"
+        %int(nxt["released_cap_darboux_order"]))
     return nxt
 
 def main(config,root,out):
