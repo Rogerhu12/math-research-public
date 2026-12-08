@@ -1,5 +1,5 @@
 # log
 
-第122：原Miller母函数的完整曲面除子含所有scheme竖项；分开±P后竖项严格相消，J(O,O)=Cq。五真图给完整Weil交积T(Q)=Lq^−16(q−a−b)，另一真αℓ图组给T(Q)=Lq^−16及三方B^−128V^192a。逐行统一界保Fr图全部norm首项；其余全局交点尚未支付。
-两个原目标未完成；继续T(t)完整除子、固定Artin符号的旧48标兼容，以及两原曲线共同深层分母预算。
-source48两库actual pull与三规则不变完整回执已读并记入H；native21:16:58仍不可用。
+第123：两原Robert函数进入同一固定整dilation矩阵；所有整数倍含p倍使真实ordinary平凡支恰为两raw Mellin像之和，规范e与两κ resolvent整饱和消去。双无限只付一次T⁴，普通cofinite净下界4MlogM；完整inert与arch账及另一Gaussian矩阵的1/2 M²logM上界均已付，仍未超过预算，未获原非零。
+两个原目标未完成；继续同一原数据的Hankel预算、旧48标Artin传输和Miller完整Lang平移交数。
+source48实际pull与规则回执已记；21:25–21:30 REST限流期间全文保留并继续，恢复后按fresh parent逐篇推送。

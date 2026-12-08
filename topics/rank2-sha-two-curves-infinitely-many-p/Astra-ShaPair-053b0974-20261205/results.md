@@ -321,3 +321,10 @@
 第122：原Miller母函数的完整曲面除子含所有scheme竖项；分开±P后竖项严格相消，J(O,O)=Cq。五真图给完整Weil交积T(Q)=Lq^−16(q−a−b)，另一真αℓ图组给T(Q)=Lq^−16及三方B^−128V^192a。逐行统一界保Fr图全部norm首项；其余全局交点尚未支付。
 
 [完整证明](proofs/R57-one-hundred-twenty-second-supplement-the-marked-surface-miller-function-and-the-four-colour-intersection.md)。
+
+
+## 第123补篇：两原函数的单一整dilation矩阵
+
+第123：两原Robert函数进入同一固定整dilation矩阵；所有整数倍含p倍使真实ordinary平凡支恰为两raw Mellin像之和，规范e与两κ resolvent整饱和消去。双无限只付一次T⁴，普通cofinite净下界4MlogM；完整inert与arch账及另一Gaussian矩阵的1/2 M²logM上界均已付，仍未超过预算，未获原非零。
+
+[完整证明](proofs/R57-one-hundred-twenty-third-supplement-one-integral-dilation-matrix-for-the-two-original-robert-functions.md)。
