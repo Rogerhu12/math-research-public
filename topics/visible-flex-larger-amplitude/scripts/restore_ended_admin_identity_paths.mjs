@@ -1,3 +1,4 @@
+import {restoreInlineReview} from './restore_inline_review_identity_columns.mjs';
 // Exact inverse for shared path prefixes in ended administrative identity metadata.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
@@ -6,6 +7,7 @@ import {verifiedFormattingSync} from './verified_ended_formatting_objects.mjs';
 const key='ended_administrative_identity_path_prefixes';
 const digest=(kind,bytes)=>crypto.createHash(kind).update(bytes).digest('hex');
 export function restoreAdministrativeIdentityPaths(doc) {
+  doc=restoreInlineReview(doc);
   if(doc.whole_formatting_record==='inventory/2c023d7925b2d593ab60185ef2c99a923b5d3045' && doc.schema==='whole-current-note-json-whitespace-inventory-v1')
     doc=JSON.parse(verifiedFormattingSync('inventory','packed').toString('utf8'));
   const b=doc[key];
