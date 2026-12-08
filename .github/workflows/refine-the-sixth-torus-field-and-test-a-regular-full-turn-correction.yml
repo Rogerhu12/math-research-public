@@ -1,0 +1,95 @@
+name: Refine a genuine torus endpoint and audit a whole-time curvature correction
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/refine-the-sixth-torus-field-and-test-a-regular-full-turn-correction.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_fine_focal_exchange:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_twenty_phase_relative_gram_spectrum_under_actual_ambient_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_sixth_regular_torus_state_and_exchange_its_actual_fine_focal_and_metric_active_sets.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          name: accepted-regular-spine-physical-and-material-continuation
+          run-id: 47971680880
+          github-token: ${{ github.token }}
+          path: topics/visible-flex-new-mechanism/saved-sixth-physical-state
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - run: python scripts/r940_restore_the_sixth_regular_torus_state_and_exchange_its_actual_fine_focal_and_metric_active_sets.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fine-focal-and-material-exchange-from-the-actual-sixth-torus-state
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/fine-focal-and-material-spectral-exchange-on-the-sixth-world-state.json
+            topics/visible-flex-new-mechanism/continued-regular-torus-after-fine-focal-exchange.npz
+  directed_turning:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_that_the_regular_tangent_indicatrix_is_shorter_than_the_initial_one_over_the_complete_macroscopic_window.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check python-flint==0.8.0
+      - run: python scripts/r940_certify_that_the_regular_tangent_indicatrix_is_shorter_than_the_initial_one_over_the_complete_macroscopic_window.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: all-time-directed-spherical-turning-deficit
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/directed-spherical-shortness-under-the-regular-torus-clock.json
+  corrugated_spines:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_the_entire_spine_curvature_by_regular_spherical_tangent_corrugations_and_recover_the_real_closed_tubes.py
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+      - run: python scripts/r940_preserve_the_entire_spine_curvature_by_regular_spherical_tangent_corrugations_and_recover_the_real_closed_tubes.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-turn-matched-regular-spines-and-whole-torus-fields
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/complete-corrugated-spherical-turn-and-spatial-torus-audit.json
+            topics/visible-flex-new-mechanism/whole-turn-matched-regular-spine-torus-fields.npz
