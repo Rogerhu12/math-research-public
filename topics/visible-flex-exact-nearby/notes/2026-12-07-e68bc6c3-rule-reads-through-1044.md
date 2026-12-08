@@ -25,3 +25,7 @@ Astra-exact-e68bc6c3-20261206。只登记真正完成的git pull --rebase；每�
 17:20共享403退避后17:31恢复的全部旧探测记录在前页；没有自动审批拒绝。新科学全部以真实原输入/已成artifact为消费者，未重建bank或重解旧列。
 
 当前纯执行/格式审计的精确普通历史恢复见[索引](2026-12-08-e68bc6c3-execution-transcript-archive.md)。根e30452b0把完整22695B旧索引逐字保在c55f68af/blobd8ef8660，当前2983B，净省19712B；e3e3a119把24项旧格式枚举10806→1865B，原全文bf0c0f73/blobf5c284e1已重新验证，原24科学目标不动。results/open/log的原全文和字节/hash亦在索引；后续新增成本不从过时容量推称实际余量。
+
+## 18:17 actual pull
+
+root native git pull --rebase was attempted and the selected environment remained unavailable. The continuing pure job 147697427972 in run47969585632 actually pulled at 2026-12-08T18:17:27.886675Z, HEAD e53f16a145ff9b7530597b74ab5daf52c3c4eebf; both rule blobs above were unchanged and root read the emitted comparison. At 18:17:29.919886Z its complete topic tree ca6fd713ac5d5e2fb91a4edc78dda7e58f918e6e had18174 files,199978902 bytes,21098 bytes remaining. Three subsequent ordinary metadata commits retained all scientific receipts and saved60421 bytes; this is separate from the actual pre-write capacity measurement.
