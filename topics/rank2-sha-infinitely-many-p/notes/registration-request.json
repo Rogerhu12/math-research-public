@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "1ed101d626331ab04ff0517f79360a3ed8c06c9e",
+  "reviewed_commit": "b67166bb5a01272e28afe74cfeb2bef6025a8f70",
   "entries": [
     {
-      "number": 1414,
-      "source": "notes/2026-12-08-the-rational-quadratic-signed-coefficient-and-the-common-denominator-of-its-finite-real-traces.md",
-      "source_blob": "79c2a8f1eb022d90e986403dd754c7f3c2b8f62e",
-      "result": "results/R1414-the-rational-quadratic-signed-coefficient-and-the-common-denominator-of-its-finite-real-traces.md",
-      "title": "原二次signed系数的有理下降、共同真实分母与整层高度",
-      "summary": "以同一个E25原参考统一两曲，p^(2m)真实Weyl相位消去moving radical，给Q_i(ζ)在K(ζ)实子域的精确Galois规律。Cayley反演把原整signed商降到Zp，完整有限trace实部为有理数并模p^m逼近同一二次系数。逐处Cartier相交给共同原分母ideal及含全部p外素数的分母整数；真实Parseval给联合高度log(p+1)+(m−1)logp/2+O(1)。尚无跨p统一分母界或原近似值低估值。"
+      "number": 1415,
+      "source": "notes/2026-12-08-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md",
+      "source_blob": "46f6ad65738de50d886259ea053f9d46c4d20614",
+      "result": "results/R1415-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md",
+      "title": "原首系数的Gaussian整差、真实参考单位与超奇异CM取值",
+      "summary": "完整物理Hermite导数经原半整权协变导和精确p整CM插值，给真Gaussian二元harmonic theta的全局一次整差；原CM值的估值恰为v_p J_C(p+1)−1，原rankzero参考为单位。全部Maass修正、原旧处向量、p5mod12六对称分支及两Gaussian方向保留，普通权切线只在整体整延拓中出现。无穷多个原超奇异CM值非零仍待证明。"
     }
   ]
 }
