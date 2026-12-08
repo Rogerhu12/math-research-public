@@ -35,13 +35,21 @@ def run(o):
     j2=(3*np.arange(355))**2
     m=np.where(j2,.5,1.)
     bank=np.empty((4119,4));rad=np.empty((4119,3))
+    endpoint=np.zeros_like(values);endpoint_radius=np.zeros_like(values)
+    bubbles=np.zeros(3)
     pos=0
     for first,folder,record in field_parts(o.interiors):
         end=record["end"]
         if pos!=first or record["nodalTraceSHA"]!=physical["traceSHA"]:
             raise ValueError("missing or mismatched interval")
-        for name,key in (("reference-radii.npy","referenceRadiusSHA"),("interiors.npy","interiorSha256")):
+        for name,key in (("reference-radii.npy","referenceRadiusSHA"),("interiors.npy","interiorSha256"),
+                         ("endpoint-residuals.npy","endpointResidualSHA"),("endpoint-radius.npy","endpointRadiusSHA"),
+                         ("retained-bubble-squares.npy","retainedBubbleSHA")):
             if digest(folder/name)!=record[key]:raise ValueError("different interior data")
+        e=np.load(folder/"endpoint-residuals.npy",allow_pickle=False)
+        endpoint[first:end+1]+=e
+        endpoint_radius[first:end+1]+=abs(e)*2e-14+np.load(folder/"endpoint-radius.npy",allow_pickle=False)
+        bubbles+=np.sum(np.load(folder/"retained-bubble-squares.npy",allow_pickle=False),axis=0)
         bank[first:end]=np.load(folder/"reference-radii.npy",allow_pickle=False)[:,:4]
         z=np.load(folder/"interiors.npy",mmap_mode="r",allow_pickle=False)
         for i in range(first,end):
@@ -56,6 +64,15 @@ def run(o):
             rad[i]=np.sum(M[:,:,None]*b*b,axis=(0,1))*(1+2e-11)+1e-145
         pos=end
     if pos!=4119:raise ValueError("incomplete source trial cover")
+    width=np.diff(grid)
+    ew=(np.r_[width,0.]+np.r_[0.,width])[:,None]*(m*(1+j2))[None,:]/56
+    rrows=np.abs(endpoint)+endpoint_radius*(1+1e-10)+1e-140
+    gauge=np.asarray(trace["actualGaugeResidual"])
+    rnorm=np.sqrt(np.sum(rrows**2/ew[:,:,None],axis=(0,1))+bubbles+np.sum(gauge**2,axis=0))
+    fieldnorm=np.asarray(physical["normsUpper"])[0,0]
+    # Includes original quadrature / coefficient conversion, the centered
+    # evaluation, both gauges and all normalizations of the reference rows.
+    reference=(rnorm+3e-11*(fieldnorm+par.sum(axis=0)))*(1+1e-9)+1e-138
     ep=values[[0,-1]]
     caps=np.sqrt(np.sum((m*np.sqrt(1.+j2))[None,:,None]*ep**2,axis=1))*(1+1e-11)+1e-145
     trace_constant=1.000001
@@ -89,6 +106,7 @@ def run(o):
             weightedVolume=weighted.tolist(),zeroEndChangeInDerivativeDual=zero.tolist(),
             largestWeightedElement=np.argmax(np.sum(load**2/W[:,None,:,None],axis=2),axis=0).tolist()))
     result=dict(state="R596",trial=physical["traceSHA"],fieldAxes=["retained P6 / exact C2","three Bernstein coefficients"],
+        referenceRetainedResidual=reference.tolist(),referenceRetainedComputedDual=rnorm.tolist(),
         capHalfNorm=caps.tolist(),capAndReferenceMetricNormalizationDual=capdual.tolist(),
         trueRadialSchurOnRetainedFieldSquaredUpper=(np.sum(rad,axis=0)*(1+1e-10)+1e-140).tolist(),
         results=results,scope="field-coefficient changes and full homogeneous radial loss; parameter volume and signed reference load remain separate")
