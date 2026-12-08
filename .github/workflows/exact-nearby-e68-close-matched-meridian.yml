@@ -1,0 +1,92 @@
+name: Close both certified Cauchy-matched meridian comparisons with physical forcing
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-close-matched-meridian.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48015302543
+          github-token: ${{ github.token }}
+          name: matched-physical-source-1-2820-2823
+          path: ${{ runner.temp }}/inputs/upper-pilot
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48015664718
+          github-token: ${{ github.token }}
+          pattern: matched-physical-source-1-*
+          path: ${{ runner.temp }}/inputs/upper
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48016861506
+          github-token: ${{ github.token }}
+          pattern: matched-physical-source--1-*
+          path: ${{ runner.temp }}/inputs/lower
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47953742924
+          github-token: ${{ github.token }}
+          name: meridian-radial-complement-47953742924
+          path: ${{ runner.temp }}/radial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48001598866
+          github-token: ${{ github.token }}
+          name: matched-curvature-features
+          path: ${{ runner.temp }}/features
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48013300790
+          github-token: ${{ github.token }}
+          name: joined-physical-meridian-rhs-48013300790
+          path: ${{ runner.temp }}/physical-load
+      - run: |
+          set -euo pipefail
+          sync_rules() {
+            git -C "$GITHUB_WORKSPACE" pull --no-stat --rebase origin main
+            date -u +%FT%T.%NZ
+            git -C "$GITHUB_WORKSPACE" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+            test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          }
+          sync_rules
+          cp -a topics/visible-flex-exact-nearby/notes/r508_physical_material_integral "$RUNNER_TEMP/science"
+          (while sleep 2300; do sync_rules; done) &
+          bg=$!
+          trap 'kill "$bg" 2>/dev/null || true' EXIT
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP"
+          python - <<'PY'
+          import json,numpy as np
+          from pathlib import Path
+          root=Path("physical-load")
+          gauges=np.array(json.loads((root/"joined-physical-load.json").read_text())["gauges"],dtype="<f8")
+          np.save(root/"gauges.npy",gauges,allow_pickle=False)
+          PY
+          python science/material_terminal_matched_source_merge.py --folder inputs --radial radial/penalties.bin --midpoint features/midpoint.bin --source-arrays physical-load/joined-physical-body.npy physical-load/joined-physical-cuts.npy physical-load/gauges.npy --source-hashes a20ea6cb1ea88c66492187d8f170fc36d12f0b8e1d5c388190afc4e68946d3ff 78d4a5b984a7ddfe68bd3ad0487a10b5e7579b45f0d849c76167a4d6a802ef26 1ac1e1cc6101f81bb93dd230dcca0ea4779b89fd1e5893b6e90869b417d774bb | tee result.ndjson
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-physical-source-inertia
+          path: ${{ runner.temp }}/result.ndjson
+          retention-days: 1
