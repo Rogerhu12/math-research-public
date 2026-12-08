@@ -267,3 +267,14 @@ R1357、R1359 两份源稿已由根代理通读，正在独立复核。两次 Ca
  v_p H_D(p+1)=2+2v_p(\widetilde a_p^*).
 \]
 因此 $v_p H_D(p+1)=2$ 就给 $D$ 的整个通常 $\Sha[p^\infty]$ 有限。若这个通常主部无限，必有 $p^4\mid H_D(p+1)$。因 $v_p((p+1)!)=1$，问题已缩为能否对无穷多个这样的 $p$ 证明固定对角序列 $H_D(p+1)/((p+1)!)^2$ 为 $p$-单位。固定辅助素数上的非零只保证这些估值有限。[完整旧谱核](results/R1369-the-compact-quaternion-kernel-and-the-nonzero-full-old-period-for-the-high-cm-representative.md)、[两条整环面周期及首商](results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md)、[双槽约化](results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md)、[原矩的精确估值](results/R1372-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md)。
+
+## 同一个固定 CM 高中心值在两种素数处的条件（R1373–R1378）
+
+取 $D:y^2=x^3-648$、$R_0:y^2=x^3+5625$，以及带 Néron 周期、导子和阶乘的原归一值 $H_C(m)$。对充分大的好素数 $p$ 置 $\epsilon_p=(\frac{-3}{p})$、$d=p-\epsilon_p$，令 $s_p$ 为 $D/\mathbf Q$ 的通常 $p^\infty$-Selmer 余秩。分裂时取普通 Katz 级数，惰性时取在同一反圆分特征上计算的两个 Rubin 级数之比。原分支的零点阶 $h_p\ge s_p$。对每个正整数 $k$，
+$$
+ v_p(H_D(dk)/H_{R_0}(dk))\ \ge\ h_p(1+v_p(k)).
+$$
+$k=p^r$ 且 $r$ 充分大时，左端等于 $h_p(r+1)+b_p$，其中 $b_p$ 为原首个非零系数比的估值。分裂素数的参考值为单位；惰性素数在此塔上的参考估值恰为 $2(p^r-1)/(p-1)$。第一层两型参考值均为单位。若通常 $\Sha[p^\infty]$ 无限，偶性和两个独立有理点给 $s_p\ge4$。因此在无穷多个不同素数上证明 $v_pH_D(d)<4$ 即可完成本题。[惰性比较](results/R1374-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md)；[分裂比较](results/R1375-the-split-ordinary-selmer-bound-on-the-same-diagonal-central-values.md)；[惰性参考塔](results/R1377-the-absolute-supersingular-reference-period-and-all-the-leading-diagonal-digits.md)。
+
+两个分解类型在权 $m=12$ 交会，严格证书给 $H_D(12)=348136901387680204800$，在 $11$ 和 $13$ 处的估值都等于二。两处的小素数适用条件、参考值和局部因子已逐项验证，故同一固定 $D$ 的整个通常 $\Sha[11^\infty]$ 与 $\Sha[13^\infty]$ 都有限。相邻权 $dk+3$ 的单位首项来自固定非零 $H_D(3)=2^5 3^9$，其 Teichmüller 特征与上述原分支相差三。在原分支上，越过阈值的素数集合是否无限仍待证明。[两个素数的证书与证明](results/R1376-an-exact-weight-twenty-six-central-value-and-the-usual-thirteen-primary-group.md)；[相邻特征的精确计算](results/R1378-the-exact-cubic-contact-and-the-adjacent-original-central-weight-at-all-good-types.md)。
+
