@@ -1,0 +1,125 @@
+{
+  "schema": "q151-one-original-H080-soft-free-cycle-location-registration-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 485,
+  "reason": "Leave space for the pending original numerical receipts while preserving the accepted original cycle in ordinary immutable Git history.",
+  "original": {
+    "ref": "d9d68d59678623fe5844816c75c4a94d96af09ac",
+    "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/output/cycle.json",
+    "bytes": 573920,
+    "sha256": "64a99acc356827b98dd91e24672e2c17d945716f3fdc738c12d9fd636b2cba1a",
+    "git_blob": "fa5d903faede9970ed33215736aa35bab95ff95a",
+    "source_run": {
+      "ref": "c23ee3a79b34353470cb7570c8b8494120f6877d",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+      "bytes": 3746,
+      "sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+      "git_blob": "70160197eea1b17fe7014e5bfec5968201f484d9"
+    }
+  },
+  "same_original_blob_at_signed_run_commit": {
+    "ref": "c23ee3a79b34353470cb7570c8b8494120f6877d",
+    "git_blob": "fa5d903faede9970ed33215736aa35bab95ff95a",
+    "bytes": 573920
+  },
+  "registered_sha256_source": {
+    "path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+    "ref": "c23ee3a79b34353470cb7570c8b8494120f6877d",
+    "bytes": 3746,
+    "sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+    "git_blob": "70160197eea1b17fe7014e5bfec5968201f484d9",
+    "field": "outputs[\"cycle.json\"]",
+    "native_registration": [
+      "parameters/contact_H080_actual_K24_M12_at_270_fine_pad_outer_band_recovery_4f20805d.json",
+      "a35ce76f50e809ec8ce2bc7d25e4c175943294ef8f19b53097b829d279b23d91"
+    ]
+  },
+  "files": [
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/output/cycle.json",
+      "bytes": 1128,
+      "sha256": "c10b0123db5c12a50fa4a47c917be40d267ca2e7ee3aecca5c7fc97ed5a8bc69",
+      "git_blob": "de4fb5e04dfaa5620a1cd6171260f581f3f464c3"
+    },
+    {
+      "path": "parameters/original_H080_soft_free_native_cycle_location_4f20805d.json",
+      "bytes": 1113,
+      "sha256": "bbf295c4f10a5945ed6305e11da3ab752765304f6098bf3d35eeb580afad20b8",
+      "git_blob": "1a6040baf8934c7866ff4d29341c327624535ba9"
+    },
+    {
+      "path": "scripts/restore_original_H080_soft_free_native_cycle_location_4f20805d.py",
+      "bytes": 4636,
+      "sha256": "be0d7d6045fcb9c19e994c841cea4bbc5fa06fe48ab783ddab138f0e553517ff",
+      "git_blob": "889dd4b79019d81fb6816c2038ac8945f3cdc27b"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 3753,
+      "sha256": "edc9981d565222bbd0233801009a3644658ec943346a7ae78e829b231e1351c2",
+      "git_blob": "7f7afca34bd4f7b0ea43c62d5bf3d8c22c90380c"
+    }
+  ],
+  "restoration": {
+    "method": "Same existing 479 single-cycle worktree restore implementation; only exact path/source/length/hash/blob/location-table constants and event label differ.",
+    "source_implementation": {
+      "path": "scripts/restore_original_H080_fixed_free_native_cycle_location_4f20805d.py",
+      "bytes": 4634,
+      "sha256": "eafd67be6427f324328e4936e7272a8e3d6173364c08f681b6bc235c6f6057d5",
+      "git_blob": "bc0dd5b5ce7aa06580522f44130d27e69d73180c",
+      "ref": "b6e4cde4663a847403f9d5d657d3ac666db07817"
+    },
+    "original_body_reversed_static_diff": true,
+    "hook": "The original first Step6 routine calls the new single-cycle restore after the existing H080 fixed/free restore and before the original tar consumers. The rules-refresh early return and all original tar work remain unchanged.",
+    "git_index": "Before/after ls-files --stage must match; only worktree bytes restore.",
+    "existing_consumers": "The original signed run and cycle consumers retain their existing checks; no source fields, model, material parameters, current optimizer state or acceptance thresholds are changed."
+  },
+  "capacity": {
+    "baseline": {
+      "commit": "d9d68d59678623fe5844816c75c4a94d96af09ac",
+      "engineering_tree": "1beebc0df3b5f7af8121536733aa7888675a7bcf",
+      "engineering_bytes": 199795741,
+      "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+    },
+    "four_file_net_recovered_bytes": 566879,
+    "large_original_body_sent_through_api": false,
+    "large_original_body_read_through_api": false,
+    "new_binary_or_large_file": false,
+    "git_history_rewritten": false,
+    "new_action_job": false
+  },
+  "validation": {
+    "original_small_run_read": true,
+    "cycle_tree_metadata_in_both_commits_checked": true,
+    "current_and_original_git_blobs_identical": true,
+    "original_cycle_sha256_from_signed_run": true,
+    "restore_source_only_constant_changes": true,
+    "native_python_execution": false,
+    "runtime_restoration_claimed": false
+  },
+  "H060_current_execution": {
+    "run_id": 48079465091,
+    "job_id": 147523320063,
+    "source_commit": "d9d68d59678623fe5844816c75c4a94d96af09ac",
+    "last_observed_step": 6,
+    "restored_material_work": "1152/4436 saved primary-source blocks and 24 geometry/natural columns; no new equilibrium read yet."
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147508402541,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T13:55:02.781349+00:00",
+    "private_completed_utc": "2026-12-08T13:55:10.966048+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T14:55:02.781Z",
+    "source": {
+      "ref": "aa4bf55522c078b9977156800efbeaa64c889b78",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-2-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "30dcddc84433c495acd6e7aa22e80034316000ffd3d3fcdd6835735921c371cb"
+    },
+    "next_request_target_job_id": 147508402541,
+    "next_request_utc": "2026-12-08T14:35:00Z"
+  }
+}

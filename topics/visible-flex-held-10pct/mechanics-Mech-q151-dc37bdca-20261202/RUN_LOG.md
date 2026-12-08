@@ -107,3 +107,7 @@ H4同步105新纯读从实际待收471整ZIP内取同档binary64向量证据，�
 ## 484：H6从实测1152块与24新增列继续
 
 482纯读真实run48076749001/job147513768924成功；固定39ea6b14…12917 B/b147983e…完整核52保存成员，24几何/24自然边界列及g5t8192新增材料工作1152/4436。current=null、accepted_nodes=0，未有新平衡/应变值。今以原1b738e8e…worker只填真实continued，继续余3284块和原后续求解；其余参数完全相同，不重算已受旧源和已存新列。[本次真实来源](results/source_receipts/H060_F51_continue_actual_1152_source_tiles_and_24_columns_484_4f20805d.json)。2.0489539%原缺口仍开。
+
+## 485：为实际续算回执保留容量
+
+当前H8 soft/free原cycle573920 B在固定d9d68…与原run所在c23ee3…同为Gitblobfa5d903f…，原run3746 B/dbde884b…登记cycle SHA64a99acc…。改为1128 B小位置记录；新增签参数和沿479仅替常量的worktree恢复，原index不变，已有科学消费者照常核。四文件净回收566879 B，不API读取/传输大正文，不重算周期，不改历史或派新job。[位置与三签](results/source_receipts/original_H080_soft_free_cycle_history_location_485_4f20805d.json)。484 H6已实际run48079465091/job147523320063，仍待新场。
