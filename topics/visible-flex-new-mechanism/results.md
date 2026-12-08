@@ -473,3 +473,6 @@
 - 五步真环面的双闭形式全能量和精确杯积给任连续重标、任逐点共形缩放后误差≥.006965361015788，含逐时环境反演。[全域证书与试形式](notes/2026-12-08-two-crossed-period-forms-test-all-continuous-registrations-after-arbitrary-pointwise-conformal-rescaling.md)
 
 - [八层真实支撑变化与两硬端通量](results/R940-eight-complete-curvature-distributions-reduce-the-measured-hard-waist-flux-on-the-thick-strong-polar-sphere.md)、[边迹和内部面积矩联合物理控制](results/R940-one-genuine-umbilic-patch-and-one-nonisothermic-patch-control-hard-Green-traces-and-interior-spherical-area-moments-together.md)、[四原腰曲率分量与唯一共长根](results/R940-four-independent-pieces-of-the-waist-curvature-measure-give-a-complete-thick-four-parameter-carrier-with-a-unique-mirror-length-root.md)、[全S²面积密度在自由鞍处的渐近符号](results/R940-the-linearized-entire-spherical-density-has-a-characteristic-direction-at-every-free-saddle-point.md)。
+
+- [全实pitch连续分支、宏标真短路及平面截面的整度量](results/R940-the-entire-signed-bour-branch-and-a-short-return-route-exclude-the-artificial-chord-while-registering-all-genuine-planar-sections.md)，35ac5f4f。
+- [两端实际滚动截面与有向余隙](notes/2026-12-08-true-rolling-ellipse-sections-preserve-all-physical-meridian-lengths-and-expose-the-directional-radius-and-second-derivative-costs.md)，a96aa303。真实弧长反演后仍未过整厚度。
