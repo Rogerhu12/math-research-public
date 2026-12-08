@@ -45,13 +45,20 @@ def box(data,delta):
                     radius+=abs(d[i+k,j+h-k][v])*dx**k*dy**(h-k)/(math.factorial(k)*math.factorial(h-k))
             row.append(val[i,j][v]+arb(0,radius))
         dd.append(row)
-    K=fixed.krange(dd,lambda x:x.exp())
     a=dd[0][0].exp();b=dd[0][1];c=dd[0][2].exp()
-    # Include both faces in both signed directions.
-    inv0=(1/a)**2+(b/(a*c))**2
-    inv1=(1/c)**2
-    lower0=fixed.float_bound(dx/inv0.sqrt(),False)
-    lower1=fixed.float_bound(dy/inv1.sqrt(),False)
+    ac=a*c
+    if not (a>0 and c>0 and ac>0):return arb(0),F(0)
+    K=fixed.krange(dd,lambda x:x.exp())
+    if not K.is_finite():return arb(0),F(0)
+    # Only an upper bound is required for each inverse diagonal. Squaring
+    # a wide ball with both signs can lose positivity in its midpoint-radius hull.
+    reciprocal=1/a;cross=abs(b/ac);vertical=1/c
+    if not all(x.is_finite() for x in (reciprocal,cross,vertical)):return arb(0),F(0)
+    r=fixed.number(fixed.float_bound(reciprocal,True))
+    w=fixed.number(fixed.float_bound(cross,True))
+    v=fixed.number(fixed.float_bound(vertical,True))
+    lower0=fixed.float_bound(dx/(r*r+w*w).sqrt(),False)
+    lower1=fixed.float_bound(dy/v,False)
     return K,F(math.floor(min(lower0,lower1)*10**10),10**10)
 
 

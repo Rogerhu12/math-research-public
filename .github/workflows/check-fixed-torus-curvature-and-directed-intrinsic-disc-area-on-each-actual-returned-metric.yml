@@ -40,6 +40,7 @@ jobs:
       - run: python scripts/r940_test_the_intrinsic_curvature_of_the_actual_frozen_spatial_metric_against_both_fixed_and_free_diameter_torus_thickness.py
         working-directory: topics/visible-flex-new-mechanism
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: actual-frozen-torus-intrinsic-curvature-and-disc-metric-comparison
           path: |
