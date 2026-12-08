@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-effective-counts-residue-classes-and-local-depths-for-all-original-cm-exponents**（已证明）：[完整证明](results/R2119-effective-counts-residue-classes-and-local-depths-for-all-original-cm-exponents.md)。四个原CM序列d=19/43/67/163，对每个p>37惰于k=Q(√−d)均无同余限制地构造n>2|p+1：H/k在p全分歧而Md(H)tors=Md(k)tors=C2，排除全部邻点自由轨道只含阶≤2的角色；Nekovář给原CM非零χ分量逐个秩1，反射下降Tn/Q维φ(n)、秩φ(n)/2。两Weil乘子商曲线属g=1+n(p−1)²/(2gcd(n,2))；PSL2双传递增广表示给φ(n)个独立拉回微分，p-adic解析子群定理给实际参考日志的满F⁺张成维，5处自由群商保证好约化，即使5整除商群阶。令C=⌊(4/3)(2g−2+6+2g√5)⌋，实际[6p]有理j至多2C，R1336重建范围内正素指标r至多2C；每个精度b可算至多4C个模m5^b指标剩余类，个数不随b增大。每个拟议真q|Z、e=vqZ，原Tate共同相位与χ/χ⁻¹参考日志的非零行列式给6e≤max图表 min角色对 vq(det)，右端可计算、独立r，兼容r=p及任意Z素支撑。最差计数O(p³)，3∥p+1的n=3仍O(p²)。这不是指标最大值、分母最大素数或原p的绝对上界，G1/G2未完成。
+
 **R2119-higher-residue-tests-for-all-primary-parts-of-the-original-cartan-class-group**（已证明）：[完整证明](results/R2119-higher-residue-tests-for-all-primary-parts-of-the-original-cartan-class-group.md)。任原Cartan域K的普通类给联合高次剩余测试：奇基本判别式的独立2^{l_i}类在p≡−1 mod2^e及真分歧平方条件下各通过比例2^{1−min(l_i−1,e−2)}；全部奇部在任有理abelian Frobenius细分上的共同通过比例恰∏ℓodd|Cl(K)[ℓ^{cℓ}]|⁻¹，cℓ=min(vℓexpCl,max(0,vℓ(p+1)−vℓ12))。所有主部分独立，任额外兼容abelian标签均保留。另对任先验B₀和ε，显式平方自由筛造无限奇K及单exact m阶类，使B₀每fiber内全体惰素的自适应测试总通过率恰φ(m)/m<ε，不须先选稀进程。只是原角色的可计算消费者和K构造；未构造异常E、未将小密度当绝对原p界。
 
 **R2119-independent-quartic-residue-tests-from-the-order-eight-classes-of-an-original-cartan-field**（已证明）：[完整证明](results/R2119-independent-quartic-residue-tests-from-the-order-eight-classes-of-an-original-cartan-field.md)。对原E任一实际非分裂Cartan素p>37、任意原域K和原分母，r=dim_F₂(4Cl(K)[8])给r个显式β_i四次剩余符号；p=15(32)且K各分歧有理素为平方时必须全+。在任意兼容的固定Q-abelian Frobenius条件下，全部2^r符号向量等密，各占1/2^r；一个负号即排该K在该p。普通类和全部2/3惯性已付，K=−95,p=79给可独算负号。χ²=λ₂⁴只是既有λ¹²的可逆幂，新增的是非abelian联合剩余消费者；密度不推出原孤立p有限，class1四CM分支仍未付。

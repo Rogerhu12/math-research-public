@@ -25,3 +25,13 @@ root/Kummer全文独审24845字母稿，root重读R2118(4)；2部辅助自同构
 本次实际同步：run48167530304/job147869536234 actual git pull --rebase：公2026-12-08T22:30:01Z已读bfdbe688f80a05e4e1b45ba7c634df0d12e78909，私2026-12-08T22:30:07Z已读10475b7ada1a8bccc6ca0abac67b756e0272d772；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：heegner_chabauty
+
+**R2119-effective-counts-residue-classes-and-local-depths-for-all-original-cm-exponents**（已证明）：[完整证明](results/R2119-effective-counts-residue-classes-and-local-depths-for-all-original-cm-exponents.md)。四个原CM序列d=19/43/67/163，对每个p>37惰于k=Q(√−d)均无同余限制地构造n>2|p+1：H/k在p全分歧而Md(H)tors=Md(k)tors=C2，排除全部邻点自由轨道只含阶≤2的角色；Nekovář给原CM非零χ分量逐个秩1，反射下降Tn/Q维φ(n)、秩φ(n)/2。两Weil乘子商曲线属g=1+n(p−1)²/(2gcd(n,2))；PSL2双传递增广表示给φ(n)个独立拉回微分，p-adic解析子群定理给实际参考日志的满F⁺张成维，5处自由群商保证好约化，即使5整除商群阶。令C=⌊(4/3)(2g−2+6+2g√5)⌋，实际[6p]有理j至多2C，R1336重建范围内正素指标r至多2C；每个精度b可算至多4C个模m5^b指标剩余类，个数不随b增大。每个拟议真q|Z、e=vqZ，原Tate共同相位与χ/χ⁻¹参考日志的非零行列式给6e≤max图表 min角色对 vq(det)，右端可计算、独立r，兼容r=p及任意Z素支撑。最差计数O(p³)，3∥p+1的n=3仍O(p²)。这不是指标最大值、分母最大素数或原p的绝对上界，G1/G2未完成。
+
+最终稿53d1d8eb0e23d1fb01db0c7437f6a566d07105e9全文基础已由root/global/kummer核完，新增C2计算另由root逐项核；原文Fuchs–Pham Th2.2、Conrad Th3.2.7、Stoll局部计数已查。逐项核even n群中心/属公式、好5的自由商、两乘子、实际CM轨道角色非零、日志无代数关系及有限精度零盘判别；原EDS重建仍保留大r,p阈值，未把可算局部零盘当成可判定整数列表。
+
+本次实际同步：run48167530304/job147869536234 actual git pull --rebase：公2026-12-08T22:30:01Z已读bfdbe688f80a05e4e1b45ba7c634df0d12e78909，私2026-12-08T22:30:07Z已读10475b7ada1a8bccc6ca0abac67b756e0272d772；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
