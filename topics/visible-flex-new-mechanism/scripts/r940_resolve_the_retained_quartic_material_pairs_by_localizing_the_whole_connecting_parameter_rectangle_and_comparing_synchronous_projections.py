@@ -73,7 +73,7 @@ int main(){
  while(in>>s>>ia>>ib){
    for(int i=0;i<3;i++)in>>z;for(auto&q:L)for(auto &r:q)for(auto&v:r){in>>z;v=I(z);}if(!p||phase!=s)continue;
    bern();X0=loadphase(s);X1=loadphase(s+1);original.clear();
-   while(p&&phase==s){if(addr.size()!=size_t(depthin+1)||addr[0]!=\x27s\x27)throw 42;int a=pa/m,b=pa%m,c=pb/m,d=pb%m;R4 ap={double(a),double(a+1),double(b),double(b+1)},bp={double(c),double(c+1),double(d),double(d+1)};
+   while(p&&phase==s){if(addr.size()!=size_t(depthin+1)||addr[0]!=char(115))throw 42;int a=pa/m,b=pa%m,c=pb/m,d=pb%m;R4 ap={double(a),double(a+1),double(b),double(b+1)},bp={double(c),double(c+1),double(d),double(d+1)};
         Tile x=get(pa),y=get(pb);string clk;for(char v:addr.substr(1))update(x,y,ap,bp,(v-48)/2,(v-48)%2,clk);
         check(x,y,ap,bp,clk,0,s,pa,pb,addr);old++;p>>phase>>pa>>pb>>depthin>>addr;
    }out<<s<<" "<<old<<" "<<nleaf<<" "<<separatecount<<" "<<localcount<<" "<<openct<<"\n";out.flush();
