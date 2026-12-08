@@ -20,5 +20,6 @@
   ],
   "parent_member": "complete-actual-three-pressure-sphere-with-full-field-finite-focal-safeguards.npz",
   "scope": "Two new complete unweighted real Dirichlet pole solves, one per registered physical hemisphere. Recover only the two distinct held material surfaces, preserve source physical faces as indexed, and integrate every piecewise-linear level segment on a nonnegative restriction tree. No fitted coordinate, shape, or prior pressure field is reconstructed.",
-  "input_mode": "completed_disk_loads"
+  "input_mode": "completed_disk_loads",
+  "execution_note": "Restore-stage recovery of run 47972085306; neither historical parent Green problem had started. Host exports the selected configuration between steps."
 }
