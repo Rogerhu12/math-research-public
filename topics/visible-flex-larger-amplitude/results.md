@@ -80,3 +80,4 @@ R1442正文含完整有限内禀等距群补充；R1443正文含真正极盘与�
 - [五条恢复后的完整原始native预算、全部失败与修复记录](notes/2026-12-08-original-native-budgets.md)
 - [R1404/R1405在实际非镜腰带上的具体应用](notes/2026-12-08-nonmirror-signed-belt-application.md)：精确共同度量、定量嵌入、材料差与端像不全等；另给未来exact闭实现识别该腰的充分内禀条件。真实整肩/极帽的共同g与全闭法管尚未构造。
 - [R1446 — A necessary fold and a restricted analytic closed-meridian obstruction](results/R1446-an-analytic-closed-meridian-obstructs-the-rotational-radius-chord.md)：仅限所述旋转标量、精确C³族及完整闭子午线实解析条件。
+- [R1447 — Explicit variable-pitch common-metric receivers and a positive-width actual donor contact](results/R1447-variable-pitch-radius-chord-and-open-positive-width-contact.md)：完整显式F、带符号半径弦、四状态秩与整数区间接触证明；仅为真正开条带，闭体与全局法管待付。
