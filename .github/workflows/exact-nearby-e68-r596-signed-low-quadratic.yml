@@ -1,0 +1,85 @@
+name: Signed quadratic loads on the complete low meridians
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r596-signed-low-quadratic.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inputs:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Reuse five meridians and the original coefficient clock
+        run: |
+          set -euo pipefail
+          mkdir -p selected
+          gh run download 47927124421 -R "$GITHUB_REPOSITORY" -n clock-input-47927124421 --dir clock
+          gh run download 47926965414 -R "$GITHUB_REPOSITORY" -n material47-corrected-signed-responses --dir first
+          gh run download 47997931151 -R "$GITHUB_REPOSITORY" -n centered-newton-trials-47997931151 --dir centers
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16083758247/zip" > head.zip
+          echo 'f29c545303369e2292a62a1becc1964923542e72d53e4ef2624d6a1b62a442f1  head.zip' | sha256sum -c -
+          unzip -jo head.zip '*directional-head.json' '*ritz-clock.json' -d selected
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16151654871/zip" > known.zip
+          unzip -jo known.zip '*known-strong-value.npz' -d selected
+          find clock first centers -type f \( -name meta.json -o -name jets.bin -o -name all-clock.ndjson -o -name negative-newton.bin -o -name unit-shell.bin -o -name 'newton-increment-*.bin' \) -exec cp -t selected -- {} +
+          test "$(find selected -type f | wc -l)" = 11
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-quadratic-inputs-${{ github.run_id }}
+          path: selected/
+          retention-days: 1
+          if-no-files-found: error
+  moments:
+    needs: inputs
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-low-schur-ritz-polynomial.py
+          sparse-checkout-cone-mode: false
+      - run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: five-quadratic-inputs-${{ github.run_id }}
+          path: ${{ runner.temp }}/quadratic
+      - name: Integrate the signed physical load
+        run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python "$NOTES/r508_physical_material_integral/r596_signed_trial_quadratic.py" "$RUNNER_TEMP/quadratic" "$PART" 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-quadratic-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/quadratic/quadratic-*.npz
+          retention-days: 2
+          if-no-files-found: error
