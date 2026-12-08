@@ -520,3 +520,19 @@ A nonzero arm has even integral valuation. There is no valuation assertion beyon
 For either parity group let $z_1,\ldots,z_4$ be the four complementary-pair arm values. The balanced Walsh relations give $x_1+\cdots+x_4=0$ with $z_j=u x_j^2$, and therefore
 $$\big((z_1+z_2-z_3-z_4)^2-4z_1z_2-4z_3z_4\big)^2=64z_1z_2z_3z_4.$$
 The identity is integral, including rings with nilpotents; it divides by no arm value. It supplies no original nonzero value.
+
+## R57.51 — a reciprocal weight-one reading at the Gaussian CM point
+
+[Complete proof](results/R57-fifty-first-supplement-the-reciprocal-weight-one-gaussian-cm-reading-of-the-original-quartic-value.md).
+
+The simultaneous Artin induction from $K$ and $k$ is already in R57.28 and R57.31. A lower-conductor choice now has $\rho$ supported at $(2)(3)$ and one Gaussian prime each over $73,137$, with
+$$\rho^c/\rho=\chi_k N_K,\quad A=\operatorname{Ind}_K\rho=\operatorname{Ind}_k\rho',
+\quad\mathfrak f(\rho')=(4)P_3,\quad \rho'|_{\mathbf A_\mathbf Q^\times}=\chi_{12}.$$
+The actual weight-one form $g_\theta=\operatorname{AI}_k(\rho'\chi_0\theta)$ and Gaussian character $\mu=\psi^u\eta\rho^{-1}$ satisfy
+$$L(1/2,\operatorname{BC}_K g_\theta\otimes\mu)
+=L_M(1,(\psi\eta)N_{M/K}(\chi_0\theta)N_{M/k})$$
+with every Euler factor.
+
+The local tests determine the indefinite quaternion algebra of discriminant $6\prod q$. At $2$ the conductor and different exponents give the epsilon ratio $(-1)^5$, and the central sign gives division. At $3$ and the four new primes the actual depth-zero unit lines give division; at $73,137$ compactly supported split Kirillov bumps have nonzero toric integrals. The archimedean character selects a weight-one limit line. Gaussian class number one makes the probability toric integral the value at one marked, framed CM point. CST §2 (2-1), in its general Hecke-character scope, gives characteristic-zero nonvanishing equivalence with the original quartic value.
+
+At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2=-1$. The Gaussian toric functional of the two actual ordinary refinements is multiplied by $(p-\beta/\alpha)/(p+1)$ and $(p-\alpha/\beta)/(p+1)$; both have residue one. The calculation uses the $p+1$ neighbors and the genuine weight-one $V_p$ normalization. A primitive integral comparison and nonvanishing at this point remain to be proved.
