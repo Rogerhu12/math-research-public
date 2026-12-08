@@ -134,6 +134,25 @@ def validation(E,times,knots,ctrl):
     return float(abs(e-1).max()),float(np.sqrt(np.mean(np.log(e)**2)))
 
 
+def certified_relative_maps(P,Q,marks,modes):
+    from fractions import Fraction as F
+    pcert=[]
+    for a in P:
+        v=[[F.from_float(float(a[i,j])) for j in range(3)] for i in range(3)]
+        d2=v[0][0]*v[1][1]-v[0][1]*v[1][0]
+        d3=sum(v[0][i]*(v[1][(i+1)%3]*v[2][(i+2)%3]-v[1][(i+2)%3]*v[2][(i+1)%3]) for i in range(3))
+        if min(v[0][0],d2,d3)<=0:raise ArithmeticError('singular phasewise world affinity')
+        pcert.append(min(v[0][0],d2,d3))
+    # Rational bounds valid uniformly for every convex interpolation of knots.
+    q=max(sum(abs(F.from_float(float(v))) for v in x.flat) for x in Q)
+    freq=[0,*np.repeat(np.sum(abs(modes.freq),axis=1),2).tolist()]
+    bound=max(F(44,7)*sum(sum(abs(F.from_float(float(v))) for v in c)*(int(k)+3*len(modes.marks))
+              for k,c in zip(freq,x)) for x in marks)
+    if 8*q>=1 or bound>=1:raise ArithmeticError('uncertified full-world or torus chart injectivity')
+    return dict(all_affinity_controls=len(P),minimum_affine_leading_minor=str(min(pcert)),
+        quadratic_world_lipschitz_upper=str(8*q),marked_chart_lipschitz_upper=str(bound))
+
+
 def main():
     tic=time.monotonic()
     shape,H,support,w,audit,receipt=restore()
@@ -265,7 +284,8 @@ def main():
         area.append(float(np.linalg.norm(np.cross(T[:,0],T[:,1]),axis=1).mean()))
     grid=chart.grid(96,32)
     refs=old.sample(final,grid,old.DEFINITION)
-    result=dict(parent=receipt['input'],sample_parent_curvature_signs=curvature,quadratic_response=qwork,material_velocity=matwork,accepted_material_bound=modes.bound(best_mat),quadratic_control_max=float(abs(best_qd).max()),projective_max=float(abs(best_pc).max()),affine_pressure=principal,pressure_difference=checks,projective_response=work,full_phase_pressure=full_price,free_initial_change=float(abs(accepted[0]-I).max()),
+    exact_maps=certified_relative_maps(accepted,best_qd,best_mat,modes)
+    result=dict(parent=receipt['input'],certified_relative_maps=exact_maps,sample_parent_curvature_signs=curvature,quadratic_response=qwork,material_velocity=matwork,accepted_material_bound=modes.bound(best_mat),quadratic_control_max=float(abs(best_qd).max()),projective_max=float(abs(best_pc).max()),affine_pressure=principal,pressure_difference=checks,projective_response=work,full_phase_pressure=full_price,free_initial_change=float(abs(accepted[0]-I).max()),
         control_min_eigen=float(np.linalg.eigvalsh(accepted).min()),
         control_max_eigen=float(np.linalg.eigvalsh(accepted).max()),geometry_initial=base,
         geometry_final=g,work_begin=start,work_final=best,start_validation=start_check,final_validation=best_check,definition_relative=defmax,

@@ -106,3 +106,13 @@ $$
 The implementation normalizes this explicit bound to at most $0.07$ at every time control. Positive interpolation preserves it. The resulting map $x\mapsto x+\chi(x)v(x)$ is a degree-one diffeomorphism on the entire parameter torus, fixes all marked material points, and exactly preserves each physical image. Only the quadratic world field and the affine matrices change the images or their reach. The full tensor is evaluated in the new material correspondence, with second derivatives obtained by the complete composition rule.
 
 [Marked global material chart and stress pullback](../scripts/r940_relabel_a_whole_periodic_torus_with_the_all_phase_affine_orthogonal_tangent_stress_and_all_displacement_witnesses_anchored.py)
+
+## Minimum spatial variation of any correcting world stretch
+
+The integer endpoint certificate also sets a scale for nonaffine updates of this same registered rational parent. Suppose an ambient deformation at each endpoint has local stretch tensor $L_j(p)=DB_j(F_j(p))^TDB_j(F_j(p))$. Allow a different constant $P_j\succ0$ at each endpoint and assume
+$$
+ (1-\delta)P_j\preceq L_j(p)\preceq(1+\delta)P_j
+$$
+at the certified sites. If the corrected pair has error at most $\epsilon$ to any $H_p$, its two constant-affinity images are bounded between $(1-\epsilon)H_p/(1+\delta)$ and $(1+\epsilon)H_p/(1-\delta)$. Rescaling the common tensor midway between these two factors gives a feasible affine error of at most $(\epsilon+\delta)/(1+\epsilon\delta)$. The strict rational lower bound $e=95499926/10^9$ therefore imposes $\delta>(e-\epsilon)/(1-e\epsilon)$ whenever $\epsilon<e$.
+
+At one part per million this forces $\delta>0.0954989351$. The equivalent ratio of upper to lower length factors exceeds $1.10052886$. This bound charges spatial variation of stretch relative to the best endpoint-specific constant matrices. The associated ambient rotations can vary without restriction. A relative material relabeling must be included in that differential if it is part of the deformation of the registered parent. No corresponding quantitative bound has been inherited by the separate fourteen-step physical torus.
