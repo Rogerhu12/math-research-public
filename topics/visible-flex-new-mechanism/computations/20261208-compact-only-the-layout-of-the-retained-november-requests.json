@@ -1919,5 +1919,14 @@
     "source_blob": "8c9211c01dc3e54a4c5489cd5cbaae4b9e25e00a",
     "config_sha256": "424437aa4808e682bd07055835056afc47cd5d43ed1aed1e89546a843cf950f9",
     "output_artifact_sha256": "9ab96726c70f67b2b995cec494ba5cb8311a59969a8d10da9014acfb44673146"
+  },
+  "runtime_repair": {
+    "previous_run": 48096022657,
+    "previous_job": 147582228520,
+    "previous_artifact": 16188685523,
+    "previous_artifact_sha256": "2a9646238660fada10c90c831e674566138b49f60cf96ed626b1b86aa759e28c",
+    "observed": "The native maintenance timed out in a captured git subprocess and uploaded only its started receipt; no completed mutation is claimed.",
+    "repair": "Use exact tree API blob-size metadata and git ls-tree without -l, then local-only sizes for changed blobs, instead of lazily fetching every topic object. Add per-command phase progress and bounded git timeouts. Preserve all numeric tokens, strings, order and original history.",
+    "no_scientific_computation_repeated": true
   }
 }

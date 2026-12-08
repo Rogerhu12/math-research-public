@@ -25,7 +25,9 @@ def safe(text):
 def git(args,data=None,allow_failure=False):
     cmd=["git"]
     if AUTH:cmd+=["-c","credential.helper=","-c","http.https://github.com/.extraheader=AUTHORIZATION: basic "+AUTH]
-    p=subprocess.run(cmd+args,input=data,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    began=time.monotonic();print("NATIVE_GIT_BEGIN",args[0],flush=True)
+    p=subprocess.run(cmd+args,input=data,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=600)
+    print("NATIVE_GIT_END",args[0],p.returncode,round(time.monotonic()-began,3),flush=True)
     if p.returncode and not allow_failure:
         raise RuntimeError("git "+args[0]+" failed: "+safe(p.stderr.decode(errors="replace"))[:1200])
     return p
@@ -57,8 +59,8 @@ def compact(data):
     result=bytes(result)+b"\n"
     # Decimal comparison adds a semantic check without rounding numeric values.
     def pairs(xs):return xs
-    a=json.loads(data,parse_float=Decimal,parse_int=Decimal,object_pairs_hook=pairs)
-    b=json.loads(result,parse_float=Decimal,parse_int=Decimal,object_pairs_hook=pairs)
+    a=json.loads(data,parse_float=Decimal,parse_int=Decimal,parse_constant=lambda s:("exact_nonfinite_literal",s),object_pairs_hook=pairs)
+    b=json.loads(result,parse_float=Decimal,parse_int=Decimal,parse_constant=lambda s:("exact_nonfinite_literal",s),object_pairs_hook=pairs)
     if a!=b:raise ArithmeticError("JSON semantic identity failed")
     if compact_again(result)!=result:raise ArithmeticError("Layout transform was not idempotent")
     return result
@@ -75,15 +77,52 @@ def compact_again(data):
         elif c not in (9,10,13,32):result.append(c)
     return bytes(result)+b"\n"
 
+SIZE_BY_SHA={}
+
+def prime_topic_size_cache(ref):
+    # Tree API metadata supplies sizes without materializing every promised blob.
+    # ls-tree -l on a partial clone would fetch thousands of unrelated objects.
+    tree=outgit(["rev-parse",ref+":"+PROJECT]).decode().strip()
+    endpoint="repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/trees/"+tree+"?recursive=1"
+    for delay in (0,2,5,15,30):
+        time.sleep(delay)
+        p=subprocess.run(["gh","api",endpoint],capture_output=True,timeout=120)
+        if p.returncode==0:break
+    if p.returncode:raise RuntimeError("Topic tree metadata unavailable: "+safe(p.stderr.decode(errors="replace"))[:600])
+    data=json.loads(p.stdout)
+    if data.get("truncated"):raise ArithmeticError("A truncated tree cannot establish the directory size")
+    count=0
+    for entry in data["tree"]:
+        if entry["type"]=="blob":
+            size=entry.get("size")
+            if not isinstance(size,int):raise ArithmeticError("Missing exact blob size")
+            SIZE_BY_SHA[entry["sha"]]=size;count+=1
+    print("NATIVE_EXACT_TOPIC_TREE_METADATA",tree,count,flush=True)
+
 def tree_bytes(ref):
-    raw=outgit(["ls-tree","-rlz",ref,"--",PROJECT])
-    total=0
+    # No -l: only tree metadata, never a lazy blob download for unchanged files.
+    raw=outgit(["ls-tree","-rz",ref,"--",PROJECT])
+    shas=[]
     for record in raw.split(b"\0"):
         if not record:continue
         meta,path=record.split(b"\t",1)
-        mode,kind,sha,size=meta.split()
-        if kind==b"blob":total+=int(size)
-    return total
+        mode,kind,sha=meta.split()
+        if kind==b"blob":shas.append(sha.decode())
+    missing=sorted(set(shas)-set(SIZE_BY_SHA))
+    if missing:
+        # All changed staged blobs exist locally. Suppress lazy fetching so an
+        # unexpected remote object cannot turn a size check into a large read.
+        env=dict(os.environ);env["GIT_NO_LAZY_FETCH"]="1"
+        p=subprocess.run(["git","cat-file","--batch-check=%(objectname) %(objecttype) %(objectsize)"],
+            input=("\n".join(missing)+"\n").encode(),capture_output=True,env=env,timeout=120)
+        if p.returncode:raise RuntimeError("Local changed-blob size check failed")
+        for line in p.stdout.splitlines():
+            parts=line.decode().split()
+            if len(parts)==3 and parts[1]=="blob":SIZE_BY_SHA[parts[0]]=int(parts[2])
+        if set(shas)-set(SIZE_BY_SHA):
+            prime_topic_size_cache(ref)
+    if set(shas)-set(SIZE_BY_SHA):raise ArithmeticError("Incomplete size metadata")
+    return sum(SIZE_BY_SHA[sha] for sha in shas)
 
 def check_rules(cfg,old=None):
     now=outgit(["rev-parse","HEAD"]).decode().strip()
@@ -134,6 +173,7 @@ def main():
             git(["fetch","--filter=blob:none","origin","main"])
             git(["reset","--hard","FETCH_HEAD"])
         parent=check_rules(cfg,before)
+        prime_topic_size_cache("HEAD")
         baseline=tree_bytes("HEAD")
         changed=[];rows=[];skipped=[]
         for item in cfg["files"]:
