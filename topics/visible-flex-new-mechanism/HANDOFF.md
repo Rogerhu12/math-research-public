@@ -36,7 +36,7 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 ## C exact：厚环面的完整物理改形
 
-[负b原族](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，全时reach≥.95。[独立修复父](results/R940-the-geometry-repair-of-the-deformed-torus-has-a-directed-initial-diameter-below-9-478-and-two-strict-terminal-displacements.md) D₀<9.47722348、同末δmat>3.29393057、δE>1.74260365。[全时全材焦与首末管](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md) r=.948均0余；47991745203仅续中时远双足。同材误严下界>.1679998727。[另五步真实改形](notes/2026-12-08-five-accepted-local-world-updates-lower-the-registered-torus-metric-error-while-retaining-sampled-rolling-clearances.md) 独立113时双时log .376344、有限焦半径.955204。共同g仍欠。
+[修复父全时全材焦与首末管](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md) r=.948均0余，初D₀<9.47722348、末δmat>3.29393057/δE>1.74260365；注册共g误>.1679998727。中间首次异足77.018亿次后余32945132混层盒。[另五步真实物](results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md) 9.46730829≤D₀≤9.47343157、同末δmat≥3.28216569/δE≥1.73314661；全时已证reach≥.19148335，.948另查。原标保持的一步材层独立81时双时log .36273343，面积与两周期开始独价，共同g仍欠。
 
 ## D cap：移动两弯的完整厚U球
 

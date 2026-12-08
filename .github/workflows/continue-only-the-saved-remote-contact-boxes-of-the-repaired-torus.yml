@@ -1,0 +1,75 @@
+name: Filter the saved remote contact boxes with joint chord and unit normals
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/continue-only-the-saved-remote-contact-boxes-of-the-repaired-torus.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  directed_focal:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 74
+    env:
+      BUDGET: 3100
+      TIME_PART: ${{ matrix.part }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_twenty_phase_relative_gram_spectrum_under_actual_ambient_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_sixth_regular_torus_state_and_exchange_its_actual_fine_focal_and_metric_active_sets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_eleventh_regular_torus_with_two_moving_normal_ball_rows_and_interior_time_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_marked_period_and_harmonic_registration_of_the_complete_eleventh_nonplanar_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_the_marked_periods_area_and_integrated_mean_curvature_of_the_actual_redistributed_torus_by_world_affine_maps_and_parallel_surfaces.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_material_jacobian_of_the_displaced_torus_over_its_entire_three_dimensional_domain.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_bishop_frames_and_both_macroscopic_displacements_of_the_new_displaced_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_all_remote_normal_chords_of_the_regular_unwinding_axis_in_time_and_both_material_parameters.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_repaired_torus_initial_diameter_at_stationary_support_points_and_both_actual_endpoint_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r940_interval_vector_fields_for_the_rolling_test_on_a_gaussian_deformation_of_a_tube.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_complete_focal_matrices_of_the_repaired_torus_in_the_original_spine_and_normal_angle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_entire_repaired_torus_focal_inequalities_in_time_and_two_material_variables_without_revisiting_closed_boxes.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exclude_remote_double_normal_chords_of_the_actual_repaired_torus_using_both_tangent_planes_and_stationary_squared_distance.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_bishop_rotation_of_the_moving_spine_in_a_single_regular_spherical_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r940_resolve_the_saved_initial_double_normal_rectangles_of_the_repaired_torus_in_small_exact_blocks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_first_remote_contact_on_the_whole_repaired_torus_motion_using_oriented_normal_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r940_filter_only_saved_first_contact_boxes_by_a_simultaneous_directed_normal_and_unit_chord.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47982778606
+          name: actual-geometry-only-repaired-sixteenth-torus
+          github-token: ${{ github.token }}
+          path: topics/visible-flex-new-mechanism/saved-actual-geometry-repair
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47991745203
+          name: repaired-torus-first-remote-contact-part-${{ matrix.part }}
+          github-token: ${{ github.token }}
+          path: topics/visible-flex-new-mechanism/saved-first-contact
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
+      - run: python scripts/r940_filter_only_saved_first_contact_boxes_by_a_simultaneous_directed_normal_and_unit_chord.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: repaired-torus-cofactor-remote-sequel-part-${{ matrix.part }}
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/cofactor-remote-part-${{ matrix.part }}.json
+            topics/visible-flex-new-mechanism/cofactor-remaining-${{ matrix.part }}.npz
+
