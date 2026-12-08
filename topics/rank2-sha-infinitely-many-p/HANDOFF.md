@@ -42,3 +42,9 @@ run52=48114271997/job147647312698逐条登记R1424、R1425，根已实读完整�
 实际同步：2026-12-08 17:35:24 UTC，原生终端在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **87db89bb07f3fb70ce9777a0aa946235fb3d8bb5**；根 README 与本课题 README 相对前次已读提交 diff 均为空。
 
 实际同步：2026-12-08 17:35:36 UTC，原生终端在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **702e3b82092f28a371ae87ecc0f9df0abf8e1dfb**；根 README 与本课题 README 相对前次已读提交 diff 均为空。
+
+### 完整源稿：Prove the unsquared toric identity and exclude cancellation of the physical periods
+
+已证在 12|n 的完整适用区间内，实际两周期满足未平方交叉恒等式，参考比为 1 mod p；同号和无抵消，且各自估值之两倍等于原秩二对角值估值。无穷多 p 的估值恰为二仍未证。[全部证明](notes/2026-12-08-the-unsquared-relative-sign-and-the-absence-of-cancellation-between-the-two-physical-periods.md)。根已完整阅读并核对两份独立逐式审读意见。
+
+实际同步：2026-12-08 17:35:50 UTC，原生终端在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **180715582f06d4fc2d57d0e2abf0e17b6b364264**；根 README 与本课题 README 相对前次已读提交 diff 均为空。
