@@ -1,10 +1,12 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前notes/batch489_root_runtime_incremental_checkpoint_4f20805d.json；前488固定954aed5c76fa36382de286e8fa5aecc9253bb069。仅本工程目录；API整文本<100000 B、树<200000000 B，不改课题README/QUEUE/研究会话，不传大数组。
+当前notes/batch490_root_runtime_incremental_checkpoint_4f20805d.json；前489固定565ae6067b47dc7ed40b723e8892d8f7d4cbe6aa。仅本工程目录；API整文本<100000 B、树<200000000 B，不改课题README/QUEUE/研究会话，不传大数组。
 
-## 本批四任务
+## 最新H4续算与上批四任务
 
-489新run/job待实际观察：free50原pure（接472真实9532460 B归档）、275原pure（接472真实478863 B归档）、H4soft270原pure（接474真实1446457 B归档）、H8657原物理续算（接487实际11步/1501块restore）。精确入口、参数、job、artifact与SHA见本批receipt/master。三pure的当前新场均未预填，657未派额外政策。
+490派单项H4sync105首质量epoch：三件2350/bba8ad1c…、595/1ac24db7…、2202/3394aa5a…已精确绑定30步/28块；旧pending先按原规则完成，新方向才质量半径，run/job待实际观察。固定Git native作用域保持原anchor。
+
+489实际run48111764454，source565ae606…；free50pure/job147638575949、275pure/job147638575817、H4softpure/job147638575861、657物理/job147638575763，16:55 plan成功，428统一监控该run。任务分别为：free50原pure（接472真实9532460 B归档）、275原pure（接472真实478863 B归档）、H4soft270原pure（接474真实1446457 B归档）、H8657原物理续算（接487实际11步/1501块restore）。精确入口、参数、job、artifact与SHA见本批receipt/master。三pure的当前新场均未预填，657未派额外政策。
 
 487两pure成功：H4sync105实际63454/440ae7d0…在固定7bcb77dc…，30步、r.001518850089062412未驻，i30 α1原uniform28/2218。H2 child已核同一实件，准备483质量/native续算三件；received=root_received该新实件，旧pending保持，未来新方向才质量策略。原471物理Step12失败，但其数组档16187236809已由原pure完整验证，不再追不存在的main run。
 H8657实际28579/8156b54f…、restore1348/5313f3b1…同固定7bcb77dc…；11步/200成员、i11整步1501/2218。primary r48.59757未驻，四源/面与654→657中面未完成；原654已受结果不重算。下一pure沿本批未绑定模板。
@@ -20,5 +22,5 @@ H8657实际28579/8156b54f…、restore1348/5313f3b1…同固定7bcb77dc…；11�
 
 ## 规则与恢复
 
-R6/run48067951205/job147625143357实际双pull16:37:14.448562/16:37:18.418074 UTC，三README未变；fixed7bcb77dc… rules1548/7edca081…；17:17重跑该独立job，public期限17:37:14.448。16:30:55终端仍不可用，下一约17:00重试；API15:36已恢复，避免重复轮询。
-488基线B199074905 B；三原H8 cycle已换固定Git位置索引，第一Step6恢复原文并保持index，现只保存小text。先按当前差异核容量，不开展无目的清理。PAT只CLI/env。
+R6/run48067951205/job147625143357实际双pull16:37:14.448562/16:37:18.418074 UTC，三README未变；fixed7bcb77dc… rules1548/7edca081…；17:17重跑该独立job，public期限17:37:14.448。16:59:22终端仍不可用，下一约17:30重试；API15:36已恢复，避免重复轮询。
+489基线B199866533 B；490新增H8 fixed/sync原partial cycle331846 B的固定Git位置，四容量文件净回收325185 B。原run明确failure，不称完成周期；四原H8 cycle均以原样文本按固定Git恢复，第一Step6恢复原文并保持index，现只保存小text。先按当前差异核容量，不开展无目的清理。PAT只CLI/env。

@@ -1,0 +1,178 @@
+{
+  "schema": "q151-actual-thirty-step-quality-epoch-binding-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 490,
+  "current": {
+    "accepted_steps": 30,
+    "current_x": "e981a43ef789af8dcb8dc89a21040e1ea350f0f96bfe12ca311f58399964678a",
+    "current_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "projected_inf": 0.001518850089062412,
+    "latest_i": 30,
+    "trial": {
+      "x": "027e55fe69f48dfbbc2257b458891ef5afe3913f07f4ee7a2e463b31c4d8d809",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "alpha": 1,
+      "source": {
+        "member": "return105_direction_history/30/trial_0x1.0000000000000p+0.npz",
+        "bytes": 7098,
+        "sha256": "98e075c292a0f810596889d4c4a26168f903aae01905ec835a989f2a9a003bd5"
+      },
+      "original_replay": false,
+      "uniform": {
+        "done": 28,
+        "total": 2218,
+        "payload": [
+          "10487e2733d7580f7bad26715c6a2b864052dbb376827479ccc431bd273899a7",
+          "baab461f47c5a0f088ebd12db7a1f082a38b6edf69d22040f5518257dbbcc403",
+          "69835aa948d0c1de022c804102878a5ea715f049556240e7f6000af7d23dd93a"
+        ],
+        "member": "material_fields/027e55fe69f48dfbbc2257b458891ef5afe3913f07f4ee7a2e463b31c4d8d809_374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb/g5t1024/original_uniform_tiles/current_source_partial.npz"
+      },
+      "rectangle": null,
+      "projected": null,
+      "decision": null
+    },
+    "old_pending_kept": true,
+    "first_quality_epoch": true,
+    "script_changes": false
+  },
+  "readback": {
+    "ref": "7bcb77dc11726c4ff7368245e823074ffda34a65",
+    "path": "results/runs/48106131059/extension-1-read-H040-fixed-sync-return105-471-material-and-binary64-sources/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 63454,
+    "sha256": "440ae7d086efb19cd833d3e0876f4e84370ad428d49a8b5cd08be43ea5df1ab2"
+  },
+  "archive": {
+    "run_id": 48050986810,
+    "job_id": 147424426625,
+    "source_commit": "4617a3848007f536ca276f001b5dab564cb7c572",
+    "archive_id": 16187236809,
+    "archive_name": "q151-extension-48050986810-1-H040-fixed-sync-return105-from-26-accepted-steps-and-726-tiles",
+    "archive_bytes": 3752034,
+    "archive_sha256": "4a0bcd3d5779ddf93fc20511deaa9abb5ef2f1397d169eba8f11ce5139269627"
+  },
+  "files": [
+    {
+      "path": "parameters/contact_H040_return105_quality_after_30_accepted_steps_and_28_trial_tiles_4f20805d.json",
+      "bytes": 2350,
+      "sha256": "bba8ad1c5fe4afe8c9a9bf3fbdc75b48246b3643c9d37ff322737bb1324d18a7",
+      "git_blob": "fac8af625ffc0c519150200582d369976d777f4f"
+    },
+    {
+      "path": "parameters/contact_H040_return105_quality_after_30_accepted_steps_and_28_trial_tiles_4f20805d_job.json",
+      "bytes": 595,
+      "sha256": "1ac24db7b8b9c1b7049c716a009c560c8b3d674c7607a98486180eda795bbe04",
+      "git_blob": "810fe4058b30557443ded576c8f033f38fbed201"
+    },
+    {
+      "path": "parameters/read_H040_return105_quality_after_30_steps_and_28_tiles_4f20805d_template.json",
+      "bytes": 2202,
+      "sha256": "3394aa5abc7c62fae4f95c22310652eba28008b049363f6f6ab327ed49ef8fe5",
+      "git_blob": "2da564e5119b1db2882b7d982d2fdf2c54887812"
+    }
+  ],
+  "binding": "The received and root_received are the same verified current 30-step receipt for the first quality epoch. Legacy parameters retain their original identity; only the actual later archive enters the original numerical request. Previously saved i30 direction, alpha1 trial and 28/2218 material tiles retain the original policy.",
+  "policy": "The already published 483 model-quality radius applies only to future new directions. The unshifted quadratic prediction, actual energy decrease and saved radius norm determine rho; original Armijo decisions, secants, constraints, material sources, residual2e-5 and adjacent2% remain. No previous decisions or numerical sources are reconstructed.",
+  "native_source": "The original native cycle is read from its fixed Git blob through the existing scoped helper, with original byte count/SHA/blob checks and the original material anchor retained. No claim to a recovered or verified expired native ZIP.",
+  "future_reader": "The original 22164-byte quality readback is registered with the new actual producer parameter/job and the current measured predecessor. Future execution and archive fields remain null until actually observed.",
+  "new_source_edits": false,
+  "new_execution": null,
+  "previous_batch_execution": {
+    "run_id": 48111764454,
+    "source_commit": "565ae6067b47dc7ed40b723e8892d8f7d4cbe6aa",
+    "jobs": {
+      "H080_soft_sync90_657": 147638575763,
+      "read_H080_soft_free275": 147638575817,
+      "read_H040_soft_free270": 147638575861,
+      "read_H080_fixed_free50": 147638575949
+    },
+    "observed": "2026-12-08T16:55:19Z",
+    "status": "plan success; four workers started; new fields not yet received"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147625143357,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T16:37:14.448562+00:00",
+    "private_completed_utc": "2026-12-08T16:37:18.418074+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T17:37:14.448Z",
+    "source": {
+      "ref": "7bcb77dc11726c4ff7368245e823074ffda34a65",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-6-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "7edca081341d98fe582c5fb8726e476f35ecce24f9af83c8b89b1a61a925a4cc"
+    },
+    "next_request_target_job_id": 147625143357,
+    "next_request_utc": "2026-12-08T17:17:00Z"
+  },
+  "capacity": {
+    "exact_original_metadata": {
+      "path": "cycle.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "beedd0cbf5ed2227ae6f9ca48d9e6ef9c7737b11",
+      "size": 331846,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/beedd0cbf5ed2227ae6f9ca48d9e6ef9c7737b11"
+    },
+    "original_solver_step": "failure",
+    "original_cycle": {
+      "ref": "565ae6067b47dc7ed40b723e8892d8f7d4cbe6aa",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46926975423/extension-1-contact-h080-fixed-sync-L2/output/cycle.json",
+      "bytes": 331846,
+      "sha256": "4ecd56c725b8c3f01bb65ebdb67137a5ea57d6dc8f66f778fcec71bfc2fcde9f",
+      "git_blob": "beedd0cbf5ed2227ae6f9ca48d9e6ef9c7737b11"
+    },
+    "original_run": {
+      "ref": "c23ee3a79b34353470cb7570c8b8494120f6877d",
+      "path": "results/runs/46926975423/extension-1-contact-h080-fixed-sync-L2/run.json",
+      "bytes": 3459,
+      "sha256": "018f7c6c263289f768e3f89f3edffdd7622dac848c2a1f972bde32951e1b4e4a",
+      "git_blob": "68ecdfbac176d0580602aabf1b559d559cc01a88"
+    },
+    "unchanged_restoration_body": true,
+    "hook_added_lines": [
+      "    from restore_original_H080_fixed_sync_native_cycle_location_4f20805d import run as restore_h080_fixed_sync_native_cycle",
+      "    restore_h080_fixed_sync_native_cycle()"
+    ],
+    "core_delta_bytes": -325185,
+    "python_execution": false,
+    "files": [
+      {
+        "path": "results/runs/46926975423/extension-1-contact-h080-fixed-sync-L2/output/cycle.json",
+        "bytes": 939,
+        "sha256": "b3881ed36268ee57123b10000ecf91216f3001fc6a900df4f5828813204a4c1a",
+        "git_blob": "419834b258e1344a2174709663d27d1fb0f65e83",
+        "ref": "aafd392022000aed4fc189fb54e6fc92310ecbbd"
+      },
+      {
+        "path": "parameters/original_H080_fixed_sync_native_cycle_location_4f20805d.json",
+        "bytes": 922,
+        "sha256": "d8f7349300479d7c14b853717f69746c52f2b6f425a6291b6d53f62fa0d0fac1",
+        "git_blob": "492bac95fc2bc8e2b011316763564bdfc06123fd",
+        "ref": "aafd392022000aed4fc189fb54e6fc92310ecbbd"
+      },
+      {
+        "path": "scripts/restore_original_H080_fixed_sync_native_cycle_location_4f20805d.py",
+        "bytes": 4633,
+        "sha256": "585a4ad45b9319c9dd0ba69a929addc5f7426f9b607937cced944d3a798442c0",
+        "git_blob": "db5234d3f5d7a0941761cf8a601de42c48f20931",
+        "ref": "aafd392022000aed4fc189fb54e6fc92310ecbbd"
+      },
+      {
+        "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+        "bytes": 4084,
+        "sha256": "dc3ae39f74c5e2422dc1987e8aa355d119c7d7a78512a687d6c50c4eb1c93fd8",
+        "git_blob": "0c3a04cea307e95a46deb2c1e0ccaa50b986a0ab",
+        "ref": "aafd392022000aed4fc189fb54e6fc92310ecbbd"
+      }
+    ],
+    "purpose": "Preserve room for the three original pending readbacks. This is an old partial cycle whose original solver_step was failure; no completion or convergence is claimed.",
+    "runtime": "The first Step6 restores the exact old text from fixed Git, verifies bytes/SHA/blob and leaves the index unchanged. The rules early return and all existing original TAR and numerical consumers remain."
+  },
+  "native_retry": {
+    "utc": "2026-12-08T16:59:22Z",
+    "result": "Selected environment unavailable",
+    "next_utc": "2026-12-08T17:30:00Z"
+  }
+}

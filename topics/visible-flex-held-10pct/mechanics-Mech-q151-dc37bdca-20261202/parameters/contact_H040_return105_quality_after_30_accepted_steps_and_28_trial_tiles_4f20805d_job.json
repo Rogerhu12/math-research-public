@@ -1,0 +1,22 @@
+{
+  "name": "H040-fixed-sync-return105-30-steps-28-tiles-new-direction-quality",
+  "script": "contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H040_return105_quality_after_30_accepted_steps_and_28_trial_tiles_4f20805d.json",
+    "--plan-sha256",
+    "bba8ad1c5fe4afe8c9a9bf3fbdc75b48246b3643c9d37ff322737bb1324d18a7",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
