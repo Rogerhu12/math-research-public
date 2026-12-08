@@ -13,14 +13,14 @@ from signed_fitted_height import BLOCKS
 from global_height_inclusion import FreeHeight,Replay,vertical_work,Active,full_margins
 
 
-def missing_fields(rows,n,waist,tail):
+def missing_fields(rows,n,waist,tail,old_v,old_p):
     K=stiffness(rows,n);r=np.zeros(n);r[tail]=2*np.pi
-    v=solve(K,r,waist);rp=np.zeros(n)
+    v=old_v+solve(K,r-K@old_v,waist);rp=np.zeros(n)
     for ids,T,B,w,A,area in rows:
         g=cov(B,v,ids);sp=np.sqrt(dot(g,apply(A,g))/area)
         vec=np.stack((-g[:,:,1],g[:,:,0]),axis=2)
         add_work(rp,ids,B,w,(stable_sech(v[ids]@T.T)/sp)[:,:,None]*vec)
-    psi=solve(K,rp,[tail])
+    psi=old_p+solve(K,rp-K@old_p,[tail])
     return v,psi
 
 
@@ -75,7 +75,7 @@ def safe_splines(levels,model,grad,oldJ,data,coords,d0,out,verify):
             def constraint(v,jac=False):
                 w,der=active.evaluate(v[:model.count],v[-3],True)
                 pick=w[mapidx,jj];work=der[mapidx,jj]
-                if not jac:return np.r_[pick+v[-2],v[-1]-grad@v[:model.count]]
+                if not jac:return np.r_[pick+v[-2]-1.e-7,v[-1]-grad@v[:model.count]]
                 geom=np.column_stack((work,np.ones(len(ii)),np.zeros(len(ii))))
                 mat=np.column_stack((-grad,np.zeros((len(grad),2)),np.ones(len(grad))))
                 return np.concatenate((geom,mat))
@@ -95,14 +95,14 @@ def safe_splines(levels,model,grad,oldJ,data,coords,d0,out,verify):
             report.append(record)
             (out/'full-function-candidates-and-focal-state-exchanges.json').write_text(json.dumps(report,indent=2))
             print('FREE_HEIGHT_COMPLETE_STATE_SCREEN',json.dumps(record),flush=True)
-            if min(w)>=-8.e-10 and max(grad@z[:model.count])<-1.e-8:
+            if min(w)>=5.e-8 and max(grad@z[:model.count])<-1.e-8:
                 for factor in (1.,.7,.4,.15):
                     xc=z[:model.count]*factor;xd=d0+(z[-3]-d0)*factor
                     key=tuple(np.round(xc,13))
                     if key in seen:continue
                     seen.add(key)
                     slack=full_margins(model,data,xc,xd).min(0)
-                    if min(slack)<-8.e-10:continue
+                    if min(slack)<5.e-8:continue
                     J=prices(levels,model,xc)
                     diam=all_height_diameter(model,data,xc)
                     ratios=J/oldJ
@@ -116,10 +116,10 @@ def safe_splines(levels,model,grad,oldJ,data,coords,d0,out,verify):
                             c=xc,base=model.base,d=xd,knots=model.q.t,columns=model.q.c,hi=model.hi,lo=model.lo,
                             J=J,old_J=oldJ,sampled_diameter=diam,original_sampled_diameter=old_diam,slacks=slack)
                         return
-            if min(w)>=-z[-2]-1.e-8:c=z[:model.count].copy();d=float(z[-3]);break
+            if min(w)>=1.e-7-z[-2]-1.e-8:c=z[:model.count].copy();d=float(z[-3]);break
             old=len(cuts)
             for k in range(6):
-                bad=np.flatnonzero(test[:,k]<-z[-2]-2.e-9)
+                bad=np.flatnonzero(test[:,k]<1.e-7-z[-2]-2.e-9)
                 if len(bad):cuts.update((int(i),k) for i in bad[np.argsort(test[bad,k])[:25]])
             if old==len(cuts):break
     print('NO_FREE_HEIGHT_PROPOSAL_PASSED_THE_TWO_ACTUAL_PRICES_AND_ALL_REGISTERED_SPATIAL_TESTS',flush=True)
@@ -156,7 +156,7 @@ def check_registered_feet(cfg,root,model,data,coords,c,d):
         z[:,k,1]=p*W[:,k,1]+a*W[:,i,1]*W[:,j,1]
     actual=margins(sample_metrics(z),d).min(0)
     print('INDEPENDENT_TRUE_MATERIAL_FEET_AND_RAW_WORLD_TWO_JETS',len(ids),actual.tolist(),flush=True)
-    return np.min(actual)>=-3.e-9
+    return np.min(actual)>0
 
 
 def main():
@@ -179,9 +179,9 @@ def main():
         _,speeds,_=model.base_values(source['y'])
         replay=Replay(source,speeds);rows,n,waist,tail,_=make_rows(replay,angles,radial,3)
         same=(not np.any(base))
-        if same:
-            with np.load(member(fitted,f'global-fitted-curved-polar-primal-flux-and-closed-test-{j}.npz')) as f:v=f['green'];p=f['test']
-        else:v,p=missing_fields(rows,n,waist,tail)
+        with np.load(member(fitted,f'global-fitted-curved-polar-primal-flux-and-closed-test-{j}.npz')) as f:
+            v=f['green'];p=f['test']
+        if not same:v,p=missing_fields(rows,n,waist,tail,v,p)
         if same and j==1:
             with np.load(member(fitted,'real-world-adjoint-on-one-seam-fitted-polar-material-sphere.npz')) as f:
                 adj=f['adjoint'];J=float(f['J']);reference=f['M'][:,1,1]
