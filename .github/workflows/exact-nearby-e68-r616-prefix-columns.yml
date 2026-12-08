@@ -1,0 +1,59 @@
+name: Actual subcollars and their positive Poisson weights at the explicit meridian
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r616-prefix-columns.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual-prefixes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R557-nonlinear-whole-first-prices.mjs
+      - name: Bound full Poisson tails from the original saved subcollars
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16176081441/zip" > "$RUNNER_TEMP/form.zip"
+          echo "c9b9e8b86388e967f61149e4b7436851a9f8eddb1e1c0a75a924eedba44b22e4  $RUNNER_TEMP/form.zip" | sha256sum -c -
+          unzip -p "$RUNNER_TEMP/form.zip" r607-positive-form.json > "$RUNNER_TEMP/form.json"
+          cd topics/visible-flex-exact-nearby/notes
+          node --input-type=module - "$RUNNER_TEMP/form.json" <<'JS'
+          import {readFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          const input=JSON.parse(readFileSync(process.argv[2],'utf8')).sides.map(s=>s.receipt);
+          const src=readFileSync('2026-12-07-e68bc6c3-R557-nonlinear-whole-first-prices.mjs','utf8');
+          if(createHash('sha1').update('blob '+Buffer.byteLength(src)+'\0').update(src).digest('hex')!=='2748ca79ce842aa46e9021f8d0c88680af1bfc79')throw Error('kernel identity');
+          const fn=Function(src.replace(/^export /gm,'')+'\nreturn tailPrice')();
+          const big=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[k,BigInt(v)]));
+          const prefixes=input.map(r=>r.prefix),out=[];
+          for(const r of input){
+            const p=Object.entries(r.prefix).filter(([k])=>k!=='4096');
+            for(const J of [1024,2048,4096,8192,16384,32768,65536,131072,262144,1048576,4194304,16777216]){
+              const fits=p.map(([i,sub])=>[i,fn(big(r.whole),big(sub),J)]).filter(([,v])=>v);
+              if(!fits.length)throw Error('missing proper prefix');
+              const [i,best]=fits.reduce((x,y)=>x[1].rawCoefficient<y[1].rawCoefficient?x:y);
+              out.push([r.side,J,i,String(best.rawCoefficient)]);
+            }
+          }
+          console.log('R616_PREFIX_SHA',createHash('sha256').update(JSON.stringify(prefixes)).digest('hex'));
+          console.log('R616_ACTUAL_PREFIXES',JSON.stringify(prefixes));
+          console.log('R616_LOCAL_POISSON',JSON.stringify(out));
+          JS
