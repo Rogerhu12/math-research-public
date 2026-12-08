@@ -1,7 +1,5 @@
 // Include the exact trigonometric factor and arithmetic, with both previous entry points disabled.
-#define main unused_factor_main
 #include "factor_include.hpp"
-#undef main
 using V3=array<I,3>;
 I dot(V3 a,V3 b){I v=0;for(int i=0;i<3;i++)v=v+a[i]*b[i];return v;}
 I sum2(V3 a){return sq(a[0])+sq(a[1])+sq(a[2]);}
