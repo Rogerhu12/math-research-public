@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1410（原超奇异首导的完整Newton换参、逐列精确代价与原点全部系数子列）**。在真实同线rankzero参考下分离唯一βz^(p+1)/p项，给全部k含carry的原Hermite导数归一与同一原signed首导的精确线性式；第ℓ列赋值恰ℓ+v((ℓ−1)!)。联合CM图、独立极化和精确纯不可分层进一步证明原点整角商每一p^a余类都有无穷单位系数；明确这些子列非零与固定原首导可能相消相容，未替代无穷研究素数的通常Sha结论。[完整证明](results/R1410-the-exact-newton-transform-of-the-original-supersingular-derivative.md)。
+
 - **R1409（两原质量的完整非挠等值纤维与真质量加权子球对数积分）**。固定比U的degree162纤维由六重原点和156个简单非挠点构成，有限点单一G_Q及G_K轨；两个指定MW有理标值整纤维亦全非挠，模7/17给26次不可约证书。证明原无权每层trace独立及不消失，并在同一物理位付完整原b_B权、真实父子相位与log积分，所有深度除有界坏父外估值恰h+k。完整总矩保留两种原权和同阶项；新非挠极在乘回差行质量后一阶逐点消去，尚未排除全原Mellin相消。[完整证明](results/R1409-the-non-torsion-equality-fiber-and-the-original-mass-weighted-logarithmic-child-integrals.md)。
 
 - **R1408（两个原超奇异theta截面的整角商与联合CM图上的超越独立）**。在同一degree360物理线中，以固定二挠平移rigidification构造整角商；联合formal CM图的两投影满射、不同极化及有界分歧证明全部角multiplier线性独立，进而两个原角商在联合函数域代数闭包上线性独立、比值超越。证明只给整个整germ非零，未给首单位指标界或原Mellin一阶非零；无穷不同研究素数的通常Sha有限性仍待证明。[完整证明](results/R1408-the-integral-angular-quotients-of-the-two-original-supersingular-theta-sections.md)。
