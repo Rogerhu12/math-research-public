@@ -22,7 +22,7 @@
 
 ## 正在核读/推进
 
-- wide5：宽根数c6e39d24/8365及原dyadic330e499c/13130，根/global全文双审；两class证书根独复。
+- wide5：本次完整合并正式，含5937局部全像原稿；旧R2102惯性表只作输入不重计。
 - threeKummer：1f735988/21450，root/height/global全文审；附18射线待global另冻。
 
 - root仅写五表/正式results；global、height、kummer仅notes且串行main窗口。根当前正式窗，各代理HOLD。任何未全文核稿不称完整证明。
@@ -42,3 +42,15 @@
 
 
 本次推前实际同步：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：wide5
+
+**R2119-the-original-dyadic-three-line-and-a-complete-single-prime-class-test**（已证明）：[完整证明](results/R2119-the-original-dyadic-three-line-and-a-complete-single-prime-class-test.md)。既有C3惯性类型在3∤v₂J支经原三线标记消费，故原R局地可二除而全球不可。精确α=c4−12∛∆在明示odd numerator/唯一3处边界外给普通Hilbert真二扩张；dyadic全像为v₂J≥13或v₂J=4/8且odd₂J=3mod4，低行unit1无条件排全部p>37，高三倍行也付class消费者。合两实际Mordell点及36/12根数表，Cl(L)奇、δ∈C_L、J非Q₃立方时单个p≡5mod12且3∤v_pJ全排，不留2处例外；含整数J。两固定立方域3546/784维完整证书根独复，不冒称任大Cl输入已解。
+
+核验：330e499c13130 root/global全文核；c6e39d24根数36/12全格独复；5937局部像全文根核，R2102原表查重；3546/784两class矩阵及1680 mod64/两ordinary traces根独执行。
+
+09:26—09:31 GitHub core限流时保留全部正文、继续局部证明/精确证书；09:31:44恢复，3Frey ef4e53e1完整immutable核同（blob582653a321b6bcd04c36eb9d3f6036626a96389e）。job147353618180后来完整成功，公09:32:15头52c455ca72f6937afef49fd3c960965d826859a2、私09:37:10头84b6e713961adb00f04f0843a559aaf3cceb89b2，三规则blob仍无变。09:34:59 wide5 CAS UNKNOWN经compare确证候选87e9e9a2未落main；立即申请实际rebase，因前run仍运行先保稿，结束后再实际pull成功（回执如下），据新main重建非force提交。relative V4一般class构造无独立原p消费，不作新进展；height转实际W的三Kummer。
+
+
+本次推前实际同步：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。

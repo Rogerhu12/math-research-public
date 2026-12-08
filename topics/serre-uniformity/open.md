@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-original-dyadic-three-line-and-a-complete-single-prime-class-test**（已证明）：[完整证明](results/R2119-the-original-dyadic-three-line-and-a-complete-single-prime-class-test.md)。既有C3惯性类型在3∤v₂J支经原三线标记消费，故原R局地可二除而全球不可。精确α=c4−12∛∆在明示odd numerator/唯一3处边界外给普通Hilbert真二扩张；dyadic全像为v₂J≥13或v₂J=4/8且odd₂J=3mod4，低行unit1无条件排全部p>37，高三倍行也付class消费者。合两实际Mordell点及36/12根数表，Cl(L)奇、δ∈C_L、J非Q₃立方时单个p≡5mod12且3∤v_pJ全排，不留2处例外；含整数J。两固定立方域3546/784维完整证书根独复，不冒称任大Cl输入已解。
+
 **R2118-genuine-three-torsion-auxiliaries-and-the-dyadic-discrete-series**（已证明）：[完整证明](results/R2118-genuine-three-torsion-auxiliaries-and-the-dyadic-discrete-series.md)。五域真四层标记在L=Q√d√3产生两个共轭有理3挠Frey：原两尖点组三次和给∆阶h_q/3h_q，3处∆6；每条在指定二进位vj=4，惯性真C3且剩余次数1令分解群绝对不可约。Box及完整降阶、Blasius–Hida离散级数条件给同一固定真实椭圆同伴，可择3挠代表，保τ共轭−3扭同源。CM同伴只能Q√−3；原大素radical M在真实q≡1/7 mod12时分别迫q≥M⁴/16、M²/4。不冒称全高层或非CM同伴已排。
 
 **R2118-two-genuine-cusp-triples-over-the-five-real-quadratic-fields**（已证明）：[完整证明](results/R2118-two-genuine-cusp-triples-over-the-five-real-quadratic-fields.md)。五域U=1且原pole阶全被4整除支，扣既有有效有界原乘积后，同一四层标记的六尖点按norm分为定义于F=Q√d的两三元组，产生真共轭C_R/C_R^τ；每原pole一侧∆=2h_q乘性、另一侧好j=128，非CM且非几何同源。全部足够大原p匹配同一固定dyadic层有理Hilbert系统，模其radical M同时保(q+1)²与H128真迹平方同余。五模型与class-number-one表、包括3处的整接触及完整降阶已付；未假定每个Hilbert形式有椭圆实现。

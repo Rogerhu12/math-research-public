@@ -79,3 +79,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域真四层标记在L=Q√d√3产生两个共轭有理3挠Frey：原两尖点组三次和给∆阶h_q/3h_q，3处∆6；每条在指定二进位vj=4，惯性真C3且剩余次数1令分解群绝对不可约。Box及完整降阶、Blasius–Hida离散级数条件给同一固定真实椭圆同伴，可择3挠代表，保τ共轭−3扭同源。CM同伴只能Q√−3；原大素radical M在真实q≡1/7 mod12时分别迫q≥M⁴/16、M²/4。不冒称全高层或非CM同伴已排。
 核验：874bcd65源22789全文root审、kummer§4/5终审；Box Th1.1、FS Th7/8(b) primary核；实际tame3/局部绝对不可约、Vélu及同一两Tate符号/CM整数范数逐式复核。
 实际pull回执：run47995037155/job147332320385 actual git pull --rebase：公2026-12-08T08:55:37Z已读071121519710333b5aa39a8422b9d99dd2d84612，私2026-12-08T08:55:42Z已读25c8e2c55d1e6ec02d96749154a65513c7a53e1f；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-original-dyadic-three-line-and-a-complete-single-prime-class-test.md完整证明及五表同步。
+既有C3惯性类型在3∤v₂J支经原三线标记消费，故原R局地可二除而全球不可。精确α=c4−12∛∆在明示odd numerator/唯一3处边界外给普通Hilbert真二扩张；dyadic全像为v₂J≥13或v₂J=4/8且odd₂J=3mod4，低行unit1无条件排全部p>37，高三倍行也付class消费者。合两实际Mordell点及36/12根数表，Cl(L)奇、δ∈C_L、J非Q₃立方时单个p≡5mod12且3∤v_pJ全排，不留2处例外；含整数J。两固定立方域3546/784维完整证书根独复，不冒称任大Cl输入已解。
+核验：330e499c13130 root/global全文核；c6e39d24根数36/12全格独复；5937局部像全文根核，R2102原表查重；3546/784两class矩阵及1680 mod64/两ordinary traces根独执行。
+实际pull回执：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
