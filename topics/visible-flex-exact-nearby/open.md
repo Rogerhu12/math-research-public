@@ -10,6 +10,8 @@
 
 [R617有号action/多壳高压缩](notes/2026-12-08-e68bc6c3-R617-signed-action-and-shells.md)7dda7534已给L170000/T668/H2^48的完整PMP逆<8.760918；L172000/T605则<8.551242、实际有限补仍197708个绝对频。全部内部模/mean、C²袖和两原帽已付；独立有限Q侧的slow/fast必须保留，不能默消QΛP。仍须算有号有限矩及它与高压缩、R618材料/phase块和全部原径向源的真实Schur。
 
+[R619](results/R619-a-phase-bordered-material-inverse-coupled-to-the-canonical-optical-exterior.md)0be7d8ab已把R618与规定无限canonical P真正耦合，权1e26的混合逆<5.035e10。其余有限Q及R615history仍在待证矩阵中；旧忽略QΛP的临时方案撤回。
+
 材料355不等于光学355。R615完整trace坐标与有限替换、正质量PaP、真实r_LG_Sr_R和710-history保各原范围；单357数值边界矩阵、causal Volterra逆、有限height Gram均不代全边值逆。R614正域coercivity、R616真北有号Sturm与整个帽图已经可用，不重证；剩余ordinary频、算术例外和history余没有由已知高压缩覆盖。
 
 ## 2. 原真实源的强响应
@@ -18,9 +20,9 @@
 
 新[完整first-jet二次](notes/2026-12-08-e68bc6c3-R607-signed-first-jet-quadratic.md)7740d843和32块合并074accc2均已成：run48108603332/art16188259007完整五列、16189847977新增量，全部355/7shape、真正两cut和所有model半径保留。[全域三阶](notes/2026-12-08-e68bc6c3-R607-complete-first-jet-cubic.md)73315f4b/receipt1a55ce75也已成，覆盖4119元/36386共同片及整ε、ξ、全部角，joint L2<1.344e−26。旧selected-cell三阶缺口已关闭，不再重算。
 
-旧八列run48090913784/art16187221540已恢复，五源场H1≤1.021360e−19，连两参数≤1.425e−19。新五增量run48111509277复用同次BK，只解新载荷；南回代已有完整输出，北与整体回执续。root[新exact C²重构](notes/2026-12-08-e68bc6c3-R607-five-response-c2.md)保原两cut heights，使用实际五方向与全355角；尚须消费完整回代，支付内部接缝改动、true−reference于原s、原pole的slope/acceleration回落及最后L，不能先称整个全局C²修正。
+旧八列48090913784/art16187221540和新五增量48111509277/art16195950802均已完整回代。[完整五响应C²](notes/2026-12-08-e68bc6c3-R607-five-response-c2.md)2d036239/run48122331925已闭annulus全部355角、4119元和两cut heights，H1<1.028130e−19、物理.005带Hss<9.999007e−7；内部袖弱改动已付。仍须真实pole的slope/acceleration回落、当前系数差及最后L，才能称完整闭面上的实际修正。
 
-matching新的完整mixed(t,s)+½s²实际消费run48116647788已成，三槽和continuous泡/真正common weights待正式附证归入总账；旧f_b的low/middle/high全部原有号余和五列参考方程缺陷需与新有号响应对应。独立raw转换费用只有在逐项证明重叠后才能删除。连续径Q导数dual9.596738e−19、所有原polar余、窄袖、参数与辅助移除仍逐项保留。完整源和完整强响应都不能由微小RHS中心替代。
+[完整mixed(t,s)+½s²](notes/2026-12-08-e68bc6c3-R618-mixed-cartan-and-refined-force-response.md)409667fc已正式，原f_b全low/middle/high common weighted<2.164361e−13。五列完整Γ run48123630484已成，true phase四job也已成；共同权/两cut/真实相位误差的后续消费者将继续缩小实际响应。[冻结列转换](notes/2026-12-08-e68bc6c3-R607-frozen-column-source-comparison.md)06866c5f已把known_change收至1.983e−19，仅替换20barκ；Z额外bank及完整aux移除均保留。连续径Q导数dual9.596738e−19、所有原polar余、窄袖、参数与辅助移除仍逐项保留。完整源和完整强响应都不能由微小RHS中心替代。
 
 ## 3. 同场强逆、uniform非线性与原raw零
 
