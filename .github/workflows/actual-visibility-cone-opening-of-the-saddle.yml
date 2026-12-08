@@ -1,0 +1,74 @@
+name: Entire real visibility cones on the actual saddle closing
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-expanded-visibility-rays-of-the-whole-saddle-opening.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  whole-ball:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47954824210
+          artifact-ids: 16121022029
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47960055652
+          artifact-ids: 16121649156
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47963308284
+          artifact-ids: 16123997385
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47963308284
+          pattern: whole-true-saddle-closing-boundary-directions-*
+          merge-multiple: true
+          path: intake
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47964901024
+          artifact-ids: 16125536360
+          merge-multiple: true
+          path: intake
+      - name: Test one material-independent spatial point against the true closing and all its eligible inner centers
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/675214e29db611ae364c785f6d12703204ebe906 --jq .content | base64 -d > whole.py
+          test "$(git hash-object whole.py)" = 675214e29db611ae364c785f6d12703204ebe906
+          mv whole.py baseline.py
+          gh api repos/${{ github.repository }}/git/blobs/318b2b2cd04520ce58b32351bd8439737c6e78e9 --jq .content | base64 -d > verify.py
+          test "$(git hash-object verify.py)" = 318b2b2cd04520ce58b32351bd8439737c6e78e9
+          gzip -d intake/*.gz
+          mv intake/whole-bounds.bin intake/levels.bin
+          python -m pip install numpy scipy
+          python -u verify.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fully-continued-visibility-support-of-the-saddle-closing
+          path: result/
