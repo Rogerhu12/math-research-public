@@ -71,3 +71,5 @@
 - [整环真实物理响应与守硬材料面积配准](results/R940-three-physical-bour-pressure-steps-and-two-hard-collar-area-registrations-expose-separate-focal-and-shear-defects.md)。三步通过工作站，末时独立焦乘积1.000277；分位图真面积密度改善而有大剪切。
 
 - [三步全软球与最坏Green等势层](results/R940-three-actual-free-sphere-steps-reduce-both-global-prices-on-both-meshes-and-the-worst-discrete-level-pair-remains-large.md)。48016793904/art16149420127，两网四价同降；完整交足给原始三角速度峰。[坐标可换的厚径规真I上界](results/R940-a-thick-rotational-comparison-in-any-registered-free-annulus-chart-bounds-the-full-continuous-Green-coarea-defect.md)。
+
+- [14个移动接触区的完整物形、六个实际更新与未覆盖张量足](notes/2026-12-08-disjoint-smooth-ambient-fields-change-the-contact-gram-and-preserve-the-entire-world-shape-operator-of-the-torus-at-its-anchors.md)。48017628179：时材对数峰.260156→.217979，81时.216845，65时有限几何余+.001033；本支撑与当前注册的任意共享SPD相对误数值下界.181451。[自由SPD中心和完整形导](results/R940-the-complete-free-two-dimensional-metric-can-be-eliminated-smoothly-from-every-material-fiber-of-the-moving-torus.md)给整个材点上的比较门。
