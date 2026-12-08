@@ -1,10 +1,10 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前notes/batch487_root_runtime_incremental_checkpoint_4f20805d.json；前486固定4ec89cfa125f9d9bb58d11f988fceccf70db94b3。仅本工程目录；API文本<100000 B、树<200000000 B，不改课题README/QUEUE/研究会话，不传大数组。
+当前notes/batch488_root_runtime_incremental_checkpoint_4f20805d.json；前487固定ce57801a685fd0c7053e68f91434da535706b442。仅本工程目录；API文本<100000 B、树<200000000 B，不改课题README/QUEUE/研究会话，不传大数组。
 
 ## 本轮必需接收
 
-487只派两个原pure，尚无实际新run。471 H4sync105/job147424426625 Step7failure于16:14:57，Step10/11success、Step12failure；原run.json未上主线。真实ZIP16187236809/3752034/4a0bcd3d…，source4617a384…；以原e8b624ab…同档binary64读取，保26步/726块前驱。参数与job在本次来源回执；先核真实当前场/STOP/游标，不能以失败猜收敛。
+487两个原pure已run48106131059/source ce57801a…：657/job147618377875、H4/job147618377959，实际结果待收。471 H4sync105/job147424426625 Step7failure于16:14:57，Step10/11success、Step12failure；原run.json未上主线。真实ZIP16187236809/3752034/4a0bcd3d…，source4617a384…；以原e8b624ab…同档binary64读取，保26步/726块前驱。参数与job在本次来源回执；先核真实当前场/STOP/游标，不能以失败猜收敛。
 471 H8657/job147424426620在16:11:21结束，原stop6190/ff31…为TimeoutError，run86398/4b8d39…与场14674/f6f6…已读。真实ZIP16187875568/4339371/f51c5b10…；场记11受理步、r48.59757、Pi.190705039576 J，但独立源/面均空，尚未新闭门。原e322入口/0469读器校实际NPZ与工作后才能续算，不能从非单调残差猜数值原因。
 
 ## 仍在执行
@@ -21,5 +21,5 @@ REPORT99494/cf688…、原前60820B/尾4754B及25图不改。最终只替既有�
 
 ## 规则、容量、环境
 
-规则第五次run48067951205/job147594782619实际双pull为15:56:31.419319/15:56:36.921448 UTC；fixed dc316de8…rules1548/fa68a978…，三README未变。下一16:36重跑该独立job，public期限16:56:31。15:19–15:36 API限流已恢复，避免重复轮询；16:02终端仍不可用，下一约16:32重试。
-486后实测B199610789 B（fixed0eb9c5b…）；即将给返回的纯读留容量。既有原cycle历史位置恢复保持worktree原文/index不变，已受结果不重算。PAT仅CLI/env。
+规则第五次run48067951205/job147594782619实际双pull为15:56:31.419319/15:56:36.921448 UTC；fixed dc316de8…rules1548/fa68a978…，三README未变。下一16:36重跑该独立job，public期限16:56:31。15:19–15:36 API限流已恢复，避免重复轮询；16:30:55终端仍不可用，下一约17:00重试。
+487后B199632921 B；488将原H8软/同步cycle576117 B改为固定Git位置索引，四核心文件净回收569442 B；首Step6补同一原文恢复，原三签/index检查保持。既有原cycle历史位置恢复保持worktree原文/index不变，已受结果不重算。PAT仅CLI/env。

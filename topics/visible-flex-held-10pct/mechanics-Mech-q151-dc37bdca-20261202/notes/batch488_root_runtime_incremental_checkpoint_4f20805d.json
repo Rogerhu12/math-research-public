@@ -1,0 +1,118 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 488,
+  "previous_increment": {
+    "ref": "ce57801a685fd0c7053e68f91434da535706b442",
+    "path": "notes/batch487_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 5031,
+    "sha256": "8560e0996dda9d357e06571c52d1f8882e3af5fbaf7d377e2cb5526a08c4b82d",
+    "git_blob": "3a05827da7311a5abfa7589ddc3fbf59ce15692c"
+  },
+  "receipt": {
+    "path": "results/source_receipts/original_H080_soft_sync_cycle_history_location_488_4f20805d.json",
+    "bytes": 4716,
+    "sha256": "598c11cea5420c87123fc32593ed331c67450fc24f35bd37757b753d4bea05a0",
+    "git_blob": "cbdfca742d8453697bf5f0c06f49cb195f38dc85"
+  },
+  "science_files": [
+    {
+      "path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/output/cycle.json",
+      "bytes": 946,
+      "sha256": "b8512c6cd7f53114e00f91c7de1cec0985b2e49c3e5a14a387be62734ace39ef",
+      "git_blob": "a15e4e09225680d79ece56ae7043a5b8618cb728"
+    },
+    {
+      "path": "parameters/original_H080_soft_sync_native_cycle_location_4f20805d.json",
+      "bytes": 930,
+      "sha256": "9f57b6b9449ecb94369ad54a1ece63ec427a3caae835a3f5e0ff64c4c49d904d",
+      "git_blob": "3d8c58d6fa0d6d9ec8adc2631d466e69bf9a7ff9"
+    },
+    {
+      "path": "scripts/restore_original_H080_soft_sync_native_cycle_location_4f20805d.py",
+      "bytes": 4635,
+      "sha256": "6d19851f3fc668c710f2572425503921176564c174a3bbfaad9ee0e6eae5b001",
+      "git_blob": "eff5376ab1506fa520a20525f77099d4c40fd2bf"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 3917,
+      "sha256": "2a2dd3e74f2ed5fe21295daa7d60d0878ebe0ace3e8e3e12a859744d69921c1e",
+      "git_blob": "dee5bce2f3364e38f7141189951adbd61d7a2540"
+    }
+  ],
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99494,
+      "sha256": "cf688db7f42fec94536c9ad8f2825fb66386479bc35e05c4896becb1fd5f9c69",
+      "git_blob": "9800f5722eaad69f7087b7d76e895dc7f707fa9a",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23553,
+      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
+      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 20443,
+      "sha256": "87b79adf306c84c32d56fbc7d702d479e6928eb8dc413159f8c7873ff4d7eabd",
+      "git_blob": "85aead8489a835d497c6221bb4959118d11b4276"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 29048,
+      "sha256": "9fff80b87e148e61df1b33069f9bf99eab3aef73ea90714367e7959b2a668962",
+      "git_blob": "578c87a80b6ee169306de4a18228e311443e7c4d"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 3376,
+      "sha256": "da7f0df476fd1ad2a9e981ae1a372f543654755513c158541ec27bdf7803359f",
+      "git_blob": "9f968ca72aa9802b788eb0c455b2f77379324a2e"
+    }
+  },
+  "master_unchanged": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1156,
+    "sha256": "eb0c77c69a9835b89e2c4eb200dd83be6f088f811111c87c4ec5e88a1fd1c840",
+    "git_blob": "d319eefc0f98bd220786bae6cfc30bad1f363232"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147594782619,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T15:56:31.419319+00:00",
+    "private_completed_utc": "2026-12-08T15:56:36.921448+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T16:56:31.419Z",
+    "source": {
+      "ref": "dc316de8a599d4be419a5dc311b57fcc0ee66146",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-5-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "fa68a97873ef7b82466fab74a3ddf7cabd578f8260bb59b844e08a027332de3b"
+    },
+    "next_request_target_job_id": 147594782619,
+    "next_request_utc": "2026-12-08T16:36:00Z"
+  },
+  "baseline": {
+    "commit": "ce57801a685fd0c7053e68f91434da535706b442",
+    "engineering_tree": "09f2f9cecbe34906a3821ae66b4f073043f308d5",
+    "engineering_bytes": 199632921,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "new_execution": null,
+  "current_readbacks": {
+    "run_id": 48106131059,
+    "source_commit": "ce57801a685fd0c7053e68f91434da535706b442",
+    "H080_657_job_id": 147618377875,
+    "H040_return105_job_id": 147618377959,
+    "actual_results_pending": true
+  },
+  "next_native_retry_utc": "2026-12-08T17:00:00Z",
+  "remaining": "Receive both actual pure results, preserve the original seven held-field convergence gaps plus265/275, and bind physical continuations only to verified current fields/work."
+}

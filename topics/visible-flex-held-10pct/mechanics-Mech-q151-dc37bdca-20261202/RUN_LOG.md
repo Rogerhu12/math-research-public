@@ -125,3 +125,9 @@ H8软/同步657原job147424426620已结束，Step7在原guard报TimeoutError；�
 H4同步返105原job147424426625已完成数组保存，ZIP16187236809为3752034 B/4a0bcd3d…；Step12失败，原run.json尚未上主线，不能伪造其清单或以退出状态推断新场。现将两个真实档绑定已存原纯读：H4用同档binary64证据和原26步前驱，H8用原657接收器。均零新增材料积分/平衡计算，下一物理续算待实收保存工作。[本次来源](results/source_receipts/two_actual_471_material_archives_and_original_readbacks_487_4f20805d.json)。
 
 15:19读取API触发primary限流，15:26退避探测仍403，15:36恢复；两个公开网页备用读取未取得正文，未引用其为结果。规则第五次实际双pull于15:56:31.419319/15:56:36.921448 UTC完成，三README不变。原生终端16:02:38仍不可用，继续Actions与小文本。
+
+## 488：为真实回读与随后续算留容量
+
+原H8软/同步L2 cycle为576117 B/62d531a9…；固定487与原run的c23ee3…均为同Gitblob6443c2ef…。原run3746 B/4d68fb98…直接登记该长度/SHA。当前改为小位置索引，新增常量替换后的同一原件恢复器与Step6入口，Git index不变、原消费者照常校验；四文件净回收569442 B，没有读取/传输大正文或重算周期。[位置与原始三签](results/source_receipts/original_H080_soft_sync_cycle_history_location_488_4f20805d.json)。
+
+487两原pure已实际run48106131059：657/job147618377875、H4同步105/job147618377959，source ce57801a…；结果待读取，本批不改master、不新增job。终端16:30:55再次不可用，继续已有执行。
