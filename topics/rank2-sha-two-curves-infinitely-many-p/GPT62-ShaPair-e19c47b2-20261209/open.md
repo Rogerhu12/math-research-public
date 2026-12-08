@@ -1,0 +1,6 @@
+# Remaining goals
+
+1. For every finite set S of primes containing the fixed exceptions, prove existence of p outside S with corank_Zp Sha(E137/Q)[p∞]=0 or corank_Zp Sha(E219/Q)[p∞]=0. Equivalent registered 93e R5: at least one nonzero original full class C_q on each complete progression q=-1 mod (4 product odd S). This remains open. No proof of a lower bound for the real fractional order moment, nor of infinitely many ordinary p with the true quadratic Mellin coefficient nonzero. No substitution of a noncentral character or auxiliary twist.
+2. On the same one curve, prove Sha[p]=0 for all but finitely many p and finiteness of all remaining primary parts. Not proved. The first goal alone does not imply this.
+
+R1 improves the local denominator certificate and removes the omitted-root risk in the contracted Newton block. The quantitative gap remains a positive net global height bound for a nonzero original determinant, or a different arithmetic nonvanishing proof. In particular the quotient estimate is not a lower bound, and zero original moments are compatible with it. The exact first-layer result of 7493d26e is not extended to exact multi-layer length. No external theorem used beyond the previously registered interface.
