@@ -8,6 +8,8 @@
 
 在已指定的分裂素数类上，R1395 把同一首导数定位在固定曲线的正则微分直线上。全深度的有理输入数为 $O_N(p^r)$，同一有限极点组的二类积分系数在取极限时全部消失，仍须控制余下的代数数极限。R1396 把首位的独立输入数降到 $O_N(p)$，保留了固定中心的最高阶系数和所有超奇异像。两条单曲线的已证小素数仍分别是 $D$ 的 5、7、11、13 与 $D':y^2=x^3-200$ 的 7、11、13。 [R1394](results/R1394-a-rational-square-root-on-the-indefinite-shimura-curve-of-discriminant-fifteen.md)、[R1395 及同号补篇](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)、[R1396](results/R1396-one-fixed-cm-center-and-a-linear-number-of-input-coefficients-for-the-physical-split-first-digit.md)。
 
+R1395 同号补篇还证明 $\deg(F\bmod p^r)\le\lfloor p^{r-1}/6\rfloor$。在指定的正密度分裂子族，首位由固定三次覆盖上一个固定扭点处的 $[z^{p^2-2}]$ 系数给出；式 (11)–(13) 消去运动的 Miller 函数，保留完整旧权和随 $p$ 变化的 Artin–Schreier 项。该系数在无穷多个素数处的非零性仍开。 [R1395 补篇](results/R1395-the-fixed-hodge-class-of-the-split-heegner-derivative-and-its-integral-recovery-at-every-depth.md)。
+
 高斯 C34 与 $\mathbf Q(\sqrt{-7})$ 上正负 506 的原整门仍保留。
 
 本地终端离线时已证明的完整源稿以 GitHub 文本接口保存；本工作流只把指定完整正文及链接移入 results，并逐条正常 git pull/rebase/commit/push。R1315 的完整原 note、原 result、整数脚本和历史交接均已在 main 保存并回读一致，原索引及日志新增条目已合并；Actions run 47990571750 的独立 Machin π 界与完整整数证书成功。05:30 UTC 执行环境重置后旧本地工作树和备份目录消失，关键完整原稿及历史回执已在远端。08:14 临时迁移的旧 Git 元数据在重连后失效；08:47 已在 `/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-0848` 新建独立原生部分克隆。08:47:08.573168 在该克隆真实拉取 fee06f57ad6bc72789e0f71fae99a166a9e400b8 → b09aa818be872ce02278daf82d61f45d48cf5db9，两 README 差异为空，完整回执在上列交接归档；05:33:26 UTC 原生 git pull 成功至 74d977c7a73d9a325d1c023736a3eb1e2b87c47d，两 README diff 空，详见交接归档。后续实际拉取逐次记在下方。
@@ -31,3 +33,5 @@ Yang 的两条真实局部向量共用 Hermitian 线 α=1，固定 Hermite–Jac
 实际同步：2026-12-08 09:13:07 UTC，Actions run 48027098899 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b20bef20cd34ee767ae56501fd2ebed3a66f9166**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 09:13:15 UTC，Actions run 48027098899 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8e088c8901e3a77b0c58492823d78b1c2ff7fafb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 09:18:55.937108 UTC，原生部分克隆 `/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-0848` 执行 git pull --rebase origin main；从 b09aa818be872ce02278daf82d61f45d48cf5db9 到本次已读 origin/main **d4f6ea71f0db957c0674553541eaf4ef6e1d1a60**。根 README 与本课题 README 差异均空，blob 依次为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。
