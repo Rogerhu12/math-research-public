@@ -1,0 +1,31 @@
+name: Check two physical analytic parameter columns
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-analytic-parameter-columns.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  columns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*R567-balanced-angular-strip-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*R575-cutoff-strips-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_analytic_parameter_bounds.py
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python3 topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_analytic_parameter_bounds.py
