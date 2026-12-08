@@ -25,3 +25,9 @@
 实际同步：2026-12-08 20:01:08 UTC，Actions run 48148789300 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0bb72c66a7931bd0370511cb54d722acc1580c85**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 20:01:16 UTC，Actions run 48148789300 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c5468675bd0c11408e4498ad78c06ea6acfaaa9e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1438：完整四次旧平移的单一秩一矩及真实Gaussian两期
+
+在正确B3∞的E−200模型，精确Bushnell–Henniart二进二维J型与三进四维division型给全未投影principal pushforward唯一ν=Ωκ⁻¹，投影范数平方1/3；primitive因子E−50、E100严格解析秩一，整个原奇log矩在所有充分大惯素非零。正密度p≡5 mod24的Gaussian ray在所有旧位的真实返回标量均为+1，故全向量f(d+2)=f(d)，全部中央环、两端及Busemann权给完整式(6)。原偶矩M0仍待证明跨素数非零，未以奇矩或两期替代目标。[完整证明](results/R1438-the-single-rank-one-pair-in-the-complete-quartic-moment-and-the-two-period-gaussian-ray.md)。
+
+实际同步：2026-12-08 20:07:11 UTC，Actions run 48149980703 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ab4ca1dffa67d5ad90a61911cdc1983d25a0d3f4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
