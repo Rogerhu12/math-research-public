@@ -364,3 +364,7 @@
 - [小直径非平轴与其完整闭管的精确reach、径](results/R940-the-sharp-reach-and-diameter-of-a-circular-projection-with-a-second-harmonic-height-give-a-thick-nonplanar-torus-with-meridian-slack.md)；[完整物理首弯、强制法加速度和有限焦点](notes/2026-12-08-the-full-physical-torus-velocity-and-its-mandatory-normal-acceleration-under-focal-control.md)。
 - [Ghomi–Qiu–Raffaelli–Zhang 2026原文与真实紧支场公式](notes/2026-12-08-a-new-compact-infinitesimal-band-field-does-not-yet-supply-a-continuous-flex.md)；[在已付厚度的整闭环面安装该带，一个光滑g上得到不可数个体积两两相异的真厚闭像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)。参数为Cantor集，连续变形尚开。
 - [紧支首场四矩匹配所有直母能量，另一整闭特征周期严格排一交错双波旋转](results/R940-four-matched-ruling-moments-do-not-remove-the-second-order-characteristic-period-of-the-actual-compact-bending-band.md)。
+
+- [闭渐近叶回映首变](results/R940-every-nonzero-compact-field-on-the-actual-installed-band-changes-the-return-of-a-closed-asymptotic-leaf-to-first-order.md) e334a81a。
+- [七时全物紧支中态幅度](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md) b420344c。
+- [短非平环面大折的真体积、材幅和厚度失败](results/R940-a-complete-large-fold-of-the-short-nonplanar-torus-changes-its-enclosed-volume-and-contracts-two-opposite-material-wings.md) 7a226612。
