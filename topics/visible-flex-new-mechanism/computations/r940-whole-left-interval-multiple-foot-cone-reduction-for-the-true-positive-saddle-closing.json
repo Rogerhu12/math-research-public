@@ -1,0 +1,17 @@
+{
+  "source_cones": "05e173006526ac299501d5a4ec6f22753777effc",
+  "source_level": "d73c16d66089008e0e8b43303c478c7dbddca974",
+  "paid_original_outer_radius": 0.972,
+  "interval": [
+    0.97199,
+    0.972
+  ],
+  "multiple_only_before_endpoint": true,
+  "core_exceptional_counts": [
+    2,
+    47139
+  ],
+  "source_reach_certificate": 47951721844,
+  "target_cone_margin": 0.964,
+  "all_world_octants": true
+}
