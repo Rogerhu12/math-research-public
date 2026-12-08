@@ -176,7 +176,9 @@ class RegisteredContact:
             errors.append(max(abs(b-(1-self.power)*a)))
             y,_,_,_=m.mapped(self.marks);atlas.append(np.max(abs((y-self.marks+.5)%1-.5)))
             rmin=min(rmin,min(m.r))
-        return dict(max_log_contraction_discrepancy=float(max(errors)),protected_mark_position_error=float(max(atlas)),
+        diff=self.at(float(HS[len(HS)//2])).verify_spatial_derivatives()
+        if max(diff[-1])>2e-6:raise ArithmeticError('true material shell derivative mismatch '+str(diff))
+        return dict(material_directional_FD=diff,max_log_contraction_discrepancy=float(max(errors)),protected_mark_position_error=float(max(atlas)),
             min_material_ellipse_radius=float(rmin),relative_jacobian_lower_factor=.1808)
 
 class TimeCover:
@@ -346,6 +348,7 @@ def main():
     history=[];trials=[];tests=[];layout_six=[]
     for j in range(3):
         if time.monotonic()-start>5700:break
+        _,pair_now=mark(parent);protected=chart.grid(16,4)[[ij[0][pair_now],ij[1][pair_now]]]
         a0=np.argsort(-ae)[:35];f0=np.argsort(-err)[:96]
         cand=np.vstack((active.x[a0],maxima,fine.x[f0]))
         sites,H=active_sites(parent,fine,err,cand)

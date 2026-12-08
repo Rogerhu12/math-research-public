@@ -73,6 +73,28 @@ class MetricChart:
                 hes[inside,k]=hh@inv.T
         return out%1,jac,hes,changed
 
+    def verify_spatial_derivatives(self):
+        # Independent directional differences in the genuine transition
+        # of the material chart, including a point just outside its support.
+        rows=[];I=len(self.centers)
+        for i in range(min(I,5)):
+            C=self.C[i];ci=np.linalg.inv(C);r=self.r[i]
+            direction=ci@np.array([.61,.79])*r
+            for offset in ([.24,.17],[.72,-.11],[.966,.011],[1.035,.013]):
+                x=(self.centers[i]+ci@np.asarray(offset)*r)[None]%1.
+                y,J,S,_=self.mapped(x)
+                first=direction@J[0]
+                second=direction[0]**2*S[0,0]+2*direction[0]*direction[1]*S[0,1]+direction[1]**2*S[0,2]
+                check=[]
+                for e in (.002,.001,.0005,.00025):
+                    yp,jp,_,_=self.mapped((x+e*direction)%1.)
+                    ym,jm,_,_=self.mapped((x-e*direction)%1.)
+                    d1=(((yp[0]-ym[0]+.5)%1)-.5)/(2*e)
+                    d2=direction@(jp[0]-jm[0])/(2*e)
+                    check.append([float(max(abs(first-d1))),float(max(abs(second-d2)))])
+                rows.append(check)
+        return np.max(np.asarray(rows),axis=0).tolist()
+
     def tested(self,G,H):
         x,J,S,_=self.mapped(self.centers)
         H0=np.stack([np.linalg.inv(np.linalg.cholesky(h)) for h in H])
