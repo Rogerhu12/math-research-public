@@ -4,9 +4,9 @@
 
 [远处活跃约束与整腰缘局极小](results/R940-the-fixed-material-waist-has-a-strict-free-annular-neighborhood-even-when-the-distant-tube-constraints-are-active.md)：名义三镜腰在 $8.62108<d<9.586876$ 时对偏层支撑、点径和两焦均有严格全周余；远端法管取等亦允许。每个合格的 $C^2$ 局部极小若存在即为等距，紧性仍欠。
 
-冻结g第11真物步，18组真实焦/径站开片参与，920239站最小焦6.71e−5。物理半面积104.1954/104.2220；同一解两求积L²=.13270/.12755、L⁶=.30349/.27163。全域管与连续积分待证。[真实回执及载荷归属](results/R940-the-eleventh-physical-sphere-step-releases-the-real-focal-contact-regions-at-the-same-frozen-material-metric.md)
+冻结g第15真物步，四次逐轨全球可逆物理复合α=1/2,1,1/2,1，920239站过；L²=.13095/.12583、L⁶=.29999/.26825，物理半面积104.547/104.573对真目标107.213。全域管与积分仍欠。[四步真实末场](results/R940-four-composed-world-diffeomorphisms-increase-the-whole-sphere-area-and-decrease-all-four-Green-prices-at-the-same-frozen-metric.md)
 
-新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。累计9真步细L²=.34514、L⁶=.92020，Green质量尚差≥.30729。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md) 与另一整T²的等面积物分账，其[任重标下界834.294 ppm与全连续上包.48](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)属于该等面积T²。
+新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。第9物理步曾因侧部两径单元的空间离散有系统面积差；已按同一物形对这两单元作八分细化。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md) 与另一整T²的等面积物分账，其[任重标下界834.294 ppm与全连续上包.48](results/R940-one-global-material-chart-on-the-equal-area-thick-torus-preserves-both-signed-motions-and-admits-an-explicit-positive-tensor.md)属于该等面积T²。
 
 [一个自由纬圈及一个径权的归一双面积局部极小定理](results/R940-one-free-material-latitude-and-one-radial-target-direction-exclude-positive-local-minima-of-the-normalized-two-area-error.md)说明真实局部极小须整个球恰好等距，条件含整圈全部紧支世界变分的严格全管余和一项可增径权。当前有限维四步没有证明这种极小达成。
 
