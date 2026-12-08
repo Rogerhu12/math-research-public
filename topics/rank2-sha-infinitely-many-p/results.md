@@ -4,9 +4,9 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
-- **R1422（两个原有符号全导数的对数theta乘积与特征零有限斜率投影）**。保原旧表、全部高p范数壳及旧Euler因子，严格证明(−p)^−m U^{2m}对数theta乘积收敛为24(log_pγ/p)N′ij(0)f75^[M]，不限于模p单位。对全部有限旧频率分别处理非genus权一分支与genus固定权切向量；BD完整tame Hecke族和GPRJ插值GM在明确正密度惯性素数上构造真正固定权二near-overconvergent形式，并将系数极限识别为其U²=−p实际投影。已核刊本系数作用、权归一化和有限斜率注入。尚需证明原投影在无穷p非零。[完整证明](results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md)。
+- **R1422（两个原有符号全导数的对数theta乘积与特征零有限斜率投影）**。保原旧表、全部高p范数壳及旧Euler因子，严格证明(−p)^−m U^{2m}对数theta乘积收敛为24(log_pγ/p)N′ij(0)f75^[M]，不限于模p单位。对全部有限旧频率分别处理非genus权一分支与genus固定权切向量；BD完整tame Hecke族和GPRJ插值GM在明确正密度惯性素数上构造真正固定权二near-overconvergent形式，并将系数极限识别为其U²=−p实际投影。已核刊本系数作用、权归一化和有限斜率注入。完整补篇还证明所有存活旧频率均为尖点频率，固定旁Rankin中央因子非零、变动分量是同一原角色，并建立整个开圆盘上的−12 Dp⁺ Nij f75/p恒等式。尚需证明原投影在无穷p非零。[完整证明](results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md)。
 
-- **R1421（两个原惯性首矩的完整范数壳、固定权二形式与原留数读取）**。在disc3最大阶全部范数壳上保原旧表，RC核的两次p整除给真整形式H_p；包括所有高p壳和old Euler因子的完整q展开证明UH_p=−12(p+1)δτ_p M_ij,p f75^[M]模p。两个原曲线只改变真实标量，不改变固定Hecke行。绝对Cartier与固定模参数、Lang迹将标量精确读为E75原点二阶系数及全部SS两jet留数，系数域L及Frobenius半线性均保留。仍待证明无穷p至少一个真实标量非零。[完整证明](results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md)。
+- **R1421（两个原惯性首矩的完整范数壳、固定权二形式与原留数读取）**。在disc3最大阶全部范数壳上保原旧表，RC核的两次p整除给真整形式H_p；包括所有高p壳和old Euler因子的完整q展开证明UH_p=−12(p+1)δτ_p M_ij,p f75^[M]模p。两个原曲线只改变真实标量，不改变固定Hecke行。绝对Cartier与固定模参数、Lang迹将标量精确读为E75原点二阶系数及全部SS两jet留数，系数域L及Frobenius半线性均保留。完整补篇将极阶降至二、只保真实商曲线四个局部系数，并证明原读取在A M4上恒零而在明确θf75参考上严格等于1；未从非零参考推出原表非零。仍待证明无穷p至少一个真实标量非零。[完整证明](results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md)。
 
 - **R1420（两原秩二曲线的四个完整旧交换与两个真signed单位）**。在同一原AD乘积上校准2、3处实际SU交换的符号均为负，得到四原tensor精确符号(+,-,+,-)。新增E−1800保持完整2/3/5旧向量与固定代数尺度；两个局部投影成为真signed单位。两单位比的二阶系数为原首导乘积−2a1d1/o，两个零质量投影之和的三阶系数为原楔4(a1d2−a2d1)，没有从单位质量推出这两项非零。[完整证明](results/R1420-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md)。
 
