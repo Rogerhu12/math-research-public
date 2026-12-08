@@ -15,7 +15,9 @@
 [18完整C²](notes/2026-12-08-two-actual-coupled-chart-and-physical-steps-retain-the-eighteenth-C2-sphere.md)：48020305227接16真增2、8锥/6交换，factor1/2、1/8。6033a653/2adb1906联合3400F/2真Γ/612真Q/36ρ/D两PSD，log .1341954813/Gram .1436163534，D9.510265590130224/r.9520265590130225，19700工作站/1744双足；原212482站过门，较大更低谱端因几何拒。art16159966329/42241023B/41bb2ef2a3f745a5d3d9e7b3488a44ebfa11a76988d86193fe67131796c4372a，真Γ[.0028776059,.0030355400]。
 [全盘Q已证逆](notes/2026-12-08-the-actual-eighteenth-material-chart-is-a-global-C2-disk-diffeomorphism.md)：48044176694/5cf83201在原18参数SHA67bcbcfd67d4433d6e771afcac23b9f8f037d9dc2b6a43c684cd79522f9431a1上，192bit/12精确细分/892叶给β≤.8722407413<1、σmin≥.1277592；art16159313451/2157B/b4490407ee2c1a1a89eab1e19746a3e90f0aa783450a504ab153bb5988bcfd7b。原粗界只不确定，不重；改基Q须另证，完整复合因子必须恢复。
 [710859点真实缺口](notes/2026-12-08-true-material-support-layers-expose-new-geometry-on-the-unchanged-eighteenth-sphere.md)：48035783889返1径密步、0地图；同一未变物形新局部违约.0267041158，末log .14005727/Gram .14620885。art16158819922/50865523B/6f31411ad701335d1bf2f24a9d69820e2362deabb5c405060abce03f0019f07b；joint18/material1，20216工作站/1744旧双足。唯一 **48046623852/J147409339018**（cb441c6f）/157457c2＋28c123c6，11:33仍科学；全部新点入焦/两号非局部球，旧南/腰足显式重映，必须真修复。
-[新整银行径密源](notes/2026-12-08-one-feasible-radial-step-retains-the-current-complete-physical-field.md)只消费480466真实返回；92eede5e保持原2e−8残量门，以原行/箱构造新可行epigraph，再独立同银行谱比较。原428352点超限LP仍拒、不重；物理/基Q/复合/足/D皆不变，物理若坏仍坏，仅材料计数可增；新宿主只待480466实际末场执行，尚无新结果。
+[新整银行径密源](notes/2026-12-08-one-feasible-radial-step-retains-the-current-complete-physical-field.md)只消费480466真实返回；92eede5e保持原2e−8残量门，以原行/箱构造新可行epigraph，再独立同银行谱比较。原428352点超限LP仍拒、不重；物理/基Q/复合/足/D皆不变，物理若坏仍坏，仅材料计数可增；唯一48051194597/J147425039501（91f0f155，21a88838/92eede5e）已编译并只待480466实返；尚无新结果。
+
+[材料空间与全盘逆](results/R940-exact-cardinal-refinement-and-a-positive-whole-disk-jacobian-enlarge-the-genuine-material-chart-space.md)：已证正权有理32→64细分保旧Q的完整函数，仅末浮转换另包；612→2244真实变量。新系数以全域正det＋恒等领/degree1证明逆，不再要求DQ近恒等。只接480511末件后运行；物形、全部足和真门不变，尚无新优化结果。
 
 ## B global：同一冻结物上的完整Green和互补流
 

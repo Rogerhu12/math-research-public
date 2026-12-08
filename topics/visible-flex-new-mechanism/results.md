@@ -168,3 +168,5 @@
 - [一个真八维材料旋量空间的全时闭周期](results/R940-one-material-spinor-space-controls-all-six-world-periods-and-two-actual-generators-through-the-entire-torus-clock.md)。独立有向矩和420条件的整数合同证给原系数至真空间距离小于7.32704e−10，全部六世界均值及两条基环12分量恒零。局部旋度、逐材等度量及真实管仍未通过。
 
 - [第18闭球五个区间真足与反足直径](results/R940-five-directed-free-side-positions-and-one-antipodal-pair-give-a-narrow-necessary-radius-window-for-the-eighteenth-carrier.md)
+
+- 已证明：[精确cardinal细分与全盘正Jacobian](results/R940-exact-cardinal-refinement-and-a-positive-whole-disk-jacobian-enlarge-the-genuine-material-chart-space.md)：612→2244空间含旧完整Q；有理细分/末浮误分账，正det与恒等领给全局C²逆，无需近恒等导数。
