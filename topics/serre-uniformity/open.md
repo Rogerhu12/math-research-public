@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-whole-hecke-orbit-in-the-field-generated-by-all-singular-moduli**（已证明）：[完整证明](results/R2119-the-whole-hecke-orbit-in-the-field-generated-by-all-singular-moduli.md)。在唯一固定域H=Q(所有奇异模数)中，非CM原E的n次循环同源邻点（n只含>37素数）恰在n|P(E)时全部出现，否则一个也无；出现时数为ψ(n)，其中恰2^{ω(n)}个实邻点且都在固定H₀=Q(j(i√d):d>0整数)。全Hecke轨基数为统一有界小素因子乘∏(1+(p+1)(p^h−1)/(p−1))，其统一有界等价于Serre一致性。全层正规化子由H的metabelian性、三条真实线与迹单位恢复，未只读残余层。再给确定测试域Q(j(i p^a√|D_k|))：Φ_{p^a}(J,Y)有度≤gcd(12,p+1)/2因子当且仅当原层a≤h_p且k=K_p；所需环类导子的p指数恰a。仅取最大阶或固定导子支集S的CM域时，整个Hecke轨数已无条件对全部E一致有界，说明未控制的导子必须包括变化原p。
+
 **R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons**（已证明）：[完整证明](results/R2119-the-rational-cube-gap-and-four-fixed-cm-comparisons.md)。按完整原量词合并已有输入：J为有理立方时，全部实际Cartan深度乘积P_all≪(2+D₂)^C，唯一额外余支缩为d=19,43,67,163四个固定CM域、同一A′上的全E[m]比较、6|N且E[6p]同模。N奇时一个真奇阶极点就给P_all≤D₂+1；N偶排d=7,8的有理二同源，d=11由Eisenstein范数排除。剩余两平方类给t=12−3x²、x⁴−12x²+48=3dy²。Rubin–Silverberg已证明四条参考的六层同模各有无限有理j，故六层本身不产生有限性；新增p层和原极点阶仍须消费。一般D₂可增长，一般非立方J的旧五域余支仍保留。
 
 **R2119-archimedean-height-at-the-original-split-poles-and-the-common-eisenstein-residue**（已证明）：[完整证明](results/R2119-archimedean-height-at-the-original-split-poles-and-the-common-eisenstein-residue.md)。把共同保留根的极点标签分离推进到所有实号：任嵌套admissible a|a′，变化标签的同一原极点总权重≥(logH+logR∞)/3−11a′=2h(u)/3−11a′。在收缩实嵌入保留Padé消失阶，实高度以正号出现；无变化标签时P_all·R∞^{2/a′}<e⁶⁶，有嵌套对时|A|≤2160H^{3+66/logP_all}。故超该高度区间的所有真实p≡1(mod3)整层必须全部进入P/m的类群或单位损失。若另有真实Eisenstein商域，变化标签仅能落在q≥P_M²/4；每个真实该域p还使p·3^{−a_M(p²−1)/3}在所有原极点都是立方，J为有理立方时就是p自身。仍没有删除实单位或类群阻碍。

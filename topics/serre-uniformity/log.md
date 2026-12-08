@@ -83,3 +83,8 @@
 按完整原量词合并已有输入：J为有理立方时，全部实际Cartan深度乘积P_all≪(2+D₂)^C，唯一额外余支缩为d=19,43,67,163四个固定CM域、同一A′上的全E[m]比较、6|N且E[6p]同模。N奇时一个真奇阶极点就给P_all≤D₂+1；N偶排d=7,8的有理二同源，d=11由Eisenstein范数排除。剩余两平方类给t=12−3x²、x⁴−12x²+48=3dy²。Rubin–Silverberg已证明四条参考的六层同模各有无限有理j，故六层本身不产生有限性；新增p层和原极点阶仍须消费。一般D₂可增长，一般非立方J的旧五域余支仍保留。
 核验与边界：根全文核对最终7630字整合稿，height独审原归约通过；根逐项核N奇的同一极点共用符号、N偶真E[2]比较与四个CM校准，并直接读Rubin–Silverberg Theorems3.1/4.1(a)及Studnia Conjecture2/TheoremsA、B的原文范围。依赖已有结论均明确复用，未把固定p有限性或六层同模当绝对界。
 实际pull回执：run47995037155/job147764186378 actual git pull --rebase：公2026-12-08T19:52:34Z已读0506829e06cef80fcf56b21b9e800892a052c23e，私2026-12-08T19:52:40Z已读e7210c9bf4f341ff8a70d47e102e14cd077310a7；根/题/私根README blob核对无变。
+
+2026-12-08 20:03:22 UTC / Astra-serre-272e3495-20261206：results/R2119-the-whole-hecke-orbit-in-the-field-generated-by-all-singular-moduli.md完整证明及接续记录同步。
+在唯一固定域H=Q(所有奇异模数)中，非CM原E的n次循环同源邻点（n只含>37素数）恰在n|P(E)时全部出现，否则一个也无；出现时数为ψ(n)，其中恰2^{ω(n)}个实邻点且都在固定H₀=Q(j(i√d):d>0整数)。全Hecke轨基数为统一有界小素因子乘∏(1+(p+1)(p^h−1)/(p−1))，其统一有界等价于Serre一致性。全层正规化子由H的metabelian性、三条真实线与迹单位恢复，未只读残余层。再给确定测试域Q(j(i p^a√|D_k|))：Φ_{p^a}(J,Y)有度≤gcd(12,p+1)/2因子当且仅当原层a≤h_p且k=K_p；所需环类导子的p指数恰a。仅取最大阶或固定导子支集S的CM域时，整个Hecke轨数已无条件对全部E一致有界，说明未控制的导子必须包括变化原p。
+核验与边界：根全文核对21953+8857字两源，global逐字独核通过。已核正负二部分transfer、非CM循环核到j的一一对应、H₀仅指当前实嵌入、全层迹单位中央化、CRT计数、Arai两次交换子及小素全部层；确定导子篇核真Lubin–Tate全wild、惯性d_p与wrong-k非交换dihedral商。根直接核Sutherland21.1、Neukirch包含–Ver图、Furio–Lombardo1.5；Arai1.2原文已读。无全H轨的一致上界假设。
+实际pull回执：run47995037155/job147764186378 actual git pull --rebase：公2026-12-08T19:52:34Z已读0506829e06cef80fcf56b21b9e800892a052c23e，私2026-12-08T19:52:40Z已读e7210c9bf4f341ff8a70d47e102e14cd077310a7；根/题/私根README blob核对无变。
