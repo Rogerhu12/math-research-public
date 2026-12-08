@@ -1,0 +1,53 @@
+name: Four physical sites disprove the required saddle closing
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-four-real-sites-exclude-the-required-saddle-closing.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  curve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47963308284
+          artifact-ids: 16123997385
+          merge-multiple: true
+          path: seam-record
+      - name: Verify the true interior ball and the incompatible exterior spherical cap
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d --jq .content | base64 -d > mounted.py
+          test "$(git hash-object mounted.py)" = 8a538b3efd79bc750a0ba18a41dfb7c54e3d5d3d
+          gh api repos/${{ github.repository }}/git/blobs/fd128008551af8365c82aaca549c86af9f1e2b92 --jq .content | base64 -d > separator.py
+          test "$(git hash-object separator.py)" = fd128008551af8365c82aaca549c86af9f1e2b92
+          gh api repos/${{ github.repository }}/git/blobs/b71905d4aeddc10925886225de227aa38fa61ec3 --jq .content | base64 -d > throat.py
+          test "$(git hash-object throat.py)" = b71905d4aeddc10925886225de227aa38fa61ec3
+          gh api repos/${{ github.repository }}/git/blobs/f2090a54fa537ea657935570cd2c2f856962726f --jq .content | base64 -d > bank.py
+          test "$(git hash-object bank.py)" = f2090a54fa537ea657935570cd2c2f856962726f
+          gh api repos/${{ github.repository }}/git/blobs/6bd0af15af760fdc41166dcd69b4c82fa8f48504 --jq .content | base64 -d > support.py
+          test "$(git hash-object support.py)" = 6bd0af15af760fdc41166dcd69b4c82fa8f48504
+          gh api repos/${{ github.repository }}/git/blobs/5397bd5bd914c6607f31e8acf442fa2e962cf44a --jq .content | base64 -d > star.py
+          test "$(git hash-object star.py)" = 5397bd5bd914c6607f31e8acf442fa2e962cf44a
+          gh api repos/${{ github.repository }}/git/blobs/d3731a1185e39561877587484ed87a5f8968b3d8 --jq .content | base64 -d > points.py
+          test "$(git hash-object points.py)" = d3731a1185e39561877587484ed87a5f8968b3d8
+          gh api repos/${{ github.repository }}/git/blobs/05e173006526ac299501d5a4ec6f22753777effc --jq .content | base64 -d > cone.cpp
+          test "$(git hash-object cone.cpp)" = 05e173006526ac299501d5a4ec6f22753777effc
+          gh api repos/${{ github.repository }}/git/blobs/8cecf92254887df41665e2cfcebf81885849207c --jq .content | base64 -d > seam.py
+          test "$(git hash-object seam.py)" = 8cecf92254887df41665e2cfcebf81885849207c
+          gh api repos/${{ github.repository }}/git/blobs/f1437c70020a31f0918df5a02cb087f455c22ddd --jq .content | base64 -d > physical.cpp
+          test "$(git hash-object physical.cpp)" = f1437c70020a31f0918df5a02cb087f455c22ddd
+          python -m pip install python-flint numpy
+          gh api repos/${{ github.repository }}/git/blobs/c19babd329ac551caf28c1f1b234fc7b0046d2b2 --jq .content | base64 -d > four.py
+          test "$(git hash-object four.py)" = c19babd329ac551caf28c1f1b234fc7b0046d2b2
+          python -u four.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: independently-directed-physical-four-sites-and-the-true-closing
+          path: result/
