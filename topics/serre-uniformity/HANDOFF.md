@@ -36,3 +36,13 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：unmarked
+
+**R2119-exact-cm-torsion-from-one-unmarked-class-number-one-cartan-prime**（已证明）：[完整证明](results/R2119-exact-cm-torsion-from-one-unmarked-class-number-one-cartan-prime.md)。原任意非CM E/Q只给一个p>37、p≡1 mod12及其真Cartan域类数1，即构造同一Q-CM A，真pole非空且N=gcd全部pole阶满足E[m]≅A[m]当且仅当m|N；N所有素因惰，E的全部>37异常素恰N的大素因、共同域k、精确深度v_r(N)。七域均涵盖，未预设E[2]、符号域或偶N；k=−7、−2时N奇，另五域N偶才自动恢复原五域标记和v₂N≤3。旧all-cusp整Hecke生成被逐项重用；−8以六个primitive theta形填满exact256 newspace并由T₃与全部竞争项的纯2范数差确定整个最小平坦Hecke代数。每个原pole仍有全N同一Tate号的CM范数条件。未给N绝对界，其他p同余及变动非类数1域仍未完成。
+
+核验：根全文审37307字冻结原稿及两条旧Hecke证明的正文/正式差异，height与kummer独审全部七节；Lemos刊文Th1.3/1.4、Diamond Def3.1/§§4–6、Hecke–Shimura exact level公式原文核对，−8的C条件/六形分离/整代数不跳过。
+
+
+本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
