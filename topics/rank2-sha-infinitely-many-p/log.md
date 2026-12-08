@@ -81,3 +81,7 @@
 2026-12-08 20:07:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1438。在正确B3∞的E−200模型，精确Bushnell–Henniart二进二维J型与三进四维division型给全未投影principal pushforward唯一ν=Ωκ⁻¹，投影范数平方1/3；primitive因子E−50、E100严格解析秩一，整个原奇log矩在所有充分大惯素非零。正密度p≡5 mod24的Gaussian ray在所有旧位的真实返回标量均为+1，故全向量f(d+2)=f(d)，全部中央环、两端及Busemann权给完整式(6)。原偶矩M0仍待证明跨素数非零，未以奇矩或两期替代目标。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-08 20:07:11 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-08 20:48:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1439。固定一个K有理整归一，完整primitive范数壳给δ log U_N≡−24(−p)^m c(M)A_p mod p^{2m}；所有或无界深度的同余等价原首导精确为零。真实反射与负号配对使半乘积自身为平方，p≡5 mod12时多个研究素数给同一个非负整数的平方整除。四个真实split projective列条件精确给既约分母；仍需原分母或点值估计，未证明无穷素数非零。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 20:48:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
