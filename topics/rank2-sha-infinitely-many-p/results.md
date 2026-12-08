@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1341（原 Heegner 映射的两种 Frobenius 像及目标提升障碍）**。计算同一原映射两次 Frobenius 提升的完整两位差，并构造普通和惰素处的真实目标算术微分读数。全局提升障碍在所有大惰素处非零，原点有极点测试与完整 Serre 配对之间的边界比较仍须补齐。[完整证明](results/R1341-the-two-actual-frobenius-images-of-the-marked-heegner-map-and-its-target-obstruction.md)。
+
 - **R1340（高斯权一四分支的整正规化导子）**。由原 Galois 迹与 U_p 特征精确确定四支整 Hecke 像、正规化商与导子，区分整斜率差和倒 p 后的权参数。该导子控制分支分离代价，原 Euler 类的首次非零阶仍须另证。[完整证明](results/R1340-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md)。
 
 - **R1339（由同一相对晶体 Frobenius 矩阵读取完整原留数）**。固定源椭圆族的两个整 Frobenius 列统一普通与惰素原周期，给完整模平方核、全局线性极阶界及严格特征零幂留数恒等式。指定最高系数现在使用真实固定晶体输入，非零仍须新的算术论证。[完整证明](results/R1339-the-complete-heegner-residue-from-one-relative-crystalline-frobenius-matrix.md)。

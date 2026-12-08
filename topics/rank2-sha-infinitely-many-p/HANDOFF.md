@@ -45,3 +45,9 @@
 由原 Galois 迹与 U_p 特征精确确定四支整 Hecke 像、正规化商与导子，区分整斜率差和倒 p 后的权参数。该导子控制分支分离代价，原 Euler 类的首次非零阶仍须另证。[完整证明](results/R1340-the-integral-normalization-conductor-of-the-four-gaussian-weight-one-branches.md)。
 
 实际同步：2026-12-08 02:52:35 UTC，Actions run 47974307955 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e799df793ef8b4bbb63afc3d2473c5716834d5aa**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1341：原 Heegner 映射的两种 Frobenius 像及目标提升障碍
+
+计算同一原映射两次 Frobenius 提升的完整两位差，并构造普通和惰素处的真实目标算术微分读数。全局提升障碍在所有大惰素处非零，原点有极点测试与完整 Serre 配对之间的边界比较仍须补齐。[完整证明](results/R1341-the-two-actual-frobenius-images-of-the-marked-heegner-map-and-its-target-obstruction.md)。
+
+实际同步：2026-12-08 02:52:37 UTC，Actions run 47974307955 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4fbae32146746f6b3e60119ab7e995a1415459a9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
