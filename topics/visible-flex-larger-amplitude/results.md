@@ -41,3 +41,5 @@
 - [R1412 — 平方半径的全闭球响应](results/R1412-a-centred-closed-response-for-an-imperfect-squared-radius-word.md)：真闭径图的Gram恰为|c−1|；完整Green线性化、7.20曲率到Gram界、精确GB纬均值/真帽返回。真正曲率帽有Z-groundstate Dirichlet逆、完整边界二次型及全两jet焊条件。各定理有明确可容许条件，完整固定g闭解/宏幅/reach仍欠。
 
 - [R1413 — 逐纬刚运动的投影面积障碍](results/R1413-rigid-latitude-motion-and-the-projected-area-obstruction.md)：全混合/径向行迫活纬至多单频，非零混合项又迫水平投影有符号面积为零；反射且非零面积的非退化纬只能有角常度量和共同刚钟。只约束此显示运动族，任意变形纬肩仍开。
+
+- [R1414 — 旧整度量极端的一阶积分区间证](results/R1414-a-polar-first-derivative-certificate-for-the-old-fixed-metric.md)：实际三档有限冷字末四节点的独立参数盒给K<−32；同一R1410宏腰的严格直径下界迫CD0>11.4248，排除旧固定g/腰的厚度。新g与不同腰不在排除范围。
