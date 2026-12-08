@@ -123,7 +123,9 @@ def main():
         value=float(new_price(rows,n,waist,tail))
         np.savez_compressed(out/'restored-last-enriched-scalar-on-the-actual-wider-carrier.npz',J=value,width=width,n=int(n))
         print('RECOVERED_ONLY_THE_UNSERIALIZED_ENRICHED_WHOLE_SPHERE_PRICE',width,int(n),value,flush=True)
-        print('ENRICHED_REGISTERED_GEOMETRY_FOR_RECOVERED_WIDTH',ca.window.report(d),flush=True)
+        guard=[sample_metrics(np.concatenate([a[-2] for a in ca.rows[k:k+160]])) for k in range(0,len(ca.rows),160)]
+        print('ENRICHED_REGISTERED_GEOMETRY_FOR_RECOVERED_WIDTH',window(guard),flush=True)
+        del guard
         del rows,ca
     items=[];worlds=[]
     for level,nx in enumerate(cfg['angular_intervals']):
