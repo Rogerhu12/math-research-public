@@ -1,5 +1,5 @@
 {
-  "entry": "continuum_response.py",
+  "entry": "final_images.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -137,6 +137,30 @@
       "topics/visible-flex-new-mechanism/scripts/r940_couple_the_actual_initial_diameter_both_harmonic_periods_and_area_to_the_registered_physical_torus_metric.py",
       "cdb044b5e8ef758ac65029d348f87ce1de043ee4"
     ],
+    "metric_sites.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_assign_one_explicit_periodic_common_tensor_to_the_complete_changed_torus_by_its_full_material_fiber_centers.py",
+      "8fa535c40be412b18cbedd9c258afeaa287caf01"
+    ],
+    "area_coords.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_invert_both_global_orders_of_the_actual_material_area_coordinates_on_the_proved_equal_area_bour_torus_and_measure_all_three_gram_entries.py",
+      "8677061c73ec87b06cb57d4aaa9dc98c575b8d1f"
+    ],
+    "area_shear.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_two_remaining_material_strain_components_by_global_hamiltonian_shears_of_the_complete_equal_area_torus.py",
+      "8e3bc509622f341257adeded8df85208ecb9dadd"
+    ],
+    "constrained_shear.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_constrain_both_true_signed_material_motions_while_reducing_the_shear_of_an_entire_equal_area_thick_torus.py",
+      "43f8cfbb84e20c2539f7dada34f6d84b0d22b626"
+    ],
+    "single_forward.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_turn_the_motion_constrained_hamiltonian_coordinates_into_one_periodic_forward_chart_and_one_complete_material_tensor_for_the_proved_closed_torus.py",
+      "c986749916938f7d87af1b6647bfc2a4c0fdadf0"
+    ],
+    "one_forward.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_turn_the_motion_constrained_hamiltonian_coordinates_into_one_periodic_forward_chart_and_one_complete_material_tensor_for_the_proved_closed_torus.py",
+      "c986749916938f7d87af1b6647bfc2a4c0fdadf0"
+    ],
     "union_world.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_exact_common_knot_refinement_of_two_unequal_world_splines_and_their_full_time_focal_pencils.py",
       "f0c9d6fa36490db70a023d38315cf77274a30929"
@@ -145,36 +169,74 @@
       "topics/visible-flex-new-mechanism/scripts/r940_verify_only_the_unresolved_continuous_spline_torus_focal_cells_with_a_correlated_bernstein_covariant_remainder.py",
       "b37007ffb71e6cffdbb1243e3480c0ed008f6fcd"
     ],
-    "affine_prior.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_solve_both_physical_harmonic_periods_and_equal_area_of_the_certified_bour_torus_with_global_affinities_and_price_the_complete_material_metric.py",
-      "6738820d81f34b80e28ebdce91293a87f09039f9"
+    "directed_marks.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_prove_signed_material_motion_and_a_metric_witness_for_the_changed_torus_with_two_spatial_splines_and_two_material_maps.py",
+      "da1249fb0ec7dcf24c9d1e38044760c8221bf8ac"
     ],
-    "directed_hodge.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_marked_dirichlet_energies_of_the_proved_thick_torus_on_every_quintic_cell.py",
-      "658567b2a298173796f1fcd3f56af26f8b5b0216"
+    "forward_certificate.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_certify_every_forward_area_shear_chart_and_both_actual_signed_material_motions_on_the_same_thick_world_torus.py",
+      "381e291d1c26ee545a659d41e7f574bdd394c958"
     ],
-    "certified_response.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_harmonic_period_shape_derivative_of_the_complete_bour_torus_by_rigorous_energy_and_a_posteriori_corrector_bounds.py",
-      "0b632b82cb2d553225525160a4f2e6fb65e83c9a"
+    "prior_metric.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_relative_metric_inequalities_of_one_fixed_tensor_on_every_registered_world_spline_through_time.py",
+      "fe85de2e77cbb8527f97085784a3d00150ac3c65"
     ],
-    "continuum_response.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_harmonic_shape_response_on_entire_time_intervals_using_two_divergence_free_flux_trials_on_the_complete_closed_torus.py",
-      "bba288b60ddce83085c24e05e634b9869c6a6756"
+    "new_chart_gram.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_complete_relative_metric_of_the_equal_area_world_torus_in_its_single_forward_material_chart_over_all_true_time_slabs.py",
+      "8047248777782009865bc5656fc7dd759de206c6"
+    ],
+    "recentered.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restrict_the_static_metric_to_the_actual_image_of_each_unresolved_forward_chart_leaf_and_replay_only_the_remaining_tensor_branches.py",
+      "ed590c6aa0c0a64773d54e12b7f8cffab254c4a0"
+    ],
+    "final_images.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_close_the_remaining_forward_registered_bour_metric_boxes_at_their_actual_material_image_locations.py",
+      "fe1c618d25b0186f19efba8f384ac2068b4fe327"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Enclose both genuine harmonic responses over complete time intervals with independent divergence-free physical flux trials",
+  "subject": "Complete only the thirteen thousand remaining forward area chart metric addresses",
   "additional_previous": [
     [
       16165639229,
       "c6e3118fbed7f3e313bfa019bbab327a17c4dc2b4ed3752538a0fe4ebba5db4a"
+    ],
+    [
+      16168794449,
+      "6d0c6548dd3d116b4401a4a4201b8182c522e4cbd26779ce64638c530e327d1c"
+    ],
+    [
+      16164789059,
+      "0d2b825fae321b80c044fc7f25bb804c9a9690753ae23c3f9bbfba1526d223cd"
+    ],
+    [
+      16168619742,
+      "1c51db88819adf8f9e00c6e9ff1291a3b134f3d11eb85df40a492f9ff45819a1"
+    ],
+    [
+      16171577438,
+      "6f7c53f8b77ae2a8830a949e2e7ca296a645b475b51a824efe66fc45b9e52678"
+    ],
+    [
+      16170579214,
+      "77f55bebf3b8cfee5e8f9f516635a11159cfe576e3e2223a92e9c8236efd892e"
+    ],
+    [
+      16172039104,
+      "6d6df29c72e0f490da60c893e08b26812b49dc0fa6ba444c5b3e91519554e866"
     ]
   ],
   "restore_members": [
     "world-time-spline-sites.bin",
-    "registered-chart-spline-sites.bin"
+    "registered-chart-spline-sites.bin",
+    "complete-forward-area-shear-material-charts.bin",
+    "static-positive-tensor-in-the-forward-area-shear-chart.bin",
+    "remaining-forward-chart-0.txt",
+    "remaining-forward-chart-17.txt",
+    "remaining-forward-chart-34.txt",
+    "remaining-forward-chart-51.txt"
   ]
 }
