@@ -15,3 +15,9 @@
 精确定位随深度移动的高指标带，算出每一固定偏移的有限部与首阶极限，并证明可交换的统一尾项界。原球迹消去常数，高阶带合回同一原导数。[完整证明](results/R1335-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md)。
 
 实际同步：2026-12-08 02:12:30 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e6ad2476a3e0334467227d340942c0dea46328cc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1336：完整两位 Heegner 留数在固定覆盖上的最高系数
+
+保留全部超奇有理部分、尖点系数与嵌套对数后，经真实微分迹把原两位检验化为固定次数多项式的指定最高系数。先前变动 Lang 同源也由一个固定覆盖替代。[完整证明](results/R1336-the-complete-two-digit-heegner-residue-at-one-fixed-two-torsion-target.md)。
+
+实际同步：2026-12-08 02:12:33 UTC，Actions run 47968879657 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f067935d1eb441fab5bfb681e2f49aa9a755f159**；相对前次已读提交，根 README 与本课题 README diff 均为空。
