@@ -506,3 +506,5 @@
 - 2026-12-08 12:40:16 UTC / root：新增共享workflow actual-c2-positive-linear-ray-complete-physical-field.yml，唯一等480466实际末件后以a4e31595/d75c02e2/3e7764ef执行新全场射线物理支；实际原报告/当前逆证/全足逐项绑定，矩阵复用已有LP，不重旧锥。
 
 - 2026-12-08 12:40:29 UTC / root：按根§15普通删除13份11-28/29可重算完整原生返回，共2048995B；旧请求/配置/源码/小回执保留，旧对象由7d16594d和清单blob可取，无旧科学重跑。
+
+- 2026-12-08 12:41 UTC / cap-metric：48056929403、48057480639、48057584659将[八步真修改环面](results/R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md)的初径、宏、全时焦与全双足闭合。再独立的48056882628/48059062787各接受七个真实物理/材料/目标步，后者21760变量65相log .380593/相对.445016。冻结目标的48058071030因普通五次预滤系数非SPD中止；新0e6e7c83以逐系数相对正定门重建同一物上的单一目标并实价全域。
