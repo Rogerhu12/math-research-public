@@ -21,3 +21,9 @@
 在共同 360 层和 F=Q(√−3,∛15) 中严格同步两行共轭，用固定 13 插值的非恒定比值构造非零有理行列式。对每个固定 r，p≤X 的惰素除 O_r((1+log log X)^2) 个外，两原值均非零且其比值在 F(μ_(p+1)) 中次数大于 r；此结论仍不控制原 p 素位深度。[完整证明](results/R1384-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md)。
 
 实际同步：2026-12-08 07:10:50 UTC，Actions run 48008319065 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **080cb8a6b8ad9826a3a150a4a0481348b8dedff7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1385：原分裂环面周期比值的正规化子相位与普通参考单位
+
+在同一算术张量规范下逐处证明复共轭由有理正规化子控制，完整旧六个评值留下固定非零代数相位，p 与无穷两端严格相消。原分裂中央值比的指定估值因此等于单个原周期比估值的两倍；权二普通参考的真实因子为 1−α^−1，故在固定正密度素数类上为单位。[完整证明](results/R1385-the-normalizer-phase-of-the-two-original-split-toric-periods-and-the-ordinary-reference.md)。
+
+实际同步：2026-12-08 07:24:11 UTC，Actions run 48010286279 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **efd9fadbf8503d84ac901a256c6b964212795c36**；相对前次已读提交，根 README 与本课题 README diff 均为空。
