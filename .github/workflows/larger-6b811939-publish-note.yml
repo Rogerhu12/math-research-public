@@ -1,0 +1,146 @@
+name: Larger 6b811939 publish small text
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-publish-note.yml]
+permissions:
+  contents: write
+concurrency:
+  group: larger-6b811939-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+      LARGER_EDIT_BLOB: 08fe54ac8a041750f8018cb5bc3dd464e3302b14
+    steps:
+      - name: Pull rules and publish the complete small text batch
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LARGER_WORK="$RUNNER_TEMP/larger-note-publication"
+          mkdir -p "$LARGER_WORK"
+          curl --fail --silent --show-error --retry 5 --retry-delay 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$LARGER_EDIT_BLOB" > "$LARGER_WORK/input.json"
+          git clone --quiet --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$LARGER_WORK/repo"
+          cd "$LARGER_WORK/repo"
+          until git pull --rebase origin main; do sleep 10; done
+          export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
+          export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+          printf 'ACTUAL_PULL_RETURN 0\nREAD_HEAD %s\nREAD_UTC %s\n' "$LARGER_PULL_HEAD" "$LARGER_PULL_UTC"
+          if test -n "$(git log --all --fixed-strings --grep="Larger batch $LARGER_EDIT_BLOB" --format=%H -1)"; then
+            printf 'BATCH_ALREADY_PUBLISHED\n'
+            exit 0
+          fi
+          python3 - <<'PY'
+          import base64,json,os,pathlib,subprocess,urllib.request
+          def git(*args):
+              return subprocess.check_output(["git",*args])
+          raw=pathlib.Path(os.environ["LARGER_WORK"],"input.json").read_bytes()
+          obj=json.loads(raw)
+          if obj.get("encoding")=="base64" and "content" in obj:
+              raw=base64.b64decode(obj["content"])
+              obj=json.loads(raw)
+          assert len(raw)<100000
+          assert obj["format"]=="larger-small-text-publication-v1"
+          print(git("diff",obj["baseline"],"origin/main","--",*obj["rules"]).decode(),end="")
+          for path,sha in obj["rules"].items():
+              assert int(git("cat-file","-s","origin/main:"+path))<=100000
+              assert git("rev-parse","origin/main:"+path).decode().strip()==sha,("RULE_CHANGED",path)
+          def total():
+              sha=git("rev-parse","origin/main:topics/visible-flex-larger-amplitude").decode().strip()
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+sha+"?recursive=1",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urllib.request.urlopen(req,timeout=60) as response: data=json.load(response)
+              assert not data.get("truncated")
+              blobs=[e for e in data["tree"] if e["type"]=="blob"]
+              assert all("size" in e for e in blobs)
+              return sum(e["size"] for e in blobs)
+          replacements={"@@READ_HEAD@@":os.environ["LARGER_PULL_HEAD"],"@@READ_UTC@@":os.environ["LARGER_PULL_UTC"].split("T")[1].removesuffix("Z"),"@@RUN_ID@@":os.environ["GITHUB_RUN_ID"]}
+          def expand(t):
+              for a,b in replacements.items(): t=t.replace(a,b)
+              return t
+          paths=[e["path"] for e in obj["files"]]+[obj["append"]["path"]]
+          assert len(paths)==len(set(paths))
+          subprocess.run(["git","sparse-checkout","set","--no-cone","/README.md",*["/"+p for p in paths]],check=True)
+          changes=[]
+          before=total()
+          for e in obj["files"]:
+              p=e["path"]
+              assert p.startswith("topics/visible-flex-larger-amplitude/") and ".." not in p.split("/")
+              if e["sha"] is None:
+                  assert subprocess.run(["git","cat-file","-e","origin/main:"+p],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode!=0
+                  old=b""
+              else:
+                  assert git("rev-parse","origin/main:"+p).decode().strip()==e["sha"],("FILE_CHANGED",p)
+                  old=git("show","origin/main:"+p)
+                  assert len(old)<=100000
+              new=expand(e["content"]).encode()
+              assert len(new)<(10000 if p.endswith("/HANDOFF.md") else 100000)
+              changes.append((p,old,new))
+          a=obj["append"]
+          old=git("show","origin/main:"+a["path"])
+          addition=expand(a["content"])
+          assert len([x for x in addition.splitlines() if x])<=5
+          new=old+addition.encode()
+          assert len(old)<100000 and len(new)<100000
+          changes.append((a["path"],old,new))
+          after=before+sum(len(n)-len(o) for p,o,n in changes)
+          print("TOPIC_BEFORE",before,"TOPIC_AFTER",after)
+          assert after<=200000000
+          pathlib.Path(os.environ["LARGER_WORK"],"topic-total.txt").write_text(str(after)+"\n")
+          for p,o,n in changes:
+              path=pathlib.Path(p);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(n)
+              print("WRITE",p,len(n))
+          pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
+          subprocess.run(["git","add","--",*paths],check=True)
+          PY
+          git -c user.name='Astra larger research' -c user.email='research@users.noreply.github.com' commit --file="$LARGER_WORK/message.txt"
+          if test -z "$LARGER_PUSH_TOKEN"; then LARGER_PUSH_TOKEN="$GH_TOKEN"; fi
+          while ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$LARGER_PUSH_TOKEN" | base64 -w0)" push origin HEAD:main; do
+            until git pull --rebase origin main; do
+              if test -d .git/rebase-merge || test -d .git/rebase-apply; then exit 1; fi
+              sleep 10
+            done
+            python3 - <<'PY'
+          import base64,datetime,json,os,pathlib,re,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(["git",*a])
+          d=json.loads(pathlib.Path(os.environ["LARGER_WORK"],"input.json").read_bytes())
+          if d.get("encoding")=="base64":d=json.loads(base64.b64decode(d["content"]))
+          print(git("diff",d["baseline"],"origin/main","--",*d["rules"]).decode(),end="")
+          head=git("rev-parse","origin/main").decode().strip()
+          now=datetime.datetime.now(datetime.timezone.utc)
+          print("REBASE_READ_HEAD",head,"REBASE_READ_UTC",now.isoformat())
+          for p,s in d["rules"].items():assert git("rev-parse","origin/main:"+p).decode().strip()==s
+          hp=pathlib.Path("topics/visible-flex-larger-amplitude/HANDOFF.md")
+          text=hp.read_text()
+          text,count=re.subn(r"Actual sparse clone/pull--rebase on\d{4}-\d\d-\d\d \S+ read [0-9a-f]{40}","Actual sparse clone/pull--rebase on"+now.strftime("%Y-%m-%d %H:%M:%S")+" read "+head,text,count=1)
+          assert count==1
+          hp.write_text(text)
+          subprocess.run(["git","add","--",str(hp)],check=True)
+          subprocess.run(["git","commit","--amend","--no-edit"],check=True)
+          sha=git("rev-parse","origin/main:topics/visible-flex-larger-amplitude").decode().strip()
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+sha+"?recursive=1",headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+          with urllib.request.urlopen(req,timeout=60) as response: tree=json.load(response)
+          assert not tree.get("truncated")
+          blobs=[e for e in tree["tree"] if e["type"]=="blob"]
+          assert all("size" in e for e in blobs)
+          n=sum(e["size"] for e in blobs)
+          for name in git("diff","--name-only","origin/main","HEAD","--","topics/visible-flex-larger-amplitude").decode().splitlines():
+              for ref,sign in [("HEAD",1),("origin/main",-1)]:
+                  if subprocess.run(["git","cat-file","-e",ref+":"+name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:n+=sign*int(git("cat-file","-s",ref+":"+name))
+          print("REBASE_TOPIC_BYTES",n);assert n<=200000000
+          pathlib.Path(os.environ["LARGER_WORK"],"topic-total.txt").write_text(str(n)+"\n")
+          PY
+          done
+          printf 'PUBLISHED_HEAD '
+          git rev-parse HEAD
+          printf 'TOPIC_BYTES '
+          cat "$LARGER_WORK/topic-total.txt"
+          git diff-tree --no-commit-id --name-status -r HEAD
