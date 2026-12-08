@@ -1,0 +1,94 @@
+name: Material source radii on the local energy intervals
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r596-local-source-budgets.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  uncertainty:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        band: [low,middle,high]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47958852789
+          artifact-ids: '16123517192'
+          path: ${{ runner.temp }}/data/mesh
+      - uses: actions/download-artifact@v4
+        if: matrix.band == 'low'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47871764287
+          pattern: material25-q136-*
+          path: ${{ runner.temp }}/data/in
+      - uses: actions/download-artifact@v4
+        if: matrix.band == 'middle'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47911320573
+          pattern: material47-moments-*
+          path: ${{ runner.temp }}/data/in
+      - uses: actions/download-artifact@v4
+        if: matrix.band == 'middle'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47906426038
+          pattern: material47-moments-*
+          path: ${{ runner.temp }}/data/in
+      - uses: actions/download-artifact@v4
+        if: matrix.band == 'high'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47994331285
+          pattern: physical-high-force-*-47994331285
+          path: ${{ runner.temp }}/data/in
+      - uses: actions/download-artifact@v4
+        if: matrix.band == 'low'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48005076416
+          artifact-ids: '16143112867'
+          path: ${{ runner.temp }}/data/retained
+      - uses: actions/download-artifact@v4
+        if: matrix.band == 'middle'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48005076416
+          artifact-ids: '16141869811'
+          path: ${{ runner.temp }}/data/retained
+      - uses: actions/download-artifact@v4
+        if: matrix.band == 'high'
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48003258050
+          artifact-ids: '16142805137'
+          path: ${{ runner.temp }}/data/retained
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_local_source_radii.py "$RUNNER_TEMP/data" "${{ matrix.band }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: local-weak-forcing-budgets-${{ matrix.band }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/data/signed-q-integrals-*.npz
+          retention-days: 2
+          if-no-files-found: error
