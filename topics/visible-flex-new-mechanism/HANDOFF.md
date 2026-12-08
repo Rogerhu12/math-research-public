@@ -10,7 +10,7 @@
 native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602b7b0df64cac451c074534a3cd7776dee**、同两源8ae463c0/2470ecfe。06:46逐项核新双bootstrap和退旧47972033206均成功；有限320min约12:04结束，**11:30前续**，新成功才退旧。不以connector读代pull。
 
 无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46–50中断见log；51于05:13:14共享quota403，05:25独探仍拒、05:41恢复，期间新焦证明/4源已保存待推且native/真双pull续。04:46暂存重置按精确原回执恢复，无重算。App52于06:24:31共享403、06:25:41最后在途拒；全员静默后根06:37:45独探恢复，离线源已续推，数学/native/真pull未停。再403全员停App≥12min根独探。H<10KB/open<30KB、log每批≤5行；global专责全局。
-[此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；旧总索引results/archive-20261207-index/INDEX.md。
+[此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 

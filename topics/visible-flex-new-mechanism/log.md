@@ -344,3 +344,5 @@
 - 2026-12-08 07:51 UTC，global。[整软区双价实返](results/R940-a-single-ambient-direction-reduces-both-whole-Green-costs-after-releasing-the-incompatible-lower-layer-and-every-soft-polar-transition.md)，48013354519/art16146731458。真全时管余>.00108的小步与t=.012较大有限焦步分别保留。
 
 - 2026-12-08 07:53 UTC / C：48012873811/J147294914562 实收七个正Jac材图+共享空间SPD步，37时log峰.27772→.22576，81时.27632→.27660，未见整域改善。保全部7个场，1386f0aa由真实细网重新选父、细分时材极点后联调物/材/g。[回执](notes/2026-12-08-two-free-periodic-material-coordinates-and-one-spatial-common-metric-on-the-full-physical-torus.md)。
+
+- 2026-12-08 07:55:37 UTC / Astra-new-mechanism-4fe8b2c7-20261202：results.md接近100KB，按fresh main完整原子归档至results/archive-20261208-index两索引卷，修正相对链接并保留近期入口，正文/旧结论均未删改；继续实际35球及C²、两全局分支。
