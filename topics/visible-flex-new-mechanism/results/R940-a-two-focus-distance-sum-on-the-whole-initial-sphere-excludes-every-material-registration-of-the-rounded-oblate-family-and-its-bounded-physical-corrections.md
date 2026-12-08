@@ -16,3 +16,13 @@ At time one the two centers are $(\pm2.30,0,0)$. The unmodified point $C=(0,2.30
 The [bounded physical controls](../notes/2026-12-08-a-bounded-cartesian-step-on-the-rounded-oblate-family-retains-its-whole-normal-tube-and-measures-all-nine-times.md) obey $\|V_t\|_\infty\le.012$, $\|DV_t\|\le1.72(.012)/.9$, and fix the two moving poles. Every initial point of the corrected surface is the image of one of the preceding meridian points. Push the whole appropriate meridian through the actual initial ambient map. Its length is at most $(1+1.72(.012)/.9)L<5.686608$. Under the terminal map the two chords to the image of $C$ lose at most $.024$ in total, so $S'>6.48138$. Therefore $\epsilon>.13007$ even after optimizing all such physical corrections and every registration. The substitutions use $\pi<355/113$ and $\sqrt2>1.4142135$ if rational outward bounds are desired. The initial length comparison uses the differential of the physical correction. Its positional bound alone would not supply it.
 
 This excludes the original complete images and every image in that bounded correction class from a common one-ppm geometry. Their continuous normal tube and macroscopic displacement remain independently proved. A subsequent candidate must change the actual initial two-focus distance sum or the terminal shape by the stated amount; changing the material clock at fixed images cannot do so.
+
+## Surface area also constrains an axially narrowed terminal body
+
+For a surface of revolution with two marked poles at axial distance $2p$, let $s$ run along a unit-speed full meridian of length $L$ and write its radius and height as $r(s),z(s)$. This $L$ is the intrinsic pole distance, since dropping the angular contribution gives a lower path bound and a meridian realizes it. Integration by parts followed by Cauchy--Schwarz gives
+$$\begin{aligned}
+A&=2\pi\int_0^L (L/2-s)r'(s)\,ds,\\
+A^2&\le4\pi^2(L^3/12)\,[L-\int_0^L z'(s)^2ds]
+\le (\pi^2/3)L^2(L^2-4p^2).
+\end{aligned}$$
+The initial rounded ellipsoid contains the radius-$1.60$ planar disk enlarged by $.70 B$. Surface area is monotone for convex bodies by the planar projection formula. Its area is therefore at least $2\pi(1.60)^2+2\pi^2(1.60)(.70)+4\pi(.70)^2$. Subtracting the full area of the two original $.01$ graph disks, bounded by $2\pi(.01)^2\sqrt{1+.015^2}$, still gives the actual nonconvex initial surface area $>44.3497$. An exactly common rotational terminal metric realization with both poles fixed would have $L<5.559118$ and $2p=4.60$ and hence $A<31.475$. Changing only the two axial radii of a rotational candidate cannot remedy this independent area deficit. A non-axisymmetric terminal surface or a different initial metric lies outside this particular estimate.
