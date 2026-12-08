@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "e722980adb5289bfb3439ebdca4d7f233d8bb03d",
+  "reviewed_commit": "7090b8c74988323dab99875cad541dcfd0337e19",
   "entries": [
     {
-      "number": 1400,
-      "source": "notes/2026-12-08-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md",
-      "source_blob": "ae87c5a99f601bbca10c8afb98bd22c4183098e8",
-      "result": "results/R1400-the-exact-fourier-duality-of-the-two-old-theta-sections-on-the-opposite-cm-division-towers.md",
-      "title": "原两条 theta 截面的精确 Fourier 对偶、全非单位测度与物理单元",
-      "summary": "在原共同288度标架上用完整 Heisenberg 对易与3处相位精确求得 Fourier 标量 π^k，归一加性单元等于相反射线上的单个真实扭点值；全 germ 给出非单位子测度和相同 Euler 因子。两真实行的 wild Mellin 比在双向 Gauss 消去后相等；除 O_L(√X) 个例外，选定正密度进列中所有非零物理单元同时为单位，且每层原比值有至少 φ(p^k)/288 个不同还原。原对数矩的非零性仍未证明。"
+      "number": 1401,
+      "source": "notes/2026-12-08-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md",
+      "source_blob": "80b95a8279a7dbc8ea03e686251b58e93163ef26",
+      "result": "results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md",
+      "title": "完整原 theta 行的两个显式整多项式与物理首数位",
+      "summary": "把全部原六平移降至共同72度标架，精确识别次数12、11的整多项式 P0、P1；半周期、三进平移和全部乘子逐项保留。固定幂级数改元给两类原研究素数的首数位及模 p² 完整式，target 零阶接触恰排除唯一顶阶异常分母；惰性 p≡11 mod12 的指定系数为单位即可满足通常主部有限的原判据。有限代数恒等式通过含完整源/脚本哈希的 Actions 48035608026 校验，尚未证明所需系数在无穷多个 p 非零。"
     }
   ]
 }
