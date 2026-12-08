@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "read-H020-soft-free295-441-paired-work-archive",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H020_soft_free295_paired_work_from_the_441_archive_4f20805d.json",
+      "--plan-sha256",
+      "01e57f38bbf04cc8229f9d40a5c9fbc129186d9cdd537db592ea81dd9d23023e",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "read-H020-soft-free295-441-paired-work-archive",
+    "script": "read_H020_soft_free295_accepted_field_and_paired_work_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1752, "sha256": "69bf19b2670478ef43ad6432c9cf835c1bb6ba5e23ae43aa00925f37443c42ac"},
+    "actual_H020_soft_free295_accepted_field_and_paired_work.json": {"bytes": 23077, "sha256": "87a9499d2810afe547e4ba1042a74097b8755c7349be6301d5428ff7aff9a1bd"},
+    "registered_blob_prefetch.json": {"bytes": 24736, "sha256": "1f80c6e3317f6f129f9b28c29e152c5502b5d820a73901aec0c40b55a394e9d7"},
+    "registered_blob_prefetch_summary.json": {"bytes": 793, "sha256": "f2cfd1d0de0bf39e1dcbe6c8bef6bb7aacea6645d252a5adee607e708f2c184a"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "a6571ba19ad34f531cb0d787dfb1974bec374095a047e3864ea80705ecf1279b",
+  "run_id": "47987588547",
+  "script_sha256": "be99bb0bf352ef080af5c5199f9944aa91394b638e20fecd6714882b3ab1d8e3",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "a6ec49e98c0d408bab791b1a4f1370a95ee2ca2a"
+}
