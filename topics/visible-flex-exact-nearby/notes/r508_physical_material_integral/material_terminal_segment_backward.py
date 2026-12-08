@@ -66,7 +66,7 @@ def run(o):
     # cells. They will share their Gershgorin row sums across segments.
     def W(j):return np.array((ds[max(0,j-1)]*int(j>0)+ds[min(j,len(ds)-1)]*int(j<len(ds)))*w*(1+nn**2)/56,float)
     nodeErr=np.zeros((o.end-o.first+1,n));pe=np.zeros(p);bm=0.;cn=0.;neg=0
-    gg=np.zeros((2,2),dtype=np.longdouble);state=None
+    gg=np.zeros((2,2),dtype=np.longdouble);stack=[]
     anchor=B.head['grid'][B.head['anchor']]
     for i in range(o.first,o.end):
         l,r=nodes[i:i+2];a=i-o.first;q=H=ss=None
@@ -85,12 +85,20 @@ def run(o):
                 R[:n,-1]+=v;R[-1,:n]+=v
         cn=max(cn,c);bm=max(bm,max(err[:5*n]))
         nodeErr[a]+=err[5*n:6*n];nodeErr[a+1]+=err[6*n:7*n];pe+=err[7*n:]
-        if state is None:state=E
-        else:
-            state,e,nc,c=join(state,E,W(o.first),W(i),W(i+1),wp,o.slices)
+        stack.append((i,i+1,E))
+        while len(stack)>1:
+            a0,b0,A=stack[-2];b1,c0,C=stack[-1]
+            if b0!=b1:raise ValueError("nonadjacent segments")
+            if b0-a0!=c0-b1 and i+1!=o.end:break
+            out,e,nc,c=join(A,C,W(a0),W(b0),W(c0),wp,o.slices)
             cn=max(cn,c);neg+=nc
-            nodeErr[a]+=e[:n];nodeErr[0]+=e[n:2*n];nodeErr[a+1]+=e[2*n:3*n];pe+=e[3*n:]
+            nodeErr[b0-o.first]+=e[:n];nodeErr[a0-o.first]+=e[n:2*n]
+            nodeErr[c0-o.first]+=e[2*n:3*n];pe+=e[3*n:]
+            stack[-2:]=[(a0,c0,out)]
+        if (a+1)%24==0:print("completed cells",a+1,"of",o.end-o.first,flush=True)
         if not np.isfinite(np.max(pe)):raise ArithmeticError("nonfinite budgets")
+    if len(stack)!=1:raise ValueError("unmerged segments")
+    state=stack[0][2]
     tag=dict(first=o.first,end=o.end,which=o.which,negative=neg,
         maximumLocalInertiaDefect=cn,bubbleRowUpper=bm*(1+1e-9),
         maxNodeRowUpper=float(np.max(nodeErr))*(1+1e-9),portRowUpper=(pe*(1+1e-9)).tolist(),
