@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-rational-quadratic-mordell-twist-from-all-original-isogeny-neighbors**（已证明）：[完整证明](results/R2119-a-rational-quadratic-mordell-twist-from-all-original-isogeny-neighbors.md)。对任何原非整Nns异常p及实际K，所有p邻曲线的规范eta六次根使其marked点落同一C=B_(−1728Δ^ε)，按环面范数Legendre加权真下降到C^(D)(Q)，D=p* d_K^[p≡3mod4]。该点tors迫整个den(J)^(1/p)整除单一非零实分圆整数N_p≤(p+1)^((p−1)/4)；一枚p²深pole或另一真实异常r≥p即迫新指定二次靶rank>0。ε=1时与原rational标记独立。相位与所有局部深度已付；rank0特例保留R1923旧排除并自足2-descent，不宣称所有变化Δ的rank上界。
+
 **R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles**（已证明）：[完整证明](results/R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles.md)。真Chen8分支的所有原pole由固定K=Q(√2,√3)上D:Y²=x(x²+36x+36)的两点H_T=C+T产生，I=|4k−1|且Norm B_I=|m²−3n²|_(6)′、e_q=8v_𝔮B_I，每q恰一degree-one prime。G的primitive完整基底以显式height界和六点枚举自足证明；迫(I,35)=1、9∤I，T=O另3∤I。每小除数d≤c√(PlogP)若非固定Siegel例外，即某实际q的q^floor(P/2)|I；固定k参数的大P上密度O(1/logP)，仍保留大指数两种余项。
 
 **R2117-full-local-frey-torsion-at-the-original-prime-two-and-both-endpoints**（已证明）：[完整证明](results/R2117-full-local-frey-torsion-at-the-original-prime-two-and-both-endpoints.md)。原half的两Frey与固定F在原p上真symplectic比较至p^h（真实signed层P时至p^(2h−1)），2处用共同好模型给所有奇ℓ完整Tate模；3处倍率j、2处可用倍率1/5均明确。tested端的完整P-Tate类与split标量判据逐项算出；opposite端恰n=P v_q(a)深度给所有ℓ≠q的完整Tate比较及q^(n−1)层，split端统一为2-twist并得到含q|D的4D带号迹同余。独立补齐显式5同源的整数多项式证书，不把有限q层称无限层。

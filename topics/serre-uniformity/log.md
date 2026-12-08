@@ -333,3 +333,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 真Chen8分支的所有原pole由固定K=Q(√2,√3)上D:Y²=x(x²+36x+36)的两点H_T=C+T产生，I=|4k−1|且Norm B_I=|m²−3n²|_(6)′、e_q=8v_𝔮B_I，每q恰一degree-one prime。G的primitive完整基底以显式height界和六点枚举自足证明；迫(I,35)=1、9∤I，T=O另3∤I。每小除数d≤c√(PlogP)若非固定Siegel例外，即某实际q的q^floor(P/2)|I；固定k参数的大P上密度O(1/logP)，仍保留大指数两种余项。
 核验：源007a031a/aec9a66b全文15830字；root独立执行精确多二次域群法、C与所有norm、六索引表及素性分解、全H<190枚举、norm多项式逐系数。Chen8正式输入3d05521d；Siegel仅给固定两表，不把density当逐点排除。
 实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-rational-quadratic-mordell-twist-from-all-original-isogeny-neighbors.md完整证明及五表同步。
+对任何原非整Nns异常p及实际K，所有p邻曲线的规范eta六次根使其marked点落同一C=B_(−1728Δ^ε)，按环面范数Legendre加权真下降到C^(D)(Q)，D=p* d_K^[p≡3mod4]。该点tors迫整个den(J)^(1/p)整除单一非零实分圆整数N_p≤(p+1)^((p−1)/4)；一枚p²深pole或另一真实异常r≥p即迫新指定二次靶rank>0。ε=1时与原rational标记独立。相位与所有局部深度已付；rank0特例保留R1923旧排除并自足2-descent，不宣称所有变化Δ的rank上界。
+核验：源18395dda/3ba9d590全文14065字；root与height双独立审，root亲读Rouse–Webb p2、LeFourn–Lemos附录B及R1923全文。添真实第二原prime推论和B1自足2-descent；log深度明确固定好模型。
+实际pull回执：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。

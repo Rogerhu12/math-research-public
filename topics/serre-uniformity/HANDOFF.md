@@ -45,3 +45,13 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 
 本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：quadratic_neighbor
+
+**R2119-a-rational-quadratic-mordell-twist-from-all-original-isogeny-neighbors**（已证明）：[完整证明](results/R2119-a-rational-quadratic-mordell-twist-from-all-original-isogeny-neighbors.md)。对任何原非整Nns异常p及实际K，所有p邻曲线的规范eta六次根使其marked点落同一C=B_(−1728Δ^ε)，按环面范数Legendre加权真下降到C^(D)(Q)，D=p* d_K^[p≡3mod4]。该点tors迫整个den(J)^(1/p)整除单一非零实分圆整数N_p≤(p+1)^((p−1)/4)；一枚p²深pole或另一真实异常r≥p即迫新指定二次靶rank>0。ε=1时与原rational标记独立。相位与所有局部深度已付；rank0特例保留R1923旧排除并自足2-descent，不宣称所有变化Δ的rank上界。
+
+核验：源18395dda/3ba9d590全文14065字；root与height双独立审，root亲读Rouse–Webb p2、LeFourn–Lemos附录B及R1923全文。添真实第二原prime推论和B1自足2-descent；log深度明确固定好模型。
+
+
+本次推前实际同步：run47995037155/job147283292843 actual git pull --rebase：公2026-12-08T07:17:42Z已读a2175c3b0d66879f68cb9239f429959ec8ddd1f4，私2026-12-08T07:17:47Z已读a08d9786c67ca67b03b25b4546ead2aa8f54f082；根/题/私根三README原blob无变，root已核实际回执与空差异。
