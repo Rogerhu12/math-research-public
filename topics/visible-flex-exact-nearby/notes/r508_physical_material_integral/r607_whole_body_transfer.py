@@ -1,17 +1,18 @@
-"""Transfer the full R524 body comparison to the actual R607 coefficients.
+"""Renormalized complete R607/R524 transport on the saved closed cover.
 
-The original Hermite trial is not regenerated. All signed scalar/metric
-changes use the existing complete R607 Gauss tape. New radial input consists
-of the extra q' and eta-column derivative on these same physical intervals.
+Reuse the certified common faces and all 20726 radial rows. The only new
+metric slots are q_tau_tau and eta-column third derivative. The radial
+primitive cancels the common leading root singularity and opposite midface
+values. Every closed probability cell intersected by a pulse row is used.
 """
 import argparse, hashlib, json, math, subprocess
 from pathlib import Path
 import numpy as np
-from r508_material_scalar import Ball, Scalar, root_table, prefix
-from r518_pointwise_root_body import root_only, trace_coefficients, projected, CWIDTH
-from r607_incoming_body_transfer import (
-    METRIC_SOURCE as ROOT_SOURCE, bounds, full_source, endpoint_difference,
-    one, high, bp)
+from r508_material_scalar import Ball, prefix
+from r518_pointwise_root_body import root_only, CWIDTH
+from projected_root_third import T, Pair
+from projected_aligned_phase import sqrt_p
+from r607_incoming_body_transfer import bounds, one, high, bp
 from moderate_radial_source import convolution
 
 SOUTH=4.671418214845624
@@ -25,6 +26,7 @@ SLOPE=7/2048
 SHAPE=SLOPE*SLOPE
 UP=1.00000000002
 TAPE_SHA="2108bec3c8b78f75db7dc8752d241a73500ddc6a8ff1c4a7482c33875f6afe9a"
+CLOCK_SHA="9853c13e4af2018597cddcc8c2f3003112e8ac9ac4ff19b9be42dcd249002f3e"
 
 CLOCK_SOURCE=r"""
 import fs from 'node:fs';
@@ -32,20 +34,14 @@ import {pathToFileURL} from 'node:url';
 const [notes,input,output]=process.argv.slice(1);
 const {amplitudeCells}=await import(pathToFileURL(notes+'/2026-12-07-e68bc6c3-R549-projected-finite-part.mjs'));
 const data=JSON.parse(fs.readFileSync(notes+'/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json'));
-const clock=amplitudeCells(data),cuts=JSON.parse(fs.readFileSync(input)),rows=[];
-function add(l,r,depth){
- if(!(r>l))return;
- let q;try{q=clock(l,r);}catch(err){
-  const mid=(l+r)/2;
-  if(depth>=25||mid===l||mid===r)throw err;
-  add(l,mid,depth+1);add(mid,r,depth+1);return;
- }
- rows.push(q);
- if(rows.length%2048===0)console.log('R607_BODY_RADIAL_ROWS',rows.length);
+const clock=amplitudeCells(data,3),old=JSON.parse(fs.readFileSync(input)),rows=[];
+for(const r of old){
+ const q=clock(r.l,r.r);
+ rows.push({l:r.l,r:r.r,kpp:q.kpp,eta3:q.eta[3]});
+ if(rows.length%2048===0)console.log('R607_BODY_NEW_THIRD_SLOTS',rows.length);
 }
-for(let i=0;i+1<cuts.length;i++)add(cuts[i],cuts[i+1],0);
 fs.writeFileSync(output,JSON.stringify(rows));
-console.log('R607_BODY_RADIAL_ROWS_COMPLETE',rows.length);
+console.log('R607_BODY_NEW_THIRD_SLOTS_COMPLETE',rows.length);
 """
 
 def upper(x):
@@ -90,65 +86,54 @@ def scale(k,a):
 def inv(lower,difference):
     return paired(Ball(1.)/lower,difference/(lower*lower))
 
-def extended_initial(root,notes,N=8192):
-    out=root/"full-body";out.mkdir(exist_ok=True)
-    # Keep the isolated point calculation. Extend only the last continuous
-    # core interval by 4e-12 to cover a common absolute-time initial face.
-    src=ROOT_SOURCE.replace("'for(let n=0;n<4;n++){'","'for(let n=0;n<5;n++){'")
-    anchor="if(point)b=b.replace(times,'const ta=I(0),tb=I(0);');"
-    changed=anchor+"\n else b=b.replace(times,\"const ta=mul(I('.000005'),I(n)),tb=n===4?I('.000020000004'):mul(I('.000005'),I(n+1));\");"
-    if src.count(anchor)!=1:
-        raise ValueError("root metric source identity")
-    src=src.replace(anchor,changed)
-    destination=out/"extended-roots.json"
-    subprocess.run(["node","--input-type=module","-e",src,str(notes),str(destination)],check=True)
-    rays=json.loads(destination.read_text())
+def cached_initial(root):
+    out=root/"renormalized-body";out.mkdir(exist_ok=True)
+    ip=one(root,"initial.json");rp=one(root,"extended-roots.json")
+    old=json.loads(ip.read_text());rays=json.loads(rp.read_text())
     zs=json.loads(one(root,"root-jets.json").read_text())
-    Z=Scalar(one(root,"meta.json"),one(root,"jets.bin"))
-    cs=root_table(N);answers=[]
+    if len(old)!=2 or len(rays["core"])!=2:
+        raise ValueError("missing certified common face")
+    answers=[]
     for side in (0,1):
-        point=rays["point"][side][0];core=rays["core"][side]
-        z=bounds(zs[side],0.,TMAX+1e-14)
-        broad=z.copy();broad[0,0]+=CWIDTH*UP
-        trace=trace_coefficients(Z,bp(point["root"]))
-        tube=np.nextafter(np.pi/N+7.53*4*TMAX+1e-14,np.inf)
-        start=np.nextafter(np.pi/N+1e-14,np.inf)
-        maxima=np.zeros(7)
-        for j in range(0,N,128):
-            ids=np.arange(j,min(j+128,N))
-            G,b,m,_,_=full_source(core,point,Z,side,ids,N,cs,tube,broad,(0.,TMAX))
-            G0=projected(root_only(point,side),trace,Z,side,ids,N,cs,start,(0.,0.))[0]
-            mm,bb,gg=high(m),high(b),high(G)
-            if bb>=4 or mm*TMAX>=.5:
-                raise ArithmeticError("whole common-face characteristic tube")
-            error=math.sqrt(TMAX)*(high(G-G0)+mm*TMAX/(1-mm*TMAX)*gg)
-            error+=(TMAX-T0)/(math.sqrt(TMAX)+math.sqrt(T0))*high(G0)
-            df0,df1=endpoint_difference(point,Z,side,ids,N,cs,start,z)
-            maxima=np.maximum(maxima,[error,mm,bb,gg,high(df0),high(df1),high(G0)])
-        ee,mm,bb,gg,df0,df1,g0=map(float,maxima*UP+1e-130)
-        old=root_only(point,side)
-        f0=high(Ball(1.)/(48*bp(old["kap"][0]).sqrt()))
-        f1=(.120,1.246)[side]
-        B=(1.616,5.151)[side];Bt=(5.460,2.722)[side]
-        # R524's response budgets use nonnegative mass at every substep.
-        # Hence the first block gain bounds its residual on ANY subarc.
-        first_gain=(.000729435280,.001408068920)[side]
-        step=Ball(2.04e-12)
-        drift=step*(gg/(2*math.sqrt(T0-2e-14))+bb*Bt+mm*B)
+        point=rays["point"][side][0];core=rays["core"][side][-1]
+        if core["t"][1]<TMAX:
+            raise ValueError("old extended core does not cover the common face")
+        a=dict(old[side])
+        if a["side"]!=side or a["extendedCore"]!=TMAX:
+            raise ValueError("different incoming receipt")
         rootmove=Ball((3.2e-13,1.92e-12)[side])
-        axes=rootmove*(1.5*f0/(T0-2e-14)**2.5+.5*f1/(T0-2e-14)**1.5)
-        singular=Ball(df0)/(T0-2e-14)**1.5+Ball(df1)/math.sqrt(T0-2e-14)
-        allowance=(.000599416,.000653343)[side]
-        extra=Ball(max(0.,ee-allowance))+first_gain+drift+axes+singular
-        a=dict(side=side,commonFace=SOUTH+T0+2e-12 if side==0 else NORTH-T0-2e-12,
-               extendedCore=TMAX,initialRegular=ee,oldAllowance=allowance,
-               source=gg,mass=mm,speed=bb,oldF0=f0,oldF1=f1,
-               firstBlockResidualPaidAgain=first_gain,trialMicroDrift=high(drift),
-               rootAxisChange=high(axes),singularDataChange=high(singular),
-               additionalInitial=high(extra))
+        # kap[n] encloses mu^(n)/n!. Its cumulative hull also contains
+        # the integral difference quotient (mu(t)-mu(0))/t.
+        mu0=bp(root_only(point,side)["kap"][0])
+        mu=bp(core["kap"][0]);mut=bp(core["kap"][1])
+        dmu0=ab(bp(point["deltaKap"][0]))
+        dmu=ab(bp(core["deltaKap"][0]))
+        dmu=dmu+rootmove*ab(mut+bp(core["deltaKap"][1]))
+        dmut=ab(bp(core["deltaKap"][1]))
+        dmut=dmut+2*rootmove*ab(bp(core["kap"][2])+bp(core["deltaKap"][2]))
+        def pair(x,d):
+            return Pair(T([x]),T([Ball(0.,high(d))]))
+        m0=pair(mu0,dmu0);m=pair(mu,dmu)
+        mt=pair(mut,dmut);rm=pair(mut,dmut)
+        r0=sqrt_p(m0);r=sqrt_p(m)
+        hc=(-rm/(r*r0*(r+r0))+mt/(m*r))/48
+        # Exactly K-P=(f1+hc)/sqrt(t). The saved singularDataChange is
+        # already >= |delta f1|/sqrt(tmin); retaining it is conservative.
+        tmin=Ball(T0)-2e-14
+        hcd=high(hc.b.a[0]);hcb=high(hc.a.a[0])
+        axis=rootmove*(Ball(a["oldF1"])+hcb)/(2*tmin*tmin.sqrt())
+        singular=Ball(a["singularDataChange"])+hcd/tmin.sqrt()+axis
+        extra=Ball(max(0.,a["initialRegular"]-a["oldAllowance"]))
+        extra=extra+a["firstBlockResidualPaidAgain"]+a["trialMicroDrift"]+singular
+        a.update(previousUnrenormalizedAxis=a["rootAxisChange"],
+                 rootAxisChange=high(axis),radialRegularCoefficientDifference=hcd,
+                 oldRadialRegularCoefficient=hcb,renormalizedSingularDataChange=high(singular),
+                 additionalInitial=high(extra))
         answers.append(a)
-        print("R607_COMMON_BODY_FACE",json.dumps(a),flush=True)
-    (out/"initial.json").write_text(json.dumps(answers,indent=2)+"\n")
+        print("R607_RENORMALIZED_COMMON_FACE",json.dumps(a),flush=True)
+    hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (ip,rp)}
+    (out/"renormalized-initial.json").write_text(json.dumps(
+        {"sides":answers,"reusedInputs":hashes},indent=2)+"\n")
     return answers,zs
 
 def shape_on_rows(L,R,n=256):
@@ -166,16 +151,26 @@ def shape_on_rows(L,R,n=256):
         d[inside]=g.c[idx[inside]];dr[inside]=g.r[idx[inside]]
         values=values+jump*Ball(c,rad)
         derivatives=derivatives-2048*jump*Ball(d,dr) # ordinary tau derivative
-    active=(L<NORTH-2/2048)&(R>NORTH-31/2048)
-    index=np.floor((NORTH-R)*2048*n).astype(int)-2*n
-    if np.any(index[active]<0) or np.any(index[active]>=len(mesh)):
-        raise ArithmeticError("pulse cell selection")
-    index=np.clip(index,0,len(mesh)-1)
-    if np.any((NORTH-L[active])*2048*n>(index[active]+2*n+1)+2e-6):
-        raise ArithmeticError("unresolved probability-density cell")
-    c=np.where(active,values.c[index],0.);r=np.where(active,values.r[index],0.)
-    d=np.where(active,derivatives.c[index],0.);dr=np.where(active,derivatives.r[index],0.)
-    return active,Ball(c,r),Ball(d,dr)
+    # The reference center itself lies within 2e-15 of NORTH. A 2e-14
+    # physical pad covers that enclosure plus all binary endpoint arithmetic.
+    tl=np.nextafter(NORTH-R-2e-14,-np.inf)
+    tr=np.nextafter(NORTH-L+2e-14,np.inf)
+    first=np.floor(np.nextafter(tl*(2048*n),-np.inf)).astype(int)-2*n
+    last=np.floor(np.nextafter(tr*(2048*n),np.inf)).astype(int)-2*n
+    active=(last>=0)&(first<len(mesh))
+    vc,vr=values.c,values.r;dc,dr=derivatives.c,derivatives.r
+    vl=np.nextafter(vc-vr,-np.inf);vh=np.nextafter(vc+vr,np.inf)
+    dl=np.nextafter(dc-dr,-np.inf);dh=np.nextafter(dc+dr,np.inf)
+    lo=np.zeros(len(L));hi=lo.copy();dlo=lo.copy();dhi=lo.copy()
+    for i in np.flatnonzero(active):
+        a=max(0,first[i]);b=min(len(mesh)-1,last[i])+1
+        lo[i]=vl[a:b].min();hi[i]=vh[a:b].max()
+        dlo[i]=dl[a:b].min();dhi[i]=dh[a:b].max()
+        if first[i]<0 or last[i]>=len(mesh):
+            lo[i]=min(0.,lo[i]);hi[i]=max(0.,hi[i])
+            dlo[i]=min(0.,dlo[i]);dhi[i]=max(0.,dhi[i])
+    return active,Ball.endpoints(np.nextafter(lo,-np.inf),np.nextafter(hi,np.inf)),Ball.endpoints(
+        np.nextafter(dlo,-np.inf),np.nextafter(dhi,np.inf))
 
 def input_rows(root,notes):
     tape=one(root,"negative-gauss-time-budgets.npz")
@@ -185,42 +180,51 @@ def input_rows(root,notes):
         L,R,terms,delta=f["left"],f["right"],f["terms"][0],f["upper"][0]
     if len(L)!=12877 or not np.array_equal(L[1:],R[:-1]):
         raise ValueError("incomplete physical Gauss cover")
-    cuts=[SOUTH+T0,MID,NORTH-T0,SOUTH+.00090000002,NORTH-.00090000002]
-    for ref,ep in ((SOUTH,1),(NORTH,-1)):
-        t=T0
-        while t<.781:
-            cuts.append(ref+ep*t);t*=1.05
-    cuts.extend(NORTH-np.arange(2*256,31*256+1)/float(2048*256))
-    cuts=np.unique(np.r_[cuts,L,R])
-    cuts=cuts[(cuts>=SOUTH+T0)&(cuts<=NORTH-T0)]
-    out=root/"full-body";grid=out/"clock-grid.json";dst=out/"clock.json"
-    grid.write_text(json.dumps(cuts.tolist()))
-    subprocess.run(["node","--input-type=module","-e",CLOCK_SOURCE,str(notes),str(grid),str(dst)],check=True)
-    rows=json.loads(dst.read_text())
+    cp=one(root,"clock.json")
+    if hashlib.sha256(cp.read_bytes()).hexdigest()!=CLOCK_SHA:
+        raise ValueError("different complete closed radial cover")
+    rows=json.loads(cp.read_text())
     l=np.array([r["l"] for r in rows]);r=np.array([r["r"] for r in rows])
-    if not np.array_equal(l[1:],r[:-1]) or l[0]!=cuts[0] or r[-1]!=cuts[-1]:
+    if len(rows)!=20726 or not np.array_equal(l[1:],r[:-1]) or l[0]!=SOUTH+T0 or r[-1]!=NORTH-T0:
         raise ValueError("uncovered radial derivative clock")
+    out=root/"renormalized-body";dst=out/"third-slots.json"
+    subprocess.run(["node","--input-type=module","-e",CLOCK_SOURCE,str(notes),str(cp),str(dst)],check=True)
+    more=json.loads(dst.read_text())
+    if len(more)!=len(rows):
+        raise ValueError("third-slot row count")
+    for a,b in zip(rows,more):
+        if a["l"]!=b["l"] or a["r"]!=b["r"]:
+            raise ValueError("third-slot physical cover mismatch")
+        a["kpp"]=b["kpp"];a["eta"].append(b["eta3"])
     index=np.searchsorted(R,l,side="right")
     if np.any(r>R[index]) or np.any(l<L[index]):
         raise ValueError("Gauss tape crossing")
     return rows,l,r,terms[index],delta[index],hashlib.sha256(dst.read_bytes()).hexdigest()
 
 def observe(root,notes):
-    initial,zs=extended_initial(root,notes)
+    initial,zs=cached_initial(root)
     rows,L,R,terms,delta,clock_sha=input_rows(root,notes)
     pick=lambda key:bp(np.array([x[key] for x in rows]).T)
     u0,k0,kp0=pick("u"),pick("k"),pick("kp")
     eta=np.array([x["eta"] for x in rows])
-    eu=bp(eta[:,0].T);v=bp(eta[:,1].T);vp=bp(eta[:,2].T)
+    eu=bp(eta[:,0].T);v=bp(eta[:,1].T);vp=bp(eta[:,2].T);vpp=bp(eta[:,3].T)
     active,pulse,pulseprime=shape_on_rows(L,R)
-    q0=-k0;qp0=-kp0
+    q0=-k0;qp0=-kp0;qpp0=-pick("kpp")
     q=q0+Ball(0.,ETA)*v+Ball(0.,XI)*pulse
     qp=qp0+Ball(0.,ETA)*vp+Ball(0.,XI)*pulseprime
     if np.any(q.c-q.r<=0) or np.any(q0.c-q0.r<=0):
         raise ArithmeticError("unseparated true negative band")
     invq=q.recip();invz=q.sqrt().recip()
     width=Ball(R)-Ball(L)
-    etaRow=(2*qp*vp-2.5*qp*qp*invq*v)*invq*invq*invz/32
+    # q_eta excludes the remote xi pulse. P=-eps*q_tau/(48*q^1.5).
+    # R(q_eta)-R(q0)=P_t+delta(q_tau_tau/q^1.5)/48 exactly.
+    qe=q0+Ball(0.,ETA)*v
+    qpe=qp0+Ball(0.,ETA)*vp;qppe=qpp0+Ball(0.,ETA)*vpp
+    if np.any(qe.c-qe.r<=0):
+        raise ArithmeticError("unseparated eta segment")
+    ie=qe.recip();ize=qe.sqrt().recip()
+    radialPrimitive=ab((vp-1.5*qpe*ie*v)*ie*ize)*(Ball(ETA)/48)
+    etaRow=(vpp-1.5*qppe*ie*v)*ie*ize/48
     xiRow=(2*qp*pulseprime-2.5*qp*qp*invq*pulse)*invq*invq*invz/32
     di=ab(-.5*v*invq*invz)*ETA+ab(-.5*pulse*invq*invz)*XI
     dz=ab(.5*v*invz)*ETA+ab(.5*pulse*invz)*XI
@@ -291,7 +295,7 @@ def observe(root,notes):
         f0=initial[side]["oldF0"];f1=(.120,1.246)[side]
         Tmag=Ball((1.616,5.151)[side])+f0*ti*ti*ti+f1*ti
         Ttheta=Ball((5.460,2.722)[side])+.00281*ti
-        reg=source+mass[1]*Tmag+speed*Ttheta
+        reg=source+mass[1]*Tmag+speed*Ttheta+mass[0]*radialPrimitive
         dm=total((mass[1]*width).at(ids))
         regular=total((reg*width).at(ids))
         etaPure=total((ab(etaRow)*ETA*width).at(ids))
@@ -309,15 +313,17 @@ def observe(root,notes):
         value=expo(dm)*old+expo(dm+oldM)*(common+pulse_exit)
         pref=expo(dm)*old+expo(dm+oldM)*(common+pulse_max)
         report=dict(side=side,cells=len(ids),oldR524=old,additionalInitial=initial[side]["additionalInitial"],
-                    completeRegular=regular,pureEta=etaPure,
+                    completeRegular=regular,renormalizedEta=etaPure,
+                    radialPrimitiveMass=total((mass[0]*radialPrimitive*width).at(ids)),
+                    radialPrimitiveSup=high(radialPrimitive.at(ids)),
                     purePulseVariation=xi_abs,purePulseSignedEnd=xi_end,purePulseSignedPrefix=xi_prefix,
                     pulseAbsoluteMass=pulse_mass,pulseAtExit=pulse_exit,
-                    extraMassExponent=dm,bodyErrorAtMiddle=high(value),wholeHalfPrefixError=high(pref),
+                    extraMassExponent=dm,bodyErrorAtMiddle=high(value),wholeHalfPrefixErrorVersusCorrectedTrial=high(pref),
                     deltaInvZ=total((di*width).at(ids)),deltaZ=total((dz*width).at(ids)),
                     deltaKprimeOverZ3=total((dr*width).at(ids)),
                     actualFDeltaIntegral=total((dF*width).at(ids)))
         answers.append(report)
-        print("R607_COMPLETE_BODY_TRANSFER",json.dumps(report),flush=True)
+        print("R607_RENORMALIZED_BODY_TRANSFER",json.dumps(report),flush=True)
     mid_ids=np.flatnonzero((L<=MID)&(R>=MID))
     dl=high((gamma+dC/Cmin+dW/(2*Wmin)).at(mid_ids))
     if dl>=.1:
@@ -326,10 +332,11 @@ def observe(root,notes):
     dq=Ball(2.651251)*dl/(1-Ball(dl))
     mid=Ball(.012990471)+qnew*sum(x["bodyErrorAtMiddle"] for x in answers)+9*dq
     summary=dict(sides=answers,actualMidpoint=MID,middleQ=high(qnew),middleQDifference=high(dq),
-                 trueMiddleDensityVersusA32=high(mid),clockSha256=clock_sha,tapeSha256=TAPE_SHA,
-                 scope="complete same-direction material body comparison; labels/gauge and the full finite row remain separate")
-    (root/"full-body"/"report.json").write_text(json.dumps(summary,indent=2)+"\n")
-    print("R607_TRUE_MIDDLE_BODY",json.dumps(summary),flush=True)
+                 trueMiddleDensityVersusA32=high(mid),originalClockSha256=CLOCK_SHA,
+                 newThirdSlotsSha256=clock_sha,tapeSha256=TAPE_SHA,
+                 scope="complete material comparison against old trial plus signed radial primitive; the two primitives cancel at the common midpoint; true labels/gauge and full finite matching remain")
+    (root/"renormalized-body"/"report.json").write_text(json.dumps(summary,indent=2)+"\n")
+    print("R607_RENORMALIZED_TRUE_MIDDLE",json.dumps(summary),flush=True)
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
