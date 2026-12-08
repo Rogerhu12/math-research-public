@@ -52,8 +52,6 @@ B另给严格reach.89/D<8.856新初球，并推进整Green全局价；[原面板
 
 [此前大折的8个世界球排任厚闭补](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md) 87d9ee00；[紧支波实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)降至1.25e−10；[同度量Cantor多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)尚无已证连续路。
 
-## D cap：原最大球实体有真实短外法管，正价保硬双偏置
+## D cap：四个真实足排除最大星体双偏置，改接两盘全自由环
 
-鞍片与静接收器的真全μ双号球2863edd5，旧长口已退。两初径障4.055/3.666见b6607c2a；旧340心实体reach仅.126595。O₂=(.08,−1.965,.525)对无限鞍全μ支撑>.491，全部硬内心、首整隔盘及91替换心的实胶囊de7ae104已严过。
-初最大可见实体的完整空间包络47939846357，细档16114161956/11246501B/SHA256 `0e9480214892989b738f8a4d0f19c916fedae97d2fca1a5a962fe6ae5d64d747`。1297196个真safe点中两点相距3.84，其两个整.49球证明 **D₀恰4.82、所需r=.482**，68dbcfbf/875e863b。
-整材料边和球弧锥使6个八分体全过。原初Ω+.49B已由真实圆角和整宽球弧的同时活动足严排，47952578500/03db30bb，外法管严格小于.470。新体(Ω+.972B)⊖.482B保原硬面、隔板和初径。开体等价3110645d与左极限0bd80368推出七个外层八分体全达标。剩余域中9010条真实翼段（311e7e77）和整段宽鞍角/圆角双接缝（beabd751）将外层包缩至54660个边长.0015盒。正以同一整球的两组真实覆盖直接检验开体。双偏置已有全运动弱管.018及独立初体.0415，d33d7cbe；新目标管与整共同g仍欠。4d9fade7锁定连续精确硬标身份。
+鞍片/静接收器原硬带保同g，整μ球距2863edd5、宏>.3×4.82、两初距4.055/3.666。Ω实际直径证68dbcfbf，旧340心实体管.126595，Ω+.49B已03db30bb证管<.470。对初径恰4.82的进一步closing (Ω+.972B)⊖.482B，beabd751付整区间宽鞍角/静圆角双接触。**e92f991d/6a5a7bb3严格证同一closing边界reach<.476**：两真内足强制x∈C，另两真外球排覆x的.476内球。47967645952/J147145375109，art16126217213 SHA f2b568f91e52e7b0169af00a67534cd89cf48526fecb73694e0f6094ec9f945a。自由翼足不是原硬带必有，停止该Ω。新输入保初末主标P,Q，以缩短的椭圆材料鞍盘和Q处独立小球盘取代原硬平座/圆角/球弧及第二隔板；整补环含初态的真实三Gram、初路和全时管重新计。4d9fade7仍只固定连续硬盘标识。
