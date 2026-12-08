@@ -193,3 +193,83 @@ The protected route run48024980149/job147335269237/source1e5302202e8eb6fe5f773ee
 Full two-cap shortest-path graphs at48angles/186radial/16-directions and72angles/278radial/32-directions consistently separate the two marked triangles: fine B-pair squared distance ratio+2.12220314%,A-pair−2.08175066%,versus largest pole-pair+.13274262%. These finite path graphs have not supplied a continuous two-sided distance enclosure. Nine-phase42×30 boundary-energy tests and independent91×64 selected phases give shoulder areas40.5367245281243→40.5050959225127 (relative .000780245714960). The fine variational candidate has phase/source energy lower ratio1.000746015405 and exact-I0 epsilon floor .00074573713554,with actual finite trial functions but still sampled triangle integrals; unknown-common-g uses R1417's weaker formula. Own matrix bracket1.01521 is not an enclosure error for the true coefficients. All finite graphs and energy tests refer to this protected native word only.
 
 The corrected route job147335269417 rebuilt exactly the previously accepted three-repair native parent,then exited1 at2026-12-08T09:06:58.901107Z before the first material-chart update. Stdout3963B/SHA256 e96d66c6571c2f3e60a8c41d16b338e7258697f2aeb75f4f75eded56dca84a47. Released chart columns interleaved high new c0 IDs before low original c1 IDs,while the old lower-triangle normal-matrix assembly assumed increasing IDs. This caused the nonpositive band pivot. The pure source now sorts derivative columns by their actual global ID before assembling the same J-transpose-J; objective,word,parameters and all original14-step/17phase/graph/energy budgets remain unchanged. Root independently checked a nonzero140-control released chart at120 points: analytic directional Gram-Jacobian squared309998.2189902012 versus centered position difference309998.2189923084,relative6.80e−12. A new frozen-source job resumes the full unreturned corrected budget; the zero-update failure is not relabeled complete. No protected or Gauss complete budget is repeated.
+
+## Corrected full released-material-chart return, 2026-12-08 09:22 UTC
+
+Source04bde172e341dc94c32e7e963a7e41769f610d45,run48027270241/job147342980838 naturally returned all6 original cold stages and the unchanged complete corrected budget at09:22:23.637681 UTC,exit0. Its24768-byte scientific stdout has SHA2568581a567c4a1f381a26aafd80f1ca1efecbebc94aa0fb5fef2d21d76b8169675. The selected15304-byte original word retains SHA256660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18. No generated numerical state is committed. The actual09:14:04 partial clone/pull read04bde172e341dc94c32e7e963a7e41769f610d45,return0/immediate three-rule diff0 and the unchanged root/topic/definition blobs; native122-entry census gives199985140 bytes, exactly the current ledger.
+
+The repaired true body has frozen sampled D0=4.920912969638418,baseline Gram.10668735736883533,C=2.0114487694240424,CD0=9.898164337222006,marked quotient.20231888722700034D0. All140 variables ran14/14 accepted steps with9 training phases,N33,Q22,K7,J3,M2 and released endpoint interior labels. The independent17-phase true metric has max Gram.09275963190604006 at u=.3125,s=1.4599582279476389,p=.74176493209759,RMS.040403612393554694. Minimum sampled map determinant.9808459628741913; full basis bounds ux=.0989399693604164,vy=.10487784370118901 give det≥.8065587975807768. Pin error1.21e−20. The same sampled physical geometry has CD0=9.887629732211112,support.5852227609831782,min shoulder area squared1.2646776882076933 and unchanged terminal marks. These facts do not close the continuous tube, actual diameter or isometry requirements.
+
+| Phase | Independent Gram maximum |
+|---:|---:|
+| 0 | 1.7501451218011619e-15 |
+| 0.0625 | 0.041304127567699474 |
+| 0.125 | 0.06641280205154533 |
+| 0.1875 | 0.08190257082482359 |
+| 0.25 | 0.09083146164386895 |
+| 0.3125 | 0.09275963190604006 |
+| 0.375 | 0.08800568787124727 |
+| 0.4375 | 0.07971289243319382 |
+| 0.5 | 0.07827733899323538 |
+| 0.5625 | 0.07879002357026965 |
+| 0.625 | 0.07908145970391432 |
+| 0.6875 | 0.07949675316627815 |
+| 0.75 | 0.07901270291943428 |
+| 0.8125 | 0.07592947436500985 |
+| 0.875 | 0.07414247333321043 |
+| 0.9375 | 0.0706277945458558 |
+| 1 | 0.06817277910544145 |
+
+Both full-cap mark graphs returned: coarseQ48/radial208/16 directions and fineQ72/radial291/32 directions. A-triangle squared-distance differences are−.0101380851307088/−.0117522755301378; B-triangle +.0099359495233244/+.0116403808843299. The fine pole-to-pole difference is−.004069215925823, largest fine north/mark+.0018879050536773. Mirror-path diagnostics remain +.00436303555 at the largest signed fine cost, and do not constrain a freely moved mirror arc. These are finite weighted-graph distances, not certified intrinsic distances.
+
+The original9-phase42×30/450-CG and selected91×64/820-CG boundary-energy budgets all returned. Fine own-form bracket≈1.01521; finite trial fields are valid variational fields, but their sampled triangle Hodge coefficients still need true integral/rounding enclosures before any numerical exclusion theorem.
+
+| Fine phase | Area | Relative area discrepancy | Candidate forward energy ratio | Candidate I0 Dirichlet floor |
+|---:|---:|---:|---:|---:|
+| 0 | 40.34608139533953 | 0 | 0.9998454796277896 | 0 |
+| 0.875 | 40.26214949398449 | 0.0020802987168101472 | 1.001006883726592 | 0.0010063768194292723 |
+| 1 | 40.25081212061786 | 0.002361301802476401 | 1.0010405428191345 | 0.0010400014547479752 |
+
+The coarse9-phase largest candidate area discrepancy is.0023620508068849 and energy ratio1.0002483372282622. The actual fine end area is40.25081212061786 versus40.34608139533953 initially; the fine terminal candidate ratio1.0010405428191345 includes all9 frozen full-boundary traces. A fixed-image material map cannot simply erase these invariant deficits. This unchanged corrected budget is complete; its failed first attempt is retained above as an assembly error, not a metric obstruction. Actual new physical shape controls continue from separately identified parents.
+
+## Original whole mother budgets all returned, 2026-12-08 09:08 UTC
+
+Original source7ab50a79cb6430e993a91325c08ccee99f7044ee,run48007658815/job147277652605 naturally completed09:08:27 UTC. All6 original cold stages and all3 requested scientific stages returned exit0. No original budget was cancelled or replaced by its later coherent-position successor. The frozen call chain is B.seed→L.run/R.advance for mother refinement, B.seed→M.run/R.advance for the product, and B.seed→M.run→R.advance(...,3).ref→prepare96/64→fit for the film. B.seed compiles the old c3_harmonic_437_case.surface with independent ss/sq/qq slots; it does not use later c3_coherent_hermite_world.make or its true material clock. Thus the following retain every original failure without conferring finite C²-position validity on that old input.
+
+| Stage | Natural end UTC | stdout bytes | SHA256 |
+|---|---|---:|---|
+| actual_mother_refine | 2026-12-08T09:05:12.059569+00:00 | 23026 | 8fe3ef67d90beda6fd50b099ca5507ca4241f9a7b165b782e9771bdf3244d2f0 |
+| actual_mother_product | 2026-12-08T09:07:02.065411+00:00 | 24053 | 75f518f76e4e5c87ea4d373ec948d9a45b293f60007ce3fe4697e34fb4221dbd |
+| actual_three_round_film | 2026-12-08T09:08:27.069462+00:00 | 14947 | 5d4226da7cf3a7871153c806ac1c5abb92fb80cec1d689000e04676545f3fa96 |
+
+The3-round mother refinement accepted all3 tested rounds. On72×64 it changes cost.32097203424→.29866158255,Gauss residual peak2.367251411→2.246343026,RMS.5597057781→.540125614,formal rim.026134797→.023762850,formal CD9.98464528→9.992764731,formal sampled D4.94025845845,mark.202584302735D. Several larger fine proposals exceededCD10 and were rejected; their best decreasing cost is not substituted for the retained constrained result. The two full8-step time fits each accepted all8 steps, with independent9-phase64×64 Gauss maxima1.6079139726 initially and1.6053193379 after refinement. Final time-fit maximum formal C3.106552967 at u=.875 and rim mode.06841528129 at1; the last Gauss residual is1.3565703671. These are explicit failures.
+
+The4-round product budget accepted3 and rejected its fourth after all4 requested trust trials. Retained72×64 formal C2.011281371887,D4.954597994715,CD9.96509065196,support.72379692055,material.20199798575D,cost.20808257264,Gauss peak1.5251449205,RMS.4515746970,rim.01491137227. At the final attempted round every coarse candidate already exceededCD10 (10.45073,12.11994,12.92836,13.69344), so no fine candidate was silently substituted.
+
+The3-round-film stage returned all21 original96×64 cases. The width is.23,all use the same mother reference D0=4.940258458446701,full6210-point material diagnostics and100 minimax iterations. A null blend denotes the separately fitted time correction, not a missing row.
+
+| Phase | Blend | Gram | CD0 | Sample support | Reported material fraction |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 | 9.96691287944232 | 0.6890421021711487 | 1.946216683355647e-17 |
+| 0.25 | 0 | 0.2824404862096215 | 9.965513643003543 | 0.6884963078754227 | 0.077098385546958 |
+| 0.25 | -0.025 | 0.2944165661644863 | 10.23904486367178 | 0.6796211950150842 | 0.07813036002967866 |
+| 0.25 | 0.025 | 0.2712016648477376 | 9.894911981133722 | 0.6950594497932103 | 0.07421880426169508 |
+| 0.25 | 0.08 | 0.24877588063162648 | 10.042534169653146 | 0.6958019103813279 | 0.06706789655107938 |
+| 0.25 | fitted | 0.6189543183859572 | 18.793715539679894 | 0.6464172398128611 | 0.03198950901061425 |
+| 0.5 | 0 | 0.35818751281565964 | 9.940914302559746 | 0.6886673325891081 | 0.12872059399631938 |
+| 0.5 | -0.025 | 0.3725939253826762 | 10.236743890416971 | 0.6685963176474281 | 0.1347112101079861 |
+| 0.5 | 0.025 | 0.344066561621168 | 9.865252300146942 | 0.6997233755092342 | 0.12775575586855023 |
+| 0.5 | 0.08 | 0.31394570070209166 | 10.43435534972306 | 0.7124951197247308 | 0.1255283332482901 |
+| 0.5 | fitted | 1.0905201121759138 | 49.07825313654482 | 0.7510118211419843 | 0.06046394277927791 |
+| 0.75 | 0 | 0.44420340611096687 | 9.980042702238787 | 0.6894811176961048 | 0.18469489217554752 |
+| 0.75 | -0.025 | 0.4612201239841507 | 10.11005210575685 | 0.6683746083317956 | 0.17221238154225424 |
+| 0.75 | 0.025 | 0.42734679169465695 | 10.431241937916537 | 0.6917539682094441 | 0.17220575421883258 |
+| 0.75 | 0.08 | 0.3911894403287317 | 12.173770933194856 | 0.6508272420614287 | 0.17219846418405915 |
+| 0.75 | fitted | 1.492568982113475 | 66.85518299704579 | 0.9603215743424929 | 0.08751410071854032 |
+| 1 | 0 | 0.5075267343813364 | 9.931781936032456 | 0.6896250853417392 | 0.2017263529013755 |
+| 1 | -0.025 | 0.5187301091769162 | 10.064699562992173 | 0.6661646162831264 | 0.2017303798550161 |
+| 1 | 0.025 | 0.4963648353582035 | 10.773820708478421 | 0.6773220752512065 | 0.20172232595272854 |
+| 1 | 0.08 | 0.47536923332284464 | 12.877073776687642 | 0.6168601878889103 | 0.20171346668328433 |
+| 1 | fitted | 1.704968756301976 | 66.52887033829842 | 1.025592839360208 | 0.09820623957538217 |
+
+All21 cases retain the original raw north-position gaps:0 at0,.19500947264 at.25,.31615764813 at.5,.33259725694 at.75,.27035711752 at1. The unblended end has material.20172635290D0 and formalCD9.931781936, but Gram.50752673438; fitted time fields worsen its Gram to1.7049687563 andCD66.528870338. Distinct old jets or sampled marks cannot supply the missing coherent C² isometric movie. Together with macro_three,positive_disk,polar_world, this completes every original scientific budget in run48007658815. The actual coherent-body, whole-time and whole-metric successors remain active research.
