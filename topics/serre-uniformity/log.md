@@ -175,3 +175,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五域真实三线χ给全N大小筛：d11的B−n³负二次符号必有奇次素因子q满足16q≥N²或(q≡1mod3且k惰)，故B=n³±s²的负符号全排，无support限制。四SS域B=n³±s³、6d|n、(n,s)=1、所有q|s≡2mod3且16q<N²时必(3d/s)=+；明确ℓ=(d+1)/4的±ℓ³族在任大roughness仍排。B199,d163指定norm1单位独立核排；Cl(W)/2前条已付不重计。
 核验：14853完整源root/height独审；root重算B199 norm27、三根及三个平方剩余；负prime唯一线性且奇valuation、两3位与两d位乘号、全N trace在q|N及q2例外逐项核。
 实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes.md完整证明及五表同步。
+对忠实不可约p′残余V及已保H¹的正常X₀⊃F=Q(V)，加入任意多个正常L^ab仍保全部H¹，当且仅当没有单个L含F；允许各L合成含F及p歧。双交换子逐底保非零、紧致性付无限合域；绝对不可约独立类联合像V^s，含全p∞tors时全部p^a类与primitive点的完整联合次数亦保。已接回真实原p>37及CM目标，含F时仅声明杀残余类，不误称全高阶。
+核验：6937完整源root/height独立逐行核；非平normal subgroup零不动点、p′半单(t−1)²不消u、双comm保旧域，H¹ exact sequence未假残余提升满射。
+实际pull回执：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。

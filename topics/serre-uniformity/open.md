@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes**（已证明）：[完整证明](results/R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes.md)。对忠实不可约p′残余V及已保H¹的正常X₀⊃F=Q(V)，加入任意多个正常L^ab仍保全部H¹，当且仅当没有单个L含F；允许各L合成含F及p歧。双交换子逐底保非零、紧致性付无限合域；绝对不可约独立类联合像V^s，含全p∞tors时全部p^a类与primitive点的完整联合次数亦保。已接回真实原p>37及CM目标，含F时仅声明杀残余类，不误称全高阶。
+
 **R2119-smooth-cube-differences-excluded-by-the-actual-three-line-character**（已证明）：[完整证明](results/R2119-smooth-cube-differences-excluded-by-the-actual-three-line-character.md)。五域真实三线χ给全N大小筛：d11的B−n³负二次符号必有奇次素因子q满足16q≥N²或(q≡1mod3且k惰)，故B=n³±s²的负符号全排，无support限制。四SS域B=n³±s³、6d|n、(n,s)=1、所有q|s≡2mod3且16q<N²时必(3d/s)=+；明确ℓ=(d+1)/4的±ℓ³族在任大roughness仍排。B199,d163指定norm1单位独立核排；Cl(W)/2前条已付不重计。
 
 **R2119-the-ramified-character-of-the-actual-three-lines-in-the-five-fields**（已证明）：[完整证明](results/R2119-the-ramified-character-of-the-actual-three-lines-in-the-five-fields.md)。五域真实非cube B的原E[3] S4两block字符在W=Q∛B的exact conductor：d11为degree2 d位，四SS为两3位及两d位，同一d0须满足全部norm1单位符号及[𝔡0]=[𝔱2] in Cl(W)/2；d11两d类皆0 mod2并排n³+1六个mod11类。原V4在固定CM三线场复合H给普通Cl(H)不可约C3商，d11更有Wk普通负类；所有负prime满足16q≥N²（用已证全N同余，含q|N例外），得实际rad₃B界，不把CM自己的3图像当原S4或重述旧cycle分类。

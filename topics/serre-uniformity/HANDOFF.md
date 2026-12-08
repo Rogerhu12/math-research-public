@@ -22,3 +22,16 @@ root串行正式results与五表，所有代理HOLD main、只冻不可变proof�
 
 
 本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：normalbase
+
+**R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes**（已证明）：[完整证明](results/R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes.md)。对忠实不可约p′残余V及已保H¹的正常X₀⊃F=Q(V)，加入任意多个正常L^ab仍保全部H¹，当且仅当没有单个L含F；允许各L合成含F及p歧。双交换子逐底保非零、紧致性付无限合域；绝对不可约独立类联合像V^s，含全p∞tors时全部p^a类与primitive点的完整联合次数亦保。已接回真实原p>37及CM目标，含F时仅声明杀残余类，不误称全高阶。
+
+核验：6937完整源root/height独立逐行核；非平normal subgroup零不动点、p′半单(t−1)²不消u、双comm保旧域，H¹ exact sequence未假残余提升满射。
+
+
+smoothcube 已39cfd4c0e908ea8a307ec7f9310729da64473170推并核blob5f917f9d80678c50f8082b4186faa60c39bd6874；本次仅将该文lemma below纠正为above，数学未变。normalbase完整源及formal一同入库。height/global正独审全integral所有字符一次orthogonality加强，当前尚未发布，不将其临时推导作已完成。
+
+
+本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
