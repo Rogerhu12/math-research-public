@@ -1,0 +1,100 @@
+name: Assemble new signed residual centers at the explicit rotation lock
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r607-signed-residual-rhs.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NOTES: topics/visible-flex-exact-nearby/notes
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r607_signed_residual_rhs.py
+      - name: Actual pull and current rules
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile "$NOTES/r508_physical_material_integral/r607_signed_residual_rhs.py"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48013300790
+          artifact-ids: '16145912776'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs-inputs/joined
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48018531793
+          artifact-ids: '16149849698'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs-inputs/trace
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48033266594
+          artifact-ids: '16158487197'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs-inputs/low
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48026691636
+          artifact-ids: '16152222557'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs-inputs/high
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48032898811
+          artifact-ids: '16155042101'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs-inputs/control
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48047756584
+          artifact-ids: '16162275733'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs-inputs/quadratic
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48025282499
+          pattern: source-response-interiors-*-48025282499
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs-inputs/interiors
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48045497802
+          pattern: signed-quadratic-*-48045497802
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs-inputs/qparts
+      - name: Assemble previously computed signed terms and preserve every uncertainty
+        run: |
+          set -euo pipefail
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          python "$NOTES/r508_physical_material_integral/r607_signed_residual_rhs.py" "$RUNNER_TEMP/rhs-inputs" "$RUNNER_TEMP/signed-residual"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r607-signed-five-control-residual-${{ github.run_id }}
+          path: ${{ runner.temp }}/signed-residual/
+          retention-days: 3
+          if-no-files-found: error
+          compression-level: 6
