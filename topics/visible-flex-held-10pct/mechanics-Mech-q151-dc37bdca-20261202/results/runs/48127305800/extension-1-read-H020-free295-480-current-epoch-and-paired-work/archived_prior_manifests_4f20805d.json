@@ -1,0 +1,8 @@
+{
+  "source_commit": "17c861278f325d5744efee7b1d6463761b68eaec",
+  "retained_current_manifest": "results/runs/48127305800/extension-1-read-H020-free295-480-current-epoch-and-paired-work/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2575,
+  "tracked_directory_before_bytes": 199742766,
+  "registry_sha256": "219a159f4cc56529054ba58e06451cf0986823e5b449b2b987c7cce57c58cf8f"
+}
