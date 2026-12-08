@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1317（典范普通 Frobenius 与原留数的权十四形式）**。由真实普通 Frobenius 恢复惰素处原第三位，并用 Cartier 送入固定水平权十四空间。仍须读取指定原 CM 点的二阶系数。[完整证明](results/R1317-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)。
+
 - **R1316（原普通 Heegner 比与固定 Serre–Tate 矩）**。同一固定高秩曲线的原 Heegner 比在全部充分大普通素数处定义，并把通常主部无限接到原一阶导数及固定矩的整除条件；包含异常普通素数。跨素数非零仍待证明。[完整证明](results/R1316-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md)。
 
 - **R1314（单个 Hecke 本征线上的两个 CM 周期）**。完整旧水平 Hecke 作用选出原半斜率本征线。正整数权的两个球周期在同一非零比例下返回原导数。单根权切向的非零与横向素数仍待证明。[完整证明](results/R1314-the-original-half-slope-tangent-on-one-hecke-eigenline-and-its-two-toric-characters.md)。

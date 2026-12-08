@@ -15,3 +15,9 @@
 同一固定高秩曲线的原 Heegner 比在全部充分大普通素数处定义，并把通常主部无限接到原一阶导数及固定矩的整除条件；包含异常普通素数。跨素数非零仍待证明。[完整证明](results/R1316-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md)。
 
 实际同步：2026-12-08 01:43:44 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bd26d098d85bc1a0bfd5eebfbcdd3f47757d751a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1317：典范普通 Frobenius 与原留数的权十四形式
+
+由真实普通 Frobenius 恢复惰素处原第三位，并用 Cartier 送入固定水平权十四空间。仍须读取指定原 CM 点的二阶系数。[完整证明](results/R1317-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)。
+
+实际同步：2026-12-08 01:43:48 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4381f9266a46d4dffb453d69f0b9ed4c189287b0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
