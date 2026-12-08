@@ -1,47 +1,27 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成。** 仍需一条固定秩至少二的有理椭圆曲线，在无穷多个不同素数处有整个通常 Sha 主部有限。
+**主目标未完成。** 仍须一条固定秩至少二的有理椭圆曲线，在无穷多个不同素数处有整个通常 $\Sha[p^\infty]$ 有限。有限素数、邻秩一、秩零参考与等价判据均不算完成。
 
-此前完整交接与每次实际拉取回执逐字保存在 [2026-12-08-handoff-before-R1433-even-reference-39dd3add9c90.md](notes/2026-12-08-handoff-before-R1433-even-reference-39dd3add9c90.md)；沿其归档链读取更早记录。并读 [open](open.md)、[GAPS](GAPS.md) 与 [结果索引](results.md)。
+此前完整交接和逐次实际拉取回执逐字保存在 [截至 R1434 的交接](notes/2026-12-08-handoff-through-r1434-d9b8d2e9a681.md)，沿该页归档链读更早内容；并读 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。$D:y^2=x^3-648$ 在 $5,7,11,13$、$D':y^2=x^3-200$ 在 $7,11,13$ 处整个通常主部有限，尚无无穷素数结论。
 
-固定曲线 D:y²=x³−648 的整个通常 Sha 在 5、7、11、13 的主部已证有限，D′:y²=x³−200 的 7、11、13 主部亦已证有限。最新已证构造与尚缺的横向非零命题见上述完整交接归档、open、GAPS 和下列本次登记；有限素数及等价判据均未达完成标准。
+## 当前已证输入
 
-终端中断时按根规矩保存小文本完整源稿；可用时使用原生部分克隆与正常推送。此前各次恢复、当前工作树和实际同步回执均保存在上述交接归档，后续拉取逐次记在下方。
+R1432把同一 $E_{225}$ 原导数搬到 Hamilton 模型并完成 signed 单位比较；四轴的非对角旧角色仍为三进导子 $\delta^6$、阶被 $9$ 整除，不能用有理 sextic 秩一线替代。
 
-## 本次继续登记
+[R1433 全文](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md) 已含完整奇邻、六期原始 Mellin 表、共同 ray、严格秩零二层中心、全惯素 Brandt 邻点计数，以及非交换双轴的全部补证。最近两个正式补证经 Actions 48138729125/job147734190800 逐一正常推送，第一条提交 52cd0fe796b2dc989ca188fded05324c24ad8a81，第二条最终提交 254bd68976ba06f3385ade3defafd5d5353d288a；三次非快进均立即实际 rebase、检查 README、写新回执后重推成功。原稿都经根全文核读。此正式文件已约 96KB，继续补证须另开同结果的补卷，不能越过 100KB。
 
-实际同步：2026-12-08 18:44:08 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **39dd3add9c90584312b3167ac4b0335f99449f65**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+非交换比较必须保留 $F_G=X^{p/(p+1)}\iota B_{G,2}$，故 $F_G'(0)=pB_{G,2}(0)/(p+1)-B_{G,2}'(0)$。完整恒等式为 $F_H=WF_G+(U+W)B_G/4$；两个真实选择中至少一个 $U(0)+W(0)\ne0$。好素 principal-idele 相位抵消，尚未计算出右侧原首导的非零值。旧无半对数相位的草稿未发表。
 
-实际同步：2026-12-08 18:44:22 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **296b50caa89c9019ee1892342dc81396011824df**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+[R1434 全文](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md) 已在 d9b8d2e9a6818b1b791b5a3413a720553283d7f7 正常推送（Actions 48139390619/job147736615237）。对固定任意阈值，三个实际旧向量在相对密度一的惯素上有任意多个物理单位 Fourier 项，且有任意高阶角色；证明含固定增水平 Brandt、私有素理想 Kummer 独立性、有限值表递推与完整 global label。第三向量的整个 principal signed 级数恒零，是此强输入仍不够原首导的实际反例。
 
-## 当前完整输入与未闭合处
+严格数学程序均只在 Actions 执行。E5/E18000 的解析秩一证书为 48128994894/job147699712185；E50000 的 exact modular symbol=1 与严格中央值区间为 48132369129/job147711658781。程序、全部归一与完整数学输出已核。
 
-R1433完整奇邻非零证明、六期真实旧表、双模型共同ray和E50000秩零参考补证已分别正常推送，最终补证提交为8a4abe7c478acba928e3b0d39625454870d2173e；全部正文保存在 [R1433](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。E5/E18000的严格秩一证书为Actions48128994894/job147699712185；E50000的exact modular symbol=1与中央值区间见Actions48132369129/job147711658781。根已核程序、完整数学输出和全部原始归一。
+## 当前研究方向与同步
 
-新的 [全惯素邻点计数](notes/2026-12-08-a-positive-proportion-of-the-second-hamilton-sphere-and-the-closure-of-the-neighbour-tests.md) 已保存于c9c0b73d57d34a0826987237dfc9f6750473e585。它给每个充分大惯素的正比例首邻与深二层同一非零值；同一实际表示中的分布 $\mu_5-\mu_3$ 说明单靠这些传回核及整个principal支不够，真实首边质量仍保留为额外输入。原固定秩二曲线的整个通常主部在无穷素数有限，尚未证明。
+继续处理原零角投影在所有深度的精确消零约束、所有好素的 spherical 条件、两不同 quaternion 模型的联合表，以及不同 weight-one 自扭字段的原切线。原 $f_0$ 在第一奇球为零，实际首导使用第二球及更深层的全部 tame 与 wild 标签；完成只需任意有限估值，不能无故加严成首位单位。新的联合等分布与 quartic 输入尚在独立全文核查，未作为已证原非零结论登记。
 
-18:31–18:37 UTC原生终端中断时仅保存独立小文本并触发数学Actions；恢复后已真实pull并补R1433全部正式页。18:50起终端又反复重连/离线，现以已读小文本接口更新frontier，继续推导；本节API保存不冒充git pull。最近一次已成功原生pull及README读差的提交仍是上面的296b50caa89c9019ee1892342dc81396011824df。当前新非交换双轴稿正在保留 $X^{p/(p+1)}$ 的真实even半对数倒数因子后继续审读，旧无该因子的草稿未发表。
+最新成功实际拉取：2026-12-08 19:13:18 UTC，Actions run 48139390619 的部分克隆实际执行 git pull --rebase origin main，已读提交 **2f64f21cf1116885c2297dd7958515cbb02df2dd**；相对前次已读提交，根 README 与本课题 README diff 均为空。根已回读完整 job 日志。该回执和此前每次 pull 的提交已在上述归档中逐条保存。
 
-### R1433补证：全惯素的真实邻点正比例计数与同一表示中的闭包阻碍
+原生终端最近成功 pull 为 18:44:22 UTC、296b50caa89c9019ee1892342dc81396011824df；18:50 后反复离线，19:05 与 19:15 前后的重试仍报连接 502。当前用允许的小文本接口保存完整源稿及状态，并用既有 Git 工作流实际部分克隆、pull 和正常 push；API GET/保存不冒充 pull。原生 clone 路径为 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717，恢复后先实际 pull 并只读 README 差异。每小时实际 pull 的下一截止为 20:13:18 UTC；若仍离线，登记脚本已有 sync_only 请求模式可继续真实同步。
 
-对每个充分大的惯素，以固定全旧水平的 Brandt–Ramanujan 计数得到正比例的真首邻及二层相同秩零单位值。实际同一表示的 μ5−μ3 保留整个奇矩并消灭全部同旧首邻传回核；真实首边单位质量将它与 μ1 区分。已逐字核全稿和 Voight、Deligne 原始定理，尚未由这些数据推出原零角首导非零。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。
-
-实际同步：2026-12-08 19:09:51 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9191855646c0c0a5805276642ca80afc554efb6b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
-
-### R1433补证：非交换双轴的完整二层周期与同一秩零因子比较
-
-在同一正密度 ray 构造非交换 Gaussian/Hamilton 两轴、真实非零奇邻及非零二层中心；两参考共同含 E28125。完整局部投影给 FG=X^{p/(p+1)}ιBG2=−BG/4+d*BG*，FH=BH/4+e*BH*，从而 FH=WFG+(U+W)BG/4。保留半对数倒数相位、W′和非零质量，证明同一素数两种真选择至少一种 U(0)+W(0)≠0；好素 principal-idele 因子相消，不会凭空给原首导的非零值。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。
-
-实际同步：2026-12-08 19:09:54 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **52cd0fe796b2dc989ca188fded05324c24ad8a81**；相对前次已读提交，根 README 与本课题 README diff 均为空。
-
-实际同步：2026-12-08 19:09:57 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b8147762efe699c6a900bd199e8f217039e939b7**；相对前次已读提交，根 README 与本课题 README diff 均为空。
-
-实际同步：2026-12-08 19:10:01 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **39c2ee1af168974ce254b6fdcad64ec8bf002206**；相对前次已读提交，根 README 与本课题 README diff 均为空。
-
-实际同步：2026-12-08 19:10:04 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **991b89c7b20d397360203d5a97217e204bdd922d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
-
-### R1434：真实Hamilton首层周期的单位傅里叶支撑在惯素中依密度趋无穷
-
-对固定任意阈值 d，在惯素中相对密度一的集合上，f3、f1 与 f1−f5+f3 各真实首层完整表均有多于 d 个物理 p-unit 傅里叶系数，并有阶不除任给固定数的单位角色。证明用同一表示的真实旋转单位差、固定增水平 Brandt 计数、私有素理想上的独立 Kummer 条件和有限值表的可逆递推；f3 的系数已付清整个 old 字符，是真 primitive 中央周期。第三个向量的整个 principal 级数恒零，故此结论明确不能替代原零角首导的无穷非零。[完整证明](results/R1434-density-one-unbounded-unit-fourier-support-on-the-physical-hamilton-sphere.md)。
-
-实际同步：2026-12-08 19:13:18 UTC，Actions run 48139390619 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2f64f21cf1116885c2297dd7958515cbb02df2dd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+私有仓库 QUEUE 的本课题状态已是本会话“进行中”，未改为完成。只由根改共享文档；子代理仅在给定唯一窗口保存独立完整源稿。
