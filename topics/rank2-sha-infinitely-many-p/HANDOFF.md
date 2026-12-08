@@ -15,3 +15,5 @@
 用norm5正型二轴变换比较D×E81与D′×E5625，逐一证明2、3、5三处完整投影非零及相对常数−1/√3；真实逆五进三次角与非零rankzero参考保留。经物理双角投影得到完整27旧点trace和另一轴恒零关系，所有odd–odd项仍在；这些恒等式尚未给出无穷素数原首位不同时为零。[完整证明](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)。
 
 实际同步：2026-12-08 11:17:27 UTC，Actions run 48048243258 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4a9bb1999153bbf6e7abe358feb034af9fd165dc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际原生同步：2026-12-08T11:22:35.459737+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **9364d249d4a2b2bcc6e11ea5e4f9548c08fa8f93**，两 README diff 均为空。
