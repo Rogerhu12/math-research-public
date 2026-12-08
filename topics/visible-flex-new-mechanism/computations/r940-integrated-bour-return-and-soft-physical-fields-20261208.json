@@ -1,5 +1,5 @@
 {
-  "entry": "extended_positive.py",
+  "entry": "physical_anchor_test.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -29,14 +29,30 @@
       "scripts/r940_contract_the_true_initial_diameter_of_the_equal_area_bour_family_by_an_area_projected_world_shape_program.py",
       "395ba7b933b5ced448a99153ddf119df43973686"
     ],
-    "extended_positive.py": [
-      "scripts/r940_continue_the_complete_equal_area_bour_tori_to_a_new_initial_positive_pitch_with_competing_physical_radius_and_angular_profiles.py",
-      "81ff04e78892f250ab1ee798219facdf199699c4"
+    "harm_world.py": [
+      "scripts/r940_compute_the_actual_two_periods_complete_hard_ring_and_registered_area_responses_of_a_whole_moving_bour_torus.py",
+      "7d0da55fbb0e8192d518c8f5d21d82bd608c5496"
+    ],
+    "period_base.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_the_intrinsic_periods_and_normalize_the_area_of_the_five_step_torus_before_relabeling_it.py",
+      "6b5d1b4d449457627d716e263481f4d1e70d049f"
+    ],
+    "exact_periods.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py",
+      "c85c36c1b33ce55ed4f0dfbd057e8038dc562fe5"
+    ],
+    "anchored.py": [
+      "scripts/r940_differentiate_the_unsmoothed_pushforward_metric_of_an_anchored_harmonic_torus_at_actual_inverse_material_points.py",
+      "e583529b4da6ab11da3d7a52cc286d4a3e7dbb24"
+    ],
+    "physical_anchor_test.py": [
+      "scripts/r940_price_pointwise_registered_area_and_the_actual_full_metric_on_the_equal_area_bour_shapes_in_one_anchored_torus_chart.py",
+      "400d0eed62ea124f1d03ce40510dc6be5516013b"
     ]
   },
   "previous": [
     16149940350,
     "0d8b06a76cafad703b6629dbba841f5fd268ffe94b348ae1b9d838d0a04f52fd"
   ],
-  "subject": "Choose a new initial positive screw pitch while solving physical total area on the complete extended family; price original joined shapes, new interval midpoints, motion and all three ball signs at its true initial diameter."
+  "subject": "Evaluate unsmoothed densities and the true full metric at inverse points of a single-point-anchored harmonic chart of the actual equal-area Bour surfaces, with full physical derivative and two finite differences on two meshes."
 }
