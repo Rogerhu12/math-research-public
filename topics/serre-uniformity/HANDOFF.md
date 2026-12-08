@@ -17,3 +17,15 @@ root与global全文独审11609字source，另核R2102高二进估值行及R2118�
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 发布前另核main 11b9fc74bfac71dce19d00a2475462fb00f157c3 的根/题README，blob无变。run47995037155 attempt50已确认startup_failure且无job；本提交更新既有notes/operations/terminal-pull-request.json以触发新的只读实际pull。上次完成仍为21:07:58/21:08:07 UTC，未把失败尝试记为完成。
+
+## 本次完成：m1729
+
+**R2119-three-fixed-frobenius-traces-with-arbitrary-eisenstein-cubic-support**（已证明）：[完整证明](results/R2119-three-fixed-frobenius-traces-with-arbitrary-eisenstein-cubic-support.md)。任意原三次支撑U、原分母和全部M=Q√−3实际深度积P_M：V₄=1强共同ν⁶=1，每个真层为某有理sextic CM扭模，立方角色共同才可合为单一整积扭；(V₄/1729)=−1则P_M仅1、47、59、71，非1必唯一系数且深度1。47在原13处有good普通二扭且|a₁₃|=1，59/71在19处分别|a₁₉|=4/2，故同一原曲线所有Cartan域在该probe皆分裂、全部异常s为11(12)。两probe都落0或1728则P_M=1；V₄任大仍许，未付一般G1。
+
+root/global/kummer均全文复审11005字source；root核arbitrary-U角比较及compulsory cubic theorem的准确量词，独立整算q=7,13,19全部t²+3y²=4q与Hasse平方差，只得−47/−71/−59且幂次1。保留同一整数a但允许各m的真实立方角不同，探针可碰真三次惯性；这不是新增原p扫描。
+
+本次实际同步：run48167530304/job147836324451 actual git pull --rebase：公2026-12-08T21:39:36Z已读e5b0d77c9fe1a1407418c7a9af4ea4ca3b9c1d52，私2026-12-08T21:39:42Z已读fb373a6e02e558c16b93773943ca4bfcc5b292c9；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+旧run47995037155第50次启动失败已由既有请求文件触发的新run48167530304完成替代；job147836324451已核实际公/私pull与三README原blob，无规则变化。发布前另核main eef21e73ace0a5bca474b415c57ac89d2a2a9336 根/题README同版本，私QUEUE本会话进行中仍在。

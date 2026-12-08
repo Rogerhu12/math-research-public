@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-three-fixed-frobenius-traces-with-arbitrary-eisenstein-cubic-support**（已证明）：[完整证明](results/R2119-three-fixed-frobenius-traces-with-arbitrary-eisenstein-cubic-support.md)。任意原三次支撑U、原分母和全部M=Q√−3实际深度积P_M：V₄=1强共同ν⁶=1，每个真层为某有理sextic CM扭模，立方角色共同才可合为单一整积扭；(V₄/1729)=−1则P_M仅1、47、59、71，非1必唯一系数且深度1。47在原13处有good普通二扭且|a₁₃|=1，59/71在19处分别|a₁₉|=4/2，故同一原曲线所有Cartan域在该probe皆分裂、全部异常s为11(12)。两probe都落0或1728则P_M=1；V₄任大仍许，未付一般G1。
+
 **R2119-the-exact-sign-of-the-cm-contact-on-the-numerator-ten-branch**（已证明）：[完整证明](results/R2119-the-exact-sign-of-the-cm-contact-on-the-numerator-ten-branch.md)。原0<J<1728、A=10x²、3∤A且p>37、p=13(24)的全部实际p^h层，真实线性Cartan角色在同一CM接触单位v上保留2/5偏移与11/23分歧unit−1：所有非3、p局部乘积精确为χ₋₃(A)=1，故v=γ₃^{±2}而无额外整体负号。于是J=1(3)仅J≡102400000/85337 (p^h)，J=2(3)仅J≡512000/2667 (p^h)；此前四有理值严格减为两值。v₂(A)≥15只是已登记R2102输入；两固定非CM值的超奇异素仍未绝对有界。
 
 **R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs**（已证明）：[完整证明](results/R2119-the-abelian-part-of-all-singular-moduli-and-independent-exceptional-scalar-signs.md)。全奇异模数域H包含任一二次数域任一元素的平方根，且H∩Q^ab=B[4]、µ(H)=µ240；原E每个实际p>37有同一绝对Galois元素z_p在T_p上−I、所有别槽上1且固定M=H Q^ab。故对实际N、t=ω(N)，H(E[N])∩M=H(µ_N)、[H(E[N]):H]=2^t[H(µ_N):H]；任几何target获满N的最小H相对度为2^{t−1}[H(µ_N):H]。固定E在M上的p挠点对H/B/B[4]定义targets分别恰见实际p≠1(8)/p=1(4)/p=5(8)，多二次或M内奇次定义target及M定义同源全torsion绝对有界；同K来源的GH标量角色一致，p=1(4)还跨不同K一致。一般几何扭曲仍可实现单个任大实际p，未闭G1。
