@@ -1,0 +1,18 @@
+{
+  "source": "4772761d9a54b0902ddbf9161d523badfb98ae4d",
+  "base_run": 47939846357,
+  "base_artifact": 16114161956,
+  "r": 0.49,
+  "outside_rolling_upper": 0.47,
+  "azimuth": "phi0-.003",
+  "signed_axis_displacement": -0.62,
+  "meridian_parameter": [
+    1.08,
+    1.09
+  ],
+  "hard_normal_weights": [
+    0.69,
+    0.31
+  ],
+  "witness": "the entire actual fixed inward center at the rounding seam"
+}
