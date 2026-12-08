@@ -28,6 +28,15 @@ class RadialMetric:
         self.count=int(cfg["radial_coefficients"])
         self.knots=np.r_[np.zeros(4),np.linspace(0,1,self.count-2)[1:-1],np.ones(4)]
         if len(self.knots)!=self.count+4:raise ArithmeticError("radial cubic knot dimension")
+        if cfg.get("_retained_radial_snapshot"):
+            with np.load(cfg["_retained_radial_snapshot"]) as parent:
+                knots=np.asarray(parent["radial_log_density_knots"])
+                coefficients=np.asarray(parent["radial_log_density_coefficients"])
+                if not np.array_equal(knots,self.knots) or coefficients.shape!=(self.count,):
+                    raise ArithmeticError("The actual retained radial snapshot uses a different finite space")
+                self.coefficients=coefficients.copy()
+            self.initial_lp_peak=None
+            return
         rr=np.r_[0.,model.radii]
         base,design=self.rows(rr.astype(complex))
         eig=np.linalg.eigvalsh(np.einsum("nic,njc->nij",full["W"][:,1:3],full["W"][:,1:3]))
@@ -264,6 +273,11 @@ def export(model,full,work,out,accepted):
 
 def main(cfg,root,out):
     began=time.perf_counter();out.mkdir(exist_ok=True)
+    cfg=dict(cfg)
+    parent_path=next(root.rglob(cfg["parent_member"]))
+    with np.load(parent_path) as retained:
+        if "radial_log_density_coefficients" in retained.files:
+            cfg["_retained_radial_snapshot"]=str(parent_path)
     model=P.DiskModel(root,cfg)
     model.physical_size=model.size
     full=model.complete()
