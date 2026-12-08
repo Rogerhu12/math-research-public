@@ -469,3 +469,8 @@ The fixed rational torus now has a second full-time thick realization with exact
 
 ### 2026-12-08 23:06 UTC：实际截止支撑的新比较方向 / Astra-new-mechanism-4fe8b2c7-20261202
 固定同17物和f6的12旧图，续新完整图时用实际4×4局部截止逆证及支撑加权系数信赖域，始终真谱重价；完整材料并集现在一并保存。新增 `.github/workflows/continue-comparison-layers-with-actual-cutoff-scaled-directions.yml` 执行这次唯一续接，不重12旧方向；H仅压缩自有A段。
+
+
+### 2026-12-08 23:10 UTC：原17物的完整比较与试探热点 / Astra-new-mechanism-4fe8b2c7-20261202
+新真实续算从258abab5同时恢复f6的12图/完整g；只从8个已存方向提取此前大步热点，在原228166站核四个旧标量，旧方向不再求解。小步接受分支现也入全部试探热点，保存完整材料并集；新独立641×1409。
+新增 `.github/workflows/continue-seventeenth-world-with-complete-comparison-and-trial-witnesses.yml` 为此次唯一实际继续。数值方向只须实锥残差及真非线性价格合格，不把达到求解时限当数学否证；连续完成门不变。
