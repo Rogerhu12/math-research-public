@@ -8,6 +8,8 @@
 
 ## 新增结论
 
+- [整终态法管及注册谱有向下界](results/R940-the-terminal-repaired-torus-meets-the-full-rolling-radius-and-its-registered-motion-has-a-certified-common-metric-error.md) 904eabd1，终态全焦/远足0余，整reach≥.948；首末同一可辨材方向的真实二次型给所有共同g误>.1679998727。八份任意时材焦已付精确28854507553/68719476736，保存全部余盒。另见[首末整面焦检](results/R940-both-complete-endpoint-tori-of-the-geometry-repair-pass-the-focal-test-at-radius-0-948.md)。
+
 - [第16步后的独立几何修复](results/R940-the-geometry-repair-of-the-deformed-torus-has-a-directed-initial-diameter-below-9-478-and-two-strict-terminal-displacements.md) d58a8460，严格9.46281818<D₀<9.47722348，同末δmat>3.29393057、δE>1.74260365，全时嵌入/通用reach>.29084965。113时真两足及焦连续寻优最小.95636995，工作.948的整域证待付；注册pair log .40096389。 [完整几何修复实验](notes/2026-12-08-a-geometry-only-repair-on-the-actual-sixteenth-torus-opens-both-rolling-margins-before-the-next-metric-update.md)、[未修第16步的真嵌入和双宏](results/R940-the-sixteenth-physically-deformed-torus-is-a-continuous-embedded-movie-with-both-required-macroscopic-displacements.md)。[圆管初g对任意新嵌入的测地经线一谐余量](results/R940-a-thick-realization-of-the-original-circular-tube-metric-keeps-each-geodesic-fiber-close-to-its-first-spatial-harmonic.md)另有固定度量假设。
 
 - [实际第16步](notes/2026-12-08-five-moving-contact-steps-reduce-the-actual-torus-pair-log-below-point-four-and-reveal-two-finer-rolling-deficits.md) 967bbb60，原系数恢复后5步使66时全对log .527137→.399767。独113×216×60为.398374，宏3.272403、D初9.499006/末12.883573、κ1.052531；两细球分别穿6.00e−8/1.01e−7。连续修正物的全管与固定g仍欠。 [同轮前父三网Hodge](notes/2026-12-08-the-complete-eleventh-torus-has-a-marked-period-and-total-area-drift-before-any-choice-of-harmonic-origin.md)、[平行层的真实积分恒等式](results/R940-parallel-surfaces-and-dilations-give-two-exact-global-normalizations-of-an-entire-moving-torus.md)。
