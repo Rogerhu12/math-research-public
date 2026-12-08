@@ -29,20 +29,37 @@ def inertia(a):
             for k in range(j+1,len(t)):t[i][k]-=t[i][j]*t[j][k]/p
     return s
 
-def close(side,files,rd,slices):
-    t=np.r_[rd[:,0],rd[-1,1]];h=np.diff(t);p=6 if side<0 else 4;wp=np.ones(p)
+def close(side,files,rd,slices,*,matched=None):
+    t=np.r_[rd[:,0],rd[-1,1]];h=np.diff(t)
+    if matched is None:
+        p=6 if side<0 else 4
+        gram_size=2
+    else:
+        spec,source=matched
+        gram_size=8 if side<0 else 0
+        p=4+gram_size+(source.cols if source else 0)
+    wp=np.ones(p)
     if np.finfo(np.longdouble).eps>1.1e-19 or min(h)<1e-7 or max(h)>.1:raise ArithmeticError("unverified precision or radial scale")
     def W(i):return np.array(((h[i-1] if i else 0)+(h[i] if i<len(h) else 0))*w*(1+nn**2)/56,float)
     states=[];hashes=[]
     for f in files:
         with np.load(f) as z:
+            if matched is not None:
+                info=json.loads(str(z["metadata"]))
+                if info["which"]!=side:continue
+                if any(info[k]!=v for k,v in spec.items()):
+                    raise ValueError("different matched segment inputs")
+                if info["sourceHashes"]!=(source.sha if source else []) or info["sourceScale"]!=(source.scale if source else None):
+                    raise ValueError("different physical source")
+                if z["gram"].shape!=(gram_size,gram_size):
+                    raise ValueError("wrong signed test space")
             l=int(z["first"]);r=int(z["end"]);a=(z["high"],z["low"])
             if len(a[0])!=2*n+p:continue
             hashes.append((l,hashlib.sha256(f.read_bytes()).hexdigest()))
             states.append((l,r,a,z["left"],z["right"],float(z["inner"]),z["port"],z["gram"],int(z["negative"])))
     states.sort(key=lambda s:s[0])
     if not states or states[0][0]!=0 or states[-1][1]!=len(h) or any(a[1]!=b[0] for a,b in zip(states,states[1:])):raise ValueError("incomplete segment cover")
-    joins=[];gs=sum((s[7].astype(np.longdouble) for s in states),np.zeros((2,2),np.longdouble))
+    joins=[];gs=sum((s[7].astype(np.longdouble) for s in states),np.zeros((gram_size,gram_size),np.longdouble))
     while len(states)>1:
         nxt=[]
         for j in range(0,len(states)-1,2):
@@ -58,6 +75,13 @@ def close(side,files,rd,slices):
     for off,ell,rad in ((0,".225620999",".00009"),(n,".143429934",".000025")):
         cap=(np.longdouble(ell)*nn+side*(np.longdouble(rad)+1e-13)*np.sqrt(1+nn.astype(np.longdouble)**2))*w
         T[off+k,off+k]=cap
+    if matched is not None and source is not None:
+        col=slice(2*n+2+gram_size,2*n+2+gram_size+source.cols)
+        for k in range(2):
+            rows=slice(k*n,(k+1)*n)
+            values=source.cut[k].astype(np.longdouble)/np.longdouble(source.scale)
+            T[rows,col]=values
+            T[col,rows]=values.T
     T[0,-2]=T[-2,0]=1;T[n,-2]=T[-2,n]=-1
     T=pair(T);prices=np.r_[rl,rr,rp]+charge(30*U**2*(mag(A)+mag(T))+1e-260,W0);A=plus(A,T)
     for offset in (0,n):
