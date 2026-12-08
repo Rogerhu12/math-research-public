@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups**（已证明）：[完整证明](results/R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups.md)。在原完整Selmer证明新增可直接标定d₀的Mordell norm消费者：若B=n³+ε3ds²、(n,6ds)=1、3|s且(n/3)(n/d)=−，则实际unram d₀必为根n那槽且(m/3)=−ε(n/3)。同一真实B的两表示若根或符号冲突即排比较；证明直接算χ(t−n)每place，不凭抽象Cl/2存在α，不声称所有B都有这种表示。
+
 **R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer**（已证明）：[完整证明](results/R2119-at-most-one-original-pole-can-lose-a-residual-kummer-layer.md)。实际C的F₁⊂原全T至多在一个真pole q发生：q必须唯一3∤d_q且v₃(q−χ_M(q))=1；同时每r>37|q−χ_M(q)必须为同E真实异常且K_r=M。证明同一pure3 subgroup/Q₈商使一个anti3号在所有nontriple poles同时歧；C在E[6]上同构B₁去sextic损。其余q全部H¹/primitive全幂Kummer在T^ab无损；大r筛还给每split/inert类密度一可见q。root附实际χ_M在其余非M quotient characters张成内时最后一pole也排除。
 
 **R2119-the-whole-original-division-field-and-its-first-abelian-step**（已证明）：[完整证明](results/R2119-the-whole-original-division-field-and-its-first-abelian-step.md)。任真pole q及所有B_c，F_j∩T=(F₁∩T)M(μ_q^j)，固定反cyclotomic A_qj∩T=M（也对DT）；不是仅单ℓ塔。T^ab上所有H¹的核精确为0或H¹[q]，依F₁是否⊂T；独立原marks联合像为V_j^k或qV_j^k，最多一层。M-split q有限Y=DE[t]另有独立unram循环q^(j−1)，与marked层合给Cl(Y)↠C[q^b]×Z/q^(j−1)、Cl(HilbY)↠C[q^(j−b)]，b≤1，故q^(3j−1)联合整除两类数积。

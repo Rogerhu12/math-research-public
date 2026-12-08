@@ -95,6 +95,41 @@ Both left sides in (5) equal \(+1\) and both exponents equal one. The two right 
 These are genuine restrictions on the integer parameters of the original comparisons. The prescribed residues admit arbitrarily rough positive noncubes \(B\) and infinitely many distinct pure cubic fields. To see this, impose the four rows and the 11-row simultaneously. At any prescribed finite set of other primes except 3 choose \(k=2,l=1,a=0,c=1\) in the residue field. These residues give \(B=-1\), also at 2, and at 3 use the previously specified residues with \(a=0,c=1\bmod3\). At a fresh prime \(r>163\) impose \(k=l=a=1,c=1+r\bmod r^2\). Then \(L\) and \(a^2+c^2\) are \(r\)-units and the last factor defining \(B\) has valuation one. The congruences are compatible by CRT. Choose \(k,l,c\) positive, then \(a\) positive and large to ensure \(k^3a^2>l^3c^2\). Repeating with a fresh \(r\) outside the ramification of all previous fields gives distinct pure cubic fields since \(t^3-B\) is Eisenstein there. At the five prescribed primes every row has \(B\) nonzero. These integer choices establish an obstruction for actual \(E\) satisfying the hypotheses and do not assert that any excluded comparison is realized.
 
 
+
+## Identifying the labelled root from a Mordell norm
+
+There is an elementary test which specifies the actual root \(\mathfrak d_0\), as well as the class of the original \(m\). Let \(d>11\) be one of the four rows. Suppose
+\[
+ B=n^3+\varepsilon\,3d s^2,\qquad
+ n,s\in\mathbf Z\setminus\{0\},\quad \varepsilon\in\{1,-1\},
+ \quad(n,6ds)=1,\quad 3\mid s .
+\]
+The previous original hypotheses, including that \(B\) is a positive noncube, are retained. Write \(j\) for the prime of \(W\) above \(d\) whose residual root of \(B\) is \(n\bmod d\). If
+\[
+             \left(\frac n3\right)\left(\frac nd\right)=-1,
+\]
+then necessarily
+\[
+               j=\mathfrak d_0,\qquad
+               \left(\frac m3\right)=-\varepsilon\left(\frac n3\right).      \tag{6}
+\]
+In particular two such representations of the same \(B\) which give distinct residual roots or conflicting signs in (6) exclude that original comparison.
+
+For the proof evaluate \(\chi(t-n)\). Its norm is \(\varepsilon 3d s^2\). At a prime \(q\mid s\) outside \(3d\) we have \(q\nmid nB\). At odd \(q\) the simple residual root \(n\) is the unique prime where \(t-n\) can vanish and its valuation is \(2v_q(s)\). This uses the unit discriminant of the power basis at \(q\nmid3B\). The same conclusion holds at \(q=2\) if \(2\mid s\), or one can use that all primes above 2 split for \(\chi\). All primes outside \(3d\) contribute \(+1\).
+
+At the linear 3-adic place \(t_0\equiv n\bmod3\), and \(v_3(t_0-n)=2v_3(s)\). Indeed \(v_3(t_0^2+t_0n+n^2)=1\) for these units and the quotient by 3 is \(n^2\bmod3\) once \(v_3(t_0-n)\ge2\). The remaining unit of \(t_0-n\) has quadratic symbol \(\varepsilon\), since \(d=1\bmod3\). At the quadratic place \(t_0u-n=t_0\pi+(t_0-n)\) has valuation one, and after division by \(\pi\) the residue is \(n\). Equation (1) gives the product at 3 as \(-\varepsilon(mn/3)\).
+
+At \(j\) the valuation is \(1+2v_d(s)\), which allows \(d\mid s\). After removing that power of \(d\), the quadratic symbol of the remaining unit is \(\varepsilon\). Indeed one divides the rational norm by the product of the other factors, whose residue is \(3n^2\), and \((-1/d)=-1\). If \(j=\mathfrak d_0\), the product of the three characters at \(d\) is \(-(3n^2/d)=+1\). If \(j\ne\mathfrak d_0\), let \(r_k\) be the remaining third root and \(r_0\) the root at \(\mathfrak d_0\). The product at \(d\) from (3) is
+\[
+              -\varepsilon
+              \left(\frac{b_*(n^e-r_0^e)(r_k-n)}d\right).
+\]
+For \(e=1\) use \((n-r_0)(r_k-n)=-3n^2\), \(b_*\) of squareclass \(3B\), and \(B=n^3\bmod d\). The result is \(+\varepsilon(n/d)\). For \(e=2\) the extra factor in the difference is \(n+r_0=-r_k\), while \(b_*\) has squareclass \(3\). All three roots differ by square factors since cube roots of unity are squares. The result becomes \(-\varepsilon(n/d)\). Thus the product for \(j\ne\mathfrak d_0\) equals \(-\varepsilon(m/3)(n/d)\). Multiplying the factors at 3 and \(d\) shows that this case requires \((n/3)(n/d)=+1\). The other case gives the asserted sign in (6). This tests any genuine data for which the stated representation is available.
+
+
 ## Verification record
 
 The complete source is immutable Git blob `f73174695b72dcfa4bffec91384b4365e0137749`. Root and height independently read the complete local-symbol proof, including the root labels when $e=2$ and the self-pairing sign. Root independently recomputed every row of the two-twist table from $(k,l,a,c)$: the resulting $L,Z,x,X,y,Y,B$, all cubic roots, both curve equations, and all Legendre symbols agree. The four split rows have two all-positive sign vectors; the 11-row has both displayed linear signs negative. The obstruction uses the actual squareclass $z$ and the same unramified $d$-prime throughout all twists, and is not a statement about arbitrary ray characters.
+
+
+The final Mordell-norm test is the 3119-character appended section of immutable source `451d2643a6cb311b50da9178b1e20b3e4a00b982`, whose first 13451 characters equal the previous source exactly. Root and height independently checked all valuations of $t-n$, the two distinct $e=1,2$ signs at $d$, the $3$-adic unit parts, and the common root/sign conclusion. This new test requires the displayed representation of the actual parameter $B$; it does not assert that every actual $B$ has such a representation.

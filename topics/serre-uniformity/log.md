@@ -240,3 +240,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 实际C的F₁⊂原全T至多在一个真pole q发生：q必须唯一3∤d_q且v₃(q−χ_M(q))=1；同时每r>37|q−χ_M(q)必须为同E真实异常且K_r=M。证明同一pure3 subgroup/Q₈商使一个anti3号在所有nontriple poles同时歧；C在E[6]上同构B₁去sextic损。其余q全部H¹/primitive全幂Kummer在T^ab无损；大r筛还给每split/inert类密度一可见q。root附实际χ_M在其余非M quotient characters张成内时最后一pole也排除。
 核验：16438源56475a7d6dd9afe9b7bf4c4d2d0687835e7272f7经root/height/kummer全文独审，root独核同一J′/SL₂(F₃)/Q₈、prime-to-s消核、actualC六根及奇数χ关系；Kedlaya Th5.8/5.10 primary直读。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups.md完整证明及五表同步。
+在原完整Selmer证明新增可直接标定d₀的Mordell norm消费者：若B=n³+ε3ds²、(n,6ds)=1、3|s且(n/3)(n/d)=−，则实际unram d₀必为根n那槽且(m/3)=−ε(n/3)。同一真实B的两表示若根或符号冲突即排比较；证明直接算χ(t−n)每place，不凭抽象Cl/2存在α，不声称所有B都有这种表示。
+核验：451d2643a6cb311b50da9178b1e20b3e4a00b982完整16570的前13451与原源exact一致；新增3119经root/height逐处审：t−n在3/d/其余prime的奇偶、e1/e2相反符号及固定d₀,m mod3结论全核。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
