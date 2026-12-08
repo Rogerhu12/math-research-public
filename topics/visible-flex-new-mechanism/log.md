@@ -434,3 +434,5 @@
 - 2026-12-08 10:30:19 UTC root：48028338969实返至36，8锥/56真H全返，4reserved全InsufficientProgress，仅1/256至1/1024保原有限门；内球1.99197e−9贴容差，旧Q反增。工件16155848943/SHA292c81b8已记，只存简稿和引用；#54首10:17:17/末33退避后10:29:38恢复，离线新当前整场primal源续推。
 
 2026-12-08 D　48036737888 / 48037458183。[原圆管法向输运角](results/R940-the-normal-holonomy-of-the-certified-closed-bour-axis-forces-more-than-265-ppm-of-metric-distortion-under-every-continuous-material-registration.md)给出任注册的 265.228 ppm 共同度量误差下界。[新中心线](results/R940-genuine-spatial-axis-deformations-hold-the-normal-holonomy-fixed-over-the-entire-pitch-path-and-produce-asymmetric-equal-area-tori.md)在 49 时刻持一指定输运角，试五档、十五块真实截面；十二个通过采样焦门。保留原物形控制量以分别核真正初径与新非圆面积材图。
+
+- 2026-12-08 10:32:06 UTC root：新整场primal68f16676/driver8941b326仅从36末场读35旧未用向量作hint，缩放/当前基/全540930站原primal后才真H及全部原非线性门，额外双J降≥.0001；0新cone/0旧PDE，未改记旧solver成功。新本题workflow已同步用于此实算。
