@@ -1,0 +1,42 @@
+// R596 complete material residual on angular indices j>=355. The input units are x=3theta.
+import * as Q from './2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+const {I,U,Z,add,sub,mul,div,sq,sqrt,exp,log,scale,toFloat,neg}=Q;
+const sum=(...a)=>a.reduce(add,Z),prod=(...a)=>a.reduce(mul,U),minUpper=(a,b)=>a[1]<b[1]?a:b;
+const hi=a=>toFloat(a)[1],sigma=I('.07158'),r=log(I('1.01')),ell=I('0.00341796875');
+const xi=I('1.846306e-7'),G=I('4.293e-12'),S=I('4.969e-10'),K2=I('9.189e-8');
+const e=exp(G),e2=sq(e),D=exp(scale(sigma,46)),d=exp(scale(sigma,3)),L=sqrt(I('11.971')),w=I('1.726');
+const zv=['3.673e-10','1.172e-6','9.839e-7','2.373e-5','2.217e-5','2.063e-5'];
+const sv=['5.983e-12','1.109e-9','1.289e-12','2.055e-7','2.389e-10','2.838e-10'];
+const [v,p0,a0,x0,m0,c0]=zv.map((x,i)=>add(mul(D,I(x)),mul(d,I(sv[i]))));
+const p=mul(e,add(I('1.564'),p0)),a=mul(e,add(I('1.325'),a0));
+const dp=sum(mul(sub(e,U),I('1.564')),mul(e,p0)),da=sum(mul(sub(e,U),I('1.325')),mul(e,a0));
+const dw=sum(scale(v,2),mul(dp,add(p,I('1.564'))),mul(da,add(a,I('1.325'))));
+const W=sub(I('.37684'),dw),Wa=add(I('8.661'),dw),K=mul(e2,add(I(5),K2));
+function hdelta(b,h,q){return add(mul(sub(e2,U),add(U,b)),mul(e2,add(h,mul(S,q))));}
+const Xb=I('8.355'),Mb=I('2.814'),Cb=I('36.019');
+const dx=hdelta(Xb,x0,add(I('1.564'),p0)),dc=hdelta(Cb,c0,add(I('1.564'),p0)),dm=hdelta(Mb,m0,add(I('1.325'),a0));
+const X=add(Xb,dx),M=add(Mb,dm),C=add(Cb,dc),J=div(U,mul(W,sqrt(W)));
+const dk=add(mul(I(5),sub(e2,U)),mul(e2,K2));
+const F=sum(I('.020390'),mul(Cb,dx),mul(Xb,dc),mul(dx,dc),scale(mul(Mb,dm),2),sq(dm),mul(dk,Wa),mul(I(5),dw));
+const cof=mul(J,add(C,M)),V=prod(sq(w),J,add(scale(K,2),div(scale(F,3),W)));
+const H=sqrt(I('.0142')),shell=prod(xi,H,sqrt(sum(sq(mul(ell,I('2.32'))),prod(sq(sq(ell)),add(sq(I('2.32')),sq(I('.789')))))));
+const h1=sum(mul(D,I('2.763e-11')),mul(d,shell));
+const hEndpoint=prod(D,add(sq(I('.01831565')),sq(I('.009733305'))),J,add(mul(C,I('6.296e-6')),mul(M,I('5.289e-6'))));
+const sX=sum(scale(mul(G,add(X,U)),2),mul(S,p)),sC=sum(scale(mul(G,add(C,U)),2),mul(S,p)),sM=sum(scale(mul(G,M),2),mul(S,a));
+const sW=scale(mul(G,add(sq(p),sq(a))),2),sK=add(scale(mul(G,K),2),K2);
+const metric=prod(sq(w),L,J,sum(mul(C,sX),mul(X,sC),scale(mul(M,sM),2),mul(Wa,sK),mul(K,sW),mul(F,add(scale(G,2),div(scale(sW,3),scale(W,2))))));
+const ext=prod(I(66),I('3.308e-12'),L),ref=mul(I('.008854006'),sqrt(I('10.438858742')));
+const caps=[['.01831565','7.138424e-11'],['.009733305','9.401417e-11']];
+const highWide=sqrt(prod(I('0.015625'),sum(div(I(4),I(63)),div(sq(I('0.015625')),I(495))),caps.reduce((z,[c,a])=>add(z,sq(mul(sq(I(c)),I(a)))),Z),div(U,sqrt(I(1+141**2)))));
+const cut=I('6.689e-15'),rt=sqrt(I(2)),trace=I('1.000008');
+const Xrows=[355,400,512,768,1120,2049,4097];
+const rows=Xrows.map(j=>{
+ const n=sqrt(I(1+9*j*j)),T=div(trace,sqrt(n)),expLo=exp(scale(sigma,-j)),expHi=exp(scale(r,-j));
+ const low=prod(rt,expLo,sum(mul(cof,h1),div(sum(mul(V,h1),metric,ext,ref),n),mul(T,hEndpoint)));
+ const bulk=minUpper(I('1.995410e-17'),prod(rt,expHi,I(33),highWide));
+ const polar=prod(T,cut,expHi);
+ const analytic=prod(rt,expHi,I(33),highWide);
+ return [j,...[low,bulk,polar,sum(low,bulk,polar),mul(n,sum(low,analytic,polar))].map(hi)];
+});
+if(W[0]<I('.376')[1]||cof[1]>I(170)[0]||F[1]>I('.10')[0])throw Error('strip');
+console.log(JSON.stringify({sigma:hi(sigma),Wlo:toFloat(W)[0],cof:hi(cof),F:hi(F),V:hi(V),h1:hi(h1),hEndpoint:hi(hEndpoint),metric:hi(metric),highWide:hi(highWide),rows}));
