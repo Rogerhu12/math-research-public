@@ -97,3 +97,6 @@ R193把原B及两原辅助角J置入一张真实Q²退化Fourier矩阵，mixed m
 - Actual mixed-conductor traces: the second R63 supplement supplies simultaneous characteristic-zero nonvanishing and zero negative auxiliary primary groups, while its positive residual equality preserves the original obstruction exactly. It does not prove a new original success prime or the required infinitude.
 
 - Fixed rank-zero companion: the third R57 supplement gives actual arbitrarily large marked packets with all mutual finite localizations zero, at any sufficiently large fixed $p$. It therefore excludes a uniform contradiction from modified Selmer dimension alone. Its primes have no small common interval; the dense small-prime problem and the original compatible scalar remain open.
+
+
+The [twenty-first supplement](results/R57-twenty-first-supplement-the-two-angular-sections-and-the-fixed-first-cartan-readings.md) proves survival and independence of the true angular sections modulo every sufficiently large inert study prime, and at least p−2 directions among the actual inner sums with the original first Cartan frame fixed. The required last weighted contraction at the original second Gaussian frame remains unproved. Full-frame fibre nonvanishing and the original CM evaluation are distinct assertions.

@@ -229,3 +229,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 [完整证明](results/R57-twentieth-supplement-signed-genus-periods-and-usual-selmer-coranks.md)。对普通 p、真实严格正辅助支持 S、原 dyadic/完整旧标及 actual E1-Hecke 函数 $\phi\bmod p^a$，原属周期 $\lambda_S\ne0$ 蕴含两 usual rational Selmer corank 分别不超过 $|S_+|,|S_-|$。图梯度/monodromy、全深 CH 矩阵单位、唯一 unramified lift、实际 polar 商、原 conductor-one CM 类的 singular 读数、usual finite-flat 及 primitive Selmer 核与 Chebotarev 全部入证。因两秩各2，至少两正两负；2+2同时给两完整primary有限，支持≤6时至少一条有限。两strict supports的实际周期必在同余深为零；无任意S/depth水平提升或原非消失声明。
 
 第二十同篇的“elementary divisors”节进一步证明 $\lambda_S$ 湮灭原精度的 strict $\mathrm{Sel}_{p^a}$，从而阶大于 $p^v$ 的循环因子至多 $|S_\delta|$ 个，$v=v_p\lambda_S<a$。由 MW 的 $R^2$ 直和及有限 Cassels 成对因子，支持数2或3时完整 usual primary 指数不超过 $p^v$；单位周期使该 whole-primary 为0。非primitive输入除共同因子后的精度逐项恢复。这是 exponent 界；未付原非零或无穷量词。
+
+
+### R57 第二十一补篇：两原双角截面存活与固定第一角的真实内和
+
+[完整证明](results/R57-twenty-first-supplement-the-two-angular-sections-and-the-fixed-first-cartan-readings.md)。旧权由R160在同一物理网格逐点恢复，137/219的首个Tate系数分别在3与1；实际各角加性DFT在合法determinant cusps存活，得到单角及完整双角权一截面modp线性独立。固定原旧标和原第一角后，充分大第二辅助素数的真实循环商命中全SS marked组件，Hasse/valence界给内和至少p−2个射影方向。二次商微分、旧Weil组件及首角均保持；指定外角收缩在原CM点的非零仍未证明。
