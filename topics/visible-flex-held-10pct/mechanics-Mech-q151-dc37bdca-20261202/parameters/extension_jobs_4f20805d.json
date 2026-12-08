@@ -1,45 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 501,
+  "batch": 502,
   "jobs": [
     {
-      "name": "H020-soft-free295-eight-steps-1386-tiles-and-new-group-minimum-work",
-      "script": "contact_H020_soft_free295_minimum_work_groups_with_exact_six_step_history_4f20805d.py",
+      "name": "read-H080-soft-free265-current-field-and-the-continued-shared-trials-after-497",
+      "script": "read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_soft_free295_resume_eight_steps_and_1386_tiles_then_minimum_measured_groups_4f20805d.json",
+        "{task}/parameters/read_H080_soft_free265_after_continuing_the_3648_of_4436_material_tiles_4f20805d.json",
         "--plan-sha256",
-        "545b4862fd80c89c19b86e5ad29a180b43a4aecdea86cbcdb31971cc00f1828c",
-        "--cache",
-        "{cache}",
+        "036a2f56472d534fb713442130c5ffb351501c1893e47cb82d650393f02471e6",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "H060-fixed-free80-F51-continue-saved-columns-and-3200-source-tiles",
-      "script": "contact_H060_fixed_free80_correct_the_F51_field_from_the_verified_common_G5_parent_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/contact_H060_fixed_free80_F51_continue_saved_columns_and_3200_source_tiles_4f20805d.json",
-        "--plan-sha256",
-        "1f3cd70aa099f3fbe78eb4c99edbda232ac8c2fd5e7235d81e93cefd20576298",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     }
   ]

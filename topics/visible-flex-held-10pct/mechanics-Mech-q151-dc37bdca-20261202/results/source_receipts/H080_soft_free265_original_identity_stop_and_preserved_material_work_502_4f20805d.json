@@ -1,0 +1,271 @@
+{
+  "schema": "q151-original-run-and-small-readback-binding-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 502,
+  "previous_publication": {
+    "commit": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+    "parent": "7b24144709787974d4c8d900bdaa85cf0d74bed2",
+    "root_tree": "7b765b6d68539c28fe07b2b99df31340a0117a17",
+    "current_head": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+    "engineering_tree": "167b8205bf0a81e1ee916af2e8769941dec680ab",
+    "engineering_bytes": 199415312,
+    "files": 19,
+    "attempts": 4
+  },
+  "original_execution": {
+    "run_id": 48132092610,
+    "job_id": 147710868435,
+    "source_commit": "b586cc8a5d25d79eac54be00717095b06d168631",
+    "solver_step": "failure",
+    "solver_started_at_utc": "2026-12-08T18:47:20Z",
+    "solver_completed_at_utc": "2026-12-08T18:52:53Z",
+    "archive_steps_10_11_12": "success",
+    "archive": {
+      "run_id": 48132092610,
+      "job_id": 147710868435,
+      "source_commit": "b586cc8a5d25d79eac54be00717095b06d168631",
+      "archive_id": 16202351270,
+      "archive_name": "q151-extension-48132092610-1-H080-soft-free265-continue-the-current-field-and-3648-of-4436-material-tiles",
+      "archive_bytes": 562938,
+      "archive_sha256": "cd99ec299ec449f3a22c957054a31c8643e1fe61543bc01534d7046def47febd"
+    }
+  },
+  "original_manifest": {
+    "ref": "e55db1e0e29223afd67c72e7bdf5c8c0d0e44ac7",
+    "path": "results/runs/48132092610/extension-1-H080-soft-free265-continue-the-current-field-and-3648-of-4436-material-tiles/run.json",
+    "bytes": 8685,
+    "sha256": "72c6d90b0c19feea7495abf49c2809c908c3bfbec5fb29ef4efb2b9ac7a47a6c",
+    "git_blob": "a11949df9f8e3a751ea4217a1d9c649818665a53"
+  },
+  "original_stop": {
+    "ref": "e55db1e0e29223afd67c72e7bdf5c8c0d0e44ac7",
+    "path": "results/runs/48132092610/extension-1-H080-soft-free265-continue-the-current-field-and-3648-of-4436-material-tiles/output/H080_free265_donor_proposal_epoch_stop.json",
+    "bytes": 6173,
+    "sha256": "96345c34eba2c5ed11bcc155718a282c2f6a5972b80ad6886283a7c54a03b256",
+    "git_blob": "dbb34f3474aed0dd694b555e400aabc8c0cd1ee3"
+  },
+  "failure": {
+    "type": "ValueError",
+    "message": "Different material-candidate checkpoint identity",
+    "where": "original shared.unpack candidate identity comparison",
+    "live_identity_recorded": false,
+    "inference_limit": "The failing old/live subfield was not recorded. No numerical update or physical jump follows from this stop."
+  },
+  "output_manifest_comparison": {
+    "previous": "befc05b085393ff8badcd0df44ac4be10012809c51038738688f36c8792f5bb6",
+    "current": "72c6d90b0c19feea7495abf49c2809c908c3bfbec5fb29ef4efb2b9ac7a47a6c",
+    "unchanged": [
+      "neighboring_fine_and_coarse_grip_response.json",
+      "peak_field/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/candidates.npz",
+      "peak_field/progress.json",
+      "peak_field/saved_g5_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2.npz",
+      "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/actual_tiles.npz",
+      "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/candidate_points.json",
+      "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/candidates.npz",
+      "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/decision_0.json",
+      "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/decision_3.json",
+      "peak_field/signed_265_proposal_epoch/joint_trials_7b41d63d430a4f9b751384457b47c76650cd42be0e717c72cbcffb684e3f3131/original_bank_and_current_gradient.json",
+      "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/actual_tiles.npz",
+      "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/candidate_points.json",
+      "peak_field/signed_265_proposal_epoch/joint_trials_e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2/candidates.npz",
+      "peak_field/states/8faade095ddb407cd8b426a11cd4a3d72d0745a88d0dc63e162040669c110f6c.npz",
+      "peak_field/states/ede710b9654202bc9f6b5513d9e4dc80b0036e7a29fcad8f0ca6ba5ec13e5761.npz"
+    ],
+    "changed": [
+      {
+        "path": "H080_free265_donor_proposal_epoch_inputs.json",
+        "old": {
+          "bytes": 666,
+          "sha256": "3754087d19b21ff10e7d06a5bae1839de3fec4f946bde4f1787055271520bd28"
+        },
+        "new": {
+          "bytes": 648,
+          "sha256": "bc6458de9d602b1f5c94c33b54152afe1f6505c5ddedcb2080b59cbda3806e66"
+        }
+      },
+      {
+        "path": "H080_free265_donor_proposal_epoch_origin.json",
+        "old": {
+          "bytes": 2274,
+          "sha256": "8246f295f52bb72edf4f5f85a4b3d0694c1c2cc7bfb769471e1f6e9a9b76f48e"
+        },
+        "new": {
+          "bytes": 2536,
+          "sha256": "f1fc0e60cc898bedc0af64b7cecd0268eed45a8697405793b241eed67f109899"
+        }
+      },
+      {
+        "path": "H080_free265_donor_proposal_epoch_stop.json",
+        "old": {
+          "bytes": 6195,
+          "sha256": "5f7bcb3631cb78cd7986498ab14a19bb460a937dcf62a049e14b9d13cd251b50"
+        },
+        "new": {
+          "bytes": 6173,
+          "sha256": "96345c34eba2c5ed11bcc155718a282c2f6a5972b80ad6886283a7c54a03b256"
+        }
+      },
+      {
+        "path": "H080_original_native_input_15723762624.json",
+        "old": {
+          "bytes": 6134,
+          "sha256": "6167b380a8c6f8c1316a4c6fee47563d54151d7076d244173c1b3ca3777f3ef1"
+        },
+        "new": {
+          "bytes": 6142,
+          "sha256": "64e8d2088614dc0fb7747303479b7252a9480a87af45a5645dbf63a175d34658"
+        }
+      },
+      {
+        "path": "H080_preserved_native_input_storage.json",
+        "old": {
+          "bytes": 4149,
+          "sha256": "0371081c91ff177674eaec0efbfa6645fedaafcff1316d210c5bed7b357e066d"
+        },
+        "new": {
+          "bytes": 4157,
+          "sha256": "5f973229bc0163bf9e75e726a987a0b9f99cb617593a52951664321d68609e34"
+        }
+      },
+      {
+        "path": "W1_native_material_capture/capture.json",
+        "old": {
+          "bytes": 1770,
+          "sha256": "d278d4bd08efbecd2e4d4caeb18bd84226b66c042260434f10c74a7be0c8bdd2"
+        },
+        "new": {
+          "bytes": 1782,
+          "sha256": "0da8cd7bdd01dd508a7f702789bbcb3f4195c90205a071c702c5bd89497078b1"
+        }
+      },
+      {
+        "path": "peak_field/fine_trials.jsonl",
+        "old": {
+          "bytes": 1280,
+          "sha256": "ca6220a6f185bd29b0c0f24ed0bc92e071ee46ce24d8b97c2cd62d595bb68846"
+        },
+        "new": null
+      },
+      {
+        "path": "registered_blob_prefetch.json",
+        "old": {
+          "bytes": 25295,
+          "sha256": "2a45f85c3ad8ed066b9bcfbfbf66ec9fed7535182593e9946a251b26f5d66386"
+        },
+        "new": {
+          "bytes": 25295,
+          "sha256": "4343116a4a68400cba8c0a03731f0a317fa98cb5a85a3cc3d393bb23d0ccbf81"
+        }
+      },
+      {
+        "path": "registered_blob_prefetch_summary.json",
+        "old": {
+          "bytes": 799,
+          "sha256": "eab6edffcf07dc2c98d3b601f866a01cb45fc2d7e70bfee4f5b1eb09090fddff"
+        },
+        "new": {
+          "bytes": 799,
+          "sha256": "230bd5a436457eb1122cf1ebcd2c914845a1886baec8f2b6aeab02c8376caf09"
+        }
+      }
+    ]
+  },
+  "comparison_limit": "The14 common peak_field members are unchanged. The old fine_trials.jsonl diagnostic is not registered in the new manifest; the original restore inventory selects only.json/.npz, so that diagnostic was never registered as copied work. Its absence in this manifest does not establish absence from the ZIP. Physical bank/current/cursor/decisions remain exactly registered.",
+  "latest_received_science": {
+    "source_receipt": "results/source_receipts/actual265_3648_tile_continuation_and_preserved657_stop_497_4f20805d.json",
+    "accepted_decisions": [
+      0,
+      3
+    ],
+    "x_sha256": "e25802f70d7ce854a4cfa1b7b29a2fef9059ed342b3dd0d7c028f6c8c15ac2b2",
+    "d_sha256": "9a40e0cebfb99b021c321df1ad44fb139253ef2c8db3d62567dab316c9cbe8c3",
+    "projected_residual": 1.7523111633041848,
+    "stationary": false,
+    "current_candidate_group": {
+      "count": 5,
+      "parents": [
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "tiles_done": 3648,
+      "tiles_total": 4436,
+      "tiles_remaining": 788,
+      "terminal_decisions": []
+    },
+    "new_source_face_or_peak_claim": false
+  },
+  "pure_readback": {
+    "plan": {
+      "ref": "2efd90d6f3218a5e0f203a8d273accc9fe10a35f",
+      "path": "parameters/read_H080_soft_free265_after_continuing_the_3648_of_4436_material_tiles_4f20805d.json",
+      "bytes": 1708,
+      "sha256": "036a2f56472d534fb713442130c5ffb351501c1893e47cb82d650393f02471e6",
+      "git_blob": "e51ae3fd6ca9d1f844afcb1da52d8f8f5daa5a63"
+    },
+    "job": {
+      "ref": "2efd90d6f3218a5e0f203a8d273accc9fe10a35f",
+      "path": "parameters/read_H080_soft_free265_after_continuing_the_3648_of_4436_material_tiles_4f20805d_job.json",
+      "bytes": 489,
+      "sha256": "348a44409370778e917478d4f36c7aa43c87a5b82d3fe1a3e87cad3a5cc7e3ba",
+      "git_blob": "39d785aa1023cf8e3254386c4694bb81767bb195"
+    },
+    "execution": null,
+    "archive": null,
+    "reader": "scripts/read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+    "reader_sha256": "9acb0ede57ec3bb2ed412834ae201712d36dd27280171c5d67916252d6ca50ae",
+    "numerical_recomputation": false
+  },
+  "other_executions": {
+    "batch501": {
+      "run_id": 48142297821,
+      "source_commit": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+      "H2_job": 147747060878,
+      "H6_job": 147747060841,
+      "jobs_started_at": "2026-12-08T19:27:54Z",
+      "H2_step4_started_at": "2026-12-08T19:28:07Z",
+      "H6_step4_started_at": "2026-12-08T19:28:06Z"
+    },
+    "root_three_run_observation_utc": "2026-12-08T19:28:04Z",
+    "run_ids": [
+      48113301417,
+      48115693695,
+      48123057356
+    ],
+    "next_root_window_utc": "2026-12-08T20:13:04Z",
+    "all_five_prior_numerical_jobs_still_in_step7": true
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147739209257,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T19:17:22.490777+00:00",
+    "private_completed_utc": "2026-12-08T19:17:30.235785+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T20:17:22.490Z",
+    "source": {
+      "ref": "aa5de5e3062ac576dfff2c6aff36af84f4b70de9",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-10-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "fc6fefb91a9b81000af82698772fb71b343bcac58d4ac499904fdda054bbe648"
+    },
+    "next_request_target_job_id": 147739209257,
+    "next_request_utc": "2026-12-08T19:56:00Z"
+  },
+  "runtime_recovery": {
+    "lost_store_only": true,
+    "published_files_preserved": true,
+    "no_unconfirmed_external_write": true,
+    "recovered_from": {
+      "ref": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+      "path": "notes/batch501_root_runtime_incremental_checkpoint_4f20805d.json",
+      "bytes": 8155,
+      "sha256": "25636dc76e2b019c4d92a3b2db73d8d8dbe84af4d879404fe710227ddea6d605",
+      "git_blob": "5fdfc4778963282553fd476e7fc9ca16737ee716"
+    }
+  },
+  "scientific_gates_unchanged": true,
+  "remaining": "Original seven local convergence gates plus the265/275 neighbor fields. No full fine-cycle, fatigue, auxiliary45 or M19 requirement added."
+}

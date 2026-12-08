@@ -247,3 +247,11 @@ H2六件固定763e7b6…共50023 B，物理27758 B/c506a022…、计划5037 B/54
 仅指定原H6 soft/free L2 cycle作同体位置恢复：原575461 B/720328cb…/blobd388083…留固定500，原小run3746 B/d7d42622…实际solver_step=success，未套用其它cycle的failure或据此推断点数/收敛。946 B位置文件、930 B表、4635 B恢复器、4582 B hook净回收568786 B；helper仅常量/事件、hook仅164 B两行，原六调用与三签/index核对保持。未读大正文、未扫其它候选。 [两份实际工作及续算参数](results/source_receipts/H020_eight_step_continuation_and_H060_F51_3200_source_work_501_4f20805d.json)。
 
 R10真实公/私pull19:17:22.490777/19:17:30.235785 UTC，三README未变，fixedaa5de5e3…rules1548 B/fc6fefb9…。下一19:56独立job147739209257，公期限20:17:22.490。19:07:04终端仍不可用，19:37:04再试；657于19:07:18仍Step7自18:52:04，不能据此宣布几何恢复或新数值。
+
+## 502：265原候选恢复止点与完整旧工作读回
+
+497真实run48132092610/job147710868435，Step7于18:47:20→18:52:53失败，10/11/12成功。原ZIP16202351270/562938 B/cd99ec29…；fixed e55db1e0…的manifest8685 B/72c6d90b…及STOP6173 B/96345c34…已根完整核。原shared.unpack报Different material-candidate checkpoint identity，未保存失败子字段，不推定仅梯度差，也不作物理跳变。
+
+与480原manifest逐项比，15个共同输出（14个peak_field）bytes/SHA相同，含当前bank、两接受决定、原current数组与新组3648/4436累计材料工作。8个运行/恢复记录改变；旧fine_trials.jsonl诊断未列新manifest，原恢复库存只选.json/.npz，该诊断从未登记为copied工作，不能据此改写当前场或猜ZIP缺席。当前r1.7523111633041848与5候选余788块沿497已收原数，未新增平衡/源/面结果。本批仅派原9acb0ede…pure，plan1708 B/036a2f56…、job489 B/348a4440…绑定真实497来源及全ZIP，核原库存和当前/旧组，不重算材料。后继先定位实际identity字段，再保同坐标与积分owner续余块，不盲重派已知失败入口。 [原止点、清单差与读回绑定](results/source_receipts/H080_soft_free265_original_identity_stop_and_preserved_material_work_502_4f20805d.json)。
+
+501已推f2393f92…，B199415312，run48142297821的H2/H6 jobs147747060878/147747060841于19:27:54启动。19:28:04统一观察490/491/494三run的五条物理仍在Step7，下一20:13窗口。V8 store重置后从实际501 checkpoint与固定Git恢复原小文件，未发生不明外部写入或数值丢失。REPORT和全部既有数值、门槛保持。

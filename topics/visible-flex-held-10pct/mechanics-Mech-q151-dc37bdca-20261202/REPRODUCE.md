@@ -283,3 +283,7 @@ H2 498新pure已实际核21项读取范围，只有旧六步state/gradient两件
 `contact_H060_fixed_free80_F51_continue_saved_columns_and_3200_source_tiles_4f20805d_job.json`沿原物理1b738e8e…。其计划4229 B/1f3cd70a…和原484计划逐键只continued不同，取500原pure验证后的实际档/request/job三元。旧geometry严格相同，52件保全，g5t8192的3200块直接续加；未完成的1236块仍由原计算完成。新纯读模板1410 B/ec4c248a…保500 actual13001 B/56f207d7…为previous_readback，archive为空。
 
 原H6 soft/free L2 cycle恢复同499机制，原575461 B/blobd388083f5a13d3958e9fe0352ba86c6e58df7d87固定e8d4dcaa…。原run给SHA720328cb3e7c47428985ddd1420c6104e253bfca92c68bc96dc6e208d92a9ee5与success身份。只恢复worktree原文，index/原TAR/消费端和其它六个恢复调用不改。没有新数值审计或独立重跑。
+
+## 502：读回真正的497候选恢复失败档
+
+`read_H080_soft_free265_after_continuing_the_3648_of_4436_material_tiles_4f20805d_job.json`使用未改9acb0ede…reader。计划明确真实497 source b586cc8a…、job147710868435、ZIP16202351270/562938 B/cd99ec29…和原manifest72c6d90b…，solver_step=failure；不是重跑原物理入口。原pure继续核候选NPZ、原0/3决定、当前x/d、提议/材料owner及累计工作。manifest的14项peak_field不变只能作为接收前来源证据，不代替pure或收敛检查。新的readback只有真实发布后才能用于下一physical。旧fine_trials.jsonl不在原.json/.npz恢复库存内；它的清单差不改变任何已接受场或试点。

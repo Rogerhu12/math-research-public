@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free265-current-field-and-the-continued-shared-trials-after-497",
+  "script": "read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free265_after_continuing_the_3648_of_4436_material_tiles_4f20805d.json",
+    "--plan-sha256",
+    "036a2f56472d534fb713442130c5ffb351501c1893e47cb82d650393f02471e6",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
