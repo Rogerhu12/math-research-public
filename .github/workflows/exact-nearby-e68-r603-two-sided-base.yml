@@ -1,0 +1,72 @@
+name: Price the actual base jets on both sides of the moving turning circles
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r603-two-sided-base.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  c2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R603-two-sided-base-metric.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-metric-time-model.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_two_sided_base_jets.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_inner.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/nonlinear_positive_collar.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/projected_root_third.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/broad_root_field.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/broad_phase_mean.py
+      - name: Actual pull and both rule differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          if test "$(git rev-parse HEAD:README.md)" != b9484a599d60e395cafa7258690df32bca330fc2; then
+            git diff b9484a599d60e395cafa7258690df32bca330fc2 HEAD:README.md
+            exit 78
+          fi
+          if test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" != 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12; then
+            git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 HEAD:topics/visible-flex-exact-nearby/README.md
+            exit 78
+          fi
+          git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_two_sided_base_jets.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: '16097253299'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/original
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: New closed two-sided base observer
+        shell: bash
+        run: |
+          set -euo pipefail
+          pip --quiet install numpy==2.2.6
+          mkdir -p "$RUNNER_TEMP/two-sided"
+          node topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R603-two-sided-base-metric.mjs "$RUNNER_TEMP/two-sided/root-two-sided-metric.json"
+          OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r603_two_sided_base_jets.py "$RUNNER_TEMP/original" "$RUNNER_TEMP/two-sided"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-base-two-sided-jets-${{ github.run_id }}
+          path: ${{ runner.temp }}/two-sided
+          if-no-files-found: error
