@@ -158,7 +158,7 @@
 
 2026-12-08 13:52:56 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新完整C²标量正流源保实际父生成函数，1156真高度列与真正材料图/径密同解；真群有限变化入所有焦/球门，坏输入先独立恢复后自动转共同步。另修恢复交换报告零松弛常量，原运行不重。下一仅接Q64真实细分末件，保持腰参固定子族的适用范围。
 
-- 2026-12-08 13:52 UTC，B，谱高度实际球的极盘恢复径规；.012实芯/.046外缝、全临界材料连过渡|κ|<.402968，873? 实为890287全行中78368重置。两全PDE价.125230092644/.125184888557。48074595357/J147506094863/A16173637426。[连续证](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md)
+- 2026-12-08 13:52 UTC，B，谱高度实际球的极盘恢复径规；.012实芯/.046外缝、全临界材料连过渡|κ|<.402968，890287全行中78368重置。两全PDE价.125230092644/.125184888557。48074595357/J147506094863/A16173637426。[连续证](results/R940-a-true-nonplanar-radial-pole-is-restored-on-the-whole-spectral-sphere-with-a-continuously-certified-transition.md)
 
 2026-12-08 13:56:22 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增题外workflow actual-c2-complete-scalar-flow-and-Q64-tensor.yml，唯一接已实际完成48054264739的完整Q64末件；1156真实标量世界列+2244真Q+36ρ+D，实际两阶段恢复/共同计数分开。固定SPD只从480466已付报告复用并逐项核同一物理数组，源da87167e/02e95828/dde5de90，不重旧科学。
 
@@ -173,3 +173,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 · 48075551020/16174373205. [95时真实五剪切世界场](results/R940-five-world-shears-bring-both-marked-periods-of-the-equal-area-torus-within-0-039-ppm-at-ninety-five-actual-phases.md)把两周期跨度降至.03814/.000391ppm，全谐密度与连续管仍欠。
 
 2026-12-08 14:19:43 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增实际Q64径规的一维有向曲率筛；只读真实末件，不重旧世界/PDE/锥。改 .github/workflows/actual-saved-radial-target-curvature.yml 运行该独立必要门；现有几何恢复继续。返回后依真实K修正或保留目标，仍未完成。
+
+- 2026-12-08 14:20 UTC：旧固定径规在v=6.5严有K>219。新固定g全纬度|K|<.580638，四真物步后细层两测度L²=.355598、L⁶=.949835，890287实足通过，细层谱峰仍2.021957。[全纬曲率与整物回执](results/R940-a-single-radial-metric-with-certified-curvature-on-every-latitude-admits-four-complete-two-measure-physical-descent-steps.md)

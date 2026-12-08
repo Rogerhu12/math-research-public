@@ -27,7 +27,7 @@
 
 ## B global：同一冻结物上的完整Green和互补流
 
-实极盘闭球的首个固定径规步已返，粗细整域L²=.23884/.23258、L⁶=.76272/.72387，890287实际足有限焦det余1.95e−5。正误按目标面积、负误按物理面积的连续积分可显式控制全域谱峰；拟合的径规还须通过内禀K门。[全域不等式、物形与伴随](results/R940-the-two-oppositely-weighted-Green-density-errors-control-the-entire-registered-metric-with-an-explicit-curvature-and-tube-bound.md)
+旧固定径规在v=6.5严有K>219。新固定g全纬度|K|<.580638，四真物步后细层两测度L²=.355598、L⁶=.949835，890287实足通过，细层谱峰仍2.021957。[全纬曲率与整物回执](results/R940-a-single-radial-metric-with-certified-curvature-on-every-latitude-admits-four-complete-two-measure-physical-descent-steps.md)
 
 ## C exact jet extension
 
