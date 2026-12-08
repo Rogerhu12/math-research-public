@@ -6,7 +6,7 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules and continuation record
 
-Latest actual partial clone/pull--rebase: **2026-12-08T18:33:47Z**, head **100ee4541f644d05d3a8f096bb615dd1ed646c9d**, run48131501272/job147708590187, return0. Full log read; immediate rule diff0. Root/topic/definition blobs: b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T18:41:25Z**, head **e6d18ef26d05b2f277e90350b27b53ba1d513900**, run48132975305/job147713818419, return0. Full log read; immediate rule diff0. Root/topic/definition blobs: b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
 Actually pull at least hourly and after any NFF/405; immediately inspect changed rules, compare ancestry and retry ordinary rebase, never force. API reads are not pulls. Use separate administrative run48126089671/read job147702333377 for recovery while mathematical jobs run; rerunning a mathematical prerequisite can repeat its dependents. PR117/118/119 merged4dfa734e/599f4399/d082ce83. Host remains unavailable;18:06 and18:19/20 V8 replacements lost runtime stores. Never infer an absent return.
 
@@ -16,11 +16,11 @@ No runtime arrays in Git, including detached blobs. Pure algorithms, independent
 
 Native17 completed all17 schemas/22 guards/both whole consumer scans, with all4 output/preimage identities checked. RET49/43/66 save117213B and restore exact whole bytes. Dependent audits147700195903/147702880394 also completed and were read. [Administrative ledger](notes/2026-12-08-ended-inventory-restoration.md) retains every timeout, parse/selector/rate/startup failure.
 
-## Native originals: completed disk, weak preparation corrected
+## Native originals: all five recovered routes completed
 
 [Full budgets and receipts](notes/2026-12-08-original-native-budgets.md): run48131501272/job147709255088 completed all four SP routes naturally by18:35:24Z, with52 exact eager modules/155 imports. Root read all38691 bytes. Guard22 completed15 iterations/10 accepted/424 calls; all5 fine audits returned, shoulder Gram.0001000… .0001155 and mixed max.613… .676 still fail. Fourth fixed density used169 calls and failed physical development at.60. Band69 completed135 calls/all10 amplitudes; independent.47/.65 spin solves failed. Band28 completed193 calls/all10 amplitudes; independent.65 has mixed max2.41828/CDcloud19.17435. All remain negative numerical outcomes, not analytic exclusions. Their completed jobs do not automatically rerun.
 
-Weak job147709255263 failed before science on an incorrectly selected old6187-byte joint-movie source. Correct6318B/e00fb4e35ba1131b04d34c0ecf81dc5c5eddec4d exists in c594; the manifest now includes that later overlay. Root verified its bytes/Git ID; all25 final identities/Python/scientific budgets stay unchanged. Corrected packet805820d7187137934291b0847ef3e34f345f5ab4. The original4096/1800 SG→radial20→arclength14→real-C12 still awaits full native terminal return. Do not count the preparation failure as a scientific result.
+Weak job147709255263 failed before science on an incorrectly selected old6187-byte joint-movie source. Correct6318B/e00fb4e35ba1131b04d34c0ecf81dc5c5eddec4d exists in c594; the manifest now includes that later overlay. Root verified its bytes/Git ID; all25 final identities/Python/scientific budgets stay unchanged. Corrected packet805820d7187137934291b0847ef3e34f345f5ab4. Corrected48132975305/job147714669480 completed the full4096/1800 SG→radial20→arclength14→real-C12 naturally at18:44:51Z. All25 sources verified;969-byte stdout SHA2560ae1c56234d276c7a03bc756c7b22199704e651bae366c5c9787513f97cce2ec. Both14/14 and12/12 accepted. Fine G=.162721102911/.170715467769, C=10.05311388/7.00612792, CD=14.97913968/10.43913060. Root read the full negative return; do not rerun it.
 
 ## Global chord and real closure
 
@@ -38,7 +38,7 @@ The moving-knot note only excludes the fixed finite basis's exact cancellation. 
 
 The new negative-K belt applies R1404 SG to a true waist. Root reviewed embedding and8192-cell material gap>.32496169; the same future closed body needs D<1.62480845. Nonmirror proof0f36480c63eaf1f5ccdb50ac9f9a79db12a6e778/source081e619ee714f72d976a3872745b0874cbfa21aa add actual belt image change;4096×3200 full-halfperiod budget completed. This still pays no closed exterior or full tube.
 
-Original24/26 SG shoulder, radial20 and arclength14 returns failed; real-C12 remains pending native. Correct radial sourcee36adb5a006254ce5dd3feeba3f74dc5e6bb6c0a supersedes c594's invalid nested-hardD code. The distinct broken-mirror Fermi two-endpoint8-step budget completed and failed full joining. Global endpoint mirrors force radial g, local mirrors do not. New angular-dependent common-g all retained end moments are in f844984f17af44e3ff1a6be4e5a69085b0f5a5ed; full Gauss and actual Cartesian geometry remain to solve.
+Original24/26 SG shoulder and full20→14→12 pipeline returned failures, all now terminal and recorded. Correct radial sourcee36adb5a006254ce5dd3feeba3f74dc5e6bb6c0a supersedes c594's invalid nested-hardD code. The distinct broken-mirror Fermi two-endpoint8-step budget completed and failed full joining. Global endpoint mirrors force radial g, local mirrors do not. New angular-dependent common-g all retained end moments are in f844984f17af44e3ff1a6be4e5a69085b0f5a5ed; full Gauss and actual Cartesian geometry remain to solve.
 
 ## Strong waist and whole positive disk
 
