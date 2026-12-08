@@ -114,3 +114,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 同一W_p的三Kummer类在严格小域S=Q(E[2],√p,μ3)恰原负half分点多项式G_-(e_j)/G_-(e_k)，Vélu给p/4幂，逐G_S轨道trace/corestriction付S内等式；镜域χ与原2标签χ差−3p，故全球/3处真类restriction无损。v₃J≥10且短式B非Q₃立方或原K₃=Q₃√−3时，共同good模型depth>3/2、真实2p étale比较及参考CM半集对称迫γ₃为cube。18导子降至2；合已付2处删除给同一普通Hilbert三扩张/Cl(k)检验，未假定γ非零。
 核验：dd2509b5/14618完整修订源root全文核，height提出并审trace/Cor补丁；Vélu divisor、两χ及CM中央化、same semilinear descent、差单位和m≥11/6逐步核；Stacks09ZL全文根读。
 实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing.md完整证明及五表同步。
+在已付同一half多项式定理增补§5：任q≡1mod4、v_q(J−1728)>0，若q<P²（P为真实p^h层）则指定γ_p局部为cube；未分裂例外的各P乘积整除同一Gaussian Frobenius系数|b|≤√q。另v₃(J−1728)≥10且短式v₃A奇或原K₃分裂时，精度(w−6)/2>3/2及真实i半集对称删除3导子。逐项付奇接触范数核、偶接触原2标签Q_q有理导致的2幂小域下降；不重计原j0半多项式基线。
+核验：源e146c76d完整21888中新增7270由root/height全文独立核验；14618旧段逐字相同；P层饱和、真同一b乘积、局部2幂下降与3处严格阈值均核。
+实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。

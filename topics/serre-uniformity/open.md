@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing**（已证明）：[完整证明](results/R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing.md)。在已付同一half多项式定理增补§5：任q≡1mod4、v_q(J−1728)>0，若q<P²（P为真实p^h层）则指定γ_p局部为cube；未分裂例外的各P乘积整除同一Gaussian Frobenius系数|b|≤√q。另v₃(J−1728)≥10且短式v₃A奇或原K₃分裂时，精度(w−6)/2>3/2及真实i半集对称删除3导子。逐项付奇接触范数核、偶接触原2标签Q_q有理导致的2幂小域下降；不重计原j0半多项式基线。
+
 **R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing**（已证明）：[完整证明](results/R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing.md)。同一W_p的三Kummer类在严格小域S=Q(E[2],√p,μ3)恰原负half分点多项式G_-(e_j)/G_-(e_k)，Vélu给p/4幂，逐G_S轨道trace/corestriction付S内等式；镜域χ与原2标签χ差−3p，故全球/3处真类restriction无损。v₃J≥10且短式B非Q₃立方或原K₃=Q₃√−3时，共同good模型depth>3/2、真实2p étale比较及参考CM半集对称迫γ₃为cube。18导子降至2；合已付2处删除给同一普通Hilbert三扩张/Cl(k)检验，未假定γ非零。
 
 **R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice**（已证明）：[完整证明](results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md)。任原p≡5mod6、3∥p+1，把真实p+1邻点分三色，原二标签经共同三kernel差给每色κ=mκ(R)。所选色场不含原2根且精确torsion条件时真色和无限阶；δ1以B4自足rank0全付，δ−3仅留t/t+1∈2Q³。原p好二扭以色场p真歧/原2根场未歧覆盖δ=K五域支。两个实际Fourier点在D=Q√−3d_K的明确B_{b/d²},B_{bd²}下降；K≠Q√−3两点都无限阶、非平类时在Dζ3非同源。包含整J、孤立首层及11mod12；未冒称几何非同源或所有torsion例外已消。
