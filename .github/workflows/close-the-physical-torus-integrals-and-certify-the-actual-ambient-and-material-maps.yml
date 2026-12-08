@@ -1,0 +1,76 @@
+name: Price an integral-corrected torus and enclose the actual material and ambient maps
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/close-the-physical-torus-integrals-and-certify-the-actual-ambient-and-material-maps.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  whole_torus:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - task: global_period_area_mean_correction
+            source: scripts/r940_match_the_marked_periods_area_and_integrated_mean_curvature_of_the_actual_redistributed_torus_by_world_affine_maps_and_parallel_surfaces.py
+            files: |
+              actual-torus-affine-parallel-period-area-and-mean-curvature.json
+              actual-torus-affine-and-parallel-coefficients.npz
+          - task: directed_actual_endpoint_displacements
+            source: scripts/r940_enclose_the_actual_endpoint_bishop_frames_and_both_macroscopic_displacements_of_the_new_displaced_torus.py
+            files: directed-two-macroscopic-displacements-on-the-actual-displaced-torus.json
+          - task: directed_entire_material_and_ambient_maps
+            source: scripts/r940_enclose_the_material_jacobian_of_the_displaced_torus_over_its_entire_three_dimensional_domain.py
+            files: directed-global-material-orientation-and-ambient-embedding-of-the-displaced-torus.json
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    name: ${{ matrix.task }}
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_twenty_phase_relative_gram_spectrum_under_actual_ambient_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_sixth_regular_torus_state_and_exchange_its_actual_fine_focal_and_metric_active_sets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_eleventh_regular_torus_with_two_moving_normal_ball_rows_and_interior_time_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_marked_period_and_harmonic_registration_of_the_complete_eleventh_nonplanar_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_the_marked_periods_area_and_integrated_mean_curvature_of_the_actual_redistributed_torus_by_world_affine_maps_and_parallel_surfaces.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_material_jacobian_of_the_displaced_torus_over_its_entire_three_dimensional_domain.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_endpoint_bishop_frames_and_both_macroscopic_displacements_of_the_new_displaced_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_all_remote_normal_chords_of_the_regular_unwinding_axis_in_time_and_both_material_parameters.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47979077047
+          name: eleventh-torus-moving-normal-contacts-and-interior-time-continuation
+          github-token: ${{ github.token }}
+          path: topics/visible-flex-new-mechanism/original-finished-interior-time-torus
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
+      - name: Evaluate the actual whole-surface data
+        env:
+          SOURCE: ${{ matrix.source }}
+          OUTPUTS: ${{ matrix.files }}
+        working-directory: topics/visible-flex-new-mechanism
+        run: |
+          python "$SOURCE"
+          mkdir -p "$RUNNER_TEMP/complete-torus-result"
+          while IFS= read -r output; do
+            if [ -n "$output" ]; then cp -- "$output" "$RUNNER_TEMP/complete-torus-result/"; fi
+          done <<< "$OUTPUTS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.task }}
+          if-no-files-found: error
+          path: ${{ runner.temp }}/complete-torus-result/
