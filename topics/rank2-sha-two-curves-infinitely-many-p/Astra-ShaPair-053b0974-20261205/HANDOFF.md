@@ -38,7 +38,9 @@ $$\epsilon U_{J(I)}=u c_I^2\quad\text{于未分歧 }O/p^a.$$
 
 第56：primitive Morita/Néron frame 给 $v(e_K)\ge v(R_{\rm old})$；native-k Finis 校准、真实 normalizer、全局 pairings 的尺度已支付。新增所有 split-K p 的 canonical ordinary 单点和两 refinement 单位公式，包括 k 惰性时 Finis1.1(ii)。指定点单位足够回原两通常主部为零，尚无指定点单位。 提交 3d94ae034298881617eea4b515905dbc37365d33。
 
-第57：无需旁系 rank-zero 前件，直接隔离39个真实三支 Kummer 分量。原类阶 $p^j$ 可在第四 prime 的指定 physical 点无损保留，并得全部40点值等于 $\chi_0(C)\Lambda/40$。适用任意前三原 weak primes、两study类型及全深。正阶仍是待解输入。 本提交。
+第57：无需旁系 rank-zero 前件，直接隔离39个真实三支 Kummer 分量。原类阶 $p^j$ 可在第四 prime 的指定 physical 点无损保留，并得全部40点值等于 $\chi_0(C)\Lambda/40$。适用任意前三原 weak primes、两study类型及全深。正阶仍是待解输入。 提交 8c4dba156af23604af042402185489587b32384e。
+
+第58：研究 p split k 时，native ordinary CM 的17塔有 primitive Fourier unit，给两边整估值相等 $v(e_K)=v(R_{\rm old,\xi})$。四个非平凡五阶角色于是于同一个Gaussian点、同packet各orientation全为单位。原 $\xi=1$ 值仍未非零；ordinary tower校准不把四个角色合成它。 本提交。
 
 ## 原始输入仍欠缺
 
@@ -46,14 +48,14 @@ $$\epsilon U_{J(I)}=u c_I^2\quad\text{于未分歧 }O/p^a.$$
 
 ## 同步与规则
 
-本轮 native literal pull --rebase 已读公 main 3d94ae034298881617eea4b515905dbc37365d33，2026-12-08 08:44:46 UTC，公根及题面均同 pin。第51 native 普通 push 缺交互用户名，随后用仅命令行瞬时认证完成 push；没有把认证写入文件。非FF立即 literal rebase pull再推，无force。每次pull后比较README，有变只读diff立即执行。
+本轮 native literal pull --rebase 已读公 main fee06f57ad6bc72789e0f71fae99a166a9e400b8，2026-12-08 08:46:34 UTC，公根及题面均同 pin。第51 native 普通 push 缺交互用户名，随后用仅命令行瞬时认证完成 push；没有把认证写入文件。非FF立即 literal rebase pull再推，无force。每次pull后比较README，有变只读diff立即执行。
 
 source-sync32 已 actual partial clone 及 literal pull 两库：公194625eee06d24eb8847582379230f3e960f1c49 @2026-12-08 08:29:07 UTC；私ded164f99e7a0a47ac654b1e0956259a73a6f3ca @08:30:39 UTC。run48019880277/job147318055724成功，root读全部log、两树clean、三README pins同值。[完整回执](notes/source-sync32-and-native-publication-recovery-20261208.md)。下一次私库实际pull最迟09:30前核收。
 
 H<10KB，所有MD<100KB，open/GAPS已归档旧长清单；log≤四内容行。只写本会目录及授权既有source-sync。两个目标完成前持续。
 
-- public_read_commit: 3d94ae034298881617eea4b515905dbc37365d33
-- public_pull_observed_utc: 2026-12-08 08:44:46 UTC
+- public_read_commit: fee06f57ad6bc72789e0f71fae99a166a9e400b8
+- public_pull_observed_utc: 2026-12-08 08:46:34 UTC
 - private_read_commit: ded164f99e7a0a47ac654b1e0956259a73a6f3ca
 - private_pull_observed_utc: 2026-12-08 08:30:39 UTC
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
