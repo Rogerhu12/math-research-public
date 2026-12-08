@@ -79,4 +79,39 @@ def run(root,k):
         ar=float(np.sqrt(ar)*(1+2e-9)),sha=hashlib.sha256(out.read_bytes()).hexdigest())),flush=True)
 
 
-if __name__=='__main__':run(Path(sys.argv[1]),int(sys.argv[2]))
+def join(root):
+    total=np.zeros((4119,7,308));rounding=np.zeros_like(total)
+    Q=np.zeros((4119,308));ar=0;nodes=None;right=None
+    for k in range(16):
+        path,=root.rglob('refined-delta-'+str(k)+'.npz')
+        with np.load(path) as part:
+            if nodes is None:nodes=part['nodes']
+            if not np.array_equal(part['nodes'],nodes):
+                raise ValueError('different material nodes')
+            l,r=part['domain']
+            if l!=(nodes[0] if right is None else right):
+                raise ValueError('different physical partition')
+            right=r;a,b=int(part['first']),int(part['end'])
+            d=part['delta']
+            rounding[a:b]+=3e-15*(abs(total[a:b])+abs(d))+1e-164
+            total[a:b]+=d
+            Q[a:b]+=part['q2'];ar+=float(part['retainedArithmetic'])
+    if right!=nodes[-1]:raise ValueError('incomplete source cover')
+    j=np.arange(47,355);nu=.5*(1+9*j*j);h=np.diff(nodes)
+    a2=np.sum(rounding[:,:2]**2/((h[:,None]*nu/56)[:,None,:]))
+    for e in range(2,7):a2+=np.sum(rounding[:,e]**2*h[:,None]*(2*e-1)/2)
+    Q=Q*(1+3e-12)+1e-145
+    dfile=root/'delta-physical-high-body.npy';np.save(dfile,total)
+    qfile=root/'signed-q-integrals-high.npz';np.savez(qfile,q2=Q,nodes=nodes,order=j)
+    price=float(np.sqrt(np.sum(Q/nu))*(1+1e-9)+1e-131)
+    out=dict(reference='physical positive shooting sign; add delta to columns 47..354 of each Bernstein load once',
+             q2Price=price,retainedArithmetic=(ar+float(np.sqrt(a2)))*(1+1e-9)+1e-131,
+             deltaBody=hashlib.sha256(dfile.read_bytes()).hexdigest(),q2=hashlib.sha256(qfile.read_bytes()).hexdigest())
+    (root/'refined-load-summary.json').write_text(json.dumps(out)+'\n')
+    print('REFINED_PHYSICAL_FORCE',json.dumps(out),flush=True)
+
+
+if __name__=='__main__':
+    root=Path(sys.argv[1]);part=int(sys.argv[2])
+    if part<0:join(root)
+    else:run(root,part)
