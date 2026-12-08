@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes**（已证明）：[完整证明](results/R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes.md)。真ξ定义B:y²=x³−Tx²+Q*x，∆B=−16dI²(Q*)²、真有理2-isogeny且非CM，Lemos给全p>37满像。五行整恒等式使每个原pole精确v(jB−jA)=vG，惰trace0、裂全P Frob=±I。固定q_d=5,7,13,19,43由trace-maximal order及六槽centralizer必除I Q*；若q_d不在真p-free奇支撑D_p，Ribet同f得p≤(q_d+1+2√q_d)^dim S₂(256D_p)，含p位finite-flat及p|D_p另项。固定容器给同一有限新形式/大p有理2-tors曲线表，全P另由Hermite有限表。
+
 - **R2119-one-doubled-ray-character-on-all-ordinary-contacts-and-actual-shallow-poles**（已证明）：[完整证明](results/R2119-one-doubled-ray-character-on-all-ordinary-contacts-and-actual-shallow-poles.md)。原h层的真double角色经有限平坦商付p惯性，给全部真实浅pole同一primitive左行Σp^{h−e_r}c_r L_r(π/π̄)=24(1−π̄/π)Nb/(P√−d·δ) modP，连同同ξ右行Lm=cusp值。全u≥2h及指定普通列须有全坐标非零左核；collective一次计semilinear集合使Q*至少H/3−O(H/T_j)质量满足u≥2h−2j+2或真shallow residue非零。射线素+原参数CRT的真contact可强迫另一个一阶浅pole，任多深pole仍允许。
 
 - **R2119-one-nearest-cm-root-at-each-prime-among-all-original-cartan-fields**（已证明）：[完整证明](results/R2119-one-nearest-cm-root-at-each-prime-among-all-original-cartan-fields.md)。同一E的所有实际商域一起计：跨域CM生成元交换子及relative cusp给任两根在每处O(log D*)碰撞，每个q及∞只配全体最近一根。原各域n_i因此共享t+1个位置，得有效ΣT_i/(U_iΠ_i)≪1+t（写明height与小层分支）。R1838真compositum次数2^ωP、统一Siegel后，在D*≤P^M有Σmin(n_i,√P)^{1−ε}≪M,ε1+t；任一域≥√P（尤其一/二域）使整个P≪(1+t)^{2+ε}，总有logP≪(1+t)^{1/2+ε}。

@@ -12,7 +12,7 @@
 
 ## 当前推进与尚未覆盖
 
-root串行formal及五表，代理HOLD main。双层左右行23607本次正式；kummer实际2-isogeny辅助曲线20704源6146448d759a00845c3a6d2297951e241ca178da已冻root读前11700，待余下与primary核；height继续同一ξ的Fermat-log两矩及活跃contact量词，global继续原double的真实消费者，未冻不预支。[open](open.md)、[GAPS](GAPS.md)保留全部未付量词；fixed E/域/S有限不替代全体E/Q绝对原p界。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续下项，不以时长、环境或阶段结果停。
+root串行formal及五表，代理HOLD main。双层左右行23607已56ac5538、immutable formal11f52c87逐字核；kummer实际2-isogeny辅助曲线20704源6146448d759a00845c3a6d2297951e241ca178da已root/height全文及primary、五行代数核，本次正式；height继续同一ξ的Fermat-log两矩及活跃contact量词，global继续原double的真实消费者，未冻不预支。[open](open.md)、[GAPS](GAPS.md)保留全部未付量词；fixed E/域/S有限不替代全体E/Q绝对原p界。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续下项，不以时长、环境或阶段结果停。
 
 
 ## 新完成：doubled
@@ -20,6 +20,16 @@ root串行formal及五表，代理HOLD main。双层左右行23607本次正式�
 **R2119-one-doubled-ray-character-on-all-ordinary-contacts-and-actual-shallow-poles**（已证明）：[完整证明](results/R2119-one-doubled-ray-character-on-all-ordinary-contacts-and-actual-shallow-poles.md)。原h层的真double角色经有限平坦商付p惯性，给全部真实浅pole同一primitive左行Σp^{h−e_r}c_r L_r(π/π̄)=24(1−π̄/π)Nb/(P√−d·δ) modP，连同同ξ右行Lm=cusp值。全u≥2h及指定普通列须有全坐标非零左核；collective一次计semilinear集合使Q*至少H/3−O(H/T_j)质量满足u≥2h−2j+2或真shallow residue非零。射线素+原参数CRT的真contact可强迫另一个一阶浅pole，任多深pole仍允许。
 
 核验：23607 root/kummer五节全文，height§1–3；root母稿19576全文核finite-flat quotient、free Kisin模块和2h local comparison；新24系数、eps负分支、全部shallow行、cutoff整数边界及CRT真实含义逐项通过。
+
+
+本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：auxcurve
+
+**R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes**（已证明）：[完整证明](results/R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes.md)。真ξ定义B:y²=x³−Tx²+Q*x，∆B=−16dI²(Q*)²、真有理2-isogeny且非CM，Lemos给全p>37满像。五行整恒等式使每个原pole精确v(jB−jA)=vG，惰trace0、裂全P Frob=±I。固定q_d=5,7,13,19,43由trace-maximal order及六槽centralizer必除I Q*；若q_d不在真p-free奇支撑D_p，Ribet同f得p≤(q_d+1+2√q_d)^dim S₂(256D_p)，含p位finite-flat及p|D_p另项。固定容器给同一有限新形式/大p有理2-tors曲线表，全P另由Hermite有限表。
+
+核验：20704 root/height全文及Lemos1.1/BMS8原文独审；root BigInt逐系数验五行A³G、D0²和互补cubic乘积，核所有真pole避2AdD0、q_d六槽、p位finite-flat降层、同f全部探针及SL2全层Hermite。
 
 
 本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -409,3 +409,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 原h层的真double角色经有限平坦商付p惯性，给全部真实浅pole同一primitive左行Σp^{h−e_r}c_r L_r(π/π̄)=24(1−π̄/π)Nb/(P√−d·δ) modP，连同同ξ右行Lm=cusp值。全u≥2h及指定普通列须有全坐标非零左核；collective一次计semilinear集合使Q*至少H/3−O(H/T_j)质量满足u≥2h−2j+2或真shallow residue非零。射线素+原参数CRT的真contact可强迫另一个一阶浅pole，任多深pole仍允许。
 核验：23607 root/kummer五节全文，height§1–3；root母稿19576全文核finite-flat quotient、free Kisin模块和2h local comparison；新24系数、eps负分支、全部shallow行、cutoff整数边界及CRT真实含义逐项通过。
 实际pull回执：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes.md完整证明及五表同步。
+真ξ定义B:y²=x³−Tx²+Q*x，∆B=−16dI²(Q*)²、真有理2-isogeny且非CM，Lemos给全p>37满像。五行整恒等式使每个原pole精确v(jB−jA)=vG，惰trace0、裂全P Frob=±I。固定q_d=5,7,13,19,43由trace-maximal order及六槽centralizer必除I Q*；若q_d不在真p-free奇支撑D_p，Ribet同f得p≤(q_d+1+2√q_d)^dim S₂(256D_p)，含p位finite-flat及p|D_p另项。固定容器给同一有限新形式/大p有理2-tors曲线表，全P另由Hermite有限表。
+核验：20704 root/height全文及Lemos1.1/BMS8原文独审；root BigInt逐系数验五行A³G、D0²和互补cubic乘积，核所有真pole避2AdD0、q_d六槽、p位finite-flat降层、同f全部探针及SL2全层Hermite。
+实际pull回执：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
