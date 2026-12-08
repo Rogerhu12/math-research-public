@@ -1,0 +1,11 @@
+{
+  "eta": "1/4000",
+  "positive_link_curvature": "1/100",
+  "initial_t": "-399/401",
+  "terminal_t": "49/50",
+  "lambda": "3/200",
+  "exact_shoulder_arclength": "1/25",
+  "transition_end_arclength": "2/25",
+  "precision_bits": 160,
+  "cells_each_bend": 40000
+}
