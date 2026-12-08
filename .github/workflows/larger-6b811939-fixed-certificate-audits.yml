@@ -1,0 +1,95 @@
+name: larger-6b811939-fixed-certificate-audits
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-fixed-certificate-audits.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read_rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Partial clone, actual pull, immediate rules check
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/admin-read"
+          cd "$RUNNER_TEMP/admin-read"
+          admin_before=$(git rev-parse HEAD)
+          admin_code=0
+          git pull --rebase origin main || admin_code=$?
+          git diff "$admin_before" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          printf 'ACTUAL_PULL_RETURN %s\n' "$admin_code"
+          printf 'READ_HEAD '
+          git rev-parse origin/main
+          date -u '+READ_UTC %Y-%m-%dT%H:%M:%SZ'
+          printf 'ROOT_RULE '
+          git rev-parse origin/main:README.md
+          printf 'TOPIC_RULE '
+          git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md
+          printf 'DEFINITION_RULE '
+          git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md
+          test "$admin_code" -eq 0
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+  sp:
+    name: Frozen full-sphere geometry and exact polar transport
+    needs: read_rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Verify the complete immutable native reviewer
+        shell: python
+        run: |
+          import base64, hashlib, json, os, pathlib, urllib.request
+          oid='ef44925757d21aa419a82ab444e604b584c766a9'
+          size=7584
+          request=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+          with urllib.request.urlopen(request,timeout=60) as response:
+              item=json.load(response)
+          assert item['encoding']=='base64' and item['sha']==oid and item['size']==size
+          data=base64.b64decode(item['content'])
+          assert len(data)==size
+          assert hashlib.sha1(('blob '+str(size)+'\0').encode()+data).hexdigest()==oid
+          with (pathlib.Path(os.environ['RUNNER_TEMP'])/'fixed-certificates-native.cjs').open('xb') as target:
+              target.write(data)
+          print('Verified pure source',oid,size,hashlib.sha256(data).hexdigest())
+      - name: Complete original cold source, all specified proof budgets
+        shell: bash
+        run: |
+          set -euo pipefail
+          node "$RUNNER_TEMP/fixed-certificates-native.cjs" sp
+  osc:
+    name: Fixed-shoulder continuous distance-layer certificate
+    needs: read_rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Verify the complete immutable native reviewer
+        shell: python
+        run: |
+          import base64, hashlib, json, os, pathlib, urllib.request
+          oid='ef44925757d21aa419a82ab444e604b584c766a9'
+          size=7584
+          request=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+          with urllib.request.urlopen(request,timeout=60) as response:
+              item=json.load(response)
+          assert item['encoding']=='base64' and item['sha']==oid and item['size']==size
+          data=base64.b64decode(item['content'])
+          assert len(data)==size
+          assert hashlib.sha1(('blob '+str(size)+'\0').encode()+data).hexdigest()==oid
+          with (pathlib.Path(os.environ['RUNNER_TEMP'])/'fixed-certificates-native.cjs').open('xb') as target:
+              target.write(data)
+          print('Verified pure source',oid,size,hashlib.sha256(data).hexdigest())
+      - name: Complete original cold source, all specified proof budgets
+        shell: bash
+        run: |
+          set -euo pipefail
+          node "$RUNNER_TEMP/fixed-certificates-native.cjs" osc
