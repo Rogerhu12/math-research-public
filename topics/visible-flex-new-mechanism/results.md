@@ -121,3 +121,6 @@
 
 
 - [第36真腰球面和未解决的reserved锥阻挡](notes/2026-12-08-four-small-waist-steps-retain-the-thirty-sixth-sphere-and-its-unresolved-reserved-cones.md)：48028338969仅4个微小真步，reserved全InsufficientProgress；2J.3751257038/.3838956222，内球违约1.99197e−9贴原2e−9容差，旧Q Gram5.208185反增。不作严格管或共同g进展；下一使用新的整场当前primal构造而不重复旧锥。
+
+- [原 Bour 圆管在任意连续材料注册下的 265.228 ppm 下界](results/R940-the-normal-holonomy-of-the-certified-closed-bour-axis-forces-more-than-265-ppm-of-metric-distortion-under-every-continuous-material-registration.md)。初末法向输运角分离，定量结果也排除了这一族的充分小非圆扰动。
+- [直接改变空间轴后的五个恒定法向输运角和十五个真实非圆截面](results/R940-genuine-spatial-axis-deformations-hold-the-normal-holonomy-fixed-over-the-entire-pitch-path-and-produce-asymmetric-equal-area-tori.md)。保截面周长与总面积，十二个输入通过 sampled 焦门，完整度量归一仍有可测余差。
