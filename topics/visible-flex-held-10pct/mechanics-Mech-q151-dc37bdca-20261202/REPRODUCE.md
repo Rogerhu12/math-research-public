@@ -294,3 +294,13 @@ V2沿原13档Armijo和2e−5驻定条件；实际完成源与面按owner核验�
 ### 467：456四步保存场的原归档核验
 
 [H040软指自由270°纯读作业](parameters/read_H040_soft_free270_after_the_456_material_continuation_4f20805d_job.json)使用原8825 B读器，参数仅把已审prebound的archive=null替换真实456 ZIP。它重验冻结九个源/自然框架成员、原物理模型和生产计划、已受历史前缀与未完材料游标；不积分、不重新求平衡。恢复入口仍为restore_2453_measured_field_and_material_sources.json，以实际新输出的SHA为准，不沿用455两步收执替代新四步。生产JSON中r=.01721657527494047未驻；当前无新终场独立源或面网通过记录。
+
+### 468：只按实际共同源比较触发F51
+
+[H6 V2作业](parameters/contact_H060_fixed_free80_correct_F51_after_the_verified_461_common_G5_field_4f20805d_job.json)使用原38650 B/1b738e8e…脚本，内部调用原31339 B/642e676b…注册器。新参数绑定真实461 ZIP与466完成收执；旧完整8192场及G5/G3完成累加器来自原档。只因原共同G5中面差2.04895392167%而增24角方向，4197→4221；新方向的材料功真实计算，原驻点/Armijo/2%不改。退出0仅代表主源驻定与原输出齐全，独立源和共同中面仍分别验收。实际新平衡尚待本批回执。
+
+H8同步90°的[实际24步和四源三面](results/source_receipts/H080_soft_sync90_24_steps_four_sources_and_middle_space_gate_4f20805d.json)已经核验。后续若作必要中面空间加密，必须绑定此处真实native报告路径与SHA；旧restore中的别名路径不存在，不能据别名猜读。原654空间外/内已过，中面仍差3.551274258%，不扩新门。
+
+[隔离验证原作业](parameters/verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_job_4f20805d.json)的workflow来源改为执行提交内同一路径Git blob，再验原SHA。验证器11588 B/d1b4e685…；恢复与窄暂存断言逐字保持，尚待实际verified输出。R150双pull实际完成，来源见[操作收执](results/source_receipts/actual_466_sparse_path_failure_467_read_and_R150_pulls_4f20805d.json)。
+
+[H4软自由270°四步续算](parameters/H040_soft_free270_curvature_direction_continue_four_accepted_steps_and_209_trial_tiles_4f20805d_job.json)只替换456参数的continued_archive/receipt/restore；worker184a1ac6…、四环分块、270分钟守卫、原fine Gram与接触门保持。真实467 pure已验证4步和原2步前缀，i4 alpha1当前209/2218，不从旧1630块重来。恢复全60成员，原九个冻结件及所有既有已完材料块保持。r=.01721657527494047仍未驻，未来纯读模板的execution/archive继续为null，必须等本次真实归档。

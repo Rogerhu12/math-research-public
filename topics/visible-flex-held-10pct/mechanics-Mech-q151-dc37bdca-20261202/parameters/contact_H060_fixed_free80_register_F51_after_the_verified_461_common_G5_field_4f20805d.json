@@ -1,0 +1,78 @@
+{
+  "schema": "q151-h060-fixed-free80-conditional-f51-geometry-v1",
+  "entry": [
+    "scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py",
+    "642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7"
+  ],
+  "accepted_447": [
+    "results/runs/47965379183/extension-1-read-H060-fixed-free80-paired-8192-work-after-the-434-continuation/output/actual_H060_fixed_free80_paired_material_work_and_current_8192_field.json",
+    "6baa76d7aa137119587c8e10de71e432ef415aae3743cb28d57f9fc5ad6056be"
+  ],
+  "comparison_4185": [
+    "results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json",
+    "fb551faa6aa98425ae04f16f264f2333a25982dc871448e5c21ad89a68cbd249"
+  ],
+  "old_geometry_plan": [
+    "parameters/contact_H060_fixed80_two_radii_actual_12_phase_4f20805d.json",
+    "c342725400783daa0c22925e511172ed41be627b42f533f8e92ad9abaf355d37"
+  ],
+  "registered_4197_frame": [
+    "parameters/contact_H060_dual_pressure_4197_from_actual_4096_4f20805d.json",
+    "94ad9224dcb63555bb4fc69751c710f08a21fb03914d2dbdcf2253b7436c9c03"
+  ],
+  "native_capture": [
+    "results/runs/47350839421/extension-1-contact-H060-soft-free-out270-checked-phase-saved-G5-readback-spectrum/output/captured_native/capture.json",
+    "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442"
+  ],
+  "native_frame": [
+    "results/runs/47417867513/extension-1-contact-H060-fixed-out80-two-actual-pressure-radii-and-12-real-material-phases/output/reference/frame.json",
+    "2aa7299acd4fb2dfdfe5f6ca5a7c44f991f77da4270c867f56c982a64da14b37"
+  ],
+  "implementations": [
+    [
+      "scripts/contact_F15_30deg_fine_4f20805d.py",
+      "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73"
+    ],
+    [
+      "scripts/contact_F15_append_direct_midphases_4f20805d.py",
+      "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4"
+    ],
+    [
+      "scripts/contact_common_phase_carrier_fields_4f20805d.py",
+      "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae"
+    ],
+    [
+      "scripts/contact_footprint_shell_embedding_4f20805d.py",
+      "eb3d743a3afa7c40126c38d7df7eef9365208bbb291151a9b8c07b9c32e16ae2"
+    ],
+    [
+      "scripts/contact_footprint_source_tangent_4f20805d.py",
+      "f2938b8eaf98f0c70a95357be39cb53a9ed942ff376906af903026b4c6835b3a"
+    ],
+    [
+      "scripts/contact_parent_stream_rule_4f20805d.py",
+      "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+    ],
+    [
+      "scripts/contact_multiple_source_tiles_4f20805d.py",
+      "59ebee12c57568607da8feff70e896134d7105198479229c3c705a28ffeadfdd"
+    ]
+  ],
+  "completed_4197_receipt": [
+    "results/runs/48021038067/extension-1-read-H060-fixed-free80-after-the-461-signed-replay-and-independent-sources/output/actual_H060_replayed_8192_field_independent_sources_and_original_face.json",
+    "4059ef706768fb6db1fd3180255ee6a8bae83b507e4bde1e569b634f0fe4e9a5"
+  ],
+  "completed_reader_request": [
+    "parameters/read_H060_fixed_free80_after_the_461_signed_replay_and_independent_sources_4f20805d.json",
+    "d119926f44590d51d267d783d427526274f3d94c240531eac62085737f5d75aa"
+  ],
+  "archive": {
+    "run_id": 47999128853,
+    "job_id": 147249716262,
+    "source_commit": "38505603724742a9de445ca124e214da7aea2666",
+    "archive_id": 16148726064,
+    "archive_name": "q151-extension-47999128853-1-H060-fixed-free80-replay-z-x0-x1-and-continue-3040-independent-tiles",
+    "archive_bytes": 192648,
+    "archive_sha256": "a292f1189c6eb28c198e13f095e77b98bcda30bccd92c5565bbe3d6877afa87e"
+  }
+}

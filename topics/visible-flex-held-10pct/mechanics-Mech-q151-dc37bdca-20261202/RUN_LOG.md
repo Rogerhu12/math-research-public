@@ -1,66 +1,10 @@
 # q151 力学计算记录
 
-会话：Mech-q151-4f20805d-20261202。模型、几何、材料与验收门保持 REPORT 的定义。已通过数值直接沿用；受理试步、工作流完成与物理收敛分别记录。
+会话：Mech-q151-4f20805d-20261202。模型、材料与门槛沿用REPORT；接受试步、作业成功和物理收敛分别记录。
 
 ## 完整历史
 
-[截至465的完整运行记录](https://github.com/Rogerhu12/math-research-public/blob/bf0460e43ce7b97938effc73ebaea1b721999169/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md)，63588 B，SHA-256 `d89ab79f76de07a1c068283d14d3c1f48abf1b1e33c124491d05ba1fa52b06d4`。该不可变原件保留440–465的过程、失败、修复、运行来源及更早历史链接。当前文件保留最近三批并继续追加；科学结果、报告和复现入口不因本次历史归档改变。[当前缺口](notes/global_4f20805d/GAPS.md) · [报告](REPORT.md) · [复现](REPRODUCE.md)
-
-## 463：实际恢复后的执行登记与报告边界修正
-
-462通过最新main条件更新发布为a9cd4ded055a561fa23a153c42a919915b0c88f1，8件逐项读回；首次瞬态GraphQL错误后读取新父提交重试，没有强推。实际run48000530125：H2新方向job147254321362、H8固定自由50新方向147254321530、265续算147254321304、275续算147254321238。06:27 UTC前已实际通过原字段及归档恢复并进入Step7；H6的461 job147249716262也仍在原数值步。本轮尚未接收这些作业的新数值场，不改变七个原手持门。448 H8同步返310在06:30:14实际仍为Step7，后续只在真实归档出现后绑定原纯读。
-
-REPORT按固定原表27398df2202ee722f802f2ffcf6bbb94e663281d校正：六个近零幅场到B的RMS采用自然A面积权重。六个RMS原数不变；同表的实测反力支持释放两谐波后的一阶下降方向，分类保留数值精度限定。开头明确0.6 mm只控瓣方位的往返会经过近零幅段；既有细步37点平台、42.5°时.7568 mm写入相应方位历程。临界厚度仍指松弛井鞍并合，h/h³的包络斜率限自由壳内能。新正文99822 B/545e1c0550a59a9dc845c4666a882cf57cef0bf368319052e2e430ed288078aa，原60820 B前缀、4754 B末段和25图保持。[修订逐字依据](notes/report_actual_area_weight_and_phase_only_scope_463_4f20805d.json)
-
-H6的F27→F51条件几何模块经作者、独立审查和root全文核对：31339 B/642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7，空模板2763 B/34e6c393686f0288dc09b3d30cc221d02dad1be01f9327a84b7a893b5a05c937。三个真实来源槽仍为null，没有执行job。只有当前已签8192主场及完整4436块G5同场中面原比较>2%才可构造新24列。旧x/d与A/W/H0嵌入块逐字保留，新24材料功须实际计算；8192两环是新累加器的分块选择，不冒充原434游标。此处未运行编译、积分或新平衡。[审查边界](notes/H060_F51_conditional_geometry_source_review_4f20805d.json)
-
-463矩阵含R147规则pull和448归档纯读；下一次实际双仓完成截止07:08:19 UTC。现有物理作业不重复派发。提交前的GitHub分支读取遇一次Transport closed，保留全部改动后退避重试。
-
-GitHub连接06:47恢复。448真实artifact16141913140于06:41:30 UTC生成，2425249 B，GitHub digest 8c4b5e49cfe9723c0c6ac0253a47c471a61c4bb95fd4874bdb3198666cfdb165；实际Step7为failure、8–12均success，停止记录4675 B/ec7ae35b60f120ed3351057cbf7fda3325c94cede5cf0da0f6ef4dd980f5a881为保存游标后的TimeoutError。纯读计划只将已核prebound的archive=null替换为该真实身份，其他字段逐字结构相同；原9809 B读器不变。run.json35883 B/fcd3a41330f61dbe6d42db06b67cc28785dda27bff25899d6dace59c54944fe7核明源10dc568f…与原物理CLI；完整ZIP的内容校核由本次纯读执行，尚不预报新场。
-
-06:41:57 R147旧job重跑请求先遇App HTTP503；恢复后实查没有新attempt，再请求得到GitHub明确403：同一run内H6仍在运行，不能重跑其中规则job。因此本批从新矩阵启动规则pull，不中断H6。该403不是新的权限判定或科学失败。
-
-
-## 464：310°六步实场接续与F51条件修正入口
-
-463已条件更新为32d796ff3243ab70908c284b07f4d5e956398ef7，15件逐件读回。实际run48006481377的纯读job147273906634与规则job147273906729均success。R147公开／私库真实pull于07:03:58.098690／07:04:01.211451 UTC完成，三份README均未变；rules.json1548 B/4544fc7a42acbdba43c7245732e9adc937cfe62991d196ee75966e4a872c006e，固定a7d39332cad89f9941c5defb62b18c7c099eb823。R148计划07:40触发，实际公开pull最晚08:03:58 UTC；只重跑已结束463中的规则job，不重复数值作业。
-
-310°纯读22345 B/1dc01950e70049021cfbc8f4ec7e4cc73e727360a27ba54455901d22160102d1确认448归档六个受理步，前四步保持。x=d6bd6774…、d=374708ff…，原G5/4096 r=.00017291757153942757未达2e−5；膜.009940266273674395 J、弯.09246685309887455 J、总势.10269960189408094 J。每指13.270772908356458／13.265628167577232 N、合矩−.4043656178909634 N·m仍是未驻迭代读数，不替换604峰。i6方向64df6ed5…全步试场749878ec…已277/2218块，余1941；没有终场源和面网。接受NPZ383314 B/29cb9ffe…、割线与所有真实材料游标签名见[小收执](results/source_receipts/actual_463_H080_sync310_six_steps_and_R147_4f20805d.json)。
-
-464物理参数3067 B/6058cf370ec07f8c50c7bbf7067354788dabb9bf312b51d94fed5a039aa80d24，job676 B/695e67f4e139e8dddd951b80035f00faf60ff5559ae05fc0c8103d8a1b207b70，只把原448参数continued_archive换为真实448 ZIP16141913140/2425249/8c4b5e49…。原14979 B/11c966f9…三列worker、381 current_receipt和origin不动，恢复六步与i6游标接算；不能把新463 pure回执替换旧origin。新作业实际ID待发布后记录。
-
-F51 V2源码38650 B/1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7与空模板2565 B/fd61f2fc681ffa3a2efe49fbdef6e2748293a5f4511ff794c3c3cc8ddd701eb1经作者、独立与root全文核对，尚未编译或运行。V2补上初始已签源在LRU淘汰后的直接恢复、实际trial材料成员登记和完成96×512面的owner核验复用；不改积分或阈值。只有当前4197场完整4436块G5共同中面与4185原量差仍>2%才绑定三项真实来源并运行一个V2 job。无需单独重复派stage1，不另加G3或面网触发门。[条件入口审查](notes/H060_F51_conditional_driver_v2_source_review_4f20805d.json)
-
-完整461／462／463 runtime检查点保持各自不可变已发布提交，当前路径改用既有小定位格式；科学原始结果与已接受数值不变。REPORT只更新当前310°行，原60820 B前缀、4754 B尾段与25图逐字保留。
-
-
-## 465：105°真实归档接收与F51纯读恢复合同
-
-464已发布b2dc5cc9e0ee0642387ef2bb05ab044fc584f383，18件逐项读回。实际run48009637808/job147284225756为H8固定同步返310六步续算；07:29:22 UTC两准备已成功、Step7运行。其末场仍以463实读为准，没有提前登记新受理步。其余七个物理job也仍在算，唯452按下列真实归档转入纯读。
-
-452 run47975698215/job147172464533的真实ZIP16145967520于07:41:51 UTC生成，3266804 B，官方digest7e0644c9d4ef93361a88afc734a978d1709ada50bbb01e517c9fdf3172b2c0a0。Step7 failure、8–12success；小stop5156 B/1cbe96440a87c590a28308384804f18773aa9f3a5d40110922eb96d0b6e73c03固定e2c05e9f458e8b099fca5cf6361e36879697b9c9，原type=TimeoutError、error=Accepted penalty field and gradient saved。run.json元数据175502 B，未读这个大原件。参数2220 B/52b7972ba4b52e6d9270b828f186bc45353d0e4f5ed589973793dbcd20dfb331只将已核prebound的archive=null填成真实身份，job494 B/6d164dc34bb3dea6cd9477c12753b95a9caf90365e70b0cead8514785e7b79e9，原4783 B/2bf41eed…读器不变。21步/i21/2009为上次基线，新场待实际465纯读。 [真实归档与绑定](results/source_receipts/actual_452_H040_sync105_archive_and_465_read_binding_4f20805d.json)
-
-为定位105°收敛速度，按原worker、原纯读和完整451实场46551 B/9be4738e…核源码：实际rect8投影梯度不能被uniform-only余力替代，Nmm与J转换及曲率缩步单位相符。i17–20的原受理降能仍可分辨，i21没有决定；未发现具体停滞缺陷，因此保留原数值入口和全部材料工作，没有另起方向或验收门。
-
-F51专用纯读49323 B/130abd9c439a454d68547523f27da640605a1c96f5b8aea176f42e5d648c7edf，空模板810 B/ab641cad1bbc44b848624e3f29a2152b9c9209b0dfd59e1b7a8aa18038e9e651，已通过作者、独立与root源码审查，尚未编译或运行。修复纯读对continued的恢复判定：必有上一真实读回，旧F51成员须覆盖，游标owner与已受链保持、done不倒退、同done的payload相同；缺失或退化时保留上代来源。新accepted g直接核到对应真实trial的gradient SHA。物理V2、4197→4221条件和2%门不变。 [审查](notes/H060_F51_pure_reader_recovery_contract_review_465_4f20805d.json)
-
-R148于07:37:20只请求重跑已完成463的rules-refresh；实际attempt2/job147292681076双pull07:46:47.878607／07:46:52.293289 UTC完成，三份规则未变。rules1548 B/5513e7e8222b3534209a05c430142dbaeb5d32c68b33b9058ba8d5879ae445b4、run1700 B/5cfb292a0ae6dcdc2f1f8ea399a968be78e97e0155ed8b314bafd830033d7e6c固定a583f4878757b0bd6a61adad0e4183f247e2bea2。R149计划08:10触发，公开实际pull最晚08:46:47 UTC；以下次真实收执为准。 [R148原证据](results/source_receipts/actual_R148_rules_pulls_before_batch465_4f20805d.json)
-
-当前旧changed-file清单和其他mjs候选没有可确认的安全回收池，未修改科学文件、活动catalog或459恢复器；容量继续按真实树差量计。完整464 runtime保留在其已发布固定提交，现路径转小定位；REPORT/GAPS数值与图本批不改。
-
-## 466：两份完成归档的纯读、R149与105°读回边界
-
-H6 461 run47999128853/job147249716262（源码38505603724742a9de445ca124e214da7aea2666）Step7、12成功，实际ZIP16148726064／192648 B／a292f1189c6eb28c198e13f095e77b98bcda30bccd92c5565bbe3d6877afa87e。原小报告11746 B/63e070d145d634e89cf8f789f397cea4c9b4fca4c75b059e91d676f0b712b695和4360 B/6dffd1bba48132d05e6fb540d3585f5edaf1142820206eb508d4a9bcf580a919已全文核：G5完成4436/4436、G3完成2614/2614；三主残差为8.124101155847779e−6、7.272113126606226e−6、1.1751504041691746e−5。当前G5中面峰.003188791538850937，对原4185峰.0031234546695618997的相对差.020489539216659122，仍>2%。本批以原9136 B纯读器核真实ZIP的场、数组、来源和游标；读回前不启动F51、不重算原8192场。原primary投影仍037efb22…，原z→x0→x1验证通过。
-
-H8软指同步90° 457 run47983889243/job147199539676（源码3eee5a799562a176ff88004a3ecae4a4485642ed）Step7成功、Step12失败；未读取失败日志，不猜拒绝原因。实际ZIP16148518740／1415228 B／256cc5c63938375ae33ac363d6ac5a66f95248541f0a273a318b927a1a879d20已保留。原11611 B精确投影纯读器和既有prebound仅填真实归档；新场步数、余力、源与面仍待实读，不能由Step7成功推定收敛。
-
-465的H4返105°纯读得到17548 B部分记录，source_read_complete=false，固定1d1d2cb6689d825fc2862bc860cd0b6dca315fe1。26条保存记录中原21条前缀匹配，但新5条尚未全部验过；报告保持上一完整读回。i21实际Armijo右端−3.3394941282149e−10 Nmm，与旧meta斜率重乘的−3.3394941282149004e−10差一ULP，实际降能−1.8614060266486376e−6 Nmm对两者均受理。原执行路径会重新计算方向内积；正在核真实运行斜率来源和ZIP成员，不能假定未归档的jsonl存在，也不放宽实际Armijo、2e−5或2%。本批不启动H4物理续算。
-
-R149实际run48006481377/attempt3/job147308521399，双仓真实pull于08:18:29.824624／08:18:37.028573 UTC完成，三份README未变。rules1548 B/e5b42d14b03faaeccc6bfc8c0a70597691ef82b51f3296df81f31c1abe909b3b、run1700 B/9ec1b74fa5b77acb01c046221aac17028e4c69d4aa3c4101f696dca79374860a固定e5075d8e720ffc437b462fdd55e3a2ccb895b999。下一次公开实际pull须早于09:18:29 UTC，计划08:45提前重跑唯一规则job，不重复数值作业。
-
-本次将较早RUN_LOG历史指向完整465固定原件，保留最近三批；465完整runtime同样保留不可变原件、当前路径改小索引。REPORT/GAPS和接受的JSON/CSV/PNG不变。旧439的33份未驻标量记录按固定465原件定位，原正文共169631 B；排除初始登记场与当时current，不改451完整纯读、任何model/marker/owner。独立map和恢复器在原manifest读取前还原工作区，原manifest仅插155 B，逆去插入精确回到93736 B/519ee53a…。39件总净减121405 B；实际首遍恢复、幂等、外改拒绝及窄发布暂存由本批隔离Git作业验证，当前只通过静审。[实际来源和绑定](results/source_receipts/actual_461_457_archives_R149_and_465_reader_boundary_4f20805d.json)。
-
-本批另派[452实档成员探针](parameters/read_H040_return105_452_zip_trial_log_members_and_i21_scalar_records_4f20805d_job.json)：整ZIP、三份已签i21小JSON和direction四数组均直接读原档；记录JSONL有无及匹配原行、已保存delta/gradient的精确有理内积，不调用原求解器、不修旧断言。日志未核到前不宣布存在。源码9732 B/ed3d8f1d…经作者、独立与root静审，真实执行待作业。[两项非数值入口审查](notes/batch466_pure_evidence_and_exact_scalar_recovery_review_4f20805d.json)。
+[截至467的完整运行记录](https://github.com/Rogerhu12/math-research-public/blob/9030b756ab9804480fbbeea11203c273fd1c0caf/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/RUN_LOG.md)，15835 B，SHA-256 `f4f121e439b5b3f7476412e3ee46f0f3793ac359d9d6c23fcc92c1392003453f`。该固定原件保留463–467与更早完整历史链接，包括失败及恢复过程；当前保留467并继续追加。工程数值、图和复现入口不因历史归档改变。[当前缺口](notes/global_4f20805d/GAPS.md) · [报告](REPORT.md) · [复现](REPRODUCE.md)
 
 ## 467：456实际四步归档、466执行号与R150请求
 
@@ -73,3 +17,15 @@ R149实际run48006481377/attempt3/job147308521399，双仓真实pull于08:18:29.
 466已发布e15e7bb461c0e8708a7dc0f633e3eb9664dc8dde，55件逐一读回，B199689049 B。实际run48021038067：H6 pure147324342039、H8 pure147324342062、105探针147324342125、隔离恢复147324342123。08:45 H6/探针/隔离作业Step6，H8随后获runner；没有真实读取或隔离测试结果。完整466 runtime留固定提交、当前改小定位。REPORT/GAPS接受值与图不变。
 
 R150于08:43:31 UTC只重跑已完成R149规则job147308521399，官方接受请求；源码32d796ff3243ab70908c284b07f4d5e956398ef7/run48006481377，真实下一次pull仍待回执。R149实际公开pull08:18:29 UTC，下次必须早于09:18:29 UTC；排队不是完成拉取。
+
+## 468：同场材料源闭合，原空间门决定下一层
+
+466 H6纯读run48021038067/job147324342039完整核验461实际ZIP及原434一步受理场，固定1645b3814cdfde82424053f10a842a65d87ae9a4；23345 B/4059ef70…。8192、G5/4096、G3/4096余力依次8.12410116、7.27211313、11.75150404×10⁻⁶，三源均驻。G5完成4436/4436，原共同中面峰.00312345466956→.00318879153885，差2.04895392167%仍超2%。因此只触发已审F27→F51一级；原4203场、梯度及已完积分不重算。
+
+Stage1与V2模板仅填同一实际461归档、466完成收执和原reader参数，V2另指新Stage1参数，首次continued=null。两plan分别3606 B/9a276df5…、3386 B/a61e9050…，独立复现逐字一致。只派单个V2物理job，由它调用Stage1；不另派重复注册。[实际场、原门与绑定](results/source_receipts/H060_free80_4197_common_G5_verified_and_F51_binding_4f20805d.json)。
+
+466 H8软同步90°纯读job147324342062确认457已接受24步，旧12步前缀保持，654物理坐标/647壳方向/两指簧。四源最大r1.31502647×10⁻⁵；56源量、22读网比较均过，三应变峰读网差为零。原651→654共同48×512中面差3.551274258%仍超门，外/内.003352293%/.000749796%已过。新膜方向只在该原中面门确实失败后准备；没有复算已完654场。REPORT/GAPS按[实际24步](results/source_receipts/H080_soft_sync90_24_steps_four_sources_and_middle_space_gate_4f20805d.json)更新，不替换604整圈峰。
+
+隔离恢复job147324342123在读取稀疏工作区缺失的workflow时失败，测试尚未开始；Step6恢复成功不等于隔离测试通过。最小修复从HEAD读取同一签名Git blob，原workflow SHA、33件目录、恢复器和全部断言不变；反向替换准确回到11191 B/5daadfdb…。本批补跑原隔离作业。R150真实公开/私库pull08:54:51.684529／08:54:54.908752 UTC，根及课题README未变；下一公开pull须早于09:54:51 UTC。[操作来源](results/source_receipts/actual_466_sparse_path_failure_467_read_and_R150_pulls_4f20805d.json)。
+
+467 H4软自由270°pure实际job147330769943完成，仍按原4步非驻场；实际完整数组/前缀/游标已核，i4 alpha1为209/2218、余2009；同原worker只换continued三项，本批续原物理作业，不以工作流success判断驻定。[四步、原游标与原门](results/source_receipts/H040_soft_free270_four_verified_steps_and_209_tile_continuation_4f20805d.json)。上一完整runtime与运行日志固定保留在467提交，仅当前入口换小定位。

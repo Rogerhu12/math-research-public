@@ -1,44 +1,41 @@
 # q151 工程续算交接 — Mech-q151-4f20805d-20261202
 
-继续Q0–Q5直到七个原手持局部门及265/275有收敛答案并推送。只写本工程目录；不重算接受结果，不动课题README/QUEUE/研究会话，无PDF或大数组。普通原文/API<100000 B；工程树<200000000 B；HANDOFF<10000 B。REPORT原60820 B前缀、4754 B尾段、25图保留。
+继续Q0–Q5，直到七个原手持局部门及265/275有收敛答案并推送。只写本工程目录；不重算接受结果，不动课题README/QUEUE/研究会话，无PDF/大数组。普通原文/API<100000 B、B树<200000000 B、HANDOFF<10000 B。REPORT保留原60820 B前缀、4754 B尾段、25图。
 
 ## 恢复入口
 
-当前notes/batch467_root_runtime_incremental_checkpoint_4f20805d.json。完整466固定e15e7bb461c0e8708a7dc0f633e3eb9664dc8dde，29511 B/9dbefa95f7b4ecd5841872d41a2fc5b64137e1e84da5cb917bb1680cf5d982c4，包含本轮四个已派作业、33件目录/验证源码及先前完整恢复链。完整465固定bf0460e43ce7b97938effc73ebaea1b721999169，40020 B/b43af1cc2927fee91f0fbc71228c454acfbe2364801c110ef126bb8fb7c08801；其原文保存464/463/462/461完整来源、F51三源码与空模板、全部预绑定和原活跃job。当前465路径为固定原件索引，须按ref读body。
-helpers基础335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f的notes/batch335_root_runtime_checkpoint_4f20805d.json（75070/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b），应用459固定faa2c34aeb677c73e2f04f2aa4a4b2d7f92d6a47完整65539/1dfdb943e04b4d6661de8719b70792cf715f0a3d3e206f260e4a2938661a513a中的helper_overrides。不要猜旧key或本地路径。
+当前notes/batch468_root_runtime_incremental_checkpoint_4f20805d.json。完整467固定9030b756ab9804480fbbeea11203c273fd1c0caf，22519 B/3e63abadf440df3997d52087d1bdf52c6c505f6d89112c8447378436059304db；完整466固定e15e7bb461c0e8708a7dc0f633e3eb9664dc8dde，29511 B/9dbefa95f7b4ecd5841872d41a2fc5b64137e1e84da5cb917bb1680cf5d982c4；完整465固定bf0460e43ce7b97938effc73ebaea1b721999169，40020 B/b43af1cc2927fee91f0fbc71228c454acfbe2364801c110ef126bb8fb7c08801。固定原件保存所有较早完整恢复链及future pure。当前旧CP为定位，按ref取原body。
+helpers基础335固定2cb2906fa3eda33bbc653afcba3bc0811a746e1f的notes/batch335_root_runtime_checkpoint_4f20805d.json，75070/1a69d6699b56e9bda5cd7862329e4d28da561ac277706c28f9eadf0ca06e979b；应用459固定faa2c34aeb677c73e2f04f2aa4a4b2d7f92d6a47完整65539/1dfdb943e04b4d6661de8719b70792cf715f0a3d3e206f260e4a2938661a513a的helper_overrides。别猜key。
 
-## 规则、环境与容量
+## 规则、环境、容量
 
-R149实际run48006481377/attempt3/job147308521399，公开/私库pull为08:18:29.824624／08:18:37.028573 UTC。fixed e5075d8e720ffc437b462fdd55e3a2ccb895b999，rules1548/e5b42d14b03faaeccc6bfc8c0a70597691ef82b51f3296df81f31c1abe909b3b，run1700/9ec1b74fa5b77acb01c046221aac17028e4c69d4aa3c4101f696dca79374860a。公开根b9484a599d60e395cafa7258690df32bca330fc2、课题97184886944bc839ebc52d95162523125f9608c8、私根f91824ac60d4bc6180e9920d249caacfde83f714未变。R150已于08:43:31只重跑已完成147308521399，官方接受，实际回执待核；公开pull仍须<09:18:29 UTC。
-原生终端仍不可用（08:22明确失败），App可用。小文本先核最新main/README/容量，以expected_sha条件更新，无强推；未知结果先查main再试。PAT只CLI/env。恢复后原生部分克隆与pull --rebase。既有官方限流等待包装3f4871a0…和recover7fe6e973…不改；未经日志不能宣称实际等了限流。
-151旧receive脚本的恢复/幂等/拒覆盖实际通过；旧43tuple、151目录和活动archived_prior_phase_summaries不动。不能API读改巨SOURCE_MANIFEST及巨archived_run_manifest registry。当前B fixed e5075…199813746 B；466归档RUN_LOG历史与完整465 runtime，原件均在固定465。本批另以固定465归档33份旧439未驻标量，原169631 B、39件净减121405 B；原初场/current/451pure/model不改。独立恢复钩子先复原工作区、index不动，隔离33件真实恢复/幂等/外改拒绝/窄暂存验证待CI。
+R150真实run48006481377/attempt4/job147326251818，公开/私库pull08:54:51.684529／08:54:54.908752 UTC。rules1548/4f89973e46beea33786a9e792697b42b4e1001e9bbfc8c93135e54a48387adac，fixed98235c9523cafc1f888befaf6c325530e42679bd。公开根b9484a599d60e395cafa7258690df32bca330fc2、课题97184886944bc839ebc52d95162523125f9608c8、私根f91824ac60d4bc6180e9920d249caacfde83f714未变；下次公开pull<09:54:51 UTC，排队不算完成。原生08:50仍不可用，App可用；按退避重试。PAT只CLI/env，无强推；发布先核最新main/README/容量，用expected_sha并逐件读回。
+固定98235 B=199954362 B。旧467 CP和日志原文在固定9030保留，当前改小定位；预计468净减。不能读改巨SOURCE_MANIFEST/archived_run_manifest registry。151脚本恢复机制已真测通过，43tuple/151目录/活动phase registry保持。33旧439未驻标量已归档，恢复Step6成功，但隔离test因稀疏workflow路径未读到而未执行。468只补workflow exact HEAD blob读取；三件fix分别11588/d1b4e685…、1111/0ca72ec7…、421/72c62159…；同原隔离job待自身verified回执，不称PASS。447准备下一具体低风险容量组，不能删当前场或受理科学原件。
 
-## 466实际纯读已派
+## 468待真实执行的三项
 
-source e15e7bb461c0e8708a7dc0f633e3eb9664dc8dde/run48021038067；H6job147324342039、H8job147324342062、H4probe147324342125、隔离验证147324342123。08:45三项Step6，H8随后开始准备，均无结果。
+H6 fixed-free80的466 pure真实完成：run48021038067/job147324342039/sourcee15e7…，fixed1645b3814cdfde82424053f10a842a65d87ae9a4，23345/4059ef706768fb6db1fd3180255ee6a8bae83b507e4bde1e569b634f0fe4e9a5。旧434一步x d83ef1e…/d374708…未改；8192/G5/4096/G3/4096 r=8.12410116/7.27211313/11.75150404×10⁻⁶均过。4436和2614均完整；共同G5中面.0031234546695618997→.003188791538850937差2.0489539216659122%FAIL，原F51条件现已触发。
+468 stage1 plan3606/9a276df5524abc1357a33ae76febd69860e2586234f842fc88e3dd425998c282，V2 plan3386/a61e905026a6b6a78053d61a0e1e3ea4115df9842a7d3bc15464e7e560d18c5b，job546/f14a59546c09068e7c7ac68391e0d2dc847c84572a79416229e3a4fd932e0f07。一个V2 job自己调用stage1。原31339/642e676b…、38650/1b738e8e…脚本不变；F27→F51增24角、4227phys/4221allowed，旧I块/x/d/4203梯度真实留，新24功实算。原13档Armijo1e−4、2e−5保持。只主驻与输出齐备决定exit0，三源/共同中面另判。首次continued=null；下一纯读49323/130abd9c…已在465发布，首次仅填真V2archive/request/job，续算再填实际previous_readback。没有全A/W/H0/projected存档，不冒称完整重建。
+第二项为上述原33件隔离test补跑。actual run/job待发布后查询，不编造。
 
-H6：461 run47999128853/job147249716262/source38505603724742a9de445ca124e214da7aea2666完成，ZIP16148726064/192648/a292f1189c6eb28c198e13f095e77b98bcda30bccd92c5565bbe3d6877afa87e。小报告11746/63e070d1…与4360/6dffd1bb…已完整实读；原434一步4197allowed、r8192=8.124101155847779e−6，z→x0→x1通过；G5完成4436/4436且r7.272113126606226e−6，G3完成2614/2614且r1.1751504041691746e−5。原同G5中面.003188791538850937对4185 .0031234546695618997差2.0489539216659122%，仍FAIL。当前纯读参数1039/d119926f44590d51d267d783d427526274f3d94c240531eac62085737f5d75aa，原9136/f6ee57c6…读器核整个ZIP数组后才绑定F51；不重算旧4203壳梯度。
-H8软指同步90°：457 run47983889243/job147199539676/source3eee5a799562a176ff88004a3ecae4a4485642ed，Step7success、12failure；原因未读。ZIP16148518740/1415228/256cc5c63938375ae33ac363d6ac5a66f95248541f0a273a318b927a1a879d20保留。新场尚未读；原11611/30cb9bed…纯读plan1255/3d0f6c89f344773c1ef733b8868f172ace0827c273f022af888864f432dedbd4，绑定实际归档，四个原投影身份和之前12步保持。不要由Step7成功宣布驻定。
+## H8 soft-sync90：材料源闭合，仅原中面空间门未过
 
-## 105°纯读异常，禁止冒称26步全验
+466 pure job147324342062完成，fixedc49638a205d514970fbf49a4f44d3730582bdce4；actual55775/169c0a6a…、native46188/abe01ece…、restore6330/926f1677…、run2448/a85a8b40…。物理457 run47983889243/job147199539676/source3eee5a…，ZIP16148518740/1415228/256cc5c63938375ae33ac363d6ac5a66f95248541f0a273a318b927a1a879d20。24步且旧12前缀同，654phys/647壳+2簧，x a2d5419b…/d83038e66…，原四矩阵和精确投影保留。
+四源r最大1.3150264657731106e−5；G3/G5 uniform1308/2218均满，各95跨满，56源量与22读网过；24×512/48×256/48×512三峰差零。每指9.98100935/9.98112520N，幅.1107703824；膜.00104373538/弯.08972530836/总势.19070508118J。651→654共48×512中面3.55127425812%FAIL、外.003352293%/内.000749796%PASS。近零矩绝差保留，不设新相对门。
+428正实现最小3膜方向654→657（650壳+2簧），中心取实测肩区+q.010805997591381046/u6.259834710741771的中面压峰，用实际metric/principal axis及旧半径2.4855151575071956mm；不重复旧曲率列。不沿用restore里不存在的case alias，显式绑定实际同SHA native报告路径。尚未提交此新物理job。
 
-452 run47975698215/job147172464533/source4b1e344a12c12bf376d372ae55c4c578024f531f；ZIP16145967520/3266804/7e0644c9d4ef93361a88afc734a978d1709ada50bbb01e517c9fdf3172b2c0a0。465 run48015549332/job147303680802/sourcebf0460…纯读失败，17548/24d37385cbaca584fdeab0a8bedcb2ad33d5bb61a8bac9c893ad28b8d9cdd2cc，fixed1d1d2cb6689d825fc2862bc860cd0b6dca315fe1；run2133/0a59d04245ab36d36543762e62f803d98239e42b178924f8055ea25ae2061634。source_read_complete=false；26保存条目、原21prefix相同，后5条未完全验。
-首差i21/alpha1，meta.slope−3.3394941282149e−6 Nmm，实际target−3.3394941282149e−10，对旧重乘−3.3394941282149004e−10差一ULP，ΔPi−1.8614060266486376e−6对两门均受理。源码恢复旧direction后重新dot，再写decision；日志jsonl是否真正上传未知。workflow上传白名单不含jsonl，不可把源码写过当ZIP存在。466派零数值成员探针9732/ed3d8f1d…、plan2042/61f02c9c…、job464/5f107e8c…，固定05ac761a…静审通过：读实际中央目录/三JSON/四数组/同父梯度及650对精确有理内积。尚无执行；没有容差修复，不改实际Armijo/gtol/2%，不启动新物理续算。REPORT仍以451完整21步读回为准。
-452 run.json175502 B未读，只在83a61cdea352f79e20c893d1a66bd425ace0d48e存在，e2c05…只有stop。R148小归档指针355/a437ec18…已核。
+## H4 fixed-sync105：先完成严格只读审计
 
-## 五项物理仍计算及456已结束
+452真实ZIP16145967520/3266804/7e0644c9…；465pure仅部分17548/24d37385…，旧21前缀真但26条未全核，r.0464014274211FAIL。i21alpha1旧slope−3.3394941282149e−6，实际target−3.3394941282149e−10，对旧slope乘积差1ULP；ΔPi−1.8614060266486376e−6两target下均接受。原worker恢复后重算dot，旧reader要求target逐位相等失败，不归因未证CPU/BLAS。
+466实际probe job147324342125成功：fixed98235，9735/c871657d39677741b9eae90b0c7ce4ddca5916c19ee1dd496fca4edb78892644。真实ZIP415成员，无JSONL；方向delta/g各650且原parent独立g完全同。child h2_reader_binding正以精确有理dot+严谨IEEE界构造数值相容性审核，要求整个界保留实际Armijo真假；不猜丢失runtime slope，不任意epsilon、不改物理门。先核全pure再续物理，当前尚不能宣布26条全验证。
 
-462 run48000530125/sourcea9cd4ded055a561fa23a153c42a919915b0c88f1：H2softfree295 job147254321362、H8fixedfree50 job147254321530、265 job147254321304、275 job147254321238。H2六步r2.0697196333e−5；H8free50十七步r2.5118839476e−5；新的scaled-gradient namespace不伪造LP字段，旧未完搜索保留。265/275原r.8484678188／1.7874642391、五候选2592／544块均/4436；265是出270局卸，不冒作整圈返程。
-456 H4softfree270已时间守卫退出并保存。实际ZIP16149529601/1358617/007d6e5e0b25dfa898fbd16df9b9e06bb5a0e062f8e1f7619da62000a93e0635。生产报告四步，当前x1a44e216…/d8165835e…，r.01721657527494047FAIL，无新源/面；fixed99360ae113bc4199890edae51c67af8490b29a40。467仅派原8825/7ce77b5b…pure，plan1648/d59c9a1d…、job443/aa72638c…；实际数组/前缀/未完块待读，不先启动物理。原两步/1630只是旧基线。
-464 H8fixedsync返310 run48009637808/job147284225756/sourceb2dc5cc9e0ee0642387ef2bb05ab044fc584f383；基线6步3599allowed、r.00017291757153942757FAIL、i6alpha1游标277/2218。只改continued_archive到真实448 ZIP，原381 current_receipt7659157e…与origin不动；将来pure的previous_receipt才绑定463实际1dc01950…。两个未来pure完整prebound在465原文。
+## 其余原物理与H4 soft-free270
 
-## F51条件入口
+462 run48000530125/sourcea9cd4ded…：H2softfree295 job147254321362、H8fixedfree50 job147254321530、265 job147254321304、275 job147254321238；原guard计算继续，最新真实步骤待查，不重复派发。H2原6步r2.0697196333e−5、H8free50原17步r2.5118839476e−5FAIL；新scaledgradient epoch保留旧未完搜索。265/275原r.8484678188/1.7874642391及5候选2592/544块均/4436；265是出270局卸。
+464 H8fixedsync返310 run48009637808/job147284225756/sourceb2dc5cc9…；6步3599allowed、r.0001729175715FAIL、i6alpha1 277/2218。只改continued_archive，原381 current_receipt7659157e…不动；将来pure previous_receipt绑定463真1dc01950…，future全plan见465。
+H4softfree270物理456 guard保存真4步，ZIP16149529601/1358617/007d6e5e0b25dfa898fbd16df9b9e06bb5a0e062f8e1f7619da62000a93e0635。467 pure run48023147787/job147330769943/source9030…全步成功，fixed98235：actual29486/8037f939…、restore13706/d8b7c394…、run2226/ef087eb2…。r.0172165752749FAIL，当前i4alpha1真试点209/2218、余2009；不是旧1630。60恢复成员/9冻结件及原fineGram已核，468只换新continued三项续算，plan3619/0e442034…、job637/ffce8acc…；新future pure1169/b3fbb7d4…仅archive/execution待真实绑定。原2447内外空间门保持。
 
-Stage1 31339/642e676bbf3fc9a13886b62b7052dec7f7771001c28424345cc2226123976bd7，template2763/34e6c393…；V2 driver38650/1b738e8e733c2d1d87adc8f6a0a045e7c567a93467c9c9a33de097c9e50981b7，template2565/fd61f2fc…均已发布，未编译/物理执行。只有原4197完整同场G5共同中面差>2%触发，不添G3/面/新stationarity触发门；原parent replay仍必需。466真实pure后填archive、completed_4197_receipt、completed_reader_request至stage1；同三项填V2，registration_request指该stage1新plan、registration_template不动、首次continued=null。一个V2 job自己调用stage1。
-F27→F51加24角，4227phys/4221allowed；旧I矩阵、x/d、4203梯度逐字留，新24功真实算；原13档Armijo、2e−5不改。exit0仅主驻定及输出存在，三源驻定与共同中面2%另判。
-F51 pure49323/130abd9c439a454d68547523f27da640605a1c96f5b8aea176f42e5d648c7edf，template810/ab641cad1bbc44b848624e3f29a2152b9c9209b0dfd59e1b7a8aa18038e9e651未运行。首次填真V2archive/request/job；continued必填上一真实readback。新档须覆盖旧F51成员、保持受理链/owner/done不退/同done同payload，缺则留上代。全A/W/H0与投影未保存，不冒称已重建。
+## 不扩展的验收边界
 
-## 原验收边界
-
-七门：H2softfree295驻定/原源/共同中面；H4fixedsync105驻定/两源/原内外；H4softfree270的2453驻定/源/面及2447原内外；H6fixedfree80原同G5共同中面；H8fixedfree50驻定/源/共同中面，内外已过别扩；H8fixedsync310的3599驻定/原源/三面；H8softsync90的654/649驻定/源/面/原三面。另265/275真实相邻峰。实际>2%才做必要本地一级。
-30M15、90M17净/膜/弯垒、H4fixedfree75三门、H8softfree270三源三面已闭；604 MAIN435图480量已核不重画。不开完整新细圈、疲劳、rank、M19辅助、额外45°或初0–2.5°门。Q1–Q5接受数值和图直接用；REPORT/GAPS本批不变。
+七门：H2softfree295驻/源/共同中；H4fixedsync105驻/两源/原内外；H4softfree270 2453驻/源/面及2447原内外；H6fixedfree80原共G5中；H8fixedfree50驻/源/共同中（内外已过）；H8fixedsync310 3599驻/源/三面；H8softsync90原中面空间（四源/三读网/内外已过）。另265/275真实邻峰。只在实际>2%后补必要本地一级。
+30M15、90M17净/膜/弯垒、H4fixedfree75三门、H8softfree270三源三面已闭；604 MAIN435图480量已核不重画。不开完整新细圈、疲劳、rank、M19辅助、额外45°、初0–2.5°门；Q1–Q5接受值直接用。

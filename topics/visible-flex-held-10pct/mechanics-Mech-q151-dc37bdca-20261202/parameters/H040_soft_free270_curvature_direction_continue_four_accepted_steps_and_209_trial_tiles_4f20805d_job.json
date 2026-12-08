@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-from-four-accepted-steps-and-209-fine-Gram-trial-tiles",
+  "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
+  "args": [
+    "--request",
+    "{task}/parameters/H040_soft_free270_curvature_direction_continue_four_accepted_steps_and_209_trial_tiles_4f20805d.json",
+    "--request-sha256",
+    "0e442034f224a7daf73f701ee7e565519c99471217aaca0ce380e9f716f00b73",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

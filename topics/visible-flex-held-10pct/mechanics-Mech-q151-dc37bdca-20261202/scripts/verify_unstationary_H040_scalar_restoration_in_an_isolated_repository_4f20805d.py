@@ -54,7 +54,12 @@ def main(a):
           "Different verification entry")
     restore_source = signed(plan["restorer"])
     manifest_source = signed(plan["manifest_restore"])
-    workflow = signed(plan["workflow"])
+    workflow_ref = plan["workflow"]
+    check(workflow_ref[0] == "../../../.github/workflows/mechanics-q151-extension-4f20805d.yml",
+          "Different workflow source path")
+    # The recorded checkout is sparse; read the executing commit's exact blob.
+    workflow = command(BASE, "show", "HEAD:.github/workflows/mechanics-q151-extension-4f20805d.yml")
+    check(sha(workflow) == workflow_ref[1], "Different signed workflow source")
     for name, body in (("verifier", entry), ("restorer", restore_source),
                        ("manifest", manifest_source)):
         compile(body, name, "exec")
