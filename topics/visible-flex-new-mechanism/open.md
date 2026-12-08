@@ -26,9 +26,9 @@
 
 [修复父全时全材焦与首末管](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md) r=.948均0余，初D₀<9.47722348、末δmat>3.29393057/δE>1.74260365；注册共g误>.1679998727。中间首次异足77.018亿次后余32945132混层盒。[另五步真实物](results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md) 9.46730829≤D₀≤9.47343157、同末δmat≥3.28216569/δE≥1.73314661；全时已证reach≥.19148335，.948另查。原标保持的一步材层独立81时双时log .36273343，面积与两周期开始独价，共同g仍欠。
 
-## D cap　完整厚U球与全闭面剪切
+## D cap　完整螺旋环带与闭环面返回
 
-[两焦内距和](results/R940-a-two-focus-distance-sum-on-the-whole-initial-sphere-excludes-every-material-registration-of-the-rounded-oblate-family-and-its-bounded-physical-corrections.md) 740425fc排除扁球任意注册ε<.15590及其物理修正ε<.13007。新[U闭球](results/R940-sliding-two-fixed-bends-in-a-closed-thick-U-shaped-sphere-keeps-the-pole-distance-the-area-form-and-one-whole-Gram-component-exact.md)及[宽极肩](results/R940-periodic-binormal-circle-development-reduces-the-closed-u-sphere-common-metric-to-one-real-evolution-and-one-mirrored-closing-circle.md)真reach≥.52、初径<4.91、材幅≥1.55、去标幅>0；总面积、极间距8.21035与纵向Gram恒定。[完整四项实算](notes/2026-12-08-all-four-complete-sliding-U-calculations-price-the-remaining-shear-the-closed-circle-shots-and-the-forced-polar-matching.md) 46db3c2c：十二窗最大内距和下界最小9.71131，跨时裸焦和上界9.42669（数值校验），但固定标签跨时裸弦超实际初路1.38097。实体步未接受，9时峰log1.38786；非圆的双向射击均未闭合，三组谱根的真实一阶应变至少.22564。当前工作是独立校准上述距离窗口，并在完整曲面上改形以消除跨时剪切。任意注册的扁球已退役。
+[U闭球十二窗](results/R940-directed-calibration-of-all-twelve-time-windows-places-the-U-sphere-maximum-two-pole-distance-sum-above-every-other-phase-bare-sum.md) 严过两焦内距和（下9.688927/上9.454140），原注册仍有跨时短路。[周期Bour带](results/R940-a-full-width-embedded-periodic-Bour-annulus-has-two-exactly-vanishing-periods-and-forces-a-nonseparating-return-on-every-closed-completion.md) 两周期严格相消；[整环面](notes/2026-12-08-a-complete-torus-return-around-the-actual-Bour-contact-spine-and-a-relative-smooth-splice-preserving-the-exact-annulus.md) 保留真硬开带并有非零去标运动。[全脊与六时实价](notes/2026-12-08-the-directed-contact-spine-tube-and-six-continuously-lifted-complete-tori-price-the-actual-return-metric.md) 4096胞/976955非局部对证初脊reach≥.625、原管D≤2.888662。首轮翻支宏1.032已撤；连续注册六时全log .796635、标弦半差约.206。新积分拼缝47998186590使整形有限κ≤3.218，r=.295两号球到舍入，硬log≤2.1e−12；全软返回仍欠共g与宏。现做整软XYZ/实弦/焦约束。
 
 ## 共同完成门
 
