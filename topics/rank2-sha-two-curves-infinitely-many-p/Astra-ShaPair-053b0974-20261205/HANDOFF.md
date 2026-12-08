@@ -14,7 +14,7 @@ BSS II Th5.4及proof、§6.4修正、Prop6.13、Cor6.16/Rem6.17/Cor6.18，III Le
 
 本轮root重读371d R31（blob1508915d484a4930fd5d30a20a465c2c6586a446）generic假设及(8a)、R17全文（2891100aa843cb2bf522abbe129e7aa695e5081c）：当前generic q不额外要求ordinary study全裂。Serre《Un critère d’indépendance…》CMH88(2013)541–554，§§1–3及Th1已读；90逐项给固定1-motive的B与PST，并处理扩大固定基域后删有限坐标。没有对可变原Brandt乘积假定独立。
 
-Castella–Sano2611.34704和Darmon–Fornea mock plectic已核范围沿用，前者不适用当前CM/未证Sha条件，后者rational alternating MW身份仍猜想。Laga–Shnidman JLMS DOI10.1112/jlms.70347 §3.1 Lem3.1/3.2的pencil/descend已核；不能把旧(1,2)极化面与新genus2主极化Jacobian直接认同。Stange ANT5(2011)197–229 Def3.1/Lem3.5/Prop4.3/Th4.6和已刊2026任意isogeny division polynomial源已在本轮核；新增根/本题规则仍待恢复后fresh比较。已登记c9 R7/R8/R13和R24都全文读，fixed Borcherds源已有；完整原乘积阶增长尚缺，轴trace的大阶不代完整收缩。
+Castella–Sano2611.34704和Darmon–Fornea mock plectic已核范围沿用，前者不适用当前CM/未证Sha条件，后者rational alternating MW身份仍猜想。Laga–Shnidman JLMS DOI10.1112/jlms.70347 §3.1 Lem3.1/3.2的pencil/descend已核；不能把旧(1,2)极化面与新genus2主极化Jacobian直接认同。Stange ANT5(2011)197–229 Def3.1/Lem3.5/Prop4.3/Th4.6和已刊2026任意isogeny division polynomial源已在本轮核；source41实际pull后根/本题规则均无变。已登记c9 R7/R8/R13和R24都全文读，fixed Borcherds源已有；完整原乘积阶增长尚缺，轴trace的大阶不代完整收缩。
 
 native高度分支：93e R32、1d6e R1、9c7e R1、b5c R1、c31 R1均保真实原pivot、完整denominator/Smith校正；仍缺同一pivot的净预算。Herblot/Bost等要求固定同一germ全部有限处jet预算，沿用旧审不重做。
 
@@ -31,7 +31,9 @@ native高度分支：93e R32、1d6e R1、9c7e R1、b5c R1、c31 R1均保真实�
 
 91：同一明确genus2曲线上的Z=(13/5,396/125)同时给原P,Q；两个degree2商、CM旋转的2挠平移及两种Poincaré图差的真实Cartier除子全部显式。基于W的函数为(r+1)/(r−1)、(r+i)/(r−i)，规范常数保留；未声称完整B=C^12。 提交6654ffde3cd782b983ee751189b6a742b915c27f。
 
-92：原规范β在固定genus2 Jacobian上的实际degree8比较同源、全2挠shear与三个odd-theta交换符号均已付；四个Sym²有理函数的完整除子明确。全部q+1个β沿原Z弧特化，含唯一杀首切的二阶补偿，值严格为原B_q²；尚未等同Miller值。 本提交。
+92：原规范β在固定genus2 Jacobian上的实际degree8比较同源、全2挠shear与三个odd-theta交换符号均已付；四个Sym²有理函数的完整除子明确。全部q+1个β沿原Z弧特化，含唯一杀首切的二阶补偿，值严格为原B_q²；尚未等同Miller值。 提交b424414355001d342d6b41174841a8b5c1a2f35a。
+
+93：在原(1,2) Hurwitz面上构造48个实际theta行列式；J≡1 mod2O的对称符号证明刚性化无需开平方，四个固定有理函数的起首严格为原R_h。固定曲线先取特征零值后约化得到整个B_q；q≡5mod8时原genus2曲线上B与(P,Q)的真实tame互反式也已给出。Miller比较仍待证。 本提交。
 
 ## 正在补的实际恒等式
 
@@ -43,16 +45,16 @@ native高度分支：93e R32、1d6e R1、9c7e R1、b5c R1、c31 R1均保真实�
 
 ## 同步与规则
 
-source-sync40成功，root读全部7378B log，SHA256 2a076ae2b07979b6913153738984f84d997b8cf298b5d525db1a86a2938f710e；run48088755609/job147556314459。[40回执](notes/source-sync40-and-the-fixed-miller-density-bound-20261208.md)。两树clean，三个规则pin无变。所有旧actual pull回执递归保留；至少每小时actual pull，每次比根及题面，变化只读diff立即遵守。
+source-sync41成功，root逐行读完整7379B log，SHA256 caaf0f3e78852251840fe8d1e9588736e432aa83945229e596c10caf7a6f22b8；run48105923134/job147617503431。[41回执](notes/source-sync41-and-the-actual-marked-theta-comparisons-20261208.md)。两树clean，三个规则pin均无变。所有旧actual pull回执递归保留；至少每小时actual pull，每次比根及题面，变化只读diff立即遵守。
 
-- public_read_commit: 53adaaf418ac8c50e33be8485fce3a415ff520db
-- public_pull_observed_utc: 2026-12-08 15:04:24 UTC
-- private_read_commit: f9c8b7233cfd45bdbb8ee95704db919fbe2e4dcf
-- private_pull_observed_utc: 2026-12-08 15:07:07 UTC
+- public_read_commit: ce57801a685fd0c7053e68f91434da535706b442
+- public_pull_observed_utc: 2026-12-08 16:27:24 UTC
+- private_read_commit: ae3ffd14d50f5f6059b1aa7fbc0e0c445a094c78
+- private_pull_observed_utc: 2026-12-08 16:29:41 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-source41在小时期限前已准备；16:03:08的native实际重试仍502，未计pull。GitHub core API自15:25:43拒绝并退避至16:26，因此本轮小时同步被执行故障延迟；恢复先申请41再读取完整actual log，绝不把API文件读取计为pull。native16:17 root仍502，15:58直接文件写入也失败。恢复即在/tmp自己的checkout literal pull --rebase；当前授权小文本Git API回退每次fresh parent、own-H lease、force false，保其他会提交。旧workspace路径为自己的symlink；未删他会内容。private native clone成功但其pull中断不计actual pull。
+source41在小时期限前已准备，16:03:08 native重试仍502未计pull；API core自15:25:43限流至16:26，导致小时同步延迟。16:26恢复后在91的6654ffde3cd782b983ee751189b6a742b915c27f实际提交请求，现41两库pull成功并读完回执；API读取不计pull。root本轮16:34附近native再次502，15:58直接文件写入也失败。恢复即在/tmp自己的checkout literal pull --rebase；当前授权小文本Git API回退每次fresh parent、own-H lease、force false，保其他会提交。旧workspace路径为自己的symlink；未删他会内容。private native clone成功但其pull中断不计actual pull。
 
 H<10KB、每MD<100KB、log≤四内容行，归档保原文。根12无独立批准冻结；根17 native优先及小文本回退；根18 global专职全局。凭据只CLI瞬时、不写文件或提交；nonFF立即pull --rebase重推、不force。

@@ -169,3 +169,8 @@
 ## 第92补篇
 
 [第92：原规范β在固定genus2 Jacobian上的实际degree8比较同源、全2挠shear与三个odd-theta交换符号均已付；四个Sym²有理函数的完整除子明确。全部q+1个β沿原Z弧特化，含唯一杀首切的二阶补偿，值严格为原B_q²；尚未等同Miller值。](results/R57-ninety-second-supplement-the-normalized-quaternion-isogenies-and-the-complete-219-product-on-its-fixed-genus-two-jacobian.md)
+
+
+## 第93补篇
+
+[第93：在原(1,2) Hurwitz面上构造48个实际theta行列式；J≡1 mod2O的对称符号证明刚性化无需开平方，四个固定有理函数的起首严格为原R_h。固定曲线先取特征零值后约化得到整个B_q；q≡5mod8时原genus2曲线上B与(P,Q)的真实tame互反式也已给出。Miller比较仍待证。](results/R57-ninety-third-supplement-a-theta-pencil-on-the-hurwitz-surface-for-the-complete-original-product.md)
