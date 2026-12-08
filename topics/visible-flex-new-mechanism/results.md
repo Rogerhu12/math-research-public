@@ -311,3 +311,5 @@
 - 完整正帽的Gauss面积、极分解及单一连接势已归为[一个全盘方程](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。原.45两网世界法向的角导有反向；从保存 shape 重构的两圈面积差3.73/3.43ppm、极点散半径11.16/11.20，尚未实现精确帽。
 
 - 2026-12-08 17:40 UTC　两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。 [完整结果](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。
+
+- [原足厚闭环上严格保21锚标的七层正材图及自由共同张量对偶](results/R940-degree-one-material-maps-on-the-certified-thick-quartic-torus-preserve-both-rigid-motion-witnesses-and-expose-the-free-tensor-stresses.md)。48119764750的85时真实对偶下端从.486713降至.478325，原连续嵌入、管、双签与像幅保持。[独立实体的十二步全谱与离网焦回执](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)给243时全三Gram共同半径.409252，实初弦及焦仍超题阈约.00011。
