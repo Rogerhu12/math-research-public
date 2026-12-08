@@ -34,3 +34,34 @@ The runner compared 15 lattice bases on the actual moving images. The selected f
 At step zero, the complete $2\!\times\!2$ common-tensor primal and dual on 2,107 sites give a relative radius between 0.58524203 and 0.58524467 in this registration. At step 0.375, after the actual nonlinear period and area return, the interval becomes [0.56129391,0.56129666]. The largest absolute log density defect changes from 1.34005 to 1.26643. The sampled focal and rolling-ball quotients are 0.99994102 and 0.99870228. On this new registered material map the two old weighted motion witnesses give 0.03996736 and 0.37564556 diameters. Following the original material coordinates instead gives 0.33541817 and 0.40534976 diameters on the same images. A witness from the latter registration cannot certify motion in the former. No tested phase basis had both original finite witnesses above 0.302 at the endpoints. This calculation checks the density force and leaves the required registered macro motion open.
 
 Run 48122883775, job 147677976843, artifact 16194444333 (267696 bytes), SHA256 `ed9620983548a0b270560e7e74565ed78de8db58441844ef8f976f90dfc68ec1`. The files retain the chosen basis, physical controls, all-time samples, target matrix at each site and both distinct evaluations of endpoint motion.
+
+## A uniform linear bound on the entire material identification
+
+Consider two images with the same marked conformal class on a unit-area flat torus $\mathbb R^2/\Lambda$. Let $s,s^*$ be the shortest nonzero lengths in $\Lambda,\Lambda^*$. If both induced metrics are within relative error $\epsilon<1$ of one fixed metric in some orientation-preserving registration in the identity homotopy class, its flat-coordinate lift has the form $\Phi(y)=y+h(y)$ with periodic $h$. Set
+$$
+ K=(1+\epsilon)/(1-\epsilon),\qquad e=\epsilon/\sqrt{1-\epsilon^2},\qquad a=\int h(y)\,dy .
+$$
+There is a single translation, this particular $a$, for which the entire vector displacement satisfies
+$$
+ \|h-a\|_\infty\le e\left(
+ \frac{4}{\pi\sqrt{3\pi}\,s s^*}
+ +\frac{\sqrt{2\log(2)/\pi}}{1-2^{-1/K}}
+ \right).
+$$
+The estimate uses the flat lattice and the relative metric tolerance alone. Its constant has a finite limit at $\epsilon=0$.
+
+Identify the oriented flat plane with $\mathbb C$. In isothermal coordinates the singular-value ratio of $D\Phi$ is at most $K$, because both surface area densities are scalar factors. If the singular values are $v\ge w>0$, then $|\bar\partial h|=(v-w)/2\le e\sqrt{vw}$. The lift has degree one, so $\int J\Phi=1$. Periodicity gives $\int\det Dh=0$ and therefore $\int |Dh|_{\rm F}^2=4\int|\bar\partial h|^2\le4e^2$. Flat Fourier Poincaré yields $\|h-a\|_2\le e/(\pi s^*)$.
+
+Fix any $y$ and write $D_r$ for its Euclidean disk in the lift. For $r<s/2$ this disk projects injectively. The image of its boundary under the lifted diffeomorphism is a simple planar curve enclosing area $A(r)=\int_{D_r}J\Phi\le1$. By isoperimetry, Cauchy–Schwarz and the pointwise distortion,
+$$
+ 4\pi A(r)\le {\rm length}(\Phi(\partial D_r))^2\le2\pi r K A'(r).
+$$
+Hence $A(r)\le (r/R)^{2/K}A(R)$ for $r<R\le s/2$, with the last endpoint obtained by a limit. Among the circles with radius in $[s/4,s/2]$ there is an $R$ whose mean of $|h-a|$ is at most $4\|h-a\|_2/(s\sqrt{3\pi})$. This follows by polar integration and the area of that annulus.
+
+For this $R$, Cauchy–Pompeiu at the disk center bounds the difference between $h(y)$ and its complex boundary mean by $\pi^{-1}\int_{D_R}|\bar\partial h(z)|/|z-y|\,dz$. On the dyadic annulus $r/2<|z-y|<r$, Cauchy–Schwarz bounds its contribution by $e\sqrt{2\log(2)/\pi}\,(r/R)^{1/K}$. Summing the dyadic series and adding the circle-mean estimate proves the claimed pointwise inequality. A continuous family starting at identity admits a continuous lift of the translation along its time interval.
+
+Thus for equal physical areas and a flat dual frequency $\xi\in\Lambda^*$, the same translation aligns its normalized area moment up to $2\epsilon+2\pi|\xi|\|h-a\|_\infty$. Indeed the ratio of pullback area to source area lies between $1/K$ and $K$ and has mean one. Its maximum possible mean absolute deviation is $2(K-1)/(K+1)=2\epsilon$. The remaining error follows from the Lipschitz constant of the exponential. The material motion at this registration differs from the motion in the translation registration by at most the terminal world embedding's modulus of continuity evaluated at $\|h-a\|_\infty$. This applies simultaneously to every material point and every rigid pose. A sampled signed lower witness alone cannot give the upper bound on motion required for a geometric exclusion.
+
+**The certified seventy-five-segment family.** Its true native quartic tangent map has largest singular value at most 13.047587 and smallest at least 0.9346201 on all 540,675 original cells. The pre-Möbius affine singular factors lie in $[.999,1.001]$. The subsequent nonsingular ambient Möbius map and the positive similarity preserve the tangent condition number, and a native translation preserves its uniform bound. The complete tangent condition number is therefore smaller than 14. Both eigenvalues of its native conductivity lie in $[1/14,14]$. The Dirichlet minimum for a scalar period vector $k$ lies between $|k|^2/14$ and $14|k|^2$, by the flat mean-gradient bound and the constant-gradient competitor. Consequently the marked energy matrix $H$ and its inverse have eigenvalues in that interval. With $\Lambda=H^{-1/2}\mathbb Z^2$ we have $s s^*\ge1/14$. At one ppm the preceding formula gives $\|h-a\|_\infty<7.2\,10^{-6}$ in the area-one flat metric. Every nonzero integer mode $k$ thus has normalized moment error below $0.000172|k|$ under the same translation. These are necessary bounds for any proposed registration of these actual images. A positive lower discrepancy still requires independently enclosed area moments.
+
+[Original full-time spatial chart and pre-Möbius affine bounds](R940-intrinsic-first-and-second-derivatives-of-a-physical-displacement-control-both-feet-of-an-entire-thick-surface.md)
