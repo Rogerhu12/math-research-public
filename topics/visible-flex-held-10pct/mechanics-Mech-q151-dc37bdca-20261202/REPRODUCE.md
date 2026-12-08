@@ -251,3 +251,12 @@ H6及rules-refresh先运行；四个其余460物理job暂不再次启动。材�
 ### 462：准备成功后的同参数续算
 
 461的原四字段与既有归档恢复已实际成功；H6在原作业继续。当前extension_jobs仅接续460的另外四个job，完整CLI逐项相同，不换接受场、不换材料模型或门槛。原H2 search不读取choice中的LP字段，new pure也只核实际缩放梯度来源，不补假诊断字段。运行事实和R146的真实双pull来源见[小登记](results/source_receipts/actual_461_input_recovery_and_462_deferred_jobs_4f20805d.json)。各新run与归档仍须实际完成后绑定futurepure。
+
+
+### 463：条件F51登记与已有报告数值
+
+[条件几何模块](scripts/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d.py)只提供原同场门、24新几何列、自然矩阵边块和新方向材料功登记；[模板](parameters/contact_H060_fixed_free80_register_F51_geometry_and_natural_border_after_common_G5_failure_4f20805d_template.json)三项真实来源为null，不能运行。以后必须绑定完整当前G5/4096及原8192验证，直接计算原4185→4197共同中面差。只在仍>2%时可在已验证旧控制器内调用register；旧分量复用，新分量实算。source review不等于数值通过，当前矩阵拉取规则并纯读448真实归档。
+
+REPORT的配准权重与反力分类根据已签六场原表修正；原图、已接受数字、原章节以及七项待核状态均保留。[逐字更改及源身份](notes/report_actual_area_weight_and_phase_only_scope_463_4f20805d.json)。462四个job和461 H6的实际执行号已列RUN_LOG，未来纯读只绑定各自真实ZIP。
+
+448的参数1975 B/8794d20c25e4531e46df9f50782ecc73d163ebe5944904c2835083112758e993绑定16141913140；SHA取实际GitHub artifact.digest，脚本还会核ZIP字节并解析原场、受理历史和材料游标。未在本机下载或验证ZIP。原381/447场身份及11c966f9…生产脚本保持，纯读不积分。

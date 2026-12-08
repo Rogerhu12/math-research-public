@@ -1,0 +1,196 @@
+{
+  "schema": "q151-actual448-archive-and-reconnection-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "actual_448": {
+    "archive": {
+      "id": 16141913140,
+      "name": "q151-extension-47967771270-1-H080-fixed-sync-return310-from-four-accepted-steps-and-1997-fine-trial-tiles",
+      "size_in_bytes": 2425249,
+      "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16141913140",
+      "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16141913140/zip",
+      "expired": false,
+      "created_at": "2026-12-08T06:41:30Z",
+      "expires_at": "2026-12-13T06:41:28Z",
+      "updated_at": "2026-12-08T06:41:30Z",
+      "digest": "sha256:8c4b5e49cfe9723c0c6ac0253a47c471a61c4bb95fd4874bdb3198666cfdb165",
+      "workflow_run": {
+        "id": 47967771270,
+        "repository_id": 1457408986,
+        "head_repository_id": 1457408986,
+        "head_branch": "main",
+        "head_sha": "10dc568f5f8e3d37cfcf138b37355ecabe0bdead"
+      }
+    },
+    "plan": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H080_fixed_sync_return310_after_the_448_four_step_fine_gram_continuation_4f20805d.json",
+      "bytes": 1975,
+      "sha256": "8794d20c25e4531e46df9f50782ecc73d163ebe5944904c2835083112758e993",
+      "git_blob": "c3e35ce2c2ea09b89334a440622f09cacfd59d80",
+      "ref": "9a8b9be01c535fae6070594112a5e53f4ecef42f"
+    },
+    "job": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/read_H080_fixed_sync_return310_after_the_448_four_step_fine_gram_continuation_4f20805d_job.json",
+      "bytes": 499,
+      "sha256": "4dd52f91f56b86b663107f56531748d1baf90600326e15de1316e43a4e57f639",
+      "git_blob": "54a6d724ada2005580ece6688edd929cfc855c4e",
+      "ref": "9a8b9be01c535fae6070594112a5e53f4ecef42f"
+    },
+    "prebound_other_fields_exact": true,
+    "execution": {
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47967771270/extension-1-H080-fixed-sync-return310-from-four-accepted-steps-and-1997-fine-trial-tiles/run.json",
+      "bytes": 35883,
+      "sha256": "fcd3a41330f61dbe6d42db06b67cc28785dda27bff25899d6dace59c54944fe7",
+      "git_blob": "c1b24aba7965485cdf26264fd37a1e3724c67923",
+      "ref": "bbcabfb27b80e05fe279b5ada59a4734b66e383d"
+    },
+    "stop": {
+      "source": {
+        "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47967771270/extension-1-H080-fixed-sync-return310-from-four-accepted-steps-and-1997-fine-trial-tiles/output/three_column_direction_stop.json",
+        "bytes": 4675,
+        "sha256": "ec7ae35b60f120ed3351057cbf7fda3325c94cede5cf0da0f6ef4dd980f5a881",
+        "git_blob": "98e8b72e3fef3c6317278cc5591f61eb8d3a95eb",
+        "ref": "bbcabfb27b80e05fe279b5ada59a4734b66e383d"
+      },
+      "type": "TimeoutError",
+      "error": "Saved accepted state and any completed reference border are retained"
+    },
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Install the recorded numerical environment",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Recover the four SHA-verified source fields",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Restore completed optimizer diagnostics for existing readers",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6
+      },
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 7
+      },
+      {
+        "name": "Draw the actual canonical phase-history prefix",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8
+      },
+      {
+        "name": "Retain an existing grid with the original four native material fields",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 23
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 24
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 25
+      }
+    ],
+    "local_zip_downloaded": false,
+    "new_pure_executed": false,
+    "archive_bytes_verified_locally": false
+  },
+  "network": {
+    "original_error": "GitHub fetch Transport closed; later GitHub rerun HTTP503 upstream connect failure and web HTTP504",
+    "recovered_read_utc": "2026-12-08 06:47:24 UTC",
+    "R147": {
+      "initial_request": {
+        "label": "R147",
+        "requested_utc": "2026-12-08 06:41:57 UTC",
+        "prior_run_id": 47999128853,
+        "prior_job_id": 147249716215,
+        "source_commit": "38505603724742a9de445ca124e214da7aea2666",
+        "job": "rules-refresh",
+        "expected_scope": "rerun this single read-only rules-pull job, not the H060 numerical job",
+        "actual_pull_deadline_utc": "2026-12-08T07:08:19.495998+00:00",
+        "state": "GitHub403_containing_workflow_has_active_H060",
+        "response_kind": "upstream connect error or disconnect/reset before headers; remote connection failure",
+        "retry_requires_observe_actual_attempt_when_transport_recovers": true,
+        "retry_requested_utc": "2026-12-08 06:52:56 UTC",
+        "pre_retry_check": "Only completed R146 job147249716215 exists",
+        "next": "new batch463 rules-refresh job",
+        "actual_pull_confirmed": false
+      },
+      "retry_response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GitHub API error 403: {\"message\":\"The workflow run containing this job is already running\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflow-runs#re-run-a-job-from-a-workflow-run\",\"status\":\"403\"}"
+          }
+        ],
+        "structuredContent": {
+          "error": "GitHub API error 403: {\"message\":\"The workflow run containing this job is already running\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflow-runs#re-run-a-job-from-a-workflow-run\",\"status\":\"403\"}",
+          "error_code": "FORBIDDEN",
+          "error_data": {
+            "message": "The workflow run containing this job is already running",
+            "documentation_url": "https://docs.github.com/rest/actions/workflow-runs#re-run-a-job-from-a-workflow-run",
+            "status": "403"
+          }
+        },
+        "isError": true
+      },
+      "decision": "Use new batch463 rules job because containing461 workflow still has active H6. Do not restart or cancel H6."
+    }
+  },
+  "scientific_conclusions_unchanged": true
+}
