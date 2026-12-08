@@ -6,6 +6,10 @@
 
 ## 当前原对象上的反向门
 
+**R2119补充：原倍深字符检测指定Mordell曲线**（已证明）：[完整证明](results/R2119-a-specific-Mordell-curve-from-the-original-double-depth-character.md)。实际$K=M=\mathbf Q(\sqrt{-3})$、非整J及原首p>37，定向三次比较b、$c=b/J$；真实$\nu_p$给唯一H/M，度1或p，恰在$p\parallel-v_qJ$的原pole分歧。全pole为$p^2$深则$\operatorname{rank}_{\mathbf Q}A_c>0$；否则同一$A_c$在H/M增秩至少$2(p-1)$。所有浅pole上$A_c$加性或好纤维无p挠时，原$\operatorname{Sel}_p(A_c/\mathbf Q)\ne0$，$3\nmid-v_qJ$是充分门。真实full level$3p^2$的CM型及首槽负角付全$v_3(p+1)$、无分母/接触导子上界。matched支给$x^3+y^3=(uv(u\pm v))^2z^3$正秩，几何generic rank0完整证明；另一个twist的显点不能代用。指定靶rank0/Selmer0可排对应输入，一般原靶任大秩及整J/其他K仍留。
+
+新条件作用在同一$b/J$扭曲；matched族的generic rank0仅排自动截面，不排有理特化跳秩。必须继续证明该实际靶的反向零秩/Selmer消失，或用别的原始输入覆盖其任大秩；不能以另一三次扭的可见点填本侧。
+
 **R2117补充：原底层和式的大素部分**（已证明）：[完整证明](results/R2117-the-part-outside-small-primes-of-the-original-bottom-sum.md)。原共M双平方首p输入的任half，令$L=\max(a,b)$、$k=\max(\Omega(a),\Omega(b))\ge2$；对任固定T，$[a+b]_{T'}\gg_{T,\epsilon}L^{1-3/(2k)-\epsilon}$、$[a^2+b^2]_{T'}\gg_{T,\epsilon}L^{2-3/(2k)-\epsilon}$，无效常数明确。完整测试端及两contact的T部分只付一次九根多项式；原$a+b$固定T光滑则有效有限。有效移动截断$Y=\log\log L$给$[a+b]_{\ell>Y}\ge\exp(\tfrac12\sqrt{\log L})$；k≥3时$Y=c(\log L\log\log L)^{1/3}$仍留至少$L^{1/6}$。无χ12号、2/3/5深度及接触导子上界门；half失败仍须原类群或matched Selmer小条件消费，已有足够大素部分的输入仍留。
 
 这些界读取给定原根的和式，未选择新素；固定支撑只覆盖该实际子族。任意大素支撑可以满足所有界，普通二类群、匹配Selmer及原秩条件仍可能同时增大，不能用固定T有限替代全称完成。

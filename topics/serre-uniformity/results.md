@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2119补充：原倍深字符检测指定Mordell曲线**（已证明）：[完整证明](results/R2119-a-specific-Mordell-curve-from-the-original-double-depth-character.md)。实际$K=M=\mathbf Q(\sqrt{-3})$、非整J及原首p>37，定向三次比较b、$c=b/J$；真实$\nu_p$给唯一H/M，度1或p，恰在$p\parallel-v_qJ$的原pole分歧。全pole为$p^2$深则$\operatorname{rank}_{\mathbf Q}A_c>0$；否则同一$A_c$在H/M增秩至少$2(p-1)$。所有浅pole上$A_c$加性或好纤维无p挠时，原$\operatorname{Sel}_p(A_c/\mathbf Q)\ne0$，$3\nmid-v_qJ$是充分门。真实full level$3p^2$的CM型及首槽负角付全$v_3(p+1)$、无分母/接触导子上界。matched支给$x^3+y^3=(uv(u\pm v))^2z^3$正秩，几何generic rank0完整证明；另一个twist的显点不能代用。指定靶rank0/Selmer0可排对应输入，一般原靶任大秩及整J/其他K仍留。
+
 - **R2117补充：原底层和式的大素部分**（已证明）：[完整证明](results/R2117-the-part-outside-small-primes-of-the-original-bottom-sum.md)。原共M双平方首p输入的任half，令$L=\max(a,b)$、$k=\max(\Omega(a),\Omega(b))\ge2$；对任固定T，$[a+b]_{T'}\gg_{T,\epsilon}L^{1-3/(2k)-\epsilon}$、$[a^2+b^2]_{T'}\gg_{T,\epsilon}L^{2-3/(2k)-\epsilon}$，无效常数明确。完整测试端及两contact的T部分只付一次九根多项式；原$a+b$固定T光滑则有效有限。有效移动截断$Y=\log\log L$给$[a+b]_{\ell>Y}\ge\exp(\tfrac12\sqrt{\log L})$；k≥3时$Y=c(\log L\log\log L)^{1/3}$仍留至少$L^{1/6}$。无χ12号、2/3/5深度及接触导子上界门；half失败仍须原类群或matched Selmer小条件消费，已有足够大素部分的输入仍留。
 
 - **R2117补充：原Gaussian双接触与真实大极点**（已证明）：[完整证明](results/R2117-exact-Gaussian-contacts-and-a-large-original-pole.md)。共M原双平方首p输入的任half有精确$U/2=b_{\gamma_1}^3b_{\gamma_3}$、$p\log L=(N^2+3)\widehat h(G)+O(1)$；两真$\Phi_{4p}$分支各含至少$\tfrac14p\log L$质量的$q\gg p\log L/\log^C(p\log L)$，不删三倍估值。充分大时三个实际阶lcm恢复带号N；测试端有同一真pole，其完整Gaussian湮灭理想为(N)，故由该端最大素B得$p\log L\ll B^2$，全split改为B，根分离时$p\ll\log B(\log\log B)^4$。原$a_p=1$迫$B\ge(p-2)(pd_p-3)/3-1\gg p^2\sqrt{\log p}$；$\min(a_p,T_p)=1$普遍给$B\ge(p-2)(p-3)/3-1$，另列恢复sqrt的真实单位阶门。全部有限primitive阈值、原half与类群/Selmer消费者保留；双高估值及大pole相容支仍留。
