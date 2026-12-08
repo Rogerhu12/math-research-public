@@ -29,3 +29,9 @@
 构造固定原始秩零参考，在整个 t 区间给出确定单位同余；以一般 Ichino 公式保留真实退化因子和完整周期，精确比较原两周期的平方。正文已修正特殊经典层级定理的适用范围。[完整证明](results/R1428-a-primitive-trilinear-reference-unit-and-exact-relative-central-values.md)。
 
 实际同步：2026-12-08 17:36:33 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e566a06026145c80865aaccd9f27b8b4cf94727b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1429：实际两周期的未平方相对符号与无抵消定理
+
+已证在 12|n 的完整适用区间内，实际两周期满足未平方交叉恒等式，参考比为 1 mod p；同号和无抵消，且各自估值之两倍等于原秩二对角值估值。无穷多 p 的估值恰为二仍未证。[完整证明](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)。
+
+实际同步：2026-12-08 17:36:43 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0ba3c524d31dd0901170c5fa6c318886ffa5081e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
