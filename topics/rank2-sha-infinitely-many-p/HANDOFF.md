@@ -31,3 +31,9 @@
 实际同步：2026-12-08 18:39:34 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **94c3b7db85ed143519f40acb0ff4f9a4811ab61e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 18:39:48 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2ee50fbacf9d797226d9df048b862b71f19ea7e9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### Retain all six Hamilton translates and both endpoint tails
+
+完整六期旧表已证：第3列全principal Mellin为零，第1/5列为唯一秩一，第2/4列为原1/4加Ωχ5参考；所有中央环、双端稳定权及原总质量全保留。把原偶矩、奇矩、偶参考放到同一纯cubic分布，三实际投影核分别对应距离3/2/1的异极对；第3列全零不能抹掉中央环。 [完整补证明](notes/2026-12-08-the-six-translates-on-the-hamilton-apartment-and-the-complete-even-and-odd-angular-tests.md)。
+
+实际同步：2026-12-08 18:42:53 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **373f687c02c9248a8fcf05cc3c014d9ec748de09**；相对前次已读提交，根 README 与本课题 README diff 均为空。
