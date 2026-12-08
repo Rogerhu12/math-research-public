@@ -12,8 +12,20 @@
 
 root全文核a2fb3d6ce0181478aecd6b36714c71a6836cf803及母定理26a1ecbb579b1eccab92e2a62b3b07d3752c5ff4；亲读BM pp4–6 Eq2.1–2.4/Cor2.6与Bouazzaoui p106Cor3.2。核ram p的log格√D Zp、圆分单位指数−κh_F、真实q单位类而非仅valuation、S-unit估值格2倍class/index≤2、β_S+σ+δ≤ν、所有同一c_p残差、非unit列饱和及主生成元变换不变量。没有将p-rational密度或单Bernoulli高阶valuation假作统一输入。
 
-本次实际同步：run48167530304/job147908213576 actual git pull --rebase：公2026-12-08T23:34:57Z已读c3c92b787f4e13f43b8b034b5d59a92274d6d523，私2026-12-08T23:35:02Z已读638a19087d9a6c5dd5415567ac90d5ab18eb7037；根/题/私根README blob核对无变。
+本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 23:34:42 update_ref遇GraphQL临时错误；原提交未落main，已立即重做上述实际pull --rebase并查规则无变，保留完整小文本重新提交，无force。
+
+## 本次完成：whole_modulus
+
+**R2119-a-uniform-square-root-rank-from-one-genuine-pole-at-the-entire-cartan-modulus**（已证明）：[完整证明](results/R2119-a-uniform-square-root-rank-from-one-genuine-pole-at-the-entire-cartan-modulus.md)。任非整原E、全部真实层N=∏p_i^{h_i}，同一N阶eta邻点属于原射影合成域D上的B_N。各own惯性取≤3次幂消掉别槽，给真实pure T_i×W_i，t_i≥(p_i+1)/9、|W_i|=p_i^{h_i−1}。任一真pole的首项f在非etale线全零；最后wild p_i平移使其傅里叶只含每W_i本原角色，且f(g)f(g⁻¹)=unit∏(1−1_{t_i=1})。同wild支撑切片S_β之差覆盖T̂；以g=gcd(w,lcm t_i)保留跨槽共用根，至多φ(g)种tame集合，得R_*≥φ(w)max(1,√(|T|/φ(g)))≥√(|T|φ(w))≫_δ N^{1/2−δ}。单p^h全tame/互素wild更得R_*≥φ(p^{h−1})ceil√(2p)。不需CM比较、深pole、正支撑界或域次数相乘；尚无这些变化域上的秩上界，未排原异常曲线。
+
+root完整读6c50a38994dd04edde401b6e236f304016d97d78并重读R2118有限平比较。核composite eta权/character、mixed cyclic kernel的g_U²深度、true pure inertia而非形式乘积、最后wild Lie无Fp固线、inversion固定full line、同wild差覆盖和φ(g)共根修正，单p强常数由可固定wild反演tame与零和重数支付。kummer对全文同样逐项核，原h1结果只作输入不重计。所有结论保留真实N与同一分母q，不借任何新造CM伴随族。
+
+本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+23:36:45 update_ref再遇GraphQL临时错误；已立即actual pull --rebase并查三README无变，保留同一完整证明补推。
