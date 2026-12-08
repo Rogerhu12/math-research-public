@@ -15,3 +15,9 @@
 在两条真正 CM 分支上逐项比较权二 Rankin 类、CM 投影、全部 Euler 因子及原 Kummer 单位，覆盖两个真实射线方向。邻近权的非零并未给原权一高秩类的有限消失阶。[完整证明](results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md)。
 
 实际同步：2026-12-08 03:26:45 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **37988194b7e6d9dbe4c50ee72fe437e484fd6f73**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1344：整 Ohta 模块及两种权一纤维
+
+由真正普通子模的饱和性确定四支整 Ohta 像与正规化商，严格区别仅令权参数为零和令全 Hecke 增广为零的两种纤维。原类的四支投影关系因此可在同一整基下读取；其非零仍须另证。[完整证明](results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md)。
+
+实际同步：2026-12-08 03:26:47 UTC，Actions run 47978831487 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d853b744b96e67f90f2e004e70bc4e636adf53d6**；相对前次已读提交，根 README 与本课题 README diff 均为空。

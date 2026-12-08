@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1344（整 Ohta 模块及两种权一纤维）**。由真正普通子模的饱和性确定四支整 Ohta 像与正规化商，严格区别仅令权参数为零和令全 Hecke 增广为零的两种纤维。原类的四支投影关系因此可在同一整基下读取；其非零仍须另证。[完整证明](results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md)。
+
 - **R1343（原高斯 Rankin 家族的两个 Teichmüller 单位特化）**。在两条真正 CM 分支上逐项比较权二 Rankin 类、CM 投影、全部 Euler 因子及原 Kummer 单位，覆盖两个真实射线方向。邻近权的非零并未给原权一高秩类的有限消失阶。[完整证明](results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md)。
 
 - **R1342（固定原 Heegner 展开的两种 Newton 斜率及共同分母）**。同一固定整数列的两类素数幂斜率精确读取原比值的零阶；互补角系数同时给出精确局部收敛半径与全局最大分母增长。后者在原导数全坏的反设下仍成立，故整体分母改进不能替代原跨素数非零。[完整证明](results/R1342-the-two-newton-slopes-and-the-common-denominators-of-the-original-fixed-heegner-germ.md)。
