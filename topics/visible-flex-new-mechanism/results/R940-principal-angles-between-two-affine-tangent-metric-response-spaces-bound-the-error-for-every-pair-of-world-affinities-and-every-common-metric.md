@@ -91,3 +91,18 @@ where $Q$ is a symmetric bilinear map with values in world space. Its displaceme
 The actual all-phase loads are contracted with the full tangent derivative, including the derivative of the radial denominator. The three trace-type quadratic numerators arising from projectivities are projected out before selecting the control direction. The source evaluates positions, both tangents and all three second derivatives; it also records the actual signed Gaussian curvatures of the two parent phases where their signs disagree most strongly. These diagnostics do not replace a fresh whole-family reach, marked displacement or common-tensor check.
 
 [Whole-space quadratic transformation and spectral response](../scripts/r940_move_the_torus_outside_the_projective_class_with_a_globally_invertible_quadratic_world_field_and_true_second_derivatives.py)
+
+## A marked change of material correspondence
+
+For a periodic material velocity $v$, the raw tangent changes by
+$$
+ \delta F_i=\sum_k F_{ik}v^k+\sum_k F_k\,\partial_i v^k .
+$$
+The numerical load first transforms back through the fixed material-frame whitening, then contracts with these two terms at every time and site. The candidate is a periodic Fourier field multiplied by an analytic scalar that fixes every displacement witness. For a marked label $p_j$ and material period one, set $g_j=\sum_{k=1}^2(1-\cos(2\pi(x_k-p_{jk})))$. The product $\chi=\prod_j(1-e^{-g_j/\ell})$ vanishes at all marks. Since $\sum\sin^2\le 2g_j$, the gradient norm of one factor is at most $2\pi/\sqrt{\ell}$. Thus if a Fourier expansion of a two-component shift uses coefficient vectors $a_k$ at frequencies $k$, then
+$$
+ \|D(\chi v)\|_\infty\le
+ \sum_k |a_k|\left(2\pi|k|+\frac{2\pi\,\#\{p_j\}}{\sqrt{\ell}}\right).
+$$
+The implementation normalizes this explicit bound to at most $0.07$ at every time control. Positive interpolation preserves it. The resulting map $x\mapsto x+\chi(x)v(x)$ is a degree-one diffeomorphism on the entire parameter torus, fixes all marked material points, and exactly preserves each physical image. Only the quadratic world field and the affine matrices change the images or their reach. The full tensor is evaluated in the new material correspondence, with second derivatives obtained by the complete composition rule.
+
+[Marked global material chart and stress pullback](../scripts/r940_relabel_a_whole_periodic_torus_with_the_all_phase_affine_orthogonal_tangent_stress_and_all_displacement_witnesses_anchored.py)

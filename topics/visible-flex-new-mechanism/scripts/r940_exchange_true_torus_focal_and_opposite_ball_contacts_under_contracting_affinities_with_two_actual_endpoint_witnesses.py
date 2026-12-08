@@ -9,6 +9,7 @@ import numpy as np
 import r940_measure_the_complete_affine_gram_response_spaces_of_two_physical_torus_phases_and_differentiate_their_principal_angle as angles
 import r940_differentiate_the_all_phase_common_tensor_obstruction_after_eliminating_every_global_affinity_of_the_closed_torus as all_affine
 import r940_move_the_torus_outside_the_projective_class_with_a_globally_invertible_quadratic_world_field_and_true_second_derivatives as quadratic
+import r940_relabel_a_whole_periodic_torus_with_the_all_phase_affine_orthogonal_tangent_stress_and_all_displacement_witnesses_anchored as material
 import r940_realize_an_entire_family_of_projective_denominator_deformations_of_a_thick_torus_and_its_two_world_derivatives as projective
 
 import r940_fit_a_single_full_spatial_metric_and_true_phase_affinities_on_the_registered_torus_with_all_time_reach_transport as src
@@ -165,7 +166,7 @@ def main():
     start_check=best_check
     start=float(score.max());best=start;accepted=None;trials=[];chosen=[]
     base_shape=shape;best_shape=shape;best_pc=np.zeros((len(knots),3))
-    Y=old.sample(shape,x,t)[:,:,0]
+    raw=old.sample(shape,x,t);Y=raw[:,:,0]
     principal,checks,wit,loads=angles.pressure_table(E,t)
     _,j,wdir=wit
     centers,pc,work=projective.proposals(E,Y,j,t,knots,loads,aff.time_basis)
@@ -173,6 +174,9 @@ def main():
     if full_price.get('simple_gap_observed',False):pc[0]=('all-phase projective',full_dir)
     qdir,qwork=quadratic.controls(E,Y,full_loads,t,knots,centers,aff.time_basis)
     qd=np.zeros_like(qdir);best_qd=qd.copy()
+    modes,matdir,matwork=material.controls(raw,H,x,full_loads,t,knots,support)
+    mat_control=np.zeros_like(matdir);best_mat=mat_control.copy()
+    physical=base_shape;best_physical=base_shape
     curvature=quadratic.curvature_signs(shape.six(0.,x),shape.six(END,x),x)
     pd=np.zeros((len(knots),3));mode='identity denominator'
     print('TRUE AFFINE RESPONSE ANGLES',principal,checks,work,full_price,flush=True)
@@ -181,17 +185,19 @@ def main():
             if it==2:
                 mode,direction=pc[0]
                 pd=.0007*direction;qd=np.zeros_like(qdir)
-                shape=projective.Denominator(base_shape,knots,pd,centers,aff.time_basis)
+                physical=projective.Denominator(base_shape,knots,pd,centers,aff.time_basis)
+                mat_control=np.zeros_like(matdir);shape=physical
             else:
                 pd=np.zeros_like(pd);qd=.0013*qdir;mode='all-phase nonprojective quadratic'
-                shape=quadratic.Quadratic(base_shape,knots,qd,centers,aff.time_basis)
+                physical=quadratic.Quadratic(base_shape,knots,qd,centers,aff.time_basis)
+                mat_control=matdir.copy();shape=material.Relabel(physical,knots,mat_control,modes,aff.time_basis)
             E=src.field_tables(shape,H,x,t)
             VE=src.field_tables(shape,H,valid_x,valid_t)
             _,score,_=src.local_center(E,knots,ctrl,t,True)
             chosen=[]
             Mnew=old.sample(shape,support,[0,END])[:,:,0]
             mark=(Mnew[0],Mnew[1],w)
-            geom,drows=prep_geometric_rows(shape,gt,gx,focal,audit,r,7)
+            geom,drows=prep_geometric_rows(physical,gt,gx,focal,audit,r,7)
             pred=angles.angles(angles.operator(E[0]),angles.operator(E[j]),wdir)[0]
             print('PROJECTIVE RESPONSE',mode,pd.tolist(),pred,flush=True)
         chosen=src.spread(x,score,chosen,18 if it==0 else 10)
@@ -213,23 +219,23 @@ def main():
                 if heldval>best_check+.00012 or vrms>best_rms*1.012:
                     alpha*=.5
                     continue
-                candidate=Affinity(shape,knots,C)
+                candidate=Affinity(physical,knots,C)
                 test_times=np.unique(np.r_[gt,np.linspace(0,END,47)])
                 geometry_test=geometry(candidate,probes,test_times,support,w,ext_n=2)
                 price['physical']=geometry_test
                 print('DIRECTIONAL',it,alpha,val,geometry_test['dynamic_margin'],flush=True)
                 if geometry_test['dynamic_margin']>1.e-5 and geometry_test['marked_margin']>.001 and geometry_test['diameter']<=Dbar+2.e-5:
-                    accepted=C.copy();best=val;best_check=heldval;best_rms=vrms;best_shape=shape;best_pc=pd.copy();best_qd=qd.copy();break
+                    accepted=C.copy();best=val;best_check=heldval;best_rms=vrms;best_shape=shape;best_pc=pd.copy();best_qd=qd.copy();best_mat=mat_control.copy();best_physical=physical;break
                 # Separate the true offending stations rather than simply
                 # shrinking the time grid on every subsequent exchange.
                 extra=np.array(geometry_test['focal_extrema'])
                 focal=np.vstack([focal,extra])
                 new_t=np.unique(np.r_[gt,extra[:,1]])
                 if len(new_t)!=len(gt):
-                    gt=new_t;geom,dr=prep_geometric_rows(shape,gt,gx,focal,audit,r,7)
+                    gt=new_t;geom,dr=prep_geometric_rows(physical,gt,gx,focal,audit,r,7)
                     drows.extend(dr)
                 for _,u1,v1,u2,v2 in geometry_test['diameter_candidates']['refined']:
-                    p=shape.six(0.,np.array([[u1,v1],[u2,v2]])%1)[:,0]
+                    p=physical.six(0.,np.array([[u1,v1],[u2,v2]])%1)[:,0]
                     d=p[0]-p[1];drows.append((-1,-1,d,float(np.linalg.norm(d))))
             alpha*=.5
     if accepted is None:accepted=ctrl
@@ -240,14 +246,14 @@ def main():
     held=src.evaluate(shape,common,accepted,knots,ix,ih)
     final=Affinity(shape,knots,accepted)
     xg=(chart.grid(163,69)+[.199/163,.287/69])%1
-    g=geometry(final,xg,np.unique(np.r_[np.linspace(0,END,97),gt]),support,w,ext_n=5)
+    g=geometry(Affinity(best_physical,knots,accepted),xg,np.unique(np.r_[np.linspace(0,END,97),gt]),support,w,ext_n=5)
     area=[];fx=chart.grid(107,43)
     for t0 in np.linspace(0,END,37):
         T=final.six(t0,fx)[:,1:3]
         area.append(float(np.linalg.norm(np.cross(T[:,0],T[:,1]),axis=1).mean()))
     grid=chart.grid(96,32)
     refs=old.sample(final,grid,old.DEFINITION)
-    result=dict(parent=receipt['input'],sample_parent_curvature_signs=curvature,quadratic_response=qwork,quadratic_control_max=float(abs(best_qd).max()),projective_max=float(abs(best_pc).max()),affine_pressure=principal,pressure_difference=checks,projective_response=work,full_phase_pressure=full_price,free_initial_change=float(abs(accepted[0]-I).max()),
+    result=dict(parent=receipt['input'],sample_parent_curvature_signs=curvature,quadratic_response=qwork,material_velocity=matwork,accepted_material_bound=modes.bound(best_mat),quadratic_control_max=float(abs(best_qd).max()),projective_max=float(abs(best_pc).max()),affine_pressure=principal,pressure_difference=checks,projective_response=work,full_phase_pressure=full_price,free_initial_change=float(abs(accepted[0]-I).max()),
         control_min_eigen=float(np.linalg.eigvalsh(accepted).min()),
         control_max_eigen=float(np.linalg.eigvalsh(accepted).max()),geometry_initial=base,
         geometry_final=g,work_begin=start,work_final=best,start_validation=start_check,final_validation=best_check,definition_relative=defmax,
@@ -255,7 +261,7 @@ def main():
         changed=bool(np.any(accepted!=ctrl)),exchanges=len(trials),elapsed=time.monotonic()-tic)
     np.savez_compressed('complete-torus-directional-contraction-with-both-initial-and-terminal-shapes-free.npz',
         six=refs.reshape(48,96,32,6,3),phase=old.DEFINITION,knots=knots,P=accepted,
-        witness=support,weights=w,common_log_cholesky=common.c,projective_controls=best_pc,projective_centers=centers,quadratic_controls=best_qd,principal_weights=wdir,principal_time=t[j],pressure_initial=loads[0],pressure_second=loads[1],all_phase_tangent_loads=full_loads)
+        witness=support,weights=w,common_log_cholesky=common.c,projective_controls=best_pc,projective_centers=centers,quadratic_controls=best_qd,material_control=best_mat,material_anchors=support,principal_weights=wdir,principal_time=t[j],pressure_initial=loads[0],pressure_second=loads[1],all_phase_tangent_loads=full_loads)
     with open('directional-torus-affine-physical-and-common-metric-exchange.json','w') as f:
         json.dump(dict(summary=result,source=receipt,trials=trials),f)
     print('RESULT '+json.dumps(result,separators=(',',':')),flush=True)
