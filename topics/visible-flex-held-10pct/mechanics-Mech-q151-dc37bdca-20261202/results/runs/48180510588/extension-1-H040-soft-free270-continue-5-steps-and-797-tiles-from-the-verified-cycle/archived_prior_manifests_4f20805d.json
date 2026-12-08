@@ -1,0 +1,8 @@
+{
+  "source_commit": "ae01466a504dbe665b02aacca7d3c76d5c0ed781",
+  "retained_current_manifest": "results/runs/48180510588/extension-1-H040-soft-free270-continue-5-steps-and-797-tiles-from-the-verified-cycle/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2127,
+  "tracked_directory_before_bytes": 198169460,
+  "registry_sha256": "9fe0de5c57d16eeb3668a5c9017e3c50ffca0193991d057523fc95442a8c47c8"
+}
