@@ -1,0 +1,84 @@
+name: Larger amplitude original whole disk and latitude budgets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/larger-6b811939-original-budgets-native.yml
+      - topics/visible-flex-larger-amplitude/scripts/sp_whole_disk_native/**
+      - topics/visible-flex-larger-amplitude/scripts/weak_latitude_native/**
+permissions:
+  contents: read
+jobs:
+  read_rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Actual partial clone and main pull with immediate rule comparison
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth=2 --filter=blob:none --sparse --branch main https://github.com/Rogerhu12/math-research-public.git rules
+          cd rules
+          git sparse-checkout set --no-cone '/README.md' '/topics/visible-flex-larger-amplitude/README.md' '/topics/visible-flexible-closed-surface/README.md'
+          last_read=842286dcabdfc36a86cf4b9c3e21377658429d7d
+          if ! git cat-file -e "$last_read^{commit}" 2>/dev/null; then git fetch --depth=1 --filter=blob:none origin "$last_read"; fi
+          git pull --rebase origin main
+          git diff "$last_read" HEAD -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git rev-parse HEAD
+          for rule in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do git hash-object "$rule"; done
+          date -u '+ACTUAL_RULE_READ %Y-%m-%dT%H:%M:%SZ'
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git hash-object topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+  whole_disk:
+    needs: read_rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Freeze native source checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --sparse https://github.com/Rogerhu12/math-research-public.git science
+          git -C science sparse-checkout set topics/visible-flex-larger-amplitude/scripts/sp_whole_disk_native topics/visible-flex-larger-amplitude/computations/reverse_6b811939
+          git -C science fetch --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git -C science checkout --detach "$GITHUB_SHA"
+          git -C science rev-parse HEAD
+      - name: Verify all seven source packs and 52 ordinary CommonJS modules
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node science/topics/visible-flex-larger-amplitude/scripts/sp_whole_disk_native/native.js prepare "$PWD/science"
+      - name: Complete each unchanged original scientific budget
+        shell: bash
+        run: |
+          set -euo pipefail
+          rc=0
+          for route in guard22 fourth band69 band28; do
+            date -u "+START $route %Y-%m-%dT%H:%M:%SZ"
+            node science/topics/visible-flex-larger-amplitude/scripts/sp_whole_disk_native/native.js "$route" "$PWD/science" || rc=1
+          done
+          exit "$rc"
+  weak_latitude:
+    needs: read_rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Freeze exact bootstrap and immutable source identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --sparse https://github.com/Rogerhu12/math-research-public.git science
+          git -C science sparse-checkout set topics/visible-flex-larger-amplitude/scripts/weak_latitude_native
+          git -C science fetch --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git -C science checkout --detach "$GITHUB_SHA"
+          git -C science rev-parse HEAD
+      - name: Run the original radial 20, actual arclength 14 and real curvature 12 pipeline
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd science
+          python3 topics/visible-flex-larger-amplitude/scripts/weak_latitude_native/weak_latitude_native.py
