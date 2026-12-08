@@ -60,9 +60,14 @@ def main(o):
     o.out.mkdir(exist_ok=True,parents=True)
     data=np.lib.format.open_memmap(o.out/"interiors.npy",mode="w+",dtype="<f8",shape=(b-a,5,355,3))
     endpoints=np.zeros((b-a+1,355,3))
+    reference_radii=np.empty((b-a,7))
     E=MomentMeridian(354,6)
     for i in range(a,b):
         v,m=recover(bank,E,i,*nodes[i:i+2],values[i:i+2],y,src)
+        left=np.searchsorted(bank.starts,nodes[i],side="right")-1
+        right=np.searchsorted(bank.starts,nodes[i+1],side="left")
+        if left<0 or right<=left:raise ValueError("incomplete coefficient tube")
+        reference_radii[i-a]=np.max([row[0][2:9] for row in bank.rows[left:right]],axis=0)
         data[i-a]=v;endpoints[i-a:i-a+2]+=m
         if i+1==summary["amplitudeAnchor"]:print("contains original physical gauge",flush=True)
         if (i-a+1)%80==0:print("recovered",i+1,flush=True)
@@ -72,7 +77,8 @@ def main(o):
     if b==4119:endpoints[-1]+=(.143429934*ang*E.weight)[:,None]*values[-1]-src.cut[1]
     if not np.isfinite(data).all() or not np.isfinite(endpoints).all():raise ArithmeticError("nonfinite response")
     np.save(o.out/"endpoint-residuals.npy",endpoints,allow_pickle=False)
-    result=dict(first=a,end=b,interiorSha256=digest(o.out/"interiors.npy"),
+    np.save(o.out/"reference-radii.npy",reference_radii,allow_pickle=False)
+    result=dict(referenceRadiusSHA=digest(o.out/"reference-radii.npy"),first=a,end=b,interiorSha256=digest(o.out/"interiors.npy"),
                 nodalTraceSHA=summary["files"]["values.npy"],
                 endpointResidualSHA=digest(o.out/"endpoint-residuals.npy"),
                 status="dyadic P6 response candidate for the reference operator")
