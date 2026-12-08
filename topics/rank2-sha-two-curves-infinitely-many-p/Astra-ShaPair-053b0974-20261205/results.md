@@ -584,3 +584,15 @@ At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2
 [Complete proof](results/R57-fifty-ninth-supplement-the-original-three-prime-kummer-class-at-the-principal-cm-point-and-its-finite-serre-tate-jet.md).
 
 第59：直接在不定三支层清除39个非原分量，使每个真实 CM 点的 Kummer 类等于 $\chi_0(C)Z/40$。惰 K、裂 k、$[\mathfrak p]=[P_3]$ 射线上，用原 finite-flat 商的一维 Lie 坐标计算该类；明确的 Serre–Tate trace 只需 $O(ap)$ 项即可读模 $p^a$。这是实际原类的局部检验，未证明它对无界 p 非零。
+
+## R57.60 — Complete supersingular principal parts and the original CM divisor
+
+[Complete proof](results/R57-sixtieth-supplement-the-complete-supersingular-principal-parts-and-the-original-cm-divisor-reading.md).
+
+第60：原 finite-flat 商的差分 $\omega$ 满足 Cartier 零，Igusa 构造一个全局 $G$，有 $dG=\omega$、仅在SS点有精确 $p$ 阶主部。原度修正CM点的首位等于 $\sum_s w_s a_s^{-2}b_s^{2-p}e_s(D)^p$；对偶截面由原标记D构造，选择无关。多数单项非零不排总和抵消，尚无无界p的原总和非零。
+
+## R57.61 — The complete original germs in the integral Gaussian third-difference image
+
+[Complete proof](results/R57-sixty-first-supplement-the-complete-original-robert-germs-in-an-integral-gaussian-third-difference-image.md).
+
+第61：在原算术点的真链向量上使用纯 $I_\psi^{r-1}$，经原完整系数/平滑算子比较与 $D\log$ 的权一等变，把两研究类型的 usual无限都送入同一完整 $f_d$ 的Gaussian三次差分整像。惯p全tame由乘积库与Nakayama付清，未换原分子。若两原在余有限p全失败，则每个有限jet均属于全Gaussian整子模；尚缺原余核类的无界prime support或高度矛盾。
