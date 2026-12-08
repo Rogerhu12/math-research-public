@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2118补充：有效同类双素数与全部原Cartan深度**（已证明）：[完整证明](results/R2118-effective-same-class-primes-and-all-original-Cartan-depths.md)。每个普通类数大于一的虚二域有同一非主类的两枚相异split素$q,r\ll D\log^6(2D)$，常数绝对有效；$h_K<\log^3(2D)$时更逐指定非主类有真素丰度。格点最短向量、primitive理想计数和精确容斥独立付小类数支，不用未核的Zaman乘积步骤。对同一实际K、原最高深$h_p$与$k_p=\max(h_p,\min(2h_p,v_p(d_E)))$，$\prod p^{k_p}\ll D^{24}\log^{144}(2D)$，同准确阶m组为$(D\log^6(2D))^{2\varphi(m)}$；整j或全部pole有$P_K^2$深时$P_K\ll D^{12}\log^{72}(2D)$。同一整B_m消费所有原p，重根模p不失深度；变化D仍留。
+
 - **R1712补充：固定层属Heegner和的无条件原扭窗口**（已证明）：[完整证明](results/R1712-fixed-level-genus-Heegner-points-and-unconditional-twist-windows.md)。对四个固定CM曲线$d=19,43,67,163$的每个实际解析rank1二扭$E=A_d^{(\delta)}$，有固定$b_0,\Sigma$使$b_0L'(E,1)/(\Omega_E\operatorname{Reg}E)$为正整数且被$\#\Sha(E)_{\Sigma'}$整除，$C(E)\#\Sha(E)_{\Sigma'}\operatorname{Reg}E\ll_\epsilon D^{5/6+\epsilon}$。固定模曲线上的未除类数全属和付统一分母；Nelson Th1.1直接用于固定CM角色的单位Eisenstein与真正二次扭，付导数Weyl界。原$D_F\le p^{12/5-\eta}$给rank≥2或rank1同一全局Kummer标量，$D_A\le r^{12/5-\eta}$迫rank≥2；指定原素充分大。旧完整Sha的BSD1公式仍有条件，不宣小固定素Sha已控制。
 
 - **R2118补充：所有浅极点的普通类群行与单极点全族**（已证明）：[完整证明](results/R2118-ordinary-class-rows-at-every-shallow-pole-and-a-one-pole-family.md)。原$V=\mathrm{Cl}(K)[p]$上的p处缺陷F与每个真实浅pole剩余行L_q必须满足$F=\sum_{q\in S}c_qL_q$且每个$c_q\ne0$；这也是具有指定p惯性和准确tame支撑的度p反循环ray字符存在的充要条件。全深虚p幂理想的精确截断权中，低于截断的最小值须至少两次。每固定p可构造无限K及非零$\ker F$类；选真实单pole使该行不相容，再在同一CRT进程逐一排所有其他K′，得$J=1728-d(A/q^p)^2$的整进程全部$p'>37$满射，可加任多估值一正接触。全相容行与一般原J仍留。
