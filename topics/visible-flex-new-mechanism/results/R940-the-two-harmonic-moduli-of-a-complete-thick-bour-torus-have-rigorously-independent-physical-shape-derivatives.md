@@ -1,0 +1,32 @@
+# The true harmonic response to two physical changes
+
+On a marked oriented two-torus of metric $G$, let $C=\sqrt{\det G}\,G^{-1}$. Let $D_*$ have the two minimizing harmonic period-one forms as its columns. The marked energy matrix is $H=\int D_*^T C D_*$. We use $H_{00},H_{01}$ as local coordinates for the marked conformal class. In the integral cohomology basis of intersection number one, the Hodge-star identity gives $\det H=1$. Thus these two entries determine the last entry of $H$.
+
+Consider an arbitrary complete pair $D$ of closed trial forms having these same periods. Write $V=\int D^T C D$. Orthogonality in the Dirichlet problem gives $V-H=\int (D-D_*)^T C (D-D_*)\succeq0$. The two eigenvalues of $H^{-1/2}VH^{-1/2}$ are at least one and have product $\det V$. Consequently
+$$
+ V/(\det V)\preceq H\preceq V .
+$$
+
+Suppose $X$ is moved to $(I+aB)X$ for a fixed symmetric trace-free $3\times3$ matrix $B$ with operator norm one. At $a=0$ the relative derivative of the induced Gram on any tangent plane has eigenvalues in $[-2,2]$. The derivative of its conductivity in a $C$-orthonormal frame is half its trace times the identity minus the relative metric derivative, up to orthogonal conjugation. Its operator norm is at most two. Differentiating the harmonic minimum gives exactly $\dot H=\int D_*^T\dot C D_*$, since the derivatives of the minimizing forms are exact. This also follows by comparing the quadratic minimizers at $a$ and $a+e$ and using uniform ellipticity. For the trial response $V'_{ij}=\int D_i^T\dot C D_j$, set $e_i=V_{ii}(1-1/\det V)$. Cauchy–Schwarz on the three error terms gives the directed bound
+$$
+ |V'_{ij}-\dot H_{ij}|\le
+ 2\bigl(\sqrt{e_iV_{jj}}+\sqrt{V_{ii}e_j}+\sqrt{e_i e_j}\bigr).
+$$
+
+For the [eight-step physical torus](R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md), all integrals were taken over every true spatial knot. The trial forms are the derivatives of an affine period-one lift plus explicit periodic biquintic potentials. Each potential was fitted once, then treated as its exact stored dyadic control field. On each Bernstein cell put $c=X_x\times X_y$ and, for one trial form $u$, put $v=u_x X_y-u_y X_x$. Let $w$ be the analogous vector for the other form. The energy integrand is $e=v\cdot w/|c|$ and its physical derivative is
+$$
+ \frac{2v^TBw}{|c|}+e\,\frac{c^TBc}{|c|^2}.
+$$
+Four-node tensor Gauss quadrature with directed eighth-derivative remainder encloses all entries. The work includes the true physical displacement on the union of the two spatial spline systems.
+
+Run 48070060619, job 147490198973, proved the following intervals for the determinant of the two-response Jacobian. Write $B_0=\operatorname{diag}(1,0,-1)$, $B_1=\operatorname{diag}(0,1,-1)$, and $B_2,B_4$ for the symmetric $xy,yz$ coordinate exchanges.
+
+| Time | Physical directions | Directed determinant enclosure | Complete leaves |
+|---|---|---|---:|
+| $0$ | $B_4,B_0$ | $[.00899936454,.00921653652]$ | 10,213 |
+| $1/2$ | $B_4,B_0$ | $[.01207086528,.01234132267]$ | 9,589 |
+| $1$ | $B_2,B_1$ | $[.01057434259,.01086403586]$ | 8,655 |
+
+The corrector error uses an outward upper square root of a nonnegative interval which may include zero. The original run 48069425467 exited in this final square-root operation before returning a Jacobian certificate. The corrected artifact 16170369435 has SHA-256 `ab8b23c90b11e75ce2e7c8e7fc25d31f739714f2fb88befcefad7ffede9f33c7`.
+
+At each of the three complete surfaces, these two physical parameters can prescribe every sufficiently nearby pair of marked harmonic moduli by the inverse function theorem. An additional isotropic positive scaling prescribes the actual total area independently, because the two-dimensional conductivity is scale-invariant. The statement persists in a time neighborhood of each tested slice by continuity. In particular a family near the initial time can keep the initial two moduli and area exactly, with continuous physical parameters that vanish at time zero. The initial geometry has a strict thickness margin, so these sufficiently small changes of the complete smooth closed surface retain that margin after narrowing the time interval. Matching the full parameter interval to one conformal class and matching the complete conformal area density remain additional conditions. This proof concerns three actual spatially continuous slices of the physical family.
