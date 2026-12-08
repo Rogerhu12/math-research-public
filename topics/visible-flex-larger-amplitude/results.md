@@ -105,3 +105,5 @@
 - [R1439 — First R1437 map: whole embedded sphere and reach≥.158=.1D](results/R1439-certified-embedded-thick-sphere-and-phase-defect.md). Independent corrected824621-leaf focal covers and262144 support boxes; literalquarter relative Gram defect>.1088, image change zero.
 
 - [R1442 — No intrinsic extension of the first sphere's cylindrical quarter turn](results/R1442-no-intrinsic-quarter-turn-extension.md). Original full interval meridian lengths separate; quantitative bounds are restricted to the stated image-curve condition.
+
+- [R1441 — Whole-sphere scalar chord metric with three actual sectors and a strict thickness obstruction](results/R1441-whole-sphere-chord-metric-and-thickness-obstruction.md). The full quadratic coefficient and signed moments hold, but this same narrow graft cannot meet reach≥.1D; the two remaining w0 equations and whole physical movie are not supplied. Both original finite budgets independently reproduced.
