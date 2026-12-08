@@ -14,3 +14,8 @@
 任意原p>37及h≥2给正密度真端点素q：F/B在所有p^(h−1)层Frob都I，p^h层unmarked完整同构且trace可同mod4p^h；三unit顶层(p^(h−1))(2,1,4)强制9U=V,j1，而顶层两nilpotent的全部intertwiner determinant非平方，与三处强制平方冲突。另half同q由2为p^h幂强制scalar亦冲突。完整joint SL₂ product逐层提升、perfect与Kummer/2-fields解交，保任意h；正密度不冒称实际exceptional族存在。
 核验：源aa762cf0/76b86297全文11146 root审；common-exponent及full-local两依赖全文复核，Dahmen–Yazdani Theorem2/Remark4 primary亲读；nilpotent determinant通式、p层共轭多项式degree≤2及全部高层lifting逐条核。
 实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-the-quartic-good-reduction-fields-and-every-odd-dyadic-tate-module.md完整证明及五表同步。
+实际half两Frey及固定F^(e)在2的惯性恰C4，最小好约化分歧度4，明确域Q₂(ζ₁₆∓ζ₁₆⁻¹)，好纤维F₂点数5、Frob−1+i。每个奇ℓ含5的Tate格都为Zℓ[i]秩1，完整中央化子norm满射，故E/E′/F^(e)完整局部symplectic同构；五同源的既有multiplier5可被中央化子调整，不能当成该位必要类型。真实二进消费者结清全部奇幂，不替代奇端点/global条件。
+核验：源83c8109d/1ac3e9eb全文10122 root审，full-local descent依赖全文复核；root用BigInt展开完整5同源有理函数恒等，余数0；C4字段/全部odd integral lattice/centralizer norm逐项独立核，包含ℓ5。
+实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
