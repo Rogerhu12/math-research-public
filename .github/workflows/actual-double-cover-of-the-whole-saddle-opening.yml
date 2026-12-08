@@ -52,8 +52,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: 1
         run: |
-          gh api repos/${{ github.repository }}/git/blobs/8455ac5749389adc69b81da53f94f4144c7f5878 --jq .content | base64 -d > whole.py
-          test "$(git hash-object whole.py)" = 8455ac5749389adc69b81da53f94f4144c7f5878
+          gh api repos/${{ github.repository }}/git/blobs/675214e29db611ae364c785f6d12703204ebe906 --jq .content | base64 -d > whole.py
+          test "$(git hash-object whole.py)" = 675214e29db611ae364c785f6d12703204ebe906
           gzip -d intake/*.gz
           mv intake/whole-bounds.bin intake/levels.bin
           python -m pip install numpy scipy
