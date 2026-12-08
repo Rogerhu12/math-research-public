@@ -356,3 +356,10 @@
 第127：原Miller弦在E²上的完整除子含两条竖项；全部旧root、dyadic mark及九个3核点给实际moving cycle，两个Lang商保留四张真正图。原双参范数的另一整轴严格为1，新增两个固定纤维证人允许同一对称源保两个完整图组的O、Q读数；Fr图换位给完整有限纤维范数公式，但碰撞首项仍须计算。
 
 [完整证明](proofs/R57-one-hundred-twenty-seventh-supplement-a-fixed-chord-on-the-original-graph-divisors-and-a-symmetric-source.md)。
+
+
+## 第128补篇：同一固定弦上的原图与完整反Lang格
+
+第128：同一固定弦c(Q,iP)无N指数地读完整原图差L⁻8；规范Miller值与两个全Lang格A±精确相连，A+=h(−iP)、h(iP)h(−iP)=363^N、(A+A−/K*)^N=1。固定8同源保全部反格并显付O处导数，压到原E1的真奇阶子群；仅p∤N处可消N次幂，仍未把该选积等同原四色选积。
+
+[完整证明](proofs/R57-one-hundred-twenty-eighth-supplement-one-fixed-chord-on-the-original-graph-and-the-opposite-lang-kernel.md)。
