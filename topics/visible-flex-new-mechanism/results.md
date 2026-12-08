@@ -8,6 +8,8 @@
 
 ## 新增结论与近期真实计算
 
+- [真第19腰的完整负肩有向证书](results/R940-the-whole-ideal-negative-shoulder-over-the-actual-nineteenth-waist-has-a-directed-geometric-certificate-from-the-waist-alone.md)。全角全深z≤.45三项几何门通过；[可供闭球的新双焦仿射空间](results/R940-a-global-support-function-on-the-normal-sphere-yields-an-affine-inner-cone-for-both-focal-signs-and-the-flow-support.md)从另一第32个真实物形开始。
+
 - [两端抛物区真实52场与释放四个端态标位](results/R940-both-endpoints-of-the-actual-torus-move-near-their-parabolic-curves-before-their-two-material-markers-are-reassigned.md)。实形已保存，固定标旧张量拟合记录完整失败范围。
 
 - [A支四个实物缩步](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)和[B支28905个正常自由度](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)。48156593260的1/16物保新增全部有限几何检查，原网三Gram误差上界.47003886；48160683025验证完整正常场、物理接触和两宏约束伴随，预测密度跨度.86327947→.80450707，非线性独立验收另列。
