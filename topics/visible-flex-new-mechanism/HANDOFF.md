@@ -44,7 +44,7 @@ art **16128645964/291979753B/36a9ef27e8305220386f18c526542ee864e20ea16cb09ce04b7
 
 ## C exact：厚环面的完整物理改形
 
-[连续解析厚环面](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，初D₀=66/7、全时reach≥.95；同末δmat>2.963939、δE>1.249653。[闭球切曲率配平](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8，保厚与双宏，整材面积及两有号主曲率全时同值，Frenet扭率剪切仍变。[实际第16步](notes/2026-12-08-five-moving-contact-steps-reduce-the-actual-torus-pair-log-below-point-four-and-reveal-two-finer-rolling-deficits.md) 967bbb60，原系数恢复后5步使66时全对log .527137→.399767。独113×216×60为.398374，宏3.272403、D初9.499006/末12.883573、κ1.052531；两细球分别穿6.00e−8/1.01e−7。连续修正物的全管与固定g仍欠。
+[连续解析厚环面](results/R940-a-regular-changing-curvature-spine-gives-a-thick-torus-through-every-time-with-directed-material-and-image-displacements.md) f048023d，初D₀=66/7、全时reach≥.95；同末δmat>2.963939、δE>1.249653。[闭球切曲率配平](results/R940-a-continuous-thick-macroscopic-torus-motion-preserves-its-full-material-area-and-both-principal-curvature-functions.md) a2c7c2b8，保厚与双宏，整材面积及两有号主曲率全时同值，Frenet扭率剪切仍变。[第16步后的独立几何修复](results/R940-the-geometry-repair-of-the-deformed-torus-has-a-directed-initial-diameter-below-9-478-and-two-strict-terminal-displacements.md) d58a8460，严格9.46281818<D₀<9.47722348，同末δmat>3.29393057、δE>1.74260365，全时嵌入/通用reach>.29084965。113时真两足及焦连续寻优最小.95636995，工作.948的整域证待付；注册pair log .40096389。
 
 ## D cap：两个保共同度量的移动鞍盘与完整外平行椭球
 
