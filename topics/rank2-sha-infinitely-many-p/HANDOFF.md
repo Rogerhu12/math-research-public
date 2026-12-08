@@ -37,3 +37,7 @@ R1414正式bc513d189bf27d96737b4aaa6a8879d1ce3c36fc（038b7a67bddcdca236df3ab2b3
 原相反primitive配对在全部深度等于固定有限SU2表的完整toric周期；逐odd顶点迹消偶圆分因子，给唯一有界整N_ij及原CM projective全良Hecke谱。混合商N_i0/N00的平方精确为原F_i，首导平方=(p+1)²h_i；全矩阵rank1且对角二次系数准确为−(p+1)h_i。末层一阶/二阶矩及全层Lagrange迹均有统一固定全局分母和模p^m误差，已彻底消去变动参考分母；跨无穷p的原整数非零仍待证明。[完整证明](results/R1418-the-fixed-projective-hecke-table-and-the-integral-signed-first-derivative-of-the-opposite-periods.md)。
 
 实际同步：2026-12-08 15:12:15 UTC，Actions run 48090595422 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ba8945eb7d1c28978d3c0824e1fcd4465844b373**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+run45=48089058386/job147557386176与run46=48090595422/job147562855728完整日志已实读。15:04:48实际pull读eae4a9b841640c42581078f1135a1d35808ee34e；15:12:15实际pull读ba8945eb7d1c28978d3c0824e1fcd4465844b373；两次根/课题README差异均为空。R1417初稿daea159d1abf86decd1b166330b07beeed51570a，全文两位同源补篇现f50c954a519f6c86b942977497a0b5e5973ae341（ea396413e1d1664a1cdf92de65eecc13da79991e，逐字回读一致）。R1418初稿cff1aef342d9a0ef0e1b06628fb7a632e3e3f003，全文mixed线性补篇现8b624c32c4f3efbb4186aafe46d55624d8124aba（5ee07e785d66dcd1ee832905e125ba4201d508fb，逐字回读一致）。两篇均根及两peer通过，Katz、Yang与BHKO相应原定理已核。
+
+15:15核私有QUEUE仍本会话进行中（blob cdd94fb8f097efa23c25f54672f499b1ea2d4de5）；15:05原生终端重试仍502。当前具体继续点为：固定mixed表的全GL2扩张与原有限torus角色（不能用另一个无扭曲曲线的秩替代）；两位同源迹保真实Heisenberg旧相位后所得整系数和carry；原有理整数L_C,p或某层M_m在无穷研究素数的非零。所有父子关系、低权商或unit参考均未填上最后命题。
