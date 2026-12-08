@@ -143,3 +143,15 @@ The complete original keeps every per-file path and hash; the deliberately diffe
 |2026-11-27-legacy-native-metadata-whitespace-part2.json|30748|9cd44c67e9623f51ac1ccf0ae1a2ea3911e48bc5|88df7a55c70c0a90e18c7a68c69b1baae26b0a1c739ea1e45f5441e162b2b782|80d7efa14e0542af1b3ed4828a34b934ca4549b5|
 
 各收据1771 B，合计净省57806 B；part1原统计1632600/1178358/454242 B，part2为1616420/1166948/449472 B，各64文件。全部原header及方法、过滤规则、分片参数均保留。原消费者须先恢复完整枚举：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME。当前收据故意使用独立schema，不能当原per-file列表。
+
+
+## 16:46 UTC：最初历史格式审计的后两片
+
+当前part3/4全文和blob均与固定bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96逐字相同。各30748 B旧枚举换1771 B历史恢复收据，净省57954 B；这128个原科学manifest和全部源/输入/银行/结果未动。原统计part3为1613799/1164327/449472 B，part4为1614690/1165218/449472 B，各64文件，全部header/method/filter保留。
+
+| notes/下文件 | 原blob | 原SHA256 | 收据commit |
+|---|---|---|---|
+|2026-11-27-legacy-native-metadata-whitespace-part3.json|54a2d254ec7d08ac45a264cb723984ce993cc6a9|3354de12e1eff338f5ac58d0e36cf0213fe62c5d3226b407fb5c3793c571ad56|fff364b2289d9219b45a84c55b0f4e4471113307|
+|2026-11-27-legacy-native-metadata-whitespace-part4.json|35d2fd4bdba427c6654d8d9283e0b425158c0ee1|8f8fd8b15ef35372cd9a22a4973a18d41d2497f67d81141f1d87d69ff48e1b85|c057f4d28babf0b1ee13724062e662668a0062a2|
+
+原完整逐文件审计必须先以git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME恢复，再作原consumer输入。当前收据另用独立schema，不假冒原枚举。
