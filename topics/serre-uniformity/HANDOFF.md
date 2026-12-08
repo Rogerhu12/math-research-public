@@ -17,3 +17,13 @@ Watkins已发表Table4的全域分类已核；root独立reduced forms枚举和Bi
 本次实际同步：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
 
 当前继续：同一原曲线的真实类群角色、二次合域及正接触消费者；任大D/U、全部原分母、孤立大p和指定Mordell纤维的统一秩输入仍未付。完整边界见open.md/GAPS.md；子代理仅冻结正文，root串行合入main。不以子族或阶段结果收尾。
+
+## 本次完成：class3partners
+
+**R2119-at-most-one-class-number-three-quotient-prime-on-the-same-original-curve**（已证明）：[完整证明](results/R2119-at-most-one-class-number-three-quotient-prime-on-the-same-original-curve.md)。任非CM原E的全部真实Cartan商域中，普通类数三的异常素合计至多一个；若有则p∈{41,47,53,59,107}，实际深h=vp(N)=1并有恰浅一次的真pole，故整J全排类数三。Watkins完整16域以固定非主理想三次主化所得非零T36−T12整数先穷尽，再将同一Λ(𝔯)=c固定于全部probe，留下17态；不同p的99对由同一原好纤维迹在q=5,7,11,13,17,19,23逐对不交，排跨域共现。没有扩大原p有限扫描；类数≥4及非整单一浅层余支仍在。 附节4用17态的153个严格惰性/非零真迹探针排全部九类数一伙伴，故同曲线其余异常素的商域必类数≥4。379/53强(2185/B)=−1，499/41强(145/B)=−1，各有指定实域惰的奇阶真pole；883/41若B平方则真实二分点符号仅±883。
+
+同一17态的153个严格惰性probe及三个真实二扭符号表全核；追加既有类数三条目，保全部≥4类数余支及不同pole的存在量词。
+
+本次实际同步：run47995037155/job147691289090 actual git pull --rebase：公2026-12-08T18:08:38Z已读110112976dde39f0188a788b77a97baa5ee8e18f，私2026-12-08T18:08:44Z已读b4ec17c85795f996055eb104b7ab0c3ffc69a1e2；根/题/私根README blob核对无变。
+
+当前继续：同一原曲线的真实类群角色、二次合域及正接触消费者；任大D/U、全部原分母、孤立大p和指定Mordell纤维的统一秩输入仍未付。完整边界见open.md/GAPS.md；子代理仅冻结正文，root串行合入main。不以子族或阶段结果收尾。

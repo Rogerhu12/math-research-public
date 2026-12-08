@@ -1,6 +1,6 @@
 # At most one class-number-three quotient prime on the same original elliptic curve
 
-**状态：已证明。** 会话 Astra-serre-272e3495-20261206。源 blob `1dd250afcea8650a2a0c8a7ba002aa55a07fb926`。
+**状态：已证明。** 会话 Astra-serre-272e3495-20261206。源 blob `1dd250afcea8650a2a0c8a7ba002aa55a07fb926`；附节4 blob `f5a4b32233fcbac62b8b0538de59f3ec75c41607`。
 
 Let $E/\mathbf Q$ be non-CM, select any of its actual exceptional nonsplit Cartan normalizer primes $p>37$, and write $k_p$ for their imaginary quadratic quotient fields. Put $N=\gcd_{v_q(j(E))<0}|v_q(j(E))|$, with $N=0$ if $j(E)$ is integral. An empty selection is allowed. In the entire set of selected primes, **at most one** has ordinary class number $h(k_p)=3$. If one does, then
 $$
@@ -216,8 +216,65 @@ console.log("state count and first disjoint probes",all.length,counts);
 ```
 
 
+## 4. Common ordinary primes, exclusion of all class-number-one partners, and the square-denominator rows
+
+Each one of the seventeen actual trace states in §2 also rules out every class-number-one quotient field on the same curve. Thus if some coefficient prime has class-number-three quotient, **every other exceptional prime has quotient class number at least four**. There is no upper bound on a competing coefficient prime in this assertion. Two of the three individual class-three rows with $p=1\bmod4$ have an additional obstruction at the actual denominator.
+
+To see the first assertion, take a small probe $q\ge5$ at which a given state allows only nonzero absolute traces. It is potentially good and its degree-one good fibre is ordinary: $0<|a_q|\le2\sqrt q<q$. Now fix the discriminant $-d$ of a second candidate quotient field. If $q$ is *unramified inert* in this field, any Frobenius lift has exterior image at the second coefficient prime $s$. If $s\ne q$, this forces $s\mid a_q$ for the very same good reduction; if $s=q$, use potential supersingularity at its own exceptional coefficient. Both cases contradict this state, since $s>37>2\sqrt q$ at all the probes in the following table. Only strict inertness is used. Taking the nine possible $d$ in the order $3,4,7,8,11,19,43,67,163$, the entries give one such $q$ for each column. A grouped line applies to each of its listed $p$:
+$
+\begin{array}{c|l|rrrrrrrrr}
+D&p &3&4&7&8&11&19&43&67&163\\\hline
+139&59&11&7&13&7&7&13&7&7&7\\
+283&47&11&7&13&7&7&13&7&7&7\\
+331&47,59&5&19&5&5&17&31&5&5&5\\
+379&47,53,59&5&19&5&5&19&37&5&5&5\\
+499&41&5&31&5&5&43&31&5&5&5\\
+499&59&5&31&5&5&29&29&5&5&5\\
+547&59&11&11&13&13&13&13&29&11&11\\
+547&107&11&11&13&13&13&13&19&11&11\\
+643&47,59&23&7&31&7&7&29&7&7&7\\
+883&41,47&17&31&13&13&13&13&29&13&13\\
+907&47,59&23&19&13&13&13&13&19&13&13
+\end{array}
+$
+For example these entries are independently generated after the code of §3 by the following loop:
+```javascript
+for(const x of all){
+  const columns=[3,4,7,8,11,19,43,67,163].map(d=>qp.find((q,i)=>
+    q>=5 && d%q!==0 && !square(-d,q) && !x.values[i].includes(0)));
+  if(columns.some(q=>q===undefined))throw Error("unresolved partner");
+  console.log(x.D,x.p,columns);
+}
+```
+
+The list of nine discriminants is the $N=1$ row of the same class number classification. The prior exclusion of every class-number-two quotient and the common-trace exclusion of all other class-number-three primes then give the assertion about class number at least four.
+
+Here is what the states give for the original two-division sign. Put $B=\operatorname{den}(J)>0$ in lowest terms. In the three rows with $p=1\bmod4$, the squareclass $\delta=[J-1728]$ has the form
+$
+           \delta=eB\quad\bmod\mathbf Q^{\times 2},\qquad
+               e\in\langle-1,2,3,D\rangle .
+$
+Indeed any $q\ge5$ of positive odd valuation on $J-1728$ has $J$ a unit and potential good inertia of order four (an odd multiple of three for the minimal discriminant valuation, hence three or nine modulo twelve). Its determinant-one image cannot lie in the nonsplit Cartan, where the norm-one subgroup has order $p+1=2\bmod4$. The residual inertia image is faithful since $q\ne p$ and the kernel $1+pM_2(\mathbf Z_p)$ is torsion-free. Such a prime therefore ramifies in the actual field $k$ and must divide $D$. At $q=p$ such a positive contact would require supersingular reduction with $j=1728$ in characteristic $p=1\bmod4$, which is ordinary. At poles the parity of $v_q(J-1728)$ equals that of $v_q(B)$. This proves the squareclass description including both signs and the dyadic and ternary factors.
+
+At $q\ge5$ in the following tests, $q\nmid2\cdot3DB$, so $\delta$ is unramified. The sign of the action on the three nonzero points of $E[2]$ is $\chi_\delta(q)$, because $c_6^2=(J-1728)\Delta$. Compute this sign on the degree-one good fibre using $a_q$. Odd trace gives a three-cycle and sign $+1$. If $a_q$ is even and $q+1-a_q=2\bmod4$, its rational group has precisely one point of order two, giving a transposition and sign $-1$. For even trace either sign choice of the integer $a_q$ gives the same order modulo four.
+
+* For $(D,p)=(379,53)$, the primes $q=5,19,23$ have respectively $|a_q|=1,5,6$, giving signs $+,+,-$. The product of the three Legendre symbols is $+1$ on each generator $-1,2,3,379$ of the possible $e$. By quadratic reciprocity the product on the odd integer $B$ is $(2185/B)$, where $2185=5\cdot19\cdot23$. Consequently
+$
+                          (2185/B)=-1.
+$
+* For $(D,p)=(499,41)$, the primes $5,29$ have $|a_q|=1,0$ and signs $+,-$. Their product character is trivial on each of $-1,2,3,499$ and yields
+$
+                            (145/B)=-1 .
+$
+In each case at least one true pole of odd order is inert in the displayed real quadratic field. That pole need not be the one where $v_p(|v_qJ|)=1$ from the depth test. These two states are excluded for every square denominator.
+* For $(D,p)=(883,41)$ the three primes $5,17,29$ have $|a_q|=0,7,9$ and signs $-,+,+$. If $B$ is a square, among $e\in\langle-1,2,3,883\rangle$ the first condition leaves $\{\pm883,\pm3,\pm2,\pm5298\}$, the second leaves $\{\pm883,\pm2\}$, and the third leaves $\{\pm883\}$. Thus the actual two-division quadratic class must be $883$ or $-883$.
+
+These last three statements concern the $p=1\bmod4$ rows only. They give no square-denominator exclusion for the other rows with $p=3\bmod4$.
+
 ## 对完整原量词的核对
 
 Watkins 的已发表完整分类提供类数三的绝对判别式界907，本文再枚举该界内的 primitive reduced forms；它不是以搜索范围代替域的穷尽。root独立重算得到正文十六域，并用 BigInt 完整执行全部整数差、gcd、定向剩余环和共同迹证书，得到十七态以及九十九对的首次排除数 $59,18,8,4,6,2,2$。global、kummer分别核对并重算同一证书。代码仅对精确gcd的素因子取剩余值，不做原异常素数范围扫描。
 
 每个原素数都只有自己的唯一真实Cartan商域，故同一 $p$ 的多个候选域不计为多个异常素数。不同 $p$ 的比较始终使用同一原 $E$ 的同一个 good-fibre 整数迹；两个域的Frobenius特征允许不同，迹不能分开选。深度结论同时依赖真实加深模数 $p^{\min(2h,v_p(N))}$ 和原Tate的 $h\le v_p(N)$，所以确实推出 $h=v_p(N)=1$，并排掉整 $J$ 的 $v_p(0)=+\infty$ 情形。较大类数的真实商域及任大正、负接触仍未一般排除。
+
+附节4的153个严格惰性探针由root重算；对每个指定类数三状态，它们同时避开原系数及原pole条件的例外，所用迹皆来自同一原好纤维。$B$ 为奇数，因为任何原pole满足 $q\ge2p-1>2$；二次互反转为 $(2185/B)$、$(145/B)$ 时没有二处遗漏。两种奇阶pole的存在不强称与浅一次的 $p$-阶pole相同。较大类数的另一个原商域仍保留。
