@@ -11,3 +11,21 @@ $$
 On a prescribed interval on which the parallel is embedded and both numerator branches and the area are positive, the square of this expression is the smaller of two quadratic-over-linear functions. Each branch is convex and the active branch changes only at $d=(r_+-r_-)/2$. Thus its maximum on that interval occurs at an endpoint or at this crossing. This is an exact scalar optimization when the inputs are the actual one-sided capacities. Sampled focal and remote pairs instead give upper tests and a reproducible candidate. The proposed movie checks its own offset curvatures $k_i/(1-dk_i)$, genuine offset positions, regularity, two-sided contact geometry, total area and both displacements. Only the initial diameter scales the required radius and displacement thresholds. All later geometry must hold on the same fixed choice of offsets.
 
 If only continuous one-sided capacities are available, a proposed continuous offset may be clipped into the interval $[-r_-/2,r_+/2]$. The capacities depend continuously in the $C^2$ topology by maximizing the signed tangent-ball quotient on the compact material pair space resolved at its diagonal. This prescription guarantees an embedded offset before area normalization. Agreement with an independently computed candidate, a sufficiently large tube, common metric and both displacements require their own bounds.
+
+## Exact criterion over the entire regular signed-offset interval
+
+The two radii in this criterion are the true one-sided tangent-ball capacities. An outer regular offset by $d>0$ has inward capacity at least $r_-+d>d$. It can therefore be reversed by moving inward by $d$ on that same regular sheet. Applying the two ball inclusions to the reverse operation gives the opposite inequalities, hence equality. The same argument starting from an inner parallel gives throughout the interval $-r_-<d<r_+$
+$$
+ r_-(X_d)=r_-+d,\qquad r_+(X_d)=r_+-d.
+$$
+Here the radius on the opposite side need not exceed $|d|$ for the inverse operation. Only regularity of the side through which the boundary actually returns is used. For a closed embedded torus both capacities are finite: the bounded interior has finite inradius, and infinite exterior capacity would place the entire solid in every tangent supporting half-space, forcing it to be convex. The boundary of a convex solid with interior is a sphere.
+
+Over the full regular interval the normalized radius has its unique maximum at
+$$
+ d_*=(r_+-r_-)/2,\qquad
+ \max_d\frac{\operatorname{reach}(X_d)}{\sqrt{A(d)}}
+ =\frac{r_-+r_+}{2\sqrt{A-(r_+-r_-)J}}.
+$$
+To see strict monotonicity on the left, write $y=d+r_->0$. There the square is $y^2/(a+by)$, with $a=A(-r_-)\ge0$ by the regular inner parallels. Its derivative is $y(a+(a+by))/(a+by)^2>0$. The right-hand part decreases by the same calculation with $y=r_+-d$. The limiting ratio is zero at either end even if the limiting area vanishes.
+
+For a chosen initial signed offset $d_0$, the threshold on this dimensionless ratio is $[D_0+2d_0]/[10\sqrt{A_0-2d_0J_0}]$. At any time the feasible offsets form a closed interval containing $d_*$. The interval endpoints solve one scalar equality on each monotone branch. For a continuous $C^2$ movie with true capacities and area moments, these endpoints vary continuously, including at times where the interval is a single point. Indeed the capacities, areas and moments are continuous and the two functions are strictly monotone up to their common maximizer. If the threshold is met at every phase and the prescribed endpoint offsets are feasible, clipping a linear interpolation of those endpoint values to the feasible intervals supplies a continuous all-time offset. After the prescribed area dilation it gives exactly the same area and the required true reach everywhere. Conversely, failure of the displayed maximum at one time rules out all positive dilations and regular signed offsets with that initial choice and common area. The endpoint motions and the common three-component metric remain additional requirements. This criterion avoids using a coarse symmetric radius where opposite sides have different capacities.
