@@ -6,7 +6,7 @@
 
 本会只写自身目录；根13另准既有只读source-sync。root唯一tree/ref/issue写者。original研究实际theta整格和原CM点评价；literature研究原40类权及研究p处水平边；global独审真全局类因式分解并研究新局部输入。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进#84/#86。[results](results.md)索引完整证明，[open](open.md)和[GAPS](GAPS.md)保真实缺口。
 
-[第46后完整H逐字归档](notes/handoff-through-the-global-cyclic-factorization-20261208.md)递归保存全部旧来源、核对、范围与实际pull回执；逐字等于72b522cdee219c8b0a01033e1318624888d07bbe的H，blob 9aab1f9d7f8cc8de7229eb0bea4741b058e65cbe。
+[第47后完整H逐字归档](notes/handoff-through-the-matched-original-torus-20261208.md)递归保存全部旧来源、核对、范围与实际pull回执；逐字等于b605ff954973a48c6dc4ae79730e51274909bf36的H，blob 63eff6be71bc2ef313e7b4ce0aaef9f1fe822e56。
 
 ## 开工文献与归先
 
@@ -18,15 +18,9 @@
 
 本轮补核已刊Pollio–Rapinchuk JNT133(2013)802–821的multinorm主定理、Borade等Selecta31(2025)49 §§3.2.1/4.2.1/4.2.2及Theorem5.6(3)。后者的全局非零定理明确需要所选central L非零，不能反用来证明本题原周期非零。正在把匹配similitude、原half-genus与实际整theta核合在同一原标上；完整独核稿另行登记。
 
-## 沿用的原对象结论
+## 沿用结论
 
-第35原one-prime finite-depth非零给通常完整primary界；第36原Pell六次角；第38完整旧Robert值与真CT；第39真实BF全塔Euler除法和保阶有限—奇异律；第40真实visibility fiber与原$D_1$ Weil互易：沿用归档全文，不重做。均未支付初始原非零。
-
-[第41](results/R57-forty-first-supplement-the-three-prime-beilinson-flach-class-and-its-original-cm-span.md)（a2440ae0，评论7507158234）：BF支持≤2为零；三支持两原usual、旧三arm strict。深$p^a$阶$p^j>1$使两原全primary有限、指数≤$p^{a-j}$；可添第四weak素同阶读取。其各原分量落在同支持真signed CM span，仍须初始非零。
-[第42](results/R57-forty-second-supplement-exchanging-the-original-signed-primes-and-detecting-the-quartic-period.md)（95a25641，评论7507392928）：每准study $p$，原四weak signed unit存在等价真四single-arm quartic augmentation unit存在。给定初始unit，真CM类及rank2基交换把它移到任深Gaussian稀疏包；不假单一char0形式高深同余。初始输入未证。
-
-第43（fb48d02d，评论7507786390）：[Gaussian正号](results/R57-forty-third-supplement-the-positive-gaussian-atkin-lehner-sign.md)证明稀疏包$g_{12}=g_\varnothing\ne0$，Gaussian非零balanced签仅$++--,--++$。[原40类算子](results/R57-forty-third-supplement-the-three-fixed-operators-for-the-original-genus-period.md)为$(1-R_3)\sum_{j<4}z_{11}^jR_{11}^j\sum_{h<5}z_{19}^hR_{19}^h$，保持fine phase与原2向量。Gaussian平均乘数模$p$为$(10/11)(343/361)$单位；原点值仍未知。
-第44（7a799177，评论7507912756）：[真实整oscillator](results/R57-forty-fourth-supplement-the-integral-oscillator-and-its-gaussian-local-factor.md)的exceptional $p'$ summand为$O[C_m]/N$，真整向量/对偶给$T-1$。Yang full $L/L(1,\epsilon)$的两未平均和局部因子为$(q/h)(\eta^{\pm1}-1)$，$h=(q+1)/m$，Euler不重计。尚须共同全局整theta尺度及原genus点评价。
+第35原单支类、36原Pell角、38旧Robert与真CT、39整BF Euler除法/保阶互易、40真visibility fiber均沿用归档。第41（a2440ae0）三支BF非零给两原whole primary界，分量落同支持真CM span；第42（95a25641）原signed unit与quartic unit存在性互通，仍需初始unit。第43（fb48d02d）Gaussian稀疏正号$g_{12}=g_\varnothing$与保fine角色原40类算子；第44（7a799177）真实exceptional整格$O[C_m]/N$、matrix coefficient $T-1$及Yang因子$(q/h)(\eta^{\pm1}-1)$。完整各稿由[results](results.md)及递归H索引，不重做。
 
 ## 第45–47：整Hecke、真全局类和原similitude torus
 
@@ -37,16 +31,21 @@ $$RZ^A_{r,t,u}=RH_{219}(t,u)Y_r^{137},\qquad
 RZ^B_{r,s,t}=RH_{137}(r,s)Y_t^{219},\quad R=\mathbf Z/p^b.$$
 $Y$是第35原trivial单支类，含零/nonprimitive。Sah、全矩阵平移、nonfree finite双对偶及Gaussian独立读数给固定ray全局cyclic分离，逐次除第45两cross-unit条件。全部四支皆有$v_b(\Lambda)=\min\{b,v_b(H_{137})+v_b(H_{219})\}$。细化第41CM span但不识BF自身标量，也不供原$Y$初始非零。
 
-第47[全norm匹配与原genus角色](results/R57-forty-seventh-supplement-the-original-genus-on-the-equal-similitude-torus.md)及[实际Hermitian嵌入/两个split生成元](results/R57-forty-seventh-supplement-the-split-representatives-and-the-actual-hermitian-embedding.md)：$K=\mathbf Q(i),k=\mathbf Q(\sqrt{-30003}),F=\mathbf Q(\sqrt{30003}),M=Kk$。equal-norm pair除对角$\mathbf G_m$经$x/y$**同构**$\operatorname{Res}_F M^1$，不是2-isogeny。全adelic quotient到原$[T_k]$的determinant核，fiber$[K^1]$、image指数2；Pollio–Rapinchuk和Hasse norm付全局代表。原dyadic不变线使每普通类两coset质量相等，不漏反号类。
+第47（b605ff95，评论7509044597）[原genus的全norm torus](results/R57-forty-seventh-supplement-the-original-genus-on-the-equal-similitude-torus.md)与[实际Hermitian/40 split代表](results/R57-forty-seventh-supplement-the-split-representatives-and-the-actual-hermitian-embedding.md)：equal-norm pair除标量同构$\operatorname{Res}_F M^1$；全adelic image为原$[T_k]$det核、fiber$[K^1]$、index2，原dyadic向量保两coset质量。$\Xi_\pi$未分歧且$P_3O_M$取−1，真实二阶类不能全局scalar抹掉。$P_{17}$阶20生成genus核、$P_{13}$另一coset，root独核整form约化。实际$\lambda=(1+a/\sqrt{30003})/2$定位moving odd defect；splittings$\mu,\mu^2,\mu N$和原selected quartic字符已按Selecta精确核，$P_\chi$用$\theta_{\rm old}^{-1}$。该文central L非零条件未反用。
 
-$\pi=-11+4i$的固定二次角色pullback $\Xi_\pi$在M未分歧，对k限制为原$\chi_0$，且$\Xi_\pi(P_3O_M)=-1$。在$\pi$的norm residue证明$P_3O_M$非principal二阶，不能用全局M-scalar消去此原符号。取角角色唯一odd-order平方根得到
-$$\Lambda_\pi(x/y)=\eta(x)\chi_0(y)\theta(y),\quad
-\Lambda_\pi(z/cz)=(\eta\circ N_{M/K})((\chi_0\theta^{-1})\circ N_{M/k}).$$
-原40类可由$P_{17}$的20次幂及$P_{13}$另一coset列出。root用BigInt独核binary form逐次约化，power4/10非principal、20principal。两个旧split操作各在一个F-place给$(l,l^{-1})$，不用dyadic补正；fine phase仍保留。
+## 第48：共同整theta尺度与原全深乘积
 
-实际$J=ai+\gamma j$、$j^2=-D$的trace Hermitian参数$\lambda=(1+a/\sqrt{30003})/2$全正；moving q两参数一unit、另一odd valuation，局部对角时用1,j而不误用非cyclic的1。splittings $\chi_W=\mu=\psi^{-1},\chi_V=\mu^2$及两M/F线$\mu\circ N_{M/K}$满足Selecta §§3.2.1/4.2.1精确兼容。Th5.6(3)字符是原selected quartic；用$P_\chi=\int f\chi$时明确$\theta=\theta_{\rm old}^{-1}$。root和两子会独审完整稿。仅证原domain、标记、角色与seesaw，未由该定理反推其假设的L非零。
+[共同period完整证明](results/R57-forty-eighth-supplement-a-common-integral-period-for-the-actual-theta-kernel.md)与[Gaussian定标及全环比较](results/R57-forty-eighth-supplement-the-coherent-gaussian-normalization-and-the-quartic-product.md)，root/global全文独审。每个**已作compact arch源投影**的finite marked coefficient除同$\Theta_0=\vartheta_3(0\mid i)^2$皆p整；不逐mark改period。Cayley的有理weak approximation清study处，存活vacuum由$\chi_V=\chi_W^2$中心兼容得trivial determinant，实标量严格1。其余有限Schwartz变换只除$p'$；固定有理polarization各coset拆两elliptic theta常数。Jacobi product→Siegel units、p′CM isogeny微分和不同2-torsion点的unit差给同period，ordinary/supersingular均适用。四真local $N_i=0$在逐点前成立，除$\prod\delta_i$得单一
+$$A=O[C_m^4]/(N_1,N_2,N_3,N_4),\qquad A\longrightarrow O/mO.$$
 
-继续核真实共同整theta尺度及Gaussian本原比较，随后直接找原period非零。任意MW核、全函数非零、参考unit不替代原输入。两个原目标未完成。
+split good处真Weil作用及$l+1$格陪集计算Hecke值；degree-one K-primes密度1和Clifford唯一识为$\Pi_\eta=\operatorname{AI}_K(\psi\eta)$。moving division单位的原字符逐项核，增广回full maximal。Gaussian equal-norm torus分两真实一维theta integral；Yang polarized公式的$m^2\cdot(\eta-1)/m\cdot(1+q^{-1})^{-1}=(q/h)(\eta-1)$保全Euler。$D=1$固定非零baseline及真实测度、∞$D^{1/2}$、旧2平方、其他unit basis逐项付定标，皆study单位。两个divided Gaussian功能$G,G'$由同A整性和一个真unit特征读数得$A^\times$；原$e_K e_k e_K$八点非零overlap保原2向量。
+
+同一polarized pair的完整CST比给原40类genus $V_I,V'_I$：
+$$V_I V'_I U_\psi^{(2)}=c\,G G' U_Iu_I\quad\text{在 }A,\qquad
+(V_I V'_I)=(U_I).$$
+右侧除$U_I$均unit。moving depthzero SC的Ad不变量线为unram quadratic，matching Rank只余一unram−1线，三个L因子同$(1+q^{-1})^{-1}$、rawI1，故β=$(q-1)/q$直接重算而非借Steinberg；旧3/73/137 β1、旧2/globalnorm/period比固定。全部低阶非trivial角色共同分离A，故**全环与$O/mO$字面等式**，非仅逐primitive character的unit比较。
+
+若原$v=v_p(\epsilon U_I)<a$，乘积两腿至少一腿val≤v/2；选真$\mathbf Z_p$基坐标、W-sign及R25得到两原usual完整$\Sha[p^\infty]$指数均≤$p^{\lfloor v/2\rfloor}$，不假O未分歧。该条件性含义未供应一个原非零，更未供应无穷study p。下一工作直接在这个原genus marked值上；继续同p水平边和weight1 ordinary换边的真实原输入。双dihedral补偿已归先R28/R31，不重新认领。
 
 ## 实际同步与规则
 
