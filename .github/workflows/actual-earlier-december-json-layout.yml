@@ -1,0 +1,55 @@
+name: Preserve earlier December parameters while reclaiming only JSON layout bytes
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261208-preserve-earlier-december-parameters-without-layout-whitespace.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  exact_json_layout_only:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: '${{ secrets.MR_TOKEN }}'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_reclaim_only_layout_bytes_in_earlier_december_parameter_definitions.py
+            /topics/visible-flex-new-mechanism/computations/20261208-preserve-earlier-december-parameters-without-layout-whitespace.json
+      - name: Keep an exact source copy before performing real partial pulls
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          p=Path('topics/visible-flex-new-mechanism/scripts/r940_reclaim_only_layout_bytes_in_earlier_december_parameter_definitions.py')
+          c=Path('topics/visible-flex-new-mechanism/computations/20261208-preserve-earlier-december-parameters-without-layout-whitespace.json')
+          raw=p.read_bytes();want=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+str(p)],capture_output=True,check=True).stdout.decode().strip()
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==want
+          compile(raw,str(p),'exec')
+          Path('/tmp/actual-december-layout-maintenance.py').write_bytes(raw)
+          Path('/tmp/actual-december-layout-maintenance.json').write_bytes(c.read_bytes())
+          print('ACTUAL_LAYOUT_SOURCE_PIN',want,flush=True)
+          PY
+      - name: Preserve every old parameter and perform only ordinary git pulls and pushes
+        run: |
+          python /tmp/actual-december-layout-maintenance.py /tmp/actual-december-layout-maintenance.json
+      - name: Retain the exact old and new byte-token identities
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: actual-earlier-december-json-layout-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-december-json-layout-receipt/
+          if-no-files-found: warn
+          retention-days: 30

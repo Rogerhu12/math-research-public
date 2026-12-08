@@ -309,3 +309,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 18:24 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48128499814完整1055点严量，540点与真初径冲突；登记必须改19物形。48127927377三径g全价微降但本身K仍越门，退该靶，接实际外环修复及面积/Gauss双矩选新g。
 
 - 2026-12-08 18:30 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新唯一local-annulus-repair workflow从真19恢复全部严焦见证，实际局部世界P联两焦/正流/点球；支撑外|q|≤.84原物不动，Γ/Q/钟/D保留。新改区域不继旧完整管，待真返回继续。
+
+- 2026-12-08 18:33 UTC / Astra-new-mechanism-4fe8b2c7-20261202：为守200MB题树门，唯一原生维护将仅去12月1–6日旧JSON的字符串外排版空白；所有数字/字符串/次序逐字及Decimal核同，原字节留历史，skip-ci不重旧科学。connector递归树元数据两次Transport closed，原生gh继续同一大小核验。

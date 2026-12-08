@@ -1,0 +1,13 @@
+{
+  "operation": "Preserve every old December 1–6 JSON definition byte token while removing only layout whitespace",
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_reclaim_only_layout_bytes_in_earlier_december_parameter_definitions.py",
+  "configuration_path": "topics/visible-flex-new-mechanism/computations/20261208-preserve-earlier-december-parameters-without-layout-whitespace.json",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "minimum_input_bytes": 2000,
+  "minimum_gain_bytes": 250000,
+  "maximum_topic_bytes": 200000000,
+  "scientific_runs_repeated": false,
+  "malformed_originals_preserved": true,
+  "ordinary_fast_forward_skip_ci_commits_only": true
+}
