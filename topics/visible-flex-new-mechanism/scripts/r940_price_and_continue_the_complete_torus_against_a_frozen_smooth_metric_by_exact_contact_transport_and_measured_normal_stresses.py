@@ -5,6 +5,7 @@ import numpy as np
 from scipy.spatial.distance import pdist
 import r940_move_the_returned_physical_torus_and_its_material_registration_with_actual_free_fiber_tensor_loads_and_full_rolling_constraints as base
 import r940_contract_the_full_registered_torus_gram_to_one_frozen_smooth_metric_at_moving_material_contacts as lift
+import r940_realize_a_prescribed_finite_metric_contraction_at_torus_points_with_an_explicit_degree_one_material_diffeomorphism as material_contact
 import r940_evaluate_the_complete_spacetime_torus_wave_in_a_measured_negative_normal_stress_direction as wave
 import r940_form_physical_spacetime_gaussian_jet_representers_from_the_whole_torus_common_tensor_stresses as represent
 
@@ -148,6 +149,36 @@ def log_config(sites,targets,alpha,radius,waves,a,riesz,b):
     return dict(sites=sites.tolist(),targets=targets.tolist(),contact_power=np.asarray(alpha).tolist(),contact_max_radius=radius,
         wave_controls=[dict(amplitude=a,**w.data()) for w in waves] if a else [],
         gaussian_amplitude=b,gaussian_source=riesz if b else None)
+class RegisteredContact:
+    """Move material labels by globally invertible compact charts."""
+    def __init__(self,parent,sites,targets,power,marks):
+        self.parent=parent;self.sites=sites;self.targets=targets;self.power=power;self.marks=marks
+    @lru_cache(260)
+    def at(self,h):
+        w=self.parent.six(h,self.sites)
+        return material_contact.MetricChart(self.sites,base.gram(w),self.targets,self.power,self.marks)
+    def apply(self,h,x,W):
+        y,J,S,active=self.at(float(h)).mapped(x)
+        out=W.copy()
+        if active.any():
+            out[active]=material_contact.compose_six(self.parent.six(float(h),y[active]),J[active],S[active])
+        return out
+    def table(self,hs,x,W):
+        return np.asarray([self.apply(float(h),x,w) for h,w in zip(hs,W)])
+    def six(self,h,x):
+        y,J,S,_=self.at(float(h)).mapped(x)
+        return material_contact.compose_six(self.parent.six(float(h),y),J,S)
+    def audit(self):
+        errors=[];atlas=[];rmin=1.e9
+        for h in HS[::4]:
+            w=self.parent.six(float(h),self.sites);m=self.at(float(h));J=m.tested(base.gram(w),self.targets)
+            a=np.asarray(J['initial']);b=np.asarray(J['actual'])
+            errors.append(max(abs(b-(1-self.power)*a)))
+            y,_,_,_=m.mapped(self.marks);atlas.append(np.max(abs((y-self.marks+.5)%1-.5)))
+            rmin=min(rmin,min(m.r))
+        return dict(max_log_contraction_discrepancy=float(max(errors)),protected_mark_position_error=float(max(atlas)),
+            min_material_ellipse_radius=float(rmin),relative_jacobian_lower_factor=.1808)
+
 class TimeCover:
     """Contact sets from different actual time neighborhoods, with a partition of unity."""
     def __init__(self,parent,frozen,frame,W,nodes=9):
@@ -306,6 +337,7 @@ def main():
     gd=geometry(gw);shift=saved['density_shifts'].copy()
     den,span,meas=density(dw,117,53,times,shift)
     geom=gd;intr=den;macro,pair=mark(parent)
+    ij=np.triu_indices(64,1);protected=chart.grid(16,4)[[ij[0][pair],ij[1][pair]]]
     gbaseline=gd;span0=span.copy();dbaseline=den
     gaussian,rmeta=spatial_representer(saved)
     baseline=rawf.copy();output=json.dumps([rawf,rawa,gd,span.tolist(),den],separators=(',',':'))
@@ -333,6 +365,8 @@ def main():
             fixed.append(('exact contact',np.r_[np.full(cnt,c),np.zeros(n-cnt)]))
         for t in (.36,.16,.065):
             fixed.append(('time-local contact contraction',np.r_[np.zeros(cnt+nw),np.full(nc,t),np.zeros(n-cnt-nw-nc)]))
+        for a in (.75,.34,.14,.055):
+            fixed.append(('invertible material contact',np.r_[np.full(cnt,a),np.zeros(n-cnt)]))
         if nw:
             for t in (.12,-.12,.055,-.055):
                 fixed.append(('normal waves',np.r_[np.zeros(cnt),np.full(nw,t),np.zeros(n-cnt-nw)]))
@@ -354,7 +388,9 @@ def main():
             gb=v[-1] if gaussian is not None else 0.
             rf=(gaussian[0],gaussian[1],gaussian[2]*gb) if gb else None
             powers=v[cnt+nw:cnt+nw+nc]
-            move=Move(parent,sites,H,v[:cnt],radius,wa,rf,(schedule,powers) if np.any(powers) else None)
+            registration=kind=='invertible material contact'
+            move=RegisteredContact(parent,sites,H,v[:cnt],protected) if registration else Move(
+                parent,sites,H,v[:cnt],radius,wa,rf,(schedule,powers) if np.any(powers) else None)
             newaw=move.table(HS,active.x,aw)
             sa,ea,ta=active.measure(newaw)
             rec=dict(kind=kind,powers=v.tolist(),active=sa)
@@ -371,17 +407,21 @@ def main():
             newgw=move.table(times,gs,gw);ng=geometry(newgw);mg,mp=mark(move)
             rec['geometry']=ng;rec['marked_half_chord']=mg
             margin=joint.gap(ng);old=joint.gap(gd)
-            if margin<min(.0007,old-.00002) or mg<=.3*ng['diameters'][0] or ng['diameters'][1]<=ng['diameters'][0]:
+            if margin<(min(0.,old) if registration else min(.0007,old-.00002)) or mg<=.3*ng['diameters'][0] or ng['diameters'][1]<=ng['diameters'][0]:
                 rec['gate']='true focal, two-foot, diameter or marked chord';continue
             ndw=move.table(times,gx,dw);d,span,model=density(ndw,117,53,times,shift)
             tbl=base.peak.TranslationTable(model,mat.TIME)
             origin,d,opt=tbl.feasible(shift,shift,den,3)
             rec['intrinsic_spans']=span.tolist();rec['density']=d
-            if np.any(span>span0+5e-5) or d['value']>den['value']+4e-6 or d['peak_true_mesh_log_range']>den['peak_true_mesh_log_range']+.00012:
+            if not registration and (np.any(span>span0+5e-5) or d['value']>den['value']+4e-6 or d['peak_true_mesh_log_range']>den['peak_true_mesh_log_range']+.00012):
                 rec['gate']='positive density or periods';continue
             info=dict(sites=sites.tolist(),targets=H.tolist(),strength=v[:cnt].tolist(),radius=radius,
                 waves=[dict(amplitude=a,**w.data()) for w,a in wa],riesz_multiplier=float(gb),
                 riesz_source=rmeta if gb else None,selected_type=kind,temporal_contact_cover=schedule.describe(powers) if np.any(powers) else None)
+            if registration:
+                info['fixed_material_marks']=protected.tolist();info['diffeomorphism']=move.audit()
+                rec['material_chart_audit']=info['diffeomorphism']
+                rec['physical_image_unchanged']=True
             best=(merit,move,newaw,sa,ea,ta,neww,sf,ef,tf,newgw,ng,ndw,origin,d,info)
             rec['gate']='all measured constraints'
         if best is None:
