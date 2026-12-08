@@ -3,7 +3,8 @@ from pathlib import Path
 import json
 import numpy as np
 from scipy.optimize import linprog
-from scipy.sparse import csr_matrix,bmat,vstack
+from scipy.sparse import csr_matrix,bmat,vstack,eye,csc_matrix
+import osqp
 from class_reserve import interp
 from density_mob import Family
 from harmonic_world import grid
@@ -96,7 +97,19 @@ def lp_direction(A,c,C,trust,peaks=None,current=0.):
         B,v=peaks;rows=vstack([bmat([[A,csr_matrix((len(c),1))]]),
             bmat([[B,csr_matrix((len(v),1)),csr_matrix(-np.ones((len(v),1)))]])],format='csr')
         rhs=np.r_[-c,current-v];bounds=[(-b,b) for b in bb]+[(-.12,0.)]
-    return linprog(np.r_[np.zeros(size),1.],A_ub=rows,b_ub=rhs,bounds=bounds,method='highs')
+    sol=linprog(np.r_[np.zeros(size),1.],A_ub=rows,b_ub=rhs,bounds=bounds,method='highs')
+    if not sol.success:return sol
+    # Select a small physical motion on the near-optimal LP face, including the many inactive spatial controls.
+    t=sol.x[-1]
+    t=t+max(2e-7,.025*abs(t))
+    M=rows[:,:-1].tocsc();ub=rhs-rows[:,-1].toarray().ravel()*t
+    constr=vstack([M,eye(size)],format='csc');qp=osqp.OSQP()
+    qp.setup(P=eye(size,format='csc'),q=np.zeros(size),A=constr,l=np.r_[np.full(len(ub),-np.inf),-bb],
+             u=np.r_[ub,bb],eps_abs=2e-7,eps_rel=2e-7,max_iter=6000,verbose=False)
+    qp.warm_start(x=sol.x[:-1]);pr=qp.solve()
+    if pr.x is not None and pr.info.status_val in (1,2):
+        sol.x=np.r_[pr.x,t]
+    return sol
 
 def main():
     prev=Path('previous');out=Path('world');out.mkdir(exist_ok=True);fam=Family(prev)
