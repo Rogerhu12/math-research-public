@@ -1,0 +1,51 @@
+name: Test the true inner rolling ball of the new closed saddle body
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-rolling-inner-ball-opening-of-the-actual-second-offset-saddle-in-the-weak-direction-regions.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  whole-distance-fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: source
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47951721844
+          artifact-ids: 16119203302
+          merge-multiple: true
+          path: hard
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47954129351
+          pattern: weak-exterior-level-after-true-voronoi-comparison-octant-*
+          merge-multiple: true
+          path: weak
+      - name: Recover lower and upper real center fields and evaluate only the held weak locus
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/a8af128a8912e0fbb6ef19cca7959055b1dafa0b --jq .content | base64 -d > opening.cpp
+          test "$(git hash-object opening.cpp)" = a8af128a8912e0fbb6ef19cca7959055b1dafa0b
+          g++ -std=c++20 -O3 -march=native opening.cpp -o opening
+          gzip -d weak/*.bin.gz
+          mkdir result
+          ./opening source/cell.bin hard/sites.txt result/whole-bounds.bin weak/*.bin | tee result/actual-opening.txt
+          gzip -2 result/whole-bounds.bin
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: entire-directed-closing-body-centers-and-registered-weak-envelopes
+          path: result/
