@@ -37,3 +37,5 @@ Use the complete physical torus to seek one fixed spatial metric at every materi
 完整历史从[本轮之前的HANDOFF](notes/2026-12-07-handoff-before-the-complete-capsule-and-two-mode-gauss-branches.md)、results.md及其归档索引续读；已登记结论不重做。最新实际run、工件、规则已读SHA和原生真pull记录在HANDOFF。
 
 - 2026-12-08：39 joint已保18667/12358站和316实际朝向面，log .2170543931/Gram .2424116789；仅续39新锥（5d1fdd95），原真面门全保，连续共同g/管仍待。见[实际39末场](notes/2026-12-08-two-true-face-constrained-steps-retain-the-complete-thirty-ninth-sphere.md)。
+
+- 2026-12-08：真腰37由新整场primal取得，2J .37218154/.38086788；旧Q Gram反增5.45771。后续7个旧系数提示在37全被拒，须换当前物理方向，复用已付37硬探针。见[actual37与完整工件](notes/2026-12-08-a-new-whole-current-primal-direction-reaches-the-thirty-seventh-waist-sphere.md)。

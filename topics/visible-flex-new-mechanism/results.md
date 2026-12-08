@@ -137,3 +137,5 @@
 - [Three true coframe-driven shape corrections after geometric repair of the four-step cropped torus](results/R940-the-returned-four-step-torus-recovers-geometric-slack-and-accepts-three-exact-coframe-driven-world-updates.md).
 
 - [2026-12-08：五新锥、两真取向受限步，完整第39球](notes/2026-12-08-two-true-face-constrained-steps-retain-the-complete-thirty-ninth-sphere.md)；log .2170543931、Gram .2424116789，316面/18667×12358站全保，NumericalError不改记成功。
+
+- [2026-12-08：真正新整场primal取得真腰37，旧系数转移在新场七次明确不合格](notes/2026-12-08-a-new-whole-current-primal-direction-reaches-the-thirty-seventh-waist-sphere.md)；0新锥、9真H、两J至.37218/.38087，旧Q更差，不冒共同g。

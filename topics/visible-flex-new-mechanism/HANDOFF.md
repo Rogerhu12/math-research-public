@@ -14,13 +14,13 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：39径规、36全局、23真硬软、25几何＋16径规盘
+## A root：39径规、37全局、23真硬软、25几何＋16径规盘
 
 共同g/连续全时C²/裸管/同相双宏/冻结精化仍欠；旧Q与全局J分账。完整源/工件/原阈值/失败记录见[本次压缩前H](notes/2026-12-08-handoff-after-twenty-six-waist-steps-and-the-complete-C2-material-chart-source.md)及下列note。只接各实际末场，不重旧步/PDE。
 
 [39 joint](notes/2026-12-08-two-true-face-constrained-steps-retain-the-complete-thirty-ninth-sphere.md)：**48026571099/J147340629896**（f8a6584d）从37真增2步，5新锥；末005 NumericalError被弃，保同基合格004。log **.2170543931/Gram.2424116789**，D9.402746948223397/r.9412746948223397，18667/12358站与316真朝向面全保，原有限门全过。art **16158181847/246085548B/9e7010342087f6abd895a17045fdb2e92e9a4d2e55030c8233976eb84683975e**；parent-local=2/physical10/joint39。只接39，0ea33e60/1ba77b16/d1e125d0/6133e59c，唯一触 **5d1fdd95** 启新39整场锥，不重37；真全网门不改，连续共同g/管未证。
 
-[36真腰](notes/2026-12-08-four-small-waist-steps-retain-the-thirty-sixth-sphere-and-its-unresolved-reserved-cones.md)：**48028338969/J147346619384**（1f9601a2）从32真增4步，8锥/56真H全返，但4个reserved均InsufficientProgress，仅保pilot以1/256、1/512、1/512、1/1024过原门；2J **.3751257038/.3838956222**，D9.524023042807697/r.9534023042807697，13268/16189站。内球违约 **1.99197e−9逼近原2e−9容差**，不是严格余；旧Q Gram **5.2081850744反增**。父art **16155848943/1102969850B/292c81b8d65ad6ce36752aaac6cef9d380021704c230235b2871c9a99ff7777f**，step-03四件/全模板，另保该目录raw001（属35锥基点）作新输入线索，须重新付36整场primal和真端点，不改记旧solver成功；physical10/joint26/global36分账。新整场primal68f16676/driver8941b326，host actual-thirty-sixth-current-primal-directions只接36，原状态不重标，真双J每步须降≥.0001。
+[37真腰](notes/2026-12-08-a-new-whole-current-primal-direction-reaches-the-thirty-seventh-waist-sphere.md)：**48040739251/J147389081118**（54613280）从36真增1步，0新锥/8新整场primal/9真H全返。旧35 raw001只作物理系数提示；在36重造全部540930站primal，半提示的真正factor1过原门，2J **.3721815425/.3808678795**。D9.524467236123405/r.9534467236123405，13268/16189站，内球有9.85e−5有限余；旧Q Gram **5.4577063322反增**。在37相同7系数提示全部真primal失败，未重试端点。art **16158567151/532518106B/88cff47087612632684180a3f5598868f26078fcbee6f234f1a9ee25651046b1**，step-01四件/根全模板，保37已付4硬探针。只接37新输入，勿重旧提示/PDE/探针；physical10/joint26/global37分账，旧optimizer状态未改。
 
 [23真硬软](notes/2026-12-08-five-genuine-six-hard-steps-retain-the-complete-twenty-third-sphere.md)：**48020886394/J147321394320**（8be44b4a）从18真增5步，10新锥/34真H尝试（30返/4拒），2J **.3850742720/.3941223892**，D9.491089506188821/r.9501089506188821，13268/13014站，原有限门全过。旧Q log **1.6019494181/Gram3.9626973730反增**；末较大H因帽精度/椭圆拒，1/4真焦失败而1/8过。父art **16153772752/1366239745B/20dd5b3478f3ea64891867fdb3f7a033d4edc0a4c0905ceca23663b64bf8a9d4**，step-04四件/根全目标模板；10b6aee3/84b33a25、六硬/H64/33，physical10/joint26/global23分账。只续23；独立球心b8fae5b0/全失败目标账本2eecc1cd，48033882392/J147365568184（b4504390）已科学，cap提案信赖缩1/4，保全部真H64/33/焦/网格门。
 

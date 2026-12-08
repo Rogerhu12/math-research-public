@@ -446,3 +446,5 @@
 - 2026-12-08 10:40 UTC，全局B。第14物两曲域应力已由48041178244/J147390595590实核，见[导数与注册范围](results/R940-the-curved-closed-Green-load-at-the-fourteenth-physical-sphere-passes-two-independent-deformation-checks.md)。
 
 2026-12-08 10:42 UTC｜root：48026571099实返37→39，两步/五锥，005拒而保004，log .2170543931/Gram .2424116789；完整工件16158181847及原门已入note/H/open/results；唯一5d1fdd95只续39，host在题外依根§2。
+
+2026-12-08 10:42 UTC｜root：48040739251从36真增37，半旧物理提示只在重新全场primal与真端点通过后接受；第37场七新检查全拒，保step-01/已付4探针，0旧solver重标；完整工件16158567151，note/H/open/results已推。
