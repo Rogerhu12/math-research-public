@@ -260,3 +260,5 @@
 - [四十步未滤波真实面积密度及两Poisson物荷](results/R940-the-entire-unsmoothed-harmonic-density-and-the-signed-material-motions-have-physical-shape-derivatives-on-the-embedded-quartic-family.md)。独立几何焦超限，当前全时谱与实体约束仍联解。
 
 - 冻结g第11真物步，18组真实焦/径站开片参与，920239站最小焦6.71e−5。物理半面积104.1954/104.2220；同一解两求积L²=.13270/.12755、L⁶=.30349/.27163。全域管与连续积分待证。[真实回执及载荷归属](results/R940-the-eleventh-physical-sphere-step-releases-the-real-focal-contact-regions-at-the-same-frozen-material-metric.md)
+
+- [Physical connection derivative and independently measured four-step torus focal violation](results/R940-the-registered-torus-connection-derivative-is-accurate-and-its-independent-focal-probe-detects-a-thickness-violation.md).

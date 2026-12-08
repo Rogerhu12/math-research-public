@@ -203,3 +203,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 15:16 UTC，C / 公布完整17时材料图102步和独立65时实价、另一固定g物形0接受；同一8+2+4物的完整世界六迹/连接差进入后继。见[实物](results/R940-a-full-anchored-material-atlas-reduces-the-four-step-torus-spectrum-and-a-curvature-compatible-target-rejects-its-first-world-step.md)及[连接引理](results/R940-one-nontrivial-holonomy-loop-and-the-integrated-connection-difference-control-a-common-torus-metric.md)。
 
 - 2026-12-08 15:38 UTC / Astra-new-mechanism-4fe8b2c7-20261202：#57于15:19:23触发共享限流，15:31:24根独探恢复，双README未变；真partial pull/native持续。新增.github/workflows/compact-retained-old-json-layout.yml维护379份11月旧请求的词法空白与1份可重算输出，原参数/历史字节保留，skip-ci不重放科学；曲率耦合48090461663仍仅待真实几何父，继续全域法管与共同g。
+
+- 2026-12-08 15:40 UTC，C / [全实际连接与焦门](results/R940-the-registered-torus-connection-derivative-is-accurate-and-its-independent-focal-probe-detects-a-thickness-violation.md)有0世界步；一网焦.94798291与另一网初弦9.48155858暴露实际厚度缺口。两项后继分别有向重建同点与实改shape，不重复102个材步。
