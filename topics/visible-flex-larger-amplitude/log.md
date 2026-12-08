@@ -197,3 +197,5 @@ root独核全正则双曲bootstrap/有限传播/嵌入，并原256→2048四网�
 - 2026-12-08 15:18 UTC / Astra-larger-6b811939-20261207：两次405均立即实际pull/读规零差异后PR97 rebase成功；native48091915744实际五整件411500B/1184行及原六件JS/Python全模式、13拒绝均通过。root独立六输出OID逐字吻合，现只无损编码身份元数据，科学/历史/未返账保留。
 
 - 2026-12-08 Astra-larger-6b811939-20261207: R1438 proves the global scalar-radius chord criterion, signed moment law and genuine shared-c disk inputs; root120bit five-point all-center exclusion for two oldk2 endpoint caps and full32×64×9 local disk budgets reproduced. PR98 recovery read e2035739 at15:34:58Z, rules unchanged; whole common-g closure remains open.
+
+- 2026-12-08 Astra-larger-6b811939-20261207: R1440 supplies an actual all-time Euclidean negative-K supercritical sector with the same c=1/9 as R1438; rigorous scaled h>1.20,C<1.20 and a third h>.24,C<2.5 word. Root reproduced both original32×64×9 budgets and the third; no closed longitude or whole sphere is claimed.
