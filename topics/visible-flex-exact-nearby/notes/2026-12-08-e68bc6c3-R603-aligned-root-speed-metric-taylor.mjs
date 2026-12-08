@@ -9,7 +9,7 @@ for(const [path,sha] of Object.entries(identities)){
  const b=readFileSync(new URL(path,import.meta.url));
  if(createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')!==sha)throw Error(path);
 }
-function rootSpeedPrices(A,metric,base){
+export function rootSpeedPrices(A,metric,base,{sqrtFactor='.00008'}={}){
  const {I,U,Z,add,sub,mul,div,sq,sqrt,abs,fromFloat,toFloat}=A;
  const plus=(...a)=>a.reduce(add,Z),times=(...a)=>a.reduce(mul,U),v=x=>fromFloat(x),n=x=>[0n,abs(x)],two=I(2);
  return base.sides.map((s,side)=>{
@@ -47,7 +47,7 @@ function rootSpeedPrices(A,metric,base){
    acoustic0=div(times(b0,sqrt(Wmax)),Bmin),
    acoustic1=times(acoustic0,plus(b1,sw1,ic1)),
    acoustic2=times(acoustic0,plus(b2,sw2,ic2,times(two,plus(times(b1,sw1),times(b1,ic1),times(sw1,ic1))))),
-   ell=I('.00008'),speed1=plus(drift1,times(sqrt(ell),acoustic1)),
+   ell=I(sqrtFactor),speed1=plus(drift1,times(sqrt(ell),acoustic1)),
    speed2=plus(drift2,times(sqrt(ell),acoustic2));
   const table={W_eta:W1,W_eta_eta:W2,C_eta:C1,C_eta_eta:C2,M_eta:M1,M_eta_eta:M2,
    drift_eta:drift1,drift_eta_eta:drift2,acousticFactor:acoustic0,
@@ -57,8 +57,11 @@ function rootSpeedPrices(A,metric,base){
    q160:Object.fromEntries(Object.entries(table).map(([k,x])=>[k,n(x).map(String)]))};
  });
 }
+if(process.argv[1]?.endsWith('R603-aligned-root-speed-metric-taylor.mjs')){
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
 console.log(JSON.stringify({inputs:identities,etaRadius:'1e-7',scaleBits:160,
  scope:'fixed actual R596 scalar; both root-aligned .00008 negative plateaus; pure metric eta',
  rows:rootSpeedPrices(A,read('2026-12-08-e68bc6c3-R603-moving-root-metric-jets-receipt.json'),
  read('2026-12-08-e68bc6c3-R603-two-sided-base-jets-receipt.json'))}));
+
+}
