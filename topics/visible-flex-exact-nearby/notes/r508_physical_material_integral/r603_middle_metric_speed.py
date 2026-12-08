@@ -26,7 +26,7 @@ def expH():
     for j in range(1,14):a=a*x/j;s=s+a
     return s+Ball(0.,float((a*x/14/(1-x/15)).mag()))
 
-def run(root,out):
+def run(root,out,curvature):
     files={n:one(root,n) for n in ['metric.json','tube-0.03.npy','variation-0.03.npy']}
     expected={'metric.json':'6e3db1b9b6fc366477b66d8431643c643267677178a62e3ce3422b44e8073b5e',
       'tube-0.03.npy':'d43cdeef9e01916049b944fa0ae307293ddbe7785f6a71242a41f9ceaf63c571',
@@ -34,6 +34,8 @@ def run(root,out):
     for n,p in files.items():
         if digest(p)!=expected[n]:raise ValueError(n)
     rows=json.loads(files['metric.json'].read_text())
+    curved=json.loads(curvature.read_text());km={r['index']:r for r in curved['rows']}
+    if curved['totalEta']!='1.000014e-7' or curved['totalXi']!='.00010022':raise ValueError('new curvature box')
     T=np.load(files['tube-0.03.npy']);V=np.load(files['variation-0.03.npy'])
     if len(rows)!=2952 or T.shape!=(2952,7) or V.shape!=(2952,13):raise ValueError('whole latitude identity')
     eta=b(1e-7);xi=b(1e-4);radii=Ball(np.array([1e-7,1e-4]))
@@ -65,9 +67,8 @@ def run(root,out):
         if float(lo(Cmin))<=.2 or float(lo(Wmin))<=.5:raise ValueError('new complex field tube')
         mc=en*(b(float(V[i,10]))+gamt*aw/(w*B))/(1-crel)
         iq=b(float(V[i,7]))*(1+(en-1)*R0/W).sqrt()*en/(1-crel)
-        dk=total_eta*b(dcabs)+(total_xi if active else Ball(0.))
-        kmin=-b(float(row['k'][1]))-dk
-        kmax=-b(float(row['k'][0]))+dk
+        if i not in km or km[i]['pulse']!=active:raise ValueError('curvature closed-row identity')
+        kmin=b(float(km[i]['minusK'][0]));kmax=b(float(km[i]['minusK'][1]))
         if float(lo(kmin))<=0:raise ValueError(('middle curvature sign',i,l,r,float(lo(kmin))))
         z=kmax.sqrt();ac=z*iq;cs=mc+ac
         Pc=pw*en/(w*Cmin);Ac=aw*en/(w*Cmin);rw=en*R0/Wmin
@@ -104,10 +105,10 @@ def run(root,out):
       unweightedSecondIntegral=upper(plain2).tolist(),
       basePartialFootWeightedFirst=upper(y1).tolist(),baseNorthReadoutWeightedFirst=upper(p1).tolist(),
       basePartialFootWeightedSecond=upper(y2).tolist(),baseNorthReadoutWeightedSecond=upper(p2).tolist(),
-      hashes={**expected,target.name:digest(target),Path(__file__).name:digest(Path(__file__))},
+      hashes={**expected,curvature.name:digest(curvature),target.name:digest(target),Path(__file__).name:digest(Path(__file__))},
       exclusions=['root platforms and shoulders priced separately','not a full foot Hessian: response-derivative terms remain',
         'not a proof that the actual full Newton correction fits this control box',
         'base Green weights require the appropriate real or complex trajectory domain'])
     (out/'summary.json').write_text(json.dumps(result,indent=2)+'\n')
     print('R603_MIDDLE_METRIC_SPEED',json.dumps(result),flush=True)
-if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]))
+if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]))
