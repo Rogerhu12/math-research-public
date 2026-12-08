@@ -1,5 +1,5 @@
 {
-  "entry": "ambient_angles.py",
+  "entry": "actual_contacts.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -253,20 +253,56 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_initial_physical_torus_and_measure_the_joint_time_density_range_at_the_same_harmonic_material_points.py",
       "f47721c116aaff0b549d057c6b46f6fdf007204a"
     ],
-    "ambient_angles.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_eliminate_both_ambient_conformal_maps_and_the_common_density_by_the_actual_principal_angles_of_the_marked_quartic_torus.py",
-      "b86799ff4c4a0d4b20cfaa3f784107d642c59f65"
+    "real_chart.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_evaluate_and_differentiate_the_exact_physical_tangent_gram_at_the_actual_inverse_harmonic_material_points.py",
+      "07e6fa3db4255b24bdd638a78f57c60254ced0fa"
+    ],
+    "density_jac.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_linearize_every_registered_harmonic_density_value_in_the_actual_world_normal_space_and_its_true_two_period_return.py",
+      "b68ce20b5050eb24648707812c57247701f106ab"
+    ],
+    "real_jac.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_apply_the_actual_physical_tangent_and_inverse_chart_differentials_to_every_normal_coefficient_of_the_registered_torus.py",
+      "747298635b5aa62a56a9746e251f9e7c902fdde4"
+    ],
+    "tensor_load.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_pull_both_registered_torus_shear_components_and_its_full_physical_area_back_to_all_world_shape_coefficients.py",
+      "54ec28b871c4b03032466b215a630d6b8e677297"
+    ],
+    "tensor_jac.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_log_area_and_two_shear_differentials_of_the_registered_three_gram_entries_on_a_moving_torus.py",
+      "5a135464a9342aa5fd51a33d747c04ee6e8d4737"
+    ],
+    "full_gn.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_use_the_complete_physical_log_density_jacobian_in_a_constrained_joint_normal_step_with_a_fully_free_common_target.py",
+      "cda28ad0a74baf949cfaeee3c9bf67b9b74faab0"
+    ],
+    "whole_tensor_direction.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_optimize_all_three_registered_physical_metric_components_with_a_free_initial_torus_and_one_common_positive_tensor.py",
+      "473507372e6273bd1a119ccba56342e5a61bed98"
+    ],
+    "registered_contacts.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_locate_actual_world_focal_and_separated_ball_contacts_between_registered_quintic_torus_nodes.py",
+      "9295b4c3b2e46e3610a76922c397970eb39da9f8"
+    ],
+    "actual_contacts.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_retain_and_differentiate_the_actual_off_grid_tube_and_diameter_contacts_of_the_registered_three_gram_torus.py",
+      "9e9c0a4f175cfdd634522d8f890553a06f961bf9"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Eliminate true spatial conformal maps on both physical torus endpoints and the free density simultaneously",
+  "subject": "Locate and differentiate the surviving real off-grid tube and initial diameter contacts",
   "additional_previous": [
     [
       16179384245,
       "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
+    ],
+    [
+      16188158376,
+      "10dfddb67389cb6cb57f823614f4249faf220fd09c0a7b69a19d26af37952761"
     ]
   ],
   "restore_members": [
@@ -276,6 +312,8 @@
     "true-period-projected-normal-world-density-controls.npz",
     "true-period-projected-normal-density-and-independent-physical-audit.json",
     "exchanged-time-physical-normal-density-coefficients.npz",
-    "time-exchanged-true-density-and-all-physical-gates.json"
+    "time-exchanged-true-density-and-all-physical-gates.json",
+    "whole-free-initial-density-and-physical-coefficients.npz",
+    "actual-complete-time-canonical-density-fields-and-common-center.npz"
   ]
 }
