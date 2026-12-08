@@ -6,6 +6,12 @@
 
 本次压缩前逐字全文见[至全部Cartan域有效界的缺口档案](GAPS-archive-2026-12-08-through-R2118-effective-all-fields.md)；只移出已登记结果导航的旧§1，原§§2–6、后续边界及全部新覆盖仍保留。
 
+## 原完整Gaussian接触及单一真pole的反向大小
+
+**R2117补充：原Gaussian双接触与真实大极点**（已证明）：[完整证明](results/R2117-exact-Gaussian-contacts-and-a-large-original-pole.md)。共M原双平方首p输入的任half有精确$U/2=b_{\gamma_1}^3b_{\gamma_3}$、$p\log L=(N^2+3)\widehat h(G)+O(1)$；两真$\Phi_{4p}$分支各含至少$\tfrac14p\log L$质量的$q\gg p\log L/\log^C(p\log L)$，不删三倍估值。充分大时三个实际阶lcm恢复带号N；测试端有同一真pole，其完整Gaussian湮灭理想为(N)，故由该端最大素B得$p\log L\ll B^2$，全split改为B，根分离时$p\ll\log B(\log\log B)^4$。原$a_p=1$迫$B\ge(p-2)(pd_p-3)/3-1\gg p^2\sqrt{\log p}$；$\min(a_p,T_p)=1$普遍给$B\ge(p-2)(p-3)/3-1$，另列恢复sqrt的真实单位阶门。全部有限primitive阈值、原half与类群/Selmer消费者保留；双高估值及大pole相容支仍留。
+
+Streng采用全部Gaussian理想的primitive部分，ordinary范数与平方根范数的系数二已核；inert pole只用有理G阶和q+1，绝不冒充split的N²有理群。三个lcm在真实half上为恒等式，不能宣它们对所有大p必不相容。没有足够实际升阶或原pole已很大时依旧开放。
+
 ## 原half的强制接触与同一指标
 
 **R2117补充：强制小接触的同号与原half指标**（已证明）：[完整证明](results/R2117-compulsory-contact-signs-and-the-original-half-index.md)。原负平方、共$K=k=\mathbf Q(\sqrt{-3})$的双平方端点的任何half均取同一$Q=mG$、$N=2m+1$，全部强制接触迫$a_0\equiv(-1)^m b_0\pmod{25\cdot7\cdot11\cdot13\cdot23\cdot37}$；给同一2/3精确深度、$w\ge9,9\nmid N$，并下降到原$p^h$根。原指定p的$d_p$若$\gcd(d_p,10)>1$必$\chi_{12}(ab)=+$；13|d_p另锁17号。测试端必须含两种不同真实pole；同一原PS/SC缺秩时$|N|=r$或$3r$且$\sqrt{6P\log p}<r<p\sqrt{\log p}$，有$p\mid d_q$真pole则148/192个mod1560类无half。完整division-polynomial单位补$A_p,T_p$升阶条件，所有秩/标记/剩余假设保留。half排除只经原二类或matched Selmer门消费；全相容输入仍留。

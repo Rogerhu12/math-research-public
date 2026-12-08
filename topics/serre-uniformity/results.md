@@ -4,6 +4,8 @@
 
 ## 最新完整证明
 
+- **R2117补充：原Gaussian双接触与真实大极点**（已证明）：[完整证明](results/R2117-exact-Gaussian-contacts-and-a-large-original-pole.md)。共M原双平方首p输入的任half有精确$U/2=b_{\gamma_1}^3b_{\gamma_3}$、$p\log L=(N^2+3)\widehat h(G)+O(1)$；两真$\Phi_{4p}$分支各含至少$\tfrac14p\log L$质量的$q\gg p\log L/\log^C(p\log L)$，不删三倍估值。充分大时三个实际阶lcm恢复带号N；测试端有同一真pole，其完整Gaussian湮灭理想为(N)，故由该端最大素B得$p\log L\ll B^2$，全split改为B，根分离时$p\ll\log B(\log\log B)^4$。原$a_p=1$迫$B\ge(p-2)(pd_p-3)/3-1\gg p^2\sqrt{\log p}$；$\min(a_p,T_p)=1$普遍给$B\ge(p-2)(p-3)/3-1$，另列恢复sqrt的真实单位阶门。全部有限primitive阈值、原half与类群/Selmer消费者保留；双高估值及大pole相容支仍留。
+
 - **R2117补充：强制小接触的同号与原half指标**（已证明）：[完整证明](results/R2117-compulsory-contact-signs-and-the-original-half-index.md)。原负平方、共$K=k=\mathbf Q(\sqrt{-3})$的双平方端点的任何half均取同一$Q=mG$、$N=2m+1$，全部强制接触迫$a_0\equiv(-1)^m b_0\pmod{25\cdot7\cdot11\cdot13\cdot23\cdot37}$；给同一2/3精确深度、$w\ge9,9\nmid N$，并下降到原$p^h$根。原指定p的$d_p$若$\gcd(d_p,10)>1$必$\chi_{12}(ab)=+$；13|d_p另锁17号。测试端必须含两种不同真实pole；同一原PS/SC缺秩时$|N|=r$或$3r$且$\sqrt{6P\log p}<r<p\sqrt{\log p}$，有$p\mid d_q$真pole则148/192个mod1560类无half。完整division-polynomial单位补$A_p,T_p$升阶条件，所有秩/标记/剩余假设保留。half排除只经原二类或matched Selmer门消费；全相容输入仍留。
 
 - **R2118补充：原二挠号的全部Cartan域有效同时界**（已证明）：[完整证明](results/R2118-effective-simultaneous-Cartan-fields-from-the-original-two-division-sign.md)。令原二挠号域$k\ne\mathbf Q,\mathbf Q(i)$、$D=|\operatorname{disc}k|$、$T=k\mathbf Q(i)$。同一合成域任一元素$s$的全部负号深度积$P_s\le2^{19}D$，故$K_p\not\subset T$的全部积$P_{\rm out}\le(2^{19}D)^2$，任多不同K、任意真分母；整J有效改进为$D^{1+\epsilon}$。同一ray理想分配不同真实Frobenius载体，每载体全部原素幂共同整除一个非零整数迹。结合新同类双素数，$D>652,W=D\log^6(2D)$时全部非Gaussian的普通/增强深度积$\ll D^2W^{24}/D^4W^{24}$；p1mod4、p1mod12的全部域分别$D^2W^{12}/D^4W^{12}$、$D^2W^4/D^4W^4$。原$v_2J=0$或真实指定正接触排Gaussian。新处是有效性；旧R2090的无效D幂更强，变化D及未排Gaussian仍留。
