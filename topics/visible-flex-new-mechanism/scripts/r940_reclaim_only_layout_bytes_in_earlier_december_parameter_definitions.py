@@ -86,8 +86,11 @@ def prime_topic_size_cache(ref):
     # ls-tree -l on a partial clone would fetch thousands of unrelated objects.
     tree=outgit(["rev-parse",ref+":"+PROJECT]).decode().strip()
     endpoint="repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/trees/"+tree+"?recursive=1"
-    for delay in (0,2,5,15,30):
-        time.sleep(delay)
+    for attempt in range(3):
+        if attempt:
+            pause=720 if b"403" in p.stderr or b"rate limit" in p.stderr.lower() else 30
+            print("NATIVE_METADATA_BACKOFF_SECONDS",pause,flush=True)
+            for _ in range(pause//30):time.sleep(30)
         p=subprocess.run(["gh","api",endpoint],capture_output=True,timeout=120)
         if p.returncode==0:break
     if p.returncode:raise RuntimeError("Topic tree metadata unavailable: "+safe(p.stderr.decode(errors="replace"))[:600])

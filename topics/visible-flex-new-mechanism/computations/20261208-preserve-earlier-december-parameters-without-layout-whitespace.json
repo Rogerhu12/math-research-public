@@ -10,5 +10,6 @@
   "scientific_runs_repeated": false,
   "malformed_originals_preserved": true,
   "ordinary_fast_forward_skip_ci_commits_only": true,
-  "host_repair": "Create the newly sparse absent notes directory before writing the maintenance receipt; no scientific task rerun."
+  "host_repair": "Create the newly sparse absent notes directory before writing the maintenance receipt; no scientific task rerun.",
+  "quota_recovery": "The native personal API first failed at 2026-12-08 18:48:53 UTC. Resume after more than twelve minutes; any further 403 gets at least 720 seconds before another metadata request. True git pulls continue independently."
 }
