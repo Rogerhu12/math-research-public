@@ -1,0 +1,8 @@
+{
+  "source_commit": "74e895f58bd04f867ebea81e072b7fe92d20a0c9",
+  "retained_current_manifest": "results/runs/48115693695/extension-1-H040-soft-free270-continue-4-steps-and-900-tiles-from-the-verified-cycle/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 233924,
+  "tracked_directory_before_bytes": 199933808,
+  "registry_sha256": "6aee3fa0bb5041db835f0ca762f632b738b471bb43c55e6f3fa87bbbc7d0e850"
+}
