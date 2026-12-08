@@ -1,5 +1,5 @@
 {
-  "entry": "initial_cov.py",
+  "entry": "normal_density.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -205,24 +205,53 @@
       "topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_harmonic_period_shape_derivative_of_the_complete_bour_torus_by_rigorous_energy_and_a_posteriori_corrector_bounds.py",
       "0b632b82cb2d553225525160a4f2e6fb65e83c9a"
     ],
-    "initial_cov.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_close_only_the_twenty_six_initial_quartic_focal_patches_by_a_correlated_second_fundamental_form_bound.py",
-      "4bd857b02c4aef1029b832aa6127065dfc26937f"
+    "harmonic_world.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_whole_quadratic_torus_in_one_marked_harmonic_atlas_and_measure_the_density_left_after_matching_both_actual_periods.py",
+      "91ab6666c69417ccd5e16874755a0f3645d19964"
+    ],
+    "quartic.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_prepare_a_single_continuous_quartic_world_family_from_the_actual_marked_harmonic_torus_and_its_five_node_modulus_predictors.py",
+      "a7fd6e991e53e54d50afb539537010af8b951036"
+    ],
+    "mobius.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_quadratic_torus_by_whole_ambient_mobius_maps_that_fix_both_harmonic_moduli_and_measure_every_signed_reach_endpoint.py",
+      "1fac72dac501296700d148668bd1e47b906a2008"
+    ],
+    "density_mob.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_area_density_in_a_complete_continuous_quartic_harmonic_torus_by_real_ambient_conformal_maps_and_registered_translations.py",
+      "fecca9d599012c57e1c545c7d4a4693d4b69cec3"
+    ],
+    "reserve.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restore_a_curvature_reserve_for_the_entire_quartic_harmonic_class_using_the_actual_mobius_ball_and_affine_correction_loads.py",
+      "f0fc725f3e2d11fbf6bf3881d22778b5d05f89e4"
+    ],
+    "class_reserve.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_restore_a_curvature_reserve_for_the_entire_quartic_harmonic_class_using_the_actual_mobius_ball_and_affine_correction_loads.py",
+      "f0fc725f3e2d11fbf6bf3881d22778b5d05f89e4"
+    ],
+    "true_density.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_unsmoothed_entire_registered_harmonic_density_with_its_true_coordinate_jacobian_and_two_periodic_poisson_adjoint_fields.py",
+      "dbeaafbe48142e99e3149407bc26d8ccf08a35a4"
+    ],
+    "normal_density.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_move_full_normal_fields_on_the_modulus_correctable_quartic_torus_by_the_unsmoothed_harmonic_density_force_and_all_physical_tube_rows.py",
+      "f138161d3915052e72ec5b67244ca75a3126ff44"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Resolve the 26 initial focal patches with correlated Bernstein second fundamental forms",
+  "subject": "Restore true local and distant ball reserves for the continuously period-corrected physical quartics",
   "additional_previous": [
     [
-      16180247206,
-      "1a7d7502aac5847d9e81682a30c5813e88788b675fd29b91bc7ebf82cb54603a"
+      16179384245,
+      "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
     ]
   ],
   "restore_members": [
     "canonical-period-world-knots.bin",
-    "complete-initial-gauss-and-pending-focal-address-groups.npz"
+    "physical-quartic-predictor-and-intrinsic-period-data.npz",
+    "geometry-reserved-canonical-conformal-controls.npz"
   ]
 }
