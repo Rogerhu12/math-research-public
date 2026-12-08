@@ -305,3 +305,7 @@ native第八行只注册新worker对应原15723762624.zip，原路径original_ma
 模型向量NPZ使用iteration+完整文件SHA的唯一名字。原未提交输入保持原字节并可与后来同iteration另一已提交方向共存；原已提交输入不得降格。futurepure验证原成员全部覆盖、旧choice与新choice真实来源、实际原决策以及原source/face。两模板本批均不填未来执行，不新增数值作业。
 
 REPORT四厚度载荷表直接重排`results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.csv`（固定f2393f92…，14759 B/bafa24fb…）。腰力为两侧各自absolute_load的较大值，不求和或平均；上极矩用upper_torque_Nm_absolute_load，原signed_first_value、first_angle_deg、first_leg仍在CSV。每个端部接触点切力=|Tupper|/(2×.010 m)，与16个原upper_tangential_per_finger_N完全一致。只作读数与呈现，不重算壳场；前缀/整圈和局部后继不混并。
+
+## 505：原H060软指同步L2 cycle定点恢复
+
+`parameters/original_H060_soft_sync_native_cycle_location_4f20805d.json`登记固定504提交中的原582618 B/blob3256dfd0…/SHA8e4f39f1…及946 B位置文件。`restore_original_H060_soft_sync_native_cycle_location_4f20805d.py`用原501恢复器同体逻辑：核位置/源/模式/路径，必要时仅fetch固定commit，以Git restore --worktree恢复原文件，逐bytes/SHA256/Gitblob核对并要求index不变，然后原Step6读取器及四TAR流程继续。原run为success，不重写原状态；不重新计算周期，不更换下游期望SHA。四文件具体来源与完整签名见本批receipt。规则任务仍在任何数值恢复之前return，无新增作业。

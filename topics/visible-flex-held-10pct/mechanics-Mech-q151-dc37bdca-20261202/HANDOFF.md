@@ -1,6 +1,6 @@
 # q151 工程续算 — Mech-q151-4f20805d-20261202
 
-当前notes/batch504_root_runtime_incremental_checkpoint_4f20805d.json；前503固定6cc08ebd8b814b0627356a4454484e72e86a5928，B199566015。只本工程B；整文本API<100000 B、B树<200000000 B；不改课题README/QUEUE/研究会话，不传大数组。原七局部门+265/275未闭，持续推进，不收尾。
+当前notes/batch505_root_runtime_incremental_checkpoint_4f20805d.json；前504固定581b5805f9e9ee8a4b90df237e5facdf6999af7f，B199630828。只本工程B；整文本API<100000 B、B树<200000000 B；不改课题README/QUEUE/研究会话，不传大数组。原七局部门+265/275未闭，持续推进，不收尾。
 
 ## 已接受与报告
 
@@ -13,9 +13,9 @@ REPORT99983/2583ef2f…；60820 B前段、4754 B尾段和25PNG保护。Q1–5已
 
 ## 在算与最近真实观测
 
-501 run48142297821/sourcef2393f…：H2job147747060878 Step7起19:40:25，H6job147747060841起19:41:11；19:45:18均Step7，20:15限流未获新状态。H2实际8步/r.001145047979/i8原[1,.5]1386/2218；H6实际24列原样、g5t8192 3200/4436余1236、current仍null。H2由child统一查整run并共享H6给root。H6下一pure必须previous=500实际13001/56f207d7…，非旧482。
-503265 run48149666592/job147773148252/source6cc08ebd…，20:05:26启动。实际502 fixed d092a477… actual23162/66f130be…、restore1215/f88abf52…及两原页完整核，14成员全保，仍3648/4436余788、r1.7523111633。新f67dec31保旧proposal/material owner，只有十字段除g外同且5坐标同才用现场g做真Armijo；其它差仍止。新pure48398793，future84024d90。native八行19074/45382326…及helper8360/3d928991…，旧七行/两hook不变。428负责。
-498657 run48133094082/job147714369058/source4f6e723e…，Step7起18:52:04，19:52:24仍算；下20:37。旧11步/r48.5975692/i11整步1501/2218。新geometry290470a4及quality只未来新方向；原200件/三列签名保持，未凭job状态宣称恢复成功。
+501 run48142297821/sourcef2393f…：H2job147747060878 Step7起19:40:25，H6job147747060841起19:41:11；20:43:18实际均Step7，10–12 pending；下21:15共享窗口。H2实际8步/r.001145047979/i8原[1,.5]1386/2218；H6实际24列原样、g5t8192 3200/4436余1236、current仍null。H2由child统一查整run并共享H6给root。H6下一pure必须previous=500实际13001/56f207d7…，非旧482。
+503265 run48149666592/job147773148252/source6cc08ebd…，Step7实起20:18:11，20:43:21仍算，10–12 pending；下21:28。实际502 fixed d092a477… actual23162/66f130be…、restore1215/f88abf52…及两原页完整核，14成员全保，仍3648/4436余788、r1.7523111633。新f67dec31保旧proposal/material owner，只有十字段除g外同且5坐标同才用现场g做真Armijo；其它差仍止。新pure48398793，future84024d90。native八行19074/45382326…及helper8360/3d928991…，旧七行/两hook不变。428负责。
+498657 run48133094082/job147714369058/source4f6e723e…，Step7起18:52:04，20:43:21仍算；下21:28。旧11步/r48.5975692/i11整步1501/2218。新geometry290470a4及quality只未来新方向；原200件/三列签名保持，未凭job状态宣称恢复成功。
 
 根20:12:54查以下五物理均Step7，下一20:58：
 490 H4sync105 run48113301417/job147643981677/source7eaa1271…，17:11:35起；30步/r.00151885009/i30α1 28/2218。原quality未来方向，futurepure3394aa5a…。
@@ -25,6 +25,7 @@ free50已发495 worker20075/f0bf2436…及pure20236/ed2ba867…，未来首绑�
 
 ## 规则、访问与恢复
 
-R11实际公/私pull20:01:00.036300/20:01:06.559643 UTC，三README旧blob，fixed905c40bb…rules1548/0aa074f0…。已知限流下在20:43单点恢复后重跑rules job147769651394/run48067951205，公期限21:01:00.036。
-核心API20:13:16限流；20:15查询及20:17:29、20:26:49单head重试仍限流。root20:43一次恢复探针，agent先暂停重复GET；恢复后再共享501和查503。不是写权限拒绝，不把未知写成完成。终端20:37:30仍不可用，21:07:30再试。已发503和未挂ref的H2最终稿都在Git，科学数据未丢。
-V8此前重置已从501/502/503完整checkpoint恢复；各新checkpoint/receipt包含相邻文件签名与实际执行。标准publisher fresh head、README blob、树delta/容量/目标重叠检查后非强制更新，非快进即时取新head循环，不覆盖他人修改。PAT仅CLI/env。
+R12实际公/私pull20:44:03.940522/20:45:38.558856 UTC，三README原blob，fixed b1040ba8…/results/runs/48067951205/extension-12-rules-refresh/output/rules.json 1548/f8290522…。下一21:25重跑job147798986634，公期限21:44:03.940。每次rerun extension-N递增，勿读旧attempt。
+核心API20:43恢复；终端20:37:30仍不可用，下21:07:30。原三run根下20:58，501 child21:15，265/657428于21:28；共享一次实际jobs，未完不查artifact。
+505只定点恢复原H6soft/sync cycle：原504固定582618/8e4f39f1…/blob3256dfd0…，小run3746/780ee237…原solver/source成功。四件净释放575943 B；新helper4635/d2736ffe…、表930/ce811ba9…、pointer946/1a22b3d2…、Step64746/100f5894…；原七周期及TAR/消费/index不变。没有数值新作业或门槛。
+标准publisher fresh head、README blob、B树delta/容量/目标重叠检查后非强制更新，非快进立即读新head循环；PAT仅CLI/env。原科学数据/当前8物理/既有断点均保持。
