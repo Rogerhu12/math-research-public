@@ -295,9 +295,17 @@ def main():
         angles=angular_mesh(atlas.P,nx);radial=radial_mesh(j>0)
         if min(np.diff(angles))<1e-8:raise ArithmeticError(('coincident angular nodes',min(np.diff(angles))))
         rows,n,waist,tail,summary=make_rows(atlas,angles,radial,3)
-        U=fields(rows,n,waist,tail)
+        if j==0 and 'coarse_checkpoint' in cfg:
+            with np.load(member(root,cfg['coarse_checkpoint'])) as ch:
+                if not np.array_equal(ch['angles'],angles) or any(not np.array_equal(ch[name],rr) for name,rr in radial):
+                    raise ArithmeticError('incorrect retained physical material chart')
+                U=tuple(ch[k] for k in ('green','theta','stream','test'))
+            if any(len(v)!=n for v in U):raise ArithmeticError('wrong retained curved-material field length')
+            print('RESTORED_FIRST_ALL_FOUR_CURVED_FIELDS',n,flush=True)
+        else:
+            U=fields(rows,n,waist,tail)
         blind=parts(rows,*U)
-        report=dict(mode=j,nodes=n,angular_cells=len(angles)-1,material_order=2,radial_domains=[name for name,_ in radial],
+        report=dict(mode=j,nodes=int(n),angular_cells=len(angles)-1,material_order=2,radial_domains=[name for name,_ in radial],
                     geometry_and_path_sampling=summary,training_quadrature=blind)
         np.savez_compressed(out/f'curved-material-Q2-green-flux-stream-and-closed-test-{j}.npz',angles=angles,
                             green=U[0],theta=U[1],stream=U[2],test=U[3],**{name:rr for name,rr in radial})
