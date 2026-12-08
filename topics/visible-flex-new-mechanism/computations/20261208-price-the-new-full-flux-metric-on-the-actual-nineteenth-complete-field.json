@@ -1,0 +1,50 @@
+{
+  "source_script": "scripts/r940_price_the_full_flux_metric_on_the_actual_nineteenth_world_and_material_field.py",
+  "dependency_blobs": {
+    "scripts/whole_flux_curvature_metric.py": "dcd9f05aee55da8c09984aa667e67cdfa053a594"
+  },
+  "parent_member": "latest-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz",
+  "complete_member": "complete-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz",
+  "target_member": "one-positive-curvature-screened-material-weight-for-all-real-sphere-steps.npz",
+  "parent_parameter_sha256": "4e35484fa241d48b18ec8fc3b2ebcdeb03209be831086cbfd2783df44336cf83",
+  "actual_Q_identity": "43f851015f24af7e762f91235149a234bed9297c24bab0a67e025ece24683760",
+  "actual_north_points": 710859,
+  "original_whole_disk_grid": [
+    192,
+    512
+  ],
+  "expected_true_extension": 0.012,
+  "expected_half_waist_height": 1.08,
+  "expected_old_log_peak": 0.13175164725606864,
+  "already_proved_target_half_area": [
+    104.64522561,
+    104.74604611
+  ],
+  "target_proof_commit": "7079dcd86dce874d82e52f5cd4cbcfc2cb1dde41",
+  "target_run": 48102539883,
+  "restore": [
+    {
+      "run": 48055523408,
+      "trigger": "99fd2069aafdcf69a931cab3b5fdd13d8fa03279",
+      "artifact_id": 16184655746,
+      "artifact_bytes": 476330559,
+      "artifact_sha256": "9030326c4a674e3cb4432c038bd4a76c0a3ead2e0f87f37ebbc17a2251cee5f1",
+      "members": [
+        "latest-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz",
+        "complete-actual-C2-disks-with-the-nested-material-space-and-every-retained-foot.npz"
+      ]
+    },
+    {
+      "run": 48102539883,
+      "trigger": "5767e98240c0f3498d58048ee9be4ea2a5b52e52",
+      "artifact_id": 16184489539,
+      "artifact_bytes": 2333,
+      "artifact_sha256": "1d3cea3c83ecaabe1362498bf2c43288a681386deb6b7287c0b23c6e7486f472",
+      "members": [
+        "one-positive-curvature-screened-material-weight-for-all-real-sphere-steps.npz"
+      ]
+    }
+  ],
+  "scope": "Directly price the one fixed curvature-and-Codazzi screened target plus the actual product collar on every retained nineteenth true world and material jet. Change neither physical nor material coefficients. Do not refit density or repeat a world/PDE/cone/KD/inverse proof. This finite pricing does not itself certify the complete continuous metric error.",
+  "completion_claimed": false
+}
