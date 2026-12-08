@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 import r940_measure_the_complete_affine_gram_response_spaces_of_two_physical_torus_phases_and_differentiate_their_principal_angle as angles
 import r940_differentiate_the_all_phase_common_tensor_obstruction_after_eliminating_every_global_affinity_of_the_closed_torus as all_affine
+import r940_move_the_torus_outside_the_projective_class_with_a_globally_invertible_quadratic_world_field_and_true_second_derivatives as quadratic
 import r940_realize_an_entire_family_of_projective_denominator_deformations_of_a_thick_torus_and_its_two_world_derivatives as projective
 
 import r940_fit_a_single_full_spatial_metric_and_true_phase_affinities_on_the_registered_torus_with_all_time_reach_transport as src
@@ -169,14 +170,21 @@ def main():
     _,j,wdir=wit
     centers,pc,work=projective.proposals(E,Y,j,t,knots,loads,aff.time_basis)
     full_dir,full_loads,full_price=all_affine.solve(E,Y,t,knots,wdir,aff.time_basis)
-    if full_price.get('simple_gap_observed',False):pc[1]=('all-phase projection',full_dir)
+    if full_price.get('simple_gap_observed',False):pc[0]=('all-phase projective',full_dir)
+    qdir,qwork=quadratic.controls(E,Y,full_loads,t,knots,centers,aff.time_basis)
+    qd=np.zeros_like(qdir);best_qd=qd.copy()
+    curvature=quadratic.curvature_signs(shape.six(0.,x),shape.six(END,x),x)
     pd=np.zeros((len(knots),3));mode='identity denominator'
     print('TRUE AFFINE RESPONSE ANGLES',principal,checks,work,full_price,flush=True)
     for it in range(6):
         if it in (2,4):
-            mode,direction=pc[(it-2)//2]
-            pd=(.0007 if it==2 else .0003)*direction
-            shape=projective.Denominator(base_shape,knots,pd,centers,aff.time_basis)
+            if it==2:
+                mode,direction=pc[0]
+                pd=.0007*direction;qd=np.zeros_like(qdir)
+                shape=projective.Denominator(base_shape,knots,pd,centers,aff.time_basis)
+            else:
+                pd=np.zeros_like(pd);qd=.0013*qdir;mode='all-phase nonprojective quadratic'
+                shape=quadratic.Quadratic(base_shape,knots,qd,centers,aff.time_basis)
             E=src.field_tables(shape,H,x,t)
             VE=src.field_tables(shape,H,valid_x,valid_t)
             _,score,_=src.local_center(E,knots,ctrl,t,True)
@@ -211,7 +219,7 @@ def main():
                 price['physical']=geometry_test
                 print('DIRECTIONAL',it,alpha,val,geometry_test['dynamic_margin'],flush=True)
                 if geometry_test['dynamic_margin']>1.e-5 and geometry_test['marked_margin']>.001 and geometry_test['diameter']<=Dbar+2.e-5:
-                    accepted=C.copy();best=val;best_check=heldval;best_rms=vrms;best_shape=shape;best_pc=pd.copy();break
+                    accepted=C.copy();best=val;best_check=heldval;best_rms=vrms;best_shape=shape;best_pc=pd.copy();best_qd=qd.copy();break
                 # Separate the true offending stations rather than simply
                 # shrinking the time grid on every subsequent exchange.
                 extra=np.array(geometry_test['focal_extrema'])
@@ -239,7 +247,7 @@ def main():
         area.append(float(np.linalg.norm(np.cross(T[:,0],T[:,1]),axis=1).mean()))
     grid=chart.grid(96,32)
     refs=old.sample(final,grid,old.DEFINITION)
-    result=dict(parent=receipt['input'],projective_max=float(abs(best_pc).max()),affine_pressure=principal,pressure_difference=checks,projective_response=work,full_phase_pressure=full_price,free_initial_change=float(abs(accepted[0]-I).max()),
+    result=dict(parent=receipt['input'],sample_parent_curvature_signs=curvature,quadratic_response=qwork,quadratic_control_max=float(abs(best_qd).max()),projective_max=float(abs(best_pc).max()),affine_pressure=principal,pressure_difference=checks,projective_response=work,full_phase_pressure=full_price,free_initial_change=float(abs(accepted[0]-I).max()),
         control_min_eigen=float(np.linalg.eigvalsh(accepted).min()),
         control_max_eigen=float(np.linalg.eigvalsh(accepted).max()),geometry_initial=base,
         geometry_final=g,work_begin=start,work_final=best,start_validation=start_check,final_validation=best_check,definition_relative=defmax,
@@ -247,7 +255,7 @@ def main():
         changed=bool(np.any(accepted!=ctrl)),exchanges=len(trials),elapsed=time.monotonic()-tic)
     np.savez_compressed('complete-torus-directional-contraction-with-both-initial-and-terminal-shapes-free.npz',
         six=refs.reshape(48,96,32,6,3),phase=old.DEFINITION,knots=knots,P=accepted,
-        witness=support,weights=w,common_log_cholesky=common.c,projective_controls=best_pc,projective_centers=centers,principal_weights=wdir,principal_time=t[j],pressure_initial=loads[0],pressure_second=loads[1],all_phase_tangent_loads=full_loads)
+        witness=support,weights=w,common_log_cholesky=common.c,projective_controls=best_pc,projective_centers=centers,quadratic_controls=best_qd,principal_weights=wdir,principal_time=t[j],pressure_initial=loads[0],pressure_second=loads[1],all_phase_tangent_loads=full_loads)
     with open('directional-torus-affine-physical-and-common-metric-exchange.json','w') as f:
         json.dump(dict(summary=result,source=receipt,trials=trials),f)
     print('RESULT '+json.dumps(result,separators=(',',':')),flush=True)

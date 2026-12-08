@@ -77,3 +77,17 @@ $$
 The formula follows by differentiating the least-squares projection with the residual orthogonal to its fitted six columns. The source returns the actual tangent loads on all material sites and phases, checks the nine exact affine null directions, probes the nonaffine denominator variation, and checks a centered finite difference while keeping the time weights and material frames fixed. A multiple active eigenspace does not give this single Fréchet derivative. This formula does not assert the existence of a common metric or a material map.
 
 [All-phase projector and physical derivative](../scripts/r940_differentiate_the_all_phase_common_tensor_obstruction_after_eliminating_every_global_affinity_of_the_closed_torus.py)
+
+## Leaving the projective class
+
+Within the exact projective slab a surface point with nonzero Gaussian curvature keeps its curvature sign. The second derivative of the ambient projectivity on every pair of surface tangents lies in the transformed tangent plane, so it adds no normal term to the second fundamental form. An invertible affine transformation has the same property. This observation concerns exact metrics, for which Gaussian curvature agrees in material coordinates. A sign difference alone gives no quantitative obstruction to small relative metric error without derivative control.
+
+For a physical direction that can change the second fundamental form, put $z=x-o$ and use the ambient transformation
+$$
+ B(x)=x+\frac{Q[z,z]}{1+|z|^2/R^2},
+$$
+where $Q$ is a symmetric bilinear map with values in world space. Its displacement is bounded by $R^2\|Q\|_F$. Its global Lipschitz norm as a displacement is at most $2R\|Q\|_F$, since each of the two derivative terms is bounded by $R\|Q\|_F$. With $2R\|Q\|_F<1$, the full transformation is a proper, globally invertible smooth map and hence preserves embeddedness. Positive convex interpolation of the time controls preserves that sufficient bound. Its second derivative includes the normal projection of $Q[T_i,T_j]$, providing a genuine physical variation outside the first-order projective family.
+
+The actual all-phase loads are contracted with the full tangent derivative, including the derivative of the radial denominator. The three trace-type quadratic numerators arising from projectivities are projected out before selecting the control direction. The source evaluates positions, both tangents and all three second derivatives; it also records the actual signed Gaussian curvatures of the two parent phases where their signs disagree most strongly. These diagnostics do not replace a fresh whole-family reach, marked displacement or common-tensor check.
+
+[Whole-space quadratic transformation and spectral response](../scripts/r940_move_the_torus_outside_the_projective_class_with_a_globally_invertible_quadratic_world_field_and_true_second_derivatives.py)
