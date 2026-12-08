@@ -1,0 +1,16 @@
+# 两较细全域压力的首锥终止与保持验收门的正则化后继
+
+**类型：实现／数值记录；零新物理步。**
+
+原47967580191/J147145150078从三网分支真正接受的第五个global末态恢复两较细J/G及原材料映射，没有重做父Poisson。模型、固定材料二喷及原父全几何重建通过。总科学时间138.872010144秒；唯一pilot求解58.335609408秒后返回InsufficientProgress，原程序拒绝该向量，没有进入新实际物理步。原生显示success仅表示程序完整保存了这个零步结果，不表示求解器收敛。
+
+该pilot原变量数280，原始约束338046行/8517935非零元，59次迭代。报告primal residual=1.1291496403521105e−9、dual residual=2.873498744830197e−6；目标/对偶值约−.14043348/−.14053344。终止状态本身没有证明不存在可行共同下降方向；原驱动的通用“no common descending direction”文字不能代替这种数学结论。其向量未被接受或追认。
+
+回执工件16125514419，265106515B，SHA256：
+5a2c235f2aa92eda73df880e2749ce93205872f88dc647c3c88c50a55ba740c9。
+
+后继仍从实际第五步父出发，使用两已得较细目标，真实方向子问题的严格二次正则系数由1e−8改为1e−4。此举改变优化方向选择以改善条件数，不放宽solver状态资格、原未缩放锥容差、真实方向共同下降或任何实际全物形验收门。未完成的旧pilot不重用；旧拒步继续保持拒绝。
+
+新核[r940_retain_all_actual_global_focal_cone_candidates_without_weakening_any_acceptance_gate.py](../scripts/r940_retain_all_actual_global_focal_cone_candidates_without_weakening_any_acceptance_gate.py)，commit8c7316d2203497b29bbf533543ec25be3967540d，blob8c92f6d854f4bcd66051bdfc92991f738e00a1e3。它另外保存每个原始候选、真实基参数、缩放与状态以供后续独立分析；保存不等于认可。新触发619962f456af2b6c8578c627e0adecbdd9f5d03f，配置blob8ed06e5444e77fa4e9672209f92cbb7d68b9500e；物理驱动40e1b897不变。
+
+完整共同度量及连续几何仍欠。后继须从实际运行结果登记新步，不能由数值修改预言成功。
