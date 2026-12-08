@@ -16,9 +16,9 @@
 
 [25几何＋11径规真C²盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：**47991613973/J147224946129** 真增3步，log **.1666745507/Gram.1813697267**、D **9.397144976469248/r.9407144976469248**，212482站/16581工作站/384保留双足，全部有限原门过。父art **16141740608/24889262B/27337055cc1544b815491168ed8bc89be39e474aaa1ad6a33855de4429bbae5c**，参数/全场为free-diameter-and-strict-common-radial-metric名。只续此11的 **48004592315/J147267650932**（触6e7769d9，主05f76b77/几何85eafef9/helper fde0a96a）已入科学。七维有限球心余量约束内球/远足，近足/自足原完整门仍保留；真D/全部站/双足精确恢复。旧8父不重跑，完整共g/连续管仍欠。
 
-## B global：完成两处真硬端之间的径规
+## B global：解决整环的完整径规
 
-[整环双边测量](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md)和[已选宽域后继](results/R940-eight-complete-curvature-distributions-reduce-the-measured-hard-waist-flux-on-the-thick-strong-polar-sphere.md)区分了腰与极的误差。下一实物收缩[真腰四个不同凸分量](results/R940-four-independent-pieces-of-the-waist-curvature-measure-give-a-complete-thick-four-parameter-carrier-with-a-unique-mirror-length-root.md)，严格全盒仍容原面板，须同时价余环的真两端与内密度。任有限数据可以在[真实物形内联合局部控制](results/R940-one-genuine-umbilic-patch-and-one-nonisothermic-patch-control-hard-Green-traces-and-interior-spherical-area-moments-together.md)，但小片量及高阶条件数远不够证明全g，负K位置的主符号有渐近零方向。
+[四分量实际真步及四模式条件数](results/R940-the-four-waist-summands-reduce-both-measured-hard-end-energies-by-more-than-one-half.md)给全硬端明显下降，但fine腰m2=.025901，4列σmin≈1e−11。[整段三次收缩](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)离开旧非负β盒，全部核心的真实投影2R外球、共同镜长和初D已证，接下来从同一真Green价边迹T及内部I，两项归零且保全管才焊成。
 
 ## C exact：厚环面的完整物理改形
 

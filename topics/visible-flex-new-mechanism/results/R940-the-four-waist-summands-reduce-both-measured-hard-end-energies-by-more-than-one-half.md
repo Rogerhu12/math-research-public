@@ -1,0 +1,14 @@
+# Four independent changes to the contracting waist reduce the measured two-end energy by more than half
+
+The actual complete [positive curvature-measure family](R940-four-independent-pieces-of-the-waist-curvature-measure-give-a-complete-thick-four-parameter-carrier-with-a-unique-mirror-length-root.md) attained its lowest tested two-boundary Green energy at $(1/2,1/2,1/2,1/2)$ on both physical meshes. This is a finite measurement of the same physical geometry. The continuous diameter and reach estimates follow from the cited parameter-box proof. The full annular metric still needs a radial realization.
+
+| Physical annulus | Initial boundary energy | New energy | New waist harmonic 2 | New polar harmonic 2 |
+|---|---:|---:|---:|---:|
+| 127872 vertices | .030938909588 | .014805594870 | .026009619627 | .000517960116 |
+| 455424 vertices | .030663810617 | .014696280423 | .025901020872 | .000084402577 |
+
+The mirror-axis length root was $L=2.296729593665031$. The diameter bound for this choice was 9.313473 and the all-time reach exceeds .93456. The largest projection ambiguity on the retained parent was below $10^{-13}$. All tested new polar facets kept a common orientation. The cumulative decrease in boundary energy concerns the actual waist and source traces, before assessing the angular dependence of the interior area density.
+
+Four physical tangent problems included the movement of the unique length root. In equal absolute Fourier-coefficient units for waist harmonics 2,4 and pole harmonics 2,4, the finest-mesh singular values were .02332743541, .0001242970863, $1.17762\,10^{-7}$, and $1.02731\,10^{-11}$. The direct four-right-hand-side boundary variation agrees with the independent world-stress contraction to $1.88\,10^{-14}$. The smallest *linearized* fine-grid waist harmonic 2 in the given trust box is .02573966794. This bounds an affine approximation at the old parent. The nonlinear winner and its remaining flux were measured separately.
+
+The first execution 48003923250/J147265441099 stopped before either PDE, since the 8192/16384 curvature-primitive difference was $2.89508\,10^{-9}$ under a $10^{-10}$ gate. The refined [physical computation](../scripts/r940_release_four_positive_curvature_measures_of_the_original_waist_in_the_complete_thick_Green_annulus.py) used independent chunked 32768/65536 primitives, which differed by $1.11471\,10^{-11}$. The original solved parent fields were restored. The completed run was 48004521753/J147267419030, from trigger 3ca94056a518466a7f0a08358c6a041a4b1c0eb9 and source 502643d6edd7161a3166e5bdee285b655b63b11c. Archive 16143605426 contains 87208344 bytes, SHA-256 0b0c3fcd5b41d4843138f7a7e28cf9924983166d71b81ad45d01a31090c072ac. It contains both complete physical annuli, their ordinary two-jets, all Green and adjoint fields, the four actual mode derivatives and the tested physical states.
