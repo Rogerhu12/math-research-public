@@ -1,0 +1,14 @@
+# Nineteen height speeds on the same complete registered sphere
+
+Run 48066071092 continues the physically accepted [seven-profile shape](R940-a-real-global-height-change-lowers-both-fitted-Green-prices-while-passing-the-entire-868096-foot-physical-screen.md). It restores all 868,096 geometric invariants, uses corrections to the prior material PDE fields to recover the missing pressure sensitivities of this changed body, and obtains the two retained baseline prices to $3.3\,10^{-12}$. It introduces nineteen independent cubic B-spline speed coefficients on 22 consecutive material-height intervals. Vanishing end jets keep the waist fixed and the upper and lower zones rigid. The complete height law has a positive analytic derivative bound.
+
+The first solve at a trust amplitude .004 uncovered a missed negative two-sided focal determinant of −.00710107. Later complete exchanges at larger trust amplitudes changed the true physical direction. At 665 active inequalities, the proposed full step was accepted. Its true physical sample diameter is 9.338802058653496 and the free epigraph is 9.338802158654175.
+
+| Full test space | Previous price | Actual new price | Ratio | Ratio after division by squared sampled diameter |
+|---|---:|---:|---:|---:|
+| 35,841 unknowns | .12729463917075745 | .12634768329248858 | .99256091 | .98360908 |
+| 98,817 unknowns | .12730164682837972 | .12632947703660002 | .99236326 | .98341321 |
+
+On all 868,096 retained feet, the two trace margins were .5285370 and .9979324, the focal determinant margins were $8.31385\,10^{-8}$ and $9.99991\,10^{-8}$, the single-ray support margin was .31641476, and the diameter epigraph margin was $1.0000068\,10^{-7}$. Sixty-seven restrictive or deterministic independent material feet were reconstructed again from the original full analytic world maps and transformed as literal two-jets. Their smallest curvature, support and diameter margins were $1.06391\,10^{-7}$, .31641476 and $1.0000068\,10^{-7}$. These are strictly positive finite evaluations. A continuous certificate requires the material between the stations, and the two fitted global prices still exceed .126.
+
+The full source, including the independent world replay, is aef3502a9aefea5ace32d93a1de7c79db822e79f. The height and adjoint kernel is e5cf523aaff1657ebea67f49748815bca3896b7b. Trigger 71da8d6979e54e50d501ea933ff4576fda8ee4bd ran job 147476310461 in 43.438011669 seconds. Artifact 16168294635 contains 2,403,978 bytes, SHA-256 e207c98b906bed74c985b0ec8efb3ac35382df90d6326f50e06cff9f8828c2a0. Its member `first-genuine-free-height-on-the-two-fixed-clipping-interfaces.npz` contains the full spline columns, knots, old seven-profile coefficients, new coefficients, limits, prices and geometric minima. The two nonlocal physical height sensitivity measures are recorded separately for reproduction.
