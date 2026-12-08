@@ -51,3 +51,9 @@
 计算同一原映射两次 Frobenius 提升的完整两位差，并构造普通和惰素处的真实目标算术微分读数。全局提升障碍在所有大惰素处非零，原点有极点测试与完整 Serre 配对之间的边界比较仍须补齐。[完整证明](results/R1341-the-two-actual-frobenius-images-of-the-marked-heegner-map-and-its-target-obstruction.md)。
 
 实际同步：2026-12-08 02:52:37 UTC，Actions run 47974307955 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4fbae32146746f6b3e60119ab7e995a1415459a9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1342：固定原 Heegner 展开的两种 Newton 斜率及共同分母
+
+同一固定整数列的两类素数幂斜率精确读取原比值的零阶；互补角系数同时给出精确局部收敛半径与全局最大分母增长。后者在原导数全坏的反设下仍成立，故整体分母改进不能替代原跨素数非零。[完整证明](results/R1342-the-two-newton-slopes-and-the-common-denominators-of-the-original-fixed-heegner-germ.md)。
+
+实际同步：2026-12-08 02:52:40 UTC，Actions run 47974307955 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **132d320a4696f6f709f228f3205b86e488836625**；相对前次已读提交，根 README 与本课题 README diff 均为空。
