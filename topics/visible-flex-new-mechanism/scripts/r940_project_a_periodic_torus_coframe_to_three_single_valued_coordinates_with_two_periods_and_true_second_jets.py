@@ -106,9 +106,12 @@ def point_rows(zero_points):
     return [phi[:, None]*e for phi in zero_points for e in eye]
 
 
-def solve_step(world, factor, basis, mark_basis, regularizer, exponent, guarded):
+def solve_step(world, factor, basis, mark_basis, regularizer, exponent, guarded,
+               prescribed_frame=None, extra_constraints=(), extra_values=()):
     tangent = world[:, 1:3]
     target, singular = nearest_coframe(tangent, factor)
+    if prescribed_frame is not None:
+        target = prescribed_frame
     z = np.linalg.inv(factor)
     defect = z@(target-tangent)
     grad = z@basis[:, 1:3]
@@ -127,20 +130,23 @@ def solve_step(world, factor, basis, mark_basis, regularizer, exponent, guarded)
         rows.extend(more)
     else:
         selected = []
+    rhs_constraints = np.r_[np.zeros(len(rows)),np.asarray(extra_values)]
+    rows.extend(extra_constraints)
     constraints = np.stack(rows)
     norm = np.linalg.norm(constraints.reshape(len(rows),-1),axis=1)
     constraints /= np.maximum(norm[:,None,None],1e-18)
     inverse = cho_solve(factorization, constraints.transpose(1,0,2).reshape(len(lhs),-1))
     inverse = inverse.reshape(len(lhs),len(rows),3).transpose(1,0,2)
     dual = np.einsum("ikd,jkd->ij",constraints,inverse)
-    raw_value = np.einsum("ikd,kd->i",constraints,unconstrained)
+    intended = rhs_constraints/np.maximum(norm,1e-18)
+    raw_value = np.einsum("ikd,kd->i",constraints,unconstrained)-intended
     multiplier = np.linalg.lstsq(dual, raw_value, rcond=2e-11)[0]
     result = unconstrained - np.einsum("i,ikd->kd",multiplier,inverse)
     # Exact Euclidean normal-equation descent for frozen pointwise frames.
     d = matrix@result
     directional = -2*float(np.sum(rhs*d))
-    predicted = -2*(float(np.sum(d*d))+float(np.sum(regularizer[:,None]*result**2)))
+    predicted = -2*(float(np.sum(d*d))+float(np.sum(regularizer[:,None]*result**2))+float(multiplier@intended))
     return result, dict(derivative=directional, constrained_identity=predicted,
-        kernel_residual=float(max(abs(np.einsum("ikd,kd->i", constraints,result)))),
+        kernel_residual=float(max(abs(np.einsum("ikd,kd->i", constraints,result)-intended))),
         most_curved_sites=selected, unconstrained_size=float(np.linalg.norm(unconstrained)),
         constrained_size=float(np.linalg.norm(result)), minimum_singular=float(singular.min()))
