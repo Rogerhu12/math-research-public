@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 2026-12-08 13:23 UTC：登记第82完整四colour的全n固定theta与实际q处test；未遗漏q-adic backtracking。
-- 81已在d00d649bb83033c08af278d5a5b9312724d3940f登记，source-sync38由同提交触发。
-- native再次offline；已授权小文本API逐条租约推送，root保全部核验稿。
-- 原scalar无界研究p非零及后续固定曲线目标仍未完成；继续真实几何transport。
+- 2026-12-08 13:30:24 UTC：登记83，普通study的真实unramified比较及原共因子校准给全pair精确式。
+- source-sync38完整7381B log已读；公13:22:14、私13:24:24 actual pull，三README pins无变。
+- 79–80 native推送后executor再offline，81–83按expected-ref lease回退；保全部原稿。
+- 原无界研究p非消失与固定曲线余有限消失仍未证；继续原scalar和usual类。

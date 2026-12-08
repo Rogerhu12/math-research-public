@@ -121,3 +121,7 @@
 ## 第82补篇
 
 [第82：完整219四colour指数成为同一固定四元数theta系数；对全部n（含任意q-adic深度）该第一角级数等j_q(B_q)·η(4z)²η(8z)²。另给固定Q(√−219)双binary theta实现和q处真实自对偶spherical test；原scalar仍未知。](results/R57-eighty-second-supplement-a-fixed-quaternionic-theta-coefficient-for-the-complete-219-four-colour-index.md)
+
+## 第83补篇
+
+[第83：普通p的真实regular BF比较不要求study位在角域全裂，无分歧restriction免扩张度损失；BSS实际共因子以一个完整原donor packet校准。每个原惰性aux pair与single MW直线遂有79的同样精确式，覆盖两study型；仍未供无界p非零。](results/R57-eighty-third-supplement-the-two-ordinary-study-places-and-the-original-determinant-on-every-inert-tame-pair.md)

@@ -30,7 +30,9 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追原Robe
 
 第81：真单aux局部有限坐标由三LT系数精确给出；逐点Witt整式J在原星O等该读数。原极点AS精确break为p³+p²−1，两原函数同标joint traces在可移动primitive torsion上满值；原O非零仍未供。 提交 d00d649bb83033c08af278d5a5b9312724d3940f。
 
-第82：完整219四colour指数成为同一固定四元数theta系数；对全部n（含任意q-adic深度）该第一角级数等j_q(B_q)·η(4z)²η(8z)²。另给固定Q(√−219)双binary theta实现和q处真实自对偶spherical test；原scalar仍未知。 本提交。
+第82：完整219四colour指数成为同一固定四元数theta系数；对全部n（含任意q-adic深度）该第一角级数等j_q(B_q)·η(4z)²η(8z)²。另给固定Q(√−219)双binary theta实现和q处真实自对偶spherical test；原scalar仍未知。 提交 ba5f2b2eb4f331ad042d9827d5fc0bea4a036afe。
+
+第83：普通p的真实regular BF比较不要求study位在角域全裂，无分歧restriction免扩张度损失；BSS实际共因子以一个完整原donor packet校准。每个原惰性aux pair与single MW直线遂有79的同样精确式，覆盖两study型；仍未供无界p非零。 本提交。
 
 ## 当前推进
 
@@ -38,17 +40,17 @@ root继续原有限全局矩阵的实际无界素支撑与净高度。original�
 
 ## 同步与规则
 
-最近public actual pull（恢复后的native）：be830a5382f1b96d5fe356ba2b725830c3b61780 @2026-12-08 13:18:32 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
+最近public actual clone/pull（Actions source-sync38）：33ce870758759e09529fe4d9a0445c79c681d124 @2026-12-08 13:22:14 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
 
-source-sync36成功，root已读完整7378B log：公41e7bf32da9c819b960a80da5839af29ce7c267f @11:44:45、私5b98878e9123fbe6875d7f88b4c6fb925da2e9c3 @11:47:38 UTC（2026-12-08）；run48052503648/job147429538689，两树clean、三pin无变。[本轮回执](notes/source-sync36-and-the-exact-reciprocity-sources-20261208.md)。source-sync37成功：公c307a7394ba2d562e4d19547fd6182318898d22c @12:33:38、私fa269d38b717b7d82ee99bd96573203d189f9b70 @12:36:15 UTC（2026-12-08）；run48060665882/job147457595301，root已读完整7386B log，两树clean三pin无变。[37回执](notes/source-sync37-and-the-original-kolyvagin-cofactor-20261208.md)。私库下一actual pull最迟13:36 UTC前；public逐次native提交前继续pull。前36/35完整回执沿用。
+source-sync36成功，root已读完整7378B log：公41e7bf32da9c819b960a80da5839af29ce7c267f @11:44:45、私5b98878e9123fbe6875d7f88b4c6fb925da2e9c3 @11:47:38 UTC（2026-12-08）；run48052503648/job147429538689，两树clean、三pin无变。[本轮回执](notes/source-sync36-and-the-exact-reciprocity-sources-20261208.md)。source-sync37成功：公c307a7394ba2d562e4d19547fd6182318898d22c @12:33:38、私fa269d38b717b7d82ee99bd96573203d189f9b70 @12:36:15 UTC（2026-12-08）；run48060665882/job147457595301，root已读完整7386B log，两树clean三pin无变。[37回执](notes/source-sync37-and-the-original-kolyvagin-cofactor-20261208.md)。后续38回执与当前deadline见末段；native可用时逐次提交前pull。前36/35完整回执沿用。
 
 H<10KB，MD<100KB，log≤四内容行；归档保原文。根12不设强制独立验收冻结；11:52 native中断，73–78用已授权小文本API回退；13:10恢复literal pull/rebase，重复73完整payload逐blob核同后skip，备份branch保原commit。native可用优先git；凭据仅CLI瞬时。根18 global仅全局工作。
-- public_read_commit: be830a5382f1b96d5fe356ba2b725830c3b61780
-- public_pull_observed_utc: 2026-12-08 13:18:32 UTC
-- private_read_commit: fa269d38b717b7d82ee99bd96573203d189f9b70
-- private_pull_observed_utc: 2026-12-08 12:36:15 UTC
+- public_read_commit: 33ce870758759e09529fe4d9a0445c79c681d124
+- public_pull_observed_utc: 2026-12-08 13:22:14 UTC
+- private_read_commit: 162a96e233b4cee4b95c94c2764c721e871a6efb
+- private_pull_observed_utc: 2026-12-08 13:24:24 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-本会native checkout已保留全部内容移至/tmp，旧路径为本会symlink，以缓解共享磁盘满；未删除他会工作。private native sparse clone成功，pull因fetch被signal9终止；13:19 executor再offline，已有完整稿转小文本API回退。本提交触发source-sync38实际双库clone/pull，须读取完整回执，不能把branch GET当pull。
+本会native checkout已保留全部内容移至/tmp，旧路径为本会symlink，以缓解共享磁盘满；未删除他会工作。private native sparse clone成功，pull因fetch被signal9终止；13:19 executor再offline，已有完整稿转小文本API回退。source-sync38成功，root读完整7381B log：公33ce870758759e09529fe4d9a0445c79c681d124 @13:22:14、私162a96e233b4cee4b95c94c2764c721e871a6efb @13:24:24 UTC；run48069212513/job147487243586，三pin无变、两树clean。[38回执](notes/source-sync38-and-the-ordinary-all-pair-comparison-20261208.md)。下一public pull须14:22前、private须14:24前。
