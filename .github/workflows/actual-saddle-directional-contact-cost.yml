@@ -1,0 +1,111 @@
+name: Certify directional curvature cost in the surviving saddle closing regions
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/r940-actual-directional-curvature-cost-on-the-multiple-feet-of-the-closed-saddle.json'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  exceptional:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        oct: [2,3]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47951721844
+          name: true-meridian-contact-cubes-octant-${{ matrix.oct }}
+          path: previous
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47951721844
+          artifact-ids: 16119203302
+          merge-multiple: true
+          path: physical
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47949986195
+          artifact-ids: 16118456983
+          merge-multiple: true
+          path: edge
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Bound the actual material curvature cost and certify new local core points
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/05e173006526ac299501d5a4ec6f22753777effc --jq .content | base64 -d > cone.cpp
+          test "$(git hash-object cone.cpp)" = 05e173006526ac299501d5a4ec6f22753777effc
+          gh api repos/${{ github.repository }}/git/blobs/e4c5fa71f77d86ff38c80442ea4446ddcad06dc7 --jq .content | base64 -d > directed.cpp
+          test "$(git hash-object directed.cpp)" = e4c5fa71f77d86ff38c80442ea4446ddcad06dc7
+          g++ -std=c++20 -O3 -march=native -DPREPARE_CONTACTS directed.cpp -o cone
+          mkdir result
+          gzip -d previous/residual-*.bin.gz
+          ./cone edge/edges.txt physical/frames.txt "previous/residual-$OCT.bin" body/hard-outer.txt "result/adaptive-$OCT.bin" "result/anchor-$OCT.bin" "$OCT" | tee "result/adaptive-$OCT.txt"
+          gzip -2 result/*.bin
+      - uses: actions/upload-artifact@v4
+        with:
+          name: individually-certified-saddle-cone-costs-${{ matrix.oct }}
+          path: result/
+  interval-level:
+    needs: exceptional
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        oct: [0,1,2,3,4,5]
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: individually-certified-saddle-cone-costs-*
+          merge-multiple: true
+          path: adaptive
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47956054909
+          artifact-ids: 16121551713,16121386492,16120358632
+          merge-multiple: true
+          path: feet
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47939846357
+          artifact-ids: 16114161956
+          merge-multiple: true
+          path: body
+      - name: Apply the new directional cost only in the 2838 certified remaining outer level cubes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OCT: ${{ matrix.oct }}
+        run: |
+          gh api repos/${{ github.repository }}/git/blobs/d73c16d66089008e0e8b43303c478c7dbddca974 --jq .content | base64 -d > left.cpp
+          test "$(git hash-object left.cpp)" = d73c16d66089008e0e8b43303c478c7dbddca974
+          gh api repos/${{ github.repository }}/git/blobs/e4c5fa71f77d86ff38c80442ea4446ddcad06dc7 --jq .content | base64 -d > directed.cpp
+          test "$(git hash-object directed.cpp)" = e4c5fa71f77d86ff38c80442ea4446ddcad06dc7
+          g++ -std=c++20 -O3 -march=native directed.cpp -o hull
+          gzip -d adaptive/*.gz feet/multiple-3.bin.gz
+          mkdir result
+          ./hull body/cell.bin feet/foot-2.bin feet/foot-3.bin adaptive/adaptive-2.bin adaptive/anchor-2.bin adaptive/adaptive-3.bin adaptive/anchor-3.bin feet/multiple-3.bin "result/multiple-$OCT.bin" "$OCT" 2 | tee "result/interval-$OCT.txt"
+          gzip -2 "result/multiple-$OCT.bin"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directionally-certified-saddle-left-limit-region-${{ matrix.oct }}
+          path: result/
