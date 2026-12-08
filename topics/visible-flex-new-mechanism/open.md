@@ -36,13 +36,13 @@
 3. 冻结全部参数、共同g与时段，做完整独立空间/时间精化到solver/机器，生成可复现<5MB真网格。
 4. 全局等价/达成路线由B专责；C¹,¹弱极限、有限P1能量或单个参考厚体不能替代完整C²解。
 
-## B global：闭物形的全域度量与实际下降
+## B global：能产生完整运动的静态条件
 
-真实主线累计20步，整540930站绝对对数峰 $.25026148$、相对谱峰 $.28435054$。已经得到足以产生完整同度量族的静态命题。需实现一个含原平圆座的 $C^2$ 厚闭球，并使其内在圆作用延拓座上的弧长钟。保持凸腰和双弱座时，装片全族的管半径至少为 $\min(r_{\rm bare},.965)$。在邻4的宏标时刻，连续刚动凹体的切除惯量可独立证明去标像发生变化。[全时装片厚度](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)
+累计26步的完整载体相对Gram峰 $.2815716833$。若在原圆柱上实现可延拓整圈弧长钟的内在圆作用，保持凸腰、双弱座和真实连续裸管，即可装入实际尺寸的移动面片，且全时管至少为 $\min(r_{\rm bare},.965)$。邻4的宏观标记与切除体积惯量可在同一时刻证明两种幅度。当前缺少符合这些量词的精确静球。[全时装片](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md) · [全局缺口](GAPS.md)
 
-静态中心对称物只有一个正标量缺陷。由真实两极和对踵规范固定物理统一化图，完整真面积的所有非轴球谐矩为零即恢复全腰圆作用。在厚度与直径一致有界的列上，缺陷趋零可升级到一个冻结正径度量的全域相对Gram趋零；真 $C^2$ 极限仍需额外正则性。自由穿孔极环容许真实两侧 $C^2$ 变分时，有限矩局部可精确调整，可达半径随物形与最高次数变化。[静态两极注册](results/R940-the-flat-waist-clock-is-a-cotangent-in-the-whole-sphere-simple-pole-chart-and-paired-world-twists-preserve-the-physical-volume-witness.md) · [全域紧性与角尾](results/R940-bounded-thickness-controls-the-entire-angular-density-tail-and-zero-whole-area-defect-converges-to-one-fixed-axisymmetric-metric.md) · [有限矩的物理局部可控性](results/R940-every-finite-set-of-nonaxis-area-moments-is-locally-controllable-on-a-free-polar-annulus-of-a-genuinely-thick-static-sphere.md)
+在真实三镜物形上，用两个平圆盘均值归一化的球图可固定极轴。全部非轴面积矩消失等价于所需圆作用；全域缺陷趋零加正则紧性可以选出一个固定径向度量。第26步父的135426/270594点真实物理变分功经独立前向检验，误差 $<5.2\,10^{-14}$。满540930点现又给出第三载荷与新试物接口。固定物理三角的全部测试空间产生不同有限目标，说明还需给近似图与真统一化的误差。[第26步载荷](results/R940-the-twenty-six-step-physical-sphere-has-two-actual-polar-area-loads-with-an-exact-raw-material-scatter-and-an-independent-forward-Poisson-audit.md) · [同一物理网的三级计算](notes/2026-12-08-one-complete-physical-sphere-and-three-harmonic-trial-spaces-isolate-the-polar-area-registration-error.md)
 
-实际整S²五时阶6面积方差在原45314点约 .706866，负压 $-.104764$，每相仍有2–3个目标反面，十二实步无可接受注册。新全局原生47946313641对真正第20步裸球单独求双极物形压力，再对五时闭球求两细网的物理伴随与独立差分，保全部真六迹几何守卫。16步父场的另一双盘Riesz三步降16.625%，两半完整PL能量各夹于[3.14416162024,3.14450649533]。上述数值尚未使全域静态或全时条件成立。[全局缺口与邻题](GAPS.md) · [首次五闭球全场](results/R940-five-whole-moving-panel-spheres-reveal-negative-global-pressure-and-a-small-fold-in-the-first-two-discrete-uniformizers.md) · [两细网原运行](https://github.com/Rogerhu12/math-research-public/actions/runs/47946313641)
+真统一化的简单极点正则部与已知源圆盘有精确能量关系。同一截止函数在任一合格球上给 $43.9855915732665326169472655<E_\chi<43.9855915732665326169472656$。对真实材料试函数可由其导数和紧支源计算整个球的连续梯度误差。研究中的改进把完整光滑图作为解析主部，使整个硬带的剩余载荷为零。还需认证软面的连续积分、有限矩之后的全角尾及缺陷能否趋零。[能量恒等式](results/R940-the-exact-total-energy-of-the-meromorphic-regular-part-controls-the-whole-sphere-registration-error.md) · [三镜和盘均值](results/R940-three-material-mirrors-recover-the-exact-two-pole-sphere-gauge-from-two-regular-flat-waist-disk-means.md)
 
 ## C exact：具正厚余的完整闭环面与移动材料脊
 
