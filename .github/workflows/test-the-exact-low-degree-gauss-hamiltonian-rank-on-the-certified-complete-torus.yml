@@ -1,0 +1,61 @@
+name: Directed integrability rank for Gauss Hamiltonians of a complete torus
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/test-the-exact-low-degree-gauss-hamiltonian-rank-on-the-certified-complete-torus.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage_inputs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_stage_exact_torus_input_artifacts_once_with_the_native_installation_quota_reset.py
+      - run: python3 scripts/r940_stage_exact_torus_input_artifacts_once_with_the_native_installation_quota_reset.py
+        working-directory: topics/visible-flex-new-mechanism
+        env:
+          GH_NATIVE_TOKEN: ${{ github.token }}
+          REGISTERED_TORUS_INPUTS: '[[16154279425,"exact-biquintic-cropped-torus-and-global-width-witnesses",22402855,"54ba5ca65cc79b50d76bc1da3c6dd44b5412e40a538071e53fcaef7ca37f2832","rational-cropped-moving-torus-node-jets-and-all-unresolved-rank-cells.npz"]]'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-world-scientific-input
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/registered-input/
+  directed_rank:
+    needs: stage_inputs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_test_the_integrability_of_all_low_degree_gauss_hamiltonian_lifts_on_the_certified_thick_rational_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_make_one_exact_periodic_biquintic_torus_movie_and_price_its_entire_initial_diameter_two_terminal_witnesses_and_focal_obstructions.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-world-scientific-input
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - run: python scripts/r940_test_the_integrability_of_all_low_degree_gauss_hamiltonian_lifts_on_the_certified_thick_rational_torus.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-rank-tests-of-the-actual-gauss-hamiltonian-trace-operator
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/rational-rank-witnesses-for-integrable-hamiltonian-gauss-lifts-on-the-initial-closed-torus.json
