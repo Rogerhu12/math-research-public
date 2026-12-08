@@ -278,3 +278,10 @@ $k=p^r$ 且 $r$ 充分大时，左端等于 $h_p(r+1)+b_p$，其中 $b_p$ 为原
 
 两个分解类型在权 $m=12$ 交会，严格证书给 $H_D(12)=348136901387680204800$，在 $11$ 和 $13$ 处的估值都等于二。两处的小素数适用条件、参考值和局部因子已逐项验证，故同一固定 $D$ 的整个通常 $\Sha[11^\infty]$ 与 $\Sha[13^\infty]$ 都有限。相邻权 $dk+3$ 的单位首项来自固定非零 $H_D(3)=2^5 3^9$，其 Teichmüller 特征与上述原分支相差三。在原分支上，越过阈值的素数集合是否无限仍待证明。[两个素数的证书与证明](results/R1376-an-exact-weight-twenty-six-central-value-and-the-usual-thirteen-primary-group.md)；[相邻特征的精确计算](results/R1378-the-exact-cubic-contact-and-the-adjacent-original-central-weight-at-all-good-types.md)。
 
+## 两条曲线的低权读数与指定素位（R1379–R1384）
+
+固定 $D:y^2=x^3-648$ 与 $D':y^2=x^3-200$ 都在 $p=11,13$ 得到整个通常主部有限。两行在权 $12$ 的数值已作独立整数校验。对 $D'$，$H_{D'}(12)=1687651847481600000$ 在两素数处的估值也均为二。[立方包的两组证书](results/R1380-two-fixed-jet-determinants-of-the-cubic-packet-and-every-positive-even-diagonal.md)。
+
+在充分大的惰素处，原权二中央值可取导子 $fp$ 的单一原始 Hecke 特征，保留原周期、Gauss 因子及全部旧标记。若 $D$ 的通常主部无限，R1379 的指定归一值在原素位的估值至少为 $4+1/(p+1)$。R1382 给负主单位角色的整座塔及参考估值。对每个固定 $r$，除 $O_r((1+\log\log X)^2)$ 个 $p\le X$ 的惰素外，两条原权二值均非零且比值的代数次数大于 $r$；两行的 Galois 转移保留非零性，同时可移动素位。[对侧周期图](results/R1379-the-opposite-period-chart-and-the-tame-central-values-of-the-original-supersingular-branch.md)、[负主单位特化](results/R1382-the-negative-principal-unit-specializations-and-the-fixed-tame-reference-towers.md)、[单值非消失](results/R1383-density-one-nonvanishing-of-the-individual-tame-weight-two-companion-at-the-study-prime.md)、[共同旧层上的次数估计](results/R1384-the-unbounded-algebraic-degree-of-the-two-primitive-weight-two-values-at-the-inert-prime.md)。
+
+令 $m=(p-1)/2$，$p^*=(-1)^m p$。在两种分解类型上均有 $v_pH_{R_0^{(p^*)}}(m)=1$，而通常主部无限蕴含 $v_pH_{D^{(p^*)}}(m)\ge5$。分裂处原普通低权式保留全部 $p-1$ 条同源核及各核的 Teichmüller 权。在特定分裂子族上，二次值的比又由同一自守表示、相同 $p$ 测试下的两个完整旧环面周期给出。尚须在无穷多个不同 $p$ 证明原估值小于五，或由另一条已证充分条件排除无限主部。[原加权同源迹与二次值](results/R1381-the-weighted-ordinary-isogeny-trace-and-one-quadratic-central-value-at-both-types-of-prime.md)。
