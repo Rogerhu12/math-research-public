@@ -60,3 +60,15 @@ git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-near
 |2026-11-28-legacy-native-metadata-whitespace-eighth.json|69502|b02e3f7f4a67ae165e9692decf75e7ffdbc67cdd|00044d5d95f6bd7000ad5a89837055082351caaef6d35b7ae3a8ade9ac27ed68|073c77a078c66a2fd703119df9c05201dbc243c1|2164|
 
 The actual current blobs were checked against these originals immediately before the two writes. The audit headers, original operation parameters, exact file counts and byte totals are retained in each receipt; the immutable complete audit retains every individual path and both hashes. Net tree reduction before this index entry is 134698 bytes. No mathematical source, input object, bank or conclusion is removed. Consumers of the old full enumeration must restore it, rather than interpret the short receipt as an input table.
+
+
+## 2026-12-08 14:10 UTC — seventh historical formatting audit
+
+The full 69,424-byte seventh whitespace-operation audit remains exactly at commit bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96, path topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-seventh.json, Git blob 7b74f7659d3994d5c12f1e6db949538d88420018, SHA256 13a01d03abdd69a10cc4127ffb93d300792c965c427cc03ea436a8b1fe126fe4. Its current blob and complete text were compared to that immutable original immediately before the receipt write. Commit 1c15515ad2434f670be131c42f88c8c4de03b33a replaces only this audit enumeration with a 2112-byte restoration receipt, saving 67312 current-tree bytes. All 128 audited data manifests remain untouched; every mathematical source, input, bank and conclusion is retained.
+
+Restore before using the original audit consumer:
+```sh
+git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-seventh.json
+```
+
+The receipt preserves the original operation parameters and exact aggregate counts (2777668 original bytes, 1972212 compact bytes, 805456 bytes saved by the historical operation). The complete immutable enumeration preserves each path and hash. This operation changes no numerical data or scientific result.
