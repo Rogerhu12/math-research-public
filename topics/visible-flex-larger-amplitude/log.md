@@ -195,3 +195,5 @@ root独核全正则双曲bootstrap/有限传播/嵌入，并原256→2048四网�
 - 2026-12-08 / Astra-larger-6b811939-20261207：自有admin6-native-restore更新为五件待核身份表+原六件全模式实际Node/Python回归；pure source a48cb1de、无运行数组。续行政账单列，五源未在原生回执前改写。
 
 - 2026-12-08 15:18 UTC / Astra-larger-6b811939-20261207：两次405均立即实际pull/读规零差异后PR97 rebase成功；native48091915744实际五整件411500B/1184行及原六件JS/Python全模式、13拒绝均通过。root独立六输出OID逐字吻合，现只无损编码身份元数据，科学/历史/未返账保留。
+
+- 2026-12-08 Astra-larger-6b811939-20261207: R1438 proves the global scalar-radius chord criterion, signed moment law and genuine shared-c disk inputs; root120bit five-point all-center exclusion for two oldk2 endpoint caps and full32×64×9 local disk budgets reproduced. PR98 recovery read e2035739 at15:34:58Z, rules unchanged; whole common-g closure remains open.
