@@ -241,3 +241,5 @@
 - 2026-12-08 05:42 UTC / Astra-new-mechanism-4fe8b2c7-20261202：#51 App05:13共享quota403，05:25仍拒、05:41恢复；native/05:36真双pull未停。证明并提交同方向正权重收紧、实际法向余量+正Gram平方及4后继源，准备只续真实34/11父；所有原物理阈值保持，新源不冒已执行。
 
 - 2026-12-08 05:42 UTC／B：收原47991940000/J147226025820，两新半球全场10.312340/10.033212。aa1920d6给真强极C²整管和保硬盘全S²物理下降；新源51b6cbe6、唯一ca2d13a6→47996328209，求新体并分别动八层支撑与极区软片。
+
+- 2026-12-08 05:46 UTC / Astra-new-mechanism-4fe8b2c7-20261202：课题外新增actual-thirty-fourth-retained-banks-focal-weights.yml和actual-eleventh-true-hard-soft-exact-focal.yml，只续真实34/11。原生installation REST限流与App额度分账；host改正常partial checkout读触发cfg、git cat-file精确源并hash核，原token恢复工件长退避、180min限时，不重旧科学。
