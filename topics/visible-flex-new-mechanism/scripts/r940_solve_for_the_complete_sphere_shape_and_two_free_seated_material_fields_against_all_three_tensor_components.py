@@ -9,6 +9,7 @@ from scipy.linalg import solve
 from registered_full_jacobian import cap_tape,dtheta
 from independent_material_fields import MaterialDisk,contact,material_columns,report
 from fixed_registration_shape import solve_shape
+from relative_area_registration import evaluate as relative_area
 from registered_seat import Register
 from whole_ray_connector import Ring,trace
 from joined_material import member
@@ -122,6 +123,14 @@ def main():
     base=report(R,reg,reg.x,starts,chart)
     print('INDEPENDENT_FULL_MATERIAL_AND_RAY_AREA_ON_THE_SAME_WORLD',json.dumps(independent_area(R,reg)),flush=True)
     print('NEW_INDEPENDENT_REGISTRATION_BASE',json.dumps(dict(metric=base,geometry=geo,material_columns=len(ms))),flush=True)
+    for width in (.10,.22):
+        try:
+            area_report,area_fields=relative_area(R,reg,1250,width)
+        except ArithmeticError as exc:
+            print('RELATIVE_AREA_REGISTRATION_TRANSITION',width,repr(exc),flush=True)
+            continue
+        print('GENUINE_FULL_POLAR_MASS_REGISTRATION',json.dumps(area_report),flush=True)
+        np.savez_compressed(out/('literal-relative-area-registration-'+str(width)+'.npz'),**area_fields)
     chart_history=[];world_history=[];attempts=[]
     # Solve first for registration on the already traced, immutable physical parent.
     # These steps have zero physical displacement and require no new geodesic integration.

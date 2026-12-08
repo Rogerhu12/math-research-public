@@ -56,7 +56,7 @@ jobs:
           from pathlib import Path
           project=Path(os.environ['PROJECT'])
           cfg=json.loads((project/os.environ['CFG']).read_text())
-          assert cfg['source_git_blob'] in ('1f81d8626330adf203c9482a046544fb43b2f34f','c4d8e151de962853c971d8a306a2977a0f0dfbb7','7ecdf15f900ed5b56101cd335333727798f5b7fd','0f150243b0c0da473affcc6264faaf1c72ad9f49','0191f7b2efdac096c04250e7fd349c14719e9db2')
+          assert cfg['source_git_blob'] in ('1f81d8626330adf203c9482a046544fb43b2f34f','c4d8e151de962853c971d8a306a2977a0f0dfbb7','7ecdf15f900ed5b56101cd335333727798f5b7fd','0f150243b0c0da473affcc6264faaf1c72ad9f49','0191f7b2efdac096c04250e7fd349c14719e9db2','19b46b97cbac00f4325f6df91c09958d14d794dd')
           for key,s in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
               content=subprocess.check_output(['git','cat-file','blob',s])
               assert hashlib.sha1(b'blob '+str(len(content)).encode()+bytes([0])+content).hexdigest()==s
