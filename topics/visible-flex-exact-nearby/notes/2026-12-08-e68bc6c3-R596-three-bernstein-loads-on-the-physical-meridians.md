@@ -44,3 +44,14 @@ Run 48026691636, job 147344229149, artifact 16152222557 gives the new squared mo
 | signed-q-integrals-high.npz | 1b9ab1c8900618bf1c0ee4a8307c0dc2ce6cdde5b7cfe541ec7758ab96de2af7 |
 
 The second array replaces the former \(Q_{ij}\) only on this high band. A local comparison must use its own positive weights on the new array. The first array changes the physical load center and must be included whenever comparing a solution constructed with the older right-hand side. [Refinement run](https://github.com/Rogerhu12/math-research-public/actions/runs/48020511147) · [Retained coefficient run](https://github.com/Rogerhu12/math-research-public/actions/runs/48026691636)
+
+
+## Physical derivative of the reference at the signed center
+
+For \(h=t+\xi d_1A_3\) and \(\Gamma=g\,\eta_t+\xi d_1\), with the known trial parameter \(\eta_t\), the complete annular conversion of the retained coefficient functions is the value load
+\[
+ w_b^2F_bJ_b\left[\Gamma(1-6v_b/W_b)-3h/W_b\right].
+\]
+Indeed [the original seven physical columns](r508_physical_material_integral/material_terminal_slab.py) use \(CJ,-MJ,XJ,2kJ,-W^{-1/2},-2J[w^2(X+C)+2kv],-J(pC-aM)\). The scalar raw differential contributes the additional potential \(-3w^2FJ h/W\). For the metric, differentiate \(w^2FJ\) and integrate its \(W^{-1/2}\Gamma''\) term once. Both profiles have \(\Gamma'=0\) at the cuts. Since \(W_\tau=-2(pX+aM)\), the derivative coefficient is the stored \(-W^{-1/2}\Gamma'\) and the remaining first-order value coefficient of \(\Gamma'\) is the stored \(-J(pC-aM)\); the additional \(\Gamma\) value is precisely the term displayed. The frozen auxiliary has no such differential.
+
+Run 48024404450 gives \(\sup_\tau\|t\|_{L^2_\theta}<2.813187\,10^{-12}\) and \(|16\eta_t|<1.351391\,10^{-11}\). With \(\int w_b^4<10.438858742\) and \(|F_b|<1.885\,10^{-9}\), the \(L^2\) norm of the displayed conversion is \(<1.005091\,10^{-18}\); its full material dual on \(j\ge47\) is \(<7.128124\,10^{-21}\). For a single full physical conversion price including the difference in the old scaled amplitude convention and the primitive differential at the two ends, use \(2.516927\,10^{-18}\). This last price replaces the \(\eta_t\) subterm by the R565 complete \(1.6\,10^{-7}|16\eta_t|\); the scalar cut differential conversion at input degree 138 costs \(1.1821\,10^{-10}\|t\|_{H^1}\) by the R570 whole-slope gap and the R565 cut formula. The signed principal/mean polar approximation already charged with the assembled arrays is used once. [Q160 computation](2026-12-08-e68bc6c3-R596-signed-reference-conversion.mjs)
