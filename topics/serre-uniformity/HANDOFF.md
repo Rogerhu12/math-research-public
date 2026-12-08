@@ -23,3 +23,13 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 
 
 本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：finiteray
+
+**R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison**（已证明）：[完整证明](results/R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison.md)。七个units±1类数一真Cartan域，原U=1且V|d即无须另付二、三处除点多项式测试：有限模18反循环三次角色与real二次角色由固定split探针的实际Hasse整数完全筛出。唯一67/41行以同一三次根取向的29、37两probe消除；只余163/127、β=1、real θ平方类6/326/489，且h=1并有真pole的阶恰含一次127。故整J在七域均排；其余均进入已付单一有理CM曲线的全极点gcd精确比较。另用原37普通j0迹排v2J=0、odd(J−1728)仅7且v37J>0的全部p>37，给真实无限J族。余127与任大CM比较gcd仍未排。
+
+核验：root/global/kummer三次全文独审并实跑整数证书；模18完整性、固定μ3取向、D8 Hilbert类、whole实际加深迹及37任正接触逐项核验。
+
+
+本次推前实际同步：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。

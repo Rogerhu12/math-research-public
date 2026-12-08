@@ -159,3 +159,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 原u+u⁻¹=2−J/432在0<J<1728且小素无额外极时，单一普通极点类阶b|P留下m=P/b，真实u=z^m给一个符合BHV全部假设的Lehmer pair。每n>1|m在原J与原J−1728两侧各强制一个精确阶n/2n的不同素数，原正接触均偶阶、素数≡χF mod2n；两侧共2(τ(m)−1)素数，分别rad≥∏(2n−1)。任何原p在任一侧缺对应素数即整个p^h|b；缺2p^j则vp(b)≥h−j+1。精确估值为2(e+vℓ(m/n))，原J为cube时第一侧≥6并给各实cyclotomic因子在6m外为cube。实F须另付单位指数gcd，不冒作全P/b幂。原类数及正接触仍可任大。
 核验：root与global/height三次全文核验；root读BHV作者全文定义及Th1.4，精确阶、原正接触两侧LTE及实域单位资格均核，未假primitive因子一重。
 实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison.md完整证明及五表同步。
+七个units±1类数一真Cartan域，原U=1且V|d即无须另付二、三处除点多项式测试：有限模18反循环三次角色与real二次角色由固定split探针的实际Hasse整数完全筛出。唯一67/41行以同一三次根取向的29、37两probe消除；只余163/127、β=1、real θ平方类6/326/489，且h=1并有真pole的阶恰含一次127。故整J在七域均排；其余均进入已付单一有理CM曲线的全极点gcd精确比较。另用原37普通j0迹排v2J=0、odd(J−1728)仅7且v37J>0的全部p>37，给真实无限J族。余127与任大CM比较gcd仍未排。
+核验：root/global/kummer三次全文独审并实跑整数证书；模18完整性、固定μ3取向、D8 Hilbert类、whole实际加深迹及37任正接触逐项核验。
+实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。

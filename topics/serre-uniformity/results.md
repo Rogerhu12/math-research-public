@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison**（已证明）：[完整证明](results/R2119-eliminating-the-two-small-local-tests-for-an-original-unmarked-cm-comparison.md)。七个units±1类数一真Cartan域，原U=1且V|d即无须另付二、三处除点多项式测试：有限模18反循环三次角色与real二次角色由固定split探针的实际Hasse整数完全筛出。唯一67/41行以同一三次根取向的29、37两probe消除；只余163/127、β=1、real θ平方类6/326/489，且h=1并有真pole的阶恰含一次127。故整J在七域均排；其余均进入已付单一有理CM曲线的全极点gcd精确比较。另用原37普通j0迹排v2J=0、odd(J−1728)仅7且v37J>0的全部p>37，给真实无限J族。余127与任大CM比较gcd仍未排。
+
 - **R2119-original-cubic-and-quartic-contact-primes-from-the-pole-class-quotient**（已证明）：[完整证明](results/R2119-original-cubic-and-quartic-contact-primes-from-the-pole-class-quotient.md)。原u+u⁻¹=2−J/432在0<J<1728且小素无额外极时，单一普通极点类阶b|P留下m=P/b，真实u=z^m给一个符合BHV全部假设的Lehmer pair。每n>1|m在原J与原J−1728两侧各强制一个精确阶n/2n的不同素数，原正接触均偶阶、素数≡χF mod2n；两侧共2(τ(m)−1)素数，分别rad≥∏(2n−1)。任何原p在任一侧缺对应素数即整个p^h|b；缺2p^j则vp(b)≥h−j+1。精确估值为2(e+vℓ(m/n))，原J为cube时第一侧≥6并给各实cyclotomic因子在6m外为cube。实F须另付单位指数gcd，不冒作全P/b幂。原类数及正接触仍可任大。
 
 - **R2119-four-ordinary-class-groups-and-the-size-of-a-small-original-pole**（已证明）：[完整证明](results/R2119-four-ordinary-class-groups-and-the-size-of-a-small-original-pole.md)。任非整原J及任实际P，四个固定移位给四个无删素的虚二次普通类，真极点上2在P次剩余类中的共同阶D逐一整除其指定类阶。D>1迫四squareclass独立，次数16合域的普通类群含(Z/D)^4；以完整整数证书排n|210的十六小域。每真pole满足q|2^(a_q d_q)−1及d_q>P_+(q)log₂q/(q−1)，无需预设2非幂即可由近最小pole强制共同类挠。类阶≤H时，split小pole q≤AP的实际整模数值计数≪A²H²/logX；混合符号给≪ε(Y²/X)²H²Y^ε/logX。任大pole或共同类数仍未排。
