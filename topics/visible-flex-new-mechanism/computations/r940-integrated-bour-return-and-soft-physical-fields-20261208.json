@@ -1,5 +1,5 @@
 {
-  "entry": "canonical_endpoint_adjust.py",
+  "entry": "all_phase_common_wave.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -512,13 +512,17 @@
     "canonical_endpoint_adjust.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_forty_character_debt_of_the_coupled_torus_by_two_compact_physical_endpoint_deformations.py",
       "36858805d3dc79af1f72d4b60108f8be8bc03639"
+    ],
+    "all_phase_common_wave.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_align_all_physical_torus_phases_to_one_complex_harmonic_area_center_with_one_continuous_translation_path.py",
+      "0d0a3240a92c4cbb2e4873ca46f790ca6855186b"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Measure and correct the full common-translation endpoint debt on the actual coupled one-sixteenth torus",
+  "subject": "Measure all phases of the real compactly corrected torus with a single realizable positive harmonic center",
   "additional_previous": [
     [
       16179384245,
@@ -567,6 +571,10 @@
     [
       16223682081,
       "a05a17ba348fcc44b06776f0d54908c9e1dcb55b94cacdde7b042b7f50daf945"
+    ],
+    [
+      16224036867,
+      "650e8a289f756362b989062d053d415079826c465d25620c2a8225e3ea232f4d"
     ]
   ],
   "restore_members": [
@@ -606,6 +614,9 @@
     "canonical-normal-response-physical-fields-and-complete-held-tensors.json",
     "canonical-true-normal-world-candidate-3.npz",
     "actual-continuous-canonical-torus-world-increment.npz",
-    "two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json"
+    "two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json",
+    "canonical-true-normal-world-candidate-0.npz",
+    "whole-physical-and-registered-metric-after-compact-transverse-endpoint-correction.json",
+    "actual-whole-compact-endpoint-corrected-torus-samples.npz"
   ]
 }
