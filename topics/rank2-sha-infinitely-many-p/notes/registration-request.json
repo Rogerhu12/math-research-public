@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "303f27f0e54048bcb58a9cf70d4c7b996a47cb0f",
+  "reviewed_commit": "305f6c6308c4c3894d09c4c3783e4468031ff621",
   "entries": [
     {
-      "number": 1421,
-      "source": "notes/2026-12-08-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md",
-      "source_blob": "502210b5d552e3158df467d6800754ec73fc5ec9",
-      "result": "results/R1421-the-fixed-weight-two-newform-in-the-complete-quaternion-norm-shells-of-both-supersingular-first-moments.md",
-      "title": "两个原惯性首矩的完整范数壳、固定权二形式与原留数读取",
-      "summary": "在disc3最大阶全部范数壳上保原旧表，RC核的两次p整除给真整形式H_p；包括所有高p壳和old Euler因子的完整q展开证明UH_p=−12(p+1)δτ_p M_ij,p f75^[M]模p。两个原曲线只改变真实标量，不改变固定Hecke行。绝对Cartier与固定模参数、Lang迹将标量精确读为E75原点二阶系数及全部SS两jet留数，系数域L及Frobenius半线性均保留。仍待证明无穷p至少一个真实标量非零。"
+      "number": 1422,
+      "source": "notes/2026-12-08-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md",
+      "source_blob": "4a55090d72a7a14772f257b132dcbd2f145536cb",
+      "result": "results/R1422-the-full-signed-derivatives-as-characteristic-zero-finite-slope-projections-of-logarithmic-theta-products.md",
+      "title": "两个原有符号全导数的对数theta乘积与特征零有限斜率投影",
+      "summary": "保原旧表、全部高p范数壳及旧Euler因子，严格证明(−p)^−m U^{2m}对数theta乘积收敛为24(log_pγ/p)N′ij(0)f75^[M]，不限于模p单位。对全部有限旧频率分别处理非genus权一分支与genus固定权切向量；BD完整tame Hecke族和GPRJ插值GM在明确正密度惯性素数上构造真正固定权二near-overconvergent形式，并将系数极限识别为其U²=−p实际投影。已核刊本系数作用、权归一化和有限斜率注入。尚需证明原投影在无穷p非零。"
     }
   ]
 }
