@@ -41,3 +41,9 @@ R1357、R1359 两份完整源稿已通过全文复核和独立审计，待正式
 实际同步：2026-12-08 04:35:47 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **35c30405127b1cf0ad28ffe6968cb8e6854871df**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-08 04:35:55 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6cb0492d9d45d36b58d2c92efb82cd7535b35f9f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1359：两个权一超奇异 Hecke 扩张与完整混合对应分拆
+
+原两条权一截面各有非分裂 Hecke 扩张，因而对每个足够大研究素数都不能提升到固定层的全局权一形式；但原四个完整配对中前三项为零，目标只在最后一项。同核与异核的全部有序同源对给出精确抵消，不能由单截面非零推出原标量非零。[完整证明](results/R1359-the-two-weight-one-supersingular-extensions-and-the-complete-mixed-hecke-split.md)。
+
+实际同步：2026-12-08 04:35:58 UTC，Actions run 47987733230 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0a47538919b2b40f37d3f990542226be4afba23c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
