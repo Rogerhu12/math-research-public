@@ -41,3 +41,5 @@
 最短未证命题仍为固定两行原首导在无穷多个惯素处不同时为零，允许任意有限估值。R1429的估值等式只在其明确的 $12\mid n$ 区间使用；非抵消已证，横向非零未证。全局代理继续检查genus对数微分的实际proper de Rham类；文献代理继续原Gaussian奇邻的整个非线性核与真实秩一输入；审计代理继续原高中心值的研究素位控制。
 
 当前原生部分克隆：`/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717`。根统一git操作，代理在各自唯一笔记写完整推导。私有QUEUE既有本会话“进行中”状态仍有效。
+
+实际同步：2026-12-08 17:38:51 UTC，原生部分克隆实际执行 git pull --rebase origin main；已读 origin/main **4bbd7fb26da4eca5c786c5c75edd4e2b932f3ae8**，根 README 与本课题 README 相对前次已读提交 diff 均为空。
