@@ -15,6 +15,7 @@ from return_jets import invariants
 from shared_covector import signed,prices
 from scaled_waves import scale_at,relative,unit_hodge
 from strip_minimax import price
+from mode_quotient import FREQUENCIES
 
 
 def dump(path,data):
@@ -63,7 +64,7 @@ def main():
     for i,j,z,g,h in support:
         goal=z if (i,j)==(len(times)-1,0) else limit
         add(work[i].moment_load(freq,g)+work[j].moment_load(freq,h),goal-z,-.15*goal/cones.e)
-    old3=np.array([np.flatnonzero((freq==v).all(1))[0] for v in [(1,-1),(1,1),(2,0)]])
+    old3=np.array([np.flatnonzero((freq==v).all(1))[0] for v in FREQUENCIES])
     for l in old3:
         d=abs(waves[-1,l])-abs(waves[0,l]);f=np.zeros(len(freq),complex);h=f.copy()
         if min(abs(waves[-1,l]),abs(waves[0,l]))<1e-10:continue
