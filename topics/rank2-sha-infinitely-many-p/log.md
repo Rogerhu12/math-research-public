@@ -443,3 +443,7 @@
 2026-12-08 14:49:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 14:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜run41–44完整日志已实读：最后实际pull14:49:51读cc51532f627d，两README均无差，全部回执记入HANDOFF。R1414正式bc513d18；R1415完整d942220c含原首数位真Gaussian整差和联合两升权梯、三次整差；R1416完整ef5f7524含无变动分母的原相反wild配对、完整p(p+1)邻表及所有标架的互补Hermite积判据。源稿与根/两peer审读均保留。继续原CM单Cartier jet、双行模p²完整同源迹和全层无变动分母原二次系数；未得无穷素数非零。14:46终端仍502，原有未提交补丁保全义务持续。
+
+2026-12-08 15:04:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1417。以锐U过滤和完整Gaussian逆旧波消去普通权切线，原整差在整个超奇异除子等于一个权三真Gaussian形式乘universal Eisenstein因子的单U像。Igusa Cartier明确读取Φ逆与diamond运输后的原标记上p−1阶系数；E6=1标架给全universal jet及C(0)=1。原rankzero参考仍为单位，原目标在无穷研究素数的该系数非零尚待证明。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 15:04:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

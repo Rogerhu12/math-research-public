@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1417（原超奇异首数位的单Cartier像、真实标记与完整有限CM jet）**。以锐U过滤和完整Gaussian逆旧波消去普通权切线，原整差在整个超奇异除子等于一个权三真Gaussian形式乘universal Eisenstein因子的单U像。Igusa Cartier明确读取Φ逆与diamond运输后的原标记上p−1阶系数；E6=1标架给全universal jet及C(0)=1。原rankzero参考仍为单位，原目标在无穷研究素数的该系数非零尚待证明。[完整证明](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)。
+
 - **R1416（相反wild层的无变动分母原乘积与完整SU2邻点加权整数）**。配对相反primitive norm层使真实Weyl相位和moving radical精确消去，得到全p、全层固定分母的代数整数；首层real trace在bad时被p整除。完整p(p+1)自对偶vacua的Fourier反演把此trace写成固定有限SU2 theta模的Bernoulli切向加权和，保留Levi负号与全部原old输入。权函数有真实principal-congruence作用，不能换成无权Hecke；完整同号补篇进一步给出所有残余标架下lift无关与全部互补Hermite积消失的严格充要条件，逐个邻值均为有理数。实际加权整数在无穷p的不整除仍待证明。[完整证明与补篇](results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md)。
 
 - **R1415（原首系数的Gaussian整差、真实参考单位与超奇异CM取值）**。完整物理Hermite导数经原半整权协变导和精确p整CM插值，给真Gaussian二元harmonic theta的全局一次整差；原CM值的估值恰为v_p J_C(p+1)−1，原rankzero参考为单位。全部Maass修正、原旧处向量、p5mod12六对称分支及两Gaussian方向保留，普通权切线只在整体整延拓中出现。完整同号补篇给出固定两行行列式的全型两条升权梯、真实split一carry，以及惯型三次整差的单位倍Δ(p+1)/p³；共同bad迫该CM值被p²整除。无穷多个原超奇异CM值非零仍待证明。[完整证明与补篇](results/R1415-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md)。

@@ -25,3 +25,9 @@ R1414正式bc513d189bf27d96737b4aaa6a8879d1ce3c36fc（038b7a67bddcdca236df3ab2b3
 继续：单行Gaussian整差的唯一Cartier像、真实Frobenius/diamond标记和p−1阶CM jet；双行整差模p²的全部p+1个同源像；无变动分母原配对的全wild层有界级数、固定CM projective Hecke包及跨p原二次系数。新源仅经全文核验后登记，所有无穷素数非零命题仍未完成。
 
 14:46原生终端重试仍502。13:19未提交R1409旧准备文件仍须在恢复后先保留补丁并与已发表证明逐项合并，不能用旧HANDOFF/log覆盖现在远端；具体路径与保全清单见前归档。原生恢复义务持续，GitHub实际部分克隆/pull与正常推送仍在使用。私有QUEUE最近14:13核验仍本会话/2026-12-07进行中。
+
+### R1417：原超奇异首数位的单Cartier像、真实标记与完整有限CM jet
+
+以锐U过滤和完整Gaussian逆旧波消去普通权切线，原整差在整个超奇异除子等于一个权三真Gaussian形式乘universal Eisenstein因子的单U像。Igusa Cartier明确读取Φ逆与diamond运输后的原标记上p−1阶系数；E6=1标架给全universal jet及C(0)=1。原rankzero参考仍为单位，原目标在无穷研究素数的该系数非零尚待证明。[完整证明](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)。
+
+实际同步：2026-12-08 15:04:48 UTC，Actions run 48089058386 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **eae4a9b841640c42581078f1135a1d35808ee34e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
