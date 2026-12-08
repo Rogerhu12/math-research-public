@@ -26,7 +26,7 @@
 
 ## D cap　完整Bour环面与全体法图
 
-[两矩法图整物及有向证](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)：36时幅片/5786角盒封连续硬支，两端各8192胞和两独立定向刚体权证，同一整物真δmat/D₀>.3185568、真δE>.179、D₀<2.6845296。七相全256角实价D₀≈2.668427，κ≤3.735201（176角3.736929），r=.26684270普通/异号球到舍入；材图Jac≥.369548、硬六迹误≤5.86e−10、硬log6.83e−8。全软log2.113779且原远软路径不足，连续全时管未证。[先前全物实价](notes/2026-12-08-free-endpoint-bour-tori-gain-physical-movement-and-still-have-a-short-return-route.md)保留；翻支宏1.032已撤。当前用真整软XYZ、双谐周期、硬圆注册及推前面积密度求同一g，全部新形重测阈值。
+[完整两矩法图](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)的36时幅片/5786角盒封连续硬支；两端各8192胞和两支刚体权证真δmat/D₀>.3185568、δE>.179。[严格初径与独立中相](results/R940-the-complete-initial-bour-torus-diameter-is-below-2p6701439-and-interior-phases-retain-a-measured-focal-margin.md)：D₀<2.6701439。7相256角κ≤3.735201，普通/异号球至舍入；128新螺距最小采样脊曲率半径.535996、15新整时rκ≤.996243。硬六迹误≤5.86e−10，全软log2.113779；连续全时管未证。原41×49真周期/硬圈/密度响应首向六档物理焦球均拒，拟合后终硬圈仍偏.10875。新65×79真实整软XYZ/球与焦方向交换唯一45c4695d，初物可变，新形另价宏／管。
 
 ## 共同完成门
 
