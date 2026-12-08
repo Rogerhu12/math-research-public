@@ -548,3 +548,9 @@ At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2
 [Complete proof](results/R57-fifty-third-supplement-the-original-ramified-class-difference-and-the-four-nontrivial-fifth-characters.md).
 
 第53：原 $P_3$ 差的四个非平凡五阶 Fourier 分量，在同一40标点/同一packet上全为单位；真实表、全 Galois 平移和两 signed specialization 给出。原平凡五阶 augmentation 仍不受此保证。
+
+## R57.54 — Identify the exceptional split row with the complete original 219 product
+
+[Complete proof](results/R57-fifty-fourth-supplement-the-exceptional-split-row-and-the-complete-four-colour-product-for-the-original-curve-219.md).
+
+第54：原219完整48行四色积在异常 split q 射线上非幂，当且仅当 $\Sha(E_{219})[p]=0$ 且实际 MW finite 矩阵满秩。未除消失的 Satake-root 差。$p=29,q=17053$ 积5993、指数7，两个原点独立；固定小素例外未显式支付。异常 q 必有 $q\ge4p^2+1$。
