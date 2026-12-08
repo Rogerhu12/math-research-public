@@ -262,3 +262,5 @@
 2026-12-08 06:06 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增题外workflow actual-eighteenth-waist-latest-qualified.yml，精确恢复16138909931和13268/13222站；新18基点的真腰＋软＋D、4次同基交换，保最近独立合格方向，原实际门全保，新旧焦界并列。不回放17旧整步、旧锥/探针或父PDE；接着付全域共同g。
 
 2026-12-08 06:09 UTC / Astra-new-mechanism-4fe8b2c7-20261202：证明真实球心七维二次余量及同一仿射整缩步门；两号普通法球精确化8次时间多项式并给全材料⇒reach直接证明。明确远足充分面不能锁自足/近足，不以有限样点冒全管。新源待接实际C²末场，原真实门与已存工作集保留。
+
+- 2026-12-08 06:13 UTC／B：[双真端](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md)，47998864486/J147248792139，art16141120432。两网J .03380323/.03356548。另8层支撑真实通量投影首47999990459在核准新源前零科学退出，修正0fdcba2d后唯一9c6d44e9续。

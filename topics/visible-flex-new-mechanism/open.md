@@ -20,7 +20,7 @@
 
 ## B global：从已保两真端的完整环带恢复共同度量
 
-[完整强极物及两网](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md) 保真周期负肩、两精确Enneper盘和同一活动片；从已存物形做八层支撑分布变化，再单独改变极盘外过渡，两网正价均降到10.2418425/10.0228045。完整环带仍需同一径规。若全非局部几何约束均有严格余，[真实双侧局部形变](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)可检验无限维局部极小；尚无可达内点与C²紧性证明。[消去两端的全环算子](results/R940-both-exact-hard-ends-of-the-wide-carrier-give-a-one-ppm-bound-on-the-entire-free-annulus.md)在已存整物上测真硬边界的非恒通量，不代替全内部密度。
+[完整强极物及两网](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md) 保真周期负肩、两精确Enneper盘和同一活动片；从已存物形做八层支撑分布变化，再单独改变极盘外过渡，两网正价均降到10.2418425/10.0228045。完整环带仍需同一径规。若全非局部几何约束均有严格余，[真实双侧局部形变](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)可检验无限维局部极小；尚无可达内点与C²紧性证明。[消去两端的全环算子](results/R940-both-exact-hard-ends-of-the-wide-carrier-give-a-one-ppm-bound-on-the-entire-free-annulus.md)在[同一物形实测](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md)定位腰m2≈.03986。[自由开片一阶全秩](results/R940-an-explicit-nonisothermic-open-patch-makes-finite-Green-trace-controls-surjective-on-the-complete-thick-carrier.md)给有限边迹的局部可控；需要达到实际目标，同时控制全部软环内面积密度。
 
 ## C exact：厚环面的完整物理改形
 
