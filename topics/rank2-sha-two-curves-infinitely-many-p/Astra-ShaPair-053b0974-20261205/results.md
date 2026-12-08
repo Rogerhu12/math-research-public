@@ -560,3 +560,9 @@ At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2
 [Complete proof](results/R57-fifty-fifth-supplement-the-full-cyclic-square-and-the-ordinary-bound-for-the-split-four-colour-product.md).
 
 第55：真全 cyclic 群环中 $K_{219,q}=U(P_{219}/P_3)^2$；ordinary study p 得 $v_m(j_m(B_q)^2)\ge\min(a,\operatorname{length}_{\mathbf Z_p}\Sha_p(E_{219}))$。非零给完整通常主部长度界。惰性 p 只给 generic 首位结论；原积非零未供。
+
+## R57.56 — Calibrate the integral reciprocal CM value at both Gaussian study types
+
+[Complete proof](results/R57-fifty-sixth-supplement-an-integral-calibration-of-the-reciprocal-gaussian-weight-one-reading.md).
+
+第56：primitive Morita/Néron frame 给 $v(e_K)\ge v(R_{\rm old})$；native-k Finis 校准、真实 normalizer、全局 pairings 的尺度已支付。新增所有 split-K p 的 canonical ordinary 单点和两 refinement 单位公式，包括 k 惰性时 Finis1.1(ii)。指定点单位足够回原两通常主部为零，尚无指定点单位。
