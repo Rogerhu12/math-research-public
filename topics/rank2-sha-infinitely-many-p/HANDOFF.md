@@ -21,3 +21,9 @@ R1433完整奇邻非零证明、六期真实旧表、双模型共同ray和E50000
 新的 [全惯素邻点计数](notes/2026-12-08-a-positive-proportion-of-the-second-hamilton-sphere-and-the-closure-of-the-neighbour-tests.md) 已保存于c9c0b73d57d34a0826987237dfc9f6750473e585。它给每个充分大惯素的正比例首邻与深二层同一非零值；同一实际表示中的分布 $\mu_5-\mu_3$ 说明单靠这些传回核及整个principal支不够，真实首边质量仍保留为额外输入。原固定秩二曲线的整个通常主部在无穷素数有限，尚未证明。
 
 18:31–18:37 UTC原生终端中断时仅保存独立小文本并触发数学Actions；恢复后已真实pull并补R1433全部正式页。18:50起终端又反复重连/离线，现以已读小文本接口更新frontier，继续推导；本节API保存不冒充git pull。最近一次已成功原生pull及README读差的提交仍是上面的296b50caa89c9019ee1892342dc81396011824df。当前新非交换双轴稿正在保留 $X^{p/(p+1)}$ 的真实even半对数倒数因子后继续审读，旧无该因子的草稿未发表。
+
+### R1433补证：全惯素的真实邻点正比例计数与同一表示中的闭包阻碍
+
+对每个充分大的惯素，以固定全旧水平的 Brandt–Ramanujan 计数得到正比例的真首邻及二层相同秩零单位值。实际同一表示的 μ5−μ3 保留整个奇矩并消灭全部同旧首邻传回核；真实首边单位质量将它与 μ1 区分。已逐字核全稿和 Voight、Deligne 原始定理，尚未由这些数据推出原零角首导非零。[完整证明](results/R1433-the-single-rank-one-pair-in-the-complete-hamilton-neighbour-moment.md)。
+
+实际同步：2026-12-08 19:09:51 UTC，Actions run 48138729125 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9191855646c0c0a5805276642ca80afc554efb6b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
