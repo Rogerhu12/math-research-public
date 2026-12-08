@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1431（原偶奇对数矩的全部Gaussian环带与首物理数位）**。同一实际Gaussian轴给出中央单位环、全部双向环带和两个原分布的精确收敛展开，端点无遗漏常数；保留两期旧相位并求全几何级数。原偶矩模p等于−4δ(S0+2(c/p)S1)，其中S0是完整深二层原表、S1是完整奇首层表。非零奇总矩与这个指定组合仍须作实际比较，跨素数非零未证。[完整证明](results/R1431-the-entire-gaussian-annular-decomposition-of-the-two-physical-logarithmic-moments.md)。
+
 - **R1430（同一完整奇邻向量的两个秩一分量与原对数总矩非零）**。已证同一个完整奇邻向量上未额外投影的原log矩非零：有理u=δj在2处给负号、在p处使log变号，两个实际秩一分量的原矩因此精确同号相等，总矩为任一分量的二倍。尚需比较传回原偶行的整个分段非线性核。[完整证明](results/R1430-the-nonzero-full-logarithmic-moment-on-the-odd-translate-with-both-rank-one-components.md)。
 
 - **R1429（实际两周期的未平方相对符号与无抵消定理）**。已证在 12|n 的完整适用区间内，实际两周期满足未平方交叉恒等式，参考比为 1 mod p；同号和无抵消，且各自估值之两倍等于原秩二对角值估值。无穷多 p 的估值恰为二仍未证。[完整证明](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)。
