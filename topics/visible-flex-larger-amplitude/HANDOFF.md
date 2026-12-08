@@ -6,15 +6,15 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules, actual pull and exact recovery
 
-Latest actual partial clone/pull--rebase: **2026-12-08T17:52:36Z**, head8a424b8064313052f24452513c881380daab7a76, run48110765852/attempt2/job147679672720, return0. Entire log read; immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T18:01:27Z**, head0956c38a7f5d9e57c460c1b65a7666ab532f26f5, run48125065505/job147685732560, return0. Entire log read; immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
 Actually pull at least hourly and before publication clusters. Read changed rules immediately even after failed pulls; API reads are not pulls. NFF/unknown writes require actual rebase, rule reads, ancestry check and ordinary replay; never force. Host remains unavailable; latest host pwd retry during this review failed. Available execution continues.
 
-[Full predecessor60616f33](https://github.com/Rogerhu12/math-research-public/blob/60616f33b254cdebed0acd774b07dd2e56e25f91/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every earlier pull/head/job, ref recovery, full source identity, original budget/failure and unresolved responsibility through its immutable chain. Do not repeat registered conclusions. Use [open](open.md), [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md) and complete numerical-return notes.
+[Full predecessor0956c38a](https://github.com/Rogerhu12/math-research-public/blob/0956c38a7f5d9e57c460c1b65a7666ab532f26f5/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every earlier pull/head/job, ref recovery, full source identity, original budget/failure and unresolved responsibility through its immutable chain. Do not repeat registered conclusions. Use [open](open.md), [four gaps](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md) and complete numerical-return notes.
 
 No runtime numerical arrays in Git, including detached blobs. Pure sources, fixed independent parameters and compact receipts only. Topic≤200000000B; HANDOFF<10000B; otherMD<100000B. Push each conclusion; own log append-only≤5lines/update; root LOG untouched. Never cancel, shorten or replace an original budget.
 
-[Administrative full ledger](notes/2026-12-08-ended-inventory-restoration.md) preserves every original timeout, parse failure, complete14-schema/16-guard return and protected scientific field. Native14 completed again at48110765852/attempt2/job147680148428 on17:53:30Z; whole log read. New native17 preserves all14 budgets and adds3 whole identity restorations/6 guards; inventories remain unchanged pending its full return. PR113 recovered from rate limits at60616f33. Read run47988120975/attempt50 startup_failure performed no pull; the separate successful actual pull is recorded above.
+[Administrative full ledger](notes/2026-12-08-ended-inventory-restoration.md) retains every original timeout/parse failure, whole14-schema/16-guard return and protected scientific field. Native14 completed again at48110765852/attempt3/job147685069431 on18:00:44Z. Native17 first run48125065505/job147686304191 ended18:02:16Z at the unique-source-injection guard; complete log read. Corrected pure source4ac9e36643d69aeedc74829ddd14b73d5e032441 matches one actual build line and retains all17 budgets/22 guards/both source audits. Inventories remain untouched pending native completion. PR114405 triggered actual17:59:42Z pull03917feb before ordinary merge0956c38a; prior rate/startup failures remain recorded.
 
 ## New actual chord construction
 
@@ -40,7 +40,7 @@ The distinct negative-g open prefix completed24576×12000 with sampledG7.939e−
 
 ## C3 and the strong-waist alternatives
 
-C3 uses coherent X/pole jets; the437 independent-jet table is not a surface. Native15304B and V815305B are distinct. Failed28shape/62direction words are not parents. Original7ray/10guard/all6 stages completed at48039912780/job147386207976; the full qualified17phase/7chart/graph/twoFD child failed rawG.137694,mappedG.115184. Full10step/80scan budgets/identities remain in its note. Old96-normal12-step code is unexecuted.
+C3 uses coherent physical jets; the437 independent-jet table is not a surface. Native15304B/V815305B and failed28shape/62direction words remain distinct. Original7ray/10guard/all6 stages completed at48039912780/job147386207976: qualified full movie failed rawG.137694,mappedG.115184. Its complete-return note retains every source,10step/80scan budget and identity. Old96-normal12-step code is unexecuted.
 
 R1425's exact closed same-g pair has D≤3.8,reach≥.38,material>.78909 and congruent images. R1428 excludes its exact strong-C² path by positive-K shape signs, root112bit6×140 complete; no C0/ppm exclusion follows. All original polarized-pair/37-source twofold budgets and failures remain in complete-return notes; root checked43 modules/152 edges. Original mother_refine120/230 and rotated_midpoint4×8 generators remain missing; their historical returns remain.
 

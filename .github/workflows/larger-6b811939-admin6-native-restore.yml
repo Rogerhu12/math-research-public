@@ -56,7 +56,7 @@ jobs:
                   ('admin6-verify.cjs','99b23804309f641e7c94cb9b22a390b77c06957d',4292),
                   ('admin5-native.cjs','a48cb1de3171b1a9fc429de93e6af31d298e2f2b',7829),
                   ('admin3-native.cjs','e96f7ff0cf695734264f5955260b277937df1e2e',10757),
-                  ('admin17-native.cjs','82d0d92feb2ad138ba7a44edf17c51ceb8ff03f0',18188)]
+                  ('admin17-native.cjs','4ac9e36643d69aeedc74829ddd14b73d5e032441',18194)]
           for name, oid, size in jobs:
               req = urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,
                   headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
