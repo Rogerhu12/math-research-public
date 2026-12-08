@@ -1,51 +1,23 @@
 {
   "session": "Astra-new-mechanism-4fe8b2c7-20261202",
-  "operation": "Finite replacement of the active session's actual public/private partial-pull maintainer",
-  "source_git_blobs": {
-    "actual_dual_partial_clone_pull": "8ae463c06bf8fdf99efad161607c810b014f2255",
-    "finite_keeper": "2470ecfeb89d2d37fe985e4e705282ea178fe999"
+  "operation": "Continue the same authorized active session with actual public and private partial git pulls; read only changed README differences and preserve the exact commits in HANDOFF.",
+  "native_launch_utc": "2026-12-08 10:55 UTC",
+  "every_seconds": 1200,
+  "finite_run_minutes": 320,
+  "retired_only_after_new_successful_actual_dual_pull": {
+    "run": 48004683851,
+    "trigger": "f2f32602b7b0df64cac451c074534a3cd7776dee"
   },
-  "period_minutes": 20,
-  "maximum_duration_minutes": 320,
-  "superseded_own_run": 47972033206,
-  "superseded_own_head": "6ca516deec7ec8b035396266823b4f6b2e923b93",
-  "superseded_own_workflow": ".github/workflows/actual-dual-partial-pull-continuation.yml",
-  "prepared_UTC": "2026-12-08 06:44:02 UTC",
-  "scope": "Continue the user's active research session, including actual public/private partial clone and git pull --rebase at twenty-minute intervals, exact root/topic README checks after every pull, current private QUEUE and the two actual HANDOFF sync fields. First complete a successful new dual-pull bootstrap and only then retire the precisely identified own run47972033206 at head6ca516deec7ec8b035396266823b4f6b2e923b93. Use a distinct concurrency group. No recurring automation and no scientific replay.",
-  "prior_actual_dual_pull": {
-    "utc": "2026-12-08 06:36:03 UTC",
-    "public_commit": "e188aafc5ba4172b610206bc54404683226ae5f7",
-    "private_utc": "2026-12-08 06:36:03 UTC",
-    "private_commit": "4eb320b82a8fbe6e6273e730224faeea68858467"
+  "sources": {
+    "sync": "8ae463c06bf8fdf99efad161607c810b014f2255",
+    "keeper": "2470ecfeb89d2d37fe985e4e705282ea178fe999"
   },
-  "prior_registered_workflow_blob": "40f9dc5bfd351b32a53b132b67829b57b9263d5b",
-  "ongoing_scientific_triggers": [
-    "6e7769d9adddfefcd3f4498d7a38bb75840dcf53",
-    "2f4dded99e93f68d131a6bda183a08a58968322c"
-  ],
-  "last_actual_parent_runs": [
-    47999556487,
-    47991613973,
-    47996670356
-  ],
-  "connector_pause52": {
-    "detected_at": "2026-12-08 06:24:31 UTC",
-    "reported_by": "cap_metric_completion",
-    "kind": "GitHub App user199914264 quota403",
-    "root_sole_probe_not_before": "2026-12-08 06:37:41 UTC",
-    "fallback_reset_probe": "2026-12-08 06:41:00 UTC",
-    "all_agents_notified": true,
-    "no_identity_or_token_switch": true,
-    "pending": [
-      "Read completed free-D C2 native 47991613973 only after recovery",
-      "Continue actual19 with selective interval matrix certificate",
-      "Pin and launch center-constrained C2 from the actual latest parent",
-      "Record native pull06:16 or newer if published",
-      "Publish directed actual focal endpoint helper and actual19 source/note retained in stores"
-    ],
-    "last_explicit_403": "2026-12-08 06:25:41 UTC",
-    "probe_at": "2026-12-08 06:37:45 UTC",
-    "recovered": true,
-    "head": "1d50164f8528911de600741cdfe03d55b914bd04"
-  }
+  "readme_blobs": {
+    "public_root": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic": "54ea7190110fd3437ef032ea4d51363d401ac264",
+    "private_root": "f91824ac60d4bc6180e9920d249caacfde83f714"
+  },
+  "user_token_stored": false,
+  "no_full_repository_clone": true,
+  "continuing_science_not_paused": true
 }

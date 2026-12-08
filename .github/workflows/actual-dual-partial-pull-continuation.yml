@@ -12,7 +12,7 @@ jobs:
       contents: read
       actions: write
     concurrency:
-      group: visible-r940-native-pulls-astra-4fe8b2c7-20261208-0645
+      group: visible-r940-native-pulls-astra-4fe8b2c7-20261208-1100
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 360
@@ -65,11 +65,11 @@ jobs:
         run: |
           python3 - <<'PY'
           import json,os,urllib.request
-          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/47972033206'
+          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/48004683851'
           headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
           with urllib.request.urlopen(urllib.request.Request(base,headers=headers),timeout=60) as response:
               old=json.load(response)
-          if old['head_sha']!='6ca516deec7ec8b035396266823b4f6b2e923b93':
+          if old['head_sha']!='f2f32602b7b0df64cac451c074534a3cd7776dee':
               raise ValueError('Superseded native session identity changed')
           if old['path']!='.github/workflows/actual-dual-partial-pull-continuation.yml':
               raise ValueError('Superseded run is not the authorized own native maintainer')
@@ -90,7 +90,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: native-session-pulls-during-the-eleventh-C2-and-nineteenth-true-waist-fields
+          name: native-session-pulls-during-the-eighteenth-C2-and-thirty-ninth-joint-fields
           path: |
             native-session-pull-receipts/
             native-bootstrap-pull-receipt/

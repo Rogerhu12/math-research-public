@@ -460,3 +460,5 @@
 - Actual Hamiltonian torus experiment 48043681649 retained 24 global rotations in both candidate libraries. Its normalized frame metric was exact at the sampled nodes, but the three periodic world coordinates had peak relative error 10.55714 and focal radius 0.000005766. The seven-step thick-input continuation runs separately. [Results](results/R940-spherical-hamiltonian-frame-lifts-preserve-the-full-torus-connection-and-their-integrability-has-directed-rank-253-on-the-certified-initial-surface.md).
 
 2026-12-08 10:50 UTC｜root：480203实际16→18、8锥/6交换，完整Gram .14361635，19700站/1744双足全保；原18工件16159966329；480286粗Q界2.52528不确定，新细证97a6fb1d与唯一材料后继续算；note/H/open/results已推。
+
+2026-12-08 10:55 UTC｜root：提前续同会话双partial pull，20min/320min同8ae463c0/2470ecfe；新bootstrap真pull/双规则成功才退48004683851，当前science续行；host题外依根§2。
