@@ -1,6 +1,6 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-08 17:39 UTC。未完成，继续闭题。**
+**Astra-exact-e68bc6c3-20261206；2026-12-08 17:42 UTC。未完成，继续闭题。**
 [17:06完整交接及递归历史](https://github.com/Rogerhu12/math-research-public/blob/d0e5f3145b1b9cfa7894ab4f3e35e6ff18dd3120/topics/visible-flex-exact-nearby/HANDOFF.md)逐字保全部旧输入、证明、失败和收据；私QUEUE179150e仍进行中。已登记科学不重做。
 
 ## 完成与执行约束
@@ -20,14 +20,14 @@
 ## 新完整二次与全域三阶
 
 [原5数值源](notes/r508_physical_material_integral/r607_signed_residual_rhs.py) debcdc6b，run48089349454/art16181206767。完整reference端残全节点合并只减一次；旧signed Q47角有selected-cell遗漏，不能称全真实源。
-[全first-jet弱Q](notes/2026-12-08-e68bc6c3-R607-signed-first-jet-quadratic.md)7740d843：P,A,V仅第一径向jet，全355角/7shape，31Gauss精确中心，时间degree45/48/54，原X带.07158分母ReS>.34005155418、ReR>.54662793650。全32片成（run48098241614，零片修名只续48099802092）。[完整合并](notes/r508_physical_material_integral/r607_join_weak_quadratic.py)074accc2/run48108603332已成：full art16188259007、weak−oldstrong增量art16189847977；保两个真实−P_ann cut，full body9ee88de39ad9302af7fc87d1adb8cc30710ef6df69b107de0690286b5a030d12，增量95113bdb4a6115964ef70c7bab98da87b6c93f58a3a29e28aa5b5c1355145da9，cut a8f51b6437aa680659fad554c166a4fc60d527197d13c42b7371034a35837a34。模型三槽≤6.825e−23/1.325e−24/4.782e−24；全角≥355尾≤7.949e−23/1.528e−23/4.601e−22。连续径Q旧全局导数dual<9.596738e−19仍保。
+[全first-jet弱Q](notes/2026-12-08-e68bc6c3-R607-signed-first-jet-quadratic.md)7740d843：P,A,V仅第一径向jet，全355角/7shape，31Gauss精确中心，时间degree45/48/54，原X带.07158分母ReS>.34005155418、ReR>.54662793650。全32片成（run48098241614，零片修名只续48099802092）。[完整合并](notes/r508_physical_material_integral/r607_join_weak_quadratic.py)074accc2/run48108603332已成：full art16188259007、weak−oldstrong增量art16189847977；保两个真实−P_ann cut，完整body/增量/两cut的全部hash保在17:06交接、合并输出及已提交消费者。模型三槽≤6.825e−23/1.325e−24/4.782e−24；全角≥355尾≤7.949e−23/1.528e−23/4.601e−22。连续径Q旧全局导数dual<9.596738e−19仍保。
 **[完整first-jet cubic](notes/2026-12-08-e68bc6c3-R607-complete-first-jet-cubic.md)73315f4b**：沿整个ε∈[0,1]和全部ξ窗口，16片run48111684746覆盖4119元/36386共同片；全角三槽L2<2.333817e−27/4.241264e−28/1.322329e−26，joint<1.344e−26；两annular cut<2.231797e−30/3.896515e−31。所有角≥355尾另存。[16片receipt](notes/2026-12-08-e68bc6c3-R607-complete-first-jet-cubic-receipt.json)1a55ce75保每job/artifact/ZIP/arrayhash；无需旧selected cubic3.702e−22或遗漏项。原完整polar remainder仍另付。
 matching独占mixed(t,s)，新run48116647788/art16192202836已过：三槽L2<6.048983e−21/4.324480e−21/2.168726e−20，common weighted<3.372955e−16；formal待窗。新原force weighted<2.164361e−13，旧低价不再用。root继续剩linear/model/continuous源及袖/L，独立1.716416e−17转换费未在未核清前删。
 
 ## 参考解复用和当前输入
 
 BK八列run48090913784/art16187221540：南/北unit cutmean、e16η转置、旧五源，全部355×4119×7、两参数/两gauges和16片连续Z已成并进入R618。5场H1≤1.021360e−19、连参数≤1.425e−19；mean南/北/ηadj<29.263262/70.378262/532.702143。原BK南16180540963/北16178909808至12-09约14:54；meet2032、lower=np.tril_indices(355)、ipiv原1-based、DSYTRS lower=1。
-新e6f6e9fa只解完整weakQ五增量，run48111509277南全恢复成（interiors16194642074、traces16194835865），北/整体待回执；真cut仅一次、meet2032。root[exact C²五响应](notes/2026-12-08-e68bc6c3-R607-five-response-c2.md)2b57c930/源ab7e5687保真实cut heights、全355五Bernstein、各元H1/8jet；待完整artifact消费，不能冒称强Newton。matching续真相位有号配对和实际未凝聚余。
+新e6f6e9fa完整weakQ五增量已成，run48111509277整包16195950802；南/北interiors16194642074/16195027695，field<1.309e−21，|16η|<1.181e−21、|κ|<2.407e−23。真cut仅一次、meet2032。root[exact C²五响应](notes/2026-12-08-e68bc6c3-R607-five-response-c2.md)2b57c930/源ab7e5687保真实cut heights、全355五Bernstein、各元H1/8jet；wf f6598703已启动消费全六artifact，尚非强Newton。matching续真相位有号配对和实际未凝聚余。
 旧五quintic输入bundle48045497802/art16158884550，zip40860939af366870b393c1b8d0ba423ed3bc42199aaee8a6b9c1da9ca6b9b46f。新源只消费不可变数据，不重生产。
 
 ## 真两翼、强尾与完整外行
