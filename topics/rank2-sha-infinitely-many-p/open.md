@@ -214,3 +214,20 @@ $1-\epsilon p\log(t^{-\epsilon}Q)$。相对 Frobenius 的模平方代表有 $O(p
 [R1334](results/R1334-the-gaussian-twisted-diagonal-unit-and-its-original-rankin-obstruction.md) 的完整权 $(2,2)$ 类给固定非零单位 $b$，是 $101+10\sqrt{102}$ 的非零代数倍；它在两条修改格上的指定连接像非零。[R1337](results/R1337-the-same-gaussian-rankin-unit-in-the-split-elliptic-unit-tower-and-its-two-exceptional-derivatives.md) 进一步给真正全塔、有限角色的两条 Katz 首导，以及三个全局二阶椭圆单位类组成三维原单位空间的一组基。全部比较都在原类上完成。
 
 这仍留下具体的扭曲问题：有限角色 $\chi_{102}$ 的非零底层或二阶类，必须通过真实全塔与原投影，送到 $\bar\psi_E$ 分支的第一个允许派生类，并控制该类在无穷多个研究素数处非零。该分支的底类因秩至少二已经为零；把有限角色的底类、两个权值的系数或另一个 tame 惯性分量直接等同，均不能作此证明。
+
+
+## I. 同一高斯秩二曲线的原圆分首导出类（R1343、R1344、R1347）
+
+固定 $E=C_{34}$、$B=C_3$、$A:y^2=x^3-102x$，令 $D=\mathbf Q(i,\sqrt[4]{34/3})$。对充分大且在 $D$ 中完全分裂的 $p$，在权一交点保留独立的圆分变量 $t$。两条 CM 分支上真正的 Beilinson–Flach 类在有理圆分 Iwasawa 上同调中满足
+$$
+ Z_+^B=Z_-^E=0,\qquad
+ Z_+^E=k_+U L_B z_E,\qquad Z_-^B=k_-U L_E z_B.
+$$
+这里 $z_C$ 是 $C$ 的原 Kato 类，$L_C$ 是普通圆分 $p$ 进 $L$ 函数，$k_\pm$ 非零，$U$ 保留平滑、坏素 Euler 与普通化因子并在 $t=0$ 可逆。令 $s=\dim H^1_f(\mathbf Q,V_pE)$。有理 CM 主猜想和全局对偶给 $\operatorname{ord}_t z_E\ge s-1$ 及 $\operatorname{ord}_t L_E\ge s$。由于 $s\ge2$，四支的全局底类均为零。其首导出由一个指定的全局类
+$$
+ d_p=(Z_+^E/t)|_{t=0}\in
+ \mathbf Q_p\langle(-2,48),(-16,120)\rangle
+$$
+控制。另两普通分支的首导出，在同一 Ohta 基上分别是 $i d_p$、$-i d_p$。因此若对无穷多个上述 $p$ 有 $d_p\ne0$，则固定 $E$ 的整个通常 $\Sha[p^\infty]$ 在这些素数处有限。[两次权二单位特化](results/R1343-the-two-teichmueller-unit-specializations-on-the-original-gaussian-rankin-families.md)；[整 Ohta 模块](results/R1344-the-integral-ohta-module-and-its-two-weight-one-fibers.md)；[圆分上同调恒等式](results/R1347-the-cyclotomic-beilinson-flach-classes-at-the-gaussian-weight-one-crossing.md)。
+
+至此在秩二权处已识别原类及其足够阶数。尚需控制的是 $d_p$ 在无穷个不同 $p$ 处的非零。两个权二 Teichmüller 单位和有限 Artin 特征中的三条独立全局单位均已有非零证明，它们在相应权的非零尚未限制此权一首导出。立方曲线方面，新固定秩零、一、二包有完整的两个五进环面投影；第一壳的 Frobenius 迹则把原 $F_p$ 的消失阶识别为其完整原函数可继续积分的次数。两项都保留指定原系数的跨素数问题。[固定立方包](results/R1345-a-rank-zero-one-two-cubic-cycle-and-both-complete-five-adic-toric-projectors.md)；[积分阶](results/R1346-the-first-shell-frobenius-trace-and-the-exact-primitive-order-of-the-original-heegner-quotient.md)。
