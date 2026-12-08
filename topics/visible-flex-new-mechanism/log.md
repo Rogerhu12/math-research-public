@@ -401,3 +401,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 48163818418/J147823169665 已返；[实物与完整小回执](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)。130300点rκ从2.784076降至1.516916，完整Gram从.362738降至.253761；独立393217点1.516305/.253926，仍未过几何。core采样焦.994458、Gram2.08e−11。末物816d4b81fd09a1ed7d4996b52bf10f7c5c3e0cde86aff1d9b2636fc83e6dba82，art16218977283，八新步/全失败足均保留；现续该物并增加连接带方向、释放比较g，不重放旧初始化。#60 App限流21:23:46→根21:35:58独探恢复；真实双pull于21:23:43继续成功、README三pin不变。
 
 续816d4b81的唯一新空间入口已提交：精确三次二尺度32→64保持同一实际父物，增加连接带全部XYZ方向，父工作点及独立坏足不丢；不重放原初拟合/GC/八步/十六层。详见同一真连接笔记。
+
+- 2026-12-08 21:48 UTC，D / [A支四个较短物理步](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)，48156593260在147时×4245点选择1/16，焦/球.99899312/.99770041、两签.33497319/.40553760；原网共同张量上界.47071236→.47003886。B支[完整正常密度方向](results/R940-the-entire-first-density-response-of-a-marked-conformal-torus-is-one-complex-periodic-inverse-on-normal-velocities.md)48160683025在28905个实际法向自由度上解两个线性系统；受约束方向的全场反伴随误<1.60e−14，实际非线性返回48168188393另核。两项仍欠同一完整物上的全时共同g。
