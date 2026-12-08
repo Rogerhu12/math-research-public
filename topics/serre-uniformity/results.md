@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2119-exact-two-power-division-of-the-genuine-neighbors-and-isolated-primes**（已证明）：[完整证明](results/R2119-exact-two-power-division-of-the-genuine-neighbors-and-isolated-primes.md)。真实R的四半点精确对应原E[3]四条线，Lemos禁Q半；沿全部真cyclic邻点半差由generic S3 centralizer统一。无符号CM endomorphism和严格η复合构造同Q靶Z_S且2^{|S|}Z_S=Y_S；其κ2(Z_S)=b_S Φκ2(R)，b_S=∏(a_p−p−1)/2。任全p≡5(12)实际子集，Y_S对全部J（含cube、整J、单个/最大异常素）无限阶且free index恰v2=|S|：非cube无2挠；cube在p好/二扭好SS使κR局部零，而理2挠半点需sqrt3且(3/p)=−1，排tors来源。原R同样free mod2非零，无额外height/第二prime门槛。
+
 - **R2119-uniform-independence-in-every-repeated-joint-character**（已证明）：[完整证明](results/R2119-uniform-independence-in-every-repeated-joint-character.md)。非整原J无需cube：任两个不同实际子集（可空/嵌套/重叠、支持数无界）在同joint(D,ε)下若dependent，则遗漏更大实际R与h(J)绝对有界。n1=ca,n2=cb时P=cabR消共同c，同ε使b−a≥6；Plancherel+Norm给每Gauss负log≤.3p logp，全损≤.6RZ，深度增≥RZ，primitive点degree≤6付系数高度。若一个attained joint靶rank≤1，全joint map必须injective，character域度≥2^{|T′|−1}。原纯三次classodd/3非cube及δD∈C_L付此rank条件，含任意长even原ramification cycle，无额外支持或K猜测。
 
 - **R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle**（已证明）：[完整证明](results/R2119-two-independent-sums-in-one-character-and-the-original-ramification-triangle.md)。J为非整有理cube时，同一实际D下任两不同composite orders在固定T/大height线性独立，包含不同ε：同Q twist primitive点到B0度≤2给uniform正height，Φ_n给系数仅poly(height)，每真pole的精确Gauss深度与复固定period格强制指数系数。消费者δ=±p1p2p3、三p_i≡11(24)且另有更大实际R：无向回路排后仅directed3-cycle，D1=D2D3、对应twist rank≤1，gY/6>250RlogR同时支付有限/复损失，故R与h(J)绝对有界，无预设prime大小。

@@ -49,3 +49,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 非整原J无需cube：任两个不同实际子集（可空/嵌套/重叠、支持数无界）在同joint(D,ε)下若dependent，则遗漏更大实际R与h(J)绝对有界。n1=ca,n2=cb时P=cabR消共同c，同ε使b−a≥6；Plancherel+Norm给每Gauss负log≤.3p logp，全损≤.6RZ，深度增≥RZ，primitive点degree≤6付系数高度。若一个attained joint靶rank≤1，全joint map必须injective，character域度≥2^{|T′|−1}。原纯三次classodd/3非cube及δD∈C_L付此rank条件，含任意长even原ramification cycle，无额外支持或K猜测。
 核验：b539654e/efc36822全文13661 root/kummer独审；每个embedding的Parseval/AMGM常数、nested a=1误差与period、六次同根、同joint映射kernel、even cycle两真实子集均核。
 实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-exact-two-power-division-of-the-genuine-neighbors-and-isolated-primes.md完整证明及五表同步。
+真实R的四半点精确对应原E[3]四条线，Lemos禁Q半；沿全部真cyclic邻点半差由generic S3 centralizer统一。无符号CM endomorphism和严格η复合构造同Q靶Z_S且2^{|S|}Z_S=Y_S；其κ2(Z_S)=b_S Φκ2(R)，b_S=∏(a_p−p−1)/2。任全p≡5(12)实际子集，Y_S对全部J（含cube、整J、单个/最大异常素）无限阶且free index恰v2=|S|：非cube无2挠；cube在p好/二扭好SS使κR局部零，而理2挠半点需sqrt3且(3/p)=−1，排tors来源。原R同样free mod2非零，无额外height/第二prime门槛。
+核验：75b01591/47d79eb7全23903 root/height审，20403前缀逐字未变；root Z[z,A,B]实际稀疏poly验证两identity和倍点；Lemos1.1 primary、R294/R21完整输入已读；sign reversal/η常数/lifted unsigned及cube局部tors排除均核。
+实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
