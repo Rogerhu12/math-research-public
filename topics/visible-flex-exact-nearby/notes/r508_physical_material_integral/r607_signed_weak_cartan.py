@@ -119,7 +119,7 @@ def basis(x,h):
     return val,der
 
 def main(root,part,parts,out):
-    if parts!=8 or not 0<=part<parts:raise ValueError("eight original partitions required")
+    if parts not in (8,16,32) or not 0<=part<parts:raise ValueError("invalid independent partition")
     degree=[v.d for v in second([Degree(3)]*12,[Degree(3)]*9)]
     if degree!=[45,48,54]:raise ArithmeticError(("unexpected time polynomial degree",degree))
     nquad=31
