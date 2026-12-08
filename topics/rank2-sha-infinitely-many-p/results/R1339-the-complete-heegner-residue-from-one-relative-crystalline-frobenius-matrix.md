@@ -30,7 +30,7 @@ Relative proper crystalline cohomology is the evaluation of the elliptic de Rham
 
 The induced map on $H^1(\mathcal O)$ is dual to relative Cartier on $\omega$. The latter coefficient in the physical frame is
 $$
- H_p(t)=[x^{p-1}](../notes/x^3+tx+1)^{(p-1)/2},\qquad
+ H_p(t)=[x^{p-1}](x^3+tx+1)^{(p-1)/2},\qquad
                      F_{22}\equiv H_p(t)\pmod p.                         \tag{2}
 $$
 For the coefficient, write $\omega=(2y)^{-p}(2^{p-1})(x^3+tx+1)^{(p-1)/2}dx$ in characteristic $p$. Its degree is strictly below $2p-1$, so only the exponent $p-1$ survives relative Cartier. The unit $2^{p-1}$ reduces to $1$; equivalently in absolute Cartier notation the multiplier is $H_p^{1/p}$ on a perfect coefficient field. Serre duality with the constant cup basis gives exactly (2) with no extra factor. Consequently $N=F_{21}/p$ and $D_\Phi=F_{22}$ are integral on the good affine base. At a supersingular root of $H_p$ the reduction of $N$ is nonzero: the determinant of the matrix with first column divided by $p$ is one. Thus all these roots appear as actual simple geometric poles of the reduction of the ratio in (1). This statement does not identify the two-digit global lifts of these roots with the earlier truncated Picard–Fuchs roots.

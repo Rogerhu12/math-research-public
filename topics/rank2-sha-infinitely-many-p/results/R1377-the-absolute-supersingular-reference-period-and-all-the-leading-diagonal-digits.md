@@ -44,11 +44,11 @@ In particular the last exponent is \(m\). The old algebraic function \(F_C(t)\) 
 We control all degrees of \(A\) and \(B/t\). Put \(h=-4/(27d^2)\) and use the rising factorial \((a)_j\). The Picard–Fuchs recurrence gives
 \[
  A_{3j}=h^j\frac{(1/12)_j(7/12)_j}{(2/3)_j\,j!},\qquad
- [t^{3j}](../notes/B/t)=h^j\frac{(5/12)_j(11/12)_j}{(4/3)_j\,j!}.
+ [t^{3j}](B/t)=h^j\frac{(5/12)_j(11/12)_j}{(4/3)_j\,j!}.
 \]
 All other degrees vanish. For clarity, in the product indexed by \(i=1,\ldots,j\), the two numerator slots up to \(p\)-units are \(12i-11,12i-5\) for \(A\), and \(12i-7,12i-1\) for \(B/t\). The denominator slots are \(i,3i-1\) and \(i,3i+1\), respectively. At any modulus \(P=p^b\), \(b\ge1\), each of these linear forms contributes one divisibility per complete block of \(P\) indices. The contributions to valuation from all complete blocks therefore cancel at this modulus. On the terminal block of length less than \(P\), the slot \(i\) contributes no divisibility. At most its other denominator slot contributes once. Hence the net loss at each modulus is at most one, regardless of the number of complete blocks. If \(P>3j+1\) there is no positive denominator multiple at all. For degree \(l=3j\) this proves
 \[
- v_p([t^l]A),\ v_p([t^l](../notes/B/t))\ \ge -\lfloor\log_p(l+1)\rfloor .
+ v_p([t^l]A),\ v_p([t^l](B/t))\ \ge -\lfloor\log_p(l+1)\rfloor .
 \]
 For \(l>p+1\) the right side is strictly greater than \(-l/(p+1)\). If the logarithm has integer part \(e\ge2\), use \(p^e-1>e(p+1)\); the case \(e=1\) is immediate.
 

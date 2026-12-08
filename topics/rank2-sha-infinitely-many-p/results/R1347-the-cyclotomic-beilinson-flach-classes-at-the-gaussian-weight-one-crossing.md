@@ -27,7 +27,7 @@ $$
  Z_-^E&=0, & Z_-^B&=k_{-,p}\,U_p(t)L_E(t)z_B.
  \end{aligned} \tag{1}
 $$
-In the convention $[\ell](../notes/\vartheta)=\vartheta(\ell)$, the explicit scalar in this formula is
+In the convention $[\ell](\vartheta)=\vartheta(\ell)$, the explicit scalar in this formula is
 $$
  U_p(t)=\frac{25-5[5]^2}{(1-\alpha^{-2})(1-p\alpha^{-2})}
  P_{E,3}([3]^{-1}/3) P_{B,17}([17]^{-1}/17),

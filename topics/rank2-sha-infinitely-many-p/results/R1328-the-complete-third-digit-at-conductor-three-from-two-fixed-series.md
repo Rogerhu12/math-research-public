@@ -63,7 +63,7 @@ $$
 $$
 The reciprocal-jet calculation proves $V=V_*+pW$ with an integral polynomial $W$ of degree $<d$. Its coefficients are not individually set to zero. Below $d-1$ the equality $V_*=T^{-1}$ holds in characteristic zero. By (4) all terms at least quadratic in $pW$ can be discarded in $p^2[Y^{2d}]TV^3\mathcal D L$ modulo $p^3$. The single linear term, after removal of its powers of $p$, satisfies
 $$
- [Y^{2d}](../notes/pT)V_*^2 W\,\mathcal D L
+ [Y^{2d}](pT)V_*^2 W\,\mathcal D L
                  \equiv U_0^{-1}[Y^d]W\mathcal D L\pmod p.              \tag{7}
 $$
 Indeed only degrees through $2d-3$ of $pT$ and $d-3$ of $T^2V_*^2$ can enter.

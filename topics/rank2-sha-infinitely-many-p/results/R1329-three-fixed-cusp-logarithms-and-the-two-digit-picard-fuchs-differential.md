@@ -22,7 +22,7 @@ We give the complete logarithmic and rational pieces of the range of (1) enterin
 
 For the odd integers $n=p,7p$, set
 $$
- H_n=[x^{n-1}](../notes/x^3+tx+1)^{(n-1)/2},\qquad
+ H_n=[x^{n-1}](x^3+tx+1)^{(n-1)/2},\qquad
  d_n=n-1-3\lceil(n-1)/4\rceil .
 $$
 The degree of $H_n$ in characteristic zero is $d_n$. Indeed if its $t^j$ term has multiplicities $i,j,k$, necessarily $3i+j=n-1$ and $i+j+k=(n-1)/2$. To maximize $j$ one takes the least admissible $i=\lceil(n-1)/4\rceil$. All its exponents are $n-1\bmod3$. For $p$ the nonzero characteristic-zero multinomial coefficients of $H_p$ are units modulo $p$. In particular $h=[t^{j_0}]H_p$ is a unit. For $n=p$ and $7p$, $d_n=(n-1)/4$ when $n=1\bmod4$ and $d_n=(n-7)/4$ when $n=3\bmod4$.

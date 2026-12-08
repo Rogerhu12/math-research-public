@@ -80,7 +80,7 @@ This follows from its divisor and the reduced theta formula; equivalently see Co
 Let \(n=p^h\to0\) in \(\mathbf Z_p\). On \(\mathbf Z_p^\times\), \(u^{p^h}\to\omega(u)\) uniformly. In the same limit \(f^{p^h}\to[f\bmod P]\), and \(5^{p^h}\to[5]\). Thus by boundedness and (7),
 \[
            \int\omega\,d\mu
-               =4[f\bmod P](../notes/25-[5])H_P(0).                         \tag{8}
+               =4[f\bmod P](25-[5])H_P(0).                         \tag{8}
 \]
 All indicated multipliers in (6) and (8) are units for sufficiently large \(p\). Equations (6)–(8) prove (1) in the actual local integral lattice, without evaluating the rational completed comparison of two Beilinson–Flach branches off its center.
 

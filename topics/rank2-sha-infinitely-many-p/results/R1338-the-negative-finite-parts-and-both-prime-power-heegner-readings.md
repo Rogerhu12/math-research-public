@@ -41,7 +41,7 @@ For $k=p^h>r$ let
 $$
     Q_i(k,r)=\frac{[Z^{k-r}]J_i(z(Z))}{\lambda^k\binom{dk}k}.
 $$
-Here $z(Z)$ is the formal inverse at zero. The coefficient identity $[Z^k](../notes/Z^rJ_i)=k[Z^k]D_{i,r}$ and the [single-pole coefficient lemma](../notes/2026-12-08-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md) give
+Here $z(Z)$ is the formal inverse at zero. The coefficient identity $[Z^k](Z^rJ_i)=k[Z^k]D_{i,r}$ and the [single-pole coefficient lemma](../notes/2026-12-08-the-moving-upper-band-and-all-fixed-offset-limits-of-the-six-heegner-moments.md) give
 $$
                   \lim_{h\to\infty} Q_i(k,r)/k=M_i(r).             \tag{5}
 $$
@@ -61,7 +61,7 @@ $$
 
 We prove (3) from the original coefficient kernel. On a fixed radius $R>1$ slightly decreased as in the first-shell calculation, $V^t=\exp(t\log V)$ for $t\in\mathbf Z_p$. For $n\ge1$ put
 $$
- B_n(t)=\lambda^{-n}[z^{n-1}](../notes/J_i'(z)V(z)^{dt}),\qquad
+ B_n(t)=\lambda^{-n}[z^{n-1}](J_i'(z)V(z)^{dt}),\qquad
  c_n(t)=\frac{\prod_{s=1}^{n-1}(t-s)}{\prod_{s=1}^{n}(pt+s)} .
 $$
 Uniformly in $t\in\mathbf Z_p$, $B_n(t)$, its first two derivatives and its Taylor error divided by $|t-t_0|_p^2$ after linear truncation are bounded in norm by $C R^{-n}$. This follows by the exponential series in the Tate algebra, shrinking $R$ to ensure $\|\log V\|_R<p^{-1/(p-1)}$. At every positive integer $m$ the *finite* Lagrange formula is $S_i(m)=\sum_{n=1}^m B_n(m)c_n(m)$.

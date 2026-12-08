@@ -133,7 +133,7 @@ with the smaller second bound always valid in the split case. In the inert case 
 Set $B^\circ_{j,p}=\sum_i a_iB^\circ_{ij,p}$. Equations (1), (8), (9) and the two-term filter give a single bounded polynomial with a specified top coefficient:
 $$
  \deg(2u^hB^\circ_{1,p}-B^\circ_{2,p})\le2h-1,\qquad
- I_p\equiv-[u^{2h-1}](../notes/2u^hB^\circ_{1,p}-B^\circ_{2,p})\pmod{p^2}.     \tag{11}
+ I_p\equiv-[u^{2h-1}](2u^hB^\circ_{1,p}-B^\circ_{2,p})\pmod{p^2}.     \tag{11}
 $$
 Only the last fixed-line map $\vartheta_p$ has degree varying with $p$. The old maps, target curve, translations, rational functions $r_i,s_i$, and the first traces in (9) all use fixed algebraic data. This improves (7) by removing the $p$-dependent isogeny kernel from its inputs. The input $S_p^\circ$ and the indicated $p$-th powers still vary with the prime. Establishing that the top coefficient in (11) survives modulo $p^2$ infinitely often is a further arithmetic question.
 
