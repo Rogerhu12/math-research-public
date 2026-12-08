@@ -45,3 +45,5 @@
 - [R1414 — 旧整度量极端的一阶积分区间证](results/R1414-a-polar-first-derivative-certificate-for-the-old-fixed-metric.md)：实际三档有限冷字末四节点的独立参数盒给K<−32；同一R1410宏腰的严格直径下界迫CD0>11.4248，排除旧固定g/腰的厚度。新g与不同腰不在排除范围。
 
 - [R1415 — 全边界高度返回与正帽曲率圆盘](results/R1415-full-rim-height-return-and-the-positive-cap-curvature-disk.md)：同g实片在正角速/正法曲率下由完整平方半径与高度恢复单姿C²焊；绕数给高度常数的条件唯一性，完整u_q给主曲率上界的精确圆盘。有限模与高度C0误差不足，整体闭体仍欠。
+
+- [R1416 — 自由径向度量的整正帽Gauss域构造](results/R1416-a-whole-positive-cap-in-gauss-coordinates-with-a-free-radial-metric.md)：全rim的Gauss度数确定整个法向盘及完整支撑二jet；支撑函数/距离函数联立方程排cut并由Jacobi给整径g，允许圆极平台。条件归约完整，实际全域解、嵌入及厚度仍欠。
