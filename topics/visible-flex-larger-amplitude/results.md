@@ -12,6 +12,7 @@
 | [R1450](results/R1450-thick-marked-spheres-and-the-fixed-phase-meridian-obstruction.md) | 两个独立冻结母体的整身直径、reach、标记、材料幅度及正像位移；同一固定相位电影的两条真实子午线严格要求误差>665ppm。 |
 | [R1451](results/R1451-an-embedded-common-metric-outlet-around-the-marked-north-square.md) | 全北方块的真实嵌入、共同C²图册与全圈负K出口，C<146/25；未付闭体。 |
 | [R1452](results/R1452-two-active-polar-disks-on-one-thick-marked-sphere-family.md) | 同一双活动帽闭族D<1.699、reach≥.170、材料>.3432、像变；共同g覆盖两帽及变号领，连接环仍欠。 |
+| [R1453](results/R1453-an-isolated-curvature-level-detects-image-motion.md) | 任意闭嵌入曲面上，孤立固定K层中的材料点若|H|连续非恒，必有正像差；真活动R1421极盘直接满足。 |
 
 R1449必须改变实际外肩或登记输入才能另论；R1450的好几何不能支付新拟合。R1438–1448的半径弦、开片、变号肩和层中和仅有各自正文所列范围。
 
