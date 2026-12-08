@@ -1,0 +1,23 @@
+{
+  "schema": "q151-free265-preserved-material-and-live-decision-v1",
+  "entry": [
+    "scripts/contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py",
+    "f67dec31c038f94defe409b7a33d80f34750028a2c8d16a81b2686c80864de39"
+  ],
+  "epoch_worker": [
+    "scripts/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.py",
+    "700c8a46809a13a58d958be35681ee9bac552c6733607d4699ba9278d83e3b84"
+  ],
+  "epoch_request": [
+    "parameters/contact_H080_soft_free265_use_the_five_registered_proposals_at_the_current_projected_gradient_4f20805d.json",
+    "f916da282834139a752e883caf5e4fe1df3f08cd7d7ed2fa2d7d8687a318effb"
+  ],
+  "prior_receipt": [
+    "results/runs/48143960122/extension-1-read-H080-soft-free265-current-field-and-the-continued-shared-trials-after-497/output/actual_H080_free265_donor_proposals_field_and_material_progress.json",
+    "66f130bef9affcae4c4236f71ac20cdea6a706d2628c77b7df41267d8c960e25"
+  ],
+  "continued": [
+    "results/runs/48143960122/extension-1-read-H080-soft-free265-current-field-and-the-continued-shared-trials-after-497/output/restore_H080_free265_donor_proposals_and_current_material_sources.json",
+    "f88abf5290c731d0b5fd35b18ad7188623196ecdc68a48e2472ad4a0222666ba"
+  ]
+}

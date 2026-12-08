@@ -255,3 +255,15 @@ R10真实公/私pull19:17:22.490777/19:17:30.235785 UTC，三README未变，fixe
 与480原manifest逐项比，15个共同输出（14个peak_field）bytes/SHA相同，含当前bank、两接受决定、原current数组与新组3648/4436累计材料工作。8个运行/恢复记录改变；旧fine_trials.jsonl诊断未列新manifest，原恢复库存只选.json/.npz，该诊断从未登记为copied工作，不能据此改写当前场或猜ZIP缺席。当前r1.7523111633041848与5候选余788块沿497已收原数，未新增平衡/源/面结果。本批仅派原9acb0ede…pure，plan1708 B/036a2f56…、job489 B/348a4440…绑定真实497来源及全ZIP，核原库存和当前/旧组，不重算材料。后继先定位实际identity字段，再保同坐标与积分owner续余块，不盲重派已知失败入口。 [原止点、清单差与读回绑定](results/source_receipts/H080_soft_free265_original_identity_stop_and_preserved_material_work_502_4f20805d.json)。
 
 501已推f2393f92…，B199415312，run48142297821的H2/H6 jobs147747060878/147747060841于19:27:54启动。19:28:04统一观察490/491/494三run的五条物理仍在Step7，下一20:13窗口。V8 store重置后从实际501 checkpoint与固定Git恢复原小文件，未发生不明外部写入或数值丢失。REPORT和全部既有数值、门槛保持。
+
+## 503：265原3648块与真实决策梯度分别恢复
+
+502原pure真实run48143960122/job147752877392，Step7 19:50:27→19:50:31 success，12 success。fixed d092a477… actual23162 B/66f130be…、restore1215 B/f88abf52…及两group页7508 B/1241cb8a…、5228 B/34122c58…已根完整核。两页与496原SHA完全相同，14件工作无缺失/倒退，inventory8b1d77cf…。当前x e25802f7…/d9a40e0ce…、余力1.7523111633041848未驻；五候选3648/4436、余788，无终态或新独立源/面。原bank的g785996dd…确来自首组已接受candidate3及当前x/d，根按真实决定逐项核对。
+
+新physical14444 B/f67dec31…和pure7785 B/48398793…分开提议来源与现场决策梯度。重建时先记十字段完整saved/live；除g外必须全同，原5个x/d逐raw相同，原规则、算子、W、schedule与旧payload均不改，才沿原owner解包并续积旧3648块。现场总g另存有源NPZ，原下降条件/Armijo用真实base梯度；后代仍用其实际受理父候选g，旧决定逐字段相同才保留。497未记录失败子字段，不能先称只有g差；任何其它差仍止并记录。原2e-5/2%门不动。
+
+447核动态w.Epoch、Book.packed单gradient接口、旧/后代决定和原库存覆盖，无具体阻断；根全文核两源、真实502绑定和原受理g来源。未编译或运行新入口。计划1309 B/7c6aff61…、job554 B/e22bfcf0…绑定真实502 current/restore，futurepure1204 B/84024d90…仍留未来执行和归档为空。 [实际来源与续算](results/source_receipts/H080_free265_preserved_3648_tiles_and_live_decision_continuation_503_4f20805d.json)。
+
+native表19074 B/45382326…追加第八worker，删除末行逐字恢复原7行；新行除worker外同原265。helper8360 B/3d928991…只替唯一REQUEST SHA，两hook不动。只派265实际续算，501H2/H6和490/491/494/498物理保持。501的H2/H6 Step7实起19:40:25/19:41:11，19:45:18均进行；65719:52:24仍原Step7。
+
+R11实际公/私pull20:01:00.036300/20:01:06.559643 UTC，三README未变，fixed905c40bb…rules1548 B/0aa074f0…。下轮20:40原job147769651394，公期限21:01:00.036。19:37:23终端仍不可用，20:07:23再试。REPORT数值和全部已受结果保持。

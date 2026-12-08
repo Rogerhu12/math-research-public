@@ -1,15 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 502,
+  "batch": 503,
   "jobs": [
     {
-      "name": "read-H080-soft-free265-current-field-and-the-continued-shared-trials-after-497",
-      "script": "read_H080_free265_authenticated_donor_proposals_and_current_material_field_4f20805d.py",
+      "name": "H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient",
+      "script": "contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_soft_free265_after_continuing_the_3648_of_4436_material_tiles_4f20805d.json",
+        "{task}/parameters/contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.json",
         "--plan-sha256",
-        "036a2f56472d534fb713442130c5ffb351501c1893e47cb82d650393f02471e6",
+        "7c6aff61fa0f33e8e826d11fc8dcc046cc6c42ab421e48a33d70bb8fb491e853",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",

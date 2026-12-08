@@ -287,3 +287,11 @@ H2 498新pure已实际核21项读取范围，只有旧六步state/gradient两件
 ## 502：读回真正的497候选恢复失败档
 
 `read_H080_soft_free265_after_continuing_the_3648_of_4436_material_tiles_4f20805d_job.json`使用未改9acb0ede…reader。计划明确真实497 source b586cc8a…、job147710868435、ZIP16202351270/562938 B/cd99ec29…和原manifest72c6d90b…，solver_step=failure；不是重跑原物理入口。原pure继续核候选NPZ、原0/3决定、当前x/d、提议/材料owner及累计工作。manifest的14项peak_field不变只能作为接收前来源证据，不代替pure或收敛检查。新的readback只有真实发布后才能用于下一physical。旧fine_trials.jsonl不在原.json/.npz恢复库存内；它的清单差不改变任何已接受场或试点。
+
+## 503：保留原材料所有者，独立记录现场Armijo来源
+
+`contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d_job.json`调用真实新f67dec31…外层。内层仍原f916da28…epoch，prior_receipt/continued分别绑定502原actual66f130be…与restoref88abf52…；恢复原全ZIP、14成员、bank及3648块。original proposal owner沿原已接受candidate3的总g，真实现场g另记，不更换已积数据的身份。五个实际坐标、rule/source/operator/W/schedule/payload必须一致；恢复观察和单gradient NPZ都由原.json/.npz库存覆盖。原Armijo只依据真实base梯度和实际材料能量，未改判据。
+
+后继`read_H080_free265_preserved_shared_tiles_and_live_Armijo_source_4f20805d_template.json`须待实际run/job/ZIP后填。原reader按physical_entry动态构造新Epoch；新pure仅显式核完整saved/live记录并映射根decision的实际梯度，后代仍核真实父trial_gradient。旧决定不重写，原bank/当前场/材料工作/source/face比较继续。未来执行字段此批均null，不伪装旧producer。
+
+native第八行只注册新worker对应原15723762624.zip，原路径original_material_frame/replay_3011/parent_inputs/original/15723762624.zip及真实备份源保持；helper只联动表SHA，不改变两个原input hook。

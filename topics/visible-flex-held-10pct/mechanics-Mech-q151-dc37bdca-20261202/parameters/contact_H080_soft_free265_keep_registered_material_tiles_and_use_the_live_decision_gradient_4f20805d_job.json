@@ -1,0 +1,16 @@
+{
+  "name": "H080-soft-free265-finish-the-3648-tile-group-with-the-live-decision-gradient",
+  "script": "contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_free265_keep_registered_material_tiles_and_use_the_live_decision_gradient_4f20805d.json",
+    "--plan-sha256",
+    "7c6aff61fa0f33e8e826d11fc8dcc046cc6c42ab421e48a33d70bb8fb491e853",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
