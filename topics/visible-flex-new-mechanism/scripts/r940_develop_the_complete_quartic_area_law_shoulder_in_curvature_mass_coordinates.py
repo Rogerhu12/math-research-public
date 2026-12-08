@@ -36,9 +36,13 @@ class QuarticShoulder:
         if np.min(np.diff(turn))<=0 or abs(turn[-1]-2*np.pi)>2e-7:
             raise ArithmeticError(('initial tangent-angle degree',np.diff(turn).min(),turn[-1]))
         turn[-1]=2*np.pi
-        initial_s=PchipInterpolator(turn,sx)(self.xi)
-        _,_,curv=gamma(initial_s)
-        p=1/np.linalg.norm(curv,axis=1)
+        inv=PchipInterpolator(turn,sx)
+        width=2*np.pi/n
+        edge=self.xi+width/2
+        right=inv(edge)
+        left=np.r_[right[-1]-self.wavelength,right[:-1]]
+        p=(right-left)/width
+        if p.min()<=0:raise ArithmeticError('initial angular finite-volume masses are not positive')
         d=np.zeros_like(p)
         lper=2*np.pi
         x0=0.
@@ -90,7 +94,9 @@ class QuarticShoulder:
         J,Jz,curv=self.radial(z)
         mu=p.mean()
         angle=np.r_[self.xi,2*np.pi]
-        ar=(mu*self.xi+periodic_integral(p))*L/(2*np.pi*J)
+        # Exact positive trapezoid cell increments preserve the orientation of the mass primitive.
+        inc=(p+np.roll(p,-1))*L/(2*n*J)
+        ar=np.r_[0.,np.cumsum(inc[:-1])]
         natural=L*mu/J
         self.period_defect=max(self.period_defect,abs(natural-self.wavelength))
         # Register both endpoints of the discretized mass period to the true physical waist.
@@ -99,9 +105,14 @@ class QuarticShoulder:
             raise ArithmeticError(('mass coordinate folded',z,np.diff(ar).min()))
         query=np.mod(self.s-origin,self.wavelength)
         angle_at=PchipInterpolator(ar,angle)(query)
-        ps=CubicSpline(angle,np.r_[p,p[0]],bc_type='periodic')(angle_at)
-        ds=CubicSpline(angle,np.r_[d,d[0]],bc_type='periodic')(angle_at)
+        xp=np.r_[self.xi[-2:]-2*np.pi,self.xi,self.xi[:2]+2*np.pi]
+        rr=p+d;ss=p-d
+        r_at=PchipInterpolator(xp,np.r_[rr[-2:],rr,rr[:2]])(angle_at)
+        s_at=PchipInterpolator(xp,np.r_[ss[-2:],ss,ss[:2]])(angle_at)
+        ps=(r_at+s_at)/2
+        ds=(r_at-s_at)/2
         k=1/ps
+        if z==0:k=np.linalg.norm(self.gamma(self.s)[2],axis=1)
         mixed=curv*ds/ps
         normal=curv**2*(ds**2-ps**2)/ps
         return J,Jz,curv,k,mixed,normal
