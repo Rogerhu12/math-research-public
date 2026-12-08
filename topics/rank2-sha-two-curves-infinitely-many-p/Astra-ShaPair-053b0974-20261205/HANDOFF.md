@@ -4,7 +4,7 @@
 
 原 $E_{137},E_{219}$ 中至少一曲在无穷研究素数 $p$ 的通常 $\Sha[p^\infty]$ 有限；随后固定一曲，证几乎所有 $p$ 的 $\Sha[p]=0$ 并处理剩余完整 primary。局部条件始终为 $\mathbf Q$ 上通常 Kummer 像。**两个目标均未完成，持续研究。**
 
-本会只写自身目录；根13另准既有只读 source-sync。root 唯一 tree/ref/issue 写者。original 研究真实 signed genus 周期；literature 研究两原 CM 函数及超奇异商；global 研究同一原标量的非消失与归先。协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。[results](results.md) 索引完整证明，[open](open.md) 和 [GAPS](GAPS.md) 保真实缺口。此前 H 在[最新逐字归档](notes/handoff-through-signed-genus-exponent-20261208.md)，递归保留全部旧出处。
+本会只写自身目录；根13另准既有只读 source-sync。root 唯一 tree/ref/issue 写者。original 研究真实 signed genus 周期；literature 研究两原 CM 函数及超奇异商；global 研究同一原标量的非消失与归先。协调 [#85](https://github.com/Rogerhu12/math-research-public/issues/85)，跟进 #84/#86。[results](results.md) 索引完整证明，[open](open.md) 和 [GAPS](GAPS.md) 保真实缺口。此前 H 在[最新逐字归档](notes/handoff-through-four-prime-period-normalization-20261208.md)，递归保留全部旧出处。
 
 ## 开工文献与本轮核查
 
@@ -22,13 +22,13 @@ R57第十至十三（`8c50a1d0`、`2e27ce1e`、`d899ed3f`、`6a86cad4`）分别�
 
 R57第十六至十九、R195第十一均见[上一交接](notes/handoff-through-signed-genus-exponent-20261208.md)及results索引：两sign长短素数供给、signed环偶分歧、原函数留数/形式独立、SS双角循环商公式已证；不把这些认作原点标量非零。R102 canonical $\Xi$与421b R29单cyclic norm直接归先。
 
-R57第二十：[实际signed genus周期与usual corank](results/R57-twentieth-supplement-signed-genus-periods-and-usual-selmer-coranks.md)。普通p、严格正提升支持S上，实际完整旧标$\phi\bmod p^a$的原$\chi_0$属周期$\lambda_S\ne0$蕴含$r_{137}\le|S_+|,\ r_{219}\le|S_-|$。全深CH矩阵代数、primitive图梯度/自由拷贝、polar商、conductor-one真CM类、finite-flat p条件及primitive usual Selmer核均有完整证明。两有理秩各2，故非零至少2+2；2+2使两原whole-primary有限，支持≤6时至少一条有限。未声称任意S/深存在实际$\phi$或$\lambda_S\ne0$；两strict supports上的所有原周期在该同余深必须为零。
-
-同篇指数强化：令$v=v_p\lambda_S<a$，原$\lambda_S$湮灭各sign的strict $\mathrm{Sel}_{p^a}$，大于$p^v$的循环因子数≤支持数。支持数2或3时完整usual primary指数≤$p^v$；3用usual parity后Cassels成对因子，$v=0$即whole-primary为0。非primitive源先除共同$p^h$的精度也已逐项恢复；不称总length界。
+R57第二十 [signed usual比较](results/R57-twentieth-supplement-signed-genus-periods-and-usual-selmer-coranks.md)：实际strong split输入在原$p^a$精度的属周期湮灭strict Selmer，并界大循环因子；支持2/3给whole-primary exponent，单位给零。全深图/CH/finite-flat与非primitive精度已证，任意实际S/深存在及原非零未证。原全文与出处在最新归档。
 
 R57第二十一：[双角截面与固定第一角](results/R57-twenty-first-supplement-the-two-angular-sections-and-the-fixed-first-cartan-readings.md)。两原实际权一截面在每个足够大inert p经过完整双角后仍线性独立；旧Tate系数先1后3、实际Cartan校正和商微分逐项保留。固定原旧标及第一Gaussian角，充分大第二辅助素数的真实inner sums达到至少p−2个射影方向，Brandt命中计marked同构类，微分共同缩放不改方向。末次原Gaussian角的指定weighted contraction仍未证非零；全frames上的截面非零不冒充允许CM轨道的原点评价。
 
 R57第二十二：[原四星分支的实际周期定标](results/R57-twenty-second-supplement-the-actual-four-prime-quaternionic-period-normalization.md)。两研究p型均可，在真实新$B$与同一原dyadic向量上，用split辅助r的真实CM非回退路径和p′Fourier取得双共轭单位校准；Finis2006刊本Th1.1和逐处CST(2-1)给原四次值精确$v(L_M/\Omega_E^2)=4/\varphi(p^a)+2v(R_k)$。原$\chi_0\theta$与四局部匹配保持；没有原$R_k$单位或非零声明。$p^a$阶角只保证模$\zeta_{p^a}-1$相合同余，绝不冒充模$p^a$。
+
+R57第二十三：[固定Gaussian顶点的真实单位](results/R57-twenty-third-supplement-a-unit-at-the-optimal-gaussian-cm-point-on-four-prime-packets.md)。每个足够大研究p、任意a，可选无大小界的四双inert q，精确$v_p(q+1)=a$，让E1四处transverse残Selmer的矩阵为两可逆2×2块。真实primitive CM abelian variety的usual Selmer零、四当地Tam及period给BF全轨估值4；Finis逐项下界逼每满支角精确4/φ(p^a)。同一新B/Π在固定最优Gaussian class h=1的两共轭值均单位，整四角去面商为A₀真unit，故同S任非平凡混合阶也精确。未把此第一标当原k/χ₀第二标，也未宣CM格本身=A₀。
 
 ## 尚须解决的原非消失
 
@@ -43,9 +43,9 @@ R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与
 run22最新实际pull：公6a55fd42393c88ee311eecd91f75a2d47597fb62 @2026-12-08 01:09:47 UTC；私c687d8dbcc9e42b808617a59f969d2c3b36944b4 @2026-12-08 01:12:34 UTC。两树clean，三README pins未变。decoded log 7379B、SHA256 1b01ad0fa527d89af450a417cecc19122bd73378740faf3a83b9dc1e2b35ef65；失败的01:16 API取log不改变该实际成功记录。
 
 
-第二十主篇d759798b/7500851485及此前评论已原文回读；同篇指数强化fb5d2bc043523b99caaf335e6c910694dea69485已原生推送/7文件逐字核，其issue评论00:52与01:12被secondary content限流，正文保存后加倍退避待补。第二十一066a1040fcade2b27e7968f8999d5334e416576a原生已推/9文件逐字核；其评论亦暂存。source22两库actual成功且三README未变，回执于01:36 core恢复后取回。01:11 native再次断连/45s恢复超时，01:16及01:20 probe502；完整稿保留、退避恢复后提交。旧H逐字归档。
+第二十主篇d759798b/7500851485及此前评论已原文回读；同篇指数强化fb5d2bc043523b99caaf335e6c910694dea69485已原生推送/7文件逐字核，其issue评论00:52与01:12被secondary content限流，正文保存后加倍退避待补。第二十一066a1040fcade2b27e7968f8999d5334e416576a原生已推；第二十二29768f1ee3ca2ac4368e532f43ab1cf547e3221e小文本API已推、正文与H原文回读一致；评论正文均暂存。source22两库actual成功且三README未变，回执于01:36 core恢复后取回。01:11 native再次断连/45s恢复超时，01:16及01:20 probe502；01:38仍502时使用根8/17的小文本API，非force接最新main；原目标研究持续。旧H逐字归档。
 
-只读Actions run21（47953057275/job147095893282）实际部分克隆并pull：公53ec6030a3897697712c21d2c0bafe41506a66a5 @00:22:56、私8ac91a041817af0a486b5cfdae7ef6345a021d2e @00:24:57 UTC；三README pins不变，两树clean。decoded log 7379B，SHA256 b0bebde4e831bc975721c999dfb9880ca00d1b4d2ed7c6a85225c6da9e5b9f22。此前native公pull cf206b1e @00:21:48；00:24再次断连/45s恢复超时，失败不计pull。完整来源与回执见[第二十note](notes/signed-genus-finite-depth-and-source-sync21-20261208.md)。
+更早run21及native回执均逐字保存在最新归档；当前以run22的两库actual记录为准。
 
 每次实际pull比较README，有变读diff立即遵守，至少每小时实拉两库；API读写不冒计pull。H<10KB、MD<100KB，PAT只瞬时CLI，不force。继续原属周期/双角weighted真正非消失；两个目标完成前持续工作。
 

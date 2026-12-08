@@ -239,3 +239,8 @@ The ninth R195 supplement now uses a fixed degree-$2p$ Miller coordinate $g_b$ o
 ### R57 第二十二补篇：同一四星分支的实际四元数周期定标
 
 [完整证明](results/R57-twenty-second-supplement-the-actual-four-prime-quaternionic-period-normalization.md)。对两研究素数型，保持原χ₀、旧dyadic向量和四个实际局部匹配角色，在同一新B/Π中构造Gaussian辅助split r高导子单位周期。真实非回退CM路径、有限p′Fourier和逐层trace保证原始测试导子；global normalizer保两共轭估值。Finis2006已刊Th1.1及CST2014(2-1)逐处比较给原四次值v(L_M/Ω_E²)=4/φ(p^a)+2v(R_k)，其中R_k是原属标代表和。四q的β=(q−1)/q、辅助r的β=r^(2−n)/(r−1)²、旧odd β=1、dyadic比1/3及全局测度全部写明。未证明原R_k单位或非零；仍须原无限量词及弱q通常比较。
+
+
+### R57 第二十三补篇：四星族在固定Gaussian最优顶点的单位
+
+[完整证明](results/R57-twenty-third-supplement-a-unit-at-the-optimal-gaussian-cm-point-on-four-prime-packets.md)。对每个足够大两类型p和任意a，逐次Chebotarev选择四双inert q，保持六原点测试并令E1 relaxed/transverse矩阵为两可逆互读块。真实primitive A的全usual Selmer零、四q各一次Tam、实际系数格/period/双tors和BT/BF已刊定理给全primitive轨估值4；Finis逐项下界逼各值恰4/φ(p^a)。同一新B的固定Gaussian最优类值与共轭均单位；全四角积分去面商在A0是单位，因而同S不同非平凡p次阶也满足各1/φ(m_i)之和。没有原k属标单位、没有无穷原成功p声明。

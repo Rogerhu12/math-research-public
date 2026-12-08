@@ -112,3 +112,6 @@ R193把原B及两原辅助角J置入一张真实Q²退化Fourier矩阵，mixed m
 
 
 The [twenty-first supplement](results/R57-twenty-first-supplement-the-two-angular-sections-and-the-fixed-first-cartan-readings.md) proves survival and independence of the true angular sections modulo every sufficiently large inert study prime, and at least p−2 directions among the actual inner sums with the original first Cartan frame fixed. The required last weighted contraction at the original second Gaussian frame remains unproved. Full-frame fibre nonvanishing and the original CM evaluation are distinct assertions.
+
+
+The [twenty-third supplement](results/R57-twenty-third-supplement-a-unit-at-the-optimal-gaussian-cm-point-on-four-prime-packets.md) supplies an actual unit at one fixed Gaussian optimal vertex on suitably selected four-prime packets, and a unit of the full Gaussian four-angle quotient. This fixes a reference on the same varying definite algebra. The original k-genus marking is a different functional; its value is still not determined by this Gaussian unit. The auxiliary primes have no size bound.
