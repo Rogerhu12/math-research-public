@@ -1,0 +1,2 @@
+'use strict';
+function guarded(g,amplitude=.00025){const T=g.T;return{T,at(t,q){const p=g.at(t,q),z=(t/T-.02)/.945;if(z<=0||z>=1)return p;const v=z*(1-z),s=(1-2*z)/v**2,w=amplitude*Math.exp(4-1/v),d=1/(T*.945),c=Math.cos(14*q),l=w*c,lt=l*s*d,ltt=l*d*d*(s*s-2/v**2-2*(1-2*z)**2/v**3),lq=-14*w*Math.sin(14*q),f=Math.exp(2*l),W=p.W*f;return {W,Wt:f*(p.Wt+2*p.W*lt),Wq:f*(p.Wq+2*p.W*lq),K:(p.W*p.K-ltt+196*l)/W};}};}module.exports={guarded};
