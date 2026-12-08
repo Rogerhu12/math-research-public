@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2117-a-symplectic-obstruction-first-visible-at-every-original-power**（已证明）：[完整证明](results/R2117-a-symplectic-obstruction-first-visible-at-every-original-power.md)。任意原p>37及h≥2给正密度真端点素q：F/B在所有p^(h−1)层Frob都I，p^h层unmarked完整同构且trace可同mod4p^h；三unit顶层(p^(h−1))(2,1,4)强制9U=V,j1，而顶层两nilpotent的全部intertwiner determinant非平方，与三处强制平方冲突。另half同q由2为p^h幂强制scalar亦冲突。完整joint SL₂ product逐层提升、perfect与Kummer/2-fields解交，保任意h；正密度不冒称实际exceptional族存在。
+
 **R2118-the-exact-dyadic-level-and-the-ordered-two-division-fields**（已证明）：[完整证明](results/R2118-the-exact-dyadic-level-and-the-ordered-two-division-fields.md)。对实际Chen8第二Frey证明所有局部二次twist导子恰21：明确II*模型vΔ29、不可约惯性唯一upper break19/2，而任意二次字符break≤8；原最小Δ按v(d)奇偶恰29/35。降阶level精确P₂²¹；大原p的每个固定nonCM伴随可定向使两2-isogeny除点域逐个等于K√η、K√α，二者独立。有限好素真trace与mod4阶测试恢复无序双字符，交换isogeny给有序；不由trace冒称mod4线性同构，仍须排实际伴随。
 
 **R2119-classical-zero-rank-twists-in-the-original-regular-character-space**（已证明）：[完整证明](results/R2119-classical-zero-rank-twists-in-the-original-regular-character-space.md)。把Nagell经典无限支持rank0 subgroup C=<−1,3,所有5mod12素>用于真实全character空间：原J为立方且非整时δ<W>必须与C不交，等价一个完整bad-valuation线性系统。原p11mod24且δ=±3^e pD时不选K亦强制指定扭rank0；bad支撑原素的无环有向图直接全排。给δ295、真实q1181、极阶恰6·59²的明确无限非CM有理J族，全部r>37满射；59这枚pole的Tate符号本身相容，由新rank0行5及1才排。经典零秩不计新，仍留一般coset/非cube/任大支撑。

@@ -9,3 +9,8 @@
 对实际Chen8第二Frey证明所有局部二次twist导子恰21：明确II*模型vΔ29、不可约惯性唯一upper break19/2，而任意二次字符break≤8；原最小Δ按v(d)奇偶恰29/35。降阶level精确P₂²¹；大原p的每个固定nonCM伴随可定向使两2-isogeny除点域逐个等于K√η、K√α，二者独立。有限好素真trace与mod4阶测试恢复无序双字符，交换isogeny给有序；不由trace冒称mod4线性同构，仍须排实际伴随。
 核验：源1944c6d2/d41baec5全文11170 root/height独立双审；Cremona原书Tate65–78及FS7根亲读；root精确K单位/η norm与两square witness均实际核、F2^4全部105无序字符对negative loci互异，保全部原p/index量词。
 实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2117-a-symplectic-obstruction-first-visible-at-every-original-power.md完整证明及五表同步。
+任意原p>37及h≥2给正密度真端点素q：F/B在所有p^(h−1)层Frob都I，p^h层unmarked完整同构且trace可同mod4p^h；三unit顶层(p^(h−1))(2,1,4)强制9U=V,j1，而顶层两nilpotent的全部intertwiner determinant非平方，与三处强制平方冲突。另half同q由2为p^h幂强制scalar亦冲突。完整joint SL₂ product逐层提升、perfect与Kummer/2-fields解交，保任意h；正密度不冒称实际exceptional族存在。
+核验：源aa762cf0/76b86297全文11146 root审；common-exponent及full-local两依赖全文复核，Dahmen–Yazdani Theorem2/Remark4 primary亲读；nilpotent determinant通式、p层共轭多项式degree≤2及全部高层lifting逐条核。
+实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
