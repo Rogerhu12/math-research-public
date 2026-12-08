@@ -377,3 +377,5 @@
 2026-12-08 11:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1402合并任意有限阶整Adams居中primitive全证，逐块保留完整Euler乘子、共轭相位和原双向iff；已证原一阶坏条件推出任意指定阶的修改后整性，反位分母与阶数无关。真实arch界仍含sqrt(NP)，不将加强的等价判据写成无穷素数结论。
 
 2026-12-08 11:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1404合并完整特征零对数矩、真实V曲率cover、逐sheet原残数与有限代数logform非零全证。Baker–Brumer结论在原物理位，反位仅用于检验代数张量；模p²相合尚不等于真实导数非零，所有更高余项与统一尾界保留。Run34已确认成功，R1404初始formal4a9bb1999153bbf6e7abe358feb034af9fd165dc，R1405初始formald0243617c66fb31359c4d393d1a704ca76b6a68e。
+
+2026-12-08 11:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1405合并同号完整补篇：全theta格上的双差张量保留所有27平移项；原三处投影进一步降为两six-graph，两个母均来自已证rankzero E−8/E1在指定3点的真实平移。双轴端点精确消去给原首位的低阶卷积，rational ratio与connected cubic旧cover都明给；其无穷p非零仍待证明。

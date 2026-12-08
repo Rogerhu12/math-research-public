@@ -57,3 +57,7 @@ R1404正文在已登记4a9bb1999153bbf6e7abe358feb034af9fd165dc上合并两个�
 实际原生同步：2026-12-08T11:43:33.757828+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **dc850757693b84b5a6c036106671da3c6a89afcb**，两 README diff 均为空。
 
 实际原生同步：2026-12-08T11:44:17.613818+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **e534feef6b0503dd6d8d54653a1d0f2cec33d7b3**，两 README diff 均为空。
+
+R1404首层曲率与有限logform非零完整补篇正常推送41e7bf32da9c819b960a80da5839af29ce7c267f；磁盘中断留下的仅本会话rebase已恢复，所有空README差异逐次记录。R1405已合并完整H0(L360)双差张量模p²式、全部两six-graph和两个真正rankzero sigma输入：[正文](results/R1405-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md)。其比值r=(x³+4)/(x³−8)，旧三角色由固定connected étale cubic cover class R给出；原两个首位同时零迫指定完整低阶卷积为零。Euler双分母可精确消去，但三个正次数360/90/72不同，未把整个母函数冒充代数函数或固定同一线。
+
+实际原生同步：2026-12-08T11:47:01.141489+00:00，推送前实际 git pull --rebase origin main；已读 origin/main **20cd51cebb7058b08fd22bc0c61d92a4323164b2**，两 README diff 均为空。

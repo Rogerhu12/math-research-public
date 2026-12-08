@@ -130,3 +130,194 @@ Here \(j(0)\ne0\) is a genuine rank-zero central mass. The other axis gives the 
                                       (\mathcal T_{-2T}^{72}g)(z).                  \tag{9}
 \]
 The left side of (9) is identically zero for \(i=1\), while for \(i=0\) it has nonzero central constant. Equations (7)–(9) preserve all odd-odd contributions in the translated factors. For example in the first sum over \(E[\delta]\) an even derivative of either translated unary row at a nonzero \(T\) is \(-1/2\) times the original even derivative by the separate three-term traces and parity. On the two nonzero points the odd derivatives change sign together, so their products add. The larger trace includes all the \(\delta^3\)-division translates as displayed. A proof of simultaneous nonvanishing of one of the two original prime-index carries still needs arithmetic control of this complete trace.
+
+
+## Supplement: the complete first divided tensor functional
+
+# The first divided bidifferential under the fixed norm-five change of axes
+
+Let \(p\equiv11\bmod12\) be sufficiently large and put \(n=p+1\). Use the same physical parameter \(dz=dx/(2y)\) on \(E_1:y^2=x^3+1\) for both sections. Take \(f=s_{-648}\) and \(g=s_{81}\), in their common degree \(m=72\) chart after pullback by \([2]\), and write \(u_j=f^{(j)}(0), v_j=g^{(j)}(0)\). The same calculation below holds for any two full \(\mu_6\)-invariant sections of the same positive degree \(m\) with \(u_0=0\) and the stated integral jet normalization. In the original pair \(u_0=0,\ v_0=1\), and \(u_j=v_j=0\) unless \(6\mid j\). Both jet arrays are integral away from a fixed denominator, by shifting to the regular half-period frame of [the unary differential recurrence](../notes/2026-12-08-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md).
+
+For a polynomial in two commuting indeterminates put \(E(X^iY^j)=u_i v_j\) and extend \(E\) linearly. Put \(L=aX+bY,\ K=cX+dY\) with integer coefficients satisfying \(ac+bd=0,\ a^2+b^2=c^2+d^2=t\); in the application the two columns of the norm-five matrix give \((a,b)=(1,-2),\ (c,d)=(2,1)\) and \(t=5\). The evaluated operator \(E((LK)^n)\) is the actual bidegree \((n,n)\) mixed derivative of \(f(az+cw)g(bz+dw)\). For the rank-two target's native bad-prime condition the [signed interpolation bound](../notes/2026-12-08-the-signed-quotient-at-every-algebraic-weight-on-the-fixed-rank-two-eisenstein-family.md) and the calibrated [same-degree square](../notes/2026-12-08-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md) give \(u_n,u_{2n}\in p^2\mathcal O\). Indeed \(n,2n\) are both divisible by twelve, the reference jets are units by the restricted-power formula with \(k=1,2<p\), and each normalized central-value ratio has valuation at least four. The fixed comparison constants and their powers are units at these primes. For general sections impose \(u_n,u_{2n}\in p^2\mathcal O\) as hypotheses.
+
+With \(\kappa_p=\binom{(p-1)/2}{(p-2)/3}\bmod p\), the exact first divided relation is
+\[
+ \frac{E((LK)^n)}p\equiv m t \kappa_p
+    \frac{E(L^n)+E(K^n)}p\pmod p .                                     \tag{1}
+\]
+On the right \(E(L^n)=(f(az)g(bz))^{(n)}(0)\), and the second term uses \(c,d\). The orthogonality of the two columns is essential. Their common degree \(mt\) on each restriction is fixed.
+
+To prove (1), write \(L^{[p]}=a^pX^p+b^pY^p\) and \(H_L=(L^p-L^{[p]})/p\in\mathbf Z[X,Y]\). Likewise define \(K^{[p]},H_K\). Then
+\[
+ (LK)^n\equiv LK L^{[p]}K^{[p]}
+             +p LK(H_L K^{[p]}+H_K L^{[p]})\pmod{p^2}.
+\]
+After \(E\) the first term uses only \(u_{2n}v_0,u_nv_n,u_0v_{2n}\). The other candidate indices have a nonzero residue modulo six in one of the two slots, since \(p\equiv-1\bmod6\). Our hypotheses make this entire first term zero modulo \(p^2\). For any integral polynomial \(T\), the original inert restricted iterate at the origin in the regular frame gives
+\[
+ E(X^p T)\equiv m\kappa_p E(\partial_X T),\qquad
+ E(Y^p T)\equiv m\kappa_p E(\partial_Y T)\pmod p .
+\]
+This follows term by term from \(u_{p+j}\equiv m\kappa_p j\,u_{j-1}\) (and the corresponding formula for \(v\)), including \(j=0\). Reducing \(c^p,d^p\) to \(c,d\), the term containing \(K^{[p]}\) is thus \(m\kappa_p E(D_K(LK H_L))\), with \(D_K=c\partial_X+d\partial_Y\). Orthogonality gives exactly
+\[
+ D_K(LK H_L)=t L H_L - LK(ca^pX^{p-1}+db^pY^{p-1}).
+\]
+Indeed \(D_KL=0,\ D_KK=t\) and differentiate \(L^p-L^{[p]}\) over \(\mathbf Z\) before dividing by \(p\). The last two terms after evaluation can only involve \(u_nv_0\) or \(u_0v_n\): for example \(X^{p-1}LK\) has second exponent \(0,1\) or \(2\), and only zero survives the two original unit projections. Both evaluations vanish modulo \(p\). The contribution from \(L^{[p]}\) with the two axes interchanged is \(m\kappa_p t E(K H_K)\). Finally \(LH_L=(L^n-L L^{[p]})/p\); the omitted term after evaluation uses only \(u_n v_0,u_0 v_n\), both zero modulo \(p^2\). Interchanging \(L,K\) finishes (1) and also proves the indicated individual divisions are integral.
+
+Geometrically, if \(F=f(z+2w)g(-2z+w)\), then \(F\) is in the line of degrees \((360,360)\) on \(E_1^2\) with zero mixed polarization. On the other side, pullback of a pair of degree-120 sections along \((z,w)\mapsto(\delta z,\delta w)\), \(\delta^2=-3\), gives that same polarization. The original bidegree of the untransformed left-hand pair is recovered by \(5^{-2n}((\partial_z+2\partial_w)(-2\partial_z+\partial_w))^n\) on \(F\). Evaluating a different bidifferential requires the mixed terms above. To use a finite old projector on (1) one must verify its action on *the complete old tensor*, and retain the hypotheses at the true origin in each row to which this proof is applied. The two restricted derivative values on the right have not been shown to have nonzero sum modulo \(p^2\) at infinitely many primes.
+
+## The full integral section space and the 27 old translates
+
+There is a stronger proof after the change of variables. It applies to the full trace in [the positive binary comparison, (7)–(9)](../notes/2026-12-08-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md), including every term from nonzero old points. In the following, a jet means the derivative in the invariant variable \(dz=dx/(2y)\), with its factorial included. We use the same reduced analytic theta frame as the two physical sections.
+
+Let \(m=360\), and let \(V_m\) be the integral lattice of algebraic sections in that frame. Here is an explicit model. Take \(Q_0=(-1,0)\) and the reduced half-period section \(S\) of the unary recurrence, with \(S(0)=1\). Write each section as
+\[
+       S(z)^mP\big(x(Q_0+z),y(Q_0+z)\big).
+\]
+In a fixed number field containing the old points and the algebraic coefficients of the compared rows, take the basis \(1,x,\ldots,x^{\lfloor m/2\rfloor}\) together with \(y,xy,\ldots,x^{\lfloor(m-3)/2\rfloor}y\) for \(P\). Their distinct pole orders at infinity give precisely the functions having pole order at most \(m\) and no other pole. Their integral span over the ring of integers localized at a fixed finite set of primes thus supplies a lattice for the entire linear system. In particular the basis has \(m\) elements. Use the tensor product lattice in degrees \((m,m)\). The external tensor products of these basis vectors span all sections on the product, by Künneth for global sections. Each of the 27 fixed old translates in (7) belongs to that lattice after excluding a single further finite set of primes: the reduced translations are rational torsion theta-group operators after a fixed number-field extension and the degree-72 normalizations are the algebraic half-period normalizations. Equivalently one may clear the finitely many algebraic coordinates of the 27 vectors in the product basis. Fixed row-specific common complex scalars can be canceled before using this model. Sixth-root rotations preserve it after the same localization. There is one choice of denominators for all subsequent primes and orders.
+
+Write \(e(s)=s(0)\) and \(j_l(s)=s^{(l)}(0)\). All these functionals are integral on \(V_m\) away from the fixed finite set. Indeed the unary differential operator of R1397 is
+\[
+       \mathcal L=\partial-x\partial_Z +m Z,\qquad
+       \partial=2y\partial_x+3x^2\partial_y,
+       \qquad j_l(s)=(\mathcal L^lP)(-1,0,0).
+\]
+This formula is linear in the arbitrary input \(P\) and requires no finite-character symmetry of the section. For an inert prime \(p>3\) put \(n=p+1\). In (5) of R1397 take the free input \(P\) and the recurrence index 1. The Hasse scalar is zero, and \(\partial^{p-2}x\) vanishes at \(Q_0\) by oddness. The result on the entire lattice is
+\[
+       j_n-\mu e\in pV_m^\vee,\qquad
+       \mu\equiv m\binom{(p-1)/2}{(p-2)/3}\pmod p.                \tag{2}
+\]
+Any integral lift of the displayed binomial expression can be used. For \(J\in V_m\otimes V_m\) put \(J_{ab}=(\partial_z^a\partial_w^bJ)(0,0)\). Tensoring the *two differences* in (2) gives
+\[
+       J_{nn}\equiv \mu(J_{n0}+J_{0n})-\mu^2J_{00}\pmod{p^2}.    \tag{3}
+\]
+The expression on the right is independent modulo \(p^2\) of the chosen common lift, by (2) on each axis. Formula (3) holds for each of the individual translated tensors before applying either angular projection. For these tensors \(J_{00}\) and individual mixed angular coefficients can be nonzero. The proof retains them. More generally, for \(0\le a,b<p\), put \(\mu_a=a!(m\kappa_p)^a\) using an integral lift of \(\kappa_p\). For each basis input, (5) of R1397 with recurrence index \((a-1)p+a\) gives \(j_{a(p+1)}\equiv a m\kappa_p j_{(a-1)(p+1)}\pmod p\). Induction starts from \(e\); there is no angular restriction on the initial section. Applying the resulting congruences on both factors gives
+\[
+ J_{an,bn}\equiv \mu_b J_{an,0}+\mu_a J_{0,bn}-\mu_a\mu_b J_{00}
+                \pmod {p^2}.                                      \tag{4}
+\]
+
+Now apply (3) to the complete finite sum in (7), with the weights \(\tfrac16{\bf1}_{E[\delta]}-\tfrac1{18}{\bf1}_{E[\delta^3]}\), followed by the two genuine sixth-root averages. For the original two-curve application take \(p\equiv11\pmod{12}\), so that all the displayed jets occur in the retained archimedean component. Equations (7)–(9) identify the resulting entire tensor with
+\[
+       J(z,w)=k_1 h_1(\delta z)j(\delta w).
+\]
+Here \(h_1\) is the true \(E_{-200}\) row, \(j\) is the true \(E_{5625}\) rank-zero row, \(h_1(0)=0\), and \(k_1 j(0)\ne0\). In an algebraic normalization this fixed nonzero product is a unit outside finitely many primes. The section \(j(\delta w)\) lies on the degree-360 line even if \(j(w)\) was originally defined on a cover. Exactly,
+\[
+ J_{00}=J_{0n}=0,\qquad J_{n0}=k_1j(0)\delta^n h_1^{(n)}(0),\qquad
+ J_{nn}=k_1\delta^{2n} h_1^{(n)}(0)j^{(n)}(0).                    \tag{5}
+\]
+Equation (2) on the numerator implies that \(J_{n0}\) is divisible by \(p\). Consequently
+\[
+       J_{nn}/p\equiv \mu k_1j(0)\delta^n
+                   h_1^{(n)}(0)/p\pmod p .                        \tag{6}
+\]
+The change of invariant variable is visible here: since \(\delta^p\equiv-\delta\pmod p\), one has \(\delta^n\equiv3\). Thus the restricted scalar for \(h_1(\delta z)\) is \(3\cdot120\kappa_p=360\kappa_p\), agreeing with (2). On the unprojected change of axes with \(f(0)=0\), (3) also gives (1) with \(mt=360\) directly. After the complete old projection the mixed first divided value is exactly the fixed nonzero multiple in (6) of the original \(E_{-200}\) first carry. The 27-point sum removes the other-axis and constant terms through the identities of entire sections. Hence its mixed first divided value and its first-axis first divided value supply one congruence at these primes.
+
+
+## Supplement: two actual six-element graphs and their rank-zero inputs
+
+# The two six-element graphs and the rank-zero sections at the original three-division point
+
+We use the [positive binary comparison](../notes/2026-12-08-the-positive-binary-comparison-and-the-three-complete-old-projections-for-the-two-cubic-curves.md). The curves, differential \(dz=dx/(2y)\), CM lattice generator \(\Omega\), and reduced translation \(\mathcal T\) have the same normalization there. Denote by \(f,g\) the degree-72 target and reference for \(E_{-648},E_{81}\). The two surviving output factors are \(h,j\) for \(E_{-200},E_{5625}\), with \(h(0)=0,\ j(0)\ne0\). We will evaluate the whole 27-point projector as two six-element graphs. Its two underlying functions are translates of the actual rank-zero sections for \(E_{-8}\) and \(E_1\). A translate contributing to \(f\) has a simple zero at its own origin; the six-member sum gives the original zero of order six.
+
+## Two graphs in the high three-adic orbit
+
+At 3 keep \(w=\delta/9\), \(\zeta=\psi_3(1/6)=\omega\), and the old scalar-one wave functions \(f_{wg}^{(1)}\) for \(g\in\mu_6\). In equations (4)–(6) of the binary comparison the second new center \(k\) is a unit. Pulling its projected wave back to the old coordinates gives only pairs of unit centers. At \(k=1\) they are
+\[
+ (g,h)=(-\omega,\omega^2),\quad (-\omega^2,\omega)
+\]
+for \(e=+1,-1\) respectively. Thus \(h/g=-\omega,-\omega^2\). In the new frame the coefficients were \(e\,\xi'(k)\), and when that new basis vector is expressed in the old basis the scalar is the inverse of the phase in the inner-product calculation (5). At \(k=1\) the resulting coefficients are \(\omega^2,-\omega\). At \(k\mapsto\omega k\) the forward phase acquires \(\omega^2=\xi'(\omega)\), precisely cancelling in the inverse change. Simultaneous negation of \(e,k\) preserves the coefficients. Each of the resulting two graphs runs once over all six \(g\)'s. Therefore in the old coordinates the complete three-adic operation, up to a common nonzero normalization, replaces the wave by
+\[
+ \sum_{g\in\mu_6} f_{wg}^{(1)}\boxtimes
+              \big(\omega^2 f_{-w\omega g}^{(1)}
+                        -\omega f_{-w\omega^2g}^{(1)}\big).                         \tag{1}
+\]
+This statement uses the odd low part in the new coordinates. It retains neither an uncalibrated choice of a sign nor a low-center vacuum in the old pair. The other finite places on the old side are still precisely the ones of \(f\) and \(g\), since the remaining two old projectors were already removed at the specified archimedean degrees.
+
+## The actual single-center functions
+
+First replace the three-adic finite factor by its vacuum \(\phi={\bf1}_{(1/3)\mathbf Z_3}\). This reference at 3 is the vacuum for the splitting of \(E_1\). Its Hecke conductor is \(\delta\) at 3 and the vacuum has trivial torus character (the values at \(\omega,-1\) are both one and it is trivial on the first principal group). At 2 the \(E_1\)- and \(E_{81}\)-splittings are already the same. At good nonsplit places their unramified components agree on the whole compact torus and at good split places the vacuum gives the indicated spherical test for each curve. Thus with the two respective old dyadic waves the vacuum functions are the actual fixed rank-zero rows \(E_{-8},E_1\). The defining theta sums in the common argument do not depend on relabeling these splittings. The two reference centers can alternatively be verified nonzero by the homogeneous section argument below.
+
+The dyadic reference vacuum is fixed by \(D_{2\mathcal O_2}\), and the three-adic vacuum by \(D_{\delta^{-1}\mathcal O_3}\). Thus for all \(v\in2\delta^{-1}\mathcal O_K\) the rational Weyl shift is trivial on the complete reference. In the old degree-72 coordinate the corresponding shift is \(\delta\bar v\Omega/12\), hence these are exactly the shifts by \(\Lambda/6\) with their reduced constants. The descending degree-two section divided by \(\sigma^2\) is elliptic with only a pole of order at most two at \(O\), and is of character \(g^{-2}\) under the six unit rotations. It is therefore a nonzero multiple of \(x\). Nonzeroness holds already for the entire function, by a simultaneous nonzero even CRT coefficient of its finite waves (or by the known \(E_1\) central value). Its normalization with value 1 at \(O\) is
+\[
+              G_1(z)=\sigma(z)^2 x(z)={\sigma(\delta z)\over\delta\sigma(z)}.
+\]
+The reference vacuum in the original coordinate is a fixed multiple of \(G_1(6z)\).
+
+The target dyadic change is the same six-member Weyl average as for \(E_{-648}\). The three-adic vacuum stays fixed for \(v=g/2\), so it is the entire six-member translate of the preceding section. In the degree-two coordinate the six shifts are the unit orbit of \(\delta\Omega/4\). After pullback by \([2]\) all six share a degree-eight line with trivial semicharacter, and their sum is \(\mu_6\)-invariant. In this smaller coordinate the entire target vacuum is therefore \(\sigma^8 x(a x^3+b)\): the invariant numerator has only the indicated powers, by its pole order and CM character. In the original coordinate this degree-eight function is evaluated at \(3z\). Its entire theta series is nonzero, by the same even CRT argument with the dyadic target wave.
+
+Restore the individual center \(w g\). The actual operation is \(D_{-wg}^{(1)}\phi\). Take its global lift \(v_g=8wg\): at 3 the difference from \(-wg\) is \(\delta g\) in the vacuum lattice, collinear with \(wg\); at 2 it fixes even the quarter shells and at all other places it fixes the unit balls. Hence the actual analytic shift of either original vacuum is \(\bar gT\), where
+\[
+                              T=2\Omega/9 .
+\]
+For \(g=1\) denote the shifted functions by \(U,V\) for the \(E_{-8},E_1\) vacua. Equivariance with the reduced exponential included shows that the other five are \(U(gz),V(gz)\). In particular \(f(z)=\sum_gU(gz)\), \(g_{\rm ref}(z)=\sum_gV(gz)\) in the finite-wave normalization. The original \(f(0)=0\) implies \(U(0)=0\) individually. The point \(3T=2\Omega/3\) is a nonzero three-division point outside \(E[\delta]\); there \(x^3=-4\). Thus the aforementioned coefficients satisfy \(b=4a\). If \(a=0\) the entire target vacuum would vanish, already excluded. The center-normalized degree-eight vacuum is consequently
+\[
+               G_{-8}(z)=\sigma(z)^8 x(z)(x(z)^3+4)
+                                   ={\sigma(3z)\over3\sigma(z)}.                   \tag{2}
+\]
+Its zeros are all eight nonzero three-division points, simple.
+
+Put \(R=\Omega/3\), and \(S_A(z)=e^{-\bar A z/A_\Lambda}\sigma(z+A)/\sigma(A)\) with \(A_\Lambda=\operatorname{area}(\Lambda)/\pi\). The quotient for a given nonzero division point is independent of its lift. Applying the reduced shift to \(G_{-8}(3z)\), respectively \(G_1(6z)\), gives
+\[
+            {U(z)\over U'(0)}
+              ={\sigma(9z)\over9S_{-R}(3z)},\qquad
+            {V(z)\over V(0)}
+              ={S_{\delta R}(6\delta z)\over S_R(6z)}.                             \tag{3}
+\]
+Indeed \(9T\in\Lambda,\ 3T=-R,\ 6T=R\) in the elliptic group. The linear exponential cancels by the exact degree in each quotient, including the sign on \(\delta\) in the second numerator. In particular \(U'(0),V(0)\) are nonzero. Their values only set the common fixed scalar for subsequent identities. For \(6\mid a\), the derivatives of \(U,V\) in the original finite-wave normalization are exactly one sixth of the old complete derivatives of \(f,g_{\rm ref}\).
+
+## Original first carry with both endpoint corrections accounted for
+
+Write \(d_a=U^{(a)}(0),v_b=V^{(b)}(0)\), set
+\[
+                  e_b=\omega^{2+b}-\omega^{1+2b},\qquad
+                  W(z)=\omega^2 V(\omega z)-\omega V(\omega^2 z).
+\]
+Thus \(e_b=0\) for \(b=1\bmod3\), \(e_0=-\delta\), and \(e_b=\delta\) for \(b=2\bmod3\). Inserting (1) in the two *different* axes of the positive binary comparison yields, for every \(6\mid n\),
+\[
+ \begin{split}
+ A_n&=\sum_{b=0}^n {n\choose b} 2^b e_b\,d_{n-b}v_b,\\
+ 0&=\sum_{b=0}^n {n\choose b}(-1)^b 2^{n-b} e_b\,d_{n-b}v_b .                    \tag{4}
+ \end{split}
+\]
+Here \(A_n\) is a fixed nonzero scalar times \(\delta^n h^{(n)}(0)j(0)\); the six equal terms are absorbed in that scalar. In the first axis the old variables are \((z,-2z)\), so the two elements \(-\omega,-\omega^2\) on the second center graph produce \(+2\omega z,+2\omega^2z\). In the other axis the old variables are \((2z,z)\), and the negative signs remain. The left side of that second axis is zero because \(h(0)=0\). These explanations do not require omission of either total or separately odd archimedean derivatives. A common normalization of \(U,V\) by (3) multiplies both equations by the same scalar. All such relative constants can be normalized in a fixed number field by evaluating the algebraic Taylor series at a single nonzero coefficient; they and fixed CM units then have zero valuation outside finitely many primes. For the first identity the nonzero sixth coefficients on both sides suffice.
+
+In particular take \(n=p+1\), \(p\equiv11\bmod12\). Add \(2^{p-1}\) times the second equation to the first. The \(b=p\) coefficient is *exactly* zero over characteristic zero. The \(b=1\) term vanishes because \(e_1=0\), and \(b=n\) vanishes because \(d_0=0\). At \(b=0\) the term is \((1+2^{2p}) e_0 d_n v_0\), in which \(d_n\) is the old physical carry times \(p\), with its known fixed normalization. All other \(b\) have \(2\le b\le p-1\) and \({p+1\choose b}/p\equiv(-1)^b/(b(b-1))\bmod p\). For the normalized series (3) their ordinary Taylor jets in these lower degrees are integral away from the fixed bad primes and the exceptional supersingular \(p+1\) degree. For instance \(\sigma(z)/z\) and \(x(z)^{-1/2}/z\) through \(p-1\) are integral by the inert formal coordinate of the [physical coefficient formula](../notes/2026-12-08-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md); for each \(S_R\) use its reduced translated line and the addition law for zeta at prime-to-\(p\) torsion. Equivalently integrate \(D\log S_R(z)=a_R+g(z,R)+\zeta(z)\) in this range; the simple pole cancels, the Néron coefficients and \(a_R=\zeta^*(R)\) are integral and all integration and exponential denominators below \(p\) are units. Hence
+\[
+ \frac{A_{p+1}-(1+2^{2p})e_0 d_{p+1}v_0}{p}
+    \ \equiv\ 
+ \sum_{b=2}^{p-1}
+    e_b\,{(-2)^b+4\,2^{-b}\over b(b-1)}\,d_{p+1-b}v_b\pmod p .                  \tag{5}
+\]
+In particular simultaneous vanishing of both original physical carries forces the right side to vanish. The two inputs there are exactly (3), with no unidentified local lines or unsummed endpoint terms. A nonzero right side for infinitely many physical primes would settle the requested existence by the two original usual-primary criteria. Nonvanishing of an individual coefficient, including \(U'(0)\), does not establish that infinitude.
+
+## A single rank-zero section and a fixed three-division cover
+
+In (3) the two vacuum sections have the same degree and the same reduced translate. Before taking that translate there is the exact rational quotient
+\[
+ \frac{G_{-8}(s)}{G_1(2s)}
+ =\frac{\delta}{3}\frac{\sigma(3s)\sigma(2s)}{\sigma(s)\sigma(2\delta s)}
+ =r(s),\qquad r(P)=\frac{x(P)^3+4}{x(P)^3-8}.                         \tag{6}
+\]
+Indeed \(G_{-8}(s)=\sigma(s)^8x(s)(x(s)^3+4)\), while doubling gives \(G_1(2s)=\sigma(s)^8x(s)(x(s)^3-8)\): here \(\sigma(2s)=-2y(s)\sigma(s)^4\) and \(x(2s)=x(s)(x(s)^3-8)/(4y(s)^2)\). Both sides of (6) have value one at \(O\). Their ratio also satisfies \(r(s)\,d\log x(\delta s)=d\log x(s)\), by \(x(\delta s)=-(x(s)^3+4)/(3x(s)^2)\). At the actual old point, \(r(-R)=0\) and \(Dr(-R)=-x(-R)^2y(-R)/2\ne0\), where \(D=d/ds\). The common reduced shift in (3) cancels when dividing the two entire functions. Thus in the derivative and value normalizations of that formula,
+\[
+       \frac{U(z)}{U'(0)}=\frac{r(3z-R)}{3Dr(-R)}\,\frac{V(z)}{V(0)}.                \tag{7}
+\]
+This compares all Taylor coefficients in the same invariant parameter.
+
+The flat factor of \(V\) relative to \(G_1(6z)\) is also algebraic on one fixed cover. For a nonzero three-division point \(A\), let \(L_{-A}(P)\) be the tangent line at \(-A\), normalized to have coefficient one on \(y(P)\). Its divisor is \(3[-A]-3[O]\); in the invariant parameter its leading coefficient at the pole is \(-1\). Cubing the reduced translation has trivial relative multipliers because \(3A=O\). Comparing its divisor and value at zero gives \(S_A(z)^3=-\sigma(z)^3 L_{-A}(P(z))\). Consequently, with \(P=P(6z)\),
+\[
+ \left(\frac{V(z)}{V(0)G_1(6z)}\right)^3
+     =\delta^3\frac{L_{-\delta R}([\delta]P)}{L_{-R}(P)}.                           \tag{8}
+\]
+The divisor on the right is triple the degree-zero divisor
+\(
+ [\delta]^*([-\delta R]-[O])-([-R]-[O]).
+\)
+Its class in \(E=\operatorname{Pic}^0 E\) is
+\(\bar\delta(-\delta R)-(-R)=-3R+R=R\), of exact order three. Thus (8) defines a geometrically connected étale cyclic cubic cover in characteristic zero, and at every prime of good reduction outside a fixed finite set. The specified branch at \(O\) has value one, since the quotient of tangent lines has value \(\delta^{-3}\) there. Pullback by \([6]\) kills the class and selects the actual translated germ. In particular the fixed cover accounts for the finite old character in (5); the remaining positive-degree factor is the same \(G_1\) at the requisite multiples of its argument.
+
+There is a fixed ordinary-power-series reading of (5). In the physical normalization put
+\[
+       B_*(z)=U(z)\{W(2z)+4W(-z/2)-5W(0)\}.
+\]
+Then the right side of (5) equals \(-[z^{p+1}]B_*(z)\bmod p\). To see the integrality and exact endpoints, first replace \(4\) by \(2^{2p}\) and \(5\) by \(1+2^{2p}\). At degree \(n=p+1\) the second identity of (4) says exactly \([z^n]U(z)W(-z/2)=0\). Thus the resulting coefficient equals the left numerator of (5) divided by \(n!\). The coefficient of its difference with \(B_*\) is \(-(2^{2p}-4)W(0)[z^n]U(z)\), zero modulo \(p\), since \(d_n\in p\mathcal O\) by \(U(0)=0\) and the restricted-power identity (or by the original sixth-root sum). Finally \(n!/p\equiv-1\bmod p\). Equivalently, for the interior terms \((p+1-b)!(b-2)!\equiv(-1)^{b-1}\bmod p\); this cancels the apparent double Euler denominator in the divided-power expression. Equations (7) and (8) give a single rank-zero theta factor and explicit algebraic factors for this entire computation. The three summands of \(B_*\) have respective degrees \(360,90,72\) in the original analytic variable, the middle term being taken on the double cover. After the common substitution \(z=2w\) these degrees are \(1440,360,288\). Thus (8) algebraizes a flat ratio of sections, while \(B_*\) still involves a direct sum of different positive degrees. The nonvanishing of its indicated coefficient at infinitely many primes remains open.
