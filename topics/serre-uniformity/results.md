@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor**（已证明）：[完整证明](results/R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor.md)。原R=[m]S、u|m全部裂于Q√−3时uv²≪1+logH+（v=m/u），与任大惰pole无关；(u,H)=1时每单边CM消理想对的真pole质量logH_a/12=φ(u)hhat(vS)+O(2^ωlogu)，逐向有效primitive。更直接：原content含任一split ℓ，则hJ≪ℓX且所有实际异常p≪ℓX≪X²，X=1+logH+，无需p|m。H+有界此分支原J及全部原p有效有界；无split除子支仍留。 全部原full-depth积P(E)≪ε(ℓX)^(1+ε)，单层及同一K整簇≪ℓX；H+有界此支全深积绝对有效有界。
+
 - **R2119-short-sturm-bounds-for-all-original-cartan-levels-and-distinct-fields**（已证明）：[完整证明](results/R2119-short-sturm-bounds-for-all-original-cartan-levels-and-distinct-fields.md)。全体原P(E)=∏p^{h_p}在两种实际K并存时完全去pole：P≤H₀^{3/2}D(H₀)≪εH₀^{3/2+ε}，H₀=20736∏_{s|UR}s(s+1)；至多一K簇>2√H₀，平衡cut再6/5。原r正侧辅助先去所有pole，全负/互补纤维DFT同level Sturm，逐奇次prime分配完整p^h，双pole真CRT付强化。任非Cartan aux r给P<H(T_r)，含13/17；r3非cube全P、cube除K3联合界。任大UR及单一同K仍未绝对完成。
 
 - **R2119-each-oriented-contact-component-and-all-moving-directions-at-the-full-cm-level**（已证明）：[完整证明](results/R2119-each-oriented-contact-component-and-all-moving-directions-at-the-full-cm-level.md)。五CM实际全N=原pole gcd，唯一2标记的primitive(X,Z)满足固定cubic F(X,Z)=W Y^{N/2}。GPP Th2以实际不变split field给任意同时变化primitive目标(u,v)的 N≪rad(6dF(u,v)(uZ−vX))^C，常数不依目标高。六真实有向contact线性块各需≥N^c的新ideal支持，归成三个互素Q块C−η、z、Cη/z，最后全k-split；不计旧全c4/c6支持界，不得绝对N界。

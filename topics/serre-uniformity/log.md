@@ -305,3 +305,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 全体原P(E)=∏p^{h_p}在两种实际K并存时完全去pole：P≤H₀^{3/2}D(H₀)≪εH₀^{3/2+ε}，H₀=20736∏_{s|UR}s(s+1)；至多一K簇>2√H₀，平衡cut再6/5。原r正侧辅助先去所有pole，全负/互补纤维DFT同level Sturm，逐奇次prime分配完整p^h，双pole真CRT付强化。任非Cartan aux r给P<H(T_r)，含13/17；r3非cube全P、cube除K3联合界。任大UR及单一同K仍未绝对完成。
 核验：最终25210源885e2736（仅比2b2c5cdb改display）root/global/kummer全文独审；Lemos/FL1.5/BMS8/Sturm原Th1、fixed13/17已核，finiteflat r3、DFT不增level、20736和两pole全层CRT及3/2、6/5代数逐核。
 实际pull回执：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor.md完整证明及五表同步。
+原R=[m]S、u|m全部裂于Q√−3时uv²≪1+logH+（v=m/u），与任大惰pole无关；(u,H)=1时每单边CM消理想对的真pole质量logH_a/12=φ(u)hhat(vS)+O(2^ωlogu)，逐向有效primitive。更直接：原content含任一split ℓ，则hJ≪ℓX且所有实际异常p≪ℓX≪X²，X=1+logH+，无需p|m。H+有界此分支原J及全部原p有效有界；无split除子支仍留。 全部原full-depth积P(E)≪ε(ℓX)^(1+ε)，单层及同一K整簇≪ℓX；H+有界此支全深积绝对有效有界。
+核验：root全文核16883字（初段13981及附段2902）、Kummer两段独立核通；Streng、BPR4.4(ii)、BLP2.1、FL4.1(2)及LeFourn4.1原文逐项核；R1838全证重读，global独立核全深积推论。
+实际pull回执：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。

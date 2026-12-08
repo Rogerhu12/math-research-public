@@ -8,13 +8,13 @@
 
 ## 最新已核与当前推进
 
-本会话全部较早完整证明沿results及档案，不重计。新正式且immutable全文核同：integralrough e9ea8058/f88bac02，真六级四族546d018c/df951020，aux失配support748e7d95/6e754302，二label两norm浅dyadic8c54bc2f/35f917dc，prime-to6 content ae8831af54398765bff4e94862be6942a1574b9f/092161d0，ordinary inverseCM63d5d4b0974cb78ccc9fb8f8c2cb1b65882688be/2c439f84，所有rough divisor原primitive接触d054d647fe592b9c5646b141e47ea4b4c979e26c/41c81b04。每条完整formal及五表同推。
+本会话全部较早完整证明沿results及档案，不重计。新正式且immutable全文核同：contentbound ae8831af54398765bff4e94862be6942a1574b9f/092161d0；inversecm 63d5d4b0974cb78ccc9fb8f8c2cb1b65882688be/2c439f84；primitivecontact d054d647fe592b9c5646b141e47ea4b4c979e26c/41c81b04；targetsupport 40474ec4760633780e59af6337fc8564d00e7be0/a8e315e6；jointsturm 23dfadf821e4b9fc80e6549bd6999abcfb4b1801/bf085ff3。每条完整formal及五表同推。
 
-12:44及12:49 ref UNKNOWN候选核未落main并actual pull后重建成功。13:01:41联合Sturm ref UNKNOWN候选c25dbde3亦核未落main，立即actual pull成功后本次再以最新main重建。最近实际UTC/head见本次回执，三README原blob无变；下次actual pull最迟公回执一小时。native12:56再次pwd失败，按根规则8继续。私QUEUE已进行中；results旧93,417 bytes档案02429be6逐字核，其余H/log档案保全。
+12:44、12:49及13:01:41 ref UNKNOWN候选均核未落main，立即actual pull后重建成功；无悬空失败待办。最近实际UTC/head见本次回执，三README原blob无变；下次actual pull最迟公回执一小时。native12:56再次pwd失败，按根规则8继续。私QUEUE已进行中；results旧93,417 bytes档案02429be6逐字核，其余H/log档案保全。
 
-root串行formal/五表，代理HOLD main可冻proof。global splitcontent13981源08a95174已root/kummer全审，torus共轭、nonsplit depth、primitive ann的1/12权都付，正在并入H+有界且原content含任一split prime即原J高度有界、所有实际p有效有界的完整推论。height jointSturm19805源854429a3已root/global/kummer全文，实际aux去所有pole、多域互补全P<H0²、全负13/17与3cube分支都核；待其同一稿并入两簇互补CRT的单例外簇强化后正式。targetsupport14254源6fd62c9 root/global全文及GPP原文全过，本条正式。
+root串行formal/五表，代理HOLD main。global续实际原始点及同二次域；kummer核五固定三次域裸范数幂的真正反向构造和惯性筛；height重建同N图的局部接触与全局高度比较，未自足核完的预印本不作输入。splitcontent 16883字源51f0cf29全部两审，root加全深P推论并与global独核；本条正式。
 
-[open](open.md)、[GAPS](GAPS.md)：全体非CM E/Q绝对异常素界或无界反例族仍未完成。任大U/R、孤立同Cartan大p、原primitive mark是剩余主缺口。content估计只管原点的可除性，不能假定实际p必除R；fixed CM contact支持可同时增大。Arai只界可能lost pole；自动norm/η与重叠六族排除不重计。R15/R119/R1335和原p扫描已DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不作证明。完成一条继续下一条，不以时长、环境、阶段报告或输入不足结束。
+[open](open.md)、[GAPS](GAPS.md)：全体非CM E/Q绝对异常素界或完整无界反例族未完成。原点不可除/无split除子、任大D/U/R与单K是剩余主缺口。fixed E/域/S有限不能替代原量词；Arai只界possible lost pole，自动norm/η与重叠六族排除不重计。R15/R119/R1335和原p扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不作证明。每条完整结论后继续下一条，不以时长、环境、阶段报告或输入不足结束。
 
 ## 新完成：targetsupport
 
@@ -33,6 +33,16 @@ root串行formal/五表，代理HOLD main可冻proof。global splitcontent13981�
 核验：最终25210源885e2736（仅比2b2c5cdb改display）root/global/kummer全文独审；Lemos/FL1.5/BMS8/Sturm原Th1、fixed13/17已核，finiteflat r3、DFT不增level、20736和两pole全层CRT及3/2、6/5代数逐核。
 
 
-targetsupport40474ec4760633780e59af6337fc8564d00e7be0 已immutablea8e315e6fa149e2c5603de13166568a705851f94全文核同；jointSturm已完成含新增两pole3/2/6/5的三独审，原19805与最终25210差异只新增定理与完整§5，正式稿保全部。splitcontent增版16883源51f0cf29附任split除子就界全部原p的真正推论，root已全文及FL4.1/BPR4.4ii/BLP2.1原文读完，待附录二审后正式。
+targetsupport与jointSturm均已main不可变全文核同。splitcontent16883源全文、任split除子界原p附段及完整全层P推论均独审完，本条登记并随即immutable核同。
+
+本次推前实际同步：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：splitcontent
+
+**R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor**（已证明）：[完整证明](results/R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor.md)。原R=[m]S、u|m全部裂于Q√−3时uv²≪1+logH+（v=m/u），与任大惰pole无关；(u,H)=1时每单边CM消理想对的真pole质量logH_a/12=φ(u)hhat(vS)+O(2^ωlogu)，逐向有效primitive。更直接：原content含任一split ℓ，则hJ≪ℓX且所有实际异常p≪ℓX≪X²，X=1+logH+，无需p|m。H+有界此分支原J及全部原p有效有界；无split除子支仍留。 全部原full-depth积P(E)≪ε(ℓX)^(1+ε)，单层及同一K整簇≪ℓX；H+有界此支全深积绝对有效有界。
+
+核验：root全文核16883字（初段13981及附段2902）、Kummer两段独立核通；Streng、BPR4.4(ii)、BLP2.1、FL4.1(2)及LeFourn4.1原文逐项核；R1838全证重读，global独立核全深积推论。
+
 
 本次推前实际同步：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。
