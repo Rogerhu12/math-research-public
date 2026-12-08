@@ -15,3 +15,13 @@ root全文核对16238字符源稿和R2118 doubled-character完整有限平坦构
 本次实际同步：run47995037155/job147740374767 actual git pull --rebase：公2026-12-08T19:18:27Z已读cb1719cb5c927c57d5fd43b5f9571e0e25082131，私2026-12-08T19:18:34Z已读9103e1fca009536c702905f4b0fba38a2413d867；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：polarization
+
+**R2119-a-single-rational-abelian-surface-and-the-global-uniformity-question**（已证明）：[完整证明](results/R2119-a-single-rational-abelian-surface-and-the-global-uniformity-question.md)。完整全量词等价：Serre绝对一致性⇔所有非CM E/Q、二次χ及Q同源于E×E^χ的单个B/Q，其几何主极化模自同构类数统一有界⇔仅G_Q固定的这些类数统一有界。任单个原异常p给一真实有理B并至少(p−1)/4个不等价G_Q固定类，代表都在同一原Cartan二次域；未把不变类误写成Q上主极化。反向由Arai固定ℓ及假设uniform给M²M₂的整代数、统一degree≤M⁸的格饱和与二元正定整形约化，控制整个二次K上的E²同源类。归约不依赖Bombieri–Lang，原计数绝对上界仍完全开放；此不是完成标准的证明。
+
+root全文核对13973字符与两向量词，独立核图核交、最小degree=p的两条真实椭圆子群、SL₂(Z)运输、trace-zero τ的Q扭曲及类与代表下降区别；全局整格由CRT同一GL₂(Q)同时归一化，pullback detS=degφ≤M⁸。两peer全文核对通过。root已打开Turcaş原§§1.4、2、4（保持弱BL条件）及Arai原刊p24 Th1.2–1.3；Alpöge公告无证明的档案仍不作输入。19:29:59原生终端重试仍不可用，V8随后重置，已从已推送脚本和最新main恢复，无丢失或未保存结论。
+
+本次实际同步：run47995037155/job147740374767 actual git pull --rebase：公2026-12-08T19:18:27Z已读cb1719cb5c927c57d5fd43b5f9571e0e25082131，私2026-12-08T19:18:34Z已读9103e1fca009536c702905f4b0fba38a2413d867；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

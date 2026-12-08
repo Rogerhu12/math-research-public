@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-single-rational-abelian-surface-and-the-global-uniformity-question**（已证明）：[完整证明](results/R2119-a-single-rational-abelian-surface-and-the-global-uniformity-question.md)。完整全量词等价：Serre绝对一致性⇔所有非CM E/Q、二次χ及Q同源于E×E^χ的单个B/Q，其几何主极化模自同构类数统一有界⇔仅G_Q固定的这些类数统一有界。任单个原异常p给一真实有理B并至少(p−1)/4个不等价G_Q固定类，代表都在同一原Cartan二次域；未把不变类误写成Q上主极化。反向由Arai固定ℓ及假设uniform给M²M₂的整代数、统一degree≤M⁸的格饱和与二元正定整形约化，控制整个二次K上的E²同源类。归约不依赖Bombieri–Lang，原计数绝对上界仍完全开放；此不是完成标准的证明。
+
 此前完整页面保存在[2026-12-08-open-before-classtowers.md](notes/2026-12-08-open-before-classtowers.md)；未付量词均保留。
 
 **R2119-ordinary-class-towers-of-quadratic-fields-in-the-full-original-division-field**（已证明）：[完整证明](results/R2119-ordinary-class-towers-of-quadratic-fields-in-the-full-original-division-field.md)。同一原非CM E/Q的全挠点域T与任二次F的普通Hilbert类群>37主部分在线性上无交：T∩H_F^{>37}=F；任处处普通未歧pro-r塔(r>37)及迭代>37阿贝尔类塔亦然。有限真实坐标相邻核取出非零反不变类字符，异ℓ由其自身纯pro-r惯性杀完整Cartan r-Sylow；own r即使已离开modr²正规化子，真实doubled-LT野惯性的非零无迹环面分量仍杀每一首存层。不同二次字段的普通类群主部分在T上直积独立；任有限原division L含这些字段，单个联合ideal norm Cl(L)→∏Cl(F_i)_{>37}满射，无[L:F_i]素性要求。原标记b类及四类同阶可同时lift为真实norm；没有把extension of ideals混作norm，也没有给这些变动类群绝对界。
