@@ -359,3 +359,7 @@
 2026-12-08 10:41:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-08 10:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜新增 .github/workflows/rank2-five-adic-old-theta-rows.yml，用部分稀疏检出在公开 Actions 核验R1403的5进相位、完整三平移、三次投影与六核整式；固定源及脚本哈希，输出仅留run与摘要哈希。R1402 run48042191597/job147394087839成功，10:41:03实际拉取398f924e15265bc2bd77b6ec56928ffbabbd6ac4，两README无差异，formal476749886e626f82512fa7d50000c8b3eb93a5b9。
+
+2026-12-08 10:59:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1403。从E25与E−200的原2、3、5局部向量恢复degree30参考，齐次平移条件和非零CRT槽证明参考中心非零；完整六平移给degree120整行与六个CM核，target首项35z⁶。原惰性p≡11模12的系数非零充分推出E−200通常主部有限，现与E−648形成同微分同物理位的固定二元检验，仍待无穷p不同时为零。终端中断期间由稀疏 Git 工作流登记完整源稿。
+
+2026-12-08 10:59:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

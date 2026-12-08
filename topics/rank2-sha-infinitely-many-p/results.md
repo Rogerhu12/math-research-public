@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1403（第二条秩二曲线的完整五进原向量、六核截面及同位首数位）**。从E25与E−200的原2、3、5局部向量恢复degree30参考，齐次平移条件和非零CRT槽证明参考中心非零；完整六平移给degree120整行与六个CM核，target首项35z⁶。原惰性p≡11模12的系数非零充分推出E−200通常主部有限，现与E−648形成同微分同物理位的固定二元检验，仍待无穷p不同时为零。[完整证明](results/R1403-the-five-adic-old-vector-and-the-six-sigma-factors-for-the-second-rank-two-curve.md)。
+
 - **R1402（多个原分裂CM射线上的同一定中心原函数与同时整性）**。在任意有限研究素数集合上构造同一固定二次域群环元素，完整保留各Euler因子；非平凡其他素数角色块自动可除，故同时整性只要求原曲线各中心导数为零，无需未知扭曲的消失。付清所有反位分母并给真实复处上界，仍缺迫使联合整性失效的额外估计。[完整证明](results/R1402-simultaneous-integrality-of-the-centered-primitive-on-products-of-the-original-split-cm-rays.md)。
 
 - **R1401（完整原 theta 行的两个显式整多项式与物理首数位）**。把全部原六平移降至共同72度标架，精确识别次数12、11的整多项式 P0、P1；半周期、三进平移和全部乘子逐项保留。固定幂级数改元给两类原研究素数的首数位及模 p² 完整式，target 零阶接触恰排除唯一顶阶异常分母；惰性 p≡11 mod12 的指定系数为单位即可满足通常主部有限的原判据。有限代数恒等式通过含完整源/脚本哈希的 Actions 48035608026 校验，尚未证明所需系数在无穷多个 p 非零。同号补篇已并入完整六核 sigma 乘积、椭圆单位范数以及原 Fourier 标签的父点旋转。[执行凭据](notes/2026-12-08-actions-certificate-for-the-two-complete-old-theta-polynomials.md)。[完整证明](results/R1401-two-integral-polynomials-for-the-complete-old-theta-row-and-its-first-physical-carry.md)。
