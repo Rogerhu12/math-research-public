@@ -1,5 +1,5 @@
 {
-  "entry": "routes.py",
+  "entry": "marks.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -121,25 +121,22 @@
       "topics/visible-flex-new-mechanism/scripts/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
       "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
     ],
-    "routes.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_saved_near_double_normal_pairs_of_the_registered_spline_torus_by_certified_true_material_paths.py",
-      "56b430fe233409705592ad5cff22bd2b2d1e3ae7"
+    "marks.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_prove_material_motion_on_the_registered_complete_time_spline_torus_by_exact_inverse_residuals_and_both_quaternion_bounds.py",
+      "c4d21e2c9c4e6d23f6cf32b62c801a53270d3cd1"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Use the proved complete physical path lengths to reduce only the outstanding remote space-time pairs",
-  "additional_previous": [
-    [
-      16162963315,
-      "4c93dd64e95005b04e4f5db63a31146938954be119336619b438b8b16341135a"
-    ]
-  ],
+  "subject": "Complete the unexecuted rational mark proof with the measured absolute world control bound",
+  "additional_previous": [],
   "restore_members": [
     "world-time-spline-sites.bin",
+    "registered-chart-spline-sites.bin",
     "certified-spline-radius.txt",
-    "remaining-doubly-normal-material-pairs.txt"
+    "continuous-chart-coverage.txt",
+    "continuous-spatial-coverage.txt"
   ]
 }
