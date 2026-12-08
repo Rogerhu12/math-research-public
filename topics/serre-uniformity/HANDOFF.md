@@ -15,3 +15,13 @@
 本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：ring_class_trace
+
+**R2119-ring-class-traces-at-a-genuine-pole-and-central-vanishing-in-the-eisenstein-field**（已证明）：[完整证明](results/R2119-ring-class-traces-at-a-genuine-pole-and-central-vanishing-in-the-eisenstein-field.md)。同一原非整曲线每个实际p^j层的d=(12,p+1)/2项eta迹落预定H_{p^j}(K)，j≥2比前层增秩≥φ(p^{j−1})；j=1只保留明确未分歧三次例外。K=Q√−3时六项迹落唯一半环类域L_j，强制一个exact-conductor p^j的CM Hecke中央零点；所有tame角色同根数(−1)^{j−fε}W(Bε)。正根数奇偶支给固定p、固定Δ模六次幂的必终止中央值检验及深度界。旧固定类/cube覆盖不重计；变p、变Δ的绝对非消失仍未支付。
+
+全p^j轨道的2/3/6项残式及Φ5Φ6不消失已逐项推导；前层野惯性、首层Hilbert三次例外、CM两型群代数分解和局部√−3二号均保留。直接核Jia已发表Theorem1、Li–Xu期刊记录及指定原文命题；Mellin有效尾界配合逐层交错检验保证终止而不声称统一阈值。
+
+本次实际同步：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

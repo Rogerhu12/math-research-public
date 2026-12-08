@@ -247,3 +247,8 @@ d=19/43/67/163，取同一原CM参考的普通小素数ℓ=(d+1)/4=5/11/17/41。
 同一非整原曲线、实际p≡1(3)、ℓ^a∥p+1和F=D^{C_{ℓ^a}}中，所有Selmer局部下降缺陷只在δ=τ^{v_p(Δ)/3 mod2}一个明确角色，其他角色的restriction严格同构；实际两和支持给至少ceil√(2m−2)−1个保留维数。p≡1(12)时δ=1，所以每个p=2ℓ^a−1>37都强制指定pair {B^(p),B^(pd_K)}的有理ℓ-Selmer维数之和≥1，不需ℓ>2√p、局部无ℓ扭或极点深度下界。其余Selmer空间未证明消失，不能排除全部原p。
 核验与边界：逐段核了Hasse系数、原自身p惯性全C、D_p/F_p全分歧及残域F_{p²}；好模型的唯一二号作用精确给δ，使用Weil–Châtelet局部核而非错误的torsion-H¹核。一般p≡3(4)明确用p*=−p，只有m=2时全局F=K√p。任意a结论延伸母稿a=1且不把小ℓ=5,7纳入未经证明的严格类群比较。
 实际pull回执：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。
+
+2026-12-08 23:58:55 UTC / Astra-serre-272e3495-20261206：results/R2119-ring-class-traces-at-a-genuine-pole-and-central-vanishing-in-the-eisenstein-field.md完整证明及接续记录同步。
+同一原非整曲线每个实际p^j层的d=(12,p+1)/2项eta迹落预定H_{p^j}(K)，j≥2比前层增秩≥φ(p^{j−1})；j=1只保留明确未分歧三次例外。K=Q√−3时六项迹落唯一半环类域L_j，强制一个exact-conductor p^j的CM Hecke中央零点；所有tame角色同根数(−1)^{j−fε}W(Bε)。正根数奇偶支给固定p、固定Δ模六次幂的必终止中央值检验及深度界。旧固定类/cube覆盖不重计；变p、变Δ的绝对非消失仍未支付。
+核验与边界：全p^j轨道的2/3/6项残式及Φ5Φ6不消失已逐项推导；前层野惯性、首层Hilbert三次例外、CM两型群代数分解和局部√−3二号均保留。直接核Jia已发表Theorem1、Li–Xu期刊记录及指定原文命题；Mellin有效尾界配合逐层交错检验保证终止而不声称统一阈值。
+实际pull回执：run48167530304/job147909341387 actual git pull --rebase：公2026-12-08T23:37:00Z已读a8ae5f415467c799cf7f6417d3dbb2ea9d239720，私2026-12-08T23:37:07Z已读a3ac70afa6f1a6babb3b5dbec5d65e15c874d6a9；根/题/私根README blob核对无变。

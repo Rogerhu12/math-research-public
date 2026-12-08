@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-ring-class-traces-at-a-genuine-pole-and-central-vanishing-in-the-eisenstein-field**（已证明）：[完整证明](results/R2119-ring-class-traces-at-a-genuine-pole-and-central-vanishing-in-the-eisenstein-field.md)。同一原非整曲线每个实际p^j层的d=(12,p+1)/2项eta迹落预定H_{p^j}(K)，j≥2比前层增秩≥φ(p^{j−1})；j=1只保留明确未分歧三次例外。K=Q√−3时六项迹落唯一半环类域L_j，强制一个exact-conductor p^j的CM Hecke中央零点；所有tame角色同根数(−1)^{j−fε}W(Bε)。正根数奇偶支给固定p、固定Δ模六次幂的必终止中央值检验及深度界。旧固定类/cube覆盖不重计；变p、变Δ的绝对非消失仍未支付。
+
 **R2119-the-single-local-selmer-character-and-the-prime-power-half-of-p-plus-one**（已证明）：[完整证明](results/R2119-the-single-local-selmer-character-and-the-prime-power-half-of-p-plus-one.md)。同一非整原曲线、实际p≡1(3)、ℓ^a∥p+1和F=D^{C_{ℓ^a}}中，所有Selmer局部下降缺陷只在δ=τ^{v_p(Δ)/3 mod2}一个明确角色，其他角色的restriction严格同构；实际两和支持给至少ceil√(2m−2)−1个保留维数。p≡1(12)时δ=1，所以每个p=2ℓ^a−1>37都强制指定pair {B^(p),B^(pd_K)}的有理ℓ-Selmer维数之和≥1，不需ℓ>2√p、局部无ℓ扭或极点深度下界。其余Selmer空间未证明消失，不能排除全部原p。
 
 **R2119-selmer-descent-of-the-original-rotation-support-and-two-specified-quadratic-pairs**（已证明）：[完整证明](results/R2119-selmer-descent-of-the-original-rotation-support-and-two-specified-quadratic-pairs.md)。任非整原E真p、ℓ≥5且ℓ^a∥p+1，F=D^{C_{ℓ^a}}度2m；同一原轨道角色投影S_T仍两和覆盖，故|S_T|²≥2(m−1)+自逆数。原B在正常D中无ℓ挠，global H¹限制同构；p外全未歧的formal/Lang/component论证含v|ℓ，own p至多e|3个位每处缺≤2维，得dim Selℓ(B/F)≥|S_T|−2e。无localℓ挠时所有S_T角色完整下降；p1mod3且ℓ2mod3或ℓ>2√p自动。p=2ℓ−1时F=K√p，两Q扭簇{B,B^K}和{B^p,B^{pK}}各有非零Sel；实际signed点若torsion则ordℓ/2ℓ两整轨全出现、原秩≥p−1。严格λ条件给同一X=M(B[λ],√p,√dK)上s_t≤1+r_t，含ℓ坏；任全正根号簇须相应class分量非零，四正时ℓ²|h(X)。负根簇非零由parity自动、旧大分母已有signed点，均不重计排除；浅层及高角色约束仍无全称消失输入。
