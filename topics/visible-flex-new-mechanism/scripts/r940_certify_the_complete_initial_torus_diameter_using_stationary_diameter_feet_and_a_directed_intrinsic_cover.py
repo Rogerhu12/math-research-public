@@ -63,6 +63,12 @@ def main():
     subprocess.run(['./whole-net'],check=True)
     cells,leaves,unresolved,depth,cfail,ncalls,tested,lo,hi,den=map(int,Path('actual-integer-intrinsic-net-bounds.txt').read_text().split())
     d0=F(isqrt(lo),den);d1=F(isqrt(hi)+1,den)
+    stations=np.fromfile('directed-initial-position-normal-and-material-grid.bin',dtype='<i8').reshape(-1,17)
+    if len(stations)!=leaves:raise ValueError('unrecorded cover station')
+    speeds=list(map(int,Path('whole-grid-parameter-speeds.txt').read_text().split()))
+    np.savez_compressed('directed-initial-position-normal-and-material-grid.npz',integer_stations=stations,
+                        coordinate_denominator=den,derivative_upper_millionths=np.array(speeds),
+                        unresolved=unresolved,curvature_upper=2,net_radius=np.array([3,125]))
     # At either true diameter foot the ambient chord direction is normal.
     # A global bound 2 on the principal curvatures thus costs at most
     # (2/2) * ell^2 on each of the two tangent geodesics to a net station.

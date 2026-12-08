@@ -9,6 +9,9 @@ M extra_matrix{};V extra_origin{};
 vector<Term> extra;
 struct Box{ll a[3],b[3];};
 vector<Box> samples;
+ofstream station_stream;
+int source_patch=0;
+double parameter_speed[2]={0,0};
 ll cells=0,failed=0,center_fail=0,nodes=0,pairs=0,point_tests=0;
 int maxdepth=0;double actual_radius=0;
 J final_surface(const J&raw){
@@ -22,8 +25,8 @@ J final_surface(const J&raw){
     }
     return q;
 }
-void cover(const Cell&cell,int depth,int ix,int iy){
-    cells++;maxdepth=max(maxdepth,depth);bool good=false;double rad=1e99;int axis=depth%2;
+void cover(const Cell&cell,int depth,int ix,int iy,long long uidx=0,long long vidx=0){
+    cells++;maxdepth=max(maxdepth,depth);bool good=false;double rad=1e99,su=0,sv=0;int axis=depth%2;
     try{
         J q=final_surface(hull(cell));V crossv=cross(q[1],q[2]);I area=rt(norm2(crossv));
         if(lo(area)<=0)throw 9;V n=mul(inv(area),crossv);
@@ -33,6 +36,7 @@ void cover(const Cell&cell,int depth,int ix,int iy){
             I c=I(.5*a),g0=g+c*e,h0=h+c*b,off=f+c*m;
             good=good&&lo(g0)>0&&lo(g0*h0-sq(off))>0;
         }
+        su=hi(I(96)*rt(g));sv=hi(I(32)*rt(h));
         I U=I(ldexp(1.,-ix))*rt(g),V0=I(ldexp(1.,-iy))*rt(h);
         axis=hi(U)>hi(V0)?0:1;rad=hi(I(.5)*(U+V0));
         good=good&&rad<=lo(mesh_width);
@@ -44,6 +48,14 @@ void cover(const Cell&cell,int depth,int ix,int iy){
                 b.a[k]=(ll)floor(lo(q[0][k])*quant)-3;b.b[k]=(ll)ceil(hi(q[0][k])*quant)+3;
                 if(abs(b.a[k])>500*quant||abs(b.b[k])>500*quant||b.a[k]>b.b[k])throw 20;
             }
+            V cc=cross(q[1],q[2]);I ja=rt(norm2(cc));if(lo(ja)<=0)throw 7;
+            V nn=mul(inv(ja),cc);ll rec[17]={(ll)source_patch,ix,iy,uidx,vidx};
+            for(int k=0;k<3;k++){
+                rec[5+2*k]=b.a[k];rec[6+2*k]=b.b[k];
+                rec[11+2*k]=(ll)floor(lo(nn[k])*quant)-3;rec[12+2*k]=(ll)ceil(hi(nn[k])*quant)+3;
+            }
+            station_stream.write((char*)rec,sizeof rec);
+            parameter_speed[0]=max(parameter_speed[0],su);parameter_speed[1]=max(parameter_speed[1],sv);
             samples.push_back(b);actual_radius=max(actual_radius,rad);return;
         }catch(int){center_fail++;}
     }
@@ -52,8 +64,8 @@ void cover(const Cell&cell,int depth,int ix,int iy){
     if(ix>iy+4)axis=1;if(iy>ix+4)axis=0;
     Cell l=cell,r=cell;
     for(int j=0;j<6;j++){auto seg=divide(cell.nets[j],axis);l.nets[j]=seg.first;r.nets[j]=seg.second;}
-    cover(l,depth+1,ix+(axis==0),iy+(axis==1));
-    cover(r,depth+1,ix+(axis==0),iy+(axis==1));
+    cover(l,depth+1,ix+(axis==0),iy+(axis==1),axis==0?2*uidx:uidx,axis==1?2*vidx:vidx);
+    cover(r,depth+1,ix+(axis==0),iy+(axis==1),axis==0?2*uidx+1:uidx,axis==1?2*vidx+1:vidx);
 }
 Box combined(Box a,const Box&b){
     for(int i=0;i<3;i++){a.a[i]=min(a.a[i],b.a[i]);a.b[i]=max(a.b[i],b.b[i]);}
@@ -116,11 +128,14 @@ int main(){
     ifstream groupsin("new-groups.txt");for(auto&arr:groups)readgroup(groupsin,arr);
     ifstream more("extra-ambient-stage.txt");readgroup(more,extra);extra_origin=readV(more);extra_matrix=readM(more);
     if(!f||!groupsin||!more)return 7;
+    station_stream.open("directed-initial-position-normal-and-material-grid.bin",ios::binary);
     for(int i=0;i<(int)patches.size();i++){
-        cover(patches[i],0,0,0);
+        source_patch=i;cover(patches[i],0,0,0);
         if(i%256==0)cout<<"COVER "<<i<<" "<<cells<<" "<<samples.size()<<" "<<failed<<endl;
     }
-    if(samples.empty())return 8;
+    station_stream.close();if(!station_stream||samples.empty())return 8;
+    ofstream bounds_file("whole-grid-parameter-speeds.txt");
+    bounds_file<<(ll)ceil(parameter_speed[0]*1000000)+3<<" "<<(ll)ceil(parameter_speed[1]*1000000)+3<<"\n";
     idx.resize(samples.size());iota(idx.begin(),idx.end(),0);build(0,idx.size());scan(0,0);
     ofstream out("actual-integer-intrinsic-net-bounds.txt");
     out<<cells<<" "<<samples.size()<<" "<<failed<<" "<<maxdepth<<" "<<center_fail<<" "<<pairs<<" "<<point_tests<<" "
