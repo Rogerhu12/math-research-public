@@ -1,0 +1,77 @@
+name: Price exterior material response with the full signed symbol
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-physical-high-trial-response.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_harmonic_transfer.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_refined_source.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_weighted_force.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_joint_source.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47927124421
+          github-token: ${{ github.token }}
+          pattern: material-eight-shard-*-47927124421
+          path: ${{ runner.temp }}/prices/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48044857846
+          github-token: ${{ github.token }}
+          name: narrow-physical-meridian-collars-48044857846
+          path: ${{ runner.temp }}/prices/narrow
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48042985417
+          github-token: ${{ github.token }}
+          name: angular-output-of-the-reconstructed-meridian
+          path: ${{ runner.temp }}/prices/original
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48018531793
+          github-token: ${{ github.token }}
+          name: unshifted-signed-source-traces-48018531793
+          path: ${{ runner.temp }}/prices/mesh
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          cd "$RUNNER_TEMP/prices"
+          OPENBLAS_NUM_THREADS=1 python "$notes/r508_physical_material_integral/material_terminal_harmonic_transfer.py" . | tee angular-price.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-high-output-of-two-reconstructions-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/prices/angular-price.json
+            ${{ runner.temp }}/prices/outside-*.npz
+          retention-days: 2
