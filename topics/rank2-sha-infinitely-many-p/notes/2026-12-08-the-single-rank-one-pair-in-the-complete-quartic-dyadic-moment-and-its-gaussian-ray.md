@@ -68,34 +68,34 @@ The comparison for $w'$ proves $D_{w'}(0)\ne0$. For each of the four analytic-ra
 Choose a Gaussian prime ideal in the ray of $h_0=1+10j$ modulo a sufficiently deep fixed modulus supported at $2,3,5$ and divisible by 24. Class number one gives its generator $\beta=x+yj\equiv h_0$ in this ray. The degree-two prime ideals have density zero, the ray has positive density, and passage to rational primes has fibers of size at most two. The resulting rational primes $p=N\beta$ have positive lower density, satisfy $p\equiv5\bmod24$, and have no companion moving place. One has $x$ odd, $v_2(y)=1$, $\beta\equiv1+j\bmod3$, and $\beta\equiv1\bmod5$ on the indicated depth-zero type. The two Gaussian eigenvalues at $p$ have valuations one and zero. The ray may be chosen sufficiently deep that the entire matrices on the old vectors equal the fixed matrices just used, including their scalar factors.
 
 Define $f_d=R((\beta^{-d})^{(p)})f$, with the rational quaternion acting at all finite primes other than $p$. At each good prime different from $p$ it preserves the spherical root; in particular $f_0=f$, $f_1=v$. The exact local identity
-$
+$$
                \delta\beta\delta^{-1}=N\beta\,\beta^{-1}
-$
+$$
 determines both possible return scalars. At 2 the two lines in (2) have $\delta$ action $+1$, since $\Omega_2(\delta)=1$ and a cubic character trivial on scalars has $\kappa_2(\delta)=1$. Thus both the original vector and its $\beta$-image are fixed by $\delta$, and the trivial central character gives $\pi_2(\beta)^2e_0=e_0$. This argument retains the original dyadic determinant twist. At 3, $\delta$ fixes the original vector and both of the real-parameter lines supporting its transform, as proved above. The same identity gives the full return scalar $+1$ there. At 5 the entire quinary vector is already fixed. Consequently one has the equality of vectors at every integral or negative index
-$
+$$
                       f_{d+2}=f_d.                                    \tag{5}
-$
+$$
 Their old projections alternate exactly between (1) and the original $(-200,25)$ pair on every principal study test. The period-two assertion in (5) holds even on the old components that the principal torus integral kills.
 
 Choose $i^2=-1$ in $\mathbf Q_p$ so that $c=(x+iy)/(x-iy)$ has valuation one. With $t$ the old physical slope in $N(t)=-1$ use
-$
+$$
           z=(t-i)/(t+i)=\delta v,\qquad
           L(z)=2\log_p\big((1+z)/(1-z)\big).
-$
+$$
 Here $v\in\mathbf P^1(\mathbf Q_p)$ because conjugating $t$ replaces it with $-1/t$ and sends $z$ to $-z$. The $\beta$-action $t\mapsto(y+xt)/(x-yt)$ multiplies $v$ by $c$, and the native logarithm is $L(z)$. On the two endpoint directions use the continuous extension $L(0)=L(\infty)=0$. Write $\mu_d^{\rm u}$ for the restriction of the actual stabilized distribution of $f_d$ to $v\in\mathbf Z_p^\times$, and put
-$
+$$
    m_{d,n}=\int_{\mathbf Z_p^\times}u^n\,d\mu_d^{\rm u}(u),
            \qquad w_n=c^n/\alpha,\qquad
    M_d=\int_\mathcal C\ell\,d\mu_{\alpha,f_d}.
-$
+$$
 For either original tensor one obtains the full expression
-$
+$$
  M_d=\int_{\mathbf Z_p^\times}L(\delta u)\,d\mu_d^{\rm u}(u)
        +8\sum_{\substack{n\ge1\\n\ {\rm odd}}}
              \frac{\delta^n}{n}
              \frac{w_n m_{1-d,n}+w_n^2m_{d,n}}{1-w_n^2},
                       \qquad d=0,1.                                  \tag{6}
-$
+$$
 To check the geometry, the old root is the central vertex on the Gaussian apartment. In the annulus $v=c^k u$ with $u$ a unit, a unit disk of depth $r\ge1$ has depth $r+|k|$ relative to the old root. On all sufficiently deep disks this holds also for its unique predecessor. Rational left invariance then identifies the induced distribution with $\alpha^{-|k|}\mu^{\rm u}_{d+k}$ on the unit disks. The rational $\delta$ maps $t$ to $-t$ and $z$ to $1/z$, and transforms $f_d$ into $f_{-d}=f_d$ with scalar $+1$ by its old and central actions; it interchanges opposite annuli without changing the test. At either endpoint $L$ vanishes simply, so a remaining depth-$r$ cap contributes $O_p(p^{-r/2})$: differences of test values gain depth $r$, while the shadow bound costs only $r/2$, and the same bound holds upon further refinement by the ultrametric inequality. For $k>0$ expand $L(\delta c^ku)=4\sum_{n\ {\rm odd}}(\delta c^ku)^n/n$. Each $u^n$ is integral and uniformly Lipschitz on unit disks. The distribution integrals of these tests are bounded independently of $n$ at a fixed $p$, by the same refinement estimate. The series therefore converges and may be integrated term by term. Pair the two annuli and sum first over positive odd $k$ and positive even $k$, using the exact original (5). This proves the coefficient 8 and both denominators of (6). [The original Gaussian boundary calculation](https://github.com/Rogerhu12/math-research-public/commit/6e4071d31415c0267f6c7cedaf1db4c23a21bb19).
 
 The nonzero value (3) is $M_1$. The primary-group implication for $E_{-200}$ requires $M_0\ne0$. Formula (6) retains the two original unit annuli and exhibits the two different tests on the complete arithmetic distributions.
