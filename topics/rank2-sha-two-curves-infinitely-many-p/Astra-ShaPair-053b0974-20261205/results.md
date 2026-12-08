@@ -199,3 +199,8 @@
 ## 第98补篇
 
 [第98：完整未平方Brandt函数与原Miller值已在同一标准四输入elliptic net S=(P,iP,Q,iQ)内逐项表达。四色二阶矩的全部校正为(4xPxQ)^Kq，原C为−363^(−2b)乘两个指定net值之比；两实际标记间的等式仍未证明。](results/R57-ninety-eighth-supplement-the-two-original-readings-in-one-elliptic-net-for-the-fixed-points.md)
+
+
+## 第99补篇
+
+[第99：固定norm-one母函数严格等于四个双线性theta比的完整乘积（常数+1）；全部非轴及两轴étale线范数已用真实2q纤维的椭圆1/y函数计算。所有常数再消为单一Lattès resultant的二挠交叉比，真实Miller correction完整保留；原B与C比较仍缺。](results/R57-ninety-ninth-supplement-four-bilinear-sections-and-all-reciprocal-elliptic-fibres-of-the-complete-marked-norm.md)
