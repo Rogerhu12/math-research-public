@@ -109,3 +109,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 任原p≡5mod6、3∥p+1，把真实p+1邻点分三色，原二标签经共同三kernel差给每色κ=mκ(R)。所选色场不含原2根且精确torsion条件时真色和无限阶；δ1以B4自足rank0全付，δ−3仅留t/t+1∈2Q³。原p好二扭以色场p真歧/原2根场未歧覆盖δ=K五域支。两个实际Fourier点在D=Q√−3d_K的明确B_{b/d²},B_{bd²}下降；K≠Q√−3两点都无限阶、非平类时在Dζ3非同源。包含整J、孤立首层及11mod12；未冒称几何非同源或所有torsion例外已消。
 核验：72eb7f21/18580全文root/global双审；共同kernel差/色cocycle、纯三次域、B4自足rank0及δ−3两比值逐算；p处good SS真惯性与Fourier正负坐标核；旧R2119有理两靶全文首定理/条件比对。
 实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing.md完整证明及五表同步。
+同一W_p的三Kummer类在严格小域S=Q(E[2],√p,μ3)恰原负half分点多项式G_-(e_j)/G_-(e_k)，Vélu给p/4幂，逐G_S轨道trace/corestriction付S内等式；镜域χ与原2标签χ差−3p，故全球/3处真类restriction无损。v₃J≥10且短式B非Q₃立方或原K₃=Q₃√−3时，共同good模型depth>3/2、真实2p étale比较及参考CM半集对称迫γ₃为cube。18导子降至2；合已付2处删除给同一普通Hilbert三扩张/Cl(k)检验，未假定γ非零。
+核验：dd2509b5/14618完整修订源root全文核，height提出并审trace/Cor补丁；Vélu divisor、两χ及CM中央化、same semilinear descent、差单位和m≥11/6逐步核；Stacks09ZL全文根读。
+实际pull回执：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。

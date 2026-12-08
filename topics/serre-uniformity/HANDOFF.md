@@ -1,6 +1,6 @@
 # Serre uniformity 接续
 
-会话Astra-serre-272e3495-20261206。全体非CM E/Q绝对异常素界或完整无界反例族尚未完成，持续原任务。此前本页逐字归档[HANDOFF-archive-2026-12-08-before-dualratio.md](HANDOFF-archive-2026-12-08-before-dualratio.md)，早先所有结论和未付量词沿归档保留。
+会话Astra-serre-272e3495-20261206。全体非CM E/Q绝对异常素界或完整无界反例族尚未完成，持续原任务。此前本页逐字归档[HANDOFF-archive-2026-12-08-before-halfpoly.md](HANDOFF-archive-2026-12-08-before-halfpoly.md)，早先所有结论和未付量词沿归档保留。
 
 ## 规则与同步
 
@@ -8,7 +8,7 @@
 
 ## 最新已正式完成
 
-上一root已核main为f35d1bf75687ee040c7badb8eb21a596b18c38c7；更早结论见[results](results.md)和归档，不重计。原p扫描DONE，不扩有限扫描。
+上一root已核main为f59f9b6dbcaa1684f45f88d65c9b2d04c9096bc7；更早结论见[results](results.md)和归档，不重计。原p扫描DONE，不扩有限扫描。
 
 - oddpole：298bccacc184e0a018247fec293093e1d118da33；[完整证明](results/R2118-the-odd-pole-layer-controls-the-original-exceptional-radical.md)；已immutable全文核同。
 - hilbertpower：281a9b771b011e7e6af1df859df537b99242d7e5；[完整证明](results/R2118-complete-prime-powers-in-the-fixed-dyadic-comparison.md)；已immutable全文核同。
@@ -24,6 +24,8 @@
 - threeKummer：d5b7bc2f683d26231954c88a5bcccf314e0e5612；[完整证明](results/R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor.md)；已immutable全文核同。
 - Kcmsel：2608095625f0d0ca47e73b1c5bf640005878ed97；[完整证明](results/R2119-cubic-residue-matrices-for-an-isolated-exceptional-prime.md)；已immutable全文核同。
 - ray18：f35d1bf75687ee040c7badb8eb21a596b18c38c7；[完整证明](results/R2119-the-actual-cubic-descent-field-and-its-conductor-dividing-eighteen.md)；已immutable全文核同。
+- dualratio：b1805900c7b8032522a6a568404eb499bfbda259；[完整证明](results/R2119-the-exact-dual-three-isogeny-selmer-ratio-on-the-five-field-neighbors.md)；已immutable全文核同。
+- threecolor：f59f9b6dbcaa1684f45f88d65c9b2d04c9096bc7；[完整证明](results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md)；已immutable全文核同。
 
 ## 正在核读/推进
 
@@ -38,30 +40,14 @@
 [open](open.md)、[GAPS](GAPS.md)：任大D/U/R、浅pole与孤立大p、同CM比较任大p、原half未被强迫且两端任大、指定Q纤维增秩、ordinary/off-diagonal unit全部相容。generic秩零、固定域/固定S有限、真实支撑下界均不替代绝对界。每条结论后继续下一个，不因执行环境、时长、阶段报告或输入不足停下。
 
 
-## 新完成：dualratio
+## 新完成：halfpoly
 
-**R2119-the-exact-dual-three-isogeny-selmer-ratio-on-the-five-field-neighbors**（已证明）：[完整证明](results/R2119-the-exact-dual-three-isogeny-selmer-ratio-on-the-five-field-neighbors.md)。五域孤立p≡5mod12的实际C±上，全部pole四类型及2/3/p/d/∞局部像精确计算；任意普通Cl的V±、有限矩阵D±给两Selmer。Cassels有向差s+−s−=a−b+η+e，原邻点rank≥1给各单边rank门，t0两核各自非零。h(F−)素3时两模24的小矩阵都撤实单位测试，双split pole任意多仍平衡方阵必奇异；p17单pole给真实unit消去后的明确三次剩余。含9部class、负3局部所有例与真实a3约束，无数值p扫描，无Sha假设。
+**R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing**（已证明）：[完整证明](results/R2119-the-actual-half-division-polynomial-and-ternary-kummer-vanishing.md)。同一W_p的三Kummer类在严格小域S=Q(E[2],√p,μ3)恰原负half分点多项式G_-(e_j)/G_-(e_k)，Vélu给p/4幂，逐G_S轨道trace/corestriction付S内等式；镜域χ与原2标签χ差−3p，故全球/3处真类restriction无损。v₃J≥10且短式B非Q₃立方或原K₃=Q₃√−3时，共同good模型depth>3/2、真实2p étale比较及参考CM半集对称迫γ₃为cube。18导子降至2；合已付2处删除给同一普通Hilbert三扩张/Cl(k)检验，未假定γ非零。
 
-核验：b7aa9b48/27229全源root/height独审、global局部/Cassels专审；BES Prop28/(17)/(21)及BKLOS Prop4.1/6.1/(9.2)根读primary；Q3两空间/各生成、全部pole与two branches逐项核；四个mod9 s²=c精确8次幂根独算。
-
-
-下一完整源：三色18580 blob72eb7f2145d7d97f2a7949c0a914a2e1d87d11b7已height冻、global全文独审通过，root已收开始全审；global半分点polynomial/ternary actual cube更强稿在写，未经完整审不计。ray18 f35d1bf7已immutable核同。root继续正式窗，其余main HOLD。
+核验：dd2509b5/14618完整修订源root全文核，height提出并审trace/Cor补丁；Vélu divisor、两χ及CM中央化、same semilinear descent、差单位和m≥11/6逐步核；Stacks09ZL全文根读。
 
 
-09:56:09 dualratio候选3cdc38dd CAS UNKNOWN；immutable-main路径缺失、compare diverged/behind1确证未落；立即实际git pull --rebase job147367686205双仓完成，三README原blob无变（新回执如下），按fresh main重建并重推，不force。
-
-
-本次推前实际同步：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。
-
-
-## 新完成：threecolor
-
-**R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice**（已证明）：[完整证明](results/R2119-two-nontorsion-cubic-twists-from-one-original-three-color-slice.md)。任原p≡5mod6、3∥p+1，把真实p+1邻点分三色，原二标签经共同三kernel差给每色κ=mκ(R)。所选色场不含原2根且精确torsion条件时真色和无限阶；δ1以B4自足rank0全付，δ−3仅留t/t+1∈2Q³。原p好二扭以色场p真歧/原2根场未歧覆盖δ=K五域支。两个实际Fourier点在D=Q√−3d_K的明确B_{b/d²},B_{bd²}下降；K≠Q√−3两点都无限阶、非平类时在Dζ3非同源。包含整J、孤立首层及11mod12；未冒称几何非同源或所有torsion例外已消。
-
-核验：72eb7f21/18580全文root/global双审；共同kernel差/色cocycle、纯三次域、B4自足rank0及δ−3两比值逐算；p处good SS真惯性与Fourier正负坐标核；旧R2119有理两靶全文首定理/条件比对。
-
-
-后继：global half-division/3处真Kummer源已补S内trace/corestriction关键步骤，新冻结blobdd2509b5cfcdf0177773b1a7fcc89c20c27f3454共14618，旧5bf65f13770弃用；root待读新全文，不把大分裂域cube直接降小域。height五域显式norm1的p-ray cubic参数与两真实cube-sum，kummer原R/单邻有向Cassels差去全部pole支撑继续。dualratio b1805900已immutable全文核同。
+后继待审：height显式五域ray/两cube-sum冻结10595 blob0b8c74de96368f9c94886331a2e32386c5197d4c；global ordinary1728接触/同一个Gaussian b预算与另一3处CM近似已在写，尚未核成完整新结论；kummer已发现D上3Selmer余量不足排真正三色点，明确不计负面重复，转真实六次域2下降。三色f59f9b6d已immutable全文核同。
 
 
 本次推前实际同步：run47995037155/job147367686205 actual git pull --rebase：公2026-12-08T09:56:25Z已读b798c38980b0e1f6adbd2c7ff871f881807b8567，私2026-12-08T09:56:33Z已读541e4d42049c9cdbfece0b8ccdbebb19ba370b45；根/题/私根三README原blob无变，root已核实际回执与空差异。

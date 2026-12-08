@@ -1,0 +1,104 @@
+# The half of the original division polynomial and its ternary Kummer value near $j=0$
+
+Let $p>37$ be an actual nonsplit-normalizer prime of a non-CM elliptic curve $E/\mathbf Q$, with $p=5\bmod12$. Fix a rational short equation $y^2=x^3+Ax+B$, its discriminant $\Delta$ and $J=j(E)$. The fields and the point used here are
+$$
+ F=\mathbf Q(\sqrt{p\Delta}),\qquad k=\mathbf Q(\sqrt{-3p\Delta}),\qquad
+ W_p=(X,Y)\in B_{46656p^3/\Delta}(\mathbf Q).
+$$
+In particular $W_p$ is the specific signed half-set lift in [the marked three-isogeny theorem](./2026-12-08-the-marked-three-isogeny-and-the-ordinary-virtual-unit-of-an-actual-neighbor.md), formula (4). Put $\gamma_p=Y-\sqrt{46656p^3/\Delta}\bmod F^{\times3}$. Changing the chosen square root inverts its class. The curve coefficient $B$ in the short equation is nonzero, since $J\ne1728$.
+
+We give a formula for the actual global class using the abscissas of the $p$-division of $E$. It also tests its local triviality at three without a cubic-extension ambiguity. Its ternary consequence is the following. If
+$$
+ v_3(J)\ge10,\qquad
+ B\notin\mathbf Q_3^{\times3}\quad\hbox{or}\quad
+ K_{p,3}=\mathbf Q_3(\sqrt{-3}),                                      \tag{1}
+$$
+where the first inequality is required in both alternatives and $K_{p,3}$ denotes the completion of the original Cartan field, then $\gamma_p$ is trivial above three. Both alternatives are invariant under rational quadratic twist and rational change between short equations. The irreducible marked cubic of the [mirror conductor theorem](./2026-12-08-the-mirror-cubic-field-and-its-ray-conductor-for-the-actual-neighbor.md), if it exists, gives an extension of $k$ split at every place above three. Hence its conductor in that theorem divides $2\mathcal O_k$. If the dyadic factor is also absent, for example when $v_2(J)<8$, this same cyclic cubic is everywhere unramified. In that case $3\nmid h(k)$ forces $Y_p\in6C_p(\mathbf Q)$, where $C_p=B_{-1728p^3/\Delta}$ and $Y_p$ is the original signed neighbor. The same implication holds if the available splitting ideals span the minus part of the ordinary class group modulo three.
+
+## 1. A root-difference identity for an odd isogeny
+
+Write $T_i=(e_i,0)$ for the three nonzero two-torsion points. For a line $U\subset E[p]$ let
+$$
+ D_U(Z)=\prod_{Q\in (U\setminus\{0\})/\{\pm1\}}(Z-x(Q)).
+$$
+Let $e'_i$ be the abscissa of the image of $T_i$ on $E/U$, with the quotient differential normalized by pullback. Write its rational abscissa function as $f_U(x)$. On the source $x$-line its divisor gives
+$$
+ f_U(x)-e'_i=(x-e_i)
+  \prod_{Q\in(U\setminus\{0\})/\{\pm1\}}
+      \left(\frac{x-x(T_i+Q)}{x-x(Q)}\right)^2 .                    \tag{2}
+$$
+In fact the zero at $x=e_i$ is simple because the involution ramifies on both source and target there. Every other zero over the target's two-torsion abscissa is double on the $x$-line, with the pair $T_i\pm Q$ giving the same abscissa. The poles at the nonzero kernel abscissas are double, and the pole at infinity is simple. At infinity $f_U(x)/x$ tends to one by the normalized differential (use $x=t^{-2}+\cdots$). This fixes the constant in (2), independently of a possible additive translation on the target.
+
+For three different indices $i,j,k$ the chord through $Q$ and $T_i$ gives
+$$
+ x(T_i+Q)=e_i+\frac{(e_i-e_j)(e_i-e_k)}{x(Q)-e_i}.
+$$
+At $x=e_j$ the numerator inside the square in (2) is consequently $(e_j-e_i)(x(Q)-e_k)/(x(Q)-e_i)$. Thus
+$$
+ e'_j-e'_i=(e_j-e_i)^p
+             \left(\frac{D_U(e_k)}{D_U(e_i)D_U(e_j)}\right)^2 .
+$$
+The signs from replacing $x(Q)-e_a$ by $-(e_a-x(Q))$ disappear under the square. Dividing two such identities gives the orientation-sensitive formula
+$$
+ \frac{e'_i-e'_k}{e'_i-e'_j}=
+       \left(\frac{e_i-e_k}{e_i-e_j}\right)^p
+       \left(\frac{D_U(e_j)}{D_U(e_k)}\right)^4 .                    \tag{3}
+$$
+All the denominators here are nonzero, as a nonzero point of order $p$ cannot equal a two-torsion point up to sign.
+
+## 2. A single half polynomial detects the actual class
+
+Use the original negative half of the $p$-lines in the definition of $W_p$, and put
+$$
+             G_-(Z)=\prod_{h(U)=-1}D_U(Z).
+$$
+This monic polynomial has degree $(p^2-1)/4$ and lies in $\mathbf Q(\sqrt p)[Z]$. The Galois character of the signed partition is $(\cdot/p)$, and its kernel preserves this set of lines. Write
+$$
+              S=\mathbf Q(E[2],\sqrt p,\mu_3).
+$$
+It contains $F$ because $\sqrt\Delta$ is the discriminant radical of the three two-torsion abscissas. In $S^\times/S^{\times3}$ one has, up to the single inversion corresponding to the orientation of the radical,
+$$
+                  \gamma_p^{\ \pm1}
+                      =\left[\frac{G_-(e_j)}{G_-(e_k)}\right].         \tag{4}
+$$
+Indeed the marked three-isogeny formula (3) on $E/U$ gives the class of $P_U(i)$ as the ratio on the left of (3). All terms use the same orientation: transport of the ordered triple of two-torsion labels through the quotient and the normalized factor $a_U$ identifies the kernel generators with one fixed sign, independent of $U$, by §2 of that theorem. The scaling of the ordinate by $a_U^{-3}$ and the final twist by the cube of $\sqrt p$ do not change the classes. The negation of the sum corresponds to inversion. The Kummer map is a homomorphism; (3) over all the negative lines removes the original ratio since $p(p+1)/2$ is divisible by three. The fourth power on the right of (3) induces the identity modulo cubes. To see the identity over $S$ itself, separate the negative lines into $G_S$-orbits. For a representative $U$ the normalized quotient, the chosen two-mark and its transported point are defined over the stabilizer field $S(U)$. The Kummer class of its elliptic trace to $S$ is the corestriction of its Kummer class: choose an isogeny preimage over an algebraic closure, sum its translates over coset representatives, and take the coboundary of that sum to obtain the corestriction cocycle. On the cube radicands this corestriction is the field norm because the root of unity and the radical defining the descent are fixed over $S$. Consequently each elliptic orbit-sum contributes the product of its conjugate ratios already in $S^\times/S^{\times3}$, including the norms of any cube factors from the scalings. Multiplying these norms proves (4) in the stated small field without passing to the full division field and inferring descent of a cube from there.
+
+Here restriction to $S$ detects whether this class is zero; in particular a cube on the right of (4) implies that the original $Y_p$ belongs to $6C_p(\mathbf Q)$. The same assertion holds at a place of $\mathbf Q_3$ for the class at every place of $F$ above three. We prove the group-theoretic point in both cases. Let $l$ be $\mathbf Q$ or $\mathbf Q_3$, fix an algebraic closure, and form all indicated composita there. Denote by $L=l(\sqrt\Delta,\sqrt p,\mu_3)$ the elementary two-extension and put $S_l=L\,l(E[2])$. If $\gamma_p$ is nontrivial locally or globally, adjoining its cube root over $L$ gives a cyclic cubic extension, since descent from $L$ to $F$ has prime-to-three degree. For split $F\otimes l$ choose either factor; their classes are inverse. The marked cubic construction equivalently says that the conjugation action on this cubic Galois group over $L$ is the character of $l(\sqrt{-3p\Delta})/l$. This also follows directly: the quadratic involution of $F$ inverts the radicand class by its cube norm, and the action on $\mu_3$ contributes the sign of $-3$. In the special case that either radical is already split over $l$ its sign is just the trivial character.
+
+On the other hand, $\operatorname{Gal}(S_l/L)$ has order one or three, by the permutation action on $E[2]$ and $\sqrt\Delta\in L$. If it has order three, the conjugation action of $\operatorname{Gal}(L/l)$ on it is the sign of $\Delta$: the normal three-cycle subgroup in the permutation group of three letters is inverted precisely by an odd permutation. These two character actions differ, because $-3p$ is nonsquare over both $l=\mathbf Q$ and $l=\mathbf Q_3$ (at three it has odd valuation). A nontrivial cube-root extension of the former kind cannot be a subfield of $S_l$. This proves the required injectivity on the specified class, without claiming injectivity for every cube class under this cubic base change.
+
+## 3. Matching the true $2p$-division near the ternary CM fiber
+
+Normalize $v(3)=1$ and let $j_3=v(J)\ge10$. On putting $a=v(A)$ and $b_0=v(B)$ one has
+$$
+                           j_3=3a-2b_0 .
+$$
+Indeed $J=1728\cdot4A^3/(4A^3+27B^2)$, and $j_3>3$ forces $3a>3+2b_0$. Choose $\lambda^6=B,\ \tau^4=3$ in a finite Galois extension. Compare $E$ with the local curve $E_*:y^2=x^3+B$, using the very same coordinates on both curves,
+$$
+                   x=\lambda^2(\tau^2 x'-1),\qquad
+                   y=\lambda^3\tau^3 y' .
+$$
+The equation of $E_*$ becomes
+$$
+             y'^2=x'^3-(3/\tau^2)x'^2+(3/\tau^4)x'.
+$$
+It has good reduction: its reduction is $y'^2=x'^3+x'$ in characteristic three. The two additional terms on the right for $E$ are $(A/\lambda^4)\tau^{-4}x'-(A/\lambda^4)\tau^{-6}$. The equations, including their origins and group laws, coincide modulo the ideal of valuation at least
+$$
+                        m=j_3/3-3/2>3/2 .                              \tag{5}
+$$
+The two are consequently good elliptic schemes over the valuation ring. Their groups of $2p$-division points are finite étale, since $2p$ is invertible there. The identification on the common elliptic scheme modulo this ideal lifts uniquely to the finite étale groups over a henselian valuation ring. In particular corresponding geometric torsion sections, over a sufficiently large finite extension, agree modulo the same ideal. One can work throughout with a sufficiently large finite Galois extension containing all parameters and torsion coordinates. This uses the equivalence for finite étale algebras over a henselian pair, including the uniqueness of lifting homomorphisms. [Stacks Project, Lemma 15.13.2](https://stacks.math.columbia.edu/tag/09ZL)
+
+The identification respects the full local Galois action on the original short models. Indeed Galois acts through the same changes of the primed coordinates on the two sides. On $x'$ this is an affine map with unit linear term and integral constant: its possible translated constant is a unit times $(1-\xi)/\tau^2$, with $\xi$ a cube root of unity and $v(1-\xi)=1/2$ when $\xi\ne1$. On $y'$ the change is multiplication by a unit. Thus the common reduction at depth $m$ is equivariant, and uniqueness of the finite étale lifts proves the assertion. This argument does not require good reduction over the ground local field.
+
+Transport the actual nonsplit Cartan and negative half on $E[p]$ to $E_*[p]$ by this identification. The CM map $\omega:(x,y)\mapsto(\zeta_3x,y)$ on $E_*$ acts in this transported Cartan under either alternative in (1).
+
+* If $K_{p,3}=\mathbf Q_3(\sqrt{-3})$, take over this ramified quadratic field a residue-degree-one arithmetic Frobenius. It commutes with the $E_*$ endomorphism $\omega$ and belongs to the actual Cartan. Its determinant on $p$-division is $3\bmod p$, a nonsquare for $p=5\bmod12$. Hence it is a nonscalar Cartan element, and its centralizer is precisely that Cartan.
+* If $B$ is a noncube in $\mathbf Q_3$, its cube root generates a ramified cubic: the irreducible pure cubic is not Galois, whereas an unramified cubic would be Galois. The three-degree ramification persists after adjoining $\mu_3$ and after any further extension of degree prime to three. The curve $y^2=x^3+1$ becomes good over $\mathbf Q_3(\tau)$ by the displayed change for $\lambda=1$. Over a Galois extension of degree prime to three containing $\tau,\mu_3,\sqrt B$, it therefore has unramified prime-to-three torsion. The isomorphism from $E_*$ to this curve uses $\lambda^2,\lambda^3$, so its inertia on $E_*[p]$ contains $\omega$ or its inverse: an inertia generator for the remaining cubic multiplies $\lambda^2$ by a primitive cube root and fixes $\lambda^3$. An order-three element in the nonsplit normalizer lies in the Cartan, since the exterior quotient has order two.
+
+In either case the negative half-set is $\omega$-stable: its original rotation sign is the quadratic character of the determinant, and this order-three element has determinant one. On the CM short coordinates the three $e_i^*$ are the roots of $x^3=-B$, cyclically permuted by multiplication by $\zeta_3$. Write $G_-^*$ for the half polynomial of the transported set. Its roots are stable under that multiplication, and its degree $(p^2-1)/4$ is a multiple of three. Monicity gives $G_-^*(\zeta_3 Z)=G_-^*(Z)$. In particular the ratio for any two different $e_i^*$ is **exactly one**.
+
+## 4. Descent of the unit congruence
+
+For every relevant nonzero $p$-torsion pair and nonzero two-torsion section the difference of their abscissas in either good primed model is a unit. In fact reduction is an isomorphism on prime-to-three geometric torsion; equality of abscissas would identify the reduced points up to sign, contradicting their orders. Their coordinates are affine integral for the same reason, since none reduces to the origin. The quotient of the two products in (4) is unchanged when the common $x$-coordinate is replaced by a primed one: each difference acquires the same factor $\lambda^2\tau^2$ and the two products have the same number of factors.
+
+Under the comparison of torsion sections, each such unit is congruent to its partner on the CM curve modulo valuation $m$. Taking products and quotients preserves this precision regardless of their number; the calculation involves no division by a sum of units. The unit on the right side of (4) is therefore $1$ modulo valuation at least $m$. Although the factors can lie in a much larger torsion field, the product ratio belongs to $S_l$ for $l=\mathbf Q_3$. Its distance from one is an intrinsic valuation, so the congruence is valid in this very field. For a finite extension of $\mathbf Q_3$, the logarithm and exponential are mutually inverse on elements of positive depth greater than $1/2$, in the normalization $v(3)=1$. By (5), dividing the logarithm by three still leaves depth greater than $1/2$; exponentiating yields a cube root of the ratio in $S_l$. The local restriction argument of §2 gives triviality of the specific $\gamma_p$ in $F$ at three. In the mirror field the resulting cubic Kummer extension is thus locally split even after descent from the prime-to-three compositum in §2. This proves (1) and the stated conductor and ordinary class consequences.
