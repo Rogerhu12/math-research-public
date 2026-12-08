@@ -9,9 +9,11 @@
 
 R1422的完整补篇已证明：每个非零旧频率经固定好Hecke投影都以已知非零比例返回同一原全signed级数；至少一对固定primitive theta角色和固定旧膨胀也如此。原输出的old范数depletion须保留。R1425将两行旁角色明确选为 \(\Lambda_i=\Omega_i\epsilon_5|_K\)，四个伴随中央值严格非零；两个weight-one projective系统统一为 \(\epsilon_5|_K\) 与 \(\Omega_A^2\epsilon_5|_K\)。因此可在p惰于K、裂于Q√5的正密度集合检验同一个固定输入族。[指定旁角色全文](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md)
 
-最新完整单对数证明进一步给出：两种 \((V_aG_\chi)(V_bH_{\chi'})\)、\((V_aH_\chi)(V_bG_{\chi'})\) 各能选一对固定primitive输入，其 \(U^2=-p\) 投影独自返回原首导的非零常数倍。使用只含 \(\epsilon_5(\ell)=1\) 的固定好Hecke投影及输出 \(\epsilon_5(n)=1\) 分量；新增扭曲由真实左Ω的零环面周期去掉。genus对数仍是K的原反圆分切向量。[完整单对数证明](notes/2026-12-08-each-of-the-two-single-logarithmic-theta-products-recovers-the-original-supersingular-derivative.md)
+R1426进一步在同一对固定原始输入上证明：同号角族的整个野圆盘投影为零，而两种单对数乘积各自精确给出原首导的一半（第二方向含其原负号）。这不再需要额外二次范数掩码，也不需分别换原始对。genus对数仍为K的原反圆分切向量；在上述p族上为真实固定权一广义形式。[同号全族与两个半首导](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md)
 
-R1423在 \(1\le t\le p-3\) 的整区间中，将首个物理数位写为两个真实primitive Petersson周期除p后的和，并分别证明每个周期属于p。高权复非零与这两个数位的非零、非抵消仍须区分。另一方面，R1424的两条奇邻rank1完成现有非零primitive augmentation证明：深三层binomial向量、split7环类检测、同一signed局部模的有界交叉恒等保留原归一。此结果仍未控制原rank2目标对全部tame/wild分布矩的非线性积分。[两个rank1增广的完整证明](notes/2026-12-08-nonzero-primitive-inert-augmentations-for-the-two-rank-one-completions-of-the-original-gaussian-neighbour.md)
+R1423的两个真实原始Petersson周期各自属于p。R1428–R1429已补齐参考单位、完整未平方交叉等式和严格正的绝对环面常数：对 $n=t(p+1)$、$1\le t\le p-3$、$12\mid n$，参考比为 $1\bmod p$，原两周期同号且不能抵消；各自估值之两倍精确等于原秩二对角值 $H_{C_i}(n)$ 的估值。这里不需额外系数域分解限制。因此该区间内首物理数位非零等价于 $v_p H_{C_i}(n)=2$；这个跨素数估值条件仍未证明。[未平方恒等与绝对估值](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)
+
+另一方面，R1427已证明R1424的两个奇邻秩一补全在所有充分大好惯素数处有非零原始增广，保留深三层检测、split7环类轨道和同一signed局部模的有界交叉恒等。原秩二目标仍积分整个非线性核，不能以核的一阶项或单独增广替换。[两个秩一增广](results/R1427-nonzero-primitive-inert-augmentations-for-the-two-rank-one-gaussian-completions.md)
 
 当前足够完成目标的命题是：有无穷多个上述p使 \((\mathcal N'_{A0,p}(0),\mathcal N'_{OD,p}(0))\ne(0,0)\)。首导允许任意有限正估值；无须一定在第一位为单位。再用固定二元组抽屉原理得到E225或E−200的整个通常主部在无穷p有限。这个跨素数非零命题仍未证明。
 

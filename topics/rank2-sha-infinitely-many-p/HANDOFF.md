@@ -35,3 +35,9 @@
 已证在 12|n 的完整适用区间内，实际两周期满足未平方交叉恒等式，参考比为 1 mod p；同号和无抵消，且各自估值之两倍等于原秩二对角值估值。无穷多 p 的估值恰为二仍未证。[完整证明](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)。
 
 实际同步：2026-12-08 17:36:43 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0ba3c524d31dd0901170c5fa6c318886ffa5081e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 当前继续位置
+
+最短未证命题仍为固定两行原首导在无穷多个惯素处不同时为零，允许任意有限估值。R1429的估值等式只在其明确的 $12\mid n$ 区间使用；非抵消已证，横向非零未证。全局代理继续检查genus对数微分的实际proper de Rham类；文献代理继续原Gaussian奇邻的整个非线性核与真实秩一输入；审计代理继续原高中心值的研究素位控制。
+
+当前原生部分克隆：`/workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-1717`。根统一git操作，代理在各自唯一笔记写完整推导。私有QUEUE既有本会话“进行中”状态仍有效。

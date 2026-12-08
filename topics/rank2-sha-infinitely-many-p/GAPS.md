@@ -1,11 +1,11 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1425 及以下完整新源，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1429，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
 ## 当前最短命题：固定同一个原始输入
 
-R1422已去掉旧频率之间的未知相消：每个实际非零频率返回原全级数的比例明确，至少一对固定primitive输入也有非零比例。R1425固定 \(\Lambda_i=\Omega_i\epsilon_5|_K\)，并严格付出四个旁中央值与相同两个projective系统。新单对数证明各自隔离 \(G_\chi H_{\chi'}\) 和 \(H_\chi G_{\chi'}\)，不再必须控制两方向相减；但其指定有限斜率投影仍可能为零。[R1425](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md) · [两个各自充分的单项](notes/2026-12-08-each-of-the-two-single-logarithmic-theta-products-recovers-the-original-supersingular-derivative.md)
+R1422已给出每个实际非零旧频率返回同一原全级数的非零比例，并固定一对原始输入。R1425明确旁角色及四个非零中央值。R1426在同一原始对上证明同号角族全盘投影为零，每个单对数投影各自返回原首导的一半；额外二次范数掩码已不再需要。指定有限斜率投影本身仍可能为零。[R1425](results/R1425-one-specified-genus-factor-for-both-physical-derivatives-and-four-certified-companion-values.md) · [R1426](results/R1426-the-same-sign-angular-family-and-the-two-half-derivatives-of-one-primitive-theta-pair.md)
 
 准确的剩余充分命题为：在p惰于Q√−3且裂于Q√5的集合中，无穷多个p有
 \[
@@ -13,9 +13,11 @@ R1422已去掉旧频率之间的未知相消：每个实际非零频率返回原
 \]
 每个坐标用固定角色、固定膨胀、原tame/wild标记、old输出depletion及同一物理素位。任一有限估值都可；固定二元组抽屉给一条rank2曲线。现有定理仍容许两个坐标同时为零。
 
-R1423的高权区间给两个各自可除p的period及其原第二位之和，单位参考只能给相对比较。两个奇邻rank1完成的primitive augmentation已由有界交叉恒等证为非零，但原rank2目标额外积分整个非线性核，不能以核的一阶导数或单独augmentation替换。[rank1完整新源](notes/2026-12-08-nonzero-primitive-inert-augmentations-for-the-two-rank-one-completions-of-the-original-gaussian-neighbour.md)
+R1428–R1429已将高权的相对比较提升为确定的原物理符号与绝对估值：在 $n=t(p+1)$、$1\le t\le p-3$、$12\mid n$ 下，两原周期满足 $A_tR'_t=B_tR_t$ 且 $R'_t/R_t\equiv1\pmod p$；全部充分大惯素的原系数位都有 $2v_p(A_t)=2v_p(B_t)=2v_p(A_t+B_t)=v_pH_{C_i}(n)$。因此不再缺这两项的非抵消，也不再缺未知的局部零常数；尚缺无穷多个p上原高值的估值恰为二，或更弱的整个原首导具有任意有限估值。[R1429](results/R1429-the-unsquared-relative-sign-and-no-cancellation-of-the-two-physical-periods.md)
 
-缺口清单的实质变化：未知旁角色与旁L值、旧频率的选择和两单log方向的相消已被去掉；当前仍集中在同一个原投影跨素数非零。没有把新的等价表述计作完成。
+两个奇邻秩一补全的原始增广已由R1427证为非零；原秩二目标还须积分全部非线性核，不可用核的一阶导数替换。[R1427](results/R1427-nonzero-primitive-inert-augmentations-for-the-two-rank-one-gaussian-completions.md)
+
+缺口清单的实质变化：未知旁角色与旁L值、旧频率选择、两个单对数方向的相减、两实际周期的相对符号与相消、绝对环面比较的未知零常数均已去掉。当前集中在同一个原投影的跨素数非零；新增等价表述不计作完成。
 
 ## 最短的充分条件
 
