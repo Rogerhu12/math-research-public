@@ -101,3 +101,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 同一原E全部真实M=Qζ₃或I=Qi的完整P层，ν_P⁶是同一个实际二号，系数p自身LT有限修正已付。M消四次角后ν_P³共同，原kC₂反号普通3类群条件给至多二/六个共同有理CM靶；dyadic真e₃或global unit范数生成μ₃时，未标二域支只一靶覆盖整n，matched支有φ_E±且正三接触迫真E[2∏P]同标；原小split三轮换可再合为一靶。I由真s≡1(3)或原相对3类群测试消三角，noncube及原kC₃普通奇类数后只可能差−3二扭；固定5处三曲同一全歧good模型的相反非零真迹排此差，故一条有理Gaussian曲线比较全部n。无预设小挠标记，原class群/条件未满足及任大p仍保留。
 核验：root、height、kummer全文26238；跨p符号和每个系数p自身惯性、有限环Hilbert90真线性全层、dyadic norm unit、matched真2N、I固定F5相反迹及M真实split探针逐项核，原R2114单深度输入已读。
 实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-exact-order-residual-divisors-at-every-divisor-of-the-original-modulus.md完整证明及五表同步。
+−8原全N比较下，同一J造X=去2及M因子的(A−8000B)、Y_s=X+s rad(M)B两有理2同源曲线，W_s=Y_s^{4M}+X^{4M}的奇素全真split k且E₀良好。每n>1|M取最大p、j=v_pn，按p一次选定的同一行有真ℓ_n，ordℓ(Y_s/X)=8n、v_p(ℓ_n−1)=j且p∤vℓW_s，故落实际D_p；同一行不同n互异，不假跨行互素。ω(D_M,1)+ω(D_M,2)≥τ(M)−1，log(D_M,1D_M,2)>½τ(M)logM+(τ(M)−1)log8。每个见证在Q(ζ8n)唯一degree-one处保真v(J−x_s,n)=vℓW_s及原全N Frob；3/11/83真乘、原pole精确j距离2n_r、系数p全good均保。没有D大小或素因子密度假设，也未给原p绝对界。
+核验：root、height、global全文14741；全部n的最大p导数单位、同一行全j/u、正奇Φ值精确p首位、同ℓ双非整除及row内互异、degree-one原J全重接触、fixed probes与原pole距离逐项核。
+实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。

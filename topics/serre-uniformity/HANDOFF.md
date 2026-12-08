@@ -42,3 +42,13 @@ principalw bb2d5e9178cf510d36835dd8b5703a435c4c9188的正式证明、五表及H�
 
 
 本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：cyclodiv
+
+**R2119-exact-order-residual-divisors-at-every-divisor-of-the-original-modulus**（已证明）：[完整证明](results/R2119-exact-order-residual-divisors-at-every-divisor-of-the-original-modulus.md)。−8原全N比较下，同一J造X=去2及M因子的(A−8000B)、Y_s=X+s rad(M)B两有理2同源曲线，W_s=Y_s^{4M}+X^{4M}的奇素全真split k且E₀良好。每n>1|M取最大p、j=v_pn，按p一次选定的同一行有真ℓ_n，ordℓ(Y_s/X)=8n、v_p(ℓ_n−1)=j且p∤vℓW_s，故落实际D_p；同一行不同n互异，不假跨行互素。ω(D_M,1)+ω(D_M,2)≥τ(M)−1，log(D_M,1D_M,2)>½τ(M)logM+(τ(M)−1)log8。每个见证在Q(ζ8n)唯一degree-one处保真v(J−x_s,n)=vℓW_s及原全N Frob；3/11/83真乘、原pole精确j距离2n_r、系数p全good均保。没有D大小或素因子密度假设，也未给原p绝对界。
+
+核验：root、height、global全文14741；全部n的最大p导数单位、同一行全j/u、正奇Φ值精确p首位、同ℓ双非整除及row内互异、degree-one原J全重接触、fixed probes与原pole距离逐项核。
+
+
+本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-exact-order-residual-divisors-at-every-divisor-of-the-original-modulus**（已证明）：[完整证明](results/R2119-exact-order-residual-divisors-at-every-divisor-of-the-original-modulus.md)。−8原全N比较下，同一J造X=去2及M因子的(A−8000B)、Y_s=X+s rad(M)B两有理2同源曲线，W_s=Y_s^{4M}+X^{4M}的奇素全真split k且E₀良好。每n>1|M取最大p、j=v_pn，按p一次选定的同一行有真ℓ_n，ordℓ(Y_s/X)=8n、v_p(ℓ_n−1)=j且p∤vℓW_s，故落实际D_p；同一行不同n互异，不假跨行互素。ω(D_M,1)+ω(D_M,2)≥τ(M)−1，log(D_M,1D_M,2)>½τ(M)logM+(τ(M)−1)log8。每个见证在Q(ζ8n)唯一degree-one处保真v(J−x_s,n)=vℓW_s及原全N Frob；3/11/83真乘、原pole精确j距离2n_r、系数p全good均保。没有D大小或素因子密度假设，也未给原p绝对界。
+
 **R2119-simultaneous-rational-twists-at-the-eisenstein-and-gaussian-cartan-primes**（已证明）：[完整证明](results/R2119-simultaneous-rational-twists-at-the-eisenstein-and-gaussian-cartan-primes.md)。同一原E全部真实M=Qζ₃或I=Qi的完整P层，ν_P⁶是同一个实际二号，系数p自身LT有限修正已付。M消四次角后ν_P³共同，原kC₂反号普通3类群条件给至多二/六个共同有理CM靶；dyadic真e₃或global unit范数生成μ₃时，未标二域支只一靶覆盖整n，matched支有φ_E±且正三接触迫真E[2∏P]同标；原小split三轮换可再合为一靶。I由真s≡1(3)或原相对3类群测试消三角，noncube及原kC₃普通奇类数后只可能差−3二扭；固定5处三曲同一全歧good模型的相反非零真迹排此差，故一条有理Gaussian曲线比较全部n。无预设小挠标记，原class群/条件未满足及任大p仍保留。
 
 **R2119-principal-ideal-witnesses-on-two-actual-norms-and-one-full-image-curve**（已证明）：[完整证明](results/R2119-principal-ideal-witnesses-on-two-actual-norms-and-one-full-image-curve.md)。−7原同一全N比较下，用H/C=g(J)、V=(14H⊥)^M、T=radM造两真实W_s=N_k(cV+sTC^M)。每行主理想反号积逐个保v_ℓW_s，迫每个原p出现非标量真Frobenius；两行首p-adic digit不同，必一行有p∤v_ℓW_s且u_ℓ^(p+1)≠1 modp²，落在真D_p且h≥2时原E[p^h]射影阶含p^{h−1}。两W奇支持互素。7处两次全歧证明同一全局L_s/k次数2M；全部重数恰Σf_w v_w(J−jF_s)，含重根/特殊j/坏模型；每p真载体给该同一F_s不可约，7处纯CRT幺幂及满det给完整GL₂(Z/M′)，只删47；显式23个系数选一行补全47及全部M。无小D、密度或支撑假设；新局部/类群所得−7全比较同样适用，任大D/M仍未上界。
