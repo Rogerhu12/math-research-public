@@ -66,3 +66,6 @@
 - [六个紧邻真实闭腰步及唯一第26完整球](notes/2026-12-08-six-successive-true-waist-steps-retain-the-complete-twenty-sixth-sphere.md)：两J降到.377055/.385875，旧Q全log反增1.79963；原完整有限几何/硬门全过，连续共同g仍欠。48007873646；只续step-05。
 
 - [完整位形、材料与共同张量](notes/2026-12-08-one-conic-step-for-the-physical-image-the-registered-material-and-the-free-common-tensor-of-the-thick-torus.md)。48014483545在八个保存态中选第2步，81时Gram峰.293262，局部三维对数峰.260156；新联步全拒。[接触处保真形算子的物理场](notes/2026-12-08-disjoint-smooth-ambient-fields-change-the-contact-gram-and-preserve-the-entire-world-shape-operator-of-the-torus-at-its-anchors.md)续测整壳。
+
+- [全时Bour脊局部曲率](results/R940-a-positive-laurent-quotient-proves-the-actual-bour-spine-curvature-bound-through-every-pitch-and-both-zero-radicals.md)与[整个闭脊的双足及法图两个全局支撑](results/R940-the-entire-bour-spine-has-uniform-reach-and-a-small-normal-tilt-controls-both-global-offset-layers-of-the-return.md)。均一脊管半径.53555。
+- [整环真实物理响应与守硬材料面积配准](results/R940-three-physical-bour-pressure-steps-and-two-hard-collar-area-registrations-expose-separate-focal-and-shear-defects.md)。三步通过工作站，末时独立焦乘积1.000277；分位图真面积密度改善而有大剪切。
