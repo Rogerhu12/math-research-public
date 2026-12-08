@@ -1,0 +1,8 @@
+{
+  "source_commit": "498b51a4145011fc162bb338c7e8903d3d441724",
+  "retained_current_manifest": "results/runs/48056740499/extension-1-read-H020-free295-462-epoch-with-the-signed-six-step-ancestor-gradient/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2154,
+  "tracked_directory_before_bytes": 199634053,
+  "registry_sha256": "cbd371d1646f207e640d199c362d83e8a3b9d54972c6482b6e83153d59557d59"
+}
