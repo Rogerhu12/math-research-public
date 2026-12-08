@@ -19,6 +19,26 @@ def read_weight(path,header,width,rd):
     return data[:,2:]
 
 
+class PhysicalSource:
+    """Real source values against R581's material trial, its two cuts, and its two gauges."""
+    def __init__(self,paths,expected,scale):
+        if len(paths)!=3 or len(expected)!=3:
+            raise ValueError("three signed source arrays and their hashes are required")
+        for p,h in zip(paths,expected):
+            if digest(p)!=h:raise ValueError("source checksum mismatch")
+        self.body,self.cut,self.gauges=[np.load(p,mmap_mode="r",allow_pickle=False) for p in paths]
+        if self.body.ndim!=4 or self.body.shape[:3]!=(4119,7,355):
+            raise ValueError("expected all material cell loads")
+        self.cols=self.body.shape[3]
+        if not 1<=self.cols<=8 or self.cut.shape!=(2,355,self.cols) or self.gauges.shape!=(2,self.cols):
+            raise ValueError("expected two physical cut loads and the two material gauges")
+        if not np.isfinite(scale) or scale<=0 or np.frexp(scale)[0]!=.5:
+            raise ValueError("use one common positive dyadic power for source normalization")
+        if any(a.dtype!=np.dtype("<f8") or not np.isfinite(a).all() for a in (self.body,self.cut,self.gauges)):
+            raise ValueError("source must use finite signed binary64 values")
+        self.scale=scale
+        self.sha=list(expected)
+
 def run(o):
     if digest(o.clock)!="f829db475b1b531ef816e2b79c27a88583d839a6d97ab6fc852801f5b9ea528d":
         raise ValueError("different material clock")
@@ -61,8 +81,13 @@ def run(o):
     print(json.dumps(dict(side=o.which,fieldMaximum=K.max(axis=0).tolist(),
         cut=[.00009,.000017],northMetric=cc,metricReference=extra,
         weightedDirect=weak.tolist(),radialSources=res.tolist(),border=budget.tolist())),flush=True)
+    ext=PhysicalSource(o.source_arrays,o.source_hashes,o.source_scale) if o.source_arrays is not None else None
     result=sweep(B,lambda l,r:table(l,r)[:4],o.which,(mer,aux,H),np.array([.00009,.000017+cc]),
-                 midpoint_jump=True,signed_subspace=z,checkpoints=o.checkpoints)
+                 midpoint_jump=True,signed_subspace=z,checkpoints=o.checkpoints,physical_source=ext)
+    if ext is not None:
+        result.update(sourceScale=ext.scale,sourceHashes=ext.sha,sourceCount=ext.cols,
+                      sourceGauge=(ext.gauges/ext.scale).tolist(),
+                      scalarPortOrder="eta,kappa,signed tests if lower,physical source coefficients,center gauge,amplitude gauge")
     if z is not None:
         result.update(testGram=z.G.tolist(),activeRadial=z.active,maximumExcess=z.maximumExcess)
     result.update(referenceField="R497 signed cubics",target="R596",scale=o.scale,border=budget.tolist(),
@@ -81,6 +106,9 @@ if __name__=="__main__":
     p.add_argument("--inside",type=Path,action="append")
     p.add_argument("--zero",type=Path)
     p.add_argument("--checkpoints",type=Path)
+    p.add_argument("--source-arrays",nargs=3,type=Path,metavar=("BODY","CUT","GAUGE"))
+    p.add_argument("--source-hashes",nargs=3,default=[])
+    p.add_argument("--source-scale",type=float,default=2.**-38)
     p.add_argument("--trace",type=Path)
     p.add_argument("--which",type=int,choices=(-1,1),required=True)
     p.add_argument("--scale",type=float,default=6.)
