@@ -26,6 +26,8 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 [25几何＋8径规真C²盘](notes/2026-12-08-eight-strict-geometric-steps-reduce-the-actual-C2-disk-common-radial-metric.md)：47973408481，3400物＋36径规，log.1878542450/Gram.2066576262，原独立几何全门过，212482站/14744工作站。父art16135082554/24905239B/e9cb518d41d4343fbc5904e5b8a5746b73eca9752660ff0ad04713cc0806e211。后继 **47991613973/J147224946129**（触64c88061，源b59c1ea2/几何162dceba）自由D同步r=.1D+.001，保选中拒步双足，正在科学执行；下父必须从保存D恢复。原不可行混合24步不用。
 
+[有限球心/八次全时法球式](results/R940-a-convex-ball-center-remainder-and-an-eighth-degree-polynomial-control-true-finite-rolling-steps.md) df1d6e6d；真实盘新七维中心余量及选定远足保留源已备，近足/自足仍付原完整检查，只接47991613973实际末场。18真腰后继 **47999556487/J147251075438**（触19b79516、源247d8f75）已执行，保最近独立合格方向。
+
 ## B global：同一厚体的真负肩、强极盘与自由整环
 
 [强极盘、真负肩及面板](results/R940-a-strong-exact-Enneper-pole-and-a-genuine-periodic-negative-shoulder-share-a-complete-macroscopic-sphere-with-radius-094.md) 同一C²球的初D<9.314、全程reach>.939。[实际双网](results/R940-the-new-strong-polar-carrier-has-two-complete-physical-Green-fields-and-two-admissible-support-deformations.md) 47996705304/art16140336039：10.3138232/10.0346678→10.2418425/10.0228045，整软环仍欠径规。[真实物形局部极小条件](results/R940-an-entire-free-uniformizing-latitude-survives-the-strong-hard-pole-and-detects-a-real-extrinsic-descent.md)须有几何余；近极小序列的紧性与精确C²达成待证。[双真端通量](results/R940-the-two-complete-hard-Green-traces-locate-the-largest-measured-mismatch-at-the-waist-of-the-strong-polar-carrier.md) 47998864486/art16141120432：腰m2≈.03986，两网归一能.002296/.002274；[自由实形一阶可控](results/R940-an-explicit-nonisothermic-open-patch-makes-finite-Green-trace-controls-surjective-on-the-complete-thick-carrier.md)涵盖任意有限组非恒边迹。
