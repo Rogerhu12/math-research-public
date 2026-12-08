@@ -274,3 +274,8 @@
 ## 第113补篇
 
 [第113：原Hilbert全部指数来自固定有理序列V_n；原B对应同一积分theta/全纯Shimura系列的真q系数，固定a1由73V73在5处赋值−3供给全深Kummer非零。Uq传递尚未证明，不能把a1单位算原B非零。](results/R57-one-hundred-thirteenth-supplement-the-rational-sequence-and-the-first-coefficient-before-the-auxiliary-hecke-operator.md)
+
+
+## 第114补篇
+
+[第114：在χ3=−1、χ73=+1射线，两真nonsplit环面给F=Q(√73)两genus及完整mod32/3局部表；Σu_b=0且原B^96=(∏b^{6u_b})^96。原绝对−N1[X²]K=(jB/12)²逐假设延伸，q9mod16时原全部奇部可读；非零供给仍缺。](results/R57-one-hundred-fourteenth-supplement-the-complete-four-colours-on-the-ray-with-three-nonsquare.md)

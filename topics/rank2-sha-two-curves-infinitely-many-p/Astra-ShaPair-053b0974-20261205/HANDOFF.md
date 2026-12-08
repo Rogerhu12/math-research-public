@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-112-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：109–112已合并回报实际提交号，评论7528556340；108评论7527337316；更早见归档。
+root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-112-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：109–112已合并回报实际提交号，评论7528556340；113评论7528586305；108评论7527337316；更早见归档。
 
 ## 文献和来源
 
@@ -24,9 +24,11 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 第112：两Fr图连同例外项有同一固定非CM椭圆上的显式双变量Miller函数，真512层给2048q保角读数；全部β的mod3四线算子经level576/界192严格认证。原Y=ψ(P,Q)两正则3标之比u_Y由48色resultants证非扭，并对每个充分大split p可供给非零；零3轨道的原B仍未获此供给。 提交fb5938df3ec421bff95059a7ec66a551f1dd0e3d。
 
-第113：原Hilbert全部指数来自固定有理序列V_n；原B对应同一积分theta/全纯Shimura系列的真q系数，固定a1由73V73在5处赋值−3供给全深Kummer非零。Uq传递尚未证明，不能把a1单位算原B非零。 本提交。
+第113：原Hilbert全部指数来自固定有理序列V_n；原B对应同一积分theta/全纯Shimura系列的真q系数，固定a1由73V73在5处赋值−3供给全深Kummer非零。Uq传递尚未证明，不能把a1单位算原B非零。 提交d1545a830b89e929e9a75f89b3dd3d4af5d1e015。
 
-正在并行核对另一条χ3=−1、χ73=+1射线的两个真实nonsplit环面与F=Q(√73)全部局部因子；其三点B=C12只作诊断。112的原秩二平移正则单位已证非扭，向原零点角读数的真实移动交数仍在计算。
+第114：在χ3=−1、χ73=+1射线，两真nonsplit环面给F=Q(√73)两genus及完整mod32/3局部表；Σu_b=0且原B^96=(∏b^{6u_b})^96。原绝对−N1[X²]K=(jB/12)²逐假设延伸，q9mod16时原全部奇部可读；非零供给仍缺。 本提交。
+
+一侧Hilbert ray字符正尝试把原导数放在level q并付全部trace(qt)项；rankzero项留下实际Uq−λ，Fricke号与q-new相容，不能以a1单位代替原非零。另一支在同一固定曲线上逐项计算正则3标与原零点角之间的移动交数。
 
 ## 正在补的实际恒等式
 
@@ -38,10 +40,10 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 source43 Actions与native44两库实际pull均已成功，完整日志已读。执行器再次离线后18:37恢复，原临时目录失去；已重建两库partial checkout并实际pull，source45三规则blob仍无变、树clean。[source45回执](notes/native-source-restoration45-and-the-ordinary-study-comparison-20261208.md)。[完整回执](notes/source-sync43-and-native-source-restoration44-20261208.md)；source42及全部更早read receipts在归档保留。
 
-- public_read_commit: 8ef11c2c37b0d7cfe1c9221b588cf3968b4df6d6
-- public_pull_observed_utc: 2026-12-08 18:49:58 UTC
-- private_read_commit: e99b0774bba73c044af7a502202fcd5f886de924
-- private_pull_observed_utc: 2026-12-08 18:42:14 UTC
+- public_read_commit: 650deeadd067988e1603ef0ac8e3e0d3aa401e08
+- public_pull_observed_utc: 2026-12-08 19:27:52 UTC
+- private_read_commit: ec8fc1cc2eb2a05cb80a6d293214522c3d5cc065
+- private_pull_observed_utc: 2026-12-08 19:29:32 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
@@ -58,8 +60,8 @@ Native publication pull receipts: [notes/native-publication-109-pull-receipts-20
 
 Native publication pull receipts: [notes/native-publication-110-pull-receipts-20261208.md](notes/native-publication-110-pull-receipts-20261208.md).
 
-- api_fallback_checked_commit: 5f23da2c44c477cdc0acd6d6c796fb5299534dda
-- api_fallback_checked_utc: 2026-12-08 19:26:51 UTC
+- api_fallback_checked_commit: 8746568c590542b9f7a1549708ccc3298f6dcaac
+- api_fallback_checked_utc: 2026-12-08 19:34:35 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
 
-source46已请求现有Actions执行两库literal partial clone与pull；请求不算完成，待读日志并登记真实read commits。19:26 native探测仍502。issue85的109–112评论退避后成功7528556340。
+source46两库实际partial clone及pull已完成，完整日志已读，三规则blob无变、两树clean；[source46回执](notes/source-sync46-and-the-second-nonsplit-ray-20261208.md)。运行48142170434，公库19:27:52、私库19:29:32 UTC。19:32 native仍502，代码runtime重置后从精确Git对象恢复已发布材料。
