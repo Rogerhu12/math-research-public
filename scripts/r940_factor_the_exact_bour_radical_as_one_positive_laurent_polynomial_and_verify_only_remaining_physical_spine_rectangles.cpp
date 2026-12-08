@@ -51,13 +51,15 @@ const PolyStation &poly(I v){
     pair<double,double> key(v.l,v.h);auto it=bank.find(key);if(it!=bank.end())return it->second;
     I a=sq(v);a.l=max(0.,a.l);auto low=point(a.l),high=point(a.h);
     Station st={hull(low.u,high.u),I(low.S.l,high.S.h)};array<Z,9> aa{};
-    for(int k=1;k<=8;k++){
+    for(int k=0;k<=8;k++){
         Z pk=st.S*W2F2.at(2*k)+(st.S-1)*D2F2.at(2*k)-(st.S*a)*(D2.at(2*k)+W2.at(2*k));
         auto z=sc(I(2*k)*st.u);aa[k]=pk*Z{z.c,z.s};
     }
     array<Z,8> q{};
     for(int k=0;k<8;k++)for(int j=k+1;j<=8;j++)q[k]=q[k]+I(-4*(j-k))*aa[j];
-    // Reality and the double zero are exact, before interval evaluation.
+    I zero=q[0].im;I constant=I(2)*q[0].re-I(2)*q[1].re-I(4)*aa[0].re;
+    if(zero.l>0||zero.h<0||constant.l>0||constant.h<0)throw 4;
+    // Both zero identities were checked against the independently formed constant coefficient.
     return bank.emplace(key,PolyStation{st,q}).first->second;
 }
 J<2> physical_eta(I u,I v2,const PolyStation &st,const Data<2>&o){
