@@ -34,6 +34,7 @@ function evaluate(m,v,linear=false){
   loss+=dot(z.r,z.r)+pk*pk;rms+=z.physicalSquare;rw.rms+=z.physicalSquare;rw.n++;
   if(z.g>rw.g){rw.g=z.g;rw.at=[a.x*b.L,a.y*P];}max=Math.max(max,z.g);minDet=Math.min(minDet,map.det);displacement=Math.max(displacement,Math.hypot(map.X-a.x,map.Y-a.y));
   if(!linear)continue;const dr=map.cols.map(row=>{const a0=Map2.whiten(a.g,p.direction(row));a0[1]*=Math.SQRT2;return [row[0],a0,pk?boost*dot(z.gradient,a0):0];});
+  dr.sort((a,b)=>a[0]-b[0]); // released columns interleave global IDs
   for(let j=0;j<dr.length;j++){const [id,u,g]=dr[j];rhs[id]-=dot(z.r,u)+pk*g;for(let l=0;l<=j;l++){const [i,q,h]=dr[l];H[id][i]+=dot(u,q)+g*h;}}
  }
  for(const t of by)t.rms=Math.sqrt(t.rms/t.n);

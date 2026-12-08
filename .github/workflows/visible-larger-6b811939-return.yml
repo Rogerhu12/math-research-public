@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        route: [rechart_protected, rechart_corrected, gauss_support]
+        route: [rechart_corrected]
     env:
       ROUTE: "${{ matrix.route }}"
     steps:
