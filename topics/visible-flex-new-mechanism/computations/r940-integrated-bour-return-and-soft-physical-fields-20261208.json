@@ -1,5 +1,5 @@
 {
-  "entry": "forward_certificate.py",
+  "entry": "new_chart_gram.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -176,13 +176,21 @@
     "forward_certificate.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_certify_every_forward_area_shear_chart_and_both_actual_signed_material_motions_on_the_same_thick_world_torus.py",
       "381e291d1c26ee545a659d41e7f574bdd394c958"
+    ],
+    "prior_metric.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_both_relative_metric_inequalities_of_one_fixed_tensor_on_every_registered_world_spline_through_time.py",
+      "fe85de2e77cbb8527f97085784a3d00150ac3c65"
+    ],
+    "new_chart_gram.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_complete_relative_metric_of_the_equal_area_world_torus_in_its_single_forward_material_chart_over_all_true_time_slabs.py",
+      "8047248777782009865bc5656fc7dd759de206c6"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Prove complete continuous material registration and signed endpoint motions on the actual unit torus by directed knot cells and rational inversions",
+  "subject": "Prove the first explicit all-space and all-time fixed three-Gram bound in the new forward area-shear coordinates",
   "additional_previous": [
     [
       16165639229,
