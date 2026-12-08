@@ -336,3 +336,4 @@
 
 - [六个真实极盘新步与累计二十六步完整球](notes/2026-12-07-six-real-polar-steps-retain-a-complete-twenty-six-step-sphere.md)。原47930254220全场Gram峰降至.2815716833023605，保全部实际几何/硬座/两网；[紧凑原生回执](computations/20261207-six-new-polar-steps-and-the-real-twenty-six-step-sphere.json)。
 - [固定可逆物质二阶坐标修复有限焦仿射审计](notes/2026-12-08-a-reversible-material-coordinate-two-jet-repairs-the-finite-focal-affine-audit.md)。保留0锥首次失败；同一试态切向项的消去严格保持两形，完整导出恢复原物质六迹，修后新链保持原门。
+- [近口圆角与整宽球弧的实际双接触](<results/R940-an-actual-fillet-contact-and-the-full-spherical-arc-force-the-maximal-saddle-body-below-the-required-exterior-reach.md>)。同一硬内心进入自由面外球，最大正向星体的真实初法管严格小于 .470，而初径十分之一是 .482。
