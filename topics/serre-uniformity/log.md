@@ -149,3 +149,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 任实际p>37，对同p所有原曲线全tors及所有二次D^ab（含p歧）合域，加任正常底e_L满足某ℓ-adic gap的L^ab，原E与任Q-CM A均p^a饱和，H¹(Q,A[p^a])限制注入。绝不可约时独立真实Selmer/点类给全联合(A[p^a])^j；多p≡5mod12的全部2^t原signed marks在同一B1和同一底上有精确p^{2Σ(a−s_p,S)+}次数及各p直积。CM分歧只不强称不可约；保留有理index，不假原点p-primitive或秩界。
 核验：35187完整源root/kummer/global核；14865联合扩展root全文核；z_ℓ标量lift、有限商comm纯ℓ、任意affine cocycle固定点、CM ram中心化及实际2^t模不混淆均明证。
 实际pull回执：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-exact-two-primary-depth-and-division-fields-of-the-actual-marks.md完整证明及五表同步。
+任非空真实S⊂{p>37:p≡5mod12}，原Y_S在原全tors+Qab+全部p不歧二次ab/正常不歧塔中，精确2深度=|S|+1（含cube J及tors商），下端即原E[3]四线H；H^ab付下一层。noncube允许所有不含实际H₂的正常底L^ab，含全部metabelian塔。实际半点的后续2^m除点次数noncube精确4^m，cube为4^m或4^m/2；所有非空S共同联合2-adic秩2(2^t−1)，整Fourier给显式index，未假点独立或重新记有理深度旧结论。
+核验：原35187§7与联合14865§3逐行root复核；i-fixed half校正、G_Qab交换子、S4/D8 derived无固定线、逐底双comm、cube norm mod4及联合整投影均明证。
+实际pull回执：run47995037155/job147394366619 actual git pull --rebase：公2026-12-08T10:41:30Z已读c60994fbec661ce4c0734558820173e6e6407451，私2026-12-08T10:47:21Z已读eb5dffeeec66c67e3aa084debe9ea9b24cbbf5be；根/题/私根三README原blob无变，root已核实际回执与空差异。

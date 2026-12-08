@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-exact-two-primary-depth-and-division-fields-of-the-actual-marks**（已证明）：[完整证明](results/R2119-exact-two-primary-depth-and-division-fields-of-the-actual-marks.md)。任非空真实S⊂{p>37:p≡5mod12}，原Y_S在原全tors+Qab+全部p不歧二次ab/正常不歧塔中，精确2深度=|S|+1（含cube J及tors商），下端即原E[3]四线H；H^ab付下一层。noncube允许所有不含实际H₂的正常底L^ab，含全部metabelian塔。实际半点的后续2^m除点次数noncube精确4^m，cube为4^m或4^m/2；所有非空S共同联合2-adic秩2(2^t−1)，整Fourier给显式index，未假点独立或重新记有理深度旧结论。
+
 **R2119-original-prime-saturation-and-joint-kummer-images**（已证明）：[完整证明](results/R2119-original-prime-saturation-and-joint-kummer-images.md)。任实际p>37，对同p所有原曲线全tors及所有二次D^ab（含p歧）合域，加任正常底e_L满足某ℓ-adic gap的L^ab，原E与任Q-CM A均p^a饱和，H¹(Q,A[p^a])限制注入。绝不可约时独立真实Selmer/点类给全联合(A[p^a])^j；多p≡5mod12的全部2^t原signed marks在同一B1和同一底上有精确p^{2Σ(a−s_p,S)+}次数及各p直积。CM分歧只不强称不可约；保留有理index，不假原点p-primitive或秩界。
 
 **R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders**（已证明）：[完整证明](results/R2119-all-common-auxiliary-primes-of-the-five-field-pole-orders.md)。五域真实E[2P]≅同一A[2P]下，任原p>37及任B，所有r|gcd v_q(B)均惰于k且真E[r]≅A[r]，无旧5,000,001阈值或p同余限制；r=d由完整level1固定空间证书排除，r≠d用精确C4惯性类型及X(d)全部尖点H≤27。得到全2^bP·rad(g)原Tate号/CM范数下界，d∤g及所有split辅助r幂排除；不把旧r3情形重计，g1与辅助高幂仍不由此解决。
