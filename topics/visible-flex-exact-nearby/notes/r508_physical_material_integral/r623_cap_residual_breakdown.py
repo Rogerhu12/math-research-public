@@ -56,8 +56,7 @@ def run(root,trial,certificate,end,out):
             hc=polynomial_radii(fields[i],local,nodes[i+1]-nodes[i])[0]
             pc=polynomial_radii(pressure[i],knots,nodes[i+1]-nodes[i])[0]
             last=i
-        mid=(left+right)/2
-        row=bank.starts.searchsorted(mid,side='right')-1
+        row=bank.starts.searchsorted(left,side='right')-1
         head=bank.rows[row][0];lo,hi=head[:2];cc=bank.coeff(row)
         assert lo<=left and right<=hi
         xx=(coordinate(left,right,*nodes[i:i+2],x)+1)/2
