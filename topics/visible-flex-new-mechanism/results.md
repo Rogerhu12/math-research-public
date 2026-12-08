@@ -403,3 +403,6 @@
 - [连续半径 .89、完整原腰和双 Cartesian 帽的真实混合曲率球](results/R940-the-unchanged-moving-panel-waist-has-an-explicit-complete-mixed-curvature-cartesian-disk-carrier-of-reach-089-and-diameter-below-8856.md)。
 - [一个 Green 函数的整半球充分必要条件与完整物理二变分](results/R940-a-single-hemisphere-Green-function-prices-the-entire-circle-action-and-yields-a-physical-negative-stress-direction.md)。
 - [四真实足使保直径鞍体双偏置的边界reach严格小于.476](<results/R940-four-physical-sites-force-the-full-diameter-preserving-saddle-closing-below-radius-476.md>) e92f991d。
+
+- [Whole radial sphere, rigorously monotone cap charts, and one actual separator for every marked path](results/R940-two-inverse-azimuths-and-one-physical-ellipsoid-close-an-entire-star-sphere-and-bound-every-path-between-its-hard-marks.md). The wider family is embedded and passes the full path bound. Both evaluated soft metrics and focal radii still fail.
+- [Two complete thin-disk Cartesian annuli and their all-time held failures](results/R940-the-complete-short-elliptic-saddle-and-separate-spherical-mark-retain-the-macro-chord-but-their-first-all-time-cartesian-annuli-lose-rank.md).
