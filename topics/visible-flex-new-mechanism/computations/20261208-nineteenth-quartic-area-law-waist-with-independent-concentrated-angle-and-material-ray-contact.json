@@ -1,0 +1,28 @@
+{
+  "source_script": "scripts/r940_resolve_the_nineteenth_quartic_area_law_shoulder_on_concentrated_curvature_mass_grids_with_independent_material_variations.py",
+  "source_git_blob": "7ca05a3d032b2fa1415c5b00f5c616d764c8a021",
+  "scope": "Only new area-z quartic lambda=.12 on the pinned actual nineteenth waist. Resolve the errors measured by the lower-resolution FV run 48157145272. The older arclength-law shoulder and its continued exit are not recomputed.",
+  "dependency_blobs": {
+    "scripts/old_reciprocal.py": "38d25a4e60e0d80f8c1e5cb282e55782b12aee9f",
+    "scripts/actual_local_world.py": "972bdd931901837ce605de5af50eed5a7aff6405"
+  },
+  "restore": [
+    {
+      "artifact_id": 16190903387,
+      "bytes": 535687,
+      "sha256": "754e59ff71d9061eb11fbb8808fcabafeb96c2c8ef9c1974cc504258d7fc1f84"
+    }
+  ],
+  "parent_archive": 16190903387,
+  "parent_member": "exact-closed-waist-primitives-for-the-nineteenth-cartesian-field.npz",
+  "primitive_sha256": "06a3eaff339310bd6cc213b337636152b18c66b56328f3ac8cf39c63b82bea98",
+  "input_mode": "completed_disk_loads",
+  "height": 1.092,
+  "material_angles": 1024,
+  "z_end": 0.45,
+  "radial_intervals": 90,
+  "gauss_angles": [
+    65536,
+    131072
+  ]
+}
