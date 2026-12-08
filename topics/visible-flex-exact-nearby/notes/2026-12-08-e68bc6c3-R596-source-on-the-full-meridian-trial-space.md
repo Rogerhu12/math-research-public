@@ -18,3 +18,19 @@ At the R596 field, projecting the true augmented source to the first 47 material
 in any domain where the inverse exists, with the quadratic remainder signed accordingly. This identity includes the inhomogeneous complement, the actual polar outputs and the physical parameter rows. An upper bound for a particular inverse response additionally requires the ordered terminal forms on its source.
 
 [Signed body consumer](r508_physical_material_integral/material_terminal_reference_body_load.py) · [Full material endpoint comparison](2026-12-08-e68bc6c3-R596-matched-radial-and-polar-schur-prices.md) · [Continuous resolvent comparison](2026-12-08-e68bc6c3-R581-directed-continuous-arithmetic.md)
+
+## All three source bands and the angular complement
+
+Run 48005076416 formed the same three loads on the two lower bands from their own signed time partitions. Each row below gives the error of the signed degree-six load, the derivative-dual norm of the complementary load and the full physical dual upper bound. These are three different bounds on the same body source.
+
+| Physical orders | Source cells | Retained error | Complement | Full dual |
+|---|---:|---:|---:|---:|
+| 0–24 | 38408 | \(5.388823\,10^{-17}\) | \(1.849630\,10^{-15}\) | \(4.736470\,10^{-11}\) |
+| 25–46 | 39795 | \(3.416177\,10^{-19}\) | \(2.390841\,10^{-18}\) | \(3.588207\,10^{-15}\) |
+| 47–354 | 11906 | \(1.076412\,10^{-14}\) | \(6.829961\,10^{-16}\) | \(1.505905\,10^{-14}\) |
+
+The first two retained signed arrays have SHA-256 values <code>43ea3d17e48d3889f087131459bc7b76bbf0d0de6d6963b0217bf7910f6ba09a</code> and <code>7303daad35e1c51d20ec7a5b174f82034f8cb5c43938936b17aca201c9a0eeb9</code>. Keep these lower rows whenever the reference body acts at a known approximate state whose low equations have a residual.
+
+On each line \(\Im(3\theta)=\pm .07158\), the 195 true coefficient bounds and \(\Re W_b>.37684\) give \(|F_bW_b^{-3/2}|<.088138895\). Sum the two translated Parseval bounds to obtain \(\|P_{\ge355}F_bW_b^{-3/2}\|_{L^2_\theta}<1.147808\,10^{-12}\). Integration of the squared weight on the original 96 middle intervals and both positive wings gives \(\int w_b^4\,d\tau<10.438858742\). All of these orders cost at most \(1/\sqrt{1+1065^2}\) in the angular dual. Their complete body load is below \(3.482136\,10^{-15}\) in the material \(H^1\) dual. Orthogonality with orders 47–354 now gives the bound \(1.545640\,10^{-14}\) for the original R497 body on all orders \(j\ge47\).
+
+[Directed contour evaluation](2026-12-08-e68bc6c3-R596-directed-reference-source-contour.mjs)
