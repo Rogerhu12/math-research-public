@@ -226,3 +226,5 @@
 
 - [Two frozen torus targets fail the intrinsic disc test after six physical exchanges](results/R940-six-physical-torus-exchanges-improve-the-largest-registered-error-but-both-frozen-targets-fail-on-intrinsic-discs.md).
 - [Eight local physical steps on the equal-area torus with a full certified material chart](results/R940-eight-world-updates-on-the-equal-area-torus-preserve-a-certified-material-map-and-leave-a-large-tensor-defect.md).
+
+- 新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。累计9真步细L²=.34514、L⁶=.92020，Green质量尚差≥.30729。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)

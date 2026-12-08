@@ -36,7 +36,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 ## B global：同一物形的真Green配对与几何窗
 
-旧固定径规在v=6.5严有K>219。新固定g全纬度|K|<.580638，四真物步后细层两测度L²=.355598、L⁶=.949835，890287实足通过，细层谱峰仍2.021957。[全纬曲率与整物回执](results/R940-a-single-radial-metric-with-certified-curvature-on-every-latitude-admits-four-complete-two-measure-physical-descent-steps.md)
+新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。累计9真步细L²=.34514、L⁶=.92020，Green质量尚差≥.30729。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)
 
 ## C exact jet extension
 

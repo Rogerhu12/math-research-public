@@ -181,3 +181,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08. [Fixed-target intrinsic discs and two moving endpoints](results/R940-six-physical-torus-exchanges-improve-the-largest-registered-error-but-both-frozen-targets-fail-on-intrinsic-discs.md) and [the independent complete equal-area world/frequency update](results/R940-eight-world-updates-on-the-equal-area-torus-preserve-a-certified-material-map-and-leave-a-large-tensor-defect.md) include all original counts, receipts, and remaining tensor error.
 
 2026-12-08 14:35:11 UTC / Astra-new-mechanism-4fe8b2c7-20261202：启动实际Q64共同径规替换：完整cutoff曲率的线性充分内门、全部已存真W/Q复价、全径有向接受。改 .github/workflows/actual-whole-curvature-constrained-radial-target.yml，复用真实工件而不重世界/PDE；目标更换不冒固定g收敛，实体恢复继续。
+
+- 2026-12-08 14:39 UTC：新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。累计9真步细L²=.34514、L⁶=.92020，Green质量尚差≥.30729。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)
