@@ -51,3 +51,9 @@ On the whole negative band the six physical jets of the unknown \(z\) are below
 At the northern root's group 56 they are bounded by
 \((3.673\,10^{-10},6.411\,10^{-9},1.368\,10^{-9},6.549\,10^{-7},3.269\,10^{-7},8.733\,10^{-8})\).
 The known term \(\xi d_1A_3\) is kept separately and vanishes near both roots. The [reproducible checker](../notes/2026-12-07-e68bc6c3-R590-physical-rotation-on-forty-seven-meridians.mjs) can write all unprojected pointwise jet majorants by passing a local output filename.
+
+## The remaining angular equations
+
+At the same rotation lock, eight posterior estimates give \(|\xi_*|<2.207084287\,10^{-7}\) and \(E_*<2.823182465\,10^{-11}\). The entire complementary material weak source is \(<1.474776\,10^{-10}\), including both exact nonlinear polar outputs. With one angular loss its \(j\ge512\) tail is \(<1.188\,10^{-15}\). Every complete regular threefold-symmetric augmented zero in the explicit neighborhood below has vanishing auxiliary multiplier.
+
+[Posterior bounds, full real source and analytic tails](../notes/2026-12-07-e68bc6c3-R590-remaining-material-equations.md) · [Fixed output, two cap domains and closed-root multiplier elimination](../notes/2026-12-07-e68bc6c3-R590-complete-exterior-profile.md)
