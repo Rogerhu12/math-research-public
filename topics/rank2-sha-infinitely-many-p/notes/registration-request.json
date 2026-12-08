@@ -1,14 +1,14 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "833ee1068411b9993a999ca0d3bab43e360c67e5",
+  "reviewed_commit": "9e3ebf41565c030c83b6fc479fef15b0904f458d",
   "entries": [
     {
-      "number": 1411,
-      "source": "notes/2026-12-08-the-original-supersingular-angular-quotient-at-wild-torsion-and-the-signed-iwasawa-degree.md",
-      "source_blob": "7397dbf45a660b1c63f167a2d3e636ccfc82f0cb",
-      "result": "results/R1411-the-original-wild-theta-orbits-and-the-signed-iwasawa-degree.md",
-      "title": "原wild theta完整轨道、真实signed Iwasawa次数与四阶整群环检验",
-      "summary": "在原scalar5模型中逐项构造偶导子2m的完整p处Schwartz轨道，保模p^(2m)相位、同一物理嵌入和实际BKO Coates–Wiles归一。首层原整角商在真Kp(μp) uniformizer的值给原signed函数；首单位指标L满足2L<p−1时μ=0、λ=2L。所有层的整Fourier恒等式无除p^(m−1)，usual无限迫实际(ξ0(γ)X−1)^4整除。尚未证明两固定原行在无穷不同p至少一条失败。"
+      "number": 1412,
+      "source": "notes/2026-12-08-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md",
+      "source_blob": "73719c91ba167fb8d65d19d3519e22c2b2175b51",
+      "result": "results/R1412-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md",
+      "title": "原两行与三行Hermite行列式的联合五阶和九阶整门",
+      "summary": "三条固定原曲线的六对称rigidifier满足beta_d=d beta，完整短窗与无限尾给实际Newton函数的整Taylor估值。共同usual无限迫各原线性项精确为零；楔展开后两行p^5、三行p^9，带全部k进位的阶乘与二项修正以及72/360真实次数。证明在无穷研究素数至少一条行列式低于相应整除门仍待解决。"
     }
   ]
 }
