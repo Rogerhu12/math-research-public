@@ -151,14 +151,14 @@
     ],
     "constrained_shear.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_constrain_both_true_signed_material_motions_while_reducing_the_shear_of_an_entire_equal_area_thick_torus.py",
-      "622332e6b966a16674a4aeb45916a1f9a9ca8ae4"
+      "43f8cfbb84e20c2539f7dada34f6d84b0d22b626"
     ]
   },
   "previous": [
     16161484349,
     "8f459ccdcbcc7ba780a71bc835086dc74b40e08d085f6d6f98e1902818f75a58"
   ],
-  "subject": "Enforce the actual two signed physical motion inequalities at the endpoint of the complete area-preserving material path",
+  "subject": "Use a smooth rigorous upper quaternion correlation to preserve signed lower bounds at repeated minimizers, retain the original derivative tolerance",
   "additional_previous": [
     [
       16165639229,
