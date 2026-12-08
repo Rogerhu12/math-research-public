@@ -66,16 +66,18 @@ $$
 $$
 These are the promised rational functions. At any finite rational $R=a/b$ in lowest terms and $q\ge5$, put $F=a^2-40ab-32b^2$. If $q\mid F$ then $q\nmid ab$; the difference from $a^2+14ab-32b^2$ is $54ab$, which is a unit at $q$. The converse absence of poles off $F$ follows by homogenizing (3), whose numerator is a nonzero constant times $ab(a^2+14ab-32b^2)^3$. Thus the pole order is exactly $4v_q(F)$ at each such prime; similarly the positive contact $U$ of the original problem consists of the primes at least five where $3\nmid v_qR$. This last description uses only the direct level-four model and does not yet require its eighth-order marking.
 
-To use the eighth-order marking, let $\theta_i$ be the three roots of $x^3+c$ and $w_i=a_0+a_1\theta_i+a_2\theta_i^2$ in the pure cubic étale algebra. In Chen's direct coordinates one has
+To use the eighth-order marking, let $\theta_i$ be the three roots of $x^3+c$ and $w_i=a_0+a_1\theta_i+a_2\theta_i^2$ in the pure cubic étale algebra. Compute the coefficients of $1,\theta_i,\theta_i^2$ directly in Chen's Theorem 1.1 as specialized in §1. They are respectively $a_0^2-2ca_1a_2=t^2$, $2a_0a_1-ca_2^2=-2t/3$, and $2a_0a_2+a_1^2=-2/9$. Thus
 $$
-        w_i^2=t^2+\frac23\theta_i t-\frac29\theta_i^2.
+        w_i^2=t^2-\frac23\theta_i t-\frac29\theta_i^2.
 $$
 Multiplying gives
 $$
           \left(\prod_i w_i\right)^2
         = t^6-40H t^3-32H^2=H^2(R^2-40R-32).
 $$
-This identity also follows from the norm of the three displayed quadratic polynomials. The product on the left is rational before squaring: it is the norm of $a_0+a_1\theta+a_2\theta^2$. Consequently $C=(\prod_i w_i)/H$ is a rational function on the family, unchanged under the common scaling in (2), satisfying $C^2=R^2-40R-32$. Neither $C$ nor $s=(R-20+C)/12$ vanishes at a rational point of this conic. The converse formulas are
+Indeed in a cubic algebra with $\theta^3=d$ the norm of $A+B\theta+C\theta^2$ is $A^3+B^3d+C^3d^2-3ABCd$. Here $d=-c=54H$, so the sign of the linear coefficient gives the displayed minus forty.
+
+There is also a coordinate-independent check that the Appendix $j$-function in (3) is the one on this Theorem 1.1 parameter. For fixed $c\ne0$ the above three quadratic radicands have six simple, distinct roots. They give precisely the branch locus of Chen's degree-eight forgetful cover (infinity is unramified), hence the six geometric cusps of the underlying level-four line. Their product is the very sextic whose roots are the six poles of the Appendix $j$-function. Any coordinate change between the two level-four lines thus stabilizes this same six-point set. Its geometric stabilizer in $\mathrm{PGL}_2(\mathbf C)$ is the modular deck group $\mathrm{PSL}_2(\mathbf Z/4)\cong S_4$: it is finite by faithful permutation of the six points and contains the deck group. The finite-subgroup classification of $\mathrm{PGL}_2(\mathbf C)$ leaves no strict finite overgroup of $S_4$ (it does not embed in a cyclic or dihedral group and $24$ does not divide $60$). Thus the possible coordinate change fixes $j$ itself, as required. This check uses the literal quadratic equations rather than the sign convention in the cusp-pair sums of Lemma 3.2. The product on the left is rational before squaring: it is the norm of $a_0+a_1\theta+a_2\theta^2$. Consequently $C=(\prod_i w_i)/H$ is a rational function on the family, unchanged under the common scaling in (2), satisfying $C^2=R^2-40R-32$. Neither $C$ nor $s=(R-20+C)/12$ vanishes at a rational point of this conic. The converse formulas are
 $$
                      R=20+6(s+3/s),\qquad C=6(s-3/s).
 $$
