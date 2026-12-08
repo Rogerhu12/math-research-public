@@ -10,7 +10,7 @@
 
 [整理前完整H](https://github.com/Rogerhu12/math-research-public/blob/015166bfe684f88593c0884729c4103634c81e71/topics/visible-flex-larger-amplitude/HANDOFF.md)经4711ab2c、bdf0361c等固定链保存全部原源、失败/未知尾、历次pull/read与NFF/盘满/tmpfs责任。旧完整GAPS同在015166bf。当前[准确命题](GAPS-Astra-larger-6b811939-20261207.md)、[open](open.md)、results.md与上述固定历史一起使用，不重做已登记结论。
 
-活动部分克隆active/native/public-2330；helper active/retry_push_2330.py。每次pull立即比较三规、至少每小时一次；NFF立即pull--rebase再推。最后原生pull/read 0bd803682d5779b38958348ef2a666e543491f01，三规空差；此前链见固定H。该后宿主再离线，普通小文本API保全不冒actual pull，恢复即补拉。原生工作树有17个已核同blob的新源未跟踪副本；若本次API已发布，先核对它们与远端完全同字再清理重复副本并pull，不能丢别人的改动。
+活动部分克隆active/native/public-2330；helper active/retry_push_2330.py。每次pull立即比较三规、至少每小时一次；NFF立即pull--rebase再推。最后原生pull/read 0bd803682d5779b38958348ef2a666e543491f01，三规空差；此前链见固定H。R1403已9e475b85普通API成功；恢复后核对并仅清理17个已发布同blob未跟踪副本，随后实际pull/read dbe14b21bf6b81c0f157612508f1448e178f4f3f，三规空差。
 共享盘再次满时临时新注未写完便中止，未提交空文件；旧Git备份406文件逐hash相同后移到/tmp/larger-6b811939-git-before-tmp-2302-0034，活动clone及所有源未移。R1400旧空版已38ad完整修复。
 
 ## 已付的整体工具
@@ -35,18 +35,18 @@ C3正在释放北C/b/cut、南C/cut/scale/H以及56个实际XYZ控制。64控九
 
 D2原Γ的全XYZ新独审G.0098680971/C3.98508185/D2.56960545/CD10.24009/标.201745D仍失败。全II与真XYZ不可混用曲率。原C3 D3direct6Word及运行索引仍缺；新公开冷输入不冒旧数复现，见[旧实际重构报告](notes/2026-12-08-constrained-d2-d3-whole-reconstructions.md)。
 
-新常负K母肩来自精确周期sine-Gordon，全真Γ/Fermi径g；完整证明待校核发布：global稿blob 4d72f4ab01baa25936ed04fb32709a1520d7d8d8、独立Fraction核93a43666cf49926ce943fae9e2e821ce80a5c233。局部浸入宽、嵌入宽、开法管与闭体厚度分别论证，不能互借；原Γ中央对称闭延硬保长段受滚珠预算限制。其闭receiver尚未解。
+[R1404](results/R1404-a-complete-sine-gordon-waist-with-embedded-band-and-normal-neighborhood.md)从原36控Γ构造精确周期SG及同g全Fermi带：浸入宽.835、嵌入宽.41；子带|s|≤.07的整个双侧开法管半径.257严格单射，不冒独立有边片reach或接帽后reach。任意闭receiver若保完整双侧带至.572056则违反tenth-reach；只保一侧时另需全体中央对称。完整Fraction核已按公开父名冷返，349B stdout SHA f41f5f3c191dc39c8a92dfd7566c4bacb258893459f58d581d4f25864154d6a3。外闭receiver仍未解。
 
-真椭圆腰另起完整g，不借原Γ证。固定开带两网真实Gram5.16e−11→8.39e−12、C约3.15116；首32步闭XYZ独验G.100831/CD10.403/标.200067D失败。之后转新Q44径g的11步设计网G.0336985/C3.81340/D2.56850/CD9.794/标.20183D，独立稠网尚未返，不冒成功。冷源d2_sg_lightcone.js blob864494f26aafd380ef98d6faf0d648e88aedb7e8、ellipse_closed_xyz.js blob cd41876feeb79e858e6ded1a6828164465317d45、d2_sg_closed.js blob 94034fa42472f65611f544943618a1139fa1fcb5；三约束epigraph新源2b171e0631b49e363b100bebacbb049e879f4240/ee82e031a7cd813fe7d07cbf453caedecb605f80/5323f72e949c9f5aaa86c76d6f250183492eaf1c，待完整budget注一并公开。
+真椭圆腰另起完整g，不借原Γ证。固定开带两网真实Gram5.16e−11→8.39e−12、C约3.15116；首32步闭XYZ独验G.100831/CD10.403/标.200067D失败。之后转新Q44径g的11步设计网G.0336985/C3.81340/D2.56850/CD9.794/标.20183D，独立490×104quarter已返G.0340049180/C3.86085617/CD9.91661/标.2018317D，仍欠ppm与连续包络。冷源d2_sg_lightcone.js blob864494f26aafd380ef98d6faf0d648e88aedb7e8、ellipse_closed_xyz.js blob cd41876feeb79e858e6ded1a6828164465317d45、d2_sg_closed.js blob 94034fa42472f65611f544943618a1139fa1fcb5；三约束epigraph新源2b171e0631b49e363b100bebacbb049e879f4240/ee82e031a7cd813fe7d07cbf453caedecb605f80/5323f72e949c9f5aaa86c76d6f250183492eaf1c，待完整budget注一并公开。
 
 全局另在设计有真圆弧旋窗的可变D2腰：固定完整r0/两轴/窗口，释放三矩为零的曲率半径函数；目的是保同母肩g和R1383像变机制下求静态完整返回，不是已证闭根。优先换整体输入，不在失败体上不断细分新阻碍。
 
 ## 预算、历史与未清责任
 
-[Run143/145/146完整retirement](notes/2026-12-07-generated-actions-retirement.md)及[Run147完整保全](notes/2026-12-08-completed-run147-retirement.md)保留原科学源、参数、全部实际预算/失败值及逐字恢复。Run147 cap先94dda4de保全后85bcb34a退75568B；其余两家先df3d9713保全后015166bf退72235/72355B。科学输入和未知运行均未删。015166bf本题精确199789531B，余210469B；本次新增全部源/文稿及GAPS整理再逐路径计。
+[Run143/145/146完整retirement](notes/2026-12-07-generated-actions-retirement.md)及[Run147完整保全](notes/2026-12-08-completed-run147-retirement.md)保留原科学源、参数、全部实际预算/失败值及逐字恢复。Run147 cap先94dda4de保全后85bcb34a退75568B；其余两家先df3d9713保全后015166bf退72235/72355B。科学输入和未知运行均未删。015166bf本题精确199789531B，余210469B；9e475b85含R1403/17源及整理后本题精确199862000B、余138000B；本次R1404另计。
 
 固定E★全14阶4.59078e−11、另一完整g正盘J21的5.53e−12、旧47844979943/47850226418/47865115063以及R1377/R1381/R1365/R1373–76全部原预算见固定H及旧notes。R1391统一尾、47847119639/34JSON/R373仍未闭。Run13/14官方cancelled且科学尾未返；Run39/73/100/136/151/160/164、p12缺源保留。R1353空号/R1362预留不动。Green11源bundle ef5034c1cf7589d59322e2d212b869fdfab9618d、conformal三源/实际note、完整490-world扫描及旧osc14源尚待并入main，先前未引用源身份仍在notes和工作副本，不丢这些已返结果。
 
-恢复后实际pull/read（每次立即比较三规）：0bd803682d5779b38958348ef2a666e543491f01。此前完整链在015166bf固定H；每次新pull即加新head。
+恢复后实际pull/read（每次立即比较三规）：`5f03353ca00a34622c1918a9e6c4b998a3d2149b`、`dbe14b21bf6b81c0f157612508f1448e178f4f3f`、0bd803682d5779b38958348ef2a666e543491f01。此前完整链在015166bf固定H；每次新pull即加新head。
 
 API恢复读a42af70331bd5f57ad3a39b3487a2d9e66f69cbb三规与既读blob完全相同；宿主重连间隙未创建新的git进程，不记作pull。

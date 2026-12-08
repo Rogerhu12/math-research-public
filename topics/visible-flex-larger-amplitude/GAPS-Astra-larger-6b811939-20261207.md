@@ -29,7 +29,7 @@ Astra-larger-6b811939-20261207 / 2026-12-08。**未完成。**
 
 C3两真极盘、全Cartesian肩与完整2jet焊已公开[17冷源及全预算](notes/2026-12-08-c3-finite-polar-pairs-and-distance.md)。原59控体的仅重标路线已由R1403排掉。现在释放两端真实极域参数与整个肩物形，不能沿原最小二乘固定方向盲加步。此前stage6样本材料.207858D/CD9.68607/G.04717315仍不是同时通过者。
 
-D2原Γ的[R1402](results/R1402-the-exact-geodesic-waist-curvature-and-material-budget.md)在**同Γ仍为平面测地腰**的前提下，付全角曲率及条件自动宏幅；不是任意新物面都能套用。真平柱必须把整个Γ带到非平区域。原Γ全XYZ新完整独审虽有G约.009868、CD约10.240、材料.201745D，仍失败。新精确常负K母肩采用全角周期sine-Gordon；局部精确同g并不付闭receiver。完整新母肩证明和原曲线的全身滚珠限制正在整理。
+D2原Γ的[R1402](results/R1402-the-exact-geodesic-waist-curvature-and-material-budget.md)在**同Γ仍为平面测地腰**的前提下，付全角曲率及条件自动宏幅；不是任意新物面都能套用。真平柱必须把整个Γ带到非平区域。原Γ全XYZ新完整独审虽有G约.009868、CD约10.240、材料.201745D，仍失败。新精确常负K母肩采用全角周期sine-Gordon；局部精确同g并不付闭receiver。[R1404](results/R1404-a-complete-sine-gordon-waist-with-embedded-band-and-normal-neighborhood.md)已付同完整g的.835浸入/.41嵌入及|s|≤.07的.257双侧法管，并以带内两相反球严格排完整硬带保至.572056的闭receiver。未知仍是其与真实极帽的完整匹配及全闭法管。
 
 真椭圆腰是另一个完整输入：同a,b但弧长、曲率和g均重置。其常负K开带两档实际Gram约5.16e−11和8.39e−12，只属于完整开带；首32步闭XYZ独验G约.100831、CD约10.403、材料.200067D，尚未完成任何整体标准。后继应改变真正物理闭延拓并重新付每项，不借原Γ或旧厚球的证明。
 
