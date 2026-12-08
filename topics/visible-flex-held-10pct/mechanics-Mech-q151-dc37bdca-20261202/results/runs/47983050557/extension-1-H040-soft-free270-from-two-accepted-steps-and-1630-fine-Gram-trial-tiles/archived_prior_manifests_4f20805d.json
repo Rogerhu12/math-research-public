@@ -1,0 +1,8 @@
+{
+  "source_commit": "bef05fb6c175fc94e3c67f81afd54d7394bd1e65",
+  "retained_current_manifest": "results/runs/47983050557/extension-1-H040-soft-free270-from-two-accepted-steps-and-1630-fine-Gram-trial-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199765223,
+  "registry_sha256": "8e190a9adf86dc6ed69ffcaa07a636bfd6451b2850f0d4066efa07842e0467ad"
+}
