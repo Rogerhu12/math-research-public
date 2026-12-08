@@ -1,7 +1,15 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1429，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1432，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
+
+## 同一原导数的Hamilton模型
+
+R1432已对同一 $E_{225}$ 建立另一完整输入：以 $E_{400}$ 为严格秩零参考，目标表示改为 $\pi_{300}$ 在 Hamilton 代数 $B_{2,\infty}$ 的转移。两套真有界 signed 级数在 $\Lambda[1/p]$ 中相差单位，故平凡特征处的零点阶相同，首导非零等价；不需要把两个不同的全局四元数格逐点识别。证明保留2、3、5处全部旧角色、3处uniformizer符号、同一study-prime树与Rubin局部生成元。[完整模型及比较](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)
+
+Hurwitz单位给四个独立原向量和四个独立角测试。实际十六个矩为 $M=(A-B)I+B\mathbf1\mathbf1^{\mathsf t}$，其中 $A$ 是原 $E_{225}$ 首导的非零常数倍。当前仍须在无穷多个惯素处证明 $A\ne0$；四轴独立及两个通道 $A+3B,A-B$ 本身没有付出这一点。3在新代数中分裂，完整torus的uniformizer不能与整个maximal compact一起冒充有限紧旧群。
+
+R1431保留旧模型偶奇矩的全部中央环和双向尾。另有一篇完整首球证明，将原首数位写成真实 $\theta(\phi_{75}^{p})$ 整提升的第一isogeny球之指定导数；其除p Hecke关系仍缺两个角坐标，原数位正在其中，故不能从 $a_p=0$ 直接得非零。[完整首球与原角导数](notes/2026-12-08-the-first-isogeny-sphere-of-a-weight-p-plus-one-cm-form-and-the-physical-angular-derivative.md)
 
 ## 当前最短命题：固定同一个原始输入
 
