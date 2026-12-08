@@ -1,0 +1,18 @@
+{
+  "source": "c19babd329ac551caf28c1f1b234fc7b0046d2b2",
+  "exact_contact_source": "8cecf92254887df41665e2cfcebf81885849207c",
+  "original_material_interval_artifact": 16123997385,
+  "diameter": 4.82,
+  "actual_body_closing_s": 0.482,
+  "specific_true_curve_parameter": -0.71,
+  "weight": 0.72,
+  "tangent_bias": 0.145,
+  "interior_margin": 0.00001,
+  "checked_physical_tube_radii": [
+    0.482,
+    0.48,
+    0.478,
+    0.477,
+    0.476
+  ]
+}
