@@ -1,5 +1,5 @@
 {
-  "entry": "canonical_coupled.py",
+  "entry": "canonical_endpoint_adjust.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -508,13 +508,17 @@
     "spatial_target.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_choose_a_single_globally_positive_spatial_torus_metric_in_the_true_initial_gram_frame_by_exchanging_complete_time_spectrum_constraints.py",
       "1a6bda0fa4f649f93c1ac259fa1b11b899e5f4b5"
+    ],
+    "canonical_endpoint_adjust.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_forty_character_debt_of_the_coupled_torus_by_two_compact_physical_endpoint_deformations.py",
+      "36858805d3dc79af1f72d4b60108f8be8bc03639"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Couple 255 actual torus shape directions, 390 material coordinates and one shared metric with all 432 newly measured contact rows",
+  "subject": "Measure and correct the full common-translation endpoint debt on the actual coupled one-sixteenth torus",
   "additional_previous": [
     [
       16179384245,
@@ -559,6 +563,10 @@
     [
       16221909918,
       "ea70d690e8dbe1b9a652aa4dab7741d021ef8a07a9ae77fdddc13d187331dfba"
+    ],
+    [
+      16223682081,
+      "a05a17ba348fcc44b06776f0d54908c9e1dcb55b94cacdde7b042b7f50daf945"
     ]
   ],
   "restore_members": [
@@ -594,6 +602,10 @@
     "whole-normal-newton-physical-trial-8.npz",
     "augmented-physical-contact-harmonic-and-signed-differentials.npz",
     "additional-nonlinear-gate-exchange-for-both-true-normal-directions.npz",
-    "complete-canonical-normal-response-and-velocity-comparison.json"
+    "complete-canonical-normal-response-and-velocity-comparison.json",
+    "canonical-normal-response-physical-fields-and-complete-held-tensors.json",
+    "canonical-true-normal-world-candidate-3.npz",
+    "actual-continuous-canonical-torus-world-increment.npz",
+    "two-stronger-registered-witnesses-on-the-actual-canonical-physical-parent.json"
   ]
 }
