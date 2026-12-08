@@ -47,3 +47,5 @@
 ### 完整奇邻原对数矩
 
 已证同一个完整奇邻向量上未额外投影的原log矩非零：有理u=δj在2处给负号、在p处使log变号，两个实际秩一分量的原矩因此精确同号相等，总矩为任一分量的二倍。尚需比较传回原偶行的整个分段非线性核。[全部证明](notes/2026-12-08-the-nonzero-full-logarithmic-moment-on-the-odd-translate-with-both-rank-one-components.md)。根已核原signed分解的BHKO定义4.6与命题4.7。
+
+实际同步：2026-12-08 17:39:53 UTC，原生部分克隆实际执行 git pull --rebase origin main；已读 origin/main **f86d3c996c6075aabf2d44acf430453d0a5675e0**，根 README 与本课题 README 相对前次已读提交 diff 均为空。
