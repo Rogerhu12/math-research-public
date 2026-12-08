@@ -110,7 +110,10 @@ def main():
     startold=old.copy();bracket=[]
     for fac in (1.,.82,.65,.45,.25,0.):
         old[:,:20]=fac*startold[:,:20]
-        if fac!=1:gs=sample_geo(model,C,ts,gm,rd)
+        startD=Geometry(model,0.,C(0.),rd,gm).D
+        current_r=max(rd,startD*1.0003/10)
+        if fac!=1 or current_r!=rd:gs=sample_geo(model,C,ts,gm,current_r)
+        rd=current_r
         st=metrics(model,C,ht,work,y);r=inspect(st,gs);bracket.append([fac,r])
         print('restored actual joint physical point',fac,r,flush=True)
         if r['focal']<=.996 and r['distinct_ball']>0 and min(r['marked'])>.302:break
