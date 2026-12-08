@@ -1,8 +1,18 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1438，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1442，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
+
+## R1439–R1442之后的全深原标量
+
+原首导现有固定整范数壳检验：$p^{2m}\parallel N$ 时 $\delta\log U_N\equiv-24(-p)^m c(M)A_p\bmod p^{2m}$；在纯对角，无界深度的满精度同余等价原 $A_p=0$。半乘积自身为平方，在 $p\equiv5\bmod12$ 的多研究素数上可把同号整除汇入 $D(V_N)(2-\operatorname{Tr}V_N)$。所缺是实际原点值或既约split分母的有效控制，$c(M)=0$ 时已有同余自动成立。[R1439](results/R1439-global-norm-one-products-at-every-depth-of-the-original-hamilton-derivative.md)
+
+这个点值现在有固定有理Hecke源和 $S_4$ 商：完整24生成元递推、不同纯深度的无抵消divisor以及双norm变量的有限Euler式都已证明。第二branch还有固定全实relative-norm源。全函数非恒或分母支撑变稀并不决定其指定branch值。[R1441](results/R1441-a-fixed-rational-hecke-source-and-finite-euler-factors-for-the-original-split-divisors.md)
+
+有限原乘积非挠已不再是缺口：在任意有限组惯素的任意精确偶深进列，都能使原 $V_N$ 在外层split素的估值为固定 $18D_*\ne0$，并得到无穷乘法独立样本。这个定理仍允许辅助Hecke因子为零，也未控制纯对角极限的研究素数估值。[R1442](results/R1442-a-private-split-prime-in-the-original-product-on-every-prescribed-even-depth-progression.md)
+
+原四次模型的倾斜轴已保留真实12反周期、六项全投影、严格秩零旁对、两端质量与13/19全局相位；局部解析系数独立排除的是整分布取消，仍须证明原完整单积分在无穷素数上非零。[R1440](results/R1440-the-six-complete-even-projections-and-both-masses-on-the-tilted-quadratic-apartment.md)
 
 ## R1434–R1438之后的原检验
 
