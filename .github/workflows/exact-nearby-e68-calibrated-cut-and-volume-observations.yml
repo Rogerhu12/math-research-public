@@ -1,0 +1,108 @@
+name: Price both natural trace boundaries and the calibrated full meridian
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-calibrated-cut-and-volume-observations.yml']
+  workflow_run:
+    workflows: ['Resume the remaining radial segments with six workers']
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.id == 48178212446 && github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      MODE: ${{ github.event_name == 'workflow_run' && 'complete' || 'endpoint' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48182008860
+          github-token: ${{ github.token }}
+          name: calibrated-physical-trial-observations-48182008860
+          path: ${{ runner.temp }}/in/known
+      - if: env.MODE == 'endpoint'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48178212446
+          github-token: ${{ github.token }}
+          name: signed-angular-sweep-partition
+          path: ${{ runner.temp }}/in/partition
+      - if: env.MODE == 'endpoint'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,zipfile
+          t=pathlib.Path(os.environ['RUNNER_TEMP']);p=t/'in/partition'
+          sources={(s,k):run for s,k,run in json.loads((p/'resume-manifest.json').read_text())['sources']}
+          slices=json.loads((p/'partition.json').read_text())
+          for i in (0,4118):
+              row=next(r for r in slices if r['first']<=i<r['end'])
+              for side,key in ((-1,'lowerLeaf'),(1,'upperLeaf')):
+                  part=row[key];run=sources[side,part];name=f'angular-prices-{side}-{part}'
+                  prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
+                  got=json.loads(subprocess.check_output(['gh','api',prefix+f'runs/{run}/artifacts?name={name}']))['artifacts']
+                  if len(got)!=1 or got[0]['expired']:raise ValueError(('missing original signed face',name,run))
+                  archive=got[0];z=t/(name+'.zip')
+                  with z.open('wb') as f:
+                      subprocess.run(['gh','api',prefix+f'artifacts/{archive["id"]}/zip'],stdout=f,check=True)
+                  with z.open('rb') as f:actual=hashlib.file_digest(f,'sha256').hexdigest()
+                  if 'sha256:'+actual!=archive['digest']:raise ValueError(('changed signed archive',name))
+                  with zipfile.ZipFile(z) as h:
+                      out=f'graph-{side}-{i}.npz';members=[k for k in h.namelist() if pathlib.PurePosixPath(k).name==out]
+                      if len(members)!=1:raise ValueError(('missing physical endpoint covariance',out))
+                      (t/'in'/out).write_bytes(h.read(members[0]))
+                  z.unlink()
+          PY
+      - if: env.MODE == 'complete'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48179768720
+          github-token: ${{ github.token }}
+          name: material-radial-data-680ee8f7da61db7d1563ffb45ddf1edb304082b6
+          path: ${{ runner.temp }}/in/physical
+      - if: env.MODE == 'complete'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48178212446
+          github-token: ${{ github.token }}
+          name: complete-angular-meridian-48178212446
+          path: ${{ runner.temp }}/in/whole
+      - if: env.MODE == 'complete'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48178212446
+          github-token: ${{ github.token }}
+          pattern: continuous-angular-prices-*
+          path: ${{ runner.temp }}/in/parts
+      - run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_calibrated_cut_and_volume.py "$MODE" "$RUNNER_TEMP/in" "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: calibrated-meridional-${{ env.MODE }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7
