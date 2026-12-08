@@ -1,0 +1,10 @@
+{
+  "source": "42947b657218817d01f1d1eba829845d7151fa95",
+  "input_voxel_artifact": 16114161956,
+  "voxel_size": 0.02,
+  "actual_closing_radius": 0.482,
+  "outer_distance_level": 0.972,
+  "required_inward_projection": 0.964,
+  "world_cube_side": 0.024,
+  "octants": 8
+}
