@@ -34,3 +34,8 @@
 实际Chen8原点奇层T=∏_{h_q odd}q满足T≫ε rad(P)^{4/3−ε}。双2域mod4差cocycle在每个真q仅一K素处歧化；(a,b,κ,Λ)=(0,1,1,−1)强制两真迹差4 mod8，Hasse给M²级最小见证。八因子正Euler积以四个O(T)变导及Yang 3/16给T^{3/2+ε}见证；共轭单歧化消Siegel、完整2-分裂域枚举付前序effectivity。T>1有效；T=1 genus3/Faltings有限原J单列无效。不冒称全P或绝对界。
 核验：d469891d/6c023893全文17406 root/global双审；模4行列式、唯一歧化素位及好/坏真迹分别核；Yang Cor1.2(1.3)、Raynaud Cor3.3.6 primary亲读；全degree≤6二分裂域有效枚举增补已逐项审。
 实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-complete-prime-powers-in-the-fixed-dyadic-comparison.md完整证明及五表同步。
+同一fixed伴随B对每个充分大原p^h∥P满足完整F[p^h]≅B[p^h]。四共轭非几何同源给LI_Ind；真实good-p/权0,1、Tate全P和二处不可约inertia付最小变形，Pρ=∅，Dimitrov R_empty=T_empty；排固定level其它eigsystems后T=O，含Artinian全部幂，trace pairing降回Z/p^h。原p好位Raynaud+SGA3 F+V=[a_q]付全幂同迹。因此T≫ε P^{4/3−ε}；固定小p和T=1以实际高属曲线/Faltings及open projective image深度界付，常数可无效，仍未界全部P。
+核验：96ec1286/5ca37fed全文15974 root审；Dimitrov§1.2/Defs4.1–4.5/Th5.1、Raynaud Cor3.3.6和SGA3 VIIA4.3 primary亲读；global独审p处并提供F/V简证；固定小p的2p指数曲线与pro-p commutator深度界逐项核。
+实际pull回执：run47995037155/job147307371206 actual git pull --rebase：公2026-12-08T08:08:05Z已读7ae42720dc95d493e53d04272e70ab24f9ca6173，私2026-12-08T08:08:13Z已读3c5c535cb068f1e18e397ced4c1f182fddb9f32b；根/题/私根三README原blob无变，root已核实际回执与空差异。
