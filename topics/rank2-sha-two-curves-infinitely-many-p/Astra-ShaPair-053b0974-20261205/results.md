@@ -578,3 +578,9 @@ At the study primes of R57.49 the two roots are $\alpha=uz,\beta=-uz^{-1}$, $u^2
 [Complete proof](results/R57-fifty-eighth-supplement-a-primitive-native-field-fourier-coefficient-and-four-unit-values-at-the-gaussian-point.md).
 
 第58：研究 p split k 时，native ordinary CM 的17塔有 primitive Fourier unit，给两边整估值相等 $v(e_K)=v(R_{\rm old,\xi})$。四个非平凡五阶角色于是于同一个Gaussian点、同packet各orientation全为单位。原 $\xi=1$ 值仍未非零；ordinary tower校准不把四个角色合成它。
+
+## R57.59 — The original three-prime Kummer class at the principal CM point and its finite Serre–Tate jet
+
+[Complete proof](results/R57-fifty-ninth-supplement-the-original-three-prime-kummer-class-at-the-principal-cm-point-and-its-finite-serre-tate-jet.md).
+
+第59：直接在不定三支层清除39个非原分量，使每个真实 CM 点的 Kummer 类等于 $\chi_0(C)Z/40$。惰 K、裂 k、$[\mathfrak p]=[P_3]$ 射线上，用原 finite-flat 商的一维 Lie 坐标计算该类；明确的 Serre–Tate trace 只需 $O(ap)$ 项即可读模 $p^a$。这是实际原类的局部检验，未证明它对无界 p 非零。
