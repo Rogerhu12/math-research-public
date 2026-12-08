@@ -8,9 +8,9 @@
 
 ## A root：同一19+2整球及全时面板达标法管与同相双宏已付，见[完整证明](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)；负尾g55053572的完整Gram仍.286041，48139897327正在全XYZ/990180足上真改物。新物不得继旧连续管；正式首正起始W已全C²严退，当前负四次尾全弱决定核已严格过筛。继续共同g全域及冻结精化。
 
-## B global：保真开座的完整极射线度量
+## B global：完整极帽、真开腰和三分量度量
 
-[两帽、曲环、1.08真圆柱开座构成一张C²球](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)。环尖曲率17.39389→1.043098；第三真极帽κ1.314643、2max|X|9.455072，192射均到赤道。经真实平腰注册后，全谱[.69156,1.46223]、log峰.379960（直接裸射1.26258），3,796,992足的新SPD支持>.137828；仍需降完整张量和焦。三Gram全物变分源6019b94c/0f150243，触0cb9b866只续该父，不回放旧PDE。[实际面积W正起始曲率通量](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)已对正式积分依赖和4个相关R²系数全C²严排reach≥.125；真Af∈(75.81400120,75.81400227)，可用于同密度新负尾，不转移正K否证。
+[整球实物的四个新形变](results/R940-one-literal-C2-closed-sphere-joins-both-mixed-geodesic-caps-to-the-actual-circular-seat-and-removes-the-joining-ring-focal-excess.md)使同一固定目标的注册log峰.379960→.320302、RMS .151192，极帽κ1.314643→1.196720，仍超法管门；独立320射峰.320908。原生48143765544，末场16206329133。新触99baeb95只接该物，联525个世界系数和306个软区材料系数。[完整面积配准](results/R940-the-actual-polar-Jacobi-area-and-the-literal-product-seat-have-a-complete-relative-area-registration.md)给真产品领的周期生成函数迹及保持正向的整盘延拓。[正起始曲率质量门](results/R940-a-positive-curvature-entrance-over-a-weak-circular-seat-has-a-C2-curvature-mass-bound-without-a-uniqueness-assumption.md)已严排首个面积靶reach≥.125，并证同密度Af>75.81400120。
 
 ## C exact jet extension
 [真C²停止流注册](results/R940-a-transverse-world-flow-gives-a-common-global-C2-material-atlas-on-the-regular-parallel-with-exact-marked-positions-and-first-jets.md)已价两完整端管及同末双宏，固定两标全图亦已实算未钉点六迹。恒面积原物内时强reach未封；相似变体另证满全时。当前只从[同一九时物/材三步的拒绝终案](results/R940-harmonic_curvature_moments_and_one_weak_periodic_flattening_equation_recover_the_complete_material_density_of_a_closed_torus.md)取已存两方向分离真回溯，全新世界另价厚度/宏幅；须达单一固定g的整域误差及独立加密。
