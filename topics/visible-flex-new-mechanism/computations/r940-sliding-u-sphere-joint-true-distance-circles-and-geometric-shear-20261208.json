@@ -1,0 +1,16 @@
+{
+  "input": "Closed U sphere with broad fixed cap transition at every phase. The angular circle flow and the forced-order static pencil both reconstruct true physical material fields.",
+  "source_blobs": {
+    "tube40.py": "2880f205abeb89d510c672a52dec1da4dfa20efc",
+    "tube.py": "dd74556313f66787fd561ce4663a13add9de7038",
+    "world.py": "733a2f7db3e0ca3309816629abf0fce62de2a27a",
+    "flow.py": "aaad4dbb37791586662c0734364651c88280c29a",
+    "potential.py": "259b4bf44a965b696b90e6a61c2f831090123361",
+    "taylor.py": "e9be2e4d613ccb3499b81d890facafb29f7a3e37",
+    "metricwork.py": "ab94871cab6590fd4d7b819a8c4d6161f464b3f4",
+    "oblate.py": "8f45b8118591e874295b23ad4e2fc82b24151d0e",
+    "clockreg.py": "9c693ce0f421767c516b55a1b1cba6bcf428de15",
+    "star.py": "487bd4a8009ff4c14a64f3430601a444fb4cd596",
+    "disks.py": "4d8d2d63c8da52e4434a095c0eaef3d23afcdfed"
+  }
+}
