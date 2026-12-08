@@ -83,7 +83,33 @@ def estimate(impedance, zfactor, coeff, ordinary, trial, gamma, ports):
     return (trial * ordinary[None, :] + diagonal * gamma + port) * UP
 
 
-def main(weights_path, out):
+def complement_quarters():
+    """Squared P6-complement derivative traces on the four quarters of [0,1]."""
+    n, q = 4096, 1 << 120
+    denominators = [1, n]
+    for degree in range(2, 7):
+        denominators.append(degree * n * denominators[-1])
+    maxima = [0] * 4
+    for i in range(n + 1):
+        x = 2*i - n
+        p = [1, x]
+        for degree in range(2, 7):
+            p.append((2*degree-1)*x*p[-1] - (degree-1)**2*n*n*p[-2])
+        cost = q*i*(n-i)//(n*n) + 1
+        for degree in range(1, 6):
+            top = p[degree+1]*denominators[degree-1] - p[degree-1]*denominators[degree+1]
+            bot = denominators[degree+1]*denominators[degree-1]
+            cost -= q*top**2//(4*(2*degree+1)*bot**2)
+        for quarter in range(4):
+            if quarter*n <= 4*i <= (quarter+1)*n:
+                maxima[quarter] = max(maxima[quarter],cost)
+    upper = [x + 9*q//(n*n) + 2 for x in maxima]
+    if max(upper)*1000000000 >= 27993005*q:
+        raise ArithmeticError('unexpected complementary trace')
+    return np.array(upper,dtype=float) / float(q) * UP
+
+
+def main(weights_path, out, resolved_source=False):
     if hashlib.sha256(weights_path.read_bytes()).hexdigest() != WEIGHT_SHA:
         raise ValueError("unexpected installed weight tape")
     with np.load(weights_path, allow_pickle=False) as data:
@@ -97,9 +123,10 @@ def main(weights_path, out):
         raise ValueError("invalid component weights")
     left, right = setup_transfer(nodes, d)
     coeff, ordinary, labels = observations()
-    xi = 2.635e-8
+    xi = 1.349704e-8 if resolved_source else 2.635e-8
+    residual_root = 1.810296e-13 if resolved_source else 3.516374e-13
     # The unprojected independent gauges and the physical mean trials remain in the port price.
-    gamma = (3.516374e-13 + xi * 3.479143e-6) * UP
+    gamma = (residual_root + xi * 3.479143e-6) * UP
     ports = (2.241e-20 + xi * 3.074358e-18) * UP
     trial = (3.917e-17 + 1.444e-19 + 7.223e-20 + xi *
              (1.236115e-5 + 3.358096e-11*31.433103 + 1.002192e-11*95.329815)) * UP
@@ -108,12 +135,13 @@ def main(weights_path, out):
                        trial, gamma, ports)
     totals=[]
     h = np.diff(nodes) * UP
+    quarter_bounds = complement_quarters() if resolved_source else np.ones(N)
     for k in range(N):
         low,high = k/N,(k+1)/N
         # The exact load of a zero-end test at an interior point has derivative dual
         # <= sqrt(h*u*(1-u)); the P6 restriction only improves it.
         maximizer = min(high,max(low,.5))
-        z = h * (maximizer*(1-maximizer)) * UP
+        z = h * min(maximizer*(1-maximizer), float(quarter_bounds[k])) * UP
         before = np.minimum(left[k:-1:N],left[k+1::N])
         after = np.minimum(right[k:-1:N],right[k+1::N])
         # Between the endpoints each true admittance is monotone on this uniform subcell.
@@ -142,5 +170,6 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser()
     cli.add_argument('weights',type=Path)
     cli.add_argument('out',type=Path)
+    cli.add_argument('--resolved-source',action='store_true')
     opt = cli.parse_args()
-    main(opt.weights,opt.out)
+    main(opt.weights,opt.out,opt.resolved_source)
