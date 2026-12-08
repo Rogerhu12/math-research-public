@@ -1,0 +1,82 @@
+# Two ways to match the complete polar slopes at the forty-seven-meridian rotation lock
+
+Use the R590 point, its original frozen auxiliary profile, its two actual R484 caps, and the increasing material time at both cuts. Let \(P\) select physical \(\cos(3j\theta)\), \(0\le j\le46\). The complete weak Gauss row includes the oriented nonlinear cut primitives. Its material test norm uses \(d\tau\,d\theta/(2\pi)\) and all three \(H^1\) terms. The [original whole-source estimate](2026-12-08-e68bc6c3-R590-full-angular-crossing.md) gives \(P\mathcal N=0\) and \(\|\mathcal N\|<1.799200\,10^{-11}\).
+
+## An explicit field with the same negative band
+
+Let \(t\) measure distance into the annulus from a cut, \(\sigma=d\tau/dt\), \(c=w_{\rm cut}\), \(H=P_{\rm cap}(v|_{\rm cut})-v_\tau|_{\rm cut}\) in increasing time. Add to the scalar, on each positive collar,
+\[
+ h=\sigma e\phi(t/e)H,\qquad e=2^{-12},\qquad
+ \phi(s)=s(1-s)^4\ (0\le s\le1),\quad\phi(s)=0\ (s>1).
+\]
+The metric and both true cap solutions are fixed. At the cut \(h=h_\theta=0,\ h_\tau=H\). At \(t=e\) the correction vanishes through three orders. Full Dirichlet and first derivatives now agree with both actual caps. The whole negative field and both two-sided turning germs agree pointwise with R590. In particular the actual optical maps, rotation, labels and signed coefficient \(b\) retain their R590–592 values. The full weak Gauss row at this field is **below \(1.799480\,10^{-11}\)** and its entire new \(P\) component is **below \(2.795\,10^{-15}\)**.
+
+Here are the normalized complete angular gap prices used in the estimate. In the Wiener norm with weight \(1.01^{|j|}\), \(\|H\|/c^2<A=7.138424\,10^{-11},9.401417\,10^{-11}\) south and north. In weight \(\exp(.005|j|)\), \(\|H_\theta\|/c^2<B=1.010\,10^{-8},1.326\,10^{-8}\). These include every Fourier mode of the nonlinear true polar map and its mean. Thus the unweighted second derivative divided by \(c^2\) is bounded by \(B_2=3B/(\exp(1)\,.005)\). Use \(u_0=1.002,\ a=\exp(u_0 e),\ J=.082 e\), since \(|\phi|\le.082,\ |\phi'|\le1,\ |\phi''|\le8\). The six increments in the R539 material frame are bounded componentwise by
+\[
+ (Jc^2A,\;caA,\;caJB,\;a^2(8/e+u_0)A,\;
+  a^2(1+u_0J)B,\;a^2(JB_2+u_0A)).
+\]
+Use \(c<.018316,.009734\) respectively. The table of new maxima below uses this increment at every point of the first full outer R539 cell, including its contribution to \(F\).
+
+| Region | Signed supersolution margin consumed | \(\sup|F|\) |
+|---|---:|---:|
+| South middle | .001141210 | .000040500 |
+| South outer | .003545828 | .000140464 |
+| North middle | .000305253 | .000021056 |
+| North outer | .001377525 | .000052512 |
+
+All four costs lie below the signed margin .005. The unchanged R495 positive functions and their log-derivative bounds apply to the complete new positive caps. The respective material Robin lower bounds are \(-1.718997611,-1.398152246\). At the cuts, the scalar residual slope and its angular derivative vanish identically. The full raw derivative graph therefore equals the natural polar graph, including its constant column. The raw-to-natural relative cost \(\gamma\) is **zero**. This conclusion includes the derivative of the slope primitive, since the terms from differentiating its integrand vanish when its endpoints agree. The zero-turn cut trace estimates may still use \(U_S<12255.772,\ U_N<912349.314,\ V<8.108405\). In the [full positive response](2026-12-08-e68bc6c3-R590-complete-positive-graphs.md) their inputs are the ground bound, positive \(F\) maximum, cut \(Q\), and the original radial metric. The first two are verified in the table, the metric is fixed, and the new cut lower bound for \(Q\) follows by putting the slope error equal to zero in the same formula. All comparisons within \(1/16\) of either turning circle have identical material coefficients. A subsequent change of donor or metric has to be compared at its own cut.
+
+For the complete weak estimate interpolate \(v_s=v+sh\). With \(B=\nabla_g^2v_s-g,\ W=2v_s-|\nabla_gv_s|^2,\ F=\det_gB-KW\), the exact Jacobi row is
+\[
+ D(FW^{-3/2})h=\operatorname{div}_g(W^{-3/2}\operatorname{cof}_g B\,\nabla_g h)
+ -(2KW^{-3/2}+3FW^{-5/2})h .
+\]
+Indeed \(\operatorname{div}_g(\operatorname{cof} B)=-K\nabla_gv_s\) and \(\nabla_gW=-2B\nabla_gv_s\); this accounts for every first-order term. On the support, the frozen auxiliary vanishes. Integration by parts against an arbitrary material \(H^1\) test gives an oriented boundary flux at each original cut. There \(h=h_\theta=0\); this flux is precisely the integrand \(D(v_s,p_s)h_\tau\) of the derivative of the slope primitive with opposite sign, where \(D=-B_{22}W^{-3/2}\). They cancel before taking absolute values. The true polar Dirichlet data have zero variation. Density on the annulus extends the identity to all tests.
+
+The first outer south/north R539 rows bound \(|X-C|/|C|<.020/.0041\) and \(2|M|/|C|<.0066/.0010\) on the smaller collars; these are original reference bounds before adding the R590 changes. After the changes in the table one may use \(|C|<2.881,\ |X|<2.95,\ |M|<.011,\ W>.63,\ |K|<2.52\), throughout the interpolation. Thus the material gradient coefficient has operator norm below \(7\); the material zero-order coefficient, including \(w^2\), is below \(.01\). The Eulerian derivatives in this pairing are unweighted \((h_\tau,h_\theta)\). Its dual norm is at most
+\[
+ 7\Big(\sum_{\rm ends}e c^4(A^2+J^2B^2)\Big)^{1/2}
+ +.01\Big(\sum_{\rm ends}e J^2c^4 A^2\Big)^{1/2}
+ < 2.794629\,10^{-15}.
+\]
+The complete projection estimate follows from orthogonality in material \(H^1\); the whole-row bound follows by addition to the R590 value. This trial supplies exact full Cauchy data and a quantitative small residual. Projected vanishing at a new matched solution is obtained separately below.
+
+### Comparing the two entire turning-circle graphs
+
+For arbitrary turn data use the same trial extension \(P_0\) supported near the turn, disjoint from these outer collars. Write \(\Lambda,\Lambda_{P_0}\) for the **original R590 natural** turn graph and trial form and \(V_h=\langle(\Lambda_{P_0}-\Lambda)h,h\rangle^{1/2}\). For the explicit matched field and any test data \(k\) one has
+\[
+ |\langle(\Lambda_{\rm matched}-\Lambda)h,k\rangle|
+ \le e_{\rm body} V_hV_k,\qquad
+ e_{\rm body}<.000011322037\ {\rm south},\quad .000014945752\ {\rm north}.
+\]
+Compared to the original **raw** R590 graph, adding its raw-to-natural price gives .000015115874 and .000057909031 in the same two weights. If an additional change of polar donor produces an old-cut operator perturbation of norm at most \(10^{-8}\) in the same material trace convention while the annulus is fixed, the corresponding total prices relative to the original natural graph are **.000133979 and .009222803**. Thus \(\gamma=0\) above concerns the regular matched cut; a change of donor has a separate positive cost.
+
+Indeed on the two short supports the original \(\lambda_{\min}(A)>.045\). The first outer-cell ratio bounds above, \(-C>.55065,.47235\) respectively and \(W<4.427\) give this by the two-by-two row estimate. The true cut formula is \(W_c=d_0^2(1+D_0)^2\), \(|d_0|>2.1031,\ |D_0|\le.000343201(.001203)\) there, with the already bounded slope gap added at the bridge. Along the interval \(\partial_\tau W=-2w(Xv_\tau/w+Mv_\theta/w)\), so \(W>4.4\) throughout the interpolation. With \(J=W^{-3/2}\), denote the six nonnegative frame changes above by \(v,p,a,x,m,c_2\). Bound \(\delta W\) by \(2v+2(1.516)p+p^2+2(.516)a+a^2\), \(\delta J\) by \(1.5\delta W/4.4^{5/2}\), and use
+\[
+ |\delta F|\le2.881x+2.95c_2+.022m+xc_2+m^2+2.52\delta W .
+\]
+The material gradient tensor difference has norm \(\le J(x+m)+2.97\,\delta J\) (here \(x\ge c_2\)). The absolute material potential difference is bounded by
+\(w^2[5.04\,\delta J+3J|\delta F|/4.4+7.5(.000141)J\delta W/4.4^2]\).
+These give \(\delta_A<2.546660\,10^{-7},3.353944\,10^{-7}\) and \(\delta_V<1.671947\,10^{-10},6.219193\,10^{-11}\). The small cap itself has the same natural form.
+
+For zero-turn fields let \(\mathcal E_0\) be the original natural energy and use its original cut trace estimate \(U\) above. By the [ground-state representation and Poisson comparison](../results/R519-the-raw-polar-interface-as-a-relative-perturbation-of-the-complete-positive-cap.md), on the short collars \(\mathcal E_0(z,z)\ge.045\int|\nabla z-z\nabla\log f|^2\), with \(\zeta=|(\log f)'|<.028177,.006179\). Writing \(I_g=\int|\nabla z|^2,\ I_v=\int |z|^2\) there gives
+\[
+ I_g\le(2/.045)\mathcal E_0+2\zeta^2I_v,\qquad
+ I_v\le2eU\mathcal E_0+e^2 I_g .
+\]
+Consequently \(I_g/\mathcal E_0<44.454,44.479\), \(I_v/\mathcal E_0<5.985,445.484\). Their respective combinations \(\delta_A I_g+\delta_V I_v\) have relative norm \(\delta<.000011321909,.000014945529\), bounding the full mixed pairing by Cauchy–Schwarz in both arguments. Because \(P_0\) vanishes on the support, the R519 energy resolvent proof applies to this volume perturbation exactly as to a cut perturbation, giving the sharper directed \(\delta/(1-\delta)\) values stated above, with every intermediate angular mode retained. For the additional donor perturbation add \(10^{-8}(U+8.108405)\) to \(\delta\) before taking this quotient. The estimate uses the same original two weights on each side throughout.
+
+## A projected solution with matching higher jets
+
+For every sufficiently small transition width there is also a genuine projected forty-seven-mode root with both gauges, the exact same rotation number, and complete Cauchy and scalar jets matching through order four at both polar seams. Its complete augmented weak Gauss source is below \(1.800\,10^{-11}\). Its metric belongs to the original \(d_1,\eta\) family, and its auxiliary coefficient remains an unknown of that system.
+
+Use the compact R590 degree domain with its strict control faces \(\xi=\pm3\,10^{-7}\). At each cut fix the high Dirichlet trace \(P^\perp v_b\); use the 94 low Dirichlet coefficients together with \(\eta,\kappa\) as radial shooting variables and \(\xi\) as the rotation parameter. The [R571 material momentum proof](../results/R571-sixteen-nonlinear-radial-equations-with-complete-polar-cauchy-matching.md) applies with this \(P\). In detail, shoot in \(U=Pv,\ Y=PG(v,p)\), \(G=\int_{p_b}^pD(v,s)\,ds\), with initial \(Y=PG(v,P_{\rm cap})\). The derivative of the low-slope recovery is \(PDP\); positivity holds for the original charts. Change the prescribed high part by \(\chi(t/e)P^\perp(V_{\rm cap}-v_b)\), where \(V_{\rm cap}\) extends the genuine one-sided cap Taylor jet through order four, \(\chi=1\) near zero, \(0\le\chi\le1,\ |\chi'|\le4\), and \(\chi=0\) near one. The bracket and its first parameter derivative vanish at the cut as functions of angle. Thus the high slopes and their fixed angular and first parameter derivatives remain bounded for all sufficiently small \(e\).
+
+On the original compact graph the preliminary high slope change is at most \(5(9.402\,10^{-11})c^2+O(e)\), uniformly in the control. The gap bound above uses the whole certified control tube here. In the provisional \(.001c^2\) low-plus-high ball, \(.05<D<.5\) by the R484 cut formula, the R590 lower cut bounds and \(W>4.4\) there. At fixed \(U,Y\) the low \(L^2\) sensitivity to a high slope is at most 10 by inversion of \(PDP\), and its pointwise cost at most \(10\sqrt{93}\). Consequently \((1+10\sqrt{93})5(9.402\,10^{-11})<4.6\,10^{-8}\) closes that ball strictly. A fixed open neighborhood of the compact original zero set retains the chart.
+
+In the full nonlinear identity \(w^2FW^{-3/2}=-\partial_\tau G+\mathcal L\) of R571, the remainder uses \(p_\theta,p_{\theta\theta}\) but no prescribed high \(p_\tau\). The radial and first variational momentum equations thus change the initial states by \(O(e)\) on the modified intervals. On their complement one has the original meridional equations and ordinary continuous dependence. The 96-row shooting maps converge in \(C^1\) near the old zero set, and the negative-band returns converge there in the uniform circle norm, including across the aligned simple turns. One may restrict the original 97-dimensional degree to a relatively compact neighborhood of its locked zero set by excision. Its boundary has no zeros, so uniform convergence preserves the degree. Equivalently one may continue the nonsingular radial branches and use the original two strict rotation faces. This gives the stated common solution for every sufficiently small width. At the cut its full slope equals the cap slope by uniqueness of the \(PDP\) inversion. The projected equation at the cut, where the auxiliary vanishes, then recovers the remaining low radial second jet from \(PDP\); differentiating twice recovers the third and fourth jets. The high jets were prescribed by construction.
+
+For the full weak row use the unprojected momentum identity with its boundary primitive. Integration by parts leaves the same trace \(G(v,P_{\rm cap})\) at the old and new cuts. It converges as the cut data converge. On both shrinking intervals \(G,\mathcal L\) have uniform angular \(L^2\) norm, giving \(O(\sqrt e)\) in the dual norm against the test and its radial derivative. On the rest, along a convergent sequence of locked parameters, the original strong meridional equations give convergence of the densities to those at an R590 lock. Every such accumulation point in the certified degree domain has full norm \(<1.799200\,10^{-11}\). Compactness gives the stated \(1.800\,10^{-11}\) upper bound for sufficiently small widths. This re-solved field can move on the negative band. Its quantitative cap and label bounds require their own comparison.
+
+The [directed price](2026-12-08-e68bc6c3-R590-matched-cut-lift.mjs) consumes the same 96+480 R590 rows as the complete positive graphs. It adds the analytic collar bound to the outermost closed layer of each end. No new physical coefficient or spectral matrix is required.
