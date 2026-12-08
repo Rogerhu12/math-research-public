@@ -1,0 +1,123 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 506,
+  "previous_increment": {
+    "ref": "8587c871e295632e45d76c0bc3bce587503fd462",
+    "path": "notes/batch505_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 7719,
+    "sha256": "1b32912dbab52fe1bd1a514d734aa5a7962003253615858f992410217cc013b8",
+    "git_blob": "4a39788df6fe76975b71102571e18ab27221325c"
+  },
+  "receipt": {
+    "path": "results/source_receipts/H040_return105_actual_490_archive_and_pure_readback_binding_506_4f20805d.json",
+    "bytes": 5811,
+    "sha256": "f29254339b26db3bdf518d4bbaabc20aa2c86c59bb3d1d251bb3ce01389ce222",
+    "git_blob": "2bc05a79294f6d11a3ba6c187f74fff17149d4e3"
+  },
+  "plan": {
+    "path": "parameters/read_H040_return105_after_the_490_quality_continuation_4f20805d.json",
+    "bytes": 2644,
+    "sha256": "562e9419182ca57dd567e2ff1060ab317ef6e8fb60da2505c2540d7851ac2b14",
+    "git_blob": "bac0e9e14baad64e33fb94e4376bde5854c3f2b1"
+  },
+  "job": {
+    "path": "parameters/read_H040_return105_after_the_490_quality_continuation_4f20805d_job.json",
+    "bytes": 444,
+    "sha256": "e0e8cfb899553858fea16702b4bb60f2d3f5321065bfbb74250d7f53f14a6e1a",
+    "git_blob": "8cfa439c8bba7a766ef49c78cc477f2dcb1c943a"
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 580,
+    "sha256": "8960dc5c10449c3cb3911b44d4b9ef24e29aed89002132229936e58bdb33a728",
+    "git_blob": "2aeed3a4aaa17b7f33022f0afad182cbb49f01d6"
+  },
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99983,
+      "sha256": "2583ef2f75f57b6cc4487e680ef560e4b9ba0d2ba73c2c9b92ac24806580a450",
+      "git_blob": "a20a9650786d092d655749e4b8cb7b407ada705e",
+      "ref": "8587c871e295632e45d76c0bc3bce587503fd462"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23553,
+      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
+      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
+      "ref": "f2393f92021a6ae0919e5d0112d4bddb5446b450"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 52554,
+      "sha256": "ca95255be0a48e7ca2ae512d2b4b76c01219590194af0ca74bd3f8f0924d8a69",
+      "git_blob": "7ccec67db66774dccdec8d1d35cac49ab39e0d41"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 49633,
+      "sha256": "5062353f68229212a6c0d1de6bce53d9be3bda9b0e053443d1af24266c085921",
+      "git_blob": "3cf84ba372cbeced144f58fcfe93ee5645d51b5a"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 5533,
+      "sha256": "86d24e0f291ae18687ad0bf4f74ea285df539420e4773659eb05afff5ec6492a",
+      "git_blob": "b481350dfc53ee46d4aedf17c4aae0f555900b45"
+    }
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147836212294,
+    "attempt_output": "extension-13-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T21:39:09.726720+00:00",
+    "private_completed_utc": "2026-12-08T21:39:13.440032+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T22:39:09.726Z",
+    "source": {
+      "ref": "eef21e73ace0a5bca474b415c57ac89d2a2a9336",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-13-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "350f5da20ad65fd51da01beb218ea6b7e4618e4a7259ee3fc8b3f734f1fc36d9",
+      "git_blob": "ccd7a01d5ffb378bb69e5e7789a9c0c085a7251e"
+    },
+    "next_request_target_job_id": 147836212294,
+    "next_request_utc": "2026-12-08T22:15:00Z"
+  },
+  "native_retry": {
+    "reason": "environment endpoint was replaced by a new failed502 endpoint",
+    "at_utc": "2026-12-08 21:27:44 UTC",
+    "result": [
+      {
+        "status": "rejected",
+        "reason": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+      }
+    ],
+    "next_retry_no_earlier_than": "2026-12-08T21:57:45Z"
+  },
+  "baseline": {
+    "commit": "8587c871e295632e45d76c0bc3bce587503fd462",
+    "engineering_tree": "a53798a62c66e378cf2200e20b915583c2cc0300",
+    "engineering_bytes": 199102314,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "physical_archive": {
+    "run_id": 48113301417,
+    "job_id": 147643981677,
+    "source_commit": "7eaa1271b88f14c53a0c46731c96ab256debb444",
+    "archive_id": 16221970431,
+    "archive_name": "q151-extension-48113301417-1-H040-fixed-sync-return105-30-steps-28-tiles-new-direction-quality",
+    "archive_bytes": 4348839,
+    "archive_sha256": "1cc74d9603a3cabcc09b9ccdefc51e610284c880aa6f3a167bab29ecbc1cae01"
+  },
+  "pure_execution": null,
+  "new_numerical_claim": false,
+  "next_root_windows": {
+    "run491": "2026-12-08T22:00:00Z",
+    "run494": "2026-12-08T22:35:00Z"
+  },
+  "remaining": "Original seven local gates and soft265/275 remain."
+}

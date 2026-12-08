@@ -1,0 +1,53 @@
+{
+  "schema": "q151-return105-real-quality-producer-and-material-readback-v1",
+  "entry": [
+    "scripts/read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+    "6dbfd214867e127c0226489c44c4ddb1e7f307a19a46f1cc815b2b180d055fac"
+  ],
+  "continuation_reader": [
+    "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+    "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+  ],
+  "producer": [
+    "scripts/contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+    "9faae73d22bd97a7567bde46cba8cb4265bc758c6287142172366ea8d0ff2be4"
+  ],
+  "producer_plan": [
+    "parameters/contact_H040_return105_quality_after_30_accepted_steps_and_28_trial_tiles_4f20805d.json",
+    "bba8ad1c5fe4afe8c9a9bf3fbdc75b48246b3643c9d37ff322737bb1324d18a7"
+  ],
+  "producer_job": [
+    "parameters/contact_H040_return105_quality_after_30_accepted_steps_and_28_trial_tiles_4f20805d_job.json",
+    "1ac24db7b8b9c1b7049c716a009c560c8b3d674c7607a98486180eda795bbe04"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "7bcb77dc11726c4ff7368245e823074ffda34a65",
+    "path": "results/runs/48106131059/extension-1-read-H040-fixed-sync-return105-471-material-and-binary64-sources/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 63454,
+    "sha256": "440ae7d086efb19cd833d3e0876f4e84370ad428d49a8b5cd08be43ea5df1ab2"
+  },
+  "source_commit": "7eaa1271b88f14c53a0c46731c96ab256debb444",
+  "run_id": 48113301417,
+  "job_id": 147643981677,
+  "archive": {
+    "run_id": 48113301417,
+    "job_id": 147643981677,
+    "source_commit": "7eaa1271b88f14c53a0c46731c96ab256debb444",
+    "archive_id": 16221970431,
+    "archive_name": "q151-extension-48113301417-1-H040-fixed-sync-return105-30-steps-28-tiles-new-direction-quality",
+    "archive_bytes": 4348839,
+    "archive_sha256": "1cc74d9603a3cabcc09b9ccdefc51e610284c880aa6f3a167bab29ecbc1cae01"
+  }
+}

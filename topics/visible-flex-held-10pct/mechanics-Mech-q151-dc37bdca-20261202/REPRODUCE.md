@@ -309,3 +309,7 @@ REPORT四厚度载荷表直接重排`results/held_loads_604_4f20805d/sixteen_gri
 ## 505：原H060软指同步L2 cycle定点恢复
 
 `parameters/original_H060_soft_sync_native_cycle_location_4f20805d.json`登记固定504提交中的原582618 B/blob3256dfd0…/SHA8e4f39f1…及946 B位置文件。`restore_original_H060_soft_sync_native_cycle_location_4f20805d.py`用原501恢复器同体逻辑：核位置/源/模式/路径，必要时仅fetch固定commit，以Git restore --worktree恢复原文件，逐bytes/SHA256/Gitblob核对并要求index不变，然后原Step6读取器及四TAR流程继续。原run为success，不重写原状态；不重新计算周期，不更换下游期望SHA。四文件具体来源与完整签名见本批receipt。规则任务仍在任何数值恢复之前return，无新增作业。
+
+## 506：原105°quality续算的真实终档纯读
+
+`parameters/read_H040_return105_after_the_490_quality_continuation_4f20805d_job.json`调用已签原6dbfd214…读器；source/run/job和七项archive取真实490执行，原producer/plan/job及previous_measured_run原封保持。run.json只在Actions本地读取，连接器未取其233924 B正文。原reader核全ZIP、真实outer与inner标记、旧接受前缀、原材料和binary64证据；没有额外积分或求平衡。纯读结果发布前，失败原因及新增状态均为空。不能把这次作业结束、保存成功或旧场余力当新收敛结果。

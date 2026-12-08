@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-after-the-490-quality-continuation",
+  "script": "read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_after_the_490_quality_continuation_4f20805d.json",
+    "--plan-sha256",
+    "562e9419182ca57dd567e2ff1060ab317ef6e8fb60da2505c2540d7851ac2b14",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

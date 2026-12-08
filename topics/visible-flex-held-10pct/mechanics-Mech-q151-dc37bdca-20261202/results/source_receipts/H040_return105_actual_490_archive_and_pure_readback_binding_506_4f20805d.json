@@ -1,0 +1,141 @@
+{
+  "schema": "q151-actual-completed-execution-readback-binding-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 506,
+  "observed_at_utc": "2026-12-08T21:47:00Z",
+  "physical_execution": {
+    "run_id": 48113301417,
+    "job_id": 147643981677,
+    "source_commit": "7eaa1271b88f14c53a0c46731c96ab256debb444",
+    "archive_id": 16221970431,
+    "archive_name": "q151-extension-48113301417-1-H040-fixed-sync-return105-30-steps-28-tiles-new-direction-quality",
+    "archive_bytes": 4348839,
+    "archive_sha256": "1cc74d9603a3cabcc09b9ccdefc51e610284c880aa6f3a167bab29ecbc1cae01",
+    "status": "completed",
+    "conclusion": "failure",
+    "started_at": "2026-12-08T17:02:16Z",
+    "completed_at": "2026-12-08T21:42:25Z",
+    "steps": [
+      {
+        "name": "Recover the four SHA-verified source fields",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-08T17:02:45Z",
+        "completed_at": "2026-12-08T17:02:48Z"
+      },
+      {
+        "name": "Restore completed optimizer diagnostics for existing readers",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-08T17:02:48Z",
+        "completed_at": "2026-12-08T17:11:35Z"
+      },
+      {
+        "name": "Run the requested shell calculation",
+        "status": "completed",
+        "conclusion": "failure",
+        "number": 7,
+        "started_at": "2026-12-08T17:11:35Z",
+        "completed_at": "2026-12-08T21:41:48Z"
+      },
+      {
+        "name": "Preserve finite-element and Ritz coefficient arrays",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-08T21:41:48Z",
+        "completed_at": "2026-12-08T21:41:51Z"
+      },
+      {
+        "name": "Record source, output, and array hashes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-08T21:41:51Z",
+        "completed_at": "2026-12-08T21:41:51Z"
+      },
+      {
+        "name": "Commit the small numerical receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12,
+        "started_at": "2026-12-08T21:41:51Z",
+        "completed_at": "2026-12-08T21:42:23Z"
+      }
+    ]
+  },
+  "artifact_metadata": {
+    "created_at": "2026-12-08T21:41:51Z",
+    "expires_at": "2026-12-13T21:41:49Z",
+    "expired": false
+  },
+  "original_run_manifest": {
+    "ref": "b754ca80c5a1aac7b8d802cba3b85d147af8d47a",
+    "path": "results/runs/48113301417/extension-1-H040-fixed-sync-return105-30-steps-28-tiles-new-direction-quality/run.json",
+    "bytes": 233924,
+    "git_blob": "de516cdf8b6855b334706e10c6524d5eb129a009",
+    "read_by_connector": false,
+    "reason": "The existing whole manifest is larger than the small-text interface limit; the original Actions reader handles it locally."
+  },
+  "template": {
+    "path": "parameters/read_H040_return105_quality_after_30_steps_and_28_tiles_4f20805d_template.json",
+    "bytes": 2202,
+    "sha256": "3394aa5abc7c62fae4f95c22310652eba28008b049363f6f6ab327ed49ef8fe5",
+    "git_blob": "2da564e5119b1db2882b7d982d2fdf2c54887812",
+    "ref": "581b5805f9e9ee8a4b90df237e5facdf6999af7f"
+  },
+  "reader": {
+    "path": "scripts/read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+    "bytes": 22164,
+    "sha256": "6dbfd214867e127c0226489c44c4ddb1e7f307a19a46f1cc815b2b180d055fac",
+    "git_blob": "22b61b38b3fc220b9aa1bb639d8090a03c3a0abd",
+    "ref": "581b5805f9e9ee8a4b90df237e5facdf6999af7f"
+  },
+  "plan": {
+    "path": "parameters/read_H040_return105_after_the_490_quality_continuation_4f20805d.json",
+    "bytes": 2644,
+    "sha256": "562e9419182ca57dd567e2ff1060ab317ef6e8fb60da2505c2540d7851ac2b14",
+    "git_blob": "bac0e9e14baad64e33fb94e4376bde5854c3f2b1"
+  },
+  "job": {
+    "path": "parameters/read_H040_return105_after_the_490_quality_continuation_4f20805d_job.json",
+    "bytes": 444,
+    "sha256": "e0e8cfb899553858fea16702b4bb60f2d3f5321065bfbb74250d7f53f14a6e1a",
+    "git_blob": "8cfa439c8bba7a766ef49c78cc477f2dcb1c943a"
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 580,
+    "sha256": "8960dc5c10449c3cb3911b44d4b9ef24e29aed89002132229936e58bdb33a728",
+    "git_blob": "2aeed3a4aaa17b7f33022f0afad182cbb49f01d6"
+  },
+  "actual_future_readback_execution": null,
+  "actual_new_accepted_steps": null,
+  "actual_current_residual": null,
+  "actual_failure_cause": null,
+  "original_convergence_requirements_unchanged": true,
+  "existing_material_arrays_recomputed": false,
+  "scope": "Read the actual completed original quality-producer ZIP with the unchanged signed pure reader; continue from its actual checkpoint afterward.",
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147836212294,
+    "attempt_output": "extension-13-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T21:39:09.726720+00:00",
+    "private_completed_utc": "2026-12-08T21:39:13.440032+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T22:39:09.726Z",
+    "source": {
+      "ref": "eef21e73ace0a5bca474b415c57ac89d2a2a9336",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-13-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "350f5da20ad65fd51da01beb218ea6b7e4618e4a7259ee3fc8b3f734f1fc36d9",
+      "git_blob": "ccd7a01d5ffb378bb69e5e7789a9c0c085a7251e"
+    },
+    "next_request_target_job_id": 147836212294,
+    "next_request_utc": "2026-12-08T22:15:00Z"
+  },
+  "other_work": "All original physical jobs keep their recorded work; no duplicate physical job is launched."
+}

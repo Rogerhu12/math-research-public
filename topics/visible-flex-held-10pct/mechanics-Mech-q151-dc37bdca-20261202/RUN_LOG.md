@@ -289,3 +289,11 @@ R11实际公/私pull20:01:00.036300/20:01:06.559643 UTC，三README未变，fixe
 本批仅把H060软指/同步L2原cycle正文582618 B改为946 B固定Git位置，原件留504提交581b5805…、blob3256dfd0…、SHA8e4f39f1…。原run完整3746 B/780ee237…来自c23ee3a7…，solver/source_recovery均success；不据此补覆盖或收敛结论。930 B表签新pointer，4635 B恢复器沿501供体，只换七常量和事件名；根反向逐字复核一致。Step6加164 B两行，反删逐字回原4582/b63b3b50…；规则早return、已有七周期、原TAR、index及消费端保持。四件净释放575943 B，不通过小文本接口读取原大cycle。 [原件、四文件与最新状态](results/source_receipts/H060_soft_sync_original_cycle_location_and_preserved_running_work_505_4f20805d.json)。
 
 R12 job147798986634 Step7 20:44:00–20:45:38 success，Step12 20:45:40–20:46:57 success。真实公/私pull20:44:03.940522/20:45:38.558856 UTC，三README同旧blob、差异空。实际记录是run48067951205下extension-12-rules-refresh/output/rules.json（1548 B/f8290522…），不可把上次extension-11当本次。下一21:25重跑该job，公期限21:44:03.940。终端20:37:30仍不可用，下次21:07:30。master继续空；原七局部门和265/275仍未闭。
+
+## 506：读取原490实际终档，保留原105°材料工作
+
+21:47实际查询：run48113301417/job147643981677/source7eaa1271…的Step7于21:41:48结束为failure，10–12均success，job21:42:25完成。真实ZIP16221970431，4348839 B/1cc74d96…；失败原因、接受步和余力尚待原pure，未按时间推断。原run.json在fixed b754ca80…为233924 B，超小文本限，只核Git元数据，不分片传输；原Actions读器本地处理。
+
+本批只把已存3394aa5a…模板的source/run/job/archive填为这个真实执行，派未改6dbfd214…纯读，不重跑物理、不改原材料、binary64证据、Armijo、2e-5或2%。待实际输出再绑定后继；旧30步/.00151885009/28块只是上次已知边界。 [真实归档及原纯读绑定](results/source_receipts/H040_return105_actual_490_archive_and_pure_readback_binding_506_4f20805d.json)。
+
+R13实际公/私pull21:39:09.726720/21:39:13.440032 UTC，三README未变；fixed eef21e73…的extension-13-rules-refresh/output/rules.json为1548 B/350f5da2…。下一22:15重跑job147836212294，公期限22:39:09.726。21:27:44新环境仍不可用；会话缓存已从固定Git恢复，未丢提交或科学数据。501于21:45:09两案仍原Step7；265/657于21:41:57仍原Step7。
