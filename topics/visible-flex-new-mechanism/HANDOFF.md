@@ -34,9 +34,9 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## B global：同一物形的真Green配对与几何窗
 
-新固定g全纬|K|<.580638，真硬带对径内距πR，半面积107.17888–107.24751。单冻结g的严格内点局极小即全等距，达成仍欠。[对径证明与整物回执](results/R940-the-certified-antipodal-hard-waist-rules-out-every-positive-interior-local-minimum-for-the-fixed-sphere-metric.md)
+第20真物新冻结g在8213有向盒满足整纬圈和长度6.20实弱座Codazzi窗，|K|<.296288，半面积104.6452–104.7461。两网四密度范数.115313/.283758/.110096/.236749；已证门不推出该g可实现。[整径证明、真实参数与圆柱延长](results/R940-a-single-new-material-metric-on-the-twentieth-physical-sphere-passes-the-full-waist-flux-and-curvature-tests.md)。
 
-原24ρ及root旧36ρ的严格弱弧Codazzi限分别r<.335571/.059690；R300真座端弦强迫r>.61998，两个g均不可冻结精化。[有向足与量词](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)。保第20真物及完整Green，d9.38253、半面积105.032/105.059，[五次独立世界步](notes/2026-12-08-five-broad-transverse-physical-steps-preserve-the-twentieth-sphere-while-its-tested-target-is-retired.md)。下一重选径规要先过真实全弧门、不计物步。
+原24ρ与旧36ρ因弱座分别迫r<.335571/.059690，被[全弧证](results/R940-a-weak-seated-arc-strictly-excludes-both-curvature-certified-radial-targets-at-every-required-diameter-scaled-radius.md)排除。物形更新独立实价。新角剪切只使变形横截面绕轴，保每点半径和硬领，唯一触651bcddf。
 
 ## C exact jet extension
 
