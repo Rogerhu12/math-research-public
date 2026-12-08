@@ -515,3 +515,19 @@ The root independently checked exact JSON equality of all original nonidentity t
 The separate navigation change in this note retains all scientific paragraphs, original budget statements, complete cold commands, genuine R780 input and both consuming paths, original restoration readers, earlier per-batch accounting, failures and unknown responsibilities. Its full89231-byte predecessor and the three repeated administrative identity tables are pinned near the top. No numerical output, actual physical input or unresolved run is retired here.
 
 2026-12-08 duplicate-report navigation: the six replacements above retain all distinct science in the five linked complete terminal reports, read together at fixed commit `f3590be6a1f1a1dbaaa77cfe954032271a57c864`. The exact86538-byte predecessor of this note is retained at `baaaa2e40476470cbedc56adc48c2b5b68696dd5`, blob `b610ab22bb6501cf6caddb46b823c707b9fd23eb`. All other lines are unchanged; no source, input, numerical budget, unknown parent or actual scientific value is removed.
+
+## 2026-12-08 two ended formatting ledgers: compatible whole-object restoration
+
+Only the completed administrative inventory and archival formatting catalog change. No numerical result, active input, unresolved run or scientific source is retired. Complete prechange layers are fixed at commit `f3590be6a1f1a1dbaaa77cfe954032271a57c864`. Original paths remain as compact scope and restoration records. Both existing readers retain every old mode and recognize only the two exact new identifiers. The new helper whitelists two paths/five immutable objects, uses a local Git blob first or the fixed-commit raw file, and verifies byte count, SHA-256 and Git SHA-1.
+
+|Path relative to this topic|Before bytes|After bytes|Original Git blob|
+|---|---:|---:|---|
+|notes/2026-11-29-current-note-json-whitespace-inventory.json|22079|947|`2c023d7925b2d593ab60185ef2c99a923b5d3045`|
+|computations/complete-archival-metadata-json-lexical-format-delivery.json|10441|1606|`5b690226073ab8fe0a715969c83e8d30644177fe`|
+|scripts/restore_ended_admin_identity_paths.mjs|2101|2419|`bc58d946c1efd13b970b434f96c69eaaaeec9e2c`|
+|scripts/resume_20261126/restore_ended_format_catalogs.mjs|8146|8765|`4b7f3d2011da265ee9927e08aac9a5676a2a5690`|
+|scripts/verified_ended_formatting_objects.mjs|0|2896|new strict reader|
+
+These five files change42767B to16633B, saving26134B before this ledger and HANDOFF/log updates. The root independently executed complete restoration against all five actual fixed-commit files: inventory24294B/blob83d657647323677af99c17b24d87c81227a6a21e; full catalog30602B/blob46c24962427f690606a49c6a90daaf7b8bc77993; intermediate catalog18969B/blobbea061a4c894d5315a2f76d63d0f5a527a036563. All SHA-256 values match the helper table and every restored byte matches the original. Original inventory mode and ordinary JSON passthrough pass; a same-length alteration4610→4611 is rejected. Removing only the new imports/identifier branches reproduces both old readers byte for byte.
+
+The inventory restores all64 ranked rows, its zero-length exception and complete-scan totals. The catalog restores all48 candidates,44 changed/four unchanged rows, original195786B accounting and every original scientific status, including missing or nonterminal states. Reproduction drivers retain their whole original catalog via the established restoration interfaces. No scientific completion follows.
