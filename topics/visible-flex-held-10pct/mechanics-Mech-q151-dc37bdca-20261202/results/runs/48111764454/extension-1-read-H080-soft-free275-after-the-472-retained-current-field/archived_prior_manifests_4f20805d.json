@@ -1,0 +1,8 @@
+{
+  "source_commit": "feffbd5a5072fab7940cc3caef5aff3222acf5e1",
+  "retained_current_manifest": "results/runs/48111764454/extension-1-read-H080-soft-free275-after-the-472-retained-current-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2290,
+  "tracked_directory_before_bytes": 199615158,
+  "registry_sha256": "eba159807c6cc15a20b62bb3827fa048d8bf7ee903474ff1b156dbc0015b6a91"
+}
