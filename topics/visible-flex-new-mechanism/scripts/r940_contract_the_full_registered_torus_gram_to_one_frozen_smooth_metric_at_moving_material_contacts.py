@@ -6,32 +6,29 @@ def symmetric_power(A,power):
     values,frame=np.linalg.eigh((A+A.swapaxes(-1,-2))/2)
     if np.any(values<=0):
         raise ValueError("strict positive material tensor required")
-    return (frame*np.exp(power*np.log(values))[:,None,:])@frame.swapaxes(-1,-2)
+    return (frame*np.exp(np.asarray(power).reshape(-1,1)*np.log(values))[:,None,:])@frame.swapaxes(-1,-2)
 
-def moving_map(W,target,strength,maximum_radius=2.4,exponent=5):
+def moving_map(W,target,strength,maximum_radius=2.4):
     """Build the full ambient two-jet, including its physical shape correction."""
-    _,U,_=contact.frame(W)
+    _,U,S=contact.frame(W)
     B=W[:,1:3]@U
     inv=np.linalg.inv(B)
     D=inv@target@inv.swapaxes(-1,-2)
     A=symmetric_power(D,.5*strength)
     E=A-np.eye(2)
     # Select the free transverse differential to minimize the matrix
-    # correction in the physical tangent frame; the anchor metric is
-    # independent of this choice. Clip to the range of A^2 eigenvalues.
-    _,_,S=contact.frame(W)
+    # correction in the physical tangent frame with a fixed smooth penalty
+    # on departure from the identity normal derivative. This remains positive
+    # since tr(S A S A) is the squared norm of A^(1/2) S A^(1/2).
     Q=A.swapaxes(-1,-2)@S@A
     denom=np.sum(S*S,axis=(1,2))
-    gamma=np.ones(len(W))
-    np.divide(np.sum(S*Q,axis=(1,2)),denom,out=gamma,where=denom>1e-20)
-    e=np.linalg.eigvalsh(A)
-    gamma=np.clip(gamma,e[:,0]**2,e[:,1]**2)
+    gamma=(np.sum(S*Q,axis=(1,2))+.01)/(denom+.01)
     controls=np.stack((E[:,0,0],E[:,0,1],E[:,1,1],gamma-1-np.trace(E,axis1=1,axis2=2)),axis=1)
     radius=contact.radii(W[:,0],maximum=maximum_radius,fraction=.475,power=8)
-    return contact.ContactMap(W,controls,radius),B@D@B.swapaxes(-1,-2)
+    return contact.ContactMap(W,controls,radius)
 
 def check_anchor(W,H,alpha,maximum_radius):
-    M,_=moving_map(W,H,alpha,maximum_radius)
+    M=moving_map(W,H,alpha,maximum_radius)
     new=M.apply(W)
     reference=W[:,1:3]@W[:,1:3].swapaxes(1,2)
     expected=np.linalg.inv(np.linalg.cholesky(H))
