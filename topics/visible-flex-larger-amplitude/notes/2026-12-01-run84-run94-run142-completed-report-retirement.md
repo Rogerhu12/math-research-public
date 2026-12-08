@@ -38,3 +38,23 @@ Each manifest contains the complete original fixed checkout, Python 3.12.14, Num
 The root's complete 122-version known-consumer review found no Run84/94 target hits. Run142 had one historical run-ID occurrence in the whole Run144 request; both independent readers confirmed that it describes the scan repair and is not a selected report input. All five full paths/basenames and current/original report Git identities are absent as inputs in that reviewed scope. A separate 64-version whole generating-source scan found no selected literals. Actual active 159/160/163/164/165 and prepared 154/155 inputs and true parents remain unchanged; these bounded reviews do not claim to search unknown future consumers.
 
 Gross selected bytes are 143123. Charge the three complete manifests and one shared reader/explanation, then each actual receipt and navigation. Publish Run84 first; later items retain the identical shared reader and note. Count capacity only after actual ordinary commits and pushes. No previous retired saving is recounted.
+
+## 2026-12-08: exact manifests retained in immutable history
+
+The three ended administrative manifests are preserved whole at [ff8f8f1d](https://github.com/Rogerhu12/math-research-public/tree/ff8f8f1dc557feb744a40661279a4203058f4be6/topics/visible-flex-larger-amplitude/notes). Only their current administrative copies are retired; all scientific sources, physical inputs, original/current version pairs, conclusions, unknown parents and the unchanged reader remain. Their full bytes were read and SHA-256 checked against that reader's exact whitelist. No earlier report saving is counted again.
+
+| Run | Manifest bytes | Git blob | SHA-256 |
+| --- | ---: | --- | --- |
+| 84 | 7611 | 10ff12115dac3c6bbb41c9e0477f71c0e824b818 | e18d7fe1cc589aca4565444e425bae1766b97ea729cdb2179b05e6d1c67723c2 |
+| 94 | 8756 | f585555179ba5653c41cb2b4255d9ba739f57d68 | aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008 |
+| 142 | 12753 | d940656d4606652626b8039aa59f71d828a205a7 | 49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831 |
+
+Before the general recovery command above, restore the chosen whole manifest (set the run to 84, 94 or 142):
+
+~~~sh
+manifest_run=84
+git fetch --filter=blob:none --depth=1 origin ff8f8f1dc557feb744a40661279a4203058f4be6
+git show "ff8f8f1dc557feb744a40661279a4203058f4be6:topics/visible-flex-larger-amplitude/notes/2026-12-01-run${manifest_run}-completed-reports-manifest.json" > "/tmp/run${manifest_run}-completed-manifest.json"
+~~~
+
+Then pass that complete temporary path to the unchanged reader, fetch the selected entry's exact original/current commit as above, and use its stated index and a new output filename. Each original scientific source checkout, full argv/environment/parameter budget, precise return, whole output binding and historical exception remains in the restored manifest. This is an administrative retrieval, not a rerun or a scientific admission test.
