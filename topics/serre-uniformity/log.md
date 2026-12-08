@@ -179,3 +179,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 任实际P、各原K可不同、0<J<1728及小素无额外极，原普通pole类b给d=h−vp(b)。每1≤j≤d，原J或J−1728真偶接触w在同一r≠p满足j≤vp(r−χF(r))且vp(r−χF(r))+vp(w)≤min(Aj,Cj)；Aj来自原分母LB=vp(B^(p−1)−1)，Cj来自实际Chebyshev位或真实端点赋值。两精度不等则两侧分别强制，等时至少一侧。原Tate给LB≥min_q(vp pole阶+vp(q−χKp(q)))≥2h，唯一最小则等；h1唯一最小2时，或p入b，或真正接触同时exact residue深1及p不整除其真实重数。特殊±2保F ram、剥系数p恰一次，sinh/cosh全部余项严格支付；不同p不冒称素集互异。
 核验：root/global/height全文独审；两槽单位矩阵、endpoint高项严格界、同一r的完整原重数及唯一原pole log最小值核验。
 实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-the-order-of-a-split-prime-above-two-or-three-in-any-actual-cartan-quotient-field.md完整证明及五表同步。
+任非CM原E、任p>37及真实K，无U/V/整性/分母条件：若2或3在K split，其上普通理想类阶只能1或≥5。主2仅−7，主3仅−8/−11；二三皆裂时两类均阶≥5。任真split q的主幂使同一个好Frob整数的T12e−T12被全P⁺整除，实际pole只安全加入(q−1)²。范数关系穷尽e≤4后六核心域23/31/59/83/107/308由精确整数证书全排，107残313因split再排。任分母J=1728±23(a/b)²且a,b奇得全p>37满；结合Watkins已发表h2完整表与旧R119/R2097，任原K普通类数2亦全排。更大类阶仍开放。
+核验：root/global/kummer三次全文审与BigInt重跑；root直读Watkins已发表Table4并独立枚举h2十八域；实际whole P⁺、潜在pole平方列及非零性均核。
+实际pull回执：run47995037155/job147676906343 actual git pull --rebase：公2026-12-08T17:48:07Z已读dca510054b5f7ada0925e9f3af2a87230e8ba0fd，私2026-12-08T17:54:04Z已读2be1057318efb39311501f75669ed9b6a6a1b3d0；根/题/私根三README原blob无变，root已核实际回执与空差异。

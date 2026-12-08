@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-order-of-a-split-prime-above-two-or-three-in-any-actual-cartan-quotient-field**（已证明）：[完整证明](results/R2119-the-order-of-a-split-prime-above-two-or-three-in-any-actual-cartan-quotient-field.md)。任非CM原E、任p>37及真实K，无U/V/整性/分母条件：若2或3在K split，其上普通理想类阶只能1或≥5。主2仅−7，主3仅−8/−11；二三皆裂时两类均阶≥5。任真split q的主幂使同一个好Frob整数的T12e−T12被全P⁺整除，实际pole只安全加入(q−1)²。范数关系穷尽e≤4后六核心域23/31/59/83/107/308由精确整数证书全排，107残313因split再排。任分母J=1728±23(a/b)²且a,b奇得全p>37满；结合Watkins已发表h2完整表与旧R119/R2097，任原K普通类数2亦全排。更大类阶仍开放。
+
 **R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts**（已证明）：[完整证明](results/R2119-a-pole-digit-forces-exact-residue-order-and-multiplicity-at-original-positive-contacts.md)。任实际P、各原K可不同、0<J<1728及小素无额外极，原普通pole类b给d=h−vp(b)。每1≤j≤d，原J或J−1728真偶接触w在同一r≠p满足j≤vp(r−χF(r))且vp(r−χF(r))+vp(w)≤min(Aj,Cj)；Aj来自原分母LB=vp(B^(p−1)−1)，Cj来自实际Chebyshev位或真实端点赋值。两精度不等则两侧分别强制，等时至少一侧。原Tate给LB≥min_q(vp pole阶+vp(q−χKp(q)))≥2h，唯一最小则等；h1唯一最小2时，或p入b，或真正接触同时exact residue深1及p不整除其真实重数。特殊±2保F ram、剥系数p恰一次，sinh/cosh全部余项严格支付；不同p不冒称素集互异。
 
 **R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row**（已证明）：[完整证明](results/R2119-an-odd-order-pole-in-a-fixed-real-quadratic-inert-class-on-the-remaining-127-row.md)。七域U=1,V|d的唯一未比较127行，以六个固定好纤维真E[2]置换消去δ=[J−1728]=eB的四个未知平方类。f=6/489迫(231985/B)=−1，f326迫(331585/B)=−1；两数为正基本判别式，故真分母有奇阶且在指定实域惰的pole，所有pole阶仍127整除。平方B或两字符均+即必进入单一CM全gcd精确比较；与127浅pole不强称同一。另v3J=0,V=1先迫所有原K为−2，再U=1便无先验域地得全比较、整J全排。任大非平方分母负字符与其他CM分支仍可存在。
