@@ -1,5 +1,5 @@
 {
-  "entry": "late.py",
+  "entry": "area.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -53,28 +53,14 @@
       "topics/visible-flex-new-mechanism/scripts/r940_release_the_actual_spatial_axis_of_each_nonround_equal_area_torus_while_normalizing_its_material_arclength_and_measuring_both_closed_periods.py",
       "4933a17c76bb97c524df0b8711fbf6545aa19532"
     ],
-    "asym.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_recenter_general_convex_planar_support_sections_by_their_true_boundary_arclength_centroid_and_price_every_world_two_jet.py",
-      "10c1d34700f4a849c3f64b6c45238e689f986309"
-    ],
-    "joint_asym.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_entire_anchored_inverse_harmonic_metric_and_price_every_world_constraint_on_an_asymmetric_equal_area_torus.py",
-      "21970f019065a2004b8a112632b13fb8368b644b"
-    ],
-    "late.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_exchange_the_actual_off_time_focal_sites_and_signed_rolling_ball_contacts_in_the_full_physical_harmonic_metric_step.py",
-      "0685f4a0e81642748630c20d5dc807d6c9ced7de"
+    "area.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_use_exact_equal_area_coordinates_on_every_round_moving_axis_torus_and_jointly_vary_physical_centers_and_hamiltonian_material_shears.py",
+      "960b121952c856de39dee587367124b36ff80684"
     ]
   },
   "previous": [
     16155220463,
     "072dd6e5cf4d8a68f01d27180845e1c90c83cee90a13ff699bc15a9c68ab823c"
   ],
-  "subject": "Preserve the actual late-time focal quartet, ordinary normal balls and opposite normal-ball centers in the inverse harmonic metric solve",
-  "additional_previous": [
-    [
-      16154962812,
-      "22feddbbf9390258c3770093b871f9bbd5f4672d64f60c13014734f3525a9b5d"
-    ]
-  ]
+  "subject": "True circular equal-area atlas, all marked O(3) motion and simultaneous physical and periodic Hamiltonian variables"
 }
