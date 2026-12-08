@@ -72,3 +72,15 @@ git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-near
 ```
 
 The receipt preserves the original operation parameters and exact aggregate counts (2777668 original bytes, 1972212 compact bytes, 805456 bytes saved by the historical operation). The complete immutable enumeration preserves each path and hash. This operation changes no numerical data or scientific result.
+
+
+## 2026-12-08 14:26 UTC — sixth historical formatting audit
+
+Only the old sixth whitespace audit is replaced by an ordinary-history receipt. The complete 69422-byte original is at bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-sixth.json, Git blob fcf4fbfbc5a5235708391807cb7297835766d429, SHA256 c796f5562473709a77dfb0717ceec39bb74d383bb29ef4629a61b8fc4acb474a. Its actual current blob and full text were checked against that original. Receipt commit ac080c5a0f59e40c30782f0af4342daabc97173c has 2106 bytes and saves 67316 current-tree bytes. All 128 audited manifests and all mathematical sources, inputs, banks and conclusions remain untouched. The receipt preserves every header parameter and exact totals: original 2777538, compact 1971982, historical saving 805556 bytes.
+
+Restore the complete enumeration before its original consumer:
+```sh
+git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-sixth.json
+```
+
+The complete original keeps every per-file path and hash; the deliberately different receipt schema is not a substitute numerical input.
