@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-two-principal-ideal-logarithms-of-the-same-compulsory-quadratic-factor**（已证明）：[完整证明](results/R2119-two-principal-ideal-logarithms-of-the-same-compulsory-quadratic-factor.md)。同一真ξ两矩：Pℒ_q=24W_q log_p(π/π̄)/√−d modP²在所有Q*素含q3全成立，含u0正负与0<u<h精度。若真实cusp行加权赋值唯一最小v<h，则有f=v_p(m_q)≤v且skew指数落[h−v+f,h+v−f]或trace指数落[h,h+v−f]；v0迫p∤m且恰h。再加(ξ/ξ̄)^(p+1)=1 modp^(h+v+1)，两不同q必须同达低对数阶，h1还须两个真W残类不同；p^(h+v+1)|Z可付主元条件。全A[2P]与非零单位三符号、两地G局部P幂的CRT相容。
+
 **R2119-maximal-ordinary-reduction-from-all-prime-power-factors-of-the-original-level**（已证明）：[完整证明](results/R2119-maximal-ordinary-reduction-from-all-prime-power-factors-of-the-original-level.md)。全N新增ordinary探针：有限域真E[M]≈A[M]、M>4√q且Frobenius序导子v|M时，对每ℓ^a||v由π−[c]杀全ℓ^a-torsion，经[ℓ^a]真商得(v/ℓ^a)ω∈EndE，逐ℓ迫极大序。五域任奇v|N、奇t且q=(t²+dv²)/4素、q∤dN、4√q<N必q|I Q*；同一个原B/f的所有降层探针扩充，允许4√q≥p。
 
 **R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes**（已证明）：[完整证明](results/R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes.md)。真ξ定义B:y²=x³−Tx²+Q*x，∆B=−16dI²(Q*)²、真有理2-isogeny且非CM，Lemos给全p>37满像。五行整恒等式使每个原pole精确v(jB−jA)=vG，惰trace0、裂全P Frob=±I。固定q_d=5,7,13,19,43由trace-maximal order及六槽centralizer必除I Q*；若q_d不在真p-free奇支撑D_p，Ribet同f得p≤(q_d+1+2√q_d)^dim S₂(256D_p)，含p位finite-flat及p|D_p另项。固定容器给同一有限新形式/大p有理2-tors曲线表，全P另由Hermite有限表。

@@ -12,7 +12,7 @@
 
 ## 当前推进与尚未覆盖
 
-root串行formal及五表，代理HOLD main。双层左右行23607已56ac5538、immutable formal11f52c87逐字核；kummer实际2-isogeny辅助曲线20704源6146448d759a00845c3a6d2297951e241ca178da已root/height全文及primary、五行代数核，本次正式；height同一ξ双log16728源c6ad0049863e255f416967415d0ef84e8223dc6c双同伴全文过、root在读；global任k自极14127源bd380a1894d3351bb33e6fcf8cdb1d371752e2c2及全K原J构族续稿23459源0c8b62d1f3530fa4cc5f7c376edbde8301e950fb已冻双审，root待全文。root全N maximal-order probe7138本次正式。kummer续真splitpole导子约束，未冻不预支。[open](open.md)、[GAPS](GAPS.md)保留全部未付量词；fixed E/域/S有限不替代全体E/Q绝对原p界。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续下项，不以时长、环境或阶段结果停。
+root串行formal及五表，代理HOLD main。双层左右行23607已56ac5538、immutable formal11f52c87逐字核；kummer实际2-isogeny辅助曲线20704源6146448d759a00845c3a6d2297951e241ca178da已root/height全文及primary、五行代数核，本次正式；height同一ξ双log16728源c6ad0049863e255f416967415d0ef84e8223dc6c双同伴及root全文过、本次正式；global任k自极14127源bd380a1894d3351bb33e6fcf8cdb1d371752e2c2及全K原J构族续稿23459源0c8b62d1f3530fa4cc5f7c376edbde8301e950fb已冻双审，root待全文。root全N maximal-order probe7138已b29f0e0b发布。kummer续真splitpole导子约束，未冻不预支。[open](open.md)、[GAPS](GAPS.md)保留全部未付量词；fixed E/域/S有限不替代全体E/Q绝对原p界。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续下项，不以时长、环境或阶段结果停。
 
 
 ## 新完成：doubled
@@ -46,6 +46,16 @@ auxcurve转稿修正：数学原源6146448d不变；生成器处理literal美元
 **R2119-maximal-ordinary-reduction-from-all-prime-power-factors-of-the-original-level**（已证明）：[完整证明](results/R2119-maximal-ordinary-reduction-from-all-prime-power-factors-of-the-original-level.md)。全N新增ordinary探针：有限域真E[M]≈A[M]、M>4√q且Frobenius序导子v|M时，对每ℓ^a||v由π−[c]杀全ℓ^a-torsion，经[ℓ^a]真商得(v/ℓ^a)ω∈EndE，逐ℓ迫极大序。五域任奇v|N、奇t且q=(t²+dv²)/4素、q∤dN、4√q<N必q|I Q*；同一个原B/f的所有降层探针扩充，允许4√q≥p。
 
 核验：root完整7138，height/kummer全文独审；π−c实际杀kernel后的唯一quotient、ℓ=2及q∤N、original splitpole排除、两接触槽specialization及同f规范均逐项核。
+
+
+本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：twologs
+
+**R2119-two-principal-ideal-logarithms-of-the-same-compulsory-quadratic-factor**（已证明）：[完整证明](results/R2119-two-principal-ideal-logarithms-of-the-same-compulsory-quadratic-factor.md)。同一真ξ两矩：Pℒ_q=24W_q log_p(π/π̄)/√−d modP²在所有Q*素含q3全成立，含u0正负与0<u<h精度。若真实cusp行加权赋值唯一最小v<h，则有f=v_p(m_q)≤v且skew指数落[h−v+f,h+v−f]或trace指数落[h,h+v−f]；v0迫p∤m且恰h。再加(ξ/ξ̄)^(p+1)=1 modp^(h+v+1)，两不同q必须同达低对数阶，h1还须两个真W残类不同；p^(h+v+1)|Z可付主元条件。全A[2P]与非零单位三符号、两地G局部P幂的CRT相容。
+
+核验：16728 root/global/kummer全文独审；全Q*良普通含3、0<u<h二次误差精度、eps负W=−1、两个矩同ξ、active weights不同、ray/Kummer及局部幂CRT与全局幂区分均已核。
 
 
 本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
