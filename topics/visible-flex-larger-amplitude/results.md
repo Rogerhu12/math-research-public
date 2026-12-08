@@ -140,3 +140,5 @@
 - [R1401](results/R1401-a-closed-cartesian-sphere-from-a-controlled-gauss-residual.md): two actual polar developments joined in one pose into a genuine closed Cartesian sphere, with explicit whole Gram and actual principal-curvature bounds from full Gauss residuals.
 
 - [R1402 — 真测地腰的全角曲率与自动宏幅预算](results/R1402-the-exact-geodesic-waist-curvature-and-material-budget.md)：保原Γ为r_s=0平面测地腰时，reach≥D/10迫D<2.572545792并自动给四标>.201514259D；完整Fraction核及C²全柱传播，闭receiver仍待构造。
+
+- [R1403 — 同一物面的距离障碍与共同度量价格](results/R1403-polar-distances-and-the-cost-of-a-radial-metric-on-a-fixed-sphere.md)：112bit核严格排固定59控物面的保极径g ppm；同相位族的任意共同g误差>.03334721。完整极程比较及任意重标紧性，闭族仍待构造。
