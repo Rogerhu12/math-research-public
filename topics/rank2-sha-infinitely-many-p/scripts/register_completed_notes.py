@@ -153,7 +153,7 @@ for item in request["entries"]:
             + item["summary"] + "终端中断期间由稀疏 Git 工作流登记完整源稿。\n")
     if item is request["entries"][0]:
         line += ("\n" + when + "｜" + session
-                 + "｜新增 .github/workflows/rank2-sha-register-notes.yml，"
+                 + "｜使用 .github/workflows/rank2-sha-register-notes.yml，"
                    "以实际部分克隆与正常推送接续终端中断期间的已证结论登记。\n")
     write_checked(log, log.read_text() + line)
     handoff = TOPIC / "HANDOFF.md"
