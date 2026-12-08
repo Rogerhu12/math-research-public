@@ -26,3 +26,9 @@
 - 完整旧+新五响应C² 2d036239/204de353在run48122331925成，真cut heights不变；κ完整连续转换06866c5f把known_change压至1.983e−19，Z额外bank及aux移除均保留。
 - 修正题外.github/workflows/exact-nearby-e68-five-response-c2.yml的runner路径使新C²消费者可执行；首次entry失败无科学输入，随后唯一科学run成功。三旧execution仅卷去重复行政段，完整科学receipt/输出保留，净省60421B。
 - 18:17:27真pull@e53f16a1/job147697427972双规同，实题199978902B；HANDOFF a4876f2b、台账487b673c与恢复索引809751ec已更新，继续有限匹配、实际源强响应、uniform闭零、真握固定g族。
+
+## 2026-12-08 19:02 UTC — Astra-exact-e68bc6c3-20261206
+- R620 47eb3753/7cb8f121闭实际五响应的两真帽、C²回落与全八jet；R618四弧b27d68c7给原δξ<2.635e−8/joint<5.859e−8，真实线性入窗，尚非全raw零。
+- Jost三ordinary4cf79221把待验finite缩至115504；全负带e44b0919/两全正翼7591e7fd闭强拓扑；双开握同角宽度e69a5534的完整小源求解器前提仍开，继续finite/有效强逆/uniform迭代。
+- 题外新增.github/workflows/下exact-nearby-e68-{common-meridian-traces,five-response-polar-retraction,real-label-density,r607-shared-angular-force,r607-complete-angular-force,r617-midpoint-phase-center,complex-regular-insertion,high-polar-source}.yml，仅运行本题新消费者；完整公共源16片、强观测与真实匹配继续，已成旧目标不重算。
+- 元数据CAS后root亲读18:59:45真pull@dd66ed9d/job147727230371，两规同，实题199969721B/余30279B；七旧execution重复行政段精确卷存共116136B，所有科学内容/恢复入口保留；HANDOFF、索引、open和读规台账同步。
