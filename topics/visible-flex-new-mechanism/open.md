@@ -14,6 +14,8 @@
 - [26 joint＋9 global](notes/2026-12-08-four-more-actual-finer-pressure-steps-retain-the-nine-step-global-sphere.md)：47968769046真4步，父16128645964，两J .4800473036/.4908055757，原物理/硬g/两新图/全场焦过，13268/10088站。末pilot InsufficientProgress只说明本次数值求解失败；9e98e29f修停止文案，47976013040/J147173431061从此真父以1e−3系数正则续，原门不降。
 - [真实硬形同步一新步](notes/2026-12-08-one-actual-curved-hard-and-soft-step-passes-every-original-gate.md)：47973879947取保存02-05方向，α=.0625原全门过，J .5931127578/.5691991375，父16130340435；独立26 joint＋2 global支。四次H参数实际取旧目标03–06重求，已纠正0旧目标误计；0新锥/不重父PDE。下一用已存实际H偏移，勿重复四个完整试步。
 
+新47979718485从真9 global父联合6真硬形与软位移；切线锥只提方向，逐试真实H/全δF焦余及全部旧门接受，原硬参数界与旧目标避重检查均保持。
+
 ### 新C²双盘已过有限几何，严格保几何解全g
 
 [实际第25步](notes/2026-12-08-one-actual-full-field-exchange-completes-the-twenty-fifth-C2-disk-geometry-step.md)：47971672684，212482站缺7.06e−16，r.943、κ1.0600566519、D9.40635181、内焦min.000308355。父16127967379保2964工作点及全真双盘六迹、极点rank2、精确开平柱领、弱座。径规log仍.3407598，不能称共同g/连续reach。
