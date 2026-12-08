@@ -1,0 +1,57 @@
+name: Actual complete positive forms at the explicit rotation lock
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r607-positive-forms.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  positive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/*.mjs
+            /topics/visible-flex-exact-nearby/notes/*.json
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R607-whole-positive-input.py
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48056648906
+          artifact-ids: '16164784020'
+          path: ${{ runner.temp }}/positive-input
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Actual pull and the new complete-positive comparison
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6
+          notes=topics/visible-flex-exact-nearby/notes
+          python "$notes/2026-12-08-e68bc6c3-R607-whole-positive-input.py" "$RUNNER_TEMP/positive-input" "$notes" "$RUNNER_TEMP/positive-input.json"
+          node "$notes/2026-12-08-e68bc6c3-R607-whole-positive-form.mjs" "$RUNNER_TEMP/positive-input.json" "$RUNNER_TEMP/positive-receipt.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r607-whole-positive-forms-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/positive-input.json
+            ${{ runner.temp }}/positive-receipt.json
+          retention-days: 7
+          if-no-files-found: error
