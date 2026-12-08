@@ -480,3 +480,5 @@
 - [自由D三个真步保留第11个严格几何C²径规双盘](notes/2026-12-08-three-free-diameter-steps-retain-the-eleventh-strict-C2-disk-common-metric-field.md)：47991613973；log.1666745507/Gram.1813697267、D9.397144976469248，16581站/384真双足，完整有限门不放宽。仅续此末场。
 
 - [六真硬控制保留第12完整母体](notes/2026-12-08-the-twelfth-true-hard-soft-sphere-retains-an-actual-half-step-with-all-six-hard-controls.md)：47996670356，真实半步两J.4520334820/.4623374974、13268/10951站；全步内球违约仍拒，旧Q诊断未改善，不称共同g。
+
+- [修复环面整个时间、全部材料点和全部远足的 sharp 工作半径 .948](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)。首末及全时焦已证；最后32,945,132盒全部清空，D₀<9.47722348、末δmat>3.29393057及δE>1.74260365，当前注册共同g误仍>.1679998727。[另一真实3+2物的谐和注册与随后三不变量校正](notes/2026-12-08-actual-positive-harmonic-charts-and-a-translation-through-the-complete-dynamic-radius-torus.md)。

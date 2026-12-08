@@ -286,3 +286,5 @@
 - 2026-12-08 06:44:02 UTC：提前接续实际双partial-pull守护，旧47972033206继续到新bootstrap双pull成功才退；精确旧head6ca516de、同两授权源8ae463c0/2470ecfe、20min/320min，独立并发组，不影响科学任务。
 
 - 2026-12-08 06:47:40 UTC：新双pull48004683851/J147267948970的bootstrap与退旧47972033206逐项成功；20min/320min续，11:30前再接。19后继48004593153及C²11后继48004592315均已入科学；H A压缩、完整前H归档，open同步只接实际父。
+
+- 2026-12-08 06:46 UTC：[修复父全时管闭合](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)，47997060625的6,925,737,616新检验尽清旧余；另一48003874004四科学job实返，正材图改进失败，三不变量物理校正至5.26e−5但焦.93783仍坏。

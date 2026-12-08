@@ -32,7 +32,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 ## C exact：厚环面的完整物理改形
 
-[修复父](results/R940-the-repaired-torus-passes-both-focal-inequalities-for-every-time-and-material-point-and-has-thick-complete-endpoints.md)全时全材焦、首末管均过r=.948；D₀<9.477224，末δmat>3.29393/δE>1.74260，注册共g误>.16799987。中时首次异足原余32945132混层盒，47997060625只续此余域。[另五步物](results/R940-five-local-world-updates-retain-two-strict-macroscopic-displacements-and-a-complete-initial-diameter-bound-on-the-physical-torus.md) D₀<9.473432、δmat>3.28216/δE>1.73314，全时reach≥.19148335，h=0/.35/.7全焦过.948。其[双闭形式整积分](notes/2026-12-08-two-crossed-period-forms-test-all-continuous-registrations-after-arbitrary-pointwise-conformal-rescaling.md)证任连续重标、逐点正共形缩放仍误>.00696536101。真实3+2世界步后65时谱.36376188/D₀9.48167/δmat3.29400；新全时焦/初径48001633802独立，连续共g欠。
+[修复父全时完整 reach≥.948](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)，初D₀<9.47722348、末δmat>3.29393057/δE>1.74260365。8份续算清全部32,945,132异足余盒；本注册共g误>.1679998727。[五步后另一物](notes/2026-12-08-two-crossed-period-forms-test-all-continuous-registrations-after-arbitrary-pointwise-conformal-rescaling.md)任连续重标/共形缩放误>.00696536101。3+2世界步的初径/全时焦另算；[再改形](notes/2026-12-08-actual-positive-harmonic-charts-and-a-translation-through-the-complete-dynamic-radius-torus.md)将2模+log面积跨度压至5.26e−5，但65时焦半径.93783低于所需.94921、注册对时log .36430。保持共目标可动，续真实几何及全度量。
 
 ## D cap　完整螺旋环带与闭环面返回
 
