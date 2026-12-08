@@ -1,6 +1,6 @@
 # Exact restoration index for archived derived reports
 
-All earlier archive decisions, exact original paths, commits, Git blobs, parameter values, producer/input/output hashes and restoration commands are preserved **verbatim** in the [complete index through10:33 UTC](https://github.com/Rogerhu12/math-research-public/blob/565be6532dcbd48af3d6bd06840385b42b88d227/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-execution-transcript-archive.md). That file has Git blob7c0e12614c26e7403282a8223167b672a116e861 and19914 UTF-8 bytes. Restore it with git show565be6532dcbd48af3d6bd06840385b42b88d227:topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-execution-transcript-archive.md, inserting the ordinary space after show. This regular index rollover changes no archived bytes or mathematics.
+All earlier archive decisions, exact original paths, commits, Git blobs, parameter values, producer/input/output hashes and restoration commands are preserved **verbatim** in the [complete index through10:33 UTC](https://github.com/Rogerhu12/math-research-public/blob/565be6532dcbd48af3d6bd06840385b42b88d227/topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-execution-transcript-archive.md). That file has Git blob7c0e12614c26e7403282a8223167b672a116e861 and19914 UTF-8 bytes. Restore it with `git show 565be6532dcbd48af3d6bd06840385b42b88d227:topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-execution-transcript-archive.md`. This regular index rollover changes no archived bytes or mathematics.
 
 ## Current exact entry points
 
@@ -20,3 +20,14 @@ The energy report's current short receipt preserves both completed forward/backw
 The10:29 actual tree was200009300 bytes, exceeding the rule by9300. All new large writes paused. Compressing the complete read ledger in ordinary history and replacing the derived energy transcript by its full-result short receipt restored the rule: the10:34 and10:35 actual checks both measured199923399 bytes. All rule blobs were unchanged.
 
 The10:37:43 check at47bda8d40356e4517c587351ceceb21766133e6a measured199965698 bytes. Commit73e4a031646be3eeb8a8deff97787dfdbe840c14 then rolled the result index forward toR595, keeping all older entries at the immutable link above and leaving every proof and starting object untouched; its current-tree saving is16053 bytes. The current rollover of this archive index retains the complete prior index through its immutable link. New quantitative files remain source, parameters, hashes and necessary receipts; large arrays stay in their recorded Actions artifacts.
+
+## Historical whitespace-audit receipts, 2026-12-08 11:04 UTC
+
+Two completed bookkeeping transcripts were replaced by short receipts. Their scientific data manifests, sources, mathematical inputs, results and banks are untouched. Each original report only recorded a prior ASCII-whitespace operation on 200 manifests; its full list of old/new hashes and paths remains exact in ordinary history. This does not rerun a calculation or alter any of the 400 audited files.
+
+| Audit filename below notes/ | Full original bytes | Git blob | SHA256 |
+|---|---:|---|---|
+|2026-11-28-legacy-native-metadata-whitespace-fourteenth.json|94830|b6ef4530c75cc45155f76af0dd2804917783b469|ad19456902aa47b3fdc6512811c194387c4bc48de9408be6609c9e019c7ad513|
+|2026-11-28-legacy-native-metadata-whitespace-thirteenth.json|94814|868d395722515d45a602bf987f71754648609bcd|73400c4d0c11b62a0dac44a35b490d7ca2343011d8697d539cda3e5ba819fb30|
+
+For either filename, restore the complete original with `git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/FILENAME`. This is required before using an original audit consumer. The receipt schema deliberately differs from the old audit schema, preserves every header parameter and exact aggregate count, and links the entire original list; it cannot silently substitute for that list. Commits e99f25ba99cff9f1b4daeda9220877c06de62cbe and865ac529b519bf09d1d4bb272f8b962def59ae9f saved185282 current-tree bytes in total. The two originals' own original_complete_commit values also retain all pre-whitespace source bytes.
