@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-fourth-root-conductor-bound-for-every-integral-rational-invariant**（已证明）：[完整证明](results/R2119-a-fourth-root-conductor-bound-for-every-integral-rational-invariant.md)。全体j∈Z的非CM E/Q，杀q≥5纯scalar二次惯性得单一twist E₀且N=N(E₀)|N(E)。任同实际normalizer二号χ的全部已达原p幂Pχ，Pχ²≤4⌊(μ/c)/6⌋、Pχ⁴≤2N/3；N平方时≤4N/9。允许2,3 wild及任多坏素；不同二号总积≤(2√H)^dimX。真degree-one潜好迹、active j1728坏处半迹与所有原X₀(N)尖点共Whittaker因子给界；仍随原导子，不声称绝对统一。
+
 **R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes**（已证明）：[完整证明](results/R2119-the-exact-normal-base-criterion-for-actual-residual-kummer-classes.md)。对忠实不可约p′残余V及已保H¹的正常X₀⊃F=Q(V)，加入任意多个正常L^ab仍保全部H¹，当且仅当没有单个L含F；允许各L合成含F及p歧。双交换子逐底保非零、紧致性付无限合域；绝对不可约独立类联合像V^s，含全p∞tors时全部p^a类与primitive点的完整联合次数亦保。已接回真实原p>37及CM目标，含F时仅声明杀残余类，不误称全高阶。
 
 **R2119-smooth-cube-differences-excluded-by-the-actual-three-line-character**（已证明）：[完整证明](results/R2119-smooth-cube-differences-excluded-by-the-actual-three-line-character.md)。五域真实三线χ给全N大小筛：d11的B−n³负二次符号必有奇次素因子q满足16q≥N²或(q≡1mod3且k惰)，故B=n³±s²的负符号全排，无support限制。四SS域B=n³±s³、6d|n、(n,s)=1、所有q|s≡2mod3且16q<N²时必(3d/s)=+；明确ℓ=(d+1)/4的±ℓ³族在任大roughness仍排。B199,d163指定norm1单位独立核排；Cl(W)/2前条已付不重计。

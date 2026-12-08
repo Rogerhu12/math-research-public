@@ -35,3 +35,16 @@ smoothcube 已39cfd4c0e908ea8a307ec7f9310729da64473170推并核blob5f917f9d80678
 
 
 本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：integralconductor
+
+**R2119-a-fourth-root-conductor-bound-for-every-integral-rational-invariant**（已证明）：[完整证明](results/R2119-a-fourth-root-conductor-bound-for-every-integral-rational-invariant.md)。全体j∈Z的非CM E/Q，杀q≥5纯scalar二次惯性得单一twist E₀且N=N(E₀)|N(E)。任同实际normalizer二号χ的全部已达原p幂Pχ，Pχ²≤4⌊(μ/c)/6⌋、Pχ⁴≤2N/3；N平方时≤4N/9。允许2,3 wild及任多坏素；不同二号总积≤(2√H)^dimX。真degree-one潜好迹、active j1728坏处半迹与所有原X₀(N)尖点共Whittaker因子给界；仍随原导子，不声称绝对统一。
+
+核验：18080完整源root/global独立全文核；原p位潜SS使所有degree-one迹0；bad WD判别含Frob、active半迹偶性、第二坏素、原level全部尖点valence严格计数已付。root直接读Assing–Corbett(24)–(28)/Prop4.1及Zywina Lem2.3与Th1.10。
+
+
+normalbase已5140fe2265f5a54df77056e179b9936476af3fd3推，immutable blob7f4c64089c8fbde497e8bc8e038d91fcc3b80b13核同；smooth同行措辞更正blob169aa3238f915e14fa0d41509a088be4cb804a30核同。原14165平方导子草稿被本完整all-integral18080包含，不另计结论；全字符一次orthogonality加强尚待冻结/全文审。
+
+
+本次推前实际同步：run47995037155/job147403576778 actual git pull --rebase：公2026-12-08T10:57:38Z已读6f7a1f084db02a71d7b5c8128d843eb1c7156b3d，私2026-12-08T10:57:46Z已读0db48acbd7837fce7e46857e4713c6bcf68ff698；根/题/私根三README原blob无变，root已核实际回执与空差异。
