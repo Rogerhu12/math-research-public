@@ -1,0 +1,7 @@
+# Coupled physical and material moves on the returned torus
+
+At each active material point and phase, the driver forms both Loewner cones for the actual metric, using all world, material and common-tensor columns. The physical variables are new ambient vector fields with moving centers fixed on the saved reference shape at each phase. A second positive periodic material map composes with the complete previously optimized map. The common metric is expressed in the same physical Cholesky frame as in the preceding tensor solve. Its three independent components and all initial physical/material controls remain free.
+
+The same world coefficients enter the focal, ordinary rolling, opposite rolling, initial diameter, area, marked period and complete order-12 Fejér rows. The rolling threshold moves with the initial diameter. Each accepted nonlinear candidate must improve the held full tensor, preserve a positive rolling margin or improve an existing violation, meet the two-point displacement screen, retain the terminal image diameter separation, and pass the complete density cost and peak tests. The source recomputes the four density bandwidths, the spatial world jets, and the initial and terminal witnesses after the last accepted move. Finite sampling of these inequalities has separate scope from a continuous reach or common-metric proof.
+
+The physical-parent and registered-parent artifact digests will be fixed at dispatch. The prepared driver has not yet produced a result.

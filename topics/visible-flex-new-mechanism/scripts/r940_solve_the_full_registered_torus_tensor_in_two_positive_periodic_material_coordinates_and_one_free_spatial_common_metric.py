@@ -165,7 +165,8 @@ def active_rows(e,nx,ny):
 DM=np.array([.009,.019])
 DH=.055
 TEMPLATE=convert(symmetric(np.eye(3)))
-def cone_direction(layout,material,metric,tau,keep,other=(),trust=1.):
+def cone_direction(layout,material,metric,tau,keep,other=(),trust=1.,coupled=None):
+    nvar=TOTAL+(0 if coupled is None else coupled.size)
     eraw,raw,H,nx,ny=keep
     rows=[];cols=[];vals=[];rhs=[];cones=[]
     def insert(index,A,start):
@@ -196,21 +197,38 @@ def cone_direction(layout,material,metric,tau,keep,other=(),trust=1.):
                 zh=(nominal if upper else -1)*dh
                 block=np.concatenate([alpha[0]*zm,alpha[1]*zm,zh,dt[:,None,:]],axis=1)
                 index=np.column_stack((mi,hi.reshape(len(ids),48),np.full(len(ids),TOTAL-1)))
+                if coupled is not None:
+                    indices,wc=coupled.columns(lay,t,ids,rr,material)
+                    index=np.concatenate((index,TOTAL+indices),axis=1)
+                    block=np.concatenate((block,(-1 if upper else nominal)*wc),axis=1)
                 insert(index,block,len(rhs));rhs.extend(convert(base).ravel())
                 cones.extend(clarabel.SecondOrderConeT(3) for _ in ids)
-    A=sp.coo_matrix((np.concatenate(vals),(np.concatenate(rows),np.concatenate(cols))),shape=(len(rhs),TOTAL)).tocsc()
-    eye=sp.eye(TOTAL,format='csc')
+    A=sp.coo_matrix((np.concatenate(vals),(np.concatenate(rows),np.concatenate(cols))),shape=(len(rhs),nvar)).tocsc()
+    eye=sp.eye(nvar,format='csc')
     bound=np.r_[np.full(TOTAL-1,trust),.12*trust];lower=bound.copy();lower[-1]=min(tau,.24*trust)
+    if coupled is not None:
+        ag,bg,btop,bbottom=coupled.inequalities()
+        A=sp.vstack((A,sp.hstack((sp.csr_matrix((len(bg),TOTAL)),ag))),format='csc')
+        rhs=np.r_[rhs,bg]
+        cones.append(clarabel.NonnegativeConeT(len(bg)))
+        bound=np.r_[bound,btop];lower=np.r_[lower,bbottom]
     A=sp.vstack((A,eye,-eye),format='csc')
-    bound=np.r_[rhs,bound,lower];cones.append(clarabel.NonnegativeConeT(2*TOTAL))
+    bound=np.r_[rhs,bound,lower];cones.append(clarabel.NonnegativeConeT(2*nvar))
     settings=clarabel.DefaultSettings();settings.max_iter=120;settings.max_threads=1;settings.verbose=False
-    Qp=sp.diags(np.r_[np.full(NM,.00007),np.full(3*SITES,.00006),.002],format='csc')
-    sol=clarabel.DefaultSolver(Qp,np.r_[np.zeros(TOTAL-1),1.],A,bound,cones,settings).solve()
+    penalty=np.r_[np.full(NM,.00007),np.full(3*SITES,.00006),.002]
+    linear=np.r_[np.zeros(TOTAL-1),1.]
+    if coupled is not None:
+        penalty=np.r_[penalty,coupled.penalty]
+        linear=np.r_[linear,coupled.linear]
+    Qp=sp.diags(penalty,format='csc')
+    sol=clarabel.DefaultSolver(Qp,linear,A,bound,cones,settings).solve()
     status=str(sol.status)
     if status not in ('Solved','AlmostSolved'):
         raise ArithmeticError('registered PSD direction '+status)
     z=np.asarray(sol.x)
-    return z[:NM].reshape(NT,NX,NY,2)*DM,z[NM:-1].reshape(NX,NY,3)*DH,float(z[-1]),dict(status=status,cones=len(cones)-1,iterations=sol.iterations)
+    result=(z[:NM].reshape(NT,NX,NY,2)*DM,z[NM:TOTAL-1].reshape(NX,NY,3)*DH,
+            float(z[TOTAL-1]),dict(status=status,cones=len(cones)-1,iterations=sol.iterations))
+    return result if coupled is None else (*result,z[TOTAL:])
 
 def positive_metric(q):
     # Cardinal weights are nonnegative, hence the global matrix lower bound

@@ -1,0 +1,212 @@
+"""Move the physical image, its two material coordinates, and one common
+tensor in a single conic step. All acceptance tests evaluate the actual field.
+"""
+import json
+from functools import lru_cache
+import numpy as np
+import scipy.sparse as sp
+from scipy.interpolate import CubicSpline
+from scipy.spatial import ConvexHull
+from scipy.spatial.distance import pdist
+import r940_solve_the_full_registered_torus_tensor_in_two_positive_periodic_material_coordinates_and_one_free_spatial_common_metric as material
+import r940_differentiate_the_same_torus_tensor_in_the_complete_world_field_both_material_coordinates_and_the_free_common_metric as response
+post=material.post
+phys,act,chart,ambient=post.phys,post.act,post.chart,post.world
+
+def compose(surface,h,x,c):
+    b=material.Basis(x);v,d=b.field(material.at(c,h));dd=b.calc_second(material.at(c,h))
+    z=surface.six(h,x+v);A=d+np.eye(2);T=A@z[:,1:3];out=[z[:,0],T[:,0],T[:,1]]
+    for p,(i,j) in enumerate(((0,0),(0,1),(1,1))):
+        a,f=A[:,i,0],A[:,i,1];b,g=A[:,j,0],A[:,j,1]
+        out.append((a*b)[:,None]*z[:,3]+(a*g+f*b)[:,None]*z[:,4]+(f*g)[:,None]*z[:,5]+np.einsum('pi,pij->pj',dd[:,p],z[:,1:3]))
+    return np.stack(out,axis=1)
+
+class Registered:
+    def __init__(self,raw,data):
+        self.raw=raw;self.map=data['material']/int(data['unit'])
+    def six(self,h,x):return compose(self.raw,h,x,self.map)
+
+class NewShape:
+    def __init__(self,scene,sites,widths):
+        self.scene,self.sites,self.widths=scene,sites,widths
+        self.coeff=np.zeros((material.NT,3+len(sites),3))
+    @lru_cache(200)
+    def centers(self,h):return self.scene.six(h,self.sites)[:,0]
+    def six(self,h,x):
+        z=self.scene.six(h,x)
+        return ambient.composed_six(z,material.at(self.coeff,h),self.centers(float(h)),self.widths)
+
+def phys_size(n):
+    phys.NT=material.NT;phys.NB=n+3;phys.BLOCK=3*phys.NB
+    phys.NPHYS=phys.NT*phys.BLOCK;phys.ITARGET=phys.NPHYS
+    phys.IDIAM=phys.NPHYS+3;phys.ISLACK=phys.NPHYS+4;phys.NVAR=phys.NPHYS+5
+    phys.SCALE=np.repeat(np.r_[np.full(3,.02),np.full(n,.018)],3)
+
+def weights(h):
+    j,a=material.clock(h);w=np.zeros(material.NT);w[j:j+2]=a;return w
+
+class Evaluation:
+    def __init__(self,shape,hg,n,m,ng,mg):
+        self.shape=shape;self.hs=np.asarray(hg)
+        self.geom=[];self.station=[]
+        for h in self.hs:
+            self.geom.append(phys.Geom(shape.scene,h,n,m,shape.sites,shape.widths))
+            self.station.append(act.Station(shape.scene,h,ng,mg,shape.sites,shape.widths))
+    def geometry(self,c):
+        return act.geo([ambient.composed_six(st.W,material.at(c,h),st.centers,st.width)
+                        for h,st in zip(self.hs,self.geom)])
+    def invariants(self,c):
+        return np.array([st.invariants(material.at(c,h)) for h,st in zip(self.hs,self.station)])
+    def measure(self,c):
+        m=object.__new__(post.Measures);m.hs=self.hs
+        m.P=[post.adj.Periods(st.tensors(material.at(c,h))) for h,st in zip(self.hs,self.station)]
+        return m
+    def density(self,c,shift,k=12,m=40):
+        return self.measure(c).price(material.TIME,shift,k,m)
+    def gradient(self,c,shift):
+        d,load,_=self.measure(c).price(material.TIME,shift,12,40,True)
+        atoms=np.array([np.einsum('pib,pid->bd',s.DP,ld.reshape(-1,2,3)) for s,ld in zip(self.station,load)])
+        return d,np.einsum('ij,ibd->jbd',np.array([weights(h) for h in self.hs]),atoms)
+
+class Coupled:
+    def __init__(self,shape,ev,baseline,area,window,shift):
+        self.shape=shape;self.ev=ev;self.c=shape.coeff
+        self.geo=baseline;self.target=area;self.window=window;self.shift=shift
+        self.size=phys.NVAR
+        self.linear=np.zeros(self.size);self.linear[phys.ISLACK]=80.
+        self.penalty=np.r_[np.full(phys.NPHYS,.0002),np.full(3,.00015),.0004,.0001]
+        self.cache={}
+    def columns(self,lay,t,ids,rr,mat):
+        key=(id(lay),t,ids.tobytes())
+        if key in self.cache:return self.cache[key]
+        h=lay.hs[t];x=lay.x[ids]
+        b=material.Basis(x);v,d=b.field(material.at(mat,h))
+        Y=self.shape.scene.six(h,x+v)
+        D=np.eye(2)+d
+        Y[:,1:3]=D@Y[:,1:3]
+        Z=np.zeros_like(Y);Z[:,1:3]=rr[t][2][ids]
+        g=ambient.phys(Y[:,0],self.shape.centers(float(h)),self.shape.widths)[1]
+        local=material.convert(response.normalized_world_response(Y,Z,g,lay.inverse[ids]))
+        local=local.reshape(len(ids),phys.BLOCK,3)*phys.SCALE[None,:,None]
+        k,alpha=material.clock(h)
+        index=np.tile(np.arange(k*phys.BLOCK,(k+2)*phys.BLOCK),(len(ids),1))
+        res=index,np.concatenate([a*local for a in alpha],axis=1)
+        self.cache[key]=res
+        return res
+    def inequalities(self):
+        ge=self.geo
+        D0=ge['diameters'][0];rad=min([ge['focal'],*ge['radii']])
+        r=.1*D0+max(0.,min(.0010,rad-.1*D0-.00010))
+        rows=phys.Rows()
+        for h,st,gg in zip(self.ev.hs,self.ev.station,self.ev.geom):
+            cw=material.at(self.c,h);v,J=st.invariants(cw,True);wt=weights(h)
+            for k in range(3):
+                for s in (-1,1):
+                    rows.add([self.window[k]-s*(v[k]-self.target[k])],[(wt,s*J[k])],
+                             [(phys.ITARGET+k,-s*phys.TARGET_SCALE[k])])
+            gg.add_geometry(rows,0 if h==0 else wt,cw,r,D0)
+        _,coupled=self.ev.gradient(self.c,self.shift)
+        rows.add([.000025],[(i,z) for i,z in enumerate(coupled)])
+        top=np.r_[np.full(phys.NPHYS,.55),np.full(3,.60),.6,.00035]
+        lower=top.copy();lower[-1]=0.
+        return rows.matrix(),np.asarray(rows.rhs),top,lower
+
+def gap(geo):
+    return min([geo['focal'],*geo['radii']])-.1*geo['diameters'][0]
+
+def frozen_layout(raw,new,h,x):
+    lay=material.Layout(raw,h,x)
+    lay.world=new
+    return lay
+
+def choose_sites(layout,metric,v):
+    info,e,_,_=layout.evaluate(v,metric)
+    pk=np.max(abs(e),axis=(0,2))
+    pool=list(layout.x[np.argsort(-pk)[:500]])
+    pool+=list(chart.grid(6,4)+[.021,.039])
+    sites=[]
+    for xy in pool:
+        if all(np.linalg.norm((xy-y+.5)%1-.5)>.115 for y in sites):sites.append(xy%1)
+        if len(sites)>=20:break
+    if len(sites)<8:raise ArithmeticError('insufficient distinct physical controls')
+    return np.array(sites)
+
+def main():
+    raw=material.World()
+    saved=phys.read('whole-torus-and-one-common-physical-spd-metric-after-free-material-cones.npz')
+    old=Registered(raw,saved)
+    metric=saved['common_coeff']/int(saved['unit'])
+    v=np.zeros((material.NT,material.NX,material.NY,2))
+    pilot=frozen_layout(raw,old,np.linspace(0,.7,11),chart.grid(51,23))
+    sites=choose_sites(pilot,metric,v)
+    width=np.resize([.95,1.24,1.58],len(sites))
+    new=NewShape(old,sites,width);phys_size(len(sites));c=new.coeff.copy()
+    train=frozen_layout(raw,new,np.linspace(0,.7,25),chart.grid(60,24))
+    held=frozen_layout(raw,new,np.linspace(0,.7,37),(chart.grid(83,31)+[.173/83,.213/31])%1)
+    te=Evaluation(new,np.linspace(0,.7,17),98,38,55,27)
+    fe=Evaluation(new,np.linspace(0,.7,41),135,43,91,45)
+    target_data=te.invariants(c)
+    target=(target_data.max(0)+target_data.min(0))/2
+    window=np.maximum(np.ptp(target_data,axis=0)/2+5e-6,1.8e-5)
+    scale_area=np.ptp(fe.invariants(c),axis=0)
+    shift=fe.measure(c).translate(material.TIME,np.zeros((material.NT,2)),12,40)
+    den0=fe.density(c,shift);den=den0
+    geo0=fe.geometry(c);geo=geo0;peak0=held.evaluate(v,metric)[0];peak=peak0
+    mark0,_=material.mark(new,v);logs=[];history=[]
+    print('INITIAL',geo0,peak0,den0,'marks',mark0,flush=True)
+    for it in range(5):
+        tr,e,rows,H=train.evaluate(v,metric,True)
+        audit,he,hr,HH=held.evaluate(v,metric,True)
+        model=Coupled(new,te,geo,target,window,shift)
+        dv,dq,dt,detail,z=material.cone_direction(train,v,metric,max(tr['peak'],audit['peak']),
+            (e,rows,H,60,24),[(held,he,hr,HH,material.held_rows(he,100))],trust=.75,coupled=model)
+        dc=z[:phys.NPHYS].reshape(c.shape)*phys.SCALE.reshape(-1,3)
+        dtar=z[phys.ITARGET:phys.ITARGET+3]*phys.TARGET_SCALE
+        rec=dict(step=it,predicted_log=dt,conic=detail,attempts=[],accepted=0.)
+        for a in (1.,.55,.3,.16,.08,.035,.012):
+            vw=np.rint(material.Q*(v+a*dv)).astype(np.int64);v1=vw/material.Q
+            q1=np.rint(material.Q*(metric+a*dq))/material.Q
+            if chart.integral_det(vw)<=0 or material.positive_metric(q1)<=0:continue
+            c1=c+a*dc
+            # The smooth time interpolant is convex between adjacent coefficients.
+            if post.pr.lip(c1,width)>.55:continue
+            new.coeff=c1
+            ss=held.evaluate(v1,q1)[0]
+            if ss['peak']>=peak['peak']-8e-7:
+                rec['attempts'].append([a,'full material tensor',ss['peak']]);continue
+            gg=fe.geometry(c1);saved_gap=gap(geo)
+            required=min(.0007,saved_gap-.00002) if saved_gap>0 else saved_gap+min(.0002,-.1*saved_gap)
+            mv,_=material.mark(new,v1)
+            if gap(gg)<required or mv<.3*gg['diameters'][0] or gg['diameters'][1]<=gg['diameters'][0]:
+                rec['attempts'].append([a,'rolling or displacement',gap(gg),mv,gg['diameters']]);continue
+            spans=np.ptp(fe.invariants(c1),axis=0)
+            if np.any(spans>scale_area+5e-5):
+                rec['attempts'].append([a,'area and periods',spans.tolist()]);continue
+            hm=fe.measure(c1);shift1=hm.translate(material.TIME,shift,12,40);f=hm.price(material.TIME,shift1,12,40)
+            if f['value']>den['value']+2e-6 or f['peak_true_mesh_log_range']>den['peak_true_mesh_log_range']+.00010:
+                rec['attempts'].append([a,'whole positive density',f]);continue
+            c,v,metric,shift=c1,v1,q1,shift1;target=target+a*dtar;geo,den,peak=gg,f,ss
+            history.append(np.r_[c.ravel(),v.ravel(),metric.ravel()]);rec['accepted']=a;break
+        new.coeff=c;logs.append(rec);print('STEP',it,rec,'kept',peak,geo,den,flush=True)
+        if not rec['accepted']:break
+    fine=frozen_layout(raw,new,np.linspace(0,.7,81),(chart.grid(113,47)+[.313/113,.411/47])%1)
+    fine_metric=fine.evaluate(v,metric)[0]
+    audit=Evaluation(new,np.linspace(0,.7,65),168,55,115,55)
+    measure=audit.measure(c);full_density=[measure.price(material.TIME,shift,k,n) for k,n in ((6,24),(12,40),(20,48),(28,64))]
+    fine_geo=audit.geometry(c);am=np.ptp(audit.invariants(c),axis=0)
+    x=chart.grid(96,32);out=frozen_layout(raw,new,np.linspace(0,.7,57),x)
+    six=np.array([out.transform(h,v,True).reshape(96,32,6,3) for h in out.hs])
+    mid=np.eye(2)+material.symmetric(out.bs.field(metric)[0]);H=out.frame@mid@out.frame.swapaxes(-1,-2)
+    marks,mk=material.mark(new,v)
+    result=dict(initial_density=den0,final_density=den,held65_density=full_density,initial_geometry=geo0,
+        final_geometry=geo,held65_geometry=fine_geo,geometry_fine_margin=gap(fine_geo),initial_held_tensor=peak0,
+        final_held_tensor=peak,fine81_tensor=fine_metric,modulus_area_65=am.tolist(),initial_free_mark=mark0,
+        final_free_mark=marks,witness_index=mk,accepted=len(history),held_geometry_yields_numeric_screen=True)
+    np.savez_compressed('joint-world-common-metric-and-positive-charts-on-the-real-torus.npz',
+        six=six,phase=out.hs,material=np.rint(v*material.Q).astype(np.int64),common_coeff=np.rint(metric*material.Q).astype(np.int64),
+        world=c,time_knots=material.TIME,sites=sites,widths=width,common_metric=H.reshape(96,32,2,2),
+        unit=material.Q,reference_times=material.TIME,density_shifts=shift,history=np.asarray(history),earlier_material=saved['material'])
+    with open('actual-simultaneous-world-material-and-common-tensor-steps.json','w') as f:
+        json.dump(dict(summary=result,iterations=logs),f)
+    print('RESULT '+json.dumps(result,separators=(',',':')))
+if __name__=='__main__':main()
