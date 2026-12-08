@@ -1,5 +1,5 @@
 {
-  "entry": "inject_continuation.py",
+  "entry": "exact_focal.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -217,30 +217,39 @@
       "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_harmonic_periods_and_their_affine_newton_balls_on_every_continuous_quartic_world_time_interval.py",
       "206abe11d00f1b3d25e8cc6368bc92de9fe4658b"
     ],
-    "inject.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_prove_injectivity_of_every_quartic_harmonic_torus_by_direct_world_box_separation_and_a_local_material_chart_test.py",
-      "f34f3104dddf2d2c12c9dcc69416b51610e7af36"
+    "quarticarea.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_integrate_the_whole_area_of_the_quartic_torus_after_its_actual_time_dependent_ambient_conformal_change.py",
+      "8a77e9674b473624d9d088eb089453d5591636f5"
     ],
-    "inject_continuation.py": [
-      "topics/visible-flex-new-mechanism/scripts/r940_resolve_the_retained_quartic_material_pairs_by_localizing_the_whole_connecting_parameter_rectangle_and_comparing_synchronous_projections.py",
-      "b6b7c0bb326fcadc381b3c41fa70e0694b630b92"
+    "fullcheck.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_verify_a_continuous_exact_period_and_area_correction_to_the_quartic_family_from_the_retained_directed_integrals.py",
+      "24e2fbb393f53e4d17944a277138fb8cd5b4f28b"
+    ],
+    "exact_focal.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_test_both_focal_signs_on_every_registered_quartic_world_cell_after_the_exact_period_and_area_correction.py",
+      "2dd3fbbac8f3d5a76fc51e5c04282c4e2749a566"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Certify the complete 1847 saved pairs with a full five-column ticket and an enforced consumed-count check",
+  "subject": "Enclose each of the actual continuous quartic time slabs by directed spatial quadrature and temporal remainders",
   "additional_previous": [
     [
-      16178678166,
-      "00e45b5f5172dc55361c28afc8c4ff56817d008b776c97ca02ef06d75e6fb120"
+      16179384245,
+      "2f463d9ad12d8171ebdf2c28874fe2500b22a95e70729351e99ab8cce21b8c06"
+    ],
+    [
+      16181920523,
+      "4058d76fa39dff12947b9aa8c1b81f3c3cb9c987822ec87ce98671469b050331"
     ]
   ],
   "restore_members": [
     "canonical-period-world-knots.bin",
-    "canonical-period-world-slabs.txt",
-    "outstanding-quartic-injectivity-0.txt",
-    "outstanding-quartic-injectivity-38.txt"
+    "physical-quartic-predictor-and-intrinsic-period-data.npz",
+    "geometry-reserved-canonical-conformal-controls.npz",
+    "all-area-controls-0.txt",
+    "all-area-controls-54.txt"
   ]
 }
