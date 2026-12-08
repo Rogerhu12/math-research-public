@@ -1,8 +1,16 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1451及R1450两号补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1454及R1450两号补证，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 
+
+## R1452–R1454的原标量与完整旧项
+
+R1452的水平 Weil 配对比较给每个研究惯素一个固定 $C_p$，全部原强射线辅助素满足 $d_q^2=C_p b_q^2$ 至固定损失后的任意精度。配对 $b_q$ 可在每个深度取单位；但 $C_p=0$ 恰与未排除的通常 Sha 无限情形相容。有限时 $v_p(C_p)=v_p\#\Sha(E_{225}/\mathbf Q)[p^\infty]$，没有因此证明无穷多个 $C_p$ 非零。[R1452](results/R1452-the-horizontal-weil-pairing-and-the-order-of-the-original-split-prime-symbol.md)
+
+R1453的完整双惯符号 $W_{q,r}$ 位于阶 $d=\gcd(q+1,r+1)$ 的两个残域圆群张量中，指数为 $I_{q,r}$。每个充分大惯素 $p\mid d/\gcd(d,I_{q,r}^2)$ 都足原 $E_{225}$ 通常主部有限。待证的是这些商的惯素支撑无界。可容的不同 $q,r$、真实行非零或任意别的角色非零，都没有给指定混合一阶系数的所需阶。[R1453](results/R1453-two-inert-auxiliary-primes-and-one-mixed-residue-symbol-for-the-fixed-rank-two-curve.md)
+
+R1454已经付清跨研究素数完全相同的固定 Brandt 表、真实全部好 Hecke 恒等式，以及 $H_X$ 的一个固定旧轨非零质量 $m_X$。某完整绝对轴对数组合因此等于非零的 $(1-\alpha^{-1})m_X(\lambda\log_p\lambda+\bar\lambda\log_p\bar\lambda)$。缺口已经从“能否得到非零质量”移到：所有左端旋转旧态与非轴项的原对数，能否同时由一个固定有限秩至少二曲线族的坏假设控制。射影对数和纯轴差会消去新增项，不能省略这些实际投影。[R1454](results/R1454-one-fixed-ordinary-brandt-table-and-the-complete-good-hecke-identities-of-the-original-theta-sections.md)
 
 ## R1448–R1451之后仍未闭合的三步
 
@@ -13,7 +21,7 @@ v_p(\#E(\mathbf F_q))>6v_p(I_q^{(2)})
 $$
 便足通常主部有限。完整双变量的未分歧系数、反对角自动split、全阶射线导出、两符号不同参考Euler阶及四次交叉项均已付清。未证的是相应两个整数商具有无限多个不同惯素因子；同余可容辅助素的正密度没有证明原符号满足阶条件。[原证书与两号补证](results/R1450-a-finite-split-prime-symbol-for-the-usual-primary-group-of-the-curve-with-coefficient-225.md)
 
-R1449–R1451已将原两变量行的条件对数恒等式推进完整旧同余算术酉群，固定普通射线上的有限旧表和普通边界分布精确读出原三曲线的首导；并保留真正所有 $\operatorname{Sym}^k$ 多项式与输出坐标。仍需在无穷研究素数上证明这些指定对数周期非零。高权非零张量只保证一个别的矩；原两行的全质量为零，固定辅助Hecke恒等式右端出现的绝对对数必须乘上实际非零的质量，不能默认有启动项。[条件关系](results/R1449-two-conditional-logarithmic-identities-and-noncommuting-distribution-relations.md) · [完整算术群](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)
+R1449–R1451已将原两变量行的条件对数恒等式推进完整旧同余算术酉群，固定普通射线上的有限旧表和普通边界分布精确读出原三曲线的首导；并保留真正所有 $\operatorname{Sym}^k$ 多项式与输出坐标。仍需在无穷研究素数上证明这些指定对数周期非零。高权非零张量只保证一个别的矩。R1454已另证一个固定旧轨质量非零，故原先缺少质量启动的步骤已解决；但该旧态及所有辅助Hecke项的对数尚未由原坏条件控制。[条件关系](results/R1449-two-conditional-logarithmic-identities-and-noncommuting-distribution-relations.md) · [完整算术群](results/R1451-the-arithmetic-unitary-group-and-a-finite-ordinary-brandt-model-for-three-original-logarithmic-periods.md)
 
 R1448的整投影在预先固定有限split素集及深度的一素变化直和上具有最大指数界，完整原旧空间消失已证。投影Hecke组合可能引入新的split除子和更深旗；需要同时控制最后真正产生的全部支撑。对预设范围避免极近单位的指数估计、或在selfdual差旗上删去一个局部因子，都尚未证明这一步闭合。[整同余指数](results/R1448-the-integral-congruence-index-at-finitely-many-marked-split-places.md)
 
