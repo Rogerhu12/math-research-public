@@ -58,3 +58,25 @@ The original complete files are all pinned at ordinary commit 20d5dd003c204cbd7b
 | low193_verified_green_ci/run-44730452579-1/execution.json | 6686d0a494e98a92a58e0114b9e31d79751e1f36 / 59281 / 80907dfc24a85802f34267ed680303b001fccba729b1eca5e116f428717b66a1 | ed33ec4c46ef810ff27f9cbfceeb88eb494b722f | a92f26a2821ce029de9e4aec35489cd93b455725 / 1b7429fbd7f25cfa08ea9d1fa84593bd2e8757f3 / 33718 | 25563 |
 
 The replacements themselves retain the exact full old path, pin, byte count and SHA256, the unchanged sibling path/blob, complete array hashes, field schema and zero-based indices. Restore the original schema from the fixed commit before using an older consumer. No old producer or mathematical experiment was rerun.
+
+## Two further exactly duplicated receipt arrays, 22:37 UTC
+
+Both originals are fixed at ordinary commit
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425. Only current_input_receipts and
+AST_receipts were replaced by exact references/projections into the unchanged
+sibling actual-scientific-conclusion.json. All other source bytes, including
+failures, scientific values and the remaining original inputs, are unchanged.
+Both complete reverse reconstructions were checked byte-for-byte before
+each sequential push. No mathematical producer was rerun.
+
+| Path under topics/visible-flex-exact-nearby/notes | Original blob / bytes / SHA256 | Unchanged scientific sibling blob | Replacement commit / blob / bytes | Net bytes released |
+|---|---|---|---|---:|
+| low193_streamed_defect_ci/run-45880363964-1/execution.json | 8d7295c607f188564965c0f529f81791feba0d3d / 64093 / 2254670ad25736632f4706039d308029c5cd5b6ed7e443d21a3bb4e0125347a3 | ec096990c7aa43a0ade11678481c5e0b26e7fc47 | d4e232590349547bb50cbebb6bf7b1bbf0055af6 / 21bd0092d1caa2014d3bb49eab7ab9f241122e2d / 33154 | 30939 |
+| reference_boundary_lifts_ci/run-44745017016-1/execution.json | 615bb36d3b7cc1fcbce44b217a7bd1f622742e54 / 58602 / 827fb78a31aceb6313cff5abd1ec1431dede6af06df959b2d43d83b48197e8b6 | 33b5c5b1f1cb9cb1b5012f651bc54698fa9a66fb | 130ff07761d35527899d0ebb61b6de713932fdfd / c290d629295943d18923b69d3411c9c637bfbd66 / 29071 | 29531 |
+
+The first retains the 85-entry complete receipt array and the exact 32-entry
+ordered three-field projection; the second retains 82 and 29 entries.
+The replacements record all indices, field order and both compact array
+SHA256 values. Net release is 60470 bytes. Restore the old schema from the
+fixed original or its recorded exact sibling projection before using an
+older consumer.
