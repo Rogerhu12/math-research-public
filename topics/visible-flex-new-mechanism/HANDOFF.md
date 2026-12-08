@@ -29,6 +29,8 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 ## B global：同一物形的真Green配对与几何窗
 
+新[正帽物理全盘](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)在单位等温盘从真实圈三迹造出已闭极XYZ。充分门为两切向Poisson残量零及法Hess行列式等于非负K。4096角原盘最小Jac .4015、Gram .16530–1.45282、κmax3.19558，所需全调和源3.81084<15.26004。原肩角/混合导另差.002313/.018596；完整同g及管仍缺。
+
 两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。
 
 [第35真物](notes/2026-12-08-eight-independent-latitude-and-azimuth-steps-on-the-actual-whole-shoulder-target.md)四Green范数.108189/.271628/.102834/.213538，半面积104.311424/104.331869，d9.333667；与同目标的27父相比共8个真物步。该目标的四张Cauchy网在外肩$z\simeq.049$出现$|\kappa|>8$，255径控的新圆周虽续至.203仍未过零。[两坐标与全角曲率窗](results/R940-the-entire-curvature-window-of-an-incoming-periodic-Cauchy-circle-selects-a-new-radial-metric.md)。新正帽只恢复原.45抛物口，在整个盘上检查Gauss面积、世界一形式闭合和极规。全闭固定g、连续全管待付。

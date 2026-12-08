@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+新[正帽物理全盘](results/R940-all-harmonic-loads-and-one-normal-Hessian-determinant-test-the-complete-positive-cap-with-its-physical-Cauchy-rim.md)在单位等温盘从真实圈三迹造出已闭极XYZ。充分门为两切向Poisson残量零及法Hess行列式等于非负K。4096角原盘最小Jac .4015、Gram .16530–1.45282、κmax3.19558，所需全调和源3.81084<15.26004。原肩角/混合导另差.002313/.018596；完整同g及管仍缺。
+
 改用两直接母函数并由原高度Hermite积分修复切架的额外误差。全4096角细图相位RMS .454225、最大法图奇值32.73175（距极的归一经长.95122）、极点散度3.50115，仍不能作真实闭帽。见[完整正帽](results/R940-the-positive-cap-at-a-parabolic-shoulder-is-equivalent-to-one-area-registered-Gauss-map-with-constant-connection-phase.md)。
 
 两份积分校正边各作12次真实保面积球面Hamiltonian变换。4096角全盘相位RMS .264349→.264310，但峰3.09755、法图最大奇值275.369、极点散度11.2098、边架差.09265；两原物分账。原生48120005343，工件16195600516。
