@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[完整负返回帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)原核百步后，用四个真世界自由度使四条全部材料轴在同一C²映射精确达到固定g的完整经长；强弱八端均经有向多项式与加速度积分证。数字成根物κ1.41328仍过焦，实际经线是否全为真测地另查。[全Cauchy两喷判据](results/R940-the-complete-physical-Cauchy-collar-removes-the-curvature-sign-condition-and-two-world-jets-control-the-metric-error.md)对任变号K成立。
+[完整负返回帽](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)的四真轴已精确等长，但同一四振幅全盒的四条显式斜路均<5.451216；对保极/rim任配准及此固定g严迫误>.05564996，须改真实世界形。[完整射线与四条有向短路](results/R940-the-complete-pole-geodesics-and-four-directed-oblique-paths-test-the-mixed-cap-beyond-its-four-exact-axis-lengths.md)。全192射线在原物/四根物实到口，后者真射长5.37609–5.60850。新全边距法向功联双焦、Gram原生48133288268。
 
 另一个75段等周期闭环面母已在同一实体严格付全时管、双宏、全H及总面积；其真实谐面积模(1,−1)的差>.01116344，迫任连续配准共同g误>46ppm。改世界物形才构成新输入。 [任配准下限](results/R940-the-actual-isoperiodic-thick-quartic-torus-images-exclude-any-common-metric-within-forty-six-ppm-under-continuous-material-registration.md)。
 
