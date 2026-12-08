@@ -33,3 +33,13 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 
 
 本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## selfpole 新增共享浅pole与单深pole消费者
+
+[完整证明§4–5](results/R2119-principal-ideles-at-their-own-shallow-poles-and-all-original-quotient-fields.md)。新增§4共享浅pole向量筛：每p的候选k只占(P_p)^t向量中一个，精确通过比例∏(1−a_p/P_p^t)，保留任意旧pole阶及有限/实近似。新增§5用每p各域trace0元之和与w_p=(1+pz)/(1−pz)同时保高阶绝对norm1、使每域π_k^12≠1 modp²；只加一个任意指定深度2∏p^{e_p}(e_p≥2)真pole，其完整E[p^{e_p}]分解群已scalar，仍以真实doubled主idèle排全部候选k/原ℓ>37，原任意旧pole及有限局部symplectic torsion数据可保持。构造满像族不代全体原曲线。
+
+源9af208902359596423e1ac63afa64ca0999ebfde完整44181，root/height/kummer全段读核；前三节逐字保留，仅扩充状态及新两节。Hecke full-power源e405c2b744bd094951c86d46d532296556450adc已root全文读，待primary height引用核毕；绝对uniformity尚未完成，继续原任务。
+
+
+本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。

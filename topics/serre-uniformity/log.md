@@ -22,3 +22,8 @@
 原五域每一真split pole及完整P=p^h：Tate primitive line给J为P次幂，精确c4=Z²g′(x_i)²使Z/(η/g′_i)、固定Q₂/v_i同时为P次幂，且同一cusp满足旧反范数行。外2d正估值列阶M₊与全部反范数/固定单位Kummer独立；原nonpower给四域所有p>37、163有效阈值后M₊≥P。命名cusp条件比例≤1/(PM₊)，全部≤3/(PM₊)，并有旧反范数及纯cusp ratio均通过而真Tate行失败的有效prime测试。只对split真pole新增限制，条件密度不当原Y素因子分布。
 核验：root逐字核19003全文；global/kummer分别全文独审。独立核Tate完整P、c4所有缩放、正负共轭估值Kummer分离、三cusp共用及§4先定classes后local lift的量词；未把条件密度当实际Y分布。
 实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：selfpole同一正文新增§4–5及五表同步。
+新增§4共享浅pole向量筛：每p的候选k只占(P_p)^t向量中一个，精确通过比例∏(1−a_p/P_p^t)，保留任意旧pole阶及有限/实近似。新增§5用每p各域trace0元之和与w_p=(1+pz)/(1−pz)同时保高阶绝对norm1、使每域π_k^12≠1 modp²；只加一个任意指定深度2∏p^{e_p}(e_p≥2)真pole，其完整E[p^{e_p}]分解群已scalar，仍以真实doubled主idèle排全部候选k/原ℓ>37，原任意旧pole及有限局部symplectic torsion数据可保持。构造满像族不代全体原曲线。
+核验：root全文44181（母段已审）、height/kummer全文新两节独审；每域相对迹/任意高层绝对norm、deep处整个分解群、旧浅pole单位项和局部m挠symplectic连续性均支付。
+实际pull回执：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
