@@ -1,0 +1,58 @@
+name: Measure the signed polynomial primitive of two complete low adjoints
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-r596-p6-low-adjoints.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  peaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-exact-nearby
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47962796091
+          github-token: ${{ github.token }}
+          pattern: real-meridian-trial-interiors-*-47962796091
+          path: ${{ runner.temp }}/cells
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47958852789
+          artifact-ids: '16123517192'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells/signed
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47872092371
+          artifact-ids: '16083758247'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells/head
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47927124421
+          pattern: material-eight-shard-*-47927124421
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cells/bank
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6 scipy==1.15.3
+          OPENBLAS_NUM_THREADS=1 python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r596_p6_low_adjoint_primitives.py "$RUNNER_TEMP/cells"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p6-low-adjoints-${{ github.run_id }}
+          path: ${{ runner.temp }}/cells/p6-low-adjoints.npz
+          if-no-files-found: error
+          retention-days: 2
