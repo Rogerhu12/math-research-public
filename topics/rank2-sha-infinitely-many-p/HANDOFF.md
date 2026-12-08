@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-**主目标未完成。** 需要一条固定秩至少二的有理椭圆曲线，在无穷多个不同有理素数处有整个通常 Sha 主部有限。固定有限族也足够。[截至 R1312 的完整交接](notes/2026-12-08-handoff-through-r1312.md)逐字保留此前的研究入口、完整回执及预留稿。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
+**主目标未完成。** 需要一条固定秩至少二的有理椭圆曲线，在无穷多个不同有理素数处有整个通常 Sha 主部有限。固定有限族也足够。[截至 R1313 的完整交接](notes/2026-12-08-handoff-through-r1313.md)逐字保留此前的研究入口、完整回执及预留稿。并读 [open](open.md)、[GAPS](GAPS.md)、[results](results.md)。
 
 ## 通常主部与两个固定曲线族
 
@@ -36,9 +36,13 @@
 
 固定 Picard–Fuchs 级数的整系数方程确定首壳多项式的所需两位。完整模 $p^3$ 公式因而只用固定周期与原模参数映射的有限截断，仍读取同一个 $h_{B,p+1}/(p\lambda_p)$ 判据。[完整证明](results/R1313-recovering-the-first-shell-class-polynomial-from-one-fixed-period-series.md)。
 
+## R1314 单个 Hecke 本征线上的两个 CM 周期
+
+完整旧水平 Hecke 作用选出原半斜率本征线。正整数权的两个球周期在同一非零比例下返回原导数。单根权切向的非零与横向素数仍待证明。[完整证明](results/R1314-the-original-half-slope-tangent-on-one-hecke-eigenline-and-its-two-toric-characters.md)。
+
 ## 正在排队的原稿
 
-R1314 已审，待从工作区原稿逐项登记。R1315 四固定扭曲原稿数学已审，证书复核与正式登记分开。R1316 已保存[同一原立方曲线在普通素数处的 Heegner 比及 Serre–Tate 矩](notes/2026-12-08-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md)，提交 c1e00b58818ef5b1a2aab938addae3bd765ca8ad。坏通常主部在两种分裂型都迫使原一阶量消失；同时坏反设尚未导出矛盾。R1317 [普通 Frobenius 与权十四](notes/2026-12-08-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)、R1318 [两个球周期极限](notes/2026-12-08-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md) 已存独立源稿；R1319 原包所有旧测试的整族比较及 R1320 水平三同源分支、权十四整向量的非消失已互审，后者仍须读取指定原 CM 留数。逐项登记状态以正式 results 目录为准。
+R1315 四固定扭曲原稿数学已审，证书复核与正式登记分开。R1316 已保存[同一原立方曲线在普通素数处的 Heegner 比及 Serre–Tate 矩](notes/2026-12-08-the-original-ordinary-heegner-ratio-and-fixed-serre-tate-moments.md)，提交 c1e00b58818ef5b1a2aab938addae3bd765ca8ad。坏通常主部在两种分裂型都迫使原一阶量消失；同时坏反设尚未导出矛盾。R1317 [普通 Frobenius 与权十四](notes/2026-12-08-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)、R1318 [两个球周期极限](notes/2026-12-08-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md) 已存独立源稿；R1319 原包所有旧测试的整族比较及 R1320 水平三同源分支、权十四整向量的非消失已互审，后者仍须读取指定原 CM 留数。逐项登记状态以正式 results 目录为准。
 
 ## 最近实际同步
 
@@ -47,3 +51,5 @@ R1314 已审，待从工作区原稿逐项登记。R1315 四固定扭曲原稿�
 补充实际同步：2026-12-08 00:50:02 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **6c7a419711a56738813cd43d10547fdbb99c7edf**，相对988b0a7c两README diff空。非快进时立即rebase重试。
 
 补充实际同步：2026-12-08 00:50:11 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **2d5e3778db6ca5af9b00c67567bfc5b57fbf6e3a**，相对6c7a4197两README diff空。非快进时立即rebase重试。
+
+补充实际同步：2026-12-08 01:02:04 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **bded6132b29374dd479fa2a853948cfd85f3910d**，相对2d5e3778两README diff空。非快进时立即rebase重试。

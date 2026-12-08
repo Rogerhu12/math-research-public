@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1314（单个 Hecke 本征线上的两个 CM 周期）**。完整旧水平 Hecke 作用选出原半斜率本征线。正整数权的两个球周期在同一非零比例下返回原导数。单根权切向的非零与横向素数仍待证明。[完整证明](results/R1314-the-original-half-slope-tangent-on-one-hecke-eigenline-and-its-two-toric-characters.md)。
+
 - **R1313（由固定周期级数恢复第一壳环类多项式）**。固定 Picard–Fuchs 级数的整系数方程确定首壳多项式的所需两位。完整模 $p^3$ 公式因而只用固定周期与原模参数映射的有限截断，仍读取同一个 $h_{B,p+1}/(p\lambda_p)$ 判据。[完整证明](results/R1313-recovering-the-first-shell-class-polynomial-from-one-fixed-period-series.md)。
 
 - **R1312（原 Heegner 导数第三位的单个环类多项式公式）**。在原六次 CM 标记的粗坐标上，用完整首壳环类多项式、模多项式的一阶偏导数及原映射微分计算正则迹与边界至模 $p^3$。所得余数读回同一原系数 $h_{B,p+1}/(p\lambda_p)$，其跨素数非零仍开。[完整证明](results/R1312-the-third-digit-of-the-original-heegner-derivative-from-one-class-polynomial.md)。
