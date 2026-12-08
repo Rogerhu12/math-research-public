@@ -65,7 +65,7 @@ function graph(m,time,C,steps,witness=false){
   return {length:ds[finish],count,minS,maxS,grad:[...grad]};
 
  }
- if(witness)return {A:distances(labels[2],labels[3]),B:distances(labels[5],labels[6])};
+ if(witness){const out={A:distances(labels[2],labels[3]),B:distances(labels[5],labels[6])};if(witness==='all')for(const [k,i,j] of [['AS',2,0],['BS',5,0],['AN',2,1],['BN',5,1],['AB0',2,5],['AB1',2,6],['AB2',2,7]])out[k]=distances(labels[i],labels[j]);return out;}
  return {Q,n,steps,vertices:n*nang,edgesPerNode:dir.length,names,dist:labels.map(v=>distances(v))};
 }
 function compare(m,C,steps){

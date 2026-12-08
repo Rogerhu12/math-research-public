@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        route: [rechart_corrected]
+        route: [guarded_mother_recovery]
     env:
       ROUTE: "${{ matrix.route }}"
     steps:
@@ -101,6 +101,8 @@ jobs:
               kind=route.split("_",1)[1]
               call="const fs=require('fs'),p=require('path'),dir=process.argv[1],kind=process.argv[2],get=n=>JSON.parse(fs.readFileSync(p.join(dir,n+'.json'),'utf8')),read=n=>fs.readFileSync(n+'.js','utf8'),emit=v=>console.log(JSON.stringify(v));const S=require('./c3_joint_transport_case'),W=require('./c3_coherent_protected_case'),A=require('./c3_rechart_actual_case'),M=require('./c3_rechart_corrected_transport'),E=require('./c3_boundary_energy_case');const a=kind==='protected'?S.initial(get,read,emit):M.initial(get,read,emit),shape=kind==='protected'?A.run(a,W.word(a.b),emit):M.run(a,emit),energy=E.fromBody(a,kind,emit);emit({kind,geometryAndRechart:shape,boundaryEnergy:energy});"
               tasks=cold+[("actual_material_rechart_and_boundary_energy",["-e",call,str(work),kind])]
+          elif route=="guarded_mother_recovery":
+              tasks=cold+[("actual_guarded_initial_mother_recovery",["c3_guarded_mother_recovery.js",str(work)])]
           elif route=="gauss_support":
               tasks=[("actual_whole_gauss_support_clock",["circle_front/gauss_clock_physical_cold.js","1024","1040","192","472",".39"])]
           elif route=="transport_exchange":
@@ -192,6 +194,8 @@ jobs:
               receipt={"stage":name,"ended":now(),"exit":child.returncode,"stdout_bytes":len(raw),"stdout_sha256":hashlib.sha256(raw).hexdigest()}
               if name.startswith("actual_") and records:
                   receipt["result"]=records[-1]
+                  if name=="actual_guarded_initial_mother_recovery":
+                      receipt["complete_stage_records"]=records[:-1]
               elif records:
                   final=records[-1]
                   receipt["result"]=brief(final)

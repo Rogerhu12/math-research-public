@@ -26,13 +26,13 @@ function variation(Y,s,p,m){
 function prepare(d,both=true,centered=true){
  const ms=modes(d.a.b,both,centered);return {...d,ms,points:d.rows.map(({s,Y},i)=>({s,Y,cc:ms.map((m,j)=>[j,variation(Y,s,P*(i%d.Q)/d.Q,m)]).filter(z=>z[1])}))};
 }
-function witness(m,x,C,stencil,linear=true){
+function witness(m,x,C,stencil,linear=true,all=false){
  const L=m.a.b.L,Q=m.Q,rows=[],jets=[];
  for(const [id,pt] of m.points.entries()){
   const Y=pt.Y.map(v=>v.slice());for(const [j,c] of pt.cc)if(x[j])for(let k=0;k<6;k++)for(let i=0;i<3;i++)Y[k][i]+=x[j]*c[k][i];
   const [e,f,g]=T.form(Y);rows.push({time:0,x:pt.s/L,y:id%Q/Q,g:[L*L*e,L*P*f,P*P*g]});jets.push(Y);
  }
- const paths=E.graph({b:m.a.b,o:{Q},rows},0,C,stencil,true);
+ const paths=E.graph({b:m.a.b,o:{Q},rows},0,C,stencil,all?'all':true);
  for(const path of Object.values(paths)){
   const jac=Array(x.length).fill(0);
   if(linear)for(const [id,[a,b,c]] of path.grad){const [X,U,V]=jets[id];
