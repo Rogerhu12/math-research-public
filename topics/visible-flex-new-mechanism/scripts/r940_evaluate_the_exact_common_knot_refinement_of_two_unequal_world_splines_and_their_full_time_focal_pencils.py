@@ -151,7 +151,10 @@ def dump_controls(path):
     print('true independent physical corrections',hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
 def main():
     Path('world').mkdir(exist_ok=True)
-    p=next(Path('previous').glob('latest-complete-log-metric-torus-fields.npz'))
+    members=('latest-complete-log-metric-torus-fields.npz','actual-diameter-torus-shape-registration-and-target.npz')
+    candidates=[Path('previous')/name for name in members if (Path('previous')/name).exists()]
+    if len(candidates)!=1:raise ArithmeticError('one identified physical control field required')
+    p=candidates[0]
     dump_controls(p)
     common=finite_cov.SOURCE.split('long long active_count')[0]
     Path('union.cpp').write_text(base_cpp()+common+DRIVER)
