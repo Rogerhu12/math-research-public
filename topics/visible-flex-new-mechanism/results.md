@@ -509,3 +509,5 @@
 - [Two physical torus steps under the full positive Fejér density and geometry constraints](notes/2026-12-08-physical-steps-for-the-whole-positive-density-and-invertible-registrations-of-the-geometry-restored-torus.md) (48006886489). Full 81-time tensor log .361736. The [coupled amplitudes and bispectra](notes/2026-12-08-coupled-translation-invariant-shape-targets-in-a-physical-search-for-the-full-common-torus-metric.md) start from this saved field.
 
 - [Two complete axial functions with a certified moving tube and a nonlinear meridian length root](results/R940-two-entire-height-functions-can-move-while-the-full-normal-tube-both-mirror-lengths-and-both-measured-Green-prices-are-controlled.md). The same fine physical trial reduced both entire Green prices to .00089777610 and 1.87997367.
+
+- [全闭Bour法图两端的有向材料和去标阈值、全七时焦球采样](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)。数学全端点δmat>.3185568D₀、δE>.179；同一物256角κ3.735201、双球到舍入，全共同度量仍欠。
