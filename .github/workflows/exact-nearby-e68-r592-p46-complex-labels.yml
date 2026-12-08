@@ -1,0 +1,77 @@
+name: Exact nearby P46 actual complex characteristic domain
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r592-p46-complex-labels.yml'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R592-forty-seven-complex-domain.py'
+      - 'topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R592-forty-seven-complex-variation.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  p46-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read the exact mathematical sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+      - name: Actual pull and both rule identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R592-forty-seven-complex-domain.py)" = 158c235ee0260686a33bbffa0359bf6d95070aa4
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R592-forty-seven-complex-variation.py)" = eb89e634b6f4ae3f44ceb20270dbd8587be26bf9
+          echo "R592_ACTUAL_RULE_PULL $(git rev-parse HEAD) $(date -u +%FT%TZ)"
+      - name: Recover the existing complete scalar export
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          artifact-ids: 16097253299
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/r592-input
+      - name: New P46 domain and complete two-foot variation
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          set -euo pipefail
+          python -c 'import numpy' || python -m pip install --quiet numpy
+          python - <<'PY'
+          import os, pathlib, hashlib, shutil
+          source = pathlib.Path(os.environ['RUNNER_TEMP'])/'r592-input'
+          target = pathlib.Path(os.environ['RUNNER_TEMP'])/'r592-domain'
+          target.mkdir()
+          hashes = {'meta.json':'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b',
+                    'jets.bin':'55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5'}
+          for name, want in hashes.items():
+              hits = list(source.rglob(name))
+              valid = [p for p in hits if hashlib.sha256(p.read_bytes()).hexdigest() == want]
+              assert len(valid) == 1, (name, len(valid))
+              shutil.copyfile(valid[0], target/name)
+              print('ACTUAL_SCALAR',name,want,flush=True)
+          PY
+          notes="topics/visible-flex-exact-nearby/notes"
+          data="$RUNNER_TEMP/r592-domain"
+          python -m py_compile "$notes/2026-12-07-e68bc6c3-R592-forty-seven-complex-domain.py" "$notes/2026-12-07-e68bc6c3-R592-forty-seven-complex-variation.py"
+          node --max-old-space-size=1600 "$notes/2026-12-07-e68bc6c3-R556-negative-metric-columns.mjs" "$data/meta.json" "$data/metric.json"
+          python "$notes/2026-12-07-e68bc6c3-R592-forty-seven-complex-variation.py" "$data" .030 | tee "$RUNNER_TEMP/r592-complex-output.jsonl"
+      - name: Keep the new necessary scalar envelopes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r592-p46-complex-inputs
+          retention-days: 1
+          path: |
+            ${{ runner.temp }}/r592-domain/metric.json
+            ${{ runner.temp }}/r592-domain/tube-*.npy
+            ${{ runner.temp }}/r592-domain/variation-*.npy
+            ${{ runner.temp }}/r592-complex-output.jsonl
