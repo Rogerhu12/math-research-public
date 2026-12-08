@@ -1,0 +1,8 @@
+{
+  "source_commit": "0e4491d4640a6d4d0606a98bf60951f682833465",
+  "retained_current_manifest": "results/runs/48133094082/extension-1-read-H020-free295-480-current-with-signed-six-step-history/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 8685,
+  "tracked_directory_before_bytes": 199765337,
+  "registry_sha256": "48d4e14b8fd8c39d0c72ce77f4215ea4402f58b02b5235e0cda664ea24201ea7"
+}
