@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118-a-fixed-rank-one-curve-for-all-eisenstein-eighth-order-comparisons**（已证明）：[完整证明](results/R2118-a-fixed-rank-one-curve-for-all-eisenstein-eighth-order-comparisons.md)。任意六次扭A_c的真实E[8]比较统一到固定rank1曲线V²=U³−36U；全四Weil乘子已处理，5/7分量Q₃无点，1/3由有理3同源合并。给出精确J函数及实际s(B)=m/n，所有q≥5 pole阶恰8v_q(m²−3n²)，故范数为±2^i3^j z^{P_A}。level4首次scalar字符精确为F=a²−40ab−32b²，并补真全P共同好化trace证明，真实q≡7 mod24|a须q≥P_A²/16。根发现并修复radical符号后才正式；rank1与范数条件尚不界P。
+
 **R2119-ordinary-class-quotients-at-the-largest-original-pole**（已证明）：[完整证明](results/R2119-ordinary-class-quotients-at-the-largest-original-pole.md)。对任非整J原异常p，真实判别式点R=(c4,c6)在每个pole q的q^n层全处未歧，并可把primitive部分降到每个j≤n−v_q(m)，得到普通Cl(M(B_{−1728Δ}[q^j]))满射完整双维q^j模。Ingram–Silverman整j异常指标个数界给最大pole Q的v_Q(m)≤Z0+1，故p≥6Z0+13时首层即有双维Q类；同时保留所有pole的真m与height乘积下界。普通Kummer机制标注既有文献；明确深单pole的一般J也有该商，尚须真正消费原异常表示。
 
 **R2117-the-shared-unit-exponent-at-the-original-prime-and-tested-poles**（已证明）：[完整证明](results/R2117-the-shared-unit-exponent-at-the-original-prime-and-tested-poles.md)。原half的同一Q(√6)单位指数m在原p处满足精确深度同余；若p^l|m（l≤h），正Lehmer恒等式把真实X分成至少l+1个互素非平凡因子并给出1,p,…,p^l精确norm-one阶，且必(3/p)=1、w₆(p)≥h+1。故p≡5 mod12、ω(X)=1或w₆(p)<h+1时每个真实X-pole均为固定单位u₆的完整p^h幂剩余。补齐两norm identity的class/unit证明；仅执行单p41证书，没有扩大原p扫描。

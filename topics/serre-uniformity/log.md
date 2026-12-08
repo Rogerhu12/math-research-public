@@ -308,3 +308,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 对任非整J原异常p，真实判别式点R=(c4,c6)在每个pole q的q^n层全处未歧，并可把primitive部分降到每个j≤n−v_q(m)，得到普通Cl(M(B_{−1728Δ}[q^j]))满射完整双维q^j模。Ingram–Silverman整j异常指标个数界给最大pole Q的v_Q(m)≤Z0+1，故p≥6Z0+13时首层即有双维Q类；同时保留所有pole的真m与height乘积下界。普通Kummer机制标注既有文献；明确深单pole的一般J也有该商，尚须真正消费原异常表示。
 核验：f2e0a15b/blob80a93eaa全14020字符已读；根核local formal/trace、CM惯性/Sah、每层ordinary未歧、torsion correction和最大pole EDS推理；亲读Ingram刊本p610 Th3与p612 Z定义，核joint Springer来源及Dainobu一般机制；没有把cardinality当max-index或把可变class下界当矛盾。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2118-a-fixed-rank-one-curve-for-all-eisenstein-eighth-order-comparisons.md完整证明及五表同步。
+任意六次扭A_c的真实E[8]比较统一到固定rank1曲线V²=U³−36U；全四Weil乘子已处理，5/7分量Q₃无点，1/3由有理3同源合并。给出精确J函数及实际s(B)=m/n，所有q≥5 pole阶恰8v_q(m²−3n²)，故范数为±2^i3^j z^{P_A}。level4首次scalar字符精确为F=a²−40ab−32b²，并补真全P共同好化trace证明，真实q≡7 mod24|a须q≥P_A²/16。根发现并修复radical符号后才正式；rank1与范数条件尚不界P。
+核验：原全文12723及修复2147869d/blobeb64f8d0的完整差异已读；primary Chen Th1.1/1.2、§3/Cor3.4、Appendix直接核；独立2-isogeny下降给rank1、全部边界与精确pole估值核，整数多项式判别式证书实跑通过；补共同好化与两种mod2 Frobenius的scalar trace自足证明。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
