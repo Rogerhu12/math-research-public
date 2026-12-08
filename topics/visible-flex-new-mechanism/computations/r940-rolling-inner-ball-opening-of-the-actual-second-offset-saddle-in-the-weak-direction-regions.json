@@ -1,0 +1,17 @@
+{
+  "source": "a8af128a8912e0fbb6ef19cca7959055b1dafa0b",
+  "weak_region_run": 47954129351,
+  "core_run": 47939846357,
+  "actual_extra_exterior_site_artifact": 16119203302,
+  "diameter": 4.82,
+  "closing_radius": 0.482,
+  "outer_level": 0.972,
+  "center_level": 0.964,
+  "lattice_side": 0.02,
+  "counts": [
+    301,
+    301,
+    301
+  ],
+  "outputs": "complete rigorously directed Gamma,C,T level masks and necessary opening excess over the registered weak locus"
+}
