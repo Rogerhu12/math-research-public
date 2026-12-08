@@ -23,3 +23,13 @@ root串行formal及五表，代理HOLD main。继续原曲线三阶惯性单位�
 
 
 本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：mcompulsory
+
+**R2119-a-compulsory-cubic-inertia-value-for-the-actual-eisenstein-cartan-field**（已证明）：[完整证明](results/R2119-a-compulsory-cubic-inertia-value-for-the-actual-eisenstein-cartan-field.md)。若原曲线出现实际 Eisenstein Cartan 域 M=Q(ζ₃)，用原 λ 的全局单位 ζ₃ 主 idèle，并保留系数位真正 Lubin–Tate 因子，证明至少一个真实三阶惯性位可见：q≠3 时恰为正 v_qJ 非3倍且 q≠±1(mod9)，含 q=2；三处则须 J−1728=−3h² 且 c=(h−24)/(h+24) 的去3幂单位非±1(mod9)。每一此位迫同曲线所有实际 s≡2(mod3)，且 K_s 的当地二次角色等于 M，own s=q 也已付。外三可见集空时三处条件强制；若再 J∈Q₃³，则真实 Q₃(E[2])=Q₃(ζ₃,∛2)，仅余 v₃J≥6 或(v₃J,v₃(J−1728))=(3,5)，因此任一有理立方 J 都受此固定实际二除域约束。其余八个 h=1 域不能伴随空可见集；Gaussian 不共存只引用旧 R2097，不重计。覆盖任意非整 J/系数惯性，但未限制全部正接触或给绝对 p 界。
+
+核验：root/height/kummer全文；Cardano精确整系数恒等式及模9单位核验；Kedlaya Th4.1.2/Example4.1.4/Prop4.3.11原文；R96/R104严格旧量词及R2097 §1.2查重，own coefficient与局部真实E[2]逐项核对。
+
+
+本次推前实际同步：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
