@@ -207,3 +207,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 15:40 UTC，C / [全实际连接与焦门](results/R940-the-registered-torus-connection-derivative-is-accurate-and-its-independent-focal-probe-detects-a-thickness-violation.md)有0世界步；一网焦.94798291与另一网初弦9.48155858暴露实际厚度缺口。两项后继分别有向重建同点与实改shape，不重复102个材步。
 
 - 2026-12-08 15:43 UTC，C / [三项实际回执与有向证](results/R940-a-directed-single-focal-ray-retires-the-four-step-torus-geometry-and-five-world-steps-pay-part-of-a-separate-fixed-target-area-debt.md)：8+2+4整物严格排厚，Moser面积改而全谱恶化；不同六交换支的五次新物形改善冻结面积与全谱，仍缺精确g与连续管。
+
+- 2026-12-08 15:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：接014be79d整域流法管判据，新增.github/workflows/actual-continuous-cartesian-core.yml只待480728真实物系数，对完整Cartesian核用共同Bernstein权及协变二阶余封焦、SPD支持和点径；真实指数流亦付有限非线性余。外环/腰仍欠，不冒全reach；无旧PDE/锥/KD重算。

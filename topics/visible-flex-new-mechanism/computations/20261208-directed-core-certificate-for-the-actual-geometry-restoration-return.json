@@ -1,0 +1,21 @@
+{
+  "source_script": "scripts/r940_certify_the_actual_cartesian_core_by_correlated_Bernstein_world_jets.py",
+  "dependency_blobs": {
+    "scripts/regular_disk_caps.py": "3b62d4dc22e3f4357cd512e72b7ab7deb01da6c7",
+    "scripts/complete_disk_scalar_flow.py": "02e958287e51d82046337e68f36eb423aa6e8d6e"
+  },
+  "parent_member": "latest-actual-C2-complete-disk-after-explicit-fixed-metric-geometry-restoration.npz",
+  "upstream_native_run": 48072881110,
+  "upstream_trigger": "0fe31b46ce3b2f8b3107bd2aa37eb0f9377839f5",
+  "upstream_source_blob": "a5e69c620786a406623d1fc2459f16d039ab1780",
+  "upstream_artifact_name": "actual-c2-explicit-fixed-metric-geometry-restoration-48072881110-1",
+  "upstream_wait_seconds": 10800,
+  "core_radius": 0.9,
+  "maximum_cell_visits": 200000,
+  "certificate_seconds": 900,
+  "physical_interface_audit_tolerance": 2e-11,
+  "theorem_commit": "014be79dff220c3d10ba07bc01b495b947e0634b",
+  "theorem_blob": "389d3bc034a9a28c1c0f7e2e0fccfbbf70a5dfcf",
+  "scope": "A new continuous two-dimensional certificate on the actual returned Cartesian core, using the exact retained coefficients and optional exact scalar exponential flow. It does not re-solve any old PDE, cone, coordinate inverse, or nearest-foot problem. The entire outer annulus, closed waist, and global reach remain separate obligations. A strict point witness is reported as a failure of this actual field; unresolved boxes are not called violations.",
+  "completion_claimed": false
+}
