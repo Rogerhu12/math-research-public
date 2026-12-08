@@ -1,0 +1,86 @@
+name: Continue the eleventh torus with moving rolling contacts and measure its intrinsic periods
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/continue-the-eleventh-torus-with-interior-times-and-actual-rolling-contacts.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  moving_contacts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_twenty_phase_relative_gram_spectrum_under_actual_ambient_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_sixth_regular_torus_state_and_exchange_its_actual_fine_focal_and_metric_active_sets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_eleventh_regular_torus_with_two_moving_normal_ball_rows_and_interior_time_extrema.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fine-focal-and-material-exchange-from-the-actual-sixth-torus-state
+          run-id: 47973335223
+          github-token: ${{ github.token }}
+          path: topics/visible-flex-new-mechanism/saved-sixth-physical-state
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - run: python scripts/r940_continue_the_eleventh_regular_torus_with_two_moving_normal_ball_rows_and_interior_time_extrema.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eleventh-torus-moving-normal-contacts-and-interior-time-continuation
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/interior-temporal-extrema-and-rolling-contact-directions-on-the-regular-torus.json
+            topics/visible-flex-new-mechanism/actual-torus-after-interior-time-and-normal-contact-exchange.npz
+  marked_periods:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_twenty_phase_relative_gram_spectrum_under_actual_ambient_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_sixth_regular_torus_state_and_exchange_its_actual_fine_focal_and_metric_active_sets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_marked_period_and_harmonic_registration_of_the_complete_eleventh_nonplanar_torus.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          name: fine-focal-and-material-exchange-from-the-actual-sixth-torus-state
+          run-id: 47973335223
+          github-token: ${{ github.token }}
+          path: topics/visible-flex-new-mechanism/saved-sixth-physical-state
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - run: python scripts/r940_evaluate_the_marked_period_and_harmonic_registration_of_the_complete_eleventh_nonplanar_torus.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eleventh-torus-period-energies-and-harmonic-registration
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/complete-eleventh-torus-harmonic-registration-and-period-tensors.json
+            topics/visible-flex-new-mechanism/actual-eleventh-torus-periods-areas-and-material-inverse.npz
