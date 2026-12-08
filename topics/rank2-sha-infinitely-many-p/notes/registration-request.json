@@ -1,14 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "7931688af5731f4ef69648fe6b3e5927d4fcf884",
+  "reviewed_commit": "fddf5c11b1b29d5fe6e582739181ca39f837f47e",
   "entries": [
     {
-      "number": 1397,
-      "source": "notes/2026-12-08-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md",
-      "source_blob": "30626bcefce62b8e1cfb0b73dfee235bbef96959",
-      "result": "results/R1397-two-fixed-unary-theta-sections-and-an-algebraic-recurrence-for-the-rational-square-root.md",
-      "title": "原有理平方根的两个固定 unary theta 截面与同一代数微分递推",
-      "summary": "Yang 的两条真实局部向量共用 Hermitian 线 α=1，固定 Hermite–Jacobi 截面经同一代数 theta 标架给出 E:y²=x³+1 上固定多项式算子的两条整系数轨道。其等次数导数之比恢复原有理平方根的全部赋值，并有 h(b_n)≤½log(n!)+O(n)；普通与超奇异的一阶 restricted-power 递推及两个 Cartier 常数完全显式，跨素数深位非零尚待证明。"
+      "number": 1398,
+      "source": "notes/2026-12-08-one-explicit-sigma-quotient-at-the-origin-and-at-primitive-four-torsion.md",
+      "source_blob": "90401795e09ee323a5fdfc786a2cbf07a8efd754",
+      "result": "results/R1398-one-explicit-sigma-quotient-at-the-origin-and-at-primitive-four-torsion.md",
+      "title": "两条原中心值行的显式 sigma 商与固定四阶扭点",
+      "summary": "完整求出 dyadic 与 triadic Schwartz 向量和 Weyl 相位，将原参考行降为同一 E:y²=x³+1 上18度截面 G=δσ(3z)σ(4z)/(6σ(2z)σ(δz))；原目标保留六个真实平移，所需6倍角度等于固定四阶扭点 U 处的协变导数。G 的18个零点全部确定且单重；未把不同角度的简单零点当作原 Mellin 首导数非零。"
+    },
+    {
+      "number": 1399,
+      "source": "notes/2026-12-08-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md",
+      "source_blob": "139d79cfc359c05f28e3552b494b180f01d74331",
+      "result": "results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md",
+      "title": "原两条普通 theta 测度及对面 CM 射线的有界高度单元",
+      "summary": "MST 整 sigma 给出原两行的真正有界测度；原 Katz 商全深度等于两条 Mellin 变换之比的平方乘单位，原切线非零精确等价目标对数矩非零。用两个互素乘法指数固定实际扭点值，再由有限 Fourier 与 Galois 作用证明归一单元落入相反 CM 射线类域、满足迹关系，并有跨素数及深度统一高度界；此界尚未推出原对数矩非零。"
     }
   ]
 }
