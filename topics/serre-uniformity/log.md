@@ -131,3 +131,6 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 实际 Eisenstein 原层 P=∏p^h，原J直接给三阶惯性位集T及ζ₃可见子集W，t=|T|、w=|W|≥1。固定CM整作用使主单位右端跨系数同一，故实际 β=ν⁴ 的不同全局角色数≤C=2^{t−w}(2^w−(−1)^w)/3；T=W有一或二位即一条有理 cubic twist 配全部原层，无任何除法域类数假设。T={3}时由真实Q₃(E[2])线唯一选 B_a:y²=x³+16·3^{2a} (a=−1,0,1)，有理立方J固定a=0。令D=min(3,C)、L=max(max p^h,P^{1/D})，共同θ=ν⁶非平则有效V₄(J)≫εL^{2√e−ε}；另一实际s≡1(mod4)异域k′整层S给 |disc k′|≫εmin(L,S)^{4√e−ε}。用同一真实度一好化Frob和最多D个非零整数，不排除三阶接触测试素，零迹读线性满层。T={3}且θ平凡先证明同一全局二扭在6外半稳，再用已付pole-gcd定理得非整J、所有原域同M及完整极深；整立方J故只能θ非平、p11(mod12)，整P支撑指数2√e。未给无界V₄上界。
 核验：root/height全文、kummer §§3–4独审；固定CM作用下共同ζ₃右端、全t/w角色计数证明及有限精确复算；三条Q₃ Kummer线、own coefficients、same Frobenius、线性零迹、先证6外半稳后引全pole-gcd逐项核对。
 实际pull回执：run47995037155/job147622680705 actual git pull --rebase：公2026-12-08T16:33:25Z已读9be45a5d7dbdfee757d170169ceb417fd0f83067，私2026-12-08T16:39:08Z已读7439037165048c8931e052f66bfc0526ba31f512；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+本轮actual pull已完成；root按实际公/私head核三README，无规则差异，原任务继续，任意类数原接触与全极普通理想类待核。
+实际pull回执：run47995037155/job147652471532 actual git pull --rebase：公2026-12-08T17:13:56Z已读d78f3a41586a0bab52abe23f5a552e570c4c9f54，私2026-12-08T17:14:01Z已读43707151e6a51092f7573ee2ba1cbeda5255428a；根/题/私根三README原blob无变，root已核实际回执与空差异。
