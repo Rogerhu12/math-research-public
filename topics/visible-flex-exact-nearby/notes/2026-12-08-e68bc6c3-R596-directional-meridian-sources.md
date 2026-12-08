@@ -47,3 +47,28 @@ For each low mode, Cauchy pairs the two tested gradient and value coefficients w
  + |\xi_*|(5.964888\,10^{-9}+1.17\,10^{-11}).
 \]
 Add the two actual signed represented-field actions with their radii and their scalar-coordinate costs, and add the frozen exterior amplitude bounded by \(4.362\,10^{-14}\) times its computed adjoint. The two formerly broad near-null tests #1 and #3 incur less than \(6.532\,10^{-15}\) and \(1.621\,10^{-14}\) from the unknown meridional displacement. The statement concerns these literal tests at the Cauchy root. Determining their singular spaces there requires a separate inverse estimate.
+
+
+### Direct physical forcing on the eight selected meridians
+
+Run 47994331285 computes the missing signed moments \(47\le j\le354\) of the R497 body forcing on 11906 closed material cells. The 16 [projection shards](2026-12-08-e68bc6c3-R596-high-material-forcing.mjs) use the original Hermite controls and physical clock. Job 147237563146 applies [the signed weak pairing](r508_physical_material_integral/r596_reference_force_on_waves.py) to the stored eight meridians, splitting at their radial element interfaces. Eight positive Gauss nodes exactly integrate the degree-eight model against the degree-six test. The model remainder on each common cell is multiplied by the \(L^2\) norm of its actual radial mode, including the physical cosine mass. The following charges divide by \(n_i=\|P_{47..354}q_i\|_{H^1}\). The center in the second column is the signed, unnormalized pairing with \(-w^2F_bJ_b\), rounded for display. The adjacent upper bound includes its full radius.
+
+| Test | Signed center | Reference forcing divided by \(n_i\) | Complete R596 source divided by \(n_i\) |
+|---:|---:|---:|---:|
+| 0 | \(-7.682\,10^{-22}\) | \(8.067\,10^{-17}\) | \(7.761\,10^{-13}\) |
+| 1 | \(-6.927\,10^{-19}\) | \(1.684\,10^{-16}\) | \(1.046\,10^{-14}\) |
+| 2 | \(-1.507\,10^{-20}\) | \(8.064\,10^{-17}\) | \(7.775\,10^{-13}\) |
+| 3 | \(-3.968\,10^{-18}\) | \(1.845\,10^{-16}\) | \(2.034\,10^{-14}\) |
+| 4 | \(6.227\,10^{-19}\) | \(1.430\,10^{-16}\) | \(7.232\,10^{-15}\) |
+| 5 | \(9.830\,10^{-18}\) | \(1.838\,10^{-16}\) | \(1.243\,10^{-13}\) |
+| 6 | \(-2.422\,10^{-18}\) | \(1.742\,10^{-16}\) | \(1.501\,10^{-14}\) |
+| 7 | \(-5.502\,10^{-18}\) | \(2.090\,10^{-16}\) | \(2.941\,10^{-14}\) |
+
+Here are the changes to the preceding budget. For \(q=P_{47..354}q_i\), use its actual \(L^2\) mass and the two actual \(H^{1/2}\) traces from the same pairing. Each of the R590 high polar charges is linear in its corresponding test trace. Its universal endpoint factor \(1.000008\) can therefore be multiplied by \(\min(1,\max_{\pm}\|q|_{\pm}\|_{H^{1/2}}/(1.000008n_i))\); for the charge originally in \(L^2\), use the high Poincaré factor \(1/\sqrt{\omega_{47}}\) at that cut, where \(\omega_{47}=\sqrt{1+141^2}\). The largest trace factor is below \(1.52\,10^{-21}\).
+
+For the path from the R497 signed bank to the R596 weak equation, use the R589/R590 signed field comparison in all 576 input rows. The gradient coefficients satisfy the two diagonal absolute-row bounds and the value coefficient \(2w^2KJ\) is tested in \(L^2\). The largest combined geometric field price is \(9.665\,10^{-6}\); the scaled metric price is \(1.713\,10^{-6}\). These bounds act on continuous material gradients without an output frequency factor. The matched endpoint cells add at most \(.156(1.5\,10^{-7})\) to the angular gradient coefficient. Allowing \(2\,10^{-8}\) for the reference angular type term gives \(9.72\,10^{-6}\) for the field and \(1.72\,10^{-6}\) for the scaled metric. The raw value terms omitted from these geometric coefficients are controlled throughout the same interpolation by \(|F|<.00088,\ W>.629,\ w<1.725,\ |v|<2.214\). The scalar value term \(3w^2F W^{-5/2}\) then costs \(<.02504\); the metric value term \(g_Nw^2FJ(1-6v/W)\) costs \(<.4962\) in \(L^2\), using the known metric profile. With \(H_z=2.222100\,10^{-11}\), \(H_\eta=1.350335\,10^{-12}\) from the signed field and unknown radius, the interpolation contributes at most
+\[
+9.72\,10^{-6}H_z+1.72\,10^{-6}(16H_\eta)
++(.02504H_z+.4962H_\eta)\min(1/\omega_{47},\|q\|_2/n_i).
+\]
+This replaces the previous \(.0021 E_*\) term. All literal low-field, metric, frozen exterior, compact-shell, and final matching charges stay in the sum. The source retains its exact zero component on \(0..46\). A derivative or inverse at these eight test directions requires its own certification.
