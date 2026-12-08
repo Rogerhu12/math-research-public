@@ -134,6 +134,51 @@ def complete_focal_rows(w,directions,geo_index,nvar,check=False):
     return rows,rhs,errors
 
 
+def signed_curvature_integral(w,eta=.008,loads=False):
+    # This intrinsic objective uses all regular material-grid stations. The first
+    # two extra points are the two registered markers and carry no area weight.
+    t=w[:,1:3];n=np.cross(t[:,0],t[:,1]);A=np.linalg.norm(n,axis=1)
+    n/=A[:,None];G=t@t.swapaxes(-1,-2)
+    e,b,g=np.einsum('pd,pad->ap',n,w[:,3:])
+    v=(b*b-e*g)/A;smooth=np.hypot(v,eta*A)
+    val=(v+smooth)/2
+    stats=dict(smooth=float(val[2:].mean()),raw=float(np.maximum(v[2:],0.).mean()),area=float(A[2:].mean()))
+    if not loads:return stats
+    f=(1+v/smooth)/2
+    k=f[:,None]*np.column_stack((-g,2*b,-e))/A[:,None]
+    dn=np.einsum('pa,pad->pd',k,w[:,3:])
+    Gt=np.linalg.solve(G,t);gamma=np.einsum('pad,pd->pa',Gt,dn)
+    out=np.zeros_like(w)
+    out[:,3:]=k[:,:,None]*n[:,None,:]
+    out[:,1:3]=-gamma[:,:,None]*n[:,None,:]+(-f*v+.5*(eta*A)**2/smooth)[:,None,None]*Gt
+    out[:2]=0.;out/=len(w)-2
+    return stats,out
+
+
+def global_curvature_directions(m):
+    from scipy.sparse.linalg import lsmr
+    gradients=[];values=[];fd=[]
+    for j,w in enumerate(m.X):
+        stats,jet=signed_curvature_integral(w,loads=True);values.append(stats)
+        if j in (0,24,48):
+            rng=np.random.default_rng(471+j)
+            v=rng.standard_normal(w.shape)*.04;h=2.e-5
+            plus=signed_curvature_integral(w+h*v);minus=signed_curvature_integral(w-h*v)
+            num=(plus['smooth']-minus['smooth'])/(2*h);lin=(jet*v).sum()
+            err=float(abs(num-lin)/(1+abs(lin)))
+            if err>5.e-5:raise ArithmeticError(('true smooth curvature mass load',j,err))
+            fd.append(err)
+        spatial=sum(m.B[i].T@jet[:,i] for i in range(1,6)).ravel()
+        gradients.append(np.kron(m.W[j],spatial))
+    G=np.array(gradients);v=np.array([x['smooth'] for x in values]);C=G-G.mean(axis=0)
+    solve=lsmr(sparse.csr_matrix(C),-(v-v.mean()),damp=.12,atol=1.e-9,btol=1.e-9,maxiter=65)
+    out=np.zeros(m.nvars);out[:m.nd]=solve[0]
+    scores=dict(smooth_span=float(v.max()-v.min()),true_unregularized_span=float(np.ptp([x['raw'] for x in values])),
+                first_and_last=[values[0],values[-1]],central_difference_errors=fd,
+                all_49_predicted_residual=float(solve[3]),iterations=int(solve[2]),eta=.008)
+    return out,scores
+
+
 def tangency_rows(m):
     """Linear forms on all world controls at actual near-active curvature and ball contacts."""
     rows=[]
@@ -194,6 +239,9 @@ def price(m,x,s):
     out['actual_target_curvature_range']=[float(cur.min()),float(cur.max())]
     out['actual_target_area_mesh']=float(area[2:].mean())
     out['maximum_world_position_displacement']=float(np.linalg.norm(world[:,:,0]-m.X[:,:,0],axis=-1).max())
+    masses=[signed_curvature_integral(ww) for ww in world]
+    out['physical_smooth_mass_span']=float(np.ptp([v['smooth'] for v in masses]))
+    out['physical_raw_negative_mass_span']=float(np.ptp([v['raw'] for v in masses]))
     return out,world
 
 
@@ -268,6 +316,8 @@ def main():
         checkpoint.write_text(json.dumps(dict(start_rows=len(t)*len(z),finite_difference=fd,normal_equations=ls),indent=2))
         print('MATERIAL LSMR',power,rec,flush=True)
     np.savez_compressed('complete-log-normal-equation-proposals.npz',controls=np.stack(dirs),phase=t,material=z)
+    intrinsic,curvature_response=global_curvature_directions(m)
+    dirs.append(intrinsic);names.append('physical all-time smoothed negative-curvature integral response')
     extra,labels=normal_modes(m);dirs.extend(extra);names.extend(labels)
     kept=[];tags=[]
     for d,name in zip(dirs,names):
@@ -315,7 +365,7 @@ def main():
         if best is None or score<bestscore:
             best=rec;bestscore=score;co,hh=m.parts(s*v)
             payload=dict(accepted_world_six=Y,physical_material_coefficients=co,shared_metric_coefficients=hh)
-    out=dict(baseline=p0,weighted_markers=markers,accepted=best,trials=trials,fd=fd,cone=stats,normal_equations=ls,contact_projection=projection,shape=m.shape,
+    out=dict(baseline=p0,weighted_markers=markers,accepted=best,trials=trials,fd=fd,cone=stats,normal_equations=ls,contact_projection=projection,curvature_response=curvature_response,shape=m.shape,
              focal_fd_max=max(focal_checks),focal_fd_checks=len(focal_checks),
              common_metric_shape=m.hshape,directions=names,active_controls=int(m.nvars),world_controls=int(m.nd))
     np.savez_compressed('true-c4-material-coordinate-world-motion-and-common-tensor-controls.npz',
