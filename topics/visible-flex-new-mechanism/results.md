@@ -264,3 +264,5 @@
 - [Physical connection derivative and independently measured four-step torus focal violation](results/R940-the-registered-torus-connection-derivative-is-accurate-and-its-independent-focal-probe-detects-a-thickness-violation.md).
 
 - [Directed four-step torus focal violation, true marked area transport, and five separate physical area/Gram steps](results/R940-a-directed-single-focal-ray-retires-the-four-step-torus-geometry-and-five-world-steps-pay-part-of-a-separate-fixed-target-area-debt.md).
+
+- [刚移整帽加柱及固定真腰的全物面积单调消元](results/R940-a-registered-flat-waist-insertion-and-a-collar-fixed-vertical-stretch-control-the-full-physical-area-of-the-closed-sphere.md)。弧长P的插柱精确增Pℓ，原焦不变；另一全域高度映射保两极刚动，给唯一真实目标面积根及双边界，仍须价同一D/管和全部密度。
