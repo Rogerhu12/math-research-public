@@ -6,7 +6,7 @@ One connected closed material C² surface, one strong spatial-C² continuous fam
 
 ## Rules and exact recovery
 
-Latest actual partial clone/pull--rebase: **2026-12-08T10:55:39Z**, head9f84103d48972e4b1c43eca5961da04aa8128d99, run47988120975/job147402456381, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
+Latest actual partial clone/pull--rebase: **2026-12-08T11:04:35Z**, headd2154c078ddf3efd0a92fc2ab3de9a6b7c2701ab, run47988120975/job147407499506, return0 and immediate three-rule diff0. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE commit4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
 Actual pull at least hourly and before publication clusters; immediately read changed rules even after a failed pull. API reads are not pulls. NFF or unknown ref-write→actual rebase/read/check ancestry/replay, never force. Prior ref recoveries are preserved in the predecessor. Host still fails10:55; REST403 recovered10:27. Oldpublic-2330 is incomplete. The10:12 reset did not finish running budgets: SP's original7ray/10guard now runs at48039912780 from11f6a360; OSC's restored M68/12 naturally returned all12, Neumann.224852/CD13.407 failure. GLO's interrupted21-control/denominator run still lacks a terminal return.
 
@@ -20,7 +20,7 @@ R1410–1414 remain as registered; R1414 excludes only its old frozen terminal-t
 
 R1419 excludes all classical strictly positive receiving traces within.04 in both n,m of the entire R1245 finite negative shoulder, through its real stopping event. Its384closed-cell exact integer kernel is circle_front/r1245_exit_order.js; no receiver half-turn is assumed. Further signed shoulders or changed whole donor data remain open; no general C²-layer impossibility follows. R1182§1/R723 already prove the support/Q normal-tube sufficient criteria and must not be re-registered as new sampled substitutes.
 
-R1421 now supplies a literal exact nonconstant-positive-g cap family a(t)=4^(1−2t), y≤43/200, with C<9.5014 and alignment-proof material gapΔ=.21119046875. Any true closed common-g extension satisfying reach≥D/10 would meet the20% material condition, and some image would differ by the finite pole-isometry-orbit argument. Actual all-time closed extension/reach remain owed. W=0 is singular and cannot be doubled into a seam.
+R1421 now supplies a literal exact nonconstant-positive-g cap family a(t)=4^(1−2t), y≤43/200, with C<9.5014 and alignment-proof material gapΔ=.21119046875. Any true closed common-g extension satisfying reach≥D/10 would meet the20% material condition, and some image would differ by the finite pole-isometry-orbit argument. Actual all-time closed extension/reach remain owed. W=0 is singular and cannot be doubled into a seam. R1422 gives one uniform qualitative C∞ signed collar for the whole a∈[1/4,4] family, with C+O(ε); its12 numerical ε=.002 words do not certify that width or global closure.
 
 ## D2: whole physical closures on separate fixed metrics
 
