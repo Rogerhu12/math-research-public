@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-the-original-rotation-on-the-two-point-and-three-line-fields**（已证明）：[完整证明](results/R2119-the-original-rotation-on-the-two-point-and-three-line-fields.md)。真实Cartan域k的p-ray Sylow校正γ₃/γ₂（相应ℓ∤h_k）由原p表示定义；去唯一dyadic三次角色/χ−3后，分别在原一二挠点域kC₂的反号普通相对类群、原一三分线域kC₃的普通类群给指定角色，含2/3/p自身惯性。七个h=1,w=2域，在p≡2(3)的对应3类群条件及p≡3(4)的noncube/2类群条件下，固定真小迹的非零整数因分排全非平角，仅留(−163,127,χ−3)且该行必v₃(J−1728)=3。成功行立得同一CM完整E[m]≈A[m] iff m|N，不预设二标；一般变k另给正接触的普通3/2 genus低界，但不把classrank下界当原p上界。任大类群、matched cubic在2未歧及明确127余行保留。
+
 **R2119-a-local-criterion-for-exact-unmarked-cm-torsion-and-complementary-original-primes**（已证明）：[完整证明](results/R2119-a-local-criterion-for-exact-unmarked-cm-torsion-and-complementary-original-primes.md)。七个h=1、w=2真实Cartan域的任意原p>37：存在同域有理CM二扭与E[p]全线性同构，当且仅当U=1、奇四次接触支撑V|disc k，且原三分线多项式在每个k_v(v|2)的未歧12次扩张全裂、原二挠多项式在每个v|3的未歧6次扩张全裂。该残余条件等价同一A的完整E[m]≈A[m] iff m|原pole阶gcd N，含原p真实good及全部小素层。若p≡5(12)且另有任何真s≡1(3)，无需s域预设，自动得此全层结论且全部真商域相同；另任真s≡1(4)给实际ν⁶=χ_{K_s}|G_k，p≡7(12)时比较iff K_s=k，异域迫真实D8及(u,−v)分裂。有限局部判据失败不等于原p被排，仍无绝对N界。
 
 **R2119-supersingular-companions-and-a-census-of-original-levels-with-a-small-pole**（已证明）：[完整证明](results/R2119-supersingular-companions-and-a-census-of-original-levels-with-a-small-pole.md)。五域原偶层及同一 Bξ 的残余根基 D 下，真实共同 F 在小原极点 r 处超奇异：Kaneko 的 Δ≤4√(r/3) 给非零整积 W_F(Y)，log W≪Y^{3/4}(1+h(jF)+log Y)，得到逐个 M|r+1 的可算清单。D≤log(3M)^κ 时，有某原极点≤M^θ 的不同整数 M≤X 至多 O(X^{3θ/4+ε})，1≤θ<2；真素数幂的端点为 X/log^{3/2−3κ−ε}X。单原 p 的条件放宽到 D_p≤log(3p)^α、α<1，极点≤p^{4/3}/log⁴(3p) 时为 O(X/log^{3−2α−ε}X)，占全素数密度零；混合 M 只须一个足够大的真因子满足该条件。所有常数有效，枚举所有导子整除指定整数的有理同源类并保留同一 F；不对任一原曲线分母素因子作密度假设，任大 D 或大极点仍未排。

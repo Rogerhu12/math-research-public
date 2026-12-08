@@ -49,3 +49,13 @@ open/GAPS的全部原余支逐字保留，已付条目压缩为最新十二条�
 
 
 本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：rotation
+
+**R2119-the-original-rotation-on-the-two-point-and-three-line-fields**（已证明）：[完整证明](results/R2119-the-original-rotation-on-the-two-point-and-three-line-fields.md)。真实Cartan域k的p-ray Sylow校正γ₃/γ₂（相应ℓ∤h_k）由原p表示定义；去唯一dyadic三次角色/χ−3后，分别在原一二挠点域kC₂的反号普通相对类群、原一三分线域kC₃的普通类群给指定角色，含2/3/p自身惯性。七个h=1,w=2域，在p≡2(3)的对应3类群条件及p≡3(4)的noncube/2类群条件下，固定真小迹的非零整数因分排全非平角，仅留(−163,127,χ−3)且该行必v₃(J−1728)=3。成功行立得同一CM完整E[m]≈A[m] iff m|N，不预设二标；一般变k另给正接触的普通3/2 genus低界，但不把classrank下界当原p上界。任大类群、matched cubic在2未歧及明确127余行保留。
+
+核验：root、height、kummer全文27025，根V8精确因分完整迹表/二追加probe；R294 own-p及containment已读，127行额外3处Newton证明精确留v₃(J−1728)=3，区别真实角与通用genus。
+
+
+本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
