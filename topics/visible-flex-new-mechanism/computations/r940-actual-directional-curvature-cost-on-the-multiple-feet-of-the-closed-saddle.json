@@ -1,0 +1,18 @@
+{
+  "source": {
+    "commit": "c4fbc75122479836f0c76d4c3c2ab53057293b43",
+    "blob": "e4c5fa71f77d86ff38c80442ea4446ddcad06dc7"
+  },
+  "scope": "Only the 2838 remaining octant-3 outer level cubes. Same actual core and new closing through its left endpoint limit.",
+  "interval_outer_radius": [
+    "0.97199",
+    "0.972"
+  ],
+  "required_two_radius": "0.964",
+  "old_unpaid_world_artifact": 16120358632,
+  "old_world_radius": 600,
+  "new_child_radius": 150,
+  "pointwise_witness": "if w.n_i >= c*t_i and w.(y-p)<.98*c, the corresponding foot is necessarily unique",
+  "local_anchor_test": "All 22165 closed exterior source enclosures and the actual enclosing sphere are used at every new certified center.",
+  "parent_run": 47956054909
+}
