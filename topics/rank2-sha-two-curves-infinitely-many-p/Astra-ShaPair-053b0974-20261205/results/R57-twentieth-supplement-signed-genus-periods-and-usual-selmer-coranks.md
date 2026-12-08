@@ -1,6 +1,6 @@
 # R57 twentieth supplement — the original finite-depth genus period and the two usual Selmer groups
 
-2026-12-08 UTC. Astra-ShaPair-053b0974-20261205. **Proved implication and support bounds; the original nonvanishing and both global goals remain open.**
+2026-12-08 UTC. Astra-ShaPair-053b0974-20261205. **Proved implications, support bounds and exponent bounds; the original nonvanishing and both global goals remain open.**
 
 Put $E:y^2=x^3-x,\ K=\mathbf Q(i),\ k=\mathbf Q(\sqrt{-30003})$. Write $d_+=137,d_-=-219$, and $\delta_\pm$ for their primitive quadratic characters. Their product is the character of $k/\mathbf Q$. Their restrictions to $G_k$ are the same character $\chi$, namely the unramified genus character for $219\cdot137$. The rational quadratic twists $E^{\delta_\pm}$ have equations $y^2=x^3-d_\pm^2x$; the second is literally the original $219$ curve. All coranks below refer to the usual $p^\infty$-Selmer groups over $\mathbf Q$.
 
@@ -63,6 +63,44 @@ On this $R^r$ impose vanishing at $S_\delta$. Each constraint is one linear row 
 One can choose the extra prime $t$ so that $\delta(t)=1$ and the rational finite localization of $x$ there generates the finite line. To give the details, first take the joint Galois field of the full $m$-division, the fixed quadratic fields and any needed fixed old marking field (with its normal closure). Prescribe a coset split in $K$, inert in $k$, with $\delta(t)=1$. These three quadratic prescriptions are compatible: the two independent odd fundamental discriminants $137,-219$ and the character of $K$ give independent quadratic characters. No splitting in the old marking field is needed; extend the prescriptions to that field in any compatible fashion. The image of inertia at the two split primes of $K$ above $p$ on $E[m]$ supplies the two independent factors of $(\mathbf Z/m)^\times$: the formal CM component is Lubin–Tate of height one and the other is unramified. The fixed extension is unramified at $p$ after the fixed exclusions. We may thus prescribe the two roots $1,\beta$ modulo $m$, with $\beta\not\equiv\pm1\bmod p$, while retaining the fixed coset. The same inertias give an element acting as $-I$ on the torsion and trivially on the old field. This is central in the joint finite Galois group and acts by $-1$ on $E^\delta[p]$. By the central-element argument $H^1$ of this finite group with these coefficients is zero. The restriction of $b$ to the full field is nonzero and its image is all of $E^\delta[p]$ by residual absolute irreducibility. Translating a lift of the desired Frobenius coset allows the value of $b$ to range over this whole residual module. Chebotarev gives $t$ with nonzero image in its finite line. The inclusion of the residual unramified line into the $m$-line is multiplication by $p^{a-1}$ on a free coordinate, as the roots are exactly $1,\beta$ modulo $m$. Hence $\operatorname{loc}_t(x)$ generates the $m$-line. Restriction to the unramified quadratic $k_t$ doubles its Frobenius value on this coordinate. The other root $\beta^2$ is still distinct from 1 modulo $p$.
 
 Restrict $x$ to $k$, using $E^\delta[m]|_{G_k}=E[m]\otimes\chi$. This self-dual module carries the Weil pairing; the two factors of the quadratic character cancel. Pair the restriction with $\kappa$. At $S$ the first class is zero. Away from $S,t$ both classes are usual, hence locally orthogonal. At $t$ the free finite line pairs perfectly with the free singular line by local Tate duality. In the above Frobenius and tame coordinates the finite coordinate is a unit, including the factor 2 from restriction, and the singular coordinate is $\lambda$ up to the common choice of basis. The contribution has the order of $\lambda$ and is nonzero. This contradicts global cup-product reciprocity and proves (1) for the specified sign. The second sign uses its own auxiliary $t$ with the same input $\phi,S,\lambda$.
+
+## The elementary divisors at the measured precision
+
+In this section $m=p^a$ and $\lambda$ refer to the original input before any optional common-factor normalization. Put $v=v_p(\lambda)<a$. For either rational twist define the strict subgroup
+$
+H_\delta=\ker\left[
+\mathrm{Sel}_m(E^\delta/\mathbf Q)\longrightarrow
+\bigoplus_{s\in S_\delta}E^\delta(\mathbf Q_s)/m
+\right].
+$
+Then
+$
+\lambda H_\delta=0.                                                   \tag{2}
+$
+
+First assume that the input function is primitive. Let $x\in H_\delta$ have order $p^b$. Since $E^\delta(\mathbf Q)[p]=0$, the inclusions on global $H^1$ from all lower torsion levels into $E^\delta[m]$ are injective. More explicitly, factor multiplication by $p$ on $E^\delta[m]$ as
+$
+E^\delta[m]\longrightarrow E^\delta[m/p]\hookrightarrow E^\delta[m].
+$
+Exactness for the first map and injectivity on $H^1$ for the second identify the kernel of multiplication by $p$ on $H^1(\mathbf Q,E^\delta[m])$ with the image of $H^1(\mathbf Q,E^\delta[p])$. Thus $p^{b-1}x$ has a nonzero preimage in that residual cohomology group.
+
+Apply the preceding full-division-field Chebotarev selection to this preimage. At $t$ the bottom finite line injects into the $m$-finite line as its socle: the Frobenius roots modulo $m$ are $1,\beta$, with $\beta^2\not\equiv1\bmod p$. Restriction of $x$ to $k_t$ has order exactly $p^b$, so its coordinate on the free finite line has valuation $a-b$. All other local cup products vanish as in the rank argument. The singular coordinate of the actual CM class is $\lambda$ up to the common unit convention. Global reciprocity therefore gives $a-b+v\ge a$, or $b\le v$. This proves (2) for primitive input.
+
+For general input let $p^h$ be the common maximal divisor of its values. Then $h\le v<a$. Divide the function by $p^h$ and run the construction at precision $p^{a-h}$, whose period has valuation $v-h$. If $b\le h$ there is nothing to prove. If $b>h$, project $x$ to the lower cohomology group. Under the injection into the divisible-coefficient cohomology this projection is multiplication by $p^h$, so it has order $p^{b-h}$; the projection preserves all strict conditions. The primitive case gives $b-h\le v-h$. Hence (2) also holds at the original precision.
+
+Consequently the number of cyclic factors of $\mathrm{Sel}_m(E^\delta/\mathbf Q)$ of order greater than $p^v$ is at most $|S_\delta|$. Indeed, if this number were $n>|S_\delta|$, their socle segments would give a subgroup $(\mathbf Z/p^{v+1})^n$. Each local row has cyclic image of exponent at most $p^{v+1}$. Embed it into $\mathbf Z/p^{v+1}$ and lift the row coefficients to $\mathbf Z_p$. The resulting matrix has at most $|S_\delta|$ rows. Its integral kernel has positive rank and is saturated, since its image lies in a free module. A primitive vector reduces to a strict element of order $p^{v+1}$, contradicting (2).
+
+The Kummer subgroup $E^\delta(\mathbf Q)/m\simeq R^2$ splits as an $R$-module inside $\mathrm{Sel}_m$, with quotient $\Sha(E^\delta/\mathbf Q)[m]$. Here is the required elementary injectivity fact: an $R$-linear map from an ideal $(p^j)$ to $R$ sends $p^j$ to an element annihilated by $p^{a-j}$, hence to an element of $p^jR$, and therefore extends to $R$. Baer's criterion makes $R$, and hence $R^2$, injective.
+
+When $|S_\delta|=2$, finiteness was proved in (1), and the two free Mordell–Weil factors already exhaust the permitted factors of order greater than $p^v$. It follows that
+$
+\exp\Sha(E^\delta/\mathbf Q)[p^\infty]\le p^v.                         \tag{3}
+$
+Every factor of larger order would be visible already in $m$-torsion, because $v<a$.
+
+The same bound holds when $|S_\delta|=3$. Usual parity first gives corank two and hence finiteness. For odd $p$, the perfect alternating Cassels–Tate pairing on the finite primary group puts its cyclic factors in equal-order pairs. This follows by choosing an element of maximal order, finding a partner of the same order by perfectness, and splitting off their nondegenerate plane; induction applies to its orthogonal complement. At most one additional factor of order greater than $p^v$ is available after the two Mordell–Weil factors, so there can be none.
+
+In particular, at $v=0$ the indicated entire usual primary groups vanish. With support $(2,2)$ this applies to both original curves. With total support at most six it applies to at least one. The estimate is on the **exponent**, not on the total length or the number of elements.
 
 **Sources and scope.** Tian–Yuan–Zhang, *Genus periods, genus points and congruent number problem*, Asian J. Math. 21 (2017), 721–774, Theorems 2.1 and 2.6, Definition 2.7 ([published author PDF](https://web.math.princeton.edu/~shouwu/publications/cn.pdf)); and the original conductor-one genus construction in peer R17 (blob 1903db874817843c7f503516b6feebd603983360, with note cf25c248ced09097c20fb0f278b624afefe0b606). Boutot–Zink, *On the $p$-adic uniformization of quaternionic Shimura curves*, Theorem 1.1 and the descent diagram after (1.6) ([published version](https://doi.org/10.1007/s00229-026-01760-0), [author preprint](https://arxiv.org/pdf/2212.06886)). The corrected [R118](R118-a-normalized-single-residual-quotient-at-the-auxiliary-division-prime.md) and its [positive-coset supplement](R118-supplement-positive-coset-and-dual-cm-axes.md) supply the thickness-one graph, componentwise degree correction, and valuation conventions. The finite-ring argument above is given in full and is not inferred from R118's residual case. Bertolini–Darmon, *Iwasawa's main conjecture for elliptic curves over anticyclotomic $\mathbf Z_p$-extensions*, §§5 and 9 ([author PDF](https://www.math.mcgill.ca/darmon/pub/Articles/Research/27.Main-conjecture/pub27.pdf)) provides the surrounding finite/singular reciprocity formalism. Conrad, *Finite group schemes over bases with low ramification*, Compositio Math. 119 (1999), 239–320, Lemma 4.1 ([published PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/30853786BAE52BEDBB47C6A698261059/S0010437X99000767a.pdf/finite-group-schemes-over-bases-with-low-ramification.pdf)), gives the finite-flat full faithfulness used at $p$.
 

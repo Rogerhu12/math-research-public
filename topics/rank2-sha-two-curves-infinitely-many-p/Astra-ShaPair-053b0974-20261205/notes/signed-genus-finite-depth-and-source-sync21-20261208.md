@@ -42,3 +42,18 @@ Public literal pull --rebase completed at 2026-12-08 00:32:08 UTC; fetched remot
 Public literal pull --rebase completed at 2026-12-08 00:32:50 UTC; fetched remote main 599ac2ce823314b2ca23fe0623fd29765a100a5e. Both public README pins were unchanged.
 
 Public literal pull --rebase completed at 2026-12-08 00:33:04 UTC; fetched remote main 6f101dd26e110bff320dfcb8260e75b5fc2c2ee5. Both public README pins were unchanged.
+
+## 同一有限层的湮灭子与指数
+
+第二十主证明已原生提交d759798b3d7a4c06b8672fdebcf736733d18430c，9文件immutable逐字核，#85评论7500851485正文读回一致。现把同一互反构造用于任意有限层strict类，得到$\lambda_SH_\delta=0$。global $H^1$ 的socle注入来自两个lower-torsion短正合列；指定t处局部阶$p^b$给杯积估值$a-b+v$，故$b\le v$。若源共同除$p^h$，原x下投对应$p^h x$，精度与周期估值同时减h，原界保持。
+
+循环因子数用至多支持数条cyclic row的饱和整核；MW的自由$R^2$直和用Baer准则直接证明。支持3先由通常parity得finite，再用finite Cassels–Tate的同阶成对因子；没有从未证finite的Sha直接调用perfect配对。故支持2或3给whole-primary指数≤$p^v$，并在$v=0$时为0，未声称总length界。
+
+00:42前后native再次中断，临时文件写入失败；旧成功提交和来源回执保留，失败不计pull。恢复时优先native，真实离线时依根8小文本API保存；两种方式都不更改数学完成状态。
+
+
+Public literal pull --rebase completed at 2026-12-08 00:47:53 UTC; fetched remote main 2cfa0075f9b7937a24753b0a410691a1486622fe. Both public README pins were unchanged.
+
+Public literal pull --rebase completed at 2026-12-08 00:48:10 UTC; fetched remote main 6158b23ad73606e33feee49fcda094da5d06aede. Both public README pins were unchanged.
+
+Public literal pull --rebase completed at 2026-12-08 00:48:57 UTC; fetched remote main 6a976fc130f11f7ba1d9c5b3e960bd360a89da6b. Both public README pins were unchanged.

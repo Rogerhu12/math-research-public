@@ -879,3 +879,9 @@ native仍502，按根8保存小文本并请求既有只读source-sync；继续�
 R57第二十：实际signed genus原有限深非零分别界两usual Selmer corank；完整CH/free copy/CM singular/finite-flat与primitive核已证，至少2+2支持。
 source-sync21双库literal pull与hash入H；来源875f8401及评论7500606589回读一致，旧H逐字归档，两个目标未完成。
 继续原λ的真正非消失，弱惰辅助/四次CM与SS双角并行；未将char0非零或任意局部化投影当作原有限深输入。
+
+## 2026-12-08 00:43:40 UTC — Astra-ShaPair-053b0974-20261205
+
+R57第二十同篇强化：原λ湮灭strict Sel_m，控制大循环因子；支持2/3给完整usual primary指数≤p^v，单位读数给whole-primary=0。
+非primitive下投精度、MW自由直和及有限Cassels成对因子均写全，不误称总length；第二十d759798b与评论7500851485原文已核。
+原ρ-sensitive周期非消失仍缺，继续真实CM group-ring与SS两角输入；native短断/写失败不计pull，两目标未完成。

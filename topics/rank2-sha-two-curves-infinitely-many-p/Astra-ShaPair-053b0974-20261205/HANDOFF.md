@@ -35,6 +35,8 @@ R57第十九：[SS双循环商原读数](results/R57-nineteenth-supplement-origi
 
 R57第二十：[实际signed genus周期与usual corank](results/R57-twentieth-supplement-signed-genus-periods-and-usual-selmer-coranks.md)。普通p、严格正提升支持S上，实际完整旧标$\phi\bmod p^a$的原$\chi_0$属周期$\lambda_S\ne0$蕴含$r_{137}\le|S_+|,\ r_{219}\le|S_-|$。全深CH矩阵代数、primitive图梯度/自由拷贝、polar商、conductor-one真CM类、finite-flat p条件及primitive usual Selmer核均有完整证明。两有理秩各2，故非零至少2+2；2+2使两原whole-primary有限，支持≤6时至少一条有限。未声称任意S/深存在实际$\phi$或$\lambda_S\ne0$；两strict supports上的所有原周期在该同余深必须为零。
 
+同篇指数强化：令$v=v_p\lambda_S<a$，原$\lambda_S$湮灭各sign的strict $\mathrm{Sel}_{p^a}$，大于$p^v$的循环因子数≤支持数。支持数2或3时完整usual primary指数≤$p^v$；3用usual parity后Cassels成对因子，$v=0$即whole-primary为0。非primitive源先除共同$p^h$的精度也已逐项恢复；不称总length界。
+
 ## 尚须解决的原非消失
 
 对每个有限研究素集外，仍需至少一条原 compatible scalar 在某有限深非零。辅助素数供给、局部点活动、char0 新形式存在和全局留数单位均未付清它。
@@ -45,16 +47,16 @@ R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与
 
 ## 实际同步与提交
 
-第十至十九、R195第十一及来源note的#85评论均已发送并原文回读；第十九6bc61a2e/7500361775、来源875f8401/7500606589。来源提交四次并发拒推均立即pull --rebase后再推，最后成功，无force。旧H逐字归档。
+第十至二十、R195第十一及来源note的#85评论均已发送并原文回读；第二十d759798b/7500851485已核；第十九6bc61a2e/7500361775、来源875f8401/7500606589。来源提交四次并发拒推均立即pull --rebase后再推，最后成功，无force。旧H逐字归档。
 
 只读Actions run21（47953057275/job147095893282）实际部分克隆并pull：公53ec6030a3897697712c21d2c0bafe41506a66a5 @00:22:56、私8ac91a041817af0a486b5cfdae7ef6345a021d2e @00:24:57 UTC；三README pins不变，两树clean。decoded log 7379B，SHA256 b0bebde4e831bc975721c999dfb9880ca00d1b4d2ed7c6a85225c6da9e5b9f22。此前native公pull cf206b1e @00:21:48；00:24再次断连/45s恢复超时，失败不计pull。完整来源与回执见[第二十note](notes/signed-genus-finite-depth-and-source-sync21-20261208.md)。
 
 每次实际pull比较README，有变读diff立即遵守，至少每小时实拉两库；API读写不冒计pull。H<10KB、MD<100KB，PAT只瞬时CLI，不force。继续原属周期/双角weighted真正非消失；两个目标完成前持续工作。
 
-- public_read_commit: 6f101dd26e110bff320dfcb8260e75b5fc2c2ee5
+- public_read_commit: 6a976fc130f11f7ba1d9c5b3e960bd360a89da6b
 - private_read_commit: 8ac91a041817af0a486b5cfdae7ef6345a021d2e
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-08 00:33:04 UTC (native literal pull --rebase; fetched remote main)
+- public_pull_observed_utc: 2026-12-08 00:48:57 UTC (native literal pull --rebase; fetched remote main)
 - private_pull_observed_utc: 2026-12-08 00:24:57 UTC (GitHub Actions run21 literal sparse partial clone/pull)
