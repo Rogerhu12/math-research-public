@@ -233,3 +233,9 @@ free50新参数4346 B/75fec5a3…保原frame、初始/17步来源和原optimizer
 ## 493：657实际短轮次的原pure
 
 使用`read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d_job.json`。1662 B/44fec5df…计划保原489物理job6abf682b…、c08862f3…物理计划和487实际恢复5313f3b1…，仅将原1197 B模板的expected_execution/archive填为已观察的489原ZIP。原e3229e5e…入口将真实producer交给0469c139…接收器，按原来源、前缀、当前NPZ及材料工作核对；不新增积分、平衡或验收门。具体运行中断原因待读保存的STOP，不以workflow failure替代数值诊断。下一续算必须使用该档实际恢复对象。
+
+## 494：310原8步场的精确native续算
+
+`H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d_job.json`运行既存7339 B/00f55599…外层；inner3068 B/1d8ffef9…相对原476参数仅continued_archive不同，outer1551 B/f3ea325b…接492实际24448 B/75513a02…、原476 run/job/source。外层settings的原marker、当前x/d、顺序受理历史和源档静态核对通过。实际CLI保持tile-rings4/minutes270/cache0；旧i8缩步和672块先继续，原11c966f9…数值核心未改。
+
+下一原pure的1897 B/89b2929a…模板绑定本批physical request/job、492真实previous_receipt，future execution/archive保持null。其既存9914 B/bee77307…入口分别核真实outer来源与原381 inner标记、原材料/源/面/受理前缀；native交付只按实际记录报告。完整NPZ仍在Actions档，Git只有小结果、来源和生成脚本。未增加局部或整圈精度门。

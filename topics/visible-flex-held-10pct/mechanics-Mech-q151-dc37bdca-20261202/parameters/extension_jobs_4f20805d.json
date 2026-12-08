@@ -1,19 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 493,
+  "batch": 494,
   "jobs": [
     {
-      "name": "read-H080-soft-sync90-657-accepted-field-and-retained-material-after-489",
-      "script": "read_H080_soft_sync90_657_membrane_work_after_loading_the_frozen_parent_4f20805d.py",
+      "name": "H080-fixed-sync-return310-eight-steps-and-672-tiles-exact-native-cycle",
+      "script": "contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H080_soft_sync90_657_after_11_accepted_steps_and_1501_trial_tiles_4f20805d.json",
-        "--plan-sha256",
-        "44fec5df54fd571c82a4666ef66966b1fe9cd90a10c3227ad477e0f78c504dbe",
+        "--request",
+        "{task}/parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d.json",
+        "--request-sha256",
+        "f3ea325b2d25dddd1475f58462cb11b91abb25b53c0439b7212c8bff4ee7a7ff",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

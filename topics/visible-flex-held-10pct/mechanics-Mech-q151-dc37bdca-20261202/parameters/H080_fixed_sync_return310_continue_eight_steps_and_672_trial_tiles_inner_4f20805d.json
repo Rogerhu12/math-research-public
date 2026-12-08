@@ -1,0 +1,61 @@
+{
+  "expected_execution": [
+    47857640807,
+    146762934693,
+    "3e1b3d7051a55397fd696bb2d0c6a55422cbe69c"
+  ],
+  "entry": [
+    "scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+    "ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_fixed_sync_return310_from_the_saved_3599_direction_and_1815_tiles_4f20805d.json",
+    "0a50cf4713989b141e941e158bcdf2e9687a93c5d168d6394eae0f0cd6502957"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_fixed_sync_return310_resume_the_second_3599_direction_after_254_tiles_4f20805d_job.json",
+    "04830b7bbf27e768f700a377da156de8ed3bfe6c62d61c35c055167bd1f055ce"
+  ],
+  "correction_entry": [
+    "scripts/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py",
+    "235b4abcd9e688f15ed918947957f23cf55fce538522da67af5319407e4750cc"
+  ],
+  "common_after": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "earlier_field": [
+    "results/runs/47855400582/extension-1-read-H080-sync-return310-after-one-measured-material-step-and-next-trial/output/current_H080_sync310_material_state_and_search.json",
+    "0f31d1c8836cdc9cf929621382c33eeb7c273d4f9075710a667fed5bec3b2261"
+  ],
+  "frame_report": [
+    "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/output/H080_sync310/return310_common_face_peak_half_radius_comparison.json",
+    "078e631264ccf26f2d0b1df7f3c93b5343e9cd46b7ee3071b9946fd1edf67a7d"
+  ],
+  "frame_receipt": [
+    "results/runs/47698475120/extension-1-publish-original-numerical-documents-of-three-completed-298-readers/output/H080_sync310/actual_3599_field_and_source_members.json",
+    "420357ba851cd6599b38182926a316f9475a15d4319f2bc94e6d97bf64c0ec75"
+  ],
+  "archive": {
+    "run_id": 47857640807,
+    "job_id": 146762934693,
+    "source_commit": "3e1b3d7051a55397fd696bb2d0c6a55422cbe69c",
+    "archive_id": 16098319470,
+    "archive_name": "q151-extension-47857640807-1-H080-fixed-sync-return310-resume-current-3599-trial-after-254-tiles",
+    "archive_bytes": 1132167,
+    "archive_sha256": "c25d91e6e661de5f03177239fdb3aac67bf3c1ef944db08a7c07a545d7c612b8"
+  },
+  "current_receipt": [
+    "results/runs/47914206687/extension-1-read-H080-fixed-sync-return310-after-the-381-saved-material-search/output/current_H080_sync310_material_state_and_search.json",
+    "7659157e31d378fa691a1a6d33a831c7ae1456d7bc94f0ccacc4ec754da6ce8d"
+  ],
+  "continued_archive": {
+    "run_id": 48060405863,
+    "job_id": 147456785642,
+    "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+    "archive_id": 16190804519,
+    "archive_name": "q151-extension-48060405863-1-H080-fixed-sync-return310-from-seven-accepted-steps-and-2041-fine-trial-tiles",
+    "archive_bytes": 3131727,
+    "archive_sha256": "0c27011584d17b1b1e21ce3aca0d083e99b4d90792422e8b37b43b4b3ed257fe"
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "schema": "q151-return310-eight-accepted-steps-original-native-continuation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 494,
+  "actual_readback": {
+    "path": "results/runs/48119873144/extension-1-read-H080-fixed-sync-return310-after-the-476-seven-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "bytes": 24448,
+    "sha256": "75513a02a70c9e9fd8b8e45504ef8af8d3d75727ce5426d2d235d5cd9fff63d1",
+    "git_blob": "55f8749ded3bc2232b6cd94d44364549dca4b2a3",
+    "ref": "dca510054b5f7ada0925e9f3af2a87230e8ba0fd"
+  },
+  "readback_execution": {
+    "run_id": 48119873144,
+    "job_id": 147667326041,
+    "source_commit": "4580d2060ee68b60e5c150e5412d9bcfce24b91f",
+    "step7_started_utc": "2026-12-08T17:46:22Z",
+    "step7_completed_utc": "2026-12-08T17:46:24Z",
+    "step7_conclusion": "success"
+  },
+  "actual_archive": {
+    "run_id": 48060405863,
+    "job_id": 147456785642,
+    "source_commit": "60c41131cf63b6cd0b0c41fecac8255e783e8d80",
+    "archive_id": 16190804519,
+    "archive_name": "q151-extension-48060405863-1-H080-fixed-sync-return310-from-seven-accepted-steps-and-2041-fine-trial-tiles",
+    "archive_bytes": 3131727,
+    "archive_sha256": "0c27011584d17b1b1e21ce3aca0d083e99b4d90792422e8b37b43b4b3ed257fe"
+  },
+  "physical_request": [
+    "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d_job.json",
+    "f1d8c7f82470580b72ad1f04d1bbd3aff0911a244a872e858eaffe9a4fd9fb3c"
+  ],
+  "prior_readback": {
+    "path": "results/runs/48056740499/extension-1-read-H080-fixed-sync-return310-after-the-464-six-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "bytes": 22698,
+    "sha256": "d3092718528af2b901fe77c3d756f1b865f8b3598601a07a2ac6656cabbf8cbf",
+    "git_blob": "dd43533b76e586bac80348cdf581417b34dfa035",
+    "ref": "16e46f5cbb58dc1f9628448572d2f7220cf6325d"
+  },
+  "accepted_prefix": {
+    "prior_count": 7,
+    "current_count": 8,
+    "same": true
+  },
+  "current": {
+    "stage": "saved accepted field",
+    "archive_read_complete": true,
+    "restored": true,
+    "accepted_count": 8,
+    "x_d": [
+      "50240f0d86aecda5b43320191f3fd0613ea6b510cf68706cedc1a689651469e1",
+      "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+    ],
+    "state": {
+      "source": [
+        "accepted_material_field.npz",
+        500354,
+        "ee327d8a33b0a0ac161f6a0e182d7d91181eadddff8404fcc2544b5db68359a2"
+      ],
+      "payload": [
+        "50240f0d86aecda5b43320191f3fd0613ea6b510cf68706cedc1a689651469e1",
+        "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "520d8fa5cdb2f6b16ff033f57a704eaf88e9a45d5d24ba2d92c04258ab8928fa",
+        "9f65089edd43c8ed983a750af8bf22cca34f07d1ba868753725f1632f725693c"
+      ],
+      "radius": 0.0002756733248404035
+    },
+    "response": {
+      "source_rule": "g5t4096",
+      "x_sha256": "50240f0d86aecda5b43320191f3fd0613ea6b510cf68706cedc1a689651469e1",
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "operator_identity": "4dcb41023afb09e412ea32725bfe49c1b602953916cf2c7d6af5e21229c3527f",
+      "proper_pose": true,
+      "constraint_residual": 1.6653345369377348e-16,
+      "projected_inf": 0.0005166916127152329,
+      "membrane_J": 0.009940288734353741,
+      "bending_J": 0.09246683210020352,
+      "shell_J": 0.10240712083455726,
+      "finger_J": 0,
+      "contact_J": 0.0002924810466084514,
+      "total_potential_J": 0.10269960188116573,
+      "finger_N": [
+        13.27080286514597,
+        13.26567418829105
+      ],
+      "finger_travel_mm": [
+        0,
+        0
+      ],
+      "amplitude_ratio": 1.3959244571055276,
+      "upper_drive_torque_Nm": -0.19892082512989293,
+      "lower_drive_torque_Nm": -0.20544567787987625,
+      "drive_torque_Nm": -0.4043665030097692,
+      "quadrature_strain_extrema": {
+        "middle_min": -0.0013750011291161148,
+        "middle_max": 0.0026588949068642826,
+        "exterior_min": -0.014681397594716948,
+        "exterior_max": 0.00758100110955413,
+        "interior_min": -0.00866707401018979,
+        "interior_max": 0.019300013885962294
+      }
+    },
+    "last_report_matches_accepted_field": true
+  },
+  "search": {
+    "latest_direction": {
+      "source": [
+        "material_search_after_measured_trials/8/registered_fine_gram.npz",
+        84940,
+        "ab91fe454df43780984df557b3b5b0af9d434f15f91c7bd774b2ec325785f671"
+      ],
+      "x": "50240f0d86aecda5b43320191f3fd0613ea6b510cf68706cedc1a689651469e1",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "delta": "65f4f474b8c2b3a1f9a39fa9f95af4baabd89b1425e389f5b8a64608d78327f4",
+      "projected": "e12604c71b097de872b4c9af5ff9c24eb049e4958142d0524a9369e8b419c581",
+      "mode": "registered_fine_gram",
+      "iteration": 8,
+      "projected_work_Nmm": -5.297870203016086e-8,
+      "radius": 0.0002756733248404035
+    },
+    "latest_parent_is_current": true,
+    "trials": {
+      "columns": [
+        "alpha",
+        "x",
+        "d",
+        "source"
+      ],
+      "rows": [
+        [
+          1,
+          "4d5b3d386d338a1600329c5aafb6b074588f27259e5ba61ca42c09008bc108ad",
+          "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          [
+            "material_search_after_measured_trials/8/65f4f474b8c2b3a1f9a39fa9f95af4baabd89b1425e389f5b8a64608d78327f4/trial_0x1.0000000000000p+0.npz",
+            29400,
+            "57f3d7d8dd399ddc3eec4b1a80dfebb77c6dbc23cc5acfa8ee2716434db9a5f0"
+          ]
+        ],
+        [
+          0.024035155112202316,
+          "1027830ec4d407f886e2199ee6a56a822818a0383f49ee16bf3c4983fefe3772",
+          "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          [
+            "material_search_after_measured_trials/8/65f4f474b8c2b3a1f9a39fa9f95af4baabd89b1425e389f5b8a64608d78327f4/trial_0x1.89cabf4a5109bp-6.npz",
+            29422,
+            "79196e33279d82399b83ec398fabf2191663444f2e32cf6bb51c4dec357d69f7"
+          ]
+        ]
+      ]
+    },
+    "measurements": {
+      "columns": [
+        "trial",
+        "source",
+        "mode",
+        "accepted",
+        "residual",
+        "projected",
+        "difference_Nmm",
+        "armijo_Nmm",
+        "delta_Nmm",
+        "energy_Nmm",
+        "slope_Nmm",
+        "trial_derivative_Nmm"
+      ],
+      "rows": [
+        [
+          0,
+          [
+            "material_search_after_measured_trials/8/65f4f474b8c2b3a1f9a39fa9f95af4baabd89b1425e389f5b8a64608d78327f4/decision_0x1.0000000000000p+0.json",
+            542,
+            "8a1104759125a7c2c274e922fafbe9b6000c29b4f5ecf4e85f1393b8aef5f77d"
+          ],
+          "registered_fine_gram",
+          false,
+          0.0075595463343231944,
+          "4f1c38574720c92be79c135d3e137672a601e30448859c858ecaeaa41b7d5af8",
+          0.0000010491298922943315,
+          -5.297870203016087e-12,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0,
+          [
+            "material_search_after_measured_trials/8/65f4f474b8c2b3a1f9a39fa9f95af4baabd89b1425e389f5b8a64608d78327f4/measurement_0x1.0000000000000p+0.json",
+            750,
+            "4ec9e0f23495864915f20db3efc9f41d6db69b25b74f2ea71fee88567569575f"
+          ],
+          "registered_fine_gram",
+          null,
+          0.0075595463343231944,
+          "4f1c38574720c92be79c135d3e137672a601e30448859c858ecaeaa41b7d5af8",
+          null,
+          -5.297870203016087e-12,
+          0.0000010491298922943315,
+          102.69960293029561,
+          -5.297870203016086e-8,
+          0.0000021512350916873954
+        ]
+      ]
+    },
+    "current_or_pending_material": [
+      {
+        "x": "1027830ec4d407f886e2199ee6a56a822818a0383f49ee16bf3c4983fefe3772",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "rule": "g5t4096",
+        "role": "trial",
+        "uniform": {
+          "source": [
+            "original_uniform_tiles/current_source_partial.npz",
+            50736,
+            "60730401a8f331aa085768a7f0ee9da3297c8d78e9c00befbbd12325fb9f80d1"
+          ],
+          "done": 672,
+          "total": 2218,
+          "remaining": 1546,
+          "array_sha256": [
+            "5720cc8b0f91cf2998056ddd9e3e75d310f8b08995e796d7e3ccb43256841657",
+            "a96c3de77efa6dd1f5d6acce6fdf953f8deac25620cbb653dd5b1801e025c435",
+            "e99600d38f44316b83baf6b2aee5176ab135402d5db608174ddfd49e7c93a62d"
+          ]
+        }
+      },
+      {
+        "x": "50240f0d86aecda5b43320191f3fd0613ea6b510cf68706cedc1a689651469e1",
+        "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+        "rule": "g5t4096",
+        "role": "current",
+        "uniform": {
+          "source": [
+            "original_uniform_tiles/current_source_partial.npz",
+            50740,
+            "9ded8553bc9d512c3e83ea0a9c527354efd5452eada7d60493fca8ea3b34d3c3"
+          ],
+          "done": 2218,
+          "total": 2218,
+          "remaining": 0,
+          "array_sha256": [
+            "c6549f32c5e241f3629c91752d2b87f1ba94cccac29831d0ed81ec9f1f75e083",
+            "87218ad7ae7e013e435fd952bf6ef7cd7fe0988f75e3b89f8d746b0cbd9c6caa",
+            "3a51007f5e51f61abace505809a0c627304607756952db7b93caee8f6b50f46a"
+          ]
+        },
+        "record": [
+          "/observed.json",
+          1888,
+          "8160081b88387a19e4dc76de066a6a8409ac5b80b4645037d1d9e48a43c84da1"
+        ],
+        "residuals": {
+          "g5t4096": 0.0005166916127152329
+        }
+      }
+    ],
+    "partial_rows": [
+      0
+    ],
+    "current_proposal_stream": "three-column"
+  },
+  "stop": {
+    "three_column_direction_stop.json": {
+      "source": [
+        "three_column_direction_stop.json",
+        4675,
+        "ec7ae35b60f120ed3351057cbf7fda3325c94cede5cf0da0f6ef4dd980f5a881"
+      ],
+      "stop": {
+        "type": "TimeoutError",
+        "error": "Saved accepted state and any completed reference border are retained"
+      }
+    }
+  },
+  "final_comparisons": {},
+  "face_grids": {},
+  "face_comparison": null,
+  "signed_face_changes": null,
+  "files": [
+    {
+      "path": "parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_inner_4f20805d.json",
+      "bytes": 3068,
+      "sha256": "1d8ffef9180a3d0a2b18f906140b1db3aa551e9e61192a3bc8885649ecdff225",
+      "git_blob": "c9561adc8c0441af29689731410cb498e8cc1065"
+    },
+    {
+      "path": "parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d.json",
+      "bytes": 1551,
+      "sha256": "f3ea325b2d25dddd1475f58462cb11b91abb25b53c0439b7212c8bff4ee7a7ff",
+      "git_blob": "33b212c3a4d2b5b6fec9aeb50f4ab8f525cff031"
+    },
+    {
+      "path": "parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d_job.json",
+      "bytes": 627,
+      "sha256": "b2caef14f60d8b5667c84a47945f96af70362f4b616c2533febd8a99f652c41a",
+      "git_blob": "bba01afbffd9e909fa97311ee26d4bd586e81e29"
+    },
+    {
+      "path": "parameters/read_H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d_template.json",
+      "bytes": 1897,
+      "sha256": "89b2929a73dc8a541b181fff60a7a1d2d612044b6a0fd355771899a74d26322f",
+      "git_blob": "5c2eed29394ec53dd74fb313cbd85e3cab7ff59f"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 795,
+    "sha256": "c32d77128eede3ba08affe49169e32f425f438c3053d4a66378842cc8c1518fa",
+    "git_blob": "387cffc257a2a7e4554ea2c5083bd8f5dc9759a4"
+  },
+  "binding": {
+    "inner_changed_keys": [
+      "continued_archive"
+    ],
+    "outer_worker": [
+      "scripts/contact_H080_fixed_sync_return310_original_search_with_exact_native_cycle_4f20805d.py",
+      "00f555994febb17209fe0cb5d0d702870d20f90eee9417a339f24d3e1568ee4f"
+    ],
+    "original_worker": [
+      "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+      "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+    ],
+    "native_access": [
+      "scripts/access_H080_fixed_sync310_original_native_cycle_from_fixed_git_4f20805d.py",
+      "a8cc1407bdbd3da6498968b34d0c015e0a5d70c2cf0fd609b6b90b4cff0b9b1a"
+    ],
+    "original_request": [
+      "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+      "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a"
+    ],
+    "received": [
+      "results/runs/48119873144/extension-1-read-H080-fixed-sync-return310-after-the-476-seven-step-fine-Gram-continuation/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+      "75513a02a70c9e9fd8b8e45504ef8af8d3d75727ce5426d2d235d5cd9fff63d1"
+    ],
+    "expected_parent_execution": [
+      48060405863,
+      147456785642,
+      "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    ],
+    "numerical_options_unchanged": true,
+    "actual_settings_static_checks": true,
+    "next_reader_expected_execution": null,
+    "next_reader_archive": null
+  },
+  "report": {
+    "source": {
+      "path": "REPORT.md",
+      "bytes": 99936,
+      "sha256": "86fe7a8d726de0cd0936c2d132cee3a557a4a7d4f1f016c163a1a2754a42762c",
+      "git_blob": "9b68b1718ca6fcc14f53782fce5ab7366f337874"
+    },
+    "result": {
+      "path": "REPORT.md",
+      "bytes": 99989,
+      "sha256": "0aca885043e413c7dca58ac706a55eadbb3eaddb8aaa0ed6c8e88f782b7a8d8d",
+      "git_blob": "b86b5d3533772b2fe60ff89d0baefc9c0170cf94"
+    },
+    "verification": {
+      "protected_prefix_bytes": 60820,
+      "protected_tail_bytes": 4754,
+      "protected_image_references": 25,
+      "report_bytes": 99989,
+      "same_original_material": true
+    },
+    "change": "Only existing return310 progress row; all accepted results and original scientific gates preserved."
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147654305343,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T17:17:01.252626+00:00",
+    "private_completed_utc": "2026-12-08T17:17:08.725194+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T18:17:01.252Z",
+    "source": {
+      "ref": "52bf28d14ace533bf0d17081c134830f5dfc62dc",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-7-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "924f37257682870f2e291a5f3ba2d7cd7f9ee185866f0c39e37fb83a5e9d9ee0"
+    },
+    "next_request_target_job_id": 147654305343,
+    "next_request_utc": "2026-12-08T17:57:00Z"
+  },
+  "validation": {
+    "original_stationarity_tolerance": 0.00002,
+    "adjacent_relative_tolerance": 0.02,
+    "current_stationary": false,
+    "new_closed_gate": false,
+    "seven_original_local_gates_plus_265_275_unchanged": true,
+    "no_connector_large_array_transfer": true,
+    "no_new_local_python_execution_claim": true
+  },
+  "next": "Continue original i8 alpha0.024035155112202316 from672/2218 material tiles. Existing486 wrapper supplies only the exact original15761737653 native cycle; the numerical worker, source integration and acceptance rules are unchanged. Read actual new outer/inner provenance through existingbee77307 pure after completion."
+}

@@ -1,0 +1,110 @@
+{
+  "schema": "q151-root-runtime-incremental-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 494,
+  "previous_increment": {
+    "ref": "4928081359a8f2fca81a9cab98c0de85839d1580",
+    "path": "notes/batch493_root_runtime_incremental_checkpoint_4f20805d.json",
+    "bytes": 4244,
+    "sha256": "c7240c7b2bd444e4439575aff0a986ff2de6b5aaef052965830ab4e0cb4d0ec9",
+    "git_blob": "be4e8b4d88558417b221d8ebc2833bec5358d432"
+  },
+  "receipt": {
+    "path": "results/source_receipts/return310_eight_steps_and_672_trial_tiles_494_4f20805d.json",
+    "bytes": 15820,
+    "sha256": "7e9dbff315bae71defa177d7a45a0afde5436714b0ed0b02333e2f2584b62d55",
+    "git_blob": "58f7e4841c051c9dae32208fbddce7b990f8b9fe"
+  },
+  "science_files": [
+    {
+      "path": "parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_inner_4f20805d.json",
+      "bytes": 3068,
+      "sha256": "1d8ffef9180a3d0a2b18f906140b1db3aa551e9e61192a3bc8885649ecdff225",
+      "git_blob": "c9561adc8c0441af29689731410cb498e8cc1065"
+    },
+    {
+      "path": "parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d.json",
+      "bytes": 1551,
+      "sha256": "f3ea325b2d25dddd1475f58462cb11b91abb25b53c0439b7212c8bff4ee7a7ff",
+      "git_blob": "33b212c3a4d2b5b6fec9aeb50f4ab8f525cff031"
+    },
+    {
+      "path": "parameters/H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d_job.json",
+      "bytes": 627,
+      "sha256": "b2caef14f60d8b5667c84a47945f96af70362f4b616c2533febd8a99f652c41a",
+      "git_blob": "bba01afbffd9e909fa97311ee26d4bd586e81e29"
+    },
+    {
+      "path": "parameters/read_H080_fixed_sync_return310_continue_eight_steps_and_672_trial_tiles_with_exact_native_cycle_4f20805d_template.json",
+      "bytes": 1897,
+      "sha256": "89b2929a73dc8a541b181fff60a7a1d2d612044b6a0fd355771899a74d26322f",
+      "git_blob": "5c2eed29394ec53dd74fb313cbd85e3cab7ff59f"
+    }
+  ],
+  "docs": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99989,
+      "sha256": "0aca885043e413c7dca58ac706a55eadbb3eaddb8aaa0ed6c8e88f782b7a8d8d",
+      "git_blob": "b86b5d3533772b2fe60ff89d0baefc9c0170cf94"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23553,
+      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
+      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
+      "ref": "60c41131cf63b6cd0b0c41fecac8255e783e8d80"
+    },
+    "log": {
+      "path": "RUN_LOG.md",
+      "bytes": 29025,
+      "sha256": "aa057928366b56a6da67294a58ff5ad5928ebcfd26db3038ce909f0244ef821d",
+      "git_blob": "3c6b3eef9681335fbb4f689f01f0334e7b5dda2c"
+    },
+    "reproduce": {
+      "path": "REPRODUCE.md",
+      "bytes": 35479,
+      "sha256": "59996075e79c94eddd18fb0b9850a27bf05c1e2f9576685856ee4120f4baaec1",
+      "git_blob": "330ddbec81b28c7befbad5acd2b284574a360933"
+    },
+    "handoff": {
+      "path": "HANDOFF.md",
+      "bytes": 3875,
+      "sha256": "6a08e98ef7bad220cdefa188691260540dadcff0ac15644ec8ceab45ec7013fd",
+      "git_blob": "040699fe152a557886b9116d61d3bdfda72f3c9e"
+    }
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 795,
+    "sha256": "c32d77128eede3ba08affe49169e32f425f438c3053d4a66378842cc8c1518fa",
+    "git_blob": "387cffc257a2a7e4554ea2c5083bd8f5dc9759a4"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147654305343,
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T17:17:01.252626+00:00",
+    "private_completed_utc": "2026-12-08T17:17:08.725194+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T18:17:01.252Z",
+    "source": {
+      "ref": "52bf28d14ace533bf0d17081c134830f5dfc62dc",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-7-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "924f37257682870f2e291a5f3ba2d7cd7f9ee185866f0c39e37fb83a5e9d9ee0"
+    },
+    "next_request_target_job_id": 147654305343,
+    "next_request_utc": "2026-12-08T17:57:00Z"
+  },
+  "baseline": {
+    "commit": "4928081359a8f2fca81a9cab98c0de85839d1580",
+    "engineering_tree": "c7d9143aa55ccfb268208c10c0e7216439cb4ec6",
+    "engineering_bytes": 199847263,
+    "root_readme": "b9484a599d60e395cafa7258690df32bca330fc2",
+    "topic_readme": "97184886944bc839ebc52d95162523125f9608c8"
+  },
+  "new_execution": null,
+  "next_native_retry_utc": "2026-12-08T18:02:00Z",
+  "remaining": "Original310 numerical continuation from actual8 steps/672 tiles. Receive actual657 STOP/current/work. Original seven local gates plus265/275 stay unchanged."
+}
