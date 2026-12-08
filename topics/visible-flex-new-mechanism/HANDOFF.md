@@ -9,7 +9,8 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**；06:41根/题读取仍同。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）已实际双bootstrap/README核成功，旧48044740231在新成功后退役。每20min真双partial pull；15:03逐step核新成功及旧cancel。有限320min约20:18结束，**19:45前续**，新实际成功才退旧；不以connector读代pull。
 
-无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。App46–55的中断/恢复见log；55于11:33:05、56于12:39:00根独探恢复（56首403为12:26:15），native与真pull持续。再403全员停App≥12min根独探。H<10KB/open<30KB、log每批≤5行；global专责全局。
+无电脑/attach，依根§8小UTF8 connector＋native；PAT未用/存。此前App故障见log；#57首403为12-08 15:19:23 UTC，全员停App，根15:31:24独探恢复，根/题blob仍同。再403全员停≥12min根独探；native与真pull持续。H<10KB/open<30KB、global专责全局。198.42MB旧树已触原生词法去空白维护，所有旧请求参数/数字token及历史原字节保留，skip-ci不重放旧计算。
+
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引现分卷于results/archive-20261208-index/INDEX.md，沿链保留12-07及此前全部入口。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
@@ -24,7 +25,7 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 **[实际径规严退](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)** 48080142371/J147525653057（003dfc50/61d7182d）：s=124211/131072处K≈−259.446910644107，两种σ解释都严过r⁻²≈1.10332；另正峰177.267。只排该固定g/r精确配对，不冒C⁰ ppm下界；art16176074541。[新整径g证](results/R940-one-actual-pole-regular-radial-sphere-metric-has-a-directed-curvature-bound-on-its-entire-domain.md) **48084461965/J147541071553**（6b1a6637/35116360）：7261盒0未决，|K|≤1.081242047<.98/r²，负极原样；新全点log .2333280133/Gram .2081062207，物形焦仍坏。art16176399747，参数证SHA52206286…，只加1目标更换；后继实体锥须保真径K。480832十旧提案因工作τ未闭合而止不作不可行，记录沿note。
 
-[新曲率耦合后继](results/R940-jointly-changing-the-normal-radius-and-radial-density-admits-a-sufficient-linear-curvature-bound.md)已触：唯一待480728真实末物，核原Q32身份后复用已证Q64及480844真ρ，再价全物；exp(h)/r²联合凸内门同时带D，实际每步整径Arb后再进原实体门。只用一次相同初物全检查并导出全部真最近足。
+[新曲率耦合后继](results/R940-jointly-changing-the-normal-radius-and-radial-density-admits-a-sufficient-linear-curvature-bound.md) **48090461663/J147562378896**（e5ea7704；f8ed449b/d4a13ea4）仅待480728真实物；核原Q32后接已证Q64/新ρ，每真步先整径Arb再原实体门；15:33仍等父，未冒新步。
 
 现有五个真实物理作业：
 

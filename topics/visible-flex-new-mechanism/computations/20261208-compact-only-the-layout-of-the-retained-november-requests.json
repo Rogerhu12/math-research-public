@@ -1,0 +1,1923 @@
+{
+  "operation": "Remove only JSON layout whitespace from inactive November request definitions and remove one documented reproducible result",
+  "session": "Astra-new-mechanism-4fe8b2c7-20261202",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_compact_old_json_layout_without_changing_any_definition_or_replaying_science.py",
+  "configuration_path": "topics/visible-flex-new-mechanism/computations/20261208-compact-only-the-layout-of-the-retained-november-requests.json",
+  "selection_metadata_head": "cff1aef342d9a0ef0e1b06628fb7a632e3e3f003",
+  "files": [
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-circle-continuation-20261126.json",
+      "blob": "31cd7250a6cc01e49a1a17d671d5bbd4c72b1acb",
+      "bytes": 4431
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-hard-exchange-20261126.json",
+      "blob": "10e500f22ed890834a0d45580b33d3a84ab2d556",
+      "bytes": 3480
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-hard-resume-20261126.json",
+      "blob": "f40a04b7aac0653a429be3bc205f6db3cf624c9c",
+      "bytes": 11085
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-joint-budget-20261126.json",
+      "blob": "a378f02c4285005073f78766d72f7ecc425e419a",
+      "bytes": 15860
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-rotational-metric-20261126.json",
+      "blob": "d27bbda9c57761c81b3a635a377b464073c67a04",
+      "bytes": 2796
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-theta-peak-20261126.json",
+      "blob": "abffb131e332c957379c24a61f491059f345337e",
+      "bytes": 17764
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-theta-peak-batched-20261126.json",
+      "blob": "a449216d95d2e1404046da248282ae359eecf2aa",
+      "bytes": 203607
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-theta-peak-checkpoint-20261126.json",
+      "blob": "1bc661e56da84c60f4941dfa8eb1650080086317",
+      "bytes": 220229
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-theta-peak-paid-resume-20261126.json",
+      "blob": "76e982611f52a0de9e717ba41d7094670ecf8e71",
+      "bytes": 160913
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-theta-peak-radial1025-20261126.json",
+      "blob": "4a679c00c1d22e0a7b57900c72cea5d98718db7b",
+      "bytes": 154158
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-inverse-theta-peak-resume-20261126.json",
+      "blob": "dcc47d025627f7e3e27c9aa7053f7cea38df17aa",
+      "bytes": 86776
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r530-c2-r578-20261126.json",
+      "blob": "8849b2f476cc82fefcfd17f2269a118cf0b0063e",
+      "bytes": 4717
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r530-compact-reduction-20261126.json",
+      "blob": "4b7789819279aa4de982a51a62db592a90ab7736",
+      "bytes": 2906
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r530-full-centered-bvp-20261126.json",
+      "blob": "68213e12961a1e9292f1ba169a05aa775f4c0681",
+      "bytes": 6506
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-0449-working2048-resume-20261128.json.gz",
+      "blob": "c41d32aee1f4716d4a778c35119e3c9d54ff187c",
+      "bytes": 138032
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-backend-preserving-20261127.json",
+      "blob": "c3749e02734ee9c41a8df8a8765b079e793562a6",
+      "bytes": 237146
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-backtrack-log-recovery-20261126.json",
+      "blob": "3a202287a78bcceb9f795e1814e58202b0c95550",
+      "bytes": 1832
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-f2dda-peak4096-resume-20261128.json.gz",
+      "blob": "158fc46e370f00fb619eac15c98f776f01bc6f6c",
+      "bytes": 159035
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-native-430-shutdown-resume-20261128.json.gz",
+      "blob": "95d6d76353b394a7ae3f69a7875f087a04b649e9",
+      "bytes": 156709
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-native-55be-partial1906-20261128.json.gz",
+      "blob": "8a4bf7e47b844f4df16e81d78108be156282e157",
+      "bytes": 198746
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-native-6482-metric-resume-20261128.json.gz",
+      "blob": "a5c2dda59875a7b702bee143e00b125a75d763c2",
+      "bytes": 125360
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-native-cc117-normal-20261127.json.gz",
+      "blob": "89b0a5dcf541d2bfc0dde01f61360aeba35cbfa1",
+      "bytes": 111873
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-native-d191-partial238-20261127.json",
+      "blob": "656ba7a80de5e6dfe34430964a483e0faec5b25d",
+      "bytes": 868286
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-native-d59fa-known-violation-20261128.json.gz",
+      "blob": "ad2bc02d21f82019bb4856ff226bbff70c389447",
+      "bytes": 405111
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-native56594-partial2561-20261127.json.gz",
+      "blob": "ad80c0ba0a96960d040324839f7d1737539c60c5",
+      "bytes": 441560
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-normal56e8-resume-20261127.json",
+      "blob": "10f1584d6c26996b495702556c42350cf21f02d1",
+      "bytes": 319274
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-partial391-resume-20261127.json",
+      "blob": "538a0d60ea3cbdba5c04b8499c9d88250fff59a1",
+      "bytes": 778681
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-physical-epigraph-20261127.json",
+      "blob": "9c08bfc6080413014c55a7151eabe453331202a4",
+      "bytes": 687391
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-terminal-log-recovery-20261126.json",
+      "blob": "8aa1b3e597479c4564e7c20f770cc59360cb1f46",
+      "bytes": 1697
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-working-backtrack-20261126.json",
+      "blob": "1a4e512dc987a1ae498c43f328248b2864cda7f2",
+      "bytes": 84670
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r566-working-rows-20261126.json",
+      "blob": "9dfb4c2f7aa49993b52544e639902574a34c3bc5",
+      "bytes": 191771
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r569-flat-seed-20261126.json",
+      "blob": "c28d265cbb4bd058ceb633a89dce61eee6f2ff56",
+      "bytes": 2626
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r571-connector-gain-20261126.json",
+      "blob": "f6bc6fccf22e9eb0f766bd892445236343d3545b",
+      "bytes": 3491
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r571-phase-core-shooting-20261126.json",
+      "blob": "90790b0fc8276643d8eb37fbefe0b890b9ba6d77",
+      "bytes": 3101
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r576-body-forced-j4-20261126.json",
+      "blob": "5894959857d4c7830dd1107e846aed7e8d48730d",
+      "bytes": 6901
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r576-exact-knot-20261126.json",
+      "blob": "c9ae54cb7aa2fa0f8f1ee861416ff35ff6f208de",
+      "bytes": 5245
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r576-finite-height-20261126.json",
+      "blob": "0923f80bc26e8335bdf01c8af811b71fdefd109a",
+      "bytes": 5114
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r576-function-space-20261126.json",
+      "blob": "af1ade89abf764739f0316890274cc33285327fe",
+      "bytes": 4551
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-4354-original401-20261128.json",
+      "blob": "d72078ef8d335f6f60d04542fe7f55b4b925d61c",
+      "bytes": 355660
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-4883-material412-20261128.json",
+      "blob": "81c41b1d80e5e1cb5346905da710e22027e54379",
+      "bytes": 348872
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-6236-material416-20261128.json",
+      "blob": "cc47f173f70fcfd6ad76bdf54421f92335dc0b27",
+      "bytes": 352255
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-6e91-original390-20261128.json",
+      "blob": "1e2d2e532695b2dbe9f27cbdb0f56247c76b9f91",
+      "bytes": 344103
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-a237-normal-curvature-20261127.json",
+      "blob": "400659ca502602ae43365e8c55d5a4ab0f8e10e6",
+      "bytes": 18337
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-actual-circle-seed-return-20261126.json",
+      "blob": "9f934300ac580792d2fe32e35e5de0cbce962e26",
+      "bytes": 7365
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-complete-terminal369-20261128.json",
+      "blob": "129cd2cbe90927dee02d67db85e3a1ef3827f251",
+      "bytes": 592907
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-current-rows-first-20261126.json",
+      "blob": "ce87bd45132047e0784342a7764733f49f197120",
+      "bytes": 271895
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-e781-original383-20261128.json",
+      "blob": "947efcece2668dca8266d00cd974f78504409596",
+      "bytes": 334239
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-finite-radius-only-20261126.json",
+      "blob": "89f3a6a765d4a2c2e7f12e43b0424a4d820a7305",
+      "bytes": 106167
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-finite-resonant-20261126.json",
+      "blob": "7bff1898a5bdfa7292524531f4bd3b07a0a62601",
+      "bytes": 103414
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-local-tail-columns-20261126.json",
+      "blob": "e74b00f18ec2259f9636457e948d119c6c63df93",
+      "bytes": 228985
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-paid-local-tail-angular-20261126.json",
+      "blob": "40de0c9430c9dd9c02c05412b1ec9f8e5ade8194",
+      "bytes": 245291
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-paid-mouth-core-return-20261126.json",
+      "blob": "36f51a272eccb70cd31e80b1ad32caab06a660db",
+      "bytes": 12546
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-physical-epigraph-20261127.json",
+      "blob": "2b1b303d66ec6cba155839459b19179637a0ba5c",
+      "bytes": 309575
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-physical-normal311-resume-20261127.json",
+      "blob": "02b6413f610bf30776e5b2ed6c90f10d2e91b3ea",
+      "bytes": 498680
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-physical-paid-resume-20261127.json",
+      "blob": "7f2d4044f923e39cfba0de91a3dcd2a34ee65115",
+      "bytes": 560396
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-physical-pending279-resume-20261127.json",
+      "blob": "bea3f2d66897ec85f2f87b713758540d30c25b70",
+      "bytes": 380989
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-physical-pending298-resume-20261127.json",
+      "blob": "830513b479db2abc9add3ec92d09acf33eff1a40",
+      "bytes": 399393
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-physical-pending330-resume-20261127.json",
+      "blob": "7db55961f435117d5dad12022276a1f69cbbbae6",
+      "bytes": 529785
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-physical-pending339-resume-20261127.json",
+      "blob": "5687caa995426af3fcb27692d5b38107b30ab0df",
+      "bytes": 548691
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-physical-pending357-resume-20261127.json",
+      "blob": "e0d280e86e7835ed245ff75476f7d3e254000564",
+      "bytes": 555067
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-recover-finite-input-20261126.json",
+      "blob": "36a6505af27de65fc8c991d5234cc51b4bc9ade5",
+      "bytes": 2411
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-retained-continuous-20261127.json",
+      "blob": "fedb951c473ea0cf855251e880a9549ce3e8a2fc",
+      "bytes": 16396
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r582-true-core-shooting-20261126.json",
+      "blob": "f8065a60c82d656d75e468c279ae0b09dfab6dbb",
+      "bytes": 75999
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r590-c2-positive-square-free-germs-20261126.json",
+      "blob": "366ca368aba18595e708a32a7a724208802fbf36",
+      "bytes": 8071
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r590-staged-trust-collocation-20261126.json",
+      "blob": "3430c7497df515c2b7c8e1f6098e0dc45b4d14ae",
+      "bytes": 9462
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r594-eight-mode-weak-bvp-20261126.json",
+      "blob": "63a9bd9f488839489df0910559aeaefbde3ddcff",
+      "bytes": 8314
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r594-paid-weak-resume-20261126.json",
+      "blob": "58431b29891c29d1987fde60602daba19562b7df",
+      "bytes": 25010
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r598-wide-prepared-mass-bvp-20261126.json",
+      "blob": "fc9cccb784e7bde0902ab961dea4bf6adc055fd6",
+      "bytes": 11597
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r602-eleven-core-completed-20261126.json",
+      "blob": "fcc31da182d2ff0c3983cb64ec93b0dba7a82248",
+      "bytes": 27287
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r603-vtwo-center-mass-20261126.json",
+      "blob": "a17b3c05fe947b918d054a4378c88d44a593962f",
+      "bytes": 13967
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r605-memory-energy-hard-mass-20261126.json",
+      "blob": "c0b1e6bcd5f95fdb00f894040bada4ec9bcba99d",
+      "bytes": 14220
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r606-compact-response-20261127.json",
+      "blob": "391c63ce17c219448f96ab8cd5426a4be87819dd",
+      "bytes": 64128
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r606-paid-full-spectrum-20261126.json",
+      "blob": "cbc778342baaaad1dfbd00a606740f73fc6f22c0",
+      "bytes": 39097
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r609-true-integral-function-bvp-20261127.json",
+      "blob": "f71a2c338c62579161b982f746013f284ee98d06",
+      "bytes": 8280
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r611-circular-global-20261127.json",
+      "blob": "3cee0de3111a9a4421e03f27fb492390432b35e9",
+      "bytes": 2911
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r613-fine-peak-exchange457-20261127.json",
+      "blob": "ec5289e18dd14d4b8ddb949b1d302378d9a8fb8a",
+      "bytes": 263423
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r613-full-position-20261127.json",
+      "blob": "2c58f686fc34ecddc114edff443b726a2c046768",
+      "bytes": 79500
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r613-full-position-resume337-20261127.json",
+      "blob": "50207226509420ae4e3ce3c43a7b7bc2b75db6c1",
+      "bytes": 125134
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r613-full-position-resume397-20261127.json",
+      "blob": "b85767fd3c11ba948056bcc509c62830c912ac67",
+      "bytes": 183001
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r614-paid-reduced-function-continuation-20261127.json",
+      "blob": "4cd38c9d4917b78654b5883728397cde4dc9079e",
+      "bytes": 10213
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r616-actual-expanded-box-continuation-20261127.json",
+      "blob": "92e04c1eed6b3af2b6bb88c08b006cc96be7870e",
+      "bytes": 12814
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r618-actual397-bracket-progress-20261127.json",
+      "blob": "a90e818d13046cbc444a9752b1c6e595c19bdb49",
+      "bytes": 274854
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r618-actual397-fixed-E-response-20261127.json",
+      "blob": "57f6addac85d6d58e3370809e8e45f5cacf1c169",
+      "bytes": 230526
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r618-actual397-fourier-centered-20261128.json",
+      "blob": "f2975905512a77d4be75a8cf903433c1a6414aca",
+      "bytes": 648994
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r618-actual397-split-reference-20261127.json",
+      "blob": "212a96a7f69bacabbe8e5f4b2f442449507139d3",
+      "bytes": 380549
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r620-free-center-full-feedback-bvp-20261127.json",
+      "blob": "1893b140398a9aa17324e79820192820641b0cc3",
+      "bytes": 22433
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r623-a237-curvature-only-20261127.json",
+      "blob": "491a9b9900ec2a14b1ac14b6b9789c905db2b4bd",
+      "bytes": 37687
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r623-current59a4-single-field-geometry-20261127.json",
+      "blob": "5911184cb8c5738312e3ceabbf096211a665de9c",
+      "bytes": 14109
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r625-actual-interior-height-active-20261127.json",
+      "blob": "16009126ee86dd9c0843655d905b14c02b7feedb",
+      "bytes": 58994
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r625-consistent-frozen-weight-merit-20261128.json",
+      "blob": "d37c8d4ee0ccc5a729f3e4dbeda0fec5ccba07a0",
+      "bytes": 148362
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r625-homothetic-true-input-continuation-20261127.json",
+      "blob": "2acb7969dd3da730395c1650f489ed95ae86806e",
+      "bytes": 48514
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r625-original-quadratic-ray-continuation-20261127.json",
+      "blob": "286fbe9a78f31551909bfc6b68ccdafc8b3336d4",
+      "bytes": 110441
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r625-paid-dense-feasible-continuation-20261127.json",
+      "blob": "45135d7e222c557786cfd41337f6965f7685ac9c",
+      "bytes": 37186
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r625-paid-feasible-length-continuation-20261127.json",
+      "blob": "1c9f2feb7a3a2b7b59c21950473d2ba25dd33848",
+      "bytes": 30624
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r625-paid-gauge-coordinate-continuation-20261127.json",
+      "blob": "f7b623906fd0b992101fdb4ce30489eef12d4b6b",
+      "bytes": 26608
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r630-morse-port-20261128.json",
+      "blob": "d3995d10383ee8f4f5dcb05910626d202c8da6ae",
+      "bytes": 2302
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r631-b7e0-radius080-macro-resume-20261128.json",
+      "blob": "7d50459c3c48fb6c49fc2918938f7242eaaf4da2",
+      "bytes": 93631
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r631-radius080-macro-core-design-20261128.json",
+      "blob": "dcd071e7fbc92960a7979c72ce243db294e15b9b",
+      "bytes": 45695
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r632-actual108-early-height-20261128.json",
+      "blob": "db35193cf560c63f7ccb1a3a7570b765cc5c523d",
+      "bytes": 183145
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r632-actual56-interior-height-frontier-20261128.json",
+      "blob": "6f8b5a0787b795d17889b24e3e742d7f4c6dbb0f",
+      "bytes": 170757
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r632-actual56-paid-physical-source-20261128.json",
+      "blob": "60831dc6b17501fe63212df0d6801a6c7f04e422",
+      "bytes": 174453
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r632-actual59-exact-direction-height-20261128.json",
+      "blob": "6e90bc707cf0d7c478c213b5e6033dd852606eef",
+      "bytes": 179620
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r632-adaptive-polynomial-box-resume-20261128.json",
+      "blob": "bae873472fdd86fe389bd5c416f7eca2665521ad",
+      "bytes": 150583
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r632-adaptive47-true-bvp-resume-20261128.json",
+      "blob": "3d97d3164637cbc9fbd600eed1e9326844a36119",
+      "bytes": 161156
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r632-true-hermite-original-bvp-20261128.json",
+      "blob": "bfd85a5b80f7f7ac9a87972f22e689b40acc66d5",
+      "bytes": 146219
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r636-actual119-early-velocity-20261128.json",
+      "blob": "0609303874c6c204fec690c3a33ece87d23cd2d2",
+      "bytes": 182471
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r636-actual26-interior-velocity-frontier-20261128.json",
+      "blob": "a58954421799b40f9ddce2e49999aa71d1edbce4",
+      "bytes": 172048
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r636-actual71-strict-velocity-20261128.json",
+      "blob": "5f27d941e5d6cc0af0a1fa2d87f9ab5be5e92c7f",
+      "bytes": 178141
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r636-explicit-two-end-original-bvp-20261128.json",
+      "blob": "db66141d8272b4e60106ea94292bbbc5e9bed862",
+      "bytes": 146104
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r636-original-center-cone-resume-20261128.json",
+      "blob": "661ea1cb3f00ee7a052c23163792593a7f42fdca",
+      "bytes": 158534
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r637-morse-beta0-ball-20261128.json",
+      "blob": "03de6ce91f857aeacc9dfe56c1654dde07b977b1",
+      "bytes": 3244
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r641-actual-three-end-original-bvp-20261128.json",
+      "blob": "284536ec2153a7cd13f6f5a2f01fcdd9602a31f6",
+      "bytes": 151755
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r641-actual115-velocity-frontier-20261128.json",
+      "blob": "c61292dd19b5ca20e74bd78fc07f68651357339a",
+      "bytes": 187554
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r641-actual48-fixed-physical-resume-20261128.json",
+      "blob": "cf09208d5a76380df950cebe0897326c5ceaab4d",
+      "bytes": 176388
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r641-actual96-fixed-physical-resume-20261128.json",
+      "blob": "016145173bfe2a87e5895e1713f971775eaa887d",
+      "bytes": 181882
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r641-fixed-physical-center-resume-20261128.json",
+      "blob": "3c1a6e626180b2ccf118fad63854d0b8531b3251",
+      "bytes": 169490
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r643-0d9a-coupled-mean-resume-20261128.json.gz",
+      "blob": "3fa92f229aff81435e954f38a5563576e9e7fdf2",
+      "bytes": 60909
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r643-actual397-coupled-mean-20261128.json.gz",
+      "blob": "ab92ccdd5be1f4a30470019dfaa99dbe526691c3",
+      "bytes": 268952
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r647-positive-liouville-finite-input-20261128.json",
+      "blob": "13fc1fc5434fa0fd0e3e4cecb7a6ea99c703d633",
+      "bytes": 3772
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r651-positive-rest-time-original-input-20261128.json",
+      "blob": "0433d5cc64a5caa89ffb67c5f4d13d44593ae112",
+      "bytes": 3341
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r652-true-taper-excited-match-20261128.json",
+      "blob": "856da2db87ed7696ff37ab26ed913a396af5653e",
+      "bytes": 2788
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r654-positive-four-end-original-ruling-20261128.json",
+      "blob": "4ef93210a71b6b6d06d4af8f9cd46661789681bb",
+      "bytes": 173923
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r657-wide-adjacent-taper-match-20261128.json",
+      "blob": "935382c9ca866f2562eed06e3734ebf75fb4316c",
+      "bytes": 3216
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r659-direct-finite-tilt-latitude-20261128.json",
+      "blob": "9ee0ed327c005bfd5794cfb664ec1470d336a9c2",
+      "bytes": 3321
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r669-actual-finite-tilt-reach-continuation-20261128.json",
+      "blob": "a6f527960a77eb398dee4dd420c92085a61d1a17",
+      "bytes": 3799
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r674-actual23-aligned-physical-ruling-20261128.json",
+      "blob": "5c36ae1994e95f1463e4ccc5b5cafacb567f5aa7",
+      "bytes": 178396
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r674-actual23-paid-suffix-physical-ruling-20261128.json",
+      "blob": "68a8d2c2426c0bd1567e9d1baf17ad7833178c02",
+      "bytes": 181528
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r675-bowed-endpoint-pose-response-20261128.json",
+      "blob": "2d178fc29e003ccebd26d99acc424dc297264bf8",
+      "bytes": 3358
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r683-proper-phase-metric-transport-20261128.json",
+      "blob": "0511156e23c33cc6aa80d700928ff82c2a02a5b4",
+      "bytes": 3959
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r685-hard-moment-physical-pose-20261128.json",
+      "blob": "6fc65e97e745d94d8620586beb757912c368f031",
+      "bytes": 4066
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r687-darboux-frame-transport-20261128.json",
+      "blob": "43a6b9e742eec2a5ffd8fc626643c1e51fee5d44",
+      "bytes": 3778
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r688-annular-compatibility-20261128.json",
+      "blob": "d7cd618760f8b8beb774809df27ef40727aa102b",
+      "bytes": 4565
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r691-same-metric-bowed-pose-continuation-20261128.json",
+      "blob": "cd64a18b9d606cf15c4754bc54bb22f99af1df61",
+      "bytes": 4063
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r692-actual34aa-working-jacobian-20261128.json.gz",
+      "blob": "430062d928c2cc3469a80f09d1182199e8936b43",
+      "bytes": 148798
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r694-paid115-original-value-armijo-20261128.json",
+      "blob": "25819ad9e4f83046651fcb796392330e86430ab6",
+      "bytes": 192001
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r695-actual204-early-height-20261128.json",
+      "blob": "1866d5877f5aabe11addd922bd93931385354a8f",
+      "bytes": 187315
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r702-actual44-aligned-first-height-20261128.json",
+      "blob": "73c4a6ac62e65c2d6c984c585c9769ac8352c721",
+      "bytes": 187126
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r703-real-material-mass-20261128.json",
+      "blob": "80b4675f9d703b53a2065d4835e59b1c36465810",
+      "bytes": 4949
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r705-coaxial-free-crown-20261128.json",
+      "blob": "c0ef13c452fc60bf94f9f09ffce3909c035e2b13",
+      "bytes": 7066
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r707-actuald76-material419-20261128.json",
+      "blob": "4c93b700e3b290c97ea7cfda0ce32e37a5636f20",
+      "bytes": 355392
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r710-paid149-original-bracket-faces-20261128.json",
+      "blob": "ff389216c9fea9643a5d3465b823a2b2f21cea9e",
+      "bytes": 200239
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r710-r734-natural-receipts-20261128.json",
+      "blob": "53a7b1a2dbe3e0f0be9c4019a169dde5b08d06a9",
+      "bytes": 1583
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r711-same-metric-active-rays-20261128.json",
+      "blob": "32c5132ad98d1c309ded8a5e7b0b99939446fd5d",
+      "bytes": 4067
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r714-actual516-pending4261-20261128.json.gz",
+      "blob": "82370c104c91931a13820117f5da3798dcffee40",
+      "bytes": 247067
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r728-closed-spinor-continuation-20261128.json",
+      "blob": "7b10091a3fbd37fa0b9f40c8da02b370a71a4ab0",
+      "bytes": 10205
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r732-physical-three-curl-disks-20261128.json",
+      "blob": "635925a22e71ede3271d933da686e88d2e1da0e2",
+      "bytes": 4434
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r734-true-dyadic-tail-20261128.json",
+      "blob": "1ed8056b84e62e95ebe71541a5945a7f4ea7a2bd",
+      "bytes": 2995
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r735-actual-double-kernel-20261128.json",
+      "blob": "e5febefe2e589e00044706e613419581b0c775b1",
+      "bytes": 3309
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r738-completed-sources-20261128.json",
+      "blob": "f446d2cfa1cfd7ecbd4b60eda11a3c479746f377",
+      "bytes": 36956
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r738-wide-collar-fixed-metric-20261128.json",
+      "blob": "48373880d7716024c93d721978ba493a31839352",
+      "bytes": 8539
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r745-thick-true-two-valley-kernel-20261128.json",
+      "blob": "906360ccb02abda704e2e8048da90d35e1bc8328",
+      "bytes": 37857
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r746-early-long-s-physical-core-20261128.json",
+      "blob": "f59161f67a6e40aaf0d9880a07fd6923ef5abf9e",
+      "bytes": 6278
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r747-negative-guard-physical-seed-20261128.json",
+      "blob": "c8cd5441dd70fd240592bdb3f5cc7a315b564222",
+      "bytes": 6279
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r748-full-single-height-fixed-material-20261128.json",
+      "blob": "a736c28a241f337c646ae51dafa13b78b76e9017",
+      "bytes": 44243
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r750-two-edge-rigid-core-annulus-20261128.json",
+      "blob": "d474f6fc397e8becc6471cd4410f5e7b4b959983",
+      "bytes": 6556
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r754-original-disk-nested-wide-field-20261128.json",
+      "blob": "de382fdf31e96c4450da9eccfca7ce28463e2759",
+      "bytes": 8002
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r754-paid4-original-zip-resume-20261128.json",
+      "blob": "1685f2d9a1558247516939857e808ceddcd78570",
+      "bytes": 9196
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r755-r738-full-harmonic-pose-budget-20261128.json",
+      "blob": "67f23a97345752babbb0fc498b5db892ea7469c4",
+      "bytes": 26647
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r757-original-material-all-direction-budget-20261128.json",
+      "blob": "17a32258e8cabba1f03ecead2bad47996f2a23c9",
+      "bytes": 23591
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r759-original-projective-two-valley-20261128.json",
+      "blob": "67ee0ac1a9068f5c8c6d71eadf551cecea7cda30",
+      "bytes": 3806
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r760-full-three-period-two-edge-field-20261128.json",
+      "blob": "cf9a739e0396051ed103b34a17b000e957809e9c",
+      "bytes": 9176
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r760-paid12-gauss-occurrence-resume-20261128.json",
+      "blob": "cb12b9f6df02ffb1545e2713d9f6b50c7dadc83c",
+      "bytes": 10541
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r760-paid23-original-merge28-resume-20261128.json",
+      "blob": "19a888f58f6b9571b78c048c521f381ee3966407",
+      "bytes": 12895
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r760-paid40-original-relative-value-resume-20261128.json",
+      "blob": "366a4fd90a85493f40e7e03e32ab6b79f2738cbe",
+      "bytes": 16905
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r760-paid50-original-exact-qr-leaf-resume-20261129.json",
+      "blob": "5a343d6180f017a190802766821f917b163a02d8",
+      "bytes": 17645
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r760-paid64-durable-ranges-resume-20261129.json",
+      "blob": "63671ebdb760e6de1ac39161f31491c6d4854277",
+      "bytes": 20798
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r760-paid64-original-relative-value-resume-20261129.json",
+      "blob": "822ff5df1373b5707b03ebf52fb311cc80af7a5f",
+      "bytes": 19312
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r760-paid9-unchanged-operator13-resume-20261128.json",
+      "blob": "660c24c26449b9c10cbc63531894c84660d62e1a",
+      "bytes": 11858
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-first-paid-unpaired-row-recovery-20261128.json",
+      "blob": "f574556b7c731c842257c911b4156580c2675fe2",
+      "bytes": 12815
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-original-123-source-gate-and-complete-checkpoint-20261129.json",
+      "blob": "9f07b41341c29ca2138cbb8fec84c65b3103bfec",
+      "bytes": 28415
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-paid12-exact-material-frontier-20261129.json",
+      "blob": "5b0b1b1b42ca63ba5d6e94debd348fec7dcef411",
+      "bytes": 14029
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-paid23-exact-material-frontier-20261129.json",
+      "blob": "615de57a02f2c8b4b3206cbec2cc5b336ed21746",
+      "bytes": 15009
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-paid35-exact-material-frontier-20261129.json",
+      "blob": "962f94c7e72c94b9f5eccb23a07611776fe5c1e0",
+      "bytes": 17609
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-paid44-durable-ranges-resume-20261129.json",
+      "blob": "80d0bb1e7ac0f03e9685fb37142450f9f4087988",
+      "bytes": 19344
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-paid53-durable-ranges-resume-20261129.json",
+      "blob": "d8f2b8e8f6f221f4d1c66d480e4efd7278242c86",
+      "bytes": 21100
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-paid64-durable-ranges-resume-20261129.json",
+      "blob": "18e68c6915074ee8ceed27b4a444b8b1eb69bf34",
+      "bytes": 22927
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-paired-true-material-two-edge-field-20261128.json",
+      "blob": "edad657d083ef3cbe36cf0e21550a55d9e4fd4b9",
+      "bytes": 10812
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r765-seventy-six-accepted-self-contained-original-resume-20261129.json",
+      "blob": "429863e6ab4176f640820b9112828ffe8072a0b1",
+      "bytes": 27145
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r766-complete-codazzi-positive-material-20261128.json",
+      "blob": "d06a6f104d638d05271492f9584f0ecff67383db",
+      "bytes": 8328
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r771-complete-signed-thick-double-kernel-response-20261128.json",
+      "blob": "18f91c337289d4ce89059ca69066d85bfa7ca4e0",
+      "bytes": 6352
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r772-full-cap-on-positive-material-20261128.json",
+      "blob": "b43da42b4ffe2b607a3bd797fa34a30420fa9188",
+      "bytes": 13386
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r773-actual-two-valley-finite-height-20261128.json",
+      "blob": "78866276b371c3ccdb254e0b00b572b049349fba",
+      "bytes": 16355
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r775-periodic-two-field-position-20261128.json",
+      "blob": "45dc54d25d3c0d863cf4e642cc3169c43fd57d7f",
+      "bytes": 7289
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r778-complete-three-period-fixed-material-20261128.json",
+      "blob": "305b8453492175f4db74639d81c7d5973a056621",
+      "bytes": 12893
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r778-resume-exact-i14-merge-20261129.json",
+      "blob": "c78bcc4afcbd4199398ae9440c5f1753ecfd9774",
+      "bytes": 15251
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r778-resume-exact-paid31-columns-20261129.json",
+      "blob": "4c96ad7550007ea99a313b6bddfc7885a6263172",
+      "bytes": 20156
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r779-paid12-real-householder-resume-20261129.json",
+      "blob": "5c0f78c6732a10274bfaa5f1e387dc870648ffdb",
+      "bytes": 11227
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r779-two-physical-noncoplanar-U-arcs-20261128.json",
+      "blob": "cdb6e3a56f93a260819365c9fe5accc70176519c",
+      "bytes": 9560
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r780-physical-wronskians-and-full-second-order-body-20261128.json",
+      "blob": "6bede2750b5d2c28fdb5572bcaede84a85960a26",
+      "bytes": 10144
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r782-paid12-exact-column-continuation-20261129.json",
+      "blob": "af57b64e14f429097e39fe94feeba9b8af1fd32d",
+      "bytes": 17477
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r782-paid9-exact-column-continuation-20261129.json",
+      "blob": "f9b43e12dc1d573cac30df5c019ad6b4cc27cfae",
+      "bytes": 17252
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r782-stable-high-circle-resume-20261128.json",
+      "blob": "61209dd53f7642efd6d0362c9919b4f15f5515cb",
+      "bytes": 15248
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r786-recovered-cubic-world-projection-and-real-valley-response-20261129.json",
+      "blob": "44efcfe0622334857948067d322bd3b457080d43",
+      "bytes": 13610
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r791-full-Darboux-ends-20261128.json",
+      "blob": "23a58718e5f2e3ef02fdc06d6adca485400f3123",
+      "bytes": 8010
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r792-full-closed-ring-shape-and-rigid-pose-20261128.json",
+      "blob": "db760a1336422d8126be45457d9b2c5f8f4ac4a2",
+      "bytes": 13117
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r793-correlated-sixth-mode-and-two-boundary-continuation-20261128.json",
+      "blob": "f13bd01b4187004d0f5fb76f2f02ed0c71e5902e",
+      "bytes": 11201
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r796-true-Darboux-full-annulus-20261128.json",
+      "blob": "4bc6313acb064c30e0f860945da21473a6d51d79",
+      "bytes": 9667
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r799-complete-spatial-stiefel-and-both-material-caps-20261129.json",
+      "blob": "8f1f62320ee895a65ca570703f1cfc3b8f114a46",
+      "bytes": 16981
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r799-resume-paid79-column190-20261129.json",
+      "blob": "4b0988beb140977e54b635c5eda58870873fc780",
+      "bytes": 20462
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r805-complete-opposite-angular-position-20261129.json",
+      "blob": "00b8eca0bf4c1072484f5a2c219a711cf7213bfb",
+      "bytes": 13135
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r805-eight-accepted-whole-phase-change-and-odd-products-20261129.json",
+      "blob": "3bc0cf9bd3ab0e0613c71897627a7f702035b2ac",
+      "bytes": 29406
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r805-paid1-original-Cartesian-block-resume-20261129.json",
+      "blob": "09565591d00f208d93adbbb178cb93e009f8807d",
+      "bytes": 17060
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r805-paid3-complete-original-merge-resume-20261129.json",
+      "blob": "71175b90cfe5fb2dc213b634c2ffead810ef441e",
+      "bytes": 19968
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r805-paid5-complete-original-leaf-resume-20261129.json",
+      "blob": "326ca69da7d244eac7ed120089b1dc8f57771dca",
+      "bytes": 21339
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r805-resume-original-warm-energy-20261129.json",
+      "blob": "9b6ba30c9a75a6b83004517ff81d7620461cc787",
+      "bytes": 14496
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r805-seven-accepted-whole-checkpoint-merge-20261129.json",
+      "blob": "b5025a45aeff04e31a5009a96155d4f0633e2e7b",
+      "bytes": 26208
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r805-six-accepted-self-contained-full-trial-resume-20261129.json",
+      "blob": "45d1caa11e12acc6903b5482e9ca81a8c8ac5c58",
+      "bytes": 24234
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r809-complete-spatial-material-frame-20261129.json",
+      "blob": "6a74a921caf9ba12089abf5003265a3bea3f10a7",
+      "bytes": 22269
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r809-paid34-full-material-resumption-20261129.json",
+      "blob": "dbc0d7b719abf079cc6c1e92a192b4df46116a30",
+      "bytes": 25876
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r809-paid41-full-material-resumption-20261129.json",
+      "blob": "ba64300180906a68f790b9a46edb5c4bbcd636d0",
+      "bytes": 27242
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r809-resume-paid27-original-full-operator-20261129.json",
+      "blob": "7a4c31ec98b3f7590c835d7709316d3faa732515",
+      "bytes": 24100
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r811-complete-fixed-material-arc-length-and-two-shells-20261129.json",
+      "blob": "8de52cf08aec07a590a3cf8a78b769cfe5dc77e0",
+      "bytes": 17755
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r811-completed-first-material-column-resume-20261129.json",
+      "blob": "9af817916264b2b4f5a2400bc9564a8299914aeb",
+      "bytes": 20514
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r811-fifth-complete-material-stencil-resume-20261129.json",
+      "blob": "67d0fdcd4bfadacb762ea6fb90d37f6fe0110cea",
+      "bytes": 35322
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r811-fourth-complete-material-stencil-resume-20261129.json",
+      "blob": "0471738c388f1e9d94e57021c930c57a15b0b8f1",
+      "bytes": 32047
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r811-second-complete-material-column-resume-20261129.json",
+      "blob": "7d241fd53497f79d94647d55e34bc81a87f58606",
+      "bytes": 24321
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r811-third-complete-material-column-resume-20261129.json",
+      "blob": "986c3b2265b598da39abc33852e1b86776732167",
+      "bytes": 28620
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r825-complete-material-design-and-fixed-target-20261129.json",
+      "blob": "36e61d788503a63e1b7e57ba7dc6de21fac0e851",
+      "bytes": 27250
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r825-original-962-and-expanded-radial-strip-20261129.json",
+      "blob": "738023535fe1c6f75c65a3cb3ad04f172d44f923",
+      "bytes": 33219
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r827-complete-161-source-and-unpaid-material-transaction-20261129.json",
+      "blob": "5f080f163168b6c40384d9dea56b42ad8dd9a810",
+      "bytes": 41501
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r827-completed-129-native-unpaid-material-resume-20261129.json",
+      "blob": "1602d6ad22394892b2c4575b0d6587528743feb0",
+      "bytes": 28492
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r827-first-natural-exact-paid-cartesian-block-resume-20261129.json",
+      "blob": "ffade402caaef9f23c22599e317c0e0ca48c6faa",
+      "bytes": 26238
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r827-original-complete-disk-limited-checkpoint-trial-20261129.json",
+      "blob": "53bf42515717c7be25bb34f5ff21208896b12961",
+      "bytes": 31496
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r827-raw-R805-paid1-full-source-speed-annulus-20261129.json",
+      "blob": "29aca9b6b59cd7dbe9540c415c23d139c4dc4e71",
+      "bytes": 22895
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r827-resume-accepted-material-and-unpaid-809-ring-20261129.json",
+      "blob": "c333b9650669b447acb880e94102268425115a63",
+      "bytes": 37872
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r829-completed-140-native-unpaid-material-resume-20261129.json",
+      "blob": "e8d1f1d0ce7cf5f8abaa7d74d65f74bd81ddb5cc",
+      "bytes": 29480
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r829-first-two-window-circulation-from-actual-r827-20261129.json",
+      "blob": "53d87ab6031ad5cb88585f8b8c1ba7993bb165f9",
+      "bytes": 26097
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r836-actual-signed-row-and-trust-rejection-attribution-20261129.json",
+      "blob": "bdb1d36008c582970f3dfdce0b8a603b3fddcdb1",
+      "bytes": 24963
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r836-all-height-columns-and-eliminated-world-coordinates-20261129.json",
+      "blob": "ef918b1b6ad35df8b1d6b391f20c8dce698b59a6",
+      "bytes": 30076
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r847-full-import-closure-and-original148-material-20261129.json",
+      "blob": "da801a9ba8ac0122df207b5cd832e6469c9155cc",
+      "bytes": 31127
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r847-true-cap-scalar-and-full-material-positions-20261129.json",
+      "blob": "c4fe06e2f5f67376e0f5877aa26cb60b8d6ccc2a",
+      "bytes": 29649
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r850-authenticated-source-closure-and-original-545-leaf-state-20261129.json",
+      "blob": "e56a06a5bdcbb526d1002da7629bef00f57937de",
+      "bytes": 53767
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r850-complete-251-source-and-unpaid-material-transaction-20261129.json",
+      "blob": "8a2b7e2d1c816157331ad967de1185d128cd642f",
+      "bytes": 58293
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r850-complete-318-leaves-original-annulus-20261129.json",
+      "blob": "54f738f7a405c3ec9da8875e156fffe8852a5b89",
+      "bytes": 44212
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r850-complete-440-leaves-original-annulus-20261129.json",
+      "blob": "b22868936f57caae5941fc3d7827a10651c651f4",
+      "bytes": 48381
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r850-complete-545-leaves-original-annulus-20261129.json",
+      "blob": "ef7f86b02d7481d6d0209c9bd57bb9a10e2e5942",
+      "bytes": 51702
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r850-first-preserved-axial-coordinate-from-real-r827-20261129.json",
+      "blob": "a935b6e5e5c857d067790ad43990f567cc789d39",
+      "bytes": 38438
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r850-original-203-leaves-exact-axial-continuation-20261129.json",
+      "blob": "8a8e83833204ee5ddb42e072c7d3efd7a6a64686",
+      "bytes": 40422
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r850-original242-finite-local-reader-closure-and-complete-state-20261129.json",
+      "blob": "1a6b707563100c44a18e09e876c82b628c2c3168",
+      "bytes": 52817
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r851-first-actual-closed-Enneper-and-true-outer-material-20261129.json",
+      "blob": "55b5bfec62716fdcb5533236767f43156fce7447",
+      "bytes": 6737
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r852-complete-252-source-and-unpaid-material-transaction-20261129.json",
+      "blob": "7e2288395878ea778370a6a6682534db942e1850",
+      "bytes": 57204
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r852-complete-phase-return-from-actual-r850-20261129.json",
+      "blob": "af361cf2f7a2f5d73dee72dbc9e26043daf65071",
+      "bytes": 41974
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r852-complete408-native-validation-columns-20261129.json",
+      "blob": "a5602b03b65154334228015d76d252079e34423a",
+      "bytes": 53470
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r852-first221-material-displacement-return-recovery-20261129.json",
+      "blob": "464a3f943f8cd12fc7b1e21fb85efff8e74b3fba",
+      "bytes": 44625
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r852-original229-complete-material-column-resume-20261129.json",
+      "blob": "3cce8cdb3c782af5a68ca2bc64b19288444a6971",
+      "bytes": 49317
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r854-complete-analytic-natural-material-20261129.json",
+      "blob": "06e751b2c251105766f6a1c16be67bc79511c2ed",
+      "bytes": 30953
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r855-actual-deep-wall-and-global-material-meridian-20261129.json",
+      "blob": "85a2d50a7571c3230dfc4b6407814c32c1da7a60",
+      "bytes": 8220
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r856-closed-weighted-return-on-actual-r850-20261129.json",
+      "blob": "9571bf0b7d76fa4989869d32cb8211b6670b861f",
+      "bytes": 42804
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r856-full1431-ordered-shell-pair-continuation-20261129.json",
+      "blob": "31fa03c52895d25ba8f3b5658469b7092da13fc1",
+      "bytes": 46701
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r856-full2608-ordered-shell-pair-continuation-20261129.json",
+      "blob": "28d8e8d46026bc85591003e5e2fdc7796c75b533",
+      "bytes": 50157
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r856-full4206-ordered-shell-pair-continuation-20261129.json",
+      "blob": "e4cbf9a0fadf3c9364ff87f510bfe200652fcbbb",
+      "bytes": 53635
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r856-full5751-ordered-shell-pair-continuation-20261129.json",
+      "blob": "2351ebe60df52e1076339e03385ffb16c0caebbc",
+      "bytes": 57709
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r856-original-225-material-station-recovery-20261129.json",
+      "blob": "46a9568285e331f8545d4b215133e4d178d50674",
+      "bytes": 44425
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r857-literal-R851-two-axes-and-whole-image-20261129.json",
+      "blob": "810c486e7125836a90a0b686fbde3d7508afc6f9",
+      "bytes": 8018
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r858-actual-frozen-Enneper-continuous-ordered-balls-20261129.json",
+      "blob": "6bbeb41887a4de2396c3bbbcb400cd58d484c992",
+      "bytes": 9904
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r859-completed-Enneper-same-metric-material-clocks-20261129.json",
+      "blob": "0948cadcc7e206352e6987b426c09006ff4b7c97",
+      "bytes": 15732
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r860-first-actual-positive-meridian-closed-shell-20261129.json",
+      "blob": "794cf3eadc7cca5c31051543ddb1ea9765d1ddc5",
+      "bytes": 16230
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r861-frozen-Enneper-normal-geodesics-and-physical-shell-20261129.json",
+      "blob": "16e8b8dd1126ab4f418aced13ef81704ff1abac1",
+      "bytes": 25354
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r862-complete-paid94-ledger-and-the-original-shell-search-20261129.json",
+      "blob": "144f88de75687f69bbab03edee2c91d6006ff774",
+      "bytes": 21585
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r862-first-two-real-axes-and-full-synchronized-shell-20261129.json",
+      "blob": "5ddf828e5ec1921e8303b1057f064254708a5dda",
+      "bytes": 22582
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r862-original72-administrative-receipt-recovery-20261129.json",
+      "blob": "ebcbbd387df5b1187fbb2396e9fc9936b14bb3f0",
+      "bytes": 23951
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r862-real-signed-worlds-and-complete-shape-solver-20261129.json",
+      "blob": "456c78ba1dde64eae06357f444fd30107aeed5de",
+      "bytes": 19597
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r862-restored-original100-runtime-and-shell-search-20261129.json",
+      "blob": "4c869aba0804f4edbd2508ff18f04ddc65e84044",
+      "bytes": 23362
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r862-three-original-differential-components-20261129.json",
+      "blob": "019aaab1d458ca7cc774fe5c2e444bc8f8c4d708",
+      "bytes": 16833
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r864-actual-physical-harmonic-shell-20261129.json",
+      "blob": "04350ce779b6e265c4edd12b5b6e5558d56aa6cd",
+      "bytes": 29083
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r865-two-received-complete-worlds-and-broad-bottom-20261129.json",
+      "blob": "5f41d016dad985fe0be39ebe2f5c00bdadeb36bf",
+      "bytes": 25153
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r873-two-native-images-and-all-Euclidean-alignments-20261129.json",
+      "blob": "5368a53255aa1c196eef2e3a9dc05fff8e6b524e",
+      "bytes": 27017
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r874-actual-central-material-and-exterior-20261129.json",
+      "blob": "998015a3b434b80260126ad6741000db1f05f9c7",
+      "bytes": 8698
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r876-both-original-stage-observations-and-the-unfinished-column-20261129.json",
+      "blob": "23112ca078098914f6c1f761dc69b95c0b840529",
+      "bytes": 35789
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r876-restored-seventeen-on-the-original-protected-material-20261129.json",
+      "blob": "555f4cf3041487ee9fb147a9bb993e85e78afc41",
+      "bytes": 33485
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r876-smooth-clock-full-shell-on-the-protected-r889-material-20261129.json",
+      "blob": "1f40bfbbab7636944f89912a0d1bbe09f90c9b37",
+      "bytes": 28985
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r877-actual-two-arc-and-long-negative-shoulder-20261129.json",
+      "blob": "7b0cfbd2cecfb2e96e7d02b1d71a0763ee185d83",
+      "bytes": 7978
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r879-positive-clock-and-complete-native-recovery-20261129.json",
+      "blob": "c38bdf8b9fd16455ecd6991cc8a334a71e323b77",
+      "bytes": 37772
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r879-two-completed-worlds-and-full-new-material-20261129.json",
+      "blob": "d9ef327d4a8a181b28af1cae5beede6b98f6b5be",
+      "bytes": 35956
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r880-true-four-materials-and-static-chord-curvature-budgets-20261129.json",
+      "blob": "aed55c3aa3d876c3b0976caba8697c74a38a5361",
+      "bytes": 17233
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r881-actual-finite-amplitude-marked-circles-20261129.json",
+      "blob": "6e2a4a9ac679d8e3a3c9cde3c263dc22cb722661",
+      "bytes": 10520
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r884-fully-marked-cone-and-two-actual-shoulders-20261129.json",
+      "blob": "aa141e941118e7245a00439c6fe6f6897b2ed857",
+      "bytes": 44840
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r885-full-marked-mirror-cylinder-material-and-shape-20261129.json",
+      "blob": "621d51baa21884186041546591836c4da50101c2",
+      "bytes": 7764
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r888-displaced-asymmetric-oval-and-whole-shell-path-search-20261129.json",
+      "blob": "98ed8981f7fa7dbfe0da61145f39b3262c24de6e",
+      "bytes": 9565
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r890-whole-support-hard-disk-development-20261129.json",
+      "blob": "6eabf695504394b220ed92625834c98284a0376c",
+      "bytes": 13183
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r891-closed-shell-separator-and-true-metric-search-20261129.json",
+      "blob": "c49f48ad30e28296e82052348e88b63913b4ffaa",
+      "bytes": 16074
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r892-whole-thermal-shell-and-frozen-three-component-material-20261129.json",
+      "blob": "579ae8a30b02105326f28868291d7a54d7d4283f",
+      "bytes": 20363
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r893-complete-stationary-and-active-material-20261129.json",
+      "blob": "a4464faf00ed0f3bd100faa9553479409d1cd141",
+      "bytes": 50717
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r894-actual-top84-natural-energy-cell-continuation-20261129.json",
+      "blob": "3b452738761574a6575ac3980f8ba81321bc992f",
+      "bytes": 22118
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r894-actual-whole-cap-free-capacity-and-hard-registered-world-20261129.json",
+      "blob": "875046e6a4af9d757f66f7b2bfb0335cfee5b171",
+      "bytes": 24238
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r894-whole-raw-top-circle-massive-response-20261129.json",
+      "blob": "6d860d900215310c2a7c4aaaffd1fa76e8677441",
+      "bytes": 19749
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r896-actual-coaxial-complete-return-and-moving-waist-20261129.json",
+      "blob": "d1340bac70a37f9d40c43b524b966533317cb91c",
+      "bytes": 23151
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r897-complete-two-unfilled-wings-and-centered-annulus-20261129.json",
+      "blob": "38e8b98cb513c6493c7b4e678d7bc65bb0d2be53",
+      "bytes": 26498
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r897-original113-repaired-primitive-continuation-20261129.json",
+      "blob": "7c8b2ff1e478a109f0ad0d3292fc3754b3c6db5b",
+      "bytes": 29008
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r901-complete-deeper-stationary-and-active-material-world-20261129.json",
+      "blob": "f21034ed940fb9e5bb511a3f1741a6e8254e4320",
+      "bytes": 34047
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r906-registered-R895-active-worlds-and-new-equatorial-band-20261129.json",
+      "blob": "71338881a340652cb97e0085996f4882004f41a0",
+      "bytes": 63663
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r906-resume-177-original-deeper-shell-checkpoint-20261129.json",
+      "blob": "04c81c7cf0999833806705017d4371eaef5ed37d",
+      "bytes": 65119
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r907-complete-isometric-collar-boundary-traces-20261129.json",
+      "blob": "18943ddb6254d4284f41e5d198720efb6f2f0cde",
+      "bytes": 4695
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r908-four-independent-compensated-characteristics-20261129.json",
+      "blob": "cca2169194b763e19d62dec94645265e6e5ed158",
+      "bytes": 8651
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r912-actual-displaced-and-folded-one-connector-20261129.json",
+      "blob": "dcb2ffb1b40b2b26c37a71f313a6b764bc6cc9ef",
+      "bytes": 26353
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r912-actual-meridian-projected-entire-original-connector-20261129.json",
+      "blob": "f59a8f71da93343bd0406130c50de23fff04fbd5",
+      "bytes": 29284
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r913-complete-deep-shell-and-bounded-two-merit-directions-20261129.json",
+      "blob": "1bac1ad8d845fbc1d611cc6d63572b8ad8d9e6bb",
+      "bytes": 38217
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r925-actual-nonrigid-waist-and-asymmetric-cap-entire-killing-field-20261129.json",
+      "blob": "62b3178dab47ed8b8c29f76dbb8196bdd703725a",
+      "bytes": 29403
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r929-immediate-joint-search-on-the-broad-shoulders-20261129.json",
+      "blob": "2ce0a860f1cb79c396210624d074b4a39773eb7b",
+      "bytes": 97226
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r930-actual-full-periodic-action-and-scalar-killing-bridge-20261129.json",
+      "blob": "0fdfaf6a517e5971bb382230860aa3d0edc1230f",
+      "bytes": 31186
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r931-bounded-coordinate-whole-shell-descent-20261129.json",
+      "blob": "c7c1a22fd9c1dd3f5692e8cf61b2cd5c0e802e7d",
+      "bytes": 6441
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r931-direct-signed-arch-physical-solve-20261129.json",
+      "blob": "d9d85fd22b962d3f1d0ac84319eea5feb0a9cf25",
+      "bytes": 5178
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r931-first-public-ninety-exact-controls-20261129.json",
+      "blob": "e95e147913c2d733ab570e3be01e712be6a9644c",
+      "bytes": 4555
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r931-resume-with-declared-material-labels-20261129.json",
+      "blob": "9eb8528f9a4d3b813dfddf3d6411277b80cf463a",
+      "bytes": 7588
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r932-actual-released-ports-and-full-closed-shell-search-20261129.json",
+      "blob": "c8d08d25808e55bccb016a7ccbc3142cd3814d93",
+      "bytes": 35752
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r932-first-public-verification-of-the-whole-marked-world-20261129.json",
+      "blob": "c3723a84d6b4cc54a9bc6d736b001b2a7df21395",
+      "bytes": 4046
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-a-curvature-measure-preserving-mother-from-58-real-shear-updates-20261130.json",
+      "blob": "a7d9b944fea2c4d58c65f72658f9a1a71c9bb662",
+      "bytes": 6709
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-a-short-rigid-collar-with-the-curved-disk-and-a-free-outer-rim-20261130.json",
+      "blob": "318ec5c450cc14ac1fe6a64e8ada9ac1f900b53f",
+      "bytes": 8964
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-affine-XYZ-and-two-projected-bridges-vs-the-whole-opposing-shell-20261130.json",
+      "blob": "49a52bea2b37881aab27a08a7a09de1287713f42",
+      "bytes": 18369
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-binary-meridian-and-upper-pose-20261130.json",
+      "blob": "75d655de8ef1c40bed8dc4ec8913e2d334308637",
+      "bytes": 880
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-both-hard-piece-empty-ball-branches-20261130.json",
+      "blob": "0206894078a33a54a87d1279abf9e463be9d55a5",
+      "bytes": 1226
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-both-ordered-all-time-distances-on-the-registered-constant-amplitude-shell-20261130.json",
+      "blob": "cbe35bfbf9576d240897dda05f292d2309144f4c",
+      "bytes": 1748
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-broad-inclination-and-coupled-time-meridians-20261130.json",
+      "blob": "05ec73d74941aafa41df3a042248186e69439df1",
+      "bytes": 10577
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-change-the-physical-rulings-and-both-hard-opening-angles-20261130.json",
+      "blob": "759a46e1a0f124cb474b9d2c1871660f0a36a4a5",
+      "bytes": 11964
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-characteristic-repair-and-complete-period-physical-shell-20261130.json",
+      "blob": "91e3bc0bdfe4a92a6cf9df1e7c28e1cd912893ae",
+      "bytes": 13464
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-common-Cartesian-directions-on-the-actual-registered-shell-20261130.json",
+      "blob": "70f6399595778c3919c11dab8fe19f06b8b4595a",
+      "bytes": 9285
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-complete-hard-end-meridians-20261129.json",
+      "blob": "fb056e174d4cbed625e161650cfb7724ba602c4c",
+      "bytes": 1083
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-complete-hull-support-and-local-jets-from-the-51-state-20261130.json",
+      "blob": "fdc767c067f94c6168b56d09d3ecbe9c1bb62ed7",
+      "bytes": 3643
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-constant-positive-amplitude-whole-orbit-from-the-registered-initial-shell-20261130.json",
+      "blob": "1b63f48f5245d01f847106c8caef76d7dc9c0773",
+      "bytes": 1879
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-continue-the-actual-123-updates-with-spatial-transverse-sections-20261130.json",
+      "blob": "f0d1ca92d5c76837e0ba6e93c574b57bec626fcf",
+      "bytes": 5983
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-continue-the-helical-sphere-with-two-closed-unit-speed-rotations-20261130.json",
+      "blob": "d9b3fb3c02bdca4b81f7f15fb744aca48ec9a47e",
+      "bytes": 6726
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-continue-the-posed-sector-with-true-inner-circumferences-20261130.json",
+      "blob": "9017b37e3cc1d31feb84e87fbc3d010ffb59faf5",
+      "bytes": 6998
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-continue-the-twenty-step-turned-back-sphere-and-its-wider-turn-20261130.json",
+      "blob": "0c64b92c830f2825b99817a324d140c99533f263",
+      "bytes": 4276
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-continued-outside-witness-locations-20261130.json",
+      "blob": "f0c2bc335e297c507d3b2dcaf4d9ccbaf2d6f9bf",
+      "bytes": 1487
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-entire-two-bridge-search-after-the-original-right-circle-check-20261130.json",
+      "blob": "ccffebfbff8b68c8365a1c9282e632395c10e8f6",
+      "bytes": 14121
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-finite-curvature-and-compact-tangent-repairs-20261130.json",
+      "blob": "6f96b99b56308cd7f6d1a48a0dbbd06b9897ae1d",
+      "bytes": 7597
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-fit-the-actual-145-step-translating-sphere-with-second-order-gauss-frames-20261130.json",
+      "blob": "eb853b4a2b1cce14a45045236b01f3df817abb23",
+      "bytes": 9247
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-fit-the-thick-helical-sphere-on-its-initial-fixed-form-20261130.json",
+      "blob": "3e67d1209cc5033a476b96a5f91bd95e5ec1503e",
+      "bytes": 5143
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-four-moment-finite-slope-on-the-whole-shell-20261129.json",
+      "blob": "36ab677fcf12525d254274e5a7db738fc500b7b5",
+      "bytes": 8838
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-free-the-witness-radius-on-a-whole-spherical-cone-20261130.json",
+      "blob": "aea3088c241aeba1dfe89fb2310af20afff1fd23",
+      "bytes": 8610
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-full-period-codazzi-lift-and-complete-closed-shell-20261130.json",
+      "blob": "4d58fcb477545e4e6e97387cde20f69ff342b5c3",
+      "bytes": 11277
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-global-polar-first-bridge-and-second-spatial-steps-20261130.json",
+      "blob": "b68e057bc59827e7ff6f31f639ae408d4267f435",
+      "bytes": 11233
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-globally-sheared-central-latitudes-and-curvature-area-from-103-actual-updates-20261130.json",
+      "blob": "0f3ea5783f6408de9b516a8b5a3cc86844d72957",
+      "bytes": 6414
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-half-disk-overhang-with-both-center-budgets-20261130.json",
+      "blob": "910a13014f069f080e5a90996907ef11fb61ec90",
+      "bytes": 2996
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-independent-upper-rigid-pose-on-one-complete-reference-20261130.json",
+      "blob": "2813b61cd4528a1389be5fa9a4b6cb48feab1274",
+      "bytes": 4355
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-infinite-periodic-curvature-and-direct-actual-cartesian-shell-20261130.json",
+      "blob": "576662d8eda79effaea58018b7359c8fdaf81ad2",
+      "bytes": 11329
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-local-curvature-recovery-on-both-returned-turned-back-spheres-20261130.json",
+      "blob": "d8ef38c637494dbc47e492b9012e852fa993830b",
+      "bytes": 6708
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-material-alignment-and-meridian-moments-on-the-complete-earlier-hinge-sphere-20261130.json",
+      "blob": "5a0fc2e001c0a54ddf3d6fb034eb7175dbd4c998",
+      "bytes": 13041
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-measured-orbit-and-ninety-buffered-Cartesian-columns-20261130.json",
+      "blob": "928ff35c9c720475fa0f0a18292de10809bc0102",
+      "bytes": 2167
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-move-the-nonplanar-center-and-both-material-shoulders-20261130.json",
+      "blob": "71f5e9d61499b728f121b5fd0d74d0977fc4c58a",
+      "bytes": 12257
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-moving-pole-codazzi-and-full-period-material-shell-20261130.json",
+      "blob": "27784ea966764058bba4e067ef8fba283c490f28",
+      "bytes": 12416
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-new-earlier-hinge-two-hard-disks-and-full-original-metric-20261130.json",
+      "blob": "165e679b2b05bb1eed930a0af059abee79cdbb4c",
+      "bytes": 11850
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-one-real-upper-pose-and-a-complete-second-order-shoulder-20261130.json",
+      "blob": "9d3027aa73d552af2e4082c5a8ca079054a1cf0e",
+      "bytes": 7968
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-periodic-darboux-equations-on-one-complete-marked-shell-20261130.json",
+      "blob": "7556fe2e11c4f287b061737eff50d6a9c6c872a8",
+      "bytes": 9038
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-pointwise-gauss-and-both-integral-codazzi-conditions-20261130.json",
+      "blob": "580ce4a70f9b8c118d08038f782553e0e37aaf7c",
+      "bytes": 12028
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-pose-a-local-flat-sector-at-the-attained-hard-ball-location-20261130.json",
+      "blob": "3a107572602780aed9cf0391782a32702e076b67",
+      "bytes": 6008
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-positive-branch-darboux-refinement-and-true-independent-endpoint-20261130.json",
+      "blob": "695b45ba88ec98c9baa55d4907b94effa0a5c12e",
+      "bytes": 1702
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-rank-one-tests-on-the-actual-projected-horizontal-map-20261130.json",
+      "blob": "eed6be67242fe0a53325f611eb8dab2984fb7627",
+      "bytes": 1243
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-registered-Cartesian-steps-on-the-measured-single-clock-shell-20261130.json",
+      "blob": "cd8271647b3aebe3d9741b87ff3f84cb3e89110b",
+      "bytes": 5047
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-registered-darboux-shooting-and-transverse-gram-expansion-20261130.json",
+      "blob": "f4ac301cd484e02919733d73eedda7016b568f1c",
+      "bytes": 922
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-registered-geodesic-moments-and-702-real-shell-columns-20261130.json",
+      "blob": "87c3a113311e218cf87c9eff33ccab85a7d53443",
+      "bytes": 4631
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-registered-middle-ring-two-bending-planes-and-ordered-empty-balls-20261130.json",
+      "blob": "3bb8c5669d2b4e06082761fd2afb7a207e38ceae",
+      "bytes": 4980
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-release-both-upper-end-patches-of-the-103-update-strip-20261130.json",
+      "blob": "a01da29d0771d074a6061695968e29d5571e5ab3",
+      "bytes": 6392
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-resume-sixty-registered-cartesian-controls-with-a-serializable-location-20261130.json",
+      "blob": "687f081404df5f9b6fb5cd4bbaeb98057cf428f9",
+      "bytes": 14950
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-retained-height-directions-and-the-actual-binary-clock-20261130.json",
+      "blob": "7367a623ecf13099a784e5cadfb59d2e4b1d3965",
+      "bytes": 12430
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-same-ray-across-the-resolved-metric-collars-20261130.json",
+      "blob": "f250d38329361da47ad11d3e35d7a5ff12177b4f",
+      "bytes": 1517
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-simultaneous-central-shape-and-two-wing-steps-20261130.json",
+      "blob": "8dae7f1455827a89346e104e83ba4739fbf8f4da",
+      "bytes": 9886
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-solve-the-complete-sphere-with-a-continuously-bending-disk-20261130.json",
+      "blob": "c77769e8ca47c2e54a109f6b3f69d83f211e39e2",
+      "bytes": 2473
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-spatial-registration-and-independent-cartesian-marks-on-the-full-shell-20261130.json",
+      "blob": "d97417abcf170d82dd621fd9af038668c3bd4f20",
+      "bytes": 14473
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-supported-lower-rings-and-positive-normal-height-from-the-121-change-sphere-20261130.json",
+      "blob": "003d8f4ccec466cc9091771d8000dfac03468277",
+      "bytes": 8077
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-the-complete-normal-return-and-registered-material-time-nodes-20261130.json",
+      "blob": "192084b5276efcda171e2af3e2f0d06372dc1526",
+      "bytes": 8999
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-three-angular-moments-and-a-true-positive-clock-on-the-entire-marked-shell-20261130.json",
+      "blob": "7b79c925169f0e4d7fbabb71b857fabc494144a0",
+      "bytes": 15527
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-three-horizontal-layer-families-from-the-real-weak-sphere-20261130.json",
+      "blob": "b6516a491cf3b5e82770baaf51efb895756ef800",
+      "bytes": 6009
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-three-turning-planes-and-simultaneous-sector-bounds-20261130.json",
+      "blob": "8a278368b30bd7975302cf85fdf5de7207d6b014",
+      "bytes": 871
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-translating-full-turn-and-transverse-loops-on-the-initially-folded-metric-20261130.json",
+      "blob": "52e92beaff1d3a988ba5f100e12bfd89e74917a0",
+      "bytes": 3972
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-true-cone-and-two-bridge-projection-determinants-20261130.json",
+      "blob": "39c10643189832089b3c5f49a5e9b1d58cd52336",
+      "bytes": 9710
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-true-initial-diameter-from-the-correlated-quarter-coordinates-20261130.json",
+      "blob": "0a290d4ae773009d2fe81e3f5e82567b95451e84",
+      "bytes": 1083
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-turned-back-complete-material-sphere-with-released-lower-turn-20261130.json",
+      "blob": "b87b50c35a447a2244bfffb2d08c5f282e146cca",
+      "bytes": 3317
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-two-cartesian-ring-fields-on-the-complete-buffered-shell-20261130.json",
+      "blob": "ecee5bf6dddf254ff32b26368882fe9481b8ebf6",
+      "bytes": 17831
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-two-complete-turned-strip-spheres-on-one-new-initial-metric-20261130.json",
+      "blob": "8432e40ac1eea97a9af30442102d44c51b3caf4d",
+      "bytes": 4729
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-two-curvature-buffers-and-three-registered-shoulders-20261130.json",
+      "blob": "a1e105dc349d9c78966ee86aa1093c4eafb578f4",
+      "bytes": 14851
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-two-grid-descent-on-the-periodic-darboux-closed-shells-20261130.json",
+      "blob": "ccf2487252fa914dc1179be5a57b86982b78aef2",
+      "bytes": 9926
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-two-hard-end-Cartesian-fields-and-one-clock-on-each-buffered-bridge-20261130.json",
+      "blob": "8c85f1f45232f6b2d7377c3a0d64169de72abdd8",
+      "bytes": 2223
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-two-projected-bridges-with-the-actual-six-jet-radial-blocks-20261130.json",
+      "blob": "66968401aacaff1efcc04e5b9e9776cb8048b69a",
+      "bytes": 15385
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-two-three-dimensional-endpoint-moments-at-the-middle-lobe-20261130.json",
+      "blob": "778e9471b6258fcd1775d1a161f283a76613227a",
+      "bytes": 2858
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-two-warped-projection-bridges-and-real-shell-20261130.json",
+      "blob": "dffa1750c6b89949031c1365a59c5808c5159242",
+      "bytes": 12886
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-vertical-height-directions-and-both-ordered-shell-partners-20261130.json",
+      "blob": "fd6de8293ce988144b71e2b69a1ade0ad311d50b",
+      "bytes": 11214
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-weakly-bent-initial-metric-and-released-sections-20261130.json",
+      "blob": "5d258805395d90e85721099991f17eb4ca0d7f30",
+      "bytes": 4405
+    },
+    {
+      "path": "topics/visible-flex-new-mechanism/computations/request-r938-whole-shell-with-two-registered-meridian-fields-20261129.json",
+      "blob": "e622b45b0f5ea7353d938374fbd480270b0c1e71",
+      "bytes": 8225
+    }
+  ],
+  "maximum_topic_bytes": 200000000,
+  "minimum_gain_bytes": 250000,
+  "no_string_number_token_or_order_changed": true,
+  "no_old_scientific_workflow_should_be_triggered": true,
+  "exact_original_bytes_remain_in_the_registered_git_parent": true,
+  "generated_output_to_remove": {
+    "path": "topics/visible-flex-new-mechanism/computations/20261207-fifty-nine-general-coordinate-updates-on-the-new-complete-carrier-result.json",
+    "blob": "0c4f742a9f3712762c233364bd89c06adb64a948",
+    "note_path": "topics/visible-flex-new-mechanism/notes/2026-12-07-fifty-nine-general-coordinate-updates-on-the-complete-new-carrier-improve-the-expansive-error-but-not-the-compressive-extreme.md",
+    "note_blob": "40dc277400536079d8a470e179314603e39ba03e",
+    "config_path": "topics/visible-flex-new-mechanism/computations/20261207-actual-general-sphere-coordinate-field-on-the-new-complete-nonconstant-carrier.json",
+    "run": 47846138434,
+    "trigger": "1c1b157ae8a29f215179bc8fad0433ad07cd2ffc",
+    "source_blob": "8c9211c01dc3e54a4c5489cd5cbaae4b9e25e00a",
+    "config_sha256": "424437aa4808e682bd07055835056afc47cd5d43ed1aed1e89546a843cf950f9",
+    "output_artifact_sha256": "9ab96726c70f67b2b995cec494ba5cb8311a59969a8d10da9014acfb44673146"
+  }
+}

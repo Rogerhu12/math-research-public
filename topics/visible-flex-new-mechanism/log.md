@@ -201,3 +201,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 2026-12-08 15:11:12 UTC / Astra-new-mechanism-4fe8b2c7-20261202：证明exp(h)/r²联合凸的真曲率内门，启动唯一480728实返后的F标量流/Q64/ρ/D完整后继；新整径Arb先于原物理门，不减任何原几何门。改 .github/workflows/actual-scalar-flow-with-whole-target-curvature.yml；实际同点初物共享一次全检查，并保全最近足供续算。
 
 - 2026-12-08 15:16 UTC，C / 公布完整17时材料图102步和独立65时实价、另一固定g物形0接受；同一8+2+4物的完整世界六迹/连接差进入后继。见[实物](results/R940-a-full-anchored-material-atlas-reduces-the-four-step-torus-spectrum-and-a-curvature-compatible-target-rejects-its-first-world-step.md)及[连接引理](results/R940-one-nontrivial-holonomy-loop-and-the-integrated-connection-difference-control-a-common-torus-metric.md)。
+
+- 2026-12-08 15:38 UTC / Astra-new-mechanism-4fe8b2c7-20261202：#57于15:19:23触发共享限流，15:31:24根独探恢复，双README未变；真partial pull/native持续。新增.github/workflows/compact-retained-old-json-layout.yml维护379份11月旧请求的词法空白与1份可重算输出，原参数/历史字节保留，skip-ci不重放科学；曲率耦合48090461663仍仅待真实几何父，继续全域法管与共同g。

@@ -1,0 +1,53 @@
+name: Compact only the layout of retained old request definitions
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261208-compact-only-the-layout-of-the-retained-november-requests.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  exact_json_layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_compact_old_json_layout_without_changing_any_definition_or_replaying_science.py
+            /topics/visible-flex-new-mechanism/computations/20261208-compact-only-the-layout-of-the-retained-november-requests.json
+      - name: Check the exact triggering maintenance source
+        run: |
+          python3 - <<'PY'
+          import hashlib,os,subprocess
+          from pathlib import Path
+          name='topics/visible-flex-new-mechanism/scripts/r940_compact_old_json_layout_without_changing_any_definition_or_replaying_science.py'
+          raw=Path(name).read_bytes()
+          expected=subprocess.run(['git','rev-parse',os.environ['GITHUB_SHA']+':'+name],capture_output=True,check=True).stdout.decode().strip()
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==expected
+          compile(raw,name,'exec')
+          PY
+      - name: Retain exact JSON definitions and publish one ordinary skip-ci commit
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python3 topics/visible-flex-new-mechanism/scripts/r940_compact_old_json_layout_without_changing_any_definition_or_replaying_science.py \
+            topics/visible-flex-new-mechanism/computations/20261208-compact-only-the-layout-of-the-retained-november-requests.json
+      - name: Preserve only the native maintenance receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: exact-old-json-layout-maintenance-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-json-layout-receipt/
+          if-no-files-found: warn
+          retention-days: 30
