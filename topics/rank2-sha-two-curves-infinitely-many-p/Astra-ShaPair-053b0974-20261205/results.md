@@ -398,3 +398,10 @@
 第133：同一Igusa参数把两原Robert代数关系严格转成有界测度的加法卷积；原unit Mellin二阶测试的最高Mahler指数恰3(p−1)，最高换元系数乘真单位。高p块由Cartier给出全部219极点幂和、137互补jets及必要double项。16个真实有限域稳定子候选证明137函数逐一分离全部41472个219极点，故两原函数生成整个偶商函数域；单块无长零仍不能消去完整原式的其余项。
 
 [完整证明](proofs/R57-one-hundred-thirty-third-supplement-the-original-quadratic-mellin-moment-under-the-robert-change.md)。
+
+
+## 第134补篇：原完整色积经倍点落在两真Lang群
+
+第134：原h=k颜色在真实E1的i与全E1[2]作用下保持，两个实际二同源复合为倍点；全部原线严格降到两真±Lang群的显式子集K±。完整原96根B*等于固定G在全部±点对上的乘积，唯一短轨T0给实际−35/97而非其平方。原物理坐标、两个Frobenius号和所有反格点保留，尚未与同弦的完整Lang积比较。
+
+[完整证明](proofs/R57-one-hundred-thirty-fourth-supplement-the-complete-original-product-on-two-actual-lang-groups-after-doubling.md)。

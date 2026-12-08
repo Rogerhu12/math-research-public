@@ -24,7 +24,9 @@ root唯一tree/ref/issue写者；original追完整原四色函数，literature�
 
 第132：同一实际T+ involution把完整原色选集与反Lang乘积放进显式Dickson核，目标滤波又由原q挠上的两真实Weil半迹读取。整Paley逆在Fq×无研究p分母；全部二次切片乘积对充分大q联合生成全Fq×，删去任意固定数标签仍如此，奇素有统一约半log₂q支持下界，2单独处理；原色系数另有精确二阶矩及p>√q时49/64供给。仍未给原指定加权点积非零。 提交dfe4282a082bbc8ae7f635e87d55fb0f125c79d8，issue85评论7533973698；root/original全文独审，root亲核原文Weil界及157全格/完整Paley证书。
 
-第133：同一Igusa参数把两原Robert代数关系严格转成有界测度的加法卷积；原unit Mellin二阶测试的最高Mahler指数恰3(p−1)，最高换元系数乘真单位。高p块由Cartier给出全部219极点幂和、137互补jets及必要double项。16个真实有限域稳定子候选证明137函数逐一分离全部41472个219极点，故两原函数生成整个偶商函数域；单块无长零仍不能消去完整原式的其余项。 本提交；root/global全文独审，global独立Fq²算法与root整表复算全同。最高项并非自由变量，低块和其他极点仍可能相消。
+第133：同一Igusa参数把两原Robert代数关系严格转成有界测度的加法卷积；原unit Mellin二阶测试的最高Mahler指数恰3(p−1)，最高换元系数乘真单位。高p块由Cartier给出全部219极点幂和、137互补jets及必要double项。16个真实有限域稳定子候选证明137函数逐一分离全部41472个219极点，故两原函数生成整个偶商函数域；单块无长零仍不能消去完整原式的其余项。 提交e6ea43c9389a425dc8fc3463600327ff7a72f432，issue85评论7534154593；root/global全文独审，global独立Fq²算法与root整表复算全同。最高项并非自由变量，低块和其他极点仍可能相消。
+
+第134：原h=k颜色在真实E1的i与全E1[2]作用下保持，两个实际二同源复合为倍点；全部原线严格降到两真±Lang群的显式子集K±。完整原96根B*等于固定G在全部±点对上的乘积，唯一短轨T0给实际−35/97而非其平方。原物理坐标、两个Frobenius号和所有反格点保留，尚未与同弦的完整Lang积比较。 本提交；root/global全文独审，根独立34线/68提升/全部4纤维与短轨证书通过。
 
 ## 原对象与正在继续的缺口
 
@@ -52,6 +54,6 @@ native最近23:05:33仍不可用；最后路径/tmp/sha-pair-053b0974-public-183
 
 H<10KB、MD<100KB、log≤四内容行。根12无独立批准冻结，17 native优先与小文本回退，18专职global。只本会目录，凭据只CLI瞬时；不得写文件或提交。22:19:35共享REST403后全组退避，22:35:10单probe恢复，期间保全文继续推导。22:10题名前缀检索无新增issue；84根查22:07仍201评论，已登记2098f8fd/7528822908沿用。
 
-- api_fallback_checked_commit: 1f9811cc603800c7ced31685882924beeee86491
-- api_fallback_checked_utc: 2026-12-08 23:06:09 UTC
+- api_fallback_checked_commit: 9637e2682d48357bef975a239fa06b5c34360af9
+- api_fallback_checked_utc: 2026-12-08 23:06:51 UTC
 API fresh parent and rule-blob check; this is not counted as a git pull.
