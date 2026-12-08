@@ -1,4 +1,4 @@
-name: Direct both signed focal matrices over the full actual endpoint tori
+name: Evaluate the original endpoint focal matrices with the repaired physical oracle
 on:
   push:
     branches: [main]
