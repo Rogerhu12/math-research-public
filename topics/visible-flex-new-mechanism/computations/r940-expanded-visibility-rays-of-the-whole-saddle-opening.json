@@ -1,0 +1,12 @@
+{
+  "source": "318b2b2cd04520ce58b32351bd8439737c6e78e9",
+  "baseline": "675214e29db611ae364c785f6d12703204ebe906",
+  "previous_actual_candidates": 16125536360,
+  "previous_run": 47964901024,
+  "hard_material_sites": 12709,
+  "smooth_scale_R": 0.49,
+  "physical_s": 0.482,
+  "initial_closed_diameter": 4.82,
+  "continuous_radius_at_t": "B-t(R-s) for admissible centers of an r-ball",
+  "integer_rational_witness_denominator": 4096
+}
