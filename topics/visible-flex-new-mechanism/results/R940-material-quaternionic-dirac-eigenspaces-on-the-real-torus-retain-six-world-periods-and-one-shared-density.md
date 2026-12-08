@@ -1,0 +1,17 @@
+# Material quaternionic eigenspaces on the complete rational torus
+
+Fix the initial surface of [the strictly thick cropped biquintic torus](../notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md). Its two registered material coordinates \(x,y\) have period one, and \(F_x,F_y\) are imaginary quaternions. Set \(a=|F_x\times F_y|>0\) and
+\[
+D_Fq=(F_yq_x-F_xq_y)/a,\qquad A=\bar q\,dF\,q.
+\]
+Direct differentiation gives \((dA)_{xy}=2a\,\operatorname{Im}(\bar qD_Fq)\). Quaternion multiplication gives \(A^TA=|q|^4G_0\). Consequently a smooth nowhere-vanishing periodic eigenspinor of \(D_F-V\) for a real potential and real eigenvalue gives a closed conformal coframe. Six real integrals must vanish to integrate it to a single world position on the torus. On a closed coframe these are the three components of each of its two spatial means. Equality \(|q|=1\) gives the chosen initial metric, and constant right quaternionic phase acts by a rigid world rotation. The identity component has a periodic spin lift by lifting its path from \(q=1\).
+
+The differential identity and conformal spin transformation are classical. [Kamberov, Pedit and Pinkall](https://arxiv.org/abs/dg-ga/9610006), [Crane, Pinkall and Schröder](https://www.cs.cmu.edu/~kmcrane/Projects/SpinTransformations/), and [Chern et al.](https://cseweb.ucsd.edu/~alchern/projects/FindingConformalImmersions/) supply the smooth representation and numerical precedents. Earlier work here used Fourier spinors for closed latitude curves. This calculation uses a two-dimensional periodic generalized eigensystem with area from the actual initial surface.
+
+For each selected phase of the actual rational movie the polar tangent frames define a spatial guide for \(q\). Sign is continued through all 48 original phases. Real trigonometric trial spaces of orders \((4,3)\) and \((6,4)\) retain the right quaternionic multiplicity. The potential uses independent lower modes in both material variables. The weak stiffness is the symmetric part of the area-weighted weak Dirac matrix. Its quadrature asymmetry and the strong Dirac residual are measured separately. At a spectrally isolated four-dimensional eigenspace, after fixing parallel phase, a variation of \(V\) gives the coefficients
+\[
+\langle e_j,\dot q\rangle_a=\frac{\langle e_j,\dot Vq\rangle_a}{c_j-c},\qquad c_j\ne c .
+\]
+The implementation groups unresolved quaternionic crossings. A centered difference through the actual perturbed eigensystems checks the computed response. The objective contains the full two-column world coframe, its six means, the physical marked displacement obtained after periodic Poisson integration, and \(|q|^4-1\) at every optimization station.
+
+Between knots a common cubic time interpolant in the spinor coefficients defines the movie. Its coframe is integrated by a specified finite Fourier projection of \(A-dF_0\) onto exact periodic one-forms and then added to the original \(F_0\). Thus every reconstructed position is periodic, including when the unprojected coframe has nonzero curl or periods. The saved physical tangents, second derivatives, spectra, curvature, ordinary and opposite rolling balls, sampled movie diameters and material marks concern those reconstructed world positions. The two weak eigensystems, pointwise nonvanishing and all geometric end gates require independent checks. No closed isometric movie follows from a small weak eigenresidual.
