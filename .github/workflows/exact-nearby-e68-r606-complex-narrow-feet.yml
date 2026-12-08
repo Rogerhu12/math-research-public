@@ -1,0 +1,80 @@
+name: Price the actual narrow C2 trial on its complex reference domain
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r606-complex-narrow-feet.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complex-narrow-feet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r606_complex_narrow_feet.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r606_actual_trial_feet_and_low_error.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+      - name: Actual pull followed by both rule checks
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          python - <<'PY'
+          import subprocess,datetime,urllib.request,os,json,base64,difflib
+          def g(*a): return subprocess.check_output(['git',*a],text=True).strip()
+          head=g('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          for path,want in [('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=g('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  url='https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want
+                  req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+                  old=base64.b64decode(json.load(urllib.request.urlopen(req))['content']).decode()
+                  new=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(old.splitlines(True),new.splitlines(True),fromfile='last-read/'+path,tofile='current/'+path)),flush=True)
+                  raise RuntimeError('Changed rules: read this difference before continuing writes')
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48044857846
+          github-token: ${{ github.token }}
+          name: narrow-physical-meridian-collars-48044857846
+          path: ${{ runner.temp }}/feet/physical
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48018531793
+          github-token: ${{ github.token }}
+          name: unshifted-signed-source-traces-48018531793
+          path: ${{ runner.temp }}/feet/trace
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47949691154
+          github-token: ${{ github.token }}
+          name: r592-p46-complex-inputs
+          path: ${{ runner.temp }}/feet/base
+      - name: Consume actual narrow-collar jets in the true complex reference chart
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          python topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r606_complex_narrow_feet.py "$RUNNER_TEMP/feet" "$RUNNER_TEMP/prices"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r606-complex-narrow-feet
+          path: ${{ runner.temp }}/prices
+          retention-days: 7
