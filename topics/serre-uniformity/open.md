@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2118-one-oriented-discriminant-character-at-the-original-primes-and-both-contact-sides**（已证明）：[完整证明](results/R2118-one-oriented-discriminant-character-at-the-original-primes-and-both-contact-sides.md)。真实E0与同一Eisenstein伴侣的唯一2-marking给有向D*=−sB/(cy)，FY四根torsor识别全部G_Q首差scalar为χ_D*；原p=5/17mod24的实际Weil号精确(D*/p)，p=11/23为正，含p自身接触。true direct4使D*平方，所有opposite active q同时在每Q√−p分裂；split q的同一Frobenius范数坐标被完整4P或8P整除。8级另q1/3mod8，明确此−2分裂在Chen8参数内已内生，不重复算独立排除。附完整20k接触基础、finite-flat/Lie与全CRT证明，未界任大U或index。
+
 **R2119-a-rational-quadratic-mordell-twist-from-all-original-isogeny-neighbors**（已证明）：[完整证明](results/R2119-a-rational-quadratic-mordell-twist-from-all-original-isogeny-neighbors.md)。对任何原非整Nns异常p及实际K，所有p邻曲线的规范eta六次根使其marked点落同一C=B_(−1728Δ^ε)，按环面范数Legendre加权真下降到C^(D)(Q)，D=p* d_K^[p≡3mod4]。该点tors迫整个den(J)^(1/p)整除单一非零实分圆整数N_p≤(p+1)^((p−1)/4)；一枚p²深pole或另一真实异常r≥p即迫新指定二次靶rank>0。ε=1时与原rational标记独立。相位与所有局部深度已付；rank0特例保留R1923旧排除并自足2-descent，不宣称所有变化Δ的rank上界。
 
 **R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles**（已证明）：[完整证明](results/R2118-two-fixed-translated-divisibility-sequences-for-the-original-eighth-level-poles.md)。真Chen8分支的所有原pole由固定K=Q(√2,√3)上D:Y²=x(x²+36x+36)的两点H_T=C+T产生，I=|4k−1|且Norm B_I=|m²−3n²|_(6)′、e_q=8v_𝔮B_I，每q恰一degree-one prime。G的primitive完整基底以显式height界和六点枚举自足证明；迫(I,35)=1、9∤I，T=O另3∤I。每小除数d≤c√(PlogP)若非固定Siegel例外，即某实际q的q^floor(P/2)|I；固定k参数的大P上密度O(1/logP)，仍保留大指数两种余项。
