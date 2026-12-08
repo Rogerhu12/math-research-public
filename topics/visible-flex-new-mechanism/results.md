@@ -343,3 +343,5 @@
 - [真正物形的一步同时降低三个内禀谐面积模](results/R940-a-real-motion-preserving-world-step-reduces-all-three-intrinsic-area-amplitude-obstructions-on-the-returned-quartic-torus.md)，首末取同一平移时的[三复系数精确极大误差](results/R940-three-dependent-harmonic-area-modes-have-an-exact-translation-independent-minimax-test-and-a-physical-area-load.md)另有一条相位条件。真实两签与采样曲率通过，固定材图三Gram仍有亏空。
 
 - [完整物理Cauchy边下的变号帽定理与近似全盘度量误差](results/R940-the-complete-physical-Cauchy-collar-removes-the-curvature-sign-condition-and-two-world-jets-control-the-metric-error.md)；[四个真物理经长方程同时有解](results/R940-a-certified-negative-return-with-small-Dirichlet-potential-carries-a-complete-world-cap-past-the-convex-meridian-obstruction.md)有向回执48130974089。单条焦与整个共同g仍须满足。
+
+- [厚曲面的小Hausdorff扰动传递同一材料度量误差](results/R940-a-common-metric-obstruction-persists-on-an-explicit-hausdorff-neighborhood-of-the-complete-thick-image-family.md)。75段族的全时几何距离若至多 $149\,10^{-7}$ 倍共同reach，一ppm仍被旧46ppm证排除。三复矩的[同平移门](results/R940-three-dependent-harmonic-area-modes-have-an-exact-translation-independent-minimax-test-and-a-physical-area-load.md)也适用于尚未精确同两周期或同总面积的实际曲面。
