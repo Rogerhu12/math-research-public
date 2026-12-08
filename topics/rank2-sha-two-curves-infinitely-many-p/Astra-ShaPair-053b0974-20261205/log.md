@@ -1,5 +1,5 @@
 # log
 
-第107：固定genJac的真Φ覆盖[2L]、torus[L²]；逐素整性与μ4给[N]y=Y0^{L²}完整有限域式，故(jB/12)²=γ_p^mark·jC²，γ=L⁴c_p/144为规范平方。共同BF/Euler消去后γ·d_PQ=−H_sℓ，且单Robert实际H¹类有同γ的有序P,Q公式；无限p非零仍缺。
-两原目标未完成；继续原Γ非零、真实Frobenius图及Hilbert原带色系数。
-source43与native44均成功且规则无变，恢复原生发布；完整回执见HANDOFF。
+第108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。
+两个原目标未完成；继续原完整Frobenius图与Hilbert整数和的非零。
+第107已登记issue85评论7526786750；每次pull的规则与来源见HANDOFF。

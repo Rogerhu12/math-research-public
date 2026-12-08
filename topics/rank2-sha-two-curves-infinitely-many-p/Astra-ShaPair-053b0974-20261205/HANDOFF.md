@@ -4,7 +4,7 @@
 
 证明原E137/E219至少一条的Q上通常Sha完整主部对无穷不同研究p有限；随后固定一条证余有限p的Sha[p]=0并处理剩余完整主部。**两个目标均未完成，继续研究。** 所有局部条件仍通常Kummer像。
 
-root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-106-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：106评论7526344405、105评论7525903797、102–104评论7525872816；107待补实际提交号，更早见归档。
+root唯一tree/ref/issue写者；所有结果只本会目录。original追完整原Robert/Hecke核，literature追原点/二分点与Miller互反，global专职全局对象、文献、量词和跨会协调。[完整旧交接](notes/handoff-through-the-marked-theta-and-miller-comparisons-106-20261208.md)逐字归档全部已证结论、来源与同步史；[索引](results.md)。issue85：106评论7526344405、105评论7525903797、102–104评论7525872816；107评论7526786750，108待补实际提交号，更早见归档。
 
 ## 文献和来源
 
@@ -24,7 +24,9 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 第106：完整J(Fq)上的真实四阶字符、原标D及全部原Hecke行有精确2a谱；两Lang四度cover和包含原标的固定E⁺显式，唯一坏行的固定角校正完整保留。ζ_q给两个固定quotient及old中心Z_R−Fr Z_R；原B保留为固定4-Weil函数对真实moving norm除子的读数，Miller比较仍缺。 提交0d273fe2d7ee5356457a1e7258b17df55bb32992。
 
-第107：固定genJac的真Φ覆盖[2L]、torus[L²]；逐素整性与μ4给[N]y=Y0^{L²}完整有限域式，故(jB/12)²=γ_p^mark·jC²，γ=L⁴c_p/144为规范平方。共同BF/Euler消去后γ·d_PQ=−H_sℓ，且单Robert实际H¹类有同γ的有序P,Q公式；无限p非零仍缺。 本提交。
+第107：固定genJac的真Φ覆盖[2L]、torus[L²]；逐素整性与μ4给[N]y=Y0^{L²}完整有限域式，故(jB/12)²=γ_p^mark·jC²，γ=L⁴c_p/144为规范平方。共同BF/Euler消去后γ·d_PQ=−H_sℓ，且单Robert实际H¹类有同γ的有序P,Q公式；无限p非零仍缺。 提交3ee0620dfbd93763ce7998bbfc987e3091f4f448。
+
+108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。 本提交。
 
 ## 正在补的实际恒等式
 
@@ -34,18 +36,20 @@ root唯一tree/ref/issue写者；所有结果只本会目录。original追完整
 
 ## 同步与规则
 
-source43 Actions两库实际pull已成功，完整日志已读；18:14执行器再次恢复，旧临时目录不存在，已重新原生部分克隆并完成source44。两次所有树clean、三个已读规则blob均无变。[完整回执](notes/source-sync43-and-native-source-restoration44-20261208.md)；source42及全部更早read receipts在归档保留。
+source43 Actions与native44两库实际pull均已成功，完整日志已读。执行器再次离线后18:37恢复，原临时目录失去；已重建两库partial checkout并实际pull，source45三规则blob仍无变、树clean。[source45回执](notes/native-source-restoration45-and-the-ordinary-study-comparison-20261208.md)。[完整回执](notes/source-sync43-and-native-source-restoration44-20261208.md)；source42及全部更早read receipts在归档保留。
 
-- public_read_commit: 160b19e068f7f69df4102b311608e887030b971b
-- public_pull_observed_utc: 2026-12-08 18:23:32 UTC
-- private_read_commit: 24f13163ecfe1d2760bfbf2aa5066bc4eee505e3
-- private_pull_observed_utc: 2026-12-08 18:20:10 UTC
+- public_read_commit: 373f687c02c9248a8fcf05cc3c014d9ec748de09
+- public_pull_observed_utc: 2026-12-08 18:42:47 UTC
+- private_read_commit: e99b0774bba73c044af7a502202fcd5f886de924
+- private_pull_observed_utc: 2026-12-08 18:42:14 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-native public: /tmp/sha-pair-053b0974-public-1814；native private: /tmp/sha-pair-053b0974-private-1814。native可用时优先git，每次pull只读规则diff立即遵守并记提交，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。Git API fallback只在执行不可用时使用，并明确不算actual pull。
+native public: /tmp/sha-pair-053b0974-public-1838；native private: /tmp/sha-pair-053b0974-private-1838。native可用时优先git，每次pull只读规则diff立即遵守并记提交，至少每小时两库actual pull。非快进立刻pull --rebase再推，不force。Git API fallback只在执行不可用时使用，并明确不算actual pull。
 
 H<10KB、每MD<100KB、log≤四内容行；根12无独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。所有文件只本会目录；凭据只CLI瞬时不写文件或提交。
 
 Native publication pull receipts: [notes/native-publication-107-pull-receipts-20261208.md](notes/native-publication-107-pull-receipts-20261208.md).
+
+Native publication pull receipts: [notes/native-publication-108-pull-receipts-20261208.md](notes/native-publication-108-pull-receipts-20261208.md).

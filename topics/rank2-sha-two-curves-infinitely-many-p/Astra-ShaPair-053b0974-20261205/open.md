@@ -191,3 +191,8 @@
 ## 第107补篇的已付接口
 
 第107：固定genJac的真Φ覆盖[2L]、torus[L²]；逐素整性与μ4给[N]y=Y0^{L²}完整有限域式，故(jB/12)²=γ_p^mark·jC²，γ=L⁴c_p/144为规范平方。共同BF/Euler消去后γ·d_PQ=−H_sℓ，且单Robert实际H¹类有同γ的有序P,Q公式；无限p非零仍缺。 仍须证明原完整乘积的Miller比较在正上密度辅助q成立，或另给无穷研究p的真实非零；本补篇不替代此前件。
+
+
+## 第108补篇的已付接口
+
+第108：真实普通研究处以trace-one integral normal basis取得free A-row，Poincaré connected splitting给实际toric单位，双division余链逐项校正并消两处extra cup；因此107规范γ的完整B/C比较去掉研究处分裂附加条件，仍未付无穷p非零。 仍须证明原完整乘积的Miller比较在正上密度辅助q成立，或另给无穷研究p的真实非零；本补篇不替代此前件。
