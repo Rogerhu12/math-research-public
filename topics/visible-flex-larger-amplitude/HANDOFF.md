@@ -2,59 +2,51 @@
 
 **未完成；Astra-larger-6b811939-20261207 / 2026-12-08 (Asia/Taipei)，进行中。**
 
-One connected closed material C² surface, one strong spatial-C² continuous family, one entire fixed g: δmat≥.2D,δE>0,all-time reach≥.1D,whole-space/time Gram≤1ppm,D=diam F0. README§5 additionally requires a true exact solution with g,physical inputs,parameters and time interval fixed while refinement approaches the original ~1e−11/machine tolerance. Bare phase preserves image. Different bodies cannot pay one another.
+Goal: one connected closed material C² surface, one strong spatial-C² continuous family, one entire fixed g; δmat≥.2D,δE>0,all-time reach≥.1D,whole-space/time Gram≤1ppm,D=diam F0. Freeze physical/metric/time inputs and refine toward the original~1e−11/machine tolerance as required by README§5. Bare phase preserves image; distinct bodies cannot pay one another.
 
-## Rules, actual pulls, preserved history
+## Rules and exact recovery
 
-Private QUEUE is in progress,commit4b44e0c870ee12afb3033e6bdf1956871055b5c0. Latest actual partial clone/pull **07:58:50UTC,38e849f61d244402ed0e837a6bae64abc3f91e65**,run47988120975/job147302735989,return0 and immediate three-rule diff0. Rules root/topic/definition remain **b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90**. Complete native polar logs additionally read07:05:47 a7d39332cad89f9941c5defb62b18c7c099eb823,return0/same rules. [Exact full previous H2f3d](https://github.com/Rogerhu12/math-research-public/blob/2f3d2b5e5ff25d8fc9769da6723f00d775f4b5e5/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every earlier actual pull/read, source closure, native budget, scientific receipt and protected obligation through H3afbe/00c4/be535/5618/f565/654/02e. Do not redo registered conclusions.
+Latest actual partial clone/pull **2026-12-08T08:15:01Z,f4bb2671d2ba3ffe5585fb220b27541690e7244c**,run47988120975/job147310859976,return0/immediate three-rule diff0. New complete native jobs also read08:01:40–41UTC,55c1d8802d170fa4fc8f61c68ad5d4fe480261dc,same rules. Root/topic/definition blobs remain b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e / 0fcd0958b4c11d310601a8add083087d6c038b90. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress.
 
-Pull at least hourly and before publication clusters; every pull/rebase,including failure,immediately compares rules and reads changes. API reads are not pulls. NFF→actual pull--rebase/rule-read/ordinary retry,never force. Native host unavailable07:57; old public-2330 git incomplete,never push its stale drafts. At07:53–07:56 the V8 runtime and stores were replaced; unreturned dense/time runs are not completed. Source/history survived and new jobs rebuild cold. REST403 recovered06:32. Continue mathematics and retry infrastructure.
+[Full previous H3ba3](https://github.com/Rogerhu12/math-research-public/blob/3ba3f689d66bdd3e25511e7cb119cbf88fd777d4/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all earlier exact reads,NFF retries,source closures,scientific budgets,failures and unresolved parents through H2f3d/3afbe/00c4/be535/5618/f565/654/02e. No registered conclusion needs repeating. [GAPS](GAPS-Astra-larger-6b811939-20261207.md),[open](open.md),[results](results.md).
 
-No runtime arrays/grids/numerical JSON in Git,including unreferenced blobs. Pure source,independent inputs,compact receipts only. Topic≤200000000B,H<10000B,otherMD<100000B. Push each conclusion. Keep root LOG untouched. [GAPS](GAPS-Astra-larger-6b811939-20261207.md),[open](open.md),[results](results.md).
+Pull hourly and before publication clusters; immediately read rule differences after every pull/rebase,including failures. API is not a pull. NFF→actual rebase/read/retry,never force. 08:09:21 conflict recovery read057e1dea578301773eff30615cd7e1cb6e8cd95a; further recovery is recorded above. Host unavailable07:57; oldpublic-2330 git incomplete. V8 replaced07:53–56; unreturned runs are not complete. No runtime data in Git,including detached blobs. Topic≤200MB,H<10KB,otherMD<100KB. Push each conclusion; root LOG untouched.
 
-## Proved scope and current alternatives
+## Proved usable interfaces
 
-R1410 gives the actual large waist/true windows; R1411 gives full nonradial Codazzi/total-H restrictions with stated time regularity. R1412 gives centered and actual positive-cap inverses under their hypotheses; no large cap closure follows automatically. R1413 excludes only its rigid-latitude ansatz. R1414 now proves K<−32 in the old finite terminal taper by outward96-bit first-derivative integration; its same prescribed waist forces CD0>11.4248. This excludes that fixedg/waist,not new metrics. Source polar_tail_certificate.js is main22d49c60; the full native cold check is now running.
+R1410 gives a complete macro waist/window; R1411 supplies nonradial Codazzi and total-H restrictions under stated time regularity. R1412 proves centered/actual positive-cap inverses conditionally. R1413 excludes only the rigid-latitude ansatz. R1414 proves K<−32 for the specified old terminal taper and CD0>11.4248 with its prescribed waist. Native full cold integer test returned08:02:29,job147304121052,price32.70957506768>32; it does not exclude new metrics.
 
-The signed-star normal-tube theorem is already R1182 (R723 allows directional Q). Reuse it; do not register it again. New C3 needs continuous all-space/time curvature and support bounds before applying it.
+**R1415 is main855fc0ae**,indexed1f86c653: whole boundary w,z plus positive azimuth/n determine one physical C² weld; winding can fix the height constant under the stated derivative sign; full u_q enters the exact positive-cap curvature disk. It is a theorem about actual isometric patches,not existence of a large cap.
 
-## D2 actual full negative band and positive return
+R1182§1 already proves the signed-star normal-tube criterion (R723 allows positive directional Q). Use it rather than registering it again; sampled curvature/support are not whole-surface bounds.
 
-Old full XYZ/g closure5f0907/e3aef7/c2ca40 gives466-ring G.022762779,CD9.951996,mark.225925D; it is off equation and its oldg is excluded byR1414. [Full fixed-body failures](notes/2026-12-08-fixed-whole-metric-and-actual-cap-return-failures.md) retains the exact cold commands and distinct inputs.
+## D2: true hard band, new whole metric, full return
 
-New main turn_prefix.js efd9fad fixes θ_s=3.4h[1−1.5S((s−.28)/.17)],R_s=hωsinθ,ω=1.28/(.88·3.4),same frozen lapse. Simpson/cubic values approximate this continuous ODE; returned p/K are not literal derivatives of the finite radius interpolant. Preserve its whole true hard sleeve through .37621423758. Corrected actual six-jets use two FFT.op(1) calls:1024/1040 G3.8564e−8,C3.40000007177;2048/1960 G9.68956e−10,C3.40000000139. Prior manual FFT.op(2) curvature claims were withdrawn; main three_gram_shape and cap-world second derivatives were unaffected.
+[Complete fixed-object failures,cold commands and native receipts](notes/2026-12-08-fixed-whole-metric-and-actual-cap-return-failures.md) keeps every word separate; the old finiteg/waist is excluded byR1414.
 
-New entire positive metric+world capture+cold entry are main b8bac1bec/d9871f905/b91fc6b536. They keep an open true collar .0142416112, then positive meridian density with exact radial moment and round tail. This is a new g. Whole Dirichlet/Neumann returns still fail; actual height derivatives,not z-only amplitudes,control the seam. Reviewed exact rim-height/curvature-disk interface is being added toR1412.
+The new turn-prefix preserves the hard sleeve through.37621423758. Corrected two successive FFT.op(1) derivatives give2048/1960 G9.68956e−10,C3.40000000139; old manual op(2) claims are invalid. Continuousg matches at.045 by the common circular germ and flat metric correction. Finite Hermite/RK ODE values are approximations,not exact derivatives of the finite radius interpolant; refine both evaluations without relabelling the word.
 
-OSC's new full actualXYZ/two radial metric functions have18 steps/651 controls after the unchanged hard band: design G.04784005,CD9.545919,mark.227079D. These are design-grid diagnostics; independent full fixed-y audit was lost at restart,not completed. Cold pure closure includes whole_turn_joint_audit.js5935d3d and fixed_band_weld.jsa8294a9,pending main/native. Later sampled K-sign islands cannot invoke R382 without an actual surviving circular sector; the original sector already closes before the first positive crossing. New metric correction is C²,not C∞. Continue actual full-g/whole geometry,not a fabricated scalar gate.
+Nine fixed-band sources/metric.shape are main **fc13ddaeb6a44648d126d38b72192bf0bf0b89f1**. circle_front/whole_turn_joint_audit.js runs20+24+28 then18steps and fixed-cap/axis/cut/651control/four-low-band dense audit. DesignG.04784005/CD9.545919 is not that pending audit. R382 needs an actual surviving circle sector. Joint metric correction is C²,not C∞.
 
-GLO also tests a genuinely flat,noncylindrical intervening ring with a new metric; only positive angular map before its first focal point is allowed. This is a changed full input,not truncation of the old simple K-root.
+New positive metric/world/cold is mainb8bac1/d9871f/b91fc6. Native240→480 job147304121183 improves capG1.80891e−4→1.81303e−5 but C4.65875→4.94704 and U seam.312655→.313494; full Neumann return remains nonzero. GLO controls the complete waist/negative shoulder/positive cap functions. OSC's distinct soft-Γ22-step design hasG.04261445/CD9.53648/mark.21118D,still Kgap5.27994; complete input/audit remains separate.
 
-## C3 coherent actual body and full movie
+## C3: actual coherent body, material motion, shared initial field
 
-The six-stage receiver13→gauss10→weak10→304×12→192×10→437×12 cold chain remains main. Selected15304B SHA256660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18 is reproducible.
+Old harmonic437 position/jet tables were interpolated independently and are not one finite C² map. The ten coherent/repair sources are mainf478154. Use the coherent spectral/quintic-Hermite position and actual cap functions; cap RK quadrature requires its own error bound. Fixed-clock position FD converges. MC.col now skips only exact zero columns (405f98b8); old thresholds are not exact smooth formulas.
 
-Old harmonic437/mother position and six-jet tables were interpolated independently; their old Gram/curvature numbers do not describe derivatives of one finite C² position. The new coherent shoulder uses one full-angle spectral/longitudinal quintic-Hermite position with actual cap functions. Its initial true body had CD10.01090768 and failed. A physical Cartesian correction of max coefficient6.80704228e−5 gives an independent1335×128 grid C2.008325032599,D0=4.924382859214313,CD9.889761366261,support.58870686 and same-material endpoint witness .995593547325=.202176308339D. These remain finite static diagnostics,not all-time reach or exact isometry.
+V8 static diagnostics C2.00832503,D4.924382859,CD9.889761,mark.20217631D refer to that runtime's cold word. **Native cold c96da1a is a distinct word**: repairedC2.0108683495,D0=4.924815932429209,CD9.903156486,shoulder support.5898449004,mark.2021585476D. Preliminary parent differences already occur in stage1; do not merge the two sets of numbers. Native selected15304B/SHA660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18 remains reproducible. SP is locating all actual parent differences.
 
-The complete ten-source coherent/repair/motion closure is main through **f47815499482a6d996500f26a8e12e6aab99304b**,under computations/reverse_6b811939. Cold entry c3_repaired_coherent_movie_case.js accepts W wide/direct; c3_coherent_protected_case.js W fd checks position derivatives. Integral-clock blob273737 retains the original world angle; old folded-clock .388 mark was invalid. Clock/cap ODE quadrature errors require separate refinement. Independent position-FD convergence is recorded in the fixed-failure note.
+Native run48015710026/sourcec96da1a:
+- job147304120658 full17 phases ended08:06:50: peakG.1931172202,peakCD0=9.9777138083,minimum sampled support.59297349,endpointmaterial.2021585476D. It fails isometry.
+- job147304121260 endpoint10+7+7 steps ended08:06:10: independentG.09424758933,CD0=9.9207754643,support.60369215. It is only an endpoint and still fails.
+- job147304121052 R1414 integer test and147304121183 positivecap240/480 both returned completely.
 
-Full new17-phase and endpoint curvature-exchange computations lost at V8 restart were never claimed returned. Native run48015710026/sourcec96da1a250f099a8dda92b27a29dfc4c5566fced now runs their complete cold budgets,alongside R1414 and240/480 new positive-cap refinements. Do not cancel prior original budgets.
+The exact transported common-A identity is recorded in previousH; quadraticA terms cancel for spatially constant O_h. Four full joint sources are main **e713e0a4e4077563ea73e9b96ac72a7a4e4666b5**. c3_joint_transport_case.js W performs13 rotation screens,152variable12steps/7phase fit,and independent17phases×(101+120)radial×54angle audit. It recomputes actualI0,D0; integrable columns preserve both cap two-jets and six material values. Full return pending; a pointwise projection or test cylinder is not the candidate.
 
-For spatially constant orthogonal O_h,O_0=I,the common A identity is
-I(Fh+O_hA)−I(F0+A)=I(Fh)−I(F0)+2sym〈d(O_h^T Fh−F0),dA〉.
-Pointwise range obstructions do not supply global integrable A. Joint residual B,all actual new initial-metric rows,D0,cap jets,marks and full temporal geometry remain necessary. Earlier A-only gain .16788→.16636 did not solve the equation.
+## Live work and capacity
 
-## Actual native returns and continuation
+Fresh run48017644377/workflow **3380dbd0966404829738ecc6f4fdae38d656ebae** runs only whole_turn_audit and transport_movie; the earlier complete four-route run is preserved. Older run48007658815 jobs147277652801(macro_three),147277652247(positive_disk),147277652605(mother_movie) remain protected original budgets; do not cancel. The old polar_world147277652589 returned07:59:06,U seam.20338. Other finished old clocks/level2/full-field/macro receipts remain in previousH and notes.
 
-Fully returned older sources retain their own identities:
-- full-field48001187512/147256423407 source59880: firstRMS36→72→144=.676629→.617222→.599727,second1.62048→1.91578→1.93664; no convergence.
-- macro-circle47999449295/147250715216 source7f115: α1.28/1.38 G.205188/.228570,CD9.37486/9.81033.
-- cap-clocks47999449295/147250714888 naturally ended07:35:38: independent scalar-clock unitRMS1.01406; optimizing two cap speeds still fails.
-- macro-design48001187512/147256423852 ended07:42:47: full24steps actualG.04450043916,CD9.97735398,mark.22618558D.
-- polar-world48007658815/147277652589 ended07:59:06:320→640 realG1.6272e−4→7.6076e−6,actualC3.92043→4.07631; U seam stays.20338.
+Native exact incremental Git census atc96da1a independently reproduced199982656B using baseline59880eb9/count199984085 and63 full-entry changes. Track subsequent real byte deltas only. Current before this H replacement:199994285B. Run125 and135 administrative retirements net−24963/−37397B preserve their whole fixed manifests,unchanged readers,complete original science inputs/results and isolated execution rules; see their notes. Previous capacity obligations remain in fullH.
 
-Older run48007658815 still has147277652801 macro_three,147277652247 positive_disk,147277652605 mother_movie. New workflowc96da1a uses an exact Git byte delta from completed59880 census199984085B,avoiding downloading every old data blob before science. It preserves all original numerical budgets.
-
-Current tracked topic before this H replacement:199945259B. Completed administrative Run125 note afab51ac/manifest deletion43a7a63f net−24963B preserves whole fixed manifest b91fc6,unchanged reader and all scientific sources/inputs/results. Run135 administrative note d758d113/manifest deletion77706e22 net−37397B preserves the complete c96da1a history,unchanged reader and all isolated scientific inputs/results. Earlier132/68etc remain fully bound in previousH. Only actual changes count.
-
-Protected Run148/150/152/153/165,R1391tails,47847119639/34JSON/R373,cancelled13/14tails,39/73/100/136/151/160/164,missingp12,Run124 unknown standard-forward,pre-repair116 and all unfinished parents remain. R1353empty/R1362reserved,Nelder unresolved,Run134 nonterminal,Physical-Green MemoryError/partialcell10/Taylor-adjoint parents are unchanged. All three agents remain active. Continue until the original completion standards actually hold.
+All protected nonterminal, unknown and genuine recovery parents in full previousH remain untouched,including Run148/150/152/153/165 and the unresolved tails. No capacity update retires them. All three agents continue; finish only when every original completion condition holds.
