@@ -1,0 +1,64 @@
+name: Rank-two double high cubic packet
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/rank2-double-high-cubic-packet.yml"
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+          persist-credentials: false
+      - name: Install PARI and elliptic-curve data
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -q install --no-install-recommends -y pari-gp pari-elldata
+          dpkg-query -W pari-gp pari-elldata
+      - name: Certify the four pairs on the original models
+        working-directory: topics/rank2-sha-infinitely-many-p/scripts
+        run: |
+          python3 - <<'PY'
+          import ast
+          import hashlib
+          import pathlib
+          import subprocess
+          from certify_fixed_sixteen_cubic_packet import GP, central_interval
+          from certify_a102_actual_conductor import enclose_text
+
+          pairs = ((-200, -45000), (-20000, -450), (250, 36000), (160, 56250))
+          ds = [d for pair in pairs for d in pair]
+          for script in ("certify_fixed_sixteen_cubic_packet.py", "certify_a102_actual_conductor.py"):
+              print(script, hashlib.sha256(pathlib.Path(script).read_bytes()).hexdigest())
+          process = subprocess.run(
+              ["gp", "-f", "-q", "-s", "256M"],
+              input="ds=" + str(ds) + ";\n" + GP,
+              text=True, capture_output=True, check=True,
+          )
+          assert not process.stderr.strip() and "GP-COMPLETE" in process.stdout, process.stderr
+          rows = {}
+          coefficients = {}
+          for line in process.stdout.splitlines():
+              if line.startswith("ROW|"):
+                  _, d, conductor, sign, label, lower, upper, torsion, points = line.split("|")
+                  rows[int(d)] = (int(conductor), int(sign), label, lower, upper, torsion, points)
+              elif line.startswith("AN|"):
+                  _, d, values = line.split("|")
+                  coefficients[int(d)] = ast.literal_eval(values)
+          assert set(rows) == set(ds)
+          for pair in pairs:
+              print("PAIR", pair)
+              for d in pair:
+                  conductor, sign, label, lower, upper, torsion, points = rows[d]
+                  interval = ("zero by sign" if sign == -1 else
+                              enclose_text(central_interval(conductor, coefficients[d])))
+                  print(f"d={d} N={conductor} sign={sign} Cremona={label} tors={torsion} "
+                        f"descent=[{lower},{upper}] points={points} L(1)={interval}")
+          PY
