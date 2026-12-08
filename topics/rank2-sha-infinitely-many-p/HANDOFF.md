@@ -47,3 +47,5 @@
 在Q(ζ8)同一ray构造正密度p≡17模24，使原Gaussian和Hamilton两真非零奇矩同时存在。完整局部norm条件与旧标已保留，两p轴同框后的相对unit为−(csA/sA)²且log非零；四步Busemann commutator为恒等，六角平均在第6阶才起，故该非零log仍须经过完整原投影。 [完整补证明](notes/2026-12-08-one-biquadratic-ray-and-a-common-apartment-for-the-two-original-rank-one-neighbours.md)。
 
 实际同步：2026-12-08 18:43:31 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7591e7fd20a034b5b4dce94934e035e97bcacc87**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 18:43:43 UTC，原生终端 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **aef0beff3acac223a97a1a55723983a7833306cb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
