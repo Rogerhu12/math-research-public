@@ -1,5 +1,5 @@
 # log
 
-第104：实际旧标记的每条primitive Gaussian椭圆纤维，非平凡二挠字符下全部非二挠移动点由Weil互反和受限Euclidean下降严格消去；保留的显式因子正是原Gaussian行斜率k+t l。16处tame leading常数和固定轴归一完整，尚未给Miller比较。
-两原目标未完成；继续同一原标记的完整Hecke/Miller总值，发布后补issue提交号。
-同步记录见HANDOFF；API读取不算actual pull，原生失败仍退避重试。
+第105：同一实际循环群环内两个nonsplit CM环面给K219·P73²=[3]⁻¹K73·P219²；刊版TYZ/Tunnell及真实dyadic格精确定出C0=9，故z≠1（含−1）有−N1[X²]K219=(jB/12)²。另证π≡1 mod m时jB²=0 mod m。原Robert/MW全局系数及Miller等式仍待证明。
+两原目标未完成，继续原Robert类与整MW基的实际比较。
+17:44 native再次离线；同步实际pull回执见HANDOFF，API写入限流退避，证明全文已保全。

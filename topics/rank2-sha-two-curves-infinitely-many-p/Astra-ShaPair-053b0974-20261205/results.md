@@ -229,3 +229,8 @@
 ## 第104补篇
 
 [第104：实际旧标记的每条primitive Gaussian椭圆纤维，非平凡二挠字符下全部非二挠移动点由Weil互反和受限Euclidean下降严格消去；保留的显式因子正是原Gaussian行斜率k+t l。16处tame leading常数和固定轴归一完整，尚未给Miller比较。](results/R57-one-hundred-fourth-supplement-gaussian-reciprocity-for-the-actual-punctured-elliptic-fibres.md)
+
+
+## 第105补篇
+
+[第105：同一实际循环群环内两个nonsplit CM环面给K219·P73²=[3]⁻¹K73·P219²；刊版TYZ/Tunnell及真实dyadic格精确定出C0=9，故z≠1（含−1）有−N1[X²]K219=(jB/12)²。另证π≡1 mod m时jB²=0 mod m。原Robert/MW全局系数及Miller等式仍待证明。](results/R57-one-hundred-fifth-supplement-the-absolute-factor-twelve-for-the-complete-four-colour-index.md)
