@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-field-and-material-trials-after-the-491-cycle-run",
+  "script": "read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_material_field_after_the_491_verified_git_cycle_continuation_4f20805d.json",
+    "--plan-sha256",
+    "df5d823629bb5eed099d717a59f8bd7cfa259d523d07d83dfb359479fc9bddf6",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

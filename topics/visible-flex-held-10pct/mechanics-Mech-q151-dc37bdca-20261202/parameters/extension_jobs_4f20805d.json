@@ -1,5 +1,48 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 507,
-  "jobs": []
+  "batch": 508,
+  "jobs": [
+    {
+      "name": "read-H080-fixed-free50-after-the-491-preserved-scaled-gradient-search",
+      "script": "read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_fixed_free50_after_the_491_preserved_scaled_gradient_search_4f20805d.json",
+        "--plan-sha256",
+        "f5dd6bfa93418652f7a890d81e1e44bc520c9db5c354a53f4383c33cf0597fb2",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H040-soft-free270-field-and-material-trials-after-the-491-cycle-run",
+      "script": "read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H040_soft_free270_material_field_after_the_491_verified_git_cycle_continuation_4f20805d.json",
+        "--plan-sha256",
+        "df5d823629bb5eed099d717a59f8bd7cfa259d523d07d83dfb359479fc9bddf6",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-soft-free275-after-the-491-shared-trial-continuation",
+      "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_soft_free275_after_the_491_shared_trial_continuation_4f20805d.json",
+        "--plan-sha256",
+        "ee0fa8e00dd7775dd3a401685ac5c957bc12b4c6c2a9ade854df637789e2018e",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    }
+  ]
 }

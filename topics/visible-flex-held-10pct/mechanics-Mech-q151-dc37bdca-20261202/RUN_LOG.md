@@ -303,3 +303,11 @@ R13实际公/私pull21:39:09.726720/21:39:13.440032 UTC，三README未变；fixe
 506已推a99e8afe…，8文件/2次尝试，B199838311；真实pure run48169623466/job147844385429/source同506，21:52:50 queued。本批master为空，不重复该纯读或原物理。三份原L2：H4软指同步cycle584622 B/3f64e826…、H4固定自由490181 B/9a483c0b…、H2固定同步323419 B/f58cf465…，固定506正文完整保留。原小run分别3746/9b7c1207…、3460/c9de8c0b…、3459/97059717…，solver分别success/failure/failure，source均success；保留原状态，不据此新增覆盖或收敛判断。
 
 10件no-ref e703fb27…已逐整文本核bytes/SHA/Gitblob。三恢复器仅替原505的登记常量和事件名，反向逐字回4635/d2736ffe…；Step6只加6行498 B，反删逐字回4746/100f5894…，原八周期、rules早return、四TAR、index/消费端保持。三原大cycle只查Git元数据，不分片传输。准确净释放1378225 B。 [原run、位置及恢复身份](results/source_receipts/three_original_native_cycles_with_fixed_git_restoration_507_4f20805d.json)。REPORT、GAPS和原数值保持，原七门及265/275继续。
+
+## 508：读取491三份真实终档，补接50°提交失败的保存结果
+
+22:00:01实查run48115693695/source780ba1d5…三物理全结束。50° job147652551410 Step7于21:54:58 failure，10/11 success但12 failure，job21:55:11结束；原ZIP16221803590/10436118 B/5ab9d5aa…完整可用，提交失败原因未读，不猜测。H4软270° job147652551456 Step7于21:55:23 failure，10–12 success，ZIP16221598642/1714311 B/fb0a14ba…。275° job147652551518 Step7于21:58:24 failure，10–12 success，ZIP16220678589/675221 B/77f3ab37…。旧材料已保存，不能把三次failure当无进度、跳变或收敛。
+
+本批只派原c0739b52…/de1b6480…/55e67135…三个纯读。50°和275°原模板只填真实执行/归档，275°沿已有original_manifest=null合同，由原完整ZIP成员核对并生成实际恢复记录。H4两件固定2294f191…，2528/df5d8236…与490/7122d1a0…；反设执行/归档null逐字回2049/a7c5…，原producer/plan/job不改。原日志未成功提交的50°也从其已签官方ZIP补接，不伪造run.json，不重跑物理。 [三实档与原纯读](results/source_receipts/three_preserved_491_physical_archives_and_original_pure_readers_508_4f20805d.json)。
+
+507已推766db8d7…，16件/2次尝试，B198347911；原三周期净释放1378225 B，科学数不改。506的105°纯读22:00仍queued，run48169623466/job147844385429。native21:57:52 plain pwd仍unavailable，下22:27:50。R13两仓实际pull及规则保持，下22:15原job147836212294。原七门和265/275继续。

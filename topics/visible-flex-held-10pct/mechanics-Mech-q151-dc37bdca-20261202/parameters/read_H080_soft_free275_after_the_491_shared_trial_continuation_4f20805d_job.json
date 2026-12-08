@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-soft-free275-after-the-491-shared-trial-continuation",
+  "script": "read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_soft_free275_after_the_491_shared_trial_continuation_4f20805d.json",
+    "--plan-sha256",
+    "ee0fa8e00dd7775dd3a401685ac5c957bc12b4c6c2a9ade854df637789e2018e",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

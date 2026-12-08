@@ -1,0 +1,425 @@
+{
+  "schema": "q151-three-actual-physical-archive-readbacks-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 508,
+  "observed_at_utc": "2026-12-08T22:00:01Z",
+  "previous_published": {
+    "commit": "766db8d7146fbd8ade92d09f7b44f51f2adfb09d",
+    "parent": "f3e5a1efd30be8f6a5311843a56040520982d6d6",
+    "root_tree": "8f27f847c738b7cb012c9aca2280cef69a6d26d9",
+    "current_head": "766db8d7146fbd8ade92d09f7b44f51f2adfb09d",
+    "engineering_tree": "01093ee0f3785051b824dcbc842ff8a8054d24a6",
+    "engineering_bytes": 198347911,
+    "files": 16,
+    "attempts": 2
+  },
+  "cases": [
+    {
+      "key": "H080_fixed_free50",
+      "archive": {
+        "run_id": 48115693695,
+        "job_id": 147652551410,
+        "source_commit": "780ba1d5ec70dacbe97e609c2dd266734d4a4a75",
+        "archive_id": 16221803590,
+        "archive_name": "q151-extension-48115693695-1-H080-fixed-free50-from-30-scaled-gradient-steps-and-308-trial-tiles",
+        "archive_bytes": 10436118,
+        "archive_sha256": "5ab9d5aa87c6cef050034a3f069992be70dcf3d567a5376b6c6d81d8bbdf78bc"
+      },
+      "solver_step": "failure",
+      "physical_steps": [
+        {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-08T17:14:27Z",
+          "completed_at": "2026-12-08T17:14:36Z"
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-08T17:14:36Z",
+          "completed_at": "2026-12-08T17:24:38Z"
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-12-08T17:24:38Z",
+          "completed_at": "2026-12-08T21:54:58Z"
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-08T21:54:58Z",
+          "completed_at": "2026-12-08T21:55:01Z"
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-08T21:55:01Z",
+          "completed_at": "2026-12-08T21:55:01Z"
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 12,
+          "started_at": "2026-12-08T21:55:01Z",
+          "completed_at": "2026-12-08T21:55:08Z"
+        }
+      ],
+      "job_completed_at": "2026-12-08T21:55:11Z",
+      "original_template": {
+        "path": "parameters/read_H080_fixed_free50_after_30_steps_and_308_material_tiles_4f20805d_template.json",
+        "bytes": 1098,
+        "sha256": "1f647408e368e3e9c16d9deb993412ec1d8cd6df0d1a9d194422fb86ebd7b2cb",
+        "git_blob": "7b38d7736ab40c2a8ff732f2d2c0880c1e4ede96",
+        "ref": "581b5805f9e9ee8a4b90df237e5facdf6999af7f"
+      },
+      "original_reader": {
+        "path": "scripts/read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+        "bytes": 8707,
+        "sha256": "c0739b5244f5662c6e1adc08e00c3264b1ea929382a9967c1ae6aa811098817d",
+        "git_blob": "0741fad7bc76c0a853eb4a4f2a240c1a6816412e",
+        "ref": "581b5805f9e9ee8a4b90df237e5facdf6999af7f"
+      },
+      "plan": {
+        "path": "parameters/read_H080_fixed_free50_after_the_491_preserved_scaled_gradient_search_4f20805d.json",
+        "bytes": 1573,
+        "sha256": "f5dd6bfa93418652f7a890d81e1e44bc520c9db5c354a53f4383c33cf0597fb2",
+        "git_blob": "2ab10ee5c10a5b603a8a50e8d6e3ed06a3b1b8f2"
+      },
+      "job": {
+        "path": "parameters/read_H080_fixed_free50_after_the_491_preserved_scaled_gradient_search_4f20805d_job.json",
+        "bytes": 481,
+        "sha256": "1b90fe2b8da007ee5aaea62709aa24e34b0b8dce61193aae8c5b871b673a560e",
+        "git_blob": "7e705c42717ce8d406d103efa27ac8e7f3ff92a1"
+      },
+      "actual_pure_execution": null,
+      "actual_new_current_field": null,
+      "actual_solver_failure_cause": null
+    },
+    {
+      "key": "H040_soft_free270",
+      "archive": {
+        "run_id": 48115693695,
+        "job_id": 147652551456,
+        "source_commit": "780ba1d5ec70dacbe97e609c2dd266734d4a4a75",
+        "archive_id": 16221598642,
+        "archive_name": "q151-extension-48115693695-1-H040-soft-free270-continue-4-steps-and-900-tiles-from-the-verified-cycle",
+        "archive_bytes": 1714311,
+        "archive_sha256": "fb0a14ba0869196f669c5275f190e0151c53253f544df8be232f6f2c4e10e15a"
+      },
+      "solver_step": "failure",
+      "physical_steps": [
+        {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-08T17:14:27Z",
+          "completed_at": "2026-12-08T17:14:32Z"
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-08T17:14:32Z",
+          "completed_at": "2026-12-08T17:25:00Z"
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-12-08T17:25:00Z",
+          "completed_at": "2026-12-08T21:55:23Z"
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-08T21:55:23Z",
+          "completed_at": "2026-12-08T21:55:24Z"
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-08T21:55:24Z",
+          "completed_at": "2026-12-08T21:55:24Z"
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-08T21:55:24Z",
+          "completed_at": "2026-12-08T21:56:00Z"
+        }
+      ],
+      "job_completed_at": "2026-12-08T21:56:02Z",
+      "original_template": {
+        "path": "parameters/read_H040_soft_free270_continue_4_accepted_steps_and_900_material_tiles_with_the_signed_git_cycle_4f20805d_template.json",
+        "bytes": 2049,
+        "sha256": "a7c5e8d8e1986c1ffb882722d4140b99fcbeddd3187de98153357926e38ce089",
+        "git_blob": "58efcd878942fbdda0d5dcaaf793fc3ae28566e3",
+        "ref": "581b5805f9e9ee8a4b90df237e5facdf6999af7f"
+      },
+      "original_reader": {
+        "path": "scripts/read_H040_soft_free270_field_after_either_verified_git_cycle_producer_4f20805d.py",
+        "bytes": 2574,
+        "sha256": "de1b6480682a12200bdda69cef2ef53f986174208b7ca0bbb378862c16212723",
+        "git_blob": "de7b967f51eaef796bb83d082a0faaa8286ebae6",
+        "ref": "581b5805f9e9ee8a4b90df237e5facdf6999af7f"
+      },
+      "plan": {
+        "path": "parameters/read_H040_soft_free270_material_field_after_the_491_verified_git_cycle_continuation_4f20805d.json",
+        "bytes": 2528,
+        "sha256": "df5d823629bb5eed099d717a59f8bd7cfa259d523d07d83dfb359479fc9bddf6",
+        "git_blob": "4ef166a4ebe5c1d8cc96b585c45b81f1edae51c7",
+        "ref": "2294f191ea2f93c891a4bcaa2a6c013e8253ec69"
+      },
+      "job": {
+        "path": "parameters/read_H040_soft_free270_material_field_after_the_491_verified_git_cycle_continuation_4f20805d_job.json",
+        "bytes": 490,
+        "sha256": "7122d1a084167e2e2e76ea9649b83cbdd1dfd5ca0201e9a1ed84df405572cf06",
+        "git_blob": "1184a36c5d1224c9244d7831306b02b99896e894",
+        "ref": "2294f191ea2f93c891a4bcaa2a6c013e8253ec69"
+      },
+      "actual_pure_execution": null,
+      "actual_new_current_field": null,
+      "actual_solver_failure_cause": null
+    },
+    {
+      "key": "H080_soft_free275",
+      "archive": {
+        "run_id": 48115693695,
+        "job_id": 147652551518,
+        "source_commit": "780ba1d5ec70dacbe97e609c2dd266734d4a4a75",
+        "archive_id": 16220678589,
+        "archive_name": "q151-extension-48115693695-1-H080-soft-free275-from-the-current-field-and-3840-joint-trial-tiles",
+        "archive_bytes": 675221,
+        "archive_sha256": "77f3ab37e86b39831ae553ffd705eae408d1ef267b3eb3bdb600ad9190d4a381"
+      },
+      "solver_step": "failure",
+      "physical_steps": [
+        {
+          "name": "Recover the four SHA-verified source fields",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-08T17:14:28Z",
+          "completed_at": "2026-12-08T17:14:38Z"
+        },
+        {
+          "name": "Restore completed optimizer diagnostics for existing readers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-08T17:14:38Z",
+          "completed_at": "2026-12-08T17:28:01Z"
+        },
+        {
+          "name": "Run the requested shell calculation",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-12-08T17:28:01Z",
+          "completed_at": "2026-12-08T21:58:24Z"
+        },
+        {
+          "name": "Preserve finite-element and Ritz coefficient arrays",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-08T21:58:24Z",
+          "completed_at": "2026-12-08T21:58:26Z"
+        },
+        {
+          "name": "Record source, output, and array hashes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-08T21:58:26Z",
+          "completed_at": "2026-12-08T21:58:26Z"
+        },
+        {
+          "name": "Commit the small numerical receipts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-08T21:58:26Z",
+          "completed_at": "2026-12-08T21:58:40Z"
+        }
+      ],
+      "job_completed_at": "2026-12-08T21:58:43Z",
+      "original_template": {
+        "path": "parameters/read_H080_soft_free275_after_the_current_3840_tile_group_4f20805d_template.json",
+        "bytes": 1710,
+        "sha256": "1363206e20f2333a2a3ef5d6ed8a606a83d1faf91012760eb1d63a48ad40508d",
+        "git_blob": "2e34987c36bd0a5763474102ba40e0a8b97f069d",
+        "ref": "581b5805f9e9ee8a4b90df237e5facdf6999af7f"
+      },
+      "original_reader": {
+        "path": "scripts/read_H080_soft_free_neighbour_fields_and_current_material_trials_from_the_source_checked_270_field_4f20805d.py",
+        "bytes": 20549,
+        "sha256": "55e67135a81a932f789f2d9945abf26c97d336ce301909d64051d0b6ff639b01",
+        "git_blob": "5a20e32c6c4ad1979e7ef133abe212a8b52b35ff",
+        "ref": "581b5805f9e9ee8a4b90df237e5facdf6999af7f"
+      },
+      "plan": {
+        "path": "parameters/read_H080_soft_free275_after_the_491_shared_trial_continuation_4f20805d.json",
+        "bytes": 2242,
+        "sha256": "ee0fa8e00dd7775dd3a401685ac5c957bc12b4c6c2a9ade854df637789e2018e",
+        "git_blob": "3e94b00c4b543fdc850c16258e38c957e3d3f536"
+      },
+      "job": {
+        "path": "parameters/read_H080_soft_free275_after_the_491_shared_trial_continuation_4f20805d_job.json",
+        "bytes": 488,
+        "sha256": "3ee46f1adf9112c78e92c4bf0ee6a1091626271cb2a1a0af1f2bc81a6b103069",
+        "git_blob": "0c35ef61760b8a43ced87c695d6d6f2cdcc66d9c"
+      },
+      "actual_pure_execution": null,
+      "actual_new_current_field": null,
+      "actual_solver_failure_cause": null
+    }
+  ],
+  "publication_failure": {
+    "case": "H080_fixed_free50",
+    "step12_conclusion": "failure",
+    "actual_reason_not_read": true,
+    "official_array_archive_preserved": true,
+    "step10": "success",
+    "step11": "success",
+    "recovery": "Use the unchanged original signed archive reader; no new physical calculation and no invented original run.json."
+  },
+  "H080_soft_free275_manifest_contract": {
+    "previous_actual": {
+      "path": "results/runs/48111764454/extension-1-read-H080-soft-free275-after-the-472-retained-current-field/output/actual_H080_soft_free_275_current_field_sources_and_trial_progress.json",
+      "bytes": 16494,
+      "sha256": "a0f532425a86e2a4d2b1b89499f532b1b6f5730d157ffd4e84a5d0ea771ce78e",
+      "git_blob": "038443f543982ada9329118b5384e2caf6fda944",
+      "ref": "8c0ccaecc7e651f3a223afaa7f7a2830767aab65"
+    },
+    "previous_original_manifest": null,
+    "continued_original_manifest": null,
+    "original_archive_member_recovery_contract_unchanged": true
+  },
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 1709,
+    "sha256": "acdc75f89002c325daa51280b2a90fa89ba23a36bd8a87fb27bd89db4bc122f7",
+    "git_blob": "f6840628d848cef1abad451646f72a8227fa7ebd"
+  },
+  "rules": {
+    "run_id": 48067951205,
+    "job_id": 147836212294,
+    "attempt_output": "extension-13-rules-refresh",
+    "source_commit": "ee49fd2c63d82c08de972280143dda573708e33c",
+    "actual_pull_completed": true,
+    "public_completed_utc": "2026-12-08T21:39:09.726720+00:00",
+    "private_completed_utc": "2026-12-08T21:39:13.440032+00:00",
+    "next_public_pull_deadline_utc": "2026-12-08T22:39:09.726Z",
+    "source": {
+      "ref": "eef21e73ace0a5bca474b415c57ac89d2a2a9336",
+      "path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/48067951205/extension-13-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "350f5da20ad65fd51da01beb218ea6b7e4618e4a7259ee3fc8b3f734f1fc36d9",
+      "git_blob": "ccd7a01d5ffb378bb69e5e7789a9c0c085a7251e"
+    },
+    "next_request_target_job_id": 147836212294,
+    "next_request_utc": "2026-12-08T22:15:00Z"
+  },
+  "native_retry": {
+    "at_utc": "2026-12-08 21:57:52 UTC",
+    "result": [
+      {
+        "status": "rejected",
+        "reason": "Selected environment `ccarenv_b64_Y2NhcmVudl82YTlkMmYxYWJmMTA4MTkxOTZjMzk4MDMxMzg2ODdiOQ` is unavailable."
+      }
+    ],
+    "next_retry_no_earlier_than": "2026-12-08T22:27:50Z"
+  },
+  "other_work": {
+    "pure506": {
+      "run_id": 48169623466,
+      "job_id": 147844385429,
+      "source_commit": "a99e8afe8e8f909f5a5749d4f968d7826a8d6bd2",
+      "observed_at_utc": "2026-12-08T22:00:01Z",
+      "status": "queued"
+    },
+    "shared501": {
+      "observed_at_utc": "2026-12-08T21:45:09Z",
+      "run_id": 48142297821,
+      "source_commit": "f2393f92021a6ae0919e5d0112d4bddb5446b450",
+      "jobs": [
+        {
+          "job_id": 147747060878,
+          "step7_started_at": "2026-12-08T19:40:25Z",
+          "status": "in_progress"
+        },
+        {
+          "job_id": 147747060841,
+          "step7_started_at": "2026-12-08T19:41:11Z",
+          "status": "in_progress"
+        }
+      ],
+      "steps10_12": "pending",
+      "next_owner_window_utc": "2026-12-08T22:15:00Z"
+    },
+    "shared265_657": {
+      "observed_at_utc": "2026-12-08T21:41:57Z",
+      "runs": [
+        {
+          "run_id": 48149666592,
+          "job_id": 147773148252,
+          "step7_started_at": "2026-12-08T20:18:11Z",
+          "status": "in_progress"
+        },
+        {
+          "run_id": 48133094082,
+          "job_id": 147714369058,
+          "step7_started_at": "2026-12-08T18:52:04Z",
+          "status": "in_progress"
+        }
+      ],
+      "steps10_12": "pending",
+      "next_owner_window_utc": "2026-12-08T22:27:00Z"
+    },
+    "run494_next_window_utc": "2026-12-08T22:35:00Z"
+  },
+  "scientific_results_unchanged": {
+    "report": {
+      "path": "REPORT.md",
+      "bytes": 99983,
+      "sha256": "2583ef2f75f57b6cc4487e680ef560e4b9ba0d2ba73c2c9b92ac24806580a450",
+      "git_blob": "a20a9650786d092d655749e4b8cb7b407ada705e",
+      "ref": "8587c871e295632e45d76c0bc3bce587503fd462"
+    },
+    "gaps": {
+      "path": "notes/global_4f20805d/GAPS.md",
+      "bytes": 23553,
+      "sha256": "3f976060b91e6589dbcd965285919385bd73626f9565ae53b0ecc05475d85e36",
+      "git_blob": "e3df254b804a0ad8d89560fabfd68081ce069043",
+      "ref": "f2393f92021a6ae0919e5d0112d4bddb5446b450"
+    },
+    "original_stationarity_tolerance": 0.00002,
+    "original_adjacent_relative_tolerance": 0.02,
+    "original_seven_local_gates_open": true,
+    "free265_and_loading275_open": true,
+    "new_material_integrations": 0,
+    "new_equilibrium_solves": 0
+  }
+}
