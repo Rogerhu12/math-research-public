@@ -1,0 +1,190 @@
+name: Complete retained original angular force on the installed meridian weights
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r607-complete-angular-force.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  material_input:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          name: verified-material47-input
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/retained-physical-input
+      - name: Verify the actual two original physical members
+        run: |
+          meta=$(find "$RUNNER_TEMP/retained-physical-input" -name meta.json -print -quit)
+          jets=$(find "$RUNNER_TEMP/retained-physical-input" -name jets.bin -print -quit)
+          test "$(sha256sum "$meta" | cut -d' ' -f1)" = ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b
+          test "$(sha256sum "$jets" | cut -d' ' -f1)" = 55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shared-physics-for-this-measurement-${{ github.run_id }}
+          path: ${{ runner.temp }}/retained-physical-input/
+          if-no-files-found: error
+          retention-days: 2
+  physical:
+    needs: material_input
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    env:
+      PART: ${{ matrix.part }}
+      TOPIC: topics/visible-flex-exact-nearby
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Read the current root and topic rules
+        run: |
+          git pull --no-stat --rebase origin main
+          date -u --iso-8601=ns
+          git rev-parse HEAD
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object "$TOPIC/README.md")" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - uses: actions/download-artifact@v4
+        with:
+          name: shared-physics-for-this-measurement-${{ github.run_id }}
+          path: ${{ runner.temp }}/shared-force/field
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47994331285
+          name: physical-high-force-${{ matrix.part }}-47994331285
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-force/coarse
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48020511147
+          name: refined-material-force-${{ matrix.part }}-48020511147
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-force/refined
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48129777096
+          artifact-ids: 16198068494
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-force/weights
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 0 || matrix.part == 2
+        with:
+          run-id: 48131352639
+          name: shared-angular-force-${{ matrix.part }}-48131352639
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/shared-force/pilot
+      - name: Observe the common angular uncertainty at the retained centers
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/shared-force"
+          scalar=$(find "$base/field" -name meta.json -print -quit)
+          coarse=$(find "$base/coarse" -name "force-$PART.json" -print -quit)
+          refined=$(find "$base/refined" -name "force-$PART.json" -print -quit)
+          test -s "$scalar" && test -s "$coarse" && test -s "$refined"
+          mkdir -p "$base/result" "$base/pilot"
+          if [ "$PART" = 0 ] || [ "$PART" = 2 ]; then
+            find "$base/pilot" -type f -name '*.json' -exec sha256sum {} + | sort
+          fi
+          node --max-old-space-size=5350 "$TOPIC/notes/2026-12-08-e68bc6c3-R607-complete-angular-force-measurement.mjs" "$(dirname "$scalar")" "$(dirname "$coarse")" "$(dirname "$refined")" "$base/result" "$PART" "$base/pilot"
+      - name: Integrate the old and new radii on the installed positive weights
+        run: |
+          python -m pip install 'numpy<3' --quiet
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          from fractions import Fraction
+          import numpy as np
+          base=Path(os.environ["RUNNER_TEMP"])/"shared-force"
+          part=os.environ["PART"]
+          file=next((base/"weights").rglob("installed-weights.npz"))
+          data=np.load(file,allow_pickle=False)
+          clock=data["nodes"]; principal=data["principal"]
+          assert hashlib.sha256(file.read_bytes()).hexdigest()=="3b722cd74c8817af821c1a154a2fd195e2625374f7814d920f07c919e7a15231"
+          assert clock.shape==(4120,) and principal.shape==(4119,3)
+          theta=np.arange(47,355,dtype=float)
+          raw=np.fromfile(next((base/"refined").rglob(f"force-{part}.bin")),dtype="<f8").reshape(-1,308,10)
+          rows=sorted((r for g in [*(base/"result").glob("shared-*.json"),base/"result"/f"pilot-{part}.json"] for r in json.loads(g.read_text())),key=lambda r:r["l"])
+          result={}
+          for rho in (4.79154174e-10,2.43e-10):
+              # Take a lower endpoint of the 34 times allocation formula.
+              weights=(principal/34+rho)*(1-3e-12)
+              assert np.all(weights>0)
+              accum=np.zeros(4); detail=[]
+              assert sorted(r["id"] for r in rows)==list(range(len(raw)))
+              for row in rows:
+                  a,b=row["l"],row["r"]
+                  old=raw[row["id"],:,9];cor=np.array(row["correction"])
+                  model=row["angularTime"]; ymax=next(r[2] for r in model["rows"] if r[0]=="y045")
+                  aa,bb=Fraction(a),Fraction(b)
+                  leaves=[]
+                  for i in range(max(0,int(np.searchsorted(clock,a,"right"))-1),min(4119,int(np.searchsorted(clock,b,"left")))):
+                      width=max(0.,min(b,clock[i+1])-max(a,clock[i]))
+                      if width==0:continue
+                      w=weights[i,2]+9*theta**2*weights[i,1]
+                      separate=np.sqrt(np.sum(2*old**2/w))
+                      node=np.sqrt(row["common2"]/w[0])+np.sqrt(np.sum(2*cor**2/w))
+                      polynomial=1e90
+                      if ymax is not None and row["analyticBands"][0][2] is not None:
+                          # The first tail bound applies to the entire suffix, including both signs.
+                          c0=(model["real"]+np.sqrt(row["selection2"]))/np.sqrt(w[0])+np.sqrt(np.sum(2*(cor+1.00001e-20*ymax)**2/w))
+                          c9=row["analyticBands"][0][2]/np.sqrt(w[0])
+                          x1=2*(Fraction(max(a,float(clock[i])))-aa)/(bb-aa)-1
+                          x2=2*(Fraction(min(b,float(clock[i+1])))-aa)/(bb-aa)-1
+                          def moment(n):
+                              G=lambda x:(1 if x>=0 else -1)*abs(x)**(n+1)
+                              return float((G(x2)-G(x1))/((n+1)*(x2-x1)))*(1+1e-14)+1e-200
+                          polynomial=np.sqrt(c0*c0+2*c0*c9*moment(9)+c9*c9*moment(18))
+                      vals=np.array([separate,node,polynomial,min(separate,node,polynomial)])*(1+2e-11)+1e-140
+                      accum+=width*vals**2; leaves.append((i,width,*vals))
+                  assert abs(sum(p[1] for p in leaves)-(b-a))<=1e-11*(b-a)
+                  detail.append([row["id"],leaves])
+              root=np.sqrt(accum)*(1+2e-10)+1e-140
+              result[str(rho)]={"root":root.tolist(),"detail":detail}
+              print("R607_INSTALLED_FORCE",part,rho,root.tolist())
+          (base/"result"/f"summary-{part}.json").write_text(json.dumps({r:b["root"] for r,b in result.items()}))
+          (base/"result"/f"weighted-{part}.json").write_text(json.dumps({"weightsSHA256":hashlib.sha256(file.read_bytes()).hexdigest(),"result":result}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-angular-force-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/shared-force/result/
+          if-no-files-found: error
+          retention-days: 3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-force-price-${{ matrix.part }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/shared-force/result/summary-*.json
+          if-no-files-found: error
+          retention-days: 3
+  total:
+    needs: physical
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: final-force-price-*-${{ github.run_id }}
+          merge-multiple: true
+          path: totals
+      - name: Join every independent meridian cell and both retained lower bands
+        run: |
+          python - <<'PY'
+          import json,math,pathlib
+          rows=[json.loads(pathlib.Path(f"totals/summary-{j}.json").read_text()) for j in range(16)]
+          for rho,lower in [(4.79154174e-10,[5.197e-15,1.572e-15]),(2.43e-10,[5.611762e-15,1.746105e-15])]:
+              high=math.hypot(*(r[str(rho)][3] for r in rows))*(1+1e-12)
+              full=math.hypot(high,*lower)*(1+1e-12)
+              print("R607_FULL_RETAINED_FORCE",rho,high,full)
+          PY
