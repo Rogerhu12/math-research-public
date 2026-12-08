@@ -572,3 +572,32 @@ Root read every retained and removed paragraph of the twelve notes. The compact 
 |notes/2026-11-28-terminal19-24-followup-json-lexical-format.md|3838|2572|
 
 The26 functional/documentation paths total152858B before and54049B after:98809B saved before this ledger and accompanying HANDOFF/log updates. The candidate103765B figure is superseded by this more conservative reviewed version. Earlier retired paths are not counted again.
+
+## 2026-12-08 ten completed publication inventories with exact reader compatibility
+
+Only the `files` administrative identities in ten completed publication manifests change. All selections remain in the current fields: six sets of1203 ordered path indices under the original9698-name tree, and the four complete ordered path/local_path/source_path (or repository_path) columns. Every byte outside those fields is unchanged. Original mathematical outputs, commands, primary/source identities, preparations, failures and unpaid states remain in place. R82 and its actual low46 numerical consumer are excluded.
+
+The strict helper restores the exact complete preceding manifests at c25932bef3241a909839abd3a7e3ac89a647f71e before passing them to the existing readers. Default mode then restores the complete original note; `--compact-manifest` returns the preceding complete representation. A literal whitelist, full SHA-256/Git-object checks and equality with the projected entire input reject unknown or edited records. Root fetched all20 complete representations (221016B preceding and394082B originals, every file below100000B) and independently executed all40 whole-file modes,20 verified HTTP fallbacks, four rejection guards and unchanged ordinary passthrough. Every selected path was independently decoded and compared, including all9698 original UTF-8 tree names.
+
+Root also read the three actual pulse/source-replay workflows: their physical inputs and reference censuses are fixed historical checkouts, including60321451/5605d4d2/86772071. They are unchanged. A further real consumer, `computations/restore_legacy_preparation_descriptions_retention67.mjs`, directly reads two older canonical manifests,62859B and60017B, which differ from both later representations. Its ordinary interface now restores just those two literal originals from ca7403a6d766ac7ddeb9af2f37b3f5143021ff64 when needed, validating their complete identities. Its delta source, every selected member, path checks, overwrite refusals, all byte/ASCII guards and stdout remain unchanged. The other two canonical inputs are untouched. Root executed all11 original outputs (413350B) through local Git, HTTP fallback, old-original input and the old reader:44 complete restorations and identical stdout. Bad canonical bytes, bad delta bytes and a different existing destination are rejected. No numerical producer was run.
+
+A fresh full five-subtree-plus-root census at1a153953b044a654169dd8ac56db1dfd0fa7423f measured200001888B, revealing that the preceding running ledger understated size by2244B; the199999644B figure in the previous publication description is superseded. The current batch uses this corrected actual census and brings the topic below200000000B. No earlier retirement is counted twice.
+
+|Changed path relative to topic|Before bytes|After bytes|
+|---|---:|---:|
+|notes/2026-11-13-root-sixth-window-stable-manifest.json|48682|15791|
+|notes/2026-11-12-root-r74-r79-stable-batch-v2.json|27027|6550|
+|notes/2026-11-12-root-r81-r82-strong-r11-stable-batch.json|24575|3737|
+|notes/2026-11-12-root-r84-r87-stable-batch-v2.json|24551|4919|
+|notes/2026-11-12-root-corrected-r63-r73-stable-batch.json|16711|5008|
+|notes/2026-11-13-closure-middle-and-r100-executed-stable-manifest.json|14986|12433|
+|notes/2026-11-12-root-r70-r72-stable-batch.json|12788|4181|
+|notes/2026-11-12-root-r80-r83-profile-stable-batch.json|12429|3278|
+|notes/2026-11-13-root-R174-complete-residual-manifest.json|19501|3707|
+|notes/2026-11-13-root-R171-complete-residual-manifest.json|19766|3721|
+|scripts/restore_stable_batch_file_identities.mjs|1704|1920|
+|scripts/restore_archived_file_identity_tables.mjs|1968|2236|
+|scripts/verified_stable_publication_inventory.mjs|0|5914|
+|computations/restore_legacy_preparation_descriptions_retention67.mjs|5278|5426|
+
+The fourteen functional paths save151145B before this receipt and HANDOFF/log updates. The original two-reader proposal saved153159B; the difference pays the additional real legacy consumer. Complete original fields and all unfinished scientific responsibilities remain recoverable and are not declared solved.
