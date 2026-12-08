@@ -1,6 +1,6 @@
 # 固定曲线通常主部的未证命题
 
-截至 R1416，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
+截至 R1420，目标为：证明存在一条固定的有理秩至少二的椭圆曲线 \(E/\mathbf Q\)，使整个通常 \(\Sha(E/\mathbf Q)[p^\infty]\) 对无穷多个不同素数 \(p\) 有限。固定秩二曲线 \(D=E_{-648},\, D'=E_{-200},\, C=E_{225}\)（\(E_d:y^2=x^3+d\)）已有逐素数的充分条件。下面每一条都还需要跨素数的非零证明。早期路线、全部归一和以往每一项未解决命题，见[整理前的完整缺口页](notes/2026-12-08-gaps-through-r1401.md)和[整理前的完整问题页](notes/2026-12-08-open-through-r1401.md)。
 
 ## 最短的充分条件
 
@@ -57,3 +57,12 @@ R1413保留 \(D\times D\) 的完整四个旧乘积，严格证明三个秩零中
 R1415已把 \(p\equiv5\bmod12\) 的原首数位写成一个整权 \(p+2\) Gaussian形式在原超奇异点的值，并证明同一真实参考值为单位。两行三次整差的CM值为单位乘 \(\Delta(p+1)/p^3\)，共同bad迫其被 \(p^2\) 整除；全型两梯则严格保留分裂素上的额外一个carry。仍需在无穷研究素数排除相应整除，不能用普通Gaussian族的非零q展开代替原点取值。[R1415及完整联合补篇](results/R1415-the-gaussian-weight-three-divided-form-for-the-original-supersingular-first-coefficient.md)
 
 R1414的有理实trace已逼近同一个 \(h_i\in\mathbf Z_p\)，但除参考时的非p分母随层变化。R1416的相反wild配对消去了这些变动分母，首层原Green迹在统一固定整数放大后真正属于 \(\mathbf Z\)，bad时属于 \(p\mathbf Z\)。它的固定有限 \(\mathrm{SU}_2\) 表保留全部 \(p(p+1)\) 个邻点和 \(k^2/2-1/12\) 的实际切向权。已证无权谱、相同参考单位或所有标架的lift判据，均未证明原加权整数在无穷p不被p整除；这就是此路线还需补的命题。[R1414](results/R1414-the-rational-quadratic-signed-coefficient-and-the-common-denominator-of-its-finite-real-traces.md) · [R1416及完整frame证明](results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md)
+
+
+## 原 signed 标量及其固定 E75 表示
+
+R1418的完整相反配对现直接给原首导的全层有理近似，统一固定分母，误差为 \(p^m\)。需要证明在无穷研究素数各有一层 \(p^{1-m}\sum_s s z_{i0,m}(s)\) 的估值小于 \(m\)。这一条件容许第一位乃至任意有限多位为零。首层的线性切向和与原 \(s_i^{(p+1)}(0)/p\) 同时非零；全角平均已经去掉全部互补 Hermite 系数，而单一角尚未去掉。[完整首导及全角补篇](results/R1418-the-fixed-projective-hecke-table-and-the-integral-signed-first-derivative-of-the-opposite-periods.md)
+
+R1419将原两目标连同各自真实秩零参考放入同一 \(\pi_{E_{75}}\)，有限环面角色仍分别为 sextic Kummer \(3\) 的 \(\Omega\) 与 \((\chi_{-8}\circ N)\Omega\)。两原首导读取同一个二进十顶球；同时为零恰杀中心和整个距离二球，距离一三点本来恒零。更深球的原读取尚未由这两个导数控制，不能用局部表示不可约性跳过这一点。R1420的两个真单位则给精确的首导乘积和二次楔；常数项的非零未排除它们同时为零。[真转移及二进球](results/R1419-the-mixed-signed-gross-period-in-the-true-quaternionic-transfer-of-the-rational-curve-with-coefficient-75.md) · [四旧交换和两单位](results/R1420-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md)
+
+R1417的完整两位 isogeny 球已经逐项计算：真实 Eisenstein 权、Honda 导子修正和高 Hermite 系数共同作用，使两个高输入自动相消，只剩原 \(-\Delta(p+1)/((p+1)!(2p+2)!)\)。这条路线没有另一个独立高系数可供非零论证。[全文和自动相消补篇](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)
