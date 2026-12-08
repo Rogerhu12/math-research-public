@@ -103,3 +103,9 @@
 第78：真单aux Robert导数在full Cartan上恰给原幂剩余系数；原KS整生成给每个预选active惰aux完整第一理想。以实际两正MW行和原donor packet消去局部log指数，得惯性study有限分支 2v_p(Γ_d,p)=log_p|Sha_d|。不证明该分支在无穷p发生。
 
 [完整证明](results/R57-seventy-eighth-supplement-the-cartan-coefficient-of-the-one-prime-robert-derivative-and-the-supersingular-half-length.md)。
+
+## R57.79
+
+第79：同一真实Stark顶楔收缩给每个原单aux类在全局H¹中的MW直线，RZ_q=p^(r+t)l_q Rκ(P_q⊥)。添研究处真Tate商行后，任意原双aux读数满足 v_a H=min(a,t+2v_a det e)，无需预选MW基packet。无限分支全零，跨p非零未得。
+
+[完整证明](results/R57-seventy-ninth-supplement-the-global-one-prime-robert-line-and-the-two-prime-determinant-at-every-supersingular-depth.md)。

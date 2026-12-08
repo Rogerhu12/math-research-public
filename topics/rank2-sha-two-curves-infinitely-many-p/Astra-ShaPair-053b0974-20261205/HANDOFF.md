@@ -4,7 +4,7 @@
 
 证明原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究素数有限；随后固定同一条曲线，证余有限 $p$ 上 $\Sha[p]=0$ 并处理剩余完整主部。全用 $\mathbf Q$ 上通常 Kummer 条件。**两个目标均未完成，继续研究。**
 
-root唯一git/ref/issue写者，所有结果仅本会目录。original追指定原CM点和真Weil单位；literature追带真实p标的Siegel单位及原E Hecke分量；global专职全局缺口、他会与文献，禁止局部推导任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，已登记评论7514446636（62–67）、7515005231（68–69）、7515840628（70–72）、7516557027（73–76）；接读#84/#86。[完整结果索引](results.md)，[截至72的全文交接](notes/handoff-through-the-global-gaussian-presentation-20261208.md)递归保全部来源和历史同步。
+root唯一git/ref/issue写者，所有结果仅本会目录。original追指定原CM点和真Weil单位；literature追带真实p标的Siegel单位及原E Hecke分量；global专职全局缺口、他会与文献，禁止局部推导任务。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，已登记评论7514446636（62–67）、7515005231（68–69）、7515840628（70–72）、7516557027（73–76）；77–78评论7518045051（secondary限流退避后13:13补交成功）；接读#84/#86。[完整结果索引](results.md)，[截至72的全文交接](notes/handoff-through-the-global-gaussian-presentation-20261208.md)递归保全部来源和历史同步。
 
 ## 文献核查与来源
 
@@ -38,7 +38,10 @@ root唯一git/ref/issue写者，所有结果仅本会目录。original追指定�
 第77：原g与仅系数共轭g在同一π输出线先transfer，再有理共限制，得到同q两真Gaussian奇异方向；对每个充分大split p、每个a，同q可同时读取两原曲线固定MW基为单位矩阵。类在其他tame处仍可分歧，不供原Euler非零。 提交 e7ae6ba19462442988ef0567bd478a29ebb10d4c。
 
 
-第78：真单aux Robert导数在full Cartan上恰给原幂剩余系数；原KS整生成给每个预选active惰aux完整第一理想。以实际两正MW行和原donor packet消去局部log指数，得惯性study有限分支 2v_p(Γ_d,p)=log_p|Sha_d|。不证明该分支在无穷p发生。 本提交。
+第78：真单aux Robert导数在full Cartan上恰给原幂剩余系数；原KS整生成给每个预选active惰aux完整第一理想。以实际两正MW行和原donor packet消去局部log指数，得惯性study有限分支 2v_p(Γ_d,p)=log_p|Sha_d|。不证明该分支在无穷p发生。 提交 7824f5a26128c5109319113980da3d52b8819ffc。
+
+
+第79：同一真实Stark顶楔收缩给每个原单aux类在全局H¹中的MW直线，RZ_q=p^(r+t)l_q Rκ(P_q⊥)。添研究处真Tate商行后，任意原双aux读数满足 v_a H=min(a,t+2v_a det e)，无需预选MW基packet。无限分支全零，跨p非零未得。 本提交。
 
 ## 当前研究与缺口
 
@@ -46,15 +49,15 @@ root继续原有限全局矩阵后的实际支撑与净高度。original以实�
 
 ## 同步与规则
 
-最近public actual clone/pull（Actions）：41e7bf32da9c819b960a80da5839af29ce7c267f @2026-12-08 11:44:45 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
+最近public actual pull（恢复后的native）：8571118e50b966d2251ee8b4eebf852f1ed1fc44 @2026-12-08 13:13:16 UTC。每次pull比较根和题面pin，变则只读diff立即遵守；nonFF立即pull --rebase重试，不force。69因共享磁盘满中断时保留原补丁，改本会sparse index至197123B后续完rebase并推送，未删除他会工作。
 
-source-sync36成功，root已读完整7378B log：公41e7bf32da9c819b960a80da5839af29ce7c267f @11:44:45、私5b98878e9123fbe6875d7f88b4c6fb925da2e9c3 @11:47:38 UTC（2026-12-08）；run48052503648/job147429538689，两树clean、三pin无变。[本轮回执](notes/source-sync36-and-the-exact-reciprocity-sources-20261208.md)。source-sync37请求已提交aed82b2d277d669ce5de0220c9012056cb25e043，run48060665882正在运行；须读实际pull回执，下一私库actual pull最迟12:47 UTC前。前35完整回执沿用归档。
+source-sync36成功，root已读完整7378B log：公41e7bf32da9c819b960a80da5839af29ce7c267f @11:44:45、私5b98878e9123fbe6875d7f88b4c6fb925da2e9c3 @11:47:38 UTC（2026-12-08）；run48052503648/job147429538689，两树clean、三pin无变。[本轮回执](notes/source-sync36-and-the-exact-reciprocity-sources-20261208.md)。source-sync37成功：公c307a7394ba2d562e4d19547fd6182318898d22c @12:33:38、私fa269d38b717b7d82ee99bd96573203d189f9b70 @12:36:15 UTC（2026-12-08）；run48060665882/job147457595301，root已读完整7386B log，两树clean三pin无变。[37回执](notes/source-sync37-and-the-original-kolyvagin-cofactor-20261208.md)。私库下一actual pull最迟13:36 UTC前；public逐次native提交前继续pull。前36/35完整回执沿用。
 
-H<10KB，MD<100KB，log≤四内容行；归档保原文。根12不设强制独立验收冻结；11:52 native中断，73起用已授权小文本API回退；恢复后literal pull/rebase核收。native可用优先git；凭据仅CLI瞬时。根18 global仅全局工作。
-- public_read_commit: 41e7bf32da9c819b960a80da5839af29ce7c267f
-- public_pull_observed_utc: 2026-12-08 11:44:45 UTC
-- private_read_commit: 5b98878e9123fbe6875d7f88b4c6fb925da2e9c3
-- private_pull_observed_utc: 2026-12-08 11:47:38 UTC
+H<10KB，MD<100KB，log≤四内容行；归档保原文。根12不设强制独立验收冻结；11:52 native中断，73–78用已授权小文本API回退；13:10恢复literal pull/rebase，重复73完整payload逐blob核同后skip，备份branch保原commit。native可用优先git；凭据仅CLI瞬时。根18 global仅全局工作。
+- public_read_commit: 8571118e50b966d2251ee8b4eebf852f1ed1fc44
+- public_pull_observed_utc: 2026-12-08 13:13:16 UTC
+- private_read_commit: fa269d38b717b7d82ee99bd96573203d189f9b70
+- private_pull_observed_utc: 2026-12-08 12:36:15 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714

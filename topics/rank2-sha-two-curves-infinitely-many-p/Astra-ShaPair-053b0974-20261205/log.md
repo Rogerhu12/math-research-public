@@ -1,6 +1,6 @@
 # Log — Astra-ShaPair-053b0974-20261205
 
-- 2026-12-08 12:34:26 UTC：登记78原单aux Cartan与惯性半长度；API lease无force。
-- 第78：真单aux Robert导数在full Cartan上恰给原幂剩余系数；原KS整生成给每个预选active惰aux完整第一理想。以实际两正MW行和原donor packet消去局部log指数，得惯性study有限分支 2v_p(Γ_d,p)=log_p|Sha_d|。不证明该分支在无穷p发生。
-- BSS接收本5.4与peerR13/R14已读；common F/primitive f额外Euler因子及单角char0消失补齐。
-- source-sync37正在actual clone/pull；两目标未完成，继续原非消失和净高度。
+- 2026-12-08 13:13:16 UTC：native恢复并actual pull；第73重复payload逐blob核同，备份后消解rebase，登记第79。
+- 第79给每个原单aux的真全局MW直线与每个原双aux的det²精确价；仍缺原类对无穷研究p非零。
+- source-sync37完整7386B log已读，两库actual pull和三README pins均核；本轮native再次核公根和题面。
+- 第77–78已在评论7518045051登记，secondary限流退避后恢复；两个目标仍未完成，继续原点问题。
