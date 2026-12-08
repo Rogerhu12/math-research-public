@@ -1,0 +1,10 @@
+'use strict';
+const F=require('./minkowski_fermi'),G=require('./common_minkowski_metric'),Z=require('./centered_minkowski_cap');
+function rings({Q=256,N=720,L=.7615569459956358,times=[0,.125,.25,.375,.5,.625,.75,.875,1]}={},emit=()=>{}){
+ const metric=G.make({left:.65,right:1.25}),g=Z.make({L:3.1,flat:.03,A:2.25,base:3.3,eps:.065,R:1.08,mid:.56,n:1024}),gs=[0,.25,.5,.75,1].map(t=>g.along(0,t)),K=Array.from({length:Q},(_,j)=>{const q=2*Math.PI*j/Q,u=q%(Math.PI/2),p=Math.floor(q/(Math.PI/2))%2?Math.PI/2-u:u,w=1/gs.reduce((s,a)=>s+a.arc(p).rho**8,0)**(1/8);return metric.coefficients(L)(w).K;});
+ let result=[];for(const phase of times){let end;const ref=F.solve({metric,Q,N,L,phase,snapshots:2,onRow(s,y){if(Math.abs(s-L)<1e-9)end=Array.from(y);}});
+ if(!end||ref.stage)throw Error('unreached common collar rim');const rows=Array.from({length:Q},(_,j)=>{const a=end.slice(16*j,16*j+16);return {r:a[0],p:a[1],n:a[2],m:a[3],K:K[j],X:a.slice(4,7),U:a.slice(7,10),T:a.slice(10,13),N:a.slice(13,16)};});result.push({phase,rows,audit:ref.out.at(-1)});emit({phase,metricG:ref.out.at(-1).G,C:ref.out.at(-1).C});}
+ return {Q,N,L,times,result};}
+function axes(v){const out=[];for(const a of v.result){for(const [side,i,j] of [[1,0,1],[-1,v.Q/4,2]]){const r=a.rows[i];out.push({index:out.length,phase:a.phase,side,X:[r.X[0],r.X[j]],U:[r.U[0],r.U[j]],n:r.n,K:r.K});}}return out;}
+function central({Q=128,times=[0,.125,.25,.375,.5,.625,.75,.875,1],n=2048,geometry={}}={}){const g=Z.make({L:3.1,flat:.03,A:2.25,base:3.3,eps:.065,R:1.08,mid:.56,...geometry,n}),result=times.map(phase=>{const f=g.along(0,phase),rows=[];for(let j=0;j<Q;j++){const q=2*Math.PI*j/Q,h=Math.PI/2,z=Math.floor(q/h),rho=q-z*h,e=f.arc(z%2?h-rho:rho),ph=z%2?(z+1)*h-e.ph:z*h+e.ph,p1=z%2?-e.p1:e.p1,c=Math.cos(ph),s=Math.sin(ph);rows.push({r:f.r,p:0,K:0,n:1/e.rho,m:0,X:[.03,e.p*c-p1*s,e.p*s+p1*c],U:[1,0,0],T:[0,-s,c],N:[0,-c,-s]});}return {phase,rows};});return {Q,n,L:0,times,result};}
+module.exports={rings,axes,central};
