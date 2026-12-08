@@ -143,3 +143,61 @@ Fix one of these finitely many $P$. Every possible normalized $M=E_0[P]$ is unra
 For each enumerated module not isomorphic to $A_f[P]$ use the genuine distinguishing prime from §5 and include its factor (5). Multiply all these integers for all the finitely many remaining $P$, all relevant rational forms and all choices just described. This gives $I_{\rm full}(L,K)>0$. At the actual prime, every nonmatching rational orbit is removed in (3) by one of these precomputed linear polynomials. A matching rational factor that can contribute $T$ supplies the asserted elliptic curve. The identical construction with the restricted orbit list gives $I_{{\rm full},q}(L,K)$. In these statements one retains the original conductor and local conditions of §1, not just the larger upper level used for enumeration.
 
 For $p\equiv1\bmod12$ one can use a single $I_{\rm full}(2^8\operatorname{rad}(D_{\rm odd})^2,K)$ in (6) for the indicated twist choice. Thus the sufficiently deep nonintegral cases reduce to genuine integral elliptic curves with the given level-$P$ module, for each specified $K$, without a separate list depending on the original coefficients or on $p$. The integer produced here is not a uniform bound as $K$ varies. In particular (6) does not decide inputs with $m=h$ or with an integral curve realizing their finite module.
+
+
+
+## 8. A single lower curve for several primes and a bound from each removed pole
+
+A separating element of the **whole weight-two Hecke algebra** gives a stronger form of the descent. The constant in this section depends only on the allowed level $L$. It is independent of the Cartan fields, the primes, the depths, the original traces and all class groups. The argument preserves more than the original Cartan depth when the gap permits it.
+
+Choose a finite nonempty set $\mathcal P$ of original exceptional primes having the quadratic-good hypothesis above. Choose one global quadratic twist $E_0$ good at every $p\in\mathcal P$ and semistable at every pole. The conditions on the odd-prime valuations of its twisting squareclass are disjoint; at a good prime an unramified quadratic twist remains good. Let $N_0$ be the product of the conductor factors of $E_0$ at its places of potentially good reduction. These are exactly the prime-to-$p$ residual conductor factors for every $p\in\mathcal P$: the finite inertia at every other potentially good place has order prime to each $p$, each chosen $p$ is good, and every pole has trivial residual inertia. In this definition the exponents at $2$ and $3$ include the actual wild conductor.
+
+For each $p$ take any integer $a_p\ge1$, write $\Sigma(p)=\{q:s_{p,q}<a_p\}$ over the original poles, where $s_{p,q}=v_p(-v_qj(E_0))$, and let $L$ be a common multiple of the $N_0\prod_{q\in\Sigma(p)}q^2$. The finite-ring argument in §2 works also for $a_p\le h_p$: the only ingredients for the modular point are the actual Tate monodromy and the good-$p$ finite-flat condition.
+
+There is an effective integer $C(L)\ge1$ with the following property. Set
+$$
+ G=\prod_{p\in\mathcal P}p^{a_p},\qquad
+ M=\frac{G}{\gcd(G,C(L))},\qquad b_p=v_p(M).
+$$
+If $M>1$, there is **one** elliptic curve $A/\mathbf Q$ with $E_0[M]\simeq A[M]$ as $G_{\mathbf Q}$-modules. For each $p$ with $b_p>0$, it belongs to the original modular component at $p$, has exact conductor exponents $N_0$ away from $\Sigma(p)\cup\{p\}$, and is good at $p$. In particular its poles lie in the intersection of these $\Sigma(p)$. If $s_{p,q}<b_p$, it has multiplicative reduction at $q$ and its pole there has exactly the same $p$-adic valuation depth $s_{p,q}$ as the original pole. Thus all such specified poles for all retained primes are preserved simultaneously. If $b_p>h_p$ for one retained $p$, then $A$ is non-CM and has precisely the original maximal Cartan depth at that $p$.
+
+To construct $C(L)$, form the finite set of all **embedded**, normalized newforms of weight two and trivial character at exact levels dividing $L$, counting every coefficient embedding once and omitting repeated old vectors. Include rational forms and CM forms. Take a finite list of primes $r\nmid L$ such that their Hecke eigenvalues distinguish every pair, including pairs of conjugates. Strong multiplicity one (or equivalently Chebotarev and the attached absolutely irreducible representations) allows an arbitrarily prescribed finite exceptional set of primes. Enumerating the forms and exact coefficients gives a terminating algorithm. Choose integral weights so that the linear combination $X=\sum c_r T_r$ has pairwise distinct values $\xi_f$ on the list; one only has to avoid a finite union of proper linear hyperplanes. Use three such lists with pairwise disjoint sets of primes, allowing different weights. If there are no forms, the nonzero finite-ring point of §2 cannot occur for this $L$. For a one-element list one can include a good prime by the same construction.
+
+For one of the lists put
+$$
+ F_X(Z)=\prod_f(Z-\xi_f)\in\mathbf Z[Z],\qquad
+ \mathcal X=\left\{\sum c_r z_r:z_r\in\mathcal A_r\right\}.
+$$
+The polynomial is monic and separable since all embedded systems occur, with their Galois action, and the $\xi_f$ are distinct algebraic integers. Include in a positive integer $C_1$ each nonzero $|F_X(x)|$ with $x\in\mathcal X$ and each $|F'_X(x)|$ with $x\in\mathcal X$ an integral root. Multiply the factors for the three lists. Empty products are one.
+
+For every two distinct rational newforms on the level list choose **two different** primes $t\nmid L$ with $a_t(A)-a_t(B)\ne0$. Include the absolute values of both differences in $C_2$, multiplying over all pairs. Write $C(L)=C_1 C_2$. All of these choices can be made before choosing any of the primes or the original curve.
+
+Fix a $p$ with $a_p>v_p C(L)$. A list not containing $p$ can be evaluated in the integral Hecke component of §2 by evaluating its $T_r$ as untwisted Frobenius traces. The normalized elliptic curve yields a single **integer**
+$$
+                        x_E=\sum_r c_r\, a_r(E_0)\ \in\mathcal X,
+$$
+using the good characteristic-zero trace or the signed multiplicative value $\pm(r+1)$. Even if one of these places is an omitted deep pole, the Tate value agrees with every Frobenius lift. All the lists here use primes outside $L$, so a potentially good curve there must actually be good. As the formal identity $F_X(X)=0$ holds on all characteristic-zero factors, it holds in the integral ring, and $p^{a_p}\mid F_X(x_E)$. A nonzero value would divide $C_1$, contrary to the choice of $p$. Thus $x_E$ is a root. Exactly one embedded $f$ takes this value. Galois fixes this $f$ because $x_E$ is rational and the values were separated. It is therefore a rational eigenform, corresponding to an elliptic curve $A_f$.
+
+Let $H(Z)=F_X(Z)/(Z-x_E)\in\mathbf Z[Z]$. Its value at the indicated root is $F_X'(x_E)\ne0$. If $f$ is absent from the localized component then $H(X)=0$ throughout that component. This would give $p^{a_p}\mid F'_X(x_E)$, also impossible. Consequently $f$ is present. For every $g\in G_{\mathbf Q}$ the identity
+$$
+            H(X)\bigl(t_g-\operatorname{tr}(\rho_{A_f,p}(g))\bigr)=0
+$$
+holds in the component. The second term is an actual $\mathbf Z_p$ scalar; all universal traces use the representation after removing the auxiliary Dirichlet twist. On $f$ the second factor vanishes, and on every other characteristic-zero factor the first factor vanishes. Integral faithfulness in §2 proves the identity at the original finite point. It yields equality of traces modulo $p^{a_p-v_p C_1}$ on the entire Galois group. The matrix-unit and trace-pairing argument of §5 turns this into an isomorphism of the full finite modules, including at every auxiliary place. The exponent is positive and exceeds $v_p C_2$.
+
+For one fixed $p$, all lists avoiding it give the same rational newform. Otherwise the two forms would have trace difference divisible by $p^{a_p-v_pC_1}$ at one of their two distinguishing primes different from $p$, larger than the available valuation in $C_2$. Now fix any two retained primes $p,p'$. They have a common list avoiding both, since the three lists are disjoint. On that list $x_E$ is the very same integer, computed on the single original normalized curve. The unique embedded form with this value is the same for both primes. It follows that there is one $A$ for all of them. The isomorphisms at the distinct prime powers combine on their direct sum. Any curve in the rational isogeny class representing this form can be used, since the retained residual representations are absolutely irreducible and their stable lattices are unique up to homothety.
+
+The local claims follow from the membership of this single form in each of the original modular components. At every removed pole $q\notin\Sigma(p)$ the corresponding lift is unramified, so $A$ is good there. If $s_{p,q}<b_p$ the original inertia at $q$ on $E_0[p^{b_p}]$ has order precisely $p^{b_p-s_{p,q}}>1$. The matching elliptic curve has trivial residual inertia and nontrivial $p$-power inertia; the potentially good and ramified quadratic multiplicative cases are excluded as in §4. The Tate formula for its multiplicative model gives the exact equality of valuation depths. If $b_p>h_p$, the original first exit is present on $A[p^{b_p}]$, so $A$ has maximal depth $h_p$ at $p$. A rational CM elliptic curve with this residual representation cannot have such a first exit: its CM field must be $K_p$ by uniqueness of the rotation subgroup (here $K_p$ denotes the global quadratic quotient for this prime). Its local CM algebra at $p$ is the unramified quadratic field and its lattice realizes the full unramified order: an element of the CM subgroup with nonsplit regular reduction generates that order over $\mathbf Z_p$. The full image normalizes the order at every depth. This proves non-CM in the asserted case.
+
+In particular suppose $E$ is nonintegral, and take $a_p=m_p=\min_q s_{p,q}$ at every chosen prime. All $\Sigma(p)$ are empty and we may take $L=N_0$. If $M>1$, the single curve $A$ above has integral $j$ and exact conductor $N_0$, whether or not its $j$ is CM. At every original pole $q$ it is good. Put $\epsilon_q=+1$ for split multiplicative reduction of $E_0$ at $q$ and $-1$ for nonsplit reduction. Matching the whole composite finite representation gives the **simultaneous divisibility**
+$$
+ M\ \mid\ \gcd_{q\mid\operatorname{den}j(E)}
+                      (q+1-\epsilon_q a_q(A)).
+$$
+None of these integers is zero: it is the number of points of the good reduction of $A$ or of its unramified quadratic twist. Each lies between $(\sqrt q-1)^2$ and $(\sqrt q+1)^2$. Accordingly, also when $M=1$,
+$$
+ \boxed{\displaystyle
+  \frac{\prod_{p\in\mathcal P}p^{m_p}}
+       {\gcd\!\left(C(N_0),\prod_{p\in\mathcal P}p^{m_p}\right)}
+  \ \le\ \min_{q\mid\operatorname{den}j(E)}(\sqrt q+1)^2 .}               \tag{7}
+$$
+This bounds the product of the full $p$-parts common to **all original pole orders**; those exponents can exceed the corresponding maximal Cartan depths. The left side uses one fixed constant once for the entire product, and the right side has exponent one in the size of the least pole. Neither depends on selecting a favorable pole or distributing primes among different integral companions. For a family of $p\equiv1\bmod12$ having the same $K$, the twist in §4 can be made simultaneously: pick one prime to identify and remove the scalar inertia at all other odd primes unramified in $K$, using its good twist at that prime itself. At the other chosen primes finite inertia of the potential-good model is likewise scalar before the twist and the resulting curve is good. One may then use the single upper level $2^8\operatorname{rad}(D_{\rm odd})^2$. For varying $K$ or arbitrarily large pole primes, (7) is an effective necessary condition; it supplies no absolute bound on all the original inputs.
