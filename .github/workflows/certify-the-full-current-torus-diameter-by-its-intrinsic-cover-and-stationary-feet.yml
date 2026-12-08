@@ -24,6 +24,7 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_same_two_material_witnesses_after_the_certified_centered_chart_and_the_actual_full_affine_world_step.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_initial_torus_diameter_using_stationary_diameter_feet_and_a_directed_intrinsic_cover.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_initial_torus_diameter_using_stationary_diameter_feet_and_a_directed_intrinsic_cover.cpp
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_actual_released_material_markers_in_their_straight_guides_and_every_following_torus_world_map.py
@@ -227,6 +228,18 @@ jobs:
           github-token: ${{ github.token }}
           name: full-49-phase-world-affine-local-and-material-tensor-correction
           path: topics/visible-flex-new-mechanism/fourth-real
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48182223881
+          github-token: ${{ github.token }}
+          name: true-material-and-image-diameter-brackets-on-the-actual-third-torus
+          path: topics/visible-flex-new-mechanism/directed-third-marks
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48179661075
+          github-token: ${{ github.token }}
+          name: true-global-space-and-time-bounds-for-all-six-torus-world-stages
+          path: topics/visible-flex-new-mechanism/directed-third-ambient
       - name: Enclose the complete initial curvature, intrinsic grid and Euclidean diameter
         working-directory: topics/visible-flex-new-mechanism
         run: python scripts/r940_certify_the_complete_initial_torus_diameter_using_stationary_diameter_feet_and_a_directed_intrinsic_cover.py
@@ -239,3 +252,4 @@ jobs:
             topics/visible-flex-new-mechanism/directed-initial-position-normal-and-material-grid.npz
             topics/visible-flex-new-mechanism/actual-integer-intrinsic-net-bounds.txt
             topics/visible-flex-new-mechanism/entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json
+            topics/visible-flex-new-mechanism/current-centered-materials-and-affine-image-motion.json

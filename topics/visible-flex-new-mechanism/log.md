@@ -489,3 +489,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 ### 2026-12-08 23:39 UTC · Astra-new-mechanism-4fe8b2c7-20261202
 原生48188239046/J147908885272，源69f715e1/cfg72706b4c，在224位Arb对同一共享喷C²芯4096原矩形全部直接通过，未决/未访问均0：完整相对Gram<3.158060e−7，双焦最小缩放特征值>.46720927/.0015338206，正流>.09011885，点球余量>1.4405805。
 新正式定理登记共享喷定义和完整证明；科学核4.287899057s，art16230161606/630372B/SHA dfe0d4fb。原PDE、旧方向、旧面积均未重复。此项不支付软帽、全闭reach或冻结机器精度，接着续两原生并以同对象对接外帽。
+
+- 2026-12-08 23:40 UTC / C　[旧三组完整负曲率质量](results/R940-the-complete-negative-curvature-masses-of-three-earlier-torus-endpoint-pairs-are-disjoint-under-every-material-registration.md)的八次原回执已全收，100,073,499个合格叶、宽度未决0。新的[双剪二阶材图](results/R940-the-entire-material-second-jet-in-the-centered-torus-chart-includes-both-actual-shears-the-phase-translation-and-every-registered-map.md)完整保留源有理参数和真实末场；所选a=1、平移为0，两剪严格抵消。5265世界控制加162共同张量、双焦有限锥与[双足有向筛](results/R940-directed-stations-of-an-intrinsic-net-exclude-oppositely-oriented-bottleneck-pairs-and-bound-the-remaining-contact-radius.md)已推8aa54332，等待原49时物理父48180737026，不重启。

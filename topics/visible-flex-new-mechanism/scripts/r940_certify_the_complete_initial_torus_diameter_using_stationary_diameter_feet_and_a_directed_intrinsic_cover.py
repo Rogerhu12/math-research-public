@@ -5,6 +5,7 @@ from math import isqrt
 from inspect import getsource
 import os, json, subprocess, tarfile
 import numpy as np
+import r940_enclose_the_same_two_material_witnesses_after_the_certified_centered_chart_and_the_actual_full_affine_world_step as marked
 from flint import ctx
 import r940_enclose_the_two_actual_released_material_markers_in_their_straight_guides_and_every_following_torus_world_map as marks
 
@@ -59,6 +60,7 @@ def main():
     chain.ep.prepare(include_marks=False,all_rows=True);chain.add_fields(saved,0)
     with tarfile.open(next(Path('original-directed-scales').rglob('terminal-gradient-oracle.tgz'))) as archive:
         Path('all-terminal-scale-factors.txt').write_bytes(archive.extractfile('all-terminal-scale-factors.txt').read())
+    marked.run(fourth)
     marks.prepare_groups(0,model,raw,first,second,third);write_fourth(fourth);compile_kernel()
     subprocess.run(['./whole-net'],check=True)
     cells,leaves,unresolved,depth,cfail,ncalls,tested,lo,hi,den=map(int,Path('actual-integer-intrinsic-net-bounds.txt').read_text().split())
@@ -79,6 +81,7 @@ def main():
              global_curvature_upper=2 if not unresolved else None,cover_radius='3/125',
              diameter_upper=str(dmax) if not unresolved else None,passes_9_54=not unresolved and dmax<F(477,50))
     Path('entire-initial-diameter-and-intrinsic-cover-of-the-current-torus.json').write_text(json.dumps(out,indent=2))
+    if not unresolved:out['centered_marks_on_same_D0']=marked.run(fourth,dmax)['both_proved']
     print('RESULT '+json.dumps(out,separators=(',',':')),flush=True)
 
 
