@@ -9,6 +9,7 @@ export function prices(Q) {
  const H=S(I('1.223687e-11'),P(I('8.714168e-6'),xi),Y,I('6e-14')),Eta=I('1.030581e-12');
  const tail=div(P(sqrt(I(2)),exp(scale(strip,-355)),I('.088138895'),sqrt(I('10.438858742'))),sqrt(I(1+9*355**2)));
  const fb=sqrt(S(sq(tail),sq(I('1.505905e-14'))));
+ const radialByJ={257:'3.026382e-15',300:'1.988963e-15',333:'1.194590e-15'};
  for (const [k,j] of J.entries()) {
   const om=sqrt(I(1+9*j*j)),z=P(sqrt(I(2)),exp(scale(strip,-j))),der=P(I('13.261'),I('1.454'));
   const eta=mn(I('.00980507'),P(z,scale(S(P(I('1.64'),der),div(S(P(I('1.235'),sqrt(I('11.971')),I(2860)),P(I(454),der)),om)),1,16)));
@@ -17,7 +18,7 @@ export function prices(Q) {
   const trial=t=>S(...each.map((a,i)=>P(a,t[i])),P(eta,t[3]),P(kap,t[4]));
   const full=sqrt(S(sq(field[k]),sq(eta),sq(kap)));
   const known=mn(P(E,full),S(P(Y,full),trial(h[0]),P(xi,trial(h[1])),I('3.457e-15')));
-  const rest=S(P(I('4.362e-14'),kap),P(I('9.72e-6'),H),P(I('1.72e-6'),I(16),Eta),div(S(P(I('.02504'),H),P(I('.4962'),Eta),P(I('9.651983e-6'),S(P(I('14.2'),I('2.02'),H),P(I(82),Eta)))),om),fb,P(xi,S(shell[k],I('1.17e-11'))),P(S(P(I('.14'),I('1.22e-13')),I('1.8e-15')),sqrt(div(sqrt(I(1+9*47**2)),om))),I('3e-16'));
+  const rest=S(P(I('4.362e-14'),kap),P(I('9.72e-6'),H),P(I('1.72e-6'),I(16),Eta),div(S(P(I('.02504'),H),P(I('.4962'),Eta),P(I('9.651983e-6'),S(P(I('14.2'),I('2.02'),H),P(I(82),Eta)))),om),(radialByJ[j]?sqrt(S(sq(tail),sq(I(radialByJ[j])))):fb),P(xi,S(shell[k],I('1.17e-11'))),P(S(P(I('.14'),I('1.22e-13')),I('1.8e-15')),sqrt(div(sqrt(I(1+9*47**2)),om))),I('3e-16'));
   R.push(k?mn(R[k-1],S(known,rest)):S(known,rest));
  }
  return {referenceBody:up(fb),outerFourierTail:up(tail),radii:R.map(up)};
