@@ -66,3 +66,9 @@ root串行formal及五表，代理HOLD main。继续实际高阶接触、普通C
 
 
 本次推前实际同步：run47995037155/job147567187510 actual git pull --rebase：公2026-12-08T15:18:05Z已读3a8449e5a3488f7fbfdfb552bc1e83d48038131d，私2026-12-08T15:18:14Z已读21d3cfd9bbcd01634e093cc1ff6a24fa71fb533e；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+2026-12-08T15:45:09Z已读公050c61a45ad305b8ac1d5c187335242ea154b0cb；15:45:25Z已读私d4d01541bda726306849087027f74ab98f7be0b2（job147587058335），三README无变。写入UNKNOWN后立即再次actual rebase，下一回执为此次重试。
+
+
+本次推前实际同步：run47995037155/job147588046477 actual git pull --rebase：公2026-12-08T15:46:29Z已读743a7074212d1f675faa7ad0990d4c2048248a9a，私2026-12-08T15:46:36Z已读92ecfde2642e02adea55a4d4fd97444831111bef；根/题/私根三README原blob无变，root已核实际回执与空差异。
