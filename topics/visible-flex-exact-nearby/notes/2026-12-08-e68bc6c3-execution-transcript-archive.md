@@ -33,3 +33,13 @@ The following generated stdout/stderr records are archived verbatim at `3e57c083
 | data/phase_ring_continuation/step5_parameter_density_interruptions/forward0024_uniform_v5_no_space.log | c8d791e7d79a630632e1b38fab79a48d67b1589e | 2159 |
 
 This additional archive removes 34593 bytes before the short index overhead. No source, original coefficient, original cap trace, or active computation artifact is deleted. The historical R61 exact reference manifest remains present.
+
+## Historical R61 generated reference index
+
+The R61 `r61_step2_bernstein_forward` directory contains only a generated reference manifest: its large per-cell coefficient objects were already absent from the current tree. The current R596 physical state, its signed R497 bank, original cap charts and all active inputs are elsewhere and remain present. Archive this obsolete generated index at the same immutable revision `3e57c08381265ffb6d7b98dd62c879b2684a5bee`, superseding the earlier statement that it remained in the current tree.
+
+| Topic-relative path | Git blob SHA | Bytes |
+|---|---|---:|
+| data/phase_ring_continuation/r61_step2_bernstein_forward/manifest.json | ab4d0ea690d413c41382ff1131f7d4dc8af66b4d | 116979 |
+
+Its recorded producer SHA256 is `05a4464394562068bac4ede64a1bcc1fa6363bf8afee97f11e16951eb7d222e9`; construction is the forward degree-129 Fourier, degree-7 Bernstein reference with 258 initial grid nodes, angular scale 4, NumPy 2.3.5, using the exact-affine step-2 object `data/phase_ring_continuation/type_fixed_step02_d5_exact_affine_step2_object.json`. The recorded exact delta is `-15291006546051/9007199254740992`. All exact endpoint objects, leaf hashes and producer parameters remain byte-for-byte in the archived manifest, obtainable with the stated `git show` command; no approximation or numerical regeneration is required to restore it. This is ordinary current-tree storage housekeeping under root sections 9/15, without history rewriting or any rerun of the old scientific calculation.
