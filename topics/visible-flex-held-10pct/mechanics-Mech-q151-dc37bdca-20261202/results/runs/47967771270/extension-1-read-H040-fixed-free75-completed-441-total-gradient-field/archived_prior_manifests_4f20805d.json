@@ -1,0 +1,8 @@
+{
+  "source_commit": "feaf606969845e466a8daae1dc25932057e55bf7",
+  "retained_current_manifest": "results/runs/47967771270/extension-1-read-H040-fixed-free75-completed-441-total-gradient-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2141,
+  "tracked_directory_before_bytes": 198782159,
+  "registry_sha256": "b9cb8e0e7b289e55ae8d4951bafade2c10629b60ff6902887efc17fde64725e6"
+}
