@@ -28,6 +28,8 @@ R57第二十六：[原四次值的四个单臂](results/R57-twenty-sixth-supplem
 
 R57第二十七：[Gaussian符号分量与真椭圆单位系数](results/R57-twenty-seventh-supplement-the-gaussian-atkin-lehner-components-and-elliptic-unit-coefficients.md)。四支持两互读块的真实Gaussian评价只在∅,12,34,S存活，互补相等；旧2算子将这些单位分量传回原dyadic测试空间。另加真empty Euler类在各q有限读数非零，完整raw derivative横向/FS及两study型p·exp*给A_J=(-1)^|J|det(X_J)∏t_i和adj公式，任奇异minor也适用。实际mixed首矩M12M34=M∅MS，故Gaussian g12/g0的平方为1，恰四个W分量存活，其中两或四个满足原2+2可见性。仍未证原k/χ₀泛函在任何一个上非零。
 
+R57第二十八：用H=Q(i,30003^(1/4))的两诱导实现构造neb相乘为1的真(2,1,1) ordinary三重积；它含原四次单臂L值及其逆角色因子。study p split K/inert k、两权一p-distinguished、所有finite root number+、BSV ordinary erratum适用，实际diagonal class在p crystalline iff该乘积零。空角及残表示为E137²⊕E219²。四角δ分母的整primitive比较仍缺，未由char0 class推出原augmentation非零。
+
 ## 尚须解决的原非消失
 
 对每个有限研究素集外，仍需至少一条原 compatible scalar 在某有限深非零。辅助素数供给、局部点活动、char0 新形式存在和全局留数单位均未付清它。
@@ -38,16 +40,16 @@ R102 `d553fee0` 已给源曲的 canonical odd $\Xi\in L(pO)$、$d\Xi=\omega$ 与
 
 ## 实际同步与提交
 
-source-sync23两库sparse partial clone及literal pull成功：公ee84937169d877088744f10e9acbfc67400c360b @2026-12-08 01:50:48 UTC；私b83bdbf5bb16ee958fd32857b278b92ccd8453b8 @01:53:21。两树clean，三README未变。run47965798961/job147139203280；decoded log7386B，SHA256 784f5c1e5b4e297bb6bafcfc65f49177f79a6851a6e1fd4e0894eccb2386ee6d。完整回执见本轮note，早期实拉记录在逐字归档。
+source-sync24两库sparse partial clone及literal pull成功：公9295fc5a88db761dddae6c2dc7d9e017e5880b6d @2026-12-08 02:44:57 UTC；私5c075c73a70a0800c48a6c1fbb4900a91b1be830 @02:46:52。两树clean，三README未变。run47973197439/job147164126510；decoded log7379B，SHA256 bddc1f03b434c1dee61eedc9a1b7e37c6924273b9d075c20c3defae74f3d3bb9。完整回执见本轮note，早期实拉记录在逐字归档。
 
-第20指数强化fb5d2bc0、第21 066a1040、第22 29768f1e、第23 fef470e3、第25 bb642ef5已推，正文/H回读；content退避后补#85评论7502649786。第24 c5c38889已推、评论7502799394；第26 16de5cd81ef54bacb85d563b132a480533f37cc0正文/H已回读、评论7502923196。第27 15e6f180已推，评论7503145931，正文回读。02:42 native短暂恢复后重连中断，按根8/17小文本API接最新main、force:false；非FF立即尝试literal pull再保全他会改动顺推。API不冒计actual pull。旧H与长log逐字归档。
+第20指数强化fb5d2bc0、第21 066a1040、第22 29768f1e、第23 fef470e3、第25 bb642ef5已推，正文/H回读；content退避后补#85评论7502649786。第24 c5c38889已推、评论7502799394；第26 16de5cd81ef54bacb85d563b132a480533f37cc0正文/H已回读、评论7502923196。第27 15e6f180已推，评论7503145931，正文回读。02:42 native短暂恢复后重连中断，按根8/17小文本API接最新main、force:false；非FF立即尝试literal pull再保全他会改动顺推。02:48磁盘满，尝试仅清理已发布clean clone时环境再次offline；正文V8保全并按根8/17转API。API不冒计actual pull。旧H与长log逐字归档。
 
-每次actual pull比较README，有变读diff立即遵守，至少每小时实拉两库。H<10KB、MD<100KB，PAT只瞬时CLI。本轮新增第24谐循环证明，并请求source-sync24；完成后补实拉回执，不预记成功。BCG相关和D4/BSV实际载体继续研究。继续原周期非消失，两个目标完成前持续研究。
+每次actual pull比较README，有变读diff立即遵守，至少每小时实拉两库。H<10KB、MD<100KB，PAT只瞬时CLI。第24谐循环补证77369bab已推、评论7503883769。source-sync24成功；另native公库02:44:53 literal pull成功至77369bab，公README未变。BCG相关和D4/BSV实际载体继续研究。继续原周期非消失，两个目标完成前持续研究。
 
-- public_read_commit: ee84937169d877088744f10e9acbfc67400c360b
-- private_read_commit: b83bdbf5bb16ee958fd32857b278b92ccd8453b8
+- public_read_commit: 9295fc5a88db761dddae6c2dc7d9e017e5880b6d
+- private_read_commit: 5c075c73a70a0800c48a6c1fbb4900a91b1be830
 - 公根规则 blob: b9484a599d60e395cafa7258690df32bca330fc2
 - 题面 blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则 blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public_pull_observed_utc: 2026-12-08 01:50:48 UTC (GitHub Actions run23 literal sparse partial clone/pull)
-- private_pull_observed_utc: 2026-12-08 01:53:21 UTC (GitHub Actions run23 literal sparse partial clone/pull)
+- public_pull_observed_utc: 2026-12-08 02:44:57 UTC (GitHub Actions run24 literal sparse partial clone/pull)
+- private_pull_observed_utc: 2026-12-08 02:46:52 UTC (GitHub Actions run24 literal sparse partial clone/pull)

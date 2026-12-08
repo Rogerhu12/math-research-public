@@ -131,3 +131,7 @@ The [twenty-seventh supplement](results/R57-twenty-seventh-supplement-the-gaussi
 ## 原谐循环的指定边仍须非零
 
 第24补证：同一P在原projective full marked SS图上为非零harmonic cycle；SL₂(F311)保连通分量且零平均除去常数，不除图大小。原Gaussian CM出边系数为−2c_E W_d(O)H_B(O)^p（对齐的固定旧donor），仍需此实际系数非零。B^{2p}的toric惯性与原supersingular E_d[p]不同，未建立Galois比较。
+
+## 原单臂的D4对角类
+
+R57第二十八：用H=Q(i,30003^(1/4))的两诱导实现构造neb相乘为1的真(2,1,1) ordinary三重积；它含原四次单臂L值及其逆角色因子。study p split K/inert k、两权一p-distinguished、所有finite root number+、BSV ordinary erratum适用，实际diagonal class在p crystalline iff该乘积零。空角及残表示为E137²⊕E219²。四角δ分母的整primitive比较仍缺，未由char0 class推出原augmentation非零。
