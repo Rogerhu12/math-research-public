@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1447（单辅助分裂素第一球上的完整原积分滤器）**。双二次域的相容范数射线素给同一辅助split素的两个真实非轴标记，全部旧态保留，q−1完整非主角色平均给原M₀系数单位。固定norm7共轭产生同一真实轨的连续标记段，有理滤器精确消去前H个完整六角项，尾估值至少6(H+1)r−log_p(6(H+1))−v_pP_H(1)。q≤C^{H+1}p^{2084(r+1)}且测试系数height O(H²)，H≈√r时若M₀=0则滤后完整周期精度/log_pq无界；所得周期本身仍缺足够算术下界，主目标未完成。[完整证明](results/R1447-the-full-first-sphere-filter-at-one-split-prime-for-the-original-integral.md)。
+
 - **R1446（原行倾斜积分的有限首变化阶）**。两相容半线性下降使原四次模型全偶球值在K，真实j作用给所有角矩J_n∈Zp，六角不变只留6倍次数。非实斜轴使首个真实角矩不能相消，原积分沿该轴的变化有精确有限首阶。完整二球截取及第三球等质量消去给阶≤p(p+1)−6，唯一p位的圆分范数与Parseval进一步给(1/2+O(1/log p))p²。结论估计原积分的变化，仍允许其中心值M₀为零。[完整证明](results/R1446-finite-nonflatness-and-the-first-angular-degree-at-the-original-row.md)。
 
 - **R1445（密度一纯素偶深上的原分裂除子）**。在真实范数一旧群证明固定非零权差，完整A5类型和四乘四陪集筛给固定p≡17 mod24进列。两长射线类素数与短p^{2m}的圈法在每个固定深度给相对密度一，原V_{p^{2m}}有≫p^{2m}/log²p个外层分裂素处精确估值18d₀，故log D≫p^{2m}/log p。原辅助因子恰c(1)=1；逐固定深度及任意有限深度组成立，仍未控制固定p全深极限的p进估值。[完整证明](results/R1445-density-one-pure-prime-diagonals-with-many-original-split-divisors.md)。
