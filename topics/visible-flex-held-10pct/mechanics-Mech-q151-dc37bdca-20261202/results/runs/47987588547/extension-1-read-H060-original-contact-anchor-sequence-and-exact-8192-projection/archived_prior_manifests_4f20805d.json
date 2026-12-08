@@ -1,0 +1,8 @@
+{
+  "source_commit": "a42bdaa86a586e5ab742b8ca5fac91686f9c0673",
+  "retained_current_manifest": "results/runs/47987588547/extension-1-read-H060-original-contact-anchor-sequence-and-exact-8192-projection/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2027,
+  "tracked_directory_before_bytes": 199773745,
+  "registry_sha256": "4ba85e2115c462dcafdcdc793916e39048533c473a6682023dd58f9c6c17c9e2"
+}
