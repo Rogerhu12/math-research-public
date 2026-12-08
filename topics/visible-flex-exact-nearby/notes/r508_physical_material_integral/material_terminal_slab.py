@@ -14,7 +14,7 @@ class PhysicalField(AngleField):
         self.J,self.JJ=b.J,b.JJ;self.last=-1;self.bubbles=self.project(ballstack([z.ca,z.cb]))
 
 
-def on_cell(AF,row,l,r,kw=None):
+def on_cell(AF,row,l,r,kw=None,physical=False):
     z=AF.Z;i=np.searchsorted(z.times,l,side='right')-1
     if not (z.times[i]<=l and r<=z.times[i+1]):raise ValueError('crossed scalar knot')
     regime='before' if r<=5.05 else ('after' if l>=6 else 'within')
@@ -35,6 +35,8 @@ def on_cell(AF,row,l,r,kw=None):
     u,k,lw=metric('u',0),metric('k',1),metric('lw',2)
     w=lw.exp();ww=w*w;X=(q-u*p)/ww-1;C=(aa+u*p)/ww-1;M=(pa-u*a)/ww
     W=2*v-(p*p+a*a)/ww;rt=W.sqrt();f=(W*rt).recip()
+    if physical:
+        return w,u,k,p,a,W,C,M,X,f,v,q
     values=(C*f,-M*f,X*f,2*k*f,-rt.recip(),-2*f*(ww*(X+C)+2*k*v),-(p*C-a*M)*f)
     return values if kw is None else values+(ww*rt*kw.model(l,r)/(v*v),)
 
