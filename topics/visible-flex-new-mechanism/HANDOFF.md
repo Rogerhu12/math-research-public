@@ -32,7 +32,7 @@ native **48004683851/J147267948970** 每20min真双partial pull，触 **f2f32602
 
 ## C exact：厚环面的完整物理改形
 
-[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)全时reach≥.948、初D<9.477224、末δmat>3.29393/δE>1.74260，本注册共g误>.16799987。[独立第四层](notes/2026-12-08-a-certified-integer-point-diameter-and-quadratic-surface-support-error-for-the-returned-period-corrected-torus.md)初D≤9.484898、末δmat≥3.30378/δE≥1.76884，全时reach仅证≥.25056。[续两步](notes/2026-12-08-physical-steps-for-the-whole-positive-density-and-invertible-registrations-of-the-geometry-restored-torus.md)在65时采样几何余+.0010004，81时全Gram对时log峰.361736；初目标可动，正用全密度与几何约束联调真实世界场。
+[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)全时reach≥.948、初D<9.477224、末δmat>3.29393/δE>1.74260，本注册共g误>.16799987。[独立第四层](notes/2026-12-08-a-certified-integer-point-diameter-and-quadratic-surface-support-error-for-the-returned-period-corrected-torus.md)初D≤9.484898、末δmat≥3.30378/δE≥1.76884，全时reach仅证≥.25056。[续两轮](notes/2026-12-08-coupled-translation-invariant-shape-targets-in-a-physical-search-for-the-full-common-torus-metric.md)新增16世界中心，65时采样管余+.00096484、64标半弦差3.984877；完整Fejér12同网J .104988→.103834，两个全谱网分别 .361870/.360055。整物共同g尚缺，正在两个正Jac材料坐标与共享空间SPD上直接求全谱。
 
 ## D cap　完整Bour环面与全体法图
 

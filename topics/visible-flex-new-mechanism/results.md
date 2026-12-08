@@ -511,3 +511,5 @@
 - [Two complete axial functions with a certified moving tube and a nonlinear meridian length root](results/R940-two-entire-height-functions-can-move-while-the-full-normal-tube-both-mirror-lengths-and-both-measured-Green-prices-are-controlled.md). The same fine physical trial reduced both entire Green prices to .00089777610 and 1.87997367.
 
 - [全闭Bour法图两端的有向材料和去标阈值、全七时焦球采样](results/R940-the-balanced-physical-bour-return-exceeds-both-displacement-thresholds-and-passes-the-seven-phase-focal-and-ball-checks.md)。数学全端点δmat>.3185568D₀、δE>.179；同一物256角κ3.735201、双球到舍入，全共同度量仍欠。
+
+- [16 additional physical sites and two full-density torus steps](notes/2026-12-08-coupled-translation-invariant-shape-targets-in-a-physical-search-for-the-full-common-torus-metric.md) (48009759943). The [two positive material maps and shared SPD field](notes/2026-12-08-two-free-periodic-material-coordinates-and-one-spatial-common-metric-on-the-full-physical-torus.md) resume its complete artifact in 48012873811.
