@@ -14,13 +14,13 @@ native **47972033206/J147160217072** 每20min真双partial pull；触6ca516de、
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：34径规、17全局、11真硬软、25几何＋8径规盘
+## A root：34径规、18全局、11真硬软、25几何＋8径规盘
 
 完整共同g/全时C²/q/裸管/同相双宏/冻结精化仍欠。只续真实末场，原Q诊断与两全域目标分账。
 
 [34 joint](notes/2026-12-08-one-independent-two-scale-step-retains-the-complete-thirty-fourth-sphere.md)：47977910215/J147179806685，33父增128独立.60轨道并含92粗轨道，1350活动列；6锥/1真步α.2383786006，5075.509s。log.2386680651/Gram.2689583737，D9.41002104/r.94200210/焦余.0001038344，15765/10440站。父art16136192640/241591375B/143f9e963e0a4e2a90ba0acd8740b2ddc663f39b8a59aba0b371ba3ff4d4655f，whole/参数原joint名＋two-scale-actual-parent-basis-definition.npz。新 **47996672939/J147241611485** 触2f4dded9，源d12d4d28/driver0436b4e2，保两bank中心与全工作集，同方向优化正焦权。
 
-[17 global](notes/2026-12-08-eight-actual-conditioned-pressure-steps-retain-the-complete-seventeenth-global-sphere.md)：47976013040由9又8步，两J.4226016625/.4323813180，D9.47212074/r.94821207/焦余.0000264133。[真腰后继](notes/2026-12-08-the-seventeenth-waist-release-retains-a-qualified-reserved-direction-and-all-failed-sites.md) **47991792868/J147225535723**，触72b943bd/源ef19e166，882.392s；7锥中000—005合格、006不合格；4新探针＋5真实整步均返，0回溯/0新PDE/0接受。005整步焦过但内球D超.000412893，仍拒；13268/13222站全留。父art16137886992/271282354B/27a4589f45d9791f60eabded1210176d0108d67e9aa4c1c09044f293b77dc39b；whole/参数/loads均原hard-offset名。后继 **47997942206**（触30a109ca，源4975c0ea）只复用raw005及exchange[4].cone，从.5真H回溯；原physical10/global17、四帽固定，0重锥/探针/父PDE/整步。raw12966几何站必须包含于末13222站。
+[18 global真腰](notes/2026-12-08-one-untried-half-step-retains-the-complete-eighteenth-global-sphere.md)：**47997942206/J147245787203**（触30a109ca，源4975c0ea）复用17的合格reserved005，0重锥/探针/父PDE/旧整步，首新α=.5接受，1次H/155.381s。两J **.4154603346/.4250555648**，D9.48339262/r.94933926/κ1.053311865，真几何0缺、新旧焦内余.0000423275/.0000378507，硬g3.42e−14/全部物理及两全域图原门过，13268/13222站。新腰[−.0031223852480407877,.002457850339232825]，四帽固定。原Q log1.215949/Gram2.373496仅诊断不称共同g改善。父art **16138909931/266485173B/0a013f961ef0d196233cc1f211a88032d4681c06a70867457d2198bfa6fdce40**；原hard-offset whole/参数/loads名。只续此18父；17真腰7锥/9H/0接受、005整步内球超.000412893和006不合格均留[原回执](notes/2026-12-08-the-seventeenth-waist-release-retains-a-qualified-reserved-direction-and-all-failed-sites.md)，不回放。
 
 [11真硬软](notes/2026-12-08-the-saved-qualified-pilot-retains-the-actual-eleventh-global-sphere.md)：47990137498/J147220138106复用修正10的pilot000，4新H均返，α1/8接受，0重锥/探针/父PDE。两J.4720108140/.4826498550，D9.43549262/r.94454926/焦内余.0000955321，13268/10437站；与17支独立。父art16137446179/279938103B/5035f140b8bbb55f9ebdd437d111142ba4a861be5e2c896ce77a3475d5fb4708；原hard-offset whole/参数/loads名。新 **47996670356/J147241605135** 触2f4dded9/源7ca25b90/helper832e2c50，保独立合格pilot且用精确实际法向余量。证明ac355562见[正权/精确法向](results/R940-rechoosing-positive-focal-weights-on-one-actual-direction-preserves-the-whole-shrinking-ray.md)；新34/11源git精确校验已过，工件原token退避中。
 

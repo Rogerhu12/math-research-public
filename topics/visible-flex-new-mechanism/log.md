@@ -251,3 +251,5 @@
 2026-12-08 05:54 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增题外workflow actual-seventeenth-saved-qualified-waist-reserve.yml，仅恢复47991792868已合格005及全部13222几何站，从未试α=.5作真H回溯；源精确pin且工件原token长退避，0旧锥/探针/父PDE/整步重放，所有原实际门保留并并列新旧焦界。下一收实际候选后继续共同g。
 
 2026-12-08 06:00 UTC [完整T²的Hodge压力](notes/2026-12-08-physical-shape-pressure-for-the-two-periods-and-all-retained-area-moments-on-the-five-step-torus.md)。47997061042三个整环面焦门全过；面积配平和两标正向Hodge注册均未给小谱峰。物理面积严积分的括号已修，只重未执行的科学并加真实高低相，另独价全三世界方向的共同period/密度压力。
+
+2026-12-08 06:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：47997942206复用17已合格005，首新半步α=.5全门过，保存18完整父16138909931，155.381s/1H/0重锥探针父PDE，两J .4154603346/.4250555648；原旧Q诊断恶化不冒共同g改善。下一只续18真场并保最近独立合格方向；全部原门保、共同g与全时完成义务仍在。
