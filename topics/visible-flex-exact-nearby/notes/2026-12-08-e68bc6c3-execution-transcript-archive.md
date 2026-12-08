@@ -84,3 +84,16 @@ git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-near
 ```
 
 The complete original keeps every per-file path and hash; the deliberately different receipt schema is not a substitute numerical input.
+
+
+## 14:46 UTC：第五个旧whitespace操作审计
+
+当前原文与上述完整原提交逐字一致，保留全部128个被审计manifest。仅将旧操作审计 69422 B换成2106 B恢复收据，净省67316 B；本次commit a58dc32bfec269dc73b122413a37d6ef94d8cc16。
+- 完整原提交：bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96
+- 路径：topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-fifth.json
+- 原Git blob：d5dfb1889c5dae4f249069639345280a67cf628f
+- 原文SHA-256：dbbf28e0b1e8390607db0c15b7f820f64390604b3974ba4c55066cec16791959
+- 原统计：{"files":128,"original_bytes":2780519,"compact_bytes":1973913,"saving":806606}
+- 精确恢复：git show bf0c0f734b77fe24e51e4d9ad6b43cabeff62a96:topics/visible-flex-exact-nearby/notes/2026-11-27-legacy-native-metadata-whitespace-fifth.json
+
+恢复后才可作为原audit消费者输入；收据保全部原header、方法、过滤规则和统计。所有被审计原数据及本课题现行源、输入、结论和bank未动。
