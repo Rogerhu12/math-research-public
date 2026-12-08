@@ -1,0 +1,20 @@
+{
+  "schema": "q151-H040-free270-new-direction-model-quality-v1",
+  "entry": [
+    "scripts/contact_H040_soft_free270_measured_model_quality_on_new_fine_gram_directions_4f20805d.py",
+    "5514944af29cbfeee68116d718f2c0fc29559f205f5ede9372984f48ba6ab7a9"
+  ],
+  "engine": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_git_cycle_field_and_material_search_4f20805d.py",
+    "7361ad77e0dc513dc4df5156175427fa98f7cb605299f4128749e80de20e56b4"
+  ],
+  "feedback": [
+    "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+    "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441"
+  ],
+  "policy": [
+    "parameters/contact_H040_return105_measured_model_quality_radius_policy_4f20805d.json",
+    "c2a3ee0e1273e3c7cd4aab89dcc7baf5fede7d1c7e9de994f7327e9ccf460ebd"
+  ],
+  "transport_plan": null
+}

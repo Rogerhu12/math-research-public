@@ -337,3 +337,7 @@ H4同步计划仅更新received/archive/expected_parent_execution/previous_quali
 ## 511：另两原cycle的固定Git恢复
 
 原H020 soft/sync与H040 fixed/sync L2 cycle保留固定8d53ee1fd64e984bc220567576ed1240cea16b1a。Step6既有入口新增两项同体恢复，使用本批两个 `original_*_native_cycle_location_4f20805d.json` 定位表；恢复前后核原字节、SHA256、Git blob和index。全部准确路径、原run和小文件三签在511收执。手动绕开workflow时须先运行该原恢复入口，再运行数值/只读命令。本批不改变数值CLI、模型或已接受结果。
+
+## 512：H4软270未来质量源
+
+四件新源/模板固定a91f039c…，物理5514944…、pure f29f434…；模板transport_plan以及pure物理请求/执行/归档均空，不能直接充当实际作业。收到510实际后才绑定原7361 transport plan。细节见512 note与收执。纯读的Nmm来源与原measure相同，均为持久化observed J经原1000乘法；质量失败明确未核，先保原有效场和恢复，不改变原数值来源失败处理。

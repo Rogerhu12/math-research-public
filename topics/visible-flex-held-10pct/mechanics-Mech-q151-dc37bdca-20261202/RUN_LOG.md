@@ -331,3 +331,11 @@ REPORT及GAPS同步实际状态；原正文60820 B、末节4754 B和25张图引�
 仅定点处理H2软指同步和H4固定同步两个原L2 cycle，原正文561677/341208 B保留固定8d53ee1f…；原小run完整读取，solver均failure、source_recovery均success，原结论不变。七小文件含定位表、恢复器、指针和331 B入口增加，净释放889549 B。两helper只改原常量/事件，入口删除新4行逐字复原原5244 B；旧11恢复、TAR、规则提前返回和index检查保持。[固定原文与完整签名](results/source_receipts/two_more_native_cycles_preserved_at_fixed_git_locations_511_4f20805d.json)。
 
 此批不改master、不派新数值作业，510原四物理run48180510588/source dda9c533…及509原纯读run48179683203继续。R15在22:50:05 UTC仅重跑旧规则job，22:50:23实际见新job147882137561已启动；双pull仍以实际rules.json为准，R14公期限23:09:45.393未提前解除。REPORT和GAPS科学正文不变。
+
+## 512：后续新方向的实测反馈准备与310真实九步
+
+H4软270已有完整壳割线＋当前接触模型；原机械半径更新在极短接受步后只减半。本批仅保存未来首次新建方向的未移位二次功和实测/预测下降反馈，复用原483 policy；旧方向没有新质量键时仍走原半径。完整原13次回溯/Armijo、shell secants、当前两指、材料和验收门不改；不增加材料积分，也未测得提速。四件源码/空模板与接口说明见[512回执](results/source_receipts/future_H040_soft270_model_quality_sources_and_actual_rule_refresh_512_4f20805d.json)。静态窄核与全文回读完成，未运行Python或新数值作业。master保持510。
+
+R15实际公开/私库pull22:50:50.883977/22:52:51.564265 UTC，三README不变、差异空；下一23:30请求147882137561，公deadline23:50:50.883。native22:58:15仍不可用，下23:28:15。22:59:31真实510四物理皆在Step6、数值Step7尚pending，未把恢复状态称作新科学结果。
+
+509原310纯读已实际生成完整36912 B/8ac58c01…，固定defddaa6…，archive/restored/native wrapper检查通过；494现9步、r=.000455838751312未驻。i8短步已受，i9 α1有1999/2218、余219；下一513从该原场接续。原native仍15761737653，不替换另一固定同步ZIP。
