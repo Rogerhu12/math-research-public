@@ -111,3 +111,7 @@ H2参数的measured绑定440接收的438原JSON，paired_archive=null；400经�
 [软指同步90°纯读参数](parameters/read_H080_soft_sync90_actual_field_and_fine_gram_search_after_the_432_continuation_4f20805d.json)绑定run47907403362／job146935583633／源b7c76a2eb4d9e24f40982cadca655e49e7c7d980及实际ZIP16119479621（1003497 B，SHA256 a854aac7b304da49935e22c0f0d09054bb9b4d1ca0f5ff793109a2c686f3235d）。原物理步骤到时，保存及发布成功。读取器校验425标记、九份冻结场／工作成员、原受理前缀与当前材料游标，然后给出实际场及恢复登记。驻定与独立源、面网是否完成由输出决定。
 
 R135在00:39 UTC完成双仓真实pull，三README未变；[实际规则原件](results/runs/47761635857/extension-32-rules-refresh/output/rules.json)。下一次真实pull须早于2026-12-08 01:39:30 UTC。
+
+### 446：恢复432的十二步受理场
+
+用 `parameters/H080_soft_sync90_continue_twelve_accepted_curvature_updates_and_the_1979_tile_trial_4f20805d_job.json` 登记的原425入口执行；`--request` 指向同名物理参数，SHA256为 `faa9e3307ad5fbb972096c14ab0bd5e6d12d45b2c973b95c6c3fa920ce4c500a`。相对432原参数仅三个continued字段更新，原frame A/W/H0、两簧、端点、主源g5t512_rect8和4/8矩形源保持精确身份。445实际接收JSON与恢复清单分别为 `5561a715e7f67ac2542d857c2e2679eff75945c3eb08c058955b8320694a3ed5`、`862d40e9792f7a04dfc8f613501c564386a2799b2e79cfc84c2509b6374742bb`，见 [当前场](results/runs/47956759518/extension-1-read-H080-soft-sync90-432-field-and-fine-Gram-material-search/output/actual_held_curvature_field_and_fine_gram_search_registration.json)。续算先复用i12同一alpha、x/d与1979/2218累加器，不重选或丢弃旧试步；原主场尚未驻定，不能走后处理早退路线。旧646允许方向的四源三面结论保留，654物理／649允许方向的新面读数仍待求。

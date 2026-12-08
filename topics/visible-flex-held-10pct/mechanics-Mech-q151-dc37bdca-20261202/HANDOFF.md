@@ -62,3 +62,7 @@ R135在run47761635857／attempt32／job147102885956实际完成两仓pull：公�
 ## 445：432实际到时与纯读
 
 H080软指／同步90°的432作业已到时，实际TimeoutError已保存场或同控制候选；ZIP16119479621、1003497 B、SHA256 a854aac7b304da49935e22c0f0d09054bb9b4d1ca0f5ff793109a2c686f3235d，数组及小回执均发布成功。445只运行[实际归档纯读](parameters/read_H080_soft_sync90_actual_field_and_fine_gram_search_after_the_432_continuation_4f20805d_job.json)。尚未收到该档的场、源和面网读数；九个其他物理任务保留各自原运行。
+
+### 446接续
+
+445已读真432 ZIP并核12步受理链；当前r=7.70635349e-4未驻，i12短步1979/2218，x=`bacd45796c70bb4fcceae972ce2880c4c8eb90dc79ca26ae1dacaff187502b62`，d=`3322a67e5e2ce16362c884dcc4135573a34369ffd3f3165647c11eb5b3356f56`。446仅更新三个continued绑定启动原425worker，其余九项不重启。H4软握主源g5t4096，H8软同步主源g5t512_rect8；主场已驻后才选原native补缺独立源/面，不因425早返宣称验收。无新面峰、无新的整圈峰，604图不变。

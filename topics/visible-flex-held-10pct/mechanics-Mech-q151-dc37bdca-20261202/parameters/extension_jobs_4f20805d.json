@@ -1,19 +1,25 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "445: read the actual432 H080 soft/synchronous90 physical archive, its accepted field and saved material search after the timed continuation.",
+  "purpose": "446: continue the actual432 twelve-update H080 soft/synchronous90 field and its partly integrated i12 trial; preserve the original frame, material source and chronological search.",
   "jobs": [
     {
-      "name": "read-H080-soft-sync90-432-field-and-fine-Gram-material-search",
-      "script": "read_held_surface_curvature_field_and_saved_fine_gram_search_4f20805d.py",
+      "name": "H080-soft-sync90-resume-twelve-updates-and-the-1979-tile-trial",
+      "script": "contact_held_surface_curvature_trial_directions_with_the_registered_fine_natural_gram_4f20805d.py",
       "args": [
-        "--plan",
-        "{task}/parameters/read_H080_soft_sync90_actual_field_and_fine_gram_search_after_the_432_continuation_4f20805d.json",
-        "--plan-sha256",
-        "c7fa575693f9e72351e1338b5894cf4ab4fd588a66e490f28e5e684b4e011996",
+        "--request",
+        "{task}/parameters/H080_soft_sync90_continue_twelve_accepted_curvature_updates_and_the_1979_tile_trial_4f20805d.json",
+        "--request-sha256",
+        "faa9e3307ad5fbb972096c14ab0bd5e6d12d45b2c973b95c6c3fa920ce4c500a",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
-        "--grid-dir",
-        "{grid}"
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
       ]
     }
   ]
