@@ -19,6 +19,8 @@ R1428–R1429已将高权的相对比较提升为确定的原物理符号与绝�
 
 缺口清单的实质变化：未知旁角色与旁L值、旧频率选择、两个单对数方向的相减、两实际周期的相对符号与相消、绝对环面比较的未知零常数均已去掉。当前集中在同一个原投影的跨素数非零；新增等价表述不计作完成。
 
+最新完整奇邻比较已证明：同一改变旧向量上的两个秩一分量给原log矩同号相等，所以整个未额外投影的原log矩非零；尚须将这个真非零输入与原偶行传回的完整非线性核比较。[完整奇邻矩](notes/2026-12-08-the-nonzero-full-logarithmic-moment-on-the-odd-translate-with-both-rank-one-components.md)
+
 ## 最短的充分条件
 
 1. 在 R1390 所指定的分裂射线，证明有无穷多个 \(p\) 各存在一层 \(n\) 使完整的 Gross 点加权和 \(S_{p,n}\not\equiv0\bmod p^n\)。等价的一阶条件是该素位原环面周期的 \(R_p'(0)\ne0\)，也就是同一普通 theta 测度在单位群上的对数矩非零。层数可以随 \(p\) 改变，导数可以有任意有限的正估值。[R1390](results/R1390-the-fixed-weight-two-split-gross-point-traces-and-the-full-ordinary-first-derivative.md) · [R1399](results/R1399-the-two-ordinary-theta-measures-and-the-bounded-height-cells-in-the-opposite-cm-ray.md)
