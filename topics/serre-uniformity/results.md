@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R2119-cubic-residue-matrices-for-an-isolated-exceptional-prime**（已证明）：[完整证明](results/R2119-cubic-residue-matrices-for-an-isolated-exceptional-prime.md)。五真实CM域与孤立p≡5mod24、E[2p]实际比较下，原全部pole给两具体三同源Mordell曲线。Cl(Q√−pd)三部为零、实单位mod2非一及明示pole类型时，以全部支撑构造(a+e)×(b+1)三次剩余矩阵M；两真下降像的Hilbert互反给2rank M≤a+b+e，平衡时任意阶方阵必奇异，含d11唯一3处行。3处按真实a3=0强B²=1mod9，未偷用不可能参数。任多support的满秩算术参数独立构造不冒称存在原E；1613/h58/unit证书根独复。
+
 - **R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor**（已证明）：[完整证明](results/R2119-the-marked-three-isogeny-and-the-virtual-unit-of-the-actual-neighbor.md)。原二挠三标签给R的三同源全部预像，并以实际奇次同源的共同kernel差构造同一个Y_p=2Z_p上方的有理W_p。γ=y(W_p)−216√(p³/∆)在所有q≥5为虚单位，在全部原pole、非3倍正J接触及p本地为立方；若2/3均不分裂且F虚、Cl(F)[3]=0则同一Y_p∈6C_p(Q)，不误推rank0或γ非零。原R的三class非零且除δ=−3的明确t/t+1立方例外外 survives torsion；该例外有prime-to-3 pole即消。八个整系数恒等式与B16两点数根独核。
 
 - **R2119-the-original-dyadic-three-line-and-a-complete-single-prime-class-test**（已证明）：[完整证明](results/R2119-the-original-dyadic-three-line-and-a-complete-single-prime-class-test.md)。既有C3惯性类型在3∤v₂J支经原三线标记消费，故原R局地可二除而全球不可。精确α=c4−12∛∆在明示odd numerator/唯一3处边界外给普通Hilbert真二扩张；dyadic全像为v₂J≥13或v₂J=4/8且odd₂J=3mod4，低行unit1无条件排全部p>37，高三倍行也付class消费者。合两实际Mordell点及36/12根数表，Cl(L)奇、δ∈C_L、J非Q₃立方时单个p≡5mod12且3∤v_pJ全排，不留2处例外；含整数J。两固定立方域3546/784维完整证书根独复，不冒称任大Cl输入已解。

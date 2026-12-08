@@ -89,3 +89,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 原二挠三标签给R的三同源全部预像，并以实际奇次同源的共同kernel差构造同一个Y_p=2Z_p上方的有理W_p。γ=y(W_p)−216√(p³/∆)在所有q≥5为虚单位，在全部原pole、非3倍正J接触及p本地为立方；若2/3均不分裂且F虚、Cl(F)[3]=0则同一Y_p∈6C_p(Q)，不误推rank0或γ非零。原R的三class非零且除δ=−3的明确t/t+1立方例外外 survives torsion；该例外有prime-to-3 pole即消。八个整系数恒等式与B16两点数根独核。
 核验：1f735988全文21450经root/height/global独立审查；两条三同源及逆、二挠三标签、共同差、实际半集Galois下降逐项核；八条二元整多项式残项全0，B16 mod5/11点数6/12根独核。
 实际pull回执：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-cubic-residue-matrices-for-an-isolated-exceptional-prime.md完整证明及五表同步。
+五真实CM域与孤立p≡5mod24、E[2p]实际比较下，原全部pole给两具体三同源Mordell曲线。Cl(Q√−pd)三部为零、实单位mod2非一及明示pole类型时，以全部支撑构造(a+e)×(b+1)三次剩余矩阵M；两真下降像的Hilbert互反给2rank M≤a+b+e，平衡时任意阶方阵必奇异，含d11唯一3处行。3处按真实a3=0强B²=1mod9，未偷用不可能参数。任多support的满秩算术参数独立构造不冒称存在原E；1613/h58/unit证书根独复。
+核验：冻结blob7c2e652f/21597全文root与height双审；Cohen–Pazuki Prop1.4/2.2、Mantilla–Soler Cor6.9、Milne III4/V5.4原文根核；3处π³展开、两位符号与rank不等式逐项复核；1613/h58/unit证书根独算。
+实际pull回执：run47995037155/job147359862315 actual git pull --rebase：公2026-12-08T09:42:59Z已读fb6ee7d101d5eb3150a63d6f4c604c3b0d039cc6，私2026-12-08T09:43:05Z已读3aaf95259b4a2c712700d61c99536276adc1f4a0；根/题/私根三README原blob无变，root已核实际回执与空差异。
