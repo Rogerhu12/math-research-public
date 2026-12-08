@@ -13,3 +13,9 @@
 第63：研究p惰于原CM域时，真实指定CM点的有限Kummer首位由supersingular盘单系数 $c_p$ 给出，两Gaussian类型均适用；整个 $p+1$ quasi-canonical星精确消项，Honda切向规范 $U/p=-1$。给规范主部类及换CM lift的Lie位移公式；仍未证指定 $c_p\ne0$。
 
 [完整证明](results/R57-sixty-third-supplement-one-coefficient-at-the-original-supersingular-cm-point.md)。
+
+## R57.64
+
+第64：在 $\mathbf Q(\sqrt{-3})$ 的真73/137环类标上得无常数四角平方 $(P_A P_B)^2=(\Lambda R)^2$，两原函数可同用3312标。所有局部因子、原full-$H^1$循环模相等与usual条件已付；Pell短ray可只用 $p\parallel q+1$ 首位，深度 $2b-1\to b$。未产生非零原因子。
+
+[完整证明](results/R57-sixty-fourth-supplement-the-two-class-number-one-characters-and-the-original-genus-period.md)。

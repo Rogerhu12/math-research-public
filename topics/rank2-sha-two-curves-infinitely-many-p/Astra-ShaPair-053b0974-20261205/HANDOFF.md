@@ -24,7 +24,9 @@ root唯一git/ref/issue写者；仅写本会目录。original追指定原CM点�
 
 第62：先付原rank-two基线，split处 $M^{(2)}/M^{(3)}$ 长度恰 $L_{H,p}$，inert处 $M^{(1)}/M^{(3)}$ 长度至多 $2L_{H,p}$；实际增量整格的显式annihilator为 $\log D_H^{\rm inc}=\tfrac12H\log H+O(H)$。普通处原类对应真 $Y_{2,b,d}$ 模一次差分，未证无界prime support。 提交 4b8fc17d642d74dbf97893d5f85581303ae4d11b。
 
-第63：研究p惰于原CM域时，真实指定CM点的有限Kummer首位由supersingular盘单系数 $c_p$ 给出，两Gaussian类型均适用；整个 $p+1$ quasi-canonical星精确消项，Honda切向规范 $U/p=-1$。给规范主部类及换CM lift的Lie位移公式；仍未证指定 $c_p\ne0$。 本提交。
+第63：研究p惰于原CM域时，真实指定CM点的有限Kummer首位由supersingular盘单系数 $c_p$ 给出，两Gaussian类型均适用；整个 $p+1$ quasi-canonical星精确消项，Honda切向规范 $U/p=-1$。给规范主部类及换CM lift的Lie位移公式；仍未证指定 $c_p\ne0$。 提交 c8ff7c4f2400be37c87a53e36e0200b313c9dc4e。
+
+第64：在 $\mathbf Q(\sqrt{-3})$ 的真73/137环类标上得无常数四角平方 $(P_A P_B)^2=(\Lambda R)^2$，两原函数可同用3312标。所有局部因子、原full-$H^1$循环模相等与usual条件已付；Pell短ray可只用 $p\parallel q+1$ 首位，深度 $2b-1\to b$。未产生非零原因子。 本提交。
 
 ## 当前原输入与精确缺口
 
@@ -32,13 +34,13 @@ root追第62增量商中原两类的无界prime support及真正高度收支，�
 
 ## 实际同步和规矩
 
-当前native literal pull/rebase：c60994fbec661ce4c0734558820173e6e6407451 @2026-12-08 10:41:30 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
+当前native literal pull/rebase：c8ff7c4f2400be37c87a53e36e0200b313c9dc4e @2026-12-08 10:42:39 UTC；每次pull核根和题面pin，变则仅读diff立即遵守。10:08恢复时，重复候选dc93的第60证明与main完全同blob，已skip自有重叠提交，保留main的第61修正和全部元数据。遇nonFF/cannot-lock立即pull --rebase再推，不force。
 
 source-sync34成功且root已读全部log：公43078b73500c9fbb51102064e87c1b47d7488390 @10:13:31、私ce0e58d73e26bd684b0b06bd804cc3631a06bbba @10:15:38 UTC；run48037292563/job147377214835，三pins无变，两树clean。限流只延后取回执，actual pull在小时内。[完整回执](notes/source-sync34-and-publication-recovery-20261208.md)。下一私库actual pull最迟11:15前核收。
 
 H<10KB，MD<100KB，log≤四内容行；归档保全文。根12不设强制独立验收冻结；native可用优先git；凭据仅CLI瞬时。root18 global agent仅做全局工作。
-- public_read_commit: c60994fbec661ce4c0734558820173e6e6407451
-- public_pull_observed_utc: 2026-12-08 10:41:30 UTC
+- public_read_commit: c8ff7c4f2400be37c87a53e36e0200b313c9dc4e
+- public_pull_observed_utc: 2026-12-08 10:42:39 UTC
 - private_read_commit: ce0e58d73e26bd684b0b06bd804cc3631a06bbba
 - private_pull_observed_utc: 2026-12-08 10:15:38 UTC
 - 公根规则blob: b9484a599d60e395cafa7258690df32bca330fc2
