@@ -1,12 +1,11 @@
 # Effective same-class split primes near the discriminant and the product of all original Cartan depths
 
-Let $K$ be an imaginary quadratic field of ordinary class number $h>1$ and absolute discriminant $D$. For every $\epsilon>0$ there are two **distinct rational split primes** $q,r\ll_\epsilon D^{1+\epsilon}$ with primes of $K$ over them in the same nonprincipal ordinary ideal class. The constant is effective. For the non-CM curve $E/\mathbf Q$ and the actual depths attached to $K$, the following bounds are consequently effective:
+Let $K$ be an imaginary quadratic field of ordinary class number $h>1$ and absolute discriminant $D$. There are two **distinct rational split primes** $q,r\ll D\log^6(2D)$ with prime ideals in the same nonprincipal ordinary class. The constant is absolute and effective. For a non-CM elliptic curve $E/\mathbf Q$ and the actual depths attached to $K$, put $H=\log(2D)$. We obtain
 $$
- \prod_p p^{k_p}\ll_\epsilon D^{24+\epsilon},\qquad
- p^{k_p}\ll_\epsilon D^{(2+\epsilon)\varphi((12,p+1))}.
- \tag{1}
+ \prod_p p^{k_p}\ll (D H^6)^{24},\qquad
+ p^{k_p}\ll (D H^6)^{2\varphi((12,p+1))}.                       \tag{1}
 $$
-Here $p>37$ runs over the exceptional primes with quadratic quotient $K$, $h_p$ is the largest true nonsplit-Cartan-normalizer depth, $d_E$ is the gcd of the positive pole orders of $j(E)$ with value $0$ for integral $j$, and $k_p=\max(h_p,\min(2h_p,v_p(d_E)))$. The exact-order version of the second inequality holds for the whole product of primes assigned the same $m\mid12$, with $\varphi(m)$ in place of $\varphi((12,p+1))$. The earlier [two-prime argument](2026-12-08-two-split-primes-in-one-nonprincipal-class-and-the-discriminant-of-an-actual-cartan-quotient.md) supplies independent proofs with effective exponent $30+\epsilon$ and ineffective exponent $24+\epsilon$. We give the effective near-linear prime bound below.
+Here $p>37$ runs over the exceptional primes with quadratic quotient $K$, $h_p$ is the largest true nonsplit-Cartan-normalizer depth, $d_E$ is the gcd of the positive pole orders of $j(E)$ with value $0$ for integral $j$, and $k_p=\max(h_p,\min(2h_p,v_p(d_E)))$. The second inequality applies to the whole product of primes assigned the same auxiliary order $m\mid12$, with $\varphi(m)$ in place of $\varphi((12,p+1))$. All implied constants are effective and absolute. The proof uses the reciprocal mass of inert rational-prime ideals, which have square norm, after excluding the small split and ramified primes by exact inclusion-exclusion. It needs no theorem on exceptional real zeros.
 
 ## Counting all ideals by the minima of the ordinary classes
 
@@ -21,71 +20,91 @@ To see the first estimate choose $\mathfrak b\in C^{-1}$ integral and count nonz
 
 For $T\ge1$ the classes with $n_C\le T$ are no more numerous than the integral ideals up to that norm. At a given integer $n$ these number $(1*\chi_K)(n)\le\tau(n)$. Hence their count is $O(T\log(2T))$. Minkowski gives $n_C\ll\sqrt D$ for every class. Sorting the $h$ minima in ascending order therefore gives $n_{(j)}\gg j/H$ for $1\le j\le h$, including classes with the same minimum. The resulting estimate $\sum_C n_C^{-1/2}\ll\sqrt{hH}$ gives (2) globally. We also use the absolute bound $A(Y)\ll Y(1+\log Y)$.
 
-## Class numbers at least the fourth power of the logarithm
+## Class numbers at least the cube of the logarithm
 
-Fix $0<\delta<1/4$, $X=D^{1+\delta}$ and $y=hD^{\delta/4}$. Assume $h\ge H^4$. For all sufficiently large $D$ effectively in $\delta$, we have
+Take $X=DH^6$, $y=hH$. Suppose $h\ge H^3$. For all sufficiently large $D$ effectively, $1<y<\sqrt X$ and, by $h\ll\sqrt D H$,
 $$
- 1<y<\sqrt X,\qquad
- \log X-2\log y\ge(\delta/2)\log D-2\log H-O(1).
- \tag{3}
+ \log X-2\log y\ge 2\log H-O(1).                                 \tag{3}
 $$
 Use the exact identity
 $$
  \sum_{N\mathfrak a\le X}\log N\mathfrak a
  =
  \sum_{(N\mathfrak l)^j\le X}
-     (\log N\mathfrak l) A\big(X/(N\mathfrak l)^j\big).
- \tag{4}
+     (\log N\mathfrak l) A\big(X/(N\mathfrak l)^j\big).           \tag{4}
 $$
-Partial summation of (2) gives on the left $LX\log X+O(LX+(h+\sqrt{XhH})\log(2X))$. The error is $o(LX\log X)$ effectively, using $h/L\asymp\sqrt D$ and $X=D^{1+\delta}$.
+Partial summation of (2) gives $LX\log X+O(LX+(h+\sqrt{XhH})\log(2X))$ on the left. This error is $O(LX)$, using $h/L\asymp\sqrt D$, $\log(2X)\ll H$ and $\sqrt{D/X}=H^{-3}$.
 
-The contribution on the right for $(N\mathfrak l)^j\le y$ is bounded by
+The contribution on the right from $(N\mathfrak l)^j\le y$ is at most
 $$
  LX(2\log y+O(1))
- +O\big((hy+\sqrt{XhyH})\log(2y)\big).                       \tag{5}
+ +O\big((hy+\sqrt{XhyH})\log(2y)\big).                           \tag{5}
 $$
-Indeed, each rational prime power $l^e$ occurs at most twice; the total logarithmic weight at that power is at most $2\log l$, including the case of an inert rational prime. For the main term use the elementary estimate $\sum_{l^e\le y}(\log l)/l^e=\log y+O(1)$. For the errors use $\sum_{n\le y}1\le y$ and $\sum_{n\le y}n^{-1/2}\le2\sqrt y$. Relative to $LX\log X$ the two error terms are $O(\sqrt D\,y/X+\sqrt{DyH/(hX)})=o(1)$.
+Each rational prime power $l^e$ occurs at most twice and its combined logarithmic weight is at most $2\log l$, including inert rational primes. For the main term use the elementary estimate $\sum_{l^e\le y}(\log l)/l^e=\log y+O(1)$. The errors use $\sum_{n\le y}1\le y$ and $\sum_{n\le y}n^{-1/2}\le2\sqrt y$. Dividing by $LX$ bounds those errors by $O(H\sqrt D\,y/X+H\sqrt{DyH/(hX)})=O(1)$.
 
-We next bound every remaining contribution other than the nonprincipal split primes.
+We bound every remaining contribution other than nonprincipal split primes.
 
-* For all $l^e>y$, $e\ge2$, the first term of (2) contributes $O(LX\log(2y)/\sqrt y)$. The sum $\sum_{l^e>y,e\ge2}(\log l)/l^e$ is $O(\log(2y)/\sqrt y)$: for $l\le\sqrt y$ use the geometric tail $\le 2/y$ at each prime, and for $l>\sqrt y$ sum $2(\log l)/l^2$. The error $O(h)$ in (2) per norm power costs $O(h\sqrt X\log^2(2X))$ in total: there are at most $\sqrt X\log_2 X$ rational powers under consideration. The square-root error costs $O(\sqrt{XhH}\log^2(2X))$, since for $l\le\sqrt X$ we have $\sum_{e\ge2}l^{-e/2}\ll 1/l$, and $\sum_{l\le\sqrt X}(\log l)/l\ll\log^2(2X)$. These expressions are all $o(LX\log X)$. This count includes the first power of an inert prime ideal.
-* The remaining ramified primes have $l>y$ and $\sum_{l\mid D}\log l\le\log D$. Their contribution is $O((\log D)(LX/y+h+\sqrt{XhH/y}))$, again $o(LX\log X)$.
-* Write $\pi_{\rm pr}(T)$ for rational split primes $\le T$ represented by a principal prime ideal. A generator of prime norm is nonreal. Its imaginary coordinate is a nonzero multiple of $\sqrt D/2$, so the count is zero for $T<D/4$. Otherwise there are $O((\sqrt T/\sqrt D)(1+\sqrt T))\ll T/\sqrt D$ possible lattice elements. Partial summation gives $\sum_{l\le X,\rm pr}1/l\ll(1+\log X)/\sqrt D$. In (4) both orientations together cost $O(X\log^3(2X)/\sqrt D)$, using the crude bound $A(X/l)\ll (X/l)(1+\log X)$. This is $o(LX\log X)$ because $h\ge H^4$.
+* For $l^e>y$, $e\ge2$, the main term of (2) costs $O(LX\log(2y)/\sqrt y)$. For $l\le\sqrt y$ the tail of $l^{-e}$ is $\le2/y$ at each prime. For $l>\sqrt y$ sum $2(\log l)/l^2$. The $O(h)$ error per norm power costs $O(h\sqrt X\log^2(2X))$, since there are at most $\sqrt X\log_2 X$ rational powers under consideration. The square-root error costs $O(\sqrt{XhH}\log^2(2X))$, since $\sum_{e\ge2}l^{-e/2}\ll1/l$ and $\sum_{l\le\sqrt X}(\log l)/l\ll\log^2(2X)$. The last two bounds divided by $LX$ are $O(H^2\sqrt{D/X}+H^2\sqrt{DH/(hX)})=O(1)$. The main term is also $O(LX)$. This includes first powers of inert prime ideals.
+* The remaining ramified primes $l>y$ satisfy $\sum_{l\mid D}\log l\le\log D$. Their cost is $O(H(LX/y+h+\sqrt{XhH/y}))=O(LX)$.
+* The count $\pi_{\rm pr}(T)$ of rational split primes $\le T$ represented by principal ideals is zero for $T<D/4$. A generator is nonreal and its imaginary coordinate is a nonzero multiple of $\sqrt D/2$. For $T\ge D/4$ there are $O((\sqrt T/\sqrt D)(1+\sqrt T))\ll T/\sqrt D$ possible elements. Partial summation gives $\sum_{l\le X,\rm pr}1/l\ll(1+\log X)/\sqrt D$. Both orientations together contribute $O(X\log^3(2X)/\sqrt D)$ using $A(X/l)\ll(X/l)(1+\log X)$. This is $O(LX)$ because $h\ge H^3$.
 
-Suppose no two distinct rational split primes $\le X$ give primes in the same nonprincipal class. The number of remaining rational primes $l>y$ is at most $h$ by assigning one of the prime ideals at each $l$ to its class. Both possible orientations together contribute at most
+Suppose no two distinct rational split primes $\le X$ give primes in the same nonprincipal class. Assign one prime ideal over each remaining rational prime $l>y$ to its class. Thus there are at most $h$ such $l$. Both orientations together contribute at most
 $$
  O\!\left(h\log(2X)(LX/y+h+\sqrt{XhH/y})\right).
 $$
-Relative to $LX\log X$ the terms are $O(h/y+h\sqrt D/X+\sqrt{hDH/(Xy)})=o(1)$. Thus (4) contradicts (3) and (5). All the $o(1)$ estimates used power savings in $D$ or an explicit negative power of $H$, uniformly and effectively for $h\ge H^4$.
+Relative to $LX$ the three terms are $O(hH/y+hH\sqrt D/X+H\sqrt{hDH/(Xy)})=O(1)$. Equation (4) would give $\log X\le2\log y+O(1)$, contradicting the unbounded effective gap (3).
 
-## Smaller class numbers
+## Smaller class numbers and sparse small degree-one primes
 
-Now suppose $1<h<H^4$. Then $L\ll H^4/\sqrt D$, effectively. For all sufficiently large $D$ this forces a real zero $\beta$ of $\zeta_K$ with $(1-\beta)\log(4D)$ as small as any prescribed positive constant. For the effective implication, use the zero-free region of the primitive real Dirichlet $L$-function and its logarithmic derivative on $[1,1+1/\log D]$: absence of a zero in the disk of radius $c/\log D$ about $1$ gives $L\gg_c1/\log D$ effectively, as shown explicitly in the [preceding two-prime argument](2026-12-08-two-split-primes-in-one-nonprincipal-class-and-the-discriminant-of-an-actual-cartan-quotient.md). The resulting exceptional zero is one of $\zeta_K$. For the principal Hecke character with trivial modulus, Zaman's Lemma 4.2 yields
-$$
-       \sum_{N\mathfrak l<2\sqrt X}\frac1{N\mathfrak l}\le 1+1/16
-       \tag{6}
-$$
-once the prescribed constant is sufficiently small. The field degree is two and $2\sqrt X\le(4D)^2$. The constants in this use of the lemma are effective. [Zaman, *On the least prime ideal and Siegel zeros*, Lemma 4.2, p. 19](https://arxiv.org/pdf/1506.01635#page=19)
+Now $1<h<H^3$, still with $X=DH^6$. Put $z=H^8$. For all sufficiently large $D$ there are at most three rational split primes $\le z$. Indeed, from four distinct such primes choose one ideal over each and vary its exponent from zero to $\lfloor(\log D)/(100\log z)\rfloor$. Every product $\mathfrak a$ has norm at most $D^{4/100}$. If two products represent the same class, then $\mathfrak a\overline{\mathfrak b}$ has an integral generator of norm at most $D^{8/100}<D/4$. This forces the generator to be a rational integer. At each of the four split primes its valuations on the two sides agree, so all four exponents agree. We have constructed $\gg(H/\log H)^4>H^3$ different classes, a contradiction.
 
-Fix any nonprincipal class $C$ and a single prime $\mathfrak b$ over $2$, with $u=N\mathfrak b\in\{2,4\}$. Write $M=2\pi X/(w\sqrt D)$. Exclude multiples of $\mathfrak b$ first, leaving $(1-1/u)M+O(1+\sqrt X)$ ideals in $C$. For each other prime $\mathfrak l$ of norm $v\le\sqrt X$, its multiples in that set number $(1-1/u)M/v+O(1+\sqrt{X/v})$; subtract the multiples of both primes from the multiples of $\mathfrak l$, using (2) in the two translated classes. The sum of all the errors is bounded by
+The number of different ramified rational primes $\le z$ is at most $\log_2 h$. Otherwise choose $s=\lfloor\log_2h\rfloor+1$ and form the $2^s$ squarefree products of their ramified prime ideals. For two of these products, the norm of $\mathfrak a\overline{\mathfrak b}$ is $\le z^{2s}=\exp(O((\log H)^2))<D/4$. If they represent the same class, its generator is again a rational integer. Its valuation at each ramified ideal is even, forcing the two subset indicators to agree at each rational prime. This would give $2^s>h$ different classes. Both sparsity arguments concern the actual imaginary quadratic integer lattice.
+
+Let $\mathcal S$ be the prime ideals over the split or ramified rational primes $\le z$. For squarefree products $\mathfrak d$ of these prime ideals, including $(1)$, we have
 $$
- \ll \sqrt X + A(\sqrt X)+
-     \sqrt X\sum_{N\mathfrak a\le\sqrt X}(N\mathfrak a)^{-1/2}.
- \tag{7}
+ \sum_{\mathfrak d}1\ll h,\qquad
+ \sum_{\mathfrak d}(N\mathfrak d)^{-1/2}\ll h^{1/4},\qquad
+ V=\prod_{\mathfrak l\in\mathcal S}(1-(N\mathfrak l)^{-1})
+       \gg (\log(2z))^{-2}.                                      \tag{6}
 $$
-Partial summation of the global estimate (2) gives for $Y\ge1$
+There are at most six split prime ideals. Among the remaining primes every one of sufficiently large rational norm has $1+(N\mathfrak l)^{-1/2}\le2^{1/4}$, and the finitely many other factors are bounded by an absolute constant. The first two bounds follow by multiplication. For the third, every rational prime contributes at worst $(1-1/l)^2$. Apply the ordinary Mertens product estimate over all primes $l\le z$.
+
+Fix any nonprincipal class $C$, set $M=2\pi X/(w\sqrt D)$, and use exact inclusion-exclusion over $\mathcal S$. The single-class count (2) has error $O(1+\sqrt Y)$, uniformly also for $0<Y<1$ where it follows trivially. For any ideal $\mathfrak e$ prime to $\mathcal S$, the ideals in $C$ of norm $\le X$ divisible by $\mathfrak e$ and coprime to $\mathcal S$ therefore number
 $$
- \sum_{N\mathfrak a\le Y}(N\mathfrak a)^{-1/2}
- \ll L\sqrt Y+h+\sqrt{hH}\log(2Y).
+     \frac{MV}{N\mathfrak e}
+        +O\left(h+\sqrt{X/N\mathfrak e}\,h^{1/4}\right).           \tag{7}
 $$
-Here $L X^{1/4}\ll H^4 D^{-1/2+(1+\delta)/4}\ll1$ at large $D$. Since $h<H^4$, (7) is $O(\sqrt X\,H^6)$, which is effectively $o(X/\sqrt D)$. By (6), the union bound after excluding $\mathfrak b$ leaves at least
+Each divisor term counts integral ideals in class $C[\mathfrak e\mathfrak d]^{-1}$ of norm at most $X/N(\mathfrak e\mathfrak d)$; use (6) for the sum of the errors.
+
+Start with (7) for $\mathfrak e=(1)$ and subtract the union of divisibility by the inert prime ideals $(l)$ of norm $l^2\le\sqrt X$. The remaining count is at least
 $$
- M(1-1/u)(1/u-1/16)-o(X/\sqrt D)\gg X/\sqrt D
+ MV\left(1-\sum_{l\,\rm inert}l^{-2}\right)
+      -O\big(h(1+X^{1/4})+\sqrt X\,h^{1/4}(1+\log X)\big).
 $$
-ideals in $C$ having no prime divisor of norm at most $\sqrt X$. Each is prime, since $C$ is nonprincipal. Removing the $O(\log D)$ ramified primes leaves $\gg X/\sqrt D$ distinct rational split primes, even after dividing by two for their conjugates. In particular there are two distinct rational split primes giving ideals in the same specified class. Combined with the large-class-number case this proves the first assertion with an effective threshold in $D$. The finitely many smaller fields have effectively enumerable class groups; enumerate primes in a nonprincipal class until two distinct rational split primes occur. Termination follows from the ordinary prime-ideal theorem for ideal classes. Thus an effective implied constant works for every $D$.
+The coefficient is at least $2-\pi^2/6>0$ even if the reciprocal-square sum runs over every integer $l\ge2$. Relative to $M$ the error is $O(D^{-1/4}H^{O(1)}+H^{-5/4})$, hence $o(V)$ after the same division. This step controls inert primes even when very many small rational primes are inert.
+
+To count the remaining primes, an integral ideal is called primitive if it is not an integer multiple $n\mathfrak a$ with $n>1$. In each ordinary class the number of **primitive** integral ideals of norm $\le Y$ is $O(1+Y/\sqrt D)$ with an absolute constant. Indeed in the disk used for (2) this condition is primitivity of the lattice vector relative to $\mathfrak b$. On the line of the shortest vector there are at most two primitive vectors. If $R<b$, all other lines are absent. If $R\ge b$, all noncentral lines together have at most $O((R/b)(1+R/\lambda))=O(R^2/(b\lambda))$ vectors, since $b\ge\sqrt3\lambda/2$. This proves the count after dividing by $w$. Every split or ramified prime ideal is primitive. Consequently the total number of such ideals of norm $\le\sqrt X$ in all classes combined is
+$$
+        O\big(h(1+\sqrt X/\sqrt D)\big)=O(H^6).
+$$
+For the remaining ones with norms in $(z,\sqrt X]$, subtract all their multiples, using the unrestricted class count as an upper bound. Their cost is
+$$
+ O\big(H^6(M/z+1+\sqrt{X/z})\big)=O(M/H)=o(MV),
+$$
+using $z=H^8$ and $\sqrt{D/X}=H^{-3}$. The $\gg MV$ survivors in $C$ have no prime divisor of norm at most $\sqrt X$. None is the unit ideal, so every survivor is a prime. Removing the remaining ramified primes costs $O(H)$, and conjugates cost a factor of at most two. In the range $1<h<H^3$ **every specified nonprincipal class** thus has $\gg X/(\sqrt D(\log(2z))^2)$ distinct rational split primes of norm at most $X$. In the large-class case the proved pair occurs in some nonprincipal class.
+
+All thresholds here are effective. For the bounded range of $D$ below them, enumerate the finitely many fields and ordinary classes and enumerate primes in any nonprincipal class until two distinct rational split primes occur. Termination follows from the prime-ideal theorem for ideal classes. This gives one effective absolute constant in $q,r\ll DH^6$.
 
 ## The bound on the original curve
 
-Choose $\mathfrak q,\mathfrak r$ in the class provided, above distinct split primes of rational norm at most $X$ (or at most $C_\delta X$ in the bounded range). Their product with the second ideal conjugated is principal, $(\alpha)=\mathfrak q\overline{\mathfrak r}$, with $\alpha\bar\alpha\ll_\delta D^{2+2\delta}$. If either auxiliary prime is a pole then $P_K=\prod p^{h_p}$ divides that rational prime minus one, and $\prod p^{k_p}\le P_K^2\ll_\delta D^{2+2\delta}$. Otherwise the two-prime Weil-root integer in the [preceding argument](2026-12-08-two-split-primes-in-one-nonprincipal-class-and-the-discriminant-of-an-actual-cartan-quotient.md) gives for each $m\mid12$ the same original set of primes assigned that order, with $\prod_{p\text{ assigned }m}p^{k_p}\le(4\sqrt{\alpha\bar\alpha})^{2\varphi(m)}$. Its nonvanishing uses a split nonprincipal prime in one orientation, and evaluation is valid also at repeated roots of the Weil polynomial modulo $p$. The factor at $m$ is therefore $\ll_\delta D^{(2+2\delta)\varphi(m)}$, uniformly in the original curve. As $\sum_{m\mid12}\varphi(m)=12$, choosing $\delta$ sufficiently small yields (1).
+Choose $\mathfrak q,\mathfrak r$ over the two distinct rational split primes in the same nonprincipal class. Then $(\alpha)=\mathfrak q\overline{\mathfrak r}$ with $\alpha\bar\alpha=qr\ll (D H^6)^2$. If either prime is a pole, its rational norm is $1$ modulo $P_K=\prod p^{h_p}$ by the actual degree-one Tate representation, so $\prod p^{k_p}\le P_K^2\ll(DH^6)^2$. Otherwise the two-prime Weil-root integer of the [principal relation](2026-12-08-two-split-primes-in-one-nonprincipal-class-and-the-discriminant-of-an-actual-cartan-quotient.md) gives for each $m\mid12$
+$$
+ \prod_{p\text{ assigned }m}p^{k_p}
+ \le(4\sqrt{\alpha\bar\alpha})^{2\varphi(m)}
+ \ll(DH^6)^{2\varphi(m)}.
+$$
+Its nonvanishing uses a split nonprincipal prime in one orientation, and evaluation is valid for repeated roots of the Weil polynomial modulo $p$. As $\sum_{m\mid12}\varphi(m)=12$, this proves (1). The independent [four-factor argument](2026-12-08-four-prime-factors-in-a-prescribed-ideal-class-and-all-the-actual-cartan-levels.md) also supplies an effective bound with a larger exponent.
 
-For any input with $P_K^2\mid d_E$, including integral $j$, (1) gives $P_K\ll_\epsilon D^{12+\epsilon}$ effectively. Without a depth restriction the original $P_K$ satisfies the effective bound $D^{24+\epsilon}$. These conclusions concern the discriminant of the actual quadratic quotient of the original representation. There is no absolute upper bound on that discriminant in this argument.
+For any input with $P_K^2\mid d_E$, including integral $j$, (1) gives $P_K\ll(D H^6)^{12}$ effectively. These estimates restrict the discriminant of the actual quadratic quotient. They impose no absolute upper bound on a varying $D$.
+
+**Source correction.** The initial version of the small-class proof appealed to Lemma 4.2 of arXiv:1506.01635v1. In the displayed passage to (4.10) a product $\mathfrak l\mathfrak a$ can occur for several prime divisors $\mathfrak l$; the preceding termwise inequality does not control those multiplicities. The same qualification applies to the exceptional-case derivation of exponent $30+\epsilon$ in the earlier two-prime note. The direct proof (6)–(7) establishes the Cartan bounds and the required same-class pair without that input. The prescribed-class lower bound above is proved under $h<H^3$; it does not extend here to the full exceptional-zero range in the earlier note.
