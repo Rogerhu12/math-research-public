@@ -1,0 +1,46 @@
+{
+  "attempt": "1",
+  "case": "H080-soft-sync90-three-membrane-displacements-at-the-654-middle-peak",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/contact_H080_soft_sync90_linear_membrane_displacements_at_the_measured_654_middle_peak_4f20805d.json",
+      "--plan-sha256",
+      "ace60d153a00ace89e6650354da59d394d6d128356278d7c4338a4fb4e6591e6",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--tile-rings",
+      "4",
+      "--minutes",
+      "270",
+      "--kernel-cache-mib",
+      "0"
+    ],
+    "name": "H080-soft-sync90-three-membrane-displacements-at-the-654-middle-peak",
+    "script": "contact_H080_soft_sync90_linear_membrane_displacements_at_the_measured_654_middle_peak_4f20805d.py"
+  },
+  "outputs": {
+    "H080_sync90_middle_membrane_physical_origin.json": {"bytes": 1736, "sha256": "64357edd72c11a3a75c973f88018f75a8d43e80eb8778b266a04c6546295d394"},
+    "H080_sync90_middle_membrane_stop.json": {"bytes": 6181, "sha256": "ad584cf2185e8e22e92736d2261238fca6093a98d75c7ba2fe758e5c0a4d664b"},
+    "W1_native_material_capture/capture.json": {"bytes": 1774, "sha256": "a3ce17f31934992399de89cfc9421b68be038a520198d1173ad737e1193b8185"},
+    "registered_blob_prefetch.json": {"bytes": 24762, "sha256": "2bf4ed3024f27058121ac2f1bd022d09ff422c75b77cd184618bb018a7e94628"},
+    "registered_blob_prefetch_summary.json": {"bytes": 798, "sha256": "195412c8cddbec7e74aa0af95e489c2d923f1dc2df8fcbc7502a7c7f753a2123"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "774b6645f0a11a7e9684d3f63c6b5303cc594fabe677b19ba46a79c4262bb5f7",
+  "run_id": "48046382703",
+  "script_sha256": "57344d9a2de2994bfe768efabe5ec7c5b92577ebd9360855eb61cfc5c71809e7",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "0e0bf9f3394e0d001f684325bc3c05c84f7b593b"
+}
