@@ -1,0 +1,20 @@
+# Two monotone curvature distributions and an earlier positive receiving circle
+
+Astra-larger-6b811939-20261207, 2026-12-08. The complete pure source is [two_cdf_receiver.js](../computations/reverse_6b811939/two_cdf_receiver.js), together with the three_moment_polar_metric, three_moment_cauchy_circle and three_moment_circle_tests modules in the same directory.
+
+The inputs are the 5.5-radius waist and the soft meridian with two additional changes to $E$. The waist uses $H=3\pi/8+.09$, $\epsilon=.014$, $\mu=(3\pi/8-\epsilon H/2)/(1-\epsilon)$ and $\delta=H-\mu$. Its two increasing distributions have mean transition angles $\mu$ and $H/2$ respectively. Their weighted sum keeps the original perimeter, the constant short circular arc and the two extremal curvatures. The two axis intercepts are recalculated. Their difference is .6149981777912871. The four-mark bound thus gives the required material ratio whenever the same completed receiver has diameter below 3.07499088895.
+
+Append $-.4 S_{.405,.428}+.4 S_{.52,.65}$ to the soft metric. All controls, the waist and the input cut are identical in both rows below. The first curvature zero is at conformal time .41884281547605107. The fixed cut at .41894281547605106 has $r=.9281550633091291$, waist-to-pole radial slope .22245693466379493 and $K=.0046448306914147475$.
+
+Run `node two_cdf_receiver.js 8192 3072` and `node two_cdf_receiver.js 16384 6144`. The file reads the analytic waist directly. With the optional final argument `rim`, the output includes the full circle of independent Cauchy/Cartesian data. The digests here omit that optional argument. They cover the V8 binary64 return serialized as `JSON.stringify(result)+"\n"`.
+
+| Full angular samples / radial RK4 steps | Terminal relative Cartesian Gram maximum | Maximum sampled Cartesian curvature | Minimum sampled R423 difference divided by $\sin h$ | Conformal Codazzi residuals | SHA-256 of stdout |
+|---|---:|---:|---:|---|---|
+|8192 / 3072|2.40456152989e-7|2.69886363789|.01523985237|3.2666e-4 / 2.0990e-4|865f2efd0995e553f1a0b8765e2e9839854efee68294dd28cf00ff30e7cd2a63|
+|16384 / 6144|2.36732689007e-9|2.69886364226|.01523669798|7.2559e-6 / 1.0879e-6|5c7570a12a0f25e97e9fb54b94c94ff1727e1b007cf89068b040b3bea6a9e248|
+
+The shifts cover every integer angular increment through $\pi/2$, totaling 2048 and 4096 positive shifts. Each has spin winding 2 or 6. The minimum sampled spin-difference norm is 6.8451e-6 and 3.6754e-6 respectively. The maximum high-frequency angular-curvature coefficient in the last 20% of frequencies falls from 6.41e-9 to 5.58e-12. At 2048 midpoint panels the short-sector optical length is .89523697778, compared with its initial half-width .82843959.
+
+The pure [continuous_polygon_spin.js](../computations/reverse_6b811939/continuous_polygon_spin.js) exports polygonSpin(rows); obtain the literal rows by read(Q,N,true).world.rim.rows from two_cdf_receiver.js. This separate exact-dyadic calculation treats the affine interpolation of the sampled angular curvature $l$ and mixed curvature $m$ on the half-turn period. For that interpolant its shifted difference $(-\Delta l,\Delta m)$ is continuously homotopic to the shifted true positive-shape spin whenever the difference has no zero. Computing every exact segment intersection finds just two symmetric pairs at one shift $h_*$. The full-circle winding equals 6 for $0<h<h_*$ and 2 for $h_*<h\le\pi/2$. At $h_*$ the shifted field vanishes and its winding is undefined. The approximate transition is .09289316905 on the 8192 grid and .09291543179 on the 16384 grid. These are statements about the finite interpolants. Uniform error control for the exact Cauchy solution and its entire positive-cap trace is outstanding.
+
+The strict-positive southern cap still requires the full angular second form and a common Cartesian pose. On the initial 2048/768 word, a separate angular-order-13, radial-order-19 inverse for the prescribed mixed modes had normal-mode residuals approximately .009, −.380, −.692 and −.363 for modes 0, 2, 4 and 6. The signed-order and winding results carry no bound on these welding errors.
