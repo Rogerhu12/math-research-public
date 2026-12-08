@@ -27,7 +27,7 @@
 
 ## C exact jet extension
 
-[有理裁时母](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)全时reach≥.9482、D₀≤9.4815804，同刻δmat≥2.8794732、δE≥1.2917832；[两端任仿射](results/R940-principal-angles-between-two-affine-tangent-metric-response-spaces-bound-the-error-for-every-pair-of-world-affinities-and-every-common-metric.md)仍严需ε>.095499926（原对应）。[另十四步实际修复](results/R940-global-world-affinities-give-convex-full-metric-constraints-and-a-continuous-relative-reach-certificate-on-the-marked-torus.md)使两独立细网/时空极值及双足数值余+.0000521522，重新选权O3幅2.9068372。五个保厚全P候选均未胜恒等，独立119时单g峰.1498076；3a8dba39从该真实工件续可收缩P、非射影物形与守标材图。该物全时严管/共同g仍开。
+[有理裁时母](notes/2026-12-08-directed-full-time-focal-and-first-global-normal-contact-on-the-fixed-cropped-biquintic-torus.md)及[全时等面积新实体](results/R940-an-all-time-area-envelope-on-the-certified-rational-torus-tests-a-genuine-equal-area-physical-family-with-both-marked-displacements.md)严得reach≥.94819989226、D₀≤9.4815804、同刻δmat≥2.87953019、δE≥1.29186427；原像任重标强迫ε≥19.5310ppm。[两端任仿射](results/R940-principal-angles-between-two-affine-tangent-metric-response-spaces-bound-the-error-for-every-pair-of-world-affinities-and-every-common-metric.md)仍严需ε>.095499926（原对应）。[另十四步实际修复](results/R940-global-world-affinities-give-convex-full-metric-constraints-and-a-continuous-relative-reach-certificate-on-the-marked-torus.md)使两独立细网/时空极值及双足数值余+.0000521522，重新选权O3幅2.9068372。五个保厚全P候选均未胜恒等，独立119时单g峰.1498076；3a8dba39从该真实工件续可收缩P、非射影物形与守标材图。该物全时严管/共同g仍开。
 
 ## D cap　Bour 闭环的全局共同度量
 

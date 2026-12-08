@@ -16,3 +16,21 @@ The kernel encloses the 19 roots of the Legendre polynomial in disjoint rational
 If the resulting all-time lower bound for $0.9482\,s(t)$ exceeds one tenth of the certified initial diameter, the rescaled movie is a fully thick, closed, exactly equal-area family. The same terminal scaling is applied to the two certified marked chords and to the independent lower bound on the terminal image diameter. All comparisons use the original material marks. Equal total area would still leave the conformal class and local Gram tensor to be tested.
 
 [Enclosed Gaussian rule](../scripts/r940_enclose_the_gauss_nodes_weights_and_bernstein_factors_for_a_rational_surface_area_norm.py) · [All-time polynomial area bounds and physical rescaling](../scripts/r940_enclose_the_complete_true_area_function_of_the_thick_cropped_torus_and_test_its_exact_phasewise_area_normalization.py)
+
+
+## Returned continuous result
+
+The 144,384 space-time patches give $233.29704236<A(t)<233.33434557$. The endpoint area intervals are $[233.33429254,233.33434557]$ and $[233.32795999,233.32802087]$. Comparing certified knot areas forces a common relative tensor error of at least $180383647199/9235755257453786>19.5310$ ppm under every material registration on the original images. In two dimensions relative eigenvalue bounds $1\pm\epsilon$ give the same area-factor bounds. Integration removes the material coordinates.
+
+The rescaled physical family has exactly constant total area, continuous spatial $C^2$ embeddings and the following bounds for the complete time interval. The proof uses the all-time estimate $\max_t A(t)/A(0)<1.000000227247$ and the fixed marked pair from the original certificate.
+
+| Quantity | Directed result |
+| --- | --- |
+| Normal reach at every phase | at least $592624932663577/625000000000000>0.94819989226$ |
+| Initial diameter | at most $9.4815804$ |
+| Terminal marked displacement modulo all rigid motions | at least $179970636889173129/62500000000000000>2.87953019022$ |
+| Terminal image displacement modulo all rigid motions | at least $40370758590339399/31250000000000000>1.29186427489$ |
+
+Both terminal estimates concern the same phase. The strict thickness margin above $D_0/10$ is greater than $0.00004185$. The rank and reach estimates for the original images transfer under the stated positive spatial similarities. The true metric tensor is still free to change in its two determinant-independent components.
+
+Native run 48073082152, job 147500807267, artifact 16173071891, 8,584 bytes, SHA-256 9d01b41027a703951d1656ffb9ab1e58004dc4c066d08a2c73354bf1076ac5c7. The artifact contains every exact slab polynomial enclosing the area above and below.
