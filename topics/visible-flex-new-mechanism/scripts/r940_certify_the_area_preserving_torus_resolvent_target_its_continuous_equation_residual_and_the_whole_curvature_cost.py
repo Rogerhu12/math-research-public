@@ -126,10 +126,10 @@ def main():
         supplied_elevation_error=old_err,original_true_area=area[2:],unscaled_new_area=area[:2],true_scale=[str(scale_lo),str(scale_hi)],
         unscaled_abs_K_upper=kmax,unscaled_point_lower=kpoint,area_preserving_abs_K_upper=str(bound),
         alternative_2373_over_10_abs_K_upper=str(bound2),r94925_test=bound*F(94925,100000)**2<1,
-        alternative_r94925_test=bound2*F(94925,100000)**2<1,both_sign_masses_lower=positive,positive_budget=positive>12.566371,
+        alternative_r94925_test=bound2*F(94925,100000)**2<1,both_sign_masses_lower=positive,positive_budget=bool(positive>12.566371),
         correction_sup=epsmax,continuous_strong_resolvent_residual_upper=resmax,exact_solution_value_deviation_upper=resmax,
         independent_numerical_sampled_log_plus_scale_allowance=info['independent']['log']+logerr,target_log_scale_uncertainty=logerr,
         diagnostic_start_five_world_diameter=9.49010370966,seconds=time.monotonic()-tic)
-    Path('complete-area-and-curvature-certificate-for-the-new-resolvent-torus-target.json').write_text(json.dumps(out))
-    print('RESULT '+json.dumps(out,separators=(',',':')),flush=True)
+    Path('complete-area-and-curvature-certificate-for-the-new-resolvent-torus-target.json').write_text(json.dumps(out,default=lambda z:z.item()))
+    print('RESULT '+json.dumps(out,separators=(',',':'),default=lambda z:z.item()),flush=True)
 if __name__=='__main__':main()

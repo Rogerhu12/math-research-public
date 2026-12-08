@@ -40,7 +40,8 @@ jobs:
           name: actual-full-free-conformal-target-and-every-world-tensor
           path: topics/visible-flex-new-mechanism/fixed-target
       - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
-      - run: python scripts/r940_certify_the_area_preserving_torus_resolvent_target_its_continuous_equation_residual_and_the_whole_curvature_cost.py
+      - name: Export the full-resolution certificate with native JSON truth values
+        run: python scripts/r940_certify_the_area_preserving_torus_resolvent_target_its_continuous_equation_residual_and_the_whole_curvature_cost.py
         working-directory: topics/visible-flex-new-mechanism
       - uses: actions/upload-artifact@v4
         if: always()
