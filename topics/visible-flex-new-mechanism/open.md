@@ -4,27 +4,30 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：完整载体全物形、真实球图与径向共同度量
+## A root：完整物形、全局表示与真实径向共同度量
 
-最终需完整F*e=λ(q_y)q*g_round，固定同一λ/全部参数后给连续q微分同胚、裸管、装片全时双宏及冻结精化。初物形/初g自由；既定数值空间不完整时可换真实构造空间。
+最终需完整F*e=λ(q_y)q*g_round，固定同一λ/全部参数后付连续q微分同胚、裸管、装片全时双宏及冻结精化。初物形/初g自由。
 
-### 已完成的真实父与当前续程
+### 当前真实父及续程
 
-[四个真实有限焦新步](notes/2026-12-08-four-actual-finite-focal-steps-retain-the-complete-thirty-step-sphere.md)：47951337682/J147089905415，11锥/4真接受，累计30 joint＋10旧F。全540930站log峰.242288741230603、Gram峰 **.2738099162530654**；全原有限几何/1081856面与硬g门过。真父art16124585681/239981986B/SHA61c889192eb3f7c200d4523d8e386a28d965d107ef6f466109870800e05bf259；保13929metric/8949geom，原26步及原核审计零重做。
-[30父读回失败及端点序列化修正](notes/2026-12-08-the-thirty-step-radial-snapshot-restores-identical-clamped-endpoints.md)：47963523611在0新锥前拒绝浮点末端不逐位相同；新读取仅≤4ε序列化差赋精确clamp、未来写出直接同值，原父全度量及几何门不降。新触e3a99da5从真实30父继续。
+1. [30 joint父](notes/2026-12-08-four-actual-finite-focal-steps-retain-the-complete-thirty-step-sphere.md)：47951337682真4步，Gram峰.2738099162530654、log.242288741230603，全原有限几何/1081856面/硬g过；父art16124585681，保13929metric/8949geom。首次读回47963523611在0锥因浮点clamp不一致拒绝；[精确端点序列化修复](notes/2026-12-08-the-thirty-step-radial-snapshot-restores-identical-clamped-endpoints.md)后47964540436/J147135033371真正继续，原门不降。
+2. [26 joint＋5 global physical父](notes/2026-12-08-four-true-global-pressure-steps-reach-a-coarse-uniformizer-resolution-barrier.md)：47959047488又真4步，三J末.5903267217/.5664952929/.5783518439。所有原物理、硬g、网和全场有限焦过，父art16125058833，保13268/9717站。该分支与30 joint分开。
+3. 此全局支被最粗135426 P1球图拦住：所有较大试步三价均降/全真几何过，270594/540930两图全正，仅最粗1–2反面。后继从实际接受末态恢复两细J/G/材映射而不重PDE，原拒步不追认。新触cf00e5e7、源40e1b897保持全部原物理/硬片门和两细新图定向/度数，粗失定向只是数值诊断。两细图正也未支付真统一化误差与共同g。
+4. [真硬形偏移](results/R940-a-computed-finite-hard-shape-offset-preserves-convexity-of-the-actual-affine-focal-correction.md)独立47963538205/J147131664377运行；每个b必须真实重算H，不能缩放旧硬偏移冒新硬g，尚无新接受结论。
 
-[独立1全局压力步](notes/2026-12-08-one-actual-whole-sphere-pressure-step-passes-the-complete-finite-focal-check.md)：47953468821的两J降至.597941559548/.573870130984，全有限门过；大一倍因子因1反面拒。此父是26 joint＋1 global physical，art16120837362，与30径规父分开。
-三网47959047488/J147116331849正在该新父继续；两既得J/G不重算，第三仅首次重价，真新三价须共降且各图有向。所有失败锥先保存report，只有另已审计pilot可作全场真实有限焦裁步。
-[有限硬形偏移定理](results/R940-a-computed-finite-hard-shape-offset-preserves-convexity-of-the-actual-affine-focal-correction.md)允许b=H(k1)−H(k0)实际完整六迹加仿射软修正；独立47963538205/J147131664377已运行，源b48e5b1a/60668979，尚无已接受硬形步。
+### 新完整C²圆盘空间
 
-### 新完整C²两盘及剩余命题
+[真实方程／实现](notes/2026-12-08-direct-radial-metric-construction-on-the-two-true-C2-material-disks.md)：原n64真双盘具有极点rank2及精确开柱领，但κ1.19525、反球缺.006660使初管未过。每点48局部真控制列；whole212482站真实几何，不重原4拟合。
+几何phase-I47965749076；同时直接物形＋36个极点正则径规系数47966983405，log G−ℓ(|p|²)I为实际共同g误差，领上g严格原值。后者用实际度量/几何最大混合缺陷验收，初物不可行已明确标记；不是已冻结的最终g。
+[非负焦epigraph命题](results/R940-a-nonnegative-finite-focal-phase-one-epigraph-controls-the-actual-curvature-of-an-infeasible-parent.md)只给局部真实曲率上界，有限点与e>0均不冒连续reach。B另供严格几何可行新完整初物。
 
-原47963022321的四个新完整C²圆盘输入已价，不重复拟合。最佳n64真极点rank2、精确开柱领/原弱座，D9.41032，但κ1.19525、反球缺.006660，故当前不可称reach可行。root直接对其真实16局部列×3方向组稀疏phase-I，先改善实际全场几何缺口，再求固定圆盘径规；B同时给独立严格可行初物。原工件16124981220，详细源/哈希在HANDOFF。
+### 剩余实际命题
 
-1. 全域共同度量ppm仍欠，现Gram峰.27381；真实全局面积目标也远未归零。有限步/有限采样不自动给连续结论。
-2. 在同一选定物形上支付C²、q全局可逆、连续裸体管。两个闭腰参数矩形及连续肩4884a261已证，但只付局部硬度量。
-3. [全时面板定理](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)给D≤9.62时半径.965、邻4相双宏；必须实际保完整凸腰、两对映原座及裸管。
-4. 冻结g/参数/时段后做全域空间时间精化到solver/机器，提供若干<5MB真网格。C¹,¹极限、P1有限能量或单个厚初体均不替代完整C²族。
+- 整体共同g到ppm并冻结；现在30 joint的.27381和全局面积正价均远未达标。静球输入/自由空间可换，不能用有限维停滞推一般no-go。
+- 同一选定物形的C²、q全局可逆、连续裸管。已证两闭腰参矩形及连续肩只付局部硬g。
+- [全时面板定理](results/R940-the-unchanged-circular-seat-carries-the-moving-panel-through-radius-0965-on-a-convex-periodic-waist.md)允许D≤9.62、半径.965、邻4相双宏，前提是实际完整凸腰、双原座及真裸管。
+- 冻结g/全部参数/时段后全域空间时间精化至solver/机器，给若干<5MB真网格。单个厚初体、C¹,¹极限及P1有限能量均不替代完整C²族。
+
 
 ## B global：能产生完整运动的静态条件
 
