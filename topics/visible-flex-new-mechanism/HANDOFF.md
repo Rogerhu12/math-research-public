@@ -24,6 +24,8 @@ native **48087869825/J147553205929**（cedce4ac；同两源8ae463c0/2470ecfe）�
 
 **[实际径规严退](results/R940-the-actual-Q64-radial-target-has-a-directed-curvature-obstruction-at-its-specified-normal-radius.md)** 48080142371/J147525653057（003dfc50/61d7182d）：s=124211/131072处K≈−259.446910644107，两种σ解释都严过r⁻²≈1.10332；另正峰177.267。只排该固定g/r精确配对，不冒C⁰ ppm下界；art16176074541。[新整径g证](results/R940-one-actual-pole-regular-radial-sphere-metric-has-a-directed-curvature-bound-on-its-entire-domain.md) **48084461965/J147541071553**（6b1a6637/35116360）：7261盒0未决，|K|≤1.081242047<.98/r²，负极原样；新全点log .2333280133/Gram .2081062207，物形焦仍坏。art16176399747，参数证SHA52206286…，只加1目标更换；后继实体锥须保真径K。480832十旧提案因工作τ未闭合而止不作不可行，记录沿note。
 
+[新曲率耦合后继](results/R940-jointly-changing-the-normal-radius-and-radial-density-admits-a-sufficient-linear-curvature-bound.md)已触：唯一待480728真实末物，核原Q32身份后复用已证Q64及480844真ρ，再价全物；exp(h)/r²联合凸内门同时带D，实际每步整径Arb后再进原实体门。只用一次相同初物全检查并导出全部真最近足。
+
 现有五个真实物理作业：
 
 1. **48055523408/J147439902569**（99fd2069，83feb4f2/91c9fb19）已接真实Q64，自由向量F/Γ/Q/ρ。

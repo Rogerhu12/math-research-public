@@ -1,0 +1,276 @@
+name: Continue the actual complete scalar flow with a whole curvature controlled metric
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261208-continue-the-true-restored-disk-with-Q64-and-whole-target-curvature.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_c2_scalar_flow_with_target_curvature:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 360
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261208-continue-the-true-restored-disk-with-Q64-and-whole-target-curvature.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/20261208-continue-the-true-restored-disk-with-Q64-and-whole-target-curvature.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the directed arithmetic and array runtime
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0 clarabel==0.11.1
+      - name: Read the triggering configuration and every pinned scientific source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$PROJECT/scripts" "$PROJECT/computations"
+          git show "$GITHUB_SHA:$PROJECT/$CFG" > "$PROJECT/$CFG"
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
+          assert cfg['source_git_blob']=='f8ed449bed00b145c1c52f6f7bdc415e1bc6d75e'
+          for path,sha in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              assert isinstance(sha,str) and len(sha)==40,(path,type(sha).__name__)
+              dest=project/path;dest.parent.mkdir(parents=True,exist_ok=True)
+              for delay in (0,2,5,11,23,60,120):
+                  time.sleep(delay)
+                  # A normal promisor-object fetch through the existing
+                  # partial git checkout, with the exact blob hash verified
+                  # below. This does not consume the installation REST pool.
+                  p=subprocess.run(['git','cat-file','blob',sha],capture_output=True)
+                  if p.returncode==0:break
+              assert p.returncode==0,(path,p.stderr.decode()[:400])
+              data=p.stdout
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha,path
+              if path.endswith('.py'):compile(data,path,'exec')
+              dest.write_bytes(data)
+          PY
+      - name: Restore only the actual geometry return, the proved Q64, and the true new radial target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time,zipfile
+          from pathlib import Path,PurePosixPath
+          import numpy as np
+          project=Path(os.environ['PROJECT']);config_path=project/os.environ['CFG']
+          original=config_path.read_bytes();cfg=json.loads(original)
+          root=Path('retained');root.mkdir()
+          prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
+          def get_json(path):
+              for delay in (0,15,30,60,120,300,600,900):
+                  time.sleep(delay);p=subprocess.run(['gh','api',path],capture_output=True)
+                  if p.returncode==0:return json.loads(p.stdout)
+              raise RuntimeError(p.stderr.decode()[:400])
+          def archive(run_id,trigger,source,*,artifact_id=None,name=None,byte_count=None,digest=None,wait_seconds=0):
+              began=time.monotonic()
+              while True:
+                  run=get_json(prefix+'runs/'+str(run_id))
+                  assert run['head_sha']==trigger
+                  if run['status']=='completed':break
+                  if time.monotonic()-began>wait_seconds:
+                      raise TimeoutError('The single actual input has not returned; no old computation was replayed')
+                  print('WAITING_FOR_ONLY_THE_ACTUAL_GEOMETRY_RETURN',run_id,run['status'],flush=True)
+                  time.sleep(120)
+              assert run['conclusion']=='success',('The actual upstream needs source repair',run_id,run['conclusion'])
+              if artifact_id is None:
+                  matches=[a for a in get_json(prefix+'runs/'+str(run_id)+'/artifacts')['artifacts'] if a['name']==name and not a['expired']]
+                  assert len(matches)==1;meta=matches[0]
+              else:meta=get_json(prefix+'artifacts/'+str(artifact_id))
+              assert not meta['expired']
+              actual_digest=meta['digest'].removeprefix('sha256:')
+              if byte_count is not None:assert meta['size_in_bytes']==byte_count
+              if digest is not None:assert actual_digest==digest
+              path=Path('actual-input-'+str(run_id)+'.zip')
+              for delay in (0,15,30,60,120,300,600,900):
+                  time.sleep(delay)
+                  with path.open('wb') as sink:
+                      p=subprocess.run(['gh','api',prefix+'artifacts/'+str(meta['id'])+'/zip'],stdout=sink,stderr=subprocess.PIPE)
+                  if p.returncode==0:break
+              assert p.returncode==0,p.stderr.decode()[:400]
+              assert path.stat().st_size==meta['size_in_bytes']
+              with path.open('rb') as stream:assert hashlib.file_digest(stream,'sha256').hexdigest()==actual_digest
+              with zipfile.ZipFile(path) as z:
+                  for info in z.infolist():
+                      pp=PurePosixPath(info.filename);assert not pp.is_absolute() and '..' not in pp.parts
+                  receipt=json.loads(z.read('receipt.json'))
+                  assert receipt['status']=='completed' and receipt['trigger']==trigger and receipt['source_blob']==source
+              return path,dict(run=run_id,trigger=trigger,source=source,artifact_id=meta['id'],bytes=meta['size_in_bytes'],sha256=actual_digest)
+          qarchive,qprovenance=archive(cfg['Q64_reference_native_run'],cfg['Q64_reference_trigger'],cfg['Q64_reference_source_blob'],
+              artifact_id=cfg['Q64_reference_artifact_id'],byte_count=cfg['Q64_reference_artifact_bytes'],digest=cfg['Q64_reference_artifact_sha256'])
+          with zipfile.ZipFile(qarchive) as z:
+              z.extract(cfg['Q64_reference_parameter_member'],root)
+              with np.load(root/cfg['Q64_reference_parameter_member'],allow_pickle=False) as data:
+                  reference={key:np.asarray(data[key]).copy() for key in data.files}
+              qproof=json.loads(str(reference['actual_base_chart_certificate_json']))
+              assert qproof['full_disk_C2_diffeomorphism_certified'] and qproof['chart_cells']==64
+              member=Path(qproof['parameter_member']).name
+              parameter=z.read(member);assert hashlib.sha256(parameter).hexdigest()==qproof['parameter_sha256']
+              (root/member).write_bytes(parameter)
+              with np.load(root/member,allow_pickle=False) as certified:
+                  for key in ('material_chart_cells','material_chart_coefficients','period','extension','transition'):
+                      assert np.array_equal(reference[key],certified[key]),key
+              cfg['exact_current_chart_proof_parameter_member']=member
+          (root/cfg['Q64_reference_parameter_member']).unlink();qarchive.unlink()
+          (root/'current-base-chart-certificate.json').write_text(json.dumps(qproof,indent=2)+'\n')
+          rarchive,rprovenance=archive(cfg['radial_target_native_run'],cfg['radial_target_trigger'],cfg['radial_target_source_blob'],
+              artifact_id=cfg['radial_target_artifact_id'],byte_count=cfg['radial_target_artifact_bytes'],digest=cfg['radial_target_artifact_sha256'])
+          with zipfile.ZipFile(rarchive) as z:
+              for member in (cfg['radial_target_parameters_member'],cfg['radial_target_certificate_member'],cfg['radial_target_cover_member']):
+                  z.extract(member,root)
+              rproof=json.loads((root/cfg['radial_target_certificate_member']).read_bytes())
+              assert rproof['whole_radial_domain_certified'] and rproof['unresolved_intervals']==0
+              with (root/cfg['radial_target_parameters_member']).open('rb') as stream:
+                  assert hashlib.file_digest(stream,'sha256').hexdigest()==rproof['parameter_sha256']
+              with np.load(root/cfg['radial_target_parameters_member'],allow_pickle=False) as data:
+                  radial={key:np.asarray(data[key]).copy() for key in data.files}
+          rarchive.unlink()
+          pararchive,pprovenance=archive(cfg['upstream_native_run'],cfg['upstream_trigger'],cfg['upstream_source_blob'],
+              name=cfg['upstream_artifact_name'],wait_seconds=cfg['upstream_wait_seconds'])
+          with zipfile.ZipFile(pararchive) as z:
+              for member in (cfg['upstream_parameter_member'],cfg['upstream_complete_member']):
+                  assert member in z.namelist(),member;z.extract(member,root)
+              summary=json.loads(z.read('summary.json'))
+          pararchive.unlink()
+          with np.load(root/cfg['upstream_parameter_member'],allow_pickle=False) as data:
+              parent={key:np.asarray(data[key]).copy() for key in data.files}
+          with np.load(root/cfg['upstream_complete_member'],allow_pickle=False) as data:
+              W=np.asarray(data['north_six'],float).copy()
+              world=np.asarray(data['all_world_positions'],float).copy()
+              normal=np.asarray(data['all_outward_normals'],float).copy()
+              assert np.array_equal(data['z'],parent['material_metric_check_points'])
+              for key in ('coefficients','cells','waist_parameters','radius','diameter_bound'):
+                  assert np.array_equal(parent[key],data[key]),key
+          oldQ=parent['full_north_disk_material_chart_six']
+          oldT=np.linalg.solve(oldQ[:,1:3],W[:,1:3])
+          oldEig=np.linalg.eigvalsh(oldT@oldT.swapaxes(1,2))
+          oldPeak=float(np.max(abs(np.log(oldEig)-parent['full_north_disk_log_density'][:,None])))
+          assert abs(oldPeak-summary['final']['maximum_absolute_radial_log_gram_error'])<2e-11
+          def base_identity(values):
+              digest=hashlib.sha256()
+              for name,dtype in (('material_chart_cells','<i8'),('material_chart_coefficients','<f8'),
+                  ('period','<f8'),('extension','<f8'),('transition','<f8')):
+                  value=np.asarray(values[name],dtype=dtype)
+                  digest.update(name.encode());digest.update(np.asarray(value.shape,dtype='<i8').tobytes())
+                  digest.update(np.ascontiguousarray(value).tobytes())
+              return digest.hexdigest()
+          old_id=base_identity(parent);old_proof=json.loads(str(parent['actual_base_chart_certificate_json']))
+          assert old_proof['full_disk_C2_diffeomorphism_certified']
+          assert old_id==old_proof['exact_base_parameter_identity_sha256']
+          assert old_id==qproof['previous_base_parameter_identity_sha256']
+          assert base_identity(reference)==qproof['exact_base_parameter_identity_sha256']
+          for key in ('period','extension','transition','material_map_composition_json','material_metric_check_points'):
+              assert np.array_equal(parent[key],reference[key]),('The proved Q64 belongs to a different frozen material map',key)
+          for key in ('period','extension','transition','radial_log_density_knots'):
+              assert np.array_equal(parent[key],radial[key]),('The radial certificate belongs to another intrinsic target family',key)
+          physical_keys=('coefficients','cells','period','h','extension','transition','outward_sign','reflections',
+              'waist_parameters','diameter_bound','radius','supplementary_disk_points','retained_pair_north_count',
+              'retained_pair_full_disk_grid','retained_pair_waist_rows')
+          physical={key:parent[key].copy() for key in physical_keys}
+          parent.update(material_chart_cells=reference['material_chart_cells'],
+              material_chart_coefficients=reference['material_chart_coefficients'],
+              full_north_disk_material_chart_six=reference['full_north_disk_material_chart_six'],
+              actual_base_chart_certificate_json=np.asarray(json.dumps(qproof,separators=(',',':'))),
+              complete_material_chart_continuously_certified=True,
+              material_chart_representation_refinement_count=int(parent.get('material_chart_representation_refinement_count',0))+1,
+              new_material_chart_representation_refinements=1,
+              radial_log_density_coefficients=radial['radial_log_density_coefficients'],
+              actual_radial_curvature_certificate_json=np.asarray(json.dumps(rproof,separators=(',',':'))),
+              actual_radial_curvature_certified=True,
+              curvature_feasible_target_replacement_count=int(parent.get('curvature_feasible_target_replacement_count',0))+1,
+              new_curvature_feasible_target_replacements=1)
+          sys.path.insert(0,str(project/'scripts'))
+          from actual_radial_target import ActualRadialTarget
+          target=ActualRadialTarget(parent);Q=parent['full_north_disk_material_chart_six']
+          s=np.sum(Q[:,0]**2,axis=1);assert s.max()<1+5e-14;s=np.clip(s,0,1)
+          h,K=target.floating(s);J=Q[:,1:3];T=np.linalg.solve(J,W[:,1:3])
+          logEig=np.log(np.linalg.eigvalsh(T@T.swapaxes(1,2)))
+          parent['full_north_disk_log_density']=h
+          parent['full_north_disk_pulled_back_common_metric']=np.exp(h)[:,None,None]*(J@J.swapaxes(1,2))
+          for key,value in physical.items():assert np.array_equal(parent[key],value),key
+          cfg['expected_parent_log_peak']=float(np.max(abs(logEig-h[:,None])))
+          cfg['expected_prior_joint_steps']=int(parent['total_joint_steps'])
+          assert cfg['expected_prior_joint_steps']>=cfg['upstream_minimum_joint_steps']
+          cfg['diameter_bound']=float(parent['diameter_bound']);cfg['waist_parameters']=parent['waist_parameters'].tolist()
+          cfg['expected_retained_working_stations']=len(parent['working_disk_points'])
+          cfg['expected_retained_contact_pairs']=len(parent['retained_ball_pair_kinds'])
+          cfg['expected_parent_geometry']={key:summary['final'][key] for key in cfg['expected_parent_geometry']}
+          cfg['positive_ray_diagonal']=parent['fixed_positive_ray_diagonal'].tolist()
+          cfg['positive_ray_center']=parent['fixed_positive_ray_center'].tolist()
+          diagonal=np.asarray(cfg['positive_ray_diagonal']);center=np.asarray(cfg['positive_ray_center'])
+          assert np.all(diagonal>0) and np.array_equal(diagonal*2**20,np.rint(diagonal*2**20))
+          support=np.sum((world-float(parent['radius'])*normal-center)*diagonal*normal,axis=1)
+          cfg['restored_parent_positive_ray_fit_report']=dict(success=bool(support.min()>cfg['support_floor']),
+              diagonal_matrix=diagonal.tolist(),center=center.tolist(),exact_binary_denominator=2**20,
+              minimum_retained_actual_support=float(support.min()),stations=len(world),
+              normal_radius=float(parent['radius']),actual_sampled_maximum_abs_curvature=summary['final']['max_abs_curvature'],
+              fixed_actual_input_diagonal_reused_without_another_LP=True,
+              current_true_saved_world_positions_and_normals_priced=True,
+              continuous_support_not_claimed=True)
+          assert cfg['restored_parent_positive_ray_fit_report']['success']
+          np.savez_compressed(root/cfg['parent_member'],**parent)
+          (root/cfg['upstream_parameter_member']).unlink();(root/cfg['upstream_complete_member']).unlink()
+          cfg['parent_provenance']=pprovenance
+          cfg['actual_target_replacement_provenance']=rprovenance
+          cfg['actual_Q64_representation_provenance']=qprovenance
+          cfg['original_trigger_configuration_sha256']=hashlib.sha256(original).hexdigest()
+          config_path.write_text(json.dumps(cfg,indent=2,allow_nan=False)+'\n')
+          print('ACTUAL_RETURNED_BODY_WITH_PROVED_Q64_AND_RADIAL_TARGET',json.dumps(dict(
+              physical=pprovenance,target=rprovenance,Q64=qprovenance,
+              actual_joint_steps=cfg['expected_prior_joint_steps'],
+              actual_geometry_restoration_steps=int(parent.get('total_geometry_restoration_steps',0)),
+              original_actual_log_peak=oldPeak,new_actual_target_log_peak=cfg['expected_parent_log_peak'],
+              new_actual_target_relative_gram_peak=float(np.max(abs(np.expm1(logEig-h[:,None])))),
+              all_actual_physical_parameters_and_feet_unchanged_by_the_target_and_Q64_adoption=True,
+              previous_Q32_identity=old_id,
+              actual_curvature_gate_checks_the_returned_current_radius_before_any_step=True)),flush=True)
+          PY
+      - name: Continue the actual returned body with the full target curvature gate
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time,traceback,shutil
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);raw=(project/os.environ['CFG']).read_bytes();cfg=json.loads(raw)
+          src=project/cfg['source_script'];out=Path('result');out.mkdir()
+          (out/'exact-current-parent-config.json').write_bytes(raw)
+          for name in (cfg['exact_current_chart_proof_parameter_member'],'current-base-chart-certificate.json'):
+              shutil.copyfile(Path('retained')/name,out/name)
+          sys.path.insert(0,str(src.parent))
+          sys.argv=[str(src),str(project/os.environ['CFG']),'retained',str(out)]
+          start=time.perf_counter_ns()
+          rec=dict(trigger=os.environ['GITHUB_SHA'],source_blob=cfg['source_git_blob'],
+              config_sha256=hashlib.sha256(raw).hexdigest(),run=os.environ['GITHUB_RUN_ID'],
+              attempt=os.environ['GITHUB_RUN_ATTEMPT'])
+          try:
+              runpy.run_path(str(src),run_name='__main__');rec['status']='completed'
+          except BaseException as err:
+              rec.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              rec['outer_wall_ns_including_import']=time.perf_counter_ns()-start
+              (out/'receipt.json').write_text(json.dumps(rec)+'\n')
+              print('ACTUAL_C2_SCALAR_FLOW_WITH_TARGET_CURVATURE_NATIVE_RECEIPT',json.dumps(rec),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-c2-scalar-flow-with-whole-target-curvature-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 45
+          if-no-files-found: warn

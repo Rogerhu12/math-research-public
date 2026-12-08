@@ -243,3 +243,4 @@
 - [Four physical steps under the spatial target curvature and actual tensor constraints](results/R940-four-physical-updates-and-a-spatially-weighted-common-target-reduce-the-full-torus-peak-with-an-independent-curvature-check.md).
 
 - [全时嵌入与初曲率证](results/R940-the-actual-entire-isoperiodic-quartic-torus-is-embedded-at-every-time-and-its-initial-target-has-a-strict-curvature-reserve.md)。全四次族共同共形类、整时单叶，初真曲率窗与319时新几何另计。
+- [真实半径与径密同时变化的充分线性曲率门](results/R940-jointly-changing-the-normal-radius-and-radial-density-admits-a-sufficient-linear-curvature-bound.md)：exp(h)/r²联合凸，两符号切平面控制真正有限候选；整径Arb与全部实体原门继续保留。
