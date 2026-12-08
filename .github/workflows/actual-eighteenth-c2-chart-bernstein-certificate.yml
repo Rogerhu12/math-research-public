@@ -1,0 +1,132 @@
+name: Tighten the unchanged actual eighteenth C2 chart by directed Bernstein subdivision
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261208-tighten-the-same-actual-eighteenth-C2-material-chart-with-Bernstein-enclosures.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  actual_eighteenth_C2_chart_Bernstein:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/20261208-tighten-the-same-actual-eighteenth-C2-material-chart-with-Bernstein-enclosures.json
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/computations/20261208-tighten-the-same-actual-eighteenth-C2-material-chart-with-Bernstein-enclosures.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install directed coefficient arithmetic
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+      - name: Restore the one fixed source and wait only for the actual coefficient parent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile,runpy,traceback
+          from pathlib import Path,PurePosixPath
+          import numpy as np
+          project=Path(os.environ['PROJECT']);raw=(project/os.environ['CFG']).read_bytes();cfg=json.loads(raw)
+          out=Path('result');out.mkdir();root=Path('retained');root.mkdir()
+          src=project/cfg['source_script'];src.parent.mkdir(parents=True,exist_ok=True)
+          sha=cfg['source_git_blob']
+          for delay in (0,2,5,11,23,60,120):
+              time.sleep(delay)
+              p=subprocess.run(['git','cat-file','blob',sha],capture_output=True)
+              if p.returncode==0:break
+          assert p.returncode==0,p.stderr.decode()[:400]
+          data=p.stdout
+          assert hashlib.sha1(b'blob '+str(len(data)).encode()+bytes([0])+data).hexdigest()==sha
+          compile(data,str(src),'exec');src.write_bytes(data)
+          prefix='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/'
+          def get_json(path):
+              last=None
+              for delay in (0,15,30,60,120,300,600,900):
+                  time.sleep(delay)
+                  p=subprocess.run(['gh','api',path],capture_output=True)
+                  if p.returncode==0:return json.loads(p.stdout)
+                  last=p.stderr.decode()[:400]
+              raise RuntimeError(last)
+          start=time.monotonic()
+          while True:
+              parent=get_json(prefix+'runs/'+str(cfg['upstream_native_run']))
+              assert parent['head_sha']==cfg['upstream_trigger']
+              if parent['status']=='completed':break
+              if time.monotonic()-start>cfg['upstream_wait_seconds']:
+                  raise TimeoutError('The specified real chart has not returned; no old field was substituted')
+              print('WAITING_FOR_THE_REAL_C2_MATERIAL_COEFFICIENTS',json.dumps(dict(run=cfg['upstream_native_run'],status=parent['status'])),flush=True)
+              time.sleep(120)
+          assert parent['conclusion']=='success',('The real upstream needs its own source repair',parent['conclusion'])
+          matches=[a for a in get_json(prefix+'runs/'+str(cfg['upstream_native_run'])+'/artifacts')['artifacts'] if a['name']==cfg['upstream_artifact_name'] and not a['expired']]
+          assert len(matches)==1
+          item=matches[0];digest=item['digest'].removeprefix('sha256:');assert len(digest)==64
+          assert item['id']==cfg['expected_artifact_id'] and item['size_in_bytes']==cfg['expected_artifact_bytes'] and digest==cfg['expected_artifact_sha256']
+          archive=Path('true-chart.zip')
+          for delay in (0,15,30,60,120,300,600,900,1200):
+              time.sleep(delay)
+              with archive.open('wb') as sink:
+                  p=subprocess.run(['gh','api',prefix+'artifacts/'+str(item['id'])+'/zip'],stdout=sink,stderr=subprocess.PIPE)
+              if p.returncode==0:break
+          assert p.returncode==0,p.stderr.decode()[:400]
+          assert archive.stat().st_size==item['size_in_bytes']
+          with archive.open('rb') as file:actual=hashlib.file_digest(file,'sha256').hexdigest()
+          assert actual==digest
+          wanted=[cfg['upstream_parameter_member'],'summary.json','receipt.json','exact-current-parent-config.json']
+          with zipfile.ZipFile(archive) as z:
+              for name in wanted:
+                  pp=PurePosixPath(name);assert not pp.is_absolute() and '..' not in pp.parts
+                  assert name in z.namelist(),name
+                  z.extract(name,root)
+          archive.unlink()
+          assert hashlib.sha256((root/cfg['upstream_parameter_member']).read_bytes()).hexdigest()==cfg['expected_parameter_sha256']
+          upstream=json.loads((root/'receipt.json').read_bytes())
+          assert upstream['status']=='completed' and upstream['trigger']==cfg['upstream_trigger']
+          assert upstream['source_blob']==cfg['upstream_source_blob'] and int(upstream['run'])==cfg['upstream_native_run']
+          summary=json.loads((root/'summary.json').read_bytes())
+          with np.load(root/cfg['upstream_parameter_member']) as parent_data:
+              count=int(parent_data['total_joint_steps'])
+              assert count==summary['total_joint_steps']
+              chart_cells=int(parent_data['material_chart_cells'])
+          provenance=dict(upstream_run=cfg['upstream_native_run'],upstream_trigger=cfg['upstream_trigger'],upstream_source=cfg['upstream_source_blob'],
+              artifact_id=item['id'],artifact_bytes=item['size_in_bytes'],artifact_sha256=digest,
+              actual_total_joint_steps=count,actual_chart_cells=chart_cells,
+              no_old_cone_or_physical_step_or_PDE_repeated=True)
+          (out/'exact-actual-parent-provenance.json').write_text(json.dumps(provenance,indent=2)+'\n')
+          print('ACTUAL_C2_MATERIAL_CERTIFICATE_PARENT',json.dumps(provenance),flush=True)
+          began=time.perf_counter_ns()
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],source_blob=sha,config_sha256=hashlib.sha256(raw).hexdigest())
+          try:
+              module=runpy.run_path(str(src))
+              result=module['certificate'](root/cfg['upstream_parameter_member'],out/'complete-material-chart-certificate.json',cfg['precision_bits'])
+              receipt['status']='completed';receipt['whole_chart_certified']=result['full_disk_C2_diffeomorphism_certified']
+          except BaseException as err:
+              receipt.update(status='partial',error=repr(err));traceback.print_exc();raise
+          finally:
+              receipt['certificate_wall_ns']=time.perf_counter_ns()-began
+              (out/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('ACTUAL_C2_MATERIAL_CERTIFICATE_NATIVE_RECEIPT',json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-eighteenth-c2-chart-bernstein-certificate-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 45
+          if-no-files-found: warn

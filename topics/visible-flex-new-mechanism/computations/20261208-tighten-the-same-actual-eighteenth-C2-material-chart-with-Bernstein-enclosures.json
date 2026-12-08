@@ -1,0 +1,16 @@
+{
+  "source_script": "scripts/r940_enclose_the_true_C2_disk_chart_by_exact_Bernstein_subdivision.py",
+  "source_git_blob": "5cf83201edead57e77aa340e7febfc235fde4fc8",
+  "upstream_native_run": 48020305227,
+  "upstream_trigger": "4f6bd1116fec99afa0d5276d7ba7086187022017",
+  "upstream_source_blob": "6033a653488cd3f421438bb883716136f2cfde28",
+  "upstream_artifact_name": "actual-c2-material-chart-full-tensor-48020305227-1",
+  "upstream_parameter_member": "latest-actual-C2-disks-with-a-true-waist-material-chart-and-one-pulled-back-radial-metric.npz",
+  "upstream_wait_seconds": 600,
+  "precision_bits": 192,
+  "scope": "Tighten only the inconclusive continuous proof enclosure of the exact returned actual eighteenth material chart. Convert the cardinal bicubics exactly to Bernstein and adaptively split whole rectangles. Reuse the original parameter bytes, actual construction and all original acceptance gates. Do not rerun any prior PDE, physical step, cone or the already returned coarse certificate. Certify only if every leaf proves the continuous contraction bound.",
+  "expected_artifact_id": 16159966329,
+  "expected_artifact_bytes": 42241023,
+  "expected_artifact_sha256": "41bb2ef2a3f745a5d3d9e7b3488a44ebfa11a76988d86193fe67131796c4372a",
+  "expected_parameter_sha256": "67bcbcfd67d4433d6e771afcac23b9f8f037d9dc2b6a43c684cd79522f9431a1"
+}
