@@ -188,3 +188,4 @@
 
 - [R940：零初值细物理样条保留全部现物形与旧方向](./results/R940-an-exact-zero-enrichment-adds-local-C2-physical-directions-without-replacing-the-current-closed-disk-field.md)；开柱领二喷不变，严格增空间须新结点跳跃见证；空间增加不等于物步或收敛。
 - [真实八标量法管与全高度微分包含](results/R940-a-single-real-height-control-on-the-entire-sphere-is-equivalent-to-an-interval-differential-inclusion-over-all-horizontal-levels.md)给出整个高度函数的焦、径与支持条件；[八步整环面两真面积与固定度量夹界](results/R940-one-fixed-positive-material-metric-has-a-uniform-error-on-the-complete-thick-torus-and-two-actual-areas-force-a-registration-independent-lower-bound.md)在改形后另计任意注册的921.753 ppm下界。
+- [拟合全物的完整高度函数约束](results/R940-a-single-real-height-control-on-the-entire-sphere-is-equivalent-to-an-interval-differential-inclusion-over-all-horizontal-levels.md)分离全部连续几何状态与七变元原生实现；[任单轴变化后的精确法管核](results/R940-the-full-focal-diameter-and-linear-ray-constraints-under-a-global-height-law-have-eight-exact-scalar-inputs-per-material-point.md)。
