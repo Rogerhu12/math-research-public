@@ -1,0 +1,186 @@
+name: Trace two physical cap columns with adaptive Fourier order
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r623-adaptive-cap-waves.yml'
+  workflow_dispatch:
+    inputs:
+      previous_run:
+        description: Optional earlier run with checkpoints of this exact scientific source
+        type: string
+        required: false
+      start_piece:
+        description: Earliest required native piece 0 through 7, checked against the recovered prefix
+        type: number
+        default: 0
+permissions:
+  contents: read
+  actions: read
+jobs:
+  propagate:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - direction: south-to-north
+            key: sn
+            run: '48171757146'
+            cap: complete-wide-south-conormal-48171757146
+            file: south-wide-pressure-355.npz
+          - direction: north-to-south
+            key: ns
+            run: '48173056938'
+            cap: reconstructed-north-conormal-48173056938
+            file: north-wide-pressure-355.npz
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+      CAP_DIRECTION: ${{ matrix.direction }}
+      CAP_KEY: ${{ matrix.key }}
+      CAP_FILE: ${{ matrix.file }}
+      PREVIOUS_RUN: ${{ inputs.previous_run }}
+      START_PIECE: ${{ inputs.start_piece }}
+      PHYSICAL_DIR: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+            topics/visible-flex-exact-nearby/README.md
+            README.md
+      - name: Install the immutable numerical reader and the official artifact client
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          test "$(git hash-object "$PHYSICAL_DIR/r623_adaptive_cap_wave.py")" = 21d04b4978f13f7029371480389a232cdb7eb295
+          test "$(git hash-object "$PHYSICAL_DIR/r607_negative_wave_trials.py")" = 3b22c8d7f69298aa211b40323406d3c2ce9ccee8
+          test "$(git hash-object "$PHYSICAL_DIR/r607_south_physical_dtn.py")" = 86e187b0b8e8927456aad890191a6957d1dea7cd
+          mkdir -p "$RUNNER_TEMP/solver" "$RUNNER_TEMP/client" "$RUNNER_TEMP/work"
+          cp "$PHYSICAL_DIR"/{r623_adaptive_cap_wave,r607_negative_wave_trials,r607_south_physical_dtn}.py "$RUNNER_TEMP/solver/"
+          python -m py_compile "$RUNNER_TEMP"/solver/*.py
+          python -m pip install -q 'numpy<3' 'scipy<2'
+          npm install --prefix "$RUNNER_TEMP/client" --no-audit --no-fund --ignore-scripts --silent @actions/artifact@2.3.2
+          node -e 'const a=require(process.argv[1]+"/node_modules/@actions/artifact").default; const p=require(process.argv[1]+"/package-lock.json").packages["node_modules/@actions/artifact"]; if(typeof a.uploadArtifact!=="function" || p.integrity!=="sha512-uX2Mr5KEPcwnzqa0Og9wOTEKIae6C/yx9P/m8bIglzCS5nZDkcQC/zRWjjoEsyVecL6oQpBx5BuqQj/yuVm0gw==")throw Error("official artifact client");' "$RUNNER_TEMP/client"
+          cat >"$RUNNER_TEMP/client/upload.cjs" <<'JS'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const cli = require('@actions/artifact').default;
+          async function upload() {
+            const [dir, name, reply] = process.argv.slice(2);
+            const files = fs.readdirSync(dir).sort().map(n => path.join(dir, n));
+            const out = await cli.uploadArtifact(name,files,dir,{compressionLevel:0,retentionDays:7});
+            if (!out.id || !out.digest || !(out.size > 0)) throw Error('incomplete server artifact receipt');
+            out.digest=String(out.digest).replace(/^sha256:/,'').toLowerCase();
+            if(!/^[a-f0-9]{64}$/.test(out.digest))throw Error('invalid artifact digest');
+            fs.writeFileSync(reply, JSON.stringify(out));
+          }
+          upload().catch(e => { console.error(e.message); process.exitCode=1; });
+          JS
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48154960773
+          name: original-signed-material-models-48154960773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bank
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.cap }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cap
+      - name: Find the last complete signed checkpoint from this physical launch
+        id: latest
+        uses: actions/github-script@v7
+        with:
+          script: |
+            if(process.env.CAP_KEY==='sn'){
+              const cp=require('node:child_process');
+              const tree=cp.execFileSync('git',['rev-parse','HEAD:topics/visible-flex-exact-nearby'],{encoding:'utf8'}).trim();
+              const ans=await github.rest.git.getTree({...context.repo,tree_sha:tree,recursive:'1'});
+              const files=ans.data.tree.filter(e=>e.type==='blob');
+              if(ans.data.truncated || files.some(e=>!Number.isSafeInteger(e.size)))throw Error('incomplete topic tree');
+              console.log('ACTUAL_TOPIC_CAPACITY',new Date().toISOString(),tree,files.length,files.reduce((s,e)=>s+e.size,0));
+            }
+            const current=String(context.runId);
+            const previous=process.env.PREVIOUS_RUN || current;
+            if (!/^\d+$/.test(previous)) throw Error('bad previous run');
+            let candidates=[];
+            for (const id of new Set([previous,current])) {
+              const list=await github.paginate(github.rest.actions.listWorkflowRunArtifacts,
+                {...context.repo,run_id:Number(id),per_page:100});
+              for (const a of list) {
+                const m=a.name.match(/^cap-wave-ck-(sn|ns)-(\d{4})-(\d+)-(\d+)$/);
+                if (m && !a.expired && m[1]===process.env.CAP_KEY && m[3]===id)
+                  candidates.push({a,end:Number(m[2]),run:id});
+              }
+            }
+            candidates.sort((l,r)=>r.end-l.end || r.a.id-l.a.id);
+            const best=candidates[0];
+            const start=Number(process.env.START_PIECE || 0);
+            if (!(Number.isInteger(start) && start >=0 && start<=7))
+              throw Error('invalid start_piece');
+            if ((best?.end || 0) < Math.floor(start*3930/8))
+              throw Error('requested start_piece precedes an available complete checkpoint');
+            core.setOutput('id',best?.a.id || '');
+            core.setOutput('run',best?.run || '');
+            core.setOutput('end',best?.end || 0);
+      - if: steps.latest.outputs.id != ''
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ steps.latest.outputs.id }}
+          run-id: ${{ steps.latest.outputs.run }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/work/latest
+          merge-multiple: true
+      - name: Price eight successive native row groups and retain every accepted P7 block
+        uses: actions/github-script@v7
+        env:
+          RECOVERED_END: ${{ steps.latest.outputs.end }}
+        with:
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
+            const tmp=process.env.RUNNER_TEMP,work=path.join(tmp,'work'),latest=path.join(work,'latest');
+            const exec=(file,args,enc)=>cp.execFileSync(file,args,enc?{encoding:'utf8'}:{stdio:'inherit'});
+            const read=(filename)=>JSON.parse(fs.readFileSync(filename,'utf8'));
+            let position=Number(process.env.RECOVERED_END);
+            if (position) {
+              const ck=read(path.join(latest,'checkpoint.json'));
+              if (position!==ck.end) throw Error('checkpoint extent differs from its artifact name');
+              const ids=new Map();
+              for(const r of new Set(ck.ledger.map(x=>x.artifact.run))){
+                if (!/^\d+$/.test(r)) throw Error('invalid historical run');
+                const all=await github.paginate(github.rest.actions.listWorkflowRunArtifacts,
+                  {...context.repo,run_id:Number(r),per_page:100});
+                for(const a of all) ids.set(a.id,a);
+              }
+              for(const row of ck.ledger){
+                const d=row.artifact,a=ids.get(d.id);
+                if(!a||a.expired||a.name!==d.name||a.digest!=='sha256:'+d.digest)
+                  throw Error('a required coefficient piece or archived digest is unavailable');
+              }
+            }
+            for (let p=0;p<8;p++) {
+              if(position>=Math.floor((p+1)*3930/8))continue;
+              exec('git',['pull','--no-stat','--rebase','origin','main']);
+              const rootHash=exec('git',['hash-object','README.md'],true).trim();
+              const topicHash=exec('git',['hash-object','topics/visible-flex-exact-nearby/README.md'],true).trim();
+              if(rootHash!=='b9484a599d60e395cafa7258690df32bca330fc2' ||
+                 topicHash!=='7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')throw Error('rule file changed');
+              console.log(new Date().toISOString(),exec('git',['rev-parse','HEAD'],true).trim(),rootHash,topicHash,'native piece',p);
+              const args=[path.join(tmp,'solver','r623_adaptive_cap_wave.py'),path.join(tmp,'bank'),
+                path.join(tmp,'cap',process.env.CAP_FILE),work,path.join(tmp,'client','upload.cjs'),
+                '--direction',process.env.CAP_DIRECTION,'--piece',String(p)];
+              if(position)args.push('--resume',latest);
+              exec('python',args);
+              position=read(path.join(latest,'checkpoint.json')).end;
+              if(position!==Math.floor((p+1)*3930/8))throw Error('missing end of physical piece');
+            }
+            if (position!==3930 || !fs.existsSync(path.join(latest,'endpoints.npz')))
+              throw Error('terminal checkpoint incomplete');
+            console.log('COMPLETE_ADAPTIVE_CAP',process.env.CAP_DIRECTION,read(path.join(latest,'checkpoint.json')).endpointSHA256);
