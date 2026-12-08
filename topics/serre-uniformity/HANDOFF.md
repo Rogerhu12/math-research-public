@@ -19,7 +19,7 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 - 已根全文复核、正式proof+五表并按提交逐字回读：972完整原谱、所有half除数无square端点、五w2域、6外半稳定、全2/3幂比较、四小辅助级、除数奇估值、Fibonacci真增秩、固定halving域、最浅T四次及严格超四次支撑界、全原深度与可变U多项式界。各精确ref与完整证明见results；最新已完成variableU为524e11c。全题仍未完成，不将支撑增长当绝对界。
 - height四次squareclass/实际pole图源741eb1da（blob51611149）12701字符已根全文审、完整JS通过，已正式c9da3731；新原p共享unit/Lehmer源750c18ad（blobd3ac4f9a）14158字符已全文审，核心原p/真实tested blocks结论本次正式；其opposite density部分仍待其余源核验。其余split/inert两端unit稿、局部完整p层稿暂冻结。除数非恒定分割只在两实际因子均>1时使用。
 - kummer三进对偶稿与高阶trace无U稿暂待根全文；Chen mod8全部Weil分量/边界稿及真实U反向CM方向继续。mod4重参数化须查重。固定6、genus2 rank2和全原p有限扫描均DONE。
-- global严格超4已正式bf8005e；V2 Weil稿经完整R2052/R2084查重撤销，不发表、不发号。当前审真实标记Mordell点的全处未歧ordinary类群商和真实最大pole的可除指数，另fixed7相对类群消费者冻结待核。未审结论不列正式。
+- global严格超4已正式bf8005e；V2 Weil稿经完整R2052/R2084查重撤销，不发表、不发号。真实标记Mordell点的全处未歧ordinary类群商、各小层与真实最大pole指数本次正式；下步须消费原异常表示来限制这一指定class分量，另fixed7相对类群消费者冻结待核。未审结论不列正式。
 
 ## 不能消去的原量词
 
@@ -42,5 +42,17 @@ root负责完整正式证明及五表，global保持整体问题审视，height_
 
 核验：750c18ad/blobd3ac4f9a全部14158字符根已读；核心p-adic、Lehmer各项正性、互素perfect powers与exact-order filtration独立核，单p41 bigint证书实得(1,1312) mod1681；opposite density段未作为本正式条目的输入。
 
+
+本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：marked
+
+**R2119-ordinary-class-quotients-at-the-largest-original-pole**（已证明）：[完整证明](results/R2119-ordinary-class-quotients-at-the-largest-original-pole.md)。对任非整J原异常p，真实判别式点R=(c4,c6)在每个pole q的q^n层全处未歧，并可把primitive部分降到每个j≤n−v_q(m)，得到普通Cl(M(B_{−1728Δ}[q^j]))满射完整双维q^j模。Ingram–Silverman整j异常指标个数界给最大pole Q的v_Q(m)≤Z0+1，故p≥6Z0+13时首层即有双维Q类；同时保留所有pole的真m与height乘积下界。普通Kummer机制标注既有文献；明确深单pole的一般J也有该商，尚须真正消费原异常表示。
+
+核验：f2e0a15b/blob80a93eaa全14020字符已读；根核local formal/trace、CM惯性/Sah、每层ordinary未歧、torsion correction和最大pole EDS推理；亲读Ingram刊本p610 Th3与p612 Z定义，核joint Springer来源及Dainobu一般机制；没有把cardinality当max-index或把可变class下界当矛盾。
+
+
+Chen8源b3e89185已根全文读取，rank1与排5/7分量已核；发现Th1.1的t与Appendix参数符号冲突：norm(w²)=t⁶+40Ht³−32H²，而Appendix旧写分母−40。暂不正式索引J映射/极点/首次差字符结论，kummer正在回原文修复坐标桥。
 
 本次推前实际同步：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。

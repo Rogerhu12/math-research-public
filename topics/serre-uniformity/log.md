@@ -303,3 +303,8 @@ Astra-serre-272e3495-20261206：根核完整源16b7db36及35轨旧GP证书，九
 原half的同一Q(√6)单位指数m在原p处满足精确深度同余；若p^l|m（l≤h），正Lehmer恒等式把真实X分成至少l+1个互素非平凡因子并给出1,p,…,p^l精确norm-one阶，且必(3/p)=1、w₆(p)≥h+1。故p≡5 mod12、ω(X)=1或w₆(p)<h+1时每个真实X-pole均为固定单位u₆的完整p^h幂剩余。补齐两norm identity的class/unit证明；仅执行单p41证书，没有扩大原p扫描。
 核验：750c18ad/blobd3ac4f9a全部14158字符根已读；核心p-adic、Lehmer各项正性、互素perfect powers与exact-order filtration独立核，单p41 bigint证书实得(1,1312) mod1681；opposite density段未作为本正式条目的输入。
 实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-ordinary-class-quotients-at-the-largest-original-pole.md完整证明及五表同步。
+对任非整J原异常p，真实判别式点R=(c4,c6)在每个pole q的q^n层全处未歧，并可把primitive部分降到每个j≤n−v_q(m)，得到普通Cl(M(B_{−1728Δ}[q^j]))满射完整双维q^j模。Ingram–Silverman整j异常指标个数界给最大pole Q的v_Q(m)≤Z0+1，故p≥6Z0+13时首层即有双维Q类；同时保留所有pole的真m与height乘积下界。普通Kummer机制标注既有文献；明确深单pole的一般J也有该商，尚须真正消费原异常表示。
+核验：f2e0a15b/blob80a93eaa全14020字符已读；根核local formal/trace、CM惯性/Sah、每层ordinary未歧、torsion correction和最大pole EDS推理；亲读Ingram刊本p610 Th3与p612 Z定义，核joint Springer来源及Dainobu一般机制；没有把cardinality当max-index或把可变class下界当矛盾。
+实际pull回执：run47995037155/job147251178507 actual git pull --rebase：公2026-12-08T06:07:20Z已读ef0ad7b7e6fcb3d879cfe31985e66d8cdc76ab20，私2026-12-08T06:12:13Z已读f42e707981993ea365424953664738fe0171a6d6；根/题/私根三README原blob无变，root已核实际回执与空差异。
