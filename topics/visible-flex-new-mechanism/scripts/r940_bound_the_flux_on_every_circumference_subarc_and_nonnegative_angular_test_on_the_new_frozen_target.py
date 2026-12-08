@@ -17,7 +17,7 @@ def main():
         points=[Fraction(float(t)) for t in z['knots']]
     R=(arb.pi()-arb(31)/1500-arb(3)/25*(1+arb(1)/300)+arb(31)/5+arb(6)/25)/arb.pi()
     gamma=arb(144)/10000*5*R**2
-    cc[-3:]=CurvatureMetric.last(R,knots,lambda y:y.log());d=diff_controls(cc,knots,3)
+    cc[-3:]=CurvatureMetric.last(R,knots,lambda y:arb(y).log());d=diff_controls(cc,knots,3)
     dd=diff_controls(d,knots[1:-1],2);ddd=diff_controls(dd,knots[2:-2],1)
     def field(t,j):
         base=1+gamma*t
@@ -34,7 +34,7 @@ def main():
     spans=[(Fraction(0),points[0],-1)]+[(points[j],points[j+1],j)
                   for j in range(3,len(cc)) if points[j+1]>points[j]]
     r=arb(24)/25
-    dl=arb(0);budget=arb(0);variation=arb(0);n=0;mins=[1.e10,1.e10];worst=[None,None];curv=[]
+    dl=arb(0);budget=arb(0);variation=arb(0);n=0;mins=[1.e10,1.e10];worst=[None,None]
     for lo,hi,j in reversed(spans):
         count=max(12,int(np.ceil(32768*float(hi-lo))))
         for k in reversed(range(count)):
