@@ -484,3 +484,5 @@
 - [修复环面整个时间、全部材料点和全部远足的 sharp 工作半径 .948](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)。首末及全时焦已证；最后32,945,132盒全部清空，D₀<9.47722348、末δmat>3.29393057及δE>1.74260365，当前注册共同g误仍>.1679998727。[另一真实3+2物的谐和注册与随后三不变量校正](notes/2026-12-08-actual-positive-harmonic-charts-and-a-translation-through-the-complete-dynamic-radius-torus.md)。
 
 - [四个真腰分量的完整实步与四行条件数](results/R940-the-four-waist-summands-reduce-both-measured-hard-end-energies-by-more-than-one-half.md)；[放开真实投影曲率的三次全物、两端与内域共用的Green判据](results/R940-a-projected-rolling-disk-produces-a-thick-cubic-contraction-beyond-the-previous-jet-box-and-one-Green-field-tests-its-entire-annulus.md)。
+
+- [十二组自由初末Bour整环面、真实标弦、面积与软返回初路](notes/2026-12-08-free-endpoint-bour-tori-gain-physical-movement-and-still-have-a-short-return-route.md)。第2组物理半弦.272786D且原管真像径半差.073662D；相同软标下初长.795063对终弦1.350191。保全12组回执，未达共同g。
