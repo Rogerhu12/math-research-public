@@ -1,0 +1,111 @@
+name: Project signed Hessian tests of the reconstructed physical meridians
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-signed-wave-hessian.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  clock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed*.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_local_metric.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          github-token: ${{ github.token }}
+          name: verified-material47-input
+          path: ${{ runner.temp }}/input
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          src="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral"
+          meta=$(find "$RUNNER_TEMP/input" -name meta.json -print -quit)
+          cd "$RUNNER_TEMP"
+          node "$src/material_terminal_local_metric.mjs" "$meta" unused all-clock.ndjson 0 11.969690529955187 cut
+          echo '279e53c1f37d8317e61f2ac62dfe4720a554c3f44d3c6eeb85e47e3b2662af6a  all-clock.ndjson' | sha256sum -c -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-hessian-clock-${{ github.run_id }}
+          path: ${{ runner.temp }}/all-clock.ndjson
+          retention-days: 1
+  project:
+    needs: clock
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {part: 0, first: 0, end: 1, sha: "21c7061eeb499b05e27398f5ae2251f95f035d70718b7196d305b93676003cf6"}
+          - {part: 3, first: 1600, end: 1601, sha: "afacbad32e67d04456d6f9d9bfb3ecff099aa6f39cfd830dc7113e573d83fb6e"}
+          - {part: 5, first: 2780, end: 2781, sha: "8af432feee43807b772d99060daf1544f1e51dad3913c4e08e4e3e4bce3249cc"}
+          - {part: 7, first: 4118, end: 4119, sha: "e9d897dbfa50d762ad07dc9bca0a7ad25cb27784ec7797421ae6fc1fcb728554"}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_directed.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_slab.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_signed_wave_hessian.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: signed-hessian-clock-${{ github.run_id }}
+          path: ${{ runner.temp }}/clock
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47906213426
+          github-token: ${{ github.token }}
+          name: verified-material47-input
+          path: ${{ runner.temp }}/input
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47958852789
+          github-token: ${{ github.token }}
+          name: small-physical-meridian-traces-47958852789
+          path: ${{ runner.temp }}/trace
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47962796091
+          github-token: ${{ github.token }}
+          name: real-meridian-trial-interiors-${{ matrix.part }}-47962796091
+          path: ${{ runner.temp }}/inside
+      - env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6
+          py="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes/r508_physical_material_integral"
+          cd "$RUNNER_TEMP/clock"
+          echo '279e53c1f37d8317e61f2ac62dfe4720a554c3f44d3c6eeb85e47e3b2662af6a  all-clock.ndjson' | sha256sum -c -
+          meta=$(find "$RUNNER_TEMP/input" -name meta.json -print -quit)
+          python "$py/material_terminal_signed_wave_hessian.py" --area "$(dirname "$meta")" --clock all-clock.ndjson --trace "$RUNNER_TEMP/trace" --inside "$RUNNER_TEMP/inside" --interior-sha ${{ matrix.sha }} --first ${{ matrix.first }} --end ${{ matrix.end }} --test 1 --other 1 --parts 2 --output "$RUNNER_TEMP/signed.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-meridian-hessian-${{ matrix.first }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/signed.json
+          retention-days: 1
