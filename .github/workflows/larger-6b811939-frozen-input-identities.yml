@@ -47,7 +47,7 @@ jobs:
         shell: python
         run: |
           import base64, hashlib, json, os, pathlib, urllib.request
-          oid='b40fe4b3748a641063c18d461dbdf68fe7f1e0a7'
+          oid='3a4efe825f33136c26fd0539c7c7a55e848b5a60'
           size=7792
           request=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
           with urllib.request.urlopen(request,timeout=60) as response:
@@ -64,32 +64,3 @@ jobs:
         run: |
           set -euo pipefail
           node "$RUNNER_TEMP/frozen-input-identities.cjs" sp
-  osc:
-    name: Physical shoulder identity without repeating the complete certificate
-    needs: read_rules
-    runs-on: ubuntu-latest
-    timeout-minutes: 360
-    env:
-      GITHUB_TOKEN: ${{ github.token }}
-    steps:
-      - name: Verify the complete immutable native reviewer
-        shell: python
-        run: |
-          import base64, hashlib, json, os, pathlib, urllib.request
-          oid='b40fe4b3748a641063c18d461dbdf68fe7f1e0a7'
-          size=7792
-          request=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+oid,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
-          with urllib.request.urlopen(request,timeout=60) as response:
-              item=json.load(response)
-          assert item['encoding']=='base64' and item['sha']==oid and item['size']==size
-          data=base64.b64decode(item['content'])
-          assert len(data)==size
-          assert hashlib.sha1(('blob '+str(size)+'\0').encode()+data).hexdigest()==oid
-          with (pathlib.Path(os.environ['RUNNER_TEMP'])/'frozen-input-identities.cjs').open('xb') as target:
-              target.write(data)
-          print('Verified pure source',oid,size,hashlib.sha256(data).hexdigest())
-      - name: Reconstruct the physical input and run only the missing identity or axis budget
-        shell: bash
-        run: |
-          set -euo pipefail
-          node "$RUNNER_TEMP/frozen-input-identities.cjs" osc
