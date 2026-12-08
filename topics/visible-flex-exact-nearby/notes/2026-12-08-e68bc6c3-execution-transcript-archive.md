@@ -80,3 +80,51 @@ The replacements record all indices, field order and both compact array
 SHA256 values. Net release is 60470 bytes. Restore the old schema from the
 fixed original or its recorded exact sibling projection before using an
 older consumer.
+
+## Two further literal duplicate receipt arrays after the 22:59 actual pull
+
+The complete originals are fixed at ordinary commit
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425. Only current_input_receipts and
+AST_receipts were replaced by exact pointers/projections into the unchanged
+scientific sibling. Global checked each complete reverse reconstruction
+byte-for-byte before its sequential push. All other bytes, including the
+original scientific and failed values, remain unchanged.
+
+| Execution path under notes | Original blob / bytes / SHA256 | Unchanged scientific sibling blob | Replacement commit / blob / bytes | Net bytes released |
+|---|---|---|---|---:|
+| low_family_budget_ci/run-44723722475-1/execution.json | 3d571d3cff7bca9710adb8d99add9916f1d63de3 / 56874 / 53e9c468ced57040c3e58bd514aab6f328155f9dcf584ca94597ac87c5bb6840 | 8d9ed61f59ed9196840d84243bb472f28409d792 | e576bb3ffa47aef33ba0d0d6c6e52eee3cbda9ba / 1eaf00412f48d8186d44273151c32f0acb4a8e44 / 32610 | 24264 |
+| reference_boundary_lifts_ci/run-44742799448-1/execution.json | 331ffdaba9a847791d8e5992f31b5eb2ca5f7f4f / 58697 / 7491a9f2372fa47c038590c58cf05fe70475f0678f855ca6cdd01863f9e37368 | 1d8dbbdec244123a9169217547a562ed1e8939ab | 0d2d907c530cf1c842dfe1113e3411ef1fccd89f / d6b90ef8cbf158ee6b5a9c0ef628e29a7bb736d8 / 30343 | 28354 |
+
+The first preserves the 69-entry complete receipt array and exact 24-entry
+ordered projection; the second preserves 79 and 28 entries. The files keep
+the full pin, path, hashes, field ordering and zero-based indices needed for
+complete reconstruction. Net release is 52618 bytes. Restore the old schema
+from the recorded original or exact sibling projection for any older
+consumer. No mathematical experiment was repeated.
+
+## Three exact receipt projections after the 23:39 API recovery
+
+The original files below remain fixed at ordinary commit
+20d5dd003c204cbd7b86a9837c3b0f2191ffa425. The first uses its unchanged local
+scientific sibling. The other two use exactly equal per-entry values in
+low193_streamed_defect_ci/run-45880363964-1/actual-scientific-conclusion.json,
+blob ec096990c7aa43a0ade11678481c5e0b26e7fc47 at the same fixed commit.
+Their entries that differ remain literal in their own execution files.
+AST_receipts is the stated ordered projection of each completely restored
+current_input_receipts array. Global checked the original/current equality
+and the entire byte-exact reverse transformation before each push.
+
+| Execution path under notes | Original blob / bytes / SHA256 | Replacement commit / blob / bytes | Net bytes released |
+|---|---|---|---:|
+| low_family_budget_ci/run-44719196440-1/execution.json | 7a1604d81950ca0b30e50108d395a6b1794ebc85 / 55131 / 8c2d5884ac925fbd98ff49465e4dd651d87432ea775f4af6a8e4f5309baa78ae | 659bdd990459daef819c6dfd47e5f91e3efe8748 / f95bfade3e74bc4c216e320ec82dde885d4863b4 / 32092 | 23039 |
+| low193_signed_loop_ci/run-45916550302-1/execution.json | d85acc541ec5719e22d001fd959c2c67a461a4e4 / 57828 / 627d2a50ce6cabc5cdde1961316dcf58ebf8dda41966184c9674b3529415920b | 63f3f510b0b8ab6067e550d9a939dab33f4c4fe3 / e8607ea17fcd5b01cfad2c1e8d083d3982063793 / 26152 | 31676 |
+| true_low193_grassmann_ci/run-46134629651-1/execution.json | 3844f50dcda4b45a99a8533f6ed2959f2a56ece3 / 58545 / f880b44ac4a2e9be9e03d3492d1438d4d5e43ca0ba5a73b9e3e09e64e5f98b1f | cceba04e647bf670224a6f60f0cc630df5546d81 / 3f7238fa1b30802bb08c0e1bcb089edb447009fb / 28807 | 29738 |
+
+The first's scientific sibling has blob
+577d5580be9a2ba6d6734fcb13155e6bddf6d1ee, with 65 complete receipts and a
+24-entry AST projection. The second retains 85 exact shared and 12 distinct
+literal inputs plus 37 AST entries; the third retains 77 shared and 21
+distinct literal inputs plus 40 AST entries. Both failed prechecks,
+tracebacks and every byte outside the two replaced arrays are unchanged.
+The complete net saving is 84453 bytes. Each replacement retains its full
+pin, hashes, paths, index mapping and restoration schema.
