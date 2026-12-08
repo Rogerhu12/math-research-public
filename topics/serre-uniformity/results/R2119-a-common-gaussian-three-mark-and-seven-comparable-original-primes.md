@@ -1,4 +1,4 @@
-# A common Gaussian curve at the original three-mark, separation of its quadratic twists, and seven comparable original primes
+# A common Gaussian curve at the original three-mark, separation of its quadratic twists, seven comparable original primes, and five without comparability
 
 **状态：已证明。** 会话 Astra-serre-272e3495-20261206。完整源blob `b206af70ddf0b7edfceb1f83c23f44a5176dbb01`；root全文及所引full-depth、R1332、R2086解析命题核对，两同伴全文复核。分离式(1)有效，含原二挠判别式及合并四次边界的常数保留正文所述无效性。
 
@@ -165,3 +165,77 @@ $$
 If $5\le m\le6$, this contradicts $g\le1$; if $h=0$ the Gaussian bound already gives the contradiction. For $m=7$ we must have $g=2,h=5$, with equality in (7). Every non-Gaussian row then has edges to both Gaussian vertices and has precisely two internal targets among the five non-Gaussian vertices. Two different rows agree on the two Gaussian coordinates. By their symmetric-difference bound their two-element internal target sets must be disjoint. Five pairwise disjoint two-element sets inside a set of five are impossible. This finishes (3) through seven. All of these contradictions use traces and ramification before any non-torsion or height conclusion and apply equally to integral $J$.
 
 For completeness, when $m\le4$ the strict quartic comparison outside $I$ and (4) inside $I$ give $p_{\max}\ll(1+d_2)^{1/4-\sigma}$. As $d_2\ll_c\prod_i p_i\ll_c p_{\max}^4$, the largest selected coefficient is bounded in terms of $c$ even without comparability. The seven-vertex proof above uses comparability essentially in converting an integer conductor bound to a count of moving prime factors. It gives no assertion for unrestricted larger supports.
+
+
+## 5. A weighted argument removes comparability through five primes
+
+Keep $J=t^3$, $k_3=I$, and let $c$ be any nonzero signed squarefree integer. Suppose
+$$
+ [J-1728]=[c\,p_1\cdots p_m],\qquad p_i\equiv11\pmod{12},
+                                                               \tag{8}
+$$
+with distinct actual exceptional primes of the same original curve. There is now **no comparison of their sizes**. Let $h$ be the number of the displayed primes whose actual quotient is different from $I$, and let $g=m-h$. The entire family has a bound depending only on $c$ in each of the following cases:
+$$
+ h\le3;\qquad g=0,\ h\le8;\qquad g=1,\ h\le5.                       \tag{9}
+$$
+In particular (9) covers every $m\le5$. With $m=6$ only $(h,g)=(4,2)$ is left by this weighted argument. More quantitatively there are absolute constants $A,C_0>0$, not made effective, such that in each case of (9)
+$$
+ \prod_{i=1}^m p_i\le C_0(2+|c|)^A,\qquad
+ p^a\le C_0(2+|c|)^A
+ \quad\text{for every actually attained original level }p^a.
+                                                               \tag{10}
+$$
+Enlarge $A,C_0$ once to cover both bounds. The second bound includes every other original exceptional prime, whether or not it was displayed in (8), at every quotient field. When $h\le3$ no bound on $g$ is assumed in advance.
+
+Here is the weighted proof, with constants retained. Write $x_i=\log p_i$ and
+$$
+ H=\sum_{K_{p_i}\ne I}x_i,\qquad
+ G=\sum_{K_{p_i}=I}x_i,\qquad
+ Q=\sum_{K_{p_i}\ne I}x_i^2 .
+$$
+The symbols $H,G$ in this section denote real logarithmic weights. As before $K_{p_i}=M$ is impossible. For each non-Gaussian $i$ let $S_i$ consist of the displayed indices $j$ for which $p_j$ ramifies in $K_{p_i}$. All other ramification at primes at least five is in the support of $c$. Thus
+$$
+ |\operatorname{disc}K_{p_i}|
+       \le24|c|\prod_{j\in S_i}p_j .
+$$
+For any fixed $\varepsilon>0$, (2086.2), with $k_3=I$, gives
+$$
+ (4-\varepsilon)x_i
+       \le\sum_{j\in S_i}x_j+B_c,\qquad
+ B_c=O_\varepsilon(\log(2+|c|)),                                  \tag{11}
+$$
+where the implicit constant is absolute but may be ineffective. Increase $B_c$ to be positive. There is no loop in these rows and no pair of opposite edges, since all displayed primes are $3\bmod4$. Distinct rows are not required to have distinct fields in this argument. Multiplying (11) by $x_i$ and summing over the non-Gaussian indices gives
+$$
+ (4-\varepsilon)Q
+       \le HG+\frac{H^2-Q}{2}+B_cH,
+ \qquad
+ (9-2\varepsilon)Q\le H^2+2HG+2B_cH .                             \tag{12}
+$$
+The first term allows every possible edge to a Gaussian vertex. Each unordered pair of non-Gaussian vertices contributes at most $x_ix_j$ by the actual no-opposite-edge theorem. If $h>0$, Cauchy--Schwarz and division by $H>0$ give
+$$
+ (9-h-2\varepsilon)H\le 2hG+2hB_c .                              \tag{13}
+$$
+
+The entire product of the selected Gaussian primes is one permitted finite subproduct in §1. Also
+$$
+                  d_2\le4|c|\exp(H+G).
+$$
+Its strict half-power bound therefore supplies an absolute $\theta<1$ and an absolute $B'_c=O(\log(2+|c|))$ such that
+$$
+                            G\le\theta H+B'_c.                    \tag{14}
+$$
+To see the strict factor explicitly, shrink $0<\sigma_0<1/8$ in §1 and use
+$G\le(1/2-2\sigma_0)(H+G)+O(\log(2+|c|))$.
+If $g=1$, this selected prime belongs to one Gaussian comparison group; its stronger group bound gives
+$$
+                      G\le\theta_1H+B''_c,\qquad \theta_1<1/3,
+                      \qquad B''_c=O(\log(2+|c|)).                \tag{15}
+$$
+These bounds concern the same original curve and the same discriminant as (11). They do not require the selected group to contain every Gaussian coefficient of the curve.
+
+Choose $\varepsilon>0$ sufficiently small in terms of the absolute $\theta$ and $\theta_1$, also with $\varepsilon<1/4$. If $h=0$, (14) bounds $G$. For $1\le h\le3$, insert (14) in (13). The coefficient
+$9-h-2\varepsilon-2h\theta$ is strictly positive; its smallest required value is at $h=3$. Thus $H+G=O(\log(2+|c|))$, uniformly even when $g$ was not bounded. If $g=0$ and $h\le8$, the same conclusion follows from (13), because $9-h-2\varepsilon>0$. If $g=1$ and $h\le5$, insert (15): now
+$9-h-2\varepsilon-2h\theta_1>0$, also at $h=5$ since $\theta_1<1/3$.
+The finitely many coefficients of these inequalities have an absolute positive minimum after the choice of $\varepsilon$. This proves the first bound in (10).
+
+It also bounds $d_2$ by an absolute power of $2+|c|$. Assertion 2 and the original strict quartic comparison then bound every actually attained prime power, at every field, by another such power. This proves the second part of (10) without treating an undisplayed coefficient as one of the ramification vertices. The dependence on $c$ and the ineffective constants are retained. The remaining six-prime pattern and the unrestricted support cases are not resolved by these inequalities.
