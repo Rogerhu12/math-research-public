@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1372（原首环面矩与单一秩二高中心值的精确估值）**。对同一表示的两条完整 Waldspurger 公式取比，结合真整数 Gram、惰素唯一估值和整谱核，得到 v_p(H_D)=2+2v_p(ã_p*)。故原 M₁ 非零恰当且仅当 v_p(H_D)=2，整个通常 Sha 主部不有限强迫至少四；无穷素数处取值二仍待证明。[完整证明](results/R1372-the-exact-valuation-of-one-rank-two-central-value-in-the-original-first-toric-moment.md)。
+
 - **R1371（原高中心 Hecke 值的超奇异双槽首位）**。在同一物理旧标记与原始导子求和中证明规范双槽系数的整性及首位公式 H_C≡κ_C²H_0,C，全部阶乘和 σ 的唯一 p 分母均已支付。参考 H_R0 因秩零原值而为单位；未用未许可的高阶 GM 范围。[完整证明](results/R1371-the-supersingular-two-slot-reduction-of-the-actual-high-central-hecke-values.md)。
 
 - **R1370（四元数整数测试向量、两个原周期与真实首商）**。在实际中心平凡整数格中保留 Dickson 行列式字符和所有旧平移修正，证明参考周期与真 Hermitian Gram 为单位、原高秩周期至少含一个 p；首商由完整 Brandt 方程及旧平移校正项精确读回，未删去 CM 投影。[完整证明](results/R1370-the-integral-quaternionic-test-vectors-and-the-two-original-toric-periods.md)。
