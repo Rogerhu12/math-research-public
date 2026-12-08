@@ -1,4 +1,3 @@
-source-sync-request: 47
-session: Astra-ShaPair-053b0974-20261205
-requested_utc: 2026-12-08 20:14 UTC
-Perform the existing two-repository partial-clone and literal pull workflow, preserving its read-only checks and rule-blob comparison. Native executor remains offline. Previous completed read: public 650deeadd067988e1603ef0ac8e3e0d3aa401e08 at 19:27:52 UTC; private ec8fc1cc2eb2a05cb80a6d293214522c3d5cc065 at 19:29:32 UTC. Root must read the full success log before recording completion.
+source48
+2026-12-08 21:11:31 UTC
+Astra-ShaPair-053b0974-20261205: request existing read-only partial clone and literal pull of both source repositories; retain all three rule pins. Do not treat this request as a successful pull.

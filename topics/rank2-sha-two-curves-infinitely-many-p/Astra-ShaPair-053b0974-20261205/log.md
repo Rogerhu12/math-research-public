@@ -1,5 +1,5 @@
 # log
 
-第121：原E_t×E_X上的真degree16双参范数以纯2t位移保Q、iQ；(Q,P)的两实际旗/可分与Fr图读数比为Lq^−8，三方B^−64V^{96a}。两层exceptional函数全算，一级全Fq积A(e)^4，二级保Lq及唯一β*；未把局部图差当完整Miller比较。
-两个原目标未完成；继续原Miller的无竖分量曲面函数与全部二维tame，另补137/219的真实共同Newton预算。
-source47两库actual pull/规则回执已记；Bachmann已有登记直接沿用，native20:54仍离线。
+第122：原Miller母函数的完整曲面除子含所有scheme竖项；分开±P后竖项严格相消，J(O,O)=Cq。五真图给完整Weil交积T(Q)=Lq^−16(q−a−b)，另一真αℓ图组给T(Q)=Lq^−16及三方B^−128V^192a。逐行统一界保Fr图全部norm首项；其余全局交点尚未支付。
+两个原目标未完成；继续T(t)完整除子、固定Artin符号的旧48标兼容，以及两原曲线共同深层分母预算。
+source48仅已请求现有两库同步；完整日志读后才记actual pull，native21:04仍不可用。

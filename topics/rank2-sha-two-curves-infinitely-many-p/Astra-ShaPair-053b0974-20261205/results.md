@@ -314,3 +314,10 @@
 ## 第121补篇
 
 [第121：原E_t×E_X上的真degree16双参范数以纯2t位移保Q、iQ；(Q,P)的两实际旗/可分与Fr图读数比为Lq^−8，三方B^−64V^{96a}。两层exceptional函数全算，一级全Fq积A(e)^4，二级保Lq及唯一β*；未把局部图差当完整Miller比较。](results/R57-one-hundred-twenty-first-supplement-the-frobenius-and-separable-graph-readings-at-the-original-pair.md)
+
+
+## 第122补篇：规范曲面Miller函数与完整四色交积
+
+第122：原Miller母函数的完整曲面除子含所有scheme竖项；分开±P后竖项严格相消，J(O,O)=Cq。五真图给完整Weil交积T(Q)=Lq^−16(q−a−b)，另一真αℓ图组给T(Q)=Lq^−16及三方B^−128V^192a。逐行统一界保Fr图全部norm首项；其余全局交点尚未支付。
+
+[完整证明](proofs/R57-one-hundred-twenty-second-supplement-the-marked-surface-miller-function-and-the-four-colour-intersection.md)。
