@@ -131,6 +131,7 @@ def main():
     emit("ONE_POSITION_INTERPOLANT_CAUCHY_AUDIT",node_six_errors=node_audit,
          independent_two_Cauchy_input_grids_six_difference=same_position_difference.tolist(),
          retained_Cauchy_input_initial_roundoff=shoulder.initial_six_difference,
+         retained_Cauchy_input_initial_six_correction=shoulder.initial_six_slot_difference.tolist(),
          rigorous_continuous_Cauchy_error_certificate=False)
     del low;gc.collect()
     oldfield=CardinalDiskField(int(data["cells"]),data["coefficients"])

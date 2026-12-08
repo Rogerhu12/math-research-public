@@ -393,3 +393,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 21:11:52 UTC / Astra-new-mechanism-4fe8b2c7-20261202：21:03工具刷新仅清临时缓存，已发源/回执和native原样保，双pull21:03:40/41实际成功、根/题README blob未变。实读48158130571集中真肩，保周期/材料变分/两网/直接角差四项不同误账；[新外世界源码](notes/2026-12-08-the-true-quartic-shoulder-is-joined-to-the-actual-eight-step-cap-through-one-position-function.md)以同一双五次位置函数求六喷，完整3675三维方向联合双Gram/双焦/支撑/点球，不再旧H³领续算。新物原生配置接此源，不重复GC轨迹。
 
 - 2026-12-08 21:14:13 UTC / Astra-new-mechanism-4fe8b2c7-20261202：真GC肩+自己的d51c1aa0八步帽+16层的唯一新物native配置已触；输入23.6MB由精确工件核对，零旧GC/旧优化重跑。3675完整XYZ方向联合两Gram/两焦/支撑/点球，另384×1024独立新相位；数值固定内芯若过焦门即保存请求精化，不做对其无作用的外部伪修复。题外只新增对应workflow，待实际回执继续。
+
+- 2026-12-08 21:18:57 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48162905667在0物理步核出新GC初Xuu残1.99e−8，与原已测材料变分×R²一致。修复不是把它当零：逐槽记录，位置/首导仍严核，按数学给定真平柱六迹施加初行，二阶修正保入误账。两GC成员真实SHA已保存；仅修接口唯一续接，不重GC或任何旧/新已接受物步。

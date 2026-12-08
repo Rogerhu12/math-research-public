@@ -10,7 +10,7 @@
     "scripts/finite_material_maps.py": "92eede5ecaca4cf00a483e1b486e25d4b454f9e0",
     "scripts/complete_material_layers.py": "39d5949a519a9945e191def34f197766d4ed31e7",
     "scripts/negative_shoulder_material_coordinates.py": "1b239cc7eb6659720315a9f02767aff555800bae",
-    "scripts/genuine_negative_shoulder_world.py": "6f76fc7696f486b74a29b7b77796b362957a97cb",
+    "scripts/genuine_negative_shoulder_world.py": "90956a9c235ed2005bcd13e902024adc3a4ead2d",
     "scripts/actual_old_world_optimizer.py": "c69ab49a164bbf5148ad7330c5f45f2ee0211477"
   },
   "world_member": "latest-actual-world-against-the-fixed-negative-collar-metric.npz",
@@ -180,5 +180,6 @@
       ]
     }
   ],
-  "scope": "Use the already computed true nineteenth-waist quartic-area Cauchy shoulder, the exact original Q64 plus all sixteen accepted complete layers, and the fixed full target. Build one C2 position interpolant and differentiate it consistently; report the independent Cauchy input-grid differences separately. Initialize the outer polynomial from the actual eight-step physical field while preserving its center, choose one fixed positive-width core with a flat-ended switch, and take new full-XYZ physical steps with both complete Gram cones and true geometric repricing. Restore every saved old working point and the new independent focal feet. Do not rerun either Cauchy trajectory, any of the old eight physical steps or sixteen material steps, and do not inherit the old continuous tube."
+  "scope": "Use the already computed true nineteenth-waist quartic-area Cauchy shoulder, the exact original Q64 plus all sixteen accepted complete layers, and the fixed full target. Build one C2 position interpolant and differentiate it consistently; report the independent Cauchy input-grid differences separately. Initialize the outer polynomial from the actual eight-step physical field while preserving its center, choose one fixed positive-width core with a flat-ended switch, and take new full-XYZ physical steps with both complete Gram cones and true geometric repricing. Restore every saved old working point and the new independent focal feet. Do not rerun either Cauchy trajectory, any of the old eight physical steps or sixteen material steps, and do not inherit the old continuous tube.",
+  "input_boundary_projection": "The exact cylindrical initial six-jet is imposed literally; the original numerical inverse-curvature residual is recorded slot by slot and included in the Cauchy interpolation error. The failed prior run performed zero physical proposals."
 }
