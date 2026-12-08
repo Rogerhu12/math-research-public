@@ -43,3 +43,13 @@ R1268–R1274 保存全 $K_2$ 类、固定域下降及原二阶修正项。R1278
 补充实际同步：2026-12-07 23:42:39 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **3e7efca60058fc7d0e185d53f054b2f0256816f2**，相对ab123bcb两README diff空。非快进时立即rebase重试。
 
 补充实际同步：2026-12-07 23:45:49 UTC 推送前实际 git pull --rebase --autostash 完成；本次已读 origin/main **12b9f7ef8391dcdc155fc3b92304491e953635d4**，相对3e7efca6两README diff空。非快进时立即rebase重试。
+
+## 2026-12-08 持续推进与已推送新源稿
+
+执行端自 2026-12-07 23:48 UTC 后持续 502；已有 R1307–R1315 原稿及其完整证明保存在本会话工作区的 global-pending、audit-pending、literature-pending，恢复后从这些原文补交，不根据摘要重建。R1307、R1308、R1309、R1310、R1311、R1312、R1313、R1314 已逐式核审；R1315 四固定扭曲仍待完整核审。R1316 为同一立方原曲线在普通素数处的完整 Heegner 比、Katz 比平方及 Serre–Tate 矩，正在独立交叉核审。正式目录尚未登记这些编号；不得据预留编号误称目标完成。
+
+R1317 已审源稿：[canonical Frobenius 与固定权十四](notes/2026-12-08-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)，提交 4f586f034ff46bd162594692c5a5457622f6165d，10176 字节，已在不可变提交逐字回读。它把原第三位精确写成 canonical ordinary Frobenius 两个读数的负部之差，再由 Cartier 返回同一固定细水平的权十四形式；原标记的二阶 jet 才是原通常 Sha 门，整个向量非零不能替代该指定读数非零。
+
+R1318 已审源稿：[两个各自球周期极限](notes/2026-12-08-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md)，提交 5a279a2be8c81179068f476a14fd1165906b6c82，8937 字节，已在不可变提交逐字回读。两单期分别有一阶权极限且独立于合规 tame 割法；完整两端旋转仍只给原和的标量倍，不能伪造第二个算术消失行。无穷素数上的原和非消失仍开。
+
+补充实际同步：2026-12-08 00:09:48 UTC，source synchronization run 27（run 47951170004，job 147089342001）实际执行 blob:none sparse clone、git fetch 上次已读提交及 git pull --rebase origin main；本次已读 origin/main **5c46255d86e81631ade449cddee5c4431e9011c6**。相对 12b9f7ef8391dcdc155fc3b92304491e953635d4 的根 README 与课题 README diff 均为空；根 blob b9484a599d60e395cafa7258690df32bca330fc2、课题 blob b886e004cde6a04de19351954aca986d939db3bb。完整日志已亲读；课题占 81M。下次实际 pull 不晚于 2026-12-08 01:09:48 UTC。
