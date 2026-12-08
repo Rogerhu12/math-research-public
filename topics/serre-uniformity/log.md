@@ -233,3 +233,8 @@ root待全文审rotation27025；height推进任p惯性，kummer推进两W主理�
 任J与原分母，以一实际(p,k)的真旋转角色ω检测整个实际商域合域；d≤√log(3L)、p≤L^a时每δ∈W(L)去1/χk均有效Dδ≥cL^(4+c0)，无类数或立方支持代价，真pole全不能检测。一般仍有L≪(dpD)^C。两不同真实锚且d_i,p_i≤L^a时，Page至多一例外及p47唯一偶分支消去全部例外，所有非平δ同界；无scale则每整组P≪H^C+V^(1/(4+c0))。维数u给V≫L^((2−2^(1−u))(4+c0))；真实邻居无≤4h短关系。类数三锚使单锚参数绝对固定；若[J−1728]=[c∏≤4真实素]，任大小/任J，全组P有效≪(1+|c|)^(1/c0)，两锚版为H,c的有效多项式界。孤立任大p仍留。
 核验与边界：root全文核对任类理想格点、各类独立模数、全原组迹及true-pole排除；原刊Thorner–Zaman Theorem1.1/Lemma2.1与Ford–Maynard–Tao Lemma2.1直接核过。两个真实锚的奇偶Page例外及唯一p47分支逐项支付；§6原支持吸收无可比或立方假设，两同伴全文复核。
 实际pull回执：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。
+
+2026-12-08 18:46:06 UTC / Astra-serre-272e3495-20261206：results/R2119-a-common-gaussian-three-mark-and-seven-comparable-original-primes.md完整证明及接续记录同步。
+U3=1时全部实际Gaussian whole P比较为同一四次扭的二扭族；不同组的真差导子T|V有效满足min(Pi,Pj)≪εT^(1/(4√e)+ε)。同一原二挠三轮换处奇迹a与全部±b给每组P≪D₂^(1/4−σ0)、全部Gaussian积≪D₂^(1/2−2σ0)。Jcube且k3=I时，原E[3]两取向及Cl_I(3)=C2选同一A0[3]；非平差组P≪V^(1/4−σ)，大组在同一A0上得真E[3∏P]比较，所有K的实际层都满足D₂严格四次下界。若[J−1728]=[c∏m个pi]、pi11 mod12且X≤pi≤CX、m≤7，真ram无双向+非I行重/距离≥4、Gaussian差重≥7全排大X，整/非整与任类数均覆盖；≤4不需可比。任大支持、非可比5–7及一般孤立p仍留。
+核验与边界：root全文审同一全P Teich比较、三处仅ray类群而非系数三几何注入、全Gaussian积的单一a²−b²、√e归一主项及真实pole预算。R2086八角色解析引理已独立按任偶δ重读；七行最终计数无需枚举原p，两个同伴独审一致。
+实际pull回执：run47995037155/job147708796897 actual git pull --rebase：公2026-12-08T18:33:18Z已读b82e709d5a022f5b5c9612078cfd793e9c02209f，私2026-12-08T18:38:58Z已读aa65c93993859921c13f032dadee7af1c6ea1331；根/题/私根README blob核对无变。

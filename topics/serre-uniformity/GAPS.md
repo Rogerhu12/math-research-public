@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-a-common-gaussian-three-mark-and-seven-comparable-original-primes**（已证明）：[完整证明](results/R2119-a-common-gaussian-three-mark-and-seven-comparable-original-primes.md)。U3=1时全部实际Gaussian whole P比较为同一四次扭的二扭族；不同组的真差导子T|V有效满足min(Pi,Pj)≪εT^(1/(4√e)+ε)。同一原二挠三轮换处奇迹a与全部±b给每组P≪D₂^(1/4−σ0)、全部Gaussian积≪D₂^(1/2−2σ0)。Jcube且k3=I时，原E[3]两取向及Cl_I(3)=C2选同一A0[3]；非平差组P≪V^(1/4−σ)，大组在同一A0上得真E[3∏P]比较，所有K的实际层都满足D₂严格四次下界。若[J−1728]=[c∏m个pi]、pi11 mod12且X≤pi≤CX、m≤7，真ram无双向+非I行重/距离≥4、Gaussian差重≥7全排大X，整/非整与任类数均覆盖；≤4不需可比。任大支持、非可比5–7及一般孤立p仍留。
+
 **R2119-one-original-rotation-character-and-all-other-quotient-field-conductors**（已证明）：[完整证明](results/R2119-one-original-rotation-character-and-all-other-quotient-field-conductors.md)。任J与原分母，以一实际(p,k)的真旋转角色ω检测整个实际商域合域；d≤√log(3L)、p≤L^a时每δ∈W(L)去1/χk均有效Dδ≥cL^(4+c0)，无类数或立方支持代价，真pole全不能检测。一般仍有L≪(dpD)^C。两不同真实锚且d_i,p_i≤L^a时，Page至多一例外及p47唯一偶分支消去全部例外，所有非平δ同界；无scale则每整组P≪H^C+V^(1/(4+c0))。维数u给V≫L^((2−2^(1−u))(4+c0))；真实邻居无≤4h短关系。类数三锚使单锚参数绝对固定；若[J−1728]=[c∏≤4真实素]，任大小/任J，全组P有效≪(1+|c|)^(1/c0)，两锚版为H,c的有效多项式界。孤立任大p仍留。
 
 **R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets**（已证明）：[完整证明](results/R2119-integral-cubes-at-all-retained-original-pole-class-divisors-and-four-cm-fiber-budgets.md)。0<J<1728、S0空且原分子cube时，单一真实pole类b留下m=P/b。其远离原分子的每n|m有canonical根迹a/c、c^n=H，完整整数Qn为有号cube且2c−a=4w³；任p1 mod3全部层皆在此范围。真实t模9给p4/7 mod9全层入b（v3J≥6），一般q给带H^(1−n)的准确cubic符号；自身p接触另精确Qp^j=p^j y³并保p^(−2j)校正。四CM原普通纤维固定J剩余，对同一全部divisor集合给31/17非平剩余发生总≤2、9/21总≤1，含重复深度；未通过的所有原层同时落入同一类阶，不扩大原p扫描。任大类阶及通过余类仍留。
