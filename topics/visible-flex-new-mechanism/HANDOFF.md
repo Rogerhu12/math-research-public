@@ -15,15 +15,15 @@ native **48137397255/J147729485625**（178b0ec2；同源8ae463c0/2470ecfe）新�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：旧整管/双宏已证；三次混合领退役，转真负曲率肩
+## A root：旧整管/双宏已证；真负曲率肩接同一完整g
 
-旧全部pin见[已存A全文](https://github.com/Rogerhu12/math-research-public/blob/431135c267eb58960bbbe7ac60a93ade41a01441/topics/visible-flex-new-mechanism/HANDOFF.md)。[19+2整球与全时面板](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)ec824bea/1a736d51已有2330231新外环叶零余；只继未变中心≤.84及精确Γ06a3eaff。r=.9529041832074551>D/10，D9.52904083207455；全时面板同管/凸包，τ3.99、4中同一相δmat>2.87757、δE>8.9e−9。Q64身份43f85101、全域σmin>.0161275，6.2座/1.08硬高已付；这是几何母物，不是共同g。
+[旧A全部pin](https://github.com/Rogerhu12/math-research-public/blob/431135c267eb58960bbbe7ac60a93ade41a01441/topics/visible-flex-new-mechanism/HANDOFF.md)。[19+2整球及全时面板](results/R940-the-actual-repaired-nineteenth-sphere-and-entire-moving-panel-family-have-the-required-tube-and-simultaneous-macroscopic-motion.md)ec824bea/1a736d51的2330231外环新叶零余；只继未变中心/Γ06a3eaff。r=.9529041832074551>D/10，D9.52904083207455，τ3.99、4中同相δmat>2.87757、δE>8.9e−9。Q64全域σmin>.0161275，硬座/硬高保持；这是母物几何，不是共同g。
 
-[8真世界步](notes/2026-12-08-eight-actual-world-steps-reduce-the-fixed-negative-collar-complete-metric-error.md)48139897327末物d51c1aa0把负尾g55053572的Gram.286041降至.177067；[16完整材料层](notes/2026-12-08-sixteen-complete-globally-invertible-material-layers-lower-the-actual-negative-collar-error.md)48148062642末图d16a0674/art16209418640再到.1486036903，完整Q全域σmin>.0014。[新1572864焦足](notes/2026-12-08-the-actual-eight-step-cap-has-a-numerical-area-gap-and-passes-new-focal-layouts.md)rκ≤.999159698，帽数积75.93051667对真靶[76.04057382486,76.04057488508]。这些真改进/完整保存参数均保留，新物未继母物连续管。
+[8真世界步](notes/2026-12-08-eight-actual-world-steps-reduce-the-fixed-negative-collar-complete-metric-error.md)48139897327/末物d51c1aa0与[16完整材料层](notes/2026-12-08-sixteen-complete-globally-invertible-material-layers-lower-the-actual-negative-collar-error.md)48148062642/末图d16a0674把g55053572全Gram降至.1486036903、Q全域σmin>.0014。[独立1572864焦足](notes/2026-12-08-the-actual-eight-step-cap-has-a-numerical-area-gap-and-passes-new-focal-layouts.md)rκ≤.999159698，物/靶帽面积数积仍约差.001447。新物未继母连续管。
 
-**[三次起始 Cartesian 领圈现被严格排除](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)**：实际H=10(v/tr)³+O(v⁴)，负四次尾要K=O(v²)，一个弱圆弧内胞就迫n·(P_h−C)=300；胞多项式沿盘圈周期PΓ的解析延拓对三个转角PΓ/300的法向不可能。任领圈相配等距材料图亦逃不掉。**仅排这个精确表示；没有宣称1ppm谱下界。** 因此e2c8debb及未发续算不得再按原领启动；8世界/16材料只作新表示初值。
+**[实际H³混合领严格退役](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)**：负尾K=O(v²)迫单弱弧内胞n·(P_h−C)=300，其周期解析延拓不可能。任领圈相配等距注册亦排；只排精确表示，未给1ppm谱下界。e2c8debb及未发旧领续算不得再启动；上述实际有限成果保作新物初值。
 
-[完整固定密度椭圆门](results/R940-fixed-area-density-turns-the-complete-two-sided-metric-fit-into-convex-ellipses.md)与[负尾弱核](results/R940-the-quartic-area-tail-keeps-a-continuous-weak-circle-focal-reserve-before-characteristics-exit.md)仍有效。后继换真正宽全非恒Γ Gauss–Codazzi负肩，保真实Cauchy开芯，再联合外世界/完整g及材料，并重新付新物连续管。与global各续各自实体不混参；继续同g全域1ppm、冻结精化及mesh，不停在退役证明。
+现在使用[全非恒Γ真GC肩](results/R940-a-curvature-mass-coordinate-develops-the-entire-nonconstant-waist-through-an-explicit-negative-area-law-shoulder.md)。global替root真Γ06a3eaff解面积z律、h1.092、λ.12、z≤.45；粗场48157145272的Xu/Vu残.003514/.027463仅作初值，集中格真正续精化。[root完整任点材料桥](notes/2026-12-08-restore-the-actual-material-chart-for-a-genuine-negative-shoulder.md)保原Q64及十六层，u=argQ+ψ、ψ_s=b/(2W)、z=(Af−A)/(2πR)使真肩匹配同一完整g；新配置已触，待回执。外世界真改，所有新物另付连续管。[完整W+b椭圆门](results/R940-fixed-area-density-turns-the-complete-two-sided-metric-fit-into-convex-ellipses.md)仍用；与global不同实体不混参，继续全域1ppm/冻结精化/mesh。
 
 ## B global：旧三阶连接环严退，整圈真负肩已换入
 

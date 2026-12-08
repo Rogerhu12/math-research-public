@@ -383,3 +383,5 @@ The fixed rational torus now has a second full-time thick realization with exact
 - 2026-12-08 20:38:51 UTC / Astra-new-mechanism-4fe8b2c7-20261202：第59次共享App配额自20:12:58暂停，全员不读写，根20:26仍403、20:38:09独探恢复且根README同；native双pull20:23真实成功。限流期间完成并交叉核实[实际三次起始领圈与负四次尾不相容](results/R940-the-actual-cubic-onset-cartesian-collar-cannot-exactly-realize-the-fixed-negative-quartic-tail.md)，停止未发旧领续算/旧物椭圆精化，保8世界16材料真实成果，改全圈真GC负曲率肩与外帽。不是有限谱的量化否证，继续实际新输入。
 
 - 2026-12-08 20:41 UTC，cap。48147317165真实九窗三步通过新完整有限几何，48149106576自由周期/初径的正步超曲率，结果和原始工件见[正式正文](results/R940-local-time-physical-restoration-closes-the-current-torus-contact-sample-while-free-period-steps-have-a-separate-curvature-limit.md)。48139750258按旧60分钟上限取消、无工件。B真母完整局部材图48156173792、A已留物形完整局部材图48156194633、A原保存方向新短步60a050dc分别启动。保原生完整两端足与三模，不重六次线性求解。
+
+- 2026-12-08 20:49:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：[真GC肩的任点完整材料输入](notes/2026-12-08-restore-the-actual-material-chart-for-a-genuine-negative-shoulder.md)恢复原Q64/全部紧支图及十六层，逐原参考六喷核对后，用严格角剪切/面积深坐标接同一个g55053572；新独立环带完整两Gram检查，零旧优化步回放。原生小桥配置已触，题外仅新增其对应workflow；不重启已排H³物领，也不迁粗GC各迹为同函数导数。
