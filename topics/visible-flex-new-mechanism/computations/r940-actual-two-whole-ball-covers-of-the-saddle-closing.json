@@ -1,0 +1,13 @@
+{
+  "source": "8455ac5749389adc69b81da53f94f4144c7f5878",
+  "whole_physical_source": 16114161956,
+  "whole_gamma_and_T": 16121022029,
+  "whole_toroidal_wings": 16121649156,
+  "true_two_contact_curve": 16123997385,
+  "actual_unresolved_boundary_run": 47963308284,
+  "r": 0.482,
+  "level": 0.972,
+  "diameter": 4.82,
+  "maximal_undecided_cubes": 54660,
+  "criterion": "B(x,r) contained in open L-neighborhood of true core and in open 2r-neighborhood of true Gamma implies x belongs to the closing but to no closed interior r-ball."
+}
