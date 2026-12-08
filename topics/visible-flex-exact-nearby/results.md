@@ -93,3 +93,5 @@ R580新增[同锚完整κ外源/KW](notes/2026-12-07-e68bc6c3-R580-complete-exte
 
 - **R590 已证明**：[同一47完整材料经向零与真实规定旋转](results/R590-forty-seven-complete-material-meridians-at-the-physical-rotation-lock.md)（b4d7020f）：连续ξ同伦、原两完整polar图/ηκ/gauges，|ξ*|<2.307967047e−7、E*<2.989e−11；剩余角和κ仍待完整闭根。
 - **R591 已证明**：[新47模态旋转根的完整物理signed相位](results/R591-the-signed-physical-phase-at-the-forty-seven-mode-rotation-root.md)：两移动对齐帽和23177中间闭格，.69252788056<b<.70718570481；含旧整数箱，故同点全j主弦乘j>.5714555。新解析labels和全匹配分别续付。
+
+- **R592 物理解析坐标已证明**：[同一P46旋转根的完整物理回转及解析共轭](results/R592-analytic-characteristic-coordinates-at-the-forty-seven-mode-rotation-root.md)735a5931。新.030全复域、有限cosh平方和与完整两端/体项，.0072完整H0误<8.864978e−8；h实导(.9926651,1.0073413)、二/三导<5.38/3886、解析像宽>.00384893。曲率坐标的具体组合界正在另付，未当全角逆。
