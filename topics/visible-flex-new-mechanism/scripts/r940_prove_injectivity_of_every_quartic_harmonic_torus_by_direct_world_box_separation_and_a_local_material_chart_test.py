@@ -23,21 +23,21 @@ double extent(V v){double x=0;for(I a:v)x=max(x,mag(a));return x;}
 double clocksize(const Tile&p){double v=0;for(int k=0;k<4;k++)for(int a:{0,2,5})for(int b:{0,2,5})
  v=max(v,extent(subv(p.time[k][a][b],p.time[k+1][a][b]))*4);return v;}
 ofstream leftover;
-void fine2(const Tile&a,const Tile&b,int s,int i,int j,int depth,long long loc,int&visits){
+void fine2(const Tile&a,const Tile&b,int s,int i,int j,int depth,const string&loc,int&visits){
     fines++;visits++;auto x=enclosure(a),y=enclosure(b);
     if(apart(x,y)){boxok++;return;}
     if(depth>=17||visits>600){pending++;leftover<<s<<" "<<i<<" "<<j<<" "<<depth<<" "<<loc<<"\n";return;}
     double d[5]={extent(x.u),extent(x.v),extent(y.u),extent(y.v),max(clocksize(a),clocksize(b))};
     int axis=max_element(d,d+5)-d;Tile l,h,m,q;
-    if(axis==4){cut(a,l,h,2);cut(b,m,q,2);fine2(l,m,s,i,j,depth+1,loc*16+8,visits);fine2(h,q,s,i,j,depth+1,loc*16+9,visits);}
-    else if(axis<2){cut(a,l,h,axis);fine2(l,b,s,i,j,depth+1,loc*16+2*axis,visits);fine2(h,b,s,i,j,depth+1,loc*16+2*axis+1,visits);}
-    else{cut(b,l,h,axis-2);fine2(a,l,s,i,j,depth+1,loc*16+2*axis,visits);fine2(a,h,s,i,j,depth+1,loc*16+2*axis+1,visits);}
+    if(axis==4){cut(a,l,h,2);cut(b,m,q,2);fine2(l,m,s,i,j,depth+1,loc+"8",visits);fine2(h,q,s,i,j,depth+1,loc+"9",visits);}
+    else if(axis<2){cut(a,l,h,axis);fine2(l,b,s,i,j,depth+1,loc+char(48+2*axis),visits);fine2(h,b,s,i,j,depth+1,loc+char(49+2*axis),visits);}
+    else{cut(b,l,h,axis-2);fine2(a,l,s,i,j,depth+1,loc+char(48+2*axis),visits);fine2(a,h,s,i,j,depth+1,loc+char(49+2*axis),visits);}
 }
 double sz(V v){double x=0;for(I a:v)x=max(x,a.h-a.l);return x;}
 void walk(int ai,int bi,int j){
     nodes++;const Block&a=hier[ai],&b=hier[bi];if(ai!=bi&&apart(a.a,b.a)){boxok++;return;}
     if(near_pair(a,b)){localok++;return;}
-    if(a.left<0&&b.left<0){int i=a.i*m+a.j,k=b.i*m+b.j,spent=0;fine2(all[i],all[k],j,i,k,0,0,spent);return;}
+    if(a.left<0&&b.left<0){int i=a.i*m+a.j,k=b.i*m+b.j,spent=0;fine2(all[i],all[k],j,i,k,0,"s",spent);return;}
     if(ai==bi){walk(a.left,a.left,j);walk(a.left,a.right,j);walk(a.right,a.right,j);return;}
     if(a.left>=0&&(b.left<0||sz(a.a.x)>=sz(b.a.x))){walk(a.left,bi,j);walk(a.right,bi,j);}else{walk(ai,b.left,j);walk(ai,b.right,j);}
 }
