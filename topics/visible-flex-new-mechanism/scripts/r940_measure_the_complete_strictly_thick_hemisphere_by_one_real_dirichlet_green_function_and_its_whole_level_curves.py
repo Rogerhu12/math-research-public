@@ -22,12 +22,15 @@ def emit(tag,**data):
 
 
 class PhysicalHemisphere:
-    def __init__(self,obj,na,rows,step):
+    def __init__(self,obj,na,rows,step,meridional_rows=None):
         self.obj=obj;self.P=obj.period;self.na=na;ds=self.P/na
         s=np.arange(na)*ds
         self.ys=np.unique(np.r_[np.linspace(0,obj.strip_start,rows),np.linspace(obj.strip_start,obj.strip_start+obj.strip_width,rows//3),
                   obj.H, obj.H+obj.epsilon,obj.H+np.linspace(obj.epsilon,obj.fillet_length-obj.epsilon,rows),
                   obj.H+obj.fillet_length])
+        if meridional_rows is not None:
+            self.ys=np.asarray(meridional_rows,dtype=float)
+            if self.ys[0]!=0 or np.any(np.diff(self.ys)<=0):raise ValueError("meridional stations must increase from zero")
         self.f=[];self.kind=[];self.Xref=[]
         ids=np.arange(len(self.ys)*na).reshape(-1,na)
         def append(face, xy, kind):
