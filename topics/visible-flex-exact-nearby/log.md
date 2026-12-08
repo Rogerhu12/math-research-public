@@ -25,3 +25,9 @@ e75120f4/ecd38e30和be689c34/aaa4c67d/a92f26a2只归档与未改兄弟逐字可�
 新南145单列/北旧73重价给全pressure H−1/3 .170992380/.445134，1c74ee97闭旧literal端点五真sign；c63b3bf9完整残差揭旧1152余谱漏。c89209c4的两新cap adaptive run48177949606已成，正2048/反4096，真全残差与系数费继续。全域resume48178212446复用26成功仅补76缺；ca42ae33新全4119径源保全部原355/phase/帽/控制。
 题外新增.github/workflows/exact-nearby-e68-{r623-wide-south,r623-north-flux,r623-adaptive-cap-waves,preserve-material-sweep-inputs,r607-incoming-body-transfer,resume-material-angular-observations,all-meridian-radial-recovery}.yml，分别7908d697/1ca06438/8823ae6d/e837c0e9/2976cc5c/d2e52c7e/8a7c5475；自适应e448ff0只修首次科学前注入名冲突，原输入4ZIP七日保留16222497343。
 d4e23259/130ff077两exact-duplicate receipt可逐字逆恢复，净省60470B。403至22:34统一退避后恢复；22:41另wf CAS后立即native失败，22:42:28真CI pull@67d77ba555e587f7defaaab241a8b78013bd10a1双规同再推成功。H6be9179a递归保21:59完整原交接；实际规则/容量见台账。
+
+## 2026-12-08 23:48 UTC — Astra-exact-e68bc6c3-20261206
+两新自适应负试波全709/剩余谱/舍入参考残差已证，真单DWR及完整Galerkin交叉[2.6802109,6.9692250]e−6严格正；复角实常数误用经abdbd2df/c73de113修正后βF<.001565239、βR<.000825168，全部四ordered价给真condensed W跨零[−.011023967,.011033617]，不宣称完整gap。
+150c12b7/8fc21aa9真实两cut全部8槽完成：U₁.₀₁南/北.001132446/.005516120，Hss .004938299/.094669228，均未过R600门；低96已小，高97+Γ接真实cut-adjoint/正翼衰减。原全4119只补76缺图继续。root全body原20726径格可用，但单概率cell有边界遗漏，.245313临时价不立证；f9993e40/5dbf99ae改全相交闭格和径向原语，wf5850e267只补新导槽，不重旧trial。
+题外新增.github/workflows/exact-nearby-e68-{r623-local-potential,r623-adaptive-terminal-readings,r623-adaptive-body-residual,r623-actual-body-residual,r623-ordered-cap-defects,r607-whole-body-transfer,calibrated-normal-trial-observations,calibrated-cut-and-volume-observations}.yml，原提交cd5904e6/ca7c717a/0ed7203e/135b0de2/c73de113/4018b137/6e8af89b/e8cb8583，均新消费者；root同workflow后ba3b05ec/5850e267修必要初面Ball类型，新径导此前未运行。
+e576bb3f/0d2d907c及659bdd99/63f3f510/cceba04e五exact receipt归档净省137071B，d6916aa7保全原pin/hash/逐字逆/失败。23:17–23:39共享403退避，23:41及23:45 CAS后actual rebase/pull双规未变已入台账c5e6f087；原H22:46完整固定49056761。全部finite/raw零/统一非线性/同解双握仍开，持续推进。
