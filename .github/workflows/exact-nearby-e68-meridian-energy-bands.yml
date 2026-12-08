@@ -1,0 +1,59 @@
+name: Identify the physical angular peaks of two complete meridian trials
+on:
+  push:
+    paths: ['.github/workflows/exact-nearby-e68-meridian-energy-bands.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  peaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47980470665
+          github-token: ${{ github.token }}
+          pattern: meridian-zero-wave-pair-*-47980470665
+          path: ${{ runner.temp }}/cells
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          git pull --no-stat --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          pip --quiet install numpy==2.2.6
+          cd "$RUNNER_TEMP/cells"
+          python - <<'PY'
+          from fractions import Fraction as Q
+          import hashlib,json
+          from pathlib import Path
+          import numpy as np
+          inputs=sorted((json.loads(p.read_text())["first"],p.parent) for p in Path.cwd().glob('*/zero.json'))
+          if len(inputs)!=8:raise ArithmeticError("missing trial pieces")
+          sums=[[[Q(0),Q(0)] for j in range(355)] for k in (1,3)]
+          end=0
+          for start,p in inputs:
+              r=json.loads((p/'zero.json').read_text());data=p/'zero.npy'
+              if start!=end or hashlib.sha256(data.read_bytes()).hexdigest()!=r["modeSha"]:raise ValueError("changed wave data")
+              end=r["end"];a=np.load(data)
+              for n in range(2):
+                  for j in range(355):
+                      c=Q(float(a[n,0,j]));radius=Q(float(a[n,1,j]))
+                      sums[n][j][0]+=c-radius;sums[n][j][1]+=c+radius
+          if end!=4119:raise ArithmeticError("incomplete wave")
+          for test,values in zip((1,3),sums):
+              top=sorted(range(355),key=lambda j:-values[j][0])
+              if any(values[a][0]<=values[b][1] for a,b in zip(top[:5],top[1:6])):raise ValueError("rank order ambiguous")
+              print(json.dumps(dict(test=test,top=[[j,float(values[j][0]),float(values[j][1])] for j in top[:5]])))
+          PY
