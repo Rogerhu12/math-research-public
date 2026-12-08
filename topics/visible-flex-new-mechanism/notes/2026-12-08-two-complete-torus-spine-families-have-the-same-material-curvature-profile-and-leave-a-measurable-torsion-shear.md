@@ -1,5 +1,7 @@
 # Fixed material curvature on two complete changing spines
 
+**Time-continuation correction (2026-12-08).** The saved positive sixfold states at 13/24 and 14/24 force a tangent cusp between them when the stated positive material curvature is held fixed. The sampled states and their finite measurements are retained. A different continuous clock has now been constructed and evaluated. [Signed proof and new closed spines](../results/R940-a-tangent-cusp-separates-two-saved-fixed-curvature-states-and-a-smooth-unwinding-torus-clock-crosses-the-same-time-window.md).
+
 Starting from the [spherical-space-curve torus](../results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md), hold the entire function $\kappa_0(s)$ of initial longitudinal arclength. At a phase $h$ take a spherical tangent field by normalizing
 \[
 (-\sin t-3a\sin3t,\ \cos t-3a\cos3t,\
