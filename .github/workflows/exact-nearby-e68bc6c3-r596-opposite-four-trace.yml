@@ -1,0 +1,71 @@
+name: Four physical trace profiles on both actual characteristic directions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68bc6c3-r596-opposite-four-trace.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  probes:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Pull both rules and the signed compact consumer
+        run: |
+          git clone --filter=blob:none --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git work
+          cd work
+          git sparse-checkout init --no-cone
+          d=/topics/visible-flex-exact-nearby/notes
+          git sparse-checkout set '/README.md' '/topics/visible-flex-exact-nearby/README.md' "$d/r508_physical_material_integral/matched_compact_condensation.py" "$d/r508_physical_material_integral/matched_physical_null_charts.py" "$d/r508_physical_material_integral/matched_null_chart_defects.py" "$d/r508_physical_material_integral/matched_opposite_principal.py" "$d/r508_physical_material_integral/matched_opposite_triangle.py" "$d/r508_physical_material_integral/matched_opposite_weight.py" "$d/r508_physical_material_integral/matched_opposite_four_traces.py" "$d/r508_physical_material_integral/material_terminal_directed.py" "$d/r508_physical_material_integral/r508_material_scalar.py"
+          git checkout main
+          git pull --rebase origin main
+          date -u +%Y-%m-%dT%H:%M:%S.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+      - name: Locate the signed cubics and consume each required original shard once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir bank out
+          python -m pip install --only-binary=:all: numpy==2.2.6 -q
+          d=work/topics/visible-flex-exact-nearby/notes
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16136787984/zip > layout.zip
+          echo '12591a041d203d3b0d1c198e31c0a2ed7e663388e24fa938a7017bfd74ed8549  layout.zip' | sha256sum -c
+          unzip -jo layout.zip compact-runs.json
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16107629334/zip > clock.zip
+          unzip -jo clock.zip '*all-clock.ndjson'
+          echo '279e53c1f37d8317e61f2ac62dfe4720a554c3f44d3c6eeb85e47e3b2662af6a  all-clock.ndjson' | sha256sum -c
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16151150791/zip > chart.zip
+          echo 'e87f40acd03086ac7304771e96e2dd981e6e7f99f16805dfb2544e9d9f264924  chart.zip' | sha256sum -c
+          unzip -jo chart.zip '*graded-physical-charts.npz'
+          gh api 'repos/Rogerhu12/math-research-public/actions/runs/47927124421/artifacts?per_page=100' > inventory.json
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess,numpy as np
+          ts=np.load('graded-physical-charts.npz')['nodes']; n=len(ts)-1; p=${{ matrix.part }}
+          L,R=ts[n*p//8],ts[n*(p+1)//8]
+          lookup={a['name']:a for a in json.load(open('inventory.json'))['artifacts']}
+          for name in sorted({r[0] for r in json.load(open('compact-runs.json')) if r[3]>L and r[2]<R}):
+              idx=int(pathlib.Path(name).stem.rsplit('-',1)[-1])
+              a=lookup[f'material-eight-shard-{idx}-47927124421']
+              path=pathlib.Path('bank')/name
+              with path.open('wb') as f:
+                  subprocess.run(['gh','api',f"repos/Rogerhu12/math-research-public/actions/artifacts/{a['id']}/zip"],stdout=f,check=True)
+              if 'sha256:'+hashlib.sha256(path.read_bytes()).hexdigest()!=a['digest']:
+                  raise ValueError('archive mismatch')
+          PY
+          OPENBLAS_NUM_THREADS=1 python "$d/r508_physical_material_integral/matched_opposite_four_traces.py" . ${{ matrix.part }} | tee out/summary.json
+          sha256sum out/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-trace-opposite-${{ matrix.part }}
+          path: out/
+          retention-days: 2
