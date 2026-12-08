@@ -35,3 +35,5 @@ Use the complete physical torus to seek one fixed spatial metric at every materi
 任一路都必须在同一对象上取得完整共同g、全时厚度、同一时刻的材料幅与像改变。随后固定g/参数/材料钟/时段，做独立空间和时间精化并控制全部未采点，连续两号法球余量与覆盖误全部付清。最后实际网格与复现文件按README验收。预算、环境故障或某分支失败都不是停点，保留回执并改输入继续。
 
 完整历史从[本轮之前的HANDOFF](notes/2026-12-07-handoff-before-the-complete-capsule-and-two-mode-gauss-branches.md)、results.md及其归档索引续读；已登记结论不重做。最新实际run、工件、规则已读SHA和原生真pull记录在HANDOFF。
+
+- 2026-12-08：39 joint已保18667/12358站和316实际朝向面，log .2170543931/Gram .2424116789；仅续39新锥（5d1fdd95），原真面门全保，连续共同g/管仍待。见[实际39末场](notes/2026-12-08-two-true-face-constrained-steps-retain-the-complete-thirty-ninth-sphere.md)。

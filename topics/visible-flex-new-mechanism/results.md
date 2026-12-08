@@ -135,3 +135,5 @@
 - [定曲域应力与两网真实双向变形差分](results/R940-the-curved-closed-Green-load-at-the-fourteenth-physical-sphere-passes-two-independent-deformation-checks.md)。两完整世界应力场已存，固定第14物导误低于3e−9；旧试验图实有反面。
 
 - [Three true coframe-driven shape corrections after geometric repair of the four-step cropped torus](results/R940-the-returned-four-step-torus-recovers-geometric-slack-and-accepts-three-exact-coframe-driven-world-updates.md).
+
+- [2026-12-08：五新锥、两真取向受限步，完整第39球](notes/2026-12-08-two-true-face-constrained-steps-retain-the-complete-thirty-ninth-sphere.md)；log .2170543931、Gram .2424116789，316面/18667×12358站全保，NumericalError不改记成功。
