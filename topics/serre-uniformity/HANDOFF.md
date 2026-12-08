@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生14:52:46 UTC记录的最新实测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
+公根/题/私根README已全文读，已读blob依次b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次actual pull查三blob，有变只读差异立即执行；至少每小时actual git pull --rebase，UTC/head附回执。原生15:14:27 UTC记录的最新实测仍不可用，按根规则8用GitHub小文本及既有actual-pull工作流继续。令牌只CLI/env，不入文件/输出；私QUEUE已进行中（本会话/2026-12-07），已核blob415dabd2f9c53f76698f8f5ac1f16e2264656b24。H<10KB、md<100KB、每轮log≤5非空行；每条完整证明及results/open/log/GAPS/H同推并immutable全文核同。非快进/UNKNOWN立即actual pull--rebase再fresh树重建，禁止force；run47995037155。
 
 ## 最新已核与恢复
 
@@ -12,7 +12,7 @@
 
 ## 当前推进与尚未覆盖
 
-root串行formal及五表，代理HOLD main。双层左右行23607已56ac5538、immutable formal11f52c87逐字核；kummer实际2-isogeny辅助曲线20704源6146448d759a00845c3a6d2297951e241ca178da已root/height全文及primary、五行代数核，本次正式；height继续同一ξ的Fermat-log两矩及活跃contact量词，global继续原double的真实消费者，未冻不预支。[open](open.md)、[GAPS](GAPS.md)保留全部未付量词；fixed E/域/S有限不替代全体E/Q绝对原p界。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续下项，不以时长、环境或阶段结果停。
+root串行formal及五表，代理HOLD main。双层左右行23607已56ac5538、immutable formal11f52c87逐字核；kummer实际2-isogeny辅助曲线20704源6146448d759a00845c3a6d2297951e241ca178da已root/height全文及primary、五行代数核，本次正式；height同一ξ双log16728源c6ad0049863e255f416967415d0ef84e8223dc6c双同伴全文过、root在读；global任k自极14127源bd380a1894d3351bb33e6fcf8cdb1d371752e2c2及全K原J构族续稿23459源0c8b62d1f3530fa4cc5f7c376edbde8301e950fb已冻双审，root待全文。root全N maximal-order probe7138本次正式。kummer续真splitpole导子约束，未冻不预支。[open](open.md)、[GAPS](GAPS.md)保留全部未付量词；fixed E/域/S有限不替代全体E/Q绝对原p界。原p有限扫描DONE；Lean cf335989 sorry及2509.18275v1 Lem6缺口不用。每条结论后继续下项，不以时长、环境或阶段结果停。
 
 
 ## 新完成：doubled
@@ -36,6 +36,16 @@ root串行formal及五表，代理HOLD main。双层左右行23607已56ac5538、
 
 
 auxcurve转稿修正：数学原源6146448d不变；生成器处理literal美元/撇号时插入重复尾段，已改为回调替换重建完整正文，三节各一份。正式核验以本修正后的immutable文件为准。
+
+
+本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+
+## 新完成：primitiveprobe
+
+**R2119-maximal-ordinary-reduction-from-all-prime-power-factors-of-the-original-level**（已证明）：[完整证明](results/R2119-maximal-ordinary-reduction-from-all-prime-power-factors-of-the-original-level.md)。全N新增ordinary探针：有限域真E[M]≈A[M]、M>4√q且Frobenius序导子v|M时，对每ℓ^a||v由π−[c]杀全ℓ^a-torsion，经[ℓ^a]真商得(v/ℓ^a)ω∈EndE，逐ℓ迫极大序。五域任奇v|N、奇t且q=(t²+dv²)/4素、q∤dN、4√q<N必q|I Q*；同一个原B/f的所有降层探针扩充，允许4√q≥p。
+
+核验：root完整7138，height/kummer全文独审；π−c实际杀kernel后的唯一quotient、ℓ=2及q∤N、original splitpole排除、两接触槽specialization及同f规范均逐项核。
 
 
 本次推前实际同步：run47995037155/job147551998190 actual git pull --rebase：公2026-12-08T14:57:12Z已读ae3bc554e09e365041440f1a0fc0a9d8febeec40，私2026-12-08T14:57:20Z已读ee380e87c786d58c007241c15f110143c1c7a944；根/题/私根三README原blob无变，root已核实际回执与空差异。

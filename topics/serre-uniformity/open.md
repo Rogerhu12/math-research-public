@@ -6,6 +6,8 @@
 
 ## 已付的新消费者
 
+**R2119-maximal-ordinary-reduction-from-all-prime-power-factors-of-the-original-level**（已证明）：[完整证明](results/R2119-maximal-ordinary-reduction-from-all-prime-power-factors-of-the-original-level.md)。全N新增ordinary探针：有限域真E[M]≈A[M]、M>4√q且Frobenius序导子v|M时，对每ℓ^a||v由π−[c]杀全ℓ^a-torsion，经[ℓ^a]真商得(v/ℓ^a)ω∈EndE，逐ℓ迫极大序。五域任奇v|N、奇t且q=(t²+dv²)/4素、q∤dN、4√q<N必q|I Q*；同一个原B/f的所有降层探针扩充，允许4√q≥p。
+
 **R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes**（已证明）：[完整证明](results/R2119-a-rational-two-isogeny-at-the-original-poles-and-mandatory-residual-conductor-primes.md)。真ξ定义B:y²=x³−Tx²+Q*x，∆B=−16dI²(Q*)²、真有理2-isogeny且非CM，Lemos给全p>37满像。五行整恒等式使每个原pole精确v(jB−jA)=vG，惰trace0、裂全P Frob=±I。固定q_d=5,7,13,19,43由trace-maximal order及六槽centralizer必除I Q*；若q_d不在真p-free奇支撑D_p，Ribet同f得p≤(q_d+1+2√q_d)^dim S₂(256D_p)，含p位finite-flat及p|D_p另项。固定容器给同一有限新形式/大p有理2-tors曲线表，全P另由Hermite有限表。
 
 **R2119-one-doubled-ray-character-on-all-ordinary-contacts-and-actual-shallow-poles**（已证明）：[完整证明](results/R2119-one-doubled-ray-character-on-all-ordinary-contacts-and-actual-shallow-poles.md)。原h层的真double角色经有限平坦商付p惯性，给全部真实浅pole同一primitive左行Σp^{h−e_r}c_r L_r(π/π̄)=24(1−π̄/π)Nb/(P√−d·δ) modP，连同同ξ右行Lm=cusp值。全u≥2h及指定普通列须有全坐标非零左核；collective一次计semilinear集合使Q*至少H/3−O(H/T_j)质量满足u≥2h−2j+2或真shallow residue非零。射线素+原参数CRT的真contact可强迫另一个一阶浅pole，任多深pole仍允许。
