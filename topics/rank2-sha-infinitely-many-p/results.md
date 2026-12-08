@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1409（两原质量的完整非挠等值纤维与真质量加权子球对数积分）**。固定比U的degree162纤维由六重原点和156个简单非挠点构成，有限点单一G_Q及G_K轨；两个指定MW有理标值整纤维亦全非挠，模7/17给26次不可约证书。证明原无权每层trace独立及不消失，并在同一物理位付完整原b_B权、真实父子相位与log积分，所有深度除有界坏父外估值恰h+k。完整总矩保留两种原权和同阶项；新非挠极在乘回差行质量后一阶逐点消去，尚未排除全原Mellin相消。[完整证明](results/R1409-the-non-torsion-equality-fiber-and-the-original-mass-weighted-logarithmic-child-integrals.md)。
+
 - **R1408（两个原超奇异theta截面的整角商与联合CM图上的超越独立）**。在同一degree360物理线中，以固定二挠平移rigidification构造整角商；联合formal CM图的两投影满射、不同极化及有界分歧证明全部角multiplier线性独立，进而两个原角商在联合函数域代数闭包上线性独立、比值超越。证明只给整个整germ非零，未给首单位指标界或原Mellin一阶非零；无穷不同研究素数的通常Sha有限性仍待证明。[完整证明](results/R1408-the-integral-angular-quotients-of-the-two-original-supersingular-theta-sections.md)。
 
 - **R1407（固定三挠点上的两原整Serre类与完整双覆盖去极判据）**。在完整degree2原测试空间上精确保留两个degree360轴及12、−6真实缩放；其Serre对偶由同两固定三挠点的整主部给出。最高极相消，p极由真实f^p消去，全部余极经固定二重覆盖化为两个严格充要条件。修订源说明早期漏6且逐式重算；非零极项不冒充类非零，原两类在无穷研究素数不同时消失仍待证明。[完整证明](results/R1407-the-two-original-serre-classes-at-the-fixed-three-division-points.md)。
