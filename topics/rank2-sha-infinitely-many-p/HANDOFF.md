@@ -21,3 +21,9 @@ run39=48077150016/job147515049147完整日志已实读，正式R1412提交42c036
 R1412完整全型补篇现a9e186e2e6585cb54eab08d23bc84e4420700bb4（blob420016fa977afe1c5bb53131326ec995271a9189，逐字回读）：仅将D行固定乘5^(n/2)，两型使用同一固定行列式U_I(2(p−(−3/p))h)。普通全体充分大好素数由同一E1的MST c=0整sigma给原有界测度，完整非单位矩误差p^n，两次塔极限迫unit Mellin常数及首导精确零；两/三行共同bad仍迫5/9阶整门，惯型保全部carry修正。根及独审通过，尚未给无穷p的低估值。
 
 D×D的完整四项源d6ba5e48963ab861a27416736815097b1eeea5d9（f12182642eb35a5f7a3067623bcf95714bd332fa）已根及两peer审读；CI48076404370/job147512464081实读确认三对rankzero中央质量全非零且原D′为rank2，四项含完整dyadic奇块。待正式登记；继续其高阶相消及原固定行列式的研究位赋值。14:05原生终端仍502，13:19旧准备补丁保全义务见完整归档。
+
+### R1413：双原高二进向量的完整四乘积与偶极原检验
+
+原degree72 D行精确给mass-centered 1/x检验；完整双高输入经2处反对称奇块、3处27项及5处真Gram收缩，留下两even和两odd产品，四个系数全非零。严格Actions证书证明三对rankzero中心质量各非零且精确相消；被2处杀掉的第五候选不保留。各高阶项仍须合算，未把原D bad条件分别传给三对rankzero。[完整证明](results/R1413-the-four-complete-products-of-the-two-high-dyadic-rows-and-the-even-serre-test.md)。
+
+实际同步：2026-12-08 14:10:22 UTC，Actions run 48078233002 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7b36b0a1d721d8fe66f4dca7a7f51c2ce6579f07**；相对前次已读提交，根 README 与本课题 README diff 均为空。

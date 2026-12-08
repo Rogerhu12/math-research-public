@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1413（双原高二进向量的完整四乘积与偶极原检验）**。原degree72 D行精确给mass-centered 1/x检验；完整双高输入经2处反对称奇块、3处27项及5处真Gram收缩，留下两even和两odd产品，四个系数全非零。严格Actions证书证明三对rankzero中心质量各非零且精确相消；被2处杀掉的第五候选不保留。各高阶项仍须合算，未把原D bad条件分别传给三对rankzero。[完整证明](results/R1413-the-four-complete-products-of-the-two-high-dyadic-rows-and-the-even-serre-test.md)。
+
 - **R1412（原两行与三行Hermite行列式的联合五阶和九阶整门）**。三条固定原曲线的六对称rigidifier满足beta_d=d beta，完整短窗与无限尾给实际Newton函数的整Taylor估值。共同usual无限迫各原线性项精确为零；楔展开后两行p^5、三行p^9，带全部k进位的阶乘与二项修正以及72/360真实次数。证明在无穷研究素数至少一条行列式低于相应整除门仍待解决。[完整证明](results/R1412-joint-determinants-of-the-original-hermite-derivatives-at-two-and-three-supersingular-weights.md)。
 
 - **R1411（原wild theta完整轨道、真实signed Iwasawa次数与四阶整群环检验）**。在原scalar5模型中逐项构造偶导子2m的完整p处Schwartz轨道，保模p^(2m)相位、同一物理嵌入和实际BKO Coates–Wiles归一。首层原整角商在真Kp(μp) uniformizer的值给原signed函数；首单位指标L满足2L<p−1时μ=0、λ=2L。所有层的整Fourier恒等式无除p^(m−1)，usual无限迫实际(ξ0(γ)X−1)^4整除。尚未证明两固定原行在无穷不同p至少一条失败。[完整证明](results/R1411-the-original-wild-theta-orbits-and-the-signed-iwasawa-degree.md)。
