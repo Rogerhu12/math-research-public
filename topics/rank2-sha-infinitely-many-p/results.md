@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1309（完整原立方导数的双步收缩变换）**。完整未平方的有向球面对数转化为一元解析算子。每次双步施行在端点差上额外给一个研究素数因子，逐层校正因而带确定精度收敛到原导数。第一位与有向双邻式相同，极限在无穷素数处非零仍待证。[完整证明](results/R1309-a-contracting-two-step-transfer-for-the-entire-native-cubic-derivative.md)。
+
 - **R1308（原首壳积分的代数 Hecke 边界）**。原标记模参数映射的完整首壳积分分为代数对数边界与仍待定的正则迹。在每个二壳点，微分后的迹有非零留数；原导数是积分常数，其跨素数非零仍开。[完整证明](results/R1308-the-algebraic-hecke-boundary-of-the-complete-first-shell-integral.md)。
 
 - **R1307（两张原 Heegner 模参数映射的固定联络与三个 CM 分量）**。两个固定三阶幺幂联络的完整曲率分别由全纯 Cartier 微分和有指定主部的亚纯微分给出。三处完整 torus 的特征排除同一模曲线上配对后的自然 $A$ 分量。R1303 经定四元数转移得到的原读数仍需独立比较。[完整证明](results/R1307-cartier-curvature-of-the-fixed-pair-of-heegner-modular-maps.md)。
