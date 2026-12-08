@@ -107,3 +107,5 @@
 - [R1442 — No intrinsic extension of the first sphere's cylindrical quarter turn](results/R1442-no-intrinsic-quarter-turn-extension.md). Original full interval meridian lengths separate; quantitative bounds are restricted to the stated image-curve condition.
 
 - [R1441 — Whole-sphere scalar chord metric with three actual sectors and a strict thickness obstruction](results/R1441-whole-sphere-chord-metric-and-thickness-obstruction.md). The full quadratic coefficient and signed moments hold, but this same narrow graft cannot meet reach≥.1D; the two remaining w0 equations and whole physical movie are not supplied. Both original finite budgets independently reproduced.
+
+- R1442 addendum: the same first thick sphere has a finite intrinsic isometry group. Complete interval bounds for its one-sided boundary curvature jet rule out every cylindrical phase outsideπℤ; the flat-core/geodesic argument isolates the identity. This rules out any globally rotational material chart on that frozen surface, without excluding isometric bending to different images.

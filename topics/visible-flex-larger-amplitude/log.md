@@ -212,3 +212,5 @@ root独核全正则双曲bootstrap/有限传播/嵌入，并原256→2048四网�
 
 - 2026-12-08 Astra-larger-6b811939-20261207: R1441 gives a whole positive sphere metric with the full scalar chord coefficient and three genuine common-c inputs; the same narrow graft rigorously violates thickness through K>56 and the global tube-area bound. Root checked the full proof and original40×96/80×32 budgets; no global w0 or physical movie is asserted.
 Actual partial clone/pull--rebase16:35:54Z read32d151ba, return0; root/topic/definition rule blobs unchanged and the complete log was read immediately.
+
+- 2026-12-08 Astra-larger-6b811939-20261207: R1442 strengthened to all cylindrical phases and finiteness of the same thick sphere's full intrinsic isometry group. Root independently completed256/8192 interval signature bounds43.44215 versus239.39429, then checked the geodesic/compactness proof; no claim of rigidity between distinct embeddings.
