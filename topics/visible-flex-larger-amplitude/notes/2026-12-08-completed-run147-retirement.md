@@ -86,3 +86,91 @@ sha256sum "$WORK/run147-cap-original.json"
 This original includes every stage/field/check/report identity and all 69 actual detail hashes; it is not replaced by a best-row summary. Its typed stage table is decoded by column_paths, presence_patterns, row_presence_pattern and values. The previously retained recover_completed_family_terminal_summaries.mjs uses these observations as recovery inputs for old summaries; restore the named files at their original relative paths before running that historical recipe. The mathematical executable has no dependency on the observation reports. Existing notes/2026-12-01-run144-run147-actual-whole-summary-recovery.json and all earlier scientific conclusions remain.
 
 At this first publication only the cap-and-rim report is eligible for ordinary deletion after the note is on main. Joint-cartesian and signed-sheets remain until their entire actual budgets and recovery identities are appended here. Nothing in this note upgrades any of the three finite runs to an exact or globally thick family.
+
+## Joint-cartesian and signed-sheets: complete actual returns
+
+The common input closure and entire budget above apply independently to each family. This continuation was prepared from both complete original reports and the already checked matching current source hashes. Every six-stage, three-frozen and three-refit record is complete with empty errors. Both families returned 69/69 geometry reports, 69 detail-file identities and 7/7 meshes; terminal and phase errors are empty. All seven PLY and raw-vertex identities reported as actually decoded agree with each corresponding index. This is an audit of those returned receipts, not a fresh optimization or binary rerun.
+
+### joint-cartesian
+
+PID 2830, 2026-11-30T12:26:54Z through 2026-11-30T14:13:59Z, exit 0. Actual scalar stdout lines: 274. Stdout 310918 B, SHA-256 6b9a0f44f4ad4a630a3b2edaa9c4e497aeafa6d729cf798a1b9586385d573413; family-return 24763 B, SHA-256 10fa04127fd5317d48271ce91e46372e707fdfcf318824ab17771134171daadf; receipt 71437 B, SHA-256 29d17b556594447605359b1b6e4fff9dd94812b65e9a610f7c937fd36d7d11f1; terminal index 20628 B, SHA-256 eff53aa4e225ec241f45ce560ad57b65c9367ffdf06cbaf9fbd44aa3ae24ff13.
+
+| Stage | Parent | Seed | Accepted / attempted | Doubled G | Doubled C | Ordered inverse |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | - | 114803 | 5/5 | 0.3907293433141919 | 1.151647790211608 | 1.1423193335764317 |
+| 1 | - | 114839 | 5/5 | 0.3912895825866196 | 1.0975992569274928 | 1.0933645600659954 |
+| 2 | - | 114889 | 5/5 | 0.3906917103573225 | 1.1227005054209047 | 1.117644538305869 |
+| 3 | 0 | 114803 | 4/6 | 0.390735720279316 | 1.2094403921375898 | 1.183831431331614 |
+| 4 | 3 | 114803 | 1/8 | 0.3902404810611808 | 1.2108260345405124 | 1.1811680345206756 |
+| 5 | 4 | 114803 | 3/10 | 0.39065241181186905 | 1.2107712902711316 | 1.2065899450143256 |
+
+| Check level | Frozen doubled G | Refit accepted / attempted | Refit doubled G |
+|---:|---:|---:|---:|
+| 0 | 0.3906419380540973 | 1/6 | 0.39038831187432854 |
+| 1 | 0.390643829916438 | 0/8 | 0.39038697777741327 |
+| 2 | 0.3906587868102676 | 0/10 | 0.39040381094569754 |
+
+Terminal choice fixed-metric-refit-02. Final doubled G=0.3903108665255623, C=1.1998622421761347, ordered inverse=1.2081722217715916, held ratio=0.17735315059017065, .865-ball shortfall=0.003348687540350781; D0=8.610517091852683. These do not meet the metric, held-motion or thickness requirements. No finite feasible flag replaces the terminal tests or proves global reach.
+
+Immutable field: 3465 coefficients; word 05c4e2b4a8a7c9daa3f4cc4421f4ffd1cf5d4082294475bb82ef6965013275e1; archive 35710 B, SHA-256 a780b728e6cdc1ee8c517f9f0793b6d5766b7c62e2628bf3d1f298daa01bc2c2. Final field: 12075 coefficients, word 212088992d471fe3588cfec6e03b48491b2205f996610febc6e474c89c2fe056; archive 110094 B, SHA-256 5229c6a3b6b0a9b119edd8f8afc73cbee672772d5cda8abb25d6be2784d4e4dd.
+
+| Phase | PLY bytes | PLY SHA-256 | Vertex SHA-256 |
+|---:|---:|---|---|
+| 0 | 805430 | 22f21371b2257d4aa3cdeb4cf1c49edb7e249511751081a86422541c072c705a | f6a4fb0d438ffe48e12449a73f29a659a8076d6fb67abfaaa5f9d7eae2fb8c47 |
+| 0.125 | 805442 | 5156585708810a80764e5559c86b50cf97fbfffc062b51083a417baa55cc5aa8 | ce2c4075ed8680790a165b4b38032e3aa4dfb669c37681e5fb7de6a7793e2900 |
+| 0.25 | 805442 | 687ae9485276c6a8fb622487cf5913de0ce06b0b2b19b6b679ddad08cc529155 | ff130f430c71a6789ad0253d7fd04c7163c8a5d736d50ab64eb4df601e355f95 |
+| 0.5 | 805442 | 71d0a6f9565f1fee40ae7c78d5b23d455eca38009b872df6053662d12ceae463 | f09ce60341eb78d5809161fd47d2cd466d7314aeb49426f938c936cd82b9e945 |
+| 0.75 | 805442 | c96aa9d77c272d7847b8850774dce5e5969f84c5fee863b23a01aad63f620f8c | e076259ff4e6659bd4810fcb46292f9b2d0c781365527786b3a7a76b842815f7 |
+| 0.875 | 805442 | 2812dc7e3b7f76569436f667038f57cf0b3dd0dc7bde3772bf26a8906f71e284 | 16488801d38a1ec1b45bde7f2e5b170b3d4fdfe383704f9840bc295a7e96f7cd |
+| 1 | 805442 | eb55077c878068bd514a4cb5d7ef3dc66bdaa8bd174ba637fbb4eafe8431a614 | b284bd7404f8a97febabcd5a486a258f14137e8620f702aa45deb1b10a05a7bd |
+
+Derived observation: notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json; 72235 B; Git 6edb35fe18b41fecc296951e5652d2a576bca819; SHA-256 a30e8627cfe89f71ee869c7ecb671efdfb7726108ed65e8430ce933f31c2c7ad. Exact full receipt, all stage identities and all 69 detailed hashes recover as follows:
+
+```sh
+git show bdf0361c4253a80644c5c860c3cc4097770e5257:topics/visible-flex-larger-amplitude/notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json > "$WORK/run147-joint-cartesian-original.json"
+sha256sum "$WORK/run147-joint-cartesian-original.json"
+```
+
+### signed-sheets
+
+PID 3237, 2026-11-30T12:27:05Z through 2026-11-30T13:56:44Z, exit 0. Actual scalar stdout lines: 274. Stdout 308468 B, SHA-256 3d42ca552a74410a97acf82f9cdc741fa266823b1ba4117dd5ade10a3a136ff2; family-return 24716 B, SHA-256 ddbc9516fb34df22597cedd26b03a4a050fb656434b4a7045e4913653c0d6b12; receipt 71076 B, SHA-256 e6aeef12e93eacb67bfc96966b26a8cb3ed846168a8cf9793b79c3e5a822172e; terminal index 20583 B, SHA-256 753cbc45db30af3d7329ee1f30f63182538bc99a958468e660ba3361202df522.
+
+| Stage | Parent | Seed | Accepted / attempted | Doubled G | Doubled C | Ordered inverse |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0 | - | 114803 | 5/5 | 0.3950498752581074 | 1.1240618796795494 | 1.1239030386917317 |
+| 1 | - | 114839 | 5/5 | 0.3949057351117702 | 1.126059673147386 | 1.1261962198407585 |
+| 2 | - | 114889 | 5/5 | 0.39362752701656245 | 1.1278524000816446 | 1.127468811731086 |
+| 3 | 2 | 114889 | 5/6 | 0.37980570331029206 | 1.1667473438540623 | 1.1639646570509172 |
+| 4 | 3 | 114889 | 0/8 | 0.37980379273837794 | 1.1697613309762336 | 1.1640659946358523 |
+| 5 | 4 | 114889 | 3/10 | 0.3830707958187256 | 1.1615690634197031 | 1.1598774955098003 |
+
+| Check level | Frozen doubled G | Refit accepted / attempted | Refit doubled G |
+|---:|---:|---:|---:|
+| 0 | 0.3831024432263967 | 0/6 | 0.3831024432263967 |
+| 1 | 0.3831172019818058 | 0/8 | 0.3831172019818058 |
+| 2 | 0.38311719422213397 | 0/10 | 0.38311719422213397 |
+
+Terminal choice fixed-metric-refit-02. Final doubled G=0.38308244951605763, C=1.1598109914532841, ordered inverse=1.1604514793199139, held ratio=0.17721557198251056, .865-ball shortfall=0.00009204535763918109; D0=8.610517091852683. These do not meet the metric, held-motion or thickness requirements. No finite feasible flag replaces the terminal tests or proves global reach.
+
+Immutable field: 4335 coefficients; word f7a5e8e386167ba8925b2a0ed0943fada90f59baf01df7b272ee674d16ab7709; archive 43590 B, SHA-256 56844cf3c13c7a9aeb416c2c555db3efee118f0b1524c4b565d74316ac679636. Final field: 13713 coefficients, word cb556de1d59fb0c40046b62f5c29bcbecf2717ed022f48ce981173ec5032de0b; archive 124438 B, SHA-256 d826c1c83a083b0c2c1a39672ca682bf59664c8066230189836ca75457dbf0a3.
+
+| Phase | PLY bytes | PLY SHA-256 | Vertex SHA-256 |
+|---:|---:|---|---|
+| 0 | 805430 | 1c2e17e1adf70cabf96088b422cc06da460aee36c62ab0e90b8dae0f9c6cd63d | f6a4fb0d438ffe48e12449a73f29a659a8076d6fb67abfaaa5f9d7eae2fb8c47 |
+| 0.125 | 805442 | f85d8c3ab352bfc3021e119099bbfcfecd171ddf83c62aff192822e0416d30b0 | d369c1380b58d68be90823e8c71be16b6923961e8fa00d988466dd2f98c7992c |
+| 0.25 | 805442 | 644925d971dfcf882e7531a85b5e9074d410b6887bf201ddb36b7e92128f68cd | 6d675769659793a5a2606f20da2896474a0338d3c76c74a9e5ecf2413dfc0535 |
+| 0.5 | 805442 | 77d8b0a00368970d847565c43e9857ee4388ecb383dc112ddc864e36f1c72390 | f84d3f32b07a59e45403b4926dbfeca551f666bd5ce35c6b8d7fb684c38a1f8f |
+| 0.75 | 805442 | c8880b1a6dd528a5c07ec348617367a20596392a662d4ac25875753c19d76127 | df46edd67c0df7783aace3ffad706d2126a4b4663c9f3d77fd19e1460fa3cfe0 |
+| 0.875 | 805442 | a180bbda02143d21d6d7b8f3fb9db54c884ac6cb7884ed733fa0142b429e6ba2 | a1a25b0500a25a744c85948c4610a31fd83b765794500fa80f021d71c867b37a |
+| 1 | 805442 | 9a6ba4c3600f8715b3967388975f6d4e4c892b1420a64c5723cb1b3db39bdb60 | c9002d4e217b668554004111474bae90b096978bf882f057201dd0b98af396ba |
+
+Derived observation: notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json; 72355 B; Git 7a2ef9c73db18e13eb73d83f49588a3f076398a2; SHA-256 b1898d5d1a9315f836c1f0fb4aaf79e39e7567acef44d2fe161658b3e5505644. Exact full receipt, all stage identities and all 69 detailed hashes recover as follows:
+
+```sh
+git show bdf0361c4253a80644c5c860c3cc4097770e5257:topics/visible-flex-larger-amplitude/notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json > "$WORK/run147-signed-sheets-original.json"
+sha256sum "$WORK/run147-signed-sheets-original.json"
+```
+
+Only these three completed Run147 observation reports are covered. After this continuation is published, the two remaining reports may be removed by ordinary commits. The 12 current scientific roles, request, delivery, old recovery recipe and all scientific notes stay. Restoring the three historical observations is required only for the older summary-recovery convenience script; the cold scientific solver reads its retained source and parameter closure directly. No other Run number or unresolved source is authorized for retirement by this note.
+
+The cap observation was retired in 85bcb34aaba4058404b58379d5ee716a74bced38 after the complete preservation commit 94dda4deaa4ee6ab575cbec94c23bc172c7f78c9.
