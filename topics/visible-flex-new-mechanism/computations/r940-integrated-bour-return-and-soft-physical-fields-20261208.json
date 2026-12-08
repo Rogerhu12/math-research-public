@@ -1,5 +1,5 @@
 {
-  "entry": "canonical_normal_bank.py",
+  "entry": "canonical_physical_contacts.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -463,7 +463,7 @@
     ],
     "canonical_joint_normal.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_registered_metric_on_a_canonical_torus_with_physical_normal_density_directions_and_both_ordered_contact_signs.py",
-      "681059ed61fc5b43e9e8de4b5f2874a1565b2611"
+      "dd83ae348524b80a3b4099562d071b4349a570d6"
     ],
     "canonical_input_chart.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_restore_the_independently_retained_positive_material_coordinates_of_the_same_canonical_torus.py",
@@ -472,13 +472,17 @@
     "canonical_normal_bank.py": [
       "topics/visible-flex-new-mechanism/scripts/r940_build_the_physical_normal_response_and_integrate_the_two_observed_nonrigid_velocity_corrections_on_the_selected_canonical_torus.py",
       "e027a953c694372064c81618d4c0e18b609c59b9"
+    ],
+    "canonical_physical_contacts.py": [
+      "topics/visible-flex-new-mechanism/scripts/r940_price_the_real_normal_physical_contact_constraints_and_endpoint_harmonic_derivatives_before_selecting_the_material_coordinates.py",
+      "7c8575b0cab43de0bfff6bce20fb97e30346898b"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Build the complete physical density response and two nonrigid metric velocities on the independently repaired time-local canonical torus",
+  "subject": "Price both signed sampled principal directions, all potentially limiting ordered chord pairs and initial diameter against the selected true normal fields",
   "additional_previous": [
     [
       16179384245,
@@ -503,6 +507,10 @@
     [
       16212206406,
       "5062014eed018d147e1047ff4f8bb4b035784b9ffd3829d5d05f62fdc330cddb"
+    ],
+    [
+      16214531906,
+      "3980a0473012b04a2919019b7ab4986673b62d54ee3fff323a4563944d3475f7"
     ]
   ],
   "restore_members": [
@@ -528,6 +536,7 @@
     "actual-frozen-endpoint-witness-and-curvature-repair-with-full-real-metric.json",
     "compact-window-physical-curvature-correction.npz",
     "new-compact-support-physical-audit.npz",
-    "compact-physical-late-time-correction-and-all-unchanged-stations.json"
+    "compact-physical-late-time-correction-and-all-unchanged-stations.json",
+    "canonical-normal-density-physical-shape-directions.npz"
   ]
 }
