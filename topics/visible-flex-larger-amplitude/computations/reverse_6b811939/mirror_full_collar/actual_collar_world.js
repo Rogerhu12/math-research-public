@@ -1,0 +1,26 @@
+'use strict';
+const {rayWorld}=require('../r389_cap_tangent'),{FFT}=require('../r389_receiver_core');
+const spectra=new Map();function spectrum(v){if(!spectra.has(v.length))spectra.set(v.length,new FFT(v.length));return {grad:spectra.get(v.length).op(v,1)};};
+function audit(d,opt={}){const {J,F,h,N,cap,grid}=d,Q=opt.Q||256,csteps=opt.capSteps||192,T=Array.from({length:Q},(_,i)=>2*Math.PI*i/Q),cs=T.map(q=>Array.from({length:J+1},(_,j)=>Math.cos(2*j*q))),sn=T.map(q=>Array.from({length:J+1},(_,j)=>Math.sin(2*j*q)));
+ const a=rayWorld(cap,Q,csteps,class{op(v){return spectrum(v).grad;}}),fr=a.rim.map(v=>v.slice()),rings=a.rings.map(r=>r.map(p=>p.slice(0,3))),stations=[],areaSupports=[],max={G:a.max.gram,C:a.max.C,form:a.max.formC,frame:a.max.frame,tail:0,minN:Infinity},delta0=[0,0,0];
+ function data(v,g,edge=false,ellCo=null){const ell=[],dat=T.map((q,i)=>{let n=0,m=0;for(let j=0;j<=J;j++){n+=v[j]*cs[i][j];if(j)m-=v[J+j]*sn[i][j];}const l=ellCo?ellCo.reduce((a,v,j)=>a+v*cs[i][j],0):(g.K+m*m)/n;max.Gauss=Math.max(max.Gauss||0,Math.abs(l*n-m*m-g.K));ell.push(l);max.minN=Math.min(max.minN,n);max.form=Math.max(max.form,Math.abs(l+n)/2+Math.hypot((l-n)/2,m));
+ if(edge){const c=cap.coeff(1),t=c.reduce((x,z,j)=>x+z[0]*cs[i][j],0),u=c.reduce((x,z,j)=>x+z[1]*sn[i][j],0),w=c.reduce((x,z,j)=>x+z[2]*cs[i][j],0);
+ for(const [j,v] of [l-t,m-u,n-w].entries())delta0[j]=Math.max(delta0[j],Math.abs(v));}return[g.r,l,m];});
+ let co=cs[0].map((_,j)=>ell.reduce((s,v,i)=>s+v*cs[i][j]*(j?2:1)/Q,0)),D=spectrum(ell).grad;for(let i=0;i<Q;i++){let kept=0;for(let j=1;j<=J;j++)kept-=2*j*co[j]*sn[i][j];max.tail=Math.max(max.tail,Math.abs(D[i]-kept));}return dat;}
+ function derivative(v,idx,r){const out=v.map(()=>[0,0,0]);for(let j=0;j<3;j++){const z=spectrum(v.map(p=>p[idx+j])).grad;for(let i=0;i<Q;i++)out[i][j]=z[i]/r;}return out;}
+ const dot=(x,y)=>x.reduce((a,v,j)=>a+v*y[j],0);
+ function report(d,g){const v=derivative(fr,0,g.r),dU=derivative(fr,3,g.r),vv=derivative(v,0,g.r);let Gmax=0,Cmax=0;
+ for(let i=0;i<Q;i++){const u=fr[i].slice(3,6),n=fr[i].slice(9,12),a=v[i],cr=[u[1]*a[2]-u[2]*a[1],u[2]*a[0]-u[0]*a[2],u[0]*a[1]-u[1]*a[0]],area=Math.hypot(...cr);if(!(area>.01))throw Error('surface development loses area');const nu=cr.map(v=>v/area),ee=dot(u,u),gg=dot(a,a),ff=dot(u,a),b11=d[i][1]*dot(n,nu),b12=dot(dU[i],nu),b22=dot(vv[i],nu),mean=(gg*b11-2*ff*b12+ee*b22)/(2*area*area);
+ Gmax=Math.max(Gmax,Math.abs((ee+gg)/2-1)+Math.hypot((ee-gg)/2,ff));Cmax=Math.max(Cmax,Math.abs(mean)+Math.sqrt(Math.max(0,mean*mean-(b11*b22-b12*b12)/(area*area))));for(let j=0;j<3;j++)max.frame=Math.max(max.frame,Math.abs(a[j]-fr[i][6+j]));}
+ max.G=Math.max(max.G,Gmax);max.C=Math.max(max.C,Cmax);stations.push([g.tau,Gmax,Cmax]);rings.push(fr.map(p=>p.slice(0,3)));}
+ function rate(y,a){const w=new Float64Array(12);for(let j=0;j<3;j++){w[j]=a[0]*y[3+j];w[j+3]=a[0]*a[1]*y[9+j];w[j+6]=a[0]*a[2]*y[9+j];w[j+9]=-a[0]*(a[1]*y[j+3]+a[2]*y[j+6]);}return w;}
+ const pole=d.g.summary().referencePoleZ;
+ function ref(g,i){const q=T[i],c=Math.cos(q),s=Math.sin(q),p=-g.p,u=Math.sqrt(1-p*p);return[g.r*c,g.r*s,pole-g.z,p*c,p*s,u,-s,c,0,-u*c,-u*s,p];}
+ function dref(y,a,g,j){const f=ref(g,j),n=Math.sqrt(1-g.p*g.p)/g.r,base=rate(f,[g.r,g.K/n,0]),real=rate(y.map((v,k)=>v+f[k]),a);return real.map((v,k)=>v-base[k]);}
+ let prev=data(d.field[N],grid[2*N],true,d.ell?.[N]);
+ for(let i=N-1;i>=0;i--){const h=d.steps?d.steps[i]:d.h,g0=grid[2*i+2],gm=grid[2*i+1],g1=grid[2*i],mid=data(d.mid[i],grid[2*i+1],false,d.ellMid?.[i]),end=data(d.field[i],grid[2*i],false,d.ell?.[i]);for(let j=0;j<Q;j++){const start=ref(g0,j),next=ref(g1,j),y=fr[j].map((v,k)=>v-start[k]),a=dref(y,prev[j],g0,j),b=dref(y.map((x,k)=>x+h*a[k]/2),mid[j],gm,j),c=dref(y.map((x,k)=>x+h*b[k]/2),mid[j],gm,j),f=dref(y.map((x,k)=>x+h*c[k]),end[j],g1,j);for(let k=0;k<12;k++)fr[j][k]=next[k]+y[k]+h*(a[k]+2*b[k]+2*c[k]+f[k])/6;}report(end,grid[2*i]);prev=end;}
+ const z0=fr.reduce((s,v)=>s+v[2]/Q,0),z=fr.map(p=>p[2]),tilt=Math.max(...fr.map(p=>Math.hypot(p[3],p[4],p[5]-1))),marker=fr[0][0]-fr[Q/4][1];let formalQuarter=0,quarterPoint=null,five=0,marks=null,rad=Math.abs(z0),support=Infinity;
+ for(const r of rings)for(let i=0;i<Q;i++){const p=r[i],v=r[(i+Q/4)%Q],det=Math.abs(p[0]*v[1]-p[1]*v[0]),h=p[2]-v[2],gap=Math.sqrt(Math.max(0,p[0]**2+p[1]**2+v[0]**2+v[1]**2-2*det)+h*h);rad=Math.max(rad,Math.hypot(p[0],p[1],p[2]-z0));const fq=Math.hypot(p[0]-v[1],p[1]+v[0],h);if(fq>formalQuarter){formalQuarter=fq;quarterPoint={q:T[i],p:p.slice(0,3),v:v.slice(0,3)};}if(det>=h*h/2&&Math.abs(p[2]+v[2])/Math.SQRT2>=gap+Math.abs(h)){if(gap>five){five=gap;marks={q:T[i],p:p.slice(0,3),v:v.slice(0,3),ring:rings.indexOf(r)};}}}
+ const D=2*rad,n=d.field[0].slice(0,J+1),waist=T.map((q,i)=>n.reduce((a,v,j)=>a+v*cs[i][j],0)),short=waist.filter((v,i)=>T[i]>=.757&&T[i]<=Math.PI/2);
+ return{marks,formalQuarter,quarterRatio:formalQuarter/D,quarterPoint,max,D,CD:max.C*D,five,ratio:five/D,marker,waistZ:z0,zSpread:Math.max(...z)-Math.min(...z),tilt,shortRange:Math.max(...short)-Math.min(...short),minWaistN:Math.min(...waist),maxWaistN:Math.max(...waist),cap:a.max,capSeamII:delta0,rawM:Math.max(...T.map((q,i)=>d.field[0].slice(J+1).reduce((a,v,j)=>a+v*sn[i][j+1],0)).map(Math.abs)),stationMax:stations.reduce((a,b)=>a[1]>b[1]?a:b)};}
+module.exports={audit};
