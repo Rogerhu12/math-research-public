@@ -1,6 +1,6 @@
 # The complementary source after the full signed reference forcing
 
-At the R596 physical Cauchy root the first 47 meridional equations vanish. Its complete remaining weak Gauss source is below \(2.639950\,10^{-12}\). Restricting the dual norm to angular indices \(j\ge129,257,333\) gives \(4.735669\,10^{-14},2.546469\,10^{-14},2.415742\,10^{-14}\), respectively. The material \(H^1\) norm includes the circle mean and both derivative components. The evaluation uses the actual R596 displacement and both endpoint graphs.
+At the R596 physical Cauchy root the first 47 meridional equations vanish. Its complete remaining weak Gauss source is below \(2.639950\,10^{-12}\). Restricting the dual norm to angular indices \(j\ge129,257,300,333\) gives \(4.735669\,10^{-14},1.462178\,10^{-14},1.321245\,10^{-14},1.238237\,10^{-14}\), respectively. The material \(H^1\) norm includes the circle mean and both derivative components. The evaluation uses the actual R596 displacement and both endpoint graphs.
 
 For the R497 physical reference, the [signed material forcing](2026-12-08-e68bc6c3-R596-source-on-the-full-meridian-trial-space.md) on \(47\le j\le354\) costs at most \(1.505905\,10^{-14}\) in this dual. Above 354, use the same frozen \(F_bW_b^{-3/2}\) on the two \(x=3\theta\) contours of width .07158, bounded there by .088138895. Plancherel on the two contours gives the angular \(L^2\) tail \(\sqrt2(.088138895)e^{-355(.07158)}\) before multiplication by the time-dependent \(w_b^2\). Inserting \(\int w_b^4d\tau<10.438858742\) and the physical angular energy factor \((1+9\cdot355^2)^{-1/2}\) gives \(3.482136\,10^{-15}\). The quadrature sum of the two disjoint output norms is below \(1.545640\,10^{-14}\). These are bounds for the reference body only.
 
@@ -11,3 +11,14 @@ At either cut the derivative arising from integration by parts against the low s
 Retain separately the two primitive charges for the unlifted low field. Its mismatch is precisely the prescribed high slope at the Cauchy root, bounded by \(w_e^2(7.138424\,10^{-11},9.401417\,10^{-11})\). Directly integrating its multiplier \(D\) costs less than \(7.3\,10^{-15}\) in total before the norm of the endpoint test. The latter is at most \(1.000008/\sqrt{\omega_J}\) on each end. Thus the complete end price is below \((.14\cdot1.22\,10^{-13}+1.8\,10^{-15})\sqrt{\omega_{47}/\omega_J}\); this retains slack for the full two primitive charges. The explicit normal lift remains charged separately at \(3\,10^{-16}\), including its true endpoint cancellation. In particular the effect of the regular cut graph has not been dropped from the pre-lift calculation.
 
 The [Q160 assembly](2026-12-08-e68bc6c3-R596-physical-source-after-the-signed-reference.mjs) keeps the original source, corrected posterior and physical endpoint conventions. It yields the bounds above with \(|\xi_*|<1.8463060\,10^{-7}\). A finite or infinite Newton inverse at this state requires its own estimate.
+
+
+## A continuous flux bound for the higher signed reference modes
+
+On each of the 11906 original reference source intervals choose a continuous flux \(p_j\) with zero values at the two material cuts. In the implementation its endpoint values come from a piecewise linear trial Riesz response. The enclosure uses only these literal endpoint values. On a cell prescribe \(p_j'=(1+9j^2)y_j-\widehat f_j+c\), where \(y_j\) is linear, \(\widehat f_j\) is the signed degree-eight reference moment, and the constant enforces the prescribed right endpoint. Integration by parts gives
+\[
+ \int f_j q_j=\int p_j q_j'+(f_j+p_j')q_j.
+\]
+The boundary terms cancel at every interior grid point. Integrate \(p_j^2\) and \((\widehat f_j+p_j')^2\) by ten-point Gauss quadrature with enclosed nodes and weights. The highest degree is eighteen. Add the original unrestricted magnitude error to the second component in cell \(L^2\) and apply its dual weight \(1/(1+9j^2)\). The angular factor for \(j>0\) is two. The sign convention for the physical load can reverse both components without changing these squared bounds.
+
+Run 48007308343, job 147276522182, gives reference body bounds \(3.026382\,10^{-15},1.988963\,10^{-15},1.194590\,10^{-15}\) on \(257\!:\!354,300\!:\!354,333\!:\!354\), respectively. Add the already proved \(j\ge355\) reference component in quadrature. Applying the full R596 displacement and both end charges then gives the three complete high-index estimates in the first paragraph. [Continuous signed flux calculation](r508_physical_material_integral/r596_radial_source_flux.py)
