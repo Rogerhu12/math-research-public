@@ -1,0 +1,32 @@
+name: Price the closed characteristic return after four compact field moments match
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/price-the-characteristic-return-after-matching-every-ruled-spine-energy.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete_spine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_closed_characteristic_obstruction_after_matching_all_ruling_energies_in_the_thick_compact_bending_band.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_entire_positive_radius_tube_about_the_new_inflected_axis_by_exact_double_critical_chord_exclusion.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --disable-pip-version-check python-flint==0.8.0 numpy==2.3.5
+      - run: python scripts/r940_price_the_full_closed_characteristic_obstruction_after_matching_all_ruling_energies_in_the_thick_compact_bending_band.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-ruling-energy-characteristic-return
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/all-characteristic-quadratic-return-with-four-matched-moments.json
