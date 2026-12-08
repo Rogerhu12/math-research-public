@@ -1,0 +1,19 @@
+{
+  "observed_stop": [
+    "results/runs/47754978080/extension-1-read-H040-sync-return105-actual-stop-and-material-cursors-after-tile-1722/output/actual_return105_650_stop_and_changed_material_trials_after_1722.json",
+    "ead4f27a07ffc3d6ef4c3d0fb73c0564c173d1e8237f98382e471b3bbbea5d0c"
+  ],
+  "previous_worker": [
+    "scripts/contact_H040_fixed_sync_return105_from_measured_positive_material_trials_and_the_1722_tile_cursor_4f20805d.py",
+    "49293d2b7330d73ad6076d4d8cfe0f47f5e9b97c268ff5dcaa46ccb0e80b3fb4"
+  ],
+  "later_archive": {
+    "run_id": 47975698215,
+    "job_id": 147172464533,
+    "source_commit": "4b1e344a12c12bf376d372ae55c4c578024f531f",
+    "archive_id": 16145967520,
+    "archive_name": "q151-extension-47975698215-1-H040-fixed-sync-return105-from-21-accepted-steps-and-2009-tiles",
+    "archive_bytes": 3266804,
+    "archive_sha256": "7e0644c9d4ef93361a88afc734a978d1709ada50bbb01e517c9fdf3172b2c0a0"
+  }
+}

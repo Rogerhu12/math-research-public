@@ -1,0 +1,22 @@
+{
+  "name": "H080-soft-sync90-657-membrane-directions-after-loading-the-frozen-parent",
+  "script": "contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_soft_sync90_657_membrane_directions_after_loading_the_frozen_parent_4f20805d.json",
+    "--plan-sha256",
+    "c08862f376e1c8d42b55368359ded47bb1c1b04bf182812e9b28e3993dbd2ca6",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

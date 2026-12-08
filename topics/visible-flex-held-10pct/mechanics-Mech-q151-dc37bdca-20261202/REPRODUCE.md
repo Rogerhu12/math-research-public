@@ -85,3 +85,11 @@ python scripts/restore_archived_run_manifests_4f20805d.py
 
 469扫描的68解析缺口与530动态未知保留在实际报告中；没有再以全库静态解析作为数值续算的额外验收门。本批五个纯读、一个物理作业及固定参数SHA保留在 `notes/batch470_root_runtime_incremental_checkpoint_4f20805d.json`，执行源提交见各run回执；数值结果仍按原驻定、材料源和相邻2%分别判断。
 复现469的引用扫描时须检出其记录的源提交335a81ca32ee3392a89aa031fe09e8c1ff8da110；后续归档改变了HEAD树，旧候选清单不能冒充同一输入。
+
+## 471：沿实际保存位置继续
+
+`notes/batch471_root_runtime_incremental_checkpoint_4f20805d.json`列本批三个作业、精确参数签名和原执行来源。H4固定同步返105°使用原worker14586 B/43df6036…，仅将later_archive绑定原452真实ZIP；原i21完成块和26步历史均保留，新i26从726/2218继续。生产正权8阶余力与uniform-only读数分列，不将其当终场源收敛。
+
+H8新入口仅将PeakWindows、Footprints及CompleteWindows延后至原冻结父场加载之后；旧470入口及原35833 B纯读取器仍保留，未来薄读器复用其原归档检查。新物理场未产生之前不填写其真实归档。H2异常捕捉调用原11463 B纯读取器和同一462计划，只输出短错误记录，不求新平衡。H4软270沿467的四步、209块恢复；468的restorable=false表示没有可替代的恢复件，不否定此前已核场。
+
+所有新增参数和来源摘要均在本工程目录；单件文本<100000 B，大数组继续只留生成代码、签名及原Actions归档来源。历史源码仍先由Step6入口精确恢复。

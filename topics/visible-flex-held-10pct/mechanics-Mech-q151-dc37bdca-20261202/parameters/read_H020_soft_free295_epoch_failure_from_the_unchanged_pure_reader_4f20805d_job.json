@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-soft-free295-462-epoch-exception-with-the-original-reader",
+  "script": "read_H020_soft_free295_epoch_failure_from_the_unchanged_pure_reader_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_soft_free295_scaled_gradient_epoch_from_the_462_archive_4f20805d.json",
+    "--plan-sha256",
+    "fcdee439f33a574f247c62a74d081c4803424f6235be6030239b9a635ba01c3a",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
