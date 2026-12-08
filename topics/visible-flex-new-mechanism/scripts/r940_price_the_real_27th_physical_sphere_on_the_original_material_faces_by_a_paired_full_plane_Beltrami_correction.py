@@ -144,6 +144,25 @@ def moments_world(X,Y,Q,qlambda,faces,r,c,P,mod,p0,dp):
     J=.5*np.sum(mom**2*ww,axis=2)
     return mom,dict(J_by_state_and_area_rule=J.tolist(),change_by_area_rule=(J[1]-J[0]).tolist(),area_by_state_and_rule=areas.tolist(),
                     b_abs=[float(abs(b0)),float(abs(b1))],fourth_anchor_error=[float(abs((anchors[2]-a0)/b0+1)),float(abs((anchors1[2]-a1)/b1+1))])
+def record_original_rows(root, nr):
+    for file in sorted(root.rglob('*.npz')):
+        with np.load(file) as z:
+            needed=('upper_wall_y','upper_core_height','top_inward_radius_coordinate')
+            if not all(k in z.files for k in needed):continue
+            arrays=[np.asarray(z[k]).ravel() for k in needed]
+            if sum(map(len,arrays))!=(nr+1)//2:continue
+            out=[]
+            for physical_row in [157,158,159,160]:
+                k=(nr-1)//2-physical_row;at=k
+                for j,v in enumerate(arrays):
+                    if at<len(v):
+                        out.append(dict(row=physical_row,upper_index=k,component=needed[j],component_index=at,value=float(v[at])));break
+                    at-=len(v)
+            emit('ACTUAL_ORIGINAL_ROW_PARTITION',file=file.name,part_lengths=list(map(len,arrays)),rows=out)
+            return
+    emit('ORIGINAL_ROW_PARTITION_FIELDS_NOT_CARRIED',required=['upper_wall_y','upper_core_height','top_inward_radius_coordinate'],rows=[157,158,159,160])
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True)
     with np.load(next(root.rglob(cfg['parent_member']))) as z:
@@ -153,6 +172,7 @@ def main():
         Yr=z['world_six_global_rows'];Yp=z['pole_six']
         diff=np.max(abs(z['Q_six_global_rows']-qr),axis=(0,1,3));pdiff=np.max(abs(z['Q_pole_six']-qp),axis=(0,2))
     nq=qr.shape[0]*qr.shape[1];nr,na=qr.shape[:2]
+    record_original_rows(root,nr)
     X=np.concatenate([Xr.reshape(-1,6,3),Xp]);Y=np.concatenate([Yr.reshape(-1,6,3),Yp]);Q=np.concatenate([qr.reshape(-1,6,3),qp])
     first=int(np.argmin(np.linalg.norm(Xp[:,0]-Xr[0,:,0].mean(axis=0),axis=1)))
     faces=triangles(nr,na);faces[faces==nq]=-1-first;faces[faces==nq+1]=-2+first
