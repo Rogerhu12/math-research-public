@@ -99,3 +99,9 @@ H2参数的measured绑定440接收的438原JSON，paired_archive=null；400经�
 恢复器的固定名单由8份扩为16份，新增的8份目录原文均按同一不可变提交1256228ff0ef0bd5dffff5566b4d5afb287d76b3恢复；每个入口同时登记原路径、字节数、SHA256和Git blob。先完成目录恢复，再运行原记录校验器。下一次纯读准备步骤将实际检验新增名单；当前只记录静态核验。工作流发布仅暂存本次results/runs目录及所属manifest，在最新main树上重建，恢复的目录原文不作为新输出发布。
 
 [六份纯读源码编译入口](parameters/compile_the_six_registered_pure_archive_readers_without_numerical_execution_4f20805d_job.json)只调用Python编译器核固定源码语法；不导入模块或执行物理／读档函数，数值计算数为零。
+
+## 444实际执行核验
+
+443的恢复步骤与六源码编译已实际成功（run47950665660／job147087679309），[编译报告](results/runs/47950665660/extension-1-compile-six-pure-archive-readers-after-sixteen-catalog-recovery/output/pure_archive_reader_source_compilation.json)列每个源码的字节、SHA256和编译状态。实际恢复计数为16目录／7807登记原文／516所需固定来源／5本次取回，数值重算0。16个主线目录入口在较早规则作业及443发布后均按实际树元数据核对，未被恢复原文覆盖。编译只验证语法；各物理归档的运行验证仍由已登记的纯读脚本完成。
+
+[R134两仓实际pull](results/runs/47761635857/extension-31-rules-refresh/output/rules.json)于2026-12-08 00:07:33／00:09:27 UTC完成，根与课题规则未变；下次真实pull须早于01:07:33 UTC。
