@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1418（固定原CM表的全野层整signed首导、统一有理整数与准确平方）**。原相反primitive配对在全部深度等于固定有限SU2表的完整toric周期；逐odd顶点迹消偶圆分因子，给唯一有界整N_ij及原CM projective全良Hecke谱。混合商N_i0/N00的平方精确为原F_i，首导平方=(p+1)²h_i；全矩阵rank1且对角二次系数准确为−(p+1)h_i。末层一阶/二阶矩及全层Lagrange迹均有统一固定全局分母和模p^m误差，已彻底消去变动参考分母；跨无穷p的原整数非零仍待证明。[完整证明](results/R1418-the-fixed-projective-hecke-table-and-the-integral-signed-first-derivative-of-the-opposite-periods.md)。
+
 - **R1417（原超奇异首数位的单Cartier像、真实标记与完整有限CM jet）**。以锐U过滤和完整Gaussian逆旧波消去普通权切线，原整差在整个超奇异除子等于一个权三真Gaussian形式乘universal Eisenstein因子的单U像。Igusa Cartier明确读取Φ逆与diamond运输后的原标记上p−1阶系数；E6=1标架给全universal jet及C(0)=1。原rankzero参考仍为单位，原目标在无穷研究素数的该系数非零尚待证明。[完整证明](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)。
 
 - **R1416（相反wild层的无变动分母原乘积与完整SU2邻点加权整数）**。配对相反primitive norm层使真实Weyl相位和moving radical精确消去，得到全p、全层固定分母的代数整数；首层real trace在bad时被p整除。完整p(p+1)自对偶vacua的Fourier反演把此trace写成固定有限SU2 theta模的Bernoulli切向加权和，保留Levi负号与全部原old输入。权函数有真实principal-congruence作用，不能换成无权Hecke；完整同号补篇进一步给出所有残余标架下lift无关与全部互补Hermite积消失的严格充要条件，逐个邻值均为有理数。实际加权整数在无穷p的不整除仍待证明。[完整证明与补篇](results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md)。

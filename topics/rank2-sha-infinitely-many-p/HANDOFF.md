@@ -31,3 +31,9 @@ R1414正式bc513d189bf27d96737b4aaa6a8879d1ce3c36fc（038b7a67bddcdca236df3ab2b3
 以锐U过滤和完整Gaussian逆旧波消去普通权切线，原整差在整个超奇异除子等于一个权三真Gaussian形式乘universal Eisenstein因子的单U像。Igusa Cartier明确读取Φ逆与diamond运输后的原标记上p−1阶系数；E6=1标架给全universal jet及C(0)=1。原rankzero参考仍为单位，原目标在无穷研究素数的该系数非零尚待证明。[完整证明](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)。
 
 实际同步：2026-12-08 15:04:48 UTC，Actions run 48089058386 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **eae4a9b841640c42581078f1135a1d35808ee34e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1418：固定原CM表的全野层整signed首导、统一有理整数与准确平方
+
+原相反primitive配对在全部深度等于固定有限SU2表的完整toric周期；逐odd顶点迹消偶圆分因子，给唯一有界整N_ij及原CM projective全良Hecke谱。混合商N_i0/N00的平方精确为原F_i，首导平方=(p+1)²h_i；全矩阵rank1且对角二次系数准确为−(p+1)h_i。末层一阶/二阶矩及全层Lagrange迹均有统一固定全局分母和模p^m误差，已彻底消去变动参考分母；跨无穷p的原整数非零仍待证明。[完整证明](results/R1418-the-fixed-projective-hecke-table-and-the-integral-signed-first-derivative-of-the-opposite-periods.md)。
+
+实际同步：2026-12-08 15:12:15 UTC，Actions run 48090595422 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ba8945eb7d1c28978d3c0824e1fcd4465844b373**；相对前次已读提交，根 README 与本课题 README diff 均为空。
