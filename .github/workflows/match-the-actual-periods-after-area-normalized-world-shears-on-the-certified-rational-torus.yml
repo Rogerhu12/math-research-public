@@ -1,0 +1,47 @@
+name: Move the full area-normalized physical torus to match both actual harmonic periods
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/match-the-actual-periods-after-area-normalized-world-shears-on-the-certified-rational-torus.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  five_true_world_responses:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_use_all_five_world_shears_and_a_shared_free_harmonic_modulus_on_the_exact_equal_area_thick_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_two_true_harmonic_period_responses_to_area_normalized_world_shears_on_the_certified_rational_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_two_degree_one_periodic_quartic_dirichlet_trials_on_all_exact_quintic_patches_of_the_certified_torus.py
+            /topics/visible-flex-new-mechanism/scripts/r940_make_one_exact_periodic_biquintic_torus_movie_and_price_its_entire_initial_diameter_two_terminal_witnesses_and_focal_obstructions.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48034775267
+          github-token: ${{ github.token }}
+          name: exact-biquintic-cropped-torus-and-global-width-witnesses
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+      - run: python scripts/r940_use_all_five_world_shears_and_a_shared_free_harmonic_modulus_on_the_exact_equal_area_thick_torus.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-equal-area-torus-world-controls-and-both-true-harmonic-periods
+          path: |
+            topics/visible-flex-new-mechanism/physical-hodge-and-area-stresses-on-the-original-thick-torus.npz
+            topics/visible-flex-new-mechanism/actual-area-normalized-affine-torus-controls-and-hodge-trials.npz
+            topics/visible-flex-new-mechanism/world-period-matching-on-the-equal-area-certified-torus.json
