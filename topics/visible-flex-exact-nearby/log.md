@@ -108,3 +108,5 @@
 ## 2026-12-08 00:27 UTC — 同点完整余源及真实有限块继续推进
 
 原生恢复后root重新部分克隆，00:22:54.940368Z实际pull --rebase读53ec6030a3897697712c21d2c0bafe41506a66a5，根与题README未变。R590 e95a3a7a用原47完整signed trial及11906真闭片把全部j≥47余源降为2.867e−11，未漏两真帽或冻结κ；matching c5ba9a14公布五翼全部710端迹的完整真型比较；global 84bd784a把同R580已证高频压缩保留集降为29392角幅、真逆<4.995921。R592同点物理h已成，继续南北两曲率label的根密度及one-foot新组合；未宣称全有限缺口或全非线性闭合。
+
+2026-12-08 UTC. The read-only `.github/workflows/exact-nearby-e68-r590-wave-variation.yml` evaluates the differentiated field of the R590 47-mode root on both turning collars and the full negative-band exterior, using the verified coefficient export and the R590 parameter bounds. The two directed job outputs retain the new physical prices.

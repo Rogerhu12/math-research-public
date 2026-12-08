@@ -4,7 +4,7 @@ import {amplitudeCells} from './2026-12-07-e68bc6c3-R549-projected-finite-part.m
 const data=JSON.parse(readFileSync(new URL('2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json',import.meta.url)));
 const times=JSON.parse(readFileSync(process.argv[2])).times,get=amplitudeCells(data,4);
 const rt=[4.671418214845624,6.230920331077978],start=rt[0]+.00079799,end=rt[1]-.00079799,mid=(rt[0]+rt[1])/2;
-const xi=I('2.483e-7'),eta=I('2.82e-12'),as=([a,b])=>[I(a)[0],I(b)[1]];
+const xi=I(process.argv[4]??'2.483e-7'),eta=I(process.argv[5]??'2.82e-12'),as=([a,b])=>[I(a)[0],I(b)[1]];
 const frames=[];let profile=log([I('1.001925')[0],I('1.002017')[1]]);
 function addCell(l,r,idx,depth){
  const bisect=()=>{if(depth>30)throw Error('unresolved subcell');const h=(l+r)/2;addCell(l,h,idx,depth+1);addCell(h,r,idx,depth+1);};

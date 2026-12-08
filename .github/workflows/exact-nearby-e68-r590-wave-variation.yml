@@ -1,0 +1,56 @@
+name: R590 full material wave variation at the forty-seven-mode root
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-nearby-e68-r590-wave-variation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  variation:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [0, 1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-exact-nearby
+      - name: Read current rules and advance the material checkout
+        run: |
+          git pull --rebase origin main
+          date -u +%FT%T.%NZ
+          git rev-parse HEAD HEAD:README.md HEAD:topics/visible-flex-exact-nearby/README.md
+          cat README.md topics/visible-flex-exact-nearby/README.md
+      - name: Restore the verified coefficient stream
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16097253299/zip > "$RUNNER_TEMP/jet.zip"
+          cd "$RUNNER_TEMP"
+          echo 'cde6a5e800ab78d54ca38c43828f3d4132c59a114371bb3901519935e6e46b1b  jet.zip' | sha256sum -c
+          unzip -jq jet.zip -d jet
+          cd jet
+          echo 'ebe7a8d8814f1adc95234692ff399f2b63a17087a3a81579466c328a03388c5b  meta.json' | sha256sum -c
+          echo '55b0b023c82f286b2f269be58ff1010c689c61a26b832fe22027914c588e2fe5  jets.bin' | sha256sum -c
+      - name: Enclose true metric and field on the selected half
+        working-directory: topics/visible-flex-exact-nearby/notes
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          SIDE: ${{ matrix.side }}
+        run: |
+          python -c 'import numpy' || python -m pip install numpy
+          node --input-type=module - "$RUNNER_TEMP/aligned.json" <<'JS'
+          import {generateAlignedCaps} from './2026-12-07-e68bc6c3-R549-projected-finite-part.mjs';
+          import {readFileSync,writeFileSync} from 'node:fs';
+          const rd=n=>JSON.parse(readFileSync(n));
+          writeFileSync(process.argv[2],JSON.stringify(generateAlignedCaps(rd('2026-12-06-e68bc6c3-amplitude-frozen-conformal-metric-data.json'),rd('2026-12-06-e68bc6c3-R487-final-physical-turning-circles-receipt.json'),{eta:'1.388e-12',southShift:'4.1e-13',northShift:'5.71e-12'})));
+          JS
+          python r508_physical_material_integral/p46_turning_variation.py "$RUNNER_TEMP/jet" "$RUNNER_TEMP/aligned.json" "$SIDE" shoulder
+          node 2026-12-07-e68bc6c3-R580-exterior-wave-clock.mjs "$RUNNER_TEMP/jet/meta.json" "$RUNNER_TEMP/exterior.json" 2.208e-7 1.388e-12
+          python r508_physical_material_integral/p46_turning_variation.py "$RUNNER_TEMP/jet" "$RUNNER_TEMP/exterior.json" "$SIDE" exterior

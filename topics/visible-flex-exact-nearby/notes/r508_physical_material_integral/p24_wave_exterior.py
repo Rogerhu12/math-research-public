@@ -31,7 +31,7 @@ class Angular:
             self.current=self.project([v,p,*co]);self.last=i
         return self.current
 
-def run(data,metric,side,n):
+def run(data,metric,side,n,observer=close_cell):
     rows=[r for r in json.loads(metric.read_text()) if r['side']==side]
     z=Scalar(data/'meta.json',data/'jets.bin'); A=Angular(z,n); out={}
     integrals={k:Ball(0.) for k in ('P','DuP','q3','J1','J2','J3','J4')}
@@ -40,7 +40,7 @@ def run(data,metric,side,n):
         if l<z.times[i] or h>z.times[i+1]:raise ValueError('radial piece')
         q,qp,qpp,qppp,u,w0=[bp(r[a]) for a in ('q','qt','q2','q3','u','w')]
         w=J(w0,w0*u,w0*(u*u+q)/2)
-        H,B,zeta=close_cell(field_rows(A,i,l,h),w,J(u,q,qp/2),J(-q,-qp,-qpp/2),out,side,None,r)
+        H,B,zeta=observer(field_rows(A,i,l,h),w,J(u,q,qp/2),J(-q,-qp,-qpp/2),out,side,None,r)
         # P on the full negative band, in its physical-time decomposition.
         Q=J(q,qp); Qp=J(qp,qpp); Qpp=J(qpp,qppp)
         hj=J(H.c[0],H.c[1]+zeta*H.c[2]);bj=J(B.c[0],B.c[1]+zeta*B.c[2])

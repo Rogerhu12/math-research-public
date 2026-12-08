@@ -68,26 +68,30 @@ class Jet:
         return Jet(a,ta,2*aa)
 
 
-def close_cell(V,w,u,k,out,side,t,external=None):
+def close_cell(V,w,u,k,out,side,t,external=None,*,profile=None):
     # Undivided physical derivatives; a radius is positive at both ends.
     sv,sp,sa,srr,sra,saa=(
         (3.266e-10,8.029e-9,1.400e-9,1.37955e-6,3.4063e-7,7.3185e-8),
         (3.266e-10,4.557e-9,8.8970e-10,2.84563e-7,1.23115e-7,3.0521e-8))[side]
     if external is not None:
         sv,sp,sa,srr,sra,saa=(3.266e-10,8.844e-9,1.400e-9,1.37955e-6,3.42514e-7,7.3185e-8)
+    degree,point_norm,control,kappa_bound=72,7.,2.483e-7,4.506e-11
+    if profile is not None:
+        root_boxes,band,degree,point_norm,control,kappa_bound=profile
+        sv,sp,sa,srr,sra,saa=root_boxes[side] if external is None else band
     W0=w.a[0]; U0=u.a[0]
     p=mag(W0*sp); a=mag(W0*sa)
     pp=mag(W0*W0*srr)+mag(U0)*p
     pa=mag(W0*W0*sra)+mag(U0)*a
     aa=mag(W0*W0*saa)+mag(U0)*p
     if external is not None and external['on']:
-        x=2.483e-7; width=.00342
+        x=control; width=.00342
         sv+=x*width**2*2.32; p+=x*width*2.32; a+=x*width**2*.789
         pp+=x*2.32; pa+=x*width*.789; aa+=x*width**2*3.14
     # The six published prices are externally rounded. Inflate all subsequent
     # binary64 positive operations before adding these radii to directed Balls.
-    errors={0:[sv,a,aa,72*aa,72**2*aa],1:[p,pa,72*pa,72**2*pa],
-            2:[pp,72*pp,72**2*pp],3:[0.,0.],4:[0.]}
+    errors={0:[sv,a,aa,degree*aa,degree**2*aa],1:[p,pa,degree*pa,degree**2*pa],
+            2:[pp,degree*pp,degree**2*pp],3:[0.,0.],4:[0.]}
     def derivative(i,j):
         if i+j>4: raise ValueError('unsupported background derivative')
         raw=V[j][i].a[0] if i<3 else V[j][2].a[i-2]*(1 if i==3 else 2)
@@ -111,10 +115,10 @@ def close_cell(V,w,u,k,out,side,t,external=None):
     for n in (3,4):
         f,h,mass=residual()
         if mass<=0: raise ValueError(('elliptic projected mass',mass))
-        p=(n-2)*(mag(f.a[n-2])+4.506e-11*mag(h.a[n-2]))*7/mass
+        p=(n-2)*(mag(f.a[n-2])+kappa_bound*mag(h.a[n-2]))*point_norm/mass
         p=p*(1+1e-12)+1e-14
         errors[n][0]=p
-        if n==3:errors[n][1]=72*p
+        if n==3:errors[n][1]=degree*p
         name='scalarTime'+str(n)
         out[name]=max(out.get(name,0.),p)
         out['massLower']=min(out.get('massLower',1e100),mass)
