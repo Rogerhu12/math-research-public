@@ -60,3 +60,34 @@ Five trace-free symmetric world directions control two marked conformal paramete
 We used five trace-free affine and eighteen Gaussian displacements along the true normals at six by three registered points. Both centers and normals follow the input. At each time the common-area scale is the square root of the ratio of the first actual area to the current actual area. The initial field is zero. Nine coefficient knots and their eight midpoints were evaluated, using the entire periodic chart and held spatial stations. The two-period and five-complex-character world response agreed with a directional finite difference to $3.17\times10^{-10}$. After 32 accepted steps the largest measured two-period discrepancy was $2.39714\times10^{-4}$ and the five-character discrepancy was $0.043942$. The estimated two-mark displacement was $2.91572$ and the diameter witness gave $1.27784$ for the unmarked displacement. The smallest sampled focal and remote radii were only $0.920587$ and $0.925587$. These are geometry failures relative to the original $D_0/10$. The positive global derivative margin of the local ambient map concerns injectivity alone. The exact-area normalization does not preserve the previous reach bound. All new coefficients and the nine true steps of the time chart are in the saved native output. Independent area and witness enclosures use the actual common knots of the raw surface and the true Gaussian composition.
 
 Source and unique invocation `7ba9deb34fee9eab596b0c970e8e573c4e139c02`, native `48127868089`, job `147695709191`, artifact `16199025455`, 4314 bytes, SHA-256 `a7c7f9af4cbfff2f9c40339d60d734815f1a15f0110f3a3c482c17273149bf37`.
+
+### Whole-area normalization, both physical endpoint witnesses and one decisive focal contact
+
+On each of the 3072 original material patches at each selected time, enclose the composed spatial derivatives by complex discs and integrate the positive square root of the bilinear normal square by the tensor eight-point Gauss rule. The argument of the square root stays in the positive real half-plane on each extended leaf. Both quadrature endpoints include the degree-15 analytic remainder. The 12 disjoint jobs covered 120152 leaves and 7689728 actual Gauss points.
+
+| Phase | Raw area lower | Raw area upper |
+|---|---:|---:|
+| $0$ | 233.053436769224 | 233.053523047705 |
+| $7/8$ | 232.326998175953 | 232.327084247734 |
+| $1$ | 232.770243976027 | 232.770330158319 |
+
+The time-interpolated ambient correction has $\|D\Phi-I\|\le .3151019216$ everywhere, using the convexity of each norm along the interpolated coefficient segments and the complete Gaussian gradient bound. The normalized images are embedded throughout. The initial image agrees with the original B1 initial image, with $9.4790584<D_0<9.4835$. The terminal scale belongs to $[1.000607939553,1.000608310007]$. The genuine terminal two-mark displacement exceeds 2.915729077975 and the diameter difference gives an unmarked displacement above 1.277843293353 at the same time. These bounds use the same two material preimages and the actual endpoint maps.
+
+At $t=7/8$ the raw absolute normal curvature in one exhibited tangent direction exceeds $1.08795983353$. The actual area scale here is at most $1.001562362044$. Hence the reach of the exact-area physical surface is at most $0.920587627573$, below the minimum required radius $0.94790584$. This excludes this specific choice of the 23 physical coefficients irrespective of material registration. Subsequent physical corrections require fresh full-tube and displacement measurements.
+
+Scientific source and trigger `135139ad4f350c4140e9c13fb4b12ae4c7fddd78`, native `48129269836`. Each artifact below contains its directed integer leaf sum. Both endpoints and the curvature witness are included in the zero-index jobs.
+
+| Phase / part | Job | Artifact | Bytes | SHA-256 |
+|---|---:|---:|---:|---|
+| 0 / 0 | 147700715254 | 16198444454 | 703 | `ece8a6616aba81ba09c2d0a70fb6490be25a42ad2c7cb81f6b7c7a0d528e3760` |
+| 0 / 1 | 147700714563 | 16199835203 | 304 | `c2c221f6bb362d0cd9cbfdaa35fd4ad7e998fb17f772219185eca1016447a2bf` |
+| 0 / 2 | 147700715857 | 16199465955 | 303 | `e444c8d7a95bf8afb411b0de150d89d1f83dfc345157b16a41f86ec1edcdfefe` |
+| 0 / 3 | 147700715185 | 16198962940 | 303 | `32a8c648c4c659af1884f939bc539f785692b481f97a3b21befa86eb8560bbe0` |
+| 1 / 0 | 147700715347 | 16198108276 | 721 | `9974ad5619a1fc18daa7b9bd7a655d7b95a0cfe69d2f56c8494f5bdcadc725e6` |
+| 1 / 1 | 147700715782 | 16199455932 | 306 | `52bbe0a0a8ca9c661eb6ea3379f5aa4bbad2436a517b9f24ffb3f80254893753` |
+| 1 / 2 | 147700715147 | 16197693463 | 306 | `44d0bed33c2c43c55b0fb74578a89b022da7602aabc68f8f09b7d63e992a9b1a` |
+| 1 / 3 | 147700715055 | 16198449883 | 307 | `474134374d0b5741e99333f6317d91db44df0bb00bfa49521eef447efca2823c` |
+| 7/8 / 0 | 147700715099 | 16199018249 | 652 | `a896a4d66776e868fb0959fb528ef27b4ca9737001adcd92499001f950d8a76d` |
+| 7/8 / 1 | 147700715677 | 16198827150 | 307 | `8181e60f0414d98513da264ff7adcbb007b5b09ecbdebfc87fc368c526b6affe` |
+| 7/8 / 2 | 147700715718 | 16198512860 | 305 | `37ef68f716f4619b412de605f67a6e5b1747a0c2edaa2703de15984903762092` |
+| 7/8 / 3 | 147700715052 | 16196934884 | 306 | `022a9eaf2e9358bb3401bbe8e4a1ce92b91965a483b655b3cdd458c9716c3995` |
