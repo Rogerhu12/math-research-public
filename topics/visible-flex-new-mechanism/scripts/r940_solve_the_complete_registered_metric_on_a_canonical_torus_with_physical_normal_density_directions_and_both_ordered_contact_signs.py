@@ -168,7 +168,7 @@ def main():
                 vH=(sign+e0)*np.array([n[0]**2,2*n[0]*n[1],n[1]**2])
                 row(np.r_[iw,nt*nw+3*j+np.arange(3),last],np.r_[sign*v,-vH,-1.],e0-deficit)
         for u,J in zip(physical['contact_values'][section],dgeo):
-            if u>.945:row(iw,J,max(.9989-u,-.0003),'geometry',u)
+            if u>.945:row(iw,J,max(.9992-u,0.),'geometry',u)
         print('actual local Cartesian density directions and both signed contact derivatives',i,len(dgeo),all0[-1],flush=True)
     from additional_signed_witnesses import improve
     cloud=np.vstack([world.labels,material((91,97),.713)])
@@ -193,7 +193,7 @@ def main():
         y=q-p@rot;norm=np.sqrt(w@(y*y).sum(1));f=w[:,None]*y/(norm*cap)
         x0=np.einsum('pi,hpi->h',-f@rot.T,jmacro[0][:,ids])
         x1=np.einsum('pi,hpi->h',f,jmacro[1][:,ids])
-        row(vi,-np.r_[x0,x1],norm/cap-.301,'motion')
+        row(vi,-np.r_[x0,x1],norm/cap-.30002,'motion')
     old3=np.array([np.flatnonzero((K==k).all(1)|(K==-np.asarray(k)).all(1))[0] for k in FREQUENCIES])
     amps=np.abs(endpoint[1])-np.abs(endpoint[0])
     for j in old3:
