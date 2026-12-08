@@ -27,9 +27,10 @@ def projected_flux(C,V,ds,previous):
         primitive[k-1]=primitive[k-1]-q
     return ballstack([(C.at(k) if k<10 else Ball(0.))-q for k,q in enumerate(primitive)]),previous+2*first
 
-def run(root,data,inner,side,part,out):
+def run(root,data,inner,side,part,out,all_transposed=False):
     path=only(data,'part.json');meta=json.loads(path.read_text())
-    if meta['side']!=side or meta['originalMesh']!=NODE_SHA or meta['kind']!=['normal','normal','transpose']+['normal']*5:
+    expected=['transpose']*8 if all_transposed else ['normal','normal','transpose']+['normal']*5
+    if meta['side']!=side or meta['originalMesh']!=NODE_SHA or meta['kind']!=expected:
         raise ValueError('unexpected physical column or border')
     folder=path.parent
     def array(path):
@@ -40,7 +41,7 @@ def run(root,data,inner,side,part,out):
     start,end=meta['first'],meta['end'];total=end-start
     if values.shape!=(total+1,355,8) or inside.shape!=(total,5,355,8) or parameters.shape!=(2,8):
         raise ValueError('shapes differ on the two sweeps')
-    parameters[:,2]=0.  # This adjoint has two returned gauges and no physical input.
+    parameters[:,np.asarray(meta['kind'])=='transpose']=0.  # Adjoint parameters are gauge outputs.
     a=part*total//8; b=(part+1)*total//8
     base=root/'banks';lo=sorted(root.rglob('spline-low-border-*/border.bin'))
     hi=sorted(root.rglob('spline-high-border-0-*/border.bin'))+sorted(p for p in root.rglob('spline-border-*/border.bin') if not p.parent.name.startswith('spline-border-0-'))
@@ -98,4 +99,5 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     for a in ('root','data','inner','out'):p.add_argument('--'+a,type=Path,required=True)
     p.add_argument('--side',choices=['south','north'],required=True);p.add_argument('--part',type=int,choices=range(8),required=True)
-    a=p.parse_args();run(a.root,a.data,a.inner,a.side,a.part,a.out)
+    p.add_argument('--all-transposed',action='store_true')
+    a=p.parse_args();run(a.root,a.data,a.inner,a.side,a.part,a.out,a.all_transposed)
