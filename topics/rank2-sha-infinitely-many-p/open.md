@@ -34,6 +34,10 @@ R1442补齐有限乘积真非挠：任意有限组惯素的任意精确偶深进
 
 R1440在原 $E_{225}$ 四次模型的倾斜 $\mathbf Q(\sqrt{-10})$ 轴给真实12反周期、完整六项偶投影、严格秩零 $E_{900},E_{-450}$ 旁对及两端真实质量。全环带式保留单位环、$1+w^{12}$ 和13/19相位；十二个真实分布对局部解析系数独立只排整分布相消，尚不排原单积分消零。[R1440](results/R1440-the-six-complete-even-projections-and-both-masses-on-the-tilted-quadratic-apartment.md)
 
+R1443进一步保证混合样本的辅助Hecke因子非零，并给任意多个私人除子；纯层估值仍待控制。[R1443](results/R1443-simultaneous-private-split-primes-with-a-nonzero-original-hecke-multiplier.md)
+
+固定有理级数的全Frobenius整性现精确等价原首导为零，复自然边界已证；仍需无穷惯素整性失败。[R1444](results/R1444-a-fixed-rational-dilogarithm-series-for-the-original-frobenius-integrality-test.md)
+
 ## 同一原导数与已证邻点输入
 
 R1432的Hamilton模型仍是同一 $E_{225}$ 原导数，参考 $E_{400}$ 严格秩零；完整新旧signed级数差单位。四轴只给原对角与非对角，后者三进全导子含阶九，不能换为有理sextic秩一线。[R1432及完整三进补证](results/R1432-the-hamilton-model-of-the-original-rank-two-signed-derivative-and-four-integral-cm-axes.md)
