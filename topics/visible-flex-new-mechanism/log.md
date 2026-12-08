@@ -336,3 +336,5 @@
 - 2026-12-08 07:37:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：新增课题外workflow actual-thirty-fifth-preserved-directions.yml，从35真实末场/16389+10952站续；主0ea33e60、锥48303fa6、整场7fc61941已修合格pilot/前交换被后空返回覆盖，全部原有限非线性门不变。未重34或旧001。
 
 - 2026-12-08 07:41 UTC / C：48009759943/J147284835737 两个实际全物理步，五个傅里叶量与完整正Fejér12同降，65时管余+.00096484、64标半弦差3.984877；固定注册全谱并未在两张网同步改善。工件16145684001已由48012873811原生新整张量求解接收。[完整回执](notes/2026-12-08-coupled-translation-invariant-shape-targets-in-a-physical-search-for-the-full-common-torus-metric.md)。
+
+- 2026-12-08 07:44 UTC / D：[严格初径及整环响应回执](results/R940-the-complete-initial-bour-torus-diameter-is-below-2p6701439-and-interior-phases-retain-a-measured-focal-margin.md)。16384角胞/871179对给整物初径<2.6701439；128新螺距及15新整时的rκ实峰.996243。原41×49真两周期/硬圈/密度响应在全几何零接受，终真逆材log1.074875，细网另用真实球/焦活动约束。 48011917920/J147291635397，art16146381491；先验整环48010244436零接受后JSON float32导致无档。新45c4695d只取未算的细网与活动几何。
