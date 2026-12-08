@@ -1,0 +1,465 @@
+"""Continue the actual geometric 25-step disks with a strict common radial metric.
+
+The physical field starts at the saved feasible finite-geometry endpoint.
+Geometry has its own hard constraints; the metric epigraph never relaxes a
+focal or signed-ball inequality. Whole-field metric/focal exchange takes
+place at one unchanged actual base. Every rejected trial retains its sites.
+"""
+import json
+import sys
+import time
+from pathlib import Path
+
+import clarabel
+import numpy as np
+from scipy import sparse
+from scipy.interpolate import BSpline
+from scipy.optimize import linprog
+
+import disk_phase_one as P
+from finite_focal_reserve import FiniteFocalReserve,triplet
+
+emit,save,dot=P.emit,P.save,P.dot
+padded,norm_cones,pair_jacobian=P.padded,P.norm_cones,P.pair_jacobian
+
+
+class RadialMetric:
+    def __init__(self, model, full, cfg):
+        self.model=model
+        self.count=int(cfg["radial_coefficients"])
+        self.knots=np.r_[np.zeros(4),np.linspace(0,1,self.count-2)[1:-1],np.ones(4)]
+        if len(self.knots)!=self.count+4:raise ArithmeticError("radial cubic knot dimension")
+        if cfg.get("_retained_radial_snapshot"):
+            with np.load(cfg["_retained_radial_snapshot"]) as parent:
+                knots=np.asarray(parent["radial_log_density_knots"])
+                coefficients=np.asarray(parent["radial_log_density_coefficients"])
+                if not np.array_equal(knots,self.knots) or coefficients.shape!=(self.count,):
+                    raise ArithmeticError("The actual retained radial snapshot uses a different finite space")
+                self.coefficients=coefficients.copy()
+            self.initial_lp_peak=None
+            return
+        rr=np.r_[0.,model.radii]
+        base,design=self.rows(rr.astype(complex))
+        eig=np.linalg.eigvalsh(np.einsum("nic,njc->nij",full["W"][:,1:3],full["W"][:,1:3]))
+        lg=np.log(eig)
+        rings=lg[1:].reshape(len(model.radii),len(model.angles),2)
+        low=np.r_[lg[0].min(),rings.min(axis=(1,2))]
+        high=np.r_[lg[0].max(),rings.max(axis=(1,2))]
+        A=sparse.vstack((sparse.hstack((design,-np.ones((len(rr),1)))),
+                          sparse.hstack((-design,-np.ones((len(rr),1))))),format="csc")
+        b=np.r_[low-base,-high+base]
+        objective=np.zeros(self.count+1);objective[-1]=1.
+        fit=linprog(objective,A_ub=A,b_ub=b,
+            bounds=[(-12.,12.)]*self.count+[(0.,None)],method="highs")
+        if not fit.success:raise ArithmeticError(("initial actual radial density LP",fit.message))
+        self.coefficients=np.asarray(fit.x[:-1])
+        self.initial_lp_peak=float(fit.x[-1])
+
+    def rows(self,z):
+        radius_squared=np.clip(abs(np.asarray(z))**2,0.,1.)
+        rr=np.sqrt(radius_squared)
+        length=-np.log(np.maximum(rr,1e-200))/self.model.carrier.sigma
+        u=np.clip((length-self.model.carrier.extension)/self.model.carrier.transition,0.,1.)
+        H=u**3*(10-15*u+6*u*u)
+        base=-(1-H)*(2*np.log(self.model.carrier.sigma)+np.log(np.maximum(radius_squared,1e-200)))
+        B=BSpline.design_matrix(radius_squared,self.knots,3,extrapolate=False).tocsr()
+        return base,B.multiply(H[:,None]).tocsr()
+
+    def evaluate(self,z):
+        base,design=self.rows(z)
+        return base+design@self.coefficients
+
+
+def log_gram(W):
+    G=np.einsum("nic,njc->nij",W[:,1:3],W[:,1:3])
+    eig,V=np.linalg.eigh(G)
+    if np.any(eig<=0):raise ArithmeticError("actual disk Gram has lost rank")
+    loge=np.log(eig)
+    L=(V*loge[:,None,:])@V.swapaxes(1,2)
+    delta=eig[:,1]-eig[:,0]
+    center=(eig[:,1]+eig[:,0])/2
+    off=np.empty(len(W))
+    small=abs(delta)<1e-6*center
+    x=delta[small]/(2*center[small])
+    off[small]=(1+x*x/3+x**4/5)/center[small]
+    off[~small]=(loge[~small,1]-loge[~small,0])/delta[~small]
+    factor=np.zeros_like(G)
+    factor[:,0,0]=1/eig[:,0];factor[:,1,1]=1/eig[:,1]
+    factor[:,0,1]=factor[:,1,0]=off
+    return G,eig,V,L,factor
+
+
+def log_jvp(W,V,factor,dW):
+    dG=np.einsum("nic,njc->nij",W[:,1:3],dW[:,1:3])
+    dG=dG+dG.swapaxes(1,2)
+    inner=V.swapaxes(1,2)@dG@V
+    return V@(factor*inner)@V.swapaxes(1,2)
+
+
+def complete_metric(model,full,cfg):
+    _,eig,_,_,_=log_gram(full["W"])
+    h=model.radial.evaluate(model.z)
+    error=np.log(eig)-h[:,None]
+    peak=np.max(abs(error),axis=1)
+    gram=np.max(abs(np.expm1(error)),axis=1)
+    geom=full["report"]["maximum_actual_dimensionless_geometry_violation"]
+    joint=float(peak.max())
+    full["metric_error"]=peak
+    full["log_radial_density"]=h
+    full["joint_merit"]=joint
+    full["report"].update(maximum_absolute_radial_log_gram_error=float(peak.max()),
+        maximum_relative_radial_gram_error=float(gram.max()),
+        maximum_joint_metric_and_geometry_defect=joint,
+        physical_parameters=model.physical_size,radial_parameters=model.radial.count,
+        fixed_disk_chart=True,true_radial_metric_smooth_at_the_pole=True,
+        geometry_constraint_relaxed_by_metric_epigraph=False)
+    return full
+
+
+def metric_hot(model,full,count):
+    chosen=np.argsort(full["metric_error"])[-int(count):]
+    return P.canonical_points(model.z[chosen])
+
+
+def augment_metric_state(model,state,cfg):
+    W=state["W"];z=state["z"];n=len(z)
+    _,eig,V,L,factor=log_gram(W)
+    base,design=model.radial.rows(z)
+    h=base+design@model.radial.coefficients
+    state["metric_residual"]=L-h[:,None,None]*np.eye(2)[None]
+    ids,weights=state["ids"],state["weights"]
+    rr=[];cc=[];vv=[]
+    for axis in range(3):
+        for slot in range(16):
+            columns=model.ids[ids[:,slot],axis]
+            signs=model.signs[ids[:,slot],axis]
+            dW=np.zeros_like(W);dW[:,:,axis]=weights[:,:,slot]*signs[:,None]
+            dlog=triplet(log_jvp(W,V,factor,dW))
+            rows=3*np.arange(n)[:,None]+np.arange(3)[None,:]
+            cols=np.broadcast_to(columns[:,None],rows.shape)
+            keep=(cols>=0)&(dlog!=0)
+            rr.append(rows[keep]);cc.append(cols[keep]);vv.append(dlog[keep])
+    q=design.tocoo()
+    rr.append(3*q.row);cc.append(model.physical_size+q.col);vv.append(-q.data)
+    jac=sparse.csc_matrix((np.concatenate(vv),(np.concatenate(rr),np.concatenate(cc))),shape=(3*n,model.size))
+    probe=.0001*np.sin(np.arange(model.size)+.9271)
+    dF=P.actual_increment(model,z,model.coefficient_increment(probe))
+    dh=design@probe[model.physical_size:]
+    direct=triplet(log_jvp(W,V,factor,dF)-dh[:,None,None]*np.eye(2)[None])
+    error=float(np.max(abs(jac@probe-direct.ravel()),initial=0.))
+    if error>cfg["sparse_column_audit_tolerance"]:
+        raise ArithmeticError(("actual sparse matrix-log/radial chain",error))
+    state["metric_jacobian"]=jac
+    state["metric_audit"]=error
+    if not getattr(model,"metric_fd_checked",False):
+        # Independently price matrix logarithms of two actual perturbed tangent
+        # frames, rather than reusing their differential in this check.
+        finite=[]
+        for epsilon in (2e-3,5e-4,1e-4):
+            plus=log_gram(W+epsilon*dF)[3]-(h+epsilon*dh)[:,None,None]*np.eye(2)[None]
+            minus=log_gram(W-epsilon*dF)[3]-(h-epsilon*dh)[:,None,None]*np.eye(2)[None]
+            fd=triplet((plus-minus)/(2*epsilon))
+            finite.append(float(np.max(abs(fd-direct))))
+        if min(finite)>cfg["metric_finite_difference_tolerance"]:
+            raise ArithmeticError(("Actual disk/radial metric finite difference",finite))
+        emit("ACTUAL_C2_DISK_NEW_DIRECT_METRIC_DERIVATIVE_AUDIT",
+            epsilons=[2e-3,5e-4,1e-4],max_absolute_errors=finite,
+            sparse_column_error=error,true_complete_coefficient_direction=True)
+        model.metric_fd_checked=True
+    return state
+
+
+def solve_joint(model, state, full, pairs, cfg, reserved):
+    began=time.perf_counter()
+    n=model.size;ng=len(state["z"]);ne=ng if reserved else 0;nv=n+ne+1
+    jac=state["jac"]
+    blocks=[];right=[];cones=[]
+    focal=jac["focal"]
+    rr=6*np.arange(ng)[:,None]+np.array([0,3])[None,:]
+    cc=np.broadcast_to(np.arange(ng)[:,None],rr.shape)
+    if reserved:
+        eta=sparse.csc_matrix((np.ones(rr.size),(rr.ravel(),cc.ravel())),shape=(ng*6,ne))
+    else:eta=sparse.csc_matrix((ng*6,0))
+    peak=sparse.csc_matrix((ng*6,1))
+    blocks.append(sparse.hstack((-focal,eta,peak),format="csc"))
+    focal_rhs=state["focal"].base-cfg["required_inner_focal_margin"]*np.eye(2)[None,None]
+    right.append(triplet(focal_rhs).ravel())
+    cones.extend(clarabel.SecondOrderConeT(3) for _ in range(2*ng))
+    # Two genuine matrix-log inequalities for the actual Cartesian disk metric.
+    jm=state["metric_jacobian"].tocoo()
+    metric_rows=np.r_[(jm.row//3)*6+jm.row%3,(jm.row//3)*6+3+jm.row%3]
+    metric_cols=np.r_[jm.col,jm.col]
+    metric_values=np.r_[jm.data,-jm.data]
+    mj=sparse.csc_matrix((metric_values,(metric_rows,metric_cols)),shape=(6*ng,n))
+    erows=(6*np.arange(ng)[:,None]+np.array([0,3])[None,:]).ravel()
+    ep=sparse.csc_matrix((-np.ones(len(erows)),(erows,np.zeros(len(erows),int))),shape=(6*ng,1))
+    blocks.append(sparse.hstack((mj,sparse.csc_matrix((6*ng,ne)),ep),format="csc"))
+    residual=triplet(state["metric_residual"])
+    right.append(np.stack((-residual,residual),axis=1).ravel())
+    cones.extend(clarabel.SecondOrderConeT(3) for _ in range(2*ng))
+    for key,width,limit in (("world",3,cfg["world_step_trust"]),("tangent",4,cfg["tangent_frobenius_trust"])):
+        mat,rhs,co=norm_cones(jac[key],width,limit,nv,ne)
+        blocks.append(mat);right.append(rhs);cones.extend(co)
+    if reserved:
+        sigma=cfg["focal_epigraph_scale"];q=jac["quadratic"].tocoo()
+        rows=(q.row//12)*14+2+q.row%12
+        rr=np.r_[rows,14*np.arange(ng),14*np.arange(ng)+1]
+        cc=np.r_[q.col,n+np.arange(ng),n+np.arange(ng)]
+        vv=np.r_[-2*np.sqrt(sigma)*q.data,-np.ones(ng),-np.ones(ng)]
+        blocks.append(sparse.csc_matrix((vv,(rr,cc)),shape=(14*ng,nv)))
+        rhs=np.zeros(14*ng);rhs[::14]=sigma;rhs[1::14]=-sigma
+        right.append(rhs);cones.extend(clarabel.SecondOrderConeT(14) for _ in range(ng))
+    # The actual centered point diameter is an exact affine norm constraint.
+    q=jac["world"].tocoo()
+    rr=(q.row//3)*4+1+q.row%3
+    blocks.append(sparse.csc_matrix((-2*q.data,(rr,q.col)),shape=(4*ng,nv)))
+    rhs=np.empty((ng,4));rhs[:,0]=model.d;rhs[:,1:]=2*state["W"][:,0]
+    right.append(rhs.ravel());cones.extend(clarabel.SecondOrderConeT(4) for _ in range(ng))
+    Jpair,bpair=pair_jacobian(model,full,pairs)
+    rows=[padded(jac["scalars"],ne)]
+    rhs=[-state["geometry"].scalars.ravel()/np.tile([model.d,model.d,model.r],ng)]
+    if len(pairs):
+        rows.append(sparse.hstack((Jpair,sparse.csc_matrix((len(pairs),ne+1))),format="csc"))
+        rhs.append(bpair)
+    box=padded(sparse.eye(n,format="csc"),ne)
+    rows.extend((box,-box));rhs.extend((np.r_[np.full(model.physical_size,cfg["coefficient_step_trust"]),np.full(model.radial.count,cfg["radial_coefficient_step_trust"])],np.r_[np.full(model.physical_size,cfg["coefficient_step_trust"]),np.full(model.radial.count,cfg["radial_coefficient_step_trust"])]))
+    rows.append(sparse.csc_matrix(([-1.],([0],[nv-1])),shape=(1,nv)));rhs.append(np.zeros(1))
+    ss=sparse.vstack(rows,format="csc");sr=np.concatenate(rhs)
+    blocks.append(ss);right.append(sr);cones.append(clarabel.NonnegativeConeT(len(sr)))
+    matrix=sparse.vstack(blocks,format="csc");bound=np.concatenate(right)
+    objective=np.zeros(nv);objective[-1]=1.
+    P=sparse.diags(np.r_[np.full(n,cfg["step_penalty"]),np.zeros(ne+1)],format="csc")
+    settings=clarabel.DefaultSettings();settings.verbose=False
+    settings.max_iter=cfg["cone_iterations"]
+    settings.tol_gap_abs=settings.tol_gap_rel=settings.tol_feas=cfg["cone_tolerance"]
+    result=clarabel.DefaultSolver(P,objective,matrix,bound,cones,settings).solve()
+    report=dict(status=str(result.status),reserved=bool(reserved),working_disk_stations=ng,
+        coefficient_parameters=n,actual_pair_rows=len(pairs),matrix_rows=int(matrix.shape[0]),
+        matrix_nonzeros=int(matrix.nnz),seconds=time.perf_counter()-began,sparse_JVP_errors=state["audit"],metric_JVP_error=state["metric_audit"])
+    for key in ("iterations","r_prim","r_dual","obj_val","obj_val_dual","solve_time"):
+        value=getattr(result,key,None)
+        if value is not None:report["solver_"+key]=float(value)
+    if result.x is None or str(result.status) not in ("Solved","AlmostSolved"):
+        return None,report
+    x=np.asarray(result.x)
+    slack=bound-matrix@x
+    off=0;viol=0.
+    for cone in cones:
+        dim=int(cone.dim)
+        block=slack[off:off+dim]
+        if isinstance(cone,clarabel.SecondOrderConeT):
+            v=float(np.linalg.norm(block[1:])-block[0])
+        else:v=float(-block.min())
+        viol=max(viol,v);off+=dim
+    report.update(raw_cone_violation=viol,metric_log_epigraph=float(x[-1]),
+        geometry_relaxation_zero=True,required_inner_focal_margin=cfg["required_inner_focal_margin"],
+        direction_norm=float(np.linalg.norm(x[:n])))
+    if viol>cfg["raw_cone_tolerance"]:return None,report
+    return x[:n],report
+
+
+
+def export(model,full,work,out,accepted):
+    prior=model.prior_joint_steps
+    values=dict(coefficients=model.field.coefficients,cells=model.field.cells,period=model.period,
+        h=model.carrier.h,extension=model.carrier.extension,transition=model.carrier.transition,
+        outward_sign=model.carrier.outward_sign,reflections=model.reflections,
+        waist_parameters=model.cfg["waist_parameters"],working_disk_points=work,
+        radial_log_density_knots=model.radial.knots,
+        radial_log_density_coefficients=model.radial.coefficients,
+        radial_coordinate="squared Cartesian disk radius",radial_degree=3,
+        radial_blend="same genuine C2 cylindrical collar cutoff",
+        diameter_bound=model.d,radius=model.r,
+        new_accepted_steps=0,prior_geometry_steps=model.prior_geometry_steps,
+        total_geometry_steps=model.prior_geometry_steps,
+        prior_joint_steps=prior,new_joint_steps=accepted,total_joint_steps=prior+accepted,
+        full_north_disk_log_density=full["log_radial_density"],
+        geometry_constraints_never_relaxed_by_metric_epigraph=True)
+    np.savez_compressed(out/"latest-actual-C2-disks-with-a-strict-geometric-common-radial-metric.npz",**values)
+    g,gs,gss=model.gamma(model.waist_s)
+    np.savez_compressed(out/"complete-actual-C2-disks-with-their-strict-geometric-common-radial-metric.npz",
+        **values,z=model.z,north_six=full["W"],south_six=full["W"]*np.array([1.,-1.,1.]),
+        north_outward_sign=model.carrier.outward_sign,
+        waist_material_s=model.waist_s,waist_X=g,waist_T=gs,waist_second=gss,
+        all_world_positions=full["X"],all_outward_normals=full["N"],
+        finite_samples_are_not_a_continuous_reach_certificate=True,common_metric_not_yet_frozen=True)
+
+
+def whole_same_base_check(model,full,focal,geometry,log_cache,direction,metric_epigraph,cfg):
+    dW=P.actual_increment(model,model.z,model.coefficient_increment(direction))
+    fields=focal.linear_fields(dW,0.)
+    eta=np.sum(fields["convex_quadratic_coordinates"]**2,axis=1)
+    inner=focal.base+fields["linear_pencil_increment"]-eta[:,None,None,None]*np.eye(2)[None,None]
+    eigmin=np.linalg.eigvalsh(inner)[...,0].min(axis=1)
+    tangent=np.linalg.norm(fields["A"].reshape(len(model.z),-1),axis=1)
+    world=np.linalg.norm(dW[:,0],axis=1)
+    _,ds=geometry.jvp(dW,0.)
+    scalars=(geometry.scalars+ds)/np.array([model.d,model.d,model.r])
+    point=(2*np.linalg.norm(full["W"][:,0]+dW[:,0],axis=1)-model.d)/model.d
+    _,_,V,L,factor=log_cache
+    base,design=model.radial.rows(model.z)
+    h=base+design@model.radial.coefficients
+    dh=design@direction[model.physical_size:]
+    residual=L+log_jvp(full["W"],V,factor,dW)-(h+dh)[:,None,None]*np.eye(2)[None]
+    metric_peak=np.max(abs(np.linalg.eigvalsh(residual)),axis=1)
+    components=np.stack((cfg["required_inner_focal_margin"]-eigmin,
+        tangent-cfg["tangent_frobenius_trust"],
+        (world-cfg["world_step_trust"])/model.r,
+        scalars.max(axis=1),point,metric_peak-float(metric_epigraph)),axis=1)
+    score=components.max(axis=1)
+    report=dict(stations=len(model.z),same_actual_physical_and_radial_base=True,
+        maximum_omitted_constraint_violation=float(score.max()),
+        minimum_full_inner_focal_eigenvalue=float(eigmin.min()),
+        maximum_full_tangent_frobenius=float(tangent.max()),
+        maximum_full_world_step=float(world.max()),
+        maximum_full_normalized_scalar_violation=float(scalars.max()),
+        maximum_full_linear_metric_log_peak=float(metric_peak.max()),
+        cone_metric_log_epigraph=float(metric_epigraph),
+        geometry_relaxation_zero=True,
+        violations_above_exchange_tolerance=int(np.sum(score>cfg["full_linear_exchange_tolerance"])))
+    return dW,score,report
+
+
+def main(cfg,root,out):
+    began=time.perf_counter();out.mkdir(exist_ok=True);cfg=dict(cfg)
+    parent_path=next(root.rglob(cfg["parent_member"]))
+    with np.load(parent_path) as retained:
+        prior_joint=int(retained.get("total_joint_steps",0))
+        if prior_joint!=cfg["expected_prior_joint_steps"]:
+            raise ArithmeticError(("Wrong actual joint endpoint",prior_joint,cfg["expected_prior_joint_steps"]))
+        if "radial_log_density_coefficients" in retained.files:
+            cfg["_retained_radial_snapshot"]=str(parent_path)
+    model=P.DiskModel(root,cfg);model.prior_joint_steps=prior_joint
+    model.physical_size=model.size
+    full=model.complete()
+    for key,value in cfg["expected_parent_geometry"].items():
+        error=abs(full["report"][key]-value)
+        if error>cfg["parent_geometry_restore_tolerance"]*max(1.,abs(value)):
+            raise ArithmeticError(("The actual geometric parent was not restored",key,error))
+    if (full["report"]["maximum_actual_dimensionless_geometry_violation"]>
+        cfg["actual_geometry_tolerance"] or full["report"]["nonpositive_actual_disk_faces"]):
+        raise ArithmeticError(("The retained input is not finite-geometrically feasible",full["report"]))
+    model.radial=RadialMetric(model,full,cfg);model.size+=model.radial.count
+    full=complete_metric(model,full,cfg);initial=full["report"].copy()
+    save(out/"actual-geometric-25-step-disk-and-radial-baseline.json",initial)
+    emit("ACTUAL_C2_DISK_STRICT_RADIAL_BASELINE",
+        prior_geometry_steps=model.prior_geometry_steps,prior_joint_steps=prior_joint,**initial)
+    work=P.canonical_points(model.retained_working_disk_points)
+    if len(work)<cfg["expected_retained_working_stations"]:
+        raise ArithmeticError(("A retained true working point was lost",len(work)))
+    work=P.seed_spline_cell_points(model,work)
+    work,_=P.add_new_points(work,metric_hot(model,full,cfg["new_metric_hot_stations"]))
+    accepted=0;stop="outer native budget";exchanges=0;cones=0;failed_hot_count=0
+    export(model,full,work,out,accepted)
+    for outer in range(cfg["outer_iterations"]):
+        if time.perf_counter()-began>cfg["seconds_budget"]:
+            stop="elapsed native budget; actual geometrically feasible joint field retained";break
+        if full["report"]["maximum_absolute_radial_log_gram_error"]<=cfg["joint_construction_goal"]:
+            stop="finite common-metric target reached; continuous certification and frozen refinement remain";break
+        pairs=model.bad_pairs(full)
+        state=augment_metric_state(model,P.local_sparse(model,work,cfg),cfg)
+        pilot,pilot_report=solve_joint(model,state,full,pairs,cfg,False);cones+=1
+        save(out/("strict-radial-pilot-%02d.json"%outer),pilot_report)
+        emit("ACTUAL_C2_DISK_STRICT_RADIAL_MAJORIZE_ONLY_PILOT",outer=outer,**pilot_report)
+        focal=FiniteFocalReserve(full["W"],model.r,model.r,
+            tangent_norm_bound=cfg["tangent_frobenius_trust"],
+            gamma=cfg["initial_focal_gamma"],gamma_radius=cfg["initial_focal_gamma_radius"])
+        pilot_coeff=None
+        if pilot is not None:
+            pilot_coeff=model.coefficient_increment(pilot)
+            weights=focal.choose_majorizers_from_direction(
+                P.actual_increment(model,model.z,pilot_coeff),0.)
+            save(out/("strict-radial-full-majorizers-%02d.json"%outer),weights)
+        geometry=P.CapsuleGeometry(full["W"],full["N"][:model.north_count],
+            rank_floor=0.,support_floor=cfg["support_floor"],
+            half_length=cfg["capsule_half_length"]).linearize(full["W"],model.d)
+        cache=log_gram(full["W"])
+        direction=None;exchange_passed=False
+        for exchange in range(cfg["same_base_exchange_rounds"]+1):
+            if exchange>0:state=augment_metric_state(model,P.local_sparse(model,work,cfg),cfg)
+            if pilot_coeff is not None:
+                state["focal"].choose_majorizers_from_direction(
+                    P.actual_increment(model,work,pilot_coeff),0.)
+                state=augment_metric_state(model,P.local_sparse(model,work,cfg,
+                    state["focal"].gamma,state["focal"].gamma_radius),cfg)
+            direction,report=solve_joint(model,state,full,pairs,cfg,True);cones+=1
+            save(out/("strict-radial-reserved-cone-%02d-%02d.json"%(outer,exchange)),report)
+            emit("ACTUAL_C2_DISK_STRICT_RADIAL_RESERVED_CONE",outer=outer,exchange=exchange,**report)
+            if direction is None:break
+            dW,scores,check=whole_same_base_check(model,full,focal,geometry,cache,
+                direction,report["metric_log_epigraph"],cfg)
+            order=np.argsort(scores)[::-1]
+            order=order[scores[order]>cfg["full_linear_exchange_tolerance"]]
+            next_work,added=P.add_new_points(work,model.z[order],cfg["new_exchange_stations"])
+            check.update(outer=outer,exchange=exchange,new_material_stations=added,
+                working_stations_before=len(work),working_stations_after=len(next_work))
+            save(out/("strict-radial-same-base-exchange-%02d-%02d.json"%(outer,exchange)),check)
+            emit("ACTUAL_C2_DISK_STRICT_RADIAL_FULL_FIELD_EXCHANGE",**check)
+            if check["maximum_omitted_constraint_violation"]<=cfg["full_linear_exchange_tolerance"]:
+                exchange_passed=True;break
+            if added==0:break
+            work=next_work;exchanges+=1
+            if exchange==cfg["same_base_exchange_rounds"]:break
+        if direction is None:
+            stop="no verified strict geometric metric-cone direction; actual parent retained";break
+        original=model.field.coefficients.copy();old_density=model.radial.coefficients.copy()
+        delta=model.coefficient_increment(direction);dc=direction[model.physical_size:]
+        old_peak=full["report"]["maximum_absolute_radial_log_gram_error"]
+        success=False;rejected_hot=[]
+        for back in range(cfg["line_search_steps"]):
+            factor=.5**back
+            model.field.coefficients=original+factor*delta
+            model.radial.coefficients=old_density+factor*dc
+            trial=complete_metric(model,model.complete(),cfg)
+            affine_error=float(np.max(abs(trial["W"]-full["W"]-factor*dW)/np.maximum(1.,abs(full["W"]))))
+            audit=focal.actual_step_report(factor*dW,0.)
+            geometry_ok=(trial["report"]["maximum_actual_dimensionless_geometry_violation"]<=cfg["actual_geometry_tolerance"])
+            good=(affine_error<=cfg["actual_affine_gate"] and audit["trust_or_radius_failures"]==0
+                and audit["minimum_proved_matrix_difference"]>=-cfg["focal_formula_tolerance"]
+                and audit["minimum_inner_focal_eigenvalue"]>=
+                    cfg["required_inner_focal_margin"]-cfg["actual_geometry_tolerance"]
+                and audit["inner_pass_but_actual_fail"]==0 and geometry_ok
+                and trial["report"]["nonpositive_actual_disk_faces"]==0
+                and trial["report"]["maximum_absolute_radial_log_gram_error"]<
+                    old_peak-cfg["minimum_joint_decrease"]*factor)
+            record=dict(outer=outer,factor=factor,accepted=bool(good),full=trial["report"],
+                same_base_full_field_exchange_passed=exchange_passed,
+                actual_geometric_constraints_pass=bool(geometry_ok),
+                actual_affine_increment_relative_error=affine_error,whole_true_focal_identity=audit)
+            save(out/("actual-strict-radial-trial-%02d-%02d.json"%(outer,back)),record)
+            emit("ACTUAL_C2_DISK_STRICT_RADIAL_WHOLE_TRIAL",**record)
+            if good:
+                full=trial;accepted+=1;success=True;break
+            rejected_hot.extend((model.hot_points(trial,cfg["new_hot_stations"]),
+                                 metric_hot(model,trial,cfg["new_metric_hot_stations"])))
+            model.field.coefficients=original;model.radial.coefficients=old_density
+        if not success:
+            model.field.coefficients=original;model.radial.coefficients=old_density
+        work,_=P.add_new_points(work,model.hot_points(full,cfg["new_hot_stations"]))
+        work,_=P.add_new_points(work,metric_hot(model,full,cfg["new_metric_hot_stations"]))
+        for hot in rejected_hot:
+            work,added=P.add_new_points(work,hot);failed_hot_count+=added
+        export(model,full,work,out,accepted)
+        save(out/"latest-actual-strict-radial-summary.json",dict(initial=initial,final=full["report"],
+            prior_geometry_steps=model.prior_geometry_steps,prior_joint_steps=prior_joint,
+            new_joint_steps=accepted,total_joint_steps=prior_joint+accepted,
+            seconds=time.perf_counter()-began,working_stations=len(work),
+            same_base_exchanges=exchanges,rejected_trial_hotpoints_retained=failed_hot_count,
+            geometric_constraints_never_relaxed=True,completion_claimed=False))
+        if not success and len(work)==len(state["z"]):
+            stop="no strict actual metric decrease and no new material station; actual endpoint saved";break
+    export(model,full,work,out,accepted)
+    result=dict(initial=initial,final=full["report"],prior_geometry_steps=model.prior_geometry_steps,
+        prior_joint_steps=prior_joint,new_joint_steps=accepted,total_joint_steps=prior_joint+accepted,
+        seconds=time.perf_counter()-began,working_stations=len(work),stop=stop,
+        cone_solves=cones,same_base_exchanges=exchanges,rejected_trial_hotpoints_retained=failed_hot_count,
+        all_actual_fields_are_complete_C2_disks_with_exact_flat_collars=True,
+        original_four_fits_repeated=False,first_twenty_five_geometry_steps_repeated=False,
+        geometric_constraints_never_relaxed_by_metric_epigraph=True,
+        common_metric_not_yet_frozen=True,continuous_global_reach_certified=False,
+        completion_claimed=False)
+    save(out/"summary.json",result);emit("ACTUAL_C2_DISK_STRICT_RADIAL_RESULT",**result)
+
+
+if __name__=="__main__":
+    main(json.loads(Path(sys.argv[1]).read_text()),Path(sys.argv[2]),Path(sys.argv[3]))
