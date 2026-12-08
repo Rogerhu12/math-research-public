@@ -44,11 +44,11 @@ B所建原 **47963022321/J147129952510**，art16124981220/9822770B/874ac193b2c45
 真实圆座、凸腰与双弱座给全时装片管 $\min(r_{裸},.965)$；邻4时双标与体惯量支持 $D\le9.62$（28aa7cce）。静球双极注册后，全非轴面积矩消失等价于座上圆钟延拓；厚度/直径一致给冻结径度量的极限，精确 $C^2$ 尚需正则性。20步父的5动球两网与静球内复合Möbius各获实步（47946313641/47951068475）；带曲率交叉估价5c46255d。
 26步父的两独立整球面积价 $.617664998/.593142808$，实形导与直接两Poisson线化功差 $<5.2\,10^{-14}$；一次真试物两网价都下降，所有有限几何守卫过。完整载荷及原材编号47951786355/art16119520675，API 0de88405；根F+D锥续用。另将同一540930点、1081856面保持固定，135426/270594/540930试函数所得价 $2.021792/.793323/.605319$，反面22/0/0，至满PL场能量误差平方1.949554/.431670/0（47953107167/art16119967703）。连续图误差、全矩归零及精确共同度量仍待付。[全域缺口及实算](GAPS.md)
 
-## C exact：闭环面大折的真幅与曲率门
+## C exact：真实厚环面的大幅展开
 
-[负K带的同度量多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md) 374ee703/05920944 给严格厚闭母上的不可数Cantor多像。四矩双波的全特征周期失败16c923c2；[七时真实小波](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)修正焦峰后世界RMS仅1.25e−10，停止缩幅。
+[球面脊线的完整闭管族](results/R940-unwinding-a-spherical-space-curve-gives-a-complete-thick-torus-motion-with-large-image-and-material-displacement-and-exactly-constant-area-and-volume.md) **c8e6779f** 全时reach=1，初D₀=9.8，整时面积/实心体积精确恒，末δmat≥3.6、δE≥1.8；这对真标的全时初末内距门余>.43。原注册Gram误>.47，初/末负K积分也异。新等曲率脊线47965363201逐材点同κ与detG，末像真D13.97/14.31、材幅5.88/6.05；Frenet扭率令上谱达128/362，全管仅采样。续用真平行法标与自由截面，固定g仍欠。
 
-[新完整大折](results/R940-a-complete-large-fold-of-the-short-nonplanar-torus-changes-its-enclosed-volume-and-contracts-two-opposite-material-wings.md) **7a226612**：初环面reach=1、D₀=6.4。原整光滑折族以体积变证明δE>0，k≥.63时δmat>1.928；固定注册任共同g误>.0367。原生47960656232中另以真周长重标/缩放的最优达宏物δmat≥2.016118，但κ1.90292>1.5625、反球缺.17473、末图路5.984<初弦6.4（路未严证）。继续更改两翼间实际完整面形。
+[此前大折的8个世界球排任厚闭补](results/R940-eight-open-balls-in-the-actual-terminal-passage-force-a-short-path-on-every-thick-completion-of-a-large-torus-fold.md) 87d9ee00；[紧支波实幅](notes/2026-12-08-seven-physical-middle-fields-on-the-actual-compact-band-and-its-fixed-signed-endpoint-metric.md)降至1.25e−10；[同度量Cantor多像](results/R940-an-explicit-thick-closed-torus-supports-infinitely-many-exact-compact-first-bendings-and-a-continuum-of-isometric-images-with-distinct-volumes.md)尚无已证连续路。
 
 ## D cap：原最大球实体有真实短外法管，正价保硬双偏置
 
