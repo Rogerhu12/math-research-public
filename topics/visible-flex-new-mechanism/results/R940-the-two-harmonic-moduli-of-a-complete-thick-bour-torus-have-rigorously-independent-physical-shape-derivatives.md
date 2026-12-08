@@ -63,3 +63,25 @@ This expression and the six physical energy derivatives were integrated by direc
 The compact time interval consequently has a genuine uniform prescription neighborhood. Take the continuous right inverse $R_t=J(t)^T[J(t)J(t)^T]^{-1}$. In the two-parameter family of physical strains with coefficient $R_t v$, the derivative of the period map at $v=0$ is the identity at each time. The physical family is continuous in its spatial $C^2$ norm, and the derivative with respect to $v$ is continuous uniformly for small $v$. The parameter-dependent inverse function theorem gives one positive radius for all times. Every continuous prescribed pair of period functions inside this uniform neighborhood of the original period curve has a continuous physical realization. A subsequent isotropic scale imposes any nearby positive area function exactly. These changes can be made uniformly small, preserving strict geometry margins of the particular reference family where required. Constant initial periods throughout the entire interval require a quantitative inclusion of that target inside the prescription neighborhood. Equality of the complete area density in one conformal chart remains an additional requirement.
 
 The computation used job 147501327068 and artifact 16175175187, SHA-256 `804c21e1f99cb1920b2b409bae134e1efa5fe1b1336289c4d4973aa01810c4df`.
+
+## Quantitative affine correction of one harmonic target
+
+Fix a surface and an affine strain $L(s)=L_0+sD$. At a given $s$, put $b=\|D L(s)^{-1}\|_{\rm op}$. Use a material frame orthonormal for the current metric. Then $G=I$, the eigenvalues $\lambda_1,\lambda_2$ of $G'$ are in $[-2b,2b]$, and $0\preceq G''\preceq2b^2 I$. Direct differentiation of $C=\sqrt{\det G}\,G^{-1}$ gives
+$$
+ C''=\tfrac12(\operatorname{tr}G'')I-G''
+       +2(G')^2-(\operatorname{tr}G')G'
+       -\tfrac14(\lambda_1-\lambda_2)^2I.
+$$
+The first two terms together have norm at most $b^2$. In the eigenbasis of $G'$, writing $d=\lambda_1-\lambda_2\ge0$, the last three terms have eigenvalues $d\lambda_1-d^2/4$ and $-d\lambda_2-d^2/4$. Their range is contained in $[-4b^2/3,4b^2]$, by maximizing and minimizing over $0\le d\le4b$ and the permitted endpoint eigenvalues. Thus the relative conductivity Hessian has norm at most $5b^2$.
+
+For any fixed period class let $u$ be its minimizing closed form. Its first variation is exact and satisfies $\|u'\|_C\le2b\|u\|_C$. Differentiating the Euler equation gives $H''[v,v]=\int u^TC''u-2\|u'\|_C^2$. In matrix order,
+$$
+ -13b^2H\preceq H''\preceq5b^2H .
+$$
+This estimate uses only the physical strain, so it remains valid even when an auxiliary spatial parameterization is poorly conditioned.
+
+For two fixed physical directions of operator norm at most one, consider the correction $I+x_1D_1+x_2D_2$. On the Euclidean parameter ball $|x|\le r$, put $a=\sqrt2r<1$. All the harmonic energies are bounded above by $(1+a)/(1-a)$ times their values at zero, by direct comparison of conductivities. For the Euclidean period vector $m(x)=(H_{00}(x),H_{01}(x))$, its bilinear Hessian norm is bounded by
+$$
+ L=26\,\frac{1+a}{(1-a)^3}\sqrt{H_{00}(0)^2+H_{00}(0)H_{11}(0)}.
+$$
+Indeed each diagonal parameter direction has $b\le\sqrt2/(1-a)$; the Loewner bounds give the two displayed component estimates. Polarization and duality against a unit vector in the two-dimensional output give the same bilinear bound. If $\|m'(0)^{-1}\|\le\nu$, $\|m(0)-m_*\|\le\eta$, $2\nu\eta\le r$ and $\nu Lr<1$, then $x\mapsto x-m'(0)^{-1}(m(x)-m_*)$ is a contraction of the closed ball into itself. The center displacement plus the Taylor remainder is at most $\nu\eta+\nu Lr^2/2\le r$. The unique correction is continuous under continuous variation of the data with uniform strict constants. This criterion specifies an additional numerical test for an exact constant conformal class on a proposed physical path.
