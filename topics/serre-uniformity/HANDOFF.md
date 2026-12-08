@@ -15,3 +15,13 @@ root与kummer全文核56dbf16fab308ef910bbecdf3db47b8279f972c2。核projective�
 本次实际同步：run48167530304/job147885169282 actual git pull --rebase：公2026-12-08T22:55:23Z已读0ed7203eeee8e59200d852babfa788a99fdd3db3，私2026-12-08T23:00:45Z已读2a1f8afdf265acdc192b52ac7c505b533d74b878；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：seven_twentyfour
+
+**R2119-a-rank-one-return-and-a-quadratic-count-for-exponents-seven-modulo-twenty-four**（已证明）：[完整证明](results/R2119-a-rank-one-return-and-a-quadratic-count-for-exponents-seven-modulo-twenty-four.md)。四原CM序列的p≡7 mod24惰k支：用真正canonical半点差U_U=H_U(i)−H_X(i)（ε=+故独立原3-line i）把unsigned trace a_p改为b_p=(a_p−p−1)/2。v2(a_p)=2而v2(b_p)=1，原G在H二-primitive，故真A/F的全部2层各至多缺一层。参考n=2或4至少一项非零，c固定后真有理空间秩1（n2自逆另证）；参考n'=4或8至少一项非零，因此此整支无r阈值地给原j/指标O(p²)计数，属1+n'(p−1)²/4。固定参考n2/4后，真F投影若零则r²hhat(G)≤p(p−1)log(p+1)/12+O_d(logr loglogr)；否则同一非零整数m≪_d p(1+r/√logp)在所有真q、所有位使[m]S_A达到v_qZ深度，LCM(o_u q^{(e_q−t_u)+})|m且总缺口≤1，兼容r=p。primitive生成点用非有理x或y的degree≤4及p全tame歧判别式给hhat≳logp，未假定x总非有理，也未把m说成奇数。大小r两支及真实首返回仍不能排绝对大p。
+
+root/kummer全文审ea0e5ba2dfcd18c57dc15320843cff774afbdc23；核unsigned正号的共同half差与free trace、二下降G及G+T、v2(b_p)=1、n2自逆Nekovář实固定秩、所有小域p全歧与x或y高度、同一m的完整q/u LCM及总defect≤1。小p有效常数以已付统一abelian正高度吸收，未添加未付全局非零或p/r界。
+
+本次实际同步：run48167530304/job147885169282 actual git pull --rebase：公2026-12-08T22:55:23Z已读0ed7203eeee8e59200d852babfa788a99fdd3db3，私2026-12-08T23:00:45Z已读2a1f8afdf265acdc192b52ac7c505b533d74b878；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
