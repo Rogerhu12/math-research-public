@@ -116,7 +116,11 @@ jobs:
             /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
             /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
             /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r602_c2_meridian_frames.py
-            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_c2_source_response.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-08-e68bc6c3-R596-compact-signed-bank-radius.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-jet-prices.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -145,4 +149,28 @@ jobs:
         with:
           name: c2-physical-source-prices-${{ github.run_id }}
           path: ${{ runner.temp }}/physical
+          retention-days: 1
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 47953742924
+          github-token: ${{ github.token }}
+          name: meridian-radial-complement-47953742924
+          path: ${{ runner.temp }}/radial
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48001598866
+          github-token: ${{ github.token }}
+          name: matched-curvature-features
+          path: ${{ runner.temp }}/features
+      - run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: scipy==1.15.3
+          notes="$GITHUB_WORKSPACE/topics/visible-flex-exact-nearby/notes"
+          cd "$RUNNER_TEMP"
+          node "$notes/2026-12-08-e68bc6c3-R596-posterior-material-bank.mjs" features/new.ndjson posterior.ndjson
+          python "$notes/r508_physical_material_integral/material_terminal_c2_field_change.py" --radial radial/penalties.bin --midpoint features/midpoint.bin --physical physical --trace trace --interiors interiors --local features/new.ndjson --local posterior.ndjson --out matched-source-field-change.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-source-field-change
+          path: ${{ runner.temp }}/matched-source-field-change.json
           retention-days: 1
