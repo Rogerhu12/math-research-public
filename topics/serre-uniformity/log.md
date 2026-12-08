@@ -250,3 +250,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 任真pole q、所有Mordell B_c，F₁⊂原全T必使q−χ_M(q)为37-smooth。保留同一个在q真歧、在r野平的anti r号；q Tate comm生成pure r的整K_m，其非零toral functional与已证双倍层Lubin–Tate野惯性toral满像直接矛盾，连首r层也排。故有任何实际K_p=M时所有真pole/全部c的H¹与primitive joint Kummer在T^ab全满；actual C剩余q≤x仅O(log^11 x)，原高r exact-depth/squarefree中间门不另计。
 核验：10448源0fdd9daaaffe1886cce96bbe710ed982d862adca root/global全文核；root又全文读7d4fe15b双倍层16508及primary Raynaud3.3.3/3.3.6、Hattori2.1，finite-flat子商与e12<r−1条件均对；同一θ的q-tame/r-wild冲突含m1。
 实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-an-absolute-finite-set-of-poles-for-loss-after-one-abelian-step.md完整证明及五表同步。
+用Arai在固定M/各r≤37上、允许E变化的统一principal congruence像，pure-coordinate交换子给2b²(w−1)阶界，付2处中心与Tate符两损，3处≤2。合37-smooth定理得无条件绝对C₀：M(B_c[q])⊂T⇒q≤C₀，所有c一致；若2p−1>C₀所有原pole全部H¹/primitive joint Kummer在T^ab全满。固定有限j集之外可取83,432,853,504,001（精确整乘已核）；无条件C₀未有效算，且不是原p绝对界。
+核验：6840源45404a53f3b09a24460aaed37cf8076367e12c64 root/height全文及Arai p24 Th1.2/1.3 primary独审；2b² comm、actual basis中principal像及r0级det1选择逐核，BigInt整乘83432853504001同。
+实际pull回执：run47995037155/job147440926683 actual git pull --rebase：公2026-12-08T12:04:04Z已读9f6a5518ed1f4ef3bf781ae84fcf7b4a695e2af5，私2026-12-08T12:04:10Z已读078dd609832acdeb476ea4c60cfd9737240eab72；根/题/私根三README原blob无变，root已核实际回执与空差异。

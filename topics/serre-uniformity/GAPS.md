@@ -4,6 +4,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-an-absolute-finite-set-of-poles-for-loss-after-one-abelian-step**（已证明）：[完整证明](results/R2119-an-absolute-finite-set-of-poles-for-loss-after-one-abelian-step.md)。用Arai在固定M/各r≤37上、允许E变化的统一principal congruence像，pure-coordinate交换子给2b²(w−1)阶界，付2处中心与Tate符两损，3处≤2。合37-smooth定理得无条件绝对C₀：M(B_c[q])⊂T⇒q≤C₀，所有c一致；若2p−1>C₀所有原pole全部H¹/primitive joint Kummer在T^ab全满。固定有限j集之外可取83,432,853,504,001（精确整乘已核）；无条件C₀未有效算，且不是原p绝对界。
+
 **R2119-residual-cm-containment-forces-a-37-smooth-pole-neighbor**（已证明）：[完整证明](results/R2119-residual-cm-containment-forces-a-37-smooth-pole-neighbor.md)。任真pole q、所有Mordell B_c，F₁⊂原全T必使q−χ_M(q)为37-smooth。保留同一个在q真歧、在r野平的anti r号；q Tate comm生成pure r的整K_m，其非零toral functional与已证双倍层Lubin–Tate野惯性toral满像直接矛盾，连首r层也排。故有任何实际K_p=M时所有真pole/全部c的H¹与primitive joint Kummer在T^ab全满；actual C剩余q≤x仅O(log^11 x)，原高r exact-depth/squarefree中间门不另计。
 
 **R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups**（已证明）：[完整证明](results/R2119-the-actual-uniformizer-symbols-and-full-auxiliary-two-selmer-groups.md)。在原完整Selmer证明新增可直接标定d₀的Mordell norm消费者：若B=n³+ε3ds²、(n,6ds)=1、3|s且(n/3)(n/d)=−，则实际unram d₀必为根n那槽且(m/3)=−ε(n/3)。同一真实B的两表示若根或符号冲突即排比较；证明直接算χ(t−n)每place，不凭抽象Cl/2存在α，不声称所有B都有这种表示。
