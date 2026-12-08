@@ -24,7 +24,7 @@ def run(o):
     if len(hits)!=1: raise ValueError("missing amplitude gauge circle")
     src=PhysicalSource(o.source_arrays,o.source_hashes,o.source_scale)
     n=355;k=src.cols;p=4+k;N=len(rd)
-    E=Arrow(n-1,6,0,lambda l,r:np.zeros(4))
+    E=Arrow(n-1,6,0,lambda l,r:np.zeros(4),complete=(nodes,np.zeros((N,3)),None))
     E.physical_source=src
     j=np.arange(n);wave=3*j*E.weight
     amplitude=(1-.43**2)*j*.43**np.maximum(0,j-1)
