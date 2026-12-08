@@ -75,3 +75,13 @@ R1402 对任意有限非空的合格素数集 \(S\) 给出落在同一个固定�
 - 对有 CM 的 \(E_{\pm506}\)，R1264 的完整固定系数同时控制普通和惰性素数。若无穷多个充分大好素数在正源满足 \(p^4\nmid f_{p-1,+}\)，或在负源满足 \(p^5\nmid f_{p-1,-}\)，则相应固定族达成目标。旧二次补偿已全算清，真实三阶以上数位仍须检验。[所有分解类型的固定系数](results/R1264-one-original-coefficient-at-all-large-primes-and-two-fixed-precision-series.md) · [高阶原正常系数](results/R1269-integral-high-gauss-manin-rows-full-local-cartier-hecke-and-native-normal-coefficients.md)
 - 对高斯秩二曲线 \(y^2=x^3-34^2x\)，原二维椭圆单位类与两条指定方向的首导数判据已证。其固定实二次 Brauer 分量需要原单位在指定位置的整指数，单独的分解单位、独立的代数数对数或秩零参考没有给出该上界。[二维原比较](results/R1350-the-two-variable-beilinson-flach-class-and-the-first-anticyclotomic-derivative-at-the-gaussian-crossing.md) · [两个原单位族](results/R1354-a-fixed-real-quadratic-brauer-target-for-the-two-gaussian-elliptic-unit-families.md)
 - 对 \(E_{24}\)，原双单位杯积在固定六次数域的 Brauer 群中有指定坐标。判据需要这个指定原类的非零性。已知同一坐标线里有显式非零参考单位类。[固定场原类](results/R1272-the-complete-e24-brauer-class-over-one-fixed-sextic-field.md) · [纯三次域有号单位](results/R1280-two-genuine-signed-elliptic-units-over-one-fixed-pure-cubic-field.md)
+
+## 原 wild 层恢复整个二次系数
+
+R1411 在同一物理嵌入下构造每个原 wild 轨道，保留全部旧标签及模 \(p^{2m}\) 的相位。令原 signed 商经一个固定整单位归一为 \(F(T)\in T^2\mathcal O[[T]]\)，\(H=F/T^2\)。对于原始 \(p^{2j-1}\) 阶角色值 \(\zeta_j\)，设 \(B(\zeta_j)=(\Theta_C/\Theta_R)^2\)，\(C_i(X)=\prod_{b=1}^i\Phi_{p^{2b}}(X)\)。完整有限检验是
+\[
+ S_m=\sum_{j=1}^{m}p^{1-j}\operatorname{Tr}_{j}
+ \frac{C_{j-1}(\zeta_j)B(\zeta_j)}
+ {2-\zeta_j-\zeta_j^{-1}},\qquad H(0)-S_m\in p^m\mathcal O.
+\]
+只要某层满足 \(v_p(S_m)<m\)，整个通常主部便有限；可随素数改变层数。各层增量属于 \(p^{j-1}\mathcal O\)。对模 \(p^r\) 的正核改写，前 \(m-r+1\) 层为非负平方，最后 \(r-1\) 层保留真实未平方核。全正改写自动只保模 \(p\) 精度。仍须证明任意有限素数集外存在这样的成功检验。[完整 wild 轨道、signed 次数和精度公式](results/R1411-the-original-wild-theta-orbits-and-the-signed-iwasawa-degree.md)
