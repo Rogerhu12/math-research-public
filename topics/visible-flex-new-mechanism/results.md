@@ -182,3 +182,5 @@
 - [第19物八个真实极区宽度及两全闭价格](results/R940-opening-the-genuine-polar-clipping-width-reduces-the-focal-peak-on-the-nineteenth-physical-sphere.md) · [全支撑高度收缩与真实张量](results/R940-a-global-contraction-of-soft-heights-moves-the-two-poles-rigidly-and-has-an-exact-complete-metric-and-Green-pressure.md)
 
 - [十四步真实物](results/R940-the-actual-eleventh-torus-advances-in-physical-conformal-and-material-shear-directions-with-a-free-terminal-marked-witness.md)独立121时相对峰.14965982，八标宏2.899061，细焦缺.00008664。[十一父的99时尺度回路](results/R940-optimal-phase-similarities-and-a-single-spatial-scale-of-a-torus-metric-are-controlled-by-directed-cycles.md)给受保厚约束的最优缩放全1。
+
+- [八次真实物理修正后的整个闭环面](results/R940-the-eight-physically-altered-torus-fields-have-one-certifiably-thick-closed-family-on-the-exact-union-of-all-knots.md)在全部时间有向证明D₀≤2.66478、reach≥.266478、δmat>.30862622D₀、δE>.07016445；原注册共同误差>.37638302。二次[全三Gram续接与空间时间基加密](notes/2026-12-08-three-genuine-fields-move-from-the-proved-spline-torus-and-leave-a-common-metric-residual.md)的末物65时普通相对误差.445016。
