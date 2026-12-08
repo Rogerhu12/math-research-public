@@ -102,3 +102,6 @@
 - [两个完整球的实际下降与独立四面二变分](results/R940-two-complete-Green-pressures-move-the-actual-closed-sphere-and-a-four-surface-test-measures-negative-second-order-work.md)。48027840522/art16154045253保完整第九父，另第七父48027430531四个真面分别检查。[真管类三标统一化](results/R940-a-uniform-physical-normal-tube-and-three-separated-marks-bound-the-normalized-sphere-density-and-the-real-seat-clock.md) · [双通量与原奇势的整球后验价](results/R940-one-singular-primal-and-two-divergence-free-flux-comparisons-enclose-the-entire-closed-sphere-metric-defect.md)。
 
 - [新未偏置轴的全部连续两足、宏标与非圆整族](results/R940-the-new-unoffset-equal-speed-bour-torus-has-strict-global-thickness-and-two-certified-marked-branches-and-survives-a-fixed-nonround-equal-area-perturbation.md)证明 reach≥.264、δmat>.34D₀、δE>.15，且同一时间连续注册使全域面积形式逐材精确相同。原559对的35,776个子盒全部过，两个O(3)分支以整数正主子式定案。
+
+
+- [三次真实闭腰半步保留第16完整C²共同度量场](notes/2026-12-08-three-true-moving-waist-half-steps-retain-the-sixteenth-C2-common-metric-field.md)：48017359115，log.1413536492/Gram.1518319203，18909工作站/1408实际双足。原完整有限门全部保留，下一完整材料张量已直接接此实场。
