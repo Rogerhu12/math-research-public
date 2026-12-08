@@ -59,3 +59,17 @@ The [complex cut checker](2026-12-08-e68bc6c3-R596-complex-cut-jets.mjs) substit
 \end{array}
 \]
 All table entries are upper bounds. Thus the full real annulus with the physical complex angle of width .005 satisfies the R595 scalar, metric and output-flow margins, including \(\Re W>.5688,-\Re C>.2431, |F|<.001\). The R595 second-order **bulk** estimates apply with the output chart based at this actual state and the original frozen exterior profile. In particular its normalized weak prices are \(1.271\,10^9 e^2\) for fixed metric and \(1.514\,10^{10}e^2\) for joint metric and scalar increments at the stated radii. The actual pole response has the separate chart and normalization given in the first section.
+
+
+## The real first-jet and polar area inputs
+
+The eight-jet table in the [R590 source estimate](2026-12-07-e68bc6c3-R590-remaining-material-equations.md) bounds the low field and held pulse separately. The enlargement of the first-cell low radial Hessian leaves its first derivatives unchanged as enclosures. Add the first three real high-lift bounds of R596 on the two first cells. Relative to the exact R497 scalar one obtains over the whole material annulus
+\[
+ |\Delta v|<3.74\,10^{-10},\quad
+ |\Delta v_\tau|/w_b<1.173\,10^{-6},\quad
+ |\Delta v_\theta|/w_b<9.85\,10^{-7},\quad
+ |\log(w/w_b)|<4.293\,10^{-12}.
+\]
+For R494 the physical trace norm is \(\sum_{j\ge1}1.01^j n(n-.9997)|\Delta v_j|\), \(n=3j\). Its ratio to the true fixed-center multiplier is at most \(w\rho |d_0|(1+.0003/2)\). Multiply the two shape changes in the first section by this factor and allow also the center normalization of the old \(T\) and the northern constant scale change. The two physical trace changes are respectively \(<8.0\,10^{-11}\) and \(<3.0\,10^{-11}\). The independent mean is bounded by the scalar value increment; the high extension has zero height at both cuts. These estimates place all R503 annular moment/density/energy cells and the two complete cap area and conductivity terms within their original actual input boxes. In particular the unperturbed R497-to-R489 transfer is still included. The R503 curvature comparison at a closed Gauss zero and an off-equation curvature comparison each require their respective curvature hypotheses. For a neighborhood about the present point one subtracts the displayed input consumptions from the allowances before invoking those boxes.
+
+On the entire physical .005 strip the two supports cost less than .000345 in \(F\) as above, and the price off the supports is the original R595 estimate \(<.000879111403\). Hence a single bound is \( |F|<.000879112\). The fixed-high-field **ambient** meridional derivative has inverse \(<251248\) by the \(8.000\,10^{-7}\) comparison and baseline 209199 in the R596 proof. The continuing derivative in the prescribed Cauchy graph includes the variation of the high slope with the low scalar trace and has the separate bound 392015.
