@@ -1,5 +1,8 @@
 """Price the field change and the complete local radial loss on three reconstructed trials."""
 import argparse
+import base64
+import hashlib
+import zlib
 import json
 from pathlib import Path
 import numpy as np
@@ -79,7 +82,7 @@ def run(o):
     if grid[-1]-grid[0]<=10:raise ValueError("single endpoint trace bound")
     capdual=(trace_constant*(.00009*caps[0]+.000017*caps[1]+8e-6*par[0])+
              1.6e-7*par[0])*(1+1e-10)+1e-145
-    results=[]
+    results=[];weights=[]
     for path in o.local:
         sha=digest(path)
         if sha not in (POST,OLD):raise ValueError("different R596 material tube")
@@ -95,6 +98,7 @@ def run(o):
         ratio=np.sqrt(bare[:,0]/bare[:,2])
         K=np.column_stack((bare[:,0]+bare[:,1]*ratio,bare[:,2]+bare[:,1]/ratio,bare[:,3]))
         W=(.05*K+np.array([1e-10,1e-10,1e-9]))*(1-1e-10)
+        weights.append(W.astype("<f8"))
         dt,ang,val=np.moveaxis(C[:,:,0,:,:],2,0)
         D,S,G,V=(price[:,k,None,None] for k in range(4))
         load=np.stack((D*dt+S*ang,S*dt+G*ang,V*val),axis=2)
@@ -121,8 +125,12 @@ def run(o):
         capHalfNorm=caps.tolist(),capAndReferenceMetricNormalizationDual=capdual.tolist(),
         trueRadialSchurOnRetainedFieldSquaredUpper=(np.sum(rad,axis=0)*(1+1e-10)+1e-140).tolist(),
         results=results,scope="residual of encoded P6 forcing minus the actual R596 derivative of the three unshifted P6 trials; continuous reference forcing and remaining nonlinear source require additional prices")
-    o.out.write_text(json.dumps(result)+"\n")
+    packed=np.ascontiguousarray(np.stack(weights),dtype="<f8").tobytes()
+    result["weightDataSHA"]=hashlib.sha256(packed).hexdigest()
     print(json.dumps(result),flush=True)
+    result["packedWeights"]=base64.b64encode(zlib.compress(packed,level=9)).decode("ascii")
+    result["weightAxes"]=["coefficient tape in results order","4119 original cells","tau/theta/value"]
+    o.out.write_text(json.dumps(result)+"\n")
 
 
 if __name__=="__main__":
