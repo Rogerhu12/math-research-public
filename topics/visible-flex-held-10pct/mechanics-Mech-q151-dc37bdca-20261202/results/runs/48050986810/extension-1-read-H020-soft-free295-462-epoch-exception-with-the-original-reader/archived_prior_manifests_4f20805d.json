@@ -1,0 +1,8 @@
+{
+  "source_commit": "270f4786409444901f8d6569abe1d94e454ae97a",
+  "retained_current_manifest": "results/runs/48050986810/extension-1-read-H020-soft-free295-462-epoch-exception-with-the-original-reader/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199947836,
+  "registry_sha256": "1b187e2059acc9601140ff3818b02deadb6d553a2bfc36c8e12d4c10678e7993"
+}
