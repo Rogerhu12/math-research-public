@@ -4,6 +4,10 @@
 
 此前完整交接和逐次实际拉取回执逐字保存在 [截至 R1434 的交接](notes/2026-12-08-handoff-through-r1434-d9b8d2e9a681.md)，沿该页归档链读更早内容；并读 [open](open.md)、[GAPS](GAPS.md)、[结果索引](results.md)。$D:y^2=x^3-648$ 在 $5,7,11,13$、$D':y^2=x^3-200$ 在 $7,11,13$ 处整个通常主部有限，尚无无穷素数结论。
 
+## 立即纠错：R1436旧版本已撤回
+
+2026-12-08 19:32 UTC根发现新四次模型三进处的自扭反交换矛盾，三位子代理重新独核均确认。原 $B_{2,\infty}$ 实现、split toric 线与所谓全二维 $W_1$ 均撤回；正式页已在 cc2873a6faf33342e4690172069c410bab97f305 改为完整反证，源页也已标撤回。正确位置是 $B_{3,\infty}$，正在重算实际2/3/5旧型与signed比较。不得复用旧六期构造。R1432–R1435不依赖这项新四次输入，保持原有效范围。
+
 ## 当前已证输入
 
 R1432把同一 $E_{225}$ 原导数搬到 Hamilton 模型并完成 signed 单位比较；四轴的非对角旧角色仍为三进导子 $\delta^6$、阶被 $9$ 整除，不能用有理 sextic 秩一线替代。
@@ -18,7 +22,7 @@ R1432把同一 $E_{225}$ 原导数搬到 Hamilton 模型并完成 signed 单位�
 
 ## 当前研究方向与同步
 
-继续处理原零角投影在所有深度的精确消零约束、所有好素的 spherical 条件、两不同 quaternion 模型的联合表，以及不同 weight-one 自扭字段的原切线。原 $f_0$ 在第一奇球为零，实际首导使用第二球及更深层的全部 tame 与 wild 标签；完成只需任意有限估值，不能无故加严成首位单位。新的联合等分布与 quartic 输入尚在独立全文核查，未作为已证原非零结论登记。
+继续处理原零角投影在所有深度的精确消零约束、所有好素的 spherical 条件、两不同 quaternion 模型的联合表，以及不同 weight-one 自扭字段的原切线。原 $f_0$ 在第一奇球为零，实际首导使用第二球及更深层的全部 tame 与 wild 标签；完成只需任意有限估值，不能无故加严成首位单位。联合等分布已登记 R1435；新 quartic 输入的旧 Hamilton 版本因上述硬错误撤回，修正版待完整核查。均未给出原首导的无穷非零。
 
 最新成功实际拉取：2026-12-08 19:13:18 UTC，Actions run 48139390619 的部分克隆实际执行 git pull --rebase origin main，已读提交 **2f64f21cf1116885c2297dd7958515cbb02df2dd**；相对前次已读提交，根 README 与本课题 README diff 均为空。根已回读完整 job 日志。该回执和此前每次 pull 的提交已在上述归档中逐条保存。
 
@@ -32,8 +36,8 @@ R1432把同一 $E_{225}$ 原导数搬到 Hamilton 模型并完成 signed 单位�
 
 实际同步：2026-12-08 19:27:53 UTC，Actions run 48142301723 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **650deeadd067988e1603ef0ac8e3e0d3aa401e08**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
-### R1436：两条原曲线的四次Hamilton模型、二维三进旧模与精确genus切向
+### R1436原登记的撤回
 
-以导子16的实际 Ω、Ω²=q−8 构造同一 B2∞ 上 E225×E−1800 和 E−200×E25，原完整 signed 首导各与此前模型差单位。旁角色 Ωq5 的四个参考已严格秩零。E−200 三进 W1 恰由两全toric线铺满，unipotent 作用矩阵及5处两种完整匹配已算清；两weight-one的另一虚CM域分别Q√−15、Q√−10。p≡47 mod120的普通CM切向在原GK的迹为零，不能替代原K角导；其经典holomorphic二点行列式也因唯一秩二因子而为零。此新输入保留原判据，尚未证明无穷p非零。[完整证明](results/R1436-a-quartic-hamilton-model-for-both-original-curves-and-its-exact-genus-tangents.md)。
+19:27的登记包含错误 Hamilton 模型；其几何与二维旧型断言已由上面的直接自扭反证撤回。详见 [更正全文](results/R1436-a-quartic-hamilton-model-for-both-original-curves-and-its-exact-genus-tangents.md)。下列实际同步回执保留。
 
 实际同步：2026-12-08 19:27:57 UTC，Actions run 48142301723 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **92f58256f1dc502e410026d6c3ac3c3b5b86a8cf**；相对前次已读提交，根 README 与本课题 README diff 均为空。
