@@ -1,0 +1,8 @@
+{
+  "source_commit": "dc32dedfa6683bb843ddfcfefb136d40f7194751",
+  "retained_current_manifest": "results/runs/48034802327/extension-1-audit-remaining-completed-receiver-source-references-without-changing-originals/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1700,
+  "tracked_directory_before_bytes": 199995219,
+  "registry_sha256": "1f9046f6514c89bd488e6292503fde02688c7e82230923f9e1fdb906e6fdb984"
+}
