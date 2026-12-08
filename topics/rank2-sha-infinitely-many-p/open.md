@@ -112,3 +112,25 @@ R1416改用相反primitive norm层的未除参考配对 \(T_{ii}(\zeta)\)，有�
  L_{i,p}=\sum_{\operatorname{ord}\zeta=p}\frac{T_{ii}(\zeta)}{2-\zeta-\zeta^{-1}}\in\mathbf Q
 \]
 经该固定整数放大后为整数，bad时被 \(p\) 整除。完整 \(p(p+1)\) 个实际自对偶邻点将它写为固定有限 \(\mathrm{SU}_2\) theta表的Bernoulli切向加权和。若在无穷多个惯素证明任一原行的该整数不被 \(p\) 整除，便达目标。无权邻接和已知为 \((p+1)\) 倍原质量，不能代替这个加权和。全部残余标架下lift无关的充要条件已精确化为所有互补原Hermite系数积模 \(p\) 为零；这只判断标架作用，尚非原值的非零定理。[原配对、全邻表与完整标架判据](results/R1416-the-denominator-free-opposite-wild-products-and-their-complete-weighted-special-unitary-neighbors.md)
+
+
+## 完整 signed 首导与同一 E75 转移中的两个原向量
+
+R1418以固定全局分母的完整原表构造有界分布 \(\mathcal N_{ij}\)，\(\mathcal N_{00}(0)=p+1\) 是单位，\(Q_i=\mathcal N_{i0}/\mathcal N_{00}\) 满足 \(Q_i^2=F_i\) 和
+\[
+ \mathcal N_{ij}=\mathcal N_{00}Q_i Q_j^\iota,\qquad
+ \mathcal N'_{i0}(0)=(p+1)Q_i'(0).
+\]
+若 \(z_{i0,m}(s)\) 是保留全部旧标记的第 \(m\) 层实际原表值，\(s\) 取平衡提升，则
+\[
+ M_{i,m}=p^{1-m}\sum_s s\,z_{i0,m}(s),\qquad
+ \mathcal N'_{i0}(0)-M_{i,m}\in p^m\mathcal O.
+\]
+因此只须在无穷研究素数各找到某个深度 \(m\) 使 \(v_p(M_{i,m})<m\)，无需限定第一位为单位。首层完整切向和还满足
+\(\sum_{\lambda,k}k\,a_{i0}(\lambda,k)\equiv-(p+1)^2\kappa_p\,s_i^{(p+1)}(0)/(p+1)!\bmod p\)，参考质量与物理尺度已付清。[完整有界分布及首层混合补篇](results/R1418-the-fixed-projective-hecke-table-and-the-integral-signed-first-derivative-of-the-opposite-periods.md)
+
+R1419将原 \((225,25)\) 和 \((-1800,-200)\) 两有序对转入同一真 \(\pi_{E_{75}}\)，其完整有限环面角色分别是 \(\Omega=\theta_{75}/\theta_{25}\) 和 \((\chi_{-8}\circ N)\Omega\)。第二对的目标在第二槽，原首导为 \(-(p+1)Q'_{-200}(0)\)。二者正是固定二进局部表示中中心顶与距离二球的读取；三个距离一顶恒零，六个距离二顶在每个 wild digit 上精确同比例。两原导数同时为零恰使全部十顶球的原有号首导为零，但未控制更深球。[真转移与完整二进球证明](results/R1419-the-mixed-signed-gross-period-in-the-true-quaternionic-transfer-of-the-rational-curve-with-coefficient-75.md)
+
+R1420在同一个原秩二乘积上给出完整2、3处交换，两投影是单位。令 \(a_j=[T^j]Q_{225},d_j=[T^j]Q_{-200}\)，则两单位比的二阶原系数为 \(-2a_1d_1/o\)，另两投影之和的三阶系数为 \(4(a_1d_2-a_2d_1)\)，其中 \(o\) 是固定非零参考质量。在无穷素数使后一系数非零即可；单位的常数项本身未给出此结论。[四真交换及两个单位](results/R1420-the-four-old-translates-of-one-mixed-definite-form-and-two-signed-units.md)
+
+R1417已把原 Gaussian 整差降到一次 Cartier 读取，并保留三次整差的完整两位等ogeny球。补证进一步算出真实 Eisenstein 权和所有两位 Hermite 项：两个表面上新增的高系数自动相消，最终只剩原行列式 \(g=-\Delta(p+1)/((p+1)!(2p+2)!)\)。不能再把其中任何一个高项当作独立非零输入。[Cartier、完整球及自动相消](results/R1417-one-cartier-image-of-a-weight-three-gaussian-form-at-the-original-supersingular-point.md)
