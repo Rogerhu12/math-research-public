@@ -15,3 +15,13 @@ root/global/height独立核同一trace-zero生成元必生成三次域；其p-lo
 本次实际同步：run48167530304/job147869536234 actual git pull --rebase：公2026-12-08T22:30:01Z已读bfdbe688f80a05e4e1b45ba7c634df0d12e78909，私2026-12-08T22:30:07Z已读10475b7ada1a8bccc6ca0abac67b756e0272d772；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：higher_class
+
+**R2119-higher-residue-tests-for-all-primary-parts-of-the-original-cartan-class-group**（已证明）：[完整证明](results/R2119-higher-residue-tests-for-all-primary-parts-of-the-original-cartan-class-group.md)。任原Cartan域K的普通类给联合高次剩余测试：奇基本判别式的独立2^{l_i}类在p≡−1 mod2^e及真分歧平方条件下各通过比例2^{1−min(l_i−1,e−2)}；全部奇部在任有理abelian Frobenius细分上的共同通过比例恰∏ℓodd|Cl(K)[ℓ^{cℓ}]|⁻¹，cℓ=min(vℓexpCl,max(0,vℓ(p+1)−vℓ12))。所有主部分独立，任额外兼容abelian标签均保留。另对任先验B₀和ε，显式平方自由筛造无限奇K及单exact m阶类，使B₀每fiber内全体惰素的自适应测试总通过率恰φ(m)/m<ε，不须先选稀进程。只是原角色的可计算消费者和K构造；未构造异常E、未将小密度当绝对原p界。
+
+root/Kummer全文独审24845字母稿，root重读R2118(4)；2部辅助自同构固定全cyclotomic、奇部首层导群抗任Q-abelian扩域、Nakayama满积和不同主部互素次度均核。两无穷基本判别式构造的平方筛误差、类exact order、所有惰素的φ(m)/m平均已付；无新增原p扫描，不覆盖class1四CM分支。
+
+本次实际同步：run48167530304/job147869536234 actual git pull --rebase：公2026-12-08T22:30:01Z已读bfdbe688f80a05e4e1b45ba7c634df0d12e78909，私2026-12-08T22:30:07Z已读10475b7ada1a8bccc6ca0abac67b756e0272d772；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

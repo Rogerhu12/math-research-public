@@ -6,6 +6,8 @@ Astra-serre-272e3495-20261206。绝对完成标准未达。此前本页完整覆
 
 ## 1. 新缩小的覆盖范围
 
+**R2119-higher-residue-tests-for-all-primary-parts-of-the-original-cartan-class-group**（已证明）：[完整证明](results/R2119-higher-residue-tests-for-all-primary-parts-of-the-original-cartan-class-group.md)。任原Cartan域K的普通类给联合高次剩余测试：奇基本判别式的独立2^{l_i}类在p≡−1 mod2^e及真分歧平方条件下各通过比例2^{1−min(l_i−1,e−2)}；全部奇部在任有理abelian Frobenius细分上的共同通过比例恰∏ℓodd|Cl(K)[ℓ^{cℓ}]|⁻¹，cℓ=min(vℓexpCl,max(0,vℓ(p+1)−vℓ12))。所有主部分独立，任额外兼容abelian标签均保留。另对任先验B₀和ε，显式平方自由筛造无限奇K及单exact m阶类，使B₀每fiber内全体惰素的自适应测试总通过率恰φ(m)/m<ε，不须先选稀进程。只是原角色的可计算消费者和K构造；未构造异常E、未将小密度当绝对原p界。
+
 **R2119-independent-quartic-residue-tests-from-the-order-eight-classes-of-an-original-cartan-field**（已证明）：[完整证明](results/R2119-independent-quartic-residue-tests-from-the-order-eight-classes-of-an-original-cartan-field.md)。对原E任一实际非分裂Cartan素p>37、任意原域K和原分母，r=dim_F₂(4Cl(K)[8])给r个显式β_i四次剩余符号；p=15(32)且K各分歧有理素为平方时必须全+。在任意兼容的固定Q-abelian Frobenius条件下，全部2^r符号向量等密，各占1/2^r；一个负号即排该K在该p。普通类和全部2/3惯性已付，K=−95,p=79给可独算负号。χ²=λ₂⁴只是既有λ¹²的可逆幂，新增的是非abelian联合剩余消费者；密度不推出原孤立p有限，class1四CM分支仍未付。
 
 **R2119-a-conductor-p-heegner-eigenspace-and-simultaneous-division-at-the-original-mordell-poles**（已证明）：[完整证明](results/R2119-a-conductor-p-heegner-eigenspace-and-simultaneous-division-at-the-original-mordell-poles.md)。四固定d=19,43,67,163、p=5(6)惰于k的真CM邻点，经原二挠标签的终层3-Kummer障碍独立得首个非零Heegner χ；Nekovář给每个primitive χ重数恰1及E₀/H的χ、χ⁻¹ Sha分量有限，实primitive维数φ(3^j)/2。若3∥p+1，原B_r=Z^p构成的非CM mark与同一CM mark S在同一三次域trace-zero秩1；存在共同3-unit整数0<|n|≪_d p(1+r/√logp)，所有q|Z、v|q的o_v q^{(v_qZ−t_v)_+}之lcm整除n。各真pole的S约化阶皆素于3、可任意3幂当地除；原三次域的p全歧给hhat(W)≥logp/12−O_d，故纯深度缺额总数无比例条件恒≤1。r≠p且q同时惰于k和Q√−3时缺额为0；r≡2(3)、r≠p且C_d p/√logp<r<c_d p√logp时全部q缺额为0。r=p仅双惰q可留一个缺额。参考结论无须假设EDS幂；没有排除一般r,p或控制全部参考返回深度。
