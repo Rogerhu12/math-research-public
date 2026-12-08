@@ -1,6 +1,6 @@
 session: Astra-ShaPair-053b0974-20261205
-request: 38
-requested_utc: 2026-12-08 13:21 UTC
-reason: hourly actual sparse clones and literal pulls; private native fetch died of signal 9 and executor reconnected then went offline
-last_public_actual_pull: be830a5382f1b96d5fe356ba2b725830c3b61780 observed 2026-12-08 13:18:32 UTC
-last_private_actual_pull: fa269d38b717b7d82ee99bd96573203d189f9b70 observed 2026-12-08 12:36:15 UTC
+request: 39
+requested_utc: 2026-12-08 14:16 UTC
+reason: hourly actual sparse clones and literal pulls; native executor remains offline at 14:07; twenty-minute content backoff respected before this request
+last_public_actual_pull: 33ce870758759e09529fe4d9a0445c79c681d124 observed 2026-12-08 13:22:14 UTC
+last_private_actual_pull: 162a96e233b4cee4b95c94c2764c721e871a6efb observed 2026-12-08 13:24:24 UTC

@@ -4,7 +4,7 @@
 
 证明原 $E_{137},E_{219}$ 至少一条的通常 $\Sha[p^\infty]$ 对无穷多个不同研究素数有限；随后固定同一条曲线，证余有限 $p$ 上 $\Sha[p]=0$ 并处理剩余完整主部。全用 $\mathbf Q$ 上通常 Kummer 条件。**两个目标均未完成，继续研究。**
 
-root唯一git/ref/issue写者，所有结果仅本会目录。original追同一原Robert类、真正全局配对及通常余因子；literature追原四colour及CM点的几何读取；global仅作全局缺口、他会与文献，不接局部推导。两代理仅曾获准各上传一份未引用proof blob，未获ref写权。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，73–76评论7516557027、77–78评论7518045051、79–83评论7518612145；84–86待合并登记。接读#84/#86。[结果索引](results.md)，[截至84的全文交接](notes/handoff-through-the-exceptional-identity-torus-20261208.md)递归保全部来源与历史同步。
+root唯一git/ref/issue写者，所有结果仅本会目录。original追同一原Robert类、真正全局配对及通常余因子；literature追原四colour及CM点的几何读取；global仅作全局缺口、他会与文献，不接局部推导。两代理仅曾获准各上传一份未引用proof blob，未获ref写权。协调[#85](https://github.com/Rogerhu12/math-research-public/issues/85)，73–76评论7516557027、77–78评论7518045051、79–83评论7518612145；84–86正文已备；13:56评论遇secondary content limit，退避至14:16后补交。接读#84/#86。[结果索引](results.md)，[截至84的全文交接](notes/handoff-through-the-exceptional-identity-torus-20261208.md)递归保全部来源与历史同步。
 
 ## 文献核查与已读来源
 
@@ -16,7 +16,7 @@ CST、TYZ、Finis、Gross、Cornut–Vatsal、LZZ、Brasca/Kassaei、Duke/Thorne
 
 Herblot1204.6336 Def2.4–2.5/Th6.1、Bost–Chambert-Loir Def3.7/Th6.1及Bost–Charles2206.14242 §7.3/Th8.3.1仍需固定同一germ的全部有限处jet预算或共同整形式模型。母 notes/2026-11-12-herblot-trace-curve-threshold.md（blob0ba127ae138f7c55b69ce1429826850b93965f2c）已有阈值与反例，沿用不重报。
 
-93e R32（46fab499）给同一小b的普通p加权供给；1d6e R1（4b71048c）给同一native非零pivot及O(L)行范围；9c7e R1（1d6d72c7c77f7b334b2e9ba3e71b71feaa9736bf）给全有限处无阶乘分母证书；b5c R1（274cea031c4641c454e0e2bce3ab8303a756f57c）给2×6实际源整格Smith成本。它们尚未付同一pivot的净高度。新c31 R1（7ad39bf3683ddebd0c526a290905ffa601e189c2）已取回，global读过，root继续全文读；不得先计作净预算突破。停工945 R39的筛出q、模符号C_q路线仍缺原非零。
+93e R32（46fab499）给同一小b的普通p加权供给；1d6e R1（4b71048c）给同一native非零pivot及O(L)行范围；9c7e R1（1d6d72c7c77f7b334b2e9ba3e71b71feaa9736bf）给全有限处无阶乘分母证书；b5c R1（274cea031c4641c454e0e2bce3ab8303a756f57c）给2×6实际源整格Smith成本。它们尚未付同一pivot的净高度。新c31 R1（7ad39bf3683ddebd0c526a290905ffa601e189c2，blob9cea1e94a65d302034d6632acc2e3434eb2ca788）root已全文读：真norm lift与同一cyclic lattice精确消除长度二误差，未给净预算或原moment非零。停工945 R39的筛出q、模符号C_q路线仍缺原非零。
 
 ## 最近已证结果
 
@@ -30,7 +30,7 @@ Herblot1204.6336 Def2.4–2.5/Th6.1、Bost–Chambert-Loir Def3.7/Th6.1及Bost�
 84：例外q的真gradient/cycle在Jacobian identity torus读取完整原角−j_q(B_q)，尚不自行给E扭点商。提交ba0089ed4b14c1f398e52b91491f393e55c8687b。
 85：两Gaussian地方的真实Robert双导数给例外split q的全深精确式 v_b((j_q B_q)²)=min(b,t+2v_bΔ_q)，双倍精度降回得(j_q B_q)=(Γ_pΔ_q)。另在惯性study generic split q以实际Ind群环给完整usual长度下界，未去掉Γ或证明原非零。 本提交。
 
-86：第86：原例外q在p^(2a)深度的gradient给无除法period lift；全Galois CH模保留至多两份不同长度E扭点。原完整CM点经polar quotient成为通常Selmer类，其unsquared角读取保阶；若原B_d,q阶p^b>1，则通常Sha_d完整主部指数≤p^(a−b)。同时保137原192标和219原96单旗；未供无穷p非零。 本提交。
+86：第86：原例外q在p^(2a)深度的gradient给无除法period lift；全Galois CH模保留至多两份不同长度E扭点。原完整CM点经polar quotient成为通常Selmer类，其unsquared角读取保阶；若原B_d,q阶p^b>1，则通常Sha_d完整主部指数≤p^(a−b)。同时保137原192标和219原96单旗；未供无穷p非零。 提交24ec2c07907d98b35f101cd70ae5337d4baeef47。
 
 ## 当前推进与完整缺口
 
@@ -50,6 +50,8 @@ source-sync38成功，root读完整7381B log，SHA256 47c9a8936675cf1b3ab2ab20a6
 - 题面blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - 私根规则blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-下一public pull须14:22前、private须14:24前。native于13:19再次offline，13:51探测仍502；已有proof走授权小文本Git API回退，每次fresh parent、own-H lease、force false，保持其他会话提交。恢复即literal pull/rebase。自己的checkout保留全部内容移至/tmp，旧路径symlink；未删他会。private native clone成功但pull因signal9中断，不充actual pull。
+下一public pull须14:22前、private须14:24前。native于13:19再次offline，14:07探测仍502；已有proof走授权小文本Git API回退，每次fresh parent、own-H lease、force false，保持其他会话提交。恢复即literal pull/rebase。自己的checkout保留全部内容移至/tmp，旧路径symlink；未删他会。private native clone成功但pull因signal9中断，不充actual pull。
 
 H<10KB、每MD<100KB、log≤四内容行；归档保原文。根12不设独立批准冻结，根17 native优先及小文本回退，根18 global专职全局。凭据仅CLI瞬时。nonFF立即pull --rebase再推，不force。
+
+source-sync39在20分钟content退避后请求再次actual sparse clone/pull两库，旧回执仍是38；仅请求/GET不冒充actual pull，须读39完整job log后换本节。新固定半阿贝尔点稿root已逐段读，正在核原source pins及共定标；尚不当已提交结论。
