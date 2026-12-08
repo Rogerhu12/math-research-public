@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1319（同一原立方包的全部旧水平测试）**。所有固定旧水平测试的算术首导数都是同一个原导数的明确倍数。辅助分裂素数十九的零首项能读回更高切向，但未提供新的独立非零行。[完整证明](results/R1319-all-tame-old-tests-on-the-same-cubic-packet-give-one-arithmetic-first-derivative.md)。
+
 - **R1318（原立方导数的两个独立球周期极限）**。两个完整有向球周期分别收敛至原切向周期，原零常数项保证旧截口无关；共同实相位不提供符号或原和的非零性。[完整证明](results/R1318-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md)。
 
 - **R1317（典范普通 Frobenius 与原留数的权十四形式）**。由真实普通 Frobenius 恢复惰素处原第三位，并用 Cartier 送入固定水平权十四空间。仍须读取指定原 CM 点的二阶系数。[完整证明](results/R1317-the-canonical-ordinary-frobenius-and-a-weight-fourteen-form-for-the-original-heegner-residue.md)。

@@ -27,3 +27,11 @@
 两个完整有向球周期分别收敛至原切向周期，原零常数项保证旧截口无关；共同实相位不提供符号或原和的非零性。[完整证明](results/R1318-the-two-individual-spherical-period-limits-at-the-native-cubic-derivative.md)。
 
 实际同步：2026-12-08 01:43:51 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ddd3aa4f3efe494d539d6ecca31595c0947853b4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1319：同一原立方包的全部旧水平测试
+
+所有固定旧水平测试的算术首导数都是同一个原导数的明确倍数。辅助分裂素数十九的零首项能读回更高切向，但未提供新的独立非零行。[完整证明](results/R1319-all-tame-old-tests-on-the-same-cubic-packet-give-one-arithmetic-first-derivative.md)。
+
+实际同步：2026-12-08 01:43:54 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **41d8b67d3d0c89b42fbc6d7201692ae4062d8953**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-08 01:43:58 UTC，Actions run 47964958573 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4ca541ea9da688c72a9ab484805a512e3db12015**；相对前次已读提交，根 README 与本课题 README diff 均为空。
