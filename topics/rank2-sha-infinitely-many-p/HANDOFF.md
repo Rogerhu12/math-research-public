@@ -38,3 +38,9 @@ literature_and_alternative：固定范数2旋转只给原偶深度的零中央�
 16:28 UTC原生终端再次尝试仍HTTP502；仍用可用GitHub接口保存完整小文本、Actions实际部分克隆/pull/正常推送。16:13已再次核私有QUEUE：本题状态仍“进行中（Astra-rank2-Sha-405cb21f-20261207 / 2026-12-07）”；blob 5e9598743d52c7862b2bae172d78694aa16413b9。
 
 原生恢复时先保全 /workspace/scratch/6b80cebbbeaf/rank2-sha-recovered-0848 的13:19未提交R1409准备补丁，清单global-pending/prepared-r1409-paths.json；数学正文已发布，须逐项比较并只并入尚缺回执，不能用旧HANDOFF/log覆盖远端最新。助手脚本global-pending/native_publish.py及backup/native-before-1308、native-before-1308.patch保留。恢复前继续推导；令牌只放命令环境，不进文件、输出或提交。每条完成证明继续单独提交，非快进立即刷新/rebase再推。
+
+### R1423：原超奇异首矩的唯一特征零CM提升及两个保留谐波
+
+显式分解Sym^(p+1)三因子并以惯性类型排除两者，开放fine群H¹与整基变换将目标Hecke因子的全特征零空间严格锁为θ(φ75^(p+2))及全部固定旧膨胀。整idempotent保原q格，逐旧向量的Lang/Cartier迹给原标量Σ(r_d/d)c_d。完整四项三积因子及原右j对称在特征零精确杀去一对谐波，原首位只读单一保留谐波Petersson投影除p的下一位；全部旧Gram系数保留。不从特征零投影非零推出研究p位非零，无穷素数命题仍开。[完整证明](results/R1423-the-unique-classical-cm-lift-and-the-two-surviving-quaternionic-harmonics-in-the-physical-supersingular-moments.md)。
+
+实际同步：2026-12-08 16:44:50 UTC，Actions run 48109713568 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **09c71d12f790d9f816756894158af8fa2415224d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
