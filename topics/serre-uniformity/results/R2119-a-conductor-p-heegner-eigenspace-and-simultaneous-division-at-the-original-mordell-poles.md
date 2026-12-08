@@ -13,7 +13,7 @@ Let $H=k_{\mathcal O_p}$ be the ring class field of the order $\mathcal O_p=\mat
 * Some first level $j\in[1,a]$ has $S_{A,j}$ of infinite order. At this level, **each** primitive character $\chi:C\to\mu_{3^j}$ has multiplicity exactly one in $M_d(H)\otimes\mathbf C$. The $\chi$ and $\chi^{-1}$ components of the Tate–Shafarevich group of $E_0:y^2=x^3+1$ over $H$, with coefficients in $\mathbf Z[\chi]$, are finite. The primitive part of $M_d(L_j)\otimes\mathbf Q$ has dimension $\varphi(3^j)/2$. The character order is a power of three, while its ring class conductor is the variable prime $p$.
 * Suppose $3\parallel(p+1)$. Put $L=L_1$, $S=S_{A,1}$, and $S'=S_{F,1}$. The trace-zero part of $M_d(L)\otimes\mathbf Q$ has dimension **one**. Both $S$ and $S'$ have infinite order and are indivisible by three modulo torsion. There is a nonzero integer $n$, prime to three, with
 $$
-              |n|\ll_d p\bigl(r+\sqrt{\log(2p)}\bigr),\qquad
+              |n|\ll_d p\left(1+\frac{r}{\sqrt{\log(2p)}}\right),\qquad
               [n]S\in M_{d,e_q}(L_v)
               \quad(q\mid Z,\ v\mid q),\qquad e_q=v_qZ.              \tag{2}
 $$
@@ -23,7 +23,7 @@ $$
       \operatorname{lcm}_{q\mid Z,\ v\mid q}
           \left(o_v\, q^{\max(0,e_q-t_v)}\right)                     \tag{3}
 $$
-divides $n$. Thus for sufficiently large $r,p$, $\sum_{q\mid Z}\max_{v\mid q}(e_q-t_v)_+\le 2$. If $\max(r,p)/\min(r,p)$ tends to infinity in a family, the right side can be replaced eventually by one. Both $S$ and the individual return depths in (3) come from the CM curve. The target valuations $e_q$ come from the non-CM curve.
+divides $n$. Thus for sufficiently large $r,p$, $\sum_{q\mid Z}\max_{v\mid q}(e_q-t_v)_+\le 1$, without a condition on their ratio. Section 5 gives additional splitting and size restrictions on the possible single defect, and a whole transition range where every defect is zero. Both $S$ and the individual return depths in (3) come from the CM curve. The target valuations $e_q$ come from the non-CM curve.
 
 ## 1. The common marking and the ring class field
 
@@ -78,10 +78,24 @@ $$
                       [T_d u_F]\,S=[T_d u_A]\,S'.                  \tag{5}
 $$
 
-To bound the coefficients uniformly, the absolute logarithmic height of the invariant of any cyclic $p$-isogenous neighbor of $X$ is bounded by $h(j(X))+9.204+12\log p$ by F. Pazuki, *Modular invariants and isogenies*, [Theorem 1.1, inequality (1)](https://arxiv.org/pdf/1611.01094#page=1). Equation (4) and canonical/Weil height comparison on $M_d$ therefore give $\widehat h(Y_U(X))\ll_d 1+h(j(X))+\log p$. The norm triangle inequality for the square root of canonical height, applied to $(p+1)/3$ terms, and $\widehat h(W)\ge c_d$ now show
+The generating point satisfies the stronger lower bound
 $$
-        |u_A|\ll_d p\sqrt{\log(2p)},\qquad
-        |u_F|\ll_d p\bigl(r+\sqrt{\log(2p)}\bigr).                 \tag{6}
+                 \widehat h(W)\ge \frac{\log p}{12}-O_d(1).       \tag{5a}
+$$
+Here and below $W$ denotes any lift in $M_d(L)$ of the chosen free generator; torsion does not change its canonical height. Its free class has trace zero and is nonzero, so $W\notin M_d(\mathbf Q)$. If $x(W)$ were rational, its ordinate would have degree at most two; since it belongs to a field of degree three, it too would be rational. Thus $\mathbf Q(x(W))=L$.
+
+There is a unique place of $L$ over $p$, of ramification degree three. The ramification is tame and its local discriminant exponent is two. Choose $\alpha=x(W)$ or $1/x(W)$ so that it is integral at this place; $x(W)\ne0$ by its degree. All conjugates of $\alpha$ are then $p$-integral. Let $F(X)=b\prod_{i=1}^3(X-\alpha_i)\in\mathbf Z[X]$ be its primitive integral minimal polynomial. Its leading coefficient is a $p$-adic unit: if $p\mid b$, integrality of all elementary symmetric functions of the $\alpha_i$ over $\mathbf Q_p$ would make every coefficient of $F$ divisible by $p$. Hence the discriminant of the local order $\mathbf Z_p[\alpha]$ differs from $\operatorname{Disc}F$ by a $p$-adic unit, and $p^2\mid\operatorname{Disc}F$. The root-difference estimate gives
+$$
+ p^2\le|\operatorname{Disc}F|
+ \le 2^6\left(|b|\prod_i\max(1,|\alpha_i|)\right)^4
+ =64\exp(12h(\alpha)).
+$$
+Since $h(\alpha)=h(x(W))$ and the canonical-height comparison is on the single fixed curve $M_d$, this proves (5a). In particular $\widehat h(W)\gg_d\log(2p)$ after increasing the fixed threshold. This argument does not assume an integral global generator for $L$ or a uniform lower bound for arbitrary elliptic curves.
+
+To bound the coefficients uniformly, the absolute logarithmic height of the invariant of any cyclic $p$-isogenous neighbor of $X$ is bounded by $h(j(X))+9.204+12\log p$ by F. Pazuki, *Modular invariants and isogenies*, [Theorem 1.1, inequality (1)](https://arxiv.org/pdf/1611.01094#page=1). Equation (4) and canonical/Weil height comparison on $M_d$ therefore give $\widehat h(Y_U(X))\ll_d 1+h(j(X))+\log p$. The norm triangle inequality for the square root of canonical height, applied to $(p+1)/3$ terms, and (5a) now show
+$$
+        |u_A|\ll_d p,\qquad
+        |u_F|\ll_d p\left(1+\frac{r}{\sqrt{\log(2p)}}\right).                 \tag{6}
 $$
 Indeed $h(j(A))$ is fixed and $h(J)\le 3h(x([r]G_d))+O_d(1)\ll_d r^2$. There is no uniform bound on an Euler system index being used in (6).
 
@@ -91,7 +105,59 @@ $$
 $$
 This calculation does not depend on the differential or any local root phase. On the fixed good model it puts each neighbor in the formal subgroup of depth at least $e_q=v_qZ$. That subgroup is closed under addition. Summing over the actual color gives $S'\in M_{d,e_q}(L_v)$ at **every** $v\mid q$, since the argument works over any choice of place of the line field above $v$. Now (5) proves (2) with $n=T_d u_F$. Since $n$ is prime to three, $\bar S$ has order prime to three at every such place. Conversely on a good formal group at $q\ne3$, multiplication by three is invertible. Thus $\bar S$ has order prime to three exactly when $S$ is locally divisible by arbitrarily high powers of three.
 
-For the sharper simultaneous integer (3), $[o_v]S$ is a nonzero formal point as $S$ is nontorsion. Since $q>3$ and $L_v/\mathbf Q_q$ is unramified, the formal logarithm is an isometry at every positive integral depth. Multiplication of a formal point by an integer $b\ne0$ increases its depth by $v_q(b)$. Hence (2) implies $o_v\mid n$ and $v_q(n/o_v)+t_v\ge e_q$, proving (3). In particular the product $\prod_{q\mid Z}q^{\max_{v\mid q}(e_q-t_v)_+}$ divides $n$. Three factors counted with multiplicities would cost more than a constant times $p(r+\sqrt{\log(2p)})$ for all sufficiently large $r,p$, as each $q>\max(r,p)$. Two factors already cost more than this along a family with $\max(r,p)/\min(r,p)\to\infty$. These observations prove the claimed defect bounds. They also apply when all denominator primes but one have small order, and require no distribution hypothesis on those primes.
+For the sharper simultaneous integer (3), $[o_v]S$ is a nonzero formal point as $S$ is nontorsion. Since $q>3$ and $L_v/\mathbf Q_q$ is unramified, the formal logarithm is an isometry at every positive integral depth. Multiplication of a formal point by an integer $b\ne0$ increases its depth by $v_q(b)$. Hence (2) implies $o_v\mid n$ and $v_q(n/o_v)+t_v\ge e_q$, proving (3). In particular the product $\prod_{q\mid Z}q^{\max_{v\mid q}(e_q-t_v)_+}$ divides $n$. The improved bound (6) gives
+$$
+ \frac{|n|}{pr}\ll_d \frac1r+\frac1{\sqrt{\log(2p)}}\longrightarrow0
+ \quad\text{as both }r,p\longrightarrow\infty.
+$$
+Two prime factors, counted with multiplicities, in the preceding product would contribute at least $\max(r,p)^2\ge pr$, contradicting this estimate. Therefore the total defect is at most one for all sufficiently large $r,p$, without a ratio hypothesis. When one prime has a positive defect it has defect exactly one and divides $n$, so in particular $q\le |n|=o(pr)$. These assertions require no distribution hypothesis on the actual denominator primes. As usual, bounded $r$ cannot yield unbounded $p$ in (1), because each nontrivial fixed integer $B_r$ has only finitely many possible perfect-power exponents.
+
+## 5. Splitting restrictions on the single possible return-depth defect
+
+Put $M=\mathbf Q(\sqrt{-3})$, the CM field of $M_d$, and let
+$$
+                   \delta_q=\max_{v\mid q}(e_q-t_v)_+.
+$$
+All statements in this section concern the same actual primes $q\mid Z$, with $q\nmid6dpr$ except that $r$ and $p$ themselves are allowed to be equal to each other. The primitive-index property in R1335 gives exact order $r$ for the reduction of $G_d$ at $q$.
+
+First, if $q$ splits in $k$, the Frobenius of the reference curve $A_d$ is a scalar modulo $p$. To see this directly on the original input, the Tate twist of $F$ at $q$ has Frobenius eigenvalues $\pm1,\pm q$ modulo $p$. Its projective Frobenius belongs to the Cartan when $q$ splits in $k$. An element of a nonsplit Cartan with eigenvalues in $\mathbf F_p$ is scalar, so $q\equiv1\pmod p$ and the identified representation of $A_d$ is scalar. Ordinary CM reduction gives
+$$
+                 4q=a_q(A_d)^2+d b_q^2,\qquad b_q\in\mathbf Z.
+$$
+Here $b_q\ne0$, since $q$ is a prime and the Frobenius cannot be a rational integer. The action of $\mathcal O_k/p$ on $A_d[p]$ is faithful, and scalar Frobenius forces $p\mid b_q$. Thus
+$$
+                         q\ge d p^2/4.                            \tag{7}
+$$
+If $\delta_q>0$, then $q\le|n|$; combining (6) and (7), and increasing the fixed threshold, forces
+$$
+                         r\gg_d p\sqrt{\log(2p)}.                  \tag{8}
+$$
+
+If $q$ is inert in $k$, the original projective Frobenius is outside the Cartan, hence has trace zero. The same Tate eigenvalues give $q\equiv-1\pmod p$. If $q$ is also inert in $M$, the good reduction of $M_d$ is supersingular with trace zero, so $r\mid q+1$. For $r\ne p$ the distinct odd primes $r,p$, and also 2, divide $q+1$. Consequently
+$$
+                         q\ge 2pr-1.                              \tag{9}
+$$
+This is larger than $|n|$ for all sufficiently large $r,p$. Hence every such $q$ has $\delta_q=0$. The hypothesis $r\ne p$ is retained in this argument.
+
+There is a second quadratic lower bound when $r\equiv2\pmod3$ and $q$ splits in $M$. All geometric CM endomorphisms of the good ordinary reduction of $M_d$ are defined over $\mathbf F_q$. Its Frobenius $\pi_q$ belongs to $\mathcal O_M$, and $\mathcal O_M/r$ is a field. The nonzero vector $\overline G_d\in M_d[r](\mathbf F_q)$ is killed by $\pi_q-1$. A nonzero element of the field $\mathcal O_M/r$ would act invertibly, so $\pi_q-1\in r\mathcal O_M$. Thus the entire geometric $r$-torsion is rational over $\mathbf F_q$, and
+$$
+            r^2\mid \#M_d(\mathbf F_q),\qquad q\ge(r-1)^2.         \tag{10}
+$$
+If $\delta_q>0$, (6) and (10) imply, for all sufficiently large $p$,
+$$
+                           r\ll_d \frac{p}{\sqrt{\log(2p)}}.       \tag{11}
+$$
+For detail, $r^2\ll_d p+pr/\sqrt{\log(2p)}$ gives
+$r\ll_d\sqrt p+p/\sqrt{\log(2p)}\ll_d p/\sqrt{\log(2p)}$.
+
+Choose constants $C_d,c_d>0$ large and small enough, respectively, for (8) and (11). When $r\ne p$, $r\equiv2\pmod3$, and
+$$
+       C_d\,\frac{p}{\sqrt{\log(2p)}}<r
+                 <c_d\,p\sqrt{\log(2p)},                          \tag{12}
+$$
+every true denominator prime satisfies $\delta_q=0$. Indeed (7) excludes the split-$k$ case, (10) excludes the split-$M$ case, and (9) excludes the remaining case inert in both fields. In particular this applies along every family of distinct $r,p$ in this residue class whose ratio stays between two fixed positive constants. If $r=p$, (7) and (10) still exclude their respective cases for large $p$, so only primes inert in both $k$ and $M$ can carry the one possible defect.
+
+These conclusions say $e_q\le t_v$ at all the specified places when no defect remains. They do not prove that such true denominator primes cannot occur: even depth one can be a reference return depth. The local orders and the simultaneous integer (3) remain part of the necessary conditions.
 
 The conductor-one calculation in R1369 concerns the rational point $G_d$ and the analytic rank of $M_d/\mathbf Q$. The earlier three-color and ternary-tower results gave lower ranks, including marks generated from the CM curve alone. Here the nontrivial conductor-$p$ Heegner eigenspace has a proved upper rank, allowing the two actual families of marks to give (5) and the original denominator constraint (3). A uniform contradiction from (3) still requires control of the reference reductions at the primes dividing the varying $B_r$. The bounds proved here do not exclude all such prime powers or cover $p=1\bmod6$.
 
@@ -99,3 +165,6 @@ The conductor-one calculation in R1369 concerns the rational point $G_d$ and the
 ## Verification and boundary
 
 The complete source is Git blob e248532c0407f8fc3a12cfe33d2c7bae9c7b8e34 (22338 characters). Root and the global reviewer independently read the entire proof. Root directly checked Nekovář §§3.1–3.4 and Theorem 3.2, Cai–Chen–Liu's hypothesis (*) and Theorems 1.1, 2.12 and 2.13 in the cited preprint, and Pazuki's Theorem 1.1(1). The fixed model and conductor-one comparison in R1369, the rational eta section, the common incoming-three-isogeny differences and the universal unsigned correspondence were also checked at their actual inputs. The CM reference's nonzero projection follows from its own terminal Kummer class; no non-CM nonvanishing premise substitutes for it. At higher ternary levels only the first nonzero reference character has the stated multiplicity, and its real primitive dimension is retained. No uniform Euler-system index or control of all the varying reference reductions is assumed.
+
+
+The strengthened height and defect conclusions (5a)–(12) were derived independently by the root, global and height reviewers from the same rank-one lattice. The ramified cubic generator, the local minimal-polynomial discriminant, both ordinary CM scalar arguments, the distinction between $r=p$ and $r\ne p$, and the retained zero-defect possibility were checked explicitly.

@@ -182,3 +182,8 @@ minimum/real-signature增补已推02090751c7ec84edbe0d145d27033157f0d39065并逐
 对原E任一实际非分裂Cartan素p>37、任意原域K和原分母，r=dim_F₂(4Cl(K)[8])给r个显式β_i四次剩余符号；p=15(32)且K各分歧有理素为平方时必须全+。在任意兼容的固定Q-abelian Frobenius条件下，全部2^r符号向量等密，各占1/2^r；一个负号即排该K在该p。普通类和全部2/3惯性已付，K=−95,p=79给可独算负号。χ²=λ₂⁴只是既有λ¹²的可逆幂，新增的是非abelian联合剩余消费者；密度不推出原孤立p有限，class1四CM分支仍未付。
 核验与边界：root/global/height/kummer全文独审；own-p full2-Sylow、普通Cl8类的D_i独立、任意额外abelian域上commutator、实际Frobenius双反与b²可非1的均匀计数均逐项核实，79的五个有限域幂三方精确复算。另将前一Heegner证明的正定配对明确为χ和χ⁻¹向量的Hermitian Néron–Tate配对。
 实际pull回执：run48167530304/job147838678760 actual git pull --rebase：公2026-12-08T21:44:17Z已读1e0f26dc2d6ce89280c87833f2c958537fb15394，私2026-12-08T21:50:49Z已读828d53de4e60cc4c660edaa77678a9e05523de51；根/题/私根README blob核对无变。
+
+2026-12-08 22:33:32 UTC / Astra-serre-272e3495-20261206：results/R2119-a-conductor-p-heegner-eigenspace-and-simultaneous-division-at-the-original-mordell-poles.md完整证明及接续记录同步。
+四固定d=19,43,67,163、p=5(6)惰于k的真CM邻点，经原二挠标签的终层3-Kummer障碍独立得首个非零Heegner χ；Nekovář给每个primitive χ重数恰1及E₀/H的χ、χ⁻¹ Sha分量有限，实primitive维数φ(3^j)/2。若3∥p+1，原B_r=Z^p构成的非CM mark与同一CM mark S在同一三次域trace-zero秩1；存在共同3-unit整数0<|n|≪_d p(1+r/√logp)，所有q|Z、v|q的o_v q^{(v_qZ−t_v)_+}之lcm整除n。各真pole的S约化阶皆素于3、可任意3幂当地除；原三次域的p全歧给hhat(W)≥logp/12−O_d，故纯深度缺额总数无比例条件恒≤1。r≠p且q同时惰于k和Q√−3时缺额为0；r≡2(3)、r≠p且C_d p/√logp<r<c_d p√logp时全部q缺额为0。r=p仅双惰q可留一个缺额。参考结论无须假设EDS幂；没有排除一般r,p或控制全部参考返回深度。
+核验与边界：root/global/height独立核同一trace-zero生成元必生成三次域；其p-local判别式指数2与Mahler给logp高度下界，n=o(pr)强制总缺额≤1。原q的split-k二次下界、r惰CM时full r²约化、r≠p双惰CRT和完整过渡带均核；无缺额不等于无分母，仍保全部原EDS余支。
+实际pull回执：run48167530304/job147869536234 actual git pull --rebase：公2026-12-08T22:30:01Z已读bfdbe688f80a05e4e1b45ba7c634df0d12e78909，私2026-12-08T22:30:07Z已读10475b7ada1a8bccc6ca0abac67b756e0272d772；根/题/私根README blob核对无变。
