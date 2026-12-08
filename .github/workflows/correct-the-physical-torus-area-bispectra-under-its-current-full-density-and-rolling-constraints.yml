@@ -1,0 +1,81 @@
+name: Correct actual torus area amplitudes and bispectra under full density and rolling constraints
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/correct-the-physical-torus-area-bispectra-under-its-current-full-density-and-rolling-constraints.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage_inputs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_stage_exact_torus_input_artifacts_once_with_the_native_installation_quota_reset.py
+      - run: python3 scripts/r940_stage_exact_torus_input_artifacts_once_with_the_native_installation_quota_reset.py
+        working-directory: topics/visible-flex-new-mechanism
+        env:
+          GH_NATIVE_TOKEN: ${{ github.token }}
+          REGISTERED_TORUS_INPUTS: '[[16137275101,"advancing-the-repaired-torus-with-actual-rolling-and-logarithmic-spectral-constraints",24297699,"fcbad8821682a8dacf8995d707fffc732cd789cd57542db7f5e57e1a1df00660","repaired-whole-torus-after-strict-localized-world-fields.npz"],[16140524316,"dynamic-rolling-spectral-and-harmonic-pressure-on-the-saved-three-step-parent",24304489,"7844ebcd9610dfb26b2ca5f6d88ba896e4af9757063f886cd3351a8df2f96c35","whole-torus-coupled-period-pressure-and-rolling-update.npz"],[16144028726,"full-positive-density-physical-steps-and-entire-material-charts-on-the-torus",24464484,"d7199b72d642dda95becd247ee34d49eca579f896d537e37bdb6a6ac6fee6c11","physical-and-registered-torus-after-constrained-full-density-pressure.npz"]]'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-world-scientific-input
+          if-no-files-found: error
+          path: topics/visible-flex-new-mechanism/registered-input/
+  coupled_whole_features_and_geometry:
+    needs: stage_inputs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_keep_the_entire_spine_curvature_profile_while_unwinding_a_thick_closed_torus_and_measure_the_only_remaining_shear.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_an_actual_parallel_normal_frame_around_both_redistributed_spines_and_price_every_registered_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_full_twenty_phase_relative_gram_spectrum_under_actual_ambient_and_two_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_whole_regular_unwinding_torus_by_relative_spectral_exchange_in_world_and_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_sixth_regular_torus_state_and_exchange_its_actual_fine_focal_and_metric_active_sets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_eleventh_regular_torus_with_two_moving_normal_ball_rows_and_interior_time_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_sixteenth_torus_by_geometry_alone_and_locate_true_two_foot_rolling_radii.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_geometry_repaired_torus_in_true_midwall_world_fields_with_both_rolling_radii_held_strictly_above_the_target.py
+            /topics/visible-flex-new-mechanism/scripts/r940_relabel_the_five_step_physical_torus_by_local_periodic_fields_under_all_time_relative_spectral_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_five_step_torus_by_its_two_harmonic_coordinates_with_two_exactly_fixed_material_points.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_intrinsic_periods_and_normalize_the_area_of_the_five_step_torus_before_relabeling_it.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_all_marked_harmonic_torus_area_moments_with_two_periodic_poisson_solutions_on_the_actual_closed_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r940_take_complete_world_steps_on_the_five_step_torus_using_its_periods_and_full_pushforward_area_pressure.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_full_dynamic_radius_torus_by_two_proved_positive_periodic_charts_and_price_its_unchanged_images_in_one_material_atlas.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_both_actual_periods_and_area_at_once_through_the_whole_dynamic_radius_torus_using_measured_local_world_responses.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_focal_and_two_foot_margins_in_the_period_and_area_tangent_space_of_a_genuine_moving_torus_while_bounding_the_whole_gram_spectrum.py
+            /topics/visible-flex-new-mechanism/scripts/r940_compare_the_full_smoothed_pushforward_densities_of_actual_torus_harmonic_coordinates_and_differentiate_their_maximum_time_range.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_period_corrected_torus_under_positive_full_density_pressure_and_certified_degree_one_material_charts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_translation_invariant_harmonic_area_amplitudes_and_bispectra_simultaneously_on_the_actual_thick_torus_in_enriched_world_fields.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-world-scientific-input
+          path: topics/visible-flex-new-mechanism/saved-registered-inputs
+      - run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
+      - run: python scripts/r940_correct_translation_invariant_harmonic_area_amplitudes_and_bispectra_simultaneously_on_the_actual_thick_torus_in_enriched_world_fields.py
+        working-directory: topics/visible-flex-new-mechanism
+      - uses: actions/upload-artifact@v4
+        with:
+          name: enriched-whole-torus-simultaneous-intrinsic-features-and-rolling-geometry
+          if-no-files-found: error
+          path: |
+            topics/visible-flex-new-mechanism/simultaneous-translation-invariant-shape-response-and-actual-torus-steps.json
+            topics/visible-flex-new-mechanism/enriched-world-torus-after-coupled-intrinsic-power-and-bispectrum-targets.npz

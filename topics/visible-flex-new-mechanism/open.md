@@ -22,7 +22,7 @@
 
 ## C exact：厚环面的完整物理改形
 
-[修复父全时完整 reach≥.948](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)，初D₀<9.47722348、末δmat>3.29393057/δE>1.74260365。8份续算清全部32,945,132异足余盒；本注册共g误>.1679998727。[五步后另一物](notes/2026-12-08-two-crossed-period-forms-test-all-continuous-registrations-after-arbitrary-pointwise-conformal-rescaling.md)任连续重标/共形缩放误>.00696536101。3+2世界步的初径/全时焦另算；[再改形](notes/2026-12-08-actual-positive-harmonic-charts-and-a-translation-through-the-complete-dynamic-radius-torus.md)将2模+log面积跨度压至5.26e−5；[1步真实修复](notes/2026-12-08-restoring-the-rolling-margins-of-the-period-and-area-corrected-torus-with-a-free-common-reference.md)后独立97时焦/球正余.00114028、注册对时log .36136，共g仍欠。继续整密度与全材Gram。
+[修复父](results/R940-the-geometry-repaired-torus-has-the-required-reach-throughout-the-entire-movie-and-both-terminal-displacements.md)全时reach≥.948、初D<9.477224、末δmat>3.29393/δE>1.74260，本注册共g误>.16799987。[独立第四层](notes/2026-12-08-a-certified-integer-point-diameter-and-quadratic-surface-support-error-for-the-returned-period-corrected-torus.md)初D≤9.484898、末δmat≥3.30378/δE≥1.76884，全时reach仅证≥.25056。[续两步](notes/2026-12-08-physical-steps-for-the-whole-positive-density-and-invertible-registrations-of-the-geometry-restored-torus.md)在65时采样几何余+.0010004，81时全Gram对时log峰.361736；初目标可动，正用全密度与几何约束联调真实世界场。
 
 ## D cap　完整周期螺带与全体法图
 

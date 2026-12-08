@@ -117,10 +117,11 @@ def spectra(stations,c,hk,hs):
         g=tt@tt.swapaxes(-1,-2);gg.append(g[:,(0,0,1),(0,1,1)])
     return float(reg.pa.pair_extrema(np.array(gg))[0].max())
 
-def direction(geom,gg,extra,fit,c,target,physical,logcap,q,jac,ref,scale,canon_cap):
+def direction(geom,gg,extra,fit,c,target,physical,logcap,q,jac,ref,scale,canon_cap,fullgrad):
     r=.1*physical['D0']+min(.00115,physical['min_gap']-.00015)
     obs=post.trial_rows(geom,extra,fit,c,target,physical['D0'],r,logcap)
     phys.add_spectrum(obs,gg,c,canon_cap)
+    obs.add([2e-6],[(t,v) for t,v in enumerate(fullgrad)])
     ao=obs.matrix();r0=len(obs.rhs);f=len(ref);mode=phys.Rows()
     ib=[];iq=[];sg=[];n=0
     for h in range(len(c)):
@@ -172,6 +173,8 @@ def main():
     reference=(rr.max(axis=0)+rr.min(axis=0))/2
     def err(q):return np.ptp(q,axis=0)/(2*span)
     old=phys.audit(held,hh,hk,c,sites);cur=old;logs=[];qs=err(rr)
+    shift=last['shift_knots'].copy();mf=post.Measures(fit,hk,c,hk)
+    density0=mf.price(hk,shift,12,40);density_now=density0
     canon0=spectra(fixed,c,hk,hh);canon_now=canon0
     fd=[];rng=np.random.default_rng(71259)
     for k in (5,24):
@@ -188,10 +191,12 @@ def main():
     history=[c.copy()];targets=[target.copy()]
     for it in range(5):
         q,j=features(fj,c,hk,hk,selected,True)
+        low=post.Measures(fj[::2],hk[::2],c,hk)
+        _,fullgrad,_=post.derivative(fj[::2],low,hk[::2],hk,shift,12,40)
         ht=cur['worst_phase'];w=CubicSpline(hk,np.eye(33),axis=0)(ht)
         extra=[(raw(scene,ht,152,48,sites,widths,.29),w)]
         dv,dt,res=direction(ge,canon,extra,fit,c,target,cur,
-            old['registered_peak_log']+.0012,q,j,reference,span,canon0+.0012)
+            old['registered_peak_log']+.0012,q,j,reference,span,canon0+.0012,fullgrad)
         attempts=[];accepted=False
         for a in (1.,.58,.32,.17,.08,.035,.015):
             tg=target+a*dt;c1=np.stack([phys.project(s,cf+a*d,tg) for s,cf,d in zip(fit,c,dv)])
@@ -200,12 +205,17 @@ def main():
             q1,_=features(fit,c1,hk,hk,selected);e=err(q1)
             if e.max()>=qs.max()-2e-4 or np.mean(e)>np.mean(qs)+.015:
                 attempts.append([a,'features',e.tolist()]);continue
+            mf=post.Measures(fit,hk,c1,hk);shift1=mf.translate(hk,shift,12,40)
+            pressure=mf.price(hk,shift1,12,40)
+            if pressure['value']>density0['value']+.00005 or pressure['peak_true_mesh_log_range']>density0['peak_true_mesh_log_range']+.0005:
+                attempts.append([a,'full_density',pressure]);continue
             geo=phys.audit(held,hh,hk,c1,sites);registered=spectra(fixed,c1,hk,hh)
             attempts.append([a,e.tolist(),geo,registered,L])
             if (geo['registered_peak_log']>old['registered_peak_log']+.0012 or registered>canon0+.0012 or
                     geo['min_gap']<min(.00095,old['min_gap']-.00003) or
                     geo['material']<=.3*geo['D0']+.05 or geo['DE']<=geo['D0']+.45):continue
             c=c1;target=tg;qs=e;cur=geo;canon_now=registered;accepted=True
+            shift=shift1;density_now=pressure
             history.append(c.copy());targets.append(tg.copy());reference=(q1.max(0)+q1.min(0))/2
             break
         logs.append(dict(linear=res,attempts=attempts,accepted=accepted))
@@ -213,6 +223,8 @@ def main():
         if not accepted:break
     finaltech=phys.invcheck(scene,hh,hk,c,sites,widths,target)
     audit=[act.Station(scene,h,109,53,sites,widths) for h in hh]
+    mf=post.Measures(audit,hh,c,hk)
+    all_density=[mf.price(hk,shift,k,l) for k,l in ((6,24),(12,40),(20,48),(28,64))]
     af,_=features(audit,c,hk,hh,selected)
     ab,_=features(audit,history[0],hk,hh,selected)
     full,phys_end=post.PhysicalScene(scene,hk,c,sites,widths),None
@@ -228,11 +240,12 @@ def main():
     witness=float(np.max(abs(lengths[1]-lengths[0]))/2)
     np.savez_compressed('enriched-world-torus-after-coupled-intrinsic-power-and-bispectrum-targets.npz',
         six=np.asarray(six),phase=ht,controls=c,sites=sites,widths=widths,target=target,
-        time_knots=hk,parent_world=base['controls'],control_history=np.asarray(history),reference_history=targets,
+        time_knots=hk,shift_knots=shift,parent_world=base['controls'],control_history=np.asarray(history),reference_history=targets,
         exact_chart_integer=last['exact_chart_integer'],chart_unit=last['chart_unit'],chart_translations=cs,
         selected_features=np.array([json.dumps(f) for f in selected]),held_feature_trajectory=af)
     summary=dict(selected=selected,added_material_sites=sites[-len(sel):].tolist(),fd=fd,
         original_held65_spans=np.ptp(ab,axis=0).tolist(),final_held65_spans=np.ptp(af,axis=0).tolist(),
+        initial_full_density=density0,final_full_density=density_now,held_full_density=all_density,
         initial_geometry=old,final_geometry=cur,initial_registered_log=canon0,final_registered_log=canon_now,
         final_64_mark_lower=witness,period_and_area=finaltech,accepted_steps=len(history)-1,slope=phys.ambient_rate(hk,c,widths))
     with open('simultaneous-translation-invariant-shape-response-and-actual-torus-steps.json','w') as fp:
