@@ -31,7 +31,7 @@ native **48044740231/J147402855979** 每20min真双partial pull，触 **9e01c8fe
 
 ## B global：同一物形的真Green配对与几何窗
 
-同一冻结fine5/2048名义肩、七Fourier＋十二orbit映射的第18物，独立于root第18盘。嵌套196329元的共同GL3残量平方4.24146→1.20996；GL4上范数2.16772→1.71918，测试价.122194→.039300。785312新足使原d=9.287865外顶焦违约.00015588；真侧面7425次定位后，联合有限d窗[9.28565651,9.28652010]。整物连续管和精确径规仍缺。 [新原始回执](results/R940-angular-and-radial-refinement-on-one-physical-sphere-reduces-the-Green-flux-residual-and-reveals-an-outer-cap-focal-contact.md) · [全局缺口](GAPS.md)
+同一冻结fine5/2048名义肩、七Fourier＋十二orbit映射的第18物，独立于root第18盘。嵌套196329元的共同GL3残量平方4.24146→1.20996；GL4上范数2.16772→1.71918，测试价.122194→.039300。真实侧面反足与极盘五点严排原d=9.287865，现只容d∈[9.285656508598,9.286520124050]，全管/精确g待证。 [新原始回执](results/R940-angular-and-radial-refinement-on-one-physical-sphere-reduces-the-Green-flux-residual-and-reveals-an-outer-cap-focal-contact.md) · [全局缺口](GAPS.md)
 
 ## C exact jet extension
 
