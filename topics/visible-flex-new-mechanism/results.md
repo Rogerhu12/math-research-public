@@ -502,3 +502,6 @@
 - [三个压力后再走两步的完整三层环面真实初径/双宏与.95全时焦的首批余域](notes/2026-12-08-three-layer-torus-first-focal-pass-and-independent-recovery-of-its-initial-width.md)：D₀≤9.4863071088、同末δmat≥3.2902929966/δE≥1.7285331886。原支持job未出工件，单独用整数树取得真值。
 
 - [两轴后加长度补偿导致真焦排除，凸支撑集合内取真长度根的替换](results/R940-an-external-axial-length-correction-loses-the-actual-tube-and-a-length-bracket-inside-one-convex-rolling-set-avoids-that-loss.md)。
+
+- [紧闭嵌入任何固定有限Cartesian时间Fourier次数的严格刚性](results/R940-a-closed-embedded-exact-isometric-movie-with-any-fixed-finite-temporal-fourier-spectrum-is-rigid.md)。同度量的Dirac端频夹逼使均曲率逐材固定，全纯Hopf时间系数排其余非刚运动；允许无限时间谱与精化增阶。
+- [完整物两定向各自权证](notes/2026-12-08-separate-rigid-orientations-prove-a-large-finite-marked-motion-on-the-complete-bour-return-and-isolate-its-focal-seam.md)给第2物有限标幅≥.330068D；[独立实际法图与材料坐标](notes/2026-12-08-the-actual-bour-band-is-a-scalar-normal-graph-on-the-whole-return-and-its-focal-tail-is-measured-in-two-material-atlases.md)重价新物≥.327144D，未过余尾焦门。
