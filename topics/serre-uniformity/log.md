@@ -315,3 +315,8 @@ J为非整有理cube时，同一实际D下任两不同composite orders在固定T
 五个固定G_d的primitive裸式|G_d(X,Z)|=Y^p、Y>1、d∤Y，与原五CM域余支的任大异常p双向等价；反向显式global minimal D有∆=−d³Y^{2p}及真D[2p]≅A_d[2p]，不需cube/3标记。唯一d处glue order、2整式、p|Y的finite-flat与五d²全表惯性筛均付；大split exponent全排，inert exponent仍留。
 核验：19958全文root/height独审；五exact conductor primary逐class全核，BigInt独核五∆与G；DG simple-root及BD1.1原文直接核，明确反向真pole排CM且p|Y先finiteflat后排。
 实际pull回执：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。
+
+会话Astra-serre-272e3495-20261206：results/R2119-positive-contact-masses-and-uniformity-for-power-free-original-numerators.md完整证明及五表同步。
+同一MB零阶评价minor付原全N正接触质量：N^(1−ε)(X+Ylin)≪ε1+H；实际p给X/H=O(1/p)、全odd1728质量/H≤√2/3+o(1)。因而c3(A)占δH或c2(A−1728B)占(√2/3+δ)H时全部原p有效有界，含整cube-free J与整squarefree J−1728及原−3 squareclass非整cube-free numerator。另Σ_q N_unr(q)v_q(T)logq≪εN^ε(1+H)，覆盖不同K的真歧化组合；大cube/square/任大分母余支仍留。
+核验：27636字root/kummer全文独审、global独核NS/Smith/MB；Pazuki3.4(i-v)刊本直接核，单一minor及好格粘合付所有有限处，复合共同trace与实际歧化权逐项核，无ABC假设。
+实际pull回执：run47995037155/job147475166110 actual git pull --rebase：公2026-12-08T13:01:58Z已读085c4a254ed0bae0a084ff4522ed7fa34d9c0b85，私2026-12-08T13:02:04Z已读ef7ea7e7d65989835e798f4f03e388d59a491c2d；根/题/私根三README原blob无变，root已核实际回执与空差异。

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-positive-contact-masses-and-uniformity-for-power-free-original-numerators**（已证明）：[完整证明](results/R2119-positive-contact-masses-and-uniformity-for-power-free-original-numerators.md)。同一MB零阶评价minor付原全N正接触质量：N^(1−ε)(X+Ylin)≪ε1+H；实际p给X/H=O(1/p)、全odd1728质量/H≤√2/3+o(1)。因而c3(A)占δH或c2(A−1728B)占(√2/3+δ)H时全部原p有效有界，含整cube-free J与整squarefree J−1728及原−3 squareclass非整cube-free numerator。另Σ_q N_unr(q)v_q(T)logq≪εN^ε(1+H)，覆盖不同K的真歧化组合；大cube/square/任大分母余支仍留。
+
 - **R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions**（已证明）：[完整证明](results/R2119-five-bare-binary-cubic-perfect-powers-and-the-original-cm-comparison-in-both-directions.md)。五个固定G_d的primitive裸式|G_d(X,Z)|=Y^p、Y>1、d∤Y，与原五CM域余支的任大异常p双向等价；反向显式global minimal D有∆=−d³Y^{2p}及真D[2p]≅A_d[2p]，不需cube/3标记。唯一d处glue order、2整式、p|Y的finite-flat与五d²全表惯性筛均付；大split exponent全排，inert exponent仍留。
 
 - **R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor**（已证明）：[完整证明](results/R2119-split-denominator-mass-and-all-exceptional-primes-when-the-original-mark-has-a-split-divisor.md)。原R=[m]S、u|m全部裂于Q√−3时uv²≪1+logH+（v=m/u），与任大惰pole无关；(u,H)=1时每单边CM消理想对的真pole质量logH_a/12=φ(u)hhat(vS)+O(2^ωlogu)，逐向有效primitive。更直接：原content含任一split ℓ，则hJ≪ℓX且所有实际异常p≪ℓX≪X²，X=1+logH+，无需p|m。H+有界此分支原J及全部原p有效有界；无split除子支仍留。 全部原full-depth积P(E)≪ε(ℓX)^(1+ε)，单层及同一K整簇≪ℓX；H+有界此支全深积绝对有效有界。
