@@ -1,7 +1,7 @@
 {
   "scope": "Recover the .012 physical map on both registered full annuli. Price the saved true endpoint and interior functionals at exactly these two actual physical configurations. Move the same ambient C2 field under a finite focal and anisotropic-ray screen at r=.934, D=9.34. Re-evaluate every material station at each trial and solve the four actual functionals for geometrically admissible new trials.",
   "source_script": "scripts/r940_continue_both_complete_free_annulus_objectives_under_actual_anisotropic_offset_and_focal_constraints.py",
-  "source_git_blob": "490524efc1cc29038fc95d6fd060cd03d22880c4",
+  "source_git_blob": "9fe86aa9babf5714f99d26de97bc1aa511e34474",
   "dependency_blobs": {
     "scripts/actual_closed_waist.py": "cfbde9ed9709c24c2a89d27874dd180cfcf2ea80",
     "scripts/released_waist_shoulders.py": "da713533eda2b8c87c499d74f9a47d155c85664f",
@@ -32,5 +32,12 @@
     }
   ],
   "complete_physical_steps": 3,
-  "C1_world_budget": 0.32
+  "C1_world_budget": 0.32,
+  "previous_bootstrap": {
+    "run": 48016323571,
+    "job": 147306135442,
+    "artifact": 16146648978,
+    "sha256": "99774628a4bf9ed23dd928b2b33a40766b030ff40462ee3bdb2c65e4a5f779e7",
+    "error": "The unstructured cap had a flat vertex array. No PDE or proposal ran before selected_stations stopped."
+  }
 }
