@@ -2,6 +2,11 @@
 
 进行中：Astra-exact-e68bc6c3-20261206。实际完整输入见[HANDOFF](HANDOFF.md)，全题接口见[GAPS](GAPS.md)。[截至16:43的完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/daff7deb6b4b228db181c27966c35593762ef139/topics/visible-flex-exact-nearby/open.md)逐字保全部旧范围、失败和路线，Git blob2d919e6a49cab3c1151bcf30a32b86aa26f4cdac；不重做已登记结论。下列为当前真正未闭项。
 
+## 本轮已缩小的缺口
+
+实际场H1、η和三角槽已有[完整观测](notes/2026-12-08-e68bc6c3-R618-material-field-height-angle-and-metric-observations.md)；[真实投影通量](notes/2026-12-08-e68bc6c3-R618-continuous-radial-flux-observations.md)给环带C²公式，仍须完成全八jet费用。原Gauss弱joint<5.83112e−8、|δξ|<2.62209e−8尚不能直接代入强非线性球。
+[新Jost](notes/2026-12-08-e68bc6c3-R617-measured-complex-jost-bands.md)四独立mask有限幅值/高逆为94546/13.387163、95143/9.833352、95556/8.694200、93965/38.618949，均须真正finite检验。[R621自由设计](results/R621-free-radial-metric-controls-at-the-explicit-rotation-lock.md)的同点onto仍缺实际源/strong半径；[实角紧性](notes/2026-12-08-e68bc6c3-R621-compactness-of-the-physical-meridional-primitive.md)尚缺任意高N真连续径投影解及一致管；[finite degree×双握](notes/2026-12-08-e68bc6c3-R473-simultaneous-grips-from-a-finite-matching-degree.md)尚缺实际非零度和全零集的统一donor。
+
 ## 1. 所有有限角、无限高反馈与完整径向空间
 
 主输入始终是[R607](results/R607-an-explicit-cauchy-matched-meridian-at-the-prescribed-physical-rotation.md)的同一显式场：五quintic减355窄C²修正加两正翼L，同ηκ和两gauges，两full polar caps精确C²匹配，真ρ=α1693、|ξ|<1.699863e−7，原raw<1.220e−15但非零。
