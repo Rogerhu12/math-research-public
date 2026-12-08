@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "verify-33-old-H040-nonstationary-scalar-originals-and-publication-staging",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_4f20805d.json",
+      "--plan-sha256",
+      "0ca72ec74123ae5a7b02d803f062af78d491b1fb9f3a92714f2d98ae47436351",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "verify-33-old-H040-nonstationary-scalar-originals-and-publication-staging",
+    "script": "verify_unstationary_H040_scalar_restoration_in_an_isolated_repository_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1816, "sha256": "aa5d7169b25e5810fc19bb272d01b15eb49c355113de1a1499b9010784b59976"},
+    "registered_blob_prefetch.json": {"bytes": 24757, "sha256": "711a5953f45e8d7b7067879b3ba8525d3212d12c0b8899914f04ccdd8f7df5ac"},
+    "registered_blob_prefetch_summary.json": {"bytes": 799, "sha256": "47f791dc4556b0fa1813f02463afb9366fd351a235bd25ddc34357223dfedcd2"},
+    "verified_unstationary_H040_scalar_restoration.json": {"bytes": 1962, "sha256": "77974b8b1173bf13858b3dc4dbd617c3a9a24db71992375992d658400156d199"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "2ae7c81fd89f522bb4ed8de7d9c8dc80e21e82f37fcec28a54731eae8fbc0912",
+  "run_id": "48027660136",
+  "script_sha256": "d1b4e68549947fab4be6621dcd955a3466617c77f5e5909aba52c482c9772441",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "7b4c914ee7d4d8145f65cffe3ff5a25b79ae8e11"
+}
